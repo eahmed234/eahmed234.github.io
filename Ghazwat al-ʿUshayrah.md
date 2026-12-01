@@ -13,7 +13,7 @@ tags:
   - 2-ah
   - yanbu
   - unverified
-date_hijri: "Jumādā al-Ūlā (Ibn Isḥāq, Ibn Ḥazm and others) or Jumādā al-Ākhirah (Ibn Saʿd), at the head of sixteen months from the hijrah"
+date_hijri: "Jumādā al-Ūlā (Ibn Isḥāq, Ibn Ḥazm and others) or Jumādā al-Ākhirah, at the head of sixteen months from the hijrah (Ibn Saʿd)"
 location: "al-ʿUshayrah, in Baṭn Yanbuʿ"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
