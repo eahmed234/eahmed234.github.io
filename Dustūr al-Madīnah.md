@@ -59,7 +59,7 @@ The Prophet ﷺ said that if ten of the rabbis of the Jews believed in him, ever
 
 - of Banū Qaynuqāʿ, [[ʿAbdullāh b. Salām]] ﵁, who was well known for leadership among them, with Saʿd b. Ḥunayf, Finḥāṣ and Rifāʿah b. Zayd b. al-Tābūt;[^s3.384]
 - of Banū al-Naḍīr, Abū Yāsir b. Akhṭab and his brother Ḥuyayy b. Akhṭab, Kaʿb b. al-Ashraf and Abū Rāfiʿ Salām b. al-Rabīʿ b. Abī al-Ḥuqayq;[^s3.384]
-- of Banū Qurayẓah, al-Zubayr b. Bāṭā b. Wahb, Kaʿb b. Asad — the holder of the covenant of Banū Qurayẓah, which he broke in the year of al-Aḥzāb — and Shamwīl b. Zayd.[^s3.384]
+- of Banū Qurayẓah, al-Zubayr b. Bāṭā b. Wahb, Kaʿb b. Asad — the holder of the covenant of Banū Qurayẓah, which was broken in the year of al-Aḥzāb — and Shamwīl b. Zayd.[^s3.384]
 
 ## Enmity and the breach of the covenant
 
@@ -69,7 +69,7 @@ The Jews were three tribes: Qaynuqāʿ, Qurayẓah and al-Naḍīr. All three fo
 
 ## Disputes
 
-**How many believers were needed.** The report that ten rabbis would have sufficed is given in another transmission with the addition "Kaʿb said: twelve", which is confirmed by the twelve chiefs of [[Sūrat al-Māʾidah]] (5:12). On this, Ibn Ḥajar says, ten particular persons are meant, since otherwise more than ten had believed in him.[^s3.383] On who they were, he says it appears they were the chiefs of the Jews at that time, with the rest following them, so that few became Muslim, such as ʿAbdullāh b. Salām; of the others listed above, not one held firm, and each was a chief whose conversion a group would have followed, so it is possible that they are the ones meant.[^s3.384] In another report from Abū Hurayrah the words are that if al-Zubayr b. Bāṭā and those of his rank among the chiefs believed in him, they would all become Muslim.[^s3.384]
+**How many believers were needed.** The report that ten rabbis would have sufficed is given in another transmission with the addition "Kaʿb said: twelve", which is confirmed by the twelve chiefs of [[Sūrat al-Māʾidah]] (5:12). On this, Ibn Ḥajar says, ten particular persons are meant, since otherwise more than ten had believed in him.[^s3.383] It is also said that the meaning is: had they believed in the time gone by, such as the time before the Prophet's ﷺ coming to Madīnah, or at his coming.[^s3.383][^s3.384] On who they were, he says it appears they were the chiefs of the Jews at that time, with the rest following them, so that few became Muslim, such as ʿAbdullāh b. Salām; of the others listed above, none is established as having become Muslim, and each was a chief whose conversion a group would have followed, so it is possible that they are the ones meant.[^s3.384] In another report from Abū Hurayrah the words are that if al-Zubayr b. Bāṭā and those of his rank among the chiefs believed in him, they would all become Muslim.[^s3.384]
 
 **Al-Suhaylī's count.** al-Suhaylī held, against this, that of the rabbis of the Jews only two became Muslim, ʿAbdullāh b. Salām and ʿAbdullāh b. Ṣūrī; this is described as a strange statement, and Ibn Ḥajar says he has seen no sound route for ʿAbdullāh b. Ṣūrī's Islam, which al-Suhaylī elsewhere takes from al-Naqqāsh's *tafsīr*.[^s3.384]
 
