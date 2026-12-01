@@ -6,14 +6,14 @@ description: Blind audit of a finished nabiwiki (Sīrah vault) note — read it 
 # Blind audit of a nabiwiki note
 
 Argument: the note's name. Output: `review/<name>.blind.md`. You edit nothing else — not the note, not a
-ledger, not `ledger/QUESTIONS.md`.
+ledger, not `ledger/QUESTIONS.md` or `docs/deferred.md`.
 
 ## Why blind
 
 The note was written from a claim ledger and then verified against the same ledger. Both readings rest on
 the ledger's English, so a misreading made when the chapter was first read passes through both untouched.
 You are the reading that does not share it: **you see only the note and the pages it cites.** Therefore do
-not open anything under `ledger/` (ledgers, glossary, questions), the note's packet
+not open anything under `ledger/` (ledgers, glossary, questions), `docs/deferred.md`, the note's packet
 (`review/<name>.packet.md`), its verify report or `.audit.txt`, its sheet, an earlier report
 (`.blind.1.md`, `.fixes.md`), or its logs in `review/logs/`, and do not run `audit.py --packet`, `--sheet`
 or `--note`. If one of them is put in front of you, say so in the report and do not use it. Knowing what
@@ -44,13 +44,27 @@ Go through the note in order and check every clause, not every sentence: "He bec
 at the Conquest" is two claims. Include what readers take in first and checkers skip:
 
 - **frontmatter values** — `date_hijri`, `location`, `strength_*`, `commanders_*`, `death`, `role`,
-  `nisbah`, `tribe`, `primary_source` and the rest (not `title`, `aliases`, `tags`, `arabic` spelling);
+  `nisbah`, `tribe`, `primary_source` and the rest, **the Hijrī year tag and the aliases** under the two
+  rules below (not `title`, the other tags, or `arabic` spelling);
 - **the italic epithet line** and **the lead** — they summarise, and summaries drift; their footnotes
   often point at the neighbouring page;
 - **footnote definitions** — "from Ibn Isḥāq", "also in al-Bukhārī" are claims about the page;
 - **«…» quotations** — word for word on the page cited;
 - **where a quoted authority's words end** — after «قال فلان:» does his speech really run to the end of
   what the note credits him with, or does the author's own narrative resume?
+
+**Year tag** (`1-ah`, `2-ah` …). It stands only if (a) a cited page states the year, or (b) a cited page
+dates the event by a count of months from the hijrah and/or a named month, and nothing the note reports
+would put it in a different year. For (b) the year is arithmetic: the hijrah is counted from Rabīʿ
+al-Awwal of year 1, so "at the head of N months" is year 1 for N up to 10, year 2 for N 11–22, year 3 for
+N 23–34, and so on; where the page also names the month, the two must agree, or there is no tag. Views in
+different years, or only a relative date ("after Badr"), mean no year tag. A tag the page contradicts is
+MAJOR; a tag no cited page supports either way is UNSUPPORTED · MINOR. Say in the finding which year, if
+any, the page supports.
+
+**Aliases.** A spelling variant or plain English rendering of the note's own name is a search aid and
+needs no source: not a finding. A substantively different name (a second name, a kunyah, an epithet) is a
+claim: if no cited page gives it, it is UNSUPPORTED · MINOR.
 
 For each clause ask: is it on the cited page, in the cited tier, at the same strength, with the same
 subject and object, the same number, the same order of events?
@@ -81,6 +95,9 @@ Your report decides what an agent will change in the note, so a false finding do
   except under OMITTED-DISPUTE.
 - Gregorian dates are exempt (arithmetic). Hijrī dates, ages, counts and distances are content.
 - Transliteration and honorifics are not findings unless the name is a different person.
+- A name that differs from the print in a way a misprint would explain may follow a standing ruling you cannot see (the owner
+  has ruled, for instance, that «الخزاز» at *Subul* 6:15 is al-Kharrār). Report it as MINOR, quoting the
+  print; the fixer checks the rulings.
 - If you are unsure — the Arabic can be read two ways, the print looks wrong — report it as MINOR and say
   why you are unsure. Do not raise an unsure point to MAJOR.
 - A clean note is a valid result. Do not look for something to report.

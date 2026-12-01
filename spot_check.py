@@ -21,7 +21,9 @@ ingest  checks a results file against its sheet's manifest (refusing an unknown 
 status  lists the batches, their notes, and whether each is unreviewed, passed or failed; with a batch id,
         prints that batch's full report again.
 
-This script never edits a note, a ledger or a tag (the `unverified` tag belongs to the owner). It keeps
+This script never edits a note, a ledger or a tag. Every note carries `unverified`; `verified` means that a
+batch containing the note passed `ingest`, and only the owner (or an agent he asks in that conversation)
+changes the tag. It keeps
 nothing about a reviewer but the name they typed. Standard library only; reads the EPUBs through audit.py.
 """
 

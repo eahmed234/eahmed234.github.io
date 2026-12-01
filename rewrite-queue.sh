@@ -23,6 +23,8 @@
 # A note that still has a major finding after the re-audit is not marked done: it is written to
 # docs/queue-held.txt with the reason, and the run goes on with the next note. Held notes are skipped
 # until their line is deleted from that file. Every blind audit adds a row to docs/audit-log.tsv.
+# A point a session cannot settle is not a question for the owner: it takes the cautious reading and
+# appends a line to docs/deferred.md, which is committed with that step.
 #
 # Safe to interrupt (Ctrl-C) at any point. On the next start it puts the interrupted note back to its last
 # commit (the half-written edits go to `git stash`, not lost), clears a stale git lock, and resumes at the
@@ -64,6 +66,7 @@ DONE=docs/queue-done.txt; [ -z "$ONLY" ] || DONE="docs/queue-done.$ONLY.txt"
 AUDITED=docs/queue-done.audit-note.txt # notes that passed the blind audit — written by full runs too
 HELD=docs/queue-held.txt               # "<note> TAB <date> TAB <reason>": a major finding survived the re-audit
 AUDITLOG=docs/audit-log.tsv            # one row per blind audit
+DEFERRED=docs/deferred.md              # points a session could not settle: the cautious reading taken, one line each
 STATE=review/in-progress.txt           # "<step> TAB <HEAD when the step began> TAB <note>" while a step runs
 RESUME=review/resume.txt               # "<note> TAB <stage>": where recover() says an interrupted audit resumes
 mkdir -p "$LOGS" docs; touch "$DONE" review/rewritten.txt review/verified.txt
@@ -149,7 +152,7 @@ CLAUDE_FLAGS=(--permission-mode acceptEdits --strict-mcp-config
 # back them up (they do not stop a shell `cat`, so the skill remains the rule).
 BLIND_FLAGS=(--disallowedTools "Read(./ledger/**)" "Read(./review/*.packet.md)" "Read(./review/*.verify.md)"
              "Read(./review/*.audit.txt)" "Read(./review/*.sheet.md)" "Read(./review/*.fixes.md)"
-             "Read(./review/*.blind.1.md)" "Read(./review/logs/**)")
+             "Read(./review/*.blind.1.md)" "Read(./review/logs/**)" "Read(./docs/deferred.md)")
 
 step() {   # step <skill> <note> [<log label>]
   local log="$LOGS/$2.${3:-$1}.log" prompt="Follow .claude/skills/$1/SKILL.md for the note: $2" model="$MODEL"
@@ -161,7 +164,7 @@ step() {   # step <skill> <note> [<log label>]
   if [ "$1" = audit-note ]; then
     # No packet: it holds the ledgers, and the blind audit is the reading that must not see them.
     rm -f "review/$2.packet.md"
-    prompt="$prompt — BLIND: read only the note and the pages its footnotes cite. Do not open ledger/, review/$2.packet.md, or any other file in review/ about this note (verify report, earlier blind report, fixes, logs), and do not run audit.py --packet, --sheet or --note. Write your report to review/$2.blind.md; its first line must be the TALLY line."
+    prompt="$prompt — BLIND: read only the note and the pages its footnotes cite. Do not open ledger/, docs/deferred.md, review/$2.packet.md, or any other file in review/ about this note (verify report, earlier blind report, fixes, logs), and do not run audit.py --packet, --sheet or --note. Write your report to review/$2.blind.md; its first line must be the TALLY line."
     [ "$AGENT" = copilot ] || extra=("${BLIND_FLAGS[@]}")
   # Build the packet now, so the session starts by reading one file instead of searching for things.
   elif python3 audit.py --packet "$2" > /dev/null 2>&1; then
@@ -201,6 +204,7 @@ LIMIT="${LIMIT:-0}"     # LIMIT=10 ./rewrite-queue.sh list.txt  → stop after t
 
 commit_step() {   # commit_step <note> <what> [<extra path>…] — commit what the session changed: notes in the root, ledgers
   git add -A -- ledger && git add -u -- ':(glob)*.md' || return 1
+  [ ! -f "$DEFERRED" ] || git add -- "$DEFERRED" || return 1   # lines the session appended to the deferred log
   [ $# -le 2 ] || git add -- "${@:3}" || return 1
   if git diff --cached --quiet; then echo "    ($2 changed nothing)"; return 0; fi
   echo "    changed: $(git diff --cached --name-only | sed 's/\.md$//' | paste -sd ',' - | sed 's/,/, /g')"
@@ -237,24 +241,47 @@ log_row() {   # log_row <note> <pass> <claims> <major> <minor> <applied> <reject
   [ -s "$AUDITLOG" ] || printf 'date\tnote\tpass\tclaims\tmajor\tminor\tapplied\trejected\tdeferred\toutcome\n' > "$AUDITLOG"
   printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$(date '+%F %H:%M')" "$@" >> "$AUDITLOG"
 }
-guard_fix() {   # guard_fix <note> — the fix may not touch the title, aliases, tags, or add a link target
+guard_fix() {   # guard_fix <note> — what the fix may and may not change in the frontmatter and links
+  # Allowed: removing an alias, and removing or correcting a Hijrī year tag (<n>-ah), since rules B and C in
+  # CLAUDE.md make those sourcing fixes. Refused: a new alias, any change to unverified/verified (the
+  # owner's), any other tag, the title, or a new link target — these move the note in the hub, search
+  # and link graph, which a sentence-level fix cannot see.
   python3 - "$1.md" << 'PY'
 import re, subprocess, sys
 path = sys.argv[1]
 old = subprocess.run(["git", "show", "HEAD:" + path], capture_output=True, text=True).stdout
 new = open(path, encoding="utf-8").read()
-def front(text, key):   # the key's line and its indented or list continuation lines
+def values(text, key):   # a frontmatter key's values: scalar, inline [a, b] or block list
     m = re.match(r"---\n(.*?)\n---", text, re.S)
-    lines, out, on = (m.group(1).split("\n") if m else []), [], False
-    for l in lines:
-        if re.match(re.escape(key) + r"\s*:", l): on = True; out.append(l.rstrip()); continue
-        if on and (l.startswith((" ", "\t", "-")) or not l.strip()): out.append(l.rstrip()); continue
+    out, on = [], False
+    for l in (m.group(1).split("\n") if m else []):
+        k = re.match(re.escape(key) + r"\s*:(.*)$", l)
+        if k:
+            on, rest = True, k.group(1).strip()
+            if rest.startswith("[") and rest.endswith("]"): out += rest[1:-1].split(",")
+            elif rest: out.append(rest)
+            continue
+        item = re.match(r"\s*-\s*(.*)$", l)
+        if on and item: out.append(item.group(1)); continue
+        if on and not l.strip(): continue
         on = False
-    return "\n".join(out).strip()
+    return [v.strip().strip("'\"").strip() for v in out if v.strip()]
 h1 = lambda t: next((l for l in t.split("\n") if l.startswith("# ")), "")
 links = lambda t: {x.strip() for x in re.findall(r"\[\[([^\]|#]+)", t)}
-bad = [k for k in ("title", "aliases", "tags") if front(old, k) != front(new, k)]
+year = lambda t: re.fullmatch(r"\d+-ah", t) is not None
+bad = []
+if values(old, "title") != values(new, "title"): bad.append("title")
 if h1(old) != h1(new): bad.append("the # title line")
+added_alias = set(values(new, "aliases")) - set(values(old, "aliases"))
+if added_alias: bad.append("aliases added: " + ", ".join(sorted(added_alias)))
+t_old, t_new = set(values(old, "tags")), set(values(new, "tags"))
+gone, came = t_old - t_new, t_new - t_old
+ver = (gone | came) & {"unverified", "verified"}
+if ver: bad.append("verification tag changed: " + ", ".join(sorted(ver)))
+other = {t for t in gone | came if not year(t)} - ver
+if other: bad.append("tags changed: " + ", ".join(sorted(other)))
+y_gone, y_came = {t for t in gone if year(t)}, {t for t in came if year(t)}
+if y_came and len(y_came) > len(y_gone): bad.append("year tag added: " + ", ".join(sorted(y_came)))
 added = links(new) - links(old)
 if added: bad.append("new link targets: " + ", ".join(sorted(added)))
 if bad:
@@ -342,8 +369,12 @@ recover() {   # tidy up after a run that was interrupted or failed mid-step
   [ -f "$STATE" ] || return 0
   IFS=$'\t' read -r st head nt < "$STATE" || true
   echo "The last run stopped during '$st' of: $nt"
-  if [ -n "$(git status --porcelain -- "$nt.md" ledger)" ]; then
-    if git stash push --include-untracked -m "interrupted $st: $nt ($(date '+%F %H:%M'))" -- "$nt.md" ledger > /dev/null; then
+  # The deferred log goes aside with the note when it is tracked (the redone step writes its lines again);
+  # an untracked one is left where it is, so that stashing never removes the file.
+  local paths=("$nt.md" ledger)
+  git ls-files --error-unmatch -- "$DEFERRED" > /dev/null 2>&1 && paths+=("$DEFERRED")
+  if [ -n "$(git status --porcelain -- "${paths[@]}")" ]; then
+    if git stash push --include-untracked -m "interrupted $st: $nt ($(date '+%F %H:%M'))" -- "${paths[@]}" > /dev/null; then
       echo "  Its unfinished, uncommitted edits were set aside in git stash (see: git stash list)."
       echo "  The note and the ledgers are back at their last commit."
     else

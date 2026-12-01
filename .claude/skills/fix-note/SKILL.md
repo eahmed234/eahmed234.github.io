@@ -1,6 +1,6 @@
 ---
 name: fix-note
-description: Apply a blind audit report (review/<note>.blind.md) to a nabiwiki (Sīrah vault) note — re-check each finding on its page, then fix it, reject it or defer it to the owner, correcting the note's ledger where it carries the same error. Use after audit-note, or when asked to apply an audit report.
+description: Apply a blind audit report (review/<note>.blind.md) to a nabiwiki (Sīrah vault) note — re-check each finding on its page, then fix it, reject it or defer it (cautious reading, logged in docs/deferred.md), correcting the note's ledger where it carries the same error. Use after audit-note, or when asked to apply an audit report.
 ---
 
 # Apply a blind audit to a nabiwiki note
@@ -12,7 +12,8 @@ against its pages without seeing the ledgers. Output: the corrected note and led
 `CLAUDE.md` holds the sourcing rules; `ledger/README.md` the ledger format. In QUEUE MODE (the prompt says
 so) the packet is already written: read `review/<name>.packet.md` for the note and its ledgers instead of
 opening them, and run no git command at all — the script commits. You never change the
-`unverified`/`verified` tags.
+`unverified`/`verified` tags. The packet also holds `ledger/GLOSSARY.md` and the questions file: the
+auditor could not see them, so their rulings are yours to apply (step 1).
 
 ## 1. Re-check each finding on the page
 
@@ -32,17 +33,26 @@ Read what the page says, then decide:
   no page supports it. Do not rewrite around it, and do not improve what the finding did not touch —
   every extra change is one the auditor never checked.
 - **Rejected** — the page does not bear it out, or the note's wording is a faithful paraphrase, or a
-  ruling in `ledger/QUESTIONS.md` (`- [x]` … `→`) settles it the other way (the auditor could not see the
-  rulings). Give the reason with the Arabic that shows it.
-- **Deferred** — it needs the owner: the Arabic reads two ways, the print looks wrong, two of the five
-  books conflict, or the fix would touch something you must not change (below). The note stays as it is,
-  or takes the cautious reading (as printed, the narrower attribution) if that is a small change.
+  standing ruling settles it the other way: a name or phrase in `ledger/GLOSSARY.md` (e.g. the place
+  printed «الخزاز» at *Subul* 6:15 is al-Kharrār) or a ruled question in `ledger/QUESTIONS.md`
+  (`- [x]` … `→`). Check both before applying any finding about a name, a phrase or a reading. Give the
+  reason with the Arabic, or the ruling, that shows it.
+- **Deferred** — the page does not settle it: the Arabic reads two ways, the print looks wrong and no
+  ruling covers it, two of the five books conflict, or the fix would touch something you must not change
+  (below). Make the note take the cautious reading (say less, keep the qualifier, as printed, the narrower
+  attribution, no speaker named) where that is a small change, and append one line to `docs/deferred.md`
+  under `## <name>` (add the section at the end if missing):
+  `- <YYYY-MM-DD> · fix · <page or ledger entry> — <the point>; reading taken: <what the note says>`.
+  Do not add to `ledger/QUESTIONS.md`: the owner does not answer points one by one.
 
-**Always defer, never change:** Hijrī year tags (`1-ah`, `2-ah`…) and any other tag, the `unverified` /
-`verified` tags, note titles and file names, wikilink targets (`[[target|…]]`), and aliases. These move
-the note in the hub, the site's search and the link graph, which a sentence-level fix cannot see. If the
-note is tagged `verified`, apply what you would apply and list each change under **For the owner** so he
-can re-check it.
+**Year tags and aliases** follow the rules in `CLAUDE.md`. You may remove a Hijrī year tag (`1-ah`,
+`2-ah`…) that no cited page supports, correct it to the year the page supports (a stated year, or the
+month-count arithmetic), and remove an alias that is a substantively different name no cited page gives.
+**Never change:** the `unverified` / `verified` tags, any other tag, note titles and file names, wikilink
+targets (`[[target|…]]`); never add an alias or a year tag where there was none. These move the note in
+the hub, the site's search and the link graph, which a sentence-level fix cannot see, and the script stops
+if you touch them. If the note is tagged `verified`, apply what you would apply and list each change under
+**For the owner** so he can re-check it.
 
 ## 2. Correct the ledger too
 
@@ -51,7 +61,8 @@ look in the note's ledgers (the packet shows them) for the entry behind the sent
 the same wrong thing, correct the English, and the kind or tier in the heading if that was the error
 (`plain` → `qīla`, `matn` → `taḥqīq`). **Never change the Arabic snippet or the entry id**: the snippets
 are checked verbatim against the pages, and the ids are what notes and `ledger/QUESTIONS.md` refer to. If
-the ledger has no entry for the corrected statement, say so under **For the owner** rather than adding one.
+the ledger has no entry for the corrected statement, do not add one: log it in `docs/deferred.md` as above
+("ledger has no entry for …").
 
 ## 3. Look for the same error elsewhere
 
@@ -91,10 +102,9 @@ FIXES applied=<n> rejected=<n> deferred=<n>
 - <note>: line <n> — "<the same wrong statement>"
 
 ## For the owner
-- 3. <what needs deciding, the Arabic, the readings, what the note does meanwhile>
+- <only changes made to a note tagged `verified`, one per line>
 ```
 
-One line per finding, numbered as in the blind report. A deferred item that is a question of reading also
-goes in `ledger/QUESTIONS.md` under `## <name>`, in the form that file shows (`- [ ]`, the entry id, the
-Arabic, the readings, a `now:` line); never tick a question there. With nothing deferred, write `None.`
-under **For the owner**. End with the FIXES line.
+One line per finding, numbered as in the blind report; a deferred finding's line says what was logged in
+`docs/deferred.md`. **For the owner** lists only changes to a `verified` note (the spot-check covered the
+old text); otherwise write `None.` there. End with the FIXES line.

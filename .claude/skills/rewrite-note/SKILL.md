@@ -61,9 +61,14 @@ ledger leaves unclear — and then correct the ledger first.
   needs its entry. ("Reached Buwāṭ without meeting the caravan" is not what «لم يلق كيدا» says.)
 - A frontmatter value for a disputed point gives both sides or is left out; a reconciliation the page
   reports in the passive is not stated as fact.
-- Names as the ledger has them; recurring phrases as `ledger/GLOSSARY.md` renders them. Where
+- Names as the ledger has them; names and phrases as `ledger/GLOSSARY.md` rules. Where
   `ledger/QUESTIONS.md` has a ruling (`- [x]` … `→`), follow it; where a question is still open, follow its
   `now:` line.
+- **A point you cannot settle** (including a ledger `unsettled:` item that bears on the note): write the cautious
+  reading — say less, keep the qualifier, the name as printed, no speaker named — and append one line to
+  `docs/deferred.md` under `## <name>` (add the section at the end if missing):
+  `- <YYYY-MM-DD> · rewrite · <entry id or page> — <the point>; reading taken: <what the note says>`,
+  unless the same point is already there. Do not add to `ledger/QUESTIONS.md`; the owner does not answer points one by one.
 - Nothing about the book's own arrangement ("al-Ṣāliḥī treats it after…") unless the reader needs it.
 - Every `khilāf` and `verdict` entry about the subject appears in the note, usually in a disputes section.
 - Footnotes are the entry's page: `S4.174.12` → `[^s4.174]`, `I7.99.03` → `[^i7.99]`, `K3039.01` →
@@ -80,14 +85,19 @@ ledger leaves unclear — and then correct the ledger first.
 - Frontmatter details: a value containing a wikilink is quoted (`location: "[[Badr]]"`); multi-valued keys
   are YAML lists; tags are `type` first, then era (`makkan_era`), Hijrī year (`2-ah`), role (`sahabi`,
   `badri`, `ansari`, `muhajir`…), topic, and `unverified` — reuse tags already in the vault.
+- **Year tag** (rule in `CLAUDE.md`): keep or add one only if an entry states the year, or dates the event
+  by months from the hijrah and/or a named month with nothing in the note pointing to another year
+  (months 1–10 → year 1, 11–22 → 2, 23–34 → 3…; a named month must agree). Otherwise remove it.
+- **Aliases:** keep spelling variants and plain English renderings of the note's name (search aids, no
+  source needed); keep a substantively different name only if an entry gives it.
 - A Companion's note records what the *al-Iṣābah* ledger gives of: lineage, maternal lineage, tribe and
   clan, *ḥilf* and *walāʾ*, marriages, *riḍāʿah*, children, order of conversion, trials in Makkah, the
   hijrahs, campaigns, death date, age, place and burial. Silent where the entry is silent.
 - An authority with no entry in the books (Mūsā b. ʿUqbah, Ibn Kathīr…) gets only what is attested: that
   the books cite him, which works, which verdicts; and one clause saying no biography is given.
 - Frontmatter: keep the old keys that the entries support, with values corrected from the entries; drop
-  values no entry supports. Infobox keys are listed in the packet. Keep the tags, `unverified`
-  included.
+  values no entry supports. Infobox keys are listed in the packet. Keep the tags (year tag as above),
+  `unverified` included.
 - Body: `# Title (Arabic)`, an italic epithet line, a sourced lead paragraph, plain `##` sections in
   chronological order, prose paragraphs (lists only for real lists), a disputes section,
   `## References` listing only the canonical books cited, then the footnote definitions.
@@ -180,6 +190,6 @@ Fix another note only if the ledger settles it and the edit is one line; otherwi
 
 ## 6. Commit and report
 
-In QUEUE MODE skip the commit — the script commits. Otherwise commit the note and any ledger you wrote
-or changed, following **Git** in `CLAUDE.md` (branch `drafts`, never push). Then report briefly: what the old note had wrong; what is kept as a dispute;
-chapters "not yet ledgered"; problems seen in other notes; and that the note is ready for verify-note.
+In QUEUE MODE skip the commit — the script commits. Otherwise commit the note, any ledger you wrote
+or changed and `docs/deferred.md` if you added to it, following **Git** in `CLAUDE.md` (branch `drafts`, never push). Then report briefly: what the old note had wrong; what is kept as a dispute;
+what you deferred; chapters "not yet ledgered"; problems seen in other notes; and that the note is ready for verify-note.

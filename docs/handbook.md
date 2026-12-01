@@ -23,13 +23,16 @@ Layout (repository root):
 | `sources/1693.epub` | *Subul al-Hudā war-Rashād* — the corpus, tracked in git |
 | `sources/9767.epub` | *al-Iṣābah fī Tamyīz al-Ṣaḥābah* — the corpus, tracked in git |
 | `audit.py` | Integrity checks and source-verification triage (see **Audit tooling**) |
-| `site_notice.py` | Post-build step: puts an "Unverified entry" notice on every published page tagged `unverified` |
+| `site_notice.py` | Post-build step: puts one of three verification notices on every published entry (not yet checked / checked by AI, not yet by a person / spot-checked by a person), from its tag and `docs/queue-done.audit-note.txt` (`docs/site.md`, **Verification notices**) |
 | `site_nav.py` | Post-build step: Contents sidebar built from the hub, frontmatter infoboxes, chronological prev/next links |
 | `site_search.py` | Post-build step: other names and spellings in the search index, redirects, disambiguation pages (see `docs/site.md`) |
 | `site_search.json` | Hand-kept search names and alias rulings read by `audit.py` and `site_search.py` |
 | `review/` | Generated source sheets and triage reports — git-ignored, Quartz-ignored |
 | `.claude/skills/`, `rewrite-queue.sh` | The ledger / rewrite / verify / blind-audit / fix procedures, and the script that runs them over `review/queue.txt` |
 | `docs/queue-done.txt`, `docs/queue-done.<skill>.txt` | Notes the queue has finished (all steps, or one skill run with `ONLY=`); `queue-done.audit-note.txt` lists every note that has passed the blind audit |
+| `docs/rewrite-order.txt` | The queue's full list, in order of exposure: notes linked from `Start Here.md` first, then the most-flagged, then people |
+| `docs/deferred.md` | Points a session could not settle, one line each with the cautious reading it took (see **Unsettled points**) — tracked, appended by the skills |
+| `docs/unpublished.txt` | Post-prophetic notes kept off the public site until they are rewritten |
 | `docs/audit-log.tsv`, `docs/queue-held.txt` | One row per blind audit (date, note, pass, claims, major, minor, applied, rejected, deferred, outcome); notes whose major finding survived the re-audit, with the reason |
 | `spot_check.py` | The owner's acceptance sampling: draws claims from finished notes onto a sheet for a reader of Arabic and records the verdicts (see **Spot checks**) |
 | `docs/spot-checks/` | One JSON record per reviewed batch (the verdicts and the outcome) — tracked; the sheets themselves go to `review/spotcheck/` (git-ignored) |
@@ -76,10 +79,14 @@ denies its Read tool those paths). If it finds anything, `fix-note` re-reads eac
 rejects or defers it, and corrects the same wording in the ledger (never its Arabic or ids); if it found a
 MAJOR error, a fresh blind audit runs once more. A note with a major finding after that is not marked done:
 it goes to `docs/queue-held.txt` and the run moves on; held notes are skipped until their line is deleted.
-The fixer never changes tags, titles, aliases or link targets — the script stops if it does.
+The fixer may remove an alias or a Hijrī year tag, or correct a year tag, where the year-tag and alias
+rules (**Sourcing rules**) say so; it never adds an alias, changes any other tag (`unverified`/`verified`
+above all), a title or a link target — the script stops if it does, because those move the note in the hub,
+search and link graph. It rejects a finding that a ruling in `ledger/GLOSSARY.md` or `ledger/QUESTIONS.md`
+already settles: the auditor cannot see the rulings.
 `ONLY=audit-note ./rewrite-queue.sh docs/queue-done.txt` brings notes finished before this step up to the
-same standard. `docs/audit-log.tsv` records which notes passed the machine audit; it changes no tag:
-`unverified` stays until the owner checks the note himself.
+same standard. `docs/queue-done.audit-note.txt` lists the notes that passed the machine audit and
+`docs/audit-log.tsv` every audit; neither changes a tag.
 
 ### Spot checks
 
@@ -91,7 +98,7 @@ python3 spot_check.py ingest results.json                           # record it,
 python3 spot_check.py status [<batch>]                              # list batches, or reprint one report
 ```
 
-`make` draws a random sample (seeded; the seed is printed) from the notes given, about a third of it frontmatter values, epithets and lead paragraphs, and writes one self-contained HTML sheet. Each item shows the English claim, its citation and the Arabic of the cited page, matn and *taḥqīq* apart. The reviewer marks it Right, Imprecise, Wrong or Can't tell and sends back the exported results file. `ingest` checks it against the sheet's manifest, stores the verdicts in `docs/spot-checks/<batch>.json` and prints the outcome with a fix list of every Wrong and Imprecise item. A batch **passes** with no Wrong and Imprecise at most 5% of the items judged (Can't tell is listed and left out of the count); `--max-wrong` and `--max-imprecise` change the bar. The tool edits no note, ledger or tag: fixes go through `fix-note` or by hand, and a PASS leaves `unverified` where it is.
+`make` draws a random sample (seeded; the seed is printed) from the notes given, about a third of it frontmatter values, epithets and lead paragraphs, and writes one self-contained HTML sheet. Each item shows the English claim, its citation and the Arabic of the cited page, matn and *taḥqīq* apart. The reviewer marks it Right, Imprecise, Wrong or Can't tell and sends back the exported results file. `ingest` checks it against the sheet's manifest, stores the verdicts in `docs/spot-checks/<batch>.json` and prints the outcome with a fix list of every Wrong and Imprecise item. A batch **passes** with no Wrong and Imprecise at most 5% of the items judged (Can't tell is listed and left out of the count); `--max-wrong` and `--max-imprecise` change the bar. The tool edits no note, ledger or tag: fixes go through `fix-note` or by hand. A PASS is what makes the batch's notes `verified`, but the tag is changed only by the owner, or by an agent he asks in that conversation (see **Verification status**).
 
 ## Site build and search — see `docs/site.md`
 
@@ -101,7 +108,7 @@ What a note-writer needs from it:
 - `build.sh` starts with `python3 audit.py --no-content`: a citation to a page that does not exist, an
   orphaned note or a wrapped link fails the build and nothing deploys.
 - The sidebar mirrors `The Sīrah.md`; infoboxes come from frontmatter (keys per `type` in `FIELDS` in
-  `site_nav.py`). The "Unverified entry" notice is added to the built HTML only — notes are never edited for it.
+  `site_nav.py`). The verification notice (one of three, per page) is added to the built HTML only — notes are never edited for it.
 - `audit.py` fails when an alias is claimed by two notes or is another note's title. Do not delete the
   alias: add the name to `ambiguous` or `primary` in `site_search.json`.
 
@@ -143,13 +150,24 @@ creating a note for one, give it the full frontmatter and body skeleton for its 
 
 ## Verification status — `unverified` / `verified` (human-only)
 
-Every note carries the tag `unverified`. It records whether **the user has personally checked the note
-against the books**. Only the user changes it.
+The owner cannot read every note against the books, so the standard is that agents write and independently
+audit every note and humans check samples. `verified` therefore means: **a batch containing the note has
+passed a human spot-check**, recorded by `spot_check.py ingest` (PASS in `docs/spot-checks/`). It no longer
+means the owner read the note himself. Every other note carries `unverified`.
 
-- Never add `verified`, never remove `unverified`, never infer verification from a clean audit run.
+A reader can be told one of three states:
+
+| State | Where it is recorded |
+| --- | --- |
+| Not yet rewritten and audited | neither of the two below |
+| Machine-audited | `docs/queue-done.audit-note.txt` (the note passed the blind audit) |
+| Spot-checked | the `verified` tag |
+
+- Only the owner changes the tag, or an agent he asks to in that conversation. No skill and no script
+  changes it, and a clean audit never implies it.
 - New notes get `unverified`.
-- If you make a substantive change to a note the user has marked `verified`, leave the tag alone and
-  tell the user which notes you changed, so they can re-check them.
+- If you make a substantive change to a note marked `verified`, leave the tag alone and tell the owner
+  which notes you changed: the spot-check covered the old text.
 
 ## Sourcing rules (absolute)
 
@@ -270,6 +288,40 @@ The books date in Hijrī. **Hijrī→Gregorian conversion is outside the scope o
 checkable arithmetic, not a claim about the sīrah — so `CE` dates may be given. This is the single
 exemption. Ages, troop counts, casualty figures, distances and Hijrī dates are content and fully governed.
 
+### Hijrī year tags
+
+A year tag (`1-ah`, `2-ah` …) is a claim, but its year may be reached by the same kind of arithmetic
+(owner's ruling, Dec 2026). A note carries one only when
+
+1. a page it cites states the year, or
+2. the page dates the event by a count of months from the hijrah and/or a named month, and nothing the
+   note reports would put it in a different year.
+
+For (2) the hijrah is counted from Rabīʿ al-Awwal of year 1, so "at the head of N months" is year 1 for N
+up to 10, year 2 for N 11–22, year 3 for N 23–34, and so on. Where the page also names the month, the two
+must agree; if they do not, no tag. Views placing the event in different years, or only a relative date
+("after Badr"), mean no year tag. The blind audit checks year tags against this rule, and the fixer may
+remove or correct one.
+
+### Unsettled points — `docs/deferred.md`
+
+Until Dec 2026 the skills wrote every point they could not settle into `ledger/QUESTIONS.md` for the owner,
+about three per note; 84 stood open and none had been answered, because he does not have the time. So a
+session that cannot settle a point (a likely misprint, Arabic that reads two ways, two books in conflict,
+where a quotation ends) now takes the **cautious reading** — says less, keeps the qualifier, writes the name
+as printed, names no speaker — appends one line to `docs/deferred.md`, and moves on:
+
+```
+## <note name>            (or ## General)
+- <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
+```
+
+No skill adds to `ledger/QUESTIONS.md` any more. It keeps only questions the owner actually has to rule on,
+and its rulings (`- [x]` … `→`) and those in `ledger/GLOSSARY.md` are read and obeyed as before. A point
+that keeps recurring across notes is the only kind worth his time: the orchestrating session (the one
+running or reviewing the queue) reads `docs/deferred.md`, and raises such points to him in batches; his
+ruling goes into `ledger/GLOSSARY.md` (or `QUESTIONS.md`), and the notes are brought into line.
+
 ### Failure modes seen in this vault
 
 - **Close but wrong.** `4:49` for a martyrdom at `4:45` passes every mechanical check. The Badr audit
@@ -322,7 +374,10 @@ always `aliases` and `primary_source`. Other keys are deliberately **type- and n
 (`date_hijri`, `location`, `commanders_muslim` / `commanders_enemy`, `strength_muslim`, `casualties_enemy`,
 `quranic_reference(s)`, `birth` / `death`, `surah_number` / `total_ayahs`…) — do not normalise them into a
 fixed schema. Frontmatter values are claims too: a number in `strength_muslim` needs the same source as
-one in the body. A value containing a wikilink must be quoted (`location: "[[Badr]]"`); multi-valued keys
+one in the body. **Aliases** are the exception in part: a spelling variant or plain English rendering of the
+note's own name ("Ghazwah al-Suwayq", "Expedition of the Barley Meal") is a search aid and needs no source;
+a substantively different name (a second name, a kunyah, an epithet) is a claim and stays only if a cited
+page gives it. A value containing a wikilink must be quoted (`location: "[[Badr]]"`); multi-valued keys
 are YAML lists.
 
 **Transliteration is strict IJMES** (`ʿAlī b. Abī Ṭālib`, `Ghazwat Uḥud`, `Ṣulḥ al-Ḥudaybiyah`) and is
@@ -364,7 +419,8 @@ number must agree, so this is never a blind find-and-replace:
 | ﵊ | U+FD4A | ʿalayhi al-salām | prophets and angels |
 | ☠ | — | — | antagonists who died in opposition |
 
-**Tags** repeat `type` first, then era (`makkan_era`), Hijrī year (`2-ah`), role (`sahabi`, `badri`,
+**Tags** repeat `type` first, then era (`makkan_era`), Hijrī year (`2-ah`, under the rule in **Hijrī year
+tags**), role (`sahabi`, `badri`,
 `ashara_mubashsharah`, `ansari`, `muhajir`, `munafiq`), topic, and the verification tag above. Reuse the
 existing vocabulary.
 
@@ -378,7 +434,7 @@ python3 audit.py --report review/_triage.md  # every finding for every note, as 
 python3 audit.py --page S 6:77-78          # print pages (S = Subul al-Hudā, I = al-Iṣābah)
 python3 audit.py --exists "Name" "Name"     # which names have a note (and the link to write)
 python3 audit.py --page S 4:170-180 --out review/src.txt   # write pages to a file instead of printing
-python3 audit.py --questions              # notes with open questions for the user (ledger/QUESTIONS.md)
+python3 audit.py --questions              # open questions in ledger/QUESTIONS.md (only those the owner must rule on)
 python3 review_questions.py               # rule on them in the browser: http://127.0.0.1:8765 (writes QUESTIONS.md)
 python3 audit.py --ledger                 # every Arabic snippet in ledger/*.md is verbatim on its page
 python3 audit.py --links | --citations | --no-content | --reindex
@@ -419,5 +475,5 @@ turned into a fact all pass silently. Only reading the page verifies a claim.
 
 **Workflow.** After writing or editing a note: run `--note` on it and resolve every flag — correct the
 claim, correct the citation, or (if the flag is a false positive) leave it with a reason you can state.
-Then run the plain audit to confirm no structural failures. For the user's own verification, generate a
-`--sheet`.
+Then run the plain audit to confirm no structural failures. To read one note against its pages by hand,
+generate a `--sheet`; the owner's acceptance check is `spot_check.py` (**Spot checks**).

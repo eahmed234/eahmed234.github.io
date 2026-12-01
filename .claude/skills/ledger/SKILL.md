@@ -61,8 +61,8 @@ ledger as you go, in page order, under plain `##` headings that follow the chapt
   it a separate entry, and if you cannot tell, say so under `unsettled:`. Never extend an attribution
   to be safe.
 - **Names as printed.** Do not normalise a name to the form you know (أبو عمرو stays Abū ʿAmr). If the
-  print looks wrong, keep it, add a `- note:`, list it under `unsettled:`, and check `ledger/GLOSSARY.md`
-  for a ruling.
+  print looks wrong, check `ledger/GLOSSARY.md` for a ruling first (e.g. «الخزاز» at *Subul* 6:15 is
+  al-Kharrār) and follow it; with none, keep the print, add a `- note:` and treat it as unsettled (below).
 - **Copy the Arabic from the file; do not retype it from memory.** Keep each snippet as short as carries the
   claim; mark words left out in the middle with ` … `.
 - Give each entry its tier (`matn` / `taḥqīq`) and its kind (`plain`, `qīla`, `khilāf`, `verdict`, `hedge`,
@@ -71,8 +71,14 @@ ledger as you go, in page order, under plain `##` headings that follow the chapt
 - *Gharīb*: keep only definitions of places, peoples and things. Leave out vocalisation notes.
 - Long poetry and bare isnāds may be skipped; say so in the header (`skipped:`).
 - Anything you cannot settle (a likely misprint, an unclear referent) goes in a `- note:` and in the
-  header's `unsettled:` line. Do not resolve it by guessing. Check `ledger/QUESTIONS.md` first: the user
-  may already have ruled on it (`- [x]` … `→ ruling`), and a ruling is binding.
+  header's `unsettled:` line. Do not resolve it by guessing. A ruling in `ledger/GLOSSARY.md` or
+  `ledger/QUESTIONS.md` (`- [x]` … `→ ruling`) is binding. With none, the English takes the cautious
+  reading (as printed, the narrower attribution, no speaker named), and you append one line to
+  `docs/deferred.md` under `## <note>` (the note the ledger feeds; `## General` if none; add the section
+  at the end if it is missing):
+  `- <YYYY-MM-DD> · ledger · <entry id> — <the point>; reading taken: <what the entry says>`.
+  Do not add to `ledger/QUESTIONS.md`: the owner has no time to answer points one by one, and only one
+  that recurs across notes is raised to him, by the session running the queue.
 - **Long chapters** (more than about 25 pages): split at the chapter's own sections into parts
   (`S 4.363a …`, `S 4.363b …`), one file each. Finish and save one part before reading the next.
 
@@ -97,9 +103,11 @@ python3 audit.py --ledger        # every snippet verbatim on its page — must p
 ```
 
 Fill in the header (`pages read`, `taḥqīq`, `feeds`, `skipped`, `unsettled`). In QUEUE MODE skip the
-commit — the script commits. Otherwise commit the ledger file only, following **Git** in `CLAUDE.md`
+commit — the script commits. Otherwise commit the ledger file (and `docs/deferred.md` if you added to
+it) only, following **Git** in `CLAUDE.md`
 (branch `drafts`, never push).
 
 ## 5. Report
 
-Three lines: the file, the number of entries by kind, and the `unsettled` items.
+Three lines: the file, the number of entries by kind, and the `unsettled` items (each also in
+`docs/deferred.md`).

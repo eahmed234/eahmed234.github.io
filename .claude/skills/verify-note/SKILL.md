@@ -9,8 +9,8 @@ Argument: the note's name.
 
 You are the second reader, in a session that did not write the note. Assume nothing in the note or its
 ledgers is right until you have checked it. `CLAUDE.md` holds the sourcing rules; `ledger/README.md` the
-ledger format. You never change the `unverified`/`verified` tags: your work helps the user's own
-verification and does not replace it.
+ledger format. You never change the `unverified`/`verified` tags: `verified` is set only by the owner,
+after a human spot-check of a batch, and a clean verify never implies it.
 
 ## 1. Mechanical checks
 
@@ -58,10 +58,14 @@ Also:
 - small additions: "first", "then", "on the way back", "of Madinah", "himself" — is each in a snippet?
 - nothing from a ledger `- note:` appears as a claim or an interpretation;
 - a disputed point in the frontmatter shows both sides; a reconciliation is not stated as fact;
+- **year tag** (`2-ah`) meets the rule in `CLAUDE.md` (an entry states the year, or dates the event by
+  months from the hijrah and/or a named month with nothing in the note pointing elsewhere; months 1–10 →
+  year 1, 11–22 → 2, 23–34 → 3…); if not, correct or remove it. **Aliases**: a substantively different
+  name with no entry goes; spelling variants and English renderings of the note's name stay;
 - names are as the ledger prints them, and recurring phrases follow `ledger/GLOSSARY.md`;
 - **attribution scope** — for each `via` entry, re-read the Arabic: do the authority's words really run to
-  the end of the snippet, or does the author's own narrative resume? If it can be read both ways, it goes
-  under **For you**;
+  the end of the snippet, or does the author's own narrative resume? If it can be read both ways, take the
+  narrower attribution and defer it (section 4);
 - **voice** — `audit.py --note` must show `voice 0`: restate any sentence that narrates its source
   ("Ibn Ḥajar gives…", "according to *Subul*…", "the source does not say…") as the fact itself, moving a
   transmitter's name into the footnote definition, per **Voice** in the rewrite-note skill. Keep `qīla`,
@@ -83,15 +87,16 @@ Apply the fixes yourself; do not wait to be asked.
 4. Re-run the audit once, as one command:
    `python3 audit.py --note "<name>"; python3 audit.py --ledger | tail -15; python3 audit.py --no-content | tail -25`
 
-Leave unfixed, and list under **For you**, only what needs the user's judgement: a likely misprint, an
-Arabic sentence that can be read two ways, a conflict between two of the five books.
-
-**Record every such item in `ledger/QUESTIONS.md`**, under a `## <note name>` heading, in the form the file
-shows: `- [ ]`, the entry id, the Arabic, the possible readings, and on a `now:` line what the note does
-meanwhile (always the cautious reading: as printed, the narrower attribution). Carry over the `unsettled:`
-items of the note's ledgers too. Do not add a question that is already there, and never tick one: only the
-user rules. A question answered there (`- [x]` … `→ ruling`) is binding — apply it to the ledger and note.
-A question that recurs across notes goes under `## General`, with "See General" in the note's section.
+**What you cannot settle** — a likely misprint, an Arabic sentence that can be read two ways, a conflict
+between two of the five books — first look for a ruling in `ledger/GLOSSARY.md` and `ledger/QUESTIONS.md`
+(`- [x]` … `→ ruling`): a ruling is binding, so apply it to the ledger and note. With none, make the note
+take the cautious reading (say less, keep the qualifier, as printed, the narrower attribution, no speaker
+named), and append one line to `docs/deferred.md` under `## <name>` (add the section at the end if missing;
+`## General` for a point that is not about this note):
+`- <YYYY-MM-DD> · verify · <entry id or page> — <the point>; reading taken: <what the note says>`.
+Do not repeat a line already there; an `unsettled:` item of the note's ledgers that bears on the note and
+is not logged yet (older ledgers) is logged now. Do not add to `ledger/QUESTIONS.md`: the owner does not answer points one by one, and only one that recurs
+across notes is raised to him, by the session running the queue. List what you deferred under **For you**.
 
 ## 5. Report and commit
 
@@ -112,5 +117,5 @@ If a finding is a kind of error the rewrite-note or ledger self-check lists do n
 line, so the lists can be extended.
 
 In QUEUE MODE skip the commit — the script commits. Otherwise commit the note, ledgers and
-`ledger/QUESTIONS.md` following **Git** in `CLAUDE.md` (branch `drafts`, never push). End
+`docs/deferred.md` following **Git** in `CLAUDE.md` (branch `drafts`, never push). End
 with the summary line and the **For you** items. A clean result is a valid result: say so plainly.

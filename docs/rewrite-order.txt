@@ -1,387 +1,52 @@
-# nabiwiki rewrite order — generated from the hub (The Sīrah.md), 13 Nov 2026.
-# Notes already rewritten (footnoted) or listed in review/done.txt are left out.
+# nabiwiki rewrite order — by exposure, generated 2026-12-01.
+# Order: (1) the notes linked from Start Here, in the order it links them; (2) the other event notes, then (3) the
+# person notes, then (4) the remaining content notes (group, place, text …), each by most content-audit findings
+# first (counts from python3 audit.py --report). The notes readers land on, and those carrying the most
+# unsourced material, are rewritten first.
+# Left out: notes in docs/queue-done.txt, docs/unpublished.txt, the index/start pages, the two source notes, and notes
+# rewritten earlier that have not been through the blind audit (listed at the end).
 # Run the next ten:   LIMIT=10 ./rewrite-queue.sh docs/rewrite-order.txt
 # The script skips finished notes, so this file never needs editing; reorder or comment out (#) freely.
+# BIG: ~N = pages of Subul/Iṣābah ranges in the note's primary_source frontmatter, shown from 20 up.
 
-# ════════ PART 1 — EVENTS, in the hub's chronological order ════════
-# Events first: each chapter ledger makes the people in it cheaper to write later.
-
-# ── 2. The Early Madinan Era State Foundation & First Expeditions (1–2 AH) (8)
-#    BIG: ~21 pages cited — expect a long, costlier run
-Bināʾ al-Masjid al-Nabawī
-al-Muʾākhāh
-Dustūr al-Madīnah
-Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr
-Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh
-Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār
-Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah
-Taḥwīl al-Qiblah
-
-# ── 3. The Epoch of Major Ghazawāt (2–9 AH) (47)
-Ghazwat Banī Qaynuqāʿ
-Ghazwat Banī Sulaym
-Sariyyat al-Qaradah
-Ghazwat Dhī Amr
-Ghazwat Ḥamrāʾ al-Asad
-Sariyyat al-Rajīʿ
-Maʾsāt Biʾr Maʿūnah
-#    BIG: ~20 pages cited — expect a long, costlier run
-Ghazwat Banī al-Naḍīr
-Ghazwat Badr al-Mawʿid
-Ghazwat Dūmat al-Jandal
-Ghazwat Banī al-Muṣṭaliq
-#    BIG: ~20 pages cited — expect a long, costlier run
-Ghazwat Dhī Qarad
-Ghazwat Banī Liḥyān
-Sariyyat al-Quraṭāʾ
-Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak
-Sariyyat Wādī al-Qurā
-Sariyyat Dūmat al-Jandal
-Bayʿat al-Riḍwān
-#    BIG: ~37 pages cited — expect a long, costlier run
-Ghazwat Khaybar
-Ghazwat Dhāt al-Riqāʿ
-#    BIG: ~36 pages cited — expect a long, costlier run
-Kutub al-Nabī ﷺ ilā al-Mulūk
-Sariyyat al-Mayfaʿah
-#    BIG: ~23 pages cited — expect a long, costlier run
-Ghazwat Muʾtah
-Sariyyat Dhāt al-Salāsil
-Sariyyat Sayf al-Baḥr (al-Khabaṭ)
-Sariyyat Baṭn Iḍam
-Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā
-Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ
-Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt
-Sariyyat Khālid b. al-Walīd ilā Banī Jadhimah
-#    BIG: ~72 pages cited — expect a long, costlier run
-Ghazwat Ḥunayn
-Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās
-#    BIG: ~27 pages cited — expect a long, costlier run
-Ghazwat al-Ṭāʾif
-Sariyyat al-Fuls
-Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah
-#    BIG: ~58 pages cited — expect a long, costlier run
-Ghazwat Tabūk
-Hadam Masjid al-Ḍirār
-Ḥajjat Abī Bakr al-Ṣiddīq
-ʿĀm al-Wufūd
-Wafd al-Ashʿariyyīn
-Wafd Thaqīf
-Wafd Banī Tamīm
-Wafd Najrān
-Wafd Banī Ḥanīfah
-Wafd Tujīb
-Wafd Kindah
-Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman
-
-# ── 1. The Makkan Era (العهد المكي) (17)
-ʿĀm al-Fīl
+# ════════ PART 1 — NOTES LINKED FROM START HERE, in its order (32) ════════
+# What readers land on first.
+Muḥammad b. ʻAbdullah
 #    BIG: ~37 pages cited — expect a long, costlier run
 Mawlid al-Nabī
-Shaqq al-Ṣadr
-Riḥlat al-Shām al-Ūlā
-Ḥarb al-Fijār
-Ḥilf al-Fuḍūl
-Riḥlat al-Shām al-Thāniyah
-Tajdīd al-Kaʿbah
 #    BIG: ~53 pages cited — expect a long, costlier run
 Mabʿath al-Nabī
-#    BIG: ~74 pages cited — expect a long, costlier run
-al-Daʿwah al-Sirriyyah wal-Jahriyyah
 #    BIG: ~50 pages cited — expect a long, costlier run
 al-Hijrah ilā al-Ḥabashah
-al-Ḥiṣār fī Shiʿb Abī Ṭālib
-ʿĀm al-Ḥuzn
-Riḥlat al-Ṭāʾif
 #    BIG: ~177 pages cited — expect a long, costlier run
 al-Isrāʾ wal-Miʿrāj
-Bayʿat al-ʿAqabah al-Ūlā
 Bayʿat al-ʿAqabah al-Thāniyah
-
-# ── 4. The Culmination & Departure (10–11 AH) (4)
+#    BIG: ~37 pages cited — expect a long, costlier run
+Ghazwat Khaybar
+#    BIG: ~72 pages cited — expect a long, costlier run
+Ghazwat Ḥunayn
+#    BIG: ~58 pages cited — expect a long, costlier run
+Ghazwat Tabūk
 #    BIG: ~36 pages cited — expect a long, costlier run
 Ḥajjat al-Wadāʿ
-Sariyyat Usāmah b. Zayd
 #    BIG: ~111 pages cited — expect a long, costlier run
 Wafāt al-Nabī
-Saqīfat Banī Sāʿidah
-
-# ════════ PART 2 — PEOPLE ════════
-# Smaller figures first; the Ten, the Household and the Prophet ﷺ last, when most chapters are ledgered.
-
-# ── Companions of the Early Expeditions (3)
-Duʿthūr b. al-Ḥārith
-Masʿūd b. Sinān al-Sulamī
-Umm Maʿbad
-
-# ── Further Companions of Badr & Uḥud (31)
-ʿUbaydah b. al-Ḥārith
-ʿĀṣim b. Thābit
-Khubayb b. ʿAdī
-Mālik b. Sinān
-al-Uṣayrim (ʿAmr b. Thābit)
-Ḥusīl b. Jābir (al-Yamān)
-Mukhayrīq
-Yāmīn b. ʿUmayr
-Abū Saʿd b. Wahb
-Khallād b. Suwayd
-Abū Sinān b. Miḥṣan
-ʿAbdullāh b. Jubayr
-Anas b. al-Naḍr
-Ḥanẓalah b. Abī ʿĀmir
-ʿAmr b. al-Jamūḥ
-ʿAbdullāh b. ʿAmr b. Ḥarām
-Waḥshī b. Ḥarb
-Surāqah b. Mālik b. Juʿshum
-Maʿbad b. Abī Maʿbad al-Khuzāʿī
-Nuʿaym b. Masʿūd
-Ḥubaysh b. Khālid al-Khuzāʿī
-Ayman b. ʿUbayd
-ʿAbdullāh Dhū al-Bijādayn
-Murārah b. al-Rabīʿ
-Hilāl b. Umayyah
-Bishr b. al-Barāʾ
-al-Ṭufayl b. ʿAmr al-Dawsī
-Abū Hurayrah
-al-Aṣbagh b. ʿAmr al-Kalbī
-Tumāḍir bint al-Aṣbagh
-Abū Salamah b. ʿAbd al-Raḥmān
-
-# ── Knights & Champions of Dhī Qarad (2)
-Abū Qatādah al-Anṣārī
-Muḥraz b. Naḍlah
-
-# ── Companions & Sentry of Dhāt al-Riqāʿ (2)
-ʿAbbād b. Bishr
-Abū Mūsā al-Ashʿarī
-
-# ── Companions of Banū al-Muṣṭaliq (2)
-Zayd b. Arqam
-Jahjāh b. Saʿīd al-Ghifārī
-
-# ── Companions of al-Ḥudaybiyah & The Later Treaties (9)
-Sinān b. Abī Sinān al-Asadī
-Abū Baṣīr (ʿUtbah b. Usayd)
-Abū Jandal b. Suhayl
-Salamah b. al-Akwaʿ
-Khirāsh b. Umayyah
-Maʿqil b. Yasār
-Budayl b. Warqāʾ al-Khuzāʿī
-Bisr b. Sufyān al-Khuzāʿī
-Numaylah b. ʿAbdillāh al-Laythī
-
-# ── Companions of the Supreme Conquest (Fatḥ Makkah) (10)
-ʿUthmān b. Ṭalḥah
-ʿAmr b. Sālim al-Khuzāʿī
-Abū Quḥāfah
-Suhayl b. ʿAmr
-ʿIkrimah b. Abī Jahl
-Qays b. Saʿd b. ʿUbādah
-Ṣafwān b. Umayyah
-Hind bint ʿUtbah
-Umm Ḥakīm bint al-Ḥārith
-ʿAbdullāh b. al-Zibaʿrā
-
-# ── Heroes & Martyrs of Muʾtah (3)
-Thābit b. Aqram
-al-Ḥārith b. ʿUmayr al-Azdī
-Quṭbah b. Qatādah al-ʿUdhrī
-
-# ── Companions of al-Ṭāʾif & The Envoys (2)
-Abū Bakrah al-Thaqafī
-Mālik b. ʿAwf al-Naṣrī
-
-# ── Later Converts, Statesmen & Chieftains (17)
-Ḥakīm b. Ḥizām
-al-Mughīrah b. Shuʿbah
-al-Ḥārith b. Hishām
-ʿAbdullāh b. Suhayl
-ʿAbdullāh b. al-Zubayr
-Muʿāwiyah b. Abī Sufyān
-Yazīd b. Abī Sufyān
-Ḥudhayfah b. al-Yamān
-Thumāmah b. Uthāl
-ʿAdī b. Ḥātim al-Ṭāʾī
-ʿUthmān b. Abī al-ʿĀṣ
-Buraydah b. al-Ḥuṣayb
-Abū Barzah al-Aslamī
-Abū ʿĀmir al-Ashʿarī
-Farwah b. ʿAmr al-Bayāḍī
-Farwah b. ʿAmr al-Judhāmī
-Furāt b. Ḥayyān
-
-# ── Chieftains & Heroes of the Anṣār (49)
-Saʿd b. Muʿādh
-Usayd b. Ḥuḍayr
-Saʿd b. ʿUbādah
-Abū Usayd al-Sāʿidī
-al-Barāʾ b. Maʿrūr
-Saʿd b. al-Rabīʿ
-Asʿad b. Zurārah
-Jābir b. ʿAbdillāh
-Zayd b. Thābit
-Ubayy b. Kaʿb
-Anas b. Mālik
-Kaʿb b. Mālik
-al-Ḥubāb b. al-Mundhir
-ʿAbdullāh b. Rawāḥah
-Abū Ayyūb al-Anṣārī
-Abū Lubābah b. ʿAbd al-Mundhir
-ʿUmayr b. al-Ḥumām
-Muʿādh b. ʿAmr b. al-Jamūḥ
-Muʿawwidh b. ʿAfrāʾ
-Muʿādh b. Jabal
-Abū al-Dardāʾ
-Sahl b. Ḥunayf
-Khārijah b. Zayd
-Zayd b. Khārijah
-ʿUtbān b. Mālik
-al-Barāʾ b. ʿĀzib
-ʿAbdullāh b. ʿAbdillāh b. Ubayy
-Sawād b. Ghaziyyah
-ʿUbādah b. al-Ṣāmit
-Muḥammad b. Maslamah
-al-Mundhir b. Qudāmah
-ʿAbdullāh b. Salām
-al-Ḥārith b. al-Ṣimmah
-Nusaybah bint Kaʿb
-Thābit b. Qays
-Ḥassān b. Thābit
-Abū Ṭalḥah al-Anṣārī
-Abū Saʿīd al-Khudrī
-al-Barāʾ b. Mālik
-al-Mundhir b. ʿAmr
-Bashīr b. Saʿd
-Qatādah b. al-Nuʿmān
-Saʿd b. Zayd al-Ashhalī
-Aws b. Khawlī
-Khawwāt b. Jubayr
-Mālik b. al-Dukhshum
-ʿĀṣim b. ʿAdī
-Abū Laylā al-Māzinī
-Maslamah b. Mukhallad
-
-# ── Foremost Muhājirūn Pioneers & Martyrs (52)
-Ḥamzah b. ʿAbd al-Muṭṭalib
-Jaʿfar b. Abī Ṭālib
-Muṣʿab b. ʿUmayr
-Bilāl b. Rabāḥ
-ʿAmmār b. Yāsir
-Yāsir b. ʿĀmir
-Sumayyah bint Khayyāṭ
-Khabbāb b. al-Aratt
-ʿĀmir b. Fuhayrah
-ʿUthmān b. Maẓʿūn
-ʿAbdullāh b. Jaḥsh
-Abū Fukayhah
-Zunnīrah al-Rūmiyyah
-Lubaybah
-Umm ʿUnays
-al-Nahdiyyah
-al-Arqam b. Abī al-Arqam
-Abū Dharr al-Ghifārī
-Ṣuhayb b. Sinān
-al-Miqdād b. ʿAmr
-Khunays b. Ḥudhāfah
-ʿAbdullāh b. Masʿūd
-ʿAbdullāh b. ʿUmar
-ʿAbdullāh b. Umm Maktūm
-Salmān al-Fārisī
-Zayd b. Ḥārithah
-Usāmah b. Zayd
-Ḥāṭib b. Abī Baltaʿah
-al-ʿAbbās b. ʿAbd al-Muṭṭalib
-ʿAbdullāh b. ʿAbbās
-Khālid b. al-Walīd
-ʿAmr b. al-ʿĀṣ
-Abū Sufyān b. Ḥarb
-al-Najāshī (Aṣḥamah)
-Zayd b. al-Khaṭṭāb
-ʿAbd al-Raḥmān b. Abī Bakr
-ʿUtbah b. Ghazwān
-Sālim Mawlā Abī Ḥudhayfah
-ʿUkkāshah b. Miḥṣan
-Wāqid b. ʿAbdillāh
-Abū Marthad al-Ghanawī
-Marthad b. Abī Marthad al-Ghanawī
-Hishām b. al-ʿĀṣ
-ʿAyyāsh b. Abī Rabīʿah
-Salāmah b. Hishām
-al-Walīd b. al-Walīd
-Shuraḥbīl b. Ḥasanah
-Shuqrān
-Abū Rāfiʿ
-Asmāʾ bint Abī Bakr
-Asmāʾ bint ʿUmays
-Maʿn b. ʿAdī
-
-# ── Polytheist & Hypocrite Antagonists (9)
-Abū Jahl (ʿAmr b. Hishām)
-ʿUtbah b. Rabīʿah
-Ubayy b. Khalaf
-Iblīs
-Abū Lahab
-ʿAbdullāh b. Ubayy b. Salūl
-al-Walīd b. ʿUtbah
-al-Akhnas b. Sharīq
-al-Muṭʿim b. ʿAdī
-
-# ── Forebears, Guardians & the Mawlid (15)
-ʿAbd al-Muṭṭalib
-ʿAbdullāh b. ʿAbd al-Muṭṭalib
-Abū Ṭālib
-al-Zubayr b. ʿAbd al-Muṭṭalib
-Ḍubāʿah bint al-Zubayr
-Ṣafiyyah bint ʿAbd al-Muṭṭalib
-Rabīʿah b. al-Ḥārith
-al-Faḍl b. al-ʿAbbās
-Qutham b. al-ʿAbbās
-ʿAbdullāh b. Jaʿfar
-Abū Sufyān b. al-Ḥārith
-al-Shifāʾ bint ʿAwf
-Ḥalīmah al-Saʿdiyyah
-Umm Ayman
-ʿAbdullāh b. Judʿān
-
-# ── The Sacred Lineage (al-Nasab al-Sharīf)  Ancestors to ʿAdnān (20)
-Muḥammad b. ʻAbdullah
-Hāshim b. ʿAbd Manāf
-ʿAbd Manāf b. Quṣayy
-Quṣayy b. Kilāb
-Kilāb b. Murrah
-Murrah b. Kaʿb
-Kaʿb b. Luʾayy
-Luʾayy b. Ghālib
-Ghālib b. Fihr
-Fihr b. Mālik
-Mālik b. al-Naḍr
-al-Naḍr b. Kinānah
-Kinānah b. Khuzaymah
-Khuzaymah b. Mudrikah
-Mudrikah b. Ilyās
-Ilyās b. Muḍar
-Muḍar b. Nizār
-Nizār b. Maʿadd
-Maʿadd b. ʿAdnān
-ʿAdnān
-
-# ── The Ten Promised Paradise (al-ʿAsharah al-Mubashsharūn) (9)
-#    needs many chapters — best left until Part 1 is done
+#    BIG: ~21 pages cited — expect a long, costlier run
 ʿUmar b. al-Khaṭṭāb
+#    BIG: ~25 pages cited — expect a long, costlier run
 ʿUthmān b. ʿAffān
+#    BIG: ~38 pages cited — expect a long, costlier run
 ʿAlī b. Abī Ṭālib
-ʿAbd al-Raḥmān b. ʿAwf
 Ṭalḥah b. ʿUbaydillāh
 al-Zubayr b. al-ʿAwwām
+ʿAbd al-Raḥmān b. ʿAwf
 Saʿd b. Abī Waqqāṣ
 Saʿīd b. Zayd
 Abū ʿUbaydah b. al-Jarrāḥ
-
-# ── The Household & Mothers of the Believers (Ahl al-Bayt) (16)
-#    needs many chapters — best left until Part 1 is done
-Āminah bint Wahb
+#    BIG: ~27 pages cited — expect a long, costlier run
 Khadījah bint Khuwaylid
 Sawdah bint Zamʿah
+#    BIG: ~34 pages cited — expect a long, costlier run
 ʿĀʾishah bint Abī Bakr
 Ḥafṣah bint ʿUmar
 Zaynab bint Jaḥsh
@@ -390,44 +55,472 @@ Juwayriyah bint al-Ḥārith
 Umm Ḥabībah
 Ṣafiyyah bint Ḥuyayy
 Maymūnah bint al-Ḥārith
-Ruqayyah bint Rasūlillāh
-Fāṭimah al-Zahrāʾ
-al-Ḥasan b. ʿAlī
-al-Ḥusayn b. ʿAlī
-Umm Kulthūm bint ʿAlī
+Makkah al-Mukarramah
+#    BIG: ~80 pages cited — expect a long, costlier run
+al-Madīnah al-Munawwarah
 
-# ── Other people in the hub (13)
-al-Ṣāliḥī
+# ════════ PART 2 — OTHER EVENTS, most content-audit findings first (49) ════════
+#    BIG: ~23 pages cited — expect a long, costlier run
+Ghazwat Muʾtah
+#    BIG: ~27 pages cited — expect a long, costlier run
+Ghazwat al-Ṭāʾif
+#    BIG: ~36 pages cited — expect a long, costlier run
+Kutub al-Nabī ﷺ ilā al-Mulūk
+#    BIG: ~20 pages cited — expect a long, costlier run
+Ghazwat Dhī Qarad
+ʿĀm al-Wufūd
+Wafd Najrān
+Ghazwat Banī al-Muṣṭaliq
+Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah
+Wafd Thaqīf
+Saqīfat Banī Sāʿidah
+Ghazwat Dhāt al-Riqāʿ
+Wafd Banī Tamīm
+Hadam Masjid al-Ḍirār
+Sariyyat Khālid b. al-Walīd ilā Banī Jadhimah
+Bayʿat al-Riḍwān
+Sariyyat Dūmat al-Jandal
+Sariyyat Usāmah b. Zayd
+Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman
+Sariyyat Sayf al-Baḥr (al-Khabaṭ)
+Sariyyat Dhāt al-Salāsil
+Shaqq al-Ṣadr
+Ḥajjat Abī Bakr al-Ṣiddīq
+Ḥarb al-Fijār
+Ḥilf al-Fuḍūl
+Wafd Tujīb
+Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās
+Sariyyat al-Quraṭāʾ
+Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā
+Wafd Banī Ḥanīfah
+Wafd al-Ashʿariyyīn
+Ghazwat Banī Liḥyān
+Sariyyat Baṭn Iḍam
+Sariyyat al-Fuls
+Ghazwat Dūmat al-Jandal
+Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt
+Wafd Kindah
+Sariyyat Wādī al-Qurā
+Sariyyat al-Mayfaʿah
+Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ
+Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak
+Riḥlat al-Shām al-Thāniyah
+Riḥlat al-Shām al-Ūlā
+#    BIG: ~74 pages cited — expect a long, costlier run
+al-Daʿwah al-Sirriyyah wal-Jahriyyah
+Bayʿat al-ʿAqabah al-Ūlā
+Riḥlat al-Ṭāʾif
+Tajdīd al-Kaʿbah
+al-Ḥiṣār fī Shiʿb Abī Ṭālib
+ʿĀm al-Fīl
+ʿĀm al-Ḥuzn
+
+# ════════ PART 3 — PEOPLE, most content-audit findings first (244) ════════
+ʿAbdullāh b. Masʿūd
+#    BIG: ~20 pages cited — expect a long, costlier run
+Budayl b. Warqāʾ al-Khuzāʿī
+Muṣʿab b. ʿUmayr
+Khālid b. al-Walīd
+#    BIG: ~20 pages cited — expect a long, costlier run
+Jaʿfar b. Abī Ṭālib
+ʿAbdullāh b. Ubayy b. Salūl
+#    BIG: ~23 pages cited — expect a long, costlier run
+Ḥamzah b. ʿAbd al-Muṭṭalib
+Ḥudhayfah b. al-Yamān
+Bilāl b. Rabāḥ
+Salmān al-Fārisī
+#    BIG: ~23 pages cited — expect a long, costlier run
+al-Miqdād b. ʿAmr
+#    BIG: ~22 pages cited — expect a long, costlier run
+ʿAmr b. al-ʿĀṣ
+Abū Jandal b. Suhayl
+Ṣuhayb b. Sinān
+Salamah b. al-Akwaʿ
+Thābit b. Aqram
+ʿAmmār b. Yāsir
+Abū Sufyān b. Ḥarb
+Abū Baṣīr (ʿUtbah b. Usayd)
+Sinān b. Abī Sinān al-Asadī
+Yazīd b. Abī Sufyān
+Suhayl b. ʿAmr
+Ḥāṭib b. Abī Baltaʿah
+Abū Jahl (ʿAmr b. Hishām)
+#    BIG: ~25 pages cited — expect a long, costlier run
+Fāṭimah al-Zahrāʾ
+Thābit b. Qays
+ʿAbdullāh b. ʿUmar
+ʿIkrimah b. Abī Jahl
+Abū Quḥāfah
+al-Ḥārith b. Hishām
+Bashīr b. Saʿd
+Hind bint ʿUtbah
+Marthad b. Abī Marthad al-Ghanawī
+Usāmah b. Zayd
+al-Najāshī (Aṣḥamah)
+Ṣafwān b. Umayyah
+Anas b. Mālik
+al-Mundhir b. ʿAmr
+Abū Qatādah al-Anṣārī
+Khirāsh b. Umayyah
+ʿAbd al-Raḥmān b. Abī Bakr
+Jābir b. ʿAbdillāh
+Muʿāwiyah b. Abī Sufyān
+Muḥammad b. Maslamah
+Qays b. Saʿd b. ʿUbādah
+Umm Ḥakīm bint al-Ḥārith
+Zayd b. Ḥārithah
+ʿAbdullāh b. Umm Maktūm
+ʿAmr b. Sālim al-Khuzāʿī
+Abū Bakrah al-Thaqafī
+Abū Dharr al-Ghifārī
+Abū Marthad al-Ghanawī
+Bisr b. Sufyān al-Khuzāʿī
+Numaylah b. ʿAbdillāh al-Laythī
+Sālim Mawlā Abī Ḥudhayfah
+Zayd b. Arqam
+al-Ḥusayn b. ʿAlī
+ʿUbaydah b. al-Ḥārith
+ʿUbādah b. al-Ṣāmit
+ʿUthmān b. Ṭalḥah
+Kaʿb b. Mālik
+Muḥraz b. Naḍlah
+Nusaybah bint Kaʿb
+ʿAdī b. Ḥātim al-Ṭāʾī
+ʿĀṣim b. Thābit
+Ṣafiyyah bint ʿAbd al-Muṭṭalib
+Abū Hurayrah
+Asmāʾ bint ʿUmays
+Khubayb b. ʿAdī
+Salāmah b. Hishām
+Zayd b. Thābit
+al-Zubayr b. ʿAbd al-Muṭṭalib
+al-Ḥubāb b. al-Mundhir
+ʿAbbād b. Bishr
+ʿAbdullāh b. al-Zibaʿrā
+ʿUtbān b. Mālik
+ʿĀṣim b. ʿAdī
+Abū Fukayhah
+Abū Salamah b. ʿAbd al-Raḥmān
 Ibn Ḥajar al-ʿAsqalānī
+Muʿādh b. Jabal
+Saʿd b. ʿUbādah
+al-Barāʾ b. Maʿrūr
+#    BIG: ~33 pages cited — expect a long, costlier run
+al-ʿAbbās b. ʿAbd al-Muṭṭalib
+ʿAbdullāh b. Suhayl
+ʿAbdullāh b. ʿAbbās
+Ḥusīl b. Jābir (al-Yamān)
+#    BIG: ~20 pages cited — expect a long, costlier run
+Saʿd b. Muʿādh
+Thumāmah b. Uthāl
+#    BIG: ~21 pages cited — expect a long, costlier run
+al-Ḥasan b. ʿAlī
+al-Ḥārith b. al-Ṣimmah
+al-Ṭufayl b. ʿAmr al-Dawsī
+ʿAbdullāh b. al-Zubayr
+Abū Lubābah b. ʿAbd al-Mundhir
+Abū al-Dardāʾ
+Bishr b. al-Barāʾ
+Duʿthūr b. al-Ḥārith
+Furāt b. Ḥayyān
+Jahjāh b. Saʿīd al-Ghifārī
+Khunays b. Ḥudhāfah
+Khārijah b. Zayd
+Maʿqil b. Yasār
+Ruqayyah bint Rasūlillāh
+Sahl b. Ḥunayf
+Umm Ayman
+Usayd b. Ḥuḍayr
+Zayd b. al-Khaṭṭāb
+al-Mundhir b. Qudāmah
+ʿAbdullāh Dhū al-Bijādayn
+ʿAbdullāh b. Jaʿfar
+ʿAbdullāh b. Rawāḥah
+ʿUtbah b. Ghazwān
+Abū Ayyūb al-Anṣārī
+Abū Mūsā al-Ashʿarī
+Abū Rāfiʿ
+Abū Sinān b. Miḥṣan
+#    BIG: ~28 pages cited — expect a long, costlier run
+Mālik b. ʿAwf al-Naṣrī
+Saʿd b. al-Rabīʿ
+Ubayy b. Kaʿb
+al-Walīd b. ʿUtbah
+al-Ḥārith b. ʿUmayr al-Azdī
+ʿAbdullāh b. Jubayr
+ʿUkkāshah b. Miḥṣan
+Abū Laylā al-Māzinī
+Hishām b. al-ʿĀṣ
+Masʿūd b. Sinān al-Sulamī
+Maʿn b. ʿAdī
+Quṭbah b. Qatādah al-ʿUdhrī
+Saʿd b. Zayd al-Ashhalī
+Shuraḥbīl b. Ḥasanah
+Umm Kulthūm bint ʿAlī
+al-Aṣbagh b. ʿAmr al-Kalbī
+al-Barāʾ b. Mālik
+al-Shifāʾ bint ʿAwf
+Ḍubāʿah bint al-Zubayr
+Ḥubaysh b. Khālid al-Khuzāʿī
+Abū Saʿīd al-Khudrī
+Abū Usayd al-Sāʿidī
+Abū ʿĀmir al-Ashʿarī
+Asmāʾ bint Abī Bakr
+Aws b. Khawlī
+Farwah b. ʿAmr al-Bayāḍī
+Rabīʿah b. al-Ḥārith
+Yāmīn b. ʿUmayr
+Zayd b. Khārijah
+al-Faḍl b. al-ʿAbbās
+al-Walīd b. al-Walīd
+ʿAbdullāh b. Judʿān
+ʿAbdullāh b. Salām
+ʿUmayr b. al-Ḥumām
+ʿUthmān b. Abī al-ʿĀṣ
+Ḥakīm b. Ḥizām
+Abū Saʿd b. Wahb
+Buraydah b. al-Ḥuṣayb
+Hilāl b. Umayyah
+Khallād b. Suwayd
+Lubaybah
+Muʿawwidh b. ʿAfrāʾ
+Mālik b. Sinān
+Nuʿaym b. Masʿūd
+Shuqrān
+Umm Maʿbad
+al-Akhnas b. Sharīq
+al-Mughīrah b. Shuʿbah
+al-Uṣayrim (ʿAmr b. Thābit)
+ʿAbdullāh b. ʿAmr b. Ḥarām
+Abū Sufyān b. al-Ḥārith
+Abū Ṭalḥah al-Anṣārī
+Farwah b. ʿAmr al-Judhāmī
+Maslamah b. Mukhallad
+Mukhayrīq
+Murārah b. al-Rabīʿ
+Mālik b. al-Dukhshum
+Surāqah b. Mālik b. Juʿshum
+Tumāḍir bint al-Aṣbagh
+Ubayy b. Khalaf
+Umm ʿUnays
+Waḥshī b. Ḥarb
+al-Barāʾ b. ʿĀzib
+ʿAbdullāh b. ʿAbdillāh b. Ubayy
+ʿAmr b. al-Jamūḥ
+Qatādah b. al-Nuʿmān
+Qutham b. al-ʿAbbās
+Sawād b. Ghaziyyah
 al-Bukhārī
-Muslim
+Ḥalīmah al-Saʿdiyyah
+Ḥanẓalah b. Abī ʿĀmir
+Anas b. al-Naḍr
+Asʿad b. Zurārah
+Ayman b. ʿUbayd
+Khawwāt b. Jubayr
+Mālik b. al-Naḍr
+ʿAyyāsh b. Abī Rabīʿah
+Abū Lahab
+Abū Ṭālib
+Hāshim b. ʿAbd Manāf
 Ibn Saʿd
-Ibn Kathīr
-Mūsā b. ʿUqbah
-Ibn Isḥāq
+Khabbāb b. al-Aratt
+Maʿbad b. Abī Maʿbad al-Khuzāʿī
+Quṣayy b. Kilāb
+Yāsir b. ʿĀmir
+al-Nahdiyyah
+al-Naḍr b. Kinānah
+ʿAbdullāh b. Jaḥsh
+Abū Barzah al-Aslamī
+Fihr b. Mālik
+Ghālib b. Fihr
+Iblīs
 Ibn Hishām
+Ibn Isḥāq
+Ibn Kathīr
+Ilyās b. Muḍar
+Kaʿb b. Luʾayy
+Khuzaymah b. Mudrikah
+Kilāb b. Murrah
+Kinānah b. Khuzaymah
+Luʾayy b. Ghālib
+Maʿadd b. ʿAdnān
+Mudrikah b. Ilyās
+Murrah b. Kaʿb
+Muslim
+Muʿādh b. ʿAmr b. al-Jamūḥ
+Muḍar b. Nizār
+Mūsā b. ʿUqbah
+Nizār b. Maʿadd
+Sumayyah bint Khayyāṭ
+Wāqid b. ʿAbdillāh
+Zunnīrah al-Rūmiyyah
+al-Arqam b. Abī al-Arqam
+al-Dhahabī
+al-Muṭʿim b. ʿAdī
+al-Suhaylī
 al-Wāqidī
 al-Wāḥidī
-al-Suhaylī
-al-Dhahabī
+al-Ṣāliḥī
+Āminah bint Wahb
+ʿAbd Manāf b. Quṣayy
+ʿAbd al-Muṭṭalib
+ʿAbdullāh b. ʿAbd al-Muṭṭalib
+ʿAdnān
+#    BIG: ~21 pages cited — expect a long, costlier run
+ʿUtbah b. Rabīʿah
+ʿUthmān b. Maẓʿūn
+ʿĀmir b. Fuhayrah
+Ḥassān b. Thābit
+
+# ════════ PART 4 — GROUPS, PLACES, TEXTS AND THE REST, most content-audit findings first (93) ════════
+# Never queued before.
+Banū Qaynuqāʿ
+#    BIG: ~65 pages cited — expect a long, costlier run
+Quraysh
+#    BIG: ~43 pages cited — expect a long, costlier run
+Banū Thaqīf
+Minā
+#    BIG: ~24 pages cited — expect a long, costlier run
+Ghaṭafān
+#    BIG: ~23 pages cited — expect a long, costlier run
+al-Masjid al-Ḥarām
+#    BIG: ~21 pages cited — expect a long, costlier run
+Abyssinia
+#    BIG: ~53 pages cited — expect a long, costlier run
+Banū al-Naḍīr
+#    BIG: ~26 pages cited — expect a long, costlier run
+al-Masjid al-Nabawī
+Banū Asad
+#    BIG: ~45 pages cited — expect a long, costlier run
+Banū Hawāzin
+#    BIG: ~37 pages cited — expect a long, costlier run
+Banū Saʿd
+al-Nuqabāʾ
+Ahl al-Ṣuffah
+Banū Sulaym
+Dār al-Arqam
+Jannat al-Baqīʿ
+#    BIG: ~160 pages cited — expect a long, costlier run
+Badr
+Sūrat al-Baqarah
+Banū Sahm
+Banū Ḥanīfah
+al-Rawḥāʾ
+ʿArafāt
+Sūrat Maryam
+#    BIG: ~160 pages cited — expect a long, costlier run
+Sūrat al-Anfāl
+Sūrat al-Nisāʾ
+al-Juḥfah
+Banū Tamīm
+Banū Taym
+Banū ʿAbd al-Dār
+Muzdalifah
+al-Ṭāʾif
+Banū Kinānah
+Sūrat al-Naṣr
+al-Ṣafā
+Banū Ghifār
+Banū Salimah
+Banū ʿAdī
+Sūrat Yā-Sīn
+#    BIG: ~51 pages cited — expect a long, costlier run
+Tabūk
+Banū Makhzūm
+#    BIG: ~126 pages cited — expect a long, costlier run
+Jabal Uḥud
+Sūrat al-Māʾidah
+al-Marwah
+Ḥunayn
+#    BIG: ~36 pages cited — expect a long, costlier run
+Banū Qurayẓah
+Banū Jumaḥ
+Banū ʿĀmir b. Luʾayy
+#    BIG: ~69 pages cited — expect a long, costlier run
+Bayt al-Maqdis
+Daws
+Sūrat al-Isrāʾ
+Zamzam
+Sūrat al-Masad
+al-Jurf
+al-Lāt
+Jabal al-Rumāh
+#    BIG: ~37 pages cited — expect a long, costlier run
+Khaybar
+Sūrat al-Nūr
+Banū Khuzāʿah
+Banū ʿAbd al-Ashhal
+Dhū al-Ḥulayfah
+Jabal Abū Qubays
+Sūrat al-Anʿām
+Sūrat al-Kāfirūn
+Sūrat al-Munāfiqūn
+Banū Hudhayl
+Dūmat al-Jandal
+#    BIG: ~56 pages cited — expect a long, costlier run
+Sūrat al-Fatḥ
+#    BIG: ~56 pages cited — expect a long, costlier run
+Sūrat al-Tawbah
+#    BIG: ~80 pages cited — expect a long, costlier run
+al-Ḥudaybiyah
+Ḥamrāʾ al-Asad
+Ḥirāʾ
+Banū Sāʿidah
+Biʾr Rūmah
+Jabal Salʿ
+Sūrat al-Ikhlāṣ
+Sūrat al-Mumtaḥanah
+#    BIG: ~126 pages cited — expect a long, costlier run
+Sūrat Āl ʿImrān
+Dhū Ṭuwā
+#    BIG: ~61 pages cited — expect a long, costlier run
+Sūrat al-Aḥzāb
+#    BIG: ~20 pages cited — expect a long, costlier run
+Sūrat al-Ḥashr
+Ahl Badr
+#    BIG: ~24 pages cited — expect a long, costlier run
+Banū Hāshim
+Banū Kalb
+Banū Zuhrah
+Banū al-Muṭṭalib
+Banū al-Najjār
+Wādī al-Ṣafrāʾ
+#    BIG: ~91 pages cited — expect a long, costlier run
+al-Anṣār
+al-Aws
+al-Khazraj
+#    BIG: ~91 pages cited — expect a long, costlier run
+al-Muhājirūn
+al-ʿArīsh
+
+# ════════ REWRITTEN EARLIER, NOT YET THROUGH THE BLIND AUDIT (11) ════════
+# Footnoted before the queue existed; not in docs/queue-done.txt. Bring them up to standard with:
+#   ONLY=audit-note ./rewrite-queue.sh <a file with these names>
+#   Abū Bakr al-Ṣiddīq
+#   Abū Dujānah
+#   Fatḥ Makkah
+#   Ghazwat Badr al-Kubrā
+#   Ghazwat Banī Qurayẓah
+#   Ghazwat Uḥud
+#   Ghazwat al-Khandaq
+#   Ghazwat al-Suwayq
+#   Sariyyat al-Ghamr
+#   al-Hijrah ilā al-Madīnah
+#   Ṣulḥ al-Ḥudaybiyah
 
 # ════════ NOT QUEUED ════════
-# Post-prophetic events (14) — out of scope for now (CLAUDE.md, 'prophetic era comes first'):
-#   Khilāfat Abī Bakr al-Ṣiddīq
-#   Ḥurūb al-Riddah
-#   Jamʿ al-Qurʾān
-#   Khilāfat ʿUmar b. al-Khaṭṭāb
-#   Ghazwat al-Yarmūk
-#   Ghazwat al-Qādisiyyah
-#   Fatḥ Bayt al-Maqdis
-#   Khilāfat ʿUthmān b. ʿAffān
-#   Khilāfat ʿAlī b. Abī Ṭālib
-#   Waqʿat al-Jamal
-#   Waqʿat Ṣiffīn
-#   Waqʿat al-Nahrawān
-#   ʿĀm al-Jamāʿah
+# Post-prophetic events (14) — in docs/unpublished.txt, out of scope for now (CLAUDE.md, 'prophetic era comes first'):
 #   Waqʿat Karbalāʾ
-# place notes (36) — the skills do not cover this type yet (no single chapter or entry to ledger).
-# group notes (39) — the skills do not cover this type yet (no single chapter or entry to ledger).
-# source notes (2) — the skills do not cover this type yet (no single chapter or entry to ledger).
-# text notes (20) — the skills do not cover this type yet (no single chapter or entry to ledger).
+#   Ḥurūb al-Riddah
+#   Ghazwat al-Qādisiyyah
+#   Jamʿ al-Qurʾān
+#   Ghazwat al-Yarmūk
+#   Khilāfat Abī Bakr al-Ṣiddīq
+#   Khilāfat ʿUthmān b. ʿAffān
+#   Fatḥ Bayt al-Maqdis
+#   Waqʿat al-Jamal
+#   Khilāfat ʿAlī b. Abī Ṭālib
+#   ʿĀm al-Jamāʿah
+#   Waqʿat al-Nahrawān
+#   Waqʿat Ṣiffīn
+#   Khilāfat ʿUmar b. al-Khaṭṭāb

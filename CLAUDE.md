@@ -29,8 +29,12 @@ every audit is a row in `docs/audit-log.tsv`, and notes still failing are in `do
 
 ## Verification tag — human only
 
-Every note carries `unverified`; only the user changes it. Never add `verified`, never remove `unverified`.
-New notes get `unverified`. If you change a note the user marked `verified`, leave the tag and tell them.
+`verified` means a batch containing the note passed a human spot-check recorded by `spot_check.py ingest`
+(PASS in `docs/spot-checks/`); until then the note carries `unverified`, and new notes get it. Only the user
+changes the tag, or an agent he asks in that conversation: no skill or script does, and a clean audit never
+implies it. A reader sees three states: not yet rewritten and audited; machine-audited (listed in
+`docs/queue-done.audit-note.txt`); spot-checked (`verified`). If you change a `verified` note, leave the tag
+and tell the user.
 
 ## Sources (absolute)
 
@@ -48,7 +52,8 @@ incomplete note that is fully sourced is correct; a rich note with unsourced bac
 
 - **Precedence:** the Ṣaḥīḥayn lead — their wording, the other as "in another report". *Subul* for events,
   *al-Iṣābah* for a Companion's name, lineage and dates; a real disagreement is reported as one.
-- **Scope:** the prophetic era first. Do not create or expand post-prophetic notes unless asked.
+- **Scope:** the prophetic era first. Do not create or expand post-prophetic notes unless asked (they are off
+  the site until rewritten: `docs/unpublished.txt`).
 - **Read before writing:** a heading or index entry shows only *where* a topic is; write from the page's
   text, the whole page. `python3 audit.py --page S 6:77-78` (also `I`, `B`, `K 3039`, `M 1779`).
 - **Only what the page says.** A citation certifies the whole clause before it: no framing, motive,
@@ -59,11 +64,20 @@ incomplete note that is fully sourced is correct; a rich note with unsourced bac
 - **Two tiers:** the editors' apparatus (*taḥqīq*) is cited as such — `*Subul al-Hudā*, 1:68 n. 5 (taḥqīq)`;
   in Muslim, editor's notes are `[^musl1671b]: … no. 1671, editor's note (taḥqīq)`.
 - Gregorian dates are exempt (arithmetic); everything else, Hijrī dates and numbers included, is content.
+- **Year tags** (`2-ah`): only if a cited page states the year, or dates the event by months from the
+  hijrah and/or a named month and nothing in the note puts it in another year. Counting from Rabīʿ
+  al-Awwal of year 1, months 1–10 are year 1, 11–22 year 2, 23–34 year 3…; a named month must agree. Views
+  in different years, or only a relative date: no tag.
+- **Unsettled points** are not sent to the user: take the cautious reading (say less, keep the qualifier,
+  name no speaker), append one line to `docs/deferred.md`, move on. `ledger/QUESTIONS.md` holds only what
+  the user must rule on; its rulings and `ledger/GLOSSARY.md` are binding.
 
 ## Writing
 
 - Footnotes `[^key]` after the clause, definitions at the end; one key per page, reused; `## References`
-  lists only the canonical books cited. Frontmatter values are claims too.
+  lists only the canonical books cited. Frontmatter values are claims too. **Aliases:** a spelling variant
+  or plain English rendering of the note's own name needs no source; a different name stays only if a cited
+  page gives it.
 - Encyclopedic prose in Wikipedia's manner: `# Title (Arabic)`, italic epithet line, lead paragraph, plain
   `##` sections in order, paragraphs not bullets. **State facts; the footnote attributes them** — never
   "al-Ṣāliḥī says", "Ibn Ḥajar gives", "according to *al-Iṣābah*", "the source does not say". Name an

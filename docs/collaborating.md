@@ -66,7 +66,8 @@ AGENT=copilot MODEL=claude-sonnet-4.5 AUDIT_MODEL=claude-opus-4.5 LIMIT=10 \
 git push origin drafts                                            # 3. hand them back
 ```
 
-- `docs/rewrite-order.txt` is the full list in order; finished notes are skipped, so it never needs editing.
+- `docs/rewrite-order.txt` is the full list, in order of exposure (notes linked from `Start Here.md` first,
+  then the most-flagged, then people); finished notes are skipped, so it never needs editing.
 - `LIMIT=10` stops after ten notes. Leave it out to run until the list ends or something fails.
 - Each note runs: ledger (only if its chapter has none) → rewrite → verify → blind audit → fix (only if
   the audit found something) → re-audit (only if it found a major error) → checks, each in a fresh
@@ -78,6 +79,9 @@ git push origin drafts                                            # 3. hand them
   the reason, left out of `docs/queue-done.txt`, and the run goes on. Tell the owner; do not delete the
   line yourself (deleting it makes the next run try the note again).
 - Every audit adds a row to `docs/audit-log.tsv`; it is committed with the notes, so push it too.
+- A point a session cannot settle is not left as a question: the note takes the cautious reading and the
+  session adds a line to `docs/deferred.md`, committed with that step. You need not act on these; the
+  owner looks for points that recur.
 
 ## When something stops
 
@@ -89,6 +93,7 @@ git push origin drafts                                            # 3. hand them
 
 ## What the agents must never do (the script and the skills already enforce these)
 
-- Change the `unverified` / `verified` tag on any note — only the owner verifies.
+- Change the `unverified` / `verified` tag on any note. `verified` means a batch with the note passed the
+  owner's spot-check (`spot_check.py`), and only he sets it.
 - Add anything not found in the five source books.
-- Answer the open questions in `ledger/QUESTIONS.md` — those are for the owner's review.
+- Answer, or add to, the questions in `ledger/QUESTIONS.md` — it holds only what the owner must rule on.
