@@ -50,6 +50,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-01 · backlog · S4.14.07 — «قال ابن إسحاق وابن سعد وأبو عمرو: جمع محشي بن عمرو الضمري»: «جمع» has no evident sense here; the sentence reads as a disagreement over who concluded the treaty but does not say so; reading taken: they "name Makhshī in this connection" and Ibn al-Kalbī gives ʿUmārah; no verb rendered.
 - 2026-12-01 · backlog · S4.14.02–.03, .09 — the print marks no end to «قال أبو عمرو: …» (does it cover banner and departure?) nor to the quotation before «ووادعهم على ألا يغزوا…»; reading taken: Abū ʿAmr named only for the stay in Madīnah; departure and treaty terms as plain narrative.
+- 2026-12-01 · fix · S 4:14 (Banū Ḍamrah document) — «ولهم النصر على من بر منهم واتقى»: «على» as "against" inverts the evident sense, but "for" / "binding on" is not settled by the page; reading taken: "theirs is support, upon whoever of them is righteous and godfearing" (literal).
 
 ## Kurz b. Jābir al-Fihrī
 

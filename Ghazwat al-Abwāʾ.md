@@ -43,7 +43,7 @@ The terms were that the Prophet ﷺ would not raid Banū Ḍamrah and they would
 
 > «بسم الله الرحمن الرحيم. هذا كتاب من محمد رسول الله لبني ضمرة بأنهم آمنون على أموالهم وأنفسهم، وأن لهم النصرة على من رامهم إلا أن يحاربوا في دين الله ما بل بحر صوفة. وأن النبي صلى الله عليه وآله وسلم إذا دعاهم لنصره أجابوه، عليهم بذلك ذمة الله وذمة رسوله، ولهم النصر على من بر منهم واتقى»
 
-In English: "In the name of Allāh, the Most Merciful, the Most Compassionate. This is a document from Muḥammad, the Messenger of Allāh, to Banū Ḍamrah: that they are secure in their property and their persons, and that they have support against whoever seeks to harm them, unless they wage war against the religion of Allāh, for as long as the sea wets a piece of wool; and that when the Prophet ﷺ calls them to his support, they will answer him. Upon them for that is the covenant (*dhimmah*) of Allāh and the covenant of His Messenger, and theirs is support against whoever of them is righteous and godfearing."[^s4.14]
+In English: "In the name of Allāh, the Most Merciful, the Most Compassionate. This is a document from Muḥammad, the Messenger of Allāh, to Banū Ḍamrah: that they are secure in their property and their persons, and that they have support against whoever seeks to harm them, unless they wage war against the religion of Allāh, for as long as the sea wets a piece of wool; and that when the Prophet ﷺ calls them to his support, they will answer him. Upon them for that is the covenant (*dhimmah*) of Allāh and the covenant of His Messenger, and theirs is support, upon whoever of them is righteous and godfearing."[^s4.14]
 
 Then the Messenger of Allāh ﷺ returned to Madīnah; his absence had been fifteen nights.[^s4.14]
 
