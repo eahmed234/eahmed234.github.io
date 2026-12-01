@@ -13,6 +13,9 @@ Adds three things to the generated HTML in public/, without touching the notes:
    event; kunyah, clan, death… for a person), with the note's role tags as links to their tag pages.
    It replaces Quartz's raw "Properties" table.
 3. Before / after cards on every event in the hub's chronological index, in hub order.
+   Notes listed in docs/unpublished.txt are not built (build.sh adds them to Quartz's ignorePatterns
+   through ignore_unpublished()); here they are left out of the sidebar and the before / after cards,
+   and every link to one on a published page becomes plain text, so no page points at a missing page.
    Every note's page also ends with an "Edit this page" link to the note in GitHub's web editor, on the
    drafts branch (EDIT_URL), so a fix made there does not deploy until drafts is pushed to main.
 4. The page header, rebuilt to the design in docs/design: breadcrumb (hub › section), title with its
@@ -28,16 +31,78 @@ import urllib.parse
 import os
 import re
 import sys
+import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from audit import load_notes  # noqa: E402  (frontmatter parser and alias map shared with the audit)
+from audit import load_notes, slugify  # noqa: E402  (frontmatter parser and alias map shared with the audit)
 
 HUB = "The Sīrah"
 HOME = "Start Here"          # the short start page; build.sh copies it to index.html
 CHRONO_HEADING = "Chronological Master Index"
 MARK = "data-sirah-nav"
 EDIT_URL = "https://github.com/eahmed234/eahmed234.github.io/edit/drafts/"   # + the note's file name
+UNPUBLISHED_FILE = os.path.join(HERE, "docs", "unpublished.txt")
+
+
+# ── docs/unpublished.txt: notes kept in the vault but left out of the site ──────────────────────────
+
+def load_unpublished(path=UNPUBLISHED_FILE):
+    """Note names listed in docs/unpublished.txt (one per line; blank lines and # comments ignored), as
+    spelled on disk. A listed name with no note fails the build: a renamed note would otherwise be
+    published again without anyone noticing."""
+    if not os.path.exists(path):
+        return []
+    on_disk = {unicodedata.normalize("NFC", f[:-3]): f[:-3] for f in os.listdir(HERE) if f.endswith(".md")}
+    names, missing = [], []
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            s = line.strip()
+            if not s or s.startswith("#"):
+                continue
+            s = s[:-3] if s.endswith(".md") else s
+            real = on_disk.get(unicodedata.normalize("NFC", s))
+            (names if real else missing).append(real or s)
+    if missing:
+        sys.exit(f"docs/unpublished.txt lists notes that do not exist: {', '.join(missing)} — "
+                 "fix the names (copy them from the file names) or delete the lines.")
+    return names
+
+
+def ignore_unpublished(config_path):
+    """Add the notes in docs/unpublished.txt to ignorePatterns in Quartz's copy of quartz.config.yaml
+    (build.sh, step 3), so that Quartz does not build them. Glob characters in a name are escaped."""
+    names = load_unpublished()
+    with open(config_path, encoding="utf-8") as f:
+        lines = f.read().split("\n")
+    at = next((i for i, l in enumerate(lines) if re.match(r"^\s*ignorePatterns:\s*$", l)), None)
+    if at is None:
+        sys.exit(f"{config_path}: no 'ignorePatterns:' list to add the unpublished notes to.")
+    nxt = lines[at + 1] if at + 1 < len(lines) else ""
+    indent = re.match(r"^(\s*)-", nxt).group(1) if re.match(r"^\s*-", nxt) else " " * (len(lines[at]) - len(lines[at].lstrip()) + 2)
+    pats = [re.sub(r"([\\*?\[\]{}()!+@])", r"\\\1", n) + ".md" for n in names]
+    lines[at + 1:at + 1] = [f"{indent}- {json.dumps(p, ensure_ascii=False)}" for p in pats]
+    with open(config_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+    print(f"Unpublished (docs/unpublished.txt): {len(names)} notes left out of the build.")
+
+
+UNPUB_LINK = re.compile(r'<a\b[^>]*\bdata-slug="([^"#]+)(?:#[^"]*)?"[^>]*>(.*?)</a>', re.S)
+
+
+def unlink_unpublished(page, slugs):
+    """A link to an unpublished note becomes its text, like an entry with no page in the sidebar."""
+    if not slugs:
+        return page, 0
+    n = 0
+
+    def sub(m):
+        nonlocal n
+        if m.group(1) not in slugs:
+            return m.group(0)
+        n += 1
+        return f'<span class="nw-unpublished" title="Not yet published">{m.group(2)}</span>'
+    return UNPUB_LINK.sub(sub, page), n
 
 # ── infobox fields: (frontmatter keys, label) in display order, per note type ───────────────────────
 FIELDS = {
@@ -141,9 +206,12 @@ def clean_heading(h):
     return re.sub(r"\s+", " ", h).strip(" —-")
 
 
-def parse_hub(linker):
-    """[{title, subs: [{title, entries: [(target, label)]}]}], plus the chronological target list."""
+def parse_hub(linker, unpublished=()):
+    """[{title, subs: [{title, entries: [(target, label)]}]}], plus the chronological target list.
+    Entries for unpublished notes are left out of both; so are notes missing from the chronology, so
+    that before / after links skip to the nearest event that has a page."""
     raw = linker.notes[HUB]["raw"]
+    unpublished = set(unpublished)
     sections, chrono, in_chrono = [], [], False
     for line in raw.split("\n"):
         if line.startswith("## "):
@@ -157,8 +225,10 @@ def parse_hub(linker):
                 continue
             target = m.group(1).strip()
             label = (m.group(2) or target).strip()
+            if linker.aliases.get(target) in unpublished:
+                continue
             sections[-1]["subs"][-1]["entries"].append((target, label))
-            if in_chrono:
+            if in_chrono and linker.slug(target):
                 chrono.append(target)
     for s in sections:
         s["subs"] = [x for x in s["subs"] if x["entries"]]
@@ -292,7 +362,7 @@ def sequence_html(chrono, idx, linker, depth):
 LEFT_OPEN = re.compile(r'<div class="left sidebar"[^>]*>')
 CENTER = '<div class="center">'
 ARTICLE_ANCHOR = '<div class="markdown-preview-view markdown-rendered">'
-NOTICE_RE = re.compile(r'<div class="nw-notice"[^>]*data-nabiwiki-notice[^>]*>.*?</div>', re.S)
+NOTICE_RE = re.compile(r'<div class="nw-notice[^"]*"[^>]*data-nabiwiki-notice[^>]*>.*?</div>', re.S)
 CRUMBS_RE = re.compile(r'<nav class="breadcrumb-container".*?</nav>', re.S)
 TITLE_RE = re.compile(r'(<h1 class="article-title"[^>]*>)(.*?)(</h1>)', re.S)
 BODY_H1_RE = re.compile(r'<h1 id="([^"]*)">(.*?)</h1>\s*', re.S)
@@ -359,10 +429,15 @@ def restructure(page, slug, sections, linker, depth):
 
 def main(public):
     linker = Linker(public)
-    sections, chrono = parse_hub(linker)
+    unpublished = load_unpublished()
+    built = [n for n in unpublished if f"{n}.md" in linker.slug_of_file]
+    if built:
+        sys.exit(f"Unpublished notes were built into the site (check build.sh, step 3): {', '.join(built)}")
+    unpub_slugs = {slugify(n) for n in unpublished}
+    sections, chrono = parse_hub(linker, unpublished)
     file_of_slug = {v: k for k, v in linker.slug_of_file.items()}
     chrono_slugs = [linker.slug(t) for t in chrono]
-    stats = {"sidebar": 0, "infobox": 0, "sequence": 0, "edit": 0}
+    stats = {"sidebar": 0, "infobox": 0, "sequence": 0, "edit": 0, "unlinked": 0}
     for root, _, files in os.walk(public):
         for name in files:
             if not name.endswith(".html"):
@@ -375,6 +450,9 @@ def main(public):
             if MARK in page or CENTER not in page:
                 continue
             slug = rel[:-5].replace(os.sep, "/")
+            # 0. links to unpublished notes become plain text
+            page, n = unlink_unpublished(page, unpub_slugs)
+            stats["unlinked"] += n
             # 1. sidebar: at the end of the left column, just before the centre column
             if LEFT_OPEN.search(page):
                 i = page.index(CENTER)
@@ -411,7 +489,8 @@ def main(public):
             with open(path, "w", encoding="utf-8") as f:
                 f.write(page)
     print(f"Navigation: sidebar on {stats['sidebar']} pages, infobox on {stats['infobox']}, "
-          f"chronology links on {stats['sequence']}, edit links on {stats['edit']}.")
+          f"chronology links on {stats['sequence']}, edit links on {stats['edit']}; "
+          f"{stats['unlinked']} links to {len(unpublished)} unpublished notes made plain text.")
     if not stats["sidebar"]:
         print("Warning: no sidebar was added — has the Quartz markup changed?")
 

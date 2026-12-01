@@ -20,6 +20,10 @@ Makes the published site findable by a reader who types plain English — "Abu B
    removed: on a case-insensitive host or file system such a redirect loops for ever.
 3. A check: every query under "expect" in site_search.json must match its note, and the search
    script must carry the folding patch. If not, this script exits non-zero and the build fails.
+   A query whose note is listed in docs/unpublished.txt is skipped (the note has no page).
+Notes in docs/unpublished.txt are not built, so they are absent from the index, and their names get
+no redirect: a name shared with a published note goes to that note, or to a disambiguation page that
+lists only published notes.
 
 Usage: python3 site_search.py [public_dir]      (default: public)
 """
@@ -35,6 +39,7 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from audit import load_notes, load_search_config, name_claims, note_aliases, slugify  # noqa: E402
+from site_nav import load_unpublished  # noqa: E402
 
 FOLD_MARK = "__nwTok"          # defined by section 5 of patch-quartz.mjs
 ARABIC = re.compile(r"[؀-ۿ]")
@@ -136,9 +141,12 @@ def rewrite_index(public, notes, cfg):
         for t in set(e.get("links", [])):
             if t in inbound and t != slug:
                 inbound[t] += 1
+    gone = {slugify(n) for n in load_unpublished()}
     out, lines = {}, {}
     for title, slug in sorted(slug_of.items(), key=lambda kv: (-inbound[kv[1]], kv[1])):
         e = dict(index[slug])
+        if gone and e.get("links"):                  # links to unpublished notes (docs/unpublished.txt)
+            e["links"] = [t for t in e["links"] if t not in gone]
         lines[title] = names_line(title, notes[title], cfg)
         e["otherNames"] = lines[title]               # indexed as the "names" field (patch-quartz.mjs, 5)
         out[slug] = e
@@ -250,7 +258,11 @@ def check(public, notes, cfg, lines):
     if not any(FOLD_MARK in open(p, encoding="utf-8", errors="replace").read() for p in scripts):
         problems.append("the search script does not carry the folding patch (patch-quartz.mjs, section 5): "
                         "plain spellings such as “Abu Bakr” will not match")
+    unpublished = set(load_unpublished())
     for query, title in cfg["expect"].items():
+        if title in unpublished:
+            print(f"  (expect: {query!r} skipped — [[{title}]] is in docs/unpublished.txt)")
+            continue
         if title not in notes or title not in lines:
             problems.append(f"expect: {query!r} → {title!r}, which is not a published note")
         elif not (matches(query, notes[title]["fm"].get("title", title)) or matches(query, lines[title])):

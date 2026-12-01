@@ -163,7 +163,12 @@ article h2 a[role="anchor"], article h3 a[role="anchor"] { color: var(--gray); }
   font-family: var(--sans); font-size: 13px; line-height: 1.5; color: var(--notice-text);
   .nw-notice-icon { flex: none; margin-top: 2px; }
   strong { font-weight: 600; }
+  a.nw-notice-link { color: inherit; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
 }
+/* site_notice.py's three states: not yet checked (the amber above, also the hub's notice), checked by AI
+   (neutral), spot-checked by a person (the accent tint) */
+.nw-notice.nw-notice-audited { background: var(--panel); border-color: var(--lightgray); color: var(--gray); }
+.nw-notice.nw-notice-checked { background: var(--highlight); border-color: var(--lightgray); color: var(--tertiary); }
 article > .markdown-rendered > .nw-notice, .markdown-rendered > .nw-notice:first-child { margin-bottom: 20px; }
 
 /* ───────────────────────── Article body ───────────────────────── */

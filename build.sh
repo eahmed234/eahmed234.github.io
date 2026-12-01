@@ -34,6 +34,9 @@ if [ -f "../quartz.config.yaml" ]; then
   echo "Applying custom quartz.config.yaml..."
   cp ../quartz.config.yaml quartz.config.yaml
 fi
+# 3a. Notes listed in docs/unpublished.txt stay in the vault but are not built: they are added to
+#     ignorePatterns in this copy of the config only (see site_nav.py, ignore_unpublished; docs/site.md).
+python3 -c 'import sys; sys.path.insert(0, ".."); import site_nav; site_nav.ignore_unpublished("quartz.config.yaml")'
 if [ -f "../custom.scss" ]; then
   echo "Applying custom styles (Noto Naskh Arabic & Noto Serif)..."
   cp ../custom.scss quartz/styles/custom.scss
@@ -54,10 +57,12 @@ npm run quartz -- build -d .. -o ../public
 mkdir -p ../public/static/fonts
 cp ../fonts/*.woff2 ../fonts/OFL.txt ../public/static/fonts/
 
-# 6. Mark every page whose note is still tagged `unverified` (see site_notice.py)
+# 6. A notice on every entry saying how far it has been checked (unverified / audited, from
+#    docs/queue-done.audit-note.txt / verified), and the page explaining them (see site_notice.py)
 python3 ../site_notice.py ../public
 
-# Contents sidebar, infoboxes and chronological links, built from the hub and frontmatter (see site_nav.py)
+# Contents sidebar, infoboxes and chronological links, built from the hub and frontmatter; links to
+# unpublished notes become plain text (see site_nav.py)
 python3 ../site_nav.py ../public
 
 # Search: other names and spellings in the index, redirects for them, disambiguation pages for shared

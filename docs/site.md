@@ -9,12 +9,15 @@ scripts or `site_search.json`. It is not needed for writing or rewriting notes; 
 Pushing to `main` runs `.github/workflows/deploy.yml`, which runs `build.sh`. `build.sh` begins with
 `python3 audit.py --no-content` under `set -e`: **a citation to a page that does not exist, an orphaned
 note, or a wrapped link fails the build, so nothing is deployed** and the live site stays as it was . It then fetches Quartz into `.quartz/` **at the commit pinned as `QUARTZ_REF` in `build.sh`**, copies in
-`quartz.config.yaml` and `custom.scss`, runs `patch-quartz.mjs` (folds IJMES diacritics and Arabic script
+`quartz.config.yaml` and `custom.scss`, adds the notes in `docs/unpublished.txt` to `ignorePatterns` in that copy
+(see **Unpublished notes**), runs `patch-quartz.mjs` (folds IJMES diacritics and Arabic script
 into ASCII URL slugs — without it the CDN produces redirect loops and 404s — and makes search fold
 diacritics; see **Search and names**), builds into `public/`, and
-runs `site_notice.py` over `public/` (every page whose note is tagged `unverified` — read from the note, since the tag list is no longer on the page — gets the slim "Not yet checked by a person" notice; the hub and start page get a site-wide version), then runs `site_nav.py` and `site_search.py` over `public/`, and copies `start-here.html` to `index.html`, so the short start page
+runs `site_notice.py` over `public/` (every entry gets a slim notice saying how far it has been checked — see **Verification notices**; the hub and start page get a site-wide version), then runs `site_nav.py` and `site_search.py` over `public/`, and copies `start-here.html` to `index.html`, so the short start page
 is the homepage and the hub stays at `/the-sirah`; then the workflow uploads `public/` as a GitHub Pages artifact and deploys it (Settings → Pages → Source must be "GitHub Actions"; the repo is `eahmed234/eahmed234.github.io`, so the site is served from the root). The notice lives only in the built HTML — notes are
-never edited for it — so it disappears from a page as soon as the user marks the note `verified`.
+never edited for it — so it changes on the next build when a note's tag or the audited list changes.
+The build runs locally without network access once `.quartz/` and its `node_modules` exist (`bash build.sh`,
+about two minutes; output in `public/`, which is git-ignored).
 **Site navigation is driven by the hub and frontmatter** (`site_nav.py`; Quartz's Explorer and
 Properties plugins are disabled in its favour). The left sidebar mirrors `The Sīrah.md` — its `##`
 sections, `###` subsections and the first wikilink of each bullet, in hub order — so reordering or
@@ -24,7 +27,52 @@ role tags (`badri`, `ansari`, `ghazwah`, …) as chips linking to tag pages. Eve
 *Chronological Master Index* get previous/next links in that order. Like the notice, all of this exists only
 in the built HTML.
 Anything that must not be published goes in `ignorePatterns` in `quartz.config.yaml` (`sources`,
-`review`, `audit.py`, the agent docs, …).
+`review`, `audit.py`, the agent docs, …) — except notes, which go in `docs/unpublished.txt` (below).
+
+## Verification notices
+
+`site_notice.py` gives each entry one of three notices, from the note's tag and one tracked list:
+
+| State | Condition | Notice |
+| --- | --- | --- |
+| not yet checked | tagged `unverified`, not in `docs/queue-done.audit-note.txt` | amber: "Not yet checked against the sources." |
+| audited | tagged `unverified`, listed in `docs/queue-done.audit-note.txt` (rewritten, then passed the blind audit) | neutral: "Checked by AI, not yet by a person." |
+| spot-checked | tagged `verified` (set by the owner only: a human checked a random sample of the batch's claims against the Arabic and the batch passed) | accent tint: "Spot-checked by a person." |
+
+A missing audited list counts as empty; if a note somehow carries both tags, `unverified` wins. A page whose
+note has neither tag (none today) gets no notice; the hub and start page keep the site-wide "Work in
+progress" notice. The wording is in `NOTICES` in `site_notice.py`, the colours in `custom.scss`
+(`.nw-notice-audited`, `.nw-notice-checked`). Every notice ends with a link to **`/how-entries-are-checked`**,
+a short page explaining the three states (and that the post-prophetic event entries are unpublished),
+which `site_notice.py` writes into `public/` at build time in the hub page's frame (`EXPLAINER_BODY`); it is
+not a note and makes no claim about the Sīrah. To see a state without changing a note, run the step on a
+copy of a built `public/` in a scratch directory:
+`python3 site_notice.py <copy> --audited <list> --notes <dir>`, where `<dir>` holds a copy of a note with
+its tag changed (its frontmatter is read in place of the vault's); then `site_nav.py` and `site_search.py`.
+
+## Unpublished notes
+
+`docs/unpublished.txt` lists notes that stay in the vault — unedited, and still linked from the hub, so
+`audit.py --no-content` is unaffected — but are not built. At present it holds the event notes of the hub's
+chronological section 5 (the era of the Rightly Guided Caliphs), out of scope until rewritten; biographies,
+groups, places and Qurʾān notes are never listed. Deleting a line republishes the note on the next build; a
+line naming no note fails the build. How it works:
+
+- **Build** — `build.sh` (step 3a) calls `site_nav.ignore_unpublished()`, which adds each name (glob
+  characters escaped) to `ignorePatterns` in `.quartz/quartz.config.yaml`, the copy only. Quartz then emits
+  no page, alias redirect, tag-page entry, RSS or sitemap entry for them. `site_nav.py` fails the build if
+  one was built anyway.
+- **Links** — a link to an unpublished note on any published page (hub, notes, start page) is turned into
+  its plain text (`<span class="nw-unpublished" title="Not yet published">`), the way the sidebar already
+  shows a hub entry that has no page. So the hub still lists the titles, without links. (Other unresolved
+  wikilinks in a note's body are left as Quartz renders them: links to pages that do not exist.)
+- **Sidebar and before/after** — `site_nav.py` leaves unpublished entries out of the Contents sidebar (a
+  sub-section left empty disappears) and out of the chronology, so before/after cards skip to the nearest
+  published event; infobox values naming one are plain text already.
+- **Search** — the notes are not in `contentIndex.json`; `site_search.py` also strips them from the index's
+  `links`, writes no redirect for their names (a name shared with a published note goes to that note or to
+  a disambiguation page listing only published notes), and skips an `expect` query whose note is
+  unpublished.
 
 ## Editing from the site
 

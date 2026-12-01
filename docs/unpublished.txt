@@ -1,0 +1,39 @@
+# Notes left out of the public site (nabiwiki). One note name per line, exactly as the file is named
+# (without .md); lines starting with # are comments.
+#
+# Why: the project covers the Prophet's ﷺ lifetime first (CLAUDE.md, "Scope"). The event notes on the
+# era after his death — the hub's chronological section 5, "The Era of the Rightly Guided Caliphs" —
+# are out of scope for now, are not in the rewrite queue, and are among the notes with the most
+# material not traced to the five sources. They are unpublished until they are rewritten.
+#
+# What it does: build.sh adds these notes to Quartz's ignorePatterns, so they get no page, no search
+# entry and no redirect; links to them on published pages become plain text, and the sidebar and the
+# before/after links skip them (site_nav.py; docs/site.md). The notes themselves stay in the vault,
+# unedited, and stay linked from the hub, so `audit.py --no-content` is unaffected.
+#
+# Only event notes are listed: biographies of Companions, groups, places and Qurʾān notes stay
+# published even where they reach past 11 AH.
+#
+# To republish a note, delete its line. A name that matches no note fails the build.
+
+# ── The Era of the Rightly Guided Caliphs & Early Caliphate (hub, chronological section 5) ──
+Khilāfat Abī Bakr al-Ṣiddīq
+Ḥurūb al-Riddah
+Jamʿ al-Qurʾān
+Khilāfat ʿUmar b. al-Khaṭṭāb
+Ghazwat al-Yarmūk
+Ghazwat al-Qādisiyyah
+Fatḥ Bayt al-Maqdis
+Khilāfat ʿUthmān b. ʿAffān
+Khilāfat ʿAlī b. Abī Ṭālib
+Waqʿat al-Jamal
+Waqʿat Ṣiffīn
+Waqʿat al-Nahrawān
+ʿĀm al-Jamāʿah
+Waqʿat Karbalāʾ
+
+# Considered and left published:
+#   Saqīfat Banī Sāʿidah — after the Prophet's ﷺ death, but the hub places it in section 4 with his
+#     death, its source is Subul al-Hudā (12:311–320), and it is queued for rewrite
+#     (docs/rewrite-order.txt).
+#   Sariyyat Usāmah b. Zayd — ordered by the Prophet ﷺ; completed after his death.
