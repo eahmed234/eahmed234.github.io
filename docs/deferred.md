@@ -1,0 +1,155 @@
+# Deferred points
+
+Points that a ledger, rewrite, verify or fix session could not settle from the page, and that did not need
+the owner: whichever way they were answered, the note would not be wrong, only possibly less complete. The
+note follows the cautious reading stated on each line (says less, keeps the qualifier, writes the name as
+printed, names no speaker). Nothing here awaits an answer, but anyone may reopen one, by settling it from
+the page or by raising it in `ledger/QUESTIONS.md` if the answer would change what a note asserts or recurs
+across notes.
+
+One `## <note name>` section per note (`## General` for points that recur); one line per point:
+
+```
+- <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
+```
+
+The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were moved here on 2026-12-01.
+
+## Maʾsāt Biʾr Maʿūnah
+
+- 2026-12-01 · backlog · S6.66.01 vs M677.03 (editor's note) — location of Biʾr Maʿūnah: *Subul* «موضع في بلاد هذيل بين مكة وعسفان», Muslim's editor «في أرض بني سليم، فيما بين مكة والمدينة»; two books differ; reading taken: both given, as a dispute.
+- 2026-12-01 · backlog · M677.07 vs M677.04–06 — qunūt «قبل الركوع» against «بعد الركوع», both from Anas in Muslim; reading taken: both reported.
+- 2026-12-01 · backlog · S6.58.19–20, S6.59.07–08 — the subject of «فاتبعوا أثره حتى وجدوا القوم» and who «الآخر» is in the dialogue are not stated; reading taken: no speaker named, the track-following clause omitted.
+
+## Ghazwat Dhī Amr
+
+- 2026-12-01 · backlog · S4.176.06 — «فأصابوا بالمدينة رجلا منهم بذي القصة»: «بالمدينة» does not fit Dhū al-Qiṣṣah (misprint?); reading taken: «بالمدينة» not rendered, the man placed at Dhū al-Qiṣṣah, as the page has it.
+
+## Dustūr al-Madīnah
+
+- 2026-12-01 · backlog · S3.384.07 — «فهؤلاء لم يثبت أحد منهم» (Ibn Ḥajar, on the leaders listed): "not one of them held firm" in what is not spelled out; reading taken: the clause omitted; only «فيحتمل أن يكونوا المراد» given.
+- 2026-12-01 · backlog · S3.384.01 — «المعنى: …» opens 3:384 without saying whose gloss it is (al-Ṣāliḥī's or Ibn Ḥajar's); reading taken: not used.
+- 2026-12-01 · backlog · S3.383.07 — the ḥadīth of the ten, «والشيخان»: al-Ṣāliḥī gives it to Aḥmad and the two Shaykhs, the editors' takhrīj (3:383 n. 1) names only Aḥmad and Ibn ʿAdī; not looked for in K/M; reading taken: no collector named.
+- 2026-12-01 · backlog · S3.384.09 — who calls al-Suhaylī's statement «أغرب», Ibn Ḥajar or al-Ṣāliḥī (Ibn Ḥajar's «قال الحافظ: كذا قال» follows); reading taken: "this is described as a strange statement", unattributed.
+
+## Ghazwat Safawān
+
+- 2026-12-01 · backlog · S4.16.02 — an ellipsis is printed between «ثلاثة عشر شهرا» and «من مهاجره»; the page does not say what is omitted; reading taken: "thirteen months from the hijrah".
+
+## Ghazwat al-ʿUshayrah
+
+- 2026-12-01 · backlog · S4.17.04–.12 — where the Ibn Isḥāq / Ibn Ḥazm quotation ends: «وقال ابن إسحاق وابن حزم وغيرهما: في جمادى الأولى، وحمل لواءه … واستخلف … وخرج في مائة وخمسين، ويقال في مائتين» runs on from the date into banner, deputy and numbers; reading taken: the date credited to them by name; banner, deputy and numbers as plain narrative.
+- 2026-12-01 · backlog · S4.17.13–.16 — where Abū ʿAmr's words end in «قال أبو عمرو: أخذ … على طريق ملل إلى العشيرة، فأقام … ووادع … ثم رجع إلى المدينة ولم يلق كيدا، قالوا: …»; reading taken: plain narrative, no attribution in the text (the name itself is the open General question in `ledger/QUESTIONS.md`).
+- 2026-12-01 · backlog · S4.17.17 — «قالوا»: who "they" are is not stated; reading taken: "It is said that…".
+
+## Ghazwat al-Suwayq
+
+- 2026-12-01 · backlog · S4.174.09 — «وقيل: إن أبا سفيان فعل ذلك»: what «ذلك» refers to (most likely the raid on al-ʿUrayḍ); reading taken: the report given in the source's words, not interpreted.
+
+## Ghazwat al-Abwāʾ
+
+- 2026-12-01 · backlog · S4.14.07 — «قال ابن إسحاق وابن سعد وأبو عمرو: جمع محشي بن عمرو الضمري»: «جمع» has no evident sense here; the sentence reads as a disagreement over who concluded the treaty but does not say so; reading taken: they "name Makhshī in this connection" and Ibn al-Kalbī gives ʿUmārah; no verb rendered.
+- 2026-12-01 · backlog · S4.14.02–.03, .09 — the print marks no end to «قال أبو عمرو: …» (does it cover banner and departure?) nor to the quotation before «ووادعهم على ألا يغزوا…»; reading taken: Abū ʿAmr named only for the stay in Madīnah; departure and treaty terms as plain narrative.
+
+## Kurz b. Jābir al-Fihrī
+
+- 2026-12-01 · backlog · I5.435.01–02 — whose words are «ثمانية فأسلموا … الحديث. وفيه: …», after al-Wāqidī's «قدم نفر من عرينة» (5:434); the page's «الحديث. وفيه» marks the second part as from the same ḥadīth, abridged; reading taken: given as the report from Yazīd b. Rūmān (via al-Wāqidī), as printed.
+- 2026-12-01 · backlog · I5.435.05 vs .07 — «هو وحبيش بن خالد» and then «وكذا وقع عند البخاري … حبيش بن الأشعر الخزاعي»; one man or two is not said; reading taken: both names as printed, the first linked to Ḥubaysh b. Khālid, the two not identified.
+
+## Sariyyat al-ʿUraniyyīn
+
+- 2026-12-01 · backlog · S6.120.01 — «يريد أنهم كحلوا بأميال قد أحميت…» opens 6:120 with no named subject, after al-Khaṭṭābī's «وقد يكون من المسمار» (6:119): al-Khaṭṭābī explaining *samr*, or another author explaining the report; reading taken: unattributed ("it is explained that…").
+- 2026-12-01 · backlog · S6.116.12 / .14 — «قال أنس كما عند ابن عمر»: printed "Ibn ʿUmar", perhaps for Muḥammad b. ʿUmar (see the ledger's `unsettled`); reading taken: Anas's words not attributed to either source.
+
+## Wafd Bahrāʾ
+
+- 2026-12-01 · backlog · S6.284.08, .14 — «أبو معبد»: the page never says Abū Maʿbad is al-Miqdād's kunyah (the guests say «يا أبا معبد», the Prophet ﷺ asks «ما فعل ضيف أبي معبد؟»); reading taken: the name as printed, not identified with al-Miqdād.
+- 2026-12-01 · backlog · S6.284.07, .11 — «مولاتي» unglossed: Ḍubāʿah calls Sidrah «سدرة مولاتي» and Sidrah calls Ḍubāʿah «مولاتي»; freedwoman or mistress; reading taken: "Ḍubāʿah's *mawlāh* Sidrah" (*mawlāh* untranslated, covers both).
+- 2026-12-01 · backlog · S6.284.13 — «فرددها عليهم»: subject not stated (al-Miqdād or the household); reading taken: "whenever it was set before them again", no subject.
+
+## Umayyah b. Khalaf
+
+- 2026-12-01 · backlog · S4.47.10 — «وكان هو الذي يعذب بلالا بمكة حتى يترك الإسلام»: ʿAbd al-Raḥmān's own words or an aside by Ibn Isḥāq/al-Ṣāliḥī; the page does not mark where the report ends; reading taken: unattributed.
+
+## ʿUmrat al-Qaḍāʾ
+
+- 2026-12-01 · backlog · S5.189.13 — «ويقال: عويف بن الأضبط», printed straight after al-Balādhurī's «استعمل أبا ذر»: al-Balādhurī's words or al-Ṣāliḥī's; reading taken: no speaker named.
+- 2026-12-01 · backlog · S5.191.10 — Ibn ʿAbbās: «قدم … مكة صبيحة الرابع من ذي الحجة», though the chapter opens (5:189) with the crescent of Dhū al-Qaʿdah; misprint? (the note's own return "in Dhū al-Ḥijjah", 5:195, is consistent with the print); reading taken: the date as printed, given to Ibn ʿAbbās.
+- 2026-12-01 · backlog · S5.195.14 — «وكان عدة المسلمين … ألفين»: Ibn Isḥāq's words or al-Ṣāliḥī's; reading taken: stated unattributed after Ibn Isḥāq's sentence.
+- 2026-12-01 · backlog · S5.195.16 — «يعني خيبر»: whose gloss (Ibn Hishām's, Abū ʿUbaydah's or al-Ṣāliḥī's); reading taken: "glossed there as Khaybar".
+
+## Bināʾ al-Masjid al-Nabawī
+
+- 2026-12-01 · backlog · S3.336.14 — «فمر بعثمان فقال: يا بن سمية، ما أعرفني بمن تعرض، ومعه جريدة، فقال: لتكفن أو لأعترضن بها وجهك»: who passes, who speaks and who holds the palm-rib is not marked (ʿAmmār / ʿUthmān b. Maẓʿūn); reading taken: the words given without naming speakers; only "ʿAmmār … passed ʿUthmān" stated.
+- 2026-12-01 · backlog · S3.338.04 — «ثم بالسعيد لبنة ونصف أخرى» against the gloss at 3:346 «السعد ثلث اللبنة والسعيد ربعها»; reading taken: as printed ("a brick and a half of another"), the gloss not used.
+- 2026-12-01 · backlog · S3.337.04–06 — Abū Yaʿlā's chain, «إلا أن التابعي لم يسمع عن عائشة»: the *tābiʿī* is unnamed; reading taken: stated as the page states it.
+
+## al-Muʾākhāh
+
+- 2026-12-01 · backlog · S3.368.14–15 — after «زاد شعبة بن التوأم: «ولكن تمسكوا بحلف الجاهلية» . انتهى.» a new quotation opens; the speaker of «وما يسرني أن لي حمر النعم وأني نقضت الحلف الذي كان في دار الندوة» (the Prophet ﷺ or a transmitter) and whether it is Shuʿbah's wording are not marked; reading taken: "the passage goes on", speaker unnamed.
+- 2026-12-01 · backlog · S3.363.09 — Ibn ʿUmar's report (ʿAlī left weeping) stands after the first fraternity's list and before «الثانية»; reading taken: placed under "before the Hijrah", as the page's order has it, with no date stated for it.
+- 2026-12-01 · backlog · S3.365.15–16 — «المنذر بن عمر المعنق ليموت» (Sunayd's list) and «المنذر بن عمرو» (al-Wāqidī's objection, same pair) on one page; «المعنق ليموت» unglossed; reading taken: the pair given only in the disputes section, as ʿAmr; «المعنق ليموت» left out.
+- 2026-12-01 · backlog · S3.369.10 — «[وبذلك يجتمع الحديثان…]» stands in square brackets inside the matn; reading taken: not used as a claim.
+
+## Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr
+
+- 2026-12-01 · backlog · S6.11.15 — «وقال ﷺ فيما ذكره محمد بن عمر عن مجدي أيضا: «[إنه- ما] علمت- ميمون النقيبة مبارك الأمر» أو قال: «رشيد الأمر»»: whether «عن مجدي» is "from" or "about" Majdī, and whether «ميمون» is a misprint for «مأمون» (the form glossed at 6:12); reading taken: attributed to Muḥammad b. ʿUmar as cited; the 6:12 gloss not attached to the printed word; the bracketed words left out of the quotation.
+- 2026-12-01 · backlog · S6.11.01 vs S6.11.02 — the heading says thirty men "of the Muhājirūn and the Anṣār"; Ibn Saʿd says all were Muhājirūn; reading taken: both given.
+
+## Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh
+
+- 2026-12-01 · backlog · S6.13.03 — «فخرج فلقي أبا سفيان بن حرب، في أناس من أصحابه على ماء…»: whether «أناس من أصحابه» go with ʿUbaydah or Abū Sufyān; reading taken: the companions left out.
+- 2026-12-01 · backlog · S6.13.06 — «قال محمد بن عمر: … وهو الثبت عندنا»: where Muḥammad b. ʿUmar's words end is not marked; reading taken: only "the sound view with him" attributed to him.
+
+## Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār
+
+- 2026-12-01 · backlog · S6.15.08 — «حتى صبحوا صبح خمس الخزاز من الجحفة»: "the morning of the fifth" or "after five nights"; the unit is not stated; reading taken: "at the morning of five", no unit.
+- 2026-12-01 · backlog · S6.15.06 — «يعترض عيرا لقريش تمر بهم»: subject of «يعترض» (Saʿd or the party) not stated; reading taken: "intercepting a caravan of Quraysh passing them", no subject.
+- 2026-12-01 · backlog · S6.15.11 — «هذه السرايا جميعها»: the sarāyā are not listed on this page; whether this one is among them; reading taken: "these sarāyā", without saying this sarīyah is one.
+
+## Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah
+
+- 2026-12-01 · backlog · S6.16.05 — «فوافيت الصبح وعلي قوسي وسيفي»: the first-person narrator is not named; the chapter opens «دعاه رسول الله ﷺ» with the heading's ʿAbdullāh b. Jaḥsh as the only antecedent, and the narrator is the one told «قد استعملتك على هؤلاء النفر»; reading taken: "ʿAbdullāh", as the chapter's subject.
+- 2026-12-01 · backlog · S6.16.10 / S6.17.22 — «واقد بن عبد الله الليثي» (6:16) against «واقد بن عبد الله [التميمي]» (6:17; al-Tamīmī also at *al-Iṣābah* 6:465); reading taken: the roster without a nisbah; the shooter "al-Tamīmī" (6:17 and *al-Iṣābah*).
+- 2026-12-01 · backlog · S6.18.06 — «زر [بن جيش]» (6:18) against «زر [بن حبيش]» (6:17; also «زر بن حبيش» unbracketed at 4:16); reading taken: Zirr b. Ḥubaysh.
+- 2026-12-01 · backlog · S6.18.12 — «فقال: «من يرد عليهم من المسلمين ممن كان بمكة، إنما أصابوا ما أصابوا في شعبان»؟»: speaker not named, and the clause dates it to Shaʿbān; reading taken: the sentence not used.
+- 2026-12-01 · backlog · S6.17.17 — «قوم عمار» (vowelled «عمار» at 6:20, unglossed): meaning unclear; reading taken: left untranslated, "a people of ʿUmmār".
+- 2026-12-01 · backlog · I2.95.03 — «وقال: أنا الذي أسرت الحكم … ببئر معونة» (*al-Iṣābah* 2:95): where Miqdād's words end and the author resumes; reading taken: only the martyrdom at Biʾr Maʿūnah used, resting also on *Subul* 6:19.
+
+## Ghazwat Banī Qaynuqāʿ
+
+- 2026-12-01 · backlog · S4.181.12 — «أعرب الحاكم» (perhaps «أغرب»); reading taken: "Al-Ḥākim stated", as printed.
+- 2026-12-01 · backlog · S4.181.13 — «ولم يوافق على ذلك» after al-Ḥākim's statement: subject not named (al-Ṣāliḥī or the authority he quotes); reading taken: "this was not agreed to", no subject.
+- 2026-12-01 · backlog · S4.180.41 — «فخرجوا بعد ثلاث»: days or nights not stated; reading taken: "after three", as printed.
+- 2026-12-01 · backlog · S4.180.50 — «وأخرى فضة»: whether «فضة» names the second coat of mail or describes it; reading taken: "another of *fiḍḍah*", untranslated.
+
+## Taḥwīl al-Qiblah
+
+- 2026-12-01 · backlog · S3.373.03 — «لفق من شهر القدوم وشهر التحويل وشهرا» (al-Ḥāfiẓ): "and a month" — one month, or a misprint for the months between; reading taken: "the month of arrival, the month of the turning and a month", as printed.
+- 2026-12-01 · backlog · S3.373.09 — «ولا يستقيم أن يكون ذلك في شعبان إلا بإلغاء شهري القدوم والتحويل»: speaker not named (al-Ṣāliḥī, or al-Ḥāfiẓ continuing); reading taken: stated unattributed, footnoted to 3:373.
+- 2026-12-01 · backlog · S3.373.01 — the page opens mid-sentence («وقال ابن عباس» ends 3:372); whether "Ibn Jarīr" in the list is a source for sixteen months or a collector beside ʿAbd b. Ḥumayd; reading taken: "Ibn ʿAbbās also, with al-Zuhrī, Saʿīd b. al-Musayyab, Qatādah and others, gave sixteen".
+- 2026-12-01 · backlog · S3.371.20 — «ستة أو سبعة عشر شهرا» printed "six or seventeen" for «ستة عشر»; reading taken: not used; the note cites K 399 and K 4486 for "sixteen or seventeen".
+- 2026-12-01 · backlog · S3.373.18 — «والأول أصح … وقد صححه الحاكم»: which view is "the first", and whether «صححه» refers to the view or the ḥadīth; reading taken: "the first of the two views … al-Ḥākim and others have declared it sound".
+
+## Ghazwat Banī Sulaym
+
+- 2026-12-01 · backlog · S4.172.02 — «قال ابن إسحاق، وأبو عمر، وابن حزم، وغيرهم: بلغه …» opens the narrative with no marked end to the attribution; reading taken: the narrative stated as fact, footnoted to 4:172.
+- 2026-12-01 · backlog · S4.172.09 — «واستقبلهم رسول الله … في بطن الوادي»: whether «هم» is the party sent along the upper valley or the people of Sulaym; reading taken: "met them", as printed.
+- 2026-12-01 · backlog · S4.172.38 / S4.172.42 — Ibn Isḥāq «في شوال سنة اثنتين» and «في شهر المحرم سنة ثلاث»: the page does not name the expedition for either date; reading taken: given as Ibn Isḥāq's dates, expedition not named.
+- 2026-12-01 · backlog · S4.172.43 vs S4.172.37 — Ibn Saʿd's Banī Sulaym at twenty-seven months (6 Jumādā al-Ūlā) beside Qarqarat al-Kudr at twenty-three months: same expedition or two; reading taken: both reported, no identification.
+- 2026-12-01 · backlog · S4.172.30 — «فرق في العيون بين هذه الغزوة وغزوة قرقرة الكدر», while the heading treats Banī Sulaym at al-Kudr and Qarqarat al-Kudr as one (S4.172.01); reading taken: both stated as printed.
+- 2026-12-01 · backlog · S4.172.39 / S4.172.41 — Ibn Saʿd's Ghaṭafān expedition on the 12th and (apparently) the 18th of Rabīʿ al-Awwal; reading taken: not used.
+
+## Sariyyat al-Rajīʿ
+
+- 2026-12-01 · backlog · S6.40.01 — the page opens «قال نقلا عن شيوخه:» with no named speaker; where the quotation (S6.40.01–12) ends is not fixed; reading taken: stated as the narrative, no transmitter named.
+- 2026-12-01 · backlog · S6.45.02 — «وصوابه أبو ميسرة كما عند ابن إسحاق»: whether the correction is Abū ʿUmar's, al-Ṣāliḥī's or Ibn Ḥajar's; reading taken: "the correct name is given as Abū Maysarah", no author named.
+- 2026-12-01 · backlog · S6.42.15 — «كان ابن أخته لا ابن أخيه عقبة بن الحارث…»: whose sister's son (Ḥujayr's?), and whether ʿUqbah is the buyer or the one bought for; reading taken: Ibn Hishām's words given as printed.
+- 2026-12-01 · backlog · S6.43.14 vs S6.53.07 — the Ḥāfiẓ says the boy who crept to Khubayb is not the one who brought the iron; the gharīb says the one who crept is Abū Ḥusayn, who (S6.43.06) brought the iron; reading taken: both stated, the reconciliation attributed to Ibn Ḥajar; the gharīb not used.
+- 2026-12-01 · backlog · S6.45.10 — «وروى الإمام أحمد بن عمرو بن أمية رضي الله تعالى عنه أن رسول الله ﷺ بعثه وحده عينا … قال: «فجئت…»»: «بن» for «عن»; the page itself makes ʿAmr b. Umayyah the Companion narrating («رضي الله عنه», «بعثه», «فجئت»); reading taken: "Imām Aḥmad (from ʿAmr b. Umayyah)".
+- 2026-12-01 · backlog · S6.41.12–15 vs S6.41.16–17 — how the three came down, and where ʿAbdullāh b. Ṭāriq was killed (Ṣaḥīḥ: after refusing; Ibn Isḥāq: at al-Ẓahrān); the author does not reconcile; reading taken: both told, as two accounts.
+
+## Ghazwat Badr al-Mawʿid
+
+- 2026-12-01 · backlog · S4.338.17–19 — where Ṣafwān's speech ends: «وأخذوا في الكيد والنفقة في قتال رسول الله ﷺ … ولم يقبل من أحد منهم أقل من أوقية لغزو الخندق»; the shift to the third person and «رسول الله ﷺ» in a mushrik's mouth mark it as narrative; reading taken: narrative of what Quraysh did, not Ṣafwān's speech.
+- 2026-12-01 · backlog · S4.338.15 vs S4.337.19 — Maʿbad's count «وأنهم ألفان» against «ألف وخمسمائة»: misprint or a different count; reading taken: both given, the two thousand as Maʿbad's report.

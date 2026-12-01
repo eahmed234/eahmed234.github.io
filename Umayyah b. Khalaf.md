@@ -6,7 +6,6 @@ tags:
   - person
   - antagonist
   - slain_at_badr
-  - 2-ah
   - unverified
 death: "Slain at [[Ghazwat Badr al-Kubrā]]"
 primary_source: "[[Subul al-Hudā war-Rashād]] 4:46–47; 4:15; [[al-Bukhārī|Ṣaḥīḥ al-Bukhārī]] nos. 3950, 2301"

@@ -13,7 +13,6 @@ tags:
   - sariyyah
   - ubaydah-b-al-harith
   - sad-b-abi-waqqas
-  - 1-ah
   - unverified
 date_hijri: "Shawwāl of the first year (some place it in the second year, at al-Abwāʾ)"
 location: "Aḥyāʾ, a water of Baṭn Rābigh"

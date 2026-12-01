@@ -9,7 +9,6 @@ tags:
   - event
   - prayer
   - quran
-  - 2-ah
   - unverified
 date_hijri: "Middle of Rajab, 2 AH (al-Ḥāfiẓ's sound view, held by the majority); Shaʿbān (Muḥammad b. Ḥabīb); Jumādā al-Ākhirah (Mūsā b. ʿUqbah)"
 locations:

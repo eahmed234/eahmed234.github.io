@@ -4,7 +4,6 @@ arabic: موادعة النبي ﷺ لليهود وكتابه بين المها�
 aliases:
   - The Constitution of Medina
   - The Charter of Medina
-  - Ṣaḥīfat al-Madīnah
   - Muwādaʿat al-Yahūd
 type: event
 tags:
@@ -12,10 +11,8 @@ tags:
   - document
   - constitution
   - medina
-  - 1-ah
   - unverified
 date_hijri: "Before the permission to fight and the taking of the jizyah (the year is not given)"
-location: "[[al-Madīnah al-Munawwarah]]"
 author: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
 parties:
   - "The believers and Muslims of [[Quraysh]] and Yathrib, and those who follow them ([[al-Muhājirūn]], [[al-Anṣār]])"

@@ -10,7 +10,6 @@ tags:
   - ghazwah
   - resolve
   - deterrence
-  - 3-ah
   - unverified
 date_hijri: "Sunday morning, 16 Shawwāl (Ibn Saʿd: 8 Shawwāl)"
 location: "[[Ḥamrāʾ al-Asad]], eight miles from Madinah"

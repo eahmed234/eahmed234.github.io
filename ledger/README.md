@@ -13,7 +13,9 @@ papers, not notes: they carry no `unverified` tag and are not linked from the hu
 (`S` Subul al-Hudā, `I` al-Iṣābah, `B` al-Bidāyah, `K` al-Bukhārī, `M` Muslim).
 
 The header gives the pages read (to the last line of the chapter), the notes it feeds, and anything the
-reader could not settle. Then one entry per claim, in the order of the page.
+reader could not settle (`unsettled:`; each such point is also logged in `docs/deferred.md`, with the
+cautious reading taken, instead of being put to the owner). Then one entry per claim, in the order of the
+page. Rulings already made, in `ledger/GLOSSARY.md` and `ledger/QUESTIONS.md`, are binding.
 
 ## Entry
 

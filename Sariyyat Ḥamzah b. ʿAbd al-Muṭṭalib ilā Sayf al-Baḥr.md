@@ -4,14 +4,11 @@ arabic: سرية حمزة بن عبد المطلب إلى سيف البحر
 aliases:
   - Expedition of Hamzah to the Seashore
   - Sariyyat Sayf al-Bahr
-  - The First Banner in Islam
-  - سرية سيف البحر الأولى
 type: event
 tags:
   - event
   - sariyyah
   - hamzah-b-abd-al-muttalib
-  - 1-ah
   - unverified
 date_hijri: "Ramaḍān, at the head of seven months from the Hijrah (al-Madāʾinī: Rabīʿ al-Awwal of year two; Abū ʿAmr: after Rabīʿ al-Ākhir)"
 location: "Sayf al-Baḥr, on the side of al-ʿĪṣ, in the land of Juhaynah"

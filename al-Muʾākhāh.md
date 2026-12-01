@@ -10,7 +10,6 @@ tags:
   - event
   - medina
   - brotherhood
-  - 1-ah
   - unverified
 date_hijri: "Disputed: three, five or nine months after the Hijrah, a year after it, while the mosque was being built, or at Badr"
 location: "The house of [[Anas b. Mālik]] in [[al-Madīnah al-Munawwarah]]; according to another report, the mosque"

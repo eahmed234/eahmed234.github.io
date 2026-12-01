@@ -2,9 +2,6 @@
 title: Ghazwat Badr al-Mawʿid
 arabic: غزوة بدر الموعد
 aliases:
-  - Ghazwat Badr al-Sughra
-  - Badr al-Thaniyah
-  - Badr al-Akhirah
   - Badr al-Maw'id
   - Rendezvous of Badr
 type: event
@@ -12,7 +9,6 @@ tags:
   - event
   - ghazwah
   - badr
-  - 4-ah
   - unverified
 date_hijri: "Shaʿbān 4 AH (Ibn Isḥāq); beginning of Dhū al-Qaʿdah (al-Wāqidī; 4 AH as Ibn Kathīr glosses it)"
 location: "[[Badr]]"

@@ -4,7 +4,6 @@ arabic: سرية المنذر بن عمرو إلى بئر معونة (سرية �
 aliases:
   - Tragedy of Bir Ma'una
   - Sariyyat al-Qurrāʾ
-  - The Slaying of the Reciters
   - Expedition of al-Mundhir b. ʿAmr
 type: event
 tags:

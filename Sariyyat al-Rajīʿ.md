@@ -3,9 +3,6 @@ title: Sariyyat al-Rajīʿ
 arabic: سرية الرجيع
 aliases:
   - Expedition of al-Raji
-  - Day of al-Raji
-  - Yawm al-Raji
-  - سرية عاصم بن ثابت
 type: event
 tags:
   - event

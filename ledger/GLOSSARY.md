@@ -18,9 +18,16 @@ a `- note:` and lists it under `unsettled:`; it is corrected only by a ruling re
 | Printed | Where | Ruling |
 | --- | --- | --- |
 | أبو عمرو (beside Ibn Ḥazm / Ibn Hishām) | *Subul* 4:15, 4:17 — elsewhere «أبو عمر» (4:176) | *awaiting the user's ruling*; until then write "Abū ʿAmr", as printed |
+| الخزاز (text and gloss, *zāy*) | *Subul* 6:15 — the author's list of chapters at 1:16 has «سرية سعد بن أبي وقاص إلى الخرار» | the user's ruling: write **al-Kharrār** in notes and in ledger English; snippets keep the print. The note footnotes the first mention with both pages (1:16; 6:15). |
 
 ## Tags
 
 | Question | Ruling |
 | --- | --- |
-| Hijrī-year tag (`2-ah`) when the page gives only "N months from his hijrah" | *awaiting the user's ruling*; until then keep an existing tag, add none |
+| Hijrī-year tag (`1-ah`, `2-ah` …) | The user's ruling. A note carries a year tag only when (a) a page it cites states the year, or (b) the page dates the event by a count of months from the hijrah and/or a named month and nothing the note reports puts it in another year. For (b) the year is arithmetic: the count starts at Rabīʿ al-Awwal of year 1 as month 1, so "at the head of N months" is year 1 for N 1–10, year 2 for 11–22, year 3 for 23–34, and so on; a named month must agree with the count, or no tag. No tag when the note reports views that fall in different years, or when the page gives only a relative date ("after Uḥud"). |
+
+## Aliases
+
+| Question | Ruling |
+| --- | --- |
+| Which aliases need a source | The user's ruling. Spelling variants (plain-ASCII or other transliterations of the note's own name) and plain English renderings of that name are search aids and need none. A substantively different name is a claim that the thing is called that: it stays only if a page the note cites gives that name, and the body then says so with a footnote. Before removing one, check `site_search.json`. |

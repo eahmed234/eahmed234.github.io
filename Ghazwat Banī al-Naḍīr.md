@@ -12,7 +12,6 @@ tags:
   - nadir
   - fai
   - exile
-  - 4-ah
   - unverified
 duration: "Fifteen days (Muḥammad b. ʿUmar, Ibn Saʿd, al-Balādhurī, Abū Maʿshar, Ibn Ḥibbān); six nights (Ibn Isḥāq); close to twenty nights (Sulaymān al-Taymī); twenty-three nights (Ibn al-Kalāʿ); twenty-five (ʿĀʾishah)"
 commanders_muslim: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"

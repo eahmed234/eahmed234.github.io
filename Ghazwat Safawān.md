@@ -5,7 +5,6 @@ aliases:
   - Ghazwat Badr al-Ula
   - Badr al-Ula
   - The First Badr
-  - Pursuit of Kurz b. Jabir
 type: event
 tags:
   - event

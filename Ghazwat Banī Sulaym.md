@@ -11,7 +11,6 @@ tags:
   - ghazwah
   - sulaym
   - ghatafan
-  - 2-ah
   - unverified
 location: "al-Kudr (Qarqarat al-Kudr)"
 commanders_muslim:
