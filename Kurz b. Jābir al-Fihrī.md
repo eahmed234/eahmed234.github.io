@@ -20,7 +20,7 @@ primary_source: "*al-Iṣābah*, no. 7409 (5:434–435); *Subul al-Hudā*, 4:16"
 ---
 
 # Kurz b. Jābir al-Fihrī (كرز بن جابر الفهري) ﵁
-*A chief of the polytheists who raided the pasturing animals of Madīnah and later became Muslim; commander of the horsemen sent after the ʿUraniyyūn; killed on the day of the Conquest of Makkah*[^i5.435]
+*A chief of the polytheists who raided the pasturing animals of Madīnah and later became Muslim; commander of the horsemen sent after the ʿUraniyyūn; killed on the day of the Conquest of Makkah*[^i5.434][^i5.435]
 
 Kurz b. Jābir al-Qurashī al-Fihrī was one of the chiefs of the polytheists before he became Muslim. He raided the pasturing animals of Madīnah, and the Prophet ﷺ went out after him as far as Safawān; he then became Muslim, and the Prophet ﷺ appointed him commander over twenty horsemen sent after the men of ʿUraynah. He was killed on the day of the Conquest of Makkah.[^i5.434][^i5.435]
 

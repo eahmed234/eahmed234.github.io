@@ -44,7 +44,7 @@ They divided the spoils at Ṣirār, three miles from Madinah. The camels were f
 The Messenger of Allāh ﷺ was absent fifteen nights. He remained in Madinah in Shawwāl and Dhū al-Qaʿdah, and in that stay he ransomed most of the prisoners of Quraysh.[^s4.172]
 
 ## Names and disputes
-Al-Kudr is also called Qarārat al-Kudr. *Al-qarqarah* is a smooth land; *al-kudr* is a bird with a dusky tint in its colours, and the place became known by it, meaning that it is the resting-place of these birds.[^s4.173]
+Qarqarat al-Kudr is also called Qarārat al-Kudr. *Al-qarqarah* is a smooth land; *al-kudr* is a bird with a dusky tint in its colours, and the place became known by it, meaning that it is the resting-place of these birds.[^s4.173]
 
 The date is reported differently. Ibn Saʿd places the expedition in the middle of Muḥarram, at the head of twenty-three months; he also gives an expedition of Banī Sulaym on the sixth of Jumādā al-Ūlā at the head of twenty-seven months. Ibn Isḥāq is reported as saying Shawwāl of the second year and Muḥarram of the third year, without the expedition being named for either date.[^s4.172]
 

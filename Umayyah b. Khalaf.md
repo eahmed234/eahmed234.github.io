@@ -15,13 +15,13 @@ primary_source: "[[Subul al-Hudā war-Rashād]] 4:46–47; 4:15; [[al-Bukhārī|
 # Umayyah b. Khalaf (أمية بن خلف) ☠
 *Abū Ṣafwān — friend of Saʿd b. Muʿādh and of ʿAbd al-Raḥmān b. ʿAwf, slain at Badr*
 
-Umayyah b. Khalaf, whom his wife and Abū Jahl address as Abū Ṣafwān, was a man of Makkah whom Abū Jahl calls "the master of the valley".[^s4.46] He was a friend of [[Saʿd b. Muʿādh]] ﵁ and of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, and he is the man whom, by Saʿd's report, the Prophet ﷺ foretold would be killed. He went out to Badr, and Allāh killed him there.[^bukh3950]
+Umayyah b. Khalaf, whom his wife and Abū Jahl address as Abū Ṣafwān, was a man of Makkah whom Abū Jahl calls "the master of the valley".[^s4.46] He was a friend of [[Saʿd b. Muʿādh]] ﵁[^bukh3950] and of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁,[^s4.47] and he is the man whom, by Saʿd's report, the Prophet ﷺ foretold would be killed. He went out to Badr, and Allāh killed him there.[^bukh3950]
 
 ## Saʿd b. Muʿādh and the warning
 
 Saʿd and Umayyah were friends: when Umayyah passed through Madinah he stopped at Saʿd's, and when Saʿd passed through Makkah he stayed with Umayyah. After the Messenger of Allāh ﷺ came to Madinah, Saʿd went to Makkah for ʿumrah and stayed with Umayyah, asking him to find an hour of seclusion so that he could circle the House. Umayyah took him out near midday, and Abū Jahl met them and asked who was with him. Told that it was Saʿd, he said that he saw him circling at Makkah in safety when they had sheltered the *ṣubāh* and claimed that they would help and support them, and that but for Abū Ṣafwān's company Saʿd would not have gone home safe. Saʿd raised his voice and answered that if Abū Jahl stopped him he would stop something harder for him, Abū Jahl's road to Madinah.[^s4.46] Umayyah told him not to raise his voice at Abū al-Ḥakam, the master of the people of the valley.[^bukh3950]
 
-Saʿd said: "Leave us, Umayyah. By Allāh, I heard the Messenger of Allāh ﷺ say: 'They are your killers.'" Umayyah asked: "At Makkah?" and Saʿd said that he did not know. Umayyah was greatly terrified.[^bukh3950] In another wording the Prophet's words are «إنه قاتلك» ("he is your killer"); after either, Umayyah asked "Me?", was told yes, and then asked whether at Makkah.[^s4.46] He said: "By Allāh, Muḥammad does not lie when he speaks."[^s4.46]
+Saʿd said: "Leave us, Umayyah. By Allāh, I heard the Messenger of Allāh ﷺ say: 'They are your killers.'" Umayyah asked: "At Makkah?" and Saʿd said that he did not know. Umayyah was greatly terrified.[^bukh3950] In another wording the Prophet's words are «إنه قاتلك» ("he is your killer"), and Umayyah asked "Me?", was told yes, and then asked whether at Makkah.[^s4.46] He said: "By Allāh, Muḥammad does not lie when he speaks."[^s4.46]
 
 Back with his family he told Umm Ṣafwān what Saʿd had said, that Muḥammad had told them that they were his killers, and swore that he would not leave Makkah.[^bukh3950]
 

@@ -14,7 +14,7 @@ tags:
   - badr
   - 4-ah
   - unverified
-date_hijri: "Shaʿbān 4 AH (Ibn Isḥāq); beginning of Dhū al-Qaʿdah 4 AH (al-Wāqidī)"
+date_hijri: "Shaʿbān 4 AH (Ibn Isḥāq); beginning of Dhū al-Qaʿdah (al-Wāqidī; 4 AH as Ibn Kathīr glosses it)"
 location: "[[Badr]]"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
@@ -63,7 +63,7 @@ After the season had ended, Maʿbad b. Abī Maʿbad al-Khuzāʿī went quickly t
 
 **The deputy.** Ibn Isḥāq says the Prophet ﷺ left ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Salūl over Madinah; Muḥammad b. ʿUmar says ʿAbdullāh b. Rawāḥah.[^s4.337]
 
-**The date.** Al-Wāqidī says the Messenger of Allāh ﷺ went out at the beginning of Dhū al-Qaʿdah of the year four. Ibn Kathīr, quoted in *Subul al-Hudā*, holds that Ibn Isḥāq's view is correct, that it was in Shaʿbān of that year. Mūsā b. ʿUqbah agrees on Shaʿbān but says year three; Ibn Kathīr calls this an error, since the appointment was made at Uḥud, and Uḥud was in Shawwāl of year three.[^s4.339]
+**The date.** Al-Wāqidī says the Messenger of Allāh ﷺ went out at the beginning of Dhū al-Qaʿdah. Ibn Kathīr, quoted in *Subul al-Hudā*, takes this to mean the year four and holds that Ibn Isḥāq's view is correct, that it was in Shaʿbān of that year. Mūsā b. ʿUqbah agrees on Shaʿbān but says year three; Ibn Kathīr calls this an error, since the appointment was made at Uḥud, and Uḥud was in Shawwāl of year three.[^s4.339]
 
 **Numbers.** The Muslims are given as fifteen hundred at the departure;[^s4.337] Maʿbad's report to Makkah put them at two thousand.[^s4.338]
 

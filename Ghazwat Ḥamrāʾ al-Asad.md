@@ -17,7 +17,7 @@ location: "[[Ḥamrāʾ al-Asad]], eight miles from Madinah"
 commanders_muslim: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
 standard_bearer: "[[ʿAlī b. Abī Ṭālib]] (it is said: [[Abū Bakr al-Ṣiddīq]])"
 deputy_in_medina: "[[ʿAbdullāh b. Umm Maktūm]]"
-commanders_enemy: "[[Abū Sufyān b. Ḥarb]]; [[Ṣafwān b. Umayyah]]"
+commanders_enemy: "[[Abū Sufyān b. Ḥarb]]"
 forces_muslim: "Those who had been present at Uḥud, and Jābir b. ʿAbdillāh"
 casualties_muslim: "Salīṭ and Nuʿmān, sons of Sufyān b. Ṭalq"
 casualties_enemy: "Muʿāwiyah b. al-Mughīrah b. Abī al-ʿĀṣ and Abū ʿAzzah al-Jumaḥī, killed after being seized"
@@ -29,7 +29,7 @@ primary_source: "*Subul al-Hudā*, 4:308–316"
 # Ghazwat Ḥamrāʾ al-Asad (غزوة حمراء الأسد)
 *The expedition to Ḥamrāʾ al-Asad, in pursuit of Quraysh after Uḥud*
 
-The **Ghazwat Ḥamrāʾ al-Asad** was the expedition on which the Prophet ﷺ led out those who had fought at [[Ghazwat Uḥud]] in pursuit of Abū Sufyān and the polytheists. Ḥamrāʾ al-Asad lies eight miles from Madinah, on the left of the road for one heading to Dhū al-Ḥulayfah.[^s4.313] He went out on the morning of Sunday, the day after he had returned from Uḥud.[^s4.308] He stayed there on Monday, Tuesday and Wednesday and then went back.[^s4.312]
+The **Ghazwat Ḥamrāʾ al-Asad** was the expedition on which the Prophet ﷺ led out those who had fought at [[Ghazwat Uḥud]] in pursuit of Abū Sufyān and the polytheists.[^s4.308] Ḥamrāʾ al-Asad lies eight miles from Madinah, on the left of the road for one heading to Dhū al-Ḥulayfah.[^s4.313] He went out on the morning of Sunday, the day after he had returned from Uḥud.[^s4.308] He stayed there on Monday, Tuesday and Wednesday and then went back.[^s4.312]
 
 ## The call to arms
 
@@ -59,7 +59,7 @@ Maʿbad b. Abī Maʿbad al-Khuzāʿī, then a polytheist, met the Prophet ﷺ. K
 
 ## Maʿbad and Abū Sufyān
 
-Maʿbad went on, while the Prophet ﷺ was at Ḥamrāʾ al-Asad, until he came to Abū Sufyān b. Ḥarb and those with him at al-Rawḥāʾ, who had resolved to return to the Messenger of Allāh ﷺ, saying that they had struck his best Companions, their leaders and nobles, and should return before wiping them out, to charge the remnant and finish with them. Seeing Maʿbad, Abū Sufyān said that he had the news and asked what was behind him. Maʿbad said that he had left Muḥammad and his Companions gone out seeking them with a host the like of which he had never seen, burning against them; that those who had stayed behind from him the day before, of the Aws and Khazraj, had gathered with him and pledged not to return until they overtook Quraysh and took vengeance; that they were intensely angry for their people and regretted what they had done. Abū Sufyān said, "Woe to you! What are you saying!" Maʿbad answered that he did not think they would set out before they saw the forelocks of the horses. Abū Sufyān said they had resolved to charge them and wipe out their remnant; Maʿbad said, "Then I forbid you that," and added that what he had seen had moved him to compose lines of verse about them.[^s4.311]
+Maʿbad went on, while the Prophet ﷺ was at Ḥamrāʾ al-Asad, until he came to Abū Sufyān b. Ḥarb and those with him at al-Rawḥāʾ, who had resolved to return to the Messenger of Allāh ﷺ, saying that they had struck his best Companions, their leaders and nobles, and were now going back before wiping them out; they would charge the remnant and finish with them. Seeing Maʿbad, Abū Sufyān said that he had the news and asked what was behind him. Maʿbad said that he had left Muḥammad and his Companions gone out seeking them with a host the like of which he had never seen, burning against them; that those who had stayed behind from him the day before, of the Aws and Khazraj, had gathered with him and pledged not to return until they overtook Quraysh and took vengeance; that they were intensely angry for their people and regretted what they had done. Abū Sufyān said, "Woe to you! What are you saying!" Maʿbad answered that he did not think Abū Sufyān would move off before he saw the forelocks of the horses. Abū Sufyān said they had resolved to charge them and wipe out their remnant; Maʿbad said, "Then I forbid you that," and added that what he had seen had moved him to compose lines of verse about them.[^s4.311]
 
 This, together with Ṣafwān's words, turned Abū Sufyān and those with him back; they went off quickly, fearing pursuit.[^s4.311] A party of riders of ʿAbd al-Qays, bound for Madinah for provisions, passed Abū Sufyān. He asked whether they would carry a message to Muḥammad, promising to load their camels with raisins at ʿUkāẓ when they arrived there, and they agreed. The message was that Quraysh had resolved to march against him and his Companions to wipe out the remnant and were on the riders' tracks. The riders reached the Prophet ﷺ at Ḥamrāʾ al-Asad and told him what Abū Sufyān and his companions had said, and he said: «Allāh is sufficient for us, and excellent is the Disposer of affairs.»[^s4.311]
 

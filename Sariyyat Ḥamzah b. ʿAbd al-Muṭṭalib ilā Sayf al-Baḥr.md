@@ -25,7 +25,7 @@ primary_source: "*Subul al-Hudā*, 6:11–12"
 ---
 
 # Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr (سرية حمزة بن عبد المطلب إلى سيف البحر)
-*The expedition of Ḥamzah to the seashore, in which the first banner tied in Islam was carried*
+*The expedition of Ḥamzah to the seashore, whose banner is generally held to be the first tied in Islam*[^s6.11]
 
 In Ramaḍān, at the head of seven months from the Hijrah, [[Ḥamzah b. ʿAbd al-Muṭṭalib]] ﵁ went out with thirty men to Sayf al-Baḥr, on the side of al-ʿĪṣ, to intercept a caravan of [[Quraysh]] returning from Syria. The two parties drew up in ranks, but Majdī b. ʿAmr al-Juhanī came between them and they parted without fighting.[^s6.11] Its banner is generally held to be the first tied in Islam.[^s6.11]
 

@@ -17,7 +17,7 @@ tags:
 date_hijri: Ṣafar, year 3 AH
 location: "al-Rajīʿ, a water of Hudhayl; al-Ẓahrān; al-Tanʿīm"
 commanders_muslim:
-  - "[[ʿĀṣim b. Thābit]] ﵁ (it is said: [[Marthad b. Abī Marthad al-Ghanawī|Marthad b. Abī Marthad]] ﵁)"
+  - "[[ʿĀṣim b. Thābit]] ﵁ (as in al-Bukhārī; in the other account, [[Marthad b. Abī Marthad al-Ghanawī|Marthad b. Abī Marthad]] ﵁)"
 adversaries: Banū Liḥyān of Hudhayl, with ʿAḍal and al-Qārah
 forces_muslim: Seven men (disputed)
 forces_enemy: Close to a hundred archers; in one report close to two hundred men
@@ -28,9 +28,9 @@ primary_source: "*Subul al-Hudā*, 6:39–55; *Ṣaḥīḥ al-Bukhārī*, no. 4
 ---
 
 # Sariyyat al-Rajīʿ (سرية الرجيع)
-*The expedition in which ʿĀṣim b. Thābit and his companions were betrayed by Hudhayl, and Khubayb b. ʿAdī and Zayd b. al-Dathinah were killed at al-Tanʿīm*[^s6.41]
+*The expedition in which ʿĀṣim b. Thābit and his companions were betrayed by Hudhayl, and Khubayb b. ʿAdī and Zayd b. al-Dathinah were killed at al-Tanʿīm*[^s6.40][^s6.42][^s6.43]
 
-The expedition of al-Rajīʿ took place in Ṣafar of the third year.[^s6.39] Companions sent by the Prophet ﷺ were betrayed on the road between ʿUsfān and Makkah by Banū Liḥyān of Hudhayl. [[ʿĀṣim b. Thābit]] ﵁ and others were killed, ʿAbdullāh b. Ṭāriq was killed (at al-Ẓahrān, in one account), and [[Khubayb b. ʿAdī]] ﵁ and Zayd b. al-Dathinah ﵁ were sold in Makkah and killed at al-Tanʿīm.[^s6.41][^s6.42]
+The expedition of al-Rajīʿ took place in Ṣafar of the third year.[^s6.39] Companions sent by the Prophet ﷺ were betrayed on the road between ʿUsfān and Makkah by Banū Liḥyān of Hudhayl.[^s6.40][^bukh4086] [[ʿĀṣim b. Thābit]] ﵁ and others were killed, ʿAbdullāh b. Ṭāriq was killed (at al-Ẓahrān, in one account), and [[Khubayb b. ʿAdī]] ﵁ and Zayd b. al-Dathinah ﵁ were sold in Makkah and killed at al-Tanʿīm.[^s6.40][^s6.41][^s6.42][^s6.43]
 
 ## The request and the dispatch
 
@@ -94,7 +94,7 @@ According to Ibn Isḥāq from Ibn ʿAbbās ﵄, when the party of Marthad and �
 
 **The sale.** Muḥammad b. ʿUmar says the first was sold for a *mithqāl* of gold, it is said for fifty *farīḍah*s, and the second for fifty *farīḍah*s, and it is said that people of Quraysh shared in buying him; Ibn Hishām says they were sold in exchange for two captives of Hudhayl.[^s6.41] Zayd was held with some people of Banū Jumaḥ; it is said, with Nisṭās.[^s6.42]
 
-**Who bought Khubayb.** Ibn ʿUqbah, in a report introduced by «زعموا», names among those sharing in the purchase Abū Ihāb b. ʿAzīz, ʿIkrimah b. Abī Jahl, al-Akhnas b. Sharīq, ʿUbaydah b. Ḥakīm, Umayyah b. Abī ʿUtbah, Ṣafwān b. Umayyah and Banū al-Ḥaḍramī.[^s6.42] Ibn Isḥāq says Ḥujayr b. Abī Ihāb al-Tamīmī, confederate of Banū Nawfal, bought him; Ibn Hishām says it was the son of his sister, not the son of his brother, ʿUqbah b. al-Ḥārith b. ʿĀmir, to kill him for his father al-Ḥārith.[^s6.42]
+**Who bought Khubayb.** Ibn ʿUqbah, in a report introduced by «زعموا», names among those sharing in the purchase Abū Ihāb b. ʿAzīz, ʿIkrimah b. Abī Jahl, al-Akhnas b. Sharīq, ʿUbaydah b. Ḥakīm, Umayyah b. Abī ʿUtbah, Ṣafwān b. Umayyah and Banū al-Ḥaḍramī.[^s6.42] Ibn Isḥāq says Ḥujayr b. Abī Ihāb al-Tamīmī, confederate of Banū Nawfal and maternal brother of al-Ḥārith b. ʿĀmir, bought him; Ibn Hishām says he was the son of his sister, not the son of his brother — ʿUqbah b. al-Ḥārith b. ʿĀmir — to kill him for his father al-Ḥārith.[^s6.42]
 
 **His killer.** The Ṣaḥīḥ names ʿUqbah b. al-Ḥārith; another wording of Abū Hurayrah's hadith has Abū Surūʿah, whom a group of genealogists identify as the brother of ʿUqbah b. al-Ḥārith. Abū ʿUmar says in *al-Istīʿāb* that Abū Ṣubayrah al-ʿAbdarī killed him with ʿUqbah; the correct name is given as Abū Maysarah, as in Ibn Isḥāq.[^bukh4086][^s6.44][^s6.45]
 
@@ -104,7 +104,7 @@ According to Ibn Isḥāq from Ibn ʿAbbās ﵄, when the party of Marthad and �
 
 **The verses.** Ibn Isḥāq says 2:204–206 were revealed concerning this expedition; others say concerning al-Akhnas b. Sharīq.[^s6.46]
 
-**The poem.** Ibn Isḥāq's version reads «لعمرك ما آسى إذا مت مسلما»; al-Bukhārī's, «فلست أبالي حين أقتل مسلما», and the Ṣaḥīḥ has «شق», where *Subul al-Hudā* has «جنب».[^s6.45][^bukh4086]
+**The poem.** Ibn Isḥāq's version reads «لعمرك ما آسى إذا مت مسلما»; al-Bukhārī's, as quoted in *Subul al-Hudā*, «فلست أبالي حين أقتل مسلما ... على أي جنب كان في الله مصرعي», where the Ṣaḥīḥ itself has «ما أبالي حين أقتل مسلما … على أي شق كان لله مصرعي».[^s6.45][^bukh4086]
 
 ## References
 

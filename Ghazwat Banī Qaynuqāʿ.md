@@ -31,7 +31,7 @@ primary_source: "*Subul al-Hudā*, 4:179–181"
 ---
 
 # Ghazwat Banī Qaynuqāʿ (غزوة بني قينقاع)
-*The expedition against the Jewish goldsmiths of Banū Qaynuqāʿ, who broke the covenant and were expelled from Medina*[^s4.180]
+*The expedition against the Jewish goldsmiths of Banū Qaynuqāʿ, who broke the covenant and were expelled from Medina*[^s4.179][^s4.180]
 
 The expedition against [[Banū Qaynuqāʿ]] took place on a Saturday in the middle of Shawwāl, twenty months from the Prophet's ﷺ hijrah.[^s4.179] They were the people of [[ʿAbdullāh b. Salām]], goldsmiths, the bravest of the Jews, and allies of [[ʿAbdullāh b. Ubayy b. Salūl]] and [[ʿUbādah b. al-Ṣāmit]].[^s4.179] When the day of Badr came they were the first of the Jews to break the covenant; the Prophet ﷺ besieged them for fifteen nights, they submitted to his judgement, and they were expelled from Medina.[^s4.179][^s4.180]
 

@@ -17,8 +17,6 @@ primary_source: "*Subul al-Hudā*, 6:16–20; *al-Iṣābah*, 2:95 (no. 1793); 4
 date_hijri: Rajab 2 AH (*Subul al-Hudā*, 6:16)
 location: Baṭn Nakhlah (*Subul al-Hudā*, 6:16)
 leader: "[[ʿAbdullāh b. Jaḥsh]] ﵁ (*Subul al-Hudā*, 6:16)"
-commanders_enemy:
-  - "ʿAmr b. al-Ḥaḍramī, killed (*Subul al-Hudā*, 6:17)"
 forces_muslim: "Eight men of the Muhājirūn with him (Ibn Isḥāq and Abū ʿAmr); twelve (Ibn Saʿd) (*Subul al-Hudā*, 6:16–17)"
 casualties_enemy: "ʿAmr b. al-Ḥaḍramī killed; ʿUthmān b. ʿAbdillāh and al-Ḥakam b. Kaysān captured; Nawfal b. ʿAbdillāh, or according to others al-Mughīrah, got away (*Subul al-Hudā*, 6:17–18)"
 booty: "A caravan of Quraysh carrying raisins, leather and trade goods from al-Ṭāʾif (*Subul al-Hudā*, 6:17)"
@@ -28,7 +26,7 @@ quranic_references: "al-Baqarah 2:217–218 (*Subul al-Hudā*, 6:18–19)"
 # Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah (سرية عبد الله بن جحش إلى بطن نخلة)
 *The expedition of ʿAbdullāh b. Jaḥsh to Baṭn Nakhlah in Rajab of the second year: the letter opened after two days, the first fifth taken in Islam, and the revelation of al-Baqarah 2:217.*[^s6.16][^s6.17][^s6.18]
 
-The Sariyyat ʿAbdillāh b. Jaḥsh was an expedition of the Muhājirūn sent by the Messenger of Allah ﷺ in Rajab of the second year to Baṭn Nakhlah.[^s6.16] It was led by [[ʿAbdullāh b. Jaḥsh]] ﵁, called the Commander of the Believers and the one mutilated in Allah's cause,[^s6.16] who was the first commander in Islam.[^s6.16][^i4.31] At Nakhlah his men killed ʿAmr b. al-Ḥaḍramī of a Quraysh caravan and took two captives and the caravan; the first fifth of booty taken in Islam was set aside from it.[^s6.18] The verse al-Baqarah 2:217 was revealed about it.[^s6.18]
+The Sariyyat ʿAbdillāh b. Jaḥsh was an expedition of the Muhājirūn sent by the Messenger of Allah ﷺ in Rajab of the second year to Baṭn Nakhlah.[^s6.16] It was led by [[ʿAbdullāh b. Jaḥsh]] ﵁, called the Commander of the Believers and the one mutilated in Allah's cause,[^s6.16] who was the first commander in Islam.[^s6.16][^i4.31] At Nakhlah his men killed ʿAmr b. al-Ḥaḍramī of a Quraysh caravan and took two captives and the caravan; the first fifth of booty taken in Islam was set aside from it.[^s6.17][^s6.18] The verse al-Baqarah 2:217 was revealed about it.[^s6.18]
 
 ## The commission
 
@@ -54,7 +52,7 @@ The Muslims took the caravan. ʿAbdullāh b. Jaḥsh set aside a fifth of the bo
 
 ʿAbdullāh went with the caravan and the two captives to Madinah. When he came to the Messenger of Allah ﷺ, the Prophet said: "I did not order you to fight in the sacred month." He held the caravan and the two captives and refused to take any of it. The people were remorseful and thought they had perished, and their brothers among the Muslims rebuked them for what they had done.[^s6.18]
 
-Quraysh said that Muḥammad and his companions had made the sacred month lawful, shed blood in it, taken property in it and taken men captive in it. The Jews, taking an omen from the event against the Messenger of Allah ﷺ, said of ʿAmr b. al-Ḥaḍramī, killed by Wāqid b. ʿAbdillāh: "ʿAmr — the war has been kindled; al-Ḥaḍramī — the war has come; Wāqid — the war has been ignited." Allah made that against them, not for them.[^s6.18]
+Quraysh said that Muḥammad and his companions had made the sacred month lawful, shed blood in it, taken property in it and taken men captive in it. The Jews, taking an omen from the event against the Messenger of Allah ﷺ, said of ʿAmr b. al-Ḥaḍramī, killed by Wāqid b. ʿAbdillāh: "ʿAmr — the war has flourished; al-Ḥaḍramī — the war has come; Wāqid — the war has been ignited." Allah made that against them, not for them.[^s6.18]
 
 When the people talked much about it, Allah sent down: "They ask you about the sacred month, fighting in it. Say: fighting in it is a great thing, but turning away from the path of Allah, disbelief in Him and the Sacred Mosque, and expelling its people from it are greater with Allah; and *fitnah* is greater than killing" ([[Sūrat al-Baqarah]] 2:217). That is: if they had killed in the sacred month, their enemies had turned them away from the path of Allah, together with disbelief in Him, and from the Sacred Mosque, and had expelled them from it when they were its people, which is greater with Allah than the killing of those they had killed; and they used to put the Muslim to trial in his religion until they turned him back to disbelief after his faith, which is greater than killing.[^s6.18] When the Qurʾān came down about this and Allah relieved the Muslims of their apprehension, the Messenger of Allah ﷺ took the booty, or its fifth, and the two captives.[^s6.18]
 

@@ -8,7 +8,7 @@ tags:
   - 6-ah
   - madinan_era
   - unverified
-date_hijri: "Disputed: Jumādā al-Ākhirah 6 AH (Ibn Isḥāq), Shawwāl 6 AH (Muḥammad b. ʿUmar, Ibn Saʿd, Ibn Ḥibbān), or after al-Ḥudaybiyah (al-Bukhārī)"
+date_hijri: "Disputed: after Ghazwat Dhī Qarad, which was in Jumādā al-Ākhirah 6 AH (Ibn Isḥāq), Shawwāl 6 AH (Muḥammad b. ʿUmar, Ibn Saʿd, Ibn Ḥibbān), or after al-Ḥudaybiyah (al-Bukhārī)"
 location: "Near Madīnah: the pasture of al-Ḥimā, al-Ḥarrah and al-Rughābah"
 leader: "[[Kurz b. Jābir al-Fihrī]] ﵁ (disputed)"
 adversaries:
@@ -22,13 +22,13 @@ primary_source: "*Subul al-Hudā*, 6:115–122; *al-Iṣābah*, 5:434–435; *�
 # Sariyyat al-ʿUraniyyīn (سرية العرنيين)
 *The expedition sent after the men of ʿUkl and ʿUraynah who killed the Prophet's ﷺ herdsman and drove off the camels*[^bukh3018][^s6.115]
 
-Eight men of ʿUkl and ʿUraynah came to the Prophet ﷺ in Madīnah, professed Islam and fell ill; he sent them out to the camels to drink their milk and urine, and when they recovered they killed the herdsman, drove off the camels and left Islam. The Prophet ﷺ sent twenty horsemen after them, with [[Kurz b. Jābir al-Fihrī]] ﵁ as their commander according to Ibn Isḥāq and most; the men were captured and brought back, and punished. The verse of *muḥārabah* (al-Māʾidah 5:33) was revealed concerning them.[^s6.115][^s6.116][^s6.117] The expedition is also treated under the title "the expedition of Kurz b. Jābir or Saʿīd b. Zayd to the ʿUraniyyīn".[^s6.115]
+Eight men of ʿUkl and ʿUraynah came to the Prophet ﷺ in Madīnah, professed Islam and fell ill; he sent them out to the camels to drink their milk and urine, and when they recovered they killed the herdsman, drove off the camels and left Islam. The Prophet ﷺ sent twenty horsemen after them, with [[Kurz b. Jābir al-Fihrī]] ﵁ as their commander according to Ibn Isḥāq and most; the men were captured and brought back, and punished. Then the verse of *muḥārabah* (al-Māʾidah 5:33) was revealed.[^s6.115][^s6.116][^s6.117] The expedition is also treated under the title "the expedition of Kurz b. Jābir or Saʿīd b. Zayd to the ʿUraniyyīn".[^s6.115]
 
 ## The men and their illness
 
 Anas ﵁ says that eight men of ʿUkl came to the Prophet ﷺ and found Madīnah unsuitable (*ijtawaw*).[^bukh3018] In another report they pledged allegiance to him on Islam, and the land was unhealthy to them so that their bodies fell ill.[^bukh6899] Abū ʿAwānah's version has them severely emaciated and yellow, with swollen bellies. They asked to be sheltered and fed, and stayed in the Ṣuffah — a shaded place at the north end of the Prophet's ﷺ mosque, where strangers with no shelter and no family stayed.[^s6.115][^s6.120] Their tribes are disputed (see below). When they had recovered they found Madīnah unsuitable; one wording says *istawkhamū* (its air did not suit their bodies), and Ibn Isḥāq says they found it unhealthy and grew weak and thin.[^s6.115][^s6.120]
 
-They said: "We were people of the udder, not of cultivated land, so seek milk for us." He answered: "I find nothing for you except that you join the camels."[^bukh3018] In one report he told them to join the herdsmen at Fayfāʾ al-Khabār, and permitted them to go to the camels of charity and drink their milk and urine; in another, he asked whether they would not go out with "our herdsman" among his camels and take of their milk and urine, and they agreed.[^s6.115][^bukh6899][^musl1671]
+They said: "We were people of the udder, not of cultivated land, so seek milk for us."[^s6.115] He answered: "I find nothing for you except that you join the camels."[^bukh3018] In one report he told them to join the herdsmen at Fayfāʾ al-Khabār; in another he permitted them to go to the camels of charity and drink their milk and urine; in another, he asked whether they would not go out with "our herdsman" among his camels and take of their milk and urine, and they agreed.[^s6.115][^bukh6899][^musl1671]
 
 ## The killing of Yasār
 
@@ -50,9 +50,9 @@ Then Allāh revealed: "The recompense of those who make war on Allāh and His Me
 
 ## Disputed points
 
-**Their tribes.** Anas's reports have "eight of ʿUkl", "ʿUkl and ʿUraynah" or "ʿUkl or ʿUraynah"; in Muslim one report has "people of ʿUraynah".[^bukh3018][^s6.115][^musl1671] Ibn Jarīr and Abū ʿAwānah say four were of ʿUraynah and three of ʿUkl, and the eighth was of neither and was given no lineage.[^s6.115] Al-Ṣāliḥī says "ʿUkl *and* ʿUraynah" with the conjunction is without doubt, and quotes al-Ḥāfiẓ that this is correct and is al-Bukhārī's report in *al-Maghāzī*, though others have "or". Ibn al-Tīn, following al-Dāwūdī, claimed that ʿUraynah are ʿUkl; al-Ḥāfiẓ calls this a mistake: ʿUkl is a tribe of Taym al-Ribāb, of ʿAdnān, and ʿUraynah is of Qaḥṭān, among Bajīlah and Quḍāʿah; the one meant here is ʿUraynah b. Nadhīr b. Qasr b. ʿAbqar, and ʿAbqar's mother was Bajīlah. A report in ʿAbd al-Razzāq making them of Banū Fazārah has a worthless chain and is a mistake.[^s6.117]
+**Their tribes.** Anas's reports have "eight of ʿUkl", "ʿUkl and ʿUraynah" or "ʿUkl or ʿUraynah"; in Muslim one report has "people of ʿUraynah".[^bukh3018][^s6.115][^musl1671] Ibn Jarīr and Abū ʿAwānah say four were of ʿUraynah and three of ʿUkl, and the eighth was of neither and was given no lineage.[^s6.115] The wording given above, "ʿUkl *and* ʿUraynah", has the conjunction, without the "or" of doubt; al-Ḥāfiẓ says this is correct and is al-Bukhārī's report in *al-Maghāzī*, though others have "or". Ibn al-Tīn, following al-Dāwūdī, claimed that ʿUraynah are ʿUkl; al-Ḥāfiẓ calls this a mistake: ʿUkl is a tribe of Taym al-Ribāb, of ʿAdnān, and ʿUraynah is of Qaḥṭān, among Bajīlah and Quḍāʿah; the one meant here is ʿUraynah b. Nadhīr b. Qasr b. ʿAbqar, and ʿAbqar's mother was Bajīlah. A report in ʿAbd al-Razzāq making them of Banū Fazārah has a worthless chain and is a mistake.[^s6.117]
 
-**The date.** Ibn Isḥāq says their coming was after the expedition of [[Ghazwat Dhī Qarad]], in Jumādā al-Ākhirah of 6 AH; al-Bukhārī mentions it after [[Ṣulḥ al-Ḥudaybiyah]], which was in Dhū l-Qaʿdah of that year; Muḥammad b. ʿUmar says Shawwāl, and Ibn Saʿd, Ibn Ḥibbān and others followed him.[^s6.117] Ibn Sīrīn said this story was before the *ḥudūd* were revealed.[^s6.117]
+**The date.** Ibn Isḥāq says their coming was after the expedition of [[Ghazwat Dhī Qarad]], which was in Jumādā al-Ākhirah of 6 AH; al-Bukhārī mentions it after [[Ṣulḥ al-Ḥudaybiyah]], which was in Dhū l-Qaʿdah of that year; Muḥammad b. ʿUmar says Shawwāl, and Ibn Saʿd, Ibn Ḥibbān and others followed him.[^s6.117] Ibn Sīrīn said this story was before the *ḥudūd* were revealed.[^s6.117]
 
 **The commander.** Ibn Isḥāq and most say Kurz b. Jābir al-Fihrī.[^s6.117] Mūsā b. ʿUqbah says Saʿīd, which others give as [[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]] al-Anṣārī al-Ashhalī; al-Ḥāfiẓ allows that he was head of the Anṣār while Kurz commanded the whole group.[^s6.117] Al-Ṭabarānī and others report from Jarīr b. ʿAbdillāh al-Bajalī that the Prophet ﷺ sent him in their tracks, but the chain is weak and the well-known view is that Jarīr came about four years later.[^s6.116][^s6.117] The Anṣār-and-Muhājirūn discrepancy is explained as "Anṣār" having been said by predominance, or all being called Anṣār in the wider sense; it is also said that those Muḥammad b. ʿUmar did not name may have been of the Anṣār.[^s6.116][^s6.119]
 
