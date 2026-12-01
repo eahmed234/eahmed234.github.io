@@ -11,12 +11,12 @@ tags:
   - caravan_interception
   - 2-ah
   - unverified
-date_hijri: "Rabīʿ al-Awwal, at the head of thirteen months from the hijrah (Abū ʿAmr and Ibn Ḥazm: Rabīʿ al-Ākhir)"
+date_hijri: "Rabīʿ al-Awwal, at the head of thirteen months from the hijrah (Abū ʿUmar and Ibn Ḥazm: Rabīʿ al-Ākhir)"
 location: "Buwāṭ, a mountain of Juhaynah on the side of Raḍwā at Yanbuʿ"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
 standard_bearer: "[[Saʿd b. Abī Waqqāṣ]] ﵁"
-deputy_in_medina: "al-Sāʾib b. ʿUthmān b. Maẓʿūn (Ibn Hishām, Abū ʿAmr), or [[Saʿd b. Muʿādh]] (Ibn Saʿd)"
+deputy_in_medina: "al-Sāʾib b. ʿUthmān b. Maẓʿūn (Ibn Hishām, Abū ʿUmar), or [[Saʿd b. Muʿādh]] (Ibn Saʿd)"
 strength_muslim: "200 of the Muhājirūn"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 15)"
 ---
@@ -28,7 +28,7 @@ Ghazwat Buwāṭ was an expedition led in person by the Messenger of Allāh ﷺ 
 
 ## Date
 
-Ibn Saʿd and others say he set out in Rabīʿ al-Awwal, at the head of thirteen months from his hijrah; Abū ʿAmr and Ibn Ḥazm say Rabīʿ al-Ākhir.[^s4.15]
+Ibn Saʿd and others say he set out in Rabīʿ al-Awwal, at the head of thirteen months from his hijrah; Abū ʿUmar and Ibn Ḥazm say Rabīʿ al-Ākhir.[^s4.15]
 
 ## The expedition
 
@@ -42,7 +42,7 @@ Buwāṭ is a mountain of the mountains of Juhaynah, on the side of Raḍwā, a 
 
 ## Disputes
 
-**Who governed Madīnah.** Ibn Saʿd says the Prophet ﷺ left [[Saʿd b. Muʿādh]] ﵁ as his deputy; Ibn Hishām and Abū ʿAmr say al-Sāʾib b. ʿUthmān b. Maẓʿūn, and *al-ʿUyūn*, *al-Ishārah* and *al-Mawrid* follow them.[^s4.15]
+**Who governed Madīnah.** Ibn Saʿd says the Prophet ﷺ left [[Saʿd b. Muʿādh]] ﵁ as his deputy; Ibn Hishām and Abū ʿUmar say al-Sāʾib b. ʿUthmān b. Maẓʿūn, and *al-ʿUyūn*, *al-Ishārah* and *al-Mawrid* follow them.[^s4.15]
 
 Al-Ṣāliḥī adds a point from *al-Rawḍ*. Ibn Hishām mentions al-Sāʾib b. Maẓʿūn, brother of ʿUthmān b. Maẓʿūn, as the deputy, and then says that al-Sāʾib b. ʿUthmān, the nephew, was present at Badr. The words of *al-Rawḍ* therefore imply that the deputy was al-Sāʾib b. Maẓʿūn rather than al-Sāʾib b. ʿUthmān b. Maẓʿūn. Al-Ṣāliḥī objects to this, because the copy of the *Sīrah* has "al-Sāʾib b. ʿUthmān b. Maẓʿūn".[^s4.15]
 

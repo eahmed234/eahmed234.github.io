@@ -7,6 +7,7 @@ aliases:
 type: event
 tags:
   - event
+  - 2-ah
   - prayer
   - quran
   - unverified

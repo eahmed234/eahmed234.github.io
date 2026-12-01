@@ -74,7 +74,7 @@ Ibn ʿUmar reported that the Messenger of Allah ﷺ burned the palms of Banū al
 
 Seeing this, Yāmīn b. ʿUmayr and Abū Saʿd b. Wahb agreed that Muḥammad was the Messenger of Allah ﷺ and wondered what they were waiting for; they came down in the night, became Muslims and secured their wealth and blood. Banū al-Naḍīr then came down on the terms that they have what the camels carry, except the arms.[^s4.323] Yāmīn offered a man of Qays ten dinars, or, it is said, five *wasqs* of dates, until he killed ʿAmr b. Jaḥḥāsh by stealth; the Messenger of Allah ﷺ was pleased at his killing.[^s4.323]
 
-The length of the siege is disputed. Muḥammad b. ʿUmar, Ibn Saʿd, al-Balādhurī, Abū Maʿshar and Ibn Ḥibbān say fifteen days; Ibn Isḥāq and Abū ʿAmr say six nights; Sulaymān al-Taymī says close to twenty nights; Ibn al-Kalāʿ twenty-three nights; and from ʿĀʾishah it is twenty-five, until he expelled them.[^s4.323][^s4.324]
+The length of the siege is disputed. Muḥammad b. ʿUmar, Ibn Saʿd, al-Balādhurī, Abū Maʿshar and Ibn Ḥibbān say fifteen days; Ibn Isḥāq and Abū ʿUmar say six nights; Sulaymān al-Taymī says close to twenty nights; Ibn al-Kalāʿ twenty-three nights; and from ʿĀʾishah it is twenty-five, until he expelled them.[^s4.323][^s4.324]
 
 ## The departure
 

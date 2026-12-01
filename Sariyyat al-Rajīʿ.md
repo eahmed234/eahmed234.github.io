@@ -7,6 +7,7 @@ type: event
 tags:
   - event
   - sariyyah
+  - 3-ah
   - asim-b-thabit
   - khubayb-b-adi
   - martyrs

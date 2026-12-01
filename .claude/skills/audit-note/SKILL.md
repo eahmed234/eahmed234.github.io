@@ -58,13 +58,19 @@ dates the event by a count of months from the hijrah and/or a named month, and n
 would put it in a different year. For (b) the year is arithmetic: the hijrah is counted from Rabīʿ
 al-Awwal of year 1, so "at the head of N months" is year 1 for N up to 10, year 2 for N 11–22, year 3 for
 N 23–34, and so on; where the page also names the month, the two must agree, or there is no tag. Views in
-different years, or only a relative date ("after Badr"), mean no year tag. A tag the page contradicts is
+different years, or only a relative date ("after Badr"), mean no year tag; but a rival date that the cited
+page itself rejects (the author, or the authority he quotes, calls it an error, weak, or not the sound view)
+does not count against the tag, while one it merely reports alongside does. A tag the page contradicts is
 MAJOR; a tag no cited page supports either way is UNSUPPORTED · MINOR. Say in the finding which year, if
 any, the page supports.
 
 **Aliases.** A spelling variant or plain English rendering of the note's own name is a search aid and
 needs no source: not a finding. A substantively different name (a second name, a kunyah, an epithet) is a
 claim: if no cited page gives it, it is UNSUPPORTED · MINOR.
+
+**Square brackets in the matn.** Words printed in square brackets inside the *Subul al-Hudā* matn, with no
+editors' footnote explaining them, are the author's text: a note cites them as matn and says nothing about
+who supplied them. Do not report them as misattributed or as taḥqīq.
 
 For each clause ask: is it on the cited page, in the cited tier, at the same strength, with the same
 subject and object, the same number, the same order of events?

@@ -38,7 +38,7 @@ Word had come to the Prophet ﷺ that the caravan had left Makkah for Syria, and
 
 ## At al-ʿUshayrah
 
-He took the road of Malal to al-ʿUshayrah, a place in Baṭn Yanbuʿ that was the halting-place of the Egyptian pilgrim. The place is also called Dhāt al-ʿUshayrah and al-ʿUshayr, and al-ʿUsayrah is also said.[^s4.17] He reached it and found the caravan had gone by some days before. By Abū ʿAmr's account he stayed there for the rest of Jumādā al-Ūlā and some nights of Jumādā al-Ākhirah, and made a truce there with Banū Mudlij and their allies from Banū Ḍamrah. Then he returned to Madīnah, having met no fighting.[^s4.17][^s4.14]
+He took the road of Malal to al-ʿUshayrah, a place in Baṭn Yanbuʿ that was the halting-place of the Egyptian pilgrim. The place is also called Dhāt al-ʿUshayrah and al-ʿUshayr, and al-ʿUsayrah is also said.[^s4.17] He reached it and found the caravan had gone by some days before. By Abū ʿUmar's account he stayed there for the rest of Jumādā al-Ūlā and some nights of Jumādā al-Ākhirah, and made a truce there with Banū Mudlij and their allies from Banū Ḍamrah. Then he returned to Madīnah, having met no fighting.[^s4.17][^s4.14]
 
 It is said that during this expedition the Messenger of Allāh ﷺ gave [[ʿAlī b. Abī Ṭālib]] ﵁ the kunyah Abū Turāb.[^s4.17]
 

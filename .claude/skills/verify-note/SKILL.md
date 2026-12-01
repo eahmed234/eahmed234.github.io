@@ -60,7 +60,8 @@ Also:
 - a disputed point in the frontmatter shows both sides; a reconciliation is not stated as fact;
 - **year tag** (`2-ah`) meets the rule in `CLAUDE.md` (an entry states the year, or dates the event by
   months from the hijrah and/or a named month with nothing in the note pointing elsewhere; months 1–10 →
-  year 1, 11–22 → 2, 23–34 → 3…); if not, correct or remove it. **Aliases**: a substantively different
+  year 1, 11–22 → 2, 23–34 → 3…; a rival date the page itself rejects as an error, weak or not the sound view does not count,
+  one it merely reports does); if not, correct or remove it. **Aliases**: a substantively different
   name with no entry goes; spelling variants and English renderings of the note's name stay;
 - names are as the ledger prints them, and recurring phrases follow `ledger/GLOSSARY.md`;
 - **attribution scope** — for each `via` entry, re-read the Arabic: do the authority's words really run to

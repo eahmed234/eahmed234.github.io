@@ -47,7 +47,8 @@ Read what the page says, then decide:
 
 **Year tags and aliases** follow the rules in `CLAUDE.md`. You may remove a Hijrī year tag (`1-ah`,
 `2-ah`…) that no cited page supports, correct it to the year the page supports (a stated year, or the
-month-count arithmetic), and remove an alias that is a substantively different name no cited page gives.
+month-count arithmetic; a rival date the page itself rejects as an error, weak or not the sound view does
+not block it), and remove an alias that is a substantively different name no cited page gives.
 **Never change:** the `unverified` / `verified` tags, any other tag, note titles and file names, wikilink
 targets (`[[target|…]]`); never add an alias or a year tag where there was none. These move the note in
 the hub, the site's search and the link graph, which a sentence-level fix cannot see, and the script stops

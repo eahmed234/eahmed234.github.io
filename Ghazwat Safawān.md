@@ -12,7 +12,7 @@ tags:
   - badr
   - 2-ah
   - unverified
-date_hijri: "Rabīʿ al-Awwal, at the head of thirteen months from the hijrah (Ibn Ḥazm)"
+date_hijri: "Rabīʿ al-Awwal, at the head of thirteen months from the hijrah; ten days after al-ʿUshayrah (Ibn Ḥazm)"
 location: "Safawān, a valley on the side of Badr"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
@@ -28,7 +28,7 @@ Ghazwat Safawān, also called "Badr al-Ūlā", was an expedition in which the Me
 
 ## Date
 
-Ibn Isḥāq says that when the Messenger of Allāh ﷺ came back from [[Ghazwat al-ʿUshayrah]] he stayed in Madīnah only a few nights, not reaching ten.[^s4.16] Ibn Ḥazm says that ten days after it he set out, in Rabīʿ al-Awwal, at the head of thirteen months from the hijrah.[^s4.16]
+Ibn Isḥāq says that when the Messenger of Allāh ﷺ came back from [[Ghazwat al-ʿUshayrah]] he stayed in Madīnah only a few nights, not reaching ten; Ibn Ḥazm puts it ten days after al-ʿUshayrah.[^s4.16] The Prophet ﷺ set out in Rabīʿ al-Awwal, at the head of thirteen months from his hijrah.[^s4.16]
 
 ## The raid and the pursuit
 

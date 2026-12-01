@@ -263,6 +263,14 @@ In the EPUBs the apparatus is every `<p class="hamesh">` on a page; everything e
 (`--page` prints them separately). The apparatus is where transmitters' biographies (death years, gradings,
 work titles) live; it is never to be presented as the author's own statement.
 
+**Square brackets inside the matn are not the apparatus** (owner's ruling, Dec 2026). Where the *Subul*
+edition explains its brackets, its footnote says the words are missing from one or more manuscripts and
+supplied from the others or from the ḥadīth works («ما بين المعكوفين سقط في أ، ب», 11:371; also 11:386,
+9:49): a bracket marks a manuscript difference, not the editors' own words. So words printed in square
+brackets in the matn, with no editors' footnote explaining them, are cited as the author's text (matn), and
+the note says nothing about who supplied them. The editors' footnotes themselves are still cited as
+taḥqīq. A blind auditor must not report such words as misattributed.
+
 ### Citation format
 
 - **Footnotes** (new and rewritten notes): put `[^key]` after the sentence or clause it supports, and the
@@ -300,7 +308,12 @@ A year tag (`1-ah`, `2-ah` …) is a claim, but its year may be reached by the s
 For (2) the hijrah is counted from Rabīʿ al-Awwal of year 1, so "at the head of N months" is year 1 for N
 up to 10, year 2 for N 11–22, year 3 for N 23–34, and so on. Where the page also names the month, the two
 must agree; if they do not, no tag. Views placing the event in different years, or only a relative date
-("after Badr"), mean no year tag. The blind audit checks year tags against this rule, and the fixer may
+("after Badr"), mean no year tag. A rival date that the cited page itself rejects (the author, or the
+authority he quotes, calls it an error, weak, or not the sound view) does not block the tag; a rival the
+page merely reports alongside, without rejecting it, still does (owner's refinement, Dec 2026). So
+Taḥwīl al-Qiblah is `2-ah` (*Subul* 3:373 calls the middle of Rajab of year 2 the sound view and the
+chains of the counts other than sixteen and seventeen months weak), and Ghazwat Badr al-Mawʿid `4-ah` (Ibn Kathīr, quoted at 4:339, calls
+Mūsā b. ʿUqbah's year three an error). The blind audit checks year tags against this rule, and the fixer may
 remove or correct one.
 
 ### Unsettled points — `docs/deferred.md`

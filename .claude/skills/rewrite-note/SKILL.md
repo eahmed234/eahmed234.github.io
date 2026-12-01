@@ -87,7 +87,9 @@ ledger leaves unclear — and then correct the ledger first.
   `badri`, `ansari`, `muhajir`…), topic, and `unverified` — reuse tags already in the vault.
 - **Year tag** (rule in `CLAUDE.md`): keep or add one only if an entry states the year, or dates the event
   by months from the hijrah and/or a named month with nothing in the note pointing to another year
-  (months 1–10 → year 1, 11–22 → 2, 23–34 → 3…; a named month must agree). Otherwise remove it.
+  (months 1–10 → year 1, 11–22 → 2, 23–34 → 3…; a named month must agree; a rival date the page itself
+  rejects as an error, weak or not the sound view does not count, one it merely reports does). Otherwise
+  remove it.
 - **Aliases:** keep spelling variants and plain English renderings of the note's name (search aids, no
   source needed); keep a substantively different name only if an entry gives it.
 - A Companion's note records what the *al-Iṣābah* ledger gives of: lineage, maternal lineage, tribe and

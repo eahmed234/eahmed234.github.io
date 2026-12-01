@@ -34,7 +34,7 @@ In Shawwāl of the first year, [[ʿUbaydah b. al-Ḥārith]] ﵁ went out with s
 
 ## The force
 
-ʿUbaydah's banner was white, and Misṭaḥ b. Uthāthah b. ʿAbbād b. al-Muṭṭalib b. ʿAbd Manāf ﵁ carried it.[^s6.13] ʿUbaydah went out and met Abū Sufyān at a water called Aḥyāʾ, of Baṭn Rābigh, about ten miles from [[al-Juḥfah]].[^s6.13] Aḥyāʾ is a water below Thaniyyat al-Marrah.[^s6.13] The polytheists had turned off the road to pasture their riding beasts.[^s6.13]
+ʿUbaydah's banner was white, and Misṭaḥ b. Uthāthah b. ʿAbbād b. al-Muṭṭalib b. ʿAbd Manāf ﵁ carried it.[^s6.13] ʿUbaydah went out and met Abū Sufyān at a water called Aḥyāʾ, of Baṭn Rābigh, ten miles from [[al-Juḥfah]] as one goes to Qudayd, on the left of the road.[^s6.13] Aḥyāʾ is a water below Thaniyyat al-Marrah.[^s6.13] The polytheists had turned off the road to pasture their riding beasts.[^s6.13]
 
 ## The shooting
 
@@ -56,5 +56,5 @@ Two men fled from the unbelievers to the Muslims: [[al-Miqdād b. ʿAmr]] al-Bah
 
 1. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 6:13–14.
 
-[^s6.13]: *Subul al-Hudā*, 6:13. The ten miles from al-Juḥfah, the road to Qudayd on whose left the water lies, and the words «بني نوفل» are printed in square brackets, as the editors' insertion within the text. The gloss on Aḥyāʾ is at the end of the chapter, on the same page.
+[^s6.13]: *Subul al-Hudā*, 6:13. The gloss on Aḥyāʾ is at the end of the chapter, on the same page.
 [^s6.14]: *Subul al-Hudā*, 6:14 (glosses on *munāwashah*, *ḥāmiyah* and Mikraz).

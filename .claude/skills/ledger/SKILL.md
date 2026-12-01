@@ -60,9 +60,9 @@ ledger as you go, in page order, under plain `##` headings that follow the chapt
   «خرج رسول الله … في شهر كذا»), or would contradict what the same page reports of that authority, make
   it a separate entry, and if you cannot tell, say so under `unsettled:`. Never extend an attribution
   to be safe.
-- **Names as printed.** Do not normalise a name to the form you know (أبو عمرو stays Abū ʿAmr). If the
+- **Names as printed.** Do not normalise a name to the form you know. If the
   print looks wrong, check `ledger/GLOSSARY.md` for a ruling first (e.g. «الخزاز» at *Subul* 6:15 is
-  al-Kharrār) and follow it; with none, keep the print, add a `- note:` and treat it as unsettled (below).
+  al-Kharrār; «أبو عمرو» beside Ibn Ḥazm is Abū ʿUmar) and follow it; with none, keep the print, add a `- note:` and treat it as unsettled (below).
 - **Copy the Arabic from the file; do not retype it from memory.** Keep each snippet as short as carries the
   claim; mark words left out in the middle with ` … `.
 - Give each entry its tier (`matn` / `taḥqīq`) and its kind (`plain`, `qīla`, `khilāf`, `verdict`, `hedge`,

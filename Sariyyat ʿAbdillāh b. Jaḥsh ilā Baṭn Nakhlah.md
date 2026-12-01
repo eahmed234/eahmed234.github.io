@@ -17,7 +17,7 @@ primary_source: "*Subul al-Hudā*, 6:16–20; *al-Iṣābah*, 2:95 (no. 1793); 4
 date_hijri: Rajab 2 AH (*Subul al-Hudā*, 6:16)
 location: Baṭn Nakhlah (*Subul al-Hudā*, 6:16)
 leader: "[[ʿAbdullāh b. Jaḥsh]] ﵁ (*Subul al-Hudā*, 6:16)"
-forces_muslim: "Eight men of the Muhājirūn with him (Ibn Isḥāq and Abū ʿAmr); twelve (Ibn Saʿd) (*Subul al-Hudā*, 6:16–17)"
+forces_muslim: "Eight men of the Muhājirūn with him (Ibn Isḥāq and Abū ʿUmar); twelve (Ibn Saʿd) (*Subul al-Hudā*, 6:16–17)"
 casualties_enemy: "ʿAmr b. al-Ḥaḍramī killed; ʿUthmān b. ʿAbdillāh and al-Ḥakam b. Kaysān captured; Nawfal b. ʿAbdillāh, or according to others al-Mughīrah, got away (*Subul al-Hudā*, 6:17–18)"
 booty: "A caravan of Quraysh carrying raisins, leather and trade goods from al-Ṭāʾif (*Subul al-Hudā*, 6:17)"
 quranic_references: "al-Baqarah 2:217–218 (*Subul al-Hudā*, 6:18–19)"
@@ -75,7 +75,7 @@ Some say they brought the booty in full, rather than setting aside a fifth.[^s6.
 1. *Subul al-Hudā war-Rashād*, vol. 6, pp. 16–20 (chapter 8).
 2. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 2, p. 95 (no. 1793); vol. 4, pp. 31–32 (no. 4601); vol. 6, p. 465 (no. 9117).
 
-[^s6.16]: *Subul al-Hudā*, 6:16; the roster from Ibn Isḥāq and Abū ʿAmr; the first commander from a report of Saʿd b. Abī Waqqāṣ (in the preceding chapter, on a different expedition).
+[^s6.16]: *Subul al-Hudā*, 6:16; the roster from Ibn Isḥāq and Abū ʿUmar; the first commander from a report of Saʿd b. Abī Waqqāṣ (in the preceding chapter, on a different expedition).
 [^s6.17]: *Subul al-Hudā*, 6:17; the banner report from al-Ṭabarānī, with a good chain, from Zirr b. Ḥubaysh.
 [^s6.18]: *Subul al-Hudā*, 6:18; the fifth from al-Ṭabarānī, with a good chain, from Zirr; the explanation of the verse (“That is…”) is the author's own.
 [^s6.19]: *Subul al-Hudā*, 6:19; the name Commander of the Believers from Ibn Saʿd and al-Quṭb; the verdict on the first commander from Abū Nuʿaym.

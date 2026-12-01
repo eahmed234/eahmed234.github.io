@@ -37,7 +37,7 @@ The Prophet ﷺ stayed in Madīnah for the rest of Rabīʿ al-Awwal, the month i
 
 ## The truce with Banū Ḍamrah
 
-The Prophet ﷺ made a truce with Banū Ḍamrah b. ʿAbd Manāt b. Kinānah, and their chief concluded it with him. Ibn Isḥāq, Ibn Saʿd and Abū ʿAmr name Makhshī b. ʿAmr al-Ḍamrī in this connection, whereas Ibn al-Kalbī gives ʿUmārah b. Makhshī b. Khuwaylid b. ʿAbd Fahm b. Yaʿmur b. ʿAwf b. Jadī b. Ḍamrah. Al-Amīr Abū Naṣr, under *Jadī*, gives it so, and Ibn Ḥazm, in *al-Jamharah*, likewise says that he was ʿUmārah b. Makhshī — "and Allāh knows best".[^s4.14]
+The Prophet ﷺ made a truce with Banū Ḍamrah b. ʿAbd Manāt b. Kinānah, and their chief concluded it with him. Ibn Isḥāq, Ibn Saʿd and Abū ʿUmar name Makhshī b. ʿAmr al-Ḍamrī in this connection, whereas Ibn al-Kalbī gives ʿUmārah b. Makhshī b. Khuwaylid b. ʿAbd Fahm b. Yaʿmur b. ʿAwf b. Jadī b. Ḍamrah. Al-Amīr Abū Naṣr, under *Jadī*, gives it so, and Ibn Ḥazm, in *al-Jamharah*, likewise says that he was ʿUmārah b. Makhshī — "and Allāh knows best".[^s4.14]
 
 The terms were that the Prophet ﷺ would not raid Banū Ḍamrah and they would not raid him, that they would not gather in large numbers against him, and that they would not help an enemy against him. He wrote a document between himself and them:[^s4.14]
 
@@ -57,4 +57,4 @@ No report of an acceptance of Islam by Makhshī has been seen.[^s4.14]
 
 1. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*, Imām al-Ṣāliḥī. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993, vol. 4, p. 14.
 
-[^s4.14]: *Subul al-Hudā*, 4:14. The account of the stay in Madīnah is given on the authority of Abū ʿAmr.
+[^s4.14]: *Subul al-Hudā*, 4:14. The account of the stay in Madīnah is given on the authority of Abū ʿUmar.

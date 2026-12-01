@@ -66,8 +66,8 @@ incomplete note that is fully sourced is correct; a rich note with unsourced bac
 - Gregorian dates are exempt (arithmetic); everything else, Hijrī dates and numbers included, is content.
 - **Year tags** (`2-ah`): only if a cited page states the year, or dates the event by months from the
   hijrah and/or a named month and nothing in the note puts it in another year. Counting from Rabīʿ
-  al-Awwal of year 1, months 1–10 are year 1, 11–22 year 2, 23–34 year 3…; a named month must agree. Views
-  in different years, or only a relative date: no tag.
+  al-Awwal of year 1, months 1–10 are year 1, 11–22 year 2, 23–34 year 3…; a named month must agree.
+  Views in different years (unless the page rejects the rival as an error or weak), or a relative date: no tag.
 - **Unsettled points** are not sent to the user: take the cautious reading (say less, keep the qualifier,
   name no speaker), append one line to `docs/deferred.md`, move on. `ledger/QUESTIONS.md` holds only what
   the user must rule on; its rulings and `ledger/GLOSSARY.md` are binding.

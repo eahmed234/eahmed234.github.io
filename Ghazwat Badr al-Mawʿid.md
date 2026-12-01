@@ -9,6 +9,7 @@ tags:
   - event
   - ghazwah
   - badr
+  - 4-ah
   - unverified
 date_hijri: "Shaʿbān 4 AH (Ibn Isḥāq); beginning of Dhū al-Qaʿdah (al-Wāqidī; 4 AH as Ibn Kathīr glosses it)"
 location: "[[Badr]]"
