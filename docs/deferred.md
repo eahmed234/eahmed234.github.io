@@ -157,3 +157,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-01 · backlog · S4.338.17–19 — where Ṣafwān's speech ends: «وأخذوا في الكيد والنفقة في قتال رسول الله ﷺ … ولم يقبل من أحد منهم أقل من أوقية لغزو الخندق»; the shift to the third person and «رسول الله ﷺ» in a mushrik's mouth mark it as narrative; reading taken: narrative of what Quraysh did, not Ṣafwān's speech.
 - 2026-12-01 · backlog · S4.338.15 vs S4.337.19 — Maʿbad's count «وأنهم ألفان» against «ألف وخمسمائة»: misprint or a different count; reading taken: both given, the two thousand as Maʿbad's report.
+
+## Ghazwat Buwāṭ
+
+- 2026-12-01 · fix · S 4:15 (tanbīh from *al-Rawḍ*) — subject of «ثم قال» (Ibn Hishām, or al-Rawḍ's author continuing) is ambiguous; reading taken: speaker unnamed ("the passage then says").

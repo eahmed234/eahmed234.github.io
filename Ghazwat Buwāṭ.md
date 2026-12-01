@@ -44,7 +44,7 @@ Buwāṭ is a mountain of the mountains of Juhaynah, on the side of Raḍwā, a 
 
 **Who governed Madīnah.** Ibn Saʿd says the Prophet ﷺ left [[Saʿd b. Muʿādh]] ﵁ as his deputy; Ibn Hishām and Abū ʿUmar say al-Sāʾib b. ʿUthmān b. Maẓʿūn, and *al-ʿUyūn*, *al-Ishārah* and *al-Mawrid* follow them.[^s4.15]
 
-Al-Ṣāliḥī adds a point from *al-Rawḍ*. Ibn Hishām mentions al-Sāʾib b. Maẓʿūn, brother of ʿUthmān b. Maẓʿūn, as the deputy, and then says that al-Sāʾib b. ʿUthmān, the nephew, was present at Badr. The words of *al-Rawḍ* therefore imply that the deputy was al-Sāʾib b. Maẓʿūn rather than al-Sāʾib b. ʿUthmān b. Maẓʿūn. Al-Ṣāliḥī objects to this, because the copy of the *Sīrah* has "al-Sāʾib b. ʿUthmān b. Maẓʿūn".[^s4.15]
+Al-Ṣāliḥī adds a point from *al-Rawḍ*. Ibn Hishām mentions al-Sāʾib b. Maẓʿūn, brother of ʿUthmān b. Maẓʿūn, as the deputy; the passage then says that al-Sāʾib b. ʿUthmān, the nephew, was present at Badr. The words of *al-Rawḍ* therefore imply that the deputy was al-Sāʾib b. Maẓʿūn rather than al-Sāʾib b. ʿUthmān b. Maẓʿūn. Al-Ṣāliḥī objects to this, because the copy of the *Sīrah* has "al-Sāʾib b. ʿUthmān b. Maẓʿūn".[^s4.15]
 
 **The month.** See *Date* above: Rabīʿ al-Awwal against Rabīʿ al-Ākhir.[^s4.15]
 
