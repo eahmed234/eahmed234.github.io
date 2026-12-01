@@ -162,3 +162,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Buwāṭ
 
 - 2026-12-01 · fix · S 4:15 (tanbīh from *al-Rawḍ*) — subject of «ثم قال» (Ibn Hishām, or al-Rawḍ's author continuing) is ambiguous; reading taken: speaker unnamed ("the passage then says").
+
+## Ghazwat Ḥamrāʾ al-Asad
+
+- 2026-12-01 · fix · S 4:312 (S4.312 «وتواعدوا مع النبي … سوق بدر العام المقبل») — subject of «تواعدوا» is left implicit on the page (it follows «لما أراد أبو سفيان العود»); reading taken: passive, no party named ("An appointment was also made with the Prophet ﷺ for the market of Badr…").
