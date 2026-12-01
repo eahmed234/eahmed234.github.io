@@ -83,6 +83,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · backlog · S3.336.14 — «فمر بعثمان فقال: يا بن سمية، ما أعرفني بمن تعرض، ومعه جريدة، فقال: لتكفن أو لأعترضن بها وجهك»: who passes, who speaks and who holds the palm-rib is not marked (ʿAmmār / ʿUthmān b. Maẓʿūn); reading taken: the words given without naming speakers; only "ʿAmmār … passed ʿUthmān" stated.
 - 2026-12-01 · backlog · S3.338.04 — «ثم بالسعيد لبنة ونصف أخرى» against the gloss at 3:346 «السعد ثلث اللبنة والسعيد ربعها»; reading taken: as printed ("a brick and a half of another"), the gloss not used.
 - 2026-12-01 · backlog · S3.337.04–06 — Abū Yaʿlā's chain, «إلا أن التابعي لم يسمع عن عائشة»: the *tābiʿī* is unnamed; reading taken: stated as the page states it.
+- 2026-12-01 · fix · S3.344.01 — «فكلم عمهما … أن يبتاعه منهما»، فقال: «ما تصنع به»؟ فلم يجد بدا من أن يصدقهما»: who spoke to the uncle (the Prophet ﷺ or a go-between) is not marked; reading taken: the uncle "was spoken to", no speaker named.
+- 2026-12-01 · fix · S3.336.01 — the print closes a quotation after «ترغيبا لهم في العمل» with no opening mark, so whether the purpose is the Ṣaḥīḥ's or al-Ṣāliḥī's is unmarked; reading taken: the purpose cited to 3:336 with no attribution either way.
+- 2026-12-01 · fix · K447 — ledger has no entry for the editor's note (taḥqīq) on «[تقتله الفئة الباغية]»; the note cites it as no. 447, editor's note (taḥqīq), from the remark at K447.02.
+- 2026-12-01 · fix · S3.349.14 — ledger has no gloss entry for «العرعر» = «شجر السرو» (3:350); a `- note:` added to S3.349.14 and the note renders *ʿarʿar* (cypress), citing 3:350.
 
 ## al-Muʾākhāh
 
