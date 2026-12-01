@@ -28,7 +28,11 @@ Layout (repository root):
 | `site_search.py` | Post-build step: other names and spellings in the search index, redirects, disambiguation pages (see `docs/site.md`) |
 | `site_search.json` | Hand-kept search names and alias rulings read by `audit.py` and `site_search.py` |
 | `review/` | Generated source sheets and triage reports — git-ignored, Quartz-ignored |
-| `.claude/skills/`, `rewrite-queue.sh` | The ledger / rewrite / verify procedures, and the script that runs them over `review/queue.txt` |
+| `.claude/skills/`, `rewrite-queue.sh` | The ledger / rewrite / verify / blind-audit / fix procedures, and the script that runs them over `review/queue.txt` |
+| `docs/queue-done.txt`, `docs/queue-done.<skill>.txt` | Notes the queue has finished (all steps, or one skill run with `ONLY=`); `queue-done.audit-note.txt` lists every note that has passed the blind audit |
+| `docs/audit-log.tsv`, `docs/queue-held.txt` | One row per blind audit (date, note, pass, claims, major, minor, applied, rejected, deferred, outcome); notes whose major finding survived the re-audit, with the reason |
+| `spot_check.py` | The owner's acceptance sampling: draws claims from finished notes onto a sheet for a reader of Arabic and records the verdicts (see **Spot checks**) |
+| `docs/spot-checks/` | One JSON record per reviewed batch (the verdicts and the outcome) — tracked; the sheets themselves go to `review/spotcheck/` (git-ignored) |
 | `docs/site.md` | How the site is built, navigated and searched — read only when working on the site |
 | `ledger/` | Claim ledgers: one file per source chapter or entry, read once and reused (see `ledger/README.md`) — tracked, Quartz-ignored |
 | `build.sh`, `quartz.config.yaml`, `patch-quartz.mjs`, `custom.scss`, `.github/` | Site build |
@@ -55,9 +59,39 @@ pushes from Obsidian go there without deploying. The user publishes when ready, 
 - Through the device bridge, git cannot delete its own lock files until deletion is permitted. Request
   it once, before the first git command that writes.
 - The procedures are the skills in `.claude/skills/`: `ledger` (read a chapter once into `ledger/`),
-  `rewrite-note` (write a note from ledgers), `verify-note` (second reader; fixes what it finds) and
-  `restyle-note` (wording-only pass on a rewritten note).
-  `rewrite-queue.sh` runs the last two over a list of notes.
+  `rewrite-note` (write a note from ledgers), `verify-note` (second reader; fixes what it finds),
+  `audit-note` (blind third reader: the note against its pages, without the ledgers; reports only),
+  `fix-note` (applies the blind report, re-checking each finding on the page) and `restyle-note`
+  (wording-only pass on a rewritten note). `rewrite-queue.sh` runs them over a list of notes, one fresh
+  session per step: ledger if missing → rewrite → verify → blind audit → fix → re-audit → checks.
+
+### The blind audit
+
+Verify-note checks the note against its ledger, so a misreading in the ledger's English passes both the
+rewrite and the verify. An independent audit of the first 26 queue notes, by readers who did not see the
+ledgers, still found about 3% of claims wrong — mostly frontmatter values, epithet and lead citations one
+page off, where a quoted authority's words end, and small translation slips. The queue therefore ends each
+note with `audit-note`, which may not open `ledger/`, the packet or earlier reports (the script also
+denies its Read tool those paths). If it finds anything, `fix-note` re-reads each finding's page, applies,
+rejects or defers it, and corrects the same wording in the ledger (never its Arabic or ids); if it found a
+MAJOR error, a fresh blind audit runs once more. A note with a major finding after that is not marked done:
+it goes to `docs/queue-held.txt` and the run moves on; held notes are skipped until their line is deleted.
+The fixer never changes tags, titles, aliases or link targets — the script stops if it does.
+`ONLY=audit-note ./rewrite-queue.sh docs/queue-done.txt` brings notes finished before this step up to the
+same standard. `docs/audit-log.tsv` records which notes passed the machine audit; it changes no tag:
+`unverified` stays until the owner checks the note himself.
+
+### Spot checks
+
+The machine audit is still machine-read, and the owner cannot read every note against the books. The human gate is acceptance sampling by a friend who reads Arabic, using `spot_check.py`:
+
+```
+python3 spot_check.py make --from docs/queue-done.txt --claims 30   # sheet -> review/spotcheck/<batch>.html
+python3 spot_check.py ingest results.json                           # record it, print PASS or FAIL
+python3 spot_check.py status [<batch>]                              # list batches, or reprint one report
+```
+
+`make` draws a random sample (seeded; the seed is printed) from the notes given, about a third of it frontmatter values, epithets and lead paragraphs, and writes one self-contained HTML sheet. Each item shows the English claim, its citation and the Arabic of the cited page, matn and *taḥqīq* apart. The reviewer marks it Right, Imprecise, Wrong or Can't tell and sends back the exported results file. `ingest` checks it against the sheet's manifest, stores the verdicts in `docs/spot-checks/<batch>.json` and prints the outcome with a fix list of every Wrong and Imprecise item. A batch **passes** with no Wrong and Imprecise at most 5% of the items judged (Can't tell is listed and left out of the count); `--max-wrong` and `--max-imprecise` change the bar. The tool edits no note, ledger or tag: fixes go through `fix-note` or by hand, and a PASS leaves `unverified` where it is.
 
 ## Site build and search — see `docs/site.md`
 

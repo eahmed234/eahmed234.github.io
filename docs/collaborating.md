@@ -46,26 +46,38 @@ Do this once, with the owner, before any batch. It is the test that Copilot foll
 ```bash
 git pull
 printf '%s\n' "Ghazwat Badr al-Mawʿid" > review/queue.txt     # or any short note from docs/rewrite-order.txt
-AGENT=copilot MODEL=claude-sonnet-4.5 ./rewrite-queue.sh
+AGENT=copilot MODEL=claude-sonnet-4.5 AUDIT_MODEL=claude-opus-4.5 ./rewrite-queue.sh
 ```
 
-Then read the new note, its ledger in `ledger/`, and `review/<note>.verify.md` together. If it looks right,
+`AUDIT_MODEL` is the model of the blind audit (and of its fix, unless `FIX_MODEL` is set). It defaults
+to `opus`, which is Claude Code's name, so with Copilot give the full name of the newest Opus that
+`/model` lists; the script stops and says so if you leave it out.
+
+Then read the new note, its ledger in `ledger/`, `review/<note>.verify.md`, and the blind audit's
+`review/<note>.blind.md` and `review/<note>.fixes.md` together. If it looks right,
 push (`git push origin drafts`).
 
 ## The routine
 
 ```bash
 git pull                                                          # 1. take the latest drafts
-AGENT=copilot MODEL=claude-sonnet-4.5 LIMIT=10 \
+AGENT=copilot MODEL=claude-sonnet-4.5 AUDIT_MODEL=claude-opus-4.5 LIMIT=10 \
   ./rewrite-queue.sh docs/rewrite-order.txt                       # 2. the next ten notes in order
 git push origin drafts                                            # 3. hand them back
 ```
 
 - `docs/rewrite-order.txt` is the full list in order; finished notes are skipped, so it never needs editing.
 - `LIMIT=10` stops after ten notes. Leave it out to run until the list ends or something fails.
-- Each note runs: ledger (only if its chapter has none) → rewrite → verify → audit, each in a fresh
-  session, each committed by the script.
-- The full answer from each session is in `review/logs/`; the verifier's report is `review/<note>.verify.md`.
+- Each note runs: ledger (only if its chapter has none) → rewrite → verify → blind audit → fix (only if
+  the audit found something) → re-audit (only if it found a major error) → checks, each in a fresh
+  session, each committed by the script. The blind audit reads the note against the book pages without
+  the ledgers, so it catches what the ledger got wrong.
+- The full answer from each session is in `review/logs/`; the verifier's report is
+  `review/<note>.verify.md`, the blind audit's `review/<note>.blind.md`, the fixer's `review/<note>.fixes.md`.
+- A note whose major error survives the re-audit is **held**: it is listed in `docs/queue-held.txt` with
+  the reason, left out of `docs/queue-done.txt`, and the run goes on. Tell the owner; do not delete the
+  line yourself (deleting it makes the next run try the note again).
+- Every audit adds a row to `docs/audit-log.tsv`; it is committed with the notes, so push it too.
 
 ## When something stops
 

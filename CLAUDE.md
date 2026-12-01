@@ -11,10 +11,12 @@ An Obsidian vault (git) holding an English wiki of the *Sīrah* from an orthodox
 as **nabiwiki** (https://eahmed234.github.io/) by Quartz. Notes are `*.md`, **flat in the root**;
 `The Sīrah.md` is the hub and **every note must be linked from it** (the audit fails on orphans). Unresolved
 wikilinks are intentional — never remove them. `ledger/` holds claim ledgers (one per source chapter or
-entry); `.claude/skills/` the procedures (`ledger`, `rewrite-note`, `verify-note`, `restyle-note`);
-`rewrite-queue.sh` runs them over a list (with Claude Code or, `AGENT=copilot`, GitHub Copilot CLI —
-see `docs/collaborating.md`; finished notes are listed in `docs/queue-done.txt`); `review/` is scratch
-(git-ignored).
+entry); `.claude/skills/` the procedures (`ledger`, `rewrite-note`, `verify-note`, `audit-note`,
+`fix-note`, `restyle-note`); `rewrite-queue.sh` runs them over a list (with Claude Code or,
+`AGENT=copilot`, GitHub Copilot CLI — see `docs/collaborating.md`; finished notes are listed in
+`docs/queue-done.txt`); `review/` is scratch (git-ignored). After verify, `audit-note` re-reads the note
+against its pages **blind** (never opening `ledger/` or the packet) and `fix-note` applies its report;
+every audit is a row in `docs/audit-log.tsv`, and notes still failing are in `docs/queue-held.txt`.
 
 ## Git
 
@@ -79,3 +81,5 @@ resolve each) · `--no-content` (structural checks; must pass) · `--ledger` (sn
 `--renumber "<ledger>"` (fix entry ids in one step) · `--exists` · `--questions` · `--sheet`. Flag meanings
 and the audit's limits: `docs/handbook.md`, "Audit tooling". **Make many small changes in one command or one
 file write, never as a chain of single edits.**
+
+`python3 spot_check.py make|ingest|status` — the owner's acceptance sampling: a random sample of claims from finished notes goes to a reader of Arabic on one HTML sheet, and the verdicts come back as PASS or FAIL for the batch; it edits no note, ledger or tag (`docs/handbook.md`, "Spot checks").
