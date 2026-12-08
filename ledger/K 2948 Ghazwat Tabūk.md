@@ -14,7 +14,7 @@ Kaʿb b. Mālik said: the Messenger of Allāh ﷺ would seldom intend an expedit
 
 ### K2948.02 · matn · plain
 > فغزاها رسول الله صلى الله عليه وآله وسلم في حر شديد واستقبل سفرا بعيدا ومفازا واستقبل غزو عدو كثير
-The Messenger of Allāh ﷺ fought it in intense heat, facing a long journey, a waterless desert, and an expedition against a numerous enemy.
+The Messenger of Allāh ﷺ campaigned in it in intense heat, facing a long journey, a waterless desert, and an expedition against a numerous enemy.
 
 ### K2948.03 · matn · plain
 > فجلى للمسلمين أمرهم ليتأهبوا أهبة عدوهم وأخبرهم بوجهه الذي يريد
@@ -77,7 +77,7 @@ By Allāh, two riding beasts had never been together with him before it, until h
 
 ### K4418.07 · matn · plain
 > ولم يكن رسول الله صلى الله عليه وآله وسلم يريد غزوة إلا ورى بغيرها، حتى كانت تلك الغزوة غزاها رسول الله صلى الله عليه وآله وسلم في حر شديد، واستقبل سفرا بعيدا، ومفازا، وعدوا كثيرا
-The Messenger of Allāh ﷺ never intended an expedition without concealing it by another, until that expedition, which he fought in intense heat, facing a long journey, a waterless desert and a numerous enemy.
+The Messenger of Allāh ﷺ never intended an expedition without concealing it by another, until that expedition, which he campaigned in in intense heat, facing a long journey, a waterless desert and a numerous enemy.
 
 ### K4418.08 · matn · plain
 > فجلى للمسلمين أمرهم ليتأهبوا أهبة غزوهم فأخبرهم بوجهه الذي يريد، والمسلمون مع رسول الله صلى الله عليه وآله وسلم كثير ولا يجمعهم كتاب حافظ - يريد الديوان
