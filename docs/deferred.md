@@ -169,3 +169,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Ḥamrāʾ al-Asad
 
 - 2026-12-01 · fix · S 4:312 (S4.312 «وتواعدوا مع النبي … سوق بدر العام المقبل») — subject of «تواعدوا» is left implicit on the page (it follows «لما أراد أبو سفيان العود»); reading taken: passive, no party named ("An appointment was also made with the Prophet ﷺ for the market of Badr…").
+
+## Mawlid al-Nabī
+
+- 2026-12-08 · ledger · S1.325.02, S1.326.02 — the print has «ابنة عبد الله» ("ʿAbdullāh's daughter") where the chapter concerns ʿAbdullāh himself being married to Āminah; reading taken: say only that ʿAbd al-Muṭṭalib had ʿAbdullāh marry Āminah (S1.326.06–07).
+- 2026-12-08 · ledger · S1.344.04 — the print gives the midwife as «الشفاء بنت عمرو بن عوف» (ʿAmr b. ʿAwf), while the old note and hub say bint ʿAwf; reading taken: as printed; a note should not add or drop "ʿAmr" beyond the page.
+- 2026-12-08 · ledger · S1.353.02 — the print says «كسرى أبرويز» dammed al-Dijlah at the birth, but the gharīb (1:356) names Anūshirwān as the king at the birth and Abrawīz as the one who tore the letter; reading taken: say "Kisrā" only, naming neither.
+- 2026-12-08 · ledger · S1.336.01 — across the page break the subject of «وصححه … وزاد» (1:335→1:336) is not clear; reading taken: no speaker named for the grading or the addition.
+- 2026-12-08 · ledger · S1.347.07 — the print «ومن حديث ابنة عبد الله» is likely a slip for «ابن عبد الله»; reading taken: not used.
