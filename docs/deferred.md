@@ -204,3 +204,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-08 · ledger · S3.128.02 — Ibn Daḥyah's and al-Suhaylī's correspondences between each prophet met and a year of the hijrah are their own inferences and carry dates; reading taken: not ledgered as facts, only the prophets' positions and the wisdoms attributed by name are entered.
 - 2026-12-08 · ledger · S3.159.02 — *tanbīh* 111 (the glossary, 3:158–176) and the long *uṣūl* debate on abrogation (3:150–153) were ledgered only in brief or skipped; reading taken: nothing from the skipped parts is to be used in the note without a fresh read of the page.
+- 2026-12-08 · rewrite · S3.65.03 — "al-Qāḍī" is printed without a name and the hub line dates the event "3 BH / 620 CE" against the disputed one-year/five-years views; reading taken: the note says "al-Qāḍī", gives both views and carries no year tag (the hub date is left unchanged).
