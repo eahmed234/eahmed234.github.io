@@ -214,3 +214,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S3.204.12 — «يعني المسلمين» after «وأنا كفيل على قومي» is not attributed on the page; reading taken: gloss not attributed to anyone
 - 2026-12-08 · ledger · S3.202.16 — «يعني البراء بن معرور» after ʿAwn b. Ayyūb's line is not attributed; reading taken: no speaker named
 - 2026-12-08 · ledger · S3.206.07 — the print «فقال هل العباس بن عبادة» looks like a misprint for «فقال له»; reading taken: "al-ʿAbbās b. ʿUbādah said"
+- 2026-12-08 · verify · S3.203.20 (3:203 n. 2) — «هي نسيبة بنت كعب» after Ibn Isḥāq's report on Asmāʾ reads as identifying Asmāʾ with Nusaybah, against the main text's two women; reading taken: editors' note reported as printed, no reconciliation stated
