@@ -67,6 +67,17 @@ pushes from Obsidian go there without deploying. The user publishes when ready, 
   `fix-note` (applies the blind report, re-checking each finding on the page) and `restyle-note`
   (wording-only pass on a rewritten note). `rewrite-queue.sh` runs them over a list of notes, one fresh
   session per step: ledger if missing → rewrite → verify → blind audit → fix → re-audit → fix of the re-audit's minor findings → checks.
+  Four things keep large notes cheap and sound (added 2026-12-08 after an audit of six large notes):
+  a long chapter's ledger is built **one part per session** (`review/<note>.ledger-state.txt` records the
+  page reached); one further session ledgers the **Bukhārī and Muslim reports** whose numbers the
+  editors' notes of the chapter give (`python3 audit.py --sahihayn "<note>"` lists them,
+  `--find-report <Arabic words>` finds one by its text; result in `review/<note>.sahihayn.md`;
+  `SAHIHAYN=0` skips it); a long note is **verified in parts** (`--packet "<note>" --parts`, then
+  `--part K/N`: its sections with only the ledger entries they cite), so every section is read; and a
+  note whose prose is heavy (`--readability "<note>"`: mean sentence over 30 words, 8 sentences over 60,
+  3 paragraphs over 250, or any voice flag) gets the **restyle** pass before the blind audit
+  (`RESTYLE=0` skips it; the script discards the pass if it changed a footnote, heading, link, Arabic
+  quotation or the frontmatter).
 
 ### The blind audit
 

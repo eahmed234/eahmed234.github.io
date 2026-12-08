@@ -23,6 +23,15 @@ python3 audit.py --note "<name>"
 In QUEUE MODE the prompt says the packet and the audit's output (`review/<name>.audit.txt`) are already
 written: read those two files and run none of the three commands above; run no git command at all.
 
+**PART MODE** (the prompt says so; the queue script splits a long note, so that every part is read in
+full instead of the whole being sampled). The packet's Summary names your sections, and its own ledgers
+are cut down to the entries on the pages those sections cite. Verify **only those sections**, clause by
+clause, every one of them — "spot-checked" is not a valid result for a part. Edit only those sections of
+the note (and the ledgers); the frontmatter, epithet line and lead belong to part 1. An entry you need
+that is not in the packet is in the full ledger in `ledger/`: grep for its id or its page, do not read the
+whole file. Write your report to `review/<name>.verify.<k>.md` (the script joins the parts), in the format
+of section 5, with a real count on the `Supported` line.
+
 The packet's "old note" section is the note as it now stands. **Collect every fix first, then apply them
 all at once** — one Write of the whole note (or one short script), and one per ledger — not a chain of
 single Edits: every Edit is a turn that re-sends the whole session.

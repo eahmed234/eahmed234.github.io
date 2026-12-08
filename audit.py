@@ -1470,7 +1470,206 @@ def ledger_mentions(ledgers, keys):
     return out
 
 
-def write_packet(name, notes, aliases, corpora):
+# ── Parts of a long note (for a verify that reads all of it), Ṣaḥīḥayn leads, readability ──────────────
+
+def _entry_page(eid):
+    m = re.match(r"([SIB])(\d+)\.(\d+)\.", eid)
+    if m:
+        return (m.group(1), int(m.group(2)), int(m.group(3)))
+    m = re.match(r"([KM])(\d+)\.", eid)
+    return (m.group(1), int(m.group(2)), 0) if m else None
+
+
+def _cited_pages(text, defs):
+    """{(book, vol, page)} (page 0 = a ḥadīth number) cited by the footnotes used in this text."""
+    out = set()
+    for key in set(FOOTREF_RE.findall(text)):
+        for c in parse_citations(defs.get(key, "")):
+            for n in c.numbers:
+                out.add((c.book, int(n), 0))
+            for v, a, b in c.refs:
+                if b - a <= 60:
+                    out.update((c.book, v, x) for x in range(a, b + 1))
+    return out
+
+
+def note_sections(raw):
+    """(footnote definitions, [(title, text)]): the frontmatter and lead first, then each `##` section
+    except References."""
+    defs, body = {}, []
+    for l in raw.split("\n"):
+        m = FOOTDEF_RE.match(l)
+        if m:
+            defs[m.group(1)] = m.group(2)
+        else:
+            body.append(l)
+    secs, title, cur = [], "Frontmatter, epithet line and lead", []
+    for l in body:
+        m = re.match(r"^## +(.*)", l)
+        if m:
+            secs.append((title, "\n".join(cur)))
+            title, cur = m.group(1).strip(), []
+        else:
+            cur.append(l)
+    secs.append((title, "\n".join(cur)))
+    return defs, [(ti, tx) for ti, tx in secs if ti.lower() != "references"]
+
+
+PART_BYTES = 110_000      # ledger text one verify session can read in full, beside the note
+MAX_PARTS = 6
+
+
+def note_parts(raw, own):
+    """Split a note's sections into consecutive groups, so that the ledger entries behind each group
+    fit in one session. Returns (defs, sections, [[section index…]…])."""
+    defs, secs = note_sections(raw)
+    size = {}
+    for _, _, entries, _, _ in own:
+        for eid, etext in entries:
+            pg = _entry_page(eid)
+            if pg:
+                size[pg] = size.get(pg, 0) + len(etext.encode("utf-8"))
+    pages = [_cited_pages(tx, defs) for _, tx in secs]
+    total = sum(size.get(pg, 0) for pg in set().union(*pages)) if pages else 0
+    n = max(1, min(MAX_PARTS, len(secs), -(-total // PART_BYTES)))
+    weights = [sum(size.get(pg, 0) for pg in pp) for pp in pages]
+    target, groups, cur, acc = sum(weights) / n, [], [], 0
+    for i, w in enumerate(weights):
+        left_secs, left_groups = len(secs) - i, n - len(groups)
+        if cur and len(groups) < n - 1 and (acc + w / 2 > target or left_secs <= left_groups - 1):
+            groups.append(cur)
+            cur, acc = [], 0
+        cur.append(i)
+        acc += w
+    groups.append(cur)
+    return defs, secs, groups
+
+
+def own_ledgers(name, notes):
+    """The ledgers that are this note's own, by the same rule as the packet."""
+    note = notes[name]
+    fm, ntype = note["fm"], note["fm"].get("type", "?")
+    primary = defaultdict(set)
+    for c in parse_citations(str(fm.get("primary_source", ""))):
+        for v, a, b in c.refs:
+            if b - a <= 400:
+                primary[(c.book, v)].update(range(a, b + 1))
+    own = []
+    for L in read_ledgers():
+        lname, head, entries, cover, feeds = L
+        if ntype == "person":
+            is_own = any(cover.get(k, set()) & pp for k, pp in primary.items() if k[0] == "I") or (
+                name in feeds and all(k[0] == "I" for k in cover))
+        else:
+            is_own = name in feeds or any(cover.get(k, set()) & pp for k, pp in primary.items() if k[0] == "S")
+        if is_own:
+            own.append(L)
+    return own
+
+
+_HADITH_OTHERS = re.compile(r"مسلم|[أا]حمد|البيهقي|النسا[ئي]ي|الترمذي|[أا]بو داود|ابن ماج[ةه]|الدارمي|الحاكم|الطبراني|ابن حبان|مالك")
+_NOT_THE_SAHIH = re.compile(r"\s*في\s+(?:التاريخ|ال[أا]دب|خلق|القراءة|رفع|الضعفاء)")
+
+
+def sahihayn_leads(text, corpora):
+    """{'K': {n…}, 'M': {n…}}: ḥadīth numbers the editors' notes give for al-Bukhārī («البخاري … (٤١٩٦)») and
+    Muslim («مسلم … (١٢٣/ ١٨٠٢)»), kept only when that number exists in the corpus."""
+    lat = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+    out = {"K": set(), "M": set()}
+    for m in re.finditer("البخاري", text):
+        seg = text[m.end():m.end() + 110]
+        if _NOT_THE_SAHIH.match(seg):
+            continue
+        cut = _HADITH_OTHERS.search(seg)
+        seg = seg[:cut.start()] if cut else seg
+        for grp in re.findall(r"\(([٠-٩0-9،, ]+)\)", seg):
+            out["K"].update(int(x) for x in re.findall(r"\d+", grp.translate(lat)))
+    for m in re.finditer("مسلم", text):
+        seg = text[m.end():m.end() + 60]
+        for num in re.findall(r"\(\s*[٠-٩0-9]+\s*/\s*([٠-٩0-9]+)\s*\)", seg):
+            out["M"].add(int(num.translate(lat)))
+    return {b: {n for n in ns if str(n) in corpora[b].hadith} for b, ns in out.items()}
+
+
+def print_sahihayn(name, notes, corpora):
+    """What the note's own ledgers owe the Ṣaḥīḥayn: the reports the chapter's pages name, against the
+    K/M entries the ledgers hold. Last line: `MISSING K n… M n…`, or `MISSING none`."""
+    own = own_ledgers(name, notes)
+    if not own:
+        print("no own ledger yet\nMISSING none")
+        return 0
+    pages, have, named = set(), {"K": set(), "M": set()}, 0
+    for _, _, entries, cover, _ in own:
+        for (b, v), pp in cover.items():
+            if b in "KM":
+                have[b].add(v)
+            elif b == "S":
+                pages.update((v, p) for p in pp)
+    leads = {"K": set(), "M": set()}
+    for v, p in sorted(pages):
+        r = corpora["S"].raw(v, p)
+        if not r:
+            continue
+        named += len(re.findall("البخاري|مسلم|الشيخان", r[0]))
+        got = sahihayn_leads(r[1], corpora)
+        for b in "KM":
+            leads[b] |= got[b]
+    miss = {b: sorted(leads[b] - have[b]) for b in "KM"}
+    fmt = lambda d: "; ".join(f"{b} " + ", ".join(map(str, sorted(d[b]))) for b in "KM" if d[b]) or "none"
+    print(f"own ledgers: {len(own)}; Subul pages: {len(pages)}; the matn names al-Bukhārī, Muslim or the two Shaykhs {named} times")
+    print(f"numbers the editors' notes give: {fmt(leads)}")
+    print(f"already ledgered: {fmt(have)}")
+    print("MISSING " + (" ".join(f"{b} " + " ".join(map(str, miss[b])) for b in "KM" if miss[b]) or "none"))
+    return 0
+
+
+def find_report(words, corpora):
+    """Ḥadīth numbers in al-Bukhārī and Muslim whose text contains these Arabic words, in this order."""
+    want = ar_skeleton(" ".join(words))
+    if len(want) < 6:
+        print("give a few distinctive Arabic words")
+        return 1
+    hits = 0
+    for b in "KM":
+        corp = corpora[b]
+        for num, keys in sorted(corp.hadith.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0):
+            keys = [keys] if isinstance(keys, str) else keys
+            text = "\n".join((corp.raw(*map(int, k.split(":"))) or ("", ""))[0] for k in keys)
+            if want not in ar_skeleton(text):
+                continue
+            rep_ = extract_report(b, num, text) or ""
+            if want not in ar_skeleton(rep_):
+                continue
+            hits += 1
+            print(f"{b} {num}: " + _TASHKIL.sub("", rep_).replace("\n", " ")[:160])
+            if hits >= 25:
+                print("(more than 25 — add words)")
+                return 0
+    if not hits:
+        print("no report found — try fewer or other words (the wording may differ between the books)")
+    return 0
+
+
+def readability(raw):
+    """Counts that show whether a note needs a wording pass, and the verdict."""
+    defs, secs = note_sections(raw)
+    body = "\n".join(tx for _, tx in secs)
+    body = re.sub(r"(?s)\A---\n.*?\n---\n", "", body)
+    clean = FOOTREF_RE.sub("", body)
+    clean = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", clean)
+    clean = re.sub(r"«[^»]*»", "«»", clean)               # an Arabic quotation is not English prose
+    paras = [p for p in clean.split("\n") if len(p.split()) > 20 and not p.startswith(("#", "*", ">"))]
+    sents = [s for p in paras for s in re.split(r"(?<=[.!?])[\"”’)]*\s+(?=[\"“‘(]*[A-ZʿʾĀĪŪḤṢḌṬẒ])", p)]
+    wl = [len(s.split()) for s in sents] or [0]
+    out = {"words": len(clean.split()), "mean_sentence": round(sum(wl) / len(wl)),
+           "long_sentences": sum(x > 60 for x in wl), "long_paragraphs": sum(len(p.split()) > 250 for p in paras),
+           "voice": len(voice_findings("x", raw))}
+    out["restyle"] = (out["voice"] > 0 or out["mean_sentence"] > 30 or out["long_sentences"] >= 8
+                      or out["long_paragraphs"] >= 3)
+    return out
+
+
+def write_packet(name, notes, aliases, corpora, part=None, lean=False):
     note = notes[name]
     fm, raw = note["fm"], note["raw"]
     ntype = fm.get("type", "?")
@@ -1526,6 +1725,29 @@ def write_packet(name, notes, aliases, corpora):
              + (f", plus {len(mentions) - named} neighbouring disputed entries" if len(mentions) > named else "")
              + " (below)",
              "- **Branch:** run `git branch --show-current` before committing; it must be `drafts`."]
+    part_pages = None
+    if part:
+        pdefs, psecs, pgroups = note_parts(raw, own)
+        frozen = os.path.join(REVIEW_DIR, f"{name}.parts.json")
+        if os.path.exists(frozen):
+            titles = [ti for ti, _ in psecs]
+            saved = json.load(open(frozen, encoding="utf-8"))
+            pgroups = [[titles.index(ti) for ti in g if ti in titles] for g in saved]
+            extra = [i for i in range(len(titles)) if not any(i in g for g in pgroups)]
+            if extra and pgroups:
+                pgroups[-1] += extra          # a section added since the split goes to the last part
+        k, n = part
+        if n != len(pgroups) or not 1 <= k <= n:
+            print(f"this note splits into {len(pgroups)} part(s), not {n}: use --parts to see them")
+            return 1
+        part_pages = set().union(*(_cited_pages(psecs[i][1], pdefs) for i in pgroups[k - 1]))
+        lines.insert(0, f"- **PART {k} of {n}.** Verify only these sections: "
+                     + "; ".join(f"“{psecs[i][0]}”" for i in pgroups[k - 1])
+                     + ". The own ledgers below are cut down to the entries on the pages these sections cite "
+                     "(the full ledgers are in `ledger/`); the other sections belong to other parts.")
+    if lean:
+        lines.insert(0, "- **LEDGER CONTINUATION.** Earlier parts of this chapter are already ledgered: only their "
+                     "headers and the last entries of the latest part are shown, for the page reached and the ids.")
     if ntype == "person":
         lines.append("- **Person note:** only its *al-Iṣābah* entry (and any Ṣaḥīḥayn report cited) is printed below. "
                      "Other chapters are used only through existing ledgers; list the rest as \"not yet ledgered\".")
@@ -1559,8 +1781,16 @@ def write_packet(name, notes, aliases, corpora):
     if os.path.exists(gl):
         S("Glossary (`ledger/GLOSSARY.md`)", open(gl, encoding="utf-8").read().split("\n", 1)[1])
 
-    for lname, head, entries, cover, feeds in own:
-        S(f"Own ledger: `ledger/{lname}` ({len(entries)} entries)", head + "\n\n" + "\n\n".join(e for _, e in entries))
+    for li, (lname, head, entries, cover, feeds) in enumerate(own):
+        shown = entries
+        if part_pages is not None:
+            shown = [(i, e) for i, e in entries if _entry_page(i) in part_pages]
+            if not shown:
+                continue
+        elif lean:
+            shown = entries[-4:] if li == len(own) - 1 else []
+        S(f"Own ledger: `ledger/{lname}` ({len(entries)} entries" + (f", {len(shown)} shown" if len(shown) != len(entries) else "") + ")",
+          head + "\n\n" + "\n\n".join(e for _, e in shown))
 
     if mentions:
         # Show the first 80 entries that name the note, with the other sides that go with them.
@@ -1576,7 +1806,7 @@ def write_packet(name, notes, aliases, corpora):
           + (f"\n\n({named - 80} more naming it not shown)" if named > 80 else ""))
 
     # source pages not yet in a ledger
-    if not own:
+    if not own or lean:
         README = os.path.join(LEDGER_DIR, "README.md")
         if os.path.exists(README):
             S("Ledger format (`ledger/README.md`)", open(README, encoding="utf-8").read().split("\n", 1)[1])
@@ -1600,7 +1830,7 @@ def write_packet(name, notes, aliases, corpora):
         if not pp:
             continue
         lo, hi = pp[0], pp[-1]
-        if b == "S" and ntype != "person" and not own:
+        if b == "S" and ntype != "person" and (not own or lean):
             lo, hi = max(1, lo - 1), hi + 1        # chapter boundaries: the page before and after
         if hi - lo + 1 > 25:
             big.append((b, v, lo, hi))
@@ -1801,8 +2031,39 @@ def run(args):
         return renumber_ledger(args.renumber)
     if args.packet:
         notes_, aliases_ = load_notes()
-        return write_packet(resolve_note(notes_, args.packet), notes_, aliases_,
-                            make_corpora(load_or_build_indices(force=args.reindex)))
+        nm = resolve_note(notes_, args.packet)
+        if args.parts:
+            # The split is written down, so that every part of one verify sees the same one even after
+            # an earlier part has edited the note or a ledger. Delete the file to split afresh.
+            _, psecs, pgroups = note_parts(notes_[nm]["raw"], own_ledgers(nm, notes_))
+            os.makedirs(REVIEW_DIR, exist_ok=True)
+            with open(os.path.join(REVIEW_DIR, f"{nm}.parts.json"), "w", encoding="utf-8") as fh:
+                json.dump([[psecs[i][0] for i in g] for g in pgroups], fh, ensure_ascii=False)
+            for k, g in enumerate(pgroups, 1):
+                print(f"part {k}: " + "; ".join(psecs[i][0] for i in g))
+            print(f"PARTS {len(pgroups)}")
+            return 0
+        part = None
+        if args.part:
+            pm = re.fullmatch(r"(\d+)/(\d+)", args.part)
+            if not pm:
+                print("--part takes K/N, e.g. --part 2/3")
+                return 1
+            part = (int(pm.group(1)), int(pm.group(2)))
+        return write_packet(nm, notes_, aliases_, make_corpora(load_or_build_indices(force=args.reindex)),
+                            part=part, lean=args.lean)
+    if args.sahihayn:
+        notes_, _ = load_notes()
+        return print_sahihayn(resolve_note(notes_, args.sahihayn), notes_,
+                              make_corpora(load_or_build_indices(force=args.reindex)))
+    if args.find_report:
+        return find_report(args.find_report, make_corpora(load_or_build_indices(force=args.reindex)))
+    if args.readability:
+        notes_, _ = load_notes()
+        r = readability(notes_[resolve_note(notes_, args.readability)]["raw"])
+        print(" · ".join(f"{k.replace('_', ' ')} {v}" for k, v in r.items() if k != "restyle"))
+        print("RESTYLE " + ("yes" if r["restyle"] else "no"))
+        return 0
     if args.voice:
         for b, n in sorted(load_notes()[0].items()):
             if voice_findings(b, n["raw"]):
@@ -2010,6 +2271,12 @@ if __name__ == "__main__":
     ap.add_argument("--out", metavar="PATH", help="with --page, write the pages to PATH instead of printing them")
     ap.add_argument("--exists", nargs="+", metavar="NAME", help="say which names (titles or aliases) have a note, for linking")
     ap.add_argument("--packet", metavar="NAME", help="write review/<NAME>.packet.md: everything a rewrite needs, in one file")
+    ap.add_argument("--parts", action="store_true", help="with --packet, only say into how many parts a long note splits for verify")
+    ap.add_argument("--part", metavar="K/N", help="with --packet, the packet for part K of N: its sections, and only the ledger entries on their pages")
+    ap.add_argument("--lean", action="store_true", help="with --packet, for continuing a long chapter's ledger: earlier parts as headers only")
+    ap.add_argument("--sahihayn", metavar="NAME", help="the Bukhārī and Muslim reports a note's chapter names, against the K/M entries its ledgers hold")
+    ap.add_argument("--find-report", nargs="+", metavar="WORD", help="find a ḥadīth number in al-Bukhārī or Muslim by a few Arabic words of its text")
+    ap.add_argument("--readability", metavar="NAME", help="sentence and paragraph lengths of a note, and whether it needs the restyle pass")
     ap.add_argument("--renumber", metavar="LEDGER", help="renumber a ledger's entry ids (and their mentions in QUESTIONS.md) in one step")
     ap.add_argument("--voice", action="store_true", help="list rewritten notes whose prose narrates its sources (for the restyle-note skill)")
     ap.add_argument("--questions", action="store_true", help="list the notes with open questions in ledger/QUESTIONS.md")

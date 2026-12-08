@@ -69,7 +69,9 @@ git push origin drafts                                            # 3. hand them
 - `docs/rewrite-order.txt` is the full list, in order of exposure (notes linked from `Start Here.md` first,
   then the most-flagged, then people); finished notes are skipped, so it never needs editing.
 - `LIMIT=10` stops after ten notes. Leave it out to run until the list ends or something fails.
-- Each note runs: ledger (only if its chapter has none) → rewrite → verify → blind audit → fix (only if
+- Each note runs: ledger (only if its chapter has none; in parts for a long chapter, then the Bukhārī and
+  Muslim reports it names) → rewrite → verify (in parts for a long note) → restyle (only if its prose is
+  heavy) → blind audit → fix (only if
   the audit found something) → re-audit (only if it found a major error; its minor findings are fixed too) → checks, each in a fresh
   session, each committed by the script. The blind audit reads the note against the book pages without
   the ledgers, so it catches what the ledger got wrong.

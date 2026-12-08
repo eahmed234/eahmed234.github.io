@@ -45,6 +45,32 @@ may be in it that the page does not say.
 - **Write the ledger in one Write**, or one Write per part of a long chapter. Number the entries as you
   go; if ids come out wrong, fix them all with `python3 audit.py --renumber "<ledger file>"`, never with
   single edits.
+- **Every turn re-sends the whole session, so turns are the cost.** Do not Read a ledger file you have
+  just written. Run `python3 audit.py --ledger` once when the part is written; if snippets fail, correct
+  all of them in one short Python script (or one rewrite of the file), then check once more — never one
+  Edit per snippet with a check after each.
+- **PART SESSION** (the prompt says so; the queue script runs a long chapter as one session per part, so
+  that no session carries the whole chapter). Ledger **one part only**: at most about 25 pages, ending at
+  one of the chapter's own divisions (the end of the narrative, a group of *tanbīhāt*, the *gharīb*).
+  A chapter of 25 pages or less is one part. When earlier parts exist the packet shows only their headers
+  and the last entries of the latest one: do not open, re-read or edit them; print your pages
+  (`--page … --out`), start exactly where the last entry shown ends (the same page, if it stopped
+  mid-page: continue its numbering) and name the file with the next letter (`S 4.363b …`). When the part
+  is saved and `--ledger` passes, write `review/<note>.ledger-next.txt` with exactly one line:
+  `NEXT S <vol>:<page>` — the first page that still has text not ledgered — or `DONE` if the chapter is
+  now ledgered to its last line. Then stop.
+- **ṢAḤĪḤAYN PASS** (the prompt says so; it runs once, after the chapter is ledgered). The prompt lists
+  the ḥadīth numbers the editors' notes of the chapter's pages give
+  (`python3 audit.py --sahihayn "<note>"` prints them). Print them all in one command per book
+  (`python3 audit.py --page K 4196 4209 4210 --out review/<note>.k.txt`), and for a report the matn
+  quotes from al-Bukhārī, Muslim or "the two Shaykhs" with no number, find it by a few of its words:
+  `python3 audit.py --find-report لأعطين هذه الراية غدا`. Ledger each report that tells **this note's
+  subject** (not one cited for a word, a ruling or another event) in one new file,
+  `ledger/K <first number> <note>.md` (or `M …`; both books' entries may share it), header with
+  `- feeds: <note>`, ids `K4196.01`, `M1802.01`. Do not re-read the chapter or edit its ledgers. Write
+  `review/<note>.sahihayn.md`: one line per number — `K 4196 — ledgered` or `K 2 — not about this
+  subject` (or `not found`). These entries are what lets the note lead with the Ṣaḥīḥayn, as `CLAUDE.md`
+  requires.
 
 ## 2. Read and record
 
