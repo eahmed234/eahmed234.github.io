@@ -153,6 +153,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · backlog · S6.43.14 vs S6.53.07 — the Ḥāfiẓ says the boy who crept to Khubayb is not the one who brought the iron; the gharīb says the one who crept is Abū Ḥusayn, who (S6.43.06) brought the iron; reading taken: both stated, the reconciliation attributed to Ibn Ḥajar; the gharīb not used.
 - 2026-12-01 · backlog · S6.45.10 — «وروى الإمام أحمد بن عمرو بن أمية رضي الله تعالى عنه أن رسول الله ﷺ بعثه وحده عينا … قال: «فجئت…»»: «بن» for «عن»; the page itself makes ʿAmr b. Umayyah the Companion narrating («رضي الله عنه», «بعثه», «فجئت»); reading taken: "Imām Aḥmad (from ʿAmr b. Umayyah)".
 - 2026-12-01 · backlog · S6.41.12–15 vs S6.41.16–17 — how the three came down, and where ʿAbdullāh b. Ṭāriq was killed (Ṣaḥīḥ: after refusing; Ibn Isḥāq: at al-Ẓahrān); the author does not reconcile; reading taken: both told, as two accounts.
+- 2026-12-08 · fix · S 6:39–40 — «قال نقلا عن شيوخه» follows «ولفظ محمد بن عمر أحسن سياقا» and may be Muḥammad b. ʿUmar's, but no speaker is named; reading taken: footnote [^s6.40] names no transmitter for the main account ("related from the narrator's teachers"), Ibn Isḥāq moved last.
 
 ## Ghazwat Badr al-Mawʿid
 

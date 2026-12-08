@@ -44,9 +44,7 @@ When ʿĀṣim and his companions sensed them they took refuge on a *fadfad* (an
 
 ## ʿĀṣim and the hornets
 
-When ʿĀṣim was killed, Hudhayl wanted to take his head to sell it to Sulāfah bint Saʿd. She had vowed, when her two sons Musāfiʿ and al-Julās, sons of Ṭalḥah b. Abī Ṭalḥah al-ʿAbdarī, were killed — ʿĀṣim had killed them on the day of Uḥud — that if she gained power over his head she would drink wine in his skull; she set a hundred she-camels for whoever brought it. She became Muslim after that.[^s6.41] Allāh sent upon him something like a canopy of *dabr* (hornets and bees), flying in their faces and stinging them, and it protected him so that they could get nothing from him. They said: "Leave him until evening, so that it goes away from him and we can take him." Allāh sent the valley, and the flood carried him off.[^s6.41][^s6.51][^bukh4086] ʿĀṣim ﵁ had given Allāh a covenant that he would not touch a polytheist and no polytheist would touch him; Allāh fulfilled his oath. When the news reached him, ʿUmar b. al-Khaṭṭāb ﵁ used to say: "Allāh protects the believing servant after his death as He protects him in his life."[^s6.41]
-
-Quraysh also sent to ʿĀṣim for some part of his body that they would recognise, for he had killed one of their great men on the day of Badr.[^bukh4086][^s6.41]
+When ʿĀṣim was killed, Hudhayl wanted to take his head to sell it to Sulāfah bint Saʿd. She had vowed, when her two sons Musāfiʿ and al-Julās, sons of Ṭalḥah b. Abī Ṭalḥah al-ʿAbdarī, were killed — ʿĀṣim had killed them on the day of Uḥud — that if she gained power over his head she would drink wine in his skull; she set a hundred she-camels for whoever brought it. She became Muslim after that; and the *dabr* (hornets and bees) protected him.[^s6.41][^s6.51] Quraysh also sent to ʿĀṣim for some part of his body that they would recognise, for he had killed one of their great men on the day of Badr.[^bukh4086][^s6.41] Allāh sent upon him something like a canopy of *dabr*, flying in their faces and stinging them, and it protected him from their messengers, so that they could get nothing from him. They said: "Leave him until evening, so that it goes away from him and we can take him." Allāh sent the valley, and the flood carried him off.[^s6.41][^s6.51][^bukh4086] ʿĀṣim ﵁ had given Allāh a covenant that he would not touch a polytheist and no polytheist would touch him; Allāh fulfilled his oath. When the news reached him, ʿUmar b. al-Khaṭṭāb ﵁ used to say: "Allāh protects the believing servant after his death as He protects him in his life."[^s6.41]
 
 ## The three and the death of ʿAbdullāh b. Ṭāriq
 
@@ -111,7 +109,7 @@ According to Ibn Isḥāq from Ibn ʿAbbās ﵄, when the party of Marthad and �
 
 [^s6.39]: *Subul al-Hudā*, 6:39; the date is given as Ṣafar «سنة ثلاث».
 [^s6.39t]: *Subul al-Hudā*, 6:39 nn. (taḥqīq); Ibn Isḥāq on Marthad's martyrdom.
-[^s6.40]: *Subul al-Hudā*, 6:40, from Ibn Isḥāq, Abū Hurayrah, ʿUrwah, Ibn ʿUqbah, Abū Maʿshar and Ibrāhīm b. Saʿd (as related by Abū Dāwūd al-Ṭayālisī).
+[^s6.40]: *Subul al-Hudā*, 6:40, from an account related from the narrator's teachers, and from Abū Hurayrah, ʿUrwah, Ibn ʿUqbah, Abū Maʿshar, Ibrāhīm b. Saʿd (as related by Abū Dāwūd al-Ṭayālisī) and Ibn Isḥāq.
 [^s6.41]: *Subul al-Hudā*, 6:41.
 [^s6.42]: *Subul al-Hudā*, 6:42, from Ibn Isḥāq, Ibn Saʿd and Ibn ʿUqbah.
 [^s6.43]: *Subul al-Hudā*, 6:43, from al-Bukhārī, Ibn Isḥāq and Muḥammad b. ʿUmar.
