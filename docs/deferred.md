@@ -229,3 +229,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.156 — «وقال ابن إسحاق.....» is a lacuna in the print; reading taken: nothing stated
 - 2026-12-08 · rewrite · S5.152.13–S5.153.07 — year tag `7-ah` left off: Ibn Isḥāq and the majority say year 7, but Mālik's year 6 is reported beside it and only reconciled, not rejected; reading taken: no year tag, `date_hijri` states Ibn Isḥāq's year and that it is disputed
 - 2026-12-08 · ledger · S5.147.15 — «وتقدم في البدريين رجل من أشجع» after Abū Ḍayyāḥ is unclear; reading taken: as printed, not used in a note
+
+## Ghazwat Ḥunayn
+- 2026-12-08 · ledger · S5.312.06 — «انهزم فيها رسول الله» (the first charge "in which the Messenger of Allah was routed") is printed so, run on into «قال دريد»; reading taken: as printed in the ledger, a note says only that Hawāzin's ambush charged first and the Muslims' vanguard broke
+- 2026-12-08 · ledger · S5.314.05–10 — the extent of Ibn ʿUqbah's / Muḥammad b. ʿUmar's quotation is not marked, and «نادى رسول الله: أن أعطنيه أحمله حتى أوقر بعيره» (Abū Sufyān b. Ḥarb) is unclear as to who is called; reading taken: attributed only as far as the print allows; the Abū Sufyān sentence not used in a note
+- 2026-12-08 · ledger · S5.318.01 — Ibn Saʿd's verb «أشهد» before «إلى حنين مساء ليلة الثلاثاء لعشر…» is unclear; reading taken: only the date is used
+- 2026-12-08 · ledger · S5.319.05 — the speaker of «قال: وكان رجل على جمل له أحمر…» after the end of the quotation from the *Ṣaḥīḥ* («انتهى») is not named; reading taken: no speaker named
