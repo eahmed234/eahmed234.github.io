@@ -288,3 +288,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · rewrite · S5.460.13 / S5.461.10 — the ruler of Aylah is «يحنة بن رؤبة» in *Subul* and «ابن العلماء» in Muslim; reading taken: both names given, not identified as one man
 - 2026-12-08 · verify · S5.463.03 — «ثم اتفقوا» printed inside the shaykhs' report; reading taken: left out of the note
 - 2026-12-08 · verify · S5.466.16 — «فسماهم لهما» ("named them to the two of them") does not name the two in that sentence; reading taken: "named them to the two of them", no names supplied in the clause
+- 2026-12-08 · verify · S5.439.03 — «ابن عمر» printed beside al-Quraẓī among sīrah authorities (unlike «محمد بن عمر» elsewhere on the page); reading taken: "Ibn ʿUmar", as printed
+- 2026-12-08 · verify · S5.479.24 — «ولا أظن ذلك إلا من النساخ» follows al-Ḥāfiẓ's words without «قلت» so the speaker (al-Ḥāfiẓ or al-Ṣāliḥī) is ambiguous; reading taken: "it is thought that this is only from the copyists", no speaker named
