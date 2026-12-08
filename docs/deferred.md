@@ -100,6 +100,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-01 · backlog · S6.11.15 — «وقال ﷺ فيما ذكره محمد بن عمر عن مجدي أيضا: «[إنه- ما] علمت- ميمون النقيبة مبارك الأمر» أو قال: «رشيد الأمر»»: whether «عن مجدي» is "from" or "about" Majdī, and whether «ميمون» is a misprint for «مأمون» (the form glossed at 6:12); reading taken: attributed to Muḥammad b. ʿUmar as cited; the 6:12 gloss not attached to the printed word; the bracketed words left out of the quotation.
 - 2026-12-01 · backlog · S6.11.01 vs S6.11.02 — the heading says thirty men "of the Muhājirūn and the Anṣār"; Ibn Saʿd says all were Muhājirūn; reading taken: both given.
+- 2026-12-08 · fix · S6.11.15 — «فيما ذكره محمد بن عمر عن مجدي أيضا»: «عن مجدي» as "from" (narrator) or "about" Majdī; reading taken: "In what Muḥammad b. ʿUmar mentions, the Prophet ﷺ also said of Majdī", no narrator named.
 
 ## Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh
 

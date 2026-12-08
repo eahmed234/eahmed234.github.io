@@ -40,7 +40,7 @@ When the two parties had drawn up in ranks, Majdī b. ʿAmr al-Juhanī, who was 
 
 ## Majdī b. ʿAmr
 
-Back with the Messenger of Allah ﷺ, Ḥamzah told him how Majdī had come between them, and that they had found fairness in him. A group of Majdī's people came to the Messenger of Allah ﷺ, and he clothed them.[^s6.11] In what Muḥammad b. ʿUmar mentions from Majdī, the Prophet ﷺ said of him: "as far as I know, he is *maymūn al-naqībah*, of blessed affair" — or, in another wording, "of rightly guided affair".[^s6.11][^s6.12] It is not known that Majdī became a Muslim.[^s6.12]
+Back with the Messenger of Allah ﷺ, Ḥamzah told him how Majdī had come between them, and that they had found fairness in him. A group of Majdī's people came to the Messenger of Allah ﷺ, and he clothed them.[^s6.11] In what Muḥammad b. ʿUmar mentions, the Prophet ﷺ also said of Majdī: "as far as I know, he is *maymūn al-naqībah*, of blessed affair" — or, in another wording, "of rightly guided affair".[^s6.11][^s6.12] It is not known that Majdī became a Muslim.[^s6.12]
 
 ## Disputes
 
