@@ -14,7 +14,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] 4:46–47; 4:15; [[al-Bukhārī|
 # Umayyah b. Khalaf (أمية بن خلف) ☠
 *Abū Ṣafwān — friend of Saʿd b. Muʿādh and of ʿAbd al-Raḥmān b. ʿAwf, slain at Badr*
 
-Umayyah b. Khalaf, whom his wife and Abū Jahl address as Abū Ṣafwān, was a man of Makkah whom Abū Jahl calls "the master of the valley".[^s4.46] He was a friend of [[Saʿd b. Muʿādh]] ﵁[^bukh3950] and of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁,[^s4.47] and he is the man whom, by Saʿd's report, the Prophet ﷺ foretold would be killed. He went out to Badr, and Allāh killed him there.[^bukh3950]
+Umayyah b. Khalaf, whom his wife and Abū Jahl address as Abū Ṣafwān,[^bukh3950] was a man of Makkah whom Abū Jahl calls "the master of the valley".[^s4.46] He was a friend of [[Saʿd b. Muʿādh]] ﵁[^bukh3950] and of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁,[^s4.47] and he is the man whom, by Saʿd's report, the Prophet ﷺ foretold would be killed. He went out to Badr, and Allāh killed him there.[^bukh3950]
 
 ## Saʿd b. Muʿādh and the warning
 
