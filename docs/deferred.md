@@ -193,3 +193,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Hijrah ilā al-Ḥabashah
 - 2026-12-08 · ledger · S2.391.06 — the Najāshī says «والذي جاء به موسى» (Mūsā) where the context is ʿĪsā; reading taken: as printed, "what Mūsā brought", no correction.
+- 2026-12-08 · rewrite · S2.364.14, S2.365.11 — al-Walīd b. al-Mughīrah is the one polytheist who did not prostrate (2:364) but is named among those who prostrated in the news reaching al-Ḥabashah (2:365); reading taken: both given as printed, in the disputes section, no reconciliation.
+- 2026-12-08 · rewrite · S2.397.10 — al-Ṣāliḥī's «وفي ذلك نظر» after Ibn Kathīr's lineage of Jaʿfar does not say what is objected to; reading taken: the remark and its stated reason only.

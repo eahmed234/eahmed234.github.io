@@ -11,172 +11,139 @@ tags:
   - hijrah
   - abyssinia
   - unverified
-date_period: "First Hijrah: Rajab, year 5 of the mission; Second Hijrah: after news reached Makkah of the Muslims' good treatment under al-Najāshī"
-destination: "Kingdom of [[Abyssinia|Aksum (Abyssinia)]]"
+date_period: "First hijrah: Rajab, year five from the mission"
+location: "[[Abyssinia]]"
 sovereign: "[[al-Najāshī (Aṣḥamah)]]"
 spokesman: "[[Jaʿfar b. Abī Ṭālib]] ﵁"
+adversaries: "Quraysh"
 quranic_references:
-  - "Sūrah 22:52 (al-Ḥajj), on Satan's interjection being annulled and Allāh's verses affirmed"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 363–412)"
+  - "Sūrat al-Ḥajj 22:52"
+  - "Sūrat Maryam, the opening"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 363–369, 389–409)"
 ---
 
 # al-Hijrah ilā al-Ḥabashah (الهجرة إلى الحبشة)
-*The First and Second Migrations of the Believers to the Kingdom of Aksum*
+*The first and second emigrations of the Muslims to al-Ḥabashah*
 
-## 1. The Prophet's ﷺ Counsel
-Seeing what his companions suffered, and unable — despite his own safety under Abū Ṭālib's
-protection — to shield them from it, the Prophet ﷺ told them:
+The first hijrah to al-Ḥabashah (Abyssinia) was the first hijrah in Islam. It took place in Rajab of the fifth year from the mission, when the Muslims left Makkah for fear of the *fitnah*, fleeing to Allāh with their religion.[^s2.363] After a stay of some months, the emigrants of the first hijrah returned to Makkah, where their people were harsh on them, and a second, larger hijrah followed in which Jaʿfar b. Abī Ṭālib spoke for the Muslims before the Najāshī, the king of al-Ḥabashah.[^s2.389][^s2.390]
 
-> «لَوْ خَرَجْتُمْ إِلَى أَرْضِ الْحَبَشَةِ، فَإِنَّ بِهَا مَلِكًا لَا يُظْلَمُ عِنْدَهُ أَحَدٌ، وَهِيَ أَرْضُ صِدْقٍ، حَتَّى يَجْعَلَ اللَّهُ لَكُمْ فَرَجًا مِمَّا أَنْتُمْ فِيهِ»
-> *"If only you were to go forth to the land of Abyssinia — for therein is a king in whose realm no
-> one is wronged, and it is a land of truthfulness — until Allāh grants you relief from what you are
-> in."*
+## The first hijrah
 
-This was **the first hijrah in Islam**, undertaken in **Rajab of the fifth year of the mission**
-(*Subul al-Hudā*, 2:363).
+When the Prophet ﷺ saw what befell his companions of trial, and that he himself was in well-being from Allāh and then from his uncle Abū Ṭālib, and could not protect them, he said to them: "If you were to go out to the land of al-Ḥabashah, for in it is a king with whom no one is wronged, and it is a land of truthfulness, until Allāh makes for you relief from what you are in."[^s2.363] The Muslims went out at that, and it was the first hijrah in Islam.[^s2.363]
 
-## 2. The First Hijrah
-Reports vary on the numbers: twelve men and two women; or ten men (Ibn Isḥāq's and Ibn Hishām's
-figure); or twelve men and three, four, or five women. **[[ʿUthmān b. ʿAffān]]** and his wife
-**Ruqayyah bint Rasūlillāh** ﵂ were the first to emigrate — the Prophet ﷺ said of him, *"ʿUthmān is
-the first to emigrate with his household since [[Lūṭ]] ﵊."* Also among them: **ʿAbd al-Raḥmān b.
-ʿAwf**, **Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah** with his wife Sahlah bint Suhayl, **al-Zubayr b.
-al-ʿAwwām**, **Muṣʿab b. ʿUmayr**, **Abū Salamah b. ʿAbd al-Asad** with his wife **Umm Salamah bint Abī
-Umayyah**, **ʿUthmān b. Maẓʿūn**, and ʿĀmir b. Rabīʿah with his wife Laylā bint Abī Ḥathmah, among
-others (*Subul al-Hudā*, 2:363).
+Their number is differently reported: twelve men and two women; ten men (the number of Ibn Isḥāq and Ibn Hishām); twelve men and three, four or five women, the last being the figure al-ʿIrāqī was positive of in *al-Durar*.[^s2.363] The first of them to emigrate was [[ʿUthmān b. ʿAffān]] ﵁ with his wife [[Ruqayyah bint Rasūlillāh]] ﵂, the Prophet's ﷺ daughter; Anas reported that the Prophet ﷺ said: "ʿUthmān is the first to emigrate with his family after Lūṭ."[^s2.363] With them went [[ʿAbd al-Raḥmān b. ʿAwf]]; Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah with his wife Sahlah bint Suhayl b. ʿAmr; [[al-Zubayr b. al-ʿAwwām]]; [[Muṣʿab b. ʿUmayr]]; Abū Salamah b. ʿAbd al-Asad with his wife Umm Salamah bint Abī Umayyah b. al-Mughīrah; [[ʿUthmān b. Maẓʿūn]]; and ʿĀmir b. Rabīʿah with his wife Laylā bint Abī Ḥathmah. Suhayl b. Bayḍāʾ and Abū Sabrah b. Abī Ruhm al-ʿĀmirī are also named, and some add Abū Sabrah's wife Umm Kulthūm bint Suhayl b. ʿAmr.[^s2.363][^s2.364]
 
-They slipped away in secret to al-Shuʿaybiyyah and crossed by two merchant ships for half a dinar
-each; Quraysh pursued them to the coast but arrived too late. *"We came to the land of Abyssinia and
-found in it the best of neighbours; we were secure in our religion and worshipped Allāh, unmolested
-and hearing nothing we disliked"* (*Subul al-Hudā*, 2:364).
+Laylā related that [[ʿUmar b. al-Khaṭṭāb]] had been among the people hardest on them over their Islam; as she sat on her camel ready to set out he asked where she was going, and she answered that they had been harmed in their religion and would go in Allāh's earth where they would not be harmed. He said, "May Allāh accompany you," and left. When she told her husband ʿĀmir of ʿUmar's tenderness, he said that ʿUmar would not become Muslim until al-Khaṭṭāb's donkey did.[^s2.363][^s2.364]
 
-### The Return and the Report of the Gharānīq
-Word reached them that Makkah's opposition had broken — even **al-Walīd b. al-Mughīrah** and Abū
-Uḥayḥah were said to have prostrated behind the Prophet ﷺ — and the emigrants, saying *"our own kin
-are dearer to us,"* turned back. Al-Ṣāliḥī gives the report behind this rumour: reciting **Sūrat
-al-Najm**, and reaching the verse on al-Lāt, al-ʿUzzā and Manāt, the Prophet ﷺ is reported by some
-transmitters to have had words inserted into his recitation by Satan implying intercession through
-the idols, provoking Quraysh's premature celebration that *"Muḥammad has returned to our religion."*
-Al-Ṣāliḥī records this by three chains through Ibn Jarīr (from Ibn ʿAbbās, from ʿAbd al-Raḥmān b.
-al-Ḥārith b. Hishām, and from Abū al-ʿĀliyah), transmits al-Ḥāfiẓ [Ibn Ḥajar]'s defence of the report's
-substance against critics such as Ibn al-ʿArabī and al-Qāḍī [ʿIyāḍ] who rejected it outright — arguing
-that numerous, independently-sourced chains point to some basis for the incident even where individual
-chains are weak — and cites Allāh's own resolution of the matter:
+They went out slipping away in secret, some riding and some walking, until they came to al-Shuʿaybiyyah, a place on the sea coast on the Yemen road. Two merchant ships were there at the very hour and carried them for half a dinar. Quraysh went out on their tracks as far as the sea where they had embarked and overtook none of them.[^s2.364][^s2.369] In al-Ḥabashah, they said, they had the best of neighbours; they were secure in their religion and worshipped Allāh, were not harmed and heard nothing they disliked.[^s2.364]
 
-> «فَيَنسَخُ اللَّهُ مَا يُلْقِي الشَّيْطَانُ ثُمَّ يُحْكِمُ اللَّهُ آيَاتِهِ»
-> *"Then Allāh abrogates what Satan casts in, then Allāh confirms His verses"* (Qurʾān 22:52).
+## The prostration at al-Najm and the return
 
-Al-Ṣāliḥī notes the matter is treated at greater length elsewhere in the book, in the chapters on the
-Prophet's ﷺ *ʿiṣmah* (infallibility) (*Subul al-Hudā*, 2:364–365).
+The polytheists used to say that had Muḥammad mentioned their gods favourably they would have left him and his companions alone. What reached his companions of harm and denial weighed on the Prophet ﷺ, their misguidance grieved him, and he wished for their guidance. One day he recited Sūrat al-Najm slowly, and when he reached "Have you considered al-Lāt and al-ʿUzzā, and Manāt, the third, the other?", Satan watched for one of his pauses and cast in the words "Those are the exalted *gharānīq*, and their intercession is to be hoped for," imitating his tone so that those near him heard it and thought it his speech, and spread it. It fell into the heart of every polytheist in Makkah, and they said that Muḥammad had returned to their religion.[^s2.364] (*Gharānīq* here means the idols; the word properly denotes the males of water birds, and the idols were likened to birds that rise high, because the polytheists claimed they bring them near to Allāh and intercede for them.[^s2.369])
 
-On learning that the rumour of Makkah's mass conversion was false — a caravan of Kinānah told them
-Quraysh had only briefly relented before returning to their hostility — the emigrants deliberated
-whether to press on to Makkah regardless, entering under the protection of a clansman or in secret;
-none did so openly save **ʿAbdullāh b. Masʿūd**, who stayed only briefly before returning to Abyssinia.
-They had left in Rajab of year 5, remained through Shaʿbān and Ramaḍān — the Satanic interjection
-having occurred in Ramaḍān — and arrived back in Makkah in Shawwāl of that year (*Subul al-Hudā*,
-2:365–366).
+When the Prophet ﷺ reached the end of the sūrah he prostrated, and every polytheist prostrated with him except al-Walīd b. al-Mughīrah, an old man, who filled his palm with dust and prostrated on it. Each side marvelled at all being together in prostration, and the Muslims marvelled at the polytheists prostrating with them; the Muslims had not heard what Satan cast, as Mūsā b. ʿUqbah said. The polytheists became at ease with the Prophet ﷺ and his companions, and the saying spread until it reached al-Ḥabashah and the Muslims there.[^s2.364] When it reached the Prophet ﷺ it grieved him, and Allāh sent down: "We did not send before you any messenger or prophet but when he wished, Satan cast into his wish" (al-Ḥajj 52); Ibn ʿAbbās ﵄ said this means that when he spoke, Satan cast into his speech. Then "Allāh abrogates" — nullifies — what Satan casts, "then Allāh makes firm His verses."[^s2.364][^s2.365] How the report is weighed is set out under Disputes below.
 
-## 3. Renewed Persecution and ʿUthmān b. Maẓʿūn's Renunciation of Protection
-On their return the returnees faced their clans' hostility undiminished. **ʿUthmān b. Maẓʿūn**, seeing
-his own companions suffer while he himself moved freely under the protection (*jiwār*) of **al-Walīd
-b. al-Mughīrah**, judged this a diminishment of his own standing and publicly renounced al-Walīd's
-protection in the very assembly where it had been granted, declaring he wished only Allāh's
-protection. He was then struck in the eye in a dispute with the poet Labīd, and when al-Walīd
-lamented that his eye had gone without proper protection, ʿUthmān answered that his other, sound eye
-was equally in need of what had befallen its fellow, *"for the sake of Allāh"* (*Subul al-Hudā*,
-2:367–368).
+The Muslims in al-Ḥabashah heard, in Ibn Isḥāq's account, that the people of Makkah had become Muslim, to the point that al-Walīd b. al-Mughīrah and Abū Uḥayḥah had prostrated behind the Prophet ﷺ. They said, "Who is left in Makkah, if these have become Muslim?" and "Our clans are dearer to us," and went out returning.[^s2.365] An hour of the day short of Makkah they met a company of riders of Kinānah, who told them that Muḥammad had mentioned the gods of Quraysh favourably and the chiefs had followed him, then he went back to abusing their gods and they to evil against him, and that they had left them so. The returnees took counsel to go back to al-Ḥabashah, then said that, having come so far, they would enter, see what Quraysh were in, and each who wished would renew his bond with his family and return. None of them entered except under protection or in concealment, except Ibn Masʿūd, who stayed a little and returned to al-Ḥabashah.[^s2.366] They had gone out in Rajab of year five, stayed Shaʿbān and Ramaḍān, the prostration being in Ramaḍān, and arrived in Shawwāl of that year.[^s2.366]
 
-## 4. The Second Hijrah
-Persecution in Makkah persisting, the Prophet ﷺ permitted a **second, larger migration** to Abyssinia
-— *"more grievous than the first,"* meeting sharper reproach from Quraysh, who had also learned of the
-Negus's good treatment of the first group. **ʿUthmān b. ʿAffān** asked, *"O Messenger of Allāh, this is
-our first hijrah and now this second one, and you are not with us?"* The Prophet ﷺ answered: *"You are
-emigrants to Allāh and to me; you have the reward of both hijrahs together."* ʿUthmān replied, *"Then
-that suffices us, O Messenger of Allāh"* (*Subul al-Hudā*, 2:389).
+Of those who came back, some came to the Messenger of Allāh ﷺ, some stayed in Makkah until they emigrated to Madīnah and attended Badr with him, some were kept from him until Badr and other battles passed them by, and some died in Makkah.[^s2.367] On their arrival their people were harsh on them, their clans assaulted them, and they met severe harm.[^s2.367]
 
-Ibn Isḥāq and Ibn Saʿd give the number of this second migration as **eighty-three men**; Ibn Saʿd adds
-**eleven Qurashī women and seven foreign-born women**, with other reports giving still higher figures
-(*Subul al-Hudā*, 2:389).
+### ʿUthmān b. Maẓʿūn and the protection of al-Walīd
 
-## 5. Quraysh's Embassy to al-Najāshī
-Quraysh sent **[[ʿAmr b. al-ʿĀṣ]]** and **ʿAmmārah b. al-Walīd**, laden with gifts for the Negus and
-his bishops, to demand the emigrants' extradition, briefing the court beforehand to side against them.
-The two prostrated before the Negus, presented their gifts, and argued that the emigrants were mere
-foolish youths who had abandoned their ancestral religion for an invented one their own kinsmen
-understood better than the king could. His courtiers concurred — but the Negus refused to surrender
-guests who had chosen his protection over any other's without hearing them himself (*Subul al-Hudā*,
-2:389–390).
+ʿUthmān b. Maẓʿūn had entered Makkah under the protection of al-Walīd b. al-Mughīrah. Seeing the trial his companions were in while he went out and came in secure under the protection of a polytheist, he said that this was a great deficiency in himself, and went to al-Walīd and returned his protection to him. Al-Walīd asked whether one of his people had harmed him; he said no, but that he was content with Allāh's protection and wished to seek none other. At al-Walīd's request they went to the mosque, where ʿUthmān returned the protection publicly, as it had been given publicly; al-Walīd said that he had found him faithful and generous in protection.[^s2.367]
 
-## 6. Jaʿfar b. Abī Ṭālib Before the Negus
-Summoned, the Muslims agreed to answer with nothing but the truth of what their Prophet ﷺ had brought.
-**[[Jaʿfar b. Abī Ṭālib]]** spoke for them: *"We used to worship Allāh alone, ascribing no partner to
-Him, and forbade what He forbade and permitted what He permitted — so our people set upon us,
-tormenting us and trying to turn us back to the worship of idols and to the abominations we once
-practised. When they overpowered us, wronged us, and constrained us and stood between us and our
-religion, we came out to your land, choosing you over all others, and hoping we would not be wronged
-in your presence, O King"* (*Subul al-Hudā*, 2:390–391).
+ʿUthmān then sat in an assembly of Quraysh in which Labīd b. Rabīʿah, before his own Islam, was reciting poetry. When Labīd said, "Truly, everything other than Allāh is vain," ʿUthmān agreed; when he said, "And every bliss is without doubt perishing," ʿUthmān said, "You lie; the bliss of Paradise does not perish." Labīd complained that their companion had never been harmed before, and a man of the company called ʿUthmān a fool among fools who had left their religion. ʿUthmān answered him until the matter grew heated, and the man struck his eye and turned it green. Al-Walīd, who was near, said that his eye had been independent of what befell it and that he had been in a protective pledge. ʿUthmān replied that his sound eye was in need of the like of what had befallen its sister in Allāh's cause, and that he was in the protection of One mightier and more powerful. Al-Walīd invited him to return to his protection; he said no.[^s2.367]
 
-The Negus asked if he carried anything of what had been revealed, and Jaʿfar recited the opening of
-**Sūrat Maryam** (*"Kāf-Hā-Yā-ʿAyn-Ṣād"*). *"By Allāh, the Negus wept until his beard was drenched, and
-his bishops wept until their scriptures were drenched,"* hearing what was recited. The Negus declared:
-*"This and what Jesus brought come from the same lamp-niche."* He asked ʿAmr whether the emigrants
-were slaves owed to Quraysh or debtors — and on hearing neither, dismissed the envoys: *"Go, for by
-Allāh I will never hand them over to you, ever"* (*Subul al-Hudā*, 2:391).
+When Abū Ṭālib gave protection to Abū Salamah b. ʿAbd al-Asad, men of Banū Makhzūm came to him and asked what business he had protecting their companion, having protected his own nephew Muḥammad. He answered that Abū Salamah had sought his protection and was his sister's son, and that if he did not protect his sister's son he would not protect his brother's son. Abū Lahab stood and told Quraysh that they had been too much against the old man, and that they would stop or he and his would stand with Abū Ṭālib in all that he stood in; they said they would turn away from what he disliked, since he had been a friend and helper to them against the Messenger of Allāh ﷺ. Abū Ṭālib, hoping that Abū Lahab would stand with him in the matter of the Messenger of Allāh ﷺ, then urged him in verse to support the Prophet ﷺ.[^s2.367][^s2.368]
 
-## 7. ʿAmr's Second Attempt, and Its Failure
-The next day ʿAmr returned alone, proposing to tell the Negus that the Muslims held a *"monstrous"*
-belief about ʿĪsā (Jesus) — despite ʿAmmārah's warning against provoking a king toward people who,
-whatever their disagreement, remained his own kin by faith. Summoned again and asked what they said of
-ʿĪsā b. Maryam, the Muslims answered as their Prophet ﷺ had taught them, and the Negus affirmed that
-this matched his own scripture *"to the very breadth of a twig,"* refusing his own bishops' murmured
-displeasure. He then ordered a crier proclaimed that anyone who harmed the Muslims would be fined —
-doubling the fine when asked if it sufficed — and returned the envoys' gifts, saying: *"Allāh did not
-take a bribe from me when He restored my kingdom to me, that I should now take a bribe over it; nor
-did the people obey me in Him, that I should now obey the people concerning Him"* (*Subul al-Hudā*,
-2:392).
+## The returnees and the second hijrah
 
-## 8. A Rebellion Against the Negus, and His Confession of Faith
-Abyssinian nobles, angered at what they took for the Negus's abandonment of their religion, rose
-against him. He met them on boats, prepared to flee if defeated, and — before going out to address
-them — wrote out a private confession, *"that ʿĪsā is His servant and His Messenger, His word cast
-unto Maryam, and His spirit,"* concealing the parchment inside his garment near his shoulder. Before
-the assembled Abyssinians he placed his hand on it and swore he believed nothing more of ʿĪsā than
-what he had written — outwardly satisfying them while privately affirming the Muslims' own testimony
-(*Subul al-Hudā*, 2:392). Umm Salamah ﵂, who lived through it, recalled: *"We remained with him in the
-best of homes with the best of neighbours"* (*Subul al-Hudā*, 2:392).
+In Ibn Isḥāq's account those who returned from al-Ḥabashah were ʿUthmān b. ʿAffān; Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah and his wife Sahlah bint Suhayl; ʿAbdullāh b. Jaḥsh; ʿUtbah b. Ghazwān; al-Zubayr b. al-ʿAwwām; Muṣʿab b. ʿUmayr; Suwaybiṭ b. Saʿd; Ṭulayb b. ʿAmr; ʿAbd al-Raḥmān b. ʿAwf; ʿAbdullāh b. Masʿūd; Abū Salamah b. ʿAbd al-Asad and his wife Umm Salamah; Shammās b. ʿUthmān; Salamah b. Hishām b. al-Mughīrah, whom his uncle kept in Makkah so that he came only after Badr, Uḥud and al-Khandaq; ʿAyyāsh b. Abī Rabīʿah; ʿAmmār b. Yāsir, about whom there is doubt whether he had gone out; Muʿattib b. ʿAwf; ʿUthmān b. Maẓʿūn, his son al-Sāʾib and his brothers Qudāmah and ʿAbdullāh; Khunays b. Ḥudhāfah; Hishām b. al-ʿĀṣī, kept in Makkah after the Prophet's ﷺ hijrah to Madīnah until he came after Badr, Uḥud and al-Khandaq; ʿĀmir b. Rabīʿah and his wife Laylā bint Abī Ḥathmah; ʿAbdullāh b. Makhramah; ʿAbdullāh b. Suhayl b. ʿAmr, who was kept back until the day of Badr, when he went over from the polytheists to the Messenger of Allāh ﷺ and attended Badr with him; Abū Sabrah b. Abī Ruhm and his wife Umm Kulthūm; al-Sakrān b. ʿAmr and his wife Sawdah bint Zamʿah, who died in Makkah before the Prophet's ﷺ emigration; Saʿd b. Khawlah; Abū ʿUbaydah b. al-Jarrāḥ; ʿAmr b. al-Ḥārith b. Zuhayr; Suhayl b. Bayḍāʾ; and ʿAmr b. Abī Sarḥ. All who came to Makkah from al-Ḥabashah were thirty-three men.[^s2.368][^s2.369]
 
-A further account, transmitted via ʿAbd al-Raḥmān b. Abī Laylā, adds the sequel of ʿAmr and
-ʿAmmārah's own falling-out on the voyage home — a rivalry over ʿAmr's wife that led ʿAmmārah to try to
-drown ʿAmr at sea, and ʿAmr's eventual revenge: engineering ʿAmmārah's ruin with the Negus's own wife,
-after which the Negus had him bewitched into a feral madness, roaming with wild beasts until, it is
-said, he was eventually sought out (unsuccessfully) in the time of ʿUmar b. al-Khaṭṭāb (*Subul
-al-Hudā*, 2:393–394).
+When the first emigrants had come back, their people were harsh on them, their clans assaulted them and they met severe harm, and the Messenger of Allāh ﷺ permitted them to go out to al-Ḥabashah a second time. This second going out was the greater in hardship: Quraysh censured them severely and harmed them, and the news of the Najāshī's good neighbourliness to them weighed heavily on them. ʿUthmān b. ʿAffān said: "O Messenger of Allāh, our first hijrah, and this the last, and you are not with us?" The Messenger of Allāh ﷺ said: "You are emigrants to Allāh and to me; you have these two hijrahs together." ʿUthmān said: "Then that is enough for us, O Messenger of Allāh."[^s2.389] The men who went out in this hijrah numbered eighty-three, to which Ibn Saʿd adds eleven Qurashī women and seven foreign women; others besides Ibn Isḥāq and Ibn Saʿd give more.[^s2.389] Their story is reported from Ibn Masʿūd (Aḥmad), from Abū Mūsā al-Ashʿarī (Abū Nuʿaym and al-Bayhaqī), from Umm Salamah (Ibn Isḥāq) and from Jaʿfar b. Abī Ṭālib (al-Ṭabarānī and Ibn ʿAsākir).[^s2.389] A report of Ibn Masʿūd with a *ḥasan* chain says that the Messenger of Allāh ﷺ sent them to the Najāshī, about eighty men, among them Ibn Masʿūd, Jaʿfar, ʿAbdullāh b. ʿUrfuṭah, ʿUthmān b. Maẓʿūn and Abū Mūsā al-Ashʿarī.[^s2.402]
 
-## 9. Departure and the Negus's Later Letter
-The emigrants remained in Abyssinia in the Negus's protection; **ʿAbdullāh b. Masʿūd** returned early
-to Makkah. When word reached them of the Prophet's ﷺ own hijrah to Madīnah, thirty-three men and eight
-women returned; two of the returnees died in Makkah, and twenty-four of them lived to witness Badr
-(*Subul al-Hudā*, 2:394). Al-Ṣāliḥī later transmits the Negus's own letter to the Prophet ﷺ, professing
-his faith explicitly: *"I bear witness that you are the truthful, confirmed Messenger of Allāh… I have
-followed you and pledged allegiance at the hand of your cousin, and submitted to Allāh, Lord of the
-worlds"* (*Subul al-Hudā*, 2:395).
+## Quraysh's embassy to the Najāshī
 
-## 10. The Register of the Second Emigrants
-Al-Ṣāliḥī closes the chapter with a dedicated register, *"On the names of those who emigrated in the
-second hijrah,"* explaining its purpose: *"that they be known, and that they are among the great and
-righteous"* (*Subul al-Hudā*, 2:396). Among those it and the surrounding chapters name, beyond the
-figures already given individual notes above, are **[[ʿAbdullāh b. Masʿūd]]**, and — per the book's own
-list of the earlier returnees — Abū Ḥudhayfah b. ʿUtbah, **ʿAbdullāh b. Jaḥsh**, ʿUtbah b. Ghazwān,
-al-Zubayr b. al-ʿAwwām, Muṣʿab b. ʿUmayr, Suwaybiṭ b. Saʿd, Ṭulayb b. ʿAmr, and ʿAbd al-Raḥmān b. ʿAwf
-(*Subul al-Hudā*, 2:368).
+In al-Ḥabashah they again had the best of neighbours in the Najāshī, were secure in their religion and worshipped Allāh without harm.[^s2.389] When this reached Quraysh they took counsel to send two sturdy men to him with gifts of the choice goods of Makkah, the most admired being leather, of which they gathered much, and left no patrician of his without a gift.[^s2.389] They sent ʿAmmārah b. al-Walīd and [[ʿAmr b. al-ʿĀṣ]] with instructions to give each patrician his gift before speaking to the Najāshī, then present his gifts to him and ask him to hand the Muslims over before he spoke to them.[^s2.389] They did so, saying to each patrician that foolish youths of theirs had taken refuge in the king's land, had left the religion of their people without entering the patricians' religion, and had come with an invented religion known neither to Quraysh nor to them; that the nobles of their people had sent them to have the king return them; and that the patricians should advise him to hand them over without speaking to them, since their people knew better what they blamed them for. The patricians agreed.[^s2.389][^s2.390]
 
-## 11. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 363–366 (the First Hijrah and its cause; the report of
-   the Gharānīq and its return).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 367–368 (ʿUthmān b. Maẓʿūn's renunciation of protection;
-   the list of returnees).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 389–394 (the Second Hijrah; Jaʿfar b. Abī Ṭālib before
-   al-Najāshī; ʿAmr b. al-ʿĀṣ's embassy and its failure; the rebellion against the Negus).
-4. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 395 (the Negus's letter professing his faith).
-5. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 396 (the register of the second hijrah's emigrants).
+When the two entered upon the Najāshī they prostrated to him and presented their gifts, which he accepted, and made the same plea. Nothing was more hateful to them than that he should hear the speech of Jaʿfar and his companions. His patricians said the two spoke truly and that he should hand the Muslims over. He asked where they were; told that they were in his land, he was angry and said: "No, by Allāh then, I will not hand them over to the two, and a people who neighboured me, alighted in my country and chose me over others are not to be handed over until I call them and ask them about what these two say. If they are as the two say, I will hand them over; if they are otherwise, I will protect them and be good in neighbouring them as long as they neighbour me."[^s2.390]
+
+## Jaʿfar before the Najāshī
+
+The Najāshī sent for the companions of the Messenger of Allāh ﷺ. They agreed among themselves to say what they knew and what their Prophet ﷺ had commanded, whatever came of it, and Jaʿfar b. Abī Ṭālib said, "I am your speaker today."[^s2.390] The Najāshī had called his bishops, who unrolled their scrolls around him. Jaʿfar entered, followed by the Muslims, and greeted; asked why he did not prostrate to the king, he said, "We prostrate only to Allāh, Mighty and Majestic." The Najāshī asked what this religion was in which they had left their people without entering his religion or that of anyone of those creeds.[^s2.390]
+
+Jaʿfar said that they had been a people of *jāhiliyyah*, worshipping idols, eating carrion, committing indecencies, cutting kinship ties, treating neighbours badly, the strong eating the weak, until Allāh sent them a messenger from among them whose lineage, truthfulness, trustworthiness and chastity they knew. He called them to affirm Allāh's oneness and worship Him and to cast off the stones and idols they and their fathers had worshipped; he commanded them to worship Allāh alone, and commanded prayer, *zakāh* and fasting, and Jaʿfar enumerated the matters of Islam. He commanded truthful speech, rendering trusts, joining kinship ties, good neighbourliness and refraining from forbidden things and bloodshed, and forbade indecencies, false speech, consuming an orphan's property and slandering chaste women. They worshipped Allāh alone, held forbidden what He forbade and lawful what He made lawful. Their people assaulted and tormented them and tried to turn them from their religion back to idols; when they overpowered, wronged and constrained them and stood between them and their religion, they went out to his land, chose him over others, desired his neighbourhood and hoped not to be wronged with him.[^s2.390][^s2.391]
+
+The Najāshī asked whether he had anything of what the Prophet ﷺ brought, and Jaʿfar recited the opening of Kāf-Hā-Yā-ʿAyn-Ṣād. The Najāshī wept until his beard was drenched, and his bishops wept until they drenched their scrolls. He said: "This and what Mūsā brought come out of one lamp-niche." Then he asked ʿAmr whether the Muslims were their slaves, and whether they owed them a debt; ʿAmr said no to both, and the Najāshī told the two to go, for he would never hand them over.[^s2.391]
+
+### The second day
+
+As they left, ʿAmr said that on the morrow he would bring something by which he would uproot the Muslims' greenery; ʿAmmārah told him not to, since they had kin even though they had opposed Quraysh. ʿAmr said he would tell the Najāshī that they claim ʿĪsā b. Maryam is a slave, and the next morning told him that they say a monstrous thing about ʿĪsā. The Najāshī sent for them; the Muslims gathered, and nothing like it had befallen them. They agreed to say what Allāh Most High said and what their Prophet brought, whatever came of it, and Jaʿfar said that he would speak.[^s2.391] The Najāshī sat with ʿAmr on his right, ʿAmmārah on his left and the priests in two rows, and asked what they said about ʿĪsā. Jaʿfar answered: "We say about him what our Prophet brought: he is the servant of Allāh and His messenger and His spirit and His word, which He cast to Maryam, the virgin, the devoted."[^s2.391]
+
+The Najāshī struck the ground, took up a twig and said that ʿĪsā b. Maryam had not exceeded what Jaʿfar said by the measure of that twig, and that the priests and monks did not add to what was in it; when his patricians snorted he said, "Even if you snort, by Allāh." He then welcomed the Muslims and the one from whom they had come: "I bear witness that he is the Messenger of Allāh and that he is the one we find in the Injīl, and that he is the messenger of whom ʿĪsā b. Maryam gave glad tidings; alight where you wish. By Allāh, were it not for the kingship I am in, I would go to him until I were the one who carries his sandals." He ordered food and clothing for them, and told them to go in security: whoever reviled them would be fined, a thing he said three times; he would not love to have a mountain of gold while he had harmed one of them.[^s2.391] In another report he asked whether anyone harmed them and ordered a crier to call that whoever harmed any of them be fined four dirhams, and when they said that did not suffice, he told them to double it. According to Mūsā b. ʿUqbah his words were that whoever looked at them with a look that harmed them would be fined.[^s2.392]
+
+He ordered the gifts returned to the two envoys: "Allāh did not take a bribe from me when He restored my kingdom to me, that I should take a bribe in it, and the people did not obey me in it, that I should obey them in it." The two left despised, what they had brought returned to them.[^s2.392]
+
+### The rising of the Abyssinians
+
+Then the Abyssinians gathered and told the Najāshī that he had left their religion, and rose against him. He sent for Jaʿfar and his companions and prepared ships for them, telling them to embark and stay as they were: if he were defeated they should go on to wherever they wished, and if he prevailed they should stay. He wrote on a sheet that he bears witness that there is no god but Allāh and that Muḥammad is His servant and messenger, and that ʿĪsā is His servant and messenger and His spirit and His word which He cast to Maryam; he put it in his outer garment by the right shoulder and went out to the Abyssinians, who lined up for him in two rows. He asked whether he was not the most entitled of people to them and how they had found his conduct; they said it was the best, but that he had left their religion and claimed that ʿĪsā is a servant, whereas he is the son of Allāh. The Najāshī put his hand on his chest over the garment and said that he bears witness that ʿĪsā b. Maryam did not exceed this, meaning what he had written. They were pleased with him and went away.[^s2.392]
+
+Umm Salamah ﵂ said that they stayed with him in the best abode with the best neighbour until a man of the Abyssinians came against him, disputing his kingdom. They never grieved a grief stronger than that, fearing that the man would prevail and a man would come who did not know their right as the Najāshī did. He marched against the Najāshī with the breadth of the Nile between them. The companions of the Messenger of Allāh ﷺ asked who would go and attend the clash and bring them the news; al-Zubayr b. al-ʿAwwām, who was among the youngest of them, said he would. They inflated a waterskin for him; he put it on his chest and swam on it to the side of the Nile where the people were meeting, and went on until he was present with them. The Muslims prayed to Allāh that the Najāshī prevail over his enemy and be established in his land. Then al-Zubayr appeared running, waving his garment and saying, "Good news! The Najāshī has prevailed and Allāh has destroyed his enemy." She said she did not know that they had ever rejoiced a joy like it. The Najāshī returned, Allāh having destroyed his enemy and established him, and the affair of the Abyssinians having become orderly for him; and they were with him in the best abode.[^s2.392]
+
+### The Najāshī's accession, and ʿAmr and ʿAmmārah
+
+It is reported from ʿAbd al-Raḥmān b. Abī Laylā (al-Ṭabarānī and Abū al-Faraj al-Umawī), and from Abū Mūsā al-Ashʿarī (al-Ṭabarānī, with the men of the Ṣaḥīḥ), that Allāh had cast enmity between ʿAmr and ʿAmmārah on their journey, before they came to the Najāshī. ʿAmr, an ugly man, had his wife with him; ʿAmmārah, a handsome man, loved her and she loved him. They resolved to push ʿAmr into the sea, and ʿAmmārah pushed him in; ʿAmr swam, called to the people of the ship and was raised into it. He kept it hidden, and told his wife to kiss her cousin ʿAmmārah so that he would be at ease. When the two had reached al-Ḥabashah and Allāh had sent them back disappointed, ʿAmr schemed against ʿAmmārah, telling him that women love beauty and that he should present himself to the Najāshī's wife so that she might intercede for them. ʿAmmārah did so, going to her repeatedly, and took perfume of hers. When ʿAmr saw that, he told the king of ʿAmmārah's affair; the king, seized by the pride of kingship, said that were ʿAmmārah not his neighbour he would kill him, but would do to him what was worse than killing. He had women sorcerers bewitch him, and ʿAmmārah flew off wandering until he joined the wild beasts in the mountains, fleeing from any human being.[^s2.392][^s2.393]
+
+That was the last known of him until the time of ʿUmar b. al-Khaṭṭāb, when his paternal aunt's son ʿAbdullāh b. Abī Rabīʿah asked ʿUmar's leave to go and look for him. ʿAbdullāh went to al-Ḥabashah, asked much and searched until he was told that he was on a certain mountain, coming to water with the wild beasts. He lay in wait on the way to the water and found him covered in hair, his nails long and his clothes torn off, like a devil; he seized him and reminded him of kinship, but ʿAmmārah shook away from him, saying "Let me go," and ʿAbdullāh would not release him until he died in his hands.[^s2.393]
+
+Al-Zuhrī said that when he told this ḥadīth to ʿUrwah b. al-Zubayr, ʿUrwah asked whether he knew what the Najāshī's saying about the bribe meant, and related from ʿĀʾishah that the Najāshī's father had been king of his people and had a brother with twelve sons, while the Najāshī was his only child. The Abyssinians killed the father and made the brother king, so that the kingship would be inherited by his twelve sons. The Najāshī grew up with his uncle and managed his affairs, a resolute and intelligent man; the Abyssinians, afraid that he would be made king over them and kill them for his father, told the uncle to kill him or expel him. The uncle said they had killed his father the day before and he would not kill the son the next, and had them expel him. They stood him in the market and sold him to a merchant for six hundred or seven hundred dirhams, who put him on a ship. That evening a cloud rose, the uncle went out to be rained on beneath it, and a thunderbolt killed him. His sons proved fools with no good in them, and the affair of the Abyssinians fell into disorder; so they said that the king who would set their affair right was the one they had sold that morning, went out after him, overtook him, brought him back, tied the crown on him and made him king. The merchant demanded his money; when they refused he spoke to the king, and the king's first show of firmness was to tell them to return the merchant's money or let the merchant take the boy's hand and go with him wherever he wished. They gave the money. "For that reason," ʿUrwah said, the Najāshī said that Allāh did not take a bribe from him when He restored his kingdom.[^s2.393][^s2.394]
+
+## Return to Madīnah
+
+The emigrants stayed in al-Ḥabashah with the Najāshī in the best neighbourhood, and ʿAbdullāh b. Masʿūd hastened and returned to Makkah. When the Muslims heard of the Prophet's ﷺ emigration to Madīnah, thirty-three men of them and eight women returned; two of them died in Makkah and twenty-four men of them attended Badr.[^s2.394]
+
+According to Ibn Isḥāq, reported by al-Bayhaqī, the Messenger of Allāh ﷺ sent ʿAmr b. Umayyah al-Ḍamrī to the Najāshī about Jaʿfar and his companions with a letter. In it he praised Allāh to the Najāshī al-Aṣḥam, bore witness that ʿĪsā b. Maryam is the spirit of Allāh and His word which He cast to Maryam, and called him to Allāh alone and to follow the Prophet ﷺ and believe in what came to him; he told him that he had sent his cousin Jaʿfar with a group of the Muslims, and that when they came he should give them lodging and leave arrogance.[^s2.394] The Najāshī al-Aṣḥam b. al-Abjar wrote back that ʿĪsā did not exceed what the Prophet ﷺ had mentioned, that he bore witness that he was the Messenger of Allāh, truthful and confirmed, that he had followed him, pledged allegiance to his cousin and submitted at his hands to Allāh, Lord of the worlds; he had sent his son Arīḥā b. Aṣḥam b. Abjar, since he owned only himself, and if the Prophet ﷺ commanded him to come, he would.[^s2.394][^s2.395]
+
+## The register of the second emigrants
+
+The names of those who emigrated in the second hijrah are recorded for two benefits: that they be known, and that they are among the greatest of the righteous.[^s2.396] Ibn Isḥāq had listed them by tribes and clans; the author arranged the names alphabetically, so that anyone could look up a single name.[^s2.397] The register runs through the men, then kunyahs, then the women, and ends with those born in al-Ḥabashah.[^s2.397] Among the latter are ʿAbdullāh, ʿAwn and Muḥammad, sons of Jaʿfar b. Abī Ṭālib by Asmāʾ bint ʿUmays; Muḥammad b. Abī Ḥudhayfah by Sahlah bint Suhayl; and Muḥammad b. Ḥāṭib, who reported that the Prophet ﷺ said, "I have seen a land with palm trees, so go out," that Ḥāṭib and Jaʿfar went out by sea toward the Najāshī, and that he was born at sea, in that ship.[^s2.409]
+
+## Disputes
+
+**The gharānīq report.** The story has many routes, three of them meeting the condition of the Ṣaḥīḥ, though they are *mursal* reports; the like of them is used as proof by whoever uses *mursal* reports and by whoever does not, because they support one another. They are from Saʿīd b. Jubayr from Ibn ʿAbbās (Ibn Jarīr, Ibn al-Mundhir, Ibn Abī Ḥātim, and Ḍiyāʾ al-Dīn al-Maqdisī in his *Ṣaḥīḥ*), from ʿAbd al-Raḥmān b. al-Ḥārith b. Hishām, and from Abū al-ʿĀliyah, the last two through Ibn Jarīr.[^s2.365] Ibn al-ʿArabī said that al-Ṭabarī mentioned many false reports with no basis, and the Qāḍī (ʿIyāḍ) said that no one of the people of *ṣiḥḥah* reported it and no trustworthy person narrated it with a sound chain; Ibn Ḥajar answered that the first is a sweeping statement, rejected against him, and that the second does not accord with the principles, for when routes are many and their origins differ, that shows the story has a basis.[^s2.365][^s2.365n] Ibn Ḥajar adds that all of the routes except that of Saʿīd b. Jubayr are weak or broken, but their multitude shows a basis, besides two other *mursal* routes whose men meet the condition of the two Ṣaḥīḥs; al-Bazzār said that it is not narrated connected except by Saʿīd b. Jubayr's chain, which Umayyah b. Khālid alone connected, and that otherwise it is narrated by the route of al-Kalbī, who is *matrūk*.[^s2.365n] Ibn Isḥāq gives it at length on the authority of Muḥammad b. Kaʿb, and Mūsā b. ʿUqbah in the *Maghāzī* from al-Zuhrī.[^s2.365n] Al-Farrāʾ took "his wish" in the verse to mean his recitation, and the Ibn ʿAbbās report on it is one that al-Bukhārī suspended in his *Ṣaḥīḥ* and Ibn Jarīr reported.[^s2.364]
+
+Ibn Ḥajar says that the objectionable words may not be taken at their apparent sense, because it is impossible for the Prophet ﷺ to add to the Qurʾān what is not from it, deliberately or inadvertently, where it differs from what he brought regarding *tawḥīd*, by reason of his *ʿiṣmah*. The scholars took different paths: that it ran on his tongue when drowsiness overtook him (Qatādah, in al-Ṭabarī; ʿIyāḍ rejected it as not sound); that Satan compelled him to say it (Ibn al-ʿArabī rejected this); that the polytheists described their gods so and it clung to his memory (ʿIyāḍ rejected this); that it was a rebuke to the disbelievers (ʿIyāḍ: permissible if an indication shows the meaning); that the polytheists, fearing blame of their gods after "and Manāt, the third, the other", hurried to mix it into his recitation; and that the exalted *gharānīq* are the angels, whom the disbelievers called daughters of Allāh. The best of the views, in Ibn Ḥajar's words, is that Satan watched for a pause in the Prophet's ﷺ measured recitation and uttered the words in his tone, so that those near him thought them his; Ibn al-ʿArabī likewise found this good and called it explicit that Satan added the words to the Prophet's ﷺ speech, not that the Prophet ﷺ said them. The discussion is promised more fully in the chapters on the Prophet's ﷺ *ʿiṣmah*.[^s2.365][^s2.366n]
+
+**The prostration of al-Walīd.** The account of the prostration says every polytheist prostrated except al-Walīd b. al-Mughīrah, while Ibn Isḥāq's report of the news that reached al-Ḥabashah names al-Walīd and Abū Uḥayḥah among those who prostrated.[^s2.364][^s2.365]
+
+**The number of the first emigrants and their leader.** See above for the numbers. Ibn Hishām said ʿUthmān b. Maẓʿūn was over them, as was mentioned to him; al-Zuhrī denied this and said they had no *amīr*.[^s2.364] ʿAbdullāh b. Masʿūd is counted among the first emigrants, but Ibn Isḥāq was positive that he was only in the second hijrah, and Ibn Ḥajar held that sound.[^s2.364] In the lineage of Laylā bint Abī Ḥathmah, al-Ḥāfiẓ al-Waqashī said that the wording as it occurs is wrong and that the name is Ghānim b. ʿĀmir b. ʿAbdillāh b. ʿUbayd b. ʿUwayj; al-Khushanī confirmed him and Abū ʿUmar mentioned the same.[^s2.363]
+
+**Who returned.** Ibn Isḥāq's wording implies that the return of the first emigrants was after the Muslims in al-Ḥabashah had become more than eighty.[^s2.368] Mūsā b. ʿUqbah said that those who returned for the reason given were the first emigrants, which *al-Ṭabaqāt*, *al-ʿUyūn*, *al-Ishārah* and *al-Mawrid* state plainly, and that Ibn Masʿūd stayed a little in Makkah and returned to al-Ḥabashah, coming back the second time with those who came.[^s2.369] *Zād al-Maʿād* took him to task: Ibn Masʿūd attended Badr and finished off Abū Jahl, whereas the people of this hijrah came to Madīnah with Jaʿfar four or five years after Badr; and Ibn ʿUqbah names ʿUthmān b. ʿAffān and a group who attended Badr in the second hijrah. Either that is a mistake, or they had another arrival before Badr, so that they had three: before the hijrah, before Badr, and in the year of Khaybar. Al-Ṣāliḥī's verdict is that this last is the sound view without doubt.[^s2.369]
+
+**Abū Salamah, Abān and Abū Mūsā.** It is said that ʿAbdullāh b. ʿAbd Asad, Abū Salamah, was the first to emigrate to al-Ḥabashah with his wife; he emigrated in both hijrahs.[^s2.402] Ibn Isḥāq mentioned Abān b. Saʿīd b. al-ʿĀṣī among the emigrants, but the people of knowledge of the reports differ from him and say that Abān became Muslim in the days of Khaybar and attended it.[^s2.397] Ibn Isḥāq also mentioned Abū Mūsā al-Ashʿarī among them. Abū ʿUmar said it was not so, but that Abū Mūsā had gone out with a group of his people from al-Yaman toward Madīnah, the wind cast their ship to al-Ḥabashah, and he stayed there until he came with Jaʿfar. Al-Bayhaqī reported, with a sound chain, a ḥadīth of Abū Mūsā that the Prophet ﷺ commanded them to set out with Jaʿfar to al-Ḥabashah, whose apparent sense is that Abū Mūsā was in Makkah; the sound report, al-Ṣāliḥī says, is al-Bukhārī's from Abū Mūsā: the news of the Prophet's ﷺ going out reached them in al-Yaman, their ship cast them to the Najāshī, they met Jaʿfar and stayed with him until they came and met the Prophet ﷺ when he conquered Khaybar. Ibn Ḥajar said that the Ibn Masʿūd report above supports Ibn Isḥāq, and that the mention of Abū Mūsā among them had been found problematic; he said it is possible to reconcile them if Abū Mūsā first emigrated to Makkah and the Prophet ﷺ sent him with those he sent to al-Ḥabashah, whereupon he went to his people's land, which faces al-Ḥabashah on the east, and later emigrated with those of his people who had become Muslim, and the ship was cast to al-Ḥabashah by the turbulence of the wind. Al-Ṣāliḥī calls this possible, a reconciliation between the reports, and says it should be relied on.[^s2.402] After giving Jaʿfar's lineage as Ibn Kathīr gave it, al-Ṣāliḥī remarks that there is room for objection in that, because Ibn Isḥāq named the first emigrants and then those who emigrated a second time.[^s2.397]
+
+**The embassy.** Ibn Isḥāq mentioned that ʿAmr's companion on this journey was ʿAbdullāh b. Abī Rabīʿah; it is said that the sound view is that his companion was ʿAmmārah, and that ʿAbdullāh was ʿAmr's companion on their going out after Badr.[^s2.395] Jaʿfar's words "and he commanded us prayer" mean the prayer that preceded the five prayers being made obligatory, and "zakāh" means charity in general, because zakāh on wealth was made obligatory only in Madīnah.[^s2.395]
+
+## References
+
+- *[[Subul al-Hudā war-Rashād]]*, al-Ṣāliḥī, vol. 2.
+
+[^s2.363]: *Subul al-Hudā*, 2:363; the counsel and the Anas report (Yaʿqūb b. Sufyān) are from Ibn Isḥāq; the number is also in al-ʿIrāqī, *al-Durar*; the Laylā report is from al-Ṭabarānī with a sound chain, continued at 2:364.
+[^s2.364]: *Subul al-Hudā*, 2:364.
+[^s2.365]: *Subul al-Hudā*, 2:365; the return is from Ibn Isḥāq, continued at 2:366.
+[^s2.366]: *Subul al-Hudā*, 2:366.
+[^s2.367]: *Subul al-Hudā*, 2:367.
+[^s2.368]: *Subul al-Hudā*, 2:368.
+[^s2.369]: *Subul al-Hudā*, 2:369.
+[^s2.389]: *Subul al-Hudā*, 2:389; the second hijrah and ʿUthmān's exchange are from Ibn Saʿd; 2:389 n. 1 (taḥqīq) gives the editors' reference.
+[^s2.390]: *Subul al-Hudā*, 2:390.
+[^s2.391]: *Subul al-Hudā*, 2:391.
+[^s2.392]: *Subul al-Hudā*, 2:392; the second report of the fine and the words on looking at them are also at 2:392 (Mūsā b. ʿUqbah).
+[^s2.393]: *Subul al-Hudā*, 2:393.
+[^s2.394]: *Subul al-Hudā*, 2:394; the letter is from Ibn Isḥāq, through al-Bayhaqī.
+[^s2.395]: *Subul al-Hudā*, 2:395.
+[^s2.396]: *Subul al-Hudā*, 2:396.
+[^s2.397]: *Subul al-Hudā*, 2:397.
+[^s2.402]: *Subul al-Hudā*, 2:402.
+[^s2.409]: *Subul al-Hudā*, 2:409; the Muḥammad b. Ḥāṭib report is from Aḥmad and al-Ṭabarānī, with the men of the Ṣaḥīḥ.
+[^s2.365n]: *Subul al-Hudā*, 2:365 n. (taḥqīq).
+[^s2.366n]: *Subul al-Hudā*, 2:366 n. (taḥqīq).
