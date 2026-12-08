@@ -225,4 +225,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.135.02 / S5.135.05 — the page reports both that the Prophet ﷺ did not punish the woman and that he ordered her killed after Bishr died, and reconciles them only in the tanbīhāt (S5.155.04–13); reading taken: both reported as the page reports them, with the qualifier
 - 2026-12-08 · ledger · S5.143.09–13 — the extent of the quotation from «al-ʿUyūn» is not marked; reading taken: attributed to it only as `via`
 - 2026-12-08 · ledger · S5.156 — «وقال ابن إسحاق.....» is a lacuna in the print; reading taken: nothing stated
+- 2026-12-08 · rewrite · S5.152.13–S5.153.07 — year tag `7-ah` left off: Ibn Isḥāq and the majority say year 7, but Mālik's year 6 is reported beside it and only reconciled, not rejected; reading taken: no year tag, `date_hijri` states Ibn Isḥāq's year and that it is disputed
 - 2026-12-08 · ledger · S5.147.15 — «وتقدم في البدريين رجل من أشجع» after Abū Ḍayyāḥ is unclear; reading taken: as printed, not used in a note
