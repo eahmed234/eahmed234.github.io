@@ -286,3 +286,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · rewrite · M1392.03–04 and S5.447.10–13 — the wind and the man carried to Ṭayyiʾ are placed at Tabūk by Muslim and at al-Ḥijr by *Subul*; reading taken: each placed as its own page places it
 - 2026-12-08 · rewrite · S5.461.16–462.01 — subject of «فقال: يا رسول الله إن للروم جموعا كثيرة» not named after ʿUmar's words; reading taken: "it was then said", no speaker named
 - 2026-12-08 · rewrite · S5.460.13 / S5.461.10 — the ruler of Aylah is «يحنة بن رؤبة» in *Subul* and «ابن العلماء» in Muslim; reading taken: both names given, not identified as one man
+- 2026-12-08 · verify · S5.463.03 — «ثم اتفقوا» printed inside the shaykhs' report; reading taken: left out of the note
+- 2026-12-08 · verify · S5.466.16 — «فسماهم لهما» ("named them to the two of them") does not name the two in that sentence; reading taken: "named them to the two of them", no names supplied in the clause
