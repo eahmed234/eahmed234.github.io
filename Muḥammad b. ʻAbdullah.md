@@ -28,7 +28,7 @@ On his father's side he was Muḥammad b. ʿAbdullāh b. [[ʿAbd al-Muṭṭalib
 
 His mother, Āminah, was the daughter of Wahb b. ʿAbd Manāf b. [[Banū Zuhrah|Zuhrah]] b. Kilāb b. [[Murrah b. Kaʿb|Murrah]] b. [[Kaʿb b. Luʾayy|Kaʿb]] b. [[Luʾayy b. Ghālib|Luʾayy]] b. [[Ghālib b. Fihr|Ghālib]] b. [[Fihr b. Mālik|Fihr]] b. [[Mālik b. al-Naḍr|Mālik]] b. [[al-Naḍr b. Kinānah|al-Naḍr]] b. [[Kinānah b. Khuzaymah|Kinānah]] b. [[Khuzaymah b. Mudrikah|Khuzaymah]] b. [[Mudrikah b. Ilyās|Mudrikah]] b. [[Ilyās b. Muḍar|Ilyās]] b. [[Muḍar b. Nizār|Muḍar]] b. [[Nizār b. Maʿadd|Nizār]] b. [[Maʿadd b. ʿAdnān|Maʿadd]] b. [[ʿAdnān]].[^s1.239]
 
-This is the sound, agreed-upon lineage; what lies above ʿAdnān is disputed. There is no dispute that ʿAdnān was a descendant of Ismāʿīl b. Ibrāhīm; the dispute is over the number of fathers between ʿAdnān and Ismāʿīl, some counting fewer, some more.[^s1.239]
+This is the sound, agreed-upon lineage; what lies above ʿAdnān is disputed. There is no dispute that ʿAdnān was a descendant of Ismāʿīl b. Ibrāhīm; the dispute is over the number of fathers between ʿAdnān and Ismāʿīl, some counting fewer, some more. Likewise from Ibrāhīm to Ādam: none knows that in its truth except Allāh.[^s1.239]
 
 ## References
 
