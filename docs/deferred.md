@@ -195,3 +195,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S2.391.06 — the Najāshī says «والذي جاء به موسى» (Mūsā) where the context is ʿĪsā; reading taken: as printed, "what Mūsā brought", no correction.
 - 2026-12-08 · rewrite · S2.364.14, S2.365.11 — al-Walīd b. al-Mughīrah is the one polytheist who did not prostrate (2:364) but is named among those who prostrated in the news reaching al-Ḥabashah (2:365); reading taken: both given as printed, in the disputes section, no reconciliation.
 - 2026-12-08 · rewrite · S2.397.10 — al-Ṣāliḥī's «وفي ذلك نظر» after Ibn Kathīr's lineage of Jaʿfar does not say what is objected to; reading taken: the remark and its stated reason only.
+- 2026-12-08 · verify · S2.390.06, S2.396.02 — «ولا يكاد قوم جاوروني … حتى أدعوهم»: the ledger supplies "(handed over)", while the page's gloss derives «يكاد» from al-kayd (scheming); reading taken: the note brackets "[handed over]" and says no more.
+- 2026-12-08 · verify · S2.394.06 — «فلذلك يقول» (the explanation of the bribe saying) may be ʿUrwah's or ʿĀʾishah's; reading taken: the note names no speaker.
+- 2026-12-08 · verify · S2.402.11 — «فهذا محتمل … فليعتمد» does not name its speaker (Ibn Ḥajar or al-Ṣāliḥī); reading taken: the note gives the verdict unattributed.
+- 2026-12-08 · verify · S2.366.14 — «فهذا نص في أن الشيطان زاده» after Ibn al-ʿArabī's words may be his or Ibn Ḥajar's/the editors'; reading taken: Ibn al-ʿArabī is given only the statement about the verse, the rest unattributed.
