@@ -249,3 +249,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.338.18 — «وأنه ترك قبيلة من القبائل وجدوا في برذعة رجل منهم عقدا من جزع غلولا»: no clear governing verb; reading taken: as printed, no actor or motive added
 - 2026-12-08 · ledger · S5.339.08 — «وقال البلاذري: بديل بن ورقاء الخزاعي»: what al-Balādhurī says of Budayl is not stated; reading taken: name only, no role assigned
 - 2026-12-08 · ledger · S5.340.12 — how far the words of Ḍamrah al-Sulamī run («قال: كنا نتحدث…»); reading taken: attributed to Ḍamrah and his companions, not stated as the author's fact
+- 2026-12-08 · ledger · S5.346.02 — «قد دعا رسول الله … أنه إذا فتح مكة» (verb «دعا» as printed, in the *Zād al-Maʿād* quotation); reading taken: "had called", no change of wording
+- 2026-12-08 · ledger · S5.346.05 — grammar of «ليظهر الله ورسوله وعباده وقهره»; reading taken: rendered literally, no motive added
+- 2026-12-08 · ledger · S5.349.13 — where the quotation before «انتهى» ends and the author's «قلت» begins; reading taken: «قلت … رواية شاذة» is the author's own verdict
+- 2026-12-08 · ledger · S5.351.17 — the gloss of «عيلان» and the printed order with the next line; reading taken: «لقب قيس باسم عبد كان يملكه، وقيل باسم فرس له» as a two-sided report
+- 2026-12-08 · ledger · S5.355.05 — whether «كنانة» is among «الجميع أسماء قبائل»; reading taken: only the five names listed in the snippet
+- 2026-12-08 · ledger · S5.357.05 — the print of «خطوط … منحدر»; reading taken: as printed, a slope
