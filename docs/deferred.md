@@ -255,3 +255,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.351.17 — the gloss of «عيلان» and the printed order with the next line; reading taken: «لقب قيس باسم عبد كان يملكه، وقيل باسم فرس له» as a two-sided report
 - 2026-12-08 · ledger · S5.355.05 — whether «كنانة» is among «الجميع أسماء قبائل»; reading taken: only the five names listed in the snippet
 - 2026-12-08 · ledger · S5.357.05 — the print of «خطوط … منحدر»; reading taken: as printed, a slope
+- 2026-12-08 · ledger · S5.373.06 — «أبويهما» (two fathers) after three men; reading taken: as printed, the name of their two fathers not found, no man named
+- 2026-12-08 · ledger · S5.374.02 — the print «هنا لك» after «الجبل المشرق الأحمر»; reading taken: as printed, "there"
