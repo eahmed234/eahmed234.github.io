@@ -24,7 +24,7 @@ primary_source: "*Subul al-Hudā*, 4:317–336"
 ---
 
 # Ghazwat Banī al-Naḍīr (غزوة بني النضير)
-*The expedition against the Jewish clan of Banū al-Naḍīr, their expulsion from Madinah, and the revelation of Sūrat al-Ḥashr*[^s4.317]
+*The expedition against the Jewish clan of Banū al-Naḍīr, their expulsion from Madinah, and the revelation of Sūrat al-Ḥashr*[^s4.317][^s4.324][^s4.327]
 
 The expedition against Banū al-Naḍīr ended with the departure of the clan from Madinah. The Messenger of Allah ﷺ besieged their fortresses, ordered their palms cut, and accepted their surrender on the terms that they leave with what their camels could carry, except arms.[^s4.323][^s4.324] He took their property and arms and divided it among the Muhājirūn.[^s4.324][^s4.325] Most of Sūrat al-Ḥashr was revealed concerning them.[^s4.327]
 
@@ -40,7 +40,7 @@ Banū al-Naḍīr said they would do as he wished and asked him to sit and eat w
 
 According to ʿIkrimah, a Jew arrived from Madinah while the Jews were in this state, asked what they wanted, and was told they wanted to kill Muḥammad and seize his Companions; he said he had left Muḥammad inside Madinah, and they were dismayed.[^s4.318] The Companions grew impatient at his absence and, concluding that he had gone off on some matter, got up to look for him. Ḥuyayy said that Abū al-Qāsim had been hasty, and the Jews regretted what they had done.[^s4.318][^s4.319]
 
-Kinānah b. Ṣuwayrāʾ then asked them whether they knew why Muḥammad had risen; they said they did not, and he said that Muḥammad had been told what they intended of treachery. He swore by the Torah that Muḥammad was the Messenger of Allah and the last of the prophets, and that their books said his birth was in Makkah, the abode of his hijrah Yathrib, and his description exactly as in them. He urged two things on them: to become Muslims, securing their wealth and children and remaining in their homes; failing that, to say yes when he sent to them to leave his land, since he would not take their blood or wealth and they might sell or keep it. They answered that they would not leave the Torah and the covenant of Mūsā; Sallām b. Mishkam told Ḥuyayy to agree to leave.[^s4.319]
+Kinānah b. Ṣuwayrāʾ then asked them whether they knew why Muḥammad had risen; they said they did not, and he said that Muḥammad had been told what they intended of treachery. He swore by the Torah that Muḥammad was the Messenger of Allah and the last of the prophets, and that their books said his birth was in Makkah, the abode of his hijrah Yathrib, and his description exactly as in them. He urged two things on them: to become Muslims, securing their wealth and children and remaining in their homes; failing that, to say yes when he sent to them to leave his land, since he would not take their blood or wealth and they might sell or keep it. To the first they answered that they would not leave the Torah and the covenant of Mūsā; to the second, that they would say yes. Sallām b. Mishkam told Ḥuyayy to agree to leave, and Ḥuyayy said he would leave.[^s4.319]
 
 His Companions met a man coming out of Madinah who had met the Prophet ﷺ at the bridge going in; they found he had sent for Muḥammad b. Maslamah. Abū Bakr said: "You got up and we did not notice." The Messenger of Allah ﷺ replied: "The Jews intended treachery against me; Allah informed me, so I got up." Concerning this, it is reported, Allah revealed His words in [[Sūrat al-Māʾidah]] (5:11), "O you who believe, remember the favour of Allah upon you when a people intended to stretch out their hands against you."[^s4.319]
 
@@ -133,5 +133,5 @@ Most of Sūrat al-Ḥashr was revealed concerning Banū al-Naḍīr. Saʿīd b. 
 [^s4.332]: *Subul al-Hudā*, 4:332.
 [^bukh3021]: *Ṣaḥīḥ al-Bukhārī*, no. 3021.
 [^bukh4031]: *Ṣaḥīḥ al-Bukhārī*, no. 4031.
-[^bukh4882]: *Ṣaḥīḥ al-Bukhārī*, no. 4882; also no. 4884.
+[^bukh4882]: *Ṣaḥīḥ al-Bukhārī*, no. 4882.
 [^musl1746]: *Ṣaḥīḥ Muslim*, no. 1746.
