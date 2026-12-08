@@ -244,3 +244,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.331.03, S5.331.07, S5.331.12 — whether these sentences are the words of Umm ʿUmārah / Muḥammad b. ʿUmar or the author's is not marked; reading taken: no attribution added beyond the page's
 - 2026-12-08 · ledger · S5.333.07 — «فأخذته الخيل فضموه إلى الشيماء» (masculine pronoun for al-Shaymāʾ's capture); reading taken: as printed
 - 2026-12-08 · ledger · S5.334.13 — «أيمن بن عبيد الله بن زيد الخزرجي وابن أم أيمن»: one man or two is not stated; reading taken: as printed, nothing added
+- 2026-12-08 · ledger · S5.336.13 — ʿUmar's oath «لا يغنها الله تعالى علي أسد من أسد الله» is obscure as printed; reading taken: rendered word for word with nothing added about its sense
+- 2026-12-08 · ledger · S5.337.08 — «زاد محمد بن عمر يقال له الرديني»: what «له» refers to is not stated; reading taken: as printed, nothing added
+- 2026-12-08 · ledger · S5.338.18 — «وأنه ترك قبيلة من القبائل وجدوا في برذعة رجل منهم عقدا من جزع غلولا»: no clear governing verb; reading taken: as printed, no actor or motive added
+- 2026-12-08 · ledger · S5.339.08 — «وقال البلاذري: بديل بن ورقاء الخزاعي»: what al-Balādhurī says of Budayl is not stated; reading taken: name only, no role assigned
+- 2026-12-08 · ledger · S5.340.12 — how far the words of Ḍamrah al-Sulamī run («قال: كنا نتحدث…»); reading taken: attributed to Ḍamrah and his companions, not stated as the author's fact
