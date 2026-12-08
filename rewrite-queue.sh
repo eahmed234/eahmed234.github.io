@@ -560,7 +560,7 @@ restyle_note() {   # restyle_note <note> — once per note, only if its prose ne
   esac
   echo "  ── restyle (${r%%$'\n'*})"
   begin restyle-note "$n"
-  STEP_EXTRA="Do the whole skill, the Readability step included: this note was chosen because its sentences or paragraphs are too long. Wording only — every claim, qualifier, footnote, heading, link and Arabic quotation stays."
+  STEP_EXTRA="Do the whole skill, the Readability step included: this note was chosen because its sentences or paragraphs are too long. Wording only — every claim, qualifier, footnote, heading, link and Arabic quotation stays. Apply all your changes in ONE pass (one Write of the note, or one script), never a chain of single Edits."
   step restyle-note "$n" || { echo "  ✗ restyle failed — see $LOGS/$n.restyle-note.log"; exit 1; }
   STEP_EXTRA=""
   if guard_restyle "$n"; then

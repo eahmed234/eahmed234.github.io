@@ -19,7 +19,12 @@ the page it cites; frontmatter, links, tags and Arabic quotations are untouched.
 3. If the note has ledgers (`grep -l "<name>" ledger/*.md`), look up the kind of each entry behind a
    sentence you change. `plain` and `via` become plain statements. `qīla`, `khilāf`, `hedge` and `verdict`
    keep their marking: restating a weak report as fact is the one way this pass can do harm.
-4. Edit with targeted edits:
+4. **Decide every change first, then apply them all at once.** Read the whole note once, work out the
+   new text of each paragraph that changes (steps 4 and 5 together), and write them in a single pass:
+   one Write of the whole note, or one short Python script that replaces each old paragraph with its new
+   text. Never one Edit per sentence or paragraph: every Edit is a turn that re-sends the whole session,
+   and a long note needs seventy of them. Check once afterwards (step 6), and if something must be put
+   right, again in one pass. What to change:
    - make the event or person the subject of the sentence;
    - move a transmitter's name into the footnote definition, after the page reference;
    - merge sentences that repeated the same fact from two books into one sentence with both footnotes;
