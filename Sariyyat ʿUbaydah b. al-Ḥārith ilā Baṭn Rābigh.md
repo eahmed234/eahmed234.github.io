@@ -5,7 +5,6 @@ aliases:
   - Sariyyat ʿUbaydah b. al-Ḥārith
   - Expedition of Ubaydah ibn al-Harith to Rabigh
   - Sariyyat Rabigh
-  - The First Arrow in Islam
   - سرية رابغ
 type: event
 tags:
