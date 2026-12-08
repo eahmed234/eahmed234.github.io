@@ -177,3 +177,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S1.353.02 — the print says «كسرى أبرويز» dammed al-Dijlah at the birth, but the gharīb (1:356) names Anūshirwān as the king at the birth and Abrawīz as the one who tore the letter; reading taken: say "Kisrā" only, naming neither.
 - 2026-12-08 · ledger · S1.336.01 — across the page break the subject of «وصححه … وزاد» (1:335→1:336) is not clear; reading taken: no speaker named for the grading or the addition.
 - 2026-12-08 · ledger · S1.347.07 — the print «ومن حديث ابنة عبد الله» is likely a slip for «ابن عبد الله»; reading taken: not used.
+- 2026-12-08 · rewrite · S1.334.07 — the pronoun of «صححوه … ورجحه ابن دحية … مقتضى أكثر الأخبار» is not stated (it follows the list ending at «لثمان»); reading taken: the zīj, Ibn Diḥyah and al-Ḥāfiẓ statements are left out of the note.
+- 2026-12-08 · rewrite · S1.347.13 — the referent of «ورواه أبو عمر … وسنده غير صحيح» is not clear; reading taken: al-ʿIrāqī's verdict is not entered.

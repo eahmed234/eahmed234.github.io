@@ -11,177 +11,138 @@ tags:
   - mawlid
   - pre_prophethood
   - unverified
-date_hijri: "~53 BH — the Year of the Elephant (ʿĀm al-Fīl); most reports place it 9th or 12th Rabīʿ al-Awwal, on a Monday"
-date_gregorian: "20 April 571 CE, per the editors' Muqaddimah (Subul al-Hudā, Muqaddimah p. 6)"
+date_hijri: "Monday of Rabīʿ al-Awwal in the Year of the Elephant (the day of the month is disputed)"
 location: "[[Makkah al-Mukarramah]]"
 parents:
   - Father: "[[ʿAbdullāh b. ʿAbd al-Muṭṭalib]]"
   - Mother: "[[Āminah bint Wahb]]"
-midwife: "[[al-Shifāʾ bint ʿAwf]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 326–362)"
+midwife: "[[al-Shifāʾ bint ʿAwf|al-Shifāʾ]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 325–374)"
 ---
 
 # Mawlid al-Nabī ﷺ (مولد النبي ﷺ)
-*The Birth of the Noble Messenger of Allāh ﷺ*
+*The birth of the Messenger of Allāh ﷺ, and the signs reported of his conception and birth*
 
-## 1. The Pregnancy and Its Signs
-Before ʿAbdullāh's marriage to Āminah, the book records two women who perceived the "light of
-prophethood" in his face and sought him for themselves — a woman of Banū Asad, and a soothsayer of
-Tabālah named Fāṭimah bint Murr al-Khathʿamiyyah, who offered him **a hundred camels**; ʿAbdullāh
-refused both, replying to the second in verse: *"As for the forbidden, death lies before it…"*
-After his marriage to Āminah, both women found the light had left him, Fāṭimah declaring in verse that
-Allāh had placed it where He willed rather than in her (*Subul al-Hudā*, 1:326–327). Fāṭimah's
-brother, **[[Waraqah b. Nawfal]]**, who had adopted Christianity in the Jāhiliyyah and studied the
-scriptures, used to say a prophet of Banū Ismāʿīl would arise in this nation.
+The Prophet ﷺ was born in [[Makkah al-Mukarramah]] on a Monday, in the month of Rabīʿ al-Awwal according to the majority, in the Year of the Elephant ([[ʿĀm al-Fīl]]).[^s1.333][^s1.334] His father, [[ʿAbdullāh b. ʿAbd al-Muṭṭalib]], had married [[Āminah bint Wahb]] of Banū Zuhrah; he died either while she was still carrying him or soon after the birth.[^s1.326][^s1.331] The reports collected around the birth speak of a light that came out with him and lit the palaces of Buṣrā, of the idols falling, of the fire of Fāris going out and the Īwān of Kisrā cracking, and of Jews, a monk and a soothsayer who knew of his coming.[^s1.341][^s1.350][^s1.353][^s1.339] The compendium closes with the scholars' discussion of holding a gathering for the Mawlid.[^s1.362]
 
-Āminah herself reported that she scarcely felt the pregnancy's weight, only that her courses ceased.
-A visitor came to her between sleep and waking and said: *"You have conceived the master of this
-nation and its Prophet"* — telling her this occurred on a **Monday**, that a light would emerge with
-him that would fill the palaces of **Buṣrā** in Syria, that she should name him **Muḥammad**, and
-teaching her a protective invocation against envy, *«أُعِيذُهُ بِالْوَاحِدِ مِنْ شَرِّ كُلِّ حَاسِدٍ»*
-(*Subul al-Hudā*, 1:328–329). Elsewhere she was told to name him **Aḥmad**. Yaḥyā b. ʿĀʾidh records
-that **she carried him nine full months, complaining of no pain, colic, or wind** — none of what
-customarily afflicts pregnant women (*Subul al-Hudā*, 1:329).
+## The marriage of ʿAbdullāh and Āminah
+ʿAbd al-Muṭṭalib married Hālah bint Uhayb b. ʿAbd Manāf and had ʿAbdullāh marry Āminah bint Wahb; Quraysh said that ʿAbdullāh had prevailed over his father.[^s1.325] On the winter journey to Yemen, ʿAbd al-Muṭṭalib stayed with a rabbi, who looked into his nostrils and said that in one of his hands was kingship and in the other prophethood, and that this was found among Banū Zuhrah; he told him to marry from them when he returned.[^s1.325] ʿAbdullāh was the most handsome man ever seen, and a woman of Quraysh who saw a light between his eyes asked which of them would marry him and take in that light.[^s1.325] Sawdah bint Zuhrah b. Kilāb, a soothsayer, had told Banū Zuhrah to present their daughters to her, and when Āminah was presented said that she was the warner or would bear a warner of standing and shining proof.[^s1.325]
 
-## 2. Death of His Father, Before His Birth
-See **[[ʿAbdullāh b. ʿAbd al-Muṭṭalib]]** for the fuller account. The majority position — Ibn Isḥāq,
-al-Wāqidī, Ibn Saʿd, al-Balādhurī, graded ṣaḥīḥ by al-Dhahabī and called *mashhūr* by Ibn Kathīr — is
-that ʿAbdullāh died **while Āminah was still carrying him**, at two months of pregnancy. A minority
-report instead places his death after the birth, when the Prophet ﷺ was already in the cradle — variously
-given as two months, twenty-eight months, or nine months old (*Subul al-Hudā*, 1:331). ʿAbdullāh had
-fallen ill returning from a trading journey to Ghazzah and stayed behind among his maternal kin,
-**Banū ʿAdī b. al-Najjār**, at Medina, where he died and was buried in Dār al-Nābighah. Āminah's own
-elegy for him is preserved: *"ʿAfā jānib al-Baṭḥāʾ min-ibni Hāshim…"* He left as inheritance
-**Umm Ayman**, five camels, and a flock of sheep (*Subul al-Hudā*, 1:331–332).
+As ʿAbd al-Muṭṭalib led ʿAbdullāh to be married, a woman of Banū Asad looked at his face and offered him camels like those slaughtered for him if he would lie with her; he refused, saying he was with his father and would not disobey him.[^s1.326] A second report names a soothsayer of Tabālah, Fāṭimah bint Murr al-Khathʿamiyyah, who had adopted Judaism and read the books, and who offered a hundred camels; ʿAbdullāh answered that death lay before the forbidden.[^s1.327] Wahb b. ʿAbd Manāf b. Zuhrah was then chief of Banū Zuhrah, and Āminah the best woman of Quraysh in lineage and standing.[^s1.326] It is said that ʿAbdullāh went in to her when the marriage was contracted and that she conceived the Prophet ﷺ then; he stayed with her three (the unit is not stated).[^s1.326][^s1.327]
 
-## 3. The Date and Place
-**Day:** The Prophet ﷺ himself, asked about the merit of Mondays, answered: *"That is the day I was
-born, or he said, revelation was sent down to me in it"* (*Subul al-Hudā*, 1:333). Ibn ʿAbbās ﵄
-reported that he was **born on a Monday, made a prophet on a Monday, died on a Monday, and the Black
-Stone was raised on a Monday**. He was born **during the day**, at *ibhār al-nahār* (full daylight),
-per the position al-Ḥāfiẓ al-ʿIrāqī judged correct.
+When he passed the woman again she said nothing, and told him that the light that had been with him the day before had left him. Of the Tabālah woman it is reported that she did not recognise him, and said that she had wanted the light for herself but Allāh had refused except to place it where He wished; she told him to go and tell his wife that she had conceived the best of the people of the earth.[^s1.326][^s1.327] The Banū Asad woman used to hear from her brother Waraqah b. Nawfal, who had become a Christian in the Jāhiliyyah and followed the scriptures, that a prophet of Banū Ismāʿīl would arise in this nation.[^s1.326]
 
-**Month:** The majority hold it was **Rabīʿ al-Awwal**; al-Suhaylī calls this well known, and some
-claim consensus (*Subul al-Hudā*, 1:333–334). Ibn Isḥāq specifies the **twelfth night** of it had
-passed.
+## The pregnancy
+Āminah said that she did not perceive that she had conceived, nor feel his weight as women do, except that her menstrual course stopped. Someone came to her between sleeping and waking and told her that she had conceived the master of this nation and its prophet, that this was on a Monday, and that the sign was a light that would come out with him and fill the palaces of Buṣrā in Syria; when he was born she was to name him Muḥammad. Near her delivery the same visitor told her to seek refuge for him with the One from the evil of every envier.[^s1.328] In another report from Buraydah and Ibn ʿAbbās ﵄ she was told that she was pregnant with the best of creation and was to name him Aḥmad or Muḥammad; a report from Abū Jaʿfar Muḥammad b. ʿAlī also says she was commanded to name him Aḥmad.[^s1.328][^s1.329] The Prophet ﷺ, asked by the Companions to tell them about himself, said: «I am the prayer of my father Ibrāhīm and the glad tidings of ʿĪsā», and that his mother saw, when she conceived him, as though a light came out of her by which the palaces of Buṣrā were lit.[^s1.329] Āminah also said that she carried him without hardship until she gave birth.[^s1.329]
 
-**Year:** Confirmed as the **Year of the Elephant** on the authority of Ibn ʿAbbās ﵄, graded ṣaḥīḥ by
-al-Ḥākim and al-Dhahabī (*Subul al-Hudā*, 1:335) — see **[[ʿĀm al-Fīl]]** for Abrahah's expedition and
-its destruction. Reports on the interval between that expedition and the birth vary enormously —
-fifty-five nights (which al-Dimyāṭī judged correct), forty days, a month and six days, or as much as
-ten, thirty, or forty years (*Subul al-Hudā*, 1:336) — a spread the book records without resolving.
+## The death of ʿAbdullāh
+ʿAbdullāh went to Ghazzah in Syria with a trading caravan of Quraysh. On the way back the caravan passed through Madīnah, where he was ill and stayed behind with his maternal uncles of Banū ʿAdī b. al-Najjār. After a month his companions reached Makkah and ʿAbd al-Muṭṭalib sent his eldest son, al-Ḥārith, who found him dead and buried in the house of al-Nābighah. ʿAbd al-Muṭṭalib, ʿAbdullāh's paternal aunts, brothers and sisters grieved intensely; he was twenty-five years old.[^s1.331] Āminah lamented him in verse that begins by saying the side of al-Baṭḥāʾ had become effaced of the son of Hāshim.[^s1.332] He never married other than Āminah, and she never married other than him.[^s1.331] He left Umm Ayman, five camels and a flock of sheep, which the Prophet ﷺ inherited.[^s1.332]
 
-**Why Rabīʿ al-Awwal and Monday:** Ibn al-Ḥājj gives four reasons this timing suited him ﷺ — among
-them that Allāh created the trees on a Monday, and that spring (*rabīʿ*) is the most temperate of
-seasons, mirroring the ease of his ﷺ own religious law (*Subul al-Hudā*, 1:337).
+## The birth
+**Day and time.** Asked about Monday, the Prophet ﷺ said: «That is the day I was born in — or he said: was sent down upon me in.»[^s1.333] Ibn ʿAbbās ﵄ said that he was born on a Monday, made a prophet on a Monday, died on a Monday, and that the Black Stone was lifted on a Monday.[^s1.333] He was born in the daytime.[^s1.333]
 
-## 4. Foretold the Night Before It Happened
-**Ḥassān b. Thābit** ﵁, as a boy of seven or eight, recalled hearing a Jewish man cry out from atop
-his fortress: *"O assembly of Jews! The star of Aḥmad, under which he is born, has risen this
-night!"* (*Subul al-Hudā*, 1:339). **ʿĀʾishah** ﵂ relates that a Jewish trader resident in Makkah
-asked a gathering of Quraysh whether a child had been born among them that night, then told them:
-*"Tonight is born the Prophet of this last nation — between his shoulders is a mark with hairs like a
-horse's mane, and he will not nurse for two nights."* Quraysh went home in wonder, only to learn a son
-named Muḥammad had indeed been born to ʿAbdullāh b. ʿAbd al-Muṭṭalib that very night
-(*Subul al-Hudā*, 1:339–340).
+**Month, year and place.** The majority hold that it was in Rabīʿ al-Awwal; it is called the well known view and some have reported consensus on it.[^s1.334] It was in the Year of the Elephant; Ibn ʿAbbās ﵄ said that he was born on the day of the Elephant, and Ibn Ḥibbān takes this to mean the very day on which the birds were sent against the people of the Elephant.[^s1.335] Qabāth b. Ashyam al-Kinānī, asked by ʿUthmān b. ʿAffān ﵁ whether he or the Messenger of Allāh ﷺ was older, said that the Prophet ﷺ was greater but he himself was older, and that his mother had stood him by the dung of the elephant, green and changed.[^s1.335] He was born in Makkah, according to the sound view of the majority.[^s1.338]
 
-A hermit named **ʿAyṣ**, who kept a cell near Makkah, had for years told visitors: *"A child is soon
-to be born among you, O people of Makkah, to whom the Arabs will submit and whom the non-Arabs will
-serve."* On the morning after the birth, **[[ʿAbd al-Muṭṭalib]]** came to him, and the hermit told him
-directly:
+**The light.** The Prophet ﷺ said that his mother saw, when she gave birth to him, a light shine from her by which the palaces of Buṣrā were lit.[^s1.341] The mother of ʿUthmān b. Abī al-ʿĀṣ ﵁, who was present, saw nothing in the house but light and saw the stars draw so near that she thought they would fall on her; when Āminah gave birth a light came out of her that lit the courtyard and the house.[^s1.341] In the report of al-ʿIrbāḍ b. Sāriyah ﵁ the Prophet ﷺ said that the vision of his mother is what the mothers of the prophets see, and that she saw at his birth a light by which the palaces of Syria were lit.[^s1.341] Āminah told Ḥalīmah that she had never found a pregnancy lighter or more blessed, and that she saw a light like a shooting star by which the necks of the camels at Buṣrā were lit.[^s1.341][^s1.342] A light came out with him by which what lies between east and west was lit; the palaces of Syria and its markets were lit until she saw the camels' necks at Buṣrā; the palaces were lit as an indication of what of his prophethood was specific to Syria, the abode of his glory and dominion.[^s1.342]
 
-> «كُنْ أَبَاهُ فَقَدْ وُلِدَ ذَلِكَ الْمَوْلُودُ الَّذِي كُنْتُ أُحَدِّثُكُمْ عَنْهُ … فَإِنْ طَالَ عُمْرُهُ لَمْ يَبْلُغِ السَّبْعِينَ، يَمُوتُ فِي وِتْرٍ دُونَهَا، فِي السِّتِّينَ، فِي إِحْدَىٰ وَسِتِّينَ أَوْ ثَلَاثٍ وَسِتِّينَ»
-> *"Be his father, for that child I told you of has now been born … if his life is long he will not
-> reach seventy; he will die at an odd number below it — in his sixties, at sixty-one or
-> sixty-three."* (*Subul al-Hudā*, 1:340)
+**How he fell.** He did not fall as children fall: he fell resting on his hands, with his head raised to the sky, and took a handful of earth.[^s1.342][^s1.343] A man of Lahb who heard of it said to his companion that if the omen was true this newborn would overcome the people of the earth.[^s1.343] In another report he fell on his palms and knees with his gaze fixed on the sky, and he leant down prostrating.[^s1.343]
 
-## 5. The Light, the Stars, and the Midwife's Testimony
-The Prophet ﷺ said of himself: *"My mother saw, when she delivered me, a light shine from her that
-illuminated the palaces of Buṣrā"* (*Subul al-Hudā*, 1:341). **ʿUthmān b. Abī al-ʿĀṣ**'s mother, who
-was present at the birth, said she saw nothing in the house but light, and the stars seemed to draw so
-close she feared they would fall upon her; when he was born, a light lit the house until she could see
-nothing else. Āminah herself, in multiple transmissions, describes the newborn falling not as infants
-usually do, but **resting on his hands with his head raised to the sky**, then taking a handful of
-earth and lifting his gaze upward — light spreading between east and west, illuminating the palaces
-and markets of Syria as far as **Buṣrā**, where the necks of camels could be seen by it
-(*Subul al-Hudā*, 1:342). Al-Ṣāliḥī notes the significance of Syria specifically being singled out:
-it would become *"the abode of his ﷺ glory and dominion."* His midwife, **[[al-Shifāʾ bint ʿAwf]]**,
-mother of **[[ʿAbd al-Raḥmān b. ʿAwf]]**, is named as a direct witness among these reports
-(*Subul al-Hudā*, 1:341).
+**The midwife.** His midwife, al-Shifāʾ, the mother of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, said that he fell into her hands and cried out, and she heard a speaker say "May Allāh have mercy on you" or "May your Lord have mercy on you"; what lies between east and west was lit until she saw some of the palaces of the Romans. After she had clothed him and laid him down, a darkness, dread and shudder covered her on her right and a speaker asked where he had gone with him, and was answered "to the west"; it returned on her left and the answer was "to the east".[^s1.344] The same report is the one in which some find a wording that resembles *tashmīt*.[^s1.344]
 
-## 6. The Splitting of the Cooking Pot
-Following the Jāhiliyyah custom of covering a newborn with a vessel overnight unseen, the family
-placed him under a cooking pot (*burmah*). By morning it had **split in two**, and he was found with
-his eyes already open, gazing at the sky (*Subul al-Hudā*, 1:346).
+**The cooking pot.** In the Jāhiliyyah a child born at dead of night was put under a vessel and not looked at until morning. They put the Prophet ﷺ under a cooking pot (*burmah*), and in the morning it had split in two, his eyes toward the sky; when ʿAbd al-Muṭṭalib came, the women said they had not seen a newborn like him, and he told them to guard him, for he hoped he would receive good.[^s1.346] In a report from Āminah she put a vessel over him and found it split away from him while he sucked his thumb, gushing milk.[^s1.346]
 
-## 7. Born Already Circumcised, With the Cord Already Cut
-The Prophet ﷺ said: *"It is among my honours before my Lord that I was born circumcised, and no one
-saw my nakedness"* — transmitted from Anas b. Mālik ﵁ and others, with al-Ḥākim claiming the reports
-mass-transmitted and al-Dhahabī disputing that characterisation (*Subul al-Hudā*, 1:347). Āminah said:
-*"I delivered him clean — he was not born soiled as a lamb is."* The book lists other prophets
-tradition holds were likewise born circumcised, among them Ādam ﵊, Shīth ﵊, Nūḥ ﵊, Lūṭ ﵊, Yūsuf ﵊,
-Shuʿayb ﵊, and Mūsā ﵊ (*Subul al-Hudā*, 1:347–348).
+**Born circumcised.** The Prophet ﷺ said: «Among my honour with my Lord is that I was born circumcised and no one saw my private part.»[^s1.347] Āminah said she delivered him clean, not as a lamb is born, with no filth on him.[^s1.348] A group of prophets were born circumcised; the two lists agree on Ādam, Shīth, Nūḥ, Lūṭ, Yūsuf, Shuʿayb, Mūsā, Sulaymān, ʿĪsā and Muḥammad ﵊ ﷺ, and together give seventeen.[^s1.348]
 
-## 8. Speaking to the Moon in the Cradle
-**[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]** ﵁ asked the Prophet ﷺ directly for a sign of his prophethood
-from infancy, and was told: *"I used to converse with it, and it with me, and it would occupy me from
-crying — and I could hear its prostration beneath the Throne"* — describing his cooing and pointing to
-the moon in his cradle, toward which it would incline (*Subul al-Hudā*, 1:349). He is also said to
-have spoken in the cradle, his first words being *"Allāhu akbaru kabīran, wal-ḥamdu lillāhi
-kathīran."*
+**The moon in the cradle.** al-ʿAbbās ﵁ told the Prophet ﷺ that what had drawn him to his religion was seeing him in the cradle conversing with the moon and pointing to it, so that it inclined wherever he pointed. He answered: «I used to talk to it and it talked to me, and it would distract me from crying, and I would hear the thud of it when it prostrated beneath the Throne.»[^s1.349] The first words he spoke are reported to have been «Allāhu akbaru kabīran, wal-ḥamdu lillāhi kathīran».[^s1.349]
 
-## 9. Iblīs's Grief
-Al-Suhaylī transmits that **Iblīs cried out four times**: when he was cursed, when he was cast down,
-when the Prophet ﷺ was born, and when *al-Fātiḥah* was revealed (*Subul al-Hudā*, 1:350). ʿIkrimah
-reports Iblīs saying, *"a child is born tonight who will ruin our affair,"* and moving to approach the
-newborn — whereupon Jibrīl ﵊ struck him with his foot, casting him down as far as **ʿAdan**. Before this
-he had been barred from three heavens yet could still reach a fourth; **at this birth he was barred
-from all seven** (*Subul al-Hudā*, 1:350). The idols of the Kaʿbah are reported to have toppled, and
-heralds cried out from the mountains of **Abū Qubays** and **al-Ḥajūn**, praising Banū Zuhrah for
-having produced *"the best of creation, Aḥmad"* through Āminah (*Subul al-Hudā*, 1:352).
+## What was foretold and seen that night
+Ḥassān b. Thābit ﵁, a boy of seven or eight who understood what he saw and heard, heard a Jew cry out from his fortress one morning that the star of Aḥmad, under which he is born, had risen that night.[^s1.339] ʿĀʾishah ﵂ related that a Jew who had settled in Makkah to trade asked a gathering of Quraysh on the night of the birth whether a child had been born among them, and told them that the prophet of this last nation had been born that night, with a mark between his shoulders of hairs like a horse's mane, and would not suckle for two nights. Quraysh learned that a boy had been born to ʿAbdullāh and named Muḥammad; the Jew was taken to Āminah, saw the mark on the child's back, and fell in a faint, and said when he recovered that prophethood had gone from Banū Isrāʾīl.[^s1.339] The Jews of Qurayẓah, al-Naḍīr, Fadak and Khaybar used to find his description, and said when he was born that Aḥmad had been born that night.[^s1.339]
 
-## 10. The Persian Omens
-On the same night, in the Sāsānid capital, **the palace (*al-Īwān*) of Kisrā cracked apart though
-bearing no unusual weight**, and **fourteen of its battlements fell**; the sacred fire the Zoroastrian
-priesthood had kept burning without interruption for a thousand years **went out**; the waters of
-**Lake Sāwah receded**; and the chief priest (*al-Mūbadhān*) dreamed of Arab camels leading Arabian
-horses across the Tigris to disperse through Persian lands. Kisrā — **Anūshirwān b. Qubādh**, the
-reigning king at the time of the Prophet's ﷺ birth (his successor Abrawīz would later tear up the
-Prophet's ﷺ own letter; a still later Yazdajird would be defeated by the Muslims in ʿUthmān's ﵁
-caliphate) — gathered his soothsayers and astrologers in alarm, among them an Arab named al-Sāʾib, who
-alone had glimpsed lightning flash from the direction of the Ḥijāz and rightly divined its meaning
-(*Subul al-Hudā*, 1:353–357).
+A monk named ʿAyṣ, at Marr al-Ẓahrān, used to enter Makkah and tell the people that a child was soon to be born to whom the Arabs would submit and who would rule the non-Arabs. On the morning of the birth ʿAbd al-Muṭṭalib came to him, and he said: "Be his father, for that child of whom I used to tell you was born on Monday and will be sent on Monday." He said the child was in pain and would complain for three and then recover, and that if his life was long he would not reach seventy but would die at an odd number short of it, in the sixties, at sixty-one or sixty-three.[^s1.340]
 
-## 11. ʿAbd al-Muṭṭalib's Joy, and the Naming
-Āminah sent word to **[[ʿAbd al-Muṭṭalib]]** that a son had been born to him; he came, and she told
-him all she had seen and been commanded. He took the infant into the **Kaʿbah**, thanking Allāh, then
-brought him back out reciting verses of praise and protection, closing with a line naming him **Aḥmad**
-(*Subul al-Hudā*, 1:360). On the seventh day, ʿAbd al-Muṭṭalib slaughtered an animal, invited Quraysh
-to a feast, and named the child **Muḥammad** — a name unknown among his people at the time, so that
-they asked him why he had chosen it over the names of his own forefathers (*Subul al-Hudā*, 1:360).
+Iblīs cried out four times: when he was cursed, when he was cast down, when the Prophet ﷺ was born, and when the Opening of the Book was sent down.[^s1.350] He said that night that a child had been born who would ruin their affair, and when he drew near, Jibrīl ﵊ struck him with his foot and he fell at ʿAdan; before this he used to pass through the seven heavens, and at ʿĪsā's ﵊ birth was barred from three, but at the Prophet's ﷺ birth he was barred from all seven.[^s1.350] A group of Quraysh, among them Waraqah b. Nawfal, Zayd b. ʿAmr b. Nufayl, ʿUbaydullāh b. Jaḥsh and ʿUthmān b. al-Ḥuwayrith, found the idol at which they gathered fallen on its face three times that night, and a caller from inside it spoke of the idols falling and the kings trembling.[^s1.350][^s1.351] Waraqah and Zayd told al-Najāshī of this, and Zayd said he had seen a man with two green wings descend on Abū Qubays and say that Satan was humbled, the idols void and al-Amīn born; the idols on the Kaʿbah then all fell.[^s1.351] Callers on Abū Qubays and al-Ḥajūn announced that a woman of Zuhrah had borne the best of creation, Aḥmad.[^s1.351][^s1.352]
 
-## 12. Later Commemoration of This Night
-Al-Ṣāliḥī closes the Mawlid chapters with the scholars' discussion of formally commemorating this
-night. Al-Sakhāwī notes the practice was **not transmitted from the earliest three generations** and
-arose afterward, yet became widespread, with almsgiving, gatherings, and recitation of the birth
-narrative. Al-Ṣāliḥī names **al-Malik al-Muẓaffar Abū Saʿīd Kawkabūrī of Irbil** as the first ruler to
-institute it formally (*Subul al-Hudā*, 1:362).
+## The omens in Persia
+On the night of his birth the Īwān of Kisrā at al-Madāʾin quaked and split, and fourteen battlements fell from it, without any defect in its construction; the fire of Fāris, which had not died down for a thousand years, died down; and the lake of Sāwah receded and became dry. The Mūbadhān saw hard camels leading Arabian horses across the Dijlah and spreading through their lands.[^s1.354][^s1.357][^s1.358] Kisrā was alarmed, gathered his viziers, and wrote to al-Nuʿmān b. al-Mundhir for a man of knowledge; he sent ʿAbd al-Masīḥ b. ʿAmr b. Buqaylah al-Ghassānī, who went to his maternal uncle Saṭīḥ in the east of Syria. Saṭīḥ, at the point of death, named the quaking of the Īwān, the dying of the fires and the Mūbadhān's dream, said that kings and queens of them would rule to the number of the battlements, and died.[^s1.354] Kisrā said that until fourteen of them ruled there would be matters and matters; ten ruled in four years and the rest until the caliphate of ʿUthmān.[^s1.354]
 
-## 13. What Follows
-He was nursed first by his own mother, then by **Thuwaybah**, before being given to
-**[[Ḥalīmah al-Saʿdiyyah]]** — see her note for the nursing period, including the event of
-**[[Shaqq al-Ṣadr]]**, the opening of his chest.
+The Kisrā in whose time the Prophet ﷺ was born was Anūshirwān b. Qubādh; Abrawīz b. Hurmuz was the one to whom the Prophet ﷺ wrote and who tore the letter; and Yazdajird b. Shahriyār was killed in the time of ʿUthmān, when the Muslims took the lands from him.[^s1.356] In a further report Kisrā's soothsayers, among them an Arab named al-Sāʾib, were kept from their knowledge; al-Sāʾib, on a dark night, saw lightning from the direction of the Ḥijāz that reached the east and said that a ruler would come out of the Ḥijāz and reach the east. The soothsayers agreed to hide this from Kisrā for fear he would kill them.[^s1.353]
 
-## 14. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 326–330 (the pregnancy and its signs).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 331–332 (death of ʿAbdullāh).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 333–338 (date and place).
-4. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 339–340 (foretellings the night before).
-5. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 341–345 (the light, stars, and midwife's testimony).
-6. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 346 (the cooking pot).
-7. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 347–348 (born circumcised).
-8. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 349 (speaking to the moon).
-9. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 350–352 (Iblīs's grief).
-10. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 353–359 (the Persian omens).
-11. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 360–361 (ʿAbd al-Muṭṭalib's joy and the naming).
-12. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 362 (later commemoration).
+## ʿAbd al-Muṭṭalib and the naming
+Āminah sent to ʿAbd al-Muṭṭalib that a boy had been born to him; he came and looked at him, and she told him what she had seen when she conceived, what was said to her, and what she was commanded to name him.[^s1.360] It is claimed that he took the child into the Kaʿbah, prayed and thanked Allāh, then brought him out to his mother reciting verses whose last couplet says that he is the one named in the Furqān, Aḥmad.[^s1.360] On the seventh day ʿAbd al-Muṭṭalib slaughtered for him and invited Quraysh; asked why he had named him Muḥammad rather than after his family, he said he wanted Allāh to praise him in heaven and His creation on the earth.[^s1.360] It is also said that he named him after a dream in which a silver chain came out of his back, with ends in the sky, the earth, the east and the west, and became a tree with light on every leaf to which the people of east and west held.[^s1.360]
+
+## Disputed and weak points
+**Death of ʿAbdullāh.** Ibn Isḥāq was certain that ʿAbdullāh died while Āminah was pregnant; al-Wāqidī, Ibn Saʿd and al-Balādhurī preferred it, al-Dhahabī graded it ṣaḥīḥ, Ibn Kathīr called it the well known view, and Ibn al-Jawzī said it is that of most of the people of the *siyar*; al-Ḥākim reported it from Qays b. Makhramah and graded it ṣaḥīḥ.[^s1.331] Another said it was when she had completed two months. It is also said that the Prophet ﷺ was in the cradle: aged two months, twenty-eight months, or nine months. Al-Suhaylī transmits from al-Dūlābī that this is the view of most; al-Ṣāliḥī says it is that of many, not most.[^s1.331] Al-Wāqidī calls ʿAbdullāh's age of twenty-five the most established saying; al-ʿAlāʾī and Ibn Ḥajar say eighteen.[^s1.331] Jaʿfar al-Ṣādiq is reported to have said that the Prophet ﷺ was made an orphan only so that no creature should have a claim over him.[^s1.331]
+
+**The pregnancy.** It is said that the pregnancy began in the days of al-Tashrīq (so that the birth would be in Ramaḍān), or on ʿĀshūrāʾ, or otherwise.[^s1.329] Yaḥyā b. ʿĀʾidh says he remained in the womb nine full months with no pain, colic or wind; *al-Ghurar* calls that the sound view, and ten, eight and seven months are also said.[^s1.329] A report from Shaddād has the reverse of Āminah's lightness; it is reconciled by taking the heaviness as at the start of the pregnancy and the lightness as it continued.[^s1.328] Al-ʿIrāqī prefers that the light came out of her at the birth as well, and allows that it came out twice, once at conception and once at birth; the author's shaykh says the vision at conception was a dream during the pregnancy, while on the night of the birth she saw it with the eye.[^s1.329][^s1.330] A report says Āminah woke to find at her head a sheet of gold with an invocation written on it; Abū Nuʿaym reported it and its chain is extremely weak, and al-ʿIrāqī says that from the words "and hang this on him" to the end was interpolated by some storytellers.[^s1.328][^s1.329]
+
+**Time of day.** Al-ʿIrāqī says the correct view is that he was born in the daytime, and that the ḥadīth of Abū Qatādah states this expressly; Maʿrūf b. Kharrabūdh says he was born when dawn broke; Saʿīd b. al-Musayyab says at *ibhār al-nahār*, which Ibn Diḥyah was certain of and al-Zarkashī graded ṣaḥīḥ. Ibn Diḥyah calls weak what is reported of the stars hanging low, since it would require a birth at night; al-Zarkashī answers that the time of prophethood is fit for extraordinary events and the stars may fall in the daytime.[^s1.333][^s1.334]
+
+**Day of the month.** Ibn Isḥāq says the twelfth night of Rabīʿ al-Awwal had passed, as Ibn Abī Shaybah reports from Jābir and Ibn ʿAbbās; *al-Ghurar* says it is the day on which the practice rests. Other views are the second, the eighth, the tenth (al-Dimyāṭī, from Jaʿfar al-Bāqir, graded it ṣaḥīḥ), the seventeenth, the eighteenth, and the beginning of the month at dawn.[^s1.334] Other months are given: Ramaḍān, Ṣafar, Rabīʿ al-Ākhir, al-Muḥarram and ʿĀshūrāʾ.[^s1.336] Al-Suhaylī says the people of reckoning make it the twentieth of Nīsān; al-Dhahabī finds that far from the reckoning and impossible unless the birth was in Ramaḍān.[^s1.336]
+
+**Year and interval from the Elephant.** Ibn Isḥāq says the Year of the Elephant, which Ibn Kathīr calls the well known view of the majority; Ibrāhīm b. al-Mundhir al-Ḥizāmī, a shaykh of al-Bukhārī, said that no scholar doubts it, and Khalīfah b. Khayyāṭ, Ibn al-Jazzār, Ibn Diḥyah, Ibn al-Jawzī and Ibn al-Qayyim reported consensus.[^s1.334][^s1.335] Al-Ḥāfiẓ says the preserved wording of Ibn ʿAbbās's report is "the year", not "the day".[^s1.335] On the interval, fifty days is said, and Ibn Kathīr calls it better known; al-Masʿūdī and al-Suhaylī graded it ṣaḥīḥ; five more is also said. Abū Jaʿfar al-Bāqir has the Elephant's coming in the middle of al-Muḥarram and the birth fifty-five nights after, which al-Dimyāṭī graded ṣaḥīḥ. Others say forty days, a month and six days, or ten, thirty, forty or seventy years, or twelve nights into Ramaḍān in the twenty-third year from the expedition.[^s1.335][^s1.336]
+
+**Place.** Within Makkah it is said to be the house in the lane known as the Lane of the Birth, in the ravine known as the ravine of Banū Hāshim, which was in ʿAqīl's hands; it is said that the Prophet ﷺ gave it to ʿAqīl b. Abī Ṭālib, whose son sold it to Muḥammad b. Yūsuf, brother of al-Ḥajjāj, and also said that ʿAqīl sold it after the hijrah when Quraysh sold the houses of the Muhājirūn. Other places named are the ravine of Banū Hāshim, al-Radm and ʿUsfān.[^s1.338]
+
+**Why Rabīʿ al-Awwal and Monday.** Ibn al-Ḥājj gives four reasons: Allāh created the trees on Monday; the word *rabīʿ* points to the Prophet ﷺ as a mercy to the worlds, with punishment delayed from the unbelievers for his sake; spring is the most balanced of seasons, like the easy law he brought; and times and places are honoured by him, not he by them, so his birth was not placed in the times that might have seemed to honour him.[^s1.337][^s1.338]
+
+**The born-circumcised reports.** Al-Ṭabarānī, Abū Nuʿaym and Ibn ʿAsākir reported Anas's ḥadīth by several routes; it is also from the ḥadīth of al-ʿAbbās, Abū Hurayrah and Ibn ʿUmar. *Al-Zahr* calls its chain good and al-Ḍiyāʾ al-Maqdisī graded it ṣaḥīḥ. A group of scholars were certain that he was born circumcised. Al-Ḥākim said the reports are *mutawātir*, and al-Dhahabī answered that he did not know their soundness, so how could they be; it is replied that al-Ḥākim may have meant their fame and abundance in the *sīrah*.[^s1.347] It is said that Jibrīl circumcised him when his chest was split; its chain is not sound and al-Dhahabī calls it a *munkar* report. Al-Dhahabī also said that his grandfather circumcised him according to the custom of the Arabs. Al-Khayḍarī prefers the first view.[^s1.347] The lists of prophets differ: Kaʿb gives thirteen, adding Idrīs, Sām and Yaḥyā, and Ibn Ḥabīb fourteen, adding Hūd, Ṣāliḥ, Zakariyyā and Ḥanẓalah b. Ṣafwān.[^s1.348]
+
+**Other reports.** The ʿIkrimah report of the cooking pot is *mursal* with trustworthy men, and the light report of Abū al-ʿAjfāʾ is *mursal* with trustworthy men.[^s1.341][^s1.346] The moon ḥadīth is *gharīb* in its chain and good in its text as a miracle.[^s1.349] Al-Ṣāliḥī's shaykh has not found an explicit statement in any ḥadīth that he sneezed at birth; the word *istihlāl* is known to mean the newborn's cry, but taking it as sneezing here is possible and the speaker is evidently the angel.[^s1.344] The saying attributed to him, "I was born in the time of the just king", is called by al-Ḥāfiẓ a lie with no basis; al-Ḥākim called it false, al-Ḥalīmī says it is not sound, and the same is said of the report ascribed to Abū ʿUmar b. Qudāmah, whose chain is broken.[^s1.345] Dreams in which the Prophet ﷺ is said to have confirmed al-Ḥākim's judgement are reported.[^s1.345]
+
+## Holding a gathering for the Mawlid
+Al-Sakhāwī says that holding the Mawlid was not transmitted from any of the righteous predecessors in the three excellent centuries and arose afterwards; the people of Islam have since celebrated in the month of his birth with banquets, charity, rejoicing and recitation of the narrative of his birth.[^s1.362] The first of the kings to introduce it was al-Malik al-Muẓaffar Abū Saʿīd Kawkabūrī, ruler of Irbil; Ibn Kathīr says he held it in Rabīʿ al-Awwal with a great celebration, and Ibn Diḥyah wrote a book on the Mawlid for him and was rewarded with a thousand dīnārs.[^s1.362] Sibṭ Ibn al-Jawzī reports that he spent three hundred thousand dīnārs on the Mawlid every year.[^s1.362] According to Abū Shāmah the first to do it at al-Mawṣil was Shaykh ʿUmar b. Muḥammad al-Mullā, whom the ruler of Irbil followed.[^s1.365] Abū Shāmah praised it, and cites al-Shāfiʿī's division of innovations into one that opposes a Book, a sunnah, an *athar* or a consensus, which is misguidance, and one of good that opposes none of them, which is not blameworthy.[^s1.363][^s1.364][^s1.365]
+
+Several scholars approve the gathering when it is free of what the Sharīʿah forbids: Ibn al-Ṭabbākh, who says all of it is permissible and rewarded when the intention is good; al-Mukhliṣ al-Kattānī, who finds that the day resembles Friday on which Jahannam is not stoked; al-Tazmantī, who calls it a good innovation if it is for gathering the righteous, invoking blessings on the Prophet ﷺ and feeding the poor, but not the gathering of the rabble, musical sessions and dancing; and Mawhūb al-Jazarī, who finds no harm in it.[^s1.363][^s1.364][^s1.365][^s1.366] Al-Ḥāfiẓ says its basis is an innovation not transmitted from the predecessors, but that it comprises good things and their opposite, and is a good innovation for whoever seeks the first and avoids the second; he derives it from the Prophet's ﷺ fasting of ʿĀshūrāʾ on finding the Jews fasting it in thanks for Mūsā's deliverance.[^s1.366] Ibn al-Jazarī relates a dream in which Abū Lahab said that his punishment is lightened every Monday night because he freed Thuwaybah when she gave him the glad tidings of the birth.[^s1.366][^s1.367] The author's shaykh derives it from a report that the Prophet ﷺ offered his own *ʿaqīqah* after prophethood, although ʿAbd al-Muṭṭalib had done so on the seventh day.[^s1.367] Dream reports in which the Prophet ﷺ is said to have urged its keeping are given.[^s1.363]
+
+Al-Fākihānī al-Mālikī held it a blameworthy innovation, with no basis in the Book or the sunnah and not transmitted from the scholars, and argued that the month of the birth is also the month of the death. The author's shaykh replies that the negation of knowledge does not require the negation of existence, that a just and learned king introduced it and the scholars attended without objection, that innovation may be obligatory, recommended, permissible, disliked or forbidden, and that the prohibition comes from the forbidden things joined to it, not from the gathering; and that the birth is the greatest favour and the death the greatest calamity, and the Sharīʿah urges thanks for favours and patience in calamity.[^s1.368][^s1.369][^s1.370][^s1.371] Ibn al-Ḥājj in *al-Madkhal* praises the showing of thanks and blames the forbidden things and objectionable matters in it, among them singing-women and instruments, and holding it for the sake of money or praise; he says that making food alone with the intention of the Mawlid is an innovation by that intention. The author's shaykh reads this as blame of what the gathering contains and of a lack of righteous intention, not of the Mawlid itself.[^s1.371][^s1.372][^s1.373][^s1.374] Al-Ṣāliḥī himself judges that standing when the birth is mentioned, as many who love him do, is an innovation with no basis.[^s1.344]
+
+## References
+1. *Subul al-Hudā war-Rashād*, al-Ṣāliḥī (Beirut 1414/1993), vol. 1, pp. 325–374.
+
+[^s1.325]: *Subul al-Hudā*, 1:325; the report of the rabbi is from al-ʿAbbās from his father, in Ibn Saʿd, Ibn al-Barqī, al-Ṭabarānī, al-Ḥākim and Abū Nuʿaym; of ʿAbdullāh's beauty, from Ibn Shihāb in al-Bayhaqī and Abū Nuʿaym; of Sawdah, from al-Zubayr b. Bakkār.
+[^s1.326]: *Subul al-Hudā*, 1:326, from Ibn Isḥāq in al-Bayhaqī, by way of Yūnus b. Bukayr.
+[^s1.327]: *Subul al-Hudā*, 1:327, from Ibn ʿAbbās in Abū Nuʿaym, al-Kharāʾiṭī, Ibn ʿAsākir and others; 1:327 n. 2 (taḥqīq) for the verses.
+[^s1.328]: *Subul al-Hudā*, 1:328, from Ibn Saʿd and al-Bayhaqī from Ibn Isḥāq, and from Buraydah and Ibn ʿAbbās; Abū Nuʿaym on the invocation.
+[^s1.329]: *Subul al-Hudā*, 1:329; the saying about himself is from Khālid b. Maʿdān from the Companions, in al-Ḥākim, graded ṣaḥīḥ by al-Bayhaqī; Yaḥyā b. ʿĀʾidh in his *Mawlid*.
+[^s1.330]: *Subul al-Hudā*, 1:330.
+[^s1.331]: *Subul al-Hudā*, 1:331, from Ibn Isḥāq and from Ibn Saʿd, from Muḥammad b. Kaʿb and Ayyūb b. ʿAbd al-Raḥmān b. Abī Ṣaʿṣaʿah; Jaʿfar al-Ṣādiq's saying is by way of Abū Ḥayyān.
+[^s1.332]: *Subul al-Hudā*, 1:332; the elegy is in Ibn Isḥāq's *al-Mubtadaʾ* and Ibn Saʿd's *al-Ṭabaqāt*; the inheritance is from Muḥammad b. ʿUmar al-Aslamī.
+[^s1.333]: *Subul al-Hudā*, 1:333; Abū Qatādah's ḥadīth is in Aḥmad, Muslim and Abū Dāwūd, with takhrīj at 1:333 n. 1 (taḥqīq); Ibn ʿAbbās's, in Yaʿqūb b. Sufyān.
+[^s1.334]: *Subul al-Hudā*, 1:334; Ibn Isḥāq's twelfth night is also in Ibn Abī Shaybah's *al-Muṣannaf* from Jābir and Ibn ʿAbbās.
+[^s1.335]: *Subul al-Hudā*, 1:335, Ibn ʿAbbās's report in al-Bayhaqī and al-Ḥākim.
+[^s1.336]: *Subul al-Hudā*, 1:336.
+[^s1.337]: *Subul al-Hudā*, 1:337, from Ibn al-Ḥājj, *al-Madkhal*; 1:337 n. 1 (taḥqīq) gives the takhrīj of the ḥadīth on the trees (Aḥmad, 2:327).
+[^s1.338]: *Subul al-Hudā*, 1:338.
+[^s1.339]: *Subul al-Hudā*, 1:339, from Ḥassān in Abū Nuʿaym and al-Bayhaqī; ʿĀʾishah's report in Ibn Saʿd, al-Ḥākim and Abū Nuʿaym with a *ḥasan* chain.
+[^s1.340]: *Subul al-Hudā*, 1:339–340, in Abū Nuʿaym and Ibn ʿAsākir.
+[^s1.341]: *Subul al-Hudā*, 1:341; Abū al-ʿAjfāʾ (*mursal*) in Ibn Saʿd, whose men are trustworthy; al-ʿIrbāḍ's report in Aḥmad, al-Bazzār, al-Ḥākim and Ibn Ḥibbān; 1:341 n. 1 (taḥqīq) for the takhrīj.
+[^s1.342]: *Subul al-Hudā*, 1:342, from Ibn Ḥibbān, and Ibn Saʿd and Ibn ʿAsākir from Ibn ʿAbbās; the Syria remark cites Kaʿb.
+[^s1.343]: *Subul al-Hudā*, 1:343, in Ibn Saʿd, Abū Nuʿaym and Ibn al-Jawzī.
+[^s1.344]: *Subul al-Hudā*, 1:344, from Abū Nuʿaym, from ʿAbd al-Raḥmān b. ʿAwf from his mother, whom the page names al-Shifāʾ bint ʿAmr b. ʿAwf; the remarks on sneezing and on standing are on the same page.
+[^s1.345]: *Subul al-Hudā*, 1:345; 1:345 n. 1 (taḥqīq) gives al-Bayhaqī's *al-Shuʿab*, 4/305 (no. 5195), quoting al-Ḥalīmī.
+[^s1.346]: *Subul al-Hudā*, 1:346, from Abū Nuʿaym, Ibn Saʿd (ʿIkrimah, *mursal*), al-Bayhaqī and Ibn al-Jawzī.
+[^s1.347]: *Subul al-Hudā*, 1:347.
+[^s1.348]: *Subul al-Hudā*, 1:348; Āminah's saying is from Isḥāq b. Abī Ṭalḥah in Ibn Saʿd (*mursal*).
+[^s1.349]: *Subul al-Hudā*, 1:349, from al-ʿAbbās in al-Ṭabarānī and al-Bayhaqī; the first words are from Ibn Sabʿ.
+[^s1.350]: *Subul al-Hudā*, 1:350, from al-Suhaylī and others from Baqī b. Makhlad; Ibn Abī Ḥātim from ʿIkrimah; al-Zubayr b. Bakkār and Ibn ʿAsākir from Maʿrūf b. Kharrabūdh; al-Kharāʾiṭī and Ibn ʿAsākir from ʿUrwah.
+[^s1.351]: *Subul al-Hudā*, 1:351, from al-Kharāʾiṭī from Asmāʾ bint Abī Bakr, and Ibn Abī al-Dunyā from ʿAbd al-Raḥmān b. ʿAwf.
+[^s1.352]: *Subul al-Hudā*, 1:352.
+[^s1.353]: *Subul al-Hudā*, 1:353, from Ibn Jarīr and others.
+[^s1.354]: *Subul al-Hudā*, 1:354, from Ibn Jarīr, al-Bayhaqī, Abū Nuʿaym and al-Kharāʾiṭī from Makhzūm b. Hāniʾ.
+[^s1.356]: *Subul al-Hudā*, 1:356.
+[^s1.357]: *Subul al-Hudā*, 1:357.
+[^s1.358]: *Subul al-Hudā*, 1:358.
+[^s1.360]: *Subul al-Hudā*, 1:360, from Ibn Isḥāq and al-Wāqidī; al-Bayhaqī from Abū al-Ḥasan al-Tanūkhī; the dream from al-Suhaylī and Abū al-Rabīʿ.
+[^s1.362]: *Subul al-Hudā*, 1:362.
+[^s1.363]: *Subul al-Hudā*, 1:363.
+[^s1.364]: *Subul al-Hudā*, 1:364.
+[^s1.365]: *Subul al-Hudā*, 1:365.
+[^s1.366]: *Subul al-Hudā*, 1:366.
+[^s1.367]: *Subul al-Hudā*, 1:367.
+[^s1.368]: *Subul al-Hudā*, 1:368.
+[^s1.369]: *Subul al-Hudā*, 1:369.
+[^s1.370]: *Subul al-Hudā*, 1:370.
+[^s1.371]: *Subul al-Hudā*, 1:371.
+[^s1.372]: *Subul al-Hudā*, 1:372.
+[^s1.373]: *Subul al-Hudā*, 1:373.
+[^s1.374]: *Subul al-Hudā*, 1:374.
