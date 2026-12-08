@@ -262,3 +262,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · verify · S5.328.12 — Mālik b. Aws b. al-Ḥadathān's «قومي» is not stated to be Anṣār (nor to be Muslim); reading taken: note says only "the people of Mālik b. Aws b. al-Ḥadathān who were present that day"
 - 2026-12-08 · fix · S5.321.02 — unvowelled «وأصلت السيف» after «اقتحم رسول الله … عن بغلته» reads as the Prophet ﷺ drawing the sword or as Shaybah («أصلتُّ»); reading taken: "the sword was drawn", no one named; ledger English ("I drew") left as is
 - 2026-12-08 · fix · K4321 ledger — the report of al-Layth is printed as no. 4322 («٤٣٢٢ - وقال الليث») but is ledgered under K4321 ids, and audit.py's index has no separate no. 4322 (a [^bukh4322] key is out of bounds); reading taken: clause keeps [^bukh4321], whose definition now says al-Layth's report is numbered 4322
+
+## Ghazwat Tabūk
+- 2026-12-08 · ledger · S5.435.15 — «قال:» before «اللهم ارض عن عثمان…» follows Ibn Hishām's report but its speaker is not stated; reading taken: "he said", no speaker named
+- 2026-12-08 · ledger · S5.442.02 — «قال: وذكر الدراوردي…» speaker of «قال» not named; reading taken: "he said", no speaker named
+- 2026-12-08 · ledger · S5.442.04 — «أبو عمرو» beside Ibn Diḥyah is not literally within the glossary ruling (Ibn Ḥazm, Ibn Hishām, Ibn Isḥāq, Ibn Saʿd); reading taken: written "Abū ʿAmr" as printed
+- 2026-12-08 · ledger · S5.438.14–20 — the grouping of the seven weepers' names under "those agreed on" is garbled in the print («وهو بها», «ولم يذكر الأخير»); reading taken: names listed as printed, no grouping claimed beyond the text
