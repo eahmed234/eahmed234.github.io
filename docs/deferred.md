@@ -207,3 +207,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · rewrite · S3.65.03 — "al-Qāḍī" is printed without a name and the hub line dates the event "3 BH / 620 CE" against the disputed one-year/five-years views; reading taken: the note says "al-Qāḍī", gives both views and carries no year tag (the hub date is left unchanged).
 - 2026-12-08 · fix · S 3:70 / S3.70.09 — al-Qāḍī's quotation («هذا غير صحيح …») is opened but not closed, so the verdict on ʿĀʾishah's report («فلم يرد بسند يصلح للحجة … كما تقدم») may be his or al-Ṣāliḥī's; reading taken: the note and the ledger give it with no speaker named.
 - 2026-12-08 · fix · S 3:80 / S3.80.09 — ledger has no entry for the rest of Jibrīl's words, «- وفي رواية- عبد لله قط أكرم على الله منه»; reading taken: the note gives "no creature (in another report, no servant of Allah) more honoured by Allah than he", and S3.80.09's English notes the continuation.
+
+## Bayʿat al-ʿAqabah al-Thāniyah
+- 2026-12-08 · ledger · S3.203.03 — Jābir's account says seventy men, Kaʿb's seventy-three men and two women; reading taken: both as printed, no reconciliation, no total asserted in the note's own voice
+- 2026-12-08 · ledger · S3.204.09 — «نقيب» is singular after the pairs Saʿd b. al-Rabīʿ / Ibn Rawāḥah and Saʿd b. ʿUbādah / al-Mundhir b. ʿAmr; reading taken: names listed as printed, no tribe attached to a man the page does not attach it to
+- 2026-12-08 · ledger · S3.204.12 — «يعني المسلمين» after «وأنا كفيل على قومي» is not attributed on the page; reading taken: gloss not attributed to anyone
+- 2026-12-08 · ledger · S3.202.16 — «يعني البراء بن معرور» after ʿAwn b. Ayyūb's line is not attributed; reading taken: no speaker named
+- 2026-12-08 · ledger · S3.206.07 — the print «فقال هل العباس بن عبادة» looks like a misprint for «فقال له»; reading taken: "al-ʿAbbās b. ʿUbādah said"
