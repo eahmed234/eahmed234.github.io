@@ -268,3 +268,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.442.02 — «قال: وذكر الدراوردي…» speaker of «قال» not named; reading taken: "he said", no speaker named
 - 2026-12-08 · ledger · S5.442.04 — «أبو عمرو» beside Ibn Diḥyah is not literally within the glossary ruling (Ibn Ḥazm, Ibn Hishām, Ibn Isḥāq, Ibn Saʿd); reading taken: written "Abū ʿAmr" as printed
 - 2026-12-08 · ledger · S5.438.14–20 — the grouping of the seven weepers' names under "those agreed on" is garbled in the print («وهو بها», «ولم يذكر الأخير»); reading taken: names listed as printed, no grouping claimed beyond the text
+- 2026-12-08 · ledger · S5.442.26 — after «قال ابن حزم: وهذا باطل…» it is not stated whether the account of Ibn Ubayy turning back is still Ibn Ḥazm's; reading taken: stated without naming a speaker
+- 2026-12-08 · ledger · S5.447.07–08 — what the man «منهم» called out to the Prophet ﷺ is not given and «تعجب منهم» follows after a line break; reading taken: entries say no more than the print, no speaker or content added
+- 2026-12-08 · ledger · S5.448.05 — «هذه الآية» (Ibn Ḥarzah, via Ibn Abī Ḥātim) names no verse; reading taken: "this verse", unnamed
+- 2026-12-08 · ledger · S5.445.06 — «الجلاس بن عمرو» here against «الجلاس بن سويد بن الصامت» at S5.445.03; reading taken: each as printed
+- 2026-12-08 · ledger · S5.454.24 — "fifty-four dates" counted and "fifty each" eaten, both as printed; reading taken: as printed, no reconciliation
