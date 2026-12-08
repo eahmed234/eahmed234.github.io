@@ -257,3 +257,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.357.05 — the print of «خطوط … منحدر»; reading taken: as printed, a slope
 - 2026-12-08 · ledger · S5.373.06 — «أبويهما» (two fathers) after three men; reading taken: as printed, the name of their two fathers not found, no man named
 - 2026-12-08 · ledger · S5.374.02 — the print «هنا لك» after «الجبل المشرق الأحمر»; reading taken: as printed, "there"
+- 2026-12-08 · verify · S5.319.01 — «ليس عليهم سلاح أو كثير سلاح» (the youths: no weapons, "or many weapons" as printed) reads oddly; reading taken: note says only "had no weapons on them"
