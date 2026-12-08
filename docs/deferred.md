@@ -189,3 +189,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S2.232.14 — «يا عبد مناف» addresses the uncle, whom the page does not name; reading taken: "his uncle".
 - 2026-12-08 · ledger · S2.241.06 — the page says twelve views on «الخشية» and gives four; reading taken: the four, no count claimed.
 - 2026-12-08 · ledger · S2.273.04, S2.273.05 — Ibn Kathīr's «ميكائيل» against al-Shaʿbī's Isrāfīl, which the author corrects; reading taken: Isrāfīl for al-Shaʿbī's report, Ibn Kathīr's wording only as his.
+- 2026-12-08 · verify · S2.250.05 — «والأول الصحيح الذي عليه الجمهور» after Ibn Ẓafar's good/evil claim: "the first" may mean the nāmūs-as-keeper-of-the-secret view or Ibn Ẓafar's own claim; reading taken: the note repeats the page's words ("the first is the sound view") and gives the claim as Ibn Ẓafar's.
