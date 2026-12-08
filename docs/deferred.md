@@ -276,3 +276,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.458.20 — «قال قتادة» inside the Tanūkhī's report, speaker not explained on the page; reading taken: as printed, no identification added
 - 2026-12-08 · ledger · S5.467.10–11 — «عبد الله بن أبي سعد بن أبي سرح» beside «ابن سعد بن أبي سرح», and «أبو عمر» in Ibn Isḥāq's list of conspirators (a person, not Ibn ʿAbd al-Barr); reading taken: each as printed
 - 2026-12-08 · ledger · S5.472.04–05 — the twelve builders of Masjid al-Ḍirār are listed with «وابناه», and «وقال بعضهم» is not named; reading taken: as printed, speaker unnamed
+- 2026-12-08 · ledger · S5.474.01 — «الحاذ» printed in Kaʿb’s report (probably a misprint); reading taken: as printed, no meaning added
+- 2026-12-08 · ledger · S5.476.08, S5.476.23 — «وهلاك بذلك» and «في ثاني عشرة» as printed; reading taken: rendered literally, nothing added
+- 2026-12-08 · ledger · S5.480.10, S5.480.15 — garbled phrases («فلم تكون ذودتها», «وهو جروا») in al-Ḥāfiẓ’s discussion; reading taken: left out of the English
+- 2026-12-08 · ledger · S5.475.08–09 — «الأول» and «الثاني» in the Ibn Abī Ḥātim report not named on the page; reading taken: unnamed
+- 2026-12-08 · ledger · S5.485.04 — «ذود … ما بين الستة إلى التسعة»; reading taken: as printed
