@@ -215,3 +215,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S3.202.16 — «يعني البراء بن معرور» after ʿAwn b. Ayyūb's line is not attributed; reading taken: no speaker named
 - 2026-12-08 · ledger · S3.206.07 — the print «فقال هل العباس بن عبادة» looks like a misprint for «فقال له»; reading taken: "al-ʿAbbās b. ʿUbādah said"
 - 2026-12-08 · verify · S3.203.20 (3:203 n. 2) — «هي نسيبة بنت كعب» after Ibn Isḥāq's report on Asmāʾ reads as identifying Asmāʾ with Nusaybah, against the main text's two women; reading taken: editors' note reported as printed, no reconciliation stated
+- 2026-12-08 · fix · S 3:203–204 (S3.203.16–18) — whether «قال: فتكلم رسول الله … فتلا القرآن … أبايعكم» and «قال: فأخذ البراء» continue Abū Masʿūd's account or resume Kaʿb's is not marked on the page; reading taken: no narrator named for either
+- 2026-12-08 · fix · S 3:203 n. 2 (S3.203.20) — «هي نسيبة بنت كعب» may be a slip for «هي ونسيبة بنت كعب» (she and Nusaybah); reading taken: the phrase left out of the note

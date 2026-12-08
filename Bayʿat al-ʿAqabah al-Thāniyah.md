@@ -50,9 +50,11 @@ The Messenger of Allāh ﷺ appointed al-ʿAqabah with them for the middle of th
 
 They slept that night with their people in their camps, and when a third of the night had passed they slipped out, as sand-grouse slip away, in concealment, and gathered in the ravine by al-ʿAqabah: seventy-three men, with two women — Nusaybah bint Kaʿb, Umm ʿAmmārah, of Banū Māzin b. al-Najjār, and Asmāʾ bint ʿAmr b. ʿAdī b. Nābī, Umm Manīʿ, of Banū Salamah.[^s3.203] The Prophet ﷺ came with his uncle al-ʿAbbās b. ʿAbd al-Muṭṭalib, who was then still on the religion of his people but wished to attend his nephew's affair and make sure of it for him.[^s3.203]
 
-When the Prophet ﷺ sat, al-ʿAbbās spoke first. He told the Khazraj — the Arabs called the whole tribe of the Anṣār "Khazraj", its Khazraj and its Aws — that Muḥammad ﷺ was of them, that they had protected him from those of their people who shared their view of him, and that he was in honour among his people and in protection in his land. He had refused anything but to turn to them and join them. If they saw that they would fulfil what they had invited him to and protect him from whoever opposed him, the matter was theirs; but if they would surrender and forsake him after taking him out to them, they should leave him now.[^s3.203]
+When the Prophet ﷺ sat, al-ʿAbbās spoke first. He told the Khazraj — the Arabs called the whole tribe of the Anṣār "Khazraj", its Khazraj and its Aws: "Muḥammad ﷺ is of us, as you know, and we have protected him from those of our people who hold our view of him; he is in honour among his people and in protection in his land." He had refused anything but to turn to them and join them. If they saw that they would fulfil what they had invited him to and protect him from whoever opposed him, the matter was theirs; but if they would surrender and forsake him after taking him out to them, they should leave him now.[^s3.203]
 
-In the account of Abū Masʿūd al-Badrī, the Prophet ﷺ went with al-ʿAbbās to the seventy of the Anṣār at al-ʿAqabah, under the tree, and said: "Let your speaker speak, and not lengthen the address, for there is an eye of the polytheists upon you, and if they learn of you they will expose you." They answered that they had heard, and told him to speak and take for himself and his Lord what he liked. He recited the Qurʾān, called to Allāh and encouraged them to Islam, and then said: "I pledge you on the condition that you protect me from what you protect your women and your sons from."[^s3.203]
+In the account of Abū Masʿūd al-Badrī, the Prophet ﷺ went with al-ʿAbbās to the seventy of the Anṣār at al-ʿAqabah, under the tree, and said: "Let your speaker speak, and not lengthen the address, for there is an eye of the polytheists upon you, and if they learn of you they will expose you." They answered that they had heard, and told him to speak and take for himself and his Lord what he liked.[^s3.203]
+
+The Messenger of Allāh ﷺ then spoke: he recited the Qurʾān, called to Allāh and encouraged them to Islam, and then said: "I pledge you on the condition that you protect me from what you protect your women and your sons from."[^s3.203]
 
 ## The pledge
 
@@ -60,11 +62,11 @@ In Jābir's account, the Prophet ﷺ answered the question "On what shall we ple
 
 They rose to pledge, and Asʿad b. Zurārah, the youngest of the seventy except Jābir, took his hand and said: "Gently, O people of Yathrib. We have not struck the livers of the mounts towards him except knowing that he is the Messenger of Allāh, and that taking him out today means parting from all the Arabs, the killing of your best, and the swords biting you. So either you are a people who will endure that — then take him, and your reward is with Allāh — or you fear something for yourselves — then leave him, for that is a better excuse for you with Allāh." They said: "Stretch out your hand, Asʿad b. Zurārah — by Allāh, we will not leave this pledge, nor ask to be released from it." They rose to him and pledged man by man; he took his condition from them and gave them Paradise for it.[^s3.201][^s3.209]
 
-In Kaʿb's account, al-Barāʾ b. Maʿrūr took the Prophet's ﷺ hand and said: "Yes — by the One who sent you with the truth, we shall protect you from what we protect our *uzur* from. So take our pledge, O Messenger of Allāh, for we, by Allāh, are sons of war and people of the *ḥalqah*, having inherited it from one elder after another." (Abū Dharr said that *uzur*, plural of *izār*, here means "our women".)[^s3.203][^s3.204][^s3.209]
+Al-Barāʾ b. Maʿrūr then took the Prophet's ﷺ hand and said: "Yes — by the One who sent you with the truth, we shall protect you from what we protect our *uzur* from. So take our pledge, O Messenger of Allāh, for we, by Allāh, are sons of war and people of the *ḥalqah*, having inherited it from one elder after another." (Abū Dharr said that *uzur*, plural of *izār*, here means "our women".)[^s3.203][^s3.204][^s3.209]
 
 While al-Barāʾ was speaking, Abū al-Haytham b. al-Tayyihān cut in: "O Messenger of Allāh, there are ropes between us and the men, and we are going to cut them" — meaning the Jews — "so might it be that, if we do that, and then Allāh gives you the upper hand, you will return to your people and leave us?" The Messenger of Allāh ﷺ smiled and said: «بل الدم الدم والهدم الهدم» — that is, my covenant is your covenant and my sanctity is your sanctity — "I am of you and you are of me; I fight whom you fight and make peace with whom you make peace."[^s3.204]
 
-Al-ʿAbbās b. ʿUbādah b. Naḍlah, of Banū Sālim b. ʿAwf, then asked the Khazraj whether they knew on what they were pledging to the man: war against "the red and the black" of mankind. If they meant to surrender him when their wealth was depleted by a calamity and their nobles killed, then from now — it would be disgrace in this world and the next; but if they would fulfil what they had covenanted despite the depletion of wealth and the killing of nobles, they should take him, for he was the good of this world and the next. They said they took him upon the calamity to their wealth and the killing of their nobles, and asked what was theirs for that. He said: "Paradise." They said: "Stretch out your hand," and he stretched out his hand, and they pledged to him.[^s3.205]
+Al-ʿAbbās b. ʿUbādah b. Naḍlah, of Banū Sālim b. ʿAwf, then asked the Khazraj whether they knew on what they were pledging to the man: war against "the red and the black" of mankind. If they meant to surrender him when their wealth was depleted by a calamity and their nobles killed, then from now — it would be disgrace in this world and the next; but if they would fulfil what they had covenanted despite the depletion of wealth and the killing of nobles, they should take him, for he was the good of this world and the next. They said they took him upon the calamity to their wealth and the killing of their nobles, and asked the Messenger of Allāh ﷺ what was theirs for that. He ﷺ said: "Paradise." They said: "Stretch out your hand," and he stretched out his hand, and they pledged to him.[^s3.205]
 
 ## The twelve *nuqabāʾ*
 
@@ -108,7 +110,7 @@ The first poetry said about the hijrah was two lines by Ḍirār b. al-Khaṭṭ
 
 **The *nuqabāʾ*.** Ibn Hishām says that the people of knowledge count Abū al-Haytham b. al-Tayyihān among them and do not count Rifāʿah; Kaʿb's verse names Abū al-Haytham and not Rifāʿah.[^s3.204][^s3.205]
 
-**The women.** A note of the editors cites Ibn Isḥāq, with a sound chain from Kaʿb b. Mālik, that Asmāʾ was among those who attended al-ʿAqabah with the seventy, remarks that she is Nusaybah bint Kaʿb, and cites *al-Tajrīd* that it is said she is Asmāʾ bint ʿAdī b. ʿAmr.[^s3.203n2]
+**The women.** A note of the editors cites Ibn Isḥāq, with a sound chain from Kaʿb b. Mālik, that Asmāʾ was among those who attended al-ʿAqabah with the seventy, and cites *al-Tajrīd* that it is said she is Asmāʾ bint ʿAdī b. ʿAmr.[^s3.203n2]
 
 **Abū Masʿūd.** Al-Bukhārī counted him among those present at Badr, following Ibn Shihāb, al-Ḥakam b. ʿUtaybah and Ibn Isḥāq; Saʿīd b. Ibrāhīm said that he was not present.[^s3.203n3]
 
@@ -123,7 +125,7 @@ The first poetry said about the hijrah was two lines by Ḍirār b. al-Khaṭṭ
 [^s3.202n2]: *Subul al-Hudā*, 3:202 n. 2 (taḥqīq).
 [^s3.203]: *Subul al-Hudā*, 3:203. The account of Abū Masʿūd al-Badrī is narrated by Aḥmad from al-Shaʿbī.
 [^s3.203n2]: *Subul al-Hudā*, 3:203 n. 2 (taḥqīq).
-[^s3.203n3]: *Subul al-Hudā*, 3:203 n. 3 (taḥqīq), from *al-Iṣābah*.
+[^s3.203n3]: *Subul al-Hudā*, 3:203 n. 3 (taḥqīq).
 [^s3.204]: *Subul al-Hudā*, 3:204. The words to the *nuqabāʾ* from Ibn Isḥāq, from ʿAbdullāh b. Abī Bakr; the report of Jibrīl pointing out the *nuqabāʾ* from al-Bayhaqī, from Mālik, and from Abū Nuʿaym, from Ibn ʿUmar; Ibn Hishām's remark on Rifāʿah.
 [^s3.204n1]: *Subul al-Hudā*, 3:204 n. 1 (taḥqīq): the editors note that Ibn Kathīr mentions it.
 [^s3.205]: *Subul al-Hudā*, 3:205. The remark on the number twelve is al-Suhaylī's; the account of al-ʿAbbās b. ʿUbādah is from Ibn Isḥāq, from ʿĀṣim b. ʿUmar b. Qatādah; Kaʿb's verse is as narrated by Ibn Hishām from Abū Zayd.
