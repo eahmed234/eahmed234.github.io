@@ -199,3 +199,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · verify · S2.394.06 — «فلذلك يقول» (the explanation of the bribe saying) may be ʿUrwah's or ʿĀʾishah's; reading taken: the note names no speaker.
 - 2026-12-08 · verify · S2.402.11 — «فهذا محتمل … فليعتمد» does not name its speaker (Ibn Ḥajar or al-Ṣāliḥī); reading taken: the note gives the verdict unattributed.
 - 2026-12-08 · verify · S2.366.14 — «فهذا نص في أن الشيطان زاده» after Ibn al-ʿArabī's words may be his or Ibn Ḥajar's/the editors'; reading taken: Ibn al-ʿArabī is given only the statement about the verse, the rest unattributed.
+
+## al-Isrāʾ wal-Miʿrāj
+
+- 2026-12-08 · ledger · S3.128.02 — Ibn Daḥyah's and al-Suhaylī's correspondences between each prophet met and a year of the hijrah are their own inferences and carry dates; reading taken: not ledgered as facts, only the prophets' positions and the wisdoms attributed by name are entered.
+- 2026-12-08 · ledger · S3.159.02 — *tanbīh* 111 (the glossary, 3:158–176) and the long *uṣūl* debate on abrogation (3:150–153) were ledgered only in brief or skipped; reading taken: nothing from the skipped parts is to be used in the note without a fresh read of the page.
