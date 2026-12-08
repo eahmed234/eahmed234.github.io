@@ -235,3 +235,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.314.05–10 — the extent of Ibn ʿUqbah's / Muḥammad b. ʿUmar's quotation is not marked, and «نادى رسول الله: أن أعطنيه أحمله حتى أوقر بعيره» (Abū Sufyān b. Ḥarb) is unclear as to who is called; reading taken: attributed only as far as the print allows; the Abū Sufyān sentence not used in a note
 - 2026-12-08 · ledger · S5.318.01 — Ibn Saʿd's verb «أشهد» before «إلى حنين مساء ليلة الثلاثاء لعشر…» is unclear; reading taken: only the date is used
 - 2026-12-08 · ledger · S5.319.05 — the speaker of «قال: وكان رجل على جمل له أحمر…» after the end of the quotation from the *Ṣaḥīḥ* («انتهى») is not named; reading taken: no speaker named
+- 2026-12-08 · ledger · S5.323.03 — «قال» after the ḥadīth of ʿUthmān b. Shaybah does not name the speaker; reading taken: "he said", no speaker named
+- 2026-12-08 · ledger · S5.324.05 — whether «وسمعنا صلصلة…» still belongs to the report of the enemy's sons is not marked; reading taken: as printed, no attribution added
+- 2026-12-08 · ledger · S5.324.14 — «قال:» before «وأفقه الله البغلة كلامه» does not say who speaks; reading taken: no speaker named
+- 2026-12-08 · ledger · S5.329.03 — Ibn ʿUmar's «يوم بدر» in the section on Ḥunayn; reading taken: as printed, not used for Ḥunayn
+- 2026-12-08 · ledger · S5.329.10 — the speaker of «ما كنت أظنه إلا دحية…» is not named; reading taken: "he said", no speaker named
+- 2026-12-08 · ledger · S5.329.17 — the referent of «وفيه نظر» (*al-Zahr*) after Qutham b. al-ʿAbbās is not named; reading taken: no person named
+- 2026-12-08 · ledger · S5.331.03, S5.331.07, S5.331.12 — whether these sentences are the words of Umm ʿUmārah / Muḥammad b. ʿUmar or the author's is not marked; reading taken: no attribution added beyond the page's
+- 2026-12-08 · ledger · S5.333.07 — «فأخذته الخيل فضموه إلى الشيماء» (masculine pronoun for al-Shaymāʾ's capture); reading taken: as printed
+- 2026-12-08 · ledger · S5.334.13 — «أيمن بن عبيد الله بن زيد الخزرجي وابن أم أيمن»: one man or two is not stated; reading taken: as printed, nothing added
