@@ -16,10 +16,33 @@
 #   AGENT=copilot MODEL=<copilot model name> AUDIT_MODEL=<copilot model name> ./rewrite-queue.sh
 #                                      # run the steps with Copilot CLI instead
 #                                      # (see docs/collaborating.md; `copilot` then /model lists the names)
+#   BUDGET=95 ./rewrite-queue.sh docs/rewrite-order.txt
+#                                      # subscription login, capped: stop when this month's sessions have
+#                                      # cost $95 at API rates (an estimate; it counts what the plan covers too)
+#   BILLING=api BUDGET=95 ./rewrite-queue.sh docs/rewrite-order.txt
+#                                      # bill the API key in ANTHROPIC_API_KEY instead of the subscription,
+#                                      # and continue the rewrite in order until $95 is spent this month
+#   BILLING=api BUDGET=95 ONLY=audit-note ./rewrite-queue.sh docs/queue-done.txt
+#                                      # the same, to finish the audit backfill
+#   ./rewrite-queue.sh --spend         # this month's spend by billing and by step, and exit
+#
+# Money. Every Claude session adds a row to review/spend.tsv: time, note, step, model, who was billed
+# (api | subscription, read from the session itself), cost in USD, outcome. The cost is Claude Code's own
+# estimate at list prices, not an invoice: keep a margin, and set a spend limit in the Console (or the
+# claude.ai usage settings) as the real backstop.
+#   BILLING=api   bill ANTHROPIC_API_KEY (export it yourself; the script never prints or stores it). The run
+#                 stops at once if a session turns out to have been billed to the subscription instead.
+#                 Without BILLING the subscription login is used, and the run refuses to start while
+#                 ANTHROPIC_API_KEY is set, so credits are never spent by accident.
+#   BUDGET=<usd>  cap on this month's rows of the current billing mode. No note is started with less than
+#                 NOTE_RESERVE (default 4) left; every step runs with --max-budget-usd = the smaller of
+#                 STEP_CAP (default 5) and what is left; with less than STEP_MIN (0.50) left the run stops
+#                 before the step and the next run resumes there. A capped step may overshoot slightly.
 #
 # Each note: ledger (only if its own is missing) → rewrite → verify → blind audit (audit-note: reads the
 # note against its pages without the ledgers) → fix (fix-note, only if the audit found anything) →
-# re-audit (only if the first audit found a MAJOR error) → the mechanical checks of audit.py.
+# re-audit (only if the first audit found a MAJOR error; its minor findings are fixed too, in a second
+# fix session, with no third audit) → the mechanical checks of audit.py.
 # A note that still has a major finding after the re-audit is not marked done: it is written to
 # docs/queue-held.txt with the reason, and the run goes on with the next note. Held notes are skipped
 # until their line is deleted from that file. Every blind audit adds a row to docs/audit-log.tsv.
@@ -39,6 +62,17 @@
 # Nothing is pushed: push drafts yourself when the batch is done (git push origin drafts).
 set -u -o pipefail
 cd "$(dirname "$0")"
+SPEND=review/spend.tsv                 # one row per Claude session: what it cost and who was billed
+if [ "${1:-}" = --spend ]; then
+  [ -s "$SPEND" ] || { echo "No sessions recorded yet (no $SPEND)."; exit 0; }
+  echo "Sessions recorded in $(date +%Y-%m) (estimates at API list prices; $SPEND):"
+  awk -F'\t' -v m="$(date +%Y-%m)" 'NR > 1 && substr($1, 1, 7) == m { c[$5] += $6; n[$5]++ }
+    END { for (k in c) printf "  %-13s $%8.2f  %4d sessions\n", k, c[k], n[k] }' "$SPEND" | sort
+  echo "By step:"
+  awk -F'\t' -v m="$(date +%Y-%m)" 'NR > 1 && substr($1, 1, 7) == m { k = $5 "  " $3; c[k] += $6; n[k]++ }
+    END { for (k in c) printf "  %-29s $%8.2f  %4d sessions, average $%.2f\n", k, c[k], n[k], c[k] / n[k] }' "$SPEND" | sort
+  exit 0
+fi
 QUEUE="${1:-review/queue.txt}"
 MODEL="${MODEL:-sonnet}"
 REWRITE_MODEL="${REWRITE_MODEL:-$MODEL}"   # per-step models, e.g. REWRITE_MODEL=haiku VERIFY_MODEL=sonnet
@@ -57,6 +91,28 @@ case "$AGENT" in
     done ;;
   *) echo "AGENT must be claude or copilot — stopping."; exit 1 ;;
 esac
+BILLING="${BILLING:-subscription}"     # subscription (the claude.ai login) | api (ANTHROPIC_API_KEY)
+BUDGET="${BUDGET:-}"                   # BUDGET=95: cap in USD on this month's sessions of that billing mode
+NOTE_RESERVE="${NOTE_RESERVE:-4}"      # with BUDGET: no note is started with less than this left
+STEP_CAP="${STEP_CAP:-5}"              # with BUDGET: --max-budget-usd of one step (or what is left, if less)
+STEP_MIN="${STEP_MIN:-0.50}"           # with BUDGET: with less than this left, stop before the step
+case "$BILLING" in api|subscription) ;; *) echo "BILLING must be api or subscription — stopping."; exit 1 ;; esac
+if [ "$AGENT" = copilot ]; then
+  if [ "$BILLING" = api ] || [ -n "$BUDGET" ]; then echo "BILLING and BUDGET apply to Claude Code only, not to AGENT=copilot — stopping."; exit 1; fi
+elif [ "$BILLING" = api ] && [ -z "${ANTHROPIC_API_KEY:-}" ]; then
+  echo "BILLING=api needs your API key in ANTHROPIC_API_KEY — fish: set -x ANTHROPIC_API_KEY <key>   bash: export ANTHROPIC_API_KEY=<key>"
+  echo "Set it in your own shell: this script never prints, logs or stores the key. Stopping."; exit 1
+elif [ "$BILLING" != api ] && [ -n "${ANTHROPIC_API_KEY:-}" ]; then
+  echo "ANTHROPIC_API_KEY is set, so these sessions would be billed to your API credits, not the subscription."
+  echo "Either run with BILLING=api, or unset the key (fish: set -e ANTHROPIC_API_KEY   bash: unset ANTHROPIC_API_KEY). Stopping."; exit 1
+fi
+if [ -n "$BUDGET" ]; then
+  re='^([0-9]+\.?[0-9]*|\.[0-9]+)$'
+  for m in "$BUDGET" "$NOTE_RESERVE" "$STEP_CAP" "$STEP_MIN"; do
+    [[ $m =~ $re ]] && awk -v x="$m" 'BEGIN { exit !(x > 0) }' \
+      || { echo "BUDGET, NOTE_RESERVE, STEP_CAP and STEP_MIN must be positive numbers (e.g. BUDGET=95 or 12.50), not '$m' — stopping."; exit 1; }
+  done
+fi
 QUIET="${QUIET:-}"
 LOGS=review/logs
 ONLY="${ONLY:-}"                       # run just this skill per note, with its own done-list
@@ -104,6 +160,47 @@ trim() {   # strip CR, surrounding spaces and a trailing .md
   printf '%s' "${s%.md}"
 }
 is_held() { [ -f "$HELD" ] && awk -F'\t' -v n="$1" '$1 == n { f = 1 } END { exit !f }' "$HELD"; }
+
+# ── Money: review/spend.tsv, and the monthly cap (BUDGET). Sums are awk's: bash has no decimals.
+spent() {   # this month's total for the current billing mode
+  [ -f "$SPEND" ] || { echo 0.00; return 0; }
+  awk -F'\t' -v m="$(date +%Y-%m)" -v b="$BILLING" 'NR > 1 && substr($1, 1, 7) == m && $5 == b { s += $6 } END { printf "%.2f", s }' "$SPEND"
+}
+left() { awk -v b="$BUDGET" -v s="$(spent)" 'BEGIN { printf "%.2f", b - s }'; }
+less() { awk -v a="$1" -v b="$2" 'BEGIN { exit !(a + 0 < b + 0) }'; }   # less <a> <b>
+spent_line() {
+  local who="API"; [ "$BILLING" = api ] || who="subscription, at API rates"
+  if [ -n "$BUDGET" ]; then echo "spent \$$(spent) of \$$BUDGET this month ($who)"; else echo "spent \$$(spent) this month ($who; no BUDGET set)"; fi
+}
+record_spend() {   # record_spend <note> <step label> <model> <event stream> — add the session's row; print "<billing> <subtype>"
+  [ -s "$SPEND" ] || printf 'timestamp\tnote\tstep\tmodel\tbilling\tcost_usd\toutcome\n' > "$SPEND"
+  python3 - "$SPEND" "$(date '+%F %H:%M')" "$@" << 'PY'
+import json, sys
+spend, when, note, label, model, stream = sys.argv[1:7]
+src = res = None
+try:
+    for line in open(stream, encoding="utf-8", errors="replace"):
+        try: ev = json.loads(line)
+        except ValueError: continue
+        if not isinstance(ev, dict): continue
+        if ev.get("type") == "system" and ev.get("subtype") == "init" and src is None: src = ev.get("apiKeySource") or "none"
+        elif ev.get("type") == "result": res = ev
+except OSError:
+    pass
+if src is None and res is None: sys.exit(0)          # the session never started: nothing was billed
+billing = "subscription" if src in (None, "none") else "api"
+sub = "-"
+if res is not None:                                   # a row for every session that ended, failed ones too
+    sub = "_".join(str(res.get("subtype") or "-").split())
+    if res.get("is_error") and "budget" not in sub.lower() and "max budget" in str(res.get("result") or "").lower(): sub += "_budget"
+    cost = res.get("total_cost_usd")
+    cost = cost if isinstance(cost, (int, float)) else 0
+    outcome = "ok" if sub == "success" and not res.get("is_error") else ("error" if sub == "success" else sub)
+    with open(spend, "a", encoding="utf-8") as f:
+        f.write("\t".join([when, note, label, model, billing, "{:.4f}".format(cost), outcome]) + "\n")
+print(billing, sub)
+PY
+}
 
 # Live progress: turn Claude Code's event stream into one short line per action.
 progress() {
@@ -156,7 +253,15 @@ BLIND_FLAGS=(--disallowedTools "Read(./ledger/**)" "Read(./review/*.packet.md)" 
 
 step() {   # step <skill> <note> [<log label>]
   local log="$LOGS/$2.${3:-$1}.log" prompt="Follow .claude/skills/$1/SKILL.md for the note: $2" model="$MODEL"
-  local extra=()
+  local extra=() cap=() rem rc seen
+  if [ -n "$BUDGET" ]; then
+    rem=$(left)
+    if less "$rem" "$STEP_MIN"; then   # the state file stays, so the next run resumes at this step
+      echo "    budget reached: $(spent_line) — stopping before this step. Run the same command again with more budget to resume here."
+      exit 0
+    fi
+    cap=(--max-budget-usd "$(awk -v r="$rem" -v c="$STEP_CAP" 'BEGIN { printf "%.2f", (r < c) ? r : c }')")
+  fi
   case "$1" in
     ledger) model="$LEDGER_MODEL" ;; rewrite-note) model="$REWRITE_MODEL" ;; verify-note) model="$VERIFY_MODEL" ;;
     audit-note) model="$AUDIT_MODEL" ;; fix-note) model="$FIX_MODEL" ;;
@@ -190,14 +295,21 @@ step() {   # step <skill> <note> [<log label>]
     [ "$rc" -eq 0 ] && tail -n 12 "$log" | sed 's/^/        /'
     return "$rc"
   fi
-  if [ -n "$QUIET" ]; then
-    claude -p "$prompt" --model "$model" "${CLAUDE_FLAGS[@]}" ${extra[@]+"${extra[@]}"} < /dev/null > "$log" 2>&1
-  else
-    claude -p "$prompt" --model "$model" "${CLAUDE_FLAGS[@]}" ${extra[@]+"${extra[@]}"} \
-        --output-format stream-json --verbose < /dev/null 2> "$log.err" \
-      | tee "$log.jsonl" | progress | tee "$log" | grep -E '^      '
-    return "${PIPESTATUS[0]}"
-  fi
+  # The event stream is kept in every mode (it carries the cost and who was billed); QUIET only hides it.
+  claude -p "$prompt" --model "$model" "${CLAUDE_FLAGS[@]}" ${extra[@]+"${extra[@]}"} ${cap[@]+"${cap[@]}"} \
+      --output-format stream-json --verbose < /dev/null 2> "$log.err" \
+    | tee "$log.jsonl" | progress | tee "$log" | if [ -n "$QUIET" ]; then cat > /dev/null; else grep -E '^      '; fi
+  rc="${PIPESTATUS[0]}"
+  seen="$(record_spend "$2" "${3:-$1}" "$model" "$log.jsonl")"
+  case "$seen" in *[Bb]udget*)
+    echo "    this step was stopped by its spending cap (--max-budget-usd ${cap[1]:-}) — it counts as a failed step."
+    [ "$rc" -ne 0 ] || rc=1 ;;
+  esac
+  case "$BILLING $seen" in
+    "api subscription "*) echo "  ✗ this session was billed to the subscription, not the API key — stopping. (Recorded in $SPEND.)"; exit 1 ;;
+    "subscription api "*) echo "  ✗ this session was billed to an API key, not the subscription — stopping. (Recorded in $SPEND.)"; exit 1 ;;
+  esac
+  return "$rc"
 }
 
 LIMIT="${LIMIT:-0}"     # LIMIT=10 ./rewrite-queue.sh list.txt  → stop after ten notes
@@ -296,10 +408,12 @@ take_resume() {   # take_resume <note> — print the stage an interrupted audit 
   awk -F'\t' -v n="$1" '$1 != n' "$RESUME" > "$RESUME.tmp" && mv "$RESUME.tmp" "$RESUME"
 }
 
-# audit_cycle <note> [<resume stage>] — blind audit → fix (if any finding) → re-audit (if any major).
+# audit_cycle <note> [<resume stage>] — blind audit → fix (if any finding) → re-audit (if any major)
+# → fix of the re-audit's minor findings (if it found any and no major; the first fixes report is kept
+# as review/<note>.fixes.1.md).
 # Sets RESULT to passed or held, and HELD_WHY. Exits the script on a failed step.
 audit_cycle() {
-  local n="$1" from="${2:-}" r="review/$1.blind.md" r1="review/$1.blind.1.md" fx="review/$1.fixes.md"
+  local n="$1" from="${2:-}" r="review/$1.blind.md" r1="review/$1.blind.1.md" fx="review/$1.fixes.md" fx1="review/$1.fixes.1.md"
   local c1=0 M1=1 m1=0 outcome snap
   RESULT=passed; HELD_WHY=""
   case "$from" in
@@ -308,10 +422,14 @@ audit_cycle() {
       elif [ "$from" = fix ]; then echo "    resuming at the fix, with the blind report already written"
       else echo "    resuming after the fix, which is already committed"; fi ;;
     reaudit) echo "    resuming at the re-audit" ;;
+    fix2)
+      if read_tally "$r" > /dev/null && [ -f "$r1" ]; then echo "    resuming at the fix of the re-audit's findings, with its report already written"
+      else echo "    (the re-audit's report is missing or unreadable — re-auditing)"; from=reaudit; fi ;;
+    after-fix2) echo "    the re-audit's findings were already fixed and committed"; return 0 ;;
     "") ;;
     *) echo "    (unknown resume stage '$from' — auditing afresh)"; from="" ;;
   esac
-  if [ "$from" != reaudit ]; then
+  if [ "$from" != reaudit ] && [ "$from" != fix2 ]; then
     if [ -z "$from" ]; then
       echo "  ── $L_AUDIT blind audit"
       rm -f "$r" "$r1" "$fx"           # nothing from an earlier run may sit beside the auditor
@@ -341,21 +459,36 @@ audit_cycle() {
     fi
     if [ "$M1" -eq 0 ]; then echo "  ── $L_REAUDIT re-audit — not needed: no major finding"; return 0; fi
   fi
-  echo "  ── $L_REAUDIT re-audit (fresh session, blind again)"
-  begin audit-note-2 "$n"
-  if [ ! -f "$r1" ] && [ -f "$r" ]; then mv "$r" "$r1"; fi   # keep the first report, out of the auditor's way
-  rm -f "$r"
-  snap="$(snapshot "$n")"
-  step audit-note "$n" audit-note-2 || { echo "  ✗ re-audit failed — see $LOGS/$n.audit-note-2.log"; exit 1; }
-  [ "$(snapshot "$n")" = "$snap" ] || { echo "  ✗ the re-audit changed the note or a ledger, which it must never do — stopping."; exit 1; }
+  if [ "$from" != fix2 ]; then
+    echo "  ── $L_REAUDIT re-audit (fresh session, blind again)"
+    begin audit-note-2 "$n"
+    if [ ! -f "$r1" ] && [ -f "$r" ]; then mv "$r" "$r1"; fi   # keep the first report, out of the auditor's way
+    rm -f "$r"
+    snap="$(snapshot "$n")"
+    step audit-note "$n" audit-note-2 || { echo "  ✗ re-audit failed — see $LOGS/$n.audit-note-2.log"; exit 1; }
+    [ "$(snapshot "$n")" = "$snap" ] || { echo "  ✗ the re-audit changed the note or a ledger, which it must never do — stopping."; exit 1; }
+  fi
   read_tally "$r" || { echo "  ✗ re-audit wrote no valid report — see $LOGS/$n.audit-note-2.log"; exit 1; }
   echo "    re-audit: $T_CLAIMS claims checked, $T_MAJOR major, $T_MINOR minor"
   if [ "$T_MAJOR" -gt 0 ]; then
     RESULT=held
     HELD_WHY="$T_MAJOR major after the re-audit: $(grep -E '^### [0-9]+\. .*MAJOR' "$r" | sed -E 's/^### [0-9]+\. //' | paste -sd ';' - | sed 's/;/; /g') (review/$n.blind.md, .blind.1.md, .fixes.md)"
     log_row "$n" 2 "$T_CLAIMS" "$T_MAJOR" "$T_MINOR" - - - held
+  elif [ "$T_MINOR" -eq 0 ]; then
+    log_row "$n" 2 "$T_CLAIMS" 0 0 - - - passed
   else
-    log_row "$n" 2 "$T_CLAIMS" "$T_MAJOR" "$T_MINOR" - - - passed
+    # The re-audit is a fresh reading and finds minors the first one missed: they are fixed too, not left
+    # in a note marked done. No third audit: a held note is decided by majors only, and these are minor.
+    echo "  ── $L_REAUDIT fix of the re-audit's $T_MINOR minor finding(s)"
+    begin fix-note-2 "$n"
+    if [ ! -f "$fx1" ] && [ -f "$fx" ]; then mv "$fx" "$fx1"; fi   # keep the first fixes report
+    rm -f "$fx"
+    step fix-note "$n" fix-note-2 || { echo "  ✗ fix failed — see $LOGS/$n.fix-note-2.log"; exit 1; }
+    read_fixes "$fx" || { echo "  ✗ fix wrote no valid report — see $LOGS/$n.fix-note-2.log"; exit 1; }
+    guard_fix "$n" || { echo "  ✗ see $fx and $LOGS/$n.fix-note-2.log; the edits stay uncommitted — stopping."; exit 1; }
+    echo "    fix: $F_APPLIED applied, $F_REJECTED rejected, $F_DEFERRED deferred"
+    log_row "$n" 2 "$T_CLAIMS" 0 "$T_MINOR" "$F_APPLIED" "$F_REJECTED" "$F_DEFERRED" "passed, fixed"
+    commit_step "$n" fix "$AUDITLOG" || { echo "  ✗ commit failed after the fix"; exit 1; }
   fi
 }
 
@@ -405,6 +538,12 @@ recover() {   # tidy up after a run that was interrupted or failed mid-step
         stage=fix; echo "  It resumes at the fix, from the blind report already written."
       fi ;;
     audit-note-2) stage=reaudit; echo "  It resumes at the re-audit." ;;
+    fix-note-2)
+      if [ -n "$(git log --oneline "$head..HEAD" -- "$nt.md" ledger "$AUDITLOG" 2> /dev/null)" ]; then
+        stage=after-fix2; echo "  The fix of its re-audit's findings had already been committed, so it resumes at the checks."
+      else
+        stage=fix2; echo "  It resumes at the fix of the re-audit's findings, from the report already written."
+      fi ;;
     audit-note) echo "  The blind audit starts again from the beginning." ;;
   esac
   [ -z "$stage" ] || set_resume "$nt" "$stage"
@@ -429,9 +568,16 @@ done < "$QUEUE"
 echo "Queue: $QUEUE — $total notes, $((total - todo - held)) already done, $held held, $todo to do. Agent: $AGENT."
 echo "Models: ledger $LEDGER_MODEL, rewrite $REWRITE_MODEL, verify $VERIFY_MODEL, blind audit $AUDIT_MODEL, fix $FIX_MODEL."
 echo "Commits as: $GIT_NAME <$GIT_EMAIL>"
+if [ "$AGENT" = claude ]; then
+  if [ "$BILLING" = api ]; then echo "Billing: API key (ANTHROPIC_API_KEY) — $(spent_line)."
+  elif [ -n "$BUDGET" ]; then echo "Billing: subscription login — $(spent_line). The figure is the API-rate estimate of every session, including what the plan covers, so the cap is conservative."
+  else echo "Billing: subscription login."; fi
+  if [ -n "$BUDGET" ]; then echo "Budget: no note is started with less than \$$NOTE_RESERVE left; each step is capped at \$$STEP_CAP, or at what is left."
+  elif [ "$BILLING" = api ]; then echo "WARNING: no BUDGET is set, so nothing here caps what this run spends."; fi
+fi
 if [ "$ONLY" = audit-note ]; then echo "Each note: blind audit → fix (if it found anything) → re-audit (if it found a major error) → checks. (Done-list: $DONE)"
 elif [ -n "$ONLY" ]; then echo "Each note: $ONLY only, then checks. (Done-list: $DONE)"
-else echo "Each note: ledger (only if its own is missing) → rewrite → verify → blind audit → fix → re-audit (fresh session each, the last two only if needed) → checks."; fi
+else echo "Each note: ledger (only if its own is missing) → rewrite → verify → blind audit → fix → re-audit → fix of its minors (fresh session each, the last three only if needed) → checks."; fi
 [ "$held" -eq 0 ] || echo "Held notes are skipped until their line is deleted from $HELD."
 [ -n "$QUIET" ] || echo "Lines below are the session's actions as they happen; full reports go to $LOGS/."
 
@@ -442,6 +588,9 @@ while IFS= read -r line || [ -n "$line" ]; do
   grep -qxF -- "$note" "$DONE" && continue
   is_held "$note" && continue
   if [ "$LIMIT" -gt 0 ] && [ "$i" -ge "$LIMIT" ]; then echo; echo "Reached LIMIT=$LIMIT — stopping here."; break; fi
+  if [ -n "$BUDGET" ] && less "$(left)" "$NOTE_RESERVE"; then
+    echo; echo "Budget: $(spent_line) — less than \$$NOTE_RESERVE left, so no further note is started."; break
+  fi
   i=$((i + 1))
   [ -f "$note.md" ] || { echo "No such note: '$note' — stopping. (Names are the file names without .md.)"; exit 1; }
   echo
@@ -522,8 +671,10 @@ while IFS= read -r line || [ -n "$line" ]; do
   if [ -z "$ONLY" ] || [ "$ONLY" = audit-note ]; then
     [ ! -f "review/$note.fixes.md" ] || awk '/^## For the owner/{f=1;next} /^## /{f=0} f && NF && !/^None\.?$/' "review/$note.fixes.md" | sed 's/^/    for you (audit): /'
   fi
+  if [ "$BILLING" = api ] || [ -n "$BUDGET" ]; then echo "    $(spent_line)"; fi
 done < "$QUEUE"
 
 mins=$(( ($(date +%s) - started) / 60 ))
 echo
 echo "Queue finished: $i notes in $mins min ($nheld held — see $HELD). Reports: review/<note>.verify.md, .blind.md, .fixes.md. Nothing pushed — run: git push origin drafts"
+if [ "$BILLING" = api ] || [ -n "$BUDGET" ]; then echo "$(spent_line) — details: ./rewrite-queue.sh --spend"; fi

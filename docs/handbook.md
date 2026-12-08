@@ -66,7 +66,7 @@ pushes from Obsidian go there without deploying. The user publishes when ready, 
   `audit-note` (blind third reader: the note against its pages, without the ledgers; reports only),
   `fix-note` (applies the blind report, re-checking each finding on the page) and `restyle-note`
   (wording-only pass on a rewritten note). `rewrite-queue.sh` runs them over a list of notes, one fresh
-  session per step: ledger if missing → rewrite → verify → blind audit → fix → re-audit → checks.
+  session per step: ledger if missing → rewrite → verify → blind audit → fix → re-audit → fix of the re-audit's minor findings → checks.
 
 ### The blind audit
 
@@ -87,6 +87,35 @@ already settles: the auditor cannot see the rulings.
 `ONLY=audit-note ./rewrite-queue.sh docs/queue-done.txt` brings notes finished before this step up to the
 same standard. `docs/queue-done.audit-note.txt` lists the notes that passed the machine audit and
 `docs/audit-log.tsv` every audit; neither changes a tag.
+
+### Billing and the spend cap
+
+Every Claude Code session the queue runs adds a row to `review/spend.tsv` (scratch, not in git): time, note,
+step, model, who was billed (`api` or `subscription`, read from the session itself), cost in USD and outcome.
+`./rewrite-queue.sh --spend` prints this month's totals by billing and by step.
+
+```
+BUDGET=95 ./rewrite-queue.sh docs/rewrite-order.txt                              # subscription login (usage credits), capped
+BILLING=api BUDGET=95 ./rewrite-queue.sh docs/rewrite-order.txt                  # API key: continue the rewrite in order until the budget is used
+BILLING=api BUDGET=95 ONLY=audit-note ./rewrite-queue.sh docs/queue-done.txt     # API key: finish the audit backfill
+```
+
+- **`BILLING=api`** bills the key in `ANTHROPIC_API_KEY`, which you export in your own shell (fish:
+  `set -x ANTHROPIC_API_KEY <key>`); the script never prints, logs or stores it. In `-p` mode Claude Code
+  always uses that key when it is present, ahead of the claude.ai login, and bills the Console organization.
+  So without `BILLING=api` the run refuses to start while the key is set, and in either mode it stops after
+  the first session that was billed to the other side.
+- **`BUDGET=<usd>`** caps the sum of this month's rows for the current billing mode. No note is started
+  with less than `NOTE_RESERVE` (default 4) left, and the run then ends normally. Every step runs with
+  `--max-budget-usd` set to `STEP_CAP` (default 5) or to what is left, if less; a step stopped that way
+  (result subtype `error_max_budget_usd`) is an ordinary failed step and may overshoot slightly. With less
+  than 0.50 left in the middle of a note the run stops before the step, and the next run resumes there.
+- Under the subscription login the figure is the API-rate estimate of every session, including what the
+  plan's included usage covers, so the cap is conservative.
+- The cost is Claude Code's own estimate at list prices, not an invoice. Keep a margin below what you
+  really have, and set a spend limit in the Console (or the claude.ai usage settings) as the real backstop.
+- With `BILLING=api` and no `BUDGET` the run warns once and only reports the running total. Neither
+  variable applies to `AGENT=copilot`.
 
 ### Spot checks
 

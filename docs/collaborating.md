@@ -70,9 +70,11 @@ git push origin drafts                                            # 3. hand them
   then the most-flagged, then people); finished notes are skipped, so it never needs editing.
 - `LIMIT=10` stops after ten notes. Leave it out to run until the list ends or something fails.
 - Each note runs: ledger (only if its chapter has none) → rewrite → verify → blind audit → fix (only if
-  the audit found something) → re-audit (only if it found a major error) → checks, each in a fresh
+  the audit found something) → re-audit (only if it found a major error; its minor findings are fixed too) → checks, each in a fresh
   session, each committed by the script. The blind audit reads the note against the book pages without
   the ledgers, so it catches what the ledger got wrong.
+- `BILLING` and `BUDGET` (the owner's spend cap for Claude Code: `docs/handbook.md`, "Billing and the spend
+  cap") do not apply to Copilot; the script refuses them with `AGENT=copilot`.
 - The full answer from each session is in `review/logs/`; the verifier's report is
   `review/<note>.verify.md`, the blind audit's `review/<note>.blind.md`, the fixer's `review/<note>.fixes.md`.
 - A note whose major error survives the re-audit is **held**: it is listed in `docs/queue-held.txt` with
