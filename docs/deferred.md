@@ -217,3 +217,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · verify · S3.203.20 (3:203 n. 2) — «هي نسيبة بنت كعب» after Ibn Isḥāq's report on Asmāʾ reads as identifying Asmāʾ with Nusaybah, against the main text's two women; reading taken: editors' note reported as printed, no reconciliation stated
 - 2026-12-08 · fix · S 3:203–204 (S3.203.16–18) — whether «قال: فتكلم رسول الله … فتلا القرآن … أبايعكم» and «قال: فأخذ البراء» continue Abū Masʿūd's account or resume Kaʿb's is not marked on the page; reading taken: no narrator named for either
 - 2026-12-08 · fix · S 3:203 n. 2 (S3.203.20) — «هي نسيبة بنت كعب» may be a slip for «هي ونسيبة بنت كعب» (she and Nusaybah); reading taken: the phrase left out of the note
+
+## Ghazwat Khaybar
+- 2026-12-08 · ledger · S5.152.01 (S5.151.09) — «وقال ابن عقبة ومحمد بن عمر وأبو سعد النيسابوري في الشرف: أنها بجبلة بن جوال» has no completed predicate in the print; reading taken: the three name Jabalah b. Jawwāl in connection with Khaybar, nothing more
+- 2026-12-08 · ledger · S5.128.08 — «أبي نافع مولى رسول الله» printed beside Buraydah where the door ḥadīth (5:128) has «أبي رافع»; reading taken: as printed, not used in a note
+- 2026-12-08 · ledger · S5.124.14 — «وليس منة» printed after Buraydah's «لمنزلة كانت لي منه»; likely misprint; reading taken: the clause is left out
+- 2026-12-08 · ledger · S5.135.02 / S5.135.05 — the page reports both that the Prophet ﷺ did not punish the woman and that he ordered her killed after Bishr died, and reconciles them only in the tanbīhāt (S5.155.04–13); reading taken: both reported as the page reports them, with the qualifier
+- 2026-12-08 · ledger · S5.143.09–13 — the extent of the quotation from «al-ʿUyūn» is not marked; reading taken: attributed to it only as `via`
+- 2026-12-08 · ledger · S5.156 — «وقال ابن إسحاق.....» is a lacuna in the print; reading taken: nothing stated
+- 2026-12-08 · ledger · S5.147.15 — «وتقدم في البدريين رجل من أشجع» after Abū Ḍayyāḥ is unclear; reading taken: as printed, not used in a note
