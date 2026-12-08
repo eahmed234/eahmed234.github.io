@@ -179,3 +179,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S1.347.07 — the print «ومن حديث ابنة عبد الله» is likely a slip for «ابن عبد الله»; reading taken: not used.
 - 2026-12-08 · rewrite · S1.334.07 — the pronoun of «صححوه … ورجحه ابن دحية … مقتضى أكثر الأخبار» is not stated (it follows the list ending at «لثمان»); reading taken: the zīj, Ibn Diḥyah and al-Ḥāfiẓ statements are left out of the note.
 - 2026-12-08 · rewrite · S1.347.13 — the referent of «ورواه أبو عمر … وسنده غير صحيح» is not clear; reading taken: al-ʿIrāqī's verdict is not entered.
+
+## Mabʿath al-Nabī
+- 2026-12-08 · ledger · S2.226.03, S2.226.04 — the print gives no number for the report «ورواه الحاكم عن سعيد بن المسيب» and no subject for «أنه رفع وهو ابن مائة وعشرين»; reading taken: no number, and no subject beyond what the entries say.
+- 2026-12-08 · ledger · S2.228.07, S2.228.09 — the print «عبد الملك بن عبد الله بن أبي سفيان العلاء بن جارية» has no «بن» before al-ʿAlāʾ, and the name «برة بنت أبي تجراة» carries the page's own vocalisation; reading taken: name the transmitter only "ʿAbd al-Malik b. ʿAbdillāh b. Abī Sufyān" or not at all; "Barrah bint Abī Tajrāh" as printed.
+- 2026-12-08 · ledger · S2.229.01 — «رواه ابن إسحاق» opens 2:229 and its referent is the report ending 2:228; reading taken: not named in a note without the footnote.
+- 2026-12-08 · ledger · S2.229.05 — the print «السمندات» (al-Suhaylī's source) is unclear; reading taken: "al-Suhaylī said" with no source named.
+- 2026-12-08 · ledger · S2.231.04 — the print mixes first person («فقلت») with third («فقال») in the prophet-king/prophet-servant report; reading taken: no named speaker for the question.
+- 2026-12-08 · ledger · S2.232.14 — «يا عبد مناف» addresses the uncle, whom the page does not name; reading taken: "his uncle".
+- 2026-12-08 · ledger · S2.241.06 — the page says twelve views on «الخشية» and gives four; reading taken: the four, no count claimed.
+- 2026-12-08 · ledger · S2.273.04, S2.273.05 — Ibn Kathīr's «ميكائيل» against al-Shaʿbī's Isrāfīl, which the author corrects; reading taken: Isrāfīl for al-Shaʿbī's report, Ibn Kathīr's wording only as his.
