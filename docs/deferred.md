@@ -136,6 +136,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · backlog · S3.373.01 — the page opens mid-sentence («وقال ابن عباس» ends 3:372); whether "Ibn Jarīr" in the list is a source for sixteen months or a collector beside ʿAbd b. Ḥumayd; reading taken: "Ibn ʿAbbās also, with al-Zuhrī, Saʿīd b. al-Musayyab, Qatādah and others, gave sixteen".
 - 2026-12-01 · backlog · S3.371.20 — «ستة أو سبعة عشر شهرا» printed "six or seventeen" for «ستة عشر»; reading taken: not used; the note cites K 399 and K 4486 for "sixteen or seventeen".
 - 2026-12-01 · backlog · S3.373.18 — «والأول أصح … وقد صححه الحاكم»: which view is "the first", and whether «صححه» refers to the view or the ḥadīth; reading taken: "the first of the two views … al-Ḥākim and others have declared it sound".
+- 2026-12-08 · fix · S 3:371 (S3.371.06) — the hypocrites' «خر محمد إلى أرضه»: «خرّ» as printed, possibly a misprint for «حنّ» ("yearned"); reading taken: "Muḥammad has inclined toward his land".
 
 ## Ghazwat Banī Sulaym
 
