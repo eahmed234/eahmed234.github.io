@@ -273,3 +273,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.448.05 — «هذه الآية» (Ibn Ḥarzah, via Ibn Abī Ḥātim) names no verse; reading taken: "this verse", unnamed
 - 2026-12-08 · ledger · S5.445.06 — «الجلاس بن عمرو» here against «الجلاس بن سويد بن الصامت» at S5.445.03; reading taken: each as printed
 - 2026-12-08 · ledger · S5.454.24 — "fifty-four dates" counted and "fifty each" eaten, both as printed; reading taken: as printed, no reconciliation
+- 2026-12-08 · ledger · S5.458.20 — «قال قتادة» inside the Tanūkhī's report, speaker not explained on the page; reading taken: as printed, no identification added
+- 2026-12-08 · ledger · S5.467.10–11 — «عبد الله بن أبي سعد بن أبي سرح» beside «ابن سعد بن أبي سرح», and «أبو عمر» in Ibn Isḥāq's list of conspirators (a person, not Ibn ʿAbd al-Barr); reading taken: each as printed
+- 2026-12-08 · ledger · S5.472.04–05 — the twelve builders of Masjid al-Ḍirār are listed with «وابناه», and «وقال بعضهم» is not named; reading taken: as printed, speaker unnamed
