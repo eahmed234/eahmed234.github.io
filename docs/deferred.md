@@ -302,3 +302,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · ledger · S8.470.22 — «ووهماه» (dual) and the speaker of «وقال» unnamed; reading taken: as printed, nobody named
 - 2026-12-09 · ledger · S8.472.25, S8.473.13, S8.475.14, S8.476.04 — «قلت» mid-sentence; «فدفع طلوع الشمس»; «إنه» with no antecedent; «فعل بعض من يبلغه»; reading taken: as printed, no correction, no speaker
 - 2026-12-09 · ledger · S8.458.03, S8.462.11 — «قال» with no antecedent; reading taken: no speaker named in the note; «ابن أم مكتوم» kept as printed
+- 2026-12-09 · ledger · S8.477.03–09 — «أبو محمد» not named on the page and where his reading ends; reading taken: "Abū Muḥammad" as printed, no further identification
+- 2026-12-09 · ledger · S8.477.22, S8.480.13, S8.480.15, S8.481.12 — barber words as printed; «فإن علمنا بها»; «وقال في موضع آخر»; «واستقبل البيت»; reading taken: as printed, no speaker added
+- 2026-12-09 · ledger · S8.478.05, S8.479.07, S8.479.18–19, S8.481.17, S8.484.16 — «قال» with no antecedent; reading taken: no speaker named
+- 2026-12-09 · ledger · S8.482.20, S8.485.01, S8.485.06–08, S8.485.12 — name «إياس بن ربيعة بن الحارث» as printed; nominative «سعد»; garbled Saʿd b. Khawlah sentence; «ورأى»; reading taken: as printed, nothing supplied
