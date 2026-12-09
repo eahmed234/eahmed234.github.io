@@ -338,3 +338,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · ledger · S12.370.01 — «فقال: والذي نفسي بيده…» follows «فوجدت فاطمة على أبي بكر» with no speaker marked; reading taken: "He said", no speaker named
 - 2026-12-09 · ledger · S12.370.07 — «قال عمر: فسمعته يقول: هي لك» inside the Abū Bakr–Fāṭimah exchange is as printed; reading taken: "ʿUmar said: I heard him say", nothing more attributed
 - 2026-12-09 · ledger · S12.370.14, S12.373.12, S12.362.14, S12.362.17 — «حجبته», «يتعرق», «الشيخ بلك», «بعمى «الواو»» look garbled in the print; reading taken: as printed, no reading imposed
+- 2026-12-09 · verify · S12.251.18 — whose words «وجعل كونها أول أهله لحوقا به مضموما إلى الأول وهو الراجح» are (Masrūq's report or the Ḥāfiẓ) and what «الأول» refers to; reading taken: the note gives only the khilāf (ʿUrwah / Masrūq, S12.251.17) and omits the preference
+- 2026-12-09 · verify · S12.245.17 vs S12.298.06 — «فأتها» (245) against «أفآتها» (298, "may I go to her?"); reading taken: the note follows 12:298 (Abū Bakr asked leave)
