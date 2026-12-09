@@ -318,3 +318,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · ledger · S12.268.16–19 — garbled pronouns in the bracketed Kaʿb b. ʿAdī continuation; reading taken: as printed, no referent named
 - 2026-12-09 · ledger · S12.271.04–05 — whose words follow the Muslim ḥadīth (closing quote only after 271.05); reading taken: no speaker named, not given as the Prophet's words
 - 2026-12-09 · ledger · S12.274.12–16 — where Ibn Ḥajar's quoted words stop; reading taken: only the first sentence attributed to him, the rest with no speaker named
+- 2026-12-09 · ledger · S12.298.25–26 — «أيمت أحدكم إماتة…» and «أن عنه التراب» are defective in the print; reading taken: as printed, no reading imposed
+- 2026-12-09 · ledger · S12.298.12, S12.298.17, S12.299.30 — speakers of «قال: مات رسول الله … يا عمر», «بل أنت امرؤ تحوشك فتنة», «على رسلك يا عمر أنصت» not named in the print; reading taken: no speaker named
+- 2026-12-09 · ledger · S12.299.07–16 — the Itḥāf al-Zāʾir passage has unclear words («عصصه», «حصصت», «ما الشئون», «ولتكن من جاء لك»); reading taken: literal or as printed; a note says no more than the snippet
+- 2026-12-09 · ledger · S12.306.12 — the bracketed passage on the day of departure does not mark where Ibn Kathīr's words end; reading taken: as printed, no speaker named
+- 2026-12-09 · ledger · S12.313.04, S12.313.17 — «نائما بينهما» and «بشر بن سعد أبو النعمان بن بشير» as printed; reading taken: as printed
+- 2026-12-09 · ledger · S12.318.04 — «فقلت [...] أسامة» is garbled with a blank; reading taken: no subject named
