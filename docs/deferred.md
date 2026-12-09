@@ -296,4 +296,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥajjat al-Wadāʿ
 - 2026-12-09 · ledger · S8.459.07 — the clause is printed «ثم سأل رسول الله … وهو يلبي تلبيته»; «سأل» looks like a misprint; reading taken: the word is not rendered, only what follows (he kept his talbiyah while the people added and subtracted)
 - 2026-12-09 · ledger · S8.459.08 — the heading line is printed «من قال إهلاله ومروره بالروحاء، ثم الأثاية», which looks garbled; reading taken: only «ومروره بالروحاء، ثم الأثاية» is used
+- 2026-12-09 · ledger · S8.465.07 — «قالا» (a dual) introduces several views at 8:465–466 with no pair named; reading taken: "the two said", no names supplied
+- 2026-12-09 · ledger · S8.467.15–16 — «فقلنا غدا إن شاء الله … بالخيف» is garbled as printed; reading taken: rendered as printed, no speaker or link supplied
+- 2026-12-09 · ledger · S8.468.05–10 — the quotation after «قال ابن سعد» runs on with no marked end; reading taken: only the first sentence attributed to Ibn Saʿd
+- 2026-12-09 · ledger · S8.470.22 — «ووهماه» (dual) and the speaker of «وقال» unnamed; reading taken: as printed, nobody named
+- 2026-12-09 · ledger · S8.472.25, S8.473.13, S8.475.14, S8.476.04 — «قلت» mid-sentence; «فدفع طلوع الشمس»; «إنه» with no antecedent; «فعل بعض من يبلغه»; reading taken: as printed, no correction, no speaker
 - 2026-12-09 · ledger · S8.458.03, S8.462.11 — «قال» with no antecedent; reading taken: no speaker named in the note; «ابن أم مكتوم» kept as printed
