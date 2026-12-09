@@ -313,6 +313,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · verify · S8.475.08 — the Minā address assigning places is not tied to the Day-of-Sacrifice address (Ibn Kathīr does not know when, S8.475.11); reading taken: an address at Minā, no "in this address"
 
 ## Wafāt al-Nabī
+- 2026-12-09 · rewrite · S12.235.08, K3851.01 — year of the death: only al-Layth's «سنة إحدى عشرة» (Ṣafar, for the onset of the illness) and the ten years in al-Madīnah are on the pages, no page states the year of the death itself; reading taken: `11-ah` tag kept (death follows the onset within days, no rival year reported), `date_hijri` carries no year
+- 2026-12-09 · rewrite · M941.03–04 vs S12.326.04 — the owner of the ḥullah (ʿAbdullāh vs ʿAbd al-Raḥmān b. Abī Bakr); reading taken: "a son of Abū Bakr", no name
 - 2026-12-09 · ledger · S12.268.08 — «ذو عمر» printed in the bracketed continuation, «ذا عمرو» earlier in the same report; reading taken: as printed, no identification added
 - 2026-12-09 · ledger · S12.268.10 — «وروى» without a named subject before the Kaʿb b. ʿAdī report; reading taken: the reporter is not named
 - 2026-12-09 · ledger · S12.268.16–19 — garbled pronouns in the bracketed Kaʿb b. ʿAdī continuation; reading taken: as printed, no referent named
