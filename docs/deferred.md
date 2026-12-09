@@ -292,3 +292,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · verify · S5.479.24 — «ولا أظن ذلك إلا من النساخ» follows al-Ḥāfiẓ's words without «قلت» so the speaker (al-Ḥāfiẓ or al-Ṣāliḥī) is ambiguous; reading taken: "it is thought that this is only from the copyists", no speaker named
 - 2026-12-08 · fix · S 5:437 / S 5:484 (S5.437.03) — «فإني ذو ضبعة»: 5:437 prints «ضبعة» (bāʾ) and 5:484 prints «الضبعة … واحدة الضباع» while spelling it «بفتح الضاد المعجمة وسكون التحتية» (yāʾ, i.e. *ḍayʿah* "property", matching «فإنك موسر» on 5:437); print looks wrong with no ruling; reading taken: omitted «ذو ضبعة», keeping only "an ailment that excused him" («وعلة فيها عذر لي»)
 - 2026-12-08 · fix · S 5:477 (S5.477.20) — «قلت: نصفه؟ قال «لا» قلت: ثلثه؟ قال: «نعم»» omits the verb after «أنخلع من مالي كله صدقة» and «أمسك عليك بعض مالك» (whether half/a third is what to give in charity or what to keep); reading taken: "he asked about half and was told no, then a third and was told yes" without supplying the omitted verb (ledger entry S5.477.20 already translates literally)
+
+## Ḥajjat al-Wadāʿ
+- 2026-12-09 · ledger · S8.459.07 — the clause is printed «ثم سأل رسول الله … وهو يلبي تلبيته»; «سأل» looks like a misprint; reading taken: the word is not rendered, only what follows (he kept his talbiyah while the people added and subtracted)
+- 2026-12-09 · ledger · S8.459.08 — the heading line is printed «من قال إهلاله ومروره بالروحاء، ثم الأثاية», which looks garbled; reading taken: only «ومروره بالروحاء، ثم الأثاية» is used
+- 2026-12-09 · ledger · S8.458.03, S8.462.11 — «قال» with no antecedent; reading taken: no speaker named in the note; «ابن أم مكتوم» kept as printed
