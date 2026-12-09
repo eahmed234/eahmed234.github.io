@@ -332,3 +332,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · ledger · S12.343.02, S12.343.07 — who wept and died after uncovering the grave, and the subject of «صيروها»; reading taken: no subject named
 - 2026-12-09 · ledger · S12.346.03–05 — «البناء الطاهر», «والبناء الذي حول بينه…» and the Shām-side clause are garbled; reading taken: as printed, no reading imposed
 - 2026-12-09 · ledger · S12.349.08, S12.349.15, S12.353.03, S12.354.04–07 — whose words «وهذا فيه نظر» are, the missing second reason of Ibn Abī Jamrah, al-Nawawī's «الأفضلية», and where Ibn Jumlah's quotation stops; reading taken: as printed, narrowest attribution
+- 2026-12-09 · ledger · S12.370.01 — «فقال: والذي نفسي بيده…» follows «فوجدت فاطمة على أبي بكر» with no speaker marked; reading taken: "He said", no speaker named
+- 2026-12-09 · ledger · S12.370.07 — «قال عمر: فسمعته يقول: هي لك» inside the Abū Bakr–Fāṭimah exchange is as printed; reading taken: "ʿUmar said: I heard him say", nothing more attributed
+- 2026-12-09 · ledger · S12.370.14, S12.373.12, S12.362.14, S12.362.17 — «حجبته», «يتعرق», «الشيخ بلك», «بعمى «الواو»» look garbled in the print; reading taken: as printed, no reading imposed
