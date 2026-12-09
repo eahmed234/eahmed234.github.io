@@ -172,8 +172,8 @@ Men of Banū Salimah rose and followed him, and said to him: by Allāh, we did n
 By Allāh, they kept reproaching him until he wanted to go back and call himself a liar.
 
 ### K4418.31 · matn · plain
-> مرارة بن الربيع العمري، وهلال بن أمية الواقفي، فذكروا لي رجلين صالحين قد شهدا بدرا، فيهما أسوة
-Two men had said what he had said and been told what he was told: Murārah b. al-Rabīʿ al-ʿAmrī and Hilāl b. Umayyah al-Wāqifī; they mentioned to him two righteous men who had witnessed Badr, in whom was an example.
+> هل لقي هذا معي أحد؟ قالوا: نعم، رجلان قالا مثل ما قلت، فقيل لهما مثل ما قيل لك، فقلت: من هما؟ قالوا: مرارة بن الربيع العمري، وهلال بن أمية الواقفي، فذكروا لي رجلين صالحين قد شهدا بدرا، فيهما أسوة
+Kaʿb asked them: has anyone met this with me? They said: Yes, two men said what you said and were told what you were told. He asked: who are they? They said: Murārah b. al-Rabīʿ al-ʿAmrī and Hilāl b. Umayyah al-Wāqifī; they mentioned to him two righteous men who had witnessed Badr, in whom was an example.
 
 ### K4418.32 · matn · plain
 > ونهى رسول الله صلى الله عليه وآله وسلم المسلمين عن كلامنا أيها الثلاثة من بين من تخلف عنه
