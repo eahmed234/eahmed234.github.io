@@ -38,3 +38,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-08 10:57	al-Isrāʾ wal-Miʿrāj	2	330	0	7	6	0	1	passed, fixed (applied later by hand)
 2026-12-08 11:00	Ghazwat Khaybar	2	420	0	4	4	0	0	passed, fixed (applied later by hand)
 2026-12-08 12:30	Ghazwat Ḥunayn	1	520	0	6	4	0	2	fixed
+2026-12-08 15:30	Ghazwat Tabūk	1	233	5	9	13	0	1	fixed, re-audit
+2026-12-08 15:35	Ghazwat Tabūk	2	175	0	2	1	0	1	passed, fixed
