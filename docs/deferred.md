@@ -329,3 +329,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · ledger · S12.331.22 — «الرواية عن حرام» cut short in the print; reading taken: as printed, no completion
 - 2026-12-09 · ledger · S12.333.07–08, S12.332.06 — where Ibn Kathīr's words stop is not marked; reading taken: the narrower attribution
 - 2026-12-09 · ledger · S12.338.09, S12.338.13, S12.339.06, S12.340.12 — referents and quotation ends unmarked; reading taken: no speaker or referent named
+- 2026-12-09 · ledger · S12.343.02, S12.343.07 — who wept and died after uncovering the grave, and the subject of «صيروها»; reading taken: no subject named
+- 2026-12-09 · ledger · S12.346.03–05 — «البناء الطاهر», «والبناء الذي حول بينه…» and the Shām-side clause are garbled; reading taken: as printed, no reading imposed
+- 2026-12-09 · ledger · S12.349.08, S12.349.15, S12.353.03, S12.354.04–07 — whose words «وهذا فيه نظر» are, the missing second reason of Ibn Abī Jamrah, al-Nawawī's «الأفضلية», and where Ibn Jumlah's quotation stops; reading taken: as printed, narrowest attribution
