@@ -311,3 +311,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · verify · S8.481.01–02 — «ونهى أن يبيت أحد بليالي منى» beside «رخص للرعاة أن يبيتوا عند منى» (apparent contradiction as printed); reading taken: only the herdsmen's permission, no place for the prohibition
 - 2026-12-09 · verify · S8.468.05–10 — where the Ibn Saʿd quotation ends; reading taken: only the sermon at Makkah attributed to him, the Thursday departure unattributed
 - 2026-12-09 · verify · S8.475.08 — the Minā address assigning places is not tied to the Day-of-Sacrifice address (Ibn Kathīr does not know when, S8.475.11); reading taken: an address at Minā, no "in this address"
+
+## Wafāt al-Nabī
+- 2026-12-09 · ledger · S12.268.08 — «ذو عمر» printed in the bracketed continuation, «ذا عمرو» earlier in the same report; reading taken: as printed, no identification added
+- 2026-12-09 · ledger · S12.268.10 — «وروى» without a named subject before the Kaʿb b. ʿAdī report; reading taken: the reporter is not named
+- 2026-12-09 · ledger · S12.268.16–19 — garbled pronouns in the bracketed Kaʿb b. ʿAdī continuation; reading taken: as printed, no referent named
+- 2026-12-09 · ledger · S12.271.04–05 — whose words follow the Muslim ḥadīth (closing quote only after 271.05); reading taken: no speaker named, not given as the Prophet's words
+- 2026-12-09 · ledger · S12.274.12–16 — where Ibn Ḥajar's quoted words stop; reading taken: only the first sentence attributed to him, the rest with no speaker named
