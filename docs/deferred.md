@@ -324,3 +324,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · ledger · S12.306.12 — the bracketed passage on the day of departure does not mark where Ibn Kathīr's words end; reading taken: as printed, no speaker named
 - 2026-12-09 · ledger · S12.313.04, S12.313.17 — «نائما بينهما» and «بشر بن سعد أبو النعمان بن بشير» as printed; reading taken: as printed
 - 2026-12-09 · ledger · S12.318.04 — «فقلت [...] أسامة» is garbled with a blank; reading taken: no subject named
+- 2026-12-09 · ledger · S12.324.16 — «ما يمنعني أن أغسله…» follows ʿIkrimah's report with no speaker; reading taken: no speaker named
+- 2026-12-09 · ledger · S12.326.07 — «عبد الله بن أبي بكر» printed where the previous report says ʿAbd al-Raḥmān; reading taken: as printed
+- 2026-12-09 · ledger · S12.331.22 — «الرواية عن حرام» cut short in the print; reading taken: as printed, no completion
+- 2026-12-09 · ledger · S12.333.07–08, S12.332.06 — where Ibn Kathīr's words stop is not marked; reading taken: the narrower attribution
+- 2026-12-09 · ledger · S12.338.09, S12.338.13, S12.339.06, S12.340.12 — referents and quotation ends unmarked; reading taken: no speaker or referent named
