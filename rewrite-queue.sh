@@ -302,6 +302,9 @@ step() {   # step <skill> <note> [<log label>]
     prompt="$prompt The blind audit's report is review/$2.blind.md. Write review/$2.fixes.md; its first line must be the FIXES line."
   fi
   prompt="$prompt QUEUE MODE: this script is on the drafts branch and commits your files after you finish — do not run git at all (no status, diff, log, add or commit)."
+  # No session here has ever been allowed to run a helper script (python3 <file>, python3 - <<EOF, python3 -c,
+  # sed -i): each is refused, and a session that planned its edits as a script ends with nothing applied.
+  prompt="$prompt The only shell command you can count on is python3 audit.py …: a helper script (python3 <file>, python3 - <<EOF, python3 -c) or sed -i is refused here, whatever the skill says about 'one short Python script'. Apply your changes with the Write tool (the whole file, once) or Edit, and write no file outside this folder — scratch files go in review/."
   if [ "$AGENT" = copilot ]; then
     # Copilot CLI: no event stream to show, so report the start and the end, and keep its answer in the log.
     local t0; t0=$(date +%s)
@@ -317,6 +320,7 @@ step() {   # step <skill> <note> [<log label>]
       --output-format stream-json --verbose < /dev/null 2> "$log.err" \
     | tee "$log.jsonl" | progress | tee "$log" | if [ -n "$QUIET" ]; then cat > /dev/null; else grep -E '^      '; fi
   rc="${PIPESTATUS[0]}"
+  stray_writes "$log"
   seen="$(record_spend "$2" "${3:-$1}" "$model" "$log.jsonl")"
   case "$seen" in *[Bb]udget*)
     echo "    this step was stopped by its spending cap (--max-budget-usd ${cap[1]:-}) — it counts as a failed step."
@@ -327,6 +331,13 @@ step() {   # step <skill> <note> [<log label>]
     "subscription api "*) echo "  ✗ this session was billed to an API key, not the subscription — stopping. (Recorded in $SPEND.)"; exit 1 ;;
   esac
   return "$rc"
+}
+
+# stray_writes <log> — a session's files belong in the vault; name any it wrote elsewhere, so they are not left lying about
+stray_writes() {
+  local out
+  out="$(grep -a -E '^ +[0-9:]+ +(Write|Edit) +/' "$1" 2> /dev/null | sed -E 's/^ +[0-9:]+ +(Write|Edit) +//' | grep -v -F -- "$PWD/" | sort -u || true)"
+  [ -z "$out" ] || { echo "    ! this session wrote outside the vault — delete what is not wanted:"; printf '%s\n' "$out" | sed 's/^/        /'; }
 }
 
 LIMIT="${LIMIT:-0}"     # LIMIT=10 ./rewrite-queue.sh list.txt  → stop after ten notes
@@ -563,6 +574,11 @@ restyle_note() {   # restyle_note <note> — once per note, only if its prose ne
   STEP_EXTRA="Do the whole skill, the Readability step included: this note was chosen because its sentences or paragraphs are too long. Wording only — every claim, qualifier, footnote, heading, link and Arabic quotation stays. Apply all your changes in ONE pass (one Write of the note, or one script), never a chain of single Edits."
   step restyle-note "$n" || { echo "  ✗ restyle failed — see $LOGS/$n.restyle-note.log"; exit 1; }
   STEP_EXTRA=""
+  if git diff --quiet -- "$n.md"; then   # the note needed the pass and the session left it as it was
+    echo "  ✗ the restyle changed nothing — see $LOGS/$n.restyle-note.log. Run again to retry it; to go on without it,"
+    echo "    add the note's name to review/restyled.txt (or run with RESTYLE=0)."
+    exit 1
+  fi
   if guard_restyle "$n"; then
     commit_step "$n" restyle || { echo "  ✗ commit failed after the restyle"; exit 1; }
     echo "    now: $(python3 audit.py --readability "$n" 2> /dev/null | head -n 1)"
