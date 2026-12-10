@@ -307,6 +307,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · ledger · S8.478.05, S8.479.07, S8.479.18–19, S8.481.17, S8.484.16 — «قال» with no antecedent; reading taken: no speaker named
 - 2026-12-09 · ledger · S8.482.20, S8.485.01, S8.485.06–08, S8.485.12 — name «إياس بن ربيعة بن الحارث» as printed; nominative «سعد»; garbled Saʿd b. Khawlah sentence; «ورأى»; reading taken: as printed, nothing supplied
 - 2026-12-09 · verify · S8.467.19 / M1218.31 — count of «صدقت»: three in Subul, two in Muslim; reading taken: "repeating it", no number
+- 2026-12-09 · fix · S 8:458 (S8.458.03) — blind audit reads the bare «قال: أهل في مصلاه…» as Ibn al-Qayyim by the convention at 8:450, but no name is printed at the spot; reading taken: "In another account", no speaker named and no qīla
 - 2026-12-09 · verify · S8.470.12 — «وندفع من المزدلفة حتى تطلع الشمس» against S8.470.11 and S8.473.11 (Muzdalifah before sunrise); reading taken: the note gives only the ʿArafah half
 - 2026-12-09 · verify · S8.481.01–02 — «ونهى أن يبيت أحد بليالي منى» beside «رخص للرعاة أن يبيتوا عند منى» (apparent contradiction as printed); reading taken: only the herdsmen's permission, no place for the prohibition
 - 2026-12-09 · verify · S8.468.05–10 — where the Ibn Saʿd quotation ends; reading taken: only the sermon at Makkah attributed to him, the Thursday departure unattributed
