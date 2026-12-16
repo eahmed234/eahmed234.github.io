@@ -23,7 +23,7 @@ mother: Arwā bint Kurayz
 lineage: ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams
 tribe: "[[Quraysh]]"
 clan: ʿAbd Shams
-birth: six years after the Elephant
+birth: six years after the Elephant (on the sound view)
 death: Dhū al-Ḥijjah 35 AH (day disputed)
 burial: Ḥashsh Kawkab, extending al-Baqīʿ
 spouses:
@@ -36,7 +36,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:377–379, no. 
 # ʿUthmān b. ʿAffān (عثمان بن عفان) ﵁
 *Amīr al-Muʾminīn, Abū ʿAbdillāh and Abū ʿUmar, nicknamed Dhū al-Nūrayn*
 
-ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams al-Qurashī al-Umawī, Amīr al-Muʾminīn, was born six years after the Elephant, on the sound view.[^i4.377] He became Muslim early, was twice a son-in-law of the Prophet ﷺ, emigrated to al-Ḥabashah, and was chosen as caliph after the killing of ʿUmar. He was himself killed in his house in Dhū al-Ḥijjah.[^i4.377][^i4.379]
+ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams al-Qurashī al-Umawī, Amīr al-Muʾminīn, was born six years after the Elephant, on the sound view.[^i4.377] He became Muslim early, was twice a son-in-law of the Prophet ﷺ, emigrated to al-Ḥabashah, and was chosen as caliph after the killing of ʿUmar. He was himself killed in his house in Dhū al-Ḥijjah.[^i4.377][^i4.378][^i4.379]
 
 ## Family and description
 
@@ -46,7 +46,7 @@ One day the Prophet ﷺ sent a gift with a man to ʿUthmān, and the man was del
 
 ## Islam and marriages
 
-ʿUthmān became Muslim at the hand of Abū Bakr, who called to Islam those he trusted; al-Zubayr and Ṭalḥah became Muslim with him.[^i4.377] The Prophet ﷺ married his daughter [[Ruqayyah bint Rasūlillāh]] to ʿUthmān, and she died while she was with him, in the days of Badr. After her the Prophet ﷺ married her sister Umm Kulthūm to him, and for that reason he was nicknamed Dhū al-Nūrayn.[^i4.377] ʿAlī is reported to have said of him: "That is a man who is called in the Highest Assembly Dhū al-Nūrayn."[^i4.377][^i4.378]
+Abū Bakr called to Islam those he trusted, and, as it reached Ibn Isḥāq, al-Zubayr, Ṭalḥah and ʿUthmān became Muslim at his hand.[^i4.377] The Prophet ﷺ married his daughter [[Ruqayyah bint Rasūlillāh]] to ʿUthmān, and she died while she was with him, in the days of Badr. After her the Prophet ﷺ married her sister Umm Kulthūm to him, and for that reason he was nicknamed Dhū al-Nūrayn.[^i4.377] ʿAlī is reported to have said of him: "That is a man who is called in the Highest Assembly Dhū al-Nūrayn."[^i4.377][^i4.378]
 
 When the Muslims were paired as brothers, ʿUthmān was paired with Aws b. Thābit b. al-Mundhir, brother of Ḥassān b. Thābit.[^s3.365]
 
@@ -54,7 +54,7 @@ When the Muslims were paired as brothers, ʿUthmān was paired with Aws b. Thāb
 
 ʿUthmān was the first of the emigrants to go to al-Ḥabashah, together with his wife Ruqayyah.[^i4.378][^s2.363] When he said to the Prophet ﷺ, "Our first hijrah, and this the last, and you are not with us?", the Prophet ﷺ replied: "You are emigrants to Allāh Most High and to me; you have these two hijrahs together." ʿUthmān said: "Then that is enough for us, O Messenger of Allāh."[^s2.389]
 
-## Badr, al-Ḥudaybiyah and Tabūk
+## Badr, the Pledge of al-Riḍwān and Tabūk
 
 He stayed behind from Badr to nurse Ruqayyah, and the Prophet ﷺ wrote down for him his share and his reward.[^i4.378] He was also absent from the Pledge of al-Riḍwān, because the Prophet ﷺ had sent him to Makkah. It was spread about that they had killed him, and that was the cause of the pledge; the Prophet ﷺ struck one of his hands on the other and said: "This is on behalf of ʿUthmān."[^i4.378] See [[Bayʿat al-Riḍwān]].
 
@@ -74,7 +74,7 @@ He related from the Prophet ﷺ, and from Abū Bakr and ʿUmar. Those who relate
 
 ʿUmar entrusted the matter to six men and ordered them to choose one; they put the choice in the hands of ʿAbd al-Raḥmān b. ʿAwf, who chose ʿUthmān, and they pledged to him.[^i4.379] It is said that this was on Saturday, the first of al-Muḥarram of year 24; al-Zubayr b. Bakkār says it was on Monday, when one night remained of Dhū al-Ḥijjah of year 23.[^i4.379]
 
-The governors of the provinces were his relatives: Muʿāwiyah over all of al-Shām, Saʿīd b. al-ʿĀṣ over al-Baṣrah, ʿAbdullāh b. Saʿd b. Abī Sarḥ over Egypt and ʿAbdullāh b. ʿĀmir over Khurāsān. Those who made the ḥajj would complain of their governor, and ʿUthmān, who was gentle in disposition and abundant in kindness and forbearance, would replace some of his governors and so satisfy them, then return them afterwards.[^i4.379]
+The governors of the provinces were his relatives: Muʿāwiyah over all of al-Shām, Saʿīd b. al-ʿĀṣ over al-Baṣrah, ʿAbdullāh b. Saʿd b. Abī Sarḥ over Egypt and ʿAbdullāh b. ʿĀmir over Khurāsān. Those who made the ḥajj would complain of their governor, and ʿUthmān, who was gentle in disposition and abundant in kindness and forbearance, would replace some of his governors and so satisfy them, then return him afterwards.[^i4.379]
 
 ## The killing
 
@@ -82,11 +82,11 @@ The people of Egypt travelled complaining of Ibn Abī Sarḥ; ʿUthmān dismisse
 
 In the days of the siege he said: "I will not leave the abode of my hijrah and my neighbouring the Messenger of Allāh ﷺ in it."[^s12.359] A group gathered to protect him, and he forbade them to fight, until the attackers climbed over to him from house to house, entered upon him and killed him. That weighed heavily on the people of goodness among the Companions and others, and the door of discord opened.[^i4.379]
 
-He was killed on Friday, when eighteen nights of Dhū al-Ḥijjah had passed, after the ʿaṣr, and was buried on the night of Saturday between al-Maghrib and al-ʿIshāʾ in Ḥashsh Kawkab, which he had bought and with which he extended [[Jannat al-Baqīʿ]].[^i4.379]
+He was buried on the night of Saturday between al-Maghrib and al-ʿIshāʾ in Ḥashsh Kawkab, which he had bought and with which he extended [[Jannat al-Baqīʿ]].[^i4.379]
 
 ## Disputed points
 
-**The day of his death.** Ibn Isḥāq said that he was killed at the head of eleven years, eleven months and twenty-two days of his caliphate, which would be the twenty-second of Dhū al-Ḥijjah of year 35. Another authority said he was killed on the seventeenth, and it is said on the eighteenth; Aḥmad related this from Isḥāq b. al-Ṭabbāʿ, from Abū Maʿshar.[^i4.379]
+**The day of his death.** Ibn Isḥāq said that he was killed at the head of eleven years, eleven months and twenty-two days of his caliphate, which would be the twenty-second of Dhū al-Ḥijjah of year 35. Another authority said he was killed on the seventeenth, and it is said on the eighteenth; Aḥmad related this from Isḥāq b. al-Ṭabbāʿ, from Abū Maʿshar. Al-Zubayr b. Bakkār said that he was killed on Friday, when eighteen nights of Dhū al-Ḥijjah had passed, after the ʿaṣr.[^i4.379]
 
 **His age.** He was killed at the age of eighty-two years and some months, on the sound, well-known view. It is said that he was younger than that, and Abū Muḥammad b. Ḥazm claimed that he had not reached eighty.[^i4.379]
 
