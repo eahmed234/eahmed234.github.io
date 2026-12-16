@@ -21,7 +21,7 @@ spouse:
   - al-Sakrān b. ʿAmr
   - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
 role: Mother of the Believers
-death: At the end of the time of ʿUmar, or 54 AH
+death: At the end of the time of ʿUmar; it is also said 54 AH, which al-Wāqidī judged stronger
 primary_source: "*al-Iṣābah*, 8:196–197 (no. 11363); *Subul al-Hudā*, 2:260, 368–369, 396, 405, 408; 3:348; 8:472"
 ---
 
@@ -36,7 +36,7 @@ She was Sawdah bint Zamʿah b. Qays b. ʿAbd Shams, al-Qurashiyyah al-ʿĀmiriyy
 
 ## Al-Ḥabashah and widowhood
 
-Sawdah was married to al-Sakrān b. ʿAmr, the brother of [[Suhayl b. ʿAmr]].[^i8.196] She is listed among those who made the second [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]].[^s2.396][^s2.408] She and al-Sakrān were among the emigrants who came back to [[Makkah al-Mukarramah|Makkah]] on receiving news that its people had accepted Islam.[^s2.368][^s2.369] Al-Sakrān died in Makkah before the Prophet's ﷺ hijrah.[^s2.369]
+Sawdah was married to al-Sakrān b. ʿAmr, the brother of [[Suhayl b. ʿAmr]].[^i8.196] She is listed among those who made the second [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]].[^s2.396][^s2.408] In [[Ibn Isḥāq]]'s account she and al-Sakrān were among the emigrants who came back to [[Makkah al-Mukarramah|Makkah]] on receiving news that its people had accepted Islam, whereas [[Mūsā b. ʿUqbah]] mentioned that those who returned for that reason were the first emigrants.[^s2.368][^s2.369] Al-Sakrān died in Makkah before the Prophet's ﷺ hijrah.[^s2.369]
 
 ## Marriage to the Prophet ﷺ
 
@@ -44,13 +44,15 @@ Sawdah was married to al-Sakrān b. ʿAmr, the brother of [[Suhayl b. ʿAmr]].[^
 
 ## Life in Madinah
 
-The Prophet ﷺ built dwellings for his two wives Sawdah and ʿĀʾishah in the same manner as the mosque. In [[al-Dhahabī]]'s view, when the mosque was built he wanted only one house, for Sawdah, and needed no other until he built one for ʿĀʾishah in Shawwāl of 2 AH.[^s3.348] After the verse of the veil (*ḥijāb*) had been revealed, Sawdah went out at night to al-Manāṣiʿ, and ʿUmar called out that he had recognised her. She returned to the Prophet ﷺ, who was at supper with a bone in his hand, and asked him about it. Revelation came to him, and he then said that women had been permitted to go out for their needs.[^s2.260]
+There are two accounts of her dwelling. In one, the Prophet ﷺ built dwellings for his two wives Sawdah and ʿĀʾishah in the same manner as the mosque, ʿĀʾishah being already his wife although the consummation came later. [[al-Dhahabī]], however, held that when the mosque was built he wanted only one house, for Sawdah, and needed no other until he built one for ʿĀʾishah in Shawwāl of 2 AH.[^s3.348]
+
+After the verse of the veil (*ḥijāb*) had been revealed, Sawdah went out at night to al-Manāṣiʿ, and ʿUmar said, "We have recognised you, Sawdah." She returned to the Prophet ﷺ, who was at supper with a bone in his hand, and asked him about it. Revelation came to him, and he then said that women had been permitted to go out for their needs.[^s2.260]
 
 ## Giving her day to ʿĀʾishah
 
 Sawdah feared that the Prophet ﷺ would divorce her, and said to him, "Do not divorce me; keep me, and give my day to ʿĀʾishah." He did so, and the verse was revealed which says that there is no blame on a couple who make terms of peace between themselves, and that peace is better ([[Sūrat al-Nisāʾ]] 128).[^i8.196]
 
-According to other reports, he had already sent her word of her divorce, or had told her to begin her waiting period. She sat waiting for him on his way and adjured him to take her back, giving her day and her night to ʿĀʾishah, and he did so.[^i8.196] It is also reported that she told him, "I have no eagerness for husbands, but I would love Allah to raise me on the Day of Resurrection as your wife."[^i8.196]
+According to other reports, he had sent her word of her divorce, or had told her to begin her waiting period. She sat waiting for him on his way and adjured him to take her back, giving her day and her night to ʿĀʾishah, and he did so.[^i8.196] It is also reported that she told him, "I have no eagerness for husbands, but I would love Allah to raise me on the Day of Resurrection as your wife."[^i8.196]
 
 ## Character and reports about her
 
@@ -73,9 +75,9 @@ There are two views on when she died. Ibn Abī Khaythamah places her death at th
 - [[al-Iṣābah fī Tamyīz al-Ṣaḥābah|Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*]], 8:196–197 (no. 11363).
 - [[Subul al-Hudā war-Rashād|al-Ṣāliḥī, *Subul al-Hudā war-Rashād*]], 2:260, 368–369, 396, 405, 408; 3:348; 8:472.
 
-[^s2.260]: *Subul al-Hudā*, 2:260, from ʿĀʾishah, in the two Ṣaḥīḥs
-[^s3.348]: *Subul al-Hudā*, 3:348
-[^s8.472]: *Subul al-Hudā*, 8:472
+[^s2.260]: *Subul al-Hudā*, 2:260, from ʿĀʾishah, in the two Ṣaḥīḥs.
+[^s3.348]: *Subul al-Hudā*, 3:348.
+[^s8.472]: *Subul al-Hudā*, 8:472.
 [^s2.368]: *Subul al-Hudā*, 2:368.
 [^s2.369]: *Subul al-Hudā*, 2:369.
 [^s2.396]: *Subul al-Hudā*, 2:396.
