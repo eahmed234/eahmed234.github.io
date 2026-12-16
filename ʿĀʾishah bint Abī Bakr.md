@@ -41,9 +41,9 @@ Her father was Abū Bakr, ʿAbdullāh b. ʿUthmān, and her mother Umm Rūmān b
 
 ## Marriage to the Prophet ﷺ
 
-When [[Khadījah bint Khuwaylid|Khadījah]] ﵂ died in [[Makkah al-Mukarramah|Makkah]], Khawlah bint Ḥakīm, the wife of [[ʿUthmān b. Maẓʿūn]], asked the Prophet ﷺ whether he would not marry, offering him a virgin or a woman married before. The virgin she proposed was the daughter of the dearest of Allah's creation to him, ʿĀʾishah, and the other woman [[Sawdah bint Zamʿah]] ﵂. He sent her to mention him to both. Umm Rūmān welcomed the proposal and told her to wait for Abū Bakr, who asked whether ʿĀʾishah was lawful for the Prophet ﷺ, being his brother's daughter. The Prophet ﷺ replied: "You are my brother in Islam, and your daughter is lawful for me." Abū Bakr then married her to him.[^i8.232]
+When [[Khadījah bint Khuwaylid|Khadījah]] ﵂ died in [[Makkah al-Mukarramah|Makkah]], Khawlah bint Ḥakīm, the wife of [[ʿUthmān b. Maẓʿūn]], asked the Prophet ﷺ whether he would not marry, offering him a virgin or a woman married before. The virgin she proposed was the daughter of the dearest of Allah's creation to him, ʿĀʾishah, and the other woman [[Sawdah bint Zamʿah]] ﵂. He sent her to mention him to both. Umm Rūmān welcomed the proposal and told her to wait for Abū Bakr, who asked whether ʿĀʾishah was fit for the Prophet ﷺ, being his brother's daughter. The Prophet ﷺ sent back word: "You are my brother in Islam, and your daughter is lawful for me." Abū Bakr then married her to him.[^i8.232]
 
-She used to be mentioned for Jubayr b. Muṭʿim and named for him. In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] with al-Kalbī in its chain, and in another from Ibn Abī Mulaykah, Abū Bakr said that he had given her to [[al-Muṭʿim b. ʿAdī|Muṭʿim]] for his son Jubayr, and asked for time regarding her with them.[^i8.232]
+She used to be mentioned for Jubayr b. Muṭʿim and named for him; this is also reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] through a chain that contains al-Kalbī. In a report of Ibn Abī Mulaykah, Abū Bakr said that he had given her to [[al-Muṭʿim b. ʿAdī|Muṭʿim]] for his son Jubayr, and asked to be left until he could ask them for her.[^i8.232]
 
 She was six years old when the Prophet ﷺ married her, and it is said seven; the two have been reconciled by saying that she had completed her sixth year and entered her seventh.[^i8.232] According to al-Zubayr b. Bakkār, the marriage took place after Khadījah's death, three years before the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i8.232]
 
@@ -57,7 +57,7 @@ Her kunyah was Umm ʿAbdillāh. It is said that she bore the Prophet ﷺ a son w
 
 In a ḥadīth of [[Abū Mūsā al-Ashʿarī]] ﵁, the Prophet ﷺ said that the superiority of ʿĀʾishah over women is like that of *tharīd* over all other food. People used to watch for her day to give their gifts, and her fellow wives gathered to [[Umm Salamah]] ﵂. The third time, the Prophet ﷺ said: "Do not hurt me concerning ʿĀʾishah, for, by Allah, the revelation has not come down on me while I was under the cover of any woman of you other than her."[^i8.233]
 
-When a man spoke ill of her in the presence of [[ʿAmmār b. Yāsir]] ﵁, ʿAmmār rebuked him: "Begone, abhorred one! Do you hurt the beloved of the Messenger of Allah ﷺ?"[^i8.233] In another version he added that she was the Prophet's wife in Paradise.[^i8.234] A *mursal* report of Muslim al-Baṭīn gives the Prophet's words "ʿĀʾishah is my wife in Paradise", and in another report he told her, when she asked who his wives in Paradise were, that she was among them. According to one report, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ gave her two thousand more than the other wives of the Prophet ﷺ, saying: "She is the beloved of the Messenger of Allah ﷺ."[^i8.234]
+When a man spoke ill of her in the presence of [[ʿAmmār b. Yāsir]] ﵁, ʿAmmār rebuked him: "Begone, abhorred one! Do you hurt the beloved of the Messenger of Allah ﷺ?"[^i8.233] In another version he added that she was the Prophet's ﷺ wife in Paradise.[^i8.234] A *mursal* report of Muslim al-Baṭīn gives the Prophet's words "ʿĀʾishah is my wife in Paradise", and in another report he told her, when she asked who his wives in Paradise were, that she was among them. According to one report, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ gave her two thousand more than the other wives of the Prophet ﷺ, saying: "She is the beloved of the Messenger of Allah ﷺ."[^i8.234]
 
 In a report of her own, she said that she had been given qualities no woman was given: the Prophet ﷺ married her when she was seven; the angel brought him her image in his palm for him to look at; the marriage was consummated when she was nine; she saw Jibrīl; she was the dearest of his wives to him; and she nursed him, and he died with no one present but her and the angels.[^i8.234]
 
@@ -65,7 +65,7 @@ Another route, containing ʿĪsā b. Maymūn, whom Ibn Ḥajar judges very weak,
 
 ## Learning
 
-Masrūq said that he saw the senior elders among the Companions asking her about the shares of inheritance, and when narrating from her he would call her the truthful woman, daughter of al-Ṣiddīq, the beloved of Allah's beloved.[^i8.233] ʿAṭāʾ b. Abī Rabāḥ described her as the most versed of people in *fiqh*, the most knowledgeable and the best in opinion on general matters. [[ʿUrwah b. al-Zubayr|ʿUrwah]] said that he saw no one more knowledgeable than she in *fiqh*, medicine or poetry. When his own great store of poetry was remarked on, he answered that it was nothing beside hers, for nothing happened to her without her reciting poetry on it. [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ said that no matter was ever unclear to them about which they asked her without their finding with her some knowledge of it. Al-Zuhrī held that if her knowledge were set against that of all the Mothers of the Believers and all women, hers would be superior.[^i8.233]
+Masrūq said that he saw the senior elders among the Companions asking her about the shares of inheritance, and when narrating from her he would call her the truthful woman, daughter of al-Ṣiddīq, the beloved of Allah's beloved.[^i8.233] ʿAṭāʾ b. Abī Rabāḥ described her as the most versed of people in *fiqh*, the most knowledgeable and the best in opinion on general matters. [[ʿUrwah b. al-Zubayr|ʿUrwah]] said that he saw no one more knowledgeable than she in *fiqh*, medicine or poetry. When his own great store of poetry was remarked on, he answered that it was nothing beside hers, for nothing happened to her without her reciting poetry on it. [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ said that whenever a matter was unclear to them and they asked her about it, they found that she had some knowledge of it. Al-Zuhrī held that if her knowledge were set against that of all the Mothers of the Believers and all women, hers would be superior.[^i8.233]
 
 ## Narration
 
@@ -83,7 +83,7 @@ Umm Durrah related that she brought ʿĀʾishah a hundred thousand, and ʿĀʾis
 
 ## Death
 
-When ʿĀʾishah fell ill, Ibn ʿAbbās came to her and said: "O Mother of the Believers, you are going ahead to a true forerunner."[^i8.234] According to most, she died on the night of Tuesday, 17 Ramaḍān, in 58 AH; it is said that the year was 57, a statement ʿAlī b. al-Madīnī mentioned from Ibn ʿUyaynah from Hishām b. ʿUrwah. She was buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i8.235]
+When ʿĀʾishah fell ill, Ibn ʿAbbās came to her and said: "O Mother of the Believers, you are going ahead to a true forerunner."[^i8.234] According to most, she died on the night of Tuesday, 17 Ramaḍān, in 58 AH; it is said that the year was 57. She was buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i8.235]
 
 ## References
 
@@ -93,4 +93,4 @@ When ʿĀʾishah fell ill, Ibn ʿAbbās came to her and said: "O Mother of the B
 [^i8.232]: *al-Iṣābah*, no. 11461 (8:232), from Ibn Abī ʿĀṣim, Ibn Saʿd, al-Wāqidī and others.
 [^i8.233]: *al-Iṣābah*, no. 11461 (8:233), from al-Tirmidhī, al-Zubayr b. Bakkār and others.
 [^i8.234]: *al-Iṣābah*, no. 11461 (8:234), largely from Ibn Saʿd.
-[^i8.235]: *al-Iṣābah*, no. 11461 (8:235).
+[^i8.235]: *al-Iṣābah*, no. 11461 (8:235); the year 57 from ʿAlī b. al-Madīnī, from Ibn ʿUyaynah, from Hishām b. ʿUrwah.
