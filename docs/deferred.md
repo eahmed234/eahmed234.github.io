@@ -365,3 +365,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I4.468.06 — quotation marks of the print close after «ففتح الله عليه», placing the narrative inside the Prophet's words; reading taken: only «ادعوا لي عليا» as his saying
 - 2026-12-15 · fix · S 4:309 (S4.309.11) — ledger has no entry for «ويقال: دفعه إلى أبي بكر الصديق»; reading taken: note adds "it is said that he gave it to Abū Bakr al-Ṣiddīq"
 - 2026-12-15 · fix · S 12:324 — ledger has no entry for Ibn ʿAbbās's «وكان العباس، والفضل وقثم يقلبونه مع علي وكان أسامة بن زيد، وصالح مولاه يصبان الماء، وجعل علي يغسله»; reading taken: note gives it beside ʿIkrimah's report
+
+## Ṭalḥah b. ʿUbaydillāh
+
+- 2026-12-15 · ledger · I3.431.13 — «فقال: حس حس، فقال: لو قلت بسم الله…» names no speaker; reading taken: no speaker named in the English
+- 2026-12-15 · ledger · I3.432.01 — «قال: تفرد به هشيم» names no speaker; reading taken: "he said", unidentified
+- 2026-12-15 · ledger · I3.432.10 — death month given as Jumādā al-Ūlā (unattributed) and, from Ibn Saʿd, Thursday ten nights into Jumādā al-Ākhirah; reading taken: both reported as two views, no date or year tag asserted beyond the page
