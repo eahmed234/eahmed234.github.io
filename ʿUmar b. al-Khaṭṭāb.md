@@ -3,120 +3,98 @@ title: ʿUmar b. al-Khaṭṭāb
 arabic: عمر بن الخطاب
 aliases:
   - al-Fārūq
-  - The Second Caliph
   - Amīr al-Muʾminīn
   - Abū Ḥafṣ
+  - Umar ibn al-Khattab
 type: person
 tags:
   - person
   - sahabi
-  - caliph
-  - ashara_mubashsharah
-  - badri
   - adi
   - unverified
-birth: ~40 BH (584 CE, Makkah)
-death: 26 Dhū al-Ḥijjah 23 AH (644 CE, martyred in Medina, aged 63; buried beside the Prophet ﷺ and Abū Bakr)
-reign: 13 AH – 23 AH (Second Rightly-Guided Caliph)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 365–367; vol. 3, p. 233; vol. 4, pp. 92, 210, 226, 370; vol. 5, pp. 50, 124, 445; vol. 11, pp. 263–277; vol. 12, p. 36); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 4, pp. 484–486, no. 5752)"
+kunya: Abū Ḥafṣ
+nisbah: al-Qurashī al-ʿAdawī
+epithet: al-Fārūq
+lineage: ʿUmar b. al-Khaṭṭāb b. Nufayl b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbdullāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb b. Luʾayy b. Ghālib
+tribe: Quraysh
+clan: "[[Banū ʿAdī]]"
+mother: Ḥantamah bint Hāshim b. al-Mughīrah al-Makhzūmiyyah (by another report, bint Hishām)
+siblings: Fāṭimah bint al-Khaṭṭāb
+role: Amīr al-Muʾminīn
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:484–486, no. 5752); [[Subul al-Hudā war-Rashād]]"
 ---
 
 # ʿUmar b. al-Khaṭṭāb (عمر بن الخطاب) ﵁
-*Abū Ḥafṣ al-ʿAdawī al-Qurashī — al-Fārūq (The Criterion), Amīr al-Muʾminīn, Second Caliph*
+*Abū Ḥafṣ, Amīr al-Muʾminīn, al-Fārūq*
 
-## 1. Lineage, Ancestry & Physical Description
-### Patrilineal Descent & Clan
-He is **ʿUmar b. al-Khaṭṭāb b. Nufayl b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbdillāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb b. Luʾayy b. Ghālib al-Qurashī al-ʿAdawī** (kunya: **Abū Ḥafṣ**; honorifics: *al-Fārūq*, *Amīr al-Muʾminīn*) (*al-Iṣābah*, 4:484; *Subul al-Hudā*, 11:237, 263). 
+ʿUmar b. al-Khaṭṭāb b. Nufayl al-Qurashī al-ʿAdawī, Abū Ḥafṣ, Amīr al-Muʾminīn, was a Companion of the Prophet ﷺ.[^i4.484] The embassy (*al-sifārah*) of Quraysh was his in the Jāhiliyyah. At the time of the mission he was severe against the Muslims; then he became Muslim, and his Islam was a victory (*fatḥ*) for the Muslims and a relief for them from hardship.[^i4.484] The Prophet ﷺ named him al-Fārūq.[^i4.486]
 
-His genealogical line converges with the Messenger of Allāh ﷺ at their shared forefather **Kaʿb b. Luʾayy** in the seventh generation (*al-Iṣābah*, 4:484). Through **Banū ʿAdī b. Kaʿb**, his clan held the hereditary pre-Islamic office of diplomatic embassy (*al-sifārah*) for **[[Quraysh]]**; whenever tribal disputes or warfare erupted among the Arabs, ʿUmar was dispatched as the paramount arbitrator and envoy (*al-Iṣābah*, 4:484; *Subul al-Hudā*, 11:263).
+## Lineage and family
+He was the son of al-Khaṭṭāb b. Nufayl b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbdullāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb b. Luʾayy b. Ghālib of Quraysh, of [[Banū ʿAdī]].[^i4.484] His mother was Ḥantamah bint Hāshim b. al-Mughīrah al-Makhzūmiyyah, as Ibn al-Zubayr said; Abū Nuʿaym reported, by way of Ibn Isḥāq, that she was instead the daughter of Hishām, the sister of Abū Jahl.[^i4.484] He had a sister, Fāṭimah bint al-Khaṭṭāb.[^i4.486] ʿĀṣim b. Thābit was the grandfather of ʿĀṣim b. ʿUmar b. al-Khaṭṭāb.[^bukh4086]
 
-### Maternal Heritage & Clan Ties
-- **Mother**: **Ḥantamah bint Hāshim b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashiyyah al-Makhzūmiyyah**, according to the genealogist al-Zubayr b. Bakkār (*al-Iṣābah*, 4:484; *Subul al-Hudā*, 11:263).
-- **Alternate Transmission**: Ibn Mandah, Abū Nuʿaym, and Ibn Isḥāq transmitted that she was Ḥantamah bint Hishām, making her the sister of Abū Jahl ʿAmr b. Hishām, while al-Zubayr b. Bakkār maintained that she was his first cousin (bint Hāshim) (*al-Iṣābah*, 4:484; *Subul al-Hudā*, 11:263).
-- Through his mother, ʿUmar was intimately linked to the aristocratic leadership of **[[Banū Makhzūm]]**, one of the most powerful and martial clans of Quraysh.
+It is reported that he was born four years after the Greatest Fijār, thirty years before the mission; it is also said that he was born thirteen years after the Elephant.[^i4.484]
 
-### Birth & Physical Appearance
-ʿUmar was born four years after the Greater Fijār War (*Ḥarb al-Fijār al-Aʿẓam*), thirty years prior to the Prophetic mission (~40 BH / 584 CE), or thirteen years after the Year of the Elephant (*al-Iṣābah*, 4:484; *Subul al-Hudā*, 11:263). 
+## Description
+ʿUmar was tall and heavily built, bald, hairy and very red, with a thick moustache (*sibla*), a reddish-brown tint at its ends and thin hair on his cheeks.[^i4.484][^i4.484n2] He was also described as left-handed, bald and brown, taller than the people, as if on a riding beast;[^i4.484] as *arwaḥ* — one whose heels come close together when he walks — as if riding while the people walked;[^i4.485] and as heavily built, like one of the men of Banū Sadūs.[^i4.485] He would take his left ear in his right hand, gather his garments (*jarāmīz*) and leap onto his horse as though he had been created on its back.[^i4.485][^i4.485n1]
 
-He possessed an imposing, towering stature:
-- **Build and Height**: Exceptionally tall and broad-shouldered (*ṭawīlan jasīman*); whenever he walked among people, he towered over them as though mounted on a riding beast (*farʿa al-nās ka-annahu ʿalā dābbah*) (*al-Iṣābah*, 4:484; *Subul al-Hudā*, 11:263). He was *arwaḥ* (his heels drew near when walking) (*al-Iṣābah*, 4:485).
-- **Physical Feats**: Blessed with extraordinary agility and strength; he would grip his left ear with his right hand and vault cleanly onto horseback in a single motion, looking as though he were molded to the mount's back (*al-Iṣābah*, 4:485).
-- **Complexion**: Originally fair-skinned with reddish undertones (*abyaḍ*); during **ʿĀm al-Ramādah** (the Year of Drought and Famine, 18 AH), he renounced meat, butter, and milk, subsisting strictly on bread and olive oil until his skin darkened into a deep brown (*ādam*) (*al-Iṣābah*, 4:484; *Subul al-Hudā*, 11:263).
+One of his sons reported that the elders said he was white. In the Year of the Ramādah, the year of famine, he gave up meat and ghee and kept constantly to oil until his colour changed; he had been red, and his colour dulled.[^i4.484]
 
----
+## Islam
+ʿUmar was among the people hardest on the Muslims over their Islam. When Laylā bint Abī Ḥathmah was about to set out for al-Ḥabashah, he asked her where she was going; she said, "You have harmed us in our religion, so we go in Allāh's earth where we are not harmed," and he said, "May Allāh accompany you."[^s2.363]
 
-## 2. Marriages, Kinship Networks & Progeny
-ʿUmar contracted multiple strategic marriages across the foremost clans of Quraysh and the Anṣār, linking his household to the Banū Jumaḥ, Banū Makhzūm, Banū Khuzāʿah, Banū ʿAdī, the Prophet's Ahl al-Bayt, and the Anṣār:
+The Prophet ﷺ is reported to have said, "O Allāh, strengthen Islam with Abū Jahl b. Hishām or with ʿUmar b. al-Khaṭṭāb," and ʿUmar rose in the morning and went early to the Messenger of Allāh ﷺ.[^i4.485] In another report the wording is "with the more beloved of the two men to You: ʿUmar b. al-Khaṭṭāb or Abū Jahl b. Hishām," and the more beloved of the two to Allāh was ʿUmar.[^i4.485] Other reports have "O Allāh, make the religion firm with ʿUmar" and "O Allāh, support Islam with ʿUmar", some without mentioning Abū Jahl; and when the Messenger of Allāh ﷺ saw ʿUmar or Abū Jahl he would say, "O Allāh, make Your religion firm with the more beloved of them to You."[^i4.485][^i4.486]
 
-1. **Zaynab bint Maẓʿūn al-Jumaḥiyyah** ﵂:
-   - Sister of the foremost Companion **ʿUthmān b. Maẓʿūn** ﵁ and Qudāmah b. Maẓʿūn ﵁ of **[[Banū Jumaḥ]]**. She embraced Islam early in Makkah and died before the Hijrah or early in Medina (*al-Iṣābah*, 8:85, 161).
-   - **Children**: Bore him the celebrated jurist and ascetic **[[ʿAbdullāh b. ʿUmar]]** ﵄, ʿAbd al-Raḥmān the elder (*al-Akbar*), and the Mother of the Believers **[[Ḥafṣah bint ʿUmar]]** ﵂, wife of the Messenger of Allāh ﷺ (*al-Iṣābah*, 8:85, 161).
-2. **Mulaykah (Umm Kulthūm) bint Jarwal al-Khuzāʿiyyah**:
-   - From Banū Khuzāʿah. She remained a polytheist and was divorced by ʿUmar following the Treaty of Ḥudaybiyah in 6 AH upon the revelation of Sūrat al-Mumtaḥanah (60:10: *«And hold not to the ties of disbelieving women»*) (*al-Iṣābah*, 8:464).
-   - **Children**: Bore him ʿUbaydullāh b. ʿUmar (*al-Iṣābah*, 8:464).
-3. **Quraybah bint Abī Umayyah al-Makhzūmiyyah**:
-   - Sister of the Mother of the Believers **[[Umm Salamah]]** ﵂ and daughter of the Makkan chieftain Abū Umayyah b. al-Mughīrah. She also remained polytheist and was separated from him under the same Qurʾānic injunction in 6 AH (*al-Iṣābah*, 8:464).
-4. **Jamīlah bint Thābit b. Abī al-Aqlaḥ al-Anṣāriyyah** ﵂:
-   - Noble Anṣārī woman of the Aws tribe; sister of the heroic archer and martyr **[[ʿĀṣim b. Thābit]]** ﵁. Originally named ʿĀṣiyah ("the rebellious"), the Prophet ﷺ renamed her Jamīlah ("the beautiful") (*al-Iṣābah*, 8:67–68).
-   - **Children**: Bore him **[[ʿĀṣim b. ʿUmar]]**, who became the father of Umm ʿĀṣim, the mother of the celebrated Umayyad Caliph ʿUmar b. ʿAbd al-ʿAzīz (*al-Iṣābah*, 5:3; 8:67).
-5. **[[Umm Kulthūm bint ʿAlī]]** ﵂:
-   - Daughter of **[[ʿAlī b. Abī Ṭālib]]** ﵁ and **[[Fāṭimah al-Zahrāʾ]]** ﵂, and granddaughter of the Prophet ﷺ. ʿUmar sought her hand out of deep yearning to be connected to the bloodline and kinship of the Messenger of Allāh ﷺ, who stated: *"Every lineage and bond is severed on the Day of Resurrection except my lineage and my bond."* He gave her a marriage dowry (*mahr*) of forty thousand dirhams (*al-Iṣābah*, 8:464–465).
-   - **Children**: Bore him **Zayd b. ʿUmar** and **Ruqayyah bint ʿUmar** (*al-Iṣābah*, 8:465).
-6. **ʿĀtikah bint Zayd b. ʿAmr b. Nufayl** ﵂:
-   - His paternal first cousin; sister of the Ten Promised Paradise Companion **[[Saʿīd b. Zayd]]** ﵁ and daughter of the pre-Islamic monotheist (*Ḥanīf*) Zayd b. ʿAmr b. Nufayl (*al-Iṣābah*, 8:227–228).
-   - **Children**: Bore him **Iyāḍ b. ʿUmar** (*al-Iṣābah*, 8:227).
-7. **Luhayyah and Fukayhah**:
-   - Luhayyah bore him ʿAbd al-Raḥmān the younger (*al-Awsaṭ/al-Aṣghar*), and Fukayhah bore him Zaynab (*al-Iṣābah*, 5:35, 41).
+ʿUmar himself told how he came to Islam. He went out to confront the Messenger of Allāh ﷺ and found that he had got ahead of him to the mosque. ʿUmar stood behind him as he began Sūrat al-Ḥāqqah and marvelled at the composition of the Qurʾān, saying, "By Allāh, this is a poet, as Quraysh said." The Prophet ﷺ recited, "It is the speech of a noble messenger. And it is not the speech of a poet; little do you believe." ʿUmar said, "A soothsayer," and he recited, "Nor the speech of a soothsayer; little do you remember," until he finished the sūrah. ʿUmar said that Islam fell into his heart in every place.[^i4.486]
 
----
+In a report told at length by ʿUmar to Ibn ʿAbbās ﵄, with an isnād in which is Isḥāq b. Abī Farwah, he went out with the Messenger of Allāh ﷺ between him and Ḥamzah ﵁ and the companions who had been going back and forth in [[Dār al-Arqam]]. Quraysh knew that he had been protected, and no gloom like it had struck them. He said that the Messenger of Allāh ﷺ named him al-Fārūq that day.[^i4.486]
 
-## 3. Key Sīrah Milestones
-### The Dramatic Conversion in Makkah (6 BH)
-Before his conversion, ʿUmar was one of the fiercest adversaries of the early Muslim community. Aware of his formidable strength, the Messenger of Allāh ﷺ supplicated to Allāh:
-> «اللَّهُمَّ أَعِزَّ الْإِسْلَامَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ: بِأَبِي جَهْلِ بْنِ هِشَامٍ، أَوْ بِعُمَرَ بْنِ الْخَطَّابِ!»
-> *"O Allāh, strengthen Islam with the more beloved of these two men to You: Abū Jahl b. Hishām or ʿUmar b. al-Khaṭṭāb!"* (*al-Iṣābah*, 4:485; *Subul al-Hudā*, 2:365; 11:263).
+ʿAbdullāh b. Masʿūd ﵁ said, "We did not worship Allāh openly until ʿUmar became Muslim."[^i4.484]
 
-Departing with sword drawn intending to assassinate the Prophet ﷺ, he was diverted toward the home of his sister Fāṭimah bint al-Khaṭṭāb and her husband **[[Saʿīd b. Zayd]]** ﵄, who had secretly accepted Islam. Overhearing their recitation of Sūrat Ṭā-Hā, ʿUmar stormed the residence and struck his sister until blood flowed. Stricken by remorse at the sight of her blood, he asked to read the parchment. Reading the opening verses of Ṭā-Hā, his heart was conquered by the divine text. He proceeded immediately to **[[Dār al-Arqam]]**, where he pronounced the testimony of faith before the Prophet ﷺ (*Subul al-Hudā*, 2:365). 
+## With the Prophet ﷺ in Madīnah
+The Messenger of Allāh ﷺ paired ʿUmar with ʿItbān b. Mālik in the brotherhood.[^s3.363][^s3.365] ʿUmar was the first to build a wall around the Prophet's house, which had none in his time.[^s3.349]
 
-Upon his conversion, the Prophet ﷺ emerged flanked by ʿUmar on one side and **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** ﵁ on the other to pray publicly at the Kaʿbah, prompting the Prophet ﷺ to confer upon him the title **al-Fārūq** (the one through whom Allāh distinguished between truth and falsehood) (*al-Iṣābah*, 4:486; *Subul al-Hudā*, 2:365–367). ʿAbdullāh b. Masʿūd ﵁ recorded:
-> «مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ»
-> *"We never ceased to possess honor and might from the moment ʿUmar embraced Islam!"* (*al-Iṣābah*, 4:484; *Subul al-Hudā*, 2:365; 11:264).
+Of what was taken from [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]], ʿUmar asked, "O Messenger of Allāh, will you not take a fifth of what you got?" and the Prophet ﷺ answered, "I do not make something that Allāh made for me alone into something for the believers."[^s4.324] Before [[Ghazwat Badr al-Mawʿid]] the Messenger of Allāh ﷺ said to him, "Say: Yes, if Allāh wills"; a horse of ʿUmar is listed among the horses of that expedition, with those of the Prophet ﷺ, Abū Bakr and others.[^s4.337]
 
-### The Defiant Hijrah
-While the believers departed secretly in fear of persecutions, ʿUmar strapped on his sword, slung his bow across his shoulder, carried his arrows, and circumambulated the Kaʿbah openly seven times. Standing before the assemblies of Quraysh, he announced:
-> *"Whoever desires that his mother be bereaved of him, his children orphaned, and his wife widowed, let him meet me behind this valley!"* 
-Not a single polytheist dared pursue him (*Subul al-Hudā*, 3:233; 11:265).
+At [[Ghazwat Ḥunayn]], when the Muslims were routed, Abū Qatādah met ʿUmar among the people and asked what was the matter with them; ʿUmar answered, "The command of Allāh." In Muslim's report it is ʿUmar who asks and Abū Qatādah who answers.[^bukh4321][^musl1751]
 
-### Military Service across the Ghazawāt
-- **Veteran of Badr (2 AH)**: Stood at the forefront of **[[Ghazwat Badr al-Kubrā]]**. Demonstrating utter loyalty to the divine bond above all tribal affiliations, he slew his polytheist maternal uncle, al-ʿĀṣ b. Hishām b. al-Mughīrah, in direct combat (*Subul al-Hudā*, 4:92; 11:266).
-- **Steadfast Defense at Uḥud (3 AH)**: Protected the Messenger of Allāh ﷺ during the disarray of **[[Ghazwat Uḥud]]**, rallying the companions on the mountain slope (*Subul al-Hudā*, 4:210). In the aftermath, he conducted the celebrated exchange with **[[Abū Sufyān b. Ḥarb]]** across the ravine, shouting: *“Allāh is the Most Exalted and Most Majestic! Our dead are in Paradise, and your dead are in the Fire!”* (*Subul al-Hudā*, 4:226; 11:266).
-- **Khandaq & Ḥudaybiyah**: Maintained frontline guard duty along the trench during **[[Ghazwat al-Khandaq]]** (5 AH) (*Subul al-Hudā*, 4:370). At **[[Ṣulḥ al-Ḥudaybiyah]]** (6 AH), he was an outspoken counselor who took the solemn pledge of **[[Bayʿat al-Riḍwān]]** beneath the tree (*Subul al-Hudā*, 5:50).
-- **Campaigns of Khaybar & Tabūk**: Took part in **[[Ghazwat Khaybar]]** (7 AH) and surrendered half his entire worldly estate for **Jaysh al-ʿUsrah** during **[[Ghazwat Tabūk]]** (9 AH) (*Subul al-Hudā*, 5:124, 445).
+For [[Ghazwat Tabūk]], ʿUmar came with half his wealth; the Messenger of Allāh ﷺ asked, "Have you left anything for your family?" and he said, "Yes, the like of what I brought."[^s5.435] When the Prophet ﷺ consulted his Companions about advancing, ʿUmar said, "O Messenger of Allāh, if you have been commanded to march, march."[^s5.461] As the people were about to slaughter their pack-animals, he ordered them to hold back, then went in to the Messenger of Allāh ﷺ and asked whether he had permitted the people to slaughter them and eat them.[^s5.463]
 
-### Muwāfaqāt ʿUmar (Qurʾānic Confirmations)
-Multiple Qurʾānic verses were revealed in direct confirmation of ʿUmar's judgment and suggestions (*Muwāfaqāt*), including:
-1. Adopting the Station of Abraham (*Maqām Ibrāhīm*) as a place of prayer (2:125).
-2. The command of the veil (*ḥijāb*) for the Mothers of the Believers (33:53).
-3. The prohibition of offering funeral prayers over hypocrites (*al-munāfiqūn*) (9:84).
-4. The ruling regarding the treatment of the captives of Badr (8:67) (*Subul al-Hudā*, 11:268–270).
+When the news of the party at al-Rajīʿ reached him, ʿUmar used to say, "Allāh protects the believing servant after his death as He protects him in his life."[^s6.41]
 
----
+## Reports from ʿUmar
+ʿUmar reported that when revelation came to the Messenger of Allāh ﷺ a sound like the humming of bees was heard at his face;[^s2.265] that he went in to the Messenger of Allāh ﷺ while he was fevered, put his hand over his garment and found its heat through the garment;[^s12.240] that the Prophet ﷺ kissed the corner, prostrated on it, kissed it and prostrated on it, three times;[^s8.464] and that if the mosque of the Messenger of Allāh ﷺ were extended to Dhū al-Ḥulayfah, it would be part of it.[^s12.351]
 
-## 4. Caliphate, Martyrdom & Legacy
-Elected Second Caliph in Jumādā al-Ākhirah 13 AH following the designation of **[[Abū Bakr al-Ṣiddīq]]** ﵁, ʿUmar was the first to receive the formal title **Amīr al-Muʾminīn** (*Subul al-Hudā*, 11:263, 275). His decade-long administration established the foundational civic institutions of the Islamic state:
-- Established the official Islamic Hijrī calendar dating from the migration (*Subul al-Hudā*, 12:36).
-- Organized the central treasury (*Bayt al-Māl*), administrative registers (*dawāwīn*), postal relays, and provincial judicial oversight (*Subul al-Hudā*, 11:275).
-- Directed the liberation of Jerusalem (*Bayt al-Maqdis*), Damascus, the Levant, Egypt, and the collapse of the Sasanian empire at al-Yarmūk, al-Qādisiyyah, Jalūlāʾ, and Nahāwand (*Subul al-Hudā*, 11:275).
+## After the Prophet's death
+When the Messenger of Allāh ﷺ died, the most distraught of the people over him was ʿUmar.[^s12.274] Abū Bakr ﵁ called the people to one of two men, ʿUmar and Abū ʿUbaydah b. al-Jarrāḥ, and put his hand on them.[^s12.313] ʿUmar expelled the Jews of Khaybar when they broke the covenant.[^s5.132] The chapters of *al-Iṣābah* on his wives and children (5:3–41; 8:67–465) are not yet ledgered, and the note does not cover them.
 
-### Martyrdom and Burial
-On Wednesday, four nights remaining in Dhū al-Ḥijjah 23 AH (26 Dhū al-Ḥijjah 23 AH), while initiating the dawn prayer in al-Masjid al-Nabawī, ʿUmar was attacked by Abū Luʾluʾah Fīrūz, a Persian slave of al-Mughīrah b. Shuʿbah (*Subul al-Hudā*, 11:274). The assassin struck him with a poisoned two-bladed dagger in the shoulder and flank, and wounded thirteen other worshippers (seven of whom died) before taking his own life when trapped under an Iraqi cloak (*Subul al-Hudā*, 11:274–275). 
+## References
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *Subul al-Hudā war-Rashād*
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
 
-When offered milk and it seeped from his abdominal wound, ʿUmar realized the injury was fatal. He praised Allāh that his death had not been at the hands of anyone claiming Islam (*Subul al-Hudā*, 11:274). He appointed a consultative council (*Shūrā*) composed of six Companions (**[[ʿAlī b. Abī Ṭālib]]**, **[[ʿUthmān b. ʿAffān]]**, **[[Ṭalḥah b. ʿUbaydillāh]]**, **[[al-Zubayr b. al-ʿAwwām]]**, **[[Saʿd b. Abī Waqqāṣ]]**, and **[[ʿAbd al-Raḥmān b. ʿAwf]]**) to select the next Caliph (*Subul al-Hudā*, 11:275).
-
-He dispatched his son ʿAbdullāh to ask permission of **[[ʿĀʾishah bint Abī Bakr]]** ﵂ to be buried beside his two companions. She granted him her own reserved place, saying: *"I had wished it for myself, but today I surely give him preference over myself"* (*Subul al-Hudā*, 11:275). ʿUmar died at the age of sixty-three and was buried on Sunday, the new moon of Muḥarram 24 AH, beside the Messenger of Allāh ﷺ and Abū Bakr al-Ṣiddīq in the sacred chamber (*Subul al-Hudā*, 11:275).
-
----
-
-## 5. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 484–486, entry no. 5752 (*ʿUmar b. al-Khaṭṭāb*); vol. 5, pp. 3, 35, 41; vol. 7, p. 78, entry no. 9779; vol. 8, pp. 67–68, 85, 161, 227–228, 464–465.
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 365–367; vol. 3, p. 233; vol. 4, pp. 92, 210, 226, 370; vol. 5, pp. 50, 124, 445; vol. 11, pp. 263–277; vol. 12, p. 36.
+[^i4.484]: *al-Iṣābah*, no. 5752 (4:484); the mother's name from Ibn al-Zubayr (as printed); the description from Abū Rajāʾ al-ʿUṭāridī (Ibn Abī al-Dunyā, with a sound chain) and Zirr b. Ḥubaysh (Yaʿqūb b. Sufyān, with a good chain); Ibn Masʿūd's saying; also 7:78, no. 9779 (Abū Ḥafṣ).
+[^i4.484n2]: *al-Iṣābah*, 4:484 n. 2 (taḥqīq), on *sibla*.
+[^i4.485]: *al-Iṣābah*, no. 5752 (4:485), from al-Dīnawarī (*al-Mujālasah*), Ibn Saʿd, al-Wāqidī's chain, Yūnus b. Bukayr (*Ziyādāt al-Maghāzī*), Abū Yaʿlā, ʿAbd b. Ḥumayd, Ibn Saʿd (with a fair chain), al-Dāraquṭnī, Ibn Shamʿūn, al-Khilaʿiyyāt and Ibn ʿAdī.
+[^i4.485n1]: *al-Iṣābah*, 4:485 n. 1 (taḥqīq), on *jarāmīz*.
+[^i4.486]: *al-Iṣābah*, no. 5752 (4:486), from Aḥmad (the story of Sūrat al-Ḥāqqah) and Muḥammad b. ʿUthmān b. Abī Shaybah (*Tārīkh*).
+[^bukh4086]: *Ṣaḥīḥ al-Bukhārī*, no. 4086.
+[^bukh4321]: *Ṣaḥīḥ al-Bukhārī*, no. 4321.
+[^musl1751]: *Ṣaḥīḥ Muslim*, no. 1751.
+[^s2.265]: *Subul al-Hudā*, 2:265, from Aḥmad and al-Ḥākim.
+[^s2.363]: *Subul al-Hudā*, 2:363, from al-Ṭabarānī with a sound chain, from Laylā bint Abī Ḥathmah.
+[^s3.349]: *Subul al-Hudā*, 3:349, from ʿAmr b. Dīnār and ʿUbaydullāh b. Abī Marthad, via Ibn Saʿd.
+[^s3.363]: *Subul al-Hudā*, 3:363, from Ibn ʿAbbās.
+[^s3.365]: *Subul al-Hudā*, 3:365, from Abū Umāmah.
+[^s4.324]: *Subul al-Hudā*, 4:324.
+[^s4.337]: *Subul al-Hudā*, 4:337.
+[^s5.132]: *Subul al-Hudā*, 5:132, 5:139.
+[^s5.435]: *Subul al-Hudā*, 5:435.
+[^s5.461]: *Subul al-Hudā*, 5:461, from Muḥammad b. ʿUmar.
+[^s5.463]: *Subul al-Hudā*, 5:463, from the shaykhs of Muḥammad b. ʿUmar.
+[^s6.41]: *Subul al-Hudā*, 6:41.
+[^s8.464]: *Subul al-Hudā*, 8:464, from Abū Dāwūd al-Ṭayālisī.
+[^s12.240]: *Subul al-Hudā*, 12:240, from Aḥmad (*al-Zuhd*) and Ibn Saʿd.
+[^s12.274]: *Subul al-Hudā*, 12:274, from Abū ʿAlī b. Shādhān, from Sālim b. ʿUbayd al-Ashjaʿī.
+[^s12.313]: *Subul al-Hudā*, 12:313, with Ibn ʿUqbah.
+[^s12.351]: *Subul al-Hudā*, 12:351.
