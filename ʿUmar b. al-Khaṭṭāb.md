@@ -55,7 +55,7 @@ The Messenger of Allāh ﷺ paired ʿUmar with ʿItbān b. Mālik in the brother
 
 Of what was taken from [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]], ʿUmar asked, "O Messenger of Allāh, will you not take a fifth of what you got?" and the Prophet ﷺ answered, "I do not make something that Allāh made for me alone into something for the believers."[^s4.324] When Abū Sufyān, leaving Uḥud, called out that the appointment between them was Badr al-Ṣafrāʾ at the head of the year, the Messenger of Allāh ﷺ told ʿUmar to say, "Yes, if Allāh wills" (see [[Ghazwat Badr al-Mawʿid]]); a horse of ʿUmar is listed among the horses of that expedition, with those of the Prophet ﷺ, Abū Bakr and others.[^s4.337]
 
-At [[Ghazwat Ḥunayn]], when the Muslims were routed, Abū Qatādah met ʿUmar among the people and asked what was the matter with them; ʿUmar answered, "The command of Allāh." In Muslim's report it is ʿUmar who asks and Abū Qatādah who answers.[^bukh4321][^musl1751]
+At [[Ghazwat Ḥunayn]], when the Muslims fell back, Abū Qatādah caught up with ʿUmar and asked what was the matter with the people; ʿUmar answered, "The command of Allāh." In Muslim's report it is ʿUmar who asks and Abū Qatādah who answers.[^bukh4321][^musl1751]
 
 For [[Ghazwat Tabūk]], ʿUmar came with half his wealth; the Messenger of Allāh ﷺ asked, "Have you left anything for your family?" and he said, "Yes, the like of what I brought."[^s5.435] When the Prophet ﷺ consulted his Companions about advancing, ʿUmar said, "O Messenger of Allāh, if you have been commanded to march, march."[^s5.461] As the people were about to slaughter their pack-animals, he ordered them to hold back, then went in to the Messenger of Allāh ﷺ and asked whether he had permitted the people to slaughter them and eat them.[^s5.463]
 
