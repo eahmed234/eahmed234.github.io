@@ -413,3 +413,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I8.103.11 — «وكانت خديجة وزيد صدقا على الإسلام» looks like a misprint (perhaps «وزير صدق»); reading taken: rendered as printed, not to be used in the note
 - 2026-12-15 · ledger · I8.102.02 — the narrator «عبد الله بن عمير» may be a misprint; reading taken: kept as printed
 - 2026-12-15 · ledger · I8.99.04–05 — where al-Zubayr b. Bakkār's words end is unclear; reading taken: the order of her marriages is given as Ibn ʿAbd al-Barr's
+- 2026-12-15 · verify · I8.103.09 — who says «فقال: فذكرت له يوما» is not named; reading taken: "He is also reported to have said", no hearer named
+- 2026-12-15 · verify · I8.99.06 — which view «القول الأخير» that al-Zubayr also relates from some people refers to is open; reading taken: the clause is left out of the note
