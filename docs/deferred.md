@@ -357,3 +357,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · verify · I4.379.43 — "killed on Friday, eighteen nights of Dhū al-Ḥijjah, after the ʿaṣr" may be al-Zubayr b. Bakkār's words or the author's; reading taken: attributed to al-Zubayr b. Bakkār in the disputed-points section, not stated as plain fact
 - 2026-12-15 · fix · I4.379.28 (4:379) — «فيدعوه فيناوله وضوءه»: who hands the ablution water to whom is not marked (ʿUthmān to the one awake, or the one awake to ʿUthmān); reading taken: "he would call him, and he would hand him his water for ablution", pronouns left as in the Arabic
 - 2026-12-15 · fix · I4.379.44 (4:379) — the burial on the night of Saturday in Ḥashsh Kawkab is joined by «و» to al-Zubayr b. Bakkār's Friday-killing report and may continue his words or be the author's; reading taken: attributed to al-Zubayr b. Bakkār's report, ledger kind plain → via
+
+## ʿAlī b. Abī Ṭālib
+- 2026-12-15 · ledger · I4.464.02 — «ابن عبد المطلب» follows «علي بن أبي طالب الهاشمي» directly, with no Abū Ṭālib between; reading taken: the chain written exactly as printed
+- 2026-12-15 · ledger · I4.465.01 — «وقال غيره: …» after Aḥmad's saying on his merits; where the unnamed speaker's words end is not marked; reading taken: unnamed "another said", through the sentence ending «انتشارا»
+- 2026-12-15 · ledger · I4.467.07 — «ولبس ثوبه، ونام مكانه» in the run of Ibn ʿAbbās's report: subjects not named (who put on whose garment, who slept); reading taken: literal "he", no hijrah or ʿAlī named
+- 2026-12-15 · ledger · I4.468.06 — quotation marks of the print close after «ففتح الله عليه», placing the narrative inside the Prophet's words; reading taken: only «ادعوا لي عليا» as his saying
