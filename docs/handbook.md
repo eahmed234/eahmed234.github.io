@@ -40,7 +40,7 @@ Layout (repository root):
 | `docs/site.md` | How the site is built, navigated and searched — read only when working on the site |
 | `ledger/` | Claim ledgers: one file per source chapter or entry, read once and reused (see `ledger/README.md`) — tracked, Quartz-ignored |
 | `build.sh`, `quartz.config.yaml`, `patch-quartz.mjs`, `custom.scss`, `.github/` | Site build |
-| `.obsidian/` | Obsidian config + `obsidian-git` plugin |
+| `.obsidian/` | Obsidian config + `obsidian-git` plugin — git-ignored, each machine has its own |
 
 ## Git workflow
 
@@ -48,8 +48,8 @@ Commits are normally made by the Obsidian **obsidian-git** plugin:
 - Commit message template `vault backup: {{date}}`, format `YYYY-MM-DD HH:mm:ss`.
 - Sync method `merge`, `pullBeforePush` on, auto-intervals disabled (manual trigger inside Obsidian).
 
-When committing from the CLI, follow the same `vault backup: <timestamp>` convention. Expect
-`.obsidian/workspace.json` and `.obsidian/graph.json` as noise in diffs (both are git-ignored).
+When committing from the CLI, follow the same `vault backup: <timestamp>` convention.
+`.obsidian/` is git-ignored since 2026-12-15, so its changes no longer show in diffs.
 
 **Branches — work on `drafts`, publish from `main`.** Every push to `main` deploys the site, and each
 deploy runs a full build. So the vault is checked out on `drafts` (tracking `origin/drafts`), and
