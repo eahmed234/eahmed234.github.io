@@ -363,3 +363,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I4.465.01 — «وقال غيره: …» after Aḥmad's saying on his merits; where the unnamed speaker's words end is not marked; reading taken: unnamed "another said", through the sentence ending «انتشارا»
 - 2026-12-15 · ledger · I4.467.07 — «ولبس ثوبه، ونام مكانه» in the run of Ibn ʿAbbās's report: subjects not named (who put on whose garment, who slept); reading taken: literal "he", no hijrah or ʿAlī named
 - 2026-12-15 · ledger · I4.468.06 — quotation marks of the print close after «ففتح الله عليه», placing the narrative inside the Prophet's words; reading taken: only «ادعوا لي عليا» as his saying
+- 2026-12-15 · fix · S 4:309 (S4.309.11) — ledger has no entry for «ويقال: دفعه إلى أبي بكر الصديق»; reading taken: note adds "it is said that he gave it to Abū Bakr al-Ṣiddīq"
+- 2026-12-15 · fix · S 12:324 — ledger has no entry for Ibn ʿAbbās's «وكان العباس، والفضل وقثم يقلبونه مع علي وكان أسامة بن زيد، وصالح مولاه يصبان الماء، وجعل علي يغسله»; reading taken: note gives it beside ʿIkrimah's report
