@@ -355,3 +355,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿUthmān b. ʿAffān
 - 2026-12-15 · verify · I4.377.09 — the sentence on the two marriages and the nickname runs on from Ibn Isḥāq's quotation with no mark of where his words end; reading taken: stated as fact, footnote says it continues the quotation
 - 2026-12-15 · verify · I4.379.43 — "killed on Friday, eighteen nights of Dhū al-Ḥijjah, after the ʿaṣr" may be al-Zubayr b. Bakkār's words or the author's; reading taken: attributed to al-Zubayr b. Bakkār in the disputed-points section, not stated as plain fact
+- 2026-12-15 · fix · I4.379.28 (4:379) — «فيدعوه فيناوله وضوءه»: who hands the ablution water to whom is not marked (ʿUthmān to the one awake, or the one awake to ʿUthmān); reading taken: "he would call him, and he would hand him his water for ablution", pronouns left as in the Arabic
+- 2026-12-15 · fix · I4.379.44 (4:379) — the burial on the night of Saturday in Ḥashsh Kawkab is joined by «و» to al-Zubayr b. Bakkār's Friday-killing report and may continue his words or be the author's; reading taken: attributed to al-Zubayr b. Bakkār's report, ledger kind plain → via

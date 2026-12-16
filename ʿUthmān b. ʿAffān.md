@@ -66,7 +66,7 @@ When his house was besieged, he adjured the Companions by several things, among 
 
 It has come by many successive lines that the Messenger of Allāh ﷺ gave him the glad tidings of Paradise, counted him among the people of Paradise, and bore witness for him of martyrdom.[^i4.377] Al-Tirmidhī related from Ṭalḥah that the Prophet ﷺ said: "Every prophet has a companion, and my companion in Paradise is ʿUthmān"; al-Tirmidhī said of this report that it is *gharīb*, its chain is not strong, and it is broken (*munqaṭiʿ*).[^i4.378][^i4.378n]
 
-Ibn Masʿūd said, when the pledge was given to ʿUthmān: "We have pledged to the best of us."[^i4.378] ʿAlī said: "ʿUthmān was the one of us who most kept the ties of kinship," and ʿĀʾishah said, when news of his killing reached her: "They killed him, and he was the one of them who most kept the ties of kinship and the most God-fearing of them toward the Lord."[^i4.378] A servant of his reported that he would not wake a sleeper of his household unless he found him awake, in which case he would call him and hand him his water for ablution, and that he used to fast continually.[^i4.378][^i4.379]
+Ibn Masʿūd said, when the pledge was given to ʿUthmān: "We have pledged to the best of us."[^i4.378] ʿAlī said: "ʿUthmān was the one of us who most kept the ties of kinship," and ʿĀʾishah said, when news of his killing reached her: "They killed him, and he was the one of them who most kept the ties of kinship and the most God-fearing of them toward the Lord."[^i4.378] A servant of his reported that he would not wake a sleeper of his household unless he found him awake, in which case he would call him, and he would hand him his water for ablution; and that he used to fast continually.[^i4.378][^i4.379]
 
 He related from the Prophet ﷺ, and from Abū Bakr and ʿUmar. Those who related from him include his children ʿAmr, Abān and Saʿīd, his cousin Marwān b. al-Ḥakam, and, from the Companions, Ibn Masʿūd, Ibn ʿUmar, Ibn ʿAbbās, Ibn al-Zubayr, Zayd b. Thābit, ʿImrān b. Ḥuṣayn and Abū Hurayrah; from the Tābiʿūn, al-Aḥnaf, Saʿīd b. al-Musayyab, Abū Wāʾil, Abū ʿAbd al-Raḥmān al-Sulamī and Muḥammad b. al-Ḥanafiyyah, among others.[^i4.378]
 
@@ -82,7 +82,7 @@ The people of Egypt travelled complaining of Ibn Abī Sarḥ; ʿUthmān dismisse
 
 In the days of the siege he said: "I will not leave the abode of my hijrah and my neighbouring the Messenger of Allāh ﷺ in it."[^s12.359] A group gathered to protect him, and he forbade them to fight, until the attackers climbed over to him from house to house, entered upon him and killed him. That weighed heavily on the people of goodness among the Companions and others, and the door of discord opened.[^i4.379]
 
-He was buried on the night of Saturday between al-Maghrib and al-ʿIshāʾ in Ḥashsh Kawkab, which he had bought and with which he extended [[Jannat al-Baqīʿ]].[^i4.379]
+In the report of al-Zubayr b. Bakkār, which puts the killing on a Friday, he was buried on the night of Saturday between al-Maghrib and al-ʿIshāʾ in Ḥashsh Kawkab, which he had bought and with which he extended [[Jannat al-Baqīʿ]].[^i4.379]
 
 ## Disputed points
 
@@ -98,7 +98,7 @@ He was buried on the night of Saturday between al-Maghrib and al-ʿIshāʾ in �
 [^i4.377]: *al-Iṣābah*, no. 5464 (4:377); the report of the gift from al-Zubayr b. Bakkār, from Muḥammad b. Sallām al-Jumaḥī, from Abū al-Miqdām, freedman of ʿUthmān; the account of his conversion from Ibn Isḥāq; the sayings on his marriages, as continuing Ibn Isḥāq's quotation; ʿAlī's saying from Abū Khaythamah, *Faḍāʾil al-Ṣaḥābah*, by way of al-Ḍaḥḥāk, from al-Nazzāl b. Sabrah.
 [^i4.378]: *al-Iṣābah*, no. 5464 (4:378); al-Tirmidhī's report by way of al-Ḥārith b. ʿAbd al-Raḥmān, from Ṭalḥah; Ibn al-Mubārak's report in *al-Zuhd*, from al-Zubayr b. ʿAbdillāh, from his grandmother.
 [^i4.378n]: *al-Iṣābah*, 4:378 n. 1 (taḥqīq), on al-Tirmidhī's report, no. 3698.
-[^i4.379]: *al-Iṣābah*, no. 5464 (4:379); the choice of ʿUthmān also in al-Bukhārī, in the story of the killing of ʿUmar; the Monday pledge and the Friday killing from al-Zubayr b. Bakkār; the editors note that the passage on the servant (4:378–379) is missing from manuscript A (n. 1, taḥqīq).
+[^i4.379]: *al-Iṣābah*, no. 5464 (4:379); the choice of ʿUthmān also in al-Bukhārī, in the story of the killing of ʿUmar; the Monday pledge, the Friday killing and the burial on the night of Saturday from al-Zubayr b. Bakkār, as continuing his quotation; the editors note that the passage on the servant (4:378–379) is missing from manuscript A (n. 1, taḥqīq).
 [^s2.363]: *Subul al-Hudā*, 2:363.
 [^s2.389]: *Subul al-Hudā*, 2:389, from Ibn Saʿd.
 [^s3.365]: *Subul al-Hudā*, 3:365.
