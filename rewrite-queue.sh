@@ -1,13 +1,16 @@
 #!/usr/bin/env bash
-# Rewrite, verify and blind-audit a list of notes with Claude Code (or GitHub Copilot CLI), one fresh
-# session per step.
+# Rewrite, verify and blind-audit a list of notes with Claude Code (or GitHub Copilot CLI), one session
+# per step, several notes side by side.
 #
 #   ./rewrite-queue.sh                 # reads review/queue.txt — one note name per line, # for comments
 #   MODEL=opus ./rewrite-queue.sh big.txt
 #   QUIET=1 ./rewrite-queue.sh         # one line per step instead of live progress
 #   LIMIT=10 ./rewrite-queue.sh docs/rewrite-order.txt   # the next ten notes of the full list
+#   JOBS=5 ./rewrite-queue.sh list.txt # notes worked on at the same time (default 3; 1 with AGENT=copilot)
+#   JOBS=1 ./rewrite-queue.sh list.txt # one after the other in this folder, with live progress
+#   FIX_RESUME=0 FIX_CHECK=0 ./rewrite-queue.sh list.txt   # always a fresh fix session / no check of the fix
 #   AUDIT_MODEL=opus FIX_MODEL=sonnet ./rewrite-queue.sh  # models for the blind audit and its fix
-#                                      # (per-step: LEDGER_MODEL REWRITE_MODEL VERIFY_MODEL RESTYLE_MODEL AUDIT_MODEL FIX_MODEL)
+#                                      # (per-step: LEDGER_MODEL REWRITE_MODEL VERIFY_MODEL RESTYLE_MODEL AUDIT_MODEL FIX_MODEL CHECK_MODEL)
 #   RESTYLE=0 SAHIHAYN=0 ./rewrite-queue.sh list.txt   # leave out the readability pass / the Ṣaḥīḥayn pass
 #   python3 audit.py --voice > review/restyle.txt && ONLY=restyle-note ./rewrite-queue.sh review/restyle.txt
 #                                      # run one skill only (here: the wording pass) over a list
@@ -27,6 +30,20 @@
 #                                      # the same, to finish the audit backfill
 #   ./rewrite-queue.sh --spend         # this month's spend by billing and by step, and exit
 #
+# Side by side (JOBS > 1). Each note is worked on in a checkout of its own (a git worktree under
+# ~/.local/state/nabiwiki-queue, or QUEUE_WORK), on a branch queue/<id>, by this same script; when it is
+# finished its commits are merged into drafts here, its reports are copied to review/, and the checkout is
+# removed. queue_merge.py merges the files every note touches (done lists, audit log, deferred points,
+# "feeds:" lines). Two notes that would both ledger the same source page never run together. If one note fails, no new note
+# is started, the others finish, and the failed one keeps its checkout: the next run resumes it there. The
+# sessions see only what is committed: uncommitted changes to the skills or tools do not reach them.
+#
+# The fix. The session that verified the note is resumed to fix it: it has the pages and ledgers in front of
+# it, so it costs a fraction of a new one. Only while its prompt cache is warm (5 minutes with an API key, an
+# hour on a subscription), and not for a note verified in parts; otherwise, or if the resumed fix fails,
+# fix-note runs in a fresh session on FIX_MODEL. Then fix_check.py lists what changed, and a short session
+# (check-fix) reads the changed paragraphs and repairs what the fix broke, before anything is committed.
+#
 # Money. Every Claude session adds a row to review/spend.tsv: time, note, step, model, who was billed
 # (api | subscription, read from the session itself), cost in USD, outcome. The cost is Claude Code's own
 # estimate at list prices, not an invoice: keep a margin, and set a spend limit in the Console (or the
@@ -39,6 +56,8 @@
 #                 NOTE_RESERVE (default 4) left; every step runs with --max-budget-usd = the smaller of
 #                 STEP_CAP (default 5) and what is left; with less than STEP_MIN (0.50) left the run stops
 #                 before the step and the next run resumes there. A capped step may overshoot slightly.
+#                 With JOBS > 1 each note's steps may use only their share (1/JOBS) of what is left, so that
+#                 notes running together cannot overspend; near the cap the run therefore stops a little early.
 #
 # The ledger of a long chapter is built one part per session (review/<note>.ledger-state.txt records the
 # page reached), then one session ledgers the Bukhārī and Muslim reports the chapter's pages name
@@ -69,8 +88,10 @@
 # COMMIT_EMAIL if set; only if neither is set does it reuse the last commit's author.
 # Nothing is pushed: push drafts yourself when the batch is done (git push origin drafts).
 set -u -o pipefail
-cd "$(dirname "$0")"
-SPEND=review/spend.tsv                 # one row per Claude session: what it cost and who was billed
+SELF="$(cd "$(dirname "$0")" && pwd)/$(basename "$0")"
+WORKER="${QUEUE_WORKER:-}"             # set by a JOBS run for its own children: the checkout to work in
+cd "${WORKER:-$(dirname "$0")}" || exit 1
+SPEND="${QUEUE_SPEND:-review/spend.tsv}" # one row per Claude session: what it cost and who was billed
 if [ "${1:-}" = --spend ]; then
   [ -s "$SPEND" ] || { echo "No sessions recorded yet (no $SPEND)."; exit 0; }
   echo "Sessions recorded in $(date +%Y-%m) (estimates at API list prices; $SPEND):"
@@ -90,18 +111,25 @@ RESTYLE_MODEL="${RESTYLE_MODEL:-$REWRITE_MODEL}"  # the readability pass after v
 RESTYLE="${RESTYLE:-1}"                # RESTYLE=0: no readability pass
 SAHIHAYN="${SAHIHAYN:-1}"              # SAHIHAYN=0: no pass for the Bukhārī and Muslim reports
 AUDIT_MODEL="${AUDIT_MODEL:-opus}"     # the blind audit: the reading that must catch what the others missed
-FIX_MODEL="${FIX_MODEL:-$AUDIT_MODEL}" # applies the blind report
+FIX_MODEL="${FIX_MODEL:-$AUDIT_MODEL}" # applies the blind report, when the verifier's session cannot be resumed
+CHECK_MODEL="${CHECK_MODEL:-$MODEL}"   # reads what the fix changed
+FIX_RESUME="${FIX_RESUME:-1}"          # FIX_RESUME=0: every fix in a fresh session on FIX_MODEL
+FIX_CHECK="${FIX_CHECK:-1}"            # FIX_CHECK=0: no check-fix session (fix_check.py still runs)
 EFFORT="${EFFORT:-}"                   # EFFORT=medium ./rewrite-queue.sh — passed to claude --effort if set
 AGENT="${AGENT:-claude}"               # claude | copilot
 case "$AGENT" in
   claude) command -v claude > /dev/null || { echo "Claude Code (claude) is not installed — stopping."; exit 1; } ;;
   copilot)
     command -v copilot > /dev/null || { echo "GitHub Copilot CLI (copilot) is not installed — see docs/collaborating.md."; exit 1; }
-    for m in "$LEDGER_MODEL" "$REWRITE_MODEL" "$VERIFY_MODEL" "$RESTYLE_MODEL" "$AUDIT_MODEL" "$FIX_MODEL"; do
+    for m in "$LEDGER_MODEL" "$REWRITE_MODEL" "$VERIFY_MODEL" "$RESTYLE_MODEL" "$AUDIT_MODEL" "$FIX_MODEL" "$CHECK_MODEL"; do
       case "$m" in sonnet|opus|haiku) echo "With AGENT=copilot, give Copilot's full model names, e.g. MODEL=claude-sonnet-4.5, and AUDIT_MODEL too (it defaults to 'opus') — run copilot, then /model, to list them. Stopping."; exit 1 ;; esac
     done ;;
   *) echo "AGENT must be claude or copilot — stopping."; exit 1 ;;
 esac
+JOBS="${JOBS:-$([ "$AGENT" = copilot ] && echo 1 || echo 3)}"   # notes worked on at the same time
+[[ $JOBS =~ ^[1-9][0-9]?$ ]] || { echo "JOBS must be a whole number from 1 to 99, not '$JOBS' — stopping."; exit 1; }
+[ -z "$WORKER" ] || JOBS=1
+SHARE="${QUEUE_SHARE:-1}"              # in a worker: how many notes may be spending at once
 BILLING="${BILLING:-subscription}"     # subscription (the claude.ai login) | api (ANTHROPIC_API_KEY)
 BUDGET="${BUDGET:-}"                   # BUDGET=95: cap in USD on this month's sessions of that billing mode
 NOTE_RESERVE="${NOTE_RESERVE:-4}"      # with BUDGET: no note is started with less than this left
@@ -162,7 +190,9 @@ fi
 echo $$ > "$LOCKDIR/pid"
 trap 'rm -rf "$LOCKDIR"' EXIT
 
-[ "$(git branch --show-current)" = "drafts" ] || { echo "Not on the drafts branch — stopping."; exit 1; }
+if [ -n "$WORKER" ]; then
+  case "$(git branch --show-current)" in queue/*) ;; *) echo "The checkout $WORKER is not on its queue/ branch — stopping."; exit 1 ;; esac
+else [ "$(git branch --show-current)" = "drafts" ]; fi || { echo "Not on the drafts branch — stopping."; exit 1; }
 [ -f "$QUEUE" ] || { echo "No queue file at $QUEUE"; exit 1; }
 
 trim() {   # strip CR, surrounding spaces and a trailing .md
@@ -178,16 +208,19 @@ spent() {   # this month's total for the current billing mode
   awk -F'\t' -v m="$(date +%Y-%m)" -v b="$BILLING" 'NR > 1 && substr($1, 1, 7) == m && $5 == b { s += $6 } END { printf "%.2f", s }' "$SPEND"
 }
 left() { awk -v b="$BUDGET" -v s="$(spent)" 'BEGIN { printf "%.2f", b - s }'; }
+share() { awk -v l="$(left)" -v n="$SHARE" 'BEGIN { printf "%.2f", l / n }'; }   # what one step may draw on
 less() { awk -v a="$1" -v b="$2" 'BEGIN { exit !(a + 0 < b + 0) }'; }   # less <a> <b>
 spent_line() {
   local who="API"; [ "$BILLING" = api ] || who="subscription, at API rates"
   if [ -n "$BUDGET" ]; then echo "spent \$$(spent) of \$$BUDGET this month ($who)"; else echo "spent \$$(spent) this month ($who; no BUDGET set)"; fi
 }
-record_spend() {   # record_spend <note> <step label> <model> <event stream> — add the session's row; print "<billing> <subtype>"
+record_spend() {   # record_spend <note> <step label> <model> <event stream> [<cost before>] — add the session's row; print "<billing> <subtype>"
+  # A resumed session reports the cost of its whole life: <cost before> is what earlier rows already hold.
   [ -s "$SPEND" ] || printf 'timestamp\tnote\tstep\tmodel\tbilling\tcost_usd\toutcome\n' > "$SPEND"
   python3 - "$SPEND" "$(date '+%F %H:%M')" "$@" << 'PY'
 import json, sys
 spend, when, note, label, model, stream = sys.argv[1:7]
+before = float(sys.argv[7]) if len(sys.argv) > 7 else 0.0
 src = res = None
 try:
     for line in open(stream, encoding="utf-8", errors="replace"):
@@ -205,7 +238,7 @@ if res is not None:                                   # a row for every session 
     sub = "_".join(str(res.get("subtype") or "-").split())
     if res.get("is_error") and "budget" not in sub.lower() and "max budget" in str(res.get("result") or "").lower(): sub += "_budget"
     cost = res.get("total_cost_usd")
-    cost = cost if isinstance(cost, (int, float)) else 0
+    cost = max(cost - before, 0) if isinstance(cost, (int, float)) else 0
     outcome = "ok" if sub == "success" and not res.get("is_error") else ("error" if sub == "success" else sub)
     with open(spend, "a", encoding="utf-8") as f:
         f.write("\t".join([when, note, label, model, billing, "{:.4f}".format(cost), outcome]) + "\n")
@@ -213,10 +246,42 @@ print(billing, sub)
 PY
 }
 
+# ── The session that may be resumed for the fix: review/<note>.session holds one line,
+# "<session id> TAB <time it ended> TAB <model> TAB <cache lifetime, s> TAB <its cost so far>".
+remember_session() {   # remember_session <note> <model> <event stream>
+  python3 - "review/$1.session" "$2" "$3" << 'PY'
+import json, os, sys, time
+path, model, stream = sys.argv[1:4]
+res, hour = None, False
+for line in open(stream, encoding="utf-8", errors="replace"):
+    try: ev = json.loads(line)
+    except ValueError: continue
+    if not isinstance(ev, dict): continue
+    if ev.get("type") == "assistant":
+        c = ((ev.get("message") or {}).get("usage") or {}).get("cache_creation") or {}
+        hour = hour or bool(c.get("ephemeral_1h_input_tokens"))
+    elif ev.get("type") == "result": res = ev
+if res is None or res.get("is_error") or not res.get("session_id"):
+    if os.path.exists(path): os.remove(path)
+    sys.exit(0)
+with open(path, "w", encoding="utf-8") as f:
+    f.write("\t".join([res["session_id"], str(int(time.time())), model, "3600" if hour else "300",
+                       "{:.6f}".format(res.get("total_cost_usd") or 0)]) + "\n")
+PY
+}
+warm_session() {   # warm_session <note> — sets R_SID R_MODEL R_COST, or fails: nothing to resume, or its cache has gone cold
+  local at ttl f="review/$1.session"
+  R_SID=""; [ "$AGENT" = claude ] && [ "$FIX_RESUME" != 0 ] && [ -s "$f" ] || return 1
+  IFS=$'\t' read -r R_SID at R_MODEL ttl R_COST < "$f" || return 1
+  [[ $R_SID =~ ^[0-9a-fA-F-]{36}$ && $at =~ ^[0-9]+$ && $ttl =~ ^[0-9]+$ && $R_COST =~ ^[0-9.]+$ ]] || return 1
+  [ $(( $(date +%s) - at )) -lt $(( ttl - 30 )) ]
+}
+
 # Live progress: turn Claude Code's event stream into one short line per action.
-progress() {
+progress() {   # progress [<what a resumed session had cost before>]
   python3 -u -c '
 import json, sys, time
+before = float(sys.argv[1]) if len(sys.argv) > 1 else 0.0
 t0 = time.time()
 def clock(): return time.strftime("%M:%S", time.gmtime(time.time() - t0))
 def short(s, n=110):
@@ -242,12 +307,12 @@ for line in sys.stdin:
         final = (ev.get("result") or final).strip()
         cost = ev.get("total_cost_usd")
         turns = ev.get("num_turns", "?")
-        money = ", ${:.2f} at API rates".format(cost) if isinstance(cost, (int, float)) else ""
+        money = ", ${:.2f} at API rates".format(max(cost - before, 0)) if isinstance(cost, (int, float)) else ""
         print("      {}  finished: {} turns{}{}".format(clock(), turns, money, " — ERROR" if ev.get("is_error") else ""), flush=True)
         if ev.get("is_error"):
             print("      " + short(final, 400), flush=True)
 print("\n" + final + "\n")
-'
+' "$@"
 }
 
 # Every turn re-sends the whole session, so the fixed part matters: with only these four tools and no
@@ -261,15 +326,17 @@ CLAUDE_FLAGS=(--permission-mode acceptEdits --strict-mcp-config
 BLIND_FLAGS=(--disallowedTools "Read(./ledger/**)" "Read(./review/*.packet.md)" "Read(./review/*.verify.md)"
              "Read(./review/*.audit.txt)" "Read(./review/*.sheet.md)" "Read(./review/*.fixes.md)"
              "Read(./review/*.blind.1.md)" "Read(./review/logs/**)" "Read(./docs/deferred.md)"
-             "Read(./review/*.verify.*.md)" "Read(./review/*.fixes.1.md)" "Read(./review/*.sahihayn.md)")
+             "Read(./review/*.verify.*.md)" "Read(./review/*.fixes.1.md)" "Read(./review/*.sahihayn.md)"
+             "Read(./review/*.fixcheck.md)" "Read(./review/*.check.md)")
 PACKET_ARGS=()   # set by a caller for one step: extra arguments for audit.py --packet (--part K/N, --lean)
 STEP_EXTRA=""    # set by a caller for one step: a sentence added to the prompt
+RESUME_SID=""    # set by a caller for one step: the session to resume (with R_MODEL and R_COST)
 
 step() {   # step <skill> <note> [<log label>]
   local log="$LOGS/$2.${3:-$1}.log" prompt="Follow .claude/skills/$1/SKILL.md for the note: $2" model="$MODEL"
-  local extra=() cap=() rem rc seen
+  local extra=() cap=() rem rc seen prior=0
   if [ -n "$BUDGET" ]; then
-    rem=$(left)
+    rem=$(share)
     if less "$rem" "$STEP_MIN"; then   # the state file stays, so the next run resumes at this step
       echo "    budget reached: $(spent_line) — stopping before this step. Run the same command again with more budget to resume here."
       exit 0
@@ -279,12 +346,21 @@ step() {   # step <skill> <note> [<log label>]
   case "$1" in
     ledger) model="$LEDGER_MODEL" ;; rewrite-note) model="$REWRITE_MODEL" ;; verify-note) model="$VERIFY_MODEL" ;;
     audit-note) model="$AUDIT_MODEL" ;; fix-note) model="$FIX_MODEL" ;; restyle-note) model="$RESTYLE_MODEL" ;;
+    check-fix) model="$CHECK_MODEL" ;;
   esac
+  if [ -n "$RESUME_SID" ]; then
+    model="$R_MODEL"; prior="$R_COST"; extra=(--resume "$RESUME_SID")
+    # Its reported total includes what it cost before (record_spend takes that off); --max-budget-usd counts only the new part.
+  fi
   if [ "$1" = audit-note ]; then
     # No packet: it holds the ledgers, and the blind audit is the reading that must not see them.
     rm -f "review/$2.packet.md"
     prompt="$prompt — BLIND: read only the note and the pages its footnotes cite. Do not open ledger/, docs/deferred.md, review/$2.packet.md, or any other file in review/ about this note (verify report, earlier blind report, fixes, logs), and do not run audit.py --packet, --sheet or --note. Write your report to review/$2.blind.md; its first line must be the TALLY line."
     [ "$AGENT" = copilot ] || extra=("${BLIND_FLAGS[@]}")
+  elif [ -n "$RESUME_SID" ]; then
+    prompt="$prompt — you worked on this note earlier in this conversation, so its ledgers, the glossary and the questions file are already in front of you: do not open the packet or the ledgers again unless you need an entry you have not seen. The NOTE has changed since you last read it: read $2.md afresh before anything else. A second reader has now audited it blind. Do not defend what you passed before: where the page bears the finding out, apply it. Leave every paragraph you edit a whole: read it once from start to end, its footnotes included, before you finish."
+  elif [ "$1" = check-fix ]; then
+    prompt="$prompt — read review/$2.fixcheck.md, review/$2.blind.md and review/$2.fixes.md. Write review/$2.check.md; its first line must be the CHECK line."
   # Build the packet now, so the session starts by reading one file instead of searching for things.
   elif python3 audit.py --packet "$2" ${PACKET_ARGS[@]+"${PACKET_ARGS[@]}"} > /dev/null 2>&1; then
     prompt="$prompt — its packet is already at review/$2.packet.md (read it; no need to regenerate it first)."
@@ -318,10 +394,11 @@ step() {   # step <skill> <note> [<log label>]
   # The event stream is kept in every mode (it carries the cost and who was billed); QUIET only hides it.
   claude -p "$prompt" --model "$model" "${CLAUDE_FLAGS[@]}" ${extra[@]+"${extra[@]}"} ${cap[@]+"${cap[@]}"} \
       --output-format stream-json --verbose < /dev/null 2> "$log.err" \
-    | tee "$log.jsonl" | progress | tee "$log" | if [ -n "$QUIET" ]; then cat > /dev/null; else grep -E '^      '; fi
+    | tee "$log.jsonl" | progress "$prior" | tee "$log" | if [ -n "$QUIET" ]; then cat > /dev/null; else grep -E '^      '; fi
   rc="${PIPESTATUS[0]}"
   stray_writes "$log"
-  seen="$(record_spend "$2" "${3:-$1}" "$model" "$log.jsonl")"
+  seen="$(record_spend "$2" "${3:-$1}" "$model" "$log.jsonl" "$prior")"
+  case "${3:-$1}" in verify-note|fix-note|fix-note-2) remember_session "$2" "$model" "$log.jsonl" ;; esac
   case "$seen" in *[Bb]udget*)
     echo "    this step was stopped by its spending cap (--max-budget-usd ${cap[1]:-}) — it counts as a failed step."
     [ "$rc" -ne 0 ] || rc=1 ;;
@@ -351,7 +428,7 @@ commit_step() {   # commit_step <note> <what> [<extra path>…] — commit what 
   [ ! -f "$DEFERRED" ] || git add -- "$DEFERRED" || return 1   # lines the session appended to the deferred log
   [ $# -le 2 ] || git add -- "${@:3}" || return 1
   if git diff --cached --quiet; then echo "    ($2 changed nothing)"; return 0; fi
-  echo "    changed: $(git diff --cached --name-only | sed 's/\.md$//' | paste -sd ',' - | sed 's/,/, /g')"
+  echo "    changed: $(git -c core.quotepath=false diff --cached --name-only | sed 's/\.md$//' | paste -sd ',' - | sed 's/,/, /g')"
   gitc commit -q -m "vault backup: $2 $1" || return 1
 }
 
@@ -432,6 +509,47 @@ if bad:
     print("    the fix changed what it must defer: " + "; ".join(bad)); sys.exit(1)
 PY
 }
+check_fix() {   # check_fix <note> <fix label> — read what the fix changed; repair a broken sentence
+  local n="$1" rp="review/$1.check.md" seen rc before first="" re='^CHECK problems=([0-9]+) repaired=([0-9]+)[[:space:]]*$'
+  seen="$(python3 fix_check.py "$n" --out "review/$n.fixcheck.md")"; rc=$?
+  case "$seen" in CHANGED\ *) ;; *) echo "    fix_check.py failed on $n.md"; return 1 ;; esac
+  case "$seen" in "CHANGED 0 "*) echo "    check of the fix: the note was not changed"; return 0 ;; esac
+  if [ "$FIX_CHECK" != 0 ]; then
+    echo "    checking what the fix changed ($(head -n 1 <<< "$seen" | tr 'A-Z' 'a-z'))"
+    rm -f "$rp"; before="$(git diff HEAD -- ledger "$DEFERRED" | git hash-object --stdin)"
+    step check-fix "$n" "$2.check" || { echo "    the check of the fix failed — see $LOGS/$n.$2.check.log"; return 1; }
+    [ "$(git diff HEAD -- ledger "$DEFERRED" | git hash-object --stdin)" = "$before" ] || { echo "    the check of the fix changed a ledger or $DEFERRED, which it must not do"; return 1; }
+    [ ! -s "$rp" ] || IFS= read -r first < "$rp" || [ -n "$first" ] || true
+    [[ ${first%$'\r'} =~ $re ]] || { echo "    the first line of $rp is not 'CHECK problems=<n> repaired=<n>': $first"; return 1; }
+    echo "    check of the fix: ${BASH_REMATCH[1]} problem(s), ${BASH_REMATCH[2]} repaired"
+    if [ "$(num "${BASH_REMATCH[2]}")" -lt "$(num "${BASH_REMATCH[1]}")" ]; then grep -E '^[0-9]+\. LEFT' "$rp" | sed 's/^/      - /'; return 1; fi
+    seen="$(python3 fix_check.py "$n")"; rc=$?
+  fi
+  [ "$rc" -eq 0 ] || { echo "    the fix left broken footnotes:"; printf '%s\n' "$seen" | sed '1d; s/^/    /'; return 1; }
+}
+fix_once() {   # fix_once <note> <label> — one fix session, its report, the guard and the check
+  local fx="review/$1.fixes.md"
+  rm -f "$fx"
+  step fix-note "$1" "$2" || { echo "    the fix session failed — see $LOGS/$1.$2.log"; return 1; }
+  RESUME_SID=""
+  read_fixes "$fx" && guard_fix "$1" && check_fix "$1" "$2" && guard_fix "$1"
+}
+run_fix() {   # run_fix <note> <label> — resume the session that knows the note, else (or if that fails) a fresh one
+  local paths=("$1.md" ledger)
+  if warm_session "$1"; then
+    echo "    resuming the $R_MODEL session that worked on this note"
+    RESUME_SID="$R_SID"
+    if fix_once "$1" "$2"; then return 0; fi
+    RESUME_SID=""; rm -f "review/$1.session"
+    git ls-files --error-unmatch -- "$DEFERRED" > /dev/null 2>&1 && paths+=("$DEFERRED")
+    if [ -n "$(git status --porcelain -- "${paths[@]}")" ]; then
+      git stash push --include-untracked -m "failed resumed fix: $1 ($(date '+%F %H:%M'))" -- "${paths[@]}" > /dev/null \
+        || { echo "    could not set its edits aside"; return 1; }
+    fi
+    echo "    the resumed fix did not hold: its edits are in git stash; fixing again in a fresh session ($FIX_MODEL)"
+  fi
+  fix_once "$1" "$2"
+}
 snapshot() { git hash-object -- "$1.md"; git status --porcelain -- ledger; }   # snapshot <note>: to see that an audit edited nothing
 set_resume() { printf '%s\t%s\n' "$1" "$2" >> "$RESUME"; }   # set_resume <note> <stage>
 take_resume() {   # take_resume <note> — print the stage an interrupted audit resumes at, and forget it
@@ -493,6 +611,7 @@ verify_note() {   # verify_note <note>
   if [ -s "$pf" ] && [ -s "review/$n.parts.json" ]; then np="$(head -n 1 "$pf")"; np="${np#N }"   # an interrupted run's split stands
   else np="$(python3 audit.py --packet "$n" --parts 2> /dev/null | awk '/^PARTS /{print $2}')"; fi
   case "$np" in ''|*[!0-9]*) np=1 ;; esac
+  rm -f "review/$n.session"        # an older session, or one that would have seen only a part of the note
   if [ "$np" -le 1 ]; then
     rm -f "$pf" "review/$n.parts.json"
     begin verify-note "$n"
@@ -616,7 +735,7 @@ audit_cycle() {
   if [ "$from" != reaudit ] && [ "$from" != fix2 ]; then
     if [ -z "$from" ]; then
       echo "  ── $L_AUDIT blind audit"
-      rm -f "$r" "$r1" "$fx"           # nothing from an earlier run may sit beside the auditor
+      rm -f "$r" "$r1" "$fx" "review/$n.fixcheck.md" "review/$n.check.md"   # nothing from an earlier run may sit beside the auditor
       begin audit-note "$n"; snap="$(snapshot "$n")"
       step audit-note "$n" || { echo "  ✗ blind audit failed — see $LOGS/$n.audit-note.log"; exit 1; }
       [ "$(snapshot "$n")" = "$snap" ] || { echo "  ✗ the blind audit changed the note or a ledger, which it must never do — stopping."; exit 1; }
@@ -632,10 +751,7 @@ audit_cycle() {
     if [ "$from" != after-fix ]; then
       echo "  ── $L_FIX fix"
       begin fix-note "$n"
-      rm -f "$fx"
-      step fix-note "$n" || { echo "  ✗ fix failed — see $LOGS/$n.fix-note.log"; exit 1; }
-      read_fixes "$fx" || { echo "  ✗ fix wrote no valid report — see $LOGS/$n.fix-note.log"; exit 1; }
-      guard_fix "$n" || { echo "  ✗ see $fx and $LOGS/$n.fix-note.log; the edits stay uncommitted — stopping."; exit 1; }
+      run_fix "$n" fix-note || { echo "  ✗ fix failed — see $fx and $LOGS/$n.fix-note.log; its edits stay uncommitted — stopping."; exit 1; }
       echo "    fix: $F_APPLIED applied, $F_REJECTED rejected, $F_DEFERRED deferred"
       outcome=fixed; [ "$M1" -eq 0 ] || outcome="fixed, re-audit"
       log_row "$n" 1 "$c1" "$M1" "$m1" "$F_APPLIED" "$F_REJECTED" "$F_DEFERRED" "$outcome"
@@ -666,10 +782,7 @@ audit_cycle() {
     echo "  ── $L_REAUDIT fix of the re-audit's $T_MINOR minor finding(s)"
     begin fix-note-2 "$n"
     if [ ! -f "$fx1" ] && [ -f "$fx" ]; then mv "$fx" "$fx1"; fi   # keep the first fixes report
-    rm -f "$fx"
-    step fix-note "$n" fix-note-2 || { echo "  ✗ fix failed — see $LOGS/$n.fix-note-2.log"; exit 1; }
-    read_fixes "$fx" || { echo "  ✗ fix wrote no valid report — see $LOGS/$n.fix-note-2.log"; exit 1; }
-    guard_fix "$n" || { echo "  ✗ see $fx and $LOGS/$n.fix-note-2.log; the edits stay uncommitted — stopping."; exit 1; }
+    run_fix "$n" fix-note-2 || { echo "  ✗ fix failed — see $fx and $LOGS/$n.fix-note-2.log; its edits stay uncommitted — stopping."; exit 1; }
     echo "    fix: $F_APPLIED applied, $F_REJECTED rejected, $F_DEFERRED deferred"
     log_row "$n" 2 "$T_CLAIMS" 0 "$T_MINOR" "$F_APPLIED" "$F_REJECTED" "$F_DEFERRED" "passed, fixed"
     commit_step "$n" fix "$AUDITLOG" || { echo "  ✗ commit failed after the fix"; exit 1; }
@@ -678,7 +791,7 @@ audit_cycle() {
 
 recover() {   # tidy up after a run that was interrupted or failed mid-step
   local l st head nt stage=""
-  for l in .git/index.lock .git/HEAD.lock; do
+  for l in "$(git rev-parse --git-path index.lock)" "$(git rev-parse --git-path HEAD.lock)"; do
     if [ -e "$l" ] && ! pgrep -x git > /dev/null 2>&1; then
       rm -f "$l" && echo "Removed a stale $l left by an interrupted run."
     fi
@@ -771,7 +884,7 @@ while IFS= read -r line || [ -n "$line" ]; do
   if grep -qxF -- "$n" "$DONE"; then :; elif is_held "$n"; then held=$((held + 1)); else todo=$((todo + 1)); fi
 done < "$QUEUE"
 echo "Queue: $QUEUE — $total notes, $((total - todo - held)) already done, $held held, $todo to do. Agent: $AGENT."
-echo "Models: ledger $LEDGER_MODEL, rewrite $REWRITE_MODEL, verify $VERIFY_MODEL, restyle $RESTYLE_MODEL, blind audit $AUDIT_MODEL, fix $FIX_MODEL."
+echo "Models: ledger $LEDGER_MODEL, rewrite $REWRITE_MODEL, verify $VERIFY_MODEL, restyle $RESTYLE_MODEL, blind audit $AUDIT_MODEL, fix $([ "$FIX_RESUME" != 0 ] && [ "$AGENT" = claude ] && echo "by the resumed verify session, else ")$FIX_MODEL, check of the fix $([ "$FIX_CHECK" != 0 ] && echo "$CHECK_MODEL" || echo off)."
 echo "Commits as: $GIT_NAME <$GIT_EMAIL>"
 if [ "$AGENT" = claude ]; then
   if [ "$BILLING" = api ]; then echo "Billing: API key (ANTHROPIC_API_KEY) — $(spent_line)."
@@ -782,9 +895,165 @@ if [ "$AGENT" = claude ]; then
 fi
 if [ "$ONLY" = audit-note ]; then echo "Each note: blind audit → fix (if it found anything) → re-audit (if it found a major error) → checks. (Done-list: $DONE)"
 elif [ -n "$ONLY" ]; then echo "Each note: $ONLY only, then checks. (Done-list: $DONE)"
-else echo "Each note: ledger (only if its own is missing) (in parts if the chapter is long; then its Ṣaḥīḥayn reports) → rewrite → verify (in parts if the note is long) → restyle (if its prose is heavy) → blind audit → fix → re-audit → fix of its minors (fresh session each, the last three only if needed) → checks."; fi
+else echo "Each note: ledger (only if its own is missing) (in parts if the chapter is long; then its Ṣaḥīḥayn reports) → rewrite → verify (in parts if the note is long) → restyle (if its prose is heavy) → blind audit → fix, with a check of what it changed → re-audit → fix of its minors (the last three only if needed) → checks."; fi
 [ "$held" -eq 0 ] || echo "Held notes are skipped until their line is deleted from $HELD."
-[ -n "$QUIET" ] || echo "Lines below are the session's actions as they happen; full reports go to $LOGS/."
+[ -n "$QUIET" ] || [ "$JOBS" -gt 1 ] || echo "Lines below are the session's actions as they happen; full reports go to $LOGS/."
+
+# ── Side by side: each note in its own checkout, by a child run of this script (see the top of the file).
+WORK="${QUEUE_WORK:-${XDG_STATE_HOME:-$HOME/.local/state}/nabiwiki-queue}/$(printf '%s' "$PWD" | git hash-object --stdin | cut -c1-8)"
+work_id() { printf '%s' "$1" | git hash-object --stdin | cut -c1-12; }
+pages_of() {   # pages_of <note> — "S2:160 S2:161 …": the source pages it would have to ledger itself, from its packet
+  python3 audit.py --packet "$1" > /dev/null 2>&1 || return 0
+  python3 - "review/$1.packet.md" << 'PY'
+import re, sys
+t = open(sys.argv[1], encoding="utf-8").read()
+out = []
+for part in re.split(r"(?m)^(?=━+ )", t):
+    if part.lstrip("━ ").startswith("Source pages not yet ledgered"):
+        out += [(b, v, p, p) for b, v, p in re.findall(r"(?m)^═+ (.+?) (\d+):(\d+) ═+", part)]
+    elif part.lstrip("━ ").startswith("Long chapters"):
+        out += re.findall(r"(?m)^- (.+?) (\d+):(\d+)[–-](\d+) \(", part)
+print(" ".join(dict.fromkeys(f"{b.split()[0]}{v}:{n}" for b, v, p, q in out for n in range(int(p), int(q) + 1))))
+PY
+}
+overlap() { [ -n "$1" ] && [ -n "$2" ] && [ -n "$(printf '%s\n' $1 $2 | sort | uniq -d | head -n 1)" ]; }   # overlap <pages> <pages>
+make_checkout() {   # make_checkout <note> <dir> <branch> — a new one, with the note's scratch state so far
+  local n="$1" dir="$2" f
+  mkdir -p "$WORK"; git worktree prune
+  if git show-ref --verify -q "refs/heads/$3"; then git worktree add -q "$dir" "$3"; else git worktree add -q -b "$3" "$dir" drafts; fi || return 1
+  mkdir -p "$dir/review/logs"
+  for f in "review/$n".*; do [ ! -f "$f" ] || cp -p "$f" "$dir/review/"; done
+  for f in rewritten.txt verified.txt restyled.txt; do
+    if [ -f "review/$f" ] && grep -qxF -- "$n" "review/$f"; then printf '%s\n' "$n" >> "$dir/review/$f"; fi
+  done
+  rm -f "$dir/review/$n.session"     # a session belongs to the folder it ran in
+  [ ! -f "$RESUME" ] || awk -F'\t' -v n="$n" '$1 == n' "$RESUME" > "$dir/$RESUME"
+  # The index of the books takes a while to build and is keyed to their file times: hand both over.
+  if [ -f sources/.index_cache.json ]; then
+    for f in sources/*.epub; do [ ! -f "$dir/$f" ] || touch -r "$f" "$dir/$f"; done
+    cp -p sources/.index_cache.json "$dir/sources/"
+  fi
+}
+merge_note() {   # merge_note <note> <dir> <branch> — bring a finished note into drafts and remove its checkout
+  local n="$1" dir="$2" f
+  printf 'docs/*.txt merge=nabiqueue\ndocs/*.tsv merge=nabiqueue\ndocs/*.md merge=nabiqueue\nledger/*.md merge=nabiqueue\n' > "$WORK/attributes"
+  if ! gitc -c core.attributesFile="$WORK/attributes" -c merge.nabiqueue.driver='python3 queue_merge.py %O %A %B %P' \
+       merge -q --no-edit -m "vault backup: merge $n" "$3" > "$WORK/merge.out" 2>&1; then
+    sed 's/^/    /' "$WORK/merge.out" | head -n 8
+    git merge --abort 2> /dev/null
+    return 1
+  fi
+  for f in "$dir/review/$n".*; do [ ! -f "$f" ] || cp -p "$f" review/; done
+  for f in "$dir/review/logs/$n".*; do [ ! -f "$f" ] || cp -p "$f" "$LOGS/"; done
+  if git worktree remove "$dir" 2> /dev/null; then git branch -q -d "$3"; rm -f "$dir.txt" "$dir.out" "$dir.rc"; else echo "    (could not remove its checkout, which holds files of its own: $dir)"; fi
+}
+say_new() {   # say_new <slot> — print what the slot's run has reported since the last look
+  local out="${S_DIR[$1]}.out" now
+  now=$(wc -l < "$out" 2> /dev/null | tr -d ' '); [ "${now:-0}" -gt "${S_SEEN[$1]}" ] || return 0
+  sed -n "$(( S_SEEN[$1] + 1 )),${now}p" "$out" | { grep -E '^  ' || true; } | { grep -vE '^      ' || true; } | sed "s|^|[${S_NOTE[$1]//|/ }] |"
+  S_SEEN[$1]=$now
+}
+stop_all() {   # every child has a process group of its own, so this reaches its Claude session too
+  local k
+  trap '' INT TERM
+  for k in "${!S_PID[@]}"; do [ -z "${S_NOTE[$k]}" ] || kill -TERM -- "-${S_PID[$k]}" 2> /dev/null; done
+  wait
+  echo; echo "Interrupted. Run the same command again: notes that were under way resume in their own checkouts ($WORK)."
+  exit 130
+}
+run_side_by_side() {
+  local pending=() line n k id dir src="" busy=0 started=0 merged=0 nheld=0 failed=0 stop="" rc pick i waiting t0
+  S_NOTE=(); S_PID=(); S_DIR=(); S_SEEN=(); S_SRC=(); S_AT=()
+  while IFS= read -r line || [ -n "$line" ]; do
+    n="$(trim "$line")"; case "$n" in ""|\#*) continue ;; esac
+    grep -qxF -- "$n" "$DONE" && continue
+    is_held "$n" && continue
+    pending+=("$n")
+  done < "$QUEUE"
+  for ((k = 0; k < JOBS; k++)); do S_NOTE[$k]=""; S_PID[$k]=""; done
+  if [ -n "$(git status --porcelain -- .claude/skills CLAUDE.md audit.py link_notes.py link_names.json fix_check.py ledger docs)" ]; then
+    echo "Note: skills, tools, ledgers or docs have uncommitted changes here; the sessions work from the last commit and will not see them."
+  fi
+  echo "Up to $JOBS notes at a time, each in its own checkout under $WORK. Full output: the .out file beside it."
+  t0=$(date +%s); trap stop_all INT TERM
+  while :; do
+    # Start what there is room for.
+    waiting=""
+    while [ -z "$stop" ] && [ "$busy" -lt "$JOBS" ] && [ ${#pending[@]} -gt 0 ]; do
+      if [ "$LIMIT" -gt 0 ] && [ "$started" -ge "$LIMIT" ]; then stop="Reached LIMIT=$LIMIT."; break; fi
+      if [ -n "$BUDGET" ] && less "$(left)" "$(awk -v r="$NOTE_RESERVE" -v b="$busy" 'BEGIN { print r * (b + 1) }')"; then
+        [ "$busy" -gt 0 ] || stop="Budget: $(spent_line) — less than \$$NOTE_RESERVE left, so no further note is started."
+        waiting=1; break                 # with notes running: look again when one has finished
+      fi
+      pick=-1
+      for i in "${!pending[@]}"; do
+        [ -n "$ONLY" ] || src="$(pages_of "${pending[$i]}")"; pick=$i
+        for k in "${!S_NOTE[@]}"; do if [ -n "${S_NOTE[$k]}" ] && overlap "$src" "${S_SRC[$k]}"; then pick=-1; fi; done
+        [ "$pick" -lt 0 ] || break
+      done
+      [ "$pick" -ge 0 ] || break         # every note left shares source pages with a running one
+      n="${pending[$pick]}"; unset "pending[$pick]"; pending=(${pending[@]+"${pending[@]}"})
+      [ -f "$n.md" ] || { stop="No such note: '$n'. (Names are the file names without .md.)"; failed=$((failed + 1)); break; }
+      [ -z "$(git status --porcelain -- "$n.md")" ] || { stop="$n.md has uncommitted changes here: commit or undo them first."; failed=$((failed + 1)); break; }
+      for ((k = 0; k < JOBS; k++)); do [ -n "${S_NOTE[$k]}" ] || break; done
+      id="$(work_id "$n")"; dir="$WORK/$id"
+      if [ -e "$dir/.git" ]; then echo "[$n] resuming in its checkout   $(date '+%H:%M')"
+      else
+        make_checkout "$n" "$dir" "queue/$id" || { stop="Could not make a checkout for $n in $dir."; failed=$((failed + 1)); break; }
+        echo "[$n] started   $(date '+%H:%M')"
+      fi
+      printf '%s\n' "$n" > "$dir.txt"; rm -f "$dir.rc"; : > "$dir.out"
+      set -m                             # a process group for each child, so that it can be stopped whole
+      ( QUEUE_WORKER="$dir" QUEUE_SPEND="$PWD/$SPEND" QUEUE_SHARE="$JOBS" JOBS=1 LIMIT=0 bash "$SELF" "$dir.txt" > "$dir.out" 2>&1 < /dev/null
+        echo $? > "$dir.rc.tmp"; mv "$dir.rc.tmp" "$dir.rc" ) &
+      S_PID[$k]=$!; set +m
+      S_NOTE[$k]="$n"; S_DIR[$k]="$dir"; S_SEEN[$k]=0; S_SRC[$k]="$src"; S_AT[$k]=$(date +%s)
+      busy=$((busy + 1)); started=$((started + 1))
+    done
+    [ "$busy" -gt 0 ] || break
+    sleep "${QUEUE_POLL:-2}"
+    for ((k = 0; k < JOBS; k++)); do
+      n="${S_NOTE[$k]}"; [ -n "$n" ] || continue
+      dir="${S_DIR[$k]}"; say_new "$k"
+      if [ -f "$dir.rc" ]; then rc="$(cat "$dir.rc")"
+      elif kill -0 "${S_PID[$k]}" 2> /dev/null; then continue
+      else sleep 1; rc="$(cat "$dir.rc" 2> /dev/null || echo 137)"; fi
+      say_new "$k"; S_NOTE[$k]=""; busy=$((busy - 1))
+      if [ "$rc" -ne 0 ]; then
+        failed=$((failed + 1)); stop="${stop:-$n failed, so no further note is started.}"
+        echo "[$n] ✗ stopped (exit $rc). Its checkout is kept, and the next run resumes it there: $dir"
+        tail -n 4 "$dir.out" | sed 's/^/    /'
+      elif ! grep -qxF -- "$n" "$dir/$DONE" && ! awk -F'\t' -v n="$n" '$1 == n { f = 1 } END { exit !f }' "$dir/$HELD" 2> /dev/null; then
+        stop="${stop:-$n stopped before it was finished (the budget); the next run resumes it.}"
+      elif ! merge_note "$n" "$dir" "queue/$(work_id "$n")"; then
+        failed=$((failed + 1)); stop="${stop:-$n could not be merged.}"
+        echo "[$n] ✗ finished, but its commits could not be merged into drafts. They are safe on the branch queue/$(work_id "$n"); run again to retry, or merge it by hand."
+      else
+        ! is_held "$n" || nheld=$((nheld + 1))
+        merged=$((merged + 1))
+        echo "[$n] merged into drafts, $(( ($(date +%s) - S_AT[k]) / 60 )) min   $(date '+%H:%M')"
+        if ! { python3 audit.py --no-content && python3 audit.py --ledger; } > /dev/null; then
+          failed=$((failed + 1)); stop="The checks fail in drafts after merging $n: run python3 audit.py --no-content and --ledger."
+          echo "[$n] ✗ $stop"
+        fi
+      fi
+    done
+  done
+  trap - INT TERM
+  echo
+  [ -z "$stop" ] || echo "$stop"
+  echo "Queue finished: $merged notes merged in $(( ($(date +%s) - t0) / 60 )) min ($nheld held — see $HELD; $failed failed). Reports: review/<note>.verify.md, .blind.md, .fixes.md, .check.md. Nothing pushed — run: git push origin drafts"
+  if [ "$BILLING" = api ] || [ -n "$BUDGET" ]; then echo "$(spent_line) — details: ./rewrite-queue.sh --spend"; fi
+  [ "$failed" -eq 0 ]
+}
+if [ "$JOBS" -gt 1 ]; then
+  [ -s "$SPEND" ] || printf 'timestamp\tnote\tstep\tmodel\tbilling\tcost_usd\toutcome\n' > "$SPEND"
+  run_side_by_side; exit $?
+elif [ -z "$WORKER" ] && [ -d "$WORK" ]; then
+  for f in "$WORK"/*/; do
+    [ ! -e "$f.git" ] || echo "Note: an unfinished note has its own checkout: $(cat "${f%/}.txt" 2> /dev/null). Run with JOBS=2 or more to resume it there; this run would start it afresh."
+  done
+fi
 
 i=0; nheld=0; started=$(date +%s)
 while IFS= read -r line || [ -n "$line" ]; do
@@ -793,7 +1062,7 @@ while IFS= read -r line || [ -n "$line" ]; do
   grep -qxF -- "$note" "$DONE" && continue
   is_held "$note" && continue
   if [ "$LIMIT" -gt 0 ] && [ "$i" -ge "$LIMIT" ]; then echo; echo "Reached LIMIT=$LIMIT — stopping here."; break; fi
-  if [ -n "$BUDGET" ] && less "$(left)" "$NOTE_RESERVE"; then
+  if [ -z "$WORKER" ] && [ -n "$BUDGET" ] && less "$(left)" "$NOTE_RESERVE"; then
     echo; echo "Budget: $(spent_line) — less than \$$NOTE_RESERVE left, so no further note is started."; break
   fi
   i=$((i + 1))

@@ -68,6 +68,8 @@ git push origin drafts                                            # 3. hand them
 
 - `docs/rewrite-order.txt` is the full list, in order of exposure (notes linked from `Start Here.md` first,
   then the most-flagged, then people); finished notes are skipped, so it never needs editing.
+- With Copilot the notes run one after the other (`JOBS=1`); `JOBS=3` works on three at once, each in its own
+  checkout, if your Copilot plan allows it (`docs/handbook.md`, "Notes side by side, and the fix").
 - `LIMIT=10` stops after ten notes. Leave it out to run until the list ends or something fails.
 - Each note runs: ledger (only if its chapter has none; in parts for a long chapter, then the Bukhārī and
   Muslim reports it names) → rewrite → verify (in parts for a long note) → restyle (only if its prose is

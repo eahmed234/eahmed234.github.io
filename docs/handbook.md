@@ -65,9 +65,10 @@ pushes from Obsidian go there without deploying. The user publishes when ready, 
 - The procedures are the skills in `.claude/skills/`: `ledger` (read a chapter once into `ledger/`),
   `rewrite-note` (write a note from ledgers), `verify-note` (second reader; fixes what it finds),
   `audit-note` (blind third reader: the note against its pages, without the ledgers; reports only),
-  `fix-note` (applies the blind report, re-checking each finding on the page) and `restyle-note`
-  (wording-only pass on a rewritten note). `rewrite-queue.sh` runs them over a list of notes, one fresh
-  session per step: ledger if missing → rewrite → verify → blind audit → fix → re-audit → fix of the re-audit's minor findings → checks.
+  `fix-note` (applies the blind report, re-checking each finding on the page), `check-fix` (reads only what
+  the fix changed and repairs a sentence it broke) and `restyle-note`
+  (wording-only pass on a rewritten note). `rewrite-queue.sh` runs them over a list of notes, several
+  side by side, one session per step: ledger if missing → rewrite → verify → blind audit → fix and a check of it → re-audit → fix of the re-audit's minor findings → checks.
   Four things keep large notes cheap and sound (added 2026-12-08 after an audit of six large notes):
   a long chapter's ledger is built **one part per session** (`review/<note>.ledger-state.txt` records the
   page reached); one further session ledgers the **Bukhārī and Muslim reports** whose numbers the
@@ -100,6 +101,32 @@ already settles: the auditor cannot see the rulings.
 same standard. `docs/queue-done.audit-note.txt` lists the notes that passed the machine audit and
 `docs/audit-log.tsv` every audit; neither changes a tag.
 
+### Notes side by side, and the fix
+
+Added after a comparison on 2026-12-15 (five notes by subagents against the script's last four): parallel work
+was about three times faster; dropping the verify step raised the errors the blind audit found from 2.3 to
+3.8 per 100 claims, so it stays; a Sonnet blind audit missed the one major error Opus found, so Opus stays.
+
+- **`JOBS`** (default 3; 1 with Copilot) is how many notes are worked on at once. Each has its own checkout (a
+  git worktree under `~/.local/state/nabiwiki-queue`, or `QUEUE_WORK`) on a branch `queue/<id>`, and is merged
+  into `drafts` when it is finished or held. `queue_merge.py` merges the files every note touches: the done
+  lists, the audit log, `docs/deferred.md`, and the `feeds:` lines of shared ledgers. Two notes that would
+  both ledger the same source page wait for each other. `JOBS=1` works in the vault folder, as before.
+- **Commit first.** A checkout holds only what is committed, so uncommitted changes to the skills, tools or
+  ledgers do not reach the sessions, and a note with uncommitted changes is not started. You can go on
+  editing other notes meanwhile.
+- **When a note fails** no new one is started, the others finish, and its checkout is kept: run the same
+  command again and it resumes there. If finished work cannot be merged (someone edited the same lines), it
+  stays on its branch; run again to retry, or `git merge queue/<id>` and settle the conflict by hand.
+- **The fix resumes the session that verified the note**, which already has its ledgers and pages, for a
+  fraction of the price. Only while that session's prompt cache is warm (5 minutes with an API key, an hour
+  on a subscription) and not for a note verified in parts; otherwise, or if the resumed fix does not hold, a
+  fresh session on `FIX_MODEL` does it. `FIX_RESUME=0` always takes the fresh session.
+- **Every fix is checked before it is committed.** `fix_check.py` lists the changed paragraphs and signs of a
+  broken splice (a capital after a comma, a lost or undefined footnote, unbalanced quotes); `check-fix`
+  (`CHECK_MODEL`, Sonnet, about $0.14) reads them and repairs what broke, in `review/<note>.check.md`.
+  `FIX_CHECK=0` leaves out the session, not the script.
+
 ### Billing and the spend cap
 
 Every Claude Code session the queue runs adds a row to `review/spend.tsv` (scratch, not in git): time, note,
@@ -122,6 +149,8 @@ BILLING=api BUDGET=95 ONLY=audit-note ./rewrite-queue.sh docs/queue-done.txt    
   `--max-budget-usd` set to `STEP_CAP` (default 5) or to what is left, if less; a step stopped that way
   (result subtype `error_max_budget_usd`) is an ordinary failed step and may overshoot slightly. With less
   than 0.50 left in the middle of a note the run stops before the step, and the next run resumes there.
+  With `JOBS` above 1 a step may draw only on its share (1/`JOBS`) of what is left, so notes running together
+  cannot overspend the cap; near the end the run therefore stops a little early (finish with `JOBS=2`).
 - Under the subscription login the figure is the API-rate estimate of every session, including what the
   plan's included usage covers, so the cap is conservative.
 - The cost is Claude Code's own estimate at list prices, not an invoice. Keep a margin below what you
