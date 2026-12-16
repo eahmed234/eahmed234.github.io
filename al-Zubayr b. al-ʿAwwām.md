@@ -14,90 +14,125 @@ tags:
   - badri
   - asad
   - unverified
-birth: ~28 BH (594 CE, Makkah)
-death: 10 Jumādā al-Ūlā 36 AH (656 CE, martyred at Wādī al-Sibāʿ, aged 64)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 40, 52, 205, 308, 380; vol. 5, pp. 126, 202, 208; vol. 11, pp. 312–315); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 2, pp. 457–460, no. 2796)"
+kunya: Abū ʿAbdillāh
+epithet: Ḥawārī Rasūlillāh (the ḥawārī of the Messenger of Allāh ﷺ)
+nisbah: al-Qurashī al-Asadī
+father: al-ʿAwwām b. Khuwaylid
+mother: "[[Ṣafiyyah bint ʿAbd al-Muṭṭalib]]"
+lineage: al-Zubayr b. al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy b. Kilāb
+tribe: "[[Quraysh]]"
+clan: "[[Banū Asad]]"
+death: Jumādā al-Ūlā 36 AH, aged sixty-six or sixty-seven
+death_place: Wādī al-Sibāʿ
+relation: Son of the Prophet's ﷺ paternal aunt
+role:
+  - Ḥawārī of the Messenger of Allāh ﷺ
+  - One of the Ten promised paradise
+  - One of the six of the shūrā
+battles:
+  - "[[Ghazwat Badr al-Kubrā]]"
+  - "[[Banū Qurayẓah]]"
+  - "[[Ghazwat Badr al-Mawʿid]]"
+  - "[[Ghazwat Khaybar]]"
+  - "[[Ghazwat Ḥunayn]]"
+  - "[[Ghazwat Tabūk]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 2, pp. 457–461, no. 2796); [[Subul al-Hudā war-Rashād]] (vol. 2, pp. 363, 368, 392, 399; vol. 3, pp. 363, 365, 368; vol. 4, p. 337; vol. 5, pp. 122, 132, 149, 334, 443, 477; vol. 12, p. 311)"
 ---
 
-# al-Zubayr b. al-ʿAwwām (الزبير بن العوام الأسدي) ﵁
-*Abū ʿAbdillāh al-Asadī al-Qurashī — Ḥawārī Rasūlillāh (The Disciple of the Messenger of Allāh ﷺ), Knight of Islam*
+# al-Zubayr b. al-ʿAwwām (الزبير بن العوام)
 
-## 1. Lineage, Sacred Kinship & Physical Description
-### Patrilineal Descent & Clan Ties
-He is **al-Zubayr b. al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy b. Kilāb al-Qurashī al-Asadī** (kunyas: **Abū ʿAbdillāh** and **Abū al-Ṭāhir**; title: **Ḥawārī Rasūlillāh**) (*al-Iṣābah*, 2:457; *Subul al-Hudā*, 11:237, 312).
+*The ḥawārī of the Messenger of Allāh ﷺ*
 
-His lineage converges with the Messenger of Allāh ﷺ at **Quṣayy b. Kilāb** in the fifth generation (*al-Iṣābah*, 2:457). As a member of **Banū Asad b. ʿAbd al-ʿUzzā**, he was the paternal nephew of the Mother of the Believers **[[Khadījah bint Khuwaylid]]** ﵂ (*Subul al-Hudā*, 11:312).
+**al-Zubayr b. al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy b. Kilāb al-Qurashī al-Asadī**, Abū ʿAbdillāh, was the *ḥawārī* of the Messenger of Allāh ﷺ and the son of his paternal aunt.[^i2.457] His mother was [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah bint ʿAbd al-Muṭṭalib]] ﵂.[^i2.457] He was one of the ten to whom paradise was witnessed and one of the six of the shūrā.[^i2.457] He was killed on the day of the Camel in Jumādā al-Ūlā of 36 AH.[^i2.460]
 
-### Maternal Lineage & Prophetic Blood
-- **Mother**: **[[Ṣafiyyah bint ʿAbd al-Muṭṭalib]]** ﵂, paternal aunt of the Messenger of Allāh ﷺ and full sister of the Lion of Allāh **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** ﵁ (*al-Iṣābah*, 2:457; *Subul al-Hudā*, 11:312).
-- **Sacred Kinship**: Al-Zubayr was thus the direct first cousin of the Messenger of Allāh ﷺ on his mother’s side, while also being the nephew of the Prophet's first wife Khadījah. His mother initially kunya'd him Abū al-Ṭāhir after her brother al-Zubayr b. ʿAbd al-Muṭṭalib, but he later took the kunya Abū ʿAbdillāh after his eldest son (*al-Iṣābah*, 2:457).
+## Name and early life
 
-### Childhood & Early Endurance
-Following the early death of his father al-ʿAwwām, al-Zubayr was raised by his mother Ṣafiyyah. She disciplined him sternly, explaining in verse that she hardened him so that he would become wise, route enemy armies, and return victorious with war spoils (*al-Iṣābah*, 2:458). 
+His mother used to call him Abū al-Ṭāhir, the kunyah of her brother [[al-Zubayr b. ʿAbd al-Muṭṭalib]]; he himself took the kunyah from his son ʿAbdullāh, and it prevailed.[^i2.457]
 
-Embracing Islam at twelve (or eight) years of age through **[[Abū Bakr al-Ṣiddīq]]** ﵁, he was subjected to brutal torture by his uncle Nawfal b. Khuwaylid, who wrapped him in a coarse palm mat (*ḥaṣīr*) and suspended him over a smoking fire to suffocate him into apostasy; the youth steadfastly proclaimed: *"I will never return to disbelief!"* (*al-Iṣābah*, 2:457).
+He became Muslim when he was twelve years old; it is also said, eight.[^i2.457] His uncle used to hang him in a mat and smoke him so that he would return to disbelief, and he would answer: "I will never disbelieve."[^i2.457]
 
-### Physical Appearance & Battle Scars
-- **Stature**: Exceptionally tall; when mounted on a horse or camel, his long legs nearly brushed the ground (*ṭawīlan takhuṭṭu riglāhu al-arḍ idhā rakib*) (*al-Iṣābah*, 2:458).
-- **Features**: Lean, light-bearded, brown-complexioned (*ādam*), possessing immense athletic agility and martial endurance (*al-Iṣābah*, 2:458).
-- **Combat Scars**: His son ʿUrwah recorded: *"My father bore three deep sword clefts across his torso into which I could insert my fingers: two sustained at Badr and one sustained at the Battle of the Yarmūk"* (*al-Iṣābah*, 2:459).
+When al-ʿAwwām died, Nawfal b. Khuwaylid had charge of his nephew al-Zubayr. Ṣafiyyah beat the boy and was harsh with him, and Nawfal reproached her, saying that a child is not beaten like this and that she beat him as one who hates. She answered in rajaz verse that whoever said she hated him had lied, that she beat him only so that he would be sensible, and that he would rout the army and bring back the spoils; and Nawfal came forward and asked [[Banū Hāshim]] whether they would not restrain her from him.[^i2.458] Another report has the boy fighting a man in [[Makkah al-Mukarramah|Makkah]] and breaking his hand; when the man was carried past Ṣafiyyah and she asked about him and was told, she said: "How did you find Zubar? Cheese and dates? Or a brisk hawk?"[^i2.458][^i2.459]
 
----
+He was tall, so that his feet drew lines on the ground when he rode.[^i2.458]
 
-## 2. Marriages, Kinship Networks & Progeny
-Al-Zubayr formed deep marital alliances linking his house to the caliphal families and the prominent tribes of Arabia:
+## In Makkah and the emigrations
 
-1. **[[Asmāʾ bint Abī Bakr]]** ﵂ (*Dhāt al-Niṭāqayn*):
-   - Eldest daughter of Caliph **[[Abū Bakr al-Ṣiddīq]]** ﵁ and sister of **[[ʿĀʾishah bint Abī Bakr]]** ﵂. She migrated while heavily pregnant and gave birth in Qubāʾ to the first child born to the Muhājirūn in Medina: **[[ʿAbdullāh b. al-Zubayr]]** ﵄ (*al-Iṣābah*, 2:458).
-   - **Children**: Bore him **ʿAbdullāh**, the eminent jurist and chronicler **ʿUrwah b. al-Zubayr**, **al-Mundhir**, **ʿĀṣim**, **al-Muhājir**, **Khadījah**, **Umm al-Ḥasan**, and **ʿĀʾishah**.
-2. **Umm Kulthūm bint ʿUqbah b. Abī Muʿayṭ**:
-   - Noblewoman of Banū Umayyah (maternal half-sister of Caliph ʿUthmān); bore him **Zaynab**.
-3. **al-Ḥalāl (Umm Khālid) bint Khālid b. Saʿīd b. al-ʿĀṣ**:
-   - Born during the migration in Abyssinia, fluent in the Abyssinian tongue; bore him **Khālid** and **ʿAmr**.
-4. **al-Rabāb bint Unayf b. ʿUbayd al-Kalbiyyah**:
-   - From Banū Kalb; bore him **Muṣʿab b. al-Zubayr** (the famed governor of Iraq), **Ḥamzah**, and **Ramlah**.
-5. **ʿĀtikah bint Zayd b. ʿAmr b. Nufayl** ﵂:
-   - Cousin of ʿUmar and sister of Saʿīd b. Zayd; bore him **Iyāḍ**.
-6. **Tumāḍir bint al-Aṣbagh al-Kalbiyyah**:
-   - Formerly wife of ʿAbd al-Raḥmān b. ʿAwf ﵁.
+He is said to have been the first man to draw his sword for Allāh: the Devil blew a blast and said that the Messenger of Allāh ﷺ had been seized, and al-Zubayr came on, cleaving through the people with his sword, while the Prophet ﷺ was in the upper part of Makkah.[^i2.459] In another report, when it was said that the Messenger of Allāh ﷺ had been killed, al-Zubayr went out stripped, with the sword drawn.[^i2.459]
 
-### The Universal Trustee of the Ṣaḥābah
-Al-Zubayr possessed massive commercial wealth, receiving tributary income from one thousand retainers, yet he gave it all in open charity (*al-Iṣābah*, 2:460). Because of his unimpeachable trustworthiness, foremost Companions designated al-Zubayr as the sole executor (*waṣī*) of their estates and guardian of their orphan children, including **[[ʿUthmān b. ʿAffān]]**, **[[ʿAbd al-Raḥmān b. ʿAwf]]**, **[[ʿAbdullāh b. Masʿūd]]**, **[[al-Miqdād b. ʿAmr]]**, and Abū al-ʿĀṣ b. al-Rabīʿ (*al-Iṣābah*, 2:460). Caliph ʿUmar declared: *"Truly, al-Zubayr is a pillar from among the pillars of the religion!"* (*al-Iṣābah*, 2:460).
+He emigrated in the two hijrahs.[^i2.458] He is named among the Muslims who went out to [[Abyssinia|al-Ḥabashah]] in the first emigration,[^s2.363] among those who returned,[^s2.368] and in the register of the second emigrants.[^s2.399] In the account given by [[Umm Salamah]] of the Companions in al-Ḥabashah, when they asked who would go and attend the clash of the people and bring them news, al-Zubayr answered, "I"; he was among the youngest of them. He came back running, waving his garment, and saying: "Good news! The Najāshī has prevailed and Allāh has destroyed his enemy."[^s2.392]
 
----
+## In Madīnah
 
-## 3. Key Sīrah Milestones
-### The First Sword Unsheathed in Islam
-In early Makkah, a false rumor spread that the Messenger of Allāh ﷺ had been captured and killed. Young al-Zubayr immediately unsheathed his sword and pushed through the crowded streets of Makkah until he reached the Prophet ﷺ at the upper part of the city. The Prophet ﷺ marveled at his courage and made a special supplication for al-Zubayr and his sword, conferring upon him the everlasting distinction of being the first man to unsheathe a weapon for the sake of Allāh (*awwal man salla sayfan fī sabīlillāh*) (*al-Iṣābah*, 2:459; *Subul al-Hudā*, 11:312).
+He was paired in [[al-Muʾākhāh|brotherhood]] with ʿAbdullāh b. Masʿūd in the first pairing, among the [[al-Muhājirūn|Muhājirūn]]; in the second pairing, between the Muhājirūn and the [[al-Anṣār|Anṣār]] at Madīnah, he was paired with Salamah b. Salāmah b. Waqsh, and it is said, with Ibn Masʿūd (see below).[^s3.363]
 
-### The Golden Knight of Badr (2 AH)
-At **[[Ghazwat Badr al-Kubrā]]**, al-Zubayr and **[[al-Miqdād b. ʿAmr]]** were the only two cavalrymen in the entire Muslim army (*Subul al-Hudā*, 4:40). Al-Zubayr commanded the right wing clad in a striking yellow turban (*ʿimāmah ṣafrāʾ*). In an unprecedented celestial honor, the archangel Jibrīl ﵊ and the heavenly hosts descended to battle in the exact attire and likeness of al-Zubayr’s yellow turban (*al-Iṣābah*, 2:459; *Subul al-Hudā*, 4:52; 11:313).
+## Campaigns
 
-### Steadfastness at Uḥud & Ḥamrāʾ al-Asad (3 AH)
-When the Muslim lines were breached at **[[Ghazwat Uḥud]]**, al-Zubayr was among the staunch defenders around the Prophet ﷺ (*Subul al-Hudā*, 4:205). The following morning, wounded and exhausted, he rode out with Abū Bakr at **[[Ghazwat Ḥamrāʾ al-Asad]]** to pursue Quraysh, fulfilling the praise of Sūrat Āl ʿImrān (3:172: *«Those who responded to Allāh and the Messenger after injury had struck them»*) (*al-Iṣābah*, 2:459; *Subul al-Hudā*, 4:308).
+**Badr.** He wore a yellow turban wrapped round his head on the day of [[Ghazwat Badr al-Kubrā|Badr]], and the Prophet ﷺ said: "The angels descended in the mark of al-Zubayr."[^i2.459] Of the three sword-strokes on his body, into which ʿUrwah used to put his fingers, two were from the day of Badr and one from the day of al-Yarmūk.[^i2.459]
 
-### The Disciple of the Prophet at the Trench (5 AH)
-During **[[Ghazwat al-Khandaq]]**, amid freezing winds and fear of the treachery of **[[Banū Qurayẓah]]**, the Prophet ﷺ asked thrice: *“Who will go and bring us intelligence of the people?”* Each time, al-Zubayr alone volunteered. Leaping upon his horse, he penetrated deep behind enemy lines and returned with precise tactical reports (*al-Iṣābah*, 2:459; *Subul al-Hudā*, 4:380; 11:313). Thereupon the Messenger of Allāh ﷺ proclaimed:
-> «إِنَّ لِكُلِّ نَبِيٍّ حَوَارِيًّا، وَحَوَارِيَّ الزُّبَيْرُ!»
-> *"Truly, every Prophet has a disciple (*ḥawārī*), and my disciple is al-Zubayr!"* (*al-Iṣābah*, 2:459; *Subul al-Hudā*, 4:380; 11:313).
+**Banū Qurayẓah.** On the day of [[Banū Qurayẓah]] the Prophet ﷺ asked who would bring him news of the people; al-Zubayr volunteered, and the Prophet ﷺ said: "Every prophet has a ḥawārī, and my ḥawārī is al-Zubayr."[^i2.459]
 
-### Slaying Yāsir at Khaybar (7 AH)
-At **[[Ghazwat Khaybar]]**, the formidable Jewish champion Yāsir stepped out challenging the Muslims to single combat (*Subul al-Hudā*, 5:126). His mother Ṣafiyyah cried out: *"O Messenger of Allāh, will my son be killed?!"* The Prophet ﷺ replied: *"Rather, your son will kill him, if Allāh wills!"* Al-Zubayr advanced and split Yāsir in two with a single downward stroke of his sword (*Subul al-Hudā*, 5:126).
+**ʿĀʾishah's words.** [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said to ʿUrwah that his father was among those who answered Allāh and the Messenger after the wound had befallen them, meaning [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and al-Zubayr.[^i2.459]
 
-### Rawḍat Khākh & Fatḥ Makkah (8 AH)
-Dispatched alongside **[[ʿAlī b. Abī Ṭālib]]** to intercept the clandestine letter of Ḥāṭib b. Abī Baltaʿah at Rawḍat Khākh (*Subul al-Hudā*, 5:202). During **[[Fatḥ Makkah]]**, he commanded the left wing of the grand army, carrying the supreme banner of the Prophet ﷺ and planting it victoriously at al-Ḥajūn (*Subul al-Hudā*, 5:208).
+**Badr al-Mawʿid.** A horse of al-Zubayr was among the horses of the force that went out to [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]].[^s4.337]
 
----
+**Khaybar.** At [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ besieged the fort of al-Zubayr, which later fell to his share.[^s5.122] When a man refused to hand over the rest of what he was asked about, the Prophet ﷺ ordered al-Zubayr: "Torture him until you extract what he has."[^s5.132]
 
-## 4. Caliphal Shūrā, Martyrdom & Burial
-Appointed by Caliph ʿUmar as one of the six electors of the Caliphal Shūrā in the year twenty-three AH, al-Zubayr was revered as one of the greatest statesmen and military commanders of the early Caliphate (*al-Iṣābah*, 2:457).
+**Wādī al-Qurā.** On leaving [[Khaybar]] the Prophet ﷺ came to Wādī al-Qurā; there a man of the enemy came out and al-Zubayr came out to him and killed him, and then another came out and al-Zubayr came out to him and killed him.[^s5.148][^s5.149]
 
-During the turmoil of the Battle of the Camel in Jumādā al-Ūlā 36 AH, **[[ʿAlī b. Abī Ṭālib]]** ﵁ called al-Zubayr between the battle lines and reminded him of the Prophet's words: *"You shall surely fight ʿAlī while you are in the wrong."* Remembering the prophecy, al-Zubayr immediately sheath his sword, turned his mount, and departed the field of conflict (*al-Iṣābah*, 2:460). 
+**Ḥunayn.** At [[Ghazwat Ḥunayn|Ḥunayn]] al-Zubayr saw them, charged them until he brought them down from the pass, and [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]] fled.[^s5.334]
 
-As he stopped to perform the prayer at Wādī al-Sibāʿ, he was stalked and treacherously struck down in prostration by ʿAmr b. Jurmūz (*al-Iṣābah*, 2:460). When the assassin brought al-Zubayr’s sword to ʿAlī expecting a reward, ʿAlī banished him, declaring: *"Give tidings of the Fire to the murderer of the son of Ṣafiyyah!"* ʿAlī then kissed the blade of al-Zubayr, weeping and proclaiming: *"By Allāh, how frequently this sword removed anguish from the face of the Messenger of Allāh ﷺ!"* (*al-Iṣābah*, 2:460; *Subul al-Hudā*, 11:315). He died at the age of sixty-four and was buried at Wādī al-Sibāʿ (*al-Iṣābah*, 2:460; *Subul al-Hudā*, 11:312).
+**Tabūk.** On the march to [[Ghazwat Tabūk|Tabūk]] the Prophet ﷺ gave his greatest *liwāʾ* to Abū Bakr ﵁ and his greatest *rāyah* to al-Zubayr.[^s5.443]
 
----
+## After the Prophet's death
 
-## 5. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, pp. 457–460, entry no. 2796 (*al-Zubayr b. al-ʿAwwām*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 40, 52, 205, 308, 380; vol. 5, pp. 126, 202, 208; vol. 11, pp. 312–315.
+When the Prophet ﷺ died, [[ʿAlī b. Abī Ṭālib|ʿAlī]], al-Zubayr and [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] withdrew to the house of [[Fāṭimah al-Zahrāʾ|Fāṭimah]], while the rest of the Muhājirūn gathered to Abū Bakr.[^s12.311] When it was said to [[ʿUthmān b. ʿAffān|ʿUthmān]] "Appoint al-Zubayr as successor," he said: "As for him, he is the best of them and the most beloved of them to the Messenger of Allāh ﷺ."[^i2.458]
+
+## Standing among the Companions
+
+The Prophet ﷺ said to him: "May my father and mother be your ransom."[^i2.459] [[Ḥassān b. Thābit]] said of him in verse that he stayed by the covenant of the Prophet and his guidance, his ḥawārī, and that his word equals his deed; and that there is none like him among them, nor was there before him.[^i2.458] He related little from the Messenger of Allāh ﷺ: asked by his son about this, he answered that the kinship between them was what the questioner knew, but that he had heard him say: "Whoever says about me what I did not say, let him take his seat in the Fire."[^i2.458] When a man said in the hearing of [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], "I am the son of the ḥawārī," Ibn ʿUmar answered: "If you are of the offspring of al-Zubayr (you are); otherwise, no."[^i2.460]
+
+ʿUmar was heard to say that al-Zubayr was a pillar of the pillars of the religion; Muṭīʿ b. al-Aswad appointed him executor of his will, and when he refused he was entreated by Allāh and by kinship to accept.[^i2.460] ʿUthmān, [[al-Miqdād b. ʿAmr|al-Miqdād]], [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], [[ʿAbd al-Raḥmān b. ʿAwf|Ibn ʿAwf]] and others made him executor of their wills; he guarded their wealth and spent on their children from his own money.[^i2.460] He had a thousand slaves who paid him the *kharāj*, and none of it entered his house; he gave all of it as ṣadaqah.[^i2.460] The story of the payment of his debt, and of the blessing that came about in his estate, is told at length in the Book of the Khums in *Ṣaḥīḥ al-Bukhārī*.[^i2.460]
+
+## Death
+
+He was killed after he turned away on the day of [[Waqʿat al-Jamal|the Camel]], after ʿAlī had reminded him.[^i2.460] In one report ʿAlī met al-Zubayr that day and adjured him by Allāh to say whether he had heard the Messenger of Allāh ﷺ say, "You will fight ʿAlī, and you will be wronging him"; he answered: "Yes; and I had not remembered it until now," and turned away.[^i2.460] The editors record that al-Haythamī says its chain contains ʿAbd al-Malik b. Muslim, of whom [[al-Bukhārī]] said that his ḥadīth is not sound.[^i2.460n1] In another report [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] said to him on the day of the Camel, "Have you come to fight the son of [[ʿAbd al-Muṭṭalib]]?"; al-Zubayr turned back, and Ibn Jurmūz met him and killed him.[^i2.460] When ʿAlī was told that al-Zubayr's killer was at the door, he said: "Let the killer of Ibn Ṣafiyyah enter the Fire; I heard the Messenger of Allāh ﷺ say: 'Every prophet has a ḥawārī, and my ḥawārī is al-Zubayr.'"[^i2.459]
+
+He was killed in Jumādā al-Ūlā of 36 AH, and he was sixty-six or sixty-seven years old.[^i2.460] His killer was a man of [[Banū Tamīm]] called ʿAmr b. Jurmūz, who killed him treacherously at a place called Wādī al-Sibāʿ.[^i2.460]
+
+## Disputed points
+
+**His brother in the pairing.** In the first pairing, among the Muhājirūn, he was paired with Ibn Masʿūd;[^s3.363] al-Ḥākim and Ibn ʿAbd al-Barr report with a ḥasan chain, from Ibn ʿAbbās, that the Prophet ﷺ paired al-Zubayr with Ibn Masʿūd, both being Muhājirūn.[^s3.368] In the second pairing, between the Muhājirūn and the Anṣār, he was paired with Salamah b. Salāmah b. Waqsh, and it is said, with Ibn Masʿūd.[^s3.363][^s3.365]
+
+**The pledge after ʿUmar.** In al-Balādhurī's report from Ibn ʿAbbās, the man whose words ʿUmar condemned was al-Zubayr, who said that if ʿUmar died he would surely pledge allegiance to so-and-so; in al-Balādhurī's report the words are given as a pledge to ʿAlī.[^s12.311]
+
+**Who rode to Kaʿb.** In [[Kaʿb b. Mālik]]'s account, "a man on a horse rode hard to me"; in Muḥammad b. ʿUmar's version he is al-Zubayr.[^s5.477]
+
+**The manner of his death.** Beside the report of Ibn ʿAbbās given above, the report of Yaʿqūb b. Sufyān, from ʿAmr b. Jāwān, has al-Zubayr set off on a horse of his, Ṭalḥah having been the first man killed when the two parties met, and ʿAmr b. Jurmūz coming at him from behind, stabbing him, and Fuḍālah b. Ḥābis and Nufayʿ helping, so that they killed him.[^i2.460][^i2.461]
+
+## References
+
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar al-ʿAsqalānī.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī al-Shāmī.
+
+[^i2.457]: *al-Iṣābah*, no. 2796 (2:457). The account of his uncle is from al-Layth, from Abū al-Aswad.
+[^i2.458]: *al-Iṣābah*, no. 2796 (2:458), from al-Zubayr b. Bakkār (*Kitāb al-Nasab*), from his uncle Muṣʿab, from ʿAbdullāh b. Muṣʿab; the tall build from ʿUrwah (al-Zubayr b. Bakkār); ʿUthmān's words reported by Aḥmad and al-Bukhārī; the verses of Ḥassān related by al-Zubayr b. Bakkār; the ḥadīth on little narration from Hishām b. ʿUrwah, from his father, from ʿAbdullāh b. al-Zubayr, and by al-Bukhārī by another route from ʿUrwah.
+[^i2.459]: *al-Iṣābah*, no. 2796 (2:459). The report of Ṣafiyyah's reply is from ʿUrwah (Ibn Saʿd); the first sword from ʿUrwah and Ibn al-Musayyab (al-Zubayr b. Bakkār, by both routes); the turban report by Ibn Saʿd with a ṣaḥīḥ chain (Ibn Ḥajar's grading), from Hishām from his father, and by al-Ṭabarānī through Abū al-Malīḥ from his father; the wounds from ʿUrwah; the words of ʿĀʾishah and of Jābir, in al-Bukhārī; the words of ʿAlī reported by Aḥmad through ʿĀṣim from Zirr.
+[^i2.460]: *al-Iṣābah*, no. 2796 (2:460). Ibn ʿAdī relates the ḥawārī ḥadīth from Abū Mūsā al-Ashʿarī; Ibn ʿUmar's saying is in Abū Yaʿlā; the will of Muṭīʿ b. al-Aswad from Yaʿqūb b. Sufyān; the executorships from al-Ḥumaydī (*al-Nawādir*), with al-Zubayr b. Bakkār adding Muṭīʿ b. al-Aswad and Abū al-ʿĀṣ b. al-Rabīʿ; the thousand slaves from Yaʿqūb b. Sufyān; the report of ʿAlī and al-Zubayr from Abū Yaʿlā through Abū Jarw al-Māzinī; the report of Ibn ʿAbbās from Ibn Saʿd with a ṣaḥīḥ chain; the manner and date of the killing from Khalīfah b. Khayyāṭ and others.
+[^i2.460n1]: *al-Iṣābah*, 2:460 n. 1 (taḥqīq).
+[^i2.461]: *al-Iṣābah*, no. 2796 (2:461), from Yaʿqūb b. Sufyān (his history), through Ḥuṣayn from ʿAmr b. Jāwān.
+[^s2.363]: *Subul al-Hudā*, 2:363.
+[^s2.368]: *Subul al-Hudā*, 2:368.
+[^s2.392]: *Subul al-Hudā*, 2:392, in the account of Umm Salamah.
+[^s2.399]: *Subul al-Hudā*, 2:399.
+[^s3.363]: *Subul al-Hudā*, 3:363, from the report of Zayd and from Ibn ʿAbbās.
+[^s3.365]: *Subul al-Hudā*, 3:365.
+[^s3.368]: *Subul al-Hudā*, 3:368.
+[^s4.337]: *Subul al-Hudā*, 4:337.
+[^s5.122]: *Subul al-Hudā*, 5:122.
+[^s5.132]: *Subul al-Hudā*, 5:132.
+[^s5.148]: *Subul al-Hudā*, 5:148, section heading and opening.
+[^s5.149]: *Subul al-Hudā*, 5:149.
+[^s5.334]: *Subul al-Hudā*, 5:334.
+[^s5.443]: *Subul al-Hudā*, 5:443.
+[^s5.477]: *Subul al-Hudā*, 5:477.
+[^s12.311]: *Subul al-Hudā*, 12:311, from Ibn Isḥāq and from the report of al-Balādhurī.

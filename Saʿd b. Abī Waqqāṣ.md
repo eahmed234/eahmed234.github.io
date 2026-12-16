@@ -4,102 +4,108 @@ arabic: سعد بن أبي وقاص الزهري
 aliases:
   - Sa'd ibn Abi Waqqas
   - Saʿd b. Mālik
-  - Fāris al-Islām
   - Abū Isḥāq
 type: person
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (3:61–65, no. 3202); [[Subul al-Hudā war-Rashād]] (3:363, 3:365, 4:15, 6:13, 6:15, 6:16, 6:17, 6:19, 8:485); Ṣaḥīḥ Muslim (nos. 966, 2404)"
+kunya: Abū Isḥāq
+name: Saʿd
+nisbah: al-Qurashī al-Zuhrī
+mother: Ḥamnah bint Sufyān b. Umayyah
+lineage: Saʿd b. Mālik b. Uhayb (it is said of him, Ibn Wuhayb) b. ʿAbd Manāf b. Zuhrah b. Kilāb
+tribe: Quraysh
+clan: "[[Banū Zuhrah]]"
+death_hijri: "51 AH, or 56 AH (better known); also said 54, 55, 57, 58"
+death_place: al-ʿAqīq
+children:
+  - Ibrāhīm
+  - ʿĀmir
+  - Muṣʿab
+  - ʿUmar
+  - Muḥammad
+  - ʿĀʾishah
+role: governor of al-Kūfah
+battles:
+  - "[[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh]]"
+  - "[[Ghazwat Buwāṭ]]"
+  - "[[Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār]]"
+  - "[[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah]]"
 tags:
   - person
   - sahabi
   - ashara_mubashsharah
-  - badri
   - zuhrah
   - conqueror
   - unverified
-birth: ~23 BH (600 CE, Makkah)
-death: 55 AH (674 CE, al-ʿAqīq / Medina, aged 74; buried in al-Baqīʿ)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 10, 92, 205, 370; vol. 5, pp. 48, 124, 445; vol. 11, pp. 315–317); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 3, pp. 61–65, no. 3202)"
 ---
 
 # Saʿd b. Abī Waqqāṣ (سعد بن أبي وقاص الزهري) ﵁
-*Abū Isḥāq al-Zuhrī al-Qurashī — The Archer of Islam, Victor of al-Qādisiyyah, Maternal Uncle of the Messenger of Allāh ﷺ*
+*Abū Isḥāq al-Qurashī al-Zuhrī — one of the ten and the last of them to die, and the first to shoot an arrow in the path of Allah*
 
-## 1. Lineage, Sacred Kinship & Physical Description
-### Patrilineal Descent & Clan Ties
-He is **Saʿd b. Abī Waqqāṣ (Mālik) b. Uhayb (Wuhayb) b. ʿAbd Manāf b. Zuhrah b. Kilāb b. Murrah b. Kaʿb al-Qurashī al-Zuhrī** (kunya: **Abū Isḥāq**; honorifics: *Fāris al-Islām*, *Rāmī Rasūlillāh*) (*al-Iṣābah*, 3:61–62; *Subul al-Hudā*, 11:237, 315).
+**Saʿd b. Mālik b. Uhayb — and it is said of him, Ibn Wuhayb — b. ʿAbd Manāf b. Zuhrah b. Kilāb al-Qurashī al-Zuhrī**, Abū Isḥāq, Ibn Abī Waqqāṣ, was one of the ten and the last of them to die. He was one of the horsemen, the first to shoot an arrow in the path of Allah, and one of the six people of the shūrā. He was the head of those who conquered Iraq and governed al-Kūfah.[^i3.61][^i3.62]
 
-His lineage converges with the Messenger of Allāh ﷺ at their fifth-generation ancestor **Kilāb b. Murrah** (*al-Iṣābah*, 3:61). Belonging to **[[Banū Zuhrah]]**, he shared the noble clan of the Prophet's mother **[[Āminah bint Wahb]]** (who was Āminah bint Wahb b. ʿAbd Manāf b. Zuhrah). Because Saʿd’s grandfather Uhayb and Āminah’s father Wahb were brothers, Saʿd stood as the maternal cousin of Āminah, leading the Messenger of Allāh ﷺ to honor him with the familial title of maternal uncle (*khāl*) (*al-Iṣābah*, 3:62). Jābir ﵁ narrated that as Saʿd approached an assembly, the Prophet ﷺ beamed and exclaimed:
-> «هَذَا خَالِي، فَلْيُرِنِي امْرُؤٌ خَالَهُ!»
-> *"This is my maternal uncle! So let any man show me his uncle!"* (*al-Iṣābah*, 3:62; *Subul al-Hudā*, 11:315).
+## Family and reports from him
+His mother was Ḥamnah bint Sufyān b. Umayyah, the daughter of the paternal uncle of [[Abū Sufyān b. Ḥarb]] b. Umayyah, and he was of [[Banū Zuhrah|Zuhrah]].[^i3.62] When Saʿd approached, the Prophet ﷺ said: "This is my maternal uncle; let a man show me his maternal uncle."[^i3.62] Ibrāhīm b. al-Mundhir said that Saʿd, [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]], [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] and [[ʿAlī b. Abī Ṭālib|ʿAlī]] were of one *ʿidhār* of a single year, that is, of one age.[^i3.62]
 
-### Maternal Heritage & Umayyad Link
-- **Mother**: **Ḥamnah bint Sufyān b. Umayyah b. ʿAbd Shams al-Qurashiyyah al-Umawiyyah**, first cousin of **[[Abū Sufyān b. Ḥarb]]** (*al-Iṣābah*, 3:62).
-- Through his mother, Saʿd was directly linked by blood to the aristocratic leadership of Banū Umayyah. When Saʿd accepted Islam, his mother initiated an extreme hunger strike threatening suicide outside the Kaʿbah; Saʿd addressed her firmly: *"O mother, by Allāh, if you possessed one hundred souls and they departed one after another, I would never abandon this religion!"* Thereupon Allāh revealed Sūrat Luqmān (31:15: *«And if they strive to make you associate with Me that of which you have no knowledge, do not obey them, but accompany them in this world with kindness»*) (*Subul al-Hudā*, 11:315).
+He reported much from the Prophet ﷺ. His sons Ibrāhīm, ʿĀmir, Muṣʿab, ʿUmar, Muḥammad and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] reported from him; of the Companions, ʿĀʾishah, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] and Jābir b. Samurah; of the senior Followers, Saʿīd b. al-Musayyab, Abū ʿUthmān al-Nahdī, Qays b. Abī Ḥāzim, ʿAlqamah, al-Aḥnaf and others.[^i3.62] Among his reports, he said that the Messenger of Allah ﷺ said to ʿAlī: "You are to me as Hārūn was to Mūsā, except that there is no prophet after me."[^musl2404]
 
-### Siblings & Early Youth
-- **Brothers**: 
-  - **ʿUmayr b. Abī Waqqāṣ** ﵁: Younger brother who concealed himself at the inspection of Badr fearing rejection due to his youth; the Prophet ﷺ permitted him, and he was martyred at Badr at age sixteen (*Subul al-Hudā*, 4:92).
-  - **ʿĀmir b. Abī Waqqāṣ** ﵁: Early convert who migrated to Abyssinia.
-  - **ʿUtbah b. Abī Waqqāṣ**: Remained polytheist at Uḥud; father of Hāshim b. ʿUtbah al-Mirqāl.
+## In Makkah, the brotherhood and Madinah
+It occurs in *Ṣaḥīḥ al-Bukhārī* that he said: "I remained seven days, and I was the third of Islam."[^i3.62] At [[Makkah al-Mukarramah|Makkah]] the Companions used to conceal their prayer; while Saʿd was in one of the mountain passes of Makkah with a group of the Companions, the polytheists appeared before them, contended with them, found fault with their religion, until they fought them. Saʿd struck a man of the polytheists with the jawbone of a camel and wounded his head, and it was the first blood shed in Islam.[^i3.62]
 
-### Physical Appearance & Formidable Strength
-- **Stature & Build**: Short to medium height, dark-complexioned (*ādam*), broad-shouldered and thickset, with thick dark hair and exceptionally powerful arms and chest (*al-Iṣābah*, 3:61–63).
-- **One of Four Martial Pillars**: Abu Isḥāq recorded that the four most formidable martial figures among the Ṣaḥābah were **ʿUmar**, **ʿAlī**, **al-Zubayr**, and **Saʿd** (*al-Iṣābah*, 3:63).
+In a report from [[Zayd b. Ḥārithah]], the Messenger of Allah ﷺ [[al-Muʾākhāh|paired]] [[Muṣʿab b. ʿUmayr]] with Saʿd.[^s3.363] In another report, from al-Zubayr, and as Sunayd also mentions, he paired Saʿd with [[Muḥammad b. Maslamah]] b. Khālid b. ʿAdī al-Awsī.[^s3.365]
 
----
+When the Messenger of Allah ﷺ came to [[al-Madīnah al-Munawwarah|Madinah]] he was sleepless and said: "Would that a righteous man of my Companions would guard me." As the sound of weapons was heard, he said: "Who is this?" The answer was: "I am Saʿd"; the report adds that he stood, and in one version that he prayed for him.[^i3.63]
 
-## 2. Marriages, Kinship Networks & Progeny
-Saʿd contracted marriages connecting him to aristocratic Bedouin houses and Quraysh:
+## Expeditions and the first arrow
+Saʿd was in the army of [[ʿUbaydah b. al-Ḥārith]] ﵁ when the Messenger of Allah ﷺ sent him to Rābigh to meet a caravan of [[Quraysh]]; they shot arrows at one another, and Saʿd shot the first arrow shot in Islam.[^i3.64][^s6.13] He said in verse on it that no archer of Maʿadd is counted for an arrow in the path of Allah before him.[^i3.64][^i3.65]
 
-1. **Salmā bint Khaṣfah b. Thaqafiyyah**:
-   - Widow of the heroic warrior al-Muthannā b. Ḥārithah al-Shaybānī; married Saʿd prior to the Battle of al-Qādisiyyah.
-2. **Māwiyyah bint Qays**:
-   - Bore him **ʿUmar b. Saʿd** and **Muḥammad b. Saʿd**.
-3. **Zabbāʾ bint al-Ḥārith**:
-   - Bore him **ʿĀmir b. Saʿd**.
-4. **Khawlah bint ʿAmr**:
-   - Bore him **Ibrāhīm b. Saʿd** and **Muṣʿab b. Saʿd**.
-5. **Daughters**:
-   - Father of **ʿĀʾishah bint Saʿd**, one of the foremost female jurists and hadith scholars of Medina who transmitted traditions to Imām Mālik b. Anas and the scholars of Medina (*al-Iṣābah*, 3:62).
+At [[Ghazwat Buwāṭ|Buwāṭ]] he carried the banner of the Messenger of Allah ﷺ, which was white.[^s4.15] The sarīyah of Saʿd to [[Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār|al-Kharrār]] was of twenty men of the [[al-Muhājirūn|Muhājirūn]]; it is said, of eight.[^s6.15]
 
----
+Saʿd was among the Muhājirūn sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the sarīyah to Baṭn Nakhlah.[^s6.16] At a mine above al-Furʿ called Buḥrān, he and [[ʿUtbah b. Ghazwān]] ﵁ lost a camel of theirs on which they took turns.[^s6.17] When Quraysh sent to ransom the two prisoners, the Messenger of Allah ﷺ said: "We shall not ransom them to you until our two companions arrive — meaning Saʿd b. Abī Waqqāṣ and ʿUtbah b. Ghazwān — for we fear you for them; if you kill them we shall kill your two companions."[^s6.19]
 
-## 3. Key Sīrah Milestones
-### Earliest Conversion in Makkah
-Saʿd was among the first men on earth to embrace Islam, accepting the faith at seventeen through **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*al-Iṣābah*, 3:62; *Subul al-Hudā*, 11:315). He famously remarked:
-> «لَقَدْ مَكَثْتُ سَبْعَةَ أَيَّامٍ وَإِنِّي لَثُلُثُ الْإِسْلَامِ»
-> *"I spent seven days when I constituted a third of all Islam!"* (*al-Iṣābah*, 3:62).
+Saʿd also related that the Messenger of Allah ﷺ sent them on a sarīyah and said: "I shall send over you a man most patient of you in hunger and thirst"; he sent ʿAbdullāh b. Jaḥsh over them, and he was the first commander in Islam.[^s6.16][^i4.31]
 
-### The First Arrow Shot in Islam
-During the early reconnaissance expedition of Sariyyat Rābigh under the command of ʿUbaydah b. al-Ḥārith, the patrol encountered a detachment of polytheist cavalry. Saʿd loosed an arrow that drove back their cavalry, securing the historic distinction of being the first human being to shoot an arrow in the cause of Allāh (*awwal man ramā bi-sahmin fī sabīlillāh*) (*al-Iṣābah*, 3:62, 64; *Subul al-Hudā*, 4:10; 11:315).
+Saʿd said that a man of the polytheists had burned the Muslims; he drew an arrow for him and the man's forehead was struck, and he fell with his nakedness uncovered, and the Messenger of Allah ﷺ laughed.[^i3.64] In [[al-Wāqidī]]'s report the man is named Ḥabbān b. al-ʿAriqah; it adds that he had shot an arrow that struck the hem of [[Umm Ayman]] ﵂, who had come to give drink to the wounded, and laughed at her; the Messenger ﷺ handed Saʿd an arrow, and it fell in Ḥabbān's throat, and he fell on his back with his nakedness exposed; the Messenger of Allah ﷺ laughed and said: "Saʿd sought refuge for her."[^i3.64][^i3.64b]
 
-### Guardian of the Prophet in Medina
-Upon the Prophet's arrival in Medina, sleepless from danger, the Messenger of Allāh ﷺ said: *"Would that a righteous man from my companions guard me tonight!"* Suddenly the clanking of armor sounded. The Prophet ﷺ asked: *"Who is that?"* Saʿd answered: *"It is Saʿd, O Messenger of Allāh; I came to stand guard over you."* The Prophet ﷺ made duʿāʾ for him and slept peacefully (*al-Iṣābah*, 3:63).
+In the account of the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], a man was left over Saʿd with the words: "If he dies at Makkah, do not bury him there."[^s8.485]
 
-### The Sovereign Ransom Formula at Uḥud (3 AH)
-At **[[Ghazwat Uḥud]]**, when the Muslim defense collapsed, Saʿd took his position directly beside the Messenger of Allāh ﷺ, firing approximately one thousand arrows to beat back enemy assaults (*Subul al-Hudā*, 4:205; 11:316). The Prophet ﷺ personally withdrew arrows from his own quiver, handing them to Saʿd and conferring upon him the unprecedented honor:
-> «ارْمِ سَعْدُ! فِدَاكَ أَبِي وَأُمِّي!»
-> *"Shoot, Saʿd! May my father and mother be ransomed for you!"* (*Subul al-Hudā*, 4:205; 11:316).
-Scholars emphasize that Saʿd was the only companion for whom the Prophet ﷺ ever combined both his parents in a ransom formula (*fidāʾ*) (*Subul al-Hudā*, 11:316). 
+## His supplication
+His supplication was answered, and he was well known for it. Al-Tirmidhī reports, from Qays b. Abī Ḥāzim, from Saʿd, that the Prophet ﷺ said: "O Allah, answer Saʿd when he calls upon You."[^i3.62][^i3.63][^i3.63b] He never made a supplication but it was answered.[^i3.63]
 
-When the polytheist Ḥibbān b. al-ʿAriqah fired an arrow that struck the veil of Umm Ayman as she carried water to the wounded, laughing mockingly, the Prophet ﷺ handed Saʿd a sharp, unfeathered arrow. Saʿd struck Ḥibbān squarely in the throat, causing him to collapse backward; the Prophet ﷺ smiled until his molars showed and remarked: *"Saʿd has avenged her!"* (*al-Iṣābah*, 3:64).
+## Al-Kūfah and the fitnah
+He governed al-Kūfah for [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ and was the one who built it; then he was dismissed, and governed it for [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^i3.62] ʿUmar appointed him over al-Kūfah in the year 21; when ʿUthmān took charge he appointed him over it, then replaced him with al-Walīd b. ʿUqbah in the year 25.[^i3.64] ʿUmar said: if the command falls to him, so be it; otherwise let the governor seek his help. In his will he said: if the command falls to Saʿd, so be it; otherwise let the one who takes charge of the matter seek his help, for "I did not remove him for incapacity or treachery."[^i3.62][^i3.64] Jarīr, asked by ʿUmar about Saʿd, said: "I left him in his governorship the most generous of people in capacity and the least of them in harshness; he is to them like a dutiful mother; he gathers for them as the ant gathers; and he is the most beloved of Quraysh to the people."[^i3.64][^i3.64c]
 
-### The Infallible Archer & Answered Prayer
-The Messenger of Allāh ﷺ invoked for him:
-> «اللَّهُمَّ سَدِّدْ رَمْيَتَهُ، وَأَجِبْ دَعْوَتَهُ!»
-> *"O Allāh, make true his aim and answer his supplication!"* (*al-Iṣābah*, 3:62–63; *Subul al-Hudā*, 11:316).
-Henceforth, Saʿd never missed a target, and every prayer he uttered against oppressors was answered immediately (*al-Iṣābah*, 3:62–63).
+Al-Zubayr said that he is the one who conquered the cities of Kisrā, that his supplication was answered, that he took charge of al-Kūfah, and that he withdrew from the fitnah.[^i3.63] When ʿUthmān was killed he withdrew from the fitnah and kept to his house.[^i3.63] His nephew Hāshim b. ʿUtbah came to him and said: "Here are a hundred thousand swords that see you as the most entitled to this matter." He said: "From them I want one sword which, when I strike a believer with it, does nothing, and when I strike an unbeliever with it, cuts."[^i3.63]
 
----
+Saʿd was among the sharpest of people in sight: one day he saw something moving and asked those with him whether they saw anything; they said they saw something like a bird, and he said: "I see a rider on a camel." After a little, Saʿd's uncle came on a *bukhtī* camel, and Saʿd said: "O Allah, we seek refuge in You from the evil of what he has brought."[^i3.63]
 
-## 4. Conquest of Iraq, Retirement & Demise
-Under Caliph ʿUmar, Saʿd was appointed supreme commander over the armies of Iraq in 15 AH. He orchestrated the decisive defeat of the Sasanian Persian Empire at **al-Qādisiyyah**, captured the Persian capital **Ctesiphon (*al-Madāʾin*)**, and founded the metropolitan garrison of **Kūfah** (*al-Iṣābah*, 3:62–63). Caliph ʿUmar appointed him as one of the six electors of the Shūrā council in the year twenty-three AH (*al-Iṣābah*, 3:62).
+## Death
+He died at al-ʿAqīq, was carried to Madinah, and was prayed over in the mosque.[^i3.63] In his illness in which he died he said: "Dig a laḥd for me, and set up the unbaked bricks over me, as was done for the Messenger of Allah ﷺ."[^musl966]
 
-During the civil conflicts following the death of ʿUthmān, Saʿd strictly retired from politics to his rural estate at al-ʿAqīq outside Medina (*al-Iṣābah*, 3:63). When his nephew Hāshim b. ʿUtbah urged him to claim the Caliphate with one hundred thousand swords, Saʿd replied: *"From those hundred thousand swords, I desire only one sword that if I strike a believer it cuts nothing, but if I strike a disbeliever it cuts through!"* (*al-Iṣābah*, 3:63).
+## Disputed points
+He died in the year 51; it is also said 56, which is better known, and 57, and 58. It has also been said 55, and 54.[^i3.62] Al-Wāqidī says that the best established of what is said about the time of his death is the year 55, and Abū Nuʿaym says that he died in the year 58.[^i3.63]
 
-He was the very last surviving member of the Ten Promised Paradise (*al-ʿAsharah al-Mubashsharūn*), dying at his estate in al-ʿAqīq in 55 AH (or 56/57/58 AH) at the age of seventy-four (*al-Iṣābah*, 3:62–63; *Subul al-Hudā*, 11:317). He was carried to Medina, prayed over in the Prophet's Mosque by the governor Marwān b. al-Ḥakam and the Mothers of the Believers, and buried in **[[Jannat al-Baqīʿ]]** shrouded in his faded woolen tunic in which he had fought at Badr (*al-Iṣābah*, 3:63; *Subul al-Hudā*, 11:317).
+## References
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *Subul al-Hudā war-Rashād*
+- *Ṣaḥīḥ Muslim*
 
----
-
-## 5. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 3, pp. 61–65, entry no. 3202 (*Saʿd b. Mālik Abū Waqqāṣ*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 10, 92, 205, 370; vol. 5, pp. 48, 124, 445; vol. 11, pp. 315–317.
+[^i3.61]: *al-Iṣābah*, no. 3202 (3:61); the lineage continues on 3:62.
+[^i3.62]: *al-Iṣābah*, no. 3202 (3:62); the report of the seven days is from *Ṣaḥīḥ al-Bukhārī*; the sayings on age and on the maternal uncle are from Ibrāhīm b. al-Mundhir and, by the ḥadīth of Jābir, al-Tirmidhī; the first blood: Ibn Isḥāq, in *al-Maghāzī*; the supplication: al-Tirmidhī, by the ḥadīth of Qays b. Abī Ḥāzim, from Saʿd.
+[^i3.63]: *al-Iṣābah*, no. 3202 (3:63); the sleepless night: from the ḥadīth of ʿĀʾishah, in the two Shaykhs, al-Tirmidhī and al-Nasāʾī; the sayings on the cities of Kisrā and the nephew: al-Zubayr.
+[^i3.63b]: *al-Iṣābah*, 3:63 n. 1 (taḥqīq): al-Tirmidhī, *Sunan*, no. 3751; also al-Ḥākim, *al-Mustadrak*, 3:499; al-Ṭabarānī, *al-Kabīr*, 1:105.
+[^i3.64]: *al-Iṣābah*, no. 3202 (3:64); the arrow and the man of the polytheists: al-Zubayr b. Bakkār, by Ibn Abī Uways, Jābir, Bukayr b. Mismār, ʿĀmir b. Saʿd, from his father; al-Wāqidī's report; Jarīr's words: Abū al-ʿAbbās al-Sarrāj in his *Tārīkh*; the army of ʿUbaydah: al-Zubayr, from Ibrāhīm b. Muḥammad b. ʿAbd al-ʿAzīz.
+[^i3.64b]: *al-Iṣābah*, 3:64 n. 1 (taḥqīq): ms. J reads Ḥayyān b. al-Qurfah.
+[^i3.64c]: *al-Iṣābah*, 3:64 n. 2 (taḥqīq): ms. J reads "the most exalted of them in reputation" in place of "the least of them in harshness".
+[^i3.65]: *al-Iṣābah*, no. 3202 (3:65); the three verses: also Yūnus b. Bukayr in his *Ziyādāt*, from ʿUthmān b. ʿAbd al-Raḥmān, from al-Zuhrī.
+[^i4.31]: *al-Iṣābah*, 4:31, by Ziyād b. ʿIlāqah, from Saʿd; reported by al-Baghawī.
+[^s3.363]: *Subul al-Hudā*, 3:363, from Abū Yaʿlā, from Zayd b. Ḥārithah.
+[^s3.365]: *Subul al-Hudā*, 3:365, from the ḥadīth of al-Zubayr; also Sunayd.
+[^s4.15]: *Subul al-Hudā*, 4:15.
+[^s6.13]: *Subul al-Hudā*, 6:13.
+[^s6.15]: *Subul al-Hudā*, 6:15.
+[^s6.16]: *Subul al-Hudā*, 6:16; the eight: Ibn Isḥāq and Abū ʿUmar; the report of Saʿd: Imām Aḥmad.
+[^s6.17]: *Subul al-Hudā*, 6:17.
+[^s6.19]: *Subul al-Hudā*, 6:19.
+[^s8.485]: *Subul al-Hudā*, 8:485.
+[^musl966]: *Ṣaḥīḥ Muslim*, no. 966.
+[^musl2404]: *Ṣaḥīḥ Muslim*, no. 2404.

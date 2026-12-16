@@ -371,3 +371,38 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I3.431.13 — «فقال: حس حس، فقال: لو قلت بسم الله…» names no speaker; reading taken: no speaker named in the English
 - 2026-12-15 · ledger · I3.432.01 — «قال: تفرد به هشيم» names no speaker; reading taken: "he said", unidentified
 - 2026-12-15 · ledger · I3.432.10 — death month given as Jumādā al-Ūlā (unattributed) and, from Ibn Saʿd, Thursday ten nights into Jumādā al-Ākhirah; reading taken: both reported as two views, no date or year tag asserted beyond the page
+
+## al-Zubayr b. al-ʿAwwām
+
+- 2026-12-15 · ledger · I2.461.03–.05 — the pronouns in ʿAmr b. Jāwān's report are not marked (who reached al-Aḥnaf, who said «حمل مع المسلمين …»); reading taken: kept open in the ledger, and the note says only that the report has ʿAmr b. Jurmūz come from behind
+- 2026-12-15 · ledger · I2.458.12–13 — «وأخرجه البخاري من وجه آخر عن عروة» is followed by «قال: قاتل الزبير …»; reading taken: al-Bukhārī attached only to the preceding ḥadīth, the fight story being Ibn Saʿd's
+- 2026-12-15 · ledger · I2.460.03 — Muṭīʿ b. al-Aswad's will: not marked who says «أسألك بالله والرحم …»; reading taken: the passive ("he was entreated")
+
+## ʿAbd al-Raḥmān b. ʿAwf
+
+- 2026-12-15 · ledger · I4.291.08 — «وأخرجه أبو نعيم بسند حسن» has no stated referent (the naming story or the pairing); reading taken: not used in the note
+- 2026-12-15 · rewrite · I4.291.10 — the king's name is printed «الأصبغ بن ثعلبة الكلبي», where the vault has a note al-Aṣbagh b. ʿAmr al-Kalbī; reading taken: as printed, unlinked
+- 2026-12-15 · rewrite · S1.344 / I4.290.04 — his mother is «الشفاء بنت عمرو بن عوف» in *Subul*, al-Shifāʾ daughter of ʿAwf b. ʿAbd ʿAwf in *al-Iṣābah*, which also gives Ṣafiyyah and al-Ṣafāʾ; reading taken: "al-Shifāʾ, his mother" for the midwife, the names told under Disputes, unlinked
+
+## Saʿd b. Abī Waqqāṣ
+
+- 2026-12-15 · rewrite · I 3:62 — «وقيل ست. وقيل سبع. وقيل ثمان. والثاني أشهر» gives no tens and names no year; reading taken: tens understood from 51, and "the second" is 56
+- 2026-12-15 · ledger · I3.63.11 — «شريك … أخو بني عامر بن سعد … أن أباه» has no clear referent; reading taken: omitted from the note
+- 2026-12-15 · ledger · I3.63.03 — the speaker of «فقال: قطع الله يديك» is unnamed; reading taken: omitted from the note
+- 2026-12-15 · fix · I 3:64 — «كما تجمع الذرة» may be the ant (*dharrah*) or a grain (*dhurah*), the print being unvocalised; reading taken: "as the ant gathers", the verb being active and feminine
+- 2026-12-15 · rewrite · S 8:485 — the subject of «أتى … يعوده» and of «خلف … رجلا» is unnamed; reading taken: "a man was left over Saʿd with the words…", no speaker named
+- 2026-12-15 · rewrite · I 3:61 — «ويقال له ابن وهيب» has an open referent; reading taken: kept as printed in the lineage
+
+## Saʿīd b. Zayd
+
+- 2026-12-15 · rewrite · I3.88.07 — «وقيل سنة اثنتين» is printed with no tens; reading taken: given as printed, "the year two", not read as 52
+- 2026-12-15 · rewrite · I3.88.02 — the feminine pronoun in «أخرجها البخاري ومسلم» is unresolved; reading taken: the Ṣaḥīḥayn clause is left out of the note
+- 2026-12-15 · rewrite · I3.87.10–11 — where ʿUrwah and Ibn Isḥāq's report ends is unclear; reading taken: only the Badr share is attributed to them
+
+## Abū ʿUbaydah b. al-Jarrāḥ
+
+- 2026-12-15 · rewrite · I3.476.04 / I3.475.05 — «وقال: إنه قتل أباه يوم بدر» names no speaker, and «وزعم أن أباه مات قبل الإسلام» says his father died before Islam; reading taken: both given as reports under Disputes
+- 2026-12-15 · fix · I3.476.02 — «وسيره إلى الشام أميرا» names no sender and may be outside Aḥmad's report; reading taken: "he was sent", apart from the report
+- 2026-12-15 · rewrite · I3.476.11/13 — the speaker of «وهو الذي قال لعمر: أنفر من قدر الله» and its occasion are open; reading taken: no speaker named
+- 2026-12-15 · rewrite · I3.475.06 — «وأمه أميمة…» may be part of al-Wāqidī's claim; reading taken: plain statement
+- 2026-12-15 · fix · I 3:478 — «ولا أشد حياء للعاقبة» may be a misprint; reading taken: as printed, "more modest regarding the outcome"
