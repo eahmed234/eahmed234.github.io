@@ -57,7 +57,7 @@ He was present at [[Ghazwat Uḥud|Uḥud]] and made a good trial of himself in 
 The Messenger of Allāh ﷺ rose to a rock of the mountain to climb it, wearing two coats of mail one over the other, and could not rise; Ṭalḥah sat down beneath him, and he rose until he stood level on it. The Prophet ﷺ said of Ṭalḥah on that day that he had made (it) obligatory (*awjaba*), because of what he did at Uḥud.[^i3.431] A band of the Companions pledged themselves to the Prophet ﷺ to death on the day of Uḥud when the Muslims were routed, and they were steadfast and gave their lives in front of him; those counted among them include Abū Bakr, ʿUmar, Ṭalḥah, al-Zubayr, Saʿd, [[Sahl b. Ḥunayf]] and [[Abū Dujānah]].[^i3.431]
 
 ## Later expeditions
-As the Prophet ﷺ was setting out for [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], Ṭalḥah, having heard the crier, came out to see when he would march, and met him wearing a coat of mail and a helmet, nothing of him seen but his eyes.[^s4.309]
+As the Prophet ﷺ was setting out for [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], Ṭalḥah, having heard the crier, came out to see when he would march, and found the Prophet ﷺ wearing a coat of mail and a helmet, nothing of him seen but his eyes.[^s4.309]
 
 In the expedition of [[Ghazwat Dhī Qarad|Dhū Qarad]] the Messenger of Allāh ﷺ passed by a salty water called Bīsān and said: it is Nuʿmān, and it is good; so he changed its name. Ṭalḥah bought it and gave it as *ṣadaqah*, and the Messenger of Allāh ﷺ said to him: "You, O Ṭalḥah, are nothing but *fayyāḍ*"; for that he was called Ṭalḥah al-Fayyāḍ.[^i3.430]
 
