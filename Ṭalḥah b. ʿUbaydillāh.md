@@ -23,9 +23,7 @@ children:
   - ʿĪsā
 battles:
   - "[[Ghazwat Uḥud]]"
-  - "[[Ghazwat Dhī Qarad]]"
   - "[[Ghazwat Ḥamrāʾ al-Asad]]"
-  - "[[Ghazwat Tabūk]]"
 tags:
   - person
   - sahabi
@@ -49,7 +47,7 @@ It is said that Ṭalḥah married four women, each the sister of one of the wiv
 ## Islam and brotherhood
 It is said that the reason for his Islam was this: he was at the market of Buṣrā, where a monk in his cell called out to ask the people of the season whether any of them was of the people of the Ḥaram. Ṭalḥah said that he was, and the monk asked whether Aḥmad had appeared, adding that Aḥmad was the son of ʿAbdullāh b. ʿAbd al-Muṭṭalib, that this was the month in which he would come out, that he was the last of the prophets, that he would come out from the Ḥaram and emigrate to a land of palms, a *ḥarrah* and salt flats, and that Ṭalḥah should beware lest he be outstripped to him. The words fell into his heart; he went out quickly to Makkah and asked whether anything had happened, and was told that Muḥammad al-Amīn had been given prophethood and Ibn Abī Quḥāfah had followed him. He came to Abū Bakr, who went out with him; he became Muslim and told Abū Bakr the monk's news.[^i3.430][^i3.431]
 
-When the Prophet ﷺ made brothers of his Companions at Makkah before the hijrah, he made Ṭalḥah and [[al-Zubayr b. al-ʿAwwām]] brothers. When he came to Madinah and made brothers of the Muhājirūn and the Anṣār, he paired Ṭalḥah with [[Abū Ayyūb al-Anṣārī]].[^i3.431] A report from Ibn ʿAbbās, from Saʿd b. ʿUbādah, instead pairs Ṭalḥah with [[Kaʿb b. Mālik]], and the same report as printed also has Saʿd b. Abī Zayd [b. ʿAmr b. Nufayl] with Ṭalḥah; Abū al-Faraj gives Ubayy b. Kaʿb in place of Kaʿb b. Mālik.[^s3.363][^s3.365]
+When the Prophet ﷺ made brothers of his Companions at Makkah before the hijrah, he made Ṭalḥah and [[al-Zubayr b. al-ʿAwwām]] brothers. When he came to Madinah and made brothers of the Muhājirūn and the Anṣār, he paired Ṭalḥah with [[Abū Ayyūb al-Anṣārī]].[^i3.431] A report from Ibn ʿAbbās instead pairs Ṭalḥah with [[Kaʿb b. Mālik]]; Abū al-Faraj gives Ubayy b. Kaʿb in place of Kaʿb b. Mālik.[^s3.363][^s3.365] A report from Zayd b. Ḥārithah has Saʿd b. Abī Zayd [b. ʿAmr b. Nufayl] with Ṭalḥah.[^s3.363]
 
 ## Badr and Uḥud
 At the time of [[Ghazwat Badr al-Kubrā|Badr]] Ṭalḥah was on a trade journey in Syria, and the Prophet ﷺ allotted him his share and his reward.[^i3.430]
@@ -63,17 +61,17 @@ When the Prophet ﷺ was at [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], �
 
 In the expedition of [[Ghazwat Dhī Qarad|Dhū Qarad]] the Messenger of Allāh ﷺ passed by a salty water called Bīsān and said: it is Nuʿmān, and it is good; so he changed its name. Ṭalḥah bought it and gave it as *ṣadaqah*, and the Messenger of Allāh ﷺ said to him: "You, O Ṭalḥah, are nothing but *fayyāḍ*"; for that he was called Ṭalḥah al-Fayyāḍ.[^i3.430]
 
-On the expedition of [[Ghazwat Tabūk|Tabūk]], the Messenger of Allāh ﷺ sent Ṭalḥah with a group of his Companions and ordered him to burn the house of Suwaylim the Jew over them; Ṭalḥah did so.[^s5.437] When Kaʿb b. Mālik entered the mosque, where the Messenger of Allāh ﷺ was sitting with the people around him, Ṭalḥah got up and hurried to him until he shook his hand and congratulated him; Kaʿb said that no other man of the Muhājirūn rose to him, and that he did not forget it for Ṭalḥah.[^s5.477][^bukh4418]
+When word reached the Messenger of Allāh ﷺ that some of the hypocrites were gathering in the house of Suwaylim the Jew to discourage the people from him in the expedition of [[Ghazwat Tabūk|Tabūk]], he sent Ṭalḥah to them with a group of his Companions and ordered him to burn the house of Suwaylim the Jew over them; Ṭalḥah did so.[^s5.437] When Kaʿb b. Mālik entered the mosque, where the Messenger of Allāh ﷺ was sitting with the people around him, Ṭalḥah got up and hurried to him until he shook his hand and congratulated him; Kaʿb said that no other man of the Muhājirūn rose to him, and that he did not forget it for Ṭalḥah.[^s5.477][^bukh4418]
 
-Ṭalḥah once asked the Messenger of Allāh ﷺ the meaning of "*subḥān Allāh*", and he said: "The exalting of Allāh above every evil."[^s3.6] Qabīṣah b. Jābir, who accompanied him, said that he saw no man who gave more of large wealth without being asked.[^i3.432]
+Ṭalḥah asked the Messenger of Allāh ﷺ the meaning of "*subḥān Allāh*", and he said: "The exalting of Allāh above every evil."[^s3.6] Qabīṣah b. Jābir, who accompanied him, said that he saw no man who gave more of large wealth without being asked.[^i3.432]
 
 ## Death
 At the Battle of the Camel ([[Waqʿat al-Jamal]]) in the year 36 AH Ṭalḥah was shot with an arrow in the knee; when they held it, it swelled, and when they released it, it burst forth, and he said: leave it.[^i3.432] It is reported by several routes that Marwān b. al-Ḥakam was the one who shot him. In a report with a sound chain, Marwān looked at Ṭalḥah and said: "I shall not seek my revenge after today," and drew an arrow for him and killed him. In another report with a sound chain, Marwān saw him among the horse and said that this one had helped against ʿUthmān, and shot him in the knee; the blood did not cease to flow until he died.[^i3.432] The arrow is said to have fallen into the very spot of his knee.[^i3.432]
 
 ## Disputed points
-The month of his death is given as Jumādā al-Ūlā of 36 AH; Ibn Saʿd narrated that it was on Thursday, when ten nights had passed of Jumādā al-Ākhirah, and that he was sixty-four years old.[^i3.432]
+The month of his death is given as Jumādā al-Ūlā of 36 AH; Ibn Saʿd narrated that it was on Thursday, when ten nights had passed of Jumādā al-Ākhirah; he was sixty-four years old.[^i3.432]
 
-Of the report that Ṭalḥah shielded the Prophet ﷺ with his struck hand, it is said that Hushaym alone narrated it, and that it is of his early ḥadīth.[^i3.432]
+Of the report of al-Dāraquṭnī by the route of Hushaym, it is said that Hushaym alone narrated it, and that it is of his early ḥadīth.[^i3.432]
 
 ## References
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
