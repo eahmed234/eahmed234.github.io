@@ -414,3 +414,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I8.234.05 — «سفيان بن سعد» may be a misprint; reading taken: name as printed
 - 2026-12-15 · ledger · I8.234.06 — «تقدميني على فرط صدق», probably «تقدمين»; reading taken: "you are going ahead"
 - 2026-12-15 · ledger · I8.234.17 — «حمزة بنت عمرو», «بنت» perhaps a slip for «بن»; reading taken: Ḥamzah bint ʿAmr as printed
+- 2026-12-15 · rewrite · I8.232.10 — the last words of Abū Bakr's reply are uncertain; reading taken: the note says only that he "asked for time regarding her with them"
+- 2026-12-15 · rewrite · I8.234.05 — «سفيان بن سعد»; reading taken: "according to one report", transmitter not named
+- 2026-12-15 · rewrite · I8.234.17 — «حمزة بنت عمرو»; reading taken: the name is left out of the list ("among others")
