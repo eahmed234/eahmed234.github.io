@@ -41,7 +41,7 @@ Her father was Abū Bakr, ʿAbdullāh b. ʿUthmān, and her mother Umm Rūmān b
 
 ## Marriage to the Prophet ﷺ
 
-When [[Khadījah bint Khuwaylid|Khadījah]] ﵂ died in [[Makkah al-Mukarramah|Makkah]], Khawlah bint Ḥakīm, the wife of [[ʿUthmān b. Maẓʿūn]], asked the Prophet ﷺ whether he would not marry, offering him a virgin or a woman married before. The virgin she proposed was the daughter of the dearest of Allah's creation to him, ʿĀʾishah, and the other woman [[Sawdah bint Zamʿah]] ﵂. He sent her to mention him to both. Umm Rūmān welcomed the proposal and told her to wait for Abū Bakr, who asked whether ʿĀʾishah was fit for the Prophet ﷺ, being his brother's daughter. The Prophet ﷺ sent back word: "You are my brother in Islam, and your daughter is lawful for me." Abū Bakr then married her to him.[^i8.232]
+When [[Khadījah bint Khuwaylid|Khadījah]] ﵂ died, Khawlah bint Ḥakīm, the wife of [[ʿUthmān b. Maẓʿūn]], asked the Prophet ﷺ in [[Makkah al-Mukarramah|Makkah]] whether he would not marry, offering him a virgin or a woman married before. The virgin she proposed was the daughter of the dearest of Allah's creation to him, ʿĀʾishah, and the other woman [[Sawdah bint Zamʿah]] ﵂. He sent her to mention him to both. Umm Rūmān welcomed the proposal and told her to wait for Abū Bakr, who asked whether ʿĀʾishah was fit for the Prophet ﷺ, being his brother's daughter. The Prophet ﷺ sent back word: "You are my brother in Islam, and your daughter is lawful for me." Abū Bakr then married her to him.[^i8.232]
 
 She used to be mentioned for Jubayr b. Muṭʿim and named for him; this is also reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] through a chain that contains al-Kalbī. In a report of Ibn Abī Mulaykah, Abū Bakr said that he had given her to [[al-Muṭʿim b. ʿAdī|Muṭʿim]] for his son Jubayr, and asked to be left until he could ask them for her.[^i8.232]
 
@@ -51,7 +51,7 @@ He consummated the marriage when she was nine, in Shawwāl of the first year; in
 
 ## Kunyah
 
-Her kunyah was Umm ʿAbdillāh. It is said that she bore the Prophet ﷺ a son who died in infancy, but [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges that this is not established. It is also said that he gave her the kunyah after her sister's son, [[ʿAbdullāh b. al-Zubayr]] ﵄, and this account has come from her by several routes.[^i8.232]
+Her kunyah was Umm ʿAbdillāh. It is said that she bore the Prophet ﷺ a child who died in infancy, but [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges that this is not established. It is also said that he gave her the kunyah after her sister's son, [[ʿAbdullāh b. al-Zubayr]] ﵄, and this account has come from her by several routes.[^i8.232]
 
 ## Her merits
 
