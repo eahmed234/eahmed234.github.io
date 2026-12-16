@@ -344,3 +344,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · verify · S12.259.12, S12.260.01–03 — where al-Azharī's quoted words stop (and whether «قاله السهيلي» covers 260.02) is not marked, so who calls the Highest Companion the last word, and who says it contains the meaning of tawḥīd, is unclear; reading taken: no speaker named for either
 - 2026-12-09 · verify · S12.235.09 — «رواه يعقوب بن سفيان قال أبو عمر: لليلتين بقيتا منه»: what Yaʿqūb related is not marked; reading taken: Yaʿqūb related it, Abū ʿUmar gave the two nights remaining of Ṣafar
 - 2026-12-09 · fix · S 12:331 — whom «وتعقبه بعض العلماء بوجوه» takes up (Ibn Diḥyah, or the Maghribī who challenged Abū ʿUmar's consensus) is grammatically open, though the points listed defend the consensus; reading taken: some scholars raised objections in several points, no target named
+
+## ʿUmar b. al-Khaṭṭāb
+- 2026-12-15 · ledger · I4.484.04 — «كذا قال ابن الزبير» names no first name (the old note's "al-Zubayr b. Bakkār" is not on the page); reading taken: "Ibn al-Zubayr", as printed
+- 2026-12-15 · ledger · I4.484.06–07 — «جاء عنه» has no clear referent, and «وقيل بدون ذكر خليفة بسند له» is garbled; reading taken: birth dates stated as reported, the Elephant date as "it is said", no speaker named
+- 2026-12-15 · ledger · I4.485.10 — «وكان أحبهما إلى الله عمر بن الخطاب» is not marked as the report's or the author's; reading taken: stated with no speaker named
+- 2026-12-15 · ledger · I4.486.13–14 — the subject of «خرج» and of «امتنع» is not named in the print; reading taken: as printed, no subject added
