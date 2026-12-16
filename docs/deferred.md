@@ -406,3 +406,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · rewrite · I3.476.11/13 — the speaker of «وهو الذي قال لعمر: أنفر من قدر الله» and its occasion are open; reading taken: no speaker named
 - 2026-12-15 · rewrite · I3.475.06 — «وأمه أميمة…» may be part of al-Wāqidī's claim; reading taken: plain statement
 - 2026-12-15 · fix · I 3:478 — «ولا أشد حياء للعاقبة» may be a misprint; reading taken: as printed, "more modest regarding the outcome"
+
+## ʿĀʾishah bint Abī Bakr
+
+- 2026-12-15 · ledger · I8.232.10 — «حتى أسألها منهم فاستلبثها» looks misprinted; reading taken: "until I ask for her from them", the last word left as *istalbathahā*
+- 2026-12-15 · ledger · I8.232.11 — «عن الأسود، قالت» has no «عن عائشة»; reading taken: the first-person words are ʿĀʾishah's
+- 2026-12-15 · ledger · I8.234.05 — «سفيان بن سعد» may be a misprint; reading taken: name as printed
+- 2026-12-15 · ledger · I8.234.06 — «تقدميني على فرط صدق», probably «تقدمين»; reading taken: "you are going ahead"
+- 2026-12-15 · ledger · I8.234.17 — «حمزة بنت عمرو», «بنت» perhaps a slip for «بن»; reading taken: Ḥamzah bint ʿAmr as printed
