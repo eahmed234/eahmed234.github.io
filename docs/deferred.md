@@ -413,3 +413,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I8.196.13 — «وصحح عن عائشة» names no authenticator; reading taken: "it has been authenticated", no one named
 - 2026-12-15 · rewrite · I8.196.12 — no ledger entry gives the Ṣaḥīḥayn text of the Muzdalifah report; reading taken: the note gives the request and the leave, and omits ʿĀʾishah's closing wish
 - 2026-12-15 · fix · I8.197.04 — «إذا متنا صلى لنا عثمان بن مظعون» has no interrogative particle or question mark, though an unmarked question is possible; reading taken: as printed, a statement, "said to him that"
+
+## ʿĀʾishah bint Abī Bakr
+
+- 2026-12-15 · ledger · I8.232.10 — «حتى أسألها منهم فاستلبثها» looks misprinted; reading taken: "until I ask for her from them", the last word left as *istalbathahā*
+- 2026-12-15 · ledger · I8.232.11 — «عن الأسود، قالت» has no «عن عائشة»; reading taken: the first-person words are ʿĀʾishah's
+- 2026-12-15 · ledger · I8.234.05 — «سفيان بن سعد» may be a misprint; reading taken: name as printed
+- 2026-12-15 · ledger · I8.234.06 — «تقدميني على فرط صدق», probably «تقدمين»; reading taken: "you are going ahead"
+- 2026-12-15 · ledger · I8.234.17 — «حمزة بنت عمرو», «بنت» perhaps a slip for «بن»; reading taken: Ḥamzah bint ʿAmr as printed
+- 2026-12-15 · rewrite · I8.232.10 — the last words of Abū Bakr's reply are uncertain; reading taken: the note says only that he "asked for time regarding her with them"
+- 2026-12-15 · rewrite · I8.234.05 — «سفيان بن سعد»; reading taken: "according to one report", transmitter not named
+- 2026-12-15 · rewrite · I8.234.17 — «حمزة بنت عمرو»; reading taken: the name is left out of the list ("among others")
