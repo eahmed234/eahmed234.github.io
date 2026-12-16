@@ -3,114 +3,106 @@ title: ʿUthmān b. ʿAffān
 arabic: عثمان بن عفان
 aliases:
   - Dhū al-Nūrayn
-  - The Third Caliph
   - Amīr al-Muʾminīn
-  - Abū ʿAmr
+  - Uthman b. Affan
 type: person
 tags:
   - person
   - sahabi
   - caliph
-  - ashara_mubashsharah
-  - badri
   - umayyah
   - unverified
-birth: "6 years after the Year of the Elephant (576 CE, Makkah)"
-death: 18 Dhū al-Ḥijjah 35 AH (656 CE, martyred in Medina, aged 82; buried in al-Baqīʿ)
-reign: 23 AH – 35 AH (Third Rightly-Guided Caliph)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 382; vol. 4, p. 24; vol. 5, pp. 44–47, 435–436; vol. 11, pp. 33–36, 277–287); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 4, pp. 377–380, no. 5464)"
+name: ʿUthmān b. ʿAffān
+kunya:
+  - Abū ʿAbdillāh
+  - Abū ʿUmar
+epithet: Dhū al-Nūrayn
+nisbah: al-Qurashī al-Umawī
+father: ʿAffān
+mother: Arwā bint Kurayz
+lineage: ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams
+tribe: "[[Quraysh]]"
+clan: ʿAbd Shams
+birth: six years after the Elephant
+death: Dhū al-Ḥijjah 35 AH (day disputed)
+burial: Ḥashsh Kawkab, extending al-Baqīʿ
+spouses:
+  - "[[Ruqayyah bint Rasūlillāh]]"
+  - Umm Kulthūm bint Rasūlillāh
+role: Amīr al-Muʾminīn
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:377–379, no. 5464)"
 ---
 
 # ʿUthmān b. ʿAffān (عثمان بن عفان) ﵁
-*Abū ʿAbdillāh al-Umawī al-Qurashī — Dhū al-Nūrayn (Possessor of the Two Lights), Third Caliph*
+*Amīr al-Muʾminīn, Abū ʿAbdillāh and Abū ʿUmar, nicknamed Dhū al-Nūrayn*
 
-## 1. Lineage, Ancestry & Physical Description
-### Patrilineal Descent & Clan
-He is **ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams b. ʿAbd Manāf b. Quṣayy b. Kilāb al-Qurashī al-Umawī** (kunyas: **Abū ʿAbdillāh** and **Abū ʿAmr**; honorific: **Dhū al-Nūrayn**) (*al-Iṣābah*, 4:377; *Subul al-Hudā*, 11:237, 277). 
+ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams al-Qurashī al-Umawī, Amīr al-Muʾminīn, was born six years after the Elephant, on the sound view.[^i4.377] He became Muslim early, was twice a son-in-law of the Prophet ﷺ, emigrated to al-Ḥabashah, and was chosen as caliph after the killing of ʿUmar. He was himself killed in his house in Dhū al-Ḥijjah.[^i4.377][^i4.379]
 
-His lineage merges directly with the Messenger of Allāh ﷺ at their fourth-generation ancestor **ʿAbd Manāf b. Quṣayy** (*al-Iṣābah*, 4:377). As the foremost scion of **Banū Umayyah b. ʿAbd Shams**, he belonged to one of the two most illustrious and noble branches of **[[Quraysh]]**. Even in the pre-Islamic era (*Jāhiliyyah*), ʿUthmān was celebrated across Arabia for his consummate dignity, gentleness, immense commercial wealth, generosity, and unimpeachable morality, having never prostrated to an idol or consumed intoxicants (*Subul al-Hudā*, 11:277).
+## Family and description
 
-### Maternal Heritage & Sacred Kinship
-- **Mother**: **Arwā bint Kurayz b. Rabīʿah b. Ḥabīb b. ʿAbd Shams**, who embraced Islam and lived to witness her son's prominence (*al-Iṣābah*, 4:377; *Subul al-Hudā*, 11:277).
-- **Maternal Grandmother**: **Umm Ḥakīm al-Bayḍāʾ bint ʿAbd al-Muṭṭalib**, the paternal aunt of the Messenger of Allāh ﷺ and twin sister of the Prophet's father, ʿAbdullāh b. ʿAbd al-Muṭṭalib (*al-Iṣābah*, 4:377).
-- Through this maternal descent, ʿUthmān's mother Arwā was the direct first cousin of the Messenger of Allāh ﷺ, making ʿUthmān his first cousin once removed, and weaving an exceptionally tight bond of shared Hāshimite and Umayyad blood.
+His mother was Arwā bint Kurayz b. Rabīʿah b. Ḥabīb b. ʿAbd Shams, who became Muslim; her mother was al-Bayḍāʾ bint ʿAbd al-Muṭṭalib, paternal aunt of the Messenger of Allāh ﷺ.[^i4.377] He was of medium height, handsome of face, fine of skin, with a full beard and broad between the shoulders.[^i4.377]
 
-### Birth & Physical Appearance
-ʿUthmān was born six years after the Year of the Elephant on the soundest transmission (576 CE) (*al-Iṣābah*, 4:377). 
+One day the Prophet ﷺ sent a gift with a man to ʿUthmān, and the man was delayed. The Prophet ﷺ asked him, "What held you back? Were you not looking at ʿUthmān and Ruqayyah, marvelling at their beauty?"[^i4.377]
 
-He was distinguished by an exceptionally noble and striking appearance:
-- **Build**: Medium stature (*rabʿah*), neither overly tall nor short, possessing broad shoulders (*baʿīd mā bayn al-mankibayn*) and well-formed limbs (*al-Iṣābah*, 4:377).
-- **Facial Features**: Radiant and exceedingly handsome face (*ḥasan al-wajh*), delicate and soft skin (*raqīq al-basharah*), with a full, handsome beard that extended down his chest (*ʿaẓīm al-liḥyah*) (*al-Iṣābah*, 4:377). 
-- When the Prophet ﷺ dispatched a companion to the house of ʿUthmān and Ruqayyah, the companion lingered in wonder, prompting the Prophet ﷺ to ask: *"Did you linger marveling at the beauty of ʿUthmān and Ruqayyah?"* (*al-Iṣābah*, 4:377).
-- **Peerless Modesty**: He possessed supreme bashfulness and spiritual refinement. The Messenger of Allāh ﷺ stated of him:
-  > «أَلَا أَسْتَحِي مِنْ رَجُلٍ تَسْتَحِي مِنْهُ الْمَلَائِكَةُ؟»
-  > *"Shall I not feel bashful before a man from whom the angels feel bashful?!"* (*Subul al-Hudā*, 11:278).
+## Islam and marriages
 
----
+ʿUthmān became Muslim at the hand of Abū Bakr, who called to Islam those he trusted; al-Zubayr and Ṭalḥah became Muslim with him.[^i4.377] The Prophet ﷺ married his daughter [[Ruqayyah bint Rasūlillāh]] to ʿUthmān, and she died while she was with him, in the days of Badr. After her the Prophet ﷺ married her sister Umm Kulthūm to him, and for that reason he was nicknamed Dhū al-Nūrayn.[^i4.377] ʿAlī is reported to have said of him: "That is a man who is called in the Highest Assembly Dhū al-Nūrayn."[^i4.377][^i4.378]
 
-## 2. Marriages, Kinship Networks & Progeny
-ʿUthmān’s domestic alliances established sacred ties with the Prophetic household as well as prominent families across Quraysh and the wider tribes:
+When the Muslims were paired as brothers, ʿUthmān was paired with Aws b. Thābit b. al-Mundhir, brother of Ḥassān b. Thābit.[^s3.365]
 
-1. **[[Ruqayyah bint Rasūlillāh]]** ﵂:
-   - Daughter of the Messenger of Allāh ﷺ and **[[Khadījah bint Khuwaylid]]** ﵂. ʿUthmān wed her in Makkah, and together they undertook both the first and second migrations to Abyssinia (**[[al-Hijrah ilā al-Ḥabashah]]**) and subsequently the migration to Medina (**[[al-Hijrah ilā al-Madīnah]]**) (*al-Iṣābah*, 4:377; *Subul al-Hudā*, 2:382; 11:33).
-   - **Children**: Bore him **ʿAbdullāh b. ʿUthmān**, after whom ʿUthmān took his principal kunya Abū ʿAbdillāh; the child passed away in infancy in 4 AH (*al-Iṣābah*, 4:377; *Subul al-Hudā*, 11:34). Ruqayyah fell gravely ill and passed away in Medina in Ramaḍān 2 AH while the Muslim army was victorious at Badr (*al-Iṣābah*, 4:377; *Subul al-Hudā*, 4:24; 11:34).
-2. **Umm Kulthūm bint Rasūlillāh** ﵂:
-   - Second daughter of the Messenger of Allāh ﷺ. In Rabīʿ al-Awwal 3 AH, the Prophet ﷺ wed her to ʿUthmān to succeed her deceased sister Ruqayyah (*Subul al-Hudā*, 11:36, 278). She remained with him until her passing in Shaʿbān 9 AH without bearing children (*Subul al-Hudā*, 11:36).
-   - Upon her death, the Prophet ﷺ expressed his love and honor for ʿUthmān: *"Were I to have forty daughters, I would marry them to ʿUthmān one after another until none remained!"* (*Subul al-Hudā*, 11:36, 278). Because no other man in human history wed two daughters of a Prophet, ʿUthmān was proclaimed **Dhū al-Nūrayn** ("Possessor of the Two Lights") by the heavenly assembly (*al-Iṣābah*, 4:377–378; *Subul al-Hudā*, 11:278).
-3. **Fāṭimah bint al-Walīd b. ʿAbd Shams**:
-   - Qurashī noblewoman from his own clan of ʿAbd Shams; bore him **al-Walīd** and **Saʿīd**.
-4. **Fākhitah bint Ghazwān**:
-   - Sister of the prominent early Companion **ʿUtbah b. Ghazwān** ﵁; bore him **ʿAbdullāh the younger**.
-5. **Umm ʿAmr bint Jundub al-Azdiyyah**:
-   - Bore him **ʿAmr**, **Khālid**, **Abān** (the prominent scholar and governor of Medina), **ʿUmar**, and **Maryam**.
-6. **Asmāʾ bint Abī Jahl b. Hishām**:
-   - Bore him **al-Mughīrah**.
-7. **Nāʾilah bint al-Farāfiṣah al-Kalbiyyah**:
-   - Noblewoman from the Banū Kalb confederacy. She was renowned for her intellect, eloquent speech, and heroic loyalty. During the insurrection and siege of ʿUthmān's home, she threw herself over ʿUthmān, intercepting sword strokes with her bare hands and suffering severed fingers in his defense; she bore him **ʿAnbasah** and **Maryam**.
+## Emigration to al-Ḥabashah
 
----
+ʿUthmān was the first of the emigrants to go to al-Ḥabashah, together with his wife Ruqayyah.[^i4.378][^s2.363] When he said to the Prophet ﷺ, "Our first hijrah, and this the last, and you are not with us?", the Prophet ﷺ replied: "You are emigrants to Allāh Most High and to me; you have these two hijrahs together." ʿUthmān said: "Then that is enough for us, O Messenger of Allāh."[^s2.389]
 
-## 3. Key Sīrah Milestones
-### Earliest Conversion & Abyssinian Migration
-ʿUthmān was among the foremost vanguard to embrace Islam, accepting the faith at the invitation of his close friend **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*al-Iṣābah*, 4:377; *Subul al-Hudā*, 11:277). Facing severe familial persecution from his uncle al-Ḥakam b. Abī al-ʿĀṣ, he stood unwavering. In the fifth year of Prophethood, he led the first group of emigrants with his wife Ruqayyah across the Red Sea in **[[al-Hijrah ilā al-Ḥabashah]]**, prompting the Prophet ﷺ to proclaim:
-> *"May Allāh accompany them! ʿUthmān is the first person to migrate with his family for Allāh's sake after the Prophet Lūṭ!"* (*Subul al-Hudā*, 2:382; 11:33).
+## Badr, al-Ḥudaybiyah and Tabūk
 
-### Status at Badr (2 AH)
-As the Muslim army marched toward **[[Ghazwat Badr al-Kubrā]]**, Ruqayyah lay incapacitated with smallpox. The Prophet ﷺ explicitly commanded ʿUthmān to remain at her bedside in Medina to care for her, assuring him:
-> *"You shall have the reward and spoils of a man who participated at Badr!"* (*al-Iṣābah*, 4:378; *Subul al-Hudā*, 4:24; 11:278).
-The Prophet ﷺ formally allocated ʿUthmān his full military share of the spoils and war booty, enrolling him canonically among the veterans of **[[Ahl Badr]]** (*al-Iṣābah*, 4:378; *Subul al-Hudā*, 4:24).
+He stayed behind from Badr to nurse Ruqayyah, and the Prophet ﷺ wrote down for him his share and his reward.[^i4.378] He was also absent from the Pledge of al-Riḍwān, because the Prophet ﷺ had sent him to Makkah. It was spread about that they had killed him, and that was the cause of the pledge; the Prophet ﷺ struck one of his hands on the other and said: "This is on behalf of ʿUthmān."[^i4.378] See [[Bayʿat al-Riḍwān]].
 
-### The Endowment of Biʾr Rūmah
-Upon arriving in Medina, the Muhājirūn found fresh potable water scarce and controlled by an exploitative well owned by a man of Banū Ghifār (or a Jewish resident), who sold a waterskin for a measure of grain (*mudd*). The Messenger of Allāh ﷺ asked who would purchase it in exchange for a spring in Paradise. ʿUthmān purchased **[[Biʾr Rūmah]]** for thirty-five thousand dirhams and endowed it as a universal public waqf for all Muslims (*al-Iṣābah*, 4:378; *Subul al-Hudā*, 11:280).
+At Tabūk he equipped a third of the army,[^s5.435] and he also provided mounts for three men, after what he had equipped of the army.[^s5.440] The Prophet ﷺ left him as his deputy over Madinah on the expedition of Dhū Amr.[^s4.176]
 
-### Plenipotentiary of Ḥudaybiyah & Bayʿat al-Riḍwān (6 AH)
-At **[[Ṣulḥ al-Ḥudaybiyah]]**, the Prophet ﷺ selected ʿUthmān as his supreme envoy to enter Makkah and negotiate terms with Quraysh under the clan protection of Banū Umayyah (*Subul al-Hudā*, 5:44). When Quraysh detained ʿUthmān and rumors spread that he had been assassinated, the Prophet ﷺ summoned the 1,400 companions beneath the acacia tree to swear **[[Bayʿat al-Riḍwān]]** unto death. Placing his right hand into his left, the Messenger of Allāh ﷺ declared:
-> «اللَّهُمَّ هَذِهِ عَنْ عُثْمَانَ!»
-> *"O Allāh, this hand is on behalf of ʿUthmān!"* (*al-Iṣābah*, 4:378; *Subul al-Hudā*, 5:46; 11:279).
+When his house was besieged, he adjured the Companions by several things, among them his equipping the army of hardship, the Prophet's ﷺ taking the pledge on his behalf under the tree when he had sent him to Makkah, and his buying the well of Rūmah; this has come by many well-known sound routes.[^i4.378]
 
-### Outfitting Jaysh al-ʿUsrah at Tabūk (9 AH)
-During extreme summer heat and drought before **[[Ghazwat Tabūk]]**, the Prophet ﷺ appealed for the outfitting of the distressed army (*Jaysh al-ʿUsrah*). ʿUthmān responded with unprecedented magnanimity:
-- Outfitted three hundred fully-equipped camels with saddles and gear (*thalāthamāʾah baʿīr bi-aḥlāsihā wa-aqtābihā*), and according to other accounts up to nine hundred camels and one hundred horses (*Subul al-Hudā*, 5:435–436; 11:280).
-- Brought one thousand gold dinars in his sleeve and poured them into the lap of the Messenger of Allāh ﷺ (*al-Iṣābah*, 4:378; *Subul al-Hudā*, 5:435; 11:280).
-The Prophet ﷺ turned the gold pieces in his hands with boundless joy, proclaiming repeatedly:
-> «مَا ضَرَّ عُثْمَانَ مَا عَمِلَ بَعْدَ الْيَوْمِ!»
-> *"Nothing ʿUthmān does after today can ever harm him!"* (*al-Iṣābah*, 4:378; *Subul al-Hudā*, 5:435; 11:280).
+## Merits
 
----
+It has come by many successive lines that the Messenger of Allāh ﷺ gave him the glad tidings of Paradise, counted him among the people of Paradise, and bore witness for him of martyrdom.[^i4.377] Al-Tirmidhī related from Ṭalḥah that the Prophet ﷺ said: "Every prophet has a companion, and my companion in Paradise is ʿUthmān"; al-Tirmidhī said of this report that it is *gharīb*, its chain is not strong, and it is broken (*munqaṭiʿ*).[^i4.378][^i4.378n]
 
-## 4. Caliphate, Martyrdom & Legacy
-Chosen as the Third Caliph by the consultative Shūrā led by **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁ in Muḥarram 24 AH (or late Dhū al-Ḥijjah 23 AH) (*al-Iṣābah*, 4:379), ʿUthmān governed for nearly twelve years:
-- **Territorial Expansion**: Expanded the Islamic state across North Africa, Cyprus, Armenia, and Khurasan.
-- **The Canonical Qurʾānic Codex**: Recognizing regional dialectical divergences among reciters in border garrisons, ʿUthmān commissioned **[[Zayd b. Thābit]]** ﵁, ʿAbdullāh b. al-Zubayr, Saʿīd b. al-ʿĀṣ, and ʿAbd al-Raḥmān b. al-Ḥārith b. Hishām to transcribe the authoritative master codices (*al-Maṣāḥif al-ʿUthmāniyyah*) in the dialect of Quraysh, uniting the Ummah on a single orthographic standard (*Subul al-Hudā*, 2:27 n. 1; 11:282).
-- **Expansion of al-Masjid al-Nabawī**: Financed the substantial physical expansion and architectural embellishment of the Prophet's Mosque in Medina using carved stone and teak wood.
+Ibn Masʿūd said, when the pledge was given to ʿUthmān: "We have pledged to the best of us."[^i4.378] ʿAlī said: "ʿUthmān was the one of us who most kept the ties of kinship," and ʿĀʾishah said, when news of his killing reached her: "They killed him, and he was the one of them who most kept the ties of kinship and the most God-fearing of them toward the Lord."[^i4.378] A servant of his reported that he would not wake a sleeper of his household unless he found him awake, in which case he would call him and hand him his water for ablution, and that he used to fast continually.[^i4.378][^i4.379]
 
-### Siege & Martyrdom
-When political agitators from provincial garrisons converged upon Medina and besieged his residence (*al-Dār*), demanding his abdication, ʿUthmān recalled the Prophet's prophecy: *"O ʿUthmān! Allāh may clothe you in a garment; if the hypocrites seek to strip it from you, do not take it off for them"* (*Subul al-Hudā*, 11:280). He strictly forbade the Companions and their sons from drawing weapons in his defense to ensure no blood was shed on his account (*al-Iṣābah*, 4:379).
+He related from the Prophet ﷺ, and from Abū Bakr and ʿUmar. Those who related from him include his children ʿAmr, Abān and Saʿīd, his cousin Marwān b. al-Ḥakam, and, from the Companions, Ibn Masʿūd, Ibn ʿUmar, Ibn ʿAbbās, Ibn al-Zubayr, Zayd b. Thābit, ʿImrān b. Ḥuṣayn and Abū Hurayrah; from the Tābiʿūn, al-Aḥnaf, Saʿīd b. al-Musayyab, Abū Wāʾil, Abū ʿAbd al-Raḥmān al-Sulamī and Muḥammad b. al-Ḥanafiyyah, among others.[^i4.378]
 
-On Friday, 18 Dhū al-Ḥijjah 35 AH, after the afternoon prayer (*ʿAṣr*), while fasting and reciting the Qurʾān (upon the verse: *«Allāh will suffice you against them, and He is the Hearing, the Knowing»*, 2:137), mutineers scaled the walls and struck him down (*al-Iṣābah*, 4:379; *Subul al-Hudā*, 11:285–286). He was martyred at the age of eighty-two years and several months (*al-Iṣābah*, 4:379). He was laid to rest on Saturday night between Maghrib and ʿIshāʾ in **Ḥushsh Kawkab**, an orchard plot he had purchased during his life to expand **[[Jannat al-Baqīʿ]]** (*al-Iṣābah*, 4:379).
+## The caliphate
 
----
+ʿUmar entrusted the matter to six men and ordered them to choose one; they put the choice in the hands of ʿAbd al-Raḥmān b. ʿAwf, who chose ʿUthmān, and they pledged to him.[^i4.379] It is said that this was on Saturday, the first of al-Muḥarram of year 24; al-Zubayr b. Bakkār says it was on Monday, when one night remained of Dhū al-Ḥijjah of year 23.[^i4.379]
 
-## 5. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 377–380, entry no. 5464 (*ʿUthmān b. ʿAffān*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 382; vol. 4, p. 24; vol. 5, pp. 44–47, 435–436; vol. 11, pp. 33–36, 277–287.
+The governors of the provinces were his relatives: Muʿāwiyah over all of al-Shām, Saʿīd b. al-ʿĀṣ over al-Baṣrah, ʿAbdullāh b. Saʿd b. Abī Sarḥ over Egypt and ʿAbdullāh b. ʿĀmir over Khurāsān. Those who made the ḥajj would complain of their governor, and ʿUthmān, who was gentle in disposition and abundant in kindness and forbearance, would replace some of his governors and so satisfy them, then return them afterwards.[^i4.379]
+
+## The killing
+
+The people of Egypt travelled complaining of Ibn Abī Sarḥ; ʿUthmān dismissed him and wrote them a letter appointing Muḥammad b. Abī Bakr al-Ṣiddīq, and they were content. On the road they saw a rider on a mount and questioned him; he told them he was from ʿUthmān with a letter confirming Ibn Abī Sarḥ in place and punishing a number of their notables. They took the letter, returned and confronted ʿUthmān with it; he swore that he had not written it nor given permission, and they said: "Hand over your scribe." His scribe was his cousin Marwān b. al-Ḥakam, and ʿUthmān feared they would kill him, so they became angry and besieged ʿUthmān in his house.[^i4.379]
+
+In the days of the siege he said: "I will not leave the abode of my hijrah and my neighbouring the Messenger of Allāh ﷺ in it."[^s12.359] A group gathered to protect him, and he forbade them to fight, until the attackers climbed over to him from house to house, entered upon him and killed him. That weighed heavily on the people of goodness among the Companions and others, and the door of discord opened.[^i4.379]
+
+He was killed on Friday, when eighteen nights of Dhū al-Ḥijjah had passed, after the ʿaṣr, and was buried on the night of Saturday between al-Maghrib and al-ʿIshāʾ in Ḥashsh Kawkab, which he had bought and with which he extended [[Jannat al-Baqīʿ]].[^i4.379]
+
+## Disputed points
+
+**The day of his death.** Ibn Isḥāq said that he was killed at the head of eleven years, eleven months and twenty-two days of his caliphate, which would be the twenty-second of Dhū al-Ḥijjah of year 35. Another authority said he was killed on the seventeenth, and it is said on the eighteenth; Aḥmad related this from Isḥāq b. al-Ṭabbāʿ, from Abū Maʿshar.[^i4.379]
+
+**His age.** He was killed at the age of eighty-two years and some months, on the sound, well-known view. It is said that he was younger than that, and Abū Muḥammad b. Ḥazm claimed that he had not reached eighty.[^i4.379]
+
+## References
+
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar al-ʿAsqalānī.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+
+[^i4.377]: *al-Iṣābah*, no. 5464 (4:377); the report of the gift from al-Zubayr b. Bakkār, from Muḥammad b. Sallām al-Jumaḥī, from Abū al-Miqdām, freedman of ʿUthmān; the account of his conversion from Ibn Isḥāq; the sayings on his marriages, as continuing Ibn Isḥāq's quotation; ʿAlī's saying from Abū Khaythamah, *Faḍāʾil al-Ṣaḥābah*, by way of al-Ḍaḥḥāk, from al-Nazzāl b. Sabrah.
+[^i4.378]: *al-Iṣābah*, no. 5464 (4:378); al-Tirmidhī's report by way of al-Ḥārith b. ʿAbd al-Raḥmān, from Ṭalḥah; Ibn al-Mubārak's report in *al-Zuhd*, from al-Zubayr b. ʿAbdillāh, from his grandmother.
+[^i4.378n]: *al-Iṣābah*, 4:378 n. 1 (taḥqīq), on al-Tirmidhī's report, no. 3698.
+[^i4.379]: *al-Iṣābah*, no. 5464 (4:379); the choice of ʿUthmān also in al-Bukhārī, in the story of the killing of ʿUmar; the Monday pledge and the Friday killing from al-Zubayr b. Bakkār; the editors note that the passage on the servant (4:378–379) is missing from manuscript A (n. 1, taḥqīq).
+[^s2.363]: *Subul al-Hudā*, 2:363.
+[^s2.389]: *Subul al-Hudā*, 2:389, from Ibn Saʿd.
+[^s3.365]: *Subul al-Hudā*, 3:365.
+[^s4.176]: *Subul al-Hudā*, 4:176.
+[^s5.435]: *Subul al-Hudā*, 5:433, 435 (the expedition of [[Ghazwat Tabūk]]).
+[^s5.440]: *Subul al-Hudā*, 5:440, adding from Muḥammad b. ʿUmar.
+[^s12.359]: *Subul al-Hudā*, 12:359.
