@@ -72,6 +72,11 @@ Also:
   year 1, 11–22 → 2, 23–34 → 3…; a rival date the page itself rejects as an error, weak or not the sound view does not count,
   one it merely reports does); if not, correct or remove it. **Aliases**: a substantively different
   name with no entry goes; spelling variants and English renderings of the note's name stay;
+- **links** — each wikilink points to the person, tribe, place or event the sentence means, not a namesake
+  (Abū Dharr al-Harawī the transmitter is not Abū Dharr al-Ghifārī; "Ibn ʿUmar" beside Ibn Isḥāq and Ibn Saʿd
+  may be al-Wāqidī). `link_notes.py` adds links by name, so unlinking a wrong one is not enough: also add the
+  phrase to `"skip"` under this note in `link_names.json`, or it comes back. A person or event with a note,
+  mentioned and never linked, gets its link;
 - names are as the ledger prints them, and recurring phrases follow `ledger/GLOSSARY.md`;
 - **attribution scope** — for each `via` entry, re-read the Arabic: do the authority's words really run to
   the end of the snippet, or does the author's own narrative resume? If it can be read both ways, take the

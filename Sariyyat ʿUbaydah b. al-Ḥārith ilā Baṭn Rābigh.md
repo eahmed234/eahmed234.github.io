@@ -49,7 +49,7 @@ Two men fled from the unbelievers to the Muslims: [[al-Miqdād b. ʿAmr]] al-Bah
 
 **The number of riders.** The chapter heading gives sixty or eighty.[^s6.13]
 
-**The year.** More than one of the biographers mention this expedition in the first year. Abū al-Aswad in his *Maghāzī*, connected by Ibn ʿĀʾidh from Ibn ʿAbbās, relates that when the Prophet ﷺ reached [[Ghazwat al-Abwāʾ|al-Abwāʾ]] he sent ʿUbaydah b. al-Ḥārith with sixty men; that would place it in the second year, and some of the biographers say so explicitly. Allah knows best.[^s6.13]
+**The year.** More than one of the biographers mention this expedition in the first year. Abū al-Aswad in his *Maghāzī*, connected by Ibn ʿĀʾidh from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], relates that when the Prophet ﷺ reached [[Ghazwat al-Abwāʾ|al-Abwāʾ]] he sent ʿUbaydah b. al-Ḥārith with sixty men; that would place it in the second year, and some of the biographers say so explicitly. Allah knows best.[^s6.13]
 
 ## References
 

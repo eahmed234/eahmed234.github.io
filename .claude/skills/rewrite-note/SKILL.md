@@ -76,12 +76,19 @@ ledger leaves unclear — and then correct the ledger first.
 - «…» quotations are copied from a snippet, whole. Otherwise paraphrase without guillemets.
 - Ṣaḥīḥayn precedence: where a `K`/`M` entry covers the event, give its wording and present the other as
   "in another report".
-- Links: check names before writing, and copy the spelling it prints:
+- **Link.** The links are the point of a wiki: the first mention in the body of every person, tribe, place,
+  event and sūrah that has a note is a wikilink, `[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁` where the prose uses a
+  short name; a frontmatter link does not count as the first mention. Every link target of the old note
+  (listed in the packet) that the new prose still mentions stays linked. Prefer the event to the place when
+  the event is meant: "the day of [[Ghazwat Badr al-Kubrā|Badr]]". Check names before writing, and copy
+  the spelling it prints:
   ```bash
   python3 audit.py --exists "Saʿd b. Muʿādh" "Banū Qurayẓah"
   ```
   Leave names without a note as plain text. Do not link a person the ledger does not identify
-  (a bare "Bashīr b. ʿAbd al-Mundhir" is not thereby "Abū Lubābah").
+  (a bare "Bashīr b. ʿAbd al-Mundhir" is not thereby "Abū Lubābah"). Not in headings, the epithet line,
+  «…» or References. After the last Write, `python3 link_notes.py "<name>"` links the full names and safe
+  short names you missed (in QUEUE MODE the script runs it for you).
 - Frontmatter details: a value containing a wikilink is quoted (`location: "[[Badr]]"`); multi-valued keys
   are YAML lists; tags are `type` first, then era (`makkan_era`), Hijrī year (`2-ah`), role (`sahabi`,
   `badri`, `ansari`, `muhajir`…), topic, and `unverified` — reuse tags already in the vault.

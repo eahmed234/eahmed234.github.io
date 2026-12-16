@@ -1,0 +1,226 @@
+{
+ "names": {
+  "Makkah": "Makkah al-Mukarramah",
+  "Madinah": "al-Madīnah al-Munawwarah",
+  "al-Madīnah": "al-Madīnah al-Munawwarah",
+  "Anṣār": "al-Anṣār",
+  "Muhājirūn": "al-Muhājirūn",
+  "Khazraj": "al-Khazraj",
+  "Aws": "al-Aws",
+  "Abū Bakr": "Abū Bakr al-Ṣiddīq",
+  "Ibn ʿAbbās": "ʿAbdullāh b. ʿAbbās",
+  "Ibn Masʿūd": "ʿAbdullāh b. Masʿūd",
+  "Ibn ʿUmar": "ʿAbdullāh b. ʿUmar",
+  "Ibn Umm Maktūm": "ʿAbdullāh b. Umm Maktūm",
+  "Ibn Ḥajar": "Ibn Ḥajar al-ʿAsqalānī",
+  "Abū Jahl": "Abū Jahl (ʿAmr b. Hishām)",
+  "Abū Ṭalḥah": "Abū Ṭalḥah al-Anṣārī",
+  "Abū Dharr": "Abū Dharr al-Ghifārī",
+  "Abū Mūsā": "Abū Mūsā al-Ashʿarī",
+  "Abū Qatādah": "Abū Qatādah al-Anṣārī",
+  "Abū ʿUbaydah": "Abū ʿUbaydah b. al-Jarrāḥ",
+  "Abū Ayyūb": "Abū Ayyūb al-Anṣārī",
+  "Abū Lubābah": "Abū Lubābah b. ʿAbd al-Mundhir",
+  "al-Najāshī": "al-Najāshī (Aṣḥamah)",
+  "al-ʿAbbās": "al-ʿAbbās b. ʿAbd al-Muṭṭalib",
+  "ʿĀʾishah": "ʿĀʾishah bint Abī Bakr",
+  "Khadījah": "Khadījah bint Khuwaylid",
+  "Fāṭimah": "Fāṭimah al-Zahrāʾ",
+  "Ibn Ubayy": "ʿAbdullāh b. Ubayy b. Salūl",
+  "ʿAbdullāh b. Ubayy": "ʿAbdullāh b. Ubayy b. Salūl",
+  "Hawāzin": "Banū Hawāzin",
+  "Thaqīf": "Banū Thaqīf",
+  "Khuzāʿah": "Banū Khuzāʿah",
+  "Hudhayl": "Banū Hudhayl",
+  "Sulaym": "Banū Sulaym",
+  "al-Quds": "Bayt al-Maqdis",
+  "Jerusalem": "Bayt al-Maqdis",
+  "al-Ḥabashah": "Abyssinia",
+  "al-Baqīʿ": "Jannat al-Baqīʿ",
+  "Salʿ": "Jabal Salʿ",
+  "Umm ʿUmārah": "Nusaybah bint Kaʿb",
+  "Mālik b. ʿAwf": "Mālik b. ʿAwf al-Naṣrī",
+  "Marthad b. Abī Marthad": "Marthad b. Abī Marthad al-Ghanawī",
+  "Budayl b. Warqāʾ": "Budayl b. Warqāʾ al-Khuzāʿī",
+  "Asmāʾ bint ʿUmays": "Asmāʾ bint ʿUmays",
+  "al-Iṣābah": "al-Iṣābah fī Tamyīz al-Ṣaḥābah",
+  "Iblīs": "Iblīs",
+  "the Prophet's Mosque": "al-Masjid al-Nabawī",
+  "Quṣayy": "Quṣayy b. Kilāb",
+  "Dār al-Arqam": "Dār al-Arqam",
+  "ʿĀm al-Fīl": "ʿĀm al-Fīl",
+  "ʿArafah": "ʿArafāt"
+ },
+ "honorific": {
+  "ʿUmar": "ʿUmar b. al-Khaṭṭāb",
+  "ʿAlī": "ʿAlī b. Abī Ṭālib",
+  "ʿUthmān": "ʿUthmān b. ʿAffān",
+  "Bilāl": "Bilāl b. Rabāḥ",
+  "Anas": "Anas b. Mālik",
+  "Jābir": "Jābir b. ʿAbdillāh",
+  "al-Zubayr": "al-Zubayr b. al-ʿAwwām",
+  "Ṭalḥah": "Ṭalḥah b. ʿUbaydillāh",
+  "Usāmah": "Usāmah b. Zayd",
+  "Jaʿfar": "Jaʿfar b. Abī Ṭālib",
+  "Ḥamzah": "Ḥamzah b. ʿAbd al-Muṭṭalib",
+  "Ḥafṣah": "Ḥafṣah bint ʿUmar",
+  "Maymūnah": "Maymūnah bint al-Ḥārith",
+  "Ṣafiyyah": "Ṣafiyyah bint Ḥuyayy",
+  "Ruqayyah": "Ruqayyah bint Rasūlillāh",
+  "Zaynab": "Zaynab bint Jaḥsh",
+  "Asmāʾ": "Asmāʾ bint Abī Bakr",
+  "Sawdah": "Sawdah bint Zamʿah",
+  "Abū Sufyān": "Abū Sufyān b. Ḥarb",
+  "Ṣuhayb": "Ṣuhayb b. Sinān",
+  "ʿAmmār": "ʿAmmār b. Yāsir",
+  "Salmān": "Salmān al-Fārisī",
+  "Khubayb": "Khubayb b. ʿAdī"
+ },
+ "patterns": [
+  [
+   "\\bAt (Badr)(?![\\wʿʾ-])",
+   "Ghazwat Badr al-Kubrā"
+  ],
+  [
+   "\\bAt (Uḥud)(?![\\wʿʾ-])",
+   "Ghazwat Uḥud"
+  ],
+  [
+   "\\bAt (Khaybar)(?![\\wʿʾ-])",
+   "Ghazwat Khaybar"
+  ],
+  [
+   "\\bAt (Tabūk)(?![\\wʿʾ-])",
+   "Ghazwat Tabūk"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Badr)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat Badr al-Kubrā"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Uḥud)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat Uḥud"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Khaybar)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat Khaybar"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Ḥunayn)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat Ḥunayn"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Tabūk)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat Tabūk"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Muʾtah)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat Muʾtah"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(the Trench|al-Khandaq)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat al-Khandaq"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(al-Ḥudaybiyah)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ṣulḥ al-Ḥudaybiyah"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Biʾr Maʿūnah)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Maʾsāt Biʾr Maʿūnah"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(al-Rajīʿ)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Sariyyat al-Rajīʿ"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Banū Qaynuqāʿ)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat Banī Qaynuqāʿ"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Banū al-Naḍīr)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat Banī al-Naḍīr"
+  ],
+  [
+   "(?i:\\b(?:(?<!first )(?:day|battle|campaign|expedition|raid|people|fighters|prisoners|captives|dead|slain|martyrs|men|year|victory|defeat) of|(?:present|killed|fought|martyred|captured|wounded|attended|witnessed|fell|missed)(?: at| in)?|after|before|since|until|except) )(Banū Qurayẓah)(?![\\wʿʾ-]| al-Mawʿid| al-Ṣafrāʾ)",
+   "Ghazwat Banī Qurayẓah"
+  ],
+  [
+   "((?:C|c)onquest of Makkah)",
+   "Fatḥ Makkah"
+  ],
+  [
+   "(?:day|year|before|after|until) (?:of )?(the Conquest)(?! of)",
+   "Fatḥ Makkah"
+  ],
+  [
+   "((?:F|f)arewell (?:P|p)ilgrimage)",
+   "Ḥajjat al-Wadāʿ"
+  ],
+  [
+   "((?:C|c)onstitution of Mad(?:inah|īnah))",
+   "Dustūr al-Madīnah"
+  ],
+  [
+   "(pledge of (?:al-)?Riḍwān)",
+   "Bayʿat al-Riḍwān"
+  ],
+  [
+   "(?:al-Bukhārī and|al-Bukhārī,|and al-Bukhārī,) (Muslim)(?![\\wʿʾ])",
+   "Muslim"
+  ],
+  [
+   "(?:by|reported in|and) (Muslim),? from",
+   "Muslim"
+  ],
+  [
+   "(Muslim)(?=’s|'s) (?:report|wording|version|chain|narration)",
+   "Muslim"
+  ],
+  [
+   "(?<![\\wʿʾ-])(?:the|his|after|before) ([Hh]ijrah)(?! (?:to|of) (?:al-Ḥabashah|Abyssinia))(?![\\wʿʾ])",
+   "al-Hijrah ilā al-Madīnah"
+  ],
+  [
+   "months after (al-Ṭāʾif)(?![\\wʿʾ-])",
+   "Ghazwat al-Ṭāʾif"
+  ]
+ ],
+ "never": [
+  "Muslim",
+  "Badr",
+  "Yāsir b. ʿĀmir"
+ ],
+ "skip": {
+  "Bināʾ al-Masjid al-Nabawī": [
+   "Abū Dharr and al-Aṣīlī"
+  ],
+  "Dustūr al-Madīnah": [
+   "Abū Rāfiʿ Salām"
+  ],
+  "Ghazwat Banī Qaynuqāʿ": [
+   "al-Rawḥāʾ and al-Bayḍāʾ"
+  ],
+  "Ghazwat Banī al-Naḍīr": [
+   "Ibn Isḥāq, Ibn ʿUmar, Ibn Saʿd",
+   "Abū Rāfiʿ Sallām"
+  ],
+  "Ghazwat Ḥamrāʾ al-Asad": [
+   "Banū Sahm"
+  ],
+  "Maʾsāt Biʾr Maʿūnah": [
+   "name being Kaʿb b. Mālik",
+   "brother of Ubayy b. Muʿādh, Aws"
+  ],
+  "Mawlid al-Nabī": [
+   "Banū Asad",
+   "al-Najāshī"
+  ],
+  "Bayʿat al-ʿAqabah al-Thāniyah": [
+   "Abū Dharr"
+  ],
+  "Ghazwat Khaybar": [
+   "households of Aws"
+  ]
+ }
+}

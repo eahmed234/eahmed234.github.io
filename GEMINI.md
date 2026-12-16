@@ -96,4 +96,6 @@ resolve each) · `--no-content` (structural checks; must pass) · `--ledger` (sn
 and the audit's limits: `docs/handbook.md`, "Audit tooling". **Make many small changes in one command or one
 file write, never as a chain of single edits.**
 
+`python3 link_notes.py "<note>"` — wikilinks the first mention in the body of every name that has a note (`--dry` shows them, `--check` counts them); short names and exceptions are in `link_names.json`. Run it after writing or rewriting a note; the queue does so itself.
+
 `python3 spot_check.py make|ingest|status` — the owner's acceptance sampling: a random sample of claims from finished notes goes to a reader of Arabic on one HTML sheet, and the verdicts come back as PASS or FAIL for the batch; it edits no note, ledger or tag (`docs/handbook.md`, "Spot checks").

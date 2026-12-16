@@ -27,6 +27,7 @@ Layout (repository root):
 | `site_nav.py` | Post-build step: Contents sidebar built from the hub, frontmatter infoboxes, chronological prev/next links |
 | `site_search.py` | Post-build step: other names and spellings in the search index, redirects, disambiguation pages (see `docs/site.md`) |
 | `site_search.json` | Hand-kept search names and alias rulings read by `audit.py` and `site_search.py` |
+| `link_notes.py`, `link_names.json` | Links the first mention of every name that has a note, without a model (see **Links between notes**); the short names it may link, and the phrases it must not |
 | `review/` | Generated source sheets and triage reports — git-ignored, Quartz-ignored |
 | `.claude/skills/`, `rewrite-queue.sh` | The ledger / rewrite / verify / blind-audit / fix procedures, and the script that runs them over `review/queue.txt` |
 | `docs/queue-done.txt`, `docs/queue-done.<skill>.txt` | Notes the queue has finished (all steps, or one skill run with `ONLY=`); `queue-done.audit-note.txt` lists every note that has passed the blind audit |
@@ -187,6 +188,17 @@ Match a note's depth to its counterparts, not to these, unless the user asks for
 **Unresolved links are intentional.** Links are written eagerly so the graph connects when a note is
 created; ~83 targets currently have no note. **Do not "fix" unresolved links by removing them.** When
 creating a note for one, give it the full frontmatter and body skeleton for its type, and add it to the hub.
+
+**Links between notes.** Every person, tribe, place, event and sūrah with a note is linked at its first
+mention in the body. The first 41 notes of the rewrite queue lost most of their links, because the rewrite
+skill said how to spell a link and never to make one, and nothing counted them (repaired 2026-12-15).
+Now the skill asks for them and `rewrite-queue.sh` runs `link_notes.py` on the note at each commit after
+the ledger, so the verify session reads the links too. The script wraps words that are already there and
+refuses to change the visible text. It uses titles and `link_names.json`, never a note's `aliases:`, which
+are search aids and often shared. A wrong link (a namesake) is removed from the note **and** its phrase
+added to `"skip"` under that note in `link_names.json`; otherwise the next run restores it. A new short
+name goes in `"names"` only if it means one person throughout the vault, in `"honorific"` if only when
+﵁ or ﵂ follows. After editing that file, run `python3 link_notes.py --done --dry` and read the output.
 
 ## Verification status — `unverified` / `verified` (human-only)
 

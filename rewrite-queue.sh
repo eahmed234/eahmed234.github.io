@@ -343,7 +343,11 @@ stray_writes() {
 LIMIT="${LIMIT:-0}"     # LIMIT=10 ./rewrite-queue.sh list.txt  → stop after ten notes
 
 commit_step() {   # commit_step <note> <what> [<extra path>…] — commit what the session changed: notes in the root, ledgers
+  # Sessions leave names unlinked; link_notes.py links the first mention of each, free of charge. It runs after
+  # the rewrite, so the verify reads the links, and after every later step, always behind that step's guard.
+  if [ "$2" != ledger ]; then python3 link_notes.py "$1" | head -n 1 | sed 's/^/    /' || echo "    ! link_notes.py failed — run it by hand: python3 link_notes.py \"$1\""; fi
   git add -A -- ledger && git add -u -- ':(glob)*.md' || return 1
+  git add -- link_names.json || return 1                       # a verify may add a name to its "skip" list
   [ ! -f "$DEFERRED" ] || git add -- "$DEFERRED" || return 1   # lines the session appended to the deferred log
   [ $# -le 2 ] || git add -- "${@:3}" || return 1
   if git diff --cached --quiet; then echo "    ($2 changed nothing)"; return 0; fi

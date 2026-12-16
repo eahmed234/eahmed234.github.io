@@ -36,7 +36,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:377–379, no. 
 # ʿUthmān b. ʿAffān (عثمان بن عفان) ﵁
 *Amīr al-Muʾminīn, Abū ʿAbdillāh and Abū ʿUmar, nicknamed Dhū al-Nūrayn*
 
-ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams al-Qurashī al-Umawī, Amīr al-Muʾminīn, was born six years after the Elephant, on the sound view.[^i4.377] He became Muslim early, was twice a son-in-law of the Prophet ﷺ, emigrated to al-Ḥabashah, and was chosen as caliph after the killing of ʿUmar. He was himself killed in his house in Dhū al-Ḥijjah.[^i4.377][^i4.378][^i4.379]
+ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams al-Qurashī al-Umawī, Amīr al-Muʾminīn, was born six years after the Elephant, on the sound view.[^i4.377] He became Muslim early, was twice a son-in-law of the Prophet ﷺ, emigrated to [[Abyssinia|al-Ḥabashah]], and was chosen as caliph after the killing of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]]. He was himself killed in his house in Dhū al-Ḥijjah.[^i4.377][^i4.378][^i4.379]
 
 ## Family and description
 
@@ -46,19 +46,19 @@ One day the Prophet ﷺ sent a gift with a man to ʿUthmān, and the man was del
 
 ## Islam and marriages
 
-Abū Bakr called to Islam those he trusted, and, as it reached Ibn Isḥāq, al-Zubayr, Ṭalḥah and ʿUthmān became Muslim at his hand.[^i4.377] The Prophet ﷺ married his daughter [[Ruqayyah bint Rasūlillāh]] to ʿUthmān, and she died while she was with him, in the days of Badr. After her the Prophet ﷺ married her sister Umm Kulthūm to him, and for that reason he was nicknamed Dhū al-Nūrayn.[^i4.377] ʿAlī is reported to have said of him: "That is a man who is called in the Highest Assembly Dhū al-Nūrayn."[^i4.377][^i4.378]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] called to Islam those he trusted, and, as it reached [[Ibn Isḥāq]], al-Zubayr, [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] and ʿUthmān became Muslim at his hand.[^i4.377] The Prophet ﷺ married his daughter [[Ruqayyah bint Rasūlillāh]] to ʿUthmān, and she died while she was with him, in the days of [[Ghazwat Badr al-Kubrā|Badr]]. After her the Prophet ﷺ married her sister Umm Kulthūm to him, and for that reason he was nicknamed Dhū al-Nūrayn.[^i4.377] [[ʿAlī b. Abī Ṭālib|ʿAlī]] is reported to have said of him: "That is a man who is called in the Highest Assembly Dhū al-Nūrayn."[^i4.377][^i4.378]
 
-When the Muslims were paired as brothers, ʿUthmān was paired with Aws b. Thābit b. al-Mundhir, brother of Ḥassān b. Thābit.[^s3.365]
+When the Muslims were [[al-Muʾākhāh|paired as brothers]], ʿUthmān was paired with Aws b. Thābit b. al-Mundhir, brother of [[Ḥassān b. Thābit]].[^s3.365]
 
 ## Emigration to al-Ḥabashah
 
-ʿUthmān was the first of the emigrants to go to al-Ḥabashah, together with his wife Ruqayyah.[^i4.378][^s2.363] When he said to the Prophet ﷺ, "Our first hijrah, and this the last, and you are not with us?", the Prophet ﷺ replied: "You are emigrants to Allāh Most High and to me; you have these two hijrahs together." ʿUthmān said: "Then that is enough for us, O Messenger of Allāh."[^s2.389]
+ʿUthmān was the first of the emigrants to go [[al-Hijrah ilā al-Ḥabashah|to al-Ḥabashah]], together with his wife Ruqayyah.[^i4.378][^s2.363] When he said to the Prophet ﷺ, "Our first hijrah, and this the last, and you are not with us?", the Prophet ﷺ replied: "You are emigrants to Allāh Most High and to me; you have these two hijrahs together." ʿUthmān said: "Then that is enough for us, O Messenger of Allāh."[^s2.389]
 
 ## Badr, the Pledge of al-Riḍwān and Tabūk
 
-He stayed behind from Badr to nurse Ruqayyah, and the Prophet ﷺ wrote down for him his share and his reward.[^i4.378] He was also absent from the Pledge of al-Riḍwān, because the Prophet ﷺ had sent him to Makkah. It was spread about that they had killed him, and that was the cause of the pledge; the Prophet ﷺ struck one of his hands on the other and said: "This is on behalf of ʿUthmān."[^i4.378] See [[Bayʿat al-Riḍwān]].
+He stayed behind from Badr to nurse Ruqayyah, and the Prophet ﷺ wrote down for him his share and his reward.[^i4.378] He was also absent from the Pledge of al-Riḍwān, because the Prophet ﷺ had sent him to [[Makkah al-Mukarramah|Makkah]]. It was spread about that they had killed him, and that was the cause of the pledge; the Prophet ﷺ struck one of his hands on the other and said: "This is on behalf of ʿUthmān."[^i4.378] See [[Bayʿat al-Riḍwān]].
 
-At Tabūk he equipped a third of the army,[^s5.435] and he also provided mounts for three men, after what he had equipped of the army.[^s5.440] The Prophet ﷺ left him as his deputy over Madinah on the expedition of Dhū Amr.[^s4.176]
+At Tabūk he equipped a third of the army,[^s5.435] and he also provided mounts for three men, after what he had equipped of the army.[^s5.440] The Prophet ﷺ left him as his deputy over [[al-Madīnah al-Munawwarah|Madinah]] on the expedition of [[Ghazwat Dhī Amr|Dhū Amr]].[^s4.176]
 
 When his house was besieged, he adjured the Companions by several things, among them his equipping the army of hardship, the Prophet's ﷺ taking the pledge on his behalf under the tree when he had sent him to Makkah, and his buying the well of Rūmah; this has come by many well-known sound routes.[^i4.378]
 
@@ -66,13 +66,13 @@ When his house was besieged, he adjured the Companions by several things, among 
 
 It has come by many successive lines that the Messenger of Allāh ﷺ gave him the glad tidings of Paradise, counted him among the people of Paradise, and bore witness for him of martyrdom.[^i4.377] Al-Tirmidhī related from Ṭalḥah that the Prophet ﷺ said: "Every prophet has a companion, and my companion in Paradise is ʿUthmān"; al-Tirmidhī said of this report that it is *gharīb*, its chain is not strong, and it is broken (*munqaṭiʿ*).[^i4.378][^i4.378n]
 
-Ibn Masʿūd said, when the pledge was given to ʿUthmān: "We have pledged to the best of us."[^i4.378] ʿAlī said: "ʿUthmān was the one of us who most kept the ties of kinship," and ʿĀʾishah said, when news of his killing reached her: "They killed him, and he was the one of them who most kept the ties of kinship and the most God-fearing of them toward the Lord."[^i4.378] A servant of his reported that he would not wake a sleeper of his household unless he found him awake, in which case he would call him, and he would hand him his water for ablution; and that he used to fast continually.[^i4.378][^i4.379]
+[[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] said, when the pledge was given to ʿUthmān: "We have pledged to the best of us."[^i4.378] ʿAlī said: "ʿUthmān was the one of us who most kept the ties of kinship," and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] said, when news of his killing reached her: "They killed him, and he was the one of them who most kept the ties of kinship and the most God-fearing of them toward the Lord."[^i4.378] A servant of his reported that he would not wake a sleeper of his household unless he found him awake, in which case he would call him, and he would hand him his water for ablution; and that he used to fast continually.[^i4.378][^i4.379]
 
-He related from the Prophet ﷺ, and from Abū Bakr and ʿUmar. Those who related from him include his children ʿAmr, Abān and Saʿīd, his cousin Marwān b. al-Ḥakam, and, from the Companions, Ibn Masʿūd, Ibn ʿUmar, Ibn ʿAbbās, Ibn al-Zubayr, Zayd b. Thābit, ʿImrān b. Ḥuṣayn and Abū Hurayrah; from the Tābiʿūn, al-Aḥnaf, Saʿīd b. al-Musayyab, Abū Wāʾil, Abū ʿAbd al-Raḥmān al-Sulamī and Muḥammad b. al-Ḥanafiyyah, among others.[^i4.378]
+He related from the Prophet ﷺ, and from Abū Bakr and ʿUmar. Those who related from him include his children ʿAmr, Abān and Saʿīd, his cousin Marwān b. al-Ḥakam, and, from the Companions, Ibn Masʿūd, [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], Ibn al-Zubayr, [[Zayd b. Thābit]], ʿImrān b. Ḥuṣayn and [[Abū Hurayrah]]; from the Tābiʿūn, al-Aḥnaf, Saʿīd b. al-Musayyab, Abū Wāʾil, Abū ʿAbd al-Raḥmān al-Sulamī and Muḥammad b. al-Ḥanafiyyah, among others.[^i4.378]
 
 ## The caliphate
 
-ʿUmar entrusted the matter to six men and ordered them to choose one; they put the choice in the hands of ʿAbd al-Raḥmān b. ʿAwf, who chose ʿUthmān, and they pledged to him.[^i4.379] It is said that this was on Saturday, the first of al-Muḥarram of year 24; al-Zubayr b. Bakkār says it was on Monday, when one night remained of Dhū al-Ḥijjah of year 23.[^i4.379]
+ʿUmar entrusted the matter to six men and ordered them to choose one; they put the choice in the hands of [[ʿAbd al-Raḥmān b. ʿAwf]], who chose ʿUthmān, and they pledged to him.[^i4.379] It is said that this was on Saturday, the first of al-Muḥarram of year 24; al-Zubayr b. Bakkār says it was on Monday, when one night remained of Dhū al-Ḥijjah of year 23.[^i4.379]
 
 The governors of the provinces were his relatives: Muʿāwiyah over all of al-Shām, Saʿīd b. al-ʿĀṣ over al-Baṣrah, ʿAbdullāh b. Saʿd b. Abī Sarḥ over Egypt and ʿAbdullāh b. ʿĀmir over Khurāsān. Those who made the ḥajj would complain of their governor, and ʿUthmān, who was gentle in disposition and abundant in kindness and forbearance, would replace some of his governors and so satisfy them, then return him afterwards.[^i4.379]
 

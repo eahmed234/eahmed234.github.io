@@ -31,6 +31,8 @@ configuration:
     - site_nav.py
     - site_search.py
     - site_search.json
+    - link_notes.py
+    - link_names.json
     - review_questions.py
     - fonts
     - build.sh

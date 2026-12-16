@@ -22,7 +22,7 @@ primary_source: "*al-Iṣābah*, no. 7409 (5:434–435); *Subul al-Hudā*, 4:16"
 # Kurz b. Jābir al-Fihrī (كرز بن جابر الفهري) ﵁
 *A chief of the polytheists who raided the pasturing animals of Madīnah and later became Muslim; commander of the horsemen sent after the ʿUraniyyūn; killed on the day of the Conquest of Makkah*[^i5.434][^i5.435]
 
-Kurz b. Jābir al-Qurashī al-Fihrī was one of the chiefs of the polytheists before he became Muslim. He raided the pasturing animals of Madīnah, and the Prophet ﷺ went out after him as far as Safawān; he then became Muslim, and the Prophet ﷺ appointed him commander over twenty horsemen sent after the men of ʿUraynah. He was killed on the day of the Conquest of Makkah.[^i5.434][^i5.435]
+Kurz b. Jābir al-Qurashī al-Fihrī was one of the chiefs of the polytheists before he became Muslim. He raided the pasturing animals of Madīnah, and the Prophet ﷺ went out after him as far as Safawān; he then became Muslim, and the Prophet ﷺ appointed him commander over twenty horsemen sent after the men of ʿUraynah. He was killed on the day of the [[Fatḥ Makkah|Conquest of Makkah]].[^i5.434][^i5.435]
 
 ## Name and lineage
 
@@ -42,7 +42,7 @@ According to the report from Yazīd b. Rūmān, a group of eight men from ʿUray
 
 Kurz was martyred on the day of the Conquest, among those who were with [[Khālid b. al-Walīd]], together with [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. Khālid]]. The two strayed from the army and took another road, and were killed.[^i5.435] He became Muslim and was martyred in the expedition of the Conquest.[^s4.16]
 
-The Prophet ﷺ ordered Khālid b. al-Walīd to enter from the upper part of Makkah, and two men of Khālid's horse were killed that day, Ḥubaysh b. al-Ashʿar al-Khuzāʿī and Kurz b. Jābir al-Fihrī.[^i5.435]
+The Prophet ﷺ ordered Khālid b. al-Walīd to enter from the upper part of [[Makkah al-Mukarramah|Makkah]], and two men of Khālid's horse were killed that day, Ḥubaysh b. al-Ashʿar al-Khuzāʿī and Kurz b. Jābir al-Fihrī.[^i5.435]
 
 ## References
 

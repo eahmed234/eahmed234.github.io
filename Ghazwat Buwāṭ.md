@@ -24,15 +24,15 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 15)"
 # Ghazwat Buwāṭ (غزوة بواط)
 *The expedition in which the Prophet ﷺ went out with two hundred Muhājirūn to intercept a caravan of Quraysh and reached Buwāṭ*[^s4.15]
 
-Ghazwat Buwāṭ was an expedition led in person by the Messenger of Allāh ﷺ at the head of thirteen months from his hijrah. He set out with two hundred of the Muhājirūn to intercept a caravan of Quraysh, reached the mountain of Buwāṭ, met no fighting, and returned to Madīnah.[^s4.15][^s4.14]
+Ghazwat Buwāṭ was an expedition led in person by the Messenger of Allāh ﷺ at the head of thirteen months from his [[al-Hijrah ilā al-Madīnah|hijrah]]. He set out with two hundred of the [[al-Muhājirūn|Muhājirūn]] to intercept a caravan of [[Quraysh]], reached the mountain of Buwāṭ, met no fighting, and returned to Madīnah.[^s4.15][^s4.14]
 
 ## Date
 
-Ibn Saʿd and others say he set out in Rabīʿ al-Awwal, at the head of thirteen months from his hijrah; Abū ʿUmar and Ibn Ḥazm say Rabīʿ al-Ākhir.[^s4.15]
+[[Ibn Saʿd]] and others say he set out in Rabīʿ al-Awwal, at the head of thirteen months from his hijrah; Abū ʿUmar and Ibn Ḥazm say Rabīʿ al-Ākhir.[^s4.15]
 
 ## The expedition
 
-The Prophet ﷺ went out with two hundred of the Muhājirūn, intercepting a caravan of Quraysh. In the caravan were Umayyah b. Khalaf, a hundred men of Quraysh and two thousand five hundred camels.[^s4.15] His white banner was carried by [[Saʿd b. Abī Waqqāṣ]] ﵁.[^s4.15]
+The Prophet ﷺ went out with two hundred of the Muhājirūn, intercepting a caravan of Quraysh. In the caravan were [[Umayyah b. Khalaf]], a hundred men of Quraysh and two thousand five hundred camels.[^s4.15] His white banner was carried by [[Saʿd b. Abī Waqqāṣ]] ﵁.[^s4.15]
 
 He reached Buwāṭ, met no fighting, and returned to Madīnah.[^s4.15][^s4.14]
 
@@ -42,9 +42,9 @@ Buwāṭ is a mountain of the mountains of Juhaynah, on the side of Raḍwā, a 
 
 ## Disputes
 
-**Who governed Madīnah.** Ibn Saʿd says the Prophet ﷺ left [[Saʿd b. Muʿādh]] ﵁ as his deputy; Ibn Hishām and Abū ʿUmar say al-Sāʾib b. ʿUthmān b. Maẓʿūn, and *al-ʿUyūn*, *al-Ishārah* and *al-Mawrid* follow them.[^s4.15]
+**Who governed Madīnah.** Ibn Saʿd says the Prophet ﷺ left [[Saʿd b. Muʿādh]] ﵁ as his deputy; [[Ibn Hishām]] and Abū ʿUmar say al-Sāʾib b. ʿUthmān b. Maẓʿūn, and *al-ʿUyūn*, *al-Ishārah* and *al-Mawrid* follow them.[^s4.15]
 
-Al-Ṣāliḥī adds a point from *al-Rawḍ*. Ibn Hishām mentions al-Sāʾib b. Maẓʿūn, brother of ʿUthmān b. Maẓʿūn, as the deputy; the passage then says that al-Sāʾib b. ʿUthmān, the nephew, was present at Badr. The words of *al-Rawḍ* therefore imply that the deputy was al-Sāʾib b. Maẓʿūn rather than al-Sāʾib b. ʿUthmān b. Maẓʿūn. Al-Ṣāliḥī objects to this, because the copy of the *Sīrah* has "al-Sāʾib b. ʿUthmān b. Maẓʿūn".[^s4.15]
+Al-Ṣāliḥī adds a point from *al-Rawḍ*. Ibn Hishām mentions al-Sāʾib b. Maẓʿūn, brother of [[ʿUthmān b. Maẓʿūn]], as the deputy; the passage then says that al-Sāʾib b. ʿUthmān, the nephew, was present at [[Ghazwat Badr al-Kubrā|Badr]]. The words of *al-Rawḍ* therefore imply that the deputy was al-Sāʾib b. Maẓʿūn rather than al-Sāʾib b. ʿUthmān b. Maẓʿūn. Al-Ṣāliḥī objects to this, because the copy of the *Sīrah* has "al-Sāʾib b. ʿUthmān b. Maẓʿūn".[^s4.15]
 
 **The month.** See *Date* above: Rabīʿ al-Awwal against Rabīʿ al-Ākhir.[^s4.15]
 

@@ -29,7 +29,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 14)"
 # Ghazwat al-Abwāʾ (غزوة الأبواء)
 *The first campaign the Messenger of Allāh ﷺ fought in person, and the truce with Banū Ḍamrah*[^s4.14]
 
-Ghazwat al-Abwāʾ, also called Ghazwat Waddān, was the first campaign the Messenger of Allāh ﷺ himself fought. He went out in Ṣafar of the second year of the hijrah with the [[al-Muhājirūn|Muhājirūn]], intercepting a caravan of [[Quraysh]]; he met no fighting, but made a truce with Banū Ḍamrah b. ʿAbd Manāt b. [[Banū Kinānah|Kinānah]], and returned to Madīnah after an absence of fifteen nights.[^s4.14]
+Ghazwat al-Abwāʾ, also called Ghazwat Waddān, was the first campaign the Messenger of Allāh ﷺ himself fought. He went out in Ṣafar of the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]] with the [[al-Muhājirūn|Muhājirūn]], intercepting a caravan of [[Quraysh]]; he met no fighting, but made a truce with Banū Ḍamrah b. ʿAbd Manāt b. [[Banū Kinānah|Kinānah]], and returned to Madīnah after an absence of fifteen nights.[^s4.14]
 
 ## The departure
 
@@ -37,7 +37,7 @@ The Prophet ﷺ stayed in Madīnah for the rest of Rabīʿ al-Awwal, the month i
 
 ## The truce with Banū Ḍamrah
 
-The Prophet ﷺ made a truce with Banū Ḍamrah b. ʿAbd Manāt b. Kinānah, and their chief concluded it with him. Ibn Isḥāq, Ibn Saʿd and Abū ʿUmar name Makhshī b. ʿAmr al-Ḍamrī in this connection, whereas Ibn al-Kalbī gives ʿUmārah b. Makhshī b. Khuwaylid b. ʿAbd Fahm b. Yaʿmur b. ʿAwf b. Jadī b. Ḍamrah. Al-Amīr Abū Naṣr, under *Jadī*, gives it so, and Ibn Ḥazm, in *al-Jamharah*, likewise says that he was ʿUmārah b. Makhshī — "and Allāh knows best".[^s4.14]
+The Prophet ﷺ made a truce with Banū Ḍamrah b. ʿAbd Manāt b. Kinānah, and their chief concluded it with him. [[Ibn Isḥāq]], [[Ibn Saʿd]] and Abū ʿUmar name Makhshī b. ʿAmr al-Ḍamrī in this connection, whereas Ibn al-Kalbī gives ʿUmārah b. Makhshī b. Khuwaylid b. ʿAbd Fahm b. Yaʿmur b. ʿAwf b. Jadī b. Ḍamrah. Al-Amīr Abū Naṣr, under *Jadī*, gives it so, and Ibn Ḥazm, in *al-Jamharah*, likewise says that he was ʿUmārah b. Makhshī — "and Allāh knows best".[^s4.14]
 
 The terms were that the Prophet ﷺ would not raid Banū Ḍamrah and they would not raid him, that they would not gather in large numbers against him, and that they would not help an enemy against him. He wrote a document between himself and them:[^s4.14]
 
@@ -49,7 +49,7 @@ Then the Messenger of Allāh ﷺ returned to Madīnah; his absence had been fift
 
 ## The places and the names
 
-Al-Abwāʾ is a village between Makkah and Madīnah. It is said that it was so named because of the pestilence (*wabāʾ*) in it, but were that so, the word would be *al-Awbāʾ* or a transposition of it; the correct view is that it was named because the floods settle (*tabawwaʾ*) in it, as Thābit b. Qāsim said. Waddān is a large village of the district of al-Farʿ.[^s4.14]
+Al-Abwāʾ is a village between [[Makkah al-Mukarramah|Makkah]] and Madīnah. It is said that it was so named because of the pestilence (*wabāʾ*) in it, but were that so, the word would be *al-Awbāʾ* or a transposition of it; the correct view is that it was named because the floods settle (*tabawwaʾ*) in it, as Thābit b. Qāsim said. Waddān is a large village of the district of al-Farʿ.[^s4.14]
 
 No report of an acceptance of Islam by Makhshī has been seen.[^s4.14]
 

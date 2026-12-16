@@ -28,11 +28,11 @@ Ghazwat Safawān, also called "Badr al-Ūlā", was an expedition in which the Me
 
 ## Date
 
-Ibn Isḥāq says that when the Messenger of Allāh ﷺ came back from [[Ghazwat al-ʿUshayrah]] he stayed in Madīnah only a few nights, not reaching ten; Ibn Ḥazm puts it ten days after al-ʿUshayrah.[^s4.16] The Prophet ﷺ set out in Rabīʿ al-Awwal, at the head of thirteen months from his hijrah.[^s4.16]
+[[Ibn Isḥāq]] says that when the Messenger of Allāh ﷺ came back from [[Ghazwat al-ʿUshayrah]] he stayed in Madīnah only a few nights, not reaching ten; Ibn Ḥazm puts it ten days after al-ʿUshayrah.[^s4.16] The Prophet ﷺ set out in Rabīʿ al-Awwal, at the head of thirteen months from his [[al-Hijrah ilā al-Madīnah|hijrah]].[^s4.16]
 
 ## The raid and the pursuit
 
-He set out in the track of Kurz b. Jābir al-Fihrī because of Kurz's raid on the *sarḥ* of Madīnah, which used to pasture at al-Jammāʾ and its surroundings.[^s4.16] Al-Jammāʾ is a place in Madīnah.[^s4.16] ʿAlī b. Abī Ṭālib ﵁ carried the Prophet's ﷺ banner, which was white, and he left [[Zayd b. Ḥārithah]] ﵁ as his deputy over Madīnah.[^s4.16]
+He set out in the track of Kurz b. Jābir al-Fihrī because of Kurz's raid on the *sarḥ* of Madīnah, which used to pasture at al-Jammāʾ and its surroundings.[^s4.16] Al-Jammāʾ is a place in Madīnah.[^s4.16] [[ʿAlī b. Abī Ṭālib]] ﵁ carried the Prophet's ﷺ banner, which was white, and he left [[Zayd b. Ḥārithah]] ﵁ as his deputy over Madīnah.[^s4.16]
 
 The Prophet ﷺ sought Kurz until he reached Safawān, on the side of Badr; he did not overtake him, and returned, having met no fighting.[^s4.16] Safawān is a well-known valley.[^s4.16]
 
@@ -42,7 +42,7 @@ Kurz was one of the chiefs of the polytheists before he became Muslim. He became
 
 ## Disputes
 
-Ibn Saʿd, Zirr b. Ḥubaysh and others mention this expedition before al-ʿUshayrah, while Ibn Isḥāq mentions it after it.[^s4.16]
+[[Ibn Saʿd]], Zirr b. Ḥubaysh and others mention this expedition before al-ʿUshayrah, while Ibn Isḥāq mentions it after it.[^s4.16]
 
 ## References
 
