@@ -350,3 +350,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I4.484.06–07 — «جاء عنه» has no clear referent, and «وقيل بدون ذكر خليفة بسند له» is garbled; reading taken: birth dates stated as reported, the Elephant date as "it is said", no speaker named
 - 2026-12-15 · ledger · I4.485.10 — «وكان أحبهما إلى الله عمر بن الخطاب» is not marked as the report's or the author's; reading taken: stated with no speaker named
 - 2026-12-15 · ledger · I4.486.13–14 — the subject of «خرج» and of «امتنع» is not named in the print; reading taken: as printed, no subject added
+- 2026-12-15 · verify · S6.41.11 (6:41) — «حين بلغه خبره» has no named antecedent; the nearest is ʿĀṣim b. Thābit (just discussed); reading taken: "the news of ʿĀṣim b. Thābit, of the party at al-Rajīʿ"
