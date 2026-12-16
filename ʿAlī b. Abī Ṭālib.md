@@ -2,122 +2,104 @@
 title: ʿAlī b. Abī Ṭālib
 arabic: علي بن أبي طالب
 aliases:
+  - Ali b. Abi Talib
   - Abū al-Ḥasan
   - Abū Turāb
-  - The Fourth Caliph
-  - Amīr al-Muʾminīn
-  - Asad Allāh
 type: person
 tags:
   - person
   - sahabi
   - caliph
   - ahl_al_bayt
-  - ashara_mubashsharah
-  - badri
   - hashim
   - unverified
-birth: ~23 BH (600 CE, Makkah)
-death: 21 Ramaḍān 40 AH (661 CE, martyred in Kūfah, aged 63)
-reign: 35 AH – 40 AH (Fourth Rightly-Guided Caliph)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 236–238; vol. 4, pp. 40, 92, 195, 205, 210, 377–378; vol. 5, pp. 50, 124–128, 448; vol. 11, pp. 37, 287–308); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 4, pp. 464–469, no. 5704)"
+kunya: Abū al-Ḥasan
+name: ʿAlī b. Abī Ṭālib al-Hāshimī
+nisbah: al-Qurashī al-Hāshimī
+tribe: Quraysh
+clan: Hāshim
+spouse: "[[Fāṭimah al-Zahrāʾ]]"
+death_hijri: night of 17 Ramaḍān 40 AH
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 4, pp. 464–468, no. 5704)"
 ---
 
 # ʿAlī b. Abī Ṭālib (علي بن أبي طالب) ﵁
-*Abū al-Ḥasan al-Hāshimī al-Qurashī — Asad Allāh (The Lion of Allāh), Cousin & Son-in-Law of the Prophet ﷺ, Fourth Caliph*
+*Abū al-Ḥasan al-Hāshimī al-Qurashī, son-in-law of the Prophet ﷺ*
 
-## 1. Lineage, Ancestry & Physical Description
-### Patrilineal Descent & Sacred Kinship
-He is **ʿAlī b. Abī Ṭālib (ʿAbd Manāf) b. ʿAbd al-Muṭṭalib (Shaybah) b. Hāshim (ʿAmr) b. ʿAbd Manāf (al-Mughīrah) b. Quṣayy b. Kilāb al-Qurashī al-Hāshimī** (kunyas: **Abū al-Ḥasan** and **Abū Turāb**; titles: *Asad Allāh*, *Ḥaydarah*, *Amīr al-Muʾminīn*) (*al-Iṣābah*, 4:464; *Subul al-Hudā*, 11:237, 287). 
+ʿAlī b. Abī Ṭālib al-Hāshimī, [son of] ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf al-Qurashī al-Hāshimī, Abū al-Ḥasan, was a Companion of the Prophet ﷺ who was brought up in his care and did not part from him. The Prophet ﷺ married him to his daughter [[Fāṭimah al-Zahrāʾ|Fāṭimah]], and he was present with him at the battles except Tabūk.[^i4.464] After the killing of [[ʿUthmān b. ʿAffān]] the people gave him the pledge, and he was killed in Ramaḍān of the year 40.[^i4.465][^i4.468]
 
-His lineage merges directly with the Messenger of Allāh ﷺ at their shared paternal grandfather **[[ʿAbd al-Muṭṭalib b. Hāshim]]**, making him the Prophet's paternal first cousin (*ibn ʿamm*) (*al-Iṣābah*, 4:464). He was the full brother of the heroic martyr **[[Jaʿfar b. Abī Ṭālib]]** ﵁ (Dhū al-Janāḥayn), ʿAqīl b. Abī Ṭālib, Ṭālib b. Abī Ṭālib, and Umm Hānīʾ (Fākhitah) bint Abī Ṭālib (*Subul al-Hudā*, 11:287).
+## Birth and upbringing
+Many of the people of knowledge say that he was the first of the people in Islam. He was born ten years before the mission, on the sound view, and was brought up in the care of the Prophet ﷺ.[^i4.464]
 
-### Maternal Heritage & Nobility
-- **Mother**: **Fāṭimah bint Asad b. Hāshim b. ʿAbd Manāf al-Qurashiyyah al-Hāshimiyyah** ﵂ (*al-Iṣābah*, 4:464).
-- **Distinction**: She was the first woman of Banū Hāshim to wed a Hāshimite man and the first Hāshimite mother of a Caliph. She embraced Islam early in Makkah, migrated to Medina, and died during the Prophet's lifetime. The Messenger of Allāh ﷺ held her in deep filial reverence, declaring: *"She was truly my mother after my own mother,"* shrouding her in his own shirt and lying down in her grave prior to her burial (*Subul al-Hudā*, 11:287).
+## With the Prophet ﷺ
+When the Prophet ﷺ made brothers among his Companions, he said to ʿAlī: "You are my brother."[^i4.464] ʿAlī was paired with the Prophet ﷺ himself.[^s3.363][^s3.364] It is said that on the expedition of [[Ghazwat al-ʿUshayrah|al-ʿUshayrah]] the Prophet ﷺ gave him the kunyah Abū Turāb.[^s4.17]
 
-### Birth & Early Tutelage
-ʿAlī was born in Makkah approximately ten years before the Prophetic mission (~23 BH / 600 CE) (*al-Iṣābah*, 4:464; *Subul al-Hudā*, 11:287). When severe drought struck Quraysh, the Prophet ﷺ took young ʿAlī into his household to relieve his uncle Abū Ṭālib, while al-ʿAbbās took Jaʿfar. Reared under the intimate care and spiritual refinement of the Prophet ﷺ and **[[Khadījah bint Khuwaylid]]** ﵂, ʿAlī never prostrated to an idol in his youth and became the very first child/youth to accept Islam (*al-Iṣābah*, 4:464; *Subul al-Hudā*, 11:287).
+He was present with the Prophet ﷺ at the battles except Tabūk, and the banner was in his hand in most of them.[^i4.464] He carried the Prophet's white banner on the expeditions of [[Ghazwat Safawān|Safawān]], [[Ghazwat Banī Sulaym|Banī Sulaym]] and [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]],[^s4.16][^s4.172][^s4.338] and at [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] the Prophet ﷺ called for his banner, which had been tied and had not been untied since the day before, and gave it to him.[^s4.309] At Khaybar the Prophet's *rāyah* was black and was called al-ʿUqāb, and his white *liwāʾ* was given to ʿAlī.[^s5.120]
+On the *ʿumrat al-qaḍāʾ*, when the Prophet ﷺ came to Makkah, ʿAlī said to him: "Why do we leave our cousin an orphan among the idolaters?" The Prophet ﷺ did not forbid him, and he took her out.[^s5.195]
 
-### Physical Appearance & Valor
-- **Build**: Medium stature tending toward shorter, exceptionally stout, broad-chested, and endowed with massive muscular shoulders and powerful arms (*al-Iṣābah*, 4:465).
-- **Features**: Radiant countenance with large, dark eyes; bald on the crown of his head with white hair surrounding his temples (*aṣlaʿ*); possessing a full, handsome white beard that covered the breadth of his chest (*al-Iṣābah*, 4:465).
-- **Martial Prowess**: Unrivaled in swordsmanship and physical courage; known as *Ḥaydarah* ("the Lion"). Foes avoided facing him in single combat, and poetical elegies celebrated that no opponent engaged by him survived (*al-Iṣābah*, 4:465).
+At [[Ghazwat Ḥunayn|Ḥunayn]], when the Muslims scattered, only four remained with the Prophet ﷺ — ʿAlī and al-ʿAbbās before him, Abū Sufyān b. al-Ḥārith holding the rein, and Ibn Masʿūd on his left side.[^s5.329]
+### Khaybar
+On the day of Khaybar the Prophet ﷺ said: "Tomorrow I shall surely hand the banner to a man who loves Allāh and His Messenger, and whom Allāh and His Messenger love; Allāh will open [the fortress] at his hands." When morning came they all went early, each hoping to be given it. The Messenger of Allāh ﷺ said: "Where is ʿAlī b. Abī Ṭālib?" They said: "He is complaining of his eyes." He was brought, and the Prophet ﷺ spat in his eyes and prayed for him, and he recovered; and he gave him the banner.[^i4.466]
 
----
+In the report of Barīrah (as printed) in Aḥmad's *Musnad*, the account ends with the story of Marḥab: ʿAlī killed him with a blow on the head such that the sword bit through the helmet, and the people of the army heard the sound of the blow.[^i4.466] In a report from Jābir in the *Musnad* of ʿAbdullāh b. Aḥmad, ʿAlī hurried with the banner until he reached the fortress, pulled off its door and threw it on the ground, and seventy men then gathered to put it back; the chain of this report contains Ḥarām b. ʿUthmān, who is abandoned (*matrūk*). The story of the door also came in the report of Abū Rāfiʿ, with a lower number.[^i4.466]
 
-## 2. Marriages, Kinship Networks & Progeny
-ʿAlī's marital alliances spanned the Prophetic household, Banū Hāshim, Banū Ḥanīfah, Banū Kilāb, Banū Tamīm, and Banū Khathʿam:
+### Tabūk
+The Prophet ﷺ left ʿAlī behind on the expedition of [[Ghazwat Tabūk|Tabūk]], and ʿAlī said: "O Messenger of Allāh, do you leave me behind with the women and children?"[^musl2404] The Prophet ﷺ replied: "Are you not pleased to be to me as Hārūn was to Mūsā, except that there is no prophethood after me?"[^i4.468] The Prophet ﷺ left him in charge of his family and ordered him to stay among them.[^s5.441]
 
-1. **[[Fāṭimah al-Zahrāʾ]]** ﵂:
-   - The youngest and most beloved daughter of the Messenger of Allāh ﷺ and Khadījah ﵂; mistress of the women of Paradise (*Sayyidat Nisāʾ Ahl al-Jannah*). Wed to ʿAlī in Medina in Dhū al-Qaʿdah 2 AH following Badr (*Subul al-Hudā*, 11:37, 288). ʿAlī wed no other woman during her lifetime.
-   - **Children**: 
-     - **al-Ḥasan** ﵁ and **al-Ḥusayn** ﵁, the twin masters of the youth of Paradise (*Sayyidā Shabāb Ahl al-Jannah*) and sole continuous ancestral source of the Prophetic bloodline (*Subul al-Hudā*, 11:37, 288).
-     - **al-Muḥassin**, who died in infancy (*Subul al-Hudā*, 11:37).
-     - **Zaynab** ﵂, who married her first cousin ʿAbdullāh b. Jaʿfar b. Abī Ṭālib (*Subul al-Hudā*, 11:37).
-     - **[[Umm Kulthūm bint ʿAlī]]** ﵂, who was wed to Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ for a dowry of 40,000 dirhams, bearing him Zayd and Ruqayyah (*al-Iṣābah*, 8:464–465).
-2. **Khawlah bint Jaʿfar b. Qays al-Ḥanafiyyah**:
-   - Noblewoman from Banū Ḥanīfah assigned to ʿAlī following the Yamāmah campaign.
-   - **Children**: Bore him the renowned scholar and warrior **Muḥammad b. al-Ḥanafiyyah** (*al-Iṣābah*, 4:465).
-3. **Umm al-Banīn Fāṭimah bint Ḥizām b. Khālid al-Kilābiyyah**:
-   - Chosen from the martial Bedouin clan of Banū Kilāb for her ancestral courage.
-   - **Children**: Bore him four sons: **al-ʿAbbās b. ʿAlī** (*al-ʿAbbās al-Akbar*, the hero of Karbalāʾ), **Jaʿfar**, **ʿAbdullāh**, and **ʿUthmān** (named after ʿUthmān b. Maẓʿūn), all four of whom fell alongside al-Ḥusayn at Karbalāʾ.
-4. **Laylā bint Masʿūd al-Dārimiyyah**:
-   - From Banū Tamīm; bore him **ʿUbaydullāh** and **Abū Bakr**.
-5. **Asmāʾ bint ʿUmays al-Khathʿamiyyah** ﵂:
-   - Prominent early Muhājirah, previously wife of ʿAlī's brother Jaʿfar b. Abī Ṭālib ﵁ and then of Caliph Abū Bakr al-Ṣiddīq ﵁. After Abū Bakr's passing, ʿAlī wed her.
-   - **Children**: Bore him **Yaḥyā** and **Muḥammad the younger** (*Muḥammad al-Aṣghar*). ʿAlī brought Abū Bakr's son **Muḥammad b. Abī Bakr** into his home, raising him as his own child and intertwining the houses of the two Caliphs (*al-Iṣābah*, 4:149, 464).
-6. **Umāmah bint Abī al-ʿĀṣ b. al-Rabīʿ** ﵂:
-   - Granddaughter of the Prophet ﷺ (daughter of Zaynab bint Rasūlillāh ﵂). Married to ʿAlī upon the explicit dying bequest of Fāṭimah al-Zahrāʾ; bore him **Muḥammad the middle** (*Muḥammad al-Awsaṭ*).
+### Reports of his merits
+Imām Aḥmad said that what has been transmitted for ʿAlī has not been transmitted for any of the Companions. It is said that the cause of this was the Umayyads' hatred of him: every Companion who had knowledge of any of his merits would affirm it, and whenever they wanted to extinguish it and threatened those who related them, it only spread the more.[^i4.464][^i4.465] The Rāfiḍah have fabricated merits for him of which he is in no need. Al-Nasāʾī collected much of what he was singled out with, apart from the Companions, with chains most of which are good.[^i4.465]
 
----
+Al-Tirmidhī transmitted, with a strong chain, that Muʿāwiyah ordered Saʿd b. Abī Waqqāṣ and said to him: "What prevents you from reviling Abū Turāb?" Saʿd replied that he recalled three things the Messenger of Allāh ﷺ had said, of which to have one would be dearer to him than red camels, so he would not revile him: the saying about Hārūn and Mūsā at the time ʿAlī was left behind; the saying on the day of Khaybar; and the revelation of the verse "Say: Come, let us call our sons and your sons, our women and your women, ourselves and yourselves" (3:61), after which the Messenger of Allāh ﷺ called ʿAlī, Fāṭimah, Ḥasan and Ḥusayn and said: "O Allāh, these are my family."[^i4.468]
 
-## 3. Key Sīrah Milestones
-### The Heroic Sacrifice on the Night of the Hijrah
-On the night of **[[al-Hijrah ilā al-Madīnah]]**, when Quraysh gathered assassins from every clan to encircle the Prophet's house, ʿAlī volunteered to lay in the Prophet's bed covered in his green Ḥaḍramī cloak to mislead the assassins (*Subul al-Hudā*, 3:236–238; 11:288). He remained in Makkah for three days after the Prophet's departure to faithfully return every entrusted property and deposit (*amānāt*) left by the Makkans with the Prophet ﷺ, before making the arduous journey to Medina entirely on foot, his feet bleeding upon arrival (*Subul al-Hudā*, 3:238).
+It is also transmitted, and its origin is in Muslim, that ʿAlī said: "The Prophet ﷺ made a covenant with me: that none loves you but a believer, and none hates you but a hypocrite."[^i4.468] Al-Tirmidhī transmitted, with a strong chain, from ʿImrān b. Ḥuṣayn that the Messenger of Allāh ﷺ said: "What do you want of ʿAlī! ʿAlī is of me and I am of ʿAlī, and he is the ally (*walī*) of every believer after me."[^i4.468] In Aḥmad's *Musnad*, with a good chain, ʿAlī related that when the Prophet ﷺ was asked whom he would appoint as commander after him, he said that Abū Bakr would be found trustworthy, ascetic in the world and desirous of the Hereafter; ʿUmar strong and trustworthy, fearing in Allāh the blame of no blamer; and that if they appointed ʿAlī — "and I do not see you doing it" — they would find him a guide, rightly guided, taking them by the straight path.[^i4.468]
 
-### Brother of the Prophet in Medina
-When the Messenger of Allāh ﷺ instituted the fraternal pact of **[[al-Muʾākhāh]]** between the Muhājirūn and Anṣār, ʿAlī wept that no brother had been assigned to him. The Prophet ﷺ embraced him, declaring:
-> «أَنْتَ أَخِي فِي الدُّنْيَا وَالْآخِرَةِ»
-> *"You are my brother in this world and in the Hereafter!"* (*al-Iṣābah*, 4:464; *Subul al-Hudā*, 11:288).
+ʿUmar used to seek refuge from a hard problem for which there was no Abū al-Ḥasan.[^i4.467] Ibn ʿAbbās used to say: "When the sure report from ʿAlī comes to us, we do not turn aside from it."[^i4.467] ʿAlī used to say: "Ask me, ask me, and ask me about the Book of Allāh, for by Allāh there is no verse but I know whether it was sent down by night or by day."[^i4.467]
 
-### Tripartite Duel at Badr (2 AH)
-At **[[Ghazwat Badr al-Kubrā]]**, ʿAlī carried the supreme black standard (*al-ʿUqāb*). Stepping into the arena alongside **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** and ʿUbaydah b. al-Ḥārith in the tripartite opening duel, ʿAlī struck down the formidable polytheist champion al-Walīd b. ʿUtbah in single combat (*Subul al-Hudā*, 4:40; 11:289). Sūrat al-Ḥajj (22:19: *«These two adversaries have disputed regarding their Lord»*) was revealed concerning their duel (*Subul al-Hudā*, 4:40).
+### The Prophet's last illness and burial
+When the Prophet ﷺ was in the illness in which he died, ʿAlī went out from him, and the people said: "O Abū al-Ḥasan, how has the Messenger of Allāh ﷺ woken?" He said: "He has woken, praise be to Allāh, recovered."[^bukh4447] ʿAlī and al-Faḍl b. ʿAbbās washed him, with al-ʿAbbās handing them the water from behind the screen.[^s12.324] ʿAlī went down into his grave with al-Faḍl, Qutham b. ʿAbbās and Shuqrān, the Prophet's freedman.[^s12.334]
 
-### Defense at Uḥud (3 AH)
-At **[[Ghazwat Uḥud]]**, ʿAlī slew the successive hereditary standard-bearers of Banū ʿAbd al-Dār (*Subul al-Hudā*, 4:195). When the Muslim lines fractured, ʿAlī stood firm in the inner defensive ring protecting the Prophet ﷺ from fatal blows, using his shield to fetch fresh water from the mountain springs of Uḥud so Fāṭimah could wash the wounds of the Messenger of Allāh ﷺ (*Subul al-Hudā*, 4:205, 210; 11:290).
+## Narrators from him
+He narrated much from the Prophet ﷺ. Of the Companions, there narrated from him his two sons al-Ḥasan and al-Ḥusayn, Ibn Masʿūd, Abū Mūsā, Ibn ʿAbbās, Abū Rāfiʿ, Ibn ʿUmar, Abū Saʿīd, Ṣuhayb, Zayd b. Arqam, Jarīr, Abū Umāmah, Abū Juḥayfah, al-Barāʾ b. ʿĀzib, Abū al-Ṭufayl and others. Of the Tābiʿūn, from the *mukhaḍramūn* or those who had seen him, there were ʿAbdullāh b. Shaddād b. al-Hād, Ṭāriq b. Shihāb, ʿAbd al-Raḥmān b. al-Ḥārith b. Hishām, ʿAbdullāh b. al-Ḥārith b. Nawfal, Masʿūd b. al-Ḥakam, Marwān b. al-Ḥakam and others; and a great number of the rest of the Tābiʿūn, among the most eminent of them his sons Muḥammad, ʿUmar and al-ʿAbbās.[^i4.465] He had become well known for horsemanship, courage and daring.[^i4.465]
 
-### Duel at the Trench (5 AH)
-During **[[Ghazwat al-Khandaq]]**, when the legendary equestrian champion ʿAmr b. ʿAbd Wudd leaped the trench with his cavalry and challenged the Muslims, ʿAlī stepped forth. Trading blows, ʿAlī felled ʿAmr with a decisive strike and proclaimed the Takbīr, sending the confederate horsemen fleeing in disarray and shattering the siege morale (*Subul al-Hudā*, 4:377–378; 11:291).
+## After the Prophet ﷺ
+He was one of the *shūrā* whom [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] named. ʿAbd al-Raḥmān b. ʿAwf offered the rule to him and stipulated conditions, some of which he declined; so he turned to ʿUthmān, who accepted them and was made ruler, and ʿAlī submitted and gave the pledge to ʿUthmān. After the Prophet ﷺ he never ceased to devote himself to the support of knowledge and to giving legal opinions.[^i4.465]
 
-### Chief Scribe of Ḥudaybiyah (6 AH)
-At **[[Ṣulḥ al-Ḥudaybiyah]]**, ʿAlī served as chief scribe. When the Meccan negotiator Suhayl b. ʿAmr refused the words *Rasūl Allāh*, the Prophet ﷺ asked ʿAlī to strike them out; ʿAlī bowed in deep veneration, stating: *“By Allāh, my hand shall never erase your name!”* whereupon the Prophet ﷺ erased it with his own hand (*Subul al-Hudā*, 5:50; 11:292).
+When ʿUthmān was killed the people gave ʿAlī the pledge, in Dhū al-Ḥijjah of the year 35, and his caliphate lasted five years less three and a half months.[^i4.465][^i4.468] Then a group of the Companions, among them Ṭalḥah, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]], rose up in seeking the blood of ʿUthmān, and there came about of the battle of the Camel what is well known; it was in Jumādā of the year 36. Then [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] rose up among the people of al-Shām, of which he had been governor for ʿUthmān and for ʿUmar before him, and called to the seeking of the blood of ʿUthmān; the battle of Ṣiffīn followed, in the year 37, and the battle of al-Nahrawān with the Khawārij in the year 38.[^i4.465][^i4.468] ʿAlī then remained two years urging the fighting of the rebels (*al-bughāh*), but that was not made ready until he died.[^i4.468]
 
-### The Conquest of Khaybar (7 AH)
-When the fortresses of Khaybar resisted conquest, the Messenger of Allāh ﷺ declared:
-> «لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ، يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ!»
-> *"Tomorrow I shall surely hand the banner to a man who loves Allāh and His Messenger, and whom Allāh and His Messenger love; Allāh will grant conquest at his hands!"* (*al-Iṣābah*, 4:466; *Subul al-Hudā*, 5:124; 11:293).
-The next morning, the Prophet ﷺ summoned ʿAlī, cured his severe eye ailment (*ramad*) with his blessed saliva, and gave him the standard. ʿAlī slew the Jewish champion Marḥab, ripped down the heavy gate of the fortress to wield as a combat shield, and led the army to total victory (*al-Iṣābah*, 4:466; *Subul al-Hudā*, 5:125–128; 11:293).
+ʿAlī was killed on the night of the seventeenth of Ramaḍān in the year 40.[^i4.468]
 
-### Deputy at Tabūk (9 AH)
-Appointed deputy over Medina during **[[Ghazwat Tabūk]]**, ʿAlī was dismayed by hypocrite gossip. The Prophet ﷺ comforted him with the famous station:
-> «أَمَا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى، إِلَّا أَنَّهُ لَا نَبِيَّ بَعْدِي؟»
-> *"Are you not pleased to be to me as Aaron was to Moses, except that there is no prophet after me?!"* (*al-Iṣābah*, 4:464, 468; *Subul al-Hudā*, 5:448; 11:294).
+## Disputes
+**The fitnah.** ʿAlī's view was that they should enter into obedience, then the guardian of ʿUthmān's blood would rise and bring his claim before him, and then what the ruling of the sharīʿah requires would be done. Whoever differed from him would say to him: "Pursue them and kill them"; but he held that retaliation without a claim and without the establishment of proof is not tenable. Each of the two parties was exercising *ijtihād*. A group of the Companions took no part in any of the fighting. By the killing of ʿAmmār it became clear that the right was with ʿAlī, and Ahl al-Sunnah agreed on that, after a difference that existed in the past.[^i4.466]
 
----
+**The deputy at Madinah on Tabūk.** One report has the Messenger of Allāh ﷺ leaving Muḥammad b. Maslamah al-Anṣārī in charge of Madinah; it is also said that he left Sibāʿ b. ʿUrfuṭah, and that he left Ibn Umm Maktūm; Muḥammad b. ʿUmar says that Muḥammad b. Maslamah is the firm view with them. It is said that it was ʿAlī, and this is held to be the best established view. In another report the Prophet ﷺ left ʿAlī in charge of Madinah when he went out to Tabūk.[^s5.442]
 
-## 4. Caliphate, Martyrdom & Legacy
-Acclaimed Fourth Caliph in Medina following the martyrdom of **[[ʿUthmān b. ʿAffān]]** ﵁ in Dhū al-Ḥijjah 35 AH, ʿAlī governed through five turbulent years of internal civil trial, ruling successively from Kūfah (*al-Iṣābah*, 4:468).
+**The army at [[Ghazwat Banī al-Naḍīr|Banī al-Naḍīr]].** The Prophet ﷺ put ʿAlī over the army; it is said that it was Abū Bakr.[^s4.322]
 
-### Assassination and Martyrdom
-On Friday morning, the seventeenth or nineteenth of Ramaḍān in the year 40 AH, as ʿAlī entered the Grand Mosque of Kūfah calling the people to the dawn prayer (*al-ṣalāh, al-ṣalāh!*), the Khārijite fanatic ʿAbd al-Raḥmān b. Muljam al-Murādī struck him across the forehead with a poisoned sword, the blade penetrating to his brain (*al-Iṣābah*, 4:468; *Subul al-Hudā*, 11:306). 
+## References
+- *Al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar (Beirut 1415/1995).
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī (Beirut 1414/1993).
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
 
-ʿAlī cried out: *"I have triumphed, by the Lord of the Kaʿbah!"* (*fuztu wa-rabbi al-kaʿbah!*) (*Subul al-Hudā*, 11:306). In his final testament, he commanded al-Ḥasan, al-Ḥusayn, and his household to maintain fear of Allāh, mend communal ties, protect the orphan and the neighbor, remain steadfast in the Qurʾān, and treat his assassin with strict legal equity without torture (*Subul al-Hudā*, 11:306).
-
-He succumbed to martyrdom at the age of sixty-three on the soundest opinion (*al-Iṣābah*, 4:468; *Subul al-Hudā*, 11:306–307). He was washed by his sons al-Ḥasan and al-Ḥusayn and nephew ʿAbdullāh b. Jaʿfar, shrouded in three white garments without shirt or turban, and anointed with camphor left over from the Prophet's burial (*Subul al-Hudā*, 11:307). His funeral prayer was led by al-Ḥasan, and he was laid to rest in Kūfah near the government palace (*Qaṣr al-Imārah*) (*al-Iṣābah*, 4:468; *Subul al-Hudā*, 11:307).
-
----
-
-## 5. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 464–469, entry no. 5704 (*ʿAlī b. Abī Ṭālib*); vol. 8, pp. 464–465.
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 236–238; vol. 4, pp. 40, 92, 195, 205, 210, 377–378; vol. 5, pp. 50, 124–128, 448; vol. 11, pp. 37, 287–308.
+[^i4.464]: *al-Iṣābah*, no. 5704 (4:464); the sentence on the Umayyads continues over the page (4:465). Aḥmad's saying: *al-Iṣābah*, 4:464.
+[^i4.465]: *al-Iṣābah*, no. 5704 (4:465).
+[^i4.466]: *al-Iṣābah*, no. 5704 (4:466); the Khaybar banner is also in al-Bukhārī and Muslim, from Sahl b. Saʿd, and from Salamah b. al-Akwaʿ, abridged, and in Muslim from Abū Hurayrah; the report of Barīrah (as printed) is in Aḥmad.
+[^i4.467]: *al-Iṣābah*, no. 5704 (4:467), from Yaḥyā b. Saʿīd al-Anṣārī from Saʿīd b. al-Musayyab; Saʿīd b. Jubayr from Ibn ʿAbbās; Wahb b. ʿAbdillāh from Abū al-Ṭufayl.
+[^i4.468]: *al-Iṣābah*, no. 5704 (4:468), from al-Tirmidhī and Aḥmad; editors' notes 4:468 nn. 1–3 (taḥqīq).
+[^musl2404]: *Ṣaḥīḥ Muslim*, no. 2404.
+[^bukh4447]: *Ṣaḥīḥ al-Bukhārī*, no. 4447, from Ibn ʿAbbās.
+[^s3.363]: *Subul al-Hudā*, 3:363.
+[^s3.364]: *Subul al-Hudā*, 3:364, from Ibn Isḥāq, Sunayd b. Dāwūd, Abū ʿUmar and Abū al-Faraj.
+[^s4.16]: *Subul al-Hudā*, 4:16.
+[^s4.17]: *Subul al-Hudā*, 4:17.
+[^s4.172]: *Subul al-Hudā*, 4:172.
+[^s4.309]: *Subul al-Hudā*, 4:309.
+[^s4.322]: *Subul al-Hudā*, 4:322.
+[^s4.338]: *Subul al-Hudā*, 4:338.
+[^s5.120]: *Subul al-Hudā*, 5:120.
+[^s5.195]: *Subul al-Hudā*, 5:195.
+[^s5.329]: *Subul al-Hudā*, 5:329.
+[^s5.441]: *Subul al-Hudā*, 5:441, from Ibn Isḥāq.
+[^s5.442]: *Subul al-Hudā*, 5:442.
+[^s12.324]: *Subul al-Hudā*, 12:324; the washing by ʿAlī and al-Faḍl is from Ibn Isḥāq, from ʿIkrimah.
+[^s12.334]: *Subul al-Hudā*, 12:334.
