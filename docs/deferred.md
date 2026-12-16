@@ -411,3 +411,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I8.196.06 — «فتزوجها» is singular after Sawdah and ʿĀʾishah are both named; reading taken: "he married her", referent not stated
 - 2026-12-15 · ledger · I8.196.12 — «أحب إلي من معروج به» appears a misprint for «مفروح به»; reading taken: kept as printed and flagged; the closing words are to come from the Ṣaḥīḥayn text
 - 2026-12-15 · ledger · I8.196.13 — «وصحح عن عائشة» names no authenticator; reading taken: "it has been authenticated", no one named
+- 2026-12-15 · rewrite · I8.196.12 — no ledger entry gives the Ṣaḥīḥayn text of the Muzdalifah report; reading taken: the note gives the request and the leave, and omits ʿĀʾishah's closing wish

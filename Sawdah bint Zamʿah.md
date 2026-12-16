@@ -12,42 +12,74 @@ tags:
 aliases:
   - Sawda bint Zama
   - Umm al-Muʾminīn Sawdah
-tribe: Quraysh (Banū ʿĀmir b. Luʾayy)
+nisbah: al-Qurashiyyah al-ʿĀmiriyyah
+tribe: Quraysh
 father: Zamʿah b. Qays
-mother: al-Shumūs bint Qays (Banū al-Najjār)
-death: 54 AH (Medina)
-primary_source: "*al-Iṣābah*, 8:196–197 (no. 11363); *Subul al-Hudā*, 11:144–145, 166, 198–200"
+mother: al-Shumūs bint Qays b. Zayd (Banū ʿAdī b. al-Najjār)
+siblings: Mālik b. Zamʿah
+spouse:
+  - al-Sakrān b. ʿAmr
+  - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+role: Mother of the Believers
+death: At the end of the time of ʿUmar, or 54 AH
+primary_source: "*al-Iṣābah*, 8:196–197 (no. 11363); *Subul al-Hudā*, 2:260, 368–369, 396, 405, 408; 3:348; 8:472"
 ---
 
 # Sawdah bint Zamʿah (سودة بنت زمعة) ﵂
-*Umm al-Muʾminīn — Mother of the Believers, First Spouse Following Khadījah, Altruist of the Sacred Household*
+*Mother of the Believers, the first woman the Prophet ﷺ married after Khadījah*
 
-## 1. Lineage & Maternal Roots
-She is **Sawdah bint Zamʿah b. Qays b. ʿAbd Shams b. ʿAbd Wudd b. Naṣr b. Mālik b. Ḥisl b. ʿĀmir b. Luʾayy al-Qurashiyyah al-ʿĀmiriyyah** (*al-Iṣābah*, 8:196, no. 11363; *Subul al-Hudā*, 11:144, 198). 
+Sawdah bint Zamʿah b. Qays ﵂ was a woman of [[Quraysh]] and one of the Mothers of the Believers.[^s2.408] The widow of al-Sakrān b. ʿAmr, she was the first woman whom the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ married after [[Khadījah bint Khuwaylid|Khadījah]] ﵂.[^i8.196] She later gave her day with him to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^i8.196]
 
-Her mother was **al-Shumūs bint Qays b. ʿAmr b. Zayd b. Labīd b. Khidāsh b. ʿĀmir b. Ghanam b. ʿAdī b. al-Najjār** of the Anṣār, niece of Salmā bint ʿAmr (the mother of ʿAbd al-Muṭṭalib), thus creating an early maternal kinship link with the Prophet's ancestral house (*Subul al-Hudā*, 11:198; *al-Iṣābah*, 8:196).
+## Lineage and family
 
-## 2. Early Islam, Abyssinian Migration & Marriage to the Prophet ﷺ
-Sawdah embraced Islam at its very dawn in Makkah alongside her paternal cousin and first husband, **al-Sakrān b. ʿAmr b. ʿAbd Shams** (*Subul al-Hudā*, 11:198; *al-Iṣābah*, 8:196). Together they endured the Makkan boycott and persecution, taking part in the Second Migration to Abyssinia (**[[al-Hijrah ilā al-Ḥabashah]]**) (*Subul al-Hudā*, 11:198).
+She was Sawdah bint Zamʿah b. Qays b. ʿAbd Shams, al-Qurashiyyah al-ʿĀmiriyyah. Her mother was al-Shumūs bint Qays b. Zayd al-Anṣāriyyah, of Banū ʿAdī b. al-Najjār.[^i8.196] Mālik b. Zamʿah b. Qays al-ʿĀmirī was her brother.[^s2.405]
 
-Following their return to Makkah, her husband passed away (*Subul al-Hudā*, 11:198–199; *al-Iṣābah*, 8:196). After the passing of the Mother of the Believers **[[Khadījah bint Khuwaylid]]** ﵂, **Khawlah bint Ḥakīm** ﵂ suggested to the Messenger of Allāh ﷺ: *«Shall I not propose a marriage for you?»* The Prophet ﷺ consented, and Khawlah approached Sawdah and her elderly father Zamʿah (*Subul al-Hudā*, 11:166, 198–199; *al-Iṣābah*, 8:196). 
+## Al-Ḥabashah and widowhood
 
-The marriage was concluded in Makkah in the tenth year of prophethood, and she was the very first woman the Prophet ﷺ wed after Khadījah (*al-Iṣābah*, 8:196; *Subul al-Hudā*, 11:198). She assumed the care of the Prophet's young household and daughters in Makkah during the most challenging days of the daʿwah.
+Sawdah was married to al-Sakrān b. ʿAmr, the brother of [[Suhayl b. ʿAmr]].[^i8.196] She is listed among those who made the second [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]].[^s2.396][^s2.408] She and al-Sakrān were among the emigrants who came back to [[Makkah al-Mukarramah|Makkah]] on receiving news that its people had accepted Islam.[^s2.368][^s2.369] Al-Sakrān died in Makkah before the Prophet's ﷺ hijrah.[^s2.369]
 
-## 3. High Character, Humor & Altruism
-Sawdah was renowned for her generous disposition, cheerfulness, and towering generosity:
-- **Affection of ʿĀʾishah**: The Mother of the Believers **[[ʿĀʾishah bint Abī Bakr]]** ﵂ held her in the highest esteem, stating:
-  > «مَا مِنَ النَّاسِ أَحَدٌ أَحَبَّ إِلَيَّ أَنْ أَكُونَ فِي مِسْلَاخِهِ مِنْ سَوْدَةَ بِنْتِ زَمْعَةَ!»
-  > *"There is no person on earth whom I would more love to be in her skin (emulate her exemplary manner) than Sawdah bint Zamʿah!"* (*Subul al-Hudā*, 11:199; *al-Iṣābah*, 8:196).
-- **Gifting Her Day to ʿĀʾishah (Revelation of Qurʾān 4:128)**: In her advanced years, wishing solely to remain forever among the Prophet's wives in the Hereafter and to please the Messenger of Allāh ﷺ, Sawdah magnanimously gifted her allocated day to ʿĀʾishah, declaring: *«I have no longing for what women desire; I desire only that Allāh resurrect me on the Day of Judgment as your wife!»* Concerning this reconciliation of hearts, Allāh revealed Sūrat al-Nisāʾ: 128 (*Subul al-Hudā*, 11:170, 199; *al-Iṣābah*, 8:196).
-- **Early Departure at Muzdalifah**: During the Farewell Pilgrimage, because of her heavy, dignified stature (*imraʾatan thabiṭah*), the Prophet ﷺ granted her special permission to depart Muzdalifah before the dawn crowd (*Subul al-Hudā*, 11:199–200; *al-Iṣābah*, 8:196).
-- **Total Detachment from Wealth**: When Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ dispatched to her a large sack of dirhams, she immediately distributed every coin to the poor before rising from her seat (*al-Iṣābah*, 8:197).
+## Marriage to the Prophet ﷺ
 
-## 4. Strict Adherence to the Prophetic Injunction & Demise
-During the Farewell Pilgrimage, the Prophet ﷺ advised his wives: *«This is your pilgrimage, after which adhere to the home carpets (*hadhihi ẓuhūr al-ḥuṣur*)»* (*Subul al-Hudā*, 11:200). Out of devotion to that injunction, Sawdah resolved never to mount a riding beast again for voluntary travel, remaining devoted to prayer in Medina (*Subul al-Hudā*, 11:200).
+[[Khawlah bint Ḥakīm]] asked the Prophet ﷺ, "Shall I not seek a marriage for you?" He agreed, remarking that women were gentler at such a matter. She then sought both Sawdah and ʿĀʾishah in marriage for him. He consummated the marriage with Sawdah in Makkah. ʿĀʾishah was then six years old, and he consummated the marriage with her later, after he came to [[al-Madīnah al-Munawwarah|Madinah]].[^i8.196]
 
-She passed away in Medina; it is recorded that she died in fifty-four AH during the caliphate of Muʿāwiyah, and it is also related that her passing occurred toward the close of the caliphate of ʿUmar (*Subul al-Hudā*, 11:200; *al-Iṣābah*, 8:197).
+## Life in Madinah
 
-## 5. References
-1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8, pp. 196–197, no. 11363 (*Tarjamatu Sawdah bint Zamʿah*).
-2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 11, pp. 144–145, 166, 198–200 (*al-Bāb al-Sābiʿ fī baʿḍ faḍāʾil Umm al-Muʾminīn Sawdah bint Zamʿah*).
+The Prophet ﷺ built dwellings for his two wives Sawdah and ʿĀʾishah in the same manner as the mosque. In [[al-Dhahabī]]'s view, when the mosque was built he wanted only one house, for Sawdah, and needed no other until he built one for ʿĀʾishah in Shawwāl of 2 AH.[^s3.348] After the verse of the veil (*ḥijāb*) had been revealed, Sawdah went out at night to al-Manāṣiʿ, and ʿUmar called out that he had recognised her. She returned to the Prophet ﷺ, who was at supper with a bone in his hand, and asked him about it. Revelation came to him, and he then said that women had been permitted to go out for their needs.[^s2.260]
+
+## Giving her day to ʿĀʾishah
+
+Sawdah feared that the Prophet ﷺ would divorce her, and said to him, "Do not divorce me; keep me, and give my day to ʿĀʾishah." He did so, and the verse was revealed which says that there is no blame on a couple who make terms of peace between themselves, and that peace is better ([[Sūrat al-Nisāʾ]] 128).[^i8.196]
+
+According to other reports, he had already sent her word of her divorce, or had told her to begin her waiting period. She sat waiting for him on his way and adjured him to take her back, giving her day and her night to ʿĀʾishah, and he did so.[^i8.196] It is also reported that she told him, "I have no eagerness for husbands, but I would love Allah to raise me on the Day of Resurrection as your wife."[^i8.196]
+
+## Character and reports about her
+
+ʿĀʾishah said that there was no one in whose skin she would more love to be than Sawdah, although Sawdah had a sharpness of temper from which she was quick to return.[^i8.196]
+
+Sawdah would sometimes make the Prophet ﷺ laugh. She once told him, "I prayed behind you last night, and you bowed with me so long that I held my nose for fear that blood would drip," and he laughed.[^i8.197] She also asked him whether, when they died, [[ʿUthmān b. Maẓʿūn]] ﵁ would pray for them until the Prophet ﷺ came to them. He answered, "Daughter of Zamʿah, if you knew what death is, you would know that it is more severe than you suppose."[^i8.197]
+
+During the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], on the night of [[Muzdalifah|al-Muzdalifah]], she asked the Prophet's ﷺ leave to move off before the crush of the people, since she was a heavy woman, and he gave it to her.[^i8.196] She was among the women and children who asked and were allowed to go ahead to [[Minā]].[^s8.472]
+
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ once sent her a sack of dirhams. She asked what it was, and on being told that it was dirhams she exclaimed, "In a sack, like dates!" and distributed them.[^i8.197]
+
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ and Yaḥyā b. ʿAbd al-Raḥmān b. Asʿad b. Zurārah narrated from her.[^i8.197]
+
+## Date of death
+
+There are two views on when she died. Ibn Abī Khaythamah places her death at the end of the time of ʿUmar b. al-Khaṭṭāb. It is also said that she died in the year 54 AH, and [[al-Wāqidī]] judged this the stronger view.[^i8.197]
+
+## References
+
+- [[al-Iṣābah fī Tamyīz al-Ṣaḥābah|Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*]], 8:196–197 (no. 11363).
+- [[Subul al-Hudā war-Rashād|al-Ṣāliḥī, *Subul al-Hudā war-Rashād*]], 2:260, 368–369, 396, 405, 408; 3:348; 8:472.
+
+[^s2.260]: *Subul al-Hudā*, 2:260, from ʿĀʾishah, in the two Ṣaḥīḥs
+[^s3.348]: *Subul al-Hudā*, 3:348
+[^s8.472]: *Subul al-Hudā*, 8:472
+[^s2.368]: *Subul al-Hudā*, 2:368.
+[^s2.369]: *Subul al-Hudā*, 2:369.
+[^s2.396]: *Subul al-Hudā*, 2:396.
+[^s2.405]: *Subul al-Hudā*, 2:405.
+[^s2.408]: *Subul al-Hudā*, 2:408.
+[^i8.196]: *al-Iṣābah*, no. 11363 (8:196): the first marriage after Khadījah from Ibn Isḥāq; Khawlah's proposal from Ibn Saʿd (*mursal*, its men trustworthy) and Ibn Abī ʿĀṣim (connected); the fear of divorce from al-Tirmidhī, from Ibn ʿAbbās (*ḥasan*); the reports of the divorce from Ibn Saʿd, from ʿĀʾishah, two routes being *mursal*; her words on the Resurrection by way of Maʿmar, whom they had reached; ʿĀʾishah's praise described as authenticated; al-Muzdalifah from ʿĀʾishah, in the Ṣaḥīḥ
+[^i8.197]: *al-Iṣābah*, no. 11363 (8:197): the prayer (beginning on 8:196) from Ibn Saʿd, from Ibrāhīm (*mursal*, its men being narrators of the Ṣaḥīḥ); the question about death from Ibn al-Mubārak in *al-Zuhd* (*mursal*); the dirhams from Ibn Saʿd, from Muḥammad b. Sīrīn (*ṣaḥīḥ* chain)
