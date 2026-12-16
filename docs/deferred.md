@@ -412,4 +412,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I8.196.12 — «أحب إلي من معروج به» appears a misprint for «مفروح به»; reading taken: kept as printed and flagged; the closing words are to come from the Ṣaḥīḥayn text
 - 2026-12-15 · ledger · I8.196.13 — «وصحح عن عائشة» names no authenticator; reading taken: "it has been authenticated", no one named
 - 2026-12-15 · rewrite · I8.196.12 — no ledger entry gives the Ṣaḥīḥayn text of the Muzdalifah report; reading taken: the note gives the request and the leave, and omits ʿĀʾishah's closing wish
-- 2026-12-15 · verify · I8.197.04 — «إذا متنا صلى لنا عثمان بن مظعون» has no question mark and may be a question or a statement; reading taken: a question, "asked him whether"
+- 2026-12-15 · fix · I8.197.04 — «إذا متنا صلى لنا عثمان بن مظعون» has no interrogative particle or question mark, though an unmarked question is possible; reading taken: as printed, a statement, "said to him that"

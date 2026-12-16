@@ -58,7 +58,7 @@ According to other reports, he had sent her word of her divorce, or had told her
 
 ʿĀʾishah said that there was no one in whose skin she would more love to be than Sawdah, although Sawdah had a sharpness of temper from which she was quick to return.[^i8.196]
 
-Sawdah would sometimes make the Prophet ﷺ laugh. She once told him, "I prayed behind you last night, and you bowed with me so long that I held my nose for fear that blood would drip," and he laughed.[^i8.197] She also asked him whether, when they died, [[ʿUthmān b. Maẓʿūn]] ﵁ would pray for them until the Prophet ﷺ came to them. He answered, "Daughter of Zamʿah, if you knew what death is, you would know that it is more severe than you suppose."[^i8.197]
+Sawdah would sometimes make the Prophet ﷺ laugh. She once told him, "I prayed behind you last night, and you bowed with me so long that I held my nose for fear that blood would drip," and he laughed.[^i8.197] She also said to him that, when they died, [[ʿUthmān b. Maẓʿūn]] ﵁ would pray for them until the Prophet ﷺ came to them. He answered, "Daughter of Zamʿah, if you knew what death is, you would know that it is more severe than you suppose."[^i8.197]
 
 During the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], on the night of [[Muzdalifah|al-Muzdalifah]], she asked the Prophet's ﷺ leave to move off before the crush of the people, since she was a heavy woman, and he gave it to her.[^i8.196] She was among the women and children who asked and were allowed to go ahead to [[Minā]].[^s8.472]
 
@@ -84,4 +84,4 @@ There are two views on when she died. Ibn Abī Khaythamah places her death at th
 [^s2.405]: *Subul al-Hudā*, 2:405.
 [^s2.408]: *Subul al-Hudā*, 2:408.
 [^i8.196]: *al-Iṣābah*, no. 11363 (8:196): the first marriage after Khadījah from Ibn Isḥāq; Khawlah's proposal from Ibn Saʿd (*mursal*, its men trustworthy) and Ibn Abī ʿĀṣim (connected); the fear of divorce from al-Tirmidhī, from Ibn ʿAbbās (*ḥasan*); the reports of the divorce from Ibn Saʿd, from ʿĀʾishah, two routes being *mursal*; her words on the Resurrection by way of Maʿmar, whom they had reached; ʿĀʾishah's praise described as authenticated; al-Muzdalifah from ʿĀʾishah, in the Ṣaḥīḥ
-[^i8.197]: *al-Iṣābah*, no. 11363 (8:197): the prayer (beginning on 8:196) from Ibn Saʿd, from Ibrāhīm (*mursal*, its men being narrators of the Ṣaḥīḥ); the question about death from Ibn al-Mubārak in *al-Zuhd* (*mursal*); the dirhams from Ibn Saʿd, from Muḥammad b. Sīrīn (*ṣaḥīḥ* chain)
+[^i8.197]: *al-Iṣābah*, no. 11363 (8:197): the prayer (beginning on 8:196) from Ibn Saʿd, from Ibrāhīm (*mursal*, its men being narrators of the Ṣaḥīḥ); the exchange about death from Ibn al-Mubārak in *al-Zuhd* (*mursal*); the dirhams from Ibn Saʿd, from Muḥammad b. Sīrīn (*ṣaḥīḥ* chain)
