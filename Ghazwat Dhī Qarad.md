@@ -96,7 +96,7 @@ Among the Muslims, Muḥraz b. Naḍlah was killed, and Ibn Waqqāṣ b. Mujazzi
 
 ## Poetry
 
-[[Ḥassān b. Thābit]] ﵁ composed verses on the expedition that spoke of "al-Miqdād's horsemen". Saʿd b. Zayd was angry that his command had been given to al-Miqdād and swore never to speak to him. Ḥassān apologised that the rhyme had called for al-Miqdād's name and composed further verses to satisfy him, but Saʿd did not accept them.[^s5.104][^s5.105] [[Kaʿb b. Mālik]] ﵁ also composed verses about the horsemen.[^s5.105]
+[[Ḥassān b. Thābit]] ﵁ composed verses on the expedition that spoke of "al-Miqdād's horsemen". Saʿd b. Zayd was angry with Ḥassān for giving his command to al-Miqdād, and swore never to speak to Ḥassān. Ḥassān apologised that the rhyme had called for al-Miqdād's name and composed further verses to satisfy Saʿd, but Saʿd did not accept them.[^s5.104][^s5.105] [[Kaʿb b. Mālik]] ﵁ also composed verses about the horsemen.[^s5.105]
 
 ## Disputed points
 
