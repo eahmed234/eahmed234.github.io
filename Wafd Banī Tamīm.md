@@ -57,6 +57,8 @@ Al-Zibriqān is also reported to have recited other verses, beginning, "We have 
 
 When Ḥassān had finished, al-Aqraʿ b. Ḥābis said, "By my father, this man is one to whom success is granted: his orator is more eloquent than our orator, his poet a better poet than ours, and their voices are higher than our voices."[^s6.290] The delegation then accepted Islam, and the Prophet ﷺ gave them generous gifts.[^s6.290]
 
+In another report, the delegation of Banū al-ʿAnbar came after ʿUyaynah had taken people of theirs, and al-Aqraʿ, who had been in Madinah before the captives arrived, spoke to the Prophet ﷺ about them, while ʿUyaynah disputed with him.[^i1.253] Al-Farazdaq, boasting in verse of his uncle al-Aqraʿ, says that the captives were released from their bonds through him.[^i1.253][^i1.254]
+
 ## Qurʾān
 
 The verse "Those who call you from behind the chambers, most of them do not understand" (al-Ḥujurāt 4) came down about them.[^s6.291] The Prophet ﷺ, when asked, said that they were the rough ones of Banū Tamīm, and that were they not among the fiercest of people in fighting the one-eyed Dajjāl, he would have prayed to God to destroy them.[^s6.291]
@@ -85,6 +87,7 @@ On the gifts, one account says that ʿAmr b. al-Ahtam, the youngest, had been le
 
 - *Ṣaḥīḥ al-Bukhārī*.
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 6.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1.
 
 [^bukh4365]: *Ṣaḥīḥ al-Bukhārī*, no. 4365; the raid on Banū al-ʿAnbar is in the chapter heading that follows it, from Ibn Isḥāq.
 [^bukh4366]: *Ṣaḥīḥ al-Bukhārī*, no. 4366.
@@ -95,3 +98,5 @@ On the gifts, one account says that ʿAmr b. al-Ahtam, the youngest, had been le
 [^s6.289]: *Subul al-Hudā*, 6:289, from Ibn Isḥāq and Ibn Hishām.
 [^s6.290]: *Subul al-Hudā*, 6:290, from Ibn Isḥāq, Ibn Hishām and others.
 [^s6.291]: *Subul al-Hudā*, 6:291, from Ibn Isḥāq, al-Wāqidī and al-Bayhaqī (from Ibn ʿAbbās).
+[^i1.253]: *al-Iṣābah*, no. 231 (1:253), from al-Madāʾinī through Ibn Shāhīn.
+[^i1.254]: *al-Iṣābah*, no. 231 (1:254).
