@@ -34,7 +34,7 @@ The site of the mosque of Qubāʾ had belonged to a woman called Liyyah, who use
 
 Abū ʿĀmir ʿAbd ʿAmr b. Ṣayfī, of [[al-Aws]], had been called al-Rāhib ("the monk") before Islam, and the Prophet ﷺ named him al-Fāsiq ("the transgressor"). He had gone to [[Makkah al-Mukarramah|Makkah]] and fought against the Muslims at [[Ghazwat Uḥud|Uḥud]].[^s4.191] Before he went to al-Shām he told the builders to put what strength and weapons they could into their mosque, for he was going to Caesar, the king of the Romans, to bring an army that would drive out Muḥammad ﷺ and his companions. They kept watching for his arrival.[^s5.470] They also expected that he would come and lead them in prayer there. He later became a Christian in al-Shām and died there.[^s12.72]
 
-The builders numbered twelve. Among them were Khidhām b. Khālid, Muʿattib b. Qushayr, Abū Ḥabībah b. al-Azʿar, ʿAbbād b. Ḥunayf (the brother of [[Sahl b. Ḥunayf]]), Jāriyah b. ʿĀmir and his sons Mujammiʿ and Zayd, Nufayl b. al-Ḥārith, Bijzij b. ʿUthmān and Wadīʿah b. Thābit.[^s5.472] They used to gather in the mosque, finding fault with the Prophet ﷺ and mocking him.[^s5.471]
+The builders numbered twelve. Among them were Khidhām b. Khālid, Muʿattib b. Qushayr, Abū Ḥabībah b. al-Azʿar, ʿAbbād b. Ḥunayf (the brother of [[Sahl b. Ḥunayf]]), Jāriyah b. ʿĀmir and his sons Mujammiʿ and Zayd, Nufayl b. al-Ḥārith, Baḥzaj b. ʿUthmān and Wadīʿah b. Thābit.[^s5.472] They used to gather in the mosque, finding fault with the Prophet ﷺ and mocking him.[^s5.471]
 
 ## The request before Tabūk
 
@@ -58,7 +58,7 @@ When the Prophet ﷺ came to Madīnah he offered the site to [[ʿĀṣim b. ʿAd
 
 **The mosque founded on piety.** [[Abū Saʿīd al-Khudrī]] asked the Prophet ﷺ which of the two mosques was the one founded on piety. He took a handful of pebbles, struck the ground with it and said: "It is this mosque of yours", meaning the mosque of Madīnah.[^musl1398] The same is reported from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]].[^s5.472] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the majority take the verse to mean the mosque of Qubāʾ, though it is also said to be the mosque of Madīnah, and that in truth each was founded on piety.[^s5.471] Al-Dāwūdī and others see no disagreement for the same reason. [[al-Suhaylī]] agrees, adding that the words "from the first day" require the mosque of Qubāʾ, which was founded on the first day the Prophet ﷺ reached the land of his *hijrah*. The words that follow in the verse, about men who love to purify themselves, are also held to confirm that it is Qubāʾ.[^s5.471]
 
-**The month of the return.** The Prophet ﷺ left for Tabūk in Rajab of the year 9. He returned in Ramaḍān, though some say in Shaʿbān.[^s5.481]
+**The month of the return.** The Prophet ﷺ left for Tabūk in Rajab of the year 9.[^s5.479] He returned in Ramaḍān, though some say in Shaʿbān.[^s5.481]
 
 ## References
 
