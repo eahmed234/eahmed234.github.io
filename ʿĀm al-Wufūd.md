@@ -32,6 +32,10 @@ The Arabs had been waiting, before deciding on Islam, to see how matters would t
 
 ʿAmr b. Salamah ﵁ related that the Arabs had delayed their Islam until the Conquest, saying: "Leave him and his people; if he prevails over them, he is a truthful prophet." When the Conquest took place, every people hastened to accept Islam, and his father went ahead of his people in doing so.[^s6.254] Not two years passed after the conquest of Makkah before the Arabian Peninsula was firmly in faith, and all the tribes of the Arabs were professing Islam.[^s6.257]
 
+## Delegations that came
+
+The delegation of Thaqīf came in Ramaḍān, on the Prophet's ﷺ return from [[Tabūk]].[^s6.296] The delegation of ʿAbd al-Qays also came to him, and he welcomed them.[^bukh4368] A group of [[Banū Tamīm]] came to him as well, and he said to them: "Accept the glad tidings, Banū Tamīm."[^bukh4365]
+
 ## Receiving the delegations
 
 When a delegation came to him, the Messenger of Allāh ﷺ would put on his best clothes and order his Companions to do the same. Jundub b. Makīth ﵁ saw him when the delegation of [[Wafd Kindah|Kindah]] came: he was wearing a Yemeni *ḥullah*, and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ wore the like.[^s6.259] The garment in which he used to go out to the delegations was a Ḥaḍramī one, four cubits long and two cubits and a span wide. It later remained with the caliphs; when it had worn thin they folded it in a garment, and they wore it on al-Aḍḥā and al-Fiṭr.[^s6.259] He also gave the delegations gifts, and at his death he charged that they continue to be given gifts as he had given them.[^bukh3053]
@@ -40,7 +44,7 @@ When a delegation came to him, the Messenger of Allāh ﷺ would put on his best
 
 [[Sūrat al-Naṣr]] speaks of the victory of Allāh, the conquest, and the people entering the religion of Allāh in companies.[^s6.255] Burhān al-Dīn al-Biqāʿī explained it as announcing the completion of the religion, which entailed the Prophet's ﷺ death; its name *al-Tawdīʿ* (the Farewell) points to the same.[^s6.254] In his exegesis the "people" are the Arabs, and "in companies" means tribes and dense groups, people after people. The Arabs said that since he had triumphed over the people of the Sanctuary, whom Allāh had protected from the People of the Elephant, they had no power against him.[^s6.255]
 
-In al-Biqāʿī's reading the command to glorify and praise was to be met with wonder at the ease of the conquest and thanks for it. The command to seek forgiveness announced that no one can esteem Allāh as is His due, so that the Prophet's ﷺ community would follow him in persisting in it: it was their second safeguard, while the first, his presence among them, was near its end. On entering Makkah the Prophet ﷺ had bowed his head so low that it almost touched the middle of his saddle, in humility before Allāh and to teach his Companions that what had happened was only by the power of Allāh.[^s6.256]
+In al-Biqāʿī's reading the command to glorify and praise was to be met with wonder at the ease Allāh gave to this conquest and with thanks for His favour in showing the Prophet ﷺ the completion of what he had been sent for. The command to seek forgiveness announced that no one can esteem Allāh as is His due, so that the Prophet's ﷺ community would follow him in persisting in it: it was their second safeguard, while the first, his presence among them, was near its end. On entering Makkah the Prophet ﷺ had bowed his head so low that it almost touched the middle of his saddle, in humility before Allāh and to teach his Companions that what had happened was only by the power of Allāh.[^s6.256]
 
 ## Accounts of the delegations
 
@@ -58,16 +62,19 @@ A number of people also came in delegation before 9 AH.[^s6.259] A distinction i
 
 In [[al-Ṣāliḥī]]'s judgement the sūrah is Madinan without disagreement, "Madinan" meaning, on the relied-upon view, what came down after the *hijrah*, even if in Makkah.[^s6.257] According to a report narrated by al-Bazzār, Abū Yaʿlā and al-Bayhaqī, it came down in the middle of the days of al-Tashrīq; the Prophet ﷺ understood that it was the farewell, had his she-camel al-Qaṣwāʾ saddled and delivered his well-known sermon.[^s6.257] Al-Biqāʿī likewise places its revelation in the days of al-Tashrīq of the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s6.254] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged weak the statement transmitted in *al-Kashshāf* that it came down then. Supposing it sound, he explained the future sense of the opening "when" (*idhā*) by the fact that the people's coming in companies was not yet complete at the conquest.[^s6.257] Al-Ṭībī answered the same question in two ways, that *idhā* may mean *idh* ("when" of the past) and that the speech of Allāh is eternal; Ibn Ḥajar found both answers open to objection.[^s6.257]
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that it was the last sūrah to come down, while [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the last was al-Māʾidah and al-Fatḥ. By "al-Fatḥ" Ibn ʿUmar has been understood to mean Sūrat al-Naṣr. The two reports have been reconciled in that al-Naṣr was the last in that it came down complete, unlike Barāʾah. A wording in al-Ṭabarānī calls al-Naṣr the last sūrah of the Qurʾān to come down as a whole.[^s6.257]
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that it was the last sūrah to come down, while [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the last was al-Māʾidah and al-Fatḥ. By "al-Fatḥ" Ibn ʿUmar has been understood to mean Sūrat al-Naṣr. The two reports have been reconciled in that al-Naṣr was the last in that it came down complete, unlike Barāʾah. A wording of Ibn ʿUmar's report, found also in al-Ṭabarānī, calls al-Naṣr the last sūrah of the Qurʾān to come down as a whole.[^s6.257]
 
 As for the "conquest" it mentions, [[Ibn Kathīr]] held that it is without any difference of view the conquest of Makkah. Al-Ṣāliḥī noted that more than one scholar has reported a disagreement over whether it means the conquest of Makkah or of the lands generally.[^s6.257]
 
 ## References
 
 - *Ṣaḥīḥ al-Bukhārī*.
-- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 6:254–260.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 6:254–260, 296.
 
 [^bukh3053]: *Ṣaḥīḥ al-Bukhārī*, no. 3053.
+[^bukh4365]: *Ṣaḥīḥ al-Bukhārī*, no. 4365.
+[^bukh4368]: *Ṣaḥīḥ al-Bukhārī*, no. 4368.
+[^s6.296]: *Subul al-Hudā*, 6:296, from Ibn Isḥāq.
 [^s6.254]: *Subul al-Hudā*, 6:254, from Ibn Isḥāq, Ibn Hishām, al-Bukhārī (the report of ʿAmr b. Salamah) and al-Biqāʿī.
 [^s6.255]: *Subul al-Hudā*, 6:255, from al-Biqāʿī.
 [^s6.256]: *Subul al-Hudā*, 6:256, from al-Biqāʿī.
