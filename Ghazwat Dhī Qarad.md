@@ -11,95 +11,138 @@ tags:
   - ghazwah
   - cavalry
   - ghatafan
-  - 6-ah
   - unverified
-date_hijri: Rabīʿ al-Ākhir (or Jumādā) 6 AH (September 627 CE)
-location: "al-Ghābah & Dhū Qarad (two stages north of Medina)"
+date_hijri: "Disputed: 6 AH, before al-Ḥudaybiyah; or after al-Ḥudaybiyah, three days before Khaybar"
+location: "Dhū Qarad, a water towards the lands of Ghaṭafān"
+leader: "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
 commanders_muslim:
-  - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
-  - "Vanguard Cavalry: [[Abū Qatādah al-Anṣārī]] ﵁, [[al-Miqdād b. ʿAmr]] ﵁"
-  - "Infantry Pursuer: [[Salamah b. al-Akwaʿ]] ﵁"
-commanders_enemy: "ʿAbd al-Raḥmān b. ʿUyaynah al-Fazārī ☠ (slain), ʿUyaynah b. Ḥiṣn"
-deputy_in_medina: "[[Ibn Umm Maktūm]] ﵁ (or Saʿd b. ʿUbādah)"
-strength_muslim: "[[Salamah b. al-Akwaʿ]] (lone foot pursuit), followed by elite cavalry and 500 troops (*Subul al-Hudā*, 5:99)"
-strength_enemy: "40 mounted raiders of Banū Fazārah and Ghaṭafān"
-casualties_muslim: "1 martyr ([[Muḥraz b. Naḍlah]] ﵁)"
-casualties_enemy: "Multiple slain including commanders ʿAbd al-Raḥmān b. ʿUyaynah and Masʿadah"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 95–114)"
+  - "[[Saʿd b. Zayd al-Ashhalī]] ﵁ (advance detachment)"
+standard_bearer: "[[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]] ﵁ (al-ʿUqāb)"
+deputy_in_medina: "[[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁"
+adversaries: "[[Ghaṭafān]]"
+commanders_enemy: "ʿAbd al-Raḥmān b. ʿUyaynah, or ʿUyaynah b. Ḥiṣn"
+strength_muslim: "500; it is also said 700"
+strength_enemy: "40 horsemen in the first raid"
+casualties_muslim: "Muḥraz b. Naḍlah; Ibn Waqqāṣ b. Mujazziz is also named"
+booty: "Milch camels recovered (all, or only ten); more than 30 cloaks and 30 spears"
+primary_source: "[[Subul al-Hudā war-Rashād]]"
 ---
 
 # Ghazwat Dhī Qarad (غزوة ذي قرد)
-*The Expedition of the Forest — The Lone Sprint of Ibn al-Akwaʿ and the Chivalry of Sayyid al-Fursān*
+*The expedition of Dhū Qarad, also called al-Ghābah*
 
-## 1. Strategic Context & Provocation
-In 6 AH, forty mounted desert raiders belonging to Banū Fazārah and **[[Ghaṭafān]]**, commanded by ʿAbd al-Raḥmān b. ʿUyaynah b. Ḥiṣn (or Ḥabīb b. ʿUyaynah), launched a predatory dawn raid against the pasture-lands of Medina at **al-Ghābah** (*Subul al-Hudā*, 5:95).
+**Ghazwat Dhī Qarad**, also called the expedition of al-Ghābah, was the pursuit of horsemen of [[Ghaṭafān]] who had raided the milch camels of the [[Muḥammad b. ʻAbdullah|Messenger of Allah]] ﷺ under ʿUyaynah b. Ḥiṣn al-Fazārī.[^s5.95] [[Salamah b. al-Akwaʿ]] ﵁ chased the raiders on foot and recovered camels from them before the Prophet ﷺ arrived with his Companions.[^bukh4194][^musl1806] It is disputed whether the expedition took place before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] or after it, shortly before [[Ghazwat Khaybar|Khaybar]].[^s5.106]
 
-The raiders ambushed the pasture where twenty milch-camels belonging to the Messenger of Allāh ﷺ were grazing. They murdered the Prophet's herdsman—Dhakkār, the son of **[[Abū Dharr al-Ghifārī]]** ﵁—captured his wife Laylā, and drove off the entire herd (*al-Iṣābah*, 2:337; *Subul al-Hudā*, 5:95).
+## The raid
 
-## 2. The Lone Foot Pursuit of Salamah b. al-Akwaʿ
-At dawn, the young champion runner **[[Salamah b. al-Akwaʿ]]** ﵁ was walking toward the pastures of al-Ghābah with his bow and quiver, accompanying a servant of Ṭalḥah b. ʿUbaydillāh leading Ṭalḥah's warhorse (*Subul al-Hudā*, 5:95).
+The Prophet ﷺ had twenty milch camels. Their pasture had turned barren, so they were brought nearer, to al-Ghābah, an estate in the ʿAwālī of [[al-Madīnah al-Munawwarah|Madinah]], and the herdsman brought their milk every night at sunset.[^s5.95][^s5.107]
 
-Discovering the raiders driving off the camels, Salamah instructed the servant: *«Take this horse, gallop to Medina, and alert the Messenger of Allāh ﷺ!»* (*Subul al-Hudā*, 5:95). Salamah then ascended the prominent crest of **Thaniyyat al-Wadāʿ**, turned toward Medina, and shouted the ancient alarm of war three times with his booming voice:
-> «يَا صَبَاحَاهْ! يَا صَبَاحَاهْ! يَا صَبَاحَاهْ!»
-> *"O catastrophe of dawn! Awaken to the raid!"* (*Subul al-Hudā*, 5:95).
+[[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ asked leave to go to the camels. The Prophet ﷺ warned him that he feared a raid on that exposed side, and when Abū Dharr pressed him he said that it was as if he saw Abū Dharr's son killed, his wife taken and Abū Dharr coming back leaning on his stick. By night ʿUyaynah b. Ḥiṣn surrounded them with forty horsemen and killed Abū Dharr's son. Abū Dharr withdrew, and the raiders drove off the camels. When he told the Prophet ﷺ, the Prophet smiled.[^s5.95] Abū Dharr used to marvel at how he had pressed the Prophet ﷺ, whose words then came true.[^s5.95]
 
-Without waiting for reinforcements, Salamah sprinted alone on foot across the desert in pursuit of the forty horsemen (*Subul al-Hudā*, 5:96). Utilizing his peerless foot-speed—which allowed him to outrun horses on open ground—he used the rocky volcanic ridges (*al-ḥirār*) and acacia trees to cut off their turns (*al-Iṣābah*, 3:127; *Subul al-Hudā*, 5:96).
+## Salamah's pursuit
 
-Whenever a horseman wheeled around to attack him, Salamah scaled a boulder and rained arrows upon him, chanting his celebrated anthem:
-> خُذْهَا وَأَنَا ابْنُ الأَكْوَعِ ... وَاليَوْمُ يَوْمُ الرُّضَّعِ!
-> *"Take this! For I am Ibn al-Akwaʿ! And today is the day of doom for the base!"* (*Subul al-Hudā*, 5:96).
+Salamah went out before the call to the dawn prayer, while the milch camels of the Prophet ﷺ were grazing at Dhū Qarad. A servant of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ told him that Ghaṭafān had taken them. Salamah gave three shouts of «يا صباحاه», a cry for help, and was heard between the two lava tracts of Madinah.[^bukh4194][^musl1806] In another report he had gone out with [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]]'s horse, in the company of Rabāḥ, the servant of the Prophet ﷺ; he sent Rabāḥ on the horse to tell Ṭalḥah and the Prophet ﷺ, and raised the alarm from a hill towards [[Jabal Salʿ|Salʿ]], a mountain in Madinah.[^s5.95][^s5.96][^s5.108] The news came on the night of Wednesday.[^s5.96]
 
-His arrows struck their saddles and horses with deadly precision. Whenever their cavalry charged up a slope, he bounded down the rocks; whenever they descended into the gully, he scaled the cliffs (*Subul al-Hudā*, 5:96). 
+He then rushed after the raiders until he overtook them as they were drawing water. He was an archer, and as he shot he said that he was the son of al-Akwaʿ and that this was the day of the destruction of the base. He rescued the milch camels and stripped the raiders of thirty cloaks.[^bukh4194][^musl1806] In another report he disabled the mounts of those who turned on him, shot from the foot of trees and pelted the raiders with stones from the mountain where the passes narrowed. They threw away more than thirty spears and thirty cloaks to lighten themselves, and he marked each with stones on the route of the Prophet ﷺ.[^s5.96]
 
-He harassed them so mercilessly that the raiders were forced to abandon all twenty stolen camels (*Subul al-Hudā*, 5:96). Continuing his pursuit, Salamah forced them to lighten their mounts by discarding over **thirty cloaks (*burdah*)** and **thirty spears**, planting markers with stones on each item so the advancing Muslims could collect them (*Subul al-Hudā*, 5:96).
+Late in the forenoon ʿUyaynah b. Badr al-Fazārī came to reinforce them, and remarked that the man would have left them had he not known that pursuers were behind him. Four of the raiders climbed towards Salamah, but turned back when he told them who he was and that none of them could catch him.[^s5.96] Before sunset they turned to a ravine with water called Dhū Qarad, but left it when they saw him running behind them. At sunset he shot again a man he had hit that morning, and he took two horses that they left behind.[^s5.98][^s5.99]
 
-When the exhausted raiders halted at the watering basin of **Dhū Qarad** at midday to drink, Salamah took position on the surrounding crags and showered them with arrows, preventing a single man or horse from tasting a drop of water (*Subul al-Hudā*, 5:97).
+## The horsemen
 
-## 3. The Cavalry Counter-Attack & Martyrdom of Muḥraz
-Back in Medina, the alarm sounded across the streets. The Messenger of Allāh ﷺ ordered the horsemen of the city to mobilize immediately (*Subul al-Hudā*, 5:97).
+Salamah's cry of alarm reached the Prophet ﷺ, and the call was made, "Horsemen of Allah, mount!"[^s5.96] The first horseman to reach him was [[al-Miqdād b. ʿAmr]] ﵁, followed by [[ʿAbbād b. Bishr]], [[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]], Usayd b. Ẓuhayr, [[Muḥraz b. Naḍlah]], Rabīʿah b. Aktham, [[ʿUkkāshah b. Miḥṣan]], Abū ʿAyyāsh al-Zuraqī and [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵃. The Prophet ﷺ put Saʿd b. Zayd in command and sent them after the raiders until he should join them with the people.[^s5.96][^s5.97] He also tied a banner for al-Miqdād on his spear and told him to go ahead until the horsemen joined him.[^s5.97]
 
-The advance vanguard of the cavalry galloped into the thickets of al-Ghābah (*Subul al-Hudā*, 5:97):
-1. **[[Muḥraz b. Naḍlah]]** ﵁ (al-Akhram), mounted upon *al-Janāḥ*, the horse of ʿUkkāshah b. Miḥṣan.
-2. **[[Abū Qatādah al-Anṣārī]]** ﵁, the supreme knight of Banū Salimah.
-3. **[[al-Miqdād b. ʿAmr]]** ﵁.
+The Prophet ﷺ suggested that Abū ʿAyyāsh give his horse to a better horseman. Abū ʿAyyāsh replied that he was the best horseman of the people, but the horse had not run fifty cubits before it threw him.[^s5.97] Men of Banū Zurayq said that the horse was then given to Muʿādh b. Māʿiṣ, or to ʿĀʾidh b. Māʿiṣ, who made the eighth horseman. Some count Salamah among the eight and leave out Usayd.[^s5.98]
 
-As Muḥraz dashed ahead, Salamah b. al-Akwaʿ seized the reins of his horse, pleading: *«O Akhram! Beware of them, lest they encircle and cut you off before the Prophet and the army arrive!»* (*al-Iṣābah*, 5:582). Muḥraz replied with sublime conviction:
-> «يَا سَلَمَةُ! إِنْ كُنْتَ تُؤْمِنُ بِاللهِ وَالْيَوْمِ الآخِرِ، وَتَعْلَمُ أَنَّ الْجَنَّةَ حَقٌّ، وَالنَّارَ حَقٌّ، فَلَا تَحُلْ بَيْنِي وَبَيْنَ الشَّهَادَةِ!»
-> *"O Salamah! If you believe in Allāh and the Last Day, and know that Paradise is real and the Fire is real, do not come between me and martyrdom!"* (*al-Iṣābah*, 5:582; *Subul al-Hudā*, 5:98).
+### Muḥraz
 
-Salamah released his grip. Muḥraz charged directly into the enemy lines and clashed with the raider chieftain, **ʿAbd al-Raḥmān b. ʿUyaynah al-Fazārī** (*Subul al-Hudā*, 5:98). Muḥraz struck and hamstrung ʿAbd al-Raḥmān's horse, but ʿAbd al-Raḥmān speared Muḥraz through the chest, and Muḥraz fell as the sole Muslim martyr of the day (*al-Iṣābah*, 5:582; *Subul al-Hudā*, 5:98).
+Muḥraz b. Naḍlah, called al-Akhram and also Qumayr, was the first to reach the raiders. He rode a horse of Maḥmūd b. Maslamah, which women of [[Banū ʿAbd al-Ashhal]] had offered him when it grew restless at the alarm.[^s5.98] A day before, he had told of a dream in which the heavens were opened to him as far as the Lote Tree of the Boundary and he was told that this was his abode; [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ interpreted it as martyrdom.[^s5.98]
 
-Seconds later, **[[Abū Qatādah al-Anṣārī]]** ﵁ rode up, charged ʿAbd al-Raḥmān, and ran his spear through him, slaying the enemy commander on the spot (*al-Iṣābah*, 5:582; *Subul al-Hudā*, 5:98). The surviving raiders panicked, abandoned their remaining gear, and fled into the wastes of Najd (*Subul al-Hudā*, 5:98).
+Salamah saw the horsemen coming through the trees, al-Akhram first, then Abū Qatādah, then al-Miqdād, and the polytheists fled. He seized al-Akhram's reins and warned him not to let himself be cut off before the Prophet ﷺ arrived. Al-Akhram asked him, if he believed in Allah and the Last Day, not to stand between him and martyrdom, and Salamah let him go. He met ʿAbd al-Raḥmān b. ʿUyaynah, whose horse stumbled; ʿAbd al-Raḥmān killed him with a spear and took his horse. Abū Qatādah then overtook ʿAbd al-Raḥmān, lost his own mount in the exchange of thrusts, killed him and took the horse.[^s5.98]
 
-## 4. Arrival of the Prophet ﷺ & The Elevation of the Champions
-The Messenger of Allāh ﷺ arrived at the watering place of Dhū Qarad at the head of five hundred warriors, encamping beside the recovered livestock (*Subul al-Hudā*, 5:99).
+When the horsemen came up, [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] ran his spear through Awbār and his son ʿAmr, who were riding one camel, and some of the milch camels were recovered.[^s5.99]
 
-Salamah b. al-Akwaʿ approached the Prophet ﷺ brimming with martial enthusiasm, pleading:
-> «يَا رَسُولَ اللهِ، خَلِّنِي فِي مِائَةِ رَجُلٍ فَآخُذَ بِكِظَامِهِمْ، فَلَا يَبْقَى مِنْهُمْ مُخْبِرٌ إِلَّا قَتَلْتُهُ!»
-> *"O Messenger of Allāh! Release me with one hundred horsemen and I will seize them by their throats, so that not a single soul among them survives to tell the tale!"* (*Subul al-Hudā*, 5:99).
+### Abū Qatādah and Masʿadah
 
-The Messenger of Allāh ﷺ laughed until his molars were visible (*Subul al-Hudā*, 5:99). He placed his hand on Salamah and said with prophetic wisdom:
-> «يَا ابْنَ الأَكْوَعِ، مَلَكْتَ فَأَسْجِحْ! إِنَّهُمُ الآنَ لَيُقْرَوْنَ فِي أَرْضِ غَطَفَانَ»
-> *"O Ibn al-Akwaʿ! You have attained power, so show clemency (*malakta fa-asjiḥ*)! Indeed, they are being hosted right now in the lands of Ghaṭafān!"* (*Subul al-Hudā*, 5:99).
+Abū Qatādah had once been taunted by Masʿadah al-Fazārī over the horse he had bought, and had asked Allah to let him meet Masʿadah while riding it. On the day of the raid he passed the Prophet ﷺ at Dhubāb, a mountain in Madinah, and was told to go on with Allah's company.[^s5.99][^s5.110] He charged the enemy and was struck in the forehead by an arrow. Masʿadah then met him and offered him the choice of weapons, and they chose to wrestle. Abū Qatādah overcame him, seized his sword, refused his plea for his life and killed him. He wrapped him in his own cloak and rode off in Masʿadah's clothes and arms on Masʿadah's horse. He then charged Masʿadah's nephew, who had seventeen horsemen with him, killed him and held back the milch camels.[^s5.99][^s5.100]
 
-The Prophet ﷺ then assembled the entire army and issued his immortal martial grading:
-> «خَيْرُ فُرْسَانِنَا اليَوْمَ أَبُو قَتَادَةَ، وَخَيْرُ رَجَّالَتِنَا سَلَمَةُ»
-> *"The best of our cavalrymen today is [[Abū Qatādah al-Anṣārī|Abū Qatādah]], and the best of our infantrymen is [[Salamah b. al-Akwaʿ]]!"* (*Subul al-Hudā*, 5:99).
+The Muslims found the body and at first thought that it was Abū Qatādah, until [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and Abū Bakr ﵄ uncovered Masʿadah's face. When Abū Qatādah appeared driving the camels, the Prophet ﷺ called him "the lord of horsemen". He drew the arrowhead gently from the wound, spat lightly on it and put his palm on it, and Abū Qatādah swore that it never throbbed or festered.[^s5.101]
 
-The Prophet awarded Salamah two full shares of the spoils—the share of a mounted knight and the share of a foot soldier (*Subul al-Hudā*, 5:100). Upon the army's triumphant return to Medina, the Messenger of Allāh ﷺ seated Salamah behind himself upon his own sacred she-camel, **al-ʿAḍbāʾ** (*Subul al-Hudā*, 5:100).
+## The Prophet ﷺ at Dhū Qarad
 
-## 5. The Escape of the Captive Woman & The Vow
-During the raid, the captured wife of the slain shepherd had escaped from her captors under cover of night, mounted the Prophet's she-camel *al-ʿAḍbāʾ*, and successfully guided her back to the Muslim camp at Medina (*Subul al-Hudā*, 5:101).
+The Prophet ﷺ set out on Wednesday morning, helmeted in iron.[^s5.100] He appointed [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ over Madinah and left [[Saʿd b. ʿUbādah]] ﵁ with three hundred of his people to guard it.[^s5.100] His standard, al-ʿUqāb, was carried by Saʿd b. Zayd, and the watchword was *amit, amit*. He prayed the prayer of fear that day.[^s5.101]
 
-Upon arriving safely, the woman declared before the people: *«I made a solemn vow to Allāh that if He delivered me upon this camel, I would slaughter her as a sacrifice of thanksgiving to Him!»* (*Subul al-Hudā*, 5:101).
+On the way the Muslims passed the body of Ḥabīb b. ʿUyaynah, covered in Abū Qatādah's cloak, and thought that Abū Qatādah had been killed. The Prophet ﷺ explained that the dead man had been killed by Abū Qatādah, who had left his cloak on him to show it.[^s5.100] Reinforcements also came from Banū ʿAmr b. ʿAwf, riding and on foot, and reached him at Dhū Qarad.[^s5.101] Saʿd b. ʿUbādah sent loads of dates and ten camels for slaughter.[^s5.102]
 
-When the matter was brought to the Messenger of Allāh ﷺ, he smiled gently and rebuked the vow with foundational Islamic jurisprudence:
-> «بِئْسَمَا جَزَيْتِهَا! لَا وَفَاءَ لِنَذْرٍ فِي مَعْصِيَةِ اللهِ، وَلَا فِيمَا لَا يَمْلِكُ ابْنُ آدَمَ!»
-> *"What an evil reward you have given her! There is no fulfillment of any vow made in disobedience to Allāh, nor in that which the child of Adam does not own!"* (*Subul al-Hudā*, 5:101).
+The Prophet ﷺ came with the people, and Salamah told him that he had kept the raiders from the water, that they were thirsty, and that men should be sent against them at once. He replied, «يا ابن الأكوع ملكت، فأسجح» ("O son of al-Akwaʿ, you have gained the upper hand, so be lenient").[^bukh4194][^musl1806] In another report Salamah found him at that water, where Bilāl had roasted for him the hump and liver of a recovered she-camel. Salamah asked for a hundred chosen men so that he could leave none of the raiders to carry the news; the Prophet ﷺ laughed until his back teeth showed in the firelight, and added that the raiders were then being entertained in the land of Ghaṭafān. A man of Ghaṭafān later said that they had been about to eat a slaughtered camel when they saw dust and fled.[^s5.102]
 
-The Prophet ﷺ reclaimed his camel and treated the woman with mercy and honor (*Subul al-Hudā*, 5:101).
+The Prophet ﷺ stayed at Dhū Qarad a day and a night, seeking news. His Companions numbered five hundred, or, it is said, seven hundred, and he shared among them one camel for every hundred.[^s5.102] In the morning he said, «خير فرساننا اليوم أبو قتادة، وخير رجالتنا سلمة» ("The best of our horsemen today is Abū Qatādah, and the best of our foot soldiers is Salamah"), and he gave Salamah both the horseman's share and the foot soldier's.[^s5.102] On this expedition he also passed a salty water called Baysān and renamed it Nuʿmān, calling it good. Allah then changed the water, and Ṭalḥah bought it and gave it in charity.[^s5.103]
 
-## 6. References
-1. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 95–114 (*al-Bāb al-Thālith wal-ʿIshrūn fī Ghazwat Dhī Qarad*).
-2. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, entries for Salamah b. al-Akwaʿ (3:127), Abū Qatādah (7:272), and Muḥraz b. Naḍlah (5:582).
-3. Imām Muslim, *Ṣaḥīḥ Muslim*, *Kitāb al-Jihād wal-Siyar* (Bāb Ghazwat Dhī Qarad).
+## The return to Madinah
+
+The Prophet ﷺ seated Salamah behind him on his she-camel until they entered Madinah.[^bukh4194][^musl1806] The she-camel was al-ʿAḍbāʾ. On the way Salamah, with the Prophet's ﷺ leave, raced a man of the [[al-Anṣār|Anṣār]] who was never outrun, and beat him to Madinah.[^s5.102] The Prophet ﷺ returned on Monday, after five nights away.[^s5.103]
+
+### The woman on al-ʿAḍbāʾ
+
+Abū Dharr's wife had been held in bonds by the raiders. One night she slipped free and went among their camels, each of which groaned when she came near, until she reached al-ʿAḍbāʾ, a trained she-camel. She rode off on it and outran her pursuers, vowing to slaughter it if Allah saved her on it. In Madinah people recognised the camel.[^s5.103] The Prophet ﷺ said that she had rewarded it ill, and that there is no fulfilling a vow that involves disobedience, or one concerning what a person does not own.[^s5.103] According to a *mursal* report of al-Ḥasan, he also told her that it was only one of his camels and that she should go back to her family with Allah's blessing.[^s5.103]
+
+### The camel al-Samrāʾ
+
+A nephew of ʿUyaynah later brought the Prophet ﷺ his own milch camel al-Samrāʾ as a gift. The Prophet accepted it and, after a day or two, ordered the man three *ūqiyyah*s of silver, which the man received with discontent. After the noon prayer the Prophet ﷺ said from the pulpit that he had a mind to accept no gift except from a Qurashī, an Anṣārī, a Thaqafī or a Dawsī.[^s5.103][^s5.104]
+
+## The dead
+
+Among the Muslims, Muḥraz b. Naḍlah was killed, and Ibn Waqqāṣ b. Mujazziz al-Mudlijī is also named. The unbelievers killed were Masʿadah b. Ḥakamah, Awbār (or Awthār) and his son ʿAmr, Ḥabīb b. ʿUyaynah and Qirfah b. Mālik b. Ḥudhayfah.[^s5.104]
+
+## Poetry
+
+[[Ḥassān b. Thābit]] ﵁ composed verses on the expedition that spoke of "al-Miqdād's horsemen". Saʿd b. Zayd was angry that his command had been given to al-Miqdād and swore never to speak to him. Ḥassān apologised that the rhyme had called for al-Miqdād's name and composed further verses to satisfy him, but Saʿd did not accept them.[^s5.104][^s5.105] [[Kaʿb b. Mālik]] ﵁ also composed verses about the horsemen.[^s5.105]
+
+## Disputed points
+
+### Name and place
+
+The name is read Dhū Qarad, which al-Balādhurī held to be correct; other vocalisations are reported. The water lies about a *barīd* from Madinah, or, it is also said, a day's journey, on the side of Ghaṭafān.[^s5.105][^s5.106]
+
+### Date
+
+Al-Bukhārī placed the expedition after al-Ḥudaybiyah, three days before Khaybar, and Salamah's account in Muslim says that they stayed only three nights in Madinah before going out to [[Khaybar]].[^s5.106] [[Ibn Isḥāq]], [[al-Wāqidī]] and [[Ibn Saʿd]] placed it in 6 AH, before al-Ḥudaybiyah. Al-Wāqidī and Ibn Saʿd gave Rabīʿ al-Awwal, and it is also said Jumādā al-Ūlā; Ibn Isḥāq gave Shaʿbān, some nights after the return from [[Ghazwat Banī Liḥyān|Banū Liḥyān]].[^s5.106]
+
+Abū al-ʿAbbās al-Qurṭubī, following Abū ʿUmar, said that the scholars of *sīrah* do not differ that it was before al-Ḥudaybiyah, so that a narrator of Salamah's report must have erred. He also suggested that Salamah may have been speaking of a detachment sent against Khaybar before its conquest. Al-Ḥāfiẓ rejected this because the wording of the report rules it out, and judged what is in the *Ṣaḥīḥ* sounder. He proposed that ʿUyaynah may have raided the camels twice, once before al-Ḥudaybiyah and again before Khaybar.[^s5.106] In support, al-Ḥākim mentioned that there were repeated marches to Dhū Qarad: by [[Zayd b. Ḥārithah]] before [[Ghazwat Uḥud|Uḥud]], by the Prophet ﷺ in Rabīʿ al-Ākhir of 5 AH, and then this disputed one.[^s5.107]
+
+The call "Horsemen of Allah, mount!" is said to have been first made on this day, but Qatādah held that it was first made on the expedition of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]].[^s5.96][^s5.97]
+
+### Command and leaders
+
+Some ascribed the command of the advance detachment to al-Miqdād because of Ḥassān's verse, but al-Wāqidī and Ibn Saʿd held it established that Saʿd b. Zayd commanded it.[^s5.97] The leader of the raiders is given as ʿAbd al-Raḥmān b. ʿUyaynah in Salamah's account in Muslim, as ʿUyaynah b. Ḥiṣn in his account in al-Ṭabarānī, and as ʿUyaynah b. Badr by Ibn ʿUqbah. It is also said that Masʿadah was a chief on this expedition. Al-Ṣāliḥī saw no contradiction, since each was a chief among them and was present.[^s5.107]
+
+### The slain
+
+In Salamah's account Abū Qatādah killed ʿAbd al-Raḥmān b. ʿUyaynah.[^s5.98] Ibn Isḥāq said that Abū Qatādah killed Ḥabīb b. ʿUyaynah, while al-Wāqidī and Ibn Saʿd said that al-Miqdād killed Ḥabīb and Qirfah b. Mālik.[^s5.99] In place of Qirfah b. Mālik, Ibn ʿUqbah's text has Qirfah as the wife of Masʿadah.[^s5.104]
+
+### The camels
+
+Salamah's account is that he recovered all the camels of the Prophet ﷺ. Ibn Isḥāq, Ibn Saʿd and others held that only ten were recovered. Al-Ṣāliḥī relied on Salamah's account because its chain is sound.[^s5.107] Salamah's account also has the Prophet ﷺ riding al-ʿAḍbāʾ on the return, while in the report of ʿImrān b. Ḥuṣayn it was Abū Dharr's wife who took it from the enemy and rode it.[^s5.107]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^bukh4194]: *Ṣaḥīḥ al-Bukhārī*, no. 4194.
+[^musl1806]: *Ṣaḥīḥ Muslim*, no. 1806.
+[^s5.95]: *Subul al-Hudā*, 5:95.
+[^s5.96]: *Subul al-Hudā*, 5:96.
+[^s5.97]: *Subul al-Hudā*, 5:97.
+[^s5.98]: *Subul al-Hudā*, 5:98.
+[^s5.99]: *Subul al-Hudā*, 5:99.
+[^s5.100]: *Subul al-Hudā*, 5:100.
+[^s5.101]: *Subul al-Hudā*, 5:101.
+[^s5.102]: *Subul al-Hudā*, 5:102.
+[^s5.103]: *Subul al-Hudā*, 5:103.
+[^s5.104]: *Subul al-Hudā*, 5:104.
+[^s5.105]: *Subul al-Hudā*, 5:105.
+[^s5.106]: *Subul al-Hudā*, 5:106.
+[^s5.107]: *Subul al-Hudā*, 5:107.
+[^s5.108]: *Subul al-Hudā*, 5:108.
+[^s5.110]: *Subul al-Hudā*, 5:110.
