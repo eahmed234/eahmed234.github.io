@@ -652,3 +652,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah
 - 2026-12-22 · ledger · K3778.01, K4332.01 — the division and the Anṣār's words are dated «يوم فتح مكة», while K3147.01 ties them to the property of Hawāzin and K4333 to Ḥunayn; reading taken: the entries keep the print and no reconciliation is offered
+
+## Wafd Thaqīf
+- 2026-12-22 · rewrite · S6.226.02, S6.296.12 — ʿAmr b. Umayyah comes with the delegation on 6:226 but is not among the six on 6:296; reading taken: each account as printed, not reconciled
+- 2026-12-22 · ledger · S6.226.09 — unclear who took the axe after Abū Sufyān is named; reading taken: al-Mughīrah struck with it, as on 6:299
+- 2026-12-22 · ledger · S6.299.09 — «قال لخالد» names no father for Khālid; reading taken: "Khālid", unlinked
