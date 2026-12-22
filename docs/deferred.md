@@ -703,3 +703,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.203.07 — «متى ينكأ المرء ينكأ المرء» looks corrupt; reading taken: clause not rendered
 - 2026-12-22 · ledger · S6.204.09 — the gloss lemma «اجعل أمر الجاهلية تحت قدميك» has no explanation, the text passing to «ودى لهم قتلاهم»; reading taken: only the blood-money gloss is used
 - 2026-12-22 · ledger · K3673.01 — *Subul* 6:203 (S6.203.09) gives the quarrel of Khālid and ʿAbd al-Raḥmān as al-Bukhārī's, but K 3673 has only the prohibition; the quarrel is in Muslim 2541; reading taken: the quarrel is cited to Muslim (M2541.01), al-Bukhārī 3673 only for the prohibition
+
+## Bayʿat al-Riḍwān
+- 2026-12-22 · ledger · S5.36.05, S5.37.01 — the scout is «بشر بن سفيان العتكي», against «بسر بن سفيان … الخزاعي» at 5:33–34; reading taken: each kept as printed
+- 2026-12-22 · ledger · S5.39.11 — the editors' footnote prints «الجدين قيس» (apparently al-Jadd b. Qays) for the man of the red camel, whom the matn calls a man of Banū Ḍamrah; reading taken: kept as taḥqīq, apart from the matn
+- 2026-12-22 · ledger · S5.41.05 — printed «فقال ابنة عبد الله بن عبد الله», verb and noun disagreeing; reading taken: whether a son or daughter spoke is left open
