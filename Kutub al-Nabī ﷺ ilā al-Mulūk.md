@@ -19,7 +19,7 @@ tags:
   - muqawqis
   - unverified
 date_hijri: "From al-Ḥudaybiyah onwards; six envoys in al-Muḥarram 7 AH (also reported: 6 AH, or after Muʾtah)"
-location: "Sent to the Romans, Persia, Abyssinia, Alexandria, al-Shām, al-Baḥrayn, ʿUmān, al-Yamāmah and Yemen"
+location: "Sent to the Romans, Persia, Abyssinia, Alexandria, al-Shām, al-Baḥrayn, ʿUmān and Yemen"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
 outcome: "Among the recipients, the two kings of ʿUmān and al-Mundhir b. Sāwā accepted Islam; Kisrā tore up his letter; al-Muqawqis sent gifts but did not accept Islam"
@@ -58,7 +58,7 @@ The letter read:
 
 It continued with the verse: "O People of the Book, come to a word equal between us and you, that we worship none but Allah …".[^bukh7] The *arīsiyyīn* are most soundly and commonly explained as the peasants, meaning the subjects who follow him; other explanations are that they are Jews and Christians who followed one ʿAbdullāh b. Arīs, or kings who lead people into corrupt doctrines.[^musl1773b]
 
-Voices rose around Heraclius when he had read the letter, and Abū Sufyān and his companions were put out. Abū Sufyān said to them that the affair of "Ibn Abī Kabshah" had become great, since the king of Banū al-Aṣfar (the Romans)[^musl1773b] feared him, and he remained certain that the Prophet ﷺ would prevail until Allah brought Islam into him.[^bukh7]
+Voices rose around Heraclius when he had read the letter, and Abū Sufyān and his companions were sent out of the room. Abū Sufyān said to them that the affair of "Ibn Abī Kabshah" had become great, since the king of Banū al-Aṣfar (the Romans)[^musl1773b] feared him, and he remained certain that the Prophet ﷺ would prevail until Allah brought Islam into him.[^bukh7]
 
 Heraclius later wrote to a companion of his in Rūmiyah who was his equal in learning, and went to Ḥimṣ, where the reply agreed with him that the Prophet ﷺ had appeared and was a prophet. He gathered the great men of the Romans in a palace, had the doors shut and asked whether they would pledge allegiance to this prophet. They rushed for the doors like wild asses and found them shut. Despairing of their belief, he had them brought back and told them that he had only been testing their firmness in their religion, and they prostrated to him.[^bukh7]
 

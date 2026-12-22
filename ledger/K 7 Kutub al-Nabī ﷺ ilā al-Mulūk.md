@@ -94,7 +94,7 @@ The letter continued with the verse: "O People of the Book, come to a word equal
 
 ### K7.22 · matn · plain
 > فلما قال ما قال، وفرغ من قراءة الكتاب، كثر عنده الصخب وارتفعت الأصوات وأخرجنا
-Abū Sufyān said: when Heraclius had said what he said and finished reading the letter, the clamour around him grew, voices rose, and we were put out.
+Abū Sufyān said: when Heraclius had said what he said and finished reading the letter, the clamour around him grew, voices rose, and we were sent out.
 
 ### K7.23 · matn · plain
 > فقلت لأصحابي حين أخرجنا: لقد أمر أمر ابن أبي كبشة، إنه يخافه ملك بني الأصفر. فما زلت موقنا أنه سيظهر حتى أدخل الله علي الإسلام
