@@ -1,6 +1,6 @@
-# Wafāt al-Nabī — Ṣaḥīḥayn: K 1264, 1390, 3851, 3902, 3903, 4447; M 941, 966, 967, 2348, 2349, 2353
+# Wafāt al-Nabī — Ṣaḥīḥayn: K 1264, 1390, 3851, 3902, 3903, 4447, 4463; M 941, 966, 967, 2348, 2349, 2353, 2444
 
-- pages read: K 1264 (2:75), 1390 (2:102–103), 3851 (5:45), 3902–3903 (5:57), 4447 (6:12); M 941 (2:649–651), 966 (2:665), 967 (2:665–666), 2348–2349 (4:1825), 2353 (4:1827–1828).
+- pages read: K 1264 (2:75), 1390 (2:102–103), 3851 (5:45), 3902–3903 (5:57), 4447 (6:12), 4463 (6:15); M 941 (2:649–651), 966 (2:665), 967 (2:665–666), 2348–2349 (4:1825), 2353 (4:1827–1828), 2444 (4:1893–1894).
 - taḥqīq: none entered. The Muslim editor's notes (word-glosses on 941, 966, 967, 2353; the note on the red cloak at 967) are not entered.
 - feeds: Wafāt al-Nabī
 - skipped: chains of transmitters; K 1390 m(1) (ʿUrwah's kunyah for the narrator) and m(3) (the wall falling in the time of al-Walīd, ʿUrwah on the foot) are kept only in part (m(2) and m(3) entered); the further chains of M 941 (without the story of ʿAbdullāh b. Abī Bakr), M 2349 (second chain) and M 2353 (repeat chains) are not entered, nor is the chapter heading printed at the end of M 941, 966, 967. The Ṣaḥīḥayn reports K 7218 (ʿUmar on appointing a successor) is not entered: not about this subject.
@@ -61,6 +61,10 @@ Al-ʿAbbās b. ʿAbd al-Muṭṭalib took him by the hand and said to him: "You,
 > فقال علي: إنا والله لئن سألناها رسول الله صلى الله عليه وآله وسلم فمنعناها لا يعطيناها الناس بعده، وإني والله لا أسألها رسول الله صلى الله عليه وآله وسلم
 ʿAlī said: "By Allāh, if we ask the Messenger of Allāh ﷺ for it and he withholds it from us, the people will not give it to us after him; and I, by Allāh, will not ask the Messenger of Allāh ﷺ for it."
 
+### K4463.01 · matn · plain
+> كان النبي صلى الله عليه وآله وسلم يقول وهو صحيح: إنه لم يقبض نبي حتى يرى مقعده من الجنة، ثم يخير
+Via ʿĀʾishah: the Prophet ﷺ used to say while healthy that no prophet is taken until he sees his seat in Paradise, then he is given the choice.
+
 ## Ṣaḥīḥ Muslim
 
 ### M941.01 · matn · plain
@@ -118,3 +122,7 @@ In another report, via Ibn ʿAbbās: the Messenger of Allāh ﷺ died at the age
 ### M2353.04 · matn · plain
 > أقام رسول الله صلى الله عليه وآله وسلم بمكة خمس عشرة سنة. يسمع الصوت، ويرى الضوء، سبع سنين، ولا يرى شيئا. وثمان سنين يوحى إليه. وأقام بالمدينة عشرا
 In another report, via Ibn ʿAbbās: the Messenger of Allāh ﷺ stayed in Makkah fifteen years: he heard the sound and saw the light for seven years and saw nothing [else], and for eight years revelation came to him; and he stayed in al-Madīnah ten.
+
+### M2444.01 · matn · plain
+> إنه لم يقبض نبي قط، حتى يرى مقعده في الجنة، ثم يخير
+Via ʿĀʾishah: the Messenger of Allāh ﷺ used to say while healthy that no prophet is ever taken until he sees his seat in Paradise, then he is given the choice.
