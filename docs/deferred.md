@@ -510,3 +510,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.194.03 — «فسمع تمازح النبي … وهو يقول» is garbled, so who says «ما هو إلا أن تركتك» is not clear; reading taken: evidently Abū Sufyān, the Prophet ﷺ answering «يا أبا حنظلة»
 - 2026-12-22 · ledger · S11.196.08 — «وروى النجاشي» is garbled and the speaker of the possibility unnamed; reading taken: only the possibility given, no one named
 - 2026-12-22 · ledger · S11.197.02, S11.197.03 — the two difficulties with the report of ʿĀʾishah print «عبيد الله» where ʿAbdullāh seems meant; reading taken: as printed, the second not to be used of her husband
+- 2026-12-22 · ledger · K1280.01 — the news of Abū Sufyān's death is said to have come «من الشأم», which may be questioned; reading taken: as printed, better left out of the note
