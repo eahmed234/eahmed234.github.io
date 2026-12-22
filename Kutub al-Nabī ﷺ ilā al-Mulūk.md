@@ -1,9 +1,9 @@
 ---
 title: Kutub al-Nabī ﷺ ilā al-Mulūk
-arabic: كتب النبي ﷺ إلى الملوك والأمراء
+arabic: كتب النبي ﷺ إلى الملوك
 aliases:
+  - Letters of the Prophet to the Kings
   - Prophetic Letters to World Monarchs
-  - The Universal Diplomatic Missions
   - Diplomatic Letters of the Prophet
   - كتب النبي إلى الملوك
   - رسائل النبي إلى الملوك
@@ -17,126 +17,151 @@ tags:
   - chosroes
   - negus
   - muqawqis
-  - 7-ah
   - unverified
-date_hijri: Muharram 7 AH (late 6 AH / 7 AH, post-Ḥudaybiyah)
-location: "Medina to Byzantine Empire (Constantinople / Jerusalem / Homs), Sasanian Persian Empire (Ctesiphon), Alexandria (Egypt), Aksum (Abyssinia), Bahrain, and Oman"
+date_hijri: "From al-Ḥudaybiyah onwards; six envoys in al-Muḥarram 7 AH (also reported: 6 AH, or after Muʾtah)"
+location: "Sent to the Romans, Persia, Abyssinia, Egypt, al-Shām, al-Baḥrayn, ʿUmān, al-Yamāmah and Yemen"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
-commanders_enemy:
-  - "Heraclius (Qayṣar / Caesar of the Eastern Roman Empire)"
-  - "Chosroes II Parvēz (Kisrā / Khosrow of the Sasanian Persian Empire) ☠"
-  - "al-Muqawqis (Jurayj b. Mīnā, Ruler of Alexandria and Coptic Egypt)"
-  - "al-Najāshī (The Negus of Abyssinia)"
-  - "al-Mundhir b. Sāwā al-ʿAbdī (Ruler of Bahrain)"
-  - "Jayfar and ʿAbd, sons of al-Julandā (Kings of Oman)"
-  - "al-Ḥārith b. Abī Shamir al-Ghassānī (King of the Ghassanids)"
-  - "Hawdhah b. ʿAlī al-Ḥanafī (Ruler of al-Yamāmah)"
-forces_muslim: Individual elite diplomat-ambassadors dispatched across the ancient world (*Subul al-Hudā*, 11:344–366)
-forces_enemy: Imperial courts and regional monarchies
-casualties_muslim: None (al-Ḥārith b. ʿUmayr al-Azdī was later martyred by the Ghassanids en route to Buṣrā, triggering Muʾtah)
-casualties_enemy: Kisrā Parvēz was assassinated by his son Shirūyah following his tearing of the Prophetic letter (*Subul al-Hudā*, 11:362)
-outcome: Formal proclamation of the universal message of Islam to all major world empires and regional monarchs; acceptance of Islam by the kings of Bahrain and Oman and the Negus; gracious gift-bearing response from al-Muqawqis of Egypt; theological acknowledgment by Heraclius thwarted by imperial courtiers; tearing of the missive by Chosroes leading to the divine fragmentation of the Sasanian Empire; and the carving of the silver Prophetic seal (*Muḥammad Rasūl Allāh*) (*Subul al-Hudā*, 11:344–366)
-primary_source: "*Subul al-Hudā*, 11:344–374; *al-Iṣābah*, 2:321–322; 4:38–40; 6:160; 7:305"
+outcome: "Among the recipients, the two kings of ʿUmān and al-Mundhir b. Sāwā accepted Islam; Kisrā tore up his letter; al-Muqawqis sent gifts but did not accept Islam"
+quranic_references:
+  - "Āl ʿImrān 3:64 (quoted in the letters)"
+primary_source: "*Subul al-Hudā*, 11:344–374; *Ṣaḥīḥ al-Bukhārī*, nos. 7, 4424; *Ṣaḥīḥ Muslim*, nos. 1773, 1774"
 ---
 
-# Kutub al-Nabī ﷺ ilā al-Mulūk (كتب النبي ﷺ إلى الملوك والأمراء)
-*The Prophetic Embassies to World Monarchs — The Universal Call of Islam, The Imperial Audiences, and the Silver Signet Ring*
+# Kutub al-Nabī ﷺ ilā al-Mulūk (كتب النبي ﷺ إلى الملوك)
 
-> [!NOTE] Scholarly Provenance & Primary Sources
-> This master entry is derived strictly from *Subul al-Hudā war-Rashād*, Volume 11, *Jimmāʿ Abwāb Dhikr Rusulihi ﷺ ilā al-Mulūk wa-Naḥwihim wa-Dhikr Baʿḍ Mukātabātihi wa-mā Waqaʿa fī Dhālika min al-Āyāt* (pp. 344–374), cross-referenced with *al-Iṣābah fī Tamyīz al-Ṣaḥābah* by al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī. Al-Ṣāliḥī synthesizes the historical records of *Ṣaḥīḥ al-Bukhārī*, *Ṣaḥīḥ Muslim*, [[Ibn Isḥāq]], [[al-Wāqidī]], and [[Ibn Saʿd]].
+*The letters and messengers of the Prophet ﷺ to kings and chiefs*
 
----
+After [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ sent messengers with letters to kings, calling them to Islam.[^s11.344] He wrote to Kisrā, to Qayṣar, to the Negus and to every tyrant (*jabbār*), calling them to Allah.[^musl1774] Some recipients accepted Islam, among them the two kings of ʿUmān;[^s11.365] Kisrā tore up his letter,[^bukh4424] and al-Muqawqis of Alexandria sent gifts but did not accept Islam.[^s11.348][^s11.349]
 
-## 1. The Global Horizon & The Silver Signet Ring
+## The sending
 
-Following the conclusion of **[[Ṣulḥ al-Ḥudaybiyah]]** in Dhū al-Qaʿdah six AH, which neutralized hostilities with **[[Quraysh]]**, the Messenger of Allāh ﷺ turned the diplomatic focus of the Islamic state toward the global theater (*Subul al-Hudā*, 11:344). 
+When the Prophet ﷺ returned from [[al-Ḥudaybiyah]] in Dhū al-Ḥijjah of year six, he sent messengers to the kings and wrote to them.[^s11.344] He stood one day on the pulpit and told his Companions that he was sending some of them to the kings of the non-Arabs, and that they should not differ over him as the Children of Israel had differed over ʿĪsā.[^s11.345][^s11.346] ʿĪsā, he said, had sent his disciples to the kings of the earth; those sent nearby were content and those sent far were unwilling, until each came to speak the language of the people he was sent to. The [[al-Muhājirūn|Muhājirūn]] answered that they would never differ with him in anything, and asked him to command and send them.[^s11.346]
 
-At the opening of the year seven AH (or late six AH), the Prophet ﷺ gathered his Companions and announced his divine mandate to address all mankind (*Subul al-Hudā*, 11:344–346):
+Six men set out on one day in al-Muḥarram of year seven, and each came to speak the language of those he was sent to. The first of them was ʿAmr b. Umayyah al-Ḍamrī, sent to the Negus. The Prophet ﷺ ordered his messengers to give sincere counsel to the servants of Allah.[^s11.344]
 
-> «يَا أَيُّهَا النَّاسُ، إِنَّ اللَّهَ بَعَثَنِي رَحْمَةً وَكَافَّةً، فَلَا تَخْتَلِفُوا عَلَيَّ كَمَا اخْتَلَفَ الْحَوَارِيُّونَ عَلَى عِيسَى ابْنِ مَرْيَمَ!»
-> *"O people! Indeed Allāh has sent me as a universal mercy to all mankind; so do not differ concerning me as the disciples differed concerning Jesus son of Mary!"* (*Subul al-Hudā*, 11:344).
+## The seal
 
-The Muhājirūn and Anṣār rose in absolute devotion, proclaiming: *"O Messenger of Allāh, by Allāh, we will never differ concerning you in anything! Command us and dispatch us wherever you will!"* (*Subul al-Hudā*, 11:346).
+When the Prophet ﷺ wished to write to the Romans, he was told that they would not read a letter unless it was sealed. He therefore had a ring of silver made, engraved "Muḥammad is the Messenger of Allah".[^bukh7162] The same is reported of his wish to write to Kisrā, Qayṣar and the Negus. He told the people that he had taken this ring and that no one should engrave the like of its inscription.[^musl2092] The engraving was in three lines, "Muḥammad", "Rasūl" and "Allāh", and with it he sealed the letters to the kings.[^s11.344]
 
-### The Engraving of the Prophetic Signet (*al-Khātam*)
-When the Prophet ﷺ resolved to dispatch formal letters to the monarchs of the non-Arab empires (*mulūk al-ʿAjam*), the Companions advised him: *"O Messenger of Allāh, indeed emperors do not read any letter unless it bears a seal (*makhtūm*)."* (*Subul al-Hudā*, 11:344; *Ṣaḥīḥ al-Bukhārī*).
+The letters to these rulers were of one text, and all of them contained the verse of [[Sūrat Āl ʿImrān|Āl ʿImrān]] that calls the People of the Book to a common word.[^s11.366]
 
-Thereupon, the Messenger of Allāh ﷺ commissioned a signet ring of pure silver (*khātam min fiḍḍah*) (*Subul al-Hudā*, 11:344). He had inscribed upon its bezel three lines, reading from bottom to top out of reverence:
-- *Muḥammad* (مُحَمَّد) on the bottom line,
-- *Rasūl* (رَسُول) on the middle line,
-- *Allāh* (اللَّه) on the top line (*Subul al-Hudā*, 11:344).
+## To Heraclius
 
-The Prophet ﷺ forbade anyone else in the community from ever engraving their ring with that unique inscription (*Subul al-Hudā*, 11:344).
+The letter to Heraclius, ruler of the Romans, was carried by Diḥyah b. Khalīfah al-Kalbī ﵁, who delivered it to the governor of Buṣrā, and the governor passed it to Heraclius. When Allah removed the armies of Persia from him, Qayṣar had walked from Ḥimṣ to Īliyāʾ in thanks.[^musl1773] There he sent for [[Abū Sufyān b. Ḥarb]], who was trading in al-Shām with a party of [[Quraysh]] during the truce, and received him among the great men of the Romans with an interpreter. Heraclius placed Abū Sufyān's companions behind him and told them to call him a liar if he lied.[^bukh7]
 
----
+He asked about the Prophet's ﷺ lineage, whether anyone had made his claim before him, whether any of his forefathers had been a king, who followed him, whether they were increasing or falling away, whether he had lied or broken his word, how the fighting between them went and what he commanded. Abū Sufyān answered that he was of noble lineage, that the weak followed him and were increasing, that none left his religion out of dislike for it, that he did not break his word, that war between them went by turns, and that he commanded the worship of Allah alone, prayer, truthfulness, chastity and the keeping of ties. Heraclius replied that messengers are sent in the lineage of their people, that their followers are the weak, and that they do not break their word. "If what you say is true," he said, "he will possess the place of these two feet of mine." He had known that a prophet was to appear but had not thought that he would be one of them, and had he known he could reach him, he would have taken the trouble to meet him and would have washed his feet.[^bukh7]
 
-## 2. The Major Embassies & Their Destinies
+The letter read:
 
-The Prophet ﷺ selected elite Companions endowed with physical presence, foreign language fluency, eloquence, and unshakable faith to deliver his royal summons (*Subul al-Hudā*, 11:344–366):
+> "In the name of Allah, the Merciful, the Compassionate. From Muḥammad, the servant of Allah and His Messenger, to Heraclius, chief of the Romans: peace be on whoever follows guidance. To proceed: I call you with the call of Islam. Accept Islam and you will be safe; Allah will give you your reward twice. If you turn away, upon you will be the sin of the *arīsiyyīn*."[^bukh7]
 
----
+It continued with the verse: "O People of the Book, come to a word equal between us and you, that we worship none but Allah …".[^bukh7] The *arīsiyyīn* are explained as the peasants, meaning the subjects who follow him; other explanations are that they are Jews and Christians who followed one ʿAbdullāh b. Arīs, or kings who lead people into corrupt doctrines.[^musl1773b]
 
-### I. The Embassy to Heraclius (Qayṣar of the Byzantine Empire)
-- **Ambassador**: **Diḥyah b. Khalīfah al-Kalbī** ﵁ (*Subul al-Hudā*, 11:352–356).
-- **Recipient**: Heraclius (*Hiraql*), Emperor of the Eastern Roman Empire, who was then in Jerusalem / Homs walking on foot in thanksgiving for his victory over the Persians.
-- **The Letter**:
-  > «بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ. مِنْ مُحَمَّدٍ عَبْدِ اللَّهِ وَرَسُولِهِ إِلَى هِرَقْلَ عَظِيمِ الرُّومِ: سَلَامٌ عَلَى مَنِ اتَّبَعَ الْهُدَى. أَمَّا بَعْدُ: فَإِنِّي أَدْعُوكَ بِدِعَايَةِ الْإِسْلَامِ، أَسْلِمْ تَسْلَمْ، يُؤْتِكَ اللَّهُ أَجْرَكَ مَرَّتَيْنِ، فَإِنْ تَوَلَّيْتَ فَإِنَّ عَلَيْكَ إِثْمَ الْأَرِيسِيِّينَ. وَ﴿يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَىٰ كَلِمَةٍ سَوَاءٍ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا اللَّهَ وَلَا نُشْرِكَ بِهِ شَيْئًا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِنْ دُونِ اللَّهِ فَإِنْ تَوَلَّوْا فَقُولُوا اشْهَدُوا بِأَنَّا مُسْلِمُونَ﴾»
-  > *"In the Name of Allāh, the Most Gracious, the Most Merciful. From Muḥammad, the servant of Allāh and His Messenger, to Heraclius, the sovereign of Rome: Peace be upon him who follows the guidance. To proceed: I invite you with the call of Islam. Embrace Islam and you will be safe; Allāh will bestow upon you your reward twice over. But if you turn away, upon you will rest the sin of the peasants (the common subjects). And: 'O People of the Scripture, come to a word that is equitable between us and you: that we will not worship except Allāh and not associate anything with Him and not take one another as lords instead of Allāh.' But if they turn away, say: 'Bear witness that we are Muslims' [Āl ʿImrān 3:64]."* (*Subul al-Hudā*, 11:353; *Ṣaḥīḥ al-Bukhārī*).
-- **Imperial Reception**: Heraclius summoned Arab merchants then in Gaza, interrogating **[[Abū Sufyān b. Ḥarb]]** (then a polytheist) with eleven penetrating questions regarding the Prophet's lineage, followers, truthfulness, and character (*Subul al-Hudā*, 11:353–355). Following Abū Sufyān's admissions, Heraclius remarked: *"If what you say is true, he will soon possess the ground beneath these two feet of mine!"* Though convinced of his prophethood, Heraclius concealed his faith when his Roman patriarchs and courtiers violently rebelled against him, choosing his temporal throne over eternal salvation (*Subul al-Hudā*, 11:356).
+Voices rose around Heraclius when he had read the letter, and Abū Sufyān and his companions were put out. Abū Sufyān said to them that the affair of "Ibn Abī Kabshah" had become great, since the king of Banū al-Aṣfar (the Romans) feared him, and he remained certain that the Prophet ﷺ would prevail until Allah brought Islam into him.[^bukh7]
 
----
+Heraclius later wrote to a companion of his in Rūmiyah who was his equal in learning, and went to Ḥimṣ, where the reply agreed with him that the Prophet ﷺ had appeared. He gathered the great men of the Romans in a palace, had the doors shut and asked whether they would pledge allegiance to this prophet. They rushed for the doors like wild asses and found them shut. Despairing of their belief, he told them that he had only been testing their firmness in their religion, and they prostrated to him.[^bukh7]
 
-### II. The Embassy to Chosroes II Parvēz (Kisrā of Sasanian Persia)
-- **Ambassador**: **ʿAbdullāh b. Ḥudhāfah al-Sahmī** ﵁ (*Subul al-Hudā*, 11:361–362).
-- **Recipient**: Chosroes II (*Kisrā Abarwīz*), King of Kings of the Persian Empire at Ctesiphon (*al-Madāʾin*).
-- **The Letter**: Summons to Islam bearing the opening: *«مِنْ مُحَمَّدٍ رَسُولِ اللَّهِ إِلَى كِسْرَى عَظِيمِ فَارِسَ...»* (*Subul al-Hudā*, 11:361).
-- **Imperial Reception & Prophetic Invocations**: 
-  When the letter was translated, Chosroes flew into a rage because the Prophet ﷺ had placed his own name before that of the Emperor. He snatched the letter and tore it to shreds (*Subul al-Hudā*, 11:361). He then wrote to his vassal governor in Yemen, Bādhān, commanding: *"Send two strong men to bring me this slave from the Ḥijāz!"*
-  When news reached Medina that Chosroes had torn his letter, the Messenger of Allāh ﷺ supplicated (*Subul al-Hudā*, 11:362; *Ṣaḥīḥ al-Bukhārī*):
-  > «مَزَّقَ اللَّهُ مُلْكَهُ كُلَّ مُمَزَّقٍ!»
-  > *"May Allāh tear his empire completely to shreds!"*
-  Within months, Chosroes was overthrown and murdered by his own son Shīrūyah (Kavadh II), and the Persian governor of Yemen, Bādhān, embraced Islam, signaling the collapse of Sasanian dominion over southern Arabia (*Subul al-Hudā*, 11:362).
+In another report a bishop whom Heraclius consulted declared that he believed in the Prophet ﷺ and was beaten to death by the Romans.[^s11.353][^s11.355] It is also reported that Heraclius kissed the letter and kept it in a casket,[^s11.354] and that he wrote to the Prophet ﷺ that he was a Muslim but was overpowered, to which the Prophet ﷺ answered that he had lied and was still a Christian.[^s11.356]
 
----
+### The messenger from Tabūk
 
-### III. The Embassy to al-Muqawqis (Ruler of Alexandria and Coptic Egypt)
-- **Ambassador**: **[[Ḥāṭib b. Abī Baltaʿah]]** ﵁ (*Subul al-Hudā*, 11:348–349).
-- **Recipient**: Jurayj b. Mīnā (*al-Muqawqis*), ruler of Egypt and patriarch of Alexandria.
-- **The Dialogue**: Ḥāṭib delivered a masterclass of diplomatic eloquence, reminding al-Muqawqis of Pharaoh's doom and demonstrating that Islam fulfills the prophetic mission of Christ (*Subul al-Hudā*, 11:348). Al-Muqawqis acknowledged: *"I knew that a Prophet was yet to arise, but I anticipated he would emerge in the Levant"* (*Subul al-Hudā*, 11:348).
-- **The Diplomatic Gifts**: Although he declined to embrace Islam fearing his Greek masters, al-Muqawqis treated Ḥāṭib with royal honor and dispatched magnificent gifts to the Prophet ﷺ (*Subul al-Hudā*, 11:349):
-  1. Two noble Coptic maidens: **Māriyah al-Qibṭiyyah** (who bore the Prophet ﷺ his son **Ibrāhīm**) and her sister Sīrīn (whom the Prophet ﷺ gifted to the poet Ḥassān b. Thābit).
-  2. A prized white mule named **Duldul**.
-  3. A thousand measures of Egyptian gold, fine linen robes of Alexandria, and precious perfumes (*Subul al-Hudā*, 11:349).
+The Prophet ﷺ sent Diḥyah to Heraclius again from [[Ghazwat Tabūk|Tabūk]], and Heraclius sent back a man of Tanūkh with a letter. It asked where the Fire was, if the Garden to which he was called was as wide as the heavens and the earth; the Prophet ﷺ answered, "Where is the night when the day comes?" He showed the Tanūkhī the seal of prophethood on his back. He told him that Kisrā had torn his letter and that the Negus had burnt his, but that Heraclius had kept it.[^s11.355]
 
----
+## To Kisrā
 
-### IV. The Embassy to al-Najāshī (The Negus of Abyssinia)
-- **Ambassador**: **ʿAmr b. Umayyah al-Ḍamrī** ﵁ (*Subul al-Hudā*, 11:365–366).
-- **Recipient**: The Negus (*Aṣḥamah* or his successor).
-- **The Letter & Response**: The Prophet ﷺ invited him to Islam and requested the repatriation of the remaining emigrants of Abyssinia led by **[[Jaʿfar b. Abī Ṭālib]]** ﵁ (*Subul al-Hudā*, 11:365). 
-  The Negus received the letter with supreme veneration, descended from his throne onto the dust, pressed the parchment to his eyes, and affirmed his faith in Islam (*Subul al-Hudā*, 11:365). He chartered two ships to carry Jaʿfar and thirty-two surviving Muhājirūn back to Medina, where they arrived during the conquest of Khaybar (*Subul al-Hudā*, 11:365).
+The Prophet ﷺ sent ʿAbdullāh b. Ḥudhāfah al-Sahmī ﵁ with his letter to Kisrā, king of Persia, and told him to give it to the governor of al-Baḥrayn, who passed it on. Kisrā read it and tore it up, and the Prophet ﷺ is reported to have prayed that they be torn to pieces utterly.[^bukh4424] The governor was al-Mundhir b. Sāwā, Kisrā's deputy there. The letter, addressed to "Kisrā, the great one of Persia", called him to Islam with the call of Allah, as the Messenger of Allah sent to all people, and warned that if he refused he would bear the sin of the Magians.[^s11.362]
 
----
+Kisrā then ordered Bādhān, his governor in Yemen, to send two sturdy men for news of the Prophet ﷺ. When they reached [[al-Madīnah al-Munawwarah|Madinah]], the Prophet ﷺ called them to Islam, and the next day told them that his Lord had killed their lord that night: Kisrā's son Shahrawayh had killed him, on the night of Tuesday, the tenth of Jumādā al-Ūlā of year seven. The two returned to Bādhān, who accepted Islam. It is also said that the news reached Bādhān while he was ill, and that he told his horsemen to follow the Prophet ﷺ, and they accepted Islam. When Bādhān died, the Prophet ﷺ appointed his son Shahrawayh over Ṣanʿāʾ. It is also reported that Kisrā sent the Prophet ﷺ some earth, and the Prophet ﷺ said that the Muslims would own his land.[^s11.362]
 
-### V. The Embassies to the Arabian Kings (Bahrain & Oman)
-- **To Bahrain**: Dispatched **al-ʿAlāʾ b. al-Ḥaḍramī** ﵁ to **al-Mundhir b. Sāwā al-ʿAbdī** (*Subul al-Hudā*, 11:364). Al-Mundhir embraced Islam immediately alongside the Arab and Persian population of eastern Arabia, while jizyah was instituted for Zoroastrians and Jews (*Subul al-Hudā*, 11:364).
-- **To Oman**: Dispatched **[[ʿAmr b. al-ʿĀṣ]]** ﵁ to the co-kings of Oman, **Jayfar** and **ʿAbd**, sons of al-Julandā of the Azd (*Subul al-Hudā*, 11:365; 6:200). Both embraced Islam, granting ʿAmr authority over their charity and legal affairs until the Prophet's passing (*Subul al-Hudā*, 11:365).
-- **To al-Yamāmah**: Dispatched **Salīṭ b. ʿAmr** ﵁ to **Hawdhah b. ʿAlī al-Ḥanafī**, who demanded a share in prophetic governance; the Prophet ﷺ rejected his condition, and Hawdhah died shortly thereafter (*Subul al-Hudā*, 11:357).
-- **To the Ghassanid Border King**: Dispatched **Shujāʿ b. Wahb al-Asadī** ﵁ to **al-Ḥārith b. Abī Shamir al-Ghassānī** in the Balqāʾ; al-Ḥārith threatened to invade Medina, but died the year of Fatḥ Makkah (*Subul al-Hudā*, 11:358).
+## To al-Muqawqis
 
----
+[[Ḥāṭib b. Abī Baltaʿah]] ﵁ took the letter to al-Muqawqis, Jurayj b. Mīnāʾ, ruler of Alexandria and chief of the Copts. Al-Muqawqis lodged him and questioned him before his patricians, asking why, if his companion was a prophet, he had not prayed against the people who drove him out of [[Makkah al-Mukarramah|Makkah]]. Ḥāṭib asked him in turn why ʿĪsā had not prayed against those who sought to kill him, and al-Muqawqis said that he was a wise man who had come from a wise man. He said he had found that the Prophet ﷺ was neither a straying sorcerer nor a lying soothsayer, but he did not accept Islam.[^s11.348] He put the letter in an ivory casket and told Ḥāṭib that the Copts must not hear a word of it from him.[^s11.348][^s11.349]
 
-## 3. Theological & Historical Significance
+He wrote that he had known a prophet was still to come, but had thought he would appear in al-Shām. With the reply he sent gifts, among them Māriyah the Copt and her sister Sīrīn, whom the Prophet ﷺ gave to [[Ḥassān b. Thābit]]. The other gifts named are the mule Duldul, a horse called al-Lizāz, a donkey, a eunuch named Māyūr, a glass cup, Egyptian garments, a thousand *mithqāl* of gold and honey of Banhā. The Prophet ﷺ said that the man had been miserly with his kingship, and that his kingship would not last.[^s11.349]
 
-1. **Universal Scope of the Mission (*Kāffatan lil-Nās*)**: The diplomatic letters permanently transformed Islam from an Arabian movement into a global world religion, fulfilling the Quranic mandate: *«وَمَا أَرْسَلْنَاكَ إِلَّا كَافَّةً لِلنَّاسِ بَشِيرًا وَنَذِيرًا»* (Sūrat Sabaʾ 34:28) (*Subul al-Hudā*, 11:344).
-2. **Prophetic Foresight**: Every prophecy uttered regarding these rulers was fulfilled with mathematical precision: Kisrā's empire was shattered to fragments; Caesar's borders were rolled back from the Levant and Egypt; while the realms of Bahrain and Oman became bastions of faith (*Subul al-Hudā*, 11:356, 362).
-3. **Precursor to the Liberation Campaigns**: These letters established the initial diplomatic contact between Medina and the superpowers of late antiquity, laying the direct legal and diplomatic groundwork for the subsequent campaigns of **[[Ghazwat Muʾtah]]**, **[[Ghazwat Tabūk]]**, and the early Caliphal conquests (*Subul al-Hudā*, 11:346).
+## To the Negus
 
----
+ʿAmr b. Umayyah carried two letters to the Negus. One called him to Islam; the Negus placed it on his eyes, came down from his throne to sit on the ground, and accepted Islam at the hands of [[Jaʿfar b. Abī Ṭālib]] ﵁. The other asked him to marry [[Umm Ḥabībah]] to the Prophet ﷺ and to send back the Companions who were with him, and he sent them in two ships with ʿAmr.[^s11.365] A letter is also reported that commends Jaʿfar and the Muslims with him to the Negus's hospitality, with a reply from the Negus al-Aṣḥam b. Abjar testifying that the Prophet ﷺ was the Messenger of Allah.[^s11.366]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 11, pp. 344–374 (*Jimmāʿ Abwāb Dhikr Rusulihi ﷺ ilā al-Mulūk*).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, pp. 321–322 (*Diḥyah al-Kalbī*); vol. 4, pp. 38–40 (*ʿAbdullāh b. Ḥudhāfah*).
-3. *Ṣaḥīḥ al-Bukhārī*, Kitāb Badʾ al-Waḥy & Kitāb al-Jihād wal-Siyar.
-4. *Ṣaḥīḥ Muslim*, Kitāb al-Jihād wal-Siyar.
+## Rulers of al-Shām, Arabia and ʿUmān
+
+Shujāʿ b. Wahb ﵁ went to al-Ḥārith b. Abī Shamir al-Ghassānī, king of al-Balqāʾ, whom he found in the Ghūṭah of Damascus. Al-Ḥārith threw down the letter and prepared to march against the Prophet ﷺ, until Qayṣar told him not to. His Roman chamberlain Murī believed in secret. When Shujāʿ reported back, the Prophet ﷺ said, "May his kingship perish"; al-Ḥārith died in the year of [[Fatḥ Makkah|the Conquest]].[^s11.358][^s11.359]
+
+Salīṭ b. ʿAmr went to Hawdhah b. ʿAlī al-Ḥanafī of al-Yamāmah, who honoured him but asked for a share in the command as the price of following. The Prophet ﷺ refused even an unripe date of the land, and on returning in the year of the Conquest was told by Jibrīl that Hawdhah had died.[^s11.357][^s11.358] Musaylimah, written to through ʿAmr b. Umayyah, answered that he too was a prophet and asked to share the land; the Prophet ﷺ replied that the earth belongs to Allah, who gives it to whom He wills.[^s11.358]
+
+Al-ʿAlāʾ b. al-Ḥaḍramī took a letter to al-Mundhir b. Sāwā al-ʿAbdī, king of al-Baḥrayn, who accepted Islam and asked what to do about the Magians and Jews in his land. The Prophet ﷺ left him in office and ruled that those who remained in their religion owed the *jizyah*. [[Abū Hurayrah]] ﵁ was sent with al-ʿAlāʾ,[^s11.364] and Qudāmah b. Maẓʿūn ﵁ is also named among the messengers to al-Mundhir.[^s11.370]
+
+[[ʿAmr b. al-ʿĀṣ]] ﵁ went to Jayfar and ʿAbd, the sons of al-Julandā, of al-Azd, Jayfar being the king. Both accepted Islam and left him to collect the *ṣadaqah* and judge among them, and he was still with them when the Prophet ﷺ died.[^s11.365]
+
+## Yemen and the Arab tribes
+
+[[Muʿādh b. Jabal]] and [[Abū Mūsā al-Ashʿarī]] ﵄ were sent to call Yemen to Islam, and most of its people accepted it without fighting.[^s11.370] The Prophet ﷺ wrote to chiefs of Yemen, among them the sons of ʿAbd Kulāl, ordering them to hand the *ṣadaqah* and *jizyah* to Muʿādh and Mālik b. Murārah.[^s11.371] Al-Muhājir b. Abī Umayyah ﵁ recited Sūrat al-Bayyinah to al-Ḥārith b. ʿAbd Kulāl, who said he would consider the matter and later came with his people as Muslims.[^s11.372] ʿAmr b. Ḥazm ﵁ was appointed over Najrān in year ten with a document of obligations, *ṣadaqah* and blood-money.[^s11.367] Jarīr b. ʿAbdillāh al-Bajalī ﵁ was sent to Dhū al-Kalāʿ and Dhū ʿAmr, who both accepted Islam.[^s11.347]
+
+Other messengers and destinations named include:
+
+- al-Aqraʿ b. ʿAbdillāh to Dhū Murrān, and [[Ubayy b. Kaʿb]] as collector of *ṣadaqah* to Saʿd Hudhaym;[^s11.347]
+- Ḥurayth b. Zayd and Ḥarmalah b. Ḥurayth to Yuḥannah b. Ruʾbah, and [[Khālid b. al-Walīd]] to Ukaydir of Dūmah and to Banū al-Ḥārith b. Kaʿb;[^s11.350][^s11.351]
+- Wāthilah b. al-Asqaʿ, with Khālid, to Ukaydir;[^s11.373]
+- Rifāʿah b. Zayd to his own people;[^s11.357]
+- Ziyād b. Ḥanẓalah, Ḍirār b. al-Azwar, Wabr b. Yuḥannas, [[Furāt b. Ḥayyān]] and others with orders against the claimants to prophethood, al-Aswad, Musaylimah and Ṭulayḥah;[^s11.357][^s11.360][^s11.369][^s11.374]
+- ʿAbdullāh b. ʿAwsajah to Simʿān b. ʿAmr, who later accepted Islam,[^s11.364] Qays b. Namaṭ to Abū Zayd of Arḥab,[^s11.370] Numayr b. Kharashah with a document for [[Banū Thaqīf|Thaqīf]], [[Nuʿaym b. Masʿūd]] to Ibn Dhī al-Liḥyah,[^s11.373] and Abū Umāmah to his people Bāhilah, who all accepted Islam;[^s11.374]
+- al-Ṣalṣal b. Shuraḥbīl to [[Ṣafwān b. Umayyah]] and others,[^s11.360] ʿUbaydullāh b. ʿAbd al-Khāliq to the Romans,[^s11.363] [[ʿAyyāsh b. Abī Rabīʿah]] and the sons of [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] to Yemen, ʿUqbah b. ʿAmr to Ṣanʿāʾ,[^s11.363][^s11.368][^s11.369] Mālik b. ʿUqbah, or ʿUqbah b. Mālik, to Yemen,[^s11.372] and al-Walīd b. Baḥr to the chiefs of Ḥaḍramawt.[^s11.374]
+
+## Consequences
+
+Al-Ḥārith b. ʿUmayr al-Azdī, sent to the king of the Romans, or, it is said, to the lord of Buṣrā, was killed by Shuraḥbīl b. ʿAmr al-Ghassānī, and the Prophet ﷺ sent the [[Ghazwat Muʾtah|expedition of Muʾtah]] on his account.[^s11.350]
+
+## Disputes
+
+**When the messengers were sent.** [[Ibn Saʿd]]'s reports place the sending after the return from al-Ḥudaybiyah, with six envoys leaving in al-Muḥarram of year seven.[^s11.344] [[al-Wāqidī]] placed it in year six, and al-Bayhaqī after Muʾtah. [[Ibn Kathīr]] sees no conflict, since it began after al-Ḥudaybiyah and before the conquest of Makkah, and [[Ibn Isḥāq]] said it took place between al-Ḥudaybiyah and the Prophet's ﷺ death.[^s11.346] Abū al-Rabīʿ dates it to the end of year six and the beginning of year seven.[^s11.372]
+
+**Diḥyah's journey.** Khalīfah places it during the truce in year five; al-Wāqidī says that Diḥyah met Qayṣar at Ḥimṣ in year seven. The reports are also taken to mean that he was sent twice, during the truce and from [[Tabūk]].[^s11.352]
+
+**The Negus.** The Negus to whom this letter went was not the one over whom the Prophet ﷺ prayed.[^musl1774] Al-Wāqidī and others identified him with Aṣḥamah, who accepted Islam and over whom the Prophet ﷺ prayed; Ibn al-Qayyim rejects that identification.[^s11.344][^s11.345] Ibn Saʿd and others hold that the recipient accepted Islam, Ibn Ḥazm that he did not, and Ibn al-Qayyim finds Ibn Ḥazm's view the apparent one.[^s11.345] Ibn Kathīr holds that one letter addressed to "the Negus al-Aṣḥam" belongs to the time of the letters to the kings, shortly before the Conquest, and that the name is perhaps a narrator's insertion.[^s11.366]
+
+**Other points.** Shujāʿ is said to have been sent to al-Ḥārith b. Abī Shamir; [[Ibn Hishām]] names Jabalah b. al-Ayham instead, and Abū ʿUmar both.[^s11.358] The gifts of al-Muqawqis arrived in year seven, or, it is said, year eight.[^s11.349] Al-ʿAlāʾ was sent before the Prophet's ﷺ return from al-Jiʿrānah, or, it is said, before the Conquest.[^s11.364] Muʿādh and Abū Mūsā were sent on the return from Tabūk, or, it is said, in Rabīʿ al-Awwal of year ten.[^s11.370]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+
+[^bukh7]: *Ṣaḥīḥ al-Bukhārī*, no. 7.
+[^bukh4424]: *Ṣaḥīḥ al-Bukhārī*, no. 4424.
+[^bukh7162]: *Ṣaḥīḥ al-Bukhārī*, no. 7162.
+[^musl1773]: *Ṣaḥīḥ Muslim*, no. 1773.
+[^musl1773b]: *Ṣaḥīḥ Muslim*, no. 1773, editor's note (taḥqīq).
+[^musl1774]: *Ṣaḥīḥ Muslim*, no. 1774.
+[^musl2092]: *Ṣaḥīḥ Muslim*, no. 2092.
+[^s11.344]: *Subul al-Hudā*, 11:344.
+[^s11.345]: *Subul al-Hudā*, 11:345.
+[^s11.346]: *Subul al-Hudā*, 11:346.
+[^s11.347]: *Subul al-Hudā*, 11:347.
+[^s11.348]: *Subul al-Hudā*, 11:348.
+[^s11.349]: *Subul al-Hudā*, 11:349.
+[^s11.350]: *Subul al-Hudā*, 11:350.
+[^s11.351]: *Subul al-Hudā*, 11:351.
+[^s11.352]: *Subul al-Hudā*, 11:352.
+[^s11.353]: *Subul al-Hudā*, 11:353.
+[^s11.354]: *Subul al-Hudā*, 11:354.
+[^s11.355]: *Subul al-Hudā*, 11:355.
+[^s11.356]: *Subul al-Hudā*, 11:356.
+[^s11.357]: *Subul al-Hudā*, 11:357.
+[^s11.358]: *Subul al-Hudā*, 11:358.
+[^s11.359]: *Subul al-Hudā*, 11:359.
+[^s11.360]: *Subul al-Hudā*, 11:360.
+[^s11.362]: *Subul al-Hudā*, 11:362.
+[^s11.363]: *Subul al-Hudā*, 11:363.
+[^s11.364]: *Subul al-Hudā*, 11:364.
+[^s11.365]: *Subul al-Hudā*, 11:365.
+[^s11.366]: *Subul al-Hudā*, 11:366.
+[^s11.367]: *Subul al-Hudā*, 11:367.
+[^s11.368]: *Subul al-Hudā*, 11:368.
+[^s11.369]: *Subul al-Hudā*, 11:369.
+[^s11.370]: *Subul al-Hudā*, 11:370.
+[^s11.371]: *Subul al-Hudā*, 11:371.
+[^s11.372]: *Subul al-Hudā*, 11:372.
+[^s11.373]: *Subul al-Hudā*, 11:373.
+[^s11.374]: *Subul al-Hudā*, 11:374.
