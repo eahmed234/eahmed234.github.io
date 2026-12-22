@@ -567,3 +567,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S1.191.09 — the gharīb glosses «رق أمرهم» where the narrative at 1:187 prints «فرق أمرهم»; reading taken: each as printed
 - 2026-12-22 · ledger · S1.193.04 — the Qalaʿī swords are attributed to «بلد بالهند من جهة الصين»; reading taken: a town in India, on the side of China, as printed
 - 2026-12-22 · ledger · M1333.09 — «زمن زيد بن معاوية» for the burning of the House, apparently a slip in the print; reading taken: "in the time of (the son of) Muʿāwiyah", no name given
+- 2026-12-22 · verify · S5.374.02 — «ويقال بل الجبل المشرق الأحمر هنا لك» does not say which of al-Akhshabān it replaces; reading taken: the red mountain is "also named in this connection"
