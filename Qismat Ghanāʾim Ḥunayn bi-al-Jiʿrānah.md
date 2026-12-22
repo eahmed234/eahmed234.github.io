@@ -31,7 +31,7 @@ The division of the spoils of [[Ghazwat Ḥunayn|Ḥunayn]] took place at al-Ji�
 
 ## The captives and spoils
 
-When the Prophet ﷺ marched on [[al-Ṭāʾif]] after Ḥunayn, he had not yet divided the spoils, and he left the captives at al-Jiʿrānah.[^s5.382] He returned there by way of Daḥnā, Qarn al-Manāzil and Nakhlah.[^s5.389] The captives of Hawāzin were six thousand women and children; there were twenty-four thousand camels, four thousand *ūqiyyah* of silver and uncounted sheep, which [[Ibn Saʿd]] puts at more than forty thousand.[^s5.390] He held back the division of the captives in the hope that their delegation would come.[^s5.390] He waited for them some ten nights and more after his return from al-Ṭāʾif.[^bukh4318]
+When the Prophet ﷺ marched on [[al-Ṭāʾif]] after Ḥunayn, he had not yet divided the spoils, and he left the captives at al-Jiʿrānah.[^s5.382] He left al-Ṭāʾif for al-Jiʿrānah by way of Daḥnā, Qarn al-Manāzil and Nakhlah.[^s5.389] The captives of Hawāzin were six thousand women and children; there were twenty-four thousand camels, four thousand *ūqiyyah* of silver and uncounted sheep, which [[Ibn Saʿd]] puts at more than forty thousand.[^s5.390] He held back the division of the captives in the hope that their delegation would come.[^s5.390] He waited for them some ten nights and more after his return from al-Ṭāʾif.[^bukh4318]
 
 ## The delegation of Hawāzin
 
@@ -53,7 +53,7 @@ He began with the goods, and gave first to those whose hearts were to be won.[^s
 
 al-ʿAbbās b. Mirdās was at first given less than a hundred, and protested in verse that his booty was being set between ʿUyaynah and al-Aqraʿ. The Prophet ﷺ then made it up to a hundred.[^musl1060]
 
-Afterwards [[Zayd b. Thābit]] was ordered to bring the people and the spoils, and the rest was divided: each man received four camels or forty sheep, and a horseman twelve camels or a hundred and twenty sheep.[^s5.401]
+Afterwards [[Zayd b. Thābit]] was ordered to bring the people and the spoils, and the rest was divided: each man received four camels or forty sheep, and a horseman twelve camels or a hundred and twenty sheep. A man with more than one horse received no share for the others.[^s5.401]
 
 Mālik b. ʿAwf, the leader of Hawāzin, had taken refuge in al-Ṭāʾif. The Prophet ﷺ sent word through the delegation that if he came as a Muslim his family and property would be returned and he would be given a hundred camels. Mālik slipped out of the fortress by night and joined him at al-Jiʿrānah, or at Makkah; he received what had been promised and became a good Muslim.[^s5.405] The Prophet ﷺ put him over those of his people who had accepted Islam, and with them he raided [[Banū Thaqīf|Thaqīf]].[^s5.406]
 
@@ -61,35 +61,35 @@ At al-Jiʿrānah a Bedouin woman came to the Prophet ﷺ, and he spread his cloa
 
 ## Complaints about the division
 
-A man said that justice had not been done in this division and that God's face had not been sought by it. [[ʿAbdullāh b. Masʿūd]] reported this to the Prophet ﷺ, who asked who would be just if God and His Messenger were not, and said that Mūsā ﵇ had been harmed with more than this and had been patient.[^bukh3150][^musl1062] The man was one of the Anṣār; al-Wāqidī names him as Muʿattib b. Qushayr.[^s5.404]
+A man said that justice had not been done in this division and that God's face had not been sought by it. [[ʿAbdullāh b. Masʿūd]] reported this to the Prophet ﷺ, who asked who would be just if God and His Messenger were not, and said that Mūsā ﵇ had been harmed with more than this and had been patient.[^bukh3150][^musl1062] The man was one of the Anṣār; [[al-Wāqidī]] names him as Muʿattib b. Qushayr.[^s5.404]
 
-Another man, Dhū al-Khuwayṣirah of Tamīm, stood over him as he was dividing and told him to be just. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to kill him, but the Prophet ﷺ refused, lest people say that he killed his companions. He foretold that the man would have followers who would pass out of the religion as an arrow passes through its quarry.[^s5.404][^s5.405]
+Another man, Dhū al-Khuwayṣirah of Tamīm, stood over him as he was dividing and told him to be just. The Prophet ﷺ answered: "Woe to you! If justice is not with me, with whom is it?" [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to kill the man, but the Prophet ﷺ refused, lest people say that he killed his companions. He foretold that the man would have followers who would pass out of the religion as an arrow passes through its quarry.[^s5.404][^s5.405] [[Abū Saʿīd al-Khudrī]] ﵁ testified that [[ʿAlī b. Abī Ṭālib]] ﵁ fought them and that he was with him.[^s5.405]
 
 A Companion, named by al-Wāqidī as [[Saʿd b. Abī Waqqāṣ]], asked why ʿUyaynah and al-Aqraʿ had been given a hundred each while Juʿayl b. Surāqah al-Ḍamrī was given nothing. The Prophet ﷺ answered that Juʿayl was better than an earthful of men like them, but that he had sought to win those two so that they would accept Islam, and had entrusted Juʿayl to his Islam.[^s5.401]
 
 ## The Anṣār
 
-The Prophet ﷺ gave men of [[Quraysh]] a hundred camels and gave the Anṣār nothing, and some of them said: "May God forgive the Messenger of God! He gives Quraysh and leaves us, while our swords drip with their blood."[^bukh3147] [[Saʿd b. ʿUbādah]] ﵁ told him that the Anṣār were aggrieved, and admitted that he himself was only one of his people. At the Prophet's ﷺ order he gathered them in an enclosure.[^s5.402] In another report they were gathered in a tent of leather, with no one else.[^bukh3147]
+The Prophet ﷺ gave men of [[Quraysh]] a hundred camels and gave the Anṣār nothing, and some of them said: "May God forgive the Messenger of God! He gives Quraysh and leaves us, while our swords drip with their blood."[^bukh3147][^bukh4333] [[Saʿd b. ʿUbādah]] ﵁ told him that the Anṣār were aggrieved, and admitted that he himself was only one of his people. At the Prophet's ﷺ order he gathered them in an enclosure.[^s5.402] In another report the Prophet ﷺ sent for them and gathered them in a tent of leather, calling no one else with them.[^bukh3147]
 
-The Prophet ﷺ asked what talk had reached him from them. Their men of understanding answered that those of judgment had said nothing, and that the words came from some who were young.[^bukh3147] He praised God and asked whether he had not found them astray, divided and poor, and God had guided, united and enriched them through him. At each question they answered that God and His Messenger had been most gracious.[^bukh4330] He said that they could truthfully have answered that he had come to them driven out and they had sheltered him, in need and they had shared with him, afraid and they had given him safety, forsaken and they had aided him, called a liar and they had believed him.[^s5.403]
+The Prophet ﷺ asked what talk had reached him from them. Their men of understanding answered that those of judgment had said nothing, and that the words came from some who were young.[^bukh3147] He praised God[^s5.403] and asked whether he had not found them astray, divided and poor, and God had guided, united and enriched them through him. At each question they answered that God and His Messenger had been most gracious.[^bukh4330] He said that they could truthfully have answered that he had come to them driven out and they had sheltered him, in need and they had shared with him, afraid and they had given him safety, forsaken and they had aided him, called a liar and they had believed him.[^s5.403]
 
-He explained that he gave to men who had only recently left unbelief, to win their hearts,[^bukh4331] and asked: "Are you not content that the people go off with sheep and camels, and you go off with the Messenger of God?"[^bukh4333] He said that but for the [[al-Hijrah ilā al-Madīnah|hijrah]] he would have been one of the Anṣār, that if the people took one valley and the Anṣār another he would take theirs, and that the Anṣār were the inner garment and the rest of the people the outer. They would meet with others being preferred over them after him, and should be patient until they met him at the Pool.[^bukh4330] He prayed for mercy on the Anṣār, their children and their children's children, and they wept until their beards were wet, saying that they were content with God and His Messenger as their portion.[^s5.403]
+He explained that he gave to men who had only recently left unbelief, to win their hearts,[^bukh4331] and asked: "Are you not content that the people go off with sheep and camels, and you go off with the Messenger of God?"[^bukh4333] He said that but for the [[al-Hijrah ilā al-Madīnah|hijrah]] he would have been one of the Anṣār, that if the people took one valley and the Anṣār another he would take theirs, and that the Anṣār were the inner garment and the rest of the people the outer. They would meet with others being preferred over them after him, and should be patient until they met him at the Pool.[^bukh4330] He prayed for mercy on the Anṣār and their children, and they wept until their beards were wet, saying that they were content with God and His Messenger as their portion.[^s5.403]
 
-According to al-Wāqidī, the Prophet ﷺ also wished to assign al-Baḥrayn to them alone after him, but they declined it.[^s5.403]
+al-Wāqidī reports that the Prophet ﷺ also wished to assign al-Baḥrayn to them alone after him, but they declined it.[^s5.403]
 
 ## The ʿumrah and the return
 
-The Prophet ﷺ ordered the remaining captives to be held at Majannah, near Marr al-Ẓahrān.[^s5.406] It appears that he kept back part of the spoils to win over Bedouin he might meet between Makkah and Madinah.[^s5.406]
+The Prophet ﷺ reached al-Jiʿrānah on the eve of Thursday, 5 Dhū al-Qaʿdah, and stayed thirteen nights. He ordered the remaining captives to be held at Majannah, near Marr al-Ẓahrān.[^s5.406] [[Ibn Kathīr]] holds it apparent that he kept back part of the spoils to win over Bedouin he might meet between Makkah and Madinah.[^s5.406]
 
 On the eve of Wednesday, with twelve nights of Dhū al-Qaʿdah left, he entered *iḥrām* for an ʿumrah from the farther mosque below the valley. He went into Makkah, performed *ṭawāf* and *saʿy* on foot, shaved, and was back at al-Jiʿrānah the same night.[^s5.406] It was one of the four ʿumrahs of his life.[^musl1253]
 
-He left ʿAttāb b. Asīd, then twenty-odd years old, in charge of Makkah, with [[Muʿādh b. Jabal]] to teach the people the Qurʾān and the religion; [[al-Wāqidī]] and al-Ḥākim add Abū Mūsā al-Ashʿarī.[^s5.406][^s5.407] It is reported that he allowed ʿAttāb a dirham a day.[^s5.407] On Thursday he set out for Madinah by way of Sarif and Marr al-Ẓahrān.[^s5.407]
+He left ʿAttāb b. Asīd, then twenty-odd years old, in charge of Makkah, with [[Muʿādh b. Jabal]] to teach the people the Qurʾān and the religion; al-Wāqidī and al-Ḥākim add Abū Mūsā al-Ashʿarī.[^s5.406][^s5.407] It is reported that he allowed ʿAttāb a dirham a day.[^s5.407] On Thursday he set out for Madinah by way of Sarif and Marr al-Ẓahrān.[^s5.407] Abū ʿAmr al-Madanī asserts that he reached Madinah on Friday with three days of the month left, after an absence of two months and sixteen days.[^s5.407]
 
 ## Disputes
 
-Al-Wāqidī and Ibn Saʿd date the Prophet's ﷺ arrival at al-Jiʿrānah to the eve of Thursday, 5 Dhū al-Qaʿdah, and give his stay as thirteen nights.[^s5.406] Abū ʿAmr al-Madanī asserts that he reached Madinah on Friday with three days of the month left, after an absence of two months and sixteen days.[^s5.407]
-
 In one report from [[Anas b. Mālik|Anas]] the Anṣār's complaint and the division among Quraysh are dated to the day of the [[Fatḥ Makkah|conquest of Makkah]],[^bukh3778] while others tie them to the spoils of Hawāzin and the day of Ḥunayn.[^bukh3147][^bukh4333]
+
+Ibn Abī al-Zinād holds that Ḥakīm took only the first hundred camels and left the rest.[^s5.397]
 
 al-ʿAbbās b. Mirdās's first share is given by Ibn Isḥāq as some camels, and by al-Wāqidī and Ibn Saʿd as four.[^s5.398]
 
