@@ -721,3 +721,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.77.01 — the isnād «يزيد بن عائشة يزيد بن عبيد الله» is garbled; reading taken: no name given in the English
 - 2026-12-22 · ledger · S5.78.02 — the opening «في رد من جاء من المشركين» of al-Nawawī's statement is garbled; reading taken: he agreed with them in the wording and the return condition
 - 2026-12-22 · ledger · S5.78.09 — «أعمالا / لأتقى» (5:78–79) is unclear; reading taken: ʿUmar's explanation is noted without rendering the word
+
+## Sariyyat Dūmat al-Jandal
+- 2026-12-22 · ledger · S6.94.03 — «ثم قال: قد كان رسول الله … أمره» after the Prophet's ﷺ words names no speaker; reading taken: "Then he said", not attributed
+- 2026-12-22 · ledger · S6.94.05 — «نفض عمامته» does not say in words whose turban; reading taken: ʿAbd al-Raḥmān's
+- 2026-12-22 · ledger · S6.94.15 — printed «رافع بن مكيث الجهيني», the usual nisbah being al-Juhanī; reading taken: snippet keeps the print, English "al-Juhaynī"
