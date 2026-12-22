@@ -511,3 +511,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.196.08 — «وروى النجاشي» is garbled and the speaker of the possibility unnamed; reading taken: only the possibility given, no one named
 - 2026-12-22 · ledger · S11.197.02, S11.197.03 — the two difficulties with the report of ʿĀʾishah print «عبيد الله» where ʿAbdullāh seems meant; reading taken: as printed, the second not to be used of her husband
 - 2026-12-22 · ledger · K1280.01 — the news of Abū Sufyān's death is said to have come «من الشأم», which may be questioned; reading taken: as printed, better left out of the note
+- 2026-12-22 · rewrite · I8.140.01, S11.193.02 — her nasab is printed «أبي سفيان بن صخر بن حرب», though Ṣakhr is Abū Sufyān's own name; reading taken: the note gives «Abū Sufyān b. Ḥarb», without «b. Ṣakhr»

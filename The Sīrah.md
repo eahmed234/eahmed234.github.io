@@ -194,7 +194,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Zaynab bint Jaḥsh]] ﵂ — *Umm al-Muʾminīn (Wed by Heavenly Decree & Lady of the Long Hand in Charity)*
 - [[Umm Salamah]] ﵂ — *Umm al-Muʾminīn (Counselor of Ḥudaybiyah)*
 - [[Juwayriyah bint al-Ḥārith]] ﵂ — *Umm al-Muʾminīn (The Lady of Supreme Blessing & Emancipator of Khuzāʿah)*
-- [[Umm Ḥabībah]] ﵂ — *Umm al-Muʾminīn (Ramlah bint Abī Sufyān, Steadfast Emigrant of Axum)*
+- [[Umm Ḥabībah]] ﵂ — *Umm al-Muʾminīn (Ramlah bint Abī Sufyān, emigrant to al-Ḥabashah)*
 - [[Ṣafiyyah bint Ḥuyayy]] ﵂ — *Umm al-Muʾminīn (Noble Descendant of Aaron ﵊)*
 - [[Maymūnah bint al-Ḥārith]] ﵂ — *Umm al-Muʾminīn (Last Wedded Wife & Hilālī Matron)*
 - [[Ruqayyah bint Rasūlillāh]] ﵂ — *Daughter of the Prophet ﷺ and Emigrant of Two Hijrahs*
