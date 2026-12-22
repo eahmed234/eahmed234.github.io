@@ -1,6 +1,6 @@
-# Wafd Banī Tamīm — *Ṣaḥīḥ al-Bukhārī* 4365–4367
+# Wafd Banī Tamīm — *Ṣaḥīḥ al-Bukhārī* 4365–4367, 4845
 
-- pages read: K 4365, 4366, 4367 (bāb wafd Banī Tamīm and the heading that follows 4365).
+- pages read: K 4845; K 4365, 4366, 4367 (bāb wafd Banī Tamīm and the heading that follows 4365).
 - feeds: Wafd Banī Tamīm
 - skipped: isnāds. K 4847 repeats 4367; M 2525 (merits of Tamīm) not about the delegation.
 
@@ -26,3 +26,11 @@ Abū Hurayrah: "I have not ceased to love Banū Tamīm after three things I hear
 ### K4367.02 · matn · plain
 > فتماريا حتى ارتفعت أصواتهما، فنزل في ذلك: ﴿يا أيها الذين آمنوا لا تقدموا﴾ حتى انقضت
 The two disputed until their voices rose, and on that came down: "O you who believe, do not put yourselves forward" (al-Ḥujurāt 1) to its end.
+
+### K4845.01 · matn · plain
+> فارتفعت أصواتهما في ذلك، فأنزل الله: ﴿يا أيها الذين آمنوا لا ترفعوا أصواتكم﴾ الآية
+(Ibn Abī Mulaykah, of Abū Bakr and ʿUmar when the mounted party of Banū Tamīm came, one pointing to al-Aqraʿ b. Ḥābis and the other to another man:) their voices rose over that, and Allāh sent down: "O you who believe, do not raise your voices" (al-Ḥujurāt 2).
+
+### K4845.02 · matn · plain
+> قال ابن الزبير: فما كان عمر يسمع رسول الله صلى الله عليه وآله وسلم بعد هذه الآية حتى يستفهمه
+Ibn al-Zubayr said: after this verse ʿUmar would not make himself heard by the Messenger of Allāh ﷺ until he asked him what he had said.

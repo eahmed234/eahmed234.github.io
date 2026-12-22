@@ -15,6 +15,7 @@ tags:
 location: "Madīnah"
 outcome: "The delegation accepted Islam and received gifts"
 quranic_references:
+  - "al-Ḥujurāt 49:1–2"
   - "al-Ḥujurāt 49:4"
 primary_source: "*Subul al-Hudā*, 6:287–291"
 ---
@@ -63,6 +64,8 @@ In another report, the delegation of Banū al-ʿAnbar came after ʿUyaynah had t
 
 The verse "Those who call you from behind the chambers, most of them do not understand" (al-Ḥujurāt 4) came down about them.[^s6.291] The Prophet ﷺ, when asked, said that they were the rough ones of Banū Tamīm, and that were they not among the fiercest of people in fighting the one-eyed Dajjāl, he would have prayed to Allāh to destroy them.[^s6.291]
 
+When a mounted party of Banū Tamīm came to the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ proposed that al-Qaʿqāʿ b. Maʿbad be given command and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ proposed al-Aqraʿ b. Ḥābis. They disputed until their voices rose, and the verse "O you who believe, do not put yourselves forward" (al-Ḥujurāt 1) came down about this.[^bukh4367] In another report of the dispute, the verse that came down was "O you who believe, do not raise your voices" (al-Ḥujurāt 2), and after it ʿUmar spoke so low to the Prophet ﷺ that he had to ask him what he had said.[^bukh4845]
+
 ## Al-Zibriqān and ʿAmr b. al-Ahtam
 
 Qays b. ʿĀṣim, al-Zibriqān and ʿAmr b. al-Ahtam sat with the Prophet ﷺ. Al-Zibriqān boasted that he was the chief of Tamīm, obeyed among them, who secured their rights and protected them from wrong, and said, pointing to ʿAmr, that ʿAmr knew it. ʿAmr said that he was strong in argument, defended his side and was obeyed by those close to him. Al-Zibriqān complained that ʿAmr knew of him other than what he had said and was kept from saying it only by envy. ʿAmr then denounced him as mean in his maternal uncles, new to wealth, foolish in his children and hated in the clan. He explained that he had spoken the truth both times: when pleased he said the best he knew, and when angry the ugliest he found. The Prophet ﷺ said, "Truly, some eloquence is sorcery."[^s6.291]
@@ -70,8 +73,6 @@ Qays b. ʿĀṣim, al-Zibriqān and ʿAmr b. al-Ahtam sat with the Prophet ﷺ. 
 ## Other reports about Banū Tamīm
 
 A party of Banū Tamīm came to the Prophet ﷺ, and he said, "Accept the glad tidings, Banū Tamīm." They answered, "You have given us glad tidings, so give to us," and that was seen in his face. A party from Yemen then came, and he offered them the glad tidings that Banū Tamīm had not accepted; they accepted them.[^bukh4365]
-
-When a mounted party of Banū Tamīm came to the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ proposed that al-Qaʿqāʿ b. Maʿbad be given command and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ proposed al-Aqraʿ b. Ḥābis. They disputed until their voices rose, and the verse "O you who believe, do not put yourselves forward" (al-Ḥujurāt 1) came down about this.[^bukh4367]
 
 [[Abū Hurayrah]] ﵁ said that he had not ceased to love Banū Tamīm after three things he had heard from the Prophet ﷺ: that they were the fiercest of his community against the Dajjāl; that he told [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ to free a captive woman of theirs who was with her, as she was of the children of Ismāʿīl; and that when their *ṣadaqāt* arrived he called them the *ṣadaqāt* of "a people", or "of my people".[^bukh4366]
 
@@ -92,6 +93,7 @@ On the gifts, one account says that ʿAmr b. al-Ahtam, the youngest, had been le
 [^bukh4365]: *Ṣaḥīḥ al-Bukhārī*, no. 4365; the raid on Banū al-ʿAnbar is in the chapter heading that follows it, from Ibn Isḥāq.
 [^bukh4366]: *Ṣaḥīḥ al-Bukhārī*, no. 4366.
 [^bukh4367]: *Ṣaḥīḥ al-Bukhārī*, no. 4367.
+[^bukh4845]: *Ṣaḥīḥ al-Bukhārī*, no. 4845.
 [^s6.212]: *Subul al-Hudā*, 6:212.
 [^s6.287]: *Subul al-Hudā*, 6:287, from Ibn Isḥāq, Ibn Mardawayh and others.
 [^s6.288]: *Subul al-Hudā*, 6:288; the report of the man who called is from al-Barāʾ b. ʿĀzib, graded *ḥasan* by al-Tirmidhī, and al-Ṭabarānī's chain for it is described as sound.
