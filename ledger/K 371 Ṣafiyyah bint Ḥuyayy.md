@@ -1,12 +1,16 @@
 # Ṣafiyyah bint Ḥuyayy — the reports of the Ṣaḥīḥayn (coverage pass)
 
-- pages read: K 371, 947, 2035, 2038, 2228, 2235, 2893, 3085, 4200, 4201, 4211-4213, 4401, 5085, 5159, 5425, 1757, 1762; M 1365, 1465, 2175
+- pages read: K 371, 947, 2035, 2038, 2228, 2235, 2581, 2893, 3085, 4200, 4201, 4211-4213, 4401, 5085, 5159, 5425, 1757, 1762; M 1365, 1465, 2175
 - taḥqīq: M 1465 editor's note on Ṣafiyyah's name
 - feeds: Ṣafiyyah bint Ḥuyayy
 - skipped: isnāds; matter on other subjects in the same reports; reports that only repeat an entry below (K 947, 2228, 2893, 4200, 4201, 4211, 5159, 1757, 1762; M 2175). The menstruation in the Farewell Pilgrimage is also at M1211.51 and M1211.54 in `ledger/K 171 Ḥajjat al-Wadāʿ.md`.
 - unsettled: M1465.01 (ʿAṭāʾ's naming of Ṣafiyyah, which the editor's note calls a slip)
 
 ## Ṣaḥīḥayn
+
+### K2581.01 · matn · plain
+> أن نساء رسول الله صلى الله عليه وآله وسلم كن حزبين: فحزب فيه عائشة وحفصة وصفية وسودة، والحزب الآخر أم سلمة وسائر نساء رسول الله صلى الله عليه وآله وسلم
+ʿĀʾishah: the wives of the Messenger of Allah ﷺ were two parties: one party had ʿĀʾishah, Ḥafṣah, Ṣafiyyah and Sawdah, and the other party Umm Salamah and the rest of the wives of the Messenger of Allah ﷺ.
 
 ### K371.01 · matn · plain
 > فأصبناها عنوة، فجمع السبي، فجاء دحية فقال: يا نبي الله، أعطني جارية من السبي، قال: اذهب فخذ جارية. فأخذ صفية بنت حيي
