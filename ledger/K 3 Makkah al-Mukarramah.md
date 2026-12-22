@@ -1,6 +1,6 @@
 # Makkah al-Mukarramah — the Ṣaḥīḥayn reports
 
-- pages read: K 2, 3, 908, 1585, 1591, 1596, 1597, 1600, 1605, 1610, 1611, 1791, 1832, 1834, 3425, 4188, 4255; M 50, 602, 1268, 1270, 1329, 1333 (the numbers the editors' notes of the chapter's pages give). Reports not about the city are listed in `review/Makkah al-Mukarramah.sahihayn.md`.
+- pages read: K 2, 3, 908, 1585, 1591, 1596, 1597, 1600, 1605, 1610, 1611, 1622, 1791, 1832, 1834, 3425, 4188, 4255, 4287; M 50, 602, 1268, 1270, 1329, 1333, 1780 (the numbers the editors' notes of the chapter's pages give). Reports not about the city are listed in `review/Makkah al-Mukarramah.sahihayn.md`.
 - taḥqīq: the editor's notes printed with the Muslim reports; only the definitions a note may use are entered, tier `taḥqīq`.
 - feeds: Makkah al-Mukarramah
 - skipped: isnāds; in K 3, the wording of the first revelation and Khadījah's reassurance; in K 1791, the report of Khadījah's house in Paradise; the editor's lexical and grammatical glosses; wordings within a number that only repeat an entry.
@@ -265,3 +265,23 @@ The Prophet ﷺ: "The son of Maryam will surely raise the *talbiyah* on the road
 ### M2473.01 · matn · plain
 > إنها مباركة. إنها طعام طعم
 The Prophet ﷺ, of Zamzam: "It is blessed; it is food that nourishes."
+
+### K4287.01 · matn · plain
+> دخل النبي صلى الله عليه وآله وسلم مكة يوم الفتح، وحول البيت ستون وثلاثمائة نصب، فجعل يطعنها بعود في يده ويقول: ﴿جاء الحق وزهق الباطل﴾
+ʿAbdullāh: the Prophet ﷺ entered Makkah on the day of the Conquest with three hundred and sixty idols around the House, and began striking them with a stick in his hand, saying: "Truth has come and falsehood has vanished."
+
+### M1780.01 · matn · plain
+> (يا معشر الأنصار، هل ترون أوباش قريش؟) قالوا: نعم. قال (انظروا. إذا لقيتموهم غدا أن تحصدوهم حصدا)
+Abū Hurayrah: the Prophet ﷺ asked the Anṣār whether they saw the mixed crowds of Quraysh, and told them to mow them down when they met them.
+
+### M1780.02 · matn · plain
+> فما أشرف يومئذ لهم أحد إلا أناموه
+No one showed himself to them that day but they laid him low.
+
+### M1780.03 · matn · plain
+> أبيدت خضراء قريش. لا قريش بعد اليوم. قال أبو سفيان: قال رسول الله صلى الله عليه وآله وسلم (من دخل دار أبي سفيان فهو آمن. ومن ألقى السلاح فهو آمن. ومن أغلق بابه فهو آمن)
+Abū Sufyān said that the mass of Quraysh had been wiped out; the Messenger of Allāh ﷺ said: "Whoever enters the house of Abū Sufyān is safe, whoever lays down the weapon is safe, and whoever shuts his door is safe."
+
+### K1622.01 · matn · plain
+> أن أبا بكر الصديق رضي الله عنه، بعثه في الحجة التي أمره عليه رسول الله صلى الله عليه وآله وسلم قبل حجة الوداع يوم النحر، في رهط يؤذن في الناس: ألا، لا يحج بعد العام مشرك، ولا يطوف بالبيت عريان
+Abū Hurayrah: Abū Bakr, in the Hajj over which the Messenger of Allāh ﷺ had put him in charge before the Farewell Pilgrimage, sent him on the Day of Sacrifice among a group to proclaim to the people that no polytheist was to make the Hajj after that year and no one was to circle the House naked.

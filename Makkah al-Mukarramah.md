@@ -36,7 +36,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1)"
 Makkah is a town that Allāh made sacred on the day He created the heavens and the earth, and it remains sacred until the Day of Resurrection.[^bukh1834] In it stands the Kaʿbah.[^musl1329] The Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ was born there, according to the sound view held by the majority,[^s1.338] received the first revelation in the cave of Ḥirāʾ,[^bukh3] and later conquered the town.[^bukh1834]
 
 ## Location
-The pair of mountains called al-Akhshabān, a name attached now to Makkah and now to [[Minā]], are Abū Qubays and Quʿayqiʿān; a red mountain overlooking there is also named in this connection, and Ibn Wahb held al-Akhshabān to be the two mountains below al-ʿAqabah at Minā.[^s5.374] Kadāʾ and al-Ḥajūn are places in its upper part,[^s1.160] and Ajyād lies in its lower part.[^s1.152] It lies in the bed of a valley, into which the torrents descend from its mountains.[^s1.198] Juddah is its coast,[^s1.202] and [[al-Juḥfah]] is five stages (*marāḥil*) from it.[^s6.15]
+The pair of mountains called al-Akhshabān, a name attached now to Makkah and now to [[Minā]], are Abū Qubays and Quʿayqiʿān, though it is also said that the second is rather the red mountain overlooking there; Ibn Wahb held al-Akhshabān to be the two mountains below al-ʿAqabah at Minā.[^s5.374] Kadāʾ and al-Ḥajūn are places in its upper part,[^s1.160] and Ajyād lies in its lower part.[^s1.152] It lies in the bed of a valley, into which the torrents descend from its mountains.[^s1.198] Juddah is its coast,[^s1.202] and [[al-Juḥfah]] is five stages (*marāḥil*) from it.[^s6.15]
 
 ## Names
 The town has many names; al-Nawawī held that no town is seen with more names than Makkah and Madīnah.[^s1.194] Among them are Umm al-Qurā, "the Mother of Cities",[^s1.141] al-Balad al-Amīn, "the secure city", because fighting in it is forbidden, al-Balad al-Ḥarām, and Balad Allāh, because He chose it over others.[^s1.195] Others are Umm Ruḥm, because people show mercy to one another in it,[^s1.199] Ṣalāḥ, al-Ḥāṭimah, al-ʿAdhrāʾ and Ṭayyibah,[^s1.196] al-Bāssah, because it crushes whoever commits sacrilege in it,[^s1.194] al-Maʾmūn,[^s1.198] and Fārān, which is also described as the name of the mountains of Makkah or, it is said, of the Ḥijāz.[^s1.197]
@@ -70,7 +70,7 @@ In a report of Ibrāhīm's building, Jibrīl brought down the Black Stone, which
 The Prophet ﷺ touched the Stone and kissed it.[^bukh1611] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ kissed it and said: "I know that you are a stone that neither harms nor benefits; had I not seen the Prophet ﷺ kiss you, I would not have kissed you."[^bukh1597]
 
 ## Zamzam and the first settlement
-The ʿAmālīq were the first to settle Makkah, when water was scarce and the site of the House was a red mound.[^s1.149] Ibrāhīm left Hājar and her infant son Ismāʿīl by the site of the House, with no one and no water there.[^s1.149] When their water ran out, she went seven times between [[al-Ṣafā]] and [[al-Marwah]] looking for anyone; the Prophet ﷺ said that for this reason people run between the two.[^s1.150] Jibrīl then dug at the site of [[Zamzam]] and the water gushed out.[^s1.150]
+When Ibrāhīm arrived at Makkah, the ʿAmālīq, who were the first to settle it, were around the *ḥaram*; water was then scarce and the site of the House was a red mound.[^s1.148][^s1.149] Ibrāhīm left Hājar and her infant son Ismāʿīl by the site of the House, with no one and no water there.[^s1.149] When their water ran out, she went seven times between [[al-Ṣafā]] and [[al-Marwah]] looking for anyone; the Prophet ﷺ said that for this reason people run between the two.[^s1.150] Jibrīl then dug at the site of [[Zamzam]] and the water gushed out.[^s1.150]
 
 People of Jurhum, coming from Yemen,[^s1.152] later settled beside her with her permission, on condition that they had no right to the water. Ismāʿīl grew up among them, learned Arabic from them and married among them.[^s1.153] When he was thirty and Ibrāhīm a hundred, Allāh commanded Ibrāhīm to build the House.[^s1.154] After building it, Ibrāhīm was ordered to proclaim the Hajj to the people.[^s1.157]
 
@@ -96,14 +96,16 @@ Quraysh agreed on a document against [[Banū Hāshim]] and [[Banū al-Muṭṭal
 On the correct view, the night journey, [[al-Isrāʾ wal-Miʿrāj]], took place once, at Makkah, after the beginning of the mission.[^s3.79] The direction the Prophet ﷺ prayed in at Makkah is disputed. On one report he prayed toward [[Bayt al-Maqdis]] with the Kaʿbah before him; on another he first prayed toward the Kaʿbah and was then turned to Bayt al-Maqdis while still in Makkah.[^s3.370] There is also a disagreement whether, facing Bayt al-Maqdis, he had the Kaʿbah behind him or between him and it. Some claimed that he faced only the Kaʿbah in Makkah, a view [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged weak.[^s3.373] After receiving revelation there for thirteen years he was commanded to emigrate ([[al-Hijrah ilā al-Madīnah]]).[^bukh3902]
 
 ## Makkah after the Hijrah
-The routed polytheists returned to Makkah from [[Ghazwat Badr al-Kubrā|Badr]], and [[Abū Sufyān b. Ḥarb|Abū Sufyān]] vowed vengeance.[^s4.174] The Prophet ﷺ later made peace with the people of Makkah at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s11.191] When he went on ʿumrah in Dhū al-Qaʿdah, the people of Makkah refused to let him enter until he made a settlement with them that he would stay there three days.[^bukh4251] During his [[ʿUmrat al-Qaḍāʾ|ʿumrah]] his Companions screened him from the people of Makkah, lest anyone harm him.[^bukh4188]
+The routed polytheists returned to Makkah from [[Ghazwat Badr al-Kubrā|Badr]], and [[Abū Sufyān b. Ḥarb|Abū Sufyān]] vowed vengeance.[^s4.174] When the Prophet ﷺ went on ʿumrah in Dhū al-Qaʿdah, the people of Makkah refused to let him enter until he made a settlement with them that he would stay there three days;[^bukh4251] the peace he made with them was at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s11.191] During his [[ʿUmrat al-Qaḍāʾ|ʿumrah]] his Companions screened him from the people of Makkah, lest anyone harm him.[^bukh4188]
 
 ### The Conquest
-In year eight[^musl2501b] came [[Fatḥ Makkah]]. [[Khālid b. al-Walīd]] ﵁ was ordered to enter from the upper part of the town.[^i5.435] The Prophet ﷺ came on a she-camel of [[Usāmah b. Zayd]] ﵁, made it kneel in the courtyard of the Kaʿbah and sent for [[ʿUthmān b. Ṭalḥah]] ﵁, who brought the key. He entered with [[Bilāl b. Rabāḥ|Bilāl]], Usāmah and ʿUthmān ﵃, stayed a long while and prayed between the two pillars.[^musl1329] He had ordered the images removed before entering.[^s1.173]
+In year eight[^musl2501b] came [[Fatḥ Makkah]]. [[Khālid b. al-Walīd]] ﵁ was ordered to enter from the upper part of the town.[^i5.435] The Prophet ﷺ told the [[al-Anṣār|Anṣār]] to mow down the mixed crowds of Quraysh when they met them, and none of these showed himself to them that day but they struck him down. When Abū Sufyān said that the mass of Quraysh was being wiped out, the Prophet ﷺ declared safe whoever entered Abū Sufyān's house, laid down his weapon or shut his door.[^musl1780] There were three hundred and sixty idols around the House, and the Prophet ﷺ struck at them with a stick in his hand, saying: "Truth has come and falsehood has vanished."[^bukh4287]
+
+The Prophet ﷺ came on a she-camel of [[Usāmah b. Zayd]] ﵁, made it kneel in the courtyard of the Kaʿbah and sent for [[ʿUthmān b. Ṭalḥah]] ﵁, who brought the key. He entered with [[Bilāl b. Rabāḥ|Bilāl]], Usāmah and ʿUthmān ﵃, stayed a long while and prayed between the two pillars.[^musl1329] He had ordered the images removed before entering.[^s1.173]
 
 On the day after the Conquest he declared the sanctity of the town.[^bukh1832] Allāh, not people, had made it sacred; no believer may shed blood or cut a tree in it; fighting there had been lawful to him only for an hour of a day, and its sanctity had returned.[^bukh1832] Its thorns are not to be cut, its game not chased, its fresh herbage not cut, and its lost property picked up only by one who announces it. When [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ asked for an exception for *idhkhir*, for the smiths and the houses, the Prophet ﷺ granted it.[^bukh1834] He also said: "There is no hijrah, but jihād and intention."[^bukh1834]
 
-Two thousand of the people of Makkah went out with him to [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.313] In the Farewell Pilgrimage, [[Ḥajjat al-Wadāʿ]], he ordered those without a sacrificial animal to convert their Hajj into an ʿumrah,[^s8.461] and he declared that the mountain passes of Makkah are a road and a place of sacrifice.[^s8.477]
+Two thousand of the people of Makkah went out with him to [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.313] In the Hajj before the Farewell Pilgrimage, over which the Prophet ﷺ had put [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ in charge, it was proclaimed on the Day of Sacrifice that no polytheist was to make the Hajj after that year and no one was to circle the House naked.[^bukh1622] In the Farewell Pilgrimage, [[Ḥajjat al-Wadāʿ]], the Prophet ﷺ ordered those without a sacrificial animal to convert their Hajj into an ʿumrah,[^s8.461] and he declared that the mountain passes of Makkah are a road and a place of sacrifice.[^s8.477]
 
 ## Merits and rulings
 The Prophet ﷺ is reported to have said that this community will remain in good as long as it venerates this sanctity as it should.[^s1.204] He also said that Ibrāhīm made Makkah sacred and that he himself had made Madīnah sacred.[^musl1362] This does not conflict with Allāh's having made Makkah sacred: the meaning is that Ibrāhīm did so by Allāh's command and not of his own judgement, or that Allāh decreed at the creation that he would, or that he was the first to make its sanctity known among people.[^s1.207]
@@ -131,6 +133,7 @@ The four imāms agreed that entering the Kaʿbah is recommended.[^s1.172] Its ma
 [^bukh1597]: *Ṣaḥīḥ al-Bukhārī*, no. 1597.
 [^bukh1600]: *Ṣaḥīḥ al-Bukhārī*, no. 1600.
 [^bukh1611]: *Ṣaḥīḥ al-Bukhārī*, no. 1611.
+[^bukh1622]: *Ṣaḥīḥ al-Bukhārī*, no. 1622.
 [^bukh1832]: *Ṣaḥīḥ al-Bukhārī*, no. 1832.
 [^bukh1834]: *Ṣaḥīḥ al-Bukhārī*, no. 1834.
 [^bukh3425]: *Ṣaḥīḥ al-Bukhārī*, no. 3425.
@@ -138,6 +141,8 @@ The four imāms agreed that entering the Kaʿbah is recommended.[^s1.172] Its ma
 [^bukh4188]: *Ṣaḥīḥ al-Bukhārī*, no. 4188.
 [^bukh4251]: *Ṣaḥīḥ al-Bukhārī*, no. 4251.
 [^bukh4464]: *Ṣaḥīḥ al-Bukhārī*, no. 4464.
+[^bukh4287]: *Ṣaḥīḥ al-Bukhārī*, no. 4287.
+[^musl1780]: *Ṣaḥīḥ Muslim*, no. 1780.
 [^musl1362]: *Ṣaḥīḥ Muslim*, no. 1362.
 [^musl2353]: *Ṣaḥīḥ Muslim*, no. 2353.
 [^musl166]: *Ṣaḥīḥ Muslim*, no. 166.
