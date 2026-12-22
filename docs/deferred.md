@@ -649,3 +649,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S4.355.05–S4.356.01 — year 5 is preferred on the page («أشبه», «يترجح») but Ibn Isḥāq's year 6 is not called an error or weak; reading taken: both years given, year tag 5-ah removed
 - 2026-12-22 · ledger · S4.344.09 — «ابن سعيد» beside Muḥammad b. ʿUmar, perhaps Ibn Saʿd; reading taken: the note names no authority for Zayd b. Ḥārithah
 - 2026-12-22 · rewrite · S4.356.05, S4.356.01 — unclear whether the rejection of Ibn Saʿd's view and the preference for year 5 are al-Ṣāliḥī's or still the quotation from al-Fatḥ; reading taken: no one named for either
+
+## Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah
+- 2026-12-22 · ledger · K3778.01, K4332.01 — the division and the Anṣār's words are dated «يوم فتح مكة», while K3147.01 ties them to the property of Hawāzin and K4333 to Ḥunayn; reading taken: the entries keep the print and no reconciliation is offered
