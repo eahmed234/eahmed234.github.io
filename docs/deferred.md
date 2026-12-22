@@ -619,3 +619,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.107.07 — «وابن عمر» between Ibn Isḥāq and Ibn Saʿd; reading taken: as printed
 - 2026-12-22 · rewrite · S5.106.04–13 — 6 AH is stated for the view placing it before al-Ḥudaybiyah, while the Ṣaḥīḥ view (before Khaybar) gives no year; reading taken: no year tag, both views reported
 - 2026-12-22 · verify · S5.96.01 — unmarked what «ليلة الأربعاء» dates (the raid, or the alarm that follows); reading taken: "It was the night of Wednesday", nothing more named
+
+## ʿĀm al-Wufūd
+- 2026-12-22 · ledger · S6.254.06 — the print has «وضريح ولد إسماعيل» (perhaps «وصريح»); reading taken: the word left untranslated
+- 2026-12-22 · ledger · S6.255.02 — «وقبل منصرفه من غزوة حنين قبل ذلك» reads as garbled (perhaps «وقيل»); reading taken: the clause left untranslated
+- 2026-12-22 · ledger · S6.257.03 — «أبي عمر رضي الله عنهما», perhaps Ibn ʿUmar; reading taken: Abū ʿUmar as printed, the note to name no narrator
+- 2026-12-22 · ledger · S6.257.07 — «آخر آية النصر», apparently «آخرية النصر»; reading taken: al-Naṣr's being last is that it came down complete
+- 2026-12-22 · ledger · S6.257.08 — the syntax of «ولفظ حديث ابن عمر، وعند الطبراني» is unclear; reading taken: as printed, the wording attributed to both
+- 2026-12-22 · ledger · S6.259.01 — the print has «تحمله»; reading taken: «تجمله», adorning himself
