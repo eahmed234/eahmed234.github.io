@@ -568,6 +568,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S1.193.04 — the Qalaʿī swords are attributed to «بلد بالهند من جهة الصين»; reading taken: a town in India, on the side of China, as printed
 - 2026-12-22 · ledger · M1333.09 — «زمن زيد بن معاوية» for the burning of the House, apparently a slip in the print; reading taken: "in the time of (the son of) Muʿāwiyah", no name given
 - 2026-12-22 · verify · S5.374.02 — «ويقال بل الجبل المشرق الأحمر هنا لك» does not say which of al-Akhshabān it replaces; reading taken: the red mountain is "also named in this connection"
+- 2026-12-22 · fix · S 3:373 — «والأول أصح»: which view is "the first" is unclear in the print; reading taken: that he prayed toward Bayt al-Maqdis at Makkah, which every candidate shares
 
 ## al-Madīnah al-Munawwarah
 - 2026-12-22 · fix · K 1888 — ledger has no entry for «ما بين بيتي ومنبري روضة من رياض الجنة»; *Subul* 3:321 prints «بيته وقبره»; reading taken: al-Bukhārī's "house and minbar", cited to no. 1888

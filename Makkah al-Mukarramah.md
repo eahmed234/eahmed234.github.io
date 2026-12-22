@@ -78,7 +78,7 @@ After Ismāʿīl, his son Nābit had charge of the House, then Muḍāḍ b. ʿA
 
 [[ʿAbd al-Muṭṭalib]] was commanded in a dream to dig it again, and found the place by the signs named to him.[^s1.188] [[Quraysh]] claimed a share,[^s1.188] but gave up their claim after water burst out under his she-camel in the desert on the way to an arbiter.[^s1.189] In the well he found two golden gazelles, swords and coats of mail; he made the swords into a door for the Kaʿbah and fixed the two gazelles on it.[^s1.189]
 
-The Prophet ﷺ said of its water that it is blessed, food that nourishes;[^musl2473] another report adds that it is a cure for sickness.[^s1.181] He is reported to have said that it is for whatever it is drunk for.[^s1.181] He is also reported to have carried it, pouring it on the sick and giving it to them to drink.[^s1.183]
+The Prophet ﷺ said of its water that it is blessed, food that nourishes;[^musl2473] another report adds that it is a cure for sickness.[^s1.181] He is reported to have said that it is for whatever it is drunk for; the men of this report are trusted, but it is disputed whether it is *mursal* or connected, and that it is *mursal* is sounder.[^s1.181] He is also reported to have carried it, pouring it on the sick and giving it to them to drink.[^s1.183]
 
 ## The year of the Elephant
 Abrahah, the Abyssinian ruler of Yemen, built a church at Ṣanʿāʾ to turn the Arabs' pilgrimage to it. When it was defiled, he swore to demolish the Kaʿbah and marched on Makkah with an elephant.[^s1.215][^s1.216] Most held that he had only one, named Maḥmūd; it is also said that there were thirteen, or eight.[^s1.219] His men seized two hundred camels of ʿAbd al-Muṭṭalib, who asked for their return and told him: "I am the owner of the camels, and the House has an Owner who will protect it."[^s1.218] ʿAbd al-Muṭṭalib ordered Quraysh to take refuge in the mountains.[^s1.219] The elephant would go in other directions but knelt when turned toward Makkah,[^s1.220] and Allāh destroyed the army with birds that pelted it with stones.[^s1.214] This was, on the sound view held by most scholars, the year of the Prophet's ﷺ birth.[^s1.214]
@@ -93,10 +93,12 @@ He called to Islam in secret for three years, on another report four, until he w
 
 Quraysh agreed on a document against [[Banū Hāshim]] and [[Banū al-Muṭṭalib]]: they would neither intermarry nor trade with them until they handed over the Prophet ﷺ to be killed.[^s2.377] The two clans, believers and unbelievers alike, joined [[Abū Ṭālib]] in his ravine ([[al-Ḥiṣār fī Shiʿb Abī Ṭālib]]), while [[Abū Lahab]] of Banū Hāshim sided with Quraysh.[^s2.377] This lasted three full years.[^s2.379] On the well-known view, Abū Ṭālib died before [[Khadījah bint Khuwaylid|Khadījah]] ﵂, both in one year, three years before the emigration ([[ʿĀm al-Ḥuzn]]).[^s2.428]
 
-On the correct view, the night journey, [[al-Isrāʾ wal-Miʿrāj]], took place once, at Makkah, after the beginning of the mission.[^s3.79] The direction the Prophet ﷺ prayed in at Makkah is disputed. On one report he prayed toward [[Bayt al-Maqdis]] with the Kaʿbah before him; on another he first prayed toward the Kaʿbah and was then turned to Bayt al-Maqdis while still in Makkah.[^s3.370] There is also a disagreement whether, facing Bayt al-Maqdis, he had the Kaʿbah behind him or between him and it. Some claimed that he faced only the Kaʿbah in Makkah, a view [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged weak.[^s3.373] After receiving revelation there for thirteen years he was commanded to emigrate ([[al-Hijrah ilā al-Madīnah]]).[^bukh3902]
+On the correct view, the night journey, [[al-Isrāʾ wal-Miʿrāj]], took place once, at Makkah, after the beginning of the mission.[^s3.79] The direction the Prophet ﷺ prayed in at Makkah is disputed. On one report he prayed toward [[Bayt al-Maqdis]] with the Kaʿbah before him; on another he first prayed toward the Kaʿbah and was then turned to Bayt al-Maqdis while still in Makkah.[^s3.370] There is also a disagreement whether, facing Bayt al-Maqdis, he had the Kaʿbah behind him or between him and it. Some claimed that he faced only the Kaʿbah in Makkah, a view [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged weak, holding it sounder that he prayed toward Bayt al-Maqdis.[^s3.373] After receiving revelation there for thirteen years he was commanded to emigrate ([[al-Hijrah ilā al-Madīnah]]).[^bukh3902]
 
 ## Makkah after the Hijrah
-The routed polytheists returned to Makkah from [[Ghazwat Badr al-Kubrā|Badr]], and [[Abū Sufyān b. Ḥarb|Abū Sufyān]] vowed vengeance.[^s4.174] When the Prophet ﷺ went on ʿumrah in Dhū al-Qaʿdah, the people of Makkah refused to let him enter until he made a settlement with them that he would stay there three days;[^bukh4251] the peace he made with them was at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s11.191] During his [[ʿUmrat al-Qaḍāʾ|ʿumrah]] his Companions screened him from the people of Makkah, lest anyone harm him.[^bukh4188]
+The routed polytheists returned to Makkah from [[Ghazwat Badr al-Kubrā|Badr]], and [[Abū Sufyān b. Ḥarb|Abū Sufyān]] vowed vengeance.[^s4.174] In Madīnah the Prophet ﷺ prayed toward Bayt al-Maqdis until the qiblah was turned to the Kaʿbah ([[Taḥwīl al-Qiblah]]).[^s3.370] On the sound view, that of the majority, this was in the middle of Rajab of year 2; others put it in Shaʿbān or in Jumādā al-Ākhirah.[^s3.373]
+
+When the Prophet ﷺ set out on ʿumrah, the disbelievers of Quraysh came between him and the House. He sacrificed and shaved his head at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], and made a settlement with them that he would perform the ʿumrah the following year.[^bukh4252] He entered Makkah that next year as he had agreed, and when he had stayed three days they told him to leave, and he left.[^bukh4251][^bukh4252] During his [[ʿUmrat al-Qaḍāʾ|ʿumrah]] his Companions screened him from the people of Makkah, lest anyone harm him.[^bukh4188]
 
 ### The Conquest
 In year eight[^musl2501b] came [[Fatḥ Makkah]]. [[Khālid b. al-Walīd]] ﵁ was ordered to enter from the upper part of the town.[^i5.435] The Prophet ﷺ told the [[al-Anṣār|Anṣār]] to mow down the mixed crowds of Quraysh when they met them, and none of these showed himself to them that day but they struck him down. When Abū Sufyān said that the mass of Quraysh was being wiped out, the Prophet ﷺ declared safe whoever entered Abū Sufyān's house, laid down his weapon or shut his door.[^musl1780] There were three hundred and sixty idols around the House, and the Prophet ﷺ struck at them with a stick in his hand, saying: "Truth has come and falsehood has vanished."[^bukh4287]
@@ -105,7 +107,7 @@ The Prophet ﷺ came on a she-camel of [[Usāmah b. Zayd]] ﵁, made it kneel in
 
 On the day after the Conquest he declared the sanctity of the town.[^bukh1832] Allāh, not people, had made it sacred; no believer may shed blood or cut a tree in it; fighting there had been lawful to him only for an hour of a day, and its sanctity had returned.[^bukh1832] Its thorns are not to be cut, its game not chased, its fresh herbage not cut, and its lost property picked up only by one who announces it. When [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ asked for an exception for *idhkhir*, for the smiths and the houses, the Prophet ﷺ granted it.[^bukh1834] He also said: "There is no hijrah, but jihād and intention."[^bukh1834]
 
-Two thousand of the people of Makkah went out with him to [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.313] In the Hajj before the Farewell Pilgrimage, over which the Prophet ﷺ had put [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ in charge, it was proclaimed on the Day of Sacrifice that no polytheist was to make the Hajj after that year and no one was to circle the House naked.[^bukh1622] In the Farewell Pilgrimage, [[Ḥajjat al-Wadāʿ]], the Prophet ﷺ ordered those without a sacrificial animal to convert their Hajj into an ʿumrah,[^s8.461] and he declared that the mountain passes of Makkah are a road and a place of sacrifice.[^s8.477]
+When he meant to march against [[Banū Hawāzin|Hawāzin]], the Prophet ﷺ left ʿAttāb b. Asīd, who was then close to twenty years old, as amīr over the people of Makkah, and [[Muʿādh b. Jabal]] to teach them the *sunan* and *fiqh*.[^s5.312] Two thousand of the people of Makkah went out with him to [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.313] In the Hajj before the Farewell Pilgrimage, over which the Prophet ﷺ had put [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ in charge, it was proclaimed on the Day of Sacrifice that no polytheist was to make the Hajj after that year and no one was to circle the House naked.[^bukh1622] In the Farewell Pilgrimage, [[Ḥajjat al-Wadāʿ]], the Prophet ﷺ ordered those without a sacrificial animal to convert their Hajj into an ʿumrah,[^s8.461] and he declared that the mountain passes of Makkah are a road and a place of sacrifice.[^s8.477]
 
 ## Merits and rulings
 The Prophet ﷺ is reported to have said that this community will remain in good as long as it venerates this sanctity as it should.[^s1.204] He also said that Ibrāhīm made Makkah sacred and that he himself had made Madīnah sacred.[^musl1362] This does not conflict with Allāh's having made Makkah sacred: the meaning is that Ibrāhīm did so by Allāh's command and not of his own judgement, or that Allāh decreed at the creation that he would, or that he was the first to make its sanctity known among people.[^s1.207]
@@ -140,6 +142,7 @@ The four imāms agreed that entering the Kaʿbah is recommended.[^s1.172] Its ma
 [^bukh3902]: *Ṣaḥīḥ al-Bukhārī*, no. 3902.
 [^bukh4188]: *Ṣaḥīḥ al-Bukhārī*, no. 4188.
 [^bukh4251]: *Ṣaḥīḥ al-Bukhārī*, no. 4251.
+[^bukh4252]: *Ṣaḥīḥ al-Bukhārī*, no. 4252.
 [^bukh4464]: *Ṣaḥīḥ al-Bukhārī*, no. 4464.
 [^bukh4287]: *Ṣaḥīḥ al-Bukhārī*, no. 4287.
 [^musl1780]: *Ṣaḥīḥ Muslim*, no. 1780.
@@ -216,9 +219,9 @@ The four imāms agreed that entering the Kaʿbah is recommended.[^s1.172] Its ma
 [^s3.370]: *Subul al-Hudā*, 3:370.
 [^s3.373]: *Subul al-Hudā*, 3:373.
 [^s4.174]: *Subul al-Hudā*, 4:174.
+[^s5.312]: *Subul al-Hudā*, 5:312.
 [^s5.313]: *Subul al-Hudā*, 5:313.
 [^s5.374]: *Subul al-Hudā*, 5:374.
 [^s6.15]: *Subul al-Hudā*, 6:15.
 [^s8.461]: *Subul al-Hudā*, 8:461.
 [^s8.477]: *Subul al-Hudā*, 8:477.
-[^s11.191]: *Subul al-Hudā*, 11:191.
