@@ -8,77 +8,109 @@ tags:
   - umm_al_muminin
   - ahl_al_bayt
   - khuzaah
-  - 50-ah
   - unverified
 aliases:
   - Juwayriyah
   - Juwayriya bint al-Harith
   - Barrah bint al-Harith
   - Umm al-Muʾminīn Juwayriyah
-kunya: Umm al-Muʾminīn
-tribe: Banū Khuzāʿah
+tribe: "[[Banū Khuzāʿah]]"
 clan: Banū al-Muṣṭaliq
-father: al-Ḥārith b. Abī Ḍirār al-Muṣṭaliqī
-birth: ~15 BH (608 CE)
-death: 50 AH (670 CE) (aged 65)
-death_place: Medina (Jannat al-Baqīʿ)
-primary_source: "*al-Iṣābah*, 8:72–74 (no. 11008); *Subul al-Hudā*, 4:346–348; 11:208–213"
+father: al-Ḥārith b. Abī Ḍirār
+spouse:
+  - Musāfiʿ b. Ṣafwān (the name is disputed)
+  - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+siblings: ʿAmr b. al-Ḥārith
+death: Rabīʿ al-Awwal 50 AH, or 56 AH by another view
+primary_source: "*al-Iṣābah*, no. 11008 (8:72–74); *Subul al-Hudā*, 4:346–348; 11:210–211"
 ---
 
 # Juwayriyah bint al-Ḥārith (أم المؤمنين جويرية بنت الحارث)
-*Mother of the Believers — The Lady of Supreme Blessing and Emancipator of Her People*
 
-## 1. Lineage & Early Life
-Her full ancestral lineage is **Juwayriyah bint al-Ḥārith b. Abī Ḍirār b. Ḥabīb b. ʿĀʾidh b. Mālik b. Muṣṭaliq (Jadhīmah) b. ʿAmr b. Rabīʿah b. Ḥārithah b. ʿAmr al-Khuzāʿiyyah al-Muṣṭaliqiyyah** (*al-Iṣābah*, 8:72; *Subul al-Hudā*, 11:208). 
+*Mother of the Believers, through whose marriage a hundred households of Banū al-Muṣṭaliq were freed*
 
-Her father was **al-Ḥārith b. Abī Ḍirār**, the paramount chieftain and supreme sovereign of **Banū al-Muṣṭaliq**, a powerful branch of the southern tribe of **[[Banū Khuzāʿah]]** (*al-Iṣābah*, 8:72). Her original birth name was **Barrah**; when she married the Messenger of Allāh ﷺ, he renamed her **Juwayriyah** (*al-Iṣābah*, 8:73).
+Juwayriyah bint al-Ḥārith ﵂ al-Khuzāʿiyyah al-Muṣṭaliqiyyah was a wife of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ and a Mother of the Believers.[^s11.210] [^i8.73] She was taken captive when he campaigned against Banū al-Muṣṭaliq, and after he married her the Muslims freed those of her people whom they held. [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that she knew of no woman who was a greater blessing to her people.[^i8.73]
 
-Prior to Islam, she was married to her cousin **Musāfiʿ b. Ṣafwān b. Abī al-Shaffār al-Muṣṭaliqī**, who was slain during the engagement at al-Muraysīʿ (*al-Iṣābah*, 8:72).
+## Lineage and family
 
-## 2. Ghazwat al-Muraysīʿ & Her Marriage to the Prophet ﷺ (5 AH / 6 AH)
-During **[[Ghazwat Banī al-Muṣṭaliq]]** at the watering place of al-Muraysīʿ, the polytheist forces of Banū al-Muṣṭaliq were routed, and their women and children fell into captivity (*al-Iṣābah*, 8:72; *Subul al-Hudā*, 4:346). 
+Her father, al-Ḥārith b. Abī Ḍirār b. Ḥabīb b. Jadhīmah, was the chief of his people; Jadhīmah is al-Muṣṭaliq, son of ʿAmr b. Rabīʿah b. Ḥārithah b. ʿAmr, of [[Banū Khuzāʿah|Khuzāʿah]].[^i8.72] [^i8.73] [^s4.346] Her lineage is also given as al-Ḥārith b. Abī Ḍirār b. al-Ḥārith b. al-Muṣṭaliq.[^s11.210] Her brother ʿAmr b. al-Ḥārith is called the in-law of the Messenger of Allāh ﷺ.[^bukh2739]
 
-When the spoils of war were distributed, Juwayriyah fell into the lot of the Anṣārī orator **[[Thābit b. Qays b. Shammās]]** ﵁ (or his cousin) (*al-Iṣābah*, 8:72). Drawing upon her noble heritage as a princess of Khuzāʿah, she negotiated a formal contract of self-emancipation (*kitābah*) with Thābit for nine ounces (*awāq*) of gold (*al-Iṣābah*, 8:72).
+Her name had been Barrah. The Prophet ﷺ changed it to Juwayriyah, for he disliked that it be said, "He has gone out from Barrah."[^musl2140]
 
-Umm al-Muʾminīn **[[ʿĀʾishah bint Abī Bakr]]** ﵂ recounts her arrival in the camp:
-> «كَانَتِ امْرَأَةً حُلْوَةً مَلَّاحَةً، لَا يَرَاهَا أَحَدٌ إِلَّا أَخَذَتْ بِنَفْسِهِ، فَأَتَتْ رَسُولَ اللهِ ﷺ تَسْتَعِينُهُ فِي كِتَابَتِهَا...»
-> *"She was a graceful, beautiful woman; no one could look upon her without being captivated by her nobility. She entered upon the Messenger of Allāh ﷺ seeking his assistance to discharge her contract of freedom..."* (*al-Iṣābah*, 8:72; *Subul al-Hudā*, 4:346).
+Before her captivity she was married to Musāfiʿ b. Ṣafwān al-Muṣṭaliqī, who was killed on the day of al-Muraysīʿ, still an unbeliever.[^i8.73] [^i8.74] [^s11.210]
 
-Juwayriyah said: *«O Messenger of Allāh! I am Juwayriyah bint al-Ḥārith, the daughter of the chieftain of his people. You know well the calamity that has befallen me. I have contracted with Thābit for my freedom, so assist me in purchasing my liberation!»* (*al-Iṣābah*, 8:72).
+## Capture and marriage
 
-The Messenger of Allāh ﷺ offered her a far loftier elevation:
-> «أَوَ خَيْرٌ مِنْ ذَلِكِ؟ أُؤَدِّي عَنْكِ كِتَابَتَكِ وَأَتَزَوَّجُكِ؟»
-> *"Shall I offer you that which is far better than that? That I pay off the entire sum of your emancipation contract on your behalf, and take you in honorable marriage?"* (*al-Iṣābah*, 8:72; *Subul al-Hudā*, 4:346).
+The Prophet ﷺ [[Ghazwat Banī al-Muṣṭaliq|raided Banū al-Muṣṭaliq]] while they were unaware and their livestock were being watered. He killed their fighting men, took their children captive, and on that day got Juwayriyah; [[ʿAbdullāh b. ʿUmar]] ﵄, who was in the army, reported this.[^bukh2541] This was the campaign of al-Muraysīʿ.[^i8.73]
 
-She radiantly accepted: *«Yes, O Messenger of Allāh!»* The Prophet ﷺ paid off her debt, liberated her from servitude, and took her as his wife, thereby elevating her to the supreme status of **Umm al-Muʾminīn** (Mother of the Believers) (*al-Iṣābah*, 8:72).
+Three nights before the Prophet ﷺ arrived, she had seen in a dream the moon travelling from Yathrib until it fell into her lap, and she was unwilling to tell anyone of it. When her people were taken captive she hoped for the dream's fulfilment.[^s4.347] [^s11.211]
 
-## 3. The Emancipation of Banū al-Muṣṭaliq
-The moment the news rippled through the Muslim encampment that the Messenger of Allāh ﷺ had wedded Juwayriyah, the Companions immediately exclaimed:
-> «أَصْهَارُ رَسُولِ اللهِ ﷺ فِي أَيْدِينَا؟!»
-> *"Shall the in-laws of the Messenger of Allāh ﷺ remain as captives in our hands?!"* (*al-Iṣābah*, 8:73; *Subul al-Hudā*, 4:347).
+In the division of the captives she fell to the share of [[Thābit b. Qays|Thābit b. Qays b. Shammās]] ﵁, or of a cousin of his, and she made a contract to buy her freedom for nine *ūqiyahs* of gold.[^s4.346] [^i8.73] ʿĀʾishah described her as a sweet and very comely woman, who captivated whoever saw her. She came to the Prophet ﷺ while he was with ʿĀʾishah at the water, to ask his help with the contract, and ʿĀʾishah disliked her as soon as she saw her, saying that he would see in her what she herself had seen.[^s4.346] [^i8.73]
 
-Every Muslim warrior who held a captive or bondsman belonging to Banū al-Muṣṭaliq unconditionally released them for the sake of Allāh. Over **one hundred households** of Banū al-Muṣṭaliq were instantly emancipated in a single hour without ransom (*al-Iṣābah*, 8:73; *Subul al-Hudā*, 4:347). 
+Juwayriyah told him that she was a Muslim and bore witness that there is no god but Allāh and that he was the Messenger of Allāh. She said that she was the daughter of the chief of her people, that an affliction had befallen her which was not hidden from him, and that she had contracted for what she had no means to pay.[^s4.347] [^i8.73] He asked, «أو خير من ذلك؟ أؤدي عنك كتابتك وأتزوجك؟» ("Or something better than that? I pay your contract for you and marry you."), and she agreed.[^i8.73] He sent to Thābit and asked him for her, and Thābit gave her to him. The Prophet ﷺ paid what was due under the contract, freed her and married her.[^s4.347] In the account of the marriages given by ʿAbdullāh b. Muḥammad b. ʿAqīl and [[Ibn Isḥāq]], it was Khālid b. Saʿīd b. al-ʿĀṣ who gave her to him in marriage.[^s11.146]
 
-Observing this historic magnanimity, ʿĀʾishah ﵂ pronounced her enduring testimony:
-> «فَمَا رَأَيْتُ امْرَأَةً كَانَتْ أَعْظَمَ بَرَكَةً عَلَى قَوْمِهَا مِنْهَا: أُعْتِقَ فِي سَبَبِهَا مِائَةُ أَهْلِ بَيْتٍ مِنْ بَنِي الْمُصْطَلِقِ!»
-> *"Never did I see a woman who brought greater divine blessing upon her people than Juwayriyah: on her account, one hundred households of Banū al-Muṣṭaliq were set entirely free!"* (*al-Iṣābah*, 8:73; *Subul al-Hudā*, 4:347).
+Her father came and said that the like of his daughter was not taken captive, and asked that she be let go. The Prophet ﷺ proposed giving her the choice, and her father agreed. He told her, "This man has given you the choice, so do not disgrace us," and she answered, "I choose Allāh and His Messenger."[^i8.74] [^s11.211] Her father accepted Islam afterwards.[^s11.211]
 
-Following this transformation, her father al-Ḥārith b. Abī Ḍirār and the entire tribe of Banū al-Muṣṭaliq embraced Islam with sincere devotion.
+## Her people
 
-## 4. Worship & Hadith Transmission
-Juwayriyah was renowned for her intense spiritual devotion, fasting, and prolonged remembrance of Allāh (*dhikr*). 
+When the news of the marriage reached the people, the men of Banū al-Muṣṭaliq had already been divided up and taken into ownership. The Muslims said, "The in-laws of the Messenger of Allāh ﷺ!" and freed those of the captives whom they held.[^s4.347] ʿĀʾishah said that a hundred households were freed through the marriage.[^i8.73] [^s4.347] Juwayriyah said that she had not spoken to the Prophet ﷺ about her people: it was the Muslims who let them go, and she first learned of it from one of her cousins, a girl, and praised Allāh.[^s4.347]
 
-Imām Muslim records in his *Ṣaḥīḥ* through Ibn ʿAbbās that the Prophet ﷺ left her apartment at dawn while she was seated on her prayer mat glorifying Allāh. He returned late in the morning after the sun had risen high and found her still seated in the identical posture. The Prophet ﷺ said:
-> «لَقَدْ قُلْتُ بَعْدَكِ أَرْبَعَ كَلِمَاتٍ، ثَلَاثَ مَرَّاتٍ، لَوْ وُزِنَتْ بِمَا قُلْتِ مُنْذُ الْيَوْمِ لَوَزَنَتْهُنَّ: سُبْحَانَ اللهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ»
-> *"I recited after leaving you four phrases three times; if they were weighed against all that you have recited since morning, they would surely outweigh them: 'Glory be to Allāh and praise be to Him, according to the number of His creation, according to the good pleasure of His Soul, according to the weight of His Throne, and according to the ink of His Words!'"* (*Subul al-Hudā*, 11:211).
+A delegation of her people also came and ransomed children and women, and took them back to their country; the women who were given the choice of staying with the men to whose share they had fallen would do nothing but return.[^s4.348]
 
-She narrated multiple traditions found across *Ṣaḥīḥ al-Bukhārī*, *Ṣaḥīḥ Muslim*, and the four *Sunan*, transmitted through Ibn ʿAbbās, Jābir b. ʿAbdillāh, and ʿUbayd b. al-Sibāq (*al-Iṣābah*, 8:73).
+## In the Prophet's household
 
-## 5. Death & Burial
-Umm al-Muʾminīn Juwayriyah lived into the Caliphate of Muʿāwiyah b. Abī Sufyān. She passed away in Medina in **Rabīʿ al-Awwal 50 AH** (or 56 AH) at the age of sixty-five (*al-Iṣābah*, 8:73). 
+Juwayriyah is among the wives with whom the Prophet ﷺ is agreed to have consummated marriage.[^s11.145] He placed her behind the veil and apportioned her a turn.[^b8.210] [^s11.227] She once told him that his other wives boasted over her, saying that he had not married her. He answered, "Did I not make your dower great? Did I not free forty of your people?"[^s11.211]
 
-Marwān b. al-Ḥakam, then governor of Medina, led the funeral prayer over her, and she was laid to rest alongside the Mothers of the Believers in **[[Jannat al-Baqīʿ]]** (*al-Iṣābah*, 8:73; *Subul al-Hudā*, 11:213).
+He came in to her on a Friday while she was fasting and asked whether she had fasted the day before. She said no; he asked whether she intended to fast the next day, and when she again said no, he told her to break her fast.[^bukh1986] On another occasion he came in and asked, "Is there any food?" She said that there was only a bone of a sheep which her freedwoman had been given as charity. He told her to bring it near, "for it has reached its place."[^musl1073]
 
-## 6. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 8, pp. 72–74 (biography no. 11008).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 4, pp. 346–348 (*Dhikr Tazawwujihi ﷺ bi-Juwayriyah*); vol. 11, pp. 208–213 (*Umm al-Muʾminīn Juwayriyah bint al-Ḥārith*).
+## Remembrance of Allāh
+
+The Prophet ﷺ left her early one morning after the dawn prayer while she was in her place of prayer, and returned after the forenoon had come to find her still sitting there. When she confirmed that she had remained as he left her, he said that he had since said four phrases three times which, if weighed against all she had said that day, would outweigh it: «سبحان الله وبحمده، عدد خلقه ورضا نفسه وزنة عرشه ومداد كلماته» ("Glory be to Allāh and praise be to Him, to the number of His creation, to His own good pleasure, to the weight of His Throne and to the extent of the ink of His words").[^musl2726] In another report he passed by her again near midday and offered to teach her words to say;[^i8.73] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges the chain of this report sound.[^i8.74]
+
+## Narrations
+
+She narrated ḥadīths from the Prophet ﷺ. Those who narrated from her include [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Jābir b. ʿAbdillāh|Jābir]], Ibn ʿUmar ﵃, ʿUbayd b. al-Sabbāq and her nephew al-Ṭufayl.[^i8.74]
+
+## Later life and death
+
+In his caliphate [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ allotted twelve thousand to each of the Prophet's ﷺ wives, but six thousand each to Juwayriyah and [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂, because they had been taken captive.[^b8.210]
+
+She died in Rabīʿ al-Awwal of the year 50, though the year 56 is also given. Marwān b. al-Ḥakam, the governor of [[al-Madīnah al-Munawwarah|Madinah]], prayed over her.[^s11.211] [^i8.74]
+
+## Differences in the reports
+
+**The year of the campaign.** The campaign of al-Muraysīʿ is placed in the year five or six.[^i8.73] [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] Maʿmar b. al-Muthannā puts the marriage in the year five.[^s11.145]
+
+**Her first husband.** Ibn Isḥāq says that he was called Ibn Dhī al-Shuqr, while [[al-Wāqidī]] names him Musāfiʿ b. Ṣafwān b. Dhī al-Shuqr b. Abī al-Sarḥ.[^i8.74] In a report that [[Ibn Saʿd]] transmits from al-Wāqidī he is Ṣafwān b. Mālik.[^i8.73] It is also said that he was her cousin, Ṣafwān b. Abī al-Shufr.[^b8.209]
+
+**The marriage.** According to al-Shaʿbī, in a *mursal* report, she was owned by the Prophet ﷺ, who freed her, made her freedom her dower, and freed every captive of Banū al-Muṣṭaliq.[^s11.211] It is also said that her father, the king of Khuzāʿah, came and accepted Islam, and that the Prophet ﷺ then married her from him.[^b8.209] According to another report he had relations with her by right of ownership; the preponderant view is that he paid for her freedom and married her.[^s11.210]
+
+**Her age.** It is said that she lived sixty-five years.[^i8.74] Her age is also given as seventy, and in connection with her marriage it is said that she was twenty years old. Another report has her die in the year 50 aged fifty-six.[^s11.211]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*.
+
+[^bukh1986]: *Ṣaḥīḥ al-Bukhārī*, no. 1986.
+[^bukh2541]: *Ṣaḥīḥ al-Bukhārī*, no. 2541.
+[^bukh2739]: *Ṣaḥīḥ al-Bukhārī*, no. 2739.
+[^musl1073]: *Ṣaḥīḥ Muslim*, no. 1073.
+[^musl2140]: *Ṣaḥīḥ Muslim*, no. 2140.
+[^musl2726]: *Ṣaḥīḥ Muslim*, no. 2726.
+[^s4.346]: *Subul al-Hudā*, 4:346.
+[^s4.347]: *Subul al-Hudā*, 4:347.
+[^s4.348]: *Subul al-Hudā*, 4:348, from al-Wāqidī.
+[^s11.145]: *Subul al-Hudā*, 11:145.
+[^s11.146]: *Subul al-Hudā*, 11:146.
+[^s11.210]: *Subul al-Hudā*, 11:210.
+[^s11.211]: *Subul al-Hudā*, 11:211.
+[^s11.227]: *Subul al-Hudā*, 11:227.
+[^i8.72]: *al-Iṣābah*, no. 11008 (8:72).
+[^i8.73]: *al-Iṣābah*, no. 11008 (8:73).
+[^i8.74]: *al-Iṣābah*, no. 11008 (8:74).
+[^b8.209]: *al-Bidāyah wa-l-Nihāyah*, 8:209.
+[^b8.210]: *al-Bidāyah wa-l-Nihāyah*, 8:210.
