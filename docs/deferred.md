@@ -687,3 +687,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.287.07 — «فجعل وفد بني تميم واستبطئوه» looks defective; reading taken: the delegation found the Prophet ﷺ slow in coming and called to him
 - 2026-12-22 · ledger · S6.291.04 — unclear whether the question about Banū Tamīm is still Ibn Isḥāq's report; reading taken: separate statement, no narrator named
 - 2026-12-22 · rewrite · S6.212.01 — Muḥarram of year 9 dates ʿUyaynah's raid; no page read dates the delegation itself; reading taken: year given for the raid only, `9-ah` tag and `date_hijri` removed from the note (the hub line still reads "9 AH")
+
+## Hadam Masjid al-Ḍirār
+- 2026-12-22 · rewrite · S12.72.11 — the print names both the builders of the first mosque and those who envied them «بنو عمرو بن عوف», and has «سعد بن أبي خيثمة» against «سعد بن خيثمة» (5:471); reading taken: the builders and name as at 5:470–471, the envious party not taken from 12:72

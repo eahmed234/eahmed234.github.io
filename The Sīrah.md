@@ -103,7 +103,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 - [[Sariyyat al-Fuls]] (Rabīʿ al-Ākhar 9 AH) — *Expedition of ʿAlī b. Abī Ṭālib to Demolish the Idol of Ṭayyiʾ*
 - [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah]] (Dhū al-Qaʿdah 8 AH) — *Division of Spoils, Address to the Anṣār, and Sacred Night Umrah*
 - [[Ghazwat Tabūk]] (Rajab 9 AH) — *Jaysh al-ʿUsrah & The Confrontation on the Byzantine Frontier*
-- [[Hadam Masjid al-Ḍirār]] (Dhū al-Qaʿdah 9 AH) — *Eradication of the Outpost of Hypocrisy at Qubāʾ*
+- [[Hadam Masjid al-Ḍirār]] (9 AH) — *The demolition of the mosque that the hypocrites built to do harm*
 - [[Ḥajjat Abī Bakr al-Ṣiddīq]] (Dhū al-Ḥijjah 9 AH) — *Purification of the Sanctuary & Proclamation of Sūrat Barāʾah by ʿAlī*
 - [[ʿĀm al-Wufūd]] (9 AH) — *The Year of Delegations*
   - [[Wafd al-Ashʿariyyīn]] (7/9 AH) — *Arrival of the Yemeni Companions with Melody and Soft Hearts*

@@ -4,7 +4,6 @@ arabic: هدم مسجد الضرار
 aliases:
   - Demolition of Masjid al-Dirar
   - Destruction of the Mosque of Opposition
-  - تحريق مسجد الضرار
 type: event
 tags:
   - event
@@ -13,84 +12,64 @@ tags:
   - munafiqun
   - 9-ah
   - unverified
-date_hijri: Dhū al-Qaʿdah in the year nine AH (after returning from Tabūk; late 630 CE)
-location: "Qubāʾ (outskirts of Medina)"
+date_hijri: "9 AH, on the return from Tabūk"
 commanders_muslim:
-  - "[[Mālik b. al-Dukhshum]] ﵁"
-  - "[[Maʿn b. ʿAdī]] ﵁"
-  - "[[ʿĀṣim b. ʿAdī]] ﵁"
-commanders_enemy:
-  - "Abū ʿĀmir al-Rāhib (al-Fāsiq) ☠ (Instigator in Syria)"
-  - Hypocrites of Medina (Khudhām b. Khālid and his cohort)
-forces_muslim: Detachment of Companions dispatched by the Prophet ﷺ from Dhū Awān (*Subul al-Hudā*, 12:72)
-forces_enemy: Faction of hypocrites occupying the structure
-casualties_muslim: None
-casualties_enemy: None; conspirators dispersed
-outcome: Total burning and leveling of the subversive structure; fulfillment of the divine injunction in Sūrat al-Tawbah (9:107–108); eternal sanctification of Masjid Qubāʾ as founded upon Taqwā
-primary_source: "*Subul al-Hudā*, 12:72–73; *al-Iṣābah*, 5:545"
+  - "[[Mālik b. al-Dukhshum]]"
+  - "[[Maʿn b. ʿAdī]]"
+  - "[[ʿĀṣim b. ʿAdī]]"
+outcome: "The mosque was burned and levelled with the ground"
+quranic_references:
+  - "[[Sūrat al-Tawbah]] 9:107–109"
+primary_source: "*Subul al-Hudā*, 5:470–472"
 ---
 
 # Hadam Masjid al-Ḍirār (هدم مسجد الضرار)
-*The Demolition of the Mosque of Opposition — The Eradication of Hypocrisy and the Divine Vindication of Masjid Qubāʾ*
+*The demolition of the mosque that the hypocrites built to do harm*
 
-> [!NOTE] Scholarly Provenance & Primary Source
-> This master entry is derived strictly from *Subul al-Hudā*, Volume 12, *al-Nawʿ al-Thānī ʿAshar fī Ḥawādith al-Sanah al-Tāsiʿah* (pp. 72–73), synthesized from the sound transmission of Saʿīd b. Jubayr from ʿUrwah b. al-Zubayr, alongside the records of [[Ibn Isḥāq]] and [[Ibn Saʿd]], cross-referenced with *al-Iṣābah*, 5:545 (entry for Mālik b. al-Dukhshum).
+Masjid al-Ḍirār ("the mosque of harm") was a mosque built by hypocrites in imitation of the mosque of Qubāʾ.[^s5.471] When the Prophet ﷺ was returning from [[Ghazwat Tabūk|Tabūk]] in the year 9, Allāh sent down verses about it, and he sent men who burned it and levelled it with the ground.[^s5.471][^s5.472][^s5.479][^s12.72]
 
----
+## Background
 
-## 1. Conspiratorial Origins & Abū ʿĀmir al-Fāsiq
+The site of the mosque of Qubāʾ had belonged to a woman called Liyyah, who used to tether her donkey there. Saʿd b. Khaythamah built a mosque on it, and the people of Masjid al-Ḍirār refused to pray where Liyyah's donkey had been tied, saying that they would build a mosque of their own.[^s5.471] In another account, the Banū ʿAmr b. ʿAwf built a mosque and asked the Prophet ﷺ to come and pray in it, and some of the Banū Ghanm b. ʿAwf then said that they too would build one.[^s5.470]
 
-Prior to the expedition to Tabūk (**[[Ghazwat Tabūk]]**) in Rajab 9 AH, a faction of twelve hypocrites (*munāfiqūn*) in Medina—led by Khudhām b. Khālid and Muʿattib b. Qushayr—conspired to construct a rival building near **Masjid Qubāʾ** (*Subul al-Hudā*, 12:72).
+Abū ʿĀmir ʿAbd ʿAmr b. Ṣayfī, of [[al-Aws]], had been called al-Rāhib ("the monk") before Islam, and the Prophet ﷺ named him al-Fāsiq ("the transgressor"). He had gone to [[Makkah al-Mukarramah|Makkah]] and fought against the Muslims at [[Ghazwat Uḥud|Uḥud]].[^s4.191] Before he went to al-Shām he told the builders to put what strength and weapons they could into their mosque, for he was going to Caesar, the king of the Romans, to bring an army that would drive out Muḥammad ﷺ and his companions. They kept watching for his arrival.[^s5.470] They also expected that he would come and lead them in prayer there. He later became a Christian in al-Shām and died there.[^s12.72]
 
-Their spiritual patron and external coordinator was **Abū ʿĀmir al-Rāhib** (whom the Prophet ﷺ designated *Abū ʿĀmir al-Fāsiq*—the corrupt transgressor) ☠ (*Subul al-Hudā*, 12:72). In pre-Islamic Yathrib, Abū ʿĀmir had posed as a Christian ascetic; when Islam arose, he fled in bitter enmity to Makkah, aided Quraysh at Uḥud and Hunayn, and subsequently fled to Byzantine Syria (*al-Shām*) (*Subul al-Hudā*, 12:72). From Syria, he sent letters to the hypocrites in Medina promising that the Roman emperor would send legions to expel the Muslims, instructing them to erect an intelligence outpost disguised as a mosque where his couriers could assemble (*Subul al-Hudā*, 12:72).
+The builders numbered twelve. Among them were Khidhām b. Khālid, Muʿattib b. Qushayr, Abū Ḥabībah b. al-Azʿar, ʿAbbād b. Ḥunayf (the brother of [[Sahl b. Ḥunayf]]), Jāriyah b. ʿĀmir and his sons Mujammiʿ and Zayd, Nufayl b. al-Ḥārith, Bijzij b. ʿUthmān and Wadīʿah b. Thābit.[^s5.472] They used to gather in the mosque, finding fault with the Prophet ﷺ and mocking him.[^s5.471]
 
----
+## The request before Tabūk
 
-## 2. The Deceptive Petition Before Tabūk
+A group of them came to the Prophet ﷺ as he was setting out for [[Tabūk]] and said that they had built a mosque for the sick, the needy and the rainy night, and wished him to come and pray for them in it. He answered that he was about to travel and was occupied, and that when they returned, if Allāh willed, he would pray in it for them.[^s5.471] Their aim was that his prayer there would help them promote the corruption and unbelief they intended, and Allāh protected him from praying in it.[^s5.470][^s5.471]
 
-As the Prophet ﷺ was preparing to depart for Tabūk, the hypocrites approached him, feigning pious concern:
-> «يَا رَسُولَ اللَّهِ، إِنَّا قَدْ بَنَيْنَا مَسْجِدًا لِذِي الْعِلَّةِ وَالْحَاجَةِ وَاللَّيْلَةِ الْمَطِيرَةِ، وَإِنَّا نُحِبُّ أَنْ تَأْتِيَنَا فَتُصَلِّيَ لَنَا فِيهِ!»
-> *"O Messenger of Allāh! We have built a mosque for the ill, the needy, and the cold rainy nights; and we would love for you to come and lead us in prayer within it!"* (*Subul al-Hudā*, 12:72).
+## The revelation at Dhū Awān
 
-The Prophet ﷺ replied that he was occupied with preparations for immediate military departure:
-> «إِنِّي لَعَلَى جَنَاحِ سَفَرٍ وَحَالٍ وَشُغُلٍ، وَلَوْ قَدِمْنَا إِنْ شَاءَ اللَّهُ أَتَيْنَاكُمْ فَصَلَّيْنَا لَكُمْ فِيهِ!»
-> *"I am on the verge of travel, preoccupied with this campaign; but when we return, if Allāh wills, we shall come to you and pray for you therein!"* (*Subul al-Hudā*, 12:72).
+On the way back the Prophet ﷺ alighted at Dhū Awān, a place an hour from Madīnah, and Allāh sent down: "And those who took a mosque for harm and disbelief" (9:107).[^s5.471] The verses that followed told him never to stand in it, and said that a mosque founded on piety from the first day was worthier of his standing in it.[^s5.471]
 
----
+## The demolition
 
-## 3. Divine Revelation at Dhū Awān
+The Prophet ﷺ called [[Mālik b. al-Dukhshum]] of the Banū Sālim b. ʿAwf, [[Maʿn b. ʿAdī]] and Maʿn's brother ʿĀṣim, and said: "Go to this mosque whose people are wrongdoers, and demolish it and burn it."[^s5.472] Others are also named among those sent: ʿĀmir b. al-Sakan and [[Waḥshī b. Ḥarb|Waḥshī]], the killer of Ḥamzah, are added by al-Baghawī, and Suwayd b. ʿAbbās al-Anṣārī by [[al-Dhahabī]].[^s5.472]
 
-When the Messenger of Allāh ﷺ returned victorious from Tabūk and encamped at **Dhū Awān** (*Dhū Awān*), approximately an hour's journey outside Medina, the Angel Jibrīl ﵊ descended with divine revelation exposing the covert conspiracy (*Subul al-Hudā*, 12:72). 
+They went out in haste until they reached the Banū Sālim b. ʿAwf. Mālik asked the other two to wait, went in to his family, took palm fronds and set them alight. They then ran to the mosque, arriving between the *maghrib* and *ʿishāʾ* prayers while its people were inside. They burned and demolished it until it was level with the ground, and its people scattered.[^s5.472]
 
-Allāh revealed in **Sūrat al-Tawbah** (9:107–108):
+## Afterwards
 
-> «وَالَّذِينَ اتَّخَذُوا مَسْجِدًا ضِرَارًا وَكُفْرًا وَتَفْرِيقًا بَيْنَ الْمُؤْمِنِينَ وَإِرْصَادًا لِمَنْ حَارَبَ اللَّهَ وَرَسُولَهُ مِنْ قَبْلُ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَا إِلَّا الْحُسْنَى وَاللَّهُ يَشْهَدُ إِنَّهُمْ لَكَاذِبُونَ * لَا تَقُمْ فِيهِ أَبَدًا لَمَسْجِدٌ أُسِّسَ عَلَى التَّقْوَى مِنْ أَوَّلِ يَوْمٍ أَحَقُّ أَنْ تَقُومَ فِيهِ فِيهِ رِجَالٌ يُحِبُّونَ أَنْ يَتَطَهَّرُوا وَاللَّهُ يُحِبُّ الْمُطَّهِّرِينَ»
-> *"And there are those who took for themselves a mosque for causing harm (ḍirār), disbelief, division among the believers, and as an outpost for whoever warred against Allāh and His Messenger before; and they will surely swear: 'We intended nothing but good!' But Allāh testifies that they are liars. Never stand you there to pray! A mosque founded on righteousness from the first day (Masjid Qubāʾ) is more worthy that you stand in it; within it are men who love to purify themselves, and Allāh loves those who purify themselves."* (*Subul al-Hudā*, 12:72).
+When the Prophet ﷺ came to Madīnah he offered the site to [[ʿĀṣim b. ʿAdī]] to make into a house. ʿĀṣim said that he would not take as a house a mosque about which Allāh had sent down what He had sent down, and asked that it be given to [[Thābit b. Aqram]], who had no dwelling. The Prophet ﷺ gave it to Thābit. No child was ever born in that house, no dove cooed in it and no hen brooded in it.[^s5.472] It is also reported that a spot was dug in Masjid al-Ḍirār and smoke was seen coming out of it.[^s5.472]
 
----
+## Disputed points
 
-## 4. The Burning & Demolition
+**The mosque founded on piety.** [[Abū Saʿīd al-Khudrī]] asked the Prophet ﷺ which of the two mosques was the one founded on piety. He took a handful of pebbles, struck the ground with it and said: "It is this mosque of yours", meaning the mosque of Madīnah.[^musl1398] The same is reported from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]].[^s5.472] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the majority take the verse to mean the mosque of Qubāʾ, though it is also said to be the mosque of Madīnah, and that in truth each was founded on piety.[^s5.471] Al-Dāwūdī and others see no disagreement for the same reason. [[al-Suhaylī]] agrees, adding that the words "from the first day" require the mosque of Qubāʾ, which was founded on the first day the Prophet ﷺ reached the land of his *hijrah*. Al-Ṣāliḥī also takes the following words of the verse, about men who love to purify themselves, as confirming Qubāʾ.[^s5.471]
 
-Having received the divine command, the Messenger of Allāh ﷺ immediately summoned three trusted veterans:
-- **[[Mālik b. al-Dukhshum]]** ﵁ (of Banū Sālim b. ʿAwf)
-- **[[Maʿn b. ʿAdī]]** ﵁ (of Banū al-ʿAjlān)
-- **[[ʿĀṣim b. ʿAdī]]** ﵁ (of Banū al-ʿAjlān)
-
-The Prophet ﷺ commanded them:
-> «انْطَلِقُوا إِلَى هَٰذَا الْمَسْجِدِ الظَّالِمِ أَهْلُهُ، فَاهْدِمُوهُ وَأَحْرِقُوهُ!»
-> *"Go forth to this mosque whose folk are oppressors, and demolish it and burn it down!"* (*Subul al-Hudā*, 12:72).
-
-The three Companions set off swiftly toward the settlement of Banū Sālim b. ʿAwf (*Subul al-Hudā*, 12:72). Mālik b. al-Dukhshum said to his companions: "Wait for me until I bring fire from my household." He entered his home, took a dry palm-branch (*saʿafah min al-nakhl*), set it ablaze, and ran with it alongside Maʿn and ʿĀṣim (*Subul al-Hudā*, 12:72).
-
-They burst into the structure while its conspiratorial occupants were sitting inside (*Subul al-Hudā*, 12:72). The Companions set fire to the palm-thatch roof and timber, tearing down its mud-brick walls until the entire edifice collapsed in smoldering ruins, and its conspirators fled in panic (*Subul al-Hudā*, 12:72). 
-
-The site was later abandoned and designated as a refuse dump, permanently expunging the subversive center from the sanctified environment of Medina (*Subul al-Hudā*, 12:72).
-
----
+**The month of the return.** The Prophet ﷺ left for Tabūk in Rajab of the year 9. He returned in Ramaḍān, though some say in Shaʿbān.[^s5.481]
 
 ## References
 
-1. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 12:72–73.
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 5:545 (no. 7646).
-3. Ibn Hishām, *al-Sīrah al-Nabawiyyah*, 2:529–531.
-4. Ibn Saʿd, *al-Ṭabaqāt al-Kubrā*, 2:166.
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^musl1398]: *Ṣaḥīḥ Muslim*, no. 1398.
+[^s4.191]: *Subul al-Hudā*, 4:191.
+[^s5.470]: *Subul al-Hudā*, 5:470, from Ibn Isḥāq and others.
+[^s5.471]: *Subul al-Hudā*, 5:471.
+[^s5.472]: *Subul al-Hudā*, 5:472.
+[^s5.479]: *Subul al-Hudā*, 5:479.
+[^s5.481]: *Subul al-Hudā*, 5:481.
+[^s12.72]: *Subul al-Hudā*, 12:72.
