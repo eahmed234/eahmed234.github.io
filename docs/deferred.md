@@ -493,3 +493,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.210.05 — the page does not mark where Ibn Abī Khaythamah's words end; reading taken: only the marriage to Musāfiʿ is attributed to him, the captivity is stated plainly
 - 2026-12-22 · ledger · S11.210.13 — «فأعتقوا بأيديهم» is doubtful wording; reading taken: they freed those of Banū al-Muṣṭaliq in their hands
 - 2026-12-22 · ledger · S11.211.11 — «لأنه تزوجها سنة عشرين» is evidently corrupt; reading taken: the age of seventy and the variant «بنت عشرين سنة» as printed, the clause not to be used
+- 2026-12-22 · ledger · S11.146.01 — the list of who gave each wife in marriage opens with Ibn ʿAqīl and Ibn Isḥāq and does not mark where their words end; reading taken: Khālid b. Saʿīd's part is given as theirs
+- 2026-12-22 · ledger · S11.227.01 — the chains around the addition are run together; reading taken: a report through Ibn Shihāb from Saʿīd b. al-Musayyab, no compiler named
+- 2026-12-22 · ledger · B8.209.01 — «قاله قتادة عن سعيد بن المسيب …» may cover the «ويقال» view or the whole statement; reading taken: the view is given as «it is said», no one named
+- 2026-12-22 · ledger · B8.210.01 — the «قال» is not named on the page; reading taken: ʿUmar's allotment stated as reported, no speaker named
