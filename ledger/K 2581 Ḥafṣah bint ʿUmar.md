@@ -46,7 +46,7 @@ Ibn ʿAbbās asked ʿUmar who were the two of the Prophet's ﷺ wives who backed
 
 ### K4913.04 · matn · via
 > اعتزل رسول الله صلى الله عليه وآله وسلم أزواجه، فقلت: رغم
-(ʿUmar, on hearing that) the Messenger of Allah ﷺ had kept apart from his wives: he said that Ḥafṣah and ʿĀʾishah were humbled.
+(ʿUmar, on hearing that) the Messenger of Allah ﷺ had kept apart from his wives: he exclaimed: "May the noses of Ḥafṣah and ʿĀʾishah be rubbed in the dust!" (the snippet stops at «رغم»; the names follow on the page).
 
 ### K4986.01 · matn · plain
 > فكانت الصحف عند أبي بكر حتى توفاه الله، ثم عند عمر حياته، ثم عند حفصة بنت عمر
