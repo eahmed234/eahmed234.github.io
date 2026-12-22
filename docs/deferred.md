@@ -664,3 +664,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S12.313.17–18 — the print has «بشر بن سعد أبو النعمان بن بشير»; reading taken: Bashīr b. Saʿd, identified as father of al-Nuʿmān b. Bashīr
 - 2026-12-22 · verify · K6830.22 — the gloss that «قتله الله» may be an imprecation rests on no page; reading taken: "Allah killed him" with the Arabic, no gloss (the imprecation at *Subul* 12:314 stays as its own report)
 - 2026-12-22 · verify · S12.311.13 — a bracketed passage has ʿUmar swear the pledge was not a *faltah*, against K6830.04; which transmitter's wording it belongs to is not clear; reading taken: "another wording of the sermon", no transmitter named
+
+## Ghazwat Dhāt al-Riqāʿ
+
+- 2026-12-22 · ledger · S5.175.16 — «ثم انصرف … راجعا» may still be Ibn Saʿd's words; reading taken: stated without attribution
+- 2026-12-22 · ledger · S5.175.21 — the print has «غوث بن الحرث» for the man of the sword story (Ghawrath at 5:183); reading taken: Ghawth as printed in the entry, with a note
+- 2026-12-22 · ledger · S5.180.06–07 — where the quotation from *Tahdhīb al-Maṭāliʿ* ends; reading taken: only the «والأصح أنه موضع» sentence attributed to it
+- 2026-12-22 · ledger · S5.180.15 — the objection that several expeditions went to Najd is garbled in the print; reading taken: only that Najd was aimed at in several expeditions
+- 2026-12-22 · ledger · S5.182.12 — «من إلزامه، إلا أنه» in the answer about Abū Mūsā's six looks misprinted; reading taken: the six are those who accompanied him
+- 2026-12-22 · ledger · S5.183.11 — speakers of «كن خير آخذ … لا إلا أن تسلم» are unnamed; reading taken: "he said", no speaker named
+- 2026-12-22 · ledger · S5.183.16 — «لم يغير ذلك للصحيح» (apparently «لم يعز»); reading taken: al-Dhahabī did not [ascribe] it to the *Ṣaḥīḥ*, with a note
+- 2026-12-22 · ledger · S5.184.11 — «لابن إسحاق» for «لا ابن إسحاق»; reading taken: the report is al-Wāqidī's, not Ibn Isḥāq's, as the following clause says
+- 2026-12-22 · ledger · S5.185.07 — «أبي بكر» where 5:185 goes on to name Abū Bakrah; reading taken: "Abū Bakr (as printed)", with a note
