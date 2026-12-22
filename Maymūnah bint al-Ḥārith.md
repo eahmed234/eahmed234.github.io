@@ -8,57 +8,129 @@ tags:
   - sahaba
   - umm_al-muminin
   - banu_hilal
-  - 7-ah
   - unverified
 aliases:
   - Maymūnah bint al-Ḥārith al-Hilāliyyah
   - Maymunah bint al-Harith
-  - Barrag bint al-Harith
   - Barrah bint al-Ḥārith
-primary_source: "*al-Iṣābah*, 8:322–324 (no. 11783); *Subul al-Hudā*, 11:207–210"
+father: al-Ḥārith b. Ḥazn
+mother: Hind bint ʿAwf
+spouse: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+relation: Wife of the Prophet ﷺ
+battles:
+  - "[[Fatḥ Makkah]]"
+  - "[[Ghazwat Ḥunayn]]"
+death_hijri: Disputed (49, 51, 61, 63 or 66 AH)
+death_place: Sarif
+burial: Sarif
+primary_source: "*al-Iṣābah*, 8:322–324 (no. 11783); *Subul al-Hudā*, 11:207–209"
 ---
 
 # Maymūnah bint al-Ḥārith (ميمونة بنت الحارث)
-*Umm al-Muʾminīn — The Pious Hilālī Matron and Last of the Prophet's Wedded Wives*
+*Mother of the Believers and maternal aunt of Ibn ʿAbbās*
 
-> [!NOTE] Canonical Sourcing
-> Biographical profile and prophetic marriage drawn from *al-Iṣābah fī Tamyīz al-Ṣaḥābah* by al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī]] (*al-Iṣābah*, 8:322–324, no. 11783) and *Subul al-Hudā war-Rashād* by Imām [[al-Ṣāliḥī]] (*Subul al-Hudā*, 11:207–210; 5:194).
+Maymūnah bint al-Ḥārith al-Hilāliyyah ﵂ was a wife of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ and one of the Mothers of the Believers.[^s11.207] He married her at the time of [[ʿUmrat al-Qaḍāʾ]],[^bukh4258] and she was the last woman he married, in the sense of the last with whom he consummated a marriage.[^i8.323] She was the maternal aunt of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and of [[Khālid b. al-Walīd]] ﵄.[^bukh5391]
 
----
+## Name and family
 
-## 1. Lineage, Kinship & Early Life
+She was Maymūnah bint al-Ḥārith b. Ḥazn b. Bujayr b. al-Huzam b. Ruʾaybah b. ʿAbdillāh b. Hilāl b. ʿĀmir b. Ṣaʿṣaʿah.[^i8.299][^i8.322] Her name had been Barrah, and the Prophet ﷺ named her Maymūnah.[^i8.322][^s11.207]
 
-**Maymūnah bint al-Ḥārith** b. Ḥazn b. Bujayr b. al-Huzam b. Ruʾaybah b. ʿAbdillāh b. Hilāl b. ʿĀmir b. Ṣaʿṣaʿah al-Hilāliyyah (*al-Iṣābah*, 8:322; *Subul al-Hudā*, 11:207). 
+Her mother was Hind bint ʿAwf b. Zuhayr b. al-Ḥārith Ḥamāṭah b. Jurash.[^s11.207] It used to be said that her mother, Hind, was the most honoured old woman on earth;[^s11.207] one manuscript has instead that she was the most honoured in her sons-in-law.[^s11.207t] Those sons-in-law included the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]], [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]], [[Jaʿfar b. Abī Ṭālib|Jaʿfar]], [[ʿAlī b. Abī Ṭālib|ʿAlī]] and Shaddād b. al-Hād.[^s11.207]
 
-- **Original Name**: Her birth name was Barrah (برّة); the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ changed her name to **Maymūnah** (*Subul al-Hudā*, 11:207).
-- **Maternal Lineage**: Her mother was Hind bint ʿAwf b. Zuhayr b. al-Ḥārith al-Jarashiyyah, famously celebrated across Arabia as "the noblest mother-in-law on earth" (*akram ʿajūz fī al-arḍ aṣhārā*) due to her prestigious sons-in-law (*Subul al-Hudā*, 11:207).
-- **Sisters (Full & Maternal)**:
-  - Full sister: [[Umm al-Faḍl|Umm al-Faḍl Lubābah al-Kubrā]], wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] and mother of [[ʿAbdullāh b. ʿAbbās]] (*Subul al-Hudā*, 11:207).
-  - Full sister: Lubābah al-Ṣughrā, wife of al-Walīd b. al-Mughīrah and mother of [[Khālid b. al-Walīd]] (*Subul al-Hudā*, 11:207).
-  - Maternal sister: [[Asmāʾ bint ʿUmays]], who wed sequentially [[Jaʿfar b. Abī Ṭālib]], [[Abū Bakr al-Ṣiddīq]], and [[ʿAlī b. Abī Ṭālib]] (*Subul al-Hudā*, 11:207).
-  - Maternal sister: Salmā bint ʿUmays, wife of [[Ḥamzah b. ʿAbd al-Muṭṭalib]] (*Subul al-Hudā*, 11:207).
-- **Prior Marriages**: Before her marriage to the Prophet ﷺ, she was married to Abū Ruhm b. ʿAbd al-ʿUzzā al-ʿĀmirī (of Banū ʿĀmir b. Luʾayy), and before him to Masʿūd b. ʿAmr al-Thaqafī (*al-Iṣābah*, 8:322; *Subul al-Hudā*, 11:207).
+Her sisters included:[^s11.207]
 
----
+- Umm al-Faḍl Lubābah al-Kubrā, wife of al-ʿAbbās;
+- Lubābah al-Ṣughrā, wife of al-Walīd b. al-Mughīrah and mother of Khālid b. al-Walīd;
+- ʿIṣmah, wife of [[Ubayy b. Khalaf]];
+- ʿAzzah, who is named as the wife of Ziyād b. ʿAbdillāh b. Mālik al-Hilālī.
 
-## 2. Marriage to the Prophet ﷺ at Saraf
+These are counted as sisters by both her father and her mother.[^s11.207] The two Lubābahs are also given mothers of their own: Khawlah bint ʿAwf al-Qurashiyyah for the elder and Fākhitah bint ʿĀmir al-Thaqafiyyah for the younger.[^i8.299]
 
-During [[ʿUmrat al-Qaḍāʾ]] (the Compensatory Pilgrimage) in Dhū al-Qaʿdah 7 AH, after the rites of ʿUmrah were concluded, the Prophet ﷺ sought to wed Maymūnah (*Subul al-Hudā*, 5:194, 11:208; *al-Iṣābah*, 8:322).
+Her sisters by her mother were [[Asmāʾ bint ʿUmays]], who married Jaʿfar, then Abū Bakr, then ʿAlī; Salmah bint ʿUmays, who married Ḥamzah and then Shaddād; and Sulāfah bint ʿUmays, wife of ʿAbdullāh b. Kaʿb al-Khathʿamī.[^s11.207] Zaynab bint Khuzaymah, another wife of the Prophet ﷺ, was also her sister by her mother.[^s11.217]
 
-- **Delegation and Guardianship**: Maymūnah entrusted her affair to her sister Umm al-Faḍl, who in turn entrusted it to her husband [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]. Al-ʿAbbās concluded the marriage on her behalf (*Subul al-Hudā*, 11:208; *al-Iṣābah*, 8:322).
-- **Consummation at Saraf**: When the three-day limit stipulated in [[Ṣulḥ al-Ḥudaybiyah]] expired, [[Suhayl b. ʿAmr]] and Ḥuwayṭib b. ʿAbd al-ʿUzzā insisted that the Muslims depart Makkah. The Prophet ﷺ traveled six to twelve miles north to **Saraf**, where the marriage was consummated under an adīm tent (*Subul al-Hudā*, 5:194, 11:209; *al-Iṣābah*, 8:322–324).
-- **State of Iḥrām Juristic Nuance**: While Ibn ʿAbbās narrated that the marriage occurred while the Prophet ﷺ was in iḥrām, Maymūnah herself and the intermediary [[Abū Rāfiʿ]] explicitly testified that the Prophet ﷺ married and consummated while *ḥalāl* (outside iḥrām) at Saraf (*Subul al-Hudā*, 11:209; *al-Iṣābah*, 8:322–323).
-- **Final Marriage**: She was the final woman wed and consummated with by the Messenger of Allah ﷺ (*Subul al-Hudā*, 11:209; *al-Iṣābah*, 8:323).
+Before the Prophet ﷺ she was married to Abū Ruhm b. ʿAbd al-ʿUzzā, of [[Banū ʿĀmir b. Luʾayy]]. Other reports name instead his son Sakhbarah, his brother Farwah, or Ḥuwayṭib b. ʿAbd al-ʿUzzā.[^i8.322] One report gives Farwah's lineage as Farwah b. ʿAbd al-ʿUzzā b. Asad b. Ghanm b. Dūdān.[^s11.208]
 
----
+## Marriage to the Prophet ﷺ
 
-## 3. Virtues, Character & Demise
+The Prophet ﷺ married her during ʿUmrat al-Qaḍāʾ,[^bukh4258] in Dhū al-Qaʿdah of 7 AH.[^i8.322] Other reports place the marriage in Shawwāl of that year,[^i8.323] in 8 AH after [[Ghazwat Khaybar|Khaybar]],[^s11.208] or in 5 AH.[^s11.209]
 
-Maymūnah was renowned for her piety, scrupulous god-fearingness, and devotion to kinship (*al-Iṣābah*, 8:324; *Subul al-Hudā*, 11:207).
+The accounts of the proposal differ. In one, the Prophet ﷺ sent Jaʿfar ahead to ask for her hand, from Yaʾjaj on the way to [[Makkah al-Mukarramah|Makkah]]. She entrusted her affair to al-ʿAbbās, who married her to him.[^s11.208] Another has her refer the matter to her sister Umm al-Faḍl, who referred it to al-ʿAbbās; in it the Prophet ﷺ, then at Makkah, sent three men to propose.[^s11.208] It is also said that al-ʿAbbās described her to him as a woman left without a husband by Abū Ruhm, and he married her.[^i8.322] In other reports he sent [[Abū Rāfiʿ]] and another man before leaving [[al-Madīnah al-Munawwarah|Madinah]],[^i8.323] or sent [[Aws b. Khawlī]] and Abū Rāfiʿ to al-ʿAbbās. The two lost their camels, waited at Baṭn Rābigh until the Prophet ﷺ arrived, and went on with him to Makkah, where she placed her affair in his hands and al-ʿAbbās married her to him.[^i8.323] Her dower was five hundred dirhams.[^i8.323]
 
-- **Eulogy of ʿĀʾishah**:
-  When news of Maymūnah's passing reached [[ʿĀʾishah bint Abī Bakr]], she eulogized her, stating:
-  > «أما إنها كانت من أتقانا للَّه وأوصلنا للرّحم»
-  > *"Behold, by Allah, Maymūnah has departed; she was truly among the most god-fearing of us toward Allah and the most steadfast among us in maintaining the ties of kinship."* (*al-Iṣābah*, 8:324; *Subul al-Hudā*, 11:203).
-- **Demise at Saraf**: In an extraordinary historical symmetry, Maymūnah passed away at the exact locality of **Saraf** where she had been wed, and was laid to rest at the precise location of the tent erected for her marriage (*al-Iṣābah*, 8:324; *Subul al-Hudā*, 11:209).
-- **Transmission**: Over forty authoritative traditions were transmitted on her authority by her nephews [[ʿAbdullāh b. ʿAbbās]] and Yazīd b. al-Aṣamm, along with [[Sulaymān b. Yasār]] and ʿAṭāʾ b. Yasār (*al-Iṣābah*, 8:322).
+On the third day in Makkah, Ḥuwayṭib b. ʿAbd al-ʿUzzā, who had not yet accepted Islam, came with some men of [[Quraysh]] and told the Prophet ﷺ that his term was over. The Prophet ﷺ offered to hold the wedding feast among them, but they refused and told him to leave.[^s11.208] He left Abū Rāfiʿ behind to bring Maymūnah in the evening, and she met hardship from the foolish people of Makkah as they set out.[^s5.194] The marriage was consummated at Sarif,[^s11.208] a place near Makkah, said to be six, seven, nine or twelve miles from it.[^s11.209]
+
+### The question of iḥrām
+
+Ibn ʿAbbās reported that the Prophet ﷺ married Maymūnah while he was in iḥrām and consummated the marriage when he was out of it.[^bukh4258][^musl1410] In other reports he was out of iḥrām (*ḥalāl*) when he married her. Maymūnah herself said so,[^musl1411] as did her nephew Yazīd b. al-Aṣamm[^musl1410] and Abū Rāfiʿ, who said that he had been the messenger between them; al-Tirmidhī graded Abū Rāfiʿ's report *ḥasan*.[^s11.209] Ṣafiyyah bint Shaybah affirmed on oath that both were out of iḥrām, and Ibn al-Musayyab, rejecting the other view, said that the Prophet ﷺ arrived in iḥrām and married her after leaving it.[^i8.323] One transmission of Yazīd's report is, in [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s judgement, *mursal*.[^i8.322]
+
+The disagreement over the ruling spread among the jurists.[^i8.322] Some reconciled the reports by saying that he contracted the marriage in iḥrām and consummated it after leaving iḥrām, at al-Tanʿīm.[^i8.322] It is also said that the contract was made before he entered iḥrām and that news of it spread afterwards, which caused the confusion.[^i8.323] Ibn Ḥajar holds that if the report dating the marriage to Shawwāl is established, then he was certainly *ḥalāl*, since he entered iḥrām only in Dhū al-Qaʿdah.[^i8.323]
+
+### The woman who gave herself
+
+Al-Zuhrī and Qatādah held that Maymūnah was the woman who offered herself to the Prophet ﷺ and that the verse of [[Sūrat al-Aḥzāb|al-Aḥzāb]] about "a believing woman, if she offers herself to the Prophet" (33:50) came down about her.[^i8.323][^s11.207] The report from al-Zuhrī that she offered herself has trustworthy narrators.[^s11.208] Others say it was another woman, or that there were several such women, which Ibn Ḥajar considers most likely.[^i8.323] When ʿAmrah was told that Maymūnah had given herself, she answered that the Prophet ﷺ had married her for a dower, with al-ʿAbbās giving her in marriage.[^i8.323]
+
+## In the Prophet's ﷺ household
+
+Ibn ʿAbbās once spent the night in her house while it was her turn with the Prophet ﷺ. When the Prophet ﷺ rose to pray, Ibn ʿAbbās stood at his left, and he moved him to his right.[^bukh117] On another occasion Khālid b. al-Walīd went with the Prophet ﷺ to her house, where there was a roasted spiny-tailed lizard (*ḍabb*) that her sister Ḥufaydah had brought from Najd. The Prophet ﷺ said that it was not unlawful but that he disliked it, as it was not found in his people's land, and Khālid ate it.[^bukh5391]
+
+She once freed a slave girl without asking his leave. When she told him on her day, he said that her reward would have been greater had she given the girl to her maternal uncles.[^bukh2592][^musl999] On the day of [[ʿArafāt|ʿArafah]], when people were unsure whether he was fasting, she sent him a vessel of milk, and he drank from it while they watched.[^bukh1989]
+
+Ziyād b. ʿAbdillāh b. Mālik, the son of her sister ʿAzzah, came to Madinah as a young man in a delegation and went to her house. The Prophet ﷺ was angry when he came in and saw him, and turned back; when she explained that he was her sister's son, he came in.[^s6.425]
+
+She was with the Prophet ﷺ, together with [[Umm Salamah]], at his tent on the day of the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.230] The two also went out with him to [[Ghazwat Ḥunayn|Ḥunayn]], where a tent was pitched for them.[^s5.314]
+
+His [[Wafāt al-Nabī|final illness]] first came upon him in her house, and from there he asked his wives' leave to be nursed in the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^musl418] Ibn Ḥajar considers this the relied-upon account; according to another, a headache began in ʿĀʾishah's house and grew severe in Maymūnah's, and it is also said that this was in the house of [[Zaynab bint Jaḥsh]] or of Rayḥānah.[^s12.235] She was one of the nine wives he left at his death.[^s11.145]
+
+## Merits
+
+The Prophet ﷺ said: "The sisters are believing women: Maymūnah, Umm al-Faḍl and Asmāʾ." The chain of this report is sound as far as Ibn ʿAbbās.[^i8.323] ʿĀʾishah, speaking to Yazīd b. al-Aṣamm after Maymūnah's death, said of her: «أما إنها كانت من أتقانا لله وأوصلنا للرحم» ("Truly, she was among the most God-fearing of us and the most mindful of us of the ties of kinship"). Ibn Ḥajar grades the chain sound.[^i8.324]
+
+## Death
+
+Maymūnah became gravely ill at Makkah and asked to be taken out of it, saying that the Prophet ﷺ had told her she would not die there. She was carried to Sarif, to the tree under which the marriage had been consummated, and died there.[^s10.113] She was buried on the spot of the tent that had been pitched for her at her wedding.[^s11.209][^i8.324] At her funeral Ibn ʿAbbās told those carrying her: "This is the wife of the Prophet ﷺ; when you lift her bier, do not shake it or jolt it, and be gentle."[^bukh5067] He prayed over her.[^b11.250]
+
+The year of her death is disputed:
+
+- **49 AH**, affirmed by Yaʿqūb b. Sufyān.[^i8.324]
+- **51 AH**.[^i8.324] This is the well-known view, in [[Ibn Kathīr]]'s judgement.[^b11.227][^b11.250]
+- **61 AH**, given by [[al-Wāqidī]], who added that she was the last of the Prophet's ﷺ wives to die.[^i8.324] The same year is also given without his name.[^s11.209]
+- **63 AH**, the year of al-Ḥarrah, reported from [[Ibn Isḥāq]] with trustworthy narrators.[^s11.209]
+- **66 AH**, according to another view.[^i8.324]
+
+Ibn Ḥajar rejects al-Wāqidī's date: ʿĀʾishah's words show that Maymūnah died before her, and ʿĀʾishah died before 60 AH without disagreement. He also holds that neither 63 nor 66 is established.[^i8.324]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar al-ʿAsqalānī
+- *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr
+
+[^bukh117]: *Ṣaḥīḥ al-Bukhārī*, no. 117.
+[^bukh1989]: *Ṣaḥīḥ al-Bukhārī*, no. 1989.
+[^bukh2592]: *Ṣaḥīḥ al-Bukhārī*, no. 2592.
+[^bukh4258]: *Ṣaḥīḥ al-Bukhārī*, nos. 4258–4259.
+[^bukh5067]: *Ṣaḥīḥ al-Bukhārī*, no. 5067.
+[^bukh5391]: *Ṣaḥīḥ al-Bukhārī*, no. 5391.
+[^musl418]: *Ṣaḥīḥ Muslim*, no. 418.
+[^musl999]: *Ṣaḥīḥ Muslim*, no. 999.
+[^musl1410]: *Ṣaḥīḥ Muslim*, no. 1410.
+[^musl1411]: *Ṣaḥīḥ Muslim*, no. 1411.
+[^s5.194]: *Subul al-Hudā*, 5:194.
+[^s5.230]: *Subul al-Hudā*, 5:230, from al-Wāqidī.
+[^s5.314]: *Subul al-Hudā*, 5:314, from al-Wāqidī.
+[^s6.425]: *Subul al-Hudā*, 6:425.
+[^s10.113]: *Subul al-Hudā*, 10:113, from Ibn Abī Shaybah and al-Bayhaqī.
+[^s11.145]: *Subul al-Hudā*, 11:145.
+[^s11.207]: *Subul al-Hudā*, 11:207.
+[^s11.207t]: *Subul al-Hudā*, 11:207 n. 2 (taḥqīq).
+[^s11.208]: *Subul al-Hudā*, 11:208.
+[^s11.209]: *Subul al-Hudā*, 11:209.
+[^s11.217]: *Subul al-Hudā*, 11:217.
+[^s12.235]: *Subul al-Hudā*, 12:235.
+[^i8.299]: *al-Iṣābah*, nos. 11699–11700 (8:299).
+[^i8.322]: *al-Iṣābah*, no. 11783 (8:322).
+[^i8.323]: *al-Iṣābah*, no. 11783 (8:323), largely from Ibn Saʿd, some of it through al-Wāqidī; also from Sulaymān b. Yasār.
+[^i8.324]: *al-Iṣābah*, no. 11783 (8:324).
+[^b11.227]: *al-Bidāyah wa-l-Nihāyah*, 11:227.
+[^b11.250]: *al-Bidāyah wa-l-Nihāyah*, 11:250.

@@ -542,6 +542,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.207.13 — «(أمها)», with manuscript ج reading «أصهارا»; reading taken: the print's "her mother", the variant noted
 - 2026-12-22 · ledger · S11.208.05 — one report of Abū ʿUbaydah has the ʿumrah in year 7 and the marriage in ʿUmrat al-Qaḍiyyah year 8 (and year 5 at S11.209.06); reading taken: each as printed
 - 2026-12-22 · ledger · S11.208.08 — «لحية بن جزء» looks like a misprint; reading taken: kept as printed
+- 2026-12-22 · rewrite · S11.208.08 — the same name; reading taken: the note says "three men" and names none
+- 2026-12-22 · rewrite · S11.207.10, S6.425.01 — ʿAzzah is wife of Ziyād b. ʿAbdillāh on 11:207 and Ziyād's mother on 6:425; reading taken: each as printed ("is named as the wife"; "the son of her sister ʿAzzah")
 - 2026-12-22 · ledger · S11.208.11, S11.208.14 — lacunae marked «[...]»; reading taken: nothing supplied
 - 2026-12-22 · ledger · S11.208.12 — «خرج … إلى المدينة معتمرا» looks like a slip (perhaps «من المدينة»); reading taken: kept as printed
 - 2026-12-22 · ledger · S11.209.05 — «تزوجها بالمدينة» attributed to Muslim, against the reports of Sarif; reading taken: as printed, Muslim's own wording to be checked before citing
