@@ -606,3 +606,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.374.05 — Wabr is «الأزدي» here and «الخزاعي» above; reading taken: both as printed
 - 2026-12-22 · rewrite · S11.362.01 — the page names al-Mundhir b. Sāwā inside al-Bukhārī's report, but Bukhārī no. 4424 names no governor; reading taken: the name stated in a separate sentence, footnoted to *Subul* only
 - 2026-12-22 · verify · S11.360.11 — the chapter heading sends Ḍirār «إلى الأسود وطليحة», the text sends him to Banū al-Ṣaydāʾ, Banū al-Duʾil and others; reading taken: his mission is "connected with" the two, the text's destinations given
+
+## Ghazwat Dhī Qarad
+- 2026-12-22 · ledger · S5.95.06 — unmarked whether «ونحن لا نأمن من عيينة…» is still the Prophet's ﷺ speech; reading taken: rendered as printed, no speaker named for it
+- 2026-12-22 · ledger · S5.95.09 — «وكانت معه امرأته» after «ابني», while elsewhere the wife is Abū Dharr's; reading taken: "with him were his wife and three persons"
+- 2026-12-22 · ledger · S5.97.06–09 — the list after «من الأنصار» holds names with no break, and «ابن ظهير- وهن- تصغير ظهر» is garbled; reading taken: only ʿAbbād called of the Anṣār, the rest listed
+- 2026-12-22 · ledger · S5.99.07 — «عكاشة بن حصن» against «ابن محصن» at 5:97; reading taken: as printed
+- 2026-12-22 · ledger · S5.99.14 — «تقول: إني واقف حتى يأتي رسول الله» is unclear; reading taken: the clause not to be used
+- 2026-12-22 · ledger · S5.100.07 — the second «قال» (Saʿd b. ʿUbādah left to guard) has no named speaker; reading taken: no speaker named
+- 2026-12-22 · ledger · S5.104.02 — whether «فيما نقل ابن هشام» covers both names; reading taken: names as printed, the attribution not extended beyond the sentence
+- 2026-12-22 · ledger · S5.106.08 — «أشبه بما ذكره ابن إسحاق» (perhaps «مما»); reading taken: direction not stated, entry not to be used
+- 2026-12-22 · ledger · S5.107.07 — «وابن عمر» between Ibn Isḥāq and Ibn Saʿd; reading taken: as printed
