@@ -643,3 +643,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.422.11 — «والعقب», possibly «والقعب»; reading taken: the word left untranslated
 - 2026-12-22 · rewrite · S6.415–422 — the chapter states no year for the delegation; reading taken: no year given, tag 10-ah and date removed
 - 2026-12-22 · rewrite · I1.446.01 — the name is «بشير» in al-Iṣābah, «بشر» at Subul 6:422; reading taken: Bishr, as in the narrative
+- 2026-12-22 · verify · S6.421.01 — «أتيا … فأراد أن يلاعناه» after what reads as three persons, with a singular «فأراد»; reading taken: the note does not say from this report who came or who wished the imprecation
