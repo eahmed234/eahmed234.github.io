@@ -433,3 +433,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I8.99.04–05 — where al-Zubayr b. Bakkār's words end is unclear; reading taken: the order of her marriages is given as Ibn ʿAbd al-Barr's
 - 2026-12-15 · verify · I8.103.09 — who says «فقال: فذكرت له يوما» is not named; reading taken: "He is also reported to have said", no hearer named
 - 2026-12-15 · verify · I8.99.06 — which view «القول الأخير» that al-Zubayr also relates from some people refers to is open; reading taken: the clause is left out of the note
+
+## Ḥafṣah bint ʿUmar
+
+- 2026-12-22 · ledger · I8.85.04, I8.86.04 — 8:85 says Khunays died at Madinah after being present at Badr, 8:86 that he was killed at Uḥud in year 3; reading taken: each entry as printed, the two not reconciled
