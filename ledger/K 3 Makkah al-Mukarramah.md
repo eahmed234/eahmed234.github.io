@@ -242,6 +242,14 @@ Asked why they had not brought it into the House, he said: "Your people ran shor
 > (الجدر) ههو حجر الكعبة
 (Editor:) the *jadr* is the Ḥijr of the Kaʿbah.
 
+### M1362.01 · matn · plain
+> إن إبراهيم حرم مكة. وإني حرمت المدينة ما بين لابتيها
+Jābir: the Prophet ﷺ said: "Ibrāhīm made Makkah sacred, and I have made Madīnah sacred, what lies between its two lava tracts."
+
+### K4464.01 · matn · khilāf
+> أن النبي صلى الله عليه وآله وسلم لبث بمكة عشر سنين ينزل عليه القرآن، وبالمدينة عشرا
+ʿĀʾishah and Ibn ʿAbbās: the Prophet ﷺ stayed in Makkah ten years with the Qurʾān being sent down to him, and in Madīnah ten.
+
 ### M166.01 · matn · plain
 > سرنا مع رسول الله صلى الله عليه وآله وسلم بين مكة والمدينة. فمررنا بواد
 Ibn ʿAbbās: travelling with the Messenger of Allāh ﷺ between Makkah and Madīnah, they passed a valley (where he said it was as though he saw Mūsā uttering the *talbiyah*, and at Harshā Yūnus).
