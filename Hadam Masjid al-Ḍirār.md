@@ -42,7 +42,7 @@ A group of them came to the Prophet ﷺ as he was setting out for [[Tabūk]] and
 
 ## The revelation at Dhū Awān
 
-On the way back the Prophet ﷺ alighted at Dhū Awān, a place an hour from Madīnah, and Allāh sent down: "And those who took a mosque for harm and disbelief" (9:107).[^s5.471] The verses that followed told him never to stand in it, and said that a mosque founded on piety from the first day was worthier of his standing in it.[^s5.471]
+On the way back the Prophet ﷺ alighted at Dhū Awān, a place an hour from Madīnah, and Allāh sent down: "And those who took a mosque for harm and disbelief" (9:107).[^s5.471] The verses that followed told him never to stand in it, and said that a mosque founded on piety from the first day was worthier of his standing in it.[^s5.471] The building founded on the brink of a crumbling bank, in the same passage, is by consensus Masjid al-Ḍirār.[^s5.472]
 
 ## The demolition
 
@@ -56,7 +56,7 @@ When the Prophet ﷺ came to Madīnah he offered the site to [[ʿĀṣim b. ʿAd
 
 ## Disputed points
 
-**The mosque founded on piety.** [[Abū Saʿīd al-Khudrī]] asked the Prophet ﷺ which of the two mosques was the one founded on piety. He took a handful of pebbles, struck the ground with it and said: "It is this mosque of yours", meaning the mosque of Madīnah.[^musl1398] The same is reported from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]].[^s5.472] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the majority take the verse to mean the mosque of Qubāʾ, though it is also said to be the mosque of Madīnah, and that in truth each was founded on piety.[^s5.471] Al-Dāwūdī and others see no disagreement for the same reason. [[al-Suhaylī]] agrees, adding that the words "from the first day" require the mosque of Qubāʾ, which was founded on the first day the Prophet ﷺ reached the land of his *hijrah*. Al-Ṣāliḥī also takes the following words of the verse, about men who love to purify themselves, as confirming Qubāʾ.[^s5.471]
+**The mosque founded on piety.** [[Abū Saʿīd al-Khudrī]] asked the Prophet ﷺ which of the two mosques was the one founded on piety. He took a handful of pebbles, struck the ground with it and said: "It is this mosque of yours", meaning the mosque of Madīnah.[^musl1398] The same is reported from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]].[^s5.472] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the majority take the verse to mean the mosque of Qubāʾ, though it is also said to be the mosque of Madīnah, and that in truth each was founded on piety.[^s5.471] Al-Dāwūdī and others see no disagreement for the same reason. [[al-Suhaylī]] agrees, adding that the words "from the first day" require the mosque of Qubāʾ, which was founded on the first day the Prophet ﷺ reached the land of his *hijrah*. The words that follow in the verse, about men who love to purify themselves, are also held to confirm that it is Qubāʾ.[^s5.471]
 
 **The month of the return.** The Prophet ﷺ left for Tabūk in Rajab of the year 9. He returned in Ramaḍān, though some say in Shaʿbān.[^s5.481]
 

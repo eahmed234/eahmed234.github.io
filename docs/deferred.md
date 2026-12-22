@@ -690,3 +690,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Hadam Masjid al-Ḍirār
 - 2026-12-22 · rewrite · S12.72.11 — the print names both the builders of the first mosque and those who envied them «بنو عمرو بن عوف», and has «سعد بن أبي خيثمة» against «سعد بن خيثمة» (5:471); reading taken: the builders and name as at 5:470–471, the envious party not taken from 12:72
+- 2026-12-22 · verify · S5.471.11 — «وقوله تعالى … يؤكد أن المسجد مسجد قباء» follows a quotation of Ibn Ḥajar with no speaker marked; reading taken: "held to confirm", no speaker named
