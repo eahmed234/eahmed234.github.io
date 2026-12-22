@@ -105,7 +105,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 - [[Ghazwat Tabūk]] (Rajab 9 AH) — *Jaysh al-ʿUsrah & The Confrontation on the Byzantine Frontier*
 - [[Hadam Masjid al-Ḍirār]] (Dhū al-Qaʿdah 9 AH) — *Eradication of the Outpost of Hypocrisy at Qubāʾ*
 - [[Ḥajjat Abī Bakr al-Ṣiddīq]] (Dhū al-Ḥijjah 9 AH) — *Purification of the Sanctuary & Proclamation of Sūrat Barāʾah by ʿAlī*
-- [[ʿĀm al-Wufūd]] (9–10 AH) — *The Year of Delegations & Fulfillment of Sūrat al-Naṣr*
+- [[ʿĀm al-Wufūd]] (9 AH) — *The Year of Delegations*
   - [[Wafd al-Ashʿariyyīn]] (7/9 AH) — *Arrival of the Yemeni Companions with Melody and Soft Hearts*
   - [[Wafd Thaqīf]] (9 AH) — *Submission of al-Ṭāʾif & Demolition of al-Lāt*
   - [[Wafd Banī Tamīm]] (9 AH) — *The Oratorical Contest & Sūrat al-Ḥujurāt*

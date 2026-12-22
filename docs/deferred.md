@@ -627,3 +627,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.257.07 — «آخر آية النصر», apparently «آخرية النصر»; reading taken: al-Naṣr's being last is that it came down complete
 - 2026-12-22 · ledger · S6.257.08 — the syntax of «ولفظ حديث ابن عمر، وعند الطبراني» is unclear; reading taken: as printed, the wording attributed to both
 - 2026-12-22 · ledger · S6.259.01 — the print has «تحمله»; reading taken: «تجمله», adorning himself
+- 2026-12-22 · rewrite · S6.260.02 — the start of the delegations is disputed (one view: end of 8 AH) while 9 AH is called the Year of Delegations; reading taken: tag 9-ah kept for the named year, the dispute reported, 10-ah removed

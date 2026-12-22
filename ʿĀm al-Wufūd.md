@@ -12,100 +12,61 @@ tags:
   - delegations
   - wufud
   - 9-ah
-  - 10-ah
   - unverified
-date_hijri: Year nine and ten AH (630–632 CE)
-location: "Medina (al-Masjid al-Nabawī, Dār al-Ḍiyāfah, and the encampments around the City)"
-commanders_muslim:
-  - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
-  - "[[Abū Bakr al-Ṣiddīq]] ﵁"
-  - "[[ʿUmar b. al-Khaṭṭāb]] ﵁"
-commanders_enemy:
-  - Chieftains and ecclesiastical embassies of the Arab tribes across the Peninsula
-forces_muslim: The Muslim community welcoming delegations in Medina (*Subul al-Hudā*, 6:259)
-forces_enemy: Envoys, tribal delegates, and ecclesiastical leaders from every corner of Arabia
-casualties_muslim: None
-casualties_enemy: None
-outcome: Mass entry of the Arabian tribes into Islam; fulfillment of Sūrat al-Naṣr («وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا»); political and religious unification of the Arabian Peninsula under the banner of Tawḥīd
-primary_source: "*Subul al-Hudā*, 6:254–260; *al-Iṣābah*, 1:605"
+date_hijri: "9 AH; it is also said that the delegations began at the end of 8 AH"
+date_gregorian: "630–631 CE"
+outcome: "The Arabs entered the religion of Allāh in companies"
+quranic_references: "[[Sūrat al-Naṣr]]; al-Ḥadīd 57:10"
+primary_source: "*Subul al-Hudā*, 6:254–260"
 ---
 
-# ʿĀm al-Wufūd (عام الوفود — سنة الوفود)
-*The Year of Delegations — The Universal Influx of the Arabian Tribes into Islam and the Fulfillment of Sūrat al-Naṣr*
+# ʿĀm al-Wufūd (عام الوفود)
 
-> [!NOTE] Scholarly Provenance & Primary Source
-> This master entry is derived strictly from *Subul al-Hudā*, Volume 6, *Jimāʿ Abwāb Baʿḍ al-Wufūd ilayhi ﷺ wa-bāraka ʿalayhi* (pp. 254–260), incorporating the transmissions of [[Ibn Isḥāq]], [[Ibn Hishām]], [[al-Wāqidī]], and [[Ibn Saʿd]], cross-referenced with *al-Iṣābah*, 1:605.
+*The Year of Delegations, when the Arabs came to the Prophet ﷺ from every direction*
 
----
+ʿĀm al-Wufūd, the Year of Delegations, is the name given to the year 9 AH, when delegations of the Arabs made their way to [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ from every direction. This followed the [[Fatḥ Makkah|conquest of Makkah]], the expedition of [[Ghazwat Tabūk|Tabūk]], and the acceptance of Islam and pledge of allegiance by [[Banū Thaqīf|Thaqīf]].[^s6.254] A *wafd* (delegation) is a body of people who come to a country, or a group chosen from a people to meet great men.[^s6.259]
 
-## 1. Definition & Strategic Context
+## Background
 
-Following the Conquest of Makkah (**[[Fatḥ Makkah]]**), the decisive defeat of Hawāzin and Thaqīf at Ḥunayn (**[[Ghazwat Ḥunayn]]**), and the deterrence of the Byzantine Empire at Tabūk (**[[Ghazwat Tabūk]]**), tribal Arabia witnessed a seismic political and spiritual realignment (*Subul al-Hudā*, 6:254). 
+The Arabs had been waiting, before deciding on Islam, to see how matters would turn out between the Messenger of Allāh ﷺ and [[Quraysh]]. Quraysh were the leaders and guides of the people, the people of the House and the Sanctuary, descendants of [[Ismāʿīl]] ﵇ and leaders of the Arabs, and it was they who had taken up war and opposition against him. When [[Makkah al-Mukarramah|Makkah]] was conquered and Quraysh submitted, the Arabs knew that they had no power to fight him or be his enemies, and they entered the religion of Allāh in companies.[^s6.254]
 
-The pre-Islamic Arabs had historically hesitated to embrace Islam, watching intently to see how the conflict between the Messenger of Allāh ﷺ and his own people, **[[Quraysh]]**, would culminate (*Subul al-Hudā*, 6:254). Quraysh were regarded as the religious leaders and custodians of the Sanctuary (*imām al-nās wa-hādīhim wa-ahl Bayt Allāh al-Ḥarām*); thus, when Makkah surrendered and Quraysh submitted to Islam, all of Arabia recognized that resistance was futile and that divine truth had prevailed (*Subul al-Hudā*, 6:254).
+ʿAmr b. Salamah ﵁ related that the Arabs had delayed their Islam until the Conquest, saying: "Leave him and his people; if he prevails over them, he is a truthful prophet." When the Conquest took place, every people hastened to accept Islam, and his father went ahead of his people in doing so.[^s6.254] Within less than two years the Arabian Peninsula was firmly in faith, and all the tribes of the Arabs were professing Islam.[^s6.257]
 
-As Abū ʿUbaydah and Ibn Hishām relate, the year nine AH was universally designated as **ʿĀm al-Wufūd** (*The Year of Delegations*) (*Subul al-Hudā*, 6:254, 260). Tribal deputations arrived in Medina from every quarter of the Arabian Peninsula—from Najd, the Yemen, Hadramawt, Bahrain, Oman, and the Syrian frontiers—to pledge allegiance to the Messenger of Allāh ﷺ and accept Islam (*Subul al-Hudā*, 6:254).
+## Receiving the delegations
 
----
+When a delegation came to him, the Messenger of Allāh ﷺ would put on his best clothes and order his Companions to do the same. Jundub b. Makīth ﵁ saw him when the delegation of [[Wafd Kindah|Kindah]] came: he was wearing a Yemeni *ḥullah*, and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ wore the like.[^s6.259] The garment in which he used to go out to the delegations was a Ḥaḍramī one, four cubits long and two cubits and a span wide. It later remained with the caliphs; when it had worn thin they folded it in another garment, and they wore it on al-Aḍḥā and al-Fiṭr.[^s6.259] He also gave the delegations gifts.[^s6.259]
 
-## 2. Qurʾānic Manifestation: Sūrat al-Naṣr
+## Sūrat al-Naṣr
 
-The phenomenon of ʿĀm al-Wufūd is the direct historical fulfillment of the divine prophecy revealed in **Sūrat al-Naṣr** (110:1–3):
+[[Sūrat al-Naṣr]] speaks of the victory of Allāh, the conquest, and the people entering the religion of Allāh in companies.[^s6.254] Burhān al-Dīn al-Biqāʿī explained it as announcing the completion of the religion, which entailed the nearness of the Prophet's ﷺ death; its name *al-Tawdīʿ* (the Farewell) points to the same. In his exegesis the "people" are the Arabs, and "in companies" means tribes and dense groups, people after people.[^s6.254][^s6.255] The command to glorify, praise and seek forgiveness was, in his reading, a call to gratitude and humility, such as the Prophet ﷺ showed on entering Makkah with his head bowed so low that it almost touched the middle of his saddle.[^s6.255][^s6.256]
 
-> «إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ * وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا * فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ إِنَّهُ كَانَ تَوَّابًا»
-> *"When the victory of Allāh has come and the Conquest, and you see the people entering into the religion of Allāh in multitudes, then exalt with praise of your Lord and ask forgiveness of Him; indeed, He is ever Accepting of repentance."* (*Subul al-Hudā*, 6:254).
+## Accounts of the delegations
 
-As recorded in *Subul al-Hudā*, the early scholars understood this sūrah as both a celebration of the universal victory of Tawḥīd and a subtle divine premonition that the Prophet's earthly mission was nearing its sublime completion (*Subul al-Hudā*, 6:254–256).
+[[Ibn Saʿd]] devoted a chapter of *al-Ṭabaqāt* to the delegations, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged the most comprehensive account of them and all but complete, though it lacks the story of Nāfiʿ b. Zayd al-Ḥimyarī. Al-Ṣāliḥī added many delegations to those of Ibn Saʿd and arranged them alphabetically. Ibn Saʿd's teacher [[al-Wāqidī]] also wrote a *Kitāb al-Wufūd*, with useful material that Ibn Saʿd did not touch on.[^s6.259]
 
----
+## Disputes
 
-## 3. Protocol of Welcoming Delegations in Medina
+### When the delegations came
 
-The Messenger of Allāh ﷺ instituted an elevated protocol of diplomatic hospitality for receiving tribal embassies (*Subul al-Hudā*, 6:259):
-1. **Dressing with Dignity**: Jundub b. Makīth ﵁ reported:
-   > «كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ إِذَا قَدِمَ عَلَيْهِ الْوَفْدُ لَبِسَ أَحْسَنَ ثِيَابِهِ وَأَمَرَ أَصْحَابَهُ بِذَٰلِكَ، فَرَأَيْتُهُ وَقَدْ قَدِمَ عَلَيْهِ وَفْدُ كِنْدَةَ وَعَلَيْهِ حُلَّةٌ يَمَانِيَّةٌ، وَعَلَى أَبِي بَكْرٍ وَعُمَرَ مِثْلُهُ»
-   > *"Whenever a delegation arrived before the Messenger of Allāh ﷺ, he would don his finest garments and instruct his Companions to do likewise. I saw him when the delegation of Kindah arrived: he was wearing a Yemeni mantle (ḥullah Yamāniyyah), and Abū Bakr and ʿUmar were attired similarly!"* (*Subul al-Hudā*, 6:259).
-2. **Hospitality & Lodging**: The delegations were lodged either at designated guest estates in Medina (such as the residence of Ramlah bint al-Ḥārith al-Najjāriyyah) or in tents pitched directly within the courtyard of **[[al-Masjid al-Nabawī]]** so they could observe the congregation praying behind the Prophet ﷺ and witness the nobility of the Islamic fraternity (*Subul al-Hudā*, 6:259).
-3. **Instruction and Diplomatic Gifts (*al-Ijāzah*)**: The Prophet ﷺ appointed learned Companions—such as **[[Ubayy b. Kaʿb]]** ﵁, **[[Zayd b. Thābit]]** ﵁, and **[[Muʿādh b. Jabal]]** ﵁—to teach each delegation the recitation of the Qurʾān, the pillars of the faith, and ritual purification (*Subul al-Hudā*, 6:259). Upon departure, the Prophet ﷺ personally bestowed generous monetary stipends and fine robes (*jawāʾiz*) upon every envoy according to their rank (*Subul al-Hudā*, 6:259).
+There is disagreement on when the delegations began to come. It is said that they began after the Prophet's ﷺ return from al-Jiʿrānah at the end of 8 AH; [[Ibn Isḥāq]] placed them after Tabūk; and [[Ibn Hishām]] stated that 9 AH was called the Year of Delegations,[^s6.260] having it from [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]].[^s6.254]
 
----
+A number of people also came in delegation before 9 AH.[^s6.259] A distinction is to be drawn between those who came before the Conquest, whose coming counts as a *hijrah*, and those who came after it. The Qurʾān gives the higher degree to those who spent and fought before the conquest, while promising the best reward to both (al-Ḥadīd 57:10).[^s6.259][^s6.260]
 
-## 4. The Major Delegations Recorded in *Subul al-Hudā*
+### The revelation of Sūrat al-Naṣr
 
-Imām al-Ṣāliḥī enumerates and analyzes more than seventy distinct tribal delegations in Volume 6 (*Subul al-Hudā*, 6:254–440). Among the paramount delegations were:
+In [[al-Ṣāliḥī]]'s judgement the sūrah is Madinan without disagreement, "Madinan" meaning what came down after the *hijrah*, even if in Makkah.[^s6.257] According to a report narrated by al-Bazzār, Abū Yaʿlā and al-Bayhaqī, it came down in the middle of the days of al-Tashrīq; the Prophet ﷺ understood that it was the farewell, had his she-camel al-Qaṣwāʾ saddled and delivered his well-known sermon.[^s6.257] Al-Biqāʿī likewise places its revelation in the days of al-Tashrīq of the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s6.254] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged weak the statement transmitted in *al-Kashshāf* that it came down then. Supposing it sound, he explained the future sense of the opening "when" (*idhā*) by the fact that the people's coming in companies was not yet complete at the conquest.[^s6.257] Al-Ṭībī answered the same question in two ways, that *idhā* may mean *idh* ("when" of the past) and that the speech of Allāh is eternal; Ibn Ḥajar found both answers open to objection.[^s6.257]
 
-1. **[[Wafd Thaqīf]] (Delegation of Thaqīf)** (*Subul al-Hudā*, 6:296–302):
-   Following the martyrdom of ʿUrwah b. Masʿūd al-Thaqafī ﵁, the lords of al-Ṭāʾif sent a delegation led by ʿAbd Yālīl b. ʿAmr. They requested exemptions from prayer, zakāt, and jihad, and asked to keep their idol **[[al-Lāt]]** for three years. The Prophet ﷺ categorically rejected every compromise of creed, declaring: «لَا خَيْرَ فِي دِينٍ لَا رُكُوعَ فِيهِ» (*"There is no good in a religion that has no bowing in prayer!"*). They surrendered unconditionally to Islam, and the Prophet dispatched **[[Abū Sufyān b. Ḥarb]]** ﵁ and **[[al-Mughīrah b. Shuʿbah]]** ﵁ to demolish al-Lāt.
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that it was the last sūrah to come down, while [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the last was al-Māʾidah and al-Fatḥ. By "al-Fatḥ" Ibn ʿUmar has been understood to mean Sūrat al-Naṣr. Ibn Ḥajar reconciled the two reports: al-Naṣr was the last in that it came down complete, unlike Barāʾah. A wording in al-Ṭabarānī calls al-Naṣr the last sūrah of the Qurʾān to come down as a whole.[^s6.257]
 
-2. **[[Wafd Banī Tamīm]] (Delegation of Banū Tamīm)** (*Subul al-Hudā*, 6:287–294):
-   A proud bedouin delegation comprising seventy to eighty chieftains, including al-Aqraʿ b. Ḥābis and ʿUṭārid b. Ḥājib. They called out brazenly from behind the Prophet's private chambers: «يَا مُحَمَّدُ اخْرُجْ إِلَيْنَا!» (*"O Muḥammad, come out to us!"*), occasioning the revelation of **Sūrat al-Ḥujurāt** (49:4–5). They challenged the Muslims to an oratorical and poetic contest; **[[Thābit b. Qays]]** ﵁ delivered the response on behalf of the Prophet's orators, and **[[Ḥassān b. Thābit]]** ﵁ recited his immortal poetry, completely eclipsing the bedouin bards and prompting the entire delegation to embrace Islam.
-
-3. **[[Wafd Najrān]] (The Christian Delegation of Najrān)** (*Subul al-Hudā*, 6:415–422):
-   Sixty prominent Christian scholars and dignitaries from southern Arabia, led by the *Sayyid* (al-Ayham), the *ʿĀqib* (ʿAbd al-Masīḥ), and the Bishop *Abū Ḥārithah b. ʿAlqamah*. They engaged the Prophet ﷺ in deep theological disputations regarding ʿĪsā b. Maryam ﵊, occasioning the revelation of the opening sections of **Sūrat Āl ʿImrān** and the verse of mutual imprecation (**Āyat al-Mubāhalah**, 3:61). Recognizing the Prophet's truthfulness, they declined the imprecation, concluded a peace treaty (*Ṣulḥ Najrān*), and requested an honest trustee; the Prophet dispatched **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁, naming him «أَمِينُ هَٰذِهِ الْأُمَّةِ» (*"The Trustworthy of this Ummah"*).
-
-4. **[[Wafd Banī Ḥanīfah]] (Delegation of Banū Ḥanīfah & Musaylimah)** (*Subul al-Hudā*, 6:326–328):
-   Arrived from al-Yamāmah; among them was the pretender **Musaylimah al-Kadhdhāb** ☠, who insolently demanded a share in the Prophet's authority. The Prophet ﷺ confronted him holding a dry palm-stalk (*jarīdah*) and declared that he would not grant him even that dry twig, foretelling his ruin.
-
-5. **[[Wafd Ṭayyiʾ]] (Delegation of Ṭayyiʾ & Zayd al-Khayl)** (*Subul al-Hudā*, 6:334–337):
-   Led by the famed knight Zayd al-Khayl ﵁. The Prophet ﷺ admired his noble character and remarked: «مَا ذُكِرَ لِي رَجُلٌ مِنَ الْعَرَبِ فَرَأَيْتُهُ إِلَّا رَأَيْتُهُ دُونَ مَا ذُكِرَ لِي، إِلَّا زَيْدَ الْخَيْلِ!» (*"No Arab was ever described to me and then I saw him, except that I found him less than described—save for Zayd al-Khayl!"*), renaming him **Zayd al-Khayr** (*Zayd of Goodness*).
-
-6. **[[Wafd al-Ashʿariyyīn wa-Ahl al-Yaman]] (Delegation of the Ashʿarīs & Folk of Yemen)** (*Subul al-Hudā*, 6:273–274):
-   The arrivals from the southern lands whose hearts were soft and faith deep, about whom the Prophet ﷺ proclaimed: «أَتَاكُمْ أَهْلُ الْيَمَنِ، هُمْ أَرَقُّ أَفْئِدَةً وَأَلْيَنُ قُلُوبًا، الْإِيمَانُ يَمَانٍ وَالْحِكْمَةُ يَمَانِيَّةٌ!» (*"The people of Yemen have come to you; they have the gentlest hearts and softest souls; faith is Yemeni, and wisdom is Yemeni!"*).
-
----
-
-## 5. Enduring Strategic Legacy
-
-The Year of Delegations completed the internal consolidation of Islam:
-- It dismantled the fractured tribalism of the Jāhiliyyah, forging a single united *Ummah* under one divine Law (*Sharīʿah*) (*Subul al-Hudā*, 6:254).
-- It established judicial, administrative, and taxation networks (*ʿummāl al-zakāh*) across the entirety of Arabia, dispatching teachers, judges, and governors (such as **[[Muʿādh b. Jabal]]** and **[[Abū Mūsā al-Ashʿarī]]** to Yemen) (*Subul al-Hudā*, 6:259).
-- It prepared the spiritual and geopolitical launchpad for the Farewell Pilgrimage (**[[Ḥajjat al-Wadāʿ]]**) and the international expansion of Islam beyond the borders of Arabia (*Subul al-Hudā*, 6:254).
-
----
+As for the "conquest" it mentions, [[Ibn Kathīr]] held that it is the conquest of Makkah, on one view only. Al-Ṣāliḥī noted that more than one scholar has reported a disagreement over whether it means the conquest of Makkah or of the lands generally.[^s6.257]
 
 ## References
 
-1. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 6:254–260.
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 1:605.
-3. Ibn Hishām, *al-Sīrah al-Nabawiyyah*, 2:559–600.
-4. Ibn Saʿd, *al-Ṭabaqāt al-Kubrā*, 1:291–359.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 6:254–260.
+
+[^s6.254]: *Subul al-Hudā*, 6:254, from Ibn Isḥāq, Ibn Hishām, al-Bukhārī (the report of ʿAmr b. Salamah) and al-Biqāʿī.
+[^s6.255]: *Subul al-Hudā*, 6:255, from al-Biqāʿī.
+[^s6.256]: *Subul al-Hudā*, 6:256, from al-Biqāʿī.
+[^s6.257]: *Subul al-Hudā*, 6:257.
+[^s6.259]: *Subul al-Hudā*, 6:259; the report of Jundub from al-Wāqidī, Abū Nuʿaym and Abū al-Ḥasan b. al-Ḍaḥḥāk, that of the garment from ʿUrwah b. al-Zubayr, in Ibn Saʿd; the distinction between those who came before and after the Conquest from *al-Bidāyah*.
+[^s6.260]: *Subul al-Hudā*, 6:260.
