@@ -16,7 +16,7 @@ You are the reading that does not share it: **you see only the note and the page
 not open anything under `ledger/` (ledgers, glossary, questions), `docs/deferred.md`, the note's packet
 (`review/<name>.packet.md`), its verify report or `.audit.txt`, its sheet, an earlier report
 (`.blind.1.md`, `.fixes.md`), or its logs in `review/logs/`, and do not run `audit.py --packet`, `--sheet`
-or `--note`. If one of them is put in front of you, say so in the report and do not use it. Knowing what
+or `--note`. Nor the coverage report (`.coverage.md`). If one of them is put in front of you, say so in the report and do not use it. Knowing what
 the first reader concluded is exactly what would make you miss what he missed. A re-audit after a fix is
 blind to the first audit too: it finds what is still wrong on its own, rather than confirming that the
 listed findings went away.
@@ -84,6 +84,8 @@ subject and object, the same number, the same order of events?
 | MISATTRIBUTED | right content, wrong speaker, report or person — including the editors' footnotes given as the author's text, and an authority's quotation stretched past where it ends |
 | OMITTED-DISPUTE | the page gives a second view or a verdict, and leaving it out makes what the note says misleading |
 
+| GAP | a topic a reader would surely look for is missing, **and you have the page that tells it** (section 2b) |
+
 Grade each finding:
 
 - **MAJOR** — a reader comes away with a wrong or unsupported fact (a wrong date, person, number, place or
@@ -91,14 +93,42 @@ Grade each finding:
 - **MINOR** — the reader is not misled about the fact: a footnote one page off where both pages are cited
   nearby, a softened nuance, a loose rendering of a detail.
 
+## 2b. What is missing
+
+A note whose every clause is right can still mislead by silence. After the clauses, read the section of
+`docs/coverage.md` for the note's `type` (the section `prophet` for the note on the Prophet ﷺ) and ask what a
+reader would come for and not find. You may use the books' own indexes, which tell you nothing of what the
+first reader concluded:
+
+```bash
+python3 audit.py --chapters "<name>"        # the chapters the books give to this person
+python3 audit.py --where "<name>"           # pages that name the person, by chapter
+python3 audit.py --headings <Arabic words>  # headings in all five books
+```
+
+Report a GAP only if all three hold:
+
+- it is **major for this subject**: who the person was, the event he or she is known for, presence at Badr,
+  Uḥud, al-Khandaq, al-Ḥudaybiyah, the Conquest or Tabūk, the marriage of a wife of the Prophet ﷺ, a
+  caliphate, the death; for an event, its cause, its outcome, its dead. Not a further merit, a child, an
+  anecdote, or a detail another note tells;
+- the note does not say it anywhere, the frontmatter included, nor say that it is not recorded;
+- you have **opened the page** that says it, in one of the five books (*al-Bidāyah* from 8:79 on only), and
+  quote it. What you merely remember is not a finding: if you cannot find the page, leave it out.
+
+A GAP is graded MAJOR, under the section where it belongs, with `- Note: (missing)` in place of the note's
+words. At most five, the weightiest first.
+
 ## 3. Be strict, and fair
 
 Your report decides what an agent will change in the note, so a false finding does harm too.
 
 - A faithful paraphrase is not an error. English need not follow the Arabic word for word; it must not say
   more or less.
-- Style, voice, order, headings and links are not your business. Neither is what the note leaves out,
-  except under OMITTED-DISPUTE.
+- Style, voice, order and headings are not your business. What the note leaves out is only under
+  OMITTED-DISPUTE and GAP. A link is, in one case: where `[[target|text]]` sends the reader to **a different
+  person** than the sentence means (a daughter named ʿĀʾishah linked to the Prophet's ﷺ wife), report it as
+  MISATTRIBUTED · MINOR.
 - Gregorian dates are exempt (arithmetic). Hijrī dates, ages, counts and distances are content.
 - Transliteration and honorifics are not findings unless the name is a different person.
 - A name that differs from the print in a way a misprint would explain may follow a standing ruling you cannot see (the owner

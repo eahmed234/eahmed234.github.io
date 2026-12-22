@@ -32,6 +32,13 @@ Read what the page says, then decide:
   ("it is said", both sides of the *khilāf*); correct the word, number or direction; cut the clause if
   no page supports it. Do not rewrite around it, and do not improve what the finding did not touch —
   every extra change is one the auditor never checked.
+- **Applied, for a GAP** — the one finding that adds text. Read the page named, whole. Ledger the passage
+  first (entries in the note's own ledger for that book, or a new `ledger/<book> <vol>.<page> <name>.md` with
+  `- feeds: <name>`), then add one to three sentences where they belong, footnoted, saying only what the
+  entries say. For a person or event not already linked in the note write the plain name, without `[[…]]`:
+  the script links it afterwards. Reject a GAP the note already covers, or whose page does not say it.
+- **Applied, for a link to the wrong person** — unlink it (`[[target|text]]` → `text`) and add the phrase to
+  `"skip"` under this note in `link_names.json`, or the link tool puts it back.
 - **Rejected** — the page does not bear it out, or the note's wording is a faithful paraphrase, or a
   standing ruling settles it the other way: a name or phrase in `ledger/GLOSSARY.md` (e.g. the place
   printed «الخزاز» at *Subul* 6:15 is al-Kharrār) or a ruled question in `ledger/QUESTIONS.md`
@@ -50,7 +57,7 @@ Read what the page says, then decide:
 month-count arithmetic; a rival date the page itself rejects as an error, weak or not the sound view does
 not block it), and remove an alias that is a substantively different name no cited page gives.
 **Never change:** the `unverified` / `verified` tags, any other tag, note titles and file names, wikilink
-targets (`[[target|…]]`); never add an alias or a year tag where there was none. These move the note in
+targets (`[[target|…]]`; unlinking a namesake is allowed, above); never add an alias or a year tag where there was none. These move the note in
 the hub, the site's search and the link graph, which a sentence-level fix cannot see, and the script stops
 if you touch them. If the note is tagged `verified`, apply what you would apply and list each change under
 **For the owner** so he can re-check it.
@@ -62,7 +69,7 @@ look in the note's ledgers (the packet shows them) for the entry behind the sent
 the same wrong thing, correct the English, and the kind or tier in the heading if that was the error
 (`plain` → `qīla`, `matn` → `taḥqīq`). **Never change the Arabic snippet or the entry id**: the snippets
 are checked verbatim against the pages, and the ids are what notes and `ledger/QUESTIONS.md` refer to. If
-the ledger has no entry for the corrected statement, do not add one: log it in `docs/deferred.md` as above
+the ledger has no entry for the corrected statement (a GAP apart), do not add one: log it in `docs/deferred.md` as above
 ("ledger has no entry for …").
 
 ## 3. Look for the same error elsewhere

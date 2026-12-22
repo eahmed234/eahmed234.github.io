@@ -69,8 +69,38 @@ may be in it that the page does not say.
   `ledger/K <first number> <note>.md` (or `M …`; both books' entries may share it), header with
   `- feeds: <note>`, ids `K4196.01`, `M1802.01`. Do not re-read the chapter or edit its ledgers. Write
   `review/<note>.sahihayn.md`: one line per number — `K 4196 — ledgered` or `K 2 — not about this
-  subject` (or `not found`). These entries are what lets the note lead with the Ṣaḥīḥayn, as `CLAUDE.md`
+  subject` (or `not found`); if the file exists, add to it. For a person the numbers include every report of
+  their own chapter in either book (manāqib, faḍāʾil, islām): those are about this subject. These entries are what lets the note lead with the Ṣaḥīḥayn, as `CLAUDE.md`
   requires.
+
+- **CHAPTERS PASS** (the prompt says so; for a person's note, after the *al-Iṣābah* entry is ledgered). The
+  prompt lists the chapters of *Subul al-Hudā* about this person that no ledger has read. Ledger each in a
+  file of its own, named `S <vol>.<first page> <note>.md` — the note's name exactly, because the packet knows
+  a person's own chapters by it — with `- feeds: <note>`. Every sentence gets an entry, a report's grading or
+  its *takhrīj* included («رواه الطبراني بسند ضعيف»); chains and long poetry may be skipped. A section that is
+  about someone else gets one entry saying so.
+- **COVERAGE PASS** (the prompt says so; it runs last, before the rewrite). Go through the topics the packet
+  lists under "What a reader expects of this note" and find, for each, what the books say:
+  1. Look first in what is already ledgered: the own ledgers and the entries of other ledgers in the packet.
+  2. For a topic with nothing there, look for the passage. These are free:
+     ```bash
+     python3 audit.py --where "<note>"          # pages of Subul and al-Bidāyah (8:79 on) that name the person
+     python3 audit.py --headings مقتل عمر        # chapter headings of all five books, by Arabic words
+     python3 audit.py --find-report اتق دعوة المظلوم   # a report in al-Bukhārī or Muslim, by its words
+     ```
+     Then print the pages that look right (`--page … --out review/src.txt`) and read them whole. What you
+     remember of the person's life may tell you where to look; it is never itself an entry.
+  3. Ledger **only the passages about this person**, in `ledger/<book> <vol>.<first page> <note>.md` — one file
+     per book is enough, the ids carry the pages. The event's own chapter is ledgered in full another day.
+     Keep it small: the campaigns need one or two entries each, not the battle; what followed the Prophet's ﷺ
+     death needs an outline (office and its dates, the two or three things he did, the death in full).
+     Prefer the Ṣaḥīḥayn, then *Subul*, then *al-Iṣābah*; *al-Bidāyah* only from 8:79 on and only where the
+     others are silent.
+  4. Write `review/<note>.coverage.md`, one line per topic and one per campaign:
+     `<topic> — have: <entry ids>` · `<topic> — ledgered: <entry ids>` · `<topic> — silent: looked at <where>` ·
+     `<topic> — does not apply`. "Silent" means pages were opened or searched, and says which.
+  For the Prophet ﷺ the topics are the stages of his life: the event ledgers and the leads of the finished
+  notes in the packet are "have"; ledger a short passage only for a stage none of them covers.
 
 ## 2. Read and record
 

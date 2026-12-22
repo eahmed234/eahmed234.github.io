@@ -1430,6 +1430,13 @@ def infobox_fields(ntype):
     return "\n".join(f"- {' / '.join(keys)} → {label}" for keys, label in rows) or f"(no infobox fields for type {ntype!r})"
 
 
+def names_bare(etext, bare):
+    """Whether a ledger entry names the person by a short name (chapters.bare_names)."""
+    import chapters
+    ar = chapters.fold(" ".join(l for l in etext.split("\n") if l.startswith(">")))
+    return any(rx.search(ar if arabic else etext) for arabic, rx in bare)
+
+
 _DISPUTE_KINDS = ("khilāf", "verdict")
 # «الأول:», «الثاني:» … start a new numbered remark (tanbīh), so one disagreement never runs past one.
 _TANBIH_OPEN = re.compile(r"^>\s*ال(?:[أا]ول|ثاني|ثانى|ثالث|رابع|خامس|سادس|سابع|ثامن|تاسع|عاشر|حادي|حادى)(?:\s+عشر)?\s*:", re.M)
@@ -1440,7 +1447,7 @@ def _entry_kind(etext):
     return m.group(6) if m else None
 
 
-def ledger_mentions(ledgers, keys):
+def ledger_mentions(ledgers, keys, bare=()):
     """Entries in these ledgers that name the note, as (ledger, entry, named), in ledger order.
     When a named entry is part of a disagreement, the disputed entries right next to it come too (named False),
     even though they do not name the note, so a rewrite does not see only one side."""
@@ -1449,7 +1456,8 @@ def ledger_mentions(ledgers, keys):
         take = {}
         for i, (eid, etext) in enumerate(entries):
             low, let = etext.lower(), _letters(etext)
-            if not any((k in let) if re.match(r"[\u0621-\u064A]", k) else (k in low) for k in keys):
+            if not (any((k in let) if re.match(r"[\u0621-\u064A]", k) else (k in low) for k in keys)
+                    or (bare and names_bare(etext, bare))):
                 continue
             take[i] = True
             if _entry_kind(etext) not in _DISPUTE_KINDS:
@@ -1545,6 +1553,17 @@ def note_parts(raw, own):
     return defs, secs, groups
 
 
+def is_own_ledger(name, ntype, ledger, primary):
+    """Whether a ledger is the note's own source. A person's are the al-Iṣābah entry and the chapters about
+    them (a ledger file named for the note); chapters they only appear in are "mentions"."""
+    lname, _, _, cover, feeds = ledger
+    if ntype == "person":
+        return (lname.removesuffix(".md").split(" ", 2)[-1] == name
+                or any(cover.get(k, set()) & pp for k, pp in primary.items() if k[0] == "I")
+                or (name in feeds and all(k[0] == "I" for k in cover)))
+    return name in feeds or any(cover.get(k, set()) & pp for k, pp in primary.items() if k[0] == "S")
+
+
 def own_ledgers(name, notes):
     """The ledgers that are this note's own, by the same rule as the packet."""
     note = notes[name]
@@ -1556,15 +1575,115 @@ def own_ledgers(name, notes):
                 primary[(c.book, v)].update(range(a, b + 1))
     own = []
     for L in read_ledgers():
-        lname, head, entries, cover, feeds = L
-        if ntype == "person":
-            is_own = any(cover.get(k, set()) & pp for k, pp in primary.items() if k[0] == "I") or (
-                name in feeds and all(k[0] == "I" for k in cover))
-        else:
-            is_own = name in feeds or any(cover.get(k, set()) & pp for k, pp in primary.items() if k[0] == "S")
-        if is_own:
+        if is_own_ledger(name, ntype, L, primary):
             own.append(L)
     return own
+
+
+def person_chapters(name, notes):
+    """The chapters of Subul al-Hudā and the Ṣaḥīḥayn about this person (chapters.py); [] for other notes, and
+    for the Prophet ﷺ, whose life is the whole of Subul and of the event notes."""
+    import chapters
+    fm = notes[name]["fm"]
+    if fm.get("type") != "person" or "prophet" in [str(t) for t in (fm.get("tags") or [])]:
+        return []
+    src = {b: os.path.join(SOURCES_DIR, SOURCES[b]["file"]) for b in "SKM"}
+    return chapters.find(name, fm.get("arabic", ""), src, PAGE_RE, HADITH_START, _file_order)
+
+
+def print_where(name, notes, corpora):
+    """The pages of Subul al-Hudā, and of al-Bidāyah from 8:79 on, that name a person, by chapter heading."""
+    import chapters
+    fm = notes[name]["fm"]
+    full, _ = chapters.name_keys(fm.get("arabic", ""), chapters.settings(name)[0])
+    bare = [rx for arabic, rx in chapters.bare_names(name) if arabic]
+    full_rx = re.compile("|".join(r"(?<![\u0621-\u064a])[وفبل]?" + re.escape(k) + r"(?![\u0621-\u064a])" for k in full) or r"(?!)")
+    cover = defaultdict(set)
+    for L in read_ledgers():
+        for k, pp in L[3].items():
+            cover[k] |= pp
+    total = 0
+    for b in "SB":
+        starts = chapters.heading_pages(corpora[b].path, corpora[b].pages)
+        hits = {}
+        for key in sorted(corpora[b].pages, key=lambda k: tuple(map(int, k.split(":")))):
+            v, p = map(int, key.split(":"))
+            # Only where a life is told: Subul's narrative (2–6), its chapters on persons and the last illness
+            # (11–12); al-Bidāyah to the year 60 or so. Not the Prophet's ﷺ traits, rulings and miracles.
+            if (b == "S" and v not in (2, 3, 4, 5, 6, 11, 12)) or (b == "B" and not (BIDAYAH_FROM <= (v, p) and v <= 11)):
+                continue
+            text = chapters.fold((corpora[b].raw(v, p) or ("", ""))[0])
+            n = len(full_rx.findall(text)) + sum(len(rx.findall(text)) for rx in bare)
+            if n:
+                hits.setdefault(chapters.heading_at(starts, v, p), []).append((v, p, n))
+        # A chapter whose pages are all ledgered reaches the packet through its ledger.
+        hits = {h: pp for h, pp in hits.items() if any(p not in cover.get((b, v), ()) for v, p, _ in pp)}
+        rows = sorted(hits.items(), key=lambda kv: -sum(n for _, _, n in kv[1]))
+        top = 90 if b == "S" else 25
+        keep = {h for h, _ in rows[:top]}
+        print(f"═══ {BOOK_LABEL[b]}: {len(rows)} chapters name this person on pages not ledgered"
+              + (f", the {top} with most mentions shown" if len(rows) > top else "") + " (* = page ledgered) ═══")
+        for h, pp in hits.items():
+            if h in keep:
+                print(f"- {h[:110]}: " + ", ".join(f"{v}:{p}" + ("*" if p in cover.get((b, v), ()) else "") for v, p, _ in pp[:14])
+                      + (f" … ({len(pp)} pages)" if len(pp) > 14 else ""))
+        total += len(hits)
+    print(f"CHAPTERS {total}")
+    return 0
+
+
+def print_headings(words, corpora):
+    """Headings of the five books that contain these Arabic words, with the page each stands on."""
+    import chapters
+    want = chapters.fold(" ".join(words))
+    n = 0
+    for b in "KMSIB":
+        for (v, p), h in chapters.heading_pages(corpora[b].path, corpora[b].pages):
+            if want in chapters.fold(h) and not (b == "B" and (v, p) < BIDAYAH_FROM):
+                n += 1
+                if n <= 60:
+                    print(f"{b} {v}:{p} — {h[:130]}")
+    print("no heading has these words" if not n else f"{n} heading(s)" + (", the first 60 shown — add words" if n > 60 else ""))
+    return 0
+
+
+def chapter_owed(found):
+    """The Subul chapters among these that no ledger has read yet: fewer than half their pages hold an entry."""
+    cover = defaultdict(set)
+    for L in read_ledgers():
+        for k, pp in L[3].items():
+            cover[k] |= pp
+    out = []
+    for c in found:
+        if c["book"] == "S":
+            pp = set(range(c["first"], c["last"] + 1))
+            if 2 * len(pp & cover.get(("S", c["vol"]), set())) < len(pp):
+                out.append(c)
+    return out
+
+
+def chapter_lines(found, owed=None):
+    """One line per chapter, its own divisions under it. With `owed`, says which are not ledgered."""
+    if not found:
+        return ["(no chapter of these books is about this person alone)"]
+    rows = []
+    for c in found:
+        where = f"{c['book']} {c['vol']}:{c['first']}" + (f"-{c['last']}" if c["last"] != c["first"] else "")
+        rows.append(f"- {where} — {c['heading']}" + (f" — nos. {', '.join(map(str, c['numbers']))}" if c["numbers"] else "")
+                    + (" — NOT YET LEDGERED" if owed and c in owed else ""))
+        rows += [f"    - {h}" for h in c["sections"]]
+    return rows
+
+
+def coverage_checklist(ntype, prophet=False):
+    """What a reader expects of a note of this type: its section of docs/coverage.md, after the general part."""
+    path = os.path.join(VAULT_DIR, "docs", "coverage.md")
+    if not os.path.isfile(path):
+        return "(docs/coverage.md is missing)"
+    parts = re.split(r"(?m)^## ", open(path, encoding="utf-8").read())
+    want = "prophet" if prophet else ntype
+    hit = next((p for p in parts[1:] if p.split("\n", 1)[0].strip() == want), None)
+    return hit.split("\n", 1)[1].strip() if hit else f"(docs/coverage.md has no section for type {want!r})"
 
 
 _HADITH_OTHERS = re.compile(r"مسلم|[أا]حمد|البيهقي|النسا[ئي]ي|الترمذي|[أا]بو داود|ابن ماج[ةه]|الدارمي|الحاكم|الطبراني|ابن حبان|مالك")
@@ -1614,10 +1733,13 @@ def print_sahihayn(name, notes, corpora):
         got = sahihayn_leads(r[1], corpora)
         for b in "KM":
             leads[b] |= got[b]
+    for c in person_chapters(name, notes):      # a Companion's own chapter in either book
+        if c["book"] in "KM":
+            leads[c["book"]].update(c["numbers"])
     miss = {b: sorted(leads[b] - have[b]) for b in "KM"}
     fmt = lambda d: "; ".join(f"{b} " + ", ".join(map(str, sorted(d[b]))) for b in "KM" if d[b]) or "none"
     print(f"own ledgers: {len(own)}; Subul pages: {len(pages)}; the matn names al-Bukhārī, Muslim or the two Shaykhs {named} times")
-    print(f"numbers the editors' notes give: {fmt(leads)}")
+    print(f"numbers the editors' notes and the books' own chapters on the person give: {fmt(leads)}")
     print(f"already ledgered: {fmt(have)}")
     print("MISSING " + (" ".join(f"{b} " + " ".join(map(str, miss[b])) for b in "KM" if miss[b]) or "none"))
     return 0
@@ -1699,12 +1821,7 @@ def write_packet(name, notes, aliases, corpora, part=None, lean=False):
     own, related = [], []
     for L in ledgers:
         lname, head, entries, cover, feeds = L
-        if ntype == "person":       # a person's own ledger is its al-Iṣābah entry; chapters it appears in are "mentions"
-            is_own = any(cover.get(k, set()) & pp for k, pp in primary.items() if k[0] == "I") or (
-                name in feeds and all(k[0] == "I" for k in cover))
-        else:
-            is_own = name in feeds or any(cover.get(k, set()) & pp for k, pp in primary.items() if k[0] == "S")
-        (own if is_own else related).append(L)
+        (own if is_own_ledger(name, ntype, L, primary) else related).append(L)
     covered = defaultdict(set)
     for _, _, _, cover, _ in own:
         for k, pp in cover.items():
@@ -1713,14 +1830,20 @@ def write_packet(name, notes, aliases, corpora, part=None, lean=False):
     keys = {_letters(fm.get("arabic", ""))} | {name.lower()}
     keys |= {str(a).lower() for a in (fm.get("aliases") or []) if len(str(a)) > 5}
     keys.discard("")
-    mentions = ledger_mentions(related, keys)
+    prophet = "prophet" in [str(t) for t in (fm.get("tags") or [])]
+    if ntype == "person":
+        import chapters
+        mentions = ledger_mentions(related, keys, chapters.bare_names(name))
+    else:
+        mentions = ledger_mentions(related, keys)
     named = sum(1 for _, _, n in mentions if n)
 
     sec = []
     S = lambda title, body: sec.append((title, body.rstrip() + "\n"))
 
     lines = [f"- **Note:** `{name}.md` — type `{ntype}`",
-             f"- **Own ledgers:** " + ("; ".join(f"`ledger/{l[0]}`" for l in own) if own else "none — build one (ledger skill) from the pages below"),
+             f"- **Own ledgers:** " + ("; ".join(f"`ledger/{l[0]}`" for l in own) if own else
+                                    "every ledger of *Subul al-Hudā* (listed below)" if prophet else "none — build one (ledger skill) from the pages below"),
              f"- **Other ledgers mentioning it:** {named} entries"
              + (f", plus {len(mentions) - named} neighbouring disputed entries" if len(mentions) > named else "")
              + " (below)",
@@ -1748,10 +1871,29 @@ def write_packet(name, notes, aliases, corpora, part=None, lean=False):
     if lean:
         lines.insert(0, "- **LEDGER CONTINUATION.** Earlier parts of this chapter are already ledgered: only their "
                      "headers and the last entries of the latest part are shown, for the page reached and the ids.")
-    if ntype == "person":
-        lines.append("- **Person note:** only its *al-Iṣābah* entry (and any Ṣaḥīḥayn report cited) is printed below. "
-                     "Other chapters are used only through existing ledgers; list the rest as \"not yet ledgered\".")
+    if prophet:
+        lines.append("- **The note on the Prophet ﷺ:** a summary of his life, written from the ledgers and the finished "
+                     "event notes listed below; it has no *al-Iṣābah* entry and no chapter of its own.")
+    elif ntype == "person":
+        lines.append("- **Person note:** its sources are its *al-Iṣābah* entry AND the chapters listed under “Chapters "
+                     "about this person”; only the entry's pages are printed below. Chapters about something else are "
+                     "used through existing ledgers.")
     S("Summary", "\n".join(lines))
+    S("What a reader expects of this note (`docs/coverage.md`)", coverage_checklist(ntype, prophet))
+    if prophet:
+        S("Ledgers of the Sīrah (open the ones a section needs)", "\n".join(f"- `ledger/{l[0]}`" for l in ledgers if l[0][0] in "SKM"))
+        done = os.path.join(VAULT_DIR, "docs", "queue-done.txt")
+        leads = []
+        for n in (open(done, encoding="utf-8").read().split("\n") if os.path.isfile(done) else []):
+            if n in notes and notes[n]["fm"].get("type") == "event":
+                defs_, secs_ = note_sections(notes[n]["raw"])
+                body_ = re.sub(r"(?s)\A---\n.*?\n---\n", "", notes[n]["raw"]).split("\n## ", 1)[0].strip()
+                foot = [f"[^{k}]: {defs_[k]}" for k in dict.fromkeys(re.findall(r"\[\^([^\]]+)\]", body_)) if k in defs_]
+                leads.append(f"### {n}\n\n" + body_ + "\n\n" + "\n".join(foot))
+        S("Leads of the finished event notes, with their footnotes (audited text)", "\n\n".join(leads))
+    if ntype == "person" and not prophet:
+        found = person_chapters(name, notes)
+        S("Chapters about this person", "\n".join(chapter_lines(found, chapter_owed(found))))
 
     S("The note as it now stands (before a rewrite: unverified leads, not facts)", raw)
 
@@ -1793,17 +1935,31 @@ def write_packet(name, notes, aliases, corpora, part=None, lean=False):
           head + "\n\n" + "\n\n".join(e for _, e in shown))
 
     if mentions:
-        # Show the first 80 entries that name the note, with the other sides that go with them.
-        cut, seen = len(mentions), 0
-        for i, (_, _, n) in enumerate(mentions):
-            seen += n
-            if seen > 80:
-                cut = i
-                break
+        # An even share of each ledger, so that a long early chapter does not crowd out the later ones; what is
+        # not printed is listed by id. The other sides of a dispute go with the entry they belong to.
+        groups = {}
+        for m in mentions:
+            groups.setdefault(m[0], []).append(m)
+        share, left = {}, 120 if ntype == "person" else 80
+        for g in sorted(groups, key=lambda g: sum(n for _, _, n in groups[g])):
+            share[g] = min(sum(n for _, _, n in groups[g]), max(1, left // (len(groups) - len(share))))
+            left -= share[g]
+        shown, unshown = [], []
+        for g, ms in groups.items():
+            seen = 0
+            for m in ms:
+                seen += m[2]
+                (shown if seen <= share[g] else unshown).append(m)
         S("Entries in other ledgers that mention it", "\n\n".join(
             f"*from `ledger/{l}`*" + ("" if n else " — a neighbouring disputed entry (another side, or a verdict on it); it does not name this note")
-            + f"\n{e}" for l, e, n in mentions[:cut])
-          + (f"\n\n({named - 80} more naming it not shown)" if named > 80 else ""))
+            + f"\n{e}" for l, e, n in shown))
+        if unshown:
+            rows = {}
+            for l, e, n in unshown:
+                if n:
+                    rows.setdefault(l, []).append(_LEDGER_ID.match(e.split("\n", 1)[0]).group(0).split(" · ")[0].lstrip("# "))
+            S("More entries that mention it, by id (grep the ledger for the ids you need)",
+              "\n".join(f"- `ledger/{l}`: {', '.join(ids)}" for l, ids in rows.items()))
 
     # source pages not yet in a ledger
     if not own or lean:
@@ -2056,6 +2212,25 @@ def run(args):
         notes_, _ = load_notes()
         return print_sahihayn(resolve_note(notes_, args.sahihayn), notes_,
                               make_corpora(load_or_build_indices(force=args.reindex)))
+    if args.where:
+        notes_, _ = load_notes()
+        return print_where(resolve_note(notes_, args.where), notes_, make_corpora(load_or_build_indices(force=args.reindex)))
+    if args.headings:
+        return print_headings(args.headings, make_corpora(load_or_build_indices(force=args.reindex)))
+    if args.chapters or args.owed:
+        notes_, _ = load_notes()
+        nm = resolve_note(notes_, args.chapters or args.owed)
+        found = person_chapters(nm, notes_)
+        if args.owed:            # for rewrite-queue.sh: one Subul chapter per line, then OWED <n>
+            owed = chapter_owed(found)
+            for c in owed:
+                print(f"S {c['vol']}:{c['first']}-{c['last']}\t{c['heading']}")
+            print(f"OWED {len(owed)}")
+            return 0
+        fm_ = notes_[nm]["fm"]
+        print("\n".join(chapter_lines(found)) + "\n\nWhat a reader expects (docs/coverage.md):\n"
+              + coverage_checklist(fm_.get("type", "?"), "prophet" in [str(t) for t in (fm_.get("tags") or [])]))
+        return 0
     if args.find_report:
         return find_report(args.find_report, make_corpora(load_or_build_indices(force=args.reindex)))
     if args.readability:
@@ -2275,6 +2450,10 @@ if __name__ == "__main__":
     ap.add_argument("--part", metavar="K/N", help="with --packet, the packet for part K of N: its sections, and only the ledger entries on their pages")
     ap.add_argument("--lean", action="store_true", help="with --packet, for continuing a long chapter's ledger: earlier parts as headers only")
     ap.add_argument("--sahihayn", metavar="NAME", help="the Bukhārī and Muslim reports a note's chapter names, against the K/M entries its ledgers hold")
+    ap.add_argument("--chapters", metavar="NAME", help="the chapters Subul al-Hudā and the Ṣaḥīḥayn give to a person, and what a reader expects of the note (docs/coverage.md)")
+    ap.add_argument("--where", metavar="NAME", help="the pages of Subul al-Hudā and (from 8:79) al-Bidāyah that name a person, by chapter")
+    ap.add_argument("--headings", nargs="+", metavar="WORD", help="find a chapter or section heading in the five books by Arabic words")
+    ap.add_argument("--owed", metavar="NAME", help="the Subul chapters about a person that no ledger has read yet (for rewrite-queue.sh)")
     ap.add_argument("--find-report", nargs="+", metavar="WORD", help="find a ḥadīth number in al-Bukhārī or Muslim by a few Arabic words of its text")
     ap.add_argument("--readability", metavar="NAME", help="sentence and paragraph lengths of a note, and whether it needs the restyle pass")
     ap.add_argument("--renumber", metavar="LEDGER", help="renumber a ledger's entry ids (and their mentions in QUESTIONS.md) in one step")

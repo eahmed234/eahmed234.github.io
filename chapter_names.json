@@ -1,0 +1,39 @@
+{
+ "names": {
+  "Saʿd b. Abī Waqqāṣ": ["سعد بن مالك"],
+  "Fāṭimah al-Zahrāʾ": ["فاطمة بنت رسول الله", "فاطمة بنت النبي"]
+ },
+ "headings": {
+  "ʿĀʾishah bint Abī Bakr": ["حديث الإفك", "تزويج النبي عائشة"],
+  "Khadījah bint Khuwaylid": ["تزويج النبي خديجة"],
+  "al-Ḥasan b. ʿAlī": ["ورد مختصا بالحسن", "شباب أهل الجنة", "مناقب الحسن والحسين", "فضائل الحسن والحسين"],
+  "al-Ḥusayn b. ʿAlī": ["مختصا بسيدنا الحسين", "شباب أهل الجنة", "مناقب الحسن والحسين", "فضائل الحسن والحسين"]
+ },
+ "bare": {
+  "Abū Bakr al-Ṣiddīq": ["Abū Bakr", "أبو بكر"],
+  "ʿUmar b. al-Khaṭṭāb": ["ʿUmar", "عمر"],
+  "ʿUthmān b. ʿAffān": ["ʿUthmān", "عثمان"],
+  "ʿAlī b. Abī Ṭālib": ["ʿAlī", "علي"],
+  "Ṭalḥah b. ʿUbaydillāh": ["Ṭalḥah", "طلحة"],
+  "al-Zubayr b. al-ʿAwwām": ["al-Zubayr", "الزبير"],
+  "ʿĀʾishah bint Abī Bakr": ["ʿĀʾishah", "عائشة"],
+  "Khadījah bint Khuwaylid": ["Khadījah", "خديجة"],
+  "Sawdah bint Zamʿah": ["Sawdah", "سودة"],
+  "Ḥafṣah bint ʿUmar": ["Ḥafṣah", "حفصة"],
+  "Umm Salamah": ["Umm Salamah", "أم سلمة"],
+  "Umm Ḥabībah": ["Umm Ḥabībah", "أم حبيبة"],
+  "Juwayriyah bint al-Ḥārith": ["Juwayriyah", "جويرية"],
+  "Maymūnah bint al-Ḥārith": ["Maymūnah", "ميمونة"],
+  "Fāṭimah al-Zahrāʾ": ["Fāṭimah", "فاطمة"],
+  "al-ʿAbbās b. ʿAbd al-Muṭṭalib": ["al-ʿAbbās", "العباس"],
+  "Ḥamzah b. ʿAbd al-Muṭṭalib": ["Ḥamzah", "حمزة"],
+  "al-Ḥusayn b. ʿAlī": ["al-Ḥusayn", "الحسين"],
+  "Bilāl b. Rabāḥ": ["Bilāl", "بلال"],
+  "Abū ʿUbaydah b. al-Jarrāḥ": ["Abū ʿUbaydah", "أبو عبيدة"],
+  "Abū Hurayrah": ["Abū Hurayrah"],
+  "Abū Dharr al-Ghifārī": ["Abū Dharr"],
+  "ʿAbdullāh b. Masʿūd": ["Ibn Masʿūd", "ابن مسعود"],
+  "ʿAbdullāh b. ʿAbbās": ["Ibn ʿAbbās"],
+  "ʿAbdullāh b. ʿUmar": ["Ibn ʿUmar"]
+ }
+}

@@ -89,6 +89,13 @@ Also:
   after every sentence of a paragraph that rests on one page: tidy these (see "Write for a reader" in the
   rewrite-note skill). This changes wording only, never content.
 - **missing dispute** — a `khilāf`, `verdict` or `qīla` entry about the subject that the note leaves out;
+- **coverage** (in PART MODE, part 1 does this) — go down the packet's "What a reader expects of this note"
+  with `review/<name>.coverage.md` beside it. A topic with an entry and no sentence in the note is a missing
+  topic: add it, footnoted, in proportion. A topic marked `silent` or absent from that file, which a reader
+  would surely look for (the major battles, what the person is known for, the death): check the claim once
+  with `python3 audit.py --where "<name>"` or `--headings`, and if a page has it, ledger the passage and add
+  it. Never from general knowledge. List what you added, and what the books do not say, under **Coverage**
+  in your report;
 - **completeness of the ledger** — read in full the page with the *tanbīhāt* (or, for a Companion, the
   whole entry if it is two pages or less) and confirm no sentence lacks an entry.
 
@@ -123,6 +130,8 @@ Ledgers: …            Pages opened: …
 Supported N · Overstated N · Misattributed N · Unsupported N · Missing disputes N · Ledger corrections N
 
 | Where | Claim (short) | Verdict | Arabic | Fix applied |
+
+## Coverage
 
 ## For you
 ```

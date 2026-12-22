@@ -12,6 +12,10 @@
 #   AUDIT_MODEL=opus FIX_MODEL=sonnet ./rewrite-queue.sh  # models for the blind audit and its fix
 #                                      # (per-step: LEDGER_MODEL REWRITE_MODEL VERIFY_MODEL RESTYLE_MODEL AUDIT_MODEL FIX_MODEL CHECK_MODEL)
 #   RESTYLE=0 SAHIHAYN=0 ./rewrite-queue.sh list.txt   # leave out the readability pass / the Ṣaḥīḥayn pass
+#   COVERAGE=0 ./rewrite-queue.sh list.txt   # a person's note: leave out the passes that read the chapters about them
+#                                      # and look for what the note would lack (docs/coverage.md)
+#   REDO=1 ./rewrite-queue.sh review/thin.txt   # take finished notes through every step again, with their
+#                                      # ledgers kept (own done-list: docs/queue-done.redo.txt)
 #   python3 audit.py --voice > review/restyle.txt && ONLY=restyle-note ./rewrite-queue.sh review/restyle.txt
 #                                      # run one skill only (here: the wording pass) over a list
 #   ONLY=audit-note ./rewrite-queue.sh docs/queue-done.txt
@@ -61,7 +65,9 @@
 #
 # The ledger of a long chapter is built one part per session (review/<note>.ledger-state.txt records the
 # page reached), then one session ledgers the Bukhārī and Muslim reports the chapter's pages name
-# (review/<note>.sahihayn.md). A long note is verified in parts (python3 audit.py --packet <note> --parts),
+# (review/<note>.sahihayn.md). A person's note then gets two more sessions: one ledgers the chapters of Subul
+# al-Hudā about the person (python3 audit.py --owed <note>), one goes down docs/coverage.md and ledgers what
+# is still missing — campaigns, later life, death (review/<note>.coverage.md). A long note is verified in parts (python3 audit.py --packet <note> --parts),
 # each with only the ledger entries its sections cite, so that all of it is read. After verify, a note whose
 # prose is heavy (python3 audit.py --readability <note>) gets a wording pass (restyle-note) before the
 # blind audit, which therefore reads the final text; the pass is discarded if it changed anything but prose.
@@ -110,6 +116,8 @@ LEDGER_MODEL="${LEDGER_MODEL:-$REWRITE_MODEL}"  # the note's own ledger, built f
 RESTYLE_MODEL="${RESTYLE_MODEL:-$REWRITE_MODEL}"  # the readability pass after verify (wording only)
 RESTYLE="${RESTYLE:-1}"                # RESTYLE=0: no readability pass
 SAHIHAYN="${SAHIHAYN:-1}"              # SAHIHAYN=0: no pass for the Bukhārī and Muslim reports
+COVERAGE="${COVERAGE:-1}"              # COVERAGE=0: no chapters pass and no coverage pass for a person's note
+COVERAGE_MIN="${COVERAGE_MIN:-5}"      # the coverage pass runs if at least this many chapters name the person
 AUDIT_MODEL="${AUDIT_MODEL:-opus}"     # the blind audit: the reading that must catch what the others missed
 FIX_MODEL="${FIX_MODEL:-$AUDIT_MODEL}" # applies the blind report, when the verifier's session cannot be resumed
 CHECK_MODEL="${CHECK_MODEL:-$MODEL}"   # reads what the fix changed
@@ -158,6 +166,11 @@ ONLY="${ONLY:-}"                       # run just this skill per note, with its 
 case "$ONLY" in fix-note) echo "fix-note needs a blind report: run ONLY=audit-note, which runs the fix after the audit — stopping."; exit 1 ;; esac
 # The done-list is tracked in git (docs/), so every collaborator's machine knows what is finished.
 DONE=docs/queue-done.txt; [ -z "$ONLY" ] || DONE="docs/queue-done.$ONLY.txt"
+REDO="${REDO:-}"                       # REDO=1: take finished notes through every step again
+if [ -n "$REDO" ]; then
+  [ -z "$ONLY" ] || { echo "REDO=1 runs every step, so it does not go with ONLY=$ONLY — stopping."; exit 1; }
+  DONE=docs/queue-done.redo.txt
+fi
 AUDITED=docs/queue-done.audit-note.txt # notes that passed the blind audit — written by full runs too
 HELD=docs/queue-held.txt               # "<note> TAB <date> TAB <reason>": a major finding survived the re-audit
 AUDITLOG=docs/audit-log.tsv            # one row per blind audit
@@ -165,7 +178,7 @@ DEFERRED=docs/deferred.md              # points a session could not settle: the 
 STATE=review/in-progress.txt           # "<step> TAB <HEAD when the step began> TAB <note>" while a step runs
 RESUME=review/resume.txt               # "<note> TAB <stage>": where recover() says an interrupted audit resumes
 mkdir -p "$LOGS" docs; touch "$DONE" review/rewritten.txt review/verified.txt
-OLD_DONE=review/done.txt; [ -z "$ONLY" ] || OLD_DONE="review/done.$ONLY.txt"
+OLD_DONE=review/done.txt; [ -z "$REDO" ] || OLD_DONE=review/done.redo.txt; [ -z "$ONLY" ] || OLD_DONE="review/done.$ONLY.txt"
 if [ -s "$OLD_DONE" ]; then             # carry over the old, untracked list once
   sort -u "$OLD_DONE" "$DONE" -o "$DONE.tmp" && mv "$DONE.tmp" "$DONE" && mv "$OLD_DONE" "$OLD_DONE.migrated"
   echo "Moved the finished-notes list into $DONE (tracked in git)."
@@ -327,6 +340,7 @@ BLIND_FLAGS=(--disallowedTools "Read(./ledger/**)" "Read(./review/*.packet.md)" 
              "Read(./review/*.audit.txt)" "Read(./review/*.sheet.md)" "Read(./review/*.fixes.md)"
              "Read(./review/*.blind.1.md)" "Read(./review/logs/**)" "Read(./docs/deferred.md)"
              "Read(./review/*.verify.*.md)" "Read(./review/*.fixes.1.md)" "Read(./review/*.sahihayn.md)"
+             "Read(./review/*.coverage.md)"
              "Read(./review/*.fixcheck.md)" "Read(./review/*.check.md)")
 PACKET_ARGS=()   # set by a caller for one step: extra arguments for audit.py --packet (--part K/N, --lean)
 STEP_EXTRA=""    # set by a caller for one step: a sentence added to the prompt
@@ -355,7 +369,7 @@ step() {   # step <skill> <note> [<log label>]
   if [ "$1" = audit-note ]; then
     # No packet: it holds the ledgers, and the blind audit is the reading that must not see them.
     rm -f "review/$2.packet.md"
-    prompt="$prompt — BLIND: read only the note and the pages its footnotes cite. Do not open ledger/, docs/deferred.md, review/$2.packet.md, or any other file in review/ about this note (verify report, earlier blind report, fixes, logs), and do not run audit.py --packet, --sheet or --note. Write your report to review/$2.blind.md; its first line must be the TALLY line."
+    prompt="$prompt — BLIND: read only the note and the pages its footnotes cite. Do not open ledger/, docs/deferred.md, review/$2.packet.md, or any other file in review/ about this note (verify report, earlier blind report, fixes, logs), and do not run audit.py --packet, --sheet or --note. docs/coverage.md and audit.py --chapters, --where and --headings are open to you, for section 2b of the skill. Write your report to review/$2.blind.md; its first line must be the TALLY line."
     [ "$AGENT" = copilot ] || extra=("${BLIND_FLAGS[@]}")
   elif [ -n "$RESUME_SID" ]; then
     prompt="$prompt — you worked on this note earlier in this conversation, so its ledgers, the glossary and the questions file are already in front of you: do not open the packet or the ledgers again unless you need an entry you have not seen. The NOTE has changed since you last read it: read $2.md afresh before anything else. A second reader has now audited it blind. Do not defend what you passed before: where the page bears the finding out, apply it. Leave every paragraph you edit a whole: read it once from start to end, its footnotes included, before you finish."
@@ -590,12 +604,15 @@ ledger_chain() {   # ledger_chain <note>
 sahihayn_pass() {   # sahihayn_pass <note> — once per note: ledger the Bukhārī and Muslim reports its chapter names
   local n="$1" rp="review/$1.sahihayn.md" miss
   [ "$SAHIHAYN" != 0 ] || return 0
-  [ ! -s "$rp" ] || return 0
   miss="$(python3 audit.py --sahihayn "$n" 2> /dev/null | tail -n 1)"
   case "$miss" in MISSING\ none|"") return 0 ;; MISSING\ *) miss="${miss#MISSING }" ;; *) return 0 ;; esac
-  echo "  ── 0/6 ledger — Ṣaḥīḥayn reports the chapter names ($(echo "$miss" | grep -o '[0-9]\+' | wc -l | tr -d ' ') numbers in the editors' notes)"
+  # Leave out the numbers an earlier pass has looked at (its report has a line for each).
+  miss="$(awk -v rp="$rp" 'BEGIN { while ((getline l < rp) > 0) if (match(l, /[KM] [0-9]+/)) seen[substr(l, RSTART, RLENGTH)] = 1 }
+    { for (i = 1; i <= NF; i++) if ($i ~ /^[KM]$/) b = $i; else if (!((b " " $i) in seen)) { out = out (b == last ? " " : (out == "" ? "" : " ") b " ") $i; last = b } } END { print out }' <<< "$miss")"
+  [ -n "$miss" ] || return 0
+  echo "  ── 0/6 ledger — Ṣaḥīḥayn reports the chapter names ($(echo "$miss" | grep -o '[0-9]\+' | wc -l | tr -d ' ') numbers to look at)"
   begin ledger-sahihayn "$n"
-  STEP_EXTRA="ṢAḤĪḤAYN PASS (see the skill): the chapter is already ledgered — do not re-read it and do not edit those ledgers. The editors' notes of its pages give these ḥadīth numbers: $miss. Ledger the reports among them that tell this note's subject in one new ledger file, and write review/$n.sahihayn.md with one line per number."
+  STEP_EXTRA="ṢAḤĪḤAYN PASS (see the skill): the chapter is already ledgered — do not re-read it and do not edit those ledgers. The editors' notes of its pages, and for a person the chapters of the two books about them, give these ḥadīth numbers: $miss. Ledger the reports among them that tell this note's subject in one new ledger file, and write review/$n.sahihayn.md with one line per number (add to it if it exists)."
   PACKET_ARGS=(--lean)
   step ledger "$n" ledger-sahihayn || { echo "  ✗ the Ṣaḥīḥayn pass failed — see $LOGS/$n.ledger-sahihayn.log"; exit 1; }
   STEP_EXTRA=""; PACKET_ARGS=()
@@ -603,6 +620,57 @@ sahihayn_pass() {   # sahihayn_pass <note> — once per note: ledger the Bukhār
   python3 audit.py --ledger > /dev/null || { echo "  ✗ ledger snippets are not verbatim on their pages — stopping. Run: python3 audit.py --ledger"; exit 1; }
   echo "    $(grep -c -i 'ledgered' "$rp" || true) report(s) ledgered of $(grep -c . "$rp") looked at"
   commit_step "$n" ledger || { echo "  ✗ commit failed after the Ṣaḥīḥayn pass"; exit 1; }
+}
+
+# ── A person's note: the chapters of Subul al-Hudā about the person, then what a reader would still miss.
+owed() { python3 audit.py --owed "$1" 2> /dev/null | grep '^S ' | cut -f 1; }   # owed <note> — "S 11:315-317", one per line
+chapters_pass() {   # chapters_pass <note> — ledger the chapters about this person, about 25 pages per session
+  local n="$1" all take pages ref a b was="" k=0
+  [ "$COVERAGE" != 0 ] || return 0
+  while all="$(owed "$n")"; [ -n "$all" ]; do
+    [ "$all" != "$was" ] || { echo "  ✗ the chapters pass left the same chapters unread: $(paste -sd ',' - <<< "$all")"; exit 1; }
+    was="$all"; take=""; pages=0; k=$((k + 1))
+    while IFS= read -r ref; do
+      a="${ref##*:}"; b="${a#*-}"; a="${a%-*}"
+      [ -z "$take" ] || [ $((pages + b - a + 1)) -le 25 ] || break
+      take="${take:+$take, }$ref"; pages=$((pages + b - a + 1))
+    done <<< "$all"
+    echo "  ── 0/6 ledger — chapters about this person: $take"
+    begin ledger-chapters "$n"
+    STEP_EXTRA="CHAPTERS PASS (see the skill): this person's entry is already ledgered — do not re-read it and do not edit that ledger. Ledger these chapters of Subul al-Hudā about this person, each whole and in a file of its own named 'S <vol>.<first page> $n.md' with '- feeds: $n': $take. (The last page usually also opens the next chapter: stop at its heading.)"
+    PACKET_ARGS=(--lean)
+    step ledger "$n" "ledger-chapters-$k" || { echo "  ✗ the chapters pass failed — see $LOGS/$n.ledger-chapters-$k.log"; exit 1; }
+    STEP_EXTRA=""; PACKET_ARGS=()
+    python3 audit.py --ledger > /dev/null || { echo "  ✗ ledger snippets are not verbatim on their pages — stopping. Run: python3 audit.py --ledger"; exit 1; }
+    commit_step "$n" ledger || { echo "  ✗ commit failed after the chapters pass"; exit 1; }
+  done
+}
+coverage_pass() {   # coverage_pass <note> — once per note: find and ledger what docs/coverage.md asks for and no ledger has
+  local n="$1" rp="review/$1.coverage.md" hits
+  [ "$COVERAGE" != 0 ] && [ ! -s "$rp" ] || return 0
+  grep -q '^type: person' "$n.md" || return 0
+  if ! grep -qE '^ *- prophet$' "$n.md"; then
+    hits="$(python3 audit.py --where "$n" 2> /dev/null | awk '/^CHAPTERS /{print $2}')"
+    [ "${hits:-0}" -ge "$COVERAGE_MIN" ] || return 0       # a person the books barely mention: the entry is all there is
+  fi
+  echo "  ── 0/6 ledger — coverage: what a reader would miss"
+  begin ledger-coverage "$n"
+  STEP_EXTRA="COVERAGE PASS (see the skill): the note's own sources are already ledgered — do not re-read them and do not edit those ledgers. Go down the packet's 'What a reader expects of this note', find in the books what no ledger entry gives yet, ledger only those passages, and write review/$n.coverage.md with one line per topic."
+  step ledger "$n" ledger-coverage || { echo "  ✗ the coverage pass failed — see $LOGS/$n.ledger-coverage.log"; exit 1; }
+  STEP_EXTRA=""
+  [ -s "$rp" ] || { echo "  ✗ the coverage pass wrote no $rp — see $LOGS/$n.ledger-coverage.log"; exit 1; }
+  python3 audit.py --ledger > /dev/null || { echo "  ✗ ledger snippets are not verbatim on their pages — stopping. Run: python3 audit.py --ledger"; exit 1; }
+  echo "    $(grep -c ' have:' "$rp" || true) topic(s) already ledgered, $(grep -c ' ledgered:' "$rp" || true) added, $(grep -c ' silent:' "$rp" || true) the books do not tell"
+  commit_step "$n" ledger || { echo "  ✗ commit failed after the coverage pass"; exit 1; }
+}
+start_redo() {   # start_redo <note> — once per note: forget that it was finished, keep its ledgers
+  local n="$1" f
+  [ -n "$REDO" ] && [ ! -f "review/$n.redo" ] || return 0
+  for f in rewritten.txt verified.txt restyled.txt; do
+    [ ! -f "review/$f" ] || { grep -vxF -- "$n" "review/$f" > "review/$f.tmp" || true; mv "review/$f.tmp" "review/$f"; }
+  done
+  rm -f "review/$n.coverage.md" "review/$n.verify.parts" "review/$n.parts.json"
+  date '+%F %H:%M' > "review/$n.redo"
 }
 
 # ── Verify: a long note in parts, so that every section is read against its entries.
@@ -847,6 +915,10 @@ recover() {   # tidy up after a run that was interrupted or failed mid-step
     ledger-sahihayn)
       [ -n "$(git log --oneline "$head..HEAD" -- ledger 2> /dev/null)" ] || rm -f "review/$nt.sahihayn.md"
       echo "  The Ṣaḥīḥayn pass is done again if it had not been committed." ;;
+    ledger-chapters) echo "  The chapters about this person that were not committed are read again." ;;
+    ledger-coverage)
+      [ -n "$(git log --oneline "$head..HEAD" -- ledger 2> /dev/null)" ] || rm -f "review/$nt.coverage.md"
+      echo "  The coverage pass is done again if it had not been committed." ;;
     verify-part) echo "  The verify resumes at the part that was interrupted." ;;
     restyle-note)
       if [ -n "$(git log --oneline "$head..HEAD" -- "$nt.md" 2> /dev/null)" ]; then
@@ -895,7 +967,7 @@ if [ "$AGENT" = claude ]; then
 fi
 if [ "$ONLY" = audit-note ]; then echo "Each note: blind audit → fix (if it found anything) → re-audit (if it found a major error) → checks. (Done-list: $DONE)"
 elif [ -n "$ONLY" ]; then echo "Each note: $ONLY only, then checks. (Done-list: $DONE)"
-else echo "Each note: ledger (only if its own is missing) (in parts if the chapter is long; then its Ṣaḥīḥayn reports) → rewrite → verify (in parts if the note is long) → restyle (if its prose is heavy) → blind audit → fix, with a check of what it changed → re-audit → fix of its minors (the last three only if needed) → checks."; fi
+else echo "Each note: ledger (only if its own is missing) (in parts if the chapter is long; then its Ṣaḥīḥayn reports; for a person also the chapters about them and a search for what the note would lack) → rewrite → verify (in parts if the note is long) → restyle (if its prose is heavy) → blind audit → fix, with a check of what it changed → re-audit → fix of its minors (the last three only if needed) → checks."; fi
 [ "$held" -eq 0 ] || echo "Held notes are skipped until their line is deleted from $HELD."
 [ -n "$QUIET" ] || [ "$JOBS" -gt 1 ] || echo "Lines below are the session's actions as they happen; full reports go to $LOGS/."
 
@@ -913,6 +985,8 @@ for part in re.split(r"(?m)^(?=━+ )", t):
         out += [(b, v, p, p) for b, v, p in re.findall(r"(?m)^═+ (.+?) (\d+):(\d+) ═+", part)]
     elif part.lstrip("━ ").startswith("Long chapters"):
         out += re.findall(r"(?m)^- (.+?) (\d+):(\d+)[–-](\d+) \(", part)
+    elif part.lstrip("━ ").startswith("Chapters about this person"):
+        out += [("Subul", v, p, q or p) for v, p, q in re.findall(r"(?m)^- S (\d+):(\d+)(?:-(\d+))? — .*NOT YET LEDGERED", part)]
 print(" ".join(dict.fromkeys(f"{b.split()[0]}{v}:{n}" for b, v, p, q in out for n in range(int(p), int(q) + 1))))
 PY
 }
@@ -971,7 +1045,7 @@ run_side_by_side() {
     pending+=("$n")
   done < "$QUEUE"
   for ((k = 0; k < JOBS; k++)); do S_NOTE[$k]=""; S_PID[$k]=""; done
-  if [ -n "$(git status --porcelain -- .claude/skills CLAUDE.md audit.py link_notes.py link_names.json fix_check.py ledger docs)" ]; then
+  if [ -n "$(git status --porcelain -- .claude/skills CLAUDE.md audit.py chapters.py chapter_names.json link_notes.py link_names.json fix_check.py ledger docs)" ]; then
     echo "Note: skills, tools, ledgers or docs have uncommitted changes here; the sessions work from the last commit and will not see them."
   fi
   echo "Up to $JOBS notes at a time, each in its own checkout under $WORK. Full output: the .out file beside it."
@@ -1071,6 +1145,7 @@ while IFS= read -r line || [ -n "$line" ]; do
   echo "══ [$i/$todo] $note   $(date '+%H:%M')"
   before=$(git rev-parse --short HEAD)
   RESULT=passed; HELD_WHY=""
+  start_redo "$note"
   from="$(take_resume "$note")"
 
   if [ -n "$ONLY" ] && [ "$ONLY" != audit-note ]; then
@@ -1095,7 +1170,9 @@ while IFS= read -r line || [ -n "$line" ]; do
                ledger_chain "$note"
              fi ;;
         esac
+        chapters_pass "$note"
         sahihayn_pass "$note"
+        coverage_pass "$note"
         echo "  ── 1/6 rewrite"
         begin rewrite-note "$note"
         step rewrite-note "$note" || { echo "  ✗ rewrite failed — see $LOGS/$note.rewrite-note.log"; exit 1; }
@@ -1120,7 +1197,7 @@ while IFS= read -r line || [ -n "$line" ]; do
     record=("$HELD"); nheld=$((nheld + 1))
   else
     echo "$note" >> "$DONE"
-    if [ -z "$ONLY" ]; then echo "$note" >> "$AUDITED"; record+=("$AUDITED"); fi
+    if [ -z "$ONLY" ]; then grep -qxF -- "$note" "$AUDITED" 2> /dev/null || echo "$note" >> "$AUDITED"; record+=("$AUDITED"); fi
   fi
   if [ -z "$ONLY" ] || [ "$ONLY" = audit-note ]; then record+=("$AUDITLOG"); fi
   rm -f "$STATE"

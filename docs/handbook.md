@@ -101,6 +101,29 @@ already settles: the auditor cannot see the rulings.
 same standard. `docs/queue-done.audit-note.txt` lists the notes that passed the machine audit and
 `docs/audit-log.tsv` every audit; neither changes a tag.
 
+### Coverage
+
+Until December 2026 a person's note was written from the *al-Iṣābah* entry and from ledger entries that gave
+the person's full name. Both were too narrow. The entry on ʿUmar (4:484–486) stops at his conversion, so his
+note had no Badr, caliphate or death; ʿĀʾishah's packet held one entry from other ledgers, because they call
+her "ʿĀʾishah". Every clause was right and every audit passed. Four things now prevent it:
+
+1. **The person's own chapters.** `chapters.py` reads the books' tables of contents and finds the chapters about a person
+   in *Subul al-Hudā* and the Ṣaḥīḥayn (`audit.py --chapters "<note>"`). The queue ledgers those of *Subul* that no
+   ledger has (`--owed`), and the Ṣaḥīḥayn pass takes every report of the person's chapters there.
+2. **Short names.** `chapter_names.json` gives the short names that mean a person (`bare`), other names their
+   headings use (`names`) and chapters that do not name them (`headings`). Add a line there when a person's
+   chapter or mentions are missed. The packet shares its room evenly among the ledgers that mention the person
+   and lists by id what it does not print.
+3. **The coverage pass.** One session goes down `docs/coverage.md`, looks for what is missing with
+   `--where "<note>"` (pages that name the person) and `--headings <Arabic words>`, ledgers only those passages, and
+   writes `review/<note>.coverage.md`: have, ledgered, silent or does not apply, topic by topic.
+4. **The audit's GAP.** The blind auditor may report that a major topic is missing, only with the page that
+   tells it. It counts as MAJOR, so it is filled and the note is audited afresh.
+
+Redo finished notes with `REDO=1 ./rewrite-queue.sh <list>`; their ledgers are kept. `COVERAGE=0` leaves the two
+passes out. A person's note is fuller when the great battles have been ledgered first.
+
 ### Notes side by side, and the fix
 
 Added after a comparison on 2026-12-15 (five notes by subagents against the script's last four): parallel work
@@ -271,7 +294,12 @@ death; `audit.py` flags any *al-Bidāyah* citation to a page before 8:79.
 **Scope — the prophetic era comes first.** The current priority is the Prophet's ﷺ life and the Ṣaḥābah
 within it. Do not create new notes on the period after his death, and do not expand the existing ones,
 unless the user asks for it. When such a note is rewritten, it is rewritten from these sources and may be
-short.
+short. This is about notes *on* that period: a Companion's own later life, office and death are part of his
+biography, and his note gives them in outline (a paragraph or two for a caliph, a sentence or two for others).
+
+**Coverage.** "Incomplete but sourced is correct" is a rule about what the books do not say, not a licence to
+stop at the first page read. `docs/coverage.md` lists, for each type of note, what a reader will look for; where
+one of the five books has it, the note has it. See **Coverage** below for how the queue does this.
 
 This is a religious text: **every statement in every note must trace to one of these five books and be
 verifiable on the page or ḥadīth cited.** This rule overrides helpfulness, completeness and fluency — an incomplete
@@ -528,6 +556,9 @@ python3 audit.py --report review/_triage.md  # every finding for every note, as 
 python3 audit.py --page S 6:77-78          # print pages (S = Subul al-Hudā, I = al-Iṣābah)
 python3 audit.py --exists "Name" "Name"     # which names have a note (and the link to write)
 python3 audit.py --page S 4:170-180 --out review/src.txt   # write pages to a file instead of printing
+python3 audit.py --chapters "ʿUmar b. al-Khaṭṭāb" # the chapters the books give to a person, and what a reader expects
+python3 audit.py --where "ʿUmar b. al-Khaṭṭāb"    # pages of Subul and (from 8:79) al-Bidāyah that name a person
+python3 audit.py --headings قصة البيعة      # headings in the five books, by Arabic words
 python3 audit.py --questions              # open questions in ledger/QUESTIONS.md (only those the owner must rule on)
 python3 review_questions.py               # rule on them in the browser: http://127.0.0.1:8765 (writes QUESTIONS.md)
 python3 audit.py --ledger                 # every Arabic snippet in ledger/*.md is verbatim on its page

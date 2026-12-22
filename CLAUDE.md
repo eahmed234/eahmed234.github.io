@@ -54,7 +54,11 @@ incomplete note that is fully sourced is correct; a rich note with unsourced bac
 - **Precedence:** the Ṣaḥīḥayn lead — their wording, the other as "in another report". *Subul* for events,
   *al-Iṣābah* for a Companion's name, lineage and dates; a real disagreement is reported as one.
 - **Scope:** the prophetic era first. Do not create or expand post-prophetic notes unless asked (they are off
-  the site until rewritten: `docs/unpublished.txt`).
+  the site until rewritten: `docs/unpublished.txt`). A Companion's own later life and death belong to his
+  note, in outline.
+- **Coverage:** a note must hold what a reader of its type looks for, where the five books have it:
+  `docs/coverage.md`. A person's sources are the *al-Iṣābah* entry **and** the chapters `--chapters` lists.
+  What the books lack stays out.
 - **Read before writing:** a heading or index entry shows only *where* a topic is; write from the page's
   text, the whole page. `python3 audit.py --page S 6:77-78` (also `I`, `B`, `K 3039`, `M 1779`).
 - **Only what the page says.** A citation certifies the whole clause before it: no framing, motive,
@@ -93,7 +97,8 @@ incomplete note that is fully sourced is correct; a rich note with unsourced bac
 
 `python3 audit.py --packet "<note>"` (everything a rewrite needs, in one file) · `--note "<note>"` (flags;
 resolve each) · `--no-content` (structural checks; must pass) · `--ledger` (snippets verbatim) ·
-`--renumber "<ledger>"` (fix entry ids in one step) · `--exists` · `--questions` · `--sheet`. Flag meanings
+`--renumber "<ledger>"` (fix entry ids in one step) · `--exists` · `--questions` · `--sheet` · `--chapters "<note>"` / `--where "<note>"` / `--headings <Arabic>` (where
+the books treat a person or topic; names in `chapter_names.json`). Flag meanings
 and the audit's limits: `docs/handbook.md`, "Audit tooling". **Make many small changes in one command or one
 file write, never as a chain of single edits.**
 

@@ -33,6 +33,8 @@ configuration:
     - site_search.json
     - link_notes.py
     - link_names.json
+    - chapters.py
+    - chapter_names.json
     - review_questions.py
     - fonts
     - build.sh

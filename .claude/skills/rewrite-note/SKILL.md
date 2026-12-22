@@ -40,9 +40,20 @@ Every turn re-sends the whole session, so turns late in a session cost the most.
   their *al-Iṣābah* entry. If the packet shows none, build it now by following
   `.claude/skills/ledger/SKILL.md` — the pages, the ledger format and an example are already in the packet —
   then run `python3 audit.py --packet "<name>"` again and continue from the new packet.
-- **Do not read other chapters for a person's note.** A Companion's Badr or Uḥud section is written from
-  entries in ledgers that already exist. If the chapter has no ledger yet, the note says only what the
-  *al-Iṣābah* entry says of it, and you list that chapter in your report as "not yet ledgered".
+- **A person's sources are more than the *al-Iṣābah* entry.** They are the entry, every chapter the packet
+  lists under "Chapters about this person" (*Subul* vol. 11 has one on each of the Ten, the Prophet's ﷺ
+  wives and family; the Ṣaḥīḥayn have theirs), and what the event ledgers say of him ("Entries in other
+  ledgers that mention it"; those listed only by id are in the ledger named: grep for the ids a section needs).
+- **Know what is owed before you write.** The packet's "What a reader expects" is the list for this type of
+  note (`docs/coverage.md`). `review/<name>.coverage.md`, when it exists, says for each topic which entries
+  hold it, or that the books were searched and do not say it. Without that file, do the coverage pass of
+  `.claude/skills/ledger/SKILL.md` yourself first: ledger any chapter marked NOT YET LEDGERED, then the
+  passages for the topics still empty. A reader who looks for a person's Badr, caliphate or death and finds
+  nothing is misled as surely as by a wrong date.
+- **The note on the Prophet ﷺ** is the outline of his life, in the order `docs/coverage.md` gives. Write each
+  stage from the leads of the finished event notes in the packet (their footnotes are the citations; open the
+  ledger entry where you need more), one short section with its link to each; where no event note is finished,
+  from the ledger, or from the entries the coverage pass made.
 - Add this note to the `feeds:` line of every ledger you use.
 
 ## 2. Write from the entries
@@ -99,9 +110,16 @@ ledger leaves unclear — and then correct the ledger first.
   remove it.
 - **Aliases:** keep spelling variants and plain English renderings of the note's name (search aids, no
   source needed); keep a substantively different name only if an entry gives it.
-- A Companion's note records what the *al-Iṣābah* ledger gives of: lineage, maternal lineage, tribe and
-  clan, *ḥilf* and *walāʾ*, marriages, *riḍāʿah*, children, order of conversion, trials in Makkah, the
-  hijrahs, campaigns, death date, age, place and burial. Silent where the entry is silent.
+- **Every topic of the coverage list that has an entry is in the note**, in proportion: what the person is
+  known for leads, and gets the room. A Companion's note also records what the ledgers give of maternal
+  lineage, *ḥilf* and *walāʾ*, marriages, *riḍāʿah* and children. A topic none of the books mentions is left
+  out (or, where its absence would puzzle, one clause); it is never filled from general knowledge. An event
+  with its own note gets a sentence or two and the link: what this person did there, not the event retold.
+- **After the Prophet's ﷺ death**: in outline only — a paragraph or two for a caliph, a sentence or two for
+  others — from the Ṣaḥīḥayn, *al-Iṣābah*, *Subul*, then *al-Bidāyah* (8:79 on). Disputes among the
+  Companions: what the page says, no more, with no verdict of yours.
+- **Leads of chapters of merits**: a chapter of *Subul* vol. 11 collects reports of every grade. Lead with
+  those in the Ṣaḥīḥayn; a grading the page gives stays with the report; choose, do not list them all.
 - An authority with no entry in the books (Mūsā b. ʿUqbah, Ibn Kathīr…) gets only what is attested: that
   the books cite him, which works, which verdicts; and one clause saying no biography is given.
 - Frontmatter: keep the old keys that the entries support, with values corrected from the entries; drop
@@ -170,6 +188,7 @@ with none. Common slips:
 - an attribution stretched: a date or detail credited to an authority whose entry does not contain it;
 - a flourish: "elite", "fearless", "at full gallop", "catastrophic";
 - a year, kunyah, nasab or place identification supplied from general knowledge;
+- a topic of the coverage list that has an entry and is not in the note;
 - a frontmatter value that merges two descriptions the entries keep apart;
 - a framing sentence with no footnote;
 - narrator voice: the book or its author as the subject of a narrative sentence (see **Voice**).
