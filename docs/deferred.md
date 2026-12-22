@@ -521,3 +521,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · I8.212.08 — «فإنه علي بن الحسين لم يكن ولد» seems to lack a letter; reading taken: «for ʿAlī b. al-Ḥusayn had not been born»
 - 2026-12-22 · ledger · I8.212.13 — «قدمت بصفية بغلة» is awkward; reading taken: she was on a mule, no one named as bringing or leading it
 - 2026-12-22 · ledger · I8.212.15 — «وضعت حسنا بين منزلها ومنزل عثمان» gives no sense; reading taken: the object placed is not named, only that she conveyed food and water to him
+- 2026-12-22 · ledger · S11.212.03 — her father is of the tribe of «لؤي بن يعقوب», apparently Levi (لاوي); reading taken: kept as printed, better left out, the descent from Hārūn given
+- 2026-12-22 · ledger · S11.212.08 — «وكانت عند سلمة لم تبلغ سبع عشرة سنة» is corrupt; reading taken: the age not to be tied to any event
+- 2026-12-22 · ledger · S11.213.12 — «وكانت من نساء أمهات المؤمنين» is awkward; reading taken: she was one of the wives, the Mothers of the Believers
+- 2026-12-22 · ledger · S11.214.11 — the isnād prints «عن عميرة عن أنس» and «فقالوا»; reading taken: as printed, the narrator better left unnamed
+- 2026-12-22 · ledger · S11.215.04, S11.215.05 — she told the dream «على أمها» in one version, yet the reply is masculine and the author speaks of her father; reading taken: each as printed
+- 2026-12-22 · ledger · S11.216.06 — «فقال: مع أهله» is unclear; reading taken: not rendered as speech
+- 2026-12-22 · ledger · S11.216.09 — «وما يدخل على النبي … فمن هذا؟» is defective; reading taken: only that she saw his shadow and he came in
+- 2026-12-22 · ledger · S11.217.08 — the two slave girls are printed «ميمونة وريحانة»; reading taken: as printed, not to be used in the note
