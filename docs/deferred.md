@@ -441,3 +441,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.186.11–13 — how far «رواه أبو بكر بن أبي خيثمة» reaches, and whether her charge to ʿAbdullāh and the endowment belong to the second «قيل»; reading taken: no narrator named for year 45, no date drawn for the charge
 - 2026-12-22 · ledger · S11.145.01 — the order of the wives' deaths puts Ḥafṣah third, before Umm Ḥabībah and Umm Salamah, against the dates of her death at 11:186; reading taken: given only as the view of Abū ʿUbayd Maʿmar b. al-Muthannā, as printed
 - 2026-12-22 · ledger · M1479.04 — one chain of M 1479 names the two women «حفصة وأم سلمة», the others Ḥafṣah and ʿĀʾishah; reading taken: the note follows Ḥafṣah and ʿĀʾishah (K 4913), the other chain not reconciled
+- 2026-12-22 · verify · I8.86.18 — «بين أبي هريرة وأبي سعيد»: which Abū Saʿīd is not stated; reading taken: named "Abū Saʿīd", not linked
+- 2026-12-22 · verify · S12.79.01 — «للشفاء»: which al-Shifāʾ is not stated on the page; reading taken: "al-Shifāʾ", not linked
