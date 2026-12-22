@@ -452,3 +452,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · I8.154.07 — whether "the first of the Prophet's wives to die after him" is part of al-Shaʿbī's report or the author's; reading taken: given within the passage al-Ṭabarānī's report opens, not separately attributed
 - 2026-12-22 · ledger · I8.154.12 — «تتصدق به في سبيل» is short of a word; reading taken: "in the way [of God]"
 - 2026-12-22 · ledger · I8.155.05 — married at 35 and died in year 20 aged 50 do not agree with a marriage in year 3 or 5; reading taken: both ages (50, and 53 from ʿUmar b. ʿUthmān al-Ḥajabī) given as reported, nothing computed
+- 2026-12-22 · ledger · S11.201.05 — «واستخار بها ربها» is garbled as printed; reading taken: she sought her Lord's choice (istikhārah)
+- 2026-12-22 · ledger · S11.202.12 — the print has «زينب بنت الصديق» for Zaynab in ʿĀʾishah's report; reading taken: "Zaynab", the name "bint al-Ṣiddīq" not given to her
+- 2026-12-22 · ledger · S11.203.03 — «تدبغ وتجزر», perhaps «وتخرز»; reading taken: as printed, "tanned and cut up"
+- 2026-12-22 · ledger · S11.203.05 — whose wording «وكان لرسول الله … تسع نسوة» is (ʿĀʾishah, Maymūnah or Abū Barzah); reading taken: apparently Abū Barzah's, the good chain being his
+- 2026-12-22 · ledger · S11.203.12 — whether ʿĀʾishah's words after «إنها أواهة» belong to Maymūnah's report; reading taken: not stated
