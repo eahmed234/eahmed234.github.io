@@ -460,3 +460,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · K1420.02 — al-Bukhārī 1420 names Sawdah longest in hand and apparently first to join him, Muslim 2452 names Zaynab (the editor's note rejects the Sawdah reading); reading taken: Muslim's wording leads, al-Bukhārī's Sawdah recorded as printed
 - 2026-12-22 · ledger · S5.383.01 — «أم سلمة وزينب» at al-Ṭāʾif gives no father's name; reading taken: as printed, "Zaynab"
 - 2026-12-22 · ledger · S11.215.02 — where Ṣafiyyah's own words pass into narration in Abū ʿUmar al-Mullā's report is not marked; reading taken: the whole cited as that report
+- 2026-12-22 · rewrite · I8.153.02 — al-Iṣābah prints her mother as «أمية», Subul 11:201 as «أميمة»; reading taken: Umaymah, the other print noted in the footnote

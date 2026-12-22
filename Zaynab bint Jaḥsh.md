@@ -2,9 +2,9 @@
 title: Zaynab bint Jaḥsh
 arabic: زينب بنت جحش
 aliases:
-  - Umm al-Muʾminīn
+  - Zaynab bint Jahsh
   - Zaynab bint Jaḥsh al-Asadiyyah
-  - Aṭwaluhunna Yadan
+  - Umm al-Ḥakam
 type: person
 tags:
   - person
@@ -15,73 +15,141 @@ tags:
   - muhajir
   - asad
   - unverified
-birth: ~32 BH (592 CE, Makkah)
-death: 20 AH (641 CE, Medina, aged 53; buried in al-Baqīʿ)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 11, pp. 201–205); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 8, pp. 153–156, entry no. 11226)"
+kunya: Umm al-Ḥakam
+father: Jaḥsh b. Riʾāb
+mother: Umaymah bint ʿAbd al-Muṭṭalib
+spouses:
+  - "[[Zayd b. Ḥārithah]]"
+  - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+siblings:
+  - "[[ʿAbdullāh b. Jaḥsh]]"
+  - Ḥamnah bint Jaḥsh
+relation: Wife of the Prophet ﷺ and daughter of his paternal aunt
+death_hijri: 20
+burial: "[[Jannat al-Baqīʿ|al-Baqīʿ]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (8:153–155, no. 11227); [[Subul al-Hudā war-Rashād]] (11:201–204)"
 ---
 
 # Zaynab bint Jaḥsh (زينب بنت جحش) ﵂
-*Umm al-Muʾminīn (Mother of the Believers) — Wed by the Lord of the Heavens, The Lady of the Long Hand in Charity, First of the Pure Wives to Rejoin the Prophet ﷺ*
+*Mother of the Believers, wife of the Prophet ﷺ*
 
-## 1. Lineage, Sacred Kinship & Early Precedence
-### Patrilineal Descent & Nobility
-She is **Zaynab bint Jaḥsh b. Riʾāb b. Yaʿmar b. Ṣabrah b. Murrah b. Kabīr b. Ghanm b. Dūdān b. Asad b. Khuzaymah al-Asadiyyah** (original birth name: **Barrah**, which the Prophet ﷺ changed to **Zaynab**) (*al-Iṣābah*, 8:153; *Subul al-Hudā*, 11:201). 
+Zaynab bint Jaḥsh al-Asadiyyah ﵂ was a Mother of the Believers and a daughter of the paternal aunt of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, who married her after her divorce from his freedman [[Zayd b. Ḥārithah|Zayd b. Ḥārithah]] ﵁. Qurʾān came down about the marriage, and the verse of the veil was revealed on the occasion of it.[^i8.153] She was known for her charity, paid for by the work of her own hands.[^musl2452]
 
-- **Father**: **Jaḥsh b. Riʾāb**, confederate (*ḥalīf*) of the chieftain ʿAbd al-Muṭṭalib b. Hāshim in Makkah.
-- **Mother**: **Umaymah bint ʿAbd al-Muṭṭalib**, the paternal aunt of the Messenger of Allāh ﷺ (*al-Iṣābah*, 8:153; *Subul al-Hudā*, 11:201).
-- **Distinction**: Through her mother, Zaynab was the direct first cousin (*bint ʿammah*) of the Messenger of Allāh ﷺ.
-- **Brothers**: The hero and martyr of Badr and Uḥud **[[ʿAbdullāh b. Jaḥsh]]** ﵁ and the poet Abū Aḥmad b. Jaḥsh; sister of **Ḥamnah bint Jaḥsh** ﵂.
+## Name and family
 
-### Early Conversion & Migration
-Embracing Islam during the earliest dawn of the Makkan call, Zaynab endured the ostracism of Quraysh and was among the foremost Emigrants to Medina (**[[al-Hijrah ilā al-Madīnah]]**), where the entire household of Banū Jaḥsh locked their houses and departed for Allāh's cause (*al-Iṣābah*, 8:153).
+Her father was Jaḥsh b. Riʾāb b. Yaʿmar al-Asadī, an ally of the Banū ʿAbd Shams,[^i4.31] and her mother was Umaymah bint ʿAbd al-Muṭṭalib, the Prophet's ﷺ paternal aunt.[^s11.201] Her brothers and sisters included [[ʿAbdullāh b. Jaḥsh]] ﵁[^i8.153] and Ḥamnah bint Jaḥsh.[^bukh4141] Her name had been Barrah, and it was changed to Zaynab;[^s11.201] in one account the Prophet ﷺ gave her the new name when she came to him.[^i8.154] Her *kunyah* was Umm al-Ḥakam.[^b10.107]
 
----
+## Emigration
 
-## 2. The Divine Marriage in Heaven (5 AH)
-Zaynab was initially married in Medina to **[[Zayd b. Ḥārithah]]** ﵁, the beloved freedman and adopted son of the Prophet ﷺ (*al-Iṣābah*, 8:153). When marital incompatibility arose and Zayd divorced her, Allāh Almighty dissolved the pre-Islamic practice of legal adoption (*tabannī*) and commanded the Prophet ﷺ to marry Zaynab directly (*Subul al-Hudā*, 11:201).
+Her clan, the Banū Ghanm b. Dūdān, were Muslims who emigrated to [[al-Madīnah al-Munawwarah|Madinah]] in a body, men and women, and all the sons of Jaḥsh [[al-Hijrah ilā al-Madīnah|emigrated]] with their womenfolk.[^s3.225] The daughters of Jaḥsh are counted among the women emigrants of the clan.[^s3.228]
 
-### The Qurʾānic Solemnization (Sūrat al-Aḥzāb 33:37)
-Her marriage was contracted directly by Allāh Almighty in the Seven Heavens without the intermediary of an earthly guardian (*walī*) or physical witnesses:
-> «فَلَمَّا قَضَىٰ زَيْدٌ مِّنْهَا وَطَرًا زَوَّجْنَاكَهَا لِكَيْ لَا يَكُونَ عَلَى الْمُؤْمِنِينَ حَرَجٌ فِي أَزْوَاجِ أَدْعِيَائِهِمْ إِذَا قَضَوْا مِنْهُنَّ وَطَرًا ۚ وَكَانَ أَمْرُ اللَّهِ مَفْعُولًا»
-> *«So when Zayd had dissolved his marriage with her, We wedded her to you, so that there should be no difficulty for the believers in respect of the wives of their adopted sons when they have dissolved their marriage with them; and the command of Allāh must be fulfilled»* (al-Aḥzāb 33:37) (*al-Iṣābah*, 8:153; *Subul al-Hudā*, 11:201).
+## Marriage
 
-Zaynab proudly and rightfully declared to the other Mothers of the Believers:
-> «زَوَّجَكُنَّ أَهَالِيكُنَّ، وَزَوَّجَنِي اللَّهُ مِنْ فَوْقِ سَبْعِ سَمَاوَاتٍ!»
-> *"Your families married you [to the Prophet ﷺ], while Allāh married me from above the Seven Heavens!"* (*al-Iṣābah*, 8:153; *Subul al-Hudā*, 11:201).
+### Zayd b. Ḥārithah and the divorce
 
-### The Wedding Feast & The Verse of Hijāb (33:53)
-For her wedding feast (*walīmah*), the Prophet ﷺ slaughtered a sheep—the most generous feast he gave for any of his marriages—supplemented by date confection (*ḥays*) sent by Umm Sulaym (*Subul al-Hudā*, 11:202). When guests lingered conversing after the meal in the small chamber, the divine command of the veil (**Hijāb**) was revealed:
-> *«O you who believe! Enter not the Prophet's houses, except when leave is given unto you for a meal... and when you ask of them anything, ask of them from behind a screen»* (al-Aḥzāb 33:53) (*Subul al-Hudā*, 11:202).
+Zaynab was first married to Zayd, who was then called "son of Muḥammad".[^i8.153] Zayd came to the Prophet ﷺ with a complaint, and the Prophet told him, "Fear God and keep your wife." Concerning Zaynab and Zayd came down the words "and you concealed within yourself what God was to disclose, and you feared the people" ([[Sūrat al-Aḥzāb|al-Aḥzāb]] 33:37).[^bukh7420] According to ʿAlī b. Ḥusayn, God had informed His Prophet that Zaynab would be one of his wives, and this is what he concealed when Zayd complained of her.[^s12.10] Al-Zuhrī is reported to have said likewise that Jibrīl came down to tell him that God was marrying him to her.[^s12.11]
 
----
+### Marriage to the Prophet ﷺ
 
-## 3. "The Longest Hand in Charity" & Devotion
-Zaynab was renowned across Medina for intense fear of Allāh, scrupulous honesty, constant night devotions, and consummate craftsmanship:
-- The Prophet ﷺ once said to his wives:
-  > «أَسْرَعُكُنَّ لُحُوقًا بِي أَطْوَلُكُنَّ يَدًا!»
-  > *"The fastest of you to join me [after death] shall be the one with the longest hand!"* (*Subul al-Hudā*, 11:203).
-- The wives initially measured their arms against the wall with a reed; only after her death did they realize the Prophet ﷺ meant the "length of hand" in dispensing generous charity (*Subul al-Hudā*, 11:204).
-- Zaynab was an expert manual artisan (*ṣanāʿ*): she tanned animal hides, stitched leather goods, and donated every single dirham earned exclusively to the destitute and orphans of Medina (*al-Iṣābah*, 8:154; *Subul al-Hudā*, 11:203).
-- **[[ʿĀʾishah bint Abī Bakr]]** ﵂ bore supreme witness to her station:
-  > «مَا رَأَيْتُ امْرَأَةً قَطُّ خَيْرًا فِي الدِّينِ مِنْ زَيْنَبَ، وَأَتْقَى لِلَّهِ، وَأَصْدَقَ حَدِيثًا، وَأَوْصَلَ لِلرَّحِمِ، وَأَعْظَمَ صَدَقَةً!»
-  > *"I have never seen any woman better in religion than Zaynab, more fearful of Allāh, more truthful in speech, more devoted to maintaining kinship ties, or greater in giving charity!"* (*al-Iṣābah*, 8:154; *Subul al-Hudā*, 11:203).
-- During the tragic trial of the slander (*al-Ifk*), despite being ʿĀʾishah's primary peer in status, Zaynab defended ʿĀʾishah with absolute righteousness, declaring: *“O Messenger of Allāh, I protect my hearing and sight! By Allāh, I know nothing of her except pure good!”* (*al-Iṣābah*, 8:154).
+When her waiting period had ended, the Prophet ﷺ sent Zayd to propose to her on his behalf. Zayd found her leavening her dough and could not bring himself to look at her; turning his back, he delivered the message. She answered that she would do nothing until she had consulted her Lord, and went to her place of prayer. The Qurʾān then came down, and the Prophet ﷺ came and went in to her without asking leave.[^musl1428] The revelation was the verse "So when Zayd had dissolved his marriage with her, We married her to you" (33:37). With "Call them by their fathers" (33:5), this marriage to the former wife of an adopted son did away with the pre-Islamic belief that adoption made a man one's son, with mutual inheritance and the like.[^i8.153]
 
----
+Zaynab used to boast over the Prophet's other wives that their families had married them off, whereas God Most High had married her from above seven heavens,[^bukh7420] and that she was the daughter of his aunt.[^i8.153]
 
-## 4. The First to Join the Prophet ﷺ (20 AH)
-When Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ instituted the imperial payroll registers (*al-dawāwīn*), he dispatched twelve thousand dirhams to Zaynab as her state allowance. 
+According to one report with a *mursal* chain, a swoon came over the Prophet ﷺ while he was talking with [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; when it lifted he smiled, asked who would take Zaynab the good news, and recited the verse. ʿĀʾishah was seized with worry at what she had heard of Zaynab's beauty, and at the thought that Zaynab would boast of having been married from heaven.[^i8.153] In a report with a weak chain, Zaynab prostrated when she was told of the marriage.[^i8.153]
 
-Looking at the immense sum, she covered her eyes with her garment and cried: *“May Allāh forgive ʿUmar! Other sisters of mine were more capable of distributing this.”* When informed it was all for her, she ordered it poured beneath a cloth and commanded her maidservant Barzah bint Rāfiʿ to distribute handfuls to all the poor and orphans of her clan until not a dirham remained. Only eighty-five dirhams remained under the cloth, which she gave to Barzah (*al-Iṣābah*, 8:154; *Subul al-Hudā*, 11:204). She then raised her hands, praying:
-> *“O Allāh, let not the state stipend of ʿUmar reach me after this year!”* (*Subul al-Hudā*, 11:204).
+### The wedding feast and the veil
 
-### Death and Burial
-Allāh answered her prayer: Zaynab passed away in Medina in the year 20 AH at the age of fifty-three—the very first of the Mothers of the Believers to pass away after the Messenger of Allāh ﷺ, fulfilling the Prophetic prophecy (*al-Iṣābah*, 8:154; *Subul al-Hudā*, 11:204).
+The Prophet ﷺ married her in Madinah and invited the people to eat after the day had advanced.[^musl1428] [[Anas b. Mālik|Anas]] ﵁ said that he gave no wedding feast for any of his wives such as he gave for Zaynab: he slaughtered a sheep and fed the people bread and meat until they left it.[^musl1428] Anas's mother, Umm Sulaym, also sent a gift of *ḥays* in a stone vessel. The Prophet ﷺ had Anas invite people, who ate in circles of ten; they numbered about three hundred.[^musl1428]
 
-Caliph ʿUmar b. al-Khaṭṭāb ﵁ led her funeral prayer with four Takbīrs in the Prophet's Mosque. Her bier was borne into **[[Jannat al-Baqīʿ]]**, and she was lowered into her grave by her nephews Usāmah b. Zayd, Muḥammad b. ʿAbdillāh b. Jaḥsh, and ʿAbdullāh b. Abī Aḥmad b. Jaḥsh (*al-Iṣābah*, 8:154; *Subul al-Hudā*, 11:204).
+After the meal some guests sat talking. The Prophet ﷺ made as if to rise, and then rose, but three men remained seated. When they had at last gone and Anas told him, he went in; Anas tried to follow, but he let down the curtain between them, and God revealed, "O you who believe, do not enter the houses of the Prophet" (33:53).[^bukh4791]
 
----
+## In the Prophet's ﷺ household
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 11, pp. 201–205 (*Faḍāʾil Umm al-Muʾminīn Zaynab bint Jaḥsh*).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8, pp. 153–156, entry no. 11226 (*Zaynab bint Jaḥsh*).
+ʿĀʾishah said that Zaynab was the one among his wives who rivalled her in standing with him. She had never seen a woman better in religion, more God-fearing, more truthful, more dutiful to kin or more charitable, nor one who spent herself more in the work by which she gave charity and drew near to God, except for a flare of sharpness from which she was quick to return.[^musl2442] [[Umm Salamah]] ﵂ is reported to have said that Zaynab was pleasing to the Prophet ﷺ, who was often with her, and that she was righteous, fasted and prayed much, and gave the earnings of her handiwork to the poor.[^i8.154]
+
+The Prophet's wives once sent Zaynab to him to ask for equal treatment with "the daughter of [[Abū Quḥāfah]]", meaning ʿĀʾishah. She spoke at length against ʿĀʾishah until ʿĀʾishah saw that he would not mind her answering; when ʿĀʾishah had done so, he smiled and said, "She is the daughter of [[Abū Bakr al-Ṣiddīq|Abū Bakr]]."[^musl2442] The Prophet ﷺ used to drink honey at Zaynab's and stay with her, and ʿĀʾishah and [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ agreed that whichever of them he visited next would ask whether he had eaten *maghāfīr*. He replied that he had only drunk honey at Zaynab's, and swore not to take it again.[^bukh4912]
+
+During the affair of the slander against ʿĀʾishah, the Prophet ﷺ asked Zaynab what she knew or had seen. She answered, "Messenger of God, I guard my hearing and my sight; by God, I know nothing but good." ʿĀʾishah said that God had protected her through her scruple, although she was her rival; her sister Ḥamnah, however, contended on Zaynab's behalf and perished with those who perished.[^bukh4141]
+
+At [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ had ʿĀʾishah, Umm Salamah and Zaynab stay with him by turns, a few days each, while his other wives were in the stronghold of the Banū Ḥārithah.[^s4.367] A wife named Zaynab, whose father is not named, was with him together with Umm Salamah throughout the siege of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]]; he pitched a tent for each and prayed between the two.[^s5.383]
+
+It is said that Zaynab once sent back the share of a slaughtered animal that ʿĀʾishah sent her, and did so again as it was increased, after which the Prophet ﷺ declared that he would not go in to his wives for a month.[^s12.72] On a pilgrimage, the camel of [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ knelt down, and the Prophet ﷺ asked Zaynab, who had mounts to spare, to lend her one. She replied, "Am I to lend to your Jewess?" Angered, he shunned her until Rabīʿ al-Awwal, when he went in to her and was reconciled.[^s11.215] That was the month in which he died, and she gave him a prized slave girl.[^s11.219]
+
+## Devotion, charity and narration
+
+Zaynab was skilled with her hands: she tanned and stitched leather and gave the proceeds in charity.[^i8.154] The Prophet ﷺ told his wives that the quickest of them to join him would be the one with the longest hand, and they used to compare their hands. ʿĀʾishah said that the longest in hand among them was Zaynab, because she worked with her hand and gave charity.[^musl2452] After his death the wives would stretch their arms along the wall to compare them, until Zaynab, a short woman, died; they then understood that he had meant length of hand in charity.[^s11.203]
+
+The Prophet ﷺ called her *awwāhah*. In one report he was dividing spoil among some of the [[al-Muhājirūn|Muhājirūn]] when Zaynab spoke and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ rebuked her; the Prophet said, "Leave her be, ʿUmar, for she is *awwāhah*."[^i8.154] In another he came with ʿUmar upon her praying and supplicating. Asked what the word meant, he is reported to have said that it is one who is humble and imploring.[^s11.203]
+
+She narrated ḥadīth from the Prophet ﷺ. Among those who narrated from her were her brother's son Muḥammad b. ʿAbdillāh b. Jaḥsh, Umm Ḥabībah bint Abī Sufyān, Zaynab bint Abī Salamah, Kulthūm bint al-Muṣṭaliq and her freedman Madhkūr.[^i8.154] One of her reports is that the Prophet ﷺ came to her in alarm, saying, "Woe to the Arabs from an evil that has drawn near," for an opening had been made that day in the barrier of Yaʾjūj and Maʾjūj. She asked whether they would be destroyed while the righteous were among them, and he said, "Yes, when wickedness becomes much."[^bukh3346] When her brother died she applied perfume, saying that she had no need of it but had heard the Prophet ﷺ forbid a believing woman to mourn any dead person more than three nights, except a husband, for whom it is four months and ten days.[^musl1487]
+
+## After the Prophet ﷺ
+
+Neither Zaynab nor Sawdah performed the pilgrimage after the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], because of what the Prophet ﷺ had told his wives about staying at home afterwards; both swore that no riding beast would move them after him.[^b10.108]
+
+When ʿUmar sent Zaynab her stipend, she said that others of her sisters were better able to share it out, and on being told that it was all hers, screened herself from it. She had it poured out and covered, and had Barzah bint Rāfiʿ take it by the handful to families among her kin and orphans. When Barzah said that they too had a share in it, Zaynab gave her what was left under the garment, eighty-five dirhams. She then prayed that no stipend from ʿUmar should reach her after that year, and she died.[^s11.204] In another report the stipend was twelve thousand, which she took for one year only, calling such money a trial and dividing it among her kin and the needy. ʿUmar then sent her a thousand dirhams to keep, and she gave that away too.[^i8.155]
+
+## Death
+
+Zaynab died in the caliphate of ʿUmar,[^s11.204] in the year 20 AH.[^i8.154] She was the first of the Prophet's ﷺ wives to die after him.[^i8.154] As death approached she said that she had prepared her own shroud and that ʿUmar would send another, and asked that one of the two be given away.[^i8.154] ʿUmar sent five cloths, in which she was shrouded, and her sister Ḥamnah gave away the shroud Zaynab had prepared. ʿĀʾishah said, "She has gone, praiseworthy and devoted in worship, the refuge of orphans and widows."[^i8.155]
+
+ʿUmar led the funeral prayer over her with four *takbīrs*. He would have liked to lay her in her grave himself, and asked the Prophet's wives who should do so; they answered that it should be one who used to see her in her lifetime.[^s11.204] She was buried in [[Jannat al-Baqīʿ|al-Baqīʿ]], and is said to have been the first for whom a covered bier was made.[^b10.108]
+
+## Disputed points
+
+**Year of the marriage.** It is placed in year 3 AH, and also said to have been in year 5;[^i8.153] Maʿmar b. al-Muthannā's report gives year 3, with years 4 and 5 also mentioned.[^s11.201] Another account puts it in year 4, or, it is said, year 5.[^s12.63]
+
+**What he concealed.** Al-Qāḍī judges the soundest view to be that of the exegetes, including the report of ʿAlī b. Ḥusayn that the Prophet ﷺ concealed his knowledge that he would marry her.[^s12.10]
+
+**The wedding guests.** Against the figure of about three hundred,[^musl1428] another report from Anas puts those who ate the *ḥays* at seventy-one, with doubt whether it was seventy-two.[^s11.202] A report graded sound says that he filled the Muslims with bread and meat, and it is suggested as possible that this followed the other feast.[^s11.202]
+
+**The longest hand.** In [[al-Bukhārī]]'s wording the wives measured with a reed, Sawdah proved longest in hand, and the wording appears to make her the first to join him.[^bukh1420] Muslim's report names Zaynab.[^musl2452] The editor of Muslim holds that the impression that Sawdah was first is void by consensus.[^musl2452b] Another report has the Prophet ﷺ say "the best of you" is the longest in hand, and explain that he meant the most skilled with her hands.[^s11.203]
+
+**Age.** Al-Wāqidī said that she was thirty-five when the Prophet ﷺ married her and fifty when she died; ʿUmar b. ʿUthmān al-Ḥajabī gave fifty-three years.[^i8.155]
+
+**The funeral.** Al-Shaʿbī is reported as saying that he prayed over her with ʿUmar, though he did not live in ʿUmar's time;[^s11.204] in another transmission it is ʿAbd al-Raḥmān b. Abzā who told al-Shaʿbī that he had done so.[^i8.154]
+
+**The Prophet's ﷺ final illness.** It is said that his illness grew severe in Zaynab's house, but [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that it was in the house of [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂ (see [[Wafāt al-Nabī]]).[^s12.235]
+
+**Her name among her sisters.** Yūnus b. Mughīth claimed that all the daughters of Jaḥsh were named Zaynab.[^i8.155]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh1420]: *Ṣaḥīḥ al-Bukhārī*, no. 1420.
+[^bukh3346]: *Ṣaḥīḥ al-Bukhārī*, no. 3346.
+[^bukh4141]: *Ṣaḥīḥ al-Bukhārī*, no. 4141.
+[^bukh4791]: *Ṣaḥīḥ al-Bukhārī*, no. 4791.
+[^bukh4912]: *Ṣaḥīḥ al-Bukhārī*, no. 4912.
+[^bukh7420]: *Ṣaḥīḥ al-Bukhārī*, no. 7420.
+[^musl1428]: *Ṣaḥīḥ Muslim*, no. 1428.
+[^musl1487]: *Ṣaḥīḥ Muslim*, no. 1487.
+[^musl2442]: *Ṣaḥīḥ Muslim*, no. 2442.
+[^musl2452]: *Ṣaḥīḥ Muslim*, no. 2452.
+[^musl2452b]: *Ṣaḥīḥ Muslim*, no. 2452, editor's note (taḥqīq).
+[^s3.225]: *Subul al-Hudā*, 3:225, from Ibn Isḥāq.
+[^s3.228]: *Subul al-Hudā*, 3:228, from Ibn Isḥāq.
+[^s4.367]: *Subul al-Hudā*, 4:367.
+[^s5.383]: *Subul al-Hudā*, 5:383.
+[^s11.201]: *Subul al-Hudā*, 11:201.
+[^s11.202]: *Subul al-Hudā*, 11:202, from Ibn Saʿd, Ibn Abī Shaybah and Ibn Manīʿ.
+[^s11.203]: *Subul al-Hudā*, 11:203, from al-Bukhārī, Muslim, al-Ṭabarānī, Abū Yaʿlā and Abū ʿUmar.
+[^s11.204]: *Subul al-Hudā*, 11:204, from Ibn al-Jawzī, al-Ṭabarānī, al-Bazzār and Ibn Abī Khaythamah.
+[^s11.215]: *Subul al-Hudā*, 11:215–216, from Abū ʿUmar al-Mullā.
+[^s11.219]: *Subul al-Hudā*, 11:219, from Ibn Abī Khaythamah, from Abū ʿUbaydah Maʿmar b. al-Muthannā.
+[^s12.10]: *Subul al-Hudā*, 12:10.
+[^s12.11]: *Subul al-Hudā*, 12:11.
+[^s12.63]: *Subul al-Hudā*, 12:63.
+[^s12.72]: *Subul al-Hudā*, 12:72, from Ibn Ḥabīb.
+[^s12.235]: *Subul al-Hudā*, 12:235.
+[^i4.31]: *al-Iṣābah*, no. 4601 (4:31).
+[^i8.153]: *al-Iṣābah*, no. 11227 (8:153), in part from Ibn Saʿd by way of al-Wāqidī; her mother's name is printed there as Umayyah.
+[^i8.154]: *al-Iṣābah*, no. 11227 (8:154), from Abū ʿUmar, al-Wāqidī, Ibn Saʿd, al-Ṭabarānī and others.
+[^i8.155]: *al-Iṣābah*, no. 11227 and no. 11228 (8:155), in part with a chain that includes al-Wāqidī.
+[^b10.107]: *al-Bidāyah wa-l-Nihāyah*, 10:107.
+[^b10.108]: *al-Bidāyah wa-l-Nihāyah*, 10:108.
