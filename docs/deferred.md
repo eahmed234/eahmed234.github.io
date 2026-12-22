@@ -583,3 +583,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · K 4324 — al-Bukhārī prints «عبد الله بن أمية»; *Subul* 5:389 lists «عبد الله بن أبي أمية» among the dead; reading taken: each as printed, not identified
 - 2026-12-22 · rewrite · S5.383 — «زينب» with the Prophet ﷺ at the siege has no father's name; reading taken: "Zaynab", unlinked
 - 2026-12-22 · verify · S5.407.03 — 5:407 prints «عروة بن عقبة» (a likely misprint) for the report that ʿAttāb and Muʿādh were already left in Makkah before Hawāzin; reading taken: "It is also reported", no one named
+
+## Kutub al-Nabī ﷺ ilā al-Mulūk
+- 2026-12-22 · ledger · S11.344.11 — the word order of «يوم مات بالمدينة وهو بالحبشة» is loose; reading taken: the prayer in Madinah, the death in Abyssinia
+- 2026-12-22 · ledger · S11.345.01–02 — unclear where Muslim's words end and whose «وليس هو أصحمة…» is; reading taken: separate entries, Muslim to be cited from Muslim itself
+- 2026-12-22 · ledger · S11.348.03, .06 — «وقارب الأمس» and «قوما فيهم أمتي» look corrupt; reading taken: "came near to the matter"; the second sentence not rendered as a statement
+- 2026-12-22 · ledger · S11.349.07 — unclear whether «ووصلت الهدايا… سنة سبع وقيل: سنة ثمان» is in the letter; reading taken: the author's narrative
+- 2026-12-22 · ledger · S11.350.02 — «أحد بني المهلب» may be a misprint; reading taken: as printed
+- 2026-12-22 · ledger · S11.352.04 — Khalīfah's «سنة خمس» against year six for the truce on 11:344; reading taken: as printed, attributed to Khalīfah
+- 2026-12-22 · ledger · S11.352.10, S11.353.14 — «عدة» and «كبعرة» look like misprints for Gaza; reading taken: no place to be cited from them
+- 2026-12-22 · ledger · S11.353.11 — the first-person «فدخلت عليه فسألني» names no speaker; reading taken: as the narrative reads (Diḥyah), not to be cited for who spoke
+- 2026-12-22 · ledger · S11.353.13 — «قلت لي الشام… من قدم هذا» for «قلب… قوم»; reading taken: "turn al-Shām inside out… a man of this one's people"
+- 2026-12-22 · ledger · S11.356.04–05 — «خالفهم عن ملكه» and the sentence after it are garbled; reading taken: cite only that he stayed at Ḥimṣ and did not intend an advance
+- 2026-12-22 · ledger · S11.358.07 — «وبعث به مع السائب» does not say which letter; reading taken: the reply, the first having gone with ʿAmr b. Umayyah
+- 2026-12-22 · ledger · S11.361.02 — «واسمه: أبرويز» follows the chapter heading; reading taken: it names Kisrā
