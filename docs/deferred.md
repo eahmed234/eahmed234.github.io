@@ -470,3 +470,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · I8.405.05 — «حتى أمسى سبعا أو قريبها» gives no unit and may be a misprint (perhaps «سنة»); reading taken: no duration stated
 - 2026-12-22 · ledger · I8.405.10 — «حتى قدم بين المدينة», likely «قدم بي»; reading taken: "until he came to Madinah"
 - 2026-12-22 · ledger · I8.406.07 — «حتى جاء عمار بن ياسر فأصلحها» is likely a misprint; reading taken: the verb is left in Arabic in the ledger, the taking of the child rests on I8.406.08
+- 2026-12-22 · ledger · S11.187.07 — «ليلى بنت خيثمة», «أبي حثمة» at 2:363; reading taken: as printed
+- 2026-12-22 · ledger · S11.187.09 — Barrah is called the Prophet's ﷺ aunt and also «بنت عمه أبي طالب»; reading taken: the second phrase left out
+- 2026-12-22 · ledger · S11.187.13 — «وحملت», likely «وحلت»; reading taken: her waiting period ended
+- 2026-12-22 · ledger · S11.188.12 — «يسترضاني وأنا أكبر منه» does not read; reading taken: not to be used, S11.188.11 gives the sense
+- 2026-12-22 · ledger · S11.188.15 — «درهمين … ورحلتين» looks corrupt; reading taken: only the pillow to be used
+- 2026-12-22 · ledger · S11.189.05–06 — «تجداني», «ثقالي», «فعضدت» unclear; reading taken: he announced his coming that night; she prepared barley and fat
+- 2026-12-22 · ledger · S11.189.12 — who says «يا أم عبد»; reading taken: a note names neither speaker nor hearer
+- 2026-12-22 · ledger · S11.190.01 — «وأنا وأم سلمة جالستان» in a report where Umm Salamah herself is the one addressed; reading taken: as printed
+- 2026-12-22 · ledger · S11.191.07 — three children here, four at 11:187 (with Ruqayyah); reading taken: both kept as printed
+- 2026-12-22 · ledger · S11.191.08 — «سلمة أبو عمر»; reading taken: some said Salamah, and most hold that view; Abū ʿUmar not named
+- 2026-12-22 · ledger · S11.191.11 — ʿUmar nine at the Prophet's ﷺ death yet born in al-Ḥabashah «في السنة الثانية من الهجرة»; reading taken: as printed, no Hijrī year derived
