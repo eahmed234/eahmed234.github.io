@@ -552,3 +552,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · B11.250.01 — «في هذه السنة» is not named on the page (the year heading at 11:227 is 51); reading taken: "in this year", the year not stated from this line
 - 2026-12-22 · verify · I8.322.03 — whose brother «فروة أخيه» is (Abū Ruhm's or Ḥuwayṭib's) is unclear; reading taken: the page's order kept, "Farwah, his brother"
 - 2026-12-22 · fix · I 8:324 — «والأول أثبت» (Ibn Ḥajar's preference) does not say whether 49 or 51 is meant; reading taken: the note names no preferred year and leaves the verdict out
+
+## Makkah al-Mukarramah
+- 2026-12-22 · ledger · S1.141.02 — «ثم مدت منهما الأرض» looks like a slip for «منه»; reading taken: "from it"
+- 2026-12-22 · ledger · S1.155.04, S1.157.01 — the dimensions of Ibrāhīm's building differ between Abū Jahm's report (breadth 30 cubits) and Ibn Isḥāq's (32), not reconciled on these pages; reading taken: each given as its own report
+- 2026-12-22 · ledger · S1.159.09 — «فدفن بالحجون مما يلي باب الكعبة» is unclear as to Hājar's and Ismāʿīl's burial place; reading taken: as printed
