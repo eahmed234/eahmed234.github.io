@@ -437,3 +437,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥafṣah bint ʿUmar
 
 - 2026-12-22 · ledger · I8.85.04, I8.86.04 — 8:85 says Khunays died at Madinah after being present at Badr, 8:86 that he was killed at Uḥud in year 3; reading taken: each entry as printed, the two not reconciled
+- 2026-12-22 · ledger · S11.185.07 — 11:185 names her maternal uncles who came in to her as «(حذافة)» and ʿUthmān, sons of Maẓʿūn, while 11:186 lists ʿUthmān, ʿAbdullāh and Qudāmah; reading taken: kept as printed
+- 2026-12-22 · ledger · S11.186.11–13 — how far «رواه أبو بكر بن أبي خيثمة» reaches, and whether her charge to ʿAbdullāh and the endowment belong to the second «قيل»; reading taken: no narrator named for year 45, no date drawn for the charge
