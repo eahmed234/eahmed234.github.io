@@ -50,7 +50,7 @@ AGENT=copilot MODEL=claude-sonnet-4.5 AUDIT_MODEL=claude-opus-4.5 ./rewrite-queu
 ```
 
 `AUDIT_MODEL` is the model of the blind audit (and of its fix, unless `FIX_MODEL` is set). It defaults
-to `opus`, which is Claude Code's name, so with Copilot give the full name of the newest Opus that
+to `sonnet`, which is Claude Code's name, so with Copilot give the full name of the newest Opus that
 `/model` lists; the script stops and says so if you leave it out.
 
 Then read the new note, its ledger in `ledger/`, `review/<note>.verify.md`, and the blind audit's

@@ -9,7 +9,7 @@
 #   JOBS=5 ./rewrite-queue.sh list.txt # notes worked on at the same time (default 3; 1 with AGENT=copilot)
 #   JOBS=1 ./rewrite-queue.sh list.txt # one after the other in this folder, with live progress
 #   FIX_RESUME=0 FIX_CHECK=0 ./rewrite-queue.sh list.txt   # always a fresh fix session / no check of the fix
-#   AUDIT_MODEL=opus FIX_MODEL=sonnet ./rewrite-queue.sh  # models for the blind audit and its fix
+#   AUDIT_MODEL=opus ./rewrite-queue.sh  # the blind audit and its fix on Opus (every step is on Sonnet by default)
 #                                      # (per-step: LEDGER_MODEL REWRITE_MODEL VERIFY_MODEL RESTYLE_MODEL AUDIT_MODEL FIX_MODEL CHECK_MODEL)
 #   RESTYLE=0 SAHIHAYN=0 ./rewrite-queue.sh list.txt   # leave out the readability pass / the Ṣaḥīḥayn pass
 #   COVERAGE=0 ./rewrite-queue.sh list.txt   # a person's note: leave out the passes that read the chapters about them
@@ -118,7 +118,7 @@ RESTYLE="${RESTYLE:-1}"                # RESTYLE=0: no readability pass
 SAHIHAYN="${SAHIHAYN:-1}"              # SAHIHAYN=0: no pass for the Bukhārī and Muslim reports
 COVERAGE="${COVERAGE:-1}"              # COVERAGE=0: no chapters pass and no coverage pass for a person's note
 COVERAGE_MIN="${COVERAGE_MIN:-5}"      # the coverage pass runs if at least this many chapters name the person
-AUDIT_MODEL="${AUDIT_MODEL:-opus}"     # the blind audit: the reading that must catch what the others missed
+AUDIT_MODEL="${AUDIT_MODEL:-sonnet}"   # the blind audit: the reading that must catch what the others missed (Sonnet 5.6 matched Opus 5.6: docs/handbook.md)
 FIX_MODEL="${FIX_MODEL:-$AUDIT_MODEL}" # applies the blind report, when the verifier's session cannot be resumed
 CHECK_MODEL="${CHECK_MODEL:-$MODEL}"   # reads what the fix changed
 FIX_RESUME="${FIX_RESUME:-1}"          # FIX_RESUME=0: every fix in a fresh session on FIX_MODEL
@@ -130,7 +130,7 @@ case "$AGENT" in
   copilot)
     command -v copilot > /dev/null || { echo "GitHub Copilot CLI (copilot) is not installed — see docs/collaborating.md."; exit 1; }
     for m in "$LEDGER_MODEL" "$REWRITE_MODEL" "$VERIFY_MODEL" "$RESTYLE_MODEL" "$AUDIT_MODEL" "$FIX_MODEL" "$CHECK_MODEL"; do
-      case "$m" in sonnet|opus|haiku) echo "With AGENT=copilot, give Copilot's full model names, e.g. MODEL=claude-sonnet-4.5, and AUDIT_MODEL too (it defaults to 'opus') — run copilot, then /model, to list them. Stopping."; exit 1 ;; esac
+      case "$m" in sonnet|opus|haiku) echo "With AGENT=copilot, give Copilot's full model names, e.g. MODEL=claude-sonnet-4.5, and AUDIT_MODEL too (it defaults to 'sonnet') — run copilot, then /model, to list them. Stopping."; exit 1 ;; esac
     done ;;
   *) echo "AGENT must be claude or copilot — stopping."; exit 1 ;;
 esac

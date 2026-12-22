@@ -128,7 +128,21 @@ passes out. A person's note is fuller when the great battles have been ledgered 
 
 Added after a comparison on 2026-12-15 (five notes by subagents against the script's last four): parallel work
 was about three times faster; dropping the verify step raised the errors the blind audit found from 2.3 to
-3.8 per 100 claims, so it stays; a Sonnet blind audit missed the one major error Opus found, so Opus stays.
+3.8 per 100 claims, so it stays; a Sonnet blind audit missed the one major error Opus found, so the audit stayed on Opus (5.5) then.
+
+**The blind audit moved to Sonnet on 2026-12-22**, when both models went to 5.6. Five long or hard notes were put back
+as they stood before their first fix (Ṭalḥah, Maʾsāt Biʾr Maʿūnah, Khaybar, al-Isrāʾ, Wafāt al-Nabī) and audited
+blind by each model, without ledgers, reports or git history. Of the 29 errors Opus 5.5 had found there:
+
+| | Majors found (of 5) | Minors found (of 24) | All findings | Cost, five notes |
+| --- | --- | --- | --- | --- |
+| Opus 5.6 | 4 | 13 | 50 | $6.49 |
+| Sonnet 5.6 | 4 | 15 | 66 | $3.88 |
+
+Both missed the same major. Every Arabic quotation in Sonnet's findings is on the page it cites, and three majors it graded
+above Opus or found alone were checked on the page and are right. It grades harder and reports more GAPs, so more notes may go to
+a re-audit. The fix in a fresh session (`FIX_MODEL`) follows the audit's model; that step was not compared. `AUDIT_MODEL=opus`
+brings Opus back; run it on a few notes now and then, since writer and auditor are now the same model.
 
 - **`JOBS`** (default 3; 1 with Copilot) is how many notes are worked on at once. Each has its own checkout (a
   git worktree under `~/.local/state/nabiwiki-queue`, or `QUEUE_WORK`) on a branch `queue/<id>`, and is merged
