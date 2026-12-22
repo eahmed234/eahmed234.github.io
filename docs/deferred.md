@@ -503,3 +503,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-22 · ledger · I8.140.10 — the voice in the dream says «يا أمير المؤمنين», where «أم المؤمنين» would be expected; reading taken: the print kept and not to be quoted
 - 2026-12-22 · ledger · I8.142.06 — a freedman is printed «سالم بن سوال», possibly a misprint; reading taken: kept as printed, better left out of the note
+- 2026-12-22 · ledger · S11.193.06 — the paragraph on her first marriage opens with «ويوم هجرتها إلى الحبشة», which does not connect; reading taken: the words not rendered
+- 2026-12-22 · ledger · S11.193.10, S11.196.11 — the marriage is dated «سنة تسع» at 11:193 and «سنة سبع» at 11:196 (and year six from Abū ʿUbaydah, S11.194.04); reading taken: each as printed, no year tag from these pages
+- 2026-12-22 · ledger · S11.193.11 — «والأول النسب» looks corrupt and what «الأول» is stays open; reading taken: the amounts given with no preference
+- 2026-12-22 · ledger · S11.193.14 — the second dream's words run on from «فقال:» across a line break; reading taken: «يا أم المؤمنين» is the visitor's address
+- 2026-12-22 · ledger · S11.194.03 — «فسمع تمازح النبي … وهو يقول» is garbled, so who says «ما هو إلا أن تركتك» is not clear; reading taken: evidently Abū Sufyān, the Prophet ﷺ answering «يا أبا حنظلة»
+- 2026-12-22 · ledger · S11.196.08 — «وروى النجاشي» is garbled and the speaker of the possibility unnamed; reading taken: only the possibility given, no one named
+- 2026-12-22 · ledger · S11.197.02, S11.197.03 — the two difficulties with the report of ʿĀʾishah print «عبيد الله» where ʿAbdullāh seems meant; reading taken: as printed, the second not to be used of her husband
