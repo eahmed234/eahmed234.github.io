@@ -68,7 +68,7 @@ When a mounted party of Banū Tamīm came to the Prophet ﷺ, [[Abū Bakr al-Ṣ
 
 ## Al-Zibriqān and ʿAmr b. al-Ahtam
 
-Qays b. ʿĀṣim, al-Zibriqān and ʿAmr b. al-Ahtam sat with the Prophet ﷺ. Al-Zibriqān boasted that he was the chief of Tamīm, obeyed among them, who secured their rights and protected them from wrong, and said, pointing to ʿAmr, that ʿAmr knew it. ʿAmr said that he was strong in argument, defended his side and was obeyed by those close to him. Al-Zibriqān complained that ʿAmr knew of him other than what he had said and was kept from saying it only by envy. ʿAmr then denounced him as mean in his maternal uncles, new to wealth, foolish in his children and hated in the clan. He explained that he had spoken the truth both times: when pleased he said the best he knew, and when angry the ugliest he found. The Prophet ﷺ said, "Truly, some eloquence is sorcery."[^s6.291]
+Qays b. ʿĀṣim, al-Zibriqān and ʿAmr b. al-Ahtam sat with the Prophet ﷺ. Al-Zibriqān boasted that he was the chief of Tamīm, obeyed among them, who secured their rights and protected them from wrong, and said, pointing to ʿAmr, that ʿAmr knew it. ʿAmr said that al-Zibriqān was strong in argument, defended his side and was obeyed by those close to him. Al-Zibriqān complained that ʿAmr knew of him other than what he had said and was kept from saying it only by envy. ʿAmr then denounced him as mean in his maternal uncles, new to wealth, foolish in his children and hated in the clan. He explained that he had spoken the truth both times: when pleased he said the best he knew, and when angry the ugliest he found. The Prophet ﷺ said, "Truly, some eloquence is sorcery."[^s6.291]
 
 ## Other reports about Banū Tamīm
 
