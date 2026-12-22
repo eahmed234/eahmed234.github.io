@@ -444,3 +444,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · verify · I8.86.18 — «بين أبي هريرة وأبي سعيد»: which Abū Saʿīd is not stated; reading taken: named "Abū Saʿīd", not linked
 - 2026-12-22 · verify · S12.79.01 — «للشفاء»: which al-Shifāʾ is not stated on the page; reading taken: "al-Shifāʾ", not linked
 - 2026-12-22 · fix · S 11:185 — «خالاها (حذافة) وعثمان ابنا مظعون» looks like a misprint: 11:186 names no Ḥudhāfah among her maternal uncles; reading taken: "her maternal uncles, sons of Maẓʿūn", neither named
+
+## Zaynab bint Jaḥsh
+- 2026-12-22 · ledger · I8.153.07 — whether the sentence on her boasting over the other wives continues ʿĀʾishah's words; reading taken: stated with no speaker named
+- 2026-12-22 · ledger · I8.153.09 — «وأخرى هي أعظم وأشرق», perhaps «وأشرف»; reading taken: as printed
+- 2026-12-22 · ledger · I8.154.04–05 — where Abū ʿUmar's words end; reading taken: only her former name Barrah and its change attributed to him
+- 2026-12-22 · ledger · I8.154.07 — whether "the first of the Prophet's wives to die after him" is part of al-Shaʿbī's report or the author's; reading taken: given within the passage al-Ṭabarānī's report opens, not separately attributed
+- 2026-12-22 · ledger · I8.154.12 — «تتصدق به في سبيل» is short of a word; reading taken: "in the way [of God]"
+- 2026-12-22 · ledger · I8.155.05 — married at 35 and died in year 20 aged 50 do not agree with a marriage in year 3 or 5; reading taken: both ages (50, and 53 from ʿUmar b. ʿUthmān al-Ḥajabī) given as reported, nothing computed
