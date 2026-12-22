@@ -681,3 +681,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · K2097.01, M715.01 — the camel reports name no campaign, and one version of M 715 puts the journey between Makkah and Madinah; reading taken: the reports as worded, with a note that the expedition is not named
 - 2026-12-22 · ledger · M3012.01 — Muslim's text names no campaign, while *Subul* 5:178 quotes it with «في غزوة ذات الرقاع»; reading taken: the placing is *Subul*'s, not Muslim's
 - 2026-12-22 · ledger · K4130.01 — printed «بنحل» (K 4137 has «بنخل»); reading taken: Nakhl, with a note
+
+## Wafd Banī Tamīm
+- 2026-12-22 · ledger · S6.287.04 — the sentence listing the delegates puts their names after «عن», with a verb apparently missing; reading taken: the names are members of the delegation, not the narrators' source
+- 2026-12-22 · ledger · S6.287.07 — «فجعل وفد بني تميم واستبطئوه» looks defective; reading taken: the delegation found the Prophet ﷺ slow in coming and called to him
+- 2026-12-22 · ledger · S6.291.04 — unclear whether the question about Banū Tamīm is still Ibn Isḥāq's report; reading taken: separate statement, no narrator named
