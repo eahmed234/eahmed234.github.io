@@ -572,3 +572,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Madīnah al-Munawwarah
 - 2026-12-22 · fix · K 1888 — ledger has no entry for «ما بين بيتي ومنبري روضة من رياض الجنة»; *Subul* 3:321 prints «بيته وقبره»; reading taken: al-Bukhārī's "house and minbar", cited to no. 1888
 - 2026-12-22 · fix · S 5:3 — ledger of this note has no entry for «ورد الله الذين كفروا بغيظهم لم ينالوا خيرا»; reading taken: Allah turned the confederates back without their gaining any good, cited to 5:3
+
+## Ghazwat Muʾtah
+- 2026-12-22 · rewrite · S6.157.03 — Khalīfah b. Khayyāṭ's year 7 is reported beside "the known" year 8, not expressly rejected; reading taken: no year tag (old note had 8-ah), both years in date_hijri and Disputes
+- 2026-12-22 · rewrite · S6.149.05 — *Subul* 6:149 prints Ibn ʿUmar's count as sixty-odd, against K 4261 and 6:158 (ninety-odd); reading taken: ninety-odd from al-Bukhārī, the sixty not mentioned
