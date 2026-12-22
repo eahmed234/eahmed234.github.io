@@ -729,3 +729,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Fatḥ Makkah
 - 2026-12-22 · fix · S 5:204–260 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the replies to Abū Sufyān, the report that Budayl did not leave Makkah, «ما يدريك يا عمر», the key, «موضع قبته», Abū Quḥāfah's daughter, the gloss on «لا تغزى»; reading taken: as the pages have them, in the note
+
+## Ghazwat Badr al-Kubrā
+- 2026-12-22 · fix · S 4:27, 4:32, 4:34–35, 4:43, 4:54–55, 4:64, 4:74, 4:76–77, 4:85, 4:87 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger for these pages): the other youth who struck Abū Jahl, the five youths who gave way, the first of the Anṣār killed, al-Aswad at the cistern, ʿUtbah's words, Qatādah on the five thousand, those thrown in the well, ʿĀʾishah's report, the third man put to death, the figure of 319, the old man's name; reading taken: as the pages have them, in the note
