@@ -5,7 +5,7 @@ aliases:
   - Medina
   - Ṭaybah
   - Ṭābah
-  - Dār al-Hijrah
+  - Yathrib
 type: place
 tags:
   - place
@@ -13,43 +13,122 @@ tags:
   - medina
   - hijrah
   - unverified
-location_coords: "The central Ḥijāzī volcanic plateau, flanked by volcanic tracts (al-Lābatayn)"
-key_sanctuaries:
-  - "al-Masjid al-Nabawī al-Sharīf"
-  - "al-Rawḍah al-Sharīfah"
+location: "Between two lava fields; its sanctuary lies between ʿAyr and Thawr"
+primary_events:
+  - "[[al-Hijrah ilā al-Madīnah]]"
+  - "[[Ghazwat al-Khandaq]]"
+  - "[[Wafāt al-Nabī]]"
+key_landmarks:
+  - "al-Masjid al-Nabawī"
   - "Masjid Qubāʾ"
-  - "Jannat al-Baqīʿ"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 281–360)"
+  - "[[Jannat al-Baqīʿ]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 281–321)"
 ---
 
 # al-Madīnah al-Munawwarah (المدينة المنورة)
-*The Illuminated City — The Capital of Prophethood and Haven of the Faithful*
+*The city of the Prophet's ﷺ emigration and his sanctuary*
 
-## 1. Topography & Sanctification as a Divine Sanctuary (al-Ḥaram)
-Al-Madīnah al-Munawwarah is an oasis city situated upon a fertile volcanic plateau in the Ḥijāz, naturally fortified by its two extensive black basalt lava fields (*al-Lābatayn*): *Lābat Wāqim* to the east and *Lābat al-Wabarah* to the west (*Subul al-Hudā*, 3:318).
+**al-Madīnah al-Munawwarah** (Medina), formerly called Yathrib and also named Ṭābah and Ṭaybah, is the city to which the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ emigrated.[^bukh1871][^bukh1872][^bukh3905][^musl1384] He declared it a sanctuary,[^musl1362] built his mosque there,[^bukh428] and was buried where he died in it.[^s12.261][^s12.334]
 
-Just as Prophet Ibrāhīm ﵊ declared Makkah a sacred sanctuary, the Messenger of Allāh ﷺ established Medina as an inviolable sanctuary (*Ḥaram*):
-> «إِنِّي حَرَّمْتُ الْمَدِينَةَ مَا بَيْنَ لَابَتَيْهَا، لَا يُقْطَعُ عِضَاهُهَا وَلَا يُقْتَلُ صَيْدُهَا»
-> *"Indeed, I have made Medina a sacred sanctuary between its two lava fields: its thorny trees shall not be lopped, and its game shall not be hunted"* (*Subul al-Hudā*, 3:318).
+## Place and names
 
-Its sacred boundaries extend longitudinally between Mount ʿAyr in the south to Mount Thawr in the north, within which weapons of war may not be borne, blood may not be shed, and stray lost property may only be picked up by one publicly announcing it (*Subul al-Hudā*, 3:318–319).
+The Prophet ﷺ described the land of the emigration as a salty tract with date palms between two *lābahs*, which are the two *ḥarrahs*, or lava fields.[^bukh3905] Its sanctuary lies between ʿAyr and Thawr,[^musl1370] Thawr being a small mountain behind Uḥud.[^s3.319]
 
-## 2. Prophetic Renaming & Repudiation of Yathrib
-Prior to the Hijrah, the settlement was called **Yathrib** (يثرب). Upon his arrival, the Prophet ﷺ repudiated this ancient name due to its linguistic associations with blame (*tathrīb*) or corruption, renaming the city **al-Madīnah** (The City), **Ṭaybah**, and **Ṭābah** (The Pure and Wholesome) (*Subul al-Hudā*, 3:286–296).
+Its old name was Yathrib. The Prophet ﷺ said: «أمرت بقرية تأكل القرى، يقولون يثرب، وهي المدينة» ("I have been commanded to a town that consumes towns; they call it Yathrib, and it is al-Madīnah").[^bukh1871] In a report with a good chain, he said that whoever calls Madinah Yathrib should ask Allah's forgiveness, for it is Ṭābah.[^s3.296] The dislike of the old name is explained either from *tharab*, corruption, or from *tathrīb*, taking someone to task for a sin. Where the Qurʾān uses the name, it reports the words of the hypocrites.[^s3.296] The names collected for the city reach ninety-five.[^s3.286]
 
-The Prophet ﷺ invoked divine blessing upon the city:
-> «اللَّهُمَّ حَبِّبْ إِلَيْنَا الْمَدِينَةَ كَحُبِّنَا مَكَّةَ أَوْ أَشَدَّ... وَبَارِكْ لَنَا فِي صَاعِنَا وَفِي مُدِّنَا...»
-> *"O Allāh! Endear Medina to us as our love for Makkah or even more... and bless for us our measuring vessel [Ṣāʿ] and our grain-measure [Mudd]..."* (*Subul al-Hudā*, 3:297).
+## Before the Hijrah
 
-He affirmed its spiritual purity, stating: «هَذِهِ طَابَةُ... تَنْفِي خَبَثَ أَهْلِهَا كَمَا يَنْفِي الْكِيرُ خَبَثَ الْحَدِيدِ» (*"This is Ṭābah... it purges its filth just as the bellows purges the dross of iron"*) (*Subul al-Hudā*, 5:469).
+It is said that the first to build houses and forts there, and to sow and plant, were the ʿAmālīq.[^s3.281] According to a report of [[Abū Hurayrah]] ﵁, introduced by "it has reached me", a group of the sons of Hārūn, bearers of the Torah, settled in Yathrib after the victory of Nebuchadnezzar over the Israelites, hoping to meet Muḥammad ﷺ, whom they found described in their book.[^s3.282]
 
-## 3. Capital of the Islamic Commonwealth
-Following **[[al-Hijrah ilā al-Madīnah]]** in 1 AH, the city underwent a total social and constitutional transformation:
-- **[[Bināʾ al-Masjid al-Nabawī]]**: The construction of the Prophet's Mosque and his dwellings upon the vacant land purchased from two orphaned youths of Banū al-Najjār (*Subul al-Hudā*, 3:321–325).
-- **[[al-Muʾākhāh]]**: The formal fraternal pact established in the home of **[[Anas b. Mālik]]** ﵁ between ninety companions — half Muhājirūn and half Anṣār — binding them in mutual financial solidarity and brotherhood (*Subul al-Hudā*, 3:358–360).
-- **[[Dustūr al-Madīnah]]**: The comprehensive civic covenant (*kitāb*) promulgated by the Prophet ﷺ uniting the Muhājirūn, **[[al-Aws]]**, **[[al-Khazraj]]**, and the Jewish tribes of Medina into a single commonwealth (*ummah wāḥidah*) (*Subul al-Hudā*, 3:384–390).
-- **The Central Necropolis**: The sanctification of **[[Jannat al-Baqīʿ]]** as the resting place of thousands of the Ṣaḥābah, alongside the final tomb of the Prophet ﷺ and his two successors **[[Abū Bakr al-Ṣiddīq]]** ﵁ and **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ inside his apartment (*Subul al-Hudā*, 3:279, 322; 12:44).
+In one narration, [[al-Aws]] and [[al-Khazraj]] came to Yathrib from Yemen. They lived for a long time in alliance with the Jews, until [[Banū Qurayẓah]] and [[Banū al-Naḍīr]] feared being overpowered and broke it.[^s3.284] A king from al-Shām, Abū Jubaylah, later had the nobles of the Israelites killed, and al-Aws and al-Khazraj became the mightiest of the city's people.[^s3.284][^s3.285]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 281–360 (*Jimāʿ Abwāb Baʿḍ Faḍāʾil al-Madīnah al-Sharīfah*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 469 (*Dhikr Ṭābah*).
+## In the Sīrah
+
+The [[al-Hijrah ilā al-Madīnah|Hijrah]] brought the Prophet ﷺ to Qubāʾ on a Monday of Rabīʿ al-Awwal in the thirteenth year of the mission.[^s3.253][^bukh3906] When he came, the city was stricken with fever, and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵄ fell ill. He prayed: "O Allah, make Madinah as beloved to us as [[Makkah al-Mukarramah|Makkah]], or more; bless us in our *ṣāʿ* and our *mudd* (two measures), make it healthy for us, and move its fever to [[al-Juḥfah]]."[^bukh1889]
+
+He bought the site of [[Bināʾ al-Masjid al-Nabawī|his mosque]], a place for drying dates that belonged to two orphans, Sahl and Suhayl,[^s3.335] and worked on the building with his Companions.[^bukh428][^s3.336] Houses for his wives were built beside it as they were needed.[^s3.348] In the city he [[al-Muʾākhāh|paired]] the [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] as brothers,[^s3.363] and [[Dustūr al-Madīnah|wrote a document]] between them in which he made a truce with the Jews.[^s3.382] He prayed toward [[Bayt al-Maqdis]] for sixteen or seventeen months before the [[Taḥwīl al-Qiblah|qiblah was turned]] to the Kaʿbah.[^bukh399]
+
+From Madinah he went out to intercept the caravan of [[Quraysh]], which led to [[Ghazwat Badr al-Kubrā|Badr]] in Ramaḍān of the year 2.[^s4.18][^s4.79] [[Banū Qaynuqāʿ]] [[Ghazwat Banī Qaynuqāʿ|broke the covenant and were expelled]].[^s4.179][^s4.180] In Shawwāl of the year 3 the army of Quraysh was met at [[Ghazwat Uḥud|Uḥud]], outside the city;[^s4.182] some of those who set out with the Prophet ﷺ turned back.[^bukh1884] [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr left]] after he besieged their fortresses.[^s4.323][^s4.324] When the confederates came against the city, the Muslims held them off with a [[Ghazwat al-Khandaq|trench]], dug on the advice of [[Salmān al-Fārisī]] ﵁.[^s4.364] [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], who had broken their treaty during that siege, were then fought.[^s5.3]
+
+In Rajab of the year 9 he set out from the city on the [[Ghazwat Tabūk|expedition of Tabūk]].[^s5.442] On the way back he said that there were people in Madinah who, held back by an excuse, had been with the army on every march and in every valley.[^bukh4423] When the city came into view he said: «هذه طابة» ("This is Ṭābah").[^bukh1872] He [[Wafāt al-Nabī|died]] in the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂,[^s12.261] and his grave was dug beneath the bed on which he had died.[^s12.334]
+
+## Merits
+
+On returning from a journey, when he saw the walls of Madinah, the Prophet ﷺ urged on his mount out of love for it.[^bukh1886] He asked Allah to put in it twice the blessing He had put in Makkah,[^bukh1885] and said that faith returns to Madinah as a snake returns to its hole.[^bukh1876]
+
+Angels stand at its entrances, and neither plague nor the Dajjāl enters it.[^bukh1880] The Dajjāl will tread every land but Makkah and Madinah; the city will shake its people three times, and Allah will bring out every unbeliever and hypocrite.[^bukh1881] He will come from the east making for Madinah and halt behind Uḥud; the angels will turn him toward al-Shām, where he will perish.[^musl1380]
+
+The Prophet ﷺ compared it to the smith's bellows, which drives out the dross while what is good shines. He said this when a Bedouin who had caught fever there asked to be released from his pledge and, refused three times, left.[^musl1383] The Hour will not come until the city expels its evil ones.[^musl1381] He foretold that Yemen, al-Shām and Iraq would be conquered and that people would move away with their families, though Madinah would be better for them, had they known.[^bukh1875] He promised to intercede or bear witness on the Day of Resurrection for whoever endured its hardship,[^musl1377] and, in another report, to intercede for whoever dies there.[^s3.306] Whoever plots against its people will melt as salt melts in water.[^bukh1877][^musl1387]
+
+Between his house and his grave is a garden of the gardens of Paradise, and praying in the mosque of Qubāʾ equals an *ʿumrah*.[^s3.321] On the night before his final illness began he was commanded to seek forgiveness for those buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s12.233]
+
+## The sanctuary
+
+The Prophet ﷺ said: «إن إبراهيم حرم مكة. وإني حرمت المدينة ما بين لابتيها. لا يقطع عضاهها ولا يصاد صيدها» ("Ibrāhīm made Makkah a sanctuary, and I have made Madinah a sanctuary between its two lava fields: its thorn trees are not to be cut and its game is not to be hunted").[^musl1362] No blood is to be shed between its two mountains, no weapon carried there for fighting, and no tree beaten except for fodder.[^musl1374] Whoever introduces an innovation in it, or shelters one who does, bears the curse of Allah, the angels and all people.[^musl1370] Most scholars hold on the strength of these words that it is a sanctuary, and more than ten Companions transmitted them.[^s3.318]
+
+## Its rank beside Makkah
+
+Scholars agreed that Makkah and Madinah stand above all other lands and differed over which of the two is superior. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, some of the Companions and most Madinans preferred Madinah; this is the view of Mālik and one of two reports from Aḥmad.[^s3.316] Abū al-Walīd al-Bājī, al-Qāḍī ʿIyāḍ and others transmit a consensus that the spot holding the Prophet's ﷺ body is superior even to the Kaʿbah.[^s3.315]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+
+[^bukh399]: *Ṣaḥīḥ al-Bukhārī*, no. 399.
+[^bukh428]: *Ṣaḥīḥ al-Bukhārī*, no. 428.
+[^bukh1871]: *Ṣaḥīḥ al-Bukhārī*, no. 1871.
+[^bukh1872]: *Ṣaḥīḥ al-Bukhārī*, no. 1872.
+[^bukh1875]: *Ṣaḥīḥ al-Bukhārī*, no. 1875.
+[^bukh1876]: *Ṣaḥīḥ al-Bukhārī*, no. 1876.
+[^bukh1877]: *Ṣaḥīḥ al-Bukhārī*, no. 1877.
+[^bukh1880]: *Ṣaḥīḥ al-Bukhārī*, no. 1880.
+[^bukh1881]: *Ṣaḥīḥ al-Bukhārī*, no. 1881.
+[^bukh1884]: *Ṣaḥīḥ al-Bukhārī*, no. 1884.
+[^bukh1885]: *Ṣaḥīḥ al-Bukhārī*, no. 1885.
+[^bukh1886]: *Ṣaḥīḥ al-Bukhārī*, no. 1886.
+[^bukh1889]: *Ṣaḥīḥ al-Bukhārī*, no. 1889.
+[^bukh3905]: *Ṣaḥīḥ al-Bukhārī*, no. 3905.
+[^bukh3906]: *Ṣaḥīḥ al-Bukhārī*, no. 3906.
+[^bukh4423]: *Ṣaḥīḥ al-Bukhārī*, no. 4423.
+[^musl1362]: *Ṣaḥīḥ Muslim*, no. 1362.
+[^musl1370]: *Ṣaḥīḥ Muslim*, no. 1370.
+[^musl1374]: *Ṣaḥīḥ Muslim*, no. 1374.
+[^musl1377]: *Ṣaḥīḥ Muslim*, no. 1377.
+[^musl1380]: *Ṣaḥīḥ Muslim*, no. 1380.
+[^musl1381]: *Ṣaḥīḥ Muslim*, no. 1381.
+[^musl1383]: *Ṣaḥīḥ Muslim*, no. 1383.
+[^musl1384]: *Ṣaḥīḥ Muslim*, no. 1384.
+[^musl1387]: *Ṣaḥīḥ Muslim*, no. 1387.
+[^s3.253]: *Subul al-Hudā*, 3:253.
+[^s3.281]: *Subul al-Hudā*, 3:281.
+[^s3.282]: *Subul al-Hudā*, 3:282, from Abū Nuʿaym and Ibn ʿAsākir.
+[^s3.284]: *Subul al-Hudā*, 3:284, from the narration of al-Sharqī b. al-Quṭāmī.
+[^s3.285]: *Subul al-Hudā*, 3:285, from the same narration.
+[^s3.286]: *Subul al-Hudā*, 3:286.
+[^s3.296]: *Subul al-Hudā*, 3:296, from Aḥmad and others.
+[^s3.306]: *Subul al-Hudā*, 3:306, from Aḥmad and al-Tirmidhī; Ibn Ḥibbān graded it *ṣaḥīḥ*.
+[^s3.315]: *Subul al-Hudā*, 3:315.
+[^s3.316]: *Subul al-Hudā*, 3:316, from al-Nawawī.
+[^s3.318]: *Subul al-Hudā*, 3:318.
+[^s3.319]: *Subul al-Hudā*, 3:319.
+[^s3.321]: *Subul al-Hudā*, 3:321.
+[^s3.335]: *Subul al-Hudā*, 3:335.
+[^s3.336]: *Subul al-Hudā*, 3:336.
+[^s3.348]: *Subul al-Hudā*, 3:348.
+[^s3.363]: *Subul al-Hudā*, 3:363.
+[^s3.382]: *Subul al-Hudā*, 3:382.
+[^s4.18]: *Subul al-Hudā*, 4:18.
+[^s4.79]: *Subul al-Hudā*, 4:79.
+[^s4.179]: *Subul al-Hudā*, 4:179.
+[^s4.180]: *Subul al-Hudā*, 4:180.
+[^s4.182]: *Subul al-Hudā*, 4:182.
+[^s4.323]: *Subul al-Hudā*, 4:323.
+[^s4.324]: *Subul al-Hudā*, 4:324.
+[^s4.364]: *Subul al-Hudā*, 4:364.
+[^s5.3]: *Subul al-Hudā*, 5:3.
+[^s5.442]: *Subul al-Hudā*, 5:442.
+[^s12.233]: *Subul al-Hudā*, 12:233.
+[^s12.261]: *Subul al-Hudā*, 12:261, from al-Bukhārī and Muslim.
+[^s12.334]: *Subul al-Hudā*, 12:334.
