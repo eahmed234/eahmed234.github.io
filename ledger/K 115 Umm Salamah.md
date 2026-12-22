@@ -79,3 +79,7 @@ When the evil eye or something afflicted a person, he would send his basin to he
 ### M2882.02 · taḥqīq · khilāf
 > قد قيل إنها توفيت أيام يزيد بن معاوية، في أولها. فعلى هذا يستقيم ذكرها
 Editor's note, quoting al-Qāḍī ʿIyāḍ: against the objection that she died in year fifty-nine and did not reach Ibn al-Zubayr, it has been said that she died in the days of Yazīd b. Muʿāwiyah, at their beginning; on that her mention here holds.
+
+### M1479.05 · matn · via
+> من اللتان تظاهرتا على رسول الله صلى الله عليه وآله وسلم من أزواجه؟ فقال: تلك حفصة وعائشة
+In another chain (Sulaymān b. Bilāl): Ibn ʿAbbās asked who were the two of the Prophet's ﷺ wives who backed each other against him; ʿUmar said: "Those were Ḥafṣah and ʿĀʾishah."
