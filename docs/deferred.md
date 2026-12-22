@@ -741,3 +741,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Ghazwat al-Khandaq
 - 2026-12-22 · fix · S 4:363–399 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the fifty men of Quraysh, Nuʿaym's tribe, where the Prophet's ﷺ other wives stayed, the three days without food, Ibn ʿUqbah's report, ʿAlī's uncles, Khālid in the force, al-Zubayr b. Bāṭā's speech, the answer about Ibn ʿUmar, the verdict on the older reckoning; reading taken: as the pages have them, in the note
+- 2026-12-22 · fix · S 4:366, 4:375; K 4099, 4102 — ledger has no entry for the statements corrected after the second blind audit: the wording of the digging supplication, who slaughtered and who ground at Jābir's, the leave first given to Banū Ḥārithah; reading taken: as the pages have them, in the note
