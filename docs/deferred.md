@@ -545,3 +545,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.208.11, S11.208.14 — lacunae marked «[...]»; reading taken: nothing supplied
 - 2026-12-22 · ledger · S11.208.12 — «خرج … إلى المدينة معتمرا» looks like a slip (perhaps «من المدينة»); reading taken: kept as printed
 - 2026-12-22 · ledger · S11.209.05 — «تزوجها بالمدينة» attributed to Muslim, against the reports of Sarif; reading taken: as printed, Muslim's own wording to be checked before citing
+- 2026-12-22 · ledger · M1465.03 — «كانت آخرهن موتا. ماتت بالمدينة» does not name which wife is meant; reading taken: not applied to Maymūnah
+- 2026-12-22 · ledger · I8.299.02, I8.299.03 — the mothers given for Umm al-Faḍl and Lubābah al-Ṣughrā differ from *Subul* 11:207, which calls them Maymūnah's full sisters; reading taken: each as printed, a note calls them sisters without "full" unless it reports the difference
+- 2026-12-22 · ledger · B11.250.01 — «في هذه السنة» is not named on the page (the year heading at 11:227 is 51); reading taken: "in this year", the year not stated from this line
