@@ -461,3 +461,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.383.01 — «أم سلمة وزينب» at al-Ṭāʾif gives no father's name; reading taken: as printed, "Zaynab"
 - 2026-12-22 · ledger · S11.215.02 — where Ṣafiyyah's own words pass into narration in Abū ʿUmar al-Mullā's report is not marked; reading taken: the whole cited as that report
 - 2026-12-22 · rewrite · I8.153.02 — al-Iṣābah prints her mother as «أمية», Subul 11:201 as «أميمة»; reading taken: Umaymah, the other print noted in the footnote
+- 2026-12-22 · verify · I4.31.02 — the alliance with ʿAbd Shams is said of the entry's subject, ʿAbdullāh, not of Jaḥsh; reading taken: Jaḥsh's lineage given, no alliance stated
+- 2026-12-22 · verify · S 11:202 tanbīh — «فيحتمل أن يكون هذا بعد ذاك» does not say which meal is "this"; reading taken: one of the two meals may have come after the other

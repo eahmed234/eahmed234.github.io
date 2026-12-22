@@ -115,6 +115,10 @@ Anas said: I am the most knowledgeable of people about the veil; Ubayy b. Kaʿb 
 > لما تزوج النبي صلى الله عليه وآله وسلم زينب أهدت له أم سليم حيسا في تور من حجارة
 (Anas said:) when the Prophet ﷺ married Zaynab, Umm Sulaym sent him a gift of ḥays in a stone vessel.
 
+### M1428.17 · matn · plain
+> اذهب فادع لي فلانا وفلانا وفلانا. ومن لقيت
+(The Prophet ﷺ said to Anas:) "Go and call so-and-so, so-and-so and so-and-so for me, and whomever you meet."
+
 ### M2442.01 · matn · plain
 > فأرسل أزواج النبي صلى الله عليه وآله وسلم زينب
 ʿĀʾishah said: then the wives of the Prophet ﷺ sent Zaynab …
