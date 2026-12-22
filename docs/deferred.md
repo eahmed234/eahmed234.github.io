@@ -691,3 +691,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Hadam Masjid al-Ḍirār
 - 2026-12-22 · rewrite · S12.72.11 — the print names both the builders of the first mosque and those who envied them «بنو عمرو بن عوف», and has «سعد بن أبي خيثمة» against «سعد بن خيثمة» (5:471); reading taken: the builders and name as at 5:470–471, the envious party not taken from 12:72
 - 2026-12-22 · verify · S5.471.11 — «وقوله تعالى … يؤكد أن المسجد مسجد قباء» follows a quotation of Ibn Ḥajar with no speaker marked; reading taken: "held to confirm", no speaker named
+
+## Sariyyat Khālid b. al-Walīd ilā Banī Jadhimah
+- 2026-12-22 · ledger · S6.200.11 — printed «لا أصنع سلاحي» where the sense is «لا أضع»; reading taken: "I will never lay down my arms", with a note
+- 2026-12-22 · ledger · S6.200.15 — unmarked point where the report of Ibn ʿUmar from Aḥmad, al-Bukhārī and al-Nasāʾī ends; reading taken: it ends before «قال أبو جعفر»
+- 2026-12-22 · ledger · S6.200.18 — the page does not mark where Ibn Saʿd's words end (the call to finish off the captives may or may not be his); reading taken: kept as `via`, in the same passage as Ibn Saʿd
+- 2026-12-22 · ledger · S6.201.12 — unclear whether the prayer "clear of what Khālid has done" is still Abū Jaʿfar's report; reading taken: no narrator named
+- 2026-12-22 · ledger · S6.202.11 — printed «وأبو النيسابوري», a word apparently missing; reading taken: "al-Naysābūrī in al-Sharaf"
+- 2026-12-22 · ledger · S6.203.03 — printed «جاءني رسول الله … إن أغير», apparently for "the messenger of the Messenger of Allah"; reading taken: who came is left unstated
+- 2026-12-22 · ledger · S6.203.05 — «وغالظ عبد الرحمن» has no object; reading taken: "ʿAbd al-Raḥmān spoke harshly"
+- 2026-12-22 · ledger · S6.203.07 — «متى ينكأ المرء ينكأ المرء» looks corrupt; reading taken: clause not rendered
+- 2026-12-22 · ledger · S6.204.09 — the gloss lemma «اجعل أمر الجاهلية تحت قدميك» has no explanation, the text passing to «ودى لهم قتلاهم»; reading taken: only the blood-money gloss is used
