@@ -1,12 +1,40 @@
 # al-Madīnah al-Munawwarah — Ṣaḥīḥayn on its sanctuary and merits
 
-- pages read: K 1867–1881, 1884–1886, 1889; M 1360–1363, 1366, 1370, 1374, 1376, 1377, 1379–1381, 1383, 1384, 1386, 1387.
+- pages read: K 399, 428, 1867–1881, 1884–1886, 1889, 3905, 3906; M 1360–1363, 1366, 1370, 1374, 1376, 1377, 1379–1381, 1383, 1384, 1386, 1387.
 - taḥqīq: editors' notes on the Muslim reports not ledgered.
 - feeds: al-Madīnah al-Munawwarah
 - skipped: repeated chains and wordings.
 - unsettled: none
 
 ## Ṣaḥīḥayn
+
+### K0399.01 · matn · plain
+> صلى نحو بيت المقدس ستة عشر أو سبعة عشر شهرا
+al-Barāʾ: he prayed toward Bayt al-Maqdis for sixteen or seventeen months.
+
+### K0428.01 · matn · plain
+> وأنه أمر ببناء المسجد
+Anas: he ordered the mosque to be built.
+
+### K3905.01 · matn · plain
+> إني أريت دار هجرتكم، ذات نخل بين لابتين وهما الحرتان
+ʿĀʾishah: I have been shown the abode of your emigration, with date palms, between two lābahs, which are the two ḥarrahs.
+
+### K3906.01 · matn · plain
+> نزل بهم في بني عمرو بن عوف، وذلك يوم الاثنين من شهر ربيع الأول
+He alighted among Banū ʿAmr b. ʿAwf, on a Monday of the month of Rabīʿ al-Awwal.
+
+### K3906.02 · matn · plain
+> فلبث رسول الله صلى الله عليه وآله وسلم في بني عمرو بن عوف بضع عشرة ليلة، وأسس المسجد الذي أسس على التقوى
+He stayed among Banū ʿAmr b. ʿAwf some ten nights or more, and founded the mosque that was founded on piety.
+
+### K3906.03 · matn · plain
+> وكان مربدا للتمر، لسهيل وسهل غلامين يتيمين
+It was a place for drying dates belonging to Suhayl and Sahl, two orphan boys.
+
+### K1889.03 · matn · plain
+> وقدمنا المدينة وهي أوبأ أرض الله
+ʿĀʾishah: we came to Madinah when it was the most disease-ridden of Allah's land.
 
 ### K1867.01 · matn · plain
 > «المدينة حرم من كذا إلى كذا، لا يقطع شجرها، ولا يحدث فيها حدث، من أحدث حدثا فعليه لعنة الله والملائكة والناس أجمعين.»

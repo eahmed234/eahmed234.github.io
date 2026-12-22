@@ -32,7 +32,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 281–321)"
 
 ## Place and names
 
-The Prophet ﷺ described the land of the emigration as a salty tract with date palms between two *lābahs*, which are the two *ḥarrahs*, or lava fields.[^bukh3905] Its sanctuary lies between ʿAyr and Thawr,[^musl1370] Thawr being a small mountain behind Uḥud.[^s3.319]
+The Prophet ﷺ was shown the land of the emigration as one with date palms between two *lābahs*, which are the two *ḥarrahs*, or lava fields.[^bukh3905] Its sanctuary lies between ʿAyr and Thawr,[^musl1370] Thawr being a small mountain behind Uḥud.[^s3.319]
 
 Its old name was Yathrib. The Prophet ﷺ said: «أمرت بقرية تأكل القرى، يقولون يثرب، وهي المدينة» ("I have been commanded to a town that consumes towns; they call it Yathrib, and it is al-Madīnah").[^bukh1871] In a report with a good chain, he said that whoever calls Madinah Yathrib should ask Allah's forgiveness, for it is Ṭābah.[^s3.296] The dislike of the old name is explained either from *tharab*, corruption, or from *tathrīb*, taking someone to task for a sin. Where the Qurʾān uses the name, it reports the words of the hypocrites.[^s3.296] The names collected for the city reach ninety-five.[^s3.286]
 
@@ -42,13 +42,15 @@ It is said that the first to build houses and forts there, and to sow and plant,
 
 In one narration, [[al-Aws]] and [[al-Khazraj]] came to Yathrib from Yemen. They lived for a long time in alliance with the Jews, until [[Banū Qurayẓah]] and [[Banū al-Naḍīr]] feared being overpowered and broke it.[^s3.284] A king from al-Shām, Abū Jubaylah, later had the nobles of the Israelites killed, and al-Aws and al-Khazraj became the mightiest of the city's people.[^s3.284][^s3.285]
 
+Before the emigration, Islam spread until no house of Yathrib was without a group of Muslims openly professing it. At [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]] the Prophet ﷺ asked its people to pledge, among other things, to support and protect him when he came to them.[^s3.201]
+
 ## In the Sīrah
 
-The [[al-Hijrah ilā al-Madīnah|Hijrah]] brought the Prophet ﷺ to Qubāʾ on a Monday of Rabīʿ al-Awwal in the thirteenth year of the mission.[^s3.253][^bukh3906] When he came, the city was stricken with fever, and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵄ fell ill. He prayed: "O Allah, make Madinah as beloved to us as [[Makkah al-Mukarramah|Makkah]], or more; bless us in our *ṣāʿ* and our *mudd* (two measures), make it healthy for us, and move its fever to [[al-Juḥfah]]."[^bukh1889]
+The [[al-Hijrah ilā al-Madīnah|Hijrah]] brought the Prophet ﷺ to Banū ʿAmr b. ʿAwf on a Monday of Rabīʿ al-Awwal[^bukh3906] in the thirteenth year of the mission.[^s3.253] He stayed among them some ten nights or more and founded the mosque that was founded on piety.[^bukh3906] When he came, Madinah was the most disease-ridden of lands, and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵄ fell ill. He prayed: "O Allah, make Madinah as beloved to us as [[Makkah al-Mukarramah|Makkah]], or more; bless us in our *ṣāʿ* and our *mudd* (measures), make it healthy for us, and move its fever to [[al-Juḥfah]]."[^bukh1889]
 
-He bought the site of [[Bināʾ al-Masjid al-Nabawī|his mosque]], a place for drying dates that belonged to two orphans, Sahl and Suhayl,[^s3.335] and worked on the building with his Companions.[^bukh428][^s3.336] Houses for his wives were built beside it as they were needed.[^s3.348] In the city he [[al-Muʾākhāh|paired]] the [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] as brothers,[^s3.363] and [[Dustūr al-Madīnah|wrote a document]] between them in which he made a truce with the Jews.[^s3.382] He prayed toward [[Bayt al-Maqdis]] for sixteen or seventeen months before the [[Taḥwīl al-Qiblah|qiblah was turned]] to the Kaʿbah.[^bukh399]
+He bought the site of [[Bināʾ al-Masjid al-Nabawī|his mosque]], a place for drying dates that belonged to two orphans, Sahl and Suhayl,[^bukh3906][^s3.335] and worked on the building with his Companions.[^bukh428][^s3.336] Houses for his wives were built beside it as they were needed.[^s3.348] In the city he [[al-Muʾākhāh|paired]] the [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] as brothers,[^s3.363] and [[Dustūr al-Madīnah|wrote a document]] between them in which he made a truce with the Jews.[^s3.382] He prayed toward [[Bayt al-Maqdis]] for sixteen or seventeen months before the [[Taḥwīl al-Qiblah|qiblah was turned]] to the Kaʿbah.[^bukh399]
 
-From Madinah he went out to intercept the caravan of [[Quraysh]], which led to [[Ghazwat Badr al-Kubrā|Badr]] in Ramaḍān of the year 2.[^s4.18][^s4.79] [[Banū Qaynuqāʿ]] [[Ghazwat Banī Qaynuqāʿ|broke the covenant and were expelled]].[^s4.179][^s4.180] In Shawwāl of the year 3 the army of Quraysh was met at [[Ghazwat Uḥud|Uḥud]], outside the city;[^s4.182] some of those who set out with the Prophet ﷺ turned back.[^bukh1884] [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr left]] after he besieged their fortresses.[^s4.323][^s4.324] When the confederates came against the city, the Muslims held them off with a [[Ghazwat al-Khandaq|trench]], dug on the advice of [[Salmān al-Fārisī]] ﵁.[^s4.364] [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], who had broken their treaty during that siege, were then fought.[^s5.3]
+From Madinah he went out to intercept the caravan of [[Quraysh]], which led to [[Ghazwat Badr al-Kubrā|Badr]] in Ramaḍān.[^s4.18][^s4.79] [[Banū Qaynuqāʿ]] [[Ghazwat Banī Qaynuqāʿ|broke the covenant and were expelled]].[^s4.179][^s4.180] In Shawwāl of the year 3 the army of Quraysh was met at [[Ghazwat Uḥud|Uḥud]], a mountain north of the city;[^s4.182][^s4.242] some of those who set out with the Prophet ﷺ turned back.[^bukh1884] [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr left]] after he besieged them.[^s4.323][^s4.324] When the confederates came against the city, the Muslims held them off with a [[Ghazwat al-Khandaq|trench]], dug on the advice of [[Salmān al-Fārisī]] ﵁.[^s4.364] [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], who had broken their treaty during that siege, were then fought.[^s5.3]
 
 In Rajab of the year 9 he set out from the city on the [[Ghazwat Tabūk|expedition of Tabūk]].[^s5.442] On the way back he said that there were people in Madinah who, held back by an excuse, had been with the army on every march and in every valley.[^bukh4423] When the city came into view he said: «هذه طابة» ("This is Ṭābah").[^bukh1872] He [[Wafāt al-Nabī|died]] in the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂,[^s12.261] and his grave was dug beneath the bed on which he had died.[^s12.334]
 
@@ -60,15 +62,15 @@ Angels stand at its entrances, and neither plague nor the Dajjāl enters it.[^bu
 
 The Prophet ﷺ compared it to the smith's bellows, which drives out the dross while what is good shines. He said this when a Bedouin who had caught fever there asked to be released from his pledge and, refused three times, left.[^musl1383] The Hour will not come until the city expels its evil ones.[^musl1381] He foretold that Yemen, al-Shām and Iraq would be conquered and that people would move away with their families, though Madinah would be better for them, had they known.[^bukh1875] He promised to intercede or bear witness on the Day of Resurrection for whoever endured its hardship,[^musl1377] and, in another report, to intercede for whoever dies there.[^s3.306] Whoever plots against its people will melt as salt melts in water.[^bukh1877][^musl1387]
 
-Between his house and his grave is a garden of the gardens of Paradise, and praying in the mosque of Qubāʾ equals an *ʿumrah*.[^s3.321] On the night before his final illness began he was commanded to seek forgiveness for those buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s12.233]
+Between his house and his grave is a garden of the gardens of Paradise, and coming to the mosque of Qubāʾ and praying in it equals an *ʿumrah*.[^s3.321] On the night before his final illness began he was commanded to seek forgiveness for those buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s12.233]
 
 ## The sanctuary
 
-The Prophet ﷺ said: «إن إبراهيم حرم مكة. وإني حرمت المدينة ما بين لابتيها. لا يقطع عضاهها ولا يصاد صيدها» ("Ibrāhīm made Makkah a sanctuary, and I have made Madinah a sanctuary between its two lava fields: its thorn trees are not to be cut and its game is not to be hunted").[^musl1362] No blood is to be shed between its two mountains, no weapon carried there for fighting, and no tree beaten except for fodder.[^musl1374] Whoever introduces an innovation in it, or shelters one who does, bears the curse of Allah, the angels and all people.[^musl1370] Most scholars hold on the strength of these words that it is a sanctuary, and more than ten Companions transmitted them.[^s3.318]
+The Prophet ﷺ said: «إن إبراهيم حرم مكة. وإني حرمت المدينة ما بين لابتيها. لا يقطع عضاهها ولا يصاد صيدها» ("Ibrāhīm made Makkah a sanctuary, and I have made Madinah a sanctuary between its two lava fields: its thorn trees are not to be cut and its game is not to be hunted").[^musl1362] The majority hold that his words "I have made Madinah a sanctuary" prove that it is one, against those who held otherwise, and more than ten Companions transmitted this from him.[^s3.318] No blood is to be shed between its two mountains, no weapon carried there for fighting, and no tree beaten except for fodder.[^musl1374] Whoever introduces an innovation in it, or shelters one who does, bears the curse of Allah, the angels and all people.[^musl1370]
 
 ## Its rank beside Makkah
 
-Scholars agreed that Makkah and Madinah stand above all other lands and differed over which of the two is superior. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, some of the Companions and most Madinans preferred Madinah; this is the view of Mālik and one of two reports from Aḥmad.[^s3.316] Abū al-Walīd al-Bājī, al-Qāḍī ʿIyāḍ and others transmit a consensus that the spot holding the Prophet's ﷺ body is superior even to the Kaʿbah.[^s3.315]
+Scholars agreed that Makkah and Madinah stand above all other lands and differed over which of the two is superior. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, some of the Companions and most Madinans preferred Madinah; this is the view of Mālik and one of two reports from Aḥmad. The difference does not extend to the Kaʿbah, which is agreed to be superior to the rest of Madinah.[^s3.316] Abū al-Walīd al-Bājī, al-Qāḍī ʿIyāḍ and others transmit a consensus that the spot holding the Prophet's ﷺ body is superior even to the Kaʿbah.[^s3.315]
 
 ## References
 
@@ -101,6 +103,7 @@ Scholars agreed that Makkah and Madinah stand above all other lands and differed
 [^musl1383]: *Ṣaḥīḥ Muslim*, no. 1383.
 [^musl1384]: *Ṣaḥīḥ Muslim*, no. 1384.
 [^musl1387]: *Ṣaḥīḥ Muslim*, no. 1387.
+[^s3.201]: *Subul al-Hudā*, 3:201.
 [^s3.253]: *Subul al-Hudā*, 3:253.
 [^s3.281]: *Subul al-Hudā*, 3:281.
 [^s3.282]: *Subul al-Hudā*, 3:282, from Abū Nuʿaym and Ibn ʿAsākir.
@@ -124,6 +127,7 @@ Scholars agreed that Makkah and Madinah stand above all other lands and differed
 [^s4.179]: *Subul al-Hudā*, 4:179.
 [^s4.180]: *Subul al-Hudā*, 4:180.
 [^s4.182]: *Subul al-Hudā*, 4:182.
+[^s4.242]: *Subul al-Hudā*, 4:242.
 [^s4.323]: *Subul al-Hudā*, 4:323.
 [^s4.324]: *Subul al-Hudā*, 4:324.
 [^s4.364]: *Subul al-Hudā*, 4:364.
