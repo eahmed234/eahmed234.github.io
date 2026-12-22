@@ -32,7 +32,7 @@ siblings:
   - "[[Muʿāwiyah b. Abī Sufyān]]"
   - ʿUtbah
   - ʿAzzah
-  - al-Fāriʿah
+  - al-Fāriʿah (reported)
 relation: Wife
 primary_source: "[[Subul al-Hudā war-Rashād]] (11:193–197); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (8:140–142, no. 11191)"
 ---
@@ -52,7 +52,7 @@ Her brothers included [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] and ʿUtbah.[^
 
 She accepted Islam early.[^b11.166] ʿUbaydullāh b. Jaḥsh al-Asadī, of Banū Asad b. Khuzaymah and an ally of her people, married her; both accepted Islam and emigrated to [[Abyssinia|al-Ḥabashah]],[^i8.140] in the second emigration.[^s11.193] She bore him a daughter, Ḥabībah, from whom she took her kunyah. According to one report the child was born in [[Makkah al-Mukarramah|Makkah]] and Umm Ḥabībah emigrated while carrying her; it is also said that she was born in al-Ḥabashah. Ḥabībah was married to Dāwūd b. ʿUrwah b. Masʿūd.[^i8.140]
 
-In al-Ḥabashah ʿUbaydullāh became a Christian, and he died as one. Umm Ḥabībah remained a Muslim.[^s11.193] She related that she had seen him in a dream in the ugliest of forms. In the morning he told her that he had looked into religion, seen none better than Christianity, and returned to it. She told him her dream, but he paid it no heed and gave himself up to wine until he died. She then dreamed that someone addressed her as "Mother of the Believers", and took it to mean that the Messenger of Allāh ﷺ would marry her.[^s11.194]
+In al-Ḥabashah ʿUbaydullāh became a Christian, and he died as one. Umm Ḥabībah remained a Muslim.[^s11.193] When he became a Christian and left Islam, he parted from her.[^i8.140] She related that she had seen him in a dream in the ugliest of forms. In the morning he told her that he had looked into religion, seen none better than Christianity, and returned to it. She told him her dream, but he paid it no heed and gave himself up to wine until he died. She then dreamed that someone addressed her as "Mother of the Believers", and took it to mean that the Messenger of Allāh ﷺ would marry her.[^s11.194]
 
 Her memories of al-Ḥabashah included a church with images in it, which she and [[Umm Salamah]] ﵂ described to the Prophet ﷺ. He said that when a righteous man among those people died, they built a place of worship over his grave and made those images in it, and that they were the worst of creation in the sight of Allāh on the Day of Resurrection.[^bukh427][^musl528]
 
@@ -60,7 +60,7 @@ Her memories of al-Ḥabashah included a church with images in it, which she and
 
 The Messenger of Allāh ﷺ sent ʿAmr b. Umayyah al-Ḍamrī ﵁ to the Negus (*al-Najāshī*), who married her to him.[^s11.193] When her waiting period (*ʿiddah*) had ended, a slave girl of the Negus named Abrahah, who had charge of his clothes and oil, came to her door with the news that the Prophet ﷺ had written asking for her, and told her to appoint someone to give her in marriage. Umm Ḥabībah appointed Khālid b. Saʿīd b. al-ʿĀṣ ﵁, and in her joy gave Abrahah two silver bracelets, two anklets and silver toe rings.[^s11.194]
 
-That evening the Negus summoned [[Jaʿfar b. Abī Ṭālib]] ﵁ and the Muslims who were with him. He bore witness to the oneness of Allāh and to Muḥammad as His messenger, announced that the Prophet ﷺ had written asking him to marry him to Umm Ḥabībah, and poured out before them a dower of four hundred dinars on the Prophet's ﷺ behalf. Khālid accepted, married her to him and took the money. When the company wished to rise, they were told to sit, since it was the practice of the prophets that food be eaten at a marriage; they ate and dispersed.[^s11.195]
+That evening the Negus summoned [[Jaʿfar b. Abī Ṭālib]] ﵁ and the Muslims who were with him. He bore witness to the oneness of Allāh and to Muḥammad as His messenger, announced that the Prophet ﷺ had written asking him to marry him to Umm Ḥabībah, and poured out before them a dower of four hundred dinars on the Prophet's ﷺ behalf.[^s11.193][^s11.195] Khālid accepted, married her to him and took the money. When the company wished to rise, they were told to sit, since it was the practice of the prophets that food be eaten at a marriage; they ate and dispersed.[^s11.195]
 
 When the dower reached her, Umm Ḥabībah offered Abrahah fifty *mithqāl* of it. Abrahah refused and returned what she had been given before, saying that the king had charged her to take nothing. She told Umm Ḥabībah that she had become a Muslim, and the next day brought aloeswood, *wars*, ambergris and civet from the king's women. She asked her to give the Prophet ﷺ her greeting of peace. When Umm Ḥabībah came to him and did so, he smiled and said: "And upon her be peace and the mercy of Allāh and His blessings." She brought the perfumes with her, and he saw them on her and did not object.[^s11.195] [[Shuraḥbīl b. Ḥasanah]] ﵁ brought her to the Prophet ﷺ.[^s11.193]
 
@@ -90,7 +90,7 @@ She narrated ḥadīths from the Prophet ﷺ and from [[Zaynab bint Jaḥsh]] �
 
 ## The siege of ʿUthmān and her death
 
-During the siege of ʿUthmān ﵁, Umm Ḥabībah came on a mule with her servants, saying that he held the testamentary trusts of Banū Umayyah for orphans and widows and that she wished to remind him of them. The besiegers did not believe her and treated her harshly. They cut the mule's girth, it bolted, and she was nearly killed before people caught up and held it.[^b10.312] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, leaving for the Ḥajj that year, said that she feared to give the rebels an opinion lest she suffer what Umm Ḥabībah had suffered.[^b10.313]
+During the siege of ʿUthmān ﵁, Umm Ḥabībah came on a mule with her servants, saying that he held the testamentary trusts of Banū Umayyah for orphans and widows and that she wished to remind him of them. The besiegers did not believe her and treated her harshly. They cut the mule's girth, it bolted, she nearly fell from it or did fall, and she would have been all but killed had not people caught up and held it.[^b10.312] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, leaving for the Ḥajj that year, said that she feared to give the rebels an opinion lest she suffer what Umm Ḥabībah had suffered.[^b10.313]
 
 On her deathbed she called ʿĀʾishah and said that there had been between them what there is between co-wives, and asked to be absolved of it. ʿĀʾishah absolved her and prayed for her forgiveness, and Umm Ḥabībah said: "You have gladdened me; may Allāh gladden you." She sent to Umm Salamah to the same effect.[^i8.142]
 
@@ -104,7 +104,7 @@ She died in Madinah in 44 AH. Other dates are also given.[^i8.142][^s11.196]
 
 **The dower.** Besides four hundred dinars, it is said to have been two hundred dinars or four thousand dirhams;[^s11.193] another report gives forty *ūqiyah*.[^s11.194]
 
-**The year.** Ibn Saʿd places the marriage in 7 AH, which is the better-known view; it is also said to have been in 6 AH,[^i8.141] the date given by [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] Maʿmar b. al-Muthannā.[^s11.194] The year 9 AH is also given for it, together with her being sent to the Prophet ﷺ.[^s11.193]
+**The year.** Ibn Saʿd places the marriage in 7 AH, which is the better-known view; it is also said to have been in 6 AH,[^i8.141] the date given by Abū ʿUbaydah Maʿmar b. al-Muthannā.[^s11.194] The year 9 AH is also given for it, together with her being sent to the Prophet ﷺ.[^s11.193]
 
 **The place.** The majority hold that he married her while she was in al-Ḥabashah; others that it was in Madinah after her return.[^musl2501b] Ibn Ḥazm claimed a consensus for al-Ḥabashah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is refuted by the report from Qatādah that ʿUthmān gave a wedding feast for the marriage in Madinah, which was also related from al-Zuhrī.[^i8.141]
 
