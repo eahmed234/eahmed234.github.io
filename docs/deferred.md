@@ -515,3 +515,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · verify · S11.196.06, S11.196.08 — the page calls ʿUthmān as contractor «ليس بصواب», then allows «إما عثمان أو خالد» as a possibility; reading taken: the note gives the rejection only
 - 2026-12-22 · verify · S11.196.05, I8.142.08 — Ibn Abī Khaythamah gives the year 44 at *Subul* 11:196 and 59 at *al-Iṣābah* 8:142; reading taken: the note gives 59 as cited from him and 44 from the others, without naming him for 44
 - 2026-12-22 · fix · S 5:206 — ledger has no entry for Abū Sufyān's coming to the Prophet ﷺ after leaving his daughter («فقام من عندها، فأتى رسول الله»); reading taken: the note gives both orders, this one cited to 5:206
+
+## Ṣafiyyah bint Ḥuyayy
+- 2026-12-22 · ledger · I8.212.06 — «ابن أخيها ومولاها كنانة» may be a nephew and Kinānah separately, or one man; reading taken: her brother's son and her mawlā Kinānah, nasab of the last transmitter as printed
+- 2026-12-22 · ledger · I8.212.08 — «فإنه علي بن الحسين لم يكن ولد» seems to lack a letter; reading taken: «for ʿAlī b. al-Ḥusayn had not been born»
+- 2026-12-22 · ledger · I8.212.13 — «قدمت بصفية بغلة» is awkward; reading taken: she was on a mule, no one named as bringing or leading it
+- 2026-12-22 · ledger · I8.212.15 — «وضعت حسنا بين منزلها ومنزل عثمان» gives no sense; reading taken: the object placed is not named, only that she conveyed food and water to him
