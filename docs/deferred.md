@@ -582,3 +582,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat al-Ṭāʾif
 - 2026-12-22 · rewrite · K 4324 — al-Bukhārī prints «عبد الله بن أمية»; *Subul* 5:389 lists «عبد الله بن أبي أمية» among the dead; reading taken: each as printed, not identified
 - 2026-12-22 · rewrite · S5.383 — «زينب» with the Prophet ﷺ at the siege has no father's name; reading taken: "Zaynab", unlinked
+- 2026-12-22 · verify · S5.407.03 — 5:407 prints «عروة بن عقبة» (a likely misprint) for the report that ʿAttāb and Muʿādh were already left in Makkah before Hawāzin; reading taken: "It is also reported", no one named

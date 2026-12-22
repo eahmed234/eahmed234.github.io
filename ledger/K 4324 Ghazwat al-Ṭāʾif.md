@@ -16,6 +16,14 @@ Umm Salamah: the Prophet ﷺ came in while an effeminate man was with her, and h
 > وقال النبي صلى الله عليه وآله وسلم: لا يدخلن هؤلاء عليكن
 The Prophet ﷺ said: "Let these not come in to you."
 
+### K4324.03 · matn · plain
+> وزاد: وهو محاصر الطائف يومئذ
+(Another chain from Hishām adds:) he was besieging al-Ṭāʾif that day.
+
+### K4324.04 · matn · via
+> قال ابن عيينة: وقال ابن جريج: المخنث: هيت
+Ibn ʿUyaynah said: Ibn Jurayj said: the effeminate man was Hīt.
+
 ### K4325.01 · matn · plain
 > لما حاصر رسول الله صلى الله عليه وآله وسلم الطائف، فلم ينل منهم شيئا، قال: إنا قافلون إن شاء الله. فثقل عليهم
 ʿAbdullāh b. ʿAmr: having besieged al-Ṭāʾif without gaining anything of them, the Messenger of God ﷺ said: "We are returning, God willing." This was hard on them.
