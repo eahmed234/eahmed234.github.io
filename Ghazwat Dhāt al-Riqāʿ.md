@@ -100,7 +100,7 @@ Al-Dhahabī counted Ghawrath among the Companions. Ibn Ḥajar objected that not
 
 The threat of the Companions might suggest that Ghawrath gave up his purpose only because of it. This has been rejected: seeing the Prophet's ﷺ steadfastness and knowing that he had been barred from him, he sheathed the sword and surrendered himself.[^s5.184]
 
-In al-Wāqidī's account of a like story, Jibrīl ﵊ struck the man in the chest, the sword fell, and the Prophet ﷺ took it and then let him go. That account belongs to [[Ghazwat Dhī Amr]] and concerns a man named Duʿthūr;[^s5.184][^s5.185] al-Bayhaqī said that they are perhaps two stories,[^s4.176][^s4.177] and a firmer verdict is that, if the report about Duʿthūr is preserved, it is certainly a different one, since the other man was Ghawrath and did not become a Muslim.[^s4.177] An editor of *Ṣaḥīḥ Muslim* likewise takes the campaign "towards Najd" in the sword report to be that of Dhū Amr.[^musl843b]
+In al-Wāqidī's account of a like story, Jibrīl ﵊ struck the man in the chest, the sword fell, and the Prophet ﷺ took it and then let him go. That account belongs to [[Ghazwat Dhī Amr]] and concerns a man named Duʿthūr;[^s5.184][^s5.185] al-Bayhaqī said that they are perhaps two stories,[^s4.176][^s4.177] and a firmer verdict is that, if the report about Duʿthūr is preserved, it is certainly a different one, since the other man was Ghawrath and did not become a Muslim.[^s4.177] An editor of *Ṣaḥīḥ Muslim* takes the campaign "towards Najd" in the sword report to be that of Dhū Amr.[^musl843b]
 
 ## References
 
