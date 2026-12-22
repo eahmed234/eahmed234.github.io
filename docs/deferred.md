@@ -576,3 +576,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Muʾtah
 - 2026-12-22 · rewrite · S6.157.03 — Khalīfah b. Khayyāṭ's year 7 is reported beside "the known" year 8, not expressly rejected; reading taken: no year tag (old note had 8-ah), both years in date_hijri and Disputes
 - 2026-12-22 · rewrite · S6.149.05 — *Subul* 6:149 prints Ibn ʿUmar's count as sixty-odd, against K 4261 and 6:158 (ninety-odd); reading taken: ninety-odd from al-Bukhārī, the sixty not mentioned
+- 2026-12-22 · verify · S6.152.03 — the inference from Khālid's nine swords reads as al-Ṣāliḥī's at 6:152, but 6:156 has the same words inside a passage quoted from *al-Bidāyah*; reading taken: "are also taken to imply", no one named
