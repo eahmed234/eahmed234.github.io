@@ -560,3 +560,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S1.166.07, S1.167.13 — the height Ibn al-Zubayr added to the Kaʿbah is ten cubits on 1:166 and nine (total twenty-seven) on 1:167; reading taken: each entry as printed
 - 2026-12-22 · ledger · S1.170.01 — «المراد به هنا الكعبة بلا خوف», probably «بلا خلاف»; reading taken: the phrase is not rendered
 - 2026-12-22 · ledger · S1.180.01 — «رضي الله تعالى عنها» printed after Jābir b. ʿAbdillāh; reading taken: Jābir, a man
+- 2026-12-22 · ledger · S1.191.09 — the gharīb glosses «رق أمرهم» where the narrative at 1:187 prints «فرق أمرهم»; reading taken: each as printed
+- 2026-12-22 · ledger · S1.193.04 — the Qalaʿī swords are attributed to «بلد بالهند من جهة الصين»; reading taken: a town in India, on the side of China, as printed
