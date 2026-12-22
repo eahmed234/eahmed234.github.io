@@ -16,8 +16,8 @@ Ibn Isḥāq said (chapter heading): the raid of ʿUyaynah b. Ḥiṣn b. Ḥudh
 - note: the heading's words are split in print: «بن حذيفة بن بدر بني العنبر من بني تميم بعثه النبي صلى الله عليه وآله وسلم إليهم فأغار وأصاب منهم ناسا وسبى منهم نساء».
 
 ### K4366.01 · matn · plain
-> هم أشد أمتي على الدجال، وكانت فيهم سبية عند عائشة، فقال أعتقيها فإنها من ولد إسماعيل، وجاءت صدقاتهم، فقال: هذه صدقات قوم، أو: قومي
-Abū Hurayrah, on three things he heard the Messenger of Allah ﷺ say of Banū Tamīm: "They are the fiercest of my community against the Dajjāl"; there was a captive woman of theirs with ʿĀʾishah, and he said "Free her, for she is of the children of Ismāʿīl"; and their ṣadaqāt came, and he said "These are the ṣadaqāt of a people", or "of my people".
+> لا أزال أحب بني تميم بعد ثلاث سمعته من رسول الله صلى الله عليه وآله وسلم يقولها فيهم: هم أشد أمتي على الدجال، وكانت فيهم سبية عند عائشة، فقال أعتقيها فإنها من ولد إسماعيل، وجاءت صدقاتهم، فقال: هذه صدقات قوم، أو: قومي
+Abū Hurayrah: "I have not ceased to love Banū Tamīm after three things I heard the Messenger of Allah ﷺ say of them": "They are the fiercest of my community against the Dajjāl"; there was a captive woman of theirs with ʿĀʾishah, and he said "Free her, for she is of the children of Ismāʿīl"; and their ṣadaqāt came, and he said "These are the ṣadaqāt of a people", or "of my people".
 
 ### K4367.01 · matn · plain
 > قدم ركب من بني تميم على النبي صلى الله عليه وآله وسلم، فقال أبو بكر: أمر القعقاع بن معبد بن زرارة، قال عمر: بل أمر الأقرع بن حابس
