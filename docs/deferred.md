@@ -618,3 +618,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.106.08 — «أشبه بما ذكره ابن إسحاق» (perhaps «مما»); reading taken: direction not stated, entry not to be used
 - 2026-12-22 · ledger · S5.107.07 — «وابن عمر» between Ibn Isḥāq and Ibn Saʿd; reading taken: as printed
 - 2026-12-22 · rewrite · S5.106.04–13 — 6 AH is stated for the view placing it before al-Ḥudaybiyah, while the Ṣaḥīḥ view (before Khaybar) gives no year; reading taken: no year tag, both views reported
+- 2026-12-22 · verify · S5.96.01 — unmarked what «ليلة الأربعاء» dates (the raid, or the alarm that follows); reading taken: "It was the night of Wednesday", nothing more named
