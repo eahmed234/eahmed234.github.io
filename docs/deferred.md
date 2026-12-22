@@ -497,3 +497,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.227.01 — the chains around the addition are run together; reading taken: a report through Ibn Shihāb from Saʿīd b. al-Musayyab, no compiler named
 - 2026-12-22 · ledger · B8.209.01 — «قاله قتادة عن سعيد بن المسيب …» may cover the «ويقال» view or the whole statement; reading taken: the view is given as «it is said», no one named
 - 2026-12-22 · ledger · B8.210.01 — the «قال» is not named on the page; reading taken: ʿUmar's allotment stated as reported, no speaker named
+- 2026-12-22 · verify · S11.146.01 — supersedes the ledger line above on this point; reading taken: the note says Khālid b. Saʿīd "is also named" as giving her in marriage, no authority named
