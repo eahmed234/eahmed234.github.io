@@ -11,121 +11,127 @@ tags:
   - ghazwah
   - khuzaah
   - munafiqun
-  - 5-ah
   - unverified
-date_hijri: Shaʿbān 5 AH / 6 AH (January 627 / 628 CE)
-location: "al-Muraysīʿ, near Qudayd (coastal Tihāmah)"
+date_hijri: Shaʿbān, 5 AH or 6 AH (4 AH also reported)
+date_gregorian: December 626 – January 627, or December 627 – January 628
+duration: A month less two nights
+location: "al-Muraysīʿ, a water of Banū Khuzāʿah"
 commanders_muslim: "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
-commanders_enemy: "al-Ḥārith b. Abī Ḍirār al-Khuzāʿī"
-deputy_in_medina: "[[Zayd b. Ḥārithah]] ﵁ (or [[Abū Dharr al-Ghifārī]] / Numaylah b. ʿAbdillāh)"
-standard_bearers:
-  - "Muhājirūn: [[Abū Bakr al-Ṣiddīq]] ﵁ (or [[ʿAmmār b. Yāsir]])"
+commanders_enemy: al-Ḥārith b. Abī Ḍirār
+deputy_in_medina: "[[Zayd b. Ḥārithah]] ﵁, or [[Abū Dharr al-Ghifārī]] ﵁; it is also said Numaylah b. ʿAbdillāh al-Laythī"
+standard_bearer:
+  - "Muhājirūn: [[Abū Bakr al-Ṣiddīq]] ﵁ (it is also said [[ʿAmmār b. Yāsir]] ﵁)"
   - "Anṣār: [[Saʿd b. ʿUbādah]] ﵁"
-strength_muslim: "The Companions alongside a contingent of hypocrites"
-strength_enemy: "Banū al-Muṣṭaliq tribal army and allied Arab levies"
-casualties_muslim: "1 martyr (Hishām b. Ṣubābah, slain mistakenly)"
-casualties_enemy: "10 slain, remainder captured (200 households)"
-spoils: "2,000 camels, 5,000 sheep, weapons, and household goods"
-quranic_reference: "[[Sūrat al-Munāfiqūn]] (63:1–8)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 344–362)"
+casualties_muslim: One, Hishām b. Ṣubābah, killed by mistake
+casualties_enemy: Ten killed, the rest taken captive
+spoils: 2,000 camels, 5,000 sheep, goods and weapons; 200 households of captives
+outcome: Defeat of Banū al-Muṣṭaliq
+quranic_reference: "[[Sūrat al-Munāfiqūn]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] (4:344–362)"
 ---
 
 # Ghazwat Banī al-Muṣṭaliq (غزوة بني المصطلق)
-*The Expedition of al-Muraysīʿ — The Unmasking of the Hypocrites and the Enfranchisement of Khuzāʿah*
 
-## 1. Strategic Context & Intelligence
-In Shaʿbān 5 AH (or 6 AH), reliable military intelligence reached Medina that **al-Ḥārith b. Abī Ḍirār**, the paramount chieftain of **Banū al-Muṣṭaliq** (a powerful branch of **[[Banū Khuzāʿah]]** dwelling near the Red Sea coast at al-Muraysīʿ), was actively mobilizing his warriors and buying warhorses to mount a preemptive assault against Medina (*Subul al-Hudā*, 4:344).
+*The expedition of al-Muraysīʿ against Banū al-Muṣṭaliq*
 
-To verify the reports, the Messenger of Allāh ﷺ dispatched **Buraydah b. al-Ḥuṣayb al-Aslamī** ﵁ on a covert reconnaissance mission (*Subul al-Hudā*, 4:344). Buraydah infiltrated the enemy camp, met directly with al-Ḥārith b. Abī Ḍirār pretending to be an Arab warrior seeking to join the anti-Muslim coalition, confirmed their war mobilization, and returned swiftly to Medina with detailed operational intelligence (*Subul al-Hudā*, 4:344).
+The expedition against Banū al-Muṣṭaliq, a branch of [[Banū Khuzāʿah]], is also called the expedition of al-Muraysīʿ after a water of Khuzāʿah a day's journey from al-Furʿ.[^s4.344][^s4.355] Their chief, al-Ḥārith b. Abī Ḍirār, had gathered forces to fight [[Muḥammad b. ʻAbdullah|the Messenger of Allah]] ﷺ, who marched against them in Shaʿbān of 5 or 6 AH.[^s4.344][^s4.355] Banū al-Muṣṭaliq were defeated and taken captive, and the Prophet ﷺ married al-Ḥārith's daughter [[Juwayriyah bint al-Ḥārith|Juwayriyah]] ﵂.[^s4.345][^s4.347] On this campaign [[ʿAbdullāh b. Ubayy b. Salūl]] spoke the words about which [[Sūrat al-Munāfiqūn]] came down.[^s4.348][^s4.354]
 
-## 2. Mobilization & Surprise Advance
-The Messenger of Allāh ﷺ immediately ordered rapid mobilization, marching out with his Companions (*Subul al-Hudā*, 4:344). He appointed [[Zayd b. Ḥārithah]] ﵁ (or [[Abū Dharr al-Ghifārī]] or Numaylah b. ʿAbdillāh) as deputy governor over Medina (*Subul al-Hudā*, 4:344).
+## Cause
 
-A substantial contingent of hypocrites joined the expedition under **[[ʿAbdullāh b. Ubayy b. Salūl]]** ☠, seeking easy plunder after hearing of the vast herds possessed by Banū al-Muṣṭaliq (*Subul al-Hudā*, 4:344).
+Al-Ḥārith gathered whom he could of his own people and of the Arabs, and they made ready to march on the Prophet ﷺ; they lived in the direction of al-Furʿ. When the news reached him, he sent [[Buraydah b. al-Ḥuṣayb]] al-Aslamī ﵁ to find out. Buraydah asked leave to say what he needed to, and was given it. At their water he found them banded together, and told them that he was one of their own, had heard of their gathering, and would bring his people to join them. He then returned with his report, and the Prophet ﷺ called the people out, who were quick to set out.[^s4.344]
 
-The Prophet ﷺ marched with supreme speed along the coastal route, completely taking Banū al-Muṣṭaliq by surprise while their livestock were drinking at their historic watering place, **al-Muraysīʿ**, in the territory of Qudayd (*Subul al-Hudā*, 4:344). 
+## The march
 
-The Muslim battle standards were entrusted to:
-- **Muhājirūn**: **[[Abū Bakr al-Ṣiddīq]]** ﵁ (or [[ʿAmmār b. Yāsir]]) (*Subul al-Hudā*, 4:344).
-- **Anṣār**: **[[Saʿd b. ʿUbādah]]** ﵁ (*Subul al-Hudā*, 4:344).
+The Prophet ﷺ left [[Zayd b. Ḥārithah]] ﵁ over [[al-Madīnah al-Munawwarah|Madinah]]; according to [[Ibn Hishām]] it was [[Abū Dharr al-Ghifārī]] ﵁, and it is also said to have been [[Numaylah b. ʿAbdillāh al-Laythī|Numaylah b. ʿAbdillāh]] al-Laythī. The Muslims had thirty horses, ten of them with the [[al-Muhājirūn|Muhājirūn]], among these the Prophet's ﷺ two horses, Lizāz and al-Ẓarib. Many of the hypocrites came out, more than had ever joined an expedition, wanting no part in *jihād* but only worldly gain, and because the journey was short.[^s4.344] Of his wives, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and [[Umm Salamah]] ﵂ were with him.[^s4.345]
 
-## 3. The Engagement at the Water of al-Muraysīʿ
-The Prophet ﷺ offered the tribe the invitation to Islam. Confident in their position and archery, Banū al-Muṣṭaliq refused and opened fire with a volley of arrows (*Subul al-Hudā*, 4:345).
+He went by way of al-Khalāʾiq. There a man of ʿAbd al-Qays came to him to accept Islam and fight at his side, and asked which deed Allah loves most; the answer was prayer at the start of its time. The Muslims also caught a spy of the polytheists, who would tell nothing.[^s4.344] He was offered Islam and refused, and on the Prophet's ﷺ order [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ beheaded him.[^s4.345]
 
-The Messenger of Allāh ﷺ ordered his Companions to charge in unison. In a single decisive mounted assault, the Muslim lines crashed through the enemy positions, killing ten polytheists, routing their ranks, and capturing the remainder of the tribe along with their women, children, and herds (*Subul al-Hudā*, 4:345). 
+## The battle
 
-The spoils impounded were immense: two thousand camels, five thousand sheep, and hundreds of captives (*Subul al-Hudā*, 4:345). Only one Muslim fell on the field: **Hishām b. Ṣubābah** ﵁, who was mistakenly struck down in the confusion of battle by an Anṣārī warrior who mistook him for an enemy combatant (*Subul al-Hudā*, 4:345).
+The news of the march and of the spy's death reached Banū al-Muṣṭaliq, and the Arabs who had joined al-Ḥārith left him.[^s4.345] In the account of the two Ṣaḥīḥs, the Prophet ﷺ raided Banū al-Muṣṭaliq while they were off their guard and their livestock were being watered; he killed their fighting men, took their women and children captive, and that day took Juwayriyah.[^bukh2541][^musl1730] [[ʿAbdullāh b. ʿUmar]] ﵄ was in the army.[^bukh2541] [[Nāfiʿ]] cited the raid to show that calling an enemy to Islam before fighting belonged only to the beginning of Islam.[^musl1730]
 
-## 4. Marriage to Juwayriyah & Mass Emancipation
-Among the captives brought to the camp was the daughter of the supreme chieftain al-Ḥārith b. Abī Ḍirār, **Barrah bint al-Ḥārith** (*al-Iṣābah*, 8:72). She fell into the lot of **[[Thābit b. Qays b. Shammās]]** ﵁, with whom she drafted a contract of emancipation (*kitābah*) (*al-Iṣābah*, 8:72; *Subul al-Hudā*, 4:346).
+Most authorities on the campaigns, however, report a fight between the two sides.[^s4.356] The Prophet ﷺ reached al-Muraysīʿ, where a leather tent was pitched for him, and drew up his Companions. He gave the banner of the Muhājirūn to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ (it is also said to [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁) and that of the [[al-Anṣār|Anṣār]] to [[Saʿd b. ʿUbādah]] ﵁. On his order ʿUmar called to the enemy to say "There is no god but Allah" and so protect their lives and property, and they refused. The two sides shot arrows for a while, one of the enemy shooting first. The Muslims then charged as one man; not one of the polytheists escaped, ten being killed and the rest taken. The Muslims' watchword that day was *yā Manṣūr, amit* ("O helped one, deal death").[^s4.345] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] suggests that both accounts may hold: the tribe, surprised at the water, stood its ground for a little and was routed when the killing grew heavy. [[Ibn Saʿd]] considered the account of the campaign authorities better established than the report of Nāfiʿ; that judgement has been rejected, the more so as the two can be reconciled.[^s4.356]
 
-She approached the Prophet ﷺ seeking financial assistance to purchase her freedom. The Prophet ﷺ offered to pay off her entire contract and take her in honorable marriage (*Subul al-Hudā*, 4:346). She accepted with joy, and the Prophet ﷺ renamed her **[[Juwayriyah bint al-Ḥārith|Juwayriyah]]**, elevating her to the rank of Mother of the Believers (*al-Iṣābah*, 8:72).
+[[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ said that the polytheists' banner was carried by Ṣafwān Dhū al-Shuqrah, whom he attacked, and victory followed.[^s4.345] Juwayriyah ﵂ later recalled that when the Muslims came upon them she heard her father say that a force had come which they could not withstand, and that she saw more men, arms and horses than she could describe. After she became a Muslim the army did not look so to her, and she knew that this had been a terror which Allah casts into the hearts of the polytheists. A man of the tribe who became a Muslim used to say that they had seen white men on piebald horses, whom they saw neither before nor after.[^s4.345]
 
-When the Muslim army learned of the marriage, a wave of profound chivalry swept the camp:
-> «أَصْهَارُ رَسُولِ اللهِ ﷺ فِي أَيْدِينَا؟!»
-> *"Shall the in-laws of the Messenger of Allāh ﷺ remain captives in our hands?!"* (*al-Iṣābah*, 8:73; *Subul al-Hudā*, 4:347).
+Only one Muslim was killed, Hishām b. Ṣubābah ﵁. A man of the Anṣār named [[al-Aws|Aws]], of the group of [[ʿUbādah b. al-Ṣāmit]] ﵁, took him for a polytheist and killed him by mistake. The Prophet ﷺ ordered the blood-money paid, and Hishām's brother Miqyas accepted it; he then killed his brother's slayer, apostatised and joined [[Quraysh]]. The Prophet ﷺ declared his blood forfeit, and he was killed on the day of the [[Fatḥ Makkah|Conquest]].[^s4.345]
 
-Every Muslim soldier unconditionally liberated his captives. Over **one hundred households** of Banū al-Muṣṭaliq were instantly emancipated without ransom (*al-Iṣābah*, 8:73; *Subul al-Hudā*, 4:347). 
+## Captives and spoils
 
-Umm al-Muʾminīn **[[ʿĀʾishah bint Abī Bakr]]** ﵂ remarked:
-> «فَمَا رَأَيْتُ امْرَأَةً كَانَتْ أَعْظَمَ بَرَكَةً عَلَى قَوْمِهَا مِنْهَا!»
-> *"Never have I seen a woman who brought greater blessing upon her people than Juwayriyah!"* (*al-Iṣābah*, 8:73; *Subul al-Hudā*, 4:347).
+The Prophet ﷺ had the prisoners bound and put Buraydah over them. The goods and weapons were collected, the camels and sheep driven in under his *mawlā* [[Shuqrān]] ﵁, and Maḥmiyah b. Jazʾ al-Zubaydī ﵁ was charged with the fifth and the Muslims' shares. There were 2,000 camels, 5,000 sheep and 200 households of captives. The captives and goods were divided, a camel counting as ten sheep; a horse received two shares, its owner one and a man on foot one.[^s4.346]
 
-Touched by this moral elevation, al-Ḥārith b. Abī Ḍirār and the entire tribe entered Islam in sincerity (*Subul al-Hudā*, 4:347).
+[[Abū Saʿīd al-Khudrī]] ﵁ related that they took captives from among the choicest of the Arab women. Long without their wives and wishing also for ransom, they wanted to practise *ʿazl* (withdrawal), and asked the Prophet ﷺ about it. He said that there was no harm on them if they did not do it, for every soul that is to be, up to the Day of Resurrection, will be.[^bukh4138][^musl1438] A delegation of the tribe later ransomed the women and children and took them home; the women who were given the choice of staying chose to return.[^s4.348]
 
-## 5. The Scuffle at the Well & Tribal Sedition
-While the army was encamped around the well of al-Muraysīʿ, **[[Jahjāh b. Saʿīd al-Ghifārī]]** ﵁ (a retainer hired by [[ʿUmar b. al-Khaṭṭāb]]) and **Sinān b. Wabar al-Juhanī** (an ally of Banū Sālim b. ʿAwf of the Khazraj) crowded each other at the water's edge (*al-Iṣābah*, 1:621; *Subul al-Hudā*, 4:348). A physical fight erupted, and Jahjāh struck Sinān (*Subul al-Hudā*, 4:348).
+## Marriage to Juwayriyah
 
-Sinān shouted: *«Yā lal-Anṣār!»* (O company of the Anṣār!), and Jahjāh shouted: *«Yā lal-Muhājirīn!»* (O company of the Muhājirūn!) (*Subul al-Hudā*, 4:348). Weapons were drawn and tribesmen rushed to support their kin.
+Juwayriyah, whose name had been Barrah until the Prophet ﷺ changed it, fell to the share of [[Thābit b. Qays|Thābit b. Qays b. Shammās]] ﵁ and a cousin of his, and contracted to buy her freedom for nine *ūqiyahs* of gold.[^s4.346] She came to the Prophet ﷺ at the water, declared that she was a Muslim, and asked for help with the sum, which was beyond her means. He offered to pay it and marry her, and she accepted. He asked Thābit for her, paid what was due, freed her and married her. When the people heard, they said, "The in-laws of the Messenger of Allah ﷺ!" and freed the captives in their hands. ʿĀʾishah ﵂ said that a hundred households were freed through this marriage, and that she knew of no woman who was a greater blessing to her people.[^s4.347]
 
-The Messenger of Allāh ﷺ hurried to the scene and rebuked the gathering with fiery prophetic condemnation:
-> «أَبِدَعْوَى الْجَاهِلِيَّةِ وَأَنَا بَيْنَ أَظْهُرِكُمْ؟! دَعُوهَا فَإِنَّهَا مُنْتِنَةٌ!»
-> *"Is it with the calls of the Jāhiliyyah while I am yet among you?! Cast it aside, for it is foul and putrid!"* (*Subul al-Hudā*, 4:348).
+Juwayriyah related that three nights before the Prophet ﷺ arrived she had dreamed that the moon travelled from Yathrib and fell into her lap. She did not speak to him about her people; it was the Muslims who let them go.[^s4.347]
 
-The believers instantly laid down their weapons and embraced in brotherhood (*Subul al-Hudā*, 4:348).
+According to another report, her father al-Ḥārith came with camels to ransom her, and at al-ʿAqīq hid two of the best of them in a ravine. When the Prophet ﷺ asked him where the two camels were, he testified that he was the Messenger of Allah, since none but Allah had known of them, and accepted Islam.[^s4.354]
 
-## 6. The Treason of Ibn Ubayy & Sūrat al-Munāfiqūn
-Witnessing the rapid reconciliation of the Muhājirūn and Anṣār, the chief of the hypocrites, **[[ʿAbdullāh b. Ubayy b. Salūl]]** ☠, erupted in treasonous fury among his partisans:
-> «سَمِّنْ كَلْبَكَ يَأْكُلْكَ! أَمَا وَاللهِ لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ!»
-> *"Fatten your dog and it will devour you! By Allāh, if we return to Medina, the mightier will surely expel the lowlier from it!"* (*Subul al-Hudā*, 4:348).
+## The quarrel at the water
 
-He commanded his faction:
-> «لَا تُنْفِقُوا عَلَى مَنْ عِنْدَ رَسُولِ اللهِ حَتَّى يَنْفَضُّوا مِنْ حَوْلِهِ!»
-> *"Do not spend upon those who are with the Messenger of Allāh until they disperse from around him!"* (*Subul al-Hudā*, 4:348).
+When the fighting was over, Sinān b. Wabar al-Juhanī and [[Jahjāh b. Saʿīd al-Ghifārī|Jahjāh b. Masʿūd al-Ghifārī]], a hired man of ʿUmar, let down their buckets at al-Muraysīʿ, where water was scant. The buckets became tangled, they quarrelled, and Jahjāh struck Sinān and drew blood. Sinān called on the Anṣār and Jahjāh on the Muhājirūn, and men of both sides came with drawn weapons until a great strife was close.[^s4.348] The Prophet ﷺ came out and said, "What is this call of the *Jāhiliyyah*?" and, "Leave it, for it is foul." He told a man to help his brother whether wrongdoer or wronged, restraining him if he does wrong.[^s4.348][^bukh4905][^musl2584] Sinān was spoken to and gave up his claim.[^s4.348]
 
-The young Anṣārī companion **[[Zayd b. Arqam]]** ﵁ was seated nearby, heard the words, and reported them to the Prophet ﷺ (*al-Iṣābah*, 2:488; *Subul al-Hudā*, 4:348). When confronted, Ibn Ubayy swore false oaths by Allāh denying the charge, and people blamed Zayd for hasty mishearing (*Subul al-Hudā*, 4:348).
+## Ibn Ubayy and Sūrat al-Munāfiqūn
 
-While the army was on the march, Allāh sent down **[[Sūrat al-Munāfiqūn]] (63:1–8)**, verbatim quoting Ibn Ubayy's words and branding him a liar (*Subul al-Hudā*, 4:354). The Prophet ﷺ took Zayd's ear with tenderness, twisted it gently, and declared:
-> «وَفَتْ أُذُنُكَ يَا غُلَامُ، وَصَدَّقَكَ اللهُ!»
-> *"Your ear has proved faithful and true, O youth, and Allāh has vindicated you!"* (*al-Iṣābah*, 2:488; *Subul al-Hudā*, 4:354).
+Ibn Ubayy was sitting with a group of hypocrites, and [[Zayd b. Arqam]] ﵁, then a boy, was among those present. Angered, Ibn Ubayy complained that the Muhājirūn now vied with the people of the town and outnumbered them, quoted the saying "Fatten your dog and it will eat you", and said that on returning to Madinah the mightier would drive out the meaner. He told his people that they had brought this on themselves, and that if they withheld their wealth the newcomers would go elsewhere.[^s4.348] In Zayd's words as [[al-Bukhārī]] has them, Ibn Ubayy said: "Do not spend on those who are with the Messenger of Allah until they disperse from around him".[^bukh4900]
 
-## 7. The Forced March & The Loyalty of Ibn Ubayy's Son
-To neutralize the toxic friction and prevent gossiping factions from festering in camp, the Prophet ﷺ ordered an immediate, non-stop forced march at an unusual midday hour in blazing heat (*Subul al-Hudā*, 4:349). 
+Zayd took the words to the Prophet ﷺ;[^s4.348] in one narration he told his paternal uncle or ʿUmar, who passed them on.[^bukh4900] ʿUmar asked leave to strike off Ibn Ubayy's head, and the Prophet ﷺ answered, "Leave him; let not people say that Muḥammad kills his companions."[^bukh4905] In another account ʿUmar proposed that [[ʿAbbād b. Bishr]] ﵁ (it is said [[Muḥammad b. Maslamah]] ﵁) be sent for the head.[^s4.349]
 
-The army marched without pause through the rest of the day, through the entire night, and through the following morning until the sun reached its zenith. When the Prophet ﷺ finally halted, the men collapsed onto the sand and fell into a deep, oblivious sleep, entirely purging the dispute from their minds (*Subul al-Hudā*, 4:349).
+Ibn Ubayy swore that he had said nothing of the kind, and the Prophet ﷺ accepted his word over Zayd's.[^bukh4900][^s4.349] Some of the Anṣār rebuked the boy and suggested that he had misheard, out of regard for Ibn Ubayy, a noble among his people; Zayd said he hoped that Allah would send down what would confirm him.[^s4.349] He was struck by a grief such as he had never known, and sat in his house.[^bukh4904]
 
-### The Stance of ʿAbdullāh b. ʿAbdillāh b. Ubayy
-When the army reached the outskirts of Medina, Ibn Ubayy's own son, the righteous Badri companion **[[ʿAbdullāh b. ʿAbdillāh b. Ubayy]]** ﵁, drew his sword and blocked his father at the gates of the city (*Subul al-Hudā*, 4:355). 
+## The return
 
-He proclaimed to his father:
-> «وَاللهِ لَا تَدْخُلُهَا حَتَّى يَأْذَنَ لَكَ رَسُولُ اللهِ ﷺ، فَتَعْلَمَ أَنَّ رَسُولَ اللهِ هُوَ الْأَعَزُّ وَأَنَّكَ أَنْتَ الْأَذَلُّ!»
-> *"By Allāh, you shall never enter Medina until the Messenger of Allāh ﷺ permits you, that you may know with certainty that the Messenger of Allāh is the truly mighty and that you are the lowliest of the low!"* (*Subul al-Hudā*, 4:355).
+The Prophet ﷺ ordered the march in great heat, at an hour when he did not usually set out. The first to meet him is said to have been Saʿd b. ʿUbādah, or, according to [[Ibn Isḥāq]], [[Usayd b. Ḥuḍayr]] ﵁. On hearing what Ibn Ubayy had said, he replied that the Prophet ﷺ was the mightier and could expel him if he wished, but asked him to be gentle: Ibn Ubayy's people had been preparing a crown for him when Allah brought the Prophet ﷺ, and he believed he had been robbed of a kingdom.[^s4.349][^s4.350]
 
-Ibn Ubayy was forced to stand humiliated in the dust outside Medina until the Prophet ﷺ rode up and granted him permission to enter (*Subul al-Hudā*, 4:355).
+Ibn Ubayy's son [[ʿAbdullāh b. ʿAbdillāh b. Ubayy|ʿAbdullāh]] ﵁ came to the Prophet ﷺ and offered to bring him his father's head if he wished him killed, fearing that if another did it he would be unable to bear the sight of the slayer. The Prophet ﷺ replied that he had neither intended nor ordered it, and that they would keep him good company as long as he was among them. He then drove the people on all that day, through the night and into the next morning, so that when he halted they fell asleep as soon as they touched the ground. He did this to turn them from the talk about Ibn Ubayy.[^s4.350]
 
-## 8. Qurʾānic Exegesis (*Asbāb al-Nuzūl*) of Sūrat al-Munāfiqūn
-| Āyah | Arabic Excerpt | Occasion & Strategic Meaning |
-| :--- | :--- | :--- |
-| **63:1** | ﴿إِذَا جَاءَكَ الْمُنَافِقُونَ قَالُوا نَشْهَدُ إِنَّكَ لَرَسُولُ اللَّهِ﴾ | Exposure of the hypocrites' false oaths when denying their seditious utterances at al-Muraysīʿ (*Subul al-Hudā*, 4:354). |
-| **63:7** | ﴿هُمُ الَّذِينَ يَقُولُونَ لَا تُنفِقُوا عَلَىٰ مَنْ عِندَ رَسُولِ اللَّهِ حَتَّىٰ يَنفَضُّوا﴾ | Direct quotation of Ibn Ubayy's economic boycott plot to starve out the Muhājirūn (*Subul al-Hudā*, 4:354). |
-| **63:8** | ﴿يَقُولُونَ لَئِن رَّجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ﴾ | Divine exposure of Ibn Ubayy's vow of expulsion, vindicating [[Zayd b. Arqam]] ﵁ (*Subul al-Hudā*, 4:354). |
+Zayd related that he was riding beside the Prophet ﷺ when revelation came upon him. The Prophet ﷺ then took him by the ear and said, "Your ear was faithful, boy, and Allah has confirmed your words", and Sūrat al-Munāfiqūn came down about Ibn Ubayy from beginning to end.[^s4.354] In al-Bukhārī's narrations Zayd was called for, and the Prophet ﷺ recited to him and told him that Allah had confirmed his truthfulness.[^bukh4900][^bukh4902] When the hypocrites were called so that he might ask forgiveness for them, they turned their heads away.[^bukh4903] Afterwards, whenever Ibn Ubayy did something wrong, his own people rebuked and punished him.[^s4.354] The Prophet ﷺ later remarked to ʿUmar that had he had Ibn Ubayy killed when ʿUmar urged it, men would have been enraged on his behalf who would now kill him if ordered to; ʿUmar acknowledged that the Prophet's ﷺ decision was more blessed than his own.[^s4.354][^s4.355]
 
-## 9. Strategic Outcomes
-1. **Neutralization of the Northern Tihāmah Coast**: The entire tribe of Banū al-Muṣṭaliq entered Islam and became dedicated allies of the Madinan state (*Subul al-Hudā*, 4:347).
-2. **Definitive Exposure of the Munāfiqūn**: The internal fifth column in Medina was legally and socially unmasked by the revelation of Sūrat al-Munāfiqūn, permanently stripping Ibn Ubayy of any moral authority (*Subul al-Hudā*, 4:354).
-3. **Consolidation of the Ummah**: The prompt eradication of tribal chauvinism cemented the Islamic fraternity between Muhājirūn and Anṣār, demonstrating that the bond of faith reigned supreme over blood ties (*Subul al-Hudā*, 4:348).
+As they neared Madinah a violent wind rose, and the Prophet ﷺ said that it had been sent for the death of a hypocrite.[^musl2782][^s4.351] The people had feared for the town, as a truce with [[ʿUyaynah b. Ḥiṣn]] was then ending; the hypocrite who had died is named as Zayd b. Rifāʿah b. al-Tābūt.[^s4.351] On the way [[al-Qaṣwāʾ]], the Prophet's ﷺ she-camel, was lost, and Zayd b. al-Luṣayt, a hypocrite, asked why Allah did not tell him where she was. The Prophet ﷺ, informed of this, said that only Allah knows the unseen and that Allah had told him where she was; she was found with her rein caught on a tree in the ravine he named. The man then testified to his prophethood as though he had only that day become a Muslim.[^s4.351][^s4.352] It is said that he remained faint-hearted until his death.[^s4.352]
 
-## 10. References
-1. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 344–362 (*al-Bāb al-Thāmin ʿAshar fī Ghazwat Banī al-Muṣṭaliq*).
-2. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, entries for Juwayriyah bint al-Ḥārith (8:72), Zayd b. Arqam (2:487), and Jahjāh b. Saʿīd al-Ghifārī (1:621).
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*, *Kitāb al-Maghāzī* (Bāb Ghazwat Banī al-Muṣṭaliq min Khuzāʿah wa-hiya Ghazwat al-Muraysīʿ) and *Kitāb al-Tafsīr* (Sūrat al-Munāfiqūn).
+At Wādī al-ʿAqīq, ʿAbdullāh waited for his father, made his camel kneel and would not let him enter Madinah until the Messenger of Allah ﷺ gave leave, so that he should know which of them was the mightier and which the meaner. The Prophet ﷺ, passing as Ibn Ubayy was crying that he was meaner than children and women, told ʿAbdullāh to let his father go.[^s4.352]
+
+On this return the Prophet ﷺ ordered the pasture of al-Naqīʿ reserved for the horses and camels used on campaign, had [[Ḥāṭib b. Abī Baltaʿah]] ﵁ dig a well there, and put Bilāl b. al-Ḥārith al-Muzanī ﵁ in charge of it.[^s4.352][^s4.353] He also raced horses and camels: al-Qaṣwāʾ led the camels and al-Ẓarib the horses.[^s4.353] At al-ʿAqīq [[ʿAbdullāh b. Rawāḥah]] ﵁ went ahead by night to his family and, seeing a tall figure with his wife, drew his sword before learning that it was her hairdresser; the Prophet ﷺ then said, "Do not come upon women by night."[^s4.353][^s4.354] He entered Madinah victorious after an absence of a month less two nights.[^s4.354]
+
+## Other events of the campaign
+
+The affair of the Slander (*al-Ifk*) took place during this expedition, and it is said that the verse of *tayammum* (dry ablution) came down in it.[^s4.357]
+
+## Disputes of date
+
+Ibn Isḥāq places the expedition in Shaʿbān of 6 AH, and Khalīfah b. Khayyāṭ and al-Ṭabarī affirm this; Qatādah and ʿUrwah place it in Shaʿbān of 5 AH.[^s4.355] Al-Bukhārī cites [[Mūsā b. ʿUqbah]] for 4 AH, which Ibn Ḥajar regards as a slip of the pen for 5, the year given in Mūsā's own *Maghāzī*. Al-Ḥākim judged the year 5 more likely than Ibn Isḥāq's date.[^s4.355] Ibn Ḥajar argues for it from the report of the Slander, in which [[Saʿd b. Muʿādh]] ﵁ takes part: Saʿd died at the time of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] in 5 AH, so al-Muraysīʿ must have come before [[Ghazwat al-Khandaq|al-Khandaq]] in Shawwāl of that year.[^s4.355] The year 5 is also preferred on the ground that the Slander came after the revelation of the veil.[^s4.356]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 4
+
+[^bukh2541]: *Ṣaḥīḥ al-Bukhārī*, no. 2541.
+[^bukh4138]: *Ṣaḥīḥ al-Bukhārī*, no. 4138.
+[^bukh4900]: *Ṣaḥīḥ al-Bukhārī*, no. 4900 (the raid is not named).
+[^bukh4902]: *Ṣaḥīḥ al-Bukhārī*, no. 4902 (the raid is not named).
+[^bukh4903]: *Ṣaḥīḥ al-Bukhārī*, no. 4903 (the journey is not named).
+[^bukh4904]: *Ṣaḥīḥ al-Bukhārī*, no. 4904 (the occasion is not named).
+[^bukh4905]: *Ṣaḥīḥ al-Bukhārī*, no. 4905 (the raid is not named).
+[^musl1438]: *Ṣaḥīḥ Muslim*, no. 1438.
+[^musl1730]: *Ṣaḥīḥ Muslim*, no. 1730.
+[^musl2584]: *Ṣaḥīḥ Muslim*, no. 2584 (the raid is not named).
+[^musl2782]: *Ṣaḥīḥ Muslim*, no. 2782 (the journey is not named).
+[^s4.344]: *Subul al-Hudā*, 4:344.
+[^s4.345]: *Subul al-Hudā*, 4:345.
+[^s4.346]: *Subul al-Hudā*, 4:346.
+[^s4.347]: *Subul al-Hudā*, 4:347.
+[^s4.348]: *Subul al-Hudā*, 4:348.
+[^s4.349]: *Subul al-Hudā*, 4:349.
+[^s4.350]: *Subul al-Hudā*, 4:350.
+[^s4.351]: *Subul al-Hudā*, 4:351.
+[^s4.352]: *Subul al-Hudā*, 4:352.
+[^s4.353]: *Subul al-Hudā*, 4:353.
+[^s4.354]: *Subul al-Hudā*, 4:354.
+[^s4.355]: *Subul al-Hudā*, 4:355.
+[^s4.356]: *Subul al-Hudā*, 4:356.
+[^s4.357]: *Subul al-Hudā*, 4:357.

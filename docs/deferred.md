@@ -644,3 +644,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S6.415–422 — the chapter states no year for the delegation; reading taken: no year given, tag 10-ah and date removed
 - 2026-12-22 · rewrite · I1.446.01 — the name is «بشير» in al-Iṣābah, «بشر» at Subul 6:422; reading taken: Bishr, as in the narrative
 - 2026-12-22 · verify · S6.421.01 — «أتيا … فأراد أن يلاعناه» after what reads as three persons, with a singular «فأراد»; reading taken: the note does not say from this report who came or who wished the imprecation
+
+## Ghazwat Banī al-Muṣṭaliq
+- 2026-12-22 · rewrite · S4.355.05–S4.356.01 — year 5 is preferred on the page («أشبه», «يترجح») but Ibn Isḥāq's year 6 is not called an error or weak; reading taken: both years given, year tag 5-ah removed
+- 2026-12-22 · ledger · S4.344.09 — «ابن سعيد» beside Muḥammad b. ʿUmar, perhaps Ibn Saʿd; reading taken: the note names no authority for Zayd b. Ḥārithah
+- 2026-12-22 · rewrite · S4.356.05, S4.356.01 — unclear whether the rejection of Ibn Saʿd's view and the preference for year 5 are al-Ṣāliḥī's or still the quotation from al-Fatḥ; reading taken: no one named for either
