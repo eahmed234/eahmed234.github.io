@@ -712,3 +712,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.61.05 — printed «فقد ما بعد أبي بصير», evidently «فقدما»; reading taken: they arrived three days after him
 - 2026-12-22 · ledger · S5.62.04 — the word is printed «مسعر», «محش» and «مشعر» on one page; reading taken: each kept as printed
 - 2026-12-22 · ledger · S5.63.13 — «والله ما كان فتح … أعظم من صلح الحديبية» follows the Prophet's ﷺ words to ʿUmar with no new speaker and recurs as Abū Bakr's (5:64); reading taken: not attributed
+- 2026-12-22 · ledger · S5.75.04 — printed «بايعهم على النصر», apparently «على الصبر», and «وعدل إلى قولهم» is unclear; reading taken: as printed, with the gloss «أي على الثبات»
+- 2026-12-22 · ledger · S5.75.10 — printed «استعاد الصرح», apparently «السرح»; reading taken: the word left as printed
+- 2026-12-22 · ledger · S5.76.10 — printed «عن الزهيري», apparently al-Zuhrī; reading taken: kept as printed
+- 2026-12-22 · ledger · S5.77.01 — the isnād «يزيد بن عائشة يزيد بن عبيد الله» is garbled; reading taken: no name given in the English
+- 2026-12-22 · ledger · S5.78.02 — the opening «في رد من جاء من المشركين» of al-Nawawī's statement is garbled; reading taken: he agreed with them in the wording and the return condition
+- 2026-12-22 · ledger · S5.78.09 — «أعمالا / لأتقى» (5:78–79) is unclear; reading taken: ʿUmar's explanation is noted without rendering the word
