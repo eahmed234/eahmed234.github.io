@@ -9,140 +9,125 @@ aliases:
 type: event
 tags:
   - event
+  - 8-ah
   - hunayn
   - al-jiranah
   - ansar
   - umrah
   - unverified
-date_hijri: Dhū al-Qaʿdah in the year eight AH (February–March 630 CE)
-location: "al-Jiʿrānah (valley between Makkah and al-Ṭāʾif)"
-commanders_muslim:
-  - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
-commanders_enemy:
-  - Delegations of Hawāzin (who embraced Islam and sought the return of their families)
-forces_muslim: The victorious Muslim army returning from Ḥunayn and al-Ṭāʾif (*Subul al-Hudā*, 5:389)
-forces_enemy: Envoys of Hawāzin and newly reconciled leaders of Quraysh (*al-Muʾallafatu Qulūbuhum*)
-casualties_muslim: None
-casualties_enemy: None
-outcome: Restitution of Hawāzin women and children; distribution of spoils to reconcile former polytheist leaders; the tearful reconciliation and sublime Prophetic blessing upon the Anṣār; performance of the sacred night Umrah from al-Jiʿrānah
-primary_source: "*Subul al-Hudā*, 5:389–407; *al-Iṣābah*, 4:446"
+date_hijri: Dhū al-Qaʿdah 8 AH
+date_gregorian: February–March 630 CE
+location: al-Jiʿrānah, ten miles from Makkah
+leader: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+spoils: Six thousand captives, twenty-four thousand camels, sheep uncounted and four thousand ūqiyyah of silver
+outcome: The captives of Hawāzin returned; the spoils divided, with large gifts to those whose hearts were to be won; the Anṣār reconciled; an ʿumrah from al-Jiʿrānah
+primary_source: "*Subul al-Hudā*, 5:389–407"
 ---
 
 # Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah (قسمة غنائم حنين بالجعرانة وعمرته ﷺ منها)
-*The Division of the Spoils of Ḥunayn at al-Jiʿrānah, the Sublime Address to the Anṣār, and the Sacred Umrah of the Prophet ﷺ*
+*The division of the spoils of Ḥunayn at al-Jiʿrānah, and the Prophet's ﷺ ʿumrah from there*
 
-> [!NOTE] Scholarly Provenance & Primary Source
-> This master entry is derived strictly from *Subul al-Hudā*, Volume 5, *al-Bāb al-Tāsiʿ wal-ʿIshrūn fī Ghazwat al-Ṭāʾif* (pp. 389–407), incorporating the canonical transmissions of Imām al-Bukhārī, Imām Muslim, Imām Aḥmad from Abū Saʿīd al-Khudrī ﵁, Anas b. Mālik ﵁, and ʿAbdullāh b. ʿUmar ﵄, alongside the historical records of [[Ibn Isḥāq]], [[al-Wāqidī]], and [[Ibn Saʿd]], cross-referenced with *al-Iṣābah*, 4:446.
+The division of the spoils of [[Ghazwat Ḥunayn|Ḥunayn]] took place at al-Jiʿrānah, ten miles from [[Makkah al-Mukarramah|Makkah]], in Dhū al-Qaʿdah of the year 8 AH, after the Prophet ﷺ came back from [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^s5.382][^s5.389][^s5.406] He returned their women and children to the delegation of [[Banū Hawāzin|Hawāzin]], who had come as Muslims.[^bukh4318][^s5.393] He divided the goods, giving large shares to nobles of the Arabs in order to win their hearts and, through them, their peoples.[^s5.396] When some of the [[al-Anṣār|Anṣār]] were aggrieved at receiving nothing, he addressed them until they declared themselves content.[^s5.402][^s5.403] He then performed an ʿumrah from al-Jiʿrānah and set out for [[al-Madīnah al-Munawwarah|Madinah]].[^s5.406][^s5.407]
 
----
+## The captives and spoils
 
-## 1. Arrival at al-Jiʿrānah & The Hawāzin Delegation
+When the Prophet ﷺ marched on [[al-Ṭāʾif]] after Ḥunayn, he had not yet divided the spoils, and he left the captives at al-Jiʿrānah.[^s5.382] He returned there by way of Daḥnā, Qarn al-Manāzil and Nakhlah.[^s5.389] The captives of Hawāzin were six thousand women and children; there were twenty-four thousand camels, four thousand *ūqiyyah* of silver and uncounted sheep, which [[Ibn Saʿd]] puts at more than forty thousand.[^s5.390] He held back the division of the captives in the hope that their delegation would come.[^s5.390] He waited for them some ten nights and more after his return from al-Ṭāʾif.[^bukh4318]
 
-Following the conclusion of the Siege of al-Ṭāʾif (**[[Ghazwat al-Ṭāʾif]]**), the Messenger of Allāh ﷺ marched to **al-Jiʿrānah** (*al-Jiʿrānah*), arriving on Thursday night, with five nights elapsed in Dhū al-Qaʿdah in the year eight AH (*Subul al-Hudā*, 5:389, 406). 
+## The delegation of Hawāzin
 
-The massive spoils of **[[Ghazwat Ḥunayn]]**—tens of thousands of sheep, thousands of camels, ounces of silver, and six thousand women and children—had been held in safekeeping at al-Jiʿrānah awaiting potential repentance from Hawāzin (*Subul al-Hudā*, 5:338, 390).
+The delegation reached him at al-Jiʿrānah: fourteen men headed by Zuhayr b. Ṣurad, all of them Muslims, among them Abū Burqān, the Prophet's ﷺ uncle through suckling. Zuhayr told him that the captives in the enclosures included his paternal aunts, his maternal aunts and the nurses who had looked after him.[^s5.390]
 
-At al-Jiʿrānah, a delegation of fourteen chieftains of **[[Banū Hawāzin|Hawāzin]]** arrived having embraced Islam, led by Zuhayr b. Ṣurad (*Subul al-Hudā*, 5:390). They appealed to the Prophet's compassion through the bond of fosterage (*riḍāʿah*), reminding him that among the captives were his maternal foster aunts and nurses from Banū Saʿd b. Bakr (*Subul al-Hudā*, 5:390).
+The delegation asked for both their property and their captives. The Prophet ﷺ said that he had waited for them, and that they must choose one of the two; they chose their captives.[^bukh4318] He told them that what was his and the Banū ʿAbd al-Muṭṭalib's was theirs, and that after he led the *ẓuhr* prayer they should declare their Islam and ask for his intercession with the Muslims. They did so.[^s5.393]
 
-The Messenger of Allāh ﷺ gave them a choice between their families (women and children) or their material property. They chose their families. The Prophet ﷺ then magnanimously surrendered his own share and the share of Banū ʿAbd al-Muṭṭalib, and encouraged the Muhājirūn and Anṣār to follow suit, leading to the voluntary emancipation and restoration of all six thousand captives to their families (*Subul al-Hudā*, 5:391–393).
+He then stood among the Muslims, praised God, and said that their brothers had come to them repentant and that he saw fit to return their captives. Whoever wished could give up his share willingly; whoever wished to keep his right would be compensated from the first *fayʾ* (spoils) that God granted afterwards. The people said that they consented, but he sent them back so that their *ʿurafāʾ* (representatives) could report each group's decision, and these confirmed their consent.[^bukh4318] The [[al-Muhājirūn|Muhājirūn]] and the Anṣār gave their shares to the Prophet ﷺ. al-Aqraʿ b. Ḥābis refused for himself and [[Banū Tamīm]], ʿUyaynah b. Ḥiṣn for himself and Banū Fazārah, and al-ʿAbbās b. Mirdās for himself and [[Banū Sulaym]], but Banū Sulaym overruled him and gave up theirs. The Prophet ﷺ promised whoever held to his right six camels for each captive from the first *fayʾ*.[^s5.393]
 
----
+The Muslims returned the women and children, and none held back except ʿUyaynah, who had taken an old woman.[^s5.393] [[Ibn Isḥāq]] says that he later gave her back for six camels; according to al-Shāfiʿī he gave her back for nothing.[^s5.394] The Prophet ﷺ also clothed the captives in Coptic cloth.[^s5.393]
 
-## 2. Distribution of Spoils & Reconciling Hearts (*al-Muʾallafatu Qulūbuhum*)
+## The division
 
-When the remaining spoils (camels, sheep, and silver) were to be divided, the Prophet ﷺ distributed substantial portions to prominent chieftains of Quraysh and the Najdī tribes whose faith was newly formed—those known in the Qurʾān as **al-Muʾallafatu Qulūbuhum** (*those whose hearts are reconciled*) (*Subul al-Hudā*, 5:396–401):
-- **[[Abū Sufyān b. Ḥarb]]** ﵁ was granted 100 camels and forty ounces (*ūqiyyah*) of silver; when he asked for his sons Yazīd and Muʿāwiyah, each was likewise granted 100 camels and forty ounces (*Subul al-Hudā*, 5:396).
-- Ḥakīm b. Ḥizām, al-Ḥārith b. Hishām, Suhayl b. ʿAmr, Ḥuwayṭib b. ʿAbd al-ʿUzzā, ʿUyaynah b. Ḥiṣn al-Fazārī, and al-Aqraʿ b. Ḥābis were each granted 100 camels (*Subul al-Hudā*, 5:396–397).
+After the captives had been returned, the Prophet ﷺ mounted his camel, and the people followed him, asking him to divide their *fayʾ* among them, until they forced him against a tree that pulled off his cloak.[^s5.395] Jubayr b. Muṭʿim places a like scene on the way back from [[Ḥunayn]]: the Prophet ﷺ asked for his cloak and said that if he had camels as many as the thorn trees around them he would divide them all, and they would not find him miserly, a liar or a coward.[^bukh2821] Holding a hair from his camel's hump, he said that nothing of their spoils was his, not even that hair, except the fifth, and that the fifth was returned to them; they were to hand in even thread and needle and take nothing unlawfully.[^s5.395]
 
-When people crowded around the Prophet ﷺ pressing for shares, forcing him against an acacia tree until his cloak was caught, he turned to them with supreme patience, proclaiming:
-> «يَا أَيُّهَا النَّاسُ! رُدُّوا عَلَيَّ رِدَائِي، فَوَالَّذِي نَفْسِي بِيَدِهِ لَوْ كَانَ لَكُمْ عِنْدِي عَدَدُ شَجَرِ تِهَامَةَ نَعَمًا لَقَسَمْتُهُ عَلَيْكُمْ، ثُمَّ مَا أَلْفَيْتُمُونِي بَخِيلًا وَلَا كَذَّابًا!»
-> *"O people! Return my cloak to me! For by Him in Whose Hand is my soul, if you possessed livestock equal to the number of the trees of Tihāmah, I would divide them among you, and you would never find me stingy or untruthful!"* (*Subul al-Hudā*, 5:395).
+He began with the goods, and gave first to those whose hearts were to be won.[^s5.396] [[Abū Sufyān b. Ḥarb]] received a hundred camels and forty *ūqiyyah* of silver,[^s5.398] as did his son [[Yazīd b. Abī Sufyān|Yazīd]].[^s5.400] [[Ṣafwān b. Umayyah]], ʿUyaynah and al-Aqraʿ received a hundred camels each, as did ʿAlqamah b. ʿUlāthah.[^musl1060] [[Ḥakīm b. Ḥizām]] was given a hundred, asked for another hundred and received it.[^s5.397] Others given a hundred included [[al-Ḥārith b. Hishām]],[^s5.396] Ḥuwayṭib b. ʿAbd al-ʿUzzā[^s5.397] and [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]].[^s5.400] The recipients numbered fifty-odd men; some were given fifty.[^s5.396][^s5.401]
 
-He then took a single tuft of camel hair (*wabarah*) from the hump of his mount, placed it between his fingers, and said:
-> «أَيُّهَا النَّاسُ! وَاللَّهِ مَا لِي مِنْ فَيْئِكُمْ وَلَا هَٰذِهِ الْوَبَرَةُ إِلَّا الْخُمُسُ، وَالْخُمُسُ مَرْدُودٌ عَلَيْكُمْ!»
-> *"O people! By Allāh, I possess nothing of your spoils, not even this tuft of hair, except the Fifth (al-Khumus), and the Fifth is returned unto you!"* (*Subul al-Hudā*, 5:395).
+Ṣafwān was given a hundred animals, then a hundred, then a hundred. He said that the Prophet ﷺ had been the most hateful of people to him, and went on giving to him until he was the dearest.[^musl2313]
 
----
+al-ʿAbbās b. Mirdās was at first given less than a hundred, and protested in verse that his booty was being set between ʿUyaynah and al-Aqraʿ. The Prophet ﷺ then made it up to a hundred.[^musl1060]
 
-## 3. The Grief and Discourse of the Anṣār (*Khutbat al-Anṣār*)
+Afterwards [[Zayd b. Thābit]] was ordered to bring the people and the spoils, and the rest was divided: each man received four camels or forty sheep, and a horseman twelve camels or a hundred and twenty sheep.[^s5.401]
 
-Seeing that the immense wealth was distributed among the chiefs of Quraysh and the Bedouin tribes while the **[[al-Anṣār|Anṣār]]** received no special portions, whispers arose among some of their younger members, saying: "The Messenger of Allāh has met his own people; his sword drips with our blood while our spoils are given to Quraysh!" (*Subul al-Hudā*, 5:402).
+Mālik b. ʿAwf, the leader of Hawāzin, had taken refuge in al-Ṭāʾif. The Prophet ﷺ sent word through the delegation that if he came as a Muslim his family and property would be returned and he would be given a hundred camels. Mālik slipped out of the fortress by night and joined him at al-Jiʿrānah, or at Makkah; he received what had been promised and became a good Muslim.[^s5.405] The Prophet ﷺ put him over those of his people who had accepted Islam, and with them he raided [[Banū Thaqīf|Thaqīf]].[^s5.406]
 
-**[[Saʿd b. ʿUbādah]]** ﵁ immediately went to the Messenger of Allāh ﷺ and reported what the Anṣār felt in their hearts (*Subul al-Hudā*, 5:402). 
+At al-Jiʿrānah a Bedouin woman came to the Prophet ﷺ, and he spread his cloak for her to sit on; she was said to be the woman who had suckled him.[^s5.406] A Bedouin also asked him there to fulfil what he had promised him. When the man rejected the good tidings the Prophet ﷺ offered, he gave them instead to [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵄.[^bukh4328]
 
-The Prophet ﷺ asked:
-> «فَأَيْنَ أَنْتَ مِنْ ذَٰلِكَ يَا سَعْدُ؟»
-> *"And where do you stand in this, O Saʿd?"* (*Subul al-Hudā*, 5:402).
+## Complaints about the division
 
-Saʿd answered with raw honesty:
-> «يَا رَسُولَ اللَّهِ! مَا أَنَا إِلَّا امْرُؤٌ مِنْ قَوْمِي!»
-> *"O Messenger of Allāh! I am but a man from my people!"* (*Subul al-Hudā*, 5:402).
+A man said that justice had not been done in this division and that God's face had not been sought by it. [[ʿAbdullāh b. Masʿūd]] reported this to the Prophet ﷺ, who asked who would be just if God and His Messenger were not, and said that Mūsā ﵇ had been harmed with more than this and had been patient.[^bukh3150][^musl1062] The man was one of the Anṣār; al-Wāqidī names him as Muʿattib b. Qushayr.[^s5.404]
 
-The Prophet ﷺ instructed:
-> «اجْمَعْ لِي قَوْمَكَ فِي هَٰذِهِ الْحَظِيرَةِ!»
-> *"Gather your people for me in this enclosure!"* (*Subul al-Hudā*, 5:402).
+Another man, Dhū al-Khuwayṣirah of Tamīm, stood over him as he was dividing and told him to be just. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to kill him, but the Prophet ﷺ refused, lest people say that he killed his companions. He foretold that the man would have followers who would pass out of the religion as an arrow passes through its quarry.[^s5.404][^s5.405]
 
-When they assembled—excluding everyone else, except a nephew from another tribe, of whom the Prophet ﷺ declared: «ابْنُ أُخْتِ الْقَوْمِ مِنْهُمْ» (*"The nephew of a people is of them"*)—the Messenger of Allāh ﷺ stood before them, praised Allāh, and delivered one of the most sublime addresses in human history:
+A Companion, named by al-Wāqidī as [[Saʿd b. Abī Waqqāṣ]], asked why ʿUyaynah and al-Aqraʿ had been given a hundred each while Juʿayl b. Surāqah al-Ḍamrī was given nothing. The Prophet ﷺ answered that Juʿayl was better than an earthful of men like them, but that he had sought to win those two so that they would accept Islam, and had entrusted Juʿayl to his Islam.[^s5.401]
 
-> «يَا مَعْشَرَ الْأَنْصَارِ! أَلَمْ آتِكُمْ ضُلَّالًا فَهَدَاكُمُ اللَّهُ بِي؟ وَعَالَةً فَأَغْنَاكُمُ اللَّهُ بِي؟ وَأَعْدَاءً فَأَلَّفَ اللَّهُ بَيْنَ قُلُوبِكُمْ؟»
-> *"O assembly of the Anṣār! Did I not come to you when you were astray, and Allāh guided you through me? And impoverished, and Allāh enriched you through me? And enemies, and Allāh united your hearts through me?"* (*Subul al-Hudā*, 5:403).
+## The Anṣār
 
-The Anṣār replied in tears: "Indeed, Allāh and His Messenger are most bountiful and gracious!" 
+The Prophet ﷺ gave men of [[Quraysh]] a hundred camels and gave the Anṣār nothing, and some of them said: "May God forgive the Messenger of God! He gives Quraysh and leaves us, while our swords drip with their blood."[^bukh3147] [[Saʿd b. ʿUbādah]] ﵁ told him that the Anṣār were aggrieved, and admitted that he himself was only one of his people. At the Prophet's ﷺ order he gathered them in an enclosure.[^s5.402] In another report they were gathered in a tent of leather, with no one else.[^bukh3147]
 
-The Prophet ﷺ said:
-> «أَلَا تُجِيبُونَنِي يَا مَعْشَرَ الْأَنْصَارِ؟»
-> *"Will you not answer me, O assembly of the Anṣār?"* (*Subul al-Hudā*, 5:403).
+The Prophet ﷺ asked what talk had reached him from them. Their men of understanding answered that those of judgment had said nothing, and that the words came from some who were young.[^bukh3147] He praised God and asked whether he had not found them astray, divided and poor, and God had guided, united and enriched them through him. At each question they answered that God and His Messenger had been most gracious.[^bukh4330] He said that they could truthfully have answered that he had come to them driven out and they had sheltered him, in need and they had shared with him, afraid and they had given him safety, forsaken and they had aided him, called a liar and they had believed him.[^s5.403]
 
-They sobbed: "What can we say, O Messenger of Allāh? What answer can we give? All grace and favor belong to Allāh and His Messenger!"
+He explained that he gave to men who had only recently left unbelief, to win their hearts,[^bukh4331] and asked: "Are you not content that the people go off with sheep and camels, and you go off with the Messenger of God?"[^bukh4333] He said that but for the [[al-Hijrah ilā al-Madīnah|hijrah]] he would have been one of the Anṣār, that if the people took one valley and the Anṣār another he would take theirs, and that the Anṣār were the inner garment and the rest of the people the outer. They would meet with others being preferred over them after him, and should be patient until they met him at the Pool.[^bukh4330] He prayed for mercy on the Anṣār, their children and their children's children, and they wept until their beards were wet, saying that they were content with God and His Messenger as their portion.[^s5.403]
 
-The Prophet ﷺ proclaimed:
-> «أَمَا وَاللَّهِ، لَوْ شِئْتُمْ لَقُلْتُمْ فَصَدَقْتُمْ وَصُدِّقْتُمْ: أَتَيْتَنَا مُكَذَّبًا فَصَدَّقْنَاكَ، وَمَخْذُولًا فَنَصَرْنَاكَ، وَطَرِيدًا فَآوَيْنَاكَ، وَعَائِلًا فَآسَيْنَاكَ! أَوَجَدْتُمْ فِي أَنْفُسِكُمْ يَا مَعْشَرَ الْأَنْصَارِ فِي لُعَاعَةٍ مِنَ الدُّنْيَا تَأَلَّفْتُ بِهَا قَوْمًا لِيُسْلِمُوا، وَوَكَلْتُكُمْ إِلَى إِسْلَامِكُمْ؟!
-> 
-> أَلَا تَرْضَوْنَ يَا مَعْشَرَ الْأَنْصَارِ أَنْ يَذْهَبَ النَّاسُ بِالشَّاةِ وَالْبَعِيرِ، وَتَرْجِعُونَ بِرَسُولِ اللَّهِ إِلَى رِحَالِكُمْ؟!
-> 
-> فَوَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ، لَوْلَا الْهِجْرَةُ لَكُنْتُ امْرَأً مِنَ الْأَنْصَارِ! وَلَوْ سَلَكَ النَّاسُ شِعْبًا وَسَلَكَتِ الْأَنْصَارُ شِعْبًا لَسَلَكْتُ شِعْبَ الْأَنْصَارِ!
-> 
-> اللَّهُمَّ ارْحَمِ الْأَنْصَارَ، وَأَبْنَاءَ الْأَنْصَارِ، وَأَبْنَاءَ أَبْنَاءِ الْأَنْصَارِ!»
-> 
-> *"By Allāh, if you wished, you could have spoken the truth and been believed: 'You came to us rejected, and we believed in you! You came forsaken, and we gave you victory! You came an exile, and we gave you shelter! You came in need, and we comforted you!'*
-> 
-> *Have you felt grief in your souls, O assembly of the Anṣār, over the trivial scum of this worldly life, through which I reconciled the hearts of a people that they might submit, while I entrusted you to your firm Islam?!*
-> 
-> *Are you not pleased, O assembly of the Anṣār, that the people depart with sheep and camels, while you return to your dwellings with the Messenger of Allāh in your company?!*
-> 
-> *By Him in Whose Hand is the soul of Muḥammad, were it not for the Migration (al-Hijrah), I would have been a man of the Anṣār! If all of mankind walked through a mountain pass and the Anṣār walked through another, I would walk through the pass of the Anṣār!*
-> 
-> *O Allāh! Have mercy upon the Anṣār, and the children of the Anṣār, and the children of the children of the Anṣār!"* (*Subul al-Hudā*, 5:403).
+According to al-Wāqidī, the Prophet ﷺ also wished to assign al-Baḥrayn to them alone after him, but they declined it.[^s5.403]
 
-Hearing this, the Anṣār wept so profusely that their noble beards were soaked with tears (*ḥattā akhdhalū liḥāhum*), crying in unison:
-> «رَضِينَا بِرَسُولِ اللَّهِ قِسْمًا وَحَظًّا!»
-> *"We are well pleased with the Messenger of Allāh as our portion and our destiny!"* (*Subul al-Hudā*, 5:403).
+## The ʿumrah and the return
 
----
+The Prophet ﷺ ordered the remaining captives to be held at Majannah, near Marr al-Ẓahrān.[^s5.406] It appears that he kept back part of the spoils to win over Bedouin he might meet between Makkah and Madinah.[^s5.406]
 
-## 4. The Sacred Umrah from al-Jiʿrānah
+On the eve of Wednesday, with twelve nights of Dhū al-Qaʿdah left, he entered *iḥrām* for an ʿumrah from the farther mosque below the valley. He went into Makkah, performed *ṭawāf* and *saʿy* on foot, shaved, and was back at al-Jiʿrānah the same night.[^s5.406] It was one of the four ʿumrahs of his life.[^musl1253]
 
-After remaining thirteen nights at al-Jiʿrānah completing the divisions and reconciliations, the Prophet ﷺ resolved to perform the minor pilgrimage (*ʿUmrah*) before departing for Medina (*Subul al-Hudā*, 5:406).
+He left ʿAttāb b. Asīd, then twenty-odd years old, in charge of Makkah, with [[Muʿādh b. Jabal]] to teach the people the Qurʾān and the religion; [[al-Wāqidī]] and al-Ḥākim add Abū Mūsā al-Ashʿarī.[^s5.406][^s5.407] It is reported that he allowed ʿAttāb a dirham a day.[^s5.407] On Thursday he set out for Madinah by way of Sarif and Marr al-Ẓahrān.[^s5.407]
 
-On Wednesday night, with twelve nights remaining in Dhū al-Qaʿdah in the year eight AH, the Prophet ﷺ entered the state of *iḥrām* from the farthest mosque at al-Jiʿrānah located below the valley (*al-Masjid al-Aqṣā al-ladhī taḥta al-wādī*) (*Subul al-Hudā*, 5:406). 
+## Disputes
 
-He rode by night into Makkah, performed *Ṭawāf* around the Kaʿbah and *Saʿy* between al-Ṣafā and al-Marwah on foot, shaved his blessed head, and rode back to al-Jiʿrānah before dawn, appearing as though he had spent the night in his camp (*Subul al-Hudā*, 5:406).
+Al-Wāqidī and Ibn Saʿd date the Prophet's ﷺ arrival at al-Jiʿrānah to the eve of Thursday, 5 Dhū al-Qaʿdah, and give his stay as thirteen nights.[^s5.406] Abū ʿAmr al-Madanī asserts that he reached Madinah on Friday with three days of the month left, after an absence of two months and sixteen days.[^s5.407]
 
----
+In one report from [[Anas b. Mālik|Anas]] the Anṣār's complaint and the division among Quraysh are dated to the day of the [[Fatḥ Makkah|conquest of Makkah]],[^bukh3778] while others tie them to the spoils of Hawāzin and the day of Ḥunayn.[^bukh3147][^bukh4333]
 
-## 5. Administrative Appointments for Makkah
+al-ʿAbbās b. Mirdās's first share is given by Ibn Isḥāq as some camels, and by al-Wāqidī and Ibn Saʿd as four.[^s5.398]
 
-Before departing for Medina on the following morning, the Prophet ﷺ finalized the governance of Makkah (*Subul al-Hudā*, 5:406–407):
-- He appointed the young Qurayshī nobleman **[[ʿAttāb b. Asīd]]** ﵁ (then in his early twenties) as the first Muslim governor (*amīr*) of Makkah, establishing a daily stipend of one dirham for him from the treasury (*Subul al-Hudā*, 5:406–407).
-- He stationed the great scholar **[[Muʿādh b. Jabal]]** ﵁ (along with **[[Abū Mūsā al-Ashʿarī]]** ﵁) in Makkah to teach the people the recitation of the Qurʾān and religious jurisprudence (*Subul al-Hudā*, 5:406–407).
-
-The Prophet ﷺ then led the army back to Medina, arriving toward the end of Dhū al-Qaʿdah 8 AH (*Subul al-Hudā*, 5:406).
-
----
+According to one report ʿAttāb and Muʿādh were left in Makkah before the Prophet ﷺ went out to Hawāzin, and left there again when he returned to Madinah.[^s5.407]
 
 ## References
 
-1. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 5:389–407.
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 4:446 (no. 5424).
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Ghazwat al-Ṭāʾif (ḥadīth 4330) and Kitāb al-Manāqib, Bāb Manāqib al-Anṣār (ḥadīth 3778).
-4. Muslim b. al-Ḥajjāj, *Ṣaḥīḥ Muslim*, Kitāb al-Zakāh, Bāb Iʿṭāʾ al-Muʾallafati Qulūbuhum (ḥadīth 1059) and Bāb Faḍāʾil al-Anṣār (ḥadīth 1061).
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 5.
+
+[^bukh2821]: *Ṣaḥīḥ al-Bukhārī*, no. 2821.
+[^bukh3147]: *Ṣaḥīḥ al-Bukhārī*, no. 3147.
+[^bukh3150]: *Ṣaḥīḥ al-Bukhārī*, no. 3150.
+[^bukh3778]: *Ṣaḥīḥ al-Bukhārī*, no. 3778.
+[^bukh4318]: *Ṣaḥīḥ al-Bukhārī*, no. 4318.
+[^bukh4328]: *Ṣaḥīḥ al-Bukhārī*, no. 4328.
+[^bukh4330]: *Ṣaḥīḥ al-Bukhārī*, no. 4330.
+[^bukh4331]: *Ṣaḥīḥ al-Bukhārī*, no. 4331.
+[^bukh4333]: *Ṣaḥīḥ al-Bukhārī*, no. 4333.
+[^musl1060]: *Ṣaḥīḥ Muslim*, no. 1060.
+[^musl1062]: *Ṣaḥīḥ Muslim*, no. 1062.
+[^musl1253]: *Ṣaḥīḥ Muslim*, no. 1253.
+[^musl2313]: *Ṣaḥīḥ Muslim*, no. 2313.
+[^s5.382]: *Subul al-Hudā*, 5:382.
+[^s5.389]: *Subul al-Hudā*, 5:389.
+[^s5.390]: *Subul al-Hudā*, 5:390, from Ibn Isḥāq, al-Wāqidī and Ibn Saʿd.
+[^s5.393]: *Subul al-Hudā*, 5:393, from Ibn Isḥāq and others.
+[^s5.394]: *Subul al-Hudā*, 5:394.
+[^s5.395]: *Subul al-Hudā*, 5:395, from Ibn Isḥāq.
+[^s5.396]: *Subul al-Hudā*, 5:396, from Ibn Isḥāq, al-Wāqidī and Ibn Saʿd.
+[^s5.397]: *Subul al-Hudā*, 5:397.
+[^s5.398]: *Subul al-Hudā*, 5:398.
+[^s5.400]: *Subul al-Hudā*, 5:400.
+[^s5.401]: *Subul al-Hudā*, 5:401.
+[^s5.402]: *Subul al-Hudā*, 5:402, from Ibn Isḥāq, Aḥmad, al-Bukhārī and Muslim.
+[^s5.403]: *Subul al-Hudā*, 5:403.
+[^s5.404]: *Subul al-Hudā*, 5:404.
+[^s5.405]: *Subul al-Hudā*, 5:405.
+[^s5.406]: *Subul al-Hudā*, 5:406.
+[^s5.407]: *Subul al-Hudā*, 5:407.
