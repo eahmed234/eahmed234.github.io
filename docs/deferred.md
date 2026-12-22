@@ -672,6 +672,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.180.06–07 — where the quotation from *Tahdhīb al-Maṭāliʿ* ends; reading taken: only the «والأصح أنه موضع» sentence attributed to it
 - 2026-12-22 · ledger · S5.180.15 — the objection that several expeditions went to Najd is garbled in the print; reading taken: only that Najd was aimed at in several expeditions
 - 2026-12-22 · ledger · S5.182.12 — «من إلزامه، إلا أنه» in the answer about Abū Mūsā's six looks misprinted; reading taken: the six are those who accompanied him
+- 2026-12-22 · verify · S5.184.08 — whether the rejection of the threat as his motive is still Ibn Ḥajar's or al-Ṣāliḥī's; reading taken: no one named
+- 2026-12-22 · verify · K2097.01, M3012.01 — these reports name no campaign; reading taken: the camel report is said to name none, the trees report is told under this expedition as at *Subul* 5:178
 - 2026-12-22 · ledger · S5.183.11 — speakers of «كن خير آخذ … لا إلا أن تسلم» are unnamed; reading taken: "he said", no speaker named
 - 2026-12-22 · ledger · S5.183.16 — «لم يغير ذلك للصحيح» (apparently «لم يعز»); reading taken: al-Dhahabī did not [ascribe] it to the *Ṣaḥīḥ*, with a note
 - 2026-12-22 · ledger · S5.184.11 — «لابن إسحاق» for «لا ابن إسحاق»; reading taken: the report is al-Wāqidī's, not Ibn Isḥāq's, as the following clause says
