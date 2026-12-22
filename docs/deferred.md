@@ -597,3 +597,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.356.04–05 — «خالفهم عن ملكه» and the sentence after it are garbled; reading taken: cite only that he stayed at Ḥimṣ and did not intend an advance
 - 2026-12-22 · ledger · S11.358.07 — «وبعث به مع السائب» does not say which letter; reading taken: the reply, the first having gone with ʿAmr b. Umayyah
 - 2026-12-22 · ledger · S11.361.02 — «واسمه: أبرويز» follows the chapter heading; reading taken: it names Kisrā
+- 2026-12-22 · ledger · S11.365.01 — the text on ʿAmr b. al-ʿĀṣ opens abruptly, apparently missing part of the lineage; reading taken: lineage not rendered
+- 2026-12-22 · ledger · S11.366.11 — the name of the Negus's son «أريحا» may be a misprint; reading taken: as printed
+- 2026-12-22 · ledger · S11.366.20 — unclear whether «وأنسب من هذا…» is still Ibn Kathīr's; reading taken: rendered with no speaker named
+- 2026-12-22 · ledger · S11.370.08 — «قيس بن عمر» against the heading's «قيس بن عمرو»; reading taken: each as printed
+- 2026-12-22 · ledger · S11.370.11 — «وفي الرجل وأخبر بقومه» is garbled; reading taken: the second phrase not rendered
+- 2026-12-22 · ledger · S11.372.05–06 — «المهاجر بن أمية» in the heading, «بن أبي أمية» in the text, and «أسر كبير» (likely «أثر»); reading taken: Ibn Abī Umayyah, "a great part"
+- 2026-12-22 · ledger · S11.374.05 — Wabr is «الأزدي» here and «الخزاعي» above; reading taken: both as printed
