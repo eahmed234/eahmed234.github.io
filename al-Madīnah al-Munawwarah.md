@@ -50,7 +50,7 @@ The [[al-Hijrah ilā al-Madīnah|Hijrah]] brought the Prophet ﷺ to Banū ʿAmr
 
 He bought the site of [[Bināʾ al-Masjid al-Nabawī|his mosque]], a place for drying dates that belonged to two orphans, Sahl and Suhayl,[^bukh3906][^s3.335] and worked on the building with his Companions.[^bukh428][^s3.336] Houses for his wives were built beside it as they were needed.[^s3.348] In the city he [[al-Muʾākhāh|paired]] the [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] as brothers,[^s3.363] and [[Dustūr al-Madīnah|wrote a document]] between them in which he made a truce with the Jews.[^s3.382] He prayed toward [[Bayt al-Maqdis]] for sixteen or seventeen months before the [[Taḥwīl al-Qiblah|qiblah was turned]] to the Kaʿbah.[^bukh399]
 
-From Madinah he went out to intercept the caravan of [[Quraysh]], which led to [[Ghazwat Badr al-Kubrā|Badr]] in Ramaḍān.[^s4.18][^s4.79] [[Banū Qaynuqāʿ]] [[Ghazwat Banī Qaynuqāʿ|broke the covenant and were expelled]].[^s4.179][^s4.180] In Shawwāl of the year 3 the army of Quraysh was met at [[Ghazwat Uḥud|Uḥud]], a mountain north of the city;[^s4.182][^s4.242] some of those who set out with the Prophet ﷺ turned back.[^bukh1884] [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr left]] after he besieged them.[^s4.323][^s4.324] When the confederates came against the city, the Muslims held them off with a [[Ghazwat al-Khandaq|trench]], dug on the advice of [[Salmān al-Fārisī]] ﵁.[^s4.364] [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], who had broken their treaty during that siege, were then fought.[^s5.3]
+From Madinah he went out to intercept the caravan of [[Quraysh]], which led to [[Ghazwat Badr al-Kubrā|Badr]] in Ramaḍān.[^s4.18][^s4.79] [[Banū Qaynuqāʿ]] [[Ghazwat Banī Qaynuqāʿ|broke the covenant and were expelled]].[^s4.179][^s4.180] In Shawwāl of the year 3 the army of Quraysh was met at [[Ghazwat Uḥud|Uḥud]], a mountain north of the city;[^s4.182][^s4.242] some of those who set out with the Prophet ﷺ turned back.[^bukh1884] [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr left]] after he besieged them.[^s4.323][^s4.324] When the confederates set out against the city, a [[Ghazwat al-Khandaq|trench]] was dug on the advice of [[Salmān al-Fārisī]] ﵁,[^s4.364] and Allah turned them back without their gaining any good.[^s5.3] [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], who had broken their treaty in the campaign of the Trench, were then fought.[^s5.3]
 
 In Rajab of the year 9 he set out from the city on the [[Ghazwat Tabūk|expedition of Tabūk]].[^s5.442] On the way back he said that there were people in Madinah who, held back by an excuse, had been with the army on every march and in every valley.[^bukh4423] When the city came into view he said: «هذه طابة» ("This is Ṭābah").[^bukh1872] He [[Wafāt al-Nabī|died]] in the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂,[^s12.261] and his grave was dug beneath the bed on which he had died.[^s12.334]
 
@@ -62,7 +62,7 @@ Angels stand at its entrances, and neither plague nor the Dajjāl enters it.[^bu
 
 The Prophet ﷺ compared it to the smith's bellows, which drives out the dross while what is good shines. He said this when a Bedouin who had caught fever there asked to be released from his pledge and, refused three times, left.[^musl1383] The Hour will not come until the city expels its evil ones.[^musl1381] He foretold that Yemen, al-Shām and Iraq would be conquered and that people would move away with their families, though Madinah would be better for them, had they known.[^bukh1875] He promised to intercede or bear witness on the Day of Resurrection for whoever endured its hardship,[^musl1377] and, in another report, to intercede for whoever dies there.[^s3.306] Whoever plots against its people will melt as salt melts in water.[^bukh1877][^musl1387]
 
-Between his house and his grave is a garden of the gardens of Paradise, and coming to the mosque of Qubāʾ and praying in it equals an *ʿumrah*.[^s3.321] On the night before his final illness began he was commanded to seek forgiveness for those buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s12.233]
+The Prophet ﷺ said that between his house and his minbar is a garden of the gardens of Paradise.[^bukh1888] Coming to the mosque of Qubāʾ and praying in it equals an *ʿumrah*.[^s3.321] On the night before the Prophet's ﷺ final illness began he was commanded to seek forgiveness for those buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s12.233]
 
 ## The sanctuary
 
@@ -90,6 +90,7 @@ Scholars agreed that Makkah and Madinah stand above all other lands and differed
 [^bukh1884]: *Ṣaḥīḥ al-Bukhārī*, no. 1884.
 [^bukh1885]: *Ṣaḥīḥ al-Bukhārī*, no. 1885.
 [^bukh1886]: *Ṣaḥīḥ al-Bukhārī*, no. 1886.
+[^bukh1888]: *Ṣaḥīḥ al-Bukhārī*, no. 1888.
 [^bukh1889]: *Ṣaḥīḥ al-Bukhārī*, no. 1889.
 [^bukh3905]: *Ṣaḥīḥ al-Bukhārī*, no. 3905.
 [^bukh3906]: *Ṣaḥīḥ al-Bukhārī*, no. 3906.
