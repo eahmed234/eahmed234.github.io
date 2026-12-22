@@ -498,3 +498,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · B8.209.01 — «قاله قتادة عن سعيد بن المسيب …» may cover the «ويقال» view or the whole statement; reading taken: the view is given as «it is said», no one named
 - 2026-12-22 · ledger · B8.210.01 — the «قال» is not named on the page; reading taken: ʿUmar's allotment stated as reported, no speaker named
 - 2026-12-22 · verify · S11.146.01 — supersedes the ledger line above on this point; reading taken: the note says Khālid b. Saʿīd "is also named" as giving her in marriage, no authority named
+
+## Umm Ḥabībah
+
+- 2026-12-22 · ledger · I8.140.10 — the voice in the dream says «يا أمير المؤمنين», where «أم المؤمنين» would be expected; reading taken: the print kept and not to be quoted
+- 2026-12-22 · ledger · I8.142.06 — a freedman is printed «سالم بن سوال», possibly a misprint; reading taken: kept as printed, better left out of the note
