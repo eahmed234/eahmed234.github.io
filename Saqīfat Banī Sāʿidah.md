@@ -42,7 +42,7 @@ Abū Bakr took ʿUmar and Abū ʿUbaydah by the hand and offered either of them.
 
 The clamour grew and voices rose until ʿUmar feared a split, and he said, "Stretch out your hand, Abū Bakr." Abū Bakr did so; ʿUmar pledged to him, the Muhājirūn pledged, and then the Anṣār.[^bukh6830] In another report ʿUmar said to Abū Bakr, "Rather we pledge to you; you are our master, the best of us and the dearest of us to the Messenger of Allah ﷺ," and took his hand.[^bukh3668] It is also reported that the talk grew until fighting was close to breaking out and some threatened others, after which the Muslims reached agreement.[^s12.313c] According to another report, when the Prophet ﷺ died people came to Abū ʿUbaydah to pledge to him, and he answered, "Do you come to me while al-Ṣiddīq, the second of the two, is among you?"[^s12.317]
 
-They then leapt upon Saʿd, and one of them said, "You have killed Saʿd b. ʿUbādah."[^bukh6830] ʿUmar answered «قتله الله» ("Allah killed him").[^bukh3668] According to another report Saʿd was lying feverish as the people crowded upon Abū Bakr, a man of the Anṣār warned them not to trample him, and ʿUmar said in anger, "May Allah kill Saʿd; he is a man of discord."[^s12.314]
+They then leapt upon Saʿd, and one of them said, "You have killed Saʿd b. ʿUbādah."[^bukh6830] ʿUmar answered «قتله الله» ("Allah killed him").[^bukh3668] According to another report Saʿd was lying feverish as the people crowded upon Abū Bakr, a man of the Anṣār warned them not to trample him, and ʿUmar said in anger, "May Allah kill Saʿd; he is a man of discord."[^s12.314] The account of Saʿd's holding back from the pledge to Abū Bakr is well known. He went to al-Shām and died in Ḥawrān in the year 15, or, it is also said, 16.[^i3.56]
 
 [[Khālid b. al-Walīd]] ﵁, the orator of Quraysh, spoke after Abū Bakr, saying that they awaited no prophet after the Prophet ﷺ and no revelation after revelation, and that there was no dispute about the holder of this authority. Ḥazn b. Abī Wahb, whom the Prophet ﷺ had named Sahl, also rose and recited verses.[^s12.314b]
 
@@ -83,12 +83,14 @@ A *faltah* is a thing done without being firmly settled: the pledge had not been
 - *Ṣaḥīḥ al-Bukhārī*.
 - *Ṣaḥīḥ Muslim*.
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 12.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 3.
 
 [^bukh3668]: *Ṣaḥīḥ al-Bukhārī*, no. 3668.
 [^bukh4240]: *Ṣaḥīḥ al-Bukhārī*, nos. 4240–4241.
 [^bukh6830]: *Ṣaḥīḥ al-Bukhārī*, no. 6830.
 [^bukh7219]: *Ṣaḥīḥ al-Bukhārī*, no. 7219.
 [^musl1759]: *Ṣaḥīḥ Muslim*, no. 1759.
+[^i3.56]: *al-Iṣābah*, no. 3180 (3:56).
 [^s12.305]: *Subul al-Hudā*, 12:305.
 [^s12.309]: *Subul al-Hudā*, 12:309, from al-Bukhārī and al-Bayhaqī.
 [^s12.311]: *Subul al-Hudā*, 12:311, from Ibn Isḥāq and others.
