@@ -2,7 +2,7 @@
 
 - pages read: K 2581, 4108, 4912, 4913, 4986, 4987, 5211 (whole reports).
 - taḥqīq: none.
-- feeds: Ḥafṣah bint ʿUmar, Zaynab bint Jaḥsh
+- feeds: Ḥafṣah bint ʿUmar, Zaynab bint Jaḥsh, Ṣafiyyah bint Ḥuyayy
 - skipped: isnāds, and the parts of each report that are not about Ḥafṣah.
 - unsettled: none.
 

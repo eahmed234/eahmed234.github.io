@@ -11,48 +11,127 @@ tags:
   - umm_al_muminin
   - ahl_al_bayt
   - khaybar
-  - 50-ah
   - unverified
-death: 50 AH or 52 AH (Medina, aged ~59; buried in al-Baqīʿ)
-lineage: "Banū al-Naḍīr (Levite, descended from the Prophet Hārūn ﵊); daughter of Ḥuyayy b. Akhṭab"
-matrimony: "Emancipated and wed to the Prophet ﷺ following the conquest of Khaybar (7 AH)"
-notable_status: "Umm al-Muʾminīn; descendant of Prophet Aaron ﵊; emancipated as her bridal mahr; defender of ʿUthmān during the siege"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 132–134; vol. 11, pp. 210–220); [[al-Iṣābah]] (vol. 8, pp. 210–213, no. 11407)"
+father: "Ḥuyayy b. Akhṭab"
+mother: "Barrah bint Samawʾal"
+tribe: "[[Banū al-Naḍīr]]"
+spouse:
+  - "Sallām b. Mishkam"
+  - "Kinānah b. Abī al-Ḥuqayq"
+  - "The Prophet ﷺ"
+death: "50 or 52 AH"
+burial: "[[Jannat al-Baqīʿ|al-Baqīʿ]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]], no. 11407 (8:210–212); [[Subul al-Hudā war-Rashād|Subul al-Hudā]], 11:212–218"
 ---
 
 # Ṣafiyyah bint Ḥuyayy (صفية بنت حيي) ﵂
-*Umm al-Muʾminīn — Daughter of Chieftains, Descendant of the Prophet Aaron, and Devoted Matron of the Household*
 
-## 1. Lineage & Ancestral Nobility
-She is Ṣafiyyah bint Ḥuyayy b. Akhṭab b. Saʿnah b. Thaʿlabah b. ʿUbayd b. Kaʿb b. Abī Ḥabīb al-Naḍariyyah (*al-Iṣābah*, 8:210, no. 11407; *Subul al-Hudā*, 5:132; 11:210). She traced her direct patrilineal descent through the Israelite priestly tribe of Levi b. Jacob to the Prophet Hārūn (Aaron) b. ʿImrān ﵊, brother of Mūsā (Moses) ﵊ (*al-Iṣābah*, 8:210). Her father, Ḥuyayy b. Akhṭab, was the supreme leader and chieftain of the Banū al-Naḍīr. See **[[Banū al-Naḍīr]]**.
+*Mother of the Believers, of the offspring of Hārūn ﵊*
 
-Her mother was **Barrah bint Samawʾal**, sister of Rifāʿah b. Samawʾal of Banū Qurayẓah (*al-Iṣābah*, 8:210).
+Ṣafiyyah bint Ḥuyayy ﵂ was a wife of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ and a Mother of the Believers. Daughter of the chief of [[Banū al-Naḍīr]], she was taken captive at [[Ghazwat Khaybar|Khaybar]], and the Prophet ﷺ freed her and married her, her freedom being her dower.[^bukh371][^s11.212]
 
-Prior to Islam, she was married first to Sallām b. Mishkam, a prominent poet and leader of Banū al-Naḍīr, and subsequently to Kinānah b. al-Rabīʿ b. Abī al-Ḥuqayq, the treasurer of Khaybar who was slain during its siege (*al-Iṣābah*, 8:210; *Subul al-Hudā*, 5:132).
+## Lineage and family
 
-## 2. The Vision of the Moon & Marriage at Khaybar (7 AH)
-While residing at Khaybar as a young bride, Ṣafiyyah saw in a dream as though the sun or moon had detached itself from the heavens and fallen into her lap (*al-Iṣābah*, 8:211; *Subul al-Hudā*, 5:132). When she recounted the vision to her husband Kinānah, he struck her face in fury, crying: *“You desire none other than this King of Yathrib who has descended upon us!”*, leaving a persistent green mark on her cheek (*al-Iṣābah*, 8:211; *Subul al-Hudā*, 5:132).
+She was Ṣafiyyah bint Ḥuyayy b. Akhṭab b. Saʿnah b. Thaʿlabah b. ʿUbayd b. Kaʿb b. Abī Ḥabīb, of Banū al-Naḍīr. Her father was of the tribe of Lāwī b. Yaʿqūb and of the offspring of Hārūn b. ʿImrān, the brother of Mūsā ﵉.[^i8.210] He was the chief of Banū al-Naḍīr and was killed with [[Banū Qurayẓah]]. Her mother was Barrah bint Samawʾal, sister of Rifāʿah b. Samawʾal of Qurayẓah.[^s11.212] Al-Ḥāfiẓ remarked that a hundred prophets and a hundred kings were among her forebears, and that Allāh then made her a slave woman of His Prophet ﷺ.[^s11.212]
 
-Following the fall of the fortresses of **[[Ghazwat Khaybar]]** (7 AH), Ṣafiyyah was taken amongst the captives. Recognizing her dignity as the daughter of chieftains and mistress of her people (*sayyidat qawmihā*), the Messenger of Allāh ﷺ offered her Islam, which she embraced with sincere conviction (*al-Iṣābah*, 8:210–211). The Prophet ﷺ emancipated her and made her freedom her bridal gift (*ṣadāquhā ʿitquhā*), wedding her at Sadd al-Ṣahbāʾ outside Khaybar (*al-Iṣābah*, 8:210; *Subul al-Hudā*, 5:132). She was not yet seventeen years of age at the time of her marriage (*al-Iṣābah*, 8:212). The wedding feast (*walīmah*) was celebrated with dates, ghee, and dried cheese (*ays*) poured onto leather spreads for the entire army (*al-Iṣābah*, 8:211).
+She was married first to Sallām b. Mishkam and after him to Kinānah b. Abī al-Ḥuqayq,[^i8.210] and bore neither of them a child.[^s11.212]
 
-## 3. Arrival in Medina & Prophetic Defense
-Upon her arrival in Medina, she was accommodated in the residence of Ḥārithah b. al-Nuʿmān. The women of the Anṣār and **[[ʿĀʾishah bint Abī Bakr]]** ﵂ came veiled to behold her famed elegance and beauty (*al-Iṣābah*, 8:211). Generous by nature, Ṣafiyyah arrived wearing golden earrings (*khūṣah min dhahab*), which she immediately gifted to **[[Fāṭimah al-Zahrāʾ]]** ﵂ and other women of the household (*al-Iṣābah*, 8:211).
+## Her father and uncle
 
-When ʿĀʾishah and Ḥafṣah ﵄ once expressed pride in their Qurayshite descent and closeness to the Prophet ﷺ, Ṣafiyyah wept. The Messenger of Allāh ﷺ entered, and hearing of it, comforted her with the sublime words:
-> «أَلَا قُلْتِ: وَكَيْفَ تَكُونَانِ خَيْرًا مِنِّي وَزَوْجِي مُحَمَّدٌ، وَأَبِي هَارُونُ، وَعَمِّي مُوسَى؟!»
-> *"Why did you not say: 'How can you two be better than me, when my husband is Muḥammad, my father is Hārūn, and my uncle is Mūsā?!'"* (*al-Iṣābah*, 8:211; Jāmiʿ al-Tirmidhī).
+Ṣafiyyah related that none of the children of her father and of her uncle Abū Yāsir was dearer to them than she. When the Messenger of Allāh ﷺ arrived at Qubāʾ, they went to him before daylight and did not return until sunset, worn down, and neither of them looked at her when she ran to them. She heard Abū Yāsir ask her father whether this was the one, and whether he knew him by his description; Ḥuyayy answered yes to both. Asked what was in his heart towards him, he said: enmity, as long as he lived.[^s3.377]
 
-## 4. Forbearance, Sincerity & Defense of ʿUthmān
-Ṣafiyyah was celebrated for her gentle forbearance (*ḥilm*), intelligence, and scrupulous piety:
-- **Pardon of Her Maidservant**: A maidservant falsely reported to Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ that Ṣafiyyah still observed the Jewish Sabbath and maintained contact with Jewish clans. When ʿUmar inquired, Ṣafiyyah answered: *“As for the Sabbath, I have not kept it since Allāh replaced it for me with Friday; and as for the Jews, they are my kin, and I uphold the ties of kinship (*ṣilat al-raḥim*).”* Turning to her maid, she asked: *“What impelled you to do this?”* The girl replied: *“Satan.”* Ṣafiyyah responded: *“Go, you are free for the sake of Allāh!”* (*al-Iṣābah*, 8:211–212).
-- **Sincerity at the Prophet's Terminal Illness**: During the final illness of the Messenger of Allāh ﷺ, Ṣafiyyah stood beside his bed and wept, saying: *“By Allāh, O Prophet of Allāh, I wish that what afflicts you were upon me!”* When certain wives exchanged skeptical glances, the Prophet ﷺ rebuked them sharply:
-  > «مَضْمِضْنَ! مِنْ أَيِّ شَيْءٍ؟ مِنْ تَغَامُزِكُنَّ بِهَا، وَاللَّهِ إِنَّهَا لَصَادِقَةٌ!»
-  > *"Rinse your mouths! From what? From your skeptical glances at her! By Allāh, she is speaking the absolute truth!"* (*al-Iṣābah*, 8:212).
-- **Heroic Aid during the Siege of ʿUthmān (35 AH)**: When rebels blockaded the home of Caliph **[[ʿUthmān b. ʿAffān]]** ﵁, withholding water and provisions, Ṣafiyyah mounted a mule to break through the cordon and deliver relief. When the rebel commander al-Ashtar al-Nakhaʿī struck the face of her mule, she withdrew and ordered a wooden plank bridge built between the roof of her dwelling and ʿUthmān's house, across which she personally ferried food and water to the beleaguered Caliph (*al-Iṣābah*, 8:212).
+## The dream
 
-## 5. Demise & Burial
-Ṣafiyyah passed away in Medina in 50 AH (or 52 AH according to al-Wāqidī) during the caliphate of Muʿāwiyah (*al-Iṣābah*, 8:212). She was laid to rest in **[[Jannat al-Baqīʿ]]** alongside the other Mothers of the Believers (*al-Iṣābah*, 8:212).
+Before her capture Ṣafiyyah saw in a dream that the moon fell into her lap. She told her mother, who slapped her face and said that she was stretching out her neck to be with the king of the Arabs; the mark was still there when she was brought to the Prophet ﷺ, and she told him its cause.[^i8.210] In another report it was her husband who slapped her when she told him, asking whether she wanted the king of Yathrib.[^s11.214][^s11.215]
 
-## 6. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8, pp. 210–213, no. 11407 (*Tarjamatu Ṣafiyyah bint Ḥuyayy Umm al-Muʾminīn*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 132–134 (*Zawāj al-Nabī ﷺ bi-Ṣafiyyah fī Khaybar*); vol. 11, pp. 210–220 (*Faḍāʾil Umm al-Muʾminīn Ṣafiyyah*).
+## Captivity and marriage
+
+[[Khaybar]] was taken by force and the captives were gathered. Diḥyah al-Kalbī asked the Prophet ﷺ for a girl from among them, was told to take one, and took Ṣafiyyah. A man then told the Prophet ﷺ that she, the mistress of Qurayẓah and al-Naḍīr, befitted none but him. The Prophet ﷺ had her brought, told Diḥyah to take another girl, then freed Ṣafiyyah and married her; her dower was herself.[^bukh371] In another report he bought her from Diḥyah for seven head of captives and entrusted her to Umm Sulaym to prepare her.[^musl1365] Her husband had been killed and she was a new bride when her beauty was mentioned to the Prophet ﷺ and he chose her for himself.[^bukh2235]
+
+[[Ibn Isḥāq]]'s account is that [[Bilāl b. Rabāḥ|Bilāl]] ﵁ brought her and a cousin of hers from the fortress of al-Ghamūṣ, leading them past the slain. The Prophet ﷺ had Ṣafiyyah placed behind him and covered her with his garment, so that people knew he had chosen her, and he rebuked Bilāl, asking whether mercy had been stripped from his heart.[^i8.210] Ṣafiyyah said that no one had been more hateful to her than the Messenger of Allāh ﷺ, who had killed her father and her husband; he kept excusing himself to her, telling her that her father had stirred up the Arabs against him, until the feeling left her heart.[^s11.215]
+
+He did not leave Khaybar until her menstruation had ended. Six miles out he wished to consummate the marriage, but she refused, and he was displeased. He halted at al-Ṣahbāʾ, a *barīd* from Khaybar, where Umm Sulaym combed and perfumed her. Asked afterwards why she had refused the first time, she said that she had feared for him because the Jews were near, and this raised her further in his regard.[^i8.210] He stayed three days on the road until he consummated the marriage.[^bukh4212] The wedding feast had neither bread nor meat: leather mats were spread and dates, dried curd and clarified butter put on them.[^bukh4213] [[Jābir b. ʿAbdillāh|Jābir]] ﵁ related that when people came to the Prophet's ﷺ tent hoping for a share, he told them to leave their "mother", and in the evening brought out dates and told them to eat of their mother's wedding feast.[^s11.214]
+
+The Muslims wondered whether she was to be one of the Mothers of the Believers or a slave of his, and agreed that the veil would decide it. When he set off, he made a place for her behind him and drew the veil.[^bukh4213] [[Anas b. Mālik|Anas]] ﵁ saw him sit by his camel and put out his knee for her to step on as she mounted.[^bukh2235] On the night ride from Khaybar she dozed and her head struck the back of the saddle; he touched her with his hand and told her gently to take care.[^s11.215] The marriage was in Shawwāl of the year 7, Khaybar having been conquered in Ramaḍān.[^s11.214] According to one report, she said that she had not reached seventeen when she came to him as his wife.[^i8.212]
+
+Near Madīnah the she-camel al-ʿAḍbāʾ stumbled and threw them both. The Prophet ﷺ rose and screened her, while the women looking on cried, "May Allah cast off the Jewess!"[^musl1365] In another report of such a fall, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ rushed to him, and the Prophet ﷺ told him to see to the woman.[^bukh3085]
+
+## In the Prophet's ﷺ household
+
+When she arrived from Khaybar she was lodged in a house of Ḥārithah b. al-Nuʿmān. The women of the [[al-Anṣār|Anṣār]] came to see her beauty, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ came veiled. The Prophet ﷺ followed her out and asked what she had found; she answered that she had seen a Jewess, and he told her not to say that, for Ṣafiyyah had accepted Islam and her Islam was good. Ṣafiyyah arrived wearing a gold ornament in her ear, and gave of it to [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ and the women with her.[^i8.211]
+
+The Prophet ﷺ veiled her and gave her a turn among his wives.[^s11.213] ʿĀʾishah described the wives as two parties, one made up of herself, [[Ḥafṣah bint ʿUmar|Ḥafṣah]], Ṣafiyyah and [[Sawdah bint Zamʿah|Sawdah]] ﵅, the other of [[Umm Salamah]] ﵂ and the rest.[^bukh2581] When she heard that ʿĀʾishah and [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵄ had said that they were better than she, being his wives and the daughters of his paternal uncle, she wept. He asked her why she had not answered: how could they be better than she, when her husband was Muḥammad, her father Hārūn and her uncle Mūsā?[^i8.211][^s11.215]
+
+On a pilgrimage her camel sank down and she wept; the Prophet ﷺ wiped her tears, then rebuked her when she went on, and halted the people.[^s11.215][^s11.216] Fearing that he was displeased with her, Ṣafiyyah gave her own day to ʿĀʾishah on condition that ʿĀʾishah reconcile him to her. He asked [[Zaynab bint Jaḥsh]] ﵂, who had mounts to spare, to lend Ṣafiyyah a camel, and Zaynab refused to lend one to "your Jewess". He was angered and stayed away from Zaynab through al-Muḥarram and Ṣafar, returning to her in Rabīʿ al-Awwal.[^s11.216]
+
+She once visited him during his retreat (*iʿtikāf*) in the mosque in the last ten days of Ramaḍān, and he rose to see her back. Two men of the Anṣār passed, and he told them that the woman was Ṣafiyyah. They were troubled that he should explain, and he said that Satan reaches in man as far as the blood does, and that he feared Satan would cast something into their hearts.[^bukh2035] Her room was in the house of [[Usāmah b. Zayd|Usāmah]].[^bukh2038]
+
+In the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] she began to menstruate, and the Prophet ﷺ asked whether she would hold them back. Told that she had already performed the *ifāḍah* circuit of the House, he said that she could depart.[^bukh4401]
+
+When his wives gathered during his final illness, Ṣafiyyah said that she wished what he was suffering were upon her instead. The others winked at one another, and he told them to rinse their mouths for it, swearing that she was truthful.[^i8.212]
+
+## Character and transmission
+
+Ṣafiyyah was intelligent, forbearing and virtuous,[^i8.211] and among the foremost of women in worship, scrupulousness, renunciation, kindness and charity.[^b11.225] A slave girl of hers told [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ that she loved the Sabbath and kept ties with the Jews. When he asked, she answered that she had not loved the Sabbath since Allāh gave her Friday in its place, and that she had kin among the Jews and kept the tie with them. She then asked the girl what had made her do it; the girl said Satan, and Ṣafiyyah set her free.[^s11.217]
+
+She transmitted from the Prophet ﷺ. Those who related from her include her brother's son, her *mawlā* Kinānah, her other *mawlā* Yazīd b. Muʿattib, ʿAlī b. al-Ḥusayn and Isḥāq b. ʿAbdillāh b. al-Ḥārith.[^i8.212]
+
+## After the Prophet ﷺ
+
+In his caliphate ʿUmar ﵁ allotted twelve thousand to each of the Prophet's ﷺ wives, but six thousand each to Ṣafiyyah and [[Juwayriyah bint al-Ḥārith|Juwayriyah]] ﵂, because they had been taken captive.[^b8.210]
+
+During the siege of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ she set out on a mule to defend him. Al-Ashtar met her party and struck the mule's face, and she asked to be taken back lest he disgrace her. She afterwards used to convey food and water to ʿUthmān from her own dwelling.[^i8.212]
+
+## Death
+
+She died in Ramaḍān of the year 50, or, according to another view, in the year 52,[^s11.217] in the time of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]]. She is reported to have left a hundred thousand dirhams in the value of land and goods, and to have bequeathed a third to her sister's son, who was a Jew.[^s11.217]
+
+## Differences in the reports
+
+Her lineage is also given as b. Akhṭab b. Shaʿyah b. Thaʿlabah b. ʿĀmir b. ʿUbayd b. Kaʿb b. al-Khazraj b. Abī Ḥabīb b. al-Naḍīr.[^s11.212]
+
+Al-Ṣāliḥī holds that the reports of her dream do not conflict, as it may have happened more than once: she told it to her father first and then to her husband.[^s11.215] In one version what she saw was the sun falling upon her breast.[^i8.211]
+
+The place where the marriage was consummated is called Sadd al-Ṣahbāʾ,[^bukh5425][^s11.214] and in another report Sadd [[al-Rawḥāʾ]].[^bukh2235] The fall from the camel is also placed on a return from ʿUsfān.[^bukh3085]
+
+A report from Razīnah has Ṣafiyyah captured on the day of Qurayẓah and al-Naḍīr, and Razīnah given to her as dower; al-Haythamī judged that it contradicts what is in the *Ṣaḥīḥ*.[^s11.213]
+
+In the account of the camel that Zaynab refused, one report has the Prophet ﷺ keep away from her through Dhū al-Ḥijjah and al-Muḥarram, "two months or three".[^i8.211]
+
+ʿAṭāʾ named Ṣafiyyah as the one wife of nine to whom the Prophet ﷺ did not give a turn.[^musl1465] This is held to be a slip of Ibn Jurayj, who transmits from ʿAṭāʾ, the correct name being Sawdah.[^musl1465b]
+
+It is also said that she died in the year 36, as Ibn Ḥibbān reported and Ibn Mandah affirmed. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers this an error, since ʿAlī b. al-Ḥusayn, whose hearing from her is established in the two *Ṣaḥīḥ*s, had not yet been born; he judges [[al-Wāqidī]]'s date of 50 more likely.[^i8.212]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh371]: *Ṣaḥīḥ al-Bukhārī*, no. 371.
+[^bukh2035]: *Ṣaḥīḥ al-Bukhārī*, no. 2035.
+[^bukh2038]: *Ṣaḥīḥ al-Bukhārī*, no. 2038.
+[^bukh2235]: *Ṣaḥīḥ al-Bukhārī*, no. 2235.
+[^bukh2581]: *Ṣaḥīḥ al-Bukhārī*, no. 2581.
+[^bukh3085]: *Ṣaḥīḥ al-Bukhārī*, no. 3085.
+[^b8.210]: *al-Bidāyah wa-l-Nihāyah*, 8:210, apparently from al-Zuhrī.
+[^bukh4212]: *Ṣaḥīḥ al-Bukhārī*, no. 4212.
+[^bukh4213]: *Ṣaḥīḥ al-Bukhārī*, no. 4213.
+[^bukh4401]: *Ṣaḥīḥ al-Bukhārī*, no. 4401.
+[^bukh5425]: *Ṣaḥīḥ al-Bukhārī*, no. 5425.
+[^musl1365]: *Ṣaḥīḥ Muslim*, no. 1365.
+[^musl1465]: *Ṣaḥīḥ Muslim*, no. 1465.
+[^musl1465b]: *Ṣaḥīḥ Muslim*, no. 1465, editor's note (taḥqīq).
+[^s3.377]: *Subul al-Hudā*, 3:377, from Ibn Isḥāq, al-Bayhaqī and Abū Nuʿaym.
+[^s11.212]: *Subul al-Hudā*, 11:212.
+[^s11.213]: *Subul al-Hudā*, 11:213, from al-Zuhrī and, for the report of Razīnah, Abū Yaʿlā.
+[^s11.214]: *Subul al-Hudā*, 11:214, from Abū ʿUbaydah Maʿmar b. al-Muthannā, al-Ṭabarānī, Ibn Ḥibbān, Aḥmad and others.
+[^s11.215]: *Subul al-Hudā*, 11:215, from al-Ṭabarānī, Abū Yaʿlā (in a chain whose narrator Jundab b. Hilāl did not reach Ṣafiyyah), Ibn Saʿd and others.
+[^s11.216]: *Subul al-Hudā*, 11:216.
+[^s11.217]: *Subul al-Hudā*, 11:217, from Abū ʿUmar b. ʿAbd al-Barr and Ibn Abī Khaythamah.
+[^i8.210]: *al-Iṣābah*, no. 11407 (8:210), in part from Ibn Isḥāq and from Ibn Saʿd from al-Wāqidī.
+[^i8.211]: *al-Iṣābah*, no. 11407 (8:211), from Ibn Saʿd, al-Tirmidhī and Abū ʿUmar.
+[^i8.212]: *al-Iṣābah*, no. 11407 (8:212), from Ibn Saʿd and others; the report of her age has al-Wāqidī in its chain.
+[^b11.225]: *al-Bidāyah wa-l-Nihāyah*, 11:225.

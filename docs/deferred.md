@@ -528,6 +528,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.215.04, S11.215.05 — she told the dream «على أمها» in one version, yet the reply is masculine and the author speaks of her father; reading taken: each as printed
 - 2026-12-22 · ledger · S11.216.06 — «فقال: مع أهله» is unclear; reading taken: not rendered as speech
 - 2026-12-22 · ledger · S11.216.09 — «وما يدخل على النبي … فمن هذا؟» is defective; reading taken: only that she saw his shadow and he came in
+- 2026-12-22 · rewrite · K3085.01 — the report with Abū Ṭalḥah places the fall on the return «من عسفان», others near Madīnah after Khaybar; reading taken: told as another report of such a fall, ʿUsfān noted under differences
 - 2026-12-22 · ledger · S11.217.08 — the two slave girls are printed «ميمونة وريحانة»; reading taken: as printed, not to be used in the note
 - 2026-12-22 · ledger · M1465.01 — ʿAṭāʾ names Ṣafiyyah as the wife given no turn, which the editor's note calls a slip for Sawdah (against S11.213.12); reading taken: kept as ʿAṭāʾ's statement, only to be used with the editor's correction, or left out
 - 2026-12-22 · ledger · S3.377.03 — «فجاءانا بأمر أبي كبشة [كالين كسلانين]» is unclear; reading taken: left out, only that they came back worn down and did not look at her
