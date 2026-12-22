@@ -13,122 +13,115 @@ tags:
   - thaqif
   - 8-ah
   - unverified
-date_hijri: Shawwāl – Dhū al-Qaʿdah 8 AH (February 630 CE)
-location: "al-Ṭāʾif & al-Jiʿrānah (Hijaz)"
-commanders_muslim: "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
-commanders_enemy: "Chieftains of Thaqīf (ʿAbd Yālīl b. ʿAmr, Kinānah b. ʿAbd Yālīl) & [[Mālik b. ʿAwf al-Naṣrī]]"
-strength_muslim: "12,000 warriors (victorious army of Fatḥ Makkah and Ḥunayn)"
-strength_enemy: "Fortified garrison of Thaqīf and Hawāzin refugees inside fortified citadel"
-casualties_muslim: "12 martyrs (felled by defensive arrow volleys)"
-technologies: "Ballista / Mangonel (*al-manjanīq*), Siege Mantlets (*al-dabbābah*)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 382–408)"
+date_hijri: Shawwāl 8 AH
+date_gregorian: 630 CE
+duration: "Disputed: from ten-odd nights to forty"
+location: "[[al-Ṭāʾif]]"
+commanders_muslim: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+adversaries: "[[Banū Thaqīf|Thaqīf]]"
+forces_enemy: "A hundred archers, behind a fortress stocked for a year"
+casualties_muslim: "Twelve killed"
+technologies: "Catapult (*manjanīq*), testudo (*dabbābah*), caltrops"
+outcome: "Siege lifted without taking the fortress; Thaqīf accepted Islam afterwards"
+primary_source: "[[Subul al-Hudā war-Rashād]] (5:382–412)"
 ---
 
 # Ghazwat al-Ṭāʾif (غزوة الطائف)
-*The Siege of al-Ṭāʾif — The Trial of Siegecraft, the Liberation of the Enslaved, and the Heart-Stirring Covenant of the Anṣār*
 
-## 1. Strategic Context & Deployment from Ḥunayn
-Immediately following the decisive victory over Hawāzin at **[[Ghazwat Ḥunayn]]** and the subsequent mop-up operation at Awṭās in Shawwāl 8 AH, the surviving remnants of **Thaqīf** and their Hawāzin allies under **[[Mālik b. ʿAwf al-Naṣrī]]** fled directly to the mountainous redoubt of **al-Ṭāʾif** (*Subul al-Hudā*, 5:382).
+*The siege of Thaqīf's fortress at al-Ṭāʾif*
 
-There, behind the thick basaltic fortifications, high stone towers, and massive iron-reinforced gates of al-Ṭāʾif, the defenders barred the gates and laid in provisions sufficient for a full year of siege warfare (*Subul al-Hudā*, 5:382). 
+The expedition of [[al-Ṭāʾif]] was the siege that the Prophet ﷺ laid to the fortress of [[Banū Thaqīf|Thaqīf]] in Shawwāl of 8 AH, after [[Ghazwat Ḥunayn|Ḥunayn]] and before its spoils were divided.[^s5.382] The routed men of Thaqīf had withdrawn there, shut the gates of their town and prepared to fight.[^s5.382] The Muslims shot at the defenders, bombarded the fortress with a catapult and cut down vines, but did not take it, and the Prophet ﷺ led them away.[^s5.385][^bukh4325] Thaqīf's delegation came in the following Ramaḍān and accepted Islam.[^s5.388][^s5.409]
 
-The Messenger of Allāh ﷺ marched from Ḥunayn via Nakhlah al-Yamāniyyah and Baḥrah al-Rughāʾ, arriving beneath the battlements of al-Ṭāʾif and establishing an encirclement camp that lasted between twenty and forty days (*Subul al-Hudā*, 5:382, 387).
+## The defences and the march
 
-## 2. Advanced Siegecraft: Mangonels & Mantlets
-Initial Muslim encampments were situated too close to the fortress walls. Thaqīf's archers unleashed an intense, unending hail of arrows from their elevated towers that pierced tents and wounded numerous soldiers, compelling the Prophet ﷺ to withdraw the camp back to the site where the Mosque of al-Ṭāʾif was later erected (*Subul al-Hudā*, 5:383).
+Thaqīf repaired their fortress, stored in it a year's food, gathered stones and prepared bars of iron, and took in with them some Arabs of ʿUqayl and others.[^s5.382] The fortress had no like among those of the Arabs.[^s5.383]
 
-Confronted with impassable stone walls, the Prophet ﷺ introduced advanced Near Eastern siege technologies:
-1. **The Mangonel (*al-Manjanīq*)**: The Messenger of Allāh ﷺ erected a heavy ballista stone-thrower, bombarding the battlements and bastions of Thaqīf with boulders (*Subul al-Hudā*, 5:385).
-2. **Siege Mantlets (*al-Dabbābah*)**: Muslim sappers entered under covered wooden siege shelters (tanks or mantlets) and moved toward the base of the fortress wall, attempting to breach the masonry with picks (*Subul al-Hudā*, 5:385).
+The Prophet ﷺ sent [[Khālid b. al-Walīd]] ﵁ ahead with a thousand men. Khālid halted beside the fortress and called on its people to parley, warning them of what had befallen [[Banū Qurayẓah]]; they answered that they would not leave their religion.[^s5.382] The Prophet ﷺ followed without returning to [[Makkah al-Mukarramah|Makkah]], leaving the captives of Ḥunayn at al-Jiʿrānah.[^s5.382]
 
-Thaqīf countered with lethal defensive ingenuity: they heated iron needles and spikes over roaring furnaces (*ḥasak al-ḥadīd al-muḥmāh*) and poured the molten metal down upon the mantlets from the parapets, setting the wooden structures ablaze. As the Muslim sappers were forced out from beneath the burning shelters, Thaqīf showered them with arrows, inflicting casualties (*Subul al-Hudā*, 5:385).
+From [[Ḥunayn]] he went by Nakhlat al-Yamāniyyah, Qarn and al-Mulayḥ to Baḥrat al-Rughāʾ in Liyyah, where he built a mosque and prayed. There he put to death a man of Banū Layth for killing a man of [[Banū Hudhayl|Hudhayl]], the first retaliation for blood in Islam, and at Liyyah he ordered the fort of [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]] pulled down.[^s5.382]
 
-## 3. Economic Warfare: The Vineyards of Thaqīf
-To exert compelling pressure on the aristocracy of Thaqīf, the Prophet ﷺ ordered his soldiers to begin cutting down and burning the prized grape vineyards and date groves outside the walls, which constituted the entire agrarian wealth of al-Ṭāʾif (*Subul al-Hudā*, 5:383).
+## The siege
 
-Terrified by the permanent ruin of their agricultural wealth, the leaders of Thaqīf called out from the ramparts, begging the Prophet ﷺ:
-> «يَا مُحَمَّدُ، لِمَ تَقْطَعُ أَمْوَالَنَا؟ دَعْ أَمْوَالَنَا لِلَّهِ وَلِلرَّحِمِ!»
-> *"O Muḥammad, why do you destroy our property? Leave our orchards for the sake of Allāh and the sacred bonds of kinship!"* (*Subul al-Hudā*, 5:383).
+The Prophet ﷺ pitched his camp near al-Ṭāʾif. Thaqīf posted a hundred archers, whose arrows came like a swarm of locusts, and let down red-hot iron bars on anyone who came under the walls. Muslims were wounded, and in the course of the siege twelve were killed.[^s5.383] He moved the camp up to the place where Thaqīf later built his mosque. [[Umm Salamah]] ﵂ and [[Zaynab bint Jaḥsh|Zaynab]] ﵂ were with him; he pitched two tents for them and prayed between the two throughout the siege.[^s5.383]
 
-Displaying prophetic mercy, the Messenger of Allāh ﷺ immediately commanded his army to halt the destruction of the orchards: *«I leave them for the sake of Allāh and the kinship!»* (*Subul al-Hudā*, 5:383).
+No one came out to fight.[^s5.384] ʿAmr b. Umayyah al-Thaqafī, who accepted Islam later, advised against answering any challenge to single combat,[^s5.383] and ʿAbd Yālīl told Khālid that they would stay in their fortress, where they had stores for years.[^s5.383][^s5.384]
 
-## 4. The Proclamation of Emancipation for Enslaved Servants
-Recognizing that the city's labor force was composed of enslaved servants yearning for liberty, the Prophet ﷺ instructed a herald to proclaim beneath the battlements:
-> «أَيُّمَا عَبْدٍ نَزَلَ مِنَ الْحِصْنِ وَخَرَجَ إِلَيْنَا فَهُوَ حُرٌّ!»
-> *"Whosoever among the enslaved servants descends from the ramparts of the fortress and comes out to us is unconditionally a free man!"* (*Subul al-Hudā*, 5:384).
+[[Salmān al-Fārisī]] ﵁ advised setting up a catapult (*manjanīq*), as was done in Persia, and made one with his own hand; it was the first used in Islam.[^s5.385a] The Prophet ﷺ also scattered wooden caltrops around the fortress. A party of Muslims then crept up to the wall under a testudo (*dabbābah*) of cowhide to dig through it. Thaqīf sent down red-hot iron that set it alight, and shot the men as they came out from under it, killing some.[^s5.385]
 
-Approximately twenty-three servants broke free from their masters and scaled the walls (*Subul al-Hudā*, 5:384). Among them was **Nufayʿ b. al-Ḥārith**, who fastened a rope to a well pulley (*bakrah*) and slid down the outer wall into the Muslim camp (*al-Iṣābah*, 6:369; *Subul al-Hudā*, 5:384). The Prophet ﷺ received him with honor, emancipated him from bondage, and named him **[[Abū Bakrah al-Thaqafī|Abū Bakrah]]** (*al-Iṣābah*, 6:369).
+The Prophet ﷺ then ordered Thaqīf's vines and date palms cut down and burned.[^s5.385] Thaqīf called out to him either to take their property if he overcame them or to leave it for God and for kinship, and he replied, "I leave it for God and for kinship."[^s5.385]
 
-When Thaqīf later accepted Islam and petitioned the Prophet ﷺ to return these fugitives to slavery, the Prophet ﷺ flatly refused:
-> «لَا، أُولَئِكَ عُتَقَاءُ اللهِ وَعُتَقَاءُ رَسُولِهِ!»
-> *"No! Those men are the freedmen of Allāh and the freedmen of His Messenger!"* (*Subul al-Hudā*, 5:384).
+ʿUyaynah b. Ḥiṣn asked leave to go to the defenders and speak to them, hoping that God might guide them. Inside the fortress he urged them to hold out. On his return he said that he had called them to Islam; the Prophet ﷺ told him what he had really said, and he admitted it and repented.[^s5.386]
 
-## 5. Register of the Martyrs of al-Ṭāʾif
-During the siege, twelve Muslims attained martyrdom from Thaqīf's arrow volleys (*Subul al-Hudā*, 5:388):
+During the siege Umm Salamah had with her an effeminate man (*mukhannath*), whom the Prophet ﷺ heard telling ʿAbdullāh b. Umayyah to seek out the daughter of Ghaylān if God opened al-Ṭāʾif to them. He said that such men were not to come in to the women.[^bukh4324]
 
-| Martyr | Clan / Affiliation | Circumstances |
-| :--- | :--- | :--- |
-| **Saʿīd b. ʿUṣayyah** ﵁ | Banū ʿAmr b. ʿAwf (Aws) | Slain by arrows before the wall (*Subul al-Hudā*, 5:388). |
-| **Thābit b. al-Jadhʿ** ﵁ | Banū Salimah (Khazraj) | Veteran of al-ʿAqabah and Badr (*Subul al-Hudā*, 5:388). |
-| **ʿAbdullāh b. Abī Bakr** ﵁ | Banū Taym (Muhājir) | Struck by a poisoned arrow; died of his wound in Medina (*Subul al-Hudā*, 5:388). |
-| **Sālim b. Maʿqil** ﵁ | Banū ʿAbd al-Ashhal (Aws) | Slain by an arrow during the assault (*Subul al-Hudā*, 5:388). |
-| **ʿAbdullāh b. Abī Umayyah** ﵁ | Banū Makhzūm (Muhājir) | Brother of Umm Salamah; struck by an arrow (*Subul al-Hudā*, 5:388). |
-| **al-Sāʾib b. al-Ḥārith** ﵁ | Banū Sahm (Muhājir) | Emigrant of Abyssinia; struck by an arrow (*Subul al-Hudā*, 5:388). |
-| **ʿAbdullāh b. ʿĀmir** ﵁ | Banū Umayyah (Muhājir) | Struck beneath the mantlet (*Subul al-Hudā*, 5:388). |
-| **Julayḥah b. ʿAbdillāh** ﵁ | Banū Saʿd b. Layth | Slain by defensive archery (*Subul al-Hudā*, 5:388). |
+## The call to the slaves
 
-## 6. The Prophetic Vision & Lifting the Siege
-While the siege persisted, the Messenger of Allāh ﷺ saw a truthful vision in his sleep: he was presented with a bowl of fresh butter, which a hoopoe bird pecked at, spilling its contents on the earth (*Subul al-Hudā*, 5:387). 
+The Prophet ﷺ had it proclaimed that any slave who came down from the fortress to the Muslims was free.[^s5.384] Among those who came was [[Abū Bakrah al-Thaqafī|Abū Bakrah]] Nufayʿ b. Masrūḥ ﵁, a slave of al-Ḥārith b. Kaladah, who got his name from the pulley (*bakrah*) on which he came down.[^s5.384] He was one of twenty-three who came down to the Prophet ﷺ.[^bukh4326] Their loss was very hard on the people of al-Ṭāʾif. The Prophet ﷺ freed them and gave each to a Muslim to provide for him, with orders that they be taught the Qurʾān and the *sunan*.[^s5.385] When Thaqīf accepted Islam, their nobles asked for the men to be returned to slavery, and he refused: "Those are freed by God; there is no way to them."[^s5.385]
 
-The Prophet ﷺ recounted the vision to [[Abū Bakr al-Ṣiddīq]] ﵁, who interpreted it: *«O Messenger of Allāh, I do not believe that you will achieve your desire against them on this expedition.»* The Prophet ﷺ replied: *«I too consider it thus.»* (*Subul al-Hudā*, 5:387).
+## Lifting the siege
 
-The Prophet ﷺ ordered [[ʿUmar b. al-Khaṭṭāb]] ﵁ to announce the lifting of the siege:
-> «إِنَّا قَافِلُونَ غَدًا إِنْ شَاءَ اللهُ!»
-> *"Indeed, we are breaking camp and departing tomorrow, if Allāh wills!"* (*Subul al-Hudā*, 5:387).
+The Prophet ﷺ told [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, it is reported, that he had dreamed of being given a bowl of butter which a cock pecked, spilling it. Abū Bakr said that he did not think the Prophet ﷺ would get what he wanted from Thaqīf this time, and he answered that he did not think so either.[^s5.387] After fifteen nights of the siege he consulted Nawfal b. Muʿāwiyah al-Dīlī, who likened the enemy to a fox in its hole: by persisting he would take it, and if he left it, it would do him no harm.[^s5.387] When Khawlah bint Ḥakīm asked him for the jewellery of a woman of Thaqīf should the town fall, he told her that permission had not been given concerning Thaqīf. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked him about this and then, with his leave, announced the departure.[^s5.387]
 
-When some eager warriors pleaded: *«O Messenger of Allāh, supplicate against Thaqīf and curse them!»* the Prophet ﷺ raised his hands to the heavens and uttered his sublime supplication:
-> «اللَّهُمَّ اهْدِ ثَقِيفًا وَأْتِ بِهِمْ!»
-> *"O Allāh! Guide Thaqīf to the truth, and bring them [to Medina as Muslims]!"* (*Subul al-Hudā*, 5:388).
+Having gained nothing from the besieged, the Prophet ﷺ said, "We are returning, God willing." This was hard on his Companions, so he told them to go out and fight in the morning. They did so and suffered wounds, and when he said again that they would return the next day, they were pleased, and he laughed.[^bukh4325][^musl1778] As he rode away he prayed, "O God, guide them and spare us their burden."[^s5.388] In another report, when he was asked to pray against Thaqīf, whose fire had burned the Muslims, he said, "O God, guide Thaqīf and bring them."[^s5.388b]
 
-His prayer was fulfilled completely within the year, when Thaqīf surrendered unconditionally and embraced Islam as a unified tribe (*Subul al-Hudā*, 5:388).
+## The Muslim dead
 
-## 7. The Spoils of al-Jiʿrānah & Reconciliation with Hawāzin
-The army withdrew to **al-Jiʿrānah**, where the colossal booty of Ḥunayn had been guarded under **[[Budayl b. Warqāʾ al-Khuzāʿī]]** ﵁ (*al-Iṣābah*, 1:409; *Subul al-Hudā*, 5:389). 
+Twelve Muslims were killed:[^s5.388]
 
-Shortly after their arrival, an official delegation of fourteen Hawāzin chieftains arrived, announcing their conversion to Islam and pleading for their captured women and children (*Subul al-Hudā*, 5:390). The Prophet ﷺ magnanimously surrendered his own share and that of Banū Hāshim, and inspired the army to release all six thousand captives unconditionally (*Subul al-Hudā*, 5:392).
+- Saʿīd b. Saʿīd b. al-ʿĀṣ b. Umayyah, ʿUrfuṭah b. Ḥubāb, and Yazīd b. Zamʿah b. al-Aswad, whose horse bolted with him to the fortress, where he was killed;[^s5.388]
+- ʿAbdullāh b. Abī Bakr al-Ṣiddīq ﵁, struck by an arrow, who remained wounded until he died in [[al-Madīnah al-Munawwarah|Madinah]] after the Prophet's ﷺ death;[^s5.389]
+- ʿAbdullāh b. Abī Umayyah b. al-Mughīrah al-Makhzūmī, ʿAbdullāh b. ʿĀmir b. Rabīʿah, al-Sāʾib b. al-Ḥārith b. Qays al-Sahmī and his brother ʿAbdullāh, Julayḥah b. ʿAbdillāh, Thābit b. al-Jadhaʿ al-Salamī, al-Ḥārith b. Sahl b. Abī Ṣaʿṣaʿah and al-Mundhir b. ʿAbdillāh b. Nawfal.[^s5.389]
 
-### Enfranchising al-Muʾallafah Qulūbuhum
-To soften the hearts of the newly converted Qurashī aristocrats and Bedouin tribal kings (*al-Muʾallafah Qulūbuhum*), the Prophet ﷺ bestowed astronomical gifts from the remaining herds (*Subul al-Hudā*, 5:396):
-- One hundred camels each to [[Abū Sufyān b. Ḥarb]] ﵁, his sons Yazīd and Muʿāwiyah, Ḥakīm b. Ḥizām, al-Ḥārith b. Hishām, Ṣafwān b. Umayyah, Suhayl b. ʿAmr, ʿUyaynah b. Ḥiṣn, and al-Aqraʿ b. Ḥābis (*Subul al-Hudā*, 5:396–399).
-- The conversion of Hawāzin's supreme general, **[[Mālik b. ʿAwf al-Naṣrī]]** ﵁, who surrendered, embraced Islam, received one hundred camels and his returned family, and was appointed commander over Hawāzin (*al-Iṣābah*, 5:551; *Subul al-Hudā*, 5:405).
+## At al-Jiʿrānah
 
-## 8. The Grievance & Tears of the Anṣār
-Observing the immense distributions of camels and silver to Quraysh and the Bedouin chiefs while their own hands received none of the livestock, some young Anṣārī warriors felt wounded in their sentiments, murmuring: *«May Allāh forgive the Messenger of Allāh: he gives to Quraysh and abandons us, while our swords are still dripping with their blood!»* (*Subul al-Hudā*, 5:402).
+From al-Ṭāʾif the Prophet ﷺ went by Daḥnā, Qarn al-Manāzil and Nakhlah to al-Jiʿrānah.[^s5.389] With him there were six thousand captives, women and children, of [[Banū Hawāzin|Hawāzin]], and great herds. He had delayed dividing the captives so that their delegation might come.[^s5.390] Fourteen men headed by Zuhayr b. Ṣurad arrived, having accepted Islam, and the captives were returned to them; only ʿUyaynah b. Ḥiṣn held back.[^s5.390][^s5.393]
 
-Their paramount chieftain, **[[Saʿd b. ʿUbādah]]** ﵁, came to the Prophet ﷺ and reported the feelings of his people. The Prophet ﷺ commanded Saʿd:
-> «اجْمَعْ لِي قَوْمَكَ فِي هَذِهِ الْحَظِيرَةِ»
-> *"Gather your people for me in this enclosure!"* (*Subul al-Hudā*, 5:402).
+He gave first to those whose hearts were to be won, nobles of the Arabs, among them [[Abū Sufyān b. Ḥarb|Abū Sufyān]] ﵁.[^s5.396][^s5.398] The [[al-Anṣār|Anṣār]], who received none of it, were aggrieved. He gathered them and asked whether they were not content that others should go home with sheep and camels while they took the Messenger of God ﷺ home with them, and said that but for the [[al-Hijrah ilā al-Madīnah|Hijrah]] he would have been one of the Anṣār.[^bukh4330] They wept and declared themselves content.[^s5.403]
 
-When the Anṣār were assembled in seclusion, the Messenger of Allāh ﷺ stood before them and delivered what classical historians regard as the most moving speech in the entire biography:
-> «يَا مَعْشَرَ الْأَنْصَارِ، مَا قَالَةٌ بَلَغَتْنِي عَنْكُمْ، وَجِدَةٌ وَجَدْتُمُوهَا فِي أَنْفُسِكُمْ؟ أَلَمْ آتِكُمْ ضُلَّالًا فَهَدَاكُمُ اللهُ بِي؟ وَعَالَةً فَأَغْنَاكُمُ اللهُ بِي؟ وَأَعْدَاءً فَأَلَّفَ اللهُ بَيْنَ قُلُوبِكُمْ؟»
-> *"O company of the Anṣār! What is this talk that has reached me from you, and this resentment you felt within your souls? Did I not come to you when you were misguided, and Allāh guided you through me? And impoverished, and Allāh enriched you through me? And bitter enemies, and Allāh united your hearts through me?!"* (*Subul al-Hudā*, 5:403).
+Mālik b. ʿAwf was then in the fortress of al-Ṭāʾif with Thaqīf. The Prophet ﷺ sent word that if he came as a Muslim his family and property would be returned to him with a hundred camels. Mālik slipped out by night, joined him at al-Jiʿrānah, or Makkah, and accepted Islam.[^s5.405] Put in charge of those of his people who had become Muslims, he raided Thaqīf with them and fell upon every herd they sent out.[^s5.406a]
 
-They replied in humility: *«Allāh and His Messenger are most bountiful and gracious!»* The Prophet ﷺ continued:
-> «أَلَا تُجِيبُونَنِي يَا مَعْشَرَ الْأَنْصَارِ؟ أَمَا وَاللهِ لَوْ شِئْتُمْ لَقُلْتُمْ فَصَدَقْتُمْ وَصُدِّقْتُمْ: أَتَيْتَنَا مُكَذَّبًا فَصَدَّقْنَاكَ، وَمَخْذُولًا فَنَصَرْنَاكَ، وَطَرِيدًا فَآوَيْنَاكَ، وَعَائِلًا فَآسَيْنَاكَ! أَوَجَدْتُمْ فِي أَنْفُسِكُمْ يَا مَعْشَرَ الْأَنْصَارِ فِي لُعَاعَةٍ مِنَ الدُّنْيَا تَأَلَّفْتُ بِهَا قَوْمًا لِيُسْلِمُوا، وَوَكَلْتُكُمْ إِلَى إِسْلَامِكُمْ؟!  
-> أَلَا تَرْضَوْنَ يَا مَعْشَرَ الْأَنْصَارِ أَنْ يَذْهَبَ النَّاسُ بِالشَّاءِ وَالْبَعِيرِ، وَتَرْجِعُونَ بِرَسُولِ اللهِ ﷺ إِلَى رِحَالِكُمْ؟!  
-> فَوَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ، لَوْلَا الْهِجْرَةُ لَكُنْتُ امْرَأً مِنَ الْأَنْصَارِ! وَلَوْ سَلَكَ النَّاسُ شِعْبًا وَسَلَكَتِ الْأَنْصَارُ شِعْبًا لَسَلَكْتُ شِعْبَ الْأَنْصَارِ!  
-> اللَّهُمَّ ارْحَمِ الْأَنْصَارَ، وَأَبْنَاءَ الْأَنْصَارِ، وَأَبْنَاءَ أَبْنَاءِ الْأَنْصَارِ!»
-> *"Will you not answer me, O assembly of the Anṣār? By Allāh, if you wished, you could have said—and you would have spoken the truth and been believed: 'You came to us rejected, and we believed in you! Forsaken, and we aided you! An exile, and we gave you refuge! Impoverished, and we shared our wealth with you!'  
-> Did you find grief in your souls, O Anṣār, over the trivial dross of this fleeting world wherewith I reconciled the hearts of a people that they might embrace Islam, while I entrusted you to the depth of your own faith?!  
-> Are you not well pleased, O company of the Anṣār, that the people depart with sheep and camels, while you return with the Messenger of Allāh ﷺ to your very dwellings?!  
-> By Him in Whose Hand is the soul of Muḥammad, were it not for the Hijrah, I would have been a man of the Anṣār! If all mankind were to traverse one valley, and the Anṣār were to traverse another valley, I would surely walk the valley of the Anṣār!  
-> O Allāh! Have mercy upon the Anṣār, and the children of the Anṣār, and the children's children of the Anṣār!"* (*Subul al-Hudā*, 5:403).
+From al-Jiʿrānah the Prophet ﷺ made an *ʿumrah* by night. He left ʿAttāb b. Asīd in charge of Makkah, with [[Muʿādh b. Jabal]] ﵁ to teach the people, and returned to Madinah.[^s5.406b][^s5.407]
 
-The Anṣār wept uncontrollably until their tears soaked their beards, and they cried out with one thunderous voice:
-> «رَضِينَا بِرَسُولِ اللهِ قِسْمًا وَحَظًّا!»
-> *"We are well pleased with the Messenger of Allāh as our portion and our reward!"* (*Subul al-Hudā*, 5:403).
+## Disputes
 
-## 9. References
-1. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 382–408 (*al-Bāb al-Tāsiʿ wal-ʿIshrūn fī Ghazwat al-Ṭāʾif*).
-2. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, entries for Abū Bakrah (6:369) and Mālik b. ʿAwf al-Naṣrī (5:551).
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*, *Kitāb al-Maghāzī* (Bāb Ghazwat al-Ṭāʾif fī Shawwāl Sanata Thamān).
+**The length of the siege.** In one report [[Ibn Isḥāq]] gives thirty nights or near it; in another, twenty-some nights, with "twenty days" and "ten-some nights" also reported, the last of which Ibn Ḥazm holds to be correct without doubt.[^s5.388] A report of Anas in Muslim and in Aḥmad gives forty nights, which [[Ibn Kathīr]] found strange.[^s5.388] Makḥūl reported that the catapult was trained on the town for forty days.[^s5.385a]
+
+**The catapult.** It is also said that it was brought, with two testudos, by Yazīd b. Zamʿah, or by al-Ṭufayl b. ʿAmr, or by Khālid b. Saʿīd, who came with them from Jurash.[^s5.385a]
+
+**The slaves.** Ibn Isḥāq's and [[al-Wāqidī]]'s account gives the number who came down as ten-odd;[^s5.384] the report in [[al-Bukhārī]] gives twenty-three.[^bukh4326]
+
+**The effeminate man.** Ibn Jurayj named him Hīt.[^bukh4324] Ibn Isḥāq names a *mukhannath* called Mātiʿ, a freedman of the Prophet's ﷺ aunt Fākhitah, and gives Khālid b. al-Walīd as the man he was addressing.[^s5.387]
+
+**The dead.** One work also counts Ruqaym b. Thābit b. Thaʿlabah here, though it lists him among those killed at Ḥunayn as well.[^s5.389]
+
+## References
+
+- al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*.
+- Muslim, *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād|Subul al-Hudā]]*, vol. 5.
+
+[^bukh4324]: *Ṣaḥīḥ al-Bukhārī*, no. 4324.
+[^bukh4325]: *Ṣaḥīḥ al-Bukhārī*, no. 4325.
+[^bukh4326]: *Ṣaḥīḥ al-Bukhārī*, nos. 4326–4327.
+[^bukh4330]: *Ṣaḥīḥ al-Bukhārī*, no. 4330.
+[^musl1778]: *Ṣaḥīḥ Muslim*, no. 1778.
+[^s5.382]: *Subul al-Hudā*, 5:382.
+[^s5.383]: *Subul al-Hudā*, 5:383.
+[^s5.384]: *Subul al-Hudā*, 5:384.
+[^s5.385]: *Subul al-Hudā*, 5:385.
+[^s5.385a]: *Subul al-Hudā*, 5:385, from al-Wāqidī and Ibn Saʿd.
+[^s5.386]: *Subul al-Hudā*, 5:386, from Abū Nuʿaym and al-Bayhaqī.
+[^s5.387]: *Subul al-Hudā*, 5:387, from Ibn Isḥāq and al-Wāqidī.
+[^s5.388]: *Subul al-Hudā*, 5:388.
+[^s5.388b]: *Subul al-Hudā*, 5:388, from al-Tirmidhī, who graded it *ḥasan*.
+[^s5.389]: *Subul al-Hudā*, 5:389.
+[^s5.390]: *Subul al-Hudā*, 5:390.
+[^s5.393]: *Subul al-Hudā*, 5:393.
+[^s5.396]: *Subul al-Hudā*, 5:396.
+[^s5.398]: *Subul al-Hudā*, 5:398.
+[^s5.403]: *Subul al-Hudā*, 5:403.
+[^s5.405]: *Subul al-Hudā*, 5:405.
+[^s5.406a]: *Subul al-Hudā*, 5:406.
+[^s5.406b]: *Subul al-Hudā*, 5:406, from al-Wāqidī and Ibn Saʿd.
+[^s5.407]: *Subul al-Hudā*, 5:407.
+[^s5.409]: *Subul al-Hudā*, 5:409.
