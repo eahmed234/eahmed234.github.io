@@ -749,3 +749,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Ṣulḥ al-Ḥudaybiyah
 - 2026-12-22 · fix · S 5:76 (S5.76.08) — the reconciliation as printed attaches «حتى وقع نقضه على يد قريش» to Ibn Isḥāq's figure and seems to have lost words; reading taken: the two figures are reconciled by reference to the time that passed until Quraysh broke the truce, without saying which figure is which
+
+## al-Hijrah ilā al-Madīnah
+- 2026-12-22 · fix · S 3:233 — «وجعل علي يتوضأ» looks like a misprint for «يتضور» (writhing), which the following words and the gloss are about, but no ruling covers it; reading taken: as printed, ʿAlī "began to perform ablution"
+- 2026-12-22 · fix · S 3:252 — the sentence on the interval («بين ابتداء هجرة الصحابة وبين العقبة الأولى والثانية وبين هجرته») is garbled as printed; reading taken: two months and part of a month between the start of the Companions' emigration and the Prophet's ﷺ, without saying where the pledges of al-ʿAqabah fall
+- 2026-12-22 · fix · S 3:233, 3:241, 3:246, 3:248, 3:253, 3:268, 3:272–273; I 3:35 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the reply to Banū ʿAdī, Asmāʾ's three days, the spear's butt, Umayyah at the cave, the occasion of "Do not grieve", Surāqah's Islam at the conquest, the mosque camel, the Friday prayer, Saʿd's words in the Ṣaḥīḥ, Abū Ayyūb's answer, al-Ḥākim's reading of the ten-odd days; reading taken: as the pages have them, in the note
