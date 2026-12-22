@@ -628,3 +628,16 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.257.08 — the syntax of «ولفظ حديث ابن عمر، وعند الطبراني» is unclear; reading taken: as printed, the wording attributed to both
 - 2026-12-22 · ledger · S6.259.01 — the print has «تحمله»; reading taken: «تجمله», adorning himself
 - 2026-12-22 · rewrite · S6.260.02 — the start of the delegations is disputed (one view: end of 8 AH) while 9 AH is called the Year of Delegations; reading taken: tag 9-ah kept for the named year, the dispute reported, 10-ah removed
+
+## Wafd Najrān
+- 2026-12-22 · ledger · S6.415.09 — «ولم يكن أحد يدعى … إلا الأيهم» looks defective; reading taken: as printed, the note need not use it
+- 2026-12-22 · ledger · S6.416.04 — «وبنيه» in the list of nobles looks misprinted; reading taken: as printed, the note to name only the three leaders
+- 2026-12-22 · ledger · S6.416.12 — «حازت صلاتهم», apparently «حانت»; reading taken: they stood to pray, no timing named
+- 2026-12-22 · ledger · S6.417.06 — «العاقب السيد، عبد المسيح» is punctuated against the identifications at 6:416; reading taken: as printed, the note to name no individual speaker
+- 2026-12-22 · ledger · S6.417.11 — «ثبت», apparently «ليت»; reading taken: the wording not to be quoted
+- 2026-12-22 · ledger · S6.417.14 — «أبي جريج», probably Ibn Jurayj; reading taken: as printed, the note to name no transmitter
+- 2026-12-22 · ledger · S6.418.07 — «فأبوا أن يقرأوا», apparently «يقرّوا»; reading taken: they refused, the verb not specified
+- 2026-12-22 · ledger · S6.419.09 — «عن علي بن أحمر قالا» looks misprinted; reading taken: the report cited from Saʿd b. Abī Waqqāṣ
+- 2026-12-22 · ledger · S6.419.10 — the editors name al-Ḥākim with what looks like Muslim's volume and number; reading taken: the footnote not to be used
+- 2026-12-22 · ledger · S6.422.05 — the bishop's explanation has corrupt words («أخذنا حقه», «بصورته», «نجعنا»); reading taken: only that he said it for fear of what the Arabs would say
+- 2026-12-22 · ledger · S6.422.11 — «والعقب», possibly «والقعب»; reading taken: the word left untranslated
