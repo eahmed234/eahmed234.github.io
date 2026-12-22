@@ -713,6 +713,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S5.67.04 — *Subul* 5:67 has Muslim narrating from Jābir that the tree was a *sidrah*, while M 1856 has *samurah*; reading taken: "a report from Jābir calls it a lote tree", Muslim not named
 - 2026-12-22 · ledger · S5.61.05 — printed «فقد ما بعد أبي بصير», evidently «فقدما»; reading taken: they arrived three days after him
 - 2026-12-22 · ledger · S5.62.04 — the word is printed «مسعر», «محش» and «مشعر» on one page; reading taken: each kept as printed
+- 2026-12-22 · verify · S5.76.04 — *Subul* 5:76 gives «كانت رحمة من الله» to ʿUmar; K 2958 and *Subul* 5:50 give it to Ibn ʿUmar; reading taken: Ibn ʿUmar, the two explanations of the words kept without a speaker
 - 2026-12-22 · ledger · S5.63.13 — «والله ما كان فتح … أعظم من صلح الحديبية» follows the Prophet's ﷺ words to ʿUmar with no new speaker and recurs as Abū Bakr's (5:64); reading taken: not attributed
 - 2026-12-22 · ledger · S5.75.04 — printed «بايعهم على النصر», apparently «على الصبر», and «وعدل إلى قولهم» is unclear; reading taken: as printed, with the gloss «أي على الثبات»
 - 2026-12-22 · ledger · S5.75.10 — printed «استعاد الصرح», apparently «السرح»; reading taken: the word left as printed

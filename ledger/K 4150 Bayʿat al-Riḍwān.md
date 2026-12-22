@@ -1,12 +1,20 @@
 # Bayʿat al-Riḍwān — Ṣaḥīḥayn reports
 
-- pages read: K 4150, 4152, 4153, 4154, 4155, 4163, 4169, 4186, 4187; M 1856, 1857, 1858, 2496, with the editor's notes printed under M 1856.
+- pages read: K 2958, 4150, 4152, 4153, 4154, 4155, 4163, 4169, 4186, 4187; M 1856, 1857, 1858, 2496, with the editor's notes printed under M 1856.
 - taḥqīq: the editor's notes on M 1856 that bear on the count, the tree and the terms of the pledge.
 - feeds: Bayʿat al-Riḍwān
 - skipped: isnāds; in K 4150 and M 1856 nothing but isnāds and notes of parallel chains.
 - unsettled: none. (The counts of those present differ between reports: 1,300, 1,400, 1,500; each is entered as printed.)
 
 ## Ṣaḥīḥayn
+
+### K2958.01 · matn · plain
+> رجعنا من العام المقبل فما اجتمع منا اثنان على الشجرة التي بايعنا تحتها كانت رحمة من الله
+Ibn ʿUmar said: "We returned the following year, and no two of us agreed on the tree beneath which we had pledged; it was a mercy from Allah."
+
+### K2958.02 · matn · plain
+> فسألت نافعا: على أي شيء بايعهم على الموت قال: لا بايعهم على الصبر
+(Juwayriyah:) "I asked Nāfiʿ on what he took their pledge: on death? He said: No, he took their pledge on steadfastness."
 
 ### K4150.01 · matn · plain
 > تعدون أنتم الفتح فتح مكة، وقد كان فتح مكة فتحا، ونحن نعد الفتح بيعة الرضوان يوم الحديبية

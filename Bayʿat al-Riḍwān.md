@@ -61,15 +61,17 @@ The Prophet ﷺ said, "O Allah, ʿUthmān is on Your business and the business o
 
 ### In the Qurʾān
 
-[[Sūrat al-Fatḥ]] says of those who pledged that they pledged to none but Allah, and that whoever keeps the pledge will have a great reward, the Garden, while whoever breaks it harms only himself (48:10).[^s5.66] Of the pledge beneath the tree (48:18) it says that Allah knew the truthfulness and loyalty in their hearts, sent down tranquillity (*sakīnah*) on them and rewarded them with a near victory,[^s5.67] which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], on what he holds to be the sound view, takes to be the conquest of [[Khaybar]].[^s5.65] [[al-Barāʾ b. ʿĀzib]] ﵁ said: "You count the victory to be the [[Fatḥ Makkah|conquest of Makkah]], and the conquest of Makkah was indeed a victory; but we count the victory to be Bayʿat al-Riḍwān on the day of al-Ḥudaybiyah."[^bukh4150]
+[[Sūrat al-Fatḥ]] says of those who pledged that they pledged to none but Allah, and that whoever keeps the pledge will have a great reward, the Garden, while whoever breaks it harms only himself (48:10).[^s5.66] Of the pledge beneath the tree (48:18) it says that Allah was pleased with the believers when they pledged; He knew the truthfulness and loyalty in their hearts, sent down tranquillity (*sakīnah*) on them and rewarded them with a near victory,[^s5.67] which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], on what he holds to be the sound view, takes to be the conquest of [[Khaybar]].[^s5.65]
+
+The clear victory with which the Sūrah opens (48:1) is, in Ibn Ḥajar's view, al-Ḥudaybiyah.[^s5.64] Of it [[al-Barāʾ b. ʿĀzib]] ﵁ said: "You count the victory to be the [[Fatḥ Makkah|conquest of Makkah]], and the conquest of Makkah was indeed a victory; but we count the victory to be Bayʿat al-Riḍwān on the day of al-Ḥudaybiyah."[^bukh4150][^s5.64]
 
 ## Aftermath
 
-Suhayl and those with him returned to Quraysh and told them how quick they had seen the Companions to be, and Quraysh decided to settle.[^s5.51][^s5.52] The result was the [[Ṣulḥ al-Ḥudaybiyah|truce of al-Ḥudaybiyah]].[^s5.52]
+Suhayl and those with him returned to Quraysh and told them how quick they had seen the Companions to be, and Quraysh decided to settle.[^s5.51][^s5.52] The result was the [[Ṣulḥ al-Ḥudaybiyah|truce of al-Ḥudaybiyah]].[^s5.51][^s5.52]
 
 ## The tree
 
-Al-Musayyab, who had pledged beneath the tree, told his son Saʿīd that when they set out the following year they had forgotten it and could not find it.[^bukh4163][^s5.76] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] said that this was a mercy from Allah, and in a report with a good chain Nāfiʿ said that Companions who went out years later did not recognise the tree and differed about it.[^s5.50] Jābir, however, said that if he could still see he would show the place of the tree.[^bukh4154] Ṭāriq b. ʿAbd al-Raḥmān once passed people praying at a spot they took to be the tree; Saʿīd b. al-Musayyib remarked that the Companions had not known it, yet these people did.[^bukh4163]
+Al-Musayyab, who had pledged beneath the tree, told his son Saʿīd that when they set out the following year they had forgotten it and could not find it.[^bukh4163][^s5.76] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] likewise said that when they returned the following year no two of them agreed on the tree, and that this was a mercy from Allah.[^bukh2958] In a report with a good chain Nāfiʿ said that Companions who went out years later did not recognise the tree and differed about it.[^s5.50] The mercy has been explained as the tree's being hidden afterwards, or it may mean that the tree had been a place of Allah's mercy and good pleasure.[^s5.76] Jābir, however, said that if he could still see he would show the place of the tree,[^bukh4154] so the fact that al-Musayyab and Ibn ʿUmar did not know it does not show that it was wholly unknown.[^s5.76] Ṭāriq b. ʿAbd al-Raḥmān once passed people praying at a spot they took to be the tree; Saʿīd b. al-Musayyib remarked that the Companions had not known it, yet these people did.[^bukh4163]
 
 When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] heard that people were coming to the tree and praying at it, he threatened them and then ordered it cut down.[^s5.50] The cutting down has been explained as keeping people from being led astray by the good that had happened beneath it, since the ignorant might otherwise have venerated it.[^s5.76]
 
@@ -77,19 +79,19 @@ When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] heard that people were coming to the t
 
 ### The number present
 
-In the two *Ṣaḥīḥ*s the figure is 1,400 in most reports, from Jābir and others;[^musl1856b][^bukh4154] 1,500 in a report from Jābir;[^bukh4153] and 1,300 according to ʿAbdullāh b. Abī Awfā, who added that the tribe of Aslam were an eighth of the Muhājirūn.[^bukh4155][^musl1857] In one wording Saʿīd b. al-Musayyib said that Jābir had been mistaken in saying 1,400, since Jābir himself had told him 1,500.[^s5.51]
+In the two *Ṣaḥīḥ*s the figure is 1,400 in most reports, from Jābir and others;[^musl1856b][^bukh4154][^musl1858] 1,500 in a report from Jābir;[^bukh4153] and 1,300 according to ʿAbdullāh b. Abī Awfā, who added that the tribe of Aslam were an eighth of the Muhājirūn.[^bukh4155][^musl1857] In one wording Saʿīd b. al-Musayyib said that Jābir had been mistaken in saying 1,400, since Jābir himself had told him 1,500.[^s5.51]
 
-Other figures are 1,400 or more (al-Barāʾ),[^s5.70] 1,525 (Ibn Saʿd), 1,600 (Ibn ʿUqbah), 1,700 (a report from Salamah)[^s5.71] and 1,800 (a report from al-Zuhrī).[^s5.70] [[Ibn Isḥāq]]'s figure of 700 was accepted by no one; he inferred it from the seventy camels slaughtered, one for ten men, and Ibn al-Qayyim called it a clear error, since Jābir states that each camel was for seven.[^s5.71]
+Other figures are 1,400 or more (al-Barāʾ),[^s5.70] 1,525 (Ibn Saʿd), 1,600 ([[Mūsā b. ʿUqbah|Ibn ʿUqbah]]), 1,700 (a report from Salamah)[^s5.71] and 1,800 (a report from al-Zuhrī).[^s5.70] [[Ibn Isḥāq]]'s figure of 700 was accepted by no one; he inferred it from the seventy camels slaughtered, one for ten men, and Ibn al-Qayyim called it a clear error, since Jābir states that each camel was for seven.[^s5.71]
 
 Ibn Ḥajar reconciles the main figures: those present were more than 1,400, and the reports either rounded the excess up or dropped it; [[al-Nawawī]] relied on this. Al-Bayhaqī preferred 1,400. Ibn Abī Awfā may have counted only those he knew of, or, it is suggested, only the fighting men.[^s5.70]
 
 ### The terms of the pledge
 
-Salamah said that they pledged "on death".[^bukh4169] Jābir and Maʿqil said that they did not pledge on death but that they would not flee.[^musl1856][^musl1858] Ibn Ḥajar sees no contradiction: pledging on death meant not fleeing even if they died, not that they must die; one report gives the form of the pledge and the other what it leads to.[^s5.75]
+Salamah said that they pledged "on death".[^bukh4169] Jābir and Maʿqil said that they did not pledge on death but that they would not flee.[^musl1856][^musl1858] Nāfiʿ, too, said that the pledge was not on death but on steadfastness (*ṣabr*).[^bukh2958] Ibn Ḥajar sees no contradiction: pledging on death meant not fleeing even if they died, not that they must die; one report gives the form of the pledge and the other what it leads to.[^s5.75]
 
 ### The first to pledge
 
-Salamah relates that he was the first to pledge.[^s5.74] According to al-Shaʿbī and Zirr b. Ḥubaysh, and in a report from Ibn ʿUmar, it was Abū Sinān al-Asadī. He asked the Prophet ﷺ to stretch out his hand, and when asked on what he pledged, he answered, "On what is in your mind", which in Ibn ʿUmar's report he explained as striking with his sword before him until Allah gave him victory or he was killed. The people then pledged on the same terms as Abū Sinān.[^s5.50] The two accounts can be reconciled.[^s5.75]
+Salamah relates that he was the first to pledge.[^s5.74] According to al-Shaʿbī and Zirr b. Ḥubaysh, and in a report from Ibn ʿUmar, it was Abū Sinān al-Asadī. He asked the Prophet ﷺ to stretch out his hand, and when asked on what he pledged, he answered, "On what is in your mind", which in Ibn ʿUmar's report he explained as striking with his sword before him until Allah gave the Prophet ﷺ victory or he himself was killed. The people then pledged on the same terms as Abū Sinān.[^s5.50] The two accounts can be reconciled.[^s5.75]
 
 ### The kind of tree
 
@@ -102,6 +104,7 @@ It is described as a *samurah*.[^musl1856] A report from Jābir calls it a lote 
 - *Subul al-Hudā war-Rashād*
 - *al-Iṣābah*
 
+[^bukh2958]: *Ṣaḥīḥ al-Bukhārī*, no. 2958.
 [^bukh4150]: *Ṣaḥīḥ al-Bukhārī*, no. 4150.
 [^bukh4153]: *Ṣaḥīḥ al-Bukhārī*, no. 4153.
 [^bukh4154]: *Ṣaḥīḥ al-Bukhārī*, no. 4154.
@@ -128,6 +131,7 @@ It is described as a *samurah*.[^musl1856] A report from Jābir calls it a lote 
 [^s5.50]: *Subul al-Hudā*, 5:50.
 [^s5.51]: *Subul al-Hudā*, 5:51.
 [^s5.52]: *Subul al-Hudā*, 5:52.
+[^s5.64]: *Subul al-Hudā*, 5:64.
 [^s5.65]: *Subul al-Hudā*, 5:65.
 [^s5.66]: *Subul al-Hudā*, 5:66.
 [^s5.67]: *Subul al-Hudā*, 5:67.
