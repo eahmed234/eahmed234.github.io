@@ -605,3 +605,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.372.05–06 — «المهاجر بن أمية» in the heading, «بن أبي أمية» in the text, and «أسر كبير» (likely «أثر»); reading taken: Ibn Abī Umayyah, "a great part"
 - 2026-12-22 · ledger · S11.374.05 — Wabr is «الأزدي» here and «الخزاعي» above; reading taken: both as printed
 - 2026-12-22 · rewrite · S11.362.01 — the page names al-Mundhir b. Sāwā inside al-Bukhārī's report, but Bukhārī no. 4424 names no governor; reading taken: the name stated in a separate sentence, footnoted to *Subul* only
+- 2026-12-22 · verify · S11.360.11 — the chapter heading sends Ḍirār «إلى الأسود وطليحة», the text sends him to Banū al-Ṣaydāʾ, Banū al-Duʾil and others; reading taken: his mission is "connected with" the two, the text's destinations given
