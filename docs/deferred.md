@@ -482,3 +482,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.191.08 — «سلمة أبو عمر»; reading taken: some said Salamah, and most hold that view; Abū ʿUmar not named
 - 2026-12-22 · ledger · S11.191.11 — ʿUmar nine at the Prophet's ﷺ death yet born in al-Ḥabashah «في السنة الثانية من الهجرة»; reading taken: as printed, no Hijrī year derived
 - 2026-12-22 · ledger · M2451.04 — the text has «يخبر خبرنا»; the editor's note gives «يخبر خبر جبريل», which it reports as the correct reading; reading taken: "our news", as printed, the variant kept as taḥqīq (M2451.06)
+- 2026-12-22 · ledger · M2882.01 — the visit is dated «في أيام ابن الزبير», while *al-Iṣābah* 8:407 puts it in the caliphate of Yazīd; reading taken: as printed, with the editor's note's reconciliation as taḥqīq (M2882.02)
