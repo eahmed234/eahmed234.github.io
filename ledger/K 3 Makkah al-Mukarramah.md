@@ -241,3 +241,19 @@ Asked why they had not brought it into the House, he said: "Your people ran shor
 ### M1333.22 · taḥqīq · gloss
 > (الجدر) ههو حجر الكعبة
 (Editor:) the *jadr* is the Ḥijr of the Kaʿbah.
+
+### M166.01 · matn · plain
+> سرنا مع رسول الله صلى الله عليه وآله وسلم بين مكة والمدينة. فمررنا بواد
+Ibn ʿAbbās: travelling with the Messenger of Allāh ﷺ between Makkah and Madīnah, they passed a valley (where he said it was as though he saw Mūsā uttering the *talbiyah*, and at Harshā Yūnus).
+
+### M166.02 · matn · plain
+> كأني أنظر إلى يونس على ناقة حمراء. عليه جبة صوف. خطام ناقته ليف خلبة. مارا بهذا الوادي ملبيا
+"As though I were looking at Yūnus on a red she-camel, in a woollen cloak … passing through this valley uttering the *talbiyah*."
+
+### M1252.01 · matn · plain
+> ليهلن ابن مريم بفج الروحاء، حاجا أو معتمرا
+The Prophet ﷺ: "The son of Maryam will surely raise the *talbiyah* on the road of al-Rawḥāʾ, as a pilgrim or performing *ʿumrah*."
+
+### M2473.01 · matn · plain
+> إنها مباركة. إنها طعام طعم
+The Prophet ﷺ, of Zamzam: "It is blessed; it is food that nourishes."

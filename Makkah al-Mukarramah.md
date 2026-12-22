@@ -65,31 +65,35 @@ The House burned in the time of Yazīd b. Muʿāwiyah, when the people of al-Sh�
 The Prophet ﷺ foretold that Dhū al-Suwayqatayn of [[Abyssinia|al-Ḥabashah]] would destroy the Kaʿbah.[^bukh1591]
 
 ## The Black Stone and the Maqām
-In the reports of Ibrāhīm's building, Jibrīl brought down the Black Stone, which had been raised to heaven at the Flood, and Ibrāhīm set it in the corner.[^s1.155] The Maqām is the stone on which Ibrāhīm stood when the walls rose.[^s1.155] The Prophet ﷺ is reported to have said that the Corner and the Maqām are two sapphires of Paradise whose light Allāh effaced,[^s1.175] and that the Black Stone came down from Paradise whiter than milk and was blackened by the sins of the sons of Ādam.[^s1.175]
+In a report of Ibrāhīm's building, Jibrīl brought down the Black Stone, which had been raised to heaven at the Flood, and Ibrāhīm set it in the corner.[^s1.155] The Maqām is the stone on which Ibrāhīm stood when the walls rose.[^s1.155] The Prophet ﷺ is reported to have said that the Corner and the Maqām are two sapphires of Paradise whose light Allāh effaced,[^s1.175] and that the Black Stone came down from Paradise whiter than milk and was blackened by the sins of the sons of Ādam.[^s1.175]
 
 The Prophet ﷺ touched the Stone and kissed it.[^bukh1611] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ kissed it and said: "I know that you are a stone that neither harms nor benefits; had I not seen the Prophet ﷺ kiss you, I would not have kissed you."[^bukh1597]
 
 ## Zamzam and the first settlement
 The ʿAmālīq were the first to settle Makkah, when water was scarce and the site of the House was a red mound.[^s1.149] Ibrāhīm left Hājar and her infant son Ismāʿīl by the site of the House, with no one and no water there.[^s1.149] When their water ran out, she went seven times between [[al-Ṣafā]] and [[al-Marwah]] looking for anyone; the Prophet ﷺ said that for this reason people run between the two.[^s1.150] Jibrīl then dug at the site of [[Zamzam]] and the water gushed out.[^s1.150]
 
-People of Jurhum, coming from Yemen, later settled beside her with her permission, on condition that they had no right to the water. Ismāʿīl grew up among them, learned Arabic from them and married among them.[^s1.153] When he was thirty and Ibrāhīm a hundred, Allāh commanded Ibrāhīm to build the House.[^s1.154] After building it, Ibrāhīm was ordered to proclaim the Hajj to the people.[^s1.157]
+People of Jurhum, coming from Yemen,[^s1.152] later settled beside her with her permission, on condition that they had no right to the water. Ismāʿīl grew up among them, learned Arabic from them and married among them.[^s1.153] When he was thirty and Ibrāhīm a hundred, Allāh commanded Ibrāhīm to build the House.[^s1.154] After building it, Ibrāhīm was ordered to proclaim the Hajj to the people.[^s1.157]
 
 After Ismāʿīl, his son Nābit had charge of the House, then Muḍāḍ b. ʿAmr of Jurhum.[^s1.187] Jurhum in time wronged those who entered the sanctuary and consumed the wealth offered to the Kaʿbah, until Banū Bakr b. ʿAbd Manāt of [[Banū Kinānah|Kinānah]] and Ghubshān of [[Banū Khuzāʿah|Khuzāʿah]] fought them and drove them out. ʿAmr b. al-Ḥārith of Jurhum buried two gazelles of the Kaʿbah in Zamzam and filled it in, and its place was forgotten.[^s1.187]
 
-[[ʿAbd al-Muṭṭalib]] was commanded in a dream to dig it again, and found the place by the signs named to him.[^s1.188] [[Quraysh]] claimed a share, but gave up their claim after water burst out under his she-camel in the desert on the way to an arbiter.[^s1.189] In the well he found two golden gazelles, swords and coats of mail; he made the swords into a door for the Kaʿbah and fixed the gold on it.[^s1.189]
+[[ʿAbd al-Muṭṭalib]] was commanded in a dream to dig it again, and found the place by the signs named to him.[^s1.188] [[Quraysh]] claimed a share,[^s1.188] but gave up their claim after water burst out under his she-camel in the desert on the way to an arbiter.[^s1.189] In the well he found two golden gazelles, swords and coats of mail; he made the swords into a door for the Kaʿbah and fixed the two gazelles on it.[^s1.189]
 
-The Prophet ﷺ said of its water that it is food that nourishes and a cure for sickness,[^s1.181] and is reported to have said that it is for whatever it is drunk for.[^s1.181] He is also reported to have carried it, pouring it on the sick and giving it to them to drink.[^s1.183]
+The Prophet ﷺ said of its water that it is blessed, food that nourishes;[^musl2473] another report adds that it is a cure for sickness.[^s1.181] He is reported to have said that it is for whatever it is drunk for.[^s1.181] He is also reported to have carried it, pouring it on the sick and giving it to them to drink.[^s1.183]
 
 ## The year of the Elephant
-Abrahah, the Abyssinian ruler of Yemen, built a church at Ṣanʿāʾ to turn the Arabs' pilgrimage to it. When it was defiled, he swore to demolish the Kaʿbah and marched on Makkah with an elephant.[^s1.215][^s1.216] His men seized two hundred camels of ʿAbd al-Muṭṭalib, who asked for their return and told him: "I am the owner of the camels, and the House has an Owner who will protect it."[^s1.218] ʿAbd al-Muṭṭalib ordered Quraysh to take refuge in the mountains.[^s1.219] The elephant would go in other directions but knelt when turned toward Makkah,[^s1.220] and Allāh destroyed the army with birds that pelted it with stones.[^s1.214] This was, on the sound view held by most scholars, the year of the Prophet's ﷺ birth.[^s1.214]
+Abrahah, the Abyssinian ruler of Yemen, built a church at Ṣanʿāʾ to turn the Arabs' pilgrimage to it. When it was defiled, he swore to demolish the Kaʿbah and marched on Makkah with an elephant.[^s1.215][^s1.216] Most held that he had only one, named Maḥmūd; it is also said that there were thirteen, or eight.[^s1.219] His men seized two hundred camels of ʿAbd al-Muṭṭalib, who asked for their return and told him: "I am the owner of the camels, and the House has an Owner who will protect it."[^s1.218] ʿAbd al-Muṭṭalib ordered Quraysh to take refuge in the mountains.[^s1.219] The elephant would go in other directions but knelt when turned toward Makkah,[^s1.220] and Allāh destroyed the army with birds that pelted it with stones.[^s1.214] This was, on the sound view held by most scholars, the year of the Prophet's ﷺ birth.[^s1.214]
 
 ## The pilgrimage of the prophets
-It is reported that the angels and the prophets made pilgrimage to the House: Ādam, met by angels who had circled it two thousand years before him;[^s1.209] Nūḥ, before the Flood;[^s1.210] and Ibrāhīm, who returned every year.[^s1.159] The Prophet ﷺ, passing between Makkah and Madīnah, said that it was as though he saw Mūsā and Yūnus uttering the *talbiyah*.[^s1.210] One *mursal* report places the graves of Nūḥ, Hūd, Ṣāliḥ and Shuʿayb between Zamzam and the Ḥijr.[^s1.210] The Prophet ﷺ is also reported to have said that ʿĪsā ﵊ will raise the *talbiyah* on the road of [[al-Rawḥāʾ]].[^s1.212]
+It is reported that the angels and the prophets made pilgrimage to the House: Ādam, met by angels who had circled it two thousand years before him;[^s1.209] Nūḥ, before the Flood;[^s1.210] and Ibrāhīm, who returned every year.[^s1.159] The Prophet ﷺ, passing between Makkah and Madīnah, said that it was as though he saw Mūsā and Yūnus uttering the *talbiyah*.[^musl166] One *mursal* report places the graves of Nūḥ, Hūd, Ṣāliḥ and Shuʿayb between Zamzam and the Ḥijr, while Wahb b. Munabbih placed those of Hūd, Ṣāliḥ and Shuʿayb west of the Kaʿbah, between Dār al-Nadwah and Dār Banī Hāshim.[^s1.210] The Prophet ﷺ also said that ʿĪsā ﵊ will raise the *talbiyah* on the road of [[al-Rawḥāʾ]].[^musl1252]
 
 ## Makkah before the Hijrah
-The Prophet ﷺ was born in Makkah ([[Mawlid al-Nabī]]).[^s1.338] He used to seclude himself in the cave of [[Ḥirāʾ]], and there the angel came to him with the first revelation ([[Mabʿath al-Nabī]]).[^bukh3] Waraqah b. Nawfal told him that his people would drive him out.[^bukh3]
+According to the sound view, held by the majority, the Prophet ﷺ was born in Makkah ([[Mawlid al-Nabī]]).[^s1.338] He used to seclude himself in the cave of [[Ḥirāʾ]], and there the angel came to him with the first revelation ([[Mabʿath al-Nabī]]).[^bukh3] Waraqah b. Nawfal told him that his people would drive him out.[^bukh3]
 
-[[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ was among those who became Muslim before the entry into [[Dār al-Arqam]].[^i4.290] At Makkah the Companions [[al-Daʿwah al-Sirriyyah wal-Jahriyyah|used to conceal their prayer]].[^i3.62] Those who returned from the first [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]] met harsh treatment and severe harm from their clans.[^s2.389] The night journey, [[al-Isrāʾ wal-Miʿrāj]], took place once, at Makkah, after the beginning of the mission.[^s3.79] While in Makkah the Prophet ﷺ prayed toward [[Bayt al-Maqdis]] with the Kaʿbah before him.[^s3.370] After receiving revelation there for thirteen years he was commanded to emigrate ([[al-Hijrah ilā al-Madīnah]]).[^bukh3902]
+He called to Islam in secret for three years, on another report four, until he was commanded to proclaim it openly.[^s2.322] [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ became Muslim early, before the entry into [[Dār al-Arqam]].[^i4.290] At Makkah the Companions [[al-Daʿwah al-Sirriyyah wal-Jahriyyah|used to conceal their prayer]].[^i3.62] Those who returned from the first [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]] met harsh treatment and severe harm from their clans.[^s2.389]
+
+Quraysh agreed on a document against [[Banū Hāshim]] and [[Banū al-Muṭṭalib]]: they would neither intermarry nor trade with them until they handed over the Prophet ﷺ to be killed.[^s2.377] The two clans, believers and unbelievers alike, joined [[Abū Ṭālib]] in his ravine ([[al-Ḥiṣār fī Shiʿb Abī Ṭālib]]), while [[Abū Lahab]] of Banū Hāshim sided with Quraysh.[^s2.377] This lasted three full years.[^s2.379] On the well-known view, Abū Ṭālib died before [[Khadījah bint Khuwaylid|Khadījah]] ﵂, both in one year, three years before the emigration ([[ʿĀm al-Ḥuzn]]).[^s2.428]
+
+On the correct view, the night journey, [[al-Isrāʾ wal-Miʿrāj]], took place once, at Makkah, after the beginning of the mission.[^s3.79] The direction the Prophet ﷺ prayed in at Makkah is disputed. On one report he prayed toward [[Bayt al-Maqdis]] with the Kaʿbah before him; on another he first prayed toward the Kaʿbah and was then turned to Bayt al-Maqdis while still in Makkah.[^s3.370] There is also a disagreement whether, facing Bayt al-Maqdis, he had the Kaʿbah behind him or between him and it. Some claimed that he faced only the Kaʿbah in Makkah, a view [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged weak.[^s3.373] After receiving revelation there for thirteen years he was commanded to emigrate ([[al-Hijrah ilā al-Madīnah]]).[^bukh3902]
 
 ## Makkah after the Hijrah
 The routed polytheists returned to Makkah from [[Ghazwat Badr al-Kubrā|Badr]], and [[Abū Sufyān b. Ḥarb|Abū Sufyān]] vowed vengeance.[^s4.174] The Prophet ﷺ later made peace with the people of Makkah at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s11.191] When he set out for [[ʿUmrat al-Qaḍāʾ|ʿumrah]] in Dhū al-Qaʿdah, they refused to let him enter until he agreed to stay three days.[^bukh4251] During his ʿumrah his Companions screened him from the people of Makkah, lest anyone harm him.[^bukh4188]
@@ -133,6 +137,9 @@ The four imāms agreed that entering the Kaʿbah is recommended.[^s1.172] Its ma
 [^bukh3902]: *Ṣaḥīḥ al-Bukhārī*, no. 3902.
 [^bukh4188]: *Ṣaḥīḥ al-Bukhārī*, no. 4188.
 [^bukh4251]: *Ṣaḥīḥ al-Bukhārī*, no. 4251.
+[^musl166]: *Ṣaḥīḥ Muslim*, no. 166.
+[^musl1252]: *Ṣaḥīḥ Muslim*, no. 1252.
+[^musl2473]: *Ṣaḥīḥ Muslim*, no. 2473.
 [^musl1329]: *Ṣaḥīḥ Muslim*, no. 1329.
 [^musl1333]: *Ṣaḥīḥ Muslim*, no. 1333.
 [^musl2501b]: *Ṣaḥīḥ Muslim*, no. 2501, editor's note (taḥqīq).
@@ -185,7 +192,6 @@ The four imāms agreed that entering the Kaʿbah is recommended.[^s1.172] Its ma
 [^s1.207]: *Subul al-Hudā*, 1:207.
 [^s1.209]: *Subul al-Hudā*, 1:209.
 [^s1.210]: *Subul al-Hudā*, 1:210.
-[^s1.212]: *Subul al-Hudā*, 1:212.
 [^s1.214]: *Subul al-Hudā*, 1:214.
 [^s1.215]: *Subul al-Hudā*, 1:215.
 [^s1.216]: *Subul al-Hudā*, 1:216.
@@ -194,9 +200,14 @@ The four imāms agreed that entering the Kaʿbah is recommended.[^s1.172] Its ma
 [^s1.220]: *Subul al-Hudā*, 1:220.
 [^s1.338]: *Subul al-Hudā*, 1:338.
 [^s2.229]: *Subul al-Hudā*, 2:229.
+[^s2.322]: *Subul al-Hudā*, 2:322.
+[^s2.377]: *Subul al-Hudā*, 2:377.
+[^s2.379]: *Subul al-Hudā*, 2:379.
 [^s2.389]: *Subul al-Hudā*, 2:389.
+[^s2.428]: *Subul al-Hudā*, 2:428.
 [^s3.79]: *Subul al-Hudā*, 3:79.
 [^s3.370]: *Subul al-Hudā*, 3:370.
+[^s3.373]: *Subul al-Hudā*, 3:373.
 [^s4.174]: *Subul al-Hudā*, 4:174.
 [^s5.313]: *Subul al-Hudā*, 5:313.
 [^s5.374]: *Subul al-Hudā*, 5:374.
