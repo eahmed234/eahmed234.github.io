@@ -657,3 +657,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S6.226.02, S6.296.12 — ʿAmr b. Umayyah comes with the delegation on 6:226 but is not among the six on 6:296; reading taken: each account as printed, not reconciled
 - 2026-12-22 · ledger · S6.226.09 — unclear who took the axe after Abū Sufyān is named; reading taken: al-Mughīrah struck with it, as on 6:299
 - 2026-12-22 · ledger · S6.299.09 — «قال لخالد» names no father for Khālid; reading taken: "Khālid", unlinked
+
+## Saqīfat Banī Sāʿidah
+- 2026-12-22 · ledger · K4240.04, M1759.01 — ʿAlī had not pledged during the months of Fāṭimah's life, against his early pledge at *Subul* 12:316; reading taken: each as printed, not reconciled
+- 2026-12-22 · ledger · K6830.22 — «قتل الله سعد بن عبادة» may be a statement or an imprecation; reading taken: "Allah killed Saʿd b. ʿUbādah", with a note
