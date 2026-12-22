@@ -13,118 +13,131 @@ tags:
   - ghatafan
   - salat_al_khawf
   - miracles
-  - 4-ah
-  - 5-ah
-  - 7-ah
   - unverified
-date_hijri: 10 al-Muḥarram (dated to 4 AH, 5 AH, or post-Khaybar 7 AH)
-location: "Najd, Wādī al-Shaqrah & Nakhl"
+date_hijri: "Disputed: 4 AH; al-Muḥarram 5 AH; or after Khaybar"
+duration: "Fifteen nights"
+location: "Nakhl, towards Najd"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
-commanders_enemy:
-  - "Ghawrath b. al-Ḥārith al-Muḥāribī"
-deputy_in_medina: "[[Abū Dharr al-Ghifārī]] ﵁ (or [[ʿUthmān b. ʿAffān]] ﵁)"
-strength_muslim: "400 or 800 warriors (also narrated: seven hundred) (*Subul al-Hudā*, 5:175)"
-strength_enemy: "Massed tribal confederacy of Banū Anmār and Banū Thaʿlabah of Ghaṭafān"
-casualties_muslim: "0 slain (1 wounded sentry: [[ʿAbbād b. Bishr]] ﵁)"
-casualties_enemy: "0 slain (retreated into mountain heights)"
-quranic_reference: "[[Sūrat al-Nisāʾ]] 4:102 (Institution of Ṣalāt al-Khawf)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 175–188)"
+deputy_in_medina: "[[Abū Dharr al-Ghifārī]] ﵁ (Ibn Isḥāq) or [[ʿUthmān b. ʿAffān]] ﵁ (al-Wāqidī, Ibn Saʿd, Ibn Hishām)"
+strength_muslim: "400, 700 or 800"
+adversaries: "Banū Anmār b. Baghīḍ and Banū Saʿd b. Thaʿlabah; a body of [[Ghaṭafān]]"
+outcome: "No fighting"
+primary_source: "[[Subul al-Hudā war-Rashād]] (5:175–188)"
 ---
 
 # Ghazwat Dhāt al-Riqāʿ (غزوة ذات الرقاع)
-*The Expedition of the Rags & The Expedition of Wonders (Ghazwat al-Aʿājīb) — The Institution of Ṣalāt al-Khawf and the Luminous Sentry of the Defile*
 
-## 1. Strategic Context & Provocation
-In the opening month of al-Muḥarram, intelligence reached Medina via a desert merchant who had arrived with trade goods (*jalab*) (*Subul al-Hudā*, 5:175). He informed the Muslims that the warlike bedouin clans of Najd—specifically Banū Anmār b. Baghyīḍ and Banū Saʿd b. Thaʿlabah of **[[Ghaṭafān]]**—were massing troops and gathering a formidable coalition to launch an assault on Medina (*Subul al-Hudā*, 5:175). 
+*The expedition of the rags, also called the expedition of Muḥārib and Banū Thaʿlabah, on which the Prayer of Fear was prayed*
 
-To preempt this gathering storm and secure the eastern desert approach, the Messenger of Allāh ﷺ mobilized an army. He appointed **[[Abū Dharr al-Ghifārī]]** ﵁ (according to Ibn Isḥāq) or **[[ʿUthmān b. ʿAffān]]** ﵁ (according to Ibn Saʿd, Ibn Hishām, and al-Wāqidī) as his deputy over Medina (*Subul al-Hudā*, 5:175).
+Ghazwat Dhāt al-Riqāʿ was an expedition of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ against clans of [[Ghaṭafān]], also called the expedition of Muḥārib and Banū Thaʿlabah.[^s5.175] It was mounted on news that they had gathered forces against the Muslims. At Nakhl the two sides drew near each other without fighting, and the Prophet ﷺ led his Companions in the Prayer of Fear.[^s5.175] Its date is disputed: it is placed in the fourth year of the [[al-Hijrah ilā al-Madīnah|hijrah]], in al-Muḥarram of the fifth, and after [[Ghazwat Khaybar|Khaybar]].[^s5.180][^s5.182]
 
-The Prophet ﷺ marched out on Saturday night, the tenth of al-Muḥarram, commanding a force of 400 or 800 (also reported: seven hundred) Muslim warriors (*Subul al-Hudā*, 5:175). The army traversed through the mountain pass of al-Maḍīq and debouched into **Wādī al-Shaqrah**, where they halted for one day while sending reconnaissance patrols into the surrounding wilderness (*Subul al-Hudā*, 5:175). Finding fresh tracks but no standing force, the army pushed deep into the palm oasis of **Nakhl**, where they reached the enemy encampments (*Subul al-Hudā*, 5:175).
+## Cause and march
 
-## 2. Etymology of *Dhāt al-Riqāʿ* & *Ghazwat al-Aʿājīb*
-Classical authorities record multiple origins for the title *Dhāt al-Riqāʿ* (The Expedition of Patches/Rags):
-1. **The Rags of the Foot-Soldiers**: In *Ṣaḥīḥ al-Bukhārī*, **[[Abū Mūsā al-Ashʿarī]]** ﵁ reported that mounts were scarce; six men shared a single camel by rotation (*Subul al-Hudā*, 5:180). As they marched across the scorching, jagged basalt volcanic rocks (*ḥarrah*), the men's boots disintegrated and their toenails fell off. They tore their extra garments into strips and bandaged their blistered, bleeding feet with rags (*riqāʿ*), leading the campaign to be remembered by that name (*Subul al-Hudā*, 5:180). This derivation was favored by al-Suhaylī and al-Nawawī (*Subul al-Hudā*, 5:180).
-2. **The Patched Mountain**: Muḥammad b. ʿUmar al-Wāqidī recorded that the expedition was named after a distinctive mountain in the territory whose variegated strata featured alternating red, black, and white patches resembling patched cloth (*Subul al-Hudā*, 5:180).
-3. **The Tree of Dhāt al-Riqāʿ**: A renowned desert tree named *Dhāt al-Riqāʿ* marked the location of their encampment (*Subul al-Hudā*, 5:180).
-4. **The Expedition of Wonders (*Ghazwat al-Aʿājīb*)**: al-Bazzār and al-Ṭabarānī recorded from Jābir b. ʿAbdillāh ﵄ that the Companions termed it *Ghazwat al-Aʿājīb* due to the overwhelming succession of prophetic miracles and celestial signs manifested during the campaign (*Subul al-Hudā*, 5:175).
+A man who came to [[al-Madīnah al-Munawwarah|Madinah]] with goods for sale told the Muslims that Banū Anmār b. Baghīḍ and Banū Saʿd b. Thaʿlabah had gathered forces against them and that they seemed unconcerned. When this reached the Prophet ﷺ he left a deputy over Madinah: [[Abū Dharr al-Ghifārī]] ﵁ according to [[Ibn Isḥāq]], or [[ʿUthmān b. ʿAffān]] ﵁ according to [[al-Wāqidī]], [[Ibn Saʿd]] and [[Ibn Hishām]]. He set out on the night of Saturday, the tenth of al-Muḥarram, with four hundred, seven hundred or eight hundred men.[^s5.175]
 
-## 3. The Chronological Debate in Maghāzī Historiography
-A major scholarly debate exists regarding the precise year of this expedition (*Subul al-Hudā*, 5:180–182):
-- **The Early Dating (4 AH or 5 AH)**: Ibn Isḥāq and early biographers placed it in 4 AH (or early 5 AH), shortly following the expulsion of Banū al-Naḍīr (*Subul al-Hudā*, 5:175).
-- **The Late Dating (7 AH / Post-Khaybar)**: Imām al-Bukhārī, Ibn al-Qayyim, and al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī proved that the expedition took place after the conquest of Khaybar in 7 AH (*Subul al-Hudā*, 5:180–182). Their decisive proofs include:
-  1. **[[Abū Mūsā al-Ashʿarī]]** ﵁ explicitly witnessed the expedition, yet he only arrived from Yemen and Abyssinia at Khaybar in 7 AH (*Subul al-Hudā*, 5:180).
-  2. **[[Abū Hurayrah]]** ﵁ prayed *Ṣalāt al-Khawf* with the Prophet ﷺ in Najd, and he embraced Islam at Khaybar (*Subul al-Hudā*, 5:180).
-  3. **[[ʿAbdullāh b. ʿUmar]]** ﵄ confirmed praying *Ṣalāt al-Khawf* in Najd; his first military participation was at al-Khandaq (5 AH) (*Subul al-Hudā*, 5:181).
-  4. In *Ṣaḥīḥ Muslim*, **[[Jābir b. ʿAbdillāh]]** ﵄ explicitly stated that the Prophet ﷺ prayed *Ṣalāt al-Khawf* in his seventh campaign: *Dhāt al-Riqāʿ* (*Subul al-Hudā*, 5:181).
+He went by al-Maḍīq, a village,[^s5.185] to Wādī al-Shuqrah, a place two days from Madinah.[^s5.185] He stayed there a day and sent out detachments, which returned at night having seen no one, though they had come upon fresh tracks. He then marched to Nakhl[^s5.175] (also two days from Madinah).[^s5.186] In the enemy's gathering places he found only some women, whom he took, among them a comely girl. The Bedouin had fled to the mountain tops and were looking down on the Muslims.[^s5.175]
 
-## 4. Standoff & Strategic Deterrence
-Upon arriving at Nakhl, the Muslim vanguard discovered that the bedouin clans had fled their dwellings and taken up positions upon the summits of the surrounding mountains, looking down upon the Muslim army (*Subul al-Hudā*, 5:175).
+## The encounter and the Prayer of Fear
 
-A massive contingent of Ghaṭafān assembled opposite the Muslims. Both hosts drew close and observed each other with intense apprehension:
-> «فَلَقِيَ رَسُولُ اللَّهِ ﷺ جَمْعًا مِنْ غَطَفَانَ، فَتَقَارَبَ النَّاسُ، وَلَمْ يَكُنْ بَيْنَهُمْ قِتَالٌ، فَخَافَ الْفَرِيقَانِ بَعْضُهُمْ مِنْ بَعْضٍ»
-> *"The Messenger of Allāh ﷺ met a large host of Ghaṭafān. The two armies drew near to one another, but no open battle took place; each group stood in dread of the other."* (*Subul al-Hudā*, 5:175).
+The Prophet ﷺ met a body of Ghaṭafān. The people drew near one another, there was no fighting, and each side feared the other:[^bukh4127][^s5.175] the Muslims feared a raid while they were off guard, and the polytheists feared that the Prophet ﷺ would not leave until he had destroyed them. When the time of prayer came he led his Companions in the Prayer of Fear.[^s5.175] According to one report, the polytheists had been minded to attack him while he prayed *ẓuhr*, then decided to wait for the next prayer, which was dearer to the Muslims than their sons; Jibrīl ﵊ informed him, and he prayed *ʿaṣr* as the Prayer of Fear. Ibn Saʿd held that this was the first time he prayed it.[^s5.175]
 
-Seeing the unwavering discipline, cohesion, and readiness of the Muslim ranks, Ghaṭafān hesitated to charge down from the heights. The expedition achieved total strategic deterrence without a pitched clash, dispersing the gathering threat to Medina (*Subul al-Hudā*, 5:175).
+A man who had seen the prayer on the day of Dhāt al-Riqāʿ described it to Ṣāliḥ b. Khawwāt. One group lined up with the Prophet ﷺ while another faced the enemy. He prayed one *rakʿah* with those behind him and remained standing while they completed the prayer on their own and went to face the enemy. The other group then came, and he prayed his remaining *rakʿah* with them, stayed seated while they completed their own, and then gave the *salām* with them.[^bukh4129][^musl842] [[Jābir b. ʿAbdillāh]] ﵄ related that the Prophet ﷺ prayed two *rakʿah*s with one group, which then drew back, and two with the other, so that he prayed four and the people two.[^bukh4136][^musl843] Al-Qāsim b. Muḥammad also reported that the Prophet ﷺ prayed in the campaign of Banū Anmār.[^bukh4130]
 
-## 5. The Institution of Ṣalāt al-Khawf (The Fear Prayer)
-While facing the assembled host of Ghaṭafān, the time for prayer entered. Because the enemy was positioned close at hand and could launch a sudden ambush while the Muslims were prostrating, Allāh revealed the legislation of **Ṣalāt al-Khawf** (*Subul al-Hudā*, 5:175):
-> ﴿وَإِذَا كُنتَ فِيهِمْ فَأَقَمْتَ لَهُمُ الصَّلَاةَ فَلْتَقُمْ طَائِفَةٌ مِّنْهُم مَّعَكَ وَلْيَأْخُذُوا أَسْلِحَتَهُمْ فَإِذَا سَجَدُوا فَلْيَكُونُوا مِن وَرَائِكُمْ وَلْتَأْتِ طَائِفَةٌ أُخْرَىٰ لَمْ يُصَلُّوا فَلْيُصَلُّوا مَعَكَ وَلْيَأْخُذُوا حِذْرَهُمْ وَأَسْلِحَتَهُمْ﴾
-> *"When you are among them and lead them in prayer, let a group of them stand with you and keep their weapons. When they prostrate, let them be behind you, and let the other group who have not prayed come forward and pray with you, taking their precautions and their weapons."* (Sūrat al-Nisāʾ 4:102).
+## The man who drew the Prophet's sword
 
-The Prophet ﷺ divided the army into two companies: one contingent stood armed facing the enemy while the other prayed one unit (*rakʿah*) behind him (*Subul al-Hudā*, 5:181). The first group completed their prayer and shifted to guard the lines, while the second group stepped forward to pray their *rakʿah* behind the Messenger of Allāh ﷺ.
+Jābir related that on the return from a campaign towards Najd the midday rest overtook them in a valley full of thorn trees. The people scattered to seek shade, and the Prophet ﷺ hung his sword on an acacia and slept. They had slept a while when he called them, and they found a Bedouin sitting with him. He said: "This man drew my sword while I slept; I woke and it was unsheathed in his hand. He said to me: Who will protect you from me? I said: Allah."[^bukh4135] The question was answered so three times.[^bukh2910] The man sheathed the sword and sat down, and the Prophet ﷺ did not punish him.[^bukh4139]
 
-## 6. The Sentry of the Defile & The Three Arrows
-On the return journey, the Muslim army encamped in a steep, wind-swept ravine (*Subul al-Hudā*, 5:179). The Prophet ﷺ called out: *“Who will stand guard over us tonight?”* 
+Another report from Jābir sets the event at Dhāt al-Riqāʿ, where the Companions used to leave any shady tree they came upon for the Prophet ﷺ. A polytheist took the sword hanging on the tree, drew it and asked, "Do you fear me?" The Prophet ﷺ said no. The man asked who would protect him, and he answered, "Allah." The Companions threatened the man,[^bukh4136] and he sheathed the sword and hung it up. The call to prayer followed.[^musl843] The man's name was Ghawrath b. al-Ḥārith; in that campaign the Prophet ﷺ fought Muḥārib Khaṣafah.[^bukh4136]
 
-**[[ʿAbbād b. Bishr]]** ﵁ (of the Aws) and **[[ʿAmmār b. Yāsir]]** ﵁ (of the Muhājirūn) stepped forward together, saying: *“We shall guard you, O Messenger of Allāh!”* (*Subul al-Hudā*, 5:179). They stationed themselves at the mouth of the defile. ʿAbbād asked ʿAmmār: *“Which part of the night do you prefer I cover for you: the first or the second?”* ʿAmmār chose to sleep during the first watch, while ʿAbbād stood erect in the darkness to perform voluntary night prayer (*tahajjud*) (*Subul al-Hudā*, 5:179).
+## Signs during the expedition
 
-A bedouin scout tracked the army to seek vengeance. In the pale darkness, he spotted the silhouette of ʿAbbād standing in prayer at the mouth of the pass (*Subul al-Hudā*, 5:179). Concluding he was the sentinel, the scout fitted an arrow to his bow and shot it straight into ʿAbbād's body. ʿAbbād calmly grasped the shaft, pulled it out of his flesh, and continued reciting without interrupting his prayer (*Subul al-Hudā*, 5:179).
+Many signs occurred on the expedition, most of them narrated by Jābir, and it is reported from him that it was called *Ghazwat al-Aʿājīb*, the expedition of wonders.[^s5.175]
 
-The scout released a second arrow, burying it into ʿAbbād; ʿAbbād withdrew it and kept reciting. The archer shot a third arrow, wounding him deeply. Bleeding profusely, ʿAbbād pulled out the third arrow, concluded his bowing (*rukūʿ*) and prostrations (*sujūd*), and then crawled to wake ʿAmmār, saying: *“Sit up, for I have been wounded!”* (*Subul al-Hudā*, 5:179).
+At Ḥarrat Wāqim a Bedouin woman brought him a son whom, she said, Satan had overpowered. The Prophet ﷺ spat into the boy's mouth, commanded the enemy of Allah three times to be gone, and told her that the affliction would not return.[^s5.176] ʿUlbah b. Zayd al-Ḥārithī brought three ostrich eggs, which Jābir prepared; the Prophet ﷺ and most of his Companions ate from them without bread, and the eggs remained in the bowl as before.[^s5.176] Seeing a man in a torn garment although he had two new ones, the Prophet ﷺ told him to put them on. As the man turned away he said, "Is this not better? What is the matter with him — may Allah strike his neck?" The man heard and asked whether it would be in the way of Allah. The Prophet ﷺ said that it would,[^s5.176] and the man was killed at al-Yamāmah.[^s5.177]
 
-Seeing ʿAmmār rise, the enemy realized he had been discovered and fled into the dark. ʿAmmār gasped in shock at ʿAbbād's blood-soaked garments: *“Subḥānallāh! Why did you not awaken me when he shot the very first arrow?”* ʿAbbād replied with words immortalized in Islamic history:
-> «كُنْتُ فِي سُورَةٍ أَقْرَؤُهَا، وَهِيَ سُورَةُ الْكَهْفِ، فَكَرِهْتُ أَنْ أَقْطَعَهَا حَتَّى أَفْرُغَ مِنْهَا، وَلَوْلَا أَنِّي خَشِيتُ أَنْ أُضَيِّعَ ثَغْرًا أَمَرَنِي بِهِ رَسُولُ اللَّهِ ﷺ مَا انْصَرَفْتُ، وَلَوْ أُتِيَ عَلَى نَفْسِي!»
-> *“I was in the midst of reciting a sūrah—Sūrat al-Kahf—and I hated to cut it off until I completed it! By Allāh, were it not for the fear that I would compromise an outpost that the Messenger of Allāh ﷺ commanded me to guard, I would not have broken my prayer even if it cost me my life!”* (*Subul al-Hudā*, 5:180).
+On the way back, at the descent from the *ḥarrah* (ground of black stones),[^s5.186] a camel came up swiftly. The Prophet ﷺ said that it was seeking his help against its master, who had ploughed with it for years and now meant to slaughter it. It led Jābir to the owner, and the Prophet ﷺ spoke to him about it.[^s5.177][^s5.177b]
 
-## 7. Miracles of the Campaign (*Dalāʾil al-Nubūwah*)
-The expedition witnessed numerous extraordinary miracles that led the Ṣaḥābah to designate it *Ghazwat al-Aʿājīb*:
+Jābir's own camel had lagged until the people had gone on. The Prophet ﷺ blew into a cup of water, sprinkled it on the animal, prodded it, struck it with a stick and told Jābir to mount. It then vied with the Prophet's ﷺ she-camel, and Jābir held it back out of bashfulness before him.[^s5.177] In [[al-Bukhārī]]'s account, which names no campaign, the Prophet ﷺ bought the camel from him for an *ūqiyyah*, had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ weigh it out generously at Madinah, and then told him, "Take your camel, and its price is yours."[^bukh2097] In another report, Jābir lost his camel on a dark night, and the Prophet ﷺ led him to it and handed it to him.[^s5.177]
 
-### The Drawn Sword of Ghawrath b. al-Ḥārith
-During a scorching midday halt (*qāʾilah*) in a valley thick with thorny acacia trees (*ʿuḍāh*), the Companions dispersed to seek shade beneath the trees (*Subul al-Hudā*, 5:176). The Prophet ﷺ took shelter alone under a dense acacia tree and hung his sword from its bough (*Subul al-Hudā*, 5:176).
+In a broad valley the Prophet ﷺ went to relieve himself and saw nothing to screen him. He took hold of a branch of one of two trees and said, "Yield to me by Allah's leave," and it followed him like a camel with a peg in its nose. He brought the other likewise and told the two to join over him, and afterwards each stood again on its own trunk.[^musl3012][^s5.178] He then had Jābir cut a branch from each and set them down on his right and left, explaining that he had passed two graves whose occupants were being punished and had wished by his intercession that it be eased while the branches stayed moist.[^musl3012][^s5.178] At the camp only a drop of water could be found, in an old skin. The Prophet ﷺ pressed the skin, then spread his fingers at the bottom of a large bowl while Jābir poured over them in the name of Allah. Water welled from between his fingers until the bowl was full, and the people drank their fill.[^s5.178][^musl3013] When they complained of hunger he said that Allah might feed them at the seashore. There the sea cast up a creature so large that five men could go into the socket of its eye, and the biggest man on the biggest camel passed under one of its ribs without lowering his head.[^s5.179]
 
-While the army slept, a bedouin warrior named **Ghawrath b. al-Ḥārith** (غورث بن الحارث) snuck into the camp, crept up to the resting Prophet ﷺ, and unsheathed the hung sword (*Subul al-Hudā*, 5:176). The Prophet ﷺ awoke to find Ghawrath standing directly over his head with the bare blade gleaming in his hand. Ghawrath sneered:
-> «مَنْ يَمْنَعُكَ مِنِّي؟»
-> *"Who will protect you from me now?"*
-> The Messenger of Allāh ﷺ replied with absolute calm:
-> «اللَّهُ!»
-> *"Allāh!"*
+One of the Companions caught the chick of a bird, and a parent threw itself into his hands. The Prophet ﷺ said: "Do you marvel at this bird? You took its chick and it threw itself down out of mercy for its chick. By Allah, your Lord is more merciful to you than this bird is to its chick."[^s5.179]
 
-Ghawrath demanded again: *“Who will protect you from me?”* The Prophet ﷺ repeated: *“Allāh!”* Ghawrath demanded a third time, and the Prophet ﷺ responded a third time: *“Allāh!”* (*Subul al-Hudā*, 5:176). A sudden terror overcame Ghawrath; his hand trembled, and he sheathed the sword and sat down meekly (*Subul al-Hudā*, 5:176). The Prophet ﷺ summoned his Companions, recounted what had transpired while Ghawrath sat beside him, and pardoned him without inflicting any punishment (*Subul al-Hudā*, 5:176).
+## ʿAbbād b. Bishr's watch
 
-### The Convergence of the Two Trees
-During the march, the Prophet ﷺ needed to relieve himself in a wide open valley (*wādin afyaḥ*) devoid of cover (*Subul al-Hudā*, 5:178). Noticing two trees at the edge of the valley, the Prophet ﷺ grasped a branch of the first tree and said: *“Follow me by the permission of Allāh!”* The tree moved alongside him like a docile camel (*Subul al-Hudā*, 5:178). He then approached the second tree, grasped its branch, and commanded it likewise. When he stood between them, he commanded: *“Join together over me by the permission of Allāh!”* The two trees leaned inward and interlocked their branches to form a screen (*Subul al-Hudā*, 5:178). After he finished, each tree returned to its trunk and stood upon its own roots (*Subul al-Hudā*, 5:178).
+One of the women taken at Nakhl had a husband who was away. When he learned what had happened, he swore not to stop until he had shed blood among the Companions, and followed their tracks. The Prophet ﷺ halted on a windy night in a mountain pass and asked who would guard them. [[ʿAbbād b. Bishr]] and [[ʿAmmār b. Yāsir]] ﵄ volunteered, and sat at the mouth of the pass. They divided the night, and ʿAmmār slept first while ʿAbbād stood in prayer.[^s5.179] The husband saw ʿAbbād's figure, took him for the lookout and shot him with three arrows, each of which ʿAbbād pulled out. When the bleeding overcame him he bowed, prostrated and woke ʿAmmār, and the man, knowing he had been discovered, fled.[^s5.179] Asked why he had not woken him at the first arrow, ʿAbbād said that he had been reciting Sūrat al-Kahf and disliked cutting it off, and that had he not feared to leave unguarded the post the Prophet ﷺ had ordered him to hold, he would not have stopped even if it cost him his life. It is also said that the man shot was ʿAmmār, but al-Wāqidī held it better established that it was ʿAbbād.[^s5.180]
 
-### The Miracle of Jābir's Mount (*Laylat al-Baʿīr*)
-On the return march, the camel of **[[Jābir b. ʿAbdillāh]]** ﵄ was so fatigued and emaciated that it fell to the rear of the column (*Subul al-Hudā*, 5:177). The Prophet ﷺ caught up to him, asked about his mount, and gently struck the beast with his riding rod while supplicating for blessing (*Subul al-Hudā*, 5:177). Instantly, the camel surged forward with such vigor that Jābir had to pull back on its reins to keep it from outpacing the Prophet's own she-camel (*Subul al-Hudā*, 5:187). 
+## Return
 
-During the journey, the Prophet ﷺ entered into an extended affectionate conversation with Jābir, offered to purchase the camel from him to relieve his debts, permitted him to ride it all the way home to Medina, and upon reaching the city, paid him the full purchase price in gold and gifted the camel back to him as well (*Subul al-Hudā*, 5:177; *al-Iṣābah*, 1:546).
+The Prophet ﷺ sent Juʿāl b. Surāqah ﵁ ahead to Madinah with the news that the Muslims were safe. He was away fifteen nights.[^s5.175] On reaching Ṣirār, a fort east of Madinah,[^s5.188] he halted, had a camel slaughtered and stayed over it with the Muslims that day, and entered Madinah in the evening.[^s5.180]
 
-### The Compassion of the Parent Bird
-A Companion captured a fledgling bird from its nest (*Subul al-Hudā*, 5:179). Seeing its chick captured, the parent birds flew desperately toward the camp, and the mother bird cast herself down into the very hands of the man holding her offspring (*Subul al-Hudā*, 5:179). Seeing the Companions marvel at the mother's sacrifice, the Messenger of Allāh ﷺ declared:
-> «أَتَعْجَبُونَ مِنْ هَذَا الطَّائِرِ؟ أَخَذْتُمْ فَرْخَهُ، فَطَرَحَ نَفْسَهُ رَحْمَةً بِفَرْخِهِ، وَاللَّهِ لَرَبُّكُمْ أَرْحَمُ بِكُمْ مِنْ هَذَا الطَّائِرِ بِفَرْخِهِ!»
-> *"Do you marvel at this bird? You seized its chick, and it cast itself down out of tender mercy for its young! By Allāh, your Lord is more merciful to you than this bird to its fledgling!"* (*Subul al-Hudā*, 5:179).
+## The name
 
-## 8. Aftermath & Strategic Significance
-- **Securing the Bedouin Frontier**: The proactive march into the heart of Najd shattered the aggressive posture of Ghaṭafān, showing the desert clans that the Muslims could deploy into remote desert terrains at will.
-- **Establishment of Military Jurisprudence**: *Dhāt al-Riqāʿ* became the foundational precedent in Islamic law for *Ṣalāt al-Khawf*, demonstrating that the preservation of ritual prayer remains obligatory even when facing imminent enemy attack.
-- **Spiritual Exemplars**: The unwavering devotion of **[[ʿAbbād b. Bishr]]** ﵁ established an eternal standard of *khushūʿ* (reverence) in prayer and sentry duty for all generations of Muslims.
+[[Abū Mūsā al-Ashʿarī]] ﵁ related that six of them went out on the campaign with one camel, which they rode by turns. Their feet were worn through and his nails fell off; they wrapped rags on their feet, and the campaign was named Dhāt al-Riqāʿ for this. He later disliked having told it, as though he did not wish to make known any of his deeds.[^bukh4128][^musl1816] Al-Suhaylī and al-Nawawī preferred this explanation,[^s5.180] and an editor of *Ṣaḥīḥ Muslim* calls it the sound one.[^musl1816b]
 
-## 9. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 175–188 (al-Bāb al-Khāmis wal-ʿIshrūn fī Ghazwat Dhāt al-Riqāʿ).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*:
-   - Biography of ʿAbbād b. Bishr (*al-Iṣābah*, vol. 3, pp. 496–497, entry no. 4473).
-   - Biography of Abū Mūsā al-Ashʿarī (*al-Iṣābah*, vol. 4, pp. 181–183, entry no. 4916).
-   - Biography of Jābir b. ʿAbdillāh (*al-Iṣābah*, vol. 1, pp. 546–547, entry no. 1028).
-3. *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Ghazwat Dhāt al-Riqāʿ.
-4. *Ṣaḥīḥ Muslim*, Kitāb Ṣalāt al-Musāfirīn wa-Qaṣrihā, Bāb Ṣalāt al-Khawf.
+Other explanations are that the name was that of a tree, or came from patches on the banners,[^s5.180] or from black and white on the horses. In *Tahdhīb al-Maṭāliʿ* the soundest view is that it was a place, since Jābir says "when we were at Dhāt al-Riqāʿ"; the ground where they alighted also had colours like patches. Al-Wāqidī said that it was named for a patched mountain there. Al-Nawawī allowed that all these reasons together may have given the name.[^s5.180]
+
+## Disputed points
+
+### Date
+
+Ibn Isḥāq placed the expedition after [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] and before [[Ghazwat al-Khandaq|al-Khandaq]], in the year four; Ibn Saʿd and Ibn Ḥibbān in al-Muḥarram of the year five; and Abū Maʿshar after [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] and al-Khandaq. Ibn ʿUqbah put it earlier but was unsure when, saying that it was not known whether it was before or after [[Ghazwat Badr al-Kubrā|Badr]] or [[Ghazwat Uḥud|Uḥud]].[^s5.182] An editor of *Ṣaḥīḥ Muslim* gives the year five.[^musl842b]
+
+Al-Bukhārī held that it was after Khaybar, because Abū Mūsā attended it and came from [[Abyssinia]] only after Khaybar, in the year seven.[^s5.180] [[Abū Hurayrah]] ﵁, who came to the Prophet ﷺ only in the days of [[Khaybar]], said that he prayed the Prayer of Fear with him in the campaign of Najd.[^bukh4137] [[ʿAbdullāh b. ʿUmar]] ﵄, whose first campaign was al-Khandaq, also prayed it in Najd,[^s5.181] and Jābir said that the Prophet ﷺ led the prayer in the seventh campaign, that of Dhāt al-Riqāʿ.[^bukh4125] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], counting the campaigns with fighting, argued that the seventh falls after Khaybar.[^s5.181] Ibn al-Qayyim likewise moved it after Khaybar, saying that the error of the writers of *maghāzī* had become clear to him.[^s5.181][^s5.182]
+
+Against this it was objected that there were several expeditions towards Najd, so that Abū Hurayrah's report need not refer to this one; the reply is that "the expedition of Najd" without qualification means Dhāt al-Riqāʿ.[^s5.180][^s5.181] Abū al-Fatḥ saw no proof in Abū Mūsā's report, a denial Ibn Ḥajar rejected. Al-Dimyāṭī held the sound ḥadīth mistaken because the writers of *siyar* all opposed it, to which the answer is that the writers of *maghāzī* themselves disagree on the date.[^s5.182] It is also said that Abū Mūsā's expedition was a different one from that of the Prayer of Fear, since he speaks of six persons; the reply is that the six were those accompanying him, not all who were with the Prophet ﷺ.[^s5.182]
+
+Al-Ghazālī's statement that this was the last expedition was rejected as a clear error.[^s5.185] Ibn Saʿd's view that the Prayer of Fear was first prayed here depends on dating the expedition before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]; if it was after Khaybar, the first was at ʿUsfān.[^s5.185] It has also been objected that Ibn Isḥāq's naming of Abū Dharr as deputy does not fit his own early date, since Abū Dharr came to Madinah only after al-Khandaq.[^s5.185]
+
+### Muḥārib and Thaʿlabah
+
+Most writers of *maghāzī* hold Dhāt al-Riqāʿ and the expedition of Muḥārib to be one, but al-Wāqidī counted them as two.[^s5.185] A chapter heading in al-Bukhārī calls it the expedition of Muḥārib Khaṣafah "of" Banū Thaʿlabah. Ibn Ḥajar held this wrong, since Thaʿlabah was not an ancestor of Muḥārib, and the correct reading to be "Muḥārib and Banū Thaʿlabah".[^s5.182][^s5.183]
+
+### Ghawrath
+
+Al-Dhahabī counted Ghawrath among the Companions. Ibn Ḥajar objected that nothing in the *Ṣaḥīḥ* says that he became a Muslim, and cited a report in which he refused Islam but pledged not to fight the Prophet ﷺ or join those who did; released, he told his people that he had come from the best of people. Ibn Ḥajar thought that [[al-Dhahabī]] may have merged his story with that of Duʿthūr, and left the matter open.[^s5.183] It is possible that Ghawrath, if his Islam is sound, accepted it on another day.[^s5.184]
+
+In al-Wāqidī's account of a like story, Jibrīl ﵊ struck the man in the chest, the sword fell, and the Prophet ﷺ took it and then let him go. That account belongs to [[Ghazwat Dhī Amr]] and concerns a man named Duʿthūr;[^s5.184][^s5.185] al-Bayhaqī said that they are perhaps two stories,[^s4.176][^s4.177] and in *al-Bidāyah* it is said that, if the report about Duʿthūr is preserved, it is certainly a different one, since the other man was Ghawrath and did not become a Muslim.[^s4.177] An editor of *Ṣaḥīḥ Muslim* likewise takes the campaign "towards Najd" in the sword report to be that of Dhū Amr.[^musl843b]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^bukh2097]: *Ṣaḥīḥ al-Bukhārī*, no. 2097.
+[^bukh2910]: *Ṣaḥīḥ al-Bukhārī*, no. 2910.
+[^bukh4125]: *Ṣaḥīḥ al-Bukhārī*, no. 4125.
+[^bukh4127]: *Ṣaḥīḥ al-Bukhārī*, no. 4127, from Ibn Isḥāq.
+[^bukh4128]: *Ṣaḥīḥ al-Bukhārī*, no. 4128.
+[^bukh4129]: *Ṣaḥīḥ al-Bukhārī*, no. 4129.
+[^bukh4130]: *Ṣaḥīḥ al-Bukhārī*, no. 4130.
+[^bukh4135]: *Ṣaḥīḥ al-Bukhārī*, no. 4135.
+[^bukh4136]: *Ṣaḥīḥ al-Bukhārī*, no. 4136.
+[^bukh4137]: *Ṣaḥīḥ al-Bukhārī*, no. 4137.
+[^bukh4139]: *Ṣaḥīḥ al-Bukhārī*, no. 4139.
+[^musl842]: *Ṣaḥīḥ Muslim*, no. 842.
+[^musl842b]: *Ṣaḥīḥ Muslim*, no. 842, editor's note (taḥqīq).
+[^musl843]: *Ṣaḥīḥ Muslim*, no. 843.
+[^musl843b]: *Ṣaḥīḥ Muslim*, no. 843, editor's note (taḥqīq).
+[^musl1816]: *Ṣaḥīḥ Muslim*, no. 1816.
+[^musl1816b]: *Ṣaḥīḥ Muslim*, no. 1816, editor's note (taḥqīq).
+[^musl3012]: *Ṣaḥīḥ Muslim*, no. 3012.
+[^musl3013]: *Ṣaḥīḥ Muslim*, no. 3013.
+[^s4.176]: *Subul al-Hudā*, 4:176.
+[^s4.177]: *Subul al-Hudā*, 4:177.
+[^s5.175]: *Subul al-Hudā*, 5:175.
+[^s5.176]: *Subul al-Hudā*, 5:176.
+[^s5.177]: *Subul al-Hudā*, 5:177.
+[^s5.177b]: *Subul al-Hudā*, 5:177 n. (taḥqīq), where al-Haythamī is quoted on the chain of this report: one narrator is mentioned by Ibn Abī Ḥātim, and the rest are trustworthy.
+[^s5.178]: *Subul al-Hudā*, 5:178.
+[^s5.179]: *Subul al-Hudā*, 5:179.
+[^s5.180]: *Subul al-Hudā*, 5:180.
+[^s5.181]: *Subul al-Hudā*, 5:181.
+[^s5.182]: *Subul al-Hudā*, 5:182.
+[^s5.183]: *Subul al-Hudā*, 5:183.
+[^s5.184]: *Subul al-Hudā*, 5:184.
+[^s5.185]: *Subul al-Hudā*, 5:185.
+[^s5.186]: *Subul al-Hudā*, 5:186.
+[^s5.188]: *Subul al-Hudā*, 5:188.
