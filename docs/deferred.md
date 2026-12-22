@@ -746,3 +746,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Banī Qurayẓah
 - 2026-12-22 · fix · S 5:16; I 8:294 (no. 11669) — *Subul* prints «وأم سعد بن معاذ، وكبشة بنت رافع» as two women, while *al-Iṣābah* gives Kabshah bint Rāfiʿ as Saʿd's mother, so the «و» may be a misprint and no ruling covers it; reading taken: the list ends "Saʿd b. Muʿādh's mother", with no second name
 - 2026-12-22 · fix · S 4:396; S 5:7, 5:9, 5:11, 5:12, 5:16, 5:19–20 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the year, the informant's name, the time before dawn, Ibn Ḥajar's view of the reconciliation and of Ibn al-Tīn, Saʿd's prayer, the prisoners among the houses of al-Aws; reading taken: as the pages have them, in the note
+
+## Ṣulḥ al-Ḥudaybiyah
+- 2026-12-22 · fix · S 5:76 (S5.76.08) — the reconciliation as printed attaches «حتى وقع نقضه على يد قريش» to Ibn Isḥāq's figure and seems to have lost words; reading taken: the two figures are reconciled by reference to the time that passed until Quraysh broke the truce, without saying which figure is which
