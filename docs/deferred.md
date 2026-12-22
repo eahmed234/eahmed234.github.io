@@ -661,3 +661,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Saqīfat Banī Sāʿidah
 - 2026-12-22 · ledger · K4240.04, M1759.01 — ʿAlī had not pledged during the months of Fāṭimah's life, against his early pledge at *Subul* 12:316; reading taken: each as printed, not reconciled
 - 2026-12-22 · ledger · K6830.22 — «قتل الله سعد بن عبادة» may be a statement or an imprecation; reading taken: "Allah killed Saʿd b. ʿUbādah", with a note
+- 2026-12-22 · rewrite · S12.313.17–18 — the print has «بشر بن سعد أبو النعمان بن بشير»; reading taken: Bashīr b. Saʿd, identified as father of al-Nuʿmān b. Bashīr

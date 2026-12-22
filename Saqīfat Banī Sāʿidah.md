@@ -1,6 +1,6 @@
 ---
 title: Saqīfat Banī Sāʿidah
-arabic: سقيفة بني ساعدة وبيعة الصديق
+arabic: سقيفة بني ساعدة
 aliases:
   - The Assembly at the Saqifah
   - The Election of Abu Bakr
@@ -11,102 +11,103 @@ tags:
   - caliphate
   - succession
   - unverified
-date_hijri: Rabīʿ al-Awwal in the year eleven AH (June 632 CE)
-location: "Portico of Banū Sāʿidah and [[al-Masjid al-Nabawī]], [[al-Madīnah al-Munawwarah]]"
-spokesmen_ansar:
-  - "[[Saʿd b. ʿUbādah]]"
-  - "[[al-Ḥubāb b. al-Mundhir]]"
-  - "[[Bashīr b. Saʿd]]"
-  - "[[Usayd b. Ḥuḍayr]]"
-spokesmen_muhajirun:
-  - "[[Abū Bakr al-Ṣiddīq]]"
-  - "[[ʿUmar b. al-Khaṭṭāb]]"
-  - "[[Abū ʿUbaydah b. al-Jarrāḥ]]"
-elected_caliph: "[[Abū Bakr al-Ṣiddīq]] ﵁ — Khalīfat Rasūlillāh"
-primary_source: "*Subul al-Hudā*, 12:311–320"
+date_hijri: Rabīʿ al-Awwal
+location: "The saqīfah of [[Banū Sāʿidah]], Madinah"
+outcome: "Pledge of allegiance to [[Abū Bakr al-Ṣiddīq]], followed by the general pledge at the minbar"
+elected_caliph: "[[Abū Bakr al-Ṣiddīq]]"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3668, 6830, 7219; *Subul al-Hudā*, 12:311–320"
 ---
 
-# Saqīfat Banī Sāʿidah (سقيفة بني ساعدة وبيعة الصديق)
-*The Gathering at the Portico of Banū Sāʿidah, the Settlement of Prophetic Succession, and the Establishment of the Rightly Guided Caliphate*
+# Saqīfat Banī Sāʿidah (سقيفة بني ساعدة)
+*The gathering at which Abū Bakr was first given the pledge of allegiance*
 
-## 1. The Gathering at the Portico of Banū Sāʿidah
-On Monday, 12 Rabīʿ al-Awwal 11 AH, immediately following the demise of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ, a sudden constitutional crisis confronted the nascent Muslim commonwealth (*Subul al-Hudā*, 12:311). Leaders of the [[al-Anṣār|Anṣār]] assembled under the portico (*saqīfah*) of [[Banū Sāʿidah]]—a clan of the [[Banū al-Khazraj|Khazraj]]—to deliberate upon civil leadership and prevent a political vacuum (*Subul al-Hudā*, 12:311).
+The saqīfah of [[Banū Sāʿidah]], a clan of [[al-Anṣār|the Anṣār]], was a place of theirs where they used to take shade; it is also said to have been a bench.[^s12.318] When [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ died, on a Monday in Rabīʿ al-Awwal,[^s12.305] the Anṣār gathered there to [[Saʿd b. ʿUbādah]] ﵁, holding that there should be a commander from them and another from the Muhājirūn. [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵃ went to them, and after an argument Abū Bakr ﵁ was given the pledge.[^bukh3668] The general pledge followed at the minbar the next day.[^bukh7219]
 
-Their senior chieftain, [[Saʿd b. ʿUbādah]] ﵁, who was ill and wrapped in a blanket, addressed the assembly (*Subul al-Hudā*, 12:311). He recalled that the Anṣār had sheltered the Prophet ﷺ, defended Islam with their swords when distant tribes disbelieved, and formed the impenetrable legion of faith until Arabia submitted; therefore, they held the rightful claim to succeed to executive authority over their city (*Subul al-Hudā*, 12:311). The Anṣār initially voiced unanimous assent to his candidacy (*Subul al-Hudā*, 12:311).
+## The gathering
 
-Meanwhile, [[ʿAlī b. Abī Ṭālib]] ﵁, [[al-Zubayr b. al-ʿAwwām]] ﵁, and [[Ṭalḥah b. ʿUbaydillāh]] ﵁ remained secluded in the house of [[Fāṭimah al-Zahrāʾ]] ﵂, occupied with the washing and preparation of the Prophet's body, while the rest of the [[al-Muhājirūn|Muhājirūn]] clustered around [[Abū Bakr al-Ṣiddīq]] ﵁ in [[al-Masjid al-Nabawī]], joined by [[Usayd b. Ḥuḍayr]] ﵁ of [[Banū ʿAbd al-Ashhal]], the foremost leader of the [[Banū al-Aws|Aws]] (*Subul al-Hudā*, 12:311).
+The Anṣār gathered in the saqīfah, while [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] and those with them held apart and the [[al-Muhājirūn|Muhājirūn]] gathered to Abū Bakr.[^bukh6830] ʿAlī, al-Zubayr and [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵃ withdrew to the house of [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, and [[Usayd b. Ḥuḍayr]] ﵁, among [[Banū ʿAbd al-Ashhal]], sided with the Muhājirūn. A man came to Abū Bakr and ʿUmar with the news and urged them to reach the Anṣār before the matter grew grave, while the Prophet ﷺ still lay in his house, its door closed by his family.[^s12.311]
 
-## 2. Arrival of Abū Bakr, ʿUmar, and Abū ʿUbaydah
-Word reached the Muhājirūn of the separate assembly in the Saqīfah. Two veteran Anṣārī Companions who had witnessed the early pledges—[[ʿUwaym b. Sāʿidah]] ﵁ and [[Maʿn b. ʿAdiyy]] al-ʿAjlānī ﵁—met Abū Bakr and [[ʿUmar b. al-Khaṭṭāb]] ﵁ on the road (*Subul al-Hudā*, 12:311–312). They warned them of the gathering and advised them to settle their own affairs first, but ʿUmar insisted: *"By Allāh, we will surely go to them!"* (*Subul al-Hudā*, 12:312).
+ʿUmar proposed to Abū Bakr that they go to their brothers of the Anṣār. On the way two righteous men of the Anṣār met them[^bukh6830] – ʿUwaym b. Sāʿidah and [[Maʿn b. ʿAdī]] ﵄. ʿUwaym was one of those of whom the Prophet ﷺ spoke when asked about the men "who love to purify themselves" ([[Sūrat al-Tawbah|al-Tawbah]] 9:108), and he said of him, "What an excellent man."[^s12.311][^s12.312] Of Maʿn it is said that when people wept for the Prophet ﷺ and wished they had died before him, he said that he would not have wished to die before him, so that he might believe him dead as he had believed him alive; Maʿn was killed at al-Yamāmah. The two told the Muhājirūn what the Anṣār had agreed upon and advised them to stay away and settle their own affair, but ʿUmar swore that they would go.[^s12.312]
 
-Abū Bakr, ʿUmar, and [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵃ hastened to the Saqīfah, arriving just as the Anṣār were on the verge of concluding their nomination (*Subul al-Hudā*, 12:312).
+## The speeches
 
-## 3. Deliberations and Political Principles
-ʿUmar had rehearsed a forceful speech, but Abū Bakr restrained him gently: *"On your ease, O ʿUmar"*, and stepped forward to address the council (*Subul al-Hudā*, 12:312). ʿUmar later testified: *"By Allāh, he did not omit a single point I had planned to utter but that he delivered it in his own spontaneous words, even better than I could have framed it!"* (*Subul al-Hudā*, 12:312).
+In the saqīfah they found a man wrapped up, and were told that he was Saʿd b. ʿUbādah, who had a fever. A speaker of the Anṣār praised Allah and said that the Anṣār were the helpers of Allah and the squadron of Islam, while the Muhājirūn were only a group, a band of whom had come in. ʿUmar understood that the Anṣār meant to cut the Muhājirūn off and shut them out of the matter. He had prepared a speech, but Abū Bakr told him to go gently and spoke himself, and ʿUmar later swore that Abū Bakr had left nothing of what he had prepared without saying its like or better, unrehearsed.[^bukh6830]
 
-### Abū Bakr's Address: Centrality of Quraysh and Honor of the Anṣār
-Abū Bakr affirmed every noble distinction the Anṣār claimed (*Subul al-Hudā*, 12:312):
-> *"Whatever excellence you have mentioned of yourselves, you are truly worthy of it; but the Arabs will never recognize or submit to this authority except for this clan of Quraysh, for they are the central lineage of the Arabs and possess the most venerable ancestral home in Arabia!"*
+Abū Bakr acknowledged that the Anṣār were worthy of all the good they had mentioned of themselves, but said that this authority would be recognised only for the [[Quraysh]], the most central of the Arabs in lineage and abode.[^bukh6830] "We are the commanders and you are the viziers," he told them.[^bukh3668] He also called the Anṣār the brothers of the Muhājirūn in the Book of Allah, their partners in the religion, the dearest of people to them, and those who had given shelter and help.[^s12.312] He reminded Saʿd that the Prophet ﷺ had said in his presence that the Quraysh were the holders of this authority, and Saʿd agreed: "We are the viziers and you are the commanders."[^s12.313]
 
-He established the principle of partnership:
-> «نَحْنُ الْأُمَرَاءُ وَأَنْتُمُ الْوُزَرَاءُ، لَا نَقْضِي أَمْرًا دُونَكُمْ!»
-> *"We are the leaders (al-umarāʾ), and you are the ministers and viziers (al-wuzarāʾ); we shall not conclude any decree without your counsel!"* (*Subul al-Hudā*, 12:312).
+[[al-Ḥubāb b. al-Mundhir]] ﵁ refused: "A commander from us and a commander from you." Abū Bakr answered, «لا، ولكنا الأمراء، وأنتم الوزراء» ("No; rather we are the commanders and you the viziers"), and told them to pledge to ʿUmar or Abū ʿUbaydah.[^bukh3668] One of the Anṣār declared, "I am its much-rubbed post and its propped palm: a commander from us and a commander from you, company of Quraysh."[^bukh6830] The post is one set up for mangy camels to rub against and so be cured, meaning that the speaker was one whose opinion was a remedy in great events.[^s12.319]
 
-### Counter-Proposal of al-Ḥubāb b. al-Mundhir
-[[al-Ḥubāb b. al-Mundhir]] ﵁, veteran of Badr, rose and urged the Anṣār to hold fast to their power (*Subul al-Hudā*, 12:313):
-> «أَنَا جُذَيْلُهَا الْمُحَكَّكُ، وَعُذَيْقُهَا الْمُرَجَّبُ! مِنَّا أَمِيرٌ، وَمِنْكُمْ أَمِيرٌ يَا مَعْشَرَ قُرَيْشٍ!»
-> *"I am their sturdy rubbing-post and their supported palm tree! From us shall be an emir, and from you an emir, O gathering of Quraysh!"*
+Abū Bakr took ʿUmar and Abū ʿUbaydah by the hand and offered either of them. ʿUmar disliked nothing else that he said: he would rather have been brought forward and beheaded, without it bringing him near a sin, than command a people among whom was Abū Bakr.[^bukh6830] ʿUmar and Abū ʿUbaydah said that no one should be above Abū Bakr, the companion of the Cave and the second of the two, whom the Prophet ﷺ had ordered to lead the prayer in his illness. The Anṣār replied that they did not envy the Muhājirūn, but were anxious about the future, and proposed that the leadership alternate between a man of the Anṣār and a man of the Muhājirūn. ʿUmar answered that it was fit only for a man of Quraysh.[^s12.313] A speaker of the Anṣār said that as the Anṣār had been the helpers of the Messenger of Allah ﷺ, who was of the Muhājirūn, they would be the helpers of his successor, who was of the Muhājirūn, and ʿUmar approved his words.[^s12.313b]
 
-ʿUmar countered vehemently that two swords cannot fit within a single scabbard, and that the Arabs would never accept dual leadership (*Subul al-Hudā*, 12:313). As voices rose and discord threatened, Abū Bakr took the hands of ʿUmar and Abū ʿUbaydah, offering (*Subul al-Hudā*, 12:313):
-> *"I am pleased with either of these two men for you: pledge allegiance to whichever of them you wish!"*
+## The pledge
 
-Both men recoiled at the suggestion. ʿUmar cried out (*Subul al-Hudā*, 12:313):
-> «وَاللَّهِ لَأَنْ أُقَدَّمَ فَتُضْرَبَ عُنُقِي، لَا يُقَرِّبُنِي ذَلِكَ إِلَى إِثْمٍ، أَحَبُّ إِلَيَّ مِنْ أَنْ أَتَأَمَّرَ عَلَى قَوْمٍ فِيهِمْ أَبُو بَكْرٍ!»
-> *"By Allāh, that I should be brought forward and have my neck struck off—provided it does not bring me near to sin—is far dearer to me than to assume command over a people among whom is Abū Bakr!"*
+The clamour grew and voices rose until ʿUmar feared a split, and he said, "Stretch out your hand, Abū Bakr." Abū Bakr did so; ʿUmar pledged to him, the Muhājirūn pledged, and then the Anṣār.[^bukh6830] In another report ʿUmar said to Abū Bakr, "Rather we pledge to you; you are our master, the best of us and the dearest of us to the Messenger of Allah ﷺ," and took his hand.[^bukh3668] It is also reported that the talk grew until fighting was close to breaking out and some threatened others, after which the Muslims reached agreement.[^s12.313c]
 
-Abū ʿUbaydah echoed the same sentiment: *"How could anyone step ahead of the Companion of the Cave and the second of the two?!"* (*Subul al-Hudā*, 12:313, 317).
+In the press around Saʿd someone said, "You have killed Saʿd b. ʿUbādah," and ʿUmar answered «قتله الله» ("Allah killed him"), words that can also be read as an imprecation.[^bukh3668] According to another report Saʿd was lying feverish as the people crowded upon Abū Bakr, a man of the Anṣār warned them not to trample him, and ʿUmar said in anger, "May Allah kill Saʿd; he is a man of discord."[^s12.314]
 
-## 4. The Pledge of Allegiance (*Bayʿat al-Saqīfah*)
-Seeing the deadlock, [[Bashīr b. Saʿd]] al-Khazrajī ﵁—a cousin of Saʿd b. ʿUbādah and a distinguished Badri—rose and addressed the Anṣār (*Subul al-Hudā*, 12:313):
-> *"O gathering of the Anṣār! Though we possessed precedence in waging jihād and supporting the faith, we intended nothing thereby except the pleasure of our Lord and obedience to our Prophet. It is not becoming that we seek worldly dominance through it. Muḥammad was from Quraysh, and his people are more entitled to his legacy! Fear Allāh, and do not dispute with them in this matter!"*
+[[Khālid b. al-Walīd]] ﵁, the orator of Quraysh, spoke after Abū Bakr, saying that they awaited no prophet after the Prophet ﷺ and no revelation after revelation, and that there was no dispute about the holder of this authority. Ḥazn b. Abī Wahb, whom the Prophet ﷺ had named Sahl, also rose and recited verses.[^s12.314b]
 
-Hearing this, Abū Bakr said: *"This is ʿUmar and this is Abū ʿUbaydah, pledge allegiance to whichever you wish!"* But they replied: *"Nay, we pledge allegiance to you! You are our master, the best of us, and the most beloved of us to the Messenger of Allāh ﷺ!"* (*Subul al-Hudā*, 12:313).
+## The general pledge
 
-ʿUmar stepped forward to take Abū Bakr's hand, but [[Bashīr b. Saʿd]] preceded him, placing his hand in Abū Bakr's hand as the first man to give the pledge of allegiance (*Subul al-Hudā*, 12:313). ʿUmar and Abū ʿUbaydah followed immediately (*Subul al-Hudā*, 12:313).
+On the day after the Prophet ﷺ died, ʿUmar urged Abū Bakr to go up the minbar until he did so.[^bukh7219] ʿUmar spoke first, while Abū Bakr was silent. He had hoped, he said, that the Messenger of Allah ﷺ would outlive them all; though Muḥammad ﷺ had died, Allah had left among them a light by which He had guided him. Abū Bakr was the Companion of the Messenger of Allah ﷺ, the second of the two, and the most entitled of the Muslims to their affairs. A group had already pledged to him in the saqīfah, and now the people at large pledged to him.[^bukh7219] In this speech ʿUmar also said that what he had told them the day before was neither something he had found in the Book of Allah nor a covenant from the Messenger of Allah ﷺ.[^s12.315] Another report has Abū Bakr, once the pledge was over, return to the mosque and sit on the minbar, where the people pledged to him until evening and were kept from the burial of the Prophet ﷺ.[^s12.314c]
 
-Upon witnessing Bashīr's initiative, [[Usayd b. Ḥuḍayr]] ﵁ turned to his fellow Aws chiefs and declared (*Subul al-Hudā*, 12:313):
-> *"By Allāh, if the Khazraj lead you in this authority once, they will always retain superiority over you! Rise and give the pledge of allegiance to Abū Bakr!"*
+Abū Bakr then addressed them. He said that he had been put in charge of them though he was not the best of them, that his pledge had been a sudden affair because he feared discord, and that he had never been eager for command or asked Allah for it.[^s12.315b]
 
-The Aws surged forward in unison to pledge allegiance, followed by the rest of the Anṣār, crowding around Abū Bakr until the pact was sealed (*Subul al-Hudā*, 12:313–314).
+«فإن أحسنت فأعينوني، وإن أسأت فقوموني، الصدق أمانة، والكذب خيانة» ("If I do well, help me; and if I do wrong, set me straight. Truthfulness is a trust and lying is treachery"). He said that the weak among them was strong with him until he had removed his grievance, and the strong weak until he had taken what was due from him; that a people who abandoned jihād were struck with humiliation; and that they should obey him as long as he obeyed Allah and His Messenger, but that if he disobeyed Allah they owed him no obedience. Then he told them to rise to their prayer.[^s12.316]
 
-## 5. The General Pledge (*al-Bayʿah al-ʿĀmmah*) and Inaugural Address
-On Tuesday morning, the day following the Saqīfah assembly (*wa-kāna al-ghad*), the congregation assembled in [[al-Masjid al-Nabawī]] for the universal public allegiance (*al-Bayʿah al-ʿĀmmah*) (*Subul al-Hudā*, 12:315).
+He later rose several times to release the people from their pledge, and they refused, saying that the Messenger of Allah ﷺ had put him forward.[^s12.317] Once the matter of the pledge was finished and the people were at ease, Abū Bakr turned first to sending out [[Usāmah b. Zayd|Usāmah]]'s [[Sariyyat Usāmah b. Zayd|expedition]].[^s12.317] Men of the Muhājirūn and the Anṣār asked him to hold it back, fearing that the Arabs would turn against them on hearing of the Prophet's ﷺ death, but he refused to hold back an expedition that the Messenger of Allah ﷺ had sent.[^s12.318]
 
-ʿUmar b. al-Khaṭṭāb addressed the Muslims first, praising Abū Bakr's unmatched virtues as the Companion of the Cave, the one whom the Prophet ﷺ placed forward to lead their daily prayers, and urged them to pledge allegiance (*Subul al-Hudā*, 12:315). The entire body of the Muhājirūn and Anṣār came forward, clasping Abū Bakr's hand (*Subul al-Hudā*, 12:315).
+## ʿAlī and al-Zubayr
 
-### The Caliph's Inaugural Address (*Khuṭbat al-Khilāfah*)
-Abū Bakr ascended the minbar of the Prophet ﷺ, praised Allāh, and delivered the constitutional manifesto that came to define Islamic governance (*Subul al-Hudā*, 12:316):
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ reported that Fāṭimah ﵂ asked Abū Bakr for her inheritance and was angry at his refusal, and did not speak to him until she died, six months after the Prophet ﷺ. ʿAlī ﵁ did not give the pledge during those months. After her death he sought reconciliation and asked Abū Bakr to come to him alone. He told him that they knew his merit and did not envy him, but that the matter had been settled without them, although they held that they had a share in it through their kinship with the Messenger of Allah ﷺ. Abū Bakr wept and said that the kin of the Messenger of Allah ﷺ were dearer to him than his own. After the noon prayer Abū Bakr explained ʿAlī's holding back from the minbar, and the Muslims were glad when ʿAlī gave the pledge.[^bukh4240][^musl1759]
 
-> «أَيُّهَا النَّاسُ، فَإِنِّي قَدْ وُلِّيتُ عَلَيْكُمْ وَلَسْتُ بِخَيْرِكُمْ، فَإِنْ أَحْسَنْتُ فَأَعِينُونِي، وَإِنْ أَسَأْتُ فَقَوِّمُونِي! الصِّدْقُ أَمَانَةٌ، وَالْكَذِبُ خِيَانَةٌ!»
-> *"O people! I have indeed been appointed over you, though I am not the best among you. If I act rightly, assist me; and if I deviate, straighten me out! Truthfulness is a sacred trust, and falsehood is betrayal!"*
+In a report graded as having a sound chain, Abū Bakr, on ascending the minbar, did not see al-Zubayr or ʿAlī among the people and had them brought. He asked each whether he wished to split the ranks of the Muslims; each answered, "No reproach, O successor of the Messenger of Allah," and pledged to him.[^s12.316b]
 
-> «وَالضَّعِيفُ فِيكُمْ قَوِيٌّ عِنْدِي حَتَّى أُرِيحَ عَلَيْهِ حَقَّهُ إِنْ شَاءَ اللَّهُ، وَالْقَوِيُّ فِيكُمْ ضَعِيفٌ عِنْدِي حَتَّى آخُذَ الْحَقَّ مِنْهُ إِنْ شَاءَ اللَّهُ!»
-> *"The weak among you is strong in my sight until I secure his right for him, if Allāh wills; and the strong among you is weak in my sight until I extract the right from him, if Allāh wills!"*
+Another report, with a chain graded good, says that some of the Muhājirūn, among them ʿAlī and al-Zubayr, were angry about the pledge and went into Fāṭimah's house with weapons. ʿUmar came to them with a band of Muhājirūn and Anṣār, among them Usayd b. Ḥuḍayr and [[Thābit b. Qays|Thābit b. Qays b. Shammās]], and one of them broke al-Zubayr's sword against a stone. After Abū Bakr had excused himself to the people, ʿAlī and al-Zubayr said that they had been angry only because they were left out of the consultation, and that they held him the most deserving of it after the Prophet ﷺ.[^s12.317]
 
-> «لَا يَدَعُ قَوْمٌ الْجِهَادَ فِي سَبِيلِ اللَّهِ إِلَّا ضَرَبَهُمُ اللَّهُ بِالذُّلِّ، وَلَا تَشِيعُ الْفَاحِشَةُ فِي قَوْمٍ إِلَّا عَمَّهُمُ اللَّهُ بِالْبَلَاءِ!»
-> *"No people abandon striving in the path of Allāh except that Allāh afflicts them with humiliation; and never does immorality spread among a people except that Allāh encompasses them with tribulation!"*
+## ʿUmar's account of the pledge
 
-> «أَطِيعُونِي مَا أَطَعْتُ اللَّهَ وَرَسُولَهُ، فَإِذَا عَصَيْتُ اللَّهَ وَرَسُولَهُ فَلَا طَاعَةَ لِي عَلَيْكُمْ! قُومُوا إِلَى صَلَاتِكُمْ يَرْحَمْكُمُ اللَّهُ!»
-> *"Obey me so long as I obey Allāh and His Messenger; but if I disobey Allāh and His Messenger, you owe me no obedience whatsoever! Stand for your prayer, may Allāh have mercy upon you!"* (*Subul al-Hudā*, 12:316).
+In the last [[Ḥajjat al-Wadāʿ|ḥajj]] that ʿUmar ﵁ made, a man was reported as saying that if ʿUmar died he would pledge to so-and-so, for the pledge to Abū Bakr had been only a sudden affair (*faltah*) that had gone through. ʿUmar answered from the minbar in [[al-Madīnah al-Munawwarah|Madinah]] on a Friday at the end of Dhū al-Ḥijjah. It had indeed been so, he said, but Allah had guarded against its evil, and there was none among them to whom necks were stretched as to Abū Bakr. If a man pledged to another without consulting the Muslims, neither of the two was to be given the pledge, for fear that both be killed. At the saqīfah they had feared that if they left without a pledge the Anṣār would pledge to a man of their own, and they would then have either to follow what they did not approve or to oppose it and cause corruption.[^bukh6830] According to a report transmitted by al-Balādhurī, the man who spoke of pledging was al-Zubayr, and the man he meant was ʿAlī.[^s12.311b]
 
-## 6. Allegiance of the Senior Companions
-Following the public assembly, Abū Bakr looked out across the Mosque and noted the absence of [[al-Zubayr b. al-ʿAwwām]] ﵁ and [[ʿAlī b. Abī Ṭālib]] ﵁ (*Subul al-Hudā*, 12:316). When summoned, al-Zubayr came forward and pledged allegiance, saying: *«لَا تَثْرِيبَ يَا خَلِيفَةَ رَسُولِ اللَّهِ!»* (*"No blame upon you, O Successor of the Messenger of Allāh!"*). Then ʿAlī ﵁ approached, took Abū Bakr's hand, and similarly pledged allegiance (*Subul al-Hudā*, 12:316).
+A *faltah* is a thing done without being firmly settled: the pledge had not been considered by the agreement of the Companions, but ʿUmar hastened it for fear of division. It is also said that the word may mean a snatching, since there was much quarrelling over the leadership that day, and such a pledge was likely to stir up discord, from whose evil Allah protected them.[^s12.318]
 
-ʿAlī ﵁ later proclaimed (*Subul al-Hudā*, 12:316):
-> «إِنَّ رَسُولَ اللَّهِ ﷺ لَمْ يَمُتْ فَجْأَةً، كَانَ بِلَالٌ يَأْتِيهِ فَيُؤْذِنُهُ بِالصَّلَاةِ فَيَأْمُرُ أَبَا بَكْرٍ أَنْ يُصَلِّيَ بِالنَّاسِ وَهُوَ يَرَى مَكَانِي... فَلَمَّا قَبَضَ اللَّهُ نَبِيَّهُ نَظَرْنَا فِي أَمْرِنَا فَوَجَدْنَا النَّبِيَّ ﷺ قَدْ قَدَّمَ أَبَا بَكْرٍ فِي الصَّلَاةِ، فَرَضِينَا لِدُنْيَانَا مَنْ رَضِيَهُ رَسُولُ اللَّهِ ﷺ لِدِينِنَا، فَقَدَّمْنَا أَبَا بَكْرٍ، وَمَنْ ذَا كَانَ يُؤَخِّرُهُ عَنْ مَقَامٍ أَقَامَهُ رَسُولُ اللَّهِ ﷺ فِيهِ؟!»
-> *"The Messenger of Allāh ﷺ did not die suddenly; Bilāl would come to him to announce the prayer, and he would command Abū Bakr to lead the people in prayer while seeing my presence... When Allāh took His Prophet, we looked into our affairs and found that the Prophet ﷺ had advanced Abū Bakr in prayer. So we were well pleased for our worldly governance with the one whom the Messenger of Allāh ﷺ was pleased with for our religion! We advanced Abū Bakr—and who could hold back a man whom the Messenger of Allāh ﷺ put forward?!"* (*Subul al-Hudā*, 12:316).
+## Disputes
 
----
+**Who pledged first.** In the Ṣaḥīḥ, ʿUmar pledged when he asked Abū Bakr to stretch out his hand.[^bukh6830] In another account Usayd b. Ḥuḍayr and Bashīr b. Saʿd, the father of al-Nuʿmān b. Bashīr, raced to pledge, ʿUmar got there before them, and the two then pledged together. [[Ibn Isḥāq]], in some reports, and [[Ibn Saʿd]] say that [[Bashīr b. Saʿd|Bashīr]] ﵁ preceded ʿUmar.[^s12.313d]
+
+**Whether the Prophet ﷺ named a successor.** He appointed no one in particular.[^s12.309] ʿUmar said that if he appointed a successor, one better than he, Abū Bakr, had done so, and if he did not, one better than he, the Messenger of Allah ﷺ, had not.[^s12.309] ʿAlī is reported to have said that the Prophet ﷺ made no covenant with them about the command, and ʿĀʾishah denied that he had made a bequest to ʿAlī.[^s12.309] In another report ʿAlī said that the Prophet ﷺ had ordered Abū Bakr to lead the prayer while he saw ʿAlī's place, and so they were content for their worldly life with the one with whom the Prophet ﷺ had been content for their religion.[^s12.316c] Al-Ḥasan held that he had appointed Abū Bakr his successor when he ordered him to lead the prayer.[^s12.317b]
+
+**The date.** There is no disagreement, according to [[al-Suhaylī]], [[Ibn Kathīr]] and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], that the Prophet ﷺ died on a Monday in Rabīʿ al-Awwal; the day of the month is disputed (see [[Wafāt al-Nabī]]).[^s12.305]
 
 ## References
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993, vol. 12, pp. 311–320.
+
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 12.
+
+[^bukh3668]: *Ṣaḥīḥ al-Bukhārī*, no. 3668.
+[^bukh4240]: *Ṣaḥīḥ al-Bukhārī*, nos. 4240–4241.
+[^bukh6830]: *Ṣaḥīḥ al-Bukhārī*, no. 6830.
+[^bukh7219]: *Ṣaḥīḥ al-Bukhārī*, no. 7219.
+[^musl1759]: *Ṣaḥīḥ Muslim*, no. 1759.
+[^s12.305]: *Subul al-Hudā*, 12:305.
+[^s12.309]: *Subul al-Hudā*, 12:309, from al-Bukhārī and al-Bayhaqī.
+[^s12.311]: *Subul al-Hudā*, 12:311, from Ibn Isḥāq and others.
+[^s12.311b]: *Subul al-Hudā*, 12:311.
+[^s12.312]: *Subul al-Hudā*, 12:312.
+[^s12.313]: *Subul al-Hudā*, 12:313, from Imām Aḥmad and others.
+[^s12.313b]: *Subul al-Hudā*, 12:313, from al-Bayhaqī.
+[^s12.313c]: *Subul al-Hudā*, 12:313, from Mūsā b. ʿUqbah.
+[^s12.313d]: *Subul al-Hudā*, 12:313.
+[^s12.314]: *Subul al-Hudā*, 12:313–314.
+[^s12.314b]: *Subul al-Hudā*, 12:314, from Wathīmah b. Mūsā.
+[^s12.314c]: *Subul al-Hudā*, 12:314.
+[^s12.315]: *Subul al-Hudā*, 12:315, from Ibn Isḥāq and al-Bukhārī.
+[^s12.315b]: *Subul al-Hudā*, 12:315.
+[^s12.316]: *Subul al-Hudā*, 12:316.
+[^s12.316b]: *Subul al-Hudā*, 12:316, from al-Balādhurī and al-Bayhaqī.
+[^s12.316c]: *Subul al-Hudā*, 12:316, from al-Balādhurī.
+[^s12.317]: *Subul al-Hudā*, 12:317, from Mūsā b. ʿUqbah, al-Balādhurī and others.
+[^s12.317b]: *Subul al-Hudā*, 12:317, from al-Balādhurī, with a good chain.
+[^s12.318]: *Subul al-Hudā*, 12:318.
+[^s12.319]: *Subul al-Hudā*, 12:319.
