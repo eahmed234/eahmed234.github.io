@@ -737,3 +737,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Uḥud
 - 2026-12-22 · fix · S 4:190 — the second wing-commander is printed «المنذر بن عمر الغنوي», possibly a misprint, and no ruling covers it; reading taken: as printed, "al-Mundhir b. ʿUmar al-Ghanawī"
 - 2026-12-22 · fix · S 4:183–226 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the dream of the sword, the time of arming, al-Barāʾ's presence, Kaʿb's wounds, the place of Ubayy b. Khalaf's death, Anas b. al-Naḍr's recognition, ʿUmar's reply, the vow of mutilation and the two datings of al-Naḥl, the one dead man returned; reading taken: as the pages have them, in the note
+- 2026-12-22 · fix · S 4:215–216 — ledger has no entry for the two phrases of Anas b. al-Naḍr corrected after the second blind audit: «على ما مات عليه» and «من دون أحد»; reading taken: "die for what he died for", "from this side of Uḥud"
