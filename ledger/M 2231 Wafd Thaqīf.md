@@ -20,4 +20,4 @@
 
 ### M2203.01 · matn · plain
 > &quot;ذَاكَ شَيْطَانٌ يُقَالُ لَهُ خَنْزَبٌ. فَإِذَا أَحْسَسْتَهُ فَتَعَوَّذْ بِاللَّهِ مِنْهُ. واتفل على يسارك ثلاثا&quot;
-(ʿUthmān complained that Satan came between him and his prayer and recitation. He said:) "That is a devil called Khanzab. When you sense him, seek refuge in Allah from him and spit dryly to your left three times."
+(ʿUthmān complained that Satan came between him and his prayer and recitation. He said:) "That is a devil called Khanzab. When you sense him, seek refuge in Allah from him and spit to your left three times."
