@@ -557,3 +557,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S1.141.02 — «ثم مدت منهما الأرض» looks like a slip for «منه»; reading taken: "from it"
 - 2026-12-22 · ledger · S1.155.04, S1.157.01 — the dimensions of Ibrāhīm's building differ between Abū Jahm's report (breadth 30 cubits) and Ibn Isḥāq's (32), not reconciled on these pages; reading taken: each given as its own report
 - 2026-12-22 · ledger · S1.159.09 — «فدفن بالحجون مما يلي باب الكعبة» is unclear as to Hājar's and Ismāʿīl's burial place; reading taken: as printed
+- 2026-12-22 · ledger · S1.166.07, S1.167.13 — the height Ibn al-Zubayr added to the Kaʿbah is ten cubits on 1:166 and nine (total twenty-seven) on 1:167; reading taken: each entry as printed
+- 2026-12-22 · ledger · S1.170.01 — «المراد به هنا الكعبة بلا خوف», probably «بلا خلاف»; reading taken: the phrase is not rendered
+- 2026-12-22 · ledger · S1.180.01 — «رضي الله تعالى عنها» printed after Jābir b. ʿAbdillāh; reading taken: Jābir, a man
