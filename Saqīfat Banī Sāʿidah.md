@@ -72,7 +72,7 @@ A *faltah* is a thing done without being firmly settled: the pledge had not been
 
 ## Disputes
 
-**Who pledged first.** In the Ṣaḥīḥ, ʿUmar pledged when he asked Abū Bakr to stretch out his hand.[^bukh6830] In another account Usayd b. Ḥuḍayr and Bashīr b. Saʿd, the father of al-Nuʿmān b. Bashīr, raced to pledge, ʿUmar got there before them, and the two then pledged together. [[Ibn Isḥāq]], in some reports, and [[Ibn Saʿd]] say that [[Bashīr b. Saʿd|Bashīr]] ﵁ preceded ʿUmar.[^s12.313d]
+**Who pledged first.** In the Ṣaḥīḥ, ʿUmar pledged when he asked Abū Bakr to stretch out his hand.[^bukh6830] In another account Usayd b. Ḥuḍayr and Bashīr b. Saʿd raced to pledge, ʿUmar got there before them, and the two then pledged together. [[Ibn Isḥāq]], in some reports, and [[Ibn Saʿd]] say that [[Bashīr b. Saʿd|Bashīr]] ﵁ preceded ʿUmar.[^s12.313d] Bashīr was the father of al-Nuʿmān.[^i1.442]
 
 **Whether the Prophet ﷺ named a successor.** Al-Ṣāliḥī holds that he appointed no one in particular as successor and made no bequest to anyone in particular.[^s12.309] ʿUmar said that if he appointed a successor, one better than he, Abū Bakr, had done so, and if he did not, one better than he, the Messenger of Allah ﷺ, had not.[^s12.309] ʿAlī is reported to have said that the Prophet ﷺ made no covenant with them about the command, and ʿĀʾishah denied that he had made a bequest to ʿAlī.[^s12.309] In other reports ʿAlī said that the Prophet ﷺ had ordered Abū Bakr to lead the prayer while he saw ʿAlī's place, and that after his death, finding that he had put Abū Bakr forward in the prayer, they were content for their worldly life with the one with whom he had been content for their religion.[^s12.316c] Al-Ḥasan held that he had appointed Abū Bakr his successor when he ordered him to lead the prayer.[^s12.317b]
 
@@ -83,13 +83,14 @@ A *faltah* is a thing done without being firmly settled: the pledge had not been
 - *Ṣaḥīḥ al-Bukhārī*.
 - *Ṣaḥīḥ Muslim*.
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 12.
-- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 3.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vols. 1, 3.
 
 [^bukh3668]: *Ṣaḥīḥ al-Bukhārī*, no. 3668.
 [^bukh4240]: *Ṣaḥīḥ al-Bukhārī*, nos. 4240–4241.
 [^bukh6830]: *Ṣaḥīḥ al-Bukhārī*, no. 6830.
 [^bukh7219]: *Ṣaḥīḥ al-Bukhārī*, no. 7219.
 [^musl1759]: *Ṣaḥīḥ Muslim*, no. 1759.
+[^i1.442]: *al-Iṣābah*, no. 694 (1:442).
 [^i3.56]: *al-Iṣābah*, no. 3180 (3:56).
 [^s12.305]: *Subul al-Hudā*, 12:305.
 [^s12.309]: *Subul al-Hudā*, 12:309, from al-Bukhārī and al-Bayhaqī.
