@@ -465,3 +465,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · verify · S 11:202 tanbīh — «فيحتمل أن يكون هذا بعد ذاك» does not say which meal is "this"; reading taken: one of the two meals may have come after the other
 - 2026-12-22 · fix · S 4:367 — ledger has no entry for the two other accounts of where the other wives were at the Trench (al-Nasr; Fāriʿ); reading taken: both given in the note with "it is also said"
 - 2026-12-22 · fix · B 10:107 — ledger has no entry for the three views on the year of the marriage and «وهو الأشهر» after year 4; reading taken: the note says year 4 is the best-known view
+
+## Umm Salamah
+- 2026-12-22 · ledger · I8.405.05 — «حتى أمسى سبعا أو قريبها» gives no unit and may be a misprint (perhaps «سنة»); reading taken: no duration stated
+- 2026-12-22 · ledger · I8.405.10 — «حتى قدم بين المدينة», likely «قدم بي»; reading taken: "until he came to Madinah"
+- 2026-12-22 · ledger · I8.406.07 — «حتى جاء عمار بن ياسر فأصلحها» is likely a misprint; reading taken: the verb is left in Arabic in the ledger, the taking of the child rests on I8.406.08
