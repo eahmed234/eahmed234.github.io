@@ -485,3 +485,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · M2882.01 — the visit is dated «في أيام ابن الزبير», while *al-Iṣābah* 8:407 puts it in the caliphate of Yazīd; reading taken: as printed, with the editor's note's reconciliation as taḥqīq (M2882.02)
 - 2026-12-22 · verify · S11.189.10 — «قال عمر» in the line on her lack of jealousy does not say which ʿUmar (her son by the context); reading taken: "it is also reported", no speaker named
 - 2026-12-22 · verify · S4.365.01 — «يعاطيهم اللبن» is unvowelled (*labin*, bricks, or *laban*, milk); reading taken: bricks
+
+## Juwayriyah bint al-Ḥārith
+- 2026-12-22 · ledger · I8.73.09 — the print has «جريرية» where the same sentence ends «جويرية»; reading taken: the report is about her, the print kept in the snippet
+- 2026-12-22 · ledger · I8.74.01 — «ووقع لنا بعلو» names no report; reading taken: al-Tirmidhī's report just before it
+- 2026-12-22 · ledger · I8.74.09 — «دخلت علي رسول الله» can be her entering upon him or his coming in to her; reading taken: only the question «هل من طعام؟» is given, neither said
