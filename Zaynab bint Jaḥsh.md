@@ -71,7 +71,7 @@ The Prophet's wives once sent Zaynab to him to ask for equal treatment with "the
 
 During the affair of the slander against ʿĀʾishah, the Prophet ﷺ asked Zaynab what she knew or had seen. She answered, "Messenger of God, I guard my hearing and my sight; by God, I know nothing but good." ʿĀʾishah said that God had protected her through her scruple, although she was her rival; her sister Ḥamnah, however, contended on Zaynab's behalf and perished with those who perished.[^bukh4141]
 
-At [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ had ʿĀʾishah, Umm Salamah and Zaynab stay with him by turns, a few days each, while his other wives were in the stronghold of the Banū Ḥārithah.[^s4.367] A wife called simply Zaynab was with him together with Umm Salamah throughout the siege of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]]; he pitched a tent for each and prayed between the two.[^s5.383]
+At [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ had ʿĀʾishah, Umm Salamah and Zaynab stay with him by turns, a few days each, while his other wives were in the stronghold of the Banū Ḥārithah; it is also said that they were in al-Nasr, a stronghold of the Banū Zurayq, and that some of them were in Fāriʿ.[^s4.367] A wife called simply Zaynab was with him together with Umm Salamah throughout the siege of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]]; he pitched a tent for each and prayed between the two.[^s5.383]
 
 It is said that Zaynab once sent back the share of a slaughtered animal that ʿĀʾishah had sent her. The Prophet ﷺ told ʿĀʾishah to give her more, and she increased it three times; he then declared that he would not go in to his wives for a month.[^s12.72] On a pilgrimage, the camel of [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ knelt down, and the Prophet ﷺ asked Zaynab, who had mounts to spare, to lend her one. She replied, "Am I to lend to your Jewess?" Angered, he shunned her until Rabīʿ al-Awwal, when he went in to her. She then gave him a slave girl whom she had kept hidden from him, and he was reconciled with her.[^s11.215] That Rabīʿ al-Awwal was the month in which he died.[^s11.219]
 
@@ -93,11 +93,11 @@ When ʿUmar sent Zaynab her stipend, she said that others of her sisters were be
 
 Zaynab died in the caliphate of ʿUmar,[^s11.204] in the year 20 AH.[^i8.154] She was the first of the Prophet's ﷺ wives to die after him.[^i8.154] As death approached she said that she had prepared her own shroud and that ʿUmar would send another, and asked that one of the two be given away.[^i8.154] ʿUmar sent five cloths, in which she was shrouded, and her sister Ḥamnah gave away the shroud Zaynab had prepared. ʿĀʾishah said, "She has gone, praiseworthy and devoted in worship, the refuge of orphans and widows."[^i8.155]
 
-ʿUmar led the funeral prayer over her with four *takbīrs*. He would have liked to lay her in her grave himself, and asked the Prophet's wives who should do so; they answered that it should be one who used to see her in her lifetime.[^s11.204] She was buried in [[Jannat al-Baqīʿ|al-Baqīʿ]], and is said to have been the first for whom a covered bier was made.[^b10.108]
+ʿUmar led the funeral prayer over her with four *takbīrs*. He would have liked to lay her in her grave himself, and asked the Prophet's wives who should do so; they answered that it should be one who used to see her in her lifetime.[^s11.204] She was buried in [[Jannat al-Baqīʿ|al-Baqīʿ]], and is said to have been the first for whom a bier (*naʿsh*) was made.[^b10.108]
 
 ## Disputed points
 
-**Year of the marriage.** It is placed in year 3 AH, and also said to have been in year 5;[^i8.153] Maʿmar b. al-Muthannā's report gives year 3, with years 4 and 5 also mentioned.[^s11.201] Another account puts it in year 4, or, it is said, year 5.[^s12.63]
+**Year of the marriage.** It is placed in year 3 AH, and also said to have been in year 5;[^i8.153] Maʿmar b. al-Muthannā's report gives year 3, with years 4 and 5 also mentioned.[^s11.201] Another account puts it in year 4, or, it is said, year 5.[^s12.63] Of years 3, 4 and 5, year 4 is the best-known view.[^b10.107]
 
 **The wedding guests.** Against the figure of about three hundred,[^musl1428] another report from Anas puts those who ate the *ḥays* at seventy-one, with doubt whether it was seventy-two. A report graded sound says that he filled the Muslims with bread and meat, and it is suggested as possible that one of these two meals came after the other.[^s11.202]
 

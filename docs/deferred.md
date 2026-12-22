@@ -463,3 +463,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · I8.153.02 — al-Iṣābah prints her mother as «أمية», Subul 11:201 as «أميمة»; reading taken: Umaymah, the other print noted in the footnote
 - 2026-12-22 · verify · I4.31.02 — the alliance with ʿAbd Shams is said of the entry's subject, ʿAbdullāh, not of Jaḥsh; reading taken: Jaḥsh's lineage given, no alliance stated
 - 2026-12-22 · verify · S 11:202 tanbīh — «فيحتمل أن يكون هذا بعد ذاك» does not say which meal is "this"; reading taken: one of the two meals may have come after the other
+- 2026-12-22 · fix · S 4:367 — ledger has no entry for the two other accounts of where the other wives were at the Trench (al-Nasr; Fāriʿ); reading taken: both given in the note with "it is also said"
+- 2026-12-22 · fix · B 10:107 — ledger has no entry for the three views on the year of the marriage and «وهو الأشهر» after year 4; reading taken: the note says year 4 is the best-known view
