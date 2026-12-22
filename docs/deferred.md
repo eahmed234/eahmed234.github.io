@@ -457,3 +457,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.203.03 — «تدبغ وتجزر», perhaps «وتخرز»; reading taken: as printed, "tanned and cut up"
 - 2026-12-22 · ledger · S11.203.05 — whose wording «وكان لرسول الله … تسع نسوة» is (ʿĀʾishah, Maymūnah or Abū Barzah); reading taken: apparently Abū Barzah's, the good chain being his
 - 2026-12-22 · ledger · S11.203.12 — whether ʿĀʾishah's words after «إنها أواهة» belong to Maymūnah's report; reading taken: not stated
+- 2026-12-22 · ledger · K1420.02 — al-Bukhārī 1420 names Sawdah longest in hand and apparently first to join him, Muslim 2452 names Zaynab (the editor's note rejects the Sawdah reading); reading taken: Muslim's wording leads, al-Bukhārī's Sawdah recorded as printed
