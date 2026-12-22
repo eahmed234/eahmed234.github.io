@@ -1,6 +1,6 @@
 ---
 title: Wafd Najrān
-arabic: وفد نجران (مباهلة نصارى نجران ومصالحتهم)
+arabic: وفد نجران
 aliases:
   - Delegation of Najran
   - Christians of Najran
@@ -14,114 +14,101 @@ tags:
   - christians
   - mubahalah
   - ahl-al-bayt
-  - 10-ah
   - unverified
-date_hijri: Year ten AH (631/632 CE)
-location: "Medina (al-Masjid al-Nabawī)"
-commanders_muslim:
-  - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
-  - "[[ʿAlī b. Abī Ṭālib]] ﵁"
-  - "[[Fāṭimah al-Zahrāʾ]] ﵂"
-  - "[[al-Ḥasan b. ʿAlī]] ﵁"
-  - "[[al-Ḥusayn b. ʿAlī]] ﵁"
-  - "[[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ (Appointed as the Amīn and Judge over Najrān)"
+location: "Madinah, in the Prophet's ﷺ mosque"
 commanders_enemy:
-  - "al-ʿĀqib (ʿAbd al-Masīḥ b. Shuraḥbīl, political leader)"
-  - "al-Sayyid (al-Ayham, administrative director)"
-  - "Abū Ḥārithah b. ʿAlqamah (Paramount Bishop of Najrān)"
-forces_muslim: The Prophet ﷺ and his purified household (*Ahl al-Bayt*) for the Mubāhalah (*Subul al-Hudā*, 6:416)
-forces_enemy: 60 mounted Christian dignitaries and clerics of Najrān (*Subul al-Hudā*, 6:415)
-casualties_muslim: None
-casualties_enemy: None
-outcome: The Christian leaders declined the challenge of mutual imprecation (*al-Mubāhalah*); execution of the Peace Treaty of Najrān; dispatch of Abū ʿUbaydah b. al-Jarrāḥ as the Trustworthy of the Ummah (*Amīn hādhihi al-Ummah*)
-primary_source: "*Subul al-Hudā*, 6:415–422; *al-Iṣābah*, 3:475–478"
+  - al-ʿĀqib (ʿAbd al-Masīḥ)
+  - al-Sayyid (al-Ayham)
+  - Abū Ḥārithah b. ʿAlqamah, their bishop
+outcome: The Christians declined the mutual imprecation and made peace on terms of tribute; Abū ʿUbaydah b. al-Jarrāḥ was sent with them
+quranic_references:
+  - Āl ʿImrān 59–63
+  - Āl ʿImrān 65–68
+  - Āl ʿImrān 79–81
+  - al-Māʾidah 17
+primary_source: "*Subul al-Hudā*, 6:415–422"
 ---
 
-# Wafd Najrān (وفد نجران — مباهلة نصارى نجران ومصالحتهم)
-*The Delegation of the Christians of Najrān — The Theological Disputation, the Invocation of Mubāhalah with the Ahl al-Bayt, and the Treaty of Protection*
+# Wafd Najrān (وفد نجران)
 
-> [!NOTE] Scholarly Provenance & Primary Source
-> This master entry is derived strictly from *Subul al-Hudā*, Volume 6, *al-Bāb al-Ḥādī wal-Tisʿūn fī Wufūd ʿUlamāʾ Najrān ilayhi ﷺ... wa-imtinaʿ man imtanaʿ ʿan mulāʿanatihi* (pp. 415–422), synthesizing canonical narrations from Imām Muslim, Imām al-Bukhārī, Imām Aḥmad, and the historical records of [[Ibn Isḥāq]] and [[Ibn Saʿd]], cross-referenced with *al-Iṣābah*, 3:475–478 (entry for Abū ʿUbaydah, no. 4418).
+*The delegation of the Christians of Najrān, who declined mutual imprecation and made peace*
 
----
+The delegation of Najrān was a company of Christians who came to [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in [[al-Madīnah al-Munawwarah|Madinah]] after he had written to the people of Najrān, calling them to Islam, failing that to the *jizyah* (tribute), and failing that giving them notice of war.[^s6.415][^s6.416] They disputed with him about ʿĪsā ﵇, and he called them, by the command of Allah, to *mubāhalah* (mutual imprecation).[^s6.417][^s6.419] They declined, made peace on payment of tribute, and received from him a written guarantee and a trustworthy man, [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁.[^s6.420][^bukh4380]
 
-## 1. Composition of the Embassy
+## The letter and the consultation
 
-In the year ten AH, an ecclesiastical and political delegation from the fertile oasis of **Najrān** (*Najrān*) in southern Arabia arrived in Medina (*Subul al-Hudā*, 6:415). 
+The letter opened "In the name of the God of Ibrāhīm, Isḥāq and Yaʿqūb" and was addressed to the bishop and the people of Najrān. It called them from the worship of servants to the worship of Allah.[^s6.415] The bishop was greatly alarmed by it and consulted Shuraḥbīl b. Wadāʿah of Hamdān. Shuraḥbīl reminded him of Allah's promise of prophethood among the offspring of Ismāʿīl and said that this might be that man, but offered no opinion on a matter of prophethood. ʿAbdullāh b. Shuraḥbīl of Ḥimyar and Jabbār b. Fayḍ of Banū al-Ḥārith b. Kaʿb answered in the same way.[^s6.415][^s6.416]
 
-The delegation comprised sixty riders, including twenty-four prominent nobles and clerics (*Subul al-Hudā*, 6:415). At the apex of their leadership were three authorities (*Subul al-Hudā*, 6:415):
-1. **al-ʿĀqib** (ʿAbd al-Masīḥ b. Shuraḥbīl): The supreme minister, statesman, and arbiter whose counsel was decisive.
-2. **al-Sayyid** (al-Ayham): The prince, administrative supervisor of tribal affairs and external relations.
-3. **Abū Ḥārithah b. ʿAlqamah**: The paramount Bishop, scholar, and guardian of their cathedrals and monastic libraries, who was honored and subsidized by the Byzantine emperors (*mulūk al-Rūm*).
+The bishop then had the bell struck and fires raised, as was done in times of alarm, and the people of the valley gathered. The valley was a day's journey long for a fast rider and held seventy-three villages and a hundred thousand fighting men. Their men of counsel agreed to send Shuraḥbīl, ʿAbdullāh and Jabbār to bring them news of the Prophet ﷺ.[^s6.416]
 
-They entered Medina attired in lavish Byzantine silk brocades, gold rings, and monk's robes, arriving at **[[al-Masjid al-Nabawī]]** during the late afternoon (*ʿAṣr*) prayer (*Subul al-Hudā*, 6:415). When the time for their prayer arrived, they stood facing east inside the Mosque; the Prophet ﷺ permitted them to perform their prayers undisturbed (*Subul al-Hudā*, 6:415).
+## Arrival in Madinah
 
----
+The delegation was sixty riders, fourteen of them nobles. Three men had charge of their affairs. Al-ʿĀqib, named ʿAbd al-Masīḥ, was their leader and counsellor, on whose view alone they acted. Al-Sayyid, named al-Ayham, had charge of their travel and assembly. Abū Ḥārithah b. ʿAlqamah, of Banū Bakr b. Wāʾil, was their bishop, scholar and head of their house of study; the Christian kings of the Rūm had honoured and enriched him and built churches for him on account of his learning.[^s6.416]
 
-## 2. Theological Dialogue & Sūrat Āl ʿImrān
+At Madinah they changed their travel clothes for long robes of striped cloth and put on gold rings. They came into the [[al-Masjid al-Nabawī|Prophet's mosque]] after he had prayed *ʿaṣr*, and stood to pray towards the east; he said, "Leave them." When they greeted him he did not return the greeting, and he did not speak to them for a long part of the day.[^s6.416] They sought out [[ʿUthmān b. ʿAffān]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵄, whom they knew, and the two asked [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ for his view. He advised that they take off the robes and rings and go back in their travel clothes.[^s6.416][^s6.417] They did so, and the Prophet ﷺ returned their greeting. He said that the first time they came to him, [[Iblīs]] was with them.[^s6.417]
 
-On the following day, the delegates engaged the Prophet ﷺ in deep theological debate concerning the nature of **ʿĪsā b. Maryam ﵊** (*Subul al-Hudā*, 6:415). 
+## The disputation
 
-They argued: "Do you not testify that ʿĪsā was the Word of Allāh and a Spirit from Him?" 
-The Prophet ﷺ replied: "Yes." 
-They claimed: "Have you ever seen a human born without a human father? If he is not the son of God, who then was his father?" (*Subul al-Hudā*, 6:415).
+The Prophet ﷺ called them to Islam, and they answered that they had already accepted it before him. He denied it, saying that three things kept them from Islam: their worship of the cross, their eating of pork and their claim that Allah has a child.[^s6.417] They asked what he said about ʿĪsā, and he told them to stay until he could tell them what Allah said about him.[^s6.417] According to another report, they asked why he reviled their companion by saying that he was a servant. He answered that ʿĪsā was the servant of Allah, His spirit and His word which He cast to Maryam. Angered, they said that he was Allah, and asked whether he had ever seen a human being created without a father.[^s6.417][^s6.418] Allah sent down that those who say that Allah is the Messiah son of Maryam have disbelieved (al-Māʾidah 17).[^s6.417] He also sent down that the likeness of ʿĪsā with Allah is as the likeness of Ādam, whom He created from dust and then said to him "Be", and he was ([[Sūrat Āl ʿImrān|Āl ʿImrān]] 59). Ādam had neither father nor mother, so ʿĪsā's case was likened to one still more extraordinary.[^s6.418]
 
-In response, Allāh revealed the profound foundational verses of **Sūrat Āl ʿImrān** (3:59):
+The disputing was so hard that the Prophet ﷺ was heard to speak of a screen between himself and the people of Najrān, so that neither would see the other.[^s6.417] In the morning they came back and he recited the verses to them, but they would not accept them.[^s6.418]
 
-> «إِنَّ مَثَلَ عِيسَى عِنْدَ اللَّهِ كَمَثَلِ آدَمَ خَلَقَهُ مِنْ تُرَابٍ ثُمَّ قَالَ لَهُ كُنْ فَيَكُونُ * الْحَقُّ مِنْ رَبِّكَ فَلَا تَكُنْ مِنَ الْمُمْتَرِينَ»
-> *"Indeed, the example of Jesus to Allāh is like that of Adam: He created him from dust, then said to him, 'Be,' and he was. The truth is from your Lord, so do not be among the doubters."* (*Subul al-Hudā*, 6:415).
+## The call to mutual imprecation
 
-The revelation established that if creation without an earthly father implied divinity, then Ādam ﵊—created without father or mother—would possess a far greater claim, yet all agree Ādam was purely a created servant of God (*Subul al-Hudā*, 6:415).
+Allah then revealed the verse of mutual imprecation: whoever disputes about ʿĪsā after the knowledge that has come is to be called to bring sons, women and selves, and to invoke the curse of Allah on the liars (Āl ʿImrān 61).[^s6.418] When it came down, the Prophet ﷺ called ʿAlī, [[Fāṭimah al-Zahrāʾ|Fāṭimah]], [[al-Ḥasan b. ʿAlī|al-Ḥasan]] and [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵃ and said, "O Allah, these are my family."[^musl2404] He told the delegation that Allah had commanded him to engage in mutual imprecation with them if they did not accept what he had brought, and they asked leave to consider their affair;[^s6.419] one report has them ask for three days.[^s6.419]
 
----
+Al-ʿĀqib and al-Sayyid had come wishing to engage in imprecation with him, but one told the other not to: if he was a prophet, neither they nor their descendants would prosper.[^bukh4380] In other reports the warning was that they knew Muḥammad ﷺ to be a prophet sent, and that imprecation with him would mean their extermination; Shuraḥbīl likewise warned that none of them would be left on the face of the earth.[^s6.419] Al-Sayyid advised that if they would not leave their religion they should make a truce and go home.[^s6.419]
 
-## 3. The Divine Call to Mubāhalah (*Mutual Imprecation*)
+When the period ended, the Prophet ﷺ came out for the imprecation with al-Ḥasan and al-Ḥusayn wrapped in a fringed garment of his and Fāṭimah walking behind him, and told them to say *āmīn* when he prayed. Shuraḥbīl met him and proposed something better: that the Prophet ﷺ judge concerning them, and whatever he judged by the next morning would be binding. They refused the imprecation.[^s6.419]
 
-When the delegates persisted in disputation despite the clear rational and scriptural proofs, Allāh revealed the verse of mutual imprecation (**Āyat al-Mubāhalah**, *Sūrat Āl ʿImrān* 3:61):
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that had the people of Najrān engaged in it, they would have returned to find neither family nor property.[^s6.419]
 
-> «فَمَنْ حَاجَّكَ فِيهِ مِنْ بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ فَقُلْ تَعَالَوْا نَدْعُ أَبْنَاءَنَا وَأَبْنَاءَكُمْ وَنِسَاءَنَا وَنِسَاءَكُمْ وَأَنْفُسَنَا وَأَنْفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَلْ لَعْنَتَ اللَّهِ عَلَى الْكَاذِبِينَ»
-> *"Then whoever disputes with you concerning him after what has come to you of knowledge, say: 'Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then let us pray earnestly and invoke the curse of Allāh upon the liars!'"* (*Subul al-Hudā*, 6:415–416).
+## The peace and the written guarantee
 
----
+The next day the Prophet ﷺ wrote them a document. They were to pay two thousand robes a year, a thousand in Rajab and a thousand in Ṣafar, each with an *ūqiyah* of silver; what they paid in armour, horses, mounts or goods would be reckoned against it. They were to provide for his messengers for up to twenty days, and in case of war or trouble to lend thirty coats of mail, thirty horses and thirty camels, guaranteed against loss.[^s6.420]
 
-## 4. The Appearance of the Ahl al-Bayt
+Najrān and its dependants received the protection of Allah and the guarantee of His Messenger for their persons, religion, land, property and churches. No bishop or monk was to be removed from his office, no army was to tread their land, and they were not to be tithed. They were not to consume usury, and no man was to be punished for another's wrong. The guarantee was to last so long as they were sincere and fulfilled what was due from them.[^s6.420] The witnesses were [[Abū Sufyān b. Ḥarb]], Ghaylān b. ʿAmr, [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]], al-Aqraʿ b. Ḥābis and [[al-Mughīrah b. Shuʿbah]].[^s6.420] A further document, written by al-Mughīrah, was addressed to the bishop Abū al-Ḥārith and the bishops of Najrān, securing their clergy, churches and religion.[^s6.420]
 
-On the morning appointed for the Mubāhalah, the Messenger of Allāh ﷺ emerged into the open plain carrying **[[al-Ḥusayn b. ʿAlī]]** ﵁ in his arms, leading **[[al-Ḥasan b. ʿAlī]]** ﵁ by the hand, with **[[Fāṭimah al-Zahrāʾ]]** ﵂ walking behind him, and **[[ʿAlī b. Abī Ṭālib]]** ﵁ walking behind her (*Subul al-Hudā*, 6:416; *Ṣaḥīḥ Muslim*).
+## The trustworthy one
 
-The Prophet ﷺ said to his household:
-> «إِذَا أَنَا دَعَوْتُ فَأَمِّنُوا!»
-> *"When I supplicate, say: 'Āmīn'!"* (*Subul al-Hudā*, 6:416).
+Al-ʿĀqib and al-Sayyid said, "We will give you what you asked of us," and asked him to send with them a trustworthy man and none other. The Prophet ﷺ said that he would send one "truly trustworthy", and the Companions looked out eagerly for the distinction. He said, "Rise, Abū ʿUbaydah b. al-Jarrāḥ," and when he rose, "This is the trustworthy one of this community."[^bukh4380] He sent Abū ʿUbaydah with them.[^musl2420]
 
-Beholding this serene, radiant gathering, the Bishop of Najrān, Abū Ḥārithah, was seized with terror. He turned to his fellow Christians and exclaimed:
+## The dispute about Ibrāhīm
 
-> «يَا مَعْشَرَ النَّصَارَى! إِنِّي لَأَرَى وُجُوهًا لَوْ سَأَلُوا اللَّهَ أَنْ يُزِيلَ جَبَلًا مِنْ مَكَانِهِ لَأَزَالَهُ بِهَا! فَلَا تَبْتَهِلُوا فَتَهْلِكُوا، وَلَا يَبْقَى عَلَى وَجْهِ الْأَرْضِ نَصْرَانِيٌّ إِلَى يَوْمِ الْقِيَامَةِ!»
-> *"O assembly of Christians! Verily, I behold faces such that if they were to ask Allāh to move a mountain from its place, He would move it for them! Do not enter into mutual imprecation, lest you perish and not a single Christian remain upon the face of the earth until the Day of Resurrection!"* (*Subul al-Hudā*, 6:416).
+The Christians of Najrān and the rabbis of the Jews also disputed before the Prophet ﷺ, the rabbis saying that Ibrāhīm was nothing but a Jew and the Christians that he was nothing but a Christian. Āl ʿImrān 65–68 came down about this. When one of the rabbis asked whether he wished to be worshipped as the Christians worship ʿĪsā, and a Christian of Najrān asked the same, he answered, "God forbid," and Āl ʿImrān 79–81 came down.[^s6.421][^s6.422]
 
----
+## The return to Najrān
 
-## 5. The Treaty of Peace & Dispatch of the "Amīn"
+On the road home the bishop was reading the Prophet's ﷺ letter when the she-camel of his maternal brother and cousin, Abū ʿAlqamah Bishr b. Muʿāwiyah, stumbled, and Bishr cursed, plainly meaning the Prophet ﷺ. The bishop replied that he had cursed a prophet sent. Bishr swore that he would not untie a knot until he reached him, and turned towards Madinah. The bishop followed, explaining that he had spoken only for fear of what the Arabs would say, but Bishr would not listen. He accepted Islam and stayed with the Prophet ﷺ until he was killed.[^s6.422]
 
-The delegates withdrew from the challenge and approached the Messenger of Allāh ﷺ, requesting peace and protection:
-> «يَا أَبَا الْقَاسِمِ، رَأَيْنَا أَنْ لَا نُلَاعِنَكَ، وَأَنْ نُقِرَّكَ عَلَى دِينِكَ، وَنَثْبُتَ عَلَى دِينِنَا، وَلَٰكِنِ ابْعَثْ مَعَنَا رَجُلًا صَالِحًا يَقْضِي بَيْنَنَا فِي أَمْوَالِنَا...»
-> *"O Abū al-Qāsim! We have resolved not to invoke mutual imprecation against you, to leave you upon your religion and remain upon ours. But send with us a righteous man who will judge between us in our financial disputes..."* (*Subul al-Hudā*, 6:416, 420).
+When the news reached the monk Layth b. Abī Shamir al-Zubaydī in his cell, he had himself brought down and went to the Prophet ﷺ with gifts, among them the mantle that the caliphs wear and a staff. He stayed for a time hearing the revelation, then went home without accepting Islam; he promised to return but had not done so when the Prophet ﷺ died.[^s6.422]
 
-The Prophet ﷺ replied:
-> «لَأَبْعَثَنَّ مَعَكُمْ رَجُلًا أَمِينًا حَقَّ أَمِينٍ!»
-> *"I shall surely send with you a man who is trustworthy, truly trustworthy!"* (*Subul al-Hudā*, 6:420; *Ṣaḥīḥ al-Bukhārī*).
+Al-Sayyid and al-ʿĀqib soon came back to the Prophet ﷺ and accepted Islam, and he lodged them in the house of [[Abū Ayyūb al-Anṣārī]] ﵁.[^i3.196]
 
-The senior Companions among the Muhājirūn—including **[[ʿUmar b. al-Khaṭṭāb]]** ﵁—craned their necks in longing for this noble description (*Subul al-Hudā*, 6:420). 
+## Differing reports
 
-The Messenger of Allāh ﷺ looked around, took the hand of **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁, and proclaimed:
-> «هَٰذَا أَمِينُ هَٰذِهِ الْأُمَّةِ!»
-> *"This is the Trustworthy of this Ummah!"* (*Subul al-Hudā*, 6:420).
+[[Ibn Isḥāq]] gives the delegation as sixty riders with fourteen nobles,[^s6.416] while the report of the consultation has three men sent for news.[^s6.416] [[Ibn Saʿd]] and al-Madāʾinī give fourteen Christian nobles, among them al-ʿĀqib, a man of Kindah, and Abū al-Ḥārith b. ʿAlqamah, of Banū Rabīʿah, with his brother Kurz.[^i3.196] The bishop, it is said, was named al-Ḥārith b. ʿAlqamah; Ibn Isḥāq states that he did not accept Islam.[^i1.369]
 
-Abū ʿUbaydah ﵁ accompanied the delegation south to Najrān, where he collected their tribute (*jizyah*—stipulated as two thousand suits of garments annually) and established justice in their affairs (*Subul al-Hudā*, 6:420). Shortly thereafter, both al-ʿĀqib and the Bishop returned to Medina and formally embraced Islam (*Subul al-Hudā*, 6:422).
-
----
+[[Ibn Hishām]] relates, as a report that reached him, that it was the son of a chief of Najrān who cursed when his father stumbled. The father rebuked him, saying that the Prophet ﷺ was named in books which the chiefs kept under seal; after the father's death the son broke the seals, found the mention, accepted Islam and performed the pilgrimage.[^s2.194]
 
 ## References
 
-1. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 6:415–422.
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 3:475–478 (no. 4418).
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Qiṣṣat Ahl Najrān (ḥadīth 4380, 4381).
-4. Muslim b. al-Ḥajjāj, *Ṣaḥīḥ Muslim*, Kitāb Faḍāʾil al-Ṣaḥābah, Bāb min Faḍāʾil ʿAlī b. Abī Ṭālib (ḥadīth 2404).
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+
+[^bukh4380]: *Ṣaḥīḥ al-Bukhārī*, no. 4380.
+[^musl2404]: *Ṣaḥīḥ Muslim*, no. 2404.
+[^musl2420]: *Ṣaḥīḥ Muslim*, no. 2420.
+[^s2.194]: *Subul al-Hudā*, 2:194.
+[^s6.415]: *Subul al-Hudā*, 6:415, from al-Bayhaqī.
+[^s6.416]: *Subul al-Hudā*, 6:416, from al-Bayhaqī, Ibn Isḥāq and others.
+[^s6.417]: *Subul al-Hudā*, 6:417.
+[^s6.418]: *Subul al-Hudā*, 6:418.
+[^s6.419]: *Subul al-Hudā*, 6:419.
+[^s6.420]: *Subul al-Hudā*, 6:420.
+[^s6.421]: *Subul al-Hudā*, 6:421, from Ibn Isḥāq.
+[^s6.422]: *Subul al-Hudā*, 6:422.
+[^i1.369]: *al-Iṣābah*, no. 524 (1:369).
+[^i3.196]: *al-Iṣābah*, no. 3646 (3:196), from Ibn Saʿd and al-Madāʾinī.

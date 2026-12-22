@@ -641,3 +641,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.419.10 — the editors name al-Ḥākim with what looks like Muslim's volume and number; reading taken: the footnote not to be used
 - 2026-12-22 · ledger · S6.422.05 — the bishop's explanation has corrupt words («أخذنا حقه», «بصورته», «نجعنا»); reading taken: only that he said it for fear of what the Arabs would say
 - 2026-12-22 · ledger · S6.422.11 — «والعقب», possibly «والقعب»; reading taken: the word left untranslated
+- 2026-12-22 · rewrite · S6.415–422 — the chapter states no year for the delegation; reading taken: no year given, tag 10-ah and date removed
+- 2026-12-22 · rewrite · I1.446.01 — the name is «بشير» in al-Iṣābah, «بشر» at Subul 6:422; reading taken: Bishr, as in the narrative
