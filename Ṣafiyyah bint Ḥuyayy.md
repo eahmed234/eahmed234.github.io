@@ -38,7 +38,7 @@ She was married first to Sallām b. Mishkam and after him to Kinānah b. Abī al
 
 ## Her father and uncle
 
-Ṣafiyyah related that none of the children of her father and of her uncle Abū Yāsir was dearer to them than she. When the Messenger of Allāh ﷺ arrived at Qubāʾ, they went to him before daylight and did not return until sunset, worn down, and neither of them looked at her when she ran to them. She heard Abū Yāsir ask her father whether this was the one, and whether he knew him by his description; Ḥuyayy answered yes to both. Asked what was in his heart towards him, he said: enmity, as long as he lived.[^s3.377]
+Ṣafiyyah related that none of the children of her father and of her uncle Abū Yāsir was dearer to them than she. When the Messenger of Allāh ﷺ arrived at Qubāʾ, they went to him before daylight and did not return until sunset, worn down. She greeted them gladly, as she used to, but neither of them looked at her. She heard Abū Yāsir ask her father whether this was the one, and whether he knew him by his description; Ḥuyayy answered yes to both. Asked what was in his heart towards him, he said: enmity, as long as he lived.[^s3.377]
 
 ## The dream
 
@@ -54,7 +54,7 @@ The Prophet ﷺ did not leave Khaybar until her menstruation had ended. Six mile
 
 The Muslims wondered whether she was to be one of the Mothers of the Believers or a slave of his, and agreed that the veil would decide it. When he set off, he made a place for her behind him and drew the veil.[^bukh4213] [[Anas b. Mālik|Anas]] ﵁ saw him sit by his camel and put out his knee for her to step on as she mounted.[^bukh2235] On the night ride from Khaybar she dozed and her head struck the back of the saddle; he touched her with his hand and told her gently to take care.[^s11.215]
 
-According to [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] Maʿmar b. al-Muthannā, the marriage was in Shawwāl of the year 7, Khaybar having been conquered in Ramaḍān;[^s11.214] [[Ibn Isḥāq]] places the conquest in Ṣafar of that year.[^s5.152] According to one report, she said that she had not reached seventeen when she came to him as his wife.[^i8.212]
+According to Abū ʿUbaydah Maʿmar b. al-Muthannā, the marriage was in Shawwāl of the year 7, Khaybar having been conquered in Ramaḍān;[^s11.214] [[Ibn Isḥāq]] places the conquest in Ṣafar of that year.[^s5.152] According to one report, she said that she had not reached seventeen when she came to him as his wife.[^i8.212]
 
 Near Madīnah the she-camel al-ʿAḍbāʾ stumbled and threw them both. The Prophet ﷺ rose and screened her, while the women looking on cried, "May Allah cast off the Jewess!"[^musl1365] In another report of such a fall, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ rushed to him, and the Prophet ﷺ told him to see to the woman.[^bukh3085]
 
