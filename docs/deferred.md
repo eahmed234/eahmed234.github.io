@@ -709,6 +709,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.39.11 — the editors' footnote prints «الجدين قيس» (apparently al-Jadd b. Qays) for the man of the red camel, whom the matn calls a man of Banū Ḍamrah; reading taken: kept as taḥqīq, apart from the matn
 - 2026-12-22 · ledger · S5.41.05 — printed «فقال ابنة عبد الله بن عبد الله», verb and noun disagreeing; reading taken: whether a son or daughter spoke is left open
 - 2026-12-22 · ledger · S5.58.06 — «ورد رسول الله … رجلين من المؤمنين كانا خرجا إليه، فبلغ ذلك رسول الله» is awkward and does not say what reached him; reading taken: the two men returned as printed, "it (the remark)" reached him
+- 2026-12-22 · rewrite · S5.50.03 — *Subul* gives the report of holding the branch as if from Jābir; M 1858 has it from Maʿqil b. Yasār; reading taken: M 1858 followed, S5.50.03 not used
+- 2026-12-22 · rewrite · S5.67.04 — *Subul* 5:67 has Muslim narrating from Jābir that the tree was a *sidrah*, while M 1856 has *samurah*; reading taken: "a report from Jābir calls it a lote tree", Muslim not named
 - 2026-12-22 · ledger · S5.61.05 — printed «فقد ما بعد أبي بصير», evidently «فقدما»; reading taken: they arrived three days after him
 - 2026-12-22 · ledger · S5.62.04 — the word is printed «مسعر», «محش» and «مشعر» on one page; reading taken: each kept as printed
 - 2026-12-22 · ledger · S5.63.13 — «والله ما كان فتح … أعظم من صلح الحديبية» follows the Prophet's ﷺ words to ʿUmar with no new speaker and recurs as Abū Bakr's (5:64); reading taken: not attributed

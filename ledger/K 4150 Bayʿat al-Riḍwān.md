@@ -1,6 +1,6 @@
 # Bayʿat al-Riḍwān — Ṣaḥīḥayn reports
 
-- pages read: K 4150, 4152, 4153, 4154, 4155, 4163, 4169, 4186, 4187; M 1856, 1857, 2496, with the editor's notes printed under M 1856.
+- pages read: K 4150, 4152, 4153, 4154, 4155, 4163, 4169, 4186, 4187; M 1856, 1857, 1858, 2496, with the editor's notes printed under M 1856.
 - taḥqīq: the editor's notes on M 1856 that bear on the count, the tree and the terms of the pledge.
 - feeds: Bayʿat al-Riḍwān
 - skipped: isnāds; in K 4150 and M 1856 nothing but isnāds and notes of parallel chains.
@@ -151,6 +151,14 @@ The editor: that is, "we will stand firm even if it brings us to death", not tha
 ### M1857.01 · matn · plain
 > كان أصحاب الشجرة ألفا وثلاثمائة. وكانت أسلم ثمن المهاجرين
 ʿAbdullāh b. Abī Awfā said: the People of the Tree were one thousand three hundred, and Aslam were an eighth of the Muhājirūn.
+
+### M1858.01 · matn · plain
+> لقد رأيتني يوم الشجرة، والنبي صلى الله عليه وآله وسلم يبايع الناس، وأنا رافع غصنا من أغصانها عن رأسه، ونحن أربع عشرة مائة
+Maʿqil b. Yasār said: on the day of the tree, while the Prophet ﷺ was taking the people's pledge, he was holding one of its branches up from his head; they were fourteen hundred.
+
+### M1858.02 · matn · plain
+> لم نبايعه على الموت. ولكن بايعناه على أن لا نفر
+Maʿqil said: "We did not pledge to him on death; we pledged to him that we would not flee."
 
 ### M2496.01 · matn · plain
 > أنها سمعت النبي صلى الله عليه وآله وسلم يقول، عند حفصة &quot; لا يدخل النار، إن شاء الله، من أصحاب الشجرة، أحد. الذين بايعوا تحتها&quot;

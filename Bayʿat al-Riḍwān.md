@@ -1,9 +1,8 @@
 ---
 title: Bayʿat al-Riḍwān
-arabic: بيعة الرضوان (بيعة الشجرة)
+arabic: بيعة الرضوان
 aliases:
   - The Pledge of Divine Pleasure
-  - Bayʿat al-Shajarah
   - The Pledge Beneath the Tree
 type: event
 tags:
@@ -13,83 +12,129 @@ tags:
   - 6-ah
   - covenant
   - unverified
-date_hijri: Dhū al-Qaʿdah 6 AH (approx. March 628 CE)
-location: "Beneath an acacia tree (*al-Samurah*) at [[al-Ḥudaybiyah]]"
-participants: "1,400 Companions (per al-Barāʾ b. ʿĀzib and Jābir b. ʿAbdillāh)"
-provocation: "Reports that prophetic envoy [[ʿUthmān b. ʿAffān]] ﵁ and ten Muslims had been killed in Makkah"
-quranic_reference: "[[Sūrat al-Fatḥ]] (48:18)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 48–51)"
+date_hijri: Dhū al-Qaʿdah 6 AH
+date_gregorian: March–April 628 CE
+location: "Beneath a tree at [[al-Ḥudaybiyah]]"
+leader: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+forces_muslim: "Most reports 1,400; also 1,300, 1,500 and other figures"
+provocation: "A report that [[ʿUthmān b. ʿAffān]] ﵁ and those with him had been killed in Makkah"
+outcome: "Quraysh hastened to a settlement; the report of ʿUthmān's killing proved false"
+quranic_references:
+  - "[[Sūrat al-Fatḥ]] 48:10, 48:18"
+primary_source: "[[Subul al-Hudā war-Rashād]] (5:48–51)"
 ---
 
 # Bayʿat al-Riḍwān (بيعة الرضوان)
-*The Pledge of Divine Pleasure — The Historic Covenant of Steadfastness Beneath the Tree of al-Ḥudaybiyah*
+*The pledge beneath the tree at al-Ḥudaybiyah*[^bukh4163]
 
-## 1. Strategic Context & The Provocation
-In Dhū al-Qaʿdah 6 AH, the Messenger of Allāh ﷺ marched out from Medina with **fourteen hundred** Companions (*arbaʿata ʿashara miʾah*) intending only to perform the minor pilgrimage (*ʿUmrah*), driving sacrificial animals with no offensive weaponry (*Subul al-Hudā*, 5:41, 5:48). 
+**Bayʿat al-Riḍwān** was the pledge that the Companions gave to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ beneath a tree at [[al-Ḥudaybiyah]][^bukh4163] in Dhū al-Qaʿdah of the year 6, according to the majority.[^s5.70] He had come for *ʿumrah*, not to fight,[^s5.46] and called for the pledge when word reached him that his envoy [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ had been killed in [[Makkah al-Mukarramah|Makkah]].[^s5.48] When [[Quraysh]] saw how quickly the people came forward to pledge and made ready for war, their fear grew and they hastened to a settlement, and word came that the report about ʿUthmān was false.[^s5.51]
 
-Halted at **[[al-Ḥudaybiyah]]** by the armed mobilization of Quraysh, the Prophet ﷺ dispatched **[[ʿUthmān b. ʿAffān]]** ﵁ into Makkah as his diplomatic emissary to assure the patricians that the Muslims came solely as peaceful pilgrims (*Subul al-Hudā*, 5:46). Ten other Muslims entered Makkah under ʿUthmān's protection or secretly to visit family (*Subul al-Hudā*, 5:48).
+## Background
 
-When ʿUthmān's diplomatic return was severely delayed and Quraysh detained the party, an urgent report reached the encampment that ʿUthmān and his companions had been murdered within the sanctuary (*Subul al-Hudā*, 5:48).
+The Messenger of Allah ﷺ had seen in a dream that he and his Companions would enter Makkah in safety, with their heads shaved or their hair shortened.[^s5.33] He set out from [[al-Madīnah al-Munawwarah|Madinah]] on Monday at the new moon of Dhū al-Qaʿdah[^s5.34] with the [[al-Muhājirūn|Muhājirūn]], the [[al-Anṣār|Anṣār]] and those of the Arabs who joined him; they had no doubt of victory, and their only weapons were swords in their sheaths.[^s5.33][^s5.34] As deputy over Madinah he left [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] according to Muḥammad b. ʿUmar and [[Ibn Saʿd]], or [[Numaylah b. ʿAbdillāh al-Laythī]] according to [[Ibn Hishām]]; it is also said that it was Abū Ruhm Kulthūm b. al-Ḥuṣayn, and some say he appointed them all, with Ibn Umm Maktūm leading the prayer.[^s5.33]
 
-## 2. The Summons Under the Tree
-Upon receiving the news of ʿUthmān's martyrdom, the Messenger of Allāh ﷺ resolved upon armed confrontation, declaring:
-> «لَا نَبْرَحُ حَتَّى نُنَاجِزَ الْقَوْمَ»
-> *"We shall not depart until we engage the people in battle to the finish!"* (*Subul al-Hudā*, 5:48).
+Quraysh resolved to keep him out of Makkah and to fight him.[^s5.36] He halted at al-Ḥudaybiyah,[^s5.40] the name of a well from which the whole place came to be known.[^s5.70] There he told the envoys who came to him that he had not come to fight anyone but to circle the House, that he would fight whoever barred him from it, and that he was willing to grant Quraysh a term of truce.[^s5.43][^s5.44]
 
-The Prophet ﷺ took his seat in the quarters of Banū Māzin b. al-Najjār beneath the shade of a lush Egyptian thorn tree—an acacia (*samurah*)—and announced: *«إِنَّ اللَّهَ تَعَالَى أَمَرَنِي بِالْبَيْعَةِ»* (*"Indeed, Allāh the Exalted has commanded me to take the pledge of allegiance!"*) (*Subul al-Hudā*, 5:48, 5:49).
+## The mission of ʿUthmān
 
-The prophetic herald cried out across the valley:
-> «أَيُّهَا النَّاسُ: الْبَيْعَةَ الْبَيْعَةَ! نَزَلَ رُوحُ الْقُدُسِ فَاخْرُجُوا عَلَى اسْمِ اللَّهِ!»
-> *"O people! To the pledge! To the pledge! The Holy Spirit [Jibrīl ﵊] has descended, so come forth in the name of Allāh!"* (*Subul al-Hudā*, 5:48).
+He first sent [[Khirāsh b. Umayyah]] to Quraysh; they hamstrung his camel and meant to kill him, but the Aḥābīsh (allies of Quraysh) protected him. He then called [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who said that he feared for himself, having none of his clan in Makkah to protect him, and named ʿUthmān as a man with more kin and protection there.[^s5.46] ʿUthmān was sent to tell Quraysh that the Muslims had come only for *ʿumrah*, to call them to Islam, and to give the believers in Makkah glad tidings of victory.[^s5.46] Abān b. Saʿīd, who later became Muslim, gave him protection, and the nobles of Quraysh each answered that Muḥammad ﷺ would never enter against them. They offered to let ʿUthmān circle the House, and he refused to do so before the Messenger of Allah ﷺ did.[^s5.47]
 
-The Companions surged forward in overwhelming devotion, donning their arms, while Umm ʿUmārah (**[[Nusaybah bint Kaʿb]]** ﵂) grasped a wooden tent pole and tied a dagger to her waist ready for combat (*Subul al-Hudā*, 5:48).
+While he was away, Quraysh sent fifty men by night under Mikraz b. Ḥafṣ to catch the Muslims off guard. [[Muḥammad b. Maslamah]] ﵁, who was on watch, seized them, though Mikraz escaped. Ten Muslims who had gone into Makkah with the Prophet's ﷺ permission were also seized there.[^s5.47][^s5.48] Arrows and stones were then exchanged, the Muslims took twelve horsemen captive, and a Muslim named Ibn Zunaym was shot dead. Quraysh sent [[Suhayl b. ʿAmr]] with others to negotiate, and the Prophet ﷺ refused to release his captives until they released his Companions. Before ʿUthmān and those with him arrived, word reached the Messenger of Allah ﷺ that they had been killed.[^s5.48]
 
-## 3. The Terms & Ceremonial Details of the Pledge
-The Companions pressed forward to clasp the Prophet's noble hand:
-- **Holding the Branches**: **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ grasped the Prophet's hand, while **al-Nuʿmān b. Muqarrin al-Muzanī** (and in other narrations, **[[Maʿqil b. Yasār]]** or **[[Jābir b. ʿAbdillāh]]**) held up the thorny acacia branches above the Prophet's head so they would not brush against him (*Subul al-Hudā*, 5:49–50).
-- **The First to Pledge**: The first man to step forward was **Abū Sinān Wahb b. Miḥṣan al-Asadī** ﵁ (or his son **[[Sinān b. Abī Sinān al-Asadī]]** ﵁), saying: *"Stretch forth your hand that I may pledge!"* The Prophet asked: *«عَلَامَ تُبَايِعُنِي؟»* (*"Upon what do you pledge allegiance to me?"*). Abū Sinān answered:
-  > «عَلَى مَا فِي نَفْسِكَ: أَضْرِبُ بِسَيْفِي بَيْنَ يَدَيْكَ حَتَّى يُظْهِرَكَ اللَّهُ أَوْ أُقْتَلَ!»
-  > *"Upon whatever is in your soul: that I shall strike with my sword before you until Allāh grants victory or I am slain!"*
-  The Prophet accepted his oath, and the entire army followed, swearing allegiance upon the pledge of Abū Sinān (*Subul al-Hudā*, 5:50).
+## The pledge
 
-### What Did They Pledge Upon?
-Hadith masters record complementary facets of the covenant:
-- **Steadfastness Without Retreat**: Jābir b. ʿAbdillāh ﵄ testified in *Ṣaḥīḥ Muslim*: *«بَايَعْنَاهُ عَلَى أَلَّا نَفِرَّ، وَلَمْ نُبَايِعْهُ عَلَى الْمَوْتِ»* (*"We pledged to him that we would never flee; we did not pledge to him upon death itself"*), (*Subul al-Hudā*, 5:50).
-- **Fighting to the Death**: **[[Salamah b. al-Akwaʿ]]** ﵁ testified in *Ṣaḥīḥ al-Bukhārī*: *«بَايَعْتُ رَسُولَ اللَّهِ ﷺ تَحْتَ الشَّجَرَةِ عَلَى الْمَوْتِ»* (*"I pledged allegiance to the Messenger of Allāh ﷺ beneath the tree upon death"*), (*Subul al-Hudā*, 5:49).
-- **Harmonization**: Classical scholars explain there is no contradiction: pledging "never to flee" even in the face of annihilation is functionally identical to fighting to the death in perseverance.
+The Messenger of Allah ﷺ said, «لا نبرح حتى نناجز القوم» ("We will not leave until we have fought it out with these people"), and called the people to pledge. He came to the quarters of Banū Māzin b. al-Najjār, sat beneath a green tree and said that Allah had commanded him to take the pledge. The people crowded to him and then put on what few arms they had; [[Nusaybah bint Kaʿb|Umm ʿUmārah]] ﵂ took up a pole and tied a knife at her waist.[^s5.48] [[Salamah b. al-Akwaʿ|Salamah b. al-Akwaʿ]] ﵁ relates that they were taking their midday rest when the Prophet's ﷺ crier announced the pledge and said that the Holy Spirit (Jibrīl ﵊) had come down; they went to him and pledged beneath a *samurah*, a kind of thorn tree.[^s5.48][^s5.49][^s5.90]
 
-### The Triple Pledge of Salamah b. al-Akwaʿ
-Salamah b. al-Akwaʿ ﵁ pledged allegiance among the very first cohort. As the line continued, the Prophet ﷺ noticed him unarmed in the middle of the people and called: *«بَايِعْ يَا سَلَمَةُ!»* (*"Pledge, O Salamah!"*). When Salamah noted he had already pledged, the Prophet ﷺ replied: *«وَأَيْضًا»* (*"Again!"*), and handed him a leather shield (*ḥajafah*). At the very end of the line, the Prophet ﷺ called him a third time: *«أَلَا تُبَايِعُنِي يَا سَلَمَةُ؟»*, taking his pledge for the third time (*Subul al-Hudā*, 5:49).
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] held the Prophet's ﷺ hand beneath the tree.[^musl1856] [[Maʿqil b. Yasār]] ﵁ held one of its branches up from the Prophet's ﷺ head while he took the people's pledge;[^musl1858] [[ʿAbdullāh b. ʿUmar]] ﵄ reported that he saw al-Nuʿmān b. Muqarrin doing so.[^s5.49] All pledged except al-Jadd b. Qays al-Anṣārī, who hid under the belly of his camel.[^musl1856]
 
-### The Hand of ʿUthmān
-When the entire army had pledged, the Messenger of Allāh ﷺ raised his right hand and declared:
-> «اللَّهُمَّ إِنَّ عُثْمَانَ فِي حَاجَتِكَ وَحَاجَةِ رَسُولِكَ!»
-> *"O Allāh! Indeed ʿUthmān is away upon Your mission and the mission of Your Messenger!"* (*Subul al-Hudā*, 5:50).
-He then struck his right hand upon his left hand, clasping the pledge on behalf of **[[ʿUthmān b. ʿAffān]]** ﵁. The Companions observed: *«فَكَانَتْ يَدُ رَسُولِ اللَّهِ ﷺ لِعُثْمَانَ خَيْرًا مِنْ أَيْدِيهِمْ لِأَنْفُسِهِمْ»* (*"And the hand of the Messenger of Allāh ﷺ for ʿUthmān was better than their own hands for themselves!"*) (*Subul al-Hudā*, 5:50).
+Ibn ʿUmar pledged before his father. ʿUmar had sent him that day to fetch a horse from a man of the Anṣār so that he could fight on it; finding the Prophet ﷺ taking the pledge, he pledged, then brought the horse to ʿUmar, who was putting on his armour. ʿUmar went with him and pledged. This is the origin of the saying that Ibn ʿUmar accepted Islam before his father, which Nāfiʿ said was not so.[^bukh4186] In another report ʿUmar sent him to see why the people had crowded round, and he pledged before going back to tell him.[^bukh4187] The two have been reconciled as a single sequence, after which Ibn ʿUmar pledged a second time.[^s5.75]
 
-### The Lone Defector
-Every single soul of the fourteen hundred present took the sacred pledge, save for one notorious hypocrite: **al-Jadd b. Qays**, who crouched beneath the flank of his red she-camel, hiding to avoid taking the oath (*Subul al-Hudā*, 5:49–50).
+Salamah pledged three times. He was among the first; in the middle of the pledging the Prophet ﷺ told him to pledge again, and seeing him unarmed gave him a leather shield; at the end he asked him once more.[^s5.49]
 
-## 4. Qurʾānic Inscription & Celestial Virtues
-The supreme theological distinction of those who swore allegiance beneath the tree was revealed in **[[Sūrat al-Fatḥ]]**:
-> «لَّقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمْ فَأَنزَلَ السَّكِينَةَ عَلَيْهِمْ وَأَثَابَهُمْ فَتْحًا قَرِيبًا»
-> *"Certainly has Allāh been pleased with the believers when they pledged allegiance to you beneath the tree, and He knew what was in their hearts, so He sent down tranquility upon them and rewarded them with an imminent conquest..."* (Qurʾān 48:18; *Subul al-Hudā*, 5:50).
+### ʿUthmān's pledge
 
-From this divine phrase—*raḍiya Allāhu ʿan al-muʾminīn*—the event took its eternal title: **Bayʿat al-Riḍwān** (The Pledge of Divine Pleasure).
+The Prophet ﷺ said, "O Allah, ʿUthmān is on Your business and the business of Your Messenger", and struck one of his hands on the other on ʿUthmān's behalf. His hand was better for ʿUthmān than the others' own hands were for them.[^s5.50][^i4.378] When ʿUthmān returned, the Muslims asked whether he had had his fill of the House. He answered that had he stayed a year in Makkah, he would not have circled it before the Messenger of Allah ﷺ.[^s5.47]
 
-In *Ṣaḥīḥ Muslim*, the Prophet ﷺ declared:
-> «لَا يَدْخُلُ النَّارَ أَحَدٌ بَايَعَ تَحْتَ الشَّجَرَةِ»
-> *"None shall enter the Fire of Hell who swore allegiance beneath the Tree."* (*Ṣaḥīḥ Muslim*, no. 2496).
+## Merit of those who pledged
 
-## 5. The Aftermath & The Fate of the Tree
-The news of the unified, unwavering death-pledge terrified Quraysh, who quickly released ʿUthmān and his companions and dispatched [[Suhayl b. ʿAmr]] to urgently sue for peace, directly culminating in **[[Ṣulḥ al-Ḥudaybiyah]]** (*Subul al-Hudā*, 5:48, 5:51).
+[[Jābir b. ʿAbdillāh]] ﵄ said that the Messenger of Allah ﷺ told them on that day, "You are the best of the people of the earth."[^bukh4154] Umm Mubashshir heard him say in the presence of [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂: "None of the People of the Tree, those who pledged beneath it, will enter the Fire, if Allah wills." When Ḥafṣah cited the verse "And there is none of you but will come to it", he answered with the words that follow it, that Allah will then save the God-fearing.[^musl2496] Also on the day of al-Ḥudaybiyah he first forbade them to light fires by night and later told them to light them and prepare food, for no people after them would attain their *ṣāʿ* or *mudd* (measures of food).[^s5.51]
 
-### The Erasure of the Tree
-When the Companions returned to al-Ḥudaybiyah the following year for *ʿUmrat al-Qaḍāʾ*, they searched for the specific acacia tree beneath which they had pledged, but by divine wisdom, its exact identity had been obscured from their memory (*Subul al-Hudā*, 5:50). Saʿīd b. al-Musayyib related from his father: *"We returned the following year, and we could not recognize it; it was a mercy from Allāh"* (*Subul al-Hudā*, 5:50).
+### In the Qurʾān
 
-During the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, word reached him that certain travelers were seeking out a tree at al-Ḥudaybiyah to pray beside it. Fearing the subtle emergence of idolatrous veneration and polytheistic relics (*fitnah*), ʿUmar sternly warned them and ordered the tree chopped down (*Subul al-Hudā*, 5:50).
+[[Sūrat al-Fatḥ]] says of those who pledged that they pledged to none but Allah, and that whoever keeps the pledge will have a great reward, the Garden, while whoever breaks it harms only himself (48:10).[^s5.66] Of the pledge beneath the tree (48:18) it says that Allah knew the truthfulness and loyalty in their hearts, sent down tranquillity (*sakīnah*) on them and rewarded them with a near victory,[^s5.67] which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], on what he holds to be the sound view, takes to be the conquest of [[Khaybar]].[^s5.65] [[al-Barāʾ b. ʿĀzib]] ﵁ said: "You count the victory to be the [[Fatḥ Makkah|conquest of Makkah]], and the conquest of Makkah was indeed a victory; but we count the victory to be Bayʿat al-Riḍwān on the day of al-Ḥudaybiyah."[^bukh4150]
 
-## 6. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 48–51 (Section on His Taking the Pledge of al-Riḍwān, the Virtues of Those Who Pledged, and the Tree).
-2. *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Ghazwat al-Ḥudaybiyah (nos. 4169, 4170, 4171).
-3. *Ṣaḥīḥ Muslim*, Kitāb al-Jihād wal-Siyar and Kitāb Faḍāʾil al-Ṣaḥābah (nos. 1856, 2496).
+## Aftermath
+
+Suhayl and those with him returned to Quraysh and told them how quick they had seen the Companions to be, and Quraysh decided to settle.[^s5.51][^s5.52] The result was the [[Ṣulḥ al-Ḥudaybiyah|truce of al-Ḥudaybiyah]].[^s5.52]
+
+## The tree
+
+Al-Musayyab, who had pledged beneath the tree, told his son Saʿīd that when they set out the following year they had forgotten it and could not find it.[^bukh4163][^s5.76] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] said that this was a mercy from Allah, and in a report with a good chain Nāfiʿ said that Companions who went out years later did not recognise the tree and differed about it.[^s5.50] Jābir, however, said that if he could still see he would show the place of the tree.[^bukh4154] Ṭāriq b. ʿAbd al-Raḥmān once passed people praying at a spot they took to be the tree; Saʿīd b. al-Musayyib remarked that the Companions had not known it, yet these people did.[^bukh4163]
+
+When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] heard that people were coming to the tree and praying at it, he threatened them and then ordered it cut down.[^s5.50] The cutting down has been explained as keeping people from being led astray by the good that had happened beneath it, since the ignorant might otherwise have venerated it.[^s5.76]
+
+## Differences in the reports
+
+### The number present
+
+In the two *Ṣaḥīḥ*s the figure is 1,400 in most reports, from Jābir and others;[^musl1856b][^bukh4154] 1,500 in a report from Jābir;[^bukh4153] and 1,300 according to ʿAbdullāh b. Abī Awfā, who added that the tribe of Aslam were an eighth of the Muhājirūn.[^bukh4155][^musl1857] In one wording Saʿīd b. al-Musayyib said that Jābir had been mistaken in saying 1,400, since Jābir himself had told him 1,500.[^s5.51]
+
+Other figures are 1,400 or more (al-Barāʾ),[^s5.70] 1,525 (Ibn Saʿd), 1,600 (Ibn ʿUqbah), 1,700 (a report from Salamah)[^s5.71] and 1,800 (a report from al-Zuhrī).[^s5.70] [[Ibn Isḥāq]]'s figure of 700 was accepted by no one; he inferred it from the seventy camels slaughtered, one for ten men, and Ibn al-Qayyim called it a clear error, since Jābir states that each camel was for seven.[^s5.71]
+
+Ibn Ḥajar reconciles the main figures: those present were more than 1,400, and the reports either rounded the excess up or dropped it; [[al-Nawawī]] relied on this. Al-Bayhaqī preferred 1,400. Ibn Abī Awfā may have counted only those he knew of, or, it is suggested, only the fighting men.[^s5.70]
+
+### The terms of the pledge
+
+Salamah said that they pledged "on death".[^bukh4169] Jābir and Maʿqil said that they did not pledge on death but that they would not flee.[^musl1856][^musl1858] Ibn Ḥajar sees no contradiction: pledging on death meant not fleeing even if they died, not that they must die; one report gives the form of the pledge and the other what it leads to.[^s5.75]
+
+### The first to pledge
+
+Salamah relates that he was the first to pledge.[^s5.74] According to al-Shaʿbī and Zirr b. Ḥubaysh, and in a report from Ibn ʿUmar, it was Abū Sinān al-Asadī. He asked the Prophet ﷺ to stretch out his hand, and when asked on what he pledged, he answered, "On what is in your mind", which in Ibn ʿUmar's report he explained as striking with his sword before him until Allah gave him victory or he was killed. The people then pledged on the same terms as Abū Sinān.[^s5.50] The two accounts can be reconciled.[^s5.75]
+
+### The kind of tree
+
+It is described as a *samurah*.[^musl1856] A report from Jābir calls it a lote tree (*sidrah*).[^s5.67]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+
+[^bukh4150]: *Ṣaḥīḥ al-Bukhārī*, no. 4150.
+[^bukh4153]: *Ṣaḥīḥ al-Bukhārī*, no. 4153.
+[^bukh4154]: *Ṣaḥīḥ al-Bukhārī*, no. 4154.
+[^bukh4155]: *Ṣaḥīḥ al-Bukhārī*, no. 4155.
+[^bukh4163]: *Ṣaḥīḥ al-Bukhārī*, no. 4163.
+[^bukh4169]: *Ṣaḥīḥ al-Bukhārī*, no. 4169.
+[^bukh4186]: *Ṣaḥīḥ al-Bukhārī*, no. 4186.
+[^bukh4187]: *Ṣaḥīḥ al-Bukhārī*, no. 4187.
+[^musl1856]: *Ṣaḥīḥ Muslim*, no. 1856.
+[^musl1856b]: *Ṣaḥīḥ Muslim*, no. 1856, editor's note (taḥqīq).
+[^musl1857]: *Ṣaḥīḥ Muslim*, no. 1857.
+[^musl1858]: *Ṣaḥīḥ Muslim*, no. 1858.
+[^musl2496]: *Ṣaḥīḥ Muslim*, no. 2496.
+[^s5.33]: *Subul al-Hudā*, 5:33.
+[^s5.34]: *Subul al-Hudā*, 5:34.
+[^s5.36]: *Subul al-Hudā*, 5:36.
+[^s5.40]: *Subul al-Hudā*, 5:40.
+[^s5.43]: *Subul al-Hudā*, 5:43.
+[^s5.44]: *Subul al-Hudā*, 5:44.
+[^s5.46]: *Subul al-Hudā*, 5:46.
+[^s5.47]: *Subul al-Hudā*, 5:47.
+[^s5.48]: *Subul al-Hudā*, 5:48.
+[^s5.49]: *Subul al-Hudā*, 5:49.
+[^s5.50]: *Subul al-Hudā*, 5:50.
+[^s5.51]: *Subul al-Hudā*, 5:51.
+[^s5.52]: *Subul al-Hudā*, 5:52.
+[^s5.65]: *Subul al-Hudā*, 5:65.
+[^s5.66]: *Subul al-Hudā*, 5:66.
+[^s5.67]: *Subul al-Hudā*, 5:67.
+[^s5.70]: *Subul al-Hudā*, 5:70.
+[^s5.71]: *Subul al-Hudā*, 5:71.
+[^s5.74]: *Subul al-Hudā*, 5:74.
+[^s5.75]: *Subul al-Hudā*, 5:75.
+[^s5.76]: *Subul al-Hudā*, 5:76.
+[^s5.90]: *Subul al-Hudā*, 5:90.
+[^i4.378]: *al-Iṣābah*, 4:378.
