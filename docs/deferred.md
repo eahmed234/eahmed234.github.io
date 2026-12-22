@@ -532,3 +532,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.217.08 — the two slave girls are printed «ميمونة وريحانة»; reading taken: as printed, not to be used in the note
 - 2026-12-22 · ledger · M1465.01 — ʿAṭāʾ names Ṣafiyyah as the wife given no turn, which the editor's note calls a slip for Sawdah (against S11.213.12); reading taken: kept as ʿAṭāʾ's statement, only to be used with the editor's correction, or left out
 - 2026-12-22 · ledger · S3.377.03 — «فجاءانا بأمر أبي كبشة [كالين كسلانين]» is unclear; reading taken: left out, only that they came back worn down and did not look at her
+
+## Maymūnah bint al-Ḥārith
+- 2026-12-22 · ledger · I8.322.09, I8.322.10 — the print has «ميمونة بنت خالد بن يزيد بن الأصم» and «ابن خالتها الأخرى», apparently corrupt; reading taken: only that the report is mursal and that Ibn ʿAbbās differed; no kinship stated from these lines
+- 2026-12-22 · ledger · I8.324.04 — who states that she died in the year 51 is not marked; reading taken: no speaker named
+- 2026-12-22 · ledger · I8.324.08 — «والأول أثبت» may mean 49 or 51; reading taken: no year named as preferred
