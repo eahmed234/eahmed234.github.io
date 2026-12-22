@@ -620,6 +620,7 @@ its citations: the commentary after them is not checked.
 | `other-work` | another work cited directly, or listed in References |
 | `scope` | *al-Bidāyah* cited for the period before the Prophet's ﷺ death (before vol. 8, p. 79) |
 | `voice` | (footnoted notes) a narrative sentence names the book or its author as its subject — "Ibn Ḥajar gives…", "the source does not say…" — instead of stating the fact; allowed under a disputes heading |
+| `spelling` | the note says Medina, Madinah, Mecca, Allah or God where the house spelling is Madīnah, Makkah and Allāh (`ledger/GLOSSARY.md`); aliases and tags are not looked at |
 
 "found at V:P" means the missing item does appear within three pages of the citation (the nearest page is named).
 

@@ -1271,6 +1271,7 @@ class Auditor:
             if len(re.findall(r"[A-Za-z]", trailing)) > 90 and not in_fm:
                 out.append(Finding(bname, i, "uncited", "text after the last citation on this line", trailing))
         out.extend(footnote_findings(bname, note["raw"]))
+        out.extend(spelling_findings(bname, note["raw"]))
         out.extend(voice_findings(bname, note["raw"]))
         return out
 
@@ -1294,6 +1295,29 @@ _VOICE_RES = [
                r"names?|dates?|adds?|records?|mentions?|has|have|is silent)\b"),
 ]
 _VOICE_OK_HEADING = re.compile(r"disput|variant|differ|khilāf|reference|notes?$|sources?$|bibliograph", re.I)
+
+
+# The owner's ruling (ledger/GLOSSARY.md): Madīnah, Makkah and Allāh in every note. «God-fearing» is an English word.
+_SPELLING = re.compile(r"\b(?:Medina|Madinah|Medinah|(?:Medinan|Madinan|Meccan)s?|Mecca|Allah)\b|(?<!\bhis )\bGod\b(?!-)")
+
+
+def spelling_findings(bname, raw):
+    """Finding('spelling') for each line with another form of these names; aliases and tags are left out,
+    since people search for those forms."""
+    out, fm, key = [], False, ""
+    for i, line in enumerate(raw.split("\n"), 1):
+        if line.strip() == "---" and (i == 1 or fm):
+            fm = i == 1
+            continue
+        if fm:
+            k = re.match(r"([A-Za-z_]+):", line)
+            key = k.group(1) if k else key
+            if key in ("aliases", "tags"):
+                continue
+        found = sorted({m.group(0) for m in _SPELLING.finditer(re.sub(r"\[\^[^\]]+\]|https?://\S+", "", line))})
+        if found:
+            out.append(Finding(bname, i, "spelling", ", ".join(found) + " — write Madīnah (Madīnan), Makkah (Makkan), Allāh", plain(line)))
+    return out
 
 
 def voice_findings(bname, raw):
@@ -1788,6 +1812,19 @@ def is_own_ledger(name, ntype, ledger, primary):
     return name in feeds or any(cover.get(k, set()) & pp for k, pp in primary.items() if k[0] == "S")
 
 
+def split_ledgers(name, ntype, ledgers, primary):
+    """(own, other) ledgers of a note. Ledgers made for other notes that only touch its chapter are not its
+    own: unless one is named for the note or feeds it, together they must cover half of its Subul pages."""
+    own = [L for L in ledgers if is_own_ledger(name, ntype, L, primary)]
+    if ntype != "person" and not any(name in L[4] or L[0].removesuffix(".md").split(" ", 2)[-1] == name for L in own):
+        pages = {(k, p) for k, pp in primary.items() if k[0] == "S" for p in pp}
+        read = {(k, p) for L in own for k, pp in L[3].items() for p in pp} & pages
+        if 2 * len(read) < len(pages):
+            own = []
+    names = {L[0] for L in own}
+    return own, [L for L in ledgers if L[0] not in names]
+
+
 def own_ledgers(name, notes):
     """The ledgers that are this note's own, by the same rule as the packet."""
     note = notes[name]
@@ -1797,11 +1834,7 @@ def own_ledgers(name, notes):
         for v, a, b in c.refs:
             if b - a <= 400:
                 primary[(c.book, v)].update(range(a, b + 1))
-    own = []
-    for L in read_ledgers():
-        if is_own_ledger(name, ntype, L, primary):
-            own.append(L)
-    return own
+    return split_ledgers(name, ntype, read_ledgers(), primary)[0]
 
 
 def person_chapters(name, notes):
@@ -2042,10 +2075,7 @@ def write_packet(name, notes, aliases, corpora, part=None, lean=False):
         for n in c.numbers:
             primary[(c.book, int(n))].add(0)
 
-    own, related = [], []
-    for L in ledgers:
-        lname, head, entries, cover, feeds = L
-        (own if is_own_ledger(name, ntype, L, primary) else related).append(L)
+    own, related = split_ledgers(name, ntype, ledgers, primary)
     covered = defaultdict(set)
     for _, _, _, cover, _ in own:
         for k, pp in cover.items():
@@ -2575,7 +2605,7 @@ def run(args):
     print(f"  Alias collisions       {'PASS' if not alias_bad else f'FAIL ({len(alias_collisions)} unsettled, {len(search_cfg_errors)} errors in site_search.json)'}")
     if findings:
         print("CONTENT TRIAGE  (prompts for a human reader, not verdicts)")
-        for k in ("number", "term", "phrase", "quote", "apparatus", "uncited", "other-work", "scope", "voice"):
+        for k in ("number", "term", "phrase", "quote", "apparatus", "uncited", "other-work", "scope", "voice", "spelling"):
             print(f"  {k:<11} {kinds.get(k, 0)}")
         hinted = sum(1 for fs in findings.values() for f in fs if f.hint.startswith("found at"))
         print(f"  …of which the missing item occurs within {NEAR} pages of the citation: {hinted}")

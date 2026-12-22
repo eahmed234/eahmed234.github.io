@@ -95,6 +95,33 @@ class Matching(unittest.TestCase):
         self.assertIn("4:320", first)
 
 
+class Spelling(unittest.TestCase):
+    def test_house_spelling(self):
+        raw = ("---\ntitle: x\naliases:\n  - Medina\nlocation: Medina\n---\n"
+               "By God, the God-fearing left Madinah.\nThere is no god but Allāh, in Madīnah.\nThe Meccans.\n")
+        self.assertEqual([f.line for f in audit.spelling_findings("x", raw)], [5, 7, 9])
+
+    def test_every_note_keeps_it(self):
+        bad = [(n, f.line) for n, x in audit.load_notes()[0].items() for f in audit.spelling_findings(n, x["raw"])]
+        self.assertEqual(bad, [])
+
+
+class OwnLedgers(unittest.TestCase):
+    def own(self, name, ledger, pages, feeds=()):
+        L = (ledger, "", [], {("S", 5): set(pages)}, list(feeds))
+        return audit.split_ledgers(name, "event", [L], {("S", 5): set(range(382, 409))})[0]
+
+    def test_a_ledger_that_touches_one_page_is_not_the_notes_own(self):
+        self.assertFalse(self.own("Ghazwat X", "S 4.345 Umm Y.md", [397]))
+
+    def test_a_ledger_of_most_of_the_chapter_is(self):
+        self.assertTrue(self.own("Ghazwat X", "S 5.389b Ghazwat Z.md", range(389, 408)))
+
+    def test_a_ledger_named_for_the_note_or_feeding_it_is(self):
+        self.assertTrue(self.own("Ghazwat X", "S 5.382a Ghazwat X.md", [382]))
+        self.assertTrue(self.own("Ghazwat X", "S 4.345 Umm Y.md", [397], ["Ghazwat X"]))
+
+
 class SpotCheckSheet(unittest.TestCase):
     def test_editors_notes_reach_the_sheet_apart(self):
         import spot_check

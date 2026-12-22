@@ -110,7 +110,7 @@ FIELDS = {
         (["date_hijri"], "Date"), (["date_gregorian"], "Date (CE)"), (["date_period"], "Period"),
         (["duration"], "Duration"), (["location", "locations"], "Location"),
         (["leader"], "Commander"), (["commanders_muslim"], "Muslim command"),
-        (["standard_bearer"], "Standard-bearer"), (["deputy_in_medina", "deputy_medina"], "Deputy in Medina"),
+        (["standard_bearer"], "Standard-bearer"), (["deputy_in_medina", "deputy_medina"], "Deputy in Madīnah"),
         (["adversaries"], "Opponents"), (["commanders_enemy"], "Opposing command"),
         (["forces_muslim", "strength_muslim"], "Muslim strength"),
         (["forces_enemy", "strength_enemy"], "Opposing strength"),
@@ -153,7 +153,7 @@ ROLE_TAGS = {
     "ansari": "Anṣārī", "naqib": "Naqīb at al-ʿAqabah", "martyr": "Martyr", "shahid": "Martyr",
     "caliph": "Caliph", "sahabiyyah": "Ṣaḥābiyyah", "early_convert": "Early convert",
     "ghazwah": "Ghazwah", "sariyyah": "Sariyyah", "wufud": "Delegations",
-    "makkan_era": "Makkan era", "madinan_era": "Madinan era",
+    "makkan_era": "Makkan era", "madinan_era": "Madīnan era",
 }
 
 
