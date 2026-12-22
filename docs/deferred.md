@@ -551,3 +551,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · I8.299.02, I8.299.03 — the mothers given for Umm al-Faḍl and Lubābah al-Ṣughrā differ from *Subul* 11:207, which calls them Maymūnah's full sisters; reading taken: each as printed, a note calls them sisters without "full" unless it reports the difference
 - 2026-12-22 · ledger · B11.250.01 — «في هذه السنة» is not named on the page (the year heading at 11:227 is 51); reading taken: "in this year", the year not stated from this line
 - 2026-12-22 · verify · I8.322.03 — whose brother «فروة أخيه» is (Abū Ruhm's or Ḥuwayṭib's) is unclear; reading taken: the page's order kept, "Farwah, his brother"
+- 2026-12-22 · fix · I 8:324 — «والأول أثبت» (Ibn Ḥajar's preference) does not say whether 49 or 51 is meant; reading taken: the note names no preferred year and leaves the verdict out
