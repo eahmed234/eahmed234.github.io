@@ -490,3 +490,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · I8.73.09 — the print has «جريرية» where the same sentence ends «جويرية»; reading taken: the report is about her, the print kept in the snippet
 - 2026-12-22 · ledger · I8.74.01 — «ووقع لنا بعلو» names no report; reading taken: al-Tirmidhī's report just before it
 - 2026-12-22 · ledger · I8.74.09 — «دخلت علي رسول الله» can be her entering upon him or his coming in to her; reading taken: only the question «هل من طعام؟» is given, neither said
+- 2026-12-22 · ledger · S11.210.05 — the page does not mark where Ibn Abī Khaythamah's words end; reading taken: only the marriage to Musāfiʿ is attributed to him, the captivity is stated plainly
+- 2026-12-22 · ledger · S11.210.13 — «فأعتقوا بأيديهم» is doubtful wording; reading taken: they freed those of Banū al-Muṣṭaliq in their hands
+- 2026-12-22 · ledger · S11.211.11 — «لأنه تزوجها سنة عشرين» is evidently corrupt; reading taken: the age of seventy and the variant «بنت عشرين سنة» as printed, the clause not to be used
