@@ -208,6 +208,10 @@ Editor's note: Buṣrā is the city of Ḥawrān, with a citadel and districts, 
 > واختلفوا في المراد بهم على أقوال: أصحها وأشهرها أنهم الأكارون، أي الفلاحون والزراعون. ومعناه إن عليك إثم رعاياك الذين يتبعونك وينقادون بانقيادك … الثاني أنهم اليهود والنصارى، وهم أتباع عبد الله بن أريس الذي تنسب إليه الأروسية من النصارى … الثالث أنهم الملوك الذين يقودون الناس إلى المذاهب الفاسدة ويأمرونهم بها
 Editor's note: there are views on who the *arīsiyyīn* are: the soundest and best known, that they are the tillers, i.e. peasants and farmers, meaning "upon you is the sin of your subjects who follow you"; second, that they are the Jews and Christians who follow ʿAbdullāh b. Arīs, to whom the Arūsiyyah among the Christians are ascribed; third, that they are the kings who lead people to corrupt doctrines and command them to these.
 
+### M1773.15 · taḥqīq · gloss
+> (بني الأصفر) بنو الأصفر هم الروم.
+Editor's note: Banū al-Aṣfar are the Romans.
+
 ### M1774.01 · matn · plain
 > أن نبي الله صلى الله عليه وآله وسلم كتب إلى كسرى، وإلى قيصر، وإلى النجاشي، وإلى كل جبار، يدعوهم إلى الله تعالى. وليس بالنجاشي الذي صلى عليه النبي صلى الله عليه وآله وسلم
 Anas: the Prophet of Allah ﷺ wrote to Kisrā, to Qayṣar, to the Negus and to every tyrant (*jabbār*), calling them to Allah; and he was not the Negus over whom the Prophet ﷺ prayed.
