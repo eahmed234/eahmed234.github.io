@@ -69,6 +69,12 @@ python3 ../site_nav.py ../public
 # names; fails the build if a query listed under "expect" in site_search.json no longer matches (see site_search.py)
 python3 ../site_search.py ../public
 
+# The feed lists the newest notes only (no tag or index pages); see site_feed.py
+python3 ../site_feed.py ../public
+
+# Arabic inside English text is marked lang="ar" dir="rtl" (site_arabic.py)
+python3 ../site_arabic.py ../public
+
 # An alias that slugifies to nothing (an Arabic-only alias such as «الإصابة») makes Quartz write a redirect
 # named ".html". GitHub Pages serves that file for "/" (as application/octet-stream), so remove it.
 rm -f ../public/.html
@@ -89,5 +95,8 @@ if not src:
 shutil.copyfile(os.path.join(pub, src), os.path.join(pub, "index.html"))
 print(f"Mapped {src} -> index.html")
 '
+
+# 8. Refuse to deploy if anything from the repository that is not meant to be public reached public/
+python3 ../site_publish.py ../public
 
 echo "=== Build Completed Successfully! Output in public/ ==="

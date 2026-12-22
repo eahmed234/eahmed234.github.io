@@ -1,0 +1,108 @@
+"""Regression tests for audit.py against the real EPUBs in sources/.
+
+    python3 -m unittest discover tests
+"""
+import argparse
+import contextlib
+import io
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import audit
+
+PRINTED_NOWHERE = {7123, 7125}          # Bukhārī numbers whose text the EPUB does not have
+
+INDEX = audit.load_or_build_indices()
+AUDITOR = audit.Auditor(INDEX, *audit.load_notes())
+
+
+def printed(book, ref):
+    """What --page prints."""
+    out = io.StringIO()
+    with contextlib.redirect_stdout(out):
+        audit.print_pages(argparse.Namespace(page=[book, str(ref)], out=None, tashkil=False, reindex=False, whole_pages=False))
+    return out.getvalue()
+
+
+class Hadith(unittest.TestCase):
+    def test_every_bukhari_number_resolves(self):
+        found = {int(n) for n in audit.make_corpora(INDEX)["K"].hadith}
+        self.assertEqual(set(range(1, 7564)) - found, PRINTED_NOWHERE)
+
+    def test_a_neighbour_is_not_served_under_a_number(self):
+        self.assertNotIn("٣٠٠ -", printed("K", 299))
+        self.assertIn("٣٠٠ -", printed("K", 300))
+
+    def test_editors_notes_are_tahqiq(self):
+        text = printed("M", 1779)
+        matn, mark, notes = text.partition("── taḥqīq")
+        self.assertTrue(mark)
+        self.assertIn("هذا مصرع فلان", matn)
+        self.assertNotIn("قال العلماء", matn)
+        self.assertIn("قال العلماء", notes)
+
+    def test_isabah_footnotes_are_tahqiq(self):
+        matn, _, notes = printed("I", "1:173").partition("── taḥqīq")
+        self.assertNotIn("أسد الغابة ت ١٧", matn)
+        self.assertIn("أسد الغابة ت ١٧", notes)
+
+
+class Quotes(unittest.TestCase):
+    CITES = "*Ṣaḥīḥ Muslim*, no. 1779."
+
+    def findings(self, quote):
+        out = []
+        AUDITOR.check_quote("test", 1, quote, audit.parse_citations(self.CITES), out)
+        return out
+
+    def test_verbatim_quote_passes(self):
+        self.assertEqual(self.findings("لو أمرتنا أن نخيضها البحر لأخضناها"), [])
+        self.assertEqual(self.findings("لو أمرتنا أن نخيضها البحر … إلى برك الغماد لفعلنا"), [])
+
+    def test_altered_quote_is_flagged(self):
+        self.assertTrue(self.findings("لو أمرتنا أن لا نخيضها البحر لأخضناها"))
+
+    def test_spliced_quote_is_flagged(self):
+        self.assertTrue(self.findings("لو أمرتنا أن نخيضها البحر لفعلنا"))
+
+
+class Matching(unittest.TestCase):
+    def test_numbers_in_a_list_stay_apart(self):
+        got = audit.arabic_numbers("سبعة وتسعة واثنا عشر")
+        self.assertTrue({7, 9, 12} <= got, got)
+
+    def test_number_written_smallest_first(self):
+        for text, number in {"ستون وثلاثمائة نصب": 360, "خمس وعشرون ومائة": 125, "ألف وأربعمائة": 1400,
+                             "ثلاثة آلاف": 3000, "ثلاثة آلاف ومائتين وخمسين": 3250, "ثلاثمائة وستون": 360,
+                             "سبعمائة وخمسون": 750, "اثني عشر ألفا": 12000, "ثلاثمائة وبضعة عشر": 300}.items():
+            self.assertIn(number, audit.arabic_numbers(text), text)
+
+    def test_accusative_number(self):
+        self.assertIn(58, audit.arabic_numbers("توفي وهو ابن ثمانيا وخمسين"))
+
+    def test_yahya(self):
+        rx = audit.translit_regex("Yaḥyā")
+        self.assertRegex(audit.ar_skeleton("ويحيى بن زكريا"), rx)
+
+    def test_definition_commentary_is_not_a_claim(self):
+        raw = ("He came from Yemen.[^s4.319][^s4.320]\n\n"
+               "[^s4.319]: *Subul al-Hudā*, 4:319; the report of Zubayr is from Mālik.\n"
+               "[^s4.320]: *Subul al-Hudā*, 4:320.\n")
+        first = audit.expand_footnotes(raw)[0]
+        self.assertNotIn("Zubayr", first)
+        self.assertIn("4:320", first)
+
+
+class SpotCheckSheet(unittest.TestCase):
+    def test_editors_notes_reach_the_sheet_apart(self):
+        import spot_check
+        cites = audit.parse_citations("*Ṣaḥīḥ Muslim*, no. 1779, editor's note (taḥqīq)")
+        (_, matn, notes), = spot_check.page_blocks(audit.make_corpora(INDEX), cites)
+        self.assertNotIn("قال العلماء", matn)
+        self.assertIn("قال العلماء", notes)
+
+
+if __name__ == "__main__":
+    unittest.main()

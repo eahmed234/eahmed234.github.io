@@ -73,10 +73,91 @@ BOOK_LABEL = {k: v["label"] for k, v in SOURCES.items()}
 BIDAYAH_FROM = (8, 79)
 # Ḥadīth number at the start of a report: al-Bukhārī "٦٨٨٧ - …"; Muslim (ʿAbd al-Bāqī) "١٣٠ - (٧٦) …",
 # where the bracketed number is the standard one.
+# Muslim prints the running number before the bracketed one in several shapes: «١ - (n)», «١ م - (n)»,
+# «١ - م- (n)», «١ - ٠ (n)»; and «(n/ m)» for one report that carries two numbers.
+_M_PREFIX = r"(?:[٠-٩]+[ \t]*(?:م[ \t]*)?-[ \t]*(?:م[ \t]*-?[ \t]*|٠[ \t]*)?)"
+_M_NUMBER = r"(?:م-?[ \t]*)?\([ \t]*([٠-٩]+)(?:[ \t]*/[ \t]*([٠-٩]+))?[ \t]*\)"
 HADITH_START = {
     "K": re.compile(r"^([٠-٩]+)\s*-"),
-    "M": re.compile(r"^(?:[٠-٩]+\s*-\s*)?\(([٠-٩]+)\)"),
+    "M": re.compile("^" + _M_PREFIX + "?" + _M_NUMBER),
 }
+_M_MARK = re.compile(r"(?:^|(?<=\s))(" + _M_PREFIX + ")?" + _M_NUMBER)
+# al-Bukhārī also numbers inside a paragraph («… ٣٠٠ - وكان …») and jointly («٤٠٨ - ٤٠٩ -», «٤٢٤٦ ٤٢٤٧ -»).
+_K_ONE = r"[٠-٩]+(?:[ \t]*\([ \t]*م[ \t]*\))?"
+_K_MARK = re.compile(r"(?<![٠-٩/⦗])" + _K_ONE + r"(?:[ \t]*[-–ـ]?[ \t]*" + _K_ONE + r")*[ \t]*[-–ـ]?")
+# Faults of these two EPUBs, each checked against its text: (book, printed number, opening words) → the
+# numbers that the report really carries.
+_NUMBER_FIXES = {
+    ("K", 3027, ""): (3027, 3028),            # 3028 is not numbered apart: it is inside 3027
+    ("K", 4515, ""): (4513, 4514, 4515),      # likewise 4513 and 4514
+    ("K", 3934, "قال: فحدثت"): (4034,),       # misprint
+    ("K", 6592, "حدثنا علي"): (6591,),        # misprint
+    ("M", 4575, ""): (2575,),                 # misprint
+}
+
+
+def _fix_numbers(book, nums, after):
+    for (b, printed, opening), real in _NUMBER_FIXES.items():
+        if b == book and nums == [printed] and after.startswith(opening):
+            return list(real)
+    return nums
+
+
+def report_markers(book, text):
+    """[(start, numbers, flag)] for every report number printed in the text. flag: for al-Bukhārī, a
+    second report under the same number «(م)»; for Muslim, the running number that opens a report."""
+    out = []
+    for m in (_K_MARK if book == "K" else _M_MARK).finditer(text):
+        after = _TASHKIL.sub("", text[m.end():m.end() + 160]).lstrip(" \t-–ـ\n")
+        if book == "K":
+            g = m.group(0)
+            found = re.findall(r"[٠-٩]+", g)
+            if len(found) < 2 and not re.search(r"[-–ـم]", g):
+                continue
+            nums = [int(x) for x in found]
+            if len(nums) == 1 and nums[0] <= 200 and (not after or after.startswith(("باب", "كتاب"))):
+                out.append((m.start(), [], False))     # a chapter's number: ends a report, opens none
+                continue
+            flag = "م" in g
+        else:
+            nums = [int(x) for x in m.groups()[1:] if x]
+            flag = bool(m.group(1))
+            if after.startswith(("باب", "كتاب", "النهي ")):
+                nums = []                               # «(٤) باب …» numbers a chapter
+        out.append((m.start(), _fix_numbers(book, nums, after), flag))
+    return out
+
+
+def _clean(fragment):
+    """Paragraph HTML → text. Some files carry tags escaped as text (&lt;a href…&gt;, <hadeeth-230>)."""
+    txt = html.unescape(re.sub(r"<[^>]+>", " ", fragment))
+    if re.fullmatch(r"\s*<hr\s*/?>\s*", txt):
+        return "<hr>"
+    return re.sub(r"[ \t]+", " ", re.sub(r"</?[a-zA-Z][^<>]*>", " ", txt)).strip()
+
+
+# A chain of transmission after Muslim's editor's commentary is the author's text again.
+_CHAIN = re.compile(r"(?:[٠-٩]+\s*(?:م\s*)?-.{0,12}\(|و?حدثنا|و?حدثني|و?حدثناه|و?حدثنيه|و?[أا]خبرنا)")
+
+
+def page_paragraphs(book, data):
+    """[(is editors' note, text, tag)] of one EPUB file. Notes are marked class="hamesh", or (al-Iṣābah, Muslim)
+    follow a paragraph holding only an escaped <hr>."""
+    out, foot = [], False
+    for m in re.finditer(r"<(p|h\d)([^>]*)>(.*?)</\1>", data, re.S):
+        txt = _clean(m.group(3))
+        if txt == "<hr>":
+            foot = True
+            continue
+        if not txt or PAGE_RE.search(txt) or txt.startswith("كتاب سبل الهدى"):
+            continue
+        if foot and book == "M" and _CHAIN.match(_TASHKIL.sub("", txt)):
+            foot = False
+        hamesh = "hamesh" in m.group(2)
+        if hamesh and book == "K" and re.match(r"[٠-٩]+\s*-\s*\[", txt):
+            hamesh = False                      # a report in brackets (some narrations only), not a note
+        out.append((foot or hamesh, txt, m.group(1)))
+    return out
 BROAD_RANGE = 12          # a citation spanning more pages than this is not content-checked
 NEAR = 3                  # how far either side of a citation to look for a "found at" hint
 
@@ -94,7 +175,7 @@ def _mtime(p):
         return 0
 
 
-INDEX_FORMAT = 3   # bump to force a rebuild of .index_cache.json when the index layout changes
+INDEX_FORMAT = 4   # bump to force a rebuild of .index_cache.json when the index layout changes
 
 
 def _file_order(fname):
@@ -123,20 +204,29 @@ def build_epub_index(epub_path, name, book=None):
     out = {"pages": index, "max_pages": vol_max, "mtime": _mtime(epub_path), "format": INDEX_FORMAT}
     if book in HADITH_START:
         # ḥadīth number → the pages it occupies (from its first page to the page before the next number)
-        rx, digits = HADITH_START[book], str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
-        hadith, current = {}, None
+        rx = HADITH_START[book]
+        hadith, current = {}, []
         for v, p, data in sorted(ordered, key=lambda x: (x[0], x[1])):
             key = f"{v}:{p}"
-            if current and key not in hadith[current] and len(hadith[current]) < 6:
-                hadith[current].append(key)
-            for para in re.findall(r"<p(?![^>]*hamesh)[^>]*>(.*?)</p>", data, re.S):
-                t = html.unescape(re.sub(r"<[^>]+>", "", para)).strip()
-                hm = rx.match(t)
-                if hm:
-                    current = str(int(hm.group(1).translate(digits)))
-                    pages = hadith.setdefault(current, [key])
-                    if key not in pages:              # a sub-report of the same number further on (Muslim)
-                        pages.append(key)
+            for n in current:
+                if key not in hadith[n] and len(hadith[n]) < 6:
+                    hadith[n].append(key)
+            for note, t, tag in page_paragraphs(book, data):
+                if note or tag != "p":
+                    continue
+                if book == "K":
+                    groups = [nums for _, nums, _ in report_markers(book, t)]
+                else:
+                    hm = rx.match(t)
+                    if hm and _TASHKIL.sub("", t[hm.end():]).lstrip(" -–").startswith(("باب", "كتاب")):
+                        hm = None                     # «(٤) باب …» numbers a chapter, not a report
+                    groups = [_fix_numbers(book, [int(x) for x in hm.groups() if x], "")] if hm else []
+                for nums in filter(None, groups):
+                    current = [str(n) for n in nums]
+                    for n in current:
+                        pages = hadith.setdefault(n, [key])
+                        if key not in pages:          # a sub-report of the same number further on (Muslim)
+                            pages.append(key)
         out["hadith"] = hadith
     return out
 
@@ -188,29 +278,44 @@ class Corpus:
     def has(self, vol, page):
         return f"{vol}:{page}" in self.pages
 
-    def raw(self, vol, page):
-        """(matn, tahqiq) as readable text, or None."""
-        key = f"{vol}:{page}"
-        if key in self._raw:
-            return self._raw[key]
-        fnames = self.pages.get(key)
+    def paragraphs(self, vol, page):
+        """[(is editors' note, text)] of a printed page, in reading order, or None."""
+        fnames = self.pages.get(f"{vol}:{page}")
         if not fnames:
-            self._raw[key] = None
             return None
         if isinstance(fnames, str):
             fnames = [fnames]
         if self._zip is None:
             self._zip = zipfile.ZipFile(self.path)
-        data = "\n".join(self._zip.read(f).decode("utf-8", errors="ignore") for f in fnames)
-        matn, tahqiq = [], []
-        for m in re.finditer(r"<(p|h\d)([^>]*)>(.*?)</\1>", data, re.S):
-            txt = html.unescape(re.sub(r"<[^>]+>", " ", m.group(3)))
-            txt = re.sub(r"[ \t]+", " ", txt).strip()
-            if not txt or PAGE_RE.search(txt) or txt.startswith("كتاب سبل الهدى"):
-                continue
-            (tahqiq if "hamesh" in m.group(2) else matn).append(txt)
-        self._raw[key] = ("\n".join(matn), "\n".join(tahqiq))
+        out = []
+        for f in fnames:
+            out += page_paragraphs(self.book, self._zip.read(f).decode("utf-8", errors="ignore"))
+        return out
+
+    def raw(self, vol, page):
+        """(matn, tahqiq) as readable text, or None."""
+        key = f"{vol}:{page}"
+        if key not in self._raw:
+            paras = self.paragraphs(vol, page)
+            self._raw[key] = None if paras is None else (
+                "\n".join(t for note, t, _ in paras if not note), "\n".join(t for note, t, _ in paras if note))
         return self._raw[key]
+
+    def report(self, number):
+        """One ḥadīth: (page keys, its text or None, the editor's notes printed with it, the number it
+        continues if it starts inside another report's paragraph)."""
+        keys = self.hadith.get(str(number)) or []
+        lines = []
+        for k in keys:
+            for note, t, _ in self.paragraphs(*map(int, k.split(":"))) or []:
+                lines += [(_NOTE_MARK if note else "") + x for x in t.split("\n")]
+        text = "\n".join(lines)
+        rep_ = extract_report(self.book, number, text)
+        if rep_ is None:
+            return keys, None, "", None
+        body = [l for l in rep_.split("\n") if not l.startswith(_NOTE_MARK)]
+        notes = [l[1:] for l in rep_.split("\n") if l.startswith(_NOTE_MARK)]
+        return keys, "\n".join(body).strip(), "\n".join(notes), report_continues(self.book, number, text)
 
     def norm(self, vol, page):
         """(matn, tahqiq) normalised for skeleton matching, plus number sets."""
@@ -224,6 +329,7 @@ class Corpus:
                     "matn": ar_skeleton(r[0]), "tahqiq": ar_skeleton(r[1]),
                     "matn_words": ar_words(r[0]), "tahqiq_words": ar_words(r[1]),
                     "nums": arabic_numbers(r[0] + "\n" + r[1]),
+                    "quotable": quote_letters(r[0] + "\n" + r[1]),
                 }
         return self._norm[key]
 
@@ -249,6 +355,29 @@ def ar_skeleton(text):
     return re.sub(r"(.)\1+", r"\1", s)
 
 
+# Formulas of blessing, which a quotation may carry or drop as the edition does or not.
+_HONORIFICS = re.compile(
+    r"صلي الله (?:تعالي )?عليه(?: و ?اله)?(?: وصحبه)? ?وسلم|رضي الله (?:تعالي )?عن(?:هما|هم|هن|ها|ه)|"
+    r"عليه(?:ما)? (?:الصلاه و)?السلام|رحمه الله(?: تعالي)?")
+
+
+def quote_letters(text):
+    """Letters of a text for matching a quotation: vocalisation, punctuation, digits, spacing and honorific
+    formulas apart. Doubled letters are kept (لله is not له)."""
+    words = " ".join(re.findall(r"[ء-ي]+", ar_norm_word(text)))
+    return _HONORIFICS.sub("", words).replace(" ", "")
+
+
+def _in_order(parts, hay):
+    pos = 0
+    for q in parts:
+        pos = hay.find(q, pos)
+        if pos < 0:
+            return False
+        pos += len(q)
+    return True
+
+
 def ar_words(text):
     return [re.sub(r"(.)\1+", r"\1", w) for w in re.findall(r"[ء-ي]+", ar_norm_word(text))]
 
@@ -267,6 +396,11 @@ for _v, _ws in {
 }.items():
     for _w in _ws.split():
         _AR_NUM[_w] = _v
+# The accusative «ثلاثا»، «أربعا»، «ثانيا»: the same number with an alif. (Not «أحدا», which is "anyone".)
+for _w in "ثلاث اربع خمس ست سبع تسع عشر ثلث ثاني ثالث رابع خامس سادس سابع ثامن تاسع عاشر".split():
+    _AR_NUM[_w + "ا"] = _AR_NUM[_w]
+_AR_NUM["ثمانيا"] = 8
+_AR_NUM["واحدا"] = 1
 _AR_PREFIXES = ("وال", "بال", "فال", "لل", "ال", "و", "ف", "ب", "ل", "ك")
 
 
@@ -279,39 +413,58 @@ def _ar_num_value(w):
     return None
 
 
+# Numbers that are not part of the text: footnote marks [(١)], page breaks ⦗٥٤⦘, report numbers.
+_MARKS_NOT_NUMBERS = re.compile(
+    r"\[?\(\s*\^?[0-9]{1,4}(?:\s*/\s*[0-9]+)?\s*\)\]?|⦗\s*[0-9]+\s*⦘|(?m:^\s*[0-9]+(?:\s*م)?\s*-(?:\s*م\s*-?)?)")
+
+
 def arabic_numbers(text):
-    """Every number expressible from the page: digits, number words, and compounds."""
+    """Every number expressible from the page: digits, number words, and compounds. Words join into one
+    number only as Arabic builds it (اثنا عشر، أربع وخمسين، ألف وأربعمائة، ستون وثلاثمائة), so a list stays a list."""
     out = set()
-    t = text.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789"))
+    t = _MARKS_NOT_NUMBERS.sub(" ", text.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")))
     for d in re.findall(r"\d+", t):
         out.add(int(d))
     words = re.findall(r"[ء-ي]+", ar_norm_word(t))
-    total = cur = 0
-    in_seq = False
+    total = hundred = small = 0
+    last = None                                   # what the number so far ends in
     for w in words:
-        base = w[1:] if w.startswith("و") and len(w) > 2 and _ar_num_value(w[1:]) is not None else w
-        v = _ar_num_value(base)
+        waw = w.startswith("و") and len(w) > 2 and _ar_num_value(w[1:]) is not None
+        v = _ar_num_value(w[1:] if waw else w)
         if v is None:
-            if in_seq:
-                out.add(total + cur)
-            total = cur = 0
-            in_seq = False
+            total = hundred = small = 0
+            last = None
             continue
-        in_seq = True
         out.add(v)
-        if v == 1000:
-            total += (cur or 1) * 1000
-            cur = 0
-        elif v == 2000:
-            total += 2000
-            cur = 0
-        elif v == 100:
-            cur = (cur or 1) * 100
+        after_big = waw and last in ("hundred", "thousand")
+        if v >= 1000:
+            if waw and last in ("unit", "teen", "tens", "hundred") and not total:
+                total = v                             # smallest first: خمس وعشرون وألف
+            else:
+                total += max(hundred + small, 1) * 1000 if v == 1000 else v
+                hundred = small = 0
+            last = "thousand"
+        elif v == 100 and last in ("unit", "teen") and not waw:
+            hundred, small, last = small * 100, 0, "hundred"            # ثلاث مائة، أربع عشرة مائة
         else:
-            cur += v
-        out.add(total + cur)
-    if in_seq:
-        out.add(total + cur)
+            if v >= 100:
+                # after a thousand, or smallest first: ستون وثلاثمائة، خمس وعشرون ومائة
+                joins, kind = last is None or (waw and last != "hundred" and not hundred), "hundred"
+            elif v == 10:
+                joins = last is None or after_big or (last == "unit" and not waw)      # اثنا عشر
+                kind = "teen"
+            elif v >= 20:
+                joins, kind = last is None or after_big or (last == "unit" and waw), "tens"
+            else:
+                joins, kind = last is None or after_big or (last == "tens" and waw), "unit"
+            if not joins:
+                total = hundred = small = 0
+            if kind == "hundred":
+                hundred = v
+            else:
+                small += v
+            last = kind
+        out.add(total + hundred + small)
     return out
 
 
@@ -358,7 +511,8 @@ def english_numbers(text):
         elif w == "and" and in_seq and cur % 100 == 0 and cur:
             continue                                     # "two hundred and five"
         else:
-            if in_seq:
+            # "two" is left out: Arabic says it with the dual noun (ركعتين), which carries no number word
+            if in_seq and total + cur != 2:
                 found.add(total + cur)
             total = cur = 0; in_seq = False
     found.discard(0); found.discard(1)
@@ -412,7 +566,19 @@ not who which or o my your our their them him me us i what when if then so but n
 
 
 def translit_regex(word, vocalized=False):
-    """IJMES word → regex over the Arabic skeleton (None if too short to be informative)."""
+    """IJMES word → regex over the Arabic skeleton (None if too short to be informative). An English
+    plural of a transliterated word (rakʿahs, ḥadīths) matches its singular too."""
+    bare = word.strip("*_.,;:()\"“”[]!?«»")
+    if len(bare) > 4 and re.search(r"[hbdfjklmnqrt]s$", bare) and any(c in _DIACRITICS for c in bare):
+        one = _translit_one(bare[:-1], vocalized)
+        if one is None:
+            return None
+        whole = _translit_one(word, vocalized)
+        return f"(?:{whole}|{one})" if whole else one
+    return _translit_one(word, vocalized)
+
+
+def _translit_one(word, vocalized):
     w = word.lower().strip("*_.,;:()\"“”[]!?«»")
     w = re.sub(r"(?:'|’)s$", "", w)
     if not w or w in GENERIC:
@@ -463,7 +629,9 @@ def translit_regex(word, vocalized=False):
         elif ch in _HAMZA:
             units.append((None, "[اوي]?"))      # hamza seat: أ / ؤ / ئ normalise to ا / و / ي
         elif ch == "ā":
-            units.append((None, "ا" if start else ("[اي]" if last else "ا?")))
+            # «يحيى»: ي ي collapse in the skeleton, so the final letter may be gone
+            after_y = bool(units) and units[-1][0] == "ي"
+            units.append((None, "ا" if start else ("[اي]" + ("?" if after_y else "") if last else "ا?")))
         elif ch in "aiueo":
             if start:
                 units.append(("ا", "ا"))
@@ -556,7 +724,8 @@ class Citation:
 
     def label(self):
         if self.numbers:
-            return f"{BOOK_LABEL[self.book]} no. " + ", ".join(map(str, self.numbers))
+            return (f"{BOOK_LABEL[self.book]} no. " + ", ".join(map(str, self.numbers))
+                    + (" (taḥqīq)" if self.tahqiq else ""))
         parts = []
         for v, a, b in self.refs:
             parts.append(f"{v}:{a}" + (f"–{b}" if b != a else ""))
@@ -616,6 +785,7 @@ def parse_citations(line):
             hm = _T_HADITH.match(tail)
             if hm:
                 c.numbers = [int(x) for x in re.findall(r"\d+", hm.group(1))]
+                c.tahqiq = bool(_T_NOTE.search(tail)) and "taḥqīq" in tail
                 c.end = end + (1 if end < len(line) and line[end] == ")" and "(" in line[start:tail_start + 1] else 0)
                 c.text = line[c.start:c.end]
                 cites.append(c)
@@ -805,6 +975,30 @@ def build_name_words(notes, aliases):
     return words
 
 
+_PROPHET = re.compile(r"\[\[Muḥammad b\. ʻAbdullah(?:\|[^\]]*)?\]\]|Muḥammad b\. ʿAbdull[āa]h(?= ﷺ)")
+# Another work given with its own page or number in a footnote that is not the editors' apparatus.
+_DIRECT = re.compile(r"\d+\s*:\s*\d+|\bno\.\s*\d")
+
+
+def footnote_findings(bname, raw):
+    """Finding('other-work') for a definition that cites a book outside the five by page or number."""
+    out = []
+    for i, line in enumerate(raw.split("\n"), 1):
+        m = FOOTDEF_RE.match(line)
+        if not m or "taḥqīq" in m.group(2) or _citations_only(m.group(2)) == m.group(2):
+            continue                                  # (a definition kept whole is checked in the line itself)
+        d = m.group(2)
+        if re.search(r"apud|as cited|cited (?:by|in)|quoted|via|transmitted", d, re.I):
+            continue
+        for om in OTHER_WORK_RE.finditer(d):
+            if om.group(0).startswith(("Qur", "Q.", "Sūra", "Ṣaḥīḥ")):
+                continue
+            if _DIRECT.match(d[om.end():].lstrip("*, ")):
+                out.append(Finding(bname, i, "other-work", f"{om.group(0)} cited by its own page in a footnote", d))
+                break
+    return out
+
+
 def plain(text):
     """Strip markdown, keep wikilink display text."""
     t = re.sub(r"\[\[([^\]|]+)\|([^\]]+)\]\]", r"\2", text)
@@ -893,15 +1087,16 @@ class Auditor:
         return pool
 
     def _near(self, cites, test):
-        """Look a few pages either side of each citation for something test() accepts."""
-        for c in cites:
-            for v, a, b in c.refs:
-                if b - a > BROAD_RANGE:
-                    continue
-                for p in list(range(a - NEAR, a)) + list(range(b + 1, b + NEAR + 1)):
-                    n = self.corp[c.book].norm(v, p)
-                    if n and test(n):
-                        return f"found at {BOOK_LABEL[c.book]} {v}:{p}"
+        """Look a few pages either side of each citation, nearest first, for something test() accepts."""
+        for d in range(1, NEAR + 1):
+            for c in cites:
+                for v, a, b in c.refs:
+                    if b - a > BROAD_RANGE:
+                        continue
+                    for p in (a - d, b + d):
+                        n = self.corp[c.book].norm(v, p)
+                        if n and test(n):
+                            return f"found at {BOOK_LABEL[c.book]} {v}:{p}"
         return ""
 
     def check_claim(self, note, lineno, claim, cites, out):
@@ -922,7 +1117,7 @@ class Auditor:
                 out.append(Finding(note, lineno, "number", str(num), claim, label, hint))
         # transliterated terms
         reported = set()
-        for kind, words in _term_phrases(claim, self.name_words):
+        for kind, words in _term_phrases(_PROPHET.sub("the Prophet", claim), self.name_words):
             checks = []
             for w in words:
                 low = w.lower().strip(".,;:")
@@ -958,29 +1153,39 @@ class Auditor:
                 out.append(Finding(note, lineno, "apparatus", phrase, claim, label,
                                    "occurs only in the editors' footnotes; cite as n. X (taḥqīq)"))
 
+    def _streams(self, pool):
+        """The cited text as unbroken runs: matn and taḥqīq apart, consecutive pages of a book joined."""
+        runs, prev = [], None
+        for book, v, p in sorted({(b, v, p) for b, v, p, _ in pool}):
+            r = self.corp[book].raw(v, p)
+            if prev != (book, v, p - 1):
+                runs.append(([], []))
+            runs[-1][0].append(r[0])
+            runs[-1][1].append(r[1])
+            prev = (book, v, p)
+        return [s for run in runs for s in (quote_letters("\n".join(run[0])), quote_letters("\n".join(run[1]))) if s]
+
     def check_quote(self, note, lineno, quote, cites, out):
+        """Every part of a «…» quotation (split at …) must stand unbroken, and in order, in one run of
+        the cited text."""
         pool = self._pool(cites)
         if not pool:
             return
-        q = ar_skeleton(quote)
-        if len(q) < 8:
+        parts = [(seg.strip(), quote_letters(seg)) for seg in re.split(r"…|\.{2,}", quote)]
+        parts = [(seg, q) for seg, q in parts if q]
+        if sum(len(q) for _, q in parts) < 8:
             return
-        hay = "".join(n["matn"] + n["tahqiq"] for *_, n in pool)
-        if q in hay:
+        streams = self._streams(pool)
+        if any(_in_order([q for _, q in parts], hay) for hay in streams):
             return
-        qw = [w for w in ar_words(quote) if len(w) >= 3]
-        page_words = set()
-        for *_, n in pool:
-            page_words.update(n["matn_words"]); page_words.update(n["tahqiq_words"])
-        if qw:
-            ratio = sum(1 for w in qw if w in page_words) / len(qw)
-            if ratio >= 0.85:
-                return
+        missing = next(((seg, q) for seg, q in parts if not any(q in hay for hay in streams)), None)
+        if missing:
+            detail = f"not on the cited pages: «{missing[0][:70]}»"
+            hint = self._near(cites, lambda n, q=missing[1]: q in n["quotable"])
         else:
-            ratio = 0
-        hint = self._near(cites, lambda n: q in n["matn"] + n["tahqiq"])
-        out.append(Finding(note, lineno, "quote", f"«{quote.strip()[:70]}» — {int(ratio * 100)}% of words on page",
-                           "", "; ".join(c.label() for c in cites), hint))
+            detail = f"its parts are on the cited pages, but not together in this order: «{quote.strip()[:70]}»"
+            hint = ""
+        out.append(Finding(note, lineno, "quote", detail, "", "; ".join(c.label() for c in cites), hint))
 
     def audit_note(self, bname):
         note = self.notes[bname]
@@ -1065,6 +1270,7 @@ class Auditor:
             trailing = plain(line[prev:])
             if len(re.findall(r"[A-Za-z]", trailing)) > 90 and not in_fm:
                 out.append(Finding(bname, i, "uncited", "text after the last citation on this line", trailing))
+        out.extend(footnote_findings(bname, note["raw"]))
         out.extend(voice_findings(bname, note["raw"]))
         return out
 
@@ -1119,15 +1325,25 @@ def voice_findings(bname, raw):
 FOOTREF_RE = re.compile(r"\[\^([^\]]+)\](?!:)")
 
 
+def _citations_only(definition):
+    """A footnote definition cut down to its citations, so that its own wording is not checked as part of
+    the sentence it is attached to. Kept whole if it holds no citation that resolves to pages."""
+    cites = parse_citations(definition)
+    if not cites or any(not (c.refs or c.numbers) for c in cites):
+        return definition
+    return "; ".join(c.label() for c in cites)
+
+
 def expand_footnotes(raw):
-    """Lines of a note with each footnote reference replaced by "(definition)", and the definition
+    """Lines of a note with each footnote reference replaced by "(its citations)", and the definition
     lines themselves blanked — so a claim is checked against the pages its footnote cites."""
     lines = raw.split("\n")
     defs = {}
     for l in lines:
         m = FOOTDEF_RE.match(l)
         if m:
-            defs[m.group(1)] = m.group(2).strip().replace('"', "'")   # a quote would end the citation span
+            d = m.group(2).strip().replace('"', "'")                   # a quote would end the citation span
+            defs[m.group(1)] = _citations_only(d)
     if not defs:
         return lines
     out = []
@@ -1255,41 +1471,49 @@ def resolve_note(notes, name):
 
 
 _AR_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
-_REPORT_START = {
-    "K": lambda n: re.compile(r"(?:^|\n)\s*" + n + r"\s*-"),
-    "M": lambda n: re.compile(r"(?:^|\n|\s)(?:[٠-٩]+\s*-\s*)?(?:م-?\s*)?\(" + n + r"\)"),
-}
-_NEXT_REPORT = {
-    "K": re.compile(r"\n\s*([٠-٩]+)\s*-"),
-    "M": re.compile(r"(?:^|\n|\s)[٠-٩]+\s*-\s*(?:م-?\s*)?\(([٠-٩]+)\)"),
-}
+_NOTE_MARK = "\x01"       # opens a line that is an editor's note, in the text Corpus.report cuts reports from
+
+
+def _text_markers(book, text):
+    """report_markers, leaving out numbers that stand in editors' notes."""
+    return [(at, nums, flag) for at, nums, flag in report_markers(book, text)
+            if not text.startswith(_NOTE_MARK, text.rfind("\n", 0, at + 1) + 1)]
+
+
+def report_continues(book, number, text):
+    """The number of the report before, when al-Bukhārī's report `number` starts inside its paragraph."""
+    if book != "K":
+        return None
+    marks = _text_markers(book, text)
+    for i, (at, nums, _) in enumerate(marks):
+        if number in nums:
+            mid = text[text.rfind("\n", 0, at) + 1:at].strip()
+            before = [ns[-1] for _, ns, _ in marks[:i] if ns]
+            return before[-1] if before and mid else None
+    return None
 
 
 def extract_report(book, number, text):
     """The text of one ḥadīth cut out of the pages it is on — for Muslim, every sub-report carrying the
     same bracketed number, joined with "…" where other reports come between them — or None."""
-    n = str(number).translate(_AR_DIGITS)
+    number = int(number)
+    marks = _text_markers(book, text)
     segments, pos = [], 0
-    start_re = _REPORT_START[book](n)
-    while True:
-        m = start_re.search(text, pos)
-        if not m:
-            break
-        rest = text[m.start():].lstrip("\n")
-        end = len(rest)
-        for nx in _NEXT_REPORT[book].finditer(rest, 1):
-            if nx.group(1) != n:
-                end = nx.start()
+    for i, (at, nums, flag) in enumerate(marks):
+        if number not in nums or at < pos or (book == "K" and segments and not flag):
+            continue
+        end = len(text)
+        for later, others, opens in marks[i + 1:]:
+            if number not in others and (book == "K" or opens):
+                end = later
                 break
-        seg = rest[:end]
-        lines = seg.rstrip().split("\n")
-        while len(lines) > 1 and re.match(r"\s*(?:[٠-٩]+\s*-\s*)?(?:باب|كتاب)",
-                                          re.sub(r"[\u064B-\u0652\u0670]", "", lines[-1])):
-            lines.pop()                               # a chapter heading belonging to the next report
+        pos = end
+        lines = text[at:end].rstrip().split("\n")
+        body = [i for i, l in enumerate(lines) if not l.startswith(_NOTE_MARK)]
+        while len(body) > 1 and re.match(r"\s*(?:[٠-٩]+\s*-\s*)?(?:باب|كتاب)",
+                                         re.sub(r"[\u064B-\u0652\u0670]", "", lines[body[-1]])):
+            del lines[body.pop()]                     # a chapter heading belonging to the next report
         segments.append("\n".join(lines).strip())
-        pos = m.start() + len(text[m.start():]) - len(rest) + max(end, 1)
-        if book == "K":
-            break
     return "\n…\n".join(segments) if segments else None
 
 
@@ -1339,7 +1563,7 @@ def check_ledgers(corpora):
             if not raws or raws[0] is None:
                 bad.append(f"{where}  {line[4:].split(' ')[0]}: page or report not in the EPUB")
                 continue
-            if SOURCES[book]["kind"] == "hadith":       # the Ṣaḥīḥayn EPUBs do not mark editors' notes apart
+            if SOURCES[book]["kind"] == "hadith":       # either tier: older ledgers label editors' notes matn
                 text = letters("\n".join(r[0] + "\n" + r[1] for r in raws if r))
             else:
                 text = letters("\n".join(r[0 if tier == "matn" else 1] for r in raws if r))
@@ -1759,7 +1983,7 @@ def find_report(words, corpora):
             text = "\n".join((corp.raw(*map(int, k.split(":"))) or ("", ""))[0] for k in keys)
             if want not in ar_skeleton(text):
                 continue
-            rep_ = extract_report(b, num, text) or ""
+            rep_ = corp.report(int(num))[1] or ""
             if want not in ar_skeleton(rep_):
                 continue
             hits += 1
@@ -1998,12 +2222,15 @@ def write_packet(name, notes, aliases, corpora, part=None, lean=False):
         for b, v, p in pages:
             corp = corpora[b]
             if p is None:
-                keys2 = corp.hadith.get(str(v))
+                keys2, rep_, notes_, before = corp.report(v)
                 if not keys2:
                     body.append(f"══════ {BOOK_LABEL[b]} no. {v}: not found ══════\n")
                     continue
-                text = "\n".join((corp.raw(*map(int, k.split(":"))) or ("", ""))[0] for k in keys2)
-                rep_ = extract_report(b, v, text) or text
+                rep_ = rep_ or "\n".join((corp.raw(*map(int, k.split(":"))) or ("", ""))[0] for k in keys2)
+                if before:
+                    rep_ = f"(printed inside no. {before}: read that too, as its chain may carry over)\n" + rep_
+                if notes_:
+                    rep_ += "\n── taḥqīq (editors' notes) ──\n" + notes_
                 body.append(f"══════ {BOOK_LABEL[b]} no. {v} ══════\n" + _TASHKIL.sub("", rep_) + "\n")
                 continue
             r = corp.raw(v, p)
@@ -2138,16 +2365,21 @@ def print_pages(args):
     corp = corpora[book]
     for ref in args.page[1:]:
         if SOURCES[book]["kind"] == "hadith":
-            keys = corp.hadith.get(str(int(ref))) if ref.isdigit() else None
+            keys, report, notes, before = corp.report(int(ref)) if ref.isdigit() else ([], None, "", None)
             if not keys:
-                print(f"══════ {BOOK_LABEL[book]} no. {ref}: not found ══════\n")
+                print(f"══════ {BOOK_LABEL[book]} no. {ref}: not found (no report of this number in the EPUB) ══════\n")
                 continue
             pages = [tuple(map(int, k.split(":"))) for k in keys]
-            text = "\n".join((corp.raw(v, p) or ("", ""))[0] for v, p in pages)
-            report = extract_report(book, int(ref), text)
             if report and not args.whole_pages:
                 print(f"══════ {BOOK_LABEL[book]} no. {ref} — {', '.join(keys)} ══════")
-                print(report + "\n")
+                if str(int(ref)).translate(_AR_DIGITS) not in report:
+                    print("(this edition does not print this number: it is shared with or misprinted as the one shown)")
+                if before:
+                    print(f"(printed inside the paragraph of no. {before}: read that too, as its chain may carry over)")
+                print(report)
+                if notes:
+                    print("── taḥqīq (editors' notes) ──\n" + notes)
+                print()
                 continue
             print(f"══════ {BOOK_LABEL[book]} no. {ref} — on {', '.join(keys)} (other reports may share these pages) ══════")
         else:
@@ -2270,6 +2502,7 @@ def run(args):
     missing_fm, missing_fields, missing_ps, bad_yaml = [], [], [], []
     try:
         import yaml   # Quartz parses frontmatter as strict YAML; parse_frontmatter above is lenient
+        loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)      # libyaml where built: ten times faster
     except ImportError:
         yaml = None
     for b, n in notes.items():
@@ -2297,7 +2530,7 @@ def run(args):
         if yaml:
             fm_text = re.match(r"^---\n(.*?)\n---", raw, re.DOTALL).group(1)
             try:
-                yaml.safe_load(fm_text)
+                yaml.load(fm_text, Loader=loader)
             except yaml.YAMLError as e:
                 mark = getattr(e, "problem_mark", None)
                 where = f"line {mark.line + 2}" if mark else "?"
@@ -2403,6 +2636,9 @@ def run(args):
                 print(f"── {b} ({len(fs)} findings)")
                 for f in fs:
                     print(f.fmt())
+                for ln, line in enumerate(expand_footnotes(notes[b]["raw"]), 1):
+                    if not re.match(r"\s*primary_source:", line) and any(c.broad() for c in parse_citations(line)):
+                        print(f"  L{ln:<4} not content-checked: a cited range is over {BROAD_RANGE} pages")
                 print()
         else:
             ranked = sorted(findings.items(), key=lambda x: -len(x[1]))[:15]

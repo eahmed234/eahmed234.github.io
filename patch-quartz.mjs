@@ -277,4 +277,76 @@ if (searchPatched === 0) {
 }
 console.log(`Patched search in ${searchPatched} file(s): diacritics folded, punctuation split, other names indexed.`);
 
+// 6. Fetch static/contentIndex.json (the text of every note) only when it is first needed, not on every
+//    page view. Quartz's page script starts the fetch at once and its search script indexes the result
+//    before it even wires up the search button. Here fetchData becomes a promise-like object that fetches
+//    on first use, and the search script wires up first and loads the index when search is opened or
+//    typed into, showing a line while it waits. Kept apart from section 5, so that a .quartz already
+//    carrying that patch still gets this one. As above, a pattern that is not found FAILS the build.
+//    (Link prefetching, which also reads the index on every page, is off: prefetch in quartz.config.yaml.)
+function applyEdits(file, mark, edits, what) {
+  let text = fs.readFileSync(file, "utf8");
+  if (text.includes(mark)) return;
+  for (const [from, to] of edits) {
+    const n = text.split(from).length - 1;
+    if (n !== 1) {
+      console.error(`${what} patch: expected 1 occurrence of ${JSON.stringify(from)} in ${file}, found ${n}.`);
+      console.error("Quartz has changed; update section 6 of patch-quartz.mjs.");
+      process.exit(1);
+    }
+    text = text.split(from).join(to);
+  }
+  fs.writeFileSync(file, text);
+}
+
+const renderPageFile = `${prefix}quartz/components/renderPage.tsx`;
+if (!fs.existsSync(renderPageFile)) {
+  console.error(`Lazy index patch: ${renderPageFile} not found.`);
+  process.exit(1);
+}
+applyEdits(renderPageFile, "__nwLazy", [
+  [
+    '`const fetchData = fetch("${contentIndexPath}")` +',
+    '`const fetchData = (function __nwLazy() { var p; function load() { return p || (p = fetch("${contentIndexPath}")` +',
+  ],
+  [
+    '`.catch(e => { console.warn("[Quartz] Could not load ${contentIndexPath} (" + e.message + "); is configuration.contentIndex disabled?"); return {} });` +',
+    '`.catch(e => { p = null; console.warn("[Quartz] Could not load ${contentIndexPath} (" + e.message + ")"); throw e })) }` +\n' +
+      '    `return { then: (a, b) => load().then(a, b), catch: (b) => load().catch(b) } })();` +',
+  ],
+], "Lazy index");
+
+// Injected into a template literal, like section 5: no backslashes, backticks or "${" in these strings.
+const lazyEdits = [
+  // one load however many callers; a failed one can be tried again
+  [
+    "async function Si(){Rt||(Z=await bi(),await ki(),Rt=!0)}",
+    "var __nwLoad=null;function Si(){return Rt?Promise.resolve():__nwLoad||(__nwLoad=(async()=>{Z=await bi(),await ki(),Rt=!0})()" +
+      ".catch(e=>{__nwLoad=null;throw e}))}" +
+      // show a line while loading, and say so if it fails
+      'function __nwWait(box){if(Rt)return Promise.resolve(!0);__nwSay(box,"Loading search…");' +
+      'return Si().then(()=>(__nwSay(box,""),!0),()=>(__nwSay(box,"Search could not load. Check the connection and type again."),!1))}' +
+      'function __nwSay(box,msg){let el=box.querySelector(".search-status");' +
+      'if(!el){el=document.createElement("div");el.className="search-status";el.setAttribute("role","status");box.insertBefore(el,box.querySelector(".search-layout"))}' +
+      "el.textContent=msg;el.hidden=!msg}",
+  ],
+  // wire up the page without waiting for the index
+  ["async function Mn(){Ai(),await Si(),await wi(),Li()}", "async function Mn(){Ai(),await wi(),Li()}"],
+  // opening the search starts the load
+  ['r.setAttribute("aria-expanded","true"),i.focus()}', 'r.setAttribute("aria-expanded","true"),i.focus(),__nwWait(s.parentElement)}'],
+  // text typed before the index arrives is searched when it does (only for what is in the box by then)
+  ["let A=_.target.value;bt=A;", "let A=_.target.value;bt=A;if(!Rt&&A.trim()){if(!await __nwWait(s.parentElement)||i.value!==A)return}"],
+];
+let lazyPatched = 0;
+for (const file of searchFiles) {
+  if (!fs.existsSync(file)) continue;
+  applyEdits(file, "__nwLoad", lazyEdits, "Lazy search");
+  lazyPatched++;
+}
+if (lazyPatched === 0) {
+  console.error("Lazy search patch: @quartz-community/search was not found.");
+  process.exit(1);
+}
+console.log(`Content index loads on first use (search script patched in ${lazyPatched} file(s)).`);
+
 console.log("Quartz node_modules patched successfully for clean ASCII slugs!");

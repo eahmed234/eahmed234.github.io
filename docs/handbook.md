@@ -94,8 +94,8 @@ MAJOR error, a fresh blind audit runs once more. A note with a major finding aft
 it goes to `docs/queue-held.txt` and the run moves on; held notes are skipped until their line is deleted.
 The fixer may remove an alias or a Hijrī year tag, or correct a year tag, where the year-tag and alias
 rules (**Sourcing rules**) say so; it never adds an alias, changes any other tag (`unverified`/`verified`
-above all), a title or a link target — the script stops if it does, because those move the note in the hub,
-search and link graph. It rejects a finding that a ruling in `ledger/GLOSSARY.md` or `ledger/QUESTIONS.md`
+above all) or a title — the script stops if it does, because those move the note in the hub,
+search and link graph. A link the fixer adds to a new target is unwrapped to its plain words. It rejects a finding that a ruling in `ledger/GLOSSARY.md` or `ledger/QUESTIONS.md`
 already settles: the auditor cannot see the rulings.
 `ONLY=audit-note ./rewrite-queue.sh docs/queue-done.txt` brings notes finished before this step up to the
 same standard. `docs/queue-done.audit-note.txt` lists the notes that passed the machine audit and
@@ -148,10 +148,23 @@ brings Opus back; run it on a few notes now and then, since writer and auditor a
   git worktree under `~/.local/state/nabiwiki-queue`, or `QUEUE_WORK`) on a branch `queue/<id>`, and is merged
   into `drafts` when it is finished or held. `queue_merge.py` merges the files every note touches: the done
   lists, the audit log, `docs/deferred.md`, and the `feeds:` lines of shared ledgers. Two notes that would
-  both ledger the same source page wait for each other. `JOBS=1` works in the vault folder, as before.
+  both ledger the same source page wait for each other. `JOBS=1` works in the vault folder.
+- **What a commit takes.** Only what the step was for: the note, the ledger files, `link_names.json` and
+  `docs/deferred.md` as far as they changed since the step began, and the script's own lists. Your staged or
+  unsaved work on other files stays as it is. A session may also edit *another* note (its line in the hub, a
+  note on a ledger's `feeds:` line): that goes into the commit too, because the session's own log names the
+  file. Any other note that changed meanwhile is taken to be yours: it is named (`! left uncommitted …`) and
+  left alone, and it is not started until you commit or undo the change. Copilot leaves no such log, so with
+  `AGENT=copilot` commit those edits yourself. Do not edit the note being worked on, or ledgers, while a step runs: that cannot be told from
+  the session's work. Nothing is committed or merged on a branch other than `drafts` or `queue/*`.
+- **A step that did nothing fails:** a rewrite that left the note as it was (except with `REDO=1`), a verify
+  that wrote no report, a session whose result is an error.
+- **Usage limit.** When a session is cut off by the plan's limit, the queue waits until the reset time the
+  session reported, puts the step's files back and runs the step once more. It waits at most `MAX_WAIT`
+  (default 5h10m; `0`: never), so a weekly limit normally stops the run.
 - **Commit first.** A checkout holds only what is committed, so uncommitted changes to the skills, tools or
-  ledgers do not reach the sessions, and a note with uncommitted changes is not started. You can go on
-  editing other notes meanwhile.
+  ledgers do not reach the sessions. With any `JOBS`, a note with uncommitted changes is not started. You can
+  go on editing other notes meanwhile.
 - **When a note fails** no new one is started, the others finish, and its checkout is kept: run the same
   command again and it resumes there. If finished work cannot be merged (someone edited the same lines), it
   stays on its branch; run again to retry, or `git merge queue/<id>` and settle the conflict by hand.
@@ -162,7 +175,8 @@ brings Opus back; run it on a few notes now and then, since writer and auditor a
 - **Every fix is checked before it is committed.** `fix_check.py` lists the changed paragraphs and signs of a
   broken splice (a capital after a comma, a lost or undefined footnote, unbalanced quotes); `check-fix`
   (`CHECK_MODEL`, Sonnet, about $0.14) reads them and repairs what broke, in `review/<note>.check.md`.
-  `FIX_CHECK=0` leaves out the session, not the script.
+  `FIX_CHECK=0` leaves out the session, not the script. If the check session itself does not run (limit,
+  network, no report), the fix stays uncommitted and the next run resumes at the check.
 
 ### Billing and the spend cap
 
@@ -577,6 +591,7 @@ python3 audit.py --questions              # open questions in ledger/QUESTIONS.m
 python3 review_questions.py               # rule on them in the browser: http://127.0.0.1:8765 (writes QUESTIONS.md)
 python3 audit.py --ledger                 # every Arabic snippet in ledger/*.md is verbatim on its page
 python3 audit.py --links | --citations | --no-content | --reindex
+python3 -m unittest discover tests        # tests of the tool itself, against the real EPUBs
 ```
 
 **Structural checks** — the exit code is non-zero if any fails:
@@ -590,27 +605,39 @@ python3 audit.py --links | --citations | --no-content | --reindex
 Unresolved wikilinks are counted but are not failures (they are intentional).
 
 **Content triage** — informational. Each line is split at its citations; the text before a citation is
-checked against the Arabic of the pages it cites (citations spanning more than 12 pages are skipped):
+checked against the Arabic of the pages it cites. A citation spanning more than 12 pages is skipped; where a
+note has findings, `--note` lists such lines as "not content-checked". A footnote definition counts only as
+its citations: the commentary after them is not checked.
 
 | Flag | Meaning |
 | --- | --- |
 | `number` | a numeral in the claim matches no digit or Arabic number word (incl. compounds) on the pages |
 | `term` | a transliterated name's consonantal skeleton is absent from the pages |
 | `phrase` | an italic transliterated Arabic phrase is absent from the pages |
-| `quote` | a «…» quotation is not on the pages (shows % of its words found) |
+| `quote` | a part of a «…» quotation (split at …) does not stand unbroken on the cited pages, or the parts are not in that order; honorific formulas are ignored and a run-over to the next cited page is allowed |
 | `apparatus` | a term occurs only in the editors' footnotes but is cited as matn |
 | `uncited` | a substantive line with no citation to any of the five books |
 | `other-work` | another work cited directly, or listed in References |
 | `scope` | *al-Bidāyah* cited for the period before the Prophet's ﷺ death (before vol. 8, p. 79) |
 | `voice` | (footnoted notes) a narrative sentence names the book or its author as its subject — "Ibn Ḥajar gives…", "the source does not say…" — instead of stating the fact; allowed under a disputes heading |
 
-"found at V:P" means the missing item does appear within three pages of the citation.
+"found at V:P" means the missing item does appear within three pages of the citation (the nearest page is named).
+
+The word "two" and the Arabic dual are not matched against each other: only a digit `2` is checked.
+
+**The Ṣaḥīḥayn and the editors' notes.** `--page` and the packet print the editors' notes (after a rule in the
+EPUB) under *taḥqīq*, and a citation marked "editor's note (taḥqīq)" or "n. X (taḥqīq)" counts as one. Where
+two numbers share a printed report, both resolve to it; a few numbers the EPUB misprints are corrected in
+`_NUMBER_FIXES`. Not in the EPUBs at all: Bukhārī 7123 and 7125, and Muslim 299, 822, 937, 961, 1065, 1076,
+1173, 1367, 1683, 1824, 2183, 2202, 2483, 2495, 2620, 2780. `--ledger` accepts a Ṣaḥīḥayn snippet from either
+tier.
 
 **What a flag means, and what it does not.** The triage is a list of places to look, not a verdict. A
 flag may be sound (an English exonym, a spelling variant, an orthographic alif, a Qurʾān quotation in
 different script). An *unflagged* claim is **not** thereby verified: the checks see numbers, names and
 quotations, not meaning — "fought valiantly", a reversed relationship, a wrong attribution or a *qīla*
-turned into a fact all pass silently. Only reading the page verifies a claim.
+turned into a fact all pass silently. A quotation cut so as to drop a leading negation also passes, and a
+gloss the page sets inside the quoted words («خلوها- أي ناقته- فإنها…») makes a faithful quotation flag. Only reading the page verifies a claim.
 
 **Workflow.** After writing or editing a note: run `--note` on it and resolve every flag — correct the
 claim, correct the citation, or (if the flag is a false positive) leave it with a reason you can state.

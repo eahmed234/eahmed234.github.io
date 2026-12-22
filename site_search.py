@@ -35,6 +35,7 @@ import os
 import re
 import sys
 import unicodedata
+import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -171,7 +172,22 @@ def epithet(note):
     return m.group(1).strip() if m else ""
 
 
-def disambiguation_html(public, name, owners, notes, slug_of):
+def page_meta(page, title, description, slug):
+    """Give a page built from the 404 template its own link-preview tags: titles, descriptions, URL."""
+    base = re.search(r'<meta property="og:url" content="(https?://[^/"]+)', page)
+    values = {"og:title": title, "twitter:title": title, "description": description,
+              "og:description": description, "twitter:description": description, "og:image:alt": description}
+    if base:
+        values["og:url"] = values["twitter:url"] = f"{base.group(1)}/{urllib.parse.quote(slug)}"
+
+    def sub(m):
+        if m.group(2) not in values:
+            return m.group(0)
+        return f'{m.group(1)}{html.escape(values[m.group(2)], quote=True)}{m.group(3)}'
+    return re.sub(r'(<meta (?:name|property)="([^"]+)" content=")[^"]*(")', sub, page)
+
+
+def disambiguation_html(public, name, owners, notes, slug_of, slug):
     items = "".join(
         f'<li><a class="internal" href="./{html.escape(slug_of[b], quote=True)}">{html.escape(b)}</a>'
         + (f" — <em>{html.escape(epithet(notes[b]))}</em>" if epithet(notes[b]) else "") + "</li>"
@@ -188,6 +204,9 @@ def disambiguation_html(public, name, owners, notes, slug_of):
             page = tpl[:art.start()] + art.group(1) + body + art.group(2) + tpl[art.end():]
             page = re.sub(r"<title>.*?</title>", lambda _: title + '<meta name="robots" content="noindex"/>',
                           page, count=1, flags=re.S)
+            shown = [b for b in sorted(owners) if b in slug_of]
+            page = page_meta(page, f"{name} (disambiguation) | nabiwiki",
+                             f"{name} is shared by {len(owners)} entries on nabiwiki: {', '.join(shown)}.", slug)
             return page.replace('data-slug="404"', 'data-slug="disambiguation"', 1)
     return (f"<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"/>{title}"
             f"<meta name=\"robots\" content=\"noindex\"/></head><body>{body}</body></html>\n")
@@ -223,7 +242,7 @@ def write_redirects(public, notes, cfg, slug_of):
         else:
             name = next(iter(owners.values()))
             with open(path, "w", encoding="utf-8") as f:
-                f.write(disambiguation_html(public, name, owners, notes, slug_of))
+                f.write(disambiguation_html(public, name, owners, notes, slug_of, sl))
             stats["disambiguation"] += 1
     return stats
 

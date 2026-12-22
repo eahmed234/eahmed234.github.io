@@ -85,6 +85,19 @@
 # Safe to interrupt (Ctrl-C) at any point. On the next start it puts the interrupted note back to its last
 # commit (the half-written edits go to `git stash`, not lost), clears a stale git lock, and resumes at the
 # step that was interrupted — a rewrite, verify or fix that had already been committed is not done again.
+# A fix whose check did not get to run (limit, network) is not set aside: it stays uncommitted and the next
+# run resumes at the check.
+#
+# A commit takes only what its step was for: the note, the ledger files, link_names.json and docs/deferred.md
+# as far as they changed since the step began, another note if the session's own log shows that it edited it
+# (a hub line; not with AGENT=copilot, which leaves no such log), and the script's own lists. Anything else stays uncommitted
+# (and is named if it changed during the step). A note with uncommitted edits is not started. Nothing is
+# committed on a branch other than drafts or queue/*.
+#
+# Usage limit. A session that ends because the plan's limit is reached is waited for: until the reset time
+# its stream gives, plus LIMIT_GRACE (90 s), then the step runs again, once. MAX_WAIT (default 5h10m; also
+# e.g. 90m, or a number of minutes; 0: never wait) is the longest wait — a later reset, as the weekly limit's
+# usually is, stops the run.
 #
 # Finished notes are recorded in docs/queue-done.txt, which is tracked in git, so a note finished on one
 # machine is skipped on every other after a pull. Notes that have passed the blind audit, by either route,
@@ -160,6 +173,12 @@ if [ -n "$BUDGET" ]; then
       || { echo "BUDGET, NOTE_RESERVE, STEP_CAP and STEP_MIN must be positive numbers (e.g. BUDGET=95 or 12.50), not '$m' — stopping."; exit 1; }
   done
 fi
+MAX_WAIT="${MAX_WAIT:-5h10m}"          # longest wait for a usage limit to reset; 0: stop instead
+LIMIT_GRACE="${LIMIT_GRACE:-90}"       # seconds waited past the reset
+LIMIT_BEAT="${LIMIT_BEAT:-600}"        # seconds between the "still waiting" lines
+if [[ $MAX_WAIT =~ ^([0-9]+)h(([0-9]+)m)?$ ]]; then MAX_WAIT_S=$(( 10#${BASH_REMATCH[1]} * 3600 + 10#${BASH_REMATCH[3]:-0} * 60 ))
+elif [[ $MAX_WAIT =~ ^([0-9]+)m?$ ]]; then MAX_WAIT_S=$(( 10#${BASH_REMATCH[1]} * 60 ))
+else echo "MAX_WAIT must look like 5h10m, 90m or 0, not '$MAX_WAIT' — stopping."; exit 1; fi
 QUIET="${QUIET:-}"
 LOGS=review/logs
 ONLY="${ONLY:-}"                       # run just this skill per note, with its own done-list
@@ -177,6 +196,8 @@ AUDITLOG=docs/audit-log.tsv            # one row per blind audit
 DEFERRED=docs/deferred.md              # points a session could not settle: the cautious reading taken, one line each
 STATE=review/in-progress.txt           # "<step> TAB <HEAD when the step began> TAB <note>" while a step runs
 RESUME=review/resume.txt               # "<note> TAB <stage>": where recover() says an interrupted audit resumes
+BASELINE=review/step-baseline.txt      # "<HEAD> TAB <note>", then the files already edited when the step began
+STEPLOGS=review/step-logs.txt          # the event streams of the sessions the current step has run
 mkdir -p "$LOGS" docs; touch "$DONE" review/rewritten.txt review/verified.txt
 OLD_DONE=review/done.txt; [ -z "$REDO" ] || OLD_DONE=review/done.redo.txt; [ -z "$ONLY" ] || OLD_DONE="review/done.$ONLY.txt"
 if [ -s "$OLD_DONE" ]; then             # carry over the old, untracked list once
@@ -190,6 +211,73 @@ GIT_EMAIL="${COMMIT_EMAIL:-$(git config user.email || true)}"
 [ -n "$GIT_NAME" ] || GIT_NAME="$(git log -1 --format=%an)"
 [ -n "$GIT_EMAIL" ] || GIT_EMAIL="$(git log -1 --format=%ae)"
 gitc() { git -c user.name="$GIT_NAME" -c user.email="$GIT_EMAIL" "$@"; }
+on_queue_branch() {   # before every commit and merge: the branch can be switched under a run that takes hours
+  local b; b="$(git branch --show-current)"
+  case "$b" in drafts|queue/*) ;; *) echo "  ✗ the checkout is now on '${b:-no branch}', not drafts — stopping; nothing is committed there."; exit 1 ;; esac
+}
+
+# ── What a step may commit or set aside. A file that was already edited when the step began is not the step's.
+dirty_files() {   # every uncommitted file a commit of this script could concern, one per line
+  git status --porcelain -z --no-renames --untracked-files=all -- ':(glob)*.md' ledger link_names.json "$DEFERRED" \
+    | tr '\0' '\n' | cut -c4-
+}
+take_baseline() {   # take_baseline <HEAD> <note> [<file that is the step's although it is edited>…]
+  local head="$1" n="$2" f; shift 2
+  { printf '%s\t%s\n' "$head" "$n"
+    dirty_files | while IFS= read -r f; do
+      [ $# -eq 0 ] || ! printf '%s\n' "$@" | grep -xF -- "$f" > /dev/null || continue
+      printf '%s\n' "$f"
+    done; } > "$BASELINE"
+}
+session_notes() {   # the other notes this step's sessions edited themselves (a hub line, a note the ledger settles)
+  [ -s "$STEPLOGS" ] || return 0
+  python3 - "$STEPLOGS" "$PWD" << 'PY'
+import json, os, sys
+seen = set()
+for log in open(sys.argv[1], encoding="utf-8").read().split("\n"):
+    for path in (log, log[:-len(".jsonl")] + ".limit.jsonl") if log.endswith(".jsonl") else ():
+        try: fh = open(path, encoding="utf-8", errors="replace")
+        except OSError: continue
+        with fh:
+            for line in fh:
+                if '"tool_use"' not in line: continue
+                try: ev = json.loads(line)
+                except ValueError: continue
+                content = (ev.get("message") or {}).get("content") if isinstance(ev, dict) else None
+                for c in content if isinstance(content, list) else ():
+                    if isinstance(c, dict) and c.get("type") == "tool_use" and c.get("name") in ("Edit", "Write"):
+                        f = os.path.relpath(os.path.join(sys.argv[2], str((c.get("input") or {}).get("file_path") or ".")), sys.argv[2])
+                        if f.endswith(".md") and "/" not in f and f not in ("CLAUDE.md", "GEMINI.md"): seen.add(f)
+for f in sorted(seen): print(f)
+PY
+}
+in_baseline() { [ -f "$BASELINE" ] && tail -n +2 "$BASELINE" | grep -xF -- "$1" > /dev/null; }
+step_files() {   # step_files <note> — what has changed since the step began and belongs to it
+  local f own
+  own="$(session_notes)"
+  dirty_files | while IFS= read -r f; do
+    case "$f" in
+      "$1.md"|ledger/*|link_names.json|"$DEFERRED") ;;
+      *) grep -xF -- "$f" <<< "$own" > /dev/null || continue ;;
+    esac
+    in_baseline "$f" || printf '%s\n' "$f"
+  done
+}
+set_aside() {   # set_aside <stash message> <file>… — stash these files only; nothing to do without files
+  local msg="$1" f; shift
+  local paths=()
+  for f in "$@"; do   # an untracked deferred log stays where it is, so that stashing never removes the file
+    [ "$f" != "$DEFERRED" ] || git ls-files --error-unmatch -- "$f" > /dev/null 2>&1 || continue
+    paths+=("$f")
+  done
+  [ ${#paths[@]} -gt 0 ] || return 0
+  git --literal-pathspecs stash push --include-untracked -m "$msg ($(date '+%F %H:%M'))" -- "${paths[@]}" > /dev/null
+}
+set_aside_step() {   # set_aside_step <note> <stash message> — the step's edits (link_names.json stays, as ever)
+  local f files=()
+  while IFS= read -r f; do [ -z "$f" ] || [ "$f" = link_names.json ] || files+=("$f"); done <<< "$(step_files "$1")"
+  set_aside "$2" ${files[@]+"${files[@]}"}
+}
 
 # One run at a time on this machine (mkdir is atomic everywhere; flock does not exist on macOS).
 LOCKDIR=review/.queue.lock.d
@@ -246,7 +334,7 @@ except OSError:
     pass
 if src is None and res is None: sys.exit(0)          # the session never started: nothing was billed
 billing = "subscription" if src in (None, "none") else "api"
-sub = "-"
+sub, bad = "-", False
 if res is not None:                                   # a row for every session that ended, failed ones too
     sub = "_".join(str(res.get("subtype") or "-").split())
     if res.get("is_error") and "budget" not in sub.lower() and "max budget" in str(res.get("result") or "").lower(): sub += "_budget"
@@ -255,7 +343,8 @@ if res is not None:                                   # a row for every session 
     outcome = "ok" if sub == "success" and not res.get("is_error") else ("error" if sub == "success" else sub)
     with open(spend, "a", encoding="utf-8") as f:
         f.write("\t".join([when, note, label, model, billing, "{:.4f}".format(cost), outcome]) + "\n")
-print(billing, sub)
+    bad = bool(res.get("is_error"))
+print(billing, sub, "is_error" if bad else "-")
 PY
 }
 
@@ -288,6 +377,59 @@ warm_session() {   # warm_session <note> — sets R_SID R_MODEL R_COST, or fails
   IFS=$'\t' read -r R_SID at R_MODEL ttl R_COST < "$f" || return 1
   [[ $R_SID =~ ^[0-9a-fA-F-]{36}$ && $at =~ ^[0-9]+$ && $ttl =~ ^[0-9]+$ && $R_COST =~ ^[0-9.]+$ ]] || return 1
   [ $(( $(date +%s) - at )) -lt $(( ttl - 30 )) ]
+}
+
+# ── The plan's usage limit. Nothing is guessed: the stream must say the limit was hit (a status other than
+# allowed / allowed_warning, or a failed result that says so) and give the reset time.
+limit_reset() {   # limit_reset <event stream of a failed session> — print the reset time (epoch), or nothing
+  python3 - "$1" << 'PY'
+import json, re, sys
+info, res, hit = None, None, []
+def over(w): return str(w.get("status") or "allowed") not in ("allowed", "allowed_warning")
+try:
+    for line in open(sys.argv[1], encoding="utf-8", errors="replace"):
+        try: ev = json.loads(line)
+        except ValueError: continue
+        if not isinstance(ev, dict): continue
+        if ev.get("type") == "result": res = ev
+        elif ev.get("type") == "rate_limit_event":
+            info = ev.get("rate_limit_info") or {}
+            # the latest event stands: an earlier refusal that was followed by "allowed" is over
+            hit = [w.get("resetsAt") for w in [info] + list((info.get("unifiedWindows") or {}).values()) if over(w)]
+except OSError:
+    sys.exit(0)
+if not hit and res is not None and info is not None and res.get("is_error"):
+    text = str(res.get("result") or "").lower()
+    if re.search(r"(hit|reached) your [a-z0-9 -]{0,20}limit|usage limit reached", text):
+        week = (info.get("unifiedWindows") or {}).get("seven_day") or {}
+        hit = [week.get("resetsAt") if "week" in text else info.get("resetsAt")]
+hit = [int(t) for t in hit if isinstance(t, (int, float))]
+if hit: print(max(hit))
+PY
+}
+clock_at() { date -d "@$1" '+%a %H:%M' 2> /dev/null || date -r "$1" '+%a %H:%M'; }
+wait_until() {   # wait_until <epoch> — sleeps, with a line every LIMIT_BEAT seconds
+  local rest
+  while rest=$(( $1 - $(date +%s) )); [ "$rest" -gt 0 ]; do
+    if [ "$rest" -gt "$LIMIT_BEAT" ]; then
+      sleep "$LIMIT_BEAT"; echo "    still waiting for the usage limit: $(( ($1 - $(date +%s) + 59) / 60 )) min left"
+    else sleep "$rest"; fi
+  done
+}
+undo_attempt() {   # undo_attempt <skill> <note> <label> <copies> — put things as they were before the failed session
+  local f files=()
+  if [ -d "$4" ]; then   # what was already edited (the fix, before its check) goes back to how it stood
+    while IFS= read -r f; do [ -z "$f" ] || cp -p "$4/$f" "$f" || return 1; done <<< "$(cd "$4" && find . -type f | sed 's|^\./||')"
+  fi
+  while IFS= read -r f; do [ -z "$f" ] || [ -f "$4/$f" ] || files+=("$f"); done <<< "$(step_files "$2")"
+  set_aside "cut off by the usage limit, $3: $2" ${files[@]+"${files[@]}"} || return 1
+  case "$1" in   # a half-written report must not pass for the next attempt's
+    verify-note) case "$3" in verify-note-*) rm -f "review/$2.verify.${3#verify-note-}.md" ;; *) rm -f "review/$2.verify.md" ;; esac ;;
+    audit-note) rm -f "review/$2.blind.md" ;;
+    fix-note) rm -f "review/$2.fixes.md" ;;
+    check-fix) rm -f "review/$2.check.md" ;;
+    ledger) rm -f "review/$2.ledger-next.txt"; [ "$3" != ledger-coverage ] || rm -f "review/$2.coverage.md" ;;
+  esac
 }
 
 # Live progress: turn Claude Code's event stream into one short line per action.
@@ -346,7 +488,24 @@ PACKET_ARGS=()   # set by a caller for one step: extra arguments for audit.py --
 STEP_EXTRA=""    # set by a caller for one step: a sentence added to the prompt
 RESUME_SID=""    # set by a caller for one step: the session to resume (with R_MODEL and R_COST)
 
-step() {   # step <skill> <note> [<log label>]
+step() {   # step <skill> <note> [<log label>] — one session; after a usage limit, a wait and one more
+  local RETRY_AT="" waited="" copies=review/retry f rc
+  rm -rf "$copies"
+  while IFS= read -r f; do   # what is already edited now, to restore it if the session has to be repeated
+    [ -n "$f" ] && [ -f "$f" ] || continue
+    mkdir -p "$copies/$(dirname "$f")" && cp -p "$f" "$copies/$f"
+  done <<< "$(step_files "$2")"
+  run_session "$@"; rc=$?
+  if [ -n "$RETRY_AT" ]; then
+    echo "    usage limit reached — waiting until $(clock_at "$RETRY_AT"), then running this step again"
+    wait_until "$RETRY_AT"
+    if undo_attempt "$1" "$2" "${3:-$1}" "$copies"; then RETRY_AT=""; run_session "$@"; rc=$?
+    else echo "    could not put things back as they were before the step — not running it again"; rc=1; fi
+  fi
+  rm -rf "$copies"
+  return "$rc"
+}
+run_session() {   # run_session <skill> <note> [<log label>] — sets RETRY_AT if the step is to be run again
   local log="$LOGS/$2.${3:-$1}.log" prompt="Follow .claude/skills/$1/SKILL.md for the note: $2" model="$MODEL"
   local extra=() cap=() rem rc seen prior=0
   if [ -n "$BUDGET" ]; then
@@ -406,6 +565,7 @@ step() {   # step <skill> <note> [<log label>]
     return "$rc"
   fi
   # The event stream is kept in every mode (it carries the cost and who was billed); QUIET only hides it.
+  grep -xF -- "$log.jsonl" "$STEPLOGS" > /dev/null 2>&1 || printf '%s\n' "$log.jsonl" >> "$STEPLOGS"
   claude -p "$prompt" --model "$model" "${CLAUDE_FLAGS[@]}" ${extra[@]+"${extra[@]}"} ${cap[@]+"${cap[@]}"} \
       --output-format stream-json --verbose < /dev/null 2> "$log.err" \
     | tee "$log.jsonl" | progress "$prior" | tee "$log" | if [ -n "$QUIET" ]; then cat > /dev/null; else grep -E '^      '; fi
@@ -421,6 +581,28 @@ step() {   # step <skill> <note> [<log label>]
     "api subscription "*) echo "  ✗ this session was billed to the subscription, not the API key — stopping. (Recorded in $SPEND.)"; exit 1 ;;
     "subscription api "*) echo "  ✗ this session was billed to an API key, not the subscription — stopping. (Recorded in $SPEND.)"; exit 1 ;;
   esac
+  case "$seen" in *" is_error") [ "$rc" -ne 0 ] || rc=1 ;; esac
+  if [ "$rc" -ne 0 ] && [ "$MAX_WAIT_S" -gt 0 ] && [ -z "${waited:-}" ]; then
+    local reset; reset="$(limit_reset "$log.jsonl")"
+    if [ -n "$reset" ]; then
+      reset=$(( reset + LIMIT_GRACE ))
+      if [ $(( reset - $(date +%s) )) -gt "$MAX_WAIT_S" ]; then
+        echo "    usage limit reached; it resets $(clock_at "$reset"), further off than MAX_WAIT=$MAX_WAIT — not waiting."
+      else
+        RETRY_AT="$reset"; waited=1
+        if [ -n "$RESUME_SID" ]; then   # the session's reported cost now includes the failed attempt
+          R_COST="$(python3 -c 'import json,sys
+c = float(sys.argv[2])
+for l in open(sys.argv[1], encoding="utf-8", errors="replace"):
+    try: e = json.loads(l)
+    except ValueError: continue
+    if isinstance(e, dict) and e.get("type") == "result": c = max(c, e.get("total_cost_usd") or 0)
+print(c)' "$log.jsonl" "$R_COST")"
+        fi
+        mv -f "$log.jsonl" "$log.limit.jsonl"
+      fi
+    fi
+  fi
   return "$rc"
 }
 
@@ -434,16 +616,30 @@ stray_writes() {
 LIMIT="${LIMIT:-0}"     # LIMIT=10 ./rewrite-queue.sh list.txt  → stop after ten notes
 
 commit_step() {   # commit_step <note> <what> [<extra path>…] — commit what the session changed: notes in the root, ledgers
+  on_queue_branch
   # Sessions leave names unlinked; link_notes.py links the first mention of each, free of charge. It runs after
   # the rewrite, so the verify reads the links, and after every later step, always behind that step's guard.
   if [ "$2" != ledger ]; then python3 link_notes.py "$1" | head -n 1 | sed 's/^/    /' || echo "    ! link_notes.py failed — run it by hand: python3 link_notes.py \"$1\""; fi
-  git add -A -- ledger && git add -u -- ':(glob)*.md' || return 1
-  git add -- link_names.json || return 1                       # a verify may add a name to its "skip" list
-  [ ! -f "$DEFERRED" ] || git add -- "$DEFERRED" || return 1   # lines the session appended to the deferred log
-  [ $# -le 2 ] || git add -- "${@:3}" || return 1
-  if git diff --cached --quiet; then echo "    ($2 changed nothing)"; return 0; fi
-  echo "    changed: $(git -c core.quotepath=false diff --cached --name-only | sed 's/\.md$//' | paste -sd ',' - | sed 's/,/, /g')"
-  gitc commit -q -m "vault backup: $2 $1" || return 1
+  local f own paths=() others=() earlier=()
+  own="$(session_notes)"
+  while IFS= read -r f; do [ -z "$f" ] || paths+=("$f"); done <<< "$(step_files "$1")"
+  for f in "${@:3}"; do [ -z "$(git status --porcelain -- "$f")" ] || paths+=("$f"); done   # the script's own lists
+  while IFS= read -r f; do
+    case "$f" in
+      ""|"$1.md") ;;
+      ledger/*|link_names.json|"$DEFERRED") ! in_baseline "$f" || earlier+=("$f") ;;
+      *) if ! in_baseline "$f"; then grep -xF -- "$f" <<< "$own" > /dev/null || others+=("$f")
+         elif grep -xF -- "$f" <<< "$own" > /dev/null; then earlier+=("$f"); fi ;;
+    esac
+  done <<< "$(dirty_files)"
+  [ ${#others[@]} -eq 0 ] || echo "    ! left uncommitted (changed during the step, but not by its session): $(printf '%s; ' "${others[@]}")"
+  [ ${#earlier[@]} -eq 0 ] || echo "    ! left uncommitted (edited before the step began): $(printf '%s; ' "${earlier[@]}")"
+  if [ ${#paths[@]} -eq 0 ]; then echo "    ($2 changed nothing)"; return 0; fi
+  git --literal-pathspecs add -A -- "${paths[@]}" || return 1
+  if git --literal-pathspecs diff --cached --quiet -- "${paths[@]}"; then echo "    ($2 changed nothing)"; return 0; fi
+  echo "    changed: $(git --literal-pathspecs -c core.quotepath=false diff --cached --name-only -- "${paths[@]}" | sed 's/\.md$//' | paste -sd ',' - | sed 's/,/, /g')"
+  # The paths again: whatever else is staged here stays staged, and out of this commit.
+  gitc --literal-pathspecs commit -q -m "vault backup: $2 $1" -- "${paths[@]}" || return 1
 }
 
 # ── The blind audit's reports. A missing or malformed first line is a failed step, never a clean result.
@@ -502,9 +698,17 @@ def values(text, key):   # a frontmatter key's values: scalar, inline [a, b] or 
         on = False
     return [v.strip().strip("'\"").strip() for v in out if v.strip()]
 h1 = lambda t: next((l for l in t.split("\n") if l.startswith("# ")), "")
-links = lambda t: {x.strip() for x in re.findall(r"\[\[([^\]|#]+)", t)}
+target = lambda inner: inner.split("|")[0].split("#")[0].rstrip("\\").strip()
+links = lambda t: {target(x) for x in re.findall(r"\[\[([^\]\n]+)\]\]", t)} - {""}
 year = lambda t: re.fullmatch(r"\d+-ah", t) is not None
 bad = []
+# A link the fix added is not worth the whole fix: it is unwrapped to the words the reader saw
+# (link_notes.py adds the links that belong there when the step is committed).
+added = links(new) - links(old)
+def unwrap(m):
+    if target(m.group(1)) not in added: return m.group(0)
+    return m.group(1).split("|", 1)[-1]
+if added: new = re.sub(r"\[\[([^\]\n]+)\]\]", unwrap, new)
 if values(old, "title") != values(new, "title"): bad.append("title")
 if h1(old) != h1(new): bad.append("the # title line")
 added_alias = set(values(new, "aliases")) - set(values(old, "aliases"))
@@ -517,10 +721,12 @@ other = {t for t in gone | came if not year(t)} - ver
 if other: bad.append("tags changed: " + ", ".join(sorted(other)))
 y_gone, y_came = {t for t in gone if year(t)}, {t for t in came if year(t)}
 if y_came and len(y_came) > len(y_gone): bad.append("year tag added: " + ", ".join(sorted(y_came)))
-added = links(new) - links(old)
-if added: bad.append("new link targets: " + ", ".join(sorted(added)))
 if bad:
     print("    the fix changed what it must defer: " + "; ".join(bad)); sys.exit(1)
+if added:
+    with open(path, encoding="utf-8", newline="") as fh: raw = fh.read()
+    with open(path, "w", encoding="utf-8", newline="") as fh: fh.write(re.sub(r"\[\[([^\]\n]+)\]\]", unwrap, raw))
+    print("    unwrapped the link(s) the fix added: " + ", ".join(sorted(added)))
 PY
 }
 check_fix() {   # check_fix <note> <fix label> — read what the fix changed; repair a broken sentence
@@ -531,38 +737,67 @@ check_fix() {   # check_fix <note> <fix label> — read what the fix changed; re
   if [ "$FIX_CHECK" != 0 ]; then
     echo "    checking what the fix changed ($(head -n 1 <<< "$seen" | tr 'A-Z' 'a-z'))"
     rm -f "$rp"; before="$(git diff HEAD -- ledger "$DEFERRED" | git hash-object --stdin)"
-    step check-fix "$n" "$2.check" || { echo "    the check of the fix failed — see $LOGS/$n.$2.check.log"; return 1; }
-    [ "$(git diff HEAD -- ledger "$DEFERRED" | git hash-object --stdin)" = "$before" ] || { echo "    the check of the fix changed a ledger or $DEFERRED, which it must not do"; return 1; }
+    # From here until the check has reported, an interrupted run keeps the fix and resumes at the check.
+    # review/<note>.checkfix: "<fix label> TAB <was it a resumed fix> TAB <the note's hash, once the check has
+    # failed to run>", then the files the fix changed.
+    { printf '%s\t%s\t-\n' "$2" "$FIX_WAS_RESUMED"; step_files "$n"; } > "review/$n.checkfix"
+    set_state check-fix "$n"
+    step check-fix "$n" "$2.check"; rc=$?
+    [ "$(git diff HEAD -- ledger "$DEFERRED" | git hash-object --stdin)" = "$before" ] || { echo "    the check of the fix changed a ledger or $DEFERRED, which it must not do"; set_state "$2" "$n"; return 1; }
+    [ "$rc" -eq 0 ] || { echo "    the check of the fix did not run — see $LOGS/$n.$2.check.log"; check_not_run "$n"; return 3; }
     [ ! -s "$rp" ] || IFS= read -r first < "$rp" || [ -n "$first" ] || true
-    [[ ${first%$'\r'} =~ $re ]] || { echo "    the first line of $rp is not 'CHECK problems=<n> repaired=<n>': $first"; return 1; }
+    [[ ${first%$'\r'} =~ $re ]] || { echo "    the first line of $rp is not 'CHECK problems=<n> repaired=<n>': $first"; check_not_run "$n"; return 3; }
+    set_state "$2" "$n"; rm -f "review/$n.checkfix"
     echo "    check of the fix: ${BASH_REMATCH[1]} problem(s), ${BASH_REMATCH[2]} repaired"
     if [ "$(num "${BASH_REMATCH[2]}")" -lt "$(num "${BASH_REMATCH[1]}")" ]; then grep -E '^[0-9]+\. LEFT' "$rp" | sed 's/^/      - /'; return 1; fi
     seen="$(python3 fix_check.py "$n")"; rc=$?
   fi
   [ "$rc" -eq 0 ] || { echo "    the fix left broken footnotes:"; printf '%s\n' "$seen" | sed '1d; s/^/    /'; return 1; }
 }
+check_not_run() {   # check_not_run <note> — remember the note as the run leaves it, to see later edits
+  awk -F'\t' -v OFS='\t' -v h="$(git hash-object -- "$1.md")" 'NR == 1 { $3 = h } { print }' "review/$1.checkfix" > "review/$1.checkfix.tmp" \
+    && mv "review/$1.checkfix.tmp" "review/$1.checkfix"
+}
 fix_once() {   # fix_once <note> <label> — one fix session, its report, the guard and the check
   local fx="review/$1.fixes.md"
-  rm -f "$fx"
+  rm -f "$fx" "review/$1.checkfix"
   step fix-note "$1" "$2" || { echo "    the fix session failed — see $LOGS/$1.$2.log"; return 1; }
   RESUME_SID=""
   read_fixes "$fx" && guard_fix "$1" && check_fix "$1" "$2" && guard_fix "$1"
 }
+drop_resumed_fix() {   # drop_resumed_fix <note> — a resumed fix that did not hold goes to the stash
+  rm -f "review/$1.session" "review/$1.checkfix"
+  set_aside_step "$1" "failed resumed fix: $1" || { echo "    could not set its edits aside"; return 1; }
+  echo "    the resumed fix did not hold: its edits are in git stash; fixing again in a fresh session ($FIX_MODEL)"
+}
 run_fix() {   # run_fix <note> <label> — resume the session that knows the note, else (or if that fails) a fresh one
-  local paths=("$1.md" ledger)
+  local rc was
+  if [ -n "$CHECK_RESUME" ]; then   # the fix is there already, uncommitted; only its check is owed
+    CHECK_RESUME=""
+    IFS=$'\t' read -r _ was _ < "review/$1.checkfix"
+    FIX_WAS_RESUMED="$was"
+    read_fixes "review/$1.fixes.md" && guard_fix "$1" && check_fix "$1" "$2" && guard_fix "$1"; rc=$?
+    if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ] || [ "$was" != 1 ]; then return "$rc"; fi
+    drop_resumed_fix "$1" || return 1
+    FIX_WAS_RESUMED=0; fix_once "$1" "$2"; return
+  fi
+  FIX_WAS_RESUMED=0
   if warm_session "$1"; then
     echo "    resuming the $R_MODEL session that worked on this note"
-    RESUME_SID="$R_SID"
-    if fix_once "$1" "$2"; then return 0; fi
-    RESUME_SID=""; rm -f "review/$1.session"
-    git ls-files --error-unmatch -- "$DEFERRED" > /dev/null 2>&1 && paths+=("$DEFERRED")
-    if [ -n "$(git status --porcelain -- "${paths[@]}")" ]; then
-      git stash push --include-untracked -m "failed resumed fix: $1 ($(date '+%F %H:%M'))" -- "${paths[@]}" > /dev/null \
-        || { echo "    could not set its edits aside"; return 1; }
-    fi
-    echo "    the resumed fix did not hold: its edits are in git stash; fixing again in a fresh session ($FIX_MODEL)"
+    RESUME_SID="$R_SID"; FIX_WAS_RESUMED=1
+    fix_once "$1" "$2"; rc=$?
+    RESUME_SID=""
+    if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then return "$rc"; fi
+    drop_resumed_fix "$1" || return 1
+    FIX_WAS_RESUMED=0
   fi
   fix_once "$1" "$2"
+}
+fix_failed() {   # fix_failed <note> <label> <what run_fix returned> — say what is left behind, and stop
+  if [ "$3" -eq 3 ]; then
+    echo "  ✗ the fix is kept, uncommitted; run the same command again to resume at its check — stopping."
+  else echo "  ✗ fix failed — see review/$1.fixes.md and $LOGS/$1.$2.log; its edits stay uncommitted — stopping."; fi
+  exit 1
 }
 snapshot() { git hash-object -- "$1.md"; git status --porcelain -- ledger; }   # snapshot <note>: to see that an audit edited nothing
 set_resume() { printf '%s\t%s\n' "$1" "$2" >> "$RESUME"; }   # set_resume <note> <stage>
@@ -683,7 +918,9 @@ verify_note() {   # verify_note <note>
   if [ "$np" -le 1 ]; then
     rm -f "$pf" "review/$n.parts.json"
     begin verify-note "$n"
+    rm -f "review/$n.verify.md"
     step verify-note "$n" || { echo "  ✗ verify failed — see $LOGS/$n.verify-note.log"; exit 1; }
+    [ -s "review/$n.verify.md" ] || { echo "  ✗ the verify wrote no review/$n.verify.md — see $LOGS/$n.verify-note.log"; exit 1; }
     commit_step "$n" verify || { echo "  ✗ commit failed after the verify"; exit 1; }
     return 0
   fi
@@ -697,6 +934,7 @@ verify_note() {   # verify_note <note>
     rm -f "review/$n.verify.$k.md"
     step verify-note "$n" "verify-note-$k" || { echo "  ✗ verify failed — see $LOGS/$n.verify-note-$k.log"; exit 1; }
     STEP_EXTRA=""; PACKET_ARGS=()
+    [ -s "review/$n.verify.$k.md" ] || { echo "  ✗ the verify wrote no review/$n.verify.$k.md — see $LOGS/$n.verify-note-$k.log"; exit 1; }
     commit_step "$n" verify || { echo "  ✗ commit failed after the verify"; exit 1; }
     echo "$k" >> "$pf"
   done
@@ -774,7 +1012,8 @@ restyle_note() {   # restyle_note <note> — once per note, only if its prose ne
     commit_step "$n" restyle || { echo "  ✗ commit failed after the restyle"; exit 1; }
     echo "    now: $(python3 audit.py --readability "$n" 2> /dev/null | head -n 1)"
   else
-    git checkout -q -- "$n.md" && echo "    restyle discarded: the note is back as verify left it (see $LOGS/$n.restyle-note.log)"
+    set_aside "discarded restyle: $n" "$n.md" || { echo "  ✗ could not set the restyle aside — stopping."; exit 1; }
+    echo "    restyle discarded (kept in git stash): the note is back as verify left it (see $LOGS/$n.restyle-note.log)"
   fi
   echo "$n" >> review/restyled.txt
 }
@@ -792,6 +1031,12 @@ audit_cycle() {
       if ! read_tally "$r" > /dev/null; then echo "    (the earlier blind report is missing or unreadable — auditing afresh)"; from=""
       elif [ "$from" = fix ]; then echo "    resuming at the fix, with the blind report already written"
       else echo "    resuming after the fix, which is already committed"; fi ;;
+    check)
+      if read_tally "$r" > /dev/null; then echo "    resuming at the check of the fix, which is kept, uncommitted"; CHECK_RESUME=1; from=fix
+      else echo "  ✗ the blind report behind the kept fix is missing: commit or undo $n.md — stopping."; exit 1; fi ;;
+    check2)
+      if read_tally "$r" > /dev/null && [ -f "$r1" ]; then echo "    resuming at the check of the second fix, which is kept, uncommitted"; CHECK_RESUME=1; from=fix2
+      else echo "  ✗ the re-audit's report behind the kept fix is missing: commit or undo $n.md — stopping."; exit 1; fi ;;
     reaudit) echo "    resuming at the re-audit" ;;
     fix2)
       if read_tally "$r" > /dev/null && [ -f "$r1" ]; then echo "    resuming at the fix of the re-audit's findings, with its report already written"
@@ -800,6 +1045,10 @@ audit_cycle() {
     "") ;;
     *) echo "    (unknown resume stage '$from' — auditing afresh)"; from="" ;;
   esac
+  if [ -n "$CHECK_RESUME" ] && [ -z "$(git status --porcelain -- "$n.md")" ] && grep -xF -- "$n.md" "review/$n.checkfix" > /dev/null; then
+    echo "    (the kept fix is no longer in the note — doing the fix again)"
+    CHECK_RESUME=""
+  fi
   if [ "$from" != reaudit ] && [ "$from" != fix2 ]; then
     if [ -z "$from" ]; then
       echo "  ── $L_AUDIT blind audit"
@@ -818,8 +1067,8 @@ audit_cycle() {
     fi
     if [ "$from" != after-fix ]; then
       echo "  ── $L_FIX fix"
-      begin fix-note "$n"
-      run_fix "$n" fix-note || { echo "  ✗ fix failed — see $fx and $LOGS/$n.fix-note.log; its edits stay uncommitted — stopping."; exit 1; }
+      if [ -n "$CHECK_RESUME" ]; then resume_step fix-note "$n"; else begin fix-note "$n"; fi
+      run_fix "$n" fix-note || fix_failed "$n" fix-note $?
       echo "    fix: $F_APPLIED applied, $F_REJECTED rejected, $F_DEFERRED deferred"
       outcome=fixed; [ "$M1" -eq 0 ] || outcome="fixed, re-audit"
       log_row "$n" 1 "$c1" "$M1" "$m1" "$F_APPLIED" "$F_REJECTED" "$F_DEFERRED" "$outcome"
@@ -848,9 +1097,12 @@ audit_cycle() {
     # The re-audit is a fresh reading and finds minors the first one missed: they are fixed too, not left
     # in a note marked done. No third audit: a held note is decided by majors only, and these are minor.
     echo "  ── $L_REAUDIT fix of the re-audit's $T_MINOR minor finding(s)"
-    begin fix-note-2 "$n"
-    if [ ! -f "$fx1" ] && [ -f "$fx" ]; then mv "$fx" "$fx1"; fi   # keep the first fixes report
-    run_fix "$n" fix-note-2 || { echo "  ✗ fix failed — see $fx and $LOGS/$n.fix-note-2.log; its edits stay uncommitted — stopping."; exit 1; }
+    if [ -n "$CHECK_RESUME" ]; then resume_step fix-note-2 "$n"
+    else
+      begin fix-note-2 "$n"
+      if [ ! -f "$fx1" ] && [ -f "$fx" ]; then mv "$fx" "$fx1"; fi   # keep the first fixes report
+    fi
+    run_fix "$n" fix-note-2 || fix_failed "$n" fix-note-2 $?
     echo "    fix: $F_APPLIED applied, $F_REJECTED rejected, $F_DEFERRED deferred"
     log_row "$n" 2 "$T_CLAIMS" 0 "$T_MINOR" "$F_APPLIED" "$F_REJECTED" "$F_DEFERRED" "passed, fixed"
     commit_step "$n" fix "$AUDITLOG" || { echo "  ✗ commit failed after the fix"; exit 1; }
@@ -867,12 +1119,24 @@ recover() {   # tidy up after a run that was interrupted or failed mid-step
   [ -f "$STATE" ] || return 0
   IFS=$'\t' read -r st head nt < "$STATE" || true
   echo "The last run stopped during '$st' of: $nt"
-  # The deferred log goes aside with the note when it is tracked (the redone step writes its lines again);
-  # an untracked one is left where it is, so that stashing never removes the file.
-  local paths=("$nt.md" ledger)
-  git ls-files --error-unmatch -- "$DEFERRED" > /dev/null 2>&1 && paths+=("$DEFERRED")
-  if [ -n "$(git status --porcelain -- "${paths[@]}")" ]; then
-    if git stash push --include-untracked -m "interrupted $st: $nt ($(date '+%F %H:%M'))" -- "${paths[@]}" > /dev/null; then
+  if [ "$st" = check-fix ]; then   # the fix stands; only its check did not finish
+    local label=""
+    [ ! -f "review/$nt.checkfix" ] || IFS=$'\t' read -r label _ < "review/$nt.checkfix" || true
+    case "$label" in
+      fix-note) stage=check ;;
+      fix-note-2) stage=check2 ;;
+      *) st=fix-note ;;   # no record of it: treat it as an interrupted fix
+    esac
+    if [ -n "$stage" ]; then
+      echo "  Its fix is kept, uncommitted, and it resumes at the check."
+      set_resume "$nt" "$stage"; rm -f "$STATE" "$BASELINE" "$STEPLOGS"; return 0
+    fi
+  fi
+  # A state left by an earlier version of this script has no baseline: then the note, the ledgers and the
+  # deferred log go aside, as that version did.
+  [ "$(head -n 1 "$BASELINE" 2> /dev/null)" = "$(printf '%s\t%s' "$head" "$nt")" ] || rm -f "$BASELINE"
+  if [ -n "$(step_files "$nt" | grep -vx link_names.json)" ]; then
+    if set_aside_step "$nt" "interrupted $st: $nt"; then
       echo "  Its unfinished, uncommitted edits were set aside in git stash (see: git stash list)."
       echo "  The note and the ledgers are back at their last commit."
     else
@@ -887,24 +1151,24 @@ recover() {   # tidy up after a run that was interrupted or failed mid-step
   fi
   case "$st" in
     rewrite-note)
-      if [ -n "$(git log --oneline "$head..HEAD" -- "$nt.md" 2> /dev/null)" ]; then
+      if committed rewrite "$head" "$nt"; then
         grep -qxF -- "$nt" review/rewritten.txt || echo "$nt" >> review/rewritten.txt
         echo "  Its rewrite had already been committed, so it resumes at verify."
       fi ;;
     verify-note)
-      if [ -z "$ONLY" ] && [ -n "$(git log --oneline "$head..HEAD" -- "$nt.md" ledger 2> /dev/null)" ]; then
+      if [ -z "$ONLY" ] && committed verify "$head" "$nt"; then
         grep -qxF -- "$nt" review/verified.txt || echo "$nt" >> review/verified.txt
         echo "  Its verify had already been committed, so it resumes at the blind audit."
       fi ;;
     fix-note)
-      if [ -n "$(git log --oneline "$head..HEAD" -- "$nt.md" ledger "$AUDITLOG" 2> /dev/null)" ]; then
+      if committed fix "$head" "$nt"; then
         stage=after-fix; echo "  Its fix had already been committed, so it resumes after the fix."
       else
         stage=fix; echo "  It resumes at the fix, from the blind report already written."
       fi ;;
     ledger)
       # A part whose ledger was committed but not yet recorded: record it, so the next part starts after it.
-      if [ -n "$(git log --oneline "$head..HEAD" -- ledger 2> /dev/null)" ] && [ -s "review/$nt.ledger-next.txt" ]; then
+      if committed ledger "$head" "$nt" && [ -s "review/$nt.ledger-next.txt" ]; then
         l="$(head -n 1 "review/$nt.ledger-next.txt")"; l="${l%$'\r'}"
         if [[ $l =~ ^(DONE|NEXT\ [SIB]\ [0-9]+:[0-9]+)$ ]] && [ "$l" != "$(ledger_state "$nt")" ]; then
           echo "$l" >> "review/$nt.ledger-state.txt"; echo "  Its last ledger part had already been committed ($l)."
@@ -913,15 +1177,15 @@ recover() {   # tidy up after a run that was interrupted or failed mid-step
         echo "  The ledger resumes at the part that was interrupted."
       fi ;;
     ledger-sahihayn)
-      [ -n "$(git log --oneline "$head..HEAD" -- ledger 2> /dev/null)" ] || rm -f "review/$nt.sahihayn.md"
+      committed ledger "$head" "$nt" || rm -f "review/$nt.sahihayn.md"
       echo "  The Ṣaḥīḥayn pass is done again if it had not been committed." ;;
     ledger-chapters) echo "  The chapters about this person that were not committed are read again." ;;
     ledger-coverage)
-      [ -n "$(git log --oneline "$head..HEAD" -- ledger 2> /dev/null)" ] || rm -f "review/$nt.coverage.md"
+      committed ledger "$head" "$nt" || rm -f "review/$nt.coverage.md"
       echo "  The coverage pass is done again if it had not been committed." ;;
     verify-part) echo "  The verify resumes at the part that was interrupted." ;;
     restyle-note)
-      if [ -n "$(git log --oneline "$head..HEAD" -- "$nt.md" 2> /dev/null)" ]; then
+      if committed restyle "$head" "$nt"; then
         grep -qxF -- "$nt" review/restyled.txt 2> /dev/null || echo "$nt" >> review/restyled.txt
         echo "  Its restyle had already been committed, so it resumes at the blind audit."
       else
@@ -929,7 +1193,7 @@ recover() {   # tidy up after a run that was interrupted or failed mid-step
       fi ;;
     audit-note-2) stage=reaudit; echo "  It resumes at the re-audit." ;;
     fix-note-2)
-      if [ -n "$(git log --oneline "$head..HEAD" -- "$nt.md" ledger "$AUDITLOG" 2> /dev/null)" ]; then
+      if committed fix "$head" "$nt"; then
         stage=after-fix2; echo "  The fix of its re-audit's findings had already been committed, so it resumes at the checks."
       else
         stage=fix2; echo "  It resumes at the fix of the re-audit's findings, from the report already written."
@@ -937,9 +1201,43 @@ recover() {   # tidy up after a run that was interrupted or failed mid-step
     audit-note) echo "  The blind audit starts again from the beginning." ;;
   esac
   [ -z "$stage" ] || set_resume "$nt" "$stage"
-  rm -f "$STATE"
+  rm -f "$STATE" "$BASELINE" "$STEPLOGS"
 }
-begin() { printf '%s\t%s\t%s\n' "$1" "$(git rev-parse HEAD)" "$2" > "$STATE"; }   # begin <step> <note>
+committed() {   # committed <verb> <HEAD when the step began> <note> — has the queue committed that step of that note?
+  git log --format=%s "$2..HEAD" 2> /dev/null | grep -xF -- "vault backup: $1 $3" > /dev/null
+}
+begin() {   # begin <step> <note>
+  local head
+  on_queue_branch
+  rm -f "$STEPLOGS"
+  # Between steps the note is always committed: an edit now is someone else's and must not go into a commit.
+  [ -z "$(git status --porcelain -- "$2.md")" ] || { echo "  ✗ $2.md has uncommitted edits that are not this run's: commit or undo them, then run again — stopping."; exit 1; }
+  head="$(git rev-parse HEAD)"
+  take_baseline "$head" "$2"
+  printf '%s\t%s\t%s\n' "$1" "$head" "$2" > "$STATE"
+}
+set_state() {   # set_state <step> <note> — rename the running step; its starting commit and baseline stand
+  local head=""
+  [ ! -f "$STATE" ] || IFS=$'\t' read -r _ head _ < "$STATE" || true
+  printf '%s\t%s\t%s\n' "$1" "${head:-$(git rev-parse HEAD)}" "$2" > "$STATE"
+}
+resume_step() {   # resume_step <fix label> <note> — take up a kept fix: its files are the step's, others edited since are not
+  local f head files=()
+  { read -r _; while IFS= read -r f; do files+=("$f"); done; } < "review/$2.checkfix"
+  head="$(git rev-parse HEAD)"
+  take_baseline "$head" "$2" ${files[@]+"${files[@]}"}
+  printf '%s\t%s\t%s\n' check-fix "$head" "$2" > "$STATE"
+}
+pending_check() {   # pending_check <note> — is there a kept fix waiting for its check, and the note as the run left it?
+  local stage h=""
+  [ -z "$ONLY" ] || [ "$ONLY" = audit-note ] || return 1
+  stage="$(awk -F'\t' -v n="$1" '$1 == n { s = $2 } END { print s }' "$RESUME" 2> /dev/null)"
+  case "$stage" in check|check2) ;; *) return 1 ;; esac
+  [ -f "review/$1.checkfix" ] || return 1
+  IFS=$'\t' read -r _ _ h < "review/$1.checkfix" || true
+  [ "$h" = - ] || [ "$h" = "$(git hash-object -- "$1.md")" ]
+}
+CHECK_RESUME=""; FIX_WAS_RESUMED=0
 
 trap 'echo; echo "Interrupted. Run the same command again to resume: finished notes are skipped and anything half-written is set aside first."; exit 130' INT TERM
 recover
@@ -1010,6 +1308,10 @@ make_checkout() {   # make_checkout <note> <dir> <branch> — a new one, with th
 }
 merge_note() {   # merge_note <note> <dir> <branch> — bring a finished note into drafts and remove its checkout
   local n="$1" dir="$2" f
+  case "$(git branch --show-current)" in
+    drafts|queue/*) ;;
+    *) echo "    ✗ the checkout is no longer on drafts — not merging there."; return 1 ;;
+  esac
   printf 'docs/*.txt merge=nabiqueue\ndocs/*.tsv merge=nabiqueue\ndocs/*.md merge=nabiqueue\nledger/*.md merge=nabiqueue\n' > "$WORK/attributes"
   if ! gitc -c core.attributesFile="$WORK/attributes" -c merge.nabiqueue.driver='python3 queue_merge.py %O %A %B %P' \
        merge -q --no-edit -m "vault backup: merge $n" "$3" > "$WORK/merge.out" 2>&1; then
@@ -1129,7 +1431,7 @@ elif [ -z "$WORKER" ] && [ -d "$WORK" ]; then
   done
 fi
 
-i=0; nheld=0; started=$(date +%s)
+i=0; nheld=0; nskipped=0; started=$(date +%s)
 while IFS= read -r line || [ -n "$line" ]; do
   note="$(trim "$line")"
   case "$note" in ""|\#*) continue ;; esac
@@ -1138,6 +1440,10 @@ while IFS= read -r line || [ -n "$line" ]; do
   if [ "$LIMIT" -gt 0 ] && [ "$i" -ge "$LIMIT" ]; then echo; echo "Reached LIMIT=$LIMIT — stopping here."; break; fi
   if [ -z "$WORKER" ] && [ -n "$BUDGET" ] && less "$(left)" "$NOTE_RESERVE"; then
     echo; echo "Budget: $(spent_line) — less than \$$NOTE_RESERVE left, so no further note is started."; break
+  fi
+  if [ -f "$note.md" ] && [ -n "$(git status --porcelain -- "$note.md")" ] && ! pending_check "$note"; then
+    echo; echo "── skipped: $note.md has uncommitted changes here: commit or undo them, then run again."
+    nskipped=$((nskipped + 1)); continue
   fi
   i=$((i + 1))
   [ -f "$note.md" ] || { echo "No such note: '$note' — stopping. (Names are the file names without .md.)"; exit 1; }
@@ -1175,7 +1481,14 @@ while IFS= read -r line || [ -n "$line" ]; do
         coverage_pass "$note"
         echo "  ── 1/6 rewrite"
         begin rewrite-note "$note"
+        unwritten="$(git hash-object -- "$note.md")"
         step rewrite-note "$note" || { echo "  ✗ rewrite failed — see $LOGS/$note.rewrite-note.log"; exit 1; }
+        # A REDO rewrite may find a finished note has nothing to add; otherwise an untouched note is a failed step.
+        if [ -z "$REDO" ] && [ "$(git hash-object -- "$note.md")" = "$unwritten" ]; then
+          echo "  ✗ the rewrite left the note as it was — see $LOGS/$note.rewrite-note.log. Run again to retry it; if the note"
+          echo "    is in fact already rewritten, add its name to review/rewritten.txt."
+          exit 1
+        fi
         commit_step "$note" rewrite || { echo "  ✗ commit failed after the rewrite"; exit 1; }
         echo "$note" >> review/rewritten.txt
       fi
@@ -1200,10 +1513,11 @@ while IFS= read -r line || [ -n "$line" ]; do
     if [ -z "$ONLY" ]; then grep -qxF -- "$note" "$AUDITED" 2> /dev/null || echo "$note" >> "$AUDITED"; record+=("$AUDITED"); fi
   fi
   if [ -z "$ONLY" ] || [ "$ONLY" = audit-note ]; then record+=("$AUDITLOG"); fi
-  rm -f "$STATE"
+  rm -f "$STATE" "$BASELINE" "$STEPLOGS"
   # Record it in git with the note's last commit, so a collaborator who pulls skips it too.
   verb=done; [ "$RESULT" = held ] && verb=held
-  git add -- "${record[@]}" && gitc commit -q -m "vault backup: $verb $note" \
+  on_queue_branch
+  git add -- "${record[@]}" && gitc commit -q -m "vault backup: $verb $note" -- "${record[@]}" \
     || echo "    (could not commit ${record[*]} — commit it by hand)"
 
   if [ "$RESULT" = held ]; then
@@ -1228,5 +1542,5 @@ done < "$QUEUE"
 
 mins=$(( ($(date +%s) - started) / 60 ))
 echo
-echo "Queue finished: $i notes in $mins min ($nheld held — see $HELD). Reports: review/<note>.verify.md, .blind.md, .fixes.md. Nothing pushed — run: git push origin drafts"
+echo "Queue finished: $i notes in $mins min ($nheld held — see $HELD$([ "$nskipped" -eq 0 ] || echo "; $nskipped skipped for uncommitted changes")). Reports: review/<note>.verify.md, .blind.md, .fixes.md. Nothing pushed — run: git push origin drafts"
 if [ "$BILLING" = api ] || [ -n "$BUDGET" ]; then echo "$(spent_line) — details: ./rewrite-queue.sh --spend"; fi

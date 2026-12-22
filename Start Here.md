@@ -14,7 +14,7 @@ tags:
 # nabiwiki (السيرة النبوية)
 *The life of the Prophet Muḥammad ﷺ and his Companions, in English*
 
-nabiwiki is an encyclopedia of the Sīrah. Every entry is written from five classical works — *Ṣaḥīḥ al-Bukhārī*, *Ṣaḥīḥ Muslim*, ***[[Subul al-Hudā war-Rashād]]***, ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*** and *al-Bidāyah wa-l-Nihāyah* — and cites the volume and page, or the ḥadīth number, for what it says.
+nabiwiki is an encyclopedia of the Sīrah. Its entries are being rewritten from five works — *Ṣaḥīḥ al-Bukhārī*, *Ṣaḥīḥ Muslim*, ***[[Subul al-Hudā war-Rashād]]***, ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*** and *al-Bidāyah wa-l-Nihāyah* — and a rewritten entry cites the volume and page, or the ḥadīth number, for what it says.
 
 Use **Search** at the top of the page with any spelling ("Abu Bakr", "Aisha", "Battle of Uhud"), start from the short lists below, or open the **[[The Sīrah|full index]]** of every event, person, tribe and place.
 

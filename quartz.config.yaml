@@ -5,6 +5,9 @@ configuration:
   enableSPA: false
   enablePopovers: true
   analytics: null
+  # Quartz's link prefetching reads the whole content index on every page view; off, so that the index is
+  # fetched only when search is used (patch-quartz.mjs, section 6).
+  prefetch: false
   locale: en-US
   baseUrl: eahmed234.github.io
   ignorePatterns:
@@ -31,6 +34,17 @@ configuration:
     - site_nav.py
     - site_search.py
     - site_search.json
+    - site_arabic.py
+    - site_feed.py
+    - site_publish.py
+    - spot_check.py
+    - fix_check.py
+    - queue_merge.py
+    - quartz.config.yaml
+    - tests
+    # empty files Obsidian makes (git-ignored, but a local build would still publish them)
+    - "Untitled*.base"
+    - "Untitled*.canvas"
     - link_notes.py
     - link_names.json
     - chapters.py
@@ -48,7 +62,11 @@ configuration:
     cdnCaching: true
     typography:
       header: Source Serif 4
-      body: Source Serif 4
+      # one stylesheet for all pages, so every weight custom.scss uses is listed here (bold italic too)
+      body:
+        name: Source Serif 4
+        weights: [400, 600, 700]
+        includeItalic: true
       # Quartz loads only these three families, so the interface font (Inter) rides in the "code" slot;
       # custom.scss gives code blocks their own monospace stack.
       code: Inter
@@ -115,7 +133,7 @@ plugins:
     enabled: true
     order: 70
   - source: "@quartz-community/latex"
-    enabled: true
+    enabled: false   # no note has mathematics; it loaded KaTeX from a CDN on every page
     options:
       renderEngine: katex
     order: 80
@@ -133,6 +151,8 @@ plugins:
     order: 92
   - source: "@quartz-community/quartz-fonts"
     enabled: true
+    options:
+      fontOrigin: local   # keep its font variables, but no second Google Fonts stylesheet (Quartz links one)
   - source: "@quartz-community/remove-draft"
     enabled: true
   - source: "@quartz-community/explicit-publish"
@@ -144,6 +164,7 @@ plugins:
     options:
       enableSiteMap: true
       enableRSS: true
+      rssLimit: 100000   # every page with its date; site_feed.py keeps the newest notes
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/og-image"

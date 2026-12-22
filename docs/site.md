@@ -12,7 +12,7 @@ note, or a wrapped link fails the build, so nothing is deployed** and the live s
 `quartz.config.yaml` and `custom.scss`, adds the notes in `docs/unpublished.txt` to `ignorePatterns` in that copy
 (see **Unpublished notes**), runs `patch-quartz.mjs` (folds IJMES diacritics and Arabic script
 into ASCII URL slugs — without it the CDN produces redirect loops and 404s — and makes search fold
-diacritics; see **Search and names**), builds into `public/`, and
+diacritics and loads the index on first use; see **Search and names**), builds into `public/`, and
 runs `site_notice.py` over `public/` (every entry gets a slim notice saying how far it has been checked — see **Verification notices**; the hub and start page get a site-wide version), then runs `site_nav.py` and `site_search.py` over `public/`, and copies `start-here.html` to `index.html`, so the short start page
 is the homepage and the hub stays at `/the-sirah`; then the workflow uploads `public/` as a GitHub Pages artifact and deploys it (Settings → Pages → Source must be "GitHub Actions"; the repo is `eahmed234/eahmed234.github.io`, so the site is served from the root). The notice lives only in the built HTML — notes are
 never edited for it — so it changes on the next build when a note's tag or the audited list changes.
@@ -28,6 +28,32 @@ role tags (`badri`, `ansari`, `ghazwah`, …) as chips linking to tag pages. Eve
 in the built HTML.
 Anything that must not be published goes in `ignorePatterns` in `quartz.config.yaml` (`sources`,
 `review`, `audit.py`, the agent docs, …) — except notes, which go in `docs/unpublished.txt` (below).
+
+## Checks and post-build steps
+
+After `site_search.py`, `build.sh` runs:
+
+- **`site_feed.py`** — Quartz's feed is built from every page, tag pages included, so `rssLimit` in
+  `quartz.config.yaml` is set high and this step keeps the 20 most recently changed notes (no tag, index or
+  unpublished pages).
+- **`site_arabic.py`** — wraps runs of Arabic inside English text in `<span class="nw-ar" lang="ar" dir="rtl">`
+  for screen readers. Only tags are added. `custom.scss` gives `span.nw-ar` the surrounding font, so inline
+  words keep KILF Naskh's Latin line metrics. Where a phrase is split over elements or at an unpaired bracket
+  the pieces get no `dir`, which would reorder the words.
+- **`site_publish.py`** (last) — fails the build if `public/` holds a file from the repository that is not
+  meant to be public (scripts, settings, agent files, `docs/`, `ledger/` …). Quartz publishes whatever
+  `ignorePatterns` does not name, so **a new file in the vault root that is not a note must be added there**.
+
+The plain functions of these steps are tested without a build: `python3 -m unittest discover -s tests`.
+
+**The search index is fetched on first use.** `static/contentIndex.json` holds the text of every note, so
+`patch-quartz.mjs` (section 6) fetches it only when search is opened or typed into, and `prefetch: false` in
+`quartz.config.yaml` turns off Quartz's link prefetching, which read it on every page. Anything new that uses
+`fetchData` on page load would undo this.
+
+**Fonts** come from one Google Fonts stylesheet, Quartz's own; `quartz-fonts` is set to `fontOrigin: local`
+so that it does not add a second. A weight or style not listed under `typography` is not loaded. The `latex`
+plugin is off (no note has mathematics).
 
 ## Verification notices
 

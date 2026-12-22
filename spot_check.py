@@ -277,14 +277,14 @@ def page_blocks(corp, cites):
                 if (c.book, n) in seen:
                     continue
                 seen.add((c.book, n))
-                keys = co.hadith.get(str(n)) or []
+                keys, rep, notes, _ = co.report(n)
                 if not keys:
                     blocks.append((f"{A.BOOK_LABEL[c.book]}, no. {n}", None, ""))
                     continue
-                text = "\n".join((co.raw(*map(int, k.split(":"))) or ("", ""))[0] for k in keys)
-                rep = A.extract_report(c.book, n, text)
+                pages = [co.raw(*map(int, k.split(":"))) or ("", "") for k in keys]
                 label = f"{A.BOOK_LABEL[c.book]}, no. {n}" + ("" if rep else f" (pages {', '.join(keys)})")
-                blocks.append((label, rep or text, ""))
+                blocks.append((label, rep, notes) if rep else
+                              (label, "\n".join(r[0] for r in pages), "\n".join(r[1] for r in pages)))
             continue
         for v, a, b in c.refs:
             for p in range(a, b + 1):
