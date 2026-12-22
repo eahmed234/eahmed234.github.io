@@ -676,3 +676,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.183.16 — «لم يغير ذلك للصحيح» (apparently «لم يعز»); reading taken: al-Dhahabī did not [ascribe] it to the *Ṣaḥīḥ*, with a note
 - 2026-12-22 · ledger · S5.184.11 — «لابن إسحاق» for «لا ابن إسحاق»; reading taken: the report is al-Wāqidī's, not Ibn Isḥāq's, as the following clause says
 - 2026-12-22 · ledger · S5.185.07 — «أبي بكر» where 5:185 goes on to name Abū Bakrah; reading taken: "Abū Bakr (as printed)", with a note
+- 2026-12-22 · ledger · K2097.01, M715.01 — the camel reports name no campaign, and one version of M 715 puts the journey between Makkah and Madinah; reading taken: the reports as worded, with a note that the expedition is not named
+- 2026-12-22 · ledger · M3012.01 — Muslim's text names no campaign, while *Subul* 5:178 quotes it with «في غزوة ذات الرقاع»; reading taken: the placing is *Subul*'s, not Muslim's
+- 2026-12-22 · ledger · K4130.01 — printed «بنحل» (K 4137 has «بنخل»); reading taken: Nakhl, with a note
