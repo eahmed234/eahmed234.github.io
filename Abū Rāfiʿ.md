@@ -13,7 +13,7 @@ aliases:
   - Abu Rafi
   - Aslam mawla Rasulillah
   - Ibrahim mawla Rasulillah
-death: 35–40 AH (Medina or Kufa)
+death: 35–40 AH (Madīnah or Kufa)
 lineage: "Aslam (or Ibrāhīm) al-Qibṭī, Mawlā Rasūlillāh ﷺ"
 primary_source: "[[al-Iṣābah]] (vol. 7, pp. 112–114, entry 9883); [[Subul al-Hudā war-Rashād]] (vol. 5, pp. 128–129; vol. 11, p. 86)"
 ---
@@ -42,7 +42,7 @@ He married Salmā, the freedwoman of the Prophet ﷺ who served as midwife to Kh
 ---
 
 ## 2. Emigration and Military Campaigns
-Abū Rāfiʿ embraced Islam in Makkah prior to the Battle of Badr, but was held back and did not participate in Badr itself (*al-Iṣābah*, 7:113). He then emigrated to Medina and participated in **[[Ghazwat Uḥud]]**, **[[Ghazwat al-Khandaq]]**, and all subsequent expeditions alongside the Messenger of Allāh ﷺ (*al-Iṣābah*, 7:113).
+Abū Rāfiʿ embraced Islam in Makkah prior to the Battle of Badr, but was held back and did not participate in Badr itself (*al-Iṣābah*, 7:113). He then emigrated to Madīnah and participated in **[[Ghazwat Uḥud]]**, **[[Ghazwat al-Khandaq]]**, and all subsequent expeditions alongside the Messenger of Allāh ﷺ (*al-Iṣābah*, 7:113).
 
 ### Eyewitness to the Gate of Khaybar (7 AH)
 At **[[Ghazwat Khaybar]]** in 7 AH, Abū Rāfiʿ accompanied **[[ʿAlī b. Abī Ṭālib]]** ﵁ when the Prophet ﷺ dispatched him bearing the supreme standard against the citadel of al-Qamūṣ (*Subul al-Hudā*, 5:128). 
@@ -58,7 +58,7 @@ Abū Rāfiʿ was a devoted transmitter of the Sunnah, narrating many legal and b
 
 Among those who transmitted hadith from him were his children: Rāfiʿ, al-Ḥasan, ʿUbaydullāh, and al-Mughīrah; his grandsons al-Ḥasan, Ṣāliḥ, and ʿUbaydullāh; and prominent scholars including Sulaymān b. Yasār, ʿAṭāʾ b. Yasār, and Abū Saʿīd al-Maqburī (*al-Iṣābah*, 7:113).
 
-He remained steadfastly devoted to the family of the Prophet ﷺ and accompanied ʿAlī b. Abī Ṭālib ﵁. He passed away in Medina (or Kufa) shortly before or after the caliphate of ʿUthmān, or during the caliphate of ʿAlī (*al-Iṣābah*, 7:113).
+He remained steadfastly devoted to the family of the Prophet ﷺ and accompanied ʿAlī b. Abī Ṭālib ﵁. He passed away in Madīnah (or Kufa) shortly before or after the caliphate of ʿUthmān, or during the caliphate of ʿAlī (*al-Iṣābah*, 7:113).
 
 ---
 

@@ -38,7 +38,7 @@ Anas reports that Riʿl, Dhakwān, ʿUṣayyah and Banū Liḥyān also came, cl
 
 ## The Qurrāʾ
 
-They were seventy young men of the Anṣār. In the evening they went to a teacher of theirs on one side of Madīnah, studied the Qurʾān together and prayed; at the face of dawn they drew sweet water and gathered wood and brought it to the rooms of the Prophet's ﷺ wives. In another report they gathered wood, sold it and bought food with it for [[Ahl al-Ṣuffah]] and the poor; and those with means would gather, buy a sheep, prepare it, and hang it at the wives' rooms by morning. Their families thought they were in the mosque, and the people of the mosque thought they were with their families.[^s6.57][^s6.58][^musl677]
+They were seventy young men of the Anṣār. In the evening they went to a teacher of theirs on one side of [[al-Madīnah al-Munawwarah|Madīnah]], studied the Qurʾān together and prayed; at the face of dawn they drew sweet water and gathered wood and brought it to the rooms of the Prophet's ﷺ wives. In another report they gathered wood, sold it and bought food with it for [[Ahl al-Ṣuffah]] and the poor; and those with means would gather, buy a sheep, prepare it, and hang it at the wives' rooms by morning. Their families thought they were in the mosque, and the people of the mosque thought they were with their families.[^s6.57][^s6.58][^musl677]
 
 ## The dispatch and the march
 

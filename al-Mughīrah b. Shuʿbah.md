@@ -25,7 +25,7 @@ primary_source: "*al-Iṣābah* (vol. 6, pp. 156–157, entry 8197); [[Subul al-
 ## 1. Lineage & Early Conversion
 - **Lineage**: Al-Mughīrah b. Shuʿbah b. Abī ʿĀmir b. Masʿūd b. Muʿattib b. Mālik b. Kaʿb b. ʿAmr b. Saʿd b. ʿAwf b. Qays al-Thaqafī (*al-Iṣābah*, 6:156, no. 8197).
 - **Physical Demeanor**: Described as tall and powerfully built, broad-shouldered, with robust arms and reddish curly hair (*al-Iṣābah*, 6:156).
-- **Conversion**: Accepted Islam prior to the pilgrimage of **[[Ṣulḥ al-Ḥudaybiyah]]** (6 AH), arriving in Medina and joining the Muslim ranks (*al-Iṣābah*, 6:156).
+- **Conversion**: Accepted Islam prior to the pilgrimage of **[[Ṣulḥ al-Ḥudaybiyah]]** (6 AH), arriving in Madīnah and joining the Muslim ranks (*al-Iṣābah*, 6:156).
 
 ## 2. Dramatic Stand at Ṣulḥ al-Ḥudaybiyah (6 AH)
 - Present at the Treaty of Ḥudaybiyah and swore the solemn oath beneath the tree in **[[Bayʿat al-Riḍwān]]** (*al-Iṣābah*, 6:156).

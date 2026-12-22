@@ -52,11 +52,11 @@ He participated in both migrations to Abyssinia (**[[al-Hijrah ilā al-Ḥabasha
 
 ## 3. The Hijrah & Early Expeditions
 
-Having returned to Makkah from Abyssinia, ʿUtbah was initially prevented from emigrating freely to Medina. 
+Having returned to Makkah from Abyssinia, ʿUtbah was initially prevented from emigrating freely to Madīnah. 
 
-During the expedition of **[[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh]]** in Shawwāl one AH, ʿUtbah and **[[al-Miqdād b. ʿAmr]]** ﵁ marched out within the ranks of the Quraysh polytheists as a subterfuge; as soon as the Muslim detachment engaged the polytheists, the two dramatically defected across the lines to join the Muslims and returned to Medina (*al-Iṣābah*, 4:364; *Subul al-Hudā*, 6:13).
+During the expedition of **[[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh]]** in Shawwāl one AH, ʿUtbah and **[[al-Miqdād b. ʿAmr]]** ﵁ marched out within the ranks of the Quraysh polytheists as a subterfuge; as soon as the Muslim detachment engaged the polytheists, the two dramatically defected across the lines to join the Muslims and returned to Madīnah (*al-Iṣābah*, 4:364; *Subul al-Hudā*, 6:13).
 
-In Rajab two AH, ʿUtbah was assigned to **[[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah]]**, alternating on a camel with **[[Saʿd b. Abī Waqqāṣ]]** ﵁ (*Subul al-Hudā*, 6:16–17). When their camel strayed at Buḥrān, both spent two days searching for it and missed the engagement, returning safely to Medina (*Subul al-Hudā*, 6:17; *al-Iṣābah*, 4:364).
+In Rajab two AH, ʿUtbah was assigned to **[[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah]]**, alternating on a camel with **[[Saʿd b. Abī Waqqāṣ]]** ﵁ (*Subul al-Hudā*, 6:16–17). When their camel strayed at Buḥrān, both spent two days searching for it and missed the engagement, returning safely to Madīnah (*Subul al-Hudā*, 6:17; *al-Iṣābah*, 4:364).
 
 He witnessed **[[Ghazwat Badr al-Kubrā]]**, **[[Ghazwat Uḥud]]**, and all subsequent campaigns alongside the Messenger of Allāh ﷺ (*al-Iṣābah*, 4:364).
 
@@ -66,7 +66,7 @@ He witnessed **[[Ghazwat Badr al-Kubrā]]**, **[[Ghazwat Uḥud]]**, and all sub
 
 During the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, Caliph ʿUmar dispatched ʿUtbah b. Ghazwān to the southern Iraqi front. ʿUtbah conquered the region of al-Ubullah and surveyed and laid out the garrison metropolis of **Basra** (*ikhtaṭṭa al-Baṣrah*), building its first mosque of reeds and establishing the Muslim administration (*al-Iṣābah*, 4:364).
 
-Despite governing a rich province, ʿUtbah preserved the ascetic rigor of the early Makkan period. Fearing the allure of worldly power, he traveled to Medina to petition Caliph ʿUmar to relieve him of the governorship (*yastaʿfīhi min al-imārah*); ʿUmar refused and ordered him to return to his post (*al-Iṣābah*, 4:364). 
+Despite governing a rich province, ʿUtbah preserved the ascetic rigor of the early Makkan period. Fearing the allure of worldly power, he traveled to Madīnah to petition Caliph ʿUmar to relieve him of the governorship (*yastaʿfīhi min al-imārah*); ʿUmar refused and ordered him to return to his post (*al-Iṣābah*, 4:364). 
 
 On his return journey, ʿUtbah supplicated Allāh not to return him to worldly governance. He passed away on the road at **Maʿdin Banī Sulaym** in the year seventeen AH (or twenty AH) at the age of fifty-seven (*al-Iṣābah*, 4:364).
 

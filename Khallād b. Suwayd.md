@@ -14,7 +14,7 @@ tags:
   - martyr
   - unverified
 death_hijri: 5 AH
-burial: "Medina"
+burial: "Madīnah"
 clan: Banū al-Ḥārith b. al-Khazraj
 father: Suwayd b. Thaʿlabah
 spouse: Umm Khallād (al-Nawwār bint Qays)
@@ -33,7 +33,7 @@ primary_source: "*al-Iṣābah* (vol. 2, p. 286, entry 2283); [[Subul al-Hudā w
 - **Wife (Umm Khallād)**: His wife was al-Nawwār bint Qays. When Khallād was martyred, she came veiled to the Prophet ﷺ seeking information about her husband. When people remarked upon her wearing a veil at such a tragic moment, she answered famously: *«Though I have lost Khallād, I have not lost my modesty!»* (*al-Iṣābah*, 2:286).
 
 ## 2. Early Milestones: al-ʿAqabah and Badr
-- Embraced Islam early in Medina, attending the Second Pledge of al-ʿAqabah according to al-ʿAskarī (*al-Iṣābah*, 2:286).
+- Embraced Islam early in Madīnah, attending the Second Pledge of al-ʿAqabah according to al-ʿAskarī (*al-Iṣābah*, 2:286).
 - Fought as a veteran in the front ranks of the Anṣār at **[[Ghazwat Badr al-Kubrā]]** (2 AH) and witnessed **[[Ghazwat Uḥud]]** (3 AH) (*al-Iṣābah*, 2:286; *Subul al-Hudā*, 4:45).
 
 ## 3. Martyrdom at Banū Qurayẓah (5 AH)

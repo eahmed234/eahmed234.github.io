@@ -13,7 +13,7 @@ tags:
   - hejaz
   - unverified
 lineage: "Sulaym b. Manṣūr b. ʿIkrimah b. Khaṣafah b. Qays ʿAylān"
-territory: "The volcanic lava plains (Ḥarrat Banī Sulaym) between Makkah and Medina"
+territory: "The volcanic lava plains (Ḥarrat Banī Sulaym) between Makkah and Madīnah"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 178, 273; vol. 5, p. 219; vol. 6, p. 346)"
 ---
 
@@ -29,22 +29,22 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 178, 273; vol. 5, p
 Banū Sulaym are a powerful northern Arabian Adnanite tribe belonging to the great confederation of Qays ʿAylān (*Subul al-Hudā*, 4:178; 6:346). Their lineage traces to:
 **Sulaym b. Manṣūr b. ʿIkrimah b. Khaṣafah b. Qays ʿAylān b. Muḍar b. Nizār b. Maʿadd b. ʿAdnān** (*Subul al-Hudā*, 4:178).
 
-They inhabited the volcanic tracts known as **Ḥarrat Banī Sulaym**, stretching between Makkah and Medina, and controlled major mining areas and caravan routes in the Hijaz (*Subul al-Hudā*, 4:178).
+They inhabited the volcanic tracts known as **Ḥarrat Banī Sulaym**, stretching between Makkah and Madīnah, and controlled major mining areas and caravan routes in the Hijaz (*Subul al-Hudā*, 4:178).
 
 ---
 
 ## 2. Early Encounters: Buḥrān & The Trench
-In the early Madinan era, elements of Banū Sulaym gathered forces in hostility to the nascent Muslim state:
+In the early Madīnan era, elements of Banū Sulaym gathered forces in hostility to the nascent Muslim state:
 - **Ghazwat al-Furūʿ min Buḥrān (3 AH)**: The Messenger of Allāh ﷺ received intelligence that a large force of Banū Sulaym b. Manṣūr had assembled at Buḥrān in the region of al-Furūʿ; he set out with three hundred of his Companions, causing the tribesmen to disperse (*Subul al-Hudā*, 4:178).
 - **Ghazwat al-Khandaq (5 AH)**: During the Campaign of the Confederates, Banū Sulaym joined the coalition marshaled by Quraysh, contributing a detachment of seven hundred warriors under Sufyān b. ʿAbd Shams (*Subul al-Hudā*, 4:273).
 
 ---
 
 ## 3. Delegation and Universal Conversion (8 AH)
-Before the Conquest of Makkah, a prominent elder of the tribe named Qays b. Nusaybah came to Medina, heard the Prophetic discourse, and embraced Islam (*Subul al-Hudā*, 6:346). He returned to his people proclaiming:
+Before the Conquest of Makkah, a prominent elder of the tribe named Qays b. Nusaybah came to Madīnah, heard the Prophetic discourse, and embraced Islam (*Subul al-Hudā*, 6:346). He returned to his people proclaiming:
 > *"I have heard the speech of the Byzantines, the murmur of the Persians, the poetry of the Arabs, the divination of soothsayers, and the discourse of the kings of Ḥimyar; nothing resembles the speech of Muḥammad! Obey me and take your share of him!"* (*Subul al-Hudā*, 6:346).
 
-Another leader of the clan of al-Sharīd, Qudad b. ʿAmmār, came to Medina, pledged allegiance, and vowed to bring one thousand horsemen of his tribe to the Prophet ﷺ (*Subul al-Hudā*, 6:346). When Qudad fell fatally ill on the march, he committed the leadership to three chiefs: al-ʿAbbās b. Mirdās, Jabbār b. al-Ḥakam (al-Farrār al-Sharīdī), and al-Akhnas b. Yazīd, bidding them to fulfill his oath to the Prophet ﷺ (*Subul al-Hudā*, 6:346).
+Another leader of the clan of al-Sharīd, Qudad b. ʿAmmār, came to Madīnah, pledged allegiance, and vowed to bring one thousand horsemen of his tribe to the Prophet ﷺ (*Subul al-Hudā*, 6:346). When Qudad fell fatally ill on the march, he committed the leadership to three chiefs: al-ʿAbbās b. Mirdās, Jabbār b. al-Ḥakam (al-Farrār al-Sharīdī), and al-Akhnas b. Yazīd, bidding them to fulfill his oath to the Prophet ﷺ (*Subul al-Hudā*, 6:346).
 
 Another chieftain, Rāshid b. ʿAbd Rabbihi (formerly named Ghāwī b. ʿAbd al-ʿUzzā), served as the custodian of their tribal idol. Upon seeing foxes urinating upon the idol's head, he recited:
 > «أَرَبٌّ يَبُولُ الثَّعْلَبَانُ بِرَأْسِهِ ... لَقَدْ ذَلَّ مَنْ بَالَتْ عَلَيْهِ الثَّعَالِبُ»

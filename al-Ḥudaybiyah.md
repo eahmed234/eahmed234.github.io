@@ -26,7 +26,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 36–115)"
 ## 1. Topography & Halting of al-Qaṣwāʾ
 Al-Ḥudaybiyah is an open desert plain situated approximately twenty-two kilometers west of Makkah along the coastal road toward Jeddah, straddling the borderline between the profane perimeter (*al-Ḥill*) and the sacred precinct (*al-Ḥaram*) (*Subul al-Hudā*, 5:40).
 
-In Dhū al-Qaʿdah 6 AH, the Messenger of Allāh ﷺ marched from Medina with approximately 1,400 to 1,500 companions garbed in pilgrim ihram, intending only the lesser pilgrimage (*ʿUmrah*). As they approached the border pass of al-Ḥudaybiyah, his she-camel **al-Qaṣwāʾ** knelt down and refused to advance. When the men cried that she had grown stubborn (*khalaʾat*), the Prophet ﷺ corrected them:
+In Dhū al-Qaʿdah 6 AH, the Messenger of Allāh ﷺ marched from Madīnah with approximately 1,400 to 1,500 companions garbed in pilgrim ihram, intending only the lesser pilgrimage (*ʿUmrah*). As they approached the border pass of al-Ḥudaybiyah, his she-camel **al-Qaṣwāʾ** knelt down and refused to advance. When the men cried that she had grown stubborn (*khalaʾat*), the Prophet ﷺ corrected them:
 > «مَا خَلَأَتِ الْقَصْوَاءُ وَمَا ذَاكَ لَهَا بِعَادَةٍ، وَلَكِنْ حَبَسَهَا حَابِسُ الْفِيلِ... وَالَّذِي نَفْسِي بِيَدِهِ لَا يَسْأَلُونِي الْيَوْمَ خُطَّةً يُعَظِّمُونَ فِيهَا حُرُمَاتِ اللَّهِ إِلَّا أَعْطَيْتُهُمْ إِيَّاهَا»
 > *"Al-Qaṣwāʾ has not grown stubborn, nor is that in her nature; rather, she has been restrained by the Same Hand that restrained the Elephant from Makkah... By Him in Whose Hand is my soul, they shall not ask me today for any proposal wherein they venerate the sacred precincts of Allāh except that I shall grant it to them"* (*Subul al-Hudā*, 5:40).
 

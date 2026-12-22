@@ -31,7 +31,7 @@ primary_source: "*al-Iṣābah* (vol. 6, pp. 341–342, entry 8737; vol. 7, p. 3
 - **Execution of Ibn Khaṭal at Fatḥ Makkah**: On the Day of the Conquest, the Prophet ﷺ ordered the execution of the apostate antagonist Ibn Khaṭal. When he was found clinging to the drapes of the Kaʿbah, Abū Barzah was the companion who carried out the order and executed him (*Subul al-Hudā*, 5:268; *al-Iṣābah*, 6:341).
 
 ## 3. Post-Prophetic Service & Later Life
-- Following the prophetic era, Abū Barzah resided in Medina, later settled in Basra, and participated in campaigns into Khurasan (*al-Iṣābah*, 6:342).
+- Following the prophetic era, Abū Barzah resided in Madīnah, later settled in Basra, and participated in campaigns into Khurasan (*al-Iṣābah*, 6:342).
 - Stood firmly for unity during civil dissension and avoided partisan warfare for worldly status (*al-Iṣābah*, 6:342).
 - Transmitted hadith from the Prophet ﷺ and Abū Bakr al-Ṣiddīq; among his narrators were his son al-Mughīrah, Abū ʿUthmān al-Nahdī, and Abū al-ʿĀliyah (*al-Iṣābah*, 6:341).
 

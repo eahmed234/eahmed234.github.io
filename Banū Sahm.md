@@ -36,7 +36,7 @@ In pre-Islamic Makkah, Banū Sahm held prestigious civic authority among Quraysh
 
 ### Early Converts & The Migration to Abyssinia
 Despite the intense opposition of senior clan elders, several noble members of Banū Sahm embraced Islam early during the secret Daʿwah and joined the migration to Abyssinia (*al-Hijrah ilā al-Ḥabashah*):
-- **Khunays b. Ḥudhāfah al-Sahmī** ﵁: Early convert who migrated to Abyssinia and later to Medina, marrying Ḥafṣah bint ʿUmar prior to his martyrdom from wounds sustained at Badr or Uḥud (*Subul al-Hudā*, 2:309; 11:185).
+- **Khunays b. Ḥudhāfah al-Sahmī** ﵁: Early convert who migrated to Abyssinia and later to Madīnah, marrying Ḥafṣah bint ʿUmar prior to his martyrdom from wounds sustained at Badr or Uḥud (*Subul al-Hudā*, 2:309; 11:185).
 - **ʿAbdullāh b. Ḥudhāfah al-Sahmī** ﵁: Celebrated envoy dispatched by the Prophet ﷺ carrying the prophetic missive to Chosroes II (*Kisrā*) of Persia (*Subul al-Hudā*, 2:406).
 - **al-Ḥārith b. al-Ḥārith b. Qays al-Sahmī** and his brothers **Maʿmar b. al-Ḥārith** and **Bishr b. al-Ḥārith** (*Subul al-Hudā*, 2:398, 406).
 

@@ -51,15 +51,15 @@ After months of steadfast encirclement, the inhabitants realized that no Byzanti
 The Christian Patriarch of Jerusalem, **Sophronius**, approached the walls and declared to Abū ʿUbaydah:
 > *"We agree to surrender the city, but under one condition: we will hand over the keys only to your supreme ruler in person, the one whose physical descriptions are inscribed within our sacred prophetic scriptures!"* (*Subul al-Hudā*, 11:275).
 
-Abū ʿUbaydah wrote to Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ in Medina, reporting the Patriarch's request.
+Abū ʿUbaydah wrote to Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ in Madīnah, reporting the Patriarch's request.
 
 ---
 
-## 2. The Historic Journey from Medina to Jerusalem
+## 2. The Historic Journey from Madīnah to Jerusalem
 
-Caliph ʿUmar assembled the senior consultative council in Medina. **[[ʿAlī b. Abī Ṭālib]]** ﵁ advised: *"O Amīr al-Muʾminīn, march forth in person! In your arrival lies the victory of the believers and the peaceful opening of the Holy Land without bloodshed."* (*al-Iṣābah*, 4:484).
+Caliph ʿUmar assembled the senior consultative council in Madīnah. **[[ʿAlī b. Abī Ṭālib]]** ﵁ advised: *"O Amīr al-Muʾminīn, march forth in person! In your arrival lies the victory of the believers and the peaceful opening of the Holy Land without bloodshed."* (*al-Iṣābah*, 4:484).
 
-ʿUmar departed Medina mounted upon a single reddish camel, accompanied by a single servant and a leather water-skin (*Subul al-Hudā*, 11:275):
+ʿUmar departed Madīnah mounted upon a single reddish camel, accompanied by a single servant and a leather water-skin (*Subul al-Hudā*, 11:275):
 - Demonstrating sublime humility, ʿUmar agreed with his servant to alternate riding: one hour ʿUmar would ride while the servant walked holding the reins, and the next hour the servant would ride while the Caliph walked.
 - When they approached the gates of Jerusalem, it was the servant's turn to ride. The servant pleaded: *"O Amīr al-Muʾminīn! The people, commanders, and patriarchs are waiting to look upon you; ride your mount!"* ʿUmar refused, stating: *"No! It is your turn to ride."* 
 - ʿUmar entered Jerusalem leading the camel by its halter on foot, his plain woolen garment carrying seventeen patches (*Subul al-Hudā*, 11:275).

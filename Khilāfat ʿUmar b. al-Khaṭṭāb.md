@@ -17,7 +17,7 @@ tags:
   - conquests
   - unverified
 date_hijri: Jumādā al-Ākhirah in the year 13 AH to Dhū al-Ḥijjah in the year 23 AH
-location: "Medina (Imperial administrative capital), the Levant, Iraq, Persia, and Egypt"
+location: "Madīnah (Imperial administrative capital), the Levant, Iraq, Persia, and Egypt"
 commanders_muslim:
   - "[[ʿUmar b. al-Khaṭṭāb]] ﵁ (Amīr al-Muʾminīn, Second Rightly Guided Caliph)"
   - "[[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ (Supreme Commander of the Syrian front)"
@@ -70,7 +70,7 @@ During his decade of governance (13–23 AH), ʿUmar established the comprehensi
 On the northwestern front, ʿUmar coordinated the total expulsion of the Byzantine Empire from the Levant (*Subul al-Hudā*, 11:275):
 - **Battle of al-Yarmūk (15 AH)**: Mobilized the unified Syrian armies under the overall field command of **[[Khālid b. al-Walīd]]** and **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁, shattering the Roman legions of Emperor Heraclius in a six-day epic along the Yarmūk River (*al-Iṣābah*, 1:170; 3:476).
 - **Conquest of Damascus**: Captured the ancient Syrian metropolis following a combined assault and treaty breach managed by Khālid and Abū ʿUbaydah (*Subul al-Hudā*, 11:275).
-- **Fatḥ Bayt al-Maqdis (Jerusalem, 16 AH)**: When the holy city of Jerusalem was surrounded, the Christian Patriarch Sophronius refused to surrender the keys except to Caliph ʿUmar in person. ʿUmar undertook the historic journey from Medina to Jerusalem mounted on a single camel alternating with his servant; he concluded the famous covenant of protection (*al-ʿUhdah al-ʿUmariyyah*), entered the Church of the Holy Sepulchre, and cleansed the Temple Mount (*Subul al-Hudā*, 11:275).
+- **Fatḥ Bayt al-Maqdis (Jerusalem, 16 AH)**: When the holy city of Jerusalem was surrounded, the Christian Patriarch Sophronius refused to surrender the keys except to Caliph ʿUmar in person. ʿUmar undertook the historic journey from Madīnah to Jerusalem mounted on a single camel alternating with his servant; he concluded the famous covenant of protection (*al-ʿUhdah al-ʿUmariyyah*), entered the Church of the Holy Sepulchre, and cleansed the Temple Mount (*Subul al-Hudā*, 11:275).
 
 ---
 

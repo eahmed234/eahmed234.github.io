@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 36–37)"
 ## 1. What It Was
 A shelter of palm branches raised for the Prophet ﷺ on the nearer slope at **[[Badr]]**, on the
 counsel of **[[Saʿd b. Muʿādh]]** ﵁ — who proposed it so that, should the day go against them, the
-Prophet ﷺ would have a mount and a position from which to withdraw to the Anṣār still in Medina. Saʿd
+Prophet ﷺ would have a mount and a position from which to withdraw to the Anṣār still in Madīnah. Saʿd
 and a guard stood over it.
 
 ## 2. What Happened There

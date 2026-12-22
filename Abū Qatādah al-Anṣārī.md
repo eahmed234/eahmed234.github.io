@@ -31,7 +31,7 @@ battles:
   - "[[Ghazwat al-Ṭāʾif]]"
   - "[[Ghazwat Tabūk]]"
 death: 54 AH (674 CE) (or 38 AH / 40 AH in Kufa)
-death_place: Medina (or Kufa)
+death_place: Madīnah (or Kufa)
 primary_source: "*al-Iṣābah*, 1:667 (no. 1409); 7:272–274 (no. 10411); *Subul al-Hudā*, 5:95–105"
 ---
 
@@ -48,9 +48,9 @@ While some scholars claimed he witnessed Badr, the consensus of early historians
 ## 2. Key Sīrah Milestones
 
 ### The Hero of Ghazwat Dhī Qarad (al-Ghābah) (6 AH)
-Abū Qatādah's most famous operational exploit occurred during **[[Ghazwat Dhī Qarad]]** when the raiders of Ghaṭafān ambushed the milch-camels of the Prophet ﷺ outside Medina (*al-Iṣābah*, 7:272; *Subul al-Hudā*, 5:95).
+Abū Qatādah's most famous operational exploit occurred during **[[Ghazwat Dhī Qarad]]** when the raiders of Ghaṭafān ambushed the milch-camels of the Prophet ﷺ outside Madīnah (*al-Iṣābah*, 7:272; *Subul al-Hudā*, 5:95).
 
-As **[[Salamah b. al-Akwaʿ]]** ﵁ harassed the raiders on foot, the Madinan cavalry galloped into the thickets of al-Ghābah. Abū Qatādah rode directly behind **[[Muḥraz b. Naḍlah]]** ﵁ (*al-Iṣābah*, 5:582). When Muḥraz fell as a martyr, Abū Qatādah charged the enemy commander **ʿAbd al-Raḥmān b. ʿUyaynah** (or Ḥabīb b. ʿUyaynah), struck him with his spear, and slew him on the spot, avenging Muḥraz and throwing the raiders into panic (*al-Iṣābah*, 5:582; 7:273; *Subul al-Hudā*, 5:98).
+As **[[Salamah b. al-Akwaʿ]]** ﵁ harassed the raiders on foot, the Madīnan cavalry galloped into the thickets of al-Ghābah. Abū Qatādah rode directly behind **[[Muḥraz b. Naḍlah]]** ﵁ (*al-Iṣābah*, 5:582). When Muḥraz fell as a martyr, Abū Qatādah charged the enemy commander **ʿAbd al-Raḥmān b. ʿUyaynah** (or Ḥabīb b. ʿUyaynah), struck him with his spear, and slew him on the spot, avenging Muḥraz and throwing the raiders into panic (*al-Iṣābah*, 5:582; 7:273; *Subul al-Hudā*, 5:98).
 
 When the engagement concluded, the Messenger of Allāh ﷺ gazed upon Abū Qatādah and supplicated for him with a miraculous benediction:
 > «أَفْلَحَ وَجْهُكَ! اللَّهُمَّ بَارِكْ لَهُ فِي شَعْرِهِ وَبَشَرِهِ!»
@@ -68,14 +68,14 @@ At **[[Ghazwat Ḥunayn]]**, when the ambush momentarily shattered the front lin
 When the Prophet ﷺ declared that whoever slew an enemy combatant was entitled to his personal equipment (*salab*), [[Abū Bakr al-Ṣiddīq]] ﵁ intervened when another man attempted to claim the armor, asserting: *«No, by Allāh! The Messenger of Allāh ﷺ shall never pass over a lion from the lions of Allāh who fights for Allāh and His Messenger, to give his spoils to you!»* The Prophet ﷺ affirmed Abū Bakr and awarded the heavy chainmail and weapons to Abū Qatādah (*al-Iṣābah*, 7:273).
 
 ## 3. Caliphate & Civil Wars
-Abū Qatādah was among the most steadfast partisans of **[[ʿAlī b. Abī Ṭālib]]** ﵁. He fought under ʿAlī's banner at the Battle of the Camel, the Battle of Ṣiffīn, and the Battle of al-Nahrawān against the Khawārij (*al-Iṣābah*, 7:273). ʿAlī appointed him as governor over Mecca for a period during his caliphate (*al-Iṣābah*, 7:273).
+Abū Qatādah was among the most steadfast partisans of **[[ʿAlī b. Abī Ṭālib]]** ﵁. He fought under ʿAlī's banner at the Battle of the Camel, the Battle of Ṣiffīn, and the Battle of al-Nahrawān against the Khawārij (*al-Iṣābah*, 7:273). ʿAlī appointed him as governor over Makkah for a period during his caliphate (*al-Iṣābah*, 7:273).
 
 He narrated numerous traditions recorded in *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*, transmitted through figures such as Anas b. Mālik, Saʿīd b. al-Musayyib, ʿAṭāʾ b. Yasār, and his son ʿAbdullāh (*al-Iṣābah*, 7:273).
 
 ## 4. Death & Burial
 Historians differ regarding the date and location of his passing:
 1. Some authorities record that he died in **Kufa** during the Caliphate of [[ʿAlī b. Abī Ṭālib]] ﵁ around **38–40 AH**, and that ʿAlī personally led the funeral prayer over him, pronouncing seven Takbīrs (*al-Iṣābah*, 7:274).
-2. The predominant majority record that he returned to **Medina** and passed away in **54 AH** (674 CE) during the reign of Muʿāwiyah (*al-Iṣābah*, 7:274). He was buried in **[[Jannat al-Baqīʿ]]**.
+2. The predominant majority record that he returned to **Madīnah** and passed away in **54 AH** (674 CE) during the reign of Muʿāwiyah (*al-Iṣābah*, 7:274). He was buried in **[[Jannat al-Baqīʿ]]**.
 
 ## 5. References
 1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1, p. 667 (biography no. 1409); vol. 7, pp. 272–274 (biography no. 10411).

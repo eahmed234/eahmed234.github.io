@@ -11,7 +11,7 @@ tags:
   - quraysh
   - makkan_era
   - unverified
-territory: "Mecca (al-Ḥaram precinct near the Kaʿbah)"
+territory: "Makkah (al-Ḥaram precinct near the Kaʿbah)"
 lineage: "ʿAdī b. Kaʿb b. Luʾayy b. Ghālib al-Qurashī"
 role_in_sirah: "Aristocratic clan of Quraysh; guardians of the Hijr/Ḥaṭīm during the Kaʿbah rebuilding; clan of Sayyidunā ʿUmar b. al-Khaṭṭāb ﵁"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 170; vol. 3, p. 367)"
@@ -28,7 +28,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 170; vol. 3, p. 367)
 ## 1. Lineage & Ancestral Honor
 Banū ʿAdī b. Kaʿb represents one of the core patrician clans of Quraysh (*Quraysh al-Biṭāḥ*), descending from:
 - **Genealogy**: ʿAdī b. Kaʿb b. Luʾayy b. Ghālib b. Fihr al-Qurashī (*Subul al-Hudā*, 2:170).
-- **Pre-Islamic Role**: In the traditional administrative distribution of the Kaʿbah sanctuary and civic duties across Quraysh, Banū ʿAdī held the hereditary office of **al-Sifārah** (diplomatic mediation and ambassadorial representation between Quraysh and foreign tribes or powers). In times of inter-tribal dispute or negotiation, the spokesman of Banū ʿAdī acted as the envoy and arbiter of Mecca.
+- **Pre-Islamic Role**: In the traditional administrative distribution of the Kaʿbah sanctuary and civic duties across Quraysh, Banū ʿAdī held the hereditary office of **al-Sifārah** (diplomatic mediation and ambassadorial representation between Quraysh and foreign tribes or powers). In times of inter-tribal dispute or negotiation, the spokesman of Banū ʿAdī acted as the envoy and arbiter of Makkah.
 
 ---
 
@@ -48,7 +48,7 @@ Banū ʿAdī produced several of the most luminous figures in early Islamic hist
 - **[[Fāṭimah bint al-Khaṭṭāb]]** ﵂: Sister of ʿUmar, whose recital of Sūrat Ṭāhā moved ʿUmar to embrace Islam.
 - **[[Saʿīd b. Zayd]]** ﵁: One of the Ten Promised Paradise (*al-ʿAsharah al-Mubashsharūn*), son of the monotheist Zayd b. ʿAmr b. Nufayl, and husband of Fāṭimah bint al-Khaṭṭāb.
 - **[[Ḥafṣah bint ʿUmar]]** ﵂: Mother of the Believers (*Umm al-Muʾminīn*) and custodian of the original master codex of the Holy Qurʾān (*Ṣuḥuf al-Qurʾān*).
-- **[[ʿAbdullāh b. ʿUmar]]** ﵁: Foremost jurist of Medina and unrivaled practitioner of Sunnah emulation.
+- **[[ʿAbdullāh b. ʿUmar]]** ﵁: Foremost jurist of Madīnah and unrivaled practitioner of Sunnah emulation.
 - **[[Khunays b. Ḥudhāfah]]** ﵁: Early Muhājir of two migrations, Badri veteran, and first husband of Ḥafṣah bint ʿUmar (*Subul al-Hudā*, 3:367).
 
 ---

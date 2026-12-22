@@ -15,7 +15,7 @@ tags:
   - chieftain
   - unverified
 birth: ~19 BH (604 CE, Yathrib)
-death: Shaʿbān 20 AH (641 CE, Medina, buried in al-Baqīʿ)
+death: Shaʿbān 20 AH (641 CE, Madīnah, buried in al-Baqīʿ)
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 198–200; vol. 4, p. 206; vol. 10, p. 47; vol. 11, p. 330); [[al-Iṣābah]] (1:234–235, entry 185)"
 ---
 
@@ -37,7 +37,7 @@ Usayd then returned to Saʿd b. Muʿādh and his clan council. When Saʿd saw hi
 Usayd subsequently attended [[Bayʿat al-ʿAqabah al-Thāniyah]], where the Prophet ﷺ appointed him as one of the twelve chosen representatives (**[[al-Nuqabāʾ]]**) representing the Aws (*al-Iṣābah*, 1:234). Following the Hijrah, the Messenger of Allāh ﷺ established fraternal brotherhood (**[[al-Muʾākhāh]]**) between Usayd and **[[Zayd b. Ḥārithah]]** ﵁ (*al-Iṣābah*, 1:234).
 
 ## 3. Key Sīrah Milestones
-- **The Battle of Badr (2 AH)**: Classical authorities differed over his presence at **[[Ghazwat Badr al-Kubrā]]**; Ibn al-Sakan counted him among those who witnessed Badr, while other authorities stated he was among those who remained behind in Medina not anticipating a general war, a fact for which he expressed deep regret (*al-Iṣābah*, 1:234).
+- **The Battle of Badr (2 AH)**: Classical authorities differed over his presence at **[[Ghazwat Badr al-Kubrā]]**; Ibn al-Sakan counted him among those who witnessed Badr, while other authorities stated he was among those who remained behind in Madīnah not anticipating a general war, a fact for which he expressed deep regret (*al-Iṣābah*, 1:234).
 - **Steadfastness at Uḥud (3 AH)**: During **[[Ghazwat Uḥud]]**, when the Muslim lines buckled under the polytheist cavalry assault, Usayd stood unwaveringly in defense of the Messenger of Allāh ﷺ, sustaining seven severe wounds during the engagement (*al-Iṣābah*, 1:234).
 - **Subsequent Expeditions**: He participated steadfastly in **[[Ghazwat al-Khandaq]]**, **[[Ṣulḥ al-Ḥudaybiyah]]**, and all later campaigns alongside the Prophet ﷺ.
 

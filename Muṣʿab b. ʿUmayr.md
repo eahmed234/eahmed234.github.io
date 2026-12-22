@@ -38,7 +38,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 185–188; vol. 4, 
 - **Clan**: [[Banū ʿAbd al-Dār]], the noble Quraysh clan traditionally charged with the guardianship of the Kaʿbah keys (*sidānah*) and custody of the battle standard (*liwāʾ*).
 - **Mother**: Khunās bint Mālik b. al-Maḍrab al-ʿAmiriyyah, a woman of extraordinary affluence and forceful authority (*Subul al-Hudā*, 3:185).
 
-### The Pampered Youth of Mecca
+### The Pampered Youth of Makkah
 In pre-Islamic Makkah, Muṣʿab was universally celebrated as the most handsome, pampered, and elegantly attired youth in the city (*al-Iṣābah*, 6:98). Saʿd b. Abī Waqqāṣ ﵁ recounted:
 > *"Muṣʿab b. ʿUmayr was the most indulged youth in Makkah, and the most generously provisioned by his parents."* (*al-Iṣābah*, 6:98).
 
@@ -93,7 +93,7 @@ As a scion of [[Banū ʿAbd al-Dār]]—the traditional custodians of the war st
 
 ## 5. Heroic Last Stand & Martyrdom at Uḥud (3 AH)
 
-When the Muslim archers abandoned their posts and the Meccan cavalry under Khālid b. al-Walīd encircled the Muslim rear, chaos ensued, and the rumor spread that the Prophet ﷺ had been killed (*Subul al-Hudā*, 4:206). 
+When the Muslim archers abandoned their posts and the Makkan cavalry under Khālid b. al-Walīd encircled the Muslim rear, chaos ensued, and the rumor spread that the Prophet ﷺ had been killed (*Subul al-Hudā*, 4:206). 
 
 Muṣʿab stood firm like an unyielding mountain, planting his feet and hoisting the banner high into the air to rally the believers and draw the entire fury of the enemy upon himself, thereby shielding the Messenger of Allāh ﷺ (*Subul al-Hudā*, 4:206).
 
@@ -129,7 +129,7 @@ The Prophet ﷺ then turned to the Companions and declared:
 
 ## 7. Primary Source Citations
 1. **[[al-Ṣāliḥī]]**, Shams al-Dīn Muḥammad b. Yūsuf. *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād]]*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993:
-   - *Deputation to Medina & First Jumuʿah*: Vol. 3, pp. 185–188.
+   - *Deputation to Madīnah & First Jumuʿah*: Vol. 3, pp. 185–188.
    - *Standard-bearer at Badr*: Vol. 4, pp. 40, 92.
    - *Standard-bearer at Uḥud & Martyrdom*: Vol. 4, pp. 183, 206–207.
    - *Shroud of Idhkhir & Burial*: Vol. 4, p. 230.

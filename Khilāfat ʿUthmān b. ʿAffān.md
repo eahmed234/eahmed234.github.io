@@ -47,9 +47,9 @@ The twelve-year reign of ʿUthmān witnessed massive territorial expansion, push
 ## 3. The Standardization of the Qurʾānic Codex (Jamʿ al-Qurʾān)
 Among ʿUthmān's paramount religious achievements was the unification of the Muslim community upon a single orthographic codex:
 - During the campaigns in Armenia and Azerbaijan, **[[Ḥudhayfah b. al-Yamān]]** ﵁ observed alarming disputes over Qurʾānic recitation among troops from Iraq and the Levant.
-- Ḥudhayfah hastened to Medina and appealed: *“O Amīr al-Muʾminīn! Rescue this nation before they differ over the Scripture as the Jews and Christians differed!”* (*Subul al-Hudā*, 11:285).
+- Ḥudhayfah hastened to Madīnah and appealed: *“O Amīr al-Muʾminīn! Rescue this nation before they differ over the Scripture as the Jews and Christians differed!”* (*Subul al-Hudā*, 11:285).
 - ʿUthmān requested the original parchment sheets gathered under Abū Bakr from **[[Ḥafṣah bint ʿUmar]]** ﵂. He commissioned an expert editorial committee comprising **[[Zayd b. Thābit]]**, ʿAbdullāh b. al-Zubayr, Saʿīd b. al-ʿĀṣ, and ʿAbd al-Raḥmān b. al-Ḥārith b. Hishām (*Subul al-Hudā*, 11:282).
-- The committee transcribed standardized copies in the dialect of Quraysh (*al-Maṣāḥif al-ʿUthmāniyyah*). Authoritative copies were dispatched to Kūfah, Baṣrah, Damascus, and Makkah, while the master copy remained in Medina (*al-Muṣḥaf al-Imām*), and all variant non-standard manuscripts were ordered burned (*Subul al-Hudā*, 11:285).
+- The committee transcribed standardized copies in the dialect of Quraysh (*al-Maṣāḥif al-ʿUthmāniyyah*). Authoritative copies were dispatched to Kūfah, Baṣrah, Damascus, and Makkah, while the master copy remained in Madīnah (*al-Muṣḥaf al-Imām*), and all variant non-standard manuscripts were ordered burned (*Subul al-Hudā*, 11:285).
 - Hearing criticism of this step, **[[ʿAlī b. Abī Ṭālib]]** ﵁ declared:
   > «لَوْ لَمْ يَصْنَعْهُ هُوَ لَصَنَعْتُهُ!»
   > *"Had he not done it, I would have done it myself!"* (*Subul al-Hudā*, 11:285).
@@ -63,7 +63,7 @@ Among ʿUthmān's paramount religious achievements was the unification of the Mu
 ---
 
 ## 5. The Sedition (Fitnah) & The Siege of the House (Yawm al-Dār)
-During the latter years of his caliphate, dissident factions and agitators from the garrison cities of Kūfah, Baṣrah, and Egypt gathered under false grievances. In Shawwāl and Dhū al-Qaʿdah 35 AH, mutineers converged upon Medina under the pretext of pilgrimage and surrounded ʿUthmān's personal residence (*al-Dār*) (*Subul al-Hudā*, 10:148; 11:283).
+During the latter years of his caliphate, dissident factions and agitators from the garrison cities of Kūfah, Baṣrah, and Egypt gathered under false grievances. In Shawwāl and Dhū al-Qaʿdah 35 AH, mutineers converged upon Madīnah under the pretext of pilgrimage and surrounded ʿUthmān's personal residence (*al-Dār*) (*Subul al-Hudā*, 10:148; 11:283).
 
 ### ʿUthmān's Steadfast Refusal of Violence
 - The senior Companions and their sons, including **[[al-Ḥasan b. ʿAlī]]**, **[[al-Ḥusayn b. ʿAlī]]**, ʿAbdullāh b. al-Zubayr, and ʿAbdullāh b. ʿUmar, took up guard at the gates of his residence to defend him.

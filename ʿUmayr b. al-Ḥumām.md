@@ -52,7 +52,7 @@ Hearing this divine certification, ʿUmayr looked down at the remaining dates in
 > «لَئِنْ أَنَا حَيِيتُ حَتَّى آكُلَ تَمَرَاتِي هَذِهِ، إِنَّهَا لَحَيَاةٌ طَوِيلَةٌ!»
 > *"If I live until I finish eating these dates of mine, that would indeed be a long life!"*
 
-He cast the dates from his hand, drew his sword, and charged into the vanguard of the Meccan cavalry, reciting verses of martial devotion until he was martyred by Khālid b. al-Aʿlam (*[[Subul al-Hudā war-Rashād]]*, 4:49; *Ṣaḥīḥ Muslim*, no. 1901).
+He cast the dates from his hand, drew his sword, and charged into the vanguard of the Makkan cavalry, reciting verses of martial devotion until he was martyred by Khālid b. al-Aʿlam (*[[Subul al-Hudā war-Rashād]]*, 4:49; *Ṣaḥīḥ Muslim*, no. 1901).
 
 ---
 

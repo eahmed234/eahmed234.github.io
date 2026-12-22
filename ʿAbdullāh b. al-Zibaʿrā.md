@@ -37,7 +37,7 @@ primary_source: "*al-Iṣābah*, 4:76–77 (entry 4697); *Subul al-Hudā*, 5:250
 
 - **Full Paternal Genealogy**: ʿAbdullāh b. al-Zibaʿrā (vocalized with *kasrah* on the *zāy* and *bāʾ*, and *sukūn* on the *ʿayn*: *al-Zibaʿrā*) b. Qays b. ʿAdī b. Saʿīd b. Sahm al-Qurashī al-Sahmī (*al-Iṣābah*, 4:76).
 - **Maternal Lineage**: His mother was ʿĀtikah bint ʿAbdillāh b. ʿAmr b. Wahb b. Ḥudhāfah b. Jumaḥ (*al-Iṣābah*, 4:76).
-- **Kunyah & Status**: Known by the kunyah Abū Saʿd. In pre-Islamic Arabia, he was unanimously regarded as **Shāʿir Quraysh** (the chief court poet and literary champion of Quraysh), matching the poetic prominence that **[[Ḥassān b. Thābit]]** ﵁ held in Medina (*al-Iṣābah*, 4:76–77).
+- **Kunyah & Status**: Known by the kunyah Abū Saʿd. In pre-Islamic Arabia, he was unanimously regarded as **Shāʿir Quraysh** (the chief court poet and literary champion of Quraysh), matching the poetic prominence that **[[Ḥassān b. Thābit]]** ﵁ held in Madīnah (*al-Iṣābah*, 4:76–77).
 - **Pre-Islamic Polemics**: He utilized his razor-sharp poetic verses to lampoon the early Muslims, debate the theological claims of the Qurʾān, and glorify the pagan forces at the Battle of Uḥud and al-Khandaq (*al-Iṣābah*, 4:76).
 
 ---

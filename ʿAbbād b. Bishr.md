@@ -27,7 +27,7 @@ primary_source: "[[al-Iṣābah]] (vol. 3, p. 496, entry 4473); [[Subul al-Hudā
 ## 1. Lineage & Early Islam
 He is ʿAbbād b. Bishr b. Waqsh b. Zughbah b. Zaʿūrāʾ b. ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj b. ʿAmr b. Mālik b. al-Aws al-Anṣārī al-Awsī al-Ashhalī (*al-Iṣābah*, 3:496, entry no. 4473). 
 
-He embraced Islam in Medina at the hands of **[[Muṣʿab b. ʿUmayr]]** ﵁ prior to the Hijrah, standing among the earliest elite converts of Banū ʿAbd al-Ashhal alongside **[[Saʿd b. Muʿādh]]** ﵁ and **[[Usayd b. Ḥuḍayr]]** ﵁.
+He embraced Islam in Madīnah at the hands of **[[Muṣʿab b. ʿUmayr]]** ﵁ prior to the Hijrah, standing among the earliest elite converts of Banū ʿAbd al-Ashhal alongside **[[Saʿd b. Muʿādh]]** ﵁ and **[[Usayd b. Ḥuḍayr]]** ﵁.
 
 ## 2. Exalted Virtues & Distinctive Miracles
 ʿAbbād was distinguished by rare spiritual stature and luminous piety:

@@ -14,20 +14,20 @@ tags:
   - uthman
   - waqf
   - unverified
-location: "In the northern al-Aqiq valley of Medina"
+location: "In the northern al-Aqiq valley of Madīnah"
 primary_source: "*Subul al-Hudā*, 7:230–231, 11:280"
 ---
 
 # Biʾr Rūmah (بئر رومة)
-*The Blessed Well of Medina Purchased and Endowed in Perpetuity by ʿUthmān b. ʿAffān*
+*The Blessed Well of Madīnah Purchased and Endowed in Perpetuity by ʿUthmān b. ʿAffān*
 
 ## 1. Topography & Sanctified Status
-**Biʾr Rūmah** is one of the celebrated historical wells of Medina, located along the route of Wādī al-ʿAqīq (*Subul al-Hudā*, 7:230).
+**Biʾr Rūmah** is one of the celebrated historical wells of Madīnah, located along the route of Wādī al-ʿAqīq (*Subul al-Hudā*, 7:230).
 
-It is counted by classical scholars—including Imām al-Ghazālī, al-Ḥāfiẓ al-ʿIrāqī, and al-Samhūdī—among the renowned seven historical wells of Medina from which the Messenger of Allāh ﷺ drank, performed ablutions, and imparted blessing (*Subul al-Hudā*, 7:230–231).
+It is counted by classical scholars—including Imām al-Ghazālī, al-Ḥāfiẓ al-ʿIrāqī, and al-Samhūdī—among the renowned seven historical wells of Madīnah from which the Messenger of Allāh ﷺ drank, performed ablutions, and imparted blessing (*Subul al-Hudā*, 7:230–231).
 
 ## 2. Acquisition & Perpetual Endowment (*Waqf*)
-When the Muhājirūn arrived in Medina after the Hijrah, they suffered from the salinity of local water sources, finding palatable drinking water scarce (*Subul al-Hudā*, 11:280).
+When the Muhājirūn arrived in Madīnah after the Hijrah, they suffered from the salinity of local water sources, finding palatable drinking water scarce (*Subul al-Hudā*, 11:280).
 
 A spring and well known as Rūmah was owned by a man of Banū Ghifār, who sold its water at the rate of a *mudd* of grain per waterskin (*Subul al-Hudā*, 11:280). The Messenger of Allāh ﷺ addressed him:
 > «بِعْنِيهَا بِعَيْنٍ فِي الْجَنَّةِ»

@@ -12,7 +12,7 @@ tags:
   - pre_prophethood
   - makkan_era
   - unverified
-death: "At al-Abwāʾ, between Makkah and Medina; the book reports the Prophet's ﷺ age variously as four, five, six, seven, nine, or twelve (Subul al-Hudā 2:120)"
+death: "At al-Abwāʾ, between Makkah and Madīnah; the book reports the Prophet's ﷺ age variously as four, five, six, seven, nine, or twelve (Subul al-Hudā 2:120)"
 spouse: "[[ʿAbdullāh b. ʿAbd al-Muṭṭalib]]"
 tribe: "[[Banū Zuhrah]] of Quraysh"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 120–130)"
@@ -24,7 +24,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 120–130)"
 ## 1. Lineage & Marriage
 Daughter of Wahb b. ʿAbd Manāf of the **[[Banū Zuhrah]]** of Quraysh — the clan that would also
 produce [[Saʿd b. Abī Waqqāṣ]] ﵁ and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁. She married
-**[[ʿAbdullāh b. ʿAbd al-Muṭṭalib]]**, who died on a trading journey to Medina while she was
+**[[ʿAbdullāh b. ʿAbd al-Muṭṭalib]]**, who died on a trading journey to Madīnah while she was
 pregnant, leaving the Prophet ﷺ an orphan before birth (see [[Mawlid al-Nabī]]).
 
 ## 2. Death at al-Abwāʾ
@@ -41,7 +41,7 @@ it erred"*; [[Ibn Saʿd]] states: *"that is a mistake, and her grave is not in M
 al-Abwāʾ."*
 
 [[Ibn Isḥāq]]'s report gives the age as six: *"when the Messenger of Allāh ﷺ reached six years, his
-mother Āminah died **at al-Abwāʾ, between Makkah and Medina**."*
+mother Āminah died **at al-Abwāʾ, between Makkah and Madīnah**."*
 
 ## 3. The Journey That Occasioned It
 Ibn Saʿd records why they were travelling: *"his mother had brought him to his maternal relatives of

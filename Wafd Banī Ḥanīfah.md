@@ -13,16 +13,16 @@ date_gregorian: "631/632 CE"
 leader: "Musaylimah b. Ḥabīb al-Kadhdhāb & Chieftains of Banū Ḥanīfah"
 adversaries:
   - "[[Musaylimah al-Kadhdhāb]]"
-location: "Medina (The Prophetic Mosque & Dar Ramlah bint al-Ḥadath)"
+location: "Madīnah (The Prophetic Mosque & Dar Ramlah bint al-Ḥadath)"
 primary_source: "*Subul al-Hudā*, 6:326–328"
 ---
 
 # Wafd Banī Ḥanīfah (وفد بني حنيفة ومسيلمة الكذاب)
 *The delegation of Banū Ḥanīfah from al-Yamāmah, the confrontation with Musaylimah the Arch-Liar, the vision of the twin golden bracelets, and the diplomatic inviolability of envoys*
 
-## 1. Arrival of the Delegation in Medina
+## 1. Arrival of the Delegation in Madīnah
 
-In late 10 AH, during **[[ʿĀm al-Wufūd]]**, the tribal delegation of **Banū Ḥanīfah** arrived in Medina from the fertile central plateau of al-Yamāmah (*Subul al-Hudā*, 6:326). They were accommodated at the residence of an Anṣārī woman from Banū al-Najjār, Ramlah bint al-Ḥadath (*Subul al-Hudā*, 6:326, 328). 
+In late 10 AH, during **[[ʿĀm al-Wufūd]]**, the tribal delegation of **Banū Ḥanīfah** arrived in Madīnah from the fertile central plateau of al-Yamāmah (*Subul al-Hudā*, 6:326). They were accommodated at the residence of an Anṣārī woman from Banū al-Najjār, Ramlah bint al-Ḥadath (*Subul al-Hudā*, 6:326, 328). 
 
 Among their members was **Musaylimah b. Ḥabīb** (subsequently branded by the Prophet ﷺ as *al-Kadhdhāb*, the Arch-Liar) (*Subul al-Hudā*, 6:326). Seeking religious and political autonomy, Musaylimah arrogantly demanded:
 > «إن جعل لي محمد الأمر من بعده تبعته»
@@ -58,7 +58,7 @@ The Prophet ﷺ dictated the definitive reply:
 
 ## 5. Diplomatic Immunity of Envoys
 
-When the two envoys bearing Musaylimah's letter—Ibn al-Nawwāḥah and Ibn Uthāl—arrived in Medina, the Prophet ﷺ asked them:
+When the two envoys bearing Musaylimah's letter—Ibn al-Nawwāḥah and Ibn Uthāl—arrived in Madīnah, the Prophet ﷺ asked them:
 > «تشهدان أني رسول الله؟»
 > *"Do you bear witness that I am the Messenger of Allāh?"*
 They insolently replied: *"We bear witness that Musaylimah is the messenger of Allāh!"* (*Subul al-Hudā*, 6:327).

@@ -41,7 +41,7 @@ Bisr b. Sufyān was a chieftain and nobleman (*sharīf*) belonging to the south-
 ---
 
 ## 2. Reconnaissance Scout at al-Ḥudaybiyah (6 AH)
-In Dhū al-Qaʿdah 6 AH, when the Messenger of Allāh ﷺ marched out from Medina toward Makkah with fourteen hundred Companions intending only ʿUmrah (**[[Ṣulḥ al-Ḥudaybiyah]]**), he dispatched Bisr b. Sufyān ahead of the main body as his advance reconnaissance scout (*al-Iṣābah*, 1:425; *Subul al-Hudā*, 5:35).
+In Dhū al-Qaʿdah 6 AH, when the Messenger of Allāh ﷺ marched out from Madīnah toward Makkah with fourteen hundred Companions intending only ʿUmrah (**[[Ṣulḥ al-Ḥudaybiyah]]**), he dispatched Bisr b. Sufyān ahead of the main body as his advance reconnaissance scout (*al-Iṣābah*, 1:425; *Subul al-Hudā*, 5:35).
 
 ### The Critical Intelligence at ʿUsfān
 When the Prophet ﷺ reached the valley of **ʿUsfān**, Bisr galloped back from the south to deliver urgent battlefield intelligence (*al-Iṣābah*, 1:425; *Subul al-Hudā*, 5:35):

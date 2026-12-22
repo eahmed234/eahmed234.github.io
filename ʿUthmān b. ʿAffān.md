@@ -58,7 +58,7 @@ When the Muslims were [[al-Muʾākhāh|paired as brothers]], ʿUthmān was paire
 
 He stayed behind from Badr to nurse Ruqayyah, and the Prophet ﷺ wrote down for him his share and his reward.[^i4.378] He was also absent from the Pledge of al-Riḍwān, because the Prophet ﷺ had sent him to [[Makkah al-Mukarramah|Makkah]]. It was spread about that they had killed him, and that was the cause of the pledge; the Prophet ﷺ struck one of his hands on the other and said: "This is on behalf of ʿUthmān."[^i4.378] See [[Bayʿat al-Riḍwān]].
 
-At Tabūk he equipped a third of the army,[^s5.435] and he also provided mounts for three men, after what he had equipped of the army.[^s5.440] The Prophet ﷺ left him as his deputy over [[al-Madīnah al-Munawwarah|Madinah]] on the expedition of [[Ghazwat Dhī Amr|Dhū Amr]].[^s4.176]
+At Tabūk he equipped a third of the army,[^s5.435] and he also provided mounts for three men, after what he had equipped of the army.[^s5.440] The Prophet ﷺ left him as his deputy over [[al-Madīnah al-Munawwarah|Madīnah]] on the expedition of [[Ghazwat Dhī Amr|Dhū Amr]].[^s4.176]
 
 When his house was besieged, he adjured the Companions by several things, among them his equipping the army of hardship, the Prophet's ﷺ taking the pledge on his behalf under the tree when he had sent him to Makkah, and his buying the well of Rūmah; this has come by many well-known sound routes.[^i4.378]
 

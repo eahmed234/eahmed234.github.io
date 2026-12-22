@@ -46,7 +46,7 @@ Muʿāwiyah b. Abī Sufyān was the patrician son of the leader of Quraysh, belo
 
 ## 2. Conversion to Islam & Scribe of the Prophet ﷺ
 Historical authorities transmit different details regarding his initial conversion:
-- **Secret Islam & Public Announcement**: Al-Wāqidī and Ibn Saʿd recorded that Muʿāwiyah accepted Islam following the Truce of al-Ḥudaybiyah (6 AH) and concealed his faith from his family in Mecca out of concern that his mother Hind would cut off his provisions, openly declaring his Islam on the Day of the Conquest (**[[Fatḥ Makkah]]**, 8 AH) (*al-Iṣābah*, 6:120–121).
+- **Secret Islam & Public Announcement**: Al-Wāqidī and Ibn Saʿd recorded that Muʿāwiyah accepted Islam following the Truce of al-Ḥudaybiyah (6 AH) and concealed his faith from his family in Makkah out of concern that his mother Hind would cut off his provisions, openly declaring his Islam on the Day of the Conquest (**[[Fatḥ Makkah]]**, 8 AH) (*al-Iṣābah*, 6:120–121).
 - **Service at al-Marwah**: Muʿāwiyah narrated that he trimmed (*qaṣṣara*) the hair of the Messenger of Allāh ﷺ with a notched blade (*mishqaṣ*) at al-Marwah during ʿUmrah (*al-Iṣābah*, 6:120).
 - **Scribe of the Prophet ﷺ**: The Prophet ﷺ summoned him to write, as transmitted by Ibn ʿAbbās ﵄: *«ادْعُ لِي مُعَاوِيَةَ—وَكَانَ كَاتِبَهُ»* (*"Call Muʿāwiyah for me"—and he was his scribe*) (*al-Iṣābah*, 6:121). While Zayd b. Thābit ﵁ wrote the divine revelation, Muʿāwiyah served the Prophet ﷺ by writing diplomatic correspondence between him and the Arab tribes (*al-Iṣābah*, 6:121).
 - **Prophetic Supplication & Advice**: While bringing water for the Prophet's ablution, the Prophet ﷺ looked at him and counseled:

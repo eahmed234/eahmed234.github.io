@@ -16,7 +16,7 @@ aliases:
   - Hero of the Garden of Death
 clan: Banū al-Najjār
 tribe: al-Khazraj
-birth: Medina
+birth: Madīnah
 death: 20 AH (Tustar)
 father: Mālik b. al-Naḍr
 brother: "[[Anas b. Mālik]] ﵁"
@@ -64,7 +64,7 @@ During the Wars of Apostasy (**[[Ḥurūb al-Riddah]]**), the Muslim army under 
 
 - **The Call to Arms**: Khālid commanded al-Barāʾ to rally the Muslims. Mounting his horse, al-Barāʾ proclaimed:
   > «يَا أَهْلَ الْمَدِينَةِ، لَا مَدِينَةَ لَكُمُ الْيَوْمَ، وَإِنَّمَا هُوَ اللَّهُ وَحْدَهُ وَالْجَنَّةُ!»
-  > *"O people of Medina! There is no Medina for you this day! It is only Allāh alone, and Paradise!"* (*al-Iṣābah*, 1:413).
+  > *"O people of Madīnah! There is no Madīnah for you this day! It is only Allāh alone, and Paradise!"* (*al-Iṣābah*, 1:413).
 - **Breaching the Fortress**: When the enemy fortified themselves within an impregnable enclosed orchard (*Ḥadīqat al-Mawt*), al-Barāʾ demanded:
   > «يَا مَعْشَرَ الْمُسْلِمِينَ، أَلْقُونِي إِلَيْهِمْ!»
   > *"O company of Muslims! Cast me over the wall unto them!"* (*al-Iṣābah*, 1:413).

@@ -16,7 +16,7 @@ aliases:
 clan: Banū Asad b. ʿAbd al-ʿUzzā
 tribe: Quraysh
 birth: Inside the Kaʿbah (Makkah, 13 years before the Year of the Elephant)
-death: 54 AH / 60 AH (Medina)
+death: 54 AH / 60 AH (Madīnah)
 father: Ḥizām b. Khuwaylid
 role: Nephew of Khadījah ﵂, Aristocrat Born inside the Kaʿbah, and Philanthropist of Makkah
 primary_source: "*al-Iṣābah*, 2:97–98 (entry 1805)"
@@ -70,7 +70,7 @@ primary_source: "*al-Iṣābah*, 2:97–98 (entry 1805)"
 
 ## 5. Demise
 
-Ḥakīm b. Ḥizām passed away in Medina around the year fifty-four AH (or sixty AH) at the age of one hundred and twenty years (*al-Iṣābah*, 2:98).
+Ḥakīm b. Ḥizām passed away in Madīnah around the year fifty-four AH (or sixty AH) at the age of one hundred and twenty years (*al-Iṣābah*, 2:98).
 
 ---
 

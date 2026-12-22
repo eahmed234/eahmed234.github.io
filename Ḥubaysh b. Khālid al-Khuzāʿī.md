@@ -31,7 +31,7 @@ primary_source: "*al-Iṣābah* (vol. 2, p. 24, entry 1612; vol. 5, p. 435, entr
 Ḥubaysh b. Khālid was a prominent figure of the Banū Kaʿb branch of [[Banū Khuzāʿah]]:
 - **Full Ancestral Lineage**: Ḥubaysh (also recorded in variant vocalizations as Khunays) b. Khālid b. Saʿd b. Munqidh b. Rabīʿah b. Aṣram b. Khunays b. Ḥarām b. Ḥubshiyyah b. Kaʿb b. ʿAmr al-Khuzāʿī al-Kaʿbī (*al-Iṣābah*, 2:24, entry 1612).
 - **Kunya and Epithet**: He bore the kunya **Abū Ṣakhr**, and was widely celebrated by the title **Ibn al-Ashʿar** (*Subul al-Hudā*, 5:229; *al-Iṣābah*, 2:24). Imām al-Ṣāliḥī details the precise vocalization: *Ḥubaysh*—with an unpointed *ḥāʾ* bearing a dammah, a *bāʾ* with a fathah, a quiescent *yāʾ*, and a pointed *shīn*; and *al-Ashʿar*—with a pointed *shīn* and an unpointed *ʿayn* (*Subul al-Hudā*, 5:229).
-- **Sister (Umm Maʿbad)**: He was the biological brother of **[[Umm Maʿbad]]** (ʿĀtikah bint Khālid al-Khuzāʿiyyah) ﵂, whose desert tent at Qudayd was blessed during the Prophetic Hijrah to Medina (*Subul al-Hudā*, 3:244–245; *al-Iṣābah*, 2:24).
+- **Sister (Umm Maʿbad)**: He was the biological brother of **[[Umm Maʿbad]]** (ʿĀtikah bint Khālid al-Khuzāʿiyyah) ﵂, whose desert tent at Qudayd was blessed during the Prophetic Hijrah to Madīnah (*Subul al-Hudā*, 3:244–245; *al-Iṣābah*, 2:24).
 
 ## 2. Chronicler of the Prophetic Description at Qudayd
 Ḥubaysh b. Khālid was the primary family authority who preserved and transmitted the renowned description of the physical traits, majestic demeanor, and noble character of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ as witnessed by his sister Umm Maʿbad during the **[[al-Hijrah ilā al-Madīnah|Hijrah]]** (*Subul al-Hudā*, 3:244–245; *al-Iṣābah*, 2:24).

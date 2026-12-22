@@ -40,7 +40,7 @@ Suwāʿ was an idol fashioned in the likeness of a woman, stationed at the oasis
 ## 3. Role Across Major Sīrah Milestones
 
 ### The Treachery of al-Rajīʿ
-In the month of Ṣafar, tribesmen of Banū Liḥyān from Hudhayl sought retribution for the death of their chieftain Sufyān b. Khālid b. Nubayḥ (*Subul al-Hudā*, 6:40). They colluded with ʿAḍal and al-Qārah to lure an expedition of Muslim instructors from Medina. 
+In the month of Ṣafar, tribesmen of Banū Liḥyān from Hudhayl sought retribution for the death of their chieftain Sufyān b. Khālid b. Nubayḥ (*Subul al-Hudā*, 6:40). They colluded with ʿAḍal and al-Qārah to lure an expedition of Muslim instructors from Madīnah. 
 
 When the companions reached the well of al-Rajīʿ near ʿUsfān, approximately two hundred fighters of Banū Liḥyān ambushed them, resulting in the martyrdom of **[[ʿĀṣim b. Thābit]]**, **[[Marthad b. Abī Marthad al-Ghanawī]]**, and the capture and execution of **[[Khubayb b. ʿAdī]]** and Zayd b. al-Dathinah (*Subul al-Hudā*, 6:40–41).
 

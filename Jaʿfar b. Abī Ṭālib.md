@@ -68,7 +68,7 @@ Abū Hurayrah explained that Jaʿfar would take the poor to his dwelling and fee
 
 During the second migration to [[Abyssinia]], the Prophet ﷺ selected Jaʿfar to head the contingent of over eighty Muslim men, women, and children seeking asylum under the Christian ruler, the Negus (**[[al-Najāshī (Aṣḥamah)]]**) (*Subul al-Hudā*, 3:20–30).
 
-### The Meccan Extradition Mission & The Imperial Audience
+### The Makkan Extradition Mission & The Imperial Audience
 When Quraysh dispatched **[[ʿAmr b. al-ʿĀṣ]]** and ʿAbdullāh b. Abī Rabīʿah laden with sumptuous gifts to bribe the Abyssinian patriarchs and demand the extradition of the runaways, the Negus summoned the Muslims to his royal council. Jaʿfar stepped forward as the sole spokesman for Islam (*Subul al-Hudā*, 3:23–25).
 
 In an eloquent address that captured the moral transformation of Islam, Jaʿfar proclaimed:
@@ -76,21 +76,21 @@ In an eloquent address that captured the moral transformation of Islam, Jaʿfar 
 > *"O King! We were a people steeped in ignorance: worshipping idols, eating carrion, committing abominations, severing ties of kinship, offending our neighbors, and the strong among us devouring the weak. Thus were we until Allāh raised up among us a Messenger from our midst, whose lineage, truthfulness, trustworthiness, and chastity we knew..."* (*Subul al-Hudā*, 3:24).
 
 When the Negus asked whether he possessed anything revealed to his Prophet, Jaʿfar recited the opening verses of **[[Sūrat Maryam]]** (19:1–33). Hearing the Quranic account of the miraculous conception and birth of ʿĪsā ﵊ and Maryam, the Negus wept until his beard was soaked with tears, and his bishops wept until their scrolls were drenched (*Subul al-Hudā*, 3:25). The Negus struck the floor with his staff and cried:
-> *"Verily, this and that which Jesus brought emanate from the very same source of light! Go forth, for you are safe in my land, and by God, I will never surrender you to them!"* (*Subul al-Hudā*, 3:25).
+> *"Verily, this and that which Jesus brought emanate from the very same source of light! Go forth, for you are safe in my land, and by Allāh, I will never surrender you to them!"* (*Subul al-Hudā*, 3:25).
 
 The Negus subsequently embraced Islam at the hands of Jaʿfar and provided royal sanctuary for the Muslims (*al-Iṣābah*, 1:593).
 
 ---
 
-## 4. Return to Medina at Khaybar (7 AH)
+## 4. Return to Madīnah at Khaybar (7 AH)
 
-In 7 AH, after nearly fifteen years of exile in Abyssinia, the Prophet ﷺ dispatched ʿAmr b. Umayyah al-Ḍamrī with two letters requesting the Negus to furnish ships to convey the remaining emigrants to Medina (*Subul al-Hudā*, 5:135; 11:366).
+In 7 AH, after nearly fifteen years of exile in Abyssinia, the Prophet ﷺ dispatched ʿAmr b. Umayyah al-Ḍamrī with two letters requesting the Negus to furnish ships to convey the remaining emigrants to Madīnah (*Subul al-Hudā*, 5:135; 11:366).
 
-Jaʿfar arrived with his family and companions in Medina just as the Muslim armies had triumphed over the fortresses of **[[Ghazwat Khaybar]]**. When Jaʿfar entered, the Messenger of Allāh ﷺ stood up, walked to him, embraced him warmly, and kissed him between his eyes, declaring with overflowing happiness:
+Jaʿfar arrived with his family and companions in Madīnah just as the Muslim armies had triumphed over the fortresses of **[[Ghazwat Khaybar]]**. When Jaʿfar entered, the Messenger of Allāh ﷺ stood up, walked to him, embraced him warmly, and kissed him between his eyes, declaring with overflowing happiness:
 > «مَا أَدْرِي بِأَيِّهِمَا أَنَا أَسَرُّ: بِفَتْحِ خَيْبَرَ، أَمْ بِقُدُومِ جَعْفَرٍ؟!»
 > *"By Allāh, I do not know which of the two delights me more: the victory of Khaybar, or the return of Jaʿfar?!"* (*Ṣaḥīḥ al-Bukhārī*; *Subul al-Hudā*, 5:135; 11:107; *al-Iṣābah*, 1:593).
 
-Upon settlement in Medina, the Prophet ﷺ paired Jaʿfar in fraternization (*al-muʾākhāh*) with **[[Muʿādh b. Jabal]]** ﵁ (*al-Iṣābah*, 1:592).
+Upon settlement in Madīnah, the Prophet ﷺ paired Jaʿfar in fraternization (*al-muʾākhāh*) with **[[Muʿādh b. Jabal]]** ﵁ (*al-Iṣābah*, 1:592).
 
 ---
 
@@ -117,7 +117,7 @@ A Byzantine soldier struck off his right hand; Jaʿfar caught the banner with hi
 When the Muslims recovered his body, **[[ʿAbdullāh b. ʿUmar]]** ﵄ examined his remains:
 > *"We sought Jaʿfar among the slain and found upon the front of his body over ninety wounds—between stab wounds of spears, cuts of swords, and strikes of arrows—and not a single wound was upon his back!"* (*Ṣaḥīḥ al-Bukhārī*, no. 4261; *Subul al-Hudā*, 6:158; *al-Iṣābah*, 1:593).
 
-At that very hour in Medina, hundreds of miles away, the Prophet ﷺ informed the Companions through divine revelation of the progression of the battle, his eyes welling with tears as he narrated the martyrdom of Zayd, Jaʿfar, and Ibn Rawāḥah (*Ṣaḥīḥ al-Bukhārī*). The Prophet ﷺ announced to the assembly:
+At that very hour in Madīnah, hundreds of miles away, the Prophet ﷺ informed the Companions through divine revelation of the progression of the battle, his eyes welling with tears as he narrated the martyrdom of Zayd, Jaʿfar, and Ibn Rawāḥah (*Ṣaḥīḥ al-Bukhārī*). The Prophet ﷺ announced to the assembly:
 > «أُرِيتُ جَعْفَرَ بْنَ أَبِي طَالِبٍ مَلَكًا فِي الْجَنَّةِ، ذَا جَنَاحَيْنِ يَطِيرُ بِهِمَا حَيْثُ شَاءَ، مُضَرَّجَةً قَوَادِمُهُ بِالدِّمَاءِ!»
 > *"I was shown Jaʿfar b. Abī Ṭālib as an angel in Paradise, possessing two wings with which he flies wherever he wills, his fore-feathers stained with blood!"* (*Subul al-Hudā*, 11:109; *al-Iṣābah*, 1:594).
 

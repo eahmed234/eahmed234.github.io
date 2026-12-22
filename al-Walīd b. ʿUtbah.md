@@ -28,7 +28,7 @@ When three young Anṣārī brothers stepped forth, ʿUtbah refused them, demand
 > «قُمْ يَا عُبَيْدَةُ بْنَ الْحَارِثِ، وَقُمْ يَا حَمْزَةُ، وَقُمْ يَا عَلِيُّ»
 > *"Rise, O ʿUbaydah b. al-Ḥārith! Rise, O Ḥamzah! Rise, O ʿAlī!"* (*Subul al-Hudā*, 4:36).
 
-Al-Walīd b. ʿUtbah was engaged by the youngest of the three champions, **[[ʿAlī b. Abī Ṭālib]]** ﵁. In a ferocious, swift exchange of blades, ʿAlī struck al-Walīd down instantly, slaying him on the spot (*Subul al-Hudā*, 4:36). ʿAlī and **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** then turned upon ʿUtbah and Shaybah, eliminating all three Meccan champions before the general battle commenced (*Subul al-Hudā*, 4:36; 11:293).
+Al-Walīd b. ʿUtbah was engaged by the youngest of the three champions, **[[ʿAlī b. Abī Ṭālib]]** ﵁. In a ferocious, swift exchange of blades, ʿAlī struck al-Walīd down instantly, slaying him on the spot (*Subul al-Hudā*, 4:36). ʿAlī and **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** then turned upon ʿUtbah and Shaybah, eliminating all three Makkan champions before the general battle commenced (*Subul al-Hudā*, 4:36; 11:293).
 
 This duel was the direct occasion of revelation for the Qurʾānic verse: ﴿هَٰذَانِ خَصْمَانِ اخْتَصَمُوا فِي رَبِّهِمْ﴾ (*"These are two adversaries who disputed regarding their Lord..."*) (Sūrat al-Ḥajj 22:19; *Subul al-Hudā*, 4:36).
 

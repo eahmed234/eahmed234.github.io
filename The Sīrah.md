@@ -41,8 +41,8 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 - [[Bayʿat al-ʿAqabah al-Ūlā]] (12th Year of Nubūwah / 621 CE) — *The First Pledge & Muṣʿab's Mission*
 - [[Bayʿat al-ʿAqabah al-Thāniyah]] (13th Year of Nubūwah / 622 CE) — *The Second Pledge of Defense*
 
-### 2. The Early Madinan Era: State Foundation & First Expeditions (1–2 AH)
-- [[al-Hijrah ilā al-Madīnah]] (1 AH / 622 CE) — *Cave Thawr to Qubāʾ & Medina*
+### 2. The Early Madīnan Era: State Foundation & First Expeditions (1–2 AH)
+- [[al-Hijrah ilā al-Madīnah]] (1 AH / 622 CE) — *Cave Thawr to Qubāʾ & Madīnah*
 - [[Bināʾ al-Masjid al-Nabawī]] (1 AH) — *The Prophet's Mosque, Apartments, and Ahl al-Ṣuffah*
 - [[al-Muʾākhāh]] (1 AH) — *The Institutional Fraternization between Muhājirūn and Anṣār*
 - [[Dustūr al-Madīnah]] (1 AH) — *The Covenant with the Jews of Madīnah*
@@ -238,8 +238,8 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Miqdād b. ʿAmr]] ﵁ — *Knight of the Prophet at Badr*
 - [[Khunays b. Ḥudhāfah]] ﵁ — *Early Sahmī Badri veteran, double-migrant, and first husband of Ḥafṣah bint ʿUmar*
 - [[ʿAbdullāh b. Masʿūd]] ﵁ — *Custodian of the Prophet's Secrets*
-- [[ʿAbdullāh b. ʿUmar]] ﵁ — *Exemplar of Sunnah emulation and master jurist of Medina*
-- [[ʿAbdullāh b. Umm Maktūm]] ﵁ — *Blind muezzin and 13-time deputy governor of Medina*
+- [[ʿAbdullāh b. ʿUmar]] ﵁ — *Exemplar of Sunnah emulation and master jurist of Madīnah*
+- [[ʿAbdullāh b. Umm Maktūm]] ﵁ — *Blind muezzin and 13-time deputy governor of Madīnah*
 - [[Salmān al-Fārisī]] ﵁ — *Architect of the Trench (From the Ahl al-Bayt)*
 - [[Zayd b. Ḥārithah]] ﵁ — *Ḥibb Rasūlillāh (Only Companion Named in the Qurʾān)*
 - [[Usāmah b. Zayd]] ﵁ — *Ḥibb Rasūlillāh wa-Ibn Ḥibbihi*
@@ -284,8 +284,8 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Kaʿb b. Mālik]] ﵁ — *Shāʿir al-Islām & Penitent of Tabūk*
 - [[al-Ḥubāb b. al-Mundhir]] ﵁ — *Dhū al-Raʾy (Tactician of the Wells of Badr)*
 - [[ʿAbdullāh b. Rawāḥah]] ﵁ — *Shāʿir Rasūlillāh & Third Commander at Muʾtah*
-- [[Abū Ayyūb al-Anṣārī]] ﵁ — *Host of the Prophet ﷺ on his arrival in Medina*
-- [[Abū Lubābah b. ʿAbd al-Mundhir]] ﵁ — *Deputy over Medina; the binding repentance*
+- [[Abū Ayyūb al-Anṣārī]] ﵁ — *Host of the Prophet ﷺ on his arrival in Madīnah*
+- [[Abū Lubābah b. ʿAbd al-Mundhir]] ﵁ — *Deputy over Madīnah; the binding repentance*
 - [[ʿUmayr b. al-Ḥumām]] ﵁ — *First Martyr of the Anṣār at Badr*
 - [[Muʿādh b. ʿAmr b. al-Jamūḥ]] ﵁ — *«Both of you killed him» — slayer of Abū Jahl*
 - [[Muʿawwidh b. ʿAfrāʾ]] ﵁ — *Of the sons of ʿAfrāʾ; his companion in that strike*
@@ -308,7 +308,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Thābit b. Qays]] ﵁ — *Khaṭīb Rasūlillāh (The Orator of Islam), promised Paradise, and martyr commander at al-Yamāmah*
 - [[Ḥassān b. Thābit]] ﵁ — *Shāʿir Rasūlillāh ﷺ, aided by the Holy Spirit (Rūḥ al-Qudus)*
 - [[Abū Ṭalḥah al-Anṣārī]] ﵁ — *Zayd b. Sahl; premier archer of Uḥud who shielded the Prophet ﷺ with his chest, and benefactor of Bayruḥāʾ*
-- [[Abū Saʿīd al-Khudrī]] ﵁ — *Saʿd b. Mālik; prolific transmitter of hadith, jurist of Medina, and veteran of twelve ghazawāt*
+- [[Abū Saʿīd al-Khudrī]] ﵁ — *Saʿd b. Mālik; prolific transmitter of hadith, jurist of Madīnah, and veteran of twelve ghazawāt*
 - [[al-Barāʾ b. Mālik]] ﵁ — *Fearless champion whose oath Allāh answered, hero who vaulted into the Garden of Death at al-Yamāmah*
 - [[al-Mundhir b. ʿAmr]] ﵁ — *Aʿnaqa li-Yamūta; Naqīb of Banū Sāʿidah, Badri veteran, and commander of the seventy reciters at Biʾr Maʿūnah*
 - [[Bashīr b. Saʿd]] ﵁ — *Badri veteran, first to pledge allegiance at Saqīfat Banī Sāʿidah, and father of al-Nuʿmān b. Bashīr*
@@ -323,7 +323,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 
 ### The Companies of the Community
 - [[al-Muhājirūn]] — *The Emigrants of Makkah*
-- [[al-Anṣār]] — *The Helpers of Medina; al-Aws and al-Khazraj*
+- [[al-Anṣār]] — *The Helpers of Madīnah; al-Aws and al-Khazraj*
 - [[Ahl Badr]] — *al-Badriyyūn; the 313 of Yawm al-Furqān*
 - [[Ahl al-Ṣuffah]] — *The Devoted Scholars of the Mosque Portico*
 - [[al-Nuqabāʾ]] — *The Twelve Chief Guarantors chosen at the Second Pledge of al-ʿAqabah*
@@ -335,7 +335,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Mālik b. Sinān]] ﵁ — *Father of Abū Saʿīd al-Khudrī; martyr who cleansed the Prophet's face at Uḥud*
 - [[al-Uṣayrim (ʿAmr b. Thābit)]] ﵁ — *The Ashhali hero who entered Paradise without praying a single prayer*
 - [[Ḥusīl b. Jābir (al-Yamān)]] ﵁ — *Father of Ḥudhayfah b. al-Yamān; aged martyr slain mistakenly at Uḥud*
-- [[Mukhayrīq]] ﵁ — *Rabbi of Medina who accepted Islam at Uḥud and endowed the Prophet's seven orchards*
+- [[Mukhayrīq]] ﵁ — *Rabbi of Madīnah who accepted Islam at Uḥud and endowed the Prophet's seven orchards*
 - [[Yāmīn b. ʿUmayr]] ﵁ — *Israeli Companion of Banū al-Naḍīr who preserved his estates and aided Tabūk*
 - [[Abū Saʿd b. Wahb]] ﵁ — *Companion of Banū al-Naḍīr who embraced Islam during the siege and narrated on water rights*
 - [[Khallād b. Suwayd]] ﵁ — *Badri veteran and martyr of Banū Qurayẓah who was granted the reward of two martyrs*
@@ -360,7 +360,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Abū Hurayrah]] ﵁ — *Preserver of Hadith who joined the Prophet ﷺ at Khaybar*
 - [[al-Aṣbagh b. ʿAmr al-Kalbī]] ﵁ — *Paramount king of Banū Kalb at Dūmat al-Jandal who embraced Islam*
 - [[Tumāḍir bint al-Aṣbagh]] ﵂ — *Princess of Banū Kalb, wife of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁*
-- [[Abū Salamah b. ʿAbd al-Raḥmān]] — *Son of ʿAbd al-Raḥmān and Tumāḍir; one of the Seven Jurists of Medina*
+- [[Abū Salamah b. ʿAbd al-Raḥmān]] — *Son of ʿAbd al-Raḥmān and Tumāḍir; one of the Seven Jurists of Madīnah*
 
 ### Companions of al-Ḥudaybiyah & The Later Treaties
 - [[Sinān b. Abī Sinān al-Asadī]] ﵁ — *Badri veteran and the very first Companion to swear allegiance beneath the tree at Bayʿat al-Riḍwān*
@@ -371,7 +371,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Maʿqil b. Yasār]] ﵁ — *Guardian who held the tree branch during Bayʿat al-Riḍwān and builder of Nahr Maʿqil*
 - [[Budayl b. Warqāʾ al-Khuzāʿī]] ﵁ — *Chieftain of Khuzāʿah, repository of prophetic counsel, and diplomatic intermediary*
 - [[Bisr b. Sufyān al-Khuzāʿī]] ﵁ — *Chieftain of Khuzāʿah and prophetic advance scout who delivered the critical reconnaissance at ʿUsfān*
-- [[Numaylah b. ʿAbdillāh al-Laythī]] ﵁ — *Deputy governor of Medina during al-Ḥudaybiyah and enforcer of justice against apostasy at Fatḥ Makkah*
+- [[Numaylah b. ʿAbdillāh al-Laythī]] ﵁ — *Deputy governor of Madīnah during al-Ḥudaybiyah and enforcer of justice against apostasy at Fatḥ Makkah*
 
 ### Companions of the Supreme Conquest (Fatḥ Makkah)
 - [[ʿUthmān b. Ṭalḥah]] ﵁ — *Hereditary custodian of the Kaʿbah key entrusted with the eternal trust by the Prophet ﷺ fulfilling Qurʾān 4:58*
@@ -416,7 +416,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Mughīrah b. Shuʿbah]] ﵁ — *Mughīrat al-Raʾy; statesman, armed bodyguard of the Prophet ﷺ at Ḥudaybiyah, and destroyer of al-Lāt*
 - [[al-Ḥārith b. Hishām]] ﵁ — *Brother of Abū Jahl, noble convert at the Conquest, altruist of the water-skin, and martyr of Yarmūk*
 - [[ʿAbdullāh b. Suhayl]] ﵁ — *Son of Suhayl b. ʿAmr, early Abyssinian emigrant, hero who crossed lines to the Muslims at Badr, and martyr of al-Yamāmah*
-- [[ʿAbdullāh b. al-Zubayr]] ﵁ — *Firstborn of the Muhājirūn in Medina, lion of the Sanctuary, and intrepid commander*
+- [[ʿAbdullāh b. al-Zubayr]] ﵁ — *Firstborn of the Muhājirūn in Madīnah, lion of the Sanctuary, and intrepid commander*
 - [[Muʿāwiyah b. Abī Sufyān]] ﵁ — *Scribe of revelation, statesman, and founder of the Umayyad Caliphate*
 - [[Yazīd b. Abī Sufyān]] ﵁ — *Yazīd al-Khayr; supreme commander of the Syrian conquests, governor of Damascus, and martyr of ʿAmwās*
 - [[Ḥudhayfah b. al-Yamān]] ﵁ — *Ṣāḥib Sirr Rasūlillāh ﷺ (Keeper of the Prophet's Secret Register of Hypocrites) and hero of Khandaq*
@@ -437,7 +437,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Ubayy b. Khalaf]] ☠ — *Sole adversary slain directly by the hand of the Prophet ﷺ*
 - [[Iblīs]] ☠ — *The Adversary; the borrowed likeness at Badr*
 - [[Abū Lahab]] ☠ — *Paternal uncle condemned by name in Sūrat al-Masad*
-- [[ʿAbdullāh b. Ubayy b. Salūl]] ☠ — *Chief of the Hypocrites in Medina*
+- [[ʿAbdullāh b. Ubayy b. Salūl]] ☠ — *Chief of the Hypocrites in Madīnah*
 - [[al-Walīd b. ʿUtbah]] ☠ — *Champion of Quraysh slain by ʿAlī in the opening duel at Badr*
 - [[al-Akhnas b. Sharīq]] — *Chieftain of Banū Zuhrah who averted 300 men from fighting at Badr*
 - [[al-Muṭʿim b. ʿAdī]] — *Annulled the boycott document and granted the Prophet ﷺ protection after Riḥlat al-Ṭāʾif, yet died before Badr still a polytheist*
@@ -445,7 +445,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 ---
 
 ## 📜 Key Scriptural Nodes (*al-Qurʾān wa-Asbāb al-Nuzūl*)
-- **[[Sūrat al-Baqarah]]** — *The Legislative and Theological Keystone of the Madinan Commonwealth*
+- **[[Sūrat al-Baqarah]]** — *The Legislative and Theological Keystone of the Madīnan Commonwealth*
 - **[[Sūrat Āl ʿImrān]]** — *The Sixty Verses of Commentary on Uḥud and Badr*
 - **[[Sūrat al-Nisāʾ]]** — *Decrees on Orphans, Warfare, Ties of Kinship, and the Hypocrites*
 - **[[Sūrat al-Māʾidah]]** — *The Table Spread (al-ʿUqūd) & The Perfection of Religion at Arafat*
@@ -530,11 +530,11 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Madīnah al-Munawwarah]] — *The Capital of Prophethood & Dār al-Hijrah*
 - [[al-Masjid al-Nabawī]] — *The Prophet's Mosque, Noble Rawḍah, and Center of the Caliphate*
 - [[Jannat al-Baqīʿ]] — *Baqīʿ al-Gharqad; the Sacred Cemetery of the Companions and Household*
-- [[Biʾr Rūmah]] — *The Fresh Water Well of Medina purchased and endowed for the Muslims by ʿUthmān ﵁*
-- [[Dhū al-Ḥulayfah]] — *The Mīqāt of the People of Medina and starting station of the Farewell Pilgrimage*
+- [[Biʾr Rūmah]] — *The Fresh Water Well of Madīnah purchased and endowed for the Muslims by ʿUthmān ﵁*
+- [[Dhū al-Ḥulayfah]] — *The Mīqāt of the People of Madīnah and starting station of the Farewell Pilgrimage*
 - [[al-Rawḥāʾ]] — *The Blessed Waystation of Seventy Prophets*
 - [[al-Juḥfah]] — *Historic Mīqāt of the north & site of the Zuhrah withdrawal*
-- [[al-Jurf]] — *Northern military encampment and staging ground of Medina*
+- [[al-Jurf]] — *Northern military encampment and staging ground of Madīnah*
 - [[Badr]] — *The Valley of the Wells & Yawm al-Furqān*
 - [[al-ʿArīsh]] — *The Prophetic command booth at Badr*
 - [[Wādī al-Ṣafrāʾ]] — *The return road; burial place of ʿUbaydah b. al-Ḥārith ﵁*

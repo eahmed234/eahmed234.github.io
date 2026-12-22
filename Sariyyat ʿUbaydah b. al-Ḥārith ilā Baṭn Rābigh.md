@@ -37,7 +37,7 @@ In Shawwāl of the first year, [[ʿUbaydah b. al-Ḥārith]] ﵁ went out with s
 
 ## The shooting
 
-The two parties shot at one another. They drew no sword and did not draw up in ranks; there was only skirmishing (*munāwashah*), the two sides coming close and seizing at one another.[^s6.13][^s6.14] Saʿd shot an arrow in the path of Allah, and it was the first arrow shot in Islam. He emptied out his quiver, which held twenty arrows, and went forward in front of his companions, who shielded him; there was not one of the arrows but wounded a man or an animal.[^s6.13] Nothing else passed between them that day, and the two parties went away with their rearguards.[^s6.13][^s6.14]
+The two parties shot at one another. They drew no sword and did not draw up in ranks; there was only skirmishing (*munāwashah*), the two sides coming close and seizing at one another.[^s6.13][^s6.14] Saʿd shot an arrow in the path of Allāh, and it was the first arrow shot in Islam. He emptied out his quiver, which held twenty arrows, and went forward in front of his companions, who shielded him; there was not one of the arrows but wounded a man or an animal.[^s6.13] Nothing else passed between them that day, and the two parties went away with their rearguards.[^s6.13][^s6.14]
 
 ## Al-Miqdād and ʿUtbah
 
@@ -49,7 +49,7 @@ Two men fled from the unbelievers to the Muslims: [[al-Miqdād b. ʿAmr]] al-Bah
 
 **The number of riders.** The chapter heading gives sixty or eighty.[^s6.13]
 
-**The year.** More than one of the biographers mention this expedition in the first year. Abū al-Aswad in his *Maghāzī*, connected by Ibn ʿĀʾidh from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], relates that when the Prophet ﷺ reached [[Ghazwat al-Abwāʾ|al-Abwāʾ]] he sent ʿUbaydah b. al-Ḥārith with sixty men; that would place it in the second year, and some of the biographers say so explicitly. Allah knows best.[^s6.13]
+**The year.** More than one of the biographers mention this expedition in the first year. Abū al-Aswad in his *Maghāzī*, connected by Ibn ʿĀʾidh from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], relates that when the Prophet ﷺ reached [[Ghazwat al-Abwāʾ|al-Abwāʾ]] he sent ʿUbaydah b. al-Ḥārith with sixty men; that would place it in the second year, and some of the biographers say so explicitly. Allāh knows best.[^s6.13]
 
 ## References
 

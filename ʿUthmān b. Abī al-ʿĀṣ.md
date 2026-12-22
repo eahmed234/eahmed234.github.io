@@ -22,9 +22,9 @@ location: "al-Baṣrah"
 
 ## 2. The Delegation of Thaqīf (9 AH)
 
-In Ramaḍān of 9 AH, following the expedition to Tabūk, the delegation of [[Thaqīf]] arrived in [[Medina]] to negotiate their submission (*Subul al-Hudā*, 6:296). ʿUthmān was the youngest among the delegates. Whenever the elders of the delegation went each morning to confer with the Prophet ﷺ, they left ʿUthmān behind to guard their baggage and mounts (*Subul al-Hudā*, 6:298).
+In Ramaḍān of 9 AH, following the expedition to Tabūk, the delegation of [[Thaqīf]] arrived in [[al-Madīnah al-Munawwarah|Madīnah]] to negotiate their submission (*Subul al-Hudā*, 6:296). ʿUthmān was the youngest among the delegates. Whenever the elders of the delegation went each morning to confer with the Prophet ﷺ, they left ʿUthmān behind to guard their baggage and mounts (*Subul al-Hudā*, 6:298).
 
-Once the elders returned and rested during midday, ʿUthmān would proceed quietly to the Messenger of Allah ﷺ. He questioned the Prophet ﷺ regarding the faith, requested him to recite the Qurʾān, and devoted himself to studying until he acquired deep comprehension and insight into religion (*Subul al-Hudā*, 6:298). The Messenger of Allah ﷺ admired his earnest devotion and loved him (*Subul al-Hudā*, 6:298).
+Once the elders returned and rested during midday, ʿUthmān would proceed quietly to the Messenger of Allāh ﷺ. He questioned the Prophet ﷺ regarding the faith, requested him to recite the Qurʾān, and devoted himself to studying until he acquired deep comprehension and insight into religion (*Subul al-Hudā*, 6:298). The Messenger of Allāh ﷺ admired his earnest devotion and loved him (*Subul al-Hudā*, 6:298).
 
 Before departing, ʿUthmān memorized portions of the Qurʾān, including [[Sūrat al-Baqarah]] (*Subul al-Hudā*, 6:298, 299). When the delegation asked the Prophet ﷺ to appoint a leader over them, he appointed ʿUthmān b. Abī al-ʿĀṣ over them because of his profound zeal for Islam and his mastery of the Qurʾān (*Subul al-Hudā*, 6:298).
 
@@ -32,9 +32,9 @@ Before departing, ʿUthmān memorized portions of the Qurʾān, including [[Sūr
 
 ʿUthmān reported that he initially struggled with retention, saying to the Prophet ﷺ:
 > «يا رسول الله إن القرآن ينفلت مني»
-> *"O Messenger of Allah, the Qurʾān slips from me."*
+> *"O Messenger of Allāh, the Qurʾān slips from me."*
 
-The Messenger of Allah ﷺ placed his hand upon ʿUthmān's chest and supplicated:
+The Messenger of Allāh ﷺ placed his hand upon ʿUthmān's chest and supplicated:
 > «يا شيطان اخرج من صدر عثمان»
 > *"O Satan, come out of the chest of ʿUthmān!"*
 
@@ -42,13 +42,13 @@ The Messenger of Allah ﷺ placed his hand upon ʿUthmān's chest and supplicate
 
 In another narration recorded in *Ṣaḥīḥ Muslim*, ʿUthmān complained:
 > «يا رسول الله إن الشيطان قد حال بيني وبين صلاتي وقراءتي يلبسها علي»
-> *"O Messenger of Allah, Satan intervenes between me and my prayer and my recitation, confounding me."*
+> *"O Messenger of Allāh, Satan intervenes between me and my prayer and my recitation, confounding me."*
 
 The Prophet ﷺ replied:
 > «ذاك شيطان يقال له خنزب، فإذا أحسسته فتعوذ بالله منه واتفل على يسارك ثلاثا»
-> *"That is a devil called Khanzab. If you sense him, seek refuge in Allah from him and spit dryly to your left three times."*
+> *"That is a devil called Khanzab. If you sense him, seek refuge in Allāh from him and spit dryly to your left three times."*
 
-ʿUthmān performed this instruction, and Allah removed the whisperings from him (*Subul al-Hudā*, 6:299, 10:244).
+ʿUthmān performed this instruction, and Allāh removed the whisperings from him (*Subul al-Hudā*, 6:299, 10:244).
 
 The Prophet ﷺ also instructed him to establish the congregational mosque of [[al-Ṭāʾif]] on the very site where their idol, al-Lāt (*al-Ṭāg͟hiyah*), had stood (*Subul al-Hudā*, 6:299).
 

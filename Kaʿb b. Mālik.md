@@ -14,7 +14,7 @@ tags:
   - khazraji
   - poet
   - unverified
-death: ~50 AH (Medina or Syria, Caliphate of Muʿāwiyah)
+death: ~50 AH (Madīnah or Syria, Caliphate of Muʿāwiyah)
 lineage: "Kaʿb b. Mālik b. ʿAmr al-Salmī al-Khazrajī (Banū Salimah)"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, p. 214; vol. 4, pp. 206, 213; vol. 5, pp. 475–481); [[al-Iṣābah]] (5:456–458, entry 7448)"
 ---
@@ -40,7 +40,7 @@ When Daws heard this, they submitted to Islam to avoid the fate of Thaqīf (*al-
   > *"O assembly of Muslims, rejoice! Here is the Messenger of Allāh!"* whereupon the Prophet ﷺ signaled him to remain silent to maintain tactical secrecy (*Subul al-Hudā*, 4:206).
 
 ## 3. The Ordeal and Repentance of Tabūk (9 AH)
-At **[[Ghazwat Tabūk]]**, despite having two riding camels and plentiful provisions, Kaʿb delayed until the army had departed without valid excuse (*Subul al-Hudā*, 5:475). When the Prophet ﷺ returned to Medina, Kaʿb refused to fabricate false excuses like the hypocrites, speaking with unvarnished truth: *“O Messenger of Allāh, by Allāh, I had never been stronger or more affluent than when I stayed behind!”* (*Subul al-Hudā*, 5:476).
+At **[[Ghazwat Tabūk]]**, despite having two riding camels and plentiful provisions, Kaʿb delayed until the army had departed without valid excuse (*Subul al-Hudā*, 5:475). When the Prophet ﷺ returned to Madīnah, Kaʿb refused to fabricate false excuses like the hypocrites, speaking with unvarnished truth: *“O Messenger of Allāh, by Allāh, I had never been stronger or more affluent than when I stayed behind!”* (*Subul al-Hudā*, 5:476).
 
 The Prophet ﷺ ordered a total social boycott of Kaʿb and his two truthful companions (Murārah b. al-Rabīʿ and Hilāl b. Umayyah) for fifty nights, until the vast earth felt constricted upon them (*Subul al-Hudā*, 5:479). Their sincere repentance (*Tawbah*) was vindicated through divine revelation in **[[Sūrat al-Tawbah]]**:
 > «وَعَلَى الثَّلَاثَةِ الَّذِينَ خُلِّفُوا حَتَّىٰ إِذَا ضَاقَتْ عَلَيْهِمُ الْأَرْضُ بِمَا رَحُبَتْ وَضَاقَتْ عَلَيْهِمْ أَنفُسُهُمْ وَظَنُّوا أَن لَّا مَلْجَأَ مِنَ اللَّهِ إِلَّا إِلَيْهِ ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوا إِنَّ اللَّهَ هُوَ التَّوَّابُ الرَّحِيمُ»

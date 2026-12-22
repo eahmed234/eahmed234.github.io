@@ -38,14 +38,14 @@ His full genealogy is **Muḥraz b. Naḍlah b. ʿAbdillāh b. Murrah b. Kathīr
 His *kunyah* was **Abū Naḍlah**, and he was universally known among the Companions by the agnomen **al-Akhram** (and occasionally **Qumayr**) (*al-Iṣābah*, 1:190; 5:582). In pre-Islamic Makkah, he and his family entered into a formal confederacy (*ḥilf*) with the powerful Qurashī clan of **Banū ʿAbd Shams b. ʿAbd Manāf** (*al-Iṣābah*, 5:582).
 
 ## 2. Early Islam & Veteran Status at Badr
-Muḥraz was among the earliest converts to Islam in Makkah. He endured the persecutions of Quraysh and made the Hijrah to Medina (*al-Iṣābah*, 5:582). 
+Muḥraz was among the earliest converts to Islam in Makkah. He endured the persecutions of Quraysh and made the Hijrah to Madīnah (*al-Iṣābah*, 5:582). 
 
 He achieved the supreme distinction of fighting alongside the Messenger of Allāh ﷺ at **[[Ghazwat Badr al-Kubrā]]** (2 AH), explicitly registered among the revered **[[Ahl Badr]]** by both **[[Mūsā b. ʿUqbah]]** and Ibn Isḥāq (*al-Iṣābah*, 5:582). He subsequently fought with valor at **[[Ghazwat Uḥud]]** (3 AH) and the Battle of the Trench (**[[Ghazwat al-Khandaq]]**) (5 AH) (*al-Iṣābah*, 5:582).
 
 ## 3. Martyrdom at Ghazwat Dhī Qarad (6 AH)
-In 6 AH, when the raiders of Ghaṭafān ambushed the Prophet's camels at al-Ghābah, the alarm was sounded in Medina. Muḥraz b. Naḍlah was among the very first horsemen to ride out, mounted upon the celebrated warhorse of **[[ʿUkkāshah b. Miḥṣan]]** ﵁ named *al-Janāḥ* (*Subul al-Hudā*, 5:97).
+In 6 AH, when the raiders of Ghaṭafān ambushed the Prophet's camels at al-Ghābah, the alarm was sounded in Madīnah. Muḥraz b. Naḍlah was among the very first horsemen to ride out, mounted upon the celebrated warhorse of **[[ʿUkkāshah b. Miḥṣan]]** ﵁ named *al-Janāḥ* (*Subul al-Hudā*, 5:97).
 
-Galloping ahead into the dense acacia thickets of al-Ghābah, he linked up with **[[Salamah b. al-Akwaʿ]]** ﵁, who was pursuing the raiders on foot (*al-Iṣābah*, 5:582). Seeing that Muḥraz was separated from the main Madinan cavalry, Salamah rushed forward and gripped the reins of his mount, pleading:
+Galloping ahead into the dense acacia thickets of al-Ghābah, he linked up with **[[Salamah b. al-Akwaʿ]]** ﵁, who was pursuing the raiders on foot (*al-Iṣābah*, 5:582). Seeing that Muḥraz was separated from the main Madīnan cavalry, Salamah rushed forward and gripped the reins of his mount, pleading:
 > «يَا أَخْرَمُ، احْذَرْهُمْ لَا يَقْتَطِعُونَكَ قَبْلَ أَنْ يَلْحَقَ رَسُولُ اللهِ ﷺ وَأَصْحَابُهُ!»
 > *"O Akhram! Beware of them, lest they cut you off and encircle you before the Messenger of Allāh ﷺ and his companions catch up!"* (*al-Iṣābah*, 5:582; *Ṣaḥīḥ Muslim*).
 

@@ -45,8 +45,8 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1:378; 2:360; 4:7, 40, 68,
 
 ### Marital Networks and Progeny
 - **[[Salmā bint ʿUmays]] al-Khathʿamiyyah**: Sister of Asmāʾ bint ʿUmays and half-sister of Maymūnah bint al-Ḥārith and Umm al-Faḍl Lubābah. She bore him **Umāmah** (also called Amatullāh or ʿUmārah) (*al-Iṣābah*, 8:23, 185). Following Ḥamzah's martyrdom, Salmā married Shaddād b. al-Hād al-Laythī (*al-Iṣābah*, 8:185).
-- **Khawlah bint Qays b. Qahd al-Anṣāriyyah**: Married to Ḥamzah in Medina; she bore him his son ʿUmārah (*Subul al-Hudā*, 11:90).
-- **Fraternization in Medina (*al-Muʾākhāh*)**: Upon the Hijrah, the Prophet ﷺ paired Ḥamzah in brotherhood with his beloved client and adopted son **[[Zayd b. Ḥārithah]]** ﵁ (*al-Iṣābah*, 2:106).
+- **Khawlah bint Qays b. Qahd al-Anṣāriyyah**: Married to Ḥamzah in Madīnah; she bore him his son ʿUmārah (*Subul al-Hudā*, 11:90).
+- **Fraternization in Madīnah (*al-Muʾākhāh*)**: Upon the Hijrah, the Prophet ﷺ paired Ḥamzah in brotherhood with his beloved client and adopted son **[[Zayd b. Ḥārithah]]** ﵁ (*al-Iṣābah*, 2:106).
 
 ---
 
@@ -72,7 +72,7 @@ In Ramaḍān of 1 AH, the Messenger of Allāh ﷺ dispatched Ḥamzah at the he
 ### 2. The Hero of Badr (2 AH)
 At **[[Ghazwat Badr al-Kubrā]]**, Ḥamzah stood out visibly on the field of combat (*Subul al-Hudā*, 4:40, 68; *al-Iṣābah*, 2:106):
 - **Combat Insignia**: He wore an ostrich feather (*rīshat naʿāmah*) fastened to his chest. When Umayyah b. Khalaf was captured, he asked ʿAbd al-Raḥmān b. ʿAwf: *"Who was the man marked with the ostrich feather?"* When told it was Ḥamzah, Umayyah sighed: *"He is the one who wrought devastating havoc upon us today!"* (*Subul al-Hudā*, 4:40).
-- **The Tripartite Opening Duel**: When the Meccan champions ʿUtbah b. Rabīʿah, his brother Shaybah, and his son al-Walīd stepped forth, Ḥamzah stepped forward alongside **[[ʿAlī b. Abī Ṭālib]]** and **[[ʿUbaydah b. al-Ḥārith]]**. Ḥamzah engaged **Shaybah b. Rabīʿah** and cut him down swiftly, then assisted in slaying ʿUtbah (*Subul al-Hudā*, 4:40; *al-Iṣābah*, 2:106).
+- **The Tripartite Opening Duel**: When the Makkan champions ʿUtbah b. Rabīʿah, his brother Shaybah, and his son al-Walīd stepped forth, Ḥamzah stepped forward alongside **[[ʿAlī b. Abī Ṭālib]]** and **[[ʿUbaydah b. al-Ḥārith]]**. Ḥamzah engaged **Shaybah b. Rabīʿah** and cut him down swiftly, then assisted in slaying ʿUtbah (*Subul al-Hudā*, 4:40; *al-Iṣābah*, 2:106).
 - **Field Devastation**: In the pitched general engagement, Ḥamzah slew notable Quraysh chieftains, including Ṭuʿaymah b. ʿAdī (*al-Iṣābah*, 2:106).
 
 ---
@@ -97,7 +97,7 @@ The Prophet ﷺ pronounced his eternal station:
 
 The Prophet ﷺ performed the funeral prayer over Ḥamzah repeatedly, bringing each new martyr alongside him until he had prayed over Ḥamzah seventy times (*Subul al-Hudā*, 4:229). He was shrouded in his own cloak (*burdah*); when it was pulled over his head his feet were exposed, and when pulled over his feet his head was exposed, so the Prophet ﷺ commanded that his head be covered and sweet-rush (*idhkhir*) be placed over his feet (*Subul al-Hudā*, 4:230). He was laid to rest in a single grave alongside his sister's son, **[[ʿAbdullāh b. Jaḥsh]]** ﵁ (*Subul al-Hudā*, 4:230; *al-Iṣābah*, 2:106).
 
-When the Prophet ﷺ returned to Medina and heard the women of the Anṣār weeping over their fallen men, his eyes brimmed with tears and he said: *“Yet Ḥamzah has no mourning women to weep for him!”* Upon hearing this, the chieftains of the Anṣār commanded their women to weep over Ḥamzah before weeping over their own dead (*Subul al-Hudā*, 4:231; 11:93).
+When the Prophet ﷺ returned to Madīnah and heard the women of the Anṣār weeping over their fallen men, his eyes brimmed with tears and he said: *“Yet Ḥamzah has no mourning women to weep for him!”* Upon hearing this, the chieftains of the Anṣār commanded their women to weep over Ḥamzah before weeping over their own dead (*Subul al-Hudā*, 4:231; 11:93).
 
 ### Preservation of the Body
 Decades later during the caliphate of Muʿāwiyah, when a canal was being excavated at Uḥud, the graves of the martyrs were disturbed. The bodies were uncovered fresh, supple, and unchanged (*riṭāban yatathannawn*); when a shovel accidentally struck the foot of Ḥamzah, fresh red blood welled forth (*al-Iṣābah*, 2:107).
@@ -109,7 +109,7 @@ The poet of the Prophet ﷺ, **[[Kaʿb b. Mālik]]** ﵁, elegized Ḥamzah with
 > «بَكَتْ عَيْنِي وَحُقَّ لَهَا بُكَاهَا ... وَمَا يُغْنِي الْبُكَاءُ وَلَا الْعَوِيلُ»
 > «عَلَى أَسَدِ الْإِلَهِ غَدَاةَ قَالُوا ... لِحَمْزَةَ ذَاكُمُ الرَّجُلُ الْقَتِيلُ»
 > *"My eye wept, and rightful is its weeping, though neither tears nor lamentations avail,*  
-> *Over the Lion of God, on that morning when they cried: 'Is that slain warrior Ḥamzah?!'"*
+> *Over the Lion of Allāh, on that morning when they cried: 'Is that slain warrior Ḥamzah?!'"*
 
 ---
 

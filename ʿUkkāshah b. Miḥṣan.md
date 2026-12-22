@@ -26,7 +26,7 @@ primary_source: "*al-Iṣābah* (vol. 4, pp. 439–441, entry 5648); [[Subul al-
 - **Lineage**: ʿUkkāshah b. Miḥṣan b. Ḥurthān b. Qays b. Murrah b. Bukayr b. Ghanm b. Dūdān b. Asad b. Khuzaymah al-Asadī (*al-Iṣābah*, 4:439–440, no. 5648).
 - **Confederacy**: Confederate of Banū ʿAbd Shams b. ʿAbd Manāf in Makkah (*al-Iṣābah*, 4:440).
 - **Brother**: Younger brother of **[[Abū Sinān b. Miḥṣan]]** ﵁, the Badri veteran who passed away during the siege of Banū Qurayẓah (*al-Iṣābah*, 7:163).
-- **Early Precedence**: Counted among the foremost early converts (*al-Sābiqūn al-Awwalūn*) who embraced Islam in Makkah and performed the Hijrah to Medina (*al-Iṣābah*, 4:440).
+- **Early Precedence**: Counted among the foremost early converts (*al-Sābiqūn al-Awwalūn*) who embraced Islam in Makkah and performed the Hijrah to Madīnah (*al-Iṣābah*, 4:440).
 
 ## 2. Ghazwat Badr & The Miraculous Sword al-ʿAwn
 - Marched alongside the Prophet ﷺ to **[[Ghazwat Badr al-Kubrā]]** (**[[Ahl Badr]]**) (*al-Iṣābah*, 4:440).

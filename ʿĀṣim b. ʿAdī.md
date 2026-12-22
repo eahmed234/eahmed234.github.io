@@ -28,7 +28,7 @@ His full genealogy is recorded by Ibn Ḥajar as:
 He was the elder brother of the Badri martyr **[[Maʿn b. ʿAdī]]**. His daughter, **Sahlah bint ʿĀṣim**, married **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁ and bore him ʿAmr, Maʿn, and Zayd (*al-Iṣābah*, 3:464).
 
 ## 2. Deputy at Badr and Subsequent Campaigns
-When the Prophet ﷺ marched to **[[Ghazwat Badr al-Kubrā|Badr]]**, he appointed ʿĀṣim b. ʿAdī as his administrative deputy over the Upper Quarter of Medina and the people of Qubāʾ (*Ahl Qubāʾ wal-ʿĀliyah*) to safeguard the interior of the city against insurgent activity (*al-Iṣābah*, 3:464). Upon the army's victorious return, the Prophet ﷺ awarded ʿĀṣim a full warrior's share of the spoils and divine reward (*ḍaraba lahu bi-sahmihi wa-ajrihi*), enrolling him firmly among the ranks of the Badriyyūn (*al-Iṣābah*, 3:464; *Subul al-Hudā*, 4:92).
+When the Prophet ﷺ marched to **[[Ghazwat Badr al-Kubrā|Badr]]**, he appointed ʿĀṣim b. ʿAdī as his administrative deputy over the Upper Quarter of Madīnah and the people of Qubāʾ (*Ahl Qubāʾ wal-ʿĀliyah*) to safeguard the interior of the city against insurgent activity (*al-Iṣābah*, 3:464). Upon the army's victorious return, the Prophet ﷺ awarded ʿĀṣim a full warrior's share of the spoils and divine reward (*ḍaraba lahu bi-sahmihi wa-ajrihi*), enrolling him firmly among the ranks of the Badriyyūn (*al-Iṣābah*, 3:464; *Subul al-Hudā*, 4:92).
 
 ʿĀṣim subsequently participated in **[[Ghazwat Uḥud|Uḥud]]**, the Battle of the Trench, Ḥudaybiyah, Khaybar, and all subsequent expeditions (*al-Iṣābah*, 3:464).
 

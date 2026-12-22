@@ -70,10 +70,10 @@ The Prophet ﷺ appointed Bashīr b. Saʿd commander over two strategic military
 - Dispatched in Shaʿbān with thirty men toward Banū Murrah at Fadak (*Subul al-Hudā*, 6:132).
 - They encountered the enemy shepherds and seized cattle and sheep. However, the confederates rallied an overwhelming host (*al-dahm*) under the cover of night, engaging in a fierce archery duel until the Muslims exhausted their arrows.
 - At daybreak, the enemy charged. Bashīr fought with immense bravery until he was severely wounded (*urtuththa*) and struck in his heel, left for dead among the fallen (*Subul al-Hudā*, 6:132).
-- When evening fell, Bashīr dragged himself to Fadak, sheltered for several days until his wounds began to heal, and then made his way back safely to Medina (*Subul al-Hudā*, 6:132).
+- When evening fell, Bashīr dragged himself to Fadak, sheltered for several days until his wounds began to heal, and then made his way back safely to Madīnah (*Subul al-Hudā*, 6:132).
 
 ### 2. Sariyyat Bashīr b. Saʿd to Yaman & Jubār (Shawwāl 7 AH)
-- In Shawwāl of the same year, intelligence reached Medina that a coalition of Ghaṭafān had assembled under ʿUyaynah b. Ḥiṣn al-Fazārī to march upon Medina (*Subul al-Hudā*, 6:134).
+- In Shawwāl of the same year, intelligence reached Madīnah that a coalition of Ghaṭafān had assembled under ʿUyaynah b. Ḥiṣn al-Fazārī to march upon Madīnah (*Subul al-Hudā*, 6:134).
 - The Prophet ﷺ summoned Bashīr, tied a war banner for him, and dispatched him with three hundred men, guided by Ḥusayl b. Nuwayrah (*Subul al-Hudā*, 6:134).
 - Marching by night and concealing themselves by day, they struck Yaman and Jubār near al-Janāb, scattering the enemy forces, neutralizing ʿUyaynah's scout, capturing two prisoners who subsequently accepted Islam before the Prophet ﷺ, and securing extensive livestock (*Subul al-Hudā*, 6:134).
 

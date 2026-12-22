@@ -13,7 +13,7 @@ tags:
 aliases:
   - Farwah b. ʿAmr b. Wadqah
   - Abū ʿAmrah
-birth: Before Hijrah (Medina)
+birth: Before Hijrah (Madīnah)
 death: After the Caliphate of ʿAlī ﵁
 clan: Banū Bayāḍah
 tribe: al-Khazraj
@@ -30,14 +30,14 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (5:278–279, no. 
 ---
 
 ## 1. Lineage & Family
-Farwah b. ʿAmr belonged to the prestigious clan of **Banū Bayāḍah** of the Khazraj tribe in Medina (*al-Iṣābah*, 5:278).
+Farwah b. ʿAmr belonged to the prestigious clan of **Banū Bayāḍah** of the Khazraj tribe in Madīnah (*al-Iṣābah*, 5:278).
 - **Full Paternal Genealogy**: Farwah b. ʿAmr b. Wadqah b. ʿUbayd b. ʿĀmir b. Bayāḍah al-Anṣārī al-Khazrajī al-Bayāḍī (*al-Iṣābah*, 5:278).
 - **Early Allegiance**: He was among the early Anṣār who pledged allegiance at the Second Pledge of al-ʿAqabah (**[[Bayʿat al-ʿAqabah al-Thāniyah]]**) (*al-Iṣābah*, 5:278).
 
 ---
 
 ## 2. The Hijrah & Fraternal Bond
-When the Prophet ﷺ made his historic arrival in Medina during the Hijrah, his she-camel al-Qaṣwāʾ passed by the quarters of Banū Bayāḍah. Farwah b. ʿAmr and Ziyād b. Labīd ﵄ stepped forward and grasped her halter, declaring:
+When the Prophet ﷺ made his historic arrival in Madīnah during the Hijrah, his she-camel al-Qaṣwāʾ passed by the quarters of Banū Bayāḍah. Farwah b. ʿAmr and Ziyād b. Labīd ﵄ stepped forward and grasped her halter, declaring:
 > «يَا رَسُولَ اللَّهِ، هَلُمَّ إِلَى الْمُوَاسَاةِ وَالْعِزِّ وَالثَّرْوَةِ وَالْعَدَدِ وَالْقُوَّةِ، نَحْنُ أَهْلُ الدَّرَكِ يَا رَسُولَ اللَّهِ»
 > *"O Messenger of Allāh! Come to comfort, honor, abundance, numbers, and strength—we are the people of steadfast protection, O Messenger of Allāh!"* (*Subul al-Hudā*, 3:273).
 The Prophet ﷺ smiled and replied: *«خَلُّوا سَبِيلَهَا فَإِنَّهَا مَأْمُورَةٌ»* (*"Let her go her way, for she is commanded"*).
@@ -54,7 +54,7 @@ The Prophet ﷺ smiled and replied: *«خَلُّوا سَبِيلَهَا فَ�
 
 ## 4. Administrative Trust & Generosity
 - **Custodian of the Spoils at Khaybar**: Following the fall of the Jewish citadels in **[[Ghazwat Khaybar]]** (7 AH), the Messenger of Allāh ﷺ appointed Farwah b. ʿAmr al-Bayāḍī over the assembly and safekeeping of the public spoils (*al-ghanāʾim*) before their division (*Subul al-Hudā*, 5:143).
-- **Assessor of Crops (*Khāriṣ*)**: The Prophet ﷺ entrusted Farwah with estimating and assessing the date-palm harvests of Medina (*al-kharṣ*) for the collection of zakāt (*al-Iṣābah*, 5:278).
+- **Assessor of Crops (*Khāriṣ*)**: The Prophet ﷺ entrusted Farwah with estimating and assessing the date-palm harvests of Madīnah (*al-kharṣ*) for the collection of zakāt (*al-Iṣābah*, 5:278).
 - **Immense Charity**: He was celebrated for immense philanthropy, annually donating the charity from his extensive date orchards (*al-Iṣābah*, 5:279).
 
 ---

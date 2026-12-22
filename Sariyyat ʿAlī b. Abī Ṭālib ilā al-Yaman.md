@@ -88,7 +88,7 @@ He called them once more to Islam. Seeing the justice and nobility of the Muslim
 
 He gathered their tribes, stood before them, and recited the letter of the Messenger of Allāh ﷺ. In an astonishing demonstration of divine guidance, the entire tribe of Hamdān embraced Islam in a single day (*Subul al-Hudā*, 6:238).
 
-ʿAlī dispatched a courier, ʿAbdullāh b. ʿAmr b. ʿAwf al-Muzanī, to carry the glad tidings to Medina (*Subul al-Hudā*, 6:238–239). When the Messenger of Allāh ﷺ read the letter announcing Hamdān's conversion, he prostrated to Allāh in profound gratitude (*sajdat al-shukr*), raised his head, and proclaimed twice:
+ʿAlī dispatched a courier, ʿAbdullāh b. ʿAmr b. ʿAwf al-Muzanī, to carry the glad tidings to Madīnah (*Subul al-Hudā*, 6:238–239). When the Messenger of Allāh ﷺ read the letter announcing Hamdān's conversion, he prostrated to Allāh in profound gratitude (*sajdat al-shukr*), raised his head, and proclaimed twice:
 
 > «السَّلَامُ عَلَى هَمْدَانَ! السَّلَامُ عَلَى هَمْدَانَ!»
 > *"Peace be upon Hamdān! Peace be upon Hamdān!"* (*Subul al-Hudā*, 6:239).

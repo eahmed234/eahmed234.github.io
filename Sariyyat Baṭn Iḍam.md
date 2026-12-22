@@ -15,7 +15,7 @@ adversaries:
 strength_muslim: 8 men
 casualties_enemy: "1 killed (ʿĀmir b. al-Aḍbaṭ al-Ashjaʿī)"
 casualties_muslim: 0
-location: "Baṭn Iḍam (Valley 3 postal stages from Medina)"
+location: "Baṭn Iḍam (Valley 3 postal stages from Madīnah)"
 quranic_reference: "Sūrat al-Nisāʾ (4:94)"
 primary_source: "*Subul al-Hudā*, 6:190–191"
 ---
@@ -27,7 +27,7 @@ primary_source: "*Subul al-Hudā*, 6:190–191"
 
 In the beginning of Ramaḍān 8 AH, when the Prophet ﷺ resolved to march secretly upon Makkah for **[[Fatḥ Makkah]]**, he maintained total operational security (*Subul al-Hudā*, 6:190). To conceal the actual axis of advance and deceive enemy informants into believing that the Muslim army was targeting the northern desert tribes, the Prophet ﷺ dispatched a mobile detachment of **eight men** northward toward **Baṭn Iḍam** (*Subul al-Hudā*, 6:190). 
 
-Baṭn Iḍam was a prominent valley located three postal stages (*thalāthati burud*) north of Medina (*Subul al-Hudā*, 6:190, 191). The Prophet ﷺ placed the detachment under the trusted cavalry commander **[[Abū Qatādah al-Anṣārī]]** ﵁ (*Subul al-Hudā*, 6:190). Among the eight men in the unit were:
+Baṭn Iḍam was a prominent valley located three postal stages (*thalāthati burud*) north of Madīnah (*Subul al-Hudā*, 6:190, 191). The Prophet ﷺ placed the detachment under the trusted cavalry commander **[[Abū Qatādah al-Anṣārī]]** ﵁ (*Subul al-Hudā*, 6:190). Among the eight men in the unit were:
 - **[[ʿAbdullāh b. Abī Ḥadrad al-Aslamī]]** ﵁
 - **Muḥallim b. Jaththāmah al-Laythī**
 
@@ -41,7 +41,7 @@ However, Muḥallim b. Jaththāmah harbored an old blood feud from the pre-Islam
 
 ## 3. Revelation of Qurʾān 4:94 (Āyat al-Tabayyun)
 
-Finding no enemy mobilization at Iḍam, the detachment turned back toward Medina (*Subul al-Hudā*, 6:190). Upon reaching Dhū Khashab, they learned that the Prophet ﷺ had already mobilized the grand army of ten thousand and marched south toward Makkah (*Subul al-Hudā*, 6:190). Accelerating their pace along the route of Yubayyin, they overtook the Prophet ﷺ at **al-Suqyā** (*Subul al-Hudā*, 6:190).
+Finding no enemy mobilization at Iḍam, the detachment turned back toward Madīnah (*Subul al-Hudā*, 6:190). Upon reaching Dhū Khashab, they learned that the Prophet ﷺ had already mobilized the grand army of ten thousand and marched south toward Makkah (*Subul al-Hudā*, 6:190). Accelerating their pace along the route of Yubayyin, they overtook the Prophet ﷺ at **al-Suqyā** (*Subul al-Hudā*, 6:190).
 
 When they reported the tragic slaying of ʿĀmir b. al-Aḍbaṭ, Allāh revealed the momentous divine decree in **Sūrat al-Nisāʾ (4:94)** (*Subul al-Hudā*, 6:190):
 > ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا ضَرَبْتُمْ فِي سَبِيلِ اللَّهِ فَتَبَيَّنُوا وَلَا تَقُولُوا لِمَنْ أَلْقَىٰ إِلَيْكُمُ السَّلَامَ لَسْتَ مُؤْمِنًا تَبْتَغُونَ عَرَضَ الْحَيَاةِ الدُّنْيَا فَعِندَ اللَّهِ مَغَانِمُ كَثِيرَةٌ﴾

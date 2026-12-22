@@ -26,7 +26,7 @@ primary_source: "*al-Iṣābah*, 1:621–622 (no. 1248); *Subul al-Hudā*, 4:348
 ## 1. Lineage & Identity
 His name is **Jahjāh b. Saʿīd al-Ghifārī**, though some early authorities record his patronymic as **Ibn Qays** or **Ibn Masʿūd** (*al-Iṣābah*, 1:621). He belonged to the northern desert tribe of **[[Banū Ghifār]]**, the clan of [[Abū Dharr al-Ghifārī]] ﵁ (*al-Iṣābah*, 1:621).
 
-He embraced Islam in Medina and attained the exalted rank of witnessing **[[Bayʿat al-Riḍwān]]** beneath the tree at al-Ḥudaybiyah in 6 AH (*al-Iṣābah*, 1:621).
+He embraced Islam in Madīnah and attained the exalted rank of witnessing **[[Bayʿat al-Riḍwān]]** beneath the tree at al-Ḥudaybiyah in 6 AH (*al-Iṣābah*, 1:621).
 
 ## 2. Key Sīrah Milestones
 

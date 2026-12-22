@@ -28,7 +28,7 @@ His mother was the celebrated companion **Umm Sulaym bint Milḥān** ﵂, and h
 > «يَا ذَا الْأُذُنَيْنِ!»
 > *"O possessor of two ears!"* (*al-Iṣābah*, 1:276).
 
-When the Messenger of Allāh ﷺ reached Medina during **[[al-Hijrah ilā al-Madīnah]]**, Anas was a boy of ten years old (*al-Iṣābah*, 1:276). Umm Sulaym brought him by the hand to the Prophet ﷺ and said: *“O Messenger of Allāh, this is Anas, a young boy to serve you!”* The Prophet ﷺ accepted him, and Anas served him continuously for ten years until the Prophet's passing (*al-Iṣābah*, 1:276; *Subul al-Hudā*, 10:202).
+When the Messenger of Allāh ﷺ reached Madīnah during **[[al-Hijrah ilā al-Madīnah]]**, Anas was a boy of ten years old (*al-Iṣābah*, 1:276). Umm Sulaym brought him by the hand to the Prophet ﷺ and said: *“O Messenger of Allāh, this is Anas, a young boy to serve you!”* The Prophet ﷺ accepted him, and Anas served him continuously for ten years until the Prophet's passing (*al-Iṣābah*, 1:276; *Subul al-Hudā*, 10:202).
 
 ## 2. Character, Companionship & Key Sīrah Milestones
 - **The Prophet's Exquisite Forbearance**: Anas testified to the sublime character of the Prophet ﷺ:

@@ -15,12 +15,12 @@ tags:
   - rawdah
   - unverified
 location_coords: "Heart of al-Madīnah al-Munawwarah, established on the mirbad of Banū al-Najjār"
-primary_event: "[[Bināʾ al-Masjid al-Nabawī]], Establishment of the Madinan State, and Burial of the Prophet ﷺ"
+primary_event: "[[Bināʾ al-Masjid al-Nabawī]], Establishment of the Madīnan State, and Burial of the Prophet ﷺ"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 335–355; vol. 12, pp. 349–353)"
 ---
 
 # al-Masjid al-Nabawī (المسجد النبوي الشريف)
-*The Grand Sanctuary of Medina, the Abode of Revelation, the Noble Rawḍah, and the Center of the Caliphate*
+*The Grand Sanctuary of Madīnah, the Abode of Revelation, the Noble Rawḍah, and the Center of the Caliphate*
 
 > [!NOTE]
 > **Canonical Sourcing**: This topographical profile is established upon *[[Subul al-Hudā war-Rashād]]* by Imām Muḥammad b. Yūsuf al-Ṣāliḥī (vol. 3, pp. 335–355; vol. 12, pp. 349–353).
@@ -28,7 +28,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 335–355; vol. 12,
 ---
 
 ## 1. Establishment & Historical Genesis (1 AH)
-- **The Divine Halting of al-Qaṣwāʾ**: Upon arriving in Medina during **[[al-Hijrah ilā al-Madīnah]]**, the Prophet's she-camel was divinely directed to halt at an open date-drying yard (*mirbad*) belonging to two orphan boys, Sahl and Suhayl, under the guardianship of Asʿad b. Zurārah of **[[Banū al-Najjār]]** (*Subul al-Hudā*, 3:335).
+- **The Divine Halting of al-Qaṣwāʾ**: Upon arriving in Madīnah during **[[al-Hijrah ilā al-Madīnah]]**, the Prophet's she-camel was divinely directed to halt at an open date-drying yard (*mirbad*) belonging to two orphan boys, Sahl and Suhayl, under the guardianship of Asʿad b. Zurārah of **[[Banū al-Najjār]]** (*Subul al-Hudā*, 3:335).
 - The Prophet ﷺ dismounted, reciting: *«رَّبِّ أَنزِلْنِي مُنزَلًا مُّبَارَكًا وَأَنتَ خَيْرُ الْمُنزِلِينَ»* (*"My Lord, cause me to land at a blessed landing place, and You are the best to accommodate"*), and proclaimed: *«هَذَا الْمَنْزِلُ إِنْ شَاءَ اللَّهُ»* (*"This is the dwelling place, if Allāh wills"*).
 - The land was acquired for ten golden dinars provided by **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*Subul al-Hudā*, 3:344).
 - **Physical Foundations**: The Prophet ﷺ personally hauled mud-bricks (*al-labin*) and stones alongside the Muhājirūn and Anṣār, laying the bedrock foundation roughly three cubits deep, erecting walls of sun-dried adobe, columns of palm trunks, and a thatch roof of palm fronds (*Subul al-Hudā*, 3:338).

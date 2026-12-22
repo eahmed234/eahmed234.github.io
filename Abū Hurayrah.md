@@ -36,8 +36,8 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 136–137, 143; vol
 - **Marital Network**: He married **Bisrah bint Ghazwān** (sister of the prominent companion ʿUtbah b. Ghazwān), for whom he had formerly laboured as a hired hand for food and provisions prior to the expansion of Islam (*al-Iṣābah*, 7:360).
 
 ## 2. Conversion & Arrival at Khaybar (7 AH)
-- **Emigration with Daws**: In Muḥarram of 7 AH, alongside eighty households of his tribe of Daws, he arrived in Medina while the Prophet ﷺ was dispatching the campaign against Khaybar (*Subul al-Hudā*, 5:136).
-- **Prayer behind Sibāʿ**: Upon entering Medina at dawn, they prayed behind **Sibāʿ b. ʿUrfuṭah al-Ghifārī**, who had been appointed deputy over Medina (*Subul al-Hudā*, 5:115, 136).
+- **Emigration with Daws**: In Muḥarram of 7 AH, alongside eighty households of his tribe of Daws, he arrived in Madīnah while the Prophet ﷺ was dispatching the campaign against Khaybar (*Subul al-Hudā*, 5:136).
+- **Prayer behind Sibāʿ**: Upon entering Madīnah at dawn, they prayed behind **Sibāʿ b. ʿUrfuṭah al-Ghifārī**, who had been appointed deputy over Madīnah (*Subul al-Hudā*, 5:115, 136).
 - **Joining at Khaybar**: Resolved never to stay behind, he marched forth immediately to **[[Khaybar]]**, declaring: *"I shall not hear of him being in any place without coming to him!"* (*Subul al-Hudā*, 5:137). He joined the army during the siege of al-Katībah, and the Prophet ﷺ consulted the Muslims and awarded them an equal share of the spoils (*Subul al-Hudā*, 5:137, 143; *al-Iṣābah*, 7:354).
 
 ## 3. Companionship, Knowledge & Prophetic Supplications
@@ -54,8 +54,8 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 136–137, 143; vol
 - **Devotion & Piety**: Abū ʿUthmān al-Nahdī related that Abū Hurayrah, his wife, and his servant divided the night into thirds, one taking over prayer as another rested. He completed twelve thousand tasbīḥ daily (*al-Iṣābah*, 7:360).
 
 ## 4. Later Life & Passing (57–59 AH)
-- **Funeral Prayers**: In Medina, Abū Hurayrah led the funeral prayer over the Mother of the Believers **[[ʿĀʾishah bint Abī Bakr]]** ﵂ in Ramaḍān of 58 AH (*al-Iṣābah*, 7:362).
-- **Death & Burial**: He passed away at his residence in al-ʿAqīq at the age of seventy-eight and was borne into Medina to be interred in **[[al-Baqīʿ]]** (*al-Iṣābah*, 7:362). The foremost transmitters, including Hishām b. ʿUrwah and Khalīfah b. Khayyāṭ, date his death to 57 AH, while others record 58 AH or 59 AH (*al-Iṣābah*, 7:362).
+- **Funeral Prayers**: In Madīnah, Abū Hurayrah led the funeral prayer over the Mother of the Believers **[[ʿĀʾishah bint Abī Bakr]]** ﵂ in Ramaḍān of 58 AH (*al-Iṣābah*, 7:362).
+- **Death & Burial**: He passed away at his residence in al-ʿAqīq at the age of seventy-eight and was borne into Madīnah to be interred in **[[al-Baqīʿ]]** (*al-Iṣābah*, 7:362). The foremost transmitters, including Hishām b. ʿUrwah and Khalīfah b. Khayyāṭ, date his death to 57 AH, while others record 58 AH or 59 AH (*al-Iṣābah*, 7:362).
 
 ## 5. References
 1. *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 115, 136–137 (*Dhikr qudūm Abī Hurayrah*); vol. 5, p. 143 (*Maghānim Khaybar*); vol. 10, p. 206 (*Ijābat duʿāʾihi ﷺ li-Abī Hurayrah wa-ummihi*).

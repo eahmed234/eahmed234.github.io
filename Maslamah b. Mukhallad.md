@@ -13,7 +13,7 @@ aliases:
   - Maslamah b. Mukhallad al-Anṣārī
   - Abū Maʿn
   - Abū Saʿīd
-birth: 1 AH (Medina)
+birth: 1 AH (Madīnah)
 death: 62 AH (Egypt)
 clan: Banū Sāʿidah
 tribe: al-Khazraj
@@ -30,10 +30,10 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (6:91–93, no. 80
 ---
 
 ## 1. Lineage & Early Life
-Maslamah b. Mukhallad was an Anṣārī Companion hailing from the noble clan of **[[Banū Sāʿidah]]** of the Khazraj tribe in Medina (*al-Iṣābah*, 6:91).
+Maslamah b. Mukhallad was an Anṣārī Companion hailing from the noble clan of **[[Banū Sāʿidah]]** of the Khazraj tribe in Madīnah (*al-Iṣābah*, 6:91).
 - **Full Paternal Genealogy**: Maslamah b. Mukhallad b. al-Ṣāmit b. Niyār b. Lawdhān b. ʿAbd Wudd b. Zayd b. Thaʿlabah b. al-Khazraj b. Sāʿidah al-Anṣārī al-Khazrajī al-Sāʿidī (*al-Iṣābah*, 6:91–92).
 - **Kunyah**: Abū Saʿīd (and also reported as Abū Maʿn) (*al-Iṣābah*, 6:92).
-- **Birth & Prophetic Era**: Maslamah stated regarding his own youth: *«وُلِدْتُ حِينَ قَدِمَ النَّبِيُّ ﷺ الْمَدِينَةَ، وَقُبِضَ النَّبِيُّ ﷺ وَأَنَا ابْنُ عَشْرِ سِنِينَ»* (*"I was born when the Prophet ﷺ arrived in Medina, and the Prophet ﷺ passed away when I was ten years old"*) (*al-Iṣābah*, 6:92). He attained the blessing of Companionship (*ṣuḥbah*) during his childhood in Medina.
+- **Birth & Prophetic Era**: Maslamah stated regarding his own youth: *«وُلِدْتُ حِينَ قَدِمَ النَّبِيُّ ﷺ الْمَدِينَةَ، وَقُبِضَ النَّبِيُّ ﷺ وَأَنَا ابْنُ عَشْرِ سِنِينَ»* (*"I was born when the Prophet ﷺ arrived in Madīnah, and the Prophet ﷺ passed away when I was ten years old"*) (*al-Iṣābah*, 6:92). He attained the blessing of Companionship (*ṣuḥbah*) during his childhood in Madīnah.
 
 ---
 
@@ -58,7 +58,7 @@ During the Umayyad caliphate under **[[Muʿāwiyah b. Abī Sufyān]]** ﵁, Masl
 ---
 
 ## 5. Death & Legacy
-Maslamah b. Mukhallad passed away in Egypt (with one transmission from al-Wāqidī noting a brief return to Medina) during the reign of Yazīd b. Muʿāwiyah (*al-Iṣābah*, 6:92) (*al-Iṣābah*, 6:92). He left a lasting legacy combining youthful devotion to the Qurʾān with seasoned imperial governance.
+Maslamah b. Mukhallad passed away in Egypt (with one transmission from al-Wāqidī noting a brief return to Madīnah) during the reign of Yazīd b. Muʿāwiyah (*al-Iṣābah*, 6:92) (*al-Iṣābah*, 6:92). He left a lasting legacy combining youthful devotion to the Qurʾān with seasoned imperial governance.
 
 ---
 

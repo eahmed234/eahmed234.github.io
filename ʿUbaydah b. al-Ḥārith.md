@@ -27,10 +27,10 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 34–46; vol. 6, p.
 
 He was ten years older than the Prophet ﷺ. When he embraced Islam in the earliest days of the Daʿwah at Makkah, he was the recognized elder and senior chieftain of the entire house of Banū ʿAbd Manāf (*al-Iṣābah*, 4:353). Alongside Banū Hāshim, Banū al-Muṭṭalib endured the three grueling years of the social and economic boycott in the mountain pass (**[[al-Ḥiṣār fī Shiʿb Abī Ṭālib]]**).
 
-His sons included al-Ḥārith and ʿAwn b. ʿUbaydah (*al-Iṣābah*, 2:130; 5:56). When the fraternal pact (**[[al-Muʾākhāh]]**) was instituted in Medina, the Prophet ﷺ paired ʿUbaydah with Bilāl b. Rabāḥ (or ʿUmayr b. al-Ḥumām).
+His sons included al-Ḥārith and ʿAwn b. ʿUbaydah (*al-Iṣābah*, 2:130; 5:56). When the fraternal pact (**[[al-Muʾākhāh]]**) was instituted in Madīnah, the Prophet ﷺ paired ʿUbaydah with Bilāl b. Rabāḥ (or ʿUmayr b. al-Ḥumām).
 
 ## 2. The Early Military Command: Sariyyah of Rābigh (1 AH)
-In Shawwāl of the first year of the Hijrah (eight months after the arrival in Medina), the Prophet ﷺ dispatched ʿUbaydah b. al-Ḥārith at the head of sixty horsemen of the Muhājirūn to the valley of Rābigh (*Baṭn Rābigh*) to intercept a Meccan trading caravan led by **[[Abū Sufyān b. Ḥarb]]** (*Subul al-Hudā*, 6:13; *al-Iṣābah*, 4:353). There, **[[Saʿd b. Abī Waqqāṣ]]** ﵁ discharged the first arrow shot in the history of Islam (*Subul al-Hudā*, 6:13). The Prophet ﷺ conferred upon ʿUbaydah the white banner, making it one of the very first military standards knotted in Islam (*Subul al-Hudā*, 6:13).
+In Shawwāl of the first year of the Hijrah (eight months after the arrival in Madīnah), the Prophet ﷺ dispatched ʿUbaydah b. al-Ḥārith at the head of sixty horsemen of the Muhājirūn to the valley of Rābigh (*Baṭn Rābigh*) to intercept a Makkan trading caravan led by **[[Abū Sufyān b. Ḥarb]]** (*Subul al-Hudā*, 6:13; *al-Iṣābah*, 4:353). There, **[[Saʿd b. Abī Waqqāṣ]]** ﵁ discharged the first arrow shot in the history of Islam (*Subul al-Hudā*, 6:13). The Prophet ﷺ conferred upon ʿUbaydah the white banner, making it one of the very first military standards knotted in Islam (*Subul al-Hudā*, 6:13).
 
 ## 3. The Duel of the Six and Martyrdom at Badr (2 AH)
 At **[[Ghazwat Badr al-Kubrā]]**, when three noble chieftains of Quraysh—ʿUtbah b. Rabīʿah, his brother Shaybah b. Rabīʿah, and his son al-Walīd b. ʿUtbah—stepped forward challenging the Muslims to single combat, Anṣārī youths stepped up, but ʿUtbah demanded peers from their own kinsmen (*al-Iṣābah*, 4:353; *Subul al-Hudā*, 4:34). The Prophet ﷺ called upon his closest noble kin:
@@ -43,7 +43,7 @@ As bone marrow seeped from his severed leg, ʿUbaydah looked upon the Prophet �
 > «بَلَى، أَنْتَ شَهِيدٌ»
 > *"Yes, indeed! You are a martyr!"* (*Subul al-Hudā*, 4:35).
 
-On the return march toward Medina, ʿUbaydah succumbed to his wound at **[[Wādī al-Ṣafrāʾ]]**, becoming the foremost Muhājir martyr of the Battle of Badr (*al-Iṣābah*, 4:353; *Subul al-Hudā*, 4:45).
+On the return march toward Madīnah, ʿUbaydah succumbed to his wound at **[[Wādī al-Ṣafrāʾ]]**, becoming the foremost Muhājir martyr of the Battle of Badr (*al-Iṣābah*, 4:353; *Subul al-Hudā*, 4:45).
 
 ## 4. References
 1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 34–46; vol. 6, p. 13.

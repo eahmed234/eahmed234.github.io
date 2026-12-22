@@ -33,7 +33,7 @@ Before Islam, ʿAdī inherited the chieftainship of his tribe, adhered to the Ch
 
 Following the demolition of the idol of al-Fuls, the Prophet ﷺ honorably emancipated ʿAdī's captive sister, **Saffānah bint Ḥātim**, providing her camel transport to rejoin ʿAdī in Syria (*Subul al-Hudā*, 6:218). 
 
-Moved by her vivid report of the Prophet's unparalleled mercy and modesty, ʿAdī journeyed without safe-conduct or treaty (*bi-ghayri amānin wa-lā kitāb*) directly into the presence of the Messenger of Allāh ﷺ in Medina (*al-Iṣābah*, 4:388, 389).
+Moved by her vivid report of the Prophet's unparalleled mercy and modesty, ʿAdī journeyed without safe-conduct or treaty (*bi-ghayri amānin wa-lā kitāb*) directly into the presence of the Messenger of Allāh ﷺ in Madīnah (*al-Iṣābah*, 4:388, 389).
 
 When ʿAdī entered the Prophet's Mosque, the Prophet ﷺ rose, took ʿAdī warmly by the hand, and began walking him to his home (*al-Iṣābah*, 4:389). Along the path, an elderly woman and an impoverished child approached the Prophet ﷺ asking for assistance; the Messenger of Allāh ﷺ patiently stood with them until he fulfilled their need (*al-Iṣābah*, 4:389). ʿAdī reflected to himself: *"By Allāh, this is not the manner of an earthly king!"* (*al-Iṣābah*, 4:389).
 
@@ -53,7 +53,7 @@ Hearing these miraculous disclosures, ʿAdī accepted Islam wholeheartedly (*al-
 
 ## 4. Steadfastness during the Riddah & Conquest of Iraq
 
-When the apostasy erupted across Arabia after the death of the Prophet ﷺ, ʿAdī b. Ḥātim stood firm upon the Sunnah (*thabata ʿalā Islāmihi fī al-riddah*) (*al-Iṣābah*, 4:388). He gathered the full zakāt of Ṭayyiʾ and personally brought it to [[Abū Bakr al-Ṣiddīq]] ﵁ in Medina, being the very first tribal chieftain to present the zakāt of his people during the crisis (*al-Iṣābah*, 4:388).
+When the apostasy erupted across Arabia after the death of the Prophet ﷺ, ʿAdī b. Ḥātim stood firm upon the Sunnah (*thabata ʿalā Islāmihi fī al-riddah*) (*al-Iṣābah*, 4:388). He gathered the full zakāt of Ṭayyiʾ and personally brought it to [[Abū Bakr al-Ṣiddīq]] ﵁ in Madīnah, being the very first tribal chieftain to present the zakāt of his people during the crisis (*al-Iṣābah*, 4:388).
 
 When ʿAdī later visited **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ during his Caliphate, ʿUmar honored him lavishly, proclaiming before the assembly:
 > «نعم، آمنت إذ كفروا، وعرفت إذ أنكروا، ووفيت إذ غدروا، وأقبلت إذ أدبروا! إنّ أول صدقة بيضت وجوه أصحاب رسول اللَّه صلى الله عليه وآله وسلم صدقة طيِّئ!»

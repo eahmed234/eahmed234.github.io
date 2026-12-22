@@ -28,7 +28,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (6:79, no. 7967); 
 ---
 
 ## 1. Lineage & Confederacies
-Masʿūd b. Sinān belonged to the Arab tribes of Banū Sulaym (or Aslam) who entered into an enduring fraternal confederacy (*ḥilf*) with the Anṣār of Medina (*al-Iṣābah*, 6:79).
+Masʿūd b. Sinān belonged to the Arab tribes of Banū Sulaym (or Aslam) who entered into an enduring fraternal confederacy (*ḥilf*) with the Anṣār of Madīnah (*al-Iṣābah*, 6:79).
 - **Full Paternal Genealogy**: Maslamah b. Sinān b. al-Aswad al-Anṣārī, confederate of **[[Banū Salimah]]** of the Khazraj tribe (*al-Iṣābah*, 6:79).
 - **Tribal Affiliation**: Recorded in biographical sources as an Aslamī or Sulamī who allied himself with Banū Salimah, thus counted among the Anṣār (*al-Iṣābah*, 6:79).
 

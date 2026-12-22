@@ -14,8 +14,8 @@ aliases:
   - Abū Muḥammad
   - Sayyid Shabāb Ahl al-Jannah
   - Rayḥānat Rasūlillāh
-birth: Middle of Ramaḍān, 3 AH (Medina)
-death: 49 AH / 50 AH (Medina)
+birth: Middle of Ramaḍān, 3 AH (Madīnah)
+death: 49 AH / 50 AH (Madīnah)
 clan: Banū Hāshim
 tribe: Quraysh
 father: "[[ʿAlī b. Abī Ṭālib]] ﵁"
@@ -37,7 +37,7 @@ primary_source: "*al-Iṣābah*, 2:60–66 (entry 1724); *Subul al-Hudā*, 11:58
 al-Ḥasan was the eldest grandson of the Prophet ﷺ through his daughter **[[Fāṭimah al-Zahrāʾ]]** ﵂ and his cousin **[[ʿAlī b. Abī Ṭālib]]** ﵁ (*al-Iṣābah*, 2:60).
 
 - **Full Lineage**: al-Ḥasan b. ʿAlī b. Abī Ṭālib b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf al-Hāshimī al-Qurashī, Abū Muḥammad (*al-Iṣābah*, 2:60).
-- **Birth**: Born in the middle of Ramaḍān in the year three AH in Medina (*al-Iṣābah*, 2:60; *Subul al-Hudā*, 11:64).
+- **Birth**: Born in the middle of Ramaḍān in the year three AH in Madīnah (*al-Iṣābah*, 2:60; *Subul al-Hudā*, 11:64).
 - **Naming & Nursing**: The Messenger of Allāh ﷺ named him al-Ḥasan and performed the ʿaqīqah sacrifice on the seventh day (*al-Iṣābah*, 2:60; *Subul al-Hudā*, 11:64). He was suckled by Umm al-Faḍl Lubābah bint al-Ḥārith, the wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] ﵁, alongside her son Qutham (*Subul al-Hudā*, 11:64).
 - **Resemblance to the Prophet ﷺ**: al-Ḥasan bore a profound physical resemblance to the Prophet ﷺ (*al-Iṣābah*, 2:62; *Subul al-Hudā*, 11:60). [[Abū Bakr al-Ṣiddīq]] ﵁, upon seeing him playing as a child, carried him on his shoulders and recited:
   > «بِأَبِي شَبِيهٌ بِالنَّبِيِّ، لَيْسَ شَبِيهًا بِعَلِيِّ»
@@ -91,8 +91,8 @@ Following the assassination of his father [[ʿAlī b. Abī Ṭālib]] ﵁ in Ram
 
 ## 5. Demise & Burial
 
-- **Passing**: al-Ḥasan passed away in Medina, having suffered from poisoning (*al-Iṣābah*, 2:65–66; *Subul al-Hudā*, 11:64). Classical authorities report his death in forty-nine or fifty AH (*al-Iṣābah*, 2:65).
-- **Funeral & Burial**: Saʿīd b. al-ʿĀṣ, the governor of Medina, led the funeral prayer (*Subul al-Hudā*, 11:64). 
+- **Passing**: al-Ḥasan passed away in Madīnah, having suffered from poisoning (*al-Iṣābah*, 2:65–66; *Subul al-Hudā*, 11:64). Classical authorities report his death in forty-nine or fifty AH (*al-Iṣābah*, 2:65).
+- **Funeral & Burial**: Saʿīd b. al-ʿĀṣ, the governor of Madīnah, led the funeral prayer (*Subul al-Hudā*, 11:64). 
 - An immense multitude attended his funeral; Thawlabah b. Abī Mālik remarked: *"I witnessed the day al-Ḥasan died and was buried in al-Baqīʿ; had a needle been dropped, it would have fallen upon nothing other than the head of a person"* (*al-Iṣābah*, 2:65). He was laid to rest in **[[al-Baqīʿ]]** (*al-Iṣābah*, 2:65).
 
 ---

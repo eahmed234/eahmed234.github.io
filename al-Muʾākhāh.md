@@ -26,7 +26,7 @@ The *muʾākhāh* was the Prophet's ﷺ pairing of his Companions as brothers. I
 
 Before the Hijrah the Prophet ﷺ paired [[Abū Bakr al-Ṣiddīq|Abū Bakr]] with [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and Ḥamzah with [[Zayd b. Ḥārithah]]. Zayd's own report names these and others: Zayd with Ḥamzah b. ʿAbd al-Muṭṭalib, ʿUthmān with [[ʿAbd al-Raḥmān b. ʿAwf]], al-Zubayr with [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], [[ʿUbaydah b. al-Ḥārith]] with Bilāl, [[Muṣʿab b. ʿUmayr]] with [[Saʿd b. Abī Waqqāṣ]], ʿUbaydah with Sālim the freedman of Abū Ḥudhayfah, and Saʿd b. Abī Zayd with [[Ṭalḥah b. ʿUbaydillāh]]; and the Prophet ﷺ took ʿAlī as his own brother.[^s3.363]
 
-In a report from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], the Prophet ﷺ paired his Companions, Abū Bakr with ʿUmar and so on, until only ʿAlī was left, his eyes weeping.[^s3.363] He said: "O Messenger of Allah, you have paired your Companions and have not paired me with anyone." The Prophet ﷺ said, "Are you not content that I should be your brother?" ʿAlī said that he was, and the Prophet ﷺ said:[^s3.363]
+In a report from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], the Prophet ﷺ paired his Companions, Abū Bakr with ʿUmar and so on, until only ʿAlī was left, his eyes weeping.[^s3.363] He said: "O Messenger of Allāh, you have paired your Companions and have not paired me with anyone." The Prophet ﷺ said, "Are you not content that I should be your brother?" ʿAlī said that he was, and the Prophet ﷺ said:[^s3.363]
 
 > «فأنت أخي في الدنيا والآخرة»
 

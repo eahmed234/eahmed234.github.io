@@ -16,7 +16,7 @@ tags:
   - namir
   - unverified
 birth: ~35 BH (589 CE, Mesopotamia/Tigris)
-death: Shawwāl 38 AH (659 CE, Medina, aged 70; buried in al-Baqīʿ)
+death: Shawwāl 38 AH (659 CE, Madīnah, aged 70; buried in al-Baqīʿ)
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 359; vol. 3, pp. 77, 227; vol. 4, p. 105; vol. 11, p. 277); [[al-Iṣābah]] (vol. 3, pp. 364–366, no. 4124)"
 ---
 
@@ -35,7 +35,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 359; vol. 3, pp. 77,
 - **Maternal Descent**: His mother was from Banū Mālik b. ʿAmr b. Tamīm (*al-Iṣābah*, 3:364).
 - **Kunya**: Abū Yaḥyā (conferred upon him personally by the Prophet ﷺ) (*Subul al-Hudā*, 3:77; *al-Iṣābah*, 3:366).
 - **Origins in Mesopotamia**: His father Sinān and his uncle served as governors over al-Ubullah near the Tigris (in modern Iraq) on behalf of the Persian king. During a Byzantine military raid, Ṣuhayb was captured as a young boy and reared within the Byzantine Empire (*al-Rūm*). He grew up speaking Greek and acquired a foreign accent (*lukhnah*), earning the lifelong epithet **«الرُّومِيُّ»** (*al-Rūmī* — The Roman) (*Subul al-Hudā*, 3:77; *al-Iṣābah*, 3:364).
-- **Arrival in Mecca**: He was eventually purchased by a merchant of [[Banū Kalb]], who brought him to Makkah and sold him to the chieftain **[[ʿAbdullāh b. Judʿān]]** al-Taymī. Ibn Judʿān was so impressed by Ṣuhayb’s intelligence and honesty that he emancipated him and entered into a commercial confederation (*ḥilf*) with him, allowing Ṣuhayb to amass significant personal wealth as a merchant (*Subul al-Hudā*, 3:77; *al-Iṣābah*, 3:364).
+- **Arrival in Makkah**: He was eventually purchased by a merchant of [[Banū Kalb]], who brought him to Makkah and sold him to the chieftain **[[ʿAbdullāh b. Judʿān]]** al-Taymī. Ibn Judʿān was so impressed by Ṣuhayb’s intelligence and honesty that he emancipated him and entered into a commercial confederation (*ḥilf*) with him, allowing Ṣuhayb to amass significant personal wealth as a merchant (*Subul al-Hudā*, 3:77; *al-Iṣābah*, 3:364).
 
 ### Physical Appearance
 Ṣuhayb was of medium height, strikingly fair with a reddish-ruddy complexion (*aḥmar shadīd al-ṣuhūbah*), possessed abundant head hair, and was known for dyeing his hair and beard with red henna (*yakhtaḍibu bil-ḥinnāʾ*) (*al-Iṣābah*, 3:365).
@@ -57,7 +57,7 @@ The Prophet ﷺ established his unique station among the civilizations of the ea
 
 ## 3. The Profitable Transaction (*Rabiḥa al-Bayʿ*) (1 AH)
 
-When the Prophet ﷺ migrated to Medina, Ṣuhayb set out alone on his mount to join him. A cohort of armed Quraysh horsemen pursued him into the desert. Sensing their approach, Ṣuhayb climbed a rocky knoll, strung his bow, and emptied his quiver onto the ground, shouting defiantly:
+When the Prophet ﷺ migrated to Madīnah, Ṣuhayb set out alone on his mount to join him. A cohort of armed Quraysh horsemen pursued him into the desert. Sensing their approach, Ṣuhayb climbed a rocky knoll, strung his bow, and emptied his quiver onto the ground, shouting defiantly:
 > «يَا مَعْشَرَ قُرَيْشٍ! وَاللَّهِ لَقَدْ عَلِمْتُمْ أَنِّي مِنْ أَرْمَاكُمْ رَجُلًا، وَايْمُ اللَّهِ لَا تَصِلُونَ إِلَيَّ حَتَّى أَرْمِيَكُمْ بِكُلِّ سَهْمٍ فِي كِنَانَتِي، ثُمَّ أَضْرِبَكُمْ بِسَيْفِي مَا بَقِيَ فِي يَدِي مِنْهُ شَيْءٌ! فَإِنْ شِئْتُمْ دَلَلْتُكُمْ عَلَى مَالِي بِمَكَّةَ وَتُخَلُّونَ سَبِيلِي؟»
 > *"O assembly of Quraysh! By Allāh, you well know that I am among the sharpest archers among you! By Allāh, you shall not reach me until I shoot every single arrow in my quiver, and then strike you with my sword as long as anything remains in my hand! But if you desire, I will direct you to all of my hidden wealth in Makkah, and you let me go my way!"* (*Subul al-Hudā*, 3:227; *al-Iṣābah*, 3:365).
 
@@ -99,7 +99,7 @@ When **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ lay fatally wounded following his ass
 > «لِيُصَلِّ بِالنَّاسِ صُهَيْبٌ ثَلَاثَةَ أَيَّامٍ حَتَّى يَجْتَمِعُوا عَلَى إِمَامٍ»
 > *"Let Ṣuhayb lead the people in public prayer for three days until they agree upon an Imām!"*
 
-Ṣuhayb led the funeral prayer over ʿUmar b. al-Khaṭṭāb and served as the supreme prayer leader and interim guardian of Medina until the consultative Shūrā council elected **[[ʿUthmān b. ʿAffān]]** ﵁ (*Subul al-Hudā*, 11:277; *al-Iṣābah*, 3:366).
+Ṣuhayb led the funeral prayer over ʿUmar b. al-Khaṭṭāb and served as the supreme prayer leader and interim guardian of Madīnah until the consultative Shūrā council elected **[[ʿUthmān b. ʿAffān]]** ﵁ (*Subul al-Hudā*, 11:277; *al-Iṣābah*, 3:366).
 
 ---
 
@@ -107,7 +107,7 @@ When **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ lay fatally wounded following his ass
 
 Ṣuhayb fathered several sons who became prominent scholars and narrators of the Tābiʿūn: **Ḥabīb**, **Ḥamzah**, **Saʿd**, **Ṣāliḥ**, **Ṣayfī**, **ʿAbbād**, **ʿUthmān**, and **Muḥammad**, as well as his grandson **Ziyād b. Ṣayfī** (*al-Iṣābah*, 3:366).
 
-He passed away in Medina in **Shawwāl 38 AH** (or 39 AH) at the age of seventy (*al-Iṣābah*, 3:366). He was carried by the Companions and laid to rest in **[[Jannat al-Baqīʿ]]** (*Subul al-Hudā*, 3:227; *al-Iṣābah*, 3:366).
+He passed away in Madīnah in **Shawwāl 38 AH** (or 39 AH) at the age of seventy (*al-Iṣābah*, 3:366). He was carried by the Companions and laid to rest in **[[Jannat al-Baqīʿ]]** (*Subul al-Hudā*, 3:227; *al-Iṣābah*, 3:366).
 
 ---
 

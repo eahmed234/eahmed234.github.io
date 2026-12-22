@@ -17,7 +17,7 @@ tags:
   - 13-ah
   - unverified
 date_hijri: Rabīʿ al-Awwal in the year eleven AH to Jumādā al-Ākhirah in the year thirteen AH (632–634 CE)
-location: "Medina (Administrative capital of the Caliphate)"
+location: "Madīnah (Administrative capital of the Caliphate)"
 commanders_muslim:
   - "[[Abū Bakr al-Ṣiddīq]] ﵁ (First Rightly Guided Caliph)"
   - "[[ʿUmar b. al-Khaṭṭāb]] ﵁ (Chief Counselor and Successor)"
@@ -61,7 +61,7 @@ Ascending the Prophetic pulpit (*minbar*), Abū Bakr delivered his inaugural add
 ## 2. The Great Trials: Usāmah & The Riddah
 
 The two years and three months of Abū Bakr's caliphate were defined by monumental challenges that determined the survival of Islam (*al-Iṣābah*, 4:446):
-1. **Dispatch of Usāmah's Army**: Facing immense internal revolt across Arabia, several Companions advised Abū Bakr to retain the army of **[[Sariyyat Usāmah b. Zayd]]** in Medina for defense. Abū Bakr refused with legendary conviction, declaring: «وَاللَّهِ لَا أَحُلُّ عُقْدَةً عَقَدَهَا رَسُولُ اللَّهِ ﷺ» (*"By Allāh, I shall never untie a knot tied by the Messenger of Allāh ﷺ!"*), thereby demonstrating imperial strength to the Byzantines and deterring bordering tribes (*Subul al-Hudā*, 6:250).
+1. **Dispatch of Usāmah's Army**: Facing immense internal revolt across Arabia, several Companions advised Abū Bakr to retain the army of **[[Sariyyat Usāmah b. Zayd]]** in Madīnah for defense. Abū Bakr refused with legendary conviction, declaring: «وَاللَّهِ لَا أَحُلُّ عُقْدَةً عَقَدَهَا رَسُولُ اللَّهِ ﷺ» (*"By Allāh, I shall never untie a knot tied by the Messenger of Allāh ﷺ!"*), thereby demonstrating imperial strength to the Byzantines and deterring bordering tribes (*Subul al-Hudā*, 6:250).
 2. **Defeat of the Apostates (**[[Ḥurūb al-Riddah]]**)**: Through steadfast spiritual courage and brilliant strategic coordination from Dhū al-Qaṣṣah, Abū Bakr launched eleven corps across Arabia. Under **[[Khālid b. al-Walīd]]** ﵁, the false prophet Ṭulayḥah was broken at Buzākhah, and **Musaylimah al-Kadhdhāb** was crushed in the ferocious Battle of al-Yamāmah at the Garden of Death (*al-Iṣābah*, 1:414; 4:446). Within a single year, the entire Arabian Peninsula was permanently unified under Islam.
 
 ---

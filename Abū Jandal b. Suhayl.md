@@ -63,7 +63,7 @@ Out of reverence for his Qurashī lineage and status, Abū Baṣīr immediately 
 > فِي مَعْشَرٍ تَخْفِقُ رَايَاتُهُمْ ... بِكُلِّ لَدْنٍ ذَابِلٍ نَاحِلِ  
 > *"Convey to Quraysh from Abū Jandal: that we are encamped at Dhū al-Marwah on the coastline, in a company whose banners flutter above every slender, lethal spear!"* (*Subul al-Hudā*, 5:63).
 
-When Quraysh surrendered to their economic blockade and formally petitioned the Prophet ﷺ to waive the extradition clause, the Prophet wrote to them ordering their return to Medina (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63). When the letter arrived, Abū Baṣīr passed away. Abū Jandal prayed over him, buried him, erected a mosque at his tomb, and led the three hundred warriors triumphantly into Medina (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63).
+When Quraysh surrendered to their economic blockade and formally petitioned the Prophet ﷺ to waive the extradition clause, the Prophet wrote to them ordering their return to Madīnah (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63). When the letter arrived, Abū Baṣīr passed away. Abū Jandal prayed over him, buried him, erected a mosque at his tomb, and led the three hundred warriors triumphantly into Madīnah (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63).
 
 ## 4. Later Campaigns & Martyrdom
 Abū Jandal participated alongside the Prophet ﷺ in **[[Fatḥ Makkah]]** (where his father Suhayl b. ʿAmr ultimately embraced Islam), the **[[Ghazwat Ḥunayn]]**, the Siege of al-Ṭāʾif, and **[[Ghazwat Tabūk]]** (*al-Iṣābah*, 7:59).

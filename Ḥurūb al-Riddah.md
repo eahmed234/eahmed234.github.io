@@ -55,9 +55,9 @@ Following the passing of the Messenger of Allāh ﷺ (**[[Wafāt al-Nabī]]**) o
 
 Across the Arabian Peninsula, tribal loyalties resurfaced:
 1. **Total Apostates & False Prophets**: Tribes rallied behind impostors claiming revelation—**Musaylimah al-Kadhdhāb** ☠ among Banū Ḥanīfah in al-Yamāmah, **Ṭulayḥah b. Khuwaylid al-Asadī** among Banū Asad and Ghaṭafān, **Sajāḥ bint al-Ḥārith** among Banū Tamīm, and the remnants of **al-Aswad al-ʿAnsī** in Yemen (*al-Iṣābah*, 1:414; 2:18).
-2. **Withholders of Zakāt (*Māniʿū al-Zakāh*)**: Bedouin tribes that affirmed the Prophetic mission and performed the prayer, but refused to pay the obligatory alms (*Zakāh*) to the central authority in Medina, arguing that their obligation ceased with the Prophet's death (*Subul al-Hudā*, 10:115).
+2. **Withholders of Zakāt (*Māniʿū al-Zakāh*)**: Bedouin tribes that affirmed the Prophetic mission and performed the prayer, but refused to pay the obligatory alms (*Zakāh*) to the central authority in Madīnah, arguing that their obligation ceased with the Prophet's death (*Subul al-Hudā*, 10:115).
 
-In Medina itself, fear mounted. Several senior Companions—including **[[ʿUmar b. al-Khaṭṭāb]]** ﵁—initially counseled conciliation, suggesting that Abū Bakr refrain from fighting those who pronounced the *Shahādah* until the state's military power solidified (*al-Iṣābah*, 4:446).
+In Madīnah itself, fear mounted. Several senior Companions—including **[[ʿUmar b. al-Khaṭṭāb]]** ﵁—initially counseled conciliation, suggesting that Abū Bakr refrain from fighting those who pronounced the *Shahādah* until the state's military power solidified (*al-Iṣābah*, 4:446).
 
 ---
 
@@ -74,7 +74,7 @@ Seeing his unwavering clarity, ʿUmar ﵁ remarked: "By Allāh, no sooner did I 
 
 ## 3. The Grand Strategy & The Eleven Corps
 
-Despite the rebellion surrounding Medina, Abū Bakr insisted on executing the Prophet's final order, dispatching **[[Sariyyat Usāmah b. Zayd]]** to the Byzantine frontier (*Subul al-Hudā*, 6:250). 
+Despite the rebellion surrounding Madīnah, Abū Bakr insisted on executing the Prophet's final order, dispatching **[[Sariyyat Usāmah b. Zayd]]** to the Byzantine frontier (*Subul al-Hudā*, 6:250). 
 
 When Usāmah returned victorious after forty or seventy days, having secured the northern borders, Abū Bakr assembled the grand army at **Dhū al-Qaṣṣah** (*Dhū al-Qaṣṣah*) and organized eleven operational army corps, tying eleven banners (*al-Iṣābah*, 1:414):
 1. **[[Khālid b. al-Walīd]]** ﵁: Dispatched against Ṭulayḥah al-Asadī at Buzākhah, then to Mālik b. Nuwayrah at al-Buṭāḥ, and subsequently to Musaylimah at al-Yamāmah.
@@ -135,7 +135,7 @@ The Wars of Apostasy concluded with the total victory of Islam and the re-establ
 
 However, the immense toll of martyrs at al-Yamāmah—over one thousand two hundred Muslims, among them hundreds of memorizers of the Revelation (*al-Qurrāʾ*)—sparked urgent strategic concern (*al-Iṣābah*, 1:414). 
 
-**[[ʿUmar b. al-Khaṭṭāb]]** ﵁ approached Caliph Abū Bakr and urged the systematic compilation of the Holy Qurʾān into a single written codex (**[[Jamʿ al-Qurʾān]]**), warning that the loss of memorizers on battlefields risked the loss of portions of the text (*al-Iṣābah*, 4:446). Abū Bakr commissioned the Prophet's chief scribe, **[[Zayd b. Thābit]]** ﵁, to gather the parchment, palm-stalks, stones, and chests of memorizers, producing the definitive master copy of the Qurʾān that was safeguarded in Medina (*al-Iṣābah*, 1:561).
+**[[ʿUmar b. al-Khaṭṭāb]]** ﵁ approached Caliph Abū Bakr and urged the systematic compilation of the Holy Qurʾān into a single written codex (**[[Jamʿ al-Qurʾān]]**), warning that the loss of memorizers on battlefields risked the loss of portions of the text (*al-Iṣābah*, 4:446). Abū Bakr commissioned the Prophet's chief scribe, **[[Zayd b. Thābit]]** ﵁, to gather the parchment, palm-stalks, stones, and chests of memorizers, producing the definitive master copy of the Qurʾān that was safeguarded in Madīnah (*al-Iṣābah*, 1:561).
 
 With Arabia unified, secure, and purified of apostasy, Abū Bakr immediately mobilized the veteran armies of the Riddah northward, initiating the great liberation and conquest of the Sasanian Persian and Byzantine Roman empires (*al-Iṣābah*, 1:414; 4:446).
 

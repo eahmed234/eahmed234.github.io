@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 262, 530; vol. 2, p
 ---
 
 # Banū al-Najjār (بنو النجار)
-*The Prophet's ﷺ Maternal Kin in Medina*
+*The Prophet's ﷺ Maternal Kin in Madīnah*
 
 ## 1. The Kinship, Stated by the Book
 Hāshim married into this clan on a condition. Al-Ṣāliḥī records that he saw the daughter of ʿAmr —
@@ -28,7 +28,7 @@ of the line *"…b. ʿAdī b. al-Najjār"* — and *"she pleased him, so he aske
 and he married her to him, **stipulating that she would not bear a child except among her own
 people**"* (*Subul al-Hudā*, 1:262).
 
-That marriage is the origin of the Prophet's ﷺ Medinan kinship, and al-Ṣāliḥī makes the point
+That marriage is the origin of the Prophet's ﷺ Madīnan kinship, and al-Ṣāliḥī makes the point
 explicitly, quoting [[Ibn Hishām]]:
 
 > «قَالَ ابْنُ هِشَامٍ: أُمُّ عَبْدِ الْمُطَّلِبِ بْنِ هَاشِمٍ سَلْمَى بِنْتُ عَمْرٍو النَّجَّارِيَّةُ، فَهَذِهِ الْخُؤُولَةُ الَّتِي ذَكَرَ ابْنُ إِسْحَاقَ لِرَسُولِ اللهِ ﷺ فِيهِمْ»
@@ -44,7 +44,7 @@ appoint a man in his place over them, he declined and answered:
 > *"You are my maternal uncles."* (*Subul al-Hudā*, 1:530)
 
 ## 3. Members and Connections in This Vault
-- **[[Abū Ayyūb al-Anṣārī]]** ﵁ — with whom the Prophet ﷺ lodged on entering Medina
+- **[[Abū Ayyūb al-Anṣārī]]** ﵁ — with whom the Prophet ﷺ lodged on entering Madīnah
   (*Subul al-Hudā*, 3:275); see **[[al-Hijrah ilā al-Madīnah]]**.
 - **[[Muʿawwidh b. ʿAfrāʾ]]** ﵁ — whose line the book traces *"…b. Mālik b. al-Najjār al-Khazrajī,
   known by his mother ʿAfrāʾ"* (*Subul al-Hudā*, 3:220).

@@ -26,8 +26,8 @@ primary_source: "*al-Iṣābah* (vol. 7, p. 146, entry 10010); [[Subul al-Hudā 
 
 ## 1. Lineage & Clan Affiliation
 - **Identity**: Abū Saʿd b. Wahb (or Abū Saʿīd b. ʿAmr b. Wahb) al-Isrāʾīlī al-Naḍrī (*al-Iṣābah*, 7:146, no. 10010). Kunyah: **Abū Saʿd** (or Abū Saʿīd).
-- **Clan**: Banū al-Naḍīr, the brethren of Banū Qurayẓah residing in southern Medina.
-- **Progeny**: Father of **Usāmah b. Abī Saʿd**, who narrated hadith regarding water distribution rights in Medina (*al-Iṣābah*, 7:146).
+- **Clan**: Banū al-Naḍīr, the brethren of Banū Qurayẓah residing in southern Madīnah.
+- **Progeny**: Father of **Usāmah b. Abī Saʿd**, who narrated hadith regarding water distribution rights in Madīnah (*al-Iṣābah*, 7:146).
 
 ## 2. Conversion and Preservation of Wealth (4 AH)
 - In Rabīʿ al-Awwal 4 AH, when the fortress settlement of Banū al-Naḍīr was besieged by the Prophet ﷺ, Abū Saʿd recognized the prophetic proofs.

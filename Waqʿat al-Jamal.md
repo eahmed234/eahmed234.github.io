@@ -22,7 +22,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 10, pp. 148–149); [[al-I
 *The Battle of the Camel: The Misunderstood Confrontation Outside Baṣrah, the Martyrdom of Ṭalḥah and al-Zubayr, and ʿAlī's Noble Reconciliation (Jumādā al-Ākhirah 36 AH)*
 
 ## 1. Strategic Context & Divergent Ijtihād
-Following the assassination of Caliph **[[ʿUthmān b. ʿAffān]]** ﵁ in Medina during the tragic siege (*Yawm al-Dār*), the Muslim world was shaken by severe internal discord (*al-fitnah*). When **[[ʿAlī b. Abī Ṭālib]]** ﵁ assumed the Caliphate, he prioritized stabilizing the central administration, securing the provincial garrison cities, and establishing control over the state before identifying and prosecuting the individual killers of ʿUthmān (*Subul al-Hudā*, 10:148; *al-Iṣābah*, 4:468).
+Following the assassination of Caliph **[[ʿUthmān b. ʿAffān]]** ﵁ in Madīnah during the tragic siege (*Yawm al-Dār*), the Muslim world was shaken by severe internal discord (*al-fitnah*). When **[[ʿAlī b. Abī Ṭālib]]** ﵁ assumed the Caliphate, he prioritized stabilizing the central administration, securing the provincial garrison cities, and establishing control over the state before identifying and prosecuting the individual killers of ʿUthmān (*Subul al-Hudā*, 10:148; *al-Iṣābah*, 4:468).
 
 Conversely, a distinguished group of Companions including the Mother of the Believers **[[ʿĀʾishah bint Abī Bakr]]** ﵂, **[[Ṭalḥah b. ʿUbaydillāh]]** ﵁, and **[[al-Zubayr b. al-ʿAwwām]]** ﵁ held that immediate retributive justice (*qiṣāṣ*) against the murderers was an absolute legal obligation that could not be delayed. Departing for Baṣrah to rally righteous public support for communal reform (*iṣlāḥ*), their mission was explicitly peaceful, intended to unite the believers upon justice (*Subul al-Hudā*, 10:149).
 
@@ -51,7 +51,7 @@ On Thursday, in Jumādā al-Ākhirah 36 AH, combat erupted on the outskirts of B
 ### The Departure and Martyrdom of al-Zubayr
 Before the clash escalated, ʿAlī called forth **[[al-Zubayr b. al-ʿAwwām]]** ﵁ between the lines, reminding him:
 > *“Do you remember the day when the Messenger of Allāh ﷺ asked you: 'Do you love ʿAlī?' and you said: 'Why should I not love my maternal cousin?' whereupon he said: 'Indeed, you shall fight him while you are in the wrong!'”*
-Remembering the Prophetic warning, al-Zubayr swore never to take up arms against ʿAlī, turned his horse away from the field, and withdrew toward Medina (*al-Iṣābah*, 2:461). While praying at Wādī al-Sibāʿ, he was ambushed and assassinated from behind by ʿAmr b. Jurmūz (*al-Iṣābah*, 2:461). When Ibn Jurmūz brought al-Zubayr's sword to ʿAlī expecting a reward, ʿAlī wept, kissed the blade, and pronounced the Prophetic verdict:
+Remembering the Prophetic warning, al-Zubayr swore never to take up arms against ʿAlī, turned his horse away from the field, and withdrew toward Madīnah (*al-Iṣābah*, 2:461). While praying at Wādī al-Sibāʿ, he was ambushed and assassinated from behind by ʿAmr b. Jurmūz (*al-Iṣābah*, 2:461). When Ibn Jurmūz brought al-Zubayr's sword to ʿAlī expecting a reward, ʿAlī wept, kissed the blade, and pronounced the Prophetic verdict:
 > «بَشِّرْ قَاتِلَ ابْنِ صَفِيَّةَ بِالنَّارِ!»
 > *"Give glad tidings of the Fire to the killer of the son of Ṣafiyyah!"* (*al-Iṣābah*, 2:461).
 
@@ -69,7 +69,7 @@ Recognizing that the fighting would not cease so long as the camel stood as a ra
 ʿAlī strictly prohibited the pursuit of fleeing combatants, the execution of the wounded, or the seizure of any property. Inspecting the fallen, ʿAlī wept over the dead, personally leading the funeral prayers over the fallen on both sides and burying them with full Islamic honors. Standing over Ṭalḥah b. ʿUbaydillāh, ʿAlī gently wiped the dust from his face, praying:
 > *“Would that I had died twenty years before this day!”*
 
-ʿAlī prepared a royal escort of forty noble women of Baṣrah, commanded by her brother Muḥammad b. Abī Bakr, to accompany ʿĀʾishah with consummate honor and dignity back to Medina (*Subul al-Hudā*, 10:149).
+ʿAlī prepared a royal escort of forty noble women of Baṣrah, commanded by her brother Muḥammad b. Abī Bakr, to accompany ʿĀʾishah with consummate honor and dignity back to Madīnah (*Subul al-Hudā*, 10:149).
 
 ---
 

@@ -18,13 +18,13 @@ total_ayahs: 286
 period: Madanī (Commencing 1 AH / 2 AH)
 primary_events:
   - "[[Taḥwīl al-Qiblah]]"
-  - "Dialogue with Jewish Rabbinate and Hypocrites of Medina"
+  - "Dialogue with Jewish Rabbinate and Hypocrites of Madīnah"
   - "Legislation of Fasting and Hajj"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 370–376, 400–402)"
 ---
 
 # Sūrat al-Baqarah (سورة البقرة)
-*The Cow — The Legislative and Theological Keystone of the Madinan Commonwealth*
+*The Cow — The Legislative and Theological Keystone of the Madīnan Commonwealth*
 
 ## Verses of This Sūrah the Book Quotes, and Where
 
@@ -45,13 +45,13 @@ The book marks its own Qurʾānic citations with explicit bracketed tags (`[ال
 ---
 
 ## 1. Overview & Revelation Context
-Sūrat al-Baqarah is the longest sūrah of the Holy Qurʾān and the first major comprehensive revelation received following the Hijrah to Medina (*Subul al-Hudā*, 3:376). It systematically establishes the theological, legal, and social foundation of the emerging Islamic state, addressing the three distinct communities of Medina: the faithful believers (**[[al-Muhājirūn]]** and **[[al-Anṣār]]**), the Jewish tribes of Yathrib (**[[Banū Qaynuqāʿ]]**, **[[Banū al-Naḍīr]]**, and **[[Banū Qurayẓah]]**), and the faction of hypocrisy (**[[ʿAbdullāh b. Ubayy b. Salūl]]** and his confederates) (*Subul al-Hudā*, 3:376).
+Sūrat al-Baqarah is the longest sūrah of the Holy Qurʾān and the first major comprehensive revelation received following the Hijrah to Madīnah (*Subul al-Hudā*, 3:376). It systematically establishes the theological, legal, and social foundation of the emerging Islamic state, addressing the three distinct communities of Madīnah: the faithful believers (**[[al-Muhājirūn]]** and **[[al-Anṣār]]**), the Jewish tribes of Yathrib (**[[Banū Qaynuqāʿ]]**, **[[Banū al-Naḍīr]]**, and **[[Banū Qurayẓah]]**), and the faction of hypocrisy (**[[ʿAbdullāh b. Ubayy b. Salūl]]** and his confederates) (*Subul al-Hudā*, 3:376).
 
 ---
 
 ## 2. The Turning of the Qiblah (Taḥwīl al-Qiblah)
-The central historical event detailed in Sūrat al-Baqarah during the second year of the Hijrah is the redirection of the prayer direction from Jerusalem (**[[Bayt al-Maqdis]]**) to the Sacred House in Mecca (**[[al-Kaʿbah]]**) (*Subul al-Hudā*, 3:370–372).
-- **The Longing of the Prophet ﷺ**: For approximately sixteen or seventeen months after arriving in Medina, the Muslims prayed facing Bayt al-Maqdis, while the Messenger of Allāh ﷺ continually raised his gaze toward the heavens yearning for the Qiblah of his forefather Ibrāhīm ﵊ (*Subul al-Hudā*, 3:370).
+The central historical event detailed in Sūrat al-Baqarah during the second year of the Hijrah is the redirection of the prayer direction from Jerusalem (**[[Bayt al-Maqdis]]**) to the Sacred House in Makkah (**[[al-Kaʿbah]]**) (*Subul al-Hudā*, 3:370–372).
+- **The Longing of the Prophet ﷺ**: For approximately sixteen or seventeen months after arriving in Madīnah, the Muslims prayed facing Bayt al-Maqdis, while the Messenger of Allāh ﷺ continually raised his gaze toward the heavens yearning for the Qiblah of his forefather Ibrāhīm ﵊ (*Subul al-Hudā*, 3:370).
 - **The Divine Command**:
   > ﴿قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ﴾
   > *"We have seen the turning of your face toward heaven; now We shall turn you toward a Qiblah that pleases you. So turn your face toward the Sacred Mosque..."* (Sūrat al-Baqarah 2:144; *Subul al-Hudā*, 3:370).
@@ -61,8 +61,8 @@ The central historical event detailed in Sūrat al-Baqarah during the second yea
 
 ---
 
-## 3. Polemics with the Rabbinate of Medina
-Al-Ṣāliḥī dedicates extensive chapters (*Jimāʿ Abwāb...*, vol. 3, pp. 376–420) to the theological debates and inquiries posed by the rabbis of Medina, which occasioned the revelation of substantial sections of the sūrah:
+## 3. Polemics with the Rabbinate of Madīnah
+Al-Ṣāliḥī dedicates extensive chapters (*Jimāʿ Abwāb...*, vol. 3, pp. 376–420) to the theological debates and inquiries posed by the rabbis of Madīnah, which occasioned the revelation of substantial sections of the sūrah:
 - **Hostility toward Jibrīl ﵊**: When Jewish scholars questioned the Prophet ﷺ regarding the identity of the angelic emissary who brought revelation to him, he ﷺ named Jibrīl ﵊. They claimed: *"He is our enemy among the angels who brings punishment and war!"* In response, Allāh revealed:
   > ﴿مَن كَانَ عَدُوًّا لِّجِبْرِيلَ فَإِنَّهُ نَزَّلَهُ عَلَىٰ قَلْبِكَ بِإِذْنِ اللَّهِ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ وَهُدًى وَبُشْرَىٰ لِلْمُؤْمِنِينَ﴾
   > *"Say: Whoever is an enemy to Gabriel, it is he who has brought down this revelation to your heart by Allāh's permission, confirming what went before it..."* (Sūrat al-Baqarah 2:97; *Subul al-Hudā*, 3:380, 402).

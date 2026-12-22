@@ -10,7 +10,7 @@ tags:
   - mountain
   - martyrs
   - unverified
-location_coords: "Approx. 5 km north of al-Masjid al-Nabawī, Medina"
+location_coords: "Approx. 5 km north of al-Masjid al-Nabawī, Madīnah"
 key_landmarks:
   - "Jabal al-Rumāh (Mount ʿAynayn / Hill of the Archers)"
   - "Maqbarat Shuhadāʾ Uḥud (Cemetery of the 70 Martyrs, including Ḥamzah)"
@@ -30,13 +30,13 @@ A massive reddish-granite mountain standing approximately five kilometers north 
 > *"This is Uḥud, a mountain that loves us and we love it!"* (*Subul al-Hudā*, 5:469).
 
 ## 2. Topography & Battlefield Alignment at Ghazwat Uḥud
-Mount Uḥud formed the defensive anchor during **[[Ghazwat Uḥud]]** (7 Shawwāl 3 AH). In deploying the Muslim army against the three-thousand-strong army of Quraysh, the Prophet ﷺ positioned his troops with their backs securely to Mount Uḥud, facing toward Medina (*Subul al-Hudā*, 4:189).
+Mount Uḥud formed the defensive anchor during **[[Ghazwat Uḥud]]** (7 Shawwāl 3 AH). In deploying the Muslim army against the three-thousand-strong army of Quraysh, the Prophet ﷺ positioned his troops with their backs securely to Mount Uḥud, facing toward Madīnah (*Subul al-Hudā*, 4:189).
 
 To protect the vulnerable rear and western flank of the army, the Prophet ﷺ stationed fifty archers under **[[ʿAbdullāh b. Jubayr]]** ﵁ atop the adjacent outcrop of Mount ʿAynayn (**[[Jabal al-Rumāh]]**), strictly enjoining them:
 > «انْضَحُوا الْخَيْلَ عَنَّا، لَا يَأْتُونَا مِنْ وَرَائِنَا، إِنْ كَانَتْ لَنَا أَوْ عَلَيْنَا فَاثْبُتُوا مَكَانَكُمْ لَا نُؤْتَيَنَّ مِنْ قِبَلِكُمْ...»
 > *"Fend off the cavalry from us with your arrows, lest they come upon us from our rear. Whether the day is for us or against us, remain firm in your station that we are not attacked from your flank..."* (*Subul al-Hudā*, 4:190).
 
-When the majority of archers deserted their post in pursuit of camp spoils, the Meccan cavalry under **[[Khālid b. al-Walīd]]** wheeled around the ridge, martyred ʿAbdullāh b. Jubayr and his steadfast companions, and enveloped the Muslim rear (*Subul al-Hudā*, 4:195).
+When the majority of archers deserted their post in pursuit of camp spoils, the Makkan cavalry under **[[Khālid b. al-Walīd]]** wheeled around the ridge, martyred ʿAbdullāh b. Jubayr and his steadfast companions, and enveloped the Muslim rear (*Subul al-Hudā*, 4:195).
 
 ## 3. The Ravine, The Rock, and The Sanctuary of Martyrs
 During the crisis of the reversal, the Prophet ﷺ was encircled, wounded, and led up into the rugged ravine (**al-Shiʿb**) of Mount Uḥud:

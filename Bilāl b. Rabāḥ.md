@@ -36,13 +36,13 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 307–308; vol. 3, 
 - **Origins**: Born in Makkah into hereditary servitude to the clan of [[Banū Jumaḥ]] (*muwallad min muwalladīhim*), of Abyssinian parentage (*al-Iṣābah*, 1:455, 456).
 - **Age and Bearing**: He was of similar age to **[[Abū Bakr al-Ṣiddīq]]** (*tirb Abī Bakr*), tall, slender, dark-complexioned, with thick hair and a radiant demeanor (*al-Iṣābah*, 1:455).
 
-### Torture in the Meccan Ravines
+### Torture in the Makkan Ravines
 Bilāl was among the very first seven persons on earth to proclaim Islam openly in Makkah (*Subul al-Hudā*, 2:307). While the other early converts found protection through their powerful clans or made outward concessions under extreme torture, Bilāl refused any compromise. **[[ʿAmmār b. Yāsir]]** ﵁ testified:
 > «كُلٌّ قَدْ قَالَ مَا أَرَادُوا غَيْرَ بِلَالٍ!»
 > *"Every single one of us was forced to say what the polytheists demanded of us, except for Bilāl!"* (*al-Iṣābah*, 1:456).
 
 His master, the Quraysh tyrant **[[Umayyah b. Khalaf]]** ☠, subjected him to unspeakable torments (*Subul al-Hudā*, 2:307; *al-Iṣābah*, 1:456):
-- Dressing him in iron chainmail and leaving him to roast under the scorching midday Meccan sun.
+- Dressing him in iron chainmail and leaving him to roast under the scorching midday Makkan sun.
 - Handing him over to street urchins who dragged him by ropes around his neck through the rocky gorges of Makkah (*Biṭāḥ Makkah*).
 - Forcing him flat upon his back on burning stones and commanding a colossal boulder to be placed on his chest, shouting: *"You shall remain like this until you die or disbelieve in Muḥammad and worship al-Lāt and al-ʿUzzā!"*
 
@@ -61,9 +61,9 @@ Regarding this emancipation, ʿUmar b. al-Khaṭṭāb ﵁ would declare to the 
 
 ---
 
-## 2. Roles in Medina: Muʾadhdhin & Royal Keeper of the Purse
+## 2. Roles in Madīnah: Muʾadhdhin & Royal Keeper of the Purse
 
-Upon making the Hijrah to Medina, the Messenger of Allāh ﷺ instituted two enduring milestones for Bilāl:
+Upon making the Hijrah to Madīnah, the Messenger of Allāh ﷺ instituted two enduring milestones for Bilāl:
 1. **Fraternization (*al-Muʾākhāh*)**: The Prophet ﷺ paired Bilāl in brotherhood with the Trustworthy of this Ummah, **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁ (*al-Iṣābah*, 1:455).
 2. **Keeper of the Prophet's Purse (*Khāzin Rasūlillāh ﷺ*)**: Bilāl served as the personal steward and financial trustee of the Prophet ﷺ, managing provisions, receiving incoming offerings, and disbursing charity to the indigent (*al-Iṣābah*, 1:455).
 
@@ -81,7 +81,7 @@ Bilāl ascended the highest roof near the mosque and sounded the very first Adh�
 Bilāl witnessed every single campaign, battle, and expedition alongside the Prophet ﷺ (*shahida maʿahu jamīʿ al-mashāhid*) (*al-Iṣābah*, 1:455).
 
 ### Slaying Umayyah b. Khalaf at Badr (2 AH)
-At **[[Ghazwat Badr al-Kubrā]]**, Bilāl observed his former master and persecutor **[[Umayyah b. Khalaf]]** and his son ʿAlī being held as prisoners of war by **[[ʿAbd al-Raḥmān b. ʿAwf]]** (*Subul al-Hudā*, 4:68–70; 92). Remembering the agony of the Meccan sands, Bilāl shouted at the top of his voice to the Anṣār:
+At **[[Ghazwat Badr al-Kubrā]]**, Bilāl observed his former master and persecutor **[[Umayyah b. Khalaf]]** and his son ʿAlī being held as prisoners of war by **[[ʿAbd al-Raḥmān b. ʿAwf]]** (*Subul al-Hudā*, 4:68–70; 92). Remembering the agony of the Makkan sands, Bilāl shouted at the top of his voice to the Anṣār:
 > «رَأْسُ الْكُفْرِ أُمَيَّةُ بْنُ خَلَفٍ! لَا نَجَوْتُ إِنْ نَجَا!»
 > *"The arch-chieftain of disbelief, Umayyah b. Khalaf! May I not survive if he survives!"* (*Subul al-Hudā*, 4:68–70).
 
@@ -108,7 +108,7 @@ Bilāl replied with humble sincerity:
 
 ## 5. Later Years, Moving Adhān in Syria, and Demise
 
-Following the death of the Messenger of Allāh ﷺ in 11 AH, Bilāl attempted to call the Adhān in Medina, but when he reached the phrase *“Ashhadu anna Muḥammadan Rasūl Allāh”*, his voice broke, tears blinded him, and he choked with grief. He approached Caliph **[[Abū Bakr al-Ṣiddīq]]** ﵁ and said:
+Following the death of the Messenger of Allāh ﷺ in 11 AH, Bilāl attempted to call the Adhān in Madīnah, but when he reached the phrase *“Ashhadu anna Muḥammadan Rasūl Allāh”*, his voice broke, tears blinded him, and he choked with grief. He approached Caliph **[[Abū Bakr al-Ṣiddīq]]** ﵁ and said:
 > *"If you emancipated me for yourself, then detain me; but if you emancipated me for Allāh, then let me go in the path of Allāh!"*
 
 Abū Bakr granted him permission, and Bilāl departed for the frontiers of Syria (*al-Shām*) to engage in ribāṭ and jihad (*al-Iṣābah*, 1:455).
@@ -125,7 +125,7 @@ Bilāl passed away in Syria during the Caliphate of ʿUmar around **20 AH** (or 
 
 ## 6. References
 1. **[[al-Ṣāliḥī]]**, Shams al-Dīn Muḥammad b. Yūsuf. *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād]]*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993:
-   - Torture in Mecca & purchase: Vol. 2, pp. 307–308.
+   - Torture in Makkah & purchase: Vol. 2, pp. 307–308.
    - Institution of the Adhān: Vol. 3, pp. 328–332.
    - Battle of Badr & killing Umayyah b. Khalaf: Vol. 4, pp. 68–70, 92.
    - Adhān on the Kaʿbah at Fatḥ Makkah: Vol. 5, pp. 234, 240.

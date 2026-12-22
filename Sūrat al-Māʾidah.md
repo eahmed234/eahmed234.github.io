@@ -14,7 +14,7 @@ tags:
   - sabab_al_nuzul
   - unverified
 surah_order: "Fifth canonical surah"
-period: Madanī (Late Madinan)
+period: Madanī (Late Madīnan)
 primary_events:
   - "[[Ḥajjat al-Wadāʿ]]"
   - "[[Ṣulḥ al-Ḥudaybiyah]]"
@@ -25,7 +25,7 @@ primary_source: "*Subul al-Hudā*, 2:258; 8:472; 12:62"
 *The Table Spread (al-ʿUqūd) — The Culmination of Legal Obligations & Perfected Religion*
 
 ## 1. Overview & Heavy Descent
-**Sūrat al-Māʾidah** is an overarching Madinan chapter of the Holy Qurʾān, revealed during the culmination of the Prophetic mission (*Subul al-Hudā*, 2:258). It is termed *Sūrat al-ʿUqūd* (The Surah of Covenants) due to its opening injunction commanding total fidelity to divine treaties and obligations: *«Yā ayyuhā alladhīna āmanū awfū bi-al-ʿuqūd»* (Qurʾān 5:1).
+**Sūrat al-Māʾidah** is an overarching Madīnan chapter of the Holy Qurʾān, revealed during the culmination of the Prophetic mission (*Subul al-Hudā*, 2:258). It is termed *Sūrat al-ʿUqūd* (The Surah of Covenants) due to its opening injunction commanding total fidelity to divine treaties and obligations: *«Yā ayyuhā alladhīna āmanū awfū bi-al-ʿuqūd»* (Qurʾān 5:1).
 
 The chapter is celebrated for the sheer spiritual weight of its revelation. ʿAbdullāh b. ʿUmar ﵄ narrated (*Subul al-Hudā*, 2:258):
 > «أُنْزِلَتْ عَلَى رَسُولِ اللَّهِ ﷺ سُورَةُ الْمَائِدَةِ وَهُوَ رَاكِبٌ عَلَى رَاحِلَتِهِ فَلَمْ تَسْتَطِعْ أَنْ تَحْمِلَهُ فَنَزَلَ عَنْهَا»

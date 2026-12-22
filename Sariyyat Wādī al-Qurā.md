@@ -28,7 +28,7 @@ primary_source: "*Subul al-Hudā*, 6:99–101; 6:92"
 
 In late 6 AH, **[[Zayd b. Ḥārithah]]** ﵁ set out toward Syria on a commercial venture carrying goods entrusted to him by several Companions of the Prophet ﷺ (*Subul al-Hudā*, 6:99). Approaching **Wādī al-Qurā**, a large force from **Banū Fazārah** (specifically the clan of Banū Badr) ambushed the Muslim party, severely beating Zayd and his companions until they presumed them dead (*Subul al-Hudā*, 6:99). Zayd was retrieved from among the wounded with faint breath remaining (*urtuththa Zaydun min wasaṭi al-qatlā*) (*Subul al-Hudā*, 6:99).
 
-Upon recovering from his wounds in Medina, Zayd took a solemn oath not to touch his head with water for major ritual washing (*allā yamassa raʾsahu ghuslun min janābah*) until he fought Banū Fazārah (*Subul al-Hudā*, 6:99). As soon as his wounds healed, the Prophet ﷺ dispatched him at the head of a punitive detachment in **Ramaḍān 6 AH**, giving them the strategic instruction:
+Upon recovering from his wounds in Madīnah, Zayd took a solemn oath not to touch his head with water for major ritual washing (*allā yamassa raʾsahu ghuslun min janābah*) until he fought Banū Fazārah (*Subul al-Hudā*, 6:99). As soon as his wounds healed, the Prophet ﷺ dispatched him at the head of a punitive detachment in **Ramaḍān 6 AH**, giving them the strategic instruction:
 > «أكمنوا النهار وسيروا الليل»
 > *"Conceal yourselves by day and march by night!"* (*Subul al-Hudā*, 6:99).
 
@@ -50,13 +50,13 @@ Because of her active instigation, her open revilement of the Prophet ﷺ (*li-s
 
 ## 4. The Prophet's ﷺ Joyous Reception of Zayd
 
-When Zayd b. Ḥārithah returned victorious to Medina, he knocked at the door of the Prophet ﷺ (*Subul al-Hudā*, 6:99). The Messenger of Allāh ﷺ was so overwhelmed with joyous relief at Zayd's safe return and triumph that he hastened directly out, trailing his garment (*yajarru thawbahu*), threw his arms around Zayd's neck, and kissed him:
+When Zayd b. Ḥārithah returned victorious to Madīnah, he knocked at the door of the Prophet ﷺ (*Subul al-Hudā*, 6:99). The Messenger of Allāh ﷺ was so overwhelmed with joyous relief at Zayd's safe return and triumph that he hastened directly out, trailing his garment (*yajarru thawbahu*), threw his arms around Zayd's neck, and kissed him:
 > «فقام إليه عريانا يجرّ ثوبه حتى اعتنقه وقبّله فأخبره زيد بما ظفّره اللَّه تعالى به»
 > *"He stood up, trailing his cloak, until he embraced him and kissed him, whereupon Zayd informed him of the victory that Allāh the Exalted had granted him."* (*Subul al-Hudā*, 6:99).
 
 ## 5. The Captive Daughter & The Ransom of Muslim Prisoners
 
-Among the captives brought to Medina was the daughter of Umm Qirfah, who was initially allotted to **[[Salamah b. al-Akwaʿ]]** ﵁ (*Subul al-Hudā*, 6:92, 100). When the Prophet ﷺ encountered Salamah in the marketplace, he requested her:
+Among the captives brought to Madīnah was the daughter of Umm Qirfah, who was initially allotted to **[[Salamah b. al-Akwaʿ]]** ﵁ (*Subul al-Hudā*, 6:92, 100). When the Prophet ﷺ encountered Salamah in the marketplace, he requested her:
 > «يا سلمة هب لي المرأة للَّه أبوك»
 > *"O Salamah, grant me the woman, may Allāh bless your father!"* (*Subul al-Hudā*, 6:92, 100).
 
@@ -66,7 +66,7 @@ Salamah gifted her to the Messenger of Allāh ﷺ (*Subul al-Hudā*, 6:92). The 
 
 ## 6. Strategic Significance
 
-1. **Securing the Northern Trade Corridor**: The neutralization of Banū Fazārah at Wādī al-Qurā eliminated the persistent highway threat against northern commerce between Medina and Syria (*Subul al-Hudā*, 6:99).
+1. **Securing the Northern Trade Corridor**: The neutralization of Banū Fazārah at Wādī al-Qurā eliminated the persistent highway threat against northern commerce between Madīnah and Syria (*Subul al-Hudā*, 6:99).
 2. **Dismantling Tribal Belligerence**: The fall of Umm Qirfah shattered the military prestige of the Badr clan of Fazārah, signaling that neither wealth nor aristocratic tribal alliances could protect hostile confederacies (*Subul al-Hudā*, 6:99).
 3. **Diplomatic Utility of Captives**: Rather than executing or enslaving high-value non-combatant captives, the Prophet ﷺ utilized the noble captive to liberate Muslim believers detained in Makkah (*Subul al-Hudā*, 6:92).
 

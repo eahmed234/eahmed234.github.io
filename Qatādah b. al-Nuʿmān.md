@@ -32,7 +32,7 @@ primary_source: "*al-Iṣābah*, 5:317–319 (no. 7091)"
 
 He was the maternal brother of the eminent Companion **[[Abū Saʿīd al-Khudrī]]** ﵁, their mother being Unaysah bint Qays al-Najjāriyyah (*al-Iṣābah*, 5:318).
 
-According to Ibn Shāhīn citing Ibn Abī Dāwūd, Qatādah was the very first Companion to enter Medina bringing a chapter of the Qurʾān—namely **[[Sūrat Maryam]]** (*al-Iṣābah*, 5:318).
+According to Ibn Shāhīn citing Ibn Abī Dāwūd, Qatādah was the very first Companion to enter Madīnah bringing a chapter of the Qurʾān—namely **[[Sūrat Maryam]]** (*al-Iṣābah*, 5:318).
 
 ## 2. Key Sīrah Milestones
 

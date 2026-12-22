@@ -25,7 +25,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 45, 205, 326; vol. 
 ## 1. Lineage, Early Islam & Brotherhood
 He is Sahl b. Ḥunayf b. Wāhib b. al-Ukaym b. Thaʿlabah b. al-Ḥārith b. Majdaʿah b. ʿAmr b. Ḥubaysh b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. al-Aws al-Anṣārī al-Awsī (kunyas: Abū Saʿd, Abū ʿAbdillāh, and Abū Thābit) (*al-Iṣābah*, 3:165). He belonged to the noble Banū ʿAmr b. ʿAwf clan of **[[al-Aws]]** based at Qubāʾ (*Subul al-Hudā*, 4:45).
 
-Sahl was among the foremost converts of the Aws in Medina (*kāna min al-sābiqīn*) (*al-Iṣābah*, 3:166). Following the Hijrah, the Messenger of Allāh ﷺ established the pact of fraternal brotherhood (**[[al-Muʾākhāh]]**) between Sahl b. Ḥunayf and **[[ʿAlī b. Abī Ṭālib]]** ﵁ (*al-Iṣābah*, 3:166; *Subul al-Hudā*, 3:363).
+Sahl was among the foremost converts of the Aws in Madīnah (*kāna min al-sābiqīn*) (*al-Iṣābah*, 3:166). Following the Hijrah, the Messenger of Allāh ﷺ established the pact of fraternal brotherhood (**[[al-Muʾākhāh]]**) between Sahl b. Ḥunayf and **[[ʿAlī b. Abī Ṭālib]]** ﵁ (*al-Iṣābah*, 3:166; *Subul al-Hudā*, 3:363).
 
 ## 2. Key Sīrah Milestones
 - **The Battle of Badr (2 AH)**: Fought heroically as one of the distinguished warriors of the Anṣār at **[[Ghazwat Badr al-Kubrā]]** (*al-Iṣābah*, 3:165; *Subul al-Hudā*, 4:45).

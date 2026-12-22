@@ -13,7 +13,7 @@ tags:
   - uhud
   - martyr
   - unverified
-burial: "Uḥud (Medina)"
+burial: "Uḥud (Madīnah)"
 death_hijri: 3 AH
 clan: Banū Khudrah (al-Khazraj)
 father: Sinān b. ʿUbayd

@@ -30,7 +30,7 @@ primary_source: "*al-Iṣābah*, 4:274–276; *Subul al-Hudā*, 8:27, 484; 9:491
 
 ## 2. Conversion & Moral Integrity
 
-Unlike the rest of the household of Abū Bakr al-Ṣiddīq, ʿAbd al-Raḥmān did not accept Islam early and did not join the initial Hijrah to Medina (*al-Iṣābah*, 4:274). Being a formidable warrior among the Quraysh, he fought on the side of the polytheists at the Battle of Badr (*al-Iṣābah*, 4:274).
+Unlike the rest of the household of Abū Bakr al-Ṣiddīq, ʿAbd al-Raḥmān did not accept Islam early and did not join the initial Hijrah to Madīnah (*al-Iṣābah*, 4:274). Being a formidable warrior among the Quraysh, he fought on the side of the polytheists at the Battle of Badr (*al-Iṣābah*, 4:274).
 
 He embraced Islam during the period of the Truce of Ḥudaybiyah prior to the Conquest of Makkah (or at the Conquest), and his adherence to Islam was exemplary (*aslama wa-ḥasuna islāmuh*, *al-Iṣābah*, 4:274). He was universally celebrated for unflinching truthfulness; the eminent jurist Saʿīd b. al-Musayyib attested:
 > «وكان عبد الرحمن بن أبي بكر لم يجرب عليه كذبة قط»
@@ -58,7 +58,7 @@ During the Riddah Wars under Caliph Abū Bakr at the **[[Battle of al-Yamāmah]]
 
 ## 5. Defense of the Shūrā & Death
 
-During the caliphate of Muʿāwiyah b. Abī Sufyān, when the governor of Medina Marwān b. al-Ḥakam stood upon the pulpit demanding allegiance for Yazīd and claiming it was the precedent (*sunnah*) of Abū Bakr and ʿUmar, ʿAbd al-Raḥmān stood up in fearless opposition (*al-Iṣābah*, 4:275–276):
+During the caliphate of Muʿāwiyah b. Abī Sufyān, when the governor of Madīnah Marwān b. al-Ḥakam stood upon the pulpit demanding allegiance for Yazīd and claiming it was the precedent (*sunnah*) of Abū Bakr and ʿUmar, ʿAbd al-Raḥmān stood up in fearless opposition (*al-Iṣābah*, 4:275–276):
 > «فقال مروان: سنة أبي بكر وعمر. فقال عبد الرحمن: سنة هرقل وقيصر!... أهرقلية كلما مات قيصر كان قيصر مكانه؟ لا نفعل والله أبدا»
 > *"Marwān said: 'It is the tradition of Abū Bakr and ʿUmar!' ʿAbd al-Raḥmān retorted: 'Rather, it is the tradition of Heraclius and Caesar!... Is it an empire of Heraclius, where whenever a Caesar dies another Caesar takes his place? By Allāh, we shall never do so!'"* (*al-Iṣābah*, 4:276).
 
@@ -67,7 +67,7 @@ When Muʿāwiyah subsequently sent him one hundred thousand dirhams in an attemp
 > *"I shall never sell my religion for my worldly gain!"* (*al-Iṣābah*, 4:276).
 
 ### Demise & Burial
-ʿAbd al-Raḥmān left Medina for Makkah, and died suddenly in his sleep at a location ten miles outside Makkah (*al-Iṣābah*, 4:276). He was carried to Makkah and buried there (*al-Iṣābah*, 4:276).
+ʿAbd al-Raḥmān left Madīnah for Makkah, and died suddenly in his sleep at a location ten miles outside Makkah (*al-Iṣābah*, 4:276). He was carried to Makkah and buried there (*al-Iṣābah*, 4:276).
 
 When his sister ʿĀʾishah arrived in Makkah for pilgrimage, she visited his resting place, wept profoundly, and recited the elegiac verses of Mutammim b. Nuwayrah:
 > «وكنا كندماني جذيمة حقبة ... من الدهر حتى قيل لن يتصدعا»

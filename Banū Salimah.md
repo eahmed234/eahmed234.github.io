@@ -17,7 +17,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 203, 370–373; vol
 ---
 
 # Banū Salimah (بنو سلمة)
-*A Primary Khazrajī Clan of Medina — The Standard-Bearers of Fidelity*
+*A Primary Khazrajī Clan of Madīnah — The Standard-Bearers of Fidelity*
 
 ## 1. Lineage & Territory
 Banū Salimah is a noble branch of **[[al-Khazraj]]**, holding the western territorial quarter of **[[al-Madīnah al-Munawwarah]]** (*Subul al-Hudā*, 3:273). The *nisbah* is vocalized as **al-Salamī** (with fatḥ on the sīn and lām) (*Subul al-Hudā*, 6:36).

@@ -33,7 +33,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 179, 199; vol. 8, p
 
 ---
 
-## 2. The Cradle of the Madinan Dawn: The Pledges of al-ʿAqabah
+## 2. The Cradle of the Madīnan Dawn: The Pledges of al-ʿAqabah
 Before the valley became the eternal stage of the farewell pilgrimage, its furthest boundary toward Makkah—the defile of **al-ʿAqabah**—served as the secretive nocturnal birthplace of the Islamic polity (*Subul al-Hudā*, 3:179, 199):
 - **First Contacts (11th & 12th Years of Prophethood)**: At the seasonal trade fairs of Minā, the Prophet ﷺ met the six early seekers from Khazraj and later ratified **[[Bayʿat al-ʿAqabah al-Ūlā]]** with twelve Anṣārī leaders beneath the pass (*Subul al-Hudā*, 3:179).
 - **The Historic Second Pledge (13th Year of Prophethood)**: In the deep midnight of the final day of Tashrīq, seventy-three men and two women of the Aws and Khazraj slipped away from their caravans to **[[Bayʿat al-ʿAqabah al-Thāniyah]]**, pledging their lives and protection to the Messenger of Allāh ﷺ and unlocking the door to **[[al-Hijrah ilā al-Madīnah]]** (*Subul al-Hudā*, 3:199–201).

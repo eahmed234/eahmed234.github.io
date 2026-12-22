@@ -44,8 +44,8 @@ Shuraḥbīl was an early Companion of southern Arabian origin who achieved reno
 
 - **Early Conversion**: Shuraḥbīl embraced Islam in the earliest dawn of the prophetic mission in Makkah alongside his maternal brothers Jābir and Junādah (*al-Iṣābah*, 3:265–266).
 - **Migration to Abyssinia**: He undertook the perilous migration across the Red Sea to Abyssinia in the Second Hijrah, remaining there steadfast in his faith (*al-Iṣābah*, 3:266).
-- **Return with the Bride of the Prophet ﷺ**: When the Negus solemnized the marriage of [[Umm Ḥabībah (Ramlah bint Abī Sufyān)]] ﵂ to the Messenger of Allāh ﷺ, he dispatched Shuraḥbīl b. Ḥasanah to escort the noble Mother of the Believers safely to Medina (*Subul al-Hudā*, 11:197).
-- **Scribe of Divine Revelation**: Upon settling in Medina, Shuraḥbīl was appointed by the Prophet ﷺ among the official scribes who recorded the divine revelation (*Subul al-Hudā*, 1:58).
+- **Return with the Bride of the Prophet ﷺ**: When the Negus solemnized the marriage of [[Umm Ḥabībah (Ramlah bint Abī Sufyān)]] ﵂ to the Messenger of Allāh ﷺ, he dispatched Shuraḥbīl b. Ḥasanah to escort the noble Mother of the Believers safely to Madīnah (*Subul al-Hudā*, 11:197).
+- **Scribe of Divine Revelation**: Upon settling in Madīnah, Shuraḥbīl was appointed by the Prophet ﷺ among the official scribes who recorded the divine revelation (*Subul al-Hudā*, 1:58).
 
 ---
 

@@ -16,8 +16,8 @@ aliases:
   - Qays b. Saʿd al-Anṣārī
   - Qais ibn Sa'd
   - Abū al-Faḍl
-birth: c. 15 BH (Medina)
-death: c. 59–60 AH (Medina)
+birth: c. 15 BH (Madīnah)
+death: c. 59–60 AH (Madīnah)
 clan: Banū Sāʿidah
 tribe: al-Khazraj (al-Anṣār)
 father: "[[Saʿd b. ʿUbādah]] ﵁"
@@ -44,7 +44,7 @@ Qays belonged to the paramount chieftain house of the Anṣār, the **Banū Sā�
 ---
 
 ## 2. Prophetic Station: The Security Commander
-When the Prophet ﷺ migrated to Medina, Saʿd b. ʿUbādah presented his son Qays to the Messenger of Allāh ﷺ, saying: *«O Messenger of Allāh, this is your servant!»* (*al-Iṣābah*, 5:360).
+When the Prophet ﷺ migrated to Madīnah, Saʿd b. ʿUbādah presented his son Qays to the Messenger of Allāh ﷺ, saying: *«O Messenger of Allāh, this is your servant!»* (*al-Iṣābah*, 5:360).
 
 In *Ṣaḥīḥ al-Bukhārī*, **[[Anas b. Mālik]]** ﵁ testifies to his intimate position of trust:
 > «كَانَ قَيْسُ بْنُ سَعْدٍ مِنَ النَّبِيِّ ﷺ بِمَنْزِلَةِ صَاحِبِ الشُّرْطَةِ مِنَ الْأَمِيرِ»
@@ -80,7 +80,7 @@ He inherited the proverbial hospitality of his father. He would supplicate: *«O
 ## 5. Later Career & Passing
 - **Governor of Egypt**: Qays participated in the conquest of Egypt, planned a estate in al-Fusṭāṭ, and was later appointed Governor of Egypt by the Commander of the Faithful **[[ʿAlī b. Abī Ṭālib]]** ﵁, where he governed with exceptional wisdom (*al-Iṣābah*, 5:360–361).
 - **Loyalty to the Ahl al-Bayt**: He marched with ʿAlī to the Battle of Ṣiffīn, commanding the vanguard. Following ʿAlī's martyrdom, he commanded forty thousand warriors under **[[al-Ḥasan b. ʿAlī]]** ﵄, until al-Ḥasan concluded the peace pact to unify the Ummah (*al-Iṣābah*, 5:361).
-- **Passing**: Qays returned to Medina, where he spent his final years in devotion and generosity. He passed away in Medina toward the end of the caliphate of Muʿāwiyah (*al-Iṣābah*, 5:361).
+- **Passing**: Qays returned to Madīnah, where he spent his final years in devotion and generosity. He passed away in Madīnah toward the end of the caliphate of Muʿāwiyah (*al-Iṣābah*, 5:361).
 
 ---
 

@@ -26,7 +26,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 17)"
 # Ghazwat al-ʿUshayrah (غزوة العشيرة)
 *The expedition to intercept a caravan of Quraysh bound for Syria, which had already passed when the Prophet ﷺ reached al-ʿUshayrah*[^s4.17]
 
-Ghazwat al-ʿUshayrah, also called Dhāt al-ʿUshayrah, was an expedition in which the Messenger of Allāh ﷺ went out to intercept a caravan of [[Quraysh]] that had left [[Makkah al-Mukarramah|Makkah]] for Syria. He reached al-ʿUshayrah in Baṭn Yanbuʿ and found that the caravan had passed some days earlier. He stayed there for some time, made a truce with Banū Mudlij and their allies from Banū Ḍamrah, and returned to Madīnah having met no fighting.[^s4.17][^s4.14]
+Ghazwat al-ʿUshayrah, also called Dhāt al-ʿUshayrah, was an expedition in which the Messenger of Allāh ﷺ went out to intercept a caravan of [[Quraysh]] that had left [[Makkah al-Mukarramah|Makkah]] for Syria. He reached al-ʿUshayrah in Baṭn Yanbuʿ and found that the caravan had passed some days earlier. He stayed there for some time, made a truce with Banū Mudlij and their allies from Banū Ḍamrah, and returned to [[al-Madīnah al-Munawwarah|Madīnah]] having met no fighting.[^s4.17][^s4.14]
 
 ## The date
 

@@ -10,7 +10,7 @@ tags:
   - byzantine_frontier
   - 9-ah
   - unverified
-location_coords: "Northwestern Arabian frontier, approx. 700 km north of Medina on the pilgrimage and commercial route to Syria"
+location_coords: "Northwestern Arabian frontier, approx. 700 km north of Madīnah on the pilgrimage and commercial route to Syria"
 key_landmarks:
   - "ʿAyn Tabūk (The Spring of Tabūk, miraculously gushed with roaring water)"
   - "Masjid al-Tawbah (The station where the Prophet prayed for twenty nights)"

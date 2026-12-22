@@ -14,7 +14,7 @@ tags:
   - 6-ah
   - unverified
 lineage: "Daughter of King [[al-Aṣbagh b. ʿAmr al-Kalbī]]; noblewoman of [[Banū Kalb]]"
-role: "First Kalbite noblewoman in Medina; wife of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁"
+role: "First Kalbite noblewoman in Madīnah; wife of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁"
 clan: Banū Kalb (Quḍāʿah)
 father: "[[al-Aṣbagh b. ʿAmr al-Kalbī]]"
 spouse:
@@ -25,7 +25,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 6, pp. 94–95); *al-Iṣ�
 ---
 
 # Tumāḍir bint al-Aṣbagh (تماضر بنت الأصبغ) ﵂
-*The Noblewoman of Banū Kalb — Matriarch of the Jurists of Medina*
+*The Noblewoman of Banū Kalb — Matriarch of the Jurists of Madīnah*
 
 ## 1. Lineage & Royal Heritage
 - **Genealogy**: Tumāḍir bint [[al-Aṣbagh b. ʿAmr al-Kalbī]] b. Thaʿlabah b. Ḥiṣn b. Ḍamḍam b. ʿAdī b. Janāb al-Kalbiyyah (*al-Iṣābah*, 1:346; 8:56).
@@ -38,7 +38,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 6, pp. 94–95); *al-Iṣ�
 - Following King al-Aṣbagh's acceptance of Islam on the third day, ʿAbd al-Raḥmān contracted marriage with Tumāḍir and escorted her to **[[al-Madīnah al-Munawwarah]]**, making her the first Kalbite woman to enter the Prophetic capital (*Subul al-Hudā*, 6:95; *al-Iṣābah*, 8:56).
 
 ## 3. Offspring & Juridical Precedent in Inheritance
-- **Mother of Abū Salamah**: In Medina, Tumāḍir gave birth to **[[Abū Salamah b. ʿAbd al-Raḥmān]]**, who grew up to become one of the celebrated Seven Jurists of Medina (*Fuqahāʾ al-Madīnah al-Sabʿah*) (*Subul al-Hudā*, 6:95; *al-Iṣābah*, 8:56).
+- **Mother of Abū Salamah**: In Madīnah, Tumāḍir gave birth to **[[Abū Salamah b. ʿAbd al-Raḥmān]]**, who grew up to become one of the celebrated Seven Jurists of Madīnah (*Fuqahāʾ al-Madīnah al-Sabʿah*) (*Subul al-Hudā*, 6:95; *al-Iṣābah*, 8:56).
 - **Divorce during Illness & Landmark Ruling**: In his terminal illness (*marad al-mawt*), ʿAbd al-Raḥmān issued her the irrevocable third divorce (*al-ṭalāq al-thalāth*). Following his passing, Caliph **[[ʿUthmān b. ʿAffān]]** ﵁ issued a landmark legal judgment ruling that an irrevocably divorced wife inherits if the divorce was issued by the husband during mortal illness (*ṭalāq al-fārr*), awarding her a full one-fourth of the eighth of his estate (*al-Iṣābah*, 8:57).
 
 ## 4. References

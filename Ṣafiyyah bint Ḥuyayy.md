@@ -56,7 +56,7 @@ The Muslims wondered whether she was to be one of the Mothers of the Believers o
 
 According to Abū ʿUbaydah Maʿmar b. al-Muthannā, the marriage was in Shawwāl of the year 7, Khaybar having been conquered in Ramaḍān;[^s11.214] [[Ibn Isḥāq]] places the conquest in Ṣafar of that year.[^s5.152] According to one report, she said that she had not reached seventeen when she came to him as his wife.[^i8.212]
 
-Near Madīnah the she-camel al-ʿAḍbāʾ stumbled and threw them both. The Prophet ﷺ rose and screened her, while the women looking on cried, "May Allah cast off the Jewess!"[^musl1365] In another report of such a fall, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ rushed to him, and the Prophet ﷺ told him to see to the woman.[^bukh3085]
+Near [[al-Madīnah al-Munawwarah|Madīnah]] the she-camel al-ʿAḍbāʾ stumbled and threw them both. The Prophet ﷺ rose and screened her, while the women looking on cried, "May Allāh cast off the Jewess!"[^musl1365] In another report of such a fall, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ rushed to him, and the Prophet ﷺ told him to see to the woman.[^bukh3085]
 
 ## In the Prophet's ﷺ household
 

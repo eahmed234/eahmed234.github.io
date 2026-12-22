@@ -17,7 +17,7 @@ tags:
   - zuhrah
   - unverified
 birth: ~32 BH (594 CE, Makkah)
-death: 32 AH (653 CE, Medina, aged over 60; buried in al-Baqīʿ)
+death: 32 AH (653 CE, Madīnah, aged over 60; buried in al-Baqīʿ)
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 310–312; vol. 4, pp. 71–72, 92; vol. 10, p. 208; vol. 11, pp. 328, 330); [[al-Iṣābah]] (vol. 4, pp. 199–202, no. 4971; vol. 8, p. 154)"
 ---
 
@@ -36,7 +36,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 310–312; vol. 4, 
 - **Kunya**: Abū ʿAbd al-Raḥmān (*al-Iṣābah*, 4:199).
 - **Tribal Confederation (*Ḥilf*)**: He was a confederate (*ḥalīf*) of [[Banū Zuhrah]]. His father Masʿūd entered into an alliance with ʿAbd al-Ḥārith b. Zuhrah (the great-uncle of ʿAbd al-Raḥmān b. ʿAwf) in Makkah, attaching Ibn Masʿūd’s household closely to Banū Zuhrah (*al-Iṣābah*, 4:199).
 - **Mother**: **Umm ʿAbd** (Hind bint ʿAbd Wadd b. Suwāʾah al-Hudhaliyyah). She accepted Islam early, emigrated, and was a companion of the Prophet ﷺ; from her he received his enduring title of affection, **«ابْنُ أُمِّ عَبْدٍ»** (*Ibn Umm ʿAbd*) (*Subul al-Hudā*, 2:310; *al-Iṣābah*, 4:199).
-- **Brother**: **ʿUtbah b. Masʿūd** ﵁, who embraced Islam early, completed both migrations to Abyssinia and Medina, and was the father of the eminent Tābiʿī scholar ʿAbdullāh b. ʿUtbah (*al-Iṣābah*, 4:199).
+- **Brother**: **ʿUtbah b. Masʿūd** ﵁, who embraced Islam early, completed both migrations to Abyssinia and Madīnah, and was the father of the eminent Tābiʿī scholar ʿAbdullāh b. ʿUtbah (*al-Iṣābah*, 4:199).
 
 ### Marital Network and Sons
 - **Wife**: **Zaynab bint ʿAbdillāh al-Thaqafiyyah** (known as Zaynab imraʾat ʿAbdillāh), a skilled craftswoman who supported her husband and family with the proceeds of her handiwork (*al-Iṣābah*, 4:199; 8:154). She asked the Prophet ﷺ whether spending upon her indigent husband and orphans counted as charity, to which the Prophet ﷺ replied:
@@ -81,7 +81,7 @@ When he returned to the Companions with his face bloodied and swollen, they wept
 
 ## 4. Custodian of Prophetic Intimacy (*Ṣāḥib al-Naʿlayn*)
 
-Upon migrating to Medina, Ibn Masʿūd was granted an intimacy with the person of the Prophet ﷺ unmatched by any other Companion (*al-Iṣābah*, 4:200).
+Upon migrating to Madīnah, Ibn Masʿūd was granted an intimacy with the person of the Prophet ﷺ unmatched by any other Companion (*al-Iṣābah*, 4:200).
 
 - **Special Privileges**: He was officially known among the Companions as **«صَاحِبُ النَّعْلَيْنِ وَالسِّوَاكِ وَالْوِسَادَةِ»** (*The Custodian of the Sandals, the Tooth-Stick, and the Cushion*) (*Subul al-Hudā*, 11:330; *al-Iṣābah*, 4:200).
 - When the Prophet ﷺ sat, Ibn Masʿūd slipped off his sandals and carried them beneath his arms; when the Prophet ﷺ rose, Ibn Masʿūd put them onto his blessed feet.
@@ -141,11 +141,11 @@ During the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, ʿUmar dispatched
 Through his legal circles in Kūfah, Ibn Masʿūd educated generation upon generation of jurists (including ʿAlqamah, al-Aswad, Masrūq, and Shurayḥ), thereby laying the foundational bedrock for the entire Iraqi-Kūfan legal methodology.
 
 ### Final Days and Burial in al-Baqīʿ
-In his later years during the Caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁, Ibn Masʿūd returned to Medina (*al-Iṣābah*, 4:201). When political dissent began to murmur and people offered to rally around him against the authorities, he firmly rejected civil strife:
+In his later years during the Caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁, Ibn Masʿūd returned to Madīnah (*al-Iṣābah*, 4:201). When political dissent began to murmur and people offered to rally around him against the authorities, he firmly rejected civil strife:
 > «إِنَّ لَهُ عَلَيَّ حَقَّ الطَّاعَةِ، وَلَا أُحِبُّ أَنْ أَكُونَ أَوَّلَ مَنْ فَتَحَ بَابَ الْفِتَنِ!»
 > *"Verily, he holds over me the right of obedience, and I would never wish to be the first to open the gate of tribulations!"* (*al-Iṣābah*, 4:201).
 
-He passed away in Medina in the year thirty-two AH at over sixty years of age (*al-Iṣābah*, 4:201; *Subul al-Hudā*, 11:330). As night fell, he was carried to **[[Jannat al-Baqīʿ]]**, where Caliph ʿUthmān b. ʿAffān ﵁—or according to other reports, ʿAmmār b. Yāsir—led his funeral prayer and laid him to rest (*Subul al-Hudā*, 11:330).
+He passed away in Madīnah in the year thirty-two AH at over sixty years of age (*al-Iṣābah*, 4:201; *Subul al-Hudā*, 11:330). As night fell, he was carried to **[[Jannat al-Baqīʿ]]**, where Caliph ʿUthmān b. ʿAffān ﵁—or according to other reports, ʿAmmār b. Yāsir—led his funeral prayer and laid him to rest (*Subul al-Hudā*, 11:330).
 
 ---
 

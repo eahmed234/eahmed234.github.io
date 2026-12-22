@@ -19,7 +19,7 @@ tribe: Aslam
 father: ʿAmr (Sinān) b. ʿAbdillāh (al-Akwaʿ)
 brother: "[[ʿĀmir b. al-Akwaʿ]]"
 death: 74 AH (693 CE)
-death_place: Medina (Jannat al-Baqīʿ)
+death_place: Madīnah (Jannat al-Baqīʿ)
 primary_source: "*al-Iṣābah*, 3:127–128 (no. 3401); *Subul al-Hudā*, 5:48–50; 5:95–105"
 ---
 
@@ -49,18 +49,18 @@ Salamah b. al-Akwaʿ set out alone on foot, overtaking the raiding party through
 > خُذْهَا وَأَنَا ابْنُ الأَكْوَعِ ... وَاليَوْمُ يَوْمُ الرُّضَّعِ!
 > *"Take this! For I am Ibn al-Akwaʿ! And today is the day the base shall perish!"* (*al-Iṣābah*, 3:127; *Subul al-Hudā*, 5:96).
 
-He held off the entire host of raiders on foot until the Madinan cavalry arrived, reclaiming every stolen camel and mount. When the battle concluded, the Messenger of Allāh ﷺ declared before the army:
+He held off the entire host of raiders on foot until the Madīnan cavalry arrived, reclaiming every stolen camel and mount. When the battle concluded, the Messenger of Allāh ﷺ declared before the army:
 > «خَيْرُ فُرْسَانِنَا اليَوْمَ أَبُو قَتَادَةَ، وَخَيْرُ رَجَّالَتِنَا سَلَمَةُ»
 > *"The best of our cavalrymen today is [[Abū Qatādah]], and the best of our infantrymen is Salamah!"* (*Subul al-Hudā*, 5:99).
-The Prophet awarded Salamah two shares of the spoils—a horseman's share and a foot-soldier's share—and seated him behind himself on his own camel *al-ʿAḍbāʾ* upon the triumphal return to Medina (*Subul al-Hudā*, 5:100).
+The Prophet awarded Salamah two shares of the spoils—a horseman's share and a foot-soldier's share—and seated him behind himself on his own camel *al-ʿAḍbāʾ* upon the triumphal return to Madīnah (*Subul al-Hudā*, 5:100).
 
 ### Subsequent Campaigns
 Salamah participated in seven major campaigns directly in the presence of the Prophet ﷺ (including **[[Ghazwat Khaybar]]**, **[[Fatḥ Makkah]]**, and **[[Ghazwat Ḥunayn]]**), and nine expeditions under designated field commanders (*al-Iṣābah*, 2:497; 3:128). At Khaybar, his brother ʿĀmir b. al-Akwaʿ fell as a martyr when his sword rebounded during a duel, and the Prophet ﷺ explicitly affirmed ʿĀmir's martyrdom and double reward (*al-Iṣābah*, 3:127).
 
 ## 3. Later Years & Passing
-Following the assassination of Caliph [[ʿUthmān b. ʿAffān]] ﵁, Salamah abhorred political discord and civil bloodshed. He retired from urban Medina and took up residence in the desert outpost of **al-Rabadhah**, where he lived as an ascetic, married, and raised his family (*al-Iṣābah*, 3:128). 
+Following the assassination of Caliph [[ʿUthmān b. ʿAffān]] ﵁, Salamah abhorred political discord and civil bloodshed. He retired from urban Madīnah and took up residence in the desert outpost of **al-Rabadhah**, where he lived as an ascetic, married, and raised his family (*al-Iṣābah*, 3:128). 
 
-In his advanced age in **74 AH** (693 CE), he felt a longing to return to the city of the Prophet ﷺ. He arrived in Medina and passed away just two nights later at the age of eighty (*al-Iṣābah*, 3:128). He was buried in **[[Jannat al-Baqīʿ]]**.
+In his advanced age in **74 AH** (693 CE), he felt a longing to return to the city of the Prophet ﷺ. He arrived in Madīnah and passed away just two nights later at the age of eighty (*al-Iṣābah*, 3:128). He was buried in **[[Jannat al-Baqīʿ]]**.
 
 ## 4. References
 1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 3, pp. 127–128 (biography no. 3401).

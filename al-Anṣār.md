@@ -53,5 +53,5 @@ Chieftains and heroes in this vault: [[Saʿd b. Muʿādh]] ﵁ · [[Saʿd b. ʿU
 [[ʿAbdullāh b. Jubayr]] ﵁ · [[Abū Lubābah b. ʿAbd al-Mundhir]] ﵁
 
 ## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 275–365 (the reception in Medina and the muʾākhāh).
+1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 275–365 (the reception in Madīnah and the muʾākhāh).
 2. *[[Subul al-Hudā war-Rashād]]*, vol. 3, p. 183 (love of the Anṣār as a test of faith).

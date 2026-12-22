@@ -40,9 +40,9 @@ Sawdah was married to al-Sakrān b. ʿAmr, the brother of [[Suhayl b. ʿAmr]].[^
 
 ## Marriage to the Prophet ﷺ
 
-[[Khawlah bint Ḥakīm]] asked the Prophet ﷺ, "Shall I not seek a marriage for you?" He agreed, remarking that women were gentler at such a matter. She then sought both Sawdah and ʿĀʾishah in marriage for him. He consummated the marriage with Sawdah in Makkah. ʿĀʾishah was then six years old, and he consummated the marriage with her later, after he came to [[al-Madīnah al-Munawwarah|Madinah]].[^i8.196]
+[[Khawlah bint Ḥakīm]] asked the Prophet ﷺ, "Shall I not seek a marriage for you?" He agreed, remarking that women were gentler at such a matter. She then sought both Sawdah and ʿĀʾishah in marriage for him. He consummated the marriage with Sawdah in Makkah. ʿĀʾishah was then six years old, and he consummated the marriage with her later, after he came to [[al-Madīnah al-Munawwarah|Madīnah]].[^i8.196]
 
-## Life in Madinah
+## Life in Madīnah
 
 There are two accounts of her dwelling. In one, the Prophet ﷺ built dwellings for his two wives Sawdah and ʿĀʾishah in the same manner as the mosque, ʿĀʾishah being already his wife although the consummation came later. [[al-Dhahabī]], however, held that when the mosque was built he wanted only one house, for Sawdah, and needed no other until he built one for ʿĀʾishah in Shawwāl of 2 AH.[^s3.348]
 
@@ -52,7 +52,7 @@ After the verse of the veil (*ḥijāb*) had been revealed, Sawdah went out at n
 
 Sawdah feared that the Prophet ﷺ would divorce her, and said to him, "Do not divorce me; keep me, and give my day to ʿĀʾishah." He did so, and the verse was revealed which says that there is no blame on a couple who make terms of peace between themselves, and that peace is better ([[Sūrat al-Nisāʾ]] 128).[^i8.196]
 
-According to other reports, he had sent her word of her divorce, or had told her to begin her waiting period. She sat waiting for him on his way and adjured him to take her back, giving her day and her night to ʿĀʾishah, and he did so.[^i8.196] It is also reported that she told him, "I have no eagerness for husbands, but I would love Allah to raise me on the Day of Resurrection as your wife."[^i8.196]
+According to other reports, he had sent her word of her divorce, or had told her to begin her waiting period. She sat waiting for him on his way and adjured him to take her back, giving her day and her night to ʿĀʾishah, and he did so.[^i8.196] It is also reported that she told him, "I have no eagerness for husbands, but I would love Allāh to raise me on the Day of Resurrection as your wife."[^i8.196]
 
 ## Character and reports about her
 

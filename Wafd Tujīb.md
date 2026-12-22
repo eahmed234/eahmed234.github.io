@@ -13,7 +13,7 @@ date_gregorian: "630/631 CE"
 delegation_members: "13 men of Tujīb (from al-Sukūn / Kindah) and their youngest youth"
 leader: "Chieftains of Banū Abdhā"
 tribute_booty: "Surplus zakāt of their wealth after distributing to their own poor"
-location: "Medina (The Prophetic Mosque)"
+location: "Madīnah (The Prophetic Mosque)"
 primary_source: "*Subul al-Hudā*, 6:285–286"
 ---
 
@@ -22,7 +22,7 @@ primary_source: "*Subul al-Hudā*, 6:285–286"
 
 ## 1. Arrival & The Presentation of Surplus Zakāt
 
-In 9 AH, during the Year of Delegations (**[[ʿĀm al-Wufūd]]**), a delegation of **thirteen men** from **Tujīb**—an esteemed branch of al-Sukūn belonging to the great confederation of Kindah in Hadramawt and Yemen—arrived in Medina (*Subul al-Hudā*, 6:285). 
+In 9 AH, during the Year of Delegations (**[[ʿĀm al-Wufūd]]**), a delegation of **thirteen men** from **Tujīb**—an esteemed branch of al-Sukūn belonging to the great confederation of Kindah in Hadramawt and Yemen—arrived in Madīnah (*Subul al-Hudā*, 6:285). 
 
 Unlike delegations seeking material stipends or political alliances, the men of Tujīb brought with them the obligatory zakāt on their wealth (*ṣadaqāti amwālihim*) (*Subul al-Hudā*, 6:285). When they presented the wealth, the Prophet ﷺ rejoiced at their sincerity, welcomed them honorably, and instructed:
 > «ردّوها فاقسموها على فقرائكم»
@@ -42,7 +42,7 @@ The Prophet ﷺ replied:
 
 ## 2. Diligence in Sacred Knowledge & Prophetic Hospitality
 
-The delegates remained in Medina for several days, devoting every waking hour to questioning the Prophet ﷺ regarding the Qurʾān, the obligatory rulings, and the Sunnah (*wa-jaʿalū yasʾalūnahu ʿan al-Qurʾāni wal-sunan*) (*Subul al-Hudā*, 6:285). Seeing their genuine thirst for knowledge, the Prophet's ﷺ love for them deepened, and he commanded **[[Bilāl b. Rabāḥ]]** ﵁ to lodge them with the finest hospitality (*Subul al-Hudā*, 6:285).
+The delegates remained in Madīnah for several days, devoting every waking hour to questioning the Prophet ﷺ regarding the Qurʾān, the obligatory rulings, and the Sunnah (*wa-jaʿalū yasʾalūnahu ʿan al-Qurʾāni wal-sunan*) (*Subul al-Hudā*, 6:285). Seeing their genuine thirst for knowledge, the Prophet's ﷺ love for them deepened, and he commanded **[[Bilāl b. Rabāḥ]]** ﵁ to lodge them with the finest hospitality (*Subul al-Hudā*, 6:285).
 
 When they prepared to return after a short stay, someone asked why they were departing so quickly. They answered: *"We hasten back to our people behind us, that we may share with them the blessing of seeing the Messenger of Allāh ﷺ and conveying what he taught us!"* (*Subul al-Hudā*, 6:285). 
 

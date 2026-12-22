@@ -29,7 +29,7 @@ He is **Thābit b. Qays b. Shammās b. Zuhayr b. Mālik b. Imriʾ al-Qays b. Mā
 
 - He belonged to the noble lineage of **[[al-Khazraj]]** in Yathrib and was endowed with an exceptionally resonant, powerful, and majestic speaking voice, celebrated as the supreme orator of the Anṣār (*Khaṭīb al-Anṣār*) (*al-Iṣābah*, 1:511).
 
-### The Historic Welcome in Medina (1 AH)
+### The Historic Welcome in Madīnah (1 AH)
 Upon the arrival of the Messenger of Allāh ﷺ during **[[al-Hijrah ilā al-Madīnah]]**, Thābit b. Qays stepped forward to deliver the official address on behalf of the Anṣār, declaring:
 > *“We pledge to protect you against that from which we protect our own lives and children! What then shall be our reward?”*
 The Messenger of Allāh ﷺ smiled and replied with a single word:
@@ -69,9 +69,9 @@ They stood like unyielding pillars until Thābit was struck down as a martyr, fu
 
 ### The Miraculous Testament Executed by Abū Bakr
 Following the battle, a Muslim soldier had a dream in which Thābit b. Qays appeared to him, saying:
-> *“Know that after I was slain, a Muslim took my armor and hid it under a pot near the edge of the camp, placing a horse saddle upon it. Go to Khālid and tell him to retrieve my armor. And when you reach Medina, tell the Caliph of the Messenger of Allāh, Abū Bakr: 'I owe such-and-such debts, so pay them from its value, and emancipate my slave so-and-so!' Beware that you do not dismiss this as a mere dream!”* (*al-Iṣābah*, 1:511–512).
+> *“Know that after I was slain, a Muslim took my armor and hid it under a pot near the edge of the camp, placing a horse saddle upon it. Go to Khālid and tell him to retrieve my armor. And when you reach Madīnah, tell the Caliph of the Messenger of Allāh, Abū Bakr: 'I owe such-and-such debts, so pay them from its value, and emancipate my slave so-and-so!' Beware that you do not dismiss this as a mere dream!”* (*al-Iṣābah*, 1:511–512).
 
-The soldier reported the dream to Khālid b. al-Walīd, who went directly to the spot and found the valuable armor precisely as described. Upon reaching Medina, he narrated the vision to Caliph Abū Bakr al-Ṣiddīq ﵁, who fully executed the debts and emancipated the slave (*al-Iṣābah*, 1:512). Scholars of the Sunnah noted that no person in human history had their post-mortem testament legally executed through a dream except Thābit b. Qays ﵁.
+The soldier reported the dream to Khālid b. al-Walīd, who went directly to the spot and found the valuable armor precisely as described. Upon reaching Madīnah, he narrated the vision to Caliph Abū Bakr al-Ṣiddīq ﵁, who fully executed the debts and emancipated the slave (*al-Iṣābah*, 1:512). Scholars of the Sunnah noted that no person in human history had their post-mortem testament legally executed through a dream except Thābit b. Qays ﵁.
 
 ---
 

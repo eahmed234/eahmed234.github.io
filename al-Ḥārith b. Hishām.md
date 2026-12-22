@@ -55,7 +55,7 @@ In the Jāhiliyyah, al-Ḥārith b. Hishām was regarded as one of the most dist
 
 ---
 
-## 3. The Conquest of Mecca & Embracing Islam (8 AH)
+## 3. The Conquest of Makkah & Embracing Islam (8 AH)
 On the Day of the Supreme Conquest (**[[Fatḥ Makkah]]**, 8 AH), al-Ḥārith b. Hishām and ʿAbdullāh b. Abī Rabīʿah sought sanctuary in the residence of **[[Umm Hānī bint Abī Ṭālib]]** ﵂ (*Subul al-Hudā*, 5:249).
 - **The Protection of Umm Hānī**: When her brother ʿAlī b. Abī Ṭālib ﵁ sought to execute them, Umm Hānī locked her door and came to the Prophet ﷺ while he was bathing. The Messenger of Allāh ﷺ ratified her protection, announcing:
   > «قَدْ أَجَرْنَا مَنْ أَجَرْتِ يَا أُمَّ هَانِئٍ»
@@ -81,7 +81,7 @@ The Prophet ﷺ answered him regarding the ringing of the bell (*ṣalṣalat al
 
 ## 5. Migration to Syria & Martyrdom
 During the caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, al-Ḥārith b. Hishām resolved to dedicate the remainder of his life and wealth entirely to the path of Allāh.
-- **Farewell to Mecca**: He gathered his family and departed Mecca for the Syrian front (*al-Shām*). The inhabitants of Mecca accompanied him weeping at the departure of their noble chieftain. Al-Ḥārith turned to them and addressed them:
+- **Farewell to Makkah**: He gathered his family and departed Makkah for the Syrian front (*al-Shām*). The inhabitants of Makkah accompanied him weeping at the departure of their noble chieftain. Al-Ḥārith turned to them and addressed them:
   > «لَوْ اسْتَبْدَلْتُ بِكُمْ دَارًا بِدَارٍ مَا أَرَدْتُ بِكُمْ بَدَلًا، وَلَكِنَّهَا النُّقْلَةُ إِلَى اللَّهِ!»
   > *"Had I sought to trade your homeland for another homeland, I would never have accepted a replacement for you; but rather, this is the migration unto Allāh!"* (*al-Iṣābah*, 1:698).
 - **Jihād & Martyrdom**: He remained an active mujāhid in Bilād al-Shām until Allāh sealed his life with the highest honor (*al-Iṣābah*, 1:698):

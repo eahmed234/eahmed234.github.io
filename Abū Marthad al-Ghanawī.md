@@ -39,7 +39,7 @@ His clan, **Banū Ghaniyy**, belonged to the great northern confederation of Qay
 
 Abū Marthad embraced Islam in its earliest Makkan dawn alongside his son Marthad (*al-Iṣābah*, 7:305). 
 
-Enduring persecution alongside Banū Hāshim, he participated in the Migration to Medina (**[[al-Hijrah ilā al-Madīnah]]**), residing in Medina as a distinguished Muhājir veteran (*al-Iṣābah*, 7:305).
+Enduring persecution alongside Banū Hāshim, he participated in the Migration to Madīnah (**[[al-Hijrah ilā al-Madīnah]]**), residing in Madīnah as a distinguished Muhājir veteran (*al-Iṣābah*, 7:305).
 
 ---
 
@@ -65,7 +65,7 @@ Abū Marthad narrated directly from the Messenger of Allāh ﷺ. In *Ṣaḥī�
 
 ## 5. Death & Legacy
 
-Following the passing of the Prophet ﷺ, Abū Marthad al-Ghanawī ﵁ remained steadfast in Medina during the caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*al-Iṣābah*, 7:305). 
+Following the passing of the Prophet ﷺ, Abū Marthad al-Ghanawī ﵁ remained steadfast in Madīnah during the caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*al-Iṣābah*, 7:305). 
 
 He passed to the mercy of Allāh in the year twelve AH , at the age of sixty-six (*al-Iṣābah*, 7:305).
 

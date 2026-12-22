@@ -40,7 +40,7 @@ primary_source: "*Subul al-Hudā*, 6:167–175; *al-Iṣābah*, 4:540–542"
 
 ## 1. Strategic Context & Prophetic Appointment
 
-In Jumādā al-Ākhirah of the year eight AH (only months following the Battle of **[[Ghazwat Muʾtah]]** and shortly after ʿAmr b. al-ʿĀṣ accepted Islam), intelligence reached the Messenger of Allāh ﷺ in Medina that a massive confederacy from the tribes of **Quḍāʿah** (specifically **Balī**, **ʿUdhrah**, and **Balqayn**) were massing near the northern frontiers with intent to raid the outskirts of Medina (*Subul al-Hudā*, 6:167).
+In Jumādā al-Ākhirah of the year eight AH (only months following the Battle of **[[Ghazwat Muʾtah]]** and shortly after ʿAmr b. al-ʿĀṣ accepted Islam), intelligence reached the Messenger of Allāh ﷺ in Madīnah that a massive confederacy from the tribes of **Quḍāʿah** (specifically **Balī**, **ʿUdhrah**, and **Balqayn**) were massing near the northern frontiers with intent to raid the outskirts of Madīnah (*Subul al-Hudā*, 6:167).
 
 The Prophet ﷺ summoned **[[ʿAmr b. al-ʿĀṣ]]** ﵁, tied a white military banner for him, and gave him a black flag, placing him in supreme command over **three hundred** of the foremost Muhājirūn and Anṣār, accompanied by thirty horses (*Subul al-Hudā*, 6:167).
 
@@ -88,9 +88,9 @@ During the campaign, ʿAmr experienced a nocturnal emission (*iḥtilām*) on a 
 
 ---
 
-## 4. The Prophetic Review in Medina
+## 4. The Prophetic Review in Madīnah
 
-When the expedition returned victoriously to Medina having pacified the entire northern borderlands without casualties, certain companions approached the Messenger of Allāh ﷺ to report ʿAmr's decisions (*Subul al-Hudā*, 6:168–169).
+When the expedition returned victoriously to Madīnah having pacified the entire northern borderlands without casualties, certain companions approached the Messenger of Allāh ﷺ to report ʿAmr's decisions (*Subul al-Hudā*, 6:168–169).
 
 The Prophet ﷺ summoned ʿAmr and questioned him on each point (*Subul al-Hudā*, 6:168–169):
 1. **Concerning the fires**: ʿAmr explained: *"O Messenger of Allāh, I disliked that they kindle fires lest the enemy discern their small numbers."* The Prophet ﷺ was pleased by his tactical acumen (*Subul al-Hudā*, 6:168).

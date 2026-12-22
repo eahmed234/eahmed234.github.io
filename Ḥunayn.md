@@ -42,4 +42,4 @@ primary_source: "*Subul al-Hudā*, 5:310, 351, 6:302"
   > *"I am the Prophet, there is no falsehood! I am the son of ʿAbd al-Muṭṭalib!"* (*Subul al-Hudā*, 5:324).
 - **Scriptural Node**: The battle in this valley is explicitly immortalized in the Qurʾān:
   > ﴿لَقَدْ نَصَرَكُمُ اللَّهُ فِي مَواطِنَ كَثِيرَةٍ وَيَوْمَ حُنَيْنٍ إِذْ أَعْجَبَتْكُمْ كَثْرَتُكُمْ فَلَمْ تُغْنِ عَنْكُمْ شَيْئًا﴾
-  > *"Allah has already given you victory in many regions and on the day of Ḥunayn, when your great numbers pleased you, but they did not avail you at all..."* (Sūrat al-Tawbah: 25; *Subul al-Hudā*, 5:351).
+  > *"Allāh has already given you victory in many regions and on the day of Ḥunayn, when your great numbers pleased you, but they did not avail you at all..."* (Sūrat al-Tawbah: 25; *Subul al-Hudā*, 5:351).

@@ -12,7 +12,7 @@ tags:
   - topography
   - 3-ah
   - unverified
-location_coords: "Directly south of Jabal Uḥud, Medina"
+location_coords: "Directly south of Jabal Uḥud, Madīnah"
 primary_event: "[[Ghazwat Uḥud]] (7 Shawwāl 3 AH)"
 command: "[[ʿAbdullāh b. Jubayr]] ﵁ and 50 archers"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 183, 191, 195, 205)"

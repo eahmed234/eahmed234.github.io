@@ -37,7 +37,7 @@ It consisted of a massive white carved cubic granite rock (*ḥajar wa-madar*), 
 ---
 
 ## 2. Diplomatic Negotation with Wafd Thaqīf (9 AH)
-In Ramaḍān 9 AH, when the delegation of Thaqīf (**[[Wafd Thaqīf]]**) arrived in Medina to negotiate their submission and entry into Islam, their leaders (including ʿAbd Yālīl b. ʿAmr) pleaded with the Messenger of Allāh ﷺ regarding al-Lāt:
+In Ramaḍān 9 AH, when the delegation of Thaqīf (**[[Wafd Thaqīf]]**) arrived in Madīnah to negotiate their submission and entry into Islam, their leaders (including ʿAbd Yālīl b. ʿAmr) pleaded with the Messenger of Allāh ﷺ regarding al-Lāt:
 > *"What shall we do with al-Rabbah?"* 
 The Prophet ﷺ replied:
 > «اهْدِمُوهَا»
@@ -73,7 +73,7 @@ Al-Mughīrah sprang immediately to his feet, mocking their superstition:
 Al-Mughīrah and his detachment smashed the gates, climbed the walls, and dismantled the idol stone by stone until it was leveled with the ground (*sawwūhā bil-arḍ*) (*Subul al-Hudā*, 6:227). 
 When the idol keeper warned that the foundation would cause the earth to swallow them, al-Mughīrah personally excavated the very foundations (*Subul al-Hudā*, 6:227).
 
-They retrieved the extensive treasures, jewelry, gold, silver, and ornamental robes from the vault, loading them upon camels and delivering them directly to the Messenger of Allāh ﷺ in Medina (*Subul al-Hudā*, 6:227). The Prophet ﷺ praised Allāh for the triumph of Islam, and utilized the recovered wealth to settle outstanding debts, including the debts of ʿUrwah b. Masʿūd al-Thaqafī (*Subul al-Hudā*, 6:227).
+They retrieved the extensive treasures, jewelry, gold, silver, and ornamental robes from the vault, loading them upon camels and delivering them directly to the Messenger of Allāh ﷺ in Madīnah (*Subul al-Hudā*, 6:227). The Prophet ﷺ praised Allāh for the triumph of Islam, and utilized the recovered wealth to settle outstanding debts, including the debts of ʿUrwah b. Masʿūd al-Thaqafī (*Subul al-Hudā*, 6:227).
 
 ---
 

@@ -16,7 +16,7 @@ tags:
 date_hijri: "7 AH / 9 AH"
 leader: "[[Abū Mūsā al-Ashʿarī]] ﵁"
 delegation_members: "52 to 53 men of the Ashʿarīs from Yemen aboard the Ship"
-location: "Khaybar / Medina"
+location: "Khaybar / Madīnah"
 primary_source: "*Subul al-Hudā*, 5:135; 6:273–274"
 ---
 
@@ -27,7 +27,7 @@ primary_source: "*Subul al-Hudā*, 5:135; 6:273–274"
 
 When news of the mission of the Prophet ﷺ reached Yemen, **[[Abū Mūsā al-Ashʿarī]]** ﵁ and his two elder brothers, **Abū Ruhm** and **Abū Burdah**, embarked from the Yemeni coastal district of Zabīd aboard a sailing vessel (*safīnah*) alongside **52 or 53 men** of their tribe, seeking to migrate to the Prophet ﷺ (*Subul al-Hudā*, 5:135; 6:273).
 
-While at sea, violent tempests battered the vessel until the passengers stood on the very brink of drowning (*ashrafū fī al-baḥri ʿalā al-gharaq*) (*Subul al-Hudā*, 6:273). Far away in Medina, the Prophet ﷺ was granted divine unveiling of their plight; sitting amidst his Companions, he suddenly raised his hands and supplicated:
+While at sea, violent tempests battered the vessel until the passengers stood on the very brink of drowning (*ashrafū fī al-baḥri ʿalā al-gharaq*) (*Subul al-Hudā*, 6:273). Far away in Madīnah, the Prophet ﷺ was granted divine unveiling of their plight; sitting amidst his Companions, he suddenly raised his hands and supplicated:
 > «اللهم انج أصحاب السفينة»
 > *"O Allāh, deliver the people of the ship!"* (*Subul al-Hudā*, 6:273).
 
@@ -49,7 +49,7 @@ The Prophet ﷺ embraced them warmly and, with the unanimous consent of the Badr
 
 ## 3. Prophetic Commendations of Yemen & The Ashʿarīs
 
-Upon their formal oath of allegiance in Medina, the Messenger of Allāh ﷺ delivered a succession of celebrated tributes immortalizing the virtue of the People of Yemen and the Ashʿarīs:
+Upon their formal oath of allegiance in Madīnah, the Messenger of Allāh ﷺ delivered a succession of celebrated tributes immortalizing the virtue of the People of Yemen and the Ashʿarīs:
 
 1. **The Gentle Hearts of Yemen**:
 > «أَتَاكُمْ أَهْلُ الْيَمَنِ، هُمْ أَرَقُّ أَفْئِدَةً وَأَلْيَنُ قُلُوبًا؛ الإِيمَانُ يَمَانٍ، وَالْحِكْمَةُ يَمَانِيَةٌ!»

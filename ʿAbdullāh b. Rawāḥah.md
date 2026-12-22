@@ -31,7 +31,7 @@ He was among the literate minority of Yathrib and served as an occasional scribe
 
 ## 2. Key Sīrah Milestones
 - **The Pledge of al-ʿAqabah**: Attended the Second Pledge of al-ʿAqabah (**[[Bayʿat al-ʿAqabah al-Thāniyah]]**) and was appointed one of the twelve *nuqabāʾ* representing the Anṣār (*al-Iṣābah*, 4:72; *Subul al-Hudā*, 3:215).
-- **Ghazwat Badr and the Good Tidings (2 AH)**: Fought at **[[Ghazwat Badr al-Kubrā]]**. Following the victory, the Prophet ﷺ dispatched him alongside **[[Zayd b. Ḥārithah]]** ﵁ to carry the victory announcement to Medina, with Ibn Rawāḥah announcing the victory to the upper suburbs of Medina (*Subul al-Hudā*, 4:57; *al-Iṣābah*, 4:73).
+- **Ghazwat Badr and the Good Tidings (2 AH)**: Fought at **[[Ghazwat Badr al-Kubrā]]**. Following the victory, the Prophet ﷺ dispatched him alongside **[[Zayd b. Ḥārithah]]** ﵁ to carry the victory announcement to Madīnah, with Ibn Rawāḥah announcing the victory to the upper suburbs of Madīnah (*Subul al-Hudā*, 4:57; *al-Iṣābah*, 4:73).
 - **The Poet of the Messenger ﷺ**: Along with Ḥassān b. Thābit and **[[Kaʿb b. Mālik]]** ﵁, Ibn Rawāḥah wielded his poetic eloquence to champion Islam and rebut the satire of Quraysh (*Subul al-Hudā*, 4:300). The Prophet ﷺ said of him: «نِعْمَ الرَّجُلُ عَبْدُ اللَّهِ بْنُ رَوَاحَةَ» (*"What an excellent man is ʿAbdullāh b. Rawāḥah!"*) (*al-Iṣābah*, 4:73). He was renowned for urging his companions: *"Come, let us renew faith in our Lord for an hour"* (*al-Iṣābah*, 4:73).
 - **Military Commands & Khaybar (7 AH)**: Commanded a thirty-man expedition against Usayr (or Yusayr) b. Rizām at Khaybar, neutralizing his threat (*Subul al-Hudā*, 6:111; *al-Iṣābah*, 4:73). Following the conquest of Khaybar, the Prophet ﷺ dispatched him annually to assess and estimate (*kharṣ*) the date harvests of the Jewish sharecroppers (*al-Iṣābah*, 4:73).
 
@@ -42,7 +42,7 @@ In Jumādā al-Ūlā 8 AH, the Prophet ﷺ dispatched the three-thousand-strong 
 
 When the Muslim army faced overwhelming Byzantine numbers and hesitated, Ibn Rawāḥah rallied the army with his fiery address: *"By Allāh, that which you dislike is the very thing you departed seeking—martyrdom! We do not fight by numbers, strength, or multitude; we fight only with this religion with which Allāh has honored us!"* (*Subul al-Hudā*, 6:149).
 
-After both **[[Zayd b. Ḥārithah]]** ﵁ and **[[Jaʿfar b. Abī Ṭālib]]** ﵁ fell holding the standard, Ibn Rawāḥah took the banner, recited his famous verses spurring his soul forward, charged deep into the enemy ranks, and was martyred (*Subul al-Hudā*, 6:154; *al-Iṣābah*, 4:72). In Medina, the Prophet ﷺ tearfully announced the deaths of the three commanders to the companions before news arrived from the front (*Subul al-Hudā*, 6:154).
+After both **[[Zayd b. Ḥārithah]]** ﵁ and **[[Jaʿfar b. Abī Ṭālib]]** ﵁ fell holding the standard, Ibn Rawāḥah took the banner, recited his famous verses spurring his soul forward, charged deep into the enemy ranks, and was martyred (*Subul al-Hudā*, 6:154; *al-Iṣābah*, 4:72). In Madīnah, the Prophet ﷺ tearfully announced the deaths of the three commanders to the companions before news arrived from the front (*Subul al-Hudā*, 6:154).
 
 ## 4. References
 1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 57, 300; vol. 6, pp. 111–120, 146–154.

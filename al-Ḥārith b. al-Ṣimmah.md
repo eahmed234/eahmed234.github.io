@@ -36,7 +36,7 @@ primary_source: "*al-Iṣābah* (vol. 1, p. 673, entry 1431); [[Subul al-Hudā w
 
 ## 2. Ghazwat Badr al-Kubrā (2 AH)
 - al-Ḥārith marched out with the Prophet ﷺ toward Badr.
-- At **al-Rawḥāʾ**, he suffered a fracture (*kusira bi-al-Rawḥāʾ*) and could not proceed. The Messenger of Allāh ﷺ ordered him to remain behind in Medina, yet assigned him a full warrior's share of the spoils and spiritual reward, placing him in the official register of the veterans of **[[Ghazwat Badr al-Kubrā]]** (*al-Iṣābah*, 1:673).
+- At **al-Rawḥāʾ**, he suffered a fracture (*kusira bi-al-Rawḥāʾ*) and could not proceed. The Messenger of Allāh ﷺ ordered him to remain behind in Madīnah, yet assigned him a full warrior's share of the spoils and spiritual reward, placing him in the official register of the veterans of **[[Ghazwat Badr al-Kubrā]]** (*al-Iṣābah*, 1:673).
 - During the march, he composed the famous lines:
   > *«Yā Rabbi inna al-Ḥāritha bna al-Ṣimmah / Aqbala fī mahāmihin muhimmah / Yasūqu bi-al-Nabiyyi hādī al-Ummah»*
   > ("O Lord, indeed al-Ḥārith b. al-Ṣimmah has advanced across desolate expanses, driving the mounts beside the Prophet, Guide of the Ummah") (*al-Iṣābah*, 1:673).

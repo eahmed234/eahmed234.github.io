@@ -61,7 +61,7 @@ Overcome by gratitude and spiritual reverence, Mālik b. ʿAwf recited his immor
 The Prophet ﷺ was delighted by his poetry and clothed him in a noble mantle of honor (*al-Iṣābah*, 5:551).
 
 ## 5. Operations against Thaqīf & Later Conquests
-Operating under the Prophet's direct commission, Mālik mobilized his newly converted tribesmen and imposed a tight counter-blockade upon **al-Ṭāʾif**, intercepting their pasture-herds and trade convoys until Thaqīf was compelled to surrender and dispatch their delegation to Medina to accept Islam (*al-Iṣābah*, 5:551).
+Operating under the Prophet's direct commission, Mālik mobilized his newly converted tribesmen and imposed a tight counter-blockade upon **al-Ṭāʾif**, intercepting their pasture-herds and trade convoys until Thaqīf was compelled to surrender and dispatch their delegation to Madīnah to accept Islam (*al-Iṣābah*, 5:551).
 
 During the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, Mālik b. ʿAwf marched at the head of Hawāzin contingents in the great Syrian campaigns, displaying heroic leadership during the conquest of **Damascus** (*al-Iṣābah*, 5:551). He established his permanent residence in Damascus, occupying a large compound that was commemorated throughout early Syrian history as **Dār Banī Naṣr** (*al-Iṣābah*, 5:551).
 

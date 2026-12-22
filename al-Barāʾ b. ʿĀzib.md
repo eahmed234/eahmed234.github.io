@@ -22,7 +22,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 185; vol. 5, pp. 40�
 *The Eyewitness of the Covenants — Prolific Chronicler of Prophetic Expeditions*
 
 ## 1. Lineage & Early Islam
-Al-Barāʾ b. ʿĀzib b. al-Ḥārith b. ʿAdī b. Jusham b. Majdaʿah b. Ḥārithah b. al-Ḥārith b. ʿAmr b. Mālik b. al-Aws al-Anṣārī al-Awsī, agnomen Abū ʿUmārah (and also called Abū ʿAmr), hailed from the Banū Ḥārithah clan of **[[al-Aws]]** (*Subul al-Hudā*, 4:185; 11:333; *al-Iṣābah*, 1:411). Both he and his father ʿĀzib were Companions (*lahu wa-li-abīhi ṣuḥbah*). Ibn al-Kalbī omitted Majdaʿah from his lineage, which Ibn Ḥajar notes as sounder (*al-Iṣābah*, 1:411). He embraced Islam in Medina during the earliest days of the Prophetic mission to Yathrib.
+Al-Barāʾ b. ʿĀzib b. al-Ḥārith b. ʿAdī b. Jusham b. Majdaʿah b. Ḥārithah b. al-Ḥārith b. ʿAmr b. Mālik b. al-Aws al-Anṣārī al-Awsī, agnomen Abū ʿUmārah (and also called Abū ʿAmr), hailed from the Banū Ḥārithah clan of **[[al-Aws]]** (*Subul al-Hudā*, 4:185; 11:333; *al-Iṣābah*, 1:411). Both he and his father ʿĀzib were Companions (*lahu wa-li-abīhi ṣuḥbah*). Ibn al-Kalbī omitted Majdaʿah from his lineage, which Ibn Ḥajar notes as sounder (*al-Iṣābah*, 1:411). He embraced Islam in Madīnah during the earliest days of the Prophetic mission to Yathrib.
 
 His son Yazīd b. al-Barāʾ b. ʿĀzib married into the Anṣār, taking Umm Sahl bint Rūmī b. Waqsh as his wife (*al-Iṣābah*, 8:414).
 

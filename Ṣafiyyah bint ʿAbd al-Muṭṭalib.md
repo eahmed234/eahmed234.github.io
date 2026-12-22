@@ -15,7 +15,7 @@ aliases:
 tribe: Quraysh (Banū Hāshim)
 father: "[[ʿAbd al-Muṭṭalib]]"
 mother: Hālah bint Wahb (Banū Zuhrah)
-death: 20 AH (Medina, during the caliphate of ʿUmar)
+death: 20 AH (Madīnah, during the caliphate of ʿUmar)
 primary_source: "*al-Iṣābah*, 8:213–214 (no. 11411); *Subul al-Hudā*, 4:224, 239; 5:16; 11:16, 239, 312"
 ---
 
@@ -29,8 +29,8 @@ Her mother was **Hālah bint Wahb b. ʿAbd Manāf b. Zuhrah**, maternal aunt of 
 
 She was first married in Jāhiliyyah to al-Ḥārith b. Ḥarb b. Umayyah; after his demise, she married **al-ʿAwwām b. Khuwaylid b. Asad** (brother of the Mother of the Believers **[[Khadījah bint Khuwaylid]]** ﵂), bearing him **[[al-Zubayr b. al-ʿAwwām]]** ﵁, the disciple of the Messenger of Allāh (*Ḥawārī Rasūlillāh ﷺ*), and al-Sāʾib b. al-ʿAwwām (*al-Iṣābah*, 8:213–214).
 
-## 2. Early Conversion & Migration to Medina
-Ṣafiyyah embraced Islam early in Makkah when the Prophet ﷺ summoned his closest kin upon Mount al-Ṣafā (*Subul al-Hudā*, 2:323; *al-Iṣābah*, 8:213). She bore the persecutions of Quraysh with steadfast dignity and performed the Hijrah to Medina alongside her son al-Zubayr (*Subul al-Hudā*, 11:239, 312; *al-Iṣābah*, 8:214).
+## 2. Early Conversion & Migration to Madīnah
+Ṣafiyyah embraced Islam early in Makkah when the Prophet ﷺ summoned his closest kin upon Mount al-Ṣafā (*Subul al-Hudā*, 2:323; *al-Iṣābah*, 8:213). She bore the persecutions of Quraysh with steadfast dignity and performed the Hijrah to Madīnah alongside her son al-Zubayr (*Subul al-Hudā*, 11:239, 312; *al-Iṣābah*, 8:214).
 
 ## 3. Heroic Fortitude at Uḥud (3 AH)
 At **[[Ghazwat Uḥud]]**, when confusion struck the Muslim rearguard and men began falling back, Ṣafiyyah advanced boldly with a spear in her hand, striking at those retreating and crying out: *«Are you fleeing from the Messenger of Allāh ﷺ?!»* (*al-Iṣābah*, 8:214). 
@@ -51,7 +51,7 @@ She severed his head and cast it down over the battlements into the enemy detach
 ## 5. Participation at Khaybar & Demise
 At **[[Ghazwat Khaybar]]** (7 AH), Ṣafiyyah was among the noble women who accompanied the army to attend to the wounded and provide logistics, and the Messenger of Allāh ﷺ rewarded her with a generous honorary share (*raḍkh/iḥdhāʾ*) from the spoils (*Subul al-Hudā*, 5:16; *al-Iṣābah*, 8:213).
 
-She lived through the early caliphate and passed away in Medina around twenty AH during the caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, being buried in **[[Jannat al-Baqīʿ]]** (*al-Iṣābah*, 8:214).
+She lived through the early caliphate and passed away in Madīnah around twenty AH during the caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, being buried in **[[Jannat al-Baqīʿ]]** (*al-Iṣābah*, 8:214).
 
 ## 6. References
 1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8, pp. 213–214, no. 11411 (*Tarjamatu Ṣafiyyah bint ʿAbd al-Muṭṭalib*).

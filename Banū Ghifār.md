@@ -14,7 +14,7 @@ tags:
   - early_converts
   - unverified
 lineage: "Ghifār b. Mulayl b. Ḍamrah b. Bakr b. ʿAbd Manāt b. Kinānah"
-territory: "The Red Sea caravan track south of Medina (near Waddān and Badr)"
+territory: "The Red Sea caravan track south of Madīnah (near Waddān and Badr)"
 prominent_members:
   - "[[Abū Dharr al-Ghifārī]] ﵁ (Jundub b. Junādah)"
   - "Unays b. Junādah al-Ghifārī ﵁"
@@ -42,9 +42,9 @@ When the Prophet ﷺ inquired of his tribal origin, Abū Dharr answered: *«From
 ## 3. The Mass Conversion of Ghifār
 The Prophet ﷺ instructed Abū Dharr to return to his homeland and invite his kin to Islam (*Subul al-Hudā*, 2:316). Upon his return, his brother Unays and their mother embraced Islam immediately (*Subul al-Hudā*, 2:316). Abū Dharr began preaching tirelessly among the desert encampments of Banū Ghifār:
 - Half the tribe embraced Islam immediately in their pastures (*Subul al-Hudā*, 2:316).
-- The remaining half declared: *«When the Messenger of Allāh arrives in Medina, we will embrace Islam!»* (*Subul al-Hudā*, 2:316).
+- The remaining half declared: *«When the Messenger of Allāh arrives in Madīnah, we will embrace Islam!»* (*Subul al-Hudā*, 2:316).
 
-Following the **[[al-Hijrah ilā al-Madīnah|Hijrah]]**, delegations of Banū Ghifār arrived in Medina in full tribal strength, fulfilling their pledge and entering Islam (*Subul al-Hudā*, 2:316). Witnessing their devotion, their confederates Banū Aslam stepped forward and declared: *«O Messenger of Allāh! They are our brothers, and we embrace that which they embraced!»* (*Subul al-Hudā*, 2:316). The Prophet ﷺ was deeply moved and pronounced his celebrated blessing:
+Following the **[[al-Hijrah ilā al-Madīnah|Hijrah]]**, delegations of Banū Ghifār arrived in Madīnah in full tribal strength, fulfilling their pledge and entering Islam (*Subul al-Hudā*, 2:316). Witnessing their devotion, their confederates Banū Aslam stepped forward and declared: *«O Messenger of Allāh! They are our brothers, and we embrace that which they embraced!»* (*Subul al-Hudā*, 2:316). The Prophet ﷺ was deeply moved and pronounced his celebrated blessing:
 > «غِفَارُ غَفَرَ اللَّهُ لَهَا، وَأَسْلَمُ سَالَمَهَا اللَّهُ!»
 > *"Ghifār—may Allāh forgive her! And Aslam—may Allāh keep her in peace!"* (*Subul al-Hudā*, 2:316).
 

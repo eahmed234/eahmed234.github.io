@@ -59,7 +59,7 @@ When the chief priest and custodian of al-ʿUzzā—Dubayyah b. Ḥaramī al-Sul
 
 ## 3. The First Demolition & The Return
 
-Khālid ﵁ reached the sanctuary at Nakhlah, cut down the three sacred acacia trees, demolished the shrine building, and returned to Medina (or to the Prophet's camp in Makkah) (*Subul al-Hudā*, 6:196).
+Khālid ﵁ reached the sanctuary at Nakhlah, cut down the three sacred acacia trees, demolished the shrine building, and returned to Madīnah (or to the Prophet's camp in Makkah) (*Subul al-Hudā*, 6:196).
 
 Upon presenting himself, the Messenger of Allāh ﷺ asked him:
 > «هَلْ رَأَيْتَ شَيْئًا؟»

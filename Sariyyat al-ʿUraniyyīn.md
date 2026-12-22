@@ -22,7 +22,7 @@ primary_source: "*Subul al-Hudā*, 6:115–122; *al-Iṣābah*, 5:434–435; *�
 # Sariyyat al-ʿUraniyyīn (سرية العرنيين)
 *The expedition sent after the men of ʿUkl and ʿUraynah who killed the Prophet's ﷺ herdsman and drove off the camels*[^bukh3018][^s6.115]
 
-Eight men of ʿUkl and ʿUraynah came to the Prophet ﷺ in Madīnah, professed Islam and fell ill; he sent them out to the camels to drink their milk and urine, and when they recovered they killed the herdsman, drove off the camels and left Islam. The Prophet ﷺ sent twenty horsemen after them, with [[Kurz b. Jābir al-Fihrī]] ﵁ as their commander according to [[Ibn Isḥāq]] and most; the men were captured and brought back, and punished. Then the verse of *muḥārabah* (al-Māʾidah 5:33) was revealed.[^s6.115][^s6.116][^s6.117] The expedition is also treated under the title "the expedition of Kurz b. Jābir or [[Saʿīd b. Zayd]] to the ʿUraniyyīn".[^s6.115]
+Eight men of ʿUkl and ʿUraynah came to the Prophet ﷺ in [[al-Madīnah al-Munawwarah|Madīnah]], professed Islam and fell ill; he sent them out to the camels to drink their milk and urine, and when they recovered they killed the herdsman, drove off the camels and left Islam. The Prophet ﷺ sent twenty horsemen after them, with [[Kurz b. Jābir al-Fihrī]] ﵁ as their commander according to [[Ibn Isḥāq]] and most; the men were captured and brought back, and punished. Then the verse of *muḥārabah* (al-Māʾidah 5:33) was revealed.[^s6.115][^s6.116][^s6.117] The expedition is also treated under the title "the expedition of Kurz b. Jābir or [[Saʿīd b. Zayd]] to the ʿUraniyyīn".[^s6.115]
 
 ## The men and their illness
 

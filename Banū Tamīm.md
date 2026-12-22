@@ -36,8 +36,8 @@ Their wandering pastoral clans and settlements dominated the vast plateau of Naj
 > «هُمْ أَشَدُّ أُمَّتِي عَلَى الدَّجَّالِ»
 > *"They are the most severe among my Ummah against the Dajjāl."*
 
-## 2. The Delegation to Medina (Year 9 AH)
-Following the dispatch of ʿUyaynah b. Ḥiṣn al-Fazārī to collect zakāt from Banū al-ʿAnbar and the detention of several of their captives, a grand aristocratic delegation of Banū Tamīm—consisting of seventy to eighty prominent chieftains—marched to Medina during the **[[ʿĀm al-Wufūd]]** in 9 AH (*Subul al-Hudā*, 6:287). Among their leaders were **al-Aqraʿ b. Ḥābis**, **ʿUṭārid b. Ḥājib**, **al-Zibriqān b. Badr**, **Qays b. ʿĀṣim**, and **ʿAmr b. al-Ahtam** (*Subul al-Hudā*, 6:287, 291).
+## 2. The Delegation to Madīnah (Year 9 AH)
+Following the dispatch of ʿUyaynah b. Ḥiṣn al-Fazārī to collect zakāt from Banū al-ʿAnbar and the detention of several of their captives, a grand aristocratic delegation of Banū Tamīm—consisting of seventy to eighty prominent chieftains—marched to Madīnah during the **[[ʿĀm al-Wufūd]]** in 9 AH (*Subul al-Hudā*, 6:287). Among their leaders were **al-Aqraʿ b. Ḥābis**, **ʿUṭārid b. Ḥājib**, **al-Zibriqān b. Badr**, **Qays b. ʿĀṣim**, and **ʿAmr b. al-Ahtam** (*Subul al-Hudā*, 6:287, 291).
 
 Upon entering the courtyard of the Prophet's Mosque during the heat of noon, they called out impetuously behind the chambers (*al-ḥujurāt*) of the Prophet's wives:
 > «يَا مُحَمَّدُ، اخْرُجْ إِلَيْنَا، فَإِنَّ مَدْحَنَا زَيْنٌ وَإِنَّ ذَمَّنَا شَيْنٌ!»

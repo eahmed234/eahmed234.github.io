@@ -47,4 +47,4 @@ Notable Muhājirūn in this vault: [[Abū Bakr al-Ṣiddīq]] ﵁ · [[ʿUmar b.
 [[Zayd b. Ḥārithah]] ﵁ · [[al-Miqdād b. ʿAmr]] ﵁ · [[ʿUbaydah b. al-Ḥārith]] ﵁
 
 ## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 275–365 (settlement in Medina and the muʾākhāh).
+1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 275–365 (settlement in Madīnah and the muʾākhāh).

@@ -40,7 +40,7 @@ In late Rabīʿ al-Awwal 41 AH—five days remaining in the month—al-Ḥasan m
 - al-Ḥasan had governed as Caliph for six months and five days, perfectly completing the thirty-year cycle of the Prophetic Caliphate foretold by the Messenger of Allāh ﷺ: *«The Caliphate after me shall be thirty years, thereafter it shall become kingdom»* (*Subul al-Hudā*, 11:68).
 - al-Ḥasan stipulated foundational conditions designed to safeguard the Ummah:
   1. Governance strictly according to the Book of Allāh and the authentic Sunnah of His Messenger ﷺ.
-  2. Absolute legal and personal immunity for the people of Medina, the Ḥijāz, and Iraq regarding all events that transpired during the era of his father ʿAlī ﵁ (*Subul al-Hudā*, 11:67).
+  2. Absolute legal and personal immunity for the people of Madīnah, the Ḥijāz, and Iraq regarding all events that transpired during the era of his father ʿAlī ﵁ (*Subul al-Hudā*, 11:67).
   3. That the selection of the Caliph after Muʿāwiyah be returned to consultative Shūrā among the Muslims (*Subul al-Hudā*, 11:67).
 
 Muʿāwiyah accepted all conditions, granting al-Ḥasan complete guarantees (*Subul al-Hudā*, 11:67–68).
@@ -60,7 +60,7 @@ When certain partisans lamented his abdication, al-Ḥasan responded with consum
 ## 5. Aftermath & The Legacy of ʿĀm al-Jamāʿah
 With the conclusion of the pact, hostilities across the Islamic world ceased instantly. The fragmented garrison towns of Iraq, the Levant, Egypt, Arabia, and Persia were united under a singular administration for the first time since the siege of ʿUthmān. In celebration of this providential unity, the year 41 AH was universally designated across Islamic history as **ʿĀm al-Jamāʿah** (*The Year of Unity*) (*Subul al-Hudā*, 10:153; 11:68).
 
-al-Ḥasan departed Kūfah with his brother **[[al-Ḥusayn b. ʿAlī]]** ﵄ and their household, returning to the sanctuary of Medina, where he resided in worship, learning, and generous charity until his martyrdom by poison in 49 AH (or 50 AH) (*al-Iṣābah*, 2:63; *Subul al-Hudā*, 11:64, 68).
+al-Ḥasan departed Kūfah with his brother **[[al-Ḥusayn b. ʿAlī]]** ﵄ and their household, returning to the sanctuary of Madīnah, where he resided in worship, learning, and generous charity until his martyrdom by poison in 49 AH (or 50 AH) (*al-Iṣābah*, 2:63; *Subul al-Hudā*, 11:64, 68).
 
 ---
 

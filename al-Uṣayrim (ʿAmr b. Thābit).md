@@ -15,7 +15,7 @@ tags:
   - uhud
   - martyr
   - unverified
-burial: "Uḥud (Medina)"
+burial: "Uḥud (Madīnah)"
 death_hijri: 3 AH
 clan: Banū ʿAbd al-Ashhal (al-Aws)
 father: Thābit b. Waqsh
@@ -33,7 +33,7 @@ primary_source: "*al-Iṣābah* (vol. 4, p. 501, entry 5797); [[Subul al-Hudā w
 - **Reluctance to Islam**: Before Uḥud, he resisted Islam due to pre-Islamic usury debts (*ribā*) owed to him in Jāhiliyyah, which he was reluctant to forfeit until he had collected them (*al-Iṣābah*, 4:501).
 
 ## 2. Conversion and Battle at Uḥud (3 AH)
-- On the morning of **[[Ghazwat Uḥud]]**, while the Muslim army was departing Medina, Allāh cast faith into the heart of al-Uṣayrim (*al-Iṣābah*, 4:501; *Subul al-Hudā*, 4:212).
+- On the morning of **[[Ghazwat Uḥud]]**, while the Muslim army was departing Madīnah, Allāh cast faith into the heart of al-Uṣayrim (*al-Iṣābah*, 4:501; *Subul al-Hudā*, 4:212).
 - He enquired after his cousins and clansmen of Banū ʿAbd al-Ashhal: *«Where are my cousins?»* People replied: *«They are at Uḥud.»* He donned his coat of mail, mounted his horse, drew his sword, and galloped straight to the battlefield (*al-Iṣābah*, 4:501).
 - When the Muslims saw him arriving, they shouted defensively: *«Keep away from us, O ʿAmr!»* believing he was still an idolater. He called out: *«Indeed, I have believed in Allāh and His Messenger and have submitted!»* (*al-Iṣābah*, 4:501).
 - He plunged directly into the thick of combat, battling until he collapsed under mortal wounds.

@@ -35,7 +35,7 @@ Zayd b. Khārijah was among the heroic Anṣārī warriors who fought at the fou
 > «شهد أبوه أحدا، وشهد هو بدرا»
 > *"His father witnessed Uḥud, and he himself witnessed Badr."* (*al-Iṣābah*, 2:498).
 
-He remained steadfast in the service of Islam throughout the Prophetic era in Medina.
+He remained steadfast in the service of Islam throughout the Prophetic era in Madīnah.
 
 ## 3. Transmission of the Prophetic Invocation (al-Ṣalāt ʿalā al-Nabiyy ﷺ)
 
@@ -48,7 +48,7 @@ Both Imām Aḥmad b. Ḥanbal and ʿAlī b. al-Madīnī confirmed the authentic
 ## 4. The Sign of Speech After Death (al-Kalām baʿda al-Mawt)
 
 Zayd b. Khārijah is celebrated in Islamic history for a verified prophetic miracle (*āyah* / *karāmah*): speaking after his soul had departed:
-- During the caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁ in Medina, Zayd fell ill and passed away (*al-Iṣābah*, 8:340).
+- During the caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁ in Madīnah, Zayd fell ill and passed away (*al-Iṣābah*, 8:340).
 - While his body lay covered with a shroud awaiting burial, he was heard to speak clearly from beneath the garment (*al-Iṣābah*, 2:499; 3:44).
 - The incident was transmitted through authentic chains by Companions including al-Nuʿmān b. Bashīr ﵁ and affirmed by Imām al-Bukhārī, Ibn Mandah, and Abū Nuʿaym (*al-Iṣābah*, 2:499; 3:44).
 - In the words reported by al-Nuʿmān b. Bashīr, Zayd was one of the noble, virtuous youths of the Anṣār, and his speech bore testimony to the truthfulness of the Prophet ﷺ and the righteousness of the early Caliphs (*al-Iṣābah*, 3:44).
@@ -58,7 +58,7 @@ Zayd b. Khārijah is celebrated in Islamic history for a verified prophetic mira
 
 ## 5. Demise & Legacy
 
-Zayd b. Khārijah passed away in Medina during the caliphate of ʿUthmān b. ʿAffān ﵁ (*al-Iṣābah*, 8:340). He left behind an enduring legacy as a Badri veteran, a close relative of the household of Abū Bakr al-Ṣiddīq, a faithful preserver of the Prophetic wording for sending blessings upon the Prophet ﷺ, and a sign of divine wonder in early Islamic history.
+Zayd b. Khārijah passed away in Madīnah during the caliphate of ʿUthmān b. ʿAffān ﵁ (*al-Iṣābah*, 8:340). He left behind an enduring legacy as a Badri veteran, a close relative of the household of Abū Bakr al-Ṣiddīq, a faithful preserver of the Prophetic wording for sending blessings upon the Prophet ﷺ, and a sign of divine wonder in early Islamic history.
 
 ## References
 

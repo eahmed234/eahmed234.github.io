@@ -25,7 +25,7 @@ A senior chief of Banū ʿAbd Shams and one of the most respected men of Quraysh
 **[[al-Walīd b. ʿUtbah]]** ☠ and of Hind bint ʿUtbah.
 
 ## 2. The Voice Against Battle
-Alone among the Meccan leadership he argued to turn back once the caravan was safe, urging Quraysh
+Alone among the Makkan leadership he argued to turn back once the caravan was safe, urging Quraysh
 not to seek an engagement with their own kin — a counsel **[[Abū Jahl (ʿAmr b. Hishām)]]** ☠ threw
 back at him as cowardice, taunting him publicly until he committed to the fight. Al-Ṣāliḥī records
 the schism of Quraysh and Abū Jahl's arrogance as a distinct stage of the campaign

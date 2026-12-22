@@ -17,22 +17,22 @@ tags:
 birth: ~52 BH (572 CE, Makkah)
 death: 17 Ramaḍān 2 AH (624 CE, slain at Badr, aged ~54; thrown into the Pit of Badr)
 lineage: "ʿAmr b. Hishām b. al-Mughīrah al-Makhzūmī al-Qurashī"
-notable_status: "Paramount arch-enemy and persecutor of Islam in Mecca; 'The Pharaoh of this Ummah'; slain at Badr"
+notable_status: "Paramount arch-enemy and persecutor of Islam in Makkah; 'The Pharaoh of this Ummah'; slain at Badr"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 305–307, 330, 360, 440; vol. 4, pp. 15, 21, 68–72)"
 ---
 
 # Abū Jahl: ʿAmr b. Hishām (أبو جهل عمرو بن هشام) ☠
 *Firʿawn hādhihi al-Ummah (The Pharaoh of this Ummah) — Chieftain of Banū Makhzūm*
 
-## 1. Lineage & Tyranny in Mecca
+## 1. Lineage & Tyranny in Makkah
 He is ʿAmr b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī (*Subul al-Hudā*, 2:305; 4:15). In the pre-Islamic era, Quraysh called him *Abū al-Ḥakam* ("Father of Wisdom") due to his wealth, aristocratic lineage, and influence in **Dār al-Nadwah**. The Messenger of Allāh ﷺ renamed him **Abū Jahl** ("Father of Ignorance") and declared him:
 > «هَذَا فِرْعَوْنُ هَذِهِ الْأُمَّةِ!»
 > *"This is the Pharaoh of this Ummah!"* (*Subul al-Hudā*, 4:71; *Sunan Abī Dāwūd*, no. 2772).
 
-He was the primary architect of the systematic persecution inflicted upon the early Muslims in Mecca. He personally murdered **Sumayyah bint Khayyāṭ** (the mother of ʿAmmār) with a spear, making her the first martyr in Islam, and brutally tortured her husband Yāsir and son ʿAmmār (*Subul al-Hudā*, 2:305–306). He placed camel entrails upon the back of the Prophet ﷺ while in prostration at the Kaʿbah (*Subul al-Hudā*, 2:330), struck the Prophet’s face at al-Ṣafā which provoked the conversion of **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** (*Subul al-Hudā*, 2:360), and orchestrated the three-year economic starvation of Banū Hāshim during **[[al-Ḥiṣār fī Shiʿb Abī Ṭālib]]** (*Subul al-Hudā*, 2:440).
+He was the primary architect of the systematic persecution inflicted upon the early Muslims in Makkah. He personally murdered **Sumayyah bint Khayyāṭ** (the mother of ʿAmmār) with a spear, making her the first martyr in Islam, and brutally tortured her husband Yāsir and son ʿAmmār (*Subul al-Hudā*, 2:305–306). He placed camel entrails upon the back of the Prophet ﷺ while in prostration at the Kaʿbah (*Subul al-Hudā*, 2:330), struck the Prophet’s face at al-Ṣafā which provoked the conversion of **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** (*Subul al-Hudā*, 2:360), and orchestrated the three-year economic starvation of Banū Hāshim during **[[al-Ḥiṣār fī Shiʿb Abī Ṭālib]]** (*Subul al-Hudā*, 2:440).
 
 ## 2. Arrogance & Mobilization at Badr (2 AH)
-When Abū Sufyān’s trade caravan safely evaded the Muslim army and sent word advising the Meccan relief army to return home, the noble chiefs like al-Akhnas b. Sharīq and ʿUtbah b. Rabīʿah urged withdrawal (*Subul al-Hudā*, 4:20–21). Abū Jahl refused with blind arrogance, swearing:
+When Abū Sufyān’s trade caravan safely evaded the Muslim army and sent word advising the Makkan relief army to return home, the noble chiefs like al-Akhnas b. Sharīq and ʿUtbah b. Rabīʿah urged withdrawal (*Subul al-Hudā*, 4:20–21). Abū Jahl refused with blind arrogance, swearing:
 > *"By Allāh, we will not return until we reach the wells of Badr, spend three days there, slaughter camels, feast on food, drink wine, and have singing girls sing for us, so that the Arabs will hear of us and hold us in fear forever!"* (*Subul al-Hudā*, 4:21).
 
 Marching to Badr, he raised his hands before combat in prayer: *“O Allāh, whichever of us has severed family ties the most and brought that which is unfamiliar, destroy him today!”* The Prophet ﷺ remarked: *“It is he who has brought destruction upon himself”*, and Allāh revealed in Sūrat al-Anfāl: *«If you seek victory, then victory has come to you; and if you desist, it is better for you...»* (8:19) (*Subul al-Hudā*, 4:41).

@@ -40,7 +40,7 @@ and he never did.
 
 ## 3. Death After Badr
 He did not fight at **[[Ghazwat Badr al-Kubrā]]** — and the book singles him out for it. Describing
-the Meccan muster it says they went out *"in nine hundred and fifty fighters, and it is said in a
+the Makkan muster it says they went out *"in nine hundred and fifty fighters, and it is said in a
 thousand, and **not one of their nobles stayed behind except Abū Lahab**"*
 (*Subul al-Hudā*, 4:22).
 

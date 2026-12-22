@@ -24,7 +24,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 15)"
 # Ghazwat Buwāṭ (غزوة بواط)
 *The expedition in which the Prophet ﷺ went out with two hundred Muhājirūn to intercept a caravan of Quraysh and reached Buwāṭ*[^s4.15]
 
-Ghazwat Buwāṭ was an expedition led in person by the Messenger of Allāh ﷺ at the head of thirteen months from his [[al-Hijrah ilā al-Madīnah|hijrah]]. He set out with two hundred of the [[al-Muhājirūn|Muhājirūn]] to intercept a caravan of [[Quraysh]], reached the mountain of Buwāṭ, met no fighting, and returned to Madīnah.[^s4.15][^s4.14]
+Ghazwat Buwāṭ was an expedition led in person by the Messenger of Allāh ﷺ at the head of thirteen months from his [[al-Hijrah ilā al-Madīnah|hijrah]]. He set out with two hundred of the [[al-Muhājirūn|Muhājirūn]] to intercept a caravan of [[Quraysh]], reached the mountain of Buwāṭ, met no fighting, and returned to [[al-Madīnah al-Munawwarah|Madīnah]].[^s4.15][^s4.14]
 
 ## Date
 

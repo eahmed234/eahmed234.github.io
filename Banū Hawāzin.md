@@ -61,7 +61,7 @@ Following **[[Fatḥ Makkah]]** in 8 AH, the chieftains of Hawāzin gathered und
 
 Following the pursuit to Awṭās and the siege of **[[al-Ṭāʾif]]**, the vast spoils of Hawāzin were gathered at **[[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|al-Jiʿrānah]]** (*Subul al-Hudā*, 5:338, 388).
 
-Before the spoils were completely apportioned, an official delegation from Hawāzin arrived in Medina/al-Jiʿrānah, having embraced Islam (*Subul al-Hudā*, 5:388). Invoking the Prophet's ﷺ childhood fosterage among them, their spokesman Zuhayr b. Ṣurad pleaded:
+Before the spoils were completely apportioned, an official delegation from Hawāzin arrived in Madīnah/al-Jiʿrānah, having embraced Islam (*Subul al-Hudā*, 5:388). Invoking the Prophet's ﷺ childhood fosterage among them, their spokesman Zuhayr b. Ṣurad pleaded:
 > «يَا رَسُولَ اللَّهِ، إِنَّمَا فِي هَذِهِ الْحَظَائِرِ عَمَّاتُكَ وَخَالَاتُكَ وَحَوَاضِنُكَ اللَّاتِي كُنَّ يَكْفُلْنَكَ...»
 > *"O Messenger of Allāh! Verily within these enclosures are your paternal aunts, maternal aunts, and the foster-nurses who once cared for you..."* (*Subul al-Hudā*, 5:389).
 

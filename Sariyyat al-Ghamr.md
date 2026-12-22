@@ -23,7 +23,7 @@ primary_source: "*Subul al-Hudā*, 6:77–78 (and 4:11 for the identification of
 # Sariyyat al-Ghamr (سرية الغمر)
 *ʿUkkāshah b. Miḥṣan's raid on Ghamr Marzūq*
 
-The **expedition to al-Ghamr** was a raid led by [[ʿUkkāshah b. Miḥṣan]] ﵁ in Rabīʿ al-Awwal of the year 6 AH against Ghamr Marzūq, a water belonging to [[Banū Asad]].[^s6.77] The tribe learned of the approach and scattered before the Muslims arrived, but a captured lookout led the raiders to a herd belonging to his own kinsmen. The Muslims drove off two hundred camels and returned to Medina without loss and without having fought.[^s6.77][^s6.78]
+The **expedition to al-Ghamr** was a raid led by [[ʿUkkāshah b. Miḥṣan]] ﵁ in Rabīʿ al-Awwal of the year 6 AH against Ghamr Marzūq, a water belonging to [[Banū Asad]].[^s6.77] The tribe learned of the approach and scattered before the Muslims arrived, but a captured lookout led the raiders to a herd belonging to his own kinsmen. The Muslims drove off two hundred camels and returned to Madīnah without loss and without having fought.[^s6.77][^s6.78]
 
 ## The expedition
 
@@ -42,7 +42,7 @@ They gave him safe-conduct, and he led them so far that they began to suspect a 
 > «فأغاروا عليها وأصابوها وهربت الأعراب في كل وجه، ونهى عكّاشة عن الطلب. واستاقوا مائتي بعير»
 > *They fell upon the herd and took it; the Bedouin fled in every direction, and ʿUkkāshah forbade pursuit. They drove off two hundred camels.*[^s6.77]
 
-They brought the camels down to Medina, released their prisoner, and came back to the Prophet ﷺ with no one harmed, having met no fighting.[^s6.77][^kayd]
+They brought the camels down to Madīnah, released their prisoner, and came back to the Prophet ﷺ with no one harmed, having met no fighting.[^s6.77][^kayd]
 
 ## Points of disagreement
 

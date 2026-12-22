@@ -21,22 +21,22 @@ tags:
 death: "~15 AH (martyred bearing the standard at the Battle of al-Qādisiyyah)"
 kunya: Abū ʿAmr
 lineage: "Banū ʿĀmir b. Luʾayy (Quraysh); son of Qays b. Zāʾidah and maternal cousin of [[Khadījah bint Khuwaylid]] ﵂"
-notable_status: "Muezzin of the Prophet ﷺ; appointed deputy governor over Medina during thirteen military expeditions; standard-bearer at al-Qādisiyyah"
+notable_status: "Muezzin of the Prophet ﷺ; appointed deputy governor over Madīnah during thirteen military expeditions; standard-bearer at al-Qādisiyyah"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 423–424; vol. 4, pp. 24, 172, 178, 309; vol. 11, pp. 340–341); [[al-Iṣābah]] (vol. 4, pp. 494–495, no. 5780)"
 ---
 
 # ʿAbdullāh b. Umm Maktūm (عبد الله بن أم مكتوم) ﵁
-*The Sightless Noble, Co-Muezzin of the Prophet ﷺ, and Thirteen-Time Vicegerent of Medina*
+*The Sightless Noble, Co-Muezzin of the Prophet ﷺ, and Thirteen-Time Vicegerent of Madīnah*
 
 ## 1. Lineage, Clan & Kinship with Khadījah ﵂
 He is ʿAbdullāh (or ʿAmr) b. Qays b. Zāʾidah b. al-Aṣamm (Jundub) b. Hadm b. Rawāḥah b. Ḥujayr b. Muʿayṣ b. ʿĀmir b. Luʾayy al-Qurashī al-ʿĀmirī (*al-Iṣābah*, 4:494, no. 5780; *Subul al-Hudā*, 11:340). See **[[Banū ʿĀmir b. Luʾayy]]**. 
 
-The scholars of Medina traditionally transmitted his name as **ʿAbdullāh**, while the scholars of Iraq transmitted it as **ʿAmr** (*al-Iṣābah*, 4:494). Ibn Ḥibbān recorded that his pre-Islamic name was al-Ḥuṣayn, and the Prophet ﷺ renamed him ʿAbdullāh (*al-Iṣābah*, 4:494).
+The scholars of Madīnah traditionally transmitted his name as **ʿAbdullāh**, while the scholars of Iraq transmitted it as **ʿAmr** (*al-Iṣābah*, 4:494). Ibn Ḥibbān recorded that his pre-Islamic name was al-Ḥuṣayn, and the Prophet ﷺ renamed him ʿAbdullāh (*al-Iṣābah*, 4:494).
 
 His mother was **Umm Maktūm**, whose name was **ʿĀtikah bint ʿAbdillāh b. ʿAnkathah b. ʿĀʾidh b. Makhzūm**, of the aristocratic Banū Makhzūm (*al-Iṣābah*, 4:495). Through his paternal ancestry, he held intimate kinship with the Prophetic household: he was the maternal first cousin (*ibn khāl*) of Umm al-Muʾminīn **[[Khadījah bint Khuwaylid]]** ﵂, because Khadījah's mother was Fāṭimah bint Zāʾidah, the sister of Qays b. Zāʾidah (*al-Iṣābah*, 4:495).
 
 ## 2. Early Conversion & The Occasion of Sūrat ʿAbasa
-Though born blind, Ibn Umm Maktūm was among the very earliest believers to embrace Islam in Mecca (*al-Iṣābah*, 4:495). 
+Though born blind, Ibn Umm Maktūm was among the very earliest believers to embrace Islam in Makkah (*al-Iṣābah*, 4:495). 
 
 He was the direct occasion for the revelation of the opening of **Sūrat ʿAbasa** (80:1–10). The Messenger of Allāh ﷺ was earnestly engaged in summoning the chieftains of Quraysh—including ʿUtbah b. Rabīʿah, Abū Jahl, and Umayyah b. Khalaf—hoping their acceptance of Islam would guide their followers (*Subul al-Hudā*, 2:423). Not knowing the Prophet ﷺ was engaged with them, Ibn Umm Maktūm entered the gathering and said: *“O Messenger of Allāh, teach me from what Allāh has taught you!”* The Prophet ﷺ momentarily frowned and turned back to address the chieftains, whereupon Allāh immediately sent down divine admonition (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 2:423–424):
 > «عَبَسَ وَتَوَلَّى • أَنْ جَاءَهُ الْأَعْمَى • وَمَا يُدْرِيكَ لَعَلَّهُ يَزَّكَّى»
@@ -46,13 +46,13 @@ Thereafter, whenever the Messenger of Allāh ﷺ met Ibn Umm Maktūm, he spread 
 > «مَرْحَبًا بِمَنْ عَاتَبَنِي فِيهِ رَبِّي!»
 > *"Welcome to him on whose account my Lord reproached me!"* (*Subul al-Hudā*, 2:424).
 
-## 3. Early Hijrah & Teaching the Qurʾān in Medina
-Ibn Umm Maktūm was among the very first believers to perform the migration from Mecca to Medina. The eminent Companion al-Barāʾ b. ʿĀzib ﵁ testified:
+## 3. Early Hijrah & Teaching the Qurʾān in Madīnah
+Ibn Umm Maktūm was among the very first believers to perform the migration from Makkah to Madīnah. The eminent Companion al-Barāʾ b. ʿĀzib ﵁ testified:
 > «أَوَّلُ مَنْ قَدِمَ عَلَيْنَا مِنْ أَصْحَابِ النَّبِيِّ ﷺ مُصْعَبُ بْنُ عُمَيْرٍ، ثُمَّ قَدِمَ ابْنُ أُمِّ مَكْتُومٍ، فَجَعَلَا يُقْرِئَانِ النَّاسَ الْقُرْآنَ»
 > *"The very first of the Companions of the Prophet ﷺ to arrive among us was Muṣʿab b. ʿUmayr, then Ibn Umm Maktūm arrived; and both began teaching the recitation of the Qurʾān to the people!"* (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 3:227; *Ṣaḥīḥ al-Bukhārī*).
 
 ## 4. Official Muezzin & The Exemption in Sūrat al-Nisāʾ
-- **Muezzin of al-Masjid al-Nabawī**: Appointed by the Prophet ﷺ as an official muezzin of Medina, alternating the call to prayer with **[[Bilāl b. Rabāḥ]]** ﵁ (*Subul al-Hudā*, 11:340). The Prophet ﷺ declared:
+- **Muezzin of al-Masjid al-Nabawī**: Appointed by the Prophet ﷺ as an official muezzin of Madīnah, alternating the call to prayer with **[[Bilāl b. Rabāḥ]]** ﵁ (*Subul al-Hudā*, 11:340). The Prophet ﷺ declared:
   > «إِنَّ بِلَالًا يُؤَذِّنُ بِلَيْلٍ، فَكُلُوا وَاشْرَبُوا حَتَّى يُؤَذِّنَ ابْنُ أُمِّ مَكْتُومٍ»
   > *"Indeed, Bilāl calls the adhān by night; so eat and drink until Ibn Umm Maktūm calls the adhān!"* (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 11:340; *Ṣaḥīḥ al-Bukhārī*).
   Because of his blindness, Ibn Umm Maktūm only ascended to call the adhān when the people informed him: *“The morning has broken! The morning has broken!”*
@@ -60,7 +60,7 @@ Ibn Umm Maktūm was among the very first believers to perform the migration from
   > «غَيْرُ أُولِي الضَّرَرِ»
   > *"...except those who have a disabling handicap"* (Sūrat al-Nisāʾ 4:95; *al-Iṣābah*, 4:495; *Ṣaḥīḥ al-Bukhārī*).
 
-## 5. Vicegerency over Medina & Martyrdom at al-Qādisiyyah
+## 5. Vicegerency over Madīnah & Martyrdom at al-Qādisiyyah
 The scholars of Prophetic biography and genealogy record that the Messenger of Allāh ﷺ appointed Ibn Umm Maktūm as his deputy governor over **[[al-Madīnah al-Munawwarah]]** to lead the communal prayers in the Prophet's Mosque during thirteen military expeditions (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 11:341). These included:
 1. Ghazwat al-Abwāʾ (Waddān)
 2. Ghazwat Buwāṭ

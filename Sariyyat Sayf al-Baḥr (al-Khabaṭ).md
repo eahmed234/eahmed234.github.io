@@ -17,7 +17,7 @@ tags:
   - 8-ah
   - unverified
 date_hijri: Rajab 8 AH
-location: "Sayf al-Baḥr (Red Sea coast in the territory of Juhaynah, five nights from Medina)"
+location: "Sayf al-Baḥr (Red Sea coast in the territory of Juhaynah, five nights from Madīnah)"
 commanders_muslim:
   - "[[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ (Commander, Amīn al-Ummah)"
 commanders_enemy:
@@ -26,7 +26,7 @@ forces_muslim: 300 elite Muhājirūn and Anṣār warriors (*Subul al-Hudā*, 6:
 forces_enemy: Coastal tribes of Juhaynah
 casualties_muslim: None
 casualties_enemy: None
-outcome: Successful reconnaissance and maritime deterrence along the Red Sea coast; the army experienced extreme famine, surviving by beating acacia leaves (*khabaṭ*) from trees; miraculous stranding of an enormous sea creature (*al-ʿAnbar* / colossal whale) on the shore from which the entire army of 300 ate for a half month, gaining immense strength and carrying meat and oil back to Medina to present to the Prophet ﷺ (*Subul al-Hudā*, 6:176–181)
+outcome: Successful reconnaissance and maritime deterrence along the Red Sea coast; the army experienced extreme famine, surviving by beating acacia leaves (*khabaṭ*) from trees; miraculous stranding of an enormous sea creature (*al-ʿAnbar* / colossal whale) on the shore from which the entire army of 300 ate for a half month, gaining immense strength and carrying meat and oil back to Madīnah to present to the Prophet ﷺ (*Subul al-Hudā*, 6:176–181)
 primary_source: "*Subul al-Hudā*, 6:176–183; *al-Iṣābah*, 3:475–477 (no. 4410)"
 ---
 
@@ -42,7 +42,7 @@ primary_source: "*Subul al-Hudā*, 6:176–183; *al-Iṣābah*, 3:475–477 (no.
 
 In the month of Rajab of the year eight AH (shortly prior to the Conquest of Makkah), the Messenger of Allāh ﷺ commissioned **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁ at the head of a detachment of **three hundred** Muhājirūn and Anṣār warriors (*Subul al-Hudā*, 6:176).
 
-The expedition was directed toward the Red Sea coastal littoral (*Sayf al-Baḥr*) in the territory of **Juhaynah**, approximately five nights' journey from Medina, to observe movements along the coastal trade route and maintain regional deterrence (*Subul al-Hudā*, 6:176).
+The expedition was directed toward the Red Sea coastal littoral (*Sayf al-Baḥr*) in the territory of **Juhaynah**, approximately five nights' journey from Madīnah, to observe movements along the coastal trade route and maintain regional deterrence (*Subul al-Hudā*, 6:176).
 
 The detachment departed with limited provisions; the Prophet ﷺ provided them with a single leather bag (*jirāb*) filled with dates, finding nothing else to furnish (*Subul al-Hudā*, 6:176, 180).
 
@@ -62,11 +62,11 @@ When even the single date ran out, the soldiers were reduced to beating the thor
 Because of this intense trial, the expedition was perpetually known in Sīrah annals as **Sariyyat al-Khabaṭ** (*Subul al-Hudā*, 6:176).
 
 ### The Nobility of Qays b. Saʿd b. ʿUbādah
-Witnessing the suffering of the army, the young champion **Qays b. Saʿd b. ʿUbādah** ﵁ stepped forward (*Subul al-Hudā*, 6:176–177). Having no cash on hand, he proclaimed: *"Who will sell me a camel to slaughter here, and I will repay him with dried dates in Medina?"* A Bedouin of Juhaynah stepped forward, recognized Qays as the son of the supreme chief of Yathrib, and sold him slaughter camels on credit (*Subul al-Hudā*, 6:177).
+Witnessing the suffering of the army, the young champion **Qays b. Saʿd b. ʿUbādah** ﵁ stepped forward (*Subul al-Hudā*, 6:176–177). Having no cash on hand, he proclaimed: *"Who will sell me a camel to slaughter here, and I will repay him with dried dates in Madīnah?"* A Bedouin of Juhaynah stepped forward, recognized Qays as the son of the supreme chief of Yathrib, and sold him slaughter camels on credit (*Subul al-Hudā*, 6:177).
 
 Qays slaughtered a camel on the first day, another on the second, and a third on the third day, feeding the famished army (*Subul al-Hudā*, 6:176). Seeing this, **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ expressed astonishment at the youth contracting debts without personal property, and the commander **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁ intervened to forbid Qays from further slaughters, fearing he would exhaust his mounts and drown his father's house in unpayable debt (*Subul al-Hudā*, 6:176–177). 
 
-When the army returned to Medina and Caliph ʿUmar reported the matter to the Prophet ﷺ, the Messenger of Allāh ﷺ smiled and affirmed: *«إِنَّ الْجُودَ لَمِنْ شِيمَةِ أَهْلِ ذَلِكَ الْبَيْتِ!»* (*"Indeed, generosity is the innate character of the people of that household!"*) (*Subul al-Hudā*, 6:177).
+When the army returned to Madīnah and Caliph ʿUmar reported the matter to the Prophet ﷺ, the Messenger of Allāh ﷺ smiled and affirmed: *«إِنَّ الْجُودَ لَمِنْ شِيمَةِ أَهْلِ ذَلِكَ الْبَيْتِ!»* (*"Indeed, generosity is the innate character of the people of that household!"*) (*Subul al-Hudā*, 6:177).
 
 ---
 
@@ -83,14 +83,14 @@ Abū ʿUbaydah initially hesitated, saying: *"It is carrion (*maytah*)."* But co
 ### The Vastness of the Sea Creature
 The entire army of three hundred men remained encamped by the whale for **half a month** (or eighteen to twenty days), carving huge chunks of meat, roasting and boiling it, and extracting immense barrels of pure oil from its eye sockets (*Subul al-Hudā*, 6:176, 181). Jābir b. ʿAbdillāh ﵄ testified (*Subul al-Hudā*, 6:176, 181):
 - The soldiers scooped oil out of the whale's eye socket with large vessels; **thirteen men** could sit comfortably inside its single eye cavity without crowding!
-- They carved strips of salted fat and meat to take back to Medina.
+- They carved strips of salted fat and meat to take back to Madīnah.
 - When they prepared to march home, Abū ʿUbaydah ordered one of the beast's ribs (*ḍilʿ*) to be propped upright on the sand. He then selected the **tallest man** in the army (Qays b. Saʿd) mounted upon the **tallest camel**, and the rider passed directly beneath the arched rib without his head or spear touching it! (*Subul al-Hudā*, 6:176, 181).
 
 ---
 
-## 4. The Prophetic Confirmation in Medina
+## 4. The Prophetic Confirmation in Madīnah
 
-When the expedition returned to Medina in full health and vigor, they narrated their experiences to the Messenger of Allāh ﷺ (*Subul al-Hudā*, 6:176). The Prophet ﷺ comforted their hearts, erased any lingering doubts concerning the legality of the meat, and affirmed:
+When the expedition returned to Madīnah in full health and vigor, they narrated their experiences to the Messenger of Allāh ﷺ (*Subul al-Hudā*, 6:176). The Prophet ﷺ comforted their hearts, erased any lingering doubts concerning the legality of the meat, and affirmed:
 
 > «هُوَ رِزْقٌ أَخْرَجَهُ اللَّهُ لَكُمْ، فَهَلْ مَعَكُمْ مِنْ لَحْمِهِ شَيْءٌ تُطْعِمُونَا؟»
 > *"It was provision that Allāh brought forth for you! Do you have any of its meat with you that you could feed us?"* (*Subul al-Hudā*, 6:176; *Ṣaḥīḥ al-Bukhārī*).

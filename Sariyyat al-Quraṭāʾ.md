@@ -46,15 +46,15 @@ The Muslim company remained concealed while the men of Muḥārib made camp and 
 
 Muḥammad b. Maslamah then pressed forward toward the settlements of Banū Bakr at **al-Bakarāt** near Dariyyah (*Subul al-Hudā*, 6:71). Approaching their encampment, he sent forward **ʿĀʾidh b. Busr** to perform close reconnaissance on the watering place (*al-ḥāḍir*) (*Subul al-Hudā*, 6:71, 74). 
 
-Upon confirmation of their disposition, Muḥammad led his thirty horsemen in a decisive dawn charge (*Subul al-Hudā*, 6:71). Ten warriors of Banū Bakr were slain, while the rest scattered into the rugged countryside. The detachment rounded up the vast herds of camels and sheep (*al-naʿam wal-shāʾ*) and commenced an immediate strategic withdrawal toward Medina, anticipating pursuit (*khāfa al-ṭalab*) (*Subul al-Hudā*, 6:71).
+Upon confirmation of their disposition, Muḥammad led his thirty horsemen in a decisive dawn charge (*Subul al-Hudā*, 6:71). Ten warriors of Banū Bakr were slain, while the rest scattered into the rugged countryside. The detachment rounded up the vast herds of camels and sheep (*al-naʿam wal-shāʾ*) and commenced an immediate strategic withdrawal toward Madīnah, anticipating pursuit (*khāfa al-ṭalab*) (*Subul al-Hudā*, 6:71).
 
-Driving the livestock relentlessly through Dariyyah and al-ʿAddāsah, the sheep slowed their pace upon reaching **al-Rabadhah** (*Subul al-Hudā*, 6:71, 74). Muḥammad b. Maslamah stationed a guard detachment over the sheep to shepherd them carefully, while he hastened forward with the camels to ensure the safety of the main prize, re-entering Medina on the final night of al-Muḥarram after a total absence of nineteen nights (*Subul al-Hudā*, 6:71). 
+Driving the livestock relentlessly through Dariyyah and al-ʿAddāsah, the sheep slowed their pace upon reaching **al-Rabadhah** (*Subul al-Hudā*, 6:71, 74). Muḥammad b. Maslamah stationed a guard detachment over the sheep to shepherd them carefully, while he hastened forward with the camels to ensure the safety of the main prize, re-entering Madīnah on the final night of al-Muḥarram after a total absence of nineteen nights (*Subul al-Hudā*, 6:71). 
 
 Upon their arrival, the Prophet ﷺ set aside the fifth (*khumus*) for the public treasury and divided the remaining four-fifths among the expeditionary force, valuing each slaughtered camel as equivalent to ten sheep (*fa-ʿadalū al-jazūra bi-ʿashrin min al-ghanam*) (*Subul al-Hudā*, 6:71).
 
 ## 4. The Interception of Thumāmah b. Uthāl
 
-During the patrol operations across the Najd roads in that same month of al-Muḥarram 6 AH, the Muslim cavalry apprehended a noble traveler traveling without escort (*Subul al-Hudā*, 6:71; *al-Iṣābah*, 1:525). Unaware of his identity, they brought him into Medina and bound him securely to one of the pillars of the Prophetic Mosque (*Subul al-Hudā*, 6:71).
+During the patrol operations across the Najd roads in that same month of al-Muḥarram 6 AH, the Muslim cavalry apprehended a noble traveler traveling without escort (*Subul al-Hudā*, 6:71; *al-Iṣābah*, 1:525). Unaware of his identity, they brought him into Madīnah and bound him securely to one of the pillars of the Prophetic Mosque (*Subul al-Hudā*, 6:71).
 
 When the Prophet ﷺ came into the Mosque, he immediately recognized him and said to the Companions:
 > «أتدرون من أخذتم؟ هذا ثمامة بن أثال الحنفي، أحسنوا إسارة»

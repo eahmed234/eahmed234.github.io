@@ -35,7 +35,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 6, pp. 94–95); *al-Iṣ�
 - Upon arrival, ʿAbd al-Raḥmān proclaimed the Islamic message to the inhabitants of Dūmat al-Jandal for three consecutive days. On the third day, al-Aṣbagh embraced Islam, followed by many of Banū Kalb, while those who chose to maintain their Christian faith concluded a treaty to pay the *jizyah* poll-tax (*Subul al-Hudā*, 6:94; *al-Iṣābah*, 1:346; 8:56).
 
 ## 3. Matrimonial Alliance & Offspring
-- In execution of the Prophet’s ﷺ directive, ʿAbd al-Raḥmān b. ʿAwf married al-Aṣbagh's daughter, **[[Tumāḍir bint al-Aṣbagh]]**, bringing her to Medina (*Subul al-Hudā*, 6:94–95; *al-Iṣābah*, 1:346).
+- In execution of the Prophet’s ﷺ directive, ʿAbd al-Raḥmān b. ʿAwf married al-Aṣbagh's daughter, **[[Tumāḍir bint al-Aṣbagh]]**, bringing her to Madīnah (*Subul al-Hudā*, 6:94–95; *al-Iṣābah*, 1:346).
 - Through this union, al-Aṣbagh became the maternal grandfather of the celebrated scholar and jurist **[[Abū Salamah b. ʿAbd al-Raḥmān]]**, cementing an enduring alliance between Banū Zuhrah of Quraysh and the Quḍāʿite tribes of northern Arabia (*Subul al-Hudā*, 6:95; *al-Iṣābah*, 8:56).
 
 ## 4. References

@@ -30,12 +30,12 @@ Khārijah b. Zayd was a noble chieftain of the Banū al-Ḥārith b. al-Khazraj 
   - Father of [[Ḥabībah bint Khārijah]] ﵂, who was married to **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*al-Iṣābah*, 2:190; 8:80). When Abū Bakr was on his deathbed in 13 AH, he famously said: *"The child carried in the womb of the daughter of Khārijah, I perceive that she is a girl"*—and she gave birth to his posthumous daughter, Umm Kulthūm bint Abī Bakr (*al-Iṣābah*, 8:80; *Subul al-Hudā*, 3:266). Following Abū Bakr's passing, Isāf b. ʿUtbah b. ʿAmr married Ḥabībah (*al-Iṣābah*, 8:80).
 
 ## 2. Early Conversion and the Pledge of al-ʿAqabah
-Khārijah b. Zayd was among the earliest leaders of the Khazraj to accept Islam in Medina. He participated in the Second Pledge of al-ʿAqabah (**[[Bayʿat al-ʿAqabah al-Thāniyah]]**) alongside seventy-three men and two women of the Anṣār, pledging life and wealth to protect the Messenger of Allāh [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ (*Subul al-Hudā*, 3:215; *al-Iṣābah*, 2:190).
+Khārijah b. Zayd was among the earliest leaders of the Khazraj to accept Islam in Madīnah. He participated in the Second Pledge of al-ʿAqabah (**[[Bayʿat al-ʿAqabah al-Thāniyah]]**) alongside seventy-three men and two women of the Anṣār, pledging life and wealth to protect the Messenger of Allāh [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ (*Subul al-Hudā*, 3:215; *al-Iṣābah*, 2:190).
 
 ## 3. Fraternal Brotherhood (*al-Muʾākhāh*) with Abū Bakr
-Upon the **[[al-Hijrah ilā al-Madīnah|Hijrah]]** to Medina, the Prophet ﷺ enacted the sacred fraternal covenant (**[[al-Muʾākhāh]]**) between the Emigrants and the Anṣār, formally pairing Khārijah b. Zayd in brotherhood with **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*Subul al-Hudā*, 3:360, 363; *al-Iṣābah*, 2:190).
+Upon the **[[al-Hijrah ilā al-Madīnah|Hijrah]]** to Madīnah, the Prophet ﷺ enacted the sacred fraternal covenant (**[[al-Muʾākhāh]]**) between the Emigrants and the Anṣār, formally pairing Khārijah b. Zayd in brotherhood with **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*Subul al-Hudā*, 3:360, 363; *al-Iṣābah*, 2:190).
 
-Abū Bakr took up residence in Khārijah's home in the suburban district of **al-Sunḥ** in the upper elevations of Medina (*Subul al-Hudā*, 3:266). This profound fraternal alliance was further cemented by Abū Bakr's marriage to Khārijah's daughter, Ḥabībah (*al-Iṣābah*, 2:190).
+Abū Bakr took up residence in Khārijah's home in the suburban district of **al-Sunḥ** in the upper elevations of Madīnah (*Subul al-Hudā*, 3:266). This profound fraternal alliance was further cemented by Abū Bakr's marriage to Khārijah's daughter, Ḥabībah (*al-Iṣābah*, 2:190).
 
 ## 4. Battle of Badr (2 AH)
 Khārijah b. Zayd participated in **[[Ghazwat Badr al-Kubrā]]** in Ramaḍān 2 AH, fighting valiantly in the ranks of the Anṣār against the polytheists of Quraysh (*Subul al-Hudā*, 4:98). His name is permanently enshrined in the canonical register of the 313 Badri champions documented by Mūsā b. ʿUqbah, Ibn Isḥāq, and Imām al-Ṣāliḥī (*Subul al-Hudā*, 4:98; *al-Iṣābah*, 2:190).

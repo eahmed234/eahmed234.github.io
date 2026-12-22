@@ -15,7 +15,7 @@ adversaries:
 strength_muslim: 130 men
 casualties_enemy: "Combatants who resisted were slain; no prisoners taken"
 casualties_muslim: 0
-booty: "Camels and sheep safely escorted to Medina"
+booty: "Camels and sheep safely escorted to Madīnah"
 location: "al-Mayfaʿah (beyond Baṭn Nakhl toward al-Nuqrah in Najd)"
 primary_source: "*Subul al-Hudā*, 6:133–134"
 ---
@@ -25,9 +25,9 @@ primary_source: "*Subul al-Hudā*, 6:133–134"
 
 ## 1. Strategic Context & Mandate
 
-Following the conquest of Khaybar and the stabilization of the northern valleys in 7 AH, nomadic clans of Ghaṭafān continued to pose security concerns along the eastern desert approaches to Medina (*Subul al-Hudā*, 6:133). 
+Following the conquest of Khaybar and the stabilization of the northern valleys in 7 AH, nomadic clans of Ghaṭafān continued to pose security concerns along the eastern desert approaches to Madīnah (*Subul al-Hudā*, 6:133). 
 
-In Ramaḍān 7 AH, the freedman of the Prophet ﷺ, **Yasār**, reported precise actionable intelligence regarding a point of vulnerability (*ghirrah*) among the clans of **Banū ʿUwāl** and **Banū ʿAbd b. Thaʿlabah** encamped at **al-Mayfaʿah** (*Subul al-Hudā*, 6:133). Al-Mayfaʿah was situated deep within Najd, beyond Baṭn Nakhl toward al-Nuqrah, approximately eight postal stages (*thamāniyat burud*) from Medina (*Subul al-Hudā*, 6:133).
+In Ramaḍān 7 AH, the freedman of the Prophet ﷺ, **Yasār**, reported precise actionable intelligence regarding a point of vulnerability (*ghirrah*) among the clans of **Banū ʿUwāl** and **Banū ʿAbd b. Thaʿlabah** encamped at **al-Mayfaʿah** (*Subul al-Hudā*, 6:133). Al-Mayfaʿah was situated deep within Najd, beyond Baṭn Nakhl toward al-Nuqrah, approximately eight postal stages (*thamāniyat burud*) from Madīnah (*Subul al-Hudā*, 6:133).
 
 The Prophet ﷺ commissioned a strike force of **one hundred and thirty (130) men**, placing them under the seasoned veteran commander **[[Ghālib b. ʿAbdillāh al-Laythī]]** ﵁, with Yasār serving as primary desert scout and guide (*Subul al-Hudā*, 6:133).
 
@@ -39,9 +39,9 @@ Executing a unified, simultaneous charge, the 130 Muslims struck the central qua
 
 Following the strict military regulations of the Prophet ﷺ against taking non-combatants, Ghālib took no captives (*wa-lam yaʾsirū aḥadā*) (*Subul al-Hudā*, 6:133).
 
-## 3. Recovery of Flocks & Return to Medina
+## 3. Recovery of Flocks & Return to Madīnah
 
-The detachment secured the pasturing herds of camels and sheep (*al-naʿam wal-shāʾ*) and withdrew steadily along the homeward track to Medina (*Subul al-Hudā*, 6:133). The column arrived safely in Medina without losing a single Muslim warrior (*Subul al-Hudā*, 6:133).
+The detachment secured the pasturing herds of camels and sheep (*al-naʿam wal-shāʾ*) and withdrew steadily along the homeward track to Madīnah (*Subul al-Hudā*, 6:133). The column arrived safely in Madīnah without losing a single Muslim warrior (*Subul al-Hudā*, 6:133).
 
 > [!NOTE]
 > Imām al-Ṣāliḥī clarifies a common historiographical confusion: Ibn Saʿd and subsequent chroniclers stated that it was during this expedition that [[Usāmah b. Zayd]] ﵁ killed Nahīk b. Mirdās after the latter had proclaimed *"Lā ilāha illā Allāh"*, prompting the Prophet's famous rebuke: *«Afalā shaqqaqta ʿan qalbihi?»* (*"Did you tear open his heart to know whether he was truthful or lying?"*). Al-Ṣāliḥī demonstrates that this famous event actually occurred during **Sariyyat al-Ḥuraqāt** under Usāmah's command, not at al-Mayfaʿah (*Subul al-Hudā*, 6:133).

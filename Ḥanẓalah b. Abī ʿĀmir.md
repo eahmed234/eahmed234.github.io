@@ -29,7 +29,7 @@ His father was ʿAmr b. Ṣayfī, known in the Jahiliyyah as *al-Rāhib* (the mo
 On the night before Uḥud, Ḥanẓalah wed Jamīlah bint ʿAbdillāh b. Ubayy b. Salūl, the sister of **[[ʿAbdullāh b. ʿAbdillāh b. Ubayy]]** ﵁ (*al-Iṣābah*, 8:67, 70; *Subul al-Hudā*, 4:213). She conceived his son, ʿAbdullāh b. Ḥanẓalah, who was born posthumously and grew up to become a prominent Anṣārī leader (*al-Iṣābah*, 4:59; 7:217). Following Ḥanẓalah's martyrdom, Jamīlah married Thābit b. Qays, and later Mālik b. al-Dukhshum (*al-Iṣābah*, 8:67, 70).
 
 ## 2. The Nuptial Night and the Call to Arms
-On the eve of **[[Ghazwat Uḥud]]**, Ḥanẓalah obtained permission from the Prophet ﷺ to spend his wedding night in Medina with his bride (*Subul al-Hudā*, 4:213). 
+On the eve of **[[Ghazwat Uḥud]]**, Ḥanẓalah obtained permission from the Prophet ﷺ to spend his wedding night in Madīnah with his bride (*Subul al-Hudā*, 4:213). 
 
 At dawn, after the morning prayer, as he was with his wife, he entered a state of major ritual impurity (*janābah*) (*Subul al-Hudā*, 4:213). Suddenly hearing the urgent war-shout (*al-hātifah / al-hayʿah*) summoning the believers to battle, Ḥanẓalah did not delay even to perform ritual bathing (*ghusl*); he grasped his armor and weapons and sprinted directly to Mount Uḥud (*al-Iṣābah*, 2:119; *Subul al-Hudā*, 4:213).
 

@@ -15,7 +15,7 @@ tags:
 clan: "[[Banū Makhzūm]] (Quraysh)"
 lineage: "al-Walīd b. al-Walīd b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī"
 kinship: "Brother of [[Khālid b. al-Walīd]], nephew of Abū Jahl, cousin of Umm Salamah"
-death: "Died at Biʾr Abī ʿUtbah near Medina following his escape from Makkah"
+death: "Died at Biʾr Abī ʿUtbah near Madīnah following his escape from Makkah"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 226–227; vol. 4, p. 246; vol. 10, p. 219); *al-Iṣābah*, 6:484–485 (no. 9172)"
 ---
 
@@ -33,7 +33,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 226–227; vol. 4, 
 
 ## 2. Captivity at Badr & Conversion
 
-Al-Walīd was compelled to march out with the polytheists of Quraysh at **[[Ghazwat Badr al-Kubrā]]** (2 AH), where he was captured by the Muslims (*al-Iṣābah*, 6:484). His brothers Khālid b. al-Walīd and Hishām b. al-Walīd travelled to Medina to pay his ransom.
+Al-Walīd was compelled to march out with the polytheists of Quraysh at **[[Ghazwat Badr al-Kubrā]]** (2 AH), where he was captured by the Muslims (*al-Iṣābah*, 6:484). His brothers Khālid b. al-Walīd and Hishām b. al-Walīd travelled to Madīnah to pay his ransom.
 
 Immediately following the payment of his ransom and release, al-Walīd embraced Islam (*al-Iṣābah*, 6:484). When reproached by his brothers as to why he did not accept Islam before paying the ransom, he replied with aristocratic pride and sincerity:
 > «كَرِهْتُ أَنْ يَظُنُّوا بِي أَنِّي جَزِعْتُ مِنَ الْأَسْرِ!»
@@ -53,15 +53,15 @@ During his prolonged imprisonment and torment in Makkah alongside fellow believe
 
 ## 4. The Rescue of ʿAyyāsh and Hishām
 
-When the Messenger of Allāh ﷺ asked his Companions in Medina: *«Who will bring me ʿAyyāsh b. Abī Rabīʿah and Hishām b. al-ʿĀṣ?»*, al-Walīd b. al-Walīd stepped forward: *«I am your man for them, O Messenger of Allāh!»* (*Subul al-Hudā*, 3:226).
+When the Messenger of Allāh ﷺ asked his Companions in Madīnah: *«Who will bring me ʿAyyāsh b. Abī Rabīʿah and Hishām b. al-ʿĀṣ?»*, al-Walīd b. al-Walīd stepped forward: *«I am your man for them, O Messenger of Allāh!»* (*Subul al-Hudā*, 3:226).
 
 Al-Walīd infiltrated Makkah in secret:
 - He shadowed a woman carrying provisions until he located where the two companions were locked in an unroofed dwelling (*Subul al-Hudā*, 3:227).
 - At nightfall, he scaled the wall, placed a sharp white flint stone (*marwah*) beneath their iron shackles, and severed their fetters with his sword (earning his sword the name *Dhū al-Marwah*) (*Subul al-Hudā*, 3:227).
-- He mounted both companions upon his camel and led them towards Medina. During the flight, he struck his toe on a rock and bled, improvising the famous lines:
+- He mounted both companions upon his camel and led them towards Madīnah. During the flight, he struck his toe on a rock and bled, improvising the famous lines:
 > «هَلْ أَنْتِ إِلَّا إِصْبَعٌ دَمِيتِ ... وَفِي سَبِيلِ اللَّهِ مَا لَقِيتِ»
 > *"Are you anything but a finger that bled? And in the path of Allāh was what you met!"* (*Subul al-Hudā*, 3:227).
-He brought both safely into Medina to the presence of the Messenger of Allāh ﷺ (*Subul al-Hudā*, 3:227).
+He brought both safely into Madīnah to the presence of the Messenger of Allāh ﷺ (*Subul al-Hudā*, 3:227).
 
 ---
 
@@ -71,9 +71,9 @@ Al-Walīd escaped from Makkah to join the Prophet ﷺ around the time of the Com
 > «لَوْ أَتَانَا خَالِدٌ لَأَكْرَمْنَاهُ، وَمَا مِثْلُهُ سَقَطَ عَلَيْهِ الْإِسْلَامُ فِي عَقْلٍ!»
 > *"Had Khālid come to us, we would surely have honored him; a man of his intellect could not remain ignorant of Islam!"* (*al-Iṣābah*, 6:485).
 
-Al-Walīd wrote these words in an urgent letter to his brother Khālid, which directly catalyzed Khālid's decision to embrace Islam and migrate to Medina (*al-Iṣābah*, 6:485).
+Al-Walīd wrote these words in an urgent letter to his brother Khālid, which directly catalyzed Khālid's decision to embrace Islam and migrate to Madīnah (*al-Iṣābah*, 6:485).
 
-Shortly following his escape or arrival near Medina, al-Walīd passed away at Biʾr Abī ʿUtbah from the exhaustion and wounds of his journey (*al-Iṣābah*, 6:485). His cousin [[Umm Salamah]] ﵂ eulogized him in poignant verses recorded in the classical traditions:
+Shortly following his escape or arrival near Madīnah, al-Walīd passed away at Biʾr Abī ʿUtbah from the exhaustion and wounds of his journey (*al-Iṣābah*, 6:485). His cousin [[Umm Salamah]] ﵂ eulogized him in poignant verses recorded in the classical traditions:
 > «يَا عَيْنُ فَابْكِي لِلْوَلِيدِ ... بْنِ الْوَلِيدِ بْنِ الْمُغِيرَةِ»
 > «قَدْ كَانَ غَيْثًا فِي السِّنِينَ ... وَرَحْمَةً فِينَا مُنِيرَةً»
 > *"O weeping eye, weep for al-Walīd, the son of al-Walīd b. al-Mughīrah! He was a torrential rain in drought, and a radiant mercy among us..."* (*al-Iṣābah*, 6:485).

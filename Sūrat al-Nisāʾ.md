@@ -25,7 +25,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 286, 320; vol. 4, p
 
 ## 1. Overview and Sīrah Significance
 
-**Sūrat al-Nisāʾ** is the fourth sūrah of the Qurʾān, comprising one hundred and seventy-six verses. Revealed primarily in Medina from 3 AH onwards following [[Ghazwat Uḥud]], the sūrah establishes the legal and ethical framework for the emergent Muslim state. Within the biographical context of the Prophetic mission (*al-Sīrah al-Nabawiyyah*), its verses directly address critical turning points: the moral crisis of the hypocrites who deserted at Uḥud, the inviolability of trust demonstrated at the restoration of the keys of the Kaʿbah during [[Fatḥ Makkah]], the codification of the prayer of fear (*Ṣalāt al-Khawf*) during military confrontation, and strict prohibitions against battlefield rashness and shedding forbidden blood.
+**Sūrat al-Nisāʾ** is the fourth sūrah of the Qurʾān, comprising one hundred and seventy-six verses. Revealed primarily in Madīnah from 3 AH onwards following [[Ghazwat Uḥud]], the sūrah establishes the legal and ethical framework for the emergent Muslim state. Within the biographical context of the Prophetic mission (*al-Sīrah al-Nabawiyyah*), its verses directly address critical turning points: the moral crisis of the hypocrites who deserted at Uḥud, the inviolability of trust demonstrated at the restoration of the keys of the Kaʿbah during [[Fatḥ Makkah]], the codification of the prayer of fear (*Ṣalāt al-Khawf*) during military confrontation, and strict prohibitions against battlefield rashness and shedding forbidden blood.
 
 ---
 
@@ -37,7 +37,7 @@ The following table documents the specific verses of Sūrat al-Nisāʾ cited and
 | :--- | :--- | :--- | :--- |
 | **4:29** | ﴿وَلَا تَقْتُلُوا أَنفُسَكُمْ ۚ إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا﴾ | Invoked by [[ʿAmr b. al-ʿĀṣ]] ﵁ when leading the prayer in severe cold during [[Ghazwat Dhāt al-Salāsil]] by performing *tayammum* instead of *ghusl*, which the Prophet ﷺ affirmed with laughter. | *Subul al-Hudā*, 6:170 |
 | **4:58** | ﴿إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا...﴾ | Revealed concerning [[ʿUthmān b. Ṭalḥah]] at [[Fatḥ Makkah]] when the Prophet ﷺ returned the custody key of the Kaʿbah to him and Banū Shaybah, declaring it perpetual. | *Subul al-Hudā*, 5:244–245 |
-| **4:77** | ﴿أَلَمْ تَرَ إِلَى الَّذِينَ قِيلَ لَهُمْ كُفُّوا أَيْدِيَكُمْ وَأَقِيمُوا الصَّلَاةَ...﴾ | Commentary upon those believers who longed for combat while in Makkah yet experienced fear when warfare was subsequently prescribed in Medina. | *Subul al-Hudā*, 4:77 |
+| **4:77** | ﴿أَلَمْ تَرَ إِلَى الَّذِينَ قِيلَ لَهُمْ كُفُّوا أَيْدِيَكُمْ وَأَقِيمُوا الصَّلَاةَ...﴾ | Commentary upon those believers who longed for combat while in Makkah yet experienced fear when warfare was subsequently prescribed in Madīnah. | *Subul al-Hudā*, 4:77 |
 | **4:88** | ﴿فَمَا لَكُمْ فِي الْمُنَافِقِينَ فِئَتَيْنِ وَاللَّهُ أَرْكَسَهُم بِمَا كَسَبُوا...﴾ | Revealed when the Companions differed into two factions concerning the hypocrites under [[ʿAbdullāh b. Ubayy b. Salūl]] who deserted the army on the march to [[Ghazwat Uḥud]]. | *Subul al-Hudā*, 4:189 |
 | **4:94** | ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا ضَرَبْتُمْ فِي سَبِيلِ اللَّهِ فَتَبَيَّنُوا وَلَا تَقُولُوا لِمَنْ أَلْقَىٰ إِلَيْكُمُ السَّلَامَ لَسْتَ مُؤْمِنًا...﴾ | Revealed when a party on expedition (Miḥlam b. Jaththāmah at [[Sariyyat Baṭn Iḍam]], and similarly narrated regarding [[al-Miqdād b. ʿAmr]]) slew a man who greeted them with *salām* and proclaimed the Shahādah. | *Subul al-Hudā*, 6:190, 6:233 |
 | **4:97** | ﴿إِنَّ الَّذِينَ تَوَفَّاهُمُ الْمَلَائِكَةُ ظَالِمِي أَنفُسِهِمْ... أَلَمْ تَكُنْ أَرْضُ اللَّهِ وَاسِعَةً فَتُهَاجِرُوا فِيهَا...﴾ | Revealed concerning those who remained in Makkah without migrating despite ability, and were coerced into marching out with Quraysh and fell at [[Ghazwat Badr al-Kubrā]]. | *Subul al-Hudā*, 3:286, 3:320; 4:77 |
@@ -63,7 +63,7 @@ When the Prophet ﷺ mobilized for [[Ghazwat Uḥud]], the arch-hypocrite [[ʿAb
 > *"What is the matter with you that you are two factions concerning the hypocrites, while Allāh has cast them back because of what they earned?"* (4:88).
 Following this revelation, the Prophet ﷺ said:
 > «إِنَّهَا طَيْبَةُ، وَإِنَّهَا تَنْفِي الْخَبَثَ كَمَا تَنْفِي النَّارُ خَبَثَ الْفِضَّةِ»
-> *"Verily Medina is Ṭaybah (pure), and it purges impurities just as fire purges the dross of silver"* (*Subul al-Hudā*, 4:189).
+> *"Verily Madīnah is Ṭaybah (pure), and it purges impurities just as fire purges the dross of silver"* (*Subul al-Hudā*, 4:189).
 
 ### Inviolability of Blood and Verification in War (4:94)
 During military expeditions, Muslims were dispatched across the plains of the Ḥijāz and Najd. In [[Sariyyat Baṭn Iḍam]], Miḥlam b. Jaththāmah encountered ʿĀmir b. al-Aḍbaṭ, who saluted the troop with the Islamic greeting of peace. Impelled by a pre-Islamic blood grievance, Miḥlam slew him and took his camel. When the news reached the Messenger of Allāh ﷺ, he expressed intense displeasure, and Allāh revealed verse 4:94 commanding believers to verify reports diligently (*fa-tabayyanū*) and forbidding the slaughter of any person who offers peace seeking worldly goods (*Subul al-Hudā*, 6:190, 6:233).

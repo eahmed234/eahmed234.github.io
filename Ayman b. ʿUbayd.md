@@ -32,9 +32,9 @@ primary_source: "*al-Iṣābah* (vol. 1, p. 317, entry 395; vol. 2, p. 131, entr
 - **Maternal Brother**: Maternal brother to **[[Usāmah b. Zayd]]** ﵁ (*Ḥibb Rasūlillāh*), who was born to Umm Ayman after her subsequent marriage to Zayd b. Ḥārithah ﵁ (*al-Iṣābah*, 1:317).
 - **Progeny**: Father of **al-Ḥajjāj b. Ayman** (who possessed the status of seeing the Prophet ﷺ in his infancy) (*al-Iṣābah*, 2:131).
 
-## 2. Early Milestones & Life in Medina
+## 2. Early Milestones & Life in Madīnah
 - Raised intimately within the blessed household of the Prophet ﷺ owing to the unique, venerated status of his mother Umm Ayman.
-- Emigrated to Medina, living in constant service alongside his brother Usāmah and the household of the Prophet ﷺ (*al-Iṣābah*, 1:317).
+- Emigrated to Madīnah, living in constant service alongside his brother Usāmah and the household of the Prophet ﷺ (*al-Iṣābah*, 1:317).
 
 ## 3. Steadfast Defense & Martyrdom at Ḥunayn (8 AH)
 - In Shawwāl 8 AH, Ayman marched in the Muslim army to the Valley of **[[Ghazwat Ḥunayn]]**.

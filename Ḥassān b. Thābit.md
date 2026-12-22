@@ -42,7 +42,7 @@ primary_source: "*al-Iṣābah* (vol. 2, pp. 55–57, entry 1709); [[Subul al-Hu
 
 ## 4. Longevity & Death
 - Lived a lifespan of exceptional longevity, universally recorded as living sixty years in the Jāhiliyyah and sixty years in Islam (*al-Iṣābah*, 2:56–57).
-- Passed away in Medina; dates recorded by classical authorities include 40 AH, 50 AH, and 54 AH (*al-Iṣābah*, 2:56).
+- Passed away in Madīnah; dates recorded by classical authorities include 40 AH, 50 AH, and 54 AH (*al-Iṣābah*, 2:56).
 
 ## 5. References
 1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 2, pp. 55–57 (entry 1709).

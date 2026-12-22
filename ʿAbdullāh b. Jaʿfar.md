@@ -40,7 +40,7 @@ Following the martyrdom of his father Jaʿfar at [[Ghazwat Muʾtah]] in 8 AH, th
 
 - **Supplication for Commerce**: The Prophet ﷺ stroked young ʿAbdullāh's head, took him by the hand, and made the famous triple supplication:
   > «اللَّهمّ اخلف جعفرا في أهله، وبارك لعبد اللَّه في صفقة يمينه... وأنا وليّهم في الدّنيا والآخرة»
-  > *"O Allah, succeed Jaʿfar in his family, and bless ʿAbdullāh in the transaction of his right hand! I am their guardian in this world and the Hereafter."* (*al-Iṣābah*, 4:37).
+  > *"O Allāh, succeed Jaʿfar in his family, and bless ʿAbdullāh in the transaction of his right hand! I am their guardian in this world and the Hereafter."* (*al-Iṣābah*, 4:37).
 - **Physical Resemblance**: The Prophet ﷺ praised him saying:
   > «وأمّا عبد اللَّه فيشبه خلقي وخلقي»
   > *"As for ʿAbdullāh, he resembles my physical form and my moral character."* (*al-Iṣābah*, 4:37).

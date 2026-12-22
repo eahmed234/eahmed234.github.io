@@ -45,10 +45,10 @@ The Prophet ﷺ replied with his historic diplomatic message:
 
 Budayl returned to Makkah and addressed the assembly of Quraysh, urging restraint: *«O company of Quraysh, you are acting with hasty recklessness against this man! He has not come for battle; he has come solely to visit and venerate this Sacred House!»* (*Subul al-Hudā*, 5:41). Although initial hotheads among Quraysh insulted Budayl, his intervention opened the door for subsequent negotiations (*Subul al-Hudā*, 5:41).
 
-### The Breach of the Treaty & The Appeal to Medina (8 AH)
+### The Breach of the Treaty & The Appeal to Madīnah (8 AH)
 In late 8 AH, when Banū Bakr (allies of Quraysh) attacked Banū Khuzāʿah in a nocturnal massacre at the watering place of al-Watīr with covert Qurashī arms and personnel, the Treaty of Ḥudaybiyah was shattered (*Subul al-Hudā*, 5:200). 
 
-Budayl b. Warqāʾ and ʿAmr b. Sālim al-Khuzāʿī galloped non-stop to Medina to plead their covenant before the Prophet ﷺ (*Subul al-Hudā*, 5:202). The Prophet ﷺ pledged Divine assistance to Banū Khuzāʿah, directly precipitating **[[Fatḥ Makkah]]** (*Subul al-Hudā*, 5:203).
+Budayl b. Warqāʾ and ʿAmr b. Sālim al-Khuzāʿī galloped non-stop to Madīnah to plead their covenant before the Prophet ﷺ (*Subul al-Hudā*, 5:202). The Prophet ﷺ pledged Divine assistance to Banū Khuzāʿah, directly precipitating **[[Fatḥ Makkah]]** (*Subul al-Hudā*, 5:203).
 
 ### Conversion & The Conquest of Makkah (8 AH)
 Budayl embraced Islam prior to or during the march on Makkah at Marr al-Ẓahrān (*al-Iṣābah*, 1:409). 

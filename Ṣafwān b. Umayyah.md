@@ -94,7 +94,7 @@ In *Ṣaḥīḥ Muslim*, Ṣafwān recounted his transformation:
 ---
 
 ## 5. Later Life & Passing
-Ṣafwān b. Umayyah briefly resided in Medina with **[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]** ﵁, before the Prophet ﷺ permitted him to return to Makkah (*al-Iṣābah*, 3:350). He remained in Makkah as one of its most respected elders and philanthropists.
+Ṣafwān b. Umayyah briefly resided in Madīnah with **[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]** ﵁, before the Prophet ﷺ permitted him to return to Makkah (*al-Iṣābah*, 3:350). He remained in Makkah as one of its most respected elders and philanthropists.
 
 - **Passing**: Ṣafwān passed away in Makkah around the time of the martyrdom of ʿUthmān or the early caliphate of Muʿāwiyah (in the year forty-one or forty-two AH) (*al-Iṣābah*, 3:350).
 

@@ -41,7 +41,7 @@ Beyond Quraysh, other great clans of Kinānah held expansive territories across 
 - **Banū Damrah** and **Banū Layth** — Inhabitants of the commercial caravan crossroads.
 
 ### The Chieftaincy of Abū Sufyān over Kinānah
-When Abū Sufyān b. Ḥarb traveled to Medina seeking to renew the Treaty of Ḥudaybiyah after the treaty breach, ʿAlī b. Abī Ṭālib ﵁ famously pointed to his preeminent regional authority, stating:
+When Abū Sufyān b. Ḥarb traveled to Madīnah seeking to renew the Treaty of Ḥudaybiyah after the treaty breach, ʿAlī b. Abī Ṭālib ﵁ famously pointed to his preeminent regional authority, stating:
 > «أَنْتَ سَيِّدُ بَنِي كِنَانَةَ، فَأَجِرْ بَيْنَ النَّاسِ!»
 > *"You are the paramount master of Banū Kinānah; announce protection among the people!"* (*Subul al-Hudā*, 5:208).
 

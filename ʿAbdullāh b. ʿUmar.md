@@ -16,19 +16,19 @@ birth: "3 after Prophetic mission (3 BH / ~613 CE, Makkah)"
 death: 73 AH (Makkah, aged 84; buried at Dhū Ṭuwā)
 kunya: Abū ʿAbd al-Raḥmān
 lineage: "Banū ʿAdī (Quraysh); son of [[ʿUmar b. al-Khaṭṭāb]] ﵁"
-notable_status: "Master traditionist; supreme exemplar of literal Prophetic emulation (ittibāʿ al-āthār); foremost scrupulous jurist of Medina"
+notable_status: "Master traditionist; supreme exemplar of literal Prophetic emulation (ittibāʿ al-āthār); foremost scrupulous jurist of Madīnah"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 24, 185; vol. 5, pp. 49, 115, 208, 430; vol. 11, pp. 331–333); [[al-Iṣābah]] (vol. 4, pp. 155–161, no. 4852)"
 ---
 
 # ʿAbdullāh b. ʿUmar (عبد الله بن عمر) ﵄
-*Abū ʿAbd al-Raḥmān al-ʿAdawī — The Master of the Sunnah, Scrupulous Jurist of Medina, and Paragon of Prophetic Emulation*
+*Abū ʿAbd al-Raḥmān al-ʿAdawī — The Master of the Sunnah, Scrupulous Jurist of Madīnah, and Paragon of Prophetic Emulation*
 
 ## 1. Lineage, Clan & Household Descent
 He is ʿAbdullāh b. ʿUmar b. al-Khaṭṭāb b. Nufayl b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbdillāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb al-Qurashī al-ʿAdawī (kunya: Abū ʿAbd al-Raḥmān) (*al-Iṣābah*, 4:155, no. 4852; *Subul al-Hudā*, 11:331). He was the eldest son of the Second Rightly Guided Caliph, **[[ʿUmar b. al-Khaṭṭāb]]** ﵁. See **[[Banū ʿAdī]]**.
 
 His mother was **Zaynab bint Maẓʿūn al-Jumaḥiyyah**, the noble sister of the foremost ascetic Companion ʿUthmān b. Maẓʿūn ﵁ and Qudāmah b. Maẓʿūn ﵁ (*al-Iṣābah*, 4:156). See **[[Banū Jumaḥ]]**. Through his mother, he was the full brother of Umm al-Muʾminīn **[[Ḥafṣah bint ʿUmar]]** ﵂, wedded to the Messenger of Allāh ﷺ, and of ʿAbd al-Raḥmān b. ʿUmar the elder (*al-akbar*) (*al-Iṣābah*, 4:156).
 
-ʿAbdullāh was born in Mecca in the third year following the commencement of the Prophetic mission (3 BH / ~613 CE) (*al-Iṣābah*, 4:156). He embraced Islam as a boy alongside his father and performed the Hijrah to Medina at the age of ten (*al-Iṣābah*, 4:156).
+ʿAbdullāh was born in Makkah in the third year following the commencement of the Prophetic mission (3 BH / ~613 CE) (*al-Iṣābah*, 4:156). He embraced Islam as a boy alongside his father and performed the Hijrah to Madīnah at the age of ten (*al-Iṣābah*, 4:156).
 
 ## 2. Military Mobilization & The Age of Majority
 - **Inspection at Badr and Uḥud**: Burning with desire to defend the Prophet ﷺ, ʿAbdullāh presented himself for military inspection on the eve of **[[Ghazwat Badr al-Kubrā]]** (2 AH) at age thirteen, and again at **[[Ghazwat Uḥud]]** (3 AH) at age fourteen; on both occasions, the Messenger of Allāh ﷺ inspected him and turned him back due to his youthful age (*al-Iṣābah*, 4:156; *Subul al-Hudā*, 4:24, 185).
@@ -57,9 +57,9 @@ Despite his towering knowledge, Ibn ʿUmar was extraordinarily cautious in issui
 
 During the civil dissensions (*fitnah*) that arose following the martyrdom of **[[ʿUthmān b. ʿAffān]]** ﵁, Ibn ʿUmar adopted strict political neutrality, resolutely refusing the caliphate when offered to him and declining to draw his sword against any Muslim (*al-Iṣābah*, 4:158).
 
-He lived in profound detachment from worldly wealth, immediately distributing gifts and coins to the destitute of Medina; whenever he saw a slave from his household praying sincerely, he would set him free for the sake of Allāh (*al-Iṣābah*, 4:159).
+He lived in profound detachment from worldly wealth, immediately distributing gifts and coins to the destitute of Madīnah; whenever he saw a slave from his household praying sincerely, he would set him free for the sake of Allāh (*al-Iṣābah*, 4:159).
 
-ʿAbdullāh b. ʿUmar passed away in Mecca in 73 AH (or 74 AH) at the venerable age of eighty-four (or eighty-six) years (*al-Iṣābah*, 4:156; *Subul al-Hudā*, 11:333). He was buried at Dhū Ṭuwā (or al-Muḥaṣṣab), revered as the final surviving Companion in the holy city of Mecca.
+ʿAbdullāh b. ʿUmar passed away in Makkah in 73 AH (or 74 AH) at the venerable age of eighty-four (or eighty-six) years (*al-Iṣābah*, 4:156; *Subul al-Hudā*, 11:333). He was buried at Dhū Ṭuwā (or al-Muḥaṣṣab), revered as the final surviving Companion in the holy city of Makkah.
 
 ## 6. References
 1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 155–161, no. 4852 (*Tarjamatu ʿAbdillāh b. ʿUmar*).

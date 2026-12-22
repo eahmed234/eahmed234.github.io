@@ -42,7 +42,7 @@ A group of them came to the Prophet ﷺ as he was setting out for [[Tabūk]] and
 
 ## The revelation at Dhū Awān
 
-On the way back the Prophet ﷺ alighted at Dhū Awān, a place an hour from Madīnah, and Allāh sent down: "And those who took a mosque for harm and disbelief" (9:107).[^s5.471] The verses that followed told him never to stand in it, and said that a mosque founded on piety from the first day was worthier of his standing in it.[^s5.471] The building founded on the brink of a crumbling bank, in the same passage, is by consensus Masjid al-Ḍirār.[^s5.472]
+On the way back the Prophet ﷺ alighted at Dhū Awān, a place an hour from [[al-Madīnah al-Munawwarah|Madīnah]], and Allāh sent down: "And those who took a mosque for harm and disbelief" (9:107).[^s5.471] The verses that followed told him never to stand in it, and said that a mosque founded on piety from the first day was worthier of his standing in it.[^s5.471] The building founded on the brink of a crumbling bank, in the same passage, is by consensus Masjid al-Ḍirār.[^s5.472]
 
 ## The demolition
 

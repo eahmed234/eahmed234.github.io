@@ -10,7 +10,7 @@ tags:
   - fortresses
   - 7-ah
   - unverified
-location_coords: "Approx. 150 km north-northwest of Medina"
+location_coords: "Approx. 150 km north-northwest of Madīnah"
 famous_citadels:
   - "Ḥiṣn Nāʿim"
   - "Ḥiṣn al-Ṣaʿb b. Muʿādh"
@@ -28,7 +28,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 115–151)"
 *The Great Fortress Oasis of Northern Arabia*
 
 ## 1. Overview & Topography
-Khaybar is a fertile volcanic oasis situated in the Ḥijāz north of Medina, renowned for its extensive date palm groves and formidable stone citadels (*Subul al-Hudā*, 5:115). It was the northern stronghold and sanctuary of Jewish tribal leadership following the expulsions from Medina.
+Khaybar is a fertile volcanic oasis situated in the Ḥijāz north of Madīnah, renowned for its extensive date palm groves and formidable stone citadels (*Subul al-Hudā*, 5:115). It was the northern stronghold and sanctuary of Jewish tribal leadership following the expulsions from Madīnah.
 
 ## 2. The Three Fortress Sectors
 The citadels of Khaybar were grouped across three primary sectors (*Subul al-Hudā*, 5:119, 123, 124):

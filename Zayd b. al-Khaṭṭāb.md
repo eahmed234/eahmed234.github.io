@@ -31,9 +31,9 @@ primary_source: "*al-Iṣābah*, 2:499–500; *Subul al-Hudā*, 3:366; 4:101, 19
 
 ## 2. Early Conversion & Migration
 
-Zayd embraced Islam in Makkah before his brother ʿUmar (*aslama qablahu*, *al-Iṣābah*, 2:500). He endured the early trials and persecution of Quraysh, and subsequently performed the Hijrah to Medina among the early Muhājirūn.
+Zayd embraced Islam in Makkah before his brother ʿUmar (*aslama qablahu*, *al-Iṣābah*, 2:500). He endured the early trials and persecution of Quraysh, and subsequently performed the Hijrah to Madīnah among the early Muhājirūn.
 
-Upon arrival in Medina, the Messenger of Allāh ﷺ established a bond of formal brotherhood (*muʾākhāh*) between Zayd b. al-Khaṭṭāb and **[[Maʿn b. ʿAdī]]** ﵁ (*Subul al-Hudā*, 3:366). Remarkably, both sworn brothers would later attain martyrdom on the same battlefield at al-Yamāmah (*Subul al-Hudā*, 3:366; *al-Iṣābah*, 2:500).
+Upon arrival in Madīnah, the Messenger of Allāh ﷺ established a bond of formal brotherhood (*muʾākhāh*) between Zayd b. al-Khaṭṭāb and **[[Maʿn b. ʿAdī]]** ﵁ (*Subul al-Hudā*, 3:366). Remarkably, both sworn brothers would later attain martyrdom on the same battlefield at al-Yamāmah (*Subul al-Hudā*, 3:366; *al-Iṣābah*, 2:500).
 
 ## 3. Military Campaigns under the Prophet ﷺ
 

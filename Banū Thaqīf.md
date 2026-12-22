@@ -32,7 +32,7 @@ The tribe was organized into two great political factions within al-Ṭāʾif:
 1. **Banū Mālik**: Representing the aristocratic warrior clans of the lower city.
 2. **al-Aḥlāf (The Confederates)**: Descended from ʿAwf b. Thaqīf, including the influential clan of Banū Masʿūd, whose leaders held custody over the regional idol **[[al-Lāt]]** (*Subul al-Hudā*, 6:296–298).
 
-Endowed with formidable stone battlements, abundant water, and vineyards, Thaqīf maintained proud commercial and strategic rivalry with [[Quraysh]], often intermarrying with the Meccan patricians.
+Endowed with formidable stone battlements, abundant water, and vineyards, Thaqīf maintained proud commercial and strategic rivalry with [[Quraysh]], often intermarrying with the Makkan patricians.
 
 ---
 
@@ -58,7 +58,7 @@ Following **[[Fatḥ Makkah]]**, Thaqīf joined **[[Banū Hawāzin]]** under Mā
 The Prophet ﷺ marched immediately and laid siege to the fortress during **[[Ghazwat al-Ṭāʾif]]** (*Subul al-Hudā*, 5:357–365):
 - The Muslims deployed advanced siege engines, including a mangonel (*manjanīq*) and protective mantlets (*dabbābah*) (*Subul al-Hudā*, 5:358).
 - Thaqīf defended their ramparts with deadly arrow volleys and molten scrap iron, martyring twelve Muslims (*Subul al-Hudā*, 5:358).
-- Recognizing the fortress was provisioned for prolonged siege and that Mecca was secure, the Prophet ﷺ lifted the siege. When asked to curse Thaqīf, he raised his hands and supplicated:
+- Recognizing the fortress was provisioned for prolonged siege and that Makkah was secure, the Prophet ﷺ lifted the siege. When asked to curse Thaqīf, he raised his hands and supplicated:
 > «اللَّهُمَّ اهْدِ ثَقِيفًا وَأْتِ بِهِمْ!»
 > *"O Allāh! Guide Thaqīf and bring them [unto Islam]!"* (*Subul al-Hudā*, 5:365).
 
@@ -68,7 +68,7 @@ The Prophet ﷺ marched immediately and laid siege to the fortress during **[[Gh
 
 The Prophetic prayer bore fruit in Ramaḍān 9 AH. After the assassination of their beloved chief **ʿUrwah b. Masʿūd al-Thaqafī** ﵁ (who embraced Islam after the siege and called his tribe, dying a martyr; *Subul al-Hudā*, 6:296), Thaqīf found themselves surrounded and spiritually isolated.
 
-They dispatched **[[Wafd Thaqīf]]**, led by ʿAbd Yālīl b. ʿAmr, to Medina (*Subul al-Hudā*, 6:296). They attempted to negotiate conditional concessions:
+They dispatched **[[Wafd Thaqīf]]**, led by ʿAbd Yālīl b. ʿAmr, to Madīnah (*Subul al-Hudā*, 6:296). They attempted to negotiate conditional concessions:
 - That their idol al-Lāt (*al-Ṭāghiyah*) be spared from demolition for three years (or even one month).
 - That they be exempted from the ritual prayers (*al-Ṣalāh*).
 The Prophet ﷺ rejected all compromise regarding faith and worship, declaring:

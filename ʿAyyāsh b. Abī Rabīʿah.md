@@ -35,15 +35,15 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 226–227; vol. 4, 
 
 ## 2. Early Islam & The Migrations
 
-ʿAyyāsh was among the earliest converts (*al-Sābiqūn al-Awwalūn*) in Makkah (*al-Iṣābah*, 4:624). He performed the migration to Abyssinia with his wife, and subsequently returned to Makkah to prepare for the Hijrah to Medina (*al-Iṣābah*, 4:624; 8:12).
+ʿAyyāsh was among the earliest converts (*al-Sābiqūn al-Awwalūn*) in Makkah (*al-Iṣābah*, 4:624). He performed the migration to Abyssinia with his wife, and subsequently returned to Makkah to prepare for the Hijrah to Madīnah (*al-Iṣābah*, 4:624; 8:12).
 
-When the general migration to Medina commenced, ʿAyyāsh formed a pact with **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ and **[[Hishām b. al-ʿĀṣ]]** ﵁ to meet at al-Tanāḍub above Sarif (*Subul al-Hudā*, 3:226). While Hishām was captured by his family, ʿAyyāsh reached the rendezvous and traveled safely with ʿUmar to Qubāʾ in Medina (*Subul al-Hudā*, 3:226).
+When the general migration to Madīnah commenced, ʿAyyāsh formed a pact with **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ and **[[Hishām b. al-ʿĀṣ]]** ﵁ to meet at al-Tanāḍub above Sarif (*Subul al-Hudā*, 3:226). While Hishām was captured by his family, ʿAyyāsh reached the rendezvous and traveled safely with ʿUmar to Qubāʾ in Madīnah (*Subul al-Hudā*, 3:226).
 
 ---
 
 ## 3. The Entrapment & Torment in Makkah
 
-Shortly after his arrival in Medina, his uterine brothers Abū Jahl and al-Ḥārith b. Hishām traveled north to lure him back (*Subul al-Hudā*, 3:226). They emotionalized his filial duty, claiming falsely:
+Shortly after his arrival in Madīnah, his uterine brothers Abū Jahl and al-Ḥārith b. Hishām traveled north to lure him back (*Subul al-Hudā*, 3:226). They emotionalized his filial duty, claiming falsely:
 > *"Your mother has taken an oath that no comb shall touch her hair, nor will she shelter from the sun, until she looks upon your face!"* (*Subul al-Hudā*, 3:226).
 
 ʿUmar b. al-Khaṭṭāb urgently warned him against deceit:
@@ -59,17 +59,17 @@ They locked him in an unroofed dwelling, starving and tormenting him (*Subul al-
 
 ## 4. The Prophetic Supplication and Extraction
 
-In Medina, the Prophet ﷺ continuously invoked Allāh's aid for ʿAyyāsh during the dawn prayers in *Qunūt al-Nāzilah*:
+In Madīnah, the Prophet ﷺ continuously invoked Allāh's aid for ʿAyyāsh during the dawn prayers in *Qunūt al-Nāzilah*:
 > «اللَّهُمَّ أَنْجِ عَيَّاشَ بْنَ أَبِي رَبِيعَةَ، وَالْوَلِيدَ بْنَ الْوَلِيدِ، وَسَلَمَةَ بْنَ هِشَامٍ، وَالْمُسْتَضْعَفِينَ مِنَ الْمُؤْمِنِينَ...»
 > *"O Allāh! Rescue ʿAyyāsh b. Abī Rabīʿah, and al-Walīd b. al-Walīd, and Salāmah b. Hishām, and the oppressed among the believers!"* (*Subul al-Hudā*, 4:246; 10:219; *al-Iṣābah*, 4:624).
 
-When the Prophet ﷺ asked who would rescue ʿAyyāsh and Hishām, **[[al-Walīd b. al-Walīd]]** ﵁ slipped into Makkah, tracked down their cell, cut their iron fetters with his sword *Dhū al-Marwah*, and delivered both safely to Medina on his camel (*Subul al-Hudā*, 3:226–227).
+When the Prophet ﷺ asked who would rescue ʿAyyāsh and Hishām, **[[al-Walīd b. al-Walīd]]** ﵁ slipped into Makkah, tracked down their cell, cut their iron fetters with his sword *Dhū al-Marwah*, and delivered both safely to Madīnah on his camel (*Subul al-Hudā*, 3:226–227).
 
 ---
 
 ## 5. Later Life & Martyrdom
 
-Following his liberation, ʿAyyāsh resided in Medina and narrated traditions from the Prophet ﷺ, including the sanctity of Makkah and the portents of the Final Hour (*Subul al-Hudā*, 1:204; 10:198; *al-Iṣābah*, 4:624). 
+Following his liberation, ʿAyyāsh resided in Madīnah and narrated traditions from the Prophet ﷺ, including the sanctity of Makkah and the portents of the Final Hour (*Subul al-Hudā*, 1:204; 10:198; *al-Iṣābah*, 4:624). 
 
 Upon the opening of the Syrian conquests, ʿAyyāsh marched with the Muslim forces. Classical historians record that he achieved martyrdom during the Caliphate of [[ʿUmar b. al-Khaṭṭāb]], dying at the **Battle of al-Yarmūk** (or al-Yamāmah), with Ibn Qāniʿ and al-Qarrāb noting his passing in the Levant in fifteen AH (*al-Iṣābah*, 4:624).
 

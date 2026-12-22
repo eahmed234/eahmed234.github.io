@@ -12,7 +12,7 @@ date_hijri: "10 AH"
 date_gregorian: "631/632 CE"
 leader: "[[al-Ashʿath b. Qays]]"
 delegation_members: "60 to 80 mounted noblemen of Kindah"
-location: "Medina (The Prophetic Mosque)"
+location: "Madīnah (The Prophetic Mosque)"
 primary_source: "*Subul al-Hudā*, 6:402–403; *al-Iṣābah*, 1:237–239"
 ---
 
@@ -21,7 +21,7 @@ primary_source: "*Subul al-Hudā*, 6:402–403; *al-Iṣābah*, 1:237–239"
 
 ## 1. Royal Cavalcade & Pre-Islamic Pride
 
-In the 10th year of the Hijrah, the royal delegation of **Kindah**—the legendary southern aristocracy of Hadramawt and Najd—arrived in Medina (*Subul al-Hudā*, 6:402). The delegation consisted of **sixty to eighty mounted noblemen** (*fī thamānīna aw sittīna rākiban min Kindah*), headed by their paramount prince, **[[al-Ashʿath b. Qays]]** al-Kindī (*Subul al-Hudā*, 6:402).
+In the 10th year of the Hijrah, the royal delegation of **Kindah**—the legendary southern aristocracy of Hadramawt and Najd—arrived in Madīnah (*Subul al-Hudā*, 6:402). The delegation consisted of **sixty to eighty mounted noblemen** (*fī thamānīna aw sittīna rākiban min Kindah*), headed by their paramount prince, **[[al-Ashʿath b. Qays]]** al-Kindī (*Subul al-Hudā*, 6:402).
 
 Reflecting their regal heritage, the horsemen entered the Prophetic Mosque in full royal ostentation: their hair combed and oiled into ringlets falling to their shoulders (*rajjalū jumamahum*), their eyes kohled (*iktaḥalū*), and wearing opulent Yemeni garments edged and trimmed with broad bands of precious silk (*jubāb al-ḥibarāt mukaffafatan bi-al-ḥarīr*) (*Subul al-Hudā*, 6:402, 403).
 
@@ -67,7 +67,7 @@ The members of the delegation embraced Islam and departed with diplomatic honors
 
 1. **Abolition of Aristocratic Ostentation**: The immediate tearing off of the silk borders demonstrated the supremacy of Islamic egalitarian codes over ancient monarchical privileges (*Subul al-Hudā*, 6:402).
 2. **Canonical Lineage Protection**: The Prophet's formulation *«Lā naqfū ummanā wa-lā nantafī min abīnā»* established the legal principle governing patrilineal descent and genealogy in Islamic jurisprudence (*Subul al-Hudā*, 6:402).
-3. **Integration of Hadramawt**: The submission of Kindah brought the vast southern territories of Hadramawt and Najd into formal administrative integration with the Madinan Caliphate (*Subul al-Hudā*, 6:402).
+3. **Integration of Hadramawt**: The submission of Kindah brought the vast southern territories of Hadramawt and Najd into formal administrative integration with the Madīnan Caliphate (*Subul al-Hudā*, 6:402).
 
 ---
 

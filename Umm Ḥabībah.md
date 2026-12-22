@@ -23,7 +23,7 @@ father: "[[Abū Sufyān b. Ḥarb]]"
 mother: Ṣafiyyah bint Abī al-ʿĀṣ b. Umayyah
 birth: Seventeen years before the Prophet's ﷺ mission
 death_hijri: 44 AH (also reported 42, 55 or 59)
-death_place: Madinah
+death_place: Madīnah
 spouse:
   - ʿUbaydullāh b. Jaḥsh
   - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
@@ -74,9 +74,9 @@ She was once praying that Allāh would let her long enjoy her husband, her fathe
 
 At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] she was among the women and the weak whom the Prophet ﷺ permitted to go ahead to [[Minā]] before the crush of the people.[^s8.472] She related that he sent her from [[Muzdalifah|Jamʿ]] by night, and that in his time they used to set out from there to Minā in the last darkness of the night.[^musl1292] She was one of the nine wives who survived him, and one of the five of them who were of [[Quraysh]].[^s11.145]
 
-## Her father in Madinah
+## Her father in Madīnah
 
-Before the [[Fatḥ Makkah|conquest of Makkah]], Abū Sufyān came to [[al-Madīnah al-Munawwarah|Madinah]] to ask the Prophet ﷺ, who intended to march on Makkah, to extend the truce of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. In one account he went to the Prophet ﷺ first, who paid him no attention, and then went in to his daughter;[^s11.196] in another he went in to her first and came to the Prophet ﷺ after leaving her.[^s5.206] When he made to sit on the bedding of the Messenger of Allāh ﷺ, she folded it away from him.[^s11.196][^s5.206] He asked whether she thought the bedding too good for him, or him too good for it. She said that it was the bedding of the Messenger of Allāh ﷺ and that he was an impure man, a polytheist. He said: "Evil has befallen you since you left me."[^s11.196][^i8.142] In the second of these accounts she answered this by saying that Allāh had guided her to Islam, and asked how he, the lord and elder of Quraysh, could fail to enter it while he worshipped a stone that could neither hear nor see; at this he rose and left.[^s5.206]
+Before the [[Fatḥ Makkah|conquest of Makkah]], Abū Sufyān came to [[al-Madīnah al-Munawwarah|Madīnah]] to ask the Prophet ﷺ, who intended to march on Makkah, to extend the truce of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. In one account he went to the Prophet ﷺ first, who paid him no attention, and then went in to his daughter;[^s11.196] in another he went in to her first and came to the Prophet ﷺ after leaving her.[^s5.206] When he made to sit on the bedding of the Messenger of Allāh ﷺ, she folded it away from him.[^s11.196][^s5.206] He asked whether she thought the bedding too good for him, or him too good for it. She said that it was the bedding of the Messenger of Allāh ﷺ and that he was an impure man, a polytheist. He said: "Evil has befallen you since you left me."[^s11.196][^i8.142] In the second of these accounts she answered this by saying that Allāh had guided her to Islam, and asked how he, the lord and elder of Quraysh, could fail to enter it while he worshipped a stone that could neither hear nor see; at this he rose and left.[^s5.206]
 
 He is also reported to have come in to his daughter and jested with the Prophet ﷺ, saying that no sooner had he left him alone than the Arabs left him alone on that account. The Messenger of Allāh ﷺ laughed and said: "You say that, Abū Ḥanẓalah!"[^s11.194]
 
@@ -94,7 +94,7 @@ During the siege of ʿUthmān ﵁, Umm Ḥabībah came on a mule with her servan
 
 On her deathbed she called ʿĀʾishah and said that there had been between them what there is between co-wives, and asked to be absolved of it. ʿĀʾishah absolved her and prayed for her forgiveness, and Umm Ḥabībah said: "You have gladdened me; may Allāh gladden you." She sent to Umm Salamah to the same effect.[^i8.142]
 
-She died in Madinah in 44 AH. Other dates are also given.[^i8.142][^s11.196]
+She died in Madīnah in 44 AH. Other dates are also given.[^i8.142][^s11.196]
 
 ## Disputes
 
@@ -106,11 +106,11 @@ She died in Madinah in 44 AH. Other dates are also given.[^i8.142][^s11.196]
 
 **The year.** Ibn Saʿd places the marriage in 7 AH, which is the better-known view; it is also said to have been in 6 AH,[^i8.141] the date given by Abū ʿUbaydah Maʿmar b. al-Muthannā.[^s11.194] The year 9 AH is also given for it, together with her being sent to the Prophet ﷺ.[^s11.193]
 
-**The place.** The majority hold that he married her while she was in al-Ḥabashah; others that it was in Madinah after her return.[^musl2501b] Ibn Ḥazm claimed a consensus for al-Ḥabashah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is refuted by the report from Qatādah that ʿUthmān gave a wedding feast for the marriage in Madinah, which was also related from al-Zuhrī.[^i8.141]
+**The place.** The majority hold that he married her while she was in al-Ḥabashah; others that it was in Madīnah after her return.[^musl2501b] Ibn Ḥazm claimed a consensus for al-Ḥabashah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is refuted by the report from Qatādah that ʿUthmān gave a wedding feast for the marriage in Madīnah, which was also related from al-Zuhrī.[^i8.141]
 
 **The report in Muslim.** [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] related that the Muslims would not look at Abū Sufyān or sit with him, so he asked the Prophet ﷺ for three things: he offered to marry to him Umm Ḥabībah, "the finest and most beautiful of the Arabs", and asked that Muʿāwiyah be made his scribe and that he himself be given a command against the unbelievers. The Prophet ﷺ agreed to each.[^musl2501] The difficulty is that Abū Sufyān accepted Islam only at the conquest of Makkah in 8 AH, long after the marriage.[^musl2501b] Ibn al-Athīr judged the point an error of one of the narrators. Ibn Ḥajar considers that certainty open to objection, since some imams suggested that Abū Sufyān wanted the contract renewed; he adds that there is no disagreement that the Prophet ﷺ had consummated the marriage before Abū Sufyān's Islam.[^i8.141][^i8.142]
 
-**Qurʾān.** It is said that the verse "It may be that Allāh will place affection between you and those of them with whom you have been at enmity" ([[Sūrat al-Mumtaḥanah|al-Mumtaḥanah]] 60:7) came down about this marriage.[^i8.141][^s11.196] Ibn Ḥajar considers this far-fetched; if it is established, then either the contract preceded the [[al-Hijrah ilā al-Madīnah|hijrah]] to Madinah or ʿUthmān renewed it after she came there.[^i8.141]
+**Qurʾān.** It is said that the verse "It may be that Allāh will place affection between you and those of them with whom you have been at enmity" ([[Sūrat al-Mumtaḥanah|al-Mumtaḥanah]] 60:7) came down about this marriage.[^i8.141][^s11.196] Ibn Ḥajar considers this far-fetched; if it is established, then either the contract preceded the [[al-Hijrah ilā al-Madīnah|hijrah]] to Madīnah or ʿUthmān renewed it after she came there.[^i8.141]
 
 **Date of death.** Ibn Saʿd and Abū ʿUbayd state firmly that she died in 44 AH, and al-Balādhurī judged this the firmest. Ibn Ḥibbān and Ibn Qāniʿ give 42, and the year 55 is also reported. A date of 59 is cited from Ibn Abī Khaythamah, which Ibn Ḥajar considers far-fetched.[^i8.142][^s11.196]
 

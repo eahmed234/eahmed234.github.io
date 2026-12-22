@@ -46,7 +46,7 @@ primary_source: "*al-Iṣābah*, 3:422–424 (no. 4273); *Subul al-Hudā*, 6:273
 - **Daʿwah to Daws**: Returning to his mountainous tribal homeland, his father and wife accepted Islam. Among his entire tribe, only [[Abū Hurayrah]] responded initially (*al-Iṣābah*, 3:424).
 - **Prophetic Supplication for Daws**: When al-Ṭufayl returned to Makkah lamenting the disobedience of Daws, the Prophet ﷺ raised his hands and supplicated:
   > «اللَّهمّ اهد دوسا وائت بهم»
-  > *"O Allah! Guide Daws and bring them forward!"* (*al-Iṣābah*, 3:423).
+  > *"O Allāh! Guide Daws and bring them forward!"* (*al-Iṣābah*, 3:423).
 - **Arrival at Khaybar**: During [[Ghazwat Khaybar]] in 7 AH, al-Ṭufayl arrived in Madīnah leading seventy to eighty families of Daws who had embraced Islam, including [[Abū Hurayrah]] (*al-Iṣābah*, 3:423).
 - **Demolition of Dhū al-Kaffayn**: After [[Fatḥ Makkah]], the Prophet ﷺ dispatched al-Ṭufayl to burn the wooden idol of his clan, **Dhū al-Kaffayn** (belonging to ʿAmr b. Ḥumamah). He set it ablaze while reciting:
   > «يا ذا الكفّين لست من عبّادكا ... ميلادنا أكبر من ميلادكا ... إنّي حشوت النّار في فؤادكا»

@@ -59,7 +59,7 @@ Muʿādh stood at the apex of sacred knowledge among the Companions:
   > *"O Muʿādh, by Allāh I love you!"* and instructed him never to neglect saying after every prayer: *“O Allāh, assist me in remembering You, thanking You, and worshipping You with excellence”* (*al-Iṣābah*, 6:108).
 
 ## 4. Demise in Syria
-Muʿādh remained in Yemen until returning to Medina during the caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*al-Iṣābah*, 6:109). He later joined the Muslim armies in Syria, where he succumbed to the catastrophic Plague of ʿAmwās in 18 AH (or 17 AH) at approximately thirty-four or thirty-eight years of age (*al-Iṣābah*, 6:109; *Subul al-Hudā*, 11:328).
+Muʿādh remained in Yemen until returning to Madīnah during the caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*al-Iṣābah*, 6:109). He later joined the Muslim armies in Syria, where he succumbed to the catastrophic Plague of ʿAmwās in 18 AH (or 17 AH) at approximately thirty-four or thirty-eight years of age (*al-Iṣābah*, 6:109; *Subul al-Hudā*, 11:328).
 
 ## 5. Classical References
 1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 6, pp. 107–109 (entry no. 8055).

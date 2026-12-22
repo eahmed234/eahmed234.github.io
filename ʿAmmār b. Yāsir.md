@@ -31,7 +31,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 305–307; vol. 3, 
 
 ## 1. Lineage, Origins, and Confederation with Banū Makhzūm
 
-### Ancestry and Meccan Confederacy
+### Ancestry and Makkan Confederacy
 - **Full Name**: ʿAmmār b. Yāsir b. ʿĀmir b. Mālik b. Kinānah b. Qays b. al-Ḥuṣayn b. al-Wadhīm b. Thaʿlabah b. ʿAwf b. Ḥārithah b. ʿĀmir b. Yaʾumm b. ʿAns al-ʿAnsī al-Madhḥijī (*al-Iṣābah*, 4:473).
 - **Kunya**: Abū al-Yaqẓān (*al-Iṣābah*, 4:473).
 - **Origins in Yemen**: His father, **Yāsir b. ʿĀmir**, departed Yemen alongside his two brothers, al-Ḥārith and Mālik, searching for a lost brother. Yāsir resolved to settle permanently in Makkah and entered into a formal confederation (*ḥilf*) with **Abū Ḥudhayfah b. al-Mughīrah al-Makhzūmī** (of [[Banū Makhzūm]]) (*al-Iṣābah*, 4:473; 8:190).

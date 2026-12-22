@@ -13,7 +13,7 @@ aliases:
   - Sayyid al-Shuhadāʾ
   - Abū ʿAbdillāh
   - Rayḥānat Rasūlillāh
-birth: 5th of Shaʿbān, 4 AH (Medina)
+birth: 5th of Shaʿbān, 4 AH (Madīnah)
 death: 10th of Muḥarram (ʿĀshūrāʾ), 61 AH (Karbalāʾ)
 clan: Banū Hāshim
 tribe: Quraysh
@@ -37,7 +37,7 @@ primary_source: "*al-Iṣābah*, 2:66–72 (entry 1729); *Subul al-Hudā*, 11:71
 al-Ḥusayn was the younger grandson of the Prophet ﷺ through his beloved daughter **[[Fāṭimah al-Zahrāʾ]]** ﵂ and his cousin **[[ʿAlī b. Abī Ṭālib]]** ﵁ (*al-Iṣābah*, 2:66).
 
 - **Full Lineage**: al-Ḥusayn b. ʿAlī b. Abī Ṭālib b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf al-Hāshimī al-Qurashī, Abū ʿAbdillāh (*al-Iṣābah*, 2:66).
-- **Birth**: Born on the fifth of Shaʿbān in the year four AH in Medina (*Subul al-Hudā*, 11:71).
+- **Birth**: Born on the fifth of Shaʿbān in the year four AH in Madīnah (*Subul al-Hudā*, 11:71).
 - **Prophetic Naming & Blessing**: The Messenger of Allāh ﷺ performed *taḥnīk* with his blessed saliva in the newborn's mouth, recited the call to prayer (*adhān*) in his ear, supplicated for him, and bestowed upon him the name **al-Ḥusayn** (*Subul al-Hudā*, 11:71).
 
 ---
@@ -51,7 +51,7 @@ The Messenger of Allāh ﷺ displayed boundless affection toward al-Ḥusayn:
 - **Sayyid of Paradise**:
   > «الْحَسَنُ وَالْحُسَيْنُ سَيِّدَا شَبَابِ أَهْلِ الْجَنَّةِ»
   > *"al-Ḥasan and al-Ḥusayn are the chieftains of the youths of the People of Paradise."* (*Subul al-Hudā*, 11:61).
-- **«Ḥusayn is from me and I am from Ḥusayn»**: The Prophet ﷺ playfully engaged al-Ḥusayn in the streets of Medina, gently kissing him upon his mouth and proclaiming:
+- **«Ḥusayn is from me and I am from Ḥusayn»**: The Prophet ﷺ playfully engaged al-Ḥusayn in the streets of Madīnah, gently kissing him upon his mouth and proclaiming:
   > «حُسَيْنٌ مِنِّي، وَأَنَا مِنْ حُسَيْنٍ، أَحَبَّ اللَّهُ مَنْ أَحَبَّ حُسَيْنًا، حُسَيْنٌ سِبْطٌ مِنَ الْأَسْبَاطِ»
   > *"Ḥusayn is from me, and I am from Ḥusayn! May Allāh love whoever loves Ḥusayn! Ḥusayn is an expansive tribe (*sibṭ*) among the tribes!"* (*Subul al-Hudā*, 11:72–73).
 

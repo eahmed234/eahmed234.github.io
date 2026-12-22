@@ -10,12 +10,12 @@ tags:
   - medina
   - encampment
   - unverified
-location_coords: "Approx. 3 miles north of Medina"
+location_coords: "Approx. 3 miles north of Madīnah"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 6, p. 95; vol. 12, p. 44)"
 ---
 
 # al-Jurf (الجُرُف)
-*The Northern Military Assembly Ground of Medina*
+*The Northern Military Assembly Ground of Madīnah*
 
 ## 1. Topography & Distance
 Al-Jurf is an open plain situated approximately **three miles** north of **[[al-Madīnah al-Munawwarah]]** (*Subul al-Hudā*, 6:95). Its name is vocalized with ḍammah on the jīm and rāʾ (*al-Juruf*), or with sukoon on the rāʾ (*al-Jurf*) (*Subul al-Hudā*, 6:95).

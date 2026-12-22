@@ -16,7 +16,7 @@ aliases:
   - Umm Hakim bint al-Harith
   - Heroine of Marj al-Ṣuffar
 birth: Makkah
-death: After the year 15 AH (Medina)
+death: After the year 15 AH (Madīnah)
 clan: Banū Makhzūm
 tribe: Quraysh
 spouses: "[[ʿIkrimah b. Abī Jahl]] ﵁, [[Khālid b. Saʿīd b. al-ʿĀṣ]] ﵁, [[ʿUmar b. al-Khaṭṭāb]] ﵁"
@@ -79,7 +79,7 @@ Wielding the tent pole with astonishing fury and strength, she struck down and k
 ---
 
 ## 4. Later Life
-Following the Syrian conquests, Umm Ḥakīm returned to Medina, where her extraordinary nobility, courage, and lineage were deeply revered. She was later married to the Commander of the Faithful **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, bearing him a daughter named Fāṭimah (*al-Iṣābah*, 8:379).
+Following the Syrian conquests, Umm Ḥakīm returned to Madīnah, where her extraordinary nobility, courage, and lineage were deeply revered. She was later married to the Commander of the Faithful **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, bearing him a daughter named Fāṭimah (*al-Iṣābah*, 8:379).
 
 ---
 

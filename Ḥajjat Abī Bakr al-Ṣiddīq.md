@@ -22,7 +22,7 @@ commanders_muslim:
   - "[[Abū Hurayrah]] ﵁ (Proclaimer / Munādī at Minā)"
 commanders_enemy:
   - Polytheist pilgrims and treaty-holders attending the seasonal fair
-forces_muslim: 300 Muslim pilgrims from Medina (*Subul al-Hudā*, 12:73)
+forces_muslim: 300 Muslim pilgrims from Madīnah (*Subul al-Hudā*, 12:73)
 forces_enemy: Polytheist pilgrims observing pre-Islamic pagan rites
 casualties_muslim: None
 casualties_enemy: None
@@ -42,13 +42,13 @@ primary_source: "*Subul al-Hudā*, 12:73–75; *al-Iṣābah*, 4:446; *al-Iṣā
 
 In the year nine AH, following the return from Tabūk, the season of pilgrimage approached (*Subul al-Hudā*, 12:73). The Messenger of Allāh ﷺ appointed his closest companion and supreme counselor, **[[Abū Bakr al-Ṣiddīq]]** ﵁, as the supreme leader of the pilgrimage (**Amīr al-Ḥajj**) over the Muslims (*Subul al-Hudā*, 12:73).
 
-Abū Bakr set out from Medina at the head of three hundred Muslim pilgrims (*Subul al-Hudā*, 12:73). The Prophet ﷺ sent with him twenty sacrificial camels (*badanāt*), which he garlanded and marked with his own blessed hand (*qalladahā wa-ashʿarahā bi-yadihi*), putting them under the charge of Nājiyah b. Jundub al-Aslamī ﵁ (*Subul al-Hudā*, 12:73). Abū Bakr personally drove five sacrificial camels, and **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁ also drove sacrificial livestock (*Subul al-Hudā*, 12:73).
+Abū Bakr set out from Madīnah at the head of three hundred Muslim pilgrims (*Subul al-Hudā*, 12:73). The Prophet ﷺ sent with him twenty sacrificial camels (*badanāt*), which he garlanded and marked with his own blessed hand (*qalladahā wa-ashʿarahā bi-yadihi*), putting them under the charge of Nājiyah b. Jundub al-Aslamī ﵁ (*Subul al-Hudā*, 12:73). Abū Bakr personally drove five sacrificial camels, and **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁ also drove sacrificial livestock (*Subul al-Hudā*, 12:73).
 
 ---
 
 ## 2. Revelation of Sūrat Barāʾah & Dispatch of ʿAlī ﵁
 
-Shortly after Abū Bakr's caravan had departed Medina, the opening verses of **Sūrat al-Tawbah** (**Barāʾah**) were revealed, severing all covenants with idolaters and establishing the total purification of the Sacred Sanctuary (*Subul al-Hudā*, 12:73–75).
+Shortly after Abū Bakr's caravan had departed Madīnah, the opening verses of **Sūrat al-Tawbah** (**Barāʾah**) were revealed, severing all covenants with idolaters and establishing the total purification of the Sacred Sanctuary (*Subul al-Hudā*, 12:73–75).
 
 The Prophet ﷺ was advised: "O Messenger of Allāh, why do you not send this revelation to Abū Bakr?" 
 

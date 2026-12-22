@@ -21,12 +21,12 @@ primary_source: "*Subul al-Hudā*, 3:198–199, 5:469"
 ---
 
 # Banū ʿAbd al-Ashhal (بنو عبد الأشهل)
-*The Aristocratic Chieftains of al-Aws and the First Entire Clan of Medina to Embrace Islam*
+*The Aristocratic Chieftains of al-Aws and the First Entire Clan of Madīnah to Embrace Islam*
 
 ## 1. Lineage & Aristocratic Primacy
 **Banū ʿAbd al-Ashhal** were the aristocratic leaders of the Aws tribe of Yathrib. Their genealogical lineage ascends to ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj b. ʿAmr (al-Nābīt) b. Mālik b. **[[al-Aws]]** (*Subul al-Hudā*, 3:198).
 
-In the Prophetic assessment of tribal virtue, Banū ʿAbd al-Ashhal held an extraordinarily exalted rank. Upon returning from Tabūk, when viewing Medina from the heights, the Messenger of Allāh ﷺ declared:
+In the Prophetic assessment of tribal virtue, Banū ʿAbd al-Ashhal held an extraordinarily exalted rank. Upon returning from Tabūk, when viewing Madīnah from the heights, the Messenger of Allāh ﷺ declared:
 > «خَيْرُ دُورِ الْأَنْصَارِ بَنُو النَّجَّارِ، ثُمَّ دَارُ بَنِي عَبْدِ الْأَشْهَلِ، ثُمَّ دَارُ بَنِي سَاعِدَةَ...»
 > *"The best of the homes of the Anṣār are Banū al-Najjār, then the home of Banū ʿAbd al-Ashhal, then the home of Banū Sāʿidah..."* (*Subul al-Hudā*, 5:469).
 

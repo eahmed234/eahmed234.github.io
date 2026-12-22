@@ -59,7 +59,7 @@ Yazīd served with distinction across the Syrian theater:
 ---
 
 ## 4. Ascetic Accountability, Martyrdom in ʿAmwās & Succession
-Despite his high station and aristocratic background, Yazīd operated under the unsparing oversight of Caliph ʿUmar b. al-Khaṭṭāb ﵁. When reports reached Medina that Yazīd had partaken in elaborate Syrian dishes (*alwān al-ṭaʿām*), ʿUmar rebuked him firmly, warning him against departing from the austere, disciplined path of the Prophet ﷺ and early emigrants (*al-Iṣābah*, 6:517).
+Despite his high station and aristocratic background, Yazīd operated under the unsparing oversight of Caliph ʿUmar b. al-Khaṭṭāb ﵁. When reports reached Madīnah that Yazīd had partaken in elaborate Syrian dishes (*alwān al-ṭaʿām*), ʿUmar rebuked him firmly, warning him against departing from the austere, disciplined path of the Prophet ﷺ and early emigrants (*al-Iṣābah*, 6:517).
 
 In 18 AH, the devastating epidemic known as **Ṭāʿūn ʿAmwās** (the Plague of Emmaus) struck the Muslim forces across Syria, claiming an estimated twenty-five thousand souls (*Subul al-Hudā*, 11:323). Yazīd contracted the plague and succumbed to it alongside fellow supreme commanders Abū ʿUbaydah and Muʿādh b. Jabal ﵃ (*Subul al-Hudā*, 11:323; *al-Iṣābah*, 6:517):
 

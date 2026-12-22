@@ -23,7 +23,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 363–423)"
 ---
 
 # Sūrat al-Aḥzāb (سورة الأحزاب)
-*The Confederates — The Siege of Medina and the Social Law of Islam*
+*The Confederates — The Siege of Madīnah and the Social Law of Islam*
 
 ## Verses of This Sūrah the Book Quotes, and Where
 

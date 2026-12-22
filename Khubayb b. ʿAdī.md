@@ -27,7 +27,7 @@ primary_source: "[[al-Iṣābah]] (vol. 2, pp. 225–227, entry 2227); [[Subul a
 ## 1. Lineage & Early Islam
 He is Khubayb b. ʿAdī b. Mālik b. ʿĀmir b. Majdaʿah b. Jaḥjabā b. ʿAwf b. Kulfah b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. al-Aws al-Anṣārī al-Awsī (*al-Iṣābah*, 2:225, entry no. 2227). 
 
-He embraced Islam early in Medina among the Anṣār of Banū ʿAmr b. ʿAwf. He marched alongside the Prophet ﷺ in **[[Ghazwat Badr al-Kubrā]]** (2 AH), fighting heroically as a Badri veteran (*al-Iṣābah*, 2:225). During the battle, he slew al-Ḥārith b. ʿĀmir b. Nawfal b. ʿAbd Manāf, a senior aristocrat of Quraysh (*al-Iṣābah*, 2:225–226).
+He embraced Islam early in Madīnah among the Anṣār of Banū ʿAmr b. ʿAwf. He marched alongside the Prophet ﷺ in **[[Ghazwat Badr al-Kubrā]]** (2 AH), fighting heroically as a Badri veteran (*al-Iṣābah*, 2:225). During the battle, he slew al-Ḥārith b. ʿĀmir b. Nawfal b. ʿAbd Manāf, a senior aristocrat of Quraysh (*al-Iṣābah*, 2:225–226).
 
 ## 2. The Tragedy of al-Rajīʿ & Captivity (4 AH)
 In 4 AH, the Prophet ﷺ dispatched a reconnaissance detachment of Companions commanded by **[[ʿĀṣim b. Thābit]]** ﵁ (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 2:225). At the watering place of **al-Rajīʿ**, the bedouin tribe of Banū Liḥyān betrayed the party with approximately one hundred archers (*al-Iṣābah*, 2:225; *Subul al-Hudā*, 5:30). While ʿĀṣim and several companions refused safe conduct and achieved martyrdom on site, Khubayb b. ʿAdī and Zayd b. al-Dathinah were captured bound and taken to Makkah to be sold to Quraysh (*al-Iṣābah*, 2:225).

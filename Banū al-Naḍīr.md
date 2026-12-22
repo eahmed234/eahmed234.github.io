@@ -13,7 +13,7 @@ tags:
   - 4-ah
   - unverified
 lineage: "A major Jewish priestly clan claiming descent from Prophet Hārūn b. ʿImrān ﵊"
-territory: "The fertile date-palm groves and fortresses of al-ʿĀliyah (southern Medina)"
+territory: "The fertile date-palm groves and fortresses of al-ʿĀliyah (southern Madīnah)"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 378, 384; vol. 4, pp. 174, 317–332; vol. 5, pp. 115–151)"
 ---
 
@@ -25,19 +25,19 @@ Banū al-Naḍīr was one of the two preeminent Jewish priestly tribes (*al-Kāh
 
 Prior to Islam, they held superior political and military prestige over their neighbors, concluding mutual defense treaties with **[[al-Khazraj]]** and maintaining immense wealth through agricultural monopolies and high-interest financing (*Subul al-Hudā*, 3:378, 384).
 
-## 2. Pacts & Early Hostilities in Medina
-Upon the Prophet's arrival in Medina, Banū al-Naḍīr entered into the mutual civic pact of **[[Dustūr al-Madīnah|The Constitution of Medina]]**, recognizing reciprocal defense and freedom of religion (*Subul al-Hudā*, 3:384).
+## 2. Pacts & Early Hostilities in Madīnah
+Upon the Prophet's arrival in Madīnah, Banū al-Naḍīr entered into the mutual civic pact of **[[Dustūr al-Madīnah|The Constitution of Madīnah]]**, recognizing reciprocal defense and freedom of religion (*Subul al-Hudā*, 3:384).
 
 However, their leadership harbored deep theological envy and rancor:
-- **Collusion at Ghazwat al-Sawīq (2 AH)**: When **[[Abū Sufyān b. Ḥarb]]** led a nighttime raid on Medina following Badr, he was received and secretly hosted inside the fortress of Sallām b. Mishkam, chief and treasurer of Banū al-Naḍīr, who provided him with food, drink, and military intelligence regarding Muslim positions (*Subul al-Hudā*, 4:174).
+- **Collusion at Ghazwat al-Sawīq (2 AH)**: When **[[Abū Sufyān b. Ḥarb]]** led a nighttime raid on Madīnah following Badr, he was received and secretly hosted inside the fortress of Sallām b. Mishkam, chief and treasurer of Banū al-Naḍīr, who provided him with food, drink, and military intelligence regarding Muslim positions (*Subul al-Hudā*, 4:174).
 
 ## 3. The Treachery of the Millstone & The Expulsion (4 AH)
 In Rabīʿ al-Awwal 4 AH, the Prophet ﷺ visited the tribal settlement of Banū al-Naḍīr accompanied by **[[Abū Bakr al-Ṣiddīq]]** ﵁, **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, and **[[ʿAlī b. Abī Ṭālib]]** ﵁ to seek their customary financial contribution toward the blood-money (*diyah*) of two slain men of Banū ʿĀmir (*Subul al-Hudā*, 4:317).
 
 While the Prophet ﷺ sat resting against the wall of one of their fortresses:
 1. The chieftains conspired to assassinate him; **ʿAmr b. Jiḥāsh b. Kaʿb** ascended to the roof to cast a massive millstone (*raḥā*) down upon his head (*Subul al-Hudā*, 4:317).
-2. Divine revelation descended through Jibrīl ﵊ warning the Messenger of Allāh ﷺ, who rose immediately and returned to Medina (*Subul al-Hudā*, 4:318).
-3. The Prophet ﷺ dispatched Muḥammad b. Maslamah delivering an ultimatum: they were granted ten days to evacuate Medina due to their treacherous breach of covenant (*Subul al-Hudā*, 4:319).
+2. Divine revelation descended through Jibrīl ﵊ warning the Messenger of Allāh ﷺ, who rose immediately and returned to Madīnah (*Subul al-Hudā*, 4:318).
+3. The Prophet ﷺ dispatched Muḥammad b. Maslamah delivering an ultimatum: they were granted ten days to evacuate Madīnah due to their treacherous breach of covenant (*Subul al-Hudā*, 4:319).
 4. The hypocrite leader **[[ʿAbdullāh b. Ubayy b. Salūl]]** sent word urging them to refuse the order, falsely pledging two thousand fighters to die in their defense (*Subul al-Hudā*, 4:321).
 5. The Prophet ﷺ laid siege to their fortresses for six nights, cutting and burning their non-fruitful date palms (*al-līnah*) to deny them cover (*Subul al-Hudā*, 4:322–324).
 6. Banū al-Naḍīr surrendered on terms of safe passage into exile, carrying away only what their camels could bear excluding weapons of war (*Subul al-Hudā*, 4:324). They departed on six hundred camels, proudly accompanied by music and tambourines, dismantling the doorframes and timber of their own homes (*Subul al-Hudā*, 4:324–325).

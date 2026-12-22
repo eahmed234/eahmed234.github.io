@@ -18,8 +18,8 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 10, pp. 148–153; vol. 11
 # Khilāfat ʿAlī b. Abī Ṭālib (خلافة علي بن أبي طالب)
 *The Era of Asad Allāh: The Caliphate of Justice, Suppression of Schism, and Martyrdom in Kūfah (35–40 AH)*
 
-## 1. Succession & Public Pledge in Medina
-Following the tragic martyrdom of **[[ʿUthmān b. ʿAffān]]** ﵁ in Dhū al-Ḥijjah 35 AH, the capital city of Medina was plunged into turmoil. The senior Companions among the Emigrants (*al-Muhājirūn*) and Helpers (*al-Anṣār*) turned directly to **[[ʿAlī b. Abī Ṭālib]]** ﵁, insisting that none possessed greater precedence, virtue, or closeness to the Prophet ﷺ (*al-Iṣābah*, 4:468).
+## 1. Succession & Public Pledge in Madīnah
+Following the tragic martyrdom of **[[ʿUthmān b. ʿAffān]]** ﵁ in Dhū al-Ḥijjah 35 AH, the capital city of Madīnah was plunged into turmoil. The senior Companions among the Emigrants (*al-Muhājirūn*) and Helpers (*al-Anṣār*) turned directly to **[[ʿAlī b. Abī Ṭālib]]** ﵁, insisting that none possessed greater precedence, virtue, or closeness to the Prophet ﷺ (*al-Iṣābah*, 4:468).
 
 ʿAlī initially refused the office, preferring to serve as a vizier and counselor rather than amīr (*al-Iṣābah*, 4:468). However, as regional factions threatened to fracture the Muslim realm, he consented on the condition that the oath of allegiance (*al-bayʿah*) be taken publicly in al-Masjid al-Nabawī with the consent of the people. On 24 Dhū al-Ḥijjah 35 AH, the public pledge was solemnized in the Prophet's Mosque (*al-Iṣābah*, 4:468).
 
@@ -27,7 +27,7 @@ Following the tragic martyrdom of **[[ʿUthmān b. ʿAffān]]** ﵁ in Dhū al-�
 
 ## 2. Governance, Administrative Principles & Capital at Kūfah
 ʿAlī assumed leadership during an unprecedented crisis of internal factionalism. His administrative policy was marked by uncompromising adherence to fiscal and judicial equity:
-- **Relocation of the Administrative Capital**: Recognizing that Medina should be insulated from political discord and military turbulence, and to better oversee the expanding frontiers of Iraq, Persia, and Syria, ʿAlī transferred the seat of administration from Medina to Kūfah in 36 AH (*al-Iṣābah*, 4:468).
+- **Relocation of the Administrative Capital**: Recognizing that Madīnah should be insulated from political discord and military turbulence, and to better oversee the expanding frontiers of Iraq, Persia, and Syria, ʿAlī transferred the seat of administration from Madīnah to Kūfah in 36 AH (*al-Iṣābah*, 4:468).
 - **Fiscal Rigor**: He refused to grant political gifts or elevate tribal chiefs above common citizens in the distribution of state revenue (*Bayt al-Māl*), insisting on absolute equality between all Muslims (*Subul al-Hudā*, 11:304).
 - **Personal Simplicity**: Despite ruling an empire, ʿAlī wore coarse garments, rode an unadorned donkey, and personally purchased provisions from the market, declaring: *“I am the one who has abased worldly luxury”* (*Subul al-Hudā*, 11:304).
 
@@ -35,7 +35,7 @@ Following the tragic martyrdom of **[[ʿUthmān b. ʿAffān]]** ﵁ in Dhū al-�
 
 ## 3. The Tragic Civil Trials (al-Fitan)
 ʿAlī's five-year administration was characterized by heroic attempts to restore stability while navigating complex internal disputes:
-- **[[Waqʿat al-Jamal]] (Jumādā al-Ākhirah 36 AH)**: Encounter near Baṣrah arising from divergent ijtihād over the timing of prosecuting the assassins of ʿUthmān. When rogue elements in both camps incited fighting, ʿAlī prioritized reconciliation, secured the person and honor of **[[ʿĀʾishah bint Abī Bakr]]** ﵂, and provided her a dignified escort back to Medina (*Subul al-Hudā*, 10:148–149).
+- **[[Waqʿat al-Jamal]] (Jumādā al-Ākhirah 36 AH)**: Encounter near Baṣrah arising from divergent ijtihād over the timing of prosecuting the assassins of ʿUthmān. When rogue elements in both camps incited fighting, ʿAlī prioritized reconciliation, secured the person and honor of **[[ʿĀʾishah bint Abī Bakr]]** ﵂, and provided her a dignified escort back to Madīnah (*Subul al-Hudā*, 10:148–149).
 - **[[Waqʿat Ṣiffīn]] (Ṣafar 37 AH)**: Protracted standoff along the Euphrates between the forces of Iraq and the Levant, which concluded with an agreement to appoint two arbitrators (*Taḥkīm*) to halt the shedding of Muslim blood (*Subul al-Hudā*, 10:149–150).
 - **[[Waqʿat al-Nahrawān]] (Ṣafar 38 AH)**: The emergence of the renegade Khawārij faction, who renounced both ʿAlī and Muʿāwiyah and engaged in indiscriminate violence against civilians. ʿAlī decisively eliminated their military core at Nahrawān in fulfillment of Prophetic prophecies (*Subul al-Hudā*, 1:44; 10:148; 11:305).
 

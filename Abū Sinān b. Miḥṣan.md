@@ -15,7 +15,7 @@ tags:
   - martyr
   - unverified
 death_hijri: 5 AH
-burial: "Medina (Banū Qurayẓah)"
+burial: "Madīnah (Banū Qurayẓah)"
 clan: Banū Asad b. Khuzaymah (Confederate of Banū ʿAbd Shams)
 father: Miḥṣan b. Ḥurthān
 brother: ʿUkkāshah b. Miḥṣan
@@ -33,14 +33,14 @@ primary_source: "*al-Iṣābah* (vol. 6, p. 491, entry 9188; vol. 7, p. 163, ent
 
 ## 2. Early Milestones: Hijrah and Badr
 - Embraced Islam in the early Makkan period alongside his brother ʿUkkāshah.
-- Made the Hijrah to Medina, settling with the Muhājirūn.
+- Made the Hijrah to Madīnah, settling with the Muhājirūn.
 - **[[Ghazwat Badr al-Kubrā]] (2 AH)**: Fought as a veteran in the front ranks of the Muhājirūn at Badr (*al-Iṣābah*, 7:163; *Subul al-Hudā*, 4:45).
 - Fought with courage at **[[Ghazwat Uḥud]]** (3 AH) and the defense of the Trench (**[[Ghazwat al-Khandaq]]**, 5 AH).
 
 ## 3. Death at the Siege of Banū Qurayẓah (5 AH)
 - In Dhū al-Qaʿdah 5 AH, Abū Sinān marched out with the Muslim army of three thousand men to lay siege to the fortresses of **[[Ghazwat Banī Qurayẓah]]** (*Subul al-Hudā*, 5:15).
 - While fighting during the twenty-five days of the blockade, Abū Sinān fell severely ill (or was mortally injured in skirmishing) and passed away before the capitulation of the fortresses (*al-Iṣābah*, 7:163; *Subul al-Hudā*, 5:15).
-- The Messenger of Allāh ﷺ interred him at the siege line in Medina.
+- The Messenger of Allāh ﷺ interred him at the siege line in Madīnah.
 - When the spoils and lands of Banū Qurayẓah were distributed following the verdict of Saʿd b. Muʿādh, the Prophet ﷺ specifically allocated a full warrior's portion (*sahm*) to Abū Sinān b. Miḥṣan posthumously in honor of his steadfast jihad (*Subul al-Hudā*, 5:15).
 
 ## 4. References

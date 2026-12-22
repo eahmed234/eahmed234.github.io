@@ -23,11 +23,11 @@ primary_source: "[[al-Iṣābah]] (vol. 4, pp. 181–183, entry 4916; vol. 7, p.
 *ʿAbdullāh b. Qays — The Melodious Reciter of the Sunnah, Master Jurist of Basra, and Governor of Yemen*
 
 ## 1. Lineage, Origins & Conversion
-He is ʿAbdullāh b. Qays b. Sulaym b. Ḥaḍḍār b. Ḥarb b. ʿĀmir b. Ghanm b. Bakr b. ʿĀmir b. ʿUdhr b. Wāʾil b. Nājiyah b. al-Jamāhir b. al-Ashʿar al-Ashʿarī (*al-Iṣābah*, 4:181, entry no. 4916). He is universally known by both his name and his kunya Abū Mūsā. His mother was Ẓabyah bint Wahb b. ʿAkk, who accepted Islam and died in Medina (*al-Iṣābah*, 4:181).
+He is ʿAbdullāh b. Qays b. Sulaym b. Ḥaḍḍār b. Ḥarb b. ʿĀmir b. Ghanm b. Bakr b. ʿĀmir b. ʿUdhr b. Wāʾil b. Nājiyah b. al-Jamāhir b. al-Ashʿar al-Ashʿarī (*al-Iṣābah*, 4:181, entry no. 4916). He is universally known by both his name and his kunya Abū Mūsā. His mother was Ẓabyah bint Wahb b. ʿAkk, who accepted Islam and died in Madīnah (*al-Iṣābah*, 4:181).
 
 He was described physically as light of body, short in stature, and thin-bearded (*khafīf al-jism, qaṣīr, thaṭṭ*) (*al-Iṣābah*, 4:181).
 
-He embraced Islam early in Makkah, returned to propagate the faith among his tribe in Yemen, and subsequently embarked by boat with more than fifty fellow tribesmen (the *Ashʿariyyūn*) to join the Prophet ﷺ (*al-Iṣābah*, 4:181). Their ship met the vessel carrying **[[Jaʿfar b. Abī Ṭālib]]** ﵁ and the Abyssinian emigrants, arriving jointly in Medina immediately following the victory of **[[Ghazwat Khaybar]]** in 7 AH (*al-Iṣābah*, 4:181).
+He embraced Islam early in Makkah, returned to propagate the faith among his tribe in Yemen, and subsequently embarked by boat with more than fifty fellow tribesmen (the *Ashʿariyyūn*) to join the Prophet ﷺ (*al-Iṣābah*, 4:181). Their ship met the vessel carrying **[[Jaʿfar b. Abī Ṭālib]]** ﵁ and the Abyssinian emigrants, arriving jointly in Madīnah immediately following the victory of **[[Ghazwat Khaybar]]** in 7 AH (*al-Iṣābah*, 4:181).
 
 ## 2. Exalted Virtues & Celestial Recitation
 - **The Woodwinds of the House of David**: Abū Mūsā possessed an exceptionally beautiful voice in reciting the Qurʾān. In *Ṣaḥīḥ al-Bukhārī*, the Messenger of Allāh ﷺ said to him:

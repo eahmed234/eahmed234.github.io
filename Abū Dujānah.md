@@ -28,15 +28,15 @@ primary_source: "*al-Iṣābah*, no. 9866 (7:99–100), no. 3475 and no. 3478 (3
 # Abū Dujānah (أبو دجانة) ﵁
 *The Anṣārī who took the Prophet's sword "with its right" at Uḥud*
 
-**Abū Dujānah Simāk b. Kharashah al-Anṣārī al-Sāʿidī** was a Companion of the Prophet ﷺ from [[Banū Sāʿidah]], a clan of al-Khazraj in Medina.[^i7.99][^s4.104][^s8.450] A brave fighter known for the red headband he wore into battle, he is remembered above all for taking the Prophet's sword at [[Ghazwat Uḥud|Uḥud]] and shielding him with his own body.[^s4.192][^s4.200] He fought at Badr, Uḥud, Khaybar and Ḥunayn, and was killed at al-Yamāmah during the [[Ḥurūb al-Riddah|Riddah wars]].[^i7.100][^s5.123][^s5.330][^yam]
+**Abū Dujānah Simāk b. Kharashah al-Anṣārī al-Sāʿidī** was a Companion of the Prophet ﷺ from [[Banū Sāʿidah]], a clan of al-Khazraj in Madīnah.[^i7.99][^s4.104][^s8.450] A brave fighter known for the red headband he wore into battle, he is remembered above all for taking the Prophet's sword at [[Ghazwat Uḥud|Uḥud]] and shielding him with his own body.[^s4.192][^s4.200] He fought at Badr, Uḥud, Khaybar and Ḥunayn, and was killed at al-Yamāmah during the [[Ḥurūb al-Riddah|Riddah wars]].[^i7.100][^s5.123][^s5.330][^yam]
 
 ## Name
 
 His name was Simāk b. Kharashah. Some give it as Simāk b. Aws b. Kharashah, but most authorities leave out Aws.[^i7.99][^i3.146] He is not to be confused with another Simāk b. Kharashah al-Anṣārī, who held one of the garrisons in the region of Hamadhān and was present at al-Qādisiyyah; the claim that Abū Dujānah fought at [[Waqʿat Ṣiffīn|Ṣiffīn]] probably comes from confusing the two men.[^i3.146b]
 
-## The Prophet's arrival in Medina
+## The Prophet's arrival in Madīnah
 
-When the Prophet ﷺ entered Medina at the end of the [[al-Hijrah ilā al-Madīnah|Hijrah]] and rode through the quarter of Banū Sāʿidah, Abū Dujānah was among the men of the clan — with [[Saʿd b. ʿUbādah]] and [[al-Mundhir b. ʿAmr]] — who came out to ask him to stay with them, offering him "strength, wealth, power and endurance". The Prophet ﷺ answered that his camel should be let go her way, for she was under command.[^s3.272]
+When the Prophet ﷺ entered Madīnah at the end of the [[al-Hijrah ilā al-Madīnah|Hijrah]] and rode through the quarter of Banū Sāʿidah, Abū Dujānah was among the men of the clan — with [[Saʿd b. ʿUbādah]] and [[al-Mundhir b. ʿAmr]] — who came out to ask him to stay with them, offering him "strength, wealth, power and endurance". The Prophet ﷺ answered that his camel should be let go her way, for she was under command.[^s3.272]
 
 ## Badr
 
@@ -67,7 +67,7 @@ During the siege of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]], Abū Dujān
 
 At [[Ghazwat Khaybar|Khaybar]], a Jewish warrior who had killed one of the Muslims stood before the fortress of Ubayy calling for single combat. Abū Dujānah went out to him with his red headband tied over his helmet, struck first, cut off the man's leg and killed him; the Prophet ﷺ gave him the man's armour and sword. No one else came out to fight, and the Muslims stormed the fortress with Abū Dujānah at their head.[^s5.123] On the way back, at Wādī al-Qurā, he killed two of the defenders in single combat.[^s5.149]
 
-He was among the Anṣār who stood firm at [[Ghazwat Ḥunayn|Ḥunayn]],[^s5.330] and on the march to [[Ghazwat Tabūk|Tabūk]] he carried the banner of al-Khazraj (some say it was [[al-Ḥubāb b. al-Mundhir]]).[^s5.443] When the Prophet ﷺ left for the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], he put Abū Dujānah in charge of Medina, though another report names Sibāʿ b. ʿUrfuṭah.[^s8.450]
+He was among the Anṣār who stood firm at [[Ghazwat Ḥunayn|Ḥunayn]],[^s5.330] and on the march to [[Ghazwat Tabūk|Tabūk]] he carried the banner of al-Khazraj (some say it was [[al-Ḥubāb b. al-Mundhir]]).[^s5.443] When the Prophet ﷺ left for the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], he put Abū Dujānah in charge of Madīnah, though another report names Sibāʿ b. ʿUrfuṭah.[^s8.450]
 
 ## Death
 

@@ -33,12 +33,12 @@ They inhabited the vast and fertile agricultural oases of **[[al-Yamāmah]]** in
 ### The Capture and Conversion of Thumāmah b. Uthāl
 During the expedition of Muḥammad b. Maslamah ﵁ to al-Qurṭāʾ in 6 AH, a Muslim scouting party captured **[[Thumāmah b. Uthāl]]** ﵁, the paramount chieftain of Banū Ḥanīfah, who was traveling toward Makkah (*Subul al-Hudā*, 6:71).
 
-Brought to Medina, he was bound to one of the pillars of the Prophet's Mosque. For three consecutive days, the Prophet ﷺ visited him, asking: *«What do you have, O Thumāmah?»* Thumāmah replied: *«If you execute me, you execute one with blood [to avenge]; if you show favor, you show favor to one who is grateful; and if you desire wealth, ask whatever you wish!»* (*Subul al-Hudā*, 6:72).
+Brought to Madīnah, he was bound to one of the pillars of the Prophet's Mosque. For three consecutive days, the Prophet ﷺ visited him, asking: *«What do you have, O Thumāmah?»* Thumāmah replied: *«If you execute me, you execute one with blood [to avenge]; if you show favor, you show favor to one who is grateful; and if you desire wealth, ask whatever you wish!»* (*Subul al-Hudā*, 6:72).
 
 On the third day, the Prophet ﷺ commanded: *«Release Thumāmah!»* Overwhelmed by Prophetic magnanimity, Thumāmah proceeded to a nearby date palm grove, bathed, returned to the mosque, and proclaimed the testimony of faith (*Subul al-Hudā*, 6:72). He subsequently proceeded to Makkah and performed the first Islamic ʿumrah within the Kaʿbah, placing the pagan Quraysh under an economic embargo until the Prophet ﷺ requested him to permit grain shipments to reach them (*Subul al-Hudā*, 6:72).
 
 ### The Delegation of Banū Ḥanīfah & Musaylimah's Claim (9–10 AH)
-During the Year of Delegations (**[[ʿĀm al-Wufūd]]**), a delegation of Banū Ḥanīfah arrived in Medina (*Subul al-Hudā*, 6:326).
+During the Year of Delegations (**[[ʿĀm al-Wufūd]]**), a delegation of Banū Ḥanīfah arrived in Madīnah (*Subul al-Hudā*, 6:326).
 
 Among them was Musaylimah b. Ḥabīb al-Kadhdhāb (the Liar) ☠. When the delegation met the Messenger of Allāh ﷺ—who sat holding a palm stalk (*ʿusīb*)—Musaylimah insolently demanded that authority after the Prophet be shared with him or bequeathed to his tribe. The Prophet ﷺ declared:
 > «لَوْ سَأَلْتَنِي هَذَا الْعَسِيبَ الَّذِي فِي يَدِي مَا أَعْطَيْتُكَهُ!»

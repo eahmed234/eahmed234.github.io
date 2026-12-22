@@ -35,7 +35,7 @@ At Uḥud, Waḥshī took no part in the general combat, seeking only **[[Ḥamz
 ## 3. Conversion to Islam
 Following the Conquest of Makkah (**[[Fatḥ Makkah]]**), Waḥshī fled to al-Ṭāʾif. When the delegation of Thaqīf resolved to surrender to the Prophet ﷺ, Waḥshī was counseled that the Messenger of Allāh ﷺ never executed anyone who accepted Islam (*Subul al-Hudā*, 4:217).
 
-Waḥshī arrived in Medina and stood before the Prophet ﷺ, reciting the Shahādah (*Subul al-Hudā*, 4:217). When the Prophet ﷺ recognized him, he requested: *«Sit and recount to me how you killed Ḥamzah.»* After hearing the full account, the Prophet ﷺ, deeply sorrowed, said to him:
+Waḥshī arrived in Madīnah and stood before the Prophet ﷺ, reciting the Shahādah (*Subul al-Hudā*, 4:217). When the Prophet ﷺ recognized him, he requested: *«Sit and recount to me how you killed Ḥamzah.»* After hearing the full account, the Prophet ﷺ, deeply sorrowed, said to him:
 > «وَيْحَكَ! غَيِّبْ وَجْهَكَ عَنِّي فَلَا أَرَاكَ!»
 > *"Woe to you! Conceal your face from me, so that I may not see you!"* (*Subul al-Hudā*, 4:217).
 

@@ -50,7 +50,7 @@ During **[[Ghazwat Banī al-Muṣṭaliq]]** (al-Muraysīʿ), following the scuf
 
 Enraged by the reconciliation of the tribes, Ibn Ubayy incited his followers:
 > «أَوَقَدْ فَعَلُوهَا؟! قَدْ نَافَرُونَا وَكَاثَرُونَا فِي بِلَادِنَا، وَاللهِ مَا أَعَدَّنَا وَجَلَابِيبَ قُرَيْشٍ إِلَّا كَمَا قَالَ الْأَوَّلُ: سَمِّنْ كَلْبَكَ يَأْكُلْكَ! أَمَا وَاللهِ لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ!»
-> *"Have they truly done this?! They contend with us and outnumber us in our own homeland! By Allāh, the likeness of ourselves and these destitute vagabonds of Quraysh is none other than the ancient proverb: 'Fatten your dog and it will devour you!' By Allāh, if we return to Medina, the mightier will surely expel the lowlier from it!"* (*Subul al-Hudā*, 4:348).
+> *"Have they truly done this?! They contend with us and outnumber us in our own homeland! By Allāh, the likeness of ourselves and these destitute vagabonds of Quraysh is none other than the ancient proverb: 'Fatten your dog and it will devour you!' By Allāh, if we return to Madīnah, the mightier will surely expel the lowlier from it!"* (*Subul al-Hudā*, 4:348).
 
 He further commanded his partisans:
 > «لَا تُنْفِقُوا عَلَى مَنْ عِنْدَ رَسُولِ اللهِ حَتَّى يَنْفَضُّوا مِنْ حَوْلِهِ!»
@@ -63,7 +63,7 @@ The elders of the Anṣār reproached Zayd, saying: *«Why did you report agains
 ### Divine Vindication
 While the army was on the march, Allāh sent down **Sūrat al-Munāfiqūn (63:1–8)** directly confirming Zayd's veracity and laying bare Ibn Ubayy's deceit:
 > ﴿هُمُ الَّذِينَ يَقُولُونَ لَا تُنفِقُوا عَلَىٰ مَنْ عِندَ رَسُولِ اللَّهِ حَتَّىٰ يَنفَضُّوا ۗ وَلِلَّهِ خَزَائِنُ السَّمَاوَاتِ وَالْأَرْضِ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَفْقَهُونَ • يَقُولُونَ لَئِن رَّجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ ۚ وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَعْلَمُونَ﴾
-> *"They are the ones who say: 'Do not spend upon those who are with the Messenger of Allāh until they disperse!' And to Allāh belong the treasuries of the heavens and the earth, but the hypocrites do not understand. They say: 'If we return to Medina, the mightier will surely expel the lowlier from it!' But to Allāh belongs all honor, and to His Messenger, and to the believers, but the hypocrites do not know!"* (Qurʾān 63:7–8).
+> *"They are the ones who say: 'Do not spend upon those who are with the Messenger of Allāh until they disperse!' And to Allāh belong the treasuries of the heavens and the earth, but the hypocrites do not understand. They say: 'If we return to Madīnah, the mightier will surely expel the lowlier from it!' But to Allāh belongs all honor, and to His Messenger, and to the believers, but the hypocrites do not know!"* (Qurʾān 63:7–8).
 
 The Messenger of Allāh ﷺ summoned Zayd, took hold of his ear with affection, twisted it gently, and proclaimed before the assembled Companions:
 > «وَفَتْ أُذُنُكَ يَا غُلَامُ، وَصَدَّقَكَ اللهُ!»

@@ -22,7 +22,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 417–418; vol. 4, 
 
 ## 1. Overview and Occasion of Revelation
 - **Entire Sūrah Revealed Concerning Ibn Ubayy**: Imām al-Ṣāliḥī records that the entire chapter was revealed concerning the treasonous proclamation of **[[ʿAbdullāh b. Ubayy b. Salūl]]** during the campaign of **[[Ghazwat Banī al-Muṣṭaliq]]** (al-Muraysīʿ): *«وفي قوله ذلك نزلت سورة المنافقين بأسرها»* (*Subul al-Hudā*, 3:418).
-- **The Inciting Incident**: Following a dispute at the watering well between Jahjāh al-Ghifārī and Sinān al-Juhanī, Ibn Ubayy incited tribal factionalism, swore to expel the Prophet ﷺ and the Muhājirūn upon return to Medina, and commanded his partisans to cut off financial support (*Subul al-Hudā*, 4:348).
+- **The Inciting Incident**: Following a dispute at the watering well between Jahjāh al-Ghifārī and Sinān al-Juhanī, Ibn Ubayy incited tribal factionalism, swore to expel the Prophet ﷺ and the Muhājirūn upon return to Madīnah, and commanded his partisans to cut off financial support (*Subul al-Hudā*, 4:348).
 
 ## 2. Table of Verses & Asbāb al-Nuzūl
 

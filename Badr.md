@@ -10,10 +10,10 @@ tags:
   - badr
   - ghazwah
   - unverified
-location_coords: "Approx. 130 km southwest of Medina, on the old caravan route to Syria"
+location_coords: "Approx. 130 km southwest of Madīnah, on the old caravan route to Syria"
 key_topographical_landmarks:
   - "al-ʿUdwah al-Dunyā (Nearer slope — Muslim camp)"
-  - "al-ʿUdwah al-Quṣwā (Farther slope — Meccan camp)"
+  - "al-ʿUdwah al-Quṣwā (Farther slope — Makkan camp)"
   - "al-ʿAqanqal (High sand ridge concealing the southern approach)"
   - "al-ʿArīsh (Prophetic command booth)"
   - "al-Qalīb (Well where the slain leaders of Quraysh were cast)"
@@ -33,7 +33,7 @@ The valley became the theater of the decisive military encounter in early Islami
 
 ## 2. The Battlefield Topography & The Water Wells
 The valley possesses key natural contours that dictated the tactics of the battle:
-- **Al-ʿUdwah al-Dunyā (العدوة الدنيا)**: The northern, nearer incline situated closer to Medina, occupied by the Prophet ﷺ and the three hundred and thirteen Muslim warriors (*Subul al-Hudā*, 4:29, 31).
+- **Al-ʿUdwah al-Dunyā (العدوة الدنيا)**: The northern, nearer incline situated closer to Madīnah, occupied by the Prophet ﷺ and the three hundred and thirteen Muslim warriors (*Subul al-Hudā*, 4:29, 31).
 - **Al-ʿUdwah al-Quṣwā (العدوة القصوى)**: The southern, farther incline behind the great sand-ridge (*al-ʿAqanqal*), where the one-thousand-strong host of Quraysh descended into the valley (*Subul al-Hudā*, 4:29, 31).
 - **The Wells of Badr (قُلُب بدر)**: When the Prophet ﷺ initially encamped by the first water of Badr, **[[al-Ḥubāb b. al-Mundhir]]** ﵁ respectfully asked whether this position was divine revelation or human military tactical maneuvering (*al-raʾy wal-ḥarb wal-makīdah*). Upon learning it was tactical, al-Ḥubāb advised advancing directly to the well closest to the enemy, filling in the remaining wells behind them, and constructing an embankment basin (*ḥawḍ*) so the believers could drink and deny water to Quraysh (*Subul al-Hudā*, 4:30). The Prophet ﷺ praised his counsel and immediately executed the maneuver.
 - **The Divine Rain**: On the eve of the battle, Allāh sent down rainfall upon the valley: upon the polytheists it fell as a blinding, torrential deluge (*wābil shadīd*) obstructing their movement, while upon the Muslims it fell as a gentle shower (*ṭall*) that purified them, solidified the shifting sands underfoot, and dispelled the whispers of Shayṭān (*Subul al-Hudā*, 4:29–30; Qurʾān 8:11).

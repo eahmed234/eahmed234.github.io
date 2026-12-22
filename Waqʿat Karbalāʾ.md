@@ -36,7 +36,7 @@ Decades prior to the tragedy, the martyrdom of **[[al-Ḥusayn b. ʿAlī]]** ﵄
 ---
 
 ## 2. The March to Iraq & Diplomatic Warnings
-Following the death of Muʿāwiyah b. Abī Sufyān in the year sixty AH, al-Ḥusayn declined to swear allegiance to Yazīd b. Muʿāwiyah and departed Medina for Makkah. While in Makkah, delegations and hundreds of letters from the tribal chieftains of Kūfah reached him, imploring him to come to Iraq to establish righteousness and restore the prophetic covenant (*Subul al-Hudā*, 11:78).
+Following the death of Muʿāwiyah b. Abī Sufyān in the year sixty AH, al-Ḥusayn declined to swear allegiance to Yazīd b. Muʿāwiyah and departed Madīnah for Makkah. While in Makkah, delegations and hundreds of letters from the tribal chieftains of Kūfah reached him, imploring him to come to Iraq to establish righteousness and restore the prophetic covenant (*Subul al-Hudā*, 11:78).
 
 Senior surviving Companions sought urgently to dissuade al-Ḥusayn from journeying to Iraq:
 - **[[ʿAbdullāh b. ʿAbbās]]** ﵁ pleaded with him: *“O son of my uncle! The people of Iraq are a treacherous folk; do not go near them! If you must depart, go to Yemen where there are mountain fortresses and partisans of your father”* (*Subul al-Hudā*, 11:78).
@@ -77,7 +77,7 @@ He attained martyrdom at the age of fifty-six on the afternoon of 10 Muḥarram 
 
 ## 5. Cosmic Portents & Umm Salamah's Vision
 In the aftermath of the slaughter, extraordinary signs were witnessed across the Islamic realm:
-- In Medina, **[[Umm Salamah]]** ﵂ looked at the vial of earth entrusted to her by the Prophet ﷺ and saw it transformed into boiling red blood. She cried out in al-Masjid al-Nabawī: *“By Allāh, al-Ḥusayn has been killed!”* (*al-Iṣābah*, 2:69; *Subul al-Hudā*, 11:73).
+- In Madīnah, **[[Umm Salamah]]** ﵂ looked at the vial of earth entrusted to her by the Prophet ﷺ and saw it transformed into boiling red blood. She cried out in al-Masjid al-Nabawī: *“By Allāh, al-Ḥusayn has been killed!”* (*al-Iṣābah*, 2:69; *Subul al-Hudā*, 11:73).
 - Transmissions recorded that for days after the battle, every stone lifted in Jerusalem or the Levant showed fresh blood beneath it, and the sky remained blood-red at dusk for months (*al-Iṣābah*, 2:70; *Subul al-Hudā*, 11:80).
 - When the head of al-Ḥusayn was carried on the road to Damascus, the troops halted at an ancient monastery and beheld a miraculous hand writing upon the wall with an iron stylus in letters of blood:
   > «أَتَرْجُو أُمَّةٌ قَتَلَتْ حُسَيْنًا ... شَفَاعَةَ جَدِّهِ يَوْمَ الْحِسَابِ؟!»

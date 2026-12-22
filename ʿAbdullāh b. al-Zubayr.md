@@ -15,11 +15,11 @@ aliases:
   - Firstborn of the Hijrah
 clan: Banū Asad b. ʿAbd al-ʿUzzā
 tribe: Quraysh
-birth: Qubāʾ (Medina, 1 AH / year of the Hijrah)
+birth: Qubāʾ (Madīnah, 1 AH / year of the Hijrah)
 death: 73 AH (Makkah)
 father: "[[al-Zubayr b. al-ʿAwwām]] ﵁"
 mother: "[[Asmāʾ bint Abī Bakr]] ﵂"
-role: First Child Born to the Muhājirūn in Medina, Youthful Scribe, and Sovereign of the Holy Sanctuary
+role: First Child Born to the Muhājirūn in Madīnah, Youthful Scribe, and Sovereign of the Holy Sanctuary
 primary_source: "*al-Iṣābah*, 4:78–81 (entry 4700)"
 ---
 
@@ -43,11 +43,11 @@ primary_source: "*al-Iṣābah*, 4:78–81 (entry 4700)"
 
 ## 2. The Firstborn of the Hijrah (1 AH)
 
-When the Muslim emigrants arrived in Medina, the Jewish factions spread rumors asserting they had placed a sorcerous spell upon the Muslims so that no male child would ever be born to them in their new home (*al-Iṣābah*, 4:80).
+When the Muslim emigrants arrived in Madīnah, the Jewish factions spread rumors asserting they had placed a sorcerous spell upon the Muslims so that no male child would ever be born to them in their new home (*al-Iṣābah*, 4:80).
 
 - **Birth at Qubāʾ**: Asmāʾ bint Abī Bakr was pregnant with ʿAbdullāh during the perilous journey from Makkah, giving birth to him immediately upon reaching **[[Qubāʾ]]** in the year one AH (*al-Iṣābah*, 4:80).
 - **The First Food**: Asmāʾ brought the newborn to the Messenger of Allāh ﷺ; the Prophet ﷺ took him into his lap, chewed a date (*tamrah*), and placed its essence into the child's mouth (*taḥnīk*) (*al-Iṣābah*, 4:80). The very first substance to enter ʿAbdullāh's stomach was the blessed saliva of the Prophet ﷺ (*al-Iṣābah*, 4:80).
-- **The Roar of Takbīr**: The Prophet ﷺ stroked his head, named him ʿAbdullāh, and bestowed upon him the kunya Abū Bakr after his grandfather (*al-Iṣābah*, 4:79–80). The Companions throughout Medina erupted in joyous *takbīr* (*Allāhu Akbar!*), refuting the false claims of the hostile factions (*al-Iṣābah*, 4:80).
+- **The Roar of Takbīr**: The Prophet ﷺ stroked his head, named him ʿAbdullāh, and bestowed upon him the kunya Abū Bakr after his grandfather (*al-Iṣābah*, 4:79–80). The Companions throughout Madīnah erupted in joyous *takbīr* (*Allāhu Akbar!*), refuting the false claims of the hostile factions (*al-Iṣābah*, 4:80).
 
 ---
 

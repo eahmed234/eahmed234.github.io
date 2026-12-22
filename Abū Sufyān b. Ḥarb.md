@@ -44,9 +44,9 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 15–18, 182, 226, 
 - **Chieftainship**: Belonging to the wealthiest patrician family of Banū Umayyah, he was the hereditary commander of the cavalry and leader of foreign commercial caravans for Quraysh (*Subul al-Hudā*, 1:300; 4:15).
 
 ## 2. Arch-Leadership of the Polytheist Opposition
-- **The Caravan of Badr (2 AH)**: Commanded the great 1,000-camel caravan carrying 50,000 dinars of Meccan capital (*Subul al-Hudā*, 4:15). Utilizing desert scouts, he discovered the Muslim mobilization, diverted his route along the Red Sea coast to safety, and dispatched a rider to urge the Meccan army to withdraw, though Abū Jahl refused (*Subul al-Hudā*, 4:16–18). Following the slaughter of the Meccan aristocrats at Badr, Abū Sufyān emerged as the supreme military and political ruler of Mecca (*Subul al-Hudā*, 4:182).
+- **The Caravan of Badr (2 AH)**: Commanded the great 1,000-camel caravan carrying 50,000 dinars of Makkan capital (*Subul al-Hudā*, 4:15). Utilizing desert scouts, he discovered the Muslim mobilization, diverted his route along the Red Sea coast to safety, and dispatched a rider to urge the Makkan army to withdraw, though Abū Jahl refused (*Subul al-Hudā*, 4:16–18). Following the slaughter of the Makkan aristocrats at Badr, Abū Sufyān emerged as the supreme military and political ruler of Makkah (*Subul al-Hudā*, 4:182).
 - **Supreme Commander at Uḥud (3 AH)**: Financed and commanded the 3,000-strong confederate army at **[[Ghazwat Uḥud]]**, accompanied by his wife Hind bint ʿUtbah (*Subul al-Hudā*, 4:182). At the battle’s close, he climbed the mountain slope and held the celebrated shouting duel with **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, crying: *“Aʿlu Hubal!”* (Exalt Hubal!) to which ʿUmar answered: *“Allāhu Aʿlā wa-Ajall!”* (Allāh is the Most Exalted and Majestic!) (*Subul al-Hudā*, 4:226).
-- **The Coalition of the Trench (5 AH)**: Organized the 10,000-man grand coalition against Medina at **[[Ghazwat al-Khandaq]]**, commanding the Western Meccan corps (*Subul al-Hudā*, 4:363). Following weeks of frustration and the psychological sabotage of Nuʿaym b. Masʿūd, the freezing gale destroyed his camp, forcing him to mount his tethered camel and sound the retreat (*Subul al-Hudā*, 4:385).
+- **The Coalition of the Trench (5 AH)**: Organized the 10,000-man grand coalition against Madīnah at **[[Ghazwat al-Khandaq]]**, commanding the Western Makkan corps (*Subul al-Hudā*, 4:363). Following weeks of frustration and the psychological sabotage of Nuʿaym b. Masʿūd, the freezing gale destroyed his camp, forcing him to mount his tethered camel and sound the retreat (*Subul al-Hudā*, 4:385).
 
 ## 3. Conversion to Islam at Fatḥ Makkah (8 AH)
 On the eve of **[[Fatḥ Makkah]]**, seeing ten thousand campfires blazing on the heights of Marr al-Ẓahrān, Abū Sufyān went out scouting in terror (*Subul al-Hudā*, 5:204). He was encountered by the Prophet's uncle **[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]** ﵁, who seated Abū Sufyān behind him on his mule and escorted him to the tent of the Messenger of Allāh ﷺ (*Subul al-Hudā*, 5:205).
@@ -54,7 +54,7 @@ On the eve of **[[Fatḥ Makkah]]**, seeing ten thousand campfires blazing on th
 When ʿUmar demanded his execution, al-ʿAbbās offered protection. The Prophet ﷺ addressed Abū Sufyān:
 > «وَيْحَكَ يَا أَبَا سُفْيَانَ! أَلَمْ يَأْنِ لَكَ أَنْ تَعْلَمَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ؟»
 > *"Woe to you, O Abū Sufyān! Has the time not come for you to know that there is no god but Allāh?!"* (*Subul al-Hudā*, 5:205).
-Abū Sufyān replied: *“How forbearing, noble, and generous you are! By God, had there been another god with Allāh, he would have aided me today.”* The Prophet ﷺ asked: *“Has the time not come for you to know that I am the Messenger of Allāh?”* Abū Sufyān admitted: *“As for this, there was still some hesitation in my heart,”* but upon al-ʿAbbās urging him, he pronounced the Shahādah and entered Islam (*Subul al-Hudā*, 5:206).
+Abū Sufyān replied: *“How forbearing, noble, and generous you are! By Allāh, had there been another god with Allāh, he would have aided me today.”* The Prophet ﷺ asked: *“Has the time not come for you to know that I am the Messenger of Allāh?”* Abū Sufyān admitted: *“As for this, there was still some hesitation in my heart,”* but upon al-ʿAbbās urging him, he pronounced the Shahādah and entered Islam (*Subul al-Hudā*, 5:206).
 
 To honor his aristocratic standing, the Prophet ﷺ proclaimed:
 > «مَنْ دَخَلَ دَارَ أَبِي سُفْيَانَ فَهُوَ آمِنٌ!»
@@ -65,7 +65,7 @@ Abū Sufyān fought heroically in the Muslim ranks at **[[Ghazwat Ḥunayn]]** a
 
 Decades later, at the Battle of Yarmūk (13 AH) during the conquest of Syria, he fought alongside his son Yazīd, riding through the ranks crying: *“O victory of Allāh, draw near!”* until an arrow pierced his remaining eye, leaving him completely blind in the path of Allāh (*Subul al-Hudā*, 11:375).
 
-He passed away in Medina in 31 AH at the age of eighty-eight. His funeral prayer was led by Caliph **[[ʿUthmān b. ʿAffān]]** ﵁, and he was laid to rest in **[[Jannat al-Baqīʿ]]** (*Subul al-Hudā*, 11:375).
+He passed away in Madīnah in 31 AH at the age of eighty-eight. His funeral prayer was led by Caliph **[[ʿUthmān b. ʿAffān]]** ﵁, and he was laid to rest in **[[Jannat al-Baqīʿ]]** (*Subul al-Hudā*, 11:375).
 
 ## 5. References
 1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 15–18 (*Qāfilat Abī Sufyān*); vol. 4, p. 182 (*Ghazwat Uḥud*); vol. 4, p. 363 (*Ghazwat al-Khandaq*).

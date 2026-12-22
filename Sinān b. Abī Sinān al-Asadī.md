@@ -15,7 +15,7 @@ aliases:
   - Sinan ibn Abi Sinan
   - Awwal man Bāyaʿa taḥta al-Shajarah
 birth: c. 30 BH
-death: 32 AH (Medina)
+death: 32 AH (Madīnah)
 clan: Banū Asad b. Khuzaymah
 tribe: Banū Asad (allies of Banū ʿAbd Shams)
 father: "[[Abū Sinān b. Miḥṣan]] ﵁"
@@ -37,7 +37,7 @@ Sinān belonged to the illustrious confederate house of **Banū Asad b. Khuzayma
 
 - **Full Paternal Genealogy**: Sinān b. Abī Sinān (named Wahb) b. Miḥṣan b. Ḥirthān b. Qays b. Murrah b. Bukayr b. Ghanm b. Dūdān b. Asad b. Khuzaymah al-Asadī (*al-Iṣābah*, 3:156).
 - **Kinship Network**: He was the son of the early venerable Muhājir **[[Abū Sinān b. Miḥṣan]]** ﵁ (who died during the siege of Banū Qurayẓah), and the nephew of the legendary companion **[[ʿUkkāshah b. Miḥṣan]]** ﵁ (who entered Paradise without reckoning) (*al-Iṣābah*, 3:156).
-- **Early Hijrah & Badr**: Sinān embraced Islam early in Makkah and made the Hijrah to Medina alongside his entire family. Ibn Isḥāq explicitly includes him among the elite veterans who fought at the **Battle of Badr** (2 AH) (**[[Ahl Badr]]**), as well as Uḥud and al-Khandaq (*al-Iṣābah*, 3:156).
+- **Early Hijrah & Badr**: Sinān embraced Islam early in Makkah and made the Hijrah to Madīnah alongside his entire family. Ibn Isḥāq explicitly includes him among the elite veterans who fought at the **Battle of Badr** (2 AH) (**[[Ahl Badr]]**), as well as Uḥud and al-Khandaq (*al-Iṣābah*, 3:156).
 
 ---
 
@@ -67,8 +67,8 @@ Sayf b. ʿUmar records in *Kitāb al-Futūḥ* that Sinān b. Abī Sinān was **
 ---
 
 ## 4. Passing
-Sinān lived out his life in Medina with honor and piety.
-- **Death**: He passed away in Medina in the year thirty-two AH during the caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁ (*al-Iṣābah*, 3:157).
+Sinān lived out his life in Madīnah with honor and piety.
+- **Death**: He passed away in Madīnah in the year thirty-two AH during the caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁ (*al-Iṣābah*, 3:157).
 
 ---
 

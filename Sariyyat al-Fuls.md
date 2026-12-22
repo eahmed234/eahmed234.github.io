@@ -48,17 +48,17 @@ The detachment secured the area, capturing numerous prisoners—foremost among t
 
 Upon halting at **Rakk** (a settlement near Mount Salmā), the spoils were divided (*Subul al-Hudā*, 6:218, 219). ʿAlī set aside the swords *Rasūb* and *al-Makhdham* as the personal special portion (**Ṣafiyy**) for the Prophet ﷺ, extracted the fifth (*khumus*), and distributed the remainder to the troops (*Subul al-Hudā*, 6:218). 
 
-Crucially, in deference to the proverbial nobility and generosity of Ḥātim al-Ṭāʾī, ʿAlī strictly isolated the captives belonging to the family of Ḥātim (*wa-ʿazala Āla Ḥātim*), refusing to distribute them among the warriors as ordinary war booty, and escorted them under honorable guard directly to Medina (*Subul al-Hudā*, 6:218).
+Crucially, in deference to the proverbial nobility and generosity of Ḥātim al-Ṭāʾī, ʿAlī strictly isolated the captives belonging to the family of Ḥātim (*wa-ʿazala Āla Ḥātim*), refusing to distribute them among the warriors as ordinary war booty, and escorted them under honorable guard directly to Madīnah (*Subul al-Hudā*, 6:218).
 
 ## 4. Magnanimity toward Saffānah & The Catalyst for ʿAdī's Conversion
 
-In Medina, when the Prophet ﷺ walked past the enclosure of the captives, Saffānah bint Ḥātim stood before him with eloquent dignity and pleaded:
+In Madīnah, when the Prophet ﷺ walked past the enclosure of the captives, Saffānah bint Ḥātim stood before him with eloquent dignity and pleaded:
 > «يا رسول الله، غاب الوافد وانقطع الوالد، وأنا عجوز كبيرة ما بي من خدمة، فمُنّ عليّ منّ الله عليك!»
 > *"O Messenger of Allāh, the provider has fled, the father has died, and I am a helpless woman incapable of servitude; bestow your favor upon me, may Allāh bestow His favor upon you!"* (*Subul al-Hudā*, 6:218).
 
 Recognizing her lineage and the noble character of her father, the Prophet ﷺ emancipated her unconditionally, clothed her honorably, and arranged safe caravan transport for her to Syria to rejoin her brother (*Subul al-Hudā*, 6:218). 
 
-Upon reaching ʿAdī in Syria, Saffānah said to him: *"I have witnessed conduct such as no earthly king displays; go to him at once! If he is a Prophet, you will have precedence in following him; and if he is a worldly ruler, you will not be disgraced in his realm."* (*Subul al-Hudā*, 6:218; *al-Iṣābah*, 4:388–389). Convinced by her testimony, ʿAdī traveled immediately to Medina and embraced Islam (*Subul al-Hudā*, 6:218).
+Upon reaching ʿAdī in Syria, Saffānah said to him: *"I have witnessed conduct such as no earthly king displays; go to him at once! If he is a Prophet, you will have precedence in following him; and if he is a worldly ruler, you will not be disgraced in his realm."* (*Subul al-Hudā*, 6:218; *al-Iṣābah*, 4:388–389). Convinced by her testimony, ʿAdī traveled immediately to Madīnah and embraced Islam (*Subul al-Hudā*, 6:218).
 
 ---
 

@@ -27,7 +27,7 @@ primary_source: "[[al-Iṣābah]] (vol. 2, pp. 291–293, no. 2303); [[Subul al-
 His genealogy is recorded by Ibn Ḥajar as:
 **Khawwāt b. Jubayr b. al-Nuʿmān b. Umayyah b. Imriʾ al-Qays b. Thaʿlabah b. ʿAmr b. ʿAwf b. Mālik b. al-Aws al-Anṣārī al-Awsī**, bearing the agnomens **Abū ʿAbdillāh** and **Abū Ṣāliḥ** (*al-Iṣābah*, 2:291, no. 2303).
 
-He belonged to the prominent Awsī branch of Banū ʿAmr b. ʿAwf (the clan of Qubāʾ). He marched out with the Messenger of Allāh ﷺ toward **[[Badr]]**, but upon reaching **[[Wādī al-Ṣafrāʾ]]**, a flying stone fractured his leg (*al-Iṣābah*, 2:291). The Prophet ﷺ ordered him returned to Medina, yet awarded him a full warrior's share of the spoils and spiritual reward, numbering him canonically among the veterans of Badr (*Ahl Badr*) (*al-Iṣābah*, 2:291).
+He belonged to the prominent Awsī branch of Banū ʿAmr b. ʿAwf (the clan of Qubāʾ). He marched out with the Messenger of Allāh ﷺ toward **[[Badr]]**, but upon reaching **[[Wādī al-Ṣafrāʾ]]**, a flying stone fractured his leg (*al-Iṣābah*, 2:291). The Prophet ﷺ ordered him returned to Madīnah, yet awarded him a full warrior's share of the spoils and spiritual reward, numbering him canonically among the veterans of Badr (*Ahl Badr*) (*al-Iṣābah*, 2:291).
 
 ## 2. Participation in the Campaigns
 Following Badr, Khawwāt participated in the Battle of **[[Ghazwat Uḥud]]**, the siege of **[[Ghazwat al-Khandaq]]**, the expedition of **[[Ghazwat Dhāt al-Riqāʿ]]**, the conquest of **[[Khaybar]]**, and the subsequent major campaigns (*al-Iṣābah*, 2:291–292).
@@ -42,7 +42,7 @@ Later, during journeys, the Prophet ﷺ would playfully tease him: *«O Abū ʿA
 ## 4. Pilgrimage with ʿUmar and Later Life
 During the caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, Khawwāt accompanied ʿUmar on the pilgrimage alongside **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁ and **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁ (*al-Iṣābah*, 2:292). As they rode through the night, the company urged Khawwāt to chant poetry to ease the journey. ʿUmar encouraged him: *«Let Abū ʿAbdillāh sing from the inspirations of his heart!»* Khawwāt sang until the approach of dawn, when ʿUmar called out: *«Withhold your tongue, O Khawwāt, for dawn has arrived!»* (*al-Iṣābah*, 2:292).
 
-Khawwāt lived to a mature age in Medina, passing away in the year forty AH during the late caliphate (*al-Iṣābah*, 2:293).
+Khawwāt lived to a mature age in Madīnah, passing away in the year forty AH during the late caliphate (*al-Iṣābah*, 2:293).
 
 ## 5. References
 1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, pp. 291–293, no. 2303 (detailed biographical entry).

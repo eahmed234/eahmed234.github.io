@@ -35,14 +35,14 @@ primary_source: "*al-Iṣābah*, 6:55–56 (no. 7895); 7:305 (no. 10522); *Subul
 
 His complete genealogical chain ascends: **Marthad b. Abī Marthad Kannāz b. Ḥiṣn b. Yarbūʿ b. ʿAmr b. Kharashah b. Saʿd b. Ṭarīf b. Jallān b. Ghanm b. Ghanī b. Yaʿṣur b. Saʿd b. Qays b. Ghaylān b. Muḍar al-Ghanawī** (*al-Iṣābah*, 7:305; *Subul al-Hudā*, 6:39). 
 
-Both Marthad and his father Abū Marthad ﵄ entered into a sworn confederacy (*ḥilf*) in Makkah with the Prophet's ﷺ paternal uncle **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** ﵁ and **[[Banū Hāshim]]** (*al-Iṣābah*, 6:56; 7:305). Following the Hijrah to Medina, they were among the foremost Muhājirūn who dedicated their lives to the defense of Islam.
+Both Marthad and his father Abū Marthad ﵄ entered into a sworn confederacy (*ḥilf*) in Makkah with the Prophet's ﷺ paternal uncle **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** ﵁ and **[[Banū Hāshim]]** (*al-Iṣābah*, 6:56; 7:305). Following the Hijrah to Madīnah, they were among the foremost Muhājirūn who dedicated their lives to the defense of Islam.
 
 ## 2. Military Service & Sīrah Milestones
 
 ### The Battle of Badr al-Kubrā
 Both Marthad and his father Abū Marthad participated in **[[Ghazwat Badr al-Kubrā]]** (*al-Iṣābah*, 6:56; 7:305). 
 
-During the arduous march from Medina to Badr, seventy camels were shared in rotation among more than three hundred men (*Subul al-Hudā*, 4:24). According to authoritative transmissions cited by Ibn Isḥāq, Mūsā b. ʿUqbah, al-Dhahabī, and Ibn al-Qayyim, Marthad b. Abī Marthad and **[[ʿAlī b. Abī Ṭālib]]** ﵁ were the two companions assigned to share a single riding camel in rotation with the Messenger of Allāh ﷺ (*Subul al-Hudā*, 4:24).
+During the arduous march from Madīnah to Badr, seventy camels were shared in rotation among more than three hundred men (*Subul al-Hudā*, 4:24). According to authoritative transmissions cited by Ibn Isḥāq, Mūsā b. ʿUqbah, al-Dhahabī, and Ibn al-Qayyim, Marthad b. Abī Marthad and **[[ʿAlī b. Abī Ṭālib]]** ﵁ were the two companions assigned to share a single riding camel in rotation with the Messenger of Allāh ﷺ (*Subul al-Hudā*, 4:24).
 
 Marthad was also distinguished as one of the very few mounted cavalrymen at Badr. In the narration of Yazīd b. Rūmān recorded by Ibn Saʿd, the Muslims had three horses at Badr: a horse belonging to al-Miqdād b. al-Aswad, a horse belonging to al-Zubayr b. al-ʿAwwām, and a third horse ridden by Marthad b. Abī Marthad al-Ghanawī, known by the name **al-Sayl** (*Subul al-Hudā*, 4:25).
 
@@ -52,7 +52,7 @@ He subsequently participated in **[[Ghazwat Uḥud]]**, defending the Prophet �
 Owing to his prowess and loyalty, Marthad was selected as one of the dedicated swordsmen and security guards who guarded the person of the Prophet ﷺ (*Subul al-Hudā*, 11:399).
 
 ### Liberation of Muslim Prisoners in Makkah & Sūrat al-Nūr
-Marthad was a man of immense physical stature, swiftness, and bravery (*al-Iṣābah*, 6:56). Following the Hijrah, he undertook daring clandestine missions into polytheist Makkah to physically carry weakened and captive Muslim prisoners out of the city across the mountains to safety in Medina (*al-Iṣābah*, 6:56). 
+Marthad was a man of immense physical stature, swiftness, and bravery (*al-Iṣābah*, 6:56). Following the Hijrah, he undertook daring clandestine missions into polytheist Makkah to physically carry weakened and captive Muslim prisoners out of the city across the mountains to safety in Madīnah (*al-Iṣābah*, 6:56). 
 
 During these operations, he was recognized in Makkah by a woman named ʿAnāq with whom he had acquaintance during the Jāhiliyyah. When she invited him, he firmly refused, stating that Islam forbade unlawful relations. She threatened to expose him to Quraysh, but Allāh shielded him from their pursuit (*al-Iṣābah*, 6:56). Marthad later consulted the Messenger of Allāh ﷺ about whether he might marry her, whereupon Allāh revealed the verse:
 > «الزَّانِي لَا يَنْكِحُ إِلَّا زَانِيَةً أَوْ مُشْرِكَةً وَالزَّانِيَةُ لَا يَنْكِحُهَا إِلَّا زَانٍ أَوْ مُشْرِكٌ وَحُرِّمَ ذَلِكَ عَلَى الْمُؤْمِنِينَ»
@@ -61,7 +61,7 @@ During these operations, he was recognized in Makkah by a woman named ʿAnāq wi
 The Prophet ﷺ recited the revelation to him and commanded: *«Do not marry her»* (*al-Iṣābah*, 6:56).
 
 ## 3. Martyrdom at al-Rajīʿ
-In Ṣafar of the third year of the Hijrah, a delegation of tribesmen from ʿAḍal and al-Qārah came to Medina professing Islam and requesting instructors to teach them the Qurʾān and religious duties (*Subul al-Hudā*, 6:40). 
+In Ṣafar of the third year of the Hijrah, a delegation of tribesmen from ʿAḍal and al-Qārah came to Madīnah professing Islam and requesting instructors to teach them the Qurʾān and religious duties (*Subul al-Hudā*, 6:40). 
 
 The Messenger of Allāh ﷺ dispatched a detachment of his companions and appointed over them **Marthad b. Abī Marthad al-Ghanawī** (and in other sound reports, **[[ʿĀṣim b. Thābit]]** ﵁) (*al-Iṣābah*, 6:56; *Subul al-Hudā*, 6:39–40).
 

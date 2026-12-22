@@ -39,7 +39,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 370, 374; vol. 10, 
 ## 1. Lineage, Birth & Family Ties
 - **Ancestry**: ʿAbdullāh b. [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] b. Hāshim b. ʿAbd Manāf al-Qurashī al-Hāshimī, Abū al-ʿAbbās (*al-Iṣābah*, 4:122). Paternal cousin of the Prophet ﷺ.
 - **Mother**: **Umm al-Faḍl Lubābah al-Kubrā bint al-Ḥārith al-Hilāliyyah**, the second woman to accept Islam after Khadījah ﵂. Through her, Ibn ʿAbbās was the nephew of the Mother of the Believers **Maymūnah bint al-Ḥārith**, as well as the maternal first cousin of **[[Khālid b. al-Walīd]]** ﵁ (*al-Iṣābah*, 4:122).
-- **Birth in the Boycott**: Born in Mecca while Banū Hāshim were besieged in **[[al-Ḥiṣār fī Shiʿb Abī Ṭālib]]**, approximately three years prior to the Hijrah (~3 BH) (*al-Iṣābah*, 4:122).
+- **Birth in the Boycott**: Born in Makkah while Banū Hāshim were besieged in **[[al-Ḥiṣār fī Shiʿb Abī Ṭālib]]**, approximately three years prior to the Hijrah (~3 BH) (*al-Iṣābah*, 4:122).
 - **Physical Demeanour**: He was tall, handsome, fair-complexioned with a golden hue (*abyaḍ ṭawīl mushrab bi-ṣufrah*), dignified in speech and presence (*al-Iṣābah*, 4:123).
 
 ## 2. Prophetic Upbringing & Supplications
@@ -53,7 +53,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 370, 374; vol. 10, 
 - **Foreknowledge of His Eminence**: Al-Ṣāliḥī dedicated a specific chapter to the Prophet’s ﷺ foretelling of Ibn ʿAbbās's towering scholarly rank (*Subul al-Hudā*, 10:111).
 
 ## 3. Pursuit of Knowledge & Exegesis (*Tafsīr*)
-- **Diligence in Collecting Hadith**: Following the Prophet’s ﷺ passing, Ibn ʿAbbās actively sought out senior Companions across Medina. He would sit waiting outside the door of a Companion during the midday heat, using his mantle as a cushion while the wind blew dust over him, patiently waiting until the narrator emerged to ask about a single hadith (*al-Iṣābah*, 4:125).
+- **Diligence in Collecting Hadith**: Following the Prophet’s ﷺ passing, Ibn ʿAbbās actively sought out senior Companions across Madīnah. He would sit waiting outside the door of a Companion during the midday heat, using his mantle as a cushion while the wind blew dust over him, patiently waiting until the narrator emerged to ask about a single hadith (*al-Iṣābah*, 4:125).
 - **Consultative Council of ʿUmar**: Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ seated Ibn ʿAbbās alongside the senior veterans of **[[Ghazwat Badr al-Kubrā]]** in his high consultative council (*shūrā*), esteeming his sharpness of mind and profound Qurʾānic comprehension above men decades his senior (*al-Iṣābah*, 4:126).
 - **Veneration for Scholars & Ahl al-Bayt**: When **[[Zayd b. Thābit]]** ﵁ mounted his beast, Ibn ʿAbbās took hold of the stirrup to guide him. Zayd protested: *"Do not do this, O cousin of Allāh’s Messenger!"* Ibn ʿAbbās replied: *"Thus were we commanded to treat our scholars."* Zayd thereupon leaned down, kissed Ibn ʿAbbās’s hand, and declared: *"Thus were we commanded to treat the household of our Prophet!"* (*al-Iṣābah*, 4:126).
 - **Titles & Sīrah Authority**:

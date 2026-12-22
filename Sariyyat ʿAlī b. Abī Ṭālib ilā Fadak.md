@@ -26,11 +26,11 @@ primary_source: "*Subul al-Hudā*, 6:97–98"
 
 ## 1. Strategic Context & Preemptive Intelligence
 
-In Shaʿbān 6 AH, vital intelligence reached the Prophet ﷺ in Medina that a warlike contingent of **Banū Saʿd b. Bakr** encamped at the oasis of **Fadak** were mobilizing to join forces with the hostile Jewish citadel-confederacy of [[Ghazwat Khaybar|Khaybar]] (*Subul al-Hudā*, 6:97). 
+In Shaʿbān 6 AH, vital intelligence reached the Prophet ﷺ in Madīnah that a warlike contingent of **Banū Saʿd b. Bakr** encamped at the oasis of **Fadak** were mobilizing to join forces with the hostile Jewish citadel-confederacy of [[Ghazwat Khaybar|Khaybar]] (*Subul al-Hudā*, 6:97). 
 
 Banū Saʿd had assembled approximately **two hundred warriors** under the chieftainship of **Wabr b. ʿUlaym** (*Subul al-Hudā*, 6:97). They had agreed to place their military forces at Khaybar's disposal in exchange for a substantial share of Khaybar's rich seasonal date harvests (*Subul al-Hudā*, 6:97). 
 
-To sever this coalition before it could threaten Medina, the Prophet ﷺ mobilized a strike force of **one hundred warriors** and placed them under the supreme command of his cousin and son-in-law, **[[ʿAlī b. Abī Ṭālib]]** ﵁ (*Subul al-Hudā*, 6:97).
+To sever this coalition before it could threaten Madīnah, the Prophet ﷺ mobilized a strike force of **one hundred warriors** and placed them under the supreme command of his cousin and son-in-law, **[[ʿAlī b. Abī Ṭālib]]** ﵁ (*Subul al-Hudā*, 6:97).
 
 ## 2. Nocturnal Desert March & Interception of the Spy
 
@@ -50,7 +50,7 @@ The Muslim force promised the scout safe conduct on condition that he guide them
 
 Arriving at the camp, they found that the entire force of two hundred warriors had dispersed in panic without offering battle (*Subul al-Hudā*, 6:97). True to his word, ʿAlī released the guide unharmed (*Subul al-Hudā*, 6:97).
 
-## 4. Booty, Safiyy, & Return to Medina
+## 4. Booty, Safiyy, & Return to Madīnah
 
 The Muslims gathered a vast prize of livestock:
 - **500 camels** (*khamsu miʾati baʿīr*)
@@ -58,14 +58,14 @@ The Muslims gathered a vast prize of livestock:
 
 Before dividing the spoils, ʿAlī set aside as the Prophet's special personal portion (**Ṣafiyy Rasūlillāh**) an exceptional, swift milch-camel named **al-Ḥafadah** (*Subul al-Hudā*, 6:97, 98). He then extracted the standard fifth (*khumus*) for the public treasury and divided the remaining four-fifths equitably among the one hundred warriors of his detachment (*Subul al-Hudā*, 6:97). 
 
-The expedition returned to Medina in complete safety without losing a single man (*Subul al-Hudā*, 6:97).
+The expedition returned to Madīnah in complete safety without losing a single man (*Subul al-Hudā*, 6:97).
 
 ---
 
 ## 5. Strategic Significance
 
 1. **Disrupting the Northern Coalition**: By preemptively striking Banū Saʿd at Fadak, ʿAlī successfully isolated Khaybar from potential Arab tribal auxiliaries months before the grand march on [[Ghazwat Khaybar]] (*Subul al-Hudā*, 6:97).
-2. **Exemplary Desert Intelligence**: The interception of the enemy scout at al-Ghamj demonstrated the superior counter-intelligence and patrol capabilities developed by the Madinan state (*Subul al-Hudā*, 6:97).
+2. **Exemplary Desert Intelligence**: The interception of the enemy scout at al-Ghamj demonstrated the superior counter-intelligence and patrol capabilities developed by the Madīnan state (*Subul al-Hudā*, 6:97).
 3. **Scrupulous Fulfillment of Treaties**: ʿAlī's release of the enemy spy after the objective was attained highlighted the moral discipline governing Muslim commanders even when operating behind enemy lines (*Subul al-Hudā*, 6:97).
 
 ---

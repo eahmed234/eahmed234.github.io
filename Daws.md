@@ -49,7 +49,7 @@ Returning to Makkah, al-Ṭufayl pleaded with the Prophet ﷺ to invoke divine p
 ### The Migration to Khaybar (7 AH)
 Al-Ṭufayl continued patient daʿwah throughout the years of the Hijrah, Badr, Uḥud, and the Trench (*Subul al-Hudā*, 2:418).
 
-In the year of **[[Ghazwat Khaybar]]** (7 AH), the prayer of the Prophet ﷺ bore historic fruit: al-Ṭufayl led an entire migration of seventy or eighty households of Daws into Medina and caught up with the Prophet ﷺ at the fortresses of Khaybar (*Subul al-Hudā*, 2:418). 
+In the year of **[[Ghazwat Khaybar]]** (7 AH), the prayer of the Prophet ﷺ bore historic fruit: al-Ṭufayl led an entire migration of seventy or eighty households of Daws into Madīnah and caught up with the Prophet ﷺ at the fortresses of Khaybar (*Subul al-Hudā*, 2:418). 
 
 Among this migrating party was the foremost preserver of Prophetic Hadīth, **[[Abū Hurayrah]]** ﵁ (*Subul al-Hudā*, 2:418). The Prophet ﷺ allotted them equal shares from the spoils of Khaybar alongside the participating army (*Subul al-Hudā*, 2:418).
 

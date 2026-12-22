@@ -42,11 +42,11 @@ Upon returning to Makkah from Abyssinia, his brother Abū Jahl and clan members 
 
 ## 3. The Prophetic Qunūt for the Oppressed
 
-Throughout his years of confinement in Makkah, Salāmah remained unyielding in his faith. The Messenger of Allāh ﷺ remembered him continuously from the pulpit in Medina, regularly supplicating for him by name in the *Qunūt al-Nāzilah*:
+Throughout his years of confinement in Makkah, Salāmah remained unyielding in his faith. The Messenger of Allāh ﷺ remembered him continuously from the pulpit in Madīnah, regularly supplicating for him by name in the *Qunūt al-Nāzilah*:
 > «اللَّهُمَّ أَنْجِ سَلَمَةَ بْنَ هِشَامٍ، اللَّهُمَّ أَنْجِ الْوَلِيدَ بْنَ الْوَلِيدِ، اللَّهُمَّ أَنْجِ عَيَّاشَ بْنَ أَبِي رَبِيعَةَ، اللَّهُمَّ أَنْجِ الْمُسْتَضْعَفِينَ مِنَ الْمُؤْمِنِينَ...»
 > *"O Allāh! Rescue Salāmah b. Hishām, O Allāh! Rescue al-Walīd b. al-Walīd, O Allāh! Rescue ʿAyyāsh b. Abī Rabīʿah, O Allāh! Rescue the oppressed among the believers!"* (*Subul al-Hudā*, 4:246; 10:219; *al-Iṣābah*, 3:130).
 
-When he eventually broke his bonds and escaped through the deserts to reach Medina, his mother Ḍubāʿah supplicated for his safety:
+When he eventually broke his bonds and escaped through the deserts to reach Madīnah, his mother Ḍubāʿah supplicated for his safety:
 > «لَاهُمَّ رَبَّ الْكَعْبَةِ الْمُحَرَّمَةْ ... أَظْهِرْ عَلَى كُلِّ عَدُوٍّ سَلَمَهْ»
 > *"O Allāh, Lord of the Sacred Kaʿbah, grant Salāmah triumph over every adversary!"* (*al-Iṣābah*, 3:131).
 
@@ -54,7 +54,7 @@ When he eventually broke his bonds and escaped through the deserts to reach Medi
 
 ## 4. The Campaign of Muʾtah & The Honor of al-Karrār
 
-Salāmah b. Hishām participated in the epic northern expedition of **[[Ghazwat Muʾtah]]** (8 AH) (*Subul al-Hudā*, 6:156; *al-Iṣābah*, 3:131). Following the orderly tactical disengagement executed by [[Khālid b. al-Walīd]] against the overwhelming Byzantine legions, some townspeople in Medina unthinkingly reproached the returning soldiers, shouting: *«O you who fled! Have you fled from the path of Allāh?»* (*Subul al-Hudā*, 6:156).
+Salāmah b. Hishām participated in the epic northern expedition of **[[Ghazwat Muʾtah]]** (8 AH) (*Subul al-Hudā*, 6:156; *al-Iṣābah*, 3:131). Following the orderly tactical disengagement executed by [[Khālid b. al-Walīd]] against the overwhelming Byzantine legions, some townspeople in Madīnah unthinkingly reproached the returning soldiers, shouting: *«O you who fled! Have you fled from the path of Allāh?»* (*Subul al-Hudā*, 6:156).
 
 Grief-stricken and mortified by this reaction, Salāmah confined himself to his home and ceased attending the congregational prayer in the Mosque (*Subul al-Hudā*, 6:156; *al-Iṣābah*, 3:131). His cousin [[Umm Salamah]] ﵂ asked his wife:
 > *"Why do I not see Salāmah attending prayer with the Messenger of Allāh ﷺ and the Muslims?"*

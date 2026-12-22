@@ -40,8 +40,8 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 341–345); *al-I�
 - She recounted that upon delivery, the newborn Prophet ﷺ dropped into her hands and immediately prostrated, placing his hands upon the earth, accompanied by a radiant celestial illumination that unveiled the palaces of Syria (*Subul al-Hudā*, 1:341–345).
 
 ## 3. Islam, Hijrah & Legal Sunnah
-- **Conversion & Emigration**: She accepted Islam early in Mecca as attested by Ibn ʿAbbās ﵄, and made the emigration (*hijrah*) to Medina alongside her maternal uterine sister al-Ḍayziyyah bint Abī Qays b. Manāf (*al-Iṣābah*, 8:203).
-- **Legal Precedent (*Sunnat al-ʿItāqah*)**: Following her passing in Medina, a foundational Sunnah in Islamic jurisprudence regarding the manumission of slaves on behalf of the deceased (*jāʾat fīhā sunnat al-ʿitāqah ʿan al-mayyit*) was established when her son ʿAbd al-Raḥmān b. ʿAwf manumitted slaves on her behalf (*al-Iṣābah*, 8:203).
+- **Conversion & Emigration**: She accepted Islam early in Makkah as attested by Ibn ʿAbbās ﵄, and made the emigration (*hijrah*) to Madīnah alongside her maternal uterine sister al-Ḍayziyyah bint Abī Qays b. Manāf (*al-Iṣābah*, 8:203).
+- **Legal Precedent (*Sunnat al-ʿItāqah*)**: Following her passing in Madīnah, a foundational Sunnah in Islamic jurisprudence regarding the manumission of slaves on behalf of the deceased (*jāʾat fīhā sunnat al-ʿitāqah ʿan al-mayyit*) was established when her son ʿAbd al-Raḥmān b. ʿAwf manumitted slaves on her behalf (*al-Iṣābah*, 8:203).
 
 ## 4. References
 1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 341–345 (*Mā raʾathu qābilatuhu al-Shifāʾ*).

@@ -59,9 +59,9 @@ Abū Saʿīd was celebrated as one of the foremost jurists and prolific transmit
 ---
 
 ## 4. Later Life & Passing
-During the events of the Battle of al-Ḥarrah in Medina, Abū Saʿīd withdrew into a cave to avoid civil strife; when a Syrian soldier entered intending to harm him, Abū Saʿīd put down his sword, stating: *"Bear my sin and your sin"*—whereupon the soldier recognized him as Abū Saʿīd al-Khudrī and asked him to pray for his forgiveness (*al-Iṣābah*, 3:66).
+During the events of the Battle of al-Ḥarrah in Madīnah, Abū Saʿīd withdrew into a cave to avoid civil strife; when a Syrian soldier entered intending to harm him, Abū Saʿīd put down his sword, stating: *"Bear my sin and your sin"*—whereupon the soldier recognized him as Abū Saʿīd al-Khudrī and asked him to pray for his forgiveness (*al-Iṣābah*, 3:66).
 
-He passed away in Medina in 74 AH (or according to other reports, 64 AH) and was buried in **Jannat al-Baqīʿ** (*al-Iṣābah*, 3:67).
+He passed away in Madīnah in 74 AH (or according to other reports, 64 AH) and was buried in **Jannat al-Baqīʿ** (*al-Iṣābah*, 3:67).
 
 ---
 

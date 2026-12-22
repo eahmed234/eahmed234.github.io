@@ -16,7 +16,7 @@ tags:
   - 11-ah
   - unverified
 birth: "~18 BH (605 CE, Makkah; year of the rebuilding of the Kaʿbah)"
-death: 3 Ramaḍān 11 AH (Medina, aged ~29; buried in al-Baqīʿ)
+death: 3 Ramaḍān 11 AH (Madīnah, aged ~29; buried in al-Baqīʿ)
 kunya: Umm al-Ḥasanayn (and Umm Abīhā)
 lineage: "Youngest daughter of the Prophet ﷺ and Umm al-Muʾminīn Khadījah bint Khuwaylid"
 matrimony: "Married to ʿAlī b. Abī Ṭālib ﵁ in 2 AH following Badr"
@@ -27,12 +27,12 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 330; vol. 4, p. 210;
 # Fāṭimah al-Zahrāʾ (فاطمة الزهراء بنت رسول الله) ﵂
 *Umm Abīhā (The Mother of Her Father) — Sayyidat Nisāʾ Ahl al-Jannah (Mistress of the Women of Paradise)*
 
-## 1. Lineage & Early Devotion in Mecca
+## 1. Lineage & Early Devotion in Makkah
 She is Fāṭimah bint Muḥammad b. ʿAbdillāh ﷺ, the youngest and most beloved daughter of the Messenger of Allāh ﷺ and Umm al-Muʾminīn **[[Khadījah bint Khuwaylid]]** ﵂ (honorific titles: *al-Zahrāʾ*, "The Luminous"; *al-Batūl*, "The Pure and Chaste"; kunyas: *Umm al-Ḥasanayn* and *Umm Abīhā*, "The Mother of Her Father", bestowed for her tender devotion to the Prophet ﷺ) (*al-Iṣābah*, 8:263, no. 11587; *Subul al-Hudā*, 11:37). See **[[Banū Hāshim]]**.
 
-She was born in Mecca during the rebuilding of the Kaʿbah when the Prophet ﷺ was thirty-five years of age (circa 18 BH / 605 CE) (*al-Iṣābah*, 8:263; *Subul al-Hudā*, 11:37). In physical appearance, demeanor, speech, and gait, Fāṭimah resembled the Messenger of Allāh ﷺ more closely than any other human being (*Subul al-Hudā*, 11:37, 43).
+She was born in Makkah during the rebuilding of the Kaʿbah when the Prophet ﷺ was thirty-five years of age (circa 18 BH / 605 CE) (*al-Iṣābah*, 8:263; *Subul al-Hudā*, 11:37). In physical appearance, demeanor, speech, and gait, Fāṭimah resembled the Messenger of Allāh ﷺ more closely than any other human being (*Subul al-Hudā*, 11:37, 43).
 
-As a young girl in Mecca, when the chieftains of Quraysh threw the fetal membrane and entrails of a slaughtered camel upon the back of the Prophet ﷺ while he was prostrating before the Kaʿbah, Fāṭimah ran forward weeping, cast off the filth with her bare hands, and turned fearlessly to rebuke the mocking aristocrats of Quraysh (*Subul al-Hudā*, 2:330; 11:37).
+As a young girl in Makkah, when the chieftains of Quraysh threw the fetal membrane and entrails of a slaughtered camel upon the back of the Prophet ﷺ while he was prostrating before the Kaʿbah, Fāṭimah ran forward weeping, cast off the filth with her bare hands, and turned fearlessly to rebuke the mocking aristocrats of Quraysh (*Subul al-Hudā*, 2:330; 11:37).
 
 ## 2. Marriage to ʿAlī & The Continuing Prophetic Lineage
 In Dhū al-Qaʿdah 2 AH, following the victory of **[[Ghazwat Badr al-Kubrā]]**, the Messenger of Allāh ﷺ wed Fāṭimah to his cousin **[[ʿAlī b. Abī Ṭālib]]** ﵁ (*al-Iṣābah*, 8:264; *Subul al-Hudā*, 11:38). ʿAlī presented as her bridal mahr his renowned Ḥuṭamiyyah iron coat of mail (*dirʿuhu al-ḥuṭamiyyah*), which the Prophet ﷺ had previously granted him (*al-Iṣābah*, 8:264). To accommodate the newlyweds beside the Prophet's Mosque, the generous companion **Ḥārithah b. al-Nuʿmān** ﵁ vacated his own adjacent residence and insisted they inhabit it (*al-Iṣābah*, 8:264).
@@ -63,7 +63,7 @@ During the terminal illness of the Messenger of Allāh ﷺ (**[[Wafāt al-Nabī]
 
 Consumed by grief following her father's passing, Fāṭimah lived only six months after him, never once seen smiling throughout that period (*al-Iṣābah*, 8:267; *Subul al-Hudā*, 11:52).
 
-Fāṭimah passed away in Medina on the night of Tuesday, 3 Ramaḍān 11 AH, at approximately twenty-nine years of age (*al-Iṣābah*, 8:267; *Subul al-Hudā*, 11:52–53). Prior to her passing, she requested that her body be veiled and carried out at night to preserve her modesty. She was washed by Asmāʾ bint ʿUmays ﵂ and ʿAlī ﵁, and buried by ʿAlī in **[[Jannat al-Baqīʿ]]** during the stillness of the night (*al-Iṣābah*, 8:267; *Subul al-Hudā*, 11:53).
+Fāṭimah passed away in Madīnah on the night of Tuesday, 3 Ramaḍān 11 AH, at approximately twenty-nine years of age (*al-Iṣābah*, 8:267; *Subul al-Hudā*, 11:52–53). Prior to her passing, she requested that her body be veiled and carried out at night to preserve her modesty. She was washed by Asmāʾ bint ʿUmays ﵂ and ʿAlī ﵁, and buried by ʿAlī in **[[Jannat al-Baqīʿ]]** during the stillness of the night (*al-Iṣābah*, 8:267; *Subul al-Hudā*, 11:53).
 
 ## 5. References
 1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8, pp. 262–267, no. 11587 (*Tarjamatu Fāṭimah al-Zahrāʾ Sayyidat Nisāʾ Ahl al-Jannah*).

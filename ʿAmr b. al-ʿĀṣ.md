@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 388–392; vol. 5, 
 *Abū ʿAbdillāh al-Sahmī — The Astute Statesman, Commander of Dhāt al-Salāsil, and Conqueror of Egypt*
 
 ## 1. Lineage, Clan & Physical Description
-He is ʿAmr b. al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Saʿd b. Sahm b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy al-Qurashī al-Sahmī (kunya: Abū ʿAbdillāh, and also Abū Muḥammad) (*al-Iṣābah*, 4:538, no. 5896; *Subul al-Hudā*, 11:375). He belonged to the noble Banū Sahm clan of Quraysh, who held custody of civic arbitrations and commercial embassies in pre-Islamic Mecca (*Subul al-Hudā*, 11:375). See **[[Banū Sahm]]**.
+He is ʿAmr b. al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Saʿd b. Sahm b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy al-Qurashī al-Sahmī (kunya: Abū ʿAbdillāh, and also Abū Muḥammad) (*al-Iṣābah*, 4:538, no. 5896; *Subul al-Hudā*, 11:375). He belonged to the noble Banū Sahm clan of Quraysh, who held custody of civic arbitrations and commercial embassies in pre-Islamic Makkah (*Subul al-Hudā*, 11:375). See **[[Banū Sahm]]**.
 
 His mother was **al-Nābighah (Salmā bint Ḥarmalah)** from the northern tribe of Banū ʿAnazah (*al-Iṣābah*, 4:538). ʿAmr was born approximately seven years prior to **[[ʿUmar b. al-Khaṭṭāb]]** ﵁; he frequently stated: *"I distinctly remember the night upon which ʿUmar b. al-Khaṭṭāb was born"* (*al-Iṣābah*, 4:538, 541).
 
@@ -38,10 +38,10 @@ In the pre-Islamic Jāhiliyyah, ʿAmr was regarded as one of the four foremost p
 
 Following the second migration to Abyssinia, Quraysh dispatched ʿAmr alongside ʿAbdullāh b. Abī Rabīʿah to the royal court of the Negus, **[[al-Najāshī (Aṣḥamah)]]**, laden with fine leather gifts, demanding the extradition of the Muslim refugees (*Subul al-Hudā*, 2:388–392). However, after listening to the recitation of Sūrat Maryam from **[[Jaʿfar b. Abī Ṭālib]]** ﵁, the Negus rejected the pagan appeal (*Subul al-Hudā*, 2:390).
 
-Classical authorities record that ʿAmr's inner inclination toward Islam began during his visits to Abyssinia. Al-Zubayr b. Bakkār and al-Wāqidī transmitted that his conversion occurred initially at the hands of the Negus himself (*al-Iṣābah*, 4:538). Al-Baghawī recorded that ʿAmr met Jaʿfar b. Abī Ṭālib privately in Abyssinia, recognized the divine truth of the message, embraced the faith secretly, and resolved to journey to Medina (*al-Iṣābah*, 4:539).
+Classical authorities record that ʿAmr's inner inclination toward Islam began during his visits to Abyssinia. Al-Zubayr b. Bakkār and al-Wāqidī transmitted that his conversion occurred initially at the hands of the Negus himself (*al-Iṣābah*, 4:538). Al-Baghawī recorded that ʿAmr met Jaʿfar b. Abī Ṭālib privately in Abyssinia, recognized the divine truth of the message, embraced the faith secretly, and resolved to journey to Madīnah (*al-Iṣābah*, 4:539).
 
-## 3. Formal Allegiance in Medina (8 AH)
-In Ṣafar 8 AH, ʿAmr rode towards Medina to formally offer his allegiance to the Prophet ﷺ (*al-Iṣābah*, 4:538; *Subul al-Hudā*, 5:180). Along the route, he met **[[Khālid b. al-Walīd]]** ﵁ and ʿUthmān b. Ṭalḥah, and the three men entered Medina together (*al-Iṣābah*, 4:538; *Subul al-Hudā*, 5:180).
+## 3. Formal Allegiance in Madīnah (8 AH)
+In Ṣafar 8 AH, ʿAmr rode towards Madīnah to formally offer his allegiance to the Prophet ﷺ (*al-Iṣābah*, 4:538; *Subul al-Hudā*, 5:180). Along the route, he met **[[Khālid b. al-Walīd]]** ﵁ and ʿUthmān b. Ṭalḥah, and the three men entered Madīnah together (*al-Iṣābah*, 4:538; *Subul al-Hudā*, 5:180).
 
 When ʿAmr sat before the Prophet ﷺ, he stretched forth his hand to pledge allegiance, but then withdrew it. The Messenger of Allāh ﷺ asked: *“What is the matter, O ʿAmr?”* He replied: *“I stipulate that Allāh forgive my past sins!”* The Prophet ﷺ smiled and replied (*al-Iṣābah*, 4:541; *Subul al-Hudā*, 5:181; *Ṣaḥīḥ Muslim*):
 > «أَمَا عَلِمْتَ يَا عَمْرُو أَنَّ الْإِسْلَامَ يَهْدِمُ مَا كَانَ قَبْلَهُ، وَأَنَّ الْهِجْرَةَ تَهْدِمُ مَا كَانَ قَبْلَهَا، وَأَنَّ الْحَجَّ يَهْدِمُ مَا كَانَ قَبْلَهُ؟»
@@ -50,7 +50,7 @@ When ʿAmr sat before the Prophet ﷺ, he stretched forth his hand to pledge all
 ## 4. Military Commands & Prophetic Emissary
 Recognizing his keen political intellect and military capability, the Messenger of Allāh ﷺ drew ʿAmr close and entrusted him with high responsibilities (*al-Iṣābah*, 4:539):
 - **Command of Dhāt al-Salāsil (8 AH)**: Just months after his conversion, the Prophet ﷺ appointed him supreme commander over the expedition of **Dhāt al-Salāsil** in northern Arabia. When reinforcements were sent, commanded by **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁ and including **[[Abū Bakr al-Ṣiddīq]]** ﵁ and **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, ʿAmr retained overall command (*Subul al-Hudā*, 6:200–205; *al-Iṣābah*, 4:539). ʿAmr demonstrated exceptional tactical caution: he prohibited fires by night to conceal their numbers and prevented pursuit into unfamiliar gorges, decisions the Prophet ﷺ fully affirmed upon their return (*Subul al-Hudā*, 6:203).
-- **Conquest of Mecca (8 AH)**: Marched at the head of the right flank during **[[Fatḥ Makkah]]** (*al-Iṣābah*, 4:539; *Subul al-Hudā*, 5:208). Following the conquest, the Prophet ﷺ dispatched him to demolish the idol of **Suwāʿ** belonging to the tribe of Hudhayl (*Subul al-Hudā*, 5:252).
+- **Conquest of Makkah (8 AH)**: Marched at the head of the right flank during **[[Fatḥ Makkah]]** (*al-Iṣābah*, 4:539; *Subul al-Hudā*, 5:208). Following the conquest, the Prophet ﷺ dispatched him to demolish the idol of **Suwāʿ** belonging to the tribe of Hudhayl (*Subul al-Hudā*, 5:252).
 - **Sole Governor and Diplomat to Oman**: The Messenger of Allāh ﷺ dispatched ʿAmr with a Prophetic letter to the co-rulers of Oman, Jayfar and ʿAbd, the sons of al-Julandā (*Subul al-Hudā*, 11:341, 375). ʿAmr successfully brought them into Islam, administered the territory, collected zakāt, and governed Oman until the Prophet's passing (*al-Iṣābah*, 4:539; *Subul al-Hudā*, 11:341, 375).
 
 ## 5. Hadith Virtues, Statesmanship & Demise in Egypt

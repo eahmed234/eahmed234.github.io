@@ -41,7 +41,7 @@ Al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī highlights his absolute historical sin
 > *"Never was any diplomatic emissary of the Messenger of Allāh ﷺ slain other than him!"* (*al-Iṣābah*, 1:682).
 
 ## 3. The Casus Belli for Ghazwat Muʾtah
-When news of the cold-blooded murder of his ambassador reached Medina, the Prophet ﷺ was profoundly grieved and enraged by the atrocity (*al-Iṣābah*, 1:682; *Subul al-Hudā*, 6:144). 
+When news of the cold-blooded murder of his ambassador reached Madīnah, the Prophet ﷺ was profoundly grieved and enraged by the atrocity (*al-Iṣābah*, 1:682; *Subul al-Hudā*, 6:144). 
 
 The deliberate slaying of an accredited envoy was an act of war under Arabian and Near Eastern statecraft. The Prophet ﷺ immediately mobilized an expeditionary army of three thousand warriors—the largest Muslim force assembled outside the Hijaz up to that time—under the successive command of **[[Zayd b. Ḥārithah]]**, **[[Jaʿfar b. Abī Ṭālib]]**, and **[[ʿAbdullāh b. Rawāḥah]]** ﵃, dispatching them directly to the scene of the crime at **[[Ghazwat Muʾtah]]** (*Subul al-Hudā*, 6:144).
 

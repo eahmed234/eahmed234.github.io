@@ -59,7 +59,7 @@ At **[[Ghazwat Ḥunayn]]** in 8 AH, when the Prophet ﷺ declared that whoever 
 ---
 
 ## 3. The Endowment of Bayruḥāʾ
-Abū Ṭalḥah was among the wealthiest Anṣār in orchards of date palms in Medina. His favorite estate was the verdant garden of **Bayruḥāʾ**, located facing the Prophet's Mosque, which the Prophet ﷺ often entered to drink from its sweet fresh water (*al-Iṣābah*, 2:503–504).
+Abū Ṭalḥah was among the wealthiest Anṣār in orchards of date palms in Madīnah. His favorite estate was the verdant garden of **Bayruḥāʾ**, located facing the Prophet's Mosque, which the Prophet ﷺ often entered to drink from its sweet fresh water (*al-Iṣābah*, 2:503–504).
 
 When Allāh revealed:
 > «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ»

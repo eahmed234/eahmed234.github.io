@@ -26,7 +26,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 323; vol. 5, p. 439)
 
 ## 1. Lineage & Clan Standing
 - **Identity & Names**: Yāmīn b. ʿUmayr (also recorded as Yāmīn b. Kaʿb, Yāmīn b. ʿAmr, or Yāmīn b. Yāmīn) al-Isrāʾīlī al-Naḍrī (*al-Iṣābah*, 6:502, entry 9234; *Subul al-Hudā*, 4:323; 5:439).
-- **Clan**: Banū al-Naḍīr, the prominent Jewish tribe of Medina residing in fortified settlements.
+- **Clan**: Banū al-Naḍīr, the prominent Jewish tribe of Madīnah residing in fortified settlements.
 - **Paternal Kinship**: First cousin of **ʿAmr b. Jaḥḥāsh**, the conspirator who plotted to drop a millstone upon the Prophet ﷺ from atop a fortress wall (*al-Iṣābah*, 6:502; *Subul al-Hudā*, 4:323).
 - **Status**: Counted by classical authorities, including Ibn ʿAbd al-Barr and Ibn Ḥajar, among the senior Companions (*kibār al-Ṣaḥābah*) (*al-Iṣābah*, 6:502).
 

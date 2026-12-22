@@ -43,18 +43,18 @@ Al-Zubayr b. ʿAbd al-Muṭṭalib was one of the senior paternal uncles of the 
 ## 2. Caravan Journey to Yemen with the Young Prophet ﷺ
 When the Prophet ﷺ was in his adolescence (over ten years of age), his uncle al-Zubayr b. ʿAbd al-Muṭṭalib took him on a mercantile trading expedition southward into Yemen (*Subul al-Hudā*, 2:139).
 - **The Raging Stallion Camel**: During the outward journey, the caravan encountered a narrow mountain gorge blocked by a ferocious, unmanageable stallion camel (*faḥl*) that prevented all travelers from traversing the path (*Subul al-Hudā*, 2:139). As soon as the beast caught sight of the young Messenger of Allāh ﷺ, it instantly kneeled and rubbed its chest (*kalkal*) against the earth in humble submission. The young Prophet ﷺ dismounted, mounted upon it, guided it through the pass, and released it (*Subul al-Hudā*, 2:139).
-- **The Torrential Gorge**: On their return route from Yemen, the caravan was halted by a ravine surging with a torrential, impassable flood of water. The Messenger of Allāh ﷺ told his travel companions: *«اتَّبِعُونِي»* (*"Follow me"*), and stepped forward into the flood. As the travelers followed in his footsteps, Allāh miraculously dried up the water beneath them until they crossed safely. Upon reaching Mecca, the travelers recounted these astonishing occurrences, and the people of Mecca said: *«إِنَّ لِهَذَا الْغُلَامِ شَأْنًا»* (*"Verily, this boy has a momentous destiny!"*) (*Subul al-Hudā*, 2:139).
+- **The Torrential Gorge**: On their return route from Yemen, the caravan was halted by a ravine surging with a torrential, impassable flood of water. The Messenger of Allāh ﷺ told his travel companions: *«اتَّبِعُونِي»* (*"Follow me"*), and stepped forward into the flood. As the travelers followed in his footsteps, Allāh miraculously dried up the water beneath them until they crossed safely. Upon reaching Makkah, the travelers recounted these astonishing occurrences, and the people of Makkah said: *«إِنَّ لِهَذَا الْغُلَامِ شَأْنًا»* (*"Verily, this boy has a momentous destiny!"*) (*Subul al-Hudā*, 2:139).
 
 ---
 
 ## 3. The Convening of Ḥilf al-Fuḍūl (League of the Virtuous)
 Al-Zubayr b. ʿAbd al-Muṭṭalib is renowned in Arabian and Prophetic history as the prime instigator, first orator, and moral catalyst for the historic pact known as **[[Ḥilf al-Fuḍūl]]** (The League of the Virtuous) (*Subul al-Hudā*, 2:154).
-- **The Outrage of al-ʿĀṣ b. Wāʾil**: A Yemeni merchant from the tribe of Zubayd entered Mecca with trade goods. The prominent nobleman al-ʿĀṣ b. Wāʾil al-Sahmī ☠ purchased the merchandise but refused to deliver payment, wrongfully withholding his due. When the wronged merchant sought assistance from the confederate clans of Quraysh (Banū ʿAbd al-Dār, Makhzūm, Jumaḥ, and Sahm), they rebuffed, rebuked, and threatened him (*Subul al-Hudā*, 2:154).
+- **The Outrage of al-ʿĀṣ b. Wāʾil**: A Yemeni merchant from the tribe of Zubayd entered Makkah with trade goods. The prominent nobleman al-ʿĀṣ b. Wāʾil al-Sahmī ☠ purchased the merchandise but refused to deliver payment, wrongfully withholding his due. When the wronged merchant sought assistance from the confederate clans of Quraysh (Banū ʿAbd al-Dār, Makhzūm, Jumaḥ, and Sahm), they rebuffed, rebuked, and threatened him (*Subul al-Hudā*, 2:154).
 - **The Cry from Mount Abū Qubays**: Desperate for justice, the Zubaydī merchant climbed the summit of Mount Abū Qubays at sunrise while the chieftains of Quraysh sat in their assemblies around the Kaʿbah, raising his voice in poetic lamentation:
   > يَا آلَ فِهْرٍ لِمَظْلُومٍ بِضَاعَتُهُ ... بِبَطْنِ مَكَّةَ نَائِي الدَّارِ وَالنَّفَرِ  
   > وَمُحْرِمٍ أَشْعَثَ لَمْ يَقْضِ عُمْرَتَهُ ... يَا لَلرِّجَالِ وَبَيْنَ الْحِجْرِ وَالْحَجَرِ  
   > إِنَّ الْحَرَامَ لِمَنْ تَمَّتْ مَكَارِمُهُ ... وَلَا حَرَامَ لِثَوْبِ الْفَاجِرِ الْغَدَرِ
-  > *"O sons of Fihr! Come to the aid of an oppressed stranger whose goods have been seized in the heart of Mecca, far from his homeland and kin! An unkempt pilgrim in Ihrām who has not completed his ʿUmrah—O men, between the Hijr and the Stone! For the Sacred Sanctuary is for him whose nobility is complete, but there is no sanctuary for the cloak of a treacherous transgressor!"* (*Subul al-Hudā*, 2:154).
+  > *"O sons of Fihr! Come to the aid of an oppressed stranger whose goods have been seized in the heart of Makkah, far from his homeland and kin! An unkempt pilgrim in Ihrām who has not completed his ʿUmrah—O men, between the Hijr and the Stone! For the Sacred Sanctuary is for him whose nobility is complete, but there is no sanctuary for the cloak of a treacherous transgressor!"* (*Subul al-Hudā*, 2:154).
 - **The Call of al-Zubayr**: Moved to indignation, al-Zubayr b. ʿAbd al-Muṭṭalib stood up and proclaimed before the assemblies of Quraysh:
   > «أَلِهَذَا مَتْرَكٌ؟!»
   > *"Is a matter such as this to be left unredressed?!"* (*Subul al-Hudā*, 2:154).
@@ -65,7 +65,7 @@ Al-Zubayr b. ʿAbd al-Muṭṭalib is renowned in Arabian and Prophetic history 
 ---
 
 ## 4. Death & Historical Legacy
-Al-Zubayr b. ʿAbd al-Muṭṭalib died in Mecca before the advent of the Prophetic mission (*qabla al-biʿthah*) (*Subul al-Hudā*, 11:140). He left a lasting historical legacy as an honorable Arab elder who championed justice against tyranny and laid the moral groundwork for the social solidarity upheld and perfected by the Prophet ﷺ.
+Al-Zubayr b. ʿAbd al-Muṭṭalib died in Makkah before the advent of the Prophetic mission (*qabla al-biʿthah*) (*Subul al-Hudā*, 11:140). He left a lasting historical legacy as an honorable Arab elder who championed justice against tyranny and laid the moral groundwork for the social solidarity upheld and perfected by the Prophet ﷺ.
 
 ---
 

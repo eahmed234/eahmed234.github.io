@@ -40,7 +40,7 @@ The Prophet ﷺ elucidated that it is designated **al-Bayt al-ʿAtīq** because 
 A single prayer offered within the Sanctuary surpasses prayer elsewhere by unmatched multiplies, reaching one hundred thousand prayers in merit (*Subul al-Hudā*, 1:171; 12:352).
 
 ## 2. Central Prophetic Milestones in the Sīrah
-Throughout the Makkan and Madinan phases of the Sīrah, al-Masjid al-Ḥarām stood as the focal axis of prophetic struggle, worship, and victory:
+Throughout the Makkan and Madīnan phases of the Sīrah, al-Masjid al-Ḥarām stood as the focal axis of prophetic struggle, worship, and victory:
 - **The Reconstruction (*Tajdīd al-Kaʿbah*)**: Five years before the advent of revelation, when Quraysh rebuilt the sanctuary walls and disputed over which clan should lay the Black Stone (*al-Ḥajar al-Aswad*), the young Prophet ﷺ placed it upon his mantle, uniting the tribal leaders in raising it (*Subul al-Hudā*, 2:162–169).
 - **Steadfastness Under Persecution**: In the courtyard around the Kaʿbah, the Prophet ﷺ openly recited Scripture despite physical intimidation from **[[Abū Jahl (ʿAmr b. Hishām)]]** ☠ and pagan antagonists, while early companions such as **[[ʿAbdullāh b. Masʿūd]]** ﵁ publicly voiced the Qurʾān beside the Maqām (*Subul al-Hudā*, 2:325–330).
 - **The Nocturnal Journey (*al-Isrāʾ*)**: The Miraculous Night Journey commenced directly from the precincts of al-Masjid al-Ḥarām (from the Ḥijr/Ḥaṭīm) to Bayt al-Maqdis, affirming Qurʾān 17:1 (*Subul al-Hudā*, 3:61–65).

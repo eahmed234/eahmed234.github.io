@@ -19,10 +19,10 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, p. 64; vol. 3, pp. 279,
 ---
 
 # Jannat al-Baqīʿ (جنة البقيع)
-*Baqīʿ al-Gharqad — The Sacred Cemetery of the Companions in Medina*
+*Baqīʿ al-Gharqad — The Sacred Cemetery of the Companions in Madīnah*
 
 ## 1. Topography & Designation
-*Baqīʿ al-Gharqad* (named after the boxthorn bushes, *al-gharqad*, that originally grew throughout the area) is the sprawling sacred burial ground situated immediately outside the eastern wall of the Prophetic Mosque in Medina (*Subul al-Hudā*, 1:64; 3:322).
+*Baqīʿ al-Gharqad* (named after the boxthorn bushes, *al-gharqad*, that originally grew throughout the area) is the sprawling sacred burial ground situated immediately outside the eastern wall of the Prophetic Mosque in Madīnah (*Subul al-Hudā*, 1:64; 3:322).
 
 Following **[[al-Hijrah ilā al-Madīnah]]**, the Messenger of Allāh ﷺ searched for a dedicated burial place for his companions and was divinely commanded to select al-Baqīʿ (*Subul al-Hudā*, 3:322).
 
@@ -33,7 +33,7 @@ Following **[[al-Hijrah ilā al-Madīnah]]**, the Messenger of Allāh ﷺ search
 ## 3. Resting Place of the Elect
 Over ten thousand companions and family members of the Messenger of Allāh ﷺ are interred within al-Baqīʿ, including:
 - **The Household & Children**: The Prophet's daughters **Ruqayyah**, **Zaynab**, and **Umm Kulthūm**; his infant son **Ibrāhīm**; and his grandson **al-Ḥasan b. ʿAlī** ﵄ (*Subul al-Hudā*, 11:19, 33, 55).
-- **The Mothers of the Believers**: Almost all of the Ummahāt al-Muʾminīn (except Khadījah in Mecca and Maymūnah at Sarif), including **[[ʿĀʾishah bint Abī Bakr]]**, **Ḥafṣah bint ʿUmar**, **[[Umm Salamah]]**, and **[[Ṣafiyyah bint Ḥuyayy]]** (*Subul al-Hudā*, 11:184, 192, 219).
+- **The Mothers of the Believers**: Almost all of the Ummahāt al-Muʾminīn (except Khadījah in Makkah and Maymūnah at Sarif), including **[[ʿĀʾishah bint Abī Bakr]]**, **Ḥafṣah bint ʿUmar**, **[[Umm Salamah]]**, and **[[Ṣafiyyah bint Ḥuyayy]]** (*Subul al-Hudā*, 11:184, 192, 219).
 - **Major Companions**: The Third Caliph **[[ʿUthmān b. ʿAffān]]** ﵁, the Prophet's uncle **[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]** ﵁, **[[Saʿd b. Abī Waqqāṣ]]** ﵁, **[[Usayd b. Ḥuḍayr]]** ﵁, and **[[Ṣuhayb b. Sinān]]** ﵁.
 
 ## 4. Prophetic Prayers & Night Visits

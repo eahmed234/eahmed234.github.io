@@ -18,7 +18,7 @@ tags:
   - ahl_al_bayt_affinity
   - unverified
 birth: ~35 BH (589 CE, Ḥaḍramawt)
-death: 33 AH (653 CE, al-Jurf near Medina, aged 70; buried in al-Baqīʿ)
+death: 33 AH (653 CE, al-Jurf near Madīnah, aged 70; buried in al-Baqīʿ)
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
   - "[[Ghazwat Uḥud]]"
@@ -63,7 +63,7 @@ Al-Miqdād was among the foremost pioneers who accepted Islam at the very dawn o
 > «أَوَّلُ مَنْ أَظْهَرَ إِسْلَامَهُ سَبْعَةٌ...»
 > *"The first to manifest their Islam openly in Makkah were seven..."* and he numbered al-Miqdād among them (*al-Iṣābah*, 6:160).
 
-He endured severe persecution at the hands of Quraysh, took part in the migration to Abyssinia (**[[al-Hijrah ilā al-Ḥabashah]]**), and later made the migration to Medina (**[[al-Hijrah ilā al-Madīnah]]**) (*al-Iṣābah*, 6:160).
+He endured severe persecution at the hands of Quraysh, took part in the migration to Abyssinia (**[[al-Hijrah ilā al-Ḥabashah]]**), and later made the migration to Madīnah (**[[al-Hijrah ilā al-Madīnah]]**) (*al-Iṣābah*, 6:160).
 
 ### Beloved of Allāh and His Messenger
 In a famous prophetic tradition, the Messenger of Allāh ﷺ declared:
@@ -115,9 +115,9 @@ Regarding this inquiry, Allāh revealed the strict Quranic charter of combat:
 
 ## 6. Demise and Burial in al-Baqīʿ
 
-Al-Miqdād lived to witness the major campaigns of the early caliphate, settling in the vicinity of Medina at al-Jurf (*al-Iṣābah*, 6:161). 
+Al-Miqdād lived to witness the major campaigns of the early caliphate, settling in the vicinity of Madīnah at al-Jurf (*al-Iṣābah*, 6:161). 
 
-He passed away in **33 AH** during the Caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁ at the age of seventy (*al-Iṣābah*, 6:161). His body was conveyed from al-Jurf to Medina, where Caliph ʿUthmān led his funeral prayer, and he was laid to rest in the sacred cemetery of **[[Jannat al-Baqīʿ]]** (*al-Iṣābah*, 6:161).
+He passed away in **33 AH** during the Caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁ at the age of seventy (*al-Iṣābah*, 6:161). His body was conveyed from al-Jurf to Madīnah, where Caliph ʿUthmān led his funeral prayer, and he was laid to rest in the sacred cemetery of **[[Jannat al-Baqīʿ]]** (*al-Iṣābah*, 6:161).
 
 ---
 

@@ -46,7 +46,7 @@ Sālim was endowed with an extraordinarily beautiful voice and unmatched mastery
 - **The Nocturnal Recitation**: ʿĀʾishah ﵂ related that she was delayed returning to the Prophet ﷺ one night; when he asked the reason, she told him she was listening to a reciter whose recitation was of unsurpassed beauty. The Prophet ﷺ put on his cloak, went out to listen, and found it was Sālim. He exclaimed:
   > «الْحَمْدُ لِلَّهِ الَّذِي جَعَلَ فِي أُمَّتِي مِثْلَكَ»
   > *"Praise be to Allāh Who has placed in my Ummah the like of you!"* (*al-Iṣābah*, 3:13).
-- **Imam of the Muhājirūn at Qubāʾ**: Prior to the arrival of the Prophet ﷺ in Medina during the [[al-Hijrah ilā al-Madīnah|Hijrah]], Sālim served as the regular imam leading the early Muhājirūn in prayer at the Mosque of Qubāʾ—leading congregational prayers that included senior Quraysh elders such as **[[Abū Bakr al-Ṣiddīq]]** ﵁ and **[[ʿUmar b. al-Khaṭṭāb]]** ﵁—because he was the most knowledgeable among them in the Qurʾān (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 3:12; *Subul al-Hudā*, 3:227).
+- **Imam of the Muhājirūn at Qubāʾ**: Prior to the arrival of the Prophet ﷺ in Madīnah during the [[al-Hijrah ilā al-Madīnah|Hijrah]], Sālim served as the regular imam leading the early Muhājirūn in prayer at the Mosque of Qubāʾ—leading congregational prayers that included senior Quraysh elders such as **[[Abū Bakr al-Ṣiddīq]]** ﵁ and **[[ʿUmar b. al-Khaṭṭāb]]** ﵁—because he was the most knowledgeable among them in the Qurʾān (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 3:12; *Subul al-Hudā*, 3:227).
 
 ---
 

@@ -44,9 +44,9 @@ primary_source: "*al-Iṣābah*, 3:62–63 (no. 3202); *Subul al-Hudā*, 11:275,
 
 ## 1. Strategic Context & The Mandate of Caliph ʿUmar
 
-In the year fifteen AH, as the Sasanian Persian Empire mobilized its final, colossal imperial host under its military regent **Rostam Farrokhzād** to purge the Muslims from Iraq, Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ initially resolved to personally lead the army from Medina (*al-Iṣābah*, 3:62).
+In the year fifteen AH, as the Sasanian Persian Empire mobilized its final, colossal imperial host under its military regent **Rostam Farrokhzād** to purge the Muslims from Iraq, Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ initially resolved to personally lead the army from Madīnah (*al-Iṣābah*, 3:62).
 
-The senior consultative council—led by **[[ʿAlī b. Abī Ṭālib]]** and **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁—firmly advised the Caliph to remain in Medina to preserve the political center of gravity, stating: *"Send a man of iron will and proven martial genius."* ʿAbd al-Raḥmān suggested: *«قَدْ وَجَدْتُهُ: الْأَسَدُ فِي عَرِينِهِ، سَعْدُ بْنُ مَالِكٍ الزُّهْرِيُّ!»* (*"I have found him: the lion in his lair, Saʿd b. Mālik al-Zuhrī!"*) (*al-Iṣābah*, 3:62).
+The senior consultative council—led by **[[ʿAlī b. Abī Ṭālib]]** and **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁—firmly advised the Caliph to remain in Madīnah to preserve the political center of gravity, stating: *"Send a man of iron will and proven martial genius."* ʿAbd al-Raḥmān suggested: *«قَدْ وَجَدْتُهُ: الْأَسَدُ فِي عَرِينِهِ، سَعْدُ بْنُ مَالِكٍ الزُّهْرِيُّ!»* (*"I have found him: the lion in his lair, Saʿd b. Mālik al-Zuhrī!"*) (*al-Iṣābah*, 3:62).
 
 ʿUmar appointed **[[Saʿd b. Abī Waqqāṣ]]** ﵁ as supreme commander over the armies of Iraq (*al-Iṣābah*, 3:62).
 

@@ -16,7 +16,7 @@ tags:
   - qadi
   - unverified
 kunya: Abū al-Walīd
-birth_approx: ~38 BH (Medina)
+birth_approx: ~38 BH (Madīnah)
 death_hijri: 34 AH
 burial: "al-Ramlah (or Bayt al-Maqdis, Palestine)"
 clan: Banū Sālim b. ʿAwf (al-Khazraj)
@@ -40,7 +40,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 200, 203; vol. 4, p
 - **Physical Demeanour**: Renowned as exceptionally tall, handsome, robust, and imposing (*ṭiwālan jamīlan jasīman*) (*al-Iṣābah*, 3:507).
 
 ## 2. Early Conversion & The Pledges of al-ʿAqabah
-- He was among the earliest Medinans to embrace Islam, witnessing both **[[Bayʿat al-ʿAqabah al-Ūlā]]** and **[[Bayʿat al-ʿAqabah al-Thāniyah]]** (*al-Iṣābah*, 3:506).
+- He was among the earliest Madīnans to embrace Islam, witnessing both **[[Bayʿat al-ʿAqabah al-Ūlā]]** and **[[Bayʿat al-ʿAqabah al-Thāniyah]]** (*al-Iṣābah*, 3:506).
 - At the Second Pledge of al-ʿAqabah in 622 CE, the Prophet ﷺ designated him as one of the elite **Twelve Chieftains (*al-Nuqabāʾ al-Ithnā ʿAshar*)** representing Banū Sālim b. ʿAwf of the Khazraj (*Subul al-Hudā*, 3:200, 203; *al-Iṣābah*, 3:506).
 - Following the Hijrah, the Messenger of Allāh ﷺ established the institutional bond of brotherhood (**[[al-Muʾākhāh]]**) between ʿUbādah and the foremost Muhājir **Abū Marthad al-Ghanawī** ﵁ (*al-Iṣābah*, 3:506).
 

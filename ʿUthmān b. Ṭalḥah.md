@@ -15,7 +15,7 @@ aliases:
   - Uthman ibn Talhah
   - Ḥājib al-Kaʿbah
 birth: c. 35 BH
-death: 42 AH (Medina)
+death: 42 AH (Madīnah)
 clan: Banū ʿAbd al-Dār
 tribe: Quraysh
 office: Ḥājib al-Bayt (Hereditary Custodian of the Kaʿbah Keys)
@@ -40,7 +40,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:373, no. 5456);
 ---
 
 ## 2. Pre-Hijrah Encounter & Prophetic Prophecy
-Before the Hijrah to Medina, the Messenger of Allāh ﷺ encountered ʿUthmān b. Ṭalḥah in Makkah on a day the Kaʿbah was opened for worship and requested permission to enter. ʿUthmān refused harshly and turned him away (*Subul al-Hudā*, 5:244). The Prophet ﷺ showed forbearance and prophesied:
+Before the Hijrah to Madīnah, the Messenger of Allāh ﷺ encountered ʿUthmān b. Ṭalḥah in Makkah on a day the Kaʿbah was opened for worship and requested permission to enter. ʿUthmān refused harshly and turned him away (*Subul al-Hudā*, 5:244). The Prophet ﷺ showed forbearance and prophesied:
 > «يَا عُثْمَانُ، لَعَلَّكَ سَتَرَى هَذَا الْمِفْتَاحَ يَوْمًا بِيَدِي أَضَعُهُ حَيْثُ شِئْتُ!»
 > *"O ʿUthmān! Perhaps one day you shall see this key in my hand, placing it wherever I will!"* (*Subul al-Hudā*, 5:244).
 
@@ -53,9 +53,9 @@ This prophetic declaration lodged permanently in ʿUthmān's conscience.
 ---
 
 ## 3. Conversion & Migration
-During the truce of al-Ḥudaybiyah (**[[Ṣulḥ al-Ḥudaybiyah]]**, 6 AH), when open interaction was permitted, ʿUthmān's heart opened to Islam (*al-Iṣābah*, 4:373). In the beginning of 8 AH, he set out from Makkah to migrate to Medina (*muhājir*).
+During the truce of al-Ḥudaybiyah (**[[Ṣulḥ al-Ḥudaybiyah]]**, 6 AH), when open interaction was permitted, ʿUthmān's heart opened to Islam (*al-Iṣābah*, 4:373). In the beginning of 8 AH, he set out from Makkah to migrate to Madīnah (*muhājir*).
 
-En route, he met **[[Khālid b. al-Walīd]]** ﵁ and **[[ʿAmr b. al-ʿĀṣ]]** ﵁, who were also journeying toward the Prophet ﷺ to declare their allegiance. The three noblemen entered Medina together, pledged allegiance to the Messenger of Allāh ﷺ, and embraced Islam (*al-Iṣābah*, 4:373). Ibn Ḥajar refutes the assertion in al-Thaʿlabī's tafsīr that ʿUthmān only embraced Islam on the Day of Conquest, proving through authenticated transmissions that he was an early Muhājir alongside Khālid and ʿAmr (*al-Iṣābah*, 4:373).
+En route, he met **[[Khālid b. al-Walīd]]** ﵁ and **[[ʿAmr b. al-ʿĀṣ]]** ﵁, who were also journeying toward the Prophet ﷺ to declare their allegiance. The three noblemen entered Madīnah together, pledged allegiance to the Messenger of Allāh ﷺ, and embraced Islam (*al-Iṣābah*, 4:373). Ibn Ḥajar refutes the assertion in al-Thaʿlabī's tafsīr that ʿUthmān only embraced Islam on the Day of Conquest, proving through authenticated transmissions that he was an early Muhājir alongside Khālid and ʿAmr (*al-Iṣābah*, 4:373).
 
 ---
 
@@ -75,8 +75,8 @@ The Prophet ﷺ then summoned ʿUthmān b. Ṭalḥah and his cousin Shaybah b. 
 ---
 
 ## 5. Later Life & Passing
-Following the conquest and the Farewell Pilgrimage, ʿUthmān b. Ṭalḥah settled in Medina (*sakana al-Madīnah*), where he resided in honor until his death (*al-Iṣābah*, 4:373).
-- **Passing**: He passed away in Medina in the year forty-two AH during the early caliphate of Muʿāwiyah b. Abī Sufyān, as affirmed by al-Wāqidī and Ibn al-Barqī (*al-Iṣābah*, 4:373).
+Following the conquest and the Farewell Pilgrimage, ʿUthmān b. Ṭalḥah settled in Madīnah (*sakana al-Madīnah*), where he resided in honor until his death (*al-Iṣābah*, 4:373).
+- **Passing**: He passed away in Madīnah in the year forty-two AH during the early caliphate of Muʿāwiyah b. Abī Sufyān, as affirmed by al-Wāqidī and Ibn al-Barqī (*al-Iṣābah*, 4:373).
 - **Scholarly Rejection of Ajnādayn Claim**: Ibn Ḥajar cites al-ʿAskarī in dismissing the alternate report that ʿUthmān was martyred at the Battle of Ajnādayn as demonstrably baseless (*bāṭil*) (*al-Iṣābah*, 4:373).
 
 ---

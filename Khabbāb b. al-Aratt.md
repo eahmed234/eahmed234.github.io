@@ -67,8 +67,8 @@ Al-Ṭabarānī narrates, via Zayd b. Wahb, that when **ʿAlī** returned from *
 Khabbāb's grave and said:
 
 > «رَحِمَ اللَّهُ خَبَّابًا، أَسْلَمَ رَاغِبًا، وَهَاجَرَ طَائِعًا، وَعَاشَ مُجَاهِدًا، وَابْتُلِيَ فِي جِسْمِهِ أَحْوَالًا، وَلَنْ يُضِيعَ اللَّهُ أَجْرَهُ»
-> *"May Allah have mercy on Khabbāb — he accepted Islam willingly, emigrated obediently, lived as a
-> fighter, was afflicted in his body through various trials, and Allah will not let his reward be
+> *"May Allāh have mercy on Khabbāb — he accepted Islam willingly, emigrated obediently, lived as a
+> fighter, was afflicted in his body through various trials, and Allāh will not let his reward be
 > lost."*
 
 Ibn Ḥibbān adds that Khabbāb died **in the year 37 AH**, at the very time of ʿAlī's return from

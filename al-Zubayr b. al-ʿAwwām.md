@@ -63,7 +63,7 @@ He emigrated in the two hijrahs.[^i2.458] He is named among the Muslims who went
 
 ## In Madīnah
 
-He was paired in [[al-Muʾākhāh|brotherhood]] with ʿAbdullāh b. Masʿūd in the first pairing, among the [[al-Muhājirūn|Muhājirūn]]; in the second pairing, between the Muhājirūn and the [[al-Anṣār|Anṣār]] at Madīnah, he was paired with Salamah b. Salāmah b. Waqsh, and it is said, with Ibn Masʿūd (see below).[^s3.363]
+He was paired in [[al-Muʾākhāh|brotherhood]] with ʿAbdullāh b. Masʿūd in the first pairing, among the [[al-Muhājirūn|Muhājirūn]]; in the second pairing, between the Muhājirūn and the [[al-Anṣār|Anṣār]] at [[al-Madīnah al-Munawwarah|Madīnah]], he was paired with Salamah b. Salāmah b. Waqsh, and it is said, with Ibn Masʿūd (see below).[^s3.363]
 
 ## Campaigns
 

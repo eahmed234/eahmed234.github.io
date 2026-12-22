@@ -22,7 +22,7 @@ primary_source: "[[al-Iṣābah]] (vol. 2, p. 324, entry 2401); [[Subul al-Hudā
 ## 1. Lineage & Chieftaincy
 He is Duʿthūr b. al-Ḥārith al-Muḥāribī al-Ghaṭafānī, of Banū Muḥārib and Banū Thaʿlabah of the great northern bedouin confederacy of **[[Ghaṭafān]]** (*al-Iṣābah*, 2:324, entry no. 2401; *Subul al-Hudā*, 4:176). Prior to his conversion, he was recognized as the foremost champion, paramount chieftain, and most valiant warrior of his tribe (*sayyiduhā wa-ashjaʿuhā*) (*Subul al-Hudā*, 4:176).
 
-In Ṣafar 3 AH, Duʿthūr assembled a large confederate force at the watering place of **Dhū Amr** in Najd with the intent of raiding the outer pastures and agricultural outskirts of Medina (*Subul al-Hudā*, 4:176).
+In Ṣafar 3 AH, Duʿthūr assembled a large confederate force at the watering place of **Dhū Amr** in Najd with the intent of raiding the outer pastures and agricultural outskirts of Madīnah (*Subul al-Hudā*, 4:176).
 
 ## 2. The Encounter at Ghazwat Dhī Amr (3 AH)
 When the Messenger of Allāh ﷺ learned of their assembly, he marched into Najd at the head of 450 Muslim warriors in **[[Ghazwat Dhī Amr]]** (*Subul al-Hudā*, 4:176). Terrified by the rapid approach of the Prophetic army, the bedouin clans evacuated their camps and scattered across the mountain peaks (*Subul al-Hudā*, 4:176).

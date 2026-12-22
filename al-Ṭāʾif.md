@@ -39,6 +39,6 @@ primary_source: "*Subul al-Hudā*, 2:438–442, 5:413, 6:226–227, 302"
   - Taking refuge in the vineyard of ʿUtbah and Shaybah sons of Rabīʿah, the Christian youth [[ʿAddās]] recognized his prophethood (*Subul al-Hudā*, 2:439, 442).
   - At Qarn al-Thaʿālib, the Angel of the Mountains offered to crush the persecutors beneath the two mountains of Makkah (*al-Akhshabān*), to which the Prophet ﷺ famously replied:
     > «بل أرجو أن يخرج اللَّه عز وجل من أصلابهم من يعبد اللَّه عز وجل ولا يشرك به شيئا»
-    > *"Rather, I hope that Allah will bring forth from their loins those who worship Allah alone, associating nothing with Him."* (*Subul al-Hudā*, 2:440).
+    > *"Rather, I hope that Allāh will bring forth from their loins those who worship Allāh alone, associating nothing with Him."* (*Subul al-Hudā*, 2:440).
 - **The Siege of al-Ṭāʾif (8 AH)**: Following the victory of [[Ghazwat Ḥunayn]], the defeated remnants of Hawāzin and Thaqīf retreated behind the fortifications of al-Ṭāʾif. The Prophet ﷺ laid siege to the city during [[Ghazwat al-Ṭāʾif]], employing catapults (*manjanīq*) and siege-troughs (*dabbābah*) (*Subul al-Hudā*, 5:413).
 - **Delegation of Thaqīf & Demolition of al-Lāt (9 AH)**: In 9 AH, [[Wafd Thaqīf]] arrived in Madīnah and accepted Islam. The Prophet ﷺ dispatched [[al-Mughīrah b. Shuʿbah]] and [[Abū Sufyān b. Ḥarb]] to al-Ṭāʾif, where they demolished the idol of al-Lāt to the ground (*Subul al-Hudā*, 6:226–227).

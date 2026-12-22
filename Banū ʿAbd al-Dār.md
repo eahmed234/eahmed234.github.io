@@ -51,10 +51,10 @@ In pre-Islamic warfare, the banner (*al-liwāʾ*) was the sacred focal point aro
 ## 3. Foremost Muslim Figures of Banū ʿAbd al-Dār
 Despite the clan's pagan leadership, Banū ʿAbd al-Dār produced illustrious Companions who transformed the course of the Sīrah:
 - **[[Muṣʿab b. ʿUmayr]]** ﵁:
-  - *Muṣʿab al-Khayr*; foremost ambassador of Islam dispatched by the Prophet ﷺ to Medina following **[[Bayʿat al-ʿAqabah al-Ūlā]]** (*Subul al-Hudā*, 3:308).
+  - *Muṣʿab al-Khayr*; foremost ambassador of Islam dispatched by the Prophet ﷺ to Madīnah following **[[Bayʿat al-ʿAqabah al-Ūlā]]** (*Subul al-Hudā*, 3:308).
   - Bearer of the Supreme Muslim Banner at **[[Ghazwat Badr al-Kubrā]]** and **[[Ghazwat Uḥud]]**, where both his arms were severed defending the Prophet ﷺ before he attained supreme martyrdom (*Subul al-Hudā*, 4:45, 198).
 - **[[ʿUthmān b. Ṭalḥah]]** ﵁:
-  - Hereditary custodian of the Kaʿbah key; migrated to Medina alongside **[[Khālid b. al-Walīd]]** and **[[ʿAmr b. al-ʿĀṣ]]** prior to the Conquest (*Subul al-Hudā*, 5:244).
+  - Hereditary custodian of the Kaʿbah key; migrated to Madīnah alongside **[[Khālid b. al-Walīd]]** and **[[ʿAmr b. al-ʿĀṣ]]** prior to the Conquest (*Subul al-Hudā*, 5:244).
   - On the Day of **[[Fatḥ Makkah]]**, when the Prophet ﷺ entered the Sanctuary, the Divine command was revealed:
     > ﴿إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا﴾
     > *"Indeed, Allāh commands you to render trusts back to their rightful owners."* (Sūrat al-Nisāʾ 4:58).
@@ -63,7 +63,7 @@ Despite the clan's pagan leadership, Banū ʿAbd al-Dār produced illustrious Co
     > *"Take it, O Banū Abī Ṭalḥah, by the trust of Allāh... eternal and perpetual; none shall strip it from you save a tyrant!"* (*Subul al-Hudā*, 5:245).
   - To this day, the keys of the Holy Kaʿbah remain exclusively in the lineage of Banū Shaybah of Banū ʿAbd al-Dār.
 - **Suwaybiṭ b. Ḥarmalah** ﵁:
-  - Badri veteran and early emigrant of both the migration to Abyssinia and Medina (*al-Iṣābah*, 3:233).
+  - Badri veteran and early emigrant of both the migration to Abyssinia and Madīnah (*al-Iṣābah*, 3:233).
 
 ---
 

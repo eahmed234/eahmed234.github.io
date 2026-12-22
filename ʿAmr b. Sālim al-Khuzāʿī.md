@@ -38,15 +38,15 @@ primary_source: "*al-Iṣābah*, 4:521–522 (entry 5851); *al-Iṣābah*, 5:223
 
 ---
 
-## 2. The Massacre at al-Watīr & The Mission to Medina
+## 2. The Massacre at al-Watīr & The Mission to Madīnah
 In Shaʿbān 8 AH, Banū Bakr b. ʿAbd Manāt (allies of Quraysh) executed a deceitful nighttime assault upon Banū Khuzāʿah at their water spring of **al-Watīr** (*Subul al-Hudā*, 5:200). The chieftains of Quraysh covertly supplied Banū Bakr with weapons and horses, and fought alongside them in disguise, driving Khuzāʿah into the Sacred Sanctuary of Makkah (*al-Ḥaram*) and slaughtering them (*al-Iṣābah*, 4:521; *Subul al-Hudā*, 5:200).
 
-Immediately following the massacre, ʿAmr b. Sālim rode out from Makkah with **forty horsemen of Khuzāʿah**, covering the desert to Medina to invoke the Prophet's treaty obligations (*Subul al-Hudā*, 5:202).
+Immediately following the massacre, ʿAmr b. Sālim rode out from Makkah with **forty horsemen of Khuzāʿah**, covering the desert to Madīnah to invoke the Prophet's treaty obligations (*Subul al-Hudā*, 5:202).
 
 ---
 
 ## 3. The Famous Rajaz Poem in the Prophetic Mosque
-ʿAmr b. Sālim entered the Prophet's Mosque in Medina where the Messenger of Allāh ﷺ was seated among the Companions. Standing before the congregation, ʿAmr delivered his immortal *rajaz* ode appealing for military succour:
+ʿAmr b. Sālim entered the Prophet's Mosque in Madīnah where the Messenger of Allāh ﷺ was seated among the Companions. Standing before the congregation, ʿAmr delivered his immortal *rajaz* ode appealing for military succour:
 
 > «اللَّهُمَّ إِنِّي نَاشِدٌ مُحَمَّدًا ... حِلْفَ أَبِينَا وَأَبِيهِ الْأَتْلَدَا»
 > «كُنْتَ لَنَا أَبًا وَكُنَّا وَلَدًا ... ثُمَّتَ أَسْلَمْنَا فَلَمْ نَنْزِعْ يَدَا»
@@ -74,7 +74,7 @@ A cloud then passed overhead, and the Prophet ﷺ observed: *«Indeed, this clou
 ---
 
 ## 4. Role in the Conquest of Makkah (*Fatḥ Makkah*)
-ʿAmr b. Sālim mobilized the fighters of Khuzāʿah to rendezvous with the Muslim army of ten thousand marching from Medina (*Subul al-Hudā*, 5:212).
+ʿAmr b. Sālim mobilized the fighters of Khuzāʿah to rendezvous with the Muslim army of ten thousand marching from Madīnah (*Subul al-Hudā*, 5:212).
 
 - **Standard-Bearer**: Ibn al-Kalbī, Abū ʿUbayd, and al-Ṭabarī explicitly record that ʿAmr b. Sālim was designated by the Prophet ﷺ as one of the official standard-bearers carrying the banners of Khuzāʿah (*kāna aḥad man yaḥmilu alwiyat Khuzāʿah*) on the day the Prophet ﷺ entered and conquered Makkah (**[[Fatḥ Makkah]]**, 8 AH) (*al-Iṣābah*, 4:522; 5:223).
 - **Prosecution of Satirists**: ʿAmr b. Sālim reported to the Prophet ﷺ that Anas b. Zanīm al-Kinānī had composed lampoons against the Prophet ﷺ during the raid, prompting the Prophet ﷺ to initially place him on the ban list until Anas sought clemency and apologized (*al-Iṣābah*, 4:521).

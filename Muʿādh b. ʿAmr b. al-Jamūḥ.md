@@ -43,7 +43,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 220, 222; vol. 4, p
   - When the two youths presented themselves before the Prophet ﷺ with uncleaned swords, he examined the blades and declared: *«كِلَاكُمَا قَتَلَهُ»* ("Both of you killed him"), and awarded the personal armor and weapons of Abū Jahl (*salab*) to Muʿādh b. ʿAmr (*Subul al-Hudā*, 4:50; *al-Iṣābah*, 6:113).
 
 ## 3. Demise & Legacy
-- Muʿādh survived his wounds and lived long in Medina through the caliphates of **[[Abū Bakr al-Ṣiddīq]]** ﵁ and **[[ʿUmar b. al-Khaṭṭāb]]** ﵁.
+- Muʿādh survived his wounds and lived long in Madīnah through the caliphates of **[[Abū Bakr al-Ṣiddīq]]** ﵁ and **[[ʿUmar b. al-Khaṭṭāb]]** ﵁.
 - He passed away during the caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁ as recorded by Imām al-Bukhārī, Ibn Isḥāq, and Ibn Ḥajar (*al-Iṣābah*, 6:114; *Subul al-Hudā*, 4:50).
 
 ## 4. References

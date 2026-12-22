@@ -39,7 +39,7 @@ His full genealogy is **Thābit b. Aqram b. Thaʿlabah b. ʿAdī b. al-ʿAjlān 
 Prior to Islam, his family migrated to Yathrib and entered into a formal confederacy (*ḥilf*) with the **[[al-Aws|Aws]]** of the Anṣār, specifically the clan of **Banū ʿAmr b. ʿAwf** in Qubāʾ (*al-Iṣābah*, 1:500). Through this alliance, he was reckoned among the prominent knights of the Anṣār.
 
 ## 2. Early Sīrah Milestones & Badr
-Thābit embraced Islam in Medina following the Hijrah. He achieved the supreme rank of participating in **[[Ghazwat Badr al-Kubrā]]** (2 AH) (*al-Iṣābah*, 1:500). He was explicitly recorded among the Badri veterans by the premier early authority **[[Mūsā b. ʿUqbah]]** as well as Ibn Isḥāq (*al-Iṣābah*, 1:500).
+Thābit embraced Islam in Madīnah following the Hijrah. He achieved the supreme rank of participating in **[[Ghazwat Badr al-Kubrā]]** (2 AH) (*al-Iṣābah*, 1:500). He was explicitly recorded among the Badri veterans by the premier early authority **[[Mūsā b. ʿUqbah]]** as well as Ibn Isḥāq (*al-Iṣābah*, 1:500).
 
 He went on to witness **[[Ghazwat Uḥud]]**, the Battle of the Trench (**[[Ghazwat al-Khandaq]]**), the Treaty of al-Ḥudaybiyah (**[[Ṣulḥ al-Ḥudaybiyah]]**), and **[[Ghazwat Khaybar]]** (*al-Iṣābah*, 1:500).
 
@@ -78,7 +78,7 @@ During the Caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁, Thābit b. Aqram rod
 
 Khālid dispatched Thābit b. Aqram alongside the celebrated Badri champion **[[ʿUkkāshah b. Miḥṣan]]** ﵁ as advance scouts (*al-Iṣābah*, 1:501). They encountered Ṭulayḥah and his brother Salamah in an ambush. Ṭulayḥah and his brother overwhelmed and martyred both Thābit and ʿUkkāshah before the main body could arrive (*al-Iṣābah*, 1:501). The Muslims found their bodies laid side by side on the sand, and Khālid wept over them and buried them together at Buzākhah (*al-Iṣābah*, 1:501).
 
-Years later, after Ṭulayḥah accepted Islam and came to Medina during the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, ʿUmar rebuked him: *«How can my heart ever love you when you slew the two righteous champions of Islam: ʿUkkāshah b. Miḥṣan and Thābit b. Aqram?!»* Ṭulayḥah replied with eloquence:
+Years later, after Ṭulayḥah accepted Islam and came to Madīnah during the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, ʿUmar rebuked him: *«How can my heart ever love you when you slew the two righteous champions of Islam: ʿUkkāshah b. Miḥṣan and Thābit b. Aqram?!»* Ṭulayḥah replied with eloquence:
 > «يَا أَمِيرَ الْمُؤْمِنِينَ، أَكْرَمَهُمَا اللهُ بِيَدِي وَلَمْ يُهِنِّي بِأَيْدِيهِمَا!»
 > *"O Commander of the Faithful! Allāh honored them both with martyrdom through my hands, and did not humiliate me [dying in apostasy] through their hands!"* (*al-Iṣābah*, 1:501).
 

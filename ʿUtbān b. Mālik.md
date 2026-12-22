@@ -53,7 +53,7 @@ In his later years, ʿUtbān suffered from failing eyesight. Seasonal flash-floo
 He conveyed a message to the Messenger of Allāh ﷺ requesting that he visit his residence and pray in a specific quarter of his home, which ʿUtbān could consecrate as a regular place of prayer (*muṣallā*) (*al-Iṣābah*, 4:359). The Prophet ﷺ came the following morning accompanied by **[[Abū Bakr al-Ṣiddīq]]** ﵁, entered his dwelling, and inquired where ʿUtbān desired the prayer to be performed. The Prophet ﷺ stood, the household formed ranks behind him, and he led them in a two-rakʿah morning prayer (*ṣallā fī baytihi subḥat al-ḍuḥā*), sanctifying the location (*Subul al-Hudā*, 8:303; *al-Iṣābah*, 4:359).
 
 ## 6. Demise & Legacy
-ʿUtbān b. Mālik lived to an advanced age in Medina, venerated as a senior Badri elder of the Anṣār. He passed away in Medina during the caliphate of Muʿāwiyah b. Abī Sufyān (*al-Iṣābah*, 4:359).
+ʿUtbān b. Mālik lived to an advanced age in Madīnah, venerated as a senior Badri elder of the Anṣār. He passed away in Madīnah during the caliphate of Muʿāwiyah b. Abī Sufyān (*al-Iṣābah*, 4:359).
 
 ---
 

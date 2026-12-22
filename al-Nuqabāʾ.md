@@ -36,10 +36,10 @@ Al-Suhaylī notes that the Prophet ﷺ specifically instituted twelve deputies f
 
 ## 2. The Nine Deputies of al-Khazraj
 From the greater tribe of **[[al-Khazraj]]**, nine paramount chieftains were confirmed (*Subul al-Hudā*, 3:204):
-1. **[[Asʿad b. Zurārah]]** ﵁ (Abū Umāmah) — Naqīb of [[Banū al-Najjār]], and the paramount chief deputy (*Naqīb al-Nuqabāʾ*). When he passed away during the building of the Prophet's Mosque in Medina, the Prophet ﷺ personally declared: *«I am your naqīb!»* to Banū al-Najjār (*Subul al-Hudā*, 3:204).
+1. **[[Asʿad b. Zurārah]]** ﵁ (Abū Umāmah) — Naqīb of [[Banū al-Najjār]], and the paramount chief deputy (*Naqīb al-Nuqabāʾ*). When he passed away during the building of the Prophet's Mosque in Madīnah, the Prophet ﷺ personally declared: *«I am your naqīb!»* to Banū al-Najjār (*Subul al-Hudā*, 3:204).
 2. **[[Saʿd b. al-Rabīʿ]]** ﵁ — Naqīb of Banū al-Ḥārith b. al-Khazraj; altruistic hero of the Muʾākhāh and martyr of Uḥud (*Subul al-Hudā*, 3:204).
 3. **[[ʿAbdullāh b. Rawāḥah]]** ﵁ — Fellow naqīb of Banū al-Ḥārith b. al-Khazraj; poet of the Prophet ﷺ and commander at Muʾtah (*Subul al-Hudā*, 3:204).
-4. **[[Rāfiʿ b. Mālik]]** ﵁ — Naqīb of Banū Zurayq; early pioneer of the Qurʾān in Medina and martyr of Uḥud (*Subul al-Hudā*, 3:204).
+4. **[[Rāfiʿ b. Mālik]]** ﵁ — Naqīb of Banū Zurayq; early pioneer of the Qurʾān in Madīnah and martyr of Uḥud (*Subul al-Hudā*, 3:204).
 5. **[[al-Barāʾ b. Maʿrūr]]** ﵁ — Naqīb of [[Banū Salimah]]; chieftain who swore the initial pact at al-ʿAqabah and first to face the Kaʿbah in prayer (*Subul al-Hudā*, 3:204).
 6. **[[ʿAbdullāh b. ʿAmr b. Ḥarām]]** ﵁ — Fellow naqīb of Banū Salimah; father of Jābir b. ʿAbdillāh and first martyr at Uḥud (*Subul al-Hudā*, 3:204).
 7. **[[ʿUbādah b. al-Ṣāmit]]** ﵁ — Naqīb of Banū Qawqal (Banū Ghanam b. ʿAwf); veteran of Badr and jurist (*Subul al-Hudā*, 3:204).
@@ -53,7 +53,7 @@ From the tribe of **[[al-Aws]]**, three noble leaders were confirmed (*Subul al-
 3. **[[Rifāʿah b. ʿAbd al-Mundhir]]** ﵁ (or **[[Abū al-Haytham b. al-Tayyihān]]** ﵁) — Naqīb of Banū ʿAmr b. ʿAwf (*Subul al-Hudā*, 3:204). While Ibn Isḥāq names Rifāʿah b. ʿAbd al-Mundhir, Ibn Hishām and the poet Kaʿb b. Mālik record that the third deputy of Aws was Abū al-Haytham b. al-Tayyihān (*Subul al-Hudā*, 3:204–205).
 
 ## 4. Historical Legacy and Verses of Kaʿb b. Mālik
-The twelve deputies bore the historic responsibility of receiving the Prophetic mission into their city, preparing their clans for the Hijrah, and establishing the territorial security that transformed Islam from an oppressed community in Makkah into a sovereign state in Medina (*Subul al-Hudā*, 3:204–207). Their names were immortalized by the poet **[[Kaʿb b. Mālik]]** ﵁ in his celebrated ode defying the polytheists of Quraysh (*Subul al-Hudā*, 3:205):
+The twelve deputies bore the historic responsibility of receiving the Prophetic mission into their city, preparing their clans for the Hijrah, and establishing the territorial security that transformed Islam from an oppressed community in Makkah into a sovereign state in Madīnah (*Subul al-Hudā*, 3:204–207). Their names were immortalized by the poet **[[Kaʿb b. Mālik]]** ﵁ in his celebrated ode defying the polytheists of Quraysh (*Subul al-Hudā*, 3:205):
 > «أُولَاكَ نُجُومٌ لَا يُغِبُّكَ مِنْهُمُ ... عَلَيْكَ بِنَحْسٍ فِي دُجَى اللَّيْلِ طَالِعُ»
 > *"Those men are brilliant stars: none of them shall fail to confront you with misfortune, rising against you through the pitch darkness of night!"* (*Subul al-Hudā*, 3:205).
 

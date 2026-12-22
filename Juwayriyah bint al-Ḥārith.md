@@ -77,7 +77,7 @@ She narrated ḥadīths from the Prophet ﷺ. Those who narrated from her includ
 
 In his caliphate [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ allotted twelve thousand to each of the Prophet's ﷺ wives, but six thousand each to Juwayriyah and [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂, because they had been taken captive.[^b8.210]
 
-She died in Rabīʿ al-Awwal of the year 50, which is held to be the sound view; it is also said that she lived until Rabīʿ al-Awwal of the year 56.[^s11.211] [^i8.74] Marwān b. al-Ḥakam, the governor of [[al-Madīnah al-Munawwarah|Madinah]], prayed over her.[^s11.211] [^i8.74]
+She died in Rabīʿ al-Awwal of the year 50, which is held to be the sound view; it is also said that she lived until Rabīʿ al-Awwal of the year 56.[^s11.211] [^i8.74] Marwān b. al-Ḥakam, the governor of [[al-Madīnah al-Munawwarah|Madīnah]], prayed over her.[^s11.211] [^i8.74]
 
 ## Differences in the reports
 

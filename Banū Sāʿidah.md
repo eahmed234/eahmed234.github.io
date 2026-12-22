@@ -22,12 +22,12 @@ primary_source: "*Subul al-Hudā*, 3:204, 5:469, 12:311–318"
 ---
 
 # Banū Sāʿidah (بنو ساعدة)
-*The Chieftains of al-Khazraj, Generous Patrons of Medina, and Custodians of the Historic Portico*
+*The Chieftains of al-Khazraj, Generous Patrons of Madīnah, and Custodians of the Historic Portico*
 
 ## 1. Lineage & Nobility
 **Banū Sāʿidah** are one of the primary clans of the Khazraj tribe of Yathrib, tracing their descent to Sāʿidah b. Kaʿb b. **[[al-Khazraj]]** (*Subul al-Hudā*, 3:204).
 
-In the Prophetic grading of the Medinan clans, the Prophet ﷺ ranked Banū Sāʿidah among the foremost nobility:
+In the Prophetic grading of the Madīnan clans, the Prophet ﷺ ranked Banū Sāʿidah among the foremost nobility:
 > «خَيْرُ دُورِ الْأَنْصَارِ بَنُو النَّجَّارِ، ثُمَّ دَارُ بَنِي عَبْدِ الْأَشْهَلِ، ثُمَّ دَارُ بَنِي سَاعِدَةَ...»
 > *"The best of the homes of the Anṣār are Banū al-Najjār, then the home of Banū ʿAbd al-Ashhal, then the home of Banū Sāʿidah..."*
 > When Saʿd b. ʿUbādah inquired concerning their standing, the Prophet ﷺ reassured him:
@@ -40,7 +40,7 @@ In the Prophetic grading of the Medinan clans, the Prophet ﷺ ranked Banū Sā�
 The chieftains of Banū Sāʿidah were among the earliest champions of Islam in Yathrib (*Subul al-Hudā*, 3:204). At the Second Pledge of al-ʿAqabah, their paramount leader **[[Saʿd b. ʿUbādah]]** ﵁ and al-Mundhir b. ʿAmr ﵁ pledged allegiance, with Saʿd b. ʿUbādah appointed as one of the twelve chosen leaders (*al-Nuqabāʾ*) (*Subul al-Hudā*, 3:204).
 
 ### Munificence & Military Service
-Banū Sāʿidah were famous across Medina for unmatched hospitality and generosity. Their leader Saʿd b. ʿUbādah was renowned for providing immense cauldrons of meat and broth to the Prophet's household, the Muhājirūn, and the scholars of **[[Ahl al-Ṣuffah]]**. In battle, Saʿd bore the paramount grand standard of the Anṣār across multiple campaigns (*Subul al-Hudā*, 5:469).
+Banū Sāʿidah were famous across Madīnah for unmatched hospitality and generosity. Their leader Saʿd b. ʿUbādah was renowned for providing immense cauldrons of meat and broth to the Prophet's household, the Muhājirūn, and the scholars of **[[Ahl al-Ṣuffah]]**. In battle, Saʿd bore the paramount grand standard of the Anṣār across multiple campaigns (*Subul al-Hudā*, 5:469).
 
 ### The Historical Assembly at the Portico (*Saqīfat Banū Sāʿidah*)
 The communal assembly hall and roofed portico of the clan—**[[Saqīfat Banī Sāʿidah]]**—became the setting for the decisive political deliberation immediately following the death of the Prophet ﷺ (*Subul al-Hudā*, 12:311–318). 

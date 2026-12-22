@@ -16,7 +16,7 @@ tags:
   - martyr
   - unverified
 birth: ~32 BH (590 CE, Yathrib)
-death: Dhū al-Qaʿdah 5 AH (627 CE, Medina, martyred aged 37; buried in al-Baqīʿ)
+death: Dhū al-Qaʿdah 5 AH (627 CE, Madīnah, martyred aged 37; buried in al-Baqīʿ)
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 198–200; vol. 4, pp. 36, 92, 380–382; vol. 5, pp. 9–16; vol. 12, pp. 64–66); [[al-Iṣābah]] (3:70–72, entry 3212)"
 ---
 
@@ -26,7 +26,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 198–200; vol. 4, 
 ## 1. Lineage, Clan Associations & Conversion
 He is Saʿd b. Muʿādh b. al-Nuʿmān b. Imriʾ al-Qays b. Zayd b. ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj b. al-Nabīt b. Mālik b. al-Aws al-Anṣārī al-Ashhalī (kunya: Abū ʿAmr; title: *Sayyid al-Aws*) (*al-Iṣābah*, 3:70; *Subul al-Hudā*, 3:198). His mother was **Kabshah bint Rāfiʿ** ﵂, who also accepted Islam and was reckoned among the female Companions (*al-Iṣābah*, 3:70). Saʿd was the maternal cousin of **[[Asʿad b. Zurārah]]** ﵁ (*Subul al-Hudā*, 3:198).
 
-In pre-Islamic Yathrib, Saʿd and **[[Usayd b. Ḥuḍayr]]** ﵁ were the joint paramount chieftains of the noble clan of Banū ʿAbd al-Ashhal (*Subul al-Hudā*, 3:198). When **[[Muṣʿab b. ʿUmayr]]** ﵁ arrived in Medina to propagate Islam alongside Asʿad b. Zurārah, they gathered people in an orchard belonging to Banū Ẓafar (*Subul al-Hudā*, 3:198). Saʿd initially dispatched Usayd b. Ḥuḍayr with his spear to turn them back, declining to go himself out of deference to his cousin Asʿad (*Subul al-Hudā*, 3:198). When Usayd returned transformed as a believer, Saʿd recognized the radiant shift in his countenance: *“I swear by Allāh, Usayd has returned with a face other than that with which he departed!”* (*Subul al-Hudā*, 3:199).
+In pre-Islamic Yathrib, Saʿd and **[[Usayd b. Ḥuḍayr]]** ﵁ were the joint paramount chieftains of the noble clan of Banū ʿAbd al-Ashhal (*Subul al-Hudā*, 3:198). When **[[Muṣʿab b. ʿUmayr]]** ﵁ arrived in Madīnah to propagate Islam alongside Asʿad b. Zurārah, they gathered people in an orchard belonging to Banū Ẓafar (*Subul al-Hudā*, 3:198). Saʿd initially dispatched Usayd b. Ḥuḍayr with his spear to turn them back, declining to go himself out of deference to his cousin Asʿad (*Subul al-Hudā*, 3:198). When Usayd returned transformed as a believer, Saʿd recognized the radiant shift in his countenance: *“I swear by Allāh, Usayd has returned with a face other than that with which he departed!”* (*Subul al-Hudā*, 3:199).
 
 Saʿd took his spear and went to confront them. Hearing Muṣʿab recite the Qurʾān, the radiance of faith became visible in his face before he spoke (*Subul al-Hudā*, 3:199). He bathed, purified his garments, bore witness to the truth, and offered two rakʿahs (*Subul al-Hudā*, 3:199). Returning to his clan's assembly alongside Usayd b. Ḥuḍayr, Saʿd addressed Banū ʿAbd al-Ashhal:
 > *“O Banū ʿAbd al-Ashhal, how do you regard my standing among you?”* They answered: *“Our chieftain, the best of us in judgment, and the most auspicious in leadership!”* Saʿd declared:
@@ -40,7 +40,7 @@ Before the evening arrived, not a single man or woman of Banū ʿAbd al-Ashhal r
   > *"O Messenger of Allāh, we have believed in you and attested to your truth... Lead us where you will! By Him Who sent you with the truth, if you were to bring us to the sea and plunge into it, we would plunge with you, and not a single man among us would stay behind!"* (*Subul al-Hudā*, 4:36).
   During the battle, Saʿd stood guard over the Prophet's command booth (**[[al-ʿArīsh]]**) (*Subul al-Hudā*, 4:92).
 - **Steadfastness at Uḥud (3 AH)**: Saʿd stood firm defending the Messenger of Allāh ﷺ during the polytheist counterattack at **[[Ghazwat Uḥud]]** (*Subul al-Hudā*, 4:205).
-- **Defiance at the Trench (5 AH)**: During **[[Ghazwat al-Khandaq]]**, when the Prophet ﷺ considered granting Banū Ghaṭafān a portion of Medina's date harvest to shatter the confederacy, Saʿd b. Muʿādh and **[[Saʿd b. ʿUbādah]]** ﵄ asked if it was divine revelation or human strategy (*Subul al-Hudā*, 4:373). Upon learning it was human strategy, Saʿd b. Muʿādh boldly rejected giving them a single date and tore up the draft (*Subul al-Hudā*, 4:373).
+- **Defiance at the Trench (5 AH)**: During **[[Ghazwat al-Khandaq]]**, when the Prophet ﷺ considered granting Banū Ghaṭafān a portion of Madīnah's date harvest to shatter the confederacy, Saʿd b. Muʿādh and **[[Saʿd b. ʿUbādah]]** ﵄ asked if it was divine revelation or human strategy (*Subul al-Hudā*, 4:373). Upon learning it was human strategy, Saʿd b. Muʿādh boldly rejected giving them a single date and tore up the draft (*Subul al-Hudā*, 4:373).
 - **The Fatal Wound at the Trench**: While Saʿd paced near the battlements wearing a coat of mail, ʿĀʾishah ﵂ and his mother Kabshah watched from the fortress of Banū Ḥārithah (*al-Iṣābah*, 3:71). Saʿd was reciting rajaz poetry:
   > «لَبِّثْ قَلِيلًا يَلْحَقِ الْهَيْجَا حَمَلْ ... مَا أَحْسَنَ الْمَوْتَ إِذَا حَانَ الْأَجَلْ!»
   ʿĀʾishah remarked that she wished his chainmail were broader. An arrow shot by Ḥibbān b. ʿAbd Manāf (known as Ibn al-ʿAriqah, from Banū ʿĀmir b. Luʾayy) severed his medial arm vein (*al-akḥal*) (*al-Iṣābah*, 3:71; *Subul al-Hudā*, 4:380).

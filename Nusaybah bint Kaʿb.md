@@ -17,7 +17,7 @@ tags:
   - yamamah
   - unverified
 kunya: Umm ʿUmārah
-burial: "Medina (al-Baqīʿ)"
+burial: "Madīnah (al-Baqīʿ)"
 clan: Banū Māzin b. al-Najjār (al-Khazraj)
 father: Kaʿb b. ʿAmr b. ʿAwf
 spouses:
@@ -43,7 +43,7 @@ primary_source: "*al-Iṣābah* (vol. 8, p. 441, entry 12182); [[Subul al-Hudā 
   - Following Zayd's demise, she married **Ghaziyyah b. ʿAmr b. ʿAṭiyyah** of Banū Māzin b. al-Najjār, bearing him **Tamīm** and **Khawlah** (*al-Iṣābah*, 8:441).
 
 ## 2. Early Milestones & The Pledge of al-ʿAqabah
-- Umm ʿUmārah was one of only two women who attended and took the solemn oath of allegiance at **[[Bayʿat al-ʿAqabah al-Thāniyah]]** in 622 CE alongside seventy-three men of Medina (the other being Umm Manīʿ Asmāʾ bint ʿAmr) (*al-Iṣābah*, 8:441).
+- Umm ʿUmārah was one of only two women who attended and took the solemn oath of allegiance at **[[Bayʿat al-ʿAqabah al-Thāniyah]]** in 622 CE alongside seventy-three men of Madīnah (the other being Umm Manīʿ Asmāʾ bint ʿAmr) (*al-Iṣābah*, 8:441).
 
 ## 3. Defense of the Prophet ﷺ at Uḥud (3 AH)
 - At **[[Ghazwat Uḥud]]**, Umm ʿUmārah arrived carrying water skins to quench the thirst of the wounded fighters.
@@ -61,7 +61,7 @@ primary_source: "*al-Iṣābah* (vol. 8, p. 441, entry 12182); [[Subul al-Hudā 
 - When the false prophet Musaylimah murdered her son Ḥabīb b. Zayd limb by limb after Ḥabīb refused to acknowledge his false prophethood, Nusaybah swore an oath to fight Musaylimah directly.
 - During the caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁, she accompanied the army of **[[Khālid b. al-Walīd]]** ﵁ to al-Yamāmah alongside her other son ʿAbdullāh.
 - She plunged into the ferocious battle of the Garden of Death, sustaining twelve wounds from spear and sword, and had her right arm severed while fighting until Musaylimah was slain (*al-Iṣābah*, 8:441).
-- Caliph Abū Bakr ﵁ personally visited her in Medina to enquire after her recovery and honor her heroic household (*al-Iṣābah*, 8:441).
+- Caliph Abū Bakr ﵁ personally visited her in Madīnah to enquire after her recovery and honor her heroic household (*al-Iṣābah*, 8:441).
 
 ## 6. References
 1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 8, p. 441 (entry 12182).

@@ -29,7 +29,7 @@ Use **Search** at the top of the page with any spelling ("Abu Bakr", "Aisha", "B
 - [[al-Hijrah ilā al-Ḥabashah|The migration to Abyssinia]]
 - [[al-Isrāʾ wal-Miʿrāj|The Night Journey and Ascension]]
 - [[Bayʿat al-ʿAqabah al-Thāniyah|The Second Pledge of al-ʿAqabah]]
-- [[al-Hijrah ilā al-Madīnah|The Hijrah to Madinah]]
+- [[al-Hijrah ilā al-Madīnah|The Hijrah to Madīnah]]
 - [[Ghazwat Badr al-Kubrā|The Battle of Badr]]
 - [[Ghazwat Uḥud|The Battle of Uḥud]]
 - [[Ghazwat al-Khandaq|The Battle of the Trench]]
@@ -73,4 +73,4 @@ All events, in order: **[[The Sīrah#🏛️ Chronological Master Index of Event
 
 - [[The Sīrah|Full index — every event, Companion, tribe, place and sūrah]]
 - [[Makkah al-Mukarramah|Makkah]]
-- [[al-Madīnah al-Munawwarah|Madinah]]
+- [[al-Madīnah al-Munawwarah|Madīnah]]

@@ -85,11 +85,11 @@ Suhayl embraced Islam with absolute sincerity (*kāna Suhayl maḥmūd al-Islām
 ## 5. The Prophecy Fulfilled: The Orator of Makkah (11 AH)
 When news of the death of the Messenger of Allāh ﷺ reached Makkah in Rabīʿ al-Awwal 11 AH, the city fell into immense turmoil, and several clans prepared to apostatize (*al-Iṣābah*, 3:178).
 
-Suhayl b. ʿAmr ascended the steps of the Kaʿbah and addressed the multitudes in a voice that commanded the entire valley, delivering an address mirroring that of **[[Abū Bakr al-Ṣiddīq]]** ﵁ in Medina:
+Suhayl b. ʿAmr ascended the steps of the Kaʿbah and addressed the multitudes in a voice that commanded the entire valley, delivering an address mirroring that of **[[Abū Bakr al-Ṣiddīq]]** ﵁ in Madīnah:
 > «يَا مَعْشَرَ قُرَيْشٍ! لَا تَكُونُوا آخِرَ مَنْ أَسْلَمَ وَأَوَّلَ مَنْ ارْتَدَّ! وَاللَّهِ إِنَّ هَذَا الدِّينَ لَيَمْتَدَّنَّ امْتِدَادَ الشَّمْسِ وَالْقَمَرِ... مَنْ كَانَ يَعْبُدُ مُحَمَّدًا فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَيٌّ لَا يَمُوتُ!»
 > *"O company of Quraysh! Do not be the last to embrace Islam and the first to apostatize! By Allāh, this deen will surely spread as far as the sun and the moon! Whoever worshipped Muḥammad, let him know that Muḥammad has died; but whoever worshipped Allāh, let him know that Allāh is Ever-Living and shall never die!"* (*al-Iṣābah*, 3:178).
 
-His speech steeled the resolve of Makkah and saved the city from rebellion. When word reached Medina, **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ wept and declared: *"I testify that you are the Messenger of Allāh! This is indeed the gathering that delighted me as you prophesied at Badr!"* (*al-Iṣābah*, 3:178).
+His speech steeled the resolve of Makkah and saved the city from rebellion. When word reached Madīnah, **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ wept and declared: *"I testify that you are the Messenger of Allāh! This is indeed the gathering that delighted me as you prophesied at Badr!"* (*al-Iṣābah*, 3:178).
 
 ---
 

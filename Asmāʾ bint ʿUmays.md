@@ -59,7 +59,7 @@ She married **[[Jaʿfar b. Abī Ṭālib]]** ﵁ and accompanied him on the Seco
 In the year seven AH, during the conquest of **[[Ghazwat Khaybar]]**, Asmāʾ returned from Abyssinia aboard the vessels of the Red Sea alongside Jaʿfar and [[Abū Mūsā al-Ashʿarī]] (*Ahl al-Safīnah*) (*Subul al-Hudā*, 5:136; *al-Iṣābah*, 8:16).
 
 ### The Dialogue with ʿUmar b. al-Khaṭṭāb
-Upon entering Medina, Asmāʾ went to visit [[Ḥafṣah bint ʿUmar]] ﵂. Her father, [[ʿUmar b. al-Khaṭṭāb]] ﵁, entered and inquired about her, remarking:
+Upon entering Madīnah, Asmāʾ went to visit [[Ḥafṣah bint ʿUmar]] ﵂. Her father, [[ʿUmar b. al-Khaṭṭāb]] ﵁, entered and inquired about her, remarking:
 > «سَبَقْنَاكُمْ بِالْهِجْرَةِ، نَحْنُ أَحَقُّ بِرَسُولِ اللَّهِ ﷺ»
 > *"We preceded you in the Hijrah; therefore we have a greater right to the Messenger of Allāh ﷺ."* (*Subul al-Hudā*, 5:136).
 

@@ -29,7 +29,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 14)"
 # Ghazwat al-Abwāʾ (غزوة الأبواء)
 *The first campaign the Messenger of Allāh ﷺ fought in person, and the truce with Banū Ḍamrah*[^s4.14]
 
-Ghazwat al-Abwāʾ, also called Ghazwat Waddān, was the first campaign the Messenger of Allāh ﷺ himself fought. He went out in Ṣafar of the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]] with the [[al-Muhājirūn|Muhājirūn]], intercepting a caravan of [[Quraysh]]; he met no fighting, but made a truce with Banū Ḍamrah b. ʿAbd Manāt b. [[Banū Kinānah|Kinānah]], and returned to Madīnah after an absence of fifteen nights.[^s4.14]
+Ghazwat al-Abwāʾ, also called Ghazwat Waddān, was the first campaign the Messenger of Allāh ﷺ himself fought. He went out in Ṣafar of the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]] with the [[al-Muhājirūn|Muhājirūn]], intercepting a caravan of [[Quraysh]]; he met no fighting, but made a truce with Banū Ḍamrah b. ʿAbd Manāt b. [[Banū Kinānah|Kinānah]], and returned to [[al-Madīnah al-Munawwarah|Madīnah]] after an absence of fifteen nights.[^s4.14]
 
 ## The departure
 

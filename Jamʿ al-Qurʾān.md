@@ -17,7 +17,7 @@ tags:
   - zayd-b-thabit
   - unverified
 date_hijri: Twelve AH (First Compilation under Abū Bakr) and twenty-five AH (Standardization under ʿUthmān)
-location: "Medina (al-Masjid al-Nabawī and the Caliphal Archives)"
+location: "Madīnah (al-Masjid al-Nabawī and the Caliphal Archives)"
 commanders_muslim:
   - "[[Abū Bakr al-Ṣiddīq]] ﵁ (Initiator of the First Compilation)"
   - "[[ʿUmar b. al-Khaṭṭāb]] ﵁ (Counselor and Guardian of the First Codex)"
@@ -94,7 +94,7 @@ Following Abū Bakr's passing in thirteen AH, custody transferred to Caliph **[[
 
 During the conquest of Armenia and Azerbaijan in twenty-five AH, Muslim soldiers from Syria (who recited according to the reading of Ubayy b. Kaʿb) and Iraq (who recited according to the reading of ʿAbdullāh b. Masʿūd) began arguing heatedly over dialectical variations (*al-Iṣābah*, 2:491).
 
-The general **[[Ḥudhayfah b. al-Yamān]]** ﵁ rode directly to Medina, entered upon Caliph **[[ʿUthmān b. ʿAffān]]** ﵁, and cried out in alarm:
+The general **[[Ḥudhayfah b. al-Yamān]]** ﵁ rode directly to Madīnah, entered upon Caliph **[[ʿUthmān b. ʿAffān]]** ﵁, and cried out in alarm:
 > «يَا أَمِيرَ الْمُؤْمِنِينَ! أَدْرِكْ هَٰذِهِ الْأُمَّةَ قَبْلَ أَنْ يَخْتَلِفُوا فِي الْكِتَابِ اخْتِلَافَ الْيَهُودِ وَالنَّصَارَى!»
 > *"O Commander of the Faithful! Rescue this Ummah before they differ concerning the Scripture as did the Jews and Christians!"* (*al-Iṣābah*, 2:491).
 
@@ -114,7 +114,7 @@ The general **[[Ḥudhayfah b. al-Yamān]]** ﵁ rode directly to Medina, entere
 
 The committee transcribed several standardized master copies (*al-Maṣāḥif*), preserving the canonical consonants that accommodated the authentic transmitted recitations (*al-Aḥruf al-Sabʿah*) (*al-Iṣābah*, 2:491).
 
-ʿUthmān retained one copy in Medina (**al-Muṣḥaf al-Imām**) and dispatched authoritative copies to the major metropolises of the Islamic world: Makkah, Kufa, Basra, and Damascus, sending with each codex an accomplished reciter to teach the authentic oral transmission (*al-Iṣābah*, 2:491). He commanded that any personal, partial, or divergent scrolls be retired, uniting the entire Muslim world upon a single, indestructible, standardized text (*al-Iṣābah*, 2:491).
+ʿUthmān retained one copy in Madīnah (**al-Muṣḥaf al-Imām**) and dispatched authoritative copies to the major metropolises of the Islamic world: Makkah, Kufa, Basra, and Damascus, sending with each codex an accomplished reciter to teach the authentic oral transmission (*al-Iṣābah*, 2:491). He commanded that any personal, partial, or divergent scrolls be retired, uniting the entire Muslim world upon a single, indestructible, standardized text (*al-Iṣābah*, 2:491).
 
 ---
 

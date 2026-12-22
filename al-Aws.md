@@ -39,7 +39,7 @@ saw that their word had become united"* concerns al-Aws equally
   (*Subul al-Hudā*, 5:9).
 - **[[ʿAbdullāh b. Jubayr]]** ﵁ — commander of the archers at **[[Ghazwat Uḥud]]**
   (*Subul al-Hudā*, 3:218; 4:205).
-- **[[Abū Lubābah b. ʿAbd al-Mundhir]]** ﵁ — left over Medina during the Badr campaign
+- **[[Abū Lubābah b. ʿAbd al-Mundhir]]** ﵁ — left over Madīnah during the Badr campaign
   (*Subul al-Hudā*, 4:23), and the episode of his repentance (*Subul al-Hudā*, 5:8).
 
 ## 4. The Alliance with Banū Qurayẓah

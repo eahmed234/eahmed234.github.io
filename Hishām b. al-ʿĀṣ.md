@@ -41,15 +41,15 @@ Regarding the two brothers, the Messenger of Allāh ﷺ bore witness to their si
 
 Hishām was an early convert in Makkah who preceded his brother ʿAmr into Islam by many years (*al-Iṣābah*, 6:423). Enduring intense opposition from his father and clan, he joined the migration to Abyssinia (*al-Iṣābah*, 6:423).
 
-He later returned to Makkah to participate in the general migration to Medina (*Subul al-Hudā*, 3:226).
+He later returned to Makkah to participate in the general migration to Madīnah (*Subul al-Hudā*, 3:226).
 
 ---
 
 ## 3. Imprisonment at the Hijrah & Revelation of Sūrat al-Zumar
 
-When the Hijrah to Medina began, Hishām made a mutual pact with **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ and **[[ʿAyyāsh b. Abī Rabīʿah]]** ﵁ to meet at al-Tanāḍub above Sarif (*Subul al-Hudā*, 3:226). 
+When the Hijrah to Madīnah began, Hishām made a mutual pact with **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ and **[[ʿAyyāsh b. Abī Rabīʿah]]** ﵁ to meet at al-Tanāḍub above Sarif (*Subul al-Hudā*, 3:226). 
 
-However, his people discovered his intent, seized him, and threw him into heavy fetters in Makkah (*Subul al-Hudā*, 3:226). Under excruciating torture and trial (*fitnah*), he succumbed under duress (*Subul al-Hudā*, 3:226). The Companions in Medina initially believed that Allāh would never accept the repentance of those who broke under torture after having known the truth (*Subul al-Hudā*, 3:226).
+However, his people discovered his intent, seized him, and threw him into heavy fetters in Makkah (*Subul al-Hudā*, 3:226). Under excruciating torture and trial (*fitnah*), he succumbed under duress (*Subul al-Hudā*, 3:226). The Companions in Madīnah initially believed that Allāh would never accept the repentance of those who broke under torture after having known the truth (*Subul al-Hudā*, 3:226).
 
 Allāh decisively revoked their despair, revealing the majestic proclamation of divine mercy in Sūrat al-Zumar:
 > ﴿قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ﴾
@@ -61,9 +61,9 @@ Allāh decisively revoked their despair, revealing the majestic proclamation of 
 
 ## 4. Rescue by al-Walīd b. al-Walīd
 
-While imprisoned in an unroofed dwelling alongside ʿAyyāsh b. Abī Rabīʿah, the Prophet ﷺ in Medina called for volunteers to liberate them (*Subul al-Hudā*, 3:226). **[[al-Walīd b. al-Walīd]]** ﵁ infiltrated Makkah, severed their iron bonds over a flint stone with his sword, and brought Hishām and ʿAyyāsh safely to Medina on his camel (*Subul al-Hudā*, 3:226–227).
+While imprisoned in an unroofed dwelling alongside ʿAyyāsh b. Abī Rabīʿah, the Prophet ﷺ in Madīnah called for volunteers to liberate them (*Subul al-Hudā*, 3:226). **[[al-Walīd b. al-Walīd]]** ﵁ infiltrated Makkah, severed their iron bonds over a flint stone with his sword, and brought Hishām and ʿAyyāsh safely to Madīnah on his camel (*Subul al-Hudā*, 3:226–227).
 
-Following his arrival in Medina, the Prophet ﷺ dispatched Hishām on military expeditions, including a reconnaissance company prior to Fatḥ Makkah (*al-Iṣābah*, 6:423).
+Following his arrival in Madīnah, the Prophet ﷺ dispatched Hishām on military expeditions, including a reconnaissance company prior to Fatḥ Makkah (*al-Iṣābah*, 6:423).
 
 ---
 

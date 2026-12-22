@@ -48,7 +48,7 @@ The Prophet ﷺ personally arranged her marriage to the venerated early pioneer 
 
 Ḍubāʿah is universally celebrated in Islamic jurisprudence as the primary narrator of the prophetic ruling regarding conditional stipulation (*al-ishtirāṭ*) upon entering the state of iḥrām (*al-Iṣābah*, 8:220–221).
 
-- When she approached the Prophet ﷺ mentioning that she intended to perform Hajj while burdened by ailment and infirmity, the Messenger of Allah ﷺ instructed her:
+- When she approached the Prophet ﷺ mentioning that she intended to perform Hajj while burdened by ailment and infirmity, the Messenger of Allāh ﷺ instructed her:
   > «حجّي واشترطي، وقولي: اللَّهمّ محِلّي حيث حبستني»
-  > *"Enter the pilgrimage and make condition, saying: 'O Allah, my place of release is wherever You prevent me from proceeding.'"* (*al-Iṣābah*, 8:220–221; *Subul al-Hudā*, 11:140).
+  > *"Enter the pilgrimage and make condition, saying: 'O Allāh, my place of release is wherever You prevent me from proceeding.'"* (*al-Iṣābah*, 8:220–221; *Subul al-Hudā*, 11:140).
 - Her traditions were transmitted by prominent authorities including [[ʿAbdullāh b. ʿAbbās]], [[ʿĀʾishah bint Abī Bakr]], [[ʿUrwah b. al-Zubayr]], and [[Saʿīd b. al-Musayyab]] (*al-Iṣābah*, 8:220).

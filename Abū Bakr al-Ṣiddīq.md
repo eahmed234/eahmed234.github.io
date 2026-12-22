@@ -57,7 +57,7 @@ Ibn Isḥāq relates that Abū Bakr met the Prophet ﷺ and asked whether what Q
 
 Having declared his Islam, Abū Bakr began to call to it those of his people whom he trusted. Through him, according to Ibn Isḥāq, came [[ʿUthmān b. ʿAffān]], [[al-Zubayr b. al-ʿAwwām]], [[ʿAbd al-Raḥmān b. ʿAwf]], [[Saʿd b. Abī Waqqāṣ]] and [[Ṭalḥah b. ʿUbaydillāh]] ﵃. When he and Ṭalḥah accepted Islam, Nawfal b. Khuwaylid seized them and tied them together with one rope, and Banū Taym did not protect them; the two were known afterwards as "the two bound together" (*al-qarīnayn*).[^s2.305][^i4.147]
 
-He had forty thousand dirhams when he accepted Islam, and he spent them in the way of Allāh, freeing slaves and supporting the Muslims, so that he reached Medina with five thousand. He freed seven people who were being tortured for their faith: [[Bilāl b. Rabāḥ|Bilāl]], [[ʿĀmir b. Fuhayrah]], Zinnīrah, [[al-Nahdiyyah]] and her daughter, a slave-girl of Banū al-Muʾammal, and Umm ʿUbays.[^i4.147][^i4.148]
+He had forty thousand dirhams when he accepted Islam, and he spent them in the way of Allāh, freeing slaves and supporting the Muslims, so that he reached Madīnah with five thousand. He freed seven people who were being tortured for their faith: [[Bilāl b. Rabāḥ|Bilāl]], [[ʿĀmir b. Fuhayrah]], Zinnīrah, [[al-Nahdiyyah]] and her daughter, a slave-girl of Banū al-Muʾammal, and Umm ʿUbays.[^i4.147][^i4.148]
 
 ## The Night Journey
 
@@ -65,7 +65,7 @@ When the Prophet ﷺ told Quraysh of his journey by night to Jerusalem, they cha
 
 ## The Hijrah
 
-Abū Bakr asked the Prophet ﷺ for leave to emigrate to Medina and was told to wait, since the Prophet ﷺ hoped to be given leave himself. He therefore stayed behind to accompany him, and for four months fed two riding camels in readiness. One day at noon, an hour at which he never visited, the Prophet ﷺ came to Abū Bakr's house and told him that he had been permitted to leave. "Your company, O Messenger of Allāh?" Abū Bakr asked, and the Prophet ﷺ said yes. ʿĀʾishah ﵂ said that she had never known anyone weep for joy until she saw her father weep that day. He offered one of the two camels as a gift; the Prophet ﷺ would take it only for its price.[^s3.238][^s3.239]
+Abū Bakr asked the Prophet ﷺ for leave to emigrate to Madīnah and was told to wait, since the Prophet ﷺ hoped to be given leave himself. He therefore stayed behind to accompany him, and for four months fed two riding camels in readiness. One day at noon, an hour at which he never visited, the Prophet ﷺ came to Abū Bakr's house and told him that he had been permitted to leave. "Your company, O Messenger of Allāh?" Abū Bakr asked, and the Prophet ﷺ said yes. ʿĀʾishah ﵂ said that she had never known anyone weep for joy until she saw her father weep that day. He offered one of the two camels as a gift; the Prophet ﷺ would take it only for its price.[^s3.238][^s3.239]
 
 They hired a guide and arranged for him to bring the camels to the cave of Thawr after three nights. [[Asmāʾ bint Abī Bakr|Asmāʾ]] ﵂ tore her waist-wrap to tie up their provisions, and was called "she of the waist-wrap" for it. Abū Bakr took his money with him, five thousand dirhams, and left his family nothing. His father Abū Quḥāfah, who had lost his sight, feared as much, and Asmāʾ calmed him by guiding his hand to a pile of stones she had covered with a cloth.[^s3.239][^s3.240]
 
@@ -78,7 +78,7 @@ Quraysh tracked them to the mountain and stood above the cave. Abū Bakr related
 
 The Qurʾān refers to the moment: "the second of two, when they were in the cave, when he said to his companion: Do not grieve; Allāh is with us" (al-Tawbah 9:40). This verse is counted among the greatest of Abū Bakr's distinctions, and there is no dispute that "his companion" is Abū Bakr.[^i4.148]
 
-## With the Prophet ﷺ in Medina
+## With the Prophet ﷺ in Madīnah
 
 Abū Bakr was present at every campaign the Prophet ﷺ fought.[^i4.145]
 
@@ -95,7 +95,7 @@ On the day of the [[Fatḥ Makkah|conquest of Makkah]], when the Prophet ﷺ had
 
 Abū Bakr carried the banner on the [[Ghazwat Tabūk|Tabūk]] expedition.[^i4.145]
 
-In 9 AH the Prophet ﷺ sent him to [[Ḥajjat Abī Bakr al-Ṣiddīq|lead the pilgrimage]]. He left Medina with three hundred men. The Prophet ﷺ sent twenty sacrificial camels with him, and Abū Bakr drove five of his own. ʿAlī ﵁ was sent after him to recite Sūrat Barāʾah to the people and caught up with him on the road. "Commander, or under command?" Abū Bakr asked. "Under command," ʿAlī replied, and they went on together.[^s12.73]
+In 9 AH the Prophet ﷺ sent him to [[Ḥajjat Abī Bakr al-Ṣiddīq|lead the pilgrimage]]. He left Madīnah with three hundred men. The Prophet ﷺ sent twenty sacrificial camels with him, and Abū Bakr drove five of his own. ʿAlī ﵁ was sent after him to recite Sūrat Barāʾah to the people and caught up with him on the road. "Commander, or under command?" Abū Bakr asked. "Under command," ʿAlī replied, and they went on together.[^s12.73]
 
 ## The Prophet's last illness and death
 
