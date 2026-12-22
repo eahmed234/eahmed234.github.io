@@ -2,9 +2,8 @@
 title: Wafd Banī Tamīm
 arabic: وفد بني تميم
 aliases:
+  - Delegation of Banū Tamīm
   - Delegation of Banu Tamim
-  - The Oratorical Contest with Banu Tamim
-  - Asbab Nuzul Surat al-Hujurat
 type: event
 tags:
   - event
@@ -12,110 +11,89 @@ tags:
   - wufud
   - banu-tamim
   - quranic-revelation
-  - 9-ah
   - unverified
-date_hijri: Year nine AH (630 CE)
-location: "Medina (al-Masjid al-Nabawī and the Prophet's Chambers)"
+location: "Madinah"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
-  - "[[Thābit b. Qays]] ﵁ (Khaṭīb Rasūlillāh)"
-  - "[[Ḥassān b. Thābit]] ﵁ (Shāʿir Rasūlillāh)"
-commanders_enemy:
-  - "al-Aqraʿ b. Ḥābis al-Tamīmī (Chief of Banū Mujāshiʿ)"
-  - "ʿUṭārid b. Ḥājib al-Tamīmī (Khaṭīb of Tamīm)"
-  - "al-Zibriqān b. Badr al-Tamīmī (Shāʿir of Tamīm)"
-forces_muslim: The Muslim community in Medina (*Subul al-Hudā*, 6:287)
-forces_enemy: Delegation of 70 to 80 aristocratic chieftains of Banū Tamīm (*Subul al-Hudā*, 6:287)
-casualties_muslim: None
-casualties_enemy: None
-outcome: Complete Muslim victory in the rhetorical and poetic contest; conversion of Banū Tamīm to Islam; revelation of Sūrat al-Ḥujurāt establishing Islamic social etiquette and manners before the Prophet ﷺ
-primary_source: "*Subul al-Hudā*, 6:287–294; *al-Iṣābah*, 1:249"
+outcome: "The delegation accepted Islam and received gifts"
+quranic_references:
+  - "al-Ḥujurāt 49:4"
+primary_source: "*Subul al-Hudā*, 6:287–291"
 ---
 
 # Wafd Banī Tamīm (وفد بني تميم)
-*The Delegation of Banū Tamīm — The Oratorical Contest, the Triumph of the Prophetic Voice, and the Revelation of Sūrat al-Ḥujurāt*
 
-> [!NOTE] Scholarly Provenance & Primary Source
-> This master entry is derived strictly from *Subul al-Hudā*, Volume 6, *al-Bāb al-Ḥādī wal-ʿIshrūn fī Wufūd Banī Tamīm ilayhi ﷺ* (pp. 287–294), synthesizing the transmissions of [[Ibn Isḥāq]], [[al-Wāqidī]], and [[Ibn Saʿd]], alongside the exegetical reports of the Companions, cross-referenced with *al-Iṣābah*, 1:249 (entry for al-Aqraʿ b. Ḥābis).
+*The delegation of Banū Tamīm and its contest of oratory and poetry*
 
----
+The delegation of [[Banū Tamīm]] was a party of the tribe's chiefs who came to [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in [[al-Madīnah al-Munawwarah|Madinah]] on account of members of the tribe who had been taken captive. They called to him from behind his chambers and vied with the Muslims in speeches and verse, and at the end they accepted Islam and were given gifts.[^s6.287][^s6.290]
 
-## 1. Background & The Sariyyah of ʿUyaynah b. Ḥiṣn
+## Cause
 
-In the year nine AH, the Prophet ﷺ dispatched ʿUyaynah b. Ḥiṣn al-Fazārī to Banū al-ʿAnbar (a clan of **[[Banū Tamīm]]**) after they refused to pay zakāt (*Subul al-Hudā*, 6:287). ʿUyaynah captured a number of their women and children and brought them to Medina (*Subul al-Hudā*, 6:287).
+Bishr b. Sufyān al-Kaʿbī went to Banū Kaʿb and had the livestock of [[Banū Khuzāʿah|Khuzāʿah]] gathered so as to take the *ṣadaqah* from it. Banū Tamīm thought the amount too great, drew their swords and declared that not one camel of it would go. The collector fled and informed the Prophet ﷺ, who asked who would deal with these people.[^s6.212]
 
-In response, seventy to eighty noble chieftains from Banū Tamīm—including **al-Aqraʿ b. Ḥābis**, **ʿUṭārid b. Ḥājib**, **al-Zibriqān b. Badr**, and **Qays b. ʿĀṣim**—marched on Medina in full tribal panoply to ransom their captives and challenge the Messenger of Allāh ﷺ to a public contest of verbal prowess and prestige (*mufākharah*) (*Subul al-Hudā*, 6:287).
+ʿUyaynah b. Ḥiṣn al-Fazārī was the first to volunteer. He was sent in Muḥarram of year 9 with fifty Arab horsemen, none of them a Muhājir or an Anṣārī. Travelling by night and hiding by day, he fell upon the Tamīmīs in open country where they had put their livestock out to graze. He brought captives to Madinah, where they were held by the Prophet's ﷺ order in the house of Ramlah bint al-Ḥārith.[^s6.212] Among the captives were women of Banū al-ʿAnbar, a part of Tamīm.[^bukh4365]
 
----
+## Arrival
 
-## 2. The Bedouin Call & Revelation of Sūrat al-Ḥujurāt
+A number of the chiefs of Banū Tamīm came on account of the captives. Those named are ʿUṭārid b. Ḥājib b. Zurārah, al-Zibriqān b. Badr, ʿAmr b. al-Ahtam, al-Ḥabḥāb b. Yazīd, Nuʿaym b. Yazīd, Qays b. al-Ḥārith, Qays b. ʿĀṣim and Riyāḥ b. al-Ḥārith, in a large delegation said to number seventy or eighty men. ʿUyaynah b. Ḥiṣn and al-Aqraʿ b. Ḥābis, who had both been with the Prophet ﷺ at the [[Fatḥ Makkah|conquest of Makkah]], at [[Ḥunayn]] and at [[al-Ṭāʾif]], came with them.[^s6.287]
 
-Upon arriving at the Prophet's Mosque during the midday heat when the Prophet ﷺ was resting in his domestic quarters, the delegates exhibited the crude impetuousness characteristic of desert life (*Subul al-Hudā*, 6:287). Standing outside his private chambers (*ḥujurāt*), they shouted loudly:
+They entered the mosque after [[Bilāl b. Rabāḥ|Bilāl]] ﵁ had called the noon prayer, while the people were waiting for the Prophet ﷺ to come out. Finding him slow in coming, they called from behind his chambers, three times, "O Muḥammad, come out to us!" Their shouting hurt him, and he came out. They said, "Our praise is an adornment and our blame a disgrace; we are the noblest of the Arabs." He replied, "You have lied. Rather, it is the praise of Allah, Mighty and Majestic, that is the adornment, and His blame that is the disgrace; and nobler than you is Yūsuf b. Yaʿqūb."[^s6.287]
 
-> «يَا مُحَمَّدُ! اخْرُجْ إِلَيْنَا! فَإِنَّ مَدْحَنَا زَيْنٌ، وَإِنَّ ذَمَّنَا شَيْنٌ!»
-> *"O Muḥammad! Come out to us! For verily, our praise is an adornment and our censure is a disgrace!"* (*Subul al-Hudā*, 6:287).
+## The speeches
 
-The Prophet ﷺ emerged, replying with serene dignity:
-> «كَذَبْتُمْ! ذَاكُمُ اللَّهُ عَزَّ وَجَلَّ!»
-> *"You have lied! That belongs only to Allāh, Mighty and Majestic!"* (*Subul al-Hudā*, 6:287).
+In another report a man, whom al-Aqraʿ said was himself, called the Prophet ﷺ to come out and, receiving no answer, said that his praise was an adornment and his blame a disgrace. The Prophet ﷺ answered, "That is Allah, Mighty and Majestic." The man said that they had come to vie with him in boasting and asked leave for their poet and their orator, and the Prophet ﷺ said that he had given their orator leave to speak.[^s6.288]
 
-Regarding this incident, Allāh revealed the opening verses of **Sūrat al-Ḥujurāt** (49:4–5):
+ʿUṭārid b. Ḥājib stood and said that God had made them kings and given them great wealth with which they did good, and had made them the mightiest of the people of the East, the most numerous and the best equipped. He challenged anyone who would vie with them to count up the like, and to bring words like theirs and an affair better than theirs.[^s6.288]
 
-> «إِنَّ الَّذِينَ يُنَادُونَكَ مِنْ وَرَاءِ الْحُجُرَاتِ أَكْثَرُهُمْ لَا يَعْقِلُونَ * وَلَوْ أَنَّهُمْ صَبَرُوا حَتَّى تَخْرُجَ إِلَيْهِمْ لَكَانَ خَيْرًا لَهُمْ وَاللَّهُ غَفُورٌ رَحِيمٌ»
-> *"Indeed, those who call you from behind the private chambers—most of them do not use reason. And if they had been patient until you came out to them, it would have been better for them. And Allāh is Forgiving and Merciful."* (*Subul al-Hudā*, 6:287).
+The Prophet ﷺ told [[Thābit b. Qays|Thābit b. Qays b. Shammās]] ﵁, of Banū al-Ḥārith b. al-Khazraj, to stand and answer him. Thābit praised God as the creator of the heavens and the earth, who had chosen from the best of His creation a messenger, the noblest in lineage, the most truthful in speech and the most excellent in merit, and had sent down His Book to him. When the Messenger called people to faith, Thābit said, the [[al-Muhājirūn|Muhājirūn]] of his people and kin believed in him, "so we are God's helpers (*anṣār*) and His Messenger's viziers, fighting people until they believe in God and His Messenger." Whoever believed had protected his wealth and blood, and whoever disbelieved they would strive against for God's sake forever.[^s6.288]
 
----
+## The poets
 
-## 3. The Oratorical Duel (*Khuṭbah*)
+Al-Zibriqān b. Badr then stood and recited; in another wording, he told a man of his people to stand and recite verses on their merit.[^s6.288] The verses open, "We are the noble ones; no clan equals us," and boast of feeding people in time of drought.[^s6.288]
 
-The chieftains of Tamīm proclaimed: "O Muḥammad, we have brought our orator (*khaṭīb*) and our poet (*shāʿir*) to contest prestige with you!" The Prophet ﷺ replied:
-> «مَا بِالشِّعْرِ بُعِثْتُ، وَلَا بِالْفَخْرِ أُمِرْتُ، وَلَٰكِنْ هَاتُوا!»
-> *"I was not sent with poetry, nor was I commanded with worldly boasting—yet produce what you have!"* (*Subul al-Hudā*, 6:287).
+[[Ḥassān b. Thābit]] ﵁ was absent, and the Prophet ﷺ sent for him. Ḥassān related that the messenger told him he had been called only to answer the poet of Banū Tamīm, and that he set out reciting verses on how they had protected the Messenger of God when he settled among them.[^s6.289] The Prophet ﷺ told him, "Stand, Ḥassān, and answer the man." His reply began, "The leading men of Fihr and their brothers have made plain for people a way that is followed," and praised them as a people who harm their enemy in war and benefit their followers.[^s6.289]
 
-**ʿUṭārid b. Ḥājib** stepped forward and delivered an eloquent speech glorifying the ancestral nobility, boundless wealth, and martial supremacy of Banū Tamīm (*Subul al-Hudā*, 6:287).
+Al-Zibriqān is also reported to have recited other verses, beginning, "We have come to you so that people may know our merit." Ḥassān stood and answered these too, telling the visitors that if they had come to spare their blood and to keep their wealth from being divided, they should set up no equal to God and accept Islam.[^s6.290]
 
-When he concluded, the Prophet ﷺ commanded his official orator, **[[Thābit b. Qays]]** ﵁:
-> «قُمْ يَا ثَابِتُ فَأَجِبْهُ!»
-> *"Arise, O Thābit, and answer him!"* (*Subul al-Hudā*, 6:287).
+## Outcome
 
-Thābit b. Qays ﵁ arose with a thunderous voice, delivering an immortal masterpiece of Islamic oratory:
-> «الْحَمْدُ لِلَّهِ الَّذِي السَّمَاوَاتُ وَالْأَرْضُ خَلْقُهُ، قَضَى فِيهِنَّ أَمْرَهُ، وَوَسِعَ كُرْسِيُّهُ عِلْمَهُ، وَلَمْ يَكُ شَيْءٌ قَطُّ إِلَّا مِنْ فَضْلِهِ... ثُمَّ اخْتَارَ مِنْ خَلْقِهِ رَسُولَهُ ﷺ، أَكْرَمَهُمْ نَسَبًا، وَأَصْدَقَهُمْ حَدِيثًا، وَأَفْضَلَهُمْ حَسَبًا، فَأَنْزَلَ عَلَيْهِ كِتَابَهُ، وَائْتَمَنَهُ عَلَى خَلْقِهِ... فَنَحْنُ أَنْصَارُ اللَّهِ وَوُزَرَاءُ رَسُولِهِ، نُقَاتِلُ النَّاسَ حَتَّى يُؤْمِنُوا بِاللَّهِ!»
-> *"Praise be to Allāh, Whose creation is the heavens and the earth, Who decreed His command therein, Whose Throne encompasses His knowledge, and nothing ever existed except from His grace! Then He chose from His creation His Messenger ﷺ—the noblest of them in lineage, the most truthful in speech, and the most exalted in merit; He revealed His Book unto him and entrusted him over His creation... We are the Helpers of Allāh and the ministers of His Messenger; we fight mankind until they believe in Allāh!"* (*Subul al-Hudā*, 6:287–288).
+When Ḥassān had finished, al-Aqraʿ b. Ḥābis said, "By my father, this man is one to whom success is granted: his orator is more eloquent than our orator, his poet a better poet than ours, and their voices are higher than our voices."[^s6.290] The delegation then accepted Islam, and the Prophet ﷺ gave them generous gifts.[^s6.290] ʿAmr b. al-Ahtam, the youngest, had been left behind with their riding animals.[^s6.291]
 
-Thābit's sublime words, rooted in divine revelation and spiritual majesty, completely overwhelmed the worldly boasting of ʿUṭārid (*Subul al-Hudā*, 6:288).
+## Qurʾān
 
----
+The verse "Those who call you from behind the chambers, most of them do not understand" (al-Ḥujurāt 4) came down about them.[^s6.291] The Prophet ﷺ, when asked, said that they were the rough ones of Banū Tamīm, and that were they not among the fiercest of people in fighting the one-eyed Dajjāl, he would have prayed to God to destroy them.[^s6.291]
 
-## 4. The Poetic Duel (*al-Qaṣīdah*)
+## Al-Zibriqān and ʿAmr b. al-Ahtam
 
-Next arose the chief bard of Tamīm, **al-Zibriqān b. Badr**, reciting verses celebrating their feeding of guests, their war-steeds, and their dread upon the battlefield (*Subul al-Hudā*, 6:288).
+Qays b. ʿĀṣim, al-Zibriqān and ʿAmr b. al-Ahtam sat with the Prophet ﷺ. Al-Zibriqān boasted that he was the chief of Tamīm, obeyed among them, who secured their rights and protected them from wrong, and he called on ʿAmr to bear this out. ʿAmr said that he was strong in argument, defended his side and was obeyed by those close to him. Al-Zibriqān complained that ʿAmr knew more of him than that and held back only from envy. ʿAmr then denounced him as mean in his maternal uncles, new to wealth, foolish in his children and hated in the clan. He explained that he had spoken the truth both times: when pleased he said the best he knew, and when angry the ugliest he found. The Prophet ﷺ said, "Truly, some eloquence is sorcery."[^s6.291]
 
-The Prophet ﷺ sent for his poet, **[[Ḥassān b. Thābit]]** ﵁ (*Subul al-Hudā*, 6:288). When Ḥassān arrived, the Prophet ﷺ encouraged him, and Ḥassān recited his magnificent extemporaneous panegyric, rhyming with the same meter and opening:
+## Other reports about Banū Tamīm
 
-> «إِنَّ الذَّوَائِبَ مِنْ فِهْرٍ وَإِخْوَتِهِمْ ... قَدْ بَيَّنُوا سُنَّةً لِلنَّاسِ تُتَّبَعُ»
-> «يَرْضَى بِهَا كُلُّ مَنْ كَانَتْ أَسِيرَتُهُ ... تَقْوَى الْإِلَهِ وَبِالْأَمْرِ الَّذِي شَرَعُوا»
-> «قَوْمٌ إِذَا حَارَبُوا ضَرُّوا عَدُوَّهُمُ ... أَوْ حَاوَلُوا النَّفْعَ فِي أَشْيَاعِهِمْ نَفَعُوا»
-> «سَجِيَّةٌ تِلْكَ مِنْهُمْ غَيْرُ مُحْدَثَةٍ ... إِنَّ الْخَلَائِقَ فَاعْلَمْ شَرُّهَا الْبِدَعُ!»
-> *"Verily, the crests of Fihr and their brethren have established a Sunnah for mankind to follow; Every soul whose inner companion is the consciousness of God and whose practice is what they legislated is pleased with it; A folk who, when they wage war, inflict devastating harm upon their enemy, and when they seek the benefit of their adherents, bring boundless benefit; An ingrained noble character of theirs, never newly acquired—for know that the worst of traits are novel inventions!"* (*Subul al-Hudā*, 6:288–289).
+A party of Banū Tamīm came to the Prophet ﷺ, and he said, "Accept the glad tidings, Banū Tamīm." They answered, "You have given us glad tidings, so give to us," and his face showed his reaction. A party from Yemen then came, and he offered them the glad tidings that Banū Tamīm had not accepted; they accepted them.[^bukh4365]
 
----
+When a mounted party of Banū Tamīm came to the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ proposed that al-Qaʿqāʿ b. Maʿbad be given command and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ proposed al-Aqraʿ b. Ḥābis. They disputed until their voices rose, and the verse "O you who believe, do not put yourselves forward" (al-Ḥujurāt 1) came down about this.[^bukh4367]
 
-## 5. Submission and Conversion
+[[Abū Hurayrah]] ﵁ said that he continued to love Banū Tamīm for three things he had heard from the Prophet ﷺ: that they were the fiercest of his community against the Dajjāl; that he told [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ to free a captive woman of theirs, as she was of the children of Ismāʿīl; and that when their *ṣadaqāt* arrived he called them the *ṣadaqāt* of "a people", or "of my people".[^bukh4366]
 
-When Ḥassān concluded, the supreme chief of Banū Tamīm, **al-Aqraʿ b. Ḥābis**, stood up, deeply moved and awestruck, proclaiming to his companions:
+## Differences in the reports
 
-> «وَاللَّهِ إِنَّ هَٰذَا الرَّجُلَ لَمُؤَيَّدٌ! وَاللَّهِ لَخَطِيبُهُ أَخْطَبُ مِنْ خَطِيبِنَا، وَلَشَاعِرُهُ أَشْعَرُ مِنْ شَاعِرِنَا، وَلَأَصْوَاتُهُمْ أَعْلَى مِنْ أَصْوَاتِنَا!»
-> *"By Allāh, this man is divinely aided! By Allāh, his orator is far more eloquent than our orator, his poet is far greater than our poet, and their voices are far more elevated than our voices!"* (*Subul al-Hudā*, 6:289).
+On the captives of ʿUyaynah's raid, one account gives eleven men and twenty-one women; [[al-Wāqidī]] and [[Ibn Saʿd]] give eleven women and thirty children.[^s6.212]
 
-Al-Aqraʿ b. Ḥābis and the entire delegation stepped forward, embraced Islam, and swore the oath of allegiance to the Messenger of Allāh ﷺ (*Subul al-Hudā*, 6:289). 
+[[Ibn Hishām]] records other wordings of al-Zibriqān's first poem, and states that most of those who know poetry deny that the verses are his.[^s6.289]
 
-The Prophet ﷺ graciously released all their captives without ransom, distributed fine garments and gifts among them, and gave them provisions for their journey back to Najd (*Subul al-Hudā*, 6:289).
-
----
+On the gifts, one account says that ʿAmr b. al-Ahtam received the same as the others.[^s6.291] Al-Wāqidī says that each man was given twelve *ūqiyyah*s, but ʿAmr five because of his youth.[^s6.291]
 
 ## References
 
-1. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 6:287–294.
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 1:249 (no. 240).
-3. Ibn Hishām, *al-Sīrah al-Nabawiyyah*, 2:560–568.
-4. Ibn Saʿd, *al-Ṭabaqāt al-Kubrā*, 1:293–295.
+- *Ṣaḥīḥ al-Bukhārī*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 6.
+
+[^bukh4365]: *Ṣaḥīḥ al-Bukhārī*, no. 4365; the raid on Banū al-ʿAnbar is in the chapter heading that follows it, from Ibn Isḥāq.
+[^bukh4366]: *Ṣaḥīḥ al-Bukhārī*, no. 4366.
+[^bukh4367]: *Ṣaḥīḥ al-Bukhārī*, no. 4367.
+[^s6.212]: *Subul al-Hudā*, 6:212.
+[^s6.287]: *Subul al-Hudā*, 6:287, from Ibn Isḥāq, Ibn Mardawayh and others.
+[^s6.288]: *Subul al-Hudā*, 6:288; the report of the man who called is from al-Barāʾ b. ʿĀzib, graded *ḥasan* by al-Tirmidhī, and al-Ṭabarānī's chain for it is described as sound.
+[^s6.289]: *Subul al-Hudā*, 6:289, from Ibn Isḥāq and Ibn Hishām.
+[^s6.290]: *Subul al-Hudā*, 6:290, from Ibn Isḥāq, Ibn Hishām and others.
+[^s6.291]: *Subul al-Hudā*, 6:291, from Ibn Isḥāq, al-Wāqidī and al-Bayhaqī (from Ibn ʿAbbās).

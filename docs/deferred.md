@@ -686,3 +686,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.287.04 — the sentence listing the delegates puts their names after «عن», with a verb apparently missing; reading taken: the names are members of the delegation, not the narrators' source
 - 2026-12-22 · ledger · S6.287.07 — «فجعل وفد بني تميم واستبطئوه» looks defective; reading taken: the delegation found the Prophet ﷺ slow in coming and called to him
 - 2026-12-22 · ledger · S6.291.04 — unclear whether the question about Banū Tamīm is still Ibn Isḥāq's report; reading taken: separate statement, no narrator named
+- 2026-12-22 · rewrite · S6.212.01 — Muḥarram of year 9 dates ʿUyaynah's raid; no page read dates the delegation itself; reading taken: year given for the raid only, `9-ah` tag and `date_hijri` removed from the note (the hub line still reads "9 AH")
