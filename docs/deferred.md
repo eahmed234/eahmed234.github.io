@@ -938,3 +938,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.403.02 — «ولوددت أن يشبع القوم»; reading taken: "I would have wished that the people be sated", no "instead of him" added
 - 2026-12-22 · ledger · S6.403.10 — the gharīb prints «لا نفقوا»; reading taken: «لا نقفوا», as in the narrative
 - 2026-12-22 · ledger · S6.403.11 — al-Qādisiyyah and Jalūlāʾ are glossed but not named in the narrative; reading taken: not for use in the note
+
+## Sariyyat Wādī al-Qurā
+- 2026-12-22 · ledger · S6.93.01 — where al-Balādhurī's addition ends and whether «وزاد» is his; reading taken: the Madhḥij and Quḍāʿah gathering is al-Balādhurī's addition, «فلم يلق كيدا» stated plainly
+- 2026-12-22 · ledger · S6.99.03 — how far Muḥammad b. ʿUmar's words run; isnād printed «حسن علي»; reading taken: only the opening is attributed to him
+- 2026-12-22 · ledger · S6.99.08 — «فما كان» and «ففرجوا خطاهم» look misprinted; reading taken: "when … about a night's march away", the second phrase left out
+- 2026-12-22 · ledger · S6.99.14 — the print says the Prophet ﷺ killed Qirfah, with no occasion; reading taken: as printed
+- 2026-12-22 · ledger · S6.101.06 — the print «وأم فاطمة» beside «أم أبيه»; reading taken: Fāṭimah herself, the father's mother, was daughter of ʿĀʾidh
