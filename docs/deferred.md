@@ -1557,3 +1557,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S11.71.02 — day of birth (five nights of Shaʿbān); reading taken: given in the body, month and year only in the infobox
 - 2026-12-23 · verify · S11.56.02 — «وكنى الحسن أبا محمد، والحسين أبا عبد الله» does not clearly say who gave the kunyahs; reading taken: "al-Ḥusayn was given the kunyah", no giver named
 - 2026-12-23 · verify · I2.68.01 — «وليس بشيء» after «وقيل سنة ست وقيل سنة سبع» could reject year 7 alone or both; reading taken: Ibn Ḥajar rejects both
+
+## ʿUbaydah b. al-Ḥārith
+- 2026-12-23 · ledger · I4.352.01 — the entry's heading prints «عبيد» under the names «عبيدة»; reading taken: ʿUbaydah, as at 4:353 and 5:56
+- 2026-12-23 · ledger · I4.353.02 — «مع أن العباس وإخوته كانوا في الندد أقرب» is unclear (variant «التعدد»; variant «أسن» for «رأس»); reading taken: "head of Banū ʿAbd Manāf at that time", the rest not to be used in a note
+- 2026-12-23 · ledger · I4.353.04 — «عتبة، وربيعة، والوليد» (4:353; one manuscript «وشيبة») names Rabīʿah where Shaybah is expected; reading taken: as printed in the ledger, a note names the opponents from pages that agree
+- 2026-12-23 · ledger · I4.353.08 — «موسى بن عتبة»; reading taken: Mūsā b. ʿUqbah in the English
+- 2026-12-23 · ledger · I5.56.01 — ʿAwn's nasab prints «بن عبد المطلب», 2:130 and 4:352 «بن المطلب»; reading taken: ʿUbaydah is b. al-Ḥārith b. al-Muṭṭalib
