@@ -1457,3 +1457,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.416.01 — the report from Anas prints «قيس بن عبادة» under the heading «قيس بن سعد بن عبادة»; reading taken: the print kept in the ledger, the man is the one in the heading
 - 2026-12-23 · ledger · B11.355.01 — *al-Bidāyah* prints Qays's wife as «قريبة بنت أبي عتيق أخت أبي بكر الصديق», against Quraybah bint Abī Quḥāfah (I8.287.01); reading taken: as printed, a note takes her name from *al-Iṣābah*
 - 2026-12-23 · ledger · B11.361.01 — ʿAmr b. Dīnār's report gives him a beard on his chin, against al-Zubayr's report that he had no hair on his face (I5.360.11); reading taken: both reports kept
+- 2026-12-23 · rewrite · B11.354.01 — *al-Bidāyah* alone says the Prophet ﷺ employed Qays over the *ṣadaqah*, and *al-Bidāyah* is cited only for events after the Prophet's ﷺ death; reading taken: left out of the note

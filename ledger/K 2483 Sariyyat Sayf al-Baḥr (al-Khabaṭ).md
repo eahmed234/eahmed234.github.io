@@ -2,7 +2,7 @@
 
 - pages read: K 2483, 2983, 4360, 4361, 4362, 5493, 5494; M 1935 (all its routes), 3011, 3014, each in full.
 - taḥqīq: M 1935 and M 3011, editor's notes.
-- feeds: Sariyyat Sayf al-Baḥr (al-Khabaṭ), Jābir b. ʿAbdillāh
+- feeds: Sariyyat Sayf al-Baḥr (al-Khabaṭ), Jābir b. ʿAbdillāh, Qays b. Saʿd b. ʿUbādah
 - skipped: the isnāds; vocalisation and word notes in the editor's apparatus that add nothing to the text. In M 3014 only the part from the people's complaint of hunger is ledgered.
 - unsettled: M3011.01, M3014.01 (whether these belong to this expedition: the reports do not name it, and say "with the Messenger of Allāh ﷺ").
 

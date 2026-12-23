@@ -1,6 +1,6 @@
 ---
 title: Qays b. Saʿd b. ʿUbādah
-arabic: قيس بن سعد بن عبادة الساعدي
+arabic: قيس بن سعد بن عبادة
 type: person
 tags:
   - person
@@ -16,75 +16,111 @@ aliases:
   - Qays b. Saʿd al-Anṣārī
   - Qais ibn Sa'd
   - Abū al-Faḍl
-birth: c. 15 BH (Madīnah)
-death: c. 59–60 AH (Madīnah)
-clan: Banū Sāʿidah
 tribe: al-Khazraj (al-Anṣār)
 father: "[[Saʿd b. ʿUbādah]] ﵁"
-role: Standard-Bearer of the Anṣār at Fatḥ Makkah & Prophetic Chief of Security
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (5:359–361, no. 7192); [[Subul al-Hudā war-Rashād]] (vol. 5, p. 221)"
+mother: Fukayhah bint ʿUbayd b. Dulaym
+spouse: Quraybah bint Abī Quḥāfah
+death: "At the end of the caliphate of Muʿāwiyah (preferred by Ibn Ḥajar); Ibn Ḥibbān gives 85 AH"
+death_place: Madīnah
+role: "Bearer of the banner of the Anṣār; before the Prophet ﷺ in the position of a chief of police"
+battles:
+  - "[[Fatḥ Makkah]]"
+  - "[[Sariyyat Sayf al-Baḥr (al-Khabaṭ)]]"
+primary_source: "al-Iṣābah, no. 7192 (5:359–361)"
 ---
 
-# Qays b. Saʿd b. ʿUbādah (قيس بن سعد بن عبادة الساعدي)
-*The Chivalric Knight of the Anṣār, Prophetic Chief of Security, Standard-Bearer of Makkah, and Master Strategist*
+# Qays b. Saʿd b. ʿUbādah (قيس بن سعد بن عبادة)
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī's *al-Iṣābah*, 5:359–361 (entry 7192), and Imām Muḥammad b. Yūsuf al-Ṣāliḥī's *Subul al-Hudā*, 5:221.
+*Bearer of the banner of the Anṣār, known for his open-handedness and shrewdness*
 
----
+Qays b. Saʿd b. ʿUbādah b. Dulaym al-Anṣārī al-Khazrajī ﵁ was a Companion who stood before the Prophet ﷺ in the position of a chief of police before a commander.[^bukh7155][^i5.359] He carried the banner of the [[al-Anṣār|Anṣār]], was known for his generosity and shrewdness, and later governed Egypt for [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i5.360]
 
-## 1. Lineage & Physical Stature
-Qays belonged to the paramount chieftain house of the Anṣār, the **Banū Sāʿidah** branch of the tribe of **al-Khazraj** (*al-Iṣābah*, 5:359).
+## Family and appearance
 
-- **Full Paternal Genealogy**: Qays b. Saʿd b. ʿUbādah b. Dulaym b. Ḥārithah b. Abī Khuzaymah b. Thaʿlabah b. Ṭarīf b. al-Khazraj b. Sāʿidah al-Anṣārī al-Khazrajī al-Sāʿidī (*al-Iṣābah*, 5:359).
-- **Maternal Lineage**: His mother was Fukayhah bint ʿUbayd b. Dulaym, the first cousin of his father **[[Saʿd b. ʿUbādah]]** ﵁ (*al-Iṣābah*, 5:360).
-- **Kunyah & Epithets**: He held the kunyahs Abū al-Faḍl, Abū ʿAbdillāh, Abū ʿAbd al-Malik, and Abū al-Qāsim (*al-Iṣābah*, 5:360).
-- **Imposing Stature & Character**: Qays was a giant of a man, strikingly handsome and exceedingly tall: when he rode a donkey, his feet dragged along the ground (*kāna ḍakhman ḥasanan ṭawīlan idhā rakiba al-ḥimār khaṭṭat rijlāhu al-arḍ*) (*al-Iṣābah*, 5:360). He was completely hairless upon his chin (*sanāṭ*); the Anṣār would fondly remark: *"We wish we could purchase a beard for Qays b. Saʿd with our wealth!"* (*al-Iṣābah*, 5:360).
+His father was [[Saʿd b. ʿUbādah]] ﵁. His mother, Fukayhah bint ʿUbayd b. Dulaym, was the daughter of his father's paternal uncle. His kunyah is disputed: it is given as Abū al-Faḍl, Abū ʿAbdillāh or Abū ʿAbd al-Malik, and also as Abū al-Qāsim.[^i5.360] He married Quraybah bint Abī Quḥāfah, the sister of [[Abū Bakr al-Ṣiddīq|al-Ṣiddīq]] ﵁ and full sister of Umm Farwah; she bore him no children.[^i8.287]
 
----
+Qays was large, handsome and so tall that when he rode a donkey his feet traced lines on the ground. He is said to have had no hair on his face, and the Anṣār used to say that they wished they could buy him a beard with their wealth.[^i5.360]
 
-## 2. Prophetic Station: The Security Commander
-When the Prophet ﷺ migrated to Madīnah, Saʿd b. ʿUbādah presented his son Qays to the Messenger of Allāh ﷺ, saying: *«O Messenger of Allāh, this is your servant!»* (*al-Iṣābah*, 5:360).
+## With the Prophet ﷺ
 
-In *Ṣaḥīḥ al-Bukhārī*, **[[Anas b. Mālik]]** ﵁ testifies to his intimate position of trust:
-> «كَانَ قَيْسُ بْنُ سَعْدٍ مِنَ النَّبِيِّ ﷺ بِمَنْزِلَةِ صَاحِبِ الشُّرْطَةِ مِنَ الْأَمِيرِ»
-> *"Qays b. Saʿd held the station with the Prophet ﷺ equivalent to that of a commander of security (*ṣāḥib al-shurṭah*) to a ruler!"* (*al-Iṣābah*, 5:360).
+[[Anas b. Mālik|Anas]] ﵁ said that Qays used to be in front of the Prophet ﷺ in the position of a chief of police (*ṣāḥib al-shuraṭ*) to a commander.[^bukh7155] He is counted among those who served the Prophet ﷺ,[^s11.416] and one man who saw him said that he had done so for ten years.[^i5.360] He was present with him at the campaigns.[^i5.361] He was the bearer of the banner of the Messenger of Allāh ﷺ;[^bukh2974] the banner he carried was that of the Anṣār.[^i5.360]
 
----
+### The expedition to the coast
 
-## 3. Standard-Bearer of the Anṣār at Fatḥ Makkah (8 AH)
-On Friday, 20 Ramaḍān 8 AH (**[[Fatḥ Makkah]]**), the Muslim army descended upon Makkah in four columns. The supreme banner of the Anṣār was initially held by his father, **[[Saʿd b. ʿUbādah]]** ﵁ (*Subul al-Hudā*, 5:221).
+Qays took part in the [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|expedition of al-Khabaṭ]] under [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁. When the army went hungry, he slaughtered three camels, then three, then three, until Abū ʿUbaydah forbade him.[^bukh4361] He fed the men until he went into debt.[^i5.360] In another account he bought camels from a man of Juhaynah, to be paid for in dates at [[Madīnah]]. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ objected that he was running into debt with no property of his own, but Qays slaughtered a camel on each of three days before his commander stopped him.[^s6.177]
 
-### The Transfer of the Banner
-As Saʿd passed by **[[Abū Sufyān b. Ḥarb]]** at the mountain defile, swept by the emotion of triumph over two decades of persecution, he cried out:
-> «الْيَوْمَ يَوْمُ الْمَلْحَمَةِ! الْيَوْمَ تُسْتَحَلُّ الْكَعْبَةُ!»
-> *"Today is the day of fierce slaughter! Today the Kaʿbah is made lawful for battle!"* (*Subul al-Hudā*, 5:221).
+At home his father, hearing that he had been forbidden on the ground that the property was not his, made over to him four gardens, the least of which yielded fifty *wasq*.[^s6.178] When the Prophet ﷺ heard what Qays had done, he said that open-handedness was of the nature of the people of that house.[^s6.178][^i5.360] When Abū ʿUbaydah had one of the ribs of a great sea creature set upright, the tallest man in the army was mounted on the tallest camel and passed under it; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] supposes that this man was Qays.[^s6.178]
 
-Abū Sufyān grew terrified and complained to the Messenger of Allāh ﷺ as the Green Battalion (*al-Katībah al-Khaḍrāʾ*) marched past. The Prophet ﷺ immediately rebuked the sentiment:
-> «كَذَبَ سَعْدٌ! وَلَكِنْ هَذَا يَوْمٌ يُعَظِّمُ اللَّهُ فِيهِ الْكَعْبَةَ، وَيَوْمٌ تُكْسَى فِيهِ الْكَعْبَةُ!»
-> *"Saʿd was mistaken! Rather, this is a day wherein Allāh magnifies the Kaʿbah, and a day wherein the Kaʿbah shall be draped in honour!"* (*Subul al-Hudā*, 5:221).
+### The Conquest of Makkah
 
-To ensure that the sacred sanctity of the city was upheld while preserving the dignity and honor of Banū Sāʿidah, the Messenger of Allāh ﷺ ordered the grand standard taken from Saʿd and handed directly to his son, **Qays b. Saʿd** ﵁ (*al-Iṣābah*, 5:360–361; *Subul al-Hudā*, 5:221). Qays raised the banner high and led the forces of the Anṣār into the city peacefully without shedding blood.
+At the [[Fatḥ Makkah|Conquest]], Saʿd carried the banner of the Anṣār and told [[Abū Sufyān b. Ḥarb|Abū Sufyān]] that it was the day of slaughter. When Abū Sufyān reported this, the Prophet ﷺ said that Saʿd had said what was not so.[^bukh4280] After Ḍirār b. al-Khaṭṭāb had addressed verses to him, the Prophet ﷺ took the banner from Saʿd and gave it to Qays, considering that it had not left Saʿd's hand, since it passed to his son.[^s5.222][^i5.361] In one report Saʿd would not surrender it without a token from the Prophet ﷺ, who sent him his turban.[^s5.222]
 
----
+### The expedition to Ṣudāʾ
 
-## 4. Astute Statesmanship & Legendary Generosity
-Qays was renowned as one of the greatest Arab political geniuses (*duhāt al-ʿArab*), possessing razor-sharp tactical intellect (*al-Iṣābah*, 5:360). He once observed:
-> «لَوْلَا الْإِسْلَامُ لَمَكَرْتُ مَكْرًا لَا تُطِيقُهُ الْعَرَبُ!»
-> *"Were it not for Islam [and its moral constraints], I would have devised stratagems that the Arabs could never endure!"* (*al-Iṣābah*, 5:361).
+When the Prophet ﷺ left al-Jiʿrānah in 8 AH, he sent Qays towards Yemen with orders to enter the land of Ṣudāʾ, an Arab tribe. Qays encamped with four hundred Muslims near Qanāh, a valley in [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.211] A man of Ṣudāʾ then came to the Prophet ﷺ, asked him to call back the army and undertook to answer for his people, and the army was called back from Qanāh. Fifteen men of the tribe later came and accepted Islam.[^s6.211]
 
-He inherited the proverbial hospitality of his father. He would supplicate: *«O Allāh, grant me wealth, for noble deeds cannot be accomplished except with wealth!»* (*al-Iṣābah*, 5:360). He famously forgave massive personal debts, refusing to take back loans from people in times of difficulty.
+## Generosity and judgement
 
----
+Qays used to pray: "O Allāh, grant me wealth, for noble deeds are not made good except by wealth." A man who borrowed thirty thousand from him came to repay it, and Qays refused to take it.[^i5.360] Having sold land to [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] for ninety thousand, he had it proclaimed in Madīnah that whoever wanted a loan should come; he lent fifty thousand and gave away the rest. When he later fell ill and few visited him, he told his wife that the reason was what people owed him, and he sent each debtor his written bond as a gift.[^b11.355]
 
-## 5. Later Career & Passing
-- **Governor of Egypt**: Qays participated in the conquest of Egypt, planned a estate in al-Fusṭāṭ, and was later appointed Governor of Egypt by the Commander of the Faithful **[[ʿAlī b. Abī Ṭālib]]** ﵁, where he governed with exceptional wisdom (*al-Iṣābah*, 5:360–361).
-- **Loyalty to the Ahl al-Bayt**: He marched with ʿAlī to the Battle of Ṣiffīn, commanding the vanguard. Following ʿAlī's martyrdom, he commanded forty thousand warriors under **[[al-Ḥasan b. ʿAlī]]** ﵄, until al-Ḥasan concluded the peace pact to unify the Ummah (*al-Iṣābah*, 5:361).
-- **Passing**: Qays returned to Madīnah, where he spent his final years in devotion and generosity. He passed away in Madīnah toward the end of the caliphate of Muʿāwiyah (*al-Iṣābah*, 5:361).
+Saʿd had divided his wealth among his children before leaving for al-Shām, and another child was born after his death. When Abū Bakr and ʿUmar asked Qays to give the child a share, he refused to alter what his father had done but gave up his own share to the child.[^b11.358]
 
----
+He was a man of sound judgement and was reckoned among the shrewd men of the Arabs, skilled in stratagem in war, brave and open-handed, and the undisputed noble of his people, as his father and grandfather had been.[^i5.360] When civil strife (*fitnah*) broke out, the shrewd men of the Arabs were counted as five: Muʿāwiyah, [[ʿAmr b. al-ʿĀṣ]], [[al-Mughīrah b. Shuʿbah]], Qays and ʿAbdullāh b. Budayl.[^b11.358] Qays said: "Were it not for Islam, I would have schemed a scheme the Arabs could not withstand."[^i5.361] He also said that had he not heard the Messenger of Allāh ﷺ say, "Scheming and deceit are in the Fire," he would have been one of the most scheming of this community.[^b11.358]
 
-## 6. References
-1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 5, pp. 359–361, entry no. 7192 (*Qays b. Saʿd b. ʿUbādah al-Anṣārī*).
-2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 221 (*Dhikr taʿbiʾatihi ﷺ aṣḥābahu yawm al-Fatḥ*).
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*, *Kitāb al-Ahkām* (ḥadīth Anas on Qays as commander of security).
+## Narration
+
+Qays narrated from the Prophet ﷺ and from his father. Those who narrated from him include Anas, Thaʿlabah b. Abī Mālik, Abū Maysarah, ʿAbd al-Raḥmān b. Abī Laylā and ʿUrwah.[^i5.361] When a funeral passed him and [[Sahl b. Ḥunayf]] ﵁ at al-Qādisiyyah, they stood. Told that the dead man was one of the people of the *dhimmah*, they replied that the Prophet ﷺ had stood for the funeral of a Jew and said: "Is it not a soul?"[^bukh1312][^musl960]
+
+## After the Prophet ﷺ
+
+Qays was present at the conquest of Egypt and marked out a house there.[^i5.360] In 36 AH ʿAlī made him governor of Egypt, where he conducted himself well and held the country firmly.[^b11.359] Most of the Egyptians pledged allegiance, while a party refused to do so until they had killed the killers of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^b10.429] Muʿāwiyah and ʿAmr wrote urging him to side with them against ʿAlī, and he refused, though he made a show to the people of sincere counsel towards the two. Word of this spread to ʿAlī, who removed him.[^b11.359] Muʿāwiyah, having failed to deceive Qays, had worked on ʿAlī's companions until they commended the appointment of Muḥammad b. Abī Bakr in his place.[^i5.361]
+
+He kept ʿAlī's company and fought at his battles,[^i5.361] including Ṣiffīn and al-Nahrawān, and stayed by him until ʿAlī was killed.[^b11.354] He then held the command of Ādharbayjān, with forty thousand fighters who had pledged to ʿAlī unto death, and was the first to come forward to pledge allegiance to [[al-Ḥasan b. ʿAlī|al-Ḥasan]] ﵁. He pressed al-Ḥasan to march against the people of al-Shām, and al-Ḥasan removed him from Ādharbayjān.[^b11.131] Al-Ḥasan later put him in command of a vanguard of twelve thousand.[^b11.132] When al-Ḥasan told him to obey Muʿāwiyah, Qays refused and withdrew with those who followed him, but after a few days he gave Muʿāwiyah his pledge.[^b11.133] He came to Muʿāwiyah in a delegation of the Anṣār and pledged after reproaches and harsh words, after which Muʿāwiyah honoured him.[^b11.359] He returned to Madīnah and stayed there.[^i5.361]
+
+## Death
+
+Khalīfah b. Khayyāṭ, [[al-Wāqidī]] and others held that Qays died in Madīnah at the end of the caliphate of Muʿāwiyah,[^i5.361][^s11.416][^b11.361] and Ibn Ḥajar judged this the correct view. Ibn Ḥibbān held that Qays had fled from Muʿāwiyah and died in 85 AH, in the caliphate of ʿAbd al-Malik.[^i5.361] Ibn al-Jawzī placed his death in 59 AH.[^b11.353][^b11.361]
+
+## Differences in the reports
+
+Other accounts of the banner at the Conquest say that [[ʿAlī b. Abī Ṭālib|ʿAlī]] was ordered to take it and carried it into [[Makkah al-Mukarramah|Makkah]], or that it was given to [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁.[^s5.222] Ibn Ḥajar reconciled the reports: ʿAlī was sent to take it; it was then given to Qays, to spare Saʿd's feelings; and Saʿd, fearing that his son might do something the Prophet ﷺ disliked, asked that it be taken back, whereupon al-Zubayr received it. In support he cited a report from Anas that Qays was in the vanguard and was moved from that place at Saʿd's request.[^s5.223]
+
+One report from [[Jābir b. ʿAbdillāh|Jābir]] ﵁ names Qays as the commander of the expedition of al-Khabaṭ. Ibn Ḥajar held this to be wrong, a narrator having apparently supposed it from the camels Qays slaughtered.[^s6.179]
+
+Against the report that his face was hairless, ʿAmr b. Dīnār described him as a bulky man with a small head and a beard on his chin.[^b11.361]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh1312]: *Ṣaḥīḥ al-Bukhārī*, no. 1312.
+[^bukh2974]: *Ṣaḥīḥ al-Bukhārī*, no. 2974.
+[^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280.
+[^bukh4361]: *Ṣaḥīḥ al-Bukhārī*, no. 4361.
+[^bukh7155]: *Ṣaḥīḥ al-Bukhārī*, no. 7155.
+[^musl960]: *Ṣaḥīḥ Muslim*, no. 960.
+[^s5.222]: *Subul al-Hudā*, 5:222, from al-Wāqidī and others.
+[^s5.223]: *Subul al-Hudā*, 5:222–223.
+[^s6.177]: *Subul al-Hudā*, 6:177, from al-Wāqidī and *al-Ghaylāniyyāt*.
+[^s6.178]: *Subul al-Hudā*, 6:178.
+[^s6.179]: *Subul al-Hudā*, 6:179.
+[^s6.211]: *Subul al-Hudā*, 6:211, from Ibn Isḥāq; also 6:349, from Ibn Saʿd.
+[^s11.416]: *Subul al-Hudā*, 11:416.
+[^i5.359]: *al-Iṣābah*, no. 7192 (5:359).
+[^i5.360]: *al-Iṣābah*, no. 7192 (5:360), from ʿAmr b. Dīnār, Ibn Ḥibbān, al-Zubayr, Khuraym b. Asad, Ibn Shihāb, Jābir, al-Ṭabarānī, Ibn al-Mubārak, Abū ʿUmar and Ibn Yūnus.
+[^i5.361]: *al-Iṣābah*, no. 7192 (5:360–361), with the reports of Khalīfah, Ibn Ḥibbān and ʿAmr b. Dīnār.
+[^i8.287]: *al-Iṣābah*, 8:287, from Ibn Saʿd.
+[^b10.429]: *al-Bidāyah wa-l-Nihāyah*, 10:429.
+[^b11.131]: *al-Bidāyah wa-l-Nihāyah*, 11:131.
+[^b11.132]: *al-Bidāyah wa-l-Nihāyah*, 11:132.
+[^b11.133]: *al-Bidāyah wa-l-Nihāyah*, 11:133.
+[^b11.353]: *al-Bidāyah wa-l-Nihāyah*, 11:353.
+[^b11.354]: *al-Bidāyah wa-l-Nihāyah*, 11:354.
+[^b11.355]: *al-Bidāyah wa-l-Nihāyah*, 11:355–356, from ʿUrwah b. al-Zubayr.
+[^b11.358]: *al-Bidāyah wa-l-Nihāyah*, 11:358, with the reports of al-Zuhrī and Hishām b. ʿAmmār.
+[^b11.359]: *al-Bidāyah wa-l-Nihāyah*, 11:359.
+[^b11.361]: *al-Bidāyah wa-l-Nihāyah*, 11:361.

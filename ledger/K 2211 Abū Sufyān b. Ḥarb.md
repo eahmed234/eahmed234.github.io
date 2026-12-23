@@ -2,7 +2,7 @@
 
 - pages read: K 2211, 3825, 4043, 4280
 - taḥqīq: none ledgered
-- feeds: Abū Sufyān b. Ḥarb
+- feeds: Abū Sufyān b. Ḥarb, Qays b. Saʿd b. ʿUbādah
 - skipped: isnāds; parts of K 4043 and K 4280 not about Abū Sufyān; K4280.01–03 are in the ledger of Budayl b. Warqāʾ
 - unsettled: none
 
