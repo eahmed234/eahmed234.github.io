@@ -29,7 +29,7 @@ primary_source: "*Subul al-Hudā*, 6:196–197"
 
 *The expedition of Khālid b. al-Walīd to demolish al-ʿUzzā*
 
-The expedition of [[Khālid b. al-Walīd]] ﵁ to al-ʿUzzā took place when five nights remained of Ramaḍān in the year 8 AH.[^s6.196] The Messenger of Allāh ﷺ sent him with thirty horsemen to demolish it. Khālid cut down its acacia trees and demolished it. Sent back by the Prophet ﷺ, he cut in two a black woman who came out to him, whom the Prophet ﷺ identified as al-ʿUzzā.[^s6.196]
+The expedition of [[Khālid b. al-Walīd]] ﵁ to al-ʿUzzā, a house at Nakhlah, took place when five nights remained of Ramaḍān in the year 8 AH.[^s6.196] The Messenger of Allāh ﷺ sent him with thirty horsemen to demolish it. Khālid cut down its acacia trees and demolished it. Sent back by the Prophet ﷺ, he cut in two a black woman who came out to him, whom the Prophet ﷺ identified as al-ʿUzzā.[^s6.196]
 
 ## Al-ʿUzzā
 
@@ -47,7 +47,7 @@ A black old woman then came out to him, naked, with dishevelled hair, throwing d
 
 [[Ibn Isḥāq]] and those who followed him placed this expedition after [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhimah|Khālid's expedition to Banū Jadhīmah]]. [[al-Wāqidī]], [[Ibn Saʿd]] and al-Balādhurī placed it before; *al-Mawrid* and *al-ʿUyūn* follow them, and *al-Ishārah* states this decisively.[^s6.196] According to more than one authority, among them al-Wāqidī and Ibn Saʿd, the expedition to al-ʿUzzā was at five nights of Ramaḍān and that to Banū Jadhīmah in Shawwāl of 8 AH.[^s6.197]
 
-The author of *al-Zahr* approved the second order. He objected that the Messenger of Allāh ﷺ had been angry with Khālid over the affair of Banū Jadhīmah, so that sending him on a mission afterwards is not plausible.[^s6.196] Al-Ṣāliḥī holds that if Ibn Isḥāq's order is sound, the explanation is that the Prophet ﷺ became pleased with Khālid and excused him for his exercise of judgement (*ijtihād*).[^s6.197]
+The author of *al-Zahr* approved placing it before the expedition to Banū Jadhīmah. He objected that the Messenger of Allāh ﷺ had been angry with Khālid over the affair of Banū Jadhīmah, so that sending him on a mission afterwards is not plausible.[^s6.196] Al-Ṣāliḥī holds that if Ibn Isḥāq's order is sound, the explanation is that the Prophet ﷺ became pleased with Khālid and excused him for his exercise of judgement (*ijtihād*).[^s6.197]
 
 ## References
 
