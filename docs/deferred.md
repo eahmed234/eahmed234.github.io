@@ -881,3 +881,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.196.13 — «فلما رأيت السدنة خالدا», apparently for «رأت»; reading taken: the custodians saw Khālid
 - 2026-12-22 · ledger · S6.197.01 — the date is printed «لخمس ليال من شهر رمضان», without the «بقين» of 6:196; reading taken: as printed, the full form cited from 6:196
 - 2026-12-22 · ledger · S6.196.20 — it is not marked whether «والذي ذكره غير واحد…» is still *al-Zahr*'s or al-Ṣāliḥī's; reading taken: attributed to neither
+
+## Wafd Banī Ḥanīfah
+
+- 2026-12-22 · ledger · S6.326.02 — the page does not mark where the quotation from *Zād al-Maʿād* and Ibn Isḥāq ends; reading taken: only the arrival of the delegation is attributed to them
+- 2026-12-22 · ledger · S6.326.16 — «وكان ذلك في آخر سنة عشر» does not say whose dating it is or what «ذلك» covers; reading taken: it dates the exchange of letters, no speaker named
+- 2026-12-22 · ledger · S6.327.01 — singular «قال: نعم» after a question to two envoys; reading taken: rendered as printed, the answering envoy not named
+- 2026-12-22 · ledger · S6.327.02 — print «أبو داود والطياليسي في مسنده»; reading taken: as printed
+- 2026-12-22 · ledger · S6.327.09 — print «إنك أرى» looks garbled; reading taken: sense of «وإني لأراك», the print not quoted in a note
+- 2026-12-22 · ledger · S6.327.11 — «وهذا أصح من حديث ابن إسحاق المتقدم»: the judge (al-Ṣāliḥī after «قلت», or a quoted work) and which report of Ibn Isḥāq are not stated; reading taken: no one named, "the earlier report of Ibn Isḥāq"
+- 2026-12-22 · ledger · S6.328.03 — Ḥanīfah's nasab «بن صعب بن بكر علي بن بكر» looks garbled, and he is called of al-Yaman; reading taken: as printed, the nasab better left out of the note
