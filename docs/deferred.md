@@ -1682,3 +1682,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Ḥubāb b. al-Mundhir
 - 2026-12-23 · ledger · I2.9.03 — the kunyah is printed «أبا عمر», Abū ʿUmar (the unrewritten note has Abū ʿAmr); reading taken: Abū ʿUmar, as printed
+- 2026-12-23 · verify · S4.24.01 — Ibn Saʿd's bearers of the Muhājirūn and al-Aws banners at Badr are contested on the same page (Abū al-Fatḥ: ʿAlī held that of the Muhājirūn; Saʿd b. Muʿādh was on guard); reading taken: only al-Ḥubāb's banner of al-Khazraj is given
