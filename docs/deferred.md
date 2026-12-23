@@ -1592,3 +1592,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S4.115.01 — his uncle is printed «قيس بن أبي بن كعب», where his own lineage has «أبي كعب»; reading taken: "Qays b. Ubayy b. Kaʿb b. al-Qayn", as printed
 - 2026-12-23 · fix · S 4:115 — the blind audit too reads «أبي بن كعب» as a likely slip for «أبي كعب»; no ruling covers it; reading taken: note unchanged, as printed
 - 2026-12-23 · fix · B 10:421 — ledger has no entry for al-Wāqidī's «ولم يتخلف أحد من الأنصار إلا بايع فيما نعلم»; reading taken: the note gives it beside the claim that some of the Anṣār did not pledge
+
+## Nusaybah bint Kaʿb
+- 2026-12-23 · ledger · I8.441.07 — «ابنها عباد بن تميم بن زيد», while I8.441.09 has «عبادة بن تميم» calling her his paternal aunt; reading taken: ʿAbbād is not called her son
+- 2026-12-23 · ledger · I8.442.02 — the second woman at al-ʿAqabah is printed «أم سبيع», elsewhere Umm Manīʿ (S3.203.03); reading taken: "Umm Subayʿ", as printed, not identified
+- 2026-12-23 · ledger · I8.441.04 — where Abū ʿUmar's words end (on narration from her) is not marked; reading taken: the narrators stated with no speaker named
