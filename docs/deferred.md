@@ -1648,3 +1648,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B11.25.01 — al-Bidāyah names her sons by ʿAlī as Yaḥyā and Muḥammad al-Aṣghar, others ʿAwn and Yaḥyā; reading taken: entered as printed
 - 2026-12-23 · rewrite · S11.42.13, S11.43.10, S11.45.03 — reports place Asmāʾ bint ʿUmays in Madīnah at Fāṭimah's wedding, and have Fāṭimah complain that Asmāʾ is marrying ʿAlī in Fāṭimah's lifetime, against her stay in al-Ḥabashah until Khaybar and her later marriage order; reading taken: the note leaves both out
 - 2026-12-23 · verify · S11.41.07 — al-Dūlābī's report from Asmāʾ bint ʿUmays on Fāṭimah's outfit at her marriage to ʿAlī has the same conflict with her stay in al-Ḥabashah; reading taken: the note leaves it out
+
+## Khubayb b. ʿAdī
+- 2026-12-23 · ledger · I2.226.12 — Ibn Abī Shaybah's report says al-Miqdād and al-Zubayr were sent to take Khubayb down, then «بعثه وحده» and continues in one man's first person; reading taken: entered as printed, "he sent him alone" with no one named
