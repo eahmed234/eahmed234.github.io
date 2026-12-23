@@ -1410,3 +1410,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.231.06 — the chain is printed «عن حرام بن هشام، عن أمية، عن خراش» (possibly a slip); reading taken: kept as printed
 - 2026-12-23 · ledger · I2.231.11 — the print has «خراش الكبي»; reading taken: al-Kaʿbī, as in the same entry's «الكعبي»
 - 2026-12-23 · fix · I 2:231, I 2:317 — the second man's first nisbah is printed «الكبي» at 2:231 and «الكلبي» in the cross-reference no. 2377 at 2:317; reading taken: the note omits it and says "a Khirāsh al-Salūlī"
+
+## ʿAbd al-Raḥmān b. Abī Bakr
+- 2026-12-23 · ledger · I4.274.01 — «وقيل عبد العزى» stands among the kunyahs though it is a name; reading taken: entry as printed, a note may give ʿAbd al-ʿUzzā only as "it is said", not as a kunyah
+- 2026-12-23 · ledger · I4.274.06 — the wording of the objection to Abū al-Faraj («كان مختارا لذلك … وخرج») is elliptical; reading taken: his not emigrating was by choice, as he had not accepted Islam with his household
+- 2026-12-23 · ledger · I4.274.09 — whether «وهو أسن ولد أبي بكر» falls under «يقال»; reading taken: kept under the hedge
+- 2026-12-23 · ledger · I4.276.05 — whether the account of his death continues ʿAbd al-ʿAzīz al-Zuhrī's report; reading taken: stated with no speaker named
