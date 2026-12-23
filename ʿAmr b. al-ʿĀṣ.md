@@ -30,7 +30,7 @@ role:
 battles:
   - "[[Ghazwat al-Khandaq|al-Khandaq]] (with Quraysh)"
   - "[[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] (commander)"
-death: 43 AH, on the sound view; a year earlier or later is also reported
+death: 43 AH, on the sound view; other years are also reported
 death_place: Egypt
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 4:537–541 (no. 5897)"
 ---
@@ -52,55 +52,55 @@ By his own account, there had been a time when no one hated the Messenger of All
 
 Quraysh sent him to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] in [[Abyssinia|al-Ḥabashah]] with gifts, to have the Muslims there handed over.[^s2.389][^s4.73] He threatened to destroy them by telling the king that they held ʿĪsā ﵇ to be a slave.[^s2.391] Al-Najāshī sent the envoys back disappointed.[^s4.73]
 
-He was in Abū Sufyān's caravan from al-Shām at the time of [[Ghazwat Badr al-Kubrā|Badr]], according to [[Ibn Isḥāq]].[^s4.18] Before [[Ghazwat Uḥud|Uḥud]], Quraysh sent him among others to call out the Arabs to war against the Prophet ﷺ, and they stirred them up and gathered them.[^s4.182] At [[Ghazwat al-Khandaq|al-Khandaq]] he was with the besieging army: [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁, sent into their camp, found him beside him.[^s4.388] When that army withdrew, ʿAmr and [[Khālid b. al-Walīd]] stayed behind as a rearguard with two hundred horsemen, for fear of pursuit.[^s4.389]
+He was in Abū Sufyān's caravan from al-Shām at the time of [[Ghazwat Badr al-Kubrā|Badr]].[^s4.18] Before [[Ghazwat Uḥud|Uḥud]], Quraysh sent him among others to call out the Arabs to war against the Prophet ﷺ, and they stirred them up and gathered them.[^s4.182] At [[Ghazwat al-Khandaq|al-Khandaq]] he was with the besieging army: [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁, sent into their camp, found him beside him.[^s4.388] When that army withdrew, ʿAmr and [[Khālid b. al-Walīd]] stayed behind as a rearguard with two hundred horsemen, for fear of pursuit.[^s4.389]
 
 ## Acceptance of Islam
-He accepted Islam before the Conquest, in Ṣafar of 8 AH, though other dates are given.[^i4.538] A man once asked him what had held him back so long, with such intelligence as his. He answered that he had been with people who had precedence over him, and that they rejected the Prophet ﷺ when he was sent. When they were gone and affairs came to his generation, they reflected and found a clear truth, and Islam entered his heart. Quraysh noticed his slowness in helping them against the Prophet ﷺ and sent a young man to dispute with him. ʿAmr argued that their superiority over Persia and Rome profited them nothing if it lay only in this world, where those nations surpassed them, and that what Muḥammad ﷺ said of resurrection and recompense must be true.[^i4.538][^i4.539]
+He accepted Islam before the Conquest, in Ṣafar of 8 AH, though other dates are given.[^i4.538] A man once asked him what had held him back so long, with such intelligence as his. He answered that he had been with people who had precedence over him, and that they rejected the Prophet ﷺ when he was sent. When they were gone and affairs came to his generation, they reflected and found a clear truth, and Islam entered his heart. Quraysh noticed his slowness in helping them against the Prophet ﷺ and sent a young man to dispute with him. ʿAmr argued that their superiority over Persia and Rome profited them nothing if it lay only in this world, where those nations surpassed them. It had by then entered his soul that what Muḥammad ﷺ said of resurrection and recompense was true.[^i4.538][^i4.539]
 
 His Islam is also connected with al-Ḥabashah. According to one account, he became a Muslim there at the hands of al-Najāshī.[^i4.538] According to another, with a good chain, he met [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ alone and accepted Islam. His companions then stripped him of everything he had, until Jaʿfar went with him to al-Najāshī and it was all returned.[^i4.539]
 
-He told how, before the Conquest, he set out for the Prophet ﷺ and met Khālid b. al-Walīd, who was coming from [[Makkah al-Mukarramah|Makkah]].[^i2.215] When he came to the Prophet ﷺ to pledge allegiance, he drew back his hand after the Prophet ﷺ had stretched out his own, saying that he wished to make a condition: that he be forgiven. The Prophet ﷺ replied: «أما علمت أن الإسلام يهدم ما كان قبله؟ وأن الهجرة تهدم ما كان قبلها؟ وأن الحج يهدم ما كان قبله؟» ("Did you not know that Islam demolishes what was before it, that the [[al-Hijrah ilā al-Madīnah|hijrah]] demolishes what was before it, and that the Hajj demolishes what was before it?").[^musl121] From then on no one was dearer or greater in his eyes than the Messenger of Allāh ﷺ; he could not bear to fill his eyes with him out of reverence, and could not have described him if asked.[^musl121]
+He told how, before the Conquest, he set out for the Prophet ﷺ and met Khālid b. al-Walīd, who was coming from [[Makkah al-Mukarramah|Makkah]].[^i2.215] When he came to the Prophet ﷺ to pledge allegiance, he drew back his hand after the Prophet ﷺ had stretched out his own, saying that he wished to make a condition: that he be forgiven. The Prophet ﷺ replied: «أما علمت أن الإسلام يهدم ما كان قبله؟ وأن الهجرة تهدم ما كان قبلها؟ وأن الحج يهدم ما كان قبله؟» ("Did you not know that Islam demolishes what was before it, that the [[al-Hijrah ilā al-Madīnah|hijrah]] demolishes what was before it, and that the Hajj demolishes what was before it?"). From then on no one was dearer or greater in his eyes than the Messenger of Allāh ﷺ; he could not bear to fill his eyes with him out of reverence, and could not have described him if asked.[^musl121]
 
 ## In the service of the Prophet ﷺ
 The Prophet ﷺ drew him near for his knowledge and courage.[^i4.539] ʿAmr said that from the time he and Khālid accepted Islam, the Prophet ﷺ held no one equal to them in his warfare.[^s11.343] He was also one of the Prophet's ﷺ scribes.[^s11.375]
 
 ### Dhāt al-Salāsil
-The Prophet ﷺ sent him in command of the army of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] in 8 AH, against a gathering of Quḍāʿah.[^bukh4358][^s6.167] ʿAmr asked for reinforcement, and the Prophet ﷺ sent [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and ʿUmar ﵃.[^i4.539][^s6.167] When ʿAmr insisted that he commanded them all, Abū ʿUbaydah obeyed him, and ʿAmr led the prayer.[^s6.167] He forbade the men to light fires despite the cold, and to pursue the enemy. On their return he explained that he had feared the enemy would see how few they were, or turn on the pursuers with reinforcements, and the Prophet ﷺ commended what he had done.[^s6.168][^s6.171]
+The Prophet ﷺ sent him in command of the army of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] in 8 AH, against a gathering of Quḍāʿah.[^bukh4358][^s6.167] ʿAmr asked for reinforcement, and the Prophet ﷺ sent [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and ʿUmar ﵃.[^i4.539][^s6.167] When ʿAmr insisted that he commanded them all, Abū ʿUbaydah obeyed him, and ʿAmr led the prayer.[^s6.167] He forbade the men to light fires despite the cold, and to pursue the enemy. He overran the enemy's country, and a gathering that he met at its farthest end was routed. On their return he explained that he had feared the enemy would see how few his men were, or turn on the pursuers with reinforcements, and the Prophet ﷺ commended what he had done.[^s6.168][^s6.171]
 
-One cold night he was in a state of major impurity and, fearing that bathing would kill him, performed *tayammum* and led the prayer. When asked, he cited the verse «ولا تقتلوا أنفسكم إن الله كان بكم رحيما» ("Do not kill yourselves; Allāh has been merciful to you", [[Sūrat al-Nisāʾ|al-Nisāʾ]] 29), and the Prophet ﷺ laughed; it has not been transmitted that he said anything to him.[^s6.170][^bukh344]
+One cold night he was in a state of major impurity and feared that bathing would kill him; he made *wuḍūʾ*, washed his private parts, performed *tayammum* and led the prayer. When asked about it, he cited the verse «ولا تقتلوا أنفسكم إن الله كان بكم رحيما» ("Do not kill yourselves; Allāh has been merciful to you", [[Sūrat al-Nisāʾ|al-Nisāʾ]] 29). The Prophet ﷺ laughed and did not reproach him, and is not reported to have said anything to him.[^s6.170][^bukh344]
 
-Having been placed over such men, ʿAmr thought that he must hold a special standing, and asked the Prophet ﷺ who was the most beloved of people to him. He answered [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; of men, her father; and then ʿUmar ﵄.[^musl2384][^s6.171] ʿAmr then fell silent, for fear of being placed last.[^s6.171]
+Having been placed over such men, ʿAmr thought that he must hold a special standing, and asked the Prophet ﷺ who was the most beloved of people to him. He answered [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; of men, her father; and then ʿUmar ﵄. He went on to name other men, and ʿAmr fell silent, for fear of being placed last.[^bukh4358][^musl2384][^s6.171]
 
 ### Suwāʿ and ʿUmān
-In Ramaḍān of 8 AH, during the campaign of the Conquest, the Prophet ﷺ [[Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ|sent him to demolish Suwāʿ]], the idol of [[Banū Hudhayl|Hudhayl]].[^s6.198]
+In Ramaḍān of 8 AH, during the campaign of the Conquest, the Prophet ﷺ [[Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ|sent him to demolish Suwāʿ]], the idol of [[Banū Hudhayl|Hudhayl]]. ʿAmr broke the idol and had its treasury house pulled down, finding nothing in it, and its custodian accepted Islam.[^s6.198]
 
 He also sent him to Jayfar and ʿAbd, the sons of al-Julandā, the two kings of ʿUmān. Both accepted Islam and left him free to deal with the *ṣadaqah* and to judge among them.[^s11.365] He was their governor still when the Prophet ﷺ died.[^i4.539][^s11.365]
 
 ## Merits
-Among the reports of his merit is the saying of the Prophet ﷺ: "The people accepted Islam, and ʿAmr b. al-ʿĀṣ believed."[^b11.159] It is also narrated from [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁ that the Prophet ﷺ said "ʿAmr b. al-ʿĀṣ is one of the righteous of Quraysh", in a chain of trustworthy men with a break in it. One version adds: "What an excellent household are ʿAbdullāh, Abū ʿAbdillāh and Umm ʿAbdillāh."[^i4.540]
+Among the reports of his merit is the saying of the Prophet ﷺ: "The people accepted Islam, and ʿAmr b. al-ʿĀṣ believed." Another is: "The two sons of al-ʿĀṣ are believers."[^b11.159] It is also narrated from [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁ that the Prophet ﷺ said "ʿAmr b. al-ʿĀṣ is one of the righteous of Quraysh", in a chain of trustworthy men with a break in it. One version adds: "What an excellent household are ʿAbdullāh, Abū ʿAbdillāh and Umm ʿAbdillāh."[^i4.540]
 
 In a report with a good chain, the Prophet ﷺ told him that he wished to send him at the head of an army, from which Allāh would bring him back safe with booty. ʿAmr said that he had not accepted Islam for wealth, and the Prophet ﷺ answered: "O ʿAmr, how good is sound wealth for the sound man." In another such report, when an alarm scattered the people of [[al-Madīnah al-Munawwarah|Madīnah]], ʿAmr followed the example of Sālim, the client of Abū Ḥudhayfah, who was in the mosque with his sword. The Prophet ﷺ held up "these two believing men" as an example of turning to Allāh and His Messenger in alarm.[^i4.540]
 
 ʿAmr testified that the Prophet ﷺ died loving two men, [[ʿAmmār b. Yāsir|ʿAmmār]] and [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵄.[^s11.401] A *mursal* report with a break in its chain has the Prophet ﷺ praying for blessing on ʿAmr, "for he loves You and loves Your Messenger".[^s11.241]
 
-ʿUmar said, on seeing him walk, that it was not fitting for Abū ʿAbdillāh to walk on the earth except as a commander; and on hearing a man stammer, that the Creator of that man and the Creator of ʿAmr was one. Al-Shaʿbī counted him among the four shrewdest Arabs in Islam, and said that he was the one for intricate problems. Qabīṣah b. Jābir said that he had seen no one clearer in Qurʾān, nobler in character, or whose inner self more resembled his outer.[^i4.539] He transmitted ḥadīths from the Prophet ﷺ.[^i4.539]
+He was one of the archers and champions of the Arabs.[^s11.365] ʿUmar said, on seeing him walk, that it was not fitting for Abū ʿAbdillāh to walk on the earth except as a commander; and whenever he heard a man stammer, he would say that the Creator of that man and the Creator of ʿAmr was one. Al-Shaʿbī counted him among the four shrewdest Arabs in Islam, and said that he was the one for intricate problems. Qabīṣah b. Jābir said that he had seen no one clearer in Qurʾān, nobler in character, or whose inner self more resembled his outer. He transmitted ḥadīths from the Prophet ﷺ.[^i4.539]
 
 ## After the Prophet ﷺ
 When [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ gathered commanders for al-Shām, ʿAmr was over the *ṣadaqāt* of Quḍāʿah; Abū Bakr wrote to him and sent him there among the commanders.[^b9.541][^b11.159] In ʿUmar's time he was one of the commanders of the armies in al-Shām, conquered Qinnasrīn, made terms with the people of Ḥalab, Manbij and Anṭākiyah, and was made governor of Filasṭīn.[^i4.539] He conquered Egypt and governed it under ʿUmar.[^i4.540]
 
-[[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ kept him on for a little, then replaced him with ʿAbdullāh b. Abī Sarḥ, his own brother through suckling, and on account of this the affair of ʿUthmān came to what is well known. ʿAmr remained without office until the *fitnah* between [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, when he joined Muʿāwiyah and managed his affair in the war until the matter of the two arbiters. He then marched to Egypt with an army that Muʿāwiyah equipped, and governed it for him from Ṣafar of 38 AH until his death.[^i4.540]
+[[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ kept him on for a little, then replaced him with ʿAbdullāh b. Abī Sarḥ, who was ʿUthmān's brother through suckling, and on account of this the affair of ʿUthmān came to what is well known. ʿAmr remained without office until the *fitnah* between [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, when he joined Muʿāwiyah and managed his affair in the war until the matter of the two arbiters.[^i4.540] He had been present at all Muʿāwiyah's engagements, at Ṣiffīn and elsewhere, and was himself one of the two arbiters.[^b11.159] He then marched to Egypt with an army that Muʿāwiyah equipped, and governed it for him from Ṣafar of 38 AH until his death.[^i4.540]
 
 ## Death
 As he lay dying he wept long and turned his face to the wall, while his son ʿAbdullāh reminded him of the good tidings the Prophet ﷺ had given him. ʿAmr described the three states he had been in: his enmity, his love of the Prophet ﷺ after Islam, and then the matters he had since been put in charge of, in which he did not know how he stood. He asked that no wailing woman and no fire accompany his body, that the earth be poured over him gently, and that those present stay by his grave for as long as it takes to slaughter a camel and share out its meat, so that he might have their company while he saw what he would answer the messengers of his Lord.[^musl121][^i4.541] In another report he asked for Allāh's pardon, saying that he had been commanded and had disobeyed, and in another he kept repeating, until he died, that he sought forgiveness and that there is no god but Him.[^b11.161]
 
-He died in Egypt in 43 AH.[^s11.365]
+He died in Egypt; the sound view is that this was in 43 AH.[^i4.540]
 
 ## Disputed points
 **The date of his Islam.** Besides Ṣafar of 8 AH, it is said that he accepted Islam between [[al-Ḥudaybiyah]] and [[Khaybar]].[^i4.538] It is also said to have been in the sixth year,[^s12.67] and al-Samhūdī places it in the fifth.[^s3.344]
 
 **His companion on the mission to al-Ḥabashah.** One account of the emigration pairs him with ʿUmārah b. al-Walīd.[^s2.389] Another pairs him with ʿAbdullāh b. Abī Rabīʿah and dates the mission after Badr.[^s4.73]
 
-**The year of his death and his age.** The sound view, affirmed by Ibn Yūnus and others, is 43 AH; a year earlier and a year later are also reported, and there are further views of six, eight or more years later.[^i4.540] He is said to have lived about ninety years, ninety, ninety-nine,[^i4.540] or about a hundred.[^s11.365] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that he outlived ʿUmar by twenty years and, from the report of his remembering ʿUmar's birth, which has a broken chain, reckons that he was about seven when ʿUmar was born.[^i4.540][^i4.541]
+**The year of his death and his age.** The sound view, affirmed by Ibn Yūnus and others, is 43 AH; a year earlier and a year later are also reported, and there are further views of six, eight or more years later.[^i4.540] The years 47, 48 and 51 are also given.[^b11.159][^b11.160] His age is given as about ninety, as ninety, as ninety-nine[^i4.540] and as about a hundred.[^s11.365] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that he outlived ʿUmar by twenty years and, from the report of his remembering ʿUmar's birth, which has a broken chain, reckons that he was apparently seven when ʿUmar was born.[^i4.540][^i4.541]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
@@ -117,7 +117,7 @@ He died in Egypt in 43 AH.[^s11.365]
 [^s2.389]: *Subul al-Hudā*, 2:389.
 [^s2.391]: *Subul al-Hudā*, 2:391.
 [^s3.344]: *Subul al-Hudā*, 3:344.
-[^s4.18]: *Subul al-Hudā*, 4:18.
+[^s4.18]: *Subul al-Hudā*, 4:18, from Ibn Isḥāq.
 [^s4.73]: *Subul al-Hudā*, 4:73, from Abū ʿUmar and, for the date, Ibn Shihāb in Abū Dāwūd.
 [^s4.182]: *Subul al-Hudā*, 4:182.
 [^s4.388]: *Subul al-Hudā*, 4:388.
@@ -131,7 +131,7 @@ He died in Egypt in 43 AH.[^s11.365]
 [^s11.343]: *Subul al-Hudā*, 11:343, from al-Ṭabarānī with trustworthy narrators.
 [^s11.365]: *Subul al-Hudā*, 11:365.
 [^s11.375]: *Subul al-Hudā*, 11:375.
-[^s11.401]: *Subul al-Hudā*, 11:401.
+[^s11.401]: *Subul al-Hudā*, 11:401, from Aḥmad and Aḥmad b. Manīʿ with narrators of the *Ṣaḥīḥ*.
 [^s12.67]: *Subul al-Hudā*, 12:67.
 [^i2.215]: *al-Iṣābah*, 2:215, from Ibn Isḥāq.
 [^i4.537]: *al-Iṣābah*, no. 5897 (4:537).
@@ -143,6 +143,6 @@ He died in Egypt in 43 AH.[^s11.365]
 [^i8.148]: *al-Iṣābah*, no. 11212 (8:148), the report of her Islam from Ibn Saʿd by a chain that includes al-Wāqidī.
 [^i8.462]: *al-Iṣābah*, 8:462–463, from Ibn Isḥāq.
 [^b9.541]: *al-Bidāyah wa-l-Nihāyah*, 9:541.
-[^b11.159]: *al-Bidāyah wa-l-Nihāyah*, 11:159, the saying from al-Tirmidhī.
+[^b11.159]: *al-Bidāyah wa-l-Nihāyah*, 11:159, the sayings from al-Tirmidhī and others.
 [^b11.160]: *al-Bidāyah wa-l-Nihāyah*, 11:160.
 [^b11.161]: *al-Bidāyah wa-l-Nihāyah*, 11:161.
