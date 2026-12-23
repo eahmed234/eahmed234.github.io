@@ -1,8 +1,8 @@
-# Sariyyat Khālid b. al-Walīd ilā Banī Jadhimah — *Ṣaḥīḥ al-Bukhārī* 3673, 4339, 7189; *Ṣaḥīḥ Muslim* 2541
+# Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah — *Ṣaḥīḥ al-Bukhārī* 3673, 4339, 7189; *Ṣaḥīḥ Muslim* 2541
 
 - pages read: K 3673 (5:8), K 4339 (5:160–161), K 7189 (9:73–74), M 2541 (4:1967–1968), each report in full.
 - taḥqīq: M 2541 has one editor's note (a gloss of «نصيف»), not ledgered.
-- feeds: Sariyyat Khālid b. al-Walīd ilā Banī Jadhimah, Khālid b. al-Walīd, ʿAbd al-Raḥmān b. ʿAwf
+- feeds: Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah, Khālid b. al-Walīd, ʿAbd al-Raḥmān b. ʿAwf
 - skipped: isnāds (except the narrating Companion); the chapter heading printed after K 4339.
 - unsettled: none in these reports. (K3673.01 — *Subul* 6:203 gives the account of the quarrel as al-Bukhārī's; the quarrel is in M 2541, not in K 3673 as printed.)
 
@@ -10,7 +10,7 @@
 
 ### K4339.01 · matn · plain
 > عن سالم، عن أبيه قال: «بعث النبي صلى الله عليه وآله وسلم خالد بن الوليد إلى بني جذيمة، فدعاهم إلى الإسلام
-Sālim reported from his father (Ibn ʿUmar): The Prophet ﷺ sent Khālid b. al-Walīd to Banū Jadhimah, and he called them to Islam.
+Sālim reported from his father (Ibn ʿUmar): The Prophet ﷺ sent Khālid b. al-Walīd to Banū Jadhīmah, and he called them to Islam.
 
 ### K4339.02 · matn · plain
 > فلم يحسنوا أن يقولوا: أسلمنا، فجعلوا يقولون: صبأنا صبأنا
@@ -34,7 +34,7 @@ Until, one day, Khālid ordered that each man of us kill his captive.
 
 ### K7189.01 · matn · plain
 > بعث النبي صلى الله عليه وآله وسلم خالد بن الوليد إلى بني جذيمة، فلم يحسنوا أن يقولوا: أسلمنا، فقالوا: صبأنا صبأنا، فجعل خالد يقتل ويأسر
-In another report from Ibn ʿUmar: the Prophet ﷺ sent Khālid b. al-Walīd to Banū Jadhimah; they did not manage to say "*aslamnā*", and said "*ṣabaʾnā, ṣabaʾnā*"; Khālid began killing and taking captives.
+In another report from Ibn ʿUmar: the Prophet ﷺ sent Khālid b. al-Walīd to Banū Jadhīmah; they did not manage to say "*aslamnā*", and said "*ṣabaʾnā, ṣabaʾnā*"; Khālid began killing and taking captives.
 
 ### K7189.02 · matn · plain
 > ودفع إلى كل رجل منا أسيره، فأمر كل رجل منا أن يقتل أسيره، فقلت: والله لا أقتل أسيري، ولا يقتل رجل من أصحابي أسيره

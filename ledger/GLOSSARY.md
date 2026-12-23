@@ -10,6 +10,7 @@ writers read this file first.
 | --- | --- | --- |
 | لم يلق كيدا | "met no fighting" | glossed «أي حربا» at *Subul al-Hudā* 4:14. A note that uses the rendering footnotes 4:14 once. |
 | المدينة | **Madīnah**, or al-Madīnah in a name; adjective *Madīnan*. Never Medina or Madinah, except as an alias in the frontmatter | the user's ruling |
+| بنو جذيمة | **Banū Jadhīmah**, with a long ī (not Jadhimah) | the user's ruling |
 | مكة | **Makkah**; adjective *Makkan*. Never Mecca, except as an alias in the frontmatter | the user's ruling |
 | الله | **Allāh**, also in translated speech ("O Allāh", "the Messenger of Allāh", "By Allāh"). Never Allah or God; "god" for an idol and "God-fearing" stay | the user's ruling |
 

@@ -96,7 +96,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 - [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā]] (Ramaḍān 8 AH) — *Obliteration of the Supreme Idol of Quraysh & Kinānah*
 - [[Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ]] (Ramaḍān 8 AH) — *Demolition of the Ancient Idol of Hudhayl*
 - [[Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt]] (Ramaḍān 8 AH) — *Demolition of the Ancient Coastal Sanctuary of Aws & Khazraj*
-- [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhimah]] (Shawwāl 8 AH) — *Yawm al-Ghumayṣāʾ & Restitution by ʿAlī b. Abī Ṭālib*
+- [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah]] (Shawwāl 8 AH) — *Yawm al-Ghumayṣāʾ & Restitution by ʿAlī b. Abī Ṭālib*
 - [[Ghazwat Ḥunayn]] (Shawwāl 8 AH) — *The Lesson against Pride in Numbers*
 - [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās]] (Shawwāl 8 AH) — *Rout of the Hawāzin Rearguard & Prophetic Prayer for the Ashʿarīs*
 - [[Ghazwat al-Ṭāʾif]] (Shawwāl 8 AH) — *The Siege of the Citadel, Ballistas, and Covenant of the Anṣār*

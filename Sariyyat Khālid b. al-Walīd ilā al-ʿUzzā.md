@@ -45,7 +45,7 @@ A black old woman then came out to him, naked, with dishevelled hair, throwing d
 
 ## Order of the expeditions
 
-[[Ibn Isḥāq]] and those who followed him placed this expedition after [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhimah|Khālid's expedition to Banū Jadhīmah]]. [[al-Wāqidī]], [[Ibn Saʿd]] and al-Balādhurī placed it before; *al-Mawrid* and *al-ʿUyūn* follow them, and *al-Ishārah* states this decisively.[^s6.196] According to more than one authority, among them al-Wāqidī and Ibn Saʿd, the expedition to al-ʿUzzā was at five nights of Ramaḍān and that to Banū Jadhīmah in Shawwāl of 8 AH.[^s6.197]
+[[Ibn Isḥāq]] and those who followed him placed this expedition after [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah|Khālid's expedition to Banū Jadhīmah]]. [[al-Wāqidī]], [[Ibn Saʿd]] and al-Balādhurī placed it before; *al-Mawrid* and *al-ʿUyūn* follow them, and *al-Ishārah* states this decisively.[^s6.196] According to more than one authority, among them al-Wāqidī and Ibn Saʿd, the expedition to al-ʿUzzā was at five nights of Ramaḍān and that to Banū Jadhīmah in Shawwāl of 8 AH.[^s6.197]
 
 The author of *al-Zahr* approved placing it before the expedition to Banū Jadhīmah. He objected that the Messenger of Allāh ﷺ had been angry with Khālid over the affair of Banū Jadhīmah, so that sending him on a mission afterwards is not plausible.[^s6.196] Al-Ṣāliḥī holds that if Ibn Isḥāq's order is sound, the explanation is that the Prophet ﷺ became pleased with Khālid and excused him for his exercise of judgement (*ijtihād*).[^s6.197]
 
