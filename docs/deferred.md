@@ -1084,3 +1084,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Muṣʿab b. ʿUmayr
 - 2026-12-23 · ledger · I6.98.05 — «أجوده خلة» is perhaps a misprint of «حلة»; reading taken: "the finest of them in *khullah*", nothing built on clothing
 - 2026-12-23 · ledger · I6.98.07 — «في الصحيح عن حبان» is perhaps «خباب», who narrates it at K 1276; reading taken: as printed, a note cites K 1276 for the report
+- 2026-12-23 · ledger · S4.66.01 — Abū ʿAzīz is printed «بن عمير بن هشام», against «هاشم» in Muṣʿab's nasab; reading taken: as printed, a note should give him no nasab beyond "b. ʿUmayr"
