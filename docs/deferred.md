@@ -1697,3 +1697,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.76.07 — «رمى حسان بأبيات» prints no object; reading taken: "Ḥassān aimed some verses (at him)", from the context of the flight
 - 2026-12-23 · ledger · I4.76.08 — «فبلغ ذلك عبد الله، فقدم فأسلم» may still be Saʿīd b. ʿAbd al-Raḥmān's report or Ibn Ḥajar's own; reading taken: stated without attributing it to either
 - 2026-12-23 · ledger · I4.77.01 — the print has «إني لمعتذر إليك من النبي … أسديت», where «من الذي» would be expected; reading taken: "what I did", and the hemistich is not to be quoted in Arabic
+- 2026-12-23 · verify · S5.251.01 — *Subul* prints «أحذ» ("scant"), *al-Iṣābah* 4:76 «أجد», in Ḥassān's verse; reading taken: the note translates "meagre", after *al-Iṣābah*, and does not quote the Arabic
