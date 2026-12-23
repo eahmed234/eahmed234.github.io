@@ -1160,3 +1160,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Salmān al-Fārisī
 - 2026-12-23 · ledger · I3.119.20 — the print has «أبو ربيعة الإيادي، عن أبي بريدة»; reading taken: Abū Buraydah, as printed
 - 2026-12-23 · ledger · I3.119.21 — the print has «سلمان بن المغيرة», possibly a slip for «سليمان»; reading taken: Salmān b. al-Mughīrah, as printed
+- 2026-12-23 · rewrite · S10.249.10 — whether «وليس بشيء» covers both sayings or only Islam in Makkah, and whose verdict it is; reading taken: applied to the Makkah report only, no speaker named

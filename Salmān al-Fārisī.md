@@ -7,6 +7,16 @@ aliases:
   - Salmān Ibn al-Islām
   - Abū ʿAbdillāh
 type: person
+kunya: Abū ʿAbdillāh
+epithet:
+  - Salmān al-Khayr
+  - Salmān Ibn al-Islām
+spouse: A woman of Kindah
+battles:
+  - "[[Ghazwat al-Khandaq]]"
+  - "[[Ghazwat al-Ṭāʾif]]"
+death_hijri: 36 or 37 AH; Ibn Ḥajar infers 33 or 32 AH
+primary_source: "*al-Iṣābah*, no. 3369 (3:118–120); *Ṣaḥīḥ al-Bukhārī*, nos. 1968, 3946–3948, 4897; *Ṣaḥīḥ Muslim*, nos. 2504, 2546; *Subul al-Hudā*, 4:364–365, 368; 5:385; 9:502, 504; 10:247–249; *al-Bidāyah*, 10:12–13, 243"
 tags:
   - person
   - sahabi
@@ -15,100 +25,98 @@ tags:
   - strategist
   - khandaq
   - unverified
-death: 36 AH (656 CE, al-Madāʾin, Iraq; buried in al-Madāʾin)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 370–375; vol. 4, pp. 364–366); [[al-Iṣābah]] (vol. 3, pp. 118–120, no. 3369)"
 ---
 
 # Salmān al-Fārisī (سلمان الفارسي) ﵁
-*Abū ʿAbdillāh al-Fārisī — Salmān al-Khayr, Salmān Ibn al-Islām, Architect of the Trench, Noble Son of the Prophetic Household*
 
-> [!NOTE] Classical Scholarly Provenance
-> This biography is anchored directly in ***[[Subul al-Hudā war-Rashād]]*** by **[[al-Ṣāliḥī]]** (vol. 3, pp. 370–375; vol. 4, pp. 364–366) and ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*** by **[[Ibn Ḥajar al-ʿAsqalānī]]** (vol. 3, pp. 118–120, entry no. 3369).
+*Abū ʿAbdillāh, called Salmān al-Khayr and Salmān Ibn al-Islām*
 
----
+Salmān al-Fārisī ﵁, Abū ʿAbdillāh, was the Persian Companion who advised the digging of the trench at [[al-Madīnah al-Munawwarah|Madīnah]] before [[Ghazwat al-Khandaq|the battle of al-Khandaq]].[^i3.118][^s4.364] He was also called Salmān al-Khayr and Salmān Ibn al-Islām.[^i3.118] He had set out in search of the Prophet ﷺ who was to be sent, was taken captive and was sold in Madīnah.[^i3.119] Ibn Ḥibbān held it an error to suppose that Salmān al-Khayr was a different man.[^i3.119]
 
-## 1. Lineage, Persian Origins, and The Quest for Divine Truth
+## Name and origin
 
-### Origins in Persia
-- **Name and Origin**: Originally named Mābah b. Būdh (or Bihbūd) in Persia (*al-Iṣābah*, 3:119). Born into an aristocratic Zoroastrian (*Majūsī*) household in Rāmhurmuz (or Jayy in Iṣfahān), where his father was the magistrate and chief of the village (*Subul al-Hudā*, 3:370; *al-Iṣābah*, 3:119).
-- **Kunyas and Titles**: Abū ʿAbdillāh; affectionately celebrated by the Companions as **«سَلْمَانُ الْخَيْرِ»** (*Salmān al-Khayr* — Salmān the Good) and **«سَلْمَانُ ابْنُ الْإِسْلَامِ»** (*Salmān Son of Islam*) (*al-Iṣābah*, 3:118).
-- **Marital Tie**: In Islam, he married a noblewoman from the Arabian tribe of Kindah (*tazawwaja imraʾatan min Kindah*) (*al-Iṣābah*, 3:119).
+Salmān said of himself, "I am from Rāmhurmuz."[^bukh3947] It is also said that his origin was Aṣbahān,[^i3.119] and in an account that [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ transmits from him he says that he was a Persian of Aṣbahān, from Jayy, the son of one of its *dihqāns* (landed chiefs).[^s10.247] It is said that his former name was Mābih b. Būd, for whom Ibn Mandah set out a lineage, and also that it was Bihbūd.[^i3.119]
 
-### The Perilous Journey Across the Levant
-Yearning for absolute truth, Salmān abandoned the fire-worship of his ancestors and escaped from his father’s estate. For years he traveled across the Near East, attaching himself to ascetic Christian bishops and hermits in Damascus, Mosul, Nisibis, and ʿAmmūriyyah (*Subul al-Hudā*, 3:370–372). 
+## Search for the true religion
 
-On his deathbed, his final Christian mentor in ʿAmmūriyyah informed him that no true exponent of pristine monotheism survived on earth, but that the time had arrived for the advent of the final Prophet in the land of Arabia, an exile to a palm-bearing territory between two volcanic tracts (*ḥarratān*). The monk imparted three infallible physical criteria:
-1. He accepts and eats of gifts (*hadiyyah*).
-2. He does not consume charity (*ṣadaqah*).
-3. Between his shoulder blades lies the physical Seal of Prophethood (*Khātam al-Nubuwwah*) (*Subul al-Hudā*, 3:372).
+Salmān's story has come down by many routes, among the soundest of them one from his own account recorded by Aḥmad, and its tellings differ in ways that are difficult to reconcile.[^i3.119] In the account through Ibn ʿAbbās, he was the dearest of creatures to his father, who kept him in the house as girls were kept, and he exerted himself in Magianism, tending the fire that was not allowed to die down.[^s10.247] One day he passed a church where Christians were praying and was pleased by their way. His father, fearing for him, put him in fetters, but he threw off the irons and went with the Christians to al-Shām.[^s10.248]
 
-### Enslavement in Arabia
-Salmān hired a passing caravan of [[Banū Kalb]] to guide him to Arabia. When they reached Wādī al-Qurā, the merchants betrayed him and sold him into slavery to a Jewish man, who later sold him to his cousin of Banū Qurayẓah in Yathrib (*Subul al-Hudā*, 3:372; *al-Iṣābah*, 3:119). Salmān passed through more than ten masters (*tadāwalahu biḍʿata ʿashara sayyidan*) during his long years of bondage (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 3:119).
+There he stayed with a bishop who was bad in his religion and kept for himself the charity that people gave. When the bishop died, Salmān showed them the hoarded wealth; they crucified the body and put a man of excellent religion in his place. This man, when dying, directed him to a man in al-Mawṣil, who in turn knew of no one following their way except a man in ʿAmmūriyah.[^s10.248] The man of ʿAmmūriyah told him that the time had come of a prophet who would be sent with the *ḥanīfī* religion of Ibrāhīm ﵇ and would emigrate to a land of palms. He had the seal of prophethood between his shoulders, and he ate of a gift but not of charity.[^s10.248]
 
----
+A party of Arabs of [[Banū Kalb|Kalb]] then carried Salmān to Wādī al-Qurā and sold him to a Jew. A man of [[Banū Qurayẓah]] bought him from this owner and brought him to Madīnah.[^s10.248] Salmān himself said that he had been passed from one master to another, some ten and more of them.[^bukh3946] He also said that the interval between ʿĪsā and Muḥammad ﵉ was six hundred years.[^bukh3948]
 
-## 2. Verification of the Prophetic Signs & Emancipation
+## Acceptance of Islam
 
-While tending date palms in Madīnah, Salmān heard of the arrival of the Messenger of Allāh ﷺ at Qubāʾ during **[[al-Hijrah ilā al-Madīnah]]** (*Subul al-Hudā*, 3:373).
+When the Prophet ﷺ had arrived, Salmān brought him something he had gathered, while he was at Qubāʾ with his Companions, and offered it as charity. The Prophet ﷺ told his Companions to eat and held back his own hand. After the Prophet ﷺ had moved on to Madīnah, Salmān brought him a gift, and he ate of it with his Companions.[^s10.249] Salmān then came to him as he was following a bier in [[Jannat al-Baqīʿ|Baqīʿ al-Gharqad]]. The Prophet ﷺ understood what he wanted and let his cloak fall; Salmān saw the seal, kissed it and wept. He told the Prophet ﷺ his whole story, which pleased him, and he wished his Companions to hear it.[^s10.249]
 
-Salmān tested the three criteria in precise sequence:
-1. **Charity**: At Qubāʾ, Salmān offered a dish of fresh dates, saying: *“This is charity (*ṣadaqah*) for you and your companions.”* The Prophet ﷺ instructed the Companions to eat, but kept his own hands back (*Subul al-Hudā*, 3:373). Salmān noted: *“This is the first sign.”*
-2. **Gift**: When the Prophet ﷺ entered Madīnah, Salmān brought another offering, saying: *“I observed that you do not consume charity; this is a gift (*hadiyyah*) to honor you.”* The Messenger of Allāh ﷺ placed his hand into the platter and ate alongside his Companions (*Subul al-Hudā*, 3:373). Salmān noted: *“This is the second sign.”*
-3. **The Seal of Prophethood**: Attending a funeral with the Prophet ﷺ at **[[Jannat al-Baqīʿ]]**, Salmān walked behind the Prophet ﷺ attempting to peer beneath his cloak. Divining his intent, the Messenger of Allāh ﷺ loosened his mantle from his back. Salmān beheld the sacred physical Seal of Prophethood between his shoulder blades. Overwhelmed with weeping, Salmān cast himself upon the Prophet's feet, kissing the Seal and recounting the entire epic of his search for truth (*Subul al-Hudā*, 3:373).
+## Emancipation
 
-### The Miraculous Emancipation Contract (*al-Kitābah*)
-Because of his bondage, Salmān was prevented from witnessing Badr and Uḥud (*al-Iṣābah*, 3:119). The Prophet ﷺ instructed him: *“Contract for your emancipation, O Salmān!”* 
+Slavery kept Salmān from [[Ghazwat Badr al-Kubrā|Badr]] and [[Ghazwat Uḥud|Uḥud]]. The Prophet ﷺ told him to contract with his owner for his freedom, and he did so on condition that he plant three hundred palm shoots and pay forty *ūqiyahs* of gold.[^s10.249] The Prophet ﷺ said, "Help your brother with palms," and the Companions contributed shoots. He set each one in the earth with his own hand, and not one of them died.[^s10.249] In another report he planted all of them but one, which [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ planted; all bore fruit within the year except that one, which the Prophet ﷺ then planted with his own hand, and it bore within its year.[^s9.502]
 
-His Jewish master demanded an onerous ransom: planting **three hundred date palm saplings** and paying **forty ounces (*ūqiyyah*) of pure gold** (*Subul al-Hudā*, 3:374). 
+For the gold, a man brought the Prophet ﷺ a piece the size of a hen's egg from one of the mines. The Prophet ﷺ turned it over on his tongue, gave it to Salmān and told him that Allāh would discharge his debt with it. Salmān said that had he weighed out the forty *ūqiyahs* from it, as much as he paid them would still have remained to him.[^s9.504]
 
-The Companions gathered the palm saplings, and the Messenger of Allāh ﷺ personally excavated the holes and planted every single shoot with his own hands; every palm took root and bore dates without a single sapling withering (*Subul al-Hudā*, 3:374). The Prophet ﷺ then provided a small nugget of gold the size of a pigeon’s egg from an expedition spoil, weighed it against the forty ounces, and miraculously settled the entire debt, securing Salmān’s freedom (*Subul al-Hudā*, 3:374).
+## Brotherhood with Abū al-Dardāʾ
 
----
+The Prophet ﷺ made Salmān and [[Abū al-Dardāʾ]] ﵁ brothers. Salmān visited him and found Umm al-Dardāʾ in shabby clothes; she explained that his brother had no need of this world. Abū al-Dardāʾ prepared food for him and said that he himself was fasting, but Salmān refused to eat unless his host did, and so he ate. At night Salmān twice told him to sleep when he rose to pray, and at the end of the night told him to rise, and they prayed. Salmān said to him, "Your Lord has a right over you, your self has a right over you and your family has a right over you; so give each who has a right his right." When Abū al-Dardāʾ mentioned this to the Prophet ﷺ, he said, "Salmān has spoken the truth."[^bukh1968] In this story the Prophet ﷺ also told Abū al-Dardāʾ, "Salmān has more understanding than you."[^i3.119]
 
-## 3. Fraternization & The Trench (*Ghazwat al-Khandaq*) (5 AH)
+## The trench and later campaigns
 
-Upon achieving freedom, the Messenger of Allāh ﷺ paired Salmān in fraternization (*al-muʾākhāh*) with **[[Abū al-Dardāʾ]]** ﵁ (*al-Iṣābah*, 3:119). The Prophet ﷺ later affirmed to Abū al-Dardāʾ:
-> «سَلْمَانُ أَفْقَهُ مِنْكَ!»
-> *"Salmān is more learned in jurisprudence than you!"* (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 3:119).
+Al-Khandaq was the first battle Salmān attended with the Prophet ﷺ, and he missed none after it.[^s10.249][^i3.119] He advised the trench, saying, "Messenger of Allāh, when we were in the land of Persia and feared the cavalry, we dug a trench around ourselves." The advice pleased the Muslims, who preferred to stay in Madīnah;[^s4.364] the Arabs had not been used to digging trenches around themselves.[^s4.364]
 
-### Architect of the Trench
-In Shawwāl 5 AH, when an unprecedented confederate army of ten thousand polytheists marched to annihilate Madīnah in **[[Ghazwat al-Khandaq]]**, Salmān stepped forward in the council of war and proposed a military strategy unknown to Arabian warfare:
-> «يَا رَسُولَ اللَّهِ، إِنَّا كُنَّا بِفَارِسَ إِذَا حُوصِرْنَا خَنْدَقْنَا عَلَيْنَا!»
-> *"O Messenger of Allāh! In Persia, whenever we were besieged by cavalry, we dug a trench around ourselves!"* (*Subul al-Hudā*, 4:364).
+Salmān was a strong man, and the [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] each claimed him as one of their own. The Messenger of Allāh ﷺ said, «سلمان من أهل البيت» ("Salmān is of the people of the house").[^s4.365] He was doing the work of ten men until Qays b. Abī Ṣaʿṣaʿah struck him with the evil eye and he was thrown to the ground. The Prophet ﷺ ordered that Qays be told to perform ablution for him, that Salmān wash with the water and that the vessel be turned over behind him. This was done, and it was as though he had been loosed from a tether.[^s4.365]
 
-The Prophet ﷺ enthusiastically endorsed his strategy, demarcating forty cubits for every ten men along the northern perimeter of Madīnah (*Subul al-Hudā*, 4:364–366). 
+When a rock that the picks could not break appeared in the trench, the Prophet ﷺ took the pick from Salmān, said "In the name of Allāh", and with one blow broke a third of it.[^s4.368] He described to Salmān what had been shown to him, and Salmān confirmed the description and bore witness that he was the Messenger of Allāh. The Prophet ﷺ told him that these were conquests that Allāh would grant after him, among them that of al-Shām, and Salmān later said, "All of this I have seen."[^s4.368]
 
-### "Salmān is from us, the People of the Household!"
-Salmān worked with tireless physical power, digging deep into the rocky earth. Marveling at his strength and virtue, a loving rivalry arose between the Emigrants and the Helpers (*Subul al-Hudā*, 4:365):
-- The Muhājirūn shouted: *“Salmān is from us!”*
-- The Anṣār shouted: *“Salmān is from us!”*
+At [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], when the Prophet ﷺ consulted his Companions, Salmān advised setting up a catapult against the fortress, as was done in the land of Persia. On the Prophet's ﷺ order he made one with his own hand and set it up against the fortress of [[al-Ṭāʾif]]; it was the first catapult used in Islam. It is also said that a catapult was brought by Yazīd b. Zamʿah, by al-Ṭufayl b. ʿAmr, or by Khālid b. Saʿīd.[^s5.385]
 
-Hearing their debate, the Messenger of Allāh ﷺ stepped between them and delivered the supreme declaration of spiritual ennoblement:
-> «سَلْمَانُ مِنَّا أَهْلَ الْبَيْتِ!»
-> *"Salmān is from us, the People of the Household!"* (*Subul al-Hudā*, 4:365; *al-Mustadrak*, no. 6541).
+## Merits
 
-He was also named by the Prophet ﷺ as one of the four whom Allāh specifically commanded him to love: ʿAlī, al-Miqdād, Abū Dharr, and Salmān (*al-Iṣābah*, 3:119).
+[[Abū Hurayrah]] ﵁ related that the Companions were sitting with the Prophet ﷺ when Sūrat al-Jumuʿah was sent down to him, with the words "and others of them who have not yet joined them" (62:3). Abū Hurayrah asked three times who these were. Salmān was among those present, and the Prophet ﷺ laid his hand on him and said, "Were faith at the Pleiades, men — or a man — of these would attain it."[^bukh4897] In another report from Abū Hurayrah, the Prophet ﷺ said that were the religion at the Pleiades, a man of Persia, or of the sons of Persia, would go to it until he reached it.[^musl2546]
 
----
+[[Abū Sufyān b. Ḥarb|Abū Sufyān]] once came upon Salmān, [[Ṣuhayb b. Sinān|Ṣuhayb]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵃ among a group, who said, "By Allāh, the swords of Allāh have not taken their due from the neck of the enemy of Allāh." [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ said, "Do you say this to the elder of [[Quraysh]] and their chief?" He then told the Prophet ﷺ, who said, "Abū Bakr, perhaps you have angered them. If you have angered them, you have angered your Lord." Abū Bakr went back and asked, "Brothers, have I angered you?" They answered, "No. May Allāh forgive you, brother."[^musl2504] This took place while Abū Sufyān was still an unbeliever, during the truce after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^musl2504b]
 
-## 4. Ascetic Governorship of al-Madāʾin & Demise
+The Prophet ﷺ is also reported to have said that Allāh loves four of his Companions, Salmān among them.[^i3.119] Salmān was a scholar and an ascetic.[^i3.119] Companions who narrated from him include [[Anas b. Mālik|Anas]], Kaʿb b. ʿUjrah, Ibn ʿAbbās and Abū Saʿīd ﵃; among the Successors who did so were Abū ʿUthmān al-Nahdī, Ṭāriq b. Shihāb and Saʿīd b. Wahb.[^i3.119]
 
-Following the conquest of Iraq, Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ appointed Salmān as the governor of al-Madāʾin (Ctesiphon), the ancient imperial capital of Persia (*Subul al-Hudā*, 3:375; *al-Iṣābah*, 3:119). 
+## After the Prophet's death
 
-Despite commanding a governor's stipend of five thousand dirhams, Salmān gave every single dirham away in charity to the poor (*al-Iṣābah*, 3:120). He refused imperial palace quarters, walked among the public wearing a patched cloak, and sustained himself entirely by plaiting date-palm fronds into baskets (*yansiju al-khawṣ*) to sell in the market for his daily sustenance (*al-Iṣābah*, 3:120).
+Salmān took part in the conquests of al-ʿIrāq and was given charge of al-Madāʾin.[^i3.119] In the crossing to al-Madāʾin he rode beside [[Saʿd b. Abī Waqqāṣ]] ﵁ through the water, and he was Saʿd's voice in summoning the people of the White Palace for three days, until they came down on the third.[^b10.12][^b10.13] In the year 32, after the Muslims were routed at Balanjar, he was with the party that withdrew by way of Jīlān and Jurjān.[^b10.243] When his stipend was paid he gave it away in charity; he wove palm leaves and ate from the earnings of his own hand.[^i3.120] He married a woman of Kindah.[^i3.119]
 
-### Passing and Legacy
-When death approached him in al-Madāʾin, Salmān wept. When asked why he wept, he replied: *"I do not weep out of love for this world, but because the Messenger of Allāh ﷺ took a pledge from us: 'Let the provision of any one of you from this world be like the provision of a traveler!' and behold all these vessels around me!"* His visitors looked around his chamber and found nothing except an ablution vessel and a prayer mat (*Subul al-Hudā*, 3:375).
+## Death and age
 
-He instructed his wife to sprinkle a pouch of musk around his deathbed, saying: *"There are beings who visit me now who do not eat food, but love fragrant scent."* 
+The year of Salmān's death is disputed: 36 according to Abū ʿUbayd, or 37 according to Khalīfah.[^i3.119] A report from Anas has [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ visiting him at the time of death. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] infers from this that Salmān died before Ibn Masʿūd, who died before the year 34, so that his death seems to have been in 33 or 32.[^i3.120]
 
-Salmān passed away in al-Madāʾin in **36 AH** (or 37 AH; and according to others shortly before Ibn Masʿūd) (*al-Iṣābah*, 3:119–120). Classical authorities noted his exceptional longevity, recording that he was among the longest-lived of all the Companions (*Subul al-Hudā*, 3:375; *al-Iṣābah*, 3:119).
+His age is also disputed. Al-ʿAbbās b. Yazīd reported the people of knowledge as saying that he lived 350 years, and that they had no doubt of 250.[^i3.119] Al-Dhahabī at first found all the statements indicating that he passed 250, but later concluded that he had not exceeded eighty. Ibn Ḥajar remarks that [[al-Dhahabī]] gave no basis for this, and thinks it was drawn from Salmān's part in the later conquests, his marriage and other signs of remaining vigour; if the reports of great age are established, he sees nothing to prevent such a departure from the ordinary course in Salmān's case.[^i3.119]
 
----
+It is also said that he lived to see ʿĪsā b. Maryam ﵉, or, according to another view, the legatee of ʿĪsā.[^i3.119] A further report has it that he met one of the disciples, and another that he accepted Islam in [[Makkah al-Mukarramah|Makkah]], which is dismissed as of no account.[^s10.249]
 
-## 5. Primary Source Citations
-1. **[[al-Ṣāliḥī]]**, Shams al-Dīn Muḥammad b. Yūsuf. *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād]]*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993:
-   - *Search for Truth, Meeting the Prophet, & Emancipation*: Vol. 3, pp. 370–375.
-   - *Ghazwat al-Khandaq & "Salmān minnā Ahl al-Bayt"*: Vol. 4, pp. 364–366.
-2. **[[Ibn Ḥajar al-ʿAsqalānī]]**. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995:
-   - *Biography, Virtues, Fraternization, & Demise*: Vol. 3, pp. 118–120, entry no. 3369.
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh1968]: *Ṣaḥīḥ al-Bukhārī*, no. 1968.
+[^bukh3946]: *Ṣaḥīḥ al-Bukhārī*, no. 3946.
+[^bukh3947]: *Ṣaḥīḥ al-Bukhārī*, no. 3947.
+[^bukh3948]: *Ṣaḥīḥ al-Bukhārī*, no. 3948.
+[^bukh4897]: *Ṣaḥīḥ al-Bukhārī*, no. 4897.
+[^musl2504]: *Ṣaḥīḥ Muslim*, no. 2504.
+[^musl2504b]: *Ṣaḥīḥ Muslim*, no. 2504, editor's note (taḥqīq).
+[^musl2546]: *Ṣaḥīḥ Muslim*, no. 2546.
+[^s4.364]: *Subul al-Hudā*, 4:364.
+[^s4.365]: *Subul al-Hudā*, 4:365.
+[^s4.368]: *Subul al-Hudā*, 4:368.
+[^s5.385]: *Subul al-Hudā*, 5:385, from Muḥammad b. ʿUmar.
+[^s9.502]: *Subul al-Hudā*, 9:502, from al-Bayhaqī.
+[^s9.504]: *Subul al-Hudā*, 9:504, from Aḥmad, Ibn Saʿd and al-Ḥākim.
+[^s10.247]: *Subul al-Hudā*, 10:247.
+[^s10.248]: *Subul al-Hudā*, 10:248.
+[^s10.249]: *Subul al-Hudā*, 10:249.
+[^i3.118]: *al-Iṣābah*, no. 3369 (3:118).
+[^i3.119]: *al-Iṣābah*, no. 3369 (3:119).
+[^i3.120]: *al-Iṣābah*, no. 3369 (3:120).
+[^b10.12]: *al-Bidāyah wa-l-Nihāyah*, 10:12.
+[^b10.13]: *al-Bidāyah wa-l-Nihāyah*, 10:13.
+[^b10.243]: *al-Bidāyah wa-l-Nihāyah*, 10:243.
