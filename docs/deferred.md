@@ -1316,3 +1316,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Quḥāfah
 - 2026-12-23 · ledger · I4.374.03 — the speaker «عبد الله» in al-Fākihī's report is not identified; reading taken: "ʿAbdullāh", no nasab
 - 2026-12-23 · ledger · I4.375.14 — age at death ninety-seven in the matn, seventy-seven in manuscript أ (I4.375.18); reading taken: ninety-seven, the variant cited as taḥqīq
+- 2026-12-23 · ledger · S5.232.04 — whose words «كانت من أصغر ولده» are (the author's report or Muḥammad b. ʿUmar's gloss); reading taken: stated with no attribution
+- 2026-12-23 · ledger · S5.233.11 — the speaker of «غيروه» in the Jābir report via al-Bayhaqī is not named after «قال»; reading taken: "He said", no speaker named
