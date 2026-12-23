@@ -1399,3 +1399,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Mundhir b. ʿAmr
 - 2026-12-23 · ledger · I6.171.03 — whether «استشهد يوم بئر معونة» is still Saʿd b. ʿAbd al-Ḥamīd's words; reading taken: entered separately, no speaker named (I6.171.04)
 - 2026-12-23 · ledger · I6.172.04 — nothing follows «قال:» after Ibn Mandah's chain through al-Suddī; reading taken: only that the story was brought out by that way
+- 2026-12-23 · verify · S6.59 — whether «فذلك قول رسول الله: أعنق ليموت» is still Muḥammad b. ʿUmar's words or the author's; reading taken: kept within al-Wāqidī's account

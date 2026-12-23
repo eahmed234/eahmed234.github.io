@@ -36,7 +36,7 @@ Al-Mundhir b. ʿAmr al-Sāʿidī ﵁ was a Companion of the [[al-Anṣār|Anṣ�
 
 ## Name and lineage
 
-He was al-Mundhir b. ʿAmr b. Khunays b. Ḥārithah b. Lawdhān b. ʿAbd Wudd b. Zayd b. Thaʿlabah b. al-Khazraj b. Sāʿidah b. Kaʿb b. al-Khazraj, al-Anṣārī al-Khazrajī al-Sāʿidī. Some leave Ḥārithah out of this lineage.[^i6.171] Al-Mundhir b. [[al-Zubayr b. al-ʿAwwām|al-Zubayr b. al-ʿAwwām]] was named after him.[^i6.171]
+He was al-Mundhir b. ʿAmr b. Khunays b. Ḥārithah b. Lawdhān b. ʿAbd Wudd b. Zayd b. Thaʿlabah b. al-Khazraj b. Sāʿidah b. Kaʿb b. al-Khazraj, al-Anṣārī al-Khazrajī al-Sāʿidī. Some leave Ḥārithah out of this lineage.[^i6.171] A child was given the name Mundhir after him,[^bukh4093] namely al-Mundhir b. [[al-Zubayr b. al-ʿAwwām]].[^i6.171]
 
 ## Al-ʿAqabah
 
@@ -50,13 +50,15 @@ He fought among the Muslims at [[Ghazwat Badr al-Kubrā|Badr]].[^s4.119][^i6.171
 
 ## Biʾr Maʿūnah
 
-In Ṣafar, at the head of thirty-six months from the [[al-Hijrah ilā al-Madīnah|hijrah]], al-Mundhir led the [[Maʾsāt Biʾr Maʿūnah|expedition to Biʾr Maʿūnah]].[^s6.57] People had come to the Prophet ﷺ asking for men to teach them the Qurʾān and the sunnah, and he sent seventy men of the Anṣār known as the Qurrāʾ.[^musl677] [[Ibn Isḥāq]] and Ibn ʿUqbah put their number at forty.[^s6.58][^s6.65] In the fuller account, Abū Barāʾ ʿĀmir b. Mālik, called *Mulāʿib al-Asinnah*, came to the Prophet ﷺ and, without accepting Islam, asked him to send a group of Companions with him. The Prophet ﷺ said that he feared the people of Najd for them, and Abū Barāʾ undertook to protect them.[^s6.57][^i6.172] The Prophet ﷺ sent a letter with them and appointed al-Mundhir their commander, and al-Mundhir set out with a guide from [[Banū Sulaym]] named al-Muṭṭalib.[^s6.58]
+In Ṣafar, at the head of thirty-six months from the [[al-Hijrah ilā al-Madīnah|hijrah]], al-Mundhir led the [[Maʾsāt Biʾr Maʿūnah|expedition to Biʾr Maʿūnah]].[^s6.57] People had come to the Prophet ﷺ asking for men to teach them the Qurʾān and the sunnah, and he sent seventy men of the Anṣār known as the Qurrāʾ.[^musl677] [[Ibn Isḥāq]] and Ibn ʿUqbah put their number at forty.[^s6.58][^s6.65] Ibn Ḥajar judged the figure of seventy in the Ṣaḥīḥ to be the sound one; the two have also been reconciled by taking the forty to be the leaders and the rest their followers.[^s6.65]
+
+In another account, Abū Barāʾ ʿĀmir b. Mālik, called *Mulāʿib al-Asinnah*, came to the Prophet ﷺ and, without accepting Islam, asked him to send a group of Companions with him. The Prophet ﷺ said that he feared the people of Najd for them, and Abū Barāʾ undertook to protect them.[^s6.57][^i6.172] The Prophet ﷺ sent a letter with them and appointed al-Mundhir their commander, and al-Mundhir set out with a guide from [[Banū Sulaym]] named al-Muṭṭalib.[^s6.58]
 
 At Biʾr Maʿūnah they made camp. Ḥarām b. Milḥān took the Prophet's ﷺ letter to ʿĀmir b. al-Ṭufayl, the son of Abū Barāʾ's brother, and was killed.[^s6.57][^s6.58] Banū ʿĀmir refused to break Abū Barāʾ's protection, so ʿĀmir called on clans of Sulaym, among them ʿUṣayyah, Riʿl and Dhakwān. They surrounded the Muslims in their camp, al-Mundhir among them, and the Muslims fought until they were killed.[^s6.58]
 
-According to [[al-Wāqidī]], al-Mundhir remained, and the attackers offered him safety. He answered that he would accept none until he had come to the place where Ḥarām had fallen. They let him go there and then withdrew their protection, and he fought them until he was killed.[^s6.59] Of this the Prophet ﷺ said «أعنق ليموت» ("he hastened on to die").[^s6.59] Al-Mundhir was known as *al-Muʿniq li-Yamūt*.[^i6.171][^i6.172]
+According to [[al-Wāqidī]], al-Mundhir remained, and the attackers offered him safety. He answered that he would accept none until he had come to the place where Ḥarām had fallen. They let him go there and then withdrew their protection, and he fought them until he was killed.[^s6.59] To this, in the same account, refer the Prophet's ﷺ words «أعنق ليموت» ("he hastened on to die").[^s6.59] Al-Mundhir was known as *al-Muʿniq li-Yamūt*.[^i6.171][^i6.172]
 
-Two Muslims who had been with the grazing animals then found their companions slain. One of them would not turn back from a place where al-Mundhir had been killed, and [[al-Ḥārith b. al-Ṣimmah]] ﵁, taken prisoner in the fight that followed, asked to be taken to where al-Mundhir and Ḥarām had fallen.[^s6.59]
+Two Muslims who had been with the grazing animals then found their companions slain. One of them said that he would not hang back from a place where al-Mundhir had been killed, and [[al-Ḥārith b. al-Ṣimmah]] ﵁, taken prisoner in the fight that followed, asked to be taken to where al-Mundhir and Ḥarām had fallen.[^s6.59]
 
 The Prophet ﷺ prayed for thirty mornings against those who had killed the men of Biʾr Maʿūnah.[^musl677][^bukh4091] [[Anas b. Mālik]] said that he had not seen him grieve over any expedition as he grieved over the seventy.[^musl677]
 
@@ -75,7 +77,7 @@ Al-Baghawī held that al-Mundhir transmitted nothing. Against this stands a repo
 [^i6.172]: *al-Iṣābah*, no. 8242 (6:172), from Mūsā b. ʿUqbah, al-Baghawī, Ibn Qāniʿ, Ibn al-Sakan and al-Dāraquṭnī.
 [^s3.204]: *Subul al-Hudā*, 3:204.
 [^s3.207]: *Subul al-Hudā*, 3:207.
-[^s3.365]: *Subul al-Hudā*, 3:365, the first account from Sunayd.
+[^s3.365]: *Subul al-Hudā*, 3:365, from Sunayd and al-Wāqidī.
 [^s3.367]: *Subul al-Hudā*, 3:367, Ibn Ḥajar's answer to the like objection.
 [^s3.368]: *Subul al-Hudā*, 3:368.
 [^s4.119]: *Subul al-Hudā*, 4:119.
@@ -84,4 +86,5 @@ Al-Baghawī held that al-Mundhir transmitted nothing. Against this stands a repo
 [^s6.59]: *Subul al-Hudā*, 6:59.
 [^s6.65]: *Subul al-Hudā*, 6:65.
 [^bukh4091]: *Ṣaḥīḥ al-Bukhārī*, no. 4091.
+[^bukh4093]: *Ṣaḥīḥ al-Bukhārī*, no. 4093.
 [^musl677]: *Ṣaḥīḥ Muslim*, no. 677.
