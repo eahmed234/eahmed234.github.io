@@ -767,6 +767,22 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Bakr al-Ṣiddīq
 - 2026-12-22 · fix · S 11:260 (S11.260.01) — «أنه أوحى أن يدفن», apparently «أوصى», and the closing «بين القبر والمنبر» repeats where ʿUmar prayed; reading taken: a report has it that he asked to be buried beside the Messenger of Allāh ﷺ, with no further place named
 - 2026-12-22 · fix · I 4:145, 4:150 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger for these pages): that it was Abū Bakr, not his father, who narrated from the Prophet ﷺ, and the sickness and death a year after the poisoned dish; reading taken: as the pages have them, in the note
+- 2026-12-22 · ledger · S11.251.04–.05 — where the words of «الشيخ» in *Tārīkh al-Khulafāʾ* end; reading taken: only the verdict is his, the sequel is entered without a speaker
+- 2026-12-22 · ledger · S11.251.12 — «أم الخير بنت صفر», apparently «صخر»; reading taken: Ṣafr, as printed
+- 2026-12-22 · ledger · S11.251.14 — «وقيل: مجهرا» beside Asmāʾ's children is unclear; reading taken: left in Arabic, not to be used
+- 2026-12-22 · ledger · S11.252.09 — «إلا أن يميني لم يصب العباس» is garbled; reading taken: rendered literally, not to be used
+- 2026-12-22 · ledger · S11.252.11, S11.253.01 — «فجلس إلى جنبه ثم اقتدى» does not say who followed whom; reading taken: no one named
+- 2026-12-22 · ledger · S11.253.03 — «قصة الدجال», absent from the parallel at 11:259; reading taken: as printed
+- 2026-12-22 · ledger · S11.253.05 — «أبي مليكة», «ابن أبي مليكة» at 11:259; reading taken: as printed on each page
+- 2026-12-22 · ledger · S11.253.07 — «لما توفي ... في مرضه», apparently his falling ill; reading taken: "in the illness of which he died"
+- 2026-12-22 · ledger · S11.257.11 — «فأخذ أبو بكر بذراعي عليّ»; reading taken: Arabic kept, whose arms not stated
+- 2026-12-22 · ledger · S11.258.02 — «ثم قال، فقال: عندكم فاغسلوه» is unclear; reading taken: he ordered them to wash him
+- 2026-12-22 · ledger · S11.258.14 — «أورد في الموارد», apparently «أوردني»; reading taken: no object supplied
+- 2026-12-22 · ledger · S11.258.16 — the report of Abū Saʿīd opens without its setting or speaker; reading taken: an unnamed speaker
+- 2026-12-22 · ledger · S11.259.03–.05 — corrupt words in the sermon («فاجيبوني», «علمائكم», «بأنصاركم»); reading taken: left as printed, only the clear clauses usable
+- 2026-12-22 · ledger · S11.259.08 — «وابن أبي مليكة يدرك أبا بكر», perhaps «لم يدرك»; reading taken: nothing said on whether he met Abū Bakr
+- 2026-12-22 · ledger · S11.260.02 — «ففزعت», apparently «فنزعت»; reading taken: Arabic kept
+- 2026-12-22 · ledger · S11.260.03 — «وتعقّب عن جابر» is unclear; reading taken: Arabic kept
 
 ## Abū Dujānah
 - 2026-12-22 · fix · I 2:500, S 4:244 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the year of al-Yamāmah (12, stated in Zayd b. al-Khaṭṭāb's entry) and whose meaning of *khalīl* the page explains; reading taken: as the pages have them, in the note
