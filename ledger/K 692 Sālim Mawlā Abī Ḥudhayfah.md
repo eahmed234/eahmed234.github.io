@@ -1,6 +1,6 @@
 # Sālim Mawlā Abī Ḥudhayfah — further passages (Ṣaḥīḥayn, *Subul*, *al-Bidāyah*)
 
-- pages read: K 692, 4000, 5088, 7175; M 1453, 1454; S 11:332–333; B 9:495.
+- pages read: K 692, 4000, 5088, 7175; M 1453, 1454; S 11:331–333; B 9:495.
 - taḥqīq: M 1453 (the scholars' views on suckling an adult).
 - feeds: Sālim Mawlā Abī Ḥudhayfah
 - skipped: isnāds; the other wordings of M 1453 that repeat the same exchange.
@@ -44,7 +44,23 @@ Editors: ʿĀʾishah and Dāwūd held that suckling an adult establishes the pro
 > أبى سائر أزواج النبي صلى الله عليه وآله وسلم أن يدخلن عليهن أحدا بتلك الرضاعة.
 (Umm Salamah:) The other wives of the Prophet ﷺ refused to let anyone come in to them by such suckling.
 
+### M1453.06 · matn · via
+> إنه يدخل عليك الغلام الأيفع الذي ما أحب أن يدخل علي. قال: فقالت عائشة: أما لك في رسول الله صلى الله عليه وآله وسلم أسوة؟ قالت: إن امرأة أبي حذيفة قالت
+(Umm Salamah to ʿĀʾishah:) "A boy nearing puberty comes in to you whom I would not wish to come in to me." ʿĀʾishah said: "Do you not have an example in the Messenger of Allāh ﷺ?" She said that the wife of Abū Ḥudhayfah had said (and she told the story).
+
+### M1454.02 · matn · via
+> مانرى هذا إلا رخصة أرخصها رسول الله صلى الله عليه وآله وسلم لسالم خاصة.
+(The other wives to ʿĀʾishah:) "We consider this nothing but a dispensation that the Messenger of Allāh ﷺ granted to Sālim in particular."
+
 ## Qurʾān and death
+
+### S11.331.01 · matn · via
+> «خذوا القرآن من أربعة: من عبد الله بن مسعود، وسالم مولى أبي حذيفة، ومعاذ بن جبل، وأبي بن كعب» زاد ابن عمر: لقد هممت أن أبعثهم إلى اليمن كما
+(From al-Ḥākim from Ibn ʿAmr, and Ibn ʿAsākir from Ibn ʿUmar:) "Take the Qurʾān from four …" Ibn ʿUmar added: "I had thought of sending them to al-Yaman, as"
+
+### S11.332.02 · matn · via
+> بعث عيسى ابن مريم الحواريين
+(continuing from 11:331) "ʿĪsā b. Maryam sent the disciples."
 
 ### S11.332.01 · matn · via
 > فعد من المهاجرين الخلفاء الأربعة، وطلحة، وسعدا وابن مسعود، وحذيفة وسالما
