@@ -1,7 +1,7 @@
 # Abū Qatādah at Dhū Qarad — Muslim no. 1807
 
 - pages read: M 1807 (the passage about Abū Qatādah and al-Akhram).
-- feeds: Abū Qatādah al-Anṣārī
+- feeds: Abū Qatādah al-Anṣārī, Muḥraz b. Naḍlah
 - skipped: the rest of Salamah's ḥadīth.
 - unsettled: none
 

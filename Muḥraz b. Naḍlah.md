@@ -6,60 +6,69 @@ tags:
   - person
   - sahabi
   - badri
-  - muhajir
   - martyr
-  - 6-ah
   - unverified
 aliases:
   - al-Akhram
+  - Qumayr
   - Muḥraz b. Naḍlah al-Asadī
   - Muhraz ibn Nadlah
   - Abu Nadlah
 kunya: Abū Naḍlah
 epithet: al-Akhram
-tribe: Banū Asad b. Khuzaymah
-confederacy: Banū ʿAbd Shams (ḥalīf)
+tribe: "[[Banū Asad]] b. Khuzaymah"
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
-  - "[[Ghazwat Uḥud]]"
-  - "[[Ghazwat al-Khandaq]]"
   - "[[Ghazwat Dhī Qarad]]"
-death: 6 AH (627 CE)
-death_place: Dhū Qarad (al-Ghābah)
-primary_source: "*al-Iṣābah*, 1:190 (no. 54); 5:582 (no. 7762); *Subul al-Hudā*, 5:97–98"
+death: "Killed on the expedition of Dhū Qarad, whose date is disputed: 6 AH, before al-Ḥudaybiyah; or three days before Khaybar"
+primary_source: "*al-Iṣābah*, no. 7762 (5:582); *Ṣaḥīḥ Muslim*, no. 1807; *Subul al-Hudā*, 5:97–98"
 ---
 
 # Muḥraz b. Naḍlah (محرز بن نضلة الأسدي)
-*Al-Akhram — The Hero of Badr and the Sole Martyr of Dhī Qarad*
+*Al-Akhram, horseman of the Messenger of Allāh ﷺ*
 
-## 1. Lineage & Confederacies
-His full genealogy is **Muḥraz b. Naḍlah b. ʿAbdillāh b. Murrah b. Kathīr b. Ghanam b. Dūdān b. Asad b. Khuzaymah al-Asadī** (*al-Iṣābah*, 5:582). He belonged to the noble northern tribe of **Banū Asad b. Khuzaymah** (*al-Iṣābah*, 5:582). 
+**Muḥraz b. Naḍlah al-Asadī**, known as al-Akhram and called the horseman of the [[Muḥammad b. ʻAbdullah|Messenger of Allāh]] ﷺ, was a Companion who fought at [[Ghazwat Badr al-Kubrā|Badr]] and was killed pursuing the raiders on the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^i1.190][^i5.582][^musl1807]
 
-His *kunyah* was **Abū Naḍlah**, and he was universally known among the Companions by the agnomen **al-Akhram** (and occasionally **Qumayr**) (*al-Iṣābah*, 1:190; 5:582). In pre-Islamic Makkah, he and his family entered into a formal confederacy (*ḥilf*) with the powerful Qurashī clan of **Banū ʿAbd Shams b. ʿAbd Manāf** (*al-Iṣābah*, 5:582).
+## Name and lineage
 
-## 2. Early Islam & Veteran Status at Badr
-Muḥraz was among the earliest converts to Islam in Makkah. He endured the persecutions of Quraysh and made the Hijrah to Madīnah (*al-Iṣābah*, 5:582). 
+He was Muḥraz b. Naḍlah b. ʿAbdillāh b. Murrah b. Kathīr b. Ghanm b. Dūdān b. Asad b. Khuzaymah al-Asadī, of [[Banū Asad]] b. Khuzaymah, and his *kunyah* was Abū Naḍlah.[^i5.582][^s5.104] He was called al-Akhram, and also Qumayr.[^s5.98]
 
-He achieved the supreme distinction of fighting alongside the Messenger of Allāh ﷺ at **[[Ghazwat Badr al-Kubrā]]** (2 AH), explicitly registered among the revered **[[Ahl Badr]]** by both **[[Mūsā b. ʿUqbah]]** and Ibn Isḥāq (*al-Iṣābah*, 5:582). He subsequently fought with valor at **[[Ghazwat Uḥud]]** (3 AH) and the Battle of the Trench (**[[Ghazwat al-Khandaq]]**) (5 AH) (*al-Iṣābah*, 5:582).
+## Badr
 
-## 3. Martyrdom at Ghazwat Dhī Qarad (6 AH)
-In 6 AH, when the raiders of Ghaṭafān ambushed the Prophet's camels at al-Ghābah, the alarm was sounded in Madīnah. Muḥraz b. Naḍlah was among the very first horsemen to ride out, mounted upon the celebrated warhorse of **[[ʿUkkāshah b. Miḥṣan]]** ﵁ named *al-Janāḥ* (*Subul al-Hudā*, 5:97).
+He is named among those present at Badr.[^i5.582][^s4.116]
 
-Galloping ahead into the dense acacia thickets of al-Ghābah, he linked up with **[[Salamah b. al-Akwaʿ]]** ﵁, who was pursuing the raiders on foot (*al-Iṣābah*, 5:582). Seeing that Muḥraz was separated from the main Madīnan cavalry, Salamah rushed forward and gripped the reins of his mount, pleading:
-> «يَا أَخْرَمُ، احْذَرْهُمْ لَا يَقْتَطِعُونَكَ قَبْلَ أَنْ يَلْحَقَ رَسُولُ اللهِ ﷺ وَأَصْحَابُهُ!»
-> *"O Akhram! Beware of them, lest they cut you off and encircle you before the Messenger of Allāh ﷺ and his companions catch up!"* (*al-Iṣābah*, 5:582; *Ṣaḥīḥ Muslim*).
+## Dhū Qarad
 
-Muḥraz turned to Salamah and delivered his immortal testament of faith:
-> «يَا سَلَمَةُ! إِنْ كُنْتَ تُؤْمِنُ بِاللهِ وَالْيَوْمِ الآخِرِ، وَتَعْلَمُ أَنَّ الْجَنَّةَ حَقٌّ، وَالنَّارَ حَقٌّ، فَلَا تَحُلْ بَيْنِي وَبَيْنَ الشَّهَادَةِ!»
-> *"O Salamah! If you truly believe in Allāh and the Last Day, and know that Paradise is real and the Fire is real, do not come between me and martyrdom!"* (*al-Iṣābah*, 5:582; *Subul al-Hudā*, 5:98).
+ʿAbd al-Raḥmān al-Fazārī raided the camels of the Messenger of Allāh ﷺ.[^musl1807] Muḥraz was among the horsemen who gathered to the Prophet ﷺ, who put [[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]] ﵁ in command of them and sent them after the raiders.[^s5.97]
 
-Salamah released the reins with tears in his eyes (*al-Iṣābah*, 5:582). Muḥraz spurred *al-Janāḥ* directly into the enemy ranks, colliding with the enemy commander, **ʿAbd al-Raḥmān b. ʿUyaynah al-Fazārī** (*al-Iṣābah*, 5:582). Muḥraz struck and hamstrung ʿAbd al-Raḥmān's horse. In the desperate melee, ʿAbd al-Raḥmān speared Muḥraz through the chest, and Muḥraz fell as a martyr upon the sand (*al-Iṣābah*, 5:582; *Subul al-Hudā*, 5:98).
+When the alarm came, a horse of Maḥmūd b. Maslamah was prancing in a walled garden at the sound of the other horses. Women of [[Banū ʿAbd al-Ashhal]] asked Muḥraz, addressing him as Qumayr, whether he would ride it and join the Messenger of Allāh ﷺ and the Muslims. He agreed, and it soon outstripped the other horses.[^s5.98]
 
-Moments later, **[[Abū Qatādah al-Anṣārī]]** ﵁ rode up, charged ʿAbd al-Raḥmān b. ʿUyaynah, speared him, and slew him over the body of Muḥraz (*al-Iṣābah*, 5:582; *Subul al-Hudā*, 5:98). 
+It is also reported that a day before he met the enemy he told of a vision in which heaven was opened for him until he reached the seventh heaven and then the Lote Tree of the Boundary, where he was told that this was his abode. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who was among the most skilled in interpreting dreams, told him to rejoice at the news of martyrdom.[^s5.98b]
 
-Ibn Isḥāq and classical authorities record that **Muḥraz b. Naḍlah was the sole Muslim martyr** of Ghazwat Dhī Qarad (*al-Iṣābah*, 6:479; *Subul al-Hudā*, 5:98). The Prophet ﷺ prayed over him and buried him where he fell at Dhū Qarad.
+[[Salamah b. al-Akwaʿ]] ﵁, who had been pursuing the raiders on foot, saw the horsemen of the Messenger of Allāh ﷺ coming through the trees, al-Akhram first, followed by [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ and then [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]] ﵁. Salamah took hold of al-Akhram's reins and warned him to beware of the raiders, lest they cut him off before the Messenger of Allāh ﷺ and his Companions arrived. He replied: "Salamah, if you believe in Allāh and the Last Day and know that Paradise is true and the Fire is true, do not stand between me and martyrdom." Salamah let him go.[^musl1807]
 
-## 4. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1, p. 190 (biography no. 54); vol. 5, p. 582 (biography no. 7762); vol. 6, p. 479.
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 5, pp. 97–98 (*al-Bāb al-Thālith wal-ʿIshrūn fī Ghazwat Dhī Qarad*).
-3. Imām Muslim, *Ṣaḥīḥ Muslim*, *Kitāb al-Jihād wal-Siyar* (Bāb Ghazwat Dhī Qarad).
+## Death
+
+Muḥraz met ʿAbd al-Raḥmān and disabled his horse, but ʿAbd al-Raḥmān speared him, killed him and moved to his horse. Abū Qatādah then overtook ʿAbd al-Raḥmān, speared him and killed him.[^musl1807][^i5.582] According to another report, Muḥraz reached the raiders, stood before them and told them to stop until the [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]] behind him caught up with them; one of them attacked and killed him, and the horse ran loose until it returned to its tether among Banū ʿAbd al-Ashhal.[^s5.98]
+
+## Disputed points
+
+[[Ibn Isḥāq]] said that no one but Muḥraz was killed that day. [[Ibn Hishām]] transmitted from more than one scholar that Waqqāṣ b. Mujazziz al-Mudlijī was also killed on the expedition.[^i6.479] The name is also given as Ibn Waqqāṣ b. Mujazziz.[^s5.104]
+
+The date of the expedition, and so of his death, is disputed. Ibn Isḥāq, [[al-Wāqidī]] and [[Ibn Saʿd]] placed it in 6 AH, before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. Al-Bukhārī held that it took place after al-Ḥudaybiyah, three days before [[Ghazwat Khaybar|Khaybar]].[^s5.106]
+
+## References
+- *Ṣaḥīḥ Muslim*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar al-ʿAsqalānī
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+
+[^musl1807]: *Ṣaḥīḥ Muslim*, no. 1807.
+[^i1.190]: *al-Iṣābah*, no. 56 (1:190).
+[^i5.582]: *al-Iṣābah*, no. 7762 (5:582); his presence at Badr from Mūsā b. ʿUqbah, Ibn Isḥāq and others.
+[^i6.479]: *al-Iṣābah*, 6:478–479.
+[^s4.116]: *Subul al-Hudā*, 4:116.
+[^s5.97]: *Subul al-Hudā*, 5:97, from Ibn Isḥāq.
+[^s5.98]: *Subul al-Hudā*, 5:98.
+[^s5.98b]: *Subul al-Hudā*, 5:98, from al-Wāqidī, from Ṣāliḥ b. Kaysān.
+[^s5.104]: *Subul al-Hudā*, 5:104.
+[^s5.106]: *Subul al-Hudā*, 5:106.
