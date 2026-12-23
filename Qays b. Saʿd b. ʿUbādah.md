@@ -67,7 +67,7 @@ When the Prophet ﷺ left al-Jiʿrānah in 8 AH, he sent Qays towards Yemen with
 
 Qays used to pray: "O Allāh, grant me wealth, for noble deeds are not made good except by wealth." A man who borrowed thirty thousand from him came to repay it, and Qays refused to take it.[^i5.360] Having sold land to [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] for ninety thousand, he had it proclaimed in Madīnah that whoever wanted a loan should come; he lent fifty thousand and gave away the rest. When he later fell ill and few visited him, he told his wife that the reason was what people owed him, and he sent each debtor his written bond as a gift.[^b11.355]
 
-Saʿd had divided his wealth among his children before leaving for al-Shām, and another child was born after his death. When Abū Bakr and ʿUmar asked Qays to give the child a share, he refused to alter what his father had done but gave up his own share to the child.[^b11.358]
+Saʿd had divided his wealth among his children before leaving for al-Shām, and another child was born after his death.[^b11.357] When Abū Bakr and ʿUmar asked Qays to give the child a share, he refused to alter what his father had done but gave up his own share to the child.[^b11.358]
 
 He was a man of sound judgement and was reckoned among the shrewd men of the Arabs, skilled in stratagem in war, brave and open-handed, and the undisputed noble of his people, as his father and grandfather had been.[^i5.360] When civil strife (*fitnah*) broke out, the shrewd men of the Arabs were counted as five: Muʿāwiyah, [[ʿAmr b. al-ʿĀṣ]], [[al-Mughīrah b. Shuʿbah]], Qays and ʿAbdullāh b. Budayl.[^b11.358] Qays said: "Were it not for Islam, I would have schemed a scheme the Arabs could not withstand."[^i5.361] He also said that had he not heard the Messenger of Allāh ﷺ say, "Scheming and deceit are in the Fire," he would have been one of the most scheming of this community.[^b11.358]
 
@@ -119,6 +119,7 @@ Khalīfah b. Khayyāṭ, [[al-Wāqidī]] and others held that Qays died in Madī
 [^b11.353]: *al-Bidāyah wa-l-Nihāyah*, 11:353.
 [^b11.354]: *al-Bidāyah wa-l-Nihāyah*, 11:354.
 [^b11.355]: *al-Bidāyah wa-l-Nihāyah*, 11:355–356, from ʿUrwah b. al-Zubayr.
+[^b11.357]: *al-Bidāyah wa-l-Nihāyah*, 11:357, from Abū Ṣāliḥ.
 [^b11.358]: *al-Bidāyah wa-l-Nihāyah*, 11:358, with the reports of al-Zuhrī and Hishām b. ʿAmmār.
 [^b11.359]: *al-Bidāyah wa-l-Nihāyah*, 11:359.
 [^b11.361]: *al-Bidāyah wa-l-Nihāyah*, 11:361, from ʿAmr b. Dīnār and others.
