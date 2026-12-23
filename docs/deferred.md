@@ -1239,3 +1239,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B9.566.01 — Yazīd «من ناحية القلب» at al-Yarmūk, against «على الميسرة» (B9.553.01); reading taken: both kept as printed, not reconciled
 - 2026-12-23 · ledger · B10.083.01 — «وليس في الكتب شيء»: which books is not said; reading taken: nothing of his is in "the Books"
 - 2026-12-23 · rewrite · I6.517.05 — ʿUmar puts him over Damascus at Muʿādh's death, while B10.082.03 has him govern it from its conquest; reading taken: both reported, not reconciled
+- 2026-12-23 · verify · B9.553.03 — in Isḥāq b. Bishr's account of al-Yarmūk the left wing is Qabāth b. Ashyam, against Yazīd in Khālid's array (B9.553.01); reading taken: both reported, not reconciled
