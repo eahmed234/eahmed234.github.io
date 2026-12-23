@@ -400,7 +400,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 
 ### Knights & Champions of Dhī Qarad
 - [[Abū Qatādah al-Anṣārī]] ﵁ — *Fāris Rasūlillāh ﷺ, horseman of the Messenger of Allāh at Dhū Qarad*
-- [[Muḥraz b. Naḍlah]] ﵁ — *al-Akhram; Badri champion and sole martyr of Dhī Qarad who chose martyrdom over safety*
+- [[Muḥraz b. Naḍlah]] ﵁ — *al-Akhram, horseman of the Messenger of Allāh ﷺ; present at Badr and killed on the expedition of Dhū Qarad*
 
 ### Companions & Sentry of Dhāt al-Riqāʿ
 - [[ʿAbbād b. Bishr]] ﵁ — *The luminous sentry of the defile who bore three arrows in prayer and hero of al-Yamāmah*

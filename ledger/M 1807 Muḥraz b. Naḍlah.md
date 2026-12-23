@@ -9,6 +9,10 @@
 > إِذَا عَبْدُ الرَّحْمَنِ الْفَزَارِيُّ قَدْ أَغَارَ عَلَى ظَهْرِ رَسُولِ اللَّهِ صلى الله عليه وآله وسلم
 Salamah: ʿAbd al-Raḥmān al-Fazārī had raided the camels of the Messenger of Allāh ﷺ.
 
+### M1807.35 · matn · plain
+> أَعْدُو عَلَى رِجْلَيَّ
+Salamah: (I followed the raiders) running on my own two feet.
+
 ### M1807.32 · matn · plain
 > حَتَّى رَأَيْتُ فَوَارِسَ رَسُولِ اللَّهِ صلى الله عليه وآله وسلم يَتَخَلَّلُونَ الشَّجَرَ. قَالَ: فَإِذَا أَوَّلُهُمْ الْأَخْرَمُ الْأَسَدِيُّ
 Salamah saw the horsemen of the Messenger of Allāh ﷺ coming through the trees, and the first of them was al-Akhram al-Asadī.
