@@ -49,7 +49,7 @@ The Prophet ﷺ said that he knew the voices of the company of the Ashʿarīs by
 
 ## Praise of the people of Yemen
 
-[[Abū Hurayrah]] ﵁ reported that the Prophet ﷺ said: "The people of Yemen have come to you; they are tenderer of heart and softer of heart. Faith is Yemeni and wisdom is Yemeni." In the same report he said that boasting and arrogance are among the owners of camels, and tranquillity and gravity among the people of sheep.[^bukh4388][^s6.274] In other reports they are "weaker of heart and tenderer of heart", and understanding (*fiqh*) is also called Yemeni,[^bukh4390][^musl52] meaning understanding in religion.[^musl52b] One report places boasting and arrogance among the *faddādūn*, the people of camel hair, toward the rising of the sun, and another has the words "the head of unbelief is toward the east".[^musl52] The *faddādūn* are those whose voices are loud over their tillage and cattle. It is also said that they are the owners of many camels, or camel drivers, cattlemen, donkey men and herdsmen, and that the word is the plural of *faddān*, the ploughing ox, its people being rough and harsh.[^s6.274]
+[[Abū Hurayrah]] ﵁ reported that the Prophet ﷺ said: "The people of Yemen have come to you; they are tenderer of heart and softer of heart. Faith is Yemeni and wisdom is Yemeni." In the same report he said that boasting and arrogance are among the owners of camels, and tranquillity and gravity among the people of sheep.[^bukh4388][^s6.274] In other reports they are "weaker of heart and tenderer of heart", and understanding (*fiqh*) is also called Yemeni,[^bukh4390][^musl52] meaning understanding in religion.[^musl52b] One report places boasting and arrogance among the *faddādūn*, the people of camel hair, toward the rising of the sun, and another has the words "the head of unbelief is toward the east".[^musl52] The *faddādūn* are those whose voices are loud over their tillage and cattle. It is also said that they are the owners of many camels, or camel drivers, cattlemen, donkey men and herdsmen. Another view reads the word with a single *dāl*, as the plural of *faddān*, the ploughing ox, whose people are rough and harsh.[^s6.274]
 
 Jubayr b. Muṭʿim reported that the Prophet ﷺ said: "The people of Yemen have come to you as though they were clouds, and they are the best of those on the earth." A man of the [[al-Anṣār|Anṣār]] asked: "Except us, O Messenger of Allāh?" He was silent, and the man asked again. The Prophet ﷺ then said faintly: "Except you."[^s6.274]
 
@@ -78,5 +78,5 @@ Abū Mūsā's report has the ship cast the party to al-Ḥabashah, from where th
 [^musl2502b]: *Ṣaḥīḥ Muslim*, no. 2502, editor's note (taḥqīq).
 [^s5.135]: *Subul al-Hudā*, 5:135.
 [^s5.136]: *Subul al-Hudā*, 5:136.
-[^s6.273]: *Subul al-Hudā*, 6:273, from ʿAbd al-Razzāq from Maʿmar; also from Ibn Saʿd, al-Bayhaqī and Aḥmad.
+[^s6.273]: *Subul al-Hudā*, 6:273: the report of the supplication at sea from ʿAbd al-Razzāq from Maʿmar; the report of Anas from Ibn Saʿd, al-Bayhaqī and Aḥmad.
 [^s6.274]: *Subul al-Hudā*, 6:274.
