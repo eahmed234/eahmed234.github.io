@@ -1132,3 +1132,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-23 · ledger · I2.106.01 — whether the sentences after «وقد ذكر ابن إسحاق قصة إسلامه مطولة» (brotherhood, Badr, the banner) are still Ibn Isḥāq's; reading taken: only the story of the Islam is attributed to him
 - 2026-12-23 · ledger · I2.106.17 — «حمزة بن زيد» in the chain, though the report goes on «قال حماد» (perhaps Ḥammād b. Zayd); reading taken: the name as printed
+- 2026-12-23 · ledger · S11.91.01 — «سيد» printed without «الشهداء» in the report's wording; reading taken: "the master", with the other wordings as printed
+- 2026-12-23 · ledger · S11.91.03 — «ابن عمر عن ابن عباس» as narrator, perhaps a slip for a collector; reading taken: as printed
+- 2026-12-23 · ledger · S11.91.05 — the report on al-Fajr 89:27 ends brokenly («قال حمزة: في»); reading taken: no statement that the verse came down about him
+- 2026-12-23 · ledger · S11.91.07 — «حمزة بن الراهب», perhaps a slip for Ḥanẓalah; reading taken: the name as printed
+- 2026-12-23 · ledger · S11.92.02 — who put whom into the grave, and who asked about the cloak; reading taken: "he", unnamed
+- 2026-12-23 · ledger · S11.92.09 — whom «وكانت أحسن فتاة في قريش» describes; reading taken: the daughter
