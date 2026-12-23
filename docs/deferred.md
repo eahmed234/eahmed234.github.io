@@ -786,6 +786,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.259.08 — «وابن أبي مليكة يدرك أبا بكر», perhaps «لم يدرك»; reading taken: nothing said on whether he met Abū Bakr
 - 2026-12-22 · ledger · S11.260.02 — «ففزعت», apparently «فنزعت»; reading taken: Arabic kept
 - 2026-12-22 · ledger · S11.260.03 — «وتعقّب عن جابر» is unclear; reading taken: Arabic kept
+- 2026-12-22 · fix · S 5:233 — ledger has no entry for the statement added after the blind audit: Jābir's report that ʿUmar took Abū Quḥāfah by the hand and brought him; reading taken: both accounts given in the note, the second with its chain verdict
 
 ## Abū Dujānah
 - 2026-12-22 · fix · I 2:500, S 4:244 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the year of al-Yamāmah (12, stated in Zayd b. al-Khaṭṭāb's entry) and whose meaning of *khalīl* the page explains; reading taken: as the pages have them, in the note
