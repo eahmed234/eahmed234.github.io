@@ -27,7 +27,7 @@ primary_source: "*al-Iṣābah*, 2:231 (no. 2238); *Subul al-Hudā*, 5:46, 57, 2
 # Khirāsh b. Umayyah (خراش بن أمية الخزاعي)
 *Envoy to Quraysh at al-Ḥudaybiyah, who shaved the head of the Prophet ﷺ*
 
-Khirāsh b. Umayyah al-Khuzāʿī ﵁ was a Companion whom the Prophet ﷺ sent to [[Quraysh]] in [[Makkah al-Mukarramah|Makkah]] at the time of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]],[^s5.46] and who shaved the Prophet's ﷺ head.[^i2.231]
+Khirāsh b. Umayyah al-Khuzāʿī ﵁ was a Companion whom the Prophet ﷺ sent to [[Quraysh]] in [[Makkah al-Mukarramah|Makkah]] at the time of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]],[^s5.46][^i2.231] and who shaved the Prophet's ﷺ head.[^i2.231]
 
 ## Lineage
 
@@ -41,7 +41,7 @@ Khirāsh was present at [[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]].[^i2.231
 
 When the Prophet ﷺ had settled at [[al-Ḥudaybiyah]], [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] came to him with men of [[Banū Khuzāʿah|Khuzāʿah]], Khirāsh among them.[^s5.43]
 
-The Prophet ﷺ then sent Khirāsh to Quraysh on a camel of his called al-Thaʿlab, to tell their nobles what he had come for. [[ʿIkrimah b. Abī Jahl]], who later became Muslim, hamstrung the camel, and they meant to kill Khirāsh, but the Aḥābīsh protected him. He barely made his way back, and told the Prophet ﷺ what he had met with.[^s5.46] The Prophet ﷺ then sent [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^i2.231]
+The Prophet ﷺ sent Khirāsh to Quraysh on a camel of his called al-Thaʿlab, to tell their nobles what he had come for. [[ʿIkrimah b. Abī Jahl]], who later became Muslim, hamstrung the camel, and they meant to kill Khirāsh, but the Aḥābīsh protected him, so they let him go. He barely made his way back, and told the Prophet ﷺ what he had met with.[^s5.46] The Prophet ﷺ then sent [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^i2.231]
 
 When the Prophet ﷺ had finished slaughtering his sacrifice, he went into a tent of red leather, called Khirāsh, and Khirāsh shaved his head. The hair was thrown onto a green acacia beside him, and the people took it from the tree and shared it among themselves.[^s5.57]
 
