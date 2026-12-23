@@ -47,7 +47,7 @@ The next day ʿAmr told him that they said a grave thing about ʿĪsā ﵇. Jaʿ
 
 ### The rising against him
 
-The Abyssinians then rose against him, saying that he had left their religion. He prepared ships for Jaʿfar and his companions in case he was defeated. He wrote on a sheet the testimony that there is no god but Allāh, that Muḥammad is His servant and messenger, and that ʿĪsā is His servant, messenger, spirit and word, and placed it inside his outer garment at the right shoulder. Laying his hand on it, he told his people that he bore witness that ʿĪsā was no more than "this", meaning what he had written, and they were satisfied. Later a man disputed his kingship; the Muslims prayed for the king, and [[al-Zubayr b. al-ʿAwwām]] ﵁ swam the Nile on an inflated waterskin to watch the battle and returned with news of his victory.[^s2.392]
+The Abyssinians then rose against him, saying that he had left their religion. He prepared ships for Jaʿfar and his companions in case he was defeated. He wrote on a sheet the testimony that there is no god but Allāh, that Muḥammad is His servant and messenger, and that ʿĪsā is His servant, messenger, spirit and word, and placed it inside his outer garment at the right shoulder. Laying his hand on it, he told his people that he bore witness that ʿĪsā was no more than "this", meaning what he had written, and they were satisfied. While the emigrants were staying with him, a man disputed his kingship; the Muslims prayed for the king, and [[al-Zubayr b. al-ʿAwwām]] ﵁ swam the Nile on an inflated waterskin to watch the battle and returned with news of his victory.[^s2.392]
 
 ### After Badr
 
@@ -55,13 +55,15 @@ When [[Ghazwat Badr al-Kubrā|Badr]] was won, the king sent for Jaʿfar and his 
 
 ## Islam and correspondence with the Prophet ﷺ
 
-Jaʿfar stayed with him, and the Negus and those who followed him accepted Islam at Jaʿfar's hands.[^i1.593] The Prophet ﷺ sent ʿAmr b. Umayyah to him with two letters, one calling him to Islam. The king placed the letter on his eyes, came down from his throne to sit on the ground in humility, and bore the testimony of truth, saying that he would come to the Prophet ﷺ if he could.[^s11.365] In his reply he affirmed what the Prophet ﷺ had said of ʿĪsā, testified that he was the Messenger of Allāh, stated that he had submitted to Allāh at Jaʿfar's hands, and said that he had sent his son Arīḥā and would come himself if told to.[^s2.395] He put the two letters in an ivory casket and said that al-Ḥabashah would continue in good as long as they remained there.[^s11.365] Whether he is the Negus to whom the Prophet ﷺ wrote is disputed (see below).
+Jaʿfar stayed with him, and the Negus and those who followed him accepted Islam at Jaʿfar's hands.[^i1.593] The Prophet ﷺ sent ʿAmr b. Umayyah to him with two letters, one calling him to Islam. The king placed the letter on his eyes, came down from his throne to sit on the ground in humility, and bore the testimony of truth, saying that he would come to the Prophet ﷺ if he could. He put the two letters in an ivory casket and said that al-Ḥabashah would continue in good as long as they remained there.[^s11.365]
+
+In another account, the Prophet ﷺ sent ʿAmr b. Umayyah to him concerning Jaʿfar and his companions, with a letter that called him to Islam and asked him to receive them as guests. In his reply the Negus affirmed what the Prophet ﷺ had said of ʿĪsā, testified that he was the Messenger of Allāh, stated that he had submitted to Allāh at Jaʿfar's hands, and said that he had sent his son Arīḥā and would come himself if told to.[^s2.394][^s2.395] Whether Aṣḥamah is the Negus to whom the Prophet ﷺ wrote is disputed (see below).
 
 [[ʿAmr b. al-ʿĀṣ]] is also reported to have accepted Islam at the Negus's hands while in al-Ḥabashah.[^i4.538]
 
 ## The marriage of Umm Ḥabībah
 
-The other letter asked him to marry [[Umm Ḥabībah]] ﵂, who was in his land, to the Prophet ﷺ.[^s11.194][^s11.365] His slave girl Abrahah brought her the news.[^s11.194] In the evening he summoned Jaʿfar and the Muslims, pronounced the testimony of faith, and announced that he had accepted the Prophet's ﷺ request and given her on his behalf a dower of four hundred dinars.[^s11.193][^s11.195] Khālid b. Saʿīd b. al-ʿĀṣ concluded the contract for her.[^s11.193] It is related that the king then sent her to the Prophet ﷺ with [[Shuraḥbīl b. Ḥasanah]].[^s11.196] The amount of the dower and the person who concluded the contract are disputed.[^s11.193]
+The other of the two letters asked him to marry [[Umm Ḥabībah]] ﵂, who was in his land, to the Prophet ﷺ.[^s11.194][^s11.365] His slave girl Abrahah brought her the news.[^s11.194] In the evening he summoned Jaʿfar and the Muslims, pronounced the testimony of faith, and announced that he had accepted the Prophet's ﷺ request and given her on his behalf a dower of four hundred dinars.[^s11.193][^s11.195] Khālid b. Saʿīd b. al-ʿĀṣ concluded the contract for her.[^s11.193] It is related that the king then sent her to the Prophet ﷺ with [[Shuraḥbīl b. Ḥasanah]].[^s11.196] The amount of the dower and the person who concluded the contract are disputed.[^s11.193]
 
 ## The return of the emigrants
 
@@ -79,7 +81,7 @@ al-Ṭabarī and others date his death to Rajab of 9 AH; it has also been said t
 
 ## Qurʾān
 
-al-Zuhrī reported having always heard from the scholars that the verses of al-Qaṣaṣ (28:52–55), "Those to whom We gave the Book before it", came down about the Negus and his companions. The same is related of the verses of al-Māʾidah (5:82–83), on those who say "We are Christians" as the nearest in affection to the believers, whose eyes overflow with tears when they hear what was sent down to the Messenger. It is also said that the verses of al-Qaṣaṣ came down about some twenty Christians who came to the Prophet ﷺ at [[Makkah al-Mukarramah|Makkah]], when word of him reached them from al-Ḥabashah, and believed in him.[^s2.421]
+al-Zuhrī reported having always heard from the scholars that the verses of al-Qaṣaṣ (28:52–55), "Those to whom We gave the Book before it", came down about the Negus and his companions. The same is related of the verses of al-Māʾidah (5:82–83), on those who say "We are Christians" as the nearest in affection to the believers, whose eyes overflow with tears when they hear what was sent down to the Messenger. It is also said that the verses of al-Qaṣaṣ came down about some twenty Christians who came to the Prophet ﷺ at [[Makkah al-Mukarramah|Makkah]], when word of him reached them from al-Ḥabashah, and believed in him; it is also said that these men were from Najrān.[^s2.421]
 
 ## Disputed points
 
