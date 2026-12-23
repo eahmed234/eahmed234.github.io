@@ -1,6 +1,6 @@
 # Abū Hurayrah — *Ṣaḥīḥ Muslim* nos. 2491, 2492, 2493 (4:1938–1941, 4:2298)
 
-- pages read: the reports of *Ṣaḥīḥ Muslim* nos. 2429, 2491, 2492, 2493 as printed by `audit.py --page M` (4:1886, 4:1938–1941, 4:2298), with the editors' notes printed with them.
+- pages read: the reports of *Ṣaḥīḥ Muslim* nos. 2429, 2491, 2492, 2493 as printed by `audit.py --page M` (4:1886, 4:1938–1941, 4:2298), with the editors' notes printed with them; no. 1780 (3:1405–1408) for Abū Hurayrah's presence at the Conquest.
 - taḥqīq: the editors' notes of nos. 2492 and 2493 that bear on a report are ledgered (tier taḥqīq).
 - feeds: Abū Hurayrah
 - skipped: isnāds; the report of ʿAbdullāh b. Jaʿfar at no. 2429 (4:1886, another subject); the editors' word glosses of no. 2491 (the door, the sound of feet and of water) and of «الأسواق» at no. 2492.
@@ -62,7 +62,17 @@ The Messenger of Allāh ﷺ said: O Allāh, make this little servant of Yours �
 
 ### M2491.13 · matn · plain
 > فما خلق مؤمن يسمع بي، ولا يراني، إلا أحبني
-(Abū Hurayrah said:) No believer has been created who hears of me, or sees me, but loves me.
+(Abū Hurayrah said:) No believer has been created who hears of me, without seeing me, but loves me.
+
+## The Conquest of Makkah (*Muslim* no. 1780)
+
+### M1780.04 · matn · plain
+> كنا مع رسول الله صلى الله عليه وآله وسلم يوم الفتح
+Abū Hurayrah said: We were with the Messenger of Allāh ﷺ on the day of the Conquest.
+
+### M1780.05 · matn · plain
+> يا أبا هريرة! ادع لي الأنصار
+The Messenger of Allāh ﷺ said: Abū Hurayrah, call the Anṣār to me.
 
 ### M2492.01 · matn · plain
 > إنكم تزعمون أن أبا هريرة يكثر الحديث عن رسول الله صلى الله عليه وآله وسلم. والله الموعد
