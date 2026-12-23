@@ -55,7 +55,7 @@ He thereby attained the immortal distinction of being the bearer of the very fir
 
 Abū Marthad fought heroically alongside his son Marthad at the Battle of Badr (**[[Ghazwat Badr al-Kubrā]]**), being among the foremost horsemen of **[[Ahl Badr]]** (*al-Iṣābah*, 7:305; 6:56). He witnessed **[[Ghazwat Uḥud]]**, **[[Ghazwat al-Khandaq]]**, and all other major campaigns of the Prophet ﷺ (*al-Iṣābah*, 7:305).
 
-His son, **[[Marthad b. Abī Marthad]]** ﵁, achieved martyrdom in 4 AH at the tragedy of al-Rajīʿ (**[[Sariyyat al-Rajīʿ]]**) while commanding the missionary reciters (*al-Iṣābah*, 6:56).
+His son, **[[Marthad b. Abī Marthad]]** ﵁, achieved martyrdom in 3 AH at the tragedy of al-Rajīʿ (**[[Sariyyat al-Rajīʿ]]**) while commanding the missionary reciters (*al-Iṣābah*, 6:56).
 
 Abū Marthad narrated directly from the Messenger of Allāh ﷺ. In *Ṣaḥīḥ Muslim*, Wāthilah b. al-Asqaʿ ﵁ reported from Abū Marthad that the Prophet ﷺ commanded:
 > «لَا تَجْلِسُوا عَلَى الْقُبُورِ، وَلَا تُصَلُّوا إِلَيْهَا!»
