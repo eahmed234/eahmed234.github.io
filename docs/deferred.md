@@ -1019,3 +1019,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.438.02 — «في ليال من شوال سنة عشر», era not stated on the page; reading taken: "the year ten", with no era named
 - 2026-12-23 · ledger · S2.453.12 — «هؤلاء عزر الناس» unclear and «هانئ وابن قبيصة» for Hāniʾ b. Qabīṣah; reading taken: the phrase is not to be used, the name follows 2:454
 - 2026-12-23 · ledger · S2.454.11 — «أتستحبون الله وتقدسونه», likely «أتسبحون»; reading taken: "glorify and sanctify"
+- 2026-12-23 · ledger · S2.463.10 — whose «قال:» introduces ʿĀʾishah's report on the two evil neighbours (and S2.470.02); reading taken: apparently al-Balādhurī, noted as such, no speaker named in the English
+- 2026-12-23 · ledger · S2.468.17 — print «أبي أن يخرج» for «أبى»; reading taken: ʿUqbah refused to go out
