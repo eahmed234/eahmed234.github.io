@@ -1256,3 +1256,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.5.10 — the chain is printed «عن أبيه جده»; reading taken: only the route through Yaḥyā b. ʿAbd al-Raḥmān b. Ḥāṭib is named
 - 2026-12-23 · ledger · S5.210.05 — where the woman was overtaken is printed differently (Rawḍat Khākh; «بالخليقة، خليقة بني أحمد»; Baṭn Rīm per Ibn ʿUqbah); reading taken: each stays with its own report, none preferred
 - 2026-12-23 · fix · S 5:223 — ledger has no entry for the heading of those the Prophet ﷺ ordered killed on the day of the Conquest, under which Sārah's entry (S5.225.01) falls; reading taken: the note cites 5:223 with 5:225
+
+## Abū Jahl (ʿAmr b. Hishām)
+- 2026-12-23 · ledger · S4.51.11 — the report from *al-Shifāʾ* has Abū Jahl cut off Muʿawwidh b. ʿAfrāʾ's hand, while S4.50.11 has ʿIkrimah strike Muʿādh b. ʿAmr's arm; reading taken: both kept, each with its own report
+- 2026-12-23 · ledger · S10.255.01 — the report of Hind b. Khadījah names only «أبي الحكم»; reading taken: not identified with Abū Jahl
