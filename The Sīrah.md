@@ -114,7 +114,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
   - [[Wafd Tujīb]] (9 AH) — *The Thirteen-Man Delegation bringing surplus Zakāt & the Youth of Banū Abdhā*
   - [[Wafd Bahrāʾ]] — *The delegation of Bahrāʾ from the Yemen, and the bowl of ḥays*
   - [[Wafd Kindah]] (10 AH) — *Arrival of the Silk-Clad Royal Horsemen under al-Ashʿath b. Qays*
-- [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman]] (Ramaḍān 10 AH) — *Conversion of Madhḥij and Hamdān in a Single Day*
+- [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman]] (second expedition in Ramaḍān) — *Hamdān's Islam on the first mission, Madhḥij's on the second*
 
 ### 4. The Culmination & Departure (10–11 AH)
 - [[Ḥajjat al-Wadāʿ]] (Dhū al-Ḥijjah 10 AH) — *The Farewell Pilgrimage & Universal Charter*

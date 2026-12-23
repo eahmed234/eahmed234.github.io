@@ -3,119 +3,106 @@ title: Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman
 arabic: سرية علي بن أبي طالب إلى اليمن
 aliases:
   - Expedition of Ali ibn Abi Talib to Yemen
-  - Islam of Hamdan and Madhhij
-  - إسلام همدان ومذحج
 type: event
 tags:
   - event
   - sariyyah
   - ali-b-abi-talib
   - yemen
-  - 10-ah
   - unverified
-date_hijri: Ramaḍān in the year ten AH (December 631 CE)
-location: "Yemen (territories of Madhḥij and Hamdān)"
+date_hijri: "Ramaḍān (second expedition; year not stated)"
+location: "Yemen"
 commanders_muslim:
-  - "[[ʿAlī b. Abī Ṭālib]] ﵁ (Supreme Commander)"
-  - "[[Buraydah b. al-Ḥuṣayb]] ﵁ (Officer in charge of spoils)"
-  - "[[Masʿūd b. Sinān al-Sulamī]] ﵁ (Bearer of the battle standard)"
-commanders_enemy:
-  - Chieftains and warriors of Madhḥij
-forces_muslim: 300 cavalrymen (*Subul al-Hudā*, 6:238)
-forces_enemy: Armed confederation of Madhḥij (*Subul al-Hudā*, 6:238)
-casualties_muslim: None
-casualties_enemy: Twenty enemy combatants slain in the initial skirmish; tribal chiefs surrendered and accepted Islam (*Subul al-Hudā*, 6:238)
-outcome: Decisive Muslim triumph; conversion of Madhḥij and Hamdān to Islam in a single day; collection of legal Zakāt and tribute; joining the Prophet ﷺ at the Farewell Pilgrimage in Makkah
-primary_source: "*Subul al-Hudā*, 6:238–240; *al-Iṣābah*, 4:269"
+  - "[[ʿAlī b. Abī Ṭālib]] ﵁"
+adversaries: "Madhḥij (second expedition)"
+standard_bearer: "[[Masʿūd b. Sinān al-Sulamī]] ﵁"
+forces_muslim: "300 horsemen (second expedition)"
+casualties_enemy: "20 killed (second expedition)"
+outcome: "Hamdān accepted Islam (first mission); Madhḥij were routed and then accepted Islam (second expedition)"
+primary_source: "*Subul al-Hudā*, 6:235–239; *Ṣaḥīḥ al-Bukhārī*, nos. 4349–4352"
 ---
 
 # Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman (سرية علي بن أبي طالب إلى اليمن)
-*The Expedition of ʿAlī b. Abī Ṭālib to Yemen — The Conversion of Madhḥij and Hamdān, the Sublime Investiture, and the Renowned Hadith of Guidance*
+*The expeditions of ʿAlī b. Abī Ṭālib to Yemen*
 
-> [!NOTE] Scholarly Provenance & Primary Source
-> This master entry is derived strictly from *Subul al-Hudā*, Volume 6, *al-Bāb al-Thānī wal-Sabʿūn fī Sariyyat ʿAlī b. Abī Ṭālib rḍy Allāh taʿālā ʿanhu ilā al-Yaman al-Marrah al-Thāniyah* (pp. 238–240), synthesizing the transmissions of [[al-Wāqidī]] and [[Ibn Saʿd]], alongside the sound narrations of *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*, cross-referenced with *al-Iṣābah*, 4:269.
+The Prophet ﷺ sent [[ʿAlī b. Abī Ṭālib]] ﵁ to Yemen twice.[^s6.236] On the first mission ʿAlī took the place of [[Khālid b. al-Walīd]] ﵁, whose six months of calling the people to Islam had not been answered, and all of Hamdān accepted Islam.[^s6.235] On the second, in Ramaḍān, he led three hundred horsemen against Madhḥij, a tribe of Yemen; they were routed, then accepted Islam, and ʿAlī rejoined the Prophet ﷺ at [[Makkah al-Mukarramah|Makkah]] during the pilgrimage.[^s6.238][^s6.239]
 
----
+## The first mission
 
-## 1. Context & The Prophetic Investiture
+The Prophet ﷺ sent Khālid to the people of Yemen to call them to Islam. [[al-Barāʾ b. ʿĀzib]] ﵁, who went with him, related that they stayed six months without a response. The Prophet ﷺ then sent ʿAlī in Khālid's place, ordering him to send Khālid back.[^s6.235] Those of Khālid's men who wished could stay on with ʿAlī; al-Barāʾ stayed, and gained a number of *ūqiyahs*.[^bukh4349]
 
-Prior to the deployment of ʿAlī ﵁, **[[Khālid b. al-Walīd]]** ﵁ had spent six months in Yemen inviting the tribes to Islam, but they had remained hesitant (*Subul al-Hudā*, 6:238).
+As ʿAlī's force drew near, the people came out to meet them. ʿAlī led the prayer, drew his men up in a single rank, went forward and read out the letter of the Messenger of Allāh ﷺ, and all of Hamdān accepted Islam. When the Prophet ﷺ read ʿAlī's letter reporting it, he prostrated, then raised his head and said twice: "Peace be upon Hamdān."[^s6.235]
 
-In the blessed month of Ramaḍān in the year ten AH, the Messenger of Allāh ﷺ resolved to dispatch his cousin and son-in-law, **[[ʿAlī b. Abī Ṭālib]]** ﵁, ordering him to encamp at Qanāh until his forces fully assembled (*Subul al-Hudā*, 6:238).
+In another report, the Prophet ﷺ sent two armies to Yemen, one under ʿAlī and the other under Khālid, with ʿAlī to command if there was fighting. ʿAlī took a fortress and took a girl from it, and Khālid sent al-Barāʾ to the Prophet ﷺ with a letter about this. The Prophet's ﷺ colour changed as he read it, and he asked al-Barāʾ: "What do you think of a man who loves Allāh and His Messenger, and whom Allāh and His Messenger love?"[^s6.235]
 
-The Prophet ﷺ personally conducted a ceremonial military investiture (*Subul al-Hudā*, 6:238):
-- He tied a white banner (*liwāʾ*) with his own hands, took his turban, folded it into a square, fastened it to the head of the spear, and handed it to ʿAlī.
-- He wound a turban around ʿAlī's head with three turns (*thalāthata akwār*), leaving an arm's length draped in front of him and a span behind him.
+### Buraydah's complaint
 
-The Prophet ﷺ then commanded him:
-> «امْضِ وَلَا تَلْتَفِتْ!»
-> *"March forth, and do not turn back!"* (*Subul al-Hudā*, 6:238).
+The Prophet ﷺ sent ʿAlī to Khālid to take the fifth of the booty. [[Buraydah b. al-Ḥuṣayb|Buraydah]] ﵁ disliked ʿAlī, and when he saw that ʿAlī had bathed, he pointed it out to Khālid. On reaching the Prophet ﷺ he mentioned it, and was asked: "Buraydah, do you hate ʿAlī?" He said that he did, and the Prophet ﷺ said: "Do not hate him, for his share of the fifth is more than that."[^bukh4350]
 
-ʿAlī asked: "O Messenger of Allāh, what shall I do?" 
+In a fuller account, Khālid had written asking for someone to take the fifth of the captives, among whom was a servant girl, one of the best of them. ʿAlī set aside the fifth, divided the rest, and chose a captive woman for himself. When Buraydah questioned him, he answered that the girl had fallen in the fifth, then to the family of Muḥammad ﷺ, then to the family of ʿAlī, and that he had had relations with her.[^s6.235][^s6.236] In one report the Prophet's ﷺ face reddened and he said: "Whoever's *walī* I am, ʿAlī is his *walī*"; in another: "Do not speak against ʿAlī, for he is of me and I am of him, and he is your *walī* after me." Buraydah said that no one was then dearer to him than ʿAlī.[^s6.236]
 
-The Prophet ﷺ delivered the supreme code of Islamic warfare and daʿwah:
-> «إِذَا نَزَلْتَ بِسَاحَتِهِمْ فَلَا تُقَاتِلْهُمْ حَتَّى يُقَاتِلُوكَ، وَادْعُهُمْ إِلَى أَنْ يَقُولُوا لَا إِلَٰهَ إِلَّا اللَّهُ مُحَمَّدٌ رَسُولُ اللَّهِ؛ فَإِنْ قَالُوا نَعَمْ فَمُرْهُمْ بِالصَّلَاةِ، فَإِنْ أَجَابُوا فَمُرْهُمْ بِالزَّكَاةِ، فَإِنْ أَجَابُوا فَلَا تَبْغِ مِنْهُمْ غَيْرَ ذَٰلِكَ!
-> 
-> فَوَاللَّهِ، لَأَنْ يَهْدِيَ اللَّهُ بِكَ رَجُلًا وَاحِدًا خَيْرٌ لَكَ مِمَّا طَلَعَتْ عَلَيْهِ الشَّمْسُ أَوْ غَرَبَتْ!»
-> 
-> *"When you alight in their territory, do not fight them until they fight you! Call them to testify that there is no god but Allāh and that Muḥammad is the Messenger of Allāh. If they accept, command them to perform the prayer; if they comply, command them to pay the zakāt; and if they agree, seek nothing further from them!*
-> 
-> *For by Allāh, that Allāh should guide through you a single man is better for you than everything upon which the sun rises or sets!"* (*Subul al-Hudā*, 6:238).
+## The second expedition
 
----
+### Setting out
 
-## 2. The Clash with Madhḥij & The Victory
+The Prophet ﷺ sent ʿAlī to Yemen in Ramaḍān.[^s6.238] He ordered him to camp at Qanāh, one of the valleys of [[al-Madīnah al-Munawwarah|Madīnah]], until his companions had all assembled.[^s6.238][^s6.239] He tied a banner for him, took his turban, wound it doubled and square, set it at the head of the spear and handed it to him, and with his own hand put on ʿAlī a turban of three windings, leaving a cubit of it hanging in front and a span behind. He told him: "Go forward and do not turn around."[^s6.238]
 
-ʿAlī b. Abī Ṭālib ﵁ set out at the head of three hundred cavalrymen—the first Muslim cavalry ever to ride deep into those southern lands (*Subul al-Hudā*, 6:238). 
+ʿAlī asked what he should do. The Prophet ﷺ told him not to fight the people when he reached their land until they fought him, and to call them to testify that there is no god but Allāh and that Muḥammad is the Messenger of Allāh. If they agreed he was to command them to pray, and if they responded, to pay the *zakāh*; if they did that, he was to seek nothing else from them. "By Allāh," he said, "that Allāh should guide one man through you is better for you than all that the sun has risen or set upon."[^s6.238]
 
-He placed **[[Buraydah b. al-Ḥuṣayb]]** ﵁ in charge of collecting and securing any acquired spoils (*Subul al-Hudā*, 6:238). 
+### Madhḥij
 
-Upon encountering the assembled host of **Madhḥij**, ʿAlī ﵁ invited them to Islam. They refused obstinately, shooting arrows and hurling stones at the Muslim detachment (*Subul al-Hudā*, 6:238). 
+ʿAlī set out with three hundred horsemen, the first horses to enter that country. On reaching the nearest part of the district of Madhḥij that he was making for, he spread out his companions, who brought back booty, captive women and children, camels, sheep and other things. ʿAlī put Buraydah b. al-Ḥuṣayb al-Aslamī in charge of the spoils, which were gathered to him before any host of the enemy had been met.[^s6.238]
 
-Seeing their insistence on war, ʿAlī drew up his ranks and handed the battle standard to **[[Masʿūd b. Sinān al-Sulamī]]** ﵁ (*Subul al-Hudā*, 6:238). A champion of Madhḥij stepped forth challenging for single combat; al-Aswad b. Khuzāʿī emerged from the Muslim ranks, slew the challenger in duel, and seized his arms (*Subul al-Hudā*, 6:238).
+ʿAlī then met their host and called them to Islam, but they refused and attacked his companions with arrows and stones. Seeing that they wanted only to fight, he drew up his men in ranks and gave the banner to [[Masʿūd b. Sinān al-Sulamī]] ﵁, who advanced with it. A man of Madhḥij came out calling for single combat; al-Aswad b. Khuzāʿī met him, killed him and took his spoils. ʿAlī and his companions then charged, and twenty of the enemy were killed. The rest scattered in rout, leaving their banner standing.[^s6.238]
 
-ʿAlī then led his three hundred horsemen in a coordinated charge. They struck down twenty enemy warriors, completely routing their ranks (*Subul al-Hudā*, 6:238). Demonstrating extraordinary restraint, ʿAlī ordered his men to halt and refrain from pursuing the fleeing warriors (*Subul al-Hudā*, 6:238). 
+ʿAlī held back from pursuing them and called them to Islam again, and they hastened to respond. A number of their chiefs gave him the pledge of Islam, saying that they answered for those of their people behind them, and offered their *ṣadaqāt* for him to take from them what was due to Allāh.[^s6.238]
 
-He called them once more to Islam. Seeing the justice and nobility of the Muslims, the tribal leaders stepped forward, embraced Islam, surrendered their weapons, and declared:
-> «نَحْنُ عَلَى مَنْ وَرَاءَنَا مِنْ قَوْمِنَا، وَهَٰذِهِ صَدَقَاتُنَا فَخُذْ مِنْهَا حَقَّ اللَّهِ تَعَالَى!»
-> *"We pledge allegiance on behalf of those behind us of our people, and these are our alms, so take from them the due right of Allāh the Exalted!"* (*Subul al-Hudā*, 6:238).
+### The division of the spoils
 
----
+ʿAlī divided the booty into five parts, wrote "for Allāh" on one of the lots and drew; the lot of the fifth came out first. He divided the rest among his companions and gave no one an extra share (*nafl*). Earlier commanders used to give their own horsemen, to the exclusion of others, something from the fifth and then inform the Prophet ﷺ, who did not reverse it. ʿAlī's men asked the same of him, but he refused, saying that he would carry the fifth to the Messenger of Allāh ﷺ to decide on it as he saw fit.[^s6.238]
 
-## 3. The Conversion of Hamdān in a Single Day
+ʿAlī stayed among the people, teaching them the Qurʾān and the laws of the religion. He sent a letter with news to the Prophet ﷺ by the hand of ʿAbdullāh b. ʿAmr b. ʿAwf al-Muzanī.[^s6.238][^s6.239]
 
-ʿAlī b. Abī Ṭālib ﵁ then turned toward the great Yemeni confederation of **Hamdān** (*Hamdān*) (*Subul al-Hudā*, 6:238). 
+### The return
 
-He gathered their tribes, stood before them, and recited the letter of the Messenger of Allāh ﷺ. In an astonishing demonstration of divine guidance, the entire tribe of Hamdān embraced Islam in a single day (*Subul al-Hudā*, 6:238).
+The Prophet ﷺ ordered that ʿAlī meet him at the pilgrimage, and ʿAbdullāh b. ʿAmr took the order back to him. At al-Fatq, a place at [[al-Ṭāʾif]], ʿAlī hurried ahead to give the Prophet ﷺ his news, leaving [[Abū Rāfiʿ]] ﵁ in charge of his companions and the fifth, and reached him at Makkah. The fifth contained bales of Yemeni garments, camels and sheep from the booty, and camels from the people's *ṣadaqah*.[^s6.239]
 
-ʿAlī dispatched a courier, ʿAbdullāh b. ʿAmr b. ʿAwf al-Muzanī, to carry the glad tidings to Madīnah (*Subul al-Hudā*, 6:238–239). When the Messenger of Allāh ﷺ read the letter announcing Hamdān's conversion, he prostrated to Allāh in profound gratitude (*sajdat al-shukr*), raised his head, and proclaimed twice:
+ʿAlī's companions asked Abū Rāfiʿ for garments in which to enter *iḥrām*, and he gave them two each. ʿAlī went out to meet them at al-Sidrah as they came in, saw the garments and questioned him. Abū Rāfiʿ said that he had feared their complaint, had thought that ʿAlī would not mind, and that earlier commanders used to do this. ʿAlī answered that Abū Rāfiʿ had seen him refuse it and had been ordered to keep what was left with him, and he stripped the robes from the men. They complained to the Prophet ﷺ, who asked ʿAlī why. ʿAlī said that he had not satisfied their grievance: he had divided among them what they had taken, and had held back the fifth for the Prophet ﷺ to decide on. The Prophet ﷺ was silent.[^s6.239]
 
-> «السَّلَامُ عَلَى هَمْدَانَ! السَّلَامُ عَلَى هَمْدَانَ!»
-> *"Peace be upon Hamdān! Peace be upon Hamdān!"* (*Subul al-Hudā*, 6:239).
+## The pilgrimage
 
----
+ʿAlī reached the Prophet ﷺ at the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s8.467] [[Jābir b. ʿAbdillāh|Jābir]] ﵁ related that ʿAlī arrived with what he had collected. The Prophet ﷺ asked him for what he had entered *iḥrām*, and he answered: "For that for which the Prophet entered it." The Prophet ﷺ told him to offer a sacrifice and remain in *iḥrām*.[^bukh4352] The sacrificial camels that ʿAlī brought from Yemen and those the Prophet ﷺ brought came to a hundred.[^musl1218]
 
-## 4. Strict Financial Integrity & Rendition of the Fifth (*al-Khumus*)
+## Gold from Yemen
 
-ʿAlī b. Abī Ṭālib ﵁ divided the acquired wealth into five parts, casting lots and setting aside the Fifth (*al-Khumus*) for the Messenger of Allāh ﷺ (*Subul al-Hudā*, 6:238).
+From Yemen ʿAlī sent the Prophet ﷺ a piece of gold in tanned hide, not yet separated from its earth. The Prophet ﷺ divided it among four men: ʿUyaynah b. Badr, al-Aqraʿ b. Ḥābis, Zayd al-Khayl, and either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^bukh4351][^musl1064] The mention of ʿĀmir is a mistake, since he had died years earlier; the man was ʿAlqamah b. ʿUlāthah.[^musl1064b]
 
-He divided the remaining four-fifths strictly among the soldiers. When some cavalrymen requested extra gifts (*nafl*) from the Fifth—as had occasionally occurred on other campaigns—ʿAlī refused with unbending scrupulousness, saying:
-> «الْخُمُسُ أَحْمِلُهُ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ يَرَى فِيهِ رَأْيَهُ!»
-> *"The Fifth I shall carry untouched to the Messenger of Allāh ﷺ so that he may exercise his divine judgment over it!"* (*Subul al-Hudā*, 6:238).
+## The judgement of the well
 
----
+It is also reported that some people in Yemen dug a well, into which a lion fell. As they looked at it, a man fell in and caught hold of another, and he of another, until four were in the well, and the lion killed them. A man killed the lion with a spear, and they brought the case to ʿAlī. He awarded a quarter of the blood-money for the lowest, because three had perished above him; a third for the second, because two had perished above him; a half for the third, because one had perished above him; and the whole for the uppermost. If they accepted, this was to be the judgement between them; if not, they had no claim until they came to the Messenger of Allāh ﷺ. When they came to him and told him what ʿAlī had ruled, he said: "It is as he judged."[^s6.239]
 
-## 5. Joining the Prophet ﷺ at the Farewell Pilgrimage
+## Disputes
 
-The Prophet's courier returned to ʿAlī in Yemen carrying the command of the Messenger of Allāh ﷺ: to conclude his mission and join the Prophet ﷺ in Makkah for the Farewell Pilgrimage (**[[Ḥajjat al-Wadāʿ]]**) in Dhū al-Ḥijjah 10 AH (*Subul al-Hudā*, 6:239).
+[[Ibn Isḥāq]] and others say that ʿAlī's campaign to Yemen took place twice. According to *al-ʿUyūn*, the mission to Hamdān appears to be the first and the expedition that [[Ibn Saʿd]] mentions the second.[^s6.236] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] places the sending of ʿAlī after the return from [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] and the division of the booty at al-Jiʿrānah.[^s6.236]
 
-Leaving **[[Abū Rāfiʿ]]** ﵁ in charge of the caravan and the secured treasury, ʿAlī rode swiftly ahead to Makkah, arriving just as the Prophet ﷺ entered the holy sanctuary (*Subul al-Hudā*, 6:239). The Prophet ﷺ welcomed him with joy and embraced him, asking him about his sacral intention (*iḥrām*). ʿAlī replied: "I said: 'O Allāh, I enter the sacral state for whatever Your Messenger has entered it for!'" The Prophet ﷺ affirmed his pilgrimage and made him a full partner in his sacrificial offerings of one hundred camels (*Subul al-Hudā*, 6:239).
-
----
+Abū Dharr al-Harawī explains that Buraydah hated ʿAlī only because he saw him take from the booty and thought that he had misappropriated it, and that he loved him once told that ʿAlī had taken less than his due. Ibn Ḥajar considers this a good interpretation but unlikely in view of the opening of Aḥmad's report, and suggests that the dislike had another cause, which passed.[^s6.236] To the objection about ʿAlī's relations with the girl it is answered that she may not have been of age, ʿAlī holding, as other Companions did, that such a girl needs no waiting period (*istibrāʾ*); or that she menstruated after coming to him and then became pure; or that she was a virgin. To the objection that he allotted a share to himself it is answered that one who is a partner in what he divides may do so, like the imam and hence his deputy.[^s6.236] Of the words "Whoever's *walī* I am, ʿAlī is his *walī*", Ibn Ḥajar says that their chains strengthen one another.[^s6.237]
 
 ## References
 
-1. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 6:238–240.
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 4:269 (no. 4920).
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Baʿth ʿAlī b. Abī Ṭālib ilā al-Yaman (ḥadīth 4349, 4350).
-4. Ibn Saʿd, *al-Ṭabaqāt al-Kubrā*, 2:169.
+- al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*.
+- Muslim, *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+
+[^bukh4349]: *Ṣaḥīḥ al-Bukhārī*, no. 4349.
+[^bukh4350]: *Ṣaḥīḥ al-Bukhārī*, no. 4350.
+[^bukh4351]: *Ṣaḥīḥ al-Bukhārī*, no. 4351.
+[^bukh4352]: *Ṣaḥīḥ al-Bukhārī*, no. 4352.
+[^musl1064]: *Ṣaḥīḥ Muslim*, no. 1064.
+[^musl1064b]: *Ṣaḥīḥ Muslim*, no. 1064, editor's note (taḥqīq).
+[^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
+[^s6.235]: *Subul al-Hudā*, 6:235, from al-Bayhaqī, al-Tirmidhī (who grades the report of the two armies *ḥasan gharīb*), Aḥmad, al-Bukhārī and others.
+[^s6.236]: *Subul al-Hudā*, 6:236.
+[^s6.237]: *Subul al-Hudā*, 6:237.
+[^s6.238]: *Subul al-Hudā*, 6:238, from al-Wāqidī and Ibn Saʿd.
+[^s6.239]: *Subul al-Hudā*, 6:239.
+[^s8.467]: *Subul al-Hudā*, 8:467, from Ibn Kathīr.

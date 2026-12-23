@@ -803,3 +803,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.239.11 — the report of the well opens «قالوا» with no named subject or date; reading taken: "They said", placed as the chapter has it, not tied to a moment of the expedition
 - 2026-12-22 · ledger · S6.239.09 — «ما أشكيتهم»; reading taken: the gharīb's sense, "I did not remove their grievance"
 - 2026-12-22 · ledger · S6.240.04 — the gharīb on Masʿūd b. Sinān is garbled («نسب أسليما», «أسلمياف»); reading taken: "perhaps Aslamī, an ally of the Banū Salimah", kept as a hedge
+- 2026-12-22 · rewrite · S6.238.02 — the second expedition is dated to Ramaḍān with no year; reading taken: no `10-ah` tag and no year in the note or hub line
+- 2026-12-22 · rewrite · S6.240.08 — al-Sidrah is glossed as near Madīnah, but the narrative has the meeting there after ʿAlī reached Makkah; reading taken: named without a location
+- 2026-12-22 · rewrite · K4351.01 — which of the two missions the gold was sent from is not stated; reading taken: told apart from both
+- 2026-12-22 · rewrite · S 6:246 — chapter 77 (ʿAlī and Khālid b. Saʿīd sent to Yemen) is not tied by the page to either mission; reading taken: left out of the note
