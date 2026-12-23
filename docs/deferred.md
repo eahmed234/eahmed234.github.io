@@ -1441,3 +1441,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.392.01 — the death notice from al-Layth has no month and is garbled; reading taken: as printed
 - 2026-12-23 · ledger · B11.146.02 — al-Bidāyah puts his Islam on the day of the Conquest, al-Iṣābah relates earlier dates; reading taken: both entered as a khilāf
 - 2026-12-23 · fix · S 11:390 — ledger has no entry for the reservation on the narrators of Ibn ʿUmar's report («برجال وثقوا وتكلم فيهم», noted under S11.390.10); reading taken: "a report whose narrators, though held trustworthy, have been criticised"
+- 2026-12-23 · fix · S 11:390 — ledger has no entry for the grading of the narrators of Aḥmad's and Abū Yaʿlā's reports of the counsel at the ablution; the print has «أحسد», evidently «أحمد»; reading taken: "The narrators of Aḥmad's version, which is *mursal*, and of Abū Yaʿlā's are those of the *Ṣaḥīḥ*"
