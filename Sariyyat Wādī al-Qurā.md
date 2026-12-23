@@ -16,7 +16,7 @@ adversaries:
 casualties_enemy: "al-Nuʿmān and ʿUbayd Allāh, sons of Masʿadah; a man killed by Salamah b. al-Akwaʿ; Umm Qirfah"
 prisoners: "ʿAbdullāh b. Masʿadah and the daughter of Umm Qirfah"
 location: "Wādī al-Qurā"
-primary_source: "*Subul al-Hudā*, 6:99–101; 6:92–93; *Ṣaḥīḥ Muslim*, no. 1755"
+primary_source: "*Subul al-Hudā*, 6:99–101; 6:92–93; *Ṣaḥīḥ Muslim*, no. 1755; *al-Iṣābah*, 4:196–197, 6:472, 8:186"
 ---
 
 # Sariyyat Wādī al-Qurā (سرية وادي القرى)
@@ -45,15 +45,17 @@ When the Muslims were about a night's march away, their guide missed the way and
 
 ## Umm Qirfah
 
-Umm Qirfah was Fāṭimah bint Rabīʿah b. Badr, who had been married to Ḥudhayfah b. Badr. She was a very old woman of a house of standing among her people. Fifty swords hung in her house, each belonging to a man who was her *maḥram* (a relative she could not marry), and the Arabs had a saying: "Were you mightier than Umm Qirfah, you could be no more."[^s6.99]
+Umm Qirfah was Fāṭimah bint Rabīʿah b. Badr, who had been married to Ḥudhayfah b. Badr. She was a very old woman of a house of standing among her people. Fifty swords hung in her house, each belonging to a man who was her *maḥram* (a relative she could not marry), and the Arabs had a saying: "Were you mightier than Umm Qirfah, you could be no more."[^s6.99] It is uncertain whether the swords hung in her house or in that of her granddaughter Salmā bint Mālik b. Ḥudhayfah, called Umm Qirfah the younger.[^i8.186]
 
-She had twelve children and took her *kunyah* from her son Qirfah, who was killed. Her other sons were killed with Ṭulayḥah in the apostasy, and a verdict follows that there was no good in her or in her sons. Zayd ordered her to be killed for her reviling of the Messenger of Allāh ﷺ, and she was killed harshly,[^s6.99] that is, without gentleness.[^s6.101]
+She had twelve children and took her *kunyah* from her son Qirfah, who was killed. Her other sons were killed with Ṭulayḥah in the apostasy, and the verdict passed on her and her sons is that there was no good in them. Zayd ordered her to be killed for her reviling of the Messenger of Allāh ﷺ, and she was killed harshly,[^s6.99] that is, without gentleness.[^s6.101] She was tied between two camels, which were let go until they tore her in two.[^i4.197] In another account it was between two horses, and the man who tied her was Ward b. Qatādah.[^i6.472]
 
 ## The return and the captives
 
 When Zayd came back he knocked at the door of the Prophet ﷺ, who rose to him uncovered, trailing his garment, embraced him and kissed him. Zayd then told him of the victory Allāh had granted him.[^s6.99]
 
-Umm Qirfah's daughter and ʿAbdullāh b. Masʿadah were brought to the Prophet ﷺ, and the young woman's beauty was mentioned to him. He said: "Salamah, give me the woman, *lillāhi abūk*" (an expression of praise). Salamah answered that he had hoped to ransom with her a woman of his people who was among Banū Fazārah. The Prophet ﷺ repeated his words two or three times, until Salamah understood that he wanted her and gave her to him. The Prophet ﷺ then gave her to his maternal uncle Ḥazn b. Abī Wahb of Makhzūm, and she bore him ʿAbd al-Raḥmān b. Ḥazn.[^s6.100] The kinship was through [[Fāṭimah al-Zahrāʾ|Fāṭimah]], the mother of the Prophet's ﷺ father, who was a daughter of ʿĀʾidh b. ʿAmr b. Makhzūm.[^s6.101]
+Umm Qirfah's daughter and ʿAbdullāh b. Masʿadah were brought to the Prophet ﷺ, and the young woman's beauty was mentioned to him. He said: "Salamah, give me the woman, *lillāhi abūk*" (an expression of praise).[^s6.100][^s6.92] Salamah answered that he had hoped to ransom with her a woman of his people who was among Banū Fazārah. The Prophet ﷺ repeated his words two or three times, until Salamah understood that he wanted her and gave her to him. The Prophet ﷺ then gave her to his maternal uncle Ḥazn b. Abī Wahb of Makhzūm, and she bore him ʿAbd al-Raḥmān b. Ḥazn.[^s6.100] The kinship was through Fāṭimah, the mother of the Prophet's ﷺ father, who was a daughter of ʿĀʾidh b. ʿAmr b. Makhzūm.[^s6.101]
+
+The Prophet ﷺ gave ʿAbdullāh b. Masʿadah to his daughter [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, who freed him; he was young and grew up with her.[^i4.196][^i4.197]
 
 ## Abū Bakr's raid on Fazārah
 
@@ -65,9 +67,11 @@ In Madīnah the Prophet ﷺ met him in the market and said: "Salamah, give me th
 
 The expedition against Banū Fazārah at Wādī al-Qurā is assigned to Abū Bakr, and it is also said to Zayd b. Ḥārithah.[^s6.92] [[Ibn Isḥāq]], [[al-Wāqidī]], [[Ibn Saʿd]] and Ibn ʿĀʾidh mention the Ramaḍān expedition with Zayd as its commander.[^s6.100]
 
-The accounts differ over what became of the young woman: in Salamah's narration of Abū Bakr's raid she was sent to Makkah to ransom Muslim captives,[^musl1755] while in the account of Zayd's expedition she was given to Ḥazn b. Abī Wahb.[^s6.100] Al-Ṣāliḥī remarked that he had seen no one who had clarified the matter.[^s6.100]
+In Ibn Isḥāq's account of Zayd's expedition, the captives were ʿAbdullāh b. Masʿadah, his sister and their mother Umm Qirfah, their father Masʿadah was killed that day, and the sister fell to the share of Salamah.[^i4.197]
 
-Ward b. ʿAmr b. Mirdās, of Banū Saʿd b. Hudhaym, is named by al-Ṭabarī among those martyred with Zayd in one of his expeditions to Wādī al-Qurā; which expedition is not stated.[^s6.100]
+The accounts differ over what became of the young woman: in Salamah's narration of Abū Bakr's raid she was sent to Makkah to ransom Muslim captives,[^musl1755] while in the account of Zayd's expedition she was given to Ḥazn b. Abī Wahb.[^s6.100] Al-Ṣāliḥī had seen no one who had clarified the matter.[^s6.100]
+
+Ward b. ʿAmr b. Mirdās, of Banū Saʿd b. Hudhaym, was among those martyred with Zayd in one of his expeditions to Wādī al-Qurā.[^s6.100][^i6.472]
 
 The name of Qays's father is given as al-Musaḥḥar with the *sīn* before the *ḥāʾ* by al-Ṭabarī, and with the *ḥāʾ* first by others.[^s6.101]
 
@@ -75,6 +79,7 @@ The name of Qays's father is given as al-Musaḥḥar with the *sīn* before the
 
 - *Ṣaḥīḥ Muslim*.
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
 
 [^musl1755]: *Ṣaḥīḥ Muslim*, no. 1755.
 [^s4.14]: *Subul al-Hudā*, 4:14.
@@ -84,3 +89,7 @@ The name of Qays's father is given as al-Musaḥḥar with the *sīn* before the
 [^s6.99]: *Subul al-Hudā*, 6:99, from Mūsā b. ʿĀʾidh, al-Wāqidī and Ibn Saʿd.
 [^s6.100]: *Subul al-Hudā*, 6:100.
 [^s6.101]: *Subul al-Hudā*, 6:101.
+[^i4.196]: *al-Iṣābah*, no. 4968 (4:196).
+[^i4.197]: *al-Iṣābah*, no. 4968 (4:197).
+[^i6.472]: *al-Iṣābah*, nos. 9141 and 9142 (6:472), from al-Ṭabarī and Ibn al-Kalbī.
+[^i8.186]: *al-Iṣābah*, no. 11325 (8:186).
