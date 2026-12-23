@@ -1374,3 +1374,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.351.02 — whether «وكان أحد المطعمين … والفصحاء» continues Ibn Saʿd's words; reading taken: no speaker named
 - 2026-12-23 · ledger · I3.351.14 — the closing words «أي عم أمير المؤمنين» are unclear; reading taken: rendered as a gloss "meaning the uncle of the Commander of the Faithful", not to be relied on
 - 2026-12-23 · ledger · I3.351.16 — the bracketed «مات قبل عثمان …» names no one and cannot be about ʿAbdullāh b. Ṣafwān, whom it follows; reading taken: recorded as printed, not to be used in the note
+- 2026-12-23 · ledger · S5.260.01 — «يعلى بن صفوان بن أمية»: the *al-Iṣābah* entry lists no son Yaʿlā; reading taken: the name as printed
