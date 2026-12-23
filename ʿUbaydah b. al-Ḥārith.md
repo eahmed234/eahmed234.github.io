@@ -46,7 +46,7 @@ In Shawwāl of the first year, ʿUbaydah led sixty or eighty riders of the Muhā
 
 [[ʿUtbah b. Rabīʿah]] came out between his brother [[Shaybah b. Rabīʿah|Shaybah]] and his son al-Walīd and called for single combat. Three men of the [[al-Anṣār|Anṣār]] went out to them, but the challengers asked for their equals from their own people.[^s4.35] The Prophet ﷺ then said: "Rise, ʿUbaydah b. al-Ḥārith; rise, [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]]; rise, [[ʿAlī b. Abī Ṭālib|ʿAlī]]."[^s4.35]
 
-ʿUbaydah, the eldest of them, faced ʿUtbah, while Ḥamzah faced Shaybah and ʿAlī faced al-Walīd. ʿUbaydah and ʿUtbah exchanged two blows, each disabling the other, and ʿUbaydah's leg was cut off. Ḥamzah and ʿAlī turned on ʿUtbah with their swords, finished him off and carried their companion back.[^s4.35] He was laid beside the place where the Prophet ﷺ stood, and the Prophet ﷺ spread out his foot for him. ʿUbaydah said that, were [[Abū Ṭālib]] alive, he would know that ʿUbaydah had more right than he to Abū Ṭālib's verses about defending the Prophet ﷺ.[^s4.35] The Prophet ﷺ said: "I bear witness that you are a martyr."[^s4.36]
+ʿUbaydah, the eldest of them, faced ʿUtbah, while Ḥamzah faced Shaybah and ʿAlī faced al-Walīd. ʿUbaydah and ʿUtbah exchanged two blows, each disabling the other, and ʿUbaydah's leg was cut off. Ḥamzah and ʿAlī turned on ʿUtbah with their swords, finished him off and carried their companion back.[^s4.35] He was laid beside the place where the Prophet ﷺ stood, and the Prophet ﷺ spread out his foot for him. ʿUbaydah said that, were [[Abū Ṭālib]] alive, he would know that ʿUbaydah had the better right to Abū Ṭālib's verses about defending the Prophet ﷺ.[^s4.35] The Prophet ﷺ said: "I bear witness that you are a martyr."[^s4.36]
 
 [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ swore that the verse "These two adversaries have disputed about their Lord" ([[Sūrat al-Ḥajj|al-Ḥajj]] 22:19) came down about those who duelled on the day of Badr: Ḥamzah, ʿAlī and ʿUbaydah, and ʿUtbah, Shaybah and al-Walīd.[^bukh3969]
 
@@ -56,7 +56,7 @@ In Shawwāl of the first year, ʿUbaydah led sixty or eighty riders of the Muhā
 
 ## Family
 
-According to one report, Zaynab bint Khuzaymah, later a wife of the Prophet ﷺ, was married first to ʿUbaydah's brother al-Ṭufayl and then to ʿUbaydah.[^i8.157] Ibn al-Kalbī says that al-Ṭufayl divorced her before ʿUbaydah married her.[^s11.205] Others name other earlier husbands: al-Zuhrī [[ʿAbdullāh b. Jaḥsh]], Qatādah al-Ṭufayl, and [[Ibn Isḥāq]] al-Ḥuṣayn or al-Ṭufayl b. al-Ḥārith.[^s11.205]
+According to one report, Zaynab bint Khuzaymah, later a wife of the Prophet ﷺ, was married to ʿUbaydah's brother al-Ṭufayl and, after him, to ʿUbaydah.[^i8.157] Ibn al-Kalbī says that al-Ṭufayl divorced her before ʿUbaydah married her.[^s11.205] Others name her husband before the Prophet ﷺ differently: al-Zuhrī [[ʿAbdullāh b. Jaḥsh]], Qatādah al-Ṭufayl, and [[Ibn Isḥāq]] al-Ḥuṣayn or al-Ṭufayl b. al-Ḥārith.[^s11.205]
 
 His son al-Ḥārith was born in the time of the Prophet ﷺ and saw him; al-Balādhurī said that al-Ḥārith left no descendants.[^i2.130] Another son, ʿAwn, seems to have died young, for the line of ʿUbaydah died out.[^i5.56]
 
@@ -64,7 +64,7 @@ His son al-Ḥārith was born in the time of the Prophet ﷺ and saw him; al-Bal
 
 **His opponent at Badr.** In the account above ʿUbaydah faces ʿUtbah, although the stroke that cut off his leg is there given to Shaybah.[^s4.35] In Ibn Isḥāq's report ʿAlī killed al-Walīd, Ḥamzah killed ʿUtbah and Shaybah struck ʿUbaydah on the shank; Ḥamzah and ʿAlī then killed Shaybah and carried ʿUbaydah off.[^i4.353]
 
-**The first banner.** Ibn Isḥāq and others mention that the Prophet ﷺ tied a banner (*rāyah*) for ʿUbaydah and sent him out before Badr, and that it was the first *rāyah* tied in Islam. Al-Wāqidī says that the first banner (*liwāʾ*) was tied for Ḥamzah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers that the two can be reconciled if *rāyah* and *liwāʾ* are distinguished.[^i4.353] Ibn Isḥāq is also reported as saying that the first *liwāʾ* was ʿUbaydah's, and that people differed over which of the two came first, since the Prophet ﷺ saw both men off together.[^s6.11]
+**The first banner.** Ibn Isḥāq and others mention that the Prophet ﷺ tied a banner (*rāyah*) for ʿUbaydah and sent him out before Badr, and that it was the first *rāyah* tied in Islam. Al-Wāqidī says that the first banner (*liwāʾ*) was tied for Ḥamzah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers that the two can be reconciled if *rāyah* and *liwāʾ* are distinguished.[^i4.353] ʿUrwah, [[Mūsā b. ʿUqbah|Ibn ʿUqbah]], [[Ibn Saʿd]] and others also hold that the first *liwāʾ* in Islam was Ḥamzah's, and Abū ʿUmar judged this sound.[^s6.11] Ibn Isḥāq is also reported as saying that the first *liwāʾ* was ʿUbaydah's, and that people differed over which of the two came first, since the Prophet ﷺ saw both men off together.[^s6.11]
 
 ## References
 
@@ -83,7 +83,7 @@ His son al-Ḥārith was born in the time of the Prophet ﷺ and saw him; al-Bal
 [^s6.13]: *Subul al-Hudā*, 6:13.
 [^s11.205]: *Subul al-Hudā*, 11:205.
 [^i2.130]: *al-Iṣābah*, no. 1909 (2:130).
-[^i3.475]: *al-Iṣābah*, 3:475, from Ibn Saʿd, from Yazīd b. Rūmān.
+[^i3.475]: *al-Iṣābah*, no. 4418 (3:475), from Ibn Saʿd, from Yazīd b. Rūmān.
 [^i4.352]: *al-Iṣābah*, no. 5391 (4:352).
 [^i4.353]: *al-Iṣābah*, no. 5391 (4:353).
 [^i5.56]: *al-Iṣābah*, no. 6291 (5:56).
