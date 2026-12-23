@@ -1337,3 +1337,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Hind bint ʿUtbah
 - 2026-12-23 · ledger · I8.346.07 — the print has «وقصتهما» ("the story of the two of them") before words that are Hind's alone; reading taken: the story of her words at the pledge
 - 2026-12-23 · ledger · I8.347.02, I8.347.04 — the one who answers Hind («قال») is not named; reading taken: "he", no speaker named
+- 2026-12-23 · ledger · S5.254.07 — the sense of «حتى تجردت من ثيابي» is not explained; reading taken: literal, "until I stripped myself of my clothes"
+- 2026-12-23 · ledger · S5.255.02 — «على طريق يدعوني» has no subject for "calling me"; reading taken: "[one] calling me", no caller named
+- 2026-12-23 · ledger · S5.255.08 — the print has «لتمسني رحمتك»; reading taken: as printed, "may your mercy touch me"
+- 2026-12-23 · ledger · S5.255.11 — «وقد», sent with the two kids, is not glossed; reading taken: left as *qadd*
