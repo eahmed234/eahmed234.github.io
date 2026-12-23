@@ -36,7 +36,7 @@ Umm Ḥakīm bint al-Ḥārith ﵂ was a woman of [[Banū Makhzūm]] and the wif
 She was Umm Ḥakīm bint [[al-Ḥārith b. Hishām]] b. al-Mughīrah al-Makhzūmiyyah.[^i8.379] Her husband ʿIkrimah was her paternal cousin.[^s5.252] She was present at [[Ghazwat Uḥud|Uḥud]] while still an unbeliever.[^i8.379]
 
 ## Islam and the safety of ʿIkrimah
-Umm Ḥakīm accepted Islam on the day of the Conquest.[^i8.380] ʿIkrimah had fled, meaning to throw himself into the sea rather than enter Islam. His wife, in his own words a woman of sense, had followed the Messenger of Allāh ﷺ.[^s5.252] She told the Prophet ﷺ that ʿIkrimah had gone towards Yemen for fear that he would be killed, and asked safety for him. The Prophet ﷺ answered, «هو آمن» ("He is safe").[^s5.252] He also gave her permission to go and seek him.[^i8.380]
+Umm Ḥakīm accepted Islam on the day of the Conquest.[^i8.380] ʿIkrimah had fled, meaning to throw himself into the sea rather than enter Islam. His wife, in his own words a woman of sense, had followed the Messenger of Allāh ﷺ.[^s5.252] She told the Prophet ﷺ that ʿIkrimah had gone towards Yemen for fear that the Prophet ﷺ would kill him, and asked safety for him. The Prophet ﷺ answered, «هو آمن» ("He is safe").[^s5.252] He also gave her permission to go and seek him.[^i8.380]
 
 She set out with a Byzantine slave of hers, who tried to seduce her. She kept him hoping until they reached a clan of ʿAkk, whose help she sought against him, and they bound him fast. She overtook ʿIkrimah when he had reached the sea and boarded a ship.[^s5.252] She told him that she had come from the most dutiful of people, the most mindful of kinship and the best of them, urged him not to destroy himself, and said that she had obtained safety for him. He returned with her. She told him about the slave, and ʿIkrimah, not yet a Muslim, killed him.[^s5.253]
 
@@ -48,7 +48,7 @@ She went out with ʿIkrimah on the campaign against the Romans. After he was mar
 In the morning Khālid gave a wedding feast. The guests had not finished eating when the Romans came upon them, and Khālid was killed in the fighting. Umm Ḥakīm tied her garments about her and came out, the traces of *khalūq*, a perfume, still on her. The two sides fought at the river, and that day she killed seven Romans with the pole of the tent in which the marriage had been consummated.[^i8.379]
 
 ## Marriage to ʿUmar
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar b. al-Khaṭṭāb]] ﵁ married her after her husband had been killed in Syria, and she bore him [[Fāṭimah al-Zahrāʾ|Fāṭimah]]. He then divorced her, though it is also said that he did not.[^b10.194]
+[[ʿUmar b. al-Khaṭṭāb]] ﵁ married her after her husband had been killed in Syria, and she bore him Fāṭimah. He then divorced her, though it is also said that he did not.[^b10.194]
 
 ## References
 - Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8.
