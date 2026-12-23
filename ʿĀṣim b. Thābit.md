@@ -13,42 +13,86 @@ tags:
   - badri
   - martyr
   - unverified
-kunya: Abū Sulaymān
-death_hijri: 4 AH
-burial: "al-Rajīʿ"
+death_hijri: 3 AH
+death_place: "al-Rajīʿ"
 clan: Banū ʿAmr b. ʿAwf (al-Aws)
 father: Thābit b. Abī al-Aqlaḥ
-mother: al-Shumūs bint Abī ʿĀmir
-maternal_uncle: Ḥanẓalah b. Abī ʿĀmir
-role: "Protector of the Covenant, Badri archer, hero of Uḥud, Commander of al-Rajīʿ expedition"
-primary_source: "*al-Iṣābah* (vol. 3, pp. 460–461, entry 4365); [[Subul al-Hudā war-Rashād]] (vol. 4, pp. 194, 197–198, 229)"
+siblings: ʿĀmir b. Thābit
+battles:
+  - "[[Ghazwat Badr al-Kubrā]]"
+  - "[[Ghazwat Uḥud]]"
+  - "[[Sariyyat al-Rajīʿ]]"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3989, 4086; *al-Iṣābah*, no. 4365 (3:460–461); [[Subul al-Hudā war-Rashād]], 6:39–41"
 ---
 
 # ʿĀṣim b. Thābit (عاصم بن ثابت) ﵁
-*Ḥamiyy al-Dabr — The Archer of the Prophet ﷺ, Badri Veteran, and Martyr Protected by Hornets*
+*Ḥamiyy al-Dabr, the one protected by the hornets*
 
-## 1. Lineage, Clan & Kinship Network
-- **Ancestry**: ʿĀṣim b. Thābit b. Abī al-Aqlaḥ (whose name was Qays) b. ʿIṣmah b. al-Nuʿmān b. Mālik b. Umayyah b. Ḍubayʿah b. Zayd b. Mālik b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. al-Aws al-Anṣārī al-Awsī (*al-Iṣābah*, 3:460, no. 4365).
-- **Maternal Roots**: His mother was **al-Shumūs bint Abī ʿĀmir ʿAmr b. Ṣayfī** of the Banū Ḍubayʿah clan of Aws, making him the nephew of the martyr **[[Ḥanẓalah b. Abī ʿĀmir]]** ﵁ (*Ghasīl al-Malāʾikah*).
-- **Progeny & Lineage Link to Caliph ʿUmar**: ʿĀṣim was the maternal grandfather of **ʿĀṣim b. ʿUmar b. al-Khaṭṭāb** (through his daughter Jāmīlah bint ʿĀṣim b. Thābit who married **[[ʿUmar b. al-Khaṭṭāb]]** ﵁) (*al-Iṣābah*, 3:460).
-- **Prophetic Praise of His Military Doctrine**: Prior to combat, the Prophet ﷺ asked the Companions how they fight. ʿĀṣim stepped forward with his bow and quiver, declaring: *«When the enemy is within two hundred cubits, it is archery; when they draw near enough to reach with spears, it is thrusting until they break; when spears shatter, we cast them aside and draw swords for close combat.»* The Prophet ﷺ affirmed: *«Thus warfare was revealed; whoever fights, let him fight as ʿĀṣim fights»* (*al-Iṣābah*, 3:461).
+ʿĀṣim b. Thābit ﵁ was a Companion of [[al-Aws]] who fought at Badr and Uḥud and was killed commanding the expedition of [[Sariyyat al-Rajīʿ|al-Rajīʿ]], where a swarm of hornets protected his body from those who came to take part of it. For this he was called *Ḥamī al-Dabr*.[^i3.461][^bukh3989][^s6.39]
 
-## 2. Ghazwat Badr al-Kubrā (2 AH)
-- ʿĀṣim fought with distinction at **[[Ghazwat Badr al-Kubrā]]** as an expert marksman.
-- During the battle, he slew leading figures of the Quraysh polytheists, including ʿUqbah b. Abī Muʿayṭ (whom he was ordered to execute post-capture) and leaders of Banū ʿAbd al-Dār (*al-Iṣābah*, 1:533; 3:461).
+## Lineage and family
 
-## 3. Ghazwat Uḥud & The Vow of Sulāfah (3 AH)
-- At **[[Ghazwat Uḥud]]**, ʿĀṣim served in the vanguard of marksmen.
-- He struck down the banner-bearers of Banū ʿAbd al-Dār, specifically slaying Musāfiʿ b. Ṭalḥah and his brother al-Jallās b. Ṭalḥah (*Subul al-Hudā*, 4:194).
-- Their distraught mother, Sulāfah bint Saʿd b. Shuhayd, swore a solemn pagan vow that if she ever obtained the head of ʿĀṣim b. Thābit, she would drink wine out of his skull, offering a reward of one hundred camels to anyone who brought her his skull (*al-Iṣābah*, 3:461; *Subul al-Hudā*, 4:194).
+He was ʿĀṣim b. Thābit b. Abī al-Aqlaḥ; Abū al-Aqlaḥ was Qays b. ʿIṣmah b. al-Nuʿmān b. Mālik b. Umayyah b. Ṣubayʿah b. Zayd b. Mālik b. ʿAmr b. ʿAwf, of the [[al-Anṣār|Anṣār]].[^i3.460] His brother ʿĀmir b. Thābit was also at Badr.[^s4.107] ʿĀṣim was the grandfather of ʿĀṣim b. [[ʿUmar b. al-Khaṭṭāb|ʿUmar b. al-Khaṭṭāb]], through the latter's mother.[^bukh4086][^i3.460] He was one of the first and foremost of the Anṣār,[^i3.460] and the Prophet ﷺ paired him in brotherhood with [[ʿAbdullāh b. Jaḥsh]].[^s3.366]
 
-## 4. The Expedition of al-Rajīʿ & Martyrdom (4 AH)
-- In Ṣafar 4 AH, the Prophet ﷺ appointed ʿĀṣim b. Thābit as the commander of an expedition (*Sarīyah*) of six (or ten) Companions dispatched to instruct the tribes of ʿAḍal and al-Qārah (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 3:461).
-- At the watering place of **al-Rajīʿ**, Banū Liḥyān betrayed the party, surrounding them with roughly one hundred archers. They offered safe conduct, but ʿĀṣim refused, uttering: *«As for me, by Allāh, I will never descend into the covenant and protection of a polytheist!»* (*al-Iṣābah*, 3:461).
-- ʿĀṣim had made a covenant with Allāh in his life never to touch a polytheist and never to allow a polytheist to touch him. He fought fiercely alongside his companions until he fell a martyr (*al-Iṣābah*, 3:461).
-- **Ḥamiyy al-Dabr (The Swarm of Hornets)**: Knowing Sulāfah's bounty, Banū Liḥyān sought to sever ʿĀṣim's head to sell it to Quraysh. However, Allāh dispatched a thick cloud of hornets or bees (*al-dabr*) like a protective canopy over his body, driving the pagans back every time they drew near. That night, a sudden torrential flash flood (*sayl*) swept through the desert ravine, carrying his body away to an undiscovered grave, thus fulfilling his vow that no pagan would ever touch his flesh (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 3:461).
-- **Avenged in Ghazwat Banī Liḥyān (6 AH)**: In 6 AH, the Prophet ﷺ led **[[Ghazwat Banī Liḥyān]]** directly to Baṭn Ghurān to avenge ʿĀṣim and **[[Khubayb b. ʿAdī]]** ﵁, halting at the site of their martyrdom to supplicate for them (*Subul al-Hudā*, 5:30).
+## How to fight
 
-## 5. References
-1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1, p. 533; vol. 3, pp. 460–461 (entry 4365).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 194, 197–198, 229.
+On the night of al-ʿAqabah or the night of [[Ghazwat Badr al-Kubrā|Badr]], the Prophet ﷺ asked those with him how they fought. ʿĀṣim stood up with bow and arrows and answered that at about two hundred cubits there was shooting; when the enemy came within reach of the spears, thrusting until the spears broke; and then fighting with swords. The Prophet ﷺ said: "Thus has war come down. Whoever fights, let him fight as ʿĀṣim fights."[^i3.461]
+
+## Badr
+
+ʿĀṣim was present at Badr.[^s4.106] On the way back, at ʿIrq al-Ẓubyah, the Prophet ﷺ ordered the captive ʿUqbah b. Abī Muʿayṭ to be killed, and ʿĀṣim carried out the order, though who did so is disputed (see below).[^s4.64]
+
+## Uḥud
+
+At [[Ghazwat Uḥud|Uḥud]] the banner of the polytheists passed to Musāfiʿ b. Ṭalḥah, and ʿĀṣim shot him dead; al-Ḥārith b. Ṭalḥah took it up, and ʿĀṣim killed him too. Each, struck by the arrow, came to his mother, Sulāfah bint Saʿd, laid his head in her lap and told her that he had heard the man who shot him say: "Take it, I am Ibn al-Aqlaḥ." She vowed that if she gained ʿĀṣim's head she would drink wine from his skull, and offered a hundred camels to whoever brought it.[^s4.194][^s6.41]
+
+ʿĀṣim is also named among the fifteen men who stood firm with the Prophet ﷺ that day,[^s4.197] and among the eight who pledged themselves to him to the death, none of whom was killed.[^s4.198]
+
+## The expedition of al-Rajīʿ
+
+In Ṣafar of year 3 AH[^s6.39] the Prophet ﷺ sent ten men as spies and made ʿĀṣim their commander.[^bukh3989] According to another report, men of ʿAḍal and al-Qārah had asked for Companions to teach them the Qurʾān and Islam.[^s6.40]
+
+Between ʿUsfān and [[Makkah al-Mukarramah|Makkah]], Banū Liḥyān, a clan of [[Banū Hudhayl|Hudhayl]], pursued the party with close to a hundred archers. ʿĀṣim and his companions took refuge on a height and were surrounded. Their pursuers promised to kill none of them if they came down, but ʿĀṣim answered: "As for me, I will not come down under the protection of an unbeliever. O Allāh, inform Your Prophet of us."[^bukh4086] In another report he also prayed: "O Allāh, I am protecting Your religion for You today, so protect my flesh."[^s6.40] The archers shot him dead, along with others of the party.[^bukh4086] The Prophet ﷺ told his Companions their news on the day they were struck.[^bukh3989] Those who then surrendered included [[Khubayb b. ʿAdī]] ﵁, who was later sold in Makkah and put to death.[^bukh4086]
+
+## The protection of his body
+
+Hudhayl wanted to take ʿĀṣim's head and sell it to Sulāfah.[^s6.41] Some of [[Quraysh]] also sent for a part of his body that could be recognised, because he had killed one of their great men. Allāh sent something like a canopy of hornets, which protected him from their messengers, so that they could cut nothing from him.[^bukh3989] They resolved to wait until evening, when the hornets would leave him, but Allāh sent a flood down the valley, which carried him away.[^s6.41]
+
+ʿĀṣim had made a covenant with Allāh that he would not touch a polytheist and that no polytheist would touch him, and Allāh fulfilled his oath. When the news reached [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, he used to say that Allāh protects the believing servant after his death as He protects him in his life.[^s6.41]
+
+## After his death
+
+The Prophet ﷺ grieved intensely for ʿĀṣim, Khubayb and their companions who were killed at al-Rajīʿ; he later led the [[Ghazwat Banī Liḥyān|expedition against Banū Liḥyān]].[^s5.30] Ḥassān composed verses on Khubayb and ʿĀṣim in which he denounced Hudhayl and Liḥyān.[^i3.461] When some hypocrites said of the men lost at al-Rajīʿ that they had neither stayed with their families nor delivered their master's message, verses of [[Sūrat al-Baqarah]] (2:204–206) were revealed, according to [[Ibn Isḥāq]]; others say they were revealed about [[al-Akhnas b. Sharīq]].[^s6.46] In a boast between al-Aws and [[al-Khazraj]], al-Aws counted among their own "the one whom the hornets protected, ʿĀṣim b. Thābit".[^s3.184]
+
+## Disputed points
+
+**The command at al-Rajīʿ.** One report makes [[Marthad b. Abī Marthad al-Ghanawī|Marthad b. Abī Marthad]] the commander and gives ʿĀṣim as an alternative. Al-Ṣāliḥī judges ʿĀṣim correct, since [[al-Bukhārī]] relates it from [[Abū Hurayrah]].[^s6.40]
+
+**The killer of ʿUqbah b. Abī Muʿayṭ.** Ibn Isḥāq names ʿĀṣim and [[Ibn Hishām]] names [[ʿAlī b. Abī Ṭālib]].[^s4.64] A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] by way of al-Kalbī names ʿĀṣim's father, Thābit; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the known view is that it was ʿĀṣim.[^i1.533] Ibn Ḥajar also suggests that ʿUqbah may have been the great man of Quraysh for whose death they sought ʿĀṣim's body.[^s6.41]
+
+**The sons of Sulāfah.** In one account ʿĀṣim killed Musāfiʿ and al-Ḥārith, and al-Julās was killed by [[Ṭalḥah b. ʿUbaydillāh]].[^s4.194] In the account of Ibn Isḥāq and others, the two sons of Sulāfah whom ʿĀṣim killed were Musāfiʿ and al-Julās.[^s6.41]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh3989]: *Ṣaḥīḥ al-Bukhārī*, no. 3989.
+[^bukh4086]: *Ṣaḥīḥ al-Bukhārī*, no. 4086.
+[^s3.184]: *Subul al-Hudā*, 3:184, from Anas.
+[^s3.366]: *Subul al-Hudā*, 3:366.
+[^s4.64]: *Subul al-Hudā*, 4:64.
+[^s4.106]: *Subul al-Hudā*, 4:106.
+[^s4.107]: *Subul al-Hudā*, 4:107.
+[^s4.194]: *Subul al-Hudā*, 4:194.
+[^s4.197]: *Subul al-Hudā*, 4:197.
+[^s4.198]: *Subul al-Hudā*, 4:198.
+[^s5.30]: *Subul al-Hudā*, 5:30.
+[^s6.39]: *Subul al-Hudā*, 6:39.
+[^s6.40]: *Subul al-Hudā*, 6:40.
+[^s6.41]: *Subul al-Hudā*, 6:41.
+[^s6.46]: *Subul al-Hudā*, 6:46.
+[^i1.533]: *al-Iṣābah*, no. 987 (1:533).
+[^i3.460]: *al-Iṣābah*, no. 4365 (3:460).
+[^i3.461]: *al-Iṣābah*, no. 4365 (3:461).
