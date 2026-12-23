@@ -1138,3 +1138,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.91.07 — «حمزة بن الراهب», perhaps a slip for Ḥanẓalah; reading taken: the name as printed
 - 2026-12-23 · ledger · S11.92.02 — who put whom into the grave, and who asked about the cloak; reading taken: "he", unnamed
 - 2026-12-23 · ledger · S11.92.09 — whom «وكانت أحسن فتاة في قريش» describes; reading taken: the daughter
+- 2026-12-23 · ledger · S4.35.03 — «وضرب شيبة رجل عبيدة» though Shaybah is already killed and ʿUbaydah was duelling ʿUtbah; reading taken: the name as printed
+- 2026-12-23 · ledger · S4.216.08 — where Waḥshī's account ends and ʿUmayr b. Isḥāq's words begin; reading taken: only the stumble and the throw are given as ʿUmayr's
+- 2026-12-23 · ledger · S4.218.01 — reports differ on who opened Ḥamzah's body and cut off his nose and ears; reading taken: al-Wāqidī's account, attributed to him
+- 2026-12-23 · ledger · S11.82.01 — the print calls Ḥamzah's mother «بنت آمنة بنت وهب», evidently corrupt; reading taken: not entered
