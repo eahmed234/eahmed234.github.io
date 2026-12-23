@@ -7,7 +7,6 @@ tags:
   - sahabi
   - muhajir
   - hudaybiyah
-  - 18-ah
   - unverified
 aliases:
   - Abū Jandal
@@ -15,63 +14,80 @@ aliases:
   - Abu Jandal ibn Suhayl
   - Abu Jandal
 kunya: Abū Jandal
+nisbah: al-Qurashī al-ʿĀmirī
 tribe: Quraysh
 clan: Banū ʿĀmir b. Luʾayy
-father: Suhayl b. ʿAmr
+father: "[[Suhayl b. ʿAmr]]"
 brother: "[[ʿAbdullāh b. Suhayl]]"
-death: 18 AH (639 CE)
-death_place: Syria (Plague of ʿAmwās)
-primary_source: "*al-Iṣābah*, 7:58–59 (no. 9699); *Subul al-Hudā*, 5:53–64"
+death: at al-Yamāmah, or in the plague of ʿAmwās
+primary_source: "*al-Iṣābah*, no. 9699 (7:58–59); *Ṣaḥīḥ al-Bukhārī*, no. 2731; *Subul al-Hudā*, 5:55–63"
 ---
 
-# Abū Jandal b. Suhayl (أبو جندل بن سهيل بن عمرو)
-*The Confined Believer — Hero of the Red Sea Outpost and Commander at al-ʿĪṣ*
+# Abū Jandal b. Suhayl (أبو جندل بن سهيل)
+*The Companion who came in fetters to al-Ḥudaybiyah*
 
-## 1. Lineage & Early Life
-His original name was **al-ʿĀṣ**, though some sources record it as **ʿAbdullāh**, and he was universally known by his *kunyah* **Abū Jandal** (*al-Iṣābah*, 7:58). He belonged to the noble aristocratic house of **[[Quraysh]]** through **Banū ʿĀmir b. Luʾayy**: **Abū Jandal b. Suhayl b. ʿAmr b. ʿAbd Shams b. ʿAbd Wudd b. Naṣr b. Mālik b. Hisl b. ʿĀmir b. Luʾayy** (*al-Iṣābah*, 7:58).
+Abū Jandal b. Suhayl b. ʿAmr al-Qurashī al-ʿĀmirī ﵁ was a Companion who escaped to the Muslims in his fetters while the treaty of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] was being drawn up, was returned to [[Quraysh]] under its terms, and later joined [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] on the sea coast.[^i7.58][^bukh2731]
 
-His father was the famed orator and chieftain of Quraysh, **Suhayl b. ʿAmr**, and his full brother was the early pioneer **ʿAbdullāh b. Suhayl** ﵁, who migrated to Abyssinia and later crossed the battle lines to join the Muslims on the day of Badr (*al-Iṣābah*, 7:58).
+## Name and early Islam
 
-## 2. Conversion, Torture & The Ordeal at al-Ḥudaybiyah
-Abū Jandal was among the earliest converts to Islam in Makkah (*al-sābiqīn ilā al-Islām*) (*al-Iṣābah*, 7:58). Upon discovering his conversion, his father Suhayl bound him in iron fetters, imprisoned him in their familial compound, and subjected him to intense physical torment to force his apostasy (*al-Iṣābah*, 7:58; *Subul al-Hudā*, 5:54).
+His father was [[Suhayl b. ʿAmr]] b. ʿAbd Shams b. ʿAbd Wudd b. Naṣr b. Mālik b. Ḥisl b. ʿĀmir b. Luʾayy, the orator of Quraysh.[^i3.177] It is said that Abū Jandal's name was ʿAbdullāh,[^i7.58] and also that it was al-ʿĀṣ.[^b10.83] His brother [[ʿAbdullāh b. Suhayl]] ﵁ was older than he.[^i4.107]
 
-In Dhū al-Qaʿdah 6 AH, while his father Suhayl was in the final stages of dictating the terms of **[[Ṣulḥ al-Ḥudaybiyah]]** with the Prophet ﷺ—specifically the controversial extradition clause—Abū Jandal managed to break free from his confinement in Makkah. Dragging his heavy iron chains across the desert (*yarsufu fī quyūdihi*), he stumbled into the Muslim encampment at al-Ḥudaybiyah seeking asylum (*al-Iṣābah*, 7:58; *Subul al-Hudā*, 5:54).
+He was among the early Muslims and among those who were tortured for their Islam.[^i7.58]
 
-Suhayl b. ʿAmr immediately stood up, struck his son violently across the face, seized him by his garment, and cried out:
-> «هَذَا يَا مُحَمَّدُ أَوَّلُ مَنْ أُقَاضِيكَ عَلَيْهِ أَنْ تَرُدَّهُ إِلَيَّ!»
-> *"O Muḥammad! This is the very first person upon whom I hold you to our agreement: that you return him to me!"* (*al-Iṣābah*, 7:58; *Subul al-Hudā*, 5:54).
+## al-Ḥudaybiyah
 
-The Prophet ﷺ pleaded: *«We have not yet concluded or signed the document.»* But Suhayl adamantly declared: *«Then by Allāh, I shall never make peace with you upon anything at all!»* (*al-Iṣābah*, 7:58; *Subul al-Hudā*, 5:54). The Prophet ﷺ then implored: *«Grant him to me as an exceptional favor.»* Suhayl refused (*al-Iṣābah*, 7:59; *Subul al-Hudā*, 5:54).
+Suhayl, who negotiated for Quraysh at [[al-Ḥudaybiyah]], stipulated that any man of theirs who came to the Prophet ﷺ must be returned to them, even if he followed his religion. While this was being settled, Abū Jandal arrived, hobbling in his fetters; he had come out from the lower part of [[Makkah al-Mukarramah|Makkah]] and threw himself among the Muslims.[^bukh2731] In another report, his father had bound him in iron and imprisoned him; he got out, left the road and took to the mountains until he reached al-Ḥudaybiyah, where the Muslims welcomed and congratulated him. When Suhayl saw him, he struck him in the face with a thorn branch and seized him by his clothes.[^s5.55]
 
-As Suhayl dragged him away in chains, Abū Jandal cried out in anguish to the assembled companions:
-> «يَا مَعْشَرَ الْمُسْلِمِينَ! أُرَدُّ إِلَى الْمُشْرِكِينَ يَفْتِنُونِي فِي دِينِي وَقَدْ جِئْتُ مُسْلِمًا؟ أَلَا تَرَوْنَ إِلَى مَا قَدْ لَقِيتُ؟»
-> *"O company of Muslims! Am I to be returned to the polytheists that they may persecute me in my religion, when I have come to you as a Muslim? Do you not see what I have endured?!"* (*al-Iṣābah*, 7:58; *Subul al-Hudā*, 5:54).
+Suhayl declared that his son was the first he demanded back under the terms. The Prophet ﷺ replied that the document was not yet finished, and Suhayl swore that in that case he would never make peace on anything. The Prophet ﷺ asked him to let him have Abū Jandal, and Suhayl refused. Mikraz said, "We have granted him to you." Abū Jandal cried, "Muslims, am I to be returned to the polytheists when I have come as a Muslim? Do you not see what I have met with?" He had been severely tortured for the sake of Allāh.[^bukh2731] According to another account, Mikraz and Ḥuwayṭib took him into a tent and gave him protection, and his father left off him.[^s5.55]
 
-The scene pierced the hearts of the Companions so deeply that tears flowed freely, and [[ʿUmar b. al-Khaṭṭāb]] ﵁ was overcome with grief and indignation (*Subul al-Hudā*, 5:52). The Messenger of Allāh ﷺ comforted Abū Jandal with prophetic reassurance:
-> «يَا أَبَا جَنْدَلٍ، اصْبِرْ وَاحْتَسِبْ، فَإِنَّ اللهَ جَاعِلٌ لَكَ وَلِمَنْ مَعَكَ مِنَ الْمُسْتَضْعَفِينَ فَرَجًا وَمَخْرَجًا، إِنَّا قَدْ عَقَدْنَا بَيْنَنَا وَبَيْنَ الْقَوْمِ صُلْحًا، وَأَعْطَيْنَاهُمْ عَلَى ذَلِكَ وَأَعْطَوْنَا عَهْدَ اللهِ، وَإِنَّا لَا نَغْدِرُ بِهِمْ»
-> *"O Abū Jandal! Be patient and seek Allāh's reward. For Allāh will surely grant you and the oppressed believers with you relief and a way out. We have concluded a treaty of peace with these people, and we have exchanged with them the covenant of Allāh, and we shall never betray our word!"* (*Subul al-Hudā*, 5:54).
+The Prophet ﷺ raised his voice and said: "Abū Jandal, be patient and hope for reward, for Allāh will make relief and a way out for you and for the oppressed with you. We have concluded a settlement with these people and exchanged covenants on it, and we do not break faith."[^s5.56] Suhayl took his son and went back with him.[^i7.59]
 
-Years later at the Battle of Ṣiffīn, the venerable companion [[Sahl b. Ḥunayf]] ﵁ recalled this trial to caution against subjective reasoning in religious affairs:
-> «يَا أَيُّهَا النَّاسُ اتَّهِمُوا رَأْيَكُمْ، لَقَدْ رَأَيْتُنِي يَوْمَ أَبِي جَنْدَلٍ وَلَوْ أَسْتَطِيعُ أَنْ أَرُدَّ أَمْرَ رَسُولِ اللهِ ﷺ لَرَدَدْتُهُ»
-> *"O people, distrust your own opinions! I saw myself on the Day of Abū Jandal—if I had possessed the power to turn back the command of the Messenger of Allāh ﷺ, I would have turned it back!"* (*al-Iṣābah*, 7:59).
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ walked beside Abū Jandal, urging him to be patient, telling him that they were only polytheists and that the blood of one of them was like the blood of a dog, and keeping the hilt of his sword near him. ʿUmar said that he had hoped Abū Jandal would take the sword and strike his father with it, but he spared his father. The affair of Abū Jandal added to the grave distress that the Companions felt at the settlement.[^s5.56]
 
-## 3. The Red Sea Outpost at al-ʿĪṣ
-After being returned to Makkah, Abū Jandal was once again locked in chains. However, when news arrived that **[[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]]** had slain his captor and established an autonomous garrison at **al-ʿĪṣ** on the Syrian coastal highway, Abū Jandal managed another daring escape and made his way to al-ʿĪṣ (*al-Iṣābah*, 4:359; 7:58; *Subul al-Hudā*, 5:63).
+It came to be spoken of as "the day of Abū Jandal". At [[Waqʿat Ṣiffīn|Ṣiffīn]], [[Sahl b. Ḥunayf]] ﵁ told the people to suspect their own opinion: he had seen himself on the day of Abū Jandal, and had he been able to turn back the command of the Messenger of Allāh ﷺ, he would have done so.[^bukh4189][^musl1785]
 
-Out of reverence for his Qurashī lineage and status, Abū Baṣīr immediately yielded leadership of the prayers and communal authority to Abū Jandal (*Subul al-Hudā*, 5:63). A brigade of three hundred escaped believers gathered under their banners, choking off the economic lifeline of Quraysh (*Subul al-Hudā*, 5:63). Abū Jandal composed martial verse from their coastal bastion:
-> أَبْلِغْ قُرَيْشًا عَنْ أَبِي جَنْدَلٍ ... أَنَّا بِذِي الْمَرْوَةِ فِي السَّاحِلِ  
-> فِي مَعْشَرٍ تَخْفِقُ رَايَاتُهُمْ ... بِكُلِّ لَدْنٍ ذَابِلٍ نَاحِلِ  
-> *"Convey to Quraysh from Abū Jandal: that we are encamped at Dhū al-Marwah on the coastline, in a company whose banners flutter above every slender, lethal spear!"* (*Subul al-Hudā*, 5:63).
+## With Abū Baṣīr
 
-When Quraysh surrendered to their economic blockade and formally petitioned the Prophet ﷺ to waive the extradition clause, the Prophet wrote to them ordering their return to Madīnah (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63). When the letter arrived, Abū Baṣīr passed away. Abū Jandal prayed over him, buried him, erected a mosque at his tomb, and led the three hundred warriors triumphantly into Madīnah (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63).
+Abū Jandal escaped from Quraysh and joined Abū Baṣīr on the sea coast. Every man of Quraysh who had accepted Islam and got away did the same, until they formed a band.[^bukh2731] In one report Abū Jandal set out with seventy riders who had become Muslim; they disliked both going to the Prophet ﷺ during the truce and staying among their own people.[^s5.62][^s5.63] Abū Baṣīr handed the command to him because he was of Quraysh, and he led them in prayer. People of [[Banū Ghifār]], Aslam, Juhaynah and others gathered to him until they were three hundred fighting men.[^s5.63] He composed verses telling Quraysh that he was at Dhū al-Marwah on the coast, among men whose banners were fluttering.[^s5.63]
 
-## 4. Later Campaigns & Martyrdom
-Abū Jandal participated alongside the Prophet ﷺ in **[[Fatḥ Makkah]]** (where his father Suhayl b. ʿAmr ultimately embraced Islam), the **[[Ghazwat Ḥunayn]]**, the Siege of al-Ṭāʾif, and **[[Ghazwat Tabūk]]** (*al-Iṣābah*, 7:59).
+The band intercepted every caravan of Quraysh that they heard had set out for al-Shām, killing its men and taking its goods. Quraysh therefore sent to the Prophet ﷺ, imploring him by Allāh and by kinship to send for them, and saying that whoever came to him would be safe. The Prophet ﷺ sent to them, and Allāh sent down [[Sūrat al-Fatḥ|al-Fatḥ]] 24–26.[^bukh2731] In another report Quraysh sent [[Abū Sufyān b. Ḥarb]] with their plea, and the Prophet ﷺ wrote ordering Abū Baṣīr and Abū Jandal to come to him and their followers to return to their lands and families. The letter reached Abū Baṣīr as he was dying, and he died with it in his hands. Abū Jandal buried him on the spot and made a mosque by his grave,[^s5.63] having prayed over him.[^i4.359] He then came to the Prophet ﷺ with some of his companions, while the rest went back to their families.[^s5.63]
 
-Following the Prophet's ﷺ passing, Abū Jandal dedicated the rest of his life to Jihād in Syria during the Caliphate of [[Abū Bakr al-Ṣiddīq]] ﵁ and [[ʿUmar b. al-Khaṭṭāb]] ﵁. He displayed extraordinary bravery at the Battle of the Yarmūk (*al-Iṣābah*, 7:59). 
+ʿUrwah said that those who had advised the Prophet ﷺ to keep Abū Jandal from his father after the agreement then knew that obedience to him was better for them, in what they liked and what they disliked.[^s5.63]
 
-He met his martyrdom in Syria during the historic **Plague of ʿAmwās** (*Ṭāʿūn ʿAmwās*) in **18 AH** (639 CE), dying alongside his father Suhayl b. ʿAmr (*al-Iṣābah*, 7:59).
+## After the Prophet ﷺ
 
-## 5. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 7, pp. 58–59 (biography no. 9699).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 5, pp. 53–55 (*Dhikr Mujīʾ Abī Jandal*); pp. 60–64 (*Dhikr Qudūm Abī Baṣīr*).
+Abū Jandal was present at the conquest of al-Shām.[^b10.83] As the armies drew near at [[Ghazwat al-Yarmūk|al-Yarmūk]], he was among those who went forward with [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ to meet the Roman commander and call him to Allāh.[^b9.545][^b9.557]
+
+According to a report of Sayf b. ʿUmar, he was one of a group of Muslims who drank wine, holding that the Qurʾān's words about it (al-Māʾidah 91) left them a choice. The people whom [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] gathered rejected this reading; the men acknowledged that wine was forbidden and were flogged. Abū Jandal was so troubled afterwards that ʿUmar wrote to him, urging him to repent and not to despair.[^b10.70]
+
+## Disputed points
+
+**Badr, the Conquest and his death.** The authors of the *maghāzī* are cited as counting Abū Jandal among those present at [[Ghazwat Badr al-Kubrā|Badr]]: he came with the polytheists and went over to the Muslims, was later taken captive, and was tortured to make him leave his religion. It is also reported from [[al-Wāqidī]] that at the [[Fatḥ Makkah|conquest of Makkah]] he obtained a guarantee of safety for his father, though the words of Suhayl quoted for this name his son ʿAbdullāh. Khalīfah, [[Ibn Isḥāq]], Abū Maʿshar and others said that Abū Jandal was martyred at al-Yamāmah, aged thirty-eight.[^i7.59] In the entry of his brother ʿAbdullāh, however, it is ʿAbdullāh who fled to the Muslims at Badr, obtained safety for his father at the Conquest and was martyred at al-Yamāmah, though it is also said that he died at Juwāthā in al-Baḥrayn.[^i4.107] According to [[Ibn Kathīr]], Abū Jandal died in the plague of ʿAmwās.[^b10.83]
+
+**Returning him to Quraysh.** al-Khaṭṭābī reports two explanations from the scholars. One is that dissimulation is permitted to a person who fears destruction, so returning him did not hand him over to it. The other is that he was returned only to his father, who would most likely not put him to death.[^s5.77] The scholars also differ on whether a truce may require the return of those who come to the Muslims as Muslims: some permit it on the strength of the story of Abū Jandal and Abū Baṣīr, and others hold that this was abrogated.[^s5.77]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh2731]: *Ṣaḥīḥ al-Bukhārī*, no. 2731.
+[^bukh4189]: *Ṣaḥīḥ al-Bukhārī*, no. 4189; also no. 3181.
+[^musl1785]: *Ṣaḥīḥ Muslim*, no. 1785.
+[^s5.55]: *Subul al-Hudā*, 5:55.
+[^s5.56]: *Subul al-Hudā*, 5:56.
+[^s5.62]: *Subul al-Hudā*, 5:62.
+[^s5.63]: *Subul al-Hudā*, 5:63.
+[^s5.77]: *Subul al-Hudā*, 5:77.
+[^i3.177]: *al-Iṣābah*, no. 3586 (3:177).
+[^i4.107]: *al-Iṣābah*, no. 4754 (4:107), partly from al-Wāqidī.
+[^i4.359]: *al-Iṣābah*, no. 5413 (4:359), from Mūsā b. ʿUqbah.
+[^i7.58]: *al-Iṣābah*, no. 9699 (7:58).
+[^i7.59]: *al-Iṣābah*, no. 9699 (7:59).
+[^b9.545]: *al-Bidāyah*, 9:545.
+[^b9.557]: *al-Bidāyah*, 9:557.
+[^b10.70]: *al-Bidāyah*, 10:70–71, from Ibn Jarīr.
+[^b10.83]: *al-Bidāyah*, 10:83.
