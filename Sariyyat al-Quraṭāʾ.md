@@ -69,9 +69,9 @@ Thumāmah went to al-Yamāmah and stopped anything being carried from it to Makk
 
 **His words.** The sound reading of his answer is *dhā damin*, one whose killing would give satisfaction and whose killer would have his revenge. Some narrate *dhā dhimmin*, one who enjoys protection among his people; al-Qāḍī judged the first sounder, since it would not have been lawful to kill a man under protection.[^s6.75] The answer has also been explained as meaning one from whom blood is due, so that no blame falls on whoever kills him.[^musl1764b]
 
-**Places.** For the palm trees where he washed, one text has *najl*;[^bukh4372] the narration is also given as *nakhl*, palms, and Ibn Durayd has the word with *jīm*, meaning flowing water.[^s6.75] The "valley of Makkah" (*baṭn Makkah*) has been explained as the side towards [[al-Ḥudaybiyah]], as the valley of Makkah itself, and as al-Tanʿīm.[^s6.75]
+**Places.** For the palm trees where he washed, the narration is *nakhl*, palms;[^s6.75] one text has *najl*,[^bukh4372] and Ibn Durayd gives the word with *jīm*, meaning flowing water.[^s6.75] The "valley of Makkah" (*baṭn Makkah*) has been explained as the side towards [[al-Ḥudaybiyah]], as the valley of Makkah itself, and as al-Tanʿīm.[^s6.75]
 
-**Names.** Al-Quraṭāʾ are identified as Qurṭ, Qurayṭ and Qarīṭ.[^s6.72][^s6.73] The name al-Bakarāt, that of lofty mountains beside a water called al-Bakrah, has also been read as the dual al-Bakrān, a place in the district of Ḍariyyah, with the suggestion that the plural is a copyist's slip. Al-Ṣāliḥī rejects this as very far-fetched, since the books of *maghāzī* that he had seen agree on the plural.[^s6.73] The name of al-Ḥārith's father is also read Khazmah, or Khazamah, the latter affirmed in *al-Iṣābah*.[^s6.73]
+**Names.** Al-Quraṭāʾ are identified as Qurṭ, Qurayṭ and Qarīṭ.[^s6.72][^s6.73] The name al-Bakarāt, that of lofty mountains beside a water called al-Bakrah, has also been read as the dual al-Bakrān, a place in the district of Ḍariyyah, with the suggestion that the plural is a copyist's slip. Al-Ṣāliḥī rejects this as very far-fetched, since the books of *maghāzī* that he had seen agree on the plural.[^s6.73] The name of al-Ḥārith's father is vocalised Khazmah; it is also said to be Khazamah, which is affirmed in *al-Iṣābah*, or, in the diminutive, Khuzaymah.[^s6.73]
 
 ## References
 
