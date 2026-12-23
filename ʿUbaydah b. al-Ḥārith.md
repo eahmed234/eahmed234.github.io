@@ -23,7 +23,7 @@ death_place: "[[Wādī al-Ṣafrāʾ|al-Ṣafrāʾ]]"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
 role: "Commander of the expedition to Baṭn Rābigh; one of the three who duelled for the Muslims at Badr"
-primary_source: "*al-Iṣābah*, 4:352–353 (no. 5391); *Subul al-Hudā*, 4:34–36"
+primary_source: "*al-Iṣābah*, 4:352–353 (no. 5391); *Subul al-Hudā*, 4:35–36"
 ---
 
 # ʿUbaydah b. al-Ḥārith (عبيدة بن الحارث)
@@ -36,7 +36,7 @@ primary_source: "*al-Iṣābah*, 4:352–353 (no. 5391); *Subul al-Hudā*, 4:34�
 
 He accepted Islam early and was at that time the head of Banū ʿAbd Manāf.[^i4.353] According to one report, he became Muslim in the same hour as [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿUthmān b. Maẓʿūn]], [[ʿAbd al-Raḥmān b. ʿAwf]] and Abū Salamah b. ʿAbd al-Asad ﵃, before the Prophet ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
 
-He was with the Prophet ﷺ in [[Makkah al-Mukarramah|Makkah]] and then emigrated.[^i4.353] In the brotherhood made among the [[al-Muhājirūn|Muhājirūn]] before the [[al-Hijrah ilā al-Madīnah|hijrah]], the Prophet ﷺ is reported to have paired him with [[Bilāl b. Rabāḥ|Bilāl]] ﵁; the same report also pairs him with Sālim, the *mawlā* of Abū Ḥudhayfah.[^s3.363] In the second brotherhood, made after the hijrah,[^s3.363] he was paired with [[ʿUmayr b. al-Ḥumām]] ﵁.[^s3.366]
+He was with the Prophet ﷺ in [[Makkah al-Mukarramah|Makkah]] and then emigrated.[^i4.353] In the brotherhood made among the [[al-Muhājirūn|Muhājirūn]] before the [[al-Hijrah ilā al-Madīnah|hijrah]], the Prophet ﷺ is reported to have paired him with [[Bilāl b. Rabāḥ|Bilāl]] ﵁.[^s3.363] In the second brotherhood, made after the hijrah,[^s3.363] he was paired with [[ʿUmayr b. al-Ḥumām]] ﵁.[^s3.366]
 
 ## The expedition to Baṭn Rābigh
 
