@@ -96,9 +96,9 @@ An Umm ʿUmārah al-Anṣāriyyah came to the Prophet ﷺ and said, "I see that 
 [^i8.443]: *al-Iṣābah*, no. 12183 (8:443).
 [^s3.203]: *Subul al-Hudā*, 3:203, from Kaʿb b. Mālik.
 [^s4.201]: *Subul al-Hudā*, 4:201.
-[^s4.202]: *Subul al-Hudā*, 4:202, from al-Balādhurī and Ibn Saʿd.
+[^s4.202]: *Subul al-Hudā*, 4:202; the water-skin, the twelve men and al-Yamāmah from al-Balādhurī, the woollen wraps from Ibn Saʿd.
 [^s5.33]: *Subul al-Hudā*, 5:33.
 [^s5.48]: *Subul al-Hudā*, 5:48.
 [^s5.57]: *Subul al-Hudā*, 5:57.
-[^s5.330]: *Subul al-Hudā*, 5:330, from al-Wāqidī.
+[^s5.330]: *Subul al-Hudā*, 5:330; the account of the four women from al-Wāqidī.
 [^s5.331]: *Subul al-Hudā*, 5:331, from al-Wāqidī.

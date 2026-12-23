@@ -1597,3 +1597,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.441.07 — «ابنها عباد بن تميم بن زيد», while I8.441.09 has «عبادة بن تميم» calling her his paternal aunt; reading taken: ʿAbbād is not called her son
 - 2026-12-23 · ledger · I8.442.02 — the second woman at al-ʿAqabah is printed «أم سبيع», elsewhere Umm Manīʿ (S3.203.03); reading taken: her own account says "another woman"; Asmāʾ bint ʿAmr is named only from Kaʿb's account (S3.203.03)
 - 2026-12-23 · ledger · I8.441.04 — where Abū ʿUmar's words end (on narration from her) is not marked; reading taken: the narrators stated with no speaker named
+- 2026-12-23 · verify · S4.202.04 — «وجرحت اثني عشر رجلا» could be read as wounding or being wounded; reading taken: she wounded twelve men
+- 2026-12-23 · verify · S5.330.20 — «قلت أم عمارة» is faulty as printed; reading taken: the account of the four women is given as hers
