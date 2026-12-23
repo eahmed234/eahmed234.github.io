@@ -25,7 +25,7 @@ primary_source: "al-Bidāyah wa-l-Nihāyah, 11:180"
 
 ## Parentage
 
-His mother, Tumāḍir, was the daughter of [[al-Aṣbagh b. ʿAmr al-Kalbī|al-Aṣbagh b. ʿAmr]], king of her people. ʿAbd al-Raḥmān married her and brought her to Madīnah.[^i8.56] The marriage took place on his [[Sariyyat Dūmat al-Jandal|expedition to Dūmat al-Jandal]].[^s6.94] She was the first woman of [[Banū Kalb|Kalb]] whom a man of [[Quraysh]] married, and Abū Salamah was the only child she bore to ʿAbd al-Raḥmān.[^i8.56] His son ʿUmar transmitted from him.[^i8.56]
+His mother, Tumāḍir, was the daughter of [[al-Aṣbagh b. ʿAmr al-Kalbī|al-Aṣbagh b. ʿAmr]], king of her people; it is also said that she was Tumāḍir bint Zabbān b. al-Aṣbagh. ʿAbd al-Raḥmān married her and brought her to Madīnah.[^i8.56] The marriage took place on his [[Sariyyat Dūmat al-Jandal|expedition to Dūmat al-Jandal]].[^s6.94] She was the first woman of [[Banū Kalb|Kalb]] whom a man of [[Quraysh]] married, and Abū Salamah was the only child she bore to ʿAbd al-Raḥmān.[^i8.56] His son ʿUmar transmitted from him.[^i8.56]
 
 ## With ʿĀʾishah and the Companions
 
@@ -41,7 +41,7 @@ When [[Abū Hurayrah]] ﵁ was in great pain, Abū Salamah visited him, held him
 
 A man came to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, while Abū Hurayrah was sitting with him, to ask about a woman who gave birth forty nights after her husband's death. Ibn ʿAbbās answered that she should observe the later of the two terms. Abū Salamah cited the verse: "As for those who are pregnant, their term is until they deliver their burden." Abū Hurayrah sided with "my brother's son", meaning Abū Salamah. Ibn ʿAbbās sent his servant Kurayb to ask [[Umm Salamah]] ﵂, who said that the husband of Subayʿah al-Aslamiyyah had been killed while she was pregnant, that she gave birth forty nights after his death and was sought in marriage, and that the Messenger of Allāh ﷺ married her off.[^bukh4909] In another report Abū Salamah told Ibn ʿAbbās that such a woman had become free to marry, and the two went on disputing the point.[^musl1485]
 
-He narrated from [[Ṭalḥah b. ʿUbaydillāh]] ﵁,[^i3.430] [[ʿAmr b. al-ʿĀṣ]] ﵁[^i4.539] and [[Salamah b. al-Akwaʿ]] ﵁, including the latter's account of the horsemen sent under [[Kurz b. Jābir al-Fihrī|Kurz b. Jābir]] ﵁ after the [[Sariyyat al-ʿUraniyyīn|ʿUraniyyūn]].[^i5.434] He also transmitted from [[Jābir b. ʿAbdillāh]] ﵄ the Prophet's ﷺ account of the pause in revelation.[^s2.273] When Yaḥyā b. Abī Kathīr asked him which part of the Qurʾān was sent down first, he answered, "O you wrapped in your cloak." Yaḥyā said that he had been told it was "Recite in the name of your Lord who created", and the reply cited Jābir's report from the Prophet ﷺ.[^s2.273]
+He narrated from [[Ṭalḥah b. ʿUbaydillāh]] ﵁,[^i3.430] [[ʿAmr b. al-ʿĀṣ]] ﵁[^i4.539] and [[Salamah b. al-Akwaʿ]] ﵁, including the latter's account of the horsemen sent under [[Kurz b. Jābir al-Fihrī|Kurz b. Jābir]] ﵁ in pursuit of the [[Sariyyat al-ʿUraniyyīn|ʿUraniyyūn]].[^i5.434] He also transmitted from [[Jābir b. ʿAbdillāh]] ﵄ the Prophet's ﷺ account of the pause in revelation.[^s2.273] When Yaḥyā b. Abī Kathīr asked him which part of the Qurʾān was sent down first, he answered, "O you wrapped in your cloak." Yaḥyā said that he had been told it was "Recite in the name of your Lord who created", and was answered with Jābir's words, "I will tell you only what the Messenger of Allāh ﷺ said," followed by the Prophet's account of his retreat at [[Ḥirāʾ]].[^s2.273]
 
 Of the mount of [[al-Isrāʾ wal-Miʿrāj|the Night Journey]], he and [[Saʿīd b. al-Musayyab]] said that it was the beast on which Ibrāhīm ﵇ used to visit the Sacred House.[^s3.80] He also said, like others, that the Messenger of Allāh ﷺ died on a Monday and was not buried until Tuesday.[^b8.151]
 
@@ -77,7 +77,7 @@ When the letter of al-Walīd b. ʿAbd al-Malik was read, ordering the chambers o
 [^i3.430]: *al-Iṣābah*, 3:430.
 [^i4.158]: *al-Iṣābah*, 4:158, from al-Bayhaqī's *al-Shuʿab*.
 [^i4.539]: *al-Iṣābah*, 4:539.
-[^i5.434]: *al-Iṣābah*, 5:434, from al-Ṭabarānī.
+[^i5.434]: *al-Iṣābah*, 5:434, from al-Ṭabarānī through Mūsā b. Muḥammad al-Taymī, who is weak but is corroborated by Yazīd b. Rūmān.
 [^i7.361]: *al-Iṣābah*, 7:361, from Ibn Abī al-Dunyā with a sound chain.
 [^i8.56]: *al-Iṣābah*, no. 10957 (8:56), from Ibn Saʿd and al-Wāqidī.
 [^i8.235]: *al-Iṣābah*, 8:235.
