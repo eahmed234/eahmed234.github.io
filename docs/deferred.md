@@ -1312,3 +1312,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B9.610.01 — nasab printed «عمر بن مخزوم» against «عمرو» (I 4:443); reading taken: the nasab as al-Iṣābah gives it
 - 2026-12-23 · ledger · S5.253.03 — «من غلامك الرومي» (your slave) against «غلام لها» (S5.252.08); reading taken: each as printed; a note should call him only the Byzantine slave who went with her
 - 2026-12-23 · verify · B9.611.01 — whether «ويقال» covers only that no sin of his was known, or also that he used to kiss the muṣḥaf; reading taken: "it is said" covers both
+
+## Abū Quḥāfah
+- 2026-12-23 · ledger · I4.374.03 — the speaker «عبد الله» in al-Fākihī's report is not identified; reading taken: "ʿAbdullāh", no nasab
+- 2026-12-23 · ledger · I4.375.14 — age at death ninety-seven in the matn, seventy-seven in manuscript أ (I4.375.18); reading taken: ninety-seven, the variant cited as taḥqīq
