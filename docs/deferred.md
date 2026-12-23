@@ -1324,3 +1324,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Ḥārith b. Hishām
 - 2026-12-23 · ledger · I1.698.14 — «عتبة بن سهل بن عمرو», likely a misprint for Suhayl; reading taken: "ʿUtbah b. Sahl b. ʿAmr", as printed
 - 2026-12-23 · ledger · I1.698.14 — «فأتى به» does not say clearly who brought ʿAbd al-Raḥmān to ʿUmar; reading taken: "was brought", no bringer named
+- 2026-12-23 · ledger · S5.231.01 — Umm Hāniʾ's report does not name the two men of Banū Makhzūm; al-Ḥārith's own report (5:249) has him and ʿAbdullāh b. Abī Rabīʿah enter her house; reading taken: the men are unnamed in S5.231, and each report is kept to what it says
