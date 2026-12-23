@@ -1238,3 +1238,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.517.11 — «ولم يعقب من بيت أبي سفيان ولدا» reads oddly; reading taken: "he left no child"
 - 2026-12-23 · ledger · B9.566.01 — Yazīd «من ناحية القلب» at al-Yarmūk, against «على الميسرة» (B9.553.01); reading taken: both kept as printed, not reconciled
 - 2026-12-23 · ledger · B10.083.01 — «وليس في الكتب شيء»: which books is not said; reading taken: nothing of his is in "the Books"
+- 2026-12-23 · rewrite · I6.517.05 — ʿUmar puts him over Damascus at Muʿādh's death, while B10.082.03 has him govern it from its conquest; reading taken: both reported, not reconciled
