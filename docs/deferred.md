@@ -1241,3 +1241,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I6.517.05 — ʿUmar puts him over Damascus at Muʿādh's death, while B10.082.03 has him govern it from its conquest; reading taken: both reported, not reconciled
 - 2026-12-23 · verify · B9.553.03 — in Isḥāq b. Bishr's account of al-Yarmūk the left wing is Qabāth b. Ashyam, against Yazīd in Khālid's array (B9.553.01); reading taken: both reported, not reconciled
 - 2026-12-23 · fix · B 9:546 — ledger has no entry for Heraclius ordering an army against each commander; reading taken: the note says so, citing 9:546–547
+
+## Suhayl b. ʿAmr
+- 2026-12-23 · ledger · I3.178.10 — the print «من طريق ابن أبي النبي صلى الله عليه وآله وسلم استهداه» has words missing; reading taken: only that the Prophet ﷺ asked him for Zamzam water
+- 2026-12-23 · ledger · S5.227.11 — the print has «سهيل بن عمر»; reading taken: Suhayl b. ʿAmr
+- 2026-12-23 · ledger · M1784.01 — *Muslim* prints «سهل بن عمرو» and then «سهيل» in the same report; reading taken: Suhayl
+- 2026-12-23 · ledger · S10.97.05 — the print has «وإني كنت نبيا», against «وإن كنت نبيا» (S4.70.36); reading taken: "though I am a prophet"
+- 2026-12-23 · ledger · B9.670.01 / S5.250.05 — Islam on the day of the Conquest, or later at al-Jiʿrānah; reading taken: both reported, not reconciled
+- 2026-12-23 · ledger · I4.361.02 — «في خلافة» names no caliph; reading taken: none named
