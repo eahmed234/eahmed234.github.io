@@ -1506,3 +1506,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Abū Marthad al-Ghanawī
 - 2026-12-23 · rewrite · B9.539.01 — *al-Bidāyah* 9:539 calls him an ally of al-ʿAbbās, against Ḥamzah (I 7:305, S 6:11), and is cited only for what follows the Prophet's ﷺ death; reading taken: ally of Ḥamzah, al-ʿAbbās not mentioned
+- 2026-12-23 · verify · S 5:266 — Ibn Ḥajar's «كان مع كل واحد منهما آخر تبعا له» does not name the two meant; reading taken: "each of the two had another with him", as printed, no names supplied

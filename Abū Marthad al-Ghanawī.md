@@ -42,11 +42,11 @@ He and his son [[Marthad b. Abī Marthad al-Ghanawī|Marthad]] ﵁ were allies o
 
 ## In the Prophet's ﷺ lifetime
 
-The expedition of Ḥamzah to Sayf al-Baḥr set out in Ramaḍān, seven months after the [[al-Hijrah ilā al-Madīnah|Hijrah]]. A white banner was tied for Ḥamzah, and Abū Marthad carried it.[^s6.11] It is said by several authorities to have been the first banner tied in Islam, but [[Ibn Isḥāq]] mentions that the first was that of [[ʿUbaydah b. al-Ḥārith]] ﵁.[^s6.11]
+The expedition of Ḥamzah to Sayf al-Baḥr is dated to Ramaḍān, seven months after the [[al-Hijrah ilā al-Madīnah|Hijrah]], though al-Madāʾinī placed it in Rabīʿ al-Awwal of 2 AH and Abū ʿUmar after Rabīʿ al-Ākhir. A white banner was tied for Ḥamzah, and Abū Marthad carried it. It is said by several authorities to have been the first banner tied in Islam, but [[Ibn Isḥāq]] mentions that the first was that of [[ʿUbaydah b. al-Ḥārith]] ﵁, and that people differed over which of the two banners came first.[^s6.11]
 
 In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Companions, Abū Marthad was paired with [[ʿUbādah b. al-Ṣāmit]] ﵁.[^s3.367]
 
-[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ related that the Messenger of Allāh ﷺ sent him with Abū Marthad and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄, all of them on horseback, to Rawḍat Khākh. There they were to find a woman of the idolaters carrying a letter from [[Ḥāṭib b. Abī Baltaʿah]] to the idolaters. They overtook her, obtained the letter and brought her to the Prophet ﷺ.[^bukh3983] In another report the third rider is [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]] ﵁ in place of Abū Marthad.[^bukh3007] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] allows that all three may have been with ʿAlī, each narrator mentioning one whom the other did not, and then holds that each of the two men apparently had another with him, accompanying him.[^s5.266]
+[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ related that the Messenger of Allāh ﷺ sent him with Abū Marthad and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄, all of them on horseback, to Rawḍat Khākh. There they were to find a woman of the idolaters carrying a letter from [[Ḥāṭib b. Abī Baltaʿah]] to the idolaters. They overtook her, obtained the letter and brought her to the Prophet ﷺ.[^bukh3983] In another report the third rider is [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]] ﵁ in place of Abū Marthad.[^bukh3007] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] allows that all three may have been with ʿAlī, each narrator mentioning one whom the other did not, and then says that it appears that each of the two had another with him, accompanying him.[^s5.266]
 
 ## His report from the Prophet ﷺ
 
