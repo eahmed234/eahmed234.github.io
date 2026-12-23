@@ -895,3 +895,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S6.326.16 — the year ten is given for «ذلك», not plainly for the delegation; reading taken: the note dates only the letters, and carries no year tag or date_hijri
 - 2026-12-22 · verify · S11.358.04 — «قال: وبعث به مع السائب بن العوام» does not say which letter «به» is; reading taken: the Prophet's ﷺ reply, the letter mentioned just before
 - 2026-12-22 · verify · S11.358.01 — 11:358 has the Prophet ﷺ write first and Musaylimah answer, while 6:326 gives Musaylimah's letter and the reply; reading taken: both told, the second as "another account", not reconciled
+
+## Wafd al-Ashʿariyyīn
+
+- 2026-12-22 · ledger · S5.135.03 — «إما قال: في بضع» has no following number; reading taken: "some", or fifty-three or fifty-two men, as the narrator's doubt
+- 2026-12-22 · ledger · S5.135.04 — whether «ثم خرجنا في بر حتى أتينا المدينة» is still Ibn Mandah's wording is not marked; reading taken: the Makkah and overland clauses are not used as part of the main account
+- 2026-12-22 · ledger · S5.136.07 — «أبو بريدة», perhaps Abū Burdah; reading taken: the name kept as printed, better left out of the note
+- 2026-12-22 · ledger · S6.273.03 — «استمدت» is not glossed; reading taken: left as *istamaddat*, not translated
+- 2026-12-22 · ledger · S6.273.05 — «والذين قادهم», apparently for «والذي قادهم»; reading taken: "those whom ʿAmr b. al-Ḥamiq led", no speaker named
+- 2026-12-22 · ledger · S6.273.09 — «وأحمد بن أنس», apparently for «عن أنس»; reading taken: Aḥmad [from] Anas
+- 2026-12-22 · ledger · S6.274.07 — whose «قال» precedes the account of their Islam; reading taken: no speaker named
