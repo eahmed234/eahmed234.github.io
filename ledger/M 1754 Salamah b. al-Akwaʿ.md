@@ -85,6 +85,14 @@ The Prophet ﷺ then sent Salamah to ʿAlī, whose eyes were sore; Salamah broug
 > قال: وبرز له عمي عامر
 Salamah: my uncle ʿĀmir came out to meet Marḥab.
 
+### M1807.21 · matn · plain
+> وجاء عمي عامر برجل من العبلات يقال له مكرز. يقوده إلى رسول الله صلى الله عليه وآله وسلم. على فرس مجفف في سبعين من المشركين … فعفا عنهم رسول الله صلى الله عليه وآله وسلم. وأنزل الله: ﴿هو الذي كف أيديهم عنكم
+Salamah: my uncle ʿĀmir brought a man of the ʿAbalāt called Mikraz, leading him to the Messenger of Allāh ﷺ on an armoured horse, among seventy polytheists; the Messenger of Allāh ﷺ pardoned them, and Allāh sent down (al-Fatḥ 48:24).
+
+### M1807.22 · matn · plain
+> فلما أصبحنا إذا عبد الرحمن الفزاري قد أغار على ظهر رسول الله صلى الله عليه وآله وسلم. فاستاقه أجمع. وقتل راعيه
+In the morning ʿAbd al-Raḥmān al-Fazārī had raided the camels of the Messenger of Allāh ﷺ, driven them all off and killed their herdsman.
+
 ### M1807.20 · taḥqīq · hedge
 > وقد سبق في حديث أبي الطاهر عن ابن وهب أنه قال: أخي. فلعله كان أخاه من الرضاعة، وكان عمه من النسب
 Editor's note: in the report of Abū al-Ṭāhir from Ibn Wahb Salamah said "my brother"; perhaps ʿĀmir was his brother by suckling and his uncle by descent.

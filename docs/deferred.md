@@ -1198,3 +1198,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.127.03 — «وقيل: اسم أبيه وهب» does not say outright whose father is meant; reading taken: "his father", that is, Salamah's, the entry's subject
 - 2026-12-23 · ledger · I3.472.01, M1807.19, M1802.01 — ʿĀmir is called Salamah's uncle in some reports and his brother in others; reading taken: both reported, with Ibn Ḥajar's possible reconciliation (I3.472.02) and the editor's (M1807.20)
 - 2026-12-23 · rewrite · I3.127.11, I3.127.15 — death in 74 «على الصحيح», but Ibn Saʿd's and al-Balādhurī's "end of Muʿāwiyah's caliphate" is reported after it without being rejected; reading taken: all dates reported, the old `74-ah` tag removed
+- 2026-12-23 · verify · M1807.22, S5.95 — Muslim names ʿAbd al-Raḥmān al-Fazārī as the raider of the camels, *Subul* 5:95 ʿUyaynah b. Ḥiṣn; reading taken: both reported, Muslim first, neither preferred
