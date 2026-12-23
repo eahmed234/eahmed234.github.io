@@ -1161,3 +1161,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.119.20 — the print has «أبو ربيعة الإيادي، عن أبي بريدة»; reading taken: Abū Buraydah, as printed
 - 2026-12-23 · ledger · I3.119.21 — the print has «سلمان بن المغيرة», possibly a slip for «سليمان»; reading taken: Salmān b. al-Mughīrah, as printed
 - 2026-12-23 · rewrite · S10.249.10 — whether «وليس بشيء» covers both sayings or only Islam in Makkah, and whose verdict it is; reading taken: applied to the Makkah report only, no speaker named
+
+## al-Miqdād b. ʿAmr
+- 2026-12-23 · ledger · I6.160.11 — «فذكر فيهم» has no name after it; reading taken: al-Miqdād is mentioned among the seven, as the sentence stands in his entry
+- 2026-12-23 · ledger · I6.160.12 — the print has «مخارق بن طارق», against «مخارق، عن طارق» in K 3952; reading taken: as printed, the note can cite K 3952
+- 2026-12-23 · ledger · I6.161.01 — «من طريقه» has no clear referent, and Karīmah is printed as al-Miqdād's «زوج» (6:160: his daughter); reading taken: as printed, no one identified
