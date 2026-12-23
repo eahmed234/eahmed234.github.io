@@ -17,7 +17,7 @@ belligerents:
   - "[[Quraysh]] with those of [[Kinānah b. Khuzaymah|Kinānah]] who were with them"
   - "Qays ʿAylān"
 leader: "Ḥarb b. Umayyah, chief of Quraysh and Kinānah"
-outcome: "Peace: hostages handed to Hawāzin and then released when the blood claims were forgone"
+outcome: "Peace: hostages handed to Hawāzin, then released when Banū ʿĀmir b. Ṣaʿṣaʿah forwent the blood"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 152–153)"
 ---
 
@@ -28,7 +28,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 152–153)"
 
 ## Name
 
-*Al-Fijār* has the sense of *al-mufājarah*, committing outrage against one another. The war was so called because the fighting was in the sacred month, so that all of them committed outrage in it.[^s2.153] The Arabs had four Fijār wars.[^s2.153]
+*Al-Fijār* has the sense of *al-mufājarah*, committing outrage against one another. The war was so called because the fighting was in the sacred month, so that all of them committed outrage in it. The Arabs had four Fijār wars.[^s2.153]
 
 ## Cause
 
@@ -44,9 +44,11 @@ The two sides met on several days after this one, and Kinānah and Qays had six 
 
 On the Day of al-Ḥurayrah, near Nakhlah, a place close to [[Makkah al-Mukarramah|Makkah]], Quraysh were routed, except Banū Naṣr among them, who stood firm.[^s2.152][^s2.153]
 
+[[al-Zubayr b. ʿAbd al-Muṭṭalib]], an uncle of the Prophet ﷺ, was chief of [[Banū Hāshim]] and [[Banū al-Muṭṭalib]] in the war.[^s11.82]
+
 ## The Prophet ﷺ in the war
 
-The uncles of the Messenger of Allāh ﷺ took him out with them, and he was present on some of the days.[^s2.152] He said of the war: "I was present at it with my uncles, and I shot some arrows in it, and I would not wish that I had not done it; and I used to supply my uncles with arrows."[^s2.152]
+The uncles of the Messenger of Allāh ﷺ took him out with them, and he was present on some of the days. He said of the war: "I was present at it with my uncles, and I shot some arrows in it, and I would not wish that I had not done it; and I used to supply my uncles with arrows."[^s2.152]
 
 ## Peace
 
@@ -62,14 +64,15 @@ The pact of [[Ḥilf al-Fuḍūl]] was made in Dhū al-Qaʿdah, twenty years bef
 
 ## Disputes
 
-**Date.** [[al-Wāqidī]] places the war in Shawwāl; it is also said to have been in Shaʿbān, as in *al-Rawḍ*. According to [[Ibn Hishām]], the Messenger of Allāh ﷺ had reached fourteen or fifteen years of age when it broke out; [[Ibn Isḥāq]] says twenty. It is also dated twenty years before the mission.[^s2.152] He was twenty years old at the time of Ḥilf al-Fuḍūl, which followed the return from al-Fijār.[^s2.154]
+**Date.** [[al-Wāqidī]] places the war in Shawwāl; it is also said to have been in Shaʿbān. According to [[Ibn Hishām]], the Messenger of Allāh ﷺ had reached fourteen or fifteen years of age when it broke out; [[Ibn Isḥāq]] says twenty. It is also dated twenty years before the mission.[^s2.152] He was twenty years old at the time of Ḥilf al-Fuḍūl, which followed the return from al-Fijār.[^s2.154]
 
-**Whether the Prophet ﷺ fought.** [[al-Suhaylī]] mentioned that he did not fight in the war. Against this stands the report narrated by [[Ibn Saʿd]], that he did fight in it.[^s2.153]
+**Whether the Prophet ﷺ fought.** [[al-Suhaylī]] stated that he did not fight in the war. Against this stands the report narrated by [[Ibn Saʿd]], that he did fight in it.[^s2.153]
 
 ## References
 
-- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī, vol. 2.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī, vols. 2, 11.
 
-[^s2.152]: *Subul al-Hudā*, 2:152; the Prophet's ﷺ words about his part in the war are from Ibn Saʿd.
+[^s2.152]: *Subul al-Hudā*, 2:152; the Prophet's ﷺ words about his part in the war are from Ibn Saʿd, and the report of Shaʿbān from *al-Rawḍ*.
 [^s2.153]: *Subul al-Hudā*, 2:153; the four Fijār wars from al-Masʿūdī, the sons of Umayyah from *al-Ṣiḥāḥ*.
+[^s11.82]: *Subul al-Hudā*, 11:82.
 [^s2.154]: *Subul al-Hudā*, 2:154.

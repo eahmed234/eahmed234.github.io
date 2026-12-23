@@ -847,3 +847,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S2.152.13 — six recorded days are announced and four are named; reading taken: six announced, only the four named
 - 2026-12-22 · ledger · S2.152.15 — «أبو سفيان وأمية وحرب أبناء أمية» names an Umayyah among Umayyah's sons, against the list in the gharīb (S2.153.07); reading taken: as printed
 - 2026-12-22 · ledger · S2.152.22 — the print has «فضربه حرب», the gharīb glosses «ضن به»; reading taken: neither verb rendered, only that Ḥarb feared his going out with him
+- 2026-12-22 · verify · S11.82.01 — «رئيس بني هاشم وبني المطلب والفهمامة في حرب الفجار»: the word «والفهمامة» does not read as printed; reading taken: al-Zubayr was chief of Banū Hāshim and Banū al-Muṭṭalib in the war, the word not rendered
