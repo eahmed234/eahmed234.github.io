@@ -19,7 +19,7 @@ epithet: al-Zahrāʾ
 father: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]]"
 mother: "[[Khadījah bint Khuwaylid]]"
 clan: "[[Banū Hāshim]]"
-birth: "Disputed: while the Kaʿbah was being built, when the Prophet ﷺ was thirty-five; or in the forty-first year from his birth"
+birth: "Disputed: while the Kaʿbah was being built, when the Prophet ﷺ was thirty-five; five years before the mission; about a year or more before it; or in the forty-first year from his birth"
 death: "11 AH; six months after the Prophet ﷺ in the Ṣaḥīḥ, with other intervals reported"
 death_hijri: 11
 burial: "al-Baqīʿ, or a corner in the house of ʿAqīl"
@@ -31,6 +31,9 @@ children:
   - Zaynab
   - "[[Umm Kulthūm bint ʿAlī|Umm Kulthūm]]"
   - Ruqayyah
+battles:
+  - "[[Ghazwat Uḥud]]"
+  - "[[Fatḥ Makkah]]"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:262–268, no. 11587); [[Subul al-Hudā war-Rashād]] (11:37–54)"
 ---
 
@@ -52,33 +55,35 @@ Her sisters were Zaynab, Ruqayyah and Umm Kulthūm, all daughters of Khadījah.[
 
 ## In Makkah and the emigration
 
-The Prophet ﷺ was once praying at the House while [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] and his companions sat by, and the fetal membrane of a camel was placed between his shoulders as he prostrated. He did not raise his head until Fāṭimah came and threw it off his back.[^bukh240] She was then a young girl, and she turned on the men and reviled them.[^musl1794] The Prophet ﷺ also addressed her by name among his kin: "Fāṭimah, daughter of Muḥammad, save yourselves from the Fire, for I have no power for you against Allāh".[^s2.323]
+She and her three sisters all lived to see Islam.[^s11.16] The Prophet ﷺ was once praying at the House while [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] and his companions sat by, and the fetal membrane of a camel was placed between his shoulders as he prostrated. He did not raise his head until Fāṭimah came and threw it off his back.[^bukh240] She was then a young girl, and she turned on the men and reviled them.[^musl1794] Among his kin the Prophet ﷺ also addressed her and his aunt [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] by name: "Ṣafiyyah, aunt of Muḥammad, and Fāṭimah, daughter of Muḥammad, save yourselves from the Fire, for I have no power for you against Allāh".[^s2.323]
 
 After the [[al-Hijrah ilā al-Madīnah|hijrah]] the Prophet ﷺ sent [[Zayd b. Ḥārithah]] and [[Abū Rāfiʿ]] to [[Makkah al-Mukarramah|Makkah]] with two camels and five hundred dirhams, and they brought him Fāṭimah, her sister Umm Kulthūm and his wife [[Sawdah bint Zamʿah|Sawdah]].[^s3.276]
 
 ## Marriage to ʿAlī
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ asked for her in marriage, and the Prophet ﷺ said, "She is yours, ʿAlī"; the narrator of this report, Ḥujr b. ʿAnbas, did not hear from the Prophet ﷺ.[^s11.38] In a report with trustworthy narrators, the Prophet ﷺ said that Allāh had commanded him to marry Fāṭimah to ʿAlī.[^s11.38] A longer report with weak chains relates that the Prophet ﷺ answered Abū Bakr and ʿUmar with silence or by saying that he awaited Allāh's decree, and that they and [[Saʿd b. Muʿādh]] then urged ʿAlī to ask for her.[^s11.39] In another report it was some of the [[al-Anṣār|Anṣār]] who urged him, and the Prophet ﷺ answered him, "Welcome".[^s11.40] ʿAlī himself relates that he had nothing, but remembered the Prophet's ﷺ kindness and asked for her. The Prophet ﷺ asked after the Ḥuṭamī coat of mail that he had given ʿAlī, and told him to give it to her.[^i8.264]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ asked for her in marriage, and the Prophet ﷺ said, "She is yours, ʿAlī"; its narrators are trustworthy, but Ḥujr b. ʿAnbas, from whom it comes, did not hear from the Prophet ﷺ.[^s11.38] In a report with trustworthy narrators, the Prophet ﷺ said that Allāh had commanded him to marry Fāṭimah to ʿAlī.[^s11.38] A longer report with weak chains relates that the Prophet ﷺ turned away from Abū Bakr and ʿUmar or said that the decree had yet to come down, and that the two then went to tell ʿAlī to ask for her. In another version it was [[Saʿd b. Muʿādh]] who urged him.[^s11.39] In another report it was some of the [[al-Anṣār|Anṣār]] who urged him, and the Prophet ﷺ answered him, "Welcome".[^s11.40] Al-Ṣāliḥī sees no contradiction between such accounts, supposing that a freedwoman of ʿAlī, Abū Bakr and ʿUmar, and the Anṣār may each have urged him without knowing of the others.[^s11.53] In a report from a man who heard him, ʿAlī says that he had nothing, but remembered the Prophet's ﷺ kindness and asked for her. The Prophet ﷺ asked after the Ḥuṭamī coat of mail that he had given ʿAlī, and told him to give it to her.[^i8.264]
 
-The dower was that coat of mail.[^i8.263] *Ḥuṭamī* is most likely derived from Ḥuṭamah b. Muḥārib, a branch of ʿAbd al-Qays who made armour.[^s11.54] According to other reports ʿAlī sold property, and the sum came to 480 dirhams, of which the Prophet ﷺ had two thirds spent on perfume and a third on clothes.[^s11.38] One account gives the sum as 400 dirhams.[^s11.52] Al-Muḥibb al-Ṭabarī reconciles the reports by suggesting that the contract was made on the coat of mail, which was then returned to ʿAlī to sell.[^s11.52]
+The dower was that coat of mail.[^i8.263] *Ḥuṭamī* is most likely derived from Ḥuṭamah b. Muḥārib, a branch of ʿAbd al-Qays who made armour.[^s11.54] According to other reports, among them one with a weak chain, ʿAlī sold property, and the sum came to 480 dirhams, of which the Prophet ﷺ had two thirds spent on perfume and a third on clothes.[^s11.38] One account gives the sum as 400 dirhams.[^s11.52] Al-Muḥibb al-Ṭabarī reconciles the reports by suggesting that the contract was made on the coat of mail, which was then returned to ʿAlī to sell.[^s11.52]
 
 With her the Prophet ﷺ sent a fringed cloth, a leather cushion stuffed with palm fibre, two hand-mills and two waterskins.[^i8.267] Her bedding on the wedding night was a ram's skin.[^s11.42] The Prophet ﷺ was then lodging with [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] and told ʿAlī to find a dwelling. The one he found was some way off, and Ḥārithah b. al-Nuʿmān later moved out of a house of his so that ʿAlī and Fāṭimah could live in it.[^i8.264] For the wedding feast Saʿd gave a ram and a group of the Anṣār collected sorghum.[^s11.41] Jābir said that they never saw a finer wedding.[^s11.42]
 
-The Prophet ﷺ had told ʿAlī to do nothing until he came to them. He then called for water, made *wuḍūʾ* with it, poured it over them and prayed, "O Allāh, bless them, send blessing upon them, and bless for them their offspring".[^i8.265] [[Asmāʾ bint ʿUmays]] relates that he told Fāṭimah that he had married her to the dearest of his family to him.[^s11.43]
+The Prophet ﷺ had told ʿAlī to do nothing until he had met him. He then called for water, made *wuḍūʾ* with it, poured it over them and prayed, "O Allāh, bless them, send blessing upon them, and bless for them their offspring".[^i8.265] [[Asmāʾ bint ʿUmays]] relates that he told Fāṭimah that he had married her to the dearest of his family to him.[^s11.43]
 
 ## Household
 
-The Prophet ﷺ assigned the work of the house to Fāṭimah and the work outside it to ʿAlī.[^s11.41] She complained of the effect of the hand-mill on her and, when captives were brought to the Prophet ﷺ, went to ask for a servant. Not finding him, she told ʿĀʾishah. He came to the couple when they had gone to bed and said, "Shall I not teach you two something better than what you asked me for?" When they went to bed they were to say *Allāhu akbar* thirty-four times, *subḥān Allāh* thirty-three times and *al-ḥamdu li-llāh* thirty-three times, "that is better for you than a servant".[^bukh3705] In a fuller report he said that he would not give them a servant while the people of the [[Ahl al-Ṣuffah|Ṣuffah]] went hungry, and ʿAlī said that he had never left off those words, not even on the night of Ṣiffīn.[^s11.48]
+According to a *mursal* report, the Prophet ﷺ assigned the work of the house to Fāṭimah and the work outside it to ʿAlī.[^s11.41] She complained of the effect of the hand-mill on her and, when captives were brought to the Prophet ﷺ, went to ask for a servant. Not finding him, she told ʿĀʾishah. He came to the couple when they had gone to bed and said, "Shall I not teach you two something better than what you asked me for?" When they went to bed they were to say *Allāhu akbar* thirty-four times, *subḥān Allāh* thirty-three times and *al-ḥamdu li-llāh* thirty-three times, "that is better for you than a servant".[^bukh3705] In a fuller report with a good chain he said that he would not give them a servant while the people of the [[Ahl al-Ṣuffah|Ṣuffah]] went hungry, and the words he taught them also included saying each of the three ten times after every prayer; ʿAlī said that he had never left them off, not even on the night of Ṣiffīn.[^s11.48]
 
 The household knew hunger. ʿImrān b. Ḥuṣayn saw its yellowness on her face, and the Prophet ﷺ placed his hand on her chest and prayed that she not go hungry; she said that she had not been hungry since.[^s11.47][^s11.48] On another occasion, when the Prophet ﷺ had gone days without food, a neighbour sent her two loaves and some meat, which she saved for him. The bowl was found full, and it fed him, his wives, her family and then her neighbours.[^s11.47]
 
-ʿAlī did not take another wife while she lived.[^s11.37] He once proposed to the daughter of Abū Jahl. When Fāṭimah heard of it she told her father that people were saying he did not become angry on behalf of his daughters.[^musl2449] He said from the pulpit that he did not forbid what was lawful, but that the daughter of the Messenger of Allāh and the daughter of the enemy of Allāh would never be together with one man, and ʿAlī gave up the proposal.[^musl2449] There are also reports of a quarrel between the couple that the Prophet ﷺ settled, saying afterwards that he had reconciled the two people dearest to him, and of a harshness in ʿAlī that he gave up after she complained to her father.[^i8.268]
+ʿAlī did not take another wife while she lived.[^s11.37] He once proposed to the daughter of Abū Jahl. When Fāṭimah heard of it she told her father that people were saying he did not become angry on behalf of his daughters.[^musl2449] He said from the pulpit that he did not forbid what was lawful, nor permit what was forbidden, but that the daughter of the Messenger of Allāh and the daughter of the enemy of Allāh would never be together in one place; he also said that he feared she might be put to trial in her religion. ʿAlī gave up the proposal.[^musl2449] There are also reports of a quarrel between the couple that the Prophet ﷺ settled, saying afterwards that he had reconciled the two people dearest to him, and of a harshness in ʿAlī that he gave up after she complained to her father.[^i8.268]
+
+The Prophet's ﷺ wives once sent her to him to ask for equity regarding the daughter of [[Abū Quḥāfah]], [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]. He asked, "My daughter, do you not love what I love?" When she said that she did, he told her to love ʿĀʾishah. The wives asked her to go back to him, and she swore that she would never speak to him about ʿĀʾishah again.[^musl2442]
 
 ## Campaigns and later events
 
 At [[Ghazwat Uḥud|Uḥud]] the Prophet's ﷺ face was wounded, a front tooth was broken and the helmet was crushed on his head. Fāṭimah washed away the blood while ʿAlī held. When she saw that the bleeding only increased, she burned a mat to ash and applied it, and the blood stopped.[^bukh2911] In another report she was among the women who went out; she embraced her father and washed his wounds while ʿAlī poured water from a shield.[^s4.210]
 
-At the [[ʿUmrat al-Qaḍāʾ]], when Ḥamzah's daughter followed the departing party, ʿAlī took her by the hand and told Fāṭimah to take charge of her cousin.[^bukh4251] Before the [[Fatḥ Makkah|Conquest]], [[Abū Sufyān b. Ḥarb|Abū Sufyān]] asked her to grant protection among the people. She refused, saying that no one could grant protection against the Messenger of Allāh ﷺ.[^s5.207] In the year of the Conquest she screened her father while he bathed.[^bukh357]
+At the [[ʿUmrat al-Qaḍāʾ]], when Ḥamzah's daughter followed the departing party, ʿAlī took her by the hand and told Fāṭimah to take charge of her cousin.[^bukh4251] Before the [[Fatḥ Makkah|Conquest]], [[Abū Sufyān b. Ḥarb|Abū Sufyān]] asked her to grant protection among the people. She refused, saying that she was only a woman. When he asked her to have her son al-Ḥasan do it, she said that the boy was not old enough for that, and that no one could grant protection against the Messenger of Allāh ﷺ.[^s5.207] In the year of the Conquest she screened her father while he bathed.[^bukh357]
 
 When the Qurʾān's verse of mutual imprecation (Āl ʿImrān 61) came down, the Prophet ﷺ called ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn and said, "O Allāh, these are my family".[^musl2404] At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] she had left *iḥrām*. ʿAlī, arriving from Yemen, found her in dyed clothes and wearing kohl and disapproved, and she answered that her father had told her to do so.[^musl1218]
 
@@ -150,6 +155,7 @@ She had told Asmāʾ bint ʿUmays that she found it unseemly that the cloth laid
 [^musl1794]: *Ṣaḥīḥ Muslim*, no. 1794.
 [^musl2404]: *Ṣaḥīḥ Muslim*, no. 2404.
 [^musl2424]: *Ṣaḥīḥ Muslim*, no. 2424.
+[^musl2442]: *Ṣaḥīḥ Muslim*, no. 2442.
 [^musl2449]: *Ṣaḥīḥ Muslim*, no. 2449.
 [^musl2450]: *Ṣaḥīḥ Muslim*, no. 2450.
 [^s2.323]: *Subul al-Hudā*, 2:323.

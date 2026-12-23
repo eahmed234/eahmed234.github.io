@@ -1,12 +1,24 @@
-# Fāṭimah al-Zahrāʾ — *Ṣaḥīḥ al-Bukhārī* 240, 357, 2911, 3705, 4240; *Ṣaḥīḥ Muslim* 1794, 2424 (coverage pass)
+# Fāṭimah al-Zahrāʾ — *Ṣaḥīḥ al-Bukhārī* 240, 357, 2911, 3705, 4240; *Ṣaḥīḥ Muslim* 1794, 2424, 2442 (coverage pass)
 
-- pages read: K 240, 357, 2911, 3705, 4240; M 1790, 1794, 2424, 2727.
+- pages read: K 240, 357, 2911, 3705, 4240; M 1790, 1794, 2424, 2442, 2727.
 - taḥqīq: the editor's note on «جويرية» (M 1794) only.
 - feeds: Fāṭimah al-Zahrāʾ
 - skipped: isnāds; the parts of each report not about Fāṭimah; M 1790 and M 2727 (same matter as K 2911 and K 3705).
 - unsettled: none.
 
 ## Ṣaḥīḥayn
+
+### M2442.10 · matn · plain
+> إن أزواجك أرسلنني إليك يسألنك العدل في ابنة أبي قحافة. وأنا ساكتة
+ʿĀʾishah: the wives of the Prophet ﷺ sent Fāṭimah to him; she said, "Your wives have sent me to ask you for equity regarding the daughter of Abū Quḥāfah," while I (ʿĀʾishah) was silent.
+
+### M2442.11 · matn · plain
+> ألست تحبين ما أحب؟
+He said, "My daughter, do you not love what I love?" She said yes, and he said, "Then love this one."
+
+### M2442.12 · matn · plain
+> فقالت فاطمة: والله! لا أكلمه فيها أبدا
+The wives told her to go back to him; Fāṭimah said, "By Allāh, I will never speak to him about her."
 
 ### K240.01 · matn · plain
 > أن النبي صلى الله عليه وآله وسلم كان يصلي عند البيت، وأبو جهل وأصحاب له جلوس
