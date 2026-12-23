@@ -1563,4 +1563,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.353.02 — «مع أن العباس وإخوته كانوا في الندد أقرب» is unclear (variant «التعدد»; variant «أسن» for «رأس»); reading taken: "head of Banū ʿAbd Manāf at that time", the rest not to be used in a note
 - 2026-12-23 · ledger · I4.353.04 — «عتبة، وربيعة، والوليد» (4:353; one manuscript «وشيبة») names Rabīʿah where Shaybah is expected; reading taken: as printed in the ledger, a note names the opponents from pages that agree
 - 2026-12-23 · ledger · I4.353.08 — «موسى بن عتبة»; reading taken: Mūsā b. ʿUqbah in the English
+- 2026-12-23 · rewrite · S4.35.03 — «وضرب شيبة رجل عبيدة» after Shaybah is said to be already killed and ʿUbaydah to be facing ʿUtbah; reading taken: the note says his leg was cut off without naming who struck, and gives both accounts under Disputes
+- 2026-12-23 · rewrite · S11.205.01 — «تحب عبد الله بن جحش» for «تحت»; reading taken: al-Zuhrī names ʿAbdullāh b. Jaḥsh as the earlier husband
 - 2026-12-23 · ledger · I5.56.01 — ʿAwn's nasab prints «بن عبد المطلب», 2:130 and 4:352 «بن المطلب»; reading taken: ʿUbaydah is b. al-Ḥārith b. al-Muṭṭalib

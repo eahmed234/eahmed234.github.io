@@ -329,7 +329,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Nuqabāʾ]] — *The Twelve Chief Guarantors chosen at the Second Pledge of al-ʿAqabah*
 
 ### Further Companions of Badr & Uḥud
-- [[ʿUbaydah b. al-Ḥārith]] ﵁ — *First champion of the duel; first Muhājir martyr*
+- [[ʿUbaydah b. al-Ḥārith]] ﵁ — *One of the three who duelled at Badr; died of his wound*
 - [[ʿĀṣim b. Thābit]] ﵁ — *Ḥamiyy al-Dabr; archer of the Prophet protected by hornets at al-Rajīʿ*
 - [[Khubayb b. ʿAdī]] ﵁ — *Balīʿ al-Arḍ; Badri veteran, martyr of al-Tanʿīm, and originator of the prayer before execution*
 - [[Mālik b. Sinān]] ﵁ — *Father of Abū Saʿīd al-Khudrī; martyr who cleansed the Prophet's face at Uḥud*

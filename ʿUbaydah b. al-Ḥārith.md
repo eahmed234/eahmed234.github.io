@@ -3,8 +3,7 @@ title: ʿUbaydah b. al-Ḥārith
 arabic: عبيدة بن الحارث
 aliases:
   - ʿUbaydah b. al-Ḥārith b. al-Muṭṭalib
-  - Abū al-Ḥārith
-  - Abū Muʿāwiyah
+  - Ubaydah ibn al-Harith
 type: person
 tags:
   - person
@@ -14,37 +13,78 @@ tags:
   - muttalibi
   - shahid
   - unverified
-lineage: "Quraysh, [[Banū al-Muṭṭalib]] b. ʿAbd Manāf"
-role: "Senior chieftain of Banū ʿAbd Manāf, commander of the Sariyyah of Rābigh, duel champion and foremost Muhājir martyr of Badr"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 34–46; vol. 6, p. 13); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 2, p. 130; vol. 4, pp. 352–353, entry 5391; vol. 5, p. 56)"
+lineage: "ʿUbaydah b. al-Ḥārith b. al-Muṭṭalib b. ʿAbd Manāf al-Qurashī al-Muṭṭalibī"
+clan: "[[Banū al-Muṭṭalib]]"
+children:
+  - al-Ḥārith
+  - ʿAwn
+death_hijri: "2 AH, of a wound received at Badr"
+death_place: "[[Wādī al-Ṣafrāʾ|al-Ṣafrāʾ]]"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+role: "Commander of the expedition to Baṭn Rābigh; one of the three who duelled for the Muslims at Badr"
+primary_source: "*al-Iṣābah*, 4:352–353 (no. 5391); *Subul al-Hudā*, 4:34–36"
 ---
 
 # ʿUbaydah b. al-Ḥārith (عبيدة بن الحارث)
-*First Champion of the Duel at Badr, and Its Foremost Muhājir Martyr*
 
-## 1. Lineage & Early Precedence
-ʿUbaydah b. al-Ḥārith b. al-Muṭṭalib b. ʿAbd Manāf b. Quṣayy al-Qurashī al-Muṭṭalibī, agnomen Abū al-Ḥārith (and also called Abū Muʿāwiyah), belonged to **[[Banū al-Muṭṭalib]]**, the noble sister-clan of **[[Banū Hāshim]]** (*al-Iṣābah*, 4:352; *Subul al-Hudā*, 4:34). 
+*The Muṭṭalibī Companion who duelled at Badr and died of his wound*
 
-He was ten years older than the Prophet ﷺ. When he embraced Islam in the earliest days of the Daʿwah at Makkah, he was the recognized elder and senior chieftain of the entire house of Banū ʿAbd Manāf (*al-Iṣābah*, 4:353). Alongside Banū Hāshim, Banū al-Muṭṭalib endured the three grueling years of the social and economic boycott in the mountain pass (**[[al-Ḥiṣār fī Shiʿb Abī Ṭālib]]**).
+ʿUbaydah b. al-Ḥārith b. al-Muṭṭalib b. ʿAbd Manāf al-Qurashī al-Muṭṭalibī ﵁, of [[Banū al-Muṭṭalib]], was an early Muslim who led an expedition before Badr. He was one of the three who came out to duel for the Muslims at [[Ghazwat Badr al-Kubrā|Badr]], and he died of the wound he received there.[^i4.352][^i4.353]
 
-His sons included al-Ḥārith and ʿAwn b. ʿUbaydah (*al-Iṣābah*, 2:130; 5:56). When the fraternal pact (**[[al-Muʾākhāh]]**) was instituted in Madīnah, the Prophet ﷺ paired ʿUbaydah with Bilāl b. Rabāḥ (or ʿUmayr b. al-Ḥumām).
+## Islam and life in Makkah
 
-## 2. The Early Military Command: Sariyyah of Rābigh (1 AH)
-In Shawwāl of the first year of the Hijrah (eight months after the arrival in Madīnah), the Prophet ﷺ dispatched ʿUbaydah b. al-Ḥārith at the head of sixty horsemen of the Muhājirūn to the valley of Rābigh (*Baṭn Rābigh*) to intercept a Makkan trading caravan led by **[[Abū Sufyān b. Ḥarb]]** (*Subul al-Hudā*, 6:13; *al-Iṣābah*, 4:353). There, **[[Saʿd b. Abī Waqqāṣ]]** ﵁ discharged the first arrow shot in the history of Islam (*Subul al-Hudā*, 6:13). The Prophet ﷺ conferred upon ʿUbaydah the white banner, making it one of the very first military standards knotted in Islam (*Subul al-Hudā*, 6:13).
+He accepted Islam early and was at that time the head of Banū ʿAbd Manāf.[^i4.353] According to one report, he became Muslim in the same hour as [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿUthmān b. Maẓʿūn]], [[ʿAbd al-Raḥmān b. ʿAwf]] and Abū Salamah b. ʿAbd al-Asad ﵃, before the Prophet ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
 
-## 3. The Duel of the Six and Martyrdom at Badr (2 AH)
-At **[[Ghazwat Badr al-Kubrā]]**, when three noble chieftains of Quraysh—ʿUtbah b. Rabīʿah, his brother Shaybah b. Rabīʿah, and his son al-Walīd b. ʿUtbah—stepped forward challenging the Muslims to single combat, Anṣārī youths stepped up, but ʿUtbah demanded peers from their own kinsmen (*al-Iṣābah*, 4:353; *Subul al-Hudā*, 4:34). The Prophet ﷺ called upon his closest noble kin:
-> «قُمْ يَا عَلِيُّ، قُمْ يَا حَمْزَةُ، قُمْ يَا عُبَيْدَةُ بْنُ الْحَارِثِ»
-> *"Arise, O ʿAlī! Arise, O Ḥamzah! Arise, O ʿUbaydah b. al-Ḥārith!"* (*al-Iṣābah*, 4:353; *Subul al-Hudā*, 4:34).
+He was with the Prophet ﷺ in [[Makkah al-Mukarramah|Makkah]] and then emigrated.[^i4.353] In the brotherhood made among the [[al-Muhājirūn|Muhājirūn]] before the [[al-Hijrah ilā al-Madīnah|hijrah]], the Prophet ﷺ is reported to have paired him with [[Bilāl b. Rabāḥ|Bilāl]] ﵁; the same report also pairs him with Sālim, the *mawlā* of Abū Ḥudhayfah.[^s3.363] In the second brotherhood, made after the hijrah,[^s3.363] he was paired with [[ʿUmayr b. al-Ḥumām]] ﵁.[^s3.366]
 
-Being the eldest of the three at over sixty years of age, ʿUbaydah stepped out against ʿUtbah (or Shaybah) (*al-Iṣābah*, 4:353). They exchanged two fierce blows: ʿUbaydah struck his opponent mortally, but the polytheist severed ʿUbaydah's leg at the calf (*Subul al-Hudā*, 4:34; *al-Iṣābah*, 4:353). Immediately, **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** ﵁ and **[[ʿAlī b. Abī Ṭālib]]** ﵁ dispatched their respective foes, slew ʿUbaydah's opponent, and carried ʿUbaydah back to the Prophetic redoubt (*al-Iṣābah*, 4:353; *Subul al-Hudā*, 4:34).
+## The expedition to Baṭn Rābigh
 
-As bone marrow seeped from his severed leg, ʿUbaydah looked upon the Prophet ﷺ and asked: *"Am I not a martyr, O Messenger of Allāh?"* The Prophet ﷺ responded:
-> «بَلَى، أَنْتَ شَهِيدٌ»
-> *"Yes, indeed! You are a martyr!"* (*Subul al-Hudā*, 4:35).
+In Shawwāl of the first year, ʿUbaydah led sixty or eighty riders of the Muhājirūn, none of them an Anṣārī, to [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|Baṭn Rābigh]].[^s6.13] Another report has the Prophet ﷺ send him with sixty men after reaching [[Ghazwat al-Abwāʾ|al-Abwāʾ]], which would place the expedition in the second year.[^s6.13] His banner was white and was carried by Misṭaḥ b. Uthāthah ﵁. He met [[Abū Sufyān b. Ḥarb]] with two hundred men, though Mikraz b. Ḥafṣ and [[ʿIkrimah b. Abī Jahl]] are also named as their commander. The two sides shot at one another without drawing swords, and [[Saʿd b. Abī Waqqāṣ]] ﵁ shot the first arrow in Islam.[^s6.13]
 
-On the return march toward Madīnah, ʿUbaydah succumbed to his wound at **[[Wādī al-Ṣafrāʾ]]**, becoming the foremost Muhājir martyr of the Battle of Badr (*al-Iṣābah*, 4:353; *Subul al-Hudā*, 4:45).
+## Badr
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 34–46; vol. 6, p. 13.
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, p. 130; vol. 4, pp. 352–353, entry 5391; vol. 5, p. 56.
+[[ʿUtbah b. Rabīʿah]] came out between his brother [[Shaybah b. Rabīʿah|Shaybah]] and his son al-Walīd and called for single combat. Three men of the [[al-Anṣār|Anṣār]] went out to them, but the challengers asked for their equals from their own people.[^s4.35] The Prophet ﷺ then said: "Rise, ʿUbaydah b. al-Ḥārith; rise, [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]]; rise, [[ʿAlī b. Abī Ṭālib|ʿAlī]]."[^s4.35]
+
+ʿUbaydah, the eldest of them, faced ʿUtbah, while Ḥamzah faced Shaybah and ʿAlī faced al-Walīd. ʿUbaydah and ʿUtbah exchanged two blows, each disabling the other, and ʿUbaydah's leg was cut off. Ḥamzah and ʿAlī turned on ʿUtbah with their swords, finished him off and carried their companion back.[^s4.35] He was laid beside the place where the Prophet ﷺ stood, and the Prophet ﷺ spread out his foot for him. ʿUbaydah said that, were [[Abū Ṭālib]] alive, he would know that ʿUbaydah had more right than he to Abū Ṭālib's verses about defending the Prophet ﷺ.[^s4.35] The Prophet ﷺ said: "I bear witness that you are a martyr."[^s4.36]
+
+[[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ swore that the verse "These two adversaries have disputed about their Lord" ([[Sūrat al-Ḥajj|al-Ḥajj]] 22:19) came down about those who duelled on the day of Badr: Ḥamzah, ʿAlī and ʿUbaydah, and ʿUtbah, Shaybah and al-Walīd.[^bukh3969]
+
+## Death
+
+ʿUbaydah died of the wound to his leg at [[Wādī al-Ṣafrāʾ|al-Ṣafrāʾ]].[^s4.63] His death came after the battle of Badr, which was in Ramaḍān of the second year,[^i5.56] and he is counted among the Muslims martyred at Badr.[^s4.75] Hind bint Uthāthah lamented him in verse.[^s4.63]
+
+## Family
+
+According to one report, Zaynab bint Khuzaymah, later a wife of the Prophet ﷺ, was married first to ʿUbaydah's brother al-Ṭufayl and then to ʿUbaydah.[^i8.157] Ibn al-Kalbī says that al-Ṭufayl divorced her before ʿUbaydah married her.[^s11.205] Others name other earlier husbands: al-Zuhrī [[ʿAbdullāh b. Jaḥsh]], Qatādah al-Ṭufayl, and [[Ibn Isḥāq]] al-Ḥuṣayn or al-Ṭufayl b. al-Ḥārith.[^s11.205]
+
+His son al-Ḥārith was born in the time of the Prophet ﷺ and saw him; al-Balādhurī said that al-Ḥārith left no descendants.[^i2.130] Another son, ʿAwn, seems to have died young, for the line of ʿUbaydah died out.[^i5.56]
+
+## Disputes
+
+**His opponent at Badr.** In the account above ʿUbaydah faces ʿUtbah, although the stroke that cut off his leg is there given to Shaybah.[^s4.35] In Ibn Isḥāq's report ʿAlī killed al-Walīd, Ḥamzah killed ʿUtbah and Shaybah struck ʿUbaydah on the shank; Ḥamzah and ʿAlī then killed Shaybah and carried ʿUbaydah off.[^i4.353]
+
+**The first banner.** Ibn Isḥāq and others mention that the Prophet ﷺ tied a banner (*rāyah*) for ʿUbaydah and sent him out before Badr, and that it was the first *rāyah* tied in Islam. Al-Wāqidī says that the first banner (*liwāʾ*) was tied for Ḥamzah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers that the two can be reconciled if *rāyah* and *liwāʾ* are distinguished.[^i4.353] Ibn Isḥāq is also reported as saying that the first *liwāʾ* was ʿUbaydah's, and that people differed over which of the two came first, since the Prophet ﷺ saw both men off together.[^s6.11]
+
+## References
+
+1. *Ṣaḥīḥ al-Bukhārī*, no. 3969.
+2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 3:363, 366; 4:35–36, 63, 75; 6:11, 13; 11:205.
+3. Ibn Ḥajar, *al-Iṣābah*, 2:130; 3:475; 4:352–353; 5:56; 8:157.
+
+[^bukh3969]: *Ṣaḥīḥ al-Bukhārī*, no. 3969; see also no. 3966.
+[^s3.363]: *Subul al-Hudā*, 3:363, from Zayd b. Ḥārithah, related by Abū Yaʿlā.
+[^s3.366]: *Subul al-Hudā*, 3:366.
+[^s4.35]: *Subul al-Hudā*, 4:35.
+[^s4.36]: *Subul al-Hudā*, 4:36, related by al-Shāfiʿī.
+[^s4.63]: *Subul al-Hudā*, 4:63.
+[^s4.75]: *Subul al-Hudā*, 4:75.
+[^s6.11]: *Subul al-Hudā*, 6:11.
+[^s6.13]: *Subul al-Hudā*, 6:13.
+[^s11.205]: *Subul al-Hudā*, 11:205.
+[^i2.130]: *al-Iṣābah*, no. 1909 (2:130).
+[^i3.475]: *al-Iṣābah*, 3:475, from Ibn Saʿd, from Yazīd b. Rūmān.
+[^i4.352]: *al-Iṣābah*, no. 5391 (4:352).
+[^i4.353]: *al-Iṣābah*, no. 5391 (4:353).
+[^i5.56]: *al-Iṣābah*, no. 6291 (5:56).
+[^i8.157]: *al-Iṣābah*, no. 11236 (8:157).

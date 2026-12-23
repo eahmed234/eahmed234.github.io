@@ -34,7 +34,7 @@ of the spoils, on the grounds that they had never parted from him — a ruling c
 **[[Sūrat al-Anfāl]]** (8:41).
 
 ## 3. Principal Members
-- **[[ʿUbaydah b. al-Ḥārith]]** ﵁ — first champion of the duel at Badr and its first Muhājir martyr.
+- **[[ʿUbaydah b. al-Ḥārith]]** ﵁ — one of the three who duelled for the Muslims at Badr; he died of his wound.
 - **[[Muṣʿab b. ʿUmayr]]** ﵁ — first ambassador of Islam, martyred at Uḥud.
 
 ## 4. References
