@@ -1,10 +1,8 @@
 ---
 title: Riḥlat al-Shām al-Thāniyah
-arabic: سفره ﷺ الثاني إلى الشام
+arabic: سفره ﷺ مرة ثانية إلى الشام
 aliases:
   - The Second Journey to Syria
-  - Tijārat Khadījah
-  - Maysarah's Journey
 type: event
 tags:
   - event
@@ -13,122 +11,93 @@ tags:
   - travel
   - khadijah
   - unverified
-date_hijri: "Age twenty-five, per Ibn Isḥāq; fourteenth night of Dhū al-Ḥijjah, per other reports (Subul al-Hudā 2:158)"
-location: "Via [[Makkah al-Mukarramah]] to Buṣrā, Syria"
-participants: "Maysarah, servant of [[Khadījah bint Khuwaylid]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 158–165)"
+date_hijri: "Fourteen nights of Dhū al-Ḥijjah, in one report; year not given"
+date_period: "The Prophet ﷺ aged twenty-five"
+location: "Buṣrā, in Syria"
+participants:
+  - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+  - "Maysarah, servant of [[Khadījah bint Khuwaylid]]"
+outcome: "Trade at a profit; marriage to [[Khadījah bint Khuwaylid|Khadījah]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] (2:158–168)"
 ---
 
-# Riḥlat al-Shām al-Thāniyah (سفره ﷺ الثاني إلى الشام)
-*The Journey That Led to Marriage — Maysarah's Testimony, and Abū Ṭālib's Sermon*
+# Riḥlat al-Shām al-Thāniyah (سفره ﷺ مرة ثانية إلى الشام)
 
-## 1. Abū Ṭālib's Difficulty, and Why He Suggested It
-By age twenty-five, **Nafīsah bint Munyah** reports, *"he had no name in Makkah but al-Amīn, for the
-completeness of good qualities gathered in him."* **[[Abū Ṭālib]]**, admitting he had no wealth of his
-own and that the years had turned hard, told him: *"this caravan of your people is about to leave for
-Syria, and [[Khadījah bint Khuwaylid|Khadījah]] bint Khuwaylid sends men of your people out with her
-goods to trade for her and profit by it — were you to go to her and offer yourself, she would move
-quickly for you and favour you over others, for what has reached her of your purity."* He added,
-candidly, that he disliked sending him to Syria and feared the Jews there for him, *"but I find no way
-around it"* (*Subul al-Hudā*, 2:158).
+*The second journey to Syria, on trade for Khadījah ﵂*
 
-## 2. Khadījah Sends For Him Herself
-Word of Abū Ṭālib's approach — and what she already knew of his truthful speech, great trustworthiness,
-and noble character — reached Khadījah before he could come to her. She said, *"I did not know he
-wanted this,"* and **sent to him herself**, offering **double what she paid other men**, and sent her
-servant **Maysarah** with him (*Subul al-Hudā*, 2:158).
+The second journey to Syria was a trading expedition that [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ made at the age of twenty-five with the goods of [[Khadījah bint Khuwaylid]] ﵂, accompanied by her servant Maysarah.[^s2.158] His uncle [[Abū Ṭālib]] had urged him to seek the work because of hard times.[^s2.158] He traded at the market of Buṣrā and returned with a profit.[^s2.159] What Maysarah related of the journey, together with the signs Khadījah saw, led to her marriage to him.[^s2.164]
 
-## 3. The Monk Nasṭūrā, and the Shading Cloud
-On the road, a monk named **Nasṭūrā** saw him resting beneath a tree and asked Maysarah: *"who is the
-man beneath this tree?"* — *"A man of Quraysh,"* Maysarah answered. *"None has ever stopped beneath
-this tree except a prophet,"* the monk said. *"Is there redness in his eyes?"* — *"Yes, it never
-leaves him,"* said Maysarah. *"That is him — he is the last of the prophets. Would that I might live
-to see him summoned to go forth!"* (*Subul al-Hudā*, 2:159)
+## Background
 
-In a further account, Maysarah himself, alarmed at seeing a cloud shade him without visible cause,
-approached secretly, kissed his head and feet, and declared:
+[[Ibn Isḥāq]] gives his age as twenty-five, and another report dates the journey to fourteen nights of Dhū al-Ḥijjah. By then he had no name in [[Makkah al-Mukarramah|Makkah]] but al-Amīn, the trustworthy, because the qualities of good had become complete in him. Abū Ṭālib told him that he had no wealth, that harsh years had pressed upon them, and that they had neither means nor trade. A caravan of their people was about to leave for Syria, and Khadījah used to send men of [[Quraysh]] with her goods, who traded for her and gained by it. If he offered himself, Abū Ṭālib said, she would prefer him to others because of what reached her of his purity. He disliked his going to Syria and feared for him from the Jews, but saw no way round it.[^s2.158]
 
-> «آمَنْتُ بِكَ وَأَنَا أَشْهَدُ أَنَّكَ الَّذِي ذَكَرَهُ اللَّهُ فِي التَّوْرَاةِ … أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّكَ رَسُولُ اللَّهِ»
-> *"I believe in you, and I bear witness that you are the one Allāh mentioned in the Torah … I bear
-> witness there is no god but Allāh, and I bear witness that you are the Messenger of Allāh."*
+Khadījah was a merchant of noble standing and great wealth, whose caravan to Syria was like the whole caravan of Quraysh, and she hired men to trade on a profit-sharing basis (*muḍārabah*). The Prophet ﷺ answered that perhaps she would send to him about it. Abū Ṭālib feared that she would appoint someone else first, and they parted.[^s2.158]
 
-He asked to see the seal of prophethood, and on being shown it, continued to kiss it, reporting that
-ʿĪsā ﵊ himself had said no one would ever again stop beneath that tree except *"the unlettered
-Hāshimite Arab Makkan prophet, master of the Pool and of intercession, bearer of the banner of
-praise"* (*Subul al-Hudā*, 2:159).
+Khadījah heard of the conversation, having already heard of his truthful speech, great trustworthiness and noble character, and said that she had not known he wanted this. She sent for him and offered him double what she gave a man of his people. He accepted, and Abū Ṭālib told him that this was provision that Allāh had driven to him. She sent her servant Maysarah with him and ordered Maysarah not to disobey any command of his or oppose any opinion of his. They set out with a cloud shading him, and his paternal uncles commended him to the people of the caravan.[^s2.158]
 
-## 4. At the Market of Buṣrā
-He sold his goods and bought others. A dispute arose with a buyer, who told him: *"swear by al-Lāt and
-al-ʿUzzā."* He answered simply: *"I have never sworn by them."* The man accepted this at once —
-*"your word is your word"* — and settled on his terms alone. He then told Maysarah privately: *"this
-is the prophet of this nation; by the One in whose hand is my soul, our scholars find him described in
-their books"* (*Subul al-Hudā*, 2:159).
+## At Buṣrā
 
-## 5. Two Angels Shading Him
-For the rest of the journey, Maysarah reports that whenever the midday heat grew fierce, **he would
-see two angels shading the Prophet ﷺ from the sun** as he rode (*Subul al-Hudā*, 2:159).
+In Syria they halted in the market of Buṣrā, in the shade of a tree near the cell of a monk called Nasṭūrā. The monk, who knew Maysarah, asked who had halted there,[^s2.158] and on being told that it was a man of Quraysh, said that none but a prophet had ever halted beneath that tree. He asked whether there was redness in his eyes. Maysarah said that there was and that it never left him, and the monk declared that this was the last of the prophets and wished he might live to see him commanded to come forth.[^s2.159]
 
-## 6. The Return, and Khadījah's Own Witness
-As they approached Makkah, Khadījah climbed to watch for the caravan and **saw the same shading**
-herself, confirming to her own eyes what Maysarah then narrated in full — the words of the monk
-Nasṭūrā and of the merchant at Buṣrā. Ibn Isḥāq notes that when Khadījah saw her trade goods had
-returned at double the usual profit, she paid him **more than she had promised**
-(*Subul al-Hudā*, 2:159–160).
+According to another report, the monk was alarmed when he saw the cloud. Unknown to Maysarah, he drew near to the Prophet ﷺ, kissed his head and feet, and testified that he was the one Allāh had mentioned in the Torah. He asked him to uncover his shoulder, saw the seal of prophethood shining there, and began kissing it. He testified that there is no god but Allāh and that this was the Messenger of Allāh, the unlettered prophet of whom ʿĪsā b. Maryam ﵊ had given glad tidings, saying that none would halt beneath that tree after him but the unlettered, Hāshimī, Arab, Makkan prophet, master of the Pool and of intercession and bearer of the banner of praise. Maysarah retained this.[^s2.159]
 
-## 7. Waraqah's Confirmation
-Khadījah had already spoken of all this to her cousin **Waraqah b. Nawfal**, a Christian well versed
-in the scriptures. He told her:
+The Prophet ﷺ then sold the goods he had brought and bought others. A man who disagreed with him over some goods asked him to swear by [[al-Lāt]] and al-ʿUzzā, and he replied that he had never sworn by them. The man accepted his word. Alone with Maysarah, he swore that this was the prophet of this nation, whom their learned men found described in their books.[^s2.159]
 
-> «يَا خَدِيجَةُ، إِنَّ مُحَمَّدًا لَنَبِيُّ هَٰذِهِ الْأُمَّةِ، وَقَدْ عَرَفْتُ أَنَّهُ كَائِنٌ لِهَٰذِهِ الْأُمَّةِ نَبِيٌّ يُنْتَظَرُ، هَٰذَا زَمَانُهُ»
-> *"O Khadījah, Muḥammad is indeed the prophet of this nation. I have long known this nation awaits a
-> prophet, and this is his time."*
+## The return
 
-He then grew impatient for the mission to begin, composing verses — preserved via [[Ibn Isḥāq]] —
-naming him *"Ibn ʿAbdillāh Aḥmad,"* declaring his hope to live to see him *"raised as truthful, as
-Hūd and Ṣāliḥ, Mūsā and Ibrāhīm were sent,"* and vowing that if he lived to witness it he would be
-overjoyed, and if not, he would already have departed this world content
-(*Subul al-Hudā*, 2:160–161).
+The caravan made a profit the like of which they had never made, and Maysarah told the Prophet ﷺ that in forty years of trading for Khadījah they had seen none greater than this one through him. On the way back, when the midday heat grew fierce, Maysarah would see two angels shading him from the sun as he rode his camel. Allāh had cast love for him into Maysarah, who was as though his slave.[^s2.159]
 
-## 8. The Marriage
-The book records several accounts of exactly how the proposal came about:
+At Marr al-Ẓahrān, a valley between Makkah and [[al-Madīnah al-Munawwarah|Madīnah]],[^s2.162] Maysarah suggested that he go ahead and give Khadījah the news, as she might add a young she-camel to his two. He rode a red young camel into Makkah at the hour of midday heat. Khadījah, in an upper room with some women, among them Nafīsah bint Munyah, saw him arrive with two angels shading him and showed them to the women, who marvelled. He told her what they had gained, which pleased her, and said that he had left Maysarah behind in the open country. She asked him to hurry back to Maysarah, wishing to learn whether it was he whom she had seen.[^s2.159] She watched as he rode off, saw him in the same state, and became certain. When Maysarah arrived she told him what she had seen, and he told her what Nasṭūrā and the man at the sale had said.[^s2.160] When she saw that her trade had made a profit, she doubled for him what she had named.[^s2.160]
 
-- **Abū Saʿīd al-Naysābūrī**: Khadījah instructed him directly, *"go to your uncle and tell him to come
-  to us early,"* then told Abū Ṭālib herself: *"go in to my uncle ʿAmr and speak to him, that he marry
-  me to your nephew Muḥammad b. ʿAbdullāh."* Abū Ṭālib, taken aback, said, *"Khadījah, do not mock,"*
-  and she answered, *"this is Allāh's own doing."*
-- **Al-Zuhrī**: a woman challenged him — *"why do you not marry?"* — pointing out that no woman in
-  Quraysh, Khadījah included, would refuse him as an equal; out of shyness before Khadījah he then
-  proposed.
-- **Nafīsah bint Munyah**, in her own words: she went to him directly and asked why he did not marry;
-  when he answered he had no means, she said, *"if that were provided, and you were invited to wealth,
-  beauty, nobility, and equal standing, would you not answer?"* — *"who is she?"* he asked. *"Khadījah,"*
-  she said. *"And how would that be arranged?"* — *"leave that to me,"* she answered, and so relayed
-  his consent to Khadījah, who sent for her uncle **ʿAmr b. Asad** to conduct the marriage.
-- **Ibn Isḥāq**: he went in accompanied by his uncle **[[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]]** ﵁.
+## Waraqah b. Nawfal
 
-(*Subul al-Hudā*, 2:164–165)
+Khadījah told her paternal cousin Waraqah b. Nawfal b. Asad b. ʿAbd al-ʿUzzā, a Christian who had followed the scriptures, what Maysarah had related of the monk's words and of the two angels. Waraqah replied that Muḥammad was the prophet of this nation, that he had known an awaited prophet was to come to it, and that this was his time. He grew impatient at the delay and composed poems about it. In them he names "Ibn ʿAbdillāh, Aḥmad" as sent to all whom the valleys enclose, expects him to be raised up truthful as Hūd and Ṣāliḥ ﵉ were sent, says that he will rejoice if he lives to see it, and foretells that Muḥammad will lead a people and overcome in argument whoever disputes with him.[^s2.160][^s2.161]
 
-### Abū Ṭālib and Ten Kinsmen Propose
-Abū Ṭālib went with ten men of his people to her uncle and proposed on his behalf; **ʿAmr b. Asad**
-consented at once, saying of him: *"this stallion's nose will not be pierced [refused]."*
+## Marriage to Khadījah
 
-### The Dowry
-Ibn Hishām gives **twenty young she-camels**; al-Balādhurī and al-Dimyāṭī give **twelve and a half
-ounces**; al-Muḥibb al-Ṭabarī specifies this was in **gold** (*Subul al-Hudā*, 2:165).
+The cause of the marriage was what Maysarah told Khadījah and the signs she saw.[^s2.164] It is also related that a Jew had once told the women of Quraysh, gathered for a festival, that a prophet was soon to appear among them and that whoever could be his wife should do so. The women pelted and reviled him, but Khadījah let his words pass, and they settled in her mind. When she had heard Maysarah she said that if the Jew had spoken truly, it could be none but this man.[^s2.164] She was then the best of Quraysh in lineage, the greatest of its women in honour and the richest, and all her people were eager to marry her if they could.[^s2.164]
 
-### Abū Ṭālib's Marriage Sermon
-Abū al-Ḥusayn b. Fāris preserves the sermon in full:
+The accounts differ over how the proposal came about:[^s2.164]
 
-> «الْحَمْدُ لِلَّهِ الَّذِي جَعَلَنَا مِنْ ذُرِّيَّةِ إِبْرَاهِيمَ وَزَرْعِ إِسْمَاعِيلَ وَضِئْضِئِ مَعَدٍّ … ثُمَّ إِنَّ ابْنَ أَخِي هَٰذَا مُحَمَّدَ بْنَ عَبْدِ اللَّهِ لَا يُوزَنُ بِهِ رَجُلٌ إِلَّا رَجَحَ بِهِ شَرَفًا وَنُبْلًا وَفَضْلًا وَعَقْلًا، وَإِنْ كَانَ فِي الْمَالِ قُلًّا، فَإِنَّ الْمَالَ ظِلٌّ زَائِلٌ وَأَمْرٌ حَائِلٌ وَعَارِيَةٌ مُسْتَرْجَعَةٌ، وَهُوَ وَاللَّهِ بَعْدَ هَٰذَا لَهُ نَبَأٌ عَظِيمٌ وَخَطَرٌ جَلِيلٌ»
-> *"Praise be to Allāh who made us of the progeny of Ibrāhīm and the seed of Ismāʿīl and the stock of
-> Maʿadd … as for this nephew of mine, Muḥammad b. ʿAbdullāh, no man can be weighed against him without
-> being outweighed in nobility, excellence, virtue, and intellect — though he is modest in wealth, for
-> wealth is a fading shadow, a passing thing, a borrowed possession recalled. He, by Allāh, has after
-> this a great tiding and a weighty standing."* (*Subul al-Hudā*, 2:165)
+- In al-Naysābūrī's report, Khadījah asked the Prophet ﷺ to bring his uncle early in the morning. She then asked Abū Ṭālib to go to her uncle ʿAmr and have him marry her to Muḥammad. Abū Ṭālib told her not to mock, and she answered that this was Allāh's doing.[^s2.164]
+- Al-Zuhrī relates that as he left her after a visit, a woman asked whether he had come as a suitor. When he said no, she told him that there was no woman in Quraysh, not even Khadījah, who did not deem him a match for her. He returned as a suitor, being shy.[^s2.164]
+- According to ʿAmmār, Khadījah's sister called him aside as he passed with the Prophet ﷺ and asked whether his companion had no wish to marry Khadījah. The Prophet ﷺ said that he had, and they were invited for the next morning, when they found that a cow had been slaughtered and Khadījah dressed in a fine garment.[^s2.164]
+- In Ibn Isḥāq's *al-Mubtadaʾ*, she asked him whether he would marry. He asked how he could have her, the unmarried woman of Quraysh, when he was its orphan, and she told him to propose.[^s2.164]
+- In his *Sīrah*, Ibn Isḥāq has her offer herself, telling him, "as they claim", that she desired him for his kinship, his standing among his people, his trustworthiness and his good character. He then mentioned it to his paternal uncles.[^s2.164]
+- Nafīsah bint Munyah, a woman Companion ﵂,[^s2.162] said that Khadījah sent her discreetly to him after his return. He told her that he had nothing to marry with. She asked whether he would accept if that were taken care of and he were invited to wealth, beauty, honour and a fitting match, then named Khadījah and undertook to arrange it. Khadījah sent him a time to come and sent for her uncle ʿAmr b. Asad to marry her off.[^s2.165] Nafīsah accepted Islam, and it was she who went between the two until the marriage.[^s2.158n]
 
-## 9. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 158 (Abū Ṭālib's suggestion; Khadījah sends for him).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 159 (Nasṭūrā, the market dispute, the two angels).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 159–160 (the return; Khadījah's own witness).
-4. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 160–161 (Waraqah's confirmation and verses).
-5. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 164–165 (the marriage, the dowry, Abū Ṭālib's sermon).
+Ibn Isḥāq says that he went in with his uncle [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁. In al-Naysābūrī's account, Abū Ṭālib went with ten of his people to her uncle and asked for her hand. ʿAmr b. Asad married her to him, saying, "This is the stallion whose nose is not struck," a phrase used of one of noble stock. It is also said that Waraqah was the one who said it.[^s2.165][^s2.168]
+
+Abū Ṭālib gave an address that day. He praised Allāh for making them of the progeny of Ibrāhīm and Ismāʿīl ﵉ and the stock of Maʿadd and Muḍar, keepers of His House and judges over the people. No man, he said, could be weighed against his nephew without being outweighed in honour, nobility, excellence and intellect. If he had little wealth, wealth was a passing shade and a loan to be taken back, and great tidings and a weighty standing lay ahead of him. He then asked for Khadījah's hand and named a dowry of twelve *ūqiyyahs* and a *nashsh* (half an *ūqiyyah*).[^s2.165][^s2.168]
+
+Ibn Isḥāq dates the marriage to two months and twenty-five days after his return from Syria, at the end of Ṣafar in the year twenty-six. A *rajaz* poet of Makkah urged Khadījah in verse not to be indifferent to Muḥammad, a shining star.[^s2.165]
+
+## Disputes and discussions
+
+**Ages at the marriage.** His age is disputed. It is said that he was twenty-five, which the author of *al-Ghurar* calls the sound view, held by the majority, and which ʿAbd al-Ghanī al-Maqdisī stated decisively. Other reports give twenty-one (put first in *al-Ishārah*), twenty-nine (al-Barqī), thirty and thirty-seven, among others. The author of *al-Ghurar* judges these four weak and without proof. Khadījah is said to have been forty, which he holds sound, or forty-five, thirty or twenty-eight.[^s2.166]
+
+**The dowry.** [[Ibn Hishām]] gives twenty young she-camels. [[al-Balādhurī|Al-Balādhurī]] and al-Dimyāṭī give twelve *ūqiyyahs* and a *nashsh*, and al-Muḥibb al-Ṭabarī says that it was of gold.[^s2.165] An *ūqiyyah* is forty dirhams and a *nashsh* half of one, so that the whole dowry, reckoned in this way, was five hundred legal dirhams.[^s2.168]
+
+**Who married her to him.** Most scholars of *sīrah* say that it was her uncle ʿAmr b. Asad, and [[al-Suhaylī]] holds this sound because of what al-Ṭabarī narrated from Jubayr b. Muṭʿim, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵃.[^s2.165] They said that her father Khuwaylid had died before the Fijār, a view [[al-Wāqidī]] preferred, holding those who said otherwise to be wrong. ʿUmar b. Abī Bakr al-Muʾammalī calls ʿAmr's part agreed upon.[^s2.166] Al-Zuhrī, however, relates that Khuwaylid married her off while drunk; Khadījah put a fine garment and perfume on him, and when he sobered and was told of it he denied it, then accepted it. Ibn Isḥāq agreed with this, but at the end of his book named her brother ʿAmr b. Khuwaylid.[^s2.166]
+
+**Who guaranteed the dowry.** Yaʿqūb b. Sufyān mentions a Kufan report that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ guaranteed it, and calls it an error. The author of *al-Zahr* defended it with a report from Ibn Isḥāq in which ʿAlī says that his father sent him with the guarantee. Al-Ḥāfiẓ and the author of *al-Ghurar* objected that ʿAlī was not yet born, al-Ḥāfiẓ allowing that he may only just have been.[^s2.166] The marriage was seven or five years before his birth.[^s2.167]
+
+**The monk's tree.** Al-Suhaylī explains the monk's words to mean that none but a prophet had halted beneath the tree at that hour, since a tree does not ordinarily live long enough for more to be known. He makes an exception if the report is sound that none had halted there after ʿĪsā ﵊, a report not from Ibn Isḥāq.[^s2.161] ʿIzz al-Dīn b. Jamāʿah objects that improbability is not impossibility, and that matters connected with prophets are a place where the ordinary course is broken. Al-Ṣāliḥī supports him with the report of the monk's testimony, and with one in [[al-Wāḥidī]]'s *Asbāb al-nuzūl* that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ accompanied the Prophet ﷺ on his journey to Syria. In it the Prophet ﷺ sat beneath a lote tree, and a monk said that none had sat in its shade after ʿĪsā but Muḥammad b. ʿAbdullāh.[^s2.161][^s2.162] Botanists are cited as saying that an olive tree may live about three thousand years.[^s2.162]
+
+**Maysarah.** The author of *al-Nūr* found no mention of Maysarah in the books on the Companions, and thought it apparent that he died before the mission and would have accepted Islam had he lived to meet the Prophet ﷺ as such. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] nevertheless entered him among the Companions as a possibility, having found no sound report that he survived to the mission.[^s2.162]
+
+## References
+
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+
+[^s2.158]: *Subul al-Hudā*, 2:158, from Ibn Isḥāq and others; Abū Ṭālib's suggestion from Nafīsah bint Munyah, through Ibn Saʿd, Ibn al-Sakan and Abū Nuʿaym.
+[^s2.158n]: *Subul al-Hudā*, 2:158 n. 1 (taḥqīq).
+[^s2.159]: *Subul al-Hudā*, 2:159; the monk's testimony and the size of the profit from Abū Saʿd al-Naysābūrī's *al-Sharaf*.
+[^s2.160]: *Subul al-Hudā*, 2:160; the doubled payment from Ibn Isḥāq, and the first poem from Yūnus b. Bukayr from Ibn Isḥāq.
+[^s2.161]: *Subul al-Hudā*, 2:161.
+[^s2.162]: *Subul al-Hudā*, 2:162.
+[^s2.164]: *Subul al-Hudā*, 2:164, citing al-Naysābūrī, al-Zuhrī, Yaʿqūb b. Sufyān and Ibn Isḥāq.
+[^s2.165]: *Subul al-Hudā*, 2:165; Nafīsah's account from Ibn Saʿd, and the address from Abū al-Ḥusayn b. Fāris and others.
+[^s2.166]: *Subul al-Hudā*, 2:166.
+[^s2.167]: *Subul al-Hudā*, 2:167.
+[^s2.168]: *Subul al-Hudā*, 2:168.
