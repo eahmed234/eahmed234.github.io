@@ -1126,3 +1126,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S5.442.26 — whether the account of his turning back is still Ibn Ḥazm's; reading taken: told as narrative, only the rejection of the camp's size given as Ibn Ḥazm's
 - 2026-12-23 · rewrite · S3.207.04 — the page's «they» who questioned him is not named there; reading taken: "men of Quraysh", from the narrative around it
 - 2026-12-23 · verify · S4.349.11 — whether «ويقال» covers only the camp's surprise or also the departure at an unaccustomed hour; reading taken: the departure is given as «it is said»
+- 2026-12-23 · fix · I 4:133 — ledger has no entry for Ibn Ḥibbān's view that the son was not at Badr («وقال ابن حبان: لم يشهدها»); reading taken: the note gives it after the son's presence at Badr

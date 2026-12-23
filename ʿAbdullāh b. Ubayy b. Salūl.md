@@ -34,9 +34,9 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (3:418–419)"
 
 ## Lineage and family
 
-His lineage was ʿAbdullāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. al-Khazraj.[^i4.133] His father Ubayy was al-ʿAwfī, of Banū al-Ḥublā, and Salūl, after whom they are named, was Ubayy's mother,[^s3.418] a woman of [[Banū Khuzāʿah|Khuzāʿah]].[^i4.133]
+His lineage was ʿAbdullāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. al-Khazraj.[^i4.133] His father Ubayy was al-ʿAwfī, of Banū al-Ḥublā, and Salūl was Ubayy's mother,[^s3.418] a woman of [[Banū Khuzāʿah|Khuzāʿah]].[^i4.133]
 
-His son had been called al-Ḥubāb, whence Ibn Ubayy's *kunyah*, until the Prophet ﷺ named him [[ʿAbdullāh b. ʿAbdillāh b. Ubayy|ʿAbdullāh]] ﵁. The son was present at [[Ghazwat Badr al-Kubrā|Badr]], Uḥud and the other battles.[^i4.133] His daughter Jamīlah ﵂ married [[Ḥanẓalah b. Abī ʿĀmir]] ﵁, who was killed at Uḥud.[^i8.70]
+His son had been called al-Ḥubāb, whence Ibn Ubayy's *kunyah*, until the Prophet ﷺ named him [[ʿAbdullāh b. ʿAbdillāh b. Ubayy|ʿAbdullāh]] ﵁. The son was present at [[Ghazwat Badr al-Kubrā|Badr]], Uḥud and the other battles, though Ibn Ḥibbān held that he was not at Badr.[^i4.133] His daughter Jamīlah ﵂ married [[Ḥanẓalah b. Abī ʿĀmir]] ﵁, who was killed at Uḥud.[^i8.70]
 
 ## Before the Prophet's arrival
 
@@ -44,7 +44,7 @@ Ibn Ubayy was among the leading men who remained after the battle of Buʿāth, m
 
 At the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge of al-ʿAqabah]], when men of [[Quraysh]] came to him about what had happened, he said that it was a grave matter, that his people would not act behind his back in such a thing, and that he knew nothing of it. They then left him.[^s3.207]
 
-## In Madīnah before Badr
+## The Prophet in Madīnah
 
 On entering Madīnah the Prophet ﷺ wished to stay with Ibn Ubayy, then the chief of al-Khazraj in their own eyes, but he told him to go to those who had invited him and stay with them. [[Saʿd b. ʿUbādah]] ﵁ told the Prophet ﷺ not to take these words to heart: when he came, al-Khazraj had wanted to make Ibn Ubayy their king, and when Allāh turned that away through the truth given to the Prophet, he choked on it.[^s3.272]
 
@@ -111,7 +111,7 @@ According to [[Jābir b. ʿAbdillāh|Jābir]] ﵁, the Prophet ﷺ came after Ib
 - **The crowning.** Al-Sayyid notes that in the *Ṣaḥīḥ* Saʿd b. ʿUbādah spoke of the crowning during the Prophet's visit, after he had settled in Madīnah, not at his arrival. Al-Ṣāliḥī allows that Saʿd may have said it twice.[^s3.272]
 - **The second ʿAqabah.** According to ʿAbdullāh b. Abī Bakr, al-ʿAbbās b. ʿUbādah made his speech to the Anṣār only to delay the pledge that night in the hope that Ibn Ubayy would attend and strengthen it. ʿĀṣim b. ʿUmar b. Qatādah held that he spoke to bind the pledge more tightly upon them.[^s3.206]
 - **His son's offer.** It is also said that the son asked leave to kill his father and was told to keep him good company instead. In a version narrated by al-Ṭabarānī the Prophet ﷺ said, "Do not kill your father."[^i4.133]
-- **His camp at [[Tabūk]].** Ibn Isḥāq, al-Wāqidī and [[Ibn Saʿd]] report a claim that his camp was not the smaller of the two. Ibn Ḥazm rejects this as false, since only between seventy and eighty stayed behind.[^s5.442]
+- **His camp for the [[Tabūk]] expedition.** Ibn Isḥāq, al-Wāqidī and [[Ibn Saʿd]] report a claim that his camp was not the smaller of the two. Ibn Ḥazm rejects this as false, since only between seventy and eighty stayed behind.[^s5.442]
 - **Salūl.** An editors' note on *Ṣaḥīḥ Muslim* makes Salūl the mother of ʿAbdullāh himself, not of Ubayy.[^musl2400b]
 
 ## References
