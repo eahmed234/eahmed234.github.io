@@ -1684,3 +1684,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.9.03 — the kunyah is printed «أبا عمر», Abū ʿUmar (the unrewritten note has Abū ʿAmr); reading taken: Abū ʿUmar, as printed
 - 2026-12-23 · verify · S4.24.01 — Ibn Saʿd's bearers of the Muhājirūn and al-Aws banners at Badr are contested on the same page (Abū al-Fatḥ: ʿAlī held that of the Muhājirūn; Saʿd b. Muʿādh was on guard); reading taken: only al-Ḥubāb's banner of al-Khazraj is given
 - 2026-12-23 · fix · S 4:24 — ledger has no entry for the author's remark that the arrangement Ibn Saʿd gives was on the road («والذي ذكره ابن سعد: كان في الطريق»); reading taken: "On the road to Badr he held the banner"
+
+## ʿAbbād b. Bishr
+- 2026-12-23 · ledger · S11.398.02 — after the line on ʿAbbād's guard, «خرج على الناس فأخبرهم، وصرف الحرس» does not name who came out; reading taken: no one is named, and it is not read as ʿAbbād
+- 2026-12-23 · ledger · B9.499.01 — ʿAbbād's Islam at Muṣʿab's hands is put before that of Muʿādh (no father's name printed) and Usayd, with no source named; reading taken: as printed, «معاذ» not expanded
