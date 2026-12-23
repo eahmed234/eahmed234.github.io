@@ -12,7 +12,7 @@ date_hijri: "Rabīʿ al-Ākhir 9 AH"
 leader: "[[ʿAlī b. Abī Ṭālib]] ﵁"
 adversaries:
   - "Family of Ḥātim of Ṭayyiʾ and other Arab clans"
-strength_muslim: "150 men of the Anṣār (200 according to Ibn Saʿd), on 100 camels and 50 horses"
+strength_muslim: "150 or 200 men of the Anṣār, on 100 camels and 50 horses"
 booty: "Captives, camels, sheep and goats, silver, three swords and three coats of mail"
 outcome: "Al-Fuls demolished; captives taken"
 primary_source: "*Subul al-Hudā*, 6:218–219"
@@ -25,7 +25,7 @@ Sariyyat al-Fuls was an expedition that the Prophet ﷺ sent under [[ʿAlī b. A
 
 ## The force
 
-ʿAlī set out with 150 men of [[al-Anṣār]], or 200 according to [[Ibn Saʿd]], on a hundred camels and fifty horses. He carried a black banner (*rāyah*) and a white standard (*liwāʾ*).[^s6.218]
+ʿAlī set out with 150 men of [[al-Anṣār]], or 200, on a hundred camels and fifty horses. He carried a black banner (*rāyah*) and a white standard (*liwāʾ*).[^s6.218]
 
 ## The raid
 
@@ -45,7 +45,7 @@ In another account, Ḥātim's daughter was held in an enclosure at the door of 
 
 ## Who led the raid
 
-Against the account of ʿAlī's command, Ibn Saʿd states, where he treats the delegations, that the man who made the raid and took Ḥātim's daughter captive was [[Khālid b. al-Walīd]] ﵁.[^s6.218]
+Against the account of ʿAlī's command, [[Ibn Saʿd]] states, where he treats the delegations, that the man who made the raid and took Ḥātim's daughter captive was [[Khālid b. al-Walīd]] ﵁.[^s6.218]
 
 ## References
 
