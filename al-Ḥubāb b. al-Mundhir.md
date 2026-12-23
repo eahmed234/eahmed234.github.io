@@ -35,7 +35,7 @@ He was al-Ḥubāb b. al-Mundhir b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. 
 
 ## Badr
 
-At Badr he held the banner (*liwāʾ*) of al-Khazraj.[^s4.24]
+On the road to Badr he held the banner (*liwāʾ*) of al-Khazraj.[^s4.24]
 
 The Prophet ﷺ set out in the evening to reach the water before the enemy, and halted at the nearest water of Badr. Al-Ḥubāb asked him whether Allāh had made him halt there, so that they could neither go beyond the place nor fall back from it, or whether it was a matter of judgement, war and stratagem. The Prophet ﷺ answered that it was judgement, war and stratagem. Al-Ḥubāb then said that this was not the place: they should move on to the water nearest the enemy, stop up the wells behind it, build a cistern there and fill it, and then fight them, drinking while their opponents could not. The Prophet ﷺ said, «لقد أشرت بالرأي» ("You have given the right counsel"), and it is also related that Jibrīl came down to him and said that the right counsel was what al-Ḥubāb had advised. The army moved, reached that water at midnight, stopped up the wells and built the cistern.[^s4.30]
 
