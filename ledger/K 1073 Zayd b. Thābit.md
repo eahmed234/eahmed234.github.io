@@ -8,6 +8,14 @@
 
 ## Ṣaḥīḥayn
 
+### K4592.04 · matn · plain
+> قال: يا رسول الله، والله لو أستطيع الجهاد لجاهدت. وكان أعمى، فأنزل الله على رسوله صلى الله عليه وآله وسلم، وفخذه على فخذي، فثقلت علي حتى خفت أن ترض فخذي
+(Zayd: Ibn Umm Maktūm) said: "Messenger of Allāh, by Allāh, if I were able to fight I would fight." He was blind. Then Allāh sent down upon His Messenger ﷺ, while his thigh was on my thigh, and it became heavy on me until I feared it would crush my thigh.
+
+### K4592.05 · matn · plain
+> ثم سري عنه، فأنزل الله: ﴿غير أولي الضرر﴾
+Then it lifted from him, Allāh having sent down: "except those with a disability" (4:95).
+
 ### K1073.01 · matn · plain
 > عن زيد بن ثابت قال: «قرأت على النبي صلى الله عليه وآله وسلم: ﴿والنجم﴾. فلم يسجد فيها»
 Zayd b. Thābit said: I recited al-Najm to the Prophet ﷺ, and he did not prostrate in it.

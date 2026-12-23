@@ -54,13 +54,13 @@ Zayd wrote the revelation for the Prophet ﷺ and also his correspondence.[^s11.
 
 The Prophet ﷺ ordered him to learn the writing of the Jews, saying that he did not trust them with his letters. Half a month had not passed before Zayd had mastered it, and he then wrote the Prophet's ﷺ letters to them and read theirs to him.[^bukh7195][^i2.491] In another report the Prophet ﷺ told him to learn Syriac, fearing that those he wrote to might add to his words or take from them, and Zayd learned it in seventeen days.[^i2.491]
 
-Zayd related that revelation once came down upon the Prophet ﷺ while the Prophet's thigh lay on his own, so that it nearly crushed his thigh.[^s2.257] The Prophet ﷺ was dictating to him the verse "Not equal are those who sit among the believers" when [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ came to him.[^bukh4592] In another report a blind man came while Zayd had the pen at his ear, and asked how he was to follow the Prophet ﷺ; there then came down "There is no blame on the blind" (al-Nūr 24:61).[^s11.383]
+The Prophet ﷺ was dictating to him the verse "Not equal are those who sit among the believers" when [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁, who was blind, came and said that he would fight if he could. Allāh then sent down revelation to the Prophet ﷺ while his thigh lay on Zayd's, and it grew so heavy that Zayd feared it would crush his thigh. When it lifted, there had come down "except those with a disability" (4:95).[^bukh4592] In another report Zayd had the pen at his ear when they were ordered to fight, and a blind man came and asked how he was to follow the Prophet ﷺ; there then came down "There is no blame on the blind" (al-Nūr 24:61).[^s11.383]
 
 Zayd also reported that he recited Sūrat al-Najm to the Prophet ﷺ, who did not prostrate in it,[^bukh1073] and that he ate the pre-dawn meal with him before the prayer, with an interval of about fifty verses between the call and the meal.[^bukh1921][^musl1097]
 
 ## Campaigns
 
-Zayd was deemed too young on the day of [[Ghazwat Badr al-Kubrā|Badr]].[^i2.490] At [[Ghazwat Uḥud|Uḥud]] he is named among the youths whom the Prophet ﷺ sent back,[^s4.187] and he himself said that he was not passed to take part at Badr or Uḥud and was passed at [[Ghazwat al-Khandaq|al-Khandaq]].[^i2.491] Other reports place him at Uḥud (see [[#Disputed points|below]]). He also reported that when some of those who had set out for Uḥud turned back, the Companions were of two minds about them, and there came down: "What is the matter with you, two parties over the hypocrites?" (4:88).[^bukh4050]
+Zayd was deemed too young on the day of [[Ghazwat Badr al-Kubrā|Badr]].[^i2.490] At [[Ghazwat Uḥud|Uḥud]] he is named among the youths whom the Prophet ﷺ sent back,[^s4.187] and in one report he himself said that he was not passed to take part at Badr or Uḥud and was passed at [[Ghazwat al-Khandaq|al-Khandaq]].[^i2.491] Other reports place him at Uḥud (see [[#Disputed points|below]]). He also reported that when some of those who had set out for Uḥud turned back, the Companions were of two minds about them, and there came down: "What is the matter with you, two parties over the hypocrites?" (4:88).[^bukh4050]
 
 At al-Khandaq he was among those carrying the earth with the Muslims. He dozed off, and ʿUmārah b. Ḥazm took his weapon without his being aware. The Prophet ﷺ addressed him as "Abū Ruqād" (father of sleep), and that day forbade that a believer be frightened or his belongings taken, whether in earnest or in jest.[^i2.491]
 
@@ -72,9 +72,9 @@ On the day of [[Ghazwat Tabūk|Tabūk]] the banner of Banū al-Najjār was with 
 
 Anas ﵁ named four who collected the Qurʾān in the time of the Prophet ﷺ, all of the [[al-Anṣār|Anṣār]]: [[Ubayy b. Kaʿb|Ubayy]], [[Muʿādh b. Jabal]], Abū Zayd and Zayd b. Thābit.[^bukh3810] Anas also related that the Prophet ﷺ said «أفرضكم زيد», "The most learned of you in the shares of inheritance is Zayd."[^i2.492] Aḥmad reported it with a sound chain, though it is said to be defective.[^i2.492]
 
-He was one of the six Companions who gave legal opinions, with ʿUmar, ʿAlī, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], Ubayy and [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵃,[^i2.492] and is also counted among the judges of the Companions.[^s11.325] According to one report he was a leading authority in Madīnah in judging, legal opinion, recitation and inheritance.[^i2.492] Ibn ʿAbbās ﵄ said that those of Muḥammad's Companions who retained knowledge knew that Zayd was one of those firmly grounded in it.[^i2.492] He was among the Companions famous for reciting the Qurʾān; [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] took the recitation from him,[^s11.333] and the leadership in recitation came to rest with him in his long life.[^s11.334] [[Abū Hurayrah]], Abū Saʿīd, [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], [[Anas b. Mālik|Anas]], Sahl b. Saʿd and others of the Companions narrated from him, and among the Successors Saʿīd b. al-Musayyab, al-Qāsim b. Muḥammad and Sulaymān b. Yasār.[^i2.491]
+In the Prophet's ﷺ lifetime he was already among those who gave legal opinions.[^s11.328] He was one of the six Companions who gave legal opinions, with ʿUmar, ʿAlī, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], Ubayy and [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵃,[^i2.492] and is also counted among the judges of the Companions.[^s11.325] According to one report he was a leading authority in Madīnah in judging, legal opinion, recitation and inheritance.[^i2.492] Ibn ʿAbbās ﵄ said that those of Muḥammad's Companions who retained knowledge knew that Zayd was one of those firmly grounded in it.[^i2.492] He was among the Companions famous for reciting the Qurʾān; [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] took the recitation from him,[^s11.333] and he long outlived other leading reciters, the leadership in recitation coming to rest with him.[^s11.334] [[Abū Hurayrah]], Abū Saʿīd, [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], [[Anas b. Mālik|Anas]], Sahl b. Saʿd and others of the Companions narrated from him, and among the Successors Saʿīd b. al-Musayyab, al-Qāsim b. Muḥammad and Sulaymān b. Yasār.[^i2.491]
 
-Thābit b. ʿUbayd said that he had not seen a man more good-humoured in his house, nor more dignified in company, than Zayd.[^i2.492] When Zayd was about to mount, Ibn ʿAbbās took hold of his stirrup. Zayd asked him, as the cousin of the Messenger of Allāh, to let it go, and Ibn ʿAbbās answered: "Thus do we do with the scholars and the elders."[^i2.491] In one version Zayd then kissed his hand and said: "Thus have we been commanded to do with the household of the Messenger of Allāh."[^s11.446]
+Thābit b. ʿUbayd said that he had not seen a man more good-humoured in his house, nor more dignified in company, than Zayd.[^i2.492] When Zayd was about to mount, Ibn ʿAbbās took hold of his stirrup. Zayd said: "Stand aside, cousin of the Messenger of Allāh," and Ibn ʿAbbās answered: "No; thus do we do with the scholars and the elders."[^i2.491] In one version Zayd then kissed his hand and said: "Thus have we been commanded to do with the household of the Messenger of Allāh."[^s11.446]
 
 ## After the Prophet ﷺ
 
@@ -84,7 +84,7 @@ After many had been killed at al-Yamāmah, Abū Bakr sent for him. [[ʿUmar b. a
 
 When [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ warned ʿUthmān of differences in recitation, ʿUthmān ordered Zayd, [[ʿAbdullāh b. al-Zubayr]], Saʿīd b. al-ʿĀṣ and ʿAbd al-Raḥmān b. al-Ḥārith b. Hishām to copy the sheets into codices. He told the three of [[Quraysh]] that where they differed with Zayd they should write in the tongue of Quraysh.[^bukh4987] Zayd also wrote the master codex in al-Shām at ʿUthmān's command.[^bidayah11.170]
 
-Zayd wrote for Abū Bakr and ʿUmar in their caliphates. ʿUmar and ʿUthmān each left him as deputy when they made the Ḥajj, he accompanied ʿUmar to al-Shām, divided the spoils of al-Yarmūk, and had charge of the treasury for ʿUthmān.[^s11.383] ʿUmar seldom returned from a journey without granting him a palm garden,[^i2.492] and appointed him over the judiciary.[^bidayah11.170] He was among the Companions ready to die fighting in defence of ʿUthmān, who adjured them to hold back, and among the few who carried ʿUthmān's body out.[^bidayah10.285][^bidayah10.325] Al-Wāqidī names him among seven who did not pledge allegiance to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^bidayah10.421]
+Zayd wrote for Abū Bakr and ʿUmar in their caliphates. ʿUmar and ʿUthmān each left him as deputy when they made the Ḥajj, he accompanied ʿUmar to al-Shām, divided the spoils of al-Yarmūk, and had charge of the treasury for ʿUthmān.[^s11.383] ʿUmar seldom returned from a journey without granting him a palm garden,[^i2.492] and appointed him over the judiciary.[^bidayah11.170] When ʿUmar expelled the Jews of Khaybar, Zayd was among those he sent to value the palms and land of Fadak.[^s5.138][^s5.139] He was among the Companions ready to die fighting in defence of ʿUthmān, who adjured them to hold back, and among the few who carried ʿUthmān's body out.[^bidayah10.285][^bidayah10.325] Al-Wāqidī names him among seven who did not pledge allegiance to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^bidayah10.421]
 
 ## Death
 
@@ -114,15 +114,17 @@ Zayd died in Madīnah.[^s11.383] Most hold that it was in the year 45.[^i2.492] 
 [^bukh4987]: *Ṣaḥīḥ al-Bukhārī*, no. 4987.
 [^bukh7195]: *Ṣaḥīḥ al-Bukhārī*, no. 7195, without a full chain.
 [^musl1097]: *Ṣaḥīḥ Muslim*, no. 1097.
-[^s2.257]: *Subul al-Hudā*, 2:257, from al-Bukhārī and Muslim.
 [^s3.275]: *Subul al-Hudā*, 3:275, from Yaḥyā b. al-Ḥasan's *Akhbār al-Madīnah*.
 [^s4.187]: *Subul al-Hudā*, 4:187.
 [^s5.118]: *Subul al-Hudā*, 5:118, from al-Wāqidī.
+[^s5.138]: *Subul al-Hudā*, 5:138.
+[^s5.139]: *Subul al-Hudā*, 5:139.
 [^s5.142]: *Subul al-Hudā*, 5:142, from Ibn Isḥāq.
 [^s5.143]: *Subul al-Hudā*, 5:143, from Ibn Isḥāq and Ibn Saʿd.
 [^s5.401]: *Subul al-Hudā*, 5:401.
 [^s11.258]: *Subul al-Hudā*, 11:258.
 [^s11.325]: *Subul al-Hudā*, 11:325, from al-Ṭabarānī, from Masrūq.
+[^s11.328]: *Subul al-Hudā*, 11:328, from Sahl b. Abī Khaythamah.
 [^s11.333]: *Subul al-Hudā*, 11:333, from al-Dhahabī.
 [^s11.334]: *Subul al-Hudā*, 11:334.
 [^s11.382]: *Subul al-Hudā*, 11:382.
