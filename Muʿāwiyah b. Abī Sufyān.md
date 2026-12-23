@@ -41,6 +41,10 @@ children:
   - Ramlah
   - Hind
 relation: Brother of the Prophet's ﷺ wife Umm Ḥabībah
+battles:
+  - "[[Ghazwat al-Khandaq]] (in the enemy camp)"
+  - "[[Ghazwat Ḥunayn]] (looking on from a hill)"
+  - "[[Ghazwat Tabūk]]"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (6:120–122, no. 8087)"
 ---
 
@@ -51,7 +55,7 @@ Muʿāwiyah b. Abī Sufyān al-Umawī ﵁ was a Companion of the Prophet ﷺ who
 
 ## Name and family
 
-He was Muʿāwiyah, son of [[Abū Sufyān b. Ḥarb|Abū Sufyān]] ﵁, who was Ṣakhr b. Ḥarb b. Umayyah b. ʿAbd Shams b. ʿAbd Manāf, al-Qurashī al-Umawī.[^i6.120] His mother was [[Hind bint ʿUtbah]] ﵂ b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf.[^i8.346] His kunyah was Abū ʿAbd al-Raḥmān, and he is called the maternal uncle of the believers.[^b11.146] He was born five years before the Prophetic mission; seven and thirteen years are also said, but five is the best known.[^i6.120]
+He was Muʿāwiyah, son of [[Abū Sufyān b. Ḥarb|Abū Sufyān]] ﵁, who was Ṣakhr b. Ḥarb b. Umayyah b. ʿAbd Shams b. ʿAbd Manāf, al-Qurashī al-Umawī.[^i6.120] His mother was [[Hind bint ʿUtbah]] b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf ﵂.[^i8.346] His kunyah was Abū ʿAbd al-Raḥmān, and he is called the maternal uncle of the believers.[^b11.146] He was born five years before the Prophetic mission; seven and thirteen years are also said, but five is the best known.[^i6.120]
 
 His sister [[Umm Ḥabībah]] ﵂ was a wife of the Prophet ﷺ.[^i6.121] ʿUtbah b. Abī Sufyān was his brother by both parents,[^i5.47] and Juwayriyah bint Abī Sufyān his full sister.[^i8.75]
 
@@ -77,25 +81,25 @@ When he accepted Islam is disputed. According to one view he, his father and his
 
 [[Abū Sufyān b. Ḥarb|Abū Sufyān]] asked the Prophet ﷺ to make Muʿāwiyah a scribe in his service, and the Prophet ﷺ agreed.[^musl2501] While [[Zayd b. Thābit]] ﵁ wrote the revelation, Muʿāwiyah wrote for the Prophet ﷺ in matters between him and the Arabs.[^i6.121] [[ʿAbdullāh b. ʿUmar]] ﵄ said that he used to write before the Messenger of Allāh ﷺ, in a report with a *ḥasan* chain.[^s11.391] He is also described as a scribe of the revelation.[^b11.146]
 
-The Prophet ﷺ told him to write a document for ʿUyaynah b. Ḥiṣn and al-Aqraʿ b. Ḥābis, who had asked him for something,[^s11.391] and to write to the chiefs of Ḥaḍramawt on behalf of Masrūq b. Wāʾil.[^s11.391]
+When ʿUyaynah b. Ḥiṣn and al-Aqraʿ b. Ḥābis asked the Prophet ﷺ for something, he told Muʿāwiyah to write it for them.[^s11.391] He also told him to write on behalf of Masrūq b. Wāʾil to the chiefs of Ḥaḍramawt.[^s11.391]
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, then a boy, was sent by the Prophet ﷺ to call Muʿāwiyah. He returned to say that he was eating, was sent again and returned with the same answer, and the Prophet ﷺ said, "May Allāh not fill his belly."[^musl2604] In another report this was said the third time, and his belly was never filled.[^s10.215]
 
 ### Other occasions
 
-When Wāʾil b. Ḥujr came to him, the Prophet ﷺ told Muʿāwiyah to take him to a lodging at al-Ḥarrah. Muʿāwiyah walked while Wāʾil rode, and when he complained of the scorching ground and asked to ride behind him, Wāʾil refused, saying that he was not one of those who ride behind kings.[^s6.431]
+When Wāʾil b. Ḥujr came to him, the Prophet ﷺ told Muʿāwiyah to take him to a lodging at al-Ḥarrah. Muʿāwiyah walked while Wāʾil rode, and when he complained of the scorching ground and asked to ride behind him, Wāʾil refused, telling him that he was not one of those who ride behind kings.[^s6.431]
 
 After [[Fāṭimah bint Qays]] was divorced, Muʿāwiyah and Abū Jahm both proposed to her. The Prophet ﷺ said that Muʿāwiyah was poor, with no wealth, and told her to marry [[Usāmah b. Zayd]] ﵁.[^musl1480]
 
 At [[Ghazwat Ḥunayn|Ḥunayn]], when morning came, Abū Sufyān, Muʿāwiyah, [[Ṣafwān b. Umayyah]] and [[Ḥakīm b. Ḥizām]] looked down from a hill to see which way the day would turn.[^s5.317] At [[Ghazwat Tabūk|Tabūk]], when the messenger of Heraclius delivered his letter, the Prophet ﷺ handed it to a man on his left, and the messenger was told that their reader was Muʿāwiyah.[^s5.458]
 
-Muʿāwiyah said that he had shortened the hair of the Messenger of Allāh ﷺ with a *mishqaṣ*, a long arrowhead.[^bukh1730][^i6.120] In the [[Ḥajjat al-Wadāʿ|Farewell Ḥajj]] the Prophet ﷺ took him up behind him on the way from Minā to [[Makkah al-Mukarramah|Makkah]].[^s8.479]
+Muʿāwiyah said that he had shortened the hair of the Messenger of Allāh ﷺ with a *mishqaṣ*,[^bukh1730][^i6.120] a long, narrow arrowhead.[^i6.120t] In the [[Ḥajjat al-Wadāʿ|Farewell Ḥajj]] the Prophet ﷺ took him up behind him on the way from Minā to [[Makkah al-Mukarramah|Makkah]].[^s8.479]
 
 ## Merits and reports about him
 
 Aḥmad reported from [[Abū Hurayrah]] ﵁ that the Prophet ﷺ said, "Muʿāwiyah, if you are put in charge of a matter, fear Allāh and be just."[^s10.87] Muʿāwiyah told of receiving this counsel when he had followed the Prophet ﷺ with water for ablution, and said that he never ceased to think he would be tried with an office; one narrator of this report is criticised.[^i6.121] In another wording the Prophet ﷺ added that he should accept from those who did good and pardon those who did wrong.[^s11.390] In a report that al-Bayhaqī graded weak, Muʿāwiyah said that nothing moved him to the caliphate but the Prophet's ﷺ words, "If you come to rule, do well."[^s10.87]
 
-The Prophet ﷺ is reported to have prayed, "O Allāh, teach him the Book, establish him in the lands and protect him from the punishment", in a *mursal* report with reliable narrators and supporting reports.[^s10.207] A similar prayer, asking that he be taught the Book and reckoning, is reported with a broken chain.[^s11.390] In a report with some weakness in its chain, Jibrīl told the Prophet ﷺ to take good care of Muʿāwiyah, for he was trustworthy over the Book of Allāh.[^s11.391]
+The Prophet ﷺ is reported to have prayed, "O Allāh, teach him the Book, establish him in the lands and protect him from the punishment", in a *mursal* report with reliable narrators and supporting reports.[^s10.207] A similar prayer, asking that he be taught the Book and reckoning, is reported with a broken chain whose narrators, though held trustworthy, are disputed.[^s11.390] In a report with some weakness in its chain, Jibrīl told the Prophet ﷺ to take good care of Muʿāwiyah, for he was trustworthy over the Book of Allāh.[^s11.391]
 
 Another report has the Prophet ﷺ summon him to a consultation with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and ʿUmar ﵁, calling him strong and trustworthy. Al-Haythamī judged it *munkar* despite its narrators, and Ibn al-Jawzī counted it among the fabrications.[^s11.390]
 
@@ -103,21 +107,21 @@ Another report has the Prophet ﷺ summon him to a consultation with [[Abū Bakr
 
 ## Learning and narration
 
-Muʿāwiyah prayed *witr* with a single *rakʿah*. When this was mentioned to Ibn ʿAbbās, he said, "Leave him, for he has kept the company of the Messenger of Allāh ﷺ",[^bukh3764] and, "He is a *faqīh*", a man of understanding in the religion.[^bukh3765] He told people that they were praying a prayer which he had not seen the Prophet ﷺ pray, and which the Prophet ﷺ had forbidden: two *rakʿah*s after *ʿaṣr*.[^bukh3766] He narrated in an address that the Prophet ﷺ said, "Whomever Allāh wishes good, He gives him understanding of the religion."[^bukh71] According to a report from Ibn ʿAbbās, graded *ḥasan*, he was also the first to forbid *tamattuʿ*.[^s8.457]
+Muʿāwiyah prayed *witr* with a single *rakʿah*. When this was mentioned to Ibn ʿAbbās, he said, "Leave him, for he has kept the company of the Messenger of Allāh ﷺ";[^bukh3764] in another report he answered, "He is a *faqīh*", a man of understanding in the religion.[^bukh3765] Muʿāwiyah told people that they were praying a prayer which he had not seen the Prophet ﷺ pray, and which the Prophet ﷺ had forbidden: two *rakʿah*s after *ʿaṣr*.[^bukh3766] He narrated in an address that the Prophet ﷺ said, "Whomever Allāh wishes good, He gives him understanding of the religion."[^bukh71] According to a report from Ibn ʿAbbās, graded *ḥasan*, Muʿāwiyah was the first to forbid *tamattuʿ*.[^s8.457]
 
-He narrated from the Prophet ﷺ, Abū Bakr, ʿUmar, ʿUthmān and his sister Umm Ḥabībah ﵃.[^i6.121] He alone narrated from the Prophet ﷺ the ḥadīth "Good is a habit, and evil is obstinacy."[^i6.121] Among the Companions who narrated from him were Ibn ʿAbbās, Jarīr al-Bajalī, Muʿāwiyah b. Ḥudayj, al-Sāʾib b. Yazīd, [[ʿAbdullāh b. al-Zubayr]] and al-Nuʿmān b. Bashīr ﵃, and among the senior Followers Marwān b. al-Ḥakam, Qays b. Abī Ḥāzim, Saʿīd b. al-Musayyab and Abū Idrīs al-Khawlānī.[^i6.122]
+He narrated from the Prophet ﷺ, Abū Bakr, ʿUmar, ʿUthmān and his sister Umm Ḥabībah ﵃.[^i6.121] Ibn Abī Dāwūd held that no one but Muʿāwiyah narrated from the Prophet ﷺ the ḥadīth "Good is a habit, and evil is obstinacy."[^i6.121] Among the Companions who narrated from him were Ibn ʿAbbās, Jarīr al-Bajalī, Muʿāwiyah b. Ḥudayj, al-Sāʾib b. Yazīd, [[ʿAbdullāh b. al-Zubayr]] and al-Nuʿmān b. Bashīr ﵃, and among the senior Followers Marwān b. al-Ḥakam, Qays b. Abī Ḥāzim, Saʿīd b. al-Musayyab and Abū Idrīs al-Khawlānī.[^i6.122]
 
 ## Under the first three caliphs
 
 Abū Bakr ﵁ put him over a body of men and sent him after his brother Yazīd to al-Shām.[^b9.545] When Yazīd died, having appointed Muʿāwiyah to succeed him, ʿUmar ﵁ confirmed him and put him over the army of Damascus and its *kharāj*.[^b10.43][^b11.414] ʿUthmān ﵁ confirmed him and added other lands to his command.[^b11.146] He is named as commander at the conquest of Qaysāriyyah, though some name Yazīd.[^b10.85] The first time the Muslims went to sea, they did so with Muʿāwiyah; Umm Ḥarām went on the expedition with her husband [[ʿUbādah b. al-Ṣāmit]] ﵁.[^bukh2799] She fell from her mount on coming out of the sea, and died.[^bukh6282] He also conquered Cyprus.[^b11.462]
 
-When ʿUmar looked at him he would say, "This is the Kisrā of the Arabs."[^i6.121] On a pilgrimage with ʿUmar, Muʿāwiyah, who was among the most handsome of people, was told by the caliph that he pampered himself with the best food and slept late while those in need waited at his door. When they reached [[Dhū Ṭuwā]] and he put on a perfumed suit, ʿUmar rebuked him, and he changed back into his garments of *iḥrām*; the chain of this report is strong.[^i6.122] In another report ʿUmar struck him with his whip when he came in wearing a green suit, and explained that he had seen nothing but good in him but wished to bring him down.[^i6.122] ʿUmar is also reported, through an unnamed narrator, to have warned against division after him, saying that Muʿāwiyah was in al-Shām and would wrest power from them.[^i6.122]
+When ʿUmar looked at him he would say, "This is the Kisrā of the Arabs."[^i6.121] On a pilgrimage with ʿUmar, Muʿāwiyah, who was among the most handsome of people, was told by the caliph that he pampered himself with the best food and slept late while those in need waited at his door. When they reached [[Dhū Ṭuwā]] and he put on a suit that smelled as if perfumed, ʿUmar rebuked him, and he changed back into his garments of *iḥrām*; the chain of this report is strong.[^i6.122] In another report ʿUmar struck him with his whip when he came in wearing a green suit, and explained that he had seen nothing but good in him but wished to bring him down.[^i6.122] ʿUmar is also reported, through an unnamed narrator, to have warned against division after him, saying that Muʿāwiyah was in al-Shām and would wrest power from them.[^i6.122]
 
 ## Conflict and caliphate
 
 Muʿāwiyah, governor of al-Shām for ʿUmar and ʿUthmān, rose among its people calling for revenge for ʿUthmān's blood, and the battle of Ṣiffīn followed.[^i4.465] He refused to pledge allegiance to ʿAlī until the killers of ʿUthmān, who he held had been wrongfully killed, were handed over. The affair of Ṣiffīn ended in arbitration.[^b11.147] He held al-Shām independently, added Egypt to it, and took the title of caliph after the two arbitrators.[^i6.120]
 
-The Prophet ﷺ had said from the pulpit of al-Ḥasan, "This son of mine is a master, and perhaps Allāh will make peace through him between two great parties of the Muslims." When al-Ḥasan met Muʿāwiyah with squadrons like mountains, Muʿāwiyah asked [[ʿAmr b. al-ʿĀṣ]] ﵁ who would be left to him for the people's affairs if each side killed the other. He sent ʿAbd al-Raḥmān b. Samurah and ʿAbdullāh b. ʿĀmir, who guaranteed al-Ḥasan all that he asked, and al-Ḥasan made peace.[^bukh2704] Al-Ḥasan resigned the caliphate to him in Rabīʿ al-Awwal of 41 AH.[^b11.148]
+The Prophet ﷺ had said on the pulpit, with al-Ḥasan at his side, "This son of mine is a master, and perhaps Allāh will make peace through him between two great parties of the Muslims." When al-Ḥasan met Muʿāwiyah with squadrons like mountains, Muʿāwiyah asked [[ʿAmr b. al-ʿĀṣ]] ﵁ who would be left to him for the people's affairs if each side killed the other. Muʿāwiyah sent ʿAbd al-Raḥmān b. Samurah and ʿAbdullāh b. ʿĀmir, who guaranteed al-Ḥasan all that he asked, and al-Ḥasan made peace.[^bukh2704] Al-Ḥasan resigned the caliphate to him in Rabīʿ al-Awwal of 41 AH.[^b11.148]
 
 During his rule Marwān, whom he had appointed over al-Ḥijāz, called for the pledge to be given to Muʿāwiyah's son Yazīd after him.[^bukh4827] When Muʿāwiyah himself called for it, [[al-Ḥusayn b. ʿAlī]] ﵁, Ibn al-Zubayr and [[ʿAbd al-Raḥmān b. Abī Bakr]] ﵁ objected.[^i4.276]
 
@@ -125,19 +129,19 @@ During his rule Marwān, whom he had appointed over al-Ḥijāz, called for the 
 
 He died in [[Damascus]] in Rajab of 60 AH.[^b11.458][^i6.122] He is said to have had a distortion of the face (*laqwah*), and to have died the same day.[^b11.456] He asked to be shrouded in a garment that the Messenger of Allāh ﷺ had given him, and that what he had of the Prophet's ﷺ hair and nail parings be placed in his mouth, nose, eyes and ears.[^b11.458] He is said to have been buried in the government house, al-Khaḍrāʾ, or in the cemetery of al-Bāb al-Ṣaghīr, the latter being the view of the majority.[^b11.459]
 
-He had two sons, ʿAbd al-Raḥmān, from whom he took his kunyah, and ʿAbdullāh, by Fākhitah bint Qaraẓah. He later married her sister Kanūd, who was with him at the conquest of Cyprus, and also Nāʾilah bint ʿUmārah al-Kalbiyyah.[^b11.462] His best-known son, Yazīd, was born to Maysūn bint Baḥdal. His daughter Ramlah married ʿAmr b. ʿUthmān,[^b11.463] and his daughter Hind married ʿAbdullāh b. ʿĀmir.[^b11.464]
+By Fākhitah bint Qaraẓah he had two sons, ʿAbd al-Raḥmān, from whom he took his kunyah, and ʿAbdullāh. He later married her sister Kanūd, who was with him at the conquest of Cyprus, and also Nāʾilah bint ʿUmārah al-Kalbiyyah.[^b11.462] Among the best known of his children is Yazīd, born to Maysūn bint Baḥdal. His daughter Ramlah married ʿAmr b. ʿUthmān,[^b11.463] and his daughter Hind married ʿAbdullāh b. ʿĀmir.[^b11.464]
 
 ## Disputed points
 
 **The trimming of the hair.** A report from Muʿāwiyah places it at [[al-Marwah]], and Ibn Ḥajar concludes that it was therefore during an ʿumrah, since in the Farewell Ḥajj the Prophet ﷺ shaved his head at Minā.[^i6.120] Another report from Muʿāwiyah places it in the first ten days of Dhū al-Ḥijjah, after the Prophet ﷺ had circled the Kaʿbah and gone between [[al-Ṣafā]] and al-Marwah; the people used to reject this from him.[^s8.457]
 
-**The killing of ʿAmmār.** When the ḥadīth that [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ would be killed by the transgressing party was cited before him,[^b10.533] Muʿāwiyah said, "Did we kill him? Those who brought him killed him." Ibn Kathīr considers this interpretation far-fetched.[^b10.537]
+**The killing of ʿAmmār.** When ʿAbdullāh b. ʿAmr cited the ḥadīth that the transgressing party would kill [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, Muʿāwiyah said, "Did we kill him? Those who brought him killed him." Ibn Kathīr considers this interpretation far-fetched.[^b10.537]
 
 **Length of his caliphate.** ʿAbd al-Malik b. Marwān and [[Ibn Isḥāq]] gave him twenty years as caliph. Ibn Ḥajar considers this loose: counted from al-Ḥasan's handing over, it was a little under nineteen years, and it did not reach twenty even if counted from the killing of ʿAlī.[^i6.121]
 
 **Date and age at death.** The day is given as the middle of Rajab, or when eight nights of it remained, or after four had passed, or at its start.[^b11.458] His age is given as seventy-eight, or as over eighty, which is the better known.[^b11.459] It is also given as between seventy-odd and eighty.[^s11.392]
 
-**The funeral prayer.** Ibn Isḥāq and al-Shāfiʿī said that his son Yazīd led it. Others said that Yazīd was away and that al-Ḍaḥḥāk b. Qays prayed over him in the mosque of Damascus after the noon prayer.[^b11.458]
+**The funeral prayer.** Ibn Isḥāq and al-Shāfiʿī said that his son Yazīd led it. Others said that Yazīd was away and that al-Ḍaḥḥāk b. Qays prayed over him in the mosque of Damascus after the noon prayer.[^b11.458] The majority hold that Yazīd entered Damascus only after his father's death, and led the people in prayer at his grave.[^b11.461]
 
 ## References
 
@@ -177,6 +181,7 @@ He had two sons, ʿAbd al-Raḥmān, from whom he took his kunyah, and ʿAbdull�
 [^i4.465]: *al-Iṣābah*, no. 5704 (4:465).
 [^i5.47]: *al-Iṣābah*, 5:47.
 [^i6.120]: *al-Iṣābah*, no. 8087 (6:120).
+[^i6.120t]: *al-Iṣābah*, 6:120 n. 2 (taḥqīq).
 [^i6.121]: *al-Iṣābah*, no. 8087 (6:121).
 [^i6.122]: *al-Iṣābah*, no. 8087 (6:122).
 [^i8.75]: *al-Iṣābah*, 8:75.
@@ -184,7 +189,6 @@ He had two sons, ʿAbd al-Raḥmān, from whom he took his kunyah, and ʿAbdull�
 [^b9.545]: *al-Bidāyah wa-l-Nihāyah*, 9:545.
 [^b10.43]: *al-Bidāyah wa-l-Nihāyah*, 10:43.
 [^b10.85]: *al-Bidāyah wa-l-Nihāyah*, 10:85.
-[^b10.533]: *al-Bidāyah wa-l-Nihāyah*, 10:533.
 [^b10.537]: *al-Bidāyah wa-l-Nihāyah*, 10:537.
 [^b11.143]: *al-Bidāyah wa-l-Nihāyah*, 11:143.
 [^b11.146]: *al-Bidāyah wa-l-Nihāyah*, 11:146.
@@ -194,6 +198,7 @@ He had two sons, ʿAbd al-Raḥmān, from whom he took his kunyah, and ʿAbdull�
 [^b11.456]: *al-Bidāyah wa-l-Nihāyah*, 11:456.
 [^b11.458]: *al-Bidāyah wa-l-Nihāyah*, 11:458.
 [^b11.459]: *al-Bidāyah wa-l-Nihāyah*, 11:459.
+[^b11.461]: *al-Bidāyah wa-l-Nihāyah*, 11:461.
 [^b11.462]: *al-Bidāyah wa-l-Nihāyah*, 11:462.
 [^b11.463]: *al-Bidāyah wa-l-Nihāyah*, 11:463.
 [^b11.464]: *al-Bidāyah wa-l-Nihāyah*, 11:464.

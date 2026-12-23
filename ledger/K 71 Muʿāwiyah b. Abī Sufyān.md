@@ -43,6 +43,10 @@ Ibn ʿAbbās (as a boy): the Messenger of Allāh ﷺ said, "Go and call Muʿāwi
 > قال ثم قال لي &quot;اذهب فادع لي معاوية&quot; قال فجئت فقلت: هو يأكل. فقال &quot;لا أشبع الله بطنه&quot;
 Then he said to me: "Go and call Muʿāwiyah for me." I came and said: "He is eating." He said: "May Allāh not fill his belly."
 
+### M2604.03 · matn · via
+> كنت ألعب مع الصبيان. فجاء رسول الله صلى الله عليه وآله وسلم فتواريت خلف باب
+Ibn ʿAbbās: I was playing with the boys, and the Messenger of Allāh ﷺ came, so I hid behind a door.
+
 ## Al-Ḥasan's peace
 
 ### K2704.01 · matn · via
@@ -62,8 +66,8 @@ He sent to him two men of Quraysh, of Banū ʿAbd Shams: ʿAbd al-Raḥmān b. S
 (Al-Ḥasan) asked them for nothing but they said, "We guarantee it to you," and he made peace with him.
 
 ### K2704.05 · matn · via
-> إن ابني هذا سيد، ولعل الله أن يصلح به بين فئتين عظيمتين من المسلمين
-(Al-Ḥasan al-Baṣrī, from Abū Bakrah:) the Prophet ﷺ said on the pulpit of al-Ḥasan b. ʿAlī: "This son of mine is a master, and perhaps Allāh will make peace through him between two great parties of the Muslims."
+> رأيت رسول الله صلى الله عليه وآله وسلم على المنبر، والحسن بن علي إلى جنبه، وهو يقبل على الناس مرة وعليه أخرى، ويقول: إن ابني هذا سيد، ولعل الله أن يصلح به بين فئتين عظيمتين من المسلمين
+(Al-Ḥasan al-Baṣrī, from Abū Bakrah:) I saw the Messenger of Allāh ﷺ on the pulpit, with al-Ḥasan b. ʿAlī at his side, turning now to the people and now to him, and saying: "This son of mine is a master, and perhaps Allāh will make peace through him between two great parties of the Muslims."
 
 ## The sea expedition
 
