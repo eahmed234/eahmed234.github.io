@@ -1,6 +1,6 @@
 ---
 title: Tajdīd al-Kaʿbah
-arabic: بنيان قريش الكعبة ووضع الحجر الأسود
+arabic: بنيان قريش الكعبة
 aliases:
   - Reconstruction of the Kaaba
   - Setting of the Black Stone
@@ -11,108 +11,91 @@ tags:
   - kaabah
   - pre_prophethood
   - unverified
-date_hijri: "Disputed: five years before the mission (Ibn Isḥāq, judged more well-known) or fifteen (Mujāhid, Ibn ʿAbd al-Barr, Mūsā b. ʿUqbah); the Prophet ﷺ variously reported as 35 or younger"
-location: "The Sacred Sanctuary, [[Makkah al-Mukarramah]]"
-key_figure: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ (al-Amīn)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 169–173)"
+date_hijri: "Before the mission: five years (Ibn Isḥāq, the better-known view) or fifteen (Mujāhid, Mūsā b. ʿUqbah and others)"
+location: "[[Makkah al-Mukarramah]]"
+key_figure: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+outcome: "Quraysh rebuilt the Kaʿbah; the Prophet ﷺ set the Black Stone in its place"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 169–174)"
 ---
 
-# Tajdīd al-Kaʿbah (بنيان قريش الكعبة ووضع الحجر الأسود)
-*Quraysh Rebuild the Kaʿbah — the Waist-Cloth, the Foundation of Ibrāhīm ﵊, and the Verdict of al-Amīn*
+# Tajdīd al-Kaʿbah (بنيان قريش الكعبة)
+*Quraysh's rebuilding of the Kaʿbah and the setting of the Black Stone*
 
-## 1. Why They Rebuilt It
-Al-Ṣāliḥī gives three causes: a woman burning incense before the Kaʿbah let a spark catch its
-covering, which burned; floodwater had already entered and cracked its walls; and thieves had stolen
-its ornaments, including golden gazelle figures, from a well inside the structure — a freedman named
-Duwayk, found in possession of the loot, had his hand cut off for it, though Quraysh believed the
-actual thieves had planted it on him (*Subul al-Hudā*, 2:169).
+Before the [[Mabʿath al-Nabī|mission]], [[Quraysh]] of [[Makkah al-Mukarramah|Makkah]] pulled down the Kaʿbah, which fire and flood had damaged, and built it anew.[^s2.169][^s2.170] [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ carried stones with them.[^bukh1582][^s2.170] When the clans came to the point of fighting over who should raise the Black Stone to its place, they accepted him as judge, and he set it there with his own hand.[^s2.171]
 
-Quraysh resolved to strengthen the building and raise its door so that only those they chose could
-enter. A shipwreck at Jeddah, belonging to a Byzantine trader, provided timber and a builder,
-**Baqūm**, whom **al-Walīd b. al-Mughīrah** and others brought to Makkah for the work
-(*Subul al-Hudā*, 2:169).
+## Causes
 
-## 2. Only Lawful Wealth
-Before building began, a man of standing — some attribute this instead to al-Walīd b. al-Mughīrah —
-picked up a stone from the Kaʿbah and found it leapt back from his hand of its own accord. He declared:
+The Kaʿbah had been weakened by fire: a woman was perfuming it with incense when a spark from her censer caught its coverings, and they burned. A flood then entered it and cracked its walls.[^s2.169] Some men had also stolen its ornaments and two golden gazelles (or, it is also said, a single gazelle set with pearls and gems), which had been kept in a well inside it. The goods were found with Duwayk, a *mawlā* of Banū Mulayḥ b. ʿAmr of [[Banū Khuzāʿah|Khuzāʿah]], and Quraysh cut off his hand, though they assert that the thieves had placed them with him.[^s2.169]
 
-> «يَا مَعْشَرَ قُرَيْشٍ، لَا تُدْخِلُوا فِي بُنْيَانِهَا مِنْ كَسْبِكُمْ إِلَّا طَيِّبًا، لَا يَدْخُلُ فِيهَا مَهْرُ بَغِيٍّ وَلَا بَيْعُ رِبًا وَلَا مَظْلِمَةُ أَحَدٍ مِنَ النَّاسِ»
-> *"O Quraysh, let nothing enter this building from your earnings save what is pure — let no
-> prostitute's wage enter it, nor the proceeds of usury, nor any man's stolen due."*
-> (*Subul al-Hudā*, 2:170)
+## Timber, carpenter and serpent
 
-## 3. Division of the Work Among the Clans
-Quraysh divided the structure among themselves: the side of the door to **Banū ʿAbd Manāf and
-Zuhrah**; between the Black Corner and the Yemeni Corner to **Banū Makhzūm** and allied clans; the rear
-to **Banū Jumaḥ and Banū Sahm**; and the side of **al-Ḥijr** to **Banū ʿAbd al-Dār**, **Banū Asad**,
-and **Banū ʿAdiyy** (*Subul al-Hudā*, 2:170).
+Quraysh wished to strengthen the building and to raise its door, so that only those they chose could enter. The sea had cast up at Juddah a ship belonging to a merchant of al-Rūm named Bāqūm, who was a builder, and the ship broke up. Al-Walīd b. al-Mughīrah went out with some men of Quraysh, bought its timber for the roof, and spoke with Bāqūm, who came back with them.[^s2.169] In another account the ship belonged to Caesar, who had sent it with Bāqūm carrying marble, wood and iron for a church in [[Abyssinia|al-Ḥabashah]] that the Persians had burned, and Allāh sent a wind that wrecked it off Juddah.[^s2.169u] There was also a Coptic carpenter in Makkah, so part of what the repair needed was already to hand.[^s2.169i]
 
-## 4. Carrying Stones — and a Sign of Preserved Modesty
-The Prophet ﷺ carried stones alongside them. **Jābir b. ʿAbdullāh** ﵁ narrates, in *al-Bukhārī* and
-*Muslim*, that he carried stones together with **[[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]]** ﵁, who
-told him: *"put your waist-wrap on your shoulder, to shield you from the stones."* He did so — **and
-this was before he was sent as a prophet** — and at once his eyes turned up to the sky and he cried,
-*"my waist-cloth!"* and refastened it around himself. One narration adds that **he fell unconscious**,
-and — al-Ṣāliḥī notes — **he was never again seen unclothed after that day**
-(*Subul al-Hudā*, 2:170).
+A great serpent used to come out of the well into which offerings to the Kaʿbah were thrown and sun itself on the wall. Anyone who came near found it rearing, rustling and opening its mouth, and people dreaded it.[^s2.169] According to one report, it had settled in the well after a thief in the days of Jurhum was trapped there by a cave-in, and it stayed five hundred years.[^s2.169r] One day, as it lay on the wall, Allāh sent a bird that carried it off. Quraysh took this as a hope that Allāh was pleased with their intention: they had a skilled workman and timber, and were now rid of the serpent.[^s2.169]
 
-## 5. The Foundation of Ibrāhīm ﵊, and the Ancient Inscriptions
-Digging down to the foundation Ibrāhīm ﵊ had laid, they reached great green stones locked together
-like camels' humps. When a workman drove his pickaxe between two of them to pry one loose, **all of
-Makkah shook**, and a flash of light shot out from beneath the stone, nearly blinding him — they left
-that foundation undisturbed (*Subul al-Hudā*, 2:171).
+## Lawful wealth and the shares of the clans
 
-In the Corner they found an inscription in Syriac, which a Jewish man read for them: *"I am Allāh,
-possessor of Bakkah — I created it the day I created the heavens and the earth, and formed the sun and
-the moon, and surrounded it with seven upright angels; its two mountains will not depart; blessing is
-granted its people in water and milk."* At the Maqām they found another: *"Makkah is Allāh's sanctuary
-— it is approached from three roads; none may make it lawful [to violate] who is not of its people."*
-And a third: *"whoever sows good reaps in gladness; whoever sows evil reaps in regret — do you commit
-evil deeds and expect good reward? No — just as grapes are not picked from thorns"*
-(*Subul al-Hudā*, 2:171).
+When they had resolved to build, Abū Wahb b. ʿAmr b. ʿĀʾidh, of [[Banū Makhzūm]], stood up; [[Ibn Isḥāq]] and [[Ibn Hishām]] differ over the line above ʿĀʾidh. He was a man of standing and the maternal uncle of the Prophet's ﷺ father.[^s2.169] He took up a stone of the Kaʿbah, and it leapt from his hand back to its place. He then told Quraysh to put into the building only what was good of their earnings: no hire of a prostitute, no proceeds of usury and nothing wrongfully taken from anyone. Some ascribe these words to al-Walīd b. al-Mughīrah.[^s2.170]
 
-## 6. The Dispute Over the Black Stone
-When the building reached the place of the Corner, each clan wished to be the one to set the Black
-Stone in place, and the dispute grew to the brink of war — **Banū ʿAbd al-Dār** and **Banū ʿAdiyy b.
-Kaʿb** brought out a bowl filled with blood and pledged themselves upon it (*Subul al-Hudā*, 2:171).
+Quraysh then divided the work. The side of the door went to Banū ʿAbd Manāf and [[Banū Zuhrah|Zuhrah]]; the wall between the Black Corner and the Yamanī Corner to Makhzūm and the clans of Quraysh who joined them; the back to [[Banū Jumaḥ]] and [[Banū Sahm]]; and the side of the Ḥijr, which is al-Ḥaṭīm, to [[Banū ʿAbd al-Dār]], [[Banū Asad]] and [[Banū ʿAdī]].[^s2.170]
 
-**Iblīs** is reported to have nearly reignited the conflict even after its resolution: when a man of
-Najd offered to hand the Prophet ﷺ a stone to help set the Corner, al-ʿAbbās ﵁ stopped him from
-receiving it; the Najdī — said to have been Iblīs himself — grew furious, mocking Quraysh for placing
-"the youngest of them in years and the least in wealth" above themselves, and swore he would scatter
-them into factions. The people were briefly stirred before settling again
-(*Subul al-Hudā*, 2:172).
+## Carrying the stones
 
-## 7. The Verdict of al-Amīn
-Quraysh agreed to let the next man to enter through the gate of Banū Shaybah arbitrate between them.
-**Hubayrah b. Abī Wahb al-Makhzūmī** commemorated the resolution in verse:
+The Prophet ﷺ and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ went to carry stones, and al-ʿAbbās told him to put his waist-wrap on his neck.[^bukh1582] It would shield him from the stones, and he did so; this was before he was sent as a prophet.[^s2.170] He fell to the ground, his eyes raised to the sky, then said, "Show me my waist-wrap," and fastened it on himself.[^bukh1582] In another version he fell unconscious, and he was not seen unclothed afterwards.[^s2.170]
 
-> «فَلَمَّا رَأَيْنَا الْأَمْرَ قَدْ جَدَّ جِدُّهُ … وَلَمْ يَبْقَ شَيْءٌ غَيْرَ سَلِّ الْمُهَنَّدِ
-> رَضِينَا وَقُلْنَا الْعَدْلُ أَوَّلُ طَالِعٍ … يَجِيءُ مِنَ الْبَطْحَاءِ عَنْ غَيْرِ مَوْعِدِ
-> فَلَمْ يَفْجَأْنَا إِلَّا الْأَمِينُ مُحَمَّدٌ … فَقُلْنَا رَضِينَا بِالْأَمِينِ مُحَمَّدِ»
-> *"When we saw the matter had grown grave, and nothing remained but to draw the sword, we relented and
-> said: let justice be the first to appear, coming from the valley unannounced. And none surprised us
-> but al-Amīn Muḥammad — so we said: we are content with al-Amīn Muḥammad."*
-> (*Subul al-Hudā*, 2:172)
+In another report, the Prophet ﷺ was carrying stones from Ajyād in a striped wrap (*namirah*) too small for him. When he tried to put it on his shoulder his private parts showed, and a call came: "Muḥammad, cover your private parts!" He was not seen unclothed after that.[^s2.170t]
 
-The Prophet ﷺ had them each take hold of a corner of his own cloak, upon which the Stone rested; when
-raised together to its place, he set it into the wall with his own hands.
+## The demolition and the old foundation
 
-## 8. When Exactly?
-The book records real disagreement even on his age at the time. **Ibn Isḥāq** holds the rebuilding was
-**five years** before the mission — which Ibn Ḥajar judges the more well-known position. **Mujāhid**,
-via ʿAbd al-Razzāq, and **Mūsā b. ʿUqbah** both place it **fifteen years** before. On his age, one
-report gives **thirty-five**; al-Azraqī records a view that he was still a **boy** at the time. Ibn
-Ḥajar suggests reconciling the two by supposing the fire came well before the rebuilding itself began
-(*Subul al-Hudā*, 2:172–173).
+Before this work the Kaʿbah had been built of stones laid one on another without clay, low enough for a young she-goat to leap into.[^s2.170t] The people were afraid to pull it down, and al-Walīd b. al-Mughīrah offered to begin.[^s2.170i] He took a pickaxe and stood upon the building, saying, "O Allāh, it has not been frightened" (meaning the Kaʿbah), "O Allāh, we want nothing but good."[^s2.170][^s2.174] He pulled down part of it from the side of the two corners. The people waited through the night, resolving to restore it if he were struck and to continue if nothing befell him. In the morning al-Walīd returned to the work, and the people joined him.[^s2.170]
 
-## 9. Related Figures & Events
-- **Antecedent Event**: Marriage to [[Khadījah bint Khuwaylid]] — see **[[Riḥlat al-Shām al-Thāniyah]]**
-- **Subsequent Event**: [[Mabʿath al-Nabī]] (commencement of revelation)
+The demolition reached the foundation of Ibrāhīm ﵊, green stones like camels' humps, fitted fast into one another. When a man put his crowbar between two of them and one moved, the whole of Makkah shook, and a flash from beneath nearly took away his sight. They left that foundation as it was.[^s2.171]
 
-## 10. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 169 (causes of the rebuilding).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 170 (pure funding; division of labour; the waist-cloth).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 171 (the foundation of Ibrāhīm ﵊; the inscriptions).
-4. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 172 (Iblīs's incitement; Hubayrah's verse).
-5. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 172–173 (the disputed dating).
+## Writings found
+
+In the corner Quraysh found a writing in Syriac, which they could not understand until a Jewish man read it to them: "I am Allāh, Lord of Bakkah. I created it the day I created the heavens and the earth and formed the sun and the moon, and I surrounded it with seven upright angels. Its two mountains shall not pass away; its people are blessed in water and milk." A writing in the Maqām spoke of Makkah as Allāh's sacred city, reached by three ways, whose people were not to be the first to violate it. Another read: "Whoever sows good reaps gladness, and whoever sows evil reaps regret," and asked whether people could do evil and be repaid with good, as though grapes were picked from thorns.[^s2.171]
+
+## The quarrel over the Black Stone
+
+When the walls reached the place of the Black Stone, each clan wanted to raise it to its place to the exclusion of the others. They split into sides, made alliances and made ready to fight. Banū ʿAbd al-Dār brought a bowl full of blood; they and Banū ʿAdī pledged themselves to death and dipped their hands in it, and so were called the Blood-Lickers (*laʿaqat al-dam*). After four or five nights Quraysh met in the mosque and consulted.[^s2.171] According to one account, Abū Umayyah b. al-Mughīrah, then the oldest man of Quraysh, proposed that the first to enter by the door of the mosque should judge between them.[^s2.171a]
+
+The first to enter was the Messenger of Allāh ﷺ. "This is al-Amīn," they said, "we are content; this is Muḥammad." Quraysh used to call him al-Amīn, the trustworthy, before revelation came to him. Told of the matter, he asked for a cloth and placed the Stone in it with his hand. He had each clan take hold of a side and raise it together, and when they had brought it to its place he set it there himself.[^s2.171] This is said to have been on a Monday.[^s2.171z] In another report, he had the chief of each clan take a side of the cloth, then climbed up and received the Stone from them.[^s2.171s]
+
+As he set the Stone, a man from Najd went to hand him another stone to make it firm. Al-ʿAbbās refused him and handed the Prophet ﷺ a stone himself. The Najdī was angered that people of nobility and wealth had set over themselves the youngest of them and the least in wealth, and swore that he would split them into parties.[^s2.172] It is said that he was [[Iblīs]], and that he almost stirred up evil among them before they grew calm.[^s2.172]
+
+Hubayrah b. Abī Wahb al-Makhzūmī recorded the judgement in verse, including these lines:[^s2.172]
+
+> When we saw that the matter had grown grave in earnest, and nothing remained but to draw the Indian sword,
+> we agreed and said: the just one is the first to appear, coming from al-Baṭḥāʾ without appointment;
+> and none came suddenly upon us but al-Amīn Muḥammad, so we said: we are content with al-Amīn Muḥammad.
+
+## The finished building
+
+The new Kaʿbah stood eighteen cubits high on the outside, nine more than as Ibrāhīm ﵊ had built it.[^s2.172] Another report gives its height as twenty cubits, built with the stones of the valley.[^s2.170t] The lawful funds did not suffice for its full breadth, so some cubits were left out of it and put in the Ḥijr. Quraysh raised the door so as to admit and keep out whom they wished. Inside they set six pillars in two rows of three, and in the Shāmī corner a stair to the roof, which was flat and had a spout emptying into the Ḥijr.[^s2.172]
+
+## Disputes over the date and the Prophet's age
+
+Ibn Isḥāq states that Quraysh rebuilt the Kaʿbah five years before the mission, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers this the better-known view. Mujāhid and Muḥammad b. Jubayr are reported as placing it fifteen years before, which [[Mūsā b. ʿUqbah]] states decisively.[^s2.173]
+
+The Prophet's ﷺ age at the time is also disputed. It is said that he was thirty-five. Al-Azraqī relates a view that he was still a youth,[^s2.173] and a report from Ibn Shihāb al-Zuhrī likewise calls him a youth when he judged over the Stone.[^s2.171s] Ibn Ḥajar suggests that al-Azraqī's view may rest on another report from al-Zuhrī, which puts the fire at the time the Prophet ﷺ reached puberty, and that the two datings can be reconciled if the fire took place well before the building was begun. A further view that he was twenty-five has been judged mistaken.[^s2.173]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+
+[^bukh1582]: *Ṣaḥīḥ al-Bukhārī*, no. 1582.
+[^s2.169]: *Subul al-Hudā*, 2:169.
+[^s2.169u]: *Subul al-Hudā*, 2:169, from al-Umawī.
+[^s2.169i]: *Subul al-Hudā*, 2:169, from Ibn Isḥāq.
+[^s2.169r]: *Subul al-Hudā*, 2:169, from al-Suhaylī, from Razīn.
+[^s2.170]: *Subul al-Hudā*, 2:170.
+[^s2.170i]: *Subul al-Hudā*, 2:170, from Ibn Isḥāq.
+[^s2.170t]: *Subul al-Hudā*, 2:170, from ʿAbd al-Razzāq, al-Ṭabarānī and al-Ḥākim, from Abū al-Ṭufayl.
+[^s2.171]: *Subul al-Hudā*, 2:171.
+[^s2.171a]: *Subul al-Hudā*, 2:171, from "some transmitters".
+[^s2.171z]: *Subul al-Hudā*, 2:171, from Mughulṭāy's *al-Zahr* and *al-Ishārah*.
+[^s2.171s]: *Subul al-Hudā*, 2:171, from Yaʿqūb b. Sufyān, from Ibn Shihāb.
+[^s2.172]: *Subul al-Hudā*, 2:172; the report of the man from Najd is from Ibn Saʿd and Abū Nuʿaym, from Ibn ʿAbbās.
+[^s2.173]: *Subul al-Hudā*, 2:173.
+[^s2.174]: *Subul al-Hudā*, 2:174.
