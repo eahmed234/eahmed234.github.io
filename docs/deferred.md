@@ -948,3 +948,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S6.99.14 — who killed Qirfah; reading taken: the note says he was killed and names no killer
 - 2026-12-22 · verify · I4.197.02 — whether the account of the two camels is still al-Ṭabarī from Ibn Isḥāq or Ibn Ḥajar's own; reading taken: stated with no speaker named
 - 2026-12-22 · verify · I8.186.01 — Salmā bint Mālik b. Ḥudhayfah (captured, freed by ʿĀʾishah) beside the captured daughter of Mālik b. Ḥudhayfah given to Ḥazn (S6.99.12, S6.100.04); reading taken: the note does not identify the two; it reports the doubt over the swords and that Salmā was captured and freed by ʿĀʾishah
+
+## Sariyyat al-Mayfaʿah
+- 2026-12-22 · verify · S6.193.01 — print «قال: ثبت أن أسامة كان أمير الجيش», apparently «فإن ثبت»; reading taken: a conditional verdict
+- 2026-12-22 · verify · S6.193.02 — «غالب بن عبيد الله» against «عبد الله» at 6:133, and «مرداس بن نهيك» against «نهيك بن مرداس»; reading taken: both names as printed in that report
