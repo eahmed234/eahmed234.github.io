@@ -67,7 +67,7 @@ The Prophet ﷺ drew him near for his knowledge and courage.[^i4.539] ʿAmr said
 ### Dhāt al-Salāsil
 The Prophet ﷺ sent him in command of the army of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] in 8 AH, against a gathering of Quḍāʿah.[^bukh4358][^s6.167] ʿAmr asked for reinforcement, and the Prophet ﷺ sent [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and ʿUmar ﵃.[^i4.539][^s6.167] When ʿAmr insisted that he commanded them all, Abū ʿUbaydah obeyed him, and ʿAmr led the prayer.[^s6.167] He forbade the men to light fires despite the cold, and to pursue the enemy. He overran the enemy's country, and a gathering that he met at its farthest end was routed. On their return he explained that he had feared the enemy would see how few his men were, or turn on the pursuers with reinforcements, and the Prophet ﷺ commended what he had done.[^s6.168][^s6.171]
 
-One cold night he was in a state of major impurity and feared that bathing would kill him; he made *wuḍūʾ*, washed his private parts, performed *tayammum* and led the prayer. When asked about it, he cited the verse «ولا تقتلوا أنفسكم إن الله كان بكم رحيما» ("Do not kill yourselves; Allāh has been merciful to you", [[Sūrat al-Nisāʾ|al-Nisāʾ]] 29). The Prophet ﷺ laughed and did not reproach him, and is not reported to have said anything to him.[^s6.170][^bukh344]
+One cold night he was in a state of major impurity and feared that bathing would kill him; he made *wuḍūʾ*, washed his private parts, performed *tayammum* and led the prayer. When asked about it, he cited the verse «ولا تقتلوا أنفسكم إن الله كان بكم رحيما» ("Do not kill yourselves; Allāh has been merciful to you", [[Sūrat al-Nisāʾ|al-Nisāʾ]] 29). In one report the Prophet ﷺ laughed and is not reported to have said anything to him; in another he asked, "ʿAmr, did you lead your companions in prayer while in a state of major impurity?"[^s6.170] He did not reproach him.[^bukh344]
 
 Having been placed over such men, ʿAmr thought that he must hold a special standing, and asked the Prophet ﷺ who was the most beloved of people to him. He answered [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; of men, her father; and then ʿUmar ﵄. He went on to name other men, and ʿAmr fell silent, for fear of being placed last.[^bukh4358][^musl2384][^s6.171]
 
@@ -93,10 +93,10 @@ When [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ gathered commanders for al-Shām, 
 ## Death
 As he lay dying he wept long and turned his face to the wall, while his son ʿAbdullāh reminded him of the good tidings the Prophet ﷺ had given him. ʿAmr described the three states he had been in: his enmity, his love of the Prophet ﷺ after Islam, and then the matters he had since been put in charge of, in which he did not know how he stood. He asked that no wailing woman and no fire accompany his body, that the earth be poured over him gently, and that those present stay by his grave for as long as it takes to slaughter a camel and share out its meat, so that he might have their company while he saw what he would answer the messengers of his Lord.[^musl121][^i4.541] In another report he asked for Allāh's pardon, saying that he had been commanded and had disobeyed, and in another he kept repeating, until he died, that he sought forgiveness and that there is no god but Him.[^b11.161]
 
-He died in Egypt; the sound view is that this was in 43 AH.[^i4.540]
+He died in Egypt,[^s11.365] and the sound view is that this was in 43 AH.[^i4.540]
 
 ## Disputed points
-**The date of his Islam.** Besides Ṣafar of 8 AH, it is said that he accepted Islam between [[al-Ḥudaybiyah]] and [[Khaybar]].[^i4.538] It is also said to have been in the sixth year,[^s12.67] and al-Samhūdī places it in the fifth.[^s3.344]
+**The date of his Islam.** Besides Ṣafar of 8 AH, it is said that he accepted Islam between [[al-Ḥudaybiyah]] and [[Khaybar]].[^i4.538] It is also said to have been in the third year,[^s12.67] or in the fifth,[^s12.63][^s12.67] where al-Samhūdī also places it.[^s3.344]
 
 **His companion on the mission to al-Ḥabashah.** One account of the emigration pairs him with ʿUmārah b. al-Walīd.[^s2.389] Another pairs him with ʿAbdullāh b. Abī Rabīʿah and dates the mission after Badr.[^s4.73]
 
@@ -124,7 +124,7 @@ He died in Egypt; the sound view is that this was in 43 AH.[^i4.540]
 [^s4.389]: *Subul al-Hudā*, 4:389, from Ibn Saʿd.
 [^s6.167]: *Subul al-Hudā*, 6:167, from Ibn ʿUqbah, Ibn Isḥāq, Ibn Saʿd and al-Wāqidī.
 [^s6.168]: *Subul al-Hudā*, 6:168.
-[^s6.170]: *Subul al-Hudā*, 6:170, from al-Wāqidī.
+[^s6.170]: *Subul al-Hudā*, 6:170, from al-Wāqidī and Abū Dāwūd.
 [^s6.171]: *Subul al-Hudā*, 6:171, from Ibn Ḥibbān, al-Ṭabarānī and the two *Ṣaḥīḥ*s.
 [^s6.198]: *Subul al-Hudā*, 6:198, from al-Wāqidī and Ibn Saʿd.
 [^s11.241]: *Subul al-Hudā*, 11:241, from Ibn ʿAsākir.
@@ -132,6 +132,7 @@ He died in Egypt; the sound view is that this was in 43 AH.[^i4.540]
 [^s11.365]: *Subul al-Hudā*, 11:365.
 [^s11.375]: *Subul al-Hudā*, 11:375.
 [^s11.401]: *Subul al-Hudā*, 11:401, from Aḥmad and Aḥmad b. Manīʿ with narrators of the *Ṣaḥīḥ*.
+[^s12.63]: *Subul al-Hudā*, 12:63, the heading of the fifth year.
 [^s12.67]: *Subul al-Hudā*, 12:67.
 [^i2.215]: *al-Iṣābah*, 2:215, from Ibn Isḥāq.
 [^i4.537]: *al-Iṣābah*, no. 5897 (4:537).

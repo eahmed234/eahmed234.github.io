@@ -1175,3 +1175,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.539.10 — «فمات وهو أميرها» does not name who died; reading taken: the Prophet ﷺ died while ʿAmr was governor of ʿUmān
 - 2026-12-23 · ledger · I4.540.03 — «أبي مليكة» in the grading, against «ابن أبي مليكة» in the next report; reading taken: as printed
 - 2026-12-23 · verify · S6.198.05 — «وأمرت أصحابه فهدموا بيت خزانته»: "his companions" may be a slip for "my companions"; reading taken: ʿAmr had the treasury house pulled down, without saying whose men did it
+- 2026-12-23 · fix · S 12:67 — ledger has no entry for «وقيل: في الثالثة» (the other view on the year of ʿAmr's and Khālid's Islam), which follows S12.067.01; reading taken: the note gives "or in the third", as printed
