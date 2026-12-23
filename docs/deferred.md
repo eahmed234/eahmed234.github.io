@@ -856,3 +856,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Wafd Tujīb
 - 2026-12-22 · ledger · S6.285.19 — the print has «ما أعلمني من بلادي»; the gharīb (6:286) keeps the spelling but explains it from «إعمال المطي»; reading taken: "nothing drove me from my land"
 - 2026-12-22 · ledger · S6.286.05 — the gharīb glosses «مذحج» and «موسم الحاج», which are not in the chapter's narrative as printed; reading taken: nothing added to the narrative from them
+
+## Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās
+- 2026-12-22 · ledger · S6.206.19 — «ولم أر له إسلاما» after Ibn Isḥāq's naming of Salamah could be his or al-Ṣāliḥī's; reading taken: no speaker named
+- 2026-12-22 · ledger · S6.207.14 — the print has «نخلية» among the places Hawāzin went (probably Nakhlah); reading taken: kept as printed
+- 2026-12-22 · ledger · S6.208.03 — «فكأن النبي … يسميه» is probably a misprint for «فكان»; reading taken: "the Prophet ﷺ would call him"
+- 2026-12-22 · ledger · S6.208.06 — «ابنا الحارث بن جشم» against «من بني جشم» at 6:206; reading taken: each as printed on its page, a note follows 6:206
