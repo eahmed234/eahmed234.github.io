@@ -1638,3 +1638,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I7.362.04 — the old note buried him in al-Baqīʿ; the pages say only that he was carried to al-Madīnah; reading taken: burial place left out
 - 2026-12-23 · rewrite · I7.358.03 — who asked «ما تحب؟», the Prophet ﷺ or al-ʿAlāʾ, is not clear; reading taken: no one named
 - 2026-12-23 · verify · I7.357.06 — «والحديث المذكور من علامات النبوة» follows the report of advice but its reason is Abū Hurayrah's memory; reading taken: said of the spreading of the cloak
+- 2026-12-23 · fix · I 7:358 — al-Tirmidhī's «أنت كنت ألزمنا» is printed «عن عمر», while the like sentence below it is Ibn ʿUmar's; «عمر» may be a slip for «ابن عمر»; reading taken: only al-Baghawī's report from Ibn ʿUmar (I7.358.07), nothing attributed to ʿUmar
+- 2026-12-23 · fix · I 7:351 — ledger has no entry for Ibn Ḥajar's remark that the forty-four views are swollen by combining names («وجه تكثره … ولكن لا يوجد جميع ذلك منقولا»); reading taken: the note says so, citing 7:351
