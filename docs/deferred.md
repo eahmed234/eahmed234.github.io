@@ -852,3 +852,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥilf al-Fuḍūl
 - 2026-12-22 · rewrite · S2.155.02 — the print does not show whether «وزعم بعض أهل السير …» is still al-Bayhaqī's; reading taken: "some writers of sīrah claimed", attributed to neither him nor the author
 - 2026-12-22 · rewrite · S2.155.05 — al-Zubayr gives two names, al-Faḍl b. Sharāʿah and b. Quḍāʿah, without saying which of the three they replace, and is not further identified; reading taken: the two names given as his, no identification
+
+## Wafd Tujīb
+- 2026-12-22 · ledger · S6.285.19 — the print has «ما أعلمني من بلادي»; the gharīb (6:286) keeps the spelling but explains it from «إعمال المطي»; reading taken: "nothing drove me from my land"
+- 2026-12-22 · ledger · S6.286.05 — the gharīb glosses «مذحج» and «موسم الحاج», which are not in the chapter's narrative as printed; reading taken: nothing added to the narrative from them
