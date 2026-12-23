@@ -21,7 +21,7 @@ mother: Ṣafiyyah bint Ḥazn al-Hilāliyyah
 spouse:
   - "[[Hind bint ʿUtbah]]"
 children:
-  - "[[Umm Ḥabībah]] (Ramlah)"
+  - "[[Umm Ḥabībah]]"
   - "[[Muʿāwiyah b. Abī Sufyān]]"
   - "[[Yazīd b. Abī Sufyān]]"
   - ʿAmr
@@ -70,13 +70,13 @@ After Badr, Abū Sufyān forbade himself oil and vowed that no water would touch
 
 ### Uḥud and after
 
-Men of Quraysh bereaved at Badr asked Abū Sufyān and the others who had trade in the caravan to help with its wealth in war on the Prophet ﷺ, and he said he was the first to agree. With their great men gone, he became chief among them, stirred up opposition to the Messenger of Allāh ﷺ and gathered nearly three thousand men of Quraysh, their allies and the Aḥābīsh.[^s4.182]
+Men of Quraysh bereaved at Badr asked Abū Sufyān and the others who had trade in the caravan to help with its wealth in war on the Prophet ﷺ, and he said he was the first to agree; it is also said that it was Abū Sufyān who went to them. With their great men gone, he became chief among them, stirred up opposition to the Messenger of Allāh ﷺ and gathered nearly three thousand men of Quraysh, their allies and the Aḥābīsh.[^s4.182]
 
 At Uḥud he looked down and asked whether Muḥammad ﷺ was among the people, and then asked for Ibn Abī Quḥāfah and Ibn al-Khaṭṭāb. When he concluded that they had been killed, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ could not restrain himself and said: "You lie, enemy of Allāh!" Abū Sufyān cried, "Be exalted, Hubal!", and the Prophet ﷺ told the Muslims to answer, "Allāh is more exalted and more majestic." To "We have al-ʿUzzā and you have no ʿUzzā" they answered, "Allāh is our protector and you have no protector." He declared that this was a day for the day of Badr, that war goes by turns, and that they would find mutilation, which he had not ordered but which did not displease him.[^bukh4043] On leaving he called out an appointment to fight at Badr al-Ṣafrāʾ at the head of the year.[^s4.337]
 
 He and those with him resolved to turn back and wipe out what remained of the Muslims. At [[al-Rawḥāʾ]] [[Maʿbad b. Abī Maʿbad al-Khuzāʿī|Maʿbad]] told him that Muḥammad ﷺ had come out in pursuit with a host such as he had never seen. This, with the words of [[Ṣafwān b. Umayyah]], turned Abū Sufyān back in haste. He sent a message by riders of ʿAbd al-Qays that he was resolved to march against the Muslims; when it reached the Prophet ﷺ at [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], he said: "Allāh is sufficient for us, and excellent is the Disposer of affairs."[^s4.311]
 
-When Quraysh gathered to see the captive Zayd put to death after [[Sariyyat al-Rajīʿ|al-Rajīʿ]], Abū Sufyān asked him whether he would wish Muḥammad ﷺ to be in his place. Zayd answered that he would not wish even a thorn to hurt him while he himself sat among his family. Abū Sufyān said that he had not seen anyone love another as the companions of Muḥammad loved Muḥammad.[^s6.42]
+When a group of Quraysh gathered to see the captive Zayd b. al-Dathinnah put to death after [[Sariyyat al-Rajīʿ|al-Rajīʿ]], Abū Sufyān asked him whether he would wish Muḥammad ﷺ to be in his place to be beheaded while he himself was among his family. Zayd answered that he would not wish even a thorn to hurt Muḥammad ﷺ where he was while he himself sat among his family. Abū Sufyān said that he had not seen anyone love another as the companions of Muḥammad loved Muḥammad.[^s6.42]
 
 As the appointment at Badr drew near, Abū Sufyān did not wish to keep it, and engaged [[Nuʿaym b. Masʿūd]] to discourage the Muslims from marching. He went out with two thousand men as far as Majannah and turned back, saying that it was a year of drought. The Prophet ﷺ waited for him at [[Ghazwat Badr al-Mawʿid|Badr]].[^s4.337][^s4.338]
 
@@ -86,7 +86,7 @@ When Jewish leaders came to Makkah calling Quraysh to war, Abū Sufyān welcomed
 
 ## The truce
 
-After the peace of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when [[Suhayl b. ʿAmr]] swore not to move from the Kaʿbah until the blood-money of a slain man was paid, Abū Sufyān called it folly and swore that it would not be paid.[^s5.62] When [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] and his companions were seizing the caravans of Quraysh, Quraysh sent Abū Sufyān to the Prophet ﷺ to beg him to send for them.[^s5.63] During the truce [[Salmān al-Fārisī|Salmān]], Ṣuhayb and [[Bilāl b. Rabāḥ|Bilāl]] ﵃ said that the swords of Allāh had not taken their due from the neck of the enemy of Allāh. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ rebuked them for speaking so to the elder and chief of Quraysh, and the Prophet ﷺ told him that if he had angered them he had angered his Lord.[^musl2504][^musl2504b]
+After the peace of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] killed a man of Banū ʿĀmir, and [[Suhayl b. ʿAmr]] swore not to move from the Kaʿbah until the man's blood-money was paid. Abū Sufyān called this folly and swore that it would not be paid, saying that Muḥammad ﷺ owed no blood-money and no fine.[^s5.62] When Abū Baṣīr and his companions were seizing the caravans of Quraysh, Quraysh sent Abū Sufyān to the Prophet ﷺ to beg him to send for them.[^s5.63] During the truce [[Salmān al-Fārisī|Salmān]], Ṣuhayb and [[Bilāl b. Rabāḥ|Bilāl]] ﵃ said that the swords of Allāh had not taken their due from the neck of the enemy of Allāh. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ rebuked them for speaking so to the elder and chief of Quraysh, and the Prophet ﷺ told him that if he had angered them he had angered his Lord.[^musl2504][^musl2504b]
 
 ### Before Heraclius
 
@@ -94,35 +94,35 @@ During the truce Abū Sufyān was trading in al-Shām with a party of Quraysh wh
 
 ### His visit to Madīnah
 
-Abū Sufyān came to Madīnah to ask the Prophet ﷺ, who intended to march on Makkah, to extend the truce, and the Prophet ﷺ paid him no attention.[^s11.196] When he visited his daughter Umm Ḥabībah and made to sit on the bedding of the Messenger of Allāh ﷺ, she folded it away from him.[^s11.196][^s5.206] She asked how he, the lord of Quraysh, could fail to enter Islam while he worshipped a stone that neither heard nor saw, and he rose and left her.[^s5.206]
+Abū Sufyān came to Madīnah to ask the Prophet ﷺ, who intended to march on Makkah, to extend the truce, and the Prophet ﷺ paid him no attention.[^s11.196] When he visited his daughter Umm Ḥabībah and made to sit on the bedding of the Messenger of Allāh ﷺ, she folded it away from him.[^s11.196][^s5.206] She asked how he, the lord of Quraysh, could fail to enter Islam while he worshipped a stone that neither heard nor saw, and he rose and left her. He also asked Abū Bakr ﵁ and ʿUmar ﵁ to help him, and both refused.[^s5.206]
 
 ## His Islam
 
 In the year of the Conquest, when news of the Prophet's ﷺ march reached Quraysh, Abū Sufyān went out with [[Ḥakīm b. Ḥizām]] and [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] to seek news. At Marr al-Ẓahrān they saw fires; guards of the Prophet ﷺ seized them and brought them to him, and Abū Sufyān became Muslim.[^bukh4280]
 
-In a fuller account, he rode behind [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁,[^s5.216] and ʿUmar ﵁ asked leave to strike off his head, since he had fallen into their hands without a pact; al-ʿAbbās said that he had given him protection. Asked to testify that Muḥammad is the Messenger of Allāh, Abū Sufyān said that there was still something in his mind about it.[^s5.216] The next morning the Prophet ﷺ asked him whether the time had not come to know that there is no god but Allāh; he praised the Prophet's ﷺ forbearance and generosity and said that had there been another god with Allāh, he would have availed him something. Asked whether it was not time to know that he was the Messenger of Allāh, he again admitted a hesitation. Al-ʿAbbās told him to accept Islam before his head was struck off, and he testified the testimony of truth.[^s5.217]
+In a fuller account, he rode behind [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, and ʿUmar ﵁ asked leave to strike off his head, since he had fallen into their hands without a pact; al-ʿAbbās said that he had given him protection.[^s5.216] In Ibn ʿUqbah's account al-ʿAbbās brought him in together with Ḥakīm and Budayl, under his protection. The other two testified, but when told to testify that Muḥammad is the Messenger of Allāh, Abū Sufyān said that there was still something in his mind about it.[^s5.216] In al-ʿAbbās's account, the next morning the Prophet ﷺ asked him whether the time had not come to know that there is no god but Allāh; he praised the Prophet's ﷺ forbearance and generosity and said that had there been another god with Allāh, he would have availed him something. Asked whether it was not time to know that he was the Messenger of Allāh, he again admitted a hesitation. Al-ʿAbbās told him to accept Islam before his head was struck off, and he testified the testimony of truth.[^s5.217]
 
-Al-ʿAbbās then asked that he be given something, knowing his regard for honour, and the Prophet ﷺ said: "Whoever enters the house of Abū Sufyān is safe."[^s5.218] In Muslim's report this proclamation followed Abū Sufyān's saying that the mass of Quraysh had been wiped out, and it extended safety also to whoever laid down his weapon or shut his door.[^musl1780] According to Thābit al-Bunānī, the Prophet ﷺ said it because he used to enter Abū Sufyān's house when he took shelter in Makkah.[^i3.333]
+Al-ʿAbbās then asked that he be given something, knowing his regard for honour (in another account it was Abū Bakr who said that Abū Sufyān loved renown), and the Prophet ﷺ said: "Whoever enters the house of Abū Sufyān is safe."[^s5.218] In Muslim's report this proclamation followed Abū Sufyān's saying that the mass of Quraysh had been wiped out, and it extended safety also to whoever laid down his weapon or shut his door.[^musl1780] According to Thābit al-Bunānī, the Prophet ﷺ said it because he used to enter Abū Sufyān's house when he took shelter in Makkah.[^i3.333]
 
-The Prophet ﷺ told al-ʿAbbās to hold him at the narrow place where the horses crowd, so that he might see the Muslims pass. [[Saʿd b. ʿUbādah]] ﵁, carrying the banner of the Anṣār, called to him that this was the day of slaughter. Abū Sufyān reported this to the Prophet ﷺ, who said: "Saʿd has said what is not so; this is a day on which Allāh will magnify the Kaʿbah."[^bukh4280]
+Al-ʿAbbās, in Ibn ʿUqbah's account, did not feel sure that Abū Sufyān would not go back on his Islam, and asked that he be brought back until he understood and saw the armies of Allāh.[^s5.218] The Prophet ﷺ told al-ʿAbbās to hold him at the narrow place where the horses crowd, so that he might see the Muslims pass. [[Saʿd b. ʿUbādah]] ﵁, carrying the banner of the Anṣār, called to him that this was the day of slaughter. Abū Sufyān reported this to the Prophet ﷺ, who said: "Saʿd has said what is not so; this is a day on which Allāh will magnify the Kaʿbah."[^bukh4280]
 
 ## As a Muslim
 
 ### Ḥunayn and al-Ṭāʾif
 
-When the Muslims were routed at [[Ḥunayn]], Abū Sufyān said that their flight would not end short of the sea, and the divining arrows were with him in his quiver; his Islam at that time is described as flawed.[^s5.319] One who went out with him counts him among men of Quraysh still on their religion, who intended to raid the Muslims if the day went against them.[^s5.321] According to Saʿīd b. al-Musayyab, the Prophet ﷺ put him in charge of the captives.[^s5.339] The Prophet ﷺ [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|gave him a hundred camels]] of the spoils.[^musl1060]
+When the Muslims were routed at [[Ḥunayn]], Abū Sufyān said that their flight would not end short of the sea, and the divining arrows were with him in his quiver; his Islam at that time is described as flawed.[^s5.319] Al-Naḍīr b. al-Ḥārith, who went out with him, counts him among men of Quraysh still on their religion, who intended to raid the Muslims if the day went against them.[^s5.321] According to Saʿīd b. al-Musayyab, the Prophet ﷺ put him in charge of the captives; al-Balādhurī names Budayl b. Warqāʾ instead.[^s5.339] The Prophet ﷺ [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|gave him a hundred camels]] of the spoils.[^musl1060]
 
 Saʿīd b. ʿUbayd al-Thaqafī related that he shot Abū Sufyān in the eye on the day of [[al-Ṭāʾif]]. Abū Sufyān told the Prophet ﷺ that it had been struck in the way of Allāh, and was offered a choice: the Prophet ﷺ would pray for it to be restored, or he could have Paradise. He chose Paradise.[^i3.334]
 
 ### Missions and offices
 
-The Prophet ﷺ sent him with [[al-Mughīrah b. Shuʿbah]] ﵁ to demolish [[al-Lāt]], the idol of [[Banū Thaqīf|Thaqīf]].[^s6.226][^s6.297] At al-Ṭāʾif he declined to go in first and stayed at his property at Dhū al-Haram; after the demolition al-Mughīrah sent him with the idol's gold, silver and onyx.[^s6.297] The Prophet ﷺ also ordered him to pay from that wealth the debts of ʿUrwah b. Masʿūd and al-Aswad.[^s6.297][^s6.298] [[Ibn Isḥāq]] mentions that the Prophet ﷺ sent him to Manāt and that he demolished it.[^i3.333] He is named among the scribes of the Prophet ﷺ,[^s11.375] and was a witness to the document for [[Wafd Najrān|the people of Najrān]].[^s6.420]
+The Prophet ﷺ sent him with [[al-Mughīrah b. Shuʿbah]] ﵁ to demolish [[al-Lāt]], the idol of [[Banū Thaqīf|Thaqīf]].[^s6.226][^s6.227] At al-Ṭāʾif he declined to go in first and stayed at his property at Dhū al-Harm; after the demolition al-Mughīrah sent him with the idol's gold, silver and onyx.[^s6.227][^s6.297] The Prophet ﷺ also ordered him to pay from that wealth the debts of ʿUrwah b. Masʿūd and al-Aswad.[^s6.297][^s6.298] [[Ibn Isḥāq]] mentions that the Prophet ﷺ sent him to Manāt and that he demolished it.[^i3.333] He is named among the scribes of the Prophet ﷺ,[^s11.375] and was a witness to the document for [[Wafd Najrān|the people of Najrān]].[^s6.420]
 
 ### With the Prophet ﷺ
 
-He asked the Prophet ﷺ for three things, since the Muslims would not look at him or sit with him; the first was an offer to marry to him Umm Ḥabībah, "the finest and most beautiful of the Arabs", and the Prophet ﷺ agreed.[^musl2501] Once, in Umm Ḥabībah's house, he joked with the Prophet ﷺ that as soon as he had left him alone, the Arabs had left him alone too; the Prophet ﷺ laughed and said: "You say that, Abū Ḥanẓalah!"[^i3.334] The Prophet ﷺ sent him a gift of *ʿajwah* dates and asked him for a gift of *adam*, which he sent.[^i3.333]
+Since the Muslims would not look at him or sit with him, he asked the Prophet ﷺ for three things, and the Prophet ﷺ agreed to each: to marry to him Umm Ḥabībah, "the finest and most beautiful of the Arabs"; to make Muʿāwiyah a scribe before him; and to give him a command, so that he might fight the unbelievers as he had fought the Muslims.[^musl2501] Once, in Umm Ḥabībah's house, he joked with the Prophet ﷺ that as soon as he had left him alone, the Arabs had left him alone too; the Prophet ﷺ laughed and said: "You say that, Abū Ḥanẓalah!"[^i3.334] The Prophet ﷺ sent him a gift of *ʿajwah* dates and asked him for a gift of *adam*, which he sent.[^i3.333]
 
-It is reported that when he saw people following at the Prophet's ﷺ heels he envied him and thought of mustering a host against him again. The Prophet ﷺ struck him on the chest and said: "Then Allāh would disgrace you." He asked Allāh's forgiveness, saying that he had not uttered it.[^i3.333] In another report he wondered within himself by what Muḥammad ﷺ overcame them; the Prophet ﷺ struck him on the back and said, "By Allāh he overcomes you," and he testified that he was the Messenger of Allāh.[^i3.334]
+It is reported that when he saw people following at the Prophet's ﷺ heels he envied him and thought of mustering a host against him again. The Prophet ﷺ struck him on the chest and said: "Then Allāh would disgrace you." He asked Allāh's forgiveness, saying that he had not uttered it; in another version he added that he had not been certain until that hour that he was the Messenger of Allāh.[^i3.333] In another report he wondered within himself by what Muḥammad ﷺ overcame them; the Prophet ﷺ struck him on the back and said, "By Allāh he overcomes you," and he testified that he was the Messenger of Allāh.[^i3.334]
 
 He transmitted from the Prophet ﷺ, and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], Qays b. Ḥāzim and his son Muʿāwiyah transmitted from him.[^i3.333]
 
@@ -138,7 +138,9 @@ He died in the caliphate of ʿUthmān; the year and his age are disputed.[^i3.33
 
 **His marriage offer.** The report of his offering Umm Ḥabībah is well known as difficult, since he accepted Islam only at the Conquest, in 8 AH, while the Prophet ﷺ had married her long before.[^musl2501b]
 
-**His testimony.** One account has him testify after al-ʿAbbās's warning. The apparent sense of what Ibn ʿUqbah and [[al-Wāqidī]] say elsewhere is that he testified without anyone putting it to him.[^s5.217] They also differ from other accounts over whether Ḥakīm and Budayl went back or came in with him to the Prophet ﷺ.[^s5.216]
+**His testimony.** One account has him testify after al-ʿAbbās's warning. The apparent sense of what Ibn ʿUqbah and [[al-Wāqidī]] say elsewhere is that he testified without anyone putting it to him.[^s5.217]
+
+**His companions.** In the report of Ibn ʿAbbās, and with Ibn Isḥāq and al-Wāqidī, Ḥakīm and Budayl went back; Ibn ʿUqbah, and al-Wāqidī elsewhere, say that they did not, and that al-ʿAbbās brought them to the Prophet ﷺ.[^s5.216]
 
 **al-Yarmūk.** A report from Ibn al-Zubayr has him watching with elders of Quraysh and lamenting whenever the Romans gave way. Ibn Ḥajar considers it unlikely beside the report of his call for Allāh's help, which he judges sounder.[^i3.334]
 
@@ -174,7 +176,7 @@ He died in the caliphate of ʿUthmān; the year and his age are disputed.[^i3.33
 [^s4.70]: *Subul al-Hudā*, 4:70.
 [^s4.76]: *Subul al-Hudā*, 4:76.
 [^s4.174]: *Subul al-Hudā*, 4:174.
-[^s4.182]: *Subul al-Hudā*, 4:182.
+[^s4.182]: *Subul al-Hudā*, 4:182, with a second report from al-Balādhurī.
 [^s4.183]: *Subul al-Hudā*, 4:183.
 [^s4.311]: *Subul al-Hudā*, 4:311.
 [^s4.337]: *Subul al-Hudā*, 4:337.
@@ -196,6 +198,7 @@ He died in the caliphate of ʿUthmān; the year and his age are disputed.[^i3.33
 [^s6.32]: *Subul al-Hudā*, 6:32.
 [^s6.42]: *Subul al-Hudā*, 6:42.
 [^s6.226]: *Subul al-Hudā*, 6:226.
+[^s6.227]: *Subul al-Hudā*, 6:227.
 [^s6.297]: *Subul al-Hudā*, 6:297.
 [^s6.298]: *Subul al-Hudā*, 6:298.
 [^s6.420]: *Subul al-Hudā*, 6:420.
