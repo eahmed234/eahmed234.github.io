@@ -1270,3 +1270,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.268.02 — «يا أهل الطروق» is unclear; reading taken: left in transliteration
 - 2026-12-23 · ledger · I8.268.04 — the sense of «لا إمرة لامرأة…» is unclear; reading taken: literal, "imrah" untranslated
 - 2026-12-23 · ledger · I8.268.10 — «أنه سأله فأخبره» after Ibn ʿAbbās has no clear referents; reading taken: pronouns left unresolved
+- 2026-12-23 · ledger · S11.37.02 — «أبو عمرو» quoting al-Hāshimī and al-Wāqidī, not beside the authorities of the Abū ʿUmar ruling; reading taken: "Abū ʿAmr", as printed
+- 2026-12-23 · ledger · S11.37.07 — the sentence on the Prophet's ﷺ descent and «المحرم سنة اثنين» is broken; reading taken: rendered as printed, marked not to be used
+- 2026-12-23 · ledger · S11.37.09–10 — her age at marriage («خمس عشرة سنة وخمسة أشهر أو ستة ونصف», then twenty-one and five months) is garbled; reading taken: both as printed
+- 2026-12-23 · ledger · S11.37.16 — ʿAlī's report breaks off at «هل علمت ()»; reading taken: only the fragment
+- 2026-12-23 · ledger · S11.43.07 — «قالت: أسماء، قالت: نعم» is garbled; reading taken: she answered "Asmāʾ"
+- 2026-12-23 · ledger · S11.44.08 — the heading says he kissed her «في فمها», the report under it does not mention the mouth; reading taken: heading and report entered separately
+- 2026-12-23 · ledger · S11.50.02 — «فقالت لفاطمة» does not mark the change of speaker before "when I die"; reading taken: the charge is Fāṭimah's
+- 2026-12-23 · ledger · S11.50.08 — «علي بن موسى المديني», perhaps another nisbah; reading taken: as printed
+- 2026-12-23 · ledger · S11.53.02 — tanbīh 3 reads «متضاد، ولا تضاد»; reading taken: the author sees no contradiction
