@@ -2,7 +2,7 @@
 
 - pages read: K 3708, 3709 (5:19-20); M 2502 with 2503, printed under it (4:1946-1947).
 - taḥqīq: the editors' notes on M 2502 are entered where they bear on the subject (M2502.28, M2503.09).
-- feeds: Jaʿfar b. Abī Ṭālib
+- feeds: Jaʿfar b. Abī Ṭālib, Abū Hurayrah
 - skipped: isnāds; the heading on al-ʿAbbās printed after K 3709; the editors' notes that explain wording only.
 - unsettled: none.
 

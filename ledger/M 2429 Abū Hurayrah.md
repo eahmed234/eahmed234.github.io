@@ -8,6 +8,10 @@
 
 ## Ṣaḥīḥayn
 
+### K113.01 · matn · plain
+> ما من أصحاب النبي صلى الله عليه وآله وسلم أحد أكثر حديثا عنه مني، إلا ما كان من عبد الله بن عمرو، فإنه كان يكتب ولا أكتب
+Abū Hurayrah said: none of the Companions of the Prophet ﷺ has more ḥadīth from him than I, except ʿAbdullāh b. ʿAmr, for he used to write and I did not.
+
 ### M2491.01 · matn · plain
 > حدثني أبو هريرة قال: كنت أدعو أمي إلى الإسلام وهي مشركة
 Abū Hurayrah said: I used to call my mother to Islam while she was a polytheist.

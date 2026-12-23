@@ -1634,3 +1634,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I7.361.04 — the sentence introducing ʿUmayr b. Hāniʾ's report is garbled; reading taken: only the saying from ʿUmayr
 - 2026-12-23 · ledger · I7.361.09 — «الوليد بن عقبة بن أبي سفيان», likely «عتبة»; reading taken: a note writes al-Walīd without the nasab
 - 2026-12-23 · ledger · M2493.04 — *Muslim* 4:1940 heads Ibn al-Musayyab's report «(٢٤٢٩)», within the run of no. 2493; reading taken: entered under no. 2493 (M2493.04–09)
+- 2026-12-23 · rewrite · S5.136.13–14 — *Subul* 5:136 prints «أوس» for Abū Hurayrah's eighty households, likely «دوس»; reading taken: the tribe of the households is not named
+- 2026-12-23 · rewrite · I7.362.04 — the old note buried him in al-Baqīʿ; the pages say only that he was carried to al-Madīnah; reading taken: burial place left out
+- 2026-12-23 · rewrite · I7.358.03 — who asked «ما تحب؟», the Prophet ﷺ or al-ʿAlāʾ, is not clear; reading taken: no one named
