@@ -1105,3 +1105,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Jaʿfar b. Abī Ṭālib
 - 2026-12-23 · ledger · I1.593.09 — the saying on Jaʿfar flying is printed after Ibn ʿUmar's report and followed by «روى ذلك الطبراني من حديث ابن عباس»; reading taken: the Prophet's ﷺ saying, reported by al-Ṭabarānī from Ibn ʿAbbās
+- 2026-12-23 · ledger · S11.106.02 — the kunyah is printed «عبد الله», probably for «أبو عبد الله»; reading taken: as printed
+- 2026-12-23 · ledger · S11.106.08 — «محمد» after the sons' half-brothers could be either Muḥammad; reading taken: Muḥammad b. Jaʿfar (cf. 11:113)
+- 2026-12-23 · ledger · S11.106.10 — ʿAwn «استشهد بستر», probably for Tustar; reading taken: the place left as printed
+- 2026-12-23 · ledger · S11.106.11 — «روى ابن الجوزي عن عمرو بن العاص» has no report after it; reading taken: nothing drawn from it
+- 2026-12-23 · ledger · S11.106.15 — «والثلاثة» after al-Ṭabarānī is unexplained; reading taken: as printed
+- 2026-12-23 · ledger · S11.108.10 — the Prophet's ﷺ quotation closes before Jaʿfar's first-person account; reading taken: the account is Jaʿfar's words as told in the same report
+- 2026-12-23 · ledger · S11.109.04 — «أراهم … في النوم» and «في الصحيح» look misprinted; reading taken: they were shown to him in sleep, no claim that the report is in a Ṣaḥīḥ
+- 2026-12-23 · ledger · S11.111.07 — «الكور [العامة]» is probably for «العمامة»; reading taken: kūr left untranslated
