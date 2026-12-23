@@ -53,7 +53,7 @@ It is agreed that the words of the Qurʾān "except one who is compelled while h
 
 Whether ʿAmmār emigrated to [[Abyssinia|al-Ḥabashah]] is disputed. He emigrated to Madīnah.[^i4.473] Al-Barāʾ ﵁ named him among the early arrivals: after [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] came ʿAmmār and Bilāl,[^bukh3924] and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ with twenty Companions, before the Prophet ﷺ himself.[^bukh3925] In a report of the pairing of Companions as brothers, ʿAmmār was paired with [[Ḥudhayfah b. al-Yamān]]; it is also said that he was paired with Thābit b. Qays b. al-Shammās, since Ḥudhayfah became a Muslim only at the time of [[Ghazwat Uḥud|Uḥud]].[^s3.365]
 
-When the Prophet ﷺ stopped at Qubāʾ, ʿAmmār said that he must have a place to shade himself and pray in. He gathered stones and built the mosque of Qubāʾ, and was the first to build a mosque.[^s3.267] It is said that he was also the first to set up a place of prayer in his house.[^b10.650]
+When the Prophet ﷺ stopped at Qubāʾ, ʿAmmār said that he must have a place to shade himself and pray in. He gathered stones and built the mosque of Qubāʾ, and was the first to build a mosque, in the sense of one for the Muslims at large, or for the Prophet ﷺ in Madīnah, though other mosques had been built.[^s3.267] It is said that he was also the first to set up a place of prayer in his house.[^b10.650]
 
 ## Building the Prophet's ﷺ mosque
 
@@ -95,9 +95,9 @@ When Ṭalḥah, al-Zubayr and ʿĀʾishah ﵃ went to al-Baṣrah, ʿAlī sent 
 
 ## Death at Ṣiffīn
 
-It is related that ʿAmmār fell gravely ill, fainted and came to, and said that he would not die in his bed: the Prophet ﷺ had told him that the transgressing party would kill him and that his last provision would be a draught of watered milk.[^s10.151] The broken-chained report of his oath at Uḥud adds that he swore on the day of the Camel and the people of al-Baṣrah were overcome. At Ṣiffīn, when asked to swear an oath, he said that if their opponents struck them with their swords until they reached the palm branches of Hajar, he would still know that his side was in the right and the others in the wrong. He did not swear, and was killed that day.[^s10.243]
+It is related that ʿAmmār fell gravely ill, fainted and came to, and said that he would not die in his bed: the Prophet ﷺ had told him that the transgressing party would kill him and that his last provision would be a draught of watered milk.[^s10.151] The broken-chained report of his oath at Uḥud adds that he swore on the day of the Camel and the people of al-Baṣrah were overcome. At Ṣiffīn, when asked to swear an oath, he said that if their opponents struck them with their swords until they reached the palm branches of Hajar, he would still know that his side was in the right and the others in the wrong. He did not swear, and was killed that day.[^s10.243][^s10.244]
 
-He was killed in the year 37.[^b10.502] He charged; Ibn Jawn al-Sakūnī and Abū al-Ghādiyah al-Fazārī attacked him, Abū al-Ghādiyah stabbing him and Ibn Jawn cutting off his head.[^b10.531] According to al-Wāqidī's report, ʿAlī prayed over him and did not wash him. It is said that he was buried there. He was tall, dark and broad-shouldered, with greyish-blue eyes, and did not dye his white hair.[^b10.652]
+He was killed in the year 37.[^b10.502][^b10.650] He charged; Ibn Jawn al-Sakūnī and Abū al-Ghādiyah al-Fazārī attacked him, Abū al-Ghādiyah stabbing him and Ibn Jawn cutting off his head.[^b10.531] According to al-Wāqidī's report, ʿAlī prayed over him and did not wash him. It is said that he was buried there. He was tall, dark and broad-shouldered, with greyish-blue eyes, and did not dye his white hair.[^b10.652]
 
 His killing made it clear that the right was with ʿAlī, and Ahl al-Sunnah agreed on this after an earlier difference.[^i4.466]
 
@@ -168,7 +168,7 @@ His killing made it clear that the right was with ʿAlī, and Ahl al-Sunnah agre
 [^s10.151]: *Subul al-Hudā*, 10:151, from al-Ṭabarānī and al-Bazzār, with a *ḥasan* chain.
 [^s10.152]: *Subul al-Hudā*, 10:152.
 [^s10.243]: *Subul al-Hudā*, 10:243, from al-Ṭabarānī.
-[^s10.244]: *Subul al-Hudā*, 10:244, from Ibn Saʿd.
+[^s10.244]: *Subul al-Hudā*, 10:244; the report of the burning is from Ibn Saʿd.
 [^s11.189]: *Subul al-Hudā*, 11:189.
 [^s11.290]: *Subul al-Hudā*, 11:290.
 [^s11.401]: *Subul al-Hudā*, 11:401.
