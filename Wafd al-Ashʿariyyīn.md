@@ -23,7 +23,7 @@ The delegation of the Ashʿarīs (*Wafd al-Ashʿariyyīn*) was the coming to the
 
 ## The voyage from Yemen
 
-Abū Mūsā set out with two elder brothers, Abū Burdah and Abū Ruhm. With them were, as he put it, some (*biḍʿ*), or fifty-three, or fifty-two men of his people. Their ship cast them to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] in al-Ḥabashah, where they found Jaʿfar and his companions. Jaʿfar told them that the Messenger of Allāh ﷺ had sent his party there and ordered them to stay, and asked the newcomers to stay with them. They did so until they all came together.[^bukh4230][^musl2502][^s5.135]
+Abū Mūsā set out with two elder brothers, Abū Burdah and Abū Ruhm. The men of his people numbered some (*biḍʿ*), or fifty-three, or fifty-two, the report being unsure which was said. Their ship cast them to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] in al-Ḥabashah, where they found Jaʿfar and his companions. Jaʿfar told them that the Messenger of Allāh ﷺ had sent his party there and ordered them to stay, and asked the newcomers to stay with them. They did so until they all arrived together.[^bukh4230][^musl2502][^s5.135]
 
 ## Arrival at Khaybar
 
@@ -41,17 +41,21 @@ When she told him, the Prophet ﷺ said: "He has no better right to me than you.
 
 According to a report that reached Maʿmar, the Messenger of Allāh ﷺ was sitting among his Companions one day when he said: "O Allāh, save the people of the ship." After a while he said *istamaddat*. When they drew near [[al-Madīnah al-Munawwarah|Madīnah]] he said: "They have come, led by a righteous man." The report says that those with him in the ship were the Ashʿarīs, and also speaks of those led by ʿAmr b. al-Ḥamiq al-Khuzāʿī. The Messenger of Allāh ﷺ asked where they had come from, and they said from Zabīd. He said: "May Allāh bless Zabīd." They added "and Zamaʿ", and he repeated his prayer for Zabīd; at the third time he said "and Zamaʿ".[^s6.273] Zamaʿ is one of the dwelling places of Ḥimyar in Yemen.[^s6.274]
 
-Anas reported that the Messenger of Allāh ﷺ said: "There will come to you a people whose hearts are softer than yours." The Ashʿarīs then came, Abū Mūsā among them. As they drew near Madīnah they chanted in *rajaz* verse: «غدا نلقى الأحبة ... محمدا وحزبه» ("Tomorrow we meet the loved ones, Muḥammad and his party").[^s6.273] When they met the Messenger of Allāh ﷺ they accepted Islam and gave him the pledge. He said: "The Ashʿarīs among people are like a purse in which there is musk."[^s6.274]
+[[Anas b. Mālik|Anas]] ﵁ reported that the Messenger of Allāh ﷺ said: "There will come to you a people whose hearts are softer than yours." The Ashʿarīs then came, Abū Mūsā among them. As they drew near Madīnah they chanted in *rajaz* verse: «غدا نلقى الأحبة ... محمدا وحزبه» ("Tomorrow we meet the loved ones, Muḥammad and his party").[^s6.273] When they met the Messenger of Allāh ﷺ they accepted Islam and gave him the pledge. He said: "The Ashʿarīs among people are like a purse in which there is musk."[^s6.274]
+
+## The Prophet's ﷺ praise of the Ashʿarīs
+
+The Prophet ﷺ said that he knew the voices of the company of the Ashʿarīs by their recitation of the Qurʾān when they came in at night, and knew their lodgings from it, even when he had not seen where they halted by day.[^bukh4232][^musl2499] He also said that when their provisions ran out on a campaign, or their families' food ran short in Madīnah, they gathered what they had in one cloth and divided it equally among themselves, and he said: "They are of me and I am of them."[^bukh2486][^musl2500]
 
 ## Praise of the people of Yemen
 
 [[Abū Hurayrah]] ﵁ reported that the Prophet ﷺ said: "The people of Yemen have come to you; they are tenderer of heart and softer of heart. Faith is Yemeni and wisdom is Yemeni." In the same report he said that boasting and arrogance are among the owners of camels, and tranquillity and gravity among the people of sheep.[^bukh4388][^s6.274] In other reports they are "weaker of heart and tenderer of heart", and understanding (*fiqh*) is also called Yemeni,[^bukh4390][^musl52] meaning understanding in religion.[^musl52b] One report places boasting and arrogance among the *faddādūn*, the people of camel hair, toward the rising of the sun, and another has the words "the head of unbelief is toward the east".[^musl52] The *faddādūn* are those whose voices are loud over their tillage and cattle. It is also said that they are the owners of many camels, or camel drivers, cattlemen, donkey men and herdsmen, and that the word is the plural of *faddān*, the ploughing ox, its people being rough and harsh.[^s6.274]
 
-Jubayr b. Muṭʿim reported that the Prophet ﷺ said: "The people of Yemen have come to you as though they were clouds, and they are the best of those on the earth." A man of the [[al-Anṣār|Anṣār]] asked: "Except us, O Messenger of Allāh?" He was silent, and the man asked again. The Prophet ﷺ then said, in a low word: "Except you."[^s6.274]
+Jubayr b. Muṭʿim reported that the Prophet ﷺ said: "The people of Yemen have come to you as though they were clouds, and they are the best of those on the earth." A man of the [[al-Anṣār|Anṣār]] asked: "Except us, O Messenger of Allāh?" He was silent, and the man asked again. The Prophet ﷺ then said faintly: "Except you."[^s6.274]
 
 ## Differing accounts
 
-Abū Mūsā's report has the ship cast the party to al-Ḥabashah, from where they came to the Prophet ﷺ at Khaybar.[^bukh4230][^musl2502] Ibn Mandah's wording is that they sailed until they came to [[Makkah al-Mukarramah|Makkah]], and they then went overland to Madīnah.[^s5.135]
+Abū Mūsā's report has the ship cast the party to al-Ḥabashah, from where they came to the Prophet ﷺ at Khaybar.[^bukh4230][^musl2502] Ibn Mandah's wording is that they sailed until they came to [[Makkah al-Mukarramah|Makkah]]; the account continues that they then went overland to Madīnah.[^s5.135]
 
 ## References
 
@@ -59,13 +63,17 @@ Abū Mūsā's report has the ship cast the party to al-Ḥabashah, from where th
 - *Ṣaḥīḥ Muslim*
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
 
+[^bukh2486]: *Ṣaḥīḥ al-Bukhārī*, no. 2486.
 [^bukh4230]: *Ṣaḥīḥ al-Bukhārī*, no. 4230.
 [^bukh4231]: *Ṣaḥīḥ al-Bukhārī*, no. 4231.
+[^bukh4232]: *Ṣaḥīḥ al-Bukhārī*, no. 4232.
 [^bukh4233]: *Ṣaḥīḥ al-Bukhārī*, no. 4233.
 [^bukh4388]: *Ṣaḥīḥ al-Bukhārī*, no. 4388.
 [^bukh4390]: *Ṣaḥīḥ al-Bukhārī*, no. 4390.
 [^musl52]: *Ṣaḥīḥ Muslim*, no. 52.
 [^musl52b]: *Ṣaḥīḥ Muslim*, no. 52, editor's note (taḥqīq).
+[^musl2499]: *Ṣaḥīḥ Muslim*, no. 2499.
+[^musl2500]: *Ṣaḥīḥ Muslim*, no. 2500.
 [^musl2502]: *Ṣaḥīḥ Muslim*, no. 2502.
 [^musl2502b]: *Ṣaḥīḥ Muslim*, no. 2502, editor's note (taḥqīq).
 [^s5.135]: *Subul al-Hudā*, 5:135.

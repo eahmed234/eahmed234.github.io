@@ -1,6 +1,6 @@
 # Wafd al-Ashʿariyyīn — Ṣaḥīḥayn (K 4230–4231, 4233, 4388, 4390; M 52, 2502–2503)
 
-- pages read: K 4230, 4231, 4233, 4388, 4390; M 52, 2502 (with 2503, printed under it). The other numbers the pass was given are listed in `review/Wafd al-Ashʿariyyīn.sahihayn.md`.
+- pages read: K 2486, 4230, 4231, 4232, 4233, 4388, 4390; M 52, 2499, 2500, 2502 (with 2503, printed under it). The other numbers the pass was given are listed in `review/Wafd al-Ashʿariyyīn.sahihayn.md`.
 - taḥqīq: the editors' notes on M 52 and M 2502 are entered where they bear on the subject (M52.05, M2502.11–12).
 - feeds: Wafd al-Ashʿariyyīn
 - skipped: isnāds; in M 52 the reports that do not mention the coming of the people of Yemen.
@@ -18,7 +18,7 @@ Abū Mūsā said: news of the Prophet's ﷺ going forth (*makhraj*) reached us w
 
 ### K4230.03 · matn · plain
 > فركبنا سفينة، فألقتنا سفينتنا إلى النجاشي بالحبشة، فوافقنا جعفر بن أبي طالب، فأقمنا معه حتى قدمنا جميعا
-We boarded a ship, and our ship cast us to al-Najāshī in al-Ḥabashah; we met Jaʿfar b. Abī Ṭālib and stayed with him until we all came together.
+We boarded a ship, and our ship cast us to al-Najāshī in al-Ḥabashah; we met Jaʿfar b. Abī Ṭālib and stayed with him until we all arrived together.
 
 ### K4230.04 · matn · plain
 > فوافقنا النبي صلى الله عليه وآله وسلم حين افتتح خيبر
@@ -83,7 +83,7 @@ Our ship cast us to al-Najāshī in al-Ḥabashah, and we met Jaʿfar b. Abī �
 
 ### M2502.04 · matn · plain
 > فقال جعفر: إن رسول الله صلى الله عليه وآله وسلم بعثنا ههنا. وأمرنا بالإقامة. فأقيموا معنا. فأقمنا معه حتى قدمنا جميعا
-Jaʿfar said: "The Messenger of Allāh ﷺ sent us here and ordered us to stay, so stay with us." So we stayed with him until we all came together.
+Jaʿfar said: "The Messenger of Allāh ﷺ sent us here and ordered us to stay, so stay with us." So we stayed with him until we all arrived together.
 
 ### M2502.05 · matn · khilāf
 > فوافقنا رسول الله صلى الله عليه وآله وسلم حين افتتح خيبر. فأسهم لنا، أو قال أعطانا منها
@@ -149,3 +149,19 @@ In another report: "The people of Yemen have come to you; they are softer of hea
 ### M52.05 · taḥqīq · gloss
 > (والفقه) الفقه هنا عبارة عن الفهم في الدين
 Editors' note: *fiqh* here means understanding in religion.
+
+### K4232.01 · matn · plain
+> إني لأعرف أصوات رفقة الأشعريين بالقرآن حين يدخلون بالليل، وأعرف منازلهم من أصواتهم بالقرآن بالليل، وإن كنت لم أر منازلهم حين نزلوا بالنهار
+Abū Mūsā reported that the Prophet ﷺ said: "I know the voices of the company of the Ashʿarīs by the Qurʾān when they come in at night, and I know their lodgings from their voices with the Qurʾān at night, though I did not see their lodgings when they halted by day."
+
+### M2499.01 · matn · plain
+> إني لأعرف أصوات رفقة الأشعريين بالقرآن، حين يدخلون بالليل
+The same ḥadīth in Muslim: "I know the voices of the company of the Ashʿarīs by the Qurʾān when they come in at night."
+
+### K2486.01 · matn · plain
+> إن الأشعريين إذا أرملوا في الغزو، أو قل طعام عيالهم بالمدينة، جمعوا ما كان عندهم في ثوب واحد، ثم اقتسموه بينهم في إناء واحد بالسوية، فهم مني وأنا منهم.
+The Prophet ﷺ said: "When the Ashʿarīs run out of provisions on a campaign, or the food of their families in Madīnah runs short, they gather what they have in one cloth and then divide it equally among themselves with one vessel. They are of me and I am of them."
+
+### M2500.01 · matn · plain
+> إن الأشعريين، إذا أرملوا في الغزو، أو قل طعام عيالهم بالمدينة، جمعوا ما عندهم في ثوب واحد
+The same ḥadīth in Muslim.
