@@ -10,94 +10,131 @@ tags:
   - martyr
   - yarmuk
   - fath_makkah
-  - 8-ah
   - unverified
 aliases:
   - ʿIkrimah b. Abī Jahl al-Makhzūmī
   - Ikrimah ibn Abi Jahl
   - al-Rākib al-Muhājir
-birth: c. 24 BH
-death: 15 AH (Martyred at the Battle of Yarmūk, Bilād al-Shām)
-clan: Banū Makhzūm
+kunya: Abū ʿUthmān
 tribe: Quraysh
-spouse: "[[Umm Ḥakīm bint al-Ḥārith]] ﵂"
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:443–444, no. 5654); [[Subul al-Hudā war-Rashād]] (vol. 5, pp. 226, 252–253, 294–295)"
+clan: Banū Makhzūm
+father: "[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl ʿAmr b. Hishām]]"
+spouse:
+  - "[[Umm Ḥakīm bint al-Ḥārith]] ﵂"
+  - Qutaylah bint Qays (reported)
+children: ʿUmar (also called ʿAmr)
+death: "Martyred; at Ajnādayn according to the majority, or, it is also said, at al-Yarmūk or Marj al-Ṣuffar"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]] (against the Muslims)"
+  - "[[Ghazwat Uḥud|Uḥud]] (against the Muslims)"
+  - "[[Ghazwat al-Khandaq|al-Khandaq]] (against the Muslims)"
+  - "[[Ghazwat al-Yarmūk|al-Yarmūk]]"
+primary_source: "*al-Iṣābah*, no. 5654 (4:443–444), 4:488; 8:379–380; *Subul al-Hudā*, 4:50, 191–203, 377–385; 5:43–46, 193, 224–228, 252–253, 297; 6:13, 42; *al-Bidāyah*, 8:216; 9:481, 544–564, 601–611"
 ---
 
-# ʿIkrimah b. Abī Jahl (عكرمة بن أبي جهل المخزومي)
-*The Migrating Cavalier, The Cluster of Paradise, and the Legendary Hero of the Yarmūk Death-Pledge*
+# ʿIkrimah b. Abī Jahl (عكرمة بن أبي جهل)
+*The son of Abū Jahl who fought the Prophet ﷺ, then accepted Islam in the year of the Conquest and died a martyr*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī's ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]***, vol. 4, pp. 443–444 (entry no. 5654), and Imām Muḥammad b. Yūsuf al-Ṣāliḥī's ***[[Subul al-Hudā war-Rashād]]***, vol. 5, pp. 226, 252–253, 294–295.
+ʿIkrimah b. Abī Jahl al-Makhzūmī ﵁ was a Companion of [[Quraysh]] who, like his father [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], was among the fiercest opponents of the Messenger of Allāh ﷺ. He accepted Islam in the year of the [[Fatḥ Makkah|Conquest of Makkah]] after fleeing from it, fought the apostates and in Syria, and was martyred.[^i4.443][^b9.610]
 
----
+## Lineage and family
 
-## 1. Lineage & Early Enmity
-ʿIkrimah belonged to the aristocratic military house of **Banū Makhzūm**, the clan of Quraysh in charge of the cavalry (*al-aʿinnah*) and military armaments (*al-qubbah*) (*al-Iṣābah*, 4:443).
+He was ʿIkrimah b. Abī Jahl ʿAmr b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm al-Qurashī al-Makhzūmī.[^i4.443] His *kunyah* was Abū ʿUthmān, and in the Jāhiliyyah he was one of the chiefs, like his father.[^b9.610]
 
-- **Full Paternal Lineage**: ʿIkrimah b. Abī Jahl (whose name was ʿAmr) b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm al-Qurashī al-Makhzūmī (*al-Iṣābah*, 4:443).
-- **Consort**: He was married to his noble cousin **[[Umm Ḥakīm bint al-Ḥārith]]** bint Hishām al-Makhzūmiyyah ﵂ (*al-Iṣābah*, 4:443; 8:379).
-- **Pre-Islamic Belligerence**: Following in the footsteps of his father **[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]** ☠, ʿIkrimah was one of the fiercest adversaries of Islam, fighting against the Muslims at Badr (where his father was slain), commanding the left cavalry wing of Quraysh at Uḥud, and leading cavalry sorties at the Battle of the Trench (*al-Khandaq*) (*al-Iṣābah*, 4:443).
+His wife was [[Umm Ḥakīm bint al-Ḥārith]] b. Hishām b. al-Mughīrah al-Makhzūmiyyah ﵂.[^i8.379] He had a son, ʿUmar, also said to have been named ʿAmr, who accepted Islam with him;[^i4.488] ʿIkrimah left no descendants.[^i4.444]
 
----
+According to one report, the Prophet ﷺ had married Qutaylah bint Qays, sister of al-Ashʿath b. Qays, but she had not come to him, and he left instruction that she be given a choice. She chose to marry, and ʿIkrimah married her in Ḥaḍramawt.[^b8.216]
 
-## 2. The Flight from Makkah & Epiphany at Sea
-On 20 Ramaḍān 8 AH (**[[Fatḥ Makkah]]**), ʿIkrimah led the armed resistance at Khandamah against **[[Khālid b. al-Walīd]]** ﵁ (*Subul al-Hudā*, 5:226). When the defense shattered, knowing the Prophet ﷺ had issued an order for his execution, ʿIkrimah fled to the Red Sea coast to take a boat to Yemen (*al-Iṣābah*, 4:443; *Subul al-Hudā*, 5:252).
+## Against the Muslims
 
-### The Tempest & Sincerity (*Ikhlāṣ*)
-While on the open sea, a violent storm engulfed the vessel, threatening to capsize it. The sailors cried out to the passengers:
-> «أَخْلِصُوا! فَإِنَّ آلِهَتَكُمْ لَا تُغْنِي عَنْكُمْ هَاهُنَا شَيْئًا!»
-> *"Devote your worship sincerely to Allāh alone! For your idols cannot avail you anything here!"* (*al-Iṣābah*, 4:444).
+It is said that ʿIkrimah commanded the polytheists met by the [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|expedition of ʿUbaydah b. al-Ḥārith]] at Rābigh; other reports name Mikraz b. Ḥafṣ or Abū Sufyān, and [[al-Wāqidī]] holds that it was Abū Sufyān.[^s6.13]
 
-In that moment of existential truth, ʿIkrimah had an epiphany and declared to himself:
-> «وَاللَّهِ لَئِنْ لَمْ يُنَجِّنِي فِي الْبَحْرِ إِلَّا الْإِخْلَاصُ، لَا يُنَجِّينِي فِي الْبَرِّ غَيْرُهُ! اللَّهُمَّ إِنَّ لَكَ عَلَيَّ عَهْدًا إِنْ عَافَيْتَنِي مِمَّا أَنَا فِيهِ أَنْ آتِيَ مُحَمَّدًا حَتَّى أَضَعَ يَدِي فِي يَدِهِ، فَلَا أَجِدَنَّهُ إِلَّا عَفُوًّا كَرِيمًا!»
-> *"By Allāh, if nothing saves me upon the sea except sincerity (al-Ikhlāṣ), nothing shall save me upon dry land except it! O Allāh, I make a covenant with You: if You deliver me from this peril, I shall go to Muḥammad ﷺ and place my hand in his hand, and I shall surely find him forgiving and noble!"* (*al-Iṣābah*, 4:444).
+At [[Ghazwat Badr al-Kubrā|Badr]], after [[Muʿādh b. ʿAmr b. al-Jamūḥ]] ﵁ had struck Abū Jahl, ʿIkrimah struck Muʿādh on the shoulder and cut off his arm, which was left hanging by its skin.[^s4.50] At [[Ghazwat Uḥud|Uḥud]] he commanded the left wing of the polytheists' horse, [[Khālid b. al-Walīd]] having the right.[^s4.191] When most of the Muslim archers had left their post, he followed Khālid round with the horse, and they charged the archers who remained and killed them.[^s4.195] [[ʿAlī b. Abī Ṭālib]] ﵁ took on by himself a band in which ʿIkrimah was.[^s4.203] It is claimed, in a report of Ibn ʿUqbah, that he was among those who shared in buying the captive [[Khubayb b. ʿAdī|Khubayb]] ﵁ after [[Sariyyat al-Rajīʿ|al-Rajīʿ]].[^s6.42]
 
----
+At [[Ghazwat al-Khandaq|al-Khandaq]] he was among the chiefs who went out together to fight the Muslims.[^s4.377] He crossed the trench with Nawfal b. ʿAbdillāh, Ḍirār b. al-Khaṭṭāb, Hubayrah b. Abī Wahb and ʿAmr b. ʿAbd Wudd,[^s4.377] and he threw down his spear that day as he fled, leaving ʿAmr.[^s4.379] On the night of the Sabbath he was sent with men of Quraysh and [[Ghaṭafān]] to [[Banū Qurayẓah]].[^s4.385]
 
-## 3. The Intercession of Umm Ḥakīm & Prophetic Welcome
-In Makkah, his wife **[[Umm Ḥakīm bint al-Ḥārith]]** ﵂ embraced Islam, approached the Messenger of Allāh ﷺ, and pleaded: *«O Messenger of Allāh, ʿIkrimah has fled from you to Yemen fearing for his life; grant him safety, and may Allāh grant you safety!»* The Prophet ﷺ responded: *«He is granted safety (*huwa āmin*)»* (*al-Iṣābah*, 8:380; *Subul al-Hudā*, 5:252).
+At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he and al-Ḥakam b. al-ʿĀṣ declared that they needed no news of the Prophet ﷺ, who would not enter [[Makkah al-Mukarramah|Makkah]] that year while one of them remained.[^s5.43] ʿIkrimah hamstrung the camel of [[Khirāsh b. Umayyah]] ﵁; they meant to kill Khirāsh, but the Aḥābīsh protected him.[^s5.46] During the [[ʿUmrat al-Qaḍāʾ]], when [[Bilāl b. Rabāḥ|Bilāl]] ﵁ gave the dawn call to prayer from the roof of the Kaʿbah, ʿIkrimah said that Allāh had honoured Abū al-Ḥakam (his father) in that he did not hear this slave.[^s5.193]
 
-Umm Ḥakīm traversed the desert to Yemen, caught up with ʿIkrimah on the Tihāmah coast, and informed him of the Prophet's royal pardon.
+## The Conquest and his flight
 
-### «Marḥaban bi-al-Rākib al-Muhājir!»
-When ʿIkrimah reached the Prophet's presence in Makkah, the Messenger of Allāh ﷺ leapt up in sheer joy without his cloak (*wathaba ﷺ ilayhi farahan wa-mā ʿalayhi ridāʾ*) and welcomed him warmly:
-> «مَرْحَبًا بِالرَّاكِبِ الْمُهَاجِرِ!»
-> *"Welcome to the migrating cavalier!"* (*al-Iṣābah*, 4:444; *Subul al-Hudā*, 5:252).
+At the [[Fatḥ Makkah|Conquest]], ʿIkrimah, [[Ṣafwān b. Umayyah]] and [[Suhayl b. ʿAmr]] called for war on the Messenger of Allāh ﷺ and gathered men.[^s5.227] At al-Khandamah they barred Khālid's entry and shot arrows at his force.[^s5.228] ʿIkrimah later related that Khālid fell upon his company in the lower part of Makkah, and that he fled, meaning to throw himself into the sea and die wandering in the land rather than accept Islam.[^s5.252]
 
-ʿIkrimah pronounced the Shahādah, bowed his head, and asked: *«O Messenger of Allāh, ask Allāh to forgive me for every enmity I bore against you!»* The Prophet ﷺ supplicated: *«O Allāh, forgive ʿIkrimah for every enmity he waged against me and every step he took seeking to extinguish Your Light!»* ʿIkrimah wept and swore:
-> «وَاللَّهِ يَا رَسُولَ اللَّهِ، لَا أَدَعُ نَفَقَةً كُنْتُ أُنْفِقُهَا فِي الصَّدِّ عَنْ سَبِيلِ اللَّهِ إِلَّا أَنْفَقْتُ ضِعْفَيْهَا فِي سَبِيلِ اللَّهِ، وَلَا قِتَالًا كُنْتُ أُقَاتِلُهُ فِي الصَّدِّ عَنْ سَبِيلِ اللَّهِ إِلَّا قَاتَلْتُ ضِعْفَيْهِ فِي سَبِيلِ اللَّهِ!»
-> *"By Allāh, O Messenger of Allāh! I shall not leave any expenditure I spent opposing the path of Allāh except that I shall spend twice its amount in the path of Allāh, nor any battle I fought opposing the path of Allāh except that I shall fight twice as hard in the path of Allāh!"* (*Subul al-Hudā*, 5:253).
+The Messenger of Allāh ﷺ had given safety to the people except four men and two women,[^i4.444] and ʿIkrimah was among those he ordered killed.[^s5.224] ʿIkrimah heard that his blood had been declared forfeit, and went to al-Shuʿaybah,[^s5.252] the harbour of ships at Juddah.[^s5.297]
 
-### The Cluster of Paradise (*ʿIdhq fī al-Jannah*)
-The Prophet ﷺ had once told Umm al-Muʾminīn **[[Umm Salamah]]** ﵂: *«I was shown a fertile palm-cluster for Abū Jahl in Paradise.»* When ʿIkrimah embraced Islam, the Prophet ﷺ said: *«O Umm Salamah, this is it!»* (*al-Iṣābah*, 4:444). The Prophet ﷺ also strictly instructed his Companions: *«Do not insult his father, for insulting the dead harms the living without reaching the deceased!»* (*Subul al-Hudā*, 5:253).
+## His acceptance of Islam
 
----
+Umm Ḥakīm had accepted Islam on the day of the Conquest.[^i8.380] She told the Prophet ﷺ that ʿIkrimah had fled to Yemen, fearing that he would kill him, and asked safety for him. The Prophet ﷺ said, "He is safe", and she went out to seek him with his permission.[^s5.252][^i8.380] On the way a Byzantine slave who was with her tried to seduce her; she kept him hoping until they reached a clan of ʿAkk, whose help she sought, and they bound him.[^s5.252]
 
-## 4. Jihād Across Arabia & The Riddah Wars
-The Prophet ﷺ appointed ʿIkrimah as collector of the zakāt of Hawāzin (*al-Iṣābah*, 4:443).
+At sea a violent storm struck ʿIkrimah's ship. He called on [[al-Lāt]] and al-ʿUzzā, and the people of the ship told him to be sincere, for his gods would avail him nothing there.[^s5.252] He then said: "By Allāh, if nothing but sincerity saves me at sea, nothing else will save me on land. O Allāh, I owe You a pledge: if You deliver me from what I am in, I will go to Muḥammad and put my hand in his, and I shall surely find him forgiving and generous."[^i4.444] In another report, Umm Ḥakīm overtook him as he boarded a ship, where a sailor kept telling him to be sincere and say that there is no god but Allāh. ʿIkrimah answered that it was from this very thing that he had fled, then reflected that even the sailors knew it, and Allāh changed his heart.[^s5.252]
 
-During the caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁, ʿIkrimah was dispatched at the head of a major army to quell the apostasy rebellions in Oman, Mahrah, and Yemen, securing complete victory and returning the south of Arabia to the fold of Islam (*al-Iṣābah*, 4:443).
+Umm Ḥakīm told him that she had come from the most dutiful and best of people and had obtained safety for him, and he returned with her. On hearing what she had suffered from the slave, he killed him, not yet being a Muslim.[^s5.253] When he sought to lie with her, she refused because he was an unbeliever and she a Muslim, and he said that what had kept her from him must be a great matter.[^s5.253]
 
----
+The Prophet ﷺ told his Companions that ʿIkrimah was coming as a believer and an emigrant, and that they should not revile his father, for reviling the dead hurts the living and does not reach the dead.[^s5.253] When he saw ʿIkrimah, he sprang up to him for joy, without his cloak.[^s5.253] ʿIkrimah stood before him with his veiled wife and asked whether he had truly been given safety, and the Prophet ﷺ confirmed it. He asked what the Prophet ﷺ called to, and was told of the testimony of faith, prayer, *zakāh* and the other qualities of Islam. ʿIkrimah replied that he called only to good, and that even before his call he had been the most truthful and dutiful among them. He then bore witness that there is no god but Allāh and that Muḥammad is the Messenger of Allāh ﷺ, which gladdened the Prophet ﷺ. Asking to be taught the best thing he could say, he was told to call Allāh and those present to witness that he was a Muslim, a fighter in Allāh's way and an emigrant.[^s5.253]
 
-## 5. The Battle of Yarmūk & The Death-Pledge (*Bayʿat al-Mawt*)
-In 15 AH, during the caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, ʿIkrimah commanded a major division (*kurdūs*) at the monumental **Battle of Yarmūk** against the Byzantine Empire (*al-Iṣābah*, 4:443).
+The Prophet ﷺ is reported to have greeted him: "Welcome, welcome to the emigrating rider." The chain of this report is disconnected,[^i4.444b] though the story of his coming is also transmitted with a connected chain.[^i4.444c] [[Umm Salamah]] ﵂ related that the Prophet ﷺ had said he saw a cluster of dates belonging to Abū Jahl in Paradise, and when ʿIkrimah accepted Islam he said, "Umm Salamah, this is it."[^i4.444d] In the year of his own death the Prophet ﷺ put him over the *ṣadaqāt* (alms) of [[Banū Hawāzin|Hawāzin]].[^i4.443t]
 
-When the massive Byzantine assault threatened to overwhelm the Muslim vanguard, ʿIkrimah unsheathed his sword, broke its scabbard, and shouted:
-> «قَاتَلْتُ رَسُولَ اللَّهِ ﷺ فِي كُلِّ مَوْطِنٍ، وَأَفِرُّ مِنْكُمُ الْيَوْمَ؟! مَنْ يُبَايِعُ عَلَى الْمَوْتِ؟!»
-> *"I fought the Messenger of Allāh ﷺ in every battle, and shall I flee from you today?! Who will swear allegiance with me unto death?!"* (*al-Iṣābah*, 4:443).
+## After the Prophet ﷺ
 
-**Four hundred Muslim warriors** surged forward to pledge their lives under his banner, including his uncle al-Ḥārith b. Hishām and **Ḍirār b. al-Azwar**. They charged directly into the center of the Roman phalanx, fighting furiously and shattering the Byzantine line until the enemy routed (*al-Iṣābah*, 4:443).
+[[Abū Bakr al-Ṣiddīq]] ﵁ sent ʿIkrimah against Musaylimah, with [[Shuraḥbīl b. Ḥasanah]] following him. Wishing to win the victory alone, ʿIkrimah engaged before Shuraḥbīl arrived and suffered a reverse. Abū Bakr blamed him for his haste and ordered him to join Ḥudhayfah and ʿArfajah for ʿUmān, then to go on to Mahrah, Yemen and Ḥaḍramawt, where he was to join al-Muhājir b. Abī Umayyah.[^b9.481] Abū Bakr appointed him over ʿUmān when its people apostatised, and he overcame them.[^b9.610]
 
-### Martyrdom & The Altruism of Water (*Īthār*)
-ʿIkrimah and his companions fell covered in mortal wounds. When water was brought to ʿIkrimah as he lay dying on the battlefield, he looked over and saw al-Ḥārith b. Hishām gazing at it; he refused to drink and commanded: *«Give it to al-Ḥārith!»* When it reached al-Ḥārith, he saw ʿAyyāsh b. Abī Rabīʿah looking at it, and passed it to him. By the time the water reached ʿAyyāsh, he had breathed his last; the water bearer ran back to al-Ḥārith and ʿIkrimah, only to find that both had joined their companion in martyrdom.
+He then went to Syria.[^b9.610] Abū Bakr sent him among the reinforcements for Khālid b. Saʿīd; when Khālid fled after Marj al-Ṣuffar, ʿIkrimah stood firm and remained a support for those who made for him.[^b9.544][^b9.545] He stood at the edge of Syria with six thousand men as a reserve.[^b9.547]
 
-ʿIkrimah left no surviving descendants (*wa-lam yuʿqib ʿIkrimah*) (*al-Iṣābah*, 4:444).
+At [[Ghazwat al-Yarmūk|al-Yarmūk]] he commanded one of the squadrons.[^i4.443] Khālid b. al-Walīd ordered him and al-Qaʿqāʿ b. ʿAmr, on the two flanks of the centre, to open the fighting, and they advanced reciting *rajaz* and calling for single combat.[^b9.558] When the Byzantines drove the Muslims from their positions, the defending troop under ʿIkrimah and al-Ḥārith b. Hishām held.[^b9.564] ʿIkrimah cried, "I fought the Messenger of Allāh ﷺ on many fields, and shall I flee from you today?" and called for a pledge to death. His uncle [[al-Ḥārith b. Hishām]] ﵁ and Ḍirār b. al-Azwar pledged to him among four hundred of the leading Muslims and horsemen, and they fought before Khālid's tent until wounds disabled them all.[^b9.561] In another version of the same report, all of them were killed except Ḍirār; it places this in the year 15, in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i4.443s]
 
----
+It is said that no sin of his was known after he accepted Islam; he used to kiss the *muṣḥaf* and weep, saying, "The speech of my Lord, the speech of my Lord." Al-Shāfiʿī judged that his service in Islam was praiseworthy.[^b9.611]
 
-## 6. References
-1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 443–444, entry no. 5654 (*ʿIkrimah b. Abī Jahl al-Makhzūmī*).
-2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 226 (*Dhikr dukhūlihi ﷺ Makkah*); pp. 252–253 (*Dhikr Islām ʿIkrimah b. Abī Jahl*); pp. 294–295.
-3. al-Wāqidī, *Kitāb al-Maghāzī*, and Sayf b. ʿUmar, *Kitāb al-Futūḥ* (narrative of the death-pledge at Yarmūk).
+## Death
+
+ʿIkrimah was martyred, but the place is disputed.[^i4.443]
+
+- **Ajnādayn.** This is the view of the majority, and al-Wāqidī said that there was no disagreement about it among his companions.[^i4.443] It is also the view of ʿUrwah.[^b9.611] The battle of Ajnādayn is dated to Jumādā al-Ūlā of the year 13, and ʿIkrimah's uncle Salamah b. Hishām was also among those martyred there.[^b9.603]
+- **Al-Yarmūk.** [[Ibn Isḥāq]] and al-Zubayr b. Bakkār held that he was killed there in the caliphate of ʿUmar.[^i4.443] In one report he was found with some seventy blows and thrusts.[^b9.611] According to Sayf, after the victory ʿIkrimah and his son ʿUmar were brought wounded to Khālid, who laid their heads on his thigh and shin and wiped their faces.[^i4.488]
+- **Marj al-Ṣuffar.** It is also said that he was killed there, in the caliphate of Abū Bakr.[^i4.443]
+
+Umm Ḥakīm, who had gone out with him on the campaign against the Romans, was afterwards married by Khālid b. Saʿīd b. al-ʿĀṣ.[^i8.379]
+
+## References
+
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*.
+
+[^s4.50]: *Subul al-Hudā*, 4:50.
+[^s4.191]: *Subul al-Hudā*, 4:191.
+[^s4.195]: *Subul al-Hudā*, 4:195.
+[^s4.203]: *Subul al-Hudā*, 4:203.
+[^s4.377]: *Subul al-Hudā*, 4:377.
+[^s4.379]: *Subul al-Hudā*, 4:379, from Ibn Hishām.
+[^s4.385]: *Subul al-Hudā*, 4:385.
+[^s5.43]: *Subul al-Hudā*, 5:43.
+[^s5.46]: *Subul al-Hudā*, 5:46.
+[^s5.193]: *Subul al-Hudā*, 5:193.
+[^s5.224]: *Subul al-Hudā*, 5:224.
+[^s5.227]: *Subul al-Hudā*, 5:227, from Ibn Isḥāq and al-Wāqidī.
+[^s5.228]: *Subul al-Hudā*, 5:228.
+[^s5.252]: *Subul al-Hudā*, 5:252, from al-Wāqidī, al-Bayhaqī and others.
+[^s5.253]: *Subul al-Hudā*, 5:253.
+[^s5.297]: *Subul al-Hudā*, 5:297.
+[^s6.13]: *Subul al-Hudā*, 6:13.
+[^s6.42]: *Subul al-Hudā*, 6:42.
+[^i4.443]: *al-Iṣābah*, no. 5654 (4:443).
+[^i4.443t]: *al-Iṣābah*, no. 5654 (4:443), from al-Ṭabarī.
+[^i4.443s]: *al-Iṣābah*, no. 5654 (4:443), from Sayf's *al-Futūḥ*.
+[^i4.444]: *al-Iṣābah*, no. 5654 (4:444).
+[^i4.444b]: *al-Iṣābah*, no. 5654 (4:443–444), from al-Tirmidhī.
+[^i4.444c]: *al-Iṣābah*, no. 5654 (4:444), from al-Dāraquṭnī, al-Ḥākim and Ibn Mardawayh.
+[^i4.444d]: *al-Iṣābah*, 4:444.
+[^i4.488]: *al-Iṣābah*, 4:488.
+[^i8.379]: *al-Iṣābah*, 8:379.
+[^i8.380]: *al-Iṣābah*, 8:380.
+[^b8.216]: *al-Bidāyah wa-l-Nihāyah*, 8:216, from Abū ʿUbaydah.
+[^b9.481]: *al-Bidāyah wa-l-Nihāyah*, 9:481.
+[^b9.544]: *al-Bidāyah wa-l-Nihāyah*, 9:544, from Ibn Jarīr.
+[^b9.545]: *al-Bidāyah wa-l-Nihāyah*, 9:545.
+[^b9.547]: *al-Bidāyah wa-l-Nihāyah*, 9:547.
+[^b9.558]: *al-Bidāyah wa-l-Nihāyah*, 9:557–558.
+[^b9.561]: *al-Bidāyah wa-l-Nihāyah*, 9:561, from Sayf b. ʿUmar.
+[^b9.564]: *al-Bidāyah wa-l-Nihāyah*, 9:564.
+[^b9.603]: *al-Bidāyah wa-l-Nihāyah*, 9:601–603.
+[^b9.610]: *al-Bidāyah wa-l-Nihāyah*, 9:610.
+[^b9.611]: *al-Bidāyah wa-l-Nihāyah*, 9:611.

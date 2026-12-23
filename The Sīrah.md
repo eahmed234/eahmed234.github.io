@@ -378,7 +378,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[ʿAmr b. Sālim al-Khuzāʿī]] ﵁ — *Chieftain of Banū Kaʿb, reciter of the stirring plea of al-Watīr, and standard-bearer of Khuzāʿah*
 - [[Abū Quḥāfah]] ﵁ — *Venerable father of Abū Bakr al-Ṣiddīq who embraced Islam on the Day of Conquest and first whose hair was dyed in Islam*
 - [[Suhayl b. ʿAmr]] ﵁ — *Khaṭīb Quraysh, negotiator of al-Ḥudaybiyah, eloquent orator who held Makkah to Islam upon the Prophet's death; died, on the more common view, in the plague of ʿAmwās*
-- [[ʿIkrimah b. Abī Jahl]] ﵁ — *The repentant cavalier welcomed as 'al-Rākib al-Muhājir' who led the historic 400-strong death pledge at Yarmūk*
+- [[ʿIkrimah b. Abī Jahl]] ﵁ — *Son of Abū Jahl who accepted Islam after the Conquest of Makkah and was martyred after the Prophet's ﷺ death*
 - [[Qays b. Saʿd b. ʿUbādah]] ﵁ — *Prophetic security commander, knight of the Anṣār, and standard-bearer of Fatḥ Makkah*
 - [[Ṣafwān b. Umayyah]] ﵁ — *Chieftain of Banū Jumaḥ who provided 100 coats of mail as a guaranteed loan for Ḥunayn and embraced Islam at Jiʿrānah*
 - [[Hind bint ʿUtbah]] ﵂ — *Noble matron of Banū ʿAbd Shams, mother of Muʿāwiyah, and eloquent voice of the women's pledge on Mount al-Ṣafā*
