@@ -395,7 +395,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Jahjāh b. Saʿīd al-Ghifārī]] ﵁ — *Veteran of the Tree whose dispute at the well of al-Muraysīʿ led to the repudiation of Jāhiliyyah calls*
 
 ### Companions of al-Ṭāʾif & The Envoys
-- [[Abū Bakrah al-Thaqafī]] ﵁ — *Freedman of the Prophet ﷺ who scaled down the ramparts of al-Ṭāʾif with a pulley rope*
+- [[Abū Bakrah al-Thaqafī]] ﵁ — *Freedman of the Prophet ﷺ who came down from the fortress of al-Ṭāʾif by a pulley*
 - [[Mālik b. ʿAwf al-Naṣrī]] ﵁ — *Supreme commander of Hawāzin at Ḥunayn who embraced Islam, received 100 camels, and besieged Thaqīf*
 
 ### Knights & Champions of Dhī Qarad

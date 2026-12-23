@@ -1490,3 +1490,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Bakrah al-Thaqafī
 - 2026-12-23 · ledger · I6.369.03 — the report is printed «عن أبي بكر» although its speaker calls himself Nufayʿ b. Masrūḥ; reading taken: "from Abū Bakr (so printed)", noted as evidently Abū Bakrah
 - 2026-12-23 · ledger · I6.369.04 — «وقيل اسمه مسروح» does not say outright whose name; reading taken: the name of the man of the entry
+- 2026-12-23 · rewrite · S11.409.01 — «والصحيح نافع بن الحارث» (perhaps a slip for Nufayʿ); reading taken: the note does not report this preference
