@@ -1005,3 +1005,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.372.11 — «وفي رواية مجاهد عمن روى» is an unclear chain; reading taken: Mujāhid from an unnamed narrator
 - 2026-12-23 · ledger · S2.377.12 — on which scribe of the document the Prophet ﷺ prayed; reading taken: no scribe named
 - 2026-12-23 · ledger · S2.379.05 — sense of «ما يدخل عليك أحد»; reading taken: rendered literally, not to be used
+- 2026-12-23 · ledger · S2.393.07 — print «ابن عمة عبد الله بن أبي ربيعة», possibly «ابن عمه»; reading taken: "cousin", side not to be used (S2.393.10 «وأبي … إن يرسله» read as «وأبى … أن»)
+- 2026-12-23 · ledger · S2.397.08 — the print does not show which statement of Ibn Kathīr's about Jaʿfar is objected to; reading taken: the objection reported without saying what it is about
+- 2026-12-23 · ledger · S2.403.04 — print «عبد الله بن غافل» with no «مسعود»; reading taken: as printed
