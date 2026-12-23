@@ -1113,3 +1113,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.108.10 — the Prophet's ﷺ quotation closes before Jaʿfar's first-person account; reading taken: the account is Jaʿfar's words as told in the same report
 - 2026-12-23 · ledger · S11.109.04 — «أراهم … في النوم» and «في الصحيح» look misprinted; reading taken: they were shown to him in sleep, no claim that the report is in a Ṣaḥīḥ
 - 2026-12-23 · ledger · S11.111.07 — «الكور [العامة]» is probably for «العمامة»; reading taken: kūr left untranslated
+- 2026-12-23 · ledger · S4.108.01 — a list of Badr men gives ʿAbdullāh b. Jaʿfar a share «لغيبته بالحبشة», where 4:96 says this of Jaʿfar; reading taken: as printed
+- 2026-12-23 · ledger · I8.268.01 — Fāṭimah bint Asad is printed «والد علي وإخوته»; reading taken: mother of ʿAlī and his brothers
