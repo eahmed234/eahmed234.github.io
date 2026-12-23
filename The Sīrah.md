@@ -278,7 +278,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Saʿd b. al-Rabīʿ]] ﵁ — *Naqīb of Khazraj & Altruist of the Muʾākhāh*
 - [[Asʿad b. Zurārah]] ﵁ — *Abū Umāmah, Naqīb of the Banū al-Najjār*
 - [[Jābir b. ʿAbdillāh]] ﵄ — *Devoted Scholar-Warrior & Witness of the Tree*
-- [[Zayd b. Thābit]] ﵁ — *Chief Scribe of Revelation & Compiler of the Qurʾān*
+- [[Zayd b. Thābit]] ﵁ — *Scribe of the revelation and collector of the Qurʾān*
 - [[Ubayy b. Kaʿb]] ﵁ — *Sayyid al-Qurrāʾ & Scribe of Revelation*
 - [[Anas b. Mālik]] ﵁ — *Khādim Rasūlillāh for Ten Years*
 - [[Kaʿb b. Mālik]] ﵁ — *Shāʿir al-Islām & Penitent of Tabūk*

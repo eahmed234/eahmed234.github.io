@@ -2,7 +2,7 @@
 
 - pages read: Ṣaḥīḥ al-Bukhārī nos. 617, 2831, 4592, 4594, 4990; Ṣaḥīḥ Muslim nos. 381, 1092, 1480, 1898, 2942 (the parts naming him).
 - taḥqīq: the editor's notes are not ledgered.
-- feeds: ʿAbdullāh b. Umm Maktūm
+- feeds: ʿAbdullāh b. Umm Maktūm, Zayd b. Thābit
 - skipped: isnāds; the rest of Muslim nos. 1480 and 2942. Nos. 622, 380, 3924, 3925 are ledgered elsewhere.
 - unsettled: M2942.01 (his name printed «عبد الله بن عمرو بن أم مكتوم»).
 
