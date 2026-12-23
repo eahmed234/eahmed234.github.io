@@ -9,61 +9,113 @@ type: person
 tags:
   - person
   - sahabi
-  - 9-ah
-  - amir
   - madinan_era
   - unverified
 kunya: "Abū Ṭarīf"
-tribal_affiliation: "Banū Ṭayyiʾ (Kahlan / Qaḥṭān)"
-role: "Chieftain of Ṭayyiʾ, Son of the Legendary Philanthropist Ḥātim al-Ṭāʾī, Steadfast Anti-Apostasy Leader, and Veteran Commander of Iraq"
-death: "68 AH / 687 CE (al-Kūfah, aged 120 or 180 years)"
-primary_source: "*al-Iṣābah*, 4:388–389 (no. 5491); *Subul al-Hudā*, 6:218–219"
+father: "Ḥātim al-Ṭāʾī"
+tribe: "Ṭayyiʾ"
+siblings: "Saffānah bint Ḥātim (sister)"
+children: "Asadah and ʿAmrah (daughters)"
+role: "Head of his people among Ṭayyiʾ"
+battles:
+  - "Conquest of al-ʿIrāq"
+  - "[[Waqʿat Ṣiffīn|Ṣiffīn]]"
+death: "68 or 69 AH"
+death_place: "al-Kūfah"
+primary_source: "*al-Iṣābah*, 4:388–390 (no. 5491); *Subul al-Hudā*, 6:376–380"
 ---
 
 # ʿAdī b. Ḥātim al-Ṭāʾī (عدي بن حاتم الطائي)
-*Abū Ṭarīf al-Ṭāʾī — Paramount chieftain of Ṭayyiʾ, son of the legendary Ḥātim al-Ṭāʾī, recipient of prophetic prophecies regarding the security of the pilgrim caravan and the treasures of Chosroes, and champion of the conquest of Iraq*
+*Abū Ṭarīf, son of Ḥātim al-Ṭāʾī and head of his people, a Christian who came to the Prophet ﷺ and held to Islam through the Riddah*
 
-## 1. Lineage & Background
+**ʿAdī b. Ḥātim al-Ṭāʾī** ﵁, Abū Ṭarīf, was the son of Ḥātim, famous for his generosity.[^i4.388] A Christian and the head of his people, he came to the Prophet ﷺ in [[al-Madīnah al-Munawwarah|Madīnah]] and became Muslim.[^i4.388][^i4.389] He remained firm in his Islam during [[Ḥurūb al-Riddah|the Riddah]], brought the ṣadaqah of his people to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, took part in the conquest of al-ʿIrāq and fought beside [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i4.388]
 
-**ʿAdī b. Ḥātim b. ʿAbdillāh b. Saʿd b. al-Ḥashraj b. Imriʾ al-Qays b. ʿAdī al-Ṭāʾī**, known by his kunya **Abū Ṭarīf**, was the son of **Ḥātim al-Ṭāʾī**, the most renowned figure of hospitality and generosity in pre-Islamic Arabian history (*al-Iṣābah*, 4:388). 
+## Name and family
 
-Before Islam, ʿAdī inherited the chieftainship of his tribe, adhered to the Christian faith (*kāna naṣrāniyyan*), and received the customary fourth-share of tribal spoils (**al-mirbāʿ**) (*al-Iṣābah*, 4:388, 389). When Islam spread, ʿAdī held deep aversion to the new faith and fled to the Byzantine borderlands in Syria when **[[Sariyyat al-Fuls]]** arrived at Jabal Ṭayyiʾ in 9 AH (*al-Iṣābah*, 4:388–389; *Subul al-Hudā*, 6:218).
+He was ʿAdī b. Ḥātim b. ʿAbdillāh b. Saʿd b. al-Ḥashraj b. Imriʾ al-Qays b. ʿAdī b. Akhzam b. Abī Akhzam b. Rabīʿah b. Jarwal b. Thuʿal b. ʿAmr b. al-Ghawth b. Ṭayyiʾ al-Ṭāʾī.[^s6.378] His sister was Saffānah bint Ḥātim.[^s6.218][^s6.379] He left descendants only through his two daughters, Asadah and ʿAmrah; the line of Ḥātim continued through Ḥātim's son ʿAbdullāh.[^s6.379]
 
-## 2. Emancipation of His Sister & Acceptance of Islam
+## Before Islam
 
-Following the demolition of the idol of al-Fuls, the Prophet ﷺ honorably emancipated ʿAdī's captive sister, **Saffānah bint Ḥātim**, providing her camel transport to rejoin ʿAdī in Syria (*Subul al-Hudā*, 6:218). 
+ʿAdī later said that no Arab had disliked the Messenger of Allāh ﷺ more than he did when he first heard of him. He was a man of standing and a Christian, a king among his people, and he took from them the *mirbāʿ*,[^s6.376] the quarter of the booty that chiefs took in the Jāhiliyyah.[^s6.379]
 
-Moved by her vivid report of the Prophet's unparalleled mercy and modesty, ʿAdī journeyed without safe-conduct or treaty (*bi-ghayri amānin wa-lā kitāb*) directly into the presence of the Messenger of Allāh ﷺ in Madīnah (*al-Iṣābah*, 4:388, 389).
+He told an Arab servant who herded his camels to keep some tractable, fat ones ready nearby and to warn him when an army of Muḥammad entered the land. When the servant reported that he had seen the banners of Muḥammad's armies, ʿAdī set off with his family and children to join his fellow Christians in al-Shām, taking the road of al-Jawshiyyah. He left a daughter of Ḥātim behind in the settlement.[^s6.376] He went on to the farthest part of the land, next to the Romans, and came to dislike that place even more than he had disliked the first.[^s6.376]
 
-When ʿAdī entered the Prophet's Mosque, the Prophet ﷺ rose, took ʿAdī warmly by the hand, and began walking him to his home (*al-Iṣābah*, 4:389). Along the path, an elderly woman and an impoverished child approached the Prophet ﷺ asking for assistance; the Messenger of Allāh ﷺ patiently stood with them until he fulfilled their need (*al-Iṣābah*, 4:389). ʿAdī reflected to himself: *"By Allāh, this is not the manner of an earthly king!"* (*al-Iṣābah*, 4:389).
+## His sister's captivity
 
-Upon reaching his humble dwelling, the Prophet ﷺ offered ʿAdī a leather cushion stuffed with palm fiber to sit upon while he himself sat upon the bare floor (*al-Iṣābah*, 4:389). The Prophet ﷺ then addressed ʿAdī's unvoiced spiritual reservations:
-> «يا عديّ، أسلم تسلم... أنا أعلم بدينك منك، ألست ترأس قومك؟ ألست تأكل المرباع؟ فإنّ ذلك لا يحلّ لك في دينك»
-> *"O ʿAdī, submit in Islam and you shall be safe... I know your religion better than you do! Are you not the chieftain of your people? Do you not consume the fourth of tribal spoils (al-mirbāʿ)? Verily, that is not permissible for you according to your own Christian faith!"* (*al-Iṣābah*, 4:389).
+ʿAdī's sister was among the captives taken by [[Sariyyat al-Fuls]].[^s6.218] She was brought to the Prophet ﷺ with the captives of Ṭayyiʾ and held in an enclosure at the door of the mosque. When the Prophet ﷺ passed, she rose to him.[^s6.376] In a report from ʿAlī, she asked to be released, saying that she was the daughter of her people's chief, who used to protect what had to be protected, free the captive and feed the hungry.[^s6.376] The Prophet ﷺ answered that these were truly the qualities of the believers, and that had her father been a Muslim they would have asked mercy for him. He ordered her release, because her father had loved noble character and Allāh loves noble character.[^s6.377]
 
-## 3. The Three Great Prophetic Portents
+In another report she told him that her father had perished and that the one who would come for her was gone. When she named him as ʿAdī, the Prophet ﷺ called him the man who had fled from Allāh and His Messenger, and went on. The same words passed between them the next day. The day after, a man behind him, who she learned was [[ʿAlī b. Abī Ṭālib|ʿAlī]], signalled to her to speak; the Prophet ﷺ granted her request and asked her not to leave until she found someone of her people whom she trusted. When such a party came, he gave her clothes, a mount and money for the journey, and she travelled to al-Shām.[^s6.377]
 
-The Prophet ﷺ observed that ʿAdī was hesitant because the Muslims appeared impoverished and surrounded by hostile nations (*al-Iṣābah*, 4:389). The Messenger of Allāh ﷺ said:
-> «يوشك أن تخرج الظّعينة من الحيرة بغير جواز حتّى تطوف بالبيت، ولتفتحنّ علينا كنوز كسرى بن هرمز، وليفيضنّ المال حتّى يهمّ الرّجل من يقبل صدقته»
-> *"Soon shall come a day when a woman traveler will ride out alone from al-Ḥīrah in Iraq without any armed escort until she circumambulates the Kaʿbah in total peace; and the treasures of Chosroes son of Hormizd shall surely be opened to us; and wealth shall overflow until a man will be anxious to find anyone willing to accept his charity!"* (*al-Iṣābah*, 4:389).
+There she reproached ʿAdī for cutting the ties of kinship: he had carried off his own family and left his father's daughter behind. He asked her opinion of the man, and she advised him to go to him quickly. If he was a prophet, whoever reached him first would have the merit; if he was a king, ʿAdī, being who he was, would not be humbled.[^s6.377] ʿAdī judged this sound advice.[^s6.377]
 
-Hearing these miraculous disclosures, ʿAdī accepted Islam wholeheartedly (*al-Iṣābah*, 4:388, 389). In his old age in Kūfah, ʿAdī used to recount:
-> «فرأيت اثنتين: الظعينة، وكنت في أول خيل أغارت على كنوز كسرى، وأحلف باللَّه لتجيئنّ الثالثة!»
-> *"I lived to witness two of them with my own eyes: the solitary woman riding from al-Ḥīrah to Makkah in absolute safety, and I myself rode in the very first cavalry squadron that stormed the treasures of Chosroes; and I swear by Allāh, the third prophecy shall surely come to pass!"* (*al-Iṣābah*, 4:389).
+## His coming to the Prophet ﷺ
 
-## 4. Steadfastness during the Riddah & Conquest of Iraq
+ʿAdī also explained that he had decided that if he went to the man, a liar would not escape his notice, and if he was truthful he would follow him.[^i4.389] Having heard of the good character to which the Prophet ﷺ called and of the people who had gathered to him, he set out for Madīnah.[^s6.377] He arrived with no guarantee of safety and no letter. The people craned to look at him, saying that this was ʿAdī b. Ḥātim,[^i4.389] and he found the Prophet ﷺ in his mosque.[^s6.377]
 
-When the apostasy erupted across Arabia after the death of the Prophet ﷺ, ʿAdī b. Ḥātim stood firm upon the Sunnah (*thabata ʿalā Islāmihi fī al-riddah*) (*al-Iṣābah*, 4:388). He gathered the full zakāt of Ṭayyiʾ and personally brought it to [[Abū Bakr al-Ṣiddīq]] ﵁ in Madīnah, being the very first tribal chieftain to present the zakāt of his people during the crisis (*al-Iṣābah*, 4:388).
+The Prophet ﷺ rose, took him by the hand and led him towards his house.[^i4.389] On the way a weak old woman stopped him, and he stood a long while as she told him her need; ʿAdī said to himself that this was no king.[^s6.377] At the house the Prophet ﷺ gave him a leather cushion stuffed with palm fibre,[^s6.377] and himself sat on the ground.[^s6.378]
 
-When ʿAdī later visited **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ during his Caliphate, ʿUmar honored him lavishly, proclaiming before the assembly:
-> «نعم، آمنت إذ كفروا، وعرفت إذ أنكروا، ووفيت إذ غدروا، وأقبلت إذ أدبروا! إنّ أول صدقة بيضت وجوه أصحاب رسول اللَّه صلى الله عليه وآله وسلم صدقة طيِّئ!»
-> *"Indeed, you believed when others disbelieved; you recognized the truth when others denied it; you fulfilled your covenant when others betrayed; and you advanced when others turned their backs! Verily, the first charity that brightened the faces of the Companions of the Messenger of Allāh ﷺ was the zakāt of Ṭayyiʾ!"* (*al-Iṣābah*, 4:388).
+He told ʿAdī to accept Islam and he would be safe. When ʿAdī answered that he had a religion, the Prophet ﷺ said that he knew ʿAdī's religion better than ʿAdī did: ʿAdī headed his people and took the *mirbāʿ*, which was not lawful for him in his own religion.[^i4.389] ʿAdī then knew that this was a sent prophet, who knew what others did not.[^s6.378] The Prophet ﷺ asked whether he knew of any god besides Allāh, or of anything greater than Allāh, and ʿAdī said no. He said that the Jews were under Allāh's anger and the Christians astray.[^i4.389]
 
-ʿAdī participated as a leading commander throughout the conquest of Iraq under [[Khālid b. al-Walīd]] ﵁ and [[Saʿd b. Abī Waqqāṣ]] ﵁, fighting with valor at al-Qādisiyyah and al-Madāʾin (*al-Iṣābah*, 4:388). He subsequently settled in al-Kūfah, stood steadfast with **[[ʿAlī b. Abī Ṭālib]]** ﵁ at the Battle of Ṣiffīn, and lived to a venerable age of over 120 years, dying in al-Kūfah around 68 AH (*al-Iṣābah*, 4:388). ʿAdī was renowned for his profound devotion to prayer, stating: *"Never was the prayer established since I accepted Islam except that I was already in a state of ritual purity (*wuḍūʾ*)"* (*al-Iṣābah*, 4:388).
+He suggested that what held ʿAdī back was the want he saw among the Muslims and the way people were united against them.[^i4.389] ʿAdī became Muslim and saw the face of the Messenger of Allāh ﷺ light up with joy.[^s6.378]
 
----
+## What the Prophet ﷺ foretold
+
+ʿAdī was with the Prophet ﷺ when one man came to complain of want and another of highway robbery. The Prophet ﷺ asked whether he had seen al-Ḥīrah, and ʿAdī said that he had only been told of it. The Prophet ﷺ said that if ʿAdī lived long, he would see a woman in her litter travel from al-Ḥīrah and go round the Kaʿbah, fearing none but Allāh; that the treasures of Kisrā b. Hurmuz would be opened; and that a man would take out a handful of gold or silver and find no one to accept it.[^bukh3595] In another report, he said that it would be only a little while before the caravan went out to [[Makkah al-Mukarramah|Makkah]] without a guard.[^bukh1413]
+
+ʿAdī said that he saw the woman travel from al-Ḥīrah to the Kaʿbah, and that he was among those who opened the treasures of Kisrā. He told his listeners that if they lived long they would see what the Prophet ﷺ had said about the man with the handful.[^bukh3595]
+
+## The white thread and the black
+
+When the words "until the white thread becomes distinct to you from the black thread" ([[Sūrat al-Baqarah|al-Baqarah]] 187) were revealed, ʿAdī put a black cord and a white cord under his pillow. He could not tell them apart in the night, and in the morning he told the Messenger of Allāh ﷺ, who explained that the verse meant the blackness of night and the whiteness of day.[^bukh1916] In another report the Prophet ﷺ remarked that his pillow was wide indeed if the white thread and the black were under it.[^bukh4509][^musl1090] ʿAdī also asked the Prophet ﷺ about matters of hunting.[^i4.388]
+
+## After the Prophet ﷺ
+
+ʿAdī and his people remained firm in Islam when the Arabs apostatised.[^s2.210] His ṣadaqah reached Madīnah by night, along with that of Ṣafwān and al-Zibriqān, sixty nights after the death of the Prophet ﷺ.[^b9.444]
+
+He came to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ in a delegation. ʿUmar was calling the men one after another by name, and ʿAdī asked whether the Commander of the Believers did not know him. ʿUmar replied that he did: ʿAdī had become Muslim when others disbelieved, come forward when they turned back, kept faith when they betrayed, and recognised the truth when they denied it. ʿAdī said that in that case he did not mind.[^bukh4394] In another report ʿUmar told him that the first ṣadaqah to brighten the face of the Messenger of Allāh ﷺ and the faces of his Companions was that of Ṭayyiʾ, which ʿAdī had brought to him.[^musl2523]
+
+He took part in the conquest of al-ʿIrāq.[^i4.388] [[Khālid b. al-Walīd]] ﵁ sent him and ʿĀṣim b. ʿAmr ahead on the march there, each with a guide, one a day before the other,[^b9.515] and at al-Madhār ʿAdī killed Qubādh.[^b9.517] He was also present at the conquest of al-Madāʾin.[^s2.210]
+
+He then settled in al-Kūfah.[^i4.388] When [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ was killed, ʿAdī remarked that no two she-goats would butt over his killing.[^b10.553] He was among the well-known chiefs who joined ʿAlī at Dhū Qār on the way to al-Baṣrah,[^b10.448] was present with him at his wars,[^s6.378] and fought at [[Waqʿat Ṣiffīn|Ṣiffīn]].[^i4.388] There his eye was put out. Reminded of his remark about the she-goats, he answered that many eyes were being put out.[^b10.553]
+
+## Character
+
+ʿAdī said that from the time he became Muslim, the prayer was never established without his already being in a state of wuḍūʾ,[^i4.388] and that no prayer time ever came without his longing for it.[^i4.390] He was generous. A man once asked him for a hundred dirhams, and he replied: "You ask me for a hundred dirhams, when I am the son of Ḥātim! By Allāh, I will not give you."[^i4.390]
+
+## Disputed points
+
+He became Muslim in the year nine, or, it is said, in the year ten.[^i4.388] His coming to the Prophet ﷺ is dated by al-Māwardī to Shaʿbān of the year nine.[^s6.378]
+
+He died in al-Kūfah in 69 or 68 AH, aged a hundred and twenty or a hundred and eighty.[^s6.379] Khalīfah stated definitely that it was in 68,[^i4.390] and gave his age as a hundred and twenty; Abū Ḥātim al-Sijistānī gave it as a hundred and eighty.[^i4.388] According to another report he died in the time of al-Mukhtār, aged a hundred and twenty.[^i4.390]
+
+His eye was lost at Ṣiffīn;[^b10.553] the editors of *Subul al-Hudā* place the loss on the day of [[Waqʿat al-Jamal|al-Jamal]].[^s2.210]
 
 ## References
 
-1. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995. Vol. 4, pp. 388–389 (no. 5491).
-2. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 6, pp. 218–219.
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*.
+
+[^bukh1413]: *Ṣaḥīḥ al-Bukhārī*, no. 1413.
+[^bukh1916]: *Ṣaḥīḥ al-Bukhārī*, no. 1916.
+[^bukh3595]: *Ṣaḥīḥ al-Bukhārī*, no. 3595.
+[^bukh4394]: *Ṣaḥīḥ al-Bukhārī*, no. 4394.
+[^bukh4509]: *Ṣaḥīḥ al-Bukhārī*, no. 4509.
+[^musl1090]: *Ṣaḥīḥ Muslim*, no. 1090.
+[^musl2523]: *Ṣaḥīḥ Muslim*, no. 2523.
+[^s2.210]: *Subul al-Hudā*, 2:210 n. 1 (taḥqīq).
+[^s6.218]: *Subul al-Hudā*, 6:218.
+[^s6.376]: *Subul al-Hudā*, 6:376, from Aḥmad, al-Bayhaqī, al-Ṭabarānī and Ibn Isḥāq.
+[^s6.377]: *Subul al-Hudā*, 6:377.
+[^s6.378]: *Subul al-Hudā*, 6:378.
+[^s6.379]: *Subul al-Hudā*, 6:379.
+[^i4.388]: *al-Iṣābah*, no. 5491 (4:388).
+[^i4.389]: *al-Iṣābah*, no. 5491 (4:389), from Aḥmad, al-Tirmidhī, al-Baghawī and others.
+[^i4.390]: *al-Iṣābah*, no. 5491 (4:390).
+[^b9.444]: *al-Bidāyah wa-l-Nihāyah*, 9:444.
+[^b9.515]: *al-Bidāyah wa-l-Nihāyah*, 9:515.
+[^b9.517]: *al-Bidāyah wa-l-Nihāyah*, 9:517.
+[^b10.448]: *al-Bidāyah wa-l-Nihāyah*, 10:448.
+[^b10.553]: *al-Bidāyah wa-l-Nihāyah*, 10:553, from Muḥammad b. Sīrīn.
