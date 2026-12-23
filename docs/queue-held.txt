@@ -1,6 +1,1 @@
 # note	date	reason — delete a line to let the queue try that note again
-al-Daʿwah al-Sirriyyah wal-Jahriyyah	2026-12-23 01:29	1 major after the re-audit: GAP · MAJOR · Persecution (review/al-Daʿwah al-Sirriyyah wal-Jahriyyah.blind.md, .blind.1.md, .fixes.md)
-Yazīd b. Abī Sufyān	2026-12-23 06:13	1 major after the re-audit: OMITTED-DISPUTE · MAJOR · Damascus (review/Yazīd b. Abī Sufyān.blind.md, .blind.1.md, .fixes.md)
-Ṣafwān b. Umayyah	2026-12-23 09:08	1 major after the re-audit: OMITTED-DISPUTE · MAJOR · After Badr (review/Ṣafwān b. Umayyah.blind.md, .blind.1.md, .fixes.md)
-Jābir b. ʿAbdillāh	2026-12-23 10:06	1 major after the re-audit: GAP · MAJOR · Campaigns (review/Jābir b. ʿAbdillāh.blind.md, .blind.1.md, .fixes.md)
-Muʿāwiyah b. Abī Sufyān	2026-12-23 10:23	1 major after the re-audit: GAP · MAJOR · Conflict and caliphate (review/Muʿāwiyah b. Abī Sufyān.blind.md, .blind.1.md, .fixes.md)

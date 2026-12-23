@@ -54,7 +54,7 @@ At [[Ghazwat al-Yarmūk|al-Yarmūk]], as the armies drew near, Yazīd went forwa
 
 ## Damascus
 
-At the siege of Damascus, Yazīd took position at the Lesser al-Jābiyah Gate.[^b9.578] The city was conquered in the year 13, according to Sayf and others.[^b9.601][^b9.602] Abū ʿUbaydah left Yazīd in charge of it, as Abū Bakr had promised him,[^b9.588] and he was the first of the Muslim commanders to govern it.[^b9.602] He sent Diḥyah b. Khalīfah with a detachment to settle the affairs of Tadmur, and Abū al-Zahrāʾ al-Qushayrī to al-Bathaniyyah and Ḥawrān, whose people came to terms.[^b9.588] When the army marched on to Fiḥl, he was left behind in Damascus with his horsemen.[^b9.589] In the year 15, when the Byzantine Tūdharā marched on Damascus to take it from him, Yazīd came out to meet him; during the fighting Khālid, who had followed Tūdharā, struck the enemy from behind while Yazīd cut them down from the front.[^b9.648]
+At the siege of Damascus, Yazīd took position at the Lesser al-Jābiyah Gate.[^b9.578] Most authorities place the conquest of the city in the year 14.[^b9.583][^b9.584] The year 13 is also given, as the view of Sayf and others,[^b9.601][^b9.602] though in Sayf's case only the order of his narrative implies it; his explicit statement agrees with the majority on the middle of Rajab of the year 14.[^b9.583] Abū ʿUbaydah left Yazīd in charge of it, as Abū Bakr had promised him,[^b9.588] and he was the first of the Muslim commanders to govern it.[^b9.602] He sent Diḥyah b. Khalīfah with a detachment to settle the affairs of Tadmur, and Abū al-Zahrāʾ al-Qushayrī to al-Bathaniyyah and Ḥawrān, whose people came to terms.[^b9.588] When the army marched on to Fiḥl, he was left behind in Damascus with his horsemen.[^b9.589] In the year 15, when the Byzantine Tūdharā marched on Damascus to take it from him, Yazīd came out to meet him; during the fighting Khālid, who had followed Tūdharā, struck the enemy from behind while Yazīd cut them down from the front.[^b9.648]
 
 [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ made him commander over Filasṭīn, and over Damascus when [[Muʿādh b. Jabal]] ﵁ died; Muʿādh had appointed him to succeed him, and ʿUmar confirmed the appointment.[^i6.517]
 
@@ -75,7 +75,7 @@ Yazīd died in the plague of ʿAmwās in the year 18, which also took Abū ʿUba
 ## Differences in the reports
 
 - **Year of death.** The well-known view is that he died in the plague of ʿAmwās in the year 18. Al-Walīd b. Muslim held that he died later, in the year 19, after conquering Qaysāriyyah.[^i6.517][^b10.82]
-- **Qaysāriyyah.** Abū Maʿshar, Khalīfah and Ibn al-Kalbī said that it was conquered in the year 19 under Muʿāwiyah; another view names Yazīd as its commander. Muʿāwiyah is also reported to have conquered it years before this.[^b10.85]
+- **Qaysāriyyah.** Abū Maʿshar, Khalīfah and Ibn al-Kalbī said that it was conquered in the year 19 under Muʿāwiyah; another view names Yazīd as its commander. Muʿāwiyah is also reported to have conquered it years before this. [[Ibn Isḥāq]] put the conquest in the year 20 and Sayf in the year 16.[^b10.85]
 - **Place at al-Yarmūk.** He is placed over the left wing,[^b9.553] and also on the side of the centre.[^b9.566] Another account of the day, which names him among the four commanders of the quarters, puts Qabāth b. Ashyam over the left wing.[^b9.553]
 - **Conquest of Damascus.** Against the well-known account that Khālid took the city by force, some said that Abū ʿUbaydah, or, it is said, Yazīd, took it by force and that Khālid made terms with its people.[^b9.580] Yazīd is also reported to have entered by force at the Lesser al-Jābiyah Gate, as Khālid did at the Eastern Gate.[^b10.82] Abū ʿUbayd al-Qāsim b. Sallām said that Khālid took Damascus by treaty, and that the other cities of al-Shām were likewise taken by treaty, though not their lands, at the hands of Yazīd, Shuraḥbīl and Abū ʿUbaydah.[^b9.588]
 - **Appointment over Damascus.** He governed it from its conquest, by ʿUmar's order,[^b10.82] while another account places ʿUmar's appointment of him over it at the death of Muʿādh.[^i6.517]
@@ -103,6 +103,8 @@ Yazīd died in the plague of ʿAmwās in the year 18, which also took Abū ʿUba
 [^b9.566]: *al-Bidāyah wa-l-Nihāyah*, 9:566; Abū Sufyān under the banner from Saʿīd b. al-Musayyab, from his father.
 [^b9.578]: *al-Bidāyah wa-l-Nihāyah*, 9:578.
 [^b9.580]: *al-Bidāyah wa-l-Nihāyah*, 9:580.
+[^b9.583]: *al-Bidāyah wa-l-Nihāyah*, 9:583.
+[^b9.584]: *al-Bidāyah wa-l-Nihāyah*, 9:584.
 [^b9.588]: *al-Bidāyah wa-l-Nihāyah*, 9:588.
 [^b9.589]: *al-Bidāyah wa-l-Nihāyah*, 9:589, from Sayf b. ʿUmar.
 [^b9.601]: *al-Bidāyah wa-l-Nihāyah*, 9:601.

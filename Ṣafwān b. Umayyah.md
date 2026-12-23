@@ -51,7 +51,7 @@ In the Jāhiliyyah he had charge of the divining arrows (*al-azlām*).[^i3.350a]
 
 Ṣafwān was among those whose relatives had been struck down at Badr who went to [[Abū Sufyān b. Ḥarb|Abū Sufyān]] and the owners of the caravan and asked them to spend its wealth on war against Muḥammad ﷺ; it is also said that it was rather Abū Sufyān who went to them.[^s4.182] Sitting with ʿUmayr b. Wahb in the Ḥijr, he cursed life after the men slain at Badr. ʿUmayr said that but for his debt and his dependants he would go and kill Muḥammad ﷺ, and Ṣafwān undertook to pay the one and maintain the others. He gave him a mount, equipped him and had his sword burnished and poisoned.[^i4.603] In [[al-Madīnah al-Munawwarah|Madīnah]] the Prophet ﷺ told ʿUmayr what the two had agreed. Ṣafwān had meanwhile been telling Quraysh to expect a victory that would make them forget Badr; when he heard that ʿUmayr had accepted Islam, he swore never to speak to him or benefit him again.[^i4.604]
 
-A caravan in which Ṣafwān had silver ingots and vessels weighing thirty thousand dirhams was later intercepted by [[Zayd b. Ḥārithah]] on the [[Sariyyat al-Qaradah|expedition to al-Qaradah]]; the leading men escaped.[^s6.32] Zayd's riders also took much silver of his from a caravan at al-ʿĪṣ.[^s6.83]
+A caravan in which Ṣafwān had silver ingots and vessels weighing thirty thousand dirhams was later intercepted by [[Zayd b. Ḥārithah]] on the [[Sariyyat al-Qaradah|expedition to al-Qaradah]]; the leading men escaped.[^s6.32] Zayd's riders also took much silver of his from a caravan at al-ʿĪṣ, though al-Zuhrī, followed by [[Mūsā b. ʿUqbah|Ibn ʿUqbah]], reported that those who took this caravan were [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]], [[Abū Jandal b. Suhayl|Abū Jandal]] and their companions.[^s6.83]
 
 ### Uḥud and after
 
@@ -101,7 +101,7 @@ No report reached [[Ibn Saʿd]] of his going on a campaign with the Prophet ﷺ 
 
 ## Death
 
-Ṣafwān remained in Makkah until his death.[^i3.350d] One view places it at the time of the killing of [[ʿUthmān b. ʿAffān|ʿUthmān]];[^i3.350d] according to al-Zubayr, news of that killing arrived as the earth was being levelled over his grave.[^i3.350e] It is also said that he was buried when people marched to [[Waqʿat al-Jamal|al-Jamal]], or that he lived to the beginning of the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i3.350d] [[al-Wāqidī]] held that he died at the beginning of that caliphate.[^b11.151] For his death, al-Madāʾinī gave "the year one" and Khalīfah the year 42.[^i3.350d]
+Ṣafwān remained in Makkah until his death.[^i3.350d] One view places it at the time of the killing of [[ʿUthmān b. ʿAffān|ʿUthmān]];[^i3.350d] according to al-Zubayr, news of that killing arrived as the earth was being levelled over his grave.[^i3.350e] It is also said that he was buried when people marched to [[Waqʿat al-Jamal|al-Jamal]], or that he lived to the beginning of the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i3.350d] [[al-Wāqidī]] held that he died at the beginning of that caliphate.[^b11.151] For his death, al-Madāʾinī gave the year [forty-]one and Khalīfah the year 42.[^i3.350d]
 
 ## His sons
 

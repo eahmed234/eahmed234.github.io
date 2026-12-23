@@ -1,6 +1,6 @@
 # Jābir b. ʿAbdillāh — *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*, coverage reports
 
-- pages read: K 560, 1244, 1351, 2296, 3891, 4051, 4052, 4053, 4101, 4154, 4577, 4899, 5367; M 1616, 2505.
+- pages read: K 560, 1244, 1351, 2236, 2296, 3891, 4051, 4052, 4053, 4101, 4154, 4577, 4899, 5367; M 1616, 2505.
 - taḥqīq: none taken.
 - feeds: Jābir b. ʿAbdillāh
 - skipped: chains; K 4154 (ledgered as K4154.01–02); the editors' notes to M 1616.
@@ -127,3 +127,7 @@ Jābir said: "My father died and left seven daughters, or nine daughters."
 ### K560.01 · matn · plain
 > قدم الحجاج فسألنا جابر بن عبد الله، فقال: كان النبي صلى الله عليه وآله وسلم يصلي الظهر بالهاجرة
 Muḥammad b. ʿAmr b. al-Ḥasan b. ʿAlī said: al-Ḥajjāj came, and we asked Jābir b. ʿAbdillāh (about the prayer times), and he said: the Prophet ﷺ used to pray ẓuhr in the midday heat.
+
+### K2236.01 · matn · plain
+> أنه سمع رسول الله صلى الله عليه وآله وسلم يقول عام الفتح، وهو بمكة: إن الله ورسوله حرم بيع الخمر والميتة والخنزير والأصنام
+Jābir b. ʿAbdillāh heard the Messenger of Allāh ﷺ say in the year of the Conquest, while he was in Makkah: Allāh and His Messenger have forbidden the sale of wine, carrion, swine and idols.

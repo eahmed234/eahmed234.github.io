@@ -27,7 +27,8 @@ battles:
   - "[[Ghazwat Dhāt al-Riqāʿ]]"
   - "[[Ṣulḥ al-Ḥudaybiyah]]"
   - "[[Sariyyat Sayf al-Baḥr (al-Khabaṭ)]]"
-  - "Ghazwat Ḥunayn"
+  - "[[Fatḥ Makkah]]"
+  - "[[Ghazwat Ḥunayn]]"
 death: "78 AH; also given as 74 or 73 AH"
 death_place: Madīnah
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:546–547, no. 1028)"
@@ -85,6 +86,12 @@ Jābir was among those who pledged to the Prophet ﷺ at [[Ṣulḥ al-Ḥudaybi
 
 [[Ghazwat Khaybar|Khaybar]] was divided among the people of al-Ḥudaybiyah, whether or not they had been at [[Khaybar]]. Jābir was the only one of them who was absent, and the Prophet ﷺ gave him a share like that of those who attended.[^s5.142]
 
+### The Conquest of Makkah
+
+Jābir kept close to the Prophet ﷺ and entered [[Makkah al-Mukarramah|Makkah]] with him on the day of the [[Fatḥ Makkah|Conquest]]. When the Prophet ﷺ looked down from Adhākhir and saw the houses of Makkah, he stopped and praised Allāh, looked at the place of his tent and said: "This is our camping place, Jābir, where [[Quraysh]] swore an oath together against us in their unbelief." Jābir remembered hearing him say earlier, in Madīnah, that when Allāh opened Makkah to them their camping place would be in the Khayf of [[Banū Kinānah]].[^s5.230]
+
+In the year of the Conquest Jābir also heard the Prophet ﷺ say in Makkah that Allāh and His Messenger had forbidden the sale of wine, carrion, swine and idols.[^bukh2236]
+
 ### Ḥunayn
 
 In an account given from Jābir and from [[Anas b. Mālik]], the Muslims went down into the valley of [[Ḥunayn]] in the dimness of dawn, where the enemy had got there ahead of them and lay ready in its paths and narrow places; squadrons of archers fell on them as one man. Jābir said that the Messenger of Allāh ﷺ drew off to the right and called the people to him: "I am the Messenger of Allāh, I am Muḥammad b. ʿAbdillāh."[^s5.318]
@@ -131,6 +138,7 @@ His sight failed, and he was seen after that with a touch of yellow on his head 
 [^bukh1244]: *Ṣaḥīḥ al-Bukhārī*, no. 1244.
 [^bukh1351]: *Ṣaḥīḥ al-Bukhārī*, no. 1351.
 [^bukh2097]: *Ṣaḥīḥ al-Bukhārī*, no. 2097.
+[^bukh2236]: *Ṣaḥīḥ al-Bukhārī*, no. 2236.
 [^bukh2296]: *Ṣaḥīḥ al-Bukhārī*, no. 2296.
 [^bukh2483]: *Ṣaḥīḥ al-Bukhārī*, no. 2483.
 [^bukh3891]: *Ṣaḥīḥ al-Bukhārī*, no. 3891.
@@ -159,6 +167,7 @@ His sight failed, and he was seen after that with a touch of yellow on his head 
 [^s5.142]: *Subul al-Hudā*, 5:142.
 [^s5.175]: *Subul al-Hudā*, 5:175.
 [^s5.177]: *Subul al-Hudā*, 5:177, from Aḥmad, al-Bukhārī, Muslim and others.
+[^s5.230]: *Subul al-Hudā*, 5:230, from al-Wāqidī.
 [^s5.318]: *Subul al-Hudā*, 5:318, from Ibn Isḥāq, Aḥmad and others.
 [^s5.463]: *Subul al-Hudā*, 5:463, from Ibn Saʿd.
 [^s6.176]: *Subul al-Hudā*, 6:176.

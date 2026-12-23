@@ -115,7 +115,7 @@ He narrated from the Prophet ﷺ, Abū Bakr, ʿUmar, ʿUthmān and his sister Um
 
 Abū Bakr ﵁ put him over a body of men and sent him after his brother Yazīd to al-Shām.[^b9.545] When Yazīd died, having appointed Muʿāwiyah to succeed him, ʿUmar ﵁ confirmed him and put him over the army of Damascus and its *kharāj*.[^b10.43][^b11.414] ʿUthmān ﵁ confirmed him and added other lands to his command.[^b11.147] He is named as commander at the conquest of Qaysāriyyah, though some name Yazīd.[^b10.85] The first time the Muslims went to sea, they did so with Muʿāwiyah; Umm Ḥarām went on the expedition with her husband [[ʿUbādah b. al-Ṣāmit]] ﵁.[^bukh2799] She fell from her mount on coming out of the sea, and died.[^bukh6282] He also conquered Cyprus.[^b11.462]
 
-When ʿUmar looked at him he would say, "This is the Kisrā of the Arabs."[^i6.121] On a pilgrimage with ʿUmar, Muʿāwiyah, who was among the most handsome of people, was told by the caliph that he pampered himself with the best food and slept late while those in need waited at his door. When they reached [[Dhū Ṭuwā]] and he put on a suit that smelled as if perfumed, ʿUmar rebuked him, and he changed back into his garments of *iḥrām*; the chain of this report is strong.[^i6.122] In another report ʿUmar struck him with his whip when he came in wearing a green suit, and explained that he had seen nothing but good in him but wished to bring him down.[^i6.122] ʿUmar is also reported, through an unnamed narrator, to have warned against division after him, saying that Muʿāwiyah was in al-Shām and would wrest power from them.[^i6.122]
+When ʿUmar looked at him he would say, "This is the Kisrā of the Arabs."[^i6.121] On a pilgrimage with ʿUmar, Muʿāwiyah, who was among the most handsome of people, was told by the caliph that he pampered himself with the best food and slept late while those in need waited at his door. When they reached [[Dhū Ṭuwā]] and he put on a suit that smelled as if perfumed, ʿUmar rebuked him, and he changed back into his garments of *iḥrām*; the chain of this report is strong.[^i6.122] In another report ʿUmar struck him with his whip when he came in wearing a green suit, and explained that he had seen and heard nothing but good of him, but had seen him so, pointing upwards with his hand, and wished to bring him down.[^i6.122] ʿUmar is also reported, through an unnamed narrator, to have warned against division after him, saying that Muʿāwiyah was in al-Shām and would wrest power from them.[^i6.122]
 
 ## Conflict and caliphate
 
@@ -123,11 +123,13 @@ Muʿāwiyah, governor of al-Shām for ʿUmar and ʿUthmān, rose among its peopl
 
 The Prophet ﷺ had said on the pulpit, with al-Ḥasan at his side, "This son of mine is a master, and perhaps Allāh will make peace through him between two great parties of the Muslims." When al-Ḥasan met Muʿāwiyah with squadrons like mountains, Muʿāwiyah asked [[ʿAmr b. al-ʿĀṣ]] ﵁ who would be left to him for the people's affairs if each side killed the other. Muʿāwiyah sent ʿAbd al-Raḥmān b. Samurah and ʿAbdullāh b. ʿĀmir, who guaranteed al-Ḥasan all that he asked, and al-Ḥasan made peace.[^bukh2704] Al-Ḥasan resigned the caliphate to him in Rabīʿ al-Awwal of 41 AH.[^b11.148]
 
+While he was at war with ʿAlī there were no conquests at all.[^b11.400] From the year 41, when he held sole authority, he campaigned against the Byzantines twice every year, once in summer and once in winter.[^b11.421] He is reported to have sent sixteen expeditions into their land.[^b11.435] In the year 51, or the year after it, he sent his son Yazīd against them; many of the senior Companions went with him, and he besieged Constantinople.[^b11.421]
+
 During his rule Marwān, whom he had appointed over al-Ḥijāz, called for the pledge to be given to Muʿāwiyah's son Yazīd after him.[^bukh4827] When Muʿāwiyah himself called for it, [[al-Ḥusayn b. ʿAlī]] ﵁, Ibn al-Zubayr and [[ʿAbd al-Raḥmān b. Abī Bakr]] ﵁ objected.[^i4.276]
 
 ## Death
 
-He died in [[Damascus]] in Rajab of 60 AH.[^b11.458][^i6.122] He is said to have had a distortion of the face (*laqwah*), and to have died the same day.[^b11.456] He asked to be shrouded in a garment that the Messenger of Allāh ﷺ had given him, and that what he had of the Prophet's ﷺ hair and nail parings be placed in his mouth, nose, eyes and ears.[^b11.458][^b11.459] He is said to have been buried in the government house, al-Khaḍrāʾ, or in the cemetery of al-Bāb al-Ṣaghīr, the latter being the view of the majority.[^b11.459]
+He died in [[Damascus]] in Rajab of 60 AH.[^b11.458][^i6.122] It is reported that when he was gravely ill and people were saying that he was dying, he had his eyes filled with kohl and his head oiled, and was propped up while the people came in to greet him. He had a distortion of the face (*laqwah*), and he died that same day.[^b11.456] He asked to be shrouded in a garment that the Messenger of Allāh ﷺ had given him, and that what he had of the Prophet's ﷺ hair and nail parings be placed in his mouth, nose, eyes and ears.[^b11.458][^b11.459] He is said to have been buried in the government house, al-Khaḍrāʾ, or in the cemetery of al-Bāb al-Ṣaghīr, the latter being the view of the majority.[^b11.459]
 
 By Fākhitah bint Qaraẓah he had two sons, ʿAbd al-Raḥmān, from whom he took his kunyah, and ʿAbdullāh. He later married her sister Kanūd, who was with him at the conquest of Cyprus, and also Nāʾilah bint ʿUmārah al-Kalbiyyah.[^b11.462] Among the best known of his children is Yazīd, born to Maysūn bint Baḥdal. His daughter Ramlah married ʿAmr b. ʿUthmān,[^b11.463] and his daughter Hind married ʿAbdullāh b. ʿĀmir.[^b11.464]
 
@@ -197,7 +199,10 @@ By Fākhitah bint Qaraẓah he had two sons, ʿAbd al-Raḥmān, from whom he to
 [^b11.146]: *al-Bidāyah wa-l-Nihāyah*, 11:146.
 [^b11.147]: *al-Bidāyah wa-l-Nihāyah*, 11:147.
 [^b11.148]: *al-Bidāyah wa-l-Nihāyah*, 11:148.
+[^b11.400]: *al-Bidāyah wa-l-Nihāyah*, 11:400.
 [^b11.414]: *al-Bidāyah wa-l-Nihāyah*, 11:414.
+[^b11.421]: *al-Bidāyah wa-l-Nihāyah*, 11:421.
+[^b11.435]: *al-Bidāyah wa-l-Nihāyah*, 11:435, from Saʿīd b. ʿAbd al-ʿAzīz.
 [^b11.456]: *al-Bidāyah wa-l-Nihāyah*, 11:456.
 [^b11.458]: *al-Bidāyah wa-l-Nihāyah*, 11:458.
 [^b11.459]: *al-Bidāyah wa-l-Nihāyah*, 11:459.
