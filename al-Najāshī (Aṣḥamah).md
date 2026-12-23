@@ -79,7 +79,7 @@ al-Ṭabarī and others date his death to Rajab of 9 AH; it has also been said t
 
 ## Qurʾān
 
-al-Zuhrī reported having always heard from the scholars that the verses of al-Qaṣaṣ (28:52–55), "Those to whom We gave the Book before it", came down about the Negus and his companions. It is also said that they came down about some twenty Christians who came to the Prophet ﷺ at [[Makkah al-Mukarramah|Makkah]], when word of him reached them from al-Ḥabashah, and believed in him.[^s2.421]
+al-Zuhrī reported having always heard from the scholars that the verses of al-Qaṣaṣ (28:52–55), "Those to whom We gave the Book before it", came down about the Negus and his companions. The same is related of the verses of al-Māʾidah (5:82–83), on those who say "We are Christians" as the nearest in affection to the believers, whose eyes overflow with tears when they hear what was sent down to the Messenger. It is also said that the verses of al-Qaṣaṣ came down about some twenty Christians who came to the Prophet ﷺ at [[Makkah al-Mukarramah|Makkah]], when word of him reached them from al-Ḥabashah, and believed in him.[^s2.421]
 
 ## Disputed points
 
@@ -87,7 +87,7 @@ al-Zuhrī reported having always heard from the scholars that the verses of al-Q
 
 **The Negus of the letters.** Anas said that the Negus to whom the Prophet ﷺ wrote, among the kings and tyrants, was not the one over whom he prayed.[^musl1774] A group, among them [[al-Wāqidī]], held that ʿAmr b. Umayyah was sent in al-Muḥarram of 7 AH to Aṣḥamah, who accepted Islam and was the one the Prophet ﷺ later prayed over. *Zād al-Maʿād* rejects this: Aṣḥamah, over whom he prayed, was not the one to whom he wrote.[^s11.344] [[Ibn Saʿd]] and others held that this other Negus accepted Islam; Ibn Ḥazm held that he did not, and Ibn al-Qayyim considered Ibn Ḥazm's view the apparent one.[^s11.345]
 
-**The letter of Ibn Isḥāq.** Ibn Isḥāq's text of a letter from the Prophet ﷺ to "the Negus al-Aṣḥam" calls him to Islam. [[Ibn Kathīr]] considered that it was addressed to the Negus of the time when the Prophet ﷺ wrote to the kings of the earth, shortly before the Conquest, and the word "al-Aṣḥam" in it is perhaps an insertion by a narrator.[^s11.366]
+**Another letter of Ibn Isḥāq.** Besides the letter that commends Jaʿfar to the king, another text is related from Ibn Isḥāq: a letter from the Prophet ﷺ to "the Negus al-Aṣḥam" that calls him to Islam and quotes Āl ʿImrān 3:64, "come to a word common between us and you". [[Ibn Kathīr]] considered that this other letter was addressed to the Negus of the time when the Prophet ﷺ wrote to the kings of the earth, shortly before the Conquest, and the word "al-Aṣḥam" in it is perhaps an insertion by a narrator.[^s11.366]
 
 ## References
 
