@@ -1749,3 +1749,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Saʿd b. ʿUbādah
 - 2026-12-23 · ledger · B9.641.01 — «والصحيح في التي قبلها» sits under the heading of year 14, against «خمس عشرة، وقيل سنة ست عشرة» (I3.56.02); reading taken: the year of death is given as *al-Iṣābah* gives it, and Ibn Kathīr's view is not turned into a number
 - 2026-12-23 · ledger · S11.326.01 — «يقضي باليمن مع الشاهد» looks like a slip for «باليمين»; reading taken: "judge by the oath together with the witness", nothing about Yemen
+- 2026-12-23 · rewrite · B9.607.02–03, B9.641.01 — the views on the year of death are 13, early in ʿUmar's caliphate, 14, 15 and 16; reading taken: all are given, with Ibn Kathīr's "the year before" the one he is listing under (heading at 9:613), and no year is preferred (replaces the first reading above)
+- 2026-12-23 · rewrite · S4.80.04 — whose verdict «وهذا أولى بالصواب» is (Ibn Ḥajar or al-Ṣāliḥī); reading taken: "has been judged nearer to being correct", no judge named
+- 2026-12-23 · rewrite · K6830.22, S12.314.03 — «قتل الله سعد بن عبادة» as statement or imprecation; reading taken: al-Bukhārī's as "Allāh killed", the *Subul* report as "May Allāh kill"
