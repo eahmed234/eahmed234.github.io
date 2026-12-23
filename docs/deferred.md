@@ -1643,3 +1643,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Asmāʾ bint ʿUmays
 - 2026-12-23 · ledger · I8.015.05 — «قيل عشر لأم وست لأم وأب», the second count of her sisters, is not clear as worded; reading taken: "it is said nine, and it is said ten through the mother and six through mother and father", as printed
+- 2026-12-23 · ledger · S11.167.01 — Asmāʾ bint ʿUmays says she prepared ʿĀʾishah for her wedding (in Madīnah), though she is reported in al-Ḥabashah until Khaybar, and the page files it under the *Musnad* of Asmāʾ bint Yazīd; reading taken: entered as printed with a note; the cautious note leaves it out
+- 2026-12-23 · ledger · B10.672.01 / S2.52.01 — al-Bidāyah lists Asmāʾ among those who died in year 38, while the editors' note at Subul 2:52 says she died after ʿAlī; reading taken: both entered as printed; the cautious note reports the two, attributed, with no year tag or death_hijri
+- 2026-12-23 · ledger · B11.25.01 — al-Bidāyah names her sons by ʿAlī as Yaḥyā and Muḥammad al-Aṣghar, others ʿAwn and Yaḥyā; reading taken: entered as printed
