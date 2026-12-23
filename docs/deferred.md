@@ -1320,3 +1320,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S5.233.11 — the speaker of «غيروه» in the Jābir report via al-Bayhaqī is not named after «قال»; reading taken: "He said", no speaker named
 - 2026-12-23 · rewrite · B9.644.01 — *al-Bidāyah* prints the lineage «عامر بن صخر بن كعب», against «عامر بن عمرو بن كعب» in *al-Iṣābah* 4:374; reading taken: the lineage of *al-Iṣābah* (B is used only for what followed the Prophet's ﷺ death)
 - 2026-12-23 · verify · I8.425.01 — «فولدت له بنتها ضعيفة»: whether «ضعيفة» is the daughter's name or a description, and «بنتها» as printed; reading taken: "bore him a daughter", unnamed
+
+## al-Ḥārith b. Hishām
+- 2026-12-23 · ledger · I1.698.14 — «عتبة بن سهل بن عمرو», likely a misprint for Suhayl; reading taken: "ʿUtbah b. Sahl b. ʿAmr", as printed
+- 2026-12-23 · ledger · I1.698.14 — «فأتى به» does not say clearly who brought ʿAbd al-Raḥmān to ʿUmar; reading taken: "was brought", no bringer named
