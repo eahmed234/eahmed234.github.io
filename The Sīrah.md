@@ -370,7 +370,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Khirāsh b. Umayyah]] ﵁ — *First envoy dispatched to Makkah at al-Ḥudaybiyah and barber of the Prophet ﷺ*
 - [[Maʿqil b. Yasār]] ﵁ — *Guardian who held the tree branch during Bayʿat al-Riḍwān and builder of Nahr Maʿqil*
 - [[Budayl b. Warqāʾ al-Khuzāʿī]] ﵁ — *Chieftain of Khuzāʿah, repository of prophetic counsel, and diplomatic intermediary*
-- [[Bisr b. Sufyān al-Khuzāʿī]] ﵁ — *Chieftain of Khuzāʿah and prophetic advance scout who delivered the critical reconnaissance at ʿUsfān*
+- [[Bisr b. Sufyān al-Khuzāʿī]] ﵁ — *Man of standing of Khuzāʿah and the Prophet's ﷺ scout in the year of al-Ḥudaybiyah*
 - [[Numaylah b. ʿAbdillāh al-Laythī]] ﵁ — *Deputy governor of Madīnah during al-Ḥudaybiyah and enforcer of justice against apostasy at Fatḥ Makkah*
 
 ### Companions of the Supreme Conquest (Fatḥ Makkah)

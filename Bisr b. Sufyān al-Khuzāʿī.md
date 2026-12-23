@@ -13,54 +13,57 @@ tags:
   - unverified
 aliases:
   - Bisr b. Sufyān
+  - Busr b. Sufyān
   - Bisr b. Sufyān al-Kaʿbī
   - Busr ibn Sufyan
-birth: c. 25 BH
-death: After 8 AH
-clan: Banū Kaʿb (Banū Salūl)
-tribe: Banū Khuzāʿah
-role: Prophetic Reconnaissance Scout at al-Ḥudaybiyah
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:424–425, no. 646); [[Subul al-Hudā war-Rashād]] (vol. 5, p. 35)"
+tribe: "[[Banū Khuzāʿah]]"
+clan: Banū Kaʿb
+role: Scout of the Prophet ﷺ in the year of al-Ḥudaybiyah
+battles:
+  - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"
+  - "[[Fatḥ Makkah|Conquest of Makkah]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:424–425, no. 646); [[Subul al-Hudā war-Rashād]] (5:33–42, 5:220)"
 ---
 
 # Bisr b. Sufyān al-Khuzāʿī (بسر بن سفيان الخزاعي)
-*The Chieftain of Khuzāʿah, Prophetic Scout at al-Ḥudaybiyah, and Sentinel of ʿUsfān*
+*The Prophet's ﷺ scout in the year of al-Ḥudaybiyah*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī's ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]***, vol. 1, pp. 424–425 (entry no. 646), and Imām Muḥammad b. Yūsuf al-Ṣāliḥī's ***[[Subul al-Hudā war-Rashād]]***, vol. 5, p. 35.
+Busr b. Sufyān al-Khuzāʿī al-Kaʿbī ﵁ was a man of standing of [[Banū Khuzāʿah|Khuzāʿah]] whom the Prophet ﷺ sent ahead as his scout to [[Makkah al-Mukarramah|Makkah]] in the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^i1.424][^s5.34] His lineage is Busr b. Sufyān b. ʿAmr b. ʿUwaymir b. Ṣirmah b. ʿAbdillāh b. ʿUmayr b. Ḥubshiyyah b. Salūl.[^i1.424] Ibn Mākūlā and others spell the name Busr, with an unpointed *sīn*.[^i1.425]
 
----
+## The Prophet's letter and his Islam
 
-## 1. Lineage & Nobility
-Bisr b. Sufyān was a chieftain and nobleman (*sharīf*) belonging to the south-Arabian tribe of **[[Banū Khuzāʿah]]**, specifically the lineage of Banū Salūl from Banū Kaʿb (*al-Iṣābah*, 1:424).
+The Prophet ﷺ wrote to him.[^i1.424] A letter of the Prophet ﷺ to Khuzāʿah, which a man of the tribe later showed to Abū Isḥāq al-Sabīʿī and those with him, opened: "From Muḥammad the Messenger of Allāh to [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]], Busr and the leading men of Banū ʿAmr."[^i1.424]
 
-- **Full Paternal Genealogy**: Bisr b. Sufyān b. ʿAmr b. ʿUwaymir b. Ṣirmah b. ʿAbdillāh b. ʿUmayr b. Ḥubshiyyah b. Salūl al-Khuzāʿī al-Kaʿbī (*al-Iṣābah*, 1:424).
-- **Early Status & Correspondence**: Ibn al-Kalbī notes that Bisr was a person of high nobility and leadership. The Messenger of Allāh ﷺ addressed an early formal missive directly to him, along with **[[Budayl b. Warqāʾ al-Khuzāʿī]]** ﵁ and the notables of Banū ʿAmr (*al-Iṣābah*, 1:424).
-- **Embracing Islam**: He embraced Islam in **6 AH** (*aslama sanata sitt*), dedicating his tribal influence and geographical mastery to the Muslim cause (*al-Iṣābah*, 1:424).
+Busr accepted Islam in the year 6 AH.[^i1.424] He came to the Prophet ﷺ as a Muslim in the last nights of Shawwāl, and the Prophet ﷺ told him: "Busr, do not leave until you go out with us, for we are, if Allāh wills, going to perform *ʿumrah*."[^s5.33] Busr stayed and bought sacrificial camels for him, which he sent to Dhū al-Jadr until the time of departure. They were handed to Nājiyah b. Jundab al-Aslamī, who took them ahead to [[Dhū al-Ḥulayfah]].[^s5.33]
 
----
+## Al-Ḥudaybiyah
 
-## 2. Reconnaissance Scout at al-Ḥudaybiyah (6 AH)
-In Dhū al-Qaʿdah 6 AH, when the Messenger of Allāh ﷺ marched out from Madīnah toward Makkah with fourteen hundred Companions intending only ʿUmrah (**[[Ṣulḥ al-Ḥudaybiyah]]**), he dispatched Bisr b. Sufyān ahead of the main body as his advance reconnaissance scout (*al-Iṣābah*, 1:425; *Subul al-Hudā*, 5:35).
+On the way to Makkah the Prophet ﷺ sent Busr as his scout and put [[ʿAbbād b. Bishr]] ahead with a vanguard of twenty horsemen.[^s5.34] Busr came back from Makkah with the news and met him at Ghadīr al-Ashṭāṭ, beyond ʿUsfān.[^s5.37] He reported that [[Quraysh]] had heard of the march and come out with their milch camels, wearing leopard skins; they had halted at [[Dhū Ṭuwā]], swearing to Allāh that the Prophet ﷺ would never enter Makkah against them, and [[Khālid b. al-Walīd]] was at Kurāʿ al-Ghamīm with their horsemen.[^s5.37] Al-Bukhārī's version of the report speaks of [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] coming with a party of his people and does not name Busr.[^i1.425]
 
-### The Critical Intelligence at ʿUsfān
-When the Prophet ﷺ reached the valley of **ʿUsfān**, Bisr galloped back from the south to deliver urgent battlefield intelligence (*al-Iṣābah*, 1:425; *Subul al-Hudā*, 5:35):
-> «يَا رَسُولَ اللَّهِ، هَذِهِ قُرَيْشٌ قَدْ سَمِعَتْ بِمَسِيرِكَ، فَخَرَجَتْ مَعَهَا الْعُوذُ الْمَطَافِيلُ، وَقَدْ لَبِسُوا جُلُودَ النُّمُورِ يُعَاهِدُونَ اللَّهَ أَنْ لَا تَدْخُلَهَا عَلَيْهِمْ عَنْوَةً أَبَدًا! وَهَذَا خَالِدُ بْنُ الْوَلِيدِ فِي خَيْلِهِمْ قَدْ قَدَّمُوهَا إِلَى كُرَاعِ الْغَمِيمِ!»
-> *"O Messenger of Allāh! Here is Quraysh: they have heard of your march, and they have come forth bringing their nursing camels and foals [indicating total commitment to war], donning leopard skins, swearing to Allāh that you shall never enter upon them by force! And here is [[Khālid b. al-Walīd]] at the head of their two hundred cavalrymen whom they have dispatched to Kurāʿ al-Ghamīm to intercept you!"* (*Musnad Aḥmad*; *al-Iṣābah*, 1:425; *Subul al-Hudā*, 5:35).
+At [[al-Ḥudaybiyah]] Busr and [[ʿAmr b. Sālim al-Khuzāʿī|ʿAmr b. Sālim]], both of Khuzāʿah, made the Prophet ﷺ a gift of sheep and a camel for slaughter.[^s5.42]
 
-### Strategic Maneuver
-Bisr's precise intelligence allowed the Messenger of Allāh ﷺ to make an immediate tactical adjustment: rather than colliding with Khālid's cavalry on the main Makkan road, the Prophet ﷺ asked for a guide to lead the army through the rugged, boulder-strewn pass of **Thaniyyat al-Murār** (*Subul al-Hudā*, 5:36). The Muslims bypassed the cavalry trap entirely and safely descended into the basin of **[[al-Ḥudaybiyah]]**, preserving the peaceful nature of the mission and compelling Quraysh into diplomacy (*Subul al-Hudā*, 5:36).
+## The Conquest of Makkah
 
----
+At the [[Fatḥ Makkah|Conquest of Makkah]], Banū Kaʿb b. ʿAmr passed in review before Abū Sufyān, five hundred strong, with Busr carrying their banner.[^s5.220]
 
-## 3. The Ransom of Banū Makhzūm
-Prior to the fall of Makkah, when Banū Makhzūm sought the blood money (*diyah*) of al-Walīd b. al-Walīd from Khuzāʿah, the poet ʿAbdullāh b. al-Zibaʿrā composed an ode addressed directly to Bisr b. Sufyān (*al-Iṣābah*, 1:425). 
+## The *ṣadaqah* of Banū Kaʿb
 
-Demonstrating extraordinary chivalry and tribal leadership, Bisr took his own son by the hand and presented him to Quraysh, saying: *«O company of Quraysh! This son of mine is your hostage for the blood money!»* Impressed by his integrity, Khālid b. al-Walīd took the boy, fed him, dressed him in fine robes, perfumed him, and sent him safely back to his father, whereupon Bisr paid the full indemnity on behalf of his people (*al-Iṣābah*, 1:425).
+Before the expedition of [[ʿUyaynah b. Ḥiṣn]] against [[Banū Tamīm]] in Muḥarram 9 AH, a Bishr b. Sufyān al-Kaʿbī went to Banū Kaʿb and had the livestock of Khuzāʿah gathered in order to take the *ṣadaqah* from it. Banū Tamīm thought the amount too great and said that not one camel of it would go. The collector fled and informed the Prophet ﷺ.[^s6.212]
 
----
+## The blood-money of al-Walīd
 
-## 4. References
-1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 1, pp. 424–425, entry no. 646 (*Bisr b. Sufyān al-Khuzāʿī*).
-2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 35 (*Ghazwat al-Ḥudaybiyah: khurūj Bisr b. Sufyān ʿaynan*).
-3. Aḥmad b. Ḥanbal, *Musnad al-Imām Aḥmad* (ḥadīth al-Miswar b. Makhramah wa-Marwān b. al-Ḥakam).
+When the family of [[Banū Makhzūm|Makhzūm]] sought from Khuzāʿah the blood of [[al-Walīd b. al-Walīd]] b. al-Mughīrah, [[ʿAbdullāh b. al-Zibaʿrā]] addressed verses to Busr. Busr took his son by the hand and said: "Company of Quraysh, this son of mine is a pledge with you for the blood-money." Khālid b. al-Walīd took the boy, fed him, clothed him in a robe, perfumed him and told him to go to his father. Busr then carried the blood-money of al-Walīd to them.[^i1.425]
+
+## References
+
+- Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+
+[^i1.424]: *al-Iṣābah*, no. 646 (1:424), from Ibn al-Kalbī (his standing and the letter to him), Abū ʿUmar (his Islam) and Ibn Abī Shaybah (the letter to Khuzāʿah).
+[^i1.425]: *al-Iṣābah*, no. 646 (1:425).
+[^s5.33]: *Subul al-Hudā*, 5:33; the date of his coming is from al-Wāqidī.
+[^s5.34]: *Subul al-Hudā*, 5:34.
+[^s5.37]: *Subul al-Hudā*, 5:37, where the name is printed Bishr.
+[^s5.42]: *Subul al-Hudā*, 5:42.
+[^s5.220]: *Subul al-Hudā*, 5:220, in al-Wāqidī's order of the tribes (5:219).
+[^s6.212]: *Subul al-Hudā*, 6:212.

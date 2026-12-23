@@ -1512,3 +1512,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.425.03 — Ibn Mākūlā and others vocalise the name Busr, while the note's file name is "Bisr"; reading taken: the ledger writes Busr as the page has it
 - 2026-12-23 · ledger · I1.424.05 — «وكتبها يومئذ» does not say who wrote the letter or on which day; reading taken: "it had been written on that day", neither identified
 - 2026-12-23 · ledger · I1.425.11 — the ransom story opens «قال:» with no named speaker; reading taken: no speaker named
+- 2026-12-23 · rewrite · S5.36.05 — al-Kharāʾiṭī's report names Bishr b. Sufyān al-ʿAtakī as bringing news of the march (the voice on Abū Qubays); the nisbah differs; reading taken: left out of the note
+- 2026-12-23 · rewrite · S6.212.02 — the collector of the ṣadaqah of Banū Kaʿb is printed Bishr b. Sufyān al-Kaʿbī and not expressly identified with Busr; reading taken: reported in the note under the name as printed ("a Bishr b. Sufyān al-Kaʿbī")
