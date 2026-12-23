@@ -1078,3 +1078,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.408.05 — the Bishr who said Budayl died before the Prophet ﷺ is not identified; reading taken: "Bishr", nothing added
 - 2026-12-23 · ledger · S5.203.01 — the print has «ورقاء الخزاعي» as leading the party to the Prophet ﷺ; reading taken: as printed, not identified with Budayl
 - 2026-12-23 · ledger · S5.204.01 — Muḥammad b. ʿUmar's report that Budayl did not leave Makkah until Marr al-Ẓahrān stands against the reports that he came to the Prophet ﷺ after the attack on Khuzāʿah; reading taken: both reported, with his verdict
+- 2026-12-23 · rewrite · I1.409.01 vs S5.201.01 — *al-Iṣābah* has Quraysh take refuge in Budayl's and Rāfiʿ's houses on the day of the Conquest, *Subul* has Khuzāʿah do so at Banū Bakr's attack; reading taken: each as printed, not reconciled
