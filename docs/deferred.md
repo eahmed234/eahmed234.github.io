@@ -1122,3 +1122,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. Ubayy b. Salūl
 
 - 2026-12-23 · ledger · S4.230.02 — the print has «لابنة عبد الله» before masculine verbs and «ابنه»; reading taken: his son ʿAbdullāh
+- 2026-12-23 · rewrite · S5.41.05 — who asked forgiveness for him («فقال ابنة عبد الله بن عبد الله»); reading taken: the second speaker is left out
+- 2026-12-23 · rewrite · S5.442.26 — whether the account of his turning back is still Ibn Ḥazm's; reading taken: told as narrative, only the rejection of the camp's size given as Ibn Ḥazm's
+- 2026-12-23 · rewrite · S3.207.04 — the page's «they» who questioned him is not named there; reading taken: "men of Quraysh", from the narrative around it
