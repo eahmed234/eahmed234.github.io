@@ -1730,3 +1730,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.136.07 — «تملك حق روايتها» is odd wording; reading taken: he held the right to transmit most of his sources
 - 2026-12-23 · ledger · I1.138.05 — the referent of the judgements of Ibn al-Faraḍī on Ibn Wahb is unclear; reading taken: as printed
 - 2026-12-23 · ledger · I1.139.10 — «أربعة في تسعة» is perhaps a misprint for «نسق»; reading taken: "four", with no rendering of the phrase
+- 2026-12-23 · rewrite · I1.94.03, I1.96.03 — memorised the Qurʾān at nine (1:94), yet 1:96 has him memorise it in his seventeenth year; reading taken: at nine
+- 2026-12-23 · rewrite · I1.97.01, I1.105.02 — al-ʿIrāqī is the first to license him to teach the sciences of ḥadīth, al-Bulqīnī the first to license him to teach and give fatwās; reading taken: both, each as printed
+- 2026-12-23 · rewrite · I1.111.02, I1.112.02 — length of the last illness; reading taken: began Dhū al-Ḥijjah 852, "also said to have lasted more than a month" under disputes
