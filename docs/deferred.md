@@ -1236,3 +1236,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.517.04 — «لما قفل من الحج» does not name who returned; reading taken: Abū Bakr, the subject of the sentence
 - 2026-12-23 · ledger · I6.517.09 — «سننهم», «طريقتهم»: the abridged story does not say whose; reading taken: "their ways", no one named
 - 2026-12-23 · ledger · I6.517.11 — «ولم يعقب من بيت أبي سفيان ولدا» reads oddly; reading taken: "he left no child"
+- 2026-12-23 · ledger · B9.566.01 — Yazīd «من ناحية القلب» at al-Yarmūk, against «على الميسرة» (B9.553.01); reading taken: both kept as printed, not reconciled
+- 2026-12-23 · ledger · B10.083.01 — «وليس في الكتب شيء»: which books is not said; reading taken: nothing of his is in "the Books"
