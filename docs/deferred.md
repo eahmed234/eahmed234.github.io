@@ -1409,3 +1409,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Khirāsh b. Umayyah
 - 2026-12-23 · ledger · I2.231.06 — the chain is printed «عن حرام بن هشام، عن أمية، عن خراش» (possibly a slip); reading taken: kept as printed
 - 2026-12-23 · ledger · I2.231.11 — the print has «خراش الكبي»; reading taken: al-Kaʿbī, as in the same entry's «الكعبي»
+- 2026-12-23 · fix · I 2:231, I 2:317 — the second man's first nisbah is printed «الكبي» at 2:231 and «الكلبي» in the cross-reference no. 2377 at 2:317; reading taken: the note omits it and says "a Khirāsh al-Salūlī"

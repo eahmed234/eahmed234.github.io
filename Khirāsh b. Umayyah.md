@@ -59,7 +59,7 @@ Khirāsh was present at al-Ḥudaybiyah, [[Ghazwat Khaybar|Khaybar]] and what ca
 
 **When he shaved the Prophet's ﷺ head.** It was on the day of al-Ḥudaybiyah or in the *ʿumrah* that followed it.[^i2.231] In a report from Khirāsh himself, he shaved the head of the Messenger of Allāh ﷺ at [[al-Marwah]] in [[ʿUmrat al-Qaḍāʾ|ʿUmrat al-Qaḍiyyah]].[^i2.231h]
 
-**One man or two.** Abū ʿUmar gave an entry to Khirāsh b. Umayyah b. al-Faḍl al-Kaʿbī and then mentioned a Khirāsh al-Kaʿbī al-Salūlī among the Companions, of whom he knew nothing further. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that they are without doubt one man, and that Abū ʿUmar took them for two because he had not traced the lineage in the first entry.[^i2.231]
+**One man or two.** Abū ʿUmar gave an entry to Khirāsh b. Umayyah b. al-Faḍl al-Kaʿbī and then mentioned a Khirāsh al-Salūlī among the Companions, of whom he knew nothing further. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that they are without doubt one man, and that Abū ʿUmar took them for two because he had not traced the lineage in the first entry.[^i2.231]
 
 ## References
 
