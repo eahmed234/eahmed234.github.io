@@ -1250,3 +1250,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B9.670.01 / S5.250.05 — Islam on the day of the Conquest, or later at al-Jiʿrānah; reading taken: both reported, not reconciled
 - 2026-12-23 · ledger · I4.361.02 — «في خلافة» names no caliph; reading taken: none named
 - 2026-12-23 · rewrite · I4.107.02 / I7.59.09 — which son obtained Suhayl's safety at the Conquest; reading taken: ʿAbdullāh, with "it is also said of Abū Jandal" in the disputed points
+
+## Ḥāṭib b. Abī Baltaʿah
+- 2026-12-23 · ledger · I2.5.16 — the print has «قصة مع رفيقه», apparently for «رقيقه»; reading taken: "a story about him in the time of ʿUmar", neither word rendered
+- 2026-12-23 · ledger · I2.5.10 — the chain is printed «عن أبيه جده»; reading taken: only the route through Yaḥyā b. ʿAbd al-Raḥmān b. Ḥāṭib is named
