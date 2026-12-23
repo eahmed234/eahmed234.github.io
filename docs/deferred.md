@@ -1669,3 +1669,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.382.01 — «البخاري» is printed for al-Najjārī; reading taken: nisbah left out of the rendering
 - 2026-12-23 · ledger · S11.383.02 — «فإني لو أضع القلم على أذني» is garbled; reading taken: "I had the pen at my ear", not to be quoted
 - 2026-12-23 · ledger · S11.383.05 — the death years on 11:383 (56 in one sentence; 54, 53, 55 … 40, 45, 41, 43 in another) disagree with each other and with I 2:492; reading taken: each as printed, the majority view 45 (I2.492.11, B11.171.01) to lead
+
+## al-Zubayr b. ʿAbd al-Muṭṭalib
+- 2026-12-23 · ledger · S11.82.06 — al-Zubayr's kunyah is printed «أبا الحارث» here and Abū al-Ṭāhir at I 2:457; reading taken: each as printed
+- 2026-12-23 · ledger · S11.87.02 — al-Zubayr is not among the four sons of ʿAbd al-Muṭṭalib who left issue, though 11:140 names his children; reading taken: both as printed
+- 2026-12-23 · ledger · S11.140.07 — «كانت سنة نحوا من ثلاثين سنة» read as ʿAbd Allāh's age (about thirty); «عشرة حوله مثلا» unclear; reading taken: "ten around him", «مثلا» not rendered
+- 2026-12-23 · ledger · S11.140.10 — Ḍubāʿah was ordered «(بالاستمرار)» in the Ḥajj, a manuscript has «بالأشواط»; reading taken: the instruction left unspecified in a note unless another cited page gives it
