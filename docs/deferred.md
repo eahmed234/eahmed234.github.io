@@ -1042,3 +1042,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.171.05 — «مكة الله الحرام» may have dropped a word; reading taken: as printed, "Makkah, the sacred (city) of Allāh"
 - 2026-12-23 · ledger · S2.171.07 — «أجل كما يجتنى من الشوك العنب» reads as irony but the print does not mark it; reading taken: "Yes — as grapes are picked from thorns!"
 - 2026-12-23 · rewrite · S2.173.07 — «ويمكن الجمع بينهما»: the two things reconciled are not named (fifteen and five years, or al-Zuhrī's report and the later date); reading taken: "the two datings can be reconciled"
+
+## al-Ḥiṣār fī Shiʿb Abī Ṭālib
+- 2026-12-23 · ledger · M1314.02 — the print of Muslim has «بني هشام»; reading taken: Banū Hāshim, as K 1590 has it
+- 2026-12-23 · ledger · K3882.01 — K 3882 and 4285 place the saying on the way to Ḥunayn, K 1590, 3058 and M 1314 in the Ḥajj; reading taken: each report's own occasion, not reconciled
