@@ -1318,3 +1318,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.375.14 — age at death ninety-seven in the matn, seventy-seven in manuscript أ (I4.375.18); reading taken: ninety-seven, the variant cited as taḥqīq
 - 2026-12-23 · ledger · S5.232.04 — whose words «كانت من أصغر ولده» are (the author's report or Muḥammad b. ʿUmar's gloss); reading taken: stated with no attribution
 - 2026-12-23 · ledger · S5.233.11 — the speaker of «غيروه» in the Jābir report via al-Bayhaqī is not named after «قال»; reading taken: "He said", no speaker named
+- 2026-12-23 · rewrite · B9.644.01 — *al-Bidāyah* prints the lineage «عامر بن صخر بن كعب», against «عامر بن عمرو بن كعب» in *al-Iṣābah* 4:374; reading taken: the lineage of *al-Iṣābah* (B is used only for what followed the Prophet's ﷺ death)
