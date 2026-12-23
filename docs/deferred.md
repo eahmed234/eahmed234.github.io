@@ -1193,3 +1193,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · I3.365.05 / S3.227.01 — *al-Iṣābah* has him emigrate with ʿAlī among the last; *Subul* 3:227 lists his lodging among the successive emigrants before the Prophet's ﷺ hijrah; reading taken: both stated as printed, no sequence drawn between them
 - 2026-12-23 · fix · I 3:365 (I3.365.15) — the blind audit also reads «سليمان سابق الفرس» as a likely slip for «سلمان»; no ruling in the glossary; reading taken: "Sulaymān", as printed
 - 2026-12-23 · fix · S 3:227 — ledger has no entry for «ويقال: بل نزل طلحة بن عبيد الله على أسعد بن زرارة»; reading taken: the note gives it as "it is also said"
+
+## Salamah b. al-Akwaʿ
+- 2026-12-23 · ledger · I3.127.03 — «وقيل: اسم أبيه وهب» does not say outright whose father is meant; reading taken: "his father", that is, Salamah's, the entry's subject
