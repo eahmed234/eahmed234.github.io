@@ -2,76 +2,73 @@
 title: "Wafd al-Ashʿariyyīn"
 arabic: "وفد الأشعريين"
 aliases:
-  - "Wafd al-Ashʿariyyīn wa-Ahl al-Yaman"
   - "Delegation of the Ash'aris"
   - "Delegation of al-Ash'ariyyin"
 type: event
 tags:
   - event
   - wufud
-  - 7-ah
-  - 9-ah
   - madinan_era
   - unverified
-date_hijri: "7 AH / 9 AH"
-leader: "[[Abū Mūsā al-Ashʿarī]] ﵁"
-delegation_members: "52 to 53 men of the Ashʿarīs from Yemen aboard the Ship"
-location: "Khaybar / Madīnah"
-primary_source: "*Subul al-Hudā*, 5:135; 6:273–274"
+date_hijri: "At the conquest of Khaybar"
+location: "[[Khaybar]]; near Madīnah in another account"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, no. 4230; *Subul al-Hudā*, 5:135–136; 6:273–274"
 ---
 
 # Wafd al-Ashʿariyyīn (وفد الأشعريين)
-*The arrival of the People of the Ship from Yemen, the prophetic prayer during the maritime storm, and the immortal praise: «The Ashʿarīs among mankind are like a pouch containing musk»*
 
-## 1. Departure from Yemen & The Storm at Sea
+*The coming of the Ashʿarīs from Yemen, the people of the ship*
 
-When news of the mission of the Prophet ﷺ reached Yemen, **[[Abū Mūsā al-Ashʿarī]]** ﵁ and his two elder brothers, **Abū Ruhm** and **Abū Burdah**, embarked from the Yemeni coastal district of Zabīd aboard a sailing vessel (*safīnah*) alongside **52 or 53 men** of their tribe, seeking to migrate to the Prophet ﷺ (*Subul al-Hudā*, 5:135; 6:273).
+The delegation of the Ashʿarīs (*Wafd al-Ashʿariyyīn*) was the coming to the Prophet ﷺ of [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ and men of his people from Yemen. When news of the Prophet's ﷺ going forth reached them, they set out by ship as emigrants to him. The ship cast them to [[Abyssinia|al-Ḥabashah]], where they stayed with [[Jaʿfar b. Abī Ṭālib]] ﵁, and they reached the Prophet ﷺ with Jaʿfar when he conquered [[Ghazwat Khaybar|Khaybar]]. He gave them a share of its spoils.[^bukh4230][^musl2502][^s5.135][^s6.273]
 
-While at sea, violent tempests battered the vessel until the passengers stood on the very brink of drowning (*ashrafū fī al-baḥri ʿalā al-gharaq*) (*Subul al-Hudā*, 6:273). Far away in Madīnah, the Prophet ﷺ was granted divine unveiling of their plight; sitting amidst his Companions, he suddenly raised his hands and supplicated:
-> «اللهم انج أصحاب السفينة»
-> *"O Allāh, deliver the people of the ship!"* (*Subul al-Hudā*, 6:273).
+## The voyage from Yemen
 
-After a short pause, the Prophet ﷺ announced: *«Istamaddat»* (*"It has found assistance and safety!"*) (*Subul al-Hudā*, 6:273). Driven off course across the Red Sea, the vessel made landfall on the coast of Abyssinia, where the Ashʿarīs met **[[Jaʿfar b. Abī Ṭālib]]** ﵁ and the Abyssinian emigrants at the court of [[al-Najāshī (Aṣḥamah)|al-Najāshī]] (*Subul al-Hudā*, 5:135).
+Abū Mūsā set out with two elder brothers, Abū Burdah and Abū Ruhm. With them were, as he put it, some (*biḍʿ*), or fifty-three, or fifty-two men of his people. Their ship cast them to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] in al-Ḥabashah, where they found Jaʿfar and his companions. Jaʿfar told them that the Messenger of Allāh ﷺ had sent his party there and ordered them to stay, and asked the newcomers to stay with them. They did so until they all came together.[^bukh4230][^musl2502][^s5.135]
 
-## 2. Arrival at Khaybar & Chanting Love for the Prophet ﷺ
+## Arrival at Khaybar
 
-The Ashʿarīs joined Jaʿfar's party aboard two ships provided by the Negus and crossed back to the Ḥijāz, arriving just as the Prophet ﷺ conquered **[[Ghazwat Khaybar]]** in 7 AH (*Subul al-Hudā*, 5:135). 
+They met the Prophet ﷺ when he had conquered [[Khaybar]]. He allotted them a share, or gave them some of the spoils. He apportioned nothing to anyone who had been absent from the conquest except the people of their ship, along with Jaʿfar and his companions.[^bukh4233][^musl2502] This giving is taken to have been with the consent of those who had won the spoils.[^musl2502b] In another report the Prophet ﷺ asked the Companions to let them share, and they did so.[^s5.135]
 
-As the Ashʿarī caravan approached, the Prophet ﷺ announced their imminent arrival to the Companions:
-> «يَقْدَمُ عَلَيْكُمْ قَوْمٌ هُمْ أَرَقُّ مِنْكُمْ قُلُوبًا»
-> *"There approaches you a people who possess softer hearts than you!"* (*Subul al-Hudā*, 6:273).
+The Prophet ﷺ met Jaʿfar, kissed his forehead and said that he did not know which gladdened him more, the conquest of Khaybar or Jaʿfar's arrival.[^s5.136]
 
-As they drew near the camp, the Ashʿarīs raised their voices in joyful desert cadence (*irtajazū*), chanting:
-> غَدًا نَلْقَى الأَحِبَّة ... مُحَمَّدًا وَحِزْبَه!
-> *"Tomorrow we shall meet the beloved ones: Muḥammad and his noble party!"* (*Subul al-Hudā*, 6:273).
+## The two hijrahs
 
-The Prophet ﷺ embraced them warmly and, with the unanimous consent of the Badri veterans of Khaybar, allotted them full shares from the spoils of Khaybar alongside the original participants (*Subul al-Hudā*, 5:135).
+Some people used to tell those who had come by ship that they had preceded them in the *hijrah*. [[Asmāʾ bint ʿUmays]] ﵂, who was one of those who came with them, had earlier emigrated to al-Najāshī. She was visiting [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ when [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ came in, asked who she was, and said: "We preceded you in the *hijrah*, so we have a better right to the Messenger of Allāh ﷺ than you." Asmāʾ was angered. She answered that they had been with the Messenger of Allāh ﷺ, who fed their hungry and admonished their ignorant, while she and her companions had been in the land of the distant and hated in al-Ḥabashah, for the sake of Allāh and His Messenger. She swore that she would neither eat nor drink until she had told him what ʿUmar said.[^bukh4230][^musl2502]
 
-## 3. Prophetic Commendations of Yemen & The Ashʿarīs
+When she told him, the Prophet ﷺ said: "He has no better right to me than you. He and his companions have one *hijrah*, and you, people of the ship, have two."[^bukh4231][^musl2502] Asmāʾ said that Abū Mūsā and the people of the ship came to her in groups to ask about these words, and that nothing in the world gladdened them more or was greater in their eyes. Abū Mūsā would ask her to repeat them.[^bukh4231][^musl2502]
 
-Upon their formal oath of allegiance in Madīnah, the Messenger of Allāh ﷺ delivered a succession of celebrated tributes immortalizing the virtue of the People of Yemen and the Ashʿarīs:
+## The supplication at sea and the arrival at Madīnah
 
-1. **The Gentle Hearts of Yemen**:
-> «أَتَاكُمْ أَهْلُ الْيَمَنِ، هُمْ أَرَقُّ أَفْئِدَةً وَأَلْيَنُ قُلُوبًا؛ الإِيمَانُ يَمَانٍ، وَالْحِكْمَةُ يَمَانِيَةٌ!»
-> *"The people of Yemen have come to you; they possess the tenderest of hearts and the gentlest of souls. True faith is Yemeni, and wisdom is Yemeni!"* (*Subul al-Hudā*, 6:274).
+According to a report that reached Maʿmar, the Messenger of Allāh ﷺ was sitting among his Companions one day when he said: "O Allāh, save the people of the ship." After a while he said *istamaddat*. When they drew near [[al-Madīnah al-Munawwarah|Madīnah]] he said: "They have come, led by a righteous man." The report says that those with him in the ship were the Ashʿarīs, and also speaks of those led by ʿAmr b. al-Ḥamiq al-Khuzāʿī. The Messenger of Allāh ﷺ asked where they had come from, and they said from Zabīd. He said: "May Allāh bless Zabīd." They added "and Zamaʿ", and he repeated his prayer for Zabīd; at the third time he said "and Zamaʿ".[^s6.273] Zamaʿ is one of the dwelling places of Ḥimyar in Yemen.[^s6.274]
 
-2. **The Fragrance of Musk**:
-> «الأَشْعَرِيُّونَ فِي النَّاسِ كَصُرَّةٍ فِيهَا مِسْكٌ»
-> *"The Ashʿarīs among mankind are like a pouch containing musk!"* (*Subul al-Hudā*, 6:274).
+Anas reported that the Messenger of Allāh ﷺ said: "There will come to you a people whose hearts are softer than yours." The Ashʿarīs then came, Abū Mūsā among them. As they drew near Madīnah they chanted in *rajaz* verse: «غدا نلقى الأحبة ... محمدا وحزبه» ("Tomorrow we meet the loved ones, Muḥammad and his party").[^s6.273] When they met the Messenger of Allāh ﷺ they accepted Islam and gave him the pledge. He said: "The Ashʿarīs among people are like a purse in which there is musk."[^s6.274]
 
-3. **The Blessing upon Zabīd and Zamaʿ**:
-When they reported their origin in Zabīd and Zamaʿ, the Prophet ﷺ thrice supplicated: *«Bārak Allāhu fī Zabīd... wa-fī Zamaʿ»* (*Subul al-Hudā*, 6:273).
+## Praise of the people of Yemen
 
----
+[[Abū Hurayrah]] ﵁ reported that the Prophet ﷺ said: "The people of Yemen have come to you; they are tenderer of heart and softer of heart. Faith is Yemeni and wisdom is Yemeni." In the same report he said that boasting and arrogance are among the owners of camels, and tranquillity and gravity among the people of sheep.[^bukh4388][^s6.274] In other reports they are "weaker of heart and tenderer of heart", and understanding (*fiqh*) is also called Yemeni,[^bukh4390][^musl52] meaning understanding in religion.[^musl52b] One report places boasting and arrogance among the *faddādūn*, the people of camel hair, toward the rising of the sun, and another has the words "the head of unbelief is toward the east".[^musl52] The *faddādūn* are those whose voices are loud over their tillage and cattle. It is also said that they are the owners of many camels, or camel drivers, cattlemen, donkey men and herdsmen, and that the word is the plural of *faddān*, the ploughing ox, its people being rough and harsh.[^s6.274]
 
-## 4. Strategic Significance
+Jubayr b. Muṭʿim reported that the Prophet ﷺ said: "The people of Yemen have come to you as though they were clouds, and they are the best of those on the earth." A man of the [[al-Anṣār|Anṣār]] asked: "Except us, O Messenger of Allāh?" He was silent, and the man asked again. The Prophet ﷺ then said, in a low word: "Except you."[^s6.274]
 
-1. **Opening of Southern Arabia**: The migration of the Ashʿarīs created the earliest organized bridgehead between the Islamic state and the southern tribes of Yemen (*Subul al-Hudā*, 6:273).
-2. **Exemplary Altruism (al-Ashʿariyyūn)**: Their social tradition—whereby in times of scarcity they pooled all their household food into a single garment and divided it equally—was elevated by the Prophet ﷺ into a defining communal virtue (*«hum minnī wa-anā minhum»*) (*Subul al-Hudā*, 6:274).
-3. **Pioneering Judicial & Scholarly Leadership**: The arrival of Abū Mūsā al-Ashʿarī provided the Caliphate with one of its foremost jurists, reciters of the Qurʾān, and military governors (*al-Iṣābah*, 4:181).
+## Differing accounts
 
----
+Abū Mūsā's report has the ship cast the party to al-Ḥabashah, from where they came to the Prophet ﷺ at Khaybar.[^bukh4230][^musl2502] Ibn Mandah's wording is that they sailed until they came to [[Makkah al-Mukarramah|Makkah]], and they then went overland to Madīnah.[^s5.135]
 
 ## References
 
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 5, p. 135; Vol. 6, pp. 273–274.
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+
+[^bukh4230]: *Ṣaḥīḥ al-Bukhārī*, no. 4230.
+[^bukh4231]: *Ṣaḥīḥ al-Bukhārī*, no. 4231.
+[^bukh4233]: *Ṣaḥīḥ al-Bukhārī*, no. 4233.
+[^bukh4388]: *Ṣaḥīḥ al-Bukhārī*, no. 4388.
+[^bukh4390]: *Ṣaḥīḥ al-Bukhārī*, no. 4390.
+[^musl52]: *Ṣaḥīḥ Muslim*, no. 52.
+[^musl52b]: *Ṣaḥīḥ Muslim*, no. 52, editor's note (taḥqīq).
+[^musl2502]: *Ṣaḥīḥ Muslim*, no. 2502.
+[^musl2502b]: *Ṣaḥīḥ Muslim*, no. 2502, editor's note (taḥqīq).
+[^s5.135]: *Subul al-Hudā*, 5:135.
+[^s5.136]: *Subul al-Hudā*, 5:136.
+[^s6.273]: *Subul al-Hudā*, 6:273, from ʿAbd al-Razzāq from Maʿmar; also from Ibn Saʿd, al-Bayhaqī and Aḥmad.
+[^s6.274]: *Subul al-Hudā*, 6:274.

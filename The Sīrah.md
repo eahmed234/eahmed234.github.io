@@ -106,7 +106,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 - [[Hadam Masjid al-Ḍirār]] (9 AH) — *The demolition of the mosque that the hypocrites built to do harm*
 - [[Ḥajjat Abī Bakr al-Ṣiddīq]] (9 AH) — *Abū Bakr leads the pilgrimage, and Sūrat Barāʾah is announced*
 - [[ʿĀm al-Wufūd]] (9 AH) — *The Year of Delegations*
-  - [[Wafd al-Ashʿariyyīn]] (7/9 AH) — *Arrival of the Yemeni Companions with Melody and Soft Hearts*
+  - [[Wafd al-Ashʿariyyīn]] — *The Ashʿarīs come from Yemen by ship and reach the Prophet ﷺ at Khaybar*
   - [[Wafd Thaqīf]] (9 AH) — *Submission of al-Ṭāʾif & Demolition of al-Lāt*
   - [[Wafd Banī Tamīm]] (9 AH) — *The Oratorical Contest & Sūrat al-Ḥujurāt*
   - [[Wafd Najrān]] (10 AH) — *The Christian Embassy, Event of Mubāhalah, and Dispatch of the Amīn*
