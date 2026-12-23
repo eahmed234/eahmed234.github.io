@@ -32,7 +32,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:139, 154; 11:82, 87, 140)"
 
 *Paternal uncle of the Prophet ﷺ and the first to call to Ḥilf al-Fuḍūl*
 
-Al-Zubayr b. [[ʿAbd al-Muṭṭalib]] was a paternal uncle of the Prophet ﷺ and the first to speak of [[Ḥilf al-Fuḍūl]] and call [[Quraysh]] to it.[^s2.154] He was one of the arbiters of Quraysh, a ready poet and a man of intellect and judgement, and he led [[Banū Hāshim]] and [[Banū al-Muṭṭalib]] in the [[Ḥarb al-Fijār|War of al-Fijār]]. He did not live to see Islam.[^s11.82]
+Al-Zubayr b. [[ʿAbd al-Muṭṭalib]] was a paternal uncle of the Prophet ﷺ and the first to speak of [[Ḥilf al-Fuḍūl]] and to call for it.[^s2.154] He was one of the arbiters of [[Quraysh]], a ready poet and a man of intellect and judgement, and he led [[Banū Hāshim]] and [[Banū al-Muṭṭalib]] in the [[Ḥarb al-Fijār|War of al-Fijār]]. He did not live to see Islam.[^s11.82]
 
 ## Lineage and name
 
@@ -52,13 +52,13 @@ Hāshim, Zuhrah and Taym then gathered in the house of [[ʿAbdullāh b. Judʿān
 
 Al-Zubayr had a son and two daughters. The son, ʿAbdullāh, whose mother was ʿĀtikah bint Abī Wahb b. ʿAmr b. ʿĀʾidh al-Makhzūmiyyah, accepted Islam.[^s11.140] He was among those who stood firm with the Prophet ﷺ on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^s11.140][^s5.329] The Prophet ﷺ used to call him "the son of my uncle and my beloved". According to another version, cited from Ibn Qutaybah, the words were "the son of my mother".[^s11.140]
 
-ʿAbdullāh was killed at Ajnādayn during the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, at about thirty years of age. He had killed a Roman patrician in single combat and fought another, and he was found slain among Romans whom he had killed. He left no issue.[^s11.140]
+ʿAbdullāh was killed at Ajnādayn during the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. He had killed a Roman patrician in single combat and fought another, and he was found slain among Romans whom he had killed. He left no issue.[^s11.140]
 
 Of the daughters, [[Ḍubāʿah bint al-Zubayr|Ḍubāʿah]] ﵂ was married to [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]] ﵁,[^s11.140] the Prophet ﷺ having given her to him in marriage.[^i6.160] Umm al-Ḥakam was married to [[Rabīʿah b. al-Ḥārith]].[^s11.140]
 
 ## Vocalisation of the name
 
-Most read the name al-Zubayr, with a *ḍammah* on the *zāy*. Mughalṭāy vocalised it al-Zabīr, with a *fatḥah*, and al-Balādhurī is the only other authority who does so.[^s11.82]
+The name is read al-Zubayr, with a *ḍammah* on the *zāy*, by all but a few. Mughalṭāy vocalised it al-Zabīr, with a *fatḥah*, and al-Balādhurī is the only other authority who does so.[^s11.82]
 
 ## References
 

@@ -1676,3 +1676,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.140.07 — «كانت سنة نحوا من ثلاثين سنة» read as ʿAbd Allāh's age (about thirty); «عشرة حوله مثلا» unclear; reading taken: "ten around him", «مثلا» not rendered
 - 2026-12-23 · ledger · S11.140.10 — Ḍubāʿah was ordered «(بالاستمرار)» in the Ḥajj, a manuscript has «بالأشواط»; reading taken: the instruction left unspecified in a note unless another cited page gives it
 - 2026-12-23 · rewrite · S11.87.01 — the print has «مخذوم» in the mother's lineage; reading taken: Makhzūm
+- 2026-12-23 · verify · S 11:88 — ʿAbd Allāh was "about thirty" on the day the Prophet ﷺ died, against 11:140, where «كانت سنة نحوا من ثلاثين سنة» follows his death at Ajnādayn; reading taken: his age is not stated
+- 2026-12-23 · verify · S 11:88 — after "three" children of al-Zubayr, a later list prints «ضباعة وأم هانئ، وأم الزبير، وصفية» as his "two" daughters; reading taken: the son and two daughters of 11:140, the other names left out
+- 2026-12-23 · verify · S 11:88 — the Prophet's ﷺ words to ʿAbd Allāh are printed «ابن عمتي وحبي», or «ابن أبي وحبي», against «ابن عمي وحبي» / «ابن أمي» at 11:140; reading taken: as at 11:140
