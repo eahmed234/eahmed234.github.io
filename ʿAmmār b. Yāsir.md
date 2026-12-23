@@ -13,128 +13,164 @@ tags:
   - badri
   - early_convert
   - makhzum
-  - madhhij
   - unverified
-death: 37 AH (martyred at the Battle of Ṣiffīn, aged 93; buried at Ṣiffīn)
-lineage: "ʿAmmār b. Yāsir b. ʿĀmir al-ʿAnsī al-Madhḥijī (confederates of Banū Makhzūm)"
-notable_status: "Early pioneer; son of the first martyrs of Islam; builder of the Prophet's Mosque; slain by the rebellious faction"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 305–307; vol. 3, pp. 280, 321; vol. 4, pp. 92, 365; vol. 10, pp. 144–152); [[al-Iṣābah]] (vol. 4, pp. 473–474, no. 5720; vol. 8, p. 190)"
+kunya: Abū al-Yaqẓān
+nisbah: al-ʿAnsī
+father: "[[Yāsir b. ʿĀmir]]"
+mother: "[[Sumayyah bint Khayyāṭ]]"
+siblings: ʿAbdullāh b. Yāsir
+confederacy: "[[Banū Makhzūm]]"
+battles:
+  - "[[Ghazwat Badr al-Kubrā]]"
+  - "[[Ghazwat Uḥud]]"
+  - "[[Ghazwat al-Khandaq]]"
+  - "[[Ghazwat Tabūk]]"
+death_hijri: 37
+death: "Killed at Ṣiffīn, 37 AH, on ʿAlī's side, aged 91, 93 or 94"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 4:473–474, no. 5720"
 ---
 
-# ʿAmmār b. Yāsir (عمار بن ياسر العنسي) ﵁
-*Abū al-Yaqẓān al-ʿAnsī al-Madhḥijī — al-Ṭayyib al-Muṭayyab (The Pure and Purified), The Steadfast Pioneer of Pure Faith and Martyr of the Righteous Cause*
+# ʿAmmār b. Yāsir (عمار بن ياسر) ﵁
+*Abū al-Yaqẓān, al-Ṭayyib al-Muṭayyab*
 
-> [!NOTE] Classical Scholarly Provenance
-> This biography is anchored directly in ***[[Subul al-Hudā war-Rashād]]*** by **[[al-Ṣāliḥī]]** (vol. 2, pp. 305–307; vol. 3, pp. 280, 321; vol. 4, pp. 92, 365; vol. 10, pp. 144–152) and ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*** by **[[Ibn Ḥajar al-ʿAsqalānī]]** (vol. 4, pp. 473–474, entry no. 5720; vol. 8, p. 190).
+ʿAmmār b. Yāsir ﵁, Abū al-Yaqẓān al-ʿAnsī, was an ally of [[Banū Makhzūm]] and one of the first forerunners in Islam. He was tortured in [[Makkah al-Mukarramah|Makkah]] for his faith, emigrated to [[al-Madīnah al-Munawwarah|Madīnah]] and was present at all the Prophet's ﷺ campaigns. The Prophet ﷺ foretold that the transgressing party would kill him, and he was killed at Ṣiffīn fighting on the side of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i4.473][^i4.474][^i8.190]
 
----
+## Name and family
 
-## 1. Lineage, Origins, and Confederation with Banū Makhzūm
+He was ʿAmmār b. Yāsir b. ʿĀmir b. Mālik b. Kinānah b. Qays b. al-Ḥuṣayn b. al-Wadhīm b. Thaʿlabah b. ʿAwf b. Ḥārithah b. ʿĀmir b. «بأمّ» b. ʿAns b. Mālik al-ʿAnsī. His mother was [[Sumayyah bint Khayyāṭ|Sumayyah]] ﵂, a freedwoman (*mawlāh*) of Banū Makhzūm.[^i4.473] His father [[Yāsir b. ʿĀmir|Yāsir]] was an ally of Abū Ḥudhayfah, who married him to Sumayyah. She bore him ʿAmmār, and Abū Ḥudhayfah freed him.[^i8.190] He had a brother, ʿAbdullāh.[^s2.360]
 
-### Ancestry and Makkan Confederacy
-- **Full Name**: ʿAmmār b. Yāsir b. ʿĀmir b. Mālik b. Kinānah b. Qays b. al-Ḥuṣayn b. al-Wadhīm b. Thaʿlabah b. ʿAwf b. Ḥārithah b. ʿĀmir b. Yaʾumm b. ʿAns al-ʿAnsī al-Madhḥijī (*al-Iṣābah*, 4:473).
-- **Kunya**: Abū al-Yaqẓān (*al-Iṣābah*, 4:473).
-- **Origins in Yemen**: His father, **Yāsir b. ʿĀmir**, departed Yemen alongside his two brothers, al-Ḥārith and Mālik, searching for a lost brother. Yāsir resolved to settle permanently in Makkah and entered into a formal confederation (*ḥilf*) with **Abū Ḥudhayfah b. al-Mughīrah al-Makhzūmī** (of [[Banū Makhzūm]]) (*al-Iṣābah*, 4:473; 8:190).
-- **Parents**: Abū Ḥudhayfah married Yāsir to his freedwoman **Sumayyah bint Khayyāṭ**; she gave birth to ʿAmmār, and Abū Ḥudhayfah manumitted him, securing ʿAmmār’s lifelong status as a client-confederate of Banū Makhzūm (*al-Iṣābah*, 8:190).
+## Islam and persecution in Makkah
 
-### Primacy in Islam
-ʿAmmār was among the earliest pioneers of Islam in **[[Dār al-Arqam]]**. He recorded the intimacy of the earliest circle:
-> «رَأَيْتُ رَسُولَ اللَّهِ ﷺ وَمَا مَعَهُ إِلَّا خَمْسَةُ أَعْبُدٍ وَامْرَأَتَانِ وَأَبُو بَكْرٍ!»
-> *"I saw the Messenger of Allāh ﷺ when there were with him none but five slaves, two women, and Abū Bakr!"* (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 4:473).
+ʿAmmār, his father and his mother were among the earliest in Islam.[^i8.190] He said: «رأيت رسول الله صلى الله عليه وآله وسلم وما معه إلا خمسة أعبد وامرأتان، وأبو بكر» ("I saw the Messenger of Allāh ﷺ when there were with him only five slaves, two women and Abū Bakr").[^bukh3857] In a report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] he is one of the first seven to make their Islam public, with the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]], Sumayyah, [[Ṣuhayb b. Sinān|Ṣuhayb]], [[Bilāl b. Rabāḥ|Bilāl]] and al-Miqdād.[^s2.307]
 
-Ibn Masʿūd numbered ʿAmmār among the first seven persons to openly profess their faith in Makkah (*al-Iṣābah*, 4:473).
+The family were tortured for the sake of Allāh on the burning ground of Makkah. The Prophet ﷺ used to pass by them and say: "Patience, family of Yāsir! Your appointed place is Paradise."[^i8.190][^i4.473] Those without protection were put in iron armour and scorched in the sun.[^s2.360] ʿAmmār was tortured until he did not know what he was saying.[^i3.365][^s2.360] A man who saw marks on his back was told by him that this was how [[Quraysh]] had tortured him.[^s2.360] It is also reported that the polytheists burned him with fire, and that the Prophet ﷺ passed his hand over his head, saying: "O fire, be coolness and safety for ʿAmmār as you were for Ibrāhīm."[^s10.244]
 
----
+Yāsir died under the torment. Sumayyah spoke harshly to [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], who stabbed her and killed her; ʿAbdullāh was shot and fell.[^s2.360] She is called the first martyr in Islam.[^s2.360] In another account she was tortured by the family of Banū al-Mughīrah and refused to give up Islam until they killed her.[^i8.190] When Abū Jahl was killed at [[Ghazwat Badr al-Kubrā|Badr]], the Prophet ﷺ said to ʿAmmār: "Allāh has killed your mother's killer."[^i8.190]
 
-## 2. The Agony of the Sands & The First Martyrs of Islam
+It is agreed that the words of the Qurʾān "except one who is compelled while his heart is at rest in faith" (al-Naḥl 16:106) came down about him.[^i4.474] He also spoke verses recalling Bilāl and his companions, whom Abū Bakr freed from their torment.[^s2.362]
 
-Because ʿAmmār’s family lacked the protection of a native Quraysh clan, their former patron clan [[Banū Makhzūm]], spearheaded by the arch-tyrant **[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]**, singled them out for barbaric persecution (*Subul al-Hudā*, 2:305–307; *al-Iṣābah*, 8:190):
-- Dressing them in iron mail and forcing them flat onto the incandescent desert gravel of al-Baṭḥāʾ during the scorching midday heat.
-- Subjecting them to brutal beatings, firebrands, and water-boarding.
+## Emigration
 
-Passing by their torment, the Messenger of Allāh ﷺ wept and comforted them with the divine promise:
-> «صَبْرًا آلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّةُ! اللَّهُمَّ اغْفِرْ لِآلِ يَاسِرٍ، وَقَدْ فَعَلْتَ!»
-> *"Patience, O family of Yāsir! For indeed your appointed rendezvous is Paradise! O Allāh, forgive the family of Yāsir, and indeed You have already done so!"* (*Subul al-Hudā*, 2:305; *al-Iṣābah*, 4:473).
+Whether ʿAmmār emigrated to [[Abyssinia|al-Ḥabashah]] is disputed.[^i4.473] He emigrated to Madīnah.[^i4.473] Al-Barāʾ ﵁ named him among the early arrivals: after [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] came ʿAmmār and Bilāl,[^bukh3924] and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ with twenty Companions, before the Prophet ﷺ himself.[^bukh3925] In a report of the pairing of Companions as brothers, ʿAmmār was paired with [[Ḥudhayfah b. al-Yamān]].[^s3.365]
 
-### The First Martyr in Islam: Sumayyah ﵂
-When **Sumayyah** steadfastly refused to renounce the Prophet ﷺ despite severe agony, Abū Jahl hurled foul obscenities at her and stabbed her in the groin with his spear, martyring her on the spot (*al-Iṣābah*, 8:190). She thus attained the immortal echelon of becoming the **very first martyr in Islam** (*awwal shahīdah fī al-Islām*) (*Subul al-Hudā*, 2:306; *al-Iṣābah*, 8:190). Her husband **Yāsir** was martyred shortly thereafter under torture (*Subul al-Hudā*, 2:306).
+When the Prophet ﷺ stopped at Qubāʾ, ʿAmmār said that he must have a place to shade himself and pray in. He gathered stones and built the mosque of Qubāʾ, and was the first to build a mosque.[^s3.267] It is said that he was also the first to set up a place of prayer in his house.[^b10.650]
 
-### Divine Absolution: The Heart Serenely Content in Faith
-Tortured past human endurance, the polytheists submerged ʿAmmār in water until he uttered an outward phrase praising their idols to escape execution (*Subul al-Hudā*, 2:306). 
+## Building the Prophet's ﷺ mosque
 
-Weeping bitterly, ʿAmmār came to the Messenger of Allāh ﷺ and cried: *"O Messenger of Allāh, I am ruined! They did not release me until I reviled you and spoke favorably of their gods!"* The Prophet ﷺ asked gently:
-> «كَيْفَ تَجِدُ قَلْبَكَ؟»
-> *"How do you find your heart?"*
+When the [[Bināʾ al-Masjid al-Nabawī|Prophet's ﷺ mosque was built]], the others carried one brick at a time and ʿAmmār two. The Prophet ﷺ saw him and brushed the dust off him,[^bukh447] saying: «ويح عمار تقتله الفئة الباغية عمار يدعوهم إلى الله ويدعونه إلى النار» ("Alas for ʿAmmār! The transgressing party will kill him; ʿAmmār calls them to Allāh and they call him to the Fire").[^bukh2812] ʿAmmār said: "I seek refuge in Allāh from trials."[^bukh447] In another report the Prophet ﷺ told him that the people had one reward and he two, and that his last provision would be a drink of milk.[^s3.337]
 
-ʿAmmār replied: *"I find it serenely content and brimming with faith!"* (*muṭmaʾinnan bil-īmān*). The Prophet ﷺ wiped away his tears and said:
-> «إِنْ عَادُوا لَكَ فَعُدْ لَهُمْ!»
-> *"If they return to torture you, return to uttering what you said!"* (*Subul al-Hudā*, 2:306; *al-Iṣābah*, 4:474).
+While the building went on, ʿAmmār chanted lines he had heard from ʿAlī, not knowing whom they meant. Sharp words followed between him and [[ʿUthmān b. Maẓʿūn]], with a threat of a blow to the face. The Prophet ﷺ was angered and said: "ʿAmmār b. Yāsir is the skin between my eyes and my nose." He took ʿAmmār by the hand, went round the mosque with him and wiped the dust from his hair.[^s3.336]
 
-Regarding ʿAmmār, Allāh revealed the eternal Quranic dispensation:
-> ﴿مَنْ كَفَرَ بِاللَّهِ مِنْ بَعْدِ إِيمَانِهِ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ﴾
-> *(Whoever disbelieves in Allāh after his belief—except for one who is forced while his heart remains serenely content with faith — al-Naḥl, 16:106)* (*Subul al-Hudā*, 2:306; *al-Iṣābah*, 4:474).
+## Campaigns
 
----
+ʿAmmār was present at Badr and at all the campaigns.[^i4.473][^s4.112] On the night before Badr the Prophet ﷺ sent him and Ibn Masʿūd to go round the enemy; they reported that the enemy were frightened and that rain was pouring on them.[^s4.30] According to a report with a broken chain, though its narrators are those of the *Ṣaḥīḥ*, he swore an oath on the day of [[Ghazwat Uḥud|Uḥud]] and the polytheists were routed.[^s10.243]
 
-## 3. Builder of the Sanctuaries & Prophecy of the Rebellious Faction
+After [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], Muʿāwiyah b. al-Mughīrah, who had been given safe-conduct on terms that made his life forfeit if he stayed beyond three days, stayed and hid. The Prophet ﷺ sent [[Zayd b. Ḥārithah]] and ʿAmmār to where he was, and they killed him.[^s4.311][^s4.312] In the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] the banner of the [[al-Muhājirūn|Muhājirūn]] was given to Abū Bakr, or, it is also said, to ʿAmmār.[^s4.345]
 
-Following the Hijrah, ʿAmmār took an energetic part in constructing both Masjid Qubāʾ and the Prophet's Mosque (**[[Bināʾ al-Masjid al-Nabawī]]**) (*Subul al-Hudā*, 3:280, 321). 
+On the way back from [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]], he and [[ʿAbbād b. Bishr]] undertook to guard the Prophet ﷺ at night in a mountain pass, and ʿAmmār slept while ʿAbbād took the first watch and prayed. A man pursuing the Muslims shot ʿAbbād with arrows; when ʿAbbād woke ʿAmmār and he rose, the man fled.[^s5.179] It is said that the one shot was ʿAmmār, but [[al-Wāqidī]] held it better established that it was ʿAbbād.[^s5.180]
 
-While other Companions carried one adobe brick (*labinah*) at a time, ʿAmmār carried two bricks at once, saying: *"I carry this for myself and this for the Messenger of Allāh!"* Seeing him coated from head to toe in dust, the Messenger of Allāh ﷺ approached, brushed the dust from ʿAmmār’s face with his own hands, and uttered the monumental prophecy:
-> «وَيْحَ عَمَّارٍ! تَقْتُلُهُ الْفِئَةُ الْبَاغِيَةُ؛ يَدْعُوهُمْ إِلَى الْجَنَّةِ، وَيَدْعُونَهُ إِلَى النَّارِ!»
-> *"Woe to ʿAmmār! He will be slain by the rebellious faction; he calls them to Paradise, and they call him to the Fire!"* (*Ṣaḥīḥ al-Bukhārī*, no. 447; *Subul al-Hudā*, 3:321; *al-Iṣābah*, 4:474).
+At [[Ghazwat al-Khandaq|the digging of the trench]], the Prophet ﷺ wiped his head and said: "Hardship for the son of Sumayyah! A transgressing party will kill you."[^musl2915]
 
-ʿAmmār smiled through the dust and replied: *"I seek refuge in Allāh from trials!"*
+On the [[Ghazwat Tabūk|Tabūk]] expedition the Prophet ﷺ sent him to question a group of hypocrites about what they had said; they then came to the Prophet ﷺ with excuses.[^s5.445] When some hypocrites plotted to throw the Prophet ﷺ from a mountain pass, he ordered ʿAmmār to lead his she-camel by the halter and Ḥudhayfah to drive her from behind.[^s5.466]
 
----
+## Merits
 
-## 4. Military Exploits & Prophetic Praises
+[[Abū al-Dardāʾ]] described ʿAmmār as the one whom Allāh protected from Satan by the tongue of His Prophet ﷺ.[^bukh3743] When ʿAmmār asked leave to enter, the Prophet ﷺ said: "Give him leave; welcome to the good one, the one made good (*al-ṭayyib al-muṭayyab*)." ʿAlī also reported that the Prophet ﷺ said ʿAmmār had been filled with faith up to his *mushāsh*,[^i4.473] the heads of the bones such as the elbows, shoulders and knees.[^i4.473n]
 
-ʿAmmār witnessed **[[Ghazwat Badr al-Kubrā]]** (2 AH), **[[Ghazwat Uḥud]]** (3 AH), and all the campaigns of the Messenger of Allāh ﷺ (*al-Iṣābah*, 4:473). At **[[Ghazwat al-Khandaq]]** (5 AH), ʿAmmār dug tirelessly in the trench until he collapsed from sheer exhaustion, whereupon the Prophet ﷺ playfully threw earth over his hair, saying: *“Arise, O Abū al-Yaqẓān!”* (*Subul al-Hudā*, 4:365).
+[[Khālid b. al-Walīd]] ﵁ related that he had spoken harshly to ʿAmmār, who complained to the Prophet ﷺ. The Prophet ﷺ said: "Whoever is hostile to ʿAmmār, Allāh is hostile to him; and whoever hates ʿAmmār, Allāh hates him."[^i4.474] Ḥudhayfah reported the words: "Follow the two who come after me, Abū Bakr and ʿUmar, and be guided by the guidance of ʿAmmār", a ḥadīth al-Tirmidhī graded *ḥasan*. [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ reported that whenever ʿAmmār was given a choice between two things he chose the easier.[^i4.474] In a report with a *ḥasan* chain, Paradise longs for three: ʿAlī, ʿAmmār and, the narrator thought, [[Abū Dharr al-Ghifārī|Abū Dharr]]; another, also *ḥasan*, names Salmān as the third.[^s11.290] Among the men in worn clothes whose oath Allāh would fulfil, the Prophet ﷺ counted ʿAmmār.[^s10.243] [[ʿAmr b. al-ʿĀṣ]] testified that the Prophet ﷺ died loving Ibn Sumayyah and Ibn Masʿūd.[^s11.401]
 
-### Celestial Praises Bestowed upon Him
-- **Filled with Faith to the Marrow**: The Prophet ﷺ declared:
-  > «إِنَّ عَمَّارًا مُلِئَ إِيمَانًا إِلَى مُشَاشِهِ!»
-  > *"Verily, ʿAmmār has been filled with faith to his very marrow and joints!"* (*al-Iṣābah*, 4:473).
-- **The Pure and Purified**: When ʿAmmār sought permission to enter upon the Prophet ﷺ, the Messenger of Allāh ﷺ said:
-  > «ائْذَنُوا لَهُ، مَرْحَبًا بِالطَّيِّبِ الْمُطَيَّبِ!»
-  > *"Admit him! Welcome to the pure and purified!"* (*al-Iṣābah*, 4:473).
-- **Divine Protection**: When a disagreement arose between Khālid b. al-Walīd and ʿAmmār, the Prophet ﷺ warned:
-  > «مَنْ عَادَى عَمَّارًا عَادَاهُ اللَّهُ، وَمَنْ أَبْغَضَ عَمَّارًا أَبْغَضَهُ اللَّهُ!»
-  > *"Whoever shows enmity to ʿAmmār, Allāh shows enmity to him; and whoever hates ʿAmmār, Allāh hates him!"* (*Jāmiʿ al-Tirmidhī*; *al-Iṣābah*, 4:474). Khālid immediately sought out ʿAmmār and reconciled with him.
-- **Guidance for the Ummah**: The Prophet ﷺ stated:
-  > «اقْتَدُوا بِاللَّذَيْنِ مِنْ بَعْدِي: أَبِي بَكْرٍ وَعُمَرَ، وَاهْتَدُوا بِهَدْيِ عَمَّارٍ!»
-  > *"Model yourselves after the two who come after me: Abū Bakr and ʿUmar, and be guided by the guidance of ʿAmmār!"* (*al-Iṣābah*, 4:474).
+ʿUmar ﵁ said that no one was more deserving of a seat beside him than [[Khabbāb b. al-Aratt|Khabbāb]] except one man, whom one report names as Bilāl and another as ʿAmmār.[^s2.359] When a man spoke ill of ʿĀʾishah in his presence, ʿAmmār rebuked him for hurting the beloved of the Messenger of Allāh ﷺ.[^i8.233]
 
----
+## Narration
 
-## 5. Governorship of Kūfah & Severed Ear at Yamāmah
+He narrated a number of ḥadīths from the Prophet ﷺ. [[Abū Mūsā al-Ashʿarī|Abū Mūsā]], [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[ʿAbdullāh b. Jaʿfar]], Abū Lās al-Khuzāʿī and Abū al-Ṭufayl narrated from him, as did a group of the Tābiʿīn.[^i4.474] He told how, when the Prophet ﷺ had sent him on an errand, he became ritually impure, found no water and rolled in the earth as an animal does.[^musl368] He reminded ʿUmar of a journey on which ʿUmar had not prayed while he had rolled in the earth and prayed; the Prophet ﷺ had told him that it would have been enough to strike the earth with his palms, blow on them and wipe his face and hands.[^bukh338]
 
-- **The Battle of Yamāmah (12 AH)**: During the Wars of Apostasy, ʿAmmār fought with reckless bravery against Musaylimah al-Kadhdhāb. A sword strike sliced off his ear, leaving it dangling; yet ʿAmmār mounted a rock, shook his bloody ear, and rallied the retreating believers: *"O assembly of Muslims! Are you fleeing from Paradise?! I am ʿAmmār b. Yāsir, come to me!"* (*al-Iṣābah*, 4:473).
-- **Governorship of Kūfah**: Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ appointed ʿAmmār as military governor (*amīr*) of Kūfah alongside **[[ʿAbdullāh b. Masʿūd]]**, writing to the garrison:
-  > *"I have sent you ʿAmmār as your commander and Ibn Masʿūd as your teacher and minister; they are two of the noble companions of Muḥammad from among the people of Badr, so follow their example and heed their instruction!"* (*al-Iṣābah*, 4:201, 473).
+When [[Umm Salamah]]'s ﵂ nursing of her daughter Zaynab was keeping the Prophet ﷺ away, ʿAmmār, called in one wording of the report her brother through her mother, took the child from her.[^s11.189]
 
----
+## After the Prophet ﷺ
 
-## 6. Martyrdom at Ṣiffīn (37 AH)
+ʿAmmār was present at al-Yamāmah, where his ear was cut off.[^i4.473] ʿUmar appointed him governor of al-Kūfah, sending Ibn Masʿūd to teach, and wrote to its people that the two were among the nobles of the Companions of Muḥammad ﷺ and that they should follow them.[^i4.201][^i4.473] During the unrest against [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, the Egyptians hoped for help from no one except Muḥammad b. Abī Bakr, Muḥammad b. Jaʿfar and ʿAmmār.[^b10.285]
 
-In **37 AH**, during the tragic confrontation of Ṣiffīn, ʿAmmār stood firmly in the front lines of the army of the Commander of the Faithful **[[ʿAlī b. Abī Ṭālib]]** ﵁ (*al-Iṣābah*, 4:474). Although an elder of **ninety-three years**, he fought with the ferocity of a youth, declaring:
-> *"By Allāh, if they beat us back until they reach the date palms of Hajar, we know with certainty that we are upon the truth and they are upon falsehood!"*
+When Ṭalḥah, al-Zubayr and ʿĀʾishah ﵃ went to al-Baṣrah, ʿAlī sent ʿAmmār and [[al-Ḥasan b. ʿAlī|al-Ḥasan]] ﵄ to al-Kūfah to call its people out.[^bukh7100][^bukh3772] ʿAmmār told them from the pulpit that he knew ʿĀʾishah was the Prophet's ﷺ wife in this world and the next, but that Allāh was testing them whether they would follow Him or her.[^bukh3772] Abū Mūsā and Abū Masʿūd told him that nothing he had done since becoming a Muslim was more disliked by them than his haste in this matter; he answered that nothing they had done was more disliked by him than their slowness.[^bukh7102]
 
-Asking for a drink of watered milk (*ḍayḥ min laban*), he drank it and smiled, recalling the Prophet's words: *“Your last drink in this world will be a draft of milk!”* 
+## Death at Ṣiffīn
 
-He charged into the opposing ranks and was struck down as a martyr (*al-Iṣābah*, 4:474). His martyrdom sent shockwaves through both armies, as everyone remembered the mutawātir Prophetic pronouncement: **«تَقْتُلُهُ الْفِئَةُ الْبَاغِيَةُ»** (*"The rebellious faction shall kill him"*). 
+It is related that ʿAmmār fell gravely ill, fainted and came to, and said that he would not die in his bed: the Prophet ﷺ had told him that the transgressing party would kill him and that his last provision would be a draught of watered milk.[^s10.151] At Ṣiffīn, when asked to swear an oath, he said that if their opponents struck them with their swords until they reached the palm branches of Hajar, he would still know that his side was in the right and the others in the wrong. He did not swear, and was killed that day.[^s10.243]
 
-ʿAlī b. Abī Ṭālib ﵁ wept over him, personally prayed his funeral prayer, and buried him in his blood-stained clothes at Ṣiffīn without washing him (*al-Iṣābah*, 4:474).
+He was killed in the year 37.[^b10.502] He charged; Ibn Jawn al-Sakūnī and Abū al-Ghādiyah al-Fazārī attacked him, Abū al-Ghādiyah stabbing him and Ibn Jawn cutting off his head.[^b10.531] According to al-Wāqidī's report, ʿAlī prayed over him and did not wash him.[^b10.652] It is said that he was buried there. He was tall, dark and broad-shouldered, with greyish-blue eyes, and did not dye his white hair.[^b10.652]
 
----
+## Disputed points
 
-## 7. Primary Source Citations
-1. **[[al-Ṣāliḥī]]**, Shams al-Dīn Muḥammad b. Yūsuf. *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād]]*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993:
-   - *Persecution of the Family of Yāsir & Revelation of 16:106*: Vol. 2, pp. 305–307.
-   - *Building Qubāʾ & Prophet's Mosque, Prophecy of Rebellious Faction*: Vol. 3, pp. 280, 321.
-   - *Badr & Digging the Trench at al-Khandaq*: Vol. 4, pp. 92, 365.
-   - *Prophecy of Rebellious Faction & Period of Turmoil*: Vol. 10, pp. 144–152.
-2. **[[Ibn Ḥajar al-ʿAsqalānī]]**. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995:
-   - *Biography, Virtues, Kūfah Mission, & Martyrdom at Ṣiffīn*: Vol. 4, pp. 473–474, entry no. 5720.
-   - *Sumayyah bint Khayyāṭ*: Vol. 8, p. 190, entry no. 11343.
+**His emigration to al-Ḥabashah.** Al-Suhaylī held it soundest, with the scholars of the *Sīrah* such as [[Mūsā b. ʿUqbah]] and al-Wāqidī, that he was not among the emigrants.[^s2.404] Another list includes him while noting doubt whether he had gone.[^s2.368]
+
+**When the foretelling was spoken.** The reports place the words about the transgressing party both at the building of the mosque and at the digging of the trench.[^bukh447][^musl2915] [[Umm Salamah]] also reported the words "The transgressing party will kill you."[^musl2916] Al-Samhūdī argued that they were spoken at the second building of the mosque, since [[ʿAmr b. al-ʿĀṣ]], whose son later quoted them to him, became a Muslim in the fifth year of the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^s3.344] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers the ḥadīths that the transgressing party would kill ʿAmmār mass-transmitted (*mutawātir*).[^i4.474] Al-Tirmidhī's wording from [[Abū Hurayrah]], which he graded *ḥasan ṣaḥīḥ gharīb*, begins "Rejoice, ʿAmmār".[^s10.152]
+
+**Who killed him.** Two men disputing over having killed him came before [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], and ʿAbdullāh b. ʿAmr reminded them of the Prophet's ﷺ words.[^b10.533] Muʿāwiyah said that those who had brought him had killed him,[^b10.537] an interpretation [[Ibn Kathīr]] calls far-fetched.[^b10.537]
+
+**The lines of rajaz.** [[Ibn Hishām]] held that certain lines of *rajaz* beginning "we have killed you over its interpretation", associated with the [[ʿUmrat al-Qaḍāʾ]], were ʿAmmār's on another day; [[al-Suhaylī]] took this to be Ṣiffīn.[^s5.196]
+
+**His age.** Ibn Ḥajar reports agreement that he was killed on ʿAlī's side at Ṣiffīn, in the month of Rabīʿ, aged ninety-three.[^i4.474] The age is also given as ninety-one, and it is said to have been ninety-four.[^b10.652]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*. Beirut, 1414/1993.
+- Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Beirut, 1415/1995.
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*, ed. al-Turkī.
+
+[^bukh338]: *Ṣaḥīḥ al-Bukhārī*, no. 338.
+[^bukh447]: *Ṣaḥīḥ al-Bukhārī*, no. 447.
+[^bukh2812]: *Ṣaḥīḥ al-Bukhārī*, no. 2812.
+[^bukh3743]: *Ṣaḥīḥ al-Bukhārī*, no. 3743.
+[^bukh3772]: *Ṣaḥīḥ al-Bukhārī*, no. 3772.
+[^bukh3857]: *Ṣaḥīḥ al-Bukhārī*, no. 3857.
+[^bukh3924]: *Ṣaḥīḥ al-Bukhārī*, no. 3924.
+[^bukh3925]: *Ṣaḥīḥ al-Bukhārī*, no. 3925.
+[^bukh7100]: *Ṣaḥīḥ al-Bukhārī*, no. 7100.
+[^bukh7102]: *Ṣaḥīḥ al-Bukhārī*, no. 7102.
+[^musl368]: *Ṣaḥīḥ Muslim*, no. 368.
+[^musl2915]: *Ṣaḥīḥ Muslim*, no. 2915.
+[^musl2916]: *Ṣaḥīḥ Muslim*, no. 2916.
+[^i3.365]: *al-Iṣābah*, 3:365, from Ibn Saʿd.
+[^i4.201]: *al-Iṣābah*, 4:201.
+[^i4.473]: *al-Iṣābah*, no. 5720 (4:473).
+[^i4.473n]: *al-Iṣābah*, 4:473 n. 4 (taḥqīq).
+[^i4.474]: *al-Iṣābah*, no. 5720 (4:474).
+[^i8.190]: *al-Iṣābah*, 8:190, from Ibn Isḥāq, Ibn Saʿd and others.
+[^i8.233]: *al-Iṣābah*, 8:233, from al-Tirmidhī.
+[^s2.307]: *Subul al-Hudā*, 2:307, from Aḥmad and Ibn Mājah.
+[^s2.359]: *Subul al-Hudā*, 2:359, from al-Balādhurī.
+[^s2.360]: *Subul al-Hudā*, 2:360, from Ibn Saʿd, al-Balādhurī and al-Bayhaqī.
+[^s2.362]: *Subul al-Hudā*, 2:362.
+[^s2.368]: *Subul al-Hudā*, 2:368.
+[^s2.404]: *Subul al-Hudā*, 2:404.
+[^s3.267]: *Subul al-Hudā*, 3:267, from Yūnus b. Bukayr.
+[^s3.336]: *Subul al-Hudā*, 3:336.
+[^s3.337]: *Subul al-Hudā*, 3:337.
+[^s3.344]: *Subul al-Hudā*, 3:344.
+[^s3.365]: *Subul al-Hudā*, 3:365, from Sunayd.
+[^s4.30]: *Subul al-Hudā*, 4:30.
+[^s4.112]: *Subul al-Hudā*, 4:112.
+[^s4.311]: *Subul al-Hudā*, 4:311.
+[^s4.312]: *Subul al-Hudā*, 4:312.
+[^s4.345]: *Subul al-Hudā*, 4:345.
+[^s5.179]: *Subul al-Hudā*, 5:179.
+[^s5.180]: *Subul al-Hudā*, 5:180.
+[^s5.196]: *Subul al-Hudā*, 5:196.
+[^s5.445]: *Subul al-Hudā*, 5:445.
+[^s5.466]: *Subul al-Hudā*, 5:466.
+[^s10.151]: *Subul al-Hudā*, 10:151, from al-Ṭabarānī and al-Bazzār, with a *ḥasan* chain.
+[^s10.152]: *Subul al-Hudā*, 10:152.
+[^s10.243]: *Subul al-Hudā*, 10:243, from al-Ṭabarānī.
+[^s10.244]: *Subul al-Hudā*, 10:244, from Ibn Saʿd.
+[^s11.189]: *Subul al-Hudā*, 11:189.
+[^s11.290]: *Subul al-Hudā*, 11:290.
+[^s11.401]: *Subul al-Hudā*, 11:401.
+[^b10.285]: *al-Bidāyah wa-l-Nihāyah*, 10:285.
+[^b10.502]: *al-Bidāyah wa-l-Nihāyah*, 10:502.
+[^b10.531]: *al-Bidāyah wa-l-Nihāyah*, 10:531, from Ibn Dīzīl.
+[^b10.533]: *al-Bidāyah wa-l-Nihāyah*, 10:533.
+[^b10.537]: *al-Bidāyah wa-l-Nihāyah*, 10:537.
+[^b10.650]: *al-Bidāyah wa-l-Nihāyah*, 10:650.
+[^b10.652]: *al-Bidāyah wa-l-Nihāyah*, 10:652.
