@@ -14,7 +14,7 @@ tags:
   - unverified
 kunya:
   - Abū ʿAmr
-  - Abū ʿAbdillāh
+  - Abū ʿAbdillāh (it is also said)
 nasab: "ʿĀṣim b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḥārithah b. Ḍubayʿah b. Ḥarām"
 clan: "Banū al-ʿAjlān"
 confederacy: "Confederate of the Anṣār"
@@ -42,11 +42,11 @@ He was ʿĀṣim b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḥārithah b. Ḍubayʿ
 
 ## Badr and Uḥud
 
-The biographers agree in mentioning him among those of Badr.[^i3.463] He was one of eight men who were not present at the fighting and to whom the Prophet ﷺ assigned their shares and rewards, having left him behind over the people of Qubāʾ and al-ʿĀliyah.[^s4.62] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the view to be relied upon, affirmed by [[Ibn Isḥāq]] and others, is that he was not present at the battle: he set out, suffered a fracture, and the Prophet ﷺ sent him back from [[al-Rawḥāʾ]] and left him as his deputy over al-ʿĀliyah, the upper district of [[al-Madīnah al-Munawwarah|Madīnah]].[^i3.463] According to another report, the Prophet ﷺ left him behind over the people of Qubāʾ and al-ʿĀliyah because of something that had reached him about them, and allotted him his share and his reward. He was present at [[Ghazwat Uḥud|Uḥud]] and what came after it.[^i3.464]
+He is agreed to be mentioned among those of Badr.[^i3.463] He was one of eight men who were not present at the fighting and to whom the Prophet ﷺ assigned their shares and rewards, having left him behind over the people of Qubāʾ and al-ʿĀliyah.[^s4.62] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the view to be relied upon, affirmed by [[Ibn Isḥāq]] and others, is that he was not present at the battle: he set out, suffered a fracture, and the Prophet ﷺ sent him back from [[al-Rawḥāʾ]] and left him as his deputy over al-ʿĀliyah of [[al-Madīnah al-Munawwarah|Madīnah]].[^i3.463] According to another report, the Prophet ﷺ left him behind over the people of Qubāʾ and al-ʿĀliyah because of something that had reached him about them, and allotted him his share and his reward. He was present at [[Ghazwat Uḥud|Uḥud]] and what came after it.[^i3.464]
 
 ## Tabūk and Masjid al-Ḍirār
 
-For the expedition of [[Ghazwat Tabūk|Tabūk]] ʿĀṣim gave seventy *wasqs* of dates in charity.[^s5.435] The Prophet ﷺ called [[Mālik b. al-Dukhshum]], Maʿn b. ʿAdī and ʿĀṣim, and ordered the [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]] demolished and burned. When he came to Madīnah, he offered ʿĀṣim the site to take as a house. ʿĀṣim replied that he would not make a house of a mosque about which Allāh had sent down what He had sent down, and asked that it be given to [[Thābit b. Aqram]], who had no dwelling. The Prophet ﷺ gave it to Thābit.[^s5.472]
+For the expedition of [[Ghazwat Tabūk|Tabūk]],[^s5.434] ʿĀṣim gave seventy *wasqs* of dates in charity.[^s5.435] The Prophet ﷺ called [[Mālik b. al-Dukhshum]], Maʿn b. ʿAdī and ʿĀṣim, and ordered them to demolish and burn the [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]]. They reached it between the sunset and night prayers, burned it and razed it to the ground. When the Prophet ﷺ came to Madīnah, he offered ʿĀṣim the site to take as a house. ʿĀṣim replied that he would not make a house of a mosque about which Allāh had sent down what He had sent down, and asked that it be given to [[Thābit b. Aqram]], who had no dwelling. The Prophet ﷺ gave it to Thābit.[^s5.472]
 
 ## The question of *liʿān*
 
@@ -60,11 +60,11 @@ When [[Thābit b. Qays]] shut himself in his house weeping because the verses of
 
 ## Narration
 
-Al-Shaʿbī narrated from him, and he has a narration recorded by Aḥmad. Reports from him also come by way of his son Abū al-Qaddāḥ, in the *Muwaṭṭaʾ* and the *Sunan*.[^i3.464n] Ibn Ḥajar holds that al-Baghawī erred in treating ʿĀṣim b. ʿAdī and ʿĀṣim the father of Abū al-Qaddāḥ as two men; Ibn Khuzaymah states that they are one.[^i3.464] A version of [[Abū Bakr al-Ṣiddīq|Abū Bakr]]'s ﵁ address after the Prophet's ﷺ death, reported by Ibn Jarīr, has an addition from ʿĀṣim: "I am only like you, and I do not know; perhaps you will burden me with what the Messenger of Allāh ﷺ was able to bear."[^s12.315]
+Al-Shaʿbī narrated from him, and he has a narration recorded by Aḥmad. Reports from him also come by way of his son Abū al-Qaddāḥ, in the *Muwaṭṭaʾ* and the *Sunan*.[^i3.464n] Ibn Ḥajar holds that al-Baghawī erred in treating ʿĀṣim b. ʿAdī and ʿĀṣim the father of Abū al-Qaddāḥ as two men; Ibn Khuzaymah states that they are one.[^i3.464] A version of [[Abū Bakr al-Ṣiddīq|Abū Bakr]]'s ﵁ address after the Prophet's ﷺ death has an addition from ʿĀṣim: "I am only like you, and I do not know; perhaps you will burden me with what the Messenger of Allāh ﷺ was able to bear."[^s12.315]
 
 ## Death
 
-ʿĀṣim died in the year 45, aged 115, or, it is said, 120.[^i3.464] A grandson of ʿAbd al-Raḥmān b. ʿAwf likewise said that he lived 120 years. When death came to him and his family wept, he told them, «لا تبكوا علي، إنما فنيت فناء» ("Do not weep over me; I have only worn away"). He was short of stature.[^i3.464d]
+ʿĀṣim died in the year 45, aged 115, or, it is said, 120.[^i3.464] When death came to him and his family wept, he told them, «لا تبكوا علي، إنما فنيت فناء» ("Do not weep over me; I have only worn away"). He was short of stature.[^i3.464d]
 
 ## References
 
@@ -76,7 +76,7 @@ Al-Shaʿbī narrated from him, and he has a narration recorded by Aḥmad. Repor
 [^i3.463]: *al-Iṣābah*, no. 4371 (3:463).
 [^i3.464]: *al-Iṣābah*, no. 4371 (3:464), from al-Wāqidī, al-Zubayr b. Bakkār, Ibn Saʿd, Ibn al-Sakan and others.
 [^i3.464n]: *al-Iṣābah*, no. 4371 (3:463–464); al-Bukhārī also brought the report in *al-Tārīkh*.
-[^i3.464d]: *al-Iṣābah*, no. 4371 (3:464), from ʿAbd al-ʿAzīz b. ʿImrān's family report and al-Ṭabarī.
+[^i3.464d]: *al-Iṣābah*, no. 4371 (3:464), from the family report of ʿAbd al-ʿAzīz b. ʿImrān, in which a grandson of ʿAbd al-Raḥmān b. ʿAwf also gives his age as 120, and from al-Ṭabarī.
 [^bukh4745]: *Ṣaḥīḥ al-Bukhārī*, no. 4745.
 [^bukh5259]: *Ṣaḥīḥ al-Bukhārī*, no. 5259.
 [^bukh5310]: *Ṣaḥīḥ al-Bukhārī*, no. 5310.
@@ -84,7 +84,8 @@ Al-Shaʿbī narrated from him, and he has a narration recorded by Aḥmad. Repor
 [^musl1492]: *Ṣaḥīḥ Muslim*, no. 1492.
 [^musl1497]: *Ṣaḥīḥ Muslim*, no. 1497.
 [^s4.62]: *Subul al-Hudā*, 4:62.
-[^s5.435]: *Subul al-Hudā*, 5:435.
+[^s5.434]: *Subul al-Hudā*, 5:434.
+[^s5.435]: *Subul al-Hudā*, 5:435, from al-Wāqidī.
 [^s5.472]: *Subul al-Hudā*, 5:472.
 [^s10.095]: *Subul al-Hudā*, 10:95, from al-Ṭabarānī.
-[^s12.315]: *Subul al-Hudā*, 12:315.
+[^s12.315]: *Subul al-Hudā*, 12:315, from Ibn Jarīr.
