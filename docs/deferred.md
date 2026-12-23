@@ -1080,3 +1080,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S5.204.01 — Muḥammad b. ʿUmar's report that Budayl did not leave Makkah until Marr al-Ẓahrān stands against the reports that he came to the Prophet ﷺ after the attack on Khuzāʿah; reading taken: both reported, with his verdict
 - 2026-12-23 · rewrite · I1.409.01 vs S5.201.01 — *al-Iṣābah* has Quraysh take refuge in Budayl's and Rāfiʿ's houses on the day of the Conquest, *Subul* has Khuzāʿah do so at Banū Bakr's attack; reading taken: each as printed, not reconciled
 - 2026-12-23 · fix · I 2:13–14 (no. 1572) — ledger has no entry for the corrected statement on Ḥabīb b. Budayl and «من كنت مولاه»; reading taken: named among those who testified to hearing it, in a report whose isnād Ibn Ḥajar grades weak
+
+## Muṣʿab b. ʿUmayr
+- 2026-12-23 · ledger · I6.98.05 — «أجوده خلة» is perhaps a misprint of «حلة»; reading taken: "the finest of them in *khullah*", nothing built on clothing
+- 2026-12-23 · ledger · I6.98.07 — «في الصحيح عن حبان» is perhaps «خباب», who narrates it at K 1276; reading taken: as printed, a note cites K 1276 for the report
