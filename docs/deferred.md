@@ -1416,3 +1416,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.274.06 — the wording of the objection to Abū al-Faraj («كان مختارا لذلك … وخرج») is elliptical; reading taken: his not emigrating was by choice, as he had not accepted Islam with his household
 - 2026-12-23 · ledger · I4.274.09 — whether «وهو أسن ولد أبي بكر» falls under «يقال»; reading taken: kept under the hedge
 - 2026-12-23 · ledger · I4.276.05 — whether the account of his death continues ʿAbd al-ʿAzīz al-Zuhrī's report; reading taken: stated with no speaker named
+- 2026-12-23 · ledger · B11.328.01 — «وأراد قتل أبيه أبي بكر، فتقدم إليه أبوه» is unclear in sequence; reading taken: entry as printed; a note may say he challenged to combat at Badr and Uḥud and leave the wish to kill out
+- 2026-12-23 · ledger · I8.286.01–02 — the print of 8:286 lacks Qurībah's entry heading and has «خلفه»; reading taken: Qurībah, sister of Umm Salamah; "harshness" without naming the quality
+- 2026-12-23 · ledger · K5666.01, M2387.01 — the son of Abū Bakr / brother of ʿĀʾishah to be sent for is not named; reading taken: no name
+- 2026-12-23 · ledger · B 10:438 — "ʿAbd al-Raḥmān b. Abī Bakr" put over the treasury of al-Baṣrah at the Camel may be a slip for another man; reading taken: not ledgered
