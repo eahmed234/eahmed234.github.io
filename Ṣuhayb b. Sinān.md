@@ -41,7 +41,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 3:364
 
 *Abū Yaḥyā al-Namarī, al-Rūmī*
 
-Ṣuhayb b. Sinān ﵁ was an early Muslim and Companion of the Prophet ﷺ, known as al-Rūmī because the Romans (*al-Rūm*) took him captive as a child.[^i3.364] He was tormented in [[Makkah al-Mukarramah|Makkah]] for his faith, gave up his wealth to [[Quraysh]] according to the accounts of his emigration, and was present at [[Ghazwat Badr al-Kubrā|Badr]] and the engagements after it.[^i3.365][^s3.227] The dying [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ charged him with leading the people in prayer until a successor was agreed upon.[^i3.366]
+Ṣuhayb b. Sinān ﵁ was an early Muslim and Companion of the Prophet ﷺ, known as al-Rūmī because the Romans (*al-Rūm*) took him captive as a child.[^i3.364] He was tormented in [[Makkah al-Mukarramah|Makkah]] for his faith, gave up his wealth to [[Quraysh]] so that he could emigrate, and was present at [[Ghazwat Badr al-Kubrā|Badr]] and the engagements after it.[^i3.365][^s3.227] The dying [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ charged him with leading the people in prayer until a successor was agreed upon.[^i3.366]
 
 ## Name and lineage
 
@@ -55,13 +55,13 @@ His father and his paternal uncle governed al-Ubullah on behalf of Kisrā, and t
 
 Ṣuhayb said that he had been a companion of the Messenger of Allāh ﷺ before his mission.[^i3.365] He and [[ʿAmmār b. Yāsir]] ﵁ accepted Islam while the Prophet ﷺ was in [[Dār al-Arqam]].[^i3.364] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] and Mujāhid counted him among the first seven who made their Islam public.[^s2.307][^i3.365]
 
-He was one of the weak believers who were tormented for Allāh's sake.[^s2.359][^i3.365] ʿAmmār, Ṣuhayb, Abū Fāʾid, [[ʿĀmir b. Fuhayrah]] and others were tormented until they did not know what they were saying, and the verse «ثم إن ربك للذين هاجروا من بعد ما فتنوا» ("Then your Lord, to those who emigrated after they had been put to trial", [[Sūrat al-Naḥl|al-Naḥl]] 16:110) came down about them.[^i3.365]
+He was one of the weak believers who were tormented for Allāh's sake.[^s2.359][^i3.365] It is reported that ʿAmmār, Ṣuhayb, Abū Fāʾid, [[ʿĀmir b. Fuhayrah]] and others were tormented until they did not know what they were saying, and that the verse «ثم إن ربك للذين هاجروا من بعد ما فتنوا» ("Then your Lord, to those who emigrated after they had been put to trial", [[Sūrat al-Naḥl|al-Naḥl]] 16:110) came down about them.[^i3.365]
 
 ## Emigration to Madīnah
 
 When Ṣuhayb wished to emigrate, the unbelievers of Quraysh objected that he had come to them a poor man, grown rich among them, and now meant to leave with both his wealth and his person. He asked whether they would let him go if he gave them his wealth, they agreed, and he gave it to them. When the news reached the Prophet ﷺ, he said: «ربح صهيب ربح صهيب» ("Ṣuhayb has profited, Ṣuhayb has profited").[^s3.227]
 
-It is also said that a band of polytheists followed him as he emigrated. He told them that he was one of their best archers, and that they would not reach him until he had shot every arrow he had at them and then struck them with his sword; but if it was his property they wanted, he would direct them to it. They made a pact, and went back and took it. When he came to the Prophet ﷺ, the Prophet said to him: "The sale has profited", and the verse "And among people is he who sells himself, seeking the good pleasure of Allāh" ([[Sūrat al-Baqarah|al-Baqarah]] 2:207) was sent down.[^i3.365] Saʿīd b. al-Musayyab gave this as the occasion of the verse, and it is also reported from Abū ʿUthmān al-Nahdī and from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]].[^i3.365]
+It is also said that a band of polytheists followed him as he emigrated. He told them that he was one of their best archers, and that they would not reach him until he had shot every arrow he had at them and then struck them with his sword; but if it was his property they wanted, he would direct them to it. They agreed; he made a pact with them and directed them to it, and they went back and took it. When he came to the Prophet ﷺ, the Prophet said to him: "The sale has profited", and the verse "And among people is he who sells himself, seeking the good pleasure of Allāh" ([[Sūrat al-Baqarah|al-Baqarah]] 2:207) was sent down.[^i3.365] Saʿīd b. al-Musayyab gave this as the occasion of the verse, and it is also reported from Abū ʿUthmān al-Nahdī and from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]].[^i3.365]
 
 He emigrated with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ among the last of those who emigrated that year, and the two arrived in the middle of Rabīʿ al-Awwal.[^i3.365] He and Ṭalḥah b. ʿUbayd Allāh ﵁ lodged with Khubayb b. Isāf at al-Sunḥ.[^s3.227] The Prophet ﷺ is reported to have made a brotherhood between him and [[al-Ḥārith b. al-Ṣimmah]] ﵁.[^i1.673]
 
@@ -73,13 +73,13 @@ He is among the Companions from whom the account of [[al-Isrāʾ wal-Miʿrāj|th
 
 ## Merits
 
-During the truce that followed [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Abū Sufyān b. Ḥarb|Abū Sufyān]], then still an unbeliever, came upon Salmān, Ṣuhayb and [[Bilāl b. Rabāḥ|Bilāl]] ﵃ among a group of people.[^musl2504b] They said that the swords of Allāh had not yet taken their due from the neck of the enemy of Allāh. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ rebuked them for speaking so to the elder and chief of Quraysh, and told the Prophet ﷺ, who said: "Abū Bakr, perhaps you have angered them. If you have angered them, you have angered your Lord." Abū Bakr went to them and asked, "Brothers, have I angered you?" They answered: "No. May Allāh forgive you, brother."[^musl2504]
+During the truce that followed [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Abū Sufyān b. Ḥarb|Abū Sufyān]], then still an unbeliever, came upon [[Salmān al-Fārisī|Salmān]], Ṣuhayb and [[Bilāl b. Rabāḥ|Bilāl]] ﵃ among a group of people.[^musl2504b] They said that the swords of Allāh had not yet taken their due from the neck of the enemy of Allāh. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ rebuked them for speaking so to the elder and chief of Quraysh, and told the Prophet ﷺ, who said: "Abū Bakr, perhaps you have angered them. If you have angered them, you have angered your Lord." Abū Bakr went to them and asked, "Brothers, have I angered you?" They answered: "No. May Allāh forgive you, brother."[^musl2504]
 
-The Prophet ﷺ is also reported to have said: "The foremost are four: I am the foremost of the Arabs, Ṣuhayb is the foremost of the Romans, Bilāl is the foremost of the Abyssinians, and Sulaymān is the foremost of the Persians."[^i3.365]
+The Prophet ﷺ is also reported to have said: "The foremost are four: I am the foremost of the Arabs, Ṣuhayb is the foremost of the Romans (*sābiq al-Rūm*), Bilāl is the foremost of the Abyssinians, and Sulaymān is the foremost of the Persians."[^i3.365]
 
 ## With ʿUmar
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ once visited Ṣuhayb in al-ʿĀliyah. On seeing him, Ṣuhayb called out "Yā nās", and ʿUmar asked why he was calling "the people" (*al-nās*); he was in fact calling his servant boy Yuḥannas.[^i3.366] ʿUmar told him that he faulted only three things in him: he claimed to be an Arab while his tongue was foreign, he took a *kunyah* from the name of a prophet, and he squandered his wealth. Ṣuhayb answered that he spent his wealth only on what was right, that the Prophet ﷺ had given him his *kunyah*, and that as for his Arab descent, the Romans had captured him when he was small and so he had taken on their tongue.[^i3.365][^i3.366]
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ once visited Ṣuhayb in al-ʿĀliyah. On seeing him, Ṣuhayb called out "Yā nās", and ʿUmar asked why he was calling "the people" (*al-nās*); he was in fact calling his servant boy Yuḥannas.[^i3.365][^i3.366] ʿUmar told him that he faulted only three things in him: he claimed to be an Arab while his tongue was foreign, he took a *kunyah* from the name of a prophet, and he squandered his wealth. Ṣuhayb answered that he spent his wealth only on what was right, that the Prophet ﷺ had given him his *kunyah*, and that as for his Arab descent, the Romans had captured him when he was small and so he had taken on their tongue.[^i3.366]
 
 When ʿUmar was stabbed, Ṣuhayb began crying, "Alas, my brother!" ʿUmar said: "Do you not know that the Prophet ﷺ said: The dead man is punished for the weeping of the living?"[^bukh1290] In another report, Ṣuhayb came from his house and stood before ʿUmar weeping.[^musl927]
 
@@ -93,7 +93,7 @@ His sons Ḥabīb, Ḥamzah, Saʿd, Ṣāliḥ, Ṣayfī, ʿAbbād, ʿUthmān an
 
 ## Death
 
-Ṣuhayb died in the year 38 AH, or, by another view, 39 AH.[^i3.366] According to a report that [[al-Wāqidī]] took from one of Ṣuhayb's descendants, he died in Shawwāl 38 AH aged seventy.[^i3.366] He died in [[al-Madīnah al-Munawwarah|al-Madīnah]], aged over seventy.[^b10.671]
+Ṣuhayb died in the year 38 AH, or, by another view, 39 AH.[^i3.366][^b10.671] According to a report that [[al-Wāqidī]] took from one of Ṣuhayb's descendants, he died in Shawwāl 38 AH aged seventy.[^i3.366] He died in [[al-Madīnah al-Munawwarah|al-Madīnah]], aged over seventy.[^b10.671]
 
 ## References
 
