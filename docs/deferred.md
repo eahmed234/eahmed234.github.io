@@ -790,3 +790,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Abū Dujānah
 - 2026-12-22 · fix · I 2:500, S 4:244 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the year of al-Yamāmah (12, stated in Zayd b. al-Khaṭṭāb's entry) and whose meaning of *khalīl* the page explains; reading taken: as the pages have them, in the note
+
+## Sariyyat Usāmah b. Zayd
+- 2026-12-22 · ledger · S6.248.14 — the sermon is dated Saturday 10 Muḥarram 11, earlier than the order for the expedition (Monday, late Ṣafar); reading taken: the entry gives the date as printed; a note leaves the sermon undated
+- 2026-12-22 · ledger · S6.250.11 — «ونخلعهم», probably a misprint for «ونخلهم»; reading taken: palms not mentioned, only dwellings and tillage
+- 2026-12-22 · ledger · S6.251.05 — «فيها أبو بكر وعمرو» in Ibn Saʿd's report, perhaps «وعمر»; reading taken: only Abū Bakr is named
