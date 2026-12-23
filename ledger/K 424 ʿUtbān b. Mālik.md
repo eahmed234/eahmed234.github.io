@@ -1,9 +1,9 @@
 # ʿUtbān b. Mālik — the Ṣaḥīḥayn
 
-- pages read: K 424, 425, 667, 686, 840, 1186, 4009, 4010, 5401, 6423, 6938; M 33, 343, 348.
+- pages read: K 424, 425, 667, 686, 840, 1186, 4009, 4010, 5401, 6423, 6938; M 33, 343, 347, 348.
 - taḥqīq: the editor's notes on M 33 and M 343 are glosses; no entries taken.
 - feeds: ʿUtbān b. Mālik
-- skipped: chains; chapter headings printed after the reports; M 33's remarks on later obligations (al-Zuhrī) and Maḥmūd's memory of the Prophet ﷺ.
+- skipped: chains; chapter headings printed after the reports (except the one after M 347); M 33's remarks on later obligations (al-Zuhrī) and Maḥmūd's memory of the Prophet ﷺ.
 - unsettled: none.
 
 ## Ṣaḥīḥayn
@@ -95,6 +95,10 @@ The Prophet ﷺ said "We have hurried the man"; ʿUtbān asked what is due from 
 ### M343.03 · matn · plain
 > قال رسول الله صلى الله عليه وآله وسلم &quot;إنما الماء من الماء&quot;
 The Messenger of Allāh ﷺ said: "Water is only from water."
+
+### M347.01 · taḥqīq · plain
+> باب نسخ &quot;الماء من الماء&quot;. ووجوب الغسل بالتقاء الختانين
+(The edition's chapter heading, printed after no. 347:) chapter on the abrogation of "water is from water", and the obligation of ghusl when the two circumcised parts meet.
 
 ### M348.01 · matn · plain
 > إذا جلس بين شعبها الأربع ثم جهدها. فقد وجب عليه الغسل&quot;. وفي حديث مطر &quot;وإن لم ينزل
