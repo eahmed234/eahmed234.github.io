@@ -1,6 +1,6 @@
 ---
 title: Hind bint ʿUtbah
-arabic: هند بنت عتبة العبشمية
+arabic: هند بنت عتبة
 type: person
 tags:
   - person
@@ -14,85 +14,109 @@ aliases:
   - Hind bint ʿUtbah al-Qurashiyyah
   - Mother of Muʿāwiyah
   - Hind bint Utbah
-birth: Makkah
-death: the year fourteen AH (or caliphate of ʿUthmān)
-clan: Banū ʿAbd Shams
+father: "[[ʿUtbah b. Rabīʿah]]"
 tribe: Quraysh
-spouse: "[[Abū Sufyān b. Ḥarb]] ﵁"
-children: "[[Muʿāwiyah b. Abī Sufyān]] ﵁, ʿUtbah b. Abī Sufyān, Juwayriyah"
-primary_source: "*al-Iṣābah*, 8:346–347 (entry 11860); *Subul al-Hudā*, 5:247, 254–255, 297–298"
+spouse:
+  - al-Fākih b. al-Mughīrah al-Makhzūmī
+  - "[[Abū Sufyān b. Ḥarb]] ﵁"
+children:
+  - "[[Muʿāwiyah b. Abī Sufyān]] ﵁"
+  - ʿUtbah b. Abī Sufyān
+  - Juwayriyah bint Abī Sufyān
+siblings:
+  - Fāṭimah bint ʿUtbah
+battles:
+  - "[[Ghazwat Uḥud|Uḥud]] (with Quraysh)"
+  - al-Yarmūk
+death: In the caliphate of ʿUmar (year 14) or of ʿUthmān
+primary_source: "*al-Iṣābah*, 8:346–347 (no. 11860); *Subul al-Hudā*, 5:254–255"
 ---
 
-# Hind bint ʿUtbah (هند بنت عتبة العبشمية)
-*The Aristocratic Matron of Banū ʿAbd Shams, Mother of Muʿāwiyah, and the Repentant Voice of the Women's Pledge*
+# Hind bint ʿUtbah (هند بنت عتبة)
+*Mother of Muʿāwiyah, enemy of the Prophet ﷺ at Uḥud who accepted Islam at the conquest of Makkah*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from *al-Iṣābah*, 8:346–347 (entry 11860), cross-referenced with *Subul al-Hudā*, 5:247, 254–255, 297–298.
+Hind bint ʿUtbah was one of the leading women of [[Quraysh]], a woman of judgment, shrewdness and leadership among her people.[^b9.646] The wife of [[Abū Sufyān b. Ḥarb|Abū Sufyān]] ﵁ and the mother of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁,[^i8.346][^b11.395] she was present at [[Ghazwat Uḥud|Uḥud]] against the Muslims, where she mutilated the body of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, and she accepted Islam at the [[Fatḥ Makkah|conquest of Makkah]].[^i8.346] She is remembered for her answers to the Prophet ﷺ when the women gave their pledge.[^i8.346]
 
----
+## Lineage and family
 
-## 1. Lineage & Matron of Quraysh
-Hind bint ʿUtbah belonged to the pre-eminent dynastic house of **Banū ʿAbd Shams b. ʿAbd Manāf** of Quraysh (*al-Iṣābah*, 8:346).
+She was Hind bint [[ʿUtbah b. Rabīʿah|ʿUtbah b. Rabīʿah]] b. ʿAbd Shams b. ʿAbd Manāf al-Qurashiyyah.[^i8.346] Fāṭimah bint ʿUtbah was her sister.[^i8.275]
 
-- **Full Paternal Lineage**: Hind bint ʿUtbah b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf al-Qurashiyyah al-ʿAbshamiyyah (*al-Iṣābah*, 8:346).
-- **Consort & Descendants**: She was married to the supreme chieftain of Quraysh, **[[Abū Sufyān b. Ḥarb]]** ﵁, and was the mother of **[[Muʿāwiyah b. Abī Sufyān]]** ﵁ and ʿUtbah b. Abī Sufyān (*al-Iṣābah*, 8:346).
-- **Tragedy of Badr & Early Hostility**: At the Battle of Badr (2 AH), her father ʿUtbah, her paternal uncle Shaybah, and her brother al-Walīd b. ʿUtbah were all slain in the opening duels. Grieved by her loss, she incited the Qurashī lines at Uḥud (3 AH) with rousing war poetry (*al-Iṣābah*, 8:346).
+She was first married to al-Fākih b. al-Mughīrah al-Makhzūmī.[^b11.393] He saw a man leaving the guest house where she lay asleep, went to her and kicked her.[^b11.394] She swore to her father that al-Fākih was lying about her, and ʿUtbah challenged him to take the case to one of the soothsayers of Yemen.[^b11.394] The soothsayer struck her on the shoulder and said: "Rise, neither ugly nor an adulteress; and you shall bear a king called Muʿāwiyah."[^b11.395] She refused to return to al-Fākih, and Abū Sufyān married her.[^b11.395]
 
----
+Muʿāwiyah's full brother ʿUtbah b. Abī Sufyān[^i5.47] and his full sister Juwayriyah[^i8.75] were also children of Abū Sufyān.
 
-## 2. Transformation on the Eve of the Conquest (8 AH)
-On the eve of the Conquest of Makkah (**[[Fatḥ Makkah]]**, 8 AH), when **[[Abū Sufyān b. Ḥarb]]** returned from the Prophet's camp at Marr al-Ẓahrān having declared his Islam, Hind observed the vast discipline, night vigils, and prayer of the ten thousand Muslims encamped outside Makkah (*al-Iṣābah*, 8:347; *Subul al-Hudā*, 5:247).
+## Enmity before Islam
 
-She marveled to Abū Sufyān:
-> «وَاللَّهِ مَا رَأَيْتُ اللَّهَ تَعَالَى عُبِدَ حَقَّ عِبَادَتِهِ فِي هَذَا الْمَسْجِدِ قَبْلَ اللَّيْلَةِ! وَاللَّهِ إِنْ بَاتُوا إِلَّا مُصَلِّينَ قِيَامًا وَرُكُوعًا وَسُجُودًا!»
-> *"By Allāh, I have never seen Allāh worshipped as He truly deserves to be worshipped in this Mosque before tonight! By Allāh, they did not pass the night except in prayer—standing, bowing, and prostrating!"* (*al-Iṣābah*, 8:347).
+The accounts of her before Islam are well known.[^i8.346] When [[Abū Lahab]] left his clan and backed Quraysh against them, he met her and asked whether he had helped [[al-Lāt]] and al-ʿUzzā; she answered that he had, and wished him a good reward.[^s2.377] In her own later words, she had been the Prophet's ﷺ enemy "with all enmity": whenever Quraysh sent out an expedition, she was with it in person or as its helper.[^s5.254] In an account of the emigration of Zaynab, the daughter of the Prophet ﷺ, who was married to Abū al-ʿĀṣ, Hind is quoted as saying: "This is on account of your father."[^s11.29]
 
-### Smashing the Household Idol
-Upon returning inside her home, Hind took an adze (*qaddūm*) and violently smashed the wooden and stone idol in her private chamber into splinters, declaring:
-> «كُنَّا مَعَكَ فِي غُرُورٍ!»
-> *"We were with you in nothing but utter delusion!"* (*al-Iṣābah*, 8:347; *Subul al-Hudā*, 5:255).
+## Uḥud
 
----
+Abū Sufyān took her with him to [[Ghazwat Uḥud|Uḥud]].[^s4.183] When the two sides drew near, she rose among the women with her, and they beat tambourines while she urged on [[Banū ʿAbd al-Dār]] in verse.[^s4.191] [[Abū Dujānah]] ﵁, holding the sword the Messenger of Allāh ﷺ had given him, brought it down on the parting of her head and then turned it away, unwilling to strike with that sword a woman who had no helper.[^s4.193] [[al-Zubayr b. al-ʿAwwām|Al-Zubayr]] and [[al-Barāʾ b. ʿĀzib|al-Barāʾ]] ﵄ saw her and her companions fleeing with their garments tucked up.[^s4.195]
 
-## 3. The Women's Pledge on Mount al-Ṣafā (Qurʾān 60:12)
-Following the cleansing of the Kaʿbah, the Messenger of Allāh ﷺ sat upon the elevation of Mount al-Ṣafā to receive the oath of fealty (*al-bayʿah*) from the men, followed by the women of Makkah (*Subul al-Hudā*, 5:247).
+Her father and her brother had been killed at [[Ghazwat Badr al-Kubrā|Badr]], and when Ḥamzah was killed she mutilated him.[^b9.646] It is reported that [[Waḥshī b. Ḥarb|Waḥshī]] brought her Ḥamzah's liver and that she chewed it and spat it out. She then gave Waḥshī her garments and ornaments, promised him ten dinars at [[Makkah al-Mukarramah|Makkah]], and went with him to where Ḥamzah lay, where she cut from his liver and cut off his nose and ears.[^s4.218] She and the women with her mutilated the slain Companions, and she made anklets and necklaces of the men's ears and noses.[^s4.220] She then climbed a high rock and cried out in verse: "We have repaid you for the day of Badr."[^s4.218] She went on stirring people up against the Muslims until Allāh brought the conquest.[^i8.346]
 
-Hind approached in a group of women, cloaked and veiled (*mutanaqqibah*) so the Prophet ﷺ would not immediately recognize her (*al-Iṣābah*, 8:346). The Prophet ﷺ recited the conditions of the pledge revealed in Sūrat al-Mumtaḥanah (60:12):
+## Acceptance of Islam
 
-1. **Monotheism**: *«That they will not associate anything with Allāh.»* Hind assented: *"You take from us an oath that you did not take from the men, and we accept it!"* (*Subul al-Hudā*, 5:247).
-2. **Prohibition of Theft**: *«Nor steal.»* Hind interjected: *"O Messenger of Allāh! Indeed, Abū Sufyān is a miserly man, and I have taken from his provisions without his knowledge to feed our family; is there sin upon me?"* Abū Sufyān, standing nearby, declared: *"Whatever you took in the past is entirely lawful for you!"* (*al-Iṣābah*, 8:346). The Prophet ﷺ smiled and asked:
-   > «وَإِنَّكِ لَهِنْدُ بِنْتُ عُتْبَةَ؟»
-   > *"Are you indeed Hind bint ʿUtbah?"*
-   She uncovered her face and replied:
-   > «أَنَا هِنْدُ بِنْتُ عُتْبَةَ، فَاعْفُ عَمَّا سَلَفَ عَفَا اللَّهُ عَنْكَ!»
-   > *"I am Hind bint ʿUtbah; forgive what has passed, may Allāh forgive you!"* (*al-Iṣābah*, 8:346; *Subul al-Hudā*, 5:247).
-3. **Prohibition of Adultery**: *«Nor commit adultery.»* Hind proclaimed with instinctive aristocratic dignity:
-   > «وَهَلْ تَزْنِي الْحُرَّةُ؟!»
-   > *"Does a free noblewoman ever commit adultery?!"* (*al-Iṣābah*, 8:346).
-4. **Prohibition of Infanticide**: *«Nor kill their children.»* Hind retorted with poignancy:
-   > «رَبَّيْنَاهُمْ صِغَارًا، وَقَتَلْتُمُوهُمْ كِبَارًا [يَوْمَ بَدْرٍ]، فَأَنْتُمْ وَهُمْ أَعْلَمُ!»
-   > *"We raised them when they were small, and you killed them when they were grown [at Badr], so you and they know best!"* (*al-Iṣābah*, 8:346; *Subul al-Hudā*, 5:247).
-   **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ laughed so heartily at her sharp wit that he had to hold his sides (*al-Iṣābah*, 8:346).
+Her husband accepted Islam, and she did so after him, on the day of the conquest.[^i8.346] According to another statement it was one night after her husband, and her Islam was good.[^b9.646] On the night of the conquest the Muslims went on proclaiming Allāh's greatness and oneness and going round the House until morning. Abū Sufyān asked Hind whether she saw this as being from Allāh, and she said that it was. In the morning the Prophet ﷺ repeated their exchange to him, and Abū Sufyān bore witness that he was the servant of Allāh and His Messenger.[^s5.247] In another report Abū Sufyān complained that Hind had divulged a secret of his, and threatened her; the Prophet ﷺ told him not to speak to her, for she had divulged nothing of it.[^s5.247]
 
----
+According to her own account, after the conquest she had dreams on three successive nights. In the first, she was in darkness until a light like the sun parted it and the Messenger of Allāh ﷺ was there calling her. In the second, she was on a road, with the idols Hubal on her right and Isāf on her left calling her, and the Prophet ﷺ in front of her telling her to come to the road.[^s5.255] In the third, she stood on the brink of Jahannam while Hubal called for her to be put in, and the Prophet ﷺ held her by her clothes from behind until she drew away from the Fire. On waking she went at once to an idol in a house and cut it to pieces with an adze, saying: "Long have we been deluded by you", and she accepted Islam.[^s5.255] Al-Wāqidī likewise relates that on accepting Islam she cut up an idol in her house piece by piece.[^i8.347]
 
-## 4. Legal Precedent in Islamic Jurisprudence
-Hind established one of the foundational legal rulings in Islamic family law (*al-aḥkām al-fiqhiyyah*). When she asked the Prophet ﷺ whether a wife could take from a tight-fisted husband's wealth without his knowledge to maintain her household, the Prophet ﷺ ruled:
-> «خُذِي مِنْ مَالِهِ بِالْمَعْرُوفِ مَا يَكْفِيكِ وَوَلَدَكِ»
-> *"Take from his wealth in fairness that which suffices you and your children!"* (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 8:346).
+She came to the Prophet ﷺ while he was at al-Abṭaḥ, praised Allāh for making His chosen religion victorious, declared her faith, and unveiled her face, saying: "I am Hind bint ʿUtbah." He said: "Welcome to you."[^s5.255]
 
-This ḥadīth remains a universal legal principle across all Sunni madhhabs concerning marital maintenance (*nafaqah*).
+She told him that there had been no people of a tent on the face of the earth whom she more wished to see humbled than his, and that now there were none whom she more wished to see honoured.[^bukh3825][^musl1714] He replied: "And also, by Him in Whose hand is the soul of Muḥammad."[^bukh6641]
 
----
+From al-Abṭaḥ she sent him, by a freedwoman of hers, a gift of two kids roasted on hot stones, excusing its smallness because her flock was bearing few young. He prayed that Allāh would bless the flock and multiply its young. The freedwoman later said that they had never seen such abundance, and Hind attributed it to his prayer. She also said that she used to dream of standing forever in the sun, unable to reach the shade nearby, and that when the Messenger of Allāh ﷺ drew near she dreamed that she had entered it.[^s5.255]
 
-## 5. Participation at Yarmūk & Death
-Following the passing of the Prophet ﷺ, Hind accompanied her husband and son to the Syrian front during the conquests under Caliph **[[ʿUmar b. al-Khaṭṭāb]]** ﵁. At the **Battle of Yarmūk** (15 AH), she stood in the rear lines encouraging the Muslim soldiers and tending the wounded.
+## The women's pledge
 
-- **Passing**: Abū ʿUmar (Ibn ʿAbd al-Barr) records that she passed away in the caliphate of ʿUmar in **14 AH**, on the very same day as **[[Abū Quḥāfah]]** ﵁ (*al-Iṣābah*, 8:347). Ibn Saʿd records an alternate transmission that she survived until the caliphate of **[[ʿUthmān b. ʿAffān]]** ﵁ (*al-Iṣābah*, 8:347).
+Hind came among the women veiled and disguised, fearing that the Messenger of Allāh ﷺ would confront her with what she had done to Ḥamzah.[^s5.247] When he required that they associate nothing with Allāh, she raised her head and said: "By Allāh, you take from us what you do not take from the men." When he said that they should not steal, she said that she used to take a little now and then from Abū Sufyān's wealth and did not know whether that was lawful; Abū Sufyān, who was present, absolved her of what she had taken in the past. To the prohibition of adultery she replied: "Messenger of Allāh, does a free woman commit adultery?" To the prohibition of killing their children she said: "We raised them when they were small and you killed them when they were grown, so you and they know best", and the Messenger of Allāh ﷺ and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ laughed. She remarked that bringing slander was ugly, and to the command not to disobey she answered: "In what is right." The Prophet ﷺ then told ʿUmar to take the women's pledge and ask Allāh's forgiveness for them.[^s5.248] In the report of al-Shaʿbī, transmitted with a chain that [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges sound but *mursal* (missing its Companion link), her answer on the children was: "You killed them"; in another it was: "And did you leave us any child on the day of Badr?"[^i8.346]
 
----
+Her sister [[Fāṭimah al-Zahrāʾ|Fāṭimah]] related that Abū Ḥudhayfah b. ʿUtbah took the two of them to give their pledge, and that when the conditions were set Hind asked him whether he knew of any of these forbidden things among the women of his people; he told her to give her pledge, for such was the condition.[^i8.275] In another account, whose chain Ibn Ḥajar considers a departure from that of the other transmitters, she announced that she wished to give her pledge. She said that she had never seen Allāh worshipped as He should be in that mosque before that night, which the Muslims had spent in prayer. She was told to take a man of her people with her, and ʿUmar went with her and asked permission for her to enter, veiled.[^i8.347]
 
-## 6. References
-1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8, pp. 346–347, entry no. 11860 (*Hind bint ʿUtbah*).
-2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 247 (*Dhikr mubāyaʿatihi ﷺ al-nās ʿalā al-Islām*); pp. 254–255 (*Dhikr Islām Hind bint ʿUtbah*).
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*, *Kitāb al-Nafaqāt*, Bāb idhā lam yunfiq al-rajulu fa-lahā an taʾkhudha bi-al-maʿrūf (no. 5364).
+She also asked the Prophet ﷺ about her husband's money: "Abū Sufyān is a tight-fisted man; is there any blame on me if I take from his wealth secretly?" He said: "Take, you and your sons, what suffices you, in a fair way."[^bukh2211] In another wording she called him niggardly and asked about feeding their dependants from what was his, and he answered: "I do not see it except in a fair way."[^bukh3825]
+
+## Later life and death
+
+She was present with her husband at [[Ghazwat al-Yarmūk|al-Yarmūk]].[^b9.647]
+
+The date of her death is disputed. Abū ʿUmar holds that she died in the caliphate of ʿUmar, a little after [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, on the day on which [[Abū Quḥāfah]] ﵁ died, though Ibn Ḥajar expresses reservation about this statement.[^i8.347] That day is also placed in the year 14.[^b9.647] On the other side, the author of *al-Amthāl* reports that a man asked Muʿāwiyah for her hand and was told that she was past child-bearing; this indicates that she lived into the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ and beyond, since Abū Sufyān died in that caliphate. [[Ibn Saʿd]] states definitely that she died in the caliphate of ʿUthmān.[^i8.347]
+
+## Disputed attribution
+
+The verses beginning "We are the daughters of Ṭāriq", attributed to Hind, are in [[al-Ṣāliḥī]]'s judgment not hers but those of Hind bint Bayāḍah b. Rabāḥ b. Ṭāriq al-Iyādī.[^s4.264]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*
+- Ibn Ḥajar, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh2211]: *Ṣaḥīḥ al-Bukhārī*, no. 2211.
+[^bukh3825]: *Ṣaḥīḥ al-Bukhārī*, no. 3825.
+[^bukh6641]: *Ṣaḥīḥ al-Bukhārī*, no. 6641.
+[^musl1714]: *Ṣaḥīḥ Muslim*, no. 1714.
+[^s2.377]: *Subul al-Hudā*, 2:377.
+[^s4.183]: *Subul al-Hudā*, 4:183.
+[^s4.191]: *Subul al-Hudā*, 4:191.
+[^s4.193]: *Subul al-Hudā*, 4:193, from al-Zubayr.
+[^s4.195]: *Subul al-Hudā*, 4:195.
+[^s4.218]: *Subul al-Hudā*, 4:218, the liver and the mutilation from al-Wāqidī.
+[^s4.220]: *Subul al-Hudā*, 4:220, from Ibn Isḥāq, from Ṣāliḥ b. Kaysān.
+[^s4.264]: *Subul al-Hudā*, 4:264.
+[^s5.247]: *Subul al-Hudā*, 5:247, from Saʿīd b. al-Musayyab, Ibn ʿAbbās and Ibn Jarīr.
+[^s5.248]: *Subul al-Hudā*, 5:248, from Ibn Jarīr.
+[^s5.254]: *Subul al-Hudā*, 5:254, from al-Wāqidī.
+[^s5.255]: *Subul al-Hudā*, 5:255, from al-Wāqidī.
+[^s11.29]: *Subul al-Hudā*, 11:29, from al-Ṭabarānī and al-Bazzār.
+[^i5.47]: *al-Iṣābah*, 5:47.
+[^i8.75]: *al-Iṣābah*, 8:75.
+[^i8.275]: *al-Iṣābah*, 8:275, the account of the pledge from al-Ṭabarānī.
+[^i8.346]: *al-Iṣābah*, no. 11860 (8:346).
+[^i8.347]: *al-Iṣābah*, no. 11860 (8:347).
+[^b9.646]: *al-Bidāyah wa-l-Nihāyah*, 9:646.
+[^b9.647]: *al-Bidāyah wa-l-Nihāyah*, 9:647.
+[^b11.393]: *al-Bidāyah wa-l-Nihāyah*, 11:393, from Abū al-Sukayn Zakariyyā b. Yaḥyā.
+[^b11.394]: *al-Bidāyah wa-l-Nihāyah*, 11:394, from the same.
+[^b11.395]: *al-Bidāyah wa-l-Nihāyah*, 11:395, from the same.
