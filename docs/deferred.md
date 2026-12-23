@@ -997,3 +997,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.333.04 — whom Ḥamzah addresses in «أنت سيد قريش»; reading taken: no addressee named
 - 2026-12-23 · ledger · S2.334.03 — «تابع» or «بايع»; reading taken: both reported, the author finds «تابع» more evident
 - 2026-12-23 · ledger · S2.343.07 — print «باب الحرمة», likely «باب الرحمة»; reading taken: door of mercy
+- 2026-12-23 · ledger · S2.358.19 — whether Khabbāb or his father had the speech impediment behind «الأرت»; reading taken: "he", not specified
+- 2026-12-23 · ledger · S2.359.04 — broken print in Khabbāb's reply to ʿUmar («من يمنعه. الله به»); reading taken: Bilāl had one through whom Allāh protected him, Khabbāb had no one
+- 2026-12-23 · ledger · S2.359.10 — whose verdict «وهو الثبت» is (al-Aswad b. ʿAbd Yaghūth as Khabbāb's tormentor); reading taken: stated as the established view, no holder named
+- 2026-12-23 · ledger · S2.360.11 — print «وسمية بن عمار», apparently «أم عمار»; reading taken: Sumayyah, no relationship taken from this word
+- 2026-12-23 · ledger · S2.361.04 — the tormented slave-girl is «جارية بني المؤمل بن حبيب» and, in Ḥassān's report, «جارية بني عمرو بن المؤمل»; reading taken: each as printed
