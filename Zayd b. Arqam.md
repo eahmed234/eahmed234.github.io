@@ -1,6 +1,6 @@
 ---
 title: Zayd b. Arqam
-arabic: زيد بن أرقم الأنصاري
+arabic: زيد بن أرقم
 type: person
 tags:
   - person
@@ -8,77 +8,91 @@ tags:
   - ansari
   - khazraj
   - munafiqun
-  - 66-ah
   - unverified
 aliases:
   - Zayd b. Arqam al-Khazrajī
   - Zayd ibn Arqam
   - Abu Umar
   - Abu Amir
-kunya: Abū ʿUmar (or Abū ʿĀmir)
+kunya: Abū ʿUmar or Abū ʿĀmir (disputed)
 tribe: al-Khazraj
-clan: Banū al-Ḥārith b. al-Khazraj
 guardian: "[[ʿAbdullāh b. Rawāḥah]]"
 battles:
-  - "[[Ghazwat al-Khandaq]]"
   - "[[Ghazwat Banī al-Muṣṭaliq]]"
-  - "[[Ṣulḥ al-Ḥudaybiyah]]"
-  - "[[Ghazwat Khaybar]]"
   - "[[Ghazwat Muʾtah]]"
-  - "[[Fatḥ Makkah]]"
-  - "[[Ghazwat Ḥunayn]]"
-  - "[[Ghazwat Tabūk]]"
-death: 66 AH (686 CE)
-death_place: Kufa (Iraq)
-primary_source: "*al-Iṣābah*, 2:487–488 (no. 2880); *Subul al-Hudā*, 4:348–355"
+  - "[[Waqʿat Ṣiffīn]]"
+death: 66 AH or 68 AH
+death_place: al-Kūfah
+primary_source: "*al-Iṣābah*, 2:487–488 (no. 2880); *Ṣaḥīḥ al-Bukhārī*, nos. 4900–4904"
 ---
 
-# Zayd b. Arqam (زيد بن أرقم الأنصاري)
-*The Faithful Ear — The Youth Vindicated by Sūrat al-Munāfiqūn and Veteran of Seventeen Campaigns*
+# Zayd b. Arqam (زيد بن أرقم)
+*The young Companion whose report of ʿAbdullāh b. Ubayy's words was confirmed by revelation*
 
-## 1. Lineage & Early Life
-His full lineage is **Zayd b. Arqam b. Zayd b. Qays b. al-Nuʿmān b. Mālik b. al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj al-Anṣārī al-Khazrajī** (*al-Iṣābah*, 2:487). His *kunyah* was **Abū ʿUmar**, though some recorded **Abū ʿĀmir** (*al-Iṣābah*, 2:488).
+Zayd b. Arqam ﵁ was a Companion who heard [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] say that the mightier would surely drive the meaner out, and reported it to the Prophet ﷺ. Ibn Ubayy denied it, and Allāh sent down the confirmation of Zayd's truthfulness.[^i2.488]
 
-His father Arqam passed away while Zayd was still an infant. He was raised as an orphan under the loving guardianship of the celebrated poet-warrior of the Anṣār, **[[ʿAbdullāh b. Rawāḥah]]** ﵁ (*al-Iṣābah*, 2:488).
+## Lineage and early life
 
-Due to his tender age, the Messenger of Allāh ﷺ turned Zayd back from participating at Badr and Uḥud (*ustuṣghira yawma Uḥud*) (*al-Iṣābah*, 2:488). His first military campaign was the Battle of the Trench (**[[Ghazwat al-Khandaq]]**) or **[[Ghazwat Banī al-Muṣṭaliq]]** (*al-Iṣābah*, 2:488). In total, Zayd marched alongside the Prophet ﷺ in **seventeen campaigns** (*al-Iṣābah*, 2:488).
+He was Zayd b. Arqam b. Zayd b. Qays b. al-Nuʿmān b. Mālik b. al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj.[^i2.487] His *kunyah* is disputed: it is said to have been Abū ʿUmar, and also Abū ʿĀmir.[^i2.488]
 
-## 2. Key Sīrah Milestones
+He was an orphan in the care of [[ʿAbdullāh b. Rawāḥah]] ﵁, and said that he had seen no better guardian of an orphan.[^s6.147]
 
-### The Trial of Sūrat al-Munāfiqūn at al-Muraysīʿ (5/6 AH)
-During **[[Ghazwat Banī al-Muṣṭaliq]]** (al-Muraysīʿ), following the scuffle at the watering place between Jahjāh al-Ghifārī and Sinān al-Juhanī, Zayd was sitting within earshot of the chief of the hypocrites, **[[ʿAbdullāh b. Ubayy b. Salūl]]** ☠ (*Subul al-Hudā*, 4:348). 
+## Campaigns
 
-Enraged by the reconciliation of the tribes, Ibn Ubayy incited his followers:
-> «أَوَقَدْ فَعَلُوهَا؟! قَدْ نَافَرُونَا وَكَاثَرُونَا فِي بِلَادِنَا، وَاللهِ مَا أَعَدَّنَا وَجَلَابِيبَ قُرَيْشٍ إِلَّا كَمَا قَالَ الْأَوَّلُ: سَمِّنْ كَلْبَكَ يَأْكُلْكَ! أَمَا وَاللهِ لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ!»
-> *"Have they truly done this?! They contend with us and outnumber us in our own homeland! By Allāh, the likeness of ourselves and these destitute vagabonds of Quraysh is none other than the ancient proverb: 'Fatten your dog and it will devour you!' By Allāh, if we return to Madīnah, the mightier will surely expel the lowlier from it!"* (*Subul al-Hudā*, 4:348).
+He was judged too young on the day of [[Ghazwat Uḥud|Uḥud]]. The first engagement he attended was [[Ghazwat al-Khandaq|al-Khandaq]], though it is also said to have been al-Muraysīʿ.[^i2.488] He said that the Prophet ﷺ made nineteen campaigns and that he himself took part with him in seventeen. Asked which was the first, he named al-ʿUsayrah, or al-ʿUshayr.[^bukh3949] In another report the question is which campaign the Prophet ﷺ made first, and his answer is [[Ghazwat al-ʿUshayrah|Dhāt al-ʿUsayr or al-ʿUshayr]].[^musl1254] Jābir counted twenty-one campaigns. On that figure Zayd missed two, perhaps [[Ghazwat al-Abwāʾ|al-Abwāʾ]] and [[Ghazwat Buwāṭ|Buwāṭ]], which may have escaped him because of his youth.[^s4.10]
 
-He further commanded his partisans:
-> «لَا تُنْفِقُوا عَلَى مَنْ عِنْدَ رَسُولِ اللهِ حَتَّى يَنْفَضُّوا مِنْ حَوْلِهِ!»
-> *"Do not spend upon those who are with the Messenger of Allāh until they disperse from around him!"* (*Subul al-Hudā*, 4:348).
+## The words of Ibn Ubayy
 
-Recognizing the grave treason against the Ummah, the young Zayd reported the treasonous words to his guardian [[ʿAbdullāh b. Rawāḥah]] ﵁, who escorted him to the Prophet ﷺ (*Subul al-Hudā*, 4:348). When the Prophet ﷺ summoned Ibn Ubayy, the hypocrite swore solemn oaths invoking Allāh that he had never spoken such words (*Subul al-Hudā*, 4:348).
+At al-Muraysīʿ, on the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]],[^s4.344] a quarrel at the water set a man of the [[al-Muhājirūn|Muhājirūn]] against a man of the [[al-Anṣār|Anṣār]]. Ibn Ubayy was angered, and Zayd, then a boy at or near puberty, was among those present.[^s4.348] Zayd related that he heard Ibn Ubayy say: "Do not spend on those who are with the Messenger of Allāh until they disperse from around him; and if we return from him, the mightier will surely drive the meaner out of it." He mentioned this to his paternal uncle or to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who told the Prophet ﷺ. The Prophet ﷺ called Zayd and heard it from him, then sent for Ibn Ubayy and his companions. They swore that they had not said it, and the Prophet ﷺ believed Ibn Ubayy and disbelieved Zayd.[^bukh4900] The Anṣār blamed him,[^bukh4902] and some said that he had lied to the Messenger of Allāh ﷺ.[^bukh4903] Struck by a grief such as he had never known, he sat in his house.[^bukh4904]
 
-The elders of the Anṣār reproached Zayd, saying: *«Why did you report against the elder of your people when you might have misheard?»* (*Subul al-Hudā*, 4:354). Overwhelmed by shame and distress, Zayd retreated into his tent, unable to look the people in the eye (*Subul al-Hudā*, 4:354).
+In another report Zayd carried the words to the Prophet ﷺ himself. The Prophet ﷺ asked whether he was angry with the man, had misheard him or was confused, and Zayd swore that it was not so. Men of the Anṣār rebuked the boy, and Zayd hoped that Allāh would send down something to confirm what he had said.[^s4.349]
 
-### Divine Vindication
-While the army was on the march, Allāh sent down **Sūrat al-Munāfiqūn (63:1–8)** directly confirming Zayd's veracity and laying bare Ibn Ubayy's deceit:
-> ﴿هُمُ الَّذِينَ يَقُولُونَ لَا تُنفِقُوا عَلَىٰ مَنْ عِندَ رَسُولِ اللَّهِ حَتَّىٰ يَنفَضُّوا ۗ وَلِلَّهِ خَزَائِنُ السَّمَاوَاتِ وَالْأَرْضِ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَفْقَهُونَ • يَقُولُونَ لَئِن رَّجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ ۚ وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَعْلَمُونَ﴾
-> *"They are the ones who say: 'Do not spend upon those who are with the Messenger of Allāh until they disperse!' And to Allāh belong the treasuries of the heavens and the earth, but the hypocrites do not understand. They say: 'If we return to Madīnah, the mightier will surely expel the lowlier from it!' But to Allāh belongs all honor, and to His Messenger, and to the believers, but the hypocrites do not know!"* (Qurʾān 63:7–8).
+Then [[Sūrat al-Munāfiqūn]] came down. Zayd had gone back to his lodging and slept when the Prophet ﷺ called him and said: "Allāh has confirmed your truthfulness."[^bukh4902] His words in one report are: "Allāh has confirmed your truthfulness, Zayd."[^bukh4900] In another report the revelation came while the army was on the march and Zayd was riding beside the Prophet ﷺ. When it had passed, the Prophet ﷺ took him by the ear, raising him from his saddle, and said: «وفت أذنك يا غلام، وصدق الله حديثك» ("Your ear was faithful, boy, and Allāh has confirmed your words").[^s4.354] [[Anas b. Mālik]] ﵁ said of Zayd that he was the one of whom the Messenger of Allāh ﷺ said: "This is the one for whom Allāh has borne out what his ear heard."[^bukh4906]
 
-The Messenger of Allāh ﷺ summoned Zayd, took hold of his ear with affection, twisted it gently, and proclaimed before the assembled Companions:
-> «وَفَتْ أُذُنُكَ يَا غُلَامُ، وَصَدَّقَكَ اللهُ!»
-> *"Your ear has proved faithful and true, O youth, and Allāh has vindicated you!"* (*al-Iṣābah*, 2:488; *Subul al-Hudā*, 4:354).
+## Muʾtah
 
-### Ghazwat Muʾtah
-In 8 AH, Zayd marched to **[[Ghazwat Muʾtah]]** riding as a companion on the mount behind his guardian **[[ʿAbdullāh b. Rawāḥah]]** ﵁ (*al-Iṣābah*, 2:488). During the night march, he heard Ibn Rawāḥah weeping and reciting poetry yearning for martyrdom in the Syrian sands. Zayd wept alongside him until Ibn Rawāḥah comforted him (*al-Iṣābah*, 2:488).
+[[ʿAbdullāh b. Rawāḥah|Ibn Rawāḥah]] took Zayd with him to [[Ghazwat Muʾtah|Muʾtah]], seated behind him on his mount. One night on the road Zayd heard him reciting verses that longed for death in al-Shām, and wept. Ibn Rawāḥah tapped him with his whip and asked what harm it would do him if Allāh granted his guardian martyrdom.[^s6.147]
 
-## 3. Later Life in Kufah & Passing
-Following the era of the early Caliphs, Zayd migrated to Iraq and constructed a home in **Kufah** (*al-Iṣābah*, 2:488). During the caliphate of [[ʿAlī b. Abī Ṭālib]] ﵁, Zayd was among his foremost partisans and fought alongside him at the Battle of Ṣiffīn (*al-Iṣābah*, 2:488).
+## Narration and knowledge
 
-He transmitted a vast corpus of Hadith found across all major classical compilations, narrated through figures like Anas b. Mālik, Abū al-Ṭufayl, ʿAbd al-Raḥmān b. Abī Laylā, and Ṭāwūs (*al-Iṣābah*, 2:488).
+Zayd narrated many ḥadīth, including from [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁. Those who narrated from him include Anas b. Mālik (by correspondence), Abū al-Ṭufayl, Abū ʿUthmān al-Nahdī, ʿAbd al-Raḥmān b. Abī Laylā, ʿAbd Khayr and Ṭāwūs.[^i2.488] When [[al-Barāʾ b. ʿĀzib|al-Barāʾ]] ﵁ was asked about money exchange (*ṣarf*), he referred the questioner to Zayd, "for he is better than I and more knowledgeable".[^i2.488]
 
-Zayd lived to an advanced age and passed away in Kufah in **66 AH** (686 CE) (or 68 AH) during the governorship of al-Mukhtār b. Abī ʿUbayd (*al-Iṣābah*, 2:488).
+Among the reports he transmitted is the address of the Prophet ﷺ at a water called Khumm, between [[Makkah al-Mukarramah|Makkah]] and [[al-Madīnah al-Munawwarah|Madīnah]], on the Book of Allāh and the people of his house. By the time he related it to Yazīd b. Ḥayyān and those with him, he said that he had grown old and forgotten some of what he had retained from the Prophet ﷺ.[^musl2408]
 
-## 4. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 2, pp. 487–488 (biography no. 2880).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 4, pp. 348–355 (*Dhikr mā ẓahara min Ibn Ubayy fī Hādhihi al-Ghazwah*).
+## Later life and death
+
+Zayd was with ʿAlī at [[Waqʿat Ṣiffīn|Ṣiffīn]].[^i2.488] According to a report of Abū Mikhnaf, when the head of [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵁ was set before Ibn Ziyād, who was poking at its front teeth with a rod, Zayd told him to lift the rod, for he had seen the Messenger of Allāh ﷺ kissing those lips, and then wept. Ibn Ziyād said that were Zayd not an old man who had lost his mind, he would have struck off his head, and Zayd left.[^b11.554]
+
+He grieved for those struck down at al-Ḥarrah: word of Anas's sorrow reached him, and he wrote to him that he had heard the Messenger of Allāh ﷺ ask forgiveness for the Anṣār and their sons.[^bukh4906] He used to say four *takbīr*s in the funeral prayer; once he said five, explaining that the Messenger of Allāh ﷺ used to do so.[^musl957]
+
+According to one report, the Prophet ﷺ visited him in an illness and told him that he would recover, but would go blind if he lived long after him. Zayd said that he would bear it patiently in hope of reward, and the Prophet ﷺ told him that he would then enter Paradise without reckoning. Zayd went blind after the Prophet's ﷺ death, and Allāh later restored his sight before he died.[^s10.108]
+
+He died in al-Kūfah in the days of al-Mukhtār in 66 AH, or, it is also said, in 68 AH.[^i2.488]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*
+
+[^i2.487]: *al-Iṣābah*, no. 2880 (2:487).
+[^i2.488]: *al-Iṣābah*, no. 2880 (2:488).
+[^bukh3949]: *Ṣaḥīḥ al-Bukhārī*, no. 3949.
+[^bukh4900]: *Ṣaḥīḥ al-Bukhārī*, no. 4900.
+[^bukh4902]: *Ṣaḥīḥ al-Bukhārī*, no. 4902.
+[^bukh4903]: *Ṣaḥīḥ al-Bukhārī*, no. 4903.
+[^bukh4904]: *Ṣaḥīḥ al-Bukhārī*, no. 4904.
+[^bukh4906]: *Ṣaḥīḥ al-Bukhārī*, no. 4906.
+[^musl957]: *Ṣaḥīḥ Muslim*, no. 957.
+[^musl1254]: *Ṣaḥīḥ Muslim*, no. 1254.
+[^musl2408]: *Ṣaḥīḥ Muslim*, no. 2408.
+[^s4.10]: *Subul al-Hudā*, 4:10.
+[^s4.344]: *Subul al-Hudā*, 4:344.
+[^s4.348]: *Subul al-Hudā*, 4:348.
+[^s4.349]: *Subul al-Hudā*, 4:349.
+[^s4.354]: *Subul al-Hudā*, 4:354.
+[^s6.147]: *Subul al-Hudā*, 6:147, from Ibn Isḥāq and Muḥammad b. ʿUmar.
+[^s10.108]: *Subul al-Hudā*, 10:108, from al-Bazzār.
+[^b11.554]: *al-Bidāyah wa-l-Nihāyah*, 11:554–555.
