@@ -1708,3 +1708,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.464.02 — «من طريق أبيه إلى أبي القداح بن عاصم عنه» looks disturbed and does not say what is narrated; reading taken: the wording rendered as printed
 - 2026-12-23 · ledger · I3.464.02 / .05 / .06 — «أبي القداح» / «ابن القداح», with «النداح» in one manuscript; reading taken: Abū al-Qaddāḥ as printed
 - 2026-12-23 · ledger · I3.464.04 — «الطبراني» among those who narrated from him looks like a misprint; reading taken: entry keeps the print
+- 2026-12-23 · rewrite · I3.464.01 — the speaker of «وقال: شهد أحدا وما بعدها» is not named; reading taken: his presence at Uḥud and after is stated, attributed to no one in the text

@@ -12,43 +12,79 @@ tags:
   - ansari
   - badri
   - unverified
-clan: "Balī (chieftain of Banū al-ʿAjlān, confederate of Banū ʿAmr b. ʿAwf of al-Aws)"
+kunya:
+  - Abū ʿAmr
+  - Abū ʿAbdillāh
+nasab: "ʿĀṣim b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḥārithah b. Ḍubayʿah b. Ḥarām"
+clan: "Banū al-ʿAjlān"
+confederacy: "Confederate of the Anṣār"
 brother: "[[Maʿn b. ʿAdī]]"
-death: "45 AH, during the Caliphate of Muʿāwiyah (aged ~115–120 in Madīnah)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 92; vol. 5, p. 472); [[al-Iṣābah]] (vol. 3, pp. 463–464, no. 4369)"
+children:
+  - Sahlah bint ʿĀṣim
+  - Abū al-Qaddāḥ
+role: "Chief of Banū al-ʿAjlān"
+battles:
+  - "Badr (given a share; the view relied upon is that he was not present)"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+death: "45 AH"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:463–464, no. 4371)"
 ---
 
 # ʿĀṣim b. ʿAdī (عاصم بن عدي)
-*Chieftain of Banū al-ʿAjlān, Deputy of Qubāʾ and the Upper Quarter at Badr, and Venerable Centenarian Companion*
 
-## 1. Lineage and Family Connections
-His full genealogy is recorded by Ibn Ḥajar as:
-**ʿĀṣim b. ʿAdī b. al-Jadd b. al-ʿAjlān al-Balawī**, chieftain of Banū al-ʿAjlān and a confederate (*ḥalīf*) allied to Banū ʿAmr b. ʿAwf of **[[al-Aws]]** (*al-Iṣābah*, 3:463, no. 4369).
+*Chief of Banū al-ʿAjlān, who put to the Prophet ﷺ the question of a man who finds another with his wife*
 
-He was the elder brother of the Badri martyr **[[Maʿn b. ʿAdī]]**. His daughter, **Sahlah bint ʿĀṣim**, married **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁ and bore him ʿAmr, Maʿn, and Zayd (*al-Iṣābah*, 3:464).
+ʿĀṣim b. ʿAdī ﵁ was the chief of Banū al-ʿAjlān and a confederate of the [[al-Anṣār|Anṣār]].[^i3.463] He is known for the episode of *liʿān* (the oaths of mutual imprecation between husband and wife), in which a man of his tribe asked him to put his case to the Prophet ﷺ.[^bukh4745] He is counted among the people of [[Ghazwat Badr al-Kubrā|Badr]].[^i3.463]
 
-## 2. Deputy at Badr and Subsequent Campaigns
-When the Prophet ﷺ marched to **[[Ghazwat Badr al-Kubrā|Badr]]**, he appointed ʿĀṣim b. ʿAdī as his administrative deputy over the Upper Quarter of Madīnah and the people of Qubāʾ (*Ahl Qubāʾ wal-ʿĀliyah*) to safeguard the interior of the city against insurgent activity (*al-Iṣābah*, 3:464). Upon the army's victorious return, the Prophet ﷺ awarded ʿĀṣim a full warrior's share of the spoils and divine reward (*ḍaraba lahu bi-sahmihi wa-ajrihi*), enrolling him firmly among the ranks of the Badriyyūn (*al-Iṣābah*, 3:464; *Subul al-Hudā*, 4:92).
+## Lineage and family
 
-ʿĀṣim subsequently participated in **[[Ghazwat Uḥud|Uḥud]]**, the Battle of the Trench, Ḥudaybiyah, Khaybar, and all subsequent expeditions (*al-Iṣābah*, 3:464).
+He was ʿĀṣim b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḥārithah b. Ḍubayʿah b. Ḥarām al-Balawī al-ʿAjlānī, and the brother of [[Maʿn b. ʿAdī]]. His *kunyah* was Abū ʿAmr, or, it is also said, Abū ʿAbdillāh.[^i3.463] His daughter Sahlah was the mother of [[ʿAbd al-Raḥmān b. ʿAwf]]'s sons ʿAmr, Maʿn and Zayd. His son Abū al-Qaddāḥ transmitted reports.[^i3.464]
 
-## 3. Circumstances of the Verses of Liʿān
-ʿĀṣim b. ʿAdī features prominently in the canonical collections of Bukhārī and Muslim regarding the occasion of revelation (*sabab al-nuzūl*) of the verses of mutual imprecation (*al-Liʿān*, Sūrat al-Nūr 24:6–9). When Hilāl b. Umayyah al-Wāqifī wished to bring forth a severe grievance regarding spousal infidelity, he initially approached his chieftain ʿĀṣim b. ʿAdī, who escorted him to the Messenger of Allāh ﷺ, whereupon the rulings of Liʿān were divinely ordained (*al-Iṣābah*, 3:464; *Ṣaḥīḥ al-Bukhārī*).
+## Badr and Uḥud
 
-## 4. The Land of Masjid al-Ḍirār
-Following the burning of **[[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]]** upon the return from Tabūk, the Prophet ﷺ offered the vacant site to ʿĀṣim b. ʿAdī so he might construct a residence upon it. Out of profound spiritual scrupulousness, ʿĀṣim respectfully declined:
-> «يَا رَسُولَ اللهِ، مَا كُنْتُ لِأَتَّخِذَ مَسْجِدًا قَدْ أَنْزَلَ اللهُ فِيهِ مَا أَنْزَلَ دَارًا! وَلَكِنْ أَعْطِهِ ثَابِتَ بْنَ أَقْرَمَ فَإِنَّهُ لَا مَنْزِلَ لَهُ»
-> *"O Messenger of Allāh! I would not take as a residence a site concerning which Allāh has revealed what He revealed! Rather, grant it to Thābit b. Aqram, for he has no house."* (*Subul al-Hudā*, 5:472)
-The Prophet ﷺ approved and granted the land to Thābit b. Aqram.
+The biographers agree in mentioning him among those of Badr.[^i3.463] He was one of eight men who were not present at the fighting and to whom the Prophet ﷺ assigned their shares and rewards, having left him behind over the people of Qubāʾ and al-ʿĀliyah.[^s4.62] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the view to be relied upon, affirmed by [[Ibn Isḥāq]] and others, is that he was not present at the battle: he set out, suffered a fracture, and the Prophet ﷺ sent him back from [[al-Rawḥāʾ]] and left him as his deputy over al-ʿĀliyah, the upper district of [[al-Madīnah al-Munawwarah|Madīnah]].[^i3.463] According to another report, the Prophet ﷺ left him behind over the people of Qubāʾ and al-ʿĀliyah because of something that had reached him about them, and allotted him his share and his reward. He was present at [[Ghazwat Uḥud|Uḥud]] and what came after it.[^i3.464]
 
-## 5. Centenarian Demise
-ʿĀṣim b. ʿAdī lived to an exceptionally advanced age. He passed away in Madīnah in 45 AH during the reign of Muʿāwiyah b. Abī Sufyān, having reached approximately 115 or 120 years of age (*al-Iṣābah*, 3:464).
+## Tabūk and Masjid al-Ḍirār
 
-When his family wept at his bedside upon his death, the venerable elder consoled them:
-> «لَا تَبْكُوا عَلَيَّ، إِنَّمَا فَنِيتُ فَنَاءً»
-> *"Do not weep over me; I have simply worn out through time."* (*al-Iṣābah*, 3:464)
+For the expedition of [[Ghazwat Tabūk|Tabūk]] ʿĀṣim gave seventy *wasqs* of dates in charity.[^s5.435] The Prophet ﷺ called [[Mālik b. al-Dukhshum]], Maʿn b. ʿAdī and ʿĀṣim, and ordered the [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]] demolished and burned. When he came to Madīnah, he offered ʿĀṣim the site to take as a house. ʿĀṣim replied that he would not make a house of a mosque about which Allāh had sent down what He had sent down, and asked that it be given to [[Thābit b. Aqram]], who had no dwelling. The Prophet ﷺ gave it to Thābit.[^s5.472]
 
-## 6. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, p. 92 (Badr enrollments).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 472 (dialogue regarding the site of Masjid al-Ḍirār).
-3. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 3, pp. 463–464, no. 4369 (comprehensive biographical entry).
+## The question of *liʿān*
+
+ʿUwaymir al-ʿAjlānī came to ʿĀṣim and asked him to put to the Messenger of Allāh ﷺ the case of a man who finds another man with his wife: should he kill him, and be killed for it, or what should he do? ʿĀṣim asked, but the Prophet ﷺ disliked such questions and censured them, and what ʿĀṣim heard weighed heavily on him. He told ʿUwaymir, "You did not bring me good." ʿUwaymir then went to the Prophet ﷺ himself, who told him that Allāh had sent down revelation concerning him and his wife, and the couple exchanged the oaths of *liʿān*.[^bukh5259][^musl1492]
+
+In the report of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, *liʿān* was mentioned before the Prophet ﷺ and ʿĀṣim said something about it. As he left, a man of his people came to him complaining that he had found a man with his wife. ʿĀṣim said, "I have been tried with this only because of what I said," and took him to the Prophet ﷺ. The Prophet ﷺ prayed, "O Allāh, make it clear." The woman bore a child resembling the man her husband said he had found, and the Prophet ﷺ had the couple exchange *liʿān*.[^bukh5310][^musl1497]
+
+## Other reports
+
+When [[Thābit b. Qays]] shut himself in his house weeping because the verses of al-Ḥujurāt and the words "Allāh does not love any self-conceited boaster", newly revealed, weighed heavily on him, ʿĀṣim passed by and asked why he wept; the Prophet ﷺ was then told and sent for Thābit.[^s10.095] In Muslim's report the one the Prophet ﷺ asked about Thābit's absence was [[Saʿd b. Muʿādh]].[^musl119]
+
+## Narration
+
+Al-Shaʿbī narrated from him, and he has a narration recorded by Aḥmad. Reports from him also come by way of his son Abū al-Qaddāḥ, in the *Muwaṭṭaʾ* and the *Sunan*.[^i3.464n] Ibn Ḥajar holds that al-Baghawī erred in treating ʿĀṣim b. ʿAdī and ʿĀṣim the father of Abū al-Qaddāḥ as two men; Ibn Khuzaymah states that they are one.[^i3.464] A version of [[Abū Bakr al-Ṣiddīq|Abū Bakr]]'s ﵁ address after the Prophet's ﷺ death, reported by Ibn Jarīr, has an addition from ʿĀṣim: "I am only like you, and I do not know; perhaps you will burden me with what the Messenger of Allāh ﷺ was able to bear."[^s12.315]
+
+## Death
+
+ʿĀṣim died in the year 45, aged 115, or, it is said, 120.[^i3.464] A grandson of ʿAbd al-Raḥmān b. ʿAwf likewise said that he lived 120 years. When death came to him and his family wept, he told them, «لا تبكوا علي، إنما فنيت فناء» ("Do not weep over me; I have only worn away"). He was short of stature.[^i3.464d]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^i3.463]: *al-Iṣābah*, no. 4371 (3:463).
+[^i3.464]: *al-Iṣābah*, no. 4371 (3:464), from al-Wāqidī, al-Zubayr b. Bakkār, Ibn Saʿd, Ibn al-Sakan and others.
+[^i3.464n]: *al-Iṣābah*, no. 4371 (3:463–464); al-Bukhārī also brought the report in *al-Tārīkh*.
+[^i3.464d]: *al-Iṣābah*, no. 4371 (3:464), from ʿAbd al-ʿAzīz b. ʿImrān's family report and al-Ṭabarī.
+[^bukh4745]: *Ṣaḥīḥ al-Bukhārī*, no. 4745.
+[^bukh5259]: *Ṣaḥīḥ al-Bukhārī*, no. 5259.
+[^bukh5310]: *Ṣaḥīḥ al-Bukhārī*, no. 5310.
+[^musl119]: *Ṣaḥīḥ Muslim*, no. 119.
+[^musl1492]: *Ṣaḥīḥ Muslim*, no. 1492.
+[^musl1497]: *Ṣaḥīḥ Muslim*, no. 1497.
+[^s4.62]: *Subul al-Hudā*, 4:62.
+[^s5.435]: *Subul al-Hudā*, 5:435.
+[^s5.472]: *Subul al-Hudā*, 5:472.
+[^s10.095]: *Subul al-Hudā*, 10:95, from al-Ṭabarānī.
+[^s12.315]: *Subul al-Hudā*, 12:315.
