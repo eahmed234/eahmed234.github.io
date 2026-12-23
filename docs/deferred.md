@@ -1053,3 +1053,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿĀm al-Fīl
 - 2026-12-23 · rewrite · S1.336.01 — across 1:335–336 it is not clear who "added" that fifty days is the best known view; reading taken: al-Masʿūdī and al-Suhaylī graded it sound, the addition not given
 - 2026-12-23 · rewrite · S1.222.03 — «يقوده»: who leads whom is not clear; reading taken: ʿAbd al-Muṭṭalib looked out "with Abū Masʿūd"
+- 2026-12-23 · verify · S1.218.09 — the print has «وبثها في الحرام» where al-Ḥaram appears meant; reading taken: "let them loose in the Ḥaram"
