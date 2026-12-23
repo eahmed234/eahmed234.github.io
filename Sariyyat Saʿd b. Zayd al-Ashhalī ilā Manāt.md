@@ -8,77 +8,45 @@ aliases:
 type: event
 tags:
   - event
+  - 8-ah
   - sariyyah
   - ansar
   - fath-makkah
   - idols
   - unverified
-date_hijri: Six nights remaining in Ramaḍān in the year eight AH (January 630 CE)
-location: "al-Mushallal (mountain pass near Qudayd on the Red Sea coast)"
+date_hijri: "Six nights remaining of Ramaḍān, 8 AH"
+date_gregorian: "January 630 CE"
+location: "al-Mushallal, the mountain from which one descends to Qudayd"
 commanders_muslim:
   - "[[Saʿd b. Zayd al-Ashhalī]] ﵁"
-commanders_enemy:
-  - The Sādin (Priest-Custodian) of Manāt
-forces_muslim: 20 cavalrymen (*Subul al-Hudā*, 6:199)
-forces_enemy: The temple sanctuary of Manāt and its demonic spirit
-casualties_muslim: None
-casualties_enemy: The demonic manifestation (a naked black female entity) slain by Saʿd b. Zayd ﵁
-outcome: Demolition of the ancient idol Manāt, eradication of its cult among Aws, Khazraj, and Ghassān, and safe return of the detachment
-primary_source: "*Subul al-Hudā*, 6:199; *al-Iṣābah*, 3:56"
+forces_muslim: "20 horsemen"
+casualties_enemy: "A woman who came out towards Saʿd, killed by him"
+outcome: "The idol Manāt demolished; nothing found in its treasury"
+primary_source: "*Subul al-Hudā*, 6:199"
 ---
 
 # Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt (سرية سعد بن زيد الأشهلي إلى مناة)
-*The Expedition of Saʿd b. Zayd al-Ashhalī to Demolish Manāt — The Eradication of the Ancient Coastal Idol of al-Aws and al-Khazraj*
+*The expedition of Saʿd b. Zayd al-Ashhalī to demolish the idol Manāt*
 
-> [!NOTE] Scholarly Provenance & Primary Source
-> This master entry is derived strictly from *Subul al-Hudā*, Volume 6, *al-Bāb al-Rābiʿ wal-Khamsūn fī Sariyyat Saʿd b. Zayd al-Ashhalī rḍy Allāh taʿālā ʿanhu ilā Manāt wa-huwa bil-Mushallal li-sitt baqīna min Ramaḍān sanata thamān fī Fatḥ Makkah* (p. 199), synthesized from [[Ibn Isḥāq]], [[al-Wāqidī]], and [[Ibn Saʿd]], cross-referenced with *al-Iṣābah*, 3:56.
+The expedition of [[Saʿd b. Zayd al-Ashhalī]] ﵁ to Manāt was sent by the Messenger of Allāh ﷺ during the [[Fatḥ Makkah|conquest of Makkah]], when six nights remained of Ramaḍān in the year 8 AH. Saʿd went with twenty horsemen to al-Mushallal and demolished the idol.[^s6.199]
 
----
+## Manāt
 
-## 1. Ancient Veneration of Manāt
+Manāt was an idol at al-Mushallal, between [[Makkah al-Mukarramah|Makkah]] and [[al-Madīnah al-Munawwarah|Madīnah]].[^bukh1643][^bukh4861] Al-Mushallal lies on the side of the sea and is the mountain from which one descends to Qudayd.[^s6.199] The idol belonged to [[al-Aws]], [[al-Khazraj]] and Ghassān.[^s6.199]
 
-Among the three chief false deities denounced by name in the Qurʾān (*Sūrat al-Najm* 53:19–20: «أَفَرَأَيْتُمُ اللَّاتَ وَالْعُزَّى * وَمَنَاةَ الثَّالِثَةَ الْأُخْرَى»), **Manāt** (*Manāt*) was historically the most ancient (*Subul al-Hudā*, 6:199).
+Before accepting Islam, [[al-Anṣār|the Anṣār]] and Ghassān used to enter *iḥrām* (the state of pilgrimage consecration) for Manāt.[^bukh4861] Those who did so held it wrong to go between [[al-Ṣafā]] and [[al-Marwah]]. When they became Muslims they asked the Messenger of Allāh ﷺ about this, and Allāh revealed: "Al-Ṣafā and al-Marwah are among the rites of Allāh" (Qurʾān 2:158).[^bukh1643]
 
-It stood at **al-Mushallal** (*al-Mushallal*), a prominent mountain ridge overlooking the Red Sea coast through which travelers descended toward Qudayd (*Subul al-Hudā*, 6:199). Manāt was especially venerated as the patron deity of the Yemeni tribes of Yathrib—**[[al-Aws]]** and **[[al-Khazraj]]**—as well as the northern Arab kingdom of **Ghassān** (*Ghassān*) (*Subul al-Hudā*, 6:199). In the pre-Islamic era, pilgrims from Yathrib would complete their pilgrimage rites at the Kaʿbah and then enter the sacral state (*iḥrām*) or perform their final deconsecration (*taḥallul*) only upon reaching the sanctuary of Manāt at al-Mushallal.
+## The expedition
 
----
+On the day of the Conquest the Messenger of Allāh ﷺ sent Saʿd to demolish Manāt. He set out with twenty horsemen and reached the idol, which was in the charge of a custodian (*sādin*). The custodian asked him what he wanted, and Saʿd answered that he had come to demolish Manāt. "That is your affair," said the custodian.[^s6.199]
 
-## 2. Dispatch of Saʿd b. Zayd al-Ashhalī ﵁
-
-When the Messenger of Allāh ﷺ conquered Makkah (**[[Fatḥ Makkah]]**), he resolved to extirpate the roots of idolatry across the surrounding territories (*Subul al-Hudā*, 6:199). With six nights remaining in the blessed month of Ramaḍān in the year eight AH, the Prophet ﷺ appointed the Anṣārī knight **[[Saʿd b. Zayd al-Ashhalī]]** ﵁ to lead twenty horsemen to al-Mushallal and demolish the sanctuary (*Subul al-Hudā*, 6:199).
-
-Upon reaching the shrine, Saʿd found the hereditary temple custodian (*sādin*) standing guard (*Subul al-Hudā*, 6:199). 
-
-The custodian asked:
-> «مَا تُرِيدُ؟»
-> *"What do you want?"* (*Subul al-Hudā*, 6:199).
-
-Saʿd replied firmly:
-> «هَدْمَ مَنَاةَ!»
-> *"The demolition of Manāt!"* (*Subul al-Hudā*, 6:199).
-
-The custodian stepped aside, resigning the idol to its fate, saying:
-> «أَنْتَ وَذَاكَ!»
-> *"That is between you and it!"* (*Subul al-Hudā*, 6:199).
-
----
-
-## 3. The Manifestation and Destruction
-
-Saʿd b. Zayd ﵁ advanced on foot toward the idol (*Subul al-Hudā*, 6:199). Suddenly, there rushed out toward him from the interior of the shrine a naked, jet-black woman with disheveled hair (*imraʾah ʿuryānah sawdāʾ thāʾirat al-raʾs*), screaming curses and lamentations of ruin (*tadʿū bil-wayl*) and furiously beating her chest (*Subul al-Hudā*, 6:199).
-
-Seeing this horrifying demonic manifestation, the custodian shouted:
-> «مَنَاةُ! دُونَكِ بَعْضَ غَضَبَاتِكِ!»
-> *"O Manāt! Unleash some of your furies upon him!"* (*Subul al-Hudā*, 6:199).
-
-Undeterred by fear, Saʿd b. Zayd al-Ashhalī ﵁ struck the apparition down with his sword and slew her on the spot (*Subul al-Hudā*, 6:199). 
-
-Saʿd and his twenty companions then converged upon the stone idol of Manāt and smashed it to rubble (*Subul al-Hudā*, 6:199). They inspected its treasury chamber (*khizānah*), found no wealth inside, and razed the structure to the ground (*Subul al-Hudā*, 6:199). Saʿd and his men then rode back to Makkah and reported the complete extirpation of the shrine to the Messenger of Allāh ﷺ (*Subul al-Hudā*, 6:199).
-
----
+As Saʿd walked towards the idol, a naked black woman with dishevelled hair came out to him, crying woe and beating her breast. The custodian called out: "Manāt, here, some of your fits of anger!" Saʿd struck her and killed her. He then went up to the idol with his companions, and they demolished it. He found nothing in its treasury, and returned to the Messenger of Allāh ﷺ.[^s6.199]
 
 ## References
 
-1. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 6:199.
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 3:56.
-3. Ibn Saʿd, *al-Ṭabaqāt al-Kubrā*, 2:111.
+- *Ṣaḥīḥ al-Bukhārī*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+
+[^bukh1643]: *Ṣaḥīḥ al-Bukhārī*, no. 1643.
+[^bukh4861]: *Ṣaḥīḥ al-Bukhārī*, no. 4861.
+[^s6.199]: *Subul al-Hudā*, 6:199.
