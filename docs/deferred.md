@@ -891,3 +891,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.327.09 — print «إنك أرى» looks garbled; reading taken: sense of «وإني لأراك», the print not quoted in a note
 - 2026-12-22 · ledger · S6.327.11 — «وهذا أصح من حديث ابن إسحاق المتقدم»: the judge (al-Ṣāliḥī after «قلت», or a quoted work) and which report of Ibn Isḥāq are not stated; reading taken: no one named, "the earlier report of Ibn Isḥāq"
 - 2026-12-22 · ledger · S6.328.03 — Ḥanīfah's nasab «بن صعب بن بكر علي بن بكر» looks garbled, and he is called of al-Yaman; reading taken: as printed, the nasab better left out of the note
+- 2026-12-22 · ledger · K4374.01 — print «إنك أرى الذي أريت فيه» (al-Bukhārī 4374, Muslim 2274 «فيك») looks garbled; reading taken: the sense of «وإني لأراك», the print not quoted in a note
