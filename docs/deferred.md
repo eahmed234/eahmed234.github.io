@@ -1469,3 +1469,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Zayd b. Ḥārithah
 - 2026-12-23 · ledger · K3730.02 — the print has «أَنْ تَطْعُنُوا» before «فقد»; reading taken: conditional, "If you find fault with his command"
 - 2026-12-23 · ledger · I2.497.05 — whether the sentence on the Qurʾān naming him alone is still al-Wāqidī's; reading taken: no speaker named
+- 2026-12-23 · rewrite · S4.344.09 — the print has «وابن سعيد» beside Muḥammad b. ʿUmar; reading taken: only al-Wāqidī named for Zayd as deputy
