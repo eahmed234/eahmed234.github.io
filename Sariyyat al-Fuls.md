@@ -1,6 +1,6 @@
 ---
 title: "Sariyyat al-Fuls"
-arabic: "سرية علي بن أبي طالب إلى الفلس صنم طيئ"
+arabic: "سرية علي بن أبي طالب إلى الفلس"
 type: event
 tags:
   - event
@@ -11,65 +11,48 @@ tags:
 date_hijri: "Rabīʿ al-Ākhir 9 AH"
 leader: "[[ʿAlī b. Abī Ṭālib]] ﵁"
 adversaries:
-  - "Idolaters of Ṭayyiʾ"
-  - "Al-Fuls (principal idol of Ṭayyiʾ)"
-strength_muslim: "150 men (or 200) from the Anṣār, on 100 camels and 50 horses"
-casualties_enemy: "Hostiles routed at dawn; the idol demolished"
-casualties_muslim: 0
-captives: "Captives of Ṭayyiʾ including Saffānah bint Ḥātim al-Ṭāʾī (sister of ʿAdī b. Ḥātim)"
-booty: "Flocks of camels and sheep, silver bullion (al-riqqah), and three legendary swords from the temple treasury: Rasūb, al-Makhdham, and al-Yamānī"
-location: "Temple of al-Fuls at Rakk near Salmā (Jabal Ṭayyiʾ)"
+  - "Family of Ḥātim of Ṭayyiʾ and other Arab clans"
+strength_muslim: "150 men of the Anṣār (200 according to Ibn Saʿd), on 100 camels and 50 horses"
+booty: "Captives, camels, sheep and goats, silver, three swords and three coats of mail"
+outcome: "Al-Fuls demolished; captives taken"
 primary_source: "*Subul al-Hudā*, 6:218–219"
 ---
 
 # Sariyyat al-Fuls (سرية علي بن أبي طالب إلى الفلس)
-*The expedition of ʿAlī b. Abī Ṭālib to dismantle the central pagan shrine of Ṭayyiʾ, the seizure of the temple treasury swords, and the honorable treatment of the house of Ḥātim al-Ṭāʾī*
+*The expedition of ʿAlī b. Abī Ṭālib to demolish al-Fuls, an idol of Ṭayyiʾ*
 
-## 1. Strategic Context & Mandate
+Sariyyat al-Fuls was an expedition that the Prophet ﷺ sent under [[ʿAlī b. Abī Ṭālib]] ﵁ in Rabīʿ al-Ākhir 9 AH to demolish al-Fuls, an idol of the tribe of Ṭayyiʾ.[^s6.218] ʿAlī's force raided the settlement of the family of Ḥātim at dawn, destroyed the idol, and took captives and livestock.[^s6.218] Among the captives was Saffānah, the sister of [[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]]; the Prophet ﷺ released her, and ʿAdī later came to him on her advice.[^s6.218]
 
-Following the liberation of Makkah and the pacification of northern coalitions, the Prophet ﷺ ordered the comprehensive obliteration of major tribal pagan sanctuaries across the Arabian peninsula (*Subul al-Hudā*, 6:218). In Rabīʿ al-Ākhir 9 AH, the Prophet ﷺ targeted **al-Fuls**, the colossal stone idol and national sanctuary of the great confederation of **Ṭayyiʾ**, situated at Rakk near Mount Salmā in northern Arabia (*Subul al-Hudā*, 6:218, 219).
+## The force
 
-The Prophet ﷺ commissioned **[[ʿAlī b. Abī Ṭālib]]** ﵁ at the head of a fast-moving detachment of **one hundred and fifty (150) men** (recorded by Ibn Saʿd as 200) chosen entirely from the **[[al-Anṣār|Anṣār]]**, mounted upon 100 camels and 50 horses (*Subul al-Hudā*, 6:218). The Prophet ﷺ gave ʿAlī a black battle banner (*rāyah sawdāʾ*) and a white standard (*liwāʾ abyaḍ*) (*Subul al-Hudā*, 6:218).
+ʿAlī set out with 150 men of [[al-Anṣār]], or 200 according to [[Ibn Saʿd]], on a hundred camels and fifty horses. He carried a black banner (*rāyah*) and a white standard (*liwāʾ*).[^s6.218]
 
-## 2. The Dawn Strike & Demolition of the Sanctuary
+## The raid
 
-ʿAlī advanced rapidly into the territory of Ṭayyiʾ, launching a synchronized dawn assault (*shannū al-ghārata maʿa al-fajr*) upon the settlement of the clan of Ḥātim (*maḥallat Āl Ḥātim*) (*Subul al-Hudā*, 6:218). 
+The force raided some clans of the Arabs, and at dawn attacked the settlement of the family of Ḥātim. They demolished al-Fuls and destroyed it, and took many captives, camels, sheep and goats. ʿAdī fled to al-Shām.[^s6.218]
 
-The Muslim warriors completely dismantled and demolished the idol of **al-Fuls** (*hadamū al-Fulsa wa-kharrahūhu*) (*Subul al-Hudā*, 6:218). The paramount chieftain of Ṭayyiʾ, **[[ʿAdī b. Ḥātim]]**, who was a Christian nobleman at the time, fled north to the Christian territories of Syria (*Subul al-Hudā*, 6:218).
+Three swords were found in the treasury of al-Fuls: Rasūb, al-Mikhdham and one called al-Yamānī, along with three coats of mail. Al-Ḥārith b. Abī Shamir had hung Rasūb and al-Mikhdham on al-Fuls. ʿAlī put [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ in charge of the captives and ʿAbdullāh b. ʿAtīk in charge of the livestock and the silver.[^s6.218]
 
-The detachment secured the area, capturing numerous prisoners—foremost among them **Saffānah bint Ḥātim al-Ṭāʾī**, sister of ʿAdī b. Ḥātim—and rounding up extensive herds of camels and sheep (*Subul al-Hudā*, 6:218). Within the underground secret vault and treasury of the idol (*khizānat al-Fuls*), ʿAlī discovered three legendary swords:
-1. **Rasūb**
-2. **al-Makhdham** (both previously presented to the idol by the Ghassanid monarch al-Ḥārith b. Abī Shamir)
-3. **al-Yamānī**, along with three coats of mail (*Subul al-Hudā*, 6:218).
+## Division of the spoils
 
-## 3. Distribution at Rakk & Protection of Āl Ḥātim
+The spoils were divided when the force halted at Rakak,[^s6.218] a place described as one of the settlements of Salmā, one of the two mountains of Ṭayyiʾ; al-Aṣmaʿī held it to be the name of a water.[^s6.219] Rasūb and al-Mikhdham were set aside for the Prophet ﷺ as his chosen share (*ṣafī*), and the third sword later became his as well. The fifth was also set aside. The family of Ḥātim were kept apart and not divided among the men, and were brought to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.218]
 
-ʿAlī appointed **[[Abū Qatādah al-Anṣārī]]** ﵁ as officer over the captives and placed **ʿAbdullāh b. ʿAtīk** ﵁ in charge of the livestock and silver currency (*al-māshiyah wal-riqqah*) (*Subul al-Hudā*, 6:218). 
+## Saffānah and ʿAdī
 
-Upon halting at **Rakk** (a settlement near Mount Salmā), the spoils were divided (*Subul al-Hudā*, 6:218, 219). ʿAlī set aside the swords *Rasūb* and *al-Makhdham* as the personal special portion (**Ṣafiyy**) for the Prophet ﷺ, extracted the fifth (*khumus*), and distributed the remainder to the troops (*Subul al-Hudā*, 6:218). 
+The Prophet ﷺ passed by ʿAdī's sister, and she rose and asked him to show her favour by releasing her, which he did. She embraced Islam and went to her brother. She advised him to go to the Messenger of Allāh ﷺ, and he did so.[^s6.218]
 
-Crucially, in deference to the proverbial nobility and generosity of Ḥātim al-Ṭāʾī, ʿAlī strictly isolated the captives belonging to the family of Ḥātim (*wa-ʿazala Āla Ḥātim*), refusing to distribute them among the warriors as ordinary war booty, and escorted them under honorable guard directly to Madīnah (*Subul al-Hudā*, 6:218).
+In another account, Ḥātim's daughter was held in an enclosure at the door of the mosque. When the Prophet ﷺ passed, she told him that her father had perished and her *wāfid*, the one who would come on her behalf, was gone. On learning that she meant ʿAdī, he called him one who had fled from Allāh and His Messenger, and went on. After he had passed three times, a man behind him, who she was later told was ʿAlī, signalled to her to rise and speak. She asked for his favour, and he replied that he had granted it, but that she should not hurry away until she found someone trustworthy to take her to her land. When riders from Balī arrived, she came to tell him. He clothed her, gave her a mount and money for the journey, and she travelled to her brother. ʿAdī asked what she thought of this man, and she answered that they should join him.[^i8.180] Another narration adds that she became a good Muslim.[^i8.180b]
 
-## 4. Magnanimity toward Saffānah & The Catalyst for ʿAdī's Conversion
+## Who led the raid
 
-In Madīnah, when the Prophet ﷺ walked past the enclosure of the captives, Saffānah bint Ḥātim stood before him with eloquent dignity and pleaded:
-> «يا رسول الله، غاب الوافد وانقطع الوالد، وأنا عجوز كبيرة ما بي من خدمة، فمُنّ عليّ منّ الله عليك!»
-> *"O Messenger of Allāh, the provider has fled, the father has died, and I am a helpless woman incapable of servitude; bestow your favor upon me, may Allāh bestow His favor upon you!"* (*Subul al-Hudā*, 6:218).
-
-Recognizing her lineage and the noble character of her father, the Prophet ﷺ emancipated her unconditionally, clothed her honorably, and arranged safe caravan transport for her to Syria to rejoin her brother (*Subul al-Hudā*, 6:218). 
-
-Upon reaching ʿAdī in Syria, Saffānah said to him: *"I have witnessed conduct such as no earthly king displays; go to him at once! If he is a Prophet, you will have precedence in following him; and if he is a worldly ruler, you will not be disgraced in his realm."* (*Subul al-Hudā*, 6:218; *al-Iṣābah*, 4:388–389). Convinced by her testimony, ʿAdī traveled immediately to Madīnah and embraced Islam (*Subul al-Hudā*, 6:218).
-
----
-
-## 5. Strategic Significance
-
-1. **Elimination of Northern Polytheism**: The destruction of al-Fuls ended organized idolatry within the formidable tribal confederation of Ṭayyiʾ, consolidating Islam's spiritual dominion across northern Arabia (*Subul al-Hudā*, 6:218).
-2. **Prophetic Reverence for Noble Character**: The Prophet's gracious treatment of Saffānah in honor of Ḥātim al-Ṭāʾī exemplified the Islamic principle that moral virtue in Jahiliyyah is acknowledged and perfected in Islam (*Subul al-Hudā*, 6:218).
-3. **Peaceful Integration of Ṭayyiʾ**: The magnanimity shown to the household of Ḥātim transformed ʿAdī b. Ḥātim from a fleeing adversary into one of the most stalwart and loyal champions of the Caliphate (*Subul al-Hudā*, 6:218; *al-Iṣābah*, 4:388).
-
----
+Against the account of ʿAlī's command, Ibn Saʿd states, where he treats the delegations, that the man who made the raid and took Ḥātim's daughter captive was [[Khālid b. al-Walīd]] ﵁.[^s6.218]
 
 ## References
 
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 6, pp. 218–219.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī (Beirut 1414/1993), vol. 6.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar (Beirut 1415/1995), vol. 8.
+
+[^s6.218]: *Subul al-Hudā*, 6:218.
+[^s6.219]: *Subul al-Hudā*, 6:219, citing *al-Marāṣid* and al-Aṣmaʿī.
+[^i8.180]: *al-Iṣābah*, no. 11303 (8:180), from Ibn Isḥāq.
+[^i8.180b]: *al-Iṣābah*, no. 11303 (8:180), from Ibn al-Athīr, citing the narration of ʿAbd al-ʿAzīz b. Abī Rawwād.
