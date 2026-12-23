@@ -1350,3 +1350,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.56.05 — the print has «القاسم بن أبي عبد الرحمن السامي» (with *sīn*); reading taken: al-Sāmī, as printed
 - 2026-12-23 · ledger · I6.56.07 — al-Ṭabarānī's wording is printed «وقدكم»; reading taken: «وفدكم», "your delegation"
 - 2026-12-23 · ledger · I6.56.08 — the wording Ibn ʿAbd al-Barr calls an error is printed «حدثني أبو مرثد», against «حدثني مرثد» in Ibn Ḥajar's reply (I6.56.09); reading taken: each entry as printed, the error being the claim that al-Qāsim heard it from him directly
+- 2026-12-23 · verify · B10.102.01, I1.280.02 — *al-Bidāyah* 10:102 makes the scout Unays (at Ḥunayn, died 20 AH) Marthad's son; *al-Iṣābah* 1:280–281 judges that description (scout at Awṭās, died 20) to be that of Marthad's brother Anas; reading taken: both reported, `children` qualified in the frontmatter
