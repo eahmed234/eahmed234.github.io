@@ -764,3 +764,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Bakr al-Ṣiddīq
 - 2026-12-22 · fix · S 11:260 (S11.260.01) — «أنه أوحى أن يدفن», apparently «أوصى», and the closing «بين القبر والمنبر» repeats where ʿUmar prayed; reading taken: a report has it that he asked to be buried beside the Messenger of Allāh ﷺ, with no further place named
 - 2026-12-22 · fix · I 4:145, 4:150 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger for these pages): that it was Abū Bakr, not his father, who narrated from the Prophet ﷺ, and the sickness and death a year after the poisoned dish; reading taken: as the pages have them, in the note
+
+## Abū Dujānah
+- 2026-12-22 · fix · I 2:500, S 4:244 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the year of al-Yamāmah (12, stated in Zayd b. al-Khaṭṭāb's entry) and whose meaning of *khalīl* the page explains; reading taken: as the pages have them, in the note
