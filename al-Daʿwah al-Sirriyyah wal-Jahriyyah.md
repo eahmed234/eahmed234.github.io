@@ -3,7 +3,6 @@ title: al-Daʿwah al-Sirriyyah wal-Jahriyyah
 arabic: الدعوة السرية والجهرية
 aliases:
   - Secret and Public Call
-  - Proclamation on Mount Safa
 type: event
 tags:
   - event
@@ -11,305 +10,157 @@ tags:
   - dawah
   - persecution
   - unverified
-date_period: "Secret call: three to four years from the start of revelation; public call: upon the revelation of Qurʾān 26:214 and 15:94"
-location: "[[Dār al-Arqam]]; Mount al-Ṣafā, [[Makkah al-Mukarramah]]"
+date_period: "A secret call of three years, or by another report four, from the start of prophethood, then a public call"
+location: "[[Makkah al-Mukarramah]]"
 quranic_references:
-  - "Qurʾān 26:214 (wa-anḍir ʿashīrataka al-aqrabīn — And warn your closest kin)"
-  - "Qurʾān 15:94 (fa-ṣdaʿ bi-mā tuʾmar — So proclaim openly what you are commanded)"
-  - "Sūrat al-Masad (111:1–5), on Abū Lahab"
-  - "Sūrat al-Ghāfir, recited to al-Walīd b. al-Mughīrah"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 300–373)"
+  - "Qurʾān 26:214"
+  - "Qurʾān 15:94"
+  - "Qurʾān 17:110"
+  - "Sūrat al-Masad"
+primary_source: "[[Subul al-Hudā war-Rashād]] (2:300–470)"
 ---
 
 # al-Daʿwah al-Sirriyyah wal-Jahriyyah (الدعوة السرية والجهرية)
-*Three Years of Secret Preaching, the Public Proclamation on al-Ṣafā, and Quraysh's Response*
 
-## 1. The First Believers
-Al-Ṣāliḥī opens with the near-unanimous position of the scholars: **[[Khadījah bint Khuwaylid]]** ﵂
-was the very first human being to believe — *"Khadījah is the first of Allāh's creation to accept
-Islam, by the consensus of the Muslims; no man or woman preceded her"* (Ibn al-Athīr, endorsed by
-al-Dhahabī). The dispute is only over **who was first after her** (*Subul al-Hudā*, 2:300).
+*The secret call to Islam in Makkah, its public proclamation, and the opposition of Quraysh*
 
-On that question the book transmits several competing chains. Ibn Isḥāq and al-Zuhrī hold that
-**[[ʿAlī b. Abī Ṭālib]]** ﵁ was the first male believer, converting while still a boy in the
-Prophet's ﷺ own household — Abū Ṭālib having given him into the Prophet's ﷺ care during a year of
-famine that struck Quraysh (*Subul al-Hudā*, 2:301). ʿAlī himself is quoted: *"The first of this
-community to accept Islam, after Khadījah, were Abū Bakr and I; I accepted Islam before Abū Bakr,
-but concealed my faith from fear of my father, until my father met me and asked, 'Have you accepted
-Islam?' I said, 'Yes.' He said, 'Then support your cousin and help him'"* (al-Bayhaqī, via Muḥammad
-b. Kaʿb al-Quraẓī; *Subul al-Hudā*, 2:302). Other reports, via Salmān, al-Miqdād, **Khabbāb**, Jābir,
-Abū Saʿīd al-Khudrī and Zayd b. Arqam, agree that ʿAlī was first (*Subul al-Hudā*, 2:302). Ibn Isḥāq
-adds that **Zayd b. Ḥārithah** ﵁ believed next (*Subul al-Hudā*, 2:302).
+The Prophet ﷺ at first called people to Islam in secret, for three years or, by another report, four, until he was commanded to proclaim it.[^s2.322] Early believers hid their faith and prayed out of sight.[^s2.306][^s2.320] When "warn your closest kin" (Qurʾān 26:214) was sent down, he climbed [[al-Ṣafā]] and warned [[Quraysh]] of a severe punishment, and his uncle Abū Lahab cursed him for it.[^bukh4971] His people did not break with him until he found fault with their gods.[^s2.326] They then pressed his uncle [[Abū Ṭālib]] to give him up, tormented the Muslims in their clans and besieged Banū Hāshim and Banū al-Muṭṭalib.[^s2.326][^s2.357][^s2.377] After the deaths of Abū Ṭālib and Khadījah the harm grew, and the Prophet ﷺ sought support in [[al-Ṭāʾif]] and among the Arab tribes.[^s2.435][^s2.438][^s2.451]
 
-A separate position, transmitted by Muḥammad b. Kaʿb al-Quraẓī, holds instead that **Abū Bakr** was
-the **first to openly profess** his Islam, even if ʿAlī had believed privately before him — reconciling
-the two claims: *"Abū Bakr was the first to manifest his Islam, and ʿAlī was the first to believe
-after Khadījah"* (*Subul al-Hudā*, 2:304). A further, weaker report names **Waraqah b. Nawfal** as the
-first man to believe, on the strength of his recognition of the Prophet's ﷺ mission at the Cave of
-Ḥirāʾ — though this is contested, since Waraqah died before the era of open dawah proper (*Subul
-al-Hudā*, 2:304).
+## The first believers
 
-## 2. Abū Bakr's Converts
-Once Abū Bakr ﵁ had openly professed Islam, *"he called to it whomever he trusted among his people
-who visited and sat with him"* — being *"a man beloved by his people, easy-natured, the most
-knowledgeable of Quraysh in genealogy, in commerce, and in the good and ill among them."* Through him
-accepted Islam:
+[[Khadījah bint Khuwaylid|Khadījah]] ﵂ was the first to believe; Ibn al-Athīr reports the consensus of the Muslims that no man or woman preceded her, and the disagreement is over who came next.[^s2.300] [[Ibn Isḥāq]] names [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ as the first male. ʿAlī was then in the Prophet's ﷺ household, having been taken in during a dearth to relieve Abū Ṭālib, who had many dependants.[^s2.300][^s2.301] The Prophet ﷺ told him, if he would not accept Islam, to conceal the matter; he accepted the next morning and hid it from his father.[^s2.300][^s2.301] After him came [[Zayd b. Ḥārithah|Zayd b. Ḥārithah]] ﵁ and then [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who accepted without hesitation.[^s2.302]
 
-- **[[ʿUthmān b. ʿAffān]]** b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams
-- **al-Zubayr b. al-ʿAwwām** b. Khuwaylid b. Asad
-- **ʿAbd al-Raḥmān b. ʿAwf** b. ʿAbd ʿAwf, of Banū Zuhrah
-- **[[Saʿd b. Abī Waqqāṣ]]**, Mālik b. Uhayb, of Banū Zuhrah
-- **Ṭalḥah b. ʿUbaydillāh** b. ʿUthmān b. ʿAmr
+Abū Bakr made his Islam public. He was a merchant, well liked and versed in the genealogy of Quraysh, and he called those he trusted among his visitors.[^s2.305] Through him [[ʿUthmān b. ʿAffān]], [[al-Zubayr b. al-ʿAwwām]], [[ʿAbd al-Raḥmān b. ʿAwf]], [[Saʿd b. Abī Waqqāṣ]] and [[Ṭalḥah b. ʿUbaydillāh]] ﵃ accepted Islam.[^s2.305] Nawfal b. Khuwaylid tied Abū Bakr and Ṭalḥah ﵄ together with one rope, and their clan, [[Banū Taym]], did not protect them.[^s2.305] Among other early Muslims were [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], Abū Salamah, [[al-Arqam b. Abī al-Arqam|al-Arqam]], [[ʿUthmān b. Maẓʿūn]], [[Saʿīd b. Zayd]] and his wife Fāṭimah bint al-Khaṭṭāb, [[Khabbāb b. al-Aratt]] and [[ʿAbdullāh b. Masʿūd]] ﵃.[^s2.307][^s2.308] [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ came to [[Makkah al-Mukarramah|Makkah]], accepted Islam and was told to conceal it and return to his people; instead he proclaimed it in the mosque and was beaten until [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] intervened.[^s2.315] Half of his tribe, [[Banū Ghifār]], then accepted Islam, and the other half when the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]].[^s2.316]
 
-(*Subul al-Hudā*, 2:305)
+## Worship in secret
 
-## 3. The Story of Abū Dharr and His Brother Unays
-Al-Ṣāliḥī gives a dedicated chapter to the conversion of **Abū Dharr al-Ghifārī** ﵁, in Makkah, before
-the Hijrah — his brother Unays returning first with news of a man who *"commands virtue and forbids
-vice,"* their mother's own acceptance of Islam, and the eventual conversion of half, then all, of
-Banū Ghifār, with the Prophet's ﷺ blessing upon them: *"Ghifār — may Allāh forgive them; and Aslam —
-may Allāh grant them peace"* (*Subul al-Hudā*, 2:316).
+The Prophet ﷺ and Khadījah ﵂ prayed in secret,[^s2.300] and he and ʿAlī ﵁ used to go out to the ravines of Makkah to pray.[^s2.301] The Companions likewise hid their prayer there. When some polytheists came upon a group of them and fought them, Saʿd b. Abī Waqqāṣ ﵁ wounded one with a camel's jawbone, the first blood shed in Islam.[^s2.320]
 
-## 4. Dār al-Arqam
-As converts multiplied but remained a hunted minority, the Prophet ﷺ took to entering the house of
-**[[al-Arqam b. Abī al-Arqam]]** near al-Ṣafā to worship Allāh in secret from his people, and a
-company of Muslims gathered there with him *"until the believers reached the number of forty men, the
-last of them ʿUmar b. al-Khaṭṭāb."* Once the fortieth had joined, they emerged. When **ʿUmar** ﵁
-himself had accepted Islam he asked: *"O Messenger of Allāh, why do we conceal our religion when we
-are upon the truth and their religion is manifest upon falsehood?"* The Prophet ﷺ answered: *"O ʿUmar,
-we are few."* ʿUmar swore: *"By the One who sent you with the truth, there will not remain a single
-gathering in which I sat in disbelief without my manifesting belief in it there"* (*Subul al-Hudā*,
-2:319) — see **[[Dār al-Arqam]]** for the house itself, and **[[ʿUmar b. al-Khaṭṭāb]]** for the fuller
-account of his conversion below.
+The Prophet ﷺ also worshipped with a group of his Companions in the house of al-Arqam by al-Ṣafā ([[Dār al-Arqam]]), until they numbered forty, the last of them ʿUmar ﵁, and came out.[^s2.319][^s2.320] In a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, Abū Bakr ﵁ pressed for an open call when the Companions were thirty-eight men. The Prophet ﷺ answered that they were few, then came out; Abū Bakr addressed the people at the mosque and was beaten by ʿUtbah b. Rabīʿah and others until his clan did not expect him to live.[^s2.319] The same report places the conversion of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ on that day.[^s2.320]
 
-> [!NOTE] A Second Count
-> ʿĀʾishah ﵂ transmits, via Sulaymān b. Khaythamah, that when the Prophet's ﷺ companions numbered
-> **thirty-eight**, Abū Bakr pressed him to make the call public; the Prophet ﷺ answered, *"O Abū Bakr,
-> we are few,"* until Abū Bakr's insistence prevailed and he emerged (*Subul al-Hudā*, 2:319–320). This
-> account also places **Ḥamzah b. ʿAbd al-Muṭṭalib**'s conversion at the moment Abū Bakr himself was
-> struck down and rescued — *"they remained with the Messenger of Allāh ﷺ in the house a month, thirty-
-> nine men"* (*Subul al-Hudā*, 2:320).
+## The command to proclaim
 
-## 5. The Command to Proclaim
-Allāh then commanded: *«فَاصْدَعْ بِمَا تُؤْمَرُ»* — *"So proclaim openly what you are commanded"*
-(Qurʾān 15:94), and *«وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ»* — *"And warn your nearest kinsfolk"*
-(Qurʾān 26:214), meaning **Banū Hāshim and Banū al-Muṭṭalib**, whom he warned openly. Ibn Saʿd
-transmits that the Prophet ﷺ was commanded to proclaim what had come to him from Allāh and to call
-the people to Him — *"and he had called to Allāh in the first period of his prophethood for three
-years in secret, until he was commanded to make the call manifest."* Al-Balādhurī, from ʿĀʾishah ﵂,
-instead gives **four years** of secret calling (*Subul al-Hudā*, 2:322).
+The command came in the words "proclaim what you are commanded and turn away from the polytheists" (Qurʾān 15:94) and "warn your closest kin" (26:214), the kin being [[Banū Hāshim]] and [[Banū al-Muṭṭalib]].[^s2.322] In one report the second command weighed so heavily on the Prophet ﷺ that he stayed at home for about a month, until his aunts thought him ill and visited him. At a first gathering of the family Abū Lahab spoke against him and he said nothing. Jibrīl ﵇ then came and encouraged him, and at a second gathering he declared that he was the Messenger of Allāh to them in particular and to all people. Abū Ṭālib promised to defend him, though he would not leave the religion of [[ʿAbd al-Muṭṭalib]], and [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ rebuked [[Abū Lahab]] for forsaking him.[^s2.322][^s2.323]
 
-## 6. The Gathering of Banū ʿAbd al-Muṭṭalib
-When *«وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ»* was revealed, the matter weighed heavily on the Prophet
-ﷺ, and he remained in his house about a month until his aunts, thinking him ill, came to visit him. He
-told them: *"I have no ailment, but Allāh has commanded me to warn my nearest kinsfolk, and I wish to
-gather Banū ʿAbd al-Muṭṭalib to call them to Allāh."* They told him to call them, but to leave out
-**Abū Lahab**, since he would not answer the call. The next morning he sent for Banū ʿAbd al-Muṭṭalib,
-and with them a number of Banū ʿAbd Manāf — **forty-five men in all**. Abū Lahab hurried to attend,
-supposing his nephew meant to abandon what they disliked; but before the Prophet ﷺ could speak, Abū
-Lahab warned the gathering that all of Arabia together could not withstand them if they closed ranks
-around him, and that *"I have not seen anyone bring his father's people worse than what you have
-brought your people."* The Prophet ﷺ fell silent that day (*Subul al-Hudā*, 2:322).
+In another report, from ʿAlī ﵁, the Prophet ﷺ had him prepare a meal for some forty men of Banū ʿAbd al-Muṭṭalib, and a little food and drink satisfied them all. Abū Lahab broke up the first meeting by calling it sorcery. At the second the Prophet ﷺ asked who would support him, and ʿAlī, the youngest, answered while the others were silent.[^s2.324]
 
-Jibrīl ﵊ then came down and encouraged him to carry out what Allāh had commanded regardless. The
-Prophet ﷺ gathered them a second time and, after praising and affirming Allāh, said:
+## On al-Ṣafā
 
-> «إِنَّ الرَّائِدَ لَا يَكْذِبُ أَهْلَهُ، وَاللَّهِ لَوْ كَذَبْتُ النَّاسَ جَمِيعًا مَا كَذَبْتُكُمْ، وَلَوْ غَرَرْتُ النَّاسَ مَا غَرَرْتُكُمْ، وَاللَّهِ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ إِنِّي لَرَسُولُ اللَّهِ إِلَيْكُمْ خَاصَّةً وَإِلَى النَّاسِ كَافَّةً، وَاللَّهِ لَتَمُوتُنَّ كَمَا تَنَامُونَ وَلَتُبْعَثُنَّ كَمَا تَسْتَيْقِظُونَ، وَلَتُحَاسَبُنَّ بِمَا تَعْمَلُونَ، وَلَتُجْزَوُنَّ بِالْإِحْسَانِ إِحْسَانًا وَبِالسُّوءِ سُوءًا، وَإِنَّهَا لَلْجَنَّةُ أَبَدًا أَوِ النَّارُ أَبَدًا، وَإِنَّكُمْ لَأَوَّلُ مَنْ أُنْذِرَ، وَمَثَلِي وَمَثَلُكُمْ كَمَثَلِ رَجُلٍ رَأَى الْعَدُوَّ فَانْطَلَقَ يَرْبَأُ أَهْلَهُ فَخَشِيَ أَنْ يَسْبِقُوهُ فَجَعَلَ يَهْتِفُ: يَا صَبَاحَاهْ!»
-> *"The scout does not lie to his own people. By Allāh, if I lied to all mankind I would not lie to
-> you, and if I deceived all mankind I would not deceive you. By Allāh besides Whom there is no god,
-> I am indeed the Messenger of Allāh to you specifically and to mankind generally. By Allāh, you shall
-> surely die as you sleep, and be raised as you awaken, and be called to account for what you did, and
-> be repaid good for good and evil for evil, and it is Paradise forever or the Fire forever, and you
-> are the first to be warned. My likeness and yours is that of a man who saw the enemy and went to
-> warn his people, but fearing they would be overtaken before he reached them, cried out: 'O the morning
-> [of attack]!'"* (*Subul al-Hudā*, 2:322–323)
+The Prophet ﷺ climbed al-Ṣafā and cried "Yā ṣabāḥāh!", a call of alarm. When Quraysh gathered he asked whether they would believe him if he told them horsemen were coming from the foot of the mountain. They said that they had never known him to lie. He said, "Then I am a warner to you ahead of a severe punishment." Abū Lahab said, "May you perish! Did you gather us only for this?", and [[Sūrat al-Masad]] was sent down.[^bukh4971] In another report he called to the clans by name, telling them and even his daughter [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ to save themselves from the Fire, for he could avail them nothing against Allāh.[^s2.323]
 
-**[[Abū Ṭālib]]** answered with support, but confessed he could not bring himself to abandon *"the
-religion of ʿAbd al-Muṭṭalib"* — the position on his faith recorded in his own note. **Abū Lahab** spoke
-harshly: *"O Banū ʿAbd al-Muṭṭalib, this, by Allāh, is the disgrace — restrain him before others do."*
-Abū Ṭālib answered: *"By Allāh, we will protect him as long as we remain."* **Ṣafiyyah bint ʿAbd
-al-Muṭṭalib** rebuked Abū Lahab directly — *"Does it become you, my brother, to abandon your nephew and
-his Islam?"* — reminding him that the learned had long said a prophet would arise from ʿAbd
-al-Muṭṭalib's line. Abū Lahab dismissed it as *"falsehood and women's talk in the bridal chambers"*
-(*Subul al-Hudā*, 2:323).
+## Quraysh and Abū Ṭālib
 
-## 7. The Proclamation on Mount al-Ṣafā
-Al-Bukhārī and Muslim (from Ibn ʿAbbās ﵄, Abū Hurayrah ﵁, and Qabīṣah b. al-Mukhāriq ﵁) record that
-when *«وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ»* was revealed, the Prophet ﷺ climbed **Mount al-Ṣafā** and
-called out: **«يَا صَبَاحَاهْ!»** — the traditional cry of alarm. Quraysh gathered around him, and he
-asked them:
+The Makkans' opposition hardened when the Prophet ﷺ criticised their gods. Abū Ṭālib stood by him, and a delegation of nobles asked him either to restrain his nephew or to leave them free to deal with him; he turned them away politely. They returned with a threat to fight them both.[^s2.326] When Abū Ṭālib asked him not to lay on him more than he could bear, the Prophet ﷺ said that if they put the sun in his right hand and the moon in his left he would not leave the matter until Allāh made it prevail or he perished in it. Abū Ṭālib then promised never to give him up.[^s2.326][^s2.327] Quraysh next offered him ʿUmārah b. al-Walīd to adopt in exchange for his nephew, to be killed, which he refused.[^s2.327] He rallied Banū Hāshim and Banū al-Muṭṭalib to the Prophet's ﷺ defence; all answered except Abū Lahab.[^s2.328]
 
-> «أَرَأَيْتُمْ إِنْ أَخْبَرْتُكُمْ أَنَّ خَيْلًا تَخْرُجُ مِنْ سَفْحِ هَٰذَا الْجَبَلِ تُرِيدُ أَنْ تُغِيرَ عَلَيْكُمْ، أَكُنْتُمْ مُصَدِّقِيَّ؟»
-> *"Tell me — if I informed you that cavalry were coming out from the foot of this mountain to raid
-> you, would you believe me?"*
+## Arguments and offers
 
-They answered: *"We have never known anything but truthfulness from you (*mā jarrabnā ʿalayka
-kadhiban*)."* He then said:
+Quraysh agreed with [[al-Walīd b. al-Mughīrah]] to warn the pilgrims that the Prophet ﷺ was a sorcerer whose speech parted a man from his family, although al-Walīd himself had admitted the sweetness of the Qurʾān; verses (Qurʾān 74:11 onwards) came down about him. The pilgrims carried the news of the Prophet ﷺ throughout the lands of the Arabs.[^s2.354][^s2.355] Abū Jahl, [[Abū Sufyān b. Ḥarb|Abū Sufyān]] and [[al-Akhnas b. Sharīq]] went by night, each unknown to the others, to listen to him pray, three nights running. Abū Jahl later explained that he would not believe because of rivalry with Banū ʿAbd Manāf, who now claimed a prophet.[^s2.352]
 
-> «يَا مَعْشَرَ قُرَيْشٍ أَنْقِذُوا أَنْفُسَكُمْ مِنَ النَّارِ، فَإِنِّي لَا أُغْنِي عَنْكُمْ مِنَ اللَّهِ شَيْئًا، يَا بَنِي عَبْدِ مَنَافٍ … يَا بَنِي عَبْدِ شَمْسٍ … يَا بَنِي كَعْبِ بْنِ لُؤَيٍّ أَنْقِذُوا أَنْفُسَكُمْ مِنَ النَّارِ فَإِنِّي لَا أُغْنِي عَنْكُمْ مِنَ اللَّهِ شَيْئًا، يَا عَبَّاسُ عَمَّ رَسُولِ اللَّهِ أَنْقِذْ نَفْسَكَ مِنَ النَّارِ فَإِنِّي لَا أُغْنِي عَنْكَ مِنَ اللَّهِ شَيْئًا، يَا صَفِيَّةُ عَمَّةَ مُحَمَّدٍ، وَيَا فَاطِمَةُ بِنْتَ مُحَمَّدٍ أَنْقِذَا أَنْفُسَكُمَا مِنَ النَّارِ فَإِنِّي لَا أَمْلِكُ لَكُمَا مِنَ اللَّهِ شَيْئًا، غَيْرَ أَنَّ لَكُمَا رَحِمًا سَأَبُلُّهَا بِبَلَالِهَا، إِنِّي لَكُمْ نَذِيرٌ بَيْنَ يَدَيْ عَذَابٍ شَدِيدٍ»
-> *"O assembly of Quraysh, save yourselves from the Fire, for I cannot avail you anything before
-> Allāh. O Banū ʿAbd Manāf … O Banū ʿAbd Shams … O Banū Kaʿb b. Luʾayy, save yourselves from the Fire,
-> for I cannot avail you anything before Allāh. O ʿAbbās, uncle of the Messenger of Allāh, save
-> yourself from the Fire, for I cannot avail you anything before Allāh. O Ṣafiyyah, aunt of Muḥammad,
-> and O Fāṭimah, daughter of Muḥammad, save yourselves from the Fire, for I do not possess for you
-> anything before Allāh — save that you have a kinship-tie which I shall keep moist with its due. I am
-> indeed a warner to you before a severe punishment."* (*Subul al-Hudā*, 2:323)
+After Ḥamzah's conversion [[ʿUtbah b. Rabīʿah]] offered the Prophet ﷺ wealth, leadership, kingship or a cure. The Prophet ﷺ recited from Sūrat Fuṣṣilat until ʿUtbah, at the warning of a thunderbolt like that of ʿĀd and Thamūd (41:13), begged him to stop, and ʿUtbah then advised Quraysh to leave him alone.[^s2.335][^s2.336][^s2.337] The nobles repeated the offers and demanded rivers, the raising of their forefathers, an angel or the fall of the sky; he answered that he had been sent only to convey the message, as a bearer of glad tidings and a warner.[^s2.339][^s2.340] When they asked for al-Ṣafā to be turned to gold, he was given the choice between that, with severe punishment for any who then disbelieved, and the door of mercy, and he chose mercy.[^s2.343][^s2.344] Al-Naḍr b. al-Ḥārith, who countered his preaching with tales of the Persian kings, went with ʿUqbah b. Abī Muʿayṭ to the rabbis of Madīnah for questions to test him, about the youths of the cave, a great traveller and the spirit. Revelation was delayed, for fifteen nights or, by another account, three, and then Sūrat al-Kahf came with the answers.[^s2.345][^s2.346] Others offered to share worship, a year of their gods for a year of his, and [[Sūrat al-Kāfirūn]] was sent down.[^s2.425] Of those who mocked him it was revealed, "We have sufficed you against the mockers" (15:95).[^s2.460]
 
-Abū Lahab's outburst — *«تَبًّا لَكَ سَائِرَ الْيَوْمِ، أَلِهَذَا جَمَعْتَنَا؟»* ("May you perish the
-whole day — was it for this you gathered us?") — brought down the revelation of
-**[[Sūrat al-Masad]]** (111:1–5) upon him (*Subul al-Hudā*, 2:324). The Prophet ﷺ closed the episode by
-telling Banū ʿAbd al-Muṭṭalib: *"O Banū ʿAbd al-Muṭṭalib, by Allāh, I do not know of any young man
-among the Arabs who has brought his people anything better than what I have brought you — I have
-brought you the affairs of this world and the Hereafter"* (*Subul al-Hudā*, 2:324).
+## Persecution
 
-## 8. Quraysh's Approach to Abū Ṭālib
-Once the Prophet ﷺ began openly denouncing their idols, Quraysh's opposition hardened. A delegation of
-their chiefs went to **[[Abū Ṭālib]]** and told him: *"Your nephew has cursed our gods, reviled our
-religion, mocked our reason, and misguided our forefathers — either restrain him, or leave us to deal
-with him."* Abū Ṭālib gave them a mild answer and put them off. When the Prophet ﷺ nevertheless
-persisted, the delegation returned and made explicit that the two of them could not both continue as
-before. Abū Ṭālib, distressed, sent for the Prophet ﷺ and asked him to spare himself and spare his
-uncle by not placing on him a burden beyond his strength. The Prophet ﷺ answered:
+Each clan set upon its own Muslims, imprisoning them and tormenting them with beating, hunger, thirst and the burning ground of Makkah, to turn them from their religion. [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] incited the men of Quraysh, shaming converts of standing and threatening merchants with ruin.[^s2.357] [[Umayyah b. Khalaf]] laid [[Bilāl b. Rabāḥ|Bilāl]] ﵁ on the hot ground with a rock on his chest, and Bilāl kept saying "One, One" until Abū Bakr ﵁ bought and freed him.[^s2.357][^s2.358] Abū Bakr freed others among the tormented, including [[ʿĀmir b. Fuhayrah]], [[Abū Fukayhah]] and [[Zunnīrah al-Rūmiyyah|Zunnīrah]] ﵃.[^s2.361] Khabbāb ﵁ was thrown on his back on a fire.[^s2.359] [[ʿAmmār b. Yāsir|ʿAmmār]], [[Yāsir b. ʿĀmir|Yāsir]] and [[Sumayyah bint Khayyāṭ|Sumayyah]] ﵃ were tortured, and the Prophet ﷺ told them, "Patience, family of Yāsir, for your appointed place is Paradise." Abū Jahl stabbed Sumayyah ﵂, the first woman martyr in Islam.[^s2.360]
 
-> «يَا عَمِّ، وَاللَّهِ لَوْ وَضَعُوا الشَّمْسَ فِي يَمِينِي وَالْقَمَرَ فِي شِمَالِي عَلَى أَنْ أَتْرُكَ هَٰذَا الْأَمْرَ حَتَّى يُظْهِرَهُ اللَّهُ أَوْ أَهْلِكَ فِيهِ، مَا تَرَكْتُهُ»
-> *"O uncle, by Allāh, if they placed the sun in my right hand and the moon in my left on condition
-> that I abandon this cause, until Allāh makes it prevail or I perish in it, I would not abandon it."*
+When Khabbāb ﵁ asked the Prophet ﷺ to pray for them, he replied that believers before them had been combed with iron and sawn in two without leaving their religion, and that Allāh would complete this matter until a rider could travel from Ṣanʿāʾ to Ḥaḍramawt fearing none but Allāh.[^bukh3852] It was also while the Prophet ﷺ was in hiding in Makkah that "be not loud in your prayer, nor quiet in it" (17:110) came down: his recitation aloud had led the polytheists to revile the Qurʾān.[^bukh4722]
 
-He then wept and turned to leave; Abū Ṭālib called him back: *"Go, nephew, and say what you wish, for
-by Allāh I will never give you up for anything, ever"* — and composed the poem beginning *"By Allāh,
-they shall not reach you while their numbers stand together, until I am laid to rest beneath the
-dust"* (*Subul al-Hudā*, 2:326–327).
+## Ḥamzah and ʿUmar
 
-## 9. The Torment of Quraysh's Own Kin
-Unable to touch the Prophet ﷺ while Abū Ṭālib shielded him, Quraysh turned instead upon **each clan's
-own converts** — every tribe seizing and torturing whichever of its members had accepted Islam, *"and
-Allāh protected His Messenger ﷺ through his uncle Abū Ṭālib"* (*Subul al-Hudā*, 2:328). This is the
-persecution recorded in full at *Subul al-Hudā*, 2:357–362, whose victims include:
+Ḥamzah ﵁, returning from the hunt, heard that Abū Jahl had abused the Prophet ﷺ, struck Abū Jahl on the head with his bow and declared that he followed his nephew's religion. After a troubled night he went to the Prophet ﷺ and his faith was settled. Quraysh then held back from some of what they had been doing.[^s2.332][^s2.333]
 
-- **[[Khabbāb b. al-Aratt]]**, laid on burning coals until, in his own words, the moisture of his
-  spine was gone.
-- **[[Yāsir b. ʿĀmir]]** and **[[Sumayyah bint Khayyāṭ]]**, tortured together with their sons; Sumayyah
-  was killed by **[[Abū Jahl (ʿAmr b. Hishām)]]**, becoming, in al-Iṣābah's words, the first martyr of
-  Islam.
-- **[[ʿAmmār b. Yāsir]]**, tormented alongside his parents, to whom the Prophet ﷺ said as he passed:
-  *"Patience, O family of Yāsir! Your appointed meeting is Paradise."*
-- **[[ʿĀmir b. Fuhayrah]]**, tortured until, it is said, he no longer knew what he was saying, before
-  **Abū Bakr** ﵁ purchased and freed him.
-- **[[Bilāl b. Rabāḥ]]** and **[[Abū Fukayhah]]**, likewise freed by Abū Bakr.
-- **[[Zunnīrah al-Rūmiyyah]]** and **[[Lubaybah]]**, tortured by **[[ʿUmar b. al-Khaṭṭāb|ʿUmar]]**
-  before his own conversion and by Abū Jahl; Zunnīrah was blinded and, Quraysh's mockery
-  notwithstanding, her sight was miraculously restored.
-- **[[Umm ʿUnays]]**, a slave of Banū Zuhrah tortured by al-Aswad b. ʿAbd Yaghūth, and
-  **[[al-Nahdiyyah]]** with her daughter, whose mistress refused to free them until Abū Bakr purchased
-  and freed both on the spot.
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ set out to kill the Prophet ﷺ, learned that his sister and her husband had become Muslims, went to them and struck them, then read the sheet of Sūrat Ṭā-Hā they had and went to the Prophet ﷺ to declare his faith.[^s2.371][^s2.372][^s2.373] Ibn Masʿūd ﵁ said that the Muslims had been strong ever since.[^s2.374]
 
-See each companion's own note for the fuller, dual-sourced account of their trial.
+## Emigration and boycott
 
-## 10. The Islam of Ḥamzah
-**Ḥamzah b. ʿAbd al-Muṭṭalib**, the Prophet's ﷺ uncle, was a keen huntsman. Returning one day from the
-hunt he learned that **Abū Jahl** had accosted and abused the Prophet ﷺ near the Kaʿbah. Filled with
-fury, Ḥamzah went straight to Abū Jahl, struck him on the head with his bow hard enough to wound him,
-and declared: *"My religion is the religion of Muḥammad — say what I say, if you dare oppose me!"*
-Allāh revealed concerning this: *«إِذْ جَعَلَ الَّذِينَ كَفَرُوا فِي قُلُوبِهِمُ الْحَمِيَّةَ»* ("When
-the disbelievers set up in their hearts a fierce pride," Qurʾān 48:26), understood to refer to Ḥamzah's
-zeal (*Subul al-Hudā*, 2:332). That night, troubled at having committed himself so suddenly, Ḥamzah
-prayed for guidance and, finding peace in his heart, came to the Prophet ﷺ the next morning to be
-instructed and confirmed in the faith (*Subul al-Hudā*, 2:332–333).
+As the persecution went on, the Prophet ﷺ advised Companions to go to [[Abyssinia]], whose king wronged no one; this was the [[al-Hijrah ilā al-Ḥabashah|first hijrah in Islam]], in Rajab of the fifth year of the mission.[^s2.363] After a second and larger emigration Quraysh sent envoys to recover the emigrants, but the Negus refused to hand them over.[^s2.389][^s2.391]
 
-## 11. ʿUtbah b. Rabīʿah's Offer
-As converts multiplied, Quraysh sent their most eloquent man, **ʿUtbah b. Rabīʿah**, to negotiate. He
-offered the Prophet ﷺ wealth to be the richest of them, leadership so that no matter would be decided
-without him, kingship over them, or — if what afflicted him was a jinn no man could shake off —
-medical treatment at their expense. The Prophet ﷺ, once ʿUtbah had finished, recited to him the opening
-of **Sūrat Fuṣṣilat**, until ʿUtbah begged him to stop, returning to Quraysh visibly shaken (*Subul
-al-Hudā*, 2:335–336).
+Quraysh, seeing the emigrants safe, ʿUmar and Ḥamzah Muslim and Islam spreading among the tribes, resolved to kill the Prophet ﷺ. When his clan refused, they wrote a document forbidding marriage and trade with Banū Hāshim and Banū al-Muṭṭalib until he was handed over, and hung it in the Kaʿbah. The two clans, believers and unbelievers, withdrew into the [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|Shiʿb of Abū Ṭālib]] and remained there three years.[^s2.377][^s2.379] A group of Quraysh, foremost among them Hishām b. ʿAmr, rose to annul the document, and it was found eaten by woodworm.[^s2.413][^s2.414]
 
-## 12. Demands for Signs and Wonders
-Quraysh's demands escalated to requests for miracles on their own terms — sending down angels,
-speaking with the dead, or manifesting everything they asked for gathered before them — none of which
-were granted, since Allāh knew such wonders, given on their terms of stubborn defiance rather than
-sincere guidance, would not have moved them from their misguidance (*Subul al-Hudā*, 2:338).
+## After Abū Ṭālib and Khadījah
 
-## 13. The Testing Questions from the Jews of Madīnah
-**al-Naḍr b. al-Ḥārith** and **ʿUqbah b. Abī Muʿayṭ** were sent by Quraysh to the Jewish scholars of
-Madīnah for questions no one but a true prophet could answer. Returning with these questions, they put
-them to the Prophet ﷺ, who told them he would answer the next day — without adding *"if Allāh wills."*
-Revelation was then withheld from him for a period the book records variously as **fifteen nights**
-(per Ibn Isḥāq) or **three days** (per al-Zuhrī and Mūsā b. ʿUqbah), during which the people of Makkah
-mocked his failure to answer, until Jibrīl ﵊ finally returned to him (*Subul al-Hudā*, 2:345–346).
+As Abū Ṭālib lay dying, the Prophet ﷺ asked him to say "There is no god but Allāh". Abū Jahl and ʿAbdullāh b. Abī Umayyah urged him not to leave the religion of ʿAbd al-Muṭṭalib, and he refused.[^bukh1360] The Prophet ﷺ said that Abū Ṭālib was in a shallow of fire and that but for him he would have been in its lowest depth.[^bukh3883] By the well-known view [[ʿĀm al-Ḥuzn|Khadījah ﵂ died in the same year]], and Quraysh then inflicted on the Prophet ﷺ what they had not hoped to while his uncle lived.[^s2.428][^s2.435] ʿUqbah b. Abī Muʿayṭ throttled him as he prayed until Abū Bakr ﵁ pushed him away, saying, "Would you kill a man for saying 'My Lord is Allāh'?"[^s2.436]
 
-## 14. Abū Jahl's Private Admission
-Al-Zuhrī, via Saʿīd b. al-Musayyab, transmits that **Abū Sufyān b. Ḥarb**, **Abū Jahl**, and
-**al-Akhnas b. Sharīq** each separately went out at night to eavesdrop on the Prophet ﷺ praying in his
-house, each unaware of the other's presence, for three successive nights, before agreeing among
-themselves never to return lest a foolish kinsman see them and be led astray by what they had
-witnessed. Afterward, al-Akhnas confronted Abū Jahl directly and asked him, man to man, what he truly
-thought of Muḥammad's claim. Abū Jahl admitted: *"By Allāh, I know that what he says is true, but Banū
-Quṣayy have said, 'Ours is the guardianship of the Kaʿbah,' and we agreed; 'Ours is the assembly hall,'
-and we agreed; 'Ours is the banner,' and we agreed; 'Ours is the provisioning of pilgrims,' and we
-agreed — then, when our camel-troops all but touched theirs, they said, 'A prophet is among us!' By
-Allāh, I will never accept that!"* (*Subul al-Hudā*, 2:352–353).
+He [[Riḥlat al-Ṭāʾif|went to al-Ṭāʾif]] to seek the help of [[Banū Thaqīf|Thaqīf]], whose chiefs rejected him and set their fools and slaves on him.[^s2.438] He later told ʿĀʾishah ﵂ that the hardest he had met from her people was the day he offered himself to Ibn ʿAbd Yālīl, and that he refused the angel of the mountains' offer to crush them, hoping that their descendants would worship Allāh alone.[^bukh3231][^s2.440] On the way back, at Nakhlah, a company of jinn heard him recite, believed and returned to warn their people.[^s2.443] He re-entered Makkah under the protection of [[al-Muṭʿim b. ʿAdī]].[^s2.440][^s2.441] At the pilgrimage seasons and markets he asked the tribes to shelter him so that he could convey his Lord's message, while Abū Lahab followed him telling people not to listen.[^s2.451][^s2.452] Quraysh warned visitors against him; one of these, [[al-Ṭufayl b. ʿAmr al-Dawsī|al-Ṭufayl b. ʿAmr]] ﵁, nevertheless heard him, accepted Islam and returned to call his tribe, [[Daws]].[^s2.417][^s2.418]
 
-## 15. al-Walīd b. al-Mughīrah's Confusion
-When **Sūrat Ghāfir** was revealed and recited by the Prophet ﷺ in the mosque, **al-Walīd b.
-al-Mughīrah**, known as *"the fragrant flower of Quraysh,"* went straight to Banū Makhzūm and confessed:
-*"By Allāh, I have just heard speech from Muḥammad that is not the speech of men, nor of jinn; its
-lowest register is rich, its topmost branch fruit-laden; it is truly sweet, truly graced; it overcomes
-all, and is overcome by nothing."* Alarmed that Quraysh would think he had converted (*"ṣabaʾa
-al-Walīd"*), Abū Jahl pressed him to give Quraysh some formula to discredit it. Al-Walīd, after
-reflecting, could find nothing false to call it but conceded: *"the nearest thing to say of it is that
-it is sorcery, for it parts a man from his father, from his brother, from his wife, from his clan."*
-Allāh revealed concerning him: *«ذَرْنِي وَمَنْ خَلَقْتُ وَحِيدًا … إِنَّهُ كَانَ لِآيَاتِنَا عَنِيدًا»*
-("Leave Me with the one I created alone … he was indeed stubbornly opposed to Our signs") (*Subul
-al-Hudā*, 2:354–355).
+## Dates and differing reports
 
-## 16. The Islam of ʿUmar b. al-Khaṭṭāb
-Al-Ṣāliḥī places ʿUmar's ﵁ conversion **shortly after the First Hijrah to Abyssinia**, giving Dhū
-al-Ḥijjah of the sixth year of the mission, when he was twenty-six, though other reports place it a
-year earlier, three days after **Ḥamzah**'s (*Subul al-Hudā*, 2:370). By this point the Muslims
-numbered, per various counts, somewhere between thirty-nine and ninety-nine men and women (*Subul
-al-Hudā*, 2:370).
+- **Length of the secret call.** [[Ibn Saʿd]] reports three years; al-Balādhurī reports from ʿĀʾishah ﵂ that it was four.[^s2.322] Al-Wāqidī says he was in concealment three years, went public in the fourth and called for ten.[^s2.451]
+- **The first man to believe.** Reports name ʿAlī, Abū Bakr or, less firmly, Waraqah b. Nawfal or Khālid b. Saʿīd. Al-Muḥibb al-Ṭabarī reconciles the main reports: Khadījah first of all, ʿAlī the first male, as a boy who hid his faith, Abū Bakr the first Arab man to declare it, and Zayd the first freedman.[^s2.302][^s2.303][^s2.304]
+- **ʿUmar's conversion.** Its appearance in ʿĀʾishah's report of the days at al-Arqam's house is judged strange, the sound view being that he accepted Islam after the first hijrah to Abyssinia.[^s2.319][^s2.320] It is dated to Dhū al-Ḥijjah of the sixth year of the mission; Ibn al-Jawzī gives the fifth, and Abū Nuʿaym three days after Ḥamzah's.[^s2.370]
+- **The deaths of Abū Ṭālib and Khadījah.** [[Ibn Kathīr]] gives as the well-known view that he died first, both in one year, three years before the [[al-Hijrah ilā al-Madīnah|hijrah]].[^s2.428] The interval is given as a month and five days or as three days, and one report puts her death two years or so before the hijrah.[^s2.434]
 
-ʿUmar set out, sword in hand, intending to kill the Prophet ﷺ, but was met on the way by **Nuʿaym b.
-ʿAbdullāh al-Naḥḥām**, who had himself secretly accepted Islam. Learning of ʿUmar's purpose, Nuʿaym
-told him to set his own household in order first: his sister **Fāṭimah bint al-Khaṭṭāb** and her
-husband **[[Saʿīd b. Zayd]]** had themselves become Muslims. Enraged, ʿUmar went to them, struck his
-brother-in-law, and when his sister rose to shield her husband, struck her too until she bled. Seeing
-her blood, and hearing them both declare, *"Yes, we have accepted Islam and believed in Allāh and His
-Messenger — do as you wish,"* ʿUmar relented and asked to read the pages of Qurʾān they had been
-reciting — **Sūrat Ṭāhā**. His sister, telling him *"you are unclean in your disbelief, and none may
-touch it but the pure,"* made him wash first. Reading it, he exclaimed at its beauty and set out at
-once for the Prophet ﷺ (*Subul al-Hudā*, 2:371–372).
+## References
 
-A parallel account has ʿUmar seeking out **[[Khabbāb b. al-Aratt]]**, who told him the Prophet ﷺ was in
-a house near al-Ṣafā with a group of his companions. When ʿUmar knocked, sword still girded, the
-companions inside took fright, but **Ḥamzah** urged that he be let in — *"if he means good, we shall
-grant it to him; if he means harm, we shall kill him with his own sword."* The Prophet ﷺ himself seized
-ʿUmar by his garment and demanded to know his purpose; ʿUmar answered: *"I have come to believe in
-Allāh and His Messenger and in what has come from Allāh."* The Prophet ﷺ praised Allāh, then said,
-*"Allāh has guided you, son of al-Khaṭṭāb,"* wiped his chest, and prayed for his steadfastness (*Subul
-al-Hudā*, 2:373). See **[[ʿUmar b. al-Khaṭṭāb]]** for the fuller biography.
+- *Ṣaḥīḥ al-Bukhārī*
+- [[Subul al-Hudā war-Rashād|*Subul al-Hudā war-Rashād*]], al-Ṣāliḥī, vol. 2
 
-## 17. What Follows
-The escalating persecution and Quraysh's inability to dislodge the Prophet ﷺ from Abū Ṭālib's
-protection drove a first group of Muslims to seek refuge abroad — see **[[al-Hijrah ilā al-Ḥabashah]]**
-— and, when even that failed to check the movement's growth, to impose the collective boycott of
-**[[al-Ḥiṣār fī Shiʿb Abī Ṭālib]]**.
-
-## 18. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 300–304 (who believed first, after Khadījah).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 305 (the converts of Abū Bakr).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 316 (Abū Dharr and his brother Unays).
-4. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 319–320 (Dār al-Arqam; the count of forty).
-5. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 322–324 (the command to proclaim; the gathering of Banū
-   ʿAbd al-Muṭṭalib; the proclamation on al-Ṣafā; Sūrat al-Masad).
-6. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 326–328 (Quraysh's approach to Abū Ṭālib; the persecution
-   of the weak believers begins).
-7. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 332–333 (the Islam of Ḥamzah).
-8. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 335–336 (ʿUtbah b. Rabīʿah's offer).
-9. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 338 (demands for miracles).
-10. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 345–346 (the testing questions and the pause in revelation).
-11. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 352–353 (Abū Jahl's private admission).
-12. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 354–355 (al-Walīd b. al-Mughīrah's confusion).
-13. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 357–362 (the torment of the weak believers).
-14. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 370–373 (the Islam of ʿUmar b. al-Khaṭṭāb).
+[^bukh1360]: *Ṣaḥīḥ al-Bukhārī*, no. 1360.
+[^bukh3231]: *Ṣaḥīḥ al-Bukhārī*, no. 3231.
+[^bukh3852]: *Ṣaḥīḥ al-Bukhārī*, no. 3852.
+[^bukh3883]: *Ṣaḥīḥ al-Bukhārī*, no. 3883.
+[^bukh4722]: *Ṣaḥīḥ al-Bukhārī*, no. 4722.
+[^bukh4971]: *Ṣaḥīḥ al-Bukhārī*, no. 4971.
+[^s2.300]: *Subul al-Hudā*, 2:300.
+[^s2.301]: *Subul al-Hudā*, 2:301.
+[^s2.302]: *Subul al-Hudā*, 2:302.
+[^s2.303]: *Subul al-Hudā*, 2:303.
+[^s2.304]: *Subul al-Hudā*, 2:304.
+[^s2.305]: *Subul al-Hudā*, 2:305.
+[^s2.306]: *Subul al-Hudā*, 2:306.
+[^s2.307]: *Subul al-Hudā*, 2:307.
+[^s2.308]: *Subul al-Hudā*, 2:308.
+[^s2.315]: *Subul al-Hudā*, 2:315.
+[^s2.316]: *Subul al-Hudā*, 2:316.
+[^s2.319]: *Subul al-Hudā*, 2:319.
+[^s2.320]: *Subul al-Hudā*, 2:320.
+[^s2.322]: *Subul al-Hudā*, 2:322.
+[^s2.323]: *Subul al-Hudā*, 2:323.
+[^s2.324]: *Subul al-Hudā*, 2:324.
+[^s2.326]: *Subul al-Hudā*, 2:326.
+[^s2.327]: *Subul al-Hudā*, 2:327.
+[^s2.328]: *Subul al-Hudā*, 2:328.
+[^s2.332]: *Subul al-Hudā*, 2:332.
+[^s2.333]: *Subul al-Hudā*, 2:333.
+[^s2.335]: *Subul al-Hudā*, 2:335.
+[^s2.336]: *Subul al-Hudā*, 2:336.
+[^s2.337]: *Subul al-Hudā*, 2:337.
+[^s2.339]: *Subul al-Hudā*, 2:339.
+[^s2.340]: *Subul al-Hudā*, 2:340.
+[^s2.343]: *Subul al-Hudā*, 2:343.
+[^s2.344]: *Subul al-Hudā*, 2:344.
+[^s2.345]: *Subul al-Hudā*, 2:345.
+[^s2.346]: *Subul al-Hudā*, 2:346.
+[^s2.352]: *Subul al-Hudā*, 2:352.
+[^s2.354]: *Subul al-Hudā*, 2:354.
+[^s2.355]: *Subul al-Hudā*, 2:355.
+[^s2.357]: *Subul al-Hudā*, 2:357.
+[^s2.358]: *Subul al-Hudā*, 2:358.
+[^s2.359]: *Subul al-Hudā*, 2:359.
+[^s2.360]: *Subul al-Hudā*, 2:360.
+[^s2.361]: *Subul al-Hudā*, 2:361.
+[^s2.363]: *Subul al-Hudā*, 2:363.
+[^s2.370]: *Subul al-Hudā*, 2:370.
+[^s2.371]: *Subul al-Hudā*, 2:371.
+[^s2.372]: *Subul al-Hudā*, 2:372.
+[^s2.373]: *Subul al-Hudā*, 2:373.
+[^s2.374]: *Subul al-Hudā*, 2:374.
+[^s2.377]: *Subul al-Hudā*, 2:377.
+[^s2.379]: *Subul al-Hudā*, 2:379.
+[^s2.389]: *Subul al-Hudā*, 2:389.
+[^s2.391]: *Subul al-Hudā*, 2:391.
+[^s2.413]: *Subul al-Hudā*, 2:413.
+[^s2.414]: *Subul al-Hudā*, 2:414.
+[^s2.417]: *Subul al-Hudā*, 2:417.
+[^s2.418]: *Subul al-Hudā*, 2:418.
+[^s2.425]: *Subul al-Hudā*, 2:425.
+[^s2.428]: *Subul al-Hudā*, 2:428.
+[^s2.434]: *Subul al-Hudā*, 2:434.
+[^s2.435]: *Subul al-Hudā*, 2:435.
+[^s2.436]: *Subul al-Hudā*, 2:436.
+[^s2.438]: *Subul al-Hudā*, 2:438.
+[^s2.440]: *Subul al-Hudā*, 2:440.
+[^s2.441]: *Subul al-Hudā*, 2:441.
+[^s2.443]: *Subul al-Hudā*, 2:443.
+[^s2.451]: *Subul al-Hudā*, 2:451.
+[^s2.452]: *Subul al-Hudā*, 2:452.
+[^s2.460]: *Subul al-Hudā*, 2:460.
