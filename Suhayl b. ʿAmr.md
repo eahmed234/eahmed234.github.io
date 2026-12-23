@@ -65,7 +65,7 @@ Suhayl was among those who urged Quraysh to go out to Badr. He asked them whethe
 
 [[Mālik b. al-Dukhshum]] ﵁ took him captive.[^s4.70] Sawdah ﵂ saw him in a side of the chamber with his hands tied to his neck, and reproached him for giving himself up instead of dying nobly. The Prophet ﷺ asked her whether she was stirring him up against Allāh and His Messenger.[^s4.65] The Prophet ﷺ said of him that Abū Yazīd used to give food but had striven to put out the light of Allāh, so Allāh had given power over him.[^s4.66]
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked to pull out Suhayl's two front teeth, so that he could never again stand against the Prophet ﷺ as an orator.[^s4.70] The Prophet ﷺ answered that he would not mutilate him, lest Allāh mutilate him, though he was a prophet, and that Suhayl might one day take a stand that ʿUmar would not blame.[^s4.70] In another report he said: «دعها، فلعلها أن تسرك يوما» ("Leave them; perhaps they will please you one day").[^i3.178] ʿUmar's request turned on the split lip: a man with a split lip cannot speak once his front teeth are pulled out.[^i3.178]
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked to pull out Suhayl's two front teeth, so that he could never again stand against the Prophet ﷺ as an orator.[^s4.70] The Prophet ﷺ answered that he would not mutilate him, lest Allāh mutilate him, though he was a prophet, and that Suhayl might one day take a stand that ʿUmar would not blame.[^s4.70] In another report he said: «دعها، فلعلها أن تسرك يوما» ("Leave them; perhaps they will please you one day").[^i3.178] Ibn Khālawayh explained that ʿUmar's request turned on the split lip: a man with a split lip cannot speak once his front teeth are pulled out.[^i3.178]
 
 Mikraz b. Ḥafṣ came about his ransom and offered to be held in his place until it was sent; Suhayl was released and Mikraz detained.[^s4.69][^s4.70]
 
@@ -170,7 +170,7 @@ A copy of the treaty of al-Ḥudaybiyah was held by Suhayl's family, written by 
 [^i4.107]: *al-Iṣābah*, 4:107, partly from al-Wāqidī.
 [^i4.361]: *al-Iṣābah*, no. 5419 (4:361).
 [^i7.58]: *al-Iṣābah*, no. 9699 (7:58).
-[^i7.59]: *al-Iṣābah*, no. 9699 (7:59), from al-Wāqidī.
+[^i7.59]: *al-Iṣābah*, no. 9699 (7:59).
 [^i8.193]: *al-Iṣābah*, no. 11352 (8:193), from Ibn Saʿd.
 [^i8.196]: *al-Iṣābah*, 8:196, from Ibn Isḥāq.
 [^i8.462]: *al-Iṣābah*, no. 12229 (8:462), from Ibn Saʿd.
