@@ -107,7 +107,7 @@ The Prophet ﷺ also sent him towards Madyan, where he took captives from the co
 
 ### Wādī al-Qurā and Banū Fazārah
 
-He led an expedition to [[Sariyyat Wādī al-Qurā|Wādī al-Qurā]] in Rajab, which met no fighting. A gathering of Madhḥij and Quḍāʿah is mentioned there; it is also said that it was of assorted people of Muḍar.[^s6.93][^s4.14]
+He led an expedition to [[Sariyyat Wādī al-Qurā|Wādī al-Qurā]] in Rajab, which met no fighting. A gathering of Madhḥij and Quḍāʿah is mentioned there; it is also said that it was of assorted people of Muḍar.[^s6.93]
 
 On a trading journey to Syria, carrying goods for a number of Companions, he was set upon near Wādī al-Qurā by men of Banū Fazārah, of Banū Badr, who beat him and his companions until they thought them dead and took what they had. He was carried wounded from among the slain. He vowed not to wash from *janābah* until he had raided Fazārah. When he had recovered, the Prophet ﷺ sent him against them, in Ramaḍān 6 AH, telling the force to hide by day and travel by night. They surrounded the settlement in the morning. Umm Qirfah was captured, and Zayd ordered her killed for reviling the Messenger of Allāh ﷺ; she was killed harshly. On his return he knocked at the Prophet's door, and the Prophet ﷺ rose to him, trailing his garment, embraced him and kissed him.[^s6.99]
 
@@ -119,7 +119,7 @@ A report with a broken chain says that a man from whom Zayd hired a mule to al-�
 
 ## ʿUmrat al-Qaḍāʾ
 
-As the Prophet ﷺ left Makkah after [[ʿUmrat al-Qaḍāʾ]], Ḥamzah's daughter followed, and ʿAlī, Zayd and Jaʿfar disputed over her. Zayd claimed her as his brother's daughter. The Prophet ﷺ awarded her to her maternal aunt and told Zayd, "You are our brother and our *mawlā*."[^bukh2699][^s5.197]
+As the Prophet ﷺ left Makkah after [[ʿUmrat al-Qaḍāʾ]], Ḥamzah's daughter followed. After they had come to Madīnah, ʿAlī, Zayd and Jaʿfar disputed over her. Zayd claimed her as his brother's daughter. The Prophet ﷺ awarded her to her maternal aunt and told Zayd, "You are our brother and our *mawlā*."[^bukh2699][^s5.197]
 
 ## Merits
 
@@ -169,7 +169,7 @@ The Prophet ﷺ sent the expedition to [[Ghazwat Muʾtah|Muʾtah]] in Jumādā a
 [^s3.90]: *Subul al-Hudā*, 3:90.
 [^s3.276]: *Subul al-Hudā*, 3:276.
 [^s3.363]: *Subul al-Hudā*, 3:363.
-[^s4.14]: *Subul al-Hudā*, 4:14.
+[^s4.14]: *Subul al-Hudā*, 4:14, for the sense of the phrase rendered "met no fighting".
 [^s4.16]: *Subul al-Hudā*, 4:16.
 [^s4.24]: *Subul al-Hudā*, 4:24, the explanation from *al-Bidāyah* and *al-ʿUyūn*.
 [^s4.57]: *Subul al-Hudā*, 4:57.
