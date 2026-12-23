@@ -1761,3 +1761,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.415.02 — the print says al-Barāʾ was among those of the first pledge (*al-bayʿah al-ūlā*) at al-ʿAqabah; reading taken: the entry gives it as printed, from al-Zuhrī via Mūsā b. ʿUqbah
 - 2026-12-23 · ledger · I1.415.03 — whether «في قول ابن إسحاق» covers only the first pledging or also the first facing of the qiblah and the first bequest of a third; reading taken: the attribution is kept on the first pledging only
 - 2026-12-23 · ledger · I1.415.07 — the print has «البراء من معرور»; reading taken: al-Barāʾ b. Maʿrūr
+- 2026-12-23 · ledger · I8.106.01 — his wife, the mother of Bishr, is printed «خليسة» in her entry (8:106) and «خليدة» at 8:364; reading taken: each as printed (Khulaysah at 8:106, Khulaydah at 8:364); a note gives Khulaydah only with the 8:364 citation and can note both
+- 2026-12-23 · ledger · S12.053.01 — the sentence on al-Barāʾ's death has no verb; reading taken: he died before the Prophet's ﷺ arrival
+- 2026-12-23 · ledger · S12.160.01 — a report has the Prophet ﷺ visiting al-Barāʾ in illness, against the reports that al-Barāʾ died before he arrived; the editors give al-Haythamī's verdict that a narrator is weak; reading taken: the note leaves the report out or gives it only as al-Ṭabarānī's, with that verdict
