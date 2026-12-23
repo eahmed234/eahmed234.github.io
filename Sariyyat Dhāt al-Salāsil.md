@@ -31,7 +31,7 @@ primary_source: "*Subul al-Hudā*, 6:167–173; *Ṣaḥīḥ al-Bukhārī*, no.
 
 *The expedition of ʿAmr b. al-ʿĀṣ to Dhāt al-Salāsil*
 
-**Sariyyat Dhāt al-Salāsil** was an expedition that the Messenger of Allāh ﷺ sent under [[ʿAmr b. al-ʿĀṣ]] ﵁ in Jumādā al-Ākhirah of 8 AH, after word reached him that a gathering of Quḍāʿah meant to approach the outskirts of [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.167] ʿAmr was reinforced by [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁, subdued the enemy's country, routed a small gathering at its farthest end, and returned safely.[^s6.167][^s6.168] It is also called Ghazwat Dhāt al-Salāsil, the campaign of Lakhm and Judhām.[^bukh4357]
+**Sariyyat Dhāt al-Salāsil** was an expedition that the Messenger of Allāh ﷺ sent under [[ʿAmr b. al-ʿĀṣ]] ﵁ after word reached him that a gathering of Quḍāʿah meant to approach the outskirts of [[al-Madīnah al-Munawwarah|Madīnah]]; the majority date it to Jumādā al-Ākhirah of 8 AH.[^s6.167][^s6.172] ʿAmr was reinforced by [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁, subdued the enemy's country, routed a small gathering at its farthest end, and returned safely.[^s6.167][^s6.168] It is also called Ghazwat Dhāt al-Salāsil, the campaign of Lakhm and Judhām.[^bukh4357]
 
 ## Name and place
 
@@ -47,7 +47,7 @@ Word had reached the Messenger of Allāh ﷺ that a gathering of Quḍāʿah wan
 
 When the reinforcement arrived, Abū ʿUbaydah wanted to lead the people in prayer. ʿAmr objected that Abū ʿUbaydah had come only to reinforce him and that he himself was the commander. The Muhājirūn answered that each commanded his own companions, but ʿAmr insisted that they were his reinforcement.[^s6.167] Abū ʿUbaydah, a gentle and easy-going man to whom worldly matters weighed little, told ʿAmr that the last charge the Prophet ﷺ had given him was: «إذا قدمت على صاحبك فتطاوعا ولا تختلفا» ("When you come to your companion, comply with one another and do not differ"), and he swore that if ʿAmr disobeyed him, he would still obey ʿAmr.[^s6.167] ʿAmr then led the prayers, and the force with him numbered five hundred.[^s6.167][^s6.168]
 
-In a *mursal* report of al-Shaʿbī, [[al-Mughīrah b. Shuʿbah]] ﵁ reminded Abū ʿUbaydah that the Messenger of Allāh ﷺ had appointed him over them. Abū ʿUbaydah replied that the Prophet ﷺ had ordered them to comply with one another, and that he would obey him even if ʿAmr did not.[^s6.168]
+In a *mursal* report of al-Shaʿbī, [[al-Mughīrah b. Shuʿbah]] ﵁ reminded Abū ʿUbaydah that the Messenger of Allāh ﷺ had appointed him over them. Abū ʿUbaydah replied that the Prophet ﷺ had ordered them to comply with one another, and that he would obey the Messenger of Allāh ﷺ even if ʿAmr disobeyed him.[^s6.168]
 
 ## The fires
 
@@ -59,7 +59,7 @@ In a *mursal* report of al-Shaʿbī, [[al-Mughīrah b. Shuʿbah]] ﵁ reminded A
 
 ## ʿAwf and the slaughtered camel
 
-ʿAwf, who kept company with Abū Bakr and ʿUmar on the expedition, passed some people who had slaughtered a camel but could not cut it up.[^s6.170] Being a deft butcher, he agreed to divide it among them for a tenth of it, and he took his share to his companions, who cooked and ate it. When Abū Bakr and ʿUmar learned where the meat had come from, they told him he had done wrong to feed it to them, and they got up to vomit it.[^s6.170][^s6.171] It is explained that they disliked it as a wage of unknown amount, agreed before the camel had been skinned or seen, or else that they disliked a butcher's wage altogether.[^s6.173]
+ʿAwf, who kept company with Abū Bakr and ʿUmar on the expedition, passed some people who had slaughtered a camel but could not cut it up.[^s6.170] Being a deft butcher, he agreed to divide it among them for a tenth of it, and he took his share to his companions, who cooked and ate it. When Abū Bakr and ʿUmar learned where the meat had come from, they told him he had done wrong to feed it to them, and they got up to vomit it.[^s6.170][^s6.171] The narration of Mālik b. Haram does not say that the two ate it.[^s6.171] It is explained that they disliked it as a wage of unknown amount, agreed before the camel had been skinned or seen, or else that they disliked a butcher's wage altogether.[^s6.173]
 
 ʿAwf was the first to reach the Prophet ﷺ and found him praying in his house. The Prophet ﷺ asked, "The man of the slaughtered camel?" and added nothing.[^s6.171] In [[al-Wāqidī]]'s account, he then asked for the news, and on hearing how Abū ʿUbaydah had complied with ʿAmr he said: "May Allāh have mercy on Abū ʿUbaydah b. al-Jarrāḥ."[^s6.171]
 
@@ -73,11 +73,11 @@ In a fuller account, this happened on the way back, on a bitterly cold night. ʿ
 
 On their return the army told the Prophet ﷺ that ʿAmr had forbidden them to light fires and to pursue the enemy. ʿAmr explained that he had not wanted the enemy to see by the fires how few they were, nor his men to pursue a foe who might have reinforcements and turn on them. The Messenger of Allāh ﷺ commended what he had done.[^s6.171]
 
-ʿAmr also asked the Prophet ﷺ who was the most beloved of people to him. He answered "[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]". "Of the men?" He said "Her father", and then "ʿUmar", and went on to name other men. ʿAmr fell silent for fear that he would be placed last of them.[^bukh4358][^bukh3662][^musl2384] In another report, ʿAmr had asked because he thought that he had been given command over Abū Bakr and ʿUmar only on account of his standing with the Prophet ﷺ.[^s6.171]
+ʿAmr also asked the Prophet ﷺ who was the most beloved of people to him. He answered "[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]". "Of the men?" He said "Her father", and then "ʿUmar", and went on to name other men.[^bukh4358][^bukh3662][^musl2384] ʿAmr fell silent for fear that he would be placed last of them.[^bukh4358] In another report, ʿAmr had asked because he thought that he had been given command over Abū Bakr and ʿUmar only on account of his standing with the Prophet ﷺ.[^s6.171]
 
 ## Abū Bakr's counsel to Rāfiʿ
 
-Rāfiʿ b. Abī Rāfiʿ al-Ṭāʾī, a former Christian named Sarjis who had been an expert guide in the sands, joined the expedition after accepting Islam and chose Abū Bakr as his companion.[^s6.169] As they neared Madīnah he asked Abū Bakr for advice. Abū Bakr told him to worship Allāh alone, pray, give *zakāh*, fast Ramaḍān, perform *ḥajj*, bathe after major impurity, and never take command over even two Muslims, for those who enter Islam are under Allāh's protection, which a commander must beware of violating.[^s6.169] After the Prophet's ﷺ death, when Abū Bakr had become caliph, Rāfiʿ asked why he had accepted what he had forbidden. Abū Bakr answered that the people had differed and he feared their destruction.[^s6.169][^s6.170]
+Rāfiʿ b. Abī Rāfiʿ al-Ṭāʾī, a former Christian named Sarjis who had been an expert guide in the sands, joined the expedition after accepting Islam and chose Abū Bakr as his companion.[^s6.169] As they neared Madīnah he asked Abū Bakr for advice. Abū Bakr told him to worship Allāh alone, pray, give *zakāh*, fast Ramaḍān, perform *ḥajj*, bathe after major impurity, and never take command over even two Muslims. Asked why he forbade command, Abū Bakr answered that those who had entered Islam were under Allāh's protection, and that Rāfiʿ must beware of breaking Allāh's covenant regarding them.[^s6.169] After the Prophet's ﷺ death, when Abū Bakr had become caliph, Rāfiʿ reminded him that he had forbidden this, and asked what had then led him to take charge of the people's affairs. Abū Bakr answered that the people had differed and he feared their destruction.[^s6.169][^s6.170]
 
 ## ʿAmr's command over Abū Bakr and ʿUmar
 
@@ -89,7 +89,7 @@ In [[al-Ṣāliḥī]]'s judgement, the appointment did not mean that ʿAmr rank
 
 **Order with Muʾtah.** Ibn ʿAsākir reported agreement that it came after [[Ghazwat Muʾtah|Muʾtah]], except that Ibn Isḥāq put it before. Al-Ṣāliḥī answers that in Ziyād al-Bakkāʾī's transmission of Ibn Isḥāq it comes several expeditions after Muʾtah, though he may have said otherwise in another transmission.[^s6.172] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that placing it before Muʾtah follows from what is reported from Ibn Saʿd and Ibn Abī Khālid; al-Ṣāliḥī finds this unclear for Ibn Saʿd, who dated Muʾtah to Jumādā al-Ūlā of 8 AH, a month earlier.[^s6.172]
 
-**The name.** The first *sīn* of al-Salāsil is read with *a* according to the well-known view; Ibn al-Athīr read it with *u*, and both are also said to be dialect forms.[^s6.171] Abū ʿUbayd al-Bakrī explained the name from sand in the desert lying in chain-like layers. Al-Ṣāliḥī considers strange the view that it was so called because the polytheists tied themselves to one another for fear of attack.[^s6.172]
+**The name.** The first *sīn* of al-Salāsil is read with *a* according to the well-known view; Ibn al-Athīr read it with *u*, and both are also said to be dialect forms.[^s6.171] Al-Nawawī thought that Ibn al-Athīr had inferred his reading from al-Jawharī's *Ṣiḥāḥ*, without any transmission for it. Abū ʿUbayd al-Bakrī described Dhāt al-Salāsil as sand in the desert, and on this view the place was named for sand lying in chain-like layers. Al-Ṣāliḥī considers strange the view that it was so called because the polytheists tied themselves to one another for fear of attack.[^s6.172]
 
 **The fires.** One report has ʿUmar wishing to speak to ʿAmr and another has Abū Bakr speaking to him. They have been reconciled by supposing that Abū Bakr first deferred to ʿAmr and restrained ʿUmar, then spoke to ʿAmr when the people pressed him; the reverse order is also possible.[^s6.173]
 

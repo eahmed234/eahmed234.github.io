@@ -828,3 +828,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.171.07 — «بل ذكر لأبي بكر فيها» is unclear; reading taken: word for word, only that Mālik b. Haram's narration does not have the two eating
 - 2026-12-22 · rewrite · S6.168.02 — al-Mughīrah's words are partly unclear; reading taken: only that Abū ʿUbaydah had been appointed over them
 - 2026-12-22 · rewrite · S6.172.07 — year 7 is reported with «قيل» and not expressly rejected; reading taken: no year tag (`8-ah` removed), both years in `date_hijri`
+- 2026-12-22 · verify · K 4357 heading — printed «لخم وجدام» (*dāl*); reading taken: written "Judhām"
