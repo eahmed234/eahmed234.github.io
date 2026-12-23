@@ -1147,3 +1147,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥudhayfah b. al-Yamān
 - 2026-12-23 · ledger · I2.39.05 — «وأراد شهود بدر فصدها المشركون», perhaps «فصدهما» (both of them); reading taken: he wished to be at Badr and the polytheists prevented it
 - 2026-12-23 · ledger · I2.39.12 — whether the forty days are counted from the killing of ʿUthmān or the pledge to ʿAlī; reading taken: after both, by forty days, in al-ʿIjlī's words
+- 2026-12-23 · rewrite · S5.466.16 — «فسماهم لهما», the two to whom the plotters were named are not named in the sentence; reading taken: "two of those with him"

@@ -419,7 +419,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[ʿAbdullāh b. al-Zubayr]] ﵁ — *Firstborn of the Muhājirūn in Madīnah, lion of the Sanctuary, and intrepid commander*
 - [[Muʿāwiyah b. Abī Sufyān]] ﵁ — *Scribe of revelation, statesman, and founder of the Umayyad Caliphate*
 - [[Yazīd b. Abī Sufyān]] ﵁ — *Yazīd al-Khayr; supreme commander of the Syrian conquests, governor of Damascus, and martyr of ʿAmwās*
-- [[Ḥudhayfah b. al-Yamān]] ﵁ — *Ṣāḥib Sirr Rasūlillāh ﷺ (Keeper of the Prophet's Secret Register of Hypocrites) and hero of Khandaq*
+- [[Ḥudhayfah b. al-Yamān]] ﵁ — *Keeper of the Prophet's ﷺ secret, who brought news of the confederates at al-Khandaq*
 - [[Thumāmah b. Uthāl]] ﵁ — *Chieftain of Yamāmah who declared the wheat embargo against polytheist Makkah and resisted Musaylimah*
 - [[ʿAdī b. Ḥātim al-Ṭāʾī]] ﵁ — *Chieftain of Ṭayyiʾ, son of the generous Ḥātim, and steadfast pillar against Riddah*
 - [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ — *Wise young delegate of Thaqīf, appointed governor of al-Ṭāʾif, who anchored his tribe upon Islam*
