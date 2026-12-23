@@ -1574,3 +1574,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I5.56.01 — ʿAwn's nasab prints «بن عبد المطلب», 2:130 and 4:352 «بن المطلب»; reading taken: ʿUbaydah is b. al-Ḥārith b. al-Muṭṭalib
 - 2026-12-23 · fix · I 3:475 — «وأنكر الواقدي ذلك، وزعم أن أباه مات قبل الإسلام»: the ground given concerns Abū ʿUbaydah's father, so a clause may be missing and what «ذلك» refers to is not certain; reading taken: unchanged, al-Wāqidī rejected the report of the conversion in one hour
 - 2026-12-23 · fix · S3.363.07 — «وبين عبيدة وسالم مولى أبي حذيفة» gives no nasab, after «عبيدة بن الحارث» has already been paired with Bilāl; it may be a misprint or another man; reading taken: only the pairing with Bilāl is given
+
+## ʿUthmān b. Ṭalḥah
+
+- 2026-12-23 · ledger · I4.373.10 — «وبذلك جزم ...» prints dots where the name of the authority should stand; reading taken: affirmed, no one named
