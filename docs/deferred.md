@@ -1507,3 +1507,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Marthad al-Ghanawī
 - 2026-12-23 · rewrite · B9.539.01 — *al-Bidāyah* 9:539 calls him an ally of al-ʿAbbās, against Ḥamzah (I 7:305, S 6:11), and is cited only for what follows the Prophet's ﷺ death; reading taken: ally of Ḥamzah, al-ʿAbbās not mentioned
 - 2026-12-23 · verify · S 5:266 — Ibn Ḥajar's «كان مع كل واحد منهما آخر تبعا له» does not name the two meant; reading taken: "each of the two had another with him", as printed, no names supplied
+
+## Bisr b. Sufyān al-Khuzāʿī
+- 2026-12-23 · ledger · I1.425.03 — Ibn Mākūlā and others vocalise the name Busr, while the note's file name is "Bisr"; reading taken: the ledger writes Busr as the page has it
+- 2026-12-23 · ledger · I1.424.05 — «وكتبها يومئذ» does not say who wrote the letter or on which day; reading taken: "it had been written on that day", neither identified
+- 2026-12-23 · ledger · I1.425.11 — the ransom story opens «قال:» with no named speaker; reading taken: no speaker named
