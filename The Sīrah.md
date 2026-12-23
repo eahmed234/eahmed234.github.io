@@ -371,7 +371,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Maʿqil b. Yasār]] ﵁ — *Guardian who held the tree branch during Bayʿat al-Riḍwān and builder of Nahr Maʿqil*
 - [[Budayl b. Warqāʾ al-Khuzāʿī]] ﵁ — *Chieftain of Khuzāʿah, repository of prophetic counsel, and diplomatic intermediary*
 - [[Bisr b. Sufyān al-Khuzāʿī]] ﵁ — *Man of standing of Khuzāʿah and the Prophet's ﷺ scout in the year of al-Ḥudaybiyah*
-- [[Numaylah b. ʿAbdillāh al-Laythī]] ﵁ — *Deputy governor of Madīnah during al-Ḥudaybiyah and enforcer of justice against apostasy at Fatḥ Makkah*
+- [[Numaylah b. ʿAbdillāh al-Laythī]] ﵁ — *Companion who killed Miqyas b. Ṣubābah on the day of the Conquest of Makkah*
 
 ### Companions of the Supreme Conquest (Fatḥ Makkah)
 - [[ʿUthmān b. Ṭalḥah]] ﵁ — *Hereditary custodian of the Kaʿbah key entrusted with the eternal trust by the Prophet ﷺ fulfilling Qurʾān 4:58*
