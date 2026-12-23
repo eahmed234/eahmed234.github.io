@@ -1523,3 +1523,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S4.344.09 — the second authority for Zayd b. Ḥārithah is printed «وابن سعيد», apparently for Ibn Saʿd; reading taken: al-Wāqidī "among those who name" Zayd, the second name left out
 - 2026-12-23 · rewrite · S5.225.01 — Hishām's death is placed at Dhū Qarad here, at al-Muraysīʿ at 4:345; reading taken: no place given in the note
 - 2026-12-23 · verify · I6.373.05 — Ibn Hishām is reported as appointing him «على خيبر» (over Khaybar), while S 5:115 reports Ibn Hishām as naming him deputy over Madīnah for Khaybar; reading taken: both as printed, not reconciled
+
+## Sālim Mawlā Abī Ḥudhayfah
+- 2026-12-23 · rewrite · K5088 / I3.12.04 — the daughter of al-Walīd b. ʿUtbah whom Sālim married is Hind in al-Bukhārī, Fāṭimah in *al-Iṣābah*; reading taken: both names given
+- 2026-12-23 · rewrite · S10.096.01 / S11.378.02 — al-Yamāmah is dated 12 and 11 AH (on the pages about Thābit b. Qays); reading taken: both given, no death year in the frontmatter and no year tag
+- 2026-12-23 · rewrite · I3.13.06–08 / S10.095.05 — one report has him struck down holding the banner, another fighting from a pit beside Thābit; reading taken: both told, not reconciled

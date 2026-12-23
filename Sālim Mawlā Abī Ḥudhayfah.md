@@ -14,61 +14,86 @@ aliases:
   - Salim Mawla Abi Hudhayfah
   - Salim mawla Abi Hudhayfa
   - Salim b. Maʿqil
-death: 12 AH (al-Yamāmah)
-lineage: "Sālim b. Maʿqil, client of Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah"
-primary_source: "[[al-Iṣābah]] (vol. 3, pp. 11–13, entry 3059); [[Subul al-Hudā war-Rashād]] (vol. 3, p. 227; vol. 11, pp. 333–334)"
+death_place: al-Yamāmah
+lineage: "Sālim b. Maʿqil, mawlā of Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+primary_source: "al-Iṣābah 3:11–13 (no. 3059); Ṣaḥīḥ al-Bukhārī, nos. 692, 3758, 5088"
 ---
 
-# Sālim Mawlā Abī Ḥudhayfah (سالم مولى أبي حذيفة) ﵁
-*Sālim b. Maʿqil — Master Reciter of the Qurʾān, Imam of the Early Muhājirūn at Qubāʾ, and Heroic Standard-Bearer of al-Yamāmah*
+# Sālim Mawlā Abī Ḥudhayfah (سالم مولى أبي حذيفة)
+*The mawlā of Abū Ḥudhayfah, among the first forerunners to Islam*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 3, pp. 11–13 (entry no. 3059), and *Subul al-Hudā war-Rashād*, vol. 3, p. 227 (*al-Hijrah ilā al-Madīnah*); vol. 11, pp. 333–334 (*Qurrāʾ al-Ṣaḥābah*).
+Sālim ﵁, the *mawlā* (freedman and client) of Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah b. ʿAbd Shams, was one of the first forerunners to Islam.[^i3.11] He is one of the four from whom the Prophet ﷺ told people to take the Qurʾān.[^bukh3758][^musl2464] He led the first [[al-Muhājirūn|Muhājirūn]] in prayer at Qubāʾ,[^bukh692] was present at [[Ghazwat Badr al-Kubrā|Badr]],[^musl1453] and was killed at al-Yamāmah.[^s11.333]
 
----
+## Lineage and clientage
+He is named as Sālim b. Maʿqil.[^i3.11] He was the *mawlā* of a woman of the [[al-Anṣār|Anṣār]].[^bukh5088] She freed him as a *sāʾibah*, without keeping any claim of patronage over him, and he took Abū Ḥudhayfah as his patron.[^i3.11]
 
-## 1. Origins, Clientage & Early Islam
-He was Sālim b. Maʿqil (*al-Iṣābah*, 3:11). Originally a slave belonging to an Anṣārī noblewoman (Thubaytah bint Yaʿār, or Salmā), she manumitted him as a *sāʾibah* (unrestricted freedman) (*al-Iṣābah*, 3:11, 13). He then formed a confederate alliance (*walāʾ*) with **Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah** (of Banū ʿAbd Shams of Quraysh), who adopted him prior to the prohibition of adoption in Islam (*al-Iṣābah*, 3:12). 
+Abū Ḥudhayfah adopted him, as the Prophet ﷺ had adopted [[Zayd b. Ḥārithah]] ﵁, and married him to his brother's daughter, a daughter of [[al-Walīd b. ʿUtbah]].[^bukh5088][^i3.12] When Allāh revealed "Call them by their fathers" ([[Sūrat al-Aḥzāb|al-Aḥzāb]] 33:5), adopted sons were returned to their fathers; one whose father was not known became a *mawlā* and a brother in religion.[^bukh5088]
 
-Abū Ḥudhayfah married his niece, Fāṭimah bint al-Walīd b. ʿUtbah, to Sālim (*al-Iṣābah*, 3:12). When Allāh revealed:
-> «ادْعُوهُمْ لِآبَائِهِمْ هُوَ أَقْسَطُ عِنْدَ اللَّهِ»
-> *"Call them by [the names of] their fathers; that is more just in the sight of Allāh..."* (Qurʾān 33:5).
-He was designated **Sālim Mawlā Abī Ḥudhayfah** (*al-Iṣābah*, 3:12).
+## The suckling of an adult
+Sahlah bint Suhayl b. ʿAmr, the wife of Abū Ḥudhayfah, came to the Prophet ﷺ and said that they had regarded Sālim as a son, and that Allāh had revealed what He had revealed about such sons.[^bukh5088] Sālim had reached manhood and still came in to her, and she thought that this troubled Abū Ḥudhayfah. The Prophet ﷺ told her to suckle him, so that she would become unlawful to him. She asked how she could suckle a grown man, and the Prophet ﷺ smiled and said that he knew Sālim was a grown man. She later reported that she had done so and that Abū Ḥudhayfah's unease had gone.[^musl1453]
 
----
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ cited this in favour of such suckling.[^musl1453] The other wives of the Prophet ﷺ refused to admit anyone to their presence on the strength of it,[^musl1454] and considered it a dispensation granted to Sālim alone.[^musl1454][^i3.12]
 
-## 2. Mastery of the Qurʾān & Leadership in Prayer
-Sālim was endowed with an extraordinarily beautiful voice and unmatched mastery in the recitation of the Holy Qurʾān (*al-Iṣābah*, 3:13).
+## In Makkah and Qubāʾ
+In a report of Zayd b. Ḥārithah on the [[al-Muʾākhāh|pairing in brotherhood]] before the [[al-Hijrah ilā al-Madīnah|Hijrah]], ʿUbaydah was paired with Sālim.[^s3.363]
 
-- **One of the Four Quranic Authorities**: The Messenger of Allāh ﷺ commanded the believers:
-  > «خُذُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ: مِنْ ابْنِ مَسْعُودٍ، وَسَالِمٍ مَوْلَى أَبِي حُذَيْفَةَ، وَأُبَيِّ بْنِ كَعْبٍ، وَمُعَاذِ بْنِ جَبَلٍ»
-  > *"Take the Qurʾān from four: from [[ʿAbdullāh b. Masʿūd]], Sālim the client of Abū Ḥudhayfah, [[Ubayy b. Kaʿb]], and [[Muʿādh b. Jabal]]!"* (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 3:13; *Subul al-Hudā*, 11:333).
-- **The Nocturnal Recitation**: ʿĀʾishah ﵂ related that she was delayed returning to the Prophet ﷺ one night; when he asked the reason, she told him she was listening to a reciter whose recitation was of unsurpassed beauty. The Prophet ﷺ put on his cloak, went out to listen, and found it was Sālim. He exclaimed:
-  > «الْحَمْدُ لِلَّهِ الَّذِي جَعَلَ فِي أُمَّتِي مِثْلَكَ»
-  > *"Praise be to Allāh Who has placed in my Ummah the like of you!"* (*al-Iṣābah*, 3:13).
-- **Imam of the Muhājirūn at Qubāʾ**: Prior to the arrival of the Prophet ﷺ in Madīnah during the [[al-Hijrah ilā al-Madīnah|Hijrah]], Sālim served as the regular imam leading the early Muhājirūn in prayer at the Mosque of Qubāʾ—leading congregational prayers that included senior Quraysh elders such as **[[Abū Bakr al-Ṣiddīq]]** ﵁ and **[[ʿUmar b. al-Khaṭṭāb]]** ﵁—because he was the most knowledgeable among them in the Qurʾān (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 3:12; *Subul al-Hudā*, 3:227).
+When the first Muhājirūn came to al-ʿUṣbah, a place at Qubāʾ, before the Prophet ﷺ arrived, Sālim led them in prayer, as he had the most Qurʾān of them.[^bukh692] Those he led in the mosque of Qubāʾ included [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, Abū Salamah, Zayd and ʿĀmir b. Rabīʿah.[^bukh7175]
 
----
+## With the Prophet ﷺ
+Sālim was present at Badr.[^musl1453] Once the people of [[al-Madīnah al-Munawwarah|Madīnah]] were seized by an alarm and scattered, and [[ʿAmr b. al-ʿĀṣ]] ﵁ saw Sālim in the mosque with his sword and did as he did. The Prophet ﷺ then addressed the people, asking why they had not turned to Allāh and His Messenger in their alarm and done as these two believing men had done.[^i4.540]
 
-## 3. Battles and Martyrdom at al-Yamāmah (12 AH)
-Sālim fought at **[[Ghazwat Badr al-Kubrā]]**, **[[Ghazwat Uḥud]]**, and all major battles with the Messenger of Allāh ﷺ (*al-Iṣābah*, 3:13).
+He was also on [[Khālid b. al-Walīd]]'s [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah|expedition to Banū Jadhīmah]]. A man who got away told the Prophet ﷺ that two men had objected to what Khālid did: a fair man of middling height, who fell silent when Khālid rebuked him, and a tall man who argued with him until their exchange grew heated. ʿUmar identified the first as his son ʿAbdullāh and the second as Sālim.[^s6.201]
 
-During the Wars of Apostasy at the Battle of al-Yamāmah (12 AH) against Musaylimah the Liar (**[[Ḥurūb al-Riddah]]**), Sālim was entrusted with the supreme standard of the Muhājirūn (*al-Iṣābah*, 3:13).
-When some voiced concern whether he could maintain the line under pressure, he replied:
-> «بِئْسَ حَامِلُ الْقُرْآنِ أَنَا إِنْ أُتِيتُمْ مِنْ قِبَلِي!»
-> *"A wretched bearer of the Qurʾān would I be if you were overtaken from my direction!"* (*al-Iṣābah*, 3:13).
+## The Qurʾān
+The Prophet ﷺ said: "Seek the recitation of the Qurʾān from four": [[ʿAbdullāh b. Masʿūd]], Sālim, [[Ubayy b. Kaʿb]] and [[Muʿādh b. Jabal]] ﵃.[^bukh3758][^musl2464] Sālim is counted among the reciters of the Muhājirūn.[^s11.332]
 
-During the ferocious assault:
-1. An enemy sword severed his right hand; he seized the standard with his left hand.
-2. His left hand was severed; he clasped the standard to his chest with his remaining upper arms, refusing to let the banner fall until he was mortally struck down (*al-Iṣābah*, 3:13).
+ʿĀʾishah was once late in coming to the Prophet ﷺ, and when he asked what had kept her, she said that she had been listening to a reciter, and described the beauty of his recitation. The Prophet ﷺ took his cloak and went out, found that it was Sālim, and said: "Praise be to Allāh, who has put in my community the like of you."[^i3.13] In a shorter report, whose narrators are trustworthy, he heard Sālim reciting at night and praised Allāh for having put "the like of him" in his community.[^i3.13]
 
-As he lay dying on the battlefield, he asked his companions: *"What happened to Abū Ḥudhayfah?"* They replied: *"He has been martyred."* Sālim said: *"Lay me down beside him."* The two brothers in faith and companionship were buried side by side on the plains of al-Yamāmah (*al-Iṣābah*, 3:13).
+## Narrations from him
+Two ḥadīths are narrated from Sālim. In one he waited in the mosque with a need to put to the Prophet ﷺ and prayed near him while he recited al-Baqarah, al-Nisāʾ, al-Māʾidah and al-Anʿām before bowing. In the other the Prophet ﷺ said that the good deeds of some people, great as the mountains of Tihāmah, would be made scattered dust on the Day of Resurrection, because they prayed and fasted but leapt at what was unlawful when it presented itself.[^i3.11][^i3.12] Both chains are weak and broken.[^i3.12]
 
----
+## Death at al-Yamāmah
+At al-Yamāmah, after the Prophet's ﷺ death, [[Zayd b. al-Khaṭṭāb]] ﵁ carried the banner of the Muhājirūn until he was killed, and Sālim took it up.[^b9.495] Something was said to him about this, and he replied that he would be a wretched bearer of the Qurʾān if he fled. His right hand was cut off, so he took the banner in his left; that too was cut off, so he clasped the banner until he was struck down. He asked his companions what had become of Abū Ḥudhayfah, and on being told that he had been killed, he asked to be laid beside him.[^i3.13]
 
-## 4. References
-1. al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 3, pp. 11–13 (entry no. 3059).
-2. Imām Shams al-Dīn Muḥammad b. Yūsuf al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*:
-   - vol. 3, p. 227 (*al-Hijrah ilā al-Madīnah: Imāmat Sālim bi-Qubāʾ*).
-   - vol. 11, pp. 333–334 (*Qurrāʾ al-Ṣaḥābah: Ḥadīth Khudhū al-Qurʾān min Arbaʿah*).
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*, Kitāb Faḍāʾil al-Qurʾān, ḥadīth 3758, 7175.
+The Muslims were routed three times that day. Sālim and [[Thābit b. Qays]] ﵁ said that this was not how they used to fight alongside the Messenger of Allāh ﷺ; they dug themselves a pit, got into it and fought until they were killed.[^s10.095] The battle is dated to the year 12 AH,[^s10.096] and also to the year 11.[^s11.378]
+
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] sent his inheritance to Thubaytah, the woman who had freed him. She said that she had freed him only as a *sāʾibah*, and ʿUmar put it in the treasury.[^i3.13]
+
+## Points of difference
+The name of the Anṣārī woman who freed him is given as Laylā, as Thubaytah bint Yaʿār, as Fāṭimah bint Yaʿār and as Salmā; Laylā or Thubaytah is also described as the wife of Abū Ḥudhayfah.[^i3.11] Ibn Mandah named him Sālim b. ʿUbayd b. Rabīʿah; Abū Nuʿaym refuted this, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that it arose from an omission and a miscopying.[^i3.11]
+
+The daughter of al-Walīd b. ʿUtbah whom he married is named Hind[^bukh5088] and [[Fāṭimah al-Zahrāʾ|Fāṭimah]].[^i3.12]
+
+On the suckling of an adult, ʿĀʾishah and Dāwūd held that it establishes the same prohibition as the suckling of a child; the other scholars held that it does not, and took the case of Sahlah to be particular to her and Sālim.[^musl1453b]
+
+Against the report about his inheritance from ʿUmar, [[Ibn Saʿd]] states that ʿUmar gave it to Sālim's mother.[^i3.13]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh692]: *Ṣaḥīḥ al-Bukhārī*, no. 692.
+[^bukh3758]: *Ṣaḥīḥ al-Bukhārī*, no. 3758; also no. 3760.
+[^bukh5088]: *Ṣaḥīḥ al-Bukhārī*, no. 5088.
+[^bukh7175]: *Ṣaḥīḥ al-Bukhārī*, no. 7175.
+[^musl1453]: *Ṣaḥīḥ Muslim*, no. 1453.
+[^musl1453b]: *Ṣaḥīḥ Muslim*, no. 1453, editor's note (taḥqīq).
+[^musl1454]: *Ṣaḥīḥ Muslim*, no. 1454.
+[^musl2464]: *Ṣaḥīḥ Muslim*, no. 2464.
+[^i3.11]: *al-Iṣābah*, no. 3059 (3:11), from Ibn Abī Dāwūd, Ibn Ḥibbān, al-Baghawī and others.
+[^i3.12]: *al-Iṣābah*, no. 3059 (3:12).
+[^i3.13]: *al-Iṣābah*, no. 3059 (3:13), from Ibn al-Mubārak's *al-Jihād*, al-Bazzār and Ibn Saʿd.
+[^i4.540]: *al-Iṣābah*, 4:540, from Aḥmad and al-Nasāʾī with a *ḥasan* chain.
+[^s3.363]: *Subul al-Hudā*, 3:363, from Abū Yaʿlā.
+[^s6.201]: *Subul al-Hudā*, 6:201, from Ibn Isḥāq.
+[^s10.095]: *Subul al-Hudā*, 10:95.
+[^s10.096]: *Subul al-Hudā*, 10:96, from ʿUrwah through al-Ṭabarānī with a *ḥasan* chain.
+[^s11.332]: *Subul al-Hudā*, 11:332, from Abū ʿUbayd.
+[^s11.333]: *Subul al-Hudā*, 11:333.
+[^s11.378]: *Subul al-Hudā*, 11:378.
+[^b9.495]: *al-Bidāyah wa-l-Nihāyah*, 9:495.
