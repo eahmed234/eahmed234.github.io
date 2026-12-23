@@ -17,7 +17,7 @@ aliases:
 kunya: Abū Bakrah
 tribe: Thaqīf
 mother: Sumayyah
-death_hijri: "49, 50 or 51"
+death_hijri: "50, 51 or 52"
 primary_source: "*al-Iṣābah*, no. 8816 (6:369)"
 ---
 
@@ -53,7 +53,7 @@ He stood apart from the civil strife and took no part in it.[^b11.249] He said t
 
 ## Death
 
-He died in the year 50;[^b11.213][^b11.244][^b11.249] it is also said that he died a year earlier,[^b11.249] or a year later, in 51.[^b11.249][^s11.409] [[Abū Barzah al-Aslamī]] ﵁, whom the Prophet ﷺ had made his brother, prayed over him.[^b11.249]
+He died in the year 51;[^b11.227][^b11.244][^b11.249][^s11.409] it is also said that he died a year earlier, or a year later.[^b11.249] [[Abū Barzah al-Aslamī]] ﵁, whom the Prophet ﷺ had made his brother, prayed over him.[^b11.249]
 
 ## References
 
@@ -81,6 +81,6 @@ He died in the year 50;[^b11.213][^b11.244][^b11.249] it is also said that he di
 [^musl63]: *Ṣaḥīḥ Muslim*, no. 63.
 [^musl63b]: *Ṣaḥīḥ Muslim*, no. 63, editor's note (taḥqīq).
 [^musl2887]: *Ṣaḥīḥ Muslim*, no. 2887.
-[^b11.213]: *al-Bidāyah wa-l-Nihāyah*, 11:213.
+[^b11.227]: *al-Bidāyah wa-l-Nihāyah*, 11:227, the heading of the year 51.
 [^b11.244]: *al-Bidāyah wa-l-Nihāyah*, 11:244, from Ibn al-Jawzī.
 [^b11.249]: *al-Bidāyah wa-l-Nihāyah*, 11:249.

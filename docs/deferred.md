@@ -1491,3 +1491,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.369.03 — the report is printed «عن أبي بكر» although its speaker calls himself Nufayʿ b. Masrūḥ; reading taken: "from Abū Bakr (so printed)", noted as evidently Abū Bakrah
 - 2026-12-23 · ledger · I6.369.04 — «وقيل اسمه مسروح» does not say outright whose name; reading taken: the name of the man of the entry
 - 2026-12-23 · rewrite · S11.409.01 — «والصحيح نافع بن الحارث» (perhaps a slip for Nufayʿ); reading taken: the note does not report this preference
+- 2026-12-23 · fix · B 11:227 — ledger has no entry for the year heading «ثم دخلت سنة إحدى وخمسين», under which the notices of 11:244 and 11:249 stand; reading taken: died in 51, footnoted to 11:227, 11:244, 11:249 and *Subul* 11:409
