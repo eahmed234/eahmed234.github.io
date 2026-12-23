@@ -14,45 +14,91 @@ aliases:
   - Safiyya bint Abd al-Muttalib
 tribe: Quraysh (Banū Hāshim)
 father: "[[ʿAbd al-Muṭṭalib]]"
-mother: Hālah bint Wahb (Banū Zuhrah)
-death: 20 AH (Madīnah, during the caliphate of ʿUmar)
-primary_source: "*al-Iṣābah*, 8:213–214 (no. 11411); *Subul al-Hudā*, 4:224, 239; 5:16; 11:16, 239, 312"
+mother: Hālah bint Wahb
+spouses:
+  - al-Ḥārith b. Ḥarb b. Umayyah
+  - al-ʿAwwām b. Khuwaylid
+children:
+  - "[[al-Zubayr b. al-ʿAwwām]]"
+  - al-Sāʾib b. al-ʿAwwām
+siblings:
+  - "[[Ḥamzah b. ʿAbd al-Muṭṭalib]] (full brother)"
+relation: Paternal aunt
+battles:
+  - "[[Ghazwat Uḥud|Uḥud]]"
+  - "[[Ghazwat Banī Qurayẓah|Banū Qurayẓah]]"
+  - "[[Ghazwat Khaybar|Khaybar]]"
+death: In the caliphate of ʿUmar
+burial: "[[Jannat al-Baqīʿ|al-Baqīʿ]]"
+primary_source: "*al-Iṣābah*, no. 11411 (8:213–215)"
 ---
 
-# Ṣafiyyah bint ʿAbd al-Muṭṭalib (صفية بنت عبد المطلب) ﵂
-*Paternal Aunt of the Prophet ﷺ, Mother of the Disciple al-Zubayr, Heroic Defender of Fāriʿ*
+# Ṣafiyyah bint ʿAbd al-Muṭṭalib (صفية بنت عبد المطلب)
+*Paternal aunt of the Messenger of Allāh ﷺ and mother of al-Zubayr*
 
-## 1. Lineage & Prophetic Kinship
-She is **Ṣafiyyah bint ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf al-Qurashiyyah al-Hāshimiyyah**, the noble paternal aunt of the Messenger of Allāh ﷺ and the full sister of the Lion of Allāh **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** ﵁ (*al-Iṣābah*, 8:213, no. 11411). 
+Ṣafiyyah bint ʿAbd al-Muṭṭalib b. Hāshim al-Qurashiyyah al-Hāshimiyyah ﵂ was the paternal aunt of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ and the mother of [[al-Zubayr b. al-ʿAwwām]] ﵁, one of the Ten.[^i8.213] She accepted Islam and emigrated to [[al-Madīnah al-Munawwarah|Madīnah]].[^s11.239] She is remembered for coming to see her slain brother [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ at [[Ghazwat Uḥud|Uḥud]] and for killing a Jewish intruder during [[Ghazwat al-Khandaq|al-Khandaq]].[^i8.214][^i8.215]
 
-Her mother was **Hālah bint Wahb b. ʿAbd Manāf b. Zuhrah**, maternal aunt of the Prophet ﷺ (*al-Iṣābah*, 8:213). 
+## Lineage and family
 
-She was first married in Jāhiliyyah to al-Ḥārith b. Ḥarb b. Umayyah; after his demise, she married **al-ʿAwwām b. Khuwaylid b. Asad** (brother of the Mother of the Believers **[[Khadījah bint Khuwaylid]]** ﵂), bearing him **[[al-Zubayr b. al-ʿAwwām]]** ﵁, the disciple of the Messenger of Allāh (*Ḥawārī Rasūlillāh ﷺ*), and al-Sāʾib b. al-ʿAwwām (*al-Iṣābah*, 8:213–214).
+Her father was [[ʿAbd al-Muṭṭalib]]. She was the full sister of Ḥamzah, and their mother was Hālah bint Wahb, the maternal aunt of the Messenger of Allāh ﷺ.[^i8.213] Hālah's father is also given as Wuhayb, or Uhayb, b. ʿAbd Manāf b. Zuhrah.[^s11.82]
 
-## 2. Early Conversion & Migration to Madīnah
-Ṣafiyyah embraced Islam early in Makkah when the Prophet ﷺ summoned his closest kin upon Mount al-Ṣafā (*Subul al-Hudā*, 2:323; *al-Iṣābah*, 8:213). She bore the persecutions of Quraysh with steadfast dignity and performed the Hijrah to Madīnah alongside her son al-Zubayr (*Subul al-Hudā*, 11:239, 312; *al-Iṣābah*, 8:214).
+Her first husband was al-Ḥārith b. Ḥarb b. Umayyah. After his death she married al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā,[^i8.213][^i8.214] to whom she bore al-Zubayr and al-Sāʾib.[^i8.214]
 
-## 3. Heroic Fortitude at Uḥud (3 AH)
-At **[[Ghazwat Uḥud]]**, when confusion struck the Muslim rearguard and men began falling back, Ṣafiyyah advanced boldly with a spear in her hand, striking at those retreating and crying out: *«Are you fleeing from the Messenger of Allāh ﷺ?!»* (*al-Iṣābah*, 8:214). 
+## Makkah and emigration
 
-When the Prophet ﷺ observed her approaching the battlefield, fearful that she would see the severe mutilation inflicted upon her full brother Ḥamzah, he called out to her son: *«O Zubayr! The woman! The woman!»* (*Subul al-Hudā*, 4:224; *al-Iṣābah*, 8:214). Al-Zubayr rushed to intercept her, saying: *«Mother, the Messenger of Allāh ﷺ commands you to turn back!»* She resolutely replied:
-> «بَلَغَنِي أَنَّهُ قَدْ مُثِّلَ بِأَخِي، وَذَلِكَ فِي اللَّهِ، فَمَا أَرْضَانَا بِمَا كَانَ مِنْ ذَلِكَ، لَأَحْتَسِبَنَّ وَلَأَصْبِرَنَّ إِنْ شَاءَ اللَّهُ!»
-> *"It has reached me that my brother was mutilated; and that was for the sake of Allāh! How well-pleased we are with what occurred for His sake; I shall surely anticipate its divine reward and remain patient, if Allāh wills!"* (*Subul al-Hudā*, 4:224).
+When the verse "And warn your nearest kinsfolk" (26:214) was sent down, the Messenger of Allāh ﷺ stood on [[al-Ṣafā]] and addressed his kin, among them Ṣafiyyah.[^musl205] "O Ṣafiyyah, paternal aunt of the Messenger of Allāh," he said, "I cannot avail you anything against Allāh."[^bukh2753][^musl206]
 
-When al-Zubayr reported her words to the Prophet ﷺ, he permitted her to see Ḥamzah; she stood over his body, supplicated for him, and sought forgiveness on his behalf (*Subul al-Hudā*, 4:224). She composed a sorrowful elegy lamenting his martyrdom (*Subul al-Hudā*, 4:239).
+According to one report, when the Prophet ﷺ gathered his kinsmen and [[Abū Lahab]] urged them to restrain him, Ṣafiyyah said to Abū Lahab: "Brother, does it become you to forsake your brother's son and give him up? By Allāh, the learned have never ceased to tell that a prophet would come out of the stock of ʿAbd al-Muṭṭalib, and he is the one."[^s2.323]
 
-## 4. Defender of the Fortress of Fāriʿ (Khandaq, 5 AH)
-During **[[Ghazwat al-Khandaq]]**, the Prophet ﷺ placed the Muslim women and children inside the formidable fortress of Fāriʿ (*uṭum Fāriʿ*), the stronghold of **[[Ḥassān b. Thābit]]** ﵁ (*al-Iṣābah*, 8:214). 
+She accepted Islam[^i8.214] and emigrated to Madīnah with her son al-Zubayr.[^i8.214][^s11.239]
 
-A hostile spy from Banū Qurayẓah began scaling the ramparts to ascertain if the fortress was undefended (*al-Iṣābah*, 8:214). Observing the intruder, Ṣafiyyah urged Ḥassān to confront him, but Ḥassān was overwhelmed with apprehension. Demonstrating lionhearted resolve, Ṣafiyyah wrapped her head tightly with her scarf (*iʿtajarat*), seized a heavy wooden tent pole (*ʿamūd*), quietly descended to the gate, stepped outside, and struck the intruder decisively with the pole until he fell slain (*al-Iṣābah*, 8:214). 
+## Uḥud
 
-She severed his head and cast it down over the battlements into the enemy detachment below. Seeing the head roll down, the hostile scouts exclaimed: *«We knew well that this man would never leave his womenfolk undefended without armed men!»* and broke off their assault in panic (*al-Iṣābah*, 8:214). Ibn Ḥajar noted that Ṣafiyyah was the very first woman in Islam to kill an enemy fighter (*al-Iṣābah*, 8:214).
+Ṣafiyyah came on the day of Uḥud, when the people had been routed, with a spear in her hand, striking at their faces, and the Prophet ﷺ called: "O Zubayr, the woman!"[^i8.214]
 
-## 5. Participation at Khaybar & Demise
-At **[[Ghazwat Khaybar]]** (7 AH), Ṣafiyyah was among the noble women who accompanied the army to attend to the wounded and provide logistics, and the Messenger of Allāh ﷺ rewarded her with a generous honorary share (*raḍkh/iḥdhāʾ*) from the spoils (*Subul al-Hudā*, 5:16; *al-Iṣābah*, 8:213).
+She had come to see Ḥamzah, and the Messenger of Allāh ﷺ did not want her to see him.[^s4.224] Al-Zubayr met her and said, "Mother, the Messenger of Allāh ﷺ orders you to go back." She answered: "Why? I have heard that my brother was mutilated, and that was for Allāh's sake; so how well content we are with what has happened! I will surely be patient and seek the reward, if Allāh wills." When al-Zubayr reported this, the Prophet ﷺ told him to let her go on.[^i8.215] She went to Ḥamzah, looked at him, prayed for him, said "To Allāh we belong and to Him we return", and asked forgiveness for him.[^s4.224] He was then buried.[^i8.215]
 
-She lived through the early caliphate and passed away in Madīnah around twenty AH during the caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, being buried in **[[Jannat al-Baqīʿ]]** (*al-Iṣābah*, 8:214).
+She had brought two garments to shroud her brother. A man of the [[al-Anṣār|Anṣār]] lay beside him, mutilated in the same way and without a shroud, so one garment was given to each, by lot because they differed in size.[^s4.224] The Prophet ﷺ had said over Ḥamzah that, were it not that Ṣafiyyah would grieve (in one wording, "our women"), he would have left him to be gathered from the bellies of beasts and birds.[^s4.223] Ṣafiyyah also mourned her brother in verse.[^s4.239]
 
-## 6. References
-1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8, pp. 213–214, no. 11411 (*Tarjamatu Ṣafiyyah bint ʿAbd al-Muṭṭalib*).
-2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 224, 239; vol. 5, p. 16; vol. 11, pp. 16, 239, 312.
+## The fort of Fāriʿ
+
+When the Messenger of Allāh ﷺ went out to al-Khandaq, he placed his womenfolk in a fort called Fāriʿ and left [[Ḥassān b. Thābit]] ﵁ with them. Ṣafiyyah related that a Jew climbed the fort until he looked down over them. She told Ḥassān to get up and kill him, and he replied, "If that were in me, I would be with the Messenger of Allāh ﷺ." She went to the man herself, struck him until she cut off his head, and asked Ḥassān to throw it down to the Jews below the fort. When he refused, she threw it at them herself. They said, "We knew that this man would not leave his family unguarded with no one with them," and dispersed.[^i8.214]
+
+In another report the Jew pressed close to the fort to listen, and Ḥassān seemed afraid to go down to him. Ṣafiyyah took a pole, went down, opened the door a little, attacked him and killed him. She is reported to have been the first woman to kill a man of the polytheists.[^i8.214]
+
+## Banū Qurayẓah and Khaybar
+
+After [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], the Messenger of Allāh ﷺ gave a gift from the spoils to the women who had been present at the fighting, Ṣafiyyah among them, without allotting them a share.[^s5.16]
+
+At [[Ghazwat Khaybar|Khaybar]], when al-Zubayr went out to fight one of the champions of the enemy, she asked, "Messenger of Allāh, will my son be killed?" He answered, "Rather, your son will kill him, if Allāh wills." Al-Zubayr killed the man, although it has also been said that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ was his killer.[^s5.126]
+
+## After the Prophet's death
+
+When the Prophet ﷺ died, Ṣafiyyah came out waving her cloak and reciting verses,[^i8.214] and further verses of hers mourning him are preserved.[^i8.215] She narrated from the Prophet ﷺ.[^i8.214]
+
+## Death and burial
+
+Ṣafiyyah died in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i8.214] Her grave is among those visited at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s12.400]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*
+- Ibn Ḥajar, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*
+
+[^bukh2753]: *Ṣaḥīḥ al-Bukhārī*, no. 2753.
+[^musl205]: *Ṣaḥīḥ Muslim*, no. 205.
+[^musl206]: *Ṣaḥīḥ Muslim*, no. 206.
+[^s2.323]: *Subul al-Hudā*, 2:322–323.
+[^s4.223]: *Subul al-Hudā*, 4:223, from al-Ḥākim.
+[^s4.224]: *Subul al-Hudā*, 4:224, from Ibn Isḥāq and others; the two garments from Aḥmad and others.
+[^s4.239]: *Subul al-Hudā*, 4:239.
+[^s5.16]: *Subul al-Hudā*, 5:16.
+[^s5.126]: *Subul al-Hudā*, 5:126, from al-Wāqidī; the other view from Ibn Isḥāq.
+[^s11.82]: *Subul al-Hudā*, 11:82.
+[^s11.239]: *Subul al-Hudā*, 11:239.
+[^s12.400]: *Subul al-Hudā*, 12:400, from al-Nawawī and others.
+[^i8.213]: *al-Iṣābah*, no. 11411 (8:213).
+[^i8.214]: *al-Iṣābah*, no. 11411 (8:214), from Abū ʿUmar, Ibn Abī Khaythamah, Ibn Mandah, Ibn Isḥāq, Ibn Saʿd, al-Ṭabarānī and others.
+[^i8.215]: *al-Iṣābah*, no. 11411 (8:215), from Ibn Isḥāq.
