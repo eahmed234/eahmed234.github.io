@@ -9,53 +9,43 @@ tags:
   - madinan_era
   - unverified
 date_hijri: "Ramaḍān 7 AH"
-leader: "[[Ghālib b. ʿAbdillāh al-Laythī]] ﵁"
+location: "al-Mayfaʿah, beyond Baṭn Nakhl in the direction of Najd"
+leader: "Ghālib b. ʿAbdillāh al-Laythī"
 adversaries:
-  - "Banū ʿUwāl and Banū ʿAbd b. Thaʿlabah"
-strength_muslim: 130 men
-casualties_enemy: "Combatants who resisted were slain; no prisoners taken"
-casualties_muslim: 0
-booty: "Camels and sheep safely escorted to Madīnah"
-location: "al-Mayfaʿah (beyond Baṭn Nakhl toward al-Nuqrah in Najd)"
-primary_source: "*Subul al-Hudā*, 6:133–134"
+  - "Banū ʿUwāl"
+  - "Banū ʿAbd b. Thaʿlabah"
+strength_muslim: "130 men"
+booty: "Camels and sheep"
+outcome: "Those who came out against the Muslims were killed; camels and sheep were driven to Madīnah; no captives were taken"
+primary_source: "*Subul al-Hudā*, 6:133"
 ---
 
 # Sariyyat al-Mayfaʿah (سرية غالب بن عبد الله الليثي إلى الميفعة)
-*The 130-man surprise offensive into Najd commanded by Ghālib b. ʿAbdillāh al-Laythī against Banū ʿUwāl and Banū ʿAbd b. Thaʿlabah*
+*The expedition of Ghālib b. ʿAbdillāh al-Laythī against Banū ʿUwāl and Banū ʿAbd b. Thaʿlabah*
 
-## 1. Strategic Context & Mandate
+Sariyyat al-Mayfaʿah was an expedition (*sariyyah*) of a hundred and thirty men under Ghālib b. ʿAbdillāh al-Laythī, sent by the Prophet ﷺ in Ramaḍān 7 AH against Banū ʿUwāl and Banū ʿAbd b. Thaʿlabah at al-Mayfaʿah. The force attacked them in their dwelling places and returned to [[al-Madīnah al-Munawwarah|Madīnah]] with camels and sheep, taking no captives.[^s6.133]
 
-Following the conquest of Khaybar and the stabilization of the northern valleys in 7 AH, nomadic clans of Ghaṭafān continued to pose security concerns along the eastern desert approaches to Madīnah (*Subul al-Hudā*, 6:133). 
+## Cause
 
-In Ramaḍān 7 AH, the freedman of the Prophet ﷺ, **Yasār**, reported precise actionable intelligence regarding a point of vulnerability (*ghirrah*) among the clans of **Banū ʿUwāl** and **Banū ʿAbd b. Thaʿlabah** encamped at **al-Mayfaʿah** (*Subul al-Hudā*, 6:133). Al-Mayfaʿah was situated deep within Najd, beyond Baṭn Nakhl toward al-Nuqrah, approximately eight postal stages (*thamāniyat burud*) from Madīnah (*Subul al-Hudā*, 6:133).
+Yasār, the *mawlā* of the Prophet ﷺ, told him that he knew of an unguarded point (*ghirrah*) of Banū ʿAbd b. Thaʿlabah and asked him to send a force with him against them. The Prophet ﷺ sent Ghālib with him with a hundred and thirty men.[^s6.133]
 
-The Prophet ﷺ commissioned a strike force of **one hundred and thirty (130) men**, placing them under the seasoned veteran commander **[[Ghālib b. ʿAbdillāh al-Laythī]]** ﵁, with Yasār serving as primary desert scout and guide (*Subul al-Hudā*, 6:133).
+## Place
 
-## 2. The Tactical Assault & Decisive Engagement
+Al-Mayfaʿah lies beyond Baṭn Nakhl, a little toward al-Nuqrah, in the direction of Najd, eight *burud* (stages of the post) from Madīnah. Nakhl is a place in Najd, in the land of [[Ghaṭafān]].[^s6.133]
 
-Guided covertly by Yasār across the rugged desert expanses, Ghālib b. ʿAbdillāh advanced undetected until his force was positioned in the immediate vicinity of al-Mayfaʿah (*Subul al-Hudā*, 6:133). 
+## The expedition
 
-Executing a unified, simultaneous charge, the 130 Muslims struck the central quarters of the enemy encampments (*waqaʿū fī wasaṭi miḥāllihim*) (*Subul al-Hudā*, 6:133). The surprise was total. The Muslims engaged and killed those hostile combatants who came forward to fight (*qatalū man ashrafa lahum*), while the remaining tribesmen scattered into the barren hills (*Subul al-Hudā*, 6:133). 
+Yasār served as the guide of the force. The Muslims attacked all together, came down into the middle of the enemy's dwelling places and killed those who came out into view against them. They drove off camels and sheep and brought them down to Madīnah, and they took no one captive.[^s6.133]
 
-Following the strict military regulations of the Prophet ﷺ against taking non-combatants, Ghālib took no captives (*wa-lam yaʾsirū aḥadā*) (*Subul al-Hudā*, 6:133).
+## Disputed points
 
-## 3. Recovery of Flocks & Return to Madīnah
+[[Ibn Saʿd]] held that it was on this expedition that [[Usāmah b. Zayd]] ﵁ killed Nahīk b. Mirdās, who had said "There is no god but Allāh", and *al-ʿUyūn* and *al-Mawrid* followed him. The Prophet ﷺ said to Usāmah: "Did you not split open his heart, so as to know whether he was truthful or lying?"[^s6.133] His words were transmitted by Aḥmad, Ibn Saʿd and al-Ṭabarī.[^s6.133n1] The killing is also taken up in connection with the expedition of Usāmah to al-Ḥuraqāt.[^s6.133]
 
-The detachment secured the pasturing herds of camels and sheep (*al-naʿam wal-shāʾ*) and withdrew steadily along the homeward track to Madīnah (*Subul al-Hudā*, 6:133). The column arrived safely in Madīnah without losing a single Muslim warrior (*Subul al-Hudā*, 6:133).
-
-> [!NOTE]
-> Imām al-Ṣāliḥī clarifies a common historiographical confusion: Ibn Saʿd and subsequent chroniclers stated that it was during this expedition that [[Usāmah b. Zayd]] ﵁ killed Nahīk b. Mirdās after the latter had proclaimed *"Lā ilāha illā Allāh"*, prompting the Prophet's famous rebuke: *«Afalā shaqqaqta ʿan qalbihi?»* (*"Did you tear open his heart to know whether he was truthful or lying?"*). Al-Ṣāliḥī demonstrates that this famous event actually occurred during **Sariyyat al-Ḥuraqāt** under Usāmah's command, not at al-Mayfaʿah (*Subul al-Hudā*, 6:133).
-
----
-
-## 4. Strategic Significance
-
-1. **Inner Desert Deterrence**: Projecting a force of 130 warriors eight postal stages deep into Najd demonstrated that hostile Bedouin clans of Ghaṭafān could no longer organize raids unmolested (*Subul al-Hudā*, 6:133).
-2. **Operational Mastery of Ghālib b. ʿAbdillāh**: This expedition marked the first in a succession of brilliant tactical commands assigned to Ghālib b. ʿAbdillāh al-Laythī in late 7 AH and 8 AH, solidifying his stature as one of the Prophet's most reliable field commanders (*Subul al-Hudā*, 6:133).
-3. **Discipline of Restraint**: By focusing strictly on combatants and securing logistical prize without punitive enslavement of families, the expedition reinforced Islamic ethical principles of engagement (*Subul al-Hudā*, 6:133).
-
----
+Al-Bayhaqī, followed in *al-Bidāyah*, confused this expedition with a later one. Al-Ṣāliḥī judges the sound view to be that the two are different.[^s6.133]
 
 ## References
 
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 6, pp. 133–134.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 6.
+
+[^s6.133]: *Subul al-Hudā*, 6:133.
+[^s6.133n1]: *Subul al-Hudā*, 6:133 n. 1 (taḥqīq).
