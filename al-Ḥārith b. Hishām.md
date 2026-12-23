@@ -81,7 +81,7 @@ At the [[Saqīfat Banī Sāʿidah|Saqīfah]] al-Ḥārith was the chief of Banū
 
 In the time of ʿUmar he left Makkah for al-Shām with his family and property, and the people of Makkah followed him out. He told them that if it were a matter of exchanging one home for another he would want no substitute for them, "but it is the removal to Allāh". He went on striving in jihād in al-Shām until Allāh sealed his life with good.[^i1.698] He accompanied Suhayl b. ʿAmr, who had also gone out to al-Shām with his household to fight.[^i4.361] According to one account, he went with seventy of his household, of whom only four returned.[^b10.44]
 
-At [[Ghazwat al-Yarmūk|al-Yarmūk]] he went forward with [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] and others to call for a meeting with the enemy commander.[^b9.557] He was among four hundred Muslims who pledged themselves to his nephew ʿIkrimah and fought in front of Khālid's tent until all were disabled by wounds.[^b9.561] When the Byzantines drove the Muslims from their positions, he and ʿIkrimah were over the troop that stood its ground.[^b9.564]
+At [[Ghazwat al-Yarmūk|al-Yarmūk]] he went forward with [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] and others to call for a meeting with the enemy commander.[^b9.557] When his nephew ʿIkrimah called for a pledge to death, he was among four hundred Muslims who gave him that pledge, and they fought in front of Khālid's tent until all were disabled by wounds.[^b9.561] When the Byzantines drove the Muslims from their positions, he and ʿIkrimah were over the troop that stood its ground.[^b9.564]
 
 ## Death
 
