@@ -87,6 +87,10 @@ Of [[Ghazwat Uḥud|Uḥud]] al-Miqdād related that the Prophet ﷺ did not giv
 
 When the alarm was raised over the raid on the Prophet's ﷺ herd, al-Miqdād was the first horseman to reach him.[^s5.96] He used to say that his mare Sabḥah had been restless that night.[^s5.97] The Prophet ﷺ is reported to have tied a banner for him on his lance and told him to go ahead until the horsemen joined him. Al-Wāqidī and Ibn Saʿd hold it established, however, that command of the party was given to Saʿd b. Zayd, and that people ascribed it to al-Miqdād because of Ḥassān's words «غداة فوارس المقداد» ("the morning of the horsemen of al-Miqdād").[^s5.97] [[Salamah b. al-Akwaʿ]] ﵁ saw the horsemen coming through the trees, first al-Akhram al-Asadī, then [[Abū Qatādah al-Anṣārī|Abū Qatādah]], then al-Miqdād, and the polytheists turned in flight.[^musl1807][^s5.98] Abū Qatādah killed Ḥabīb b. ʿUyaynah according to [[Ibn Isḥāq]]; [[al-Wāqidī]] and Ibn Saʿd say that al-Miqdād killed both Ḥabīb and Qirfah b. Mālik.[^s5.99]
 
+### A party sent against some Arabs
+
+In one account, the Prophet ﷺ sent out a party that included al-Miqdād. They found that the people they had come to had scattered, but a man with much property had stayed, and he said, "I bear witness that there is no god but Allāh alone, without partner." Al-Miqdād killed him. When the Prophet ﷺ was told, he said, "O Miqdād, did you kill a man who says there is no god but Allāh? How will you fare with 'There is no god but Allāh' tomorrow?", and Allāh revealed al-Nisāʾ 4:94, which commands those who go out in the way of Allāh to make sure.[^s6.233] The Prophet ﷺ also told al-Miqdād that the man had been a believer hiding his faith among unbelievers and that al-Miqdād had killed him when he showed it, and that al-Miqdād too had once hidden his faith in Makkah.[^bukh6866][^s6.233] The occasion on which the verse came down is disputed, and other accounts connect it with other men.[^s6.233][^s6.234]
+
 ## Guests from Bahrāʾ
 
 When the [[Wafd Bahrāʾ|delegation of Bahrāʾ]], thirteen men from Yemen, reached his door, al-Miqdād, who was generous with food, welcomed and lodged them and served them a dish. Ḍubāʿah sent what was left of it to the Prophet ﷺ; it came back after he and those with him had eaten their fill, and the guests ate from it for as long as they stayed. They then became Muslims.[^s6.284]
@@ -114,6 +118,7 @@ It is agreed that he died in 33 AH, in the caliphate of ʿUthmān; it is said th
 [^bukh4019]: *Ṣaḥīḥ al-Bukhārī*, no. 4019.
 [^bukh4609]: *Ṣaḥīḥ al-Bukhārī*, no. 4609.
 [^bukh5089]: *Ṣaḥīḥ al-Bukhārī*, no. 5089.
+[^bukh6866]: *Ṣaḥīḥ al-Bukhārī*, no. 6866.
 [^musl95]: *Ṣaḥīḥ Muslim*, no. 95.
 [^musl303]: *Ṣaḥīḥ Muslim*, no. 303.
 [^musl1807]: *Ṣaḥīḥ Muslim*, no. 1807.
@@ -148,4 +153,6 @@ It is agreed that he died in 33 AH, in the caliphate of ʿUthmān; it is said th
 [^s6.13]: *Subul al-Hudā*, 6:13.
 [^s6.15]: *Subul al-Hudā*, 6:15.
 [^s6.17]: *Subul al-Hudā*, 6:17.
+[^s6.233]: *Subul al-Hudā*, 6:233, from Ibn ʿAbbās.
+[^s6.234]: *Subul al-Hudā*, 6:234.
 [^s6.284]: *Subul al-Hudā*, 6:284, from al-Wāqidī.
