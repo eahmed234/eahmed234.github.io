@@ -1352,3 +1352,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.56.08 — the wording Ibn ʿAbd al-Barr calls an error is printed «حدثني أبو مرثد», against «حدثني مرثد» in Ibn Ḥajar's reply (I6.56.09); reading taken: each entry as printed, the error being the claim that al-Qāsim heard it from him directly
 - 2026-12-23 · verify · B10.102.01, I1.280.02 — *al-Bidāyah* 10:102 makes the scout Unays (at Ḥunayn, died 20 AH) Marthad's son; *al-Iṣābah* 1:280–281 judges that description (scout at Awṭās, died 20) to be that of Marthad's brother Anas; reading taken: both reported, `children` qualified in the frontmatter
 - 2026-12-23 · fix · I 1:280 — ledger has no entry for al-Baghawī's distinction «وفرق البغوي بين أنس بن أبي مرثد وأنيس بن أبي مرثد»; reading taken: the note says he held them to be two different men
+
+## Usāmah b. Zayd
+- 2026-12-23 · ledger · S4.57.02 — whether Zayd came on al-Qaṣwāʾ or al-ʿAḍbāʾ (the page gives the latter from Usāmah via al-Wāqidī); reading taken: al-ʿAḍbāʾ only inside Usāmah's words
+- 2026-12-23 · ledger · S6.193.03 — whose conclusion «فهو الراجح بل الصواب» is, inside a long quotation; reading taken: no speaker named
+- 2026-12-23 · ledger · S11.341.02 — the sentence after the ages is garbled («ولما توفي أبو بكر فأغار على ناحية البلقان»); reading taken: left out of the ledger
+- 2026-12-23 · ledger · S11.341.07 — «والأول أصح» may refer to the place of death or the age; reading taken: no preference attached to either
