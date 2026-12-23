@@ -862,3 +862,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.207.14 — the print has «نخلية» among the places Hawāzin went (probably Nakhlah); reading taken: kept as printed
 - 2026-12-22 · ledger · S6.208.03 — «فكأن النبي … يسميه» is probably a misprint for «فكان»; reading taken: "the Prophet ﷺ would call him"
 - 2026-12-22 · ledger · S6.208.06 — «ابنا الحارث بن جشم» against «من بني جشم» at 6:206; reading taken: each as printed on its page, a note follows 6:206
+- 2026-12-22 · rewrite · S5.333.22–S5.334.08 — Rabīʿah b. Rufayʿ's killing of Durayd is told in the Ḥunayn narrative and is not tied there to Abū ʿĀmir's force (K 4323 names no killer); reading taken: reported as the account of Ḥunayn, without reconciling
