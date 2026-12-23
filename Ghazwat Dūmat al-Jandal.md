@@ -45,17 +45,21 @@ The Prophet ﷺ marched until he fell upon their livestock and herdsmen, and too
 
 The Prophet ﷺ returned to Madīnah on the twentieth of Rabīʿ al-Ākhir. On the way he made a truce with ʿUyaynah b. Ḥiṣn al-Fazārī, whose own country was stricken by drought, allowing him to graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] Taghlamīn is a place among Banū Fazārah, and al-Marāḍ a place or valley thirty-six miles from Madīnah.[^s4.343]
 
-## Place among the expeditions
+## Date and place among the expeditions
 
-In one list of the Prophet's ﷺ expeditions it comes after [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] and before [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], though some ḥadīth scholars order parts of that list differently.[^s4.8]
+ʿAmrah bt. Masʿūd ﵂, the mother of [[Saʿd b. ʿUbādah]], died in the year 5, in the month of Rabīʿ al-Awwal, while the Prophet ﷺ was away on this expedition. When he came to Madīnah he went to her grave and prayed over her.[^i8.246]
+
+In one list of the Prophet's ﷺ expeditions, this one comes after [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] and before [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], though some ḥadīth scholars order parts of that list differently.[^s4.8]
 
 An expedition (*sariyyah*) to the same town, the [[Sariyyat Dūmat al-Jandal]] under [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, took place in Shaʿbān of the year 6.[^s6.93]
 
 ## References
 
 - *[[Subul al-Hudā war-Rashād]]*, al-Ṣāliḥī.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
 
 [^s4.8]: *Subul al-Hudā*, 4:8.
 [^s4.342]: *Subul al-Hudā*, 4:342.
 [^s4.343]: *Subul al-Hudā*, 4:343.
 [^s6.93]: *Subul al-Hudā*, 6:93.
+[^i8.246]: *al-Iṣābah*, no. 11512 (8:246).
