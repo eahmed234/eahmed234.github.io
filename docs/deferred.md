@@ -1420,3 +1420,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.286.01–02 — the print of 8:286 lacks Qurībah's entry heading and has «خلفه»; reading taken: Qurībah, sister of Umm Salamah; "harshness" without naming the quality
 - 2026-12-23 · ledger · K5666.01, M2387.01 — the son of Abū Bakr / brother of ʿĀʾishah to be sent for is not named; reading taken: no name
 - 2026-12-23 · ledger · B 10:438 — "ʿAbd al-Raḥmān b. Abī Bakr" put over the treasury of al-Baṣrah at the Camel may be a slip for another man; reading taken: not ledgered
+- 2026-12-23 · verify · I4.276.09 — Abū Zurʿah puts ʿĀʾishah's death in 59, *al-Iṣābah* 8:235 in 58 "according to most"; reading taken: 59 given only as part of Abū Zurʿah's statement

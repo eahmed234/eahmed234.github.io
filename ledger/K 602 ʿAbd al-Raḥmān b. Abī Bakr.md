@@ -66,6 +66,10 @@ The Prophet ﷺ cut a piece of its liver for every one of the hundred and thirty
 > فقالت عائشة من وراء الحجاب: ما أنزل الله فينا شيئا من القرآن إلا أن الله أنزل عذري
 (After Marwān said that ‹And he who said to his parents: Fie on you both› had come down about ʿAbd al-Raḥmān,) ʿĀʾishah said from behind the curtain: "Allāh sent down nothing of the Qurʾān about us, except that Allāh sent down my exoneration."
 
+### K4827.02 · matn · plain
+> فدخل بيت عائشة فلم يقدروا
+He went into ʿĀʾishah's house, and they could not (get at him).
+
 ### M240.01 · matn · via
 > دخلت على عائشة زوج النبي صلى الله عليه وآله وسلم يوم توفي سعد بن أبي وقاص. فدخل عبد الرحمن بن أبي بكر فتوضأ عندها
 (Sālim, client of Shaddād:) I went in to ʿĀʾishah on the day Saʿd b. Abī Waqqāṣ died; ʿAbd al-Raḥmān b. Abī Bakr came in and made wuḍūʾ there.

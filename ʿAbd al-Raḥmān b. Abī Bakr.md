@@ -57,17 +57,17 @@ His acceptance of Islam was delayed until the days of the truce, when he became 
 
 ## With the Prophet ﷺ
 
-The Messenger of Allāh ﷺ allotted him forty *wasq* every year from [[Khaybar]].[^b11.329]
+The Messenger of Allāh ﷺ allotted him forty *wasq* every year from [[Khaybar]], and he was one of the leading men of the Muslims.[^b11.329]
 
-He related that the people of the [[Ahl al-Ṣuffah|Ṣuffah]] were poor, and that the Prophet ﷺ told whoever had food for two to take a third with him. Abū Bakr brought three home, while the Prophet ﷺ took ten.[^bukh602] Abū Bakr used to talk with the Prophet ﷺ at night, and he went off, telling ʿAbd al-Raḥmān to look after the guests. They would not eat until the master of the house came. When Abū Bakr returned, ʿAbd al-Raḥmān kept out of his way until his father adjured him to come.[^musl2057] When they ate, the food grew from beneath each morsel they took, and after they had eaten their fill there was more than before. Abū Bakr carried it to the Prophet ﷺ, and in the morning a large company ate from it.[^bukh602]
+He related that the people of the [[Ahl al-Ṣuffah|Ṣuffah]] were poor, and that the Prophet ﷺ told whoever had food for two to take a third with him. Abū Bakr brought three home, while the Prophet ﷺ took ten.[^bukh602] Abū Bakr used to talk with the Prophet ﷺ at night, and he went off, telling ʿAbd al-Raḥmān to look after the guests. They would not eat until the master of the house came. When Abū Bakr returned, ʿAbd al-Raḥmān kept out of his way until his father adjured him to come.[^musl2057] When they ate, the food grew from beneath each morsel they took, and after they had eaten their fill there was more than before. Abū Bakr carried it to the Prophet ﷺ, with whom it remained in the morning, and twelve men, each with a number of people, all ate from it.[^bukh602]
 
 He also related that he was among a hundred and thirty men with the Prophet ﷺ when one of them was found to have about a *ṣāʿ* of food, which was kneaded. A tall polytheist with dishevelled hair came driving sheep, and the Prophet ﷺ bought one. He cut a piece of its liver for every one of the hundred and thirty. All ate their fill, food remained in the two bowls, and they loaded it on the camel.[^bukh2618]
 
-At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ ordered him to take ʿĀʾishah up behind him and bring her to al-Tanʿīm so that she could perform ʿumrah.[^bukh1784] He carried her there on his camel.[^musl1211]
+At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ ordered him to take ʿĀʾishah up behind him and bring her to al-Tanʿīm so that she could perform ʿumrah.[^bukh1784][^musl1211] He carried her there on his camel.[^musl1211]
 
 ## The Prophet's ﷺ final illness
 
-In his [[Wafāt al-Nabī|final illness]] the Prophet ﷺ told ʿĀʾishah: "Call Abū Bakr and your brother to me, that I may write a document."[^musl2387] In another report he said to ʿAbd al-Raḥmān: "Bring me a shoulder-blade or a tablet, that I may write for Abū Bakr a document over which there will be no disagreement about him."[^s12.247] ʿAbd al-Raḥmān himself related that the Prophet ﷺ asked for an inkwell and writing material, then said: "Allāh and the believers refuse all but Abū Bakr."[^s11.257]
+In his [[Wafāt al-Nabī|final illness]] the Prophet ﷺ told ʿĀʾishah: "Call Abū Bakr and your brother to me, that I may write a document."[^musl2387] In another report he said to ʿAbd al-Raḥmān: "Bring me a shoulder-blade or a tablet, that I may write for Abū Bakr a document over which there will be no disagreement about him." When ʿAbd al-Raḥmān rose to go, he said: "Allāh and the believers refuse that there be disagreement about you, Abū Bakr."[^s12.247] ʿAbd al-Raḥmān himself related that the Prophet ﷺ asked for an inkwell and writing material, then said: "Allāh and the believers refuse all but Abū Bakr."[^s11.257]
 
 As the Prophet ﷺ lay resting against ʿĀʾishah's chest, ʿAbd al-Raḥmān came in with a fresh tooth-stick (*siwāk*) with which he was cleaning his teeth. The Prophet ﷺ fixed his gaze on it, and ʿĀʾishah took it, broke off its end, prepared it and gave it to him, and he cleaned his teeth with it.[^bukh4438]
 
@@ -85,9 +85,9 @@ He was at the battle of the Camel with ʿĀʾishah, while his brother Muḥammad
 
 ### The pledge to Yazīd
 
-Marwān, whom [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] had appointed over the Ḥijāz, preached and put forward Yazīd b. Muʿāwiyah to receive allegiance after his father. ʿAbd al-Raḥmān said something to him, Marwān ordered him seized, and he went into ʿĀʾishah's house. Marwān then said that he was the one about whom had been revealed the verse of [[al-Aḥqāf]], "And he who said to his parents: Fie on you both" (46:17). ʿĀʾishah answered from behind the curtain that Allāh had revealed nothing of the Qurʾān about their family except her exoneration.[^i4.275][^bukh4827] In a longer report, Marwān called the pledge the way of Abū Bakr and ʿUmar, and ʿAbd al-Raḥmān replied that it was the way of Heraclius and Caesar. ʿĀʾishah declared that ʿAbd al-Raḥmān was not the man meant by the verse, and that she could name him if she wished.[^i4.276]
+Marwān, whom [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] had appointed over the Ḥijāz, preached and put forward Yazīd b. Muʿāwiyah to receive allegiance after his father. ʿAbd al-Raḥmān said something to him, Marwān ordered him seized, and he went into ʿĀʾishah's house, where they could not get at him.[^bukh4827] Marwān then said that he was the one about whom had been revealed the verse of [[al-Aḥqāf]], "And he who said to his parents: Fie on you both" (46:17). ʿĀʾishah answered from behind the curtain that Allāh had revealed nothing of the Qurʾān about their family except her exoneration.[^i4.275][^bukh4827] In a longer report, Marwān called the pledge the way of Abū Bakr and ʿUmar, and ʿAbd al-Raḥmān replied that it was the way of Heraclius and Caesar. ʿĀʾishah declared that ʿAbd al-Raḥmān was not the man meant by the verse, and that she could name him if she wished.[^i4.276]
 
-When Muʿāwiyah himself preached and called for the pledge, [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]], [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]] and ʿAbd al-Raḥmān spoke to him. ʿAbd al-Raḥmān said: "Is it the way of Heraclius, where whenever a Caesar dies a Caesar takes his place? By Allāh, we will never do it." Muʿāwiyah afterwards sent him a hundred thousand, which he returned, saying: "I will not sell my religion for my worldly life."[^i4.276]
+When Muʿāwiyah himself preached and called for the pledge, [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]], [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]] and ʿAbd al-Raḥmān spoke to him. ʿAbd al-Raḥmān said: "Is it the way of Heraclius, where whenever a Caesar dies a Caesar takes his place? By Allāh, we will never do it." Muʿāwiyah afterwards sent him a hundred thousand dirhams, which he returned, saying: "I will not sell my religion for my worldly life."[^i4.276][^b11.330]
 
 ## Marriages and children
 
@@ -111,13 +111,13 @@ When the news reached her, she went out on pilgrimage, stood at his grave and we
 
 ## Disputed points
 
-**When he became a Muslim.** [[Ibn Saʿd]] places it during the truce of [[al-Ḥudaybiyah]],[^i8.393] and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] between [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and the Conquest.[^i8.393] It is also said that he accepted Islam only on the day of the Conquest.[^i4.274]
+**When he became a Muslim.** [[Ibn Saʿd]] places it during the truce of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]],[^i8.393] and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] between [[al-Ḥudaybiyah]] and the Conquest.[^i8.393] It is also said that he accepted Islam only on the day of the Conquest.[^i4.274]
 
 **Why he did not emigrate with his father.** Abū al-Faraj attributes it to his youth. Ibn Ḥajar questions this and holds that it was by his own choice, since he had not entered Islam with the people of his house.[^i4.274]
 
 **Who gave him Laylā.** Ibn ʿAbd al-Barr names ʿUmar;[^i4.275] in a report from ʿUrwah b. al-Zubayr it was Abū Bakr.[^i8.309]
 
-**The year of his death.** Ibn Saʿd and others give 53 AH, as does Abū Nuʿaym; Yaḥyā b. Bukayr gives 54, and Ibn Ḥibbān 58. It is also said to have been 55 or 56. Abū Zurʿah al-Dimashqī places it in the year Muʿāwiyah came to Madīnah to take the pledge for Yazīd, a year before ʿĀʾishah died in 59. Al-Bukhārī says only that he died before ʿĀʾishah and after [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁.[^i4.276]
+**The year of his death.** Ibn Saʿd and others give 53 AH, as does Abū Nuʿaym; Yaḥyā b. Bukayr gives 54, and Ibn Ḥibbān 58. It is also said to have been 55 or 56. Abū Zurʿah al-Dimashqī places it in the year Muʿāwiyah came to Madīnah to take the pledge for Yazīd, and says that ʿĀʾishah died a year after him, in 59. Al-Bukhārī says only that he died before ʿĀʾishah and after [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁.[^i4.276]
 
 ## References
 
@@ -152,4 +152,5 @@ When the news reached her, she went out on pilgrimage, stood at his grave and we
 [^b10.660]: *al-Bidāyah wa-l-Nihāyah*, 10:660.
 [^b11.328]: *al-Bidāyah wa-l-Nihāyah*, 11:328.
 [^b11.329]: *al-Bidāyah wa-l-Nihāyah*, 11:329.
+[^b11.330]: *al-Bidāyah wa-l-Nihāyah*, 11:330.
 [^b11.331]: *al-Bidāyah wa-l-Nihāyah*, 11:331.
