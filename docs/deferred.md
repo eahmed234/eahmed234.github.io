@@ -1176,3 +1176,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.540.03 — «أبي مليكة» in the grading, against «ابن أبي مليكة» in the next report; reading taken: as printed
 - 2026-12-23 · verify · S6.198.05 — «وأمرت أصحابه فهدموا بيت خزانته»: "his companions" may be a slip for "my companions"; reading taken: ʿAmr had the treasury house pulled down, without saying whose men did it
 - 2026-12-23 · fix · S 12:67 — ledger has no entry for «وقيل: في الثالثة» (the other view on the year of ʿAmr's and Khālid's Islam), which follows S12.067.01; reading taken: the note gives "or in the third", as printed
+
+## Abū Jandal b. Suhayl
+- 2026-12-23 · ledger · I7.59.04 — the print has «سهيل بن عمر وأبوه»; reading taken: Suhayl b. ʿAmr, his father
+- 2026-12-23 · ledger · I7.59.08 — presence at Badr and crossing from the polytheists is said of Abū Jandal, and may belong to his brother ʿAbdullāh; reading taken: as printed, attributed to the authors of the maghāzī
+- 2026-12-23 · ledger · I7.59.09 — Abū Jandal is said to have asked safety for Suhayl, while the report quoted (I7.59.10) names «ابني عبد الله»; reading taken: both as printed, the two not identified
+- 2026-12-23 · ledger · I7.59.11 — death at al-Yamāmah aged thirty-eight, on Khalīfah, Ibn Isḥāq, Abū Maʿshar and others (the old note had ʿAmwās, 18 AH); reading taken: as printed, with those authorities
