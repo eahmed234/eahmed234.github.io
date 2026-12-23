@@ -26,6 +26,7 @@ burial: al-Muḥaṣṣab
 battles:
   - "[[Ghazwat al-Khandaq]]"
   - "[[Ghazwat Banī al-Muṣṭaliq]]"
+  - "[[Ṣulḥ al-Ḥudaybiyah|Ghazwat al-Ḥudaybiyah]]"
   - "[[Ghazwat Muʾtah]]"
   - "[[Fatḥ Makkah]]"
 ---
@@ -49,19 +50,19 @@ He would become angry when it was said that he had emigrated before his father. 
 
 As an unmarried youth he used to sleep in the [[al-Masjid al-Nabawī|mosque]]. People who saw dreams would relate them to the Prophet ﷺ, and Ibn ʿUmar wished to have one to relate. He dreamt that two angels took him to the Fire, which was lined round like a well and had two posts like a well's, and in it were people he recognised. He sought refuge in Allāh from the Fire, and another angel met them and told him that he would not be frightened. He told [[Ḥafṣah bint ʿUmar|Ḥafṣah]], who related it to the Prophet ﷺ, and he said: "What an excellent man ʿAbdullāh is, if only he would pray at night." After that ʿAbdullāh slept only a little of the night.[^bukh3738][^bukh3739][^musl2479]
 
-He also saw in his sleep a piece of *istabraq*, a silk, in his hand, which flew with him to whatever place in Paradise he wished; when Ḥafṣah related this, the Prophet ﷺ said: "I see ʿAbdullāh as a righteous man."[^musl2478]
+He also saw in his sleep a piece of *istabraq*, a thick silk brocade,[^musl2478b] in his hand, which flew with him to whatever place in Paradise he wished; when Ḥafṣah related this, the Prophet ﷺ said: "I see ʿAbdullāh as a righteous man."[^musl2478]
 
 The Prophet ﷺ once took him by the shoulder and said: "Be in this world as though you were a stranger or a passer-by." Ibn ʿUmar used to say: "When you reach evening, do not wait for morning, and when you reach morning, do not wait for evening; take from your health for your sickness, and from your life for your death."[^bukh6416]
 
 ## With the Prophet ﷺ
 
-He was presented to the Prophet ﷺ at [[Ghazwat Badr al-Kubrā|Badr]] and was judged too young.[^i4.156] At [[Ghazwat Uḥud|Uḥud]], aged fourteen, he was again not passed; at [[Ghazwat al-Khandaq|al-Khandaq]], aged fifteen, he was.[^bukh2664] When this was related to the caliph ʿUmar b. ʿAbd al-ʿAzīz, he took fifteen as the boundary between the young and the grown and ordered stipends for those who had reached it.[^bukh2664]
+He was presented to the Prophet ﷺ at [[Ghazwat Badr al-Kubrā|Badr]] and was judged too young.[^i4.156] At [[Ghazwat Uḥud|Uḥud]], aged fourteen, he was again not passed; at [[Ghazwat al-Khandaq|al-Khandaq]], aged fifteen, he was,[^bukh2664] and he was present at it and at what came after it.[^b12.233] When the report of his age was related to the caliph ʿUmar b. ʿAbd al-ʿAzīz, he took fifteen as the boundary between the young and the grown and ordered stipends for those who had reached it.[^bukh2664]
 
-He prayed the Prayer of Fear with the Messenger of Allāh ﷺ in Najd,[^s5.181] on a campaign in which they drew up in ranks against the enemy.[^bukh4132] He was in the army that raided [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]].[^bukh2541]
+He prayed the Prayer of Fear with the Messenger of Allāh ﷺ in Najd,[^s5.181] and related that he went on campaign with him towards Najd, where they came opposite the enemy and drew up in ranks against them.[^bukh4132] He was in the army that raided [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]].[^bukh2541]
 
-On the day of [[al-Ḥudaybiyah]] ʿUmar sent him to fetch a horse of his from a man of the [[al-Anṣār|Anṣār]], to fight on. ʿAbdullāh found the Prophet ﷺ taking the pledge at the tree, pledged, and then brought the horse; ʿUmar then went with him and pledged. This is what lay behind the saying that Ibn ʿUmar had accepted Islam before his father, which was not so.[^bukh4186] He thus pledged [[Bayʿat al-Riḍwān|at al-Riḍwān]] twice.[^s5.75] He said that when they returned the following year no two of them agreed on which tree it had been, and that this was a mercy from Allāh.[^bukh2958] Of [[Ghazwat Khaybar|Khaybar]] he said: "We did not eat our fill until we conquered [[Khaybar]]."[^bukh4243]
+On the day of [[al-Ḥudaybiyah]] ʿUmar sent him to fetch a horse of his from a man of the [[al-Anṣār|Anṣār]], to fight on. ʿAbdullāh found the Prophet ﷺ taking the pledge at the tree, pledged, and then brought the horse; ʿUmar then went with him and pledged. This is what lay behind the saying that Ibn ʿUmar had accepted Islam before his father, which was not so.[^bukh4186] He pledged twice at [[Bayʿat al-Riḍwān|that pledge]].[^s5.75] He said that when they returned the following year no two of them agreed on which tree it had been, and that this was a mercy from Allāh.[^bukh2958] Of [[Ghazwat Khaybar|Khaybar]] he said: "We did not eat our fill until we conquered [[Khaybar]]."[^bukh4243]
 
-He was in the expedition of [[Ghazwat Muʾtah|Muʾtah]], where they searched for [[Jaʿfar b. Abī Ṭālib]] ﵁ and found ninety-odd wounds on his body from thrusts and shots;[^bukh4261] in another report he stood over the slain Jaʿfar and counted fifty wounds from thrusts and blows, none of them in his back.[^bukh4260] When he greeted [[ʿAbdullāh b. Jaʿfar]] he would call him "son of the man of the two wings".[^bukh4264]
+He was in the expedition of [[Ghazwat Muʾtah|Muʾtah]], where they searched for [[Jaʿfar b. Abī Ṭālib]] ﵁ and found ninety-odd wounds on his body from thrusts and shots;[^bukh4261] in another report he stood over the slain Jaʿfar and counted fifty wounds from thrusts and blows, none of them in his back.[^bukh4260] When he greeted the son of Jaʿfar he would call him "son of the man of the two wings".[^bukh4264]
 
 On the day of [[Fatḥ Makkah|the Conquest]], when the Prophet ﷺ came out of the Kaʿbah, ʿAbdullāh was the first to go in; he asked [[Bilāl b. Rabāḥ|Bilāl]] where the Messenger of Allāh ﷺ had prayed, and Bilāl showed him the place.[^bukh4289] He was also with [[Khālid b. al-Walīd]] on the [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah|expedition to Banū Jadhīmah]]. When Khālid ordered each man to kill his captive, Ibn ʿUmar swore that neither he nor any of his companions would do so. When they told the Prophet ﷺ, he raised his hand and said twice: "O Allāh, I declare to You that I am clear of what Khālid has done."[^bukh4339]
 
@@ -73,7 +74,9 @@ In the Prophet's ﷺ lifetime he divorced his wife while she was menstruating. �
 
 He was twenty-two when the Prophet ﷺ died.[^b12.234] He was present at al-Yarmūk, al-Qādisiyyah, Jalūlāʾ and the battles with the Persians between them, and at the conquest of Egypt, where he marked out a house.[^b12.234] When his sister Ḥafṣah was buried, he was among those who went down into her grave.[^s11.186]
 
-When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ had been stabbed, he asked ʿAbdullāh to reckon his debts, and said that his son would attend the men of the consultation but have no share in the matter, by way of consoling him.[^bukh3700] After [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ was killed, [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ appointed him over al-Shām. He asked to be excused, and when ʿAlī refused, even after Ḥafṣah had spoken to him, he left by night for [[Makkah al-Mukarramah|Makkah]].[^b12.237] He also told Ḥafṣah, of what had happened among the people, that nothing of the affair had been given to him.[^bukh4108] It is said that when Marwān urged him to go to al-Shām to receive the pledge, he replied that it would not please him to have the whole earth and everyone's pledge if a single man had been killed for it.[^b12.237]
+When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ had been stabbed, he asked ʿAbdullāh to reckon his debts, and said that his son would attend the men of the consultation but have no share in the matter, by way of consoling him.[^bukh3700] After [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ was killed, [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ appointed him over al-Shām. He asked to be excused, and when ʿAlī refused, even after Ḥafṣah had spoken to him, he left by night for [[Makkah al-Mukarramah|Makkah]].[^b12.237] It is said that when Marwān urged him to go to al-Shām to receive the pledge, he replied that it would not please him to have the whole earth and everyone's pledge if a single man had been killed for it.[^b12.237]
+
+He told Ḥafṣah, of what had happened among the people, that nothing of the affair had been given to him. She urged him to join them, fearing that his holding back would cause division, and did not leave him until he went. When the people had dispersed, Muʿāwiyah declared in an address that he had more right to the matter than anyone who wished to speak on it, or that man's father. Ibn ʿUmar was about to answer that one who had fought him and his father for Islam had more right to it, but held back for fear of dividing the gathering and shedding blood.[^bukh4108]
 
 In the time of the *fitnah* he prayed behind every commander and paid him the *zakāh* of his wealth.[^b12.235] When two men asked him in the *fitnah* of Ibn al-Zubayr what kept him from going out, as the son of ʿUmar and a Companion, he answered that Allāh had forbidden the blood of his brother.[^bukh4515] When the people of [[al-Madīnah al-Munawwarah|Madīnah]] threw off Yazīd b. Muʿāwiyah, he gathered his retainers and children, cited the Prophet's ﷺ warning that a banner will be set up for every betrayer on the Day of Resurrection, and said that any of them who threw off Yazīd or pledged otherwise would be parted from him.[^bukh7111] He also went to ʿAbdullāh b. Muṭīʿ at the time of al-Ḥarrah and related to him that whoever withdraws his hand from obedience will meet Allāh with no plea.[^musl1851] When the people united on ʿAbd al-Malik, he wrote acknowledging hearing and obedience to him, according to the way of Allāh and His Messenger, as far as he was able.[^bukh7203]
 
@@ -81,7 +84,7 @@ In the time of the *fitnah* he prayed behind every commander and paid him the *z
 
 He narrated from the Prophet ﷺ and also from [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]], [[ʿUthmān b. ʿAffān|ʿUthmān]], [[Abū Dharr al-Ghifārī|Abū Dharr]], [[Muʿādh b. Jabal|Muʿādh]], [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] and others. Those who narrated from him include [[Jābir b. ʿAbdillāh|Jābir]] and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] among the Companions, his sons, Saʿīd b. al-Musayyab and many other Followers, and his freedmen, among them Nāfiʿ.[^i4.156] He transmitted 2,630 ḥadīths.[^b12.238]
 
-He retained what he heard from the Messenger of Allāh ﷺ, and when he had been absent he asked those present about the Prophet's words and deeds.[^i4.160] One report describes him as the most wary of people in narrating from him,[^i4.160] and Mujāhid accompanied him to Madīnah without hearing him narrate a single ḥadīth.[^i4.160] Mālik said that he lived sixty years after the Prophet ﷺ with delegations coming to him, and that the leader of the people among them after ʿUmar was [[Zayd b. Thābit]], and after Zayd, Ibn ʿUmar.[^i4.159] He was also the most knowledgeable of people in the rites of the Ḥajj.[^b12.235] Asked about a matter, he once said "I do not know", and added: "Do you want to make our backs bridges in Hell? You would say: Ibn ʿUmar gave us this ruling."[^i4.160]
+He retained what he heard from the Messenger of Allāh ﷺ, and when he had been absent he asked those present about the Prophet's words and deeds.[^i4.160] One report describes him as the most wary of people in narrating from him,[^i4.160] and Mujāhid accompanied him to Madīnah without hearing him narrate a single ḥadīth.[^i4.160] Mālik said that he lived sixty years after the Prophet ﷺ with delegations coming to him, and that the leader of the people "among us" after ʿUmar was [[Zayd b. Thābit]], and after Zayd, Ibn ʿUmar.[^i4.159] He was also the most knowledgeable of people in the rites of the Ḥajj.[^b12.235] Asked about a matter, he once said "I do not know", and added: "Do you want to make our backs bridges in Hell? You would say: Ibn ʿUmar gave us this ruling."[^i4.160]
 
 ## Character and worship
 
@@ -89,7 +92,7 @@ He followed the Prophet's ﷺ traces in every mosque where he had prayed, and tu
 
 At night he would pray, doze "as a bird dozes", then rise, make ablution and pray again, four or five times.[^i4.158][^i4.161] Nāfiʿ said that at home he made ablution for every prayer and read the *muṣḥaf* in between,[^i4.160] and that he did not fast when travelling but hardly ever left off fasting at home.[^i4.161]
 
-He freed a slave-girl, Rimthah, whom he loved, citing the verse that righteousness is not attained until one spends of what one loves (Āl ʿImrān 92).[^i4.158] When the followers of Najdah al-Ḥarūrī drove off his camels and the herdsman slipped away to return to him, he freed the herdsman and gave up the camels for Allāh's reward.[^i4.158] Offered ten thousand dirhams or a thousand dinars for Nāfiʿ, he freed him instead.[^i4.158] When ill, he gave away to a needy man a bunch of fruit bought for him.[^i4.159] A man once reviled him all the way to his door, where he replied only that he and his brother ʿĀṣim did not revile people.[^i4.159]
+He freed a slave-girl, Rimthah, whom he loved, citing the verse that righteousness is not attained until one spends of what one loves (Āl ʿImrān 92).[^i4.158] When the followers of Najdah al-Ḥarūrī drove off his camels and the herdsman slipped away to return to him, he freed the herdsman and gave up the camels for Allāh's reward.[^i4.158] When [[ʿAbdullāh b. Jaʿfar]] offered him ten thousand dirhams or a thousand dinars for Nāfiʿ, he freed Nāfiʿ instead.[^i4.158] When ill, he gave away to a needy man a bunch of fruit bought for him.[^i4.159] A man once reviled him all the way to his door, where he replied that he and his brother ʿĀṣim did not revile people.[^i4.159]
 
 ## What was said of him
 
@@ -99,11 +102,11 @@ He freed a slave-girl, Rimthah, whom he loved, citing the verse that righteousne
 
 He was a stout man of middle height and dark complexion, with hair reaching to his shoulders; he dyed with yellow and clipped his moustache close.[^b12.234]
 
-His wife Ṣafiyyah bint Abī ʿUbayd al-Thaqafiyyah[^i8.218] married him, according to [[al-Wāqidī]]'s report, in ʿUmar's caliphate.[^i8.219] She was the sister of al-Mukhtār and the mother of Abū Bakr, [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], Wāqid, ʿAbdullāh, ʿUmar, Ḥafṣah and Sawdah. His children ʿAbd al-Raḥmān, Sālim, ʿUbaydullāh and Ḥamzah were born of an *umm walad*, and Zayd and ʿĀʾishah of an *umm walad*.[^b12.238] Bilāl is also named among his sons.[^i4.156]
+His wife Ṣafiyyah bint Abī ʿUbayd al-Thaqafiyyah[^i8.218] married him, according to [[al-Wāqidī]]'s report, in ʿUmar's caliphate.[^i8.219] She was the sister of al-Mukhtār and the mother of Abū Bakr, Abū ʿUbaydah, Wāqid, ʿAbdullāh, ʿUmar, Ḥafṣah and Sawdah. His children ʿAbd al-Raḥmān, Sālim, ʿUbaydullāh and Ḥamzah were born of an *umm walad*, and Zayd and ʿĀʾishah of an *umm walad*.[^b12.238] Bilāl is also named among his sons.[^i4.156]
 
 ## Death
 
-He died at Makkah.[^b12.237] Saʿīd b. Jubayr was with him at Minā when the point of a spear struck the hollow of his foot and it stuck to the stirrup. When al-Ḥajjāj visited him and asked who had struck him, Ibn ʿUmar answered that it was al-Ḥajjāj, who had had arms carried on a day on which they were not to be carried and brought into the Ḥaram.[^bukh966][^bukh967] It is said that when al-Ḥajjāj came in to him during his illness, he closed his eyes and did not answer him.[^b12.237] He was buried at al-Muḥaṣṣab and was the last of the Companions to die at Makkah.[^b12.237]
+He died at Makkah.[^b12.237] Saʿīd b. Jubayr was with him at Minā when the point of a spear struck the hollow of his foot and it stuck to the stirrup. When al-Ḥajjāj visited him and asked who had struck him, Ibn ʿUmar answered that it was al-Ḥajjāj, who had had arms carried on a day on which they were not to be carried and had had them brought into the Ḥaram.[^bukh966][^bukh967] It is said that when al-Ḥajjāj came in to him during his illness, he closed his eyes and did not answer him.[^b12.237] He was buried at al-Muḥaṣṣab and was the last of the Companions to die at Makkah.[^b12.237]
 
 ## Disputed points
 
@@ -151,6 +154,7 @@ He died at Makkah.[^b12.237] Saʿīd b. Jubayr was with him at Minā when the po
 [^bukh7203]: *Ṣaḥīḥ al-Bukhārī*, no. 7203.
 [^musl1851]: *Ṣaḥīḥ Muslim*, no. 1851.
 [^musl2478]: *Ṣaḥīḥ Muslim*, no. 2478.
+[^musl2478b]: *Ṣaḥīḥ Muslim*, no. 2478, editor's note (taḥqīq).
 [^musl2479]: *Ṣaḥīḥ Muslim*, no. 2479.
 [^s5.75]: *Subul al-Hudā*, 5:75.
 [^s5.181]: *Subul al-Hudā*, 5:181.
@@ -168,6 +172,7 @@ He died at Makkah.[^b12.237] Saʿīd b. Jubayr was with him at Minā when the po
 [^i8.85]: *al-Iṣābah*, no. 11053 (8:85).
 [^i8.218]: *al-Iṣābah*, 8:218.
 [^i8.219]: *al-Iṣābah*, 8:219.
+[^b12.233]: *al-Bidāyah wa-l-Nihāyah*, 12:233.
 [^b12.234]: *al-Bidāyah wa-l-Nihāyah*, 12:234.
 [^b12.235]: *al-Bidāyah wa-l-Nihāyah*, 12:235.
 [^b12.237]: *al-Bidāyah wa-l-Nihāyah*, 12:237.

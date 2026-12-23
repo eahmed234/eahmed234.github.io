@@ -97,6 +97,18 @@ Two men came to him in the *fitnah* of Ibn al-Zubayr and said: "The people have 
 Saʿīd b. Jubayr: I was with Ibn ʿUmar when the point of a spear struck him in the hollow of his foot, and his foot stuck to the stirrup; I dismounted and pulled it out; that was at Minā.
 - note: the report does not say that he died of it.
 
+### K4108.02 · matn · via
+> فقالت: الحق فإنهم ينتظرونك، وأخشى أن يكون في احتباسك عنهم فرقة. فلم تدعه حتى ذهب
+(Ḥafṣah) said: "Join them, for they are waiting for you, and I fear that your holding back from them will cause division." She did not leave him until he went.
+
+### K4108.03 · matn · via
+> فلما تفرق الناس خطب معاوية، قال: من كان يريد أن يتكلم في هذا الأمر فليطلع لنا قرنه فلنحن أحق به منه ومن أبيه
+(Ibn ʿUmar:) When the people dispersed, Muʿāwiyah gave an address and said: "Whoever wishes to speak on this matter, let him show us his horn; we have more right to it than he and his father."
+
+### K4108.04 · matn · via
+> وهممت أن أقول: أحق بهذا الأمر منك من قاتلك وأباك على الإسلام، فخشيت أن أقول كلمة تفرق بين الجمع، وتسفك الدم
+(Ibn ʿUmar:) I was about to say, "More entitled to this matter than you is he who fought you and your father for Islam," but I feared I might say a word that would divide the gathering and shed blood.
+
 ### K966.02 · matn · plain
 > حملت السلاح في يوم لم يكن يحمل فيه، وأدخلت السلاح الحرم ولم يكن السلاح يدخل الحرم
 (Al-Ḥajjāj came to visit him and asked who had struck him.) Ibn ʿUmar said, "You struck me": "You carried arms on a day on which they were not carried, and you brought arms into the Ḥaram, where arms were not brought."
