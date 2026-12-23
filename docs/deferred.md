@@ -1475,3 +1475,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I4.495.01 — the nasab prints «حمير بن معيص», possibly a misprint; reading taken: "Ḥumayr", as printed
 - 2026-12-23 · rewrite · I4.495.10 — "thirteen times", but twelve occasions are named, one printed «استحلف»; reading taken: "thirteen times", the occasions "include" those named, deputyship read for «استحلف»
 - 2026-12-23 · verify · I4.495.10 / S8.462.11 — Ibn Umm Maktūm is named deputy at the Farewell Pilgrimage, and also as holding the she-camel's halter at the ṭawāf in that Ḥajj (speaker of «قال» not named); reading taken: both stated, the second "according to one report", not reconciled
+
+## ʿAmr b. Sālim al-Khuzāʿī
+- 2026-12-23 · ledger · I4.521.01 / I5.223.01 — the grandfather is printed Ḥuṣayn at 4:521 and Ḥuṣayrah at 5:223; reading taken: each entry as printed
+- 2026-12-23 · ledger · I4.521.02 — the nasab prints «عمرو بن يحيى بن خزاعة», possibly a misprint; reading taken: "Yaḥyā", as printed
+- 2026-12-23 · ledger · I4.521.16 / I5.224.06 — the narrator is printed Ḥizām (vocalised in words) at 4:521 and Ḥarām at 5:224; reading taken: each entry as printed
+- 2026-12-23 · ledger · I4.521.19 — «جئت بسرح» is unclear and the reciter is not named; reading taken: the word left out, no reciter named
+- 2026-12-23 · ledger · I4.522.04 — who says «قال: فأقمنا» and who «ذكرت»; reading taken: no speaker named
+- 2026-12-23 · ledger · I5.224.03 — the speaker of «قال» and which nasab Ibn Shāhīn gave; reading taken: "He said", taken as Ibn al-Athīr, nasab not identified
