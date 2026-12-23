@@ -815,3 +815,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.178.08 — «لأجبنا» is unclear, perhaps «لأحببنا»; reading taken: "would [have liked] to have some of it", not to be quoted in Arabic
 - 2026-12-22 · ledger · S6.179.08 — whether the correction of al-ʿAlāʾ to ʿAmr b. al-Ḥaḍramī is al-Burhān's or the author's; reading taken: no name given
 - 2026-12-22 · ledger · S6.180.13 — who says «الجمع الذي ذكرته أولى»; reading taken: "I", no speaker named
+- 2026-12-22 · ledger · M3011.01, M3014.01 — the reports say "with the Messenger of Allāh ﷺ" and do not name this expedition; reading taken: entries kept with a note, the link to it only as *Subul* 6:176 and 6:181 make it
