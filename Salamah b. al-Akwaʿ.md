@@ -69,7 +69,7 @@ Three nights later they set out for [[Ghazwat Khaybar|Khaybar]].[^musl1807] Ther
 
 Salamah fought in seven campaigns with the Prophet ﷺ, among them Khaybar, al-Ḥudaybiyah, [[Ghazwat Ḥunayn|Ḥunayn]] and Dhū Qarad,[^bukh4273] and in nine of the expeditions that the Prophet ﷺ sent out, one under [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and one under [[Usāmah b. Zayd|Usāmah]] ﵁,[^bukh4270] as well as under [[Zayd b. Ḥārithah|Ibn Ḥārithah]] ﵁.[^bukh4272]
 
-On one journey a spy of the polytheists came to the Prophet ﷺ, who ordered that he be sought and killed; Salamah killed him and was awarded his spoil.[^bukh3051] In the campaign against [[Banū Hawāzin|Hawāzin]] he ran after a man who had made off on a red camel, seized the camel, struck off the man's head, and was given all his spoil.[^musl1754] At [[Ḥunayn]] he passed the Prophet ﷺ in flight, and the Prophet ﷺ, on his grey mule, said: "Ibn al-Akwaʿ has seen a fright."[^musl1777] The words "in flight" in his report describe Salamah, not the Prophet ﷺ.[^s5.348]
+In the campaign against [[Banū Hawāzin|Hawāzin]] Salamah ran after a man who had made off on a red camel, seized the camel, struck off the man's head, and was given all his spoil.[^musl1754] In another report the man was a spy of the polytheists who came to the Prophet ﷺ while he was on a journey, and the Prophet ﷺ ordered that he be sought and killed.[^bukh3051][^s5.337] At [[Ḥunayn]] Salamah passed the Prophet ﷺ in flight, and the Prophet ﷺ, on his grey mule, said: "Ibn al-Akwaʿ has seen a fright."[^musl1777] The words "in flight" in his report describe Salamah, not the Prophet ﷺ.[^s5.348]
 
 In the [[Sariyyat Wādī al-Qurā|raid on Fazārah]] under Abū Bakr he headed off a group that was making for the mountain by shooting an arrow between them and it, and brought them in as captives. Abū Bakr awarded him the daughter of a woman among them. The Prophet ﷺ twice asked him for her, and Salamah gave her up without having uncovered a garment of hers; the Prophet ﷺ sent her to Makkah to ransom Muslim captives.[^musl1755] In a report on Zayd b. Ḥārithah's expedition against Banū Fazārah, Salamah pursued one of their men until he killed him,[^s6.99] and in another it was the sister of ʿAbdullāh b. Masʿadah who fell to his share; the Prophet ﷺ then asked him for her and gave her to Ḥazn b. Abī Wahb.[^i4.197] According to one report he was also among the twenty horsemen sent after the [[Sariyyat al-ʿUraniyyīn|ʿUraniyyūn]],[^s6.116] and he related that [[Kurz b. Jābir al-Fihrī|Kurz b. Jābir]] ﵁ commanded them.[^i5.434]
 
@@ -128,6 +128,7 @@ He stayed at al-Rabadhah until, some nights before he died, he came down to Mad�
 [^s5.99]: *Subul al-Hudā*, 5:99.
 [^s5.106]: *Subul al-Hudā*, 5:106.
 [^s5.146]: *Subul al-Hudā*, 5:146.
+[^s5.337]: *Subul al-Hudā*, 5:337.
 [^s5.348]: *Subul al-Hudā*, 5:348.
 [^s6.99]: *Subul al-Hudā*, 6:99.
 [^s6.116]: *Subul al-Hudā*, 6:116, from Muḥammad b. ʿUmar.
