@@ -38,7 +38,7 @@ Busr accepted Islam in the year 6 AH.[^i1.424] He came to the Prophet ﷺ as a M
 
 ## Al-Ḥudaybiyah
 
-On the way to Makkah the Prophet ﷺ sent Busr as his scout and put [[ʿAbbād b. Bishr]] ahead with a vanguard of twenty horsemen.[^s5.34] Busr came back from Makkah with the news and met him at Ghadīr al-Ashṭāṭ, beyond ʿUsfān.[^s5.37] He reported that [[Quraysh]] had heard of the march and come out with their milch camels, wearing leopard skins; they had halted at [[Dhū Ṭuwā]], pledging to Allāh that the Prophet ﷺ would never enter Makkah against them, and [[Khālid b. al-Walīd]] had gone ahead with their horsemen to Kurāʿ al-Ghamīm.[^s5.37] In another report Busr met him at ʿUsfān.[^i1.425]
+On the way to Makkah the Prophet ﷺ sent Busr as his scout and put [[ʿAbbād b. Bishr]] ahead with a vanguard of twenty horsemen; it is also said that [[Saʿd b. Zayd al-Ashhalī]] was made their commander.[^s5.34] Busr came back from Makkah with the news and met the Prophet ﷺ at Ghadīr al-Ashṭāṭ, beyond ʿUsfān.[^s5.37] He reported that [[Quraysh]] had heard of the march and come out with their milch camels, wearing leopard skins; they had halted at [[Dhū Ṭuwā]], pledging to Allāh that the Prophet ﷺ would never enter Makkah against them, and [[Khālid b. al-Walīd]] had gone ahead with their horsemen to Kurāʿ al-Ghamīm.[^s5.37] In another report Busr met him at ʿUsfān.[^i1.425]
 
 In [[al-Bukhārī]]'s account the scout is a man of Khuzāʿah, not named, who came to the Prophet ﷺ at Ghadīr al-Ashṭāṭ and told him that Quraysh had gathered forces and the Aḥābīsh against him, to fight him and bar him from the House.[^bukh4178] The scout was Busr.[^s5.83]
 
@@ -65,7 +65,7 @@ When the family of [[Banū Makhzūm|Makhzūm]] sought from Khuzāʿah the blood 
 [^bukh4178]: *Ṣaḥīḥ al-Bukhārī*, no. 4178.
 [^i1.424]: *al-Iṣābah*, no. 646 (1:424), from Ibn al-Kalbī (his standing and the letter to him), Abū ʿUmar (his Islam) and Ibn Abī Shaybah (the letter to Khuzāʿah).
 [^i1.425]: *al-Iṣābah*, no. 646 (1:425).
-[^s5.33]: *Subul al-Hudā*, 5:33; the date of his coming is from al-Wāqidī.
+[^s5.33]: *Subul al-Hudā*, 5:33; the account of his coming, the Prophet's ﷺ words to him and the camels is from al-Wāqidī.
 [^s5.34]: *Subul al-Hudā*, 5:34.
 [^s5.37]: *Subul al-Hudā*, 5:37, where the name is printed Bishr.
 [^s5.42]: *Subul al-Hudā*, 5:42.
