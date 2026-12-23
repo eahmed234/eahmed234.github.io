@@ -1280,3 +1280,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.50.08 — «علي بن موسى المديني», perhaps another nisbah; reading taken: as printed
 - 2026-12-23 · ledger · S11.53.02 — tanbīh 3 reads «متضاد، ولا تضاد»; reading taken: the author sees no contradiction
 - 2026-12-23 · ledger · S11.16.01 — the four daughters «هاجرن معه», while S 3:276 has Fāṭimah brought to Madīnah after him; reading taken: as printed, the note follows 3:276 for how she came
+- 2026-12-23 · rewrite · S11.40.06 — the report is attributed to «بريرة», possibly a slip for Buraydah; reading taken: the note says only "another report", naming no one
