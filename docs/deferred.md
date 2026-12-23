@@ -1620,3 +1620,16 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.214.10 — the print has «إله», evidently for «إليه»; reading taken: "to him"
 - 2026-12-23 · ledger · I8.214.17 — «روى عنها ...» with the names missing; reading taken: no one named as narrating from her
 - 2026-12-23 · fix · S 4:398 — ledger has no entry for the affirming side on Ḥassān («وأنه روي عن عروة بسند صحيح، وأنه روي عن أبيه الزبير، وصرح بذلك خلائق»); reading taken: the note sets it beside the rejection by Abū ʿUmar and others
+
+## Abū Hurayrah
+- 2026-12-23 · ledger · I7.348.01 — the nasab prints «دوس بن عدنان»; reading taken: ʿAdnān, as printed
+- 2026-12-23 · ledger · I7.350.07 — «أوضح الروايات عندنا على القلب» is unclear; reading taken: left in Arabic
+- 2026-12-23 · ledger · I7.350.08 — «أنكر أن يكون» has no named subject; reading taken: no one named
+- 2026-12-23 · ledger · I7.352.04 — «أنا أول صاحب حدثت في الدنيا» looks faulty; reading taken: rendered as printed
+- 2026-12-23 · ledger · I7.354.01 — the entry prints «عبد الله بن عمر» where al-Bukhārī no. 113 has «عبد الله بن عمرو»; reading taken: the note takes the name from al-Bukhārī no. 113
+- 2026-12-23 · ledger · I7.355.06 — «ثم فتحت الباب», who opened it is doubtful; reading taken: as printed
+- 2026-12-23 · ledger · I7.360.04 — Ṭalḥah's words quoted here differ from those at 7:357; reading taken: each as printed
+- 2026-12-23 · ledger · I7.360.07 — the man in Muḍārib's report is not named in the sentence; reading taken: "a man", within Abū Hurayrah's entry
+- 2026-12-23 · ledger · I7.360.08 — Ibn Khuzaymah's addition has garbled genders; reading taken: a note leaves it out
+- 2026-12-23 · ledger · I7.361.04 — the sentence introducing ʿUmayr b. Hāniʾ's report is garbled; reading taken: only the saying from ʿUmayr
+- 2026-12-23 · ledger · I7.361.09 — «الوليد بن عقبة بن أبي سفيان», likely «عتبة»; reading taken: a note writes al-Walīd without the nasab
