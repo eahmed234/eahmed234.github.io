@@ -39,7 +39,7 @@ He is named among those about whom the verse of [[Sūrat al-Anʿām]] was reveal
 
 ## Emigration
 
-Yasār Abū Fukayhah is listed among those who made the [[al-Hijrah ilā al-Ḥabashah|second emigration]] to [[Abyssinia|al-Ḥabashah]].[^s2.407]
+Yasār Abū Fukayhah is listed among those who made the [[al-Hijrah ilā al-Ḥabashah|second emigration]] to [[Abyssinia|al-Ḥabashah]].[^s2.396][^s2.407]
 
 ## Disputes
 
@@ -58,4 +58,5 @@ Yasār Abū Fukayhah is listed among those who made the [[al-Hijrah ilā al-Ḥa
 [^s2.306]: *Subul al-Hudā*, 2:306.
 [^s2.360]: *Subul al-Hudā*, 2:360; that he was tormented until he did not know what he was saying is from Ibn Saʿd, from Muḥammad b. Kaʿb al-Quraẓī.
 [^s2.361]: *Subul al-Hudā*, 2:361.
+[^s2.396]: *Subul al-Hudā*, 2:396.
 [^s2.407]: *Subul al-Hudā*, 2:407.
