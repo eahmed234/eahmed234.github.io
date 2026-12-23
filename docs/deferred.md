@@ -1022,3 +1022,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.463.10 — whose «قال:» introduces ʿĀʾishah's report on the two evil neighbours (and S2.470.02); reading taken: apparently al-Balādhurī, noted as such, no speaker named in the English
 - 2026-12-23 · ledger · S2.468.17 — print «أبي أن يخرج» for «أبى»; reading taken: ʿUqbah refused to go out
 - 2026-12-23 · rewrite · S2.319.03 / S2.320.07 — 2:319 makes ʿUmar the fortieth at Dār al-Arqam, while 2:320 holds that he accepted Islam after the first hijrah; reading taken: the count of forty as stated in the narrative, the dating under "Dates and differing reports"
+- 2026-12-23 · verify · S2.414.14 — print «وقال المطعم … إلى الصحيفة», evidently «وقام»; reading taken: al-Muṭʿim went to tear it
