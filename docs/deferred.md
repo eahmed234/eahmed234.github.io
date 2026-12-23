@@ -1442,3 +1442,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B11.146.02 — al-Bidāyah puts his Islam on the day of the Conquest, al-Iṣābah relates earlier dates; reading taken: both entered as a khilāf
 - 2026-12-23 · fix · S 11:390 — ledger has no entry for the reservation on the narrators of Ibn ʿUmar's report («برجال وثقوا وتكلم فيهم», noted under S11.390.10); reading taken: "a report whose narrators, though held trustworthy, have been criticised"
 - 2026-12-23 · fix · S 11:390 — ledger has no entry for the grading of the narrators of Aḥmad's and Abū Yaʿlā's reports of the counsel at the ablution; the print has «أحسد», evidently «أحمد»; reading taken: "The narrators of Aḥmad's version, which is *mursal*, and of Abū Yaʿlā's are those of the *Ṣaḥīḥ*"
+
+## Muḥammad b. Maslamah
+- 2026-12-23 · ledger · I6.28.06 — «قال ابن عبد البر في نسبه» stands before a list of his transmitters; reading taken: rendered literally; the list is not to be attached to his lineage
+- 2026-12-23 · ledger · I6.28.08 — whose «وسمعته يقول: قتله أهل الشام» this is, and of whom, is not plain; reading taken: entered without naming them; I6.29.11 gives the statement to Ibn Abī Dāwūd
