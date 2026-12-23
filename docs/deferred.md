@@ -1713,3 +1713,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Abū Fukayhah
 - 2026-12-23 · ledger · I6.536.03 — the print gives the verse's number in al-Anʿām as «٨٢», which looks like a misprint for the words quoted; reading taken: the entry quotes the verse and names the sūrah, with no verse number
+- 2026-12-23 · verify · S2.306.06 — «وذكر بعض شيوخنا … وهو محتمل» may still be inside the quotation opened by «قال الحافظ» or may be al-Ṣāliḥī's own, so whose teacher it is and who holds it possible is open; reading taken: "One scholar … which is held to be possible", neither named
