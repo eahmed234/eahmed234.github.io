@@ -1428,3 +1428,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · K4053.01 — Uḥud: the father left six daughters here, nine in K 4052, "seven or nine" in K 5367; reading taken: each figure as printed, the difference not reconciled
 - 2026-12-23 · ledger · B12.281.03 — Ibn Kathīr has Jābir kept from Badr by his father, against his drawing water at Badr (I1.546.06, denied by al-Wāqidī) and with Muslim (I1.546.09); reading taken: both reports kept, Muslim's leading
 - 2026-12-23 · verify · B12.281.03 — whether a page of al-Bidāyah past 8:79 may be cited for an event before the Prophet's ﷺ death (his wish to attend Badr; brothers as well as sisters, nine together); reading taken: not cited in the note for it
+
+## Muʿāwiyah b. Abī Sufyān
+
+- 2026-12-23 · ledger · I6.120.14 — where the words of Khālid b. Maʿdān end; reading taken: only the physical description is his, the rest is narrative with no speaker named
+- 2026-12-23 · ledger · I6.121.11 — the narrator is printed «سويد بن شعبة» and then «صويد»; reading taken: both as printed, neither corrected
+- 2026-12-23 · ledger · I6.122.03 — «أبو سجلز» looks like a misprint; reading taken: as printed, Abū Sijlaz
+- 2026-12-23 · ledger · I6.122.09 — the sense of «أن لقد عرفت الحياء في عمر»; reading taken: rendered literally
