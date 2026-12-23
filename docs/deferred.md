@@ -1096,3 +1096,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.219.07 — «طليحة بن عبيد الله», perhaps Ṭalḥah; reading taken: as printed, the man better left unnamed
 - 2026-12-23 · ledger · S11.342.01 — the grandfather is printed «عمر», against «عمرو» in al-Iṣābah 2:215; reading taken: as printed in each
 - 2026-12-23 · ledger · I6.485.02 — the end of the saying, «سقط عليه الإسلام في عقد», seems garbled; reading taken: only "if Khālid came to us we would honour him"
+
+## Khālid b. al-Walīd
+- 2026-12-23 · rewrite · I5.435.07 / S5.227.01 — entry into Makkah from the upper part (al-Bukhārī as quoted) against al-Līṭ, the lower part; reading taken: both given, the Bukhārī report first
