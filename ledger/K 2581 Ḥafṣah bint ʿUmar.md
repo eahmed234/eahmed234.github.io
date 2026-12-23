@@ -2,7 +2,7 @@
 
 - pages read: K 2581, 4108, 4912, 4913, 4986, 4987, 5211 (whole reports).
 - taḥqīq: none.
-- feeds: Ḥafṣah bint ʿUmar, Zaynab bint Jaḥsh, Ṣafiyyah bint Ḥuyayy
+- feeds: Ḥafṣah bint ʿUmar, Zaynab bint Jaḥsh, Ṣafiyyah bint Ḥuyayy, Abū Bakr al-Ṣiddīq
 - skipped: isnāds, and the parts of each report that are not about Ḥafṣah.
 - unsettled: none.
 
@@ -51,6 +51,14 @@ Ibn ʿAbbās asked ʿUmar who were the two of the Prophet's ﷺ wives who backed
 ### K4986.01 · matn · plain
 > فكانت الصحف عند أبي بكر حتى توفاه الله، ثم عند عمر حياته، ثم عند حفصة بنت عمر
 Zayd b. Thābit, on the sheets into which he had gathered the Qurʾān at Abū Bakr's command: the sheets were with Abū Bakr until Allah took him, then with ʿUmar during his life, then with Ḥafṣah bint ʿUmar.
+
+### K4986.02 · matn · plain
+> أرسل إلي أبو بكر، مقتل أهل اليمامة
+Zayd b. Thābit: Abū Bakr sent for him when the people of al-Yamāmah had been killed (many reciters of the Qurʾān among the dead).
+
+### K4986.03 · matn · plain
+> فتتبع القرآن فاجمعه
+Abū Bakr told Zayd: "Seek out the Qurʾān and gather it."
 
 ### K4987.01 · matn · via
 > فأرسل عثمان إلى حفصة: أن أرسلي إلينا بالصحف ننسخها في المصاحف ثم نردها إليك، فأرسلت بها حفصة إلى عثمان
