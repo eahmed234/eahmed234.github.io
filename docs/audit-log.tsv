@@ -222,3 +222,4 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-23 11:59	Abū Bakrah al-Thaqafī	1	55	3	0	3	0	0	fixed, re-audit
 2026-12-23 12:00	Abū Bakrah al-Thaqafī	2	64	0	0	-	-	-	passed
 2026-12-23 12:15	Abū Dharr al-Ghifārī	1	165	1	4	4	0	1	fixed, re-audit
+2026-12-23 12:17	Abū Dharr al-Ghifārī	2	165	0	1	1	0	0	passed, fixed
