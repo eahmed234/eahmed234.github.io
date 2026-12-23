@@ -1283,3 +1283,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.16.01 — the four daughters «هاجرن معه», while S 3:276 has Fāṭimah brought to Madīnah after him; reading taken: as printed, the note follows 3:276 for how she came
 - 2026-12-23 · rewrite · S11.40.06 — the report is attributed to «بريرة», possibly a slip for Buraydah; reading taken: the note says only "another report", naming no one
 - 2026-12-23 · verify · S11.49.07 — «إلا أنهم قد امتروا في طرف نابها» is obscure; reading taken: not seen laughing, with some doubt about a glimpse of a side tooth
+- 2026-12-23 · fix · S 11:50 (S11.50.06) — whether «منهم» in Ibn Kurayb's «ولمن أطاع الله منهم» means her offspring or those of al-Ḥasan and al-Ḥusayn; reading taken: "those of them who obey Allāh", unresolved
