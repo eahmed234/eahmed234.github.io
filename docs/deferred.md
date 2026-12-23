@@ -1663,3 +1663,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.491.19 — the Prophet's ﷺ words after «يا أبا رقاد» seem to be missing in the print; reading taken: the address alone, nothing supplied
 - 2026-12-23 · ledger · I2.492.01 — «هذا لام، وذا لام، وذا لام» is unclear (perhaps «لأم»); reading taken: left as printed, not to be used in a note
 - 2026-12-23 · ledger · I2.492.14 — the elegy is ascribed to Ḥassān but its line says "after Ḥassān"; reading taken: both as printed
+- 2026-12-23 · ledger · S11.382.01 — «البخاري» is printed for al-Najjārī; reading taken: nisbah left out of the rendering
+- 2026-12-23 · ledger · S11.383.02 — «فإني لو أضع القلم على أذني» is garbled; reading taken: "I had the pen at my ear", not to be quoted
+- 2026-12-23 · ledger · S11.383.05 — the death years on 11:383 (56 in one sentence; 54, 53, 55 … 40, 45, 41, 43 in another) disagree with each other and with I 2:492; reading taken: each as printed, the majority view 45 (I2.492.11, B11.171.01) to lead
