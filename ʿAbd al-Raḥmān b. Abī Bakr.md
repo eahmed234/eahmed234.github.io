@@ -71,7 +71,7 @@ In his [[Wafāt al-Nabī|final illness]] the Prophet ﷺ told ʿĀʾishah: "Call
 
 As the Prophet ﷺ lay resting against ʿĀʾishah's chest, ʿAbd al-Raḥmān came in with a fresh tooth-stick (*siwāk*) with which he was cleaning his teeth. The Prophet ﷺ fixed his gaze on it, and ʿĀʾishah took it, broke off its end, prepared it and gave it to him, and he cleaned his teeth with it.[^bukh4438]
 
-The Prophet ﷺ was wrapped in a Yamanī robe (*ḥullah*) belonging to ʿAbd al-Raḥmān, which was then removed from him.[^s12.326]
+The Prophet ﷺ was wrapped in a Yamanī robe (*ḥullah*) belonging to ʿAbdullāh b. Abī Bakr, which was then removed from him;[^musl941] in another wording the robe was ʿAbd al-Raḥmān's.[^s12.326]
 
 ## After the Prophet ﷺ
 
@@ -133,6 +133,7 @@ When the news reached her, she went out on pilgrimage, stood at his grave and we
 [^bukh4438]: *Ṣaḥīḥ al-Bukhārī*, no. 4438.
 [^bukh4827]: *Ṣaḥīḥ al-Bukhārī*, no. 4827.
 [^musl240]: *Ṣaḥīḥ Muslim*, no. 240.
+[^musl941]: *Ṣaḥīḥ Muslim*, no. 941.
 [^musl1211]: *Ṣaḥīḥ Muslim*, no. 1211.
 [^musl2057]: *Ṣaḥīḥ Muslim*, no. 2057.
 [^musl2387]: *Ṣaḥīḥ Muslim*, no. 2387.
