@@ -652,6 +652,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Banī al-Muṣṭaliq
 - 2026-12-22 · rewrite · S4.355.05–S4.356.01 — year 5 is preferred on the page («أشبه», «يترجح») but Ibn Isḥāq's year 6 is not called an error or weak; reading taken: both years given, year tag 5-ah removed
 - 2026-12-22 · ledger · S4.344.09 — «ابن سعيد» beside Muḥammad b. ʿUmar, perhaps Ibn Saʿd; reading taken: the note names no authority for Zayd b. Ḥārithah
+
+## ʿUbādah b. al-Ṣāmit
+- 2026-12-23 · ledger · I3.506.05 — whether Ibn Saʿd's words run on to the brotherhood and the later campaigns; reading taken: Ibn Saʿd named only for the naqībship
+- 2026-12-23 · ledger · I3.506.09 — «وأبو أبي أنس ابن أم حرام» looks misprinted; reading taken: as printed, the note not to name this transmitter
 - 2026-12-22 · rewrite · S4.356.05, S4.356.01 — unclear whether the rejection of Ibn Saʿd's view and the preference for year 5 are al-Ṣāliḥī's or still the quotation from al-Fatḥ; reading taken: no one named for either
 
 ## Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah
