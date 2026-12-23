@@ -1358,3 +1358,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S6.193.03 — whose conclusion «فهو الراجح بل الصواب» is, inside a long quotation; reading taken: no speaker named
 - 2026-12-23 · ledger · S11.341.02 — the sentence after the ages is garbled («ولما توفي أبو بكر فأغار على ناحية البلقان»); reading taken: left out of the ledger
 - 2026-12-23 · ledger · S11.341.07 — «والأول أصح» may refer to the place of death or the age; reading taken: no preference attached to either
+- 2026-12-23 · verify · M 1815 — Salamah's expeditions are nine in one narration and seven in the other; reading taken: no number given
