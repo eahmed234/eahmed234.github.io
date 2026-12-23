@@ -53,7 +53,7 @@ The reason for the name is disputed:[^s2.155]
 
 Ibn Qutaybah held that Jurhum had made a similar pact in ancient times, in which three of their men and those who followed them took part: al-Faḍl b. Faḍālah, al-Faḍl b. Wadāʿah and al-Faḍl b. al-Ḥārith. An authority named al-Zubayr gave the names al-Faḍl b. Sharāʿah and al-Faḍl b. Quḍāʿah. Because the later pact resembled the deed of these men of Jurhum, it was called after them, *fuḍūl* being the plural of *faḍl*. [[al-Suhaylī]] judged Ibn Qutaybah's explanation good, but held that the ḥadīth offers a stronger one.[^s2.155]
 
-A version of the Prophet's ﷺ words adds that the parties swore to return the *fuḍūl* to their owners and that no wrongdoer should overpower a wronged person. Al-Ṣāliḥī judged that this addition is apparently a narrator's insertion and not the Prophet's ﷺ words, and so proves nothing.[^s2.155]
+That stronger explanation rests on a version of the Prophet's ﷺ words which adds that the parties swore to return the *fuḍūl* to their owners and that no wrongdoer should overpower a wronged person. Al-Ṣāliḥī judged that this addition is apparently a narrator's insertion and not the Prophet's ﷺ words, and so is no evidence for the name.[^s2.155]
 
 It is also said that the name came from their setting aside the surplus (*fuḍūl*) of their wealth for guests.[^s2.155]
 
