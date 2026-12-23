@@ -1118,3 +1118,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S6.149.03 / I1.593.07 — age at death: thirty-three (Ibn Hishām) against forty and more (Ibn Ḥajar); reading taken: both given under Disputed points
 - 2026-12-23 · rewrite · S6.149.05 — «sixty-odd» wounds as printed, against «ninety-odd» in K 4261; reading taken: the Ṣaḥīḥ's number
 - 2026-12-23 · rewrite · S11.106.10 — where ʿAwn was martyred («ستر»); reading taken: no place named
+
+## ʿAbdullāh b. Ubayy b. Salūl
+
+- 2026-12-23 · ledger · S4.230.02 — the print has «لابنة عبد الله» before masculine verbs and «ابنه»; reading taken: his son ʿAbdullāh
