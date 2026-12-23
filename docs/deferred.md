@@ -1062,3 +1062,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿAbdullāh b. Masʿūd
 - 2026-12-23 · ledger · K3761.02 — the report names Ibn Umm ʿAbd only for the recitation and does not say by name who the owner of the sandals, the cushion and the vessel is; reading taken: the descriptions are given to no one by name
+- 2026-12-23 · ledger · I4.199.03 — the mother's name is printed «أم عبد الله»; reading taken: Umm ʿAbd, with the print noted
+- 2026-12-23 · ledger · I4.200.06 — the print is garbled before «تمسكوا بعهد ابن أم عبد»; reading taken: only that sentence, recorded by al-Tirmidhī
+- 2026-12-23 · ledger · I4.200.11 — al-Bukhārī's «مات قبل قتل عمر» (manuscript A: «عثمان») against the year 32; reading taken: kept as printed, variant noted
+- 2026-12-23 · ledger · I4.201.07 — garbled report with «آدم الناس»; reading taken: nothing said of complexion from it
+- 2026-12-23 · ledger · S11.400.03 — whether the biography continues al-Ṭabarānī's report; reading taken: no attribution to the report
+- 2026-12-23 · ledger · S11.400.06 — "after twenty-two persons" (Ibn Isḥāq) against "sixth of six"; reading taken: both, each with its source
+- 2026-12-23 · ledger · B10.252.05 — who prayed over him: al-Zubayr, ʿUthmān or ʿAmmār; reading taken: all three, as reported
