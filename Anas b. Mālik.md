@@ -13,42 +13,109 @@ tags:
   - khazraji
   - khadim_al_nabi
   - unverified
-death: ~93 AH (Baṣrah, aged over 100; last surviving Companion in Baṣrah)
-lineage: "Anas b. Mālik b. al-Naḍr al-Najjārī al-Khazrajī (Banū al-Najjār)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, p. 323; vol. 4, p. 24; vol. 5, pp. 115, 208; vol. 10, pp. 202–203); [[al-Iṣābah]] (1:276–278, entry 278)"
+kunya: Abū Ḥamzah
+lineage: "Anas b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār"
+father: "[[Mālik b. al-Naḍr]]"
+mother: Umm Sulaym bint Milḥān
+role: Servant of the Messenger of Allāh ﷺ
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]] (as a serving boy, not fighting)"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+  - "[[Ghazwat Khaybar|Khaybar]]"
+  - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"
+  - "[[Ghazwat Ḥunayn|Ḥunayn]]"
+death_hijri: "93 AH (the majority view; 90, 91 and 92 are also reported)"
+death_place: al-Baṣrah
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:275–278, no. 277)"
 ---
 
-# Anas b. Mālik (أنس بن مالك الأنصاري) ﵁
-*Abū Ḥamzah al-Khazrajī al-Najjārī — Khādim Rasūlillāh (Attendant of the Messenger of Allāh ﷺ) and Prolific Narrator of the Sunnah*
+# Anas b. Mālik (أنس بن مالك) ﵁
+*Abū Ḥamzah, servant of the Messenger of Allāh ﷺ*
 
-## 1. Lineage, Family & Early Dedication to Service
-He is Anas b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār al-Anṣārī al-Khazrajī al-Najjārī (kunya: Abū Ḥamzah) (*al-Iṣābah*, 1:276). Through Banū al-Najjār, he was connected to the maternal ancestral line of the Prophet's grandfather **[[ʿAbd al-Muṭṭalib]]**. 
+Anas b. Mālik ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who served the Messenger of Allāh ﷺ for ten years and is one of those who narrated much from him.[^i1.276][^s11.414] The Prophet ﷺ prayed for him to be given abundant wealth and children.[^musl2480] He later settled in al-Baṣrah, where he was the last of the Companions to die.[^i1.276]
 
-His mother was the celebrated companion **Umm Sulaym bint Milḥān** ﵂, and his paternal uncle was the hero of Uḥud **[[Anas b. al-Naḍr]]** ﵁ (*Subul al-Hudā*, 10:202; *al-Iṣābah*, 1:276). The Prophet ﷺ affectionately bestowed upon him the kunya Abū Ḥamzah from a plant he gathered, and playfully addressed him:
-> «يَا ذَا الْأُذُنَيْنِ!»
-> *"O possessor of two ears!"* (*al-Iṣābah*, 1:276).
+## Lineage and family
 
-When the Messenger of Allāh ﷺ reached Madīnah during **[[al-Hijrah ilā al-Madīnah]]**, Anas was a boy of ten years old (*al-Iṣābah*, 1:276). Umm Sulaym brought him by the hand to the Prophet ﷺ and said: *“O Messenger of Allāh, this is Anas, a young boy to serve you!”* The Prophet ﷺ accepted him, and Anas served him continuously for ten years until the Prophet's passing (*al-Iṣābah*, 1:276; *Subul al-Hudā*, 10:202).
+He was Anas b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b.[^i1.275] Ghanm b. ʿAdī b. al-Najjār, Abū Ḥamzah al-Anṣārī al-Khazrajī.[^i1.276] His mother, Umm Sulaym bint Milḥān, married [[Mālik b. al-Naḍr]] in the Jāhiliyyah and bore him Anas. She was among the first of the Anṣār to accept Islam; Mālik was angered, left for al-Shām and died there, and she later married [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]].[^i8.409] She used to say that she would not marry until Anas was grown and sat in gatherings, and Anas would say: "May Allāh reward my mother well on my behalf; she took good care of me."[^i8.409]
 
-## 2. Character, Companionship & Key Sīrah Milestones
-- **The Prophet's Exquisite Forbearance**: Anas testified to the sublime character of the Prophet ﷺ:
-  > «خَدَمْتُ رَسُولَ اللَّهِ ﷺ عَشْرَ سِنِينَ، فَمَا قَالَ لِي أُفٍّ قَطُّ، وَلَا قَالَ لِشَيْءٍ فَعَلْتُهُ: لِمَ فَعَلْتَهُ؟ وَلَا لِشَيْءٍ لَمْ أَفْعَلْهُ: أَلَّا فَعَلْتَهُ؟»
-  > *"I served the Messenger of Allāh ﷺ for ten years: he never once said to me 'Uff!' nor did he ever ask of something I had done, 'Why did you do it?' nor of something I had omitted, 'Why did you not do it?'"* (*Subul al-Hudā*, 10:202).
-- **Service in Campaigns**: Accompanied the Prophet ﷺ at **[[Ghazwat Badr al-Kubrā]]** as an adolescent attending to his needs (*Subul al-Hudā*, 4:24; *al-Iṣābah*, 1:276). He participated in eight major expeditions with the Prophet ﷺ (*al-Iṣābah*, 1:276), including **[[Ṣulḥ al-Ḥudaybiyah]]**, **[[Ghazwat Khaybar]]** (riding pillion behind Abū Ṭalḥah, 5:115), **[[Fatḥ Makkah]]**, and **[[Ghazwat Ḥunayn]]** (*Subul al-Hudā*, 5:208).
-- **The Blessed Supplication**: Umm Sulaym asked the Prophet ﷺ to supplicate for his young servant, whereupon the Messenger of Allāh ﷺ prayed:
-  > «اللَّهُمَّ أَكْثِرْ مَالَهُ وَوَلَدَهُ، وَبَارِكْ لَهُ فِيمَا أَعْطَيْتَهُ»
-  > *"O Allāh, increase his wealth and his offspring, and bless him in whatever You grant him!"* (*Subul al-Hudā*, 10:202; *al-Iṣābah*, 1:276).
-  Through this supplication, Anas lived to see over eighty (and in other narrations over one hundred) children and grandchildren, and possessed an orchard in Baṣrah that yielded rich fruit twice every year and contained sweet basil giving off the fragrance of musk (*Subul al-Hudā*, 10:202–203; *al-Iṣābah*, 1:276).
+[[Anas b. al-Naḍr]] ﵁ was his paternal uncle.[^bukh2805] Umm Ḥarām was his maternal aunt,[^musl2481] and Ḥarām and [[Banū Sulaym|Sulaym]], the sons of Milḥān, were his maternal uncles.[^s6.62] [[al-Barāʾ b. Mālik]] ﵁ was his brother, through their father only according to Abū Ḥātim, and through both parents according to [[Ibn Saʿd]] (see [[#Differences in the reports]]).[^i1.412]
 
-## 3. Preservation of the Prophetic Relic & Demise
-Anas was among the most prolific narrators of hadīth (*al-mukthirūn*), dedicating his long life to transmitting the sunnah. He eventually settled in Baṣrah, becoming the foremost authority of the city (*al-Iṣābah*, 1:276). He used to say: *“None remains who prayed facing both Qiblahs except me”* (*al-Iṣābah*, 1:276).
+## Service of the Prophet ﷺ
 
-In his final illness, Anas produced a single strand of the hair of the Messenger of Allāh ﷺ which he had treasured, and instructed the ascetic Tābiʿī Thābit al-Bunānī: *“This is a hair of the Messenger of Allāh ﷺ; place it beneath my tongue.”* Thābit placed it under his tongue, and he was buried with the sacred relic beneath his tongue (*al-Iṣābah*, 1:276).
+Anas was ten years old when the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]]. Umm Sulaym brought him and said: "This is Anas, a boy who will serve you," and the Prophet ﷺ accepted him.[^i1.276] In another report she had wrapped him in her head-veil, half as a lower garment and half as an upper one, and said: "Messenger of Allāh! This is Unays, my son. I have brought him to you to serve you, so pray to Allāh for him."[^musl2481] He served the Prophet ﷺ for the whole of his stay in Madīnah, ten years.[^s11.414] The Prophet ﷺ gave him the kunyah Abū Ḥamzah, on account of a herb of his, and once joked with him, calling him "O you with the two ears!"[^i1.276]
 
-Anas passed away in Baṣrah in 93 AH (or 91 AH), living beyond one hundred years (*al-Iṣābah*, 1:277; *Subul al-Hudā*, 10:203). ʿAlī b. al-Madīnī and classical biographers affirmed that he was the very last of the Companions of the Prophet ﷺ to die in the city of Baṣrah (*al-Iṣābah*, 1:276).
+The Prophet ﷺ once came upon him playing with other boys, greeted them and sent him on an errand, which made him late returning to his mother. When she asked what the errand was, he said it was a secret, and she told him to tell no one the secret of the Messenger of Allāh ﷺ. Anas never disclosed it, even to Umm Sulaym, and told Thābit that had he told anyone, he would have told him.[^musl2482]
 
-## 4. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 1, pp. 276–278 (entry no. 278).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 3, p. 323 (*Khidmat Anas*); vol. 4, p. 24 (*Khurūj Badr*).
-3. *Subul al-Hudā*, vol. 5, p. 115 (*Ghazwat Khaybar*); vol. 5, p. 208 (*Fatḥ Makkah*).
-4. *Subul al-Hudā*, vol. 10, pp. 202–203 (*Ijābat duʿāʾihi ﷺ li-Anas b. Mālik*).
+The Prophet ﷺ made a pact (*ḥilf*) between [[Quraysh]] and the Anṣār in Anas's house,[^bukh6083] and it is from Anas that the fraternization ([[al-Muʾākhāh]]) is reported to have taken place there.[^s3.367]
+
+## The Prophet's ﷺ supplication
+
+Umm Sulaym said: "Messenger of Allāh! Your servant Anas; pray to Allāh for him." The Prophet ﷺ said: "O Allāh, make his wealth and his children many, and bless him in what You have given him."[^musl2480] According to Anas, he left no good of this world or the next without praying for it for him.[^bukh1982] In another report the Prophet ﷺ made three supplications for him, two of which Anas saw fulfilled in this world, while he hoped for the third in the hereafter.[^musl2481] One report gives the supplication as for wealth, children and admission to Paradise.[^i1.277]
+
+Anas said that he was among the wealthiest of the Anṣār, and that his daughter Umaynah had told him that by the time al-Ḥajjāj came to al-Baṣrah a hundred and twenty-odd of his own offspring had been buried.[^bukh1982] In another report his children and grandchildren numbered about a hundred.[^musl2481] Other reports give the number of his own children he had buried as a hundred,[^s10.205] or a hundred and twenty-five.[^i1.277] He had a garden that bore fruit twice a year, with sweet basil that gave off the scent of musk.[^i1.276]
+
+## Campaigns
+
+Anas made eight campaigns with the Prophet ﷺ, according to his son Mūsā.[^i1.276] He went out to [[Ghazwat Badr al-Kubrā|Badr]] as a boy serving the Prophet ﷺ. Asked whether he had been present there, he answered: "And where would I be, to be absent from Badr?" [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that he was not counted among those of Badr only because he was not of an age to fight.[^i1.276]
+
+At [[Ghazwat Uḥud|Uḥud]], when the people fell back from the Prophet ﷺ, he saw [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and Umm Sulaym with their garments tucked up, carrying water-skins.[^bukh2880] Before setting out for [[Ghazwat Khaybar|Khaybar]], the Prophet ﷺ asked Abū Ṭalḥah for a boy to serve him. Abū Ṭalḥah took Anas, then nearing puberty, riding behind him, and Anas served the Prophet ﷺ whenever he halted.[^bukh2893] He was present at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and what came after it.[^s11.414] Of [[Ghazwat Ḥunayn|Ḥunayn]] he recalled a man among the polytheists who charged the Muslims, pounding and crushing them.[^s5.332]
+
+## After the Prophet ﷺ
+
+When [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ became caliph, he consulted [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who advised sending Anas as he was intelligent and could write,[^i1.278] and Abū Bakr sent him to al-Baḥrayn to collect the *ṣadaqah*, writing for him a document that set out its obligation.[^bukh1454] Both caliphs employed him there and thanked him for it.[^b12.447]
+
+He stayed in Madīnah, then took part in the conquests, then settled in al-Baṣrah,[^i1.276] where he had four houses. During the *fitnah* of Ibn al-Ashʿath, al-Ḥajjāj suspected him of having joined it and given a ruling on it, and had him sealed on the neck as "al-Ḥajjāj's freedman".[^b12.447] Anas complained to ʿAbd al-Malik, who rebuked al-Ḥajjāj in writing, and al-Ḥajjāj, alarmed, made peace with him.[^b12.448] It is said that in 92 AH he visited al-Walīd b. ʿAbd al-Malik, who was then building the mosque of Damascus.[^b12.448]
+
+[[Abū Hurayrah]] ﵁ said that he had seen no one whose prayer more resembled that of the Messenger of Allāh ﷺ than "the son of Umm Sulaym".[^i1.277] One summer, when his steward told him that his land was thirsty, Anas performed *wuḍūʾ*, went out to the open country, prayed two *rakʿahs* and supplicated; rain fell until it filled everything, reaching only a little beyond his land.[^i1.277]
+
+## Things kept from the Prophet ﷺ
+
+The Prophet ﷺ once drank at Anas's home from their well, called al-Nazūr in the Jāhiliyyah, and spat lightly into it; it was never drawn dry afterwards.[^s9.459] Anas also had a cloth with which the Prophet ﷺ used to wipe his face; he had it thrown into a lit oven, and it came out white as milk.[^s10.242]
+
+## Death
+
+Anas said: "No one is left who prayed towards the two qiblahs but me."[^i1.276] Asked whether he was the last of the Prophet's ﷺ Companions, he replied that some Bedouins remained, but that of those who had kept his company he was the last.[^b12.456] ʿAlī b. al-Madīnī said that he was the last Companion to die in al-Baṣrah.[^i1.276]
+
+He asked Thābit al-Bunānī to place a hair of the Messenger of Allāh ﷺ under his tongue, and was buried with it there.[^i1.276] A small staff that he had from the Prophet ﷺ was also buried with him at his order. As he was dying he asked to be prompted with *lā ilāha illā Allāh*, and went on saying it until he died.[^b12.456]
+
+## Differences in the reports
+
+The year of his death is given as 90, 91, 92 or 93 AH; 93 is the well-known view and that of the majority.[^b12.456] Shuʿayb b. al-Ḥabḥāb gave 90,[^i1.276] while Saʿīd b. ʿUfayr, al-Haytham b. ʿAdī and Muʿtamir b. Sulaymān gave 91.[^i1.276][^i1.277] Abū Nuʿaym al-Kūfī, al-Madāʾinī and Khalīfah gave 93.[^i1.277]
+
+His age is variously given as ninety-nine, a hundred and one, or a hundred and three years, and it is also said to have been a hundred and seven.[^i1.277] Another report gives a hundred less six.[^s11.414]
+
+On his brother al-Barāʾ, Ibn Ḥajar questions Ibn Saʿd's view that the two shared a mother, since al-Barāʾ is elsewhere said to have been the brother of Sharīk b. Saḥmāʾ through their mother Saḥmāʾ, whereas Anas's mother was without disagreement Umm Sulaym.[^i1.412]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh1454]: *Ṣaḥīḥ al-Bukhārī*, no. 1454.
+[^bukh1982]: *Ṣaḥīḥ al-Bukhārī*, no. 1982.
+[^bukh2805]: *Ṣaḥīḥ al-Bukhārī*, no. 2805.
+[^bukh2880]: *Ṣaḥīḥ al-Bukhārī*, no. 2880.
+[^bukh2893]: *Ṣaḥīḥ al-Bukhārī*, no. 2893.
+[^bukh6083]: *Ṣaḥīḥ al-Bukhārī*, no. 6083.
+[^musl2480]: *Ṣaḥīḥ Muslim*, no. 2480.
+[^musl2481]: *Ṣaḥīḥ Muslim*, no. 2481.
+[^musl2482]: *Ṣaḥīḥ Muslim*, no. 2482.
+[^s3.367]: *Subul al-Hudā*, 3:367.
+[^s5.332]: *Subul al-Hudā*, 5:332, from Aḥmad.
+[^s6.62]: *Subul al-Hudā*, 6:62.
+[^s9.459]: *Subul al-Hudā*, 9:459, from Abū Nuʿaym and al-Bazzār.
+[^s10.205]: *Subul al-Hudā*, 10:205.
+[^s10.242]: *Subul al-Hudā*, 10:242, from Abū Nuʿaym.
+[^s11.414]: *Subul al-Hudā*, 11:414.
+[^i1.275]: *al-Iṣābah*, no. 277 (1:275).
+[^i1.276]: *al-Iṣābah*, no. 277 (1:276).
+[^i1.277]: *al-Iṣābah*, no. 277 (1:277).
+[^i1.278]: *al-Iṣābah*, no. 277 (1:278).
+[^i1.412]: *al-Iṣābah*, no. 620 (1:412).
+[^i8.409]: *al-Iṣābah*, no. 12077 (8:409).
+[^b12.447]: *al-Bidāyah wa-l-Nihāyah*, 12:447.
+[^b12.448]: *al-Bidāyah wa-l-Nihāyah*, 12:448.
+[^b12.456]: *al-Bidāyah wa-l-Nihāyah*, 12:456.
