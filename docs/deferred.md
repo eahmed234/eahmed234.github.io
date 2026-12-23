@@ -1522,3 +1522,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.373.07 — «لأن هشام بن صبابة كان رجلا من الأنصار قتله خطأ» is defective as printed; reading taken: a man of the Anṣār killed Hishām by mistake
 - 2026-12-23 · rewrite · S4.344.09 — the second authority for Zayd b. Ḥārithah is printed «وابن سعيد», apparently for Ibn Saʿd; reading taken: al-Wāqidī "among those who name" Zayd, the second name left out
 - 2026-12-23 · rewrite · S5.225.01 — Hishām's death is placed at Dhū Qarad here, at al-Muraysīʿ at 4:345; reading taken: no place given in the note
+- 2026-12-23 · verify · I6.373.05 — Ibn Hishām is reported as appointing him «على خيبر» (over Khaybar), while S 5:115 reports Ibn Hishām as naming him deputy over Madīnah for Khaybar; reading taken: both as printed, not reconciled

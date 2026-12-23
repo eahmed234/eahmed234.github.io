@@ -33,24 +33,24 @@ He was Numaylah b. ʿAbdillāh b. Fuqaym b. Ḥazn b. Sayyār b. ʿAbdillāh b. 
 
 ## Deputyships
 
-The accounts differ over whom the Prophet ﷺ left over Madīnah when he marched against Banū al-Muṣṭaliq in [[Ghazwat Banī al-Muṣṭaliq]]. [[al-Wāqidī]] is among those who name [[Zayd b. Ḥārithah]] ﵁, while [[Ibn Hishām]] names [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁; it is also said that it was Numaylah.[^s4.344]
+The accounts differ over whom the Prophet ﷺ left over Madīnah when he marched against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]]. [[al-Wāqidī]] is among those who name [[Zayd b. Ḥārithah]] ﵁, while [[Ibn Hishām]] names [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁; it is also said that it was Numaylah.[^s4.344]
 
-For [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], Ibn Hishām and those who followed him name Numaylah, while Muḥammad b. ʿUmar and [[Ibn Saʿd]] name [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁.[^s5.33] It is also said that the deputy was Abū Ruhm Kulthūm b. al-Ḥuṣayn, and some say that the Prophet ﷺ left them all as deputies, with Ibn Umm Maktūm in charge of the prayer.[^s5.33]
+For [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], Ibn Hishām and those who followed him name Numaylah, while [[al-Wāqidī|Muḥammad b. ʿUmar]] and [[Ibn Saʿd]] name [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁. It is also said that the deputy was Abū Ruhm Kulthūm b. al-Ḥuṣayn, and some say that the Prophet ﷺ left them all as deputies, with Ibn Umm Maktūm in charge of the prayer.[^s5.33]
 
-Ibn Hishām also names Numaylah as the deputy over Madīnah when the Prophet ﷺ set out for [[Ghazwat Khaybar|Khaybar]], but the sound view is that it was Sibāʿ b. ʿUrfuṭah.[^s5.115] In his additions to the *Sīrah*, Ibn Hishām further states that the Prophet ﷺ appointed Numaylah over [[Khaybar]].[^i6.373]
+Ibn Hishām also names Numaylah as the deputy over Madīnah when the Prophet ﷺ set out for [[Ghazwat Khaybar|Khaybar]], but the sound view is that it was Sibāʿ b. ʿUrfuṭah.[^s5.115] It is also reported from Ibn Hishām's additions to the *Sīrah* that the Prophet ﷺ appointed Numaylah over [[Khaybar]].[^i6.373]
 
 ## The killing of Miqyas b. Ṣubābah
 
-Miqyas b. Ṣubābah had accepted Islam. A man of the [[al-Anṣār|Anṣār]] killed his brother Hishām by mistake, taking him for one of the enemy. Miqyas took the blood money for his brother, then killed the Anṣārī and apostatised.[^s5.225] The Prophet ﷺ declared his blood forfeit,[^i6.373] and he was among those ordered killed on the day of the Conquest and excluded from the safe-conduct.[^s5.223] On that day Numaylah, a man of Miqyas's own people, killed him.[^i6.373][^s5.225]
+Miqyas b. Ṣubābah had accepted Islam. A man of the [[al-Anṣār|Anṣār]] killed his brother Hishām by mistake, taking him for one of the enemy. Miqyas took the blood money for his brother, then killed the Anṣārī and apostatised.[^s5.225] The Prophet ﷺ declared his blood forfeit,[^i6.373] and he was among those ordered killed on the day of the Conquest and excluded from the safe-conduct.[^s5.223][^s5.225] On that day Numaylah, a man of Miqyas's own people, killed him.[^i6.373][^s5.225]
 
-Miqyas's sister composed verses on his death, among them:[^i6.374]
+Miqyas's sister composed verses on his death, among them:[^i6.373][^i6.374]
 
 > «لعمري لقد أخزى نميلة قومه ... ففجع أضياف الشتاء بمقيس»
 > "By my life, Numaylah has disgraced his people, and has stricken the guests of winter with the loss of Miqyas."
 
 ## A report under the name Numaylah
 
-Ibn Mandah cited, in the entry of Numaylah al-Kalbī, a report heard from a man called only Numaylah, described as one of the Companions. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers that this appears to be someone else.[^i6.374]
+Ibn Mandah cited, in the entry of Numaylah al-Kalbī, a report heard from a man called only Numaylah, described as one of the Companions. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers that the Numaylah of that report appears to be someone else.[^i6.374]
 
 ## References
 
