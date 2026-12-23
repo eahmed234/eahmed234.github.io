@@ -3,136 +3,125 @@ title: Muṣʿab b. ʿUmayr
 arabic: مصعب بن عمير العبدري
 aliases:
   - Mus'ab ibn Umayr
-  - Muṣʿab al-Khayr
-  - The First Ambassador
   - Abū ʿAbdillāh
   - al-Muqriʾ
+  - al-Qāriʾ
 type: person
 tags:
   - person
   - sahabi
+  - muhajir
   - martyr
   - badri
   - ambassador
   - abd_al_dar
   - uhud
   - unverified
-birth: ~38 BH (585 CE, Makkah)
-death: 15 Shawwāl 3 AH (625 CE, martyred at Uḥud, aged ~40; buried at the foot of Mount Uḥud)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 185–188; vol. 4, pp. 40, 92, 183, 206–207, 230); [[al-Iṣābah]] (vol. 6, p. 98, no. 8020; vol. 8, p. 163)"
+name: Muṣʿab b. ʿUmayr
+kunya: Abū ʿAbdillāh
+lineage: Muṣʿab b. ʿUmayr b. Hāshim b. ʿAbd Manāf b. ʿAbd al-Dār b. Quṣayy b. Kilāb
+nisbah: al-ʿAbdarī al-Qurashī
+siblings:
+  - Abū ʿAzīz b. ʿUmayr
+  - Umm Shaybah bint ʿUmayr
+spouse: Ḥamnah bint Jaḥsh
+children: Zaynab bint Muṣʿab
+death: Killed on the day of [[Ghazwat Uḥud|Uḥud]]
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (6:98, no. 8020); [[Subul al-Hudā war-Rashād|Subul al-Hudā]] (3:197–199; 4:219)"
 ---
 
-# Muṣʿab b. ʿUmayr (مصعب بن عمير العبدري) ﵁
-*Abū ʿAbdillāh al-ʿAbdarī al-Qurashī — Muṣʿab al-Khayr, Safīr al-Islām (The First Ambassador of Islam), Standard-Bearer of Badr and Uḥud*
+# Muṣʿab b. ʿUmayr (مصعب بن عمير) ﵁
+*Abū ʿAbdillāh al-ʿAbdarī: early Muslim, teacher of the Qurʾān in Madīnah before the hijrah, and banner-bearer at Uḥud*
 
-> [!NOTE] Classical Scholarly Provenance
-> This biography is anchored in ***[[Subul al-Hudā war-Rashād]]*** by **[[al-Ṣāliḥī]]** (Vol. 3, pp. 185–188; Vol. 4, pp. 40, 92, 183, 206–207, 230) and ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*** by **[[Ibn Ḥajar al-ʿAsqalānī]]** (Vol. 6, p. 98, entry no. 8020; Vol. 8, p. 163).
+Muṣʿab b. ʿUmayr b. Hāshim b. ʿAbd Manāf b. ʿAbd al-Dār b. Quṣayy b. Kilāb al-ʿAbdarī ﵁, whose kunyah was Abū ʿAbdillāh, was one of the foremost to accept Islam.[^i6.98] The Prophet ﷺ sent him to [[al-Madīnah al-Munawwarah|Madīnah]] before the [[al-Hijrah ilā al-Madīnah|hijrah]] to teach its people the Qurʾān and Islam.[^s3.197] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and was killed at [[Ghazwat Uḥud|Uḥud]] while carrying the banner.[^i6.98]
 
----
+## Islam and persecution
 
-## 1. Lineage, Youth, and Dramatic Conversion
+As a youth in [[Makkah al-Mukarramah|Makkah]] he was, as [[Saʿd b. Abī Waqqāṣ]] ﵁ described him, the most pampered young man in the city.[^i6.98] He accepted Islam early, while the Prophet ﷺ was in [[Dār al-Arqam]], and concealed it for fear of his mother and his people. When [[ʿUthmān b. Ṭalḥah]] came to know of it and told his family, they bound him.[^i6.98] He remained confined until he fled with those who emigrated to [[al-Hijrah ilā al-Ḥabashah|al-Ḥabashah]] in the first emigration.[^i6.98] He is named among those who later returned,[^s2.368] and it is said that he was the first to emigrate to [[Abyssinia|al-Ḥabashah]].[^s2.405] After returning to Makkah he emigrated to Madīnah.[^i6.98]
 
-### Patrilineal and Maternal Descent
-- **Full Name**: Muṣʿab b. ʿUmayr b. Hāshim b. ʿAbd Manāf b. ʿAbd al-Dār b. Quṣayy b. Kilāb al-Qurashī al-ʿAbdarī (*Subul al-Hudā*, 3:185; 4:92; *al-Iṣābah*, 6:98).
-- **Kunya**: Abū ʿAbdillāh (*al-Iṣābah*, 6:98).
-- **Clan**: [[Banū ʿAbd al-Dār]], the noble Quraysh clan traditionally charged with the guardianship of the Kaʿbah keys (*sidānah*) and custody of the battle standard (*liwāʾ*).
-- **Mother**: Khunās bint Mālik b. al-Maḍrab al-ʿAmiriyyah, a woman of extraordinary affluence and forceful authority (*Subul al-Hudā*, 3:185).
+The Prophet ﷺ once saw him and wept at the ease in which he had lived and what he had come to; the chain of this report has some weakness.[^i6.98b]
 
-### The Pampered Youth of Makkah
-In pre-Islamic Makkah, Muṣʿab was universally celebrated as the most handsome, pampered, and elegantly attired youth in the city (*al-Iṣābah*, 6:98). Saʿd b. Abī Waqqāṣ ﵁ recounted:
-> *"Muṣʿab b. ʿUmayr was the most indulged youth in Makkah, and the most generously provisioned by his parents."* (*al-Iṣābah*, 6:98).
+## Mission to Madīnah
 
-His mother adorned him in luxurious Yemeni garments, scented him with the most exquisite Arabian fragrances, and gave him footwear of the finest leather (*Haḍramī* sandals). His scent lingered in the streets of Makkah long after he had passed (*Subul al-Hudā*, 3:185).
+When the twelve men of the [[al-Anṣār|Anṣār]] who had [[Bayʿat al-ʿAqabah al-Ūlā|pledged at al-ʿAqabah]] left, the Prophet ﷺ sent Muṣʿab with them. He was to teach them to recite the Qurʾān, teach them Islam and instruct them in the religion, and in Madīnah he was called *al-muqriʾ* and *al-qāriʾ*, the teacher of recitation and the reciter. He lodged with [[Asʿad b. Zurārah]] ﵁.[^s3.197]
 
-### Secret Islam and Imprisonment
-Upon learning of the Prophetic message, Muṣʿab slipped secretly into **[[Dār al-Arqam]]**, listened to the Messenger of Allāh ﷺ, and embraced Islam (*al-Iṣābah*, 6:98). He concealed his conversion fearing the wrath of his mother and clan, praying in private. 
+Asʿad took him into a walled garden of Banū Ẓafar, where men who had accepted Islam gathered to them.[^s3.198] [[Saʿd b. Muʿādh]] and [[Usayd b. Ḥuḍayr]], then the two chiefs of [[Banū ʿAbd al-Ashhal]] and both polytheists, heard of it, and Saʿd sent Usayd to drive the two men off. Usayd took his spear, stood over them reviling, and told them to leave if they valued their lives. Muṣʿab asked him: "Will you not sit and listen? If you are pleased with a matter, accept it, and if you dislike it, what you dislike will be kept from you." Usayd agreed that this was fair. Muṣʿab spoke to him of Islam and recited the Qurʾān to him.[^s3.198] Usayd washed, pronounced the testimony of truth and prayed two rakʿahs.[^s3.199]
 
-However, ʿUthmān b. Ṭalḥah al-ʿAbdarī caught sight of him praying and informed his mother and kin. They seized him and locked him in shackles inside their home (*al-Iṣābah*, 6:98). He remained imprisoned until the first migration to Abyssinia, when he managed to slip past his guards and joined the believers across the Red Sea in **[[al-Hijrah ilā al-Ḥabashah]]** (*Subul al-Hudā*, 3:185; *al-Iṣābah*, 6:98). 
+Usayd then sent Saʿd to them, telling him that Banū Ḥārithah had gone out to kill Asʿad. Saʿd came in anger. Muṣʿab made him the same offer; Saʿd planted his spear, sat, heard the Qurʾān, and accepted Islam. He went to his clan and declared that the speech of their men and women was forbidden to him until they believed in Allāh and His Messenger. By evening every man and woman of Banū ʿAbd al-Ashhal was Muslim, except al-Uṣayrim ʿAmr b. Thābit, who delayed until Uḥud. Saʿd and Muṣʿab then stayed at Asʿad's lodging, calling people to Islam, until no quarter of the Anṣār was without Muslim men and women, except those of Banū Umayyah b. Zayd, Khaṭmah, Wāʾil and Wāqif.[^s3.199]
 
-When he eventually returned to Makkah, the opulent garments and perfumes were gone; he wore only coarse, patched sheepskins. Seeing his transformation from royal luxury to ascetic hardship for the sake of Allāh, the Prophet ﷺ wept, and conferred upon him the noble title **«مُصْعَبُ الْخَيْرِ»** (*Muṣʿab al-Khayr* — Muṣʿab the Good) (*Subul al-Hudā*, 3:185; *al-Iṣābah*, 6:98).
+He and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ were the first emigrants to come to the people of Madīnah, before the Prophet ﷺ arrived, and the two of them taught the people to recite.[^bukh3924][^bukh3925] In the brotherhood the Prophet ﷺ established, he is paired in one report with Saʿd b. Abī Waqqāṣ, while Sunayd pairs him with [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁.[^s3.363][^s3.365]
 
----
+## Badr
 
-## 2. Marital Network and Kinship
+The Prophet ﷺ gave Muṣʿab a white banner for the expedition to Badr,[^s4.24] and on the morning of the battle, while arranging the ranks, gave him his standard, which Muṣʿab carried forward to the place where he was ordered to set it.[^s4.33]
 
-- **Marriage to Ḥamnah bint Jaḥsh**: Muṣʿab married **Ḥamnah bint Jaḥsh** al-Asadiyyah, daughter of Umaymah bint ʿAbd al-Muṭṭalib (paternal aunt of the Prophet ﷺ) and sister of the Mother of the Believers Zaynab bint Jaḥsh and ʿAbdullāh b. Jaḥsh.
-- **Daughter**: She bore him **Zaynab bint Muṣʿab b. ʿUmayr** (*al-Iṣābah*, 8:163).
-- After Muṣʿab’s martyrdom at Uḥud, Ḥamnah bint Jaḥsh was married to **[[Ṭalḥah b. ʿUbaydillāh]]** ﵁, bearing him Muḥammad b. Ṭalḥah (al-Sajjād) and ʿImrān b. Ṭalḥah.
+His full brother Abū ʿAzīz b. ʿUmayr was among the captives. Muṣʿab passed him while a man of the Anṣār was taking him, and told the man to hold him fast, since his mother was a woman of means who might ransom him. When Abū ʿAzīz protested, Muṣʿab answered: "He is my brother, not you." Their mother paid four thousand dirhams for him.[^s4.66]
 
----
+## Uḥud
 
-## 3. The First Ambassador of Islam to Yathrib
+Before setting out for Uḥud the Prophet ﷺ gave the banner of the [[al-Muhājirūn|Muhājirūn]] to [[ʿAlī b. Abī Ṭālib]] ﵁.[^s4.186] On learning that Ṭalḥah b. Abī Ṭalḥah carried the banner of the polytheists, he said, "We have more right to be faithful than they," took the banner from ʿAlī and gave it to Muṣʿab.[^s4.190] When Ibn Qamiʾah made for the Messenger of Allāh ﷺ, Muṣʿab and [[Nusaybah bint Kaʿb|Umm ʿUmārah]] ﵂ stood in his way.[^s4.201]
 
-Following **[[Bayʿat al-ʿAqabah al-Ūlā]]** (the First Pledge of al-ʿAqabah, 12th year of Prophethood), the twelve representatives from Yathrib requested an instructor to teach them the recitation of the Qurʾān and the tenets of Islam. The Prophet ﷺ dispatched Muṣʿab b. ʿUmayr as the **First Ambassador of Islam** (*Safīr al-Islām*) (*Subul al-Hudā*, 3:185; *al-Iṣābah*, 6:98). In Yathrib, he was revered by the early Muslims as **«الْمُقْرِئُ»** (*al-Muqriʾ* — The Quranic Reciter).
+According to Muḥammad b. Shuraḥbīl al-ʿAbdarī, Muṣʿab's right hand was cut off while he carried the banner, and he took it in his left, saying, "Muḥammad is only a messenger; messengers have passed away before him" (Q 3:144). When his left hand was cut off too, he bent over the banner and held it to his chest with his upper arms, repeating the words, until he was killed and it fell. The verse had not yet been revealed that day; it was revealed afterwards.[^s4.219] Another account, from Saʿīd b. al-Musayyab and ʿUrwah, is that when [[Ubayy b. Khalaf]] rode up seeking the Prophet ﷺ, Muṣʿab faced him, shielding the Prophet with his own body, and Ubayy killed him.[^s4.208]
 
-### Residence with Asʿad b. Zurārah and the First Jumuʿah
-Muṣʿab took up residence in the home of **[[Asʿad b. Zurārah]]** ﵁, chieftain of Banū al-Najjār (*Subul al-Hudā*, 3:185). Under the guidance of the Prophet's instructions, Muṣʿab and Asʿad established the very first Friday communal prayer (**Jumuʿah**) in Islamic history at Naqīʿ al-Khaḍamāt in the territory of Banū Bayāḍah, gathering forty believers before the Prophet's migration (*Subul al-Hudā*, 3:185).
+It is reported that when Muṣʿab was killed an angel in his form took the banner.[^s4.205] The Prophet ﷺ kept saying, "Forward, Muṣʿab," until the angel turned and said, "I am not Muṣʿab," and he knew that it was an angel sent to support him.[^s4.206]
 
-### Conversion of Usayd b. Ḥuḍayr and Saʿd b. Muʿādh
-As the message spread, the paramount chieftains of the Banū ʿAbd al-Ashhal clan of the Aws, **[[Usayd b. Ḥuḍayr]]** ﵁ and **[[Saʿd b. Muʿādh]]** ﵁, became alarmed (*Subul al-Hudā*, 3:186–188). 
+### Burial
 
-Usayd seized his spear, confronted Muṣʿab and Asʿad in an orchard, and threatened them fiercely: *"What brings you to our quarter to seduce our weak-minded folk? Leave us if you value your lives!"* 
+The Prophet ﷺ passed by Muṣʿab lying slain, stood over him, prayed for him and recited: "Among the believers are men who were true to what they pledged to Allāh" ([[Sūrat al-Aḥzāb|Q 33:23]]). He then said: "I saw you in Makkah when there was no one there with a finer garment or more beautiful locks than you."[^s4.226]
 
-Muṣʿab responded with legendary composure, gentleness, and wisdom:
-> «أَوَ تَقْعُدُ فَتَسْمَعَ؟ فَإِنْ رَضِيتَ أَمْرًا قَبِلْتَهُ، وَإِنْ كَرِهْتَهُ كُفَّ عَنْكَ مَا تَكْرَهُ»
-> *"Will you not sit and listen? If you are pleased with our matter, accept it; and if you dislike it, we shall withhold from you that which you despise!"* (*Subul al-Hudā*, 3:186).
+Muṣʿab left nothing but a woollen wrap (*namirah*).[^bukh4047] [[Khabbāb b. al-Aratt|Khabbāb]] ﵁ said that nothing could be found to shroud him in except a cloak: when it covered his head his feet showed, and when it covered his feet his head showed. The Prophet ﷺ ordered them to cover his head and put *idhkhir* over his feet.[^bukh1276] Khabbāb named him among those who emigrated seeking the face of Allāh and died without having consumed anything of their reward.[^bukh1276] [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, on being brought food while fasting, recalled that Muṣʿab, "who was better than I", had been killed and shrouded in a cloak, and wept until he left the food.[^bukh1275]
 
-Usayd planted his spear, sat, and listened as Muṣʿab recited the Qurʾān. His countenance illuminated with faith, and he embraced Islam immediately. Usayd then sent Saʿd b. Muʿādh under a pretext; Muṣʿab repeated the same gentle invitation, reciting the opening of Sūrat al-Zukhruf. Saʿd's heart opened to faith; he strode to his clan and proclaimed: *"O Banū ʿAbd al-Ashhal! How do you know me among you?"* They replied: *"Our master and our superior in judgement!"* He declared: *"Then the speech of your men and women is forbidden to me until you believe in Allāh and His Messenger!"* Before nightfall, every household of Banū ʿAbd al-Ashhal embraced Islam (*Subul al-Hudā*, 3:187–188).
+## Family
 
-Through Muṣʿab's wisdom, Yathrib was completely opened without a single drop of blood, preparing the city for **[[al-Hijrah ilā al-Madīnah]]**.
+His full brother was Abū ʿAzīz,[^s4.66] and his sister was Umm Shaybah bint ʿUmayr.[^s5.139] He was married to Ḥamnah bint Jaḥsh. Their daughter Zaynab was his only child to leave descendants. Ṭalḥah married Ḥamnah after him.[^i8.163] Zaynab lived long after the Prophet ﷺ and married ʿAbdullāh b. ʿAbdillāh b. Abī Umayyah al-Makhzūmī, to whom she bore children.[^i8.163]
 
----
+When the army returned from Uḥud, Ḥamnah met the Prophet ﷺ. She bore the news of her uncle and her brother steadily, but on hearing that her husband had been killed she cried out and wailed. The Prophet ﷺ remarked that a woman's husband holds a place with her. She explained that she had remembered his children's being orphaned, and he prayed that Allāh would give her and her children a good successor to him.[^s4.227][^s4.228]
 
-## 4. Standard-Bearer of the Armies of Islam
+## The first Friday prayer in Madīnah
 
-As a scion of [[Banū ʿAbd al-Dār]]—the traditional custodians of the war standard in Quraysh—the Prophet ﷺ honored Muṣʿab by bestowing upon him the supreme military banner of the Muslims in the early engagements:
-- **At Badr (2 AH)**: Entrusted with the grand white standard (*al-liwāʾ al-aʿẓam*) of the Messenger of Allāh ﷺ at **[[Ghazwat Badr al-Kubrā]]**, leading the Muhājirūn into victory (*Subul al-Hudā*, 4:40, 92; *al-Iṣābah*, 6:98).
-- **At Uḥud (3 AH)**: Entrusted again with the supreme standard of the Muslim army at **[[Ghazwat Uḥud]]** (*Subul al-Hudā*, 4:183, 206; *al-Iṣābah*, 6:98).
+In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ, unable to hold the Friday prayer in Makkah, wrote to Muṣʿab to gather the people for it, and Muṣʿab was the first to do so until the Prophet ﷺ came to Madīnah. One of the narrators in its chain is accused of forgery.[^s3.334] The known form of the report that the Prophet ﷺ wrote to Muṣʿab is *mursal* (lacking the Companion in its chain).[^s3.334] In a report from [[Kaʿb b. Mālik]], graded sound by Ibn Khuzaymah and others, the first to lead the Friday prayer in Madīnah was Asʿad b. Zurārah.[^s3.334]
 
----
+## Disputes
 
-## 5. Heroic Last Stand & Martyrdom at Uḥud (3 AH)
+- **When he was sent.** [[Ibn Isḥāq]] has Muṣʿab leave with the twelve; in another report of his, Muṣʿab was sent when they wrote asking for him. [[Mūsā b. ʿUqbah]] also has the latter, but makes the second occasion the first. Al-Bayhaqī judged Ibn Isḥāq's account the fuller.[^s3.197]
+- **The banner on the road to Badr.** [[Ibn Saʿd]] states that the banner of the Muhājirūn was with Muṣʿab. Abū al-Fatḥ objected that in the known account Saʿd b. Muʿādh was guarding the Prophet's shelter that day and the banner of the Muhājirūn was in ʿAlī's hand; [[al-Ṣāliḥī]] answers that the shelter was at Badr, whereas Ibn Saʿd was speaking of the road.[^s4.24]
 
-When the Muslim archers abandoned their posts and the Makkan cavalry under Khālid b. al-Walīd encircled the Muslim rear, chaos ensued, and the rumor spread that the Prophet ﷺ had been killed (*Subul al-Hudā*, 4:206). 
+## References
 
-Muṣʿab stood firm like an unyielding mountain, planting his feet and hoisting the banner high into the air to rally the believers and draw the entire fury of the enemy upon himself, thereby shielding the Messenger of Allāh ﷺ (*Subul al-Hudā*, 4:206).
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
 
-### The Severing of Hands and the Quranic Anthem
-The polytheist knight **Ibn Qamīʾah** charged Muṣʿab on horseback, striking off his right hand. Muṣʿab immediately seized the standard with his left hand, defiantly proclaiming:
-> «وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ»
-> *"Muḥammad is not but a messenger; other messengers have passed away before him!"* (Qurʾān 3:144; *Subul al-Hudā*, 4:206).
-
-Ibn Qamīʾah struck again, severing his left hand. Muṣʿab knelt and clamped the standard against his chest with his bleeding upper arms, continuing to recite the same divine verse, until Ibn Qamīʾah pierced his breast with a lance, martyring him upon the field (*Subul al-Hudā*, 4:206–207). 
-
-When Muṣʿab fell, an angel descended in the likeness of Muṣʿab, took up the standard, and fought until the end of the day (*Subul al-Hudā*, 4:207).
-
----
-
-## 6. The Shroud of Idhkhir & Prophetic Tears
-
-Following the cessation of combat, the Messenger of Allāh ﷺ searched the field and found Muṣʿab lying face down in the blood and dust (*Subul al-Hudā*, 4:230; *al-Iṣābah*, 6:98). 
-
-The Muslims found nothing to shroud him in except a single short, coarse mantle (*namirah* or *burdah*) (*Subul al-Hudā*, 4:230; *al-Iṣābah*, 6:98). When they pulled the cloth over his head, his feet remained exposed; and when they pulled it over his feet, his head remained bare. 
-
-The Prophet ﷺ wept until his tears flowed upon the dust, recalling Muṣʿab’s days of incomparable elegance in Makkah, and instructed:
-> «غَطُّوا بِهَا رَأْسَهُ، وَاجْعَلُوا عَلَى رِجْلَيْهِ شَيْئًا مِنَ الْإِذْخِرِ»
-> *"Cover his head with the cloth, and place over his feet some sweet-rush grass (idhkhir)!"* (*Ṣaḥīḥ al-Bukhārī*, no. 1276; *Subul al-Hudā*, 4:230; *al-Iṣābah*, 6:98).
-
-Standing over the body of his beloved ambassador, the Messenger of Allāh ﷺ recited the divine tribute:
-> «مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ ۖ فَمِنْهُمْ مَنْ قَضَىٰ نَحْبَهُ وَمِنْهُمْ مَنْ يَنْتَظِرُ ۖ وَمَا بَدَّلُوا تَبْدِيلًا»
-> *"Among the believers are men true to what they promised Allāh: among them is he who has fulfilled his vow, and among them is he who awaits, and they have not altered in the least!"* (Qurʾān 33:23; *Subul al-Hudā*, 4:230).
-
-The Prophet ﷺ then turned to the Companions and declared:
-> *"The Messenger of Allāh bears witness that you are martyrs in the sight of Allāh on the Day of Resurrection! Visit them, greet them with peace, for by Him in Whose Hand is my soul, no one greets them with peace until the Day of Resurrection except that they return the greeting!"* (*Subul al-Hudā*, 4:230).
-
----
-
-## 7. Primary Source Citations
-1. **[[al-Ṣāliḥī]]**, Shams al-Dīn Muḥammad b. Yūsuf. *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād]]*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993:
-   - *Deputation to Madīnah & First Jumuʿah*: Vol. 3, pp. 185–188.
-   - *Standard-bearer at Badr*: Vol. 4, pp. 40, 92.
-   - *Standard-bearer at Uḥud & Martyrdom*: Vol. 4, pp. 183, 206–207.
-   - *Shroud of Idhkhir & Burial*: Vol. 4, p. 230.
-2. **[[Ibn Ḥajar al-ʿAsqalānī]]**. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995:
-   - *Biography, Youth, & Martyrdom*: Vol. 6, p. 98, entry no. 8020.
-   - *Daughter Zaynab bint Muṣʿab*: Vol. 8, p. 163, entry no. 11255.
+[^i6.98]: *al-Iṣābah*, no. 8020 (6:98), from Abū ʿUmar, Ibn Isḥāq and others.
+[^i6.98b]: *al-Iṣābah*, no. 8020 (6:98), from al-Tirmidhī, from ʿAlī.
+[^i8.163]: *al-Iṣābah*, no. 11255 (8:163), from al-Zubayr b. Bakkār and Ibn al-Athīr.
+[^bukh1275]: *Ṣaḥīḥ al-Bukhārī*, no. 1275.
+[^bukh1276]: *Ṣaḥīḥ al-Bukhārī*, no. 1276.
+[^bukh3924]: *Ṣaḥīḥ al-Bukhārī*, no. 3924.
+[^bukh3925]: *Ṣaḥīḥ al-Bukhārī*, no. 3925.
+[^bukh4047]: *Ṣaḥīḥ al-Bukhārī*, no. 4047.
+[^s2.368]: *Subul al-Hudā*, 2:368.
+[^s2.405]: *Subul al-Hudā*, 2:405.
+[^s3.197]: *Subul al-Hudā*, 3:197, from Ibn Isḥāq and Mūsā b. ʿUqbah.
+[^s3.198]: *Subul al-Hudā*, 3:198, from Ibn Isḥāq.
+[^s3.199]: *Subul al-Hudā*, 3:199, from Ibn Isḥāq.
+[^s3.334]: *Subul al-Hudā*, 3:334.
+[^s3.363]: *Subul al-Hudā*, 3:363.
+[^s3.365]: *Subul al-Hudā*, 3:365.
+[^s4.24]: *Subul al-Hudā*, 4:24.
+[^s4.33]: *Subul al-Hudā*, 4:33.
+[^s4.66]: *Subul al-Hudā*, 4:66.
+[^s4.186]: *Subul al-Hudā*, 4:186.
+[^s4.190]: *Subul al-Hudā*, 4:190.
+[^s4.201]: *Subul al-Hudā*, 4:201.
+[^s4.205]: *Subul al-Hudā*, 4:205, from al-Wāqidī.
+[^s4.206]: *Subul al-Hudā*, 4:206, from Ibn Saʿd.
+[^s4.208]: *Subul al-Hudā*, 4:208, from al-Bayhaqī and Abū Nuʿaym.
+[^s4.219]: *Subul al-Hudā*, 4:219, from Ibn Saʿd.
+[^s4.226]: *Subul al-Hudā*, 4:226, from al-Ḥākim, al-Bayhaqī and Ibn Mardawayh.
+[^s4.227]: *Subul al-Hudā*, 4:227.
+[^s4.228]: *Subul al-Hudā*, 4:228.
+[^s5.139]: *Subul al-Hudā*, 5:139.
