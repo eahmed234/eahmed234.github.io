@@ -1698,3 +1698,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.76.08 — «فبلغ ذلك عبد الله، فقدم فأسلم» may still be Saʿīd b. ʿAbd al-Raḥmān's report or Ibn Ḥajar's own; reading taken: stated without attributing it to either
 - 2026-12-23 · ledger · I4.77.01 — the print has «إني لمعتذر إليك من النبي … أسديت», where «من الذي» would be expected; reading taken: "what I did", and the hemistich is not to be quoted in Arabic
 - 2026-12-23 · verify · S5.251.01 — *Subul* prints «أحذ» ("scant"), *al-Iṣābah* 4:76 «أجد», in Ḥassān's verse; reading taken: the note translates "meagre", after *al-Iṣābah*, and does not quote the Arabic
+
+## ʿUtbān b. Mālik
+- 2026-12-23 · rewrite · S3.272.05 — «وهو آخذ بزمام راحلته» does not say whether ʿUtbān or Nawfal held the rein and spoke; reading taken: "one holding the rein", neither named
+- 2026-12-23 · rewrite · S3.272.04 / S4.110.20 — *Subul* vocalises the name ʿItbān (kasrah), while the file name is "ʿUtbān"; reading taken: file name kept, ʿItbān given as a vocalisation and alias

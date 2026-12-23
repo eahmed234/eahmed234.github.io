@@ -3,6 +3,7 @@ title: ʿUtbān b. Mālik
 arabic: عتبان بن مالك
 aliases:
   - Itban ibn Malik
+  - ʿItbān b. Mālik
   - ʿUtbān b. Mālik al-Sālimī
 type: person
 tags:
@@ -12,51 +13,72 @@ tags:
   - khazraji
   - badri
   - unverified
-lineage: "Banū Sālim b. ʿAwf ([[al-Khazraj]])"
-role: "Badri veteran, Chieftain and Imam of Banū Sālim, Brother-in-faith to ʿUmar b. al-Khaṭṭāb"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 272, 363, 365; vol. 4, p. 110; vol. 8, p. 303); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 4, pp. 358–359, entry 5412; vol. 8, p. 305, entry 11717)"
+lineage: "ʿUtbān b. Mālik b. ʿAmr b. al-ʿAjlān b. Zayd b. Ghanm b. Sālim b. ʿAwf b. ʿAmr b. ʿAwf b. [[al-Khazraj]]"
+clan: "Banū Sālim"
+role: "Prayer leader of Banū Sālim"
+spouse: "Laylā bint Riʾāb"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+death: "In the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], in old age"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:358–359, no. 5412)"
 ---
 
 # ʿUtbān b. Mālik (عتبان بن مالك) ﵁
-*Chieftain and Imam of Banū Sālim — Badri Veteran and Brother-in-Faith to al-Fārūq*
+*Prayer leader of Banū Sālim, in whose house the Prophet ﷺ prayed*
 
-## 1. Lineage, Clan Affiliation & Household
-ʿUtbān b. Mālik was a paramount chieftain and imam of the Banū Sālim clan of [[al-Khazraj]]:
-- **Full Ancestral Chain**: ʿUtbān b. Mālik b. ʿAmr b. al-ʿAjlān b. Zayd b. Ghanam b. Sālim b. ʿAwf b. ʿAmr b. ʿAwf b. al-Khazraj al-Anṣārī al-Khazrajī al-Sālimī (*al-Iṣābah*, 4:358–359, entry 5412).
-- **Vocalization**: The initial letter *ʿayn* is vocalized with a kasrah (*ʿUtbān*), as explicitly noted by classical biographers (*Subul al-Hudā*, 3:272; 4:110; *al-Iṣābah*, 4:358).
-- **Marriage and Kinship**: He was married to Laylā bint Riʾāb b. Ḥunayf al-Anṣāriyyah of the Banū ʿAwf clan of the Khazraj (*al-Iṣābah*, 8:305, entry 11717).
-- **Clan Leadership**: ʿUtbān served as the appointed prayer imam and spokesman for the clan of Banū Sālim b. ʿAwf in their ancestral district (*al-Iṣābah*, 4:359).
+ʿUtbān b. Mālik ﵁ was a Companion of the [[al-Anṣār|Anṣār]] from Banū Sālim of [[al-Khazraj]] and the prayer leader of his people.[^i4.358][^i4.359] He is counted among those who were present at [[Ghazwat Badr al-Kubrā|Badr]].[^bukh425] He is remembered for asking the Prophet ﷺ, when his sight failed, to pray in his house so that he could take the spot as a place of prayer.[^bukh425]
 
-## 2. Welcoming the Prophet ﷺ upon the Hijrah
-When the Messenger of Allāh [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ arrived in Yathrib during the **[[al-Hijrah ilā al-Madīnah|Hijrah]]** in Rabīʿ al-Awwal, joy swept across the oasis (*Subul al-Hudā*, 3:272). As the Prophet's mount traversed the quarters of the Anṣār, each clan sought the honor of hosting the Messenger of Allāh ﷺ (*Subul al-Hudā*, 3:272).
+## Lineage and family
 
-When he reached the quarter of Banū Sālim, ʿUtbān b. Mālik alongside Nawfal b. ʿAbdillāh b. Mālik b. al-ʿAjlān stepped forward and seized the reins of the Prophet's camel *al-Qaṣwāʾ*, declaring (*Subul al-Hudā*, 3:272):
-> «يَا رَسُولَ اللَّهِ، انْزِلْ فِينَا، فَإِنَّ فِينَا الْعَدَدَ وَالْعَشِيرَةَ وَالْحَلْقَةَ، وَنَحْنُ أَصْحَابُ الْفَضَاءِ وَالْحَدَائِقِ وَالدَّرَكِ!»
-> *"O Messenger of Allāh! Encamp among us, for among us is strength of numbers, noble lineage, and armour, and we possess open grounds, date groves, and the power to defend you!"*
+He was ʿUtbān b. Mālik b. ʿAmr b. al-ʿAjlān b. Zayd b. Ghanm b. Sālim b. ʿAwf b. ʿAmr b. ʿAwf b. al-Khazraj, al-Anṣārī al-Khazrajī al-Sālimī.[^i4.358][^i4.359] His name is also vocalised with a *kasrah* on its first letter, ʿItbān.[^s4.110] His wife was Laylā bint Riʾāb b. Ḥunayf al-Anṣāriyyah, of Banū ʿAwf b. al-Khazraj.[^i8.305]
 
-The Messenger of Allāh ﷺ smiled upon them with affection and replied (*Subul al-Hudā*, 3:272):
-> «خَلُّوا سَبِيلَهَا فَإِنَّهَا مَأْمُورَةٌ»
-> *"Release her reins, for she is divinely commanded!"*
+## In Madīnah
 
-## 3. The Fraternal Pact with ʿUmar b. al-Khaṭṭāb
-When the Prophet ﷺ established the historic bond of brotherhood (**[[al-Muʾākhāh]]**) between the Emigrants and the Helpers, he paired ʿUtbān b. Mālik in brotherhood with **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ (*Subul al-Hudā*, 3:363, 365; *al-Iṣābah*, 4:359).
+When the Prophet ﷺ passed Banū Sālim on his arrival in [[al-Madīnah al-Munawwarah|Madīnah]], ʿUtbān and Nawfal b. ʿAbdillāh b. Mālik b. al-ʿAjlān rose to him. One holding the rein of the Prophet's ﷺ mount asked him to stay among them, for they had numbers, kin and arms. The Prophet ﷺ smiled and said: «خلوا سبيلها فإنها مأمورة» ("Let her go her way, for she is under command").[^s3.272]
 
-This brotherhood formed the basis of an intellectual and spiritual partnership: ʿUmar and an Anṣārī companion (identified in numerous transmissions as ʿUtbān or his kinsman) alternated days attending the company of the Messenger of Allāh ﷺ. When ʿUmar attended, he returned at evening to teach ʿUtbān the latest revelations, legal rulings, and prophetic instructions; and when ʿUtbān attended, he did the same for ʿUmar (*Subul al-Hudā*, 3:365).
+The Prophet ﷺ made brotherhood between him and [[ʿUmar b. al-Khaṭṭāb]] ﵁.[^i4.359][^s3.363]
 
-## 4. Military Service and Badri Precedence
-- **Battle of Badr (2 AH)**: ʿUtbān b. Mālik marched in the ranks of the Muslim army and fought at **[[Ghazwat Badr al-Kubrā]]** (*Subul al-Hudā*, 4:110). He is affirmed as a Badri veteran by the vast consensus of scholars (*badriyy ʿinda al-jumhūr*), documented in the authoritative canonical registers of Ahl Badr (*Subul al-Hudā*, 4:110; *al-Iṣābah*, 4:359).
-- **Subsequent Campaigns**: He witnessed **[[Ghazwat Uḥud]]**, the defense of the ditch during **[[Ghazwat al-Khandaq]]**, and the subsequent major campaigns alongside the Prophet ﷺ (*al-Iṣābah*, 4:359).
+[[Abū Saʿīd al-Khudrī]] ﵁ related that he went out with the Prophet ﷺ to Qubāʾ on a Monday, and that among Banū Sālim the Prophet ﷺ stopped at ʿUtbān's door and called him. ʿUtbān came out trailing his lower garment, and the Prophet ﷺ said: "We have hurried the man." ʿUtbān asked what was due from a man who was hurried away from his wife before emitting, and the Prophet ﷺ answered: «إنما الماء من الماء» ("Water is only from water", that is, the bath is due for emission).[^musl343] [[Abū Hurayrah]] ﵁ narrated from the Prophet ﷺ that the bath is obligatory after intercourse, in one version "even if he does not emit".[^musl348]
 
-## 5. The Establishment of the Muṣallā in his Home
-In his later years, ʿUtbān suffered from failing eyesight. Seasonal flash-floods in the valley of Wādī Baṭḥān frequently severed the path between his dwelling and the congregational mosque of Banū Sālim, preventing him from leading his people in prayer (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 8:303).
+## The prayer in his house
 
-He conveyed a message to the Messenger of Allāh ﷺ requesting that he visit his residence and pray in a specific quarter of his home, which ʿUtbān could consecrate as a regular place of prayer (*muṣallā*) (*al-Iṣābah*, 4:359). The Prophet ﷺ came the following morning accompanied by **[[Abū Bakr al-Ṣiddīq]]** ﵁, entered his dwelling, and inquired where ʿUtbān desired the prayer to be performed. The Prophet ﷺ stood, the household formed ranks behind him, and he led them in a two-rakʿah morning prayer (*ṣallā fī baytihi subḥat al-ḍuḥā*), sanctifying the location (*Subul al-Hudā*, 8:303; *al-Iṣābah*, 4:359).
+ʿUtbān came to the Prophet ﷺ and said that his sight had weakened. He led his people in prayer, but when the rains came the valley between him and them flowed and he could not reach their mosque. He asked the Prophet ﷺ to come and pray in his house, so that he could take the spot as a place of prayer, and the Prophet ﷺ replied that he would, if Allāh willed.[^bukh425] In other reports ʿUtbān led his people while blind.[^bukh667]
 
-## 6. Demise & Legacy
-ʿUtbān b. Mālik lived to an advanced age in Madīnah, venerated as a senior Badri elder of the Anṣār. He passed away in Madīnah during the caliphate of Muʿāwiyah b. Abī Sufyān (*al-Iṣābah*, 4:359).
+In the morning, when the day had risen high, the Prophet ﷺ came with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. He did not sit down on entering until he had asked where ʿUtbān wished him to pray. ʿUtbān pointed to a side of the house; the Prophet ﷺ said the *takbīr*, they stood in rows behind him, and he prayed two *rakʿahs*.[^bukh425] The prayer he offered in ʿUtbān's house was the voluntary mid-morning prayer (*ḍuḥā*).[^s8.303]
 
----
+They kept him for a dish of *khazīrah* they had prepared, and a number of men of the quarter gathered in the house. One asked where [[Mālik b. al-Dukhshum|Mālik b. al-Dukhshun]] was, and another answered that he was a hypocrite who did not love Allāh and His Messenger. The Prophet ﷺ said: "Do not say that. Do you not see that he has said 'There is no god but Allāh', seeking by it the face of Allāh?" The men said that they saw his attention and goodwill going to the hypocrites. The Prophet ﷺ said: "Allāh has forbidden to the Fire whoever says 'There is no god but Allāh', seeking by it the face of Allāh."[^bukh425]
+
+## His narration
+
+His ḥadīth is in the two Ṣaḥīḥs, narrated from him by Anas, Maḥmūd b. al-Rabīʿ and others.[^i4.359] [[Anas b. Mālik]] ﵁ heard this account from Maḥmūd, admired it and told his son to write it down.[^musl33] al-Ḥuṣayn b. Muḥammad al-Anṣārī, one of the leading men of Banū Sālim, confirmed Maḥmūd's report when Ibn Shihāb asked him about it.[^bukh425]
+
+Maḥmūd later related it on the expedition in the land of the Romans, under Yazīd b. Muʿāwiyah, in which [[Abū Ayyūb al-Anṣārī]] ﵁ died. Abū Ayyūb rejected it, saying he did not think the Prophet ﷺ had ever said it. On returning to Madīnah, Maḥmūd found ʿUtbān an old blind man, still leading his people in prayer, and ʿUtbān told him the ḥadīth as he had the first time.[^bukh1186]
+
+## Death
+
+He died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], having grown old.[^i4.359]
+
+## Disputed points
+
+Most authorities count him among the people of Badr, but [[Ibn Isḥāq]] did not name him among them.[^i4.359] The reports of [[al-Bukhārī]] and [[Muslim]] on the prayer in his house describe him as one of the Anṣār who were present at Badr,[^bukh425][^musl33] and he is in the list of those who attended it.[^s4.110]
 
 ## References
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993, vol. 3, pp. 272, 363, 365; vol. 4, p. 110; vol. 8, p. 303.
-2. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995, vol. 4, pp. 358–359 (entry 5412); vol. 8, p. 305 (entry 11717).
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh425]: *Ṣaḥīḥ al-Bukhārī*, no. 425.
+[^bukh667]: *Ṣaḥīḥ al-Bukhārī*, no. 667.
+[^bukh1186]: *Ṣaḥīḥ al-Bukhārī*, no. 1186.
+[^musl33]: *Ṣaḥīḥ Muslim*, no. 33.
+[^musl343]: *Ṣaḥīḥ Muslim*, no. 343.
+[^musl348]: *Ṣaḥīḥ Muslim*, no. 348.
+[^i4.358]: *al-Iṣābah*, no. 5412 (4:358).
+[^i4.359]: *al-Iṣābah*, no. 5412 (4:359); the brotherhood from Ibn Saʿd.
+[^i8.305]: *al-Iṣābah*, no. 11717 (8:305), from Ibn Ḥabīb.
+[^s3.272]: *Subul al-Hudā*, 3:272.
+[^s3.363]: *Subul al-Hudā*, 3:363.
+[^s4.110]: *Subul al-Hudā*, 4:110.
+[^s8.303]: *Subul al-Hudā*, 8:303, from Aḥmad, with the narrators of the Ṣaḥīḥ.
