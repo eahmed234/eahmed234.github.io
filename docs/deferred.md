@@ -947,4 +947,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.101.06 — the print «وأم فاطمة» beside «أم أبيه»; reading taken: Fāṭimah herself, the father's mother, was daughter of ʿĀʾidh
 - 2026-12-22 · rewrite · S6.99.14 — who killed Qirfah; reading taken: the note says he was killed and names no killer
 - 2026-12-22 · verify · I4.197.02 — whether the account of the two camels is still al-Ṭabarī from Ibn Isḥāq or Ibn Ḥajar's own; reading taken: stated with no speaker named
-- 2026-12-22 · verify · I8.186.01 — Salmā bint Mālik b. Ḥudhayfah (captured, freed by ʿĀʾishah) beside the captured daughter of Mālik b. Ḥudhayfah given to Ḥazn (S6.99.12, S6.100.04); reading taken: the note does not identify the two, and reports only the doubt over the swords
+- 2026-12-22 · verify · I8.186.01 — Salmā bint Mālik b. Ḥudhayfah (captured, freed by ʿĀʾishah) beside the captured daughter of Mālik b. Ḥudhayfah given to Ḥazn (S6.99.12, S6.100.04); reading taken: the note does not identify the two; it reports the doubt over the swords and that Salmā was captured and freed by ʿĀʾishah
