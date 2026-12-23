@@ -1260,4 +1260,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Jahl (ʿAmr b. Hishām)
 - 2026-12-23 · ledger · S4.51.11 — the report from *al-Shifāʾ* has Abū Jahl cut off Muʿawwidh b. ʿAfrāʾ's hand, while S4.50.11 has ʿIkrimah strike Muʿādh b. ʿAmr's arm; reading taken: both kept, each with its own report
 - 2026-12-23 · ledger · S10.255.01 — the report of Hind b. Khadījah names only «أبي الحكم»; reading taken: not identified with Abū Jahl
+- 2026-12-23 · rewrite · S4.79 — the pages cited date Badr to 17 Ramaḍān without stating the year; reading taken: no `2-ah` tag and no year in the note
 - 2026-12-23 · ledger · K3141.11 — whether «سلبه لمعاذ بن عمرو بن الجموح» is the Prophet's ﷺ speech or the narrator's; reading taken: the spoils went to Muʿādh b. ʿAmr, no speaker named

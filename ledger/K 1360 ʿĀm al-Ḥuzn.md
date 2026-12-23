@@ -2,7 +2,7 @@
 
 - pages read: K 1360, 3856, 3883, 3885 (each report in full).
 - taḥqīq: none.
-- feeds: ʿĀm al-Ḥuzn
+- feeds: ʿĀm al-Ḥuzn, Abū Jahl (ʿAmr b. Hishām)
 - skipped: isnāds; the chapter headings and other matter printed after K 1360 and K 3885.
 - unsettled: none.
 
