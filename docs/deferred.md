@@ -931,3 +931,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Dūmat al-Jandal
 - 2026-12-22 · ledger · S4.342.11 — «وهم مغربون» is vocalised but not explained; reading taken: the word left untranslated (*mugharribūn*), its referent unstated
 - 2026-12-22 · ledger · S4.342.13 — «وفر باقيهم» has no clear referent; reading taken: "the rest of them fled", without saying who
+
+## Wafd Kindah
+- 2026-12-22 · ledger · S6.402.04 — the print has «مكثّفة», the gharīb «كفّفوها»; reading taken: "bordered with silk", as the gharīb has it
+- 2026-12-22 · ledger · S6.403.02 — «ويسمّونه» in the list of collectors is unclear; reading taken: left out of the list
+- 2026-12-22 · ledger · S6.403.02 — «ولوددت أن يشبع القوم»; reading taken: "I would have wished that the people be sated", no "instead of him" added
+- 2026-12-22 · ledger · S6.403.10 — the gharīb prints «لا نفقوا»; reading taken: «لا نقفوا», as in the narrative
+- 2026-12-22 · ledger · S6.403.11 — al-Qādisiyyah and Jalūlāʾ are glossed but not named in the narrative; reading taken: not for use in the note
