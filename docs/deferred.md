@@ -1249,3 +1249,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S10.97.05 — the print has «وإني كنت نبيا», against «وإن كنت نبيا» (S4.70.36); reading taken: "though I am a prophet"
 - 2026-12-23 · ledger · B9.670.01 / S5.250.05 — Islam on the day of the Conquest, or later at al-Jiʿrānah; reading taken: both reported, not reconciled
 - 2026-12-23 · ledger · I4.361.02 — «في خلافة» names no caliph; reading taken: none named
+- 2026-12-23 · rewrite · I4.107.02 / I7.59.09 — which son obtained Suhayl's safety at the Conquest; reading taken: ʿAbdullāh, with "it is also said of Abū Jandal" in the disputed points
