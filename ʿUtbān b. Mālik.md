@@ -18,7 +18,7 @@ clan: "Banū Sālim"
 role: "Prayer leader of Banū Sālim"
 spouse: "Laylā bint Riʾāb"
 battles:
-  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Badr al-Kubrā|Badr]] (by the majority; Ibn Isḥāq did not name him)"
 death: "In the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], in old age"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:358–359, no. 5412)"
 ---
@@ -26,7 +26,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:358–359, no. 
 # ʿUtbān b. Mālik (عتبان بن مالك) ﵁
 *Prayer leader of Banū Sālim, in whose house the Prophet ﷺ prayed*
 
-ʿUtbān b. Mālik ﵁ was a Companion of the [[al-Anṣār|Anṣār]] from Banū Sālim of [[al-Khazraj]] and the prayer leader of his people.[^i4.358][^i4.359] He is counted among those who were present at [[Ghazwat Badr al-Kubrā|Badr]].[^bukh425] He is remembered for asking the Prophet ﷺ, when his sight failed, to pray in his house so that he could take the spot as a place of prayer.[^bukh425]
+ʿUtbān b. Mālik ﵁ was a Companion of the [[al-Anṣār|Anṣār]] from Banū Sālim of [[al-Khazraj]] and the prayer leader of his people.[^i4.358][^i4.359] Most authorities count him among those who were present at [[Ghazwat Badr al-Kubrā|Badr]].[^i4.359] He is remembered for asking the Prophet ﷺ, when his sight failed, to pray in his house so that he could take the spot as a place of prayer.[^bukh425]
 
 ## Lineage and family
 
@@ -38,15 +38,15 @@ When the Prophet ﷺ passed Banū Sālim on his arrival in [[al-Madīnah al-Muna
 
 The Prophet ﷺ made brotherhood between him and [[ʿUmar b. al-Khaṭṭāb]] ﵁.[^i4.359][^s3.363]
 
-[[Abū Saʿīd al-Khudrī]] ﵁ related that he went out with the Prophet ﷺ to Qubāʾ on a Monday, and that among Banū Sālim the Prophet ﷺ stopped at ʿUtbān's door and called him. ʿUtbān came out trailing his lower garment, and the Prophet ﷺ said: "We have hurried the man." ʿUtbān asked what was due from a man who was hurried away from his wife before emitting, and the Prophet ﷺ answered: «إنما الماء من الماء» ("Water is only from water", that is, the bath is due for emission).[^musl343] [[Abū Hurayrah]] ﵁ narrated from the Prophet ﷺ that the bath is obligatory after intercourse, in one version "even if he does not emit".[^musl348]
+[[Abū Saʿīd al-Khudrī]] ﵁ related that he went out with the Prophet ﷺ to Qubāʾ on a Monday, and that among Banū Sālim the Prophet ﷺ stopped at ʿUtbān's door and called him. ʿUtbān came out trailing his lower garment, and the Prophet ﷺ said: "We have hurried the man." ʿUtbān asked what was due from a man who was hurried away from his wife before emitting, and the Prophet ﷺ answered: «إنما الماء من الماء» ("Water is only from water").[^musl343] [[Abū Hurayrah]] ﵁ narrated from the Prophet ﷺ that the bath is obligatory after intercourse, in one version "even if he does not emit".[^musl348]
 
 ## The prayer in his house
 
-ʿUtbān came to the Prophet ﷺ and said that his sight had weakened. He led his people in prayer, but when the rains came the valley between him and them flowed and he could not reach their mosque. He asked the Prophet ﷺ to come and pray in his house, so that he could take the spot as a place of prayer, and the Prophet ﷺ replied that he would, if Allāh willed.[^bukh425] In other reports ʿUtbān led his people while blind.[^bukh667]
+ʿUtbān came to the Prophet ﷺ and said that his sight had weakened. He led his people in prayer, but when the rains came the valley between him and them flowed and he could not reach their mosque. He asked the Prophet ﷺ to come and pray in his house, so that he could take the spot as a place of prayer, and the Prophet ﷺ replied that he would, if Allāh willed.[^bukh425] In another report he sent word to the Prophet ﷺ with this request.[^musl33] He used to lead his people in prayer while blind.[^bukh667]
 
-In the morning, when the day had risen high, the Prophet ﷺ came with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. He did not sit down on entering until he had asked where ʿUtbān wished him to pray. ʿUtbān pointed to a side of the house; the Prophet ﷺ said the *takbīr*, they stood in rows behind him, and he prayed two *rakʿahs*.[^bukh425] The prayer he offered in ʿUtbān's house was the voluntary mid-morning prayer (*ḍuḥā*).[^s8.303]
+In the morning, when the day had risen high, the Prophet ﷺ came with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. He did not sit down on entering until he had asked where ʿUtbān wished him to pray. ʿUtbān pointed to a side of the house; the Prophet ﷺ said the *takbīr*, they stood in rows behind him, and he prayed two *rakʿahs*.[^bukh425] ʿUtbān also reported that the Prophet ﷺ prayed the voluntary mid-morning prayer (*ḍuḥā*) in his house.[^s8.303]
 
-They kept him for a dish of *khazīrah* they had prepared, and a number of men of the quarter gathered in the house. One asked where [[Mālik b. al-Dukhshum|Mālik b. al-Dukhshun]] was, and another answered that he was a hypocrite who did not love Allāh and His Messenger. The Prophet ﷺ said: "Do not say that. Do you not see that he has said 'There is no god but Allāh', seeking by it the face of Allāh?" The men said that they saw his attention and goodwill going to the hypocrites. The Prophet ﷺ said: "Allāh has forbidden to the Fire whoever says 'There is no god but Allāh', seeking by it the face of Allāh."[^bukh425]
+They kept him for a dish of *khazīrah* they had prepared, and a number of men of the quarter gathered in the house. One asked where [[Mālik b. al-Dukhshum|Mālik b. al-Dukhshun]] was, and some answered that he was a hypocrite who did not love Allāh and His Messenger. The Prophet ﷺ said: "Do not say that. Do you not see that he has said 'There is no god but Allāh', seeking by it the face of Allāh?" The answer came that Allāh and His Messenger knew best, but that they saw his attention and goodwill going to the hypocrites. The Prophet ﷺ said: "Allāh has forbidden to the Fire whoever says 'There is no god but Allāh', seeking by it the face of Allāh."[^bukh425]
 
 ## His narration
 
@@ -60,7 +60,7 @@ He died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], having 
 
 ## Disputed points
 
-Most authorities count him among the people of Badr, but [[Ibn Isḥāq]] did not name him among them.[^i4.359] The reports of [[al-Bukhārī]] and [[Muslim]] on the prayer in his house describe him as one of the Anṣār who were present at Badr,[^bukh425][^musl33] and he is in the list of those who attended it.[^s4.110]
+Most authorities count him among the people of Badr, but [[Ibn Isḥāq]] did not name him among them.[^i4.359] Maḥmūd b. al-Rabīʿ described him as one of the Anṣār who were present at Badr,[^bukh425][^musl33] and he is in the list of those who attended it.[^s4.110]
 
 ## References
 
@@ -77,7 +77,7 @@ Most authorities count him among the people of Badr, but [[Ibn Isḥāq]] did no
 [^musl348]: *Ṣaḥīḥ Muslim*, no. 348.
 [^i4.358]: *al-Iṣābah*, no. 5412 (4:358).
 [^i4.359]: *al-Iṣābah*, no. 5412 (4:359); the brotherhood from Ibn Saʿd.
-[^i8.305]: *al-Iṣābah*, no. 11717 (8:305), from Ibn Ḥabīb.
+[^i8.305]: *al-Iṣābah*, no. 11717 (8:305).
 [^s3.272]: *Subul al-Hudā*, 3:272.
 [^s3.363]: *Subul al-Hudā*, 3:363.
 [^s4.110]: *Subul al-Hudā*, 4:110.

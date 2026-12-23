@@ -1702,3 +1702,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿUtbān b. Mālik
 - 2026-12-23 · rewrite · S3.272.05 — «وهو آخذ بزمام راحلته» does not say whether ʿUtbān or Nawfal held the rein and spoke; reading taken: "one holding the rein", neither named
 - 2026-12-23 · rewrite · S3.272.04 / S4.110.20 — *Subul* vocalises the name ʿItbān (kasrah), while the file name is "ʿUtbān"; reading taken: file name kept, ʿItbān given as a vocalisation and alias
+- 2026-12-23 · verify · I8.305.01 — «ذكرها ابن حبيب أيضا، وكانت زوج عتبان بن مالك» can be read with the marriage either inside or outside Ibn Ḥabīb's mention; reading taken: marriage stated as fact, not attributed to Ibn Ḥabīb

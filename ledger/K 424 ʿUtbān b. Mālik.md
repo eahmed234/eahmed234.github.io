@@ -80,6 +80,10 @@ Maḥmūd told it to people among whom was Abū Ayyūb, on the expedition in whi
 > أن عتبان بن مالك، وهو من أصحاب النبي صلى الله عليه وآله وسلم، ممن شهد بدرا، من الأنصار
 (Maḥmūd b. al-Rabīʿ:) ʿUtbān b. Mālik was one of the Companions of the Prophet ﷺ, of those of the Anṣār who were present at Badr.
 
+### M33.05 · matn · plain
+> فبعثت إلى رسول الله صلى الله عليه وآله وسلم أني أحب أن تأتيني فتصلي في منزلي
+(ʿUtbān, in Thābit's report from Anas:) "I sent to the Messenger of Allāh ﷺ that I would like him to come and pray in my home."
+
 ### M343.01 · matn · plain
 > خرجت مع رسول الله صلى الله عليه وآله وسلم يوم الاثنين إلى قباء. حتى إذا كنا في بني سالم وقف رسول الله صلى الله عليه وآله وسلم على باب عتبان. فصرخ به. فخرج يجر إزاره
 (Abū Saʿīd al-Khudrī:) "I went out with the Messenger of Allāh ﷺ on a Monday to Qubāʾ; when we were among Banū Sālim he stopped at ʿUtbān's door and called out to him, and he came out trailing his lower garment."
