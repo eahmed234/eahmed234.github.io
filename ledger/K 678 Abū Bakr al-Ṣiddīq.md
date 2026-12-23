@@ -7,6 +7,12 @@
 
 ## Ṣaḥīḥayn
 
+## ʿUmar on the succession (added after the blind audit)
+
+### K7218.01 · matn · plain
+> قيل لعمر»: ألا تستخلف؟ قال: إن أستخلف فقد استخلف من هو خير مني أبو بكر
+ʿUmar was asked whether he would not appoint a successor; he said: "If I appoint one, then one better than I appointed: Abū Bakr."
+
 ## Leading the prayer
 
 ### K678.01 · matn · plain

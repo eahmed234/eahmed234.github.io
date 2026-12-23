@@ -130,11 +130,11 @@ In 9 AH Abū Bakr [[Ḥajjat Abī Bakr al-Ṣiddīq|led the people in the pilgri
 
 He added that if he were to take an intimate friend (*khalīl*) he would have taken Abū Bakr, but there was the brotherhood of Islam, and that no small door was to be left open into the mosque except Abū Bakr's.[^musl2382]
 
-When Abū Bakr and ʿUmar quarrelled and ʿUmar would not forgive him, Abū Bakr came to the Prophet ﷺ, who prayed three times for Allāh to forgive him. ʿUmar then arrived, and the Prophet's ﷺ anger showed until Abū Bakr knelt and insisted that he had been the more in the wrong. The Prophet ﷺ reminded them that when they had called him a liar Abū Bakr had believed him and supported him with his person and his wealth, and asked them to leave his companion alone. Abū Bakr was not harmed after that.[^bukh3661] On another occasion his voice and ʿUmar's rose as they disagreed over whom to set over a party of [[Banū Tamīm]], and the verse "O you who believe, do not raise your voices" (al-Ḥujurāt 49:2) came down.[^bukh4845]
+When Abū Bakr and ʿUmar quarrelled and ʿUmar would not forgive him, Abū Bakr came to the Prophet ﷺ, who prayed three times for Allāh to forgive him. ʿUmar then arrived, and the Prophet's ﷺ anger showed until Abū Bakr knelt and insisted that he had been the more in the wrong. The Prophet ﷺ reminded them that when they had called him a liar Abū Bakr had believed him and supported him with his person and his wealth, and asked them to leave his companion alone. Abū Bakr was not harmed after that.[^bukh3661] On another occasion his voice and ʿUmar's rose as they disagreed over whom to set over a party of [[Banū Tamīm]],[^bukh4367] and the verse "O you who believe, do not raise your voices" (al-Ḥujurāt 49:2) came down.[^bukh4845]
 
 In the Prophet's ﷺ time the Companions ranked Abū Bakr best, then ʿUmar, then ʿUthmān.[^bukh3655] When the Prophet ﷺ told of a cow and a wolf that spoke, he said that he believed it, as did Abū Bakr and ʿUmar, although the two were not present.[^musl2388] He asked one day who was fasting, who had followed a funeral, who had fed a poor person and who had visited the sick. Abū Bakr had done all four, and the Prophet ﷺ said that these are not combined in a man but he enters Paradise.[^musl1028] He hoped that Abū Bakr would be one of those called from all the gates of Paradise,[^bukh3666] and told him that he was not of those who trail their garments out of pride when one side of his slipped.[^bukh3665] When Uḥud shook beneath the Prophet ﷺ, Abū Bakr, ʿUmar and ʿUthmān, he told it to be still, for on it were a prophet, a *ṣiddīq* and two martyrs.[^bukh3675] Other reports have it that Abū Bakr would be the first of the community to enter Paradise,[^s11.256] and, with a chain graded as free of harm, that all people would be called to account except him.[^s11.256b] A woman who asked the Prophet ﷺ what she should do if she came back and did not find him was told to go to Abū Bakr.[^musl2386]
 
-He was called *al-Awwāh* for his compassion and mercy.[^s11.258] He once learned that food brought by his slave had been earned by a charm performed in the Jāhiliyyah, and drank water and vomited until he had brought it up, saying that he had heard that the Fire was most fitting for a body grown from unlawful gain.[^s11.258] He was also among the most skilled at interpreting dreams.[^s5.98] He narrated from the Prophet ﷺ, and ʿUmar, ʿUthmān, ʿAlī, ʿAbd al-Raḥmān b. ʿAwf, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] and others narrated from him.[^i4.145]
+He was called *al-Awwāh* for his compassion and mercy.[^s11.258] He once learned that food brought by his slave had been earned by a charm performed in the Jāhiliyyah, and drank water and vomited until he had brought it up, saying that he had heard the Messenger of Allāh ﷺ say that the Fire was most fitting for a body grown from unlawful gain.[^s11.258] He was also among the most skilled at interpreting dreams.[^s5.98] He narrated from the Prophet ﷺ, and ʿUmar, ʿUthmān, ʿAlī, ʿAbd al-Raḥmān b. ʿAwf, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] and others narrated from him.[^i4.145]
 
 It is reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that the verse "My Lord, enable me to give thanks for Your favour" (al-Aḥqāf 46:15) came down about him, as did the end of Sūrat al-Layl from "As for him who gives and fears" (92:5).[^s11.257]
 
@@ -156,11 +156,11 @@ He recited, "Muḥammad is only a messenger; messengers have passed away before 
 
 ## Caliphate
 
-The [[al-Anṣār|Anṣār]] gathered at the [[Saqīfat Banī Sāʿidah|Saqīfah]] of [[Banū Sāʿidah]], and Abū Bakr went to them with ʿUmar and Abū ʿUbaydah. He acknowledged their merit but held that the Arabs would recognise the matter only for Quraysh: "We are the commanders and you are the viziers." He proposed that they pledge to ʿUmar or Abū ʿUbaydah. When the voices rose, ʿUmar asked him to stretch out his hand and pledged to him, followed by the Muhājirūn and then the Anṣār.[^bukh3668][^bukh6830] In his first sermon he said that he wished another had been spared the task for him, that he could not match the Prophet ﷺ, who was protected from Satan and received revelation, and that the people should follow him if he kept straight and set him right if he deviated.[^s11.259] When someone addressed him as *khalīfah* of Allāh, he answered that he was the *khalīfah* of the Messenger of Allāh ﷺ.[^s11.253]
+The [[al-Anṣār|Anṣār]] gathered at the [[Saqīfat Banī Sāʿidah|Saqīfah]] of [[Banū Sāʿidah]], and Abū Bakr went to them with ʿUmar and Abū ʿUbaydah. He acknowledged their merit but held that the Arabs would recognise the matter only for Quraysh: "We are the commanders and you are the viziers." He proposed that they pledge to ʿUmar or Abū ʿUbaydah. When the voices rose, ʿUmar asked him to stretch out his hand and pledged to him, followed by the Muhājirūn and then the Anṣār.[^bukh3668][^bukh6830] In his first sermon he said that he wished another had been spared the task for him, that he could not match the Prophet ﷺ, who was protected from Satan and received revelation.[^s11.259] According to another report, he addressed the people when the pledge had been given to him and told them to follow him if he kept straight and to set him right if he deviated.[^s11.258b] When someone addressed him as *khalīfah* of Allāh, he answered that he was the *khalīfah* of the Messenger of Allāh ﷺ.[^s11.253]
 
 [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ asked him for her inheritance, and he would not give her any of it, reporting that the Prophet ﷺ is not inherited from. She was angry with him and did not speak to him until she died.[^bukh4240][^s12.369] ʿAlī ﵁ had not pledged during those months. After her death he sought reconciliation, told Abū Bakr that he did not envy him but had held that he had a share in the matter, and pledged to him.[^bukh4240][^musl1759]
 
-Abū Bakr sent out the [[Sariyyat Usāmah b. Zayd|army of Usāmah]] against the opinion of all, because the Prophet ﷺ had ordered it, and fought the [[Ḥurūb al-Riddah|people of apostasy]], going out in person.[^s11.262] When ʿUmar questioned the fighting, he swore that he would fight whoever separated the prayer from the *zakāt*, and ʿUmar came to see that he was right.[^bukh1399] After many reciters of the Qurʾān were killed at al-Yamāmah, he had [[Zayd b. Thābit]] gather it into sheets, which remained with him until he died.[^bukh4986] When death came to him he made his testament to ʿUmar.[^s11.262] A client of his read the people a sheet in which Abū Bakr told them to hear and obey whoever was named in it.[^s11.259] His caliphate, according to Ibn Isḥāq, lasted two years, three months and twenty-two days.[^i4.150] See [[Khilāfat Abī Bakr al-Ṣiddīq]].
+Abū Bakr sent out the [[Sariyyat Usāmah b. Zayd|army of Usāmah]] against the opinion of all, because the Prophet ﷺ had ordered it, and fought the [[Ḥurūb al-Riddah|people of apostasy]], going out in person.[^s11.262] When ʿUmar questioned the fighting, he swore that he would fight whoever separated the prayer from the *zakāt*, and ʿUmar came to see that he was right.[^bukh1399] After many reciters of the Qurʾān were killed at al-Yamāmah, he had [[Zayd b. Thābit]] gather it into sheets, which remained with him until he died.[^bukh4986] When [[Khālid b. al-Walīd]] had finished with al-Yamāmah, Abū Bakr sent to him to march to al-ʿIrāq, and he began equipping detachments and armies to reinforce him.[^b9.511] When death came to Abū Bakr he made his testament to ʿUmar.[^s11.262] A client of his read the people a sheet in which Abū Bakr told them to hear and obey whoever was named in it.[^s11.259] ʿUmar, when he was asked whether he would not appoint a successor, answered that if he did, one better than he had done so: Abū Bakr.[^bukh7218] His caliphate, according to Ibn Isḥāq, lasted two years, three months and twenty-two days.[^i4.150] See [[Khilāfat Abī Bakr al-Ṣiddīq]].
 
 ## Family
 
@@ -180,7 +180,7 @@ He told ʿĀʾishah that since taking charge of the Muslims he had consumed none
 
 **The name ʿAtīq.** Muḥammad b. Sīrīn held that his name was ʿAtīq, while Ibn Abī Mulaykah said that his name was ʿAbdullāh and ʿAtīq a byname.[^i4.146] Al-Nawawī judges ʿAbdullāh, with ʿAtīq as a byname, the sound and well-known view.[^s11.237] ʿĀʾishah is also reported to have said that Abū Quḥāfah had three children and named them ʿAtīq, Muʿtaq and ʿUtayq, in a report with Ibn Lahīʿah in its chain.[^i4.146] Of the reasons for it, one report has the Prophet ﷺ say that whoever wished to see a man freed (*ʿatīq*) from the Fire should look at Abū Bakr.[^atiq] Others attribute it to his beauty, to his long record in good, to the nobility of his face,[^i4.146] or to there being nothing in his lineage to fault.[^i4.147] It is also said that none of his mother's children had lived, so she held him towards the House and prayed, "O Allāh, this is Your freed one from death, so grant him to me."[^i4.147]
 
-**Who was first to believe.** Ibn Isḥāq places his Islam after that of ʿAlī and [[Zayd b. Ḥārithah]]. Ibrāhīm al-Nakhaʿī said that he was the first, which [[Ibn Kathīr]] calls the well-known view of most of Ahl al-Sunnah.[^s2.302][^s2.303] The shaykhs of Yūsuf b. al-Mājishūn did not doubt it.[^i4.149] Al-Muḥibb al-Ṭabarī, following Ibn al-Ṣalāḥ, reconciles the reports: [[Khadījah bint Khuwaylid|Khadījah]] was the first of all, ʿAlī the first male, then a boy who concealed it, and Abū Bakr the first Arab man to accept Islam and declare it.[^s2.303]
+**Who was first to believe.** Ibn Isḥāq places his Islam after that of ʿAlī and [[Zayd b. Ḥārithah]]. Ibrāhīm al-Nakhaʿī said that he was the first, which [[Ibn Kathīr]] calls the well-known view of most of Ahl al-Sunnah.[^s2.302][^s2.303] The shaykhs of Yūsuf b. al-Mājishūn did not doubt it.[^i4.149] Al-Muḥibb al-Ṭabarī, following Ibn al-Ṣalāḥ, reconciles the reports: [[Khadījah bint Khuwaylid|Khadījah]] was the first of all, ʿAlī the first male, while still a boy not yet of age and concealing his Islam, and Abū Bakr the first Arab man to accept Islam and declare it.[^s2.303]
 
 **His age beside the Prophet's ﷺ.** A report has Abū Bakr tell the Prophet ﷺ that he was the older in years; this is judged very strange, the well-known view being the contrary.[^s11.251] He is also said to have been born two years and some months after the Prophet ﷺ.[^s11.251]
 
@@ -194,8 +194,10 @@ He told ʿĀʾishah that since taking charge of the Muslims he had consumed none
 2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]* (Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993).
 3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī* (al-Sulṭāniyyah edition).
 4. Muslim, *Ṣaḥīḥ Muslim*, ed. Muḥammad Fuʾād ʿAbd al-Bāqī.
+5. Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*, ed. al-Turkī.
 
 [^nasab]: *al-Iṣābah*, no. 4835 (4:144–145). The print of 4:145 has the nisbah al-Tamīmī; the lineage on the same lines runs through Taym b. Murrah.
+[^b9.511]: *al-Bidāyah wa-l-Nihāyah*, 9:511.
 [^i3.477]: *al-Iṣābah*, 3:477.
 [^i4.145]: *al-Iṣābah*, no. 4835 (4:145).
 [^i4.146]: *al-Iṣābah*, no. 4835 (4:146).
@@ -250,6 +252,7 @@ He told ʿĀʾishah that since taking charge of the Muslims he had consumed none
 [^s11.256b]: *Subul al-Hudā*, 11:256, from al-Khaṭīb.
 [^s11.257]: *Subul al-Hudā*, 11:257, from Ibn Mardawayh.
 [^s11.258]: *Subul al-Hudā*, 11:258.
+[^s11.258b]: *Subul al-Hudā*, 11:258–259, from al-Ṭabarānī.
 [^s11.259]: *Subul al-Hudā*, 11:259, from Aḥmad.
 [^s11.260]: *Subul al-Hudā*, 11:260.
 [^s11.262]: *Subul al-Hudā*, 11:262.
@@ -277,10 +280,12 @@ He told ʿĀʾishah that since taking charge of the Muslims he had consumed none
 [^bukh3905]: *Ṣaḥīḥ al-Bukhārī*, no. 3905.
 [^bukh4240]: *Ṣaḥīḥ al-Bukhārī*, no. 4240.
 [^bukh4321]: *Ṣaḥīḥ al-Bukhārī*, no. 4321.
+[^bukh4367]: *Ṣaḥīḥ al-Bukhārī*, no. 4367.
 [^bukh4845]: *Ṣaḥīḥ al-Bukhārī*, no. 4845.
 [^bukh4986]: *Ṣaḥīḥ al-Bukhārī*, no. 4986.
 [^bukh5122]: *Ṣaḥīḥ al-Bukhārī*, no. 5122.
 [^bukh6830]: *Ṣaḥīḥ al-Bukhārī*, no. 6830.
+[^bukh7218]: *Ṣaḥīḥ al-Bukhārī*, no. 7218.
 [^musl1028]: *Ṣaḥīḥ Muslim*, no. 1028.
 [^musl1751]: *Ṣaḥīḥ Muslim*, no. 1751.
 [^musl1759]: *Ṣaḥīḥ Muslim*, no. 1759.
