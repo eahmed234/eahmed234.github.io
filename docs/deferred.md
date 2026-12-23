@@ -829,3 +829,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S6.168.02 — al-Mughīrah's words are partly unclear; reading taken: only that Abū ʿUbaydah had been appointed over them
 - 2026-12-22 · rewrite · S6.172.07 — year 7 is reported with «قيل» and not expressly rejected; reading taken: no year tag (`8-ah` removed), both years in `date_hijri`
 - 2026-12-22 · verify · K 4357 heading — printed «لخم وجدام» (*dāl*); reading taken: written "Judhām"
+
+## Shaqq al-Ṣadr
+- 2026-12-22 · ledger · S1.389.02–03 — the page does not mark where the quotation "from Ṣaḥīḥ Muslim" ends, and its wording (black clot, the heart split, "beloved of Allāh") differs from M 161; reading taken: Muslim is cited only for M 161's own text, the seal and what follows are not attributed to Muslim
+- 2026-12-22 · ledger · M161.01–06 — the print gives these reports the bracketed number 161, where 162 might be expected; reading taken: cited as no. 161, as printed
+- 2026-12-22 · ledger · S1.391.07–08 — «تزيره جده» has no clear subject, and it is not clear whether the two later visits are still al-Umawī's words; reading taken: age six under al-Umawī, the visits with no speaker named
