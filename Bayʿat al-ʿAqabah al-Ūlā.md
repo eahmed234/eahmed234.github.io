@@ -3,7 +3,6 @@ title: Bayʿat al-ʿAqabah al-Ūlā
 arabic: بيعة العقبة الأولى
 aliases:
   - The First Pledge of al-Aqabah
-  - Bayʿat al-Nisāʾ (The Pledge of Faith)
 type: event
 tags:
   - event
@@ -11,99 +10,56 @@ tags:
   - pledge
   - medina
   - unverified
-date_period: "Two pilgrimage seasons: an initial meeting, then the pledge itself the following year, before fighting was made obligatory upon the Muslims"
-location: "al-ʿAqabah, near Minā"
-participants: "Twelve men of the Anṣār (per Ibn Isḥāq)"
-leader: "[[Asʿad b. Zurārah]] ﵁"
+date_period: "The pilgrimage season of the year after the first meeting, before war was made obligatory"
+location: "al-ʿAqabah"
+participants: "Twelve men of the Anṣār"
 delegate_dispatched: "[[Muṣʿab b. ʿUmayr]] ﵁"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 194–197)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 194–199)"
 ---
 
 # Bayʿat al-ʿAqabah al-Ūlā (بيعة العقبة الأولى)
-*The First Contact with the Anṣār, and the Pledge of Faith at al-ʿAqabah*
+*The pledge of the twelve men of the Anṣār at al-ʿAqabah*
 
-> [!NOTE] On the Book's Own Chapter Numbering
-> Al-Ṣāliḥī devotes **two separate chapters** to what this vault treats as a single event. His *Bāb
-> al-Khāmis* ("Fifth Chapter"), which he himself labels *"Bayʿat al-ʿAqabah al-Ūlā,"* narrates the
-> Prophet's ﷺ **initial contact** with a group of Khazraj at al-ʿAqabah. His very next chapter, the
-> *Bāb al-Sādis*, which he labels *"Bayʿat al-ʿAqabah al-Thāniyah,"* narrates the **formal pledge of
-> faith** taken the following year by twelve men — the event conventionally known, and known throughout
-> this vault, as **the First Pledge of al-ʿAqabah**. Both chapters are presented below as a single
-> narrative, since they describe one continuous episode; the book's own third stage — the much larger
-> pledge that included a commitment to armed defense — is treated separately, as
-> **[[Bayʿat al-ʿAqabah al-Thāniyah]]**.
+The First Pledge of al-ʿAqabah was given to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ by twelve men of the [[al-Anṣār|Anṣār]] at a pilgrimage season, on the terms of the "pledge of women", before war was made obligatory on them. It followed a meeting a year earlier between the Prophet ﷺ and a group of [[al-Khazraj]] at al-ʿAqabah, and after it [[Muṣʿab b. ʿUmayr]] ﵁ was sent to teach Islam in [[al-Madīnah al-Munawwarah|Madīnah]].[^s3.194][^s3.197]
 
-## 1. The First Encounter
-Al-Zuhrī, Ibn ʿUqbah, and Ibn Isḥāq relate that, wishing to make His religion manifest, Allāh brought
-the Prophet ﷺ into contact with a group of **Khazraj** at al-ʿAqabah, during one of the pilgrimage
-seasons in which he regularly presented Islam to the Arab tribes. Asking who they were, and learning
-they were allies (*mawālī*) of the Jews of Yathrib, he sat and spoke with them, calling them to Allāh,
-presenting Islam, and reciting the Qurʾān. Allāh had prepared them for this moment through their own
-Jewish neighbours, who — being People of the Book — had long told them, whenever discord arose between
-them, *"A prophet is soon to be sent; his time has drawn near; we shall follow him and destroy you as
-ʿĀd and Iram were destroyed."* Hearing the Prophet ﷺ speak, they recognized at once the very figure the
-Jews had long threatened them with, and said among themselves, *"Know, by Allāh, that this is the
-prophet the Jews have warned you of — do not let them reach him before you!"* They believed him and
-accepted what he offered them of Islam, telling him: *"You know the discord and bloodshed between us
-[the Aws and Khazraj]; we are eager for what Allāh has sent you with, and hope to strive for your cause
-— we advise you..."* (*Subul al-Hudā*, 3:194).
+## The meeting at al-ʿAqabah
+When Allāh willed to make His religion prevail, the Prophet ﷺ went out in the pilgrimage season and offered himself to the Arab tribes, as he did every season. At al-ʿAqabah he met a group of al-Khazraj, who told him that they were allies of the Jews. They sat with him, and he called them to Allāh, put Islam before them and recited the Qurʾān to them.[^s3.194]
 
-## 2. The Pledge Itself
-The following year, **twelve men** of the Anṣār came at the pilgrimage season and pledged themselves to
-the Prophet ﷺ on **the pledge of women** (*bayʿat al-nisāʾ*) — that is, **before fighting had been made
-obligatory upon them**. Ibn Isḥāq names them: **Asʿad b. Zurārah**, Dhakwān b. ʿAbd Qays al-Zurqī,
-**ʿUbādah b. al-Ṣāmit**, al-ʿAbbās b. ʿUbādah b. Naḍlah, Quṭbah b. ʿĀmir b. Ḥadīdah, ʿUqbah b. ʿĀmir b.
-Nābī, ʿAwf b. al-Ḥārith b. Rifāʿah, ʿUwaym b. Sāʿidah, Mālik b. al-Tayyihān [Abū al-Haytham], Muʿawwidh
-b. al-Ḥārith (ʿAwf's brother), and Yazīd b. Thaʿlabah Abū ʿAbd al-Raḥmān al-Balawī, their ally
-(*Subul al-Hudā*, 3:197).
+They were idolaters, while the Jews who lived with them in their land were people of scripture and knowledge. When a quarrel arose between them, the Jews would say that a prophet was about to be sent, whom they would follow, and with him kill them as ʿĀd and Iram had been killed. On hearing the Prophet ﷺ the men told one another that this was the prophet with whom the Jews threatened them, and that the Jews must not reach him first. They believed him and accepted Islam. Speaking of the discord and bloodshed among their people, they hoped that Allāh would unite them, and appointed to meet him at the season of the following year. They returned home as believers.[^s3.194] This meeting was in Rajab.[^s3.194]
 
-**ʿUbādah b. al-Ṣāmit** ﵁ himself transmits the pledge's exact terms:
+According to one report of [[Ibn Isḥāq]] they were six: [[Asʿad b. Zurārah]] ﵁, ʿAwf b. al-Ḥārith (Ibn ʿAfrāʾ), Rāfiʿ b. Mālik, Quṭbah b. ʿĀmir, ʿUqbah b. ʿĀmir b. Nābī and Jābir b. ʿAbdillāh b. Riʾāb.[^s3.194][^s3.195] Ibn al-Kalbī held that Rāfiʿ was the first of the Anṣār to accept Islam.[^s3.195]
 
-> «بَايَعْنَا رَسُولَ اللَّهِ صلى الله عليه وآله وسلم بَيْعَةَ النِّسَاءِ وَذَلِكَ قَبْلَ أَنْ تُفْتَرَضَ عَلَيْنَا الْحَرْبُ، عَلَى أَلَّا نُشْرِكَ بِاللَّهِ شَيْئًا، وَلَا نَسْرِقَ، وَلَا نَزْنِيَ، وَلَا نَقْتُلَ أَوْلَادَنَا، وَلَا نَأْتِيَ بِبُهْتَانٍ نَفْتَرِيهِ مِنْ بَيْنِ أَيْدِينَا وَأَرْجُلِنَا، وَلَا نَعْصِيَهُ فِي مَعْرُوفٍ»
-> *"We pledged allegiance to the Messenger of Allāh ﷺ on the pledge of women — this before fighting had
-> been made obligatory upon us — that we would not associate anything with Allāh, would not steal,
-> would not commit adultery, would not kill our children, would not fabricate slander we invent between
-> our hands and feet, and would not disobey him in what is right."*
+## The pledge of the twelve
+The following year twelve men of the Anṣār came to the season and pledged themselves to the Prophet ﷺ. Those named are Asʿad b. Zurārah, Dhakwān b. ʿAbd Qays al-Zuraqī, [[ʿUbādah b. al-Ṣāmit]], al-ʿAbbās b. ʿUbādah b. Naḍlah, Quṭbah b. ʿĀmir, ʿUqbah b. ʿĀmir, ʿAwf b. al-Ḥārith and his brother [[Muʿawwidh b. ʿAfrāʾ|Muʿawwidh b. al-Ḥārith]], ʿUwaym b. Sāʿidah, Mālik b. al-Tayyihān, and their ally Yazīd b. Thaʿlabah Abū ʿAbd al-Raḥmān al-Balawī ﵃.[^s3.197]
 
-He continued: *"He said: 'Whoever among you fulfils this, his reward is with Allāh'"* — in another
-wording, *"his is Paradise"* — *"and whoever commits any of it and is punished for it in this world,
-that is an expiation and a purification for him; and whoever commits any of it and Allāh conceals it,
-his matter rests with Allāh — if He wills, He punishes, and if He wills, He forgives. So we pledged to
-him on that"* (*Subul al-Hudā*, 3:197).
+ʿUbādah ﵁ reported that the Prophet ﷺ took the pledge from them as he took it from women.[^musl1709] With a band of his Companions around him, he called on them to pledge that they would associate nothing with Allāh, not steal, not commit fornication, not kill their children, bring no slander that they invented, and not disobey him in what is right. He who kept the pledge would have his reward with Allāh. He who committed any of these acts and was punished for it in this world would have that as his expiation. He who committed one and was concealed by Allāh would have his affair rest with Allāh, who would punish or pardon him as He willed. ʿUbādah pledged himself on these terms.[^bukh3892] In another wording the reward of those who kept it was Paradise, and ʿUbādah said that this was before war had been made obligatory on them.[^s3.197]
 
-## 3. The Dispatch of Muṣʿab b. ʿUmayr
-When the delegation departed, the Prophet ﷺ sent **[[Muṣʿab b. ʿUmayr]]** ﵁ with them (*Subul al-Hudā*,
-3:197).
+The "pledge of women" means that these terms agreed with the pledge of women as it was later revealed in the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s3.197]
 
-## 4. Sold to Islam by a Poem in the Night
-Ibn Abī al-Dunyā, al-Kharāʾiṭī, al-Bayhaqī, and Ibn ʿAsākir preserve a striking omen from these months:
-Quraysh heard a voice calling out by night atop **Abū Qubays**, *"If the two Saʿds accept Islam,
-Muḥammad will awaken in Makkah fearing no opponent's contrariety!"* — and debated the next morning
-which "two Saʿds" were meant. A second night, the voice specified: *"O Saʿd, Saʿd of the Aws, be a
-helper! And O Saʿd, Saʿd of the Khazraj, be resolute! Answer the caller to guidance, and hope from
-Allāh a lofty station in the Gardens of Eternity — for Allāh's reward for the seeker of guidance is
-Gardens of Paradise, luxuriant."* Quraysh concluded this meant **Saʿd b. Muʿādh** and **Saʿd b.
-ʿUbādah** (*Subul al-Hudā*, 3:198).
+## The mission of Muṣʿab b. ʿUmayr
+When the men left, the Prophet ﷺ sent Muṣʿab b. ʿUmayr with them, ordering him to teach them the Qurʾān and Islam and to instruct them in the religion. In Madīnah he was called *al-muqriʾ* and *al-qāriʾ*, the teacher and reciter of the Qurʾān. He lodged with Asʿad b. Zurārah; [[al-Aws]] disliked that some of them should lead others in prayer.[^s3.197] It is also mentioned that Asʿad was the first to lead the Companions in the Friday prayer before the Prophet's ﷺ emigration.[^s3.197]
 
-## 5. The Conversion of Saʿd b. Muʿādh and Usayd b. Ḥuḍayr
-**Asʿad b. Zurārah** brought **Muṣʿab b. ʿUmayr** into the territory of Banū ʿAbd al-Ashhal and Banū
-Ẓafar, where believers gathered around them. **[[Saʿd b. Muʿādh]]** and **[[Usayd b. Ḥuḍayr]]** —
-Asʿad's own maternal cousin and Usayd, then both chiefs of Banū ʿAbd al-Ashhal and both still
-polytheists — heard of the pair's presence and were troubled that they had come to weaken the resolve
-of the clan's own weaker members. Saʿd told Usayd: *"Go to these two men who have come to our
-dwellings to make fools of our weak, and rebuke them"* — setting in motion the conversation that would
-end, within the same encounter, in both chieftains' acceptance of Islam (*Subul al-Hudā*, 3:198). See
-**[[Saʿd b. Muʿādh]]** and **[[Usayd b. Ḥuḍayr]]** for the fuller episode.
+Asʿad took Muṣʿab to the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓafar.[^s3.198] After the chiefs [[Saʿd b. Muʿādh]] and [[Usayd b. Ḥuḍayr]] ﵄ accepted Islam, every man and woman of Banū ʿAbd al-Ashhal had become Muslim by evening, except [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim]] ʿAmr b. Thābit, who delayed until [[Ghazwat Uḥud|Uḥud]]. The preaching went on until there were Muslim men and women in every quarter of the Anṣār except those of Banū Umayyah b. Zayd, Khaṭmah, Wāʾil and Wāqif.[^s3.199] A larger pledge followed, [[Bayʿat al-ʿAqabah al-Thāniyah]].[^s3.201]
 
-## 6. What Follows
-Through Muṣʿab's mission and the growing circle of Anṣārī converts, Yathrib was prepared to receive
-the Prophet ﷺ. The following year brought the far larger commitment of
-**[[Bayʿat al-ʿAqabah al-Thāniyah]]**, which included a pledge of armed defense.
+## Differing reports
+The name "the First Pledge of al-ʿAqabah" is used here for the pledge of the twelve. Al-Ṣāliḥī gives that title to the meeting of the year before, calls the pledge of the twelve the second, and calls the larger pledge the third.[^s3.194][^s3.197][^s3.201]
 
-## 7. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, p. 194 (the initial encounter with the Khazraj at
-   al-ʿAqabah).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 3, p. 197 (the pledge of the twelve, its exact wording, and the
-   dispatch of Muṣʿab b. ʿUmayr).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 3, p. 198 (the omen of the two Saʿds; the conversion of Saʿd b.
-   Muʿādh and Usayd b. Ḥuḍayr).
+In Jarīr b. Ḥāzim's report from Ibn Isḥāq, Muʿādh b. ʿAfrāʾ takes the place of ʿUqbah b. ʿĀmir among the first group. [[Mūsā b. ʿUqbah]], from al-Zuhrī from ʿUrwah, says that they were eight, and names among them Muʿādh b. ʿAfrāʾ, Dhakwān, ʿUbādah, Yazīd b. Thaʿlabah, Abū al-Haytham b. al-Tayyihān and ʿUwaym b. Sāʿidah.[^s3.195]
+
+In another report of Ibn Isḥāq the Prophet ﷺ sent Muṣʿab only when the Anṣār wrote asking for him. Mūsā b. ʿUqbah also says this, but makes the second occasion the first. Al-Bayhaqī judged Ibn Isḥāq's account the fuller.[^s3.197]
+
+As to the place, al-Muḥibb al-Ṭabarī thought it apparently the ʿAqabah after which the Jamrah is named. Near it, on the left of the road from [[Makkah al-Mukarramah|Makkah]] to [[Minā]], is a ravine with a mosque on raised ground that the Makkans knew as the Mosque of the Pledge, and he allowed that *al-ʿaqabah* might mean that rise. Another authority stated firmly that it is the ʿAqabah of the Jamrah.[^s3.195]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^s3.194]: *Subul al-Hudā*, 3:194, from al-Zuhrī, Ibn ʿUqbah and Ibn Isḥāq.
+[^s3.195]: *Subul al-Hudā*, 3:195.
+[^s3.197]: *Subul al-Hudā*, 3:197, mainly from Ibn Isḥāq; ʿUbādah's report in al-Bayhaqī's wording, also in al-Bukhārī and Muslim.
+[^s3.198]: *Subul al-Hudā*, 3:198, from Ibn Isḥāq.
+[^s3.199]: *Subul al-Hudā*, 3:199, from Ibn Isḥāq.
+[^s3.201]: *Subul al-Hudā*, 3:201.
+[^bukh3892]: *Ṣaḥīḥ al-Bukhārī*, no. 3892.
+[^musl1709]: *Ṣaḥīḥ Muslim*, no. 1709.

@@ -1023,3 +1023,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.468.17 — print «أبي أن يخرج» for «أبى»; reading taken: ʿUqbah refused to go out
 - 2026-12-23 · rewrite · S2.319.03 / S2.320.07 — 2:319 makes ʿUmar the fortieth at Dār al-Arqam, while 2:320 holds that he accepted Islam after the first hijrah; reading taken: the count of forty as stated in the narrative, the dating under "Dates and differing reports"
 - 2026-12-23 · verify · S2.414.14 — print «وقال المطعم … إلى الصحيفة», evidently «وقام»; reading taken: al-Muṭʿim went to tear it
+
+## Bayʿat al-ʿAqabah al-Ūlā
+- 2026-12-23 · rewrite · S3.195.02 — Mūsā b. ʿUqbah's group is said to be eight but six names are printed; reading taken: "eight, and names among them" the six
+- 2026-12-23 · rewrite · S3.197.02 — twelve men are stated but eleven names are printed; reading taken: "Those named are", no name supplied
+- 2026-12-23 · rewrite · K3892.02 / M1709.01 — neither report states the date of the pledge it quotes; reading taken: tied to the pledge of the twelve, as S3.197.03 does
+- 2026-12-23 · rewrite · S3.194.04 / S3.197.02 — the first meeting is dated both to the pilgrimage season and to Rajab; reading taken: both stated as printed
