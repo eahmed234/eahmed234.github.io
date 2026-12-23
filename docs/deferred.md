@@ -1328,3 +1328,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S3.226.01 / I1.697.03 — ʿAyyāsh is called the brother of Abū Jahl and al-Ḥārith by their mother, while al-Iṣābah names al-Ḥārith's mother Fāṭimah bint al-Walīd; reading taken: each is stated as its page has it
 - 2026-12-23 · rewrite · I1.698.13 / I8.379.02 — al-Zubayr says al-Ḥārith left only his son ʿAbd al-Raḥmān, though a daughter Umm Ḥakīm is named; reading taken: the statement is given as al-Zubayr's, and the daughter is recorded
 - 2026-12-23 · verify · I1.698.14 / I4.361.101 — al-Zubayr's report names the girl married to ʿAbd al-Raḥmān Nājiyah bint ʿUtbah b. Sahl (1:698) and Fākhitah bint ʿUtbah b. Suhayl (4:361); reading taken: both names are given
+
+## Bashīr b. Saʿd
+- 2026-12-23 · ledger · S12.313.01 — *Subul* prints «بشر بن سعد أبو النعمان بن بشير»; reading taken: Bishr [sc. Bashīr], identified by the kunyah
+- 2026-12-23 · ledger · B9.538.02 — «أول من أسلم من الأنصار» is given with «يقال»; reading taken: "it is said"
