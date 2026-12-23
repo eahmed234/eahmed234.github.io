@@ -959,3 +959,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.198.07 — elliptical «سمي سواع بن شيث بن آدم»; reading taken: quoted as printed
 - 2026-12-22 · ledger · S6.198.09 — whether the Ruhāṭ sentence is still al-Jawharī's; reading taken: stated with no speaker named
 - 2026-12-22 · rewrite · S6.198.07 — how the naming after Suwāʿ b. Shīth stands beside K4920's names of righteous men of Nūḥ's people; reading taken: both given, the first as "the name is also connected with", neither preferred
+
+## Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak
+- 2026-12-22 · ledger · S6.97.03 — print «يهود خبير»; reading taken: Khaybar, as the same paragraph prints it
+- 2026-12-22 · ledger · S6.97.08 — sense of the closing «ويقومون عليهم»; reading taken: left untranslated
+- 2026-12-22 · ledger · S6.97.16 — sense of «فهربوا في جمعهم»; reading taken: "fled in their company"
+- 2026-12-22 · ledger · S6.97.24 — which figure al-Sayyid calls correct; reading taken: Ibn Saʿd's six nights, which the remark directly follows
