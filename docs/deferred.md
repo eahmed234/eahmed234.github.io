@@ -1603,3 +1603,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAdī b. Ḥātim al-Ṭāʾī
 - 2026-12-23 · ledger · I4.389.02 — who had said «إني لأرجو الله أن يجعل يده في يدي» is not named; reading taken: "He had said before that", with no name supplied
 - 2026-12-23 · ledger · I4.390.04 — the print has «ثمان وسنتين» for the year of his death; reading taken: sixty-eight, as a slip for «وستين»
+- 2026-12-23 · ledger · S6.376.09 — «فأخذوا عمي وناسا»: paternal uncle, or a slip for «عمتي»; reading taken: not to be built on
+- 2026-12-23 · ledger · S6.379.01 — death «سنة تسع أو ثمان وستين» (also S6.379.01's two ages); reading taken: both years and both ages given as alternatives
+- 2026-12-23 · ledger · S2.210.01 — the editors' «وفد في شعبان سنة سبع» against «سنة تسع» (6:378); reading taken: year nine, the editors' figure not used
+- 2026-12-23 · ledger · B10.553.02 — his eye put out at Ṣiffīn (*al-Bidāyah*) against al-Jamal (*Subul* 2:210 n. 1, taḥqīq); reading taken: both reported as they stand
