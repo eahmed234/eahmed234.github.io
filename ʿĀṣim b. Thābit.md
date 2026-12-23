@@ -50,7 +50,7 @@ At [[Ghazwat Uḥud|Uḥud]] the banner of the polytheists passed to Musāfiʿ b
 
 ## The expedition of al-Rajīʿ
 
-In Ṣafar of year 3 AH[^s6.39] the Prophet ﷺ sent ten men as spies and made ʿĀṣim their commander.[^bukh3989] According to another report, men of ʿAḍal and al-Qārah had asked for Companions to teach them the Qurʾān and Islam, and the Prophet ﷺ sent seven men with them.[^s6.40]
+In Ṣafar of year 3 AH[^s6.39] the Prophet ﷺ sent ten men as spies and made ʿĀṣim their commander.[^bukh3989] According to another report, Banū Liḥyān paid men of ʿAḍal and al-Qārah to ask the Prophet ﷺ for Companions, meaning to kill whom they wished of them and take them to Quraysh in Makkah for a price. The men came professing Islam and asked for Companions to teach them the Qurʾān and Islam, and the Prophet ﷺ sent seven men with them.[^s6.40]
 
 Between ʿUsfān and [[Makkah al-Mukarramah|Makkah]], Banū Liḥyān, a clan of [[Banū Hudhayl|Hudhayl]], pursued the party with close to a hundred archers. ʿĀṣim and his companions took refuge on a height and were surrounded. Their pursuers promised to kill none of them if they came down, but ʿĀṣim answered: "As for me, I will not come down under the protection of an unbeliever. O Allāh, inform Your Prophet of us."[^bukh4086] In another report he also prayed: "O Allāh, I am protecting Your religion for You today, so protect my flesh."[^s6.40] The archers shot him dead, along with others of the party.[^bukh4086] The Prophet ﷺ told his Companions their news on the day they were struck.[^bukh3989] Those who then surrendered included [[Khubayb b. ʿAdī]] ﵁, who was later sold in Makkah and put to death.[^bukh4086]
 
