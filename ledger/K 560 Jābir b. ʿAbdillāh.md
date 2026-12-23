@@ -1,6 +1,6 @@
 # Jābir b. ʿAbdillāh — *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*, coverage reports
 
-- pages read: K 560, 1244, 1351, 2296, 3891, 4051, 4052, 4053, 4101, 4154, 4577, 4899; M 1616, 2505.
+- pages read: K 560, 1244, 1351, 2296, 3891, 4051, 4052, 4053, 4101, 4154, 4577, 4899, 5367; M 1616, 2505.
 - taḥqīq: none taken.
 - feeds: Jābir b. ʿAbdillāh
 - skipped: chains; K 4154 (ledgered as K4154.01–02); the editors' notes to M 1616.
@@ -118,6 +118,11 @@ When it came, Abū Bakr had it proclaimed that whoever had a promise or a debt o
 ### K2296.03 · matn · plain
 > فحثى لي حثية، فعددتها، فإذا هي خمسمائة، وقال: خذ مثليها.
 Abū Bakr gave him a double handful; he counted it and it was five hundred, and Abū Bakr said: "Take twice as much again."
+
+### K5367.01 · matn · khilāf
+> هلك أبي وترك سبع بنات أو تسع بنات
+Jābir said: "My father died and left seven daughters, or nine daughters."
+- note: against nine in K4052.01 and six in K4053.01.
 
 ### K560.01 · matn · plain
 > قدم الحجاج فسألنا جابر بن عبد الله، فقال: كان النبي صلى الله عليه وآله وسلم يصلي الظهر بالهاجرة

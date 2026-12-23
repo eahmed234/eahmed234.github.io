@@ -25,6 +25,7 @@ battles:
   - "[[Ghazwat Ḥamrāʾ al-Asad]]"
   - "[[Ghazwat al-Khandaq]]"
   - "[[Ghazwat Dhāt al-Riqāʿ]]"
+  - "[[Ṣulḥ al-Ḥudaybiyah]]"
   - "[[Sariyyat Sayf al-Baḥr (al-Khabaṭ)]]"
 death: "78 AH; also given as 74 or 73 AH"
 death_place: Madīnah
@@ -33,17 +34,17 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:546–547, no. 
 
 # Jābir b. ʿAbdillāh (جابر بن عبد الله) ﵄
 
-*Companion of the Anṣār and one of the most prolific narrators from the Prophet ﷺ*
+*Companion of the Anṣār who narrated much from the Prophet ﷺ*
 
-Jābir b. ʿAbdillāh al-Anṣārī al-Salamī was a Companion, the son of a Companion, and one of those who narrated much from the Prophet ﷺ; other Companions narrated from him.[^i1.546] He was present at al-ʿAqabah, and lost his father at [[Ghazwat Uḥud|Uḥud]].[^i1.546]
+Jābir b. ʿAbdillāh al-Anṣārī al-Salamī was a Companion, the son of a Companion, and one of those who narrated much from the Prophet ﷺ; other Companions narrated from him.[^i1.546] He was present at al-ʿAqabah, and lost his father at [[Ghazwat Uḥud|Uḥud]].[^i1.546][^bukh4053]
 
 ## Name and family
 
-He was Jābir b. ʿAbdillāh b. ʿAmr b. Ḥarām b. Kaʿb b. Ghanm b. Kaʿb b. Salimah. His kunyah is given as Abū ʿAbdillāh, Abū ʿAbd al-Raḥmān or Abū Muḥammad.[^i1.546] His father, [[ʿAbdullāh b. ʿAmr b. Ḥarām]] ﵁, was one of the chiefs and nobles of his people.[^s3.202] Jābir also had a maternal uncle among the people of al-ʿAqabah,[^bukh3891] and a paternal aunt named [[Fāṭimah al-Zahrāʾ|Fāṭimah]].[^bukh1244]
+He was Jābir b. ʿAbdillāh b. ʿAmr b. Ḥarām b. Kaʿb b. Ghanm b. Kaʿb b. Salimah. His kunyah is given as Abū ʿAbdillāh, Abū ʿAbd al-Raḥmān or Abū Muḥammad.[^i1.546] His father, [[ʿAbdullāh b. ʿAmr b. Ḥarām]] ﵁, was one of the chiefs and nobles of his people.[^s3.202] Jābir also had a maternal uncle among the people of al-ʿAqabah,[^bukh3891] and a paternal aunt named Fāṭimah.[^bukh1244]
 
 ## Al-ʿAqabah
 
-Jābir said: "I, my father and my maternal uncle were among the people of al-ʿAqabah."[^bukh3891] In his account, the Prophet ﷺ spent ten years following people to their dwellings and seasonal gatherings in search of someone to shelter and support him, until seventy men from Yathrib came to him in the season and met him in the ravine of al-ʿAqabah. They pledged to hear and obey, to spend in hardship and ease, to enjoin right and forbid wrong, and to protect him when he came to them, with Paradise as their reward. [[Asʿad b. Zurārah]] ﵁, who took the Prophet's ﷺ hand and warned his people what the pledge would cost, was the youngest of the seventy apart from Jābir.[^s3.201] The occasion is treated in [[Bayʿat al-ʿAqabah al-Thāniyah]].
+Jābir said: "I, my father and my maternal uncle were among the people of al-ʿAqabah."[^bukh3891] In his account, the Prophet ﷺ spent ten years following people to their dwellings and seasonal gatherings in search of someone to shelter and support him, until Allāh sent people to him from Yathrib and Islam spread there. Seventy of their men then travelled to him in the season and met him in the ravine of al-ʿAqabah. They pledged to hear and obey, to spend in hardship and ease, to enjoin right and forbid wrong, and to protect him when he came to them, with Paradise as their reward. [[Asʿad b. Zurārah]] ﵁, who took the Prophet's ﷺ hand and warned his people what the pledge would cost, was the youngest of the seventy apart from Jābir.[^s3.201] The occasion is treated in [[Bayʿat al-ʿAqabah al-Thāniyah]].
 
 ## Uḥud and his father's death
 
@@ -65,17 +66,17 @@ Jābir said that the Messenger of Allāh ﷺ went on twenty-one expeditions in p
 
 ### Ḥamrāʾ al-Asad
 
-After Uḥud the Prophet's ﷺ crier announced that only those who had attended the previous day's fighting were to march out. Jābir explained that his father had kept him back with his sisters and asked permission to go, and the Prophet ﷺ granted it. He was the only one to go who had not been at the battle;[^s4.309] others who asked were refused.[^s4.309] He said that most of their provisions at [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] were dates.[^s4.310]
+After Uḥud the Prophet's ﷺ crier announced that only those who had attended the previous day's fighting were to march out. Jābir explained that his father had kept him back with his sisters and asked permission to go, and the Prophet ﷺ granted it. He was the only one to go who had not been at the battle; others who asked were refused.[^s4.309] He said that most of their provisions at [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] were dates.[^s4.310]
 
 ### Al-Khandaq
 
-While the Muslims were digging on the day of [[Ghazwat al-Khandaq|the Trench]], the Prophet ﷺ rose with a stone tied to his belly; they had tasted nothing for three days. Jābir went home and found that his wife had some barley and a she-kid. He slaughtered the kid, the barley was ground, and he invited the Prophet ﷺ to come with a man or two.[^bukh4101] The Prophet ﷺ called out to the people of the Trench that Jābir had made a meal for them, and he spat into the dough and the pot and blessed them.[^s9.479] The [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] came, and he broke bread and ladled until they were full. Food was left over, which he told Jābir's wife to eat and give away, as the people were hungry.[^bukh4101] A thousand people ate, and the pot was still boiling and the dough still being baked when they left.[^s9.479]
+While the Muslims were digging on the day of [[Ghazwat al-Khandaq|the Trench]], the Prophet ﷺ rose with a stone tied to his belly; they had tasted nothing for three days. Jābir went home and found that his wife had some barley and a she-kid. He slaughtered the kid, the barley was ground, and he invited the Prophet ﷺ to come with a man or two.[^bukh4101] The Prophet ﷺ called out to the people of the Trench that Jābir had made a meal for them, and he spat into the dough and the pot and blessed them.[^s9.479] The [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] came, and he broke bread and ladled until they were full. Food was left over, which he told Jābir's wife to eat and give away, as the people were hungry.[^bukh4101] A thousand people ate, and the pot was still boiling and the dough still being baked when they left.[^s9.479] The number is given as a thousand in the *Ṣaḥīḥ* and elsewhere as nine hundred, eight hundred or three hundred; the verdict is that the higher figure governs, as it carries more knowledge and the story is one.[^s9.479]
 
 ### Dhāt al-Riqāʿ and the camel
 
 Jābir related that the Prophet ﷺ led the prayer of fear on the campaign of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]].[^bukh4125] Many signs occurred on that expedition, and he narrated most of them.[^s5.175]
 
-On the expedition against Banū Thaʿlabah his water-camel lagged until the people had gone on. The Prophet ﷺ blew into a cup of water, sprinkled it on the animal, prodded and struck it with a stick and told him to mount. It then vied with the Prophet's ﷺ own she-camel, and Jābir held it back out of bashfulness before him.[^s5.177] In another report, which names no campaign, the Prophet ﷺ bought the camel from him for an *ūqiyyah*, had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ weigh it out generously at the mosque, and then told him, "Take your camel, and its price is yours."[^bukh2097] Jābir said that on "the night of the camel" the Prophet ﷺ asked forgiveness for him twenty-five times.[^i1.546]
+On the expedition against Banū Thaʿlabah his water-camel lagged until the people had gone on. The Prophet ﷺ blew into a cup of water, sprinkled it on the animal, prodded and struck it with a stick and told him to mount. It then vied with the Prophet's ﷺ own she-camel, and Jābir held it back out of bashfulness before him.[^s5.177] In another report, of an unnamed campaign, the Prophet ﷺ bought the camel from him for an *ūqiyyah*, had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ weigh it out generously at the mosque, and then told him, "Take your camel, and its price is yours."[^bukh2097] Jābir said that on "the night of the camel" the Prophet ﷺ asked forgiveness for him twenty-five times.[^i1.546]
 
 ### Al-Ḥudaybiyah and Khaybar
 
@@ -85,7 +86,7 @@ Jābir was among those who pledged to the Prophet ﷺ at [[Ṣulḥ al-Ḥudaybi
 
 ### Sayf al-Baḥr, Tabūk and the Farewell Pilgrimage
 
-Jābir was one of three hundred men sent towards the coast under [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁. When their provisions ran short each man received a single date, until they reached the sea and found a fish like a small mountain, from which the army ate for eighteen nights.[^bukh2483] This was the expedition of [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|Sayf al-Baḥr]].
+Jābir was one of three hundred men sent towards the coast under [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁. When their provisions ran short each man received a single date, until they reached the sea and found a fish like a small mountain, from which the army ate for eighteen nights.[^bukh2483] This was the expedition of [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|Sayf al-Baḥr]].[^s6.176]
 
 He related that the Prophet ﷺ stayed twenty nights at [[Ghazwat Tabūk|Tabūk]], shortening the prayer.[^s5.463]
 
@@ -103,13 +104,12 @@ The Prophet ﷺ had promised Jābir a gift from the wealth of al-Baḥrayn, whic
 
 ## Death
 
-His sight failed, and he used to touch his head and beard with some yellow.[^i1.546] He died in [[al-Madīnah al-Munawwarah|Madīnah]],[^b12.281] and is said to have lived ninety-four years.[^i1.547][^b12.281] Yaḥyā b. Bukayr and others placed his death in 78 AH.[^i1.547]
+His sight failed, and he was seen after that with a touch of yellow on his head and beard.[^i1.546] He died in [[al-Madīnah al-Munawwarah|Madīnah]],[^b12.281] and is said to have lived ninety-four years.[^i1.547][^b12.281] Yaḥyā b. Bukayr and others placed his death in 78 AH.[^i1.547]
 
 ## Disputes
 
-- **Badr.** In a report with a sound chain in [[al-Bukhārī]]'s *Tārīkh*, Jābir said that he drew water for his companions on the day of Badr.[^i1.546] In Muslim's report he said that he was not present at Badr or Uḥud. Al-Wāqidī rejected the water-drawing report.[^i1.546]
-- **His sisters.** Their number is given as nine[^bukh4052] and as six.[^bukh4053] In the account of his request to march to [[Ḥamrāʾ al-Asad]] it is seven, with nine in another wording that is judged the sound one.[^s4.309]
-- **Numbers at [[al-Ḥudaybiyah]].** Jābir is reported to have counted fourteen hundred[^bukh4154] and also fifteen hundred.[^bukh4153]
+- **Badr.** In a report with a sound chain in [[al-Bukhārī]]'s *Tārīkh*, Jābir said that he drew water for his companions on the day of Badr.[^i1.546] In Muslim's report he said that he was not present at Badr or Uḥud. Al-Wāqidī rejected the water-drawing report.[^i1.546]- **His sisters.** Their number is given as nine,[^bukh4052] as six[^bukh4053] and as "seven or nine".[^bukh5367] In the account of his request to march to [[Ḥamrāʾ al-Asad]] it is seven, with nine in another wording that is judged the sound one.[^s4.309]
+- **Numbers at [[al-Ḥudaybiyah]].** Jābir is reported to have counted fourteen hundred[^bukh4154] and also fifteen hundred.[^bukh4153] Saʿīd b. al-Musayyab held that Jābir had been mistaken in saying fourteen hundred, since Jābir himself had told him fifteen hundred.[^s5.50][^s5.51]
 - **Year of death.** Besides 78, al-Haytham b. ʿAdī gave 74, and it is also said that he died in 73.[^i1.547] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] found support for 74 in reports that al-Ḥajjāj attended his funeral.[^i1.547] ʿAlī b. al-Madīnī reported that Jābir left instructions that al-Ḥajjāj should not pray over him.[^i1.547]
 - **Last Companion in Madīnah.** Qatādah said that Jābir was the last of the Companions to die in Madīnah. Al-Baghawī called this an error and said that the last was Sahl b. Saʿd.[^i1.546][^i1.547]
 
@@ -137,6 +137,7 @@ His sight failed, and he used to touch his head and beard with some yellow.[^i1.
 [^bukh4154]: *Ṣaḥīḥ al-Bukhārī*, no. 4154.
 [^bukh4577]: *Ṣaḥīḥ al-Bukhārī*, no. 4577.
 [^bukh4899]: *Ṣaḥīḥ al-Bukhārī*, no. 4899.
+[^bukh5367]: *Ṣaḥīḥ al-Bukhārī*, no. 5367.
 [^musl1213]: *Ṣaḥīḥ Muslim*, no. 1213.
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
 [^musl1297]: *Ṣaḥīḥ Muslim*, no. 1297.
@@ -147,10 +148,13 @@ His sight failed, and he used to touch his head and beard with some yellow.[^i1.
 [^s3.202]: *Subul al-Hudā*, 3:202, from Ibn Isḥāq, from Kaʿb b. Mālik.
 [^s4.309]: *Subul al-Hudā*, 4:309, from Ibn Isḥāq and others.
 [^s4.310]: *Subul al-Hudā*, 4:310.
+[^s5.50]: *Subul al-Hudā*, 5:50.
+[^s5.51]: *Subul al-Hudā*, 5:51, from al-Bukhārī and Ibn Mardawayh, from Qatādah.
 [^s5.142]: *Subul al-Hudā*, 5:142.
 [^s5.175]: *Subul al-Hudā*, 5:175.
 [^s5.177]: *Subul al-Hudā*, 5:177, from Aḥmad, al-Bukhārī, Muslim and others.
 [^s5.463]: *Subul al-Hudā*, 5:463, from Ibn Saʿd.
+[^s6.176]: *Subul al-Hudā*, 6:176.
 [^s9.479]: *Subul al-Hudā*, 9:479, from Aḥmad, al-Bukhārī and others.
 [^i1.546]: *al-Iṣābah*, no. 1028 (1:546).
 [^i1.547]: *al-Iṣābah*, no. 1028 (1:547).
