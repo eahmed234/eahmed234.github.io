@@ -2,7 +2,7 @@
 
 - pages read: K 115, 1619, 2581, 4913, 5235, 5896; M 296, 918, 919, 2882 (with the editor's notes printed with them).
 - taḥqīq: the editor's note on M 2882 (M2882.02).
-- feeds: Umm Salamah
+- feeds: Umm Salamah, Ḥāṭib b. Abī Baltaʿah
 - skipped: isnāds; the parts of K 2581 and K 4913 about others.
 - unsettled: M2882.01 («في أيام ابن الزبير» as the time of the visit).
 
