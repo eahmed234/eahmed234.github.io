@@ -1208,3 +1208,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.473.02 — the nasab has «بأمّ», apparently a misprint of a name; reading taken: as printed
 - 2026-12-23 · ledger · I4.474.07 — the year of his death at Ṣiffīn is printed «سبع وثمانين» (87), evidently a misprint; reading taken: no year taken from this entry
 - 2026-12-23 · ledger · I4.474.01 — unclear whether «أخرجه الترمذي، وابن ماجة، وسنده حسن» belongs to ʿAlī's report before it or Khālid's after it; reading taken: the grading attached to neither
+- 2026-12-23 · ledger · B10.650.01 — *al-Bidāyah* prints «العبسي من عبس اليمن», against al-ʿAnsī on the other pages; reading taken: as printed, not to be used for the nisbah
+- 2026-12-23 · ledger · S10.243.02 — the report of his oaths is marked *munqaṭiʿ*, and prints «فغلبوا أهل البصرة»; reading taken: the grading kept, the people of al-Baṣrah overcome
