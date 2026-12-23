@@ -1733,3 +1733,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I1.94.03, I1.96.03 — memorised the Qurʾān at nine (1:94), yet 1:96 has him memorise it in his seventeenth year; reading taken: at nine
 - 2026-12-23 · rewrite · I1.97.01, I1.105.02 — al-ʿIrāqī is the first to license him to teach the sciences of ḥadīth, al-Bulqīnī the first to license him to teach and give fatwās; reading taken: both, each as printed
 - 2026-12-23 · rewrite · I1.111.02, I1.112.02 — length of the last illness; reading taken: began Dhū al-Ḥijjah 852, "also said to have lasted more than a month" under disputes
+- 2026-12-23 · verify · I1.92.07 — the editors call «هذا الرأي» on the name "Ibn Ḥajar" preponderant, but which of the views just listed it means is unclear; reading taken: the dispute is reported with no preference
