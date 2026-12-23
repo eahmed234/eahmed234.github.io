@@ -63,7 +63,7 @@ When Ṣuhayb wished to emigrate, the unbelievers of Quraysh objected that he ha
 
 It is also said that a band of polytheists followed him as he emigrated. He told them that he was one of their best archers, and that they would not reach him until he had shot every arrow he had at them and then struck them with his sword; but if it was his property they wanted, he would direct them to it. They agreed; he made a pact with them and directed them to it, and they went back and took it. When he came to the Prophet ﷺ, the Prophet said to him: "The sale has profited", and the verse "And among people is he who sells himself, seeking the good pleasure of Allāh" ([[Sūrat al-Baqarah|al-Baqarah]] 2:207) was sent down.[^i3.365] Saʿīd b. al-Musayyab gave this as the occasion of the verse, and it is also reported from Abū ʿUthmān al-Nahdī and from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]].[^i3.365]
 
-He emigrated with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ among the last of those who emigrated that year, and the two arrived in the middle of Rabīʿ al-Awwal.[^i3.365] He and Ṭalḥah b. ʿUbayd Allāh ﵁ lodged with Khubayb b. Isāf at al-Sunḥ.[^s3.227] The Prophet ﷺ is reported to have made a brotherhood between him and [[al-Ḥārith b. al-Ṣimmah]] ﵁.[^i1.673]
+He emigrated with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ among the last of those who emigrated that year, and the two arrived in the middle of Rabīʿ al-Awwal.[^i3.365] He and Ṭalḥah b. ʿUbayd Allāh ﵁ lodged with Khubayb b. Isāf at al-Sunḥ, though it is also said that Ṭalḥah lodged instead with [[Asʿad b. Zurārah]].[^s3.227] The Prophet ﷺ is reported to have made a brotherhood between Ṣuhayb and [[al-Ḥārith b. al-Ṣimmah]] ﵁.[^i1.673]
 
 ## With the Prophet ﷺ
 

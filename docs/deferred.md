@@ -1191,3 +1191,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.365.08 — «فسئل» does not say by whom or about what; reading taken: "he was asked"
 - 2026-12-23 · ledger · I3.365.15 — the print has «سليمان سابق الفرس», apparently for Salmān; reading taken: as printed
 - 2026-12-23 · verify · I3.365.05 / S3.227.01 — *al-Iṣābah* has him emigrate with ʿAlī among the last; *Subul* 3:227 lists his lodging among the successive emigrants before the Prophet's ﷺ hijrah; reading taken: both stated as printed, no sequence drawn between them
+- 2026-12-23 · fix · I 3:365 (I3.365.15) — the blind audit also reads «سليمان سابق الفرس» as a likely slip for «سلمان»; no ruling in the glossary; reading taken: "Sulaymān", as printed
+- 2026-12-23 · fix · S 3:227 — ledger has no entry for «ويقال: بل نزل طلحة بن عبيد الله على أسعد بن زرارة»; reading taken: the note gives it as "it is also said"
