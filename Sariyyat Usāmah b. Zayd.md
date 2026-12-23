@@ -41,7 +41,7 @@ On Monday, with four nights remaining of Ṣafar in the year eleven, he ordered 
 
 On Wednesday the Prophet's ﷺ illness began, with fever and headache. On Thursday morning he tied a banner for Usāmah with his own hand and told him to campaign in the name of Allāh against whoever disbelieved in Allāh, not to act treacherously, not to kill a child or a woman, and not to wish to meet the enemy, "for you may be tried by them". They were to ask Allāh to suffice them against the enemy and hold back their might; if the enemy met them with clamour, they were to keep calm and silent and not dispute among themselves, lest they lose heart; and they were to know that Paradise is beneath the flashing (*al-bāriqah*).[^s6.248]
 
-Usāmah went out with the banner, handed it to [[Buraydah b. al-Ḥuṣayb]] al-Aslamī ﵁, and encamped at [[al-Jurf]], three miles from Madīnah.[^s6.248][^s6.251] None of the leading men of the first [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] failed to answer the call, among them [[ʿUmar b. al-Khaṭṭāb]], [[Abū ʿUbaydah b. al-Jarrāḥ]], [[Saʿd b. Abī Waqqāṣ]], [[Saʿīd b. Zayd]], [[Qatādah b. al-Nuʿmān]] and Salamah b. Aslam ﵃. Abū Bakr ﵁ is also named among them, though this is disputed.[^s6.248]
+Usāmah went out with the banner, handed it to [[Buraydah b. al-Ḥuṣayb]] al-Aslamī ﵁, and encamped at [[al-Jurf]], three miles from Madīnah.[^s6.248][^s6.251] None of the leading men of the first [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] failed to answer the call, among them [[ʿUmar b. al-Khaṭṭāb]], [[Abū ʿUbaydah b. al-Jarrāḥ]], [[Saʿd b. Abī Waqqāṣ]], [[Saʿīd b. Zayd]], [[Qatādah b. al-Nuʿmān]] and Salamah b. Aslam ﵃. Abū Bakr ﵁ is also named among them, though this is disputed.[^s6.248][^s6.250]
 
 ## Objections to Usāmah's command
 
@@ -69,7 +69,7 @@ Abū Bakr went out to see Usāmah off. Usāmah rode from al-Jurf at the new moon
 
 Usāmah set out quickly through quiet country, among Juhaynah and others of Quḍāʿah who had not turned back from Islam. He halted at Wādī al-Qurā and marched to Ubnā in twenty nights. His scout Ḥurayth, of Banū ʿUdhrah, went ahead to Ubnā and met him again two nights short of it, reporting that the people were off their guard and had gathered no forces, and urging the Muslims to march before they gathered.[^s6.250]
 
-Usāmah drew up his men and launched the raid, spreading them against the enemy from every side.[^s6.250][^s6.252] He killed whoever came out against him and took captive those he could, burned their dwellings and tillage, so that the smoke rose in whirls, and sent the horses ranging through their open grounds. He rode his father's horse, Sabḥah, and his father's killer was killed in the raid. The army spent that day gathering the spoils. He gave two shares to the horse and one to the horseman, and took the like for himself.[^s6.250]
+Usāmah drew up his men and launched the raid, spreading them against the enemy from every side.[^s6.250][^s6.252] He killed whoever showed himself to him and took captive those he could, burned their dwellings and tillage, so that the smoke rose in whirls, and sent the horses ranging through their open grounds. He rode his father's horse, Sabḥah, and his father's killer was killed in the raid. The army spent that day gathering the spoils. He gave two shares to the horse and one to the horseman, and took the like for himself.[^s6.250]
 
 ## Return
 
