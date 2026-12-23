@@ -2,7 +2,7 @@
 
 - pages read: M 800 (1:551), 2169 (4:1708–1709), 2413 (4:1878–1879).
 - taḥqīq: the editor's note on «سوادي» (no. 2169).
-- feeds: ʿAbdullāh b. Masʿūd
+- feeds: ʿAbdullāh b. Masʿūd, Bilāl b. Rabāḥ
 - skipped: the isnāds.
 - unsettled: none.
 
@@ -35,3 +35,7 @@ Saʿd: "It came down about six; I and Ibn Masʿūd were among them."
 ### M2413.04 · matn · via
 > فوقع في نفس رسول الله صلى الله عليه وآله وسلم ما شاء الله أن يقع. فحدث نفسه. فأنزل الله عز وجل
 There came into the mind of the Messenger of Allāh ﷺ what Allāh willed, and he spoke to himself; then Allāh sent down the verse.
+
+### M2413.05 · matn · via
+> وكنت أنا وابن مسعود، ورجل من هذيل، وبلال، ورجلان لست أسميهما.
+(Saʿd, naming the six:) "I was (one), and Ibn Masʿūd, and a man of Hudhayl, and Bilāl, and two men whom I shall not name."

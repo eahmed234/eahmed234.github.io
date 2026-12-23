@@ -1152,3 +1152,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · I8.131.01 — the words on al-Rabāb bint Kaʿb stand under the heading of al-Rabāb bint Ḥārithah; reading taken: al-Rabāb bint Kaʿb is Ḥudhayfah's mother
 - 2026-12-23 · fix · S3.112.03 — whether the words of al-Bayhaqī and Ibn Kathīr stop at «والمثبت مقدم على النافي»; reading taken: only that principle is theirs, the point about the majority is stated without a speaker
 - 2026-12-23 · fix · I8.131.01 — ledger has no entry for the heading «الرباب بنت حارثة بن سنان»; reading taken: bint Kaʿb according to al-Wāqidī, also named bint Ḥārithah b. Sinān
+
+## Bilāl b. Rabāḥ
+- 2026-12-23 · rewrite · S8.475.14 — whether the man some commentators take for Bilāl is Bilāl or Abū Bakrah, the passage having no clear antecedent; reading taken: left out of the note
