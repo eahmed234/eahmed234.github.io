@@ -79,7 +79,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 - [[Sariyyat al-Ghamr]] (Rabīʿ al-Awwal 6 AH) — *Expedition of ʿUkkāshah b. Miḥṣan to Banū Asad*
 - [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak]] (Shaʿbān 6 AH) — *Dispersal of Banū Saʿd b. Bakr Allies of Khaybar*
 - [[Sariyyat al-ʿUraniyyīn]] (Shawwāl 6 AH) — *Punitive Pursuit of Kurz b. Jābir al-Fihrī*
-- [[Sariyyat Wādī al-Qurā]] (Shawwāl 6 AH) — *Expedition of Zayd b. Ḥārithah to the Northern Border Valley*
+- [[Sariyyat Wādī al-Qurā]] (Ramaḍān 6 AH) — *Expedition of Zayd b. Ḥārithah against Banū Fazārah*
 - **[[Sariyyat Dūmat al-Jandal]]** (Shaʿbān 6 AH) — *Commanded by [[ʿAbd al-Raḥmān b. ʿAwf]]*
 - [[Ṣulḥ al-Ḥudaybiyah]] (Dhū al-Qaʿdah 6 AH) — *Treaty of Peace & Bayʿat al-Riḍwān*
 - [[Bayʿat al-Riḍwān]] (Dhū al-Qaʿdah 6 AH) — *The Pledge Beneath the Tree (Sūrat al-Fatḥ 48:18)*

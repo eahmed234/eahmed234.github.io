@@ -13,65 +13,74 @@ leader: "[[Zayd b. Ḥārithah]] ﵁"
 adversaries:
   - "Banū Fazārah (Banū Badr)"
   - "Umm Qirfah (Fāṭimah bint Rabīʿah b. Badr)"
-strength_muslim: "Expeditionary detachment"
-casualties_enemy: "Multiple combatants including Qirfah, al-Nuʿmān and ʿUbaydullāh sons of Masʿadah; Umm Qirfah executed"
-casualties_muslim: 0
+casualties_enemy: "al-Nuʿmān and ʿUbayd Allāh, sons of Masʿadah; a man killed by Salamah b. al-Akwaʿ; Umm Qirfah"
 prisoners: "ʿAbdullāh b. Masʿadah and the daughter of Umm Qirfah"
-location: "Wādī al-Qurā (Northern Ḥijāz)"
-primary_source: "*Subul al-Hudā*, 6:99–101; 6:92"
+location: "Wādī al-Qurā"
+primary_source: "*Subul al-Hudā*, 6:99–101; 6:92–93; *Ṣaḥīḥ Muslim*, no. 1755"
 ---
 
 # Sariyyat Wādī al-Qurā (سرية وادي القرى)
-*The punitive expedition against Banū Fazārah at Wādī al-Qurā commanded by Zayd b. Ḥārithah, the dissolution of Umm Qirfah's stronghold, and the joyous embrace of the Prophet ﷺ*
 
-## 1. Background & The Ambush of the Trade Caravan
+*The expedition of Zayd b. Ḥārithah against Banū Fazārah in Ramaḍān of the year six*
 
-In late 6 AH, **[[Zayd b. Ḥārithah]]** ﵁ set out toward Syria on a commercial venture carrying goods entrusted to him by several Companions of the Prophet ﷺ (*Subul al-Hudā*, 6:99). Approaching **Wādī al-Qurā**, a large force from **Banū Fazārah** (specifically the clan of Banū Badr) ambushed the Muslim party, severely beating Zayd and his companions until they presumed them dead (*Subul al-Hudā*, 6:99). Zayd was retrieved from among the wounded with faint breath remaining (*urtuththa Zaydun min wasaṭi al-qatlā*) (*Subul al-Hudā*, 6:99).
+In Ramaḍān 6 AH the Prophet ﷺ sent [[Zayd b. Ḥārithah]] ﵁ in an expedition to Wādī al-Qurā against Banū Fazārah. People of their branch Banū Badr had earlier beaten Zayd and his companions and taken their goods. The Muslims surrounded the enemy settlement in the morning, killed and took captives, and Umm Qirfah, a woman of standing, was put to death.[^s6.99] A raid on Fazārah is also narrated with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ as its commander.[^musl1755][^s6.92]
 
-Upon recovering from his wounds in Madīnah, Zayd took a solemn oath not to touch his head with water for major ritual washing (*allā yamassa raʾsahu ghuslun min janābah*) until he fought Banū Fazārah (*Subul al-Hudā*, 6:99). As soon as his wounds healed, the Prophet ﷺ dispatched him at the head of a punitive detachment in **Ramaḍān 6 AH**, giving them the strategic instruction:
-> «أكمنوا النهار وسيروا الليل»
-> *"Conceal yourselves by day and march by night!"* (*Subul al-Hudā*, 6:99).
+## Another expedition to Wādī al-Qurā
 
-## 2. Desert Deception & The Surprise Dawn Assault
+Zayd ﵁ also led an expedition to Wādī al-Qurā in Rajab, where, according to al-Balādhurī, a party of Madhḥij, a tribe of Yemen, and Quḍāʿah had gathered. It is also said that those gathered there were assorted people of Muḍar. Zayd met no fighting.[^s6.93][^s4.14]
 
-Banū Fazārah were vigilant against retaliation and posted a dedicated lookout (*nāẓūr*) atop an overlooking mountain each morning to scout the northern approach a full day's journey away (*Subul al-Hudā*, 6:99). Confident in their surveillance, they grazed their herds by day and slept securely by night (*Subul al-Hudā*, 6:99).
+## The attack on Zayd's party
 
-A desert guide belonging to Banū Fazārah accompanied the Muslim column. About a night's march from their objective, the guide inadvertently took an alternate route, causing the Muslims to detour (*Subul al-Hudā*, 6:99). This unintended error proved providential: it bypassed the enemy lookout entirely. Pressing forward under cover of darkness, Zayd and his force encircled the encampment (*al-ḥāḍir*) just as dawn broke (*Subul al-Hudā*, 6:99).
+Zayd ﵁ went on a trading journey to Syria, and a number of the Companions entrusted goods to him to trade with. Short of Wādī al-Qurā, many people of Banū Fazārah, of Banū Badr, met him and the companions with him. They beat them until they thought they had killed them, and took what they had.[^s6.99] Zayd was carried wounded from among the slain, with life still in him.[^s6.99][^s6.100]
 
-Zayd raised the Takbīr, echoing throughout the valley as the Muslims charged (*Subul al-Hudā*, 6:99). **[[Salamah b. al-Akwaʿ]]** ﵁ pursued one of the enemy champions across the terrain and dispatched him (*Subul al-Hudā*, 6:99). Qays b. al-Musahḥar slew al-Nuʿmān and ʿUbaydullāh, the two sons of Masʿadah b. Ḥakamah b. Mālik b. Badr (*Subul al-Hudā*, 6:99).
+When they reached [[al-Madīnah al-Munawwarah|Madīnah]], Zayd vowed that no washing from *janābah* (major ritual impurity) would touch his head until he had raided Banū Fazārah,[^s6.99] meaning that he would not go in to his wife.[^s6.100]
 
-## 3. The Fall of Umm Qirfah's Stronghold
+## The raid
 
-During the engagement, the Muslims captured **ʿAbdullāh b. Masʿadah** and took prisoner the daughter of Mālik b. Ḥudhayfah b. Badr, whose mother was **Umm Qirfah** (Fāṭimah bint Rabīʿah b. Badr) (*Subul al-Hudā*, 6:99). 
+When Zayd had recovered from his wounds, the Prophet ﷺ sent him in an expedition and told the men: «أكمنوا النهار وسيروا الليل» ("Lie hidden by day and travel by night"). A guide from Banū Fazārah set out with them. Banū Badr had learned of the expedition. Each morning their lookout watched from a high mountain the road by which they expected to be attacked, as far as a day's march, and told them to let their herds out. At nightfall he climbed up again, looked as far as a night's march, and told them to sleep in safety.[^s6.99]
 
-Umm Qirfah was an influential, aged matriarch of Banū Fazārah, renowned throughout Arabia for her aristocratic stature and fierce hostility to Islam (*Subul al-Hudā*, 6:99). The Arabs had a common proverb celebrating unassailable might: *«Law kunta aʿazza min Ummi Qirfah»* (*"Even if you were mightier than Umm Qirfah"*), because fifty swords belonging to unmarriageable male kin (*dhū maḥram*) hung suspended in her hall, representing fifty warriors devoted to her command (*Subul al-Hudā*, 6:99). She had twelve sons, of whom Qirfah was slain by the Muslims and the rest later perished during the apostasy of Ṭulayḥah (*Subul al-Hudā*, 6:99).
+When the Muslims were about a night's march away, their guide missed the way and took them by another road, and he was still astray at evening. They then pressed on through the night, came upon the enemy in the morning and surrounded the settlement. Zayd said the *takbīr* and his companions said it with him.[^s6.99]
 
-Because of her active instigation, her open revilement of the Prophet ﷺ (*li-sabbihā Sayyidanā Rasūlallāh ﷺ*), and her arming of combatants against the Muslims, Zayd b. Ḥārithah ordered her executed (*Subul al-Hudā*, 6:99).
+[[Salamah b. al-Akwaʿ]] ﵁ pursued one of the enemy far and killed him. Qays b. al-Musaḥḥar killed al-Nuʿmān and ʿUbayd Allāh, the two sons of Masʿadah b. Ḥakamah b. Mālik b. Badr, and ʿAbdullāh b. Masʿadah was taken captive. Also taken were a young woman, the daughter of Mālik b. Ḥudhayfah b. Badr, and her mother Umm Qirfah.[^s6.99]
 
-## 4. The Prophet's ﷺ Joyous Reception of Zayd
+## Umm Qirfah
 
-When Zayd b. Ḥārithah returned victorious to Madīnah, he knocked at the door of the Prophet ﷺ (*Subul al-Hudā*, 6:99). The Messenger of Allāh ﷺ was so overwhelmed with joyous relief at Zayd's safe return and triumph that he hastened directly out, trailing his garment (*yajarru thawbahu*), threw his arms around Zayd's neck, and kissed him:
-> «فقام إليه عريانا يجرّ ثوبه حتى اعتنقه وقبّله فأخبره زيد بما ظفّره اللَّه تعالى به»
-> *"He stood up, trailing his cloak, until he embraced him and kissed him, whereupon Zayd informed him of the victory that Allāh the Exalted had granted him."* (*Subul al-Hudā*, 6:99).
+Umm Qirfah was Fāṭimah bint Rabīʿah b. Badr, who had been married to Ḥudhayfah b. Badr. She was a very old woman of a house of standing among her people. Fifty swords hung in her house, each belonging to a man who was her *maḥram* (a relative she could not marry), and the Arabs had a saying: "Were you mightier than Umm Qirfah, you could be no more."[^s6.99]
 
-## 5. The Captive Daughter & The Ransom of Muslim Prisoners
+She had twelve children and took her *kunyah* from her son Qirfah, who was killed. Her other sons were killed with Ṭulayḥah in the apostasy, and a verdict follows that there was no good in her or in her sons. Zayd ordered her to be killed for her reviling of the Messenger of Allāh ﷺ, and she was killed harshly,[^s6.99] that is, without gentleness.[^s6.101]
 
-Among the captives brought to Madīnah was the daughter of Umm Qirfah, who was initially allotted to **[[Salamah b. al-Akwaʿ]]** ﵁ (*Subul al-Hudā*, 6:92, 100). When the Prophet ﷺ encountered Salamah in the marketplace, he requested her:
-> «يا سلمة هب لي المرأة للَّه أبوك»
-> *"O Salamah, grant me the woman, may Allāh bless your father!"* (*Subul al-Hudā*, 6:92, 100).
+## The return and the captives
 
-Salamah gifted her to the Messenger of Allāh ﷺ (*Subul al-Hudā*, 6:92). The Prophet ﷺ then dispatched her to Makkah, successfully using her in a bilateral exchange to ransom several Muslim prisoners held in captivity by the polytheists of Quraysh (*Subul al-Hudā*, 6:92, 100).
+When Zayd came back he knocked at the door of the Prophet ﷺ, who rose to him uncovered, trailing his garment, embraced him and kissed him. Zayd then told him of the victory Allāh had granted him.[^s6.99]
 
----
+Umm Qirfah's daughter and ʿAbdullāh b. Masʿadah were brought to the Prophet ﷺ, and the young woman's beauty was mentioned to him. He said: "Salamah, give me the woman, *lillāhi abūk*" (an expression of praise). Salamah answered that he had hoped to ransom with her a woman of his people who was among Banū Fazārah. The Prophet ﷺ repeated his words two or three times, until Salamah understood that he wanted her and gave her to him. The Prophet ﷺ then gave her to his maternal uncle Ḥazn b. Abī Wahb of Makhzūm, and she bore him ʿAbd al-Raḥmān b. Ḥazn.[^s6.100] The kinship was through [[Fāṭimah al-Zahrāʾ|Fāṭimah]], the mother of the Prophet's ﷺ father, who was a daughter of ʿĀʾidh b. ʿAmr b. Makhzūm.[^s6.101]
 
-## 6. Strategic Significance
+## Abū Bakr's raid on Fazārah
 
-1. **Securing the Northern Trade Corridor**: The neutralization of Banū Fazārah at Wādī al-Qurā eliminated the persistent highway threat against northern commerce between Madīnah and Syria (*Subul al-Hudā*, 6:99).
-2. **Dismantling Tribal Belligerence**: The fall of Umm Qirfah shattered the military prestige of the Badr clan of Fazārah, signaling that neither wealth nor aristocratic tribal alliances could protect hostile confederacies (*Subul al-Hudā*, 6:99).
-3. **Diplomatic Utility of Captives**: Rather than executing or enslaving high-value non-combatant captives, the Prophet ﷺ utilized the noble captive to liberate Muslim believers detained in Makkah (*Subul al-Hudā*, 6:92).
+Salamah ﵁ narrated: "We raided Fazārah with Abū Bakr over us; the Messenger of Allāh ﷺ had appointed him our commander." An hour short of the water, Abū Bakr halted the men for the end of the night. He then launched the attack, came to the water, killed those he killed there and took captives. Salamah saw a group of people, children among them, making for the mountain. He shot an arrow between them and the mountain, so that they stopped, and drove them back. Among them was a woman of Banū Fazārah wearing a leather garment, and with her a daughter, one of the most beautiful of the Arabs, whom Abū Bakr awarded to Salamah.[^musl1755]
 
----
+In Madīnah the Prophet ﷺ met him in the market and said: "Salamah, give me the woman." Salamah replied that she had pleased him and that he had not uncovered a garment of hers. The next day the Prophet ﷺ asked again, and Salamah gave her to him. He sent her to the people of [[Makkah al-Mukarramah|Makkah]] and with her ransomed Muslims who were held captive there.[^musl1755] In another report the watchword of the raid was *amit, amit*.[^s6.92a] Salamah also said that he killed with his own hand seven people from households of the polytheists; another version has nine.[^s6.92]
+
+## Differences in the reports
+
+The expedition against Banū Fazārah at Wādī al-Qurā is assigned to Abū Bakr, and it is also said to Zayd b. Ḥārithah.[^s6.92] [[Ibn Isḥāq]], [[al-Wāqidī]], [[Ibn Saʿd]] and Ibn ʿĀʾidh mention the Ramaḍān expedition with Zayd as its commander.[^s6.100]
+
+The accounts differ over what became of the young woman: in Salamah's narration of Abū Bakr's raid she was sent to Makkah to ransom Muslim captives,[^musl1755] while in the account of Zayd's expedition she was given to Ḥazn b. Abī Wahb.[^s6.100] Al-Ṣāliḥī remarked that he had seen no one who had clarified the matter.[^s6.100]
+
+Ward b. ʿAmr b. Mirdās, of Banū Saʿd b. Hudhaym, is named by al-Ṭabarī among those martyred with Zayd in one of his expeditions to Wādī al-Qurā; which expedition is not stated.[^s6.100]
+
+The name of Qays's father is given as al-Musaḥḥar with the *sīn* before the *ḥāʾ* by al-Ṭabarī, and with the *ḥāʾ* first by others.[^s6.101]
 
 ## References
 
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 6, pp. 92–93, 99–101.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+
+[^musl1755]: *Ṣaḥīḥ Muslim*, no. 1755.
+[^s4.14]: *Subul al-Hudā*, 4:14.
+[^s6.92]: *Subul al-Hudā*, 6:92.
+[^s6.92a]: *Subul al-Hudā*, 6:92, from Aḥmad and Ibn Saʿd.
+[^s6.93]: *Subul al-Hudā*, 6:93, from Ibn Isḥāq and al-Balādhurī.
+[^s6.99]: *Subul al-Hudā*, 6:99, from Mūsā b. ʿĀʾidh, al-Wāqidī and Ibn Saʿd.
+[^s6.100]: *Subul al-Hudā*, 6:100.
+[^s6.101]: *Subul al-Hudā*, 6:101.
