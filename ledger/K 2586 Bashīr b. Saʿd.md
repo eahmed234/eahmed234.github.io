@@ -24,7 +24,7 @@ He asked, "Have you given the rest of your children the like of this?" He said, 
 > سألت أمي أبي بعض الموهبة لي من ماله، ثم بدا له فوهبها لي … فأخذ بيدي، وأنا غلام، فأتى بي النبي صلى الله عليه وآله وسلم
 Al-Nuʿmān: "My mother asked my father for a gift to me from his property; then he decided to and gave it to me … he took me by the hand, while I was a boy, and brought me to the Prophet ﷺ."
 
-### K2650.02 · matn · plain
+### K2650.02 · matn · hedge
 > قال: ألك ولد سواه، قال: نعم، قال: فأراه قال: لا تشهدني على جور.
 He asked, "Do you have a child other than him?" He said, "Yes." (The narrator:) I think he said, "Do not make me a witness to injustice."
 
@@ -39,6 +39,10 @@ He asked, "Do you have a child other than him?" He said, "Yes." (The narrator:) 
 ### M1623.03 · matn · plain
 > (فأشهد على هذا غيري). ثم قال (أيسرك أن يكونوا إليك في البر سواء؟) قال: بلى. قال (فلا، إذا).
 (In another wording:) "Then have someone other than me witness this." Then he asked, "Would it please you that they be equal in dutifulness to you?" He said, "Yes." He said, "Then do not."
+
+### M1623.04 · matn · plain
+> رسول الله صلى الله عليه وآله وسلم قال لأبيه (لا تشهدني على جور).
+(In another report:) the Messenger of Allāh ﷺ said to his (al-Nuʿmān's) father, "Do not make me a witness to injustice."
 
 ### M405.01 · matn · plain
 > أتانا رسول الله صلى الله عليه وآله وسلم ونحن في مجلس سعد بن عبادة. فقال له بشير بن سعد: أمرنا الله تعالى أن نصلي عليك. يا رسول الله! فكيف نصلي عليك؟

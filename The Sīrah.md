@@ -311,7 +311,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Abū Saʿīd al-Khudrī]] ﵁ — *Saʿd b. Mālik; prolific transmitter of hadith, jurist of Madīnah, and veteran of twelve ghazawāt*
 - [[al-Barāʾ b. Mālik]] ﵁ — *Fearless champion whose oath Allāh answered, hero who vaulted into the Garden of Death at al-Yamāmah*
 - [[al-Mundhir b. ʿAmr]] ﵁ — *Aʿnaqa li-Yamūta; Naqīb of Banū Sāʿidah, Badri veteran, and commander of the seventy reciters at Biʾr Maʿūnah*
-- [[Bashīr b. Saʿd]] ﵁ — *Badri veteran, first to pledge allegiance at Saqīfat Banī Sāʿidah, and father of al-Nuʿmān b. Bashīr*
+- [[Bashīr b. Saʿd]] ﵁ — *Badri veteran, named as the first of the Anṣār to pledge allegiance at Saqīfat Banī Sāʿidah, and father of al-Nuʿmān b. Bashīr*
 - [[Qatādah b. al-Nuʿmān]] ﵁ — *Badri veteran whose gouged eye was miraculously restored by the hand of the Prophet ﷺ at Uḥud*
 - [[Saʿd b. Zayd al-Ashhalī]] ﵁ — *Badri knight, commander of the expedition to demolish the idol Manāt, and guardian of the captives of Qurayẓah*
 - [[Aws b. Khawlī]] ﵁ — *Badri veteran who represented the Anṣār in descending into the sacred grave of the Prophet ﷺ*

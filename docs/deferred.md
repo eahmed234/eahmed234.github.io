@@ -1332,3 +1332,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Bashīr b. Saʿd
 - 2026-12-23 · ledger · S12.313.01 — *Subul* prints «بشر بن سعد أبو النعمان بن بشير»; reading taken: Bishr [sc. Bashīr], identified by the kunyah
 - 2026-12-23 · ledger · B9.538.02 — «أول من أسلم من الأنصار» is given with «يقال»; reading taken: "it is said"
+- 2026-12-23 · verify · S12.313.01 — «أبو النعمان بن بشير» can be read as "father of al-Nuʿmān b. Bashīr" rather than as a stated kunyah, and no other page read gives a kunyah; reading taken: the note, frontmatter and aliases give no kunyah
