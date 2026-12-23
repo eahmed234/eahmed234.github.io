@@ -20,9 +20,7 @@ father: "[[Umayyah b. Khalaf]]"
 mother: Ṣafiyyah bint Maʿmar b. Ḥabīb
 tribe: Quraysh
 clan: "[[Banū Jumaḥ]]"
-spouse:
-  - Nājiyah bint al-Walīd b. al-Mughīrah
-  - Fākhitah bint al-Walīd b. al-Mughīrah
+spouse: Nājiyah bint al-Walīd b. al-Mughīrah (in another report, Fākhitah bint al-Walīd b. al-Mughīrah)
 children:
   - ʿAbdullāh
   - ʿAbd al-Raḥmān
@@ -67,7 +65,7 @@ Before the [[Ghazwat Badr al-Mawʿid|appointment at Badr]] he had advised Abū S
 
 ### From al-Ḥudaybiyah to the Conquest
 
-At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he and al-Ḥārith b. Hishām asked [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] to report what he had seen and heard.[^s5.43] When Quraysh wagered on the outcome of [[Ghazwat Khaybar|Khaybar]], Ṣafwān sided with those who held that the Prophet ﷺ would not escape, and his side lost the stake.[^s5.139] When [[Bilāl b. Rabāḥ|Bilāl]] gave the call to prayer from the top of the Kaʿbah during the [[ʿUmrat al-Qaḍāʾ]], he praised Allāh for taking his father before he could see it.[^s5.193] Later he was among the leading men of Quraysh who went, disguised and veiled, to join Banū Bakr against [[Banū Khuzāʿah|Khuzāʿah]] at al-Watīr.[^s5.201]
+At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he and al-Ḥārith b. Hishām asked [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] to report what he had seen and heard.[^s5.43] When Quraysh wagered on the outcome of [[Ghazwat Khaybar|Khaybar]], Ṣafwān sided with those who held that the Prophet ﷺ would not escape, and his side lost the stake.[^s5.139] When [[Bilāl b. Rabāḥ|Bilāl]] gave the call to prayer from the top of the Kaʿbah during the [[ʿUmrat al-Qaḍāʾ]], he praised Allāh for taking his father before he could see it.[^s5.193] Other reports deny that the Prophet ﷺ entered the Kaʿbah on that visit.[^s5.193] Later he was among the leading men of Quraysh who went, disguised and veiled, to join Banū Bakr against [[Banū Khuzāʿah|Khuzāʿah]] at al-Watīr.[^s5.201]
 
 On the day of the [[Fatḥ Makkah|Conquest]] Ṣafwān, [[ʿIkrimah b. Abī Jahl]] and Suhayl called for fighting and gathered people.[^s5.227] At al-Khandamah this gathering barred [[Khālid b. al-Walīd]]'s way and shot at his men.[^s5.228]
 
@@ -81,6 +79,8 @@ His wife, Nājiyah bint al-Walīd b. al-Mughīrah, had accepted Islam, and the P
 
 ## Ḥunayn and acceptance of Islam
 
+At the time of the Conquest the Prophet ﷺ borrowed fifty thousand dirhams from Ṣafwān and distributed it, together with loans from two other men of Quraysh, among his needy Companions.[^s5.258]
+
 Hearing that Ṣafwān had coats of mail and weapons, the Prophet ﷺ asked for their loan as he prepared to march against [[Banū Hawāzin|Hawāzin]]. Ṣafwān asked: "Is it seizure, Muḥammad?" The Prophet ﷺ answered: «لا بل عارية مضمونة حتى نردها إليك» ("No, rather a guaranteed loan, until we return it to you"). Ṣafwān provided a hundred coats of mail with their weapons and carried them to Awṭās; it is also said that four hundred coats were borrowed.[^s5.312] He went to [[Ḥunayn]] still a polytheist, while his wife was a Muslim, and they were not separated.[^s5.314]
 
 On the morning of the battle he looked on from a hill with Abū Sufyān, Abū Sufyān's son [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] and [[Ḥakīm b. Ḥizām]] to see which way it would turn.[^s5.317] He was among a group of Quraysh, still on their religion, who had gone out meaning to join in raiding Muḥammad ﷺ if the day went against him.[^s5.321] When the Muslims were first routed, his maternal brother, Jabalah b. al-Ḥanbal (Kaladah according to [[Ibn Hishām]]), cried that the magic was now void. Ṣafwān told him to be silent, saying that he would rather have a man of Quraysh as his master than a man of Hawāzin.[^s5.319] He gave a similar answer to a man who brought him the news of the rout as good tidings.[^s5.320]
@@ -89,7 +89,7 @@ After the battle the Prophet ﷺ gave him a hundred head of livestock, then anot
 
 ## As a Muslim
 
-The Prophet ﷺ borrowed fifty thousand dirhams from him and distributed the loan, with two others, among his needy Companions.[^s5.258] It is reported from Yaʿlā b. Ṣafwān b. Umayyah that he brought his father on the day of the Conquest to pledge to emigrate, and that the Prophet ﷺ said: "Rather, I take his pledge to strive (*jihād*), for emigration has ended."[^s5.260] In a report with the Companion missing from its chain (*mursal*), the Prophet ﷺ at first refused; when [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] adjured him, he took the pledge and said that he had fulfilled his uncle's oath, but that there was no emigration.[^s5.261] Ṣafwān stayed with al-ʿAbbās in Madīnah until the Prophet ﷺ gave him leave to return to Makkah.[^i3.350d]
+It is reported from Yaʿlā b. Ṣafwān b. Umayyah that he brought his father on the day of the Conquest to pledge to emigrate, and that the Prophet ﷺ said: "Rather, I take his pledge to strive (*jihād*), for emigration has ended."[^s5.260] In a report with the Companion missing from its chain (*mursal*), the Prophet ﷺ at first refused; when [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] adjured him, he took the pledge and said that he had fulfilled his uncle's oath, but that there was no emigration.[^s5.261] Ṣafwān stayed with al-ʿAbbās in Madīnah until the Prophet ﷺ gave him leave to return to Makkah.[^i3.350d]
 
 In [[Ibn Kathīr]]'s judgement his Islam was good, and he was among the chief men of the Muslims as he had been among those of the Jāhiliyyah.[^b11.151]
 
@@ -143,7 +143,7 @@ His sons ʿAbdullāh and ʿAbd al-Raḥmān visited Muʿāwiyah, who was ʿAbd a
 [^s4.338]: *Subul al-Hudā*, 4:338.
 [^s5.43]: *Subul al-Hudā*, 5:43.
 [^s5.139]: *Subul al-Hudā*, 5:139.
-[^s5.193]: *Subul al-Hudā*, 5:193, from al-Bayhaqī, through Muḥammad b. ʿUmar, from Saʿīd b. al-Musayyab.
+[^s5.193]: *Subul al-Hudā*, 5:193, from al-Bayhaqī, through Muḥammad b. ʿUmar, from Saʿīd b. al-Musayyab; the denials from al-Bukhārī and from Muḥammad b. ʿUmar.
 [^s5.201]: *Subul al-Hudā*, 5:201.
 [^s5.227]: *Subul al-Hudā*, 5:227.
 [^s5.228]: *Subul al-Hudā*, 5:228.
