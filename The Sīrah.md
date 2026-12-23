@@ -383,7 +383,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Ṣafwān b. Umayyah]] ﵁ — *Chieftain of Banū Jumaḥ who provided 100 coats of mail as a guaranteed loan for Ḥunayn and embraced Islam at Jiʿrānah*
 - [[Hind bint ʿUtbah]] ﵂ — *Mother of Muʿāwiyah, at Uḥud against the Muslims, who accepted Islam at the conquest of Makkah and gave the women's pledge*
 - [[Umm Ḥakīm bint al-Ḥārith]] ﵂ — *Woman of Banū Makhzūm who secured the pardon of ʿIkrimah and slew seven Romans with a tent pole at Marj al-Ṣuffar*
-- [[ʿAbdullāh b. al-Zibaʿrā]] ﵁ — *Premier poet of Quraysh who offered his heartfelt panegyric of repentance and was gifted an honorary mantle by the Prophet ﷺ*
+- [[ʿAbdullāh b. al-Zibaʿrā]] ﵁ — *Poet of Quraysh, harsh against the Muslims, who accepted Islam at the Conquest and praised the Prophet ﷺ, who ordered a robe to be given to him*
 
 ### Heroes & Martyrs of Muʾtah
 - [[Thābit b. Aqram]] ﵁ — *Ally of the Anṣār, at Badr, who took up the banner at Muʾtah, which passed to Khālid b. al-Walīd*

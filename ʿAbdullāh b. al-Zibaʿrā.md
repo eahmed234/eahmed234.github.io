@@ -8,7 +8,6 @@ tags:
   - sahm
   - poet
   - quraysh
-  - tulaqa
   - fath_makkah
   - unverified
 aliases:
@@ -16,69 +15,58 @@ aliases:
   - Ibn al-Zibaʿrā
   - Shāʿir Quraysh
   - Abū Saʿd
-birth: Makkah
-death: After the year 8 AH
-clan: Banū Sahm
-tribe: Quraysh
-role: Poet of Quraysh & Eulogist of the Prophet ﷺ
-primary_source: "*al-Iṣābah*, 4:76–77 (entry 4697); *Subul al-Hudā*, 5:250–251, 295–296"
+kunya: Abū Saʿd
+lineage: ʿAbdullāh b. al-Zibaʿrā b. Qays b. ʿAdī b. Saʿīd b. Sahm
+mother: ʿĀtikah bint ʿAbdillāh b. ʿAmr b. Wahb
+clan: "[[Banū Sahm]]"
+tribe: "[[Quraysh]]"
+role: Poet of Quraysh
+primary_source: "*al-Iṣābah*, 4:76–77 (no. 4697); *Subul al-Hudā*, 5:250–252"
 ---
 
 # ʿAbdullāh b. al-Zibaʿrā (عبد الله بن الزبعرى السهمي)
-*The Chief Poet of Quraysh, The Penitent Laureate, and The Panegyrist of the Messenger of Allāh ﷺ*
+*Poet of Quraysh who opposed the Muslims and accepted Islam at the Conquest*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from *al-Iṣābah*, 4:76–77 (entry 4697), and *Subul al-Hudā*, 5:250–251, 295–296.
+ʿAbdullāh b. al-Zibaʿrā al-Sahmī ﵁ was one of the finest poets of [[Quraysh]] and was harsh against the Muslims, then accepted Islam at the [[Fatḥ Makkah|Conquest of Makkah]].[^i4.76] After his Islam he praised the Prophet ﷺ, who ordered a robe to be given to him.[^i4.77]
 
----
+## Name and lineage
 
-## 1. Lineage & Poetic Pre-Eminence
-ʿAbdullāh belonged to the influential Makkan clan of **Banū Sahm b. ʿAmr** of Quraysh (*al-Iṣābah*, 4:76).
+He was ʿAbdullāh b. al-Zibaʿrā b. Qays b. ʿAdī b. Saʿīd b. Sahm al-Qurashī al-Sahmī. *Al-Zibaʿrā* is pronounced with an *i* after the *zāy* and the *bāʾ*, a vowelless *ʿayn*, and a *rāʾ* followed by a short final *ā*. His mother was ʿĀtikah bint ʿAbdillāh b. ʿAmr b. Wahb b. Ḥudhāfah b. Jumaḥ.[^i4.76] His *kunyah* was Abū Saʿd.[^i4.77]
 
-- **Full Paternal Genealogy**: ʿAbdullāh b. al-Zibaʿrā (vocalized with *kasrah* on the *zāy* and *bāʾ*, and *sukūn* on the *ʿayn*: *al-Zibaʿrā*) b. Qays b. ʿAdī b. Saʿīd b. Sahm al-Qurashī al-Sahmī (*al-Iṣābah*, 4:76).
-- **Maternal Lineage**: His mother was ʿĀtikah bint ʿAbdillāh b. ʿAmr b. Wahb b. Ḥudhāfah b. Jumaḥ (*al-Iṣābah*, 4:76).
-- **Kunyah & Status**: Known by the kunyah Abū Saʿd. In pre-Islamic Arabia, he was unanimously regarded as **Shāʿir Quraysh** (the chief court poet and literary champion of Quraysh), matching the poetic prominence that **[[Ḥassān b. Thābit]]** ﵁ held in Madīnah (*al-Iṣābah*, 4:76–77).
-- **Pre-Islamic Polemics**: He utilized his razor-sharp poetic verses to lampoon the early Muslims, debate the theological claims of the Qurʾān, and glorify the pagan forces at the Battle of Uḥud and al-Khandaq (*al-Iṣābah*, 4:76).
+## Opposition to Islam
 
----
+It is reported that in [[Makkah al-Mukarramah|Makkah]] the Prophet ﷺ recited to al-Naḍr b. al-Ḥārith and others of Quraysh the verses declaring that they and what they worshipped besides Allāh were fuel of Jahannam (Qurʾān 21:98–100). When he had left, Ibn al-Zibaʿrā arrived, and al-Walīd b. al-Mughīrah told him what had been said. He replied that had he been there he would have got the better of the Prophet ﷺ, and told them to ask him whether everything worshipped besides Allāh was in Jahannam with its worshippers, since they worshipped the angels, the Jews ʿUzayr and the Christians ʿĪsā son of Maryam. Al-Walīd and those with him thought he had made his case. The Prophet ﷺ answered that whoever liked to be worshipped besides Allāh was with those who worshipped him, and that they worshipped only the devils and those whom the devils had ordered them to worship. Allāh then revealed the verses on those for whom the best reward had gone before (Qurʾān 21:101–103).[^s2.465]
 
-## 2. Flight to Najrān at Fatḥ Makkah (8 AH)
-On the twentieth of Ramaḍān in the year eight AH (**[[Fatḥ Makkah]]**), when the Messenger of Allāh ﷺ entered Makkah victorious, ʿAbdullāh b. al-Zibaʿrā—fearing retribution for his years of poetic warfare—fled the city alongside Hubayrah b. Abī Wahb al-Makhzūmī, taking refuge in **Najrān** (*al-Iṣābah*, 4:76; *Subul al-Hudā*, 5:250).
+When Quraysh resolved on war before [[Ghazwat Uḥud|Uḥud]], they sent him with [[ʿAmr b. al-ʿĀṣ]], Hubayrah b. Abī Wahb and others to call the Arabs out against the Messenger of Allāh ﷺ, and they stirred them up and gathered them.[^s4.182] [[Ḥassān b. Thābit]] ﵁ answered one of his poems with verses on [[Ghazwat al-Khandaq|al-Khandaq]].[^s4.393] Ibn al-Zibaʿrā also addressed verses to [[Bisr b. Sufyān al-Khuzāʿī]] in the affair of [[Banū Makhzūm]] seeking from [[Banū Khuzāʿah|Khuzāʿah]] the blood of [[al-Walīd b. al-Walīd]] b. al-Mughīrah.[^i1.425]
 
-While in exile in Najrān, verses reached him composed by **[[Ḥassān b. Thābit]]** ﵁ satirizing his flight:
-> «لَا تَعْدَمَنْ رَجُلًا أَحَلَّكَ بُغْضُهُ ... نَجْرَانَ فِي عَيْشٍ أَجَدَّ لَئِيمِ»
-> *"You shall not lack a man whose hatred of the truth has cast you into Najrān, to languish in a wretched, miserable life!"* (*al-Iṣābah*, 4:76).
+## Flight to Najrān and acceptance of Islam
 
-Stung by these verses and reflecting on the universal mercy the Prophet ﷺ had displayed toward the conquered Quraysh, ʿAbdullāh resolved to return and cast himself upon the clemency of the Messenger of Allāh ﷺ (*Subul al-Hudā*, 5:250).
+When the Messenger of Allāh ﷺ conquered Makkah, Ibn al-Zibaʿrā and Hubayrah b. Abī Wahb fled to Najrān,[^i4.76] a city in al-Yaman.[^s5.295] Ḥassān aimed some verses at him, among them: "May you never be without a man, hatred of whom has lodged you in Najrān, in a meagre, mean life."[^i4.76][^s5.250]
 
----
+When the verse reached him, he set out to the Messenger of Allāh ﷺ, who was sitting among his Companions. On seeing him the Prophet ﷺ said that this was Ibn al-Zibaʿrā, with a face in which was the light of Islam. Ibn al-Zibaʿrā greeted him and testified that there is no god but Allāh and that Muḥammad is His servant and Messenger. He said that he had been his enemy, had rallied forces against him and had gone out against him on horse, camel and foot; he had then fled to Najrān meaning never to accept Islam, until Allāh willed good for him and made Islam dear to him. He recalled the error he had been in, worshipping a stone to which sacrifices were made. The Prophet ﷺ said: "Praise be to Allāh who guided you to Islam; Islam wipes out what was before it."[^s5.251]
 
-## 3. Repentance & The Panegyric of Sincerity
-ʿAbdullāh journeyed from Najrān to Makkah and walked into the Sacred Mosque where the Messenger of Allāh ﷺ was seated surrounded by the Companions (*Subul al-Hudā*, 5:250). Standing before the Prophet ﷺ, he pronounced the Shahādah and recited his immortal ode of repentance and praise:
+## Poetry after his Islam
 
-> «يَا رَسُولَ الْمَلِيكِ إِنَّ لِسَانِي ... رَاتِقٌ مَا فَتَقْتُ إِذْ أَنَا بُورُ»
-> «إِذْ أُجَارِي الشَّيْطَانَ فِي سَنَنِ الْغَيِّ ... وَمَنْ مَالَ مَيْلَهُ مَثْبُورُ»
-> «جِئْتَنَا بِالْيَقِينِ وَالْبِرِّ وَالصِّدْقِ ... وَفِي الصِّدْقِ وَالْيَقِينِ السُّرُورُ»
-> «آمَنَ اللَّهُ مَا خَشِيتُ عَلَى نَفْسِي ... وَتَوْفِيقُهُ هُدًى وَنُورُ»
-> «إِنَّنِي مُعْتَذِرٌ إِلَيْكَ مِنَ الَّذِي ... أَسْدَيْتُ إِذْ أَنَا فِي الضَّلَالِ أَهِيمُ»
-> «فَالْيَوْمَ آمَنَ بِالنَّبِيِّ مُحَمَّدٍ ... قَلْبِي وَمُخْطِئُ هَذِهِ مَحْرُومُ»
-> 
-> *"O Messenger of the Sovereign Lord! Indeed, my tongue shall mend and repair all that it once tore apart in the days of my ruin!*
-> *When I raced alongside Satan along the tracks of delusion—and whoever swerves toward his path is utterly destroyed!*
-> *You have brought unto us absolute certitude, righteousness, and truth; and in truth and certitude lies supreme joy!*
-> *Allāh has granted me security from that which I feared for myself, and His divine enabling is pure guidance and light!*
-> *Indeed, I offer my profound apology to you for all that I wrought when I was wandering aimlessly in darkness!*
-> *So this day, my heart has firmly believed in the Prophet Muḥammad, and whoever is deprived of this faith is forever ruined!"*
-> (*al-Iṣābah*, 4:76–77; *Subul al-Hudā*, 5:250–251).
+In one of the poems he composed on accepting Islam he said that his tongue was mending what he had torn apart when he was lost in ruin, running alongside Satan in the ways of error, and that the Prophet ﷺ had brought certainty, goodness and truth.[^i4.76] In another he apologised for what he had done while wandering in error, in the days when Sahm and Makhzūm urged him to the most misguided course, declared that his heart now believed in the Prophet Muḥammad ﷺ, and asked for forgiveness for his slip.[^i4.77][^s5.251] He praised the Prophet ﷺ, who ordered a robe (*ḥullah*) to be given to him.[^i4.77] The date of his death is not recorded.
 
-### The Gift of the Prophetic Mantle
-The Messenger of Allāh ﷺ was deeply moved by his genuine remorse and poetic beauty. He smiled upon ʿAbdullāh, accepted his repentance, and commanded that an honorary robe of state (*ḥullah*) be bestowed upon him (*al-Iṣābah*, 4:77; *Subul al-Hudā*, 5:251).
+## Disputes and assessments
 
-From that hour onward, ʿAbdullāh b. al-Zibaʿrā dedicated his formidable poetic talents exclusively to the defense of Islam and the praise of the Prophet ﷺ (*al-Iṣābah*, 4:77).
+Al-Suhaylī held that the objection over the verses of Sūrat al-Anbiyāʾ did not follow. The address was directed at the idol-worshippers of Quraysh, so the mention of the angels was an evasion, and the verse says "what you worship", not "whom", which refers to things without reason. Another scholar held that Ibn al-Zibaʿrā was too eloquent not to know the difference, and that he argued by analogy, extending the reason for the ruling to everything worshipped. Among the answers to this are that ʿUzayr and the Messiah are among those for whom the best reward had gone before, that idols are unaccountable stones whose burning punishes no undeserving being, and that those others who were worshipped had not called people to worship them.[^s2.466]
 
----
+Of his standing as a poet, al-Zubayr judged the poetry of Ḍirār stronger than his and with fewer weak passages.[^i4.77]
 
-## 4. References
-1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 76–77, entry no. 4697 (*ʿAbdullāh b. al-Zibaʿrā al-Sahmī*).
-2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 250–251 (*Dhikr Islām ʿAbdillāh b. al-Zibaʿrā*); pp. 295–296 (*Sharḥ Gharīb Islām ʿAbdillāh b. al-Zibaʿrā*).
-3. al-Marzubānī, *Muʿjam al-Shuʿarāʾ*, entry on Abū Saʿd ʿAbdullāh b. al-Zibaʿrā.
+## References
+
+- *al-Iṣābah*, Ibn Ḥajar al-ʿAsqalānī.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+
+[^i1.425]: *al-Iṣābah*, 1:425.
+[^i4.76]: *al-Iṣābah*, no. 4697 (4:76), partly from Ibn Isḥāq.
+[^i4.77]: *al-Iṣābah*, no. 4697 (4:77), partly from al-Marzubānī and al-Zubayr.
+[^s2.465]: *Subul al-Hudā*, 2:465, from Ibn Isḥāq.
+[^s2.466]: *Subul al-Hudā*, 2:466.
+[^s4.182]: *Subul al-Hudā*, 4:182.
+[^s4.393]: *Subul al-Hudā*, 4:393.
+[^s5.250]: *Subul al-Hudā*, 5:250, from al-Wāqidī.
+[^s5.251]: *Subul al-Hudā*, 5:251, from al-Wāqidī.
+[^s5.295]: *Subul al-Hudā*, 5:295.
