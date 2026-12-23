@@ -1085,3 +1085,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.98.05 — «أجوده خلة» is perhaps a misprint of «حلة»; reading taken: "the finest of them in *khullah*", nothing built on clothing
 - 2026-12-23 · ledger · I6.98.07 — «في الصحيح عن حبان» is perhaps «خباب», who narrates it at K 1276; reading taken: as printed, a note cites K 1276 for the report
 - 2026-12-23 · ledger · S4.66.01 — Abū ʿAzīz is printed «بن عمير بن هشام», against «هاشم» in Muṣʿab's nasab; reading taken: as printed, a note should give him no nasab beyond "b. ʿUmayr"
+
+## Khālid b. al-Walīd
+- 2026-12-23 · ledger · I2.215.01 — the nasab is printed «عبد الله بن عمرو بن مخزوم»; reading taken: ʿAmr, as printed
+- 2026-12-23 · ledger · I2.215.02 — the mother's grandfather is printed «حرب», against Ḥazn for this family elsewhere; reading taken: as printed, a note may stop at "bint al-Ḥārith"
+- 2026-12-23 · ledger · I2.216.05 — «بني خزيمة», apparently Banū Jadhīmah; reading taken: as printed, a note takes the expedition from its own chapter
+- 2026-12-23 · ledger · I2.216.06 — «ثم شهد حنينا والطائف في هدم العزى» seems garbled; reading taken: only that he was at Ḥunayn and al-Ṭāʾif
+- 2026-12-23 · ledger · I2.216.15 — «ووضعت لما رفعه», perhaps «لواء رفعه»; reading taken: "you have lowered what the Messenger of Allāh ﷺ raised"
+- 2026-12-23 · ledger · I2.218.02 — «الحرة», perhaps al-Ḥīrah; reading taken: al-Ḥarrah as printed, a note may leave the place out
+- 2026-12-23 · ledger · I2.219.07 — «طليحة بن عبيد الله», perhaps Ṭalḥah; reading taken: as printed, the man better left unnamed
