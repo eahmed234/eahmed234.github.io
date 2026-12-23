@@ -1404,3 +1404,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Qatādah al-Anṣārī
 - 2026-12-23 · ledger · I7.274.02 — who said six *takbīr*s over him and "he was a Badrī" (ʿAlī is the last person named); reading taken: no speaker named
 - 2026-12-23 · ledger · I7.274.04 — who put him over Makkah in Khalīfah's words (ʿAlī by context); reading taken: "he was for a time put in charge of Makkah", no one named as appointing him
+- 2026-12-23 · verify · I7.274.03 — whether «وكان شهد مع عليّ مشاهده» is still al-Ḥasan b. ʿUthmān's or Ibn Ḥajar's own; reading taken: given as al-Ḥasan's account
