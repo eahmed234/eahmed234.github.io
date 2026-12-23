@@ -2,7 +2,7 @@
 
 - pages read: K 2541, 4138, 4900, 4902, 4903, 4904, 4905; M 1438, 1730, 2584, 2772, 2782.
 - taḥqīq: M1730.06, M1438.05.
-- feeds: Ghazwat Banī al-Muṣṭaliq
+- feeds: Ghazwat Banī al-Muṣṭaliq, ʿAbdullāh b. ʿUmar
 - skipped: isnāds; Qurʾānic lines and remarks printed after the matn; in M 1438, the narrations after the first, which do not name the expedition.
 - unsettled: none. K 4900–4905, M 2584, M 2772 and M 2782 do not name the expedition (see the notes on the entries).
 
