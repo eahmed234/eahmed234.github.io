@@ -1166,3 +1166,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.160.11 — «فذكر فيهم» has no name after it; reading taken: al-Miqdād is mentioned among the seven, as the sentence stands in his entry
 - 2026-12-23 · ledger · I6.160.12 — the print has «مخارق بن طارق», against «مخارق، عن طارق» in K 3952; reading taken: as printed, the note can cite K 3952
 - 2026-12-23 · ledger · I6.161.01 — «من طريقه» has no clear referent, and Karīmah is printed as al-Miqdād's «زوج» (6:160: his daughter); reading taken: as printed, no one identified
+- 2026-12-23 · rewrite · S 6:284 — «أبو معبد» is used of the host but the page never says it is al-Miqdād's kunyah (see Wafd Bahrāʾ above); reading taken: the kunyah and the alias Abū Maʿbad are left out of the note
