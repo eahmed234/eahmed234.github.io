@@ -42,7 +42,11 @@ The editor's note: al-Bukhārī has "you will not go beyond Allāh's command con
 ### M2273.04 · taḥqīq · plain
 > فمعنى الأول لن أعدو أنا أمر الله فيك من أني لا أجيبك إلى ما طلبته مما لا ينبغي لك من الاستخلاف أو المشاركة
 The editor's note: the meaning of the first wording is "I will not go beyond Allāh's command concerning you", in that I will not grant what you asked, which is not due to you, of succession or partnership.
-- note: the explanation follows «قال القاضي»; the print does not mark where his words end.
+- note: the explanation follows «قال القاضي»; the print does not mark where his words end. «الأول» is Muslim's wording, the one the note on the page opens with.
+
+### M2273.07 · taḥqīq · plain
+> ومعنى الثاني ولن تعدو أنت أمر الله في خيبتك فيما أملته من النبوة، وهلاكك دون ذلك، أو فيما سبق من قضاء الله تعالى وقدره في شقاوتك
+The editor's note: the meaning of the second wording is "you will not go beyond Allāh's command" in your failure to get the prophethood you hoped for and your perishing before it, or in what Allāh had already decreed of your wretchedness.
 
 ### M2273.05 · taḥqīq · plain
 > وقتله الله تعالى يوم اليمامة وهذا من معجزات النبوة

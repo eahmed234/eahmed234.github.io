@@ -893,3 +893,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.328.03 — Ḥanīfah's nasab «بن صعب بن بكر علي بن بكر» looks garbled, and he is called of al-Yaman; reading taken: as printed, the nasab better left out of the note
 - 2026-12-22 · ledger · K4374.01 — print «إنك أرى الذي أريت فيه» (al-Bukhārī 4374, Muslim 2274 «فيك») looks garbled; reading taken: the sense of «وإني لأراك», the print not quoted in a note
 - 2026-12-22 · rewrite · S6.326.16 — the year ten is given for «ذلك», not plainly for the delegation; reading taken: the note dates only the letters, and carries no year tag or date_hijri
+- 2026-12-22 · verify · S11.358.04 — «قال: وبعث به مع السائب بن العوام» does not say which letter «به» is; reading taken: the Prophet's ﷺ reply, the letter mentioned just before
+- 2026-12-22 · verify · S11.358.01 — 11:358 has the Prophet ﷺ write first and Musaylimah answer, while 6:326 gives Musaylimah's letter and the reply; reading taken: both told, the second as "another account", not reconciled
