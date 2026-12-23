@@ -9,79 +9,71 @@ tags:
   - ansari
   - mutah
   - martyr
-  - 12-ah
   - unverified
 aliases:
   - Thābit b. Aqram al-Balawī
   - Thabit ibn Aqram
   - Thabit b. Aqram
-kunya: Abū Zayd
-tribe: Quḍāʿah (Balī)
-confederacy: al-Anṣār (Banū ʿAmr b. ʿAwf)
+nisbah: al-Balawī
+lineage: Thābit b. Aqram b. Thaʿlabah b. ʿAdī b. al-ʿAjlān al-Balawī
+confederacy: Ally of al-Anṣār (of al-Aws)
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
-  - "[[Ghazwat Uḥud]]"
-  - "[[Ghazwat al-Khandaq]]"
-  - "[[Ṣulḥ al-Ḥudaybiyah]]"
-  - "[[Ghazwat Khaybar]]"
   - "[[Ghazwat Muʾtah]]"
-death: 12 AH (633 CE) (Buzākhah, Wars of Apostasy)
-death_cause: Martyred by Ṭulayḥah b. Khuwaylid al-Asadī
-primary_source: "*al-Iṣābah*, 1:500–501 (no. 874); *Subul al-Hudā*, 6:150–151"
+death: "In the caliphate of Abū Bakr, 11 or 12 AH; one report from ʿUrwah has him struck on an expedition in the Prophet's ﷺ lifetime"
+death_cause: Killed by Ṭulayḥah b. Khuwaylid al-Asadī
+primary_source: "*al-Iṣābah*, 1:500–501 (no. 874); *Subul al-Hudā*, 6:150; *al-Bidāyah*, 9:451, 9:491"
 ---
 
 # Thābit b. Aqram (ثابت بن أقرم البلوي)
-*The Veteran of Badr — Kingmaker of Muʾtah and Savior of the Army*
+*Ally of the Anṣār who fought at Badr and passed the banner to Khālid at Muʾtah*
 
-## 1. Lineage & Confederacies
-His full genealogy is **Thābit b. Aqram b. Thaʿlabah b. ʿAdī b. al-ʿAjlān al-Balawī** (*al-Iṣābah*, 1:500). By blood, he belonged to the ancient Yemeni tribe of **Balī** (a branch of Quḍāʿah) (*al-Iṣābah*, 1:500). 
+**Thābit b. Aqram al-Balawī** ﵁ was a Companion and an ally of the [[al-Anṣār|Anṣār]] who fought at [[Ghazwat Badr al-Kubrā|Badr]].[^i1.500] At [[Ghazwat Muʾtah|Muʾtah]] he took up the banner after [[ʿAbdullāh b. Rawāḥah]] ﵁ was killed, and it passed from him to [[Khālid b. al-Walīd]] ﵁.[^i1.500][^s6.150] He was killed by Ṭulayḥah b. Khuwaylid al-Asadī in the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^i1.501]
 
-Prior to Islam, his family migrated to Yathrib and entered into a formal confederacy (*ḥilf*) with the **[[al-Aws|Aws]]** of the Anṣār, specifically the clan of **Banū ʿAmr b. ʿAwf** in Qubāʾ (*al-Iṣābah*, 1:500). Through this alliance, he was reckoned among the prominent knights of the Anṣār.
+## Lineage and campaigns
 
-## 2. Early Sīrah Milestones & Badr
-Thābit embraced Islam in Madīnah following the Hijrah. He achieved the supreme rank of participating in **[[Ghazwat Badr al-Kubrā]]** (2 AH) (*al-Iṣābah*, 1:500). He was explicitly recorded among the Badri veterans by the premier early authority **[[Mūsā b. ʿUqbah]]** as well as Ibn Isḥāq (*al-Iṣābah*, 1:500).
+He was Thābit b. Aqram b. Thaʿlabah b. ʿAdī b. al-ʿAjlān al-Balawī, of Banū al-ʿAjlān.[^i1.500][^s6.150] His alliance (*ḥilf*) was with the Anṣār,[^i1.500] and in particular with [[al-Aws]].[^s4.94] He was at Badr and in what came after it.[^i1.500][^b9.491]
 
-He went on to witness **[[Ghazwat Uḥud]]**, the Battle of the Trench (**[[Ghazwat al-Khandaq]]**), the Treaty of al-Ḥudaybiyah (**[[Ṣulḥ al-Ḥudaybiyah]]**), and **[[Ghazwat Khaybar]]** (*al-Iṣābah*, 1:500).
+## The expedition to al-Ghamr
 
-## 3. Decisive Heroism at Ghazwat Muʾtah (8 AH)
-In Jumādā al-Ūlā 8 AH, Thābit marched in the three-thousand-man army sent to the Byzantine marches at **[[Ghazwat Muʾtah]]** (*Subul al-Hudā*, 6:145). 
+In Rabīʿ al-Awwal of the year 6 AH the Prophet ﷺ sent [[ʿUkkāshah b. Miḥṣan]] ﵁ with forty men, Thābit among them, to [[Sariyyat al-Ghamr|Ghamr Marzūq]], a water of [[Banū Asad]]. One report has it that Thābit was the commander. The Muslims drove off two hundred camels, and returned without having met any fighting or lost anyone.[^s6.77]
 
-During the march, when news arrived that Heraclius was encamped with a combined imperial and Arab confederate host of two hundred thousand warriors, [[Abū Hurayrah]] ﵁ expressed astonishment at the sheer magnitude of the enemy. Thābit b. Aqram turned to him and delivered the foundational ethos of early Islamic warfare:
-> «يَا أَبَا هُرَيْرَةَ، إِنَّكَ لَمْ تَشْهَدْنَا بِبَدْرٍ؛ إِنَّا لَمْ نُنْصَرْ بِالْكَثْرَةِ!»
-> *"O Abū Hurayrah! You were not with us at Badr: indeed, we are never granted victory through sheer numbers!"* (*al-Iṣābah*, 1:500; *Subul al-Hudā*, 6:148).
+## Muʾtah
 
-### Rescuing the Standard and Elevating Khālid
-When the battle joined, the three designated commanders appointed by the Prophet ﷺ fell in rapid succession: **[[Zayd b. Ḥārithah]]**, **[[Jaʿfar b. Abī Ṭālib]]**, and **[[ʿAbdullāh b. Rawāḥah]]** ﵃ were all martyred (*Subul al-Hudā*, 6:148–150). 
+At Muʾtah, when the enemy drew near, [[Abū Hurayrah]] ﵁ saw numbers, arms, horses, silk and gold such as none could face.[^s6.148] Thābit told him: "You did not witness Badr with us: we were not given victory by numbers."[^i1.500][^s6.148]
 
-As the white standard fell from Ibn Rawāḥah's lifeless hands and the Muslim lines began to fracture under the crushing weight of the Byzantine cavalry, Thābit b. Aqram darted into the swirling combat, seized the banner, planted it firmly in the earth, and bellowed to the army:
-> «يَا مَعْشَرَ الْمُسْلِمِينَ، اصْطَلِحُوا عَلَى رَجُلٍ مِنْكُمْ!»
-> *"O company of Muslims! Agree among yourselves upon a commander!"* (*al-Iṣābah*, 1:500; *Subul al-Hudā*, 6:150).
+After Ibn Rawāḥah was killed, Thābit took the banner and said: "Company of Muslims, agree upon a man from among you." They answered that he should be the one, but he refused, and the people agreed on Khālid b. al-Walīd.[^s6.150] In a report from Abū al-Yasar al-Anṣārī ﵁, it was Abū al-Yasar who handed the banner to Thābit, and Thābit gave it to Khālid, saying: "You know more of fighting than I."[^s6.150-yasar]
 
-The soldiers shouted back with one voice: *«We choose you!»* (*al-Iṣābah*, 1:500; *Subul al-Hudā*, 6:150). 
+## The mosque of harm
 
-Recognizing that the dire operational situation required a military genius of peerless tactical maneuverability, Thābit completely renounced personal ambition and replied:
-> «مَا أَنَا بِفَاعِلٍ!»
-> *"I shall not do so!"* (*al-Iṣābah*, 1:500; *Subul al-Hudā*, 6:150).
+According to one account, after [[Hadam Masjid al-Ḍirār|the destruction of the mosque of harm]] (*Masjid al-Ḍirār*), the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]] and offered the mosque to [[ʿĀṣim b. ʿAdī]] ﵁ to take as a house. ʿĀṣim would not take as a house a mosque about which Allāh had sent down what He sent down, and asked that it be given to Thābit, who had no dwelling. The Prophet ﷺ gave it to him. No child was ever born in that house.[^s5.472]
 
-Thābit ran through the ranks directly to **[[Khālid b. al-Walīd]]** ﵁—who had embraced Islam only a few months earlier—thrust the banner into his hands, and said:
-> «خُذْ هَذَا اللِّوَاءَ يَا أَبَا سُلَيْمَانَ، فَأَنْتَ أَعْلَمُ بِالْقِتَالِ مِنِّي!»
-> *"Take this standard, O Abū Sulaymān! For you are far more knowledgeable in the science of warfare than I!"* (*Subul al-Hudā*, 6:150).
+## Death
 
-Khālid hesitated out of deference to Thābit's seniority, saying: *«No, you possess a greater right to it: you are an elder of Islam and you fought at Badr!»* Thābit insisted with solemn finality:
-> «خُذْهُ، فَوَاللهِ مَا أَخَذْتُهُ إِلَّا لَكَ!»
-> *"Take it! For by Allāh, I did not seize it from the ground except for you!"* (*al-Iṣābah*, 1:500; *Subul al-Hudā*, 6:150).
+He was martyred in the days of the [[Ḥurūb al-Riddah|apostasy]].[^s6.77] [[Khālid b. al-Walīd|Khālid]] marched against Ṭulayḥah and sent Thābit and ʿUkkāshah ahead as scouts. They were met by Ṭulayḥah and his brother Salamah with those who were with them. Ṭulayḥah killed ʿUkkāshah, and he and Salamah killed Thābit. Khālid and his men came upon the two lying slain, which was hard on the Muslims, and he ordered that they be buried with their blood, in their two garments.[^b9.451]
 
-Khālid took command, broke nine swords in personal combat, executed his famous night reorganization of the wings, and saved the Muslim army from total encirclement (*Subul al-Hudā*, 6:151). Thābit b. Aqram's selfless decision was universally credited by classical historians as the pivotal catalyst that averted catastrophic annihilation at Muʾtah.
+Later, after Ṭulayḥah had accepted Islam, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said to him: "How can I love you when you have killed the two righteous men, ʿUkkāshah b. Miḥṣan and Thābit b. Aqram?" Ṭulayḥah answered: "Allāh honoured them by my hand, and did not disgrace me by their hands."[^i1.501]
 
-## 4. Martyrdom in the Wars of Apostasy (12 AH)
-During the Caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁, Thābit b. Aqram rode under the banner of Khālid b. al-Walīd to suppress the rebellion of the false prophet **Ṭulayḥah b. Khuwaylid al-Asadī** in the campaign of Buzākhah (12 AH) (*al-Iṣābah*, 1:500–501).
+## Points of disagreement
 
-Khālid dispatched Thābit b. Aqram alongside the celebrated Badri champion **[[ʿUkkāshah b. Miḥṣan]]** ﵁ as advance scouts (*al-Iṣābah*, 1:501). They encountered Ṭulayḥah and his brother Salamah in an ambush. Ṭulayḥah and his brother overwhelmed and martyred both Thābit and ʿUkkāshah before the main body could arrive (*al-Iṣābah*, 1:501). The Muslims found their bodies laid side by side on the sand, and Khālid wept over them and buried them together at Buzākhah (*al-Iṣābah*, 1:501).
+The authorities on the campaigns (*maghāzī*) agreed that Thābit was killed by Ṭulayḥah in the time of Abū Bakr.[^i1.501] This was in the year 11 AH, or, as it is also said, 12 AH.[^b9.491]
 
-Years later, after Ṭulayḥah accepted Islam and came to Madīnah during the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, ʿUmar rebuked him: *«How can my heart ever love you when you slew the two righteous champions of Islam: ʿUkkāshah b. Miḥṣan and Thābit b. Aqram?!»* Ṭulayḥah replied with eloquence:
-> «يَا أَمِيرَ الْمُؤْمِنِينَ، أَكْرَمَهُمَا اللهُ بِيَدِي وَلَمْ يُهِنِّي بِأَيْدِيهِمَا!»
-> *"O Commander of the Faithful! Allāh honored them both with martyrdom through my hands, and did not humiliate me [dying in apostasy] through their hands!"* (*al-Iṣābah*, 1:501).
+ʿUrwah differed: in a report from him, the Messenger of Allāh ﷺ sent a detachment towards al-Ghamrah in Najd under the command of Thābit, who was struck (*uṣība*) in it.[^i1.501-urwah] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that this apparently means that he was killed in the Prophet's ﷺ lifetime, but that the word may be interpreted to mean that he was wounded and did not die.[^i1.501] [[Ibn Kathīr]] calls the report from ʿUrwah that he was killed in the Prophet's ﷺ lifetime strange (*gharīb*), and holds the first view correct.[^b9.491] Of the expedition to Ghamr Marzūq, [[al-Ṣāliḥī]] dismisses the statement that Thābit was struck in it, since he was martyred in the days of the apostasy.[^s6.77]
 
-## 5. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1, pp. 500–501 (biography no. 874).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 6, pp. 148–151 (*Dhikr Taʾmīr al-Muslimīn Khālid b. al-Walīd*).
+## References
+
+1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+3. Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*.
+
+[^i1.500]: *al-Iṣābah*, no. 874 (1:500), from Mūsā b. ʿUqbah (Badr), Ibn Isḥāq (the banner) and al-Wāqidī (the words to Abū Hurayrah).
+[^i1.501]: *al-Iṣābah*, no. 874 (1:501).
+[^i1.501-urwah]: *al-Iṣābah*, no. 874 (1:501), from al-Ṭabarānī, by way of Ibn Lahīʿah from Abū al-Aswad from ʿUrwah.
+[^s4.94]: *Subul al-Hudā*, 4:94.
+[^s5.472]: *Subul al-Hudā*, 5:472.
+[^s6.77]: *Subul al-Hudā*, 6:77–78, from al-Wāqidī; the report that Thābit was the commander is from Ibn ʿĀʾidh.
+[^s6.148]: *Subul al-Hudā*, 6:148, from al-Wāqidī.
+[^s6.150]: *Subul al-Hudā*, 6:150, from Ibn Isḥāq.
+[^s6.150-yasar]: *Subul al-Hudā*, 6:150, from al-Ṭabarānī. Ibn Mandah narrated from Abū al-Yasar, with a weak chain, that Thābit took the banner and handed it to Khālid: *al-Iṣābah*, no. 874 (1:500).
+[^b9.451]: *al-Bidāyah*, 9:451.
+[^b9.491]: *al-Bidāyah*, 9:491.

@@ -386,7 +386,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[ʿAbdullāh b. al-Zibaʿrā]] ﵁ — *Premier poet of Quraysh who offered his heartfelt panegyric of repentance and was gifted an honorary mantle by the Prophet ﷺ*
 
 ### Heroes & Martyrs of Muʾtah
-- [[Thābit b. Aqram]] ﵁ — *Badri veteran of the Anṣār who seized the falling standard at Muʾtah and elevated Khālid b. al-Walīd*
+- [[Thābit b. Aqram]] ﵁ — *Ally of the Anṣār, at Badr, who took up the banner at Muʾtah, which passed to Khālid b. al-Walīd*
 - [[al-Ḥārith b. ʿUmayr al-Azdī]] ﵁ — *The sole murdered diplomatic envoy of the Prophet ﷺ whose assassination provoked Muʾtah*
 - [[Quṭbah b. Qatādah al-ʿUdhrī]] ﵁ — *Commander of the Right Flank at Muʾtah and slayer of the Byzantine auxiliary general Mālik b. Zāfilah*
 
