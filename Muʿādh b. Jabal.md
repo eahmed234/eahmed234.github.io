@@ -12,57 +12,142 @@ tags:
   - khazraji
   - badri
   - jurist
-  - 18-ah
   - unverified
-death: 18 AH (Plague of ʿAmwās, Jordan, Syria)
-lineage: "Anṣārī of [[al-Khazraj]], Banū Salimah"
-role: "Master of Halal and Haram, Collector of the Qurʾān, Envoy to Yemen"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, p. 451; vol. 6, pp. 200–208; vol. 11, pp. 327–330); [[al-Iṣābah]] (6:107–109, entry 8055)"
+kunya: Abū ʿAbd al-Raḥmān
+lineage: "al-Anṣārī al-Khazrajī, of [[Banū Salimah]]"
+death_hijri: "17 or 18; also said 19"
+death_place: East of Ghawr Baysān, in al-Shām
+children: ʿAbd al-Raḥmān (it is also said he had no child)
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+  - "[[Ghazwat al-Khandaq|al-Khandaq]]"
+  - "[[Ghazwat Tabūk|Tabūk]]"
+role: "Teacher and the Prophet's ﷺ envoy to al-Yaman"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (6:107–109, no. 8055)"
 ---
 
-# Muʿādh b. Jabal (معاذ بن جبل السلمي) ﵁
-*Abū ʿAbd al-Raḥmān al-Khazrajī al-Salamī — Master of the Lawful and the Prohibited, Collector of the Qurʾān, and Envoy to Yemen*
+# Muʿādh b. Jabal (معاذ بن جبل) ﵁
 
-## 1. Lineage, Physical Description & Early Islam
-He is Muʿādh b. Jabal b. ʿAmr b. Aws b. ʿĀʾidh b. ʿAdī b. Kaʿb b. ʿAmr b. Udayy b. ʿAlī b. Asad b. Sāridah b. Yazīd b. Jusham b. ʿAdī b. Nābī b. Tamīm b. Kaʿb b. Salimah al-Anṣārī al-Khazrajī (kunya: Abū ʿAbd al-Raḥmān) (*al-Iṣābah*, 6:107). 
+*Abū ʿAbd al-Raḥmān al-Anṣārī al-Khazrajī, foremost in the knowledge of the lawful and the forbidden*
 
-Classical authorities described his noble physical presence:
-> Abū Idrīs al-Khawlānī described him: *“He was white-complexioned, luminous of face, with gleaming front teeth and naturally kohl-rimmed dark eyes”* (*al-Iṣābah*, 6:107).
-> Kaʿb b. Mālik ﵁ recalled: *“He was a handsome, generous youth, among the finest young men of his clan”* (*al-Iṣābah*, 6:107).
-> Al-Wāqidī affirmed: *“He was among the most handsome of men”* (*al-Iṣābah*, 6:107).
+Muʿādh b. Jabal ﵁ was a Companion of the [[al-Anṣār|Anṣār]], a leading authority on the lawful and the forbidden, whom the Prophet ﷺ sent to al-Yaman.[^i6.107][^i6.108] He was at al-ʿAqabah and Badr, was among those who collected the Qurʾān in the Prophet's ﷺ lifetime, and died of the plague in al-Shām.[^i6.108][^i6.109]
 
-Muʿādh embraced Islam in Yathrib as a youth and pledged allegiance at [[Bayʿat al-ʿAqabah al-Thāniyah]] (*al-Iṣābah*, 6:108). Following the pledge, he and fellow youths of Banū Salimah took the wooden idols of the clan by night and cast them into refuse pits to turn their elders from polytheism (*Subul al-Hudā*, 3:222).
+## Lineage and family
 
-## 2. Scholarly Preeminence & Quranic Compilation
-Muʿādh stood at the apex of sacred knowledge among the Companions:
-- **Master of Jurisprudence**: The Prophet ﷺ pronounced:
-  > «أَعْلَمُ أُمَّتِي بِالْحَلَالِ وَالْحَرَامِ مُعَاذُ بْنُ جَبَلٍ»
-  > *"The most knowledgeable of my nation concerning the lawful and the prohibited is Muʿādh b. Jabal"* (*al-Iṣābah*, 6:109; *Subul al-Hudā*, 11:328).
-- **Compiler of the Qurʾān**: He was one of the four Anṣār who completely memorized and collected the Qurʾān during the lifetime of the Prophet ﷺ (*al-Iṣābah*, 6:108; *Subul al-Hudā*, 11:330). The Messenger of Allāh ﷺ said:
-  > «اقْرَءُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ»
-  > *"Take the Qurʾān from four,"* naming Muʿādh among them (*al-Iṣābah*, 6:108).
-- **Leadership on the Day of Judgment**: The Prophet ﷺ said:
-  > «يَأْتِي مُعَاذٌ يَوْمَ الْقِيَامَةِ أَمَامَ النَّاسِ بِرَتْوَةٍ»
-  > *"Muʿādh will come on the Day of Resurrection a ratwah [prominently ahead] of the scholars"* (*al-Iṣābah*, 6:109).
-- **Ibn Masʿūd’s Praise**: Masrūq narrated that when **[[ʿAbdullāh b. Masʿūd]]** ﵁ recited: *“Verily, Muʿādh was an ummah, devoutly obedient to Allāh...”* and was asked whether he meant Ibrāhīm, he replied: *“No, we used to liken Muʿādh to Ibrāhīm ﵊!”* (*al-Iṣābah*, 6:108).
-- **ʿUmar’s Reliance**: **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ proclaimed: *“Women are incapable of giving birth to the likes of Muʿādh; were it not for Muʿādh, ʿUmar would have been destroyed!”* (*al-Iṣābah*, 6:108).
+He was Muʿādh b. Jabal b. ʿAmr b. Aws b. ʿĀʾidh b. ʿAdī b. Kaʿb b. ʿAmr b. Udayy b. ʿAlī b. Asad b. Sāridah b. Yazīd b. Jusham b. ʿAdī b. Nābī b. Tamīm b. Kaʿb b. Salimah, of the [[al-Khazraj|Khazraj]].[^i6.107] His mother, Umm Manīʿ, was Asmāʾ bint ʿAmr b. ʿAdī of [[Banū Salimah]]; her father and grandfather are also given in the reverse order, as ʿAdī b. ʿAmr. She is reported to have attended al-ʿAqabah.[^s3.203] ʿAbdullāh b. al-Jadd, who was present at Badr, was his brother by the same mother.[^s5.437] Muʿādh married a woman of al-Sakūn called Ramlah, and al-Sakūn rallied to him because of this tie.[^b9.431]
 
-## 3. Key Sīrah Milestones
-- **The Major Ghazawāt**: Fought at **[[Ghazwat Badr al-Kubrā]]** at age twenty-one, followed by **[[Ghazwat Uḥud]]**, **[[Ghazwat al-Khandaq]]**, and all subsequent campaigns (*al-Iṣābah*, 6:107–108).
-- **Prophecy at Tabūk (9 AH)**: Stood beside the Prophet ﷺ at ʿAyn Tabūk, where the Prophet ﷺ told him: *“O Muʿādh, if your life is prolonged, you will soon see what is here filled with lush gardens!”* (*Subul al-Hudā*, 5:451).
-- **Mission to Yemen (10 AH)**: The Prophet ﷺ appointed Muʿādh as supreme judge, teacher, and governor over Yemen (*al-Iṣābah*, 6:108; *Subul al-Hudā*, 6:200). The Prophet ﷺ wrote to the people of Yemen: *“I have dispatched to you the best of my companions”* (*al-Iṣābah*, 6:109). 
-  As Muʿādh rode out, the Prophet ﷺ walked beside his mount giving him his celebrated counsel:
-  > «يَسِّرَا وَلَا تُعَسِّرَا، وَبَشِّرَا وَلَا تُنَفِّرَا، وَتَطَاوَعَا وَلَا تَخْتَلِفَا»
-  > *"Make things easy and do not make them difficult; give glad tidings and do not repel; cooperate and do not differ!"* (*Subul al-Hudā*, 6:201).
-- **Prophetic Love**: The Prophet ﷺ grasped his hand and said:
-  > «يَا مُعَاذُ، وَاللَّهِ إِنِّي لَأُحِبُّكَ!»
-  > *"O Muʿādh, by Allāh I love you!"* and instructed him never to neglect saying after every prayer: *“O Allāh, assist me in remembering You, thanking You, and worshipping You with excellence”* (*al-Iṣābah*, 6:108).
+He was fair and bright of face, with gleaming front teeth and dark-rimmed eyes, and was among the most handsome of men.[^i6.107] He was tall, with fine hair.[^b10.80] He was a handsome, generous young man, among the best of the youths of his people,[^i6.107] noted for forbearance, modesty and generosity.[^i6.108] It was said that he asked Allāh for nothing but that He gave it to him.[^i6.108]
 
-## 4. Demise in Syria
-Muʿādh remained in Yemen until returning to Madīnah during the caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*al-Iṣābah*, 6:109). He later joined the Muslim armies in Syria, where he succumbed to the catastrophic Plague of ʿAmwās in 18 AH (or 17 AH) at approximately thirty-four or thirty-eight years of age (*al-Iṣābah*, 6:109; *Subul al-Hudā*, 11:328).
+## Islam
 
-## 5. Classical References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 6, pp. 107–109 (entry no. 8055).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 451 (*Ghazwat Tabūk*).
-3. *Subul al-Hudā*, vol. 6, pp. 200–208 (*Irsāl Muʿādh b. Jabal ilā al-Yaman*).
-4. *Subul al-Hudā*, vol. 11, pp. 327–330 (*Man Kāna Yuftī ʿalā ʿAhd Rasūlillāh ﷺ*).
+Muʿādh accepted Islam and was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]]. He and other young men of Banū Salimah, [[Muʿādh b. ʿAmr b. al-Jamūḥ|Muʿādh b. ʿAmr]] among them, used to go by night to the idol of [[ʿAmr b. al-Jamūḥ]], carry it off and throw it into one of the pits of the clan.[^s3.222]
+
+## Life with the Prophet ﷺ
+
+After the emigration the Prophet ﷺ made him the brother of [[ʿAbdullāh b. Masʿūd]] ﵁ or, in another view, of [[Jaʿfar b. Abī Ṭālib]] ﵁.[^b10.80] He was present at [[Ghazwat Badr al-Kubrā|Badr]] at the age of twenty-one[^i6.108] and at all the campaigns.[^i6.107]
+
+[[Anas b. Mālik]] ﵁ related that Muʿādh was riding behind the Prophet ﷺ, who called him three times and then said that Allāh forbids to the Fire anyone who testifies truthfully from his heart that there is no god but Allāh and that Muḥammad is the Messenger of Allāh. Muʿādh asked whether he should give the people the good news, and the Prophet ﷺ answered that they would then rely on it. Muʿādh told of it at his death, to avoid sin.[^bukh128] Once, when he was riding behind the Prophet ﷺ on a donkey called ʿUfayr, he was told that the right of Allāh over His servants is that they worship Him and associate nothing with Him, and their right upon Him that He does not punish one who associates nothing with Him.[^bukh2856] The Prophet ﷺ also told him that he loved him, and spoke to him of what to say after every prayer.[^i6.108]
+
+Muʿādh used to pray with the Prophet ﷺ and then go back and lead his own people in prayer.[^bukh700] One nightfall a man with two water-camels left his camel to join him, and Muʿādh recited [[Sūrat al-Baqarah]] or al-Nisāʾ, so the man left. On hearing the man's complaint the Prophet ﷺ said, "O Muʿādh, are you one who puts people to trial?" and asked why he had not prayed with *al-Aʿlā*, *al-Shams* and *al-Layl*, since the old, the weak and those with a need prayed behind him.[^bukh705]
+
+When the Prophet ﷺ set out against [[Banū Hawāzin|Hawāzin]] ([[Ghazwat Ḥunayn|Ḥunayn]]), he left ʿAttāb b. Asīd over [[Makkah al-Mukarramah|Makkah]] and Muʿādh with him to teach its people the *sunan* and *fiqh*.[^s5.312] News of the victory over Hawāzin reached them there, and both rejoiced.[^s5.320] When the Prophet ﷺ later left Makkah after his *ʿumrah* from al-Jiʿrānah, he again left Muʿādh with ʿAttāb to teach the people the Qurʾān; according to some, [[Abū Mūsā al-Ashʿarī]] ﵁ stayed with him.[^s5.406]
+
+On the campaign of [[Ghazwat Tabūk|Tabūk]] the Prophet ﷺ combined Ẓuhr with ʿAṣr and Maghrib with ʿIshāʾ. At the spring of [[Tabūk]], after its water had flowed, he said: "Soon, Muʿādh, if your life is long, you will see what is here filled with gardens."[^musl706] Muʿādh said that he heard the water burst out with a noise like thunderclaps.[^s5.465] When a man of Banū Salimah spoke ill of [[Kaʿb b. Mālik]] ﵁, who had stayed behind, Muʿādh replied: "Evil is what you said; by Allāh, O Messenger of Allāh, we knew nothing of him but good." The Prophet ﷺ was silent.[^bukh4418][^s5.474]
+
+## Mission to al-Yaman
+
+The Prophet ﷺ sent Abū Mūsā and Muʿādh to al-Yaman before the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s6.229] Each was set over a district (*mikhlāf*) of the two that made up al-Yaman, and he told them: "Make things easy and do not make them hard; give glad tidings and do not drive away."[^bukh4341] Muʿādh had the upper district and Abū Mūsā the lower.[^s6.229] The Prophet ﷺ made him commander over al-Yaman,[^i6.108] and over al-Janad.[^s11.340]
+
+He told Muʿādh that he was going to a People of the Book. He was to call them to testify that there is no god but Allāh and that Muḥammad is the Messenger of Allāh; if they obeyed, to tell them of the five daily prayers, and then of the *ṣadaqah* taken from their rich and returned to their poor. He was to beware of taking the choicest of their property and to fear the supplication of the wronged, for there is no screen between it and Allāh.[^bukh1496] When Muʿādh set out, the Prophet ﷺ went out with him giving him counsel, Muʿādh riding and the Prophet ﷺ walking in the shade of his mount. He then said that Muʿādh might not meet him after that year and might pass by his mosque and his grave, and Muʿādh wept at the parting.[^s6.5][^s6.6] It is also reported that the Prophet ﷺ prayed for his protection on every side,[^i6.108] that he allowed him to accept gifts because of the debt that had come upon him,[^i6.108] and that he wrote to the people of al-Yaman, "I have sent you the best of my people", in a report with an interrupted chain.[^i6.109] In another report the Prophet ﷺ mounted him on his she-camel and told him to build a mosque where she knelt at al-Janad; when she knelt there, Muʿādh gave the call to prayer and prayed.[^s10.58]
+
+The Prophet's ﷺ messengers to the people of al-Yaman were Muʿādh and Mālik b. Murārah, to whom they were to hand the *ṣadaqah* and the *jizyah*;[^s11.371] his letter named Muʿādh as their commander.[^s11.372] Muʿādh also served as a teacher for al-Yaman and Ḥaḍramawt, moving from land to land.[^b9.429]
+
+On arriving, he led the people in the dawn prayer and recited "And Allāh took Ibrāhīm as a friend", and a man among them said, "The eye of Ibrāhīm's mother was gladdened."[^bukh4348] He travelled in his territory near Abū Mūsā's and once rode to him on his mule. Finding there a bound man who had disbelieved after accepting Islam, he would not dismount until the man had been killed. Asked how he recited the Qurʾān, he said that he slept the first part of the night, then rose and recited, seeking reward for his sleep as for his rising.[^bukh4341]
+
+When al-Aswad al-ʿAnsī took Ṣanʿāʾ, Muʿādh fled, and went with Abū Mūsā to Ḥaḍramawt.[^b9.429] Later the people in Ṣanʿāʾ agreed on him, and he had led them in prayer for only three days when news came of the Prophet's ﷺ death.[^b9.436]
+
+## Qurʾān, knowledge and merits
+
+The Prophet ﷺ said: "Seek the recitation of the Qurʾān from four": [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], [[Sālim Mawlā Abī Ḥudhayfah]], [[Ubayy b. Kaʿb|Ubayy]] and Muʿādh.[^bukh3806][^musl2464] Anas said that four collected the Qurʾān in the Prophet's ﷺ time, all of the Anṣār: Ubayy, Muʿādh, Abū Zayd and [[Zayd b. Thābit]].[^bukh3810] Another report counts six of the Anṣār, Muʿādh among them.[^s11.330]
+
+He was one of those who gave legal opinions in the Prophet's ﷺ lifetime.[^s11.328] The Prophet ﷺ is reported to have said that the most knowledgeable of them in the lawful and the forbidden was Muʿādh,[^i6.109] and, in a *mursal* report, that Muʿādh would come on the Day of Resurrection ahead of the people by a *ratwah*.[^i6.109] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] once recited, "Muʿādh was an *ummah*, devoutly obedient to Allāh", and, when told that he had forgotten the verse, said that he had not, for they used to liken Muʿādh to Ibrāhīm ﵇.[^i6.108] In a story told by elders to Abū Sufyān, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said: "Women are unable to give birth to the like of Muʿādh; were it not for Muʿādh, ʿUmar would have perished."[^i6.108]
+
+He narrated ḥadīths from the Prophet ﷺ. Among those who narrated from him were ʿUmar, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], [[Abū Qatādah al-Anṣārī|Abū Qatādah]] and ʿAbd al-Raḥmān b. Samurah, as well as senior Followers.[^i6.108]
+
+## After the Prophet ﷺ
+
+Muʿādh came back from al-Yaman in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^i6.109] He then went to al-Shām and remained there until his death.[^b10.81] According to one account he commanded the right wing of the Muslim army against the Romans.[^b9.553] When he heard, during the siege of Damascus, that some had judged [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] incapable and preferred [[Khālid b. al-Walīd]], he was angry and said that Abū ʿUbaydah was among the best of those who walked on the earth.[^i3.477]
+
+## Death
+
+When Abū ʿUbaydah was stricken by the plague he appointed Muʿādh to succeed him, and Muʿādh was then stricken too.[^b10.81] He appointed [[Yazīd b. Abī Sufyān]] to succeed him, and ʿUmar confirmed the appointment.[^i6.517] This was the plague of ʿAmwās.[^b9.164] He died east of Ghawr Baysān.[^b10.82]
+
+His son ʿAbd al-Raḥmān, a man of merit, was with him at al-Yarmūk and died in the same plague.[^i5.38]
+
+## Disagreements
+
+**Brotherhood.** Al-Wāqidī reported consensus that Muʿādh was paired with Ibn Masʿūd; [[Ibn Isḥāq]] said it was with Jaʿfar.[^b10.80] The pairing with Jaʿfar, who was then in [[Abyssinia|al-Ḥabashah]],[^s3.365] is defended on the ground that the brotherhoods need not all have been made at one time.[^s3.368]
+
+**Who defended Kaʿb.** It is also said that the man who answered for Kaʿb at Tabūk was Abū Qatādah; [[al-Wāqidī]] held that Muʿādh is the better established.[^s5.474]
+
+**Date of the mission.** It is placed on the Prophet's ﷺ return from Tabūk, and it is also said to have been in Rabīʿ al-Awwal of the year 10.[^s11.370]
+
+**Children.** Al-Wāqidī said that no child was born to him; others that he had a son, ʿAbd al-Raḥmān.[^b10.80] It has been suggested that those who denied him a child meant that he left none behind, since ʿAbd al-Raḥmān died before him.[^i5.38]
+
+**Year of death and age.** He died in 17 or 18;[^i6.109] it is also said 19. The well-known view gives his age as thirty-eight;[^b10.82] it is also given as thirty-four.[^i6.109]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh128]: *Ṣaḥīḥ al-Bukhārī*, no. 128.
+[^bukh700]: *Ṣaḥīḥ al-Bukhārī*, no. 700.
+[^bukh705]: *Ṣaḥīḥ al-Bukhārī*, no. 705.
+[^bukh1496]: *Ṣaḥīḥ al-Bukhārī*, no. 1496.
+[^bukh2856]: *Ṣaḥīḥ al-Bukhārī*, no. 2856.
+[^bukh3806]: *Ṣaḥīḥ al-Bukhārī*, no. 3806.
+[^bukh3810]: *Ṣaḥīḥ al-Bukhārī*, no. 3810.
+[^bukh4341]: *Ṣaḥīḥ al-Bukhārī*, no. 4341.
+[^bukh4348]: *Ṣaḥīḥ al-Bukhārī*, no. 4348.
+[^bukh4418]: *Ṣaḥīḥ al-Bukhārī*, no. 4418.
+[^musl706]: *Ṣaḥīḥ Muslim*, no. 706.
+[^musl2464]: *Ṣaḥīḥ Muslim*, no. 2464.
+[^s3.203]: *Subul al-Hudā*, 3:203 n. 2 (taḥqīq).
+[^s3.222]: *Subul al-Hudā*, 3:222, from Ibn Isḥāq and others.
+[^s3.365]: *Subul al-Hudā*, 3:365.
+[^s3.368]: *Subul al-Hudā*, 3:368.
+[^s5.312]: *Subul al-Hudā*, 5:312.
+[^s5.320]: *Subul al-Hudā*, 5:320.
+[^s5.406]: *Subul al-Hudā*, 5:406; Abū Mūsā is added by al-Wāqidī and al-Ḥākim.
+[^s5.437]: *Subul al-Hudā*, 5:437, from al-Wāqidī.
+[^s5.465]: *Subul al-Hudā*, 5:465.
+[^s5.474]: *Subul al-Hudā*, 5:474.
+[^s6.5]: *Subul al-Hudā*, 6:5.
+[^s6.6]: *Subul al-Hudā*, 6:6, from Aḥmad and Abū Yaʿlā with trustworthy transmitters.
+[^s6.229]: *Subul al-Hudā*, 6:229.
+[^s10.58]: *Subul al-Hudā*, 10:58, from Ibn ʿAbd al-Ḥakam.
+[^s11.328]: *Subul al-Hudā*, 11:328.
+[^s11.330]: *Subul al-Hudā*, 11:330, from al-Shaʿbī.
+[^s11.340]: *Subul al-Hudā*, 11:340.
+[^s11.370]: *Subul al-Hudā*, 11:370, from *Zād al-Maʿād*.
+[^s11.371]: *Subul al-Hudā*, 11:371, from Ibn Saʿd.
+[^s11.372]: *Subul al-Hudā*, 11:372.
+[^i3.477]: *al-Iṣābah*, 3:477, from Ibn Saʿd with a good chain.
+[^i5.38]: *al-Iṣābah*, no. 6248 (5:38), from Abū ʿUmar and Abū Ḥudhayfah al-Bukhārī.
+[^i6.107]: *al-Iṣābah*, no. 8055 (6:107), from Abū Idrīs al-Khawlānī, Kaʿb b. Mālik and al-Wāqidī.
+[^i6.108]: *al-Iṣābah*, no. 8055 (6:108), including reports of Sayf in *al-Futūḥ*, Abū Dāwūd and Abū Nuʿaym.
+[^i6.109]: *al-Iṣābah*, no. 8055 (6:109), including reports of al-Tirmidhī and Ibn Saʿd.
+[^i6.517]: *al-Iṣābah*, 6:517.
+[^b9.164]: *al-Bidāyah wa-l-Nihāyah*, 9:164.
+[^b9.429]: *al-Bidāyah wa-l-Nihāyah*, 9:429, from Sayf b. ʿUmar.
+[^b9.431]: *al-Bidāyah wa-l-Nihāyah*, 9:431, from Sayf b. ʿUmar.
+[^b9.436]: *al-Bidāyah wa-l-Nihāyah*, 9:436, from Sayf.
+[^b9.553]: *al-Bidāyah wa-l-Nihāyah*, 9:553, from Isḥāq b. Bishr.
+[^b10.80]: *al-Bidāyah wa-l-Nihāyah*, 10:80.
+[^b10.81]: *al-Bidāyah wa-l-Nihāyah*, 10:81.
+[^b10.82]: *al-Bidāyah wa-l-Nihāyah*, 10:82.
