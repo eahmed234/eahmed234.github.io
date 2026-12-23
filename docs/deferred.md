@@ -1167,3 +1167,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.160.12 — the print has «مخارق بن طارق», against «مخارق، عن طارق» in K 3952; reading taken: as printed, the note can cite K 3952
 - 2026-12-23 · ledger · I6.161.01 — «من طريقه» has no clear referent, and Karīmah is printed as al-Miqdād's «زوج» (6:160: his daughter); reading taken: as printed, no one identified
 - 2026-12-23 · rewrite · S 6:284 — «أبو معبد» is used of the host but the page never says it is al-Miqdād's kunyah (see Wafd Bahrāʾ above); reading taken: the kunyah and the alias Abū Maʿbad are left out of the note
+
+## ʿAmr b. al-ʿĀṣ
+- 2026-12-23 · ledger · I4.538.08 — «يواري حلومهم الخبال» is garbled (manuscript variants differ); reading taken: left unrendered
+- 2026-12-23 · ledger · I4.539.04 — «عمر بن إسحاق», with «عمير» in manuscript أ and in the report's own «قال عمير»; reading taken: ʿUmar b. Isḥāq at the chain's head, ʿUmayr where the report prints it
+- 2026-12-23 · ledger · I4.539.05 — the verb «لأستقلن» is unclear; reading taken: left unrendered
+- 2026-12-23 · ledger · I4.539.10 — «فمات وهو أميرها» does not name who died; reading taken: the Prophet ﷺ died while ʿAmr was governor of ʿUmān
+- 2026-12-23 · ledger · I4.540.03 — «أبي مليكة» in the grading, against «ابن أبي مليكة» in the next report; reading taken: as printed
