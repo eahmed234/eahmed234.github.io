@@ -8,7 +8,7 @@ aliases:
 type: person
 kunya: Abū Bishr
 nisbah: al-Anṣārī al-Khazrajī al-Salamī
-spouse: Khulaysah bint Qays
+spouse: Khulaysah bint Qays (also given as Khulaydah)
 children:
   - "[[Bishr b. al-Barāʾ]]"
   - Umm Bishr
@@ -35,7 +35,7 @@ He was al-Barāʾ b. Maʿrūr b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿ
 
 His wife was Khulaysah bint Qays b. Thābit al-Ashjaʿiyyah, of Banū Duhmān, who gave the pledge, transmitted ḥadīth and was the mother of his son [[Bishr b. al-Barāʾ|Bishr]] ﵁.[^i8.106] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that the mother of Bishr was Khulaydah, and she was also called Umm Bishr.[^i8.364] Bishr witnessed al-ʿAqabah with his father, then [[Ghazwat Badr al-Kubrā|Badr]] and what came after it. He died after [[Ghazwat Khaybar|Khaybar]] from a mouthful of the poisoned sheep that he ate with the Prophet ﷺ.[^i1.426]
 
-Al-Barāʾ also had a daughter, Umm Bishr; her own name is said to have been Khulaydah, and also al-Sulāf. When [[Kaʿb b. Mālik]] ﵁ was dying, she came to him and asked him to give her greeting to her father if he met him.[^i8.364]
+Al-Barāʾ also had a daughter, Umm Bishr; her own name is said to have been Khulaydah, and also al-Sulāf, though Ibn Ḥajar concluded that Khulaydah was the name of Bishr's mother. When [[Kaʿb b. Mālik]] ﵁ was dying, this daughter came to him and asked him to give her greeting to her father if he met him.[^i8.364]
 
 ## The journey to Makkah and the qiblah
 Kaʿb b. Mālik related that they set out among the pilgrims of their people who were still polytheists, having already prayed and gained understanding, and that al-Barāʾ, their chief and elder, was with them. At the outskirts of al-Baydāʾ he told them that he had decided not to put "this structure", the Kaʿbah, behind his back, and to pray towards it. They answered that they had heard only that the Prophet ﷺ prayed towards al-Shām and would not oppose him. When the time of prayer came they therefore faced al-Shām and he faced the Kaʿbah. They faulted him for it, but he persisted until they reached [[Makkah al-Mukarramah|Makkah]].[^s3.201][^s3.202]
