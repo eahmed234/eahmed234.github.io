@@ -1581,3 +1581,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S5.245.01 — «خذوها يا بني شيبة», where the other reports on 5:245 address Banū (Abī) Ṭalḥah; reading taken: as printed
 - 2026-12-23 · ledger · B9.604.01 vs B9.610.02 — Ibn Jarīr has him killed at Ajnādayn, Ibn Kathīr holds that he lived past the year forty; reading taken: both given, the verdicts attributed
 - 2026-12-23 · rewrite · I4.373.03 — «أمه أم سعيد بن الأوس», «بن» after a woman's name; reading taken: "Umm Saʿīd b. al-Aws", as printed
+- 2026-12-23 · verify · S5.237.02 vs I4.373.03 — his mother is «سلافة» in *Subul* and «أم سعيد بن الأوس» in *al-Iṣābah*; reading taken: each as printed, not identified with one another

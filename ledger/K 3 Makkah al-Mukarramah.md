@@ -151,6 +151,14 @@ Ibn ʿUmar: the Messenger of Allāh ﷺ came, in the year of the conquest, on a 
 ʿUthmān b. Ṭalḥah went to his mother for the key, and she refused to give it to him.
 - note: she gave it after he insisted, and he brought it to the Prophet ﷺ.
 
+### M1329.07 · matn · plain
+> فقال: والله! لتعطينيه أو ليخرجن هذا السيف من صلبي. قال: فأعطته إياه. فجاء به إلى النبي صلى الله عليه وآله وسلم فدفعه إليه
+Ibn ʿUmar: ʿUthmān told his mother: "By Allāh, you will give it to me, or this sword will come out through my back." She gave it to him; he brought it to the Prophet ﷺ and handed it to him.
+
+### M1329.08 · matn · khilāf
+> فأخبرني بلال أو عثمان بن طلحة؛ أن رسول الله صلى الله عليه وآله وسلم صلى في جوف الكعبة، بين العمودين اليمانيين
+ʿAbdullāh b. ʿUmar: Bilāl or ʿUthmān b. Ṭalḥah told me that the Messenger of Allāh ﷺ prayed inside the Kaʿbah, between the two Yamānī columns.
+
 ### M1333.01 · matn · plain
 > لولا حداثة عهد قومك بالكفر، لنقضت الكعبة، ولجعلتها على أساس إبراهيم. فإن قريشا، حين بنت البيت، استقصرت. ولجعلت لها خلفا
 The Messenger of Allāh ﷺ said to ʿĀʾishah: "Were your people not so recently in unbelief, I would pull down the Kaʿbah and set it on the foundation of Ibrāhīm, for Quraysh, when they built the House, fell short; and I would make for it a *khalf*."
