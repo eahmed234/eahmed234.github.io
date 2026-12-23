@@ -1255,3 +1255,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.5.16 — the print has «قصة مع رفيقه», apparently for «رقيقه»; reading taken: "a story about him in the time of ʿUmar", neither word rendered
 - 2026-12-23 · ledger · I2.5.10 — the chain is printed «عن أبيه جده»; reading taken: only the route through Yaḥyā b. ʿAbd al-Raḥmān b. Ḥāṭib is named
 - 2026-12-23 · ledger · S5.210.05 — where the woman was overtaken is printed differently (Rawḍat Khākh; «بالخليقة، خليقة بني أحمد»; Baṭn Rīm per Ibn ʿUqbah); reading taken: each stays with its own report, none preferred
+- 2026-12-23 · fix · S 5:223 — ledger has no entry for the heading of those the Prophet ﷺ ordered killed on the day of the Conquest, under which Sārah's entry (S5.225.01) falls; reading taken: the note cites 5:223 with 5:225

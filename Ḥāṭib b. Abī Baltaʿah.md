@@ -79,7 +79,7 @@ Allāh then sent down, concerning him: "O you who believe, do not take My enemy 
 
 - **Who was sent for the letter.** One report from ʿAlī names al-Zubayr and al-Miqdād with him,[^bukh3007] another names Abū Marthad and al-Zubayr.[^bukh3983] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held it possible that all three were with ʿAlī and that each narrator mentioned what the other did not, and then said that it appears that each of the two had another accompanying him.[^s5.266]
 - **Where the woman was caught, and the search.** ʿAlī's report has them reach her at Rawḍat Khākh,[^bukh3007] while Ibn ʿUqbah has the two who were sent overtake her at Baṭn Rīm.[^s5.210] In one report she brought the letter out of her braids;[^bukh3007] in another they made her camel kneel and searched without finding it, and she then brought it out from her waist-band.[^bukh3983]
-- **Who the woman was.** Muḥammad b. Jaʿfar held that she was of Muzaynah; [[al-Wāqidī]] that she was called Kanūd; another informant of [[Ibn Isḥāq]] that she was Sārah, a *mawlāh* of one of [[Banū al-Muṭṭalib]]. Her fee is given as one dīnār by al-Wāqidī, and it is said to have been ten.[^s5.209] Sārah, the *mawlāh* of ʿAmr b. Hāshim b. al-Muṭṭalib, a singer and wailer in Makkah whom the Prophet ﷺ ordered killed on the day of the Conquest, is identified as the woman with whom the letter was found; she accepted Islam and lived into ʿUmar's caliphate.[^s5.225]
+- **Who the woman was.** Muḥammad b. Jaʿfar held that she was of Muzaynah; [[al-Wāqidī]] that she was called Kanūd; another informant of [[Ibn Isḥāq]] that she was Sārah, a *mawlāh* of one of [[Banū al-Muṭṭalib]]. Her fee is given as one dīnār by al-Wāqidī, and it is said to have been ten.[^s5.209] Sārah, the *mawlāh* of ʿAmr b. Hāshim b. al-Muṭṭalib, a singer and wailer in Makkah whom the Prophet ﷺ ordered killed on the day of the Conquest, is identified as the woman with whom the letter was found; she accepted Islam and lived into ʿUmar's caliphate.[^s5.223][^s5.225]
 - **The wording of the letter.** It is said to have warned that the Prophet ﷺ had set out with an army like the night, moving like the flood. In Ibn Sallām's version it said that Muḥammad ﷺ had mobilised, either against them or against others; in Ibn ʿUqbah's, that he had announced a campaign which Ḥāṭib thought was aimed at none but them, and that Ḥāṭib wished to have a favour owed him.[^s5.210]
 - **The verse.** One narrator of the ḥadīth was unsure whether the mention of the verse belongs to it or is the saying of ʿAmr, an earlier narrator.[^bukh4890] Some of Muslim's narrators do not mention the verse.[^musl2494]
 - **The number of his ḥadīths.** Abū ʿUmar knew of only one, beginning "Whoever sees me after my death". Ibn Ḥajar considered this a strange statement, having found others.[^i2.5]
@@ -112,6 +112,7 @@ Allāh then sent down, concerning him: "O you who believe, do not take My enemy 
 [^s5.48]: *Subul al-Hudā*, 5:48.
 [^s5.209]: *Subul al-Hudā*, 5:209, from Ibn Isḥāq and al-Wāqidī.
 [^s5.210]: *Subul al-Hudā*, 5:210, from al-Suhaylī, Ibn Sallām, Ibn ʿUqbah, Abū Rāfiʿ and others.
+[^s5.223]: *Subul al-Hudā*, 5:223.
 [^s5.225]: *Subul al-Hudā*, 5:225.
 [^s5.266]: *Subul al-Hudā*, 5:266.
 [^s5.337]: *Subul al-Hudā*, 5:337, including al-Wāqidī.
