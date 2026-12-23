@@ -2,7 +2,7 @@
 
 - pages read: K 1669 (2:163–164), 3731 (5:23), 3734–3737 (5:24), 4141 (5:116–120), 4269 (5:144), 7110 (9:57); M 96 (1:96–97), 1286 (2:936–937), 1459 (2:1081–1083), 1480 (2:1114).
 - taḥqīq: editors' notes not ledgered.
-- feeds: Usāmah b. Zayd
+- feeds: Usāmah b. Zayd, Muʿāwiyah b. Abī Sufyān
 - skipped: isnāds; the parts of these reports that are not about Usāmah; parallel wordings.
 - unsettled: none.
 

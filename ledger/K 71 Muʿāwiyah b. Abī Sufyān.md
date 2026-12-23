@@ -1,6 +1,6 @@
 # Muʿāwiyah b. Abī Sufyān — Ṣaḥīḥayn (coverage pass)
 
-- pages read: K nos. 71, 2704, 2799–2800, 4827, 6282–6283; M nos. 2501, 2604 (with the editors' notes).
+- pages read: K nos. 71, 1730, 2704, 2799–2800, 4827, 6282–6283; M nos. 2501, 2604 (with the editors' notes).
 - taḥqīq: M no. 2501, editors' note.
 - feeds: Muʿāwiyah b. Abī Sufyān
 - skipped: isnāds; the parts of the reports not about Muʿāwiyah.
@@ -11,6 +11,12 @@
 ### K71.01 · matn · via
 > سمعت معاوية خطيبا يقول: سمعت النبي صلى الله عليه وآله وسلم يقول: «من يرد الله به خيرا يفقهه في الدين
 Ḥumayd b. ʿAbd al-Raḥmān: I heard Muʿāwiyah say in an address: I heard the Prophet ﷺ say, "Whomever Allāh wishes good, He gives him understanding of the religion."
+
+## The trimming of the Prophet's ﷺ hair
+
+### K1730.01 · matn · via
+> عن معاوية رضي الله عنهم قال: «قصرت عن رسول الله صلى الله عليه وآله وسلم بمشقص»
+(Ibn ʿAbbās from Muʿāwiyah, who said:) "I shortened (the hair) of the Messenger of Allāh ﷺ with a *mishqaṣ*."
 
 ## The request of Abū Sufyān
 
