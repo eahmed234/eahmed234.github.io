@@ -765,6 +765,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · fix · S 6:77 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the tribe's flight («فهربوا من مالهم», where «مالهم» may be a misprint for «مائهم») and the lookout's answer; reading taken: the tribe "fled and withdrew to the high ground of its country", with no pastures or water named
 
 ## Abū Bakr al-Ṣiddīq
+- 2026-12-22 · ledger · I4.145.02 — nisbah printed «التميمي» though the lineage runs through Taym; reading taken: as printed
+- 2026-12-22 · ledger · I4.149.09 — «مدحوه», where a manuscript has «صدقوه»; reading taken: the matn as printed
+- 2026-12-22 · ledger · S2.320.03 — Ḥamzah's Islam on the day Abū Bakr was beaten, given without a speaker; reading taken: no authority named
 - 2026-12-22 · fix · S 11:260 (S11.260.01) — «أنه أوحى أن يدفن», apparently «أوصى», and the closing «بين القبر والمنبر» repeats where ʿUmar prayed; reading taken: a report has it that he asked to be buried beside the Messenger of Allāh ﷺ, with no further place named
 - 2026-12-22 · fix · I 4:145, 4:150 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger for these pages): that it was Abū Bakr, not his father, who narrated from the Prophet ﷺ, and the sickness and death a year after the poisoned dish; reading taken: as the pages have them, in the note
 - 2026-12-22 · ledger · S11.251.04–.05 — where the words of «الشيخ» in *Tārīkh al-Khulafāʾ* end; reading taken: only the verdict is his, the sequel is entered without a speaker
