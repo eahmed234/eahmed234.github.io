@@ -21,6 +21,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · backlog · M677.07 vs M677.04–06 — qunūt «قبل الركوع» against «بعد الركوع», both from Anas in Muslim; reading taken: both reported.
 - 2026-12-01 · backlog · S6.58.19–20, S6.59.07–08 — the subject of «فاتبعوا أثره حتى وجدوا القوم» and who «الآخر» is in the dialogue are not stated; reading taken: no speaker named, the track-following clause omitted.
 
+## al-Mundhir b. ʿAmr
+
+- 2026-12-23 · rewrite · S3.365.15 — «المنذر بن عمر» against «المنذر بن عمرو» at 3:365.16 and 3:368; reading taken: the pairing with Abū Dharr is given as al-Mundhir b. ʿAmr's.
+
 ## Ghazwat Dhī Amr
 
 - 2026-12-01 · backlog · S4.176.06 — «فأصابوا بالمدينة رجلا منهم بذي القصة»: «بالمدينة» does not fit Dhū al-Qiṣṣah (misprint?); reading taken: «بالمدينة» not rendered, the man placed at Dhū al-Qiṣṣah, as the page has it.
