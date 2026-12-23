@@ -14,7 +14,7 @@ aliases:
   - Safiyya bint Abd al-Muttalib
 tribe: Quraysh (Banū Hāshim)
 father: "[[ʿAbd al-Muṭṭalib]]"
-mother: Hālah bint Wahb
+mother: Hālah bint Wahb (also given as Wuhayb or Uhayb)
 spouses:
   - al-Ḥārith b. Ḥarb b. Umayyah
   - al-ʿAwwām b. Khuwaylid
@@ -26,6 +26,7 @@ siblings:
 relation: Paternal aunt
 battles:
   - "[[Ghazwat Uḥud|Uḥud]]"
+  - "[[Ghazwat al-Khandaq|al-Khandaq]]"
   - "[[Ghazwat Banī Qurayẓah|Banū Qurayẓah]]"
   - "[[Ghazwat Khaybar|Khaybar]]"
 death: In the caliphate of ʿUmar
@@ -58,13 +59,17 @@ She accepted Islam[^i8.214] and emigrated to Madīnah with her son al-Zubayr.[^i
 
 She had come to see Ḥamzah, and the Messenger of Allāh ﷺ did not want her to see him.[^s4.224] Al-Zubayr met her and said, "Mother, the Messenger of Allāh ﷺ orders you to go back." She answered: "Why? I have heard that my brother was mutilated, and that was for Allāh's sake; so how well content we are with what has happened! I will surely be patient and seek the reward, if Allāh wills." When al-Zubayr reported this, the Prophet ﷺ told him to let her go on.[^i8.215] She went to Ḥamzah, looked at him, prayed for him, said "To Allāh we belong and to Him we return", and asked forgiveness for him.[^s4.224] He was then buried.[^i8.215]
 
-She had brought two garments to shroud her brother. A man of the [[al-Anṣār|Anṣār]] lay beside him, mutilated in the same way and without a shroud, so one garment was given to each, by lot because they differed in size.[^s4.224] The Prophet ﷺ had said over Ḥamzah that, were it not that Ṣafiyyah would grieve (in one wording, "our women"), he would have left him to be gathered from the bellies of beasts and birds.[^s4.223] Ṣafiyyah also mourned her brother in verse.[^s4.239]
+She had brought two garments to shroud her brother. A man of the [[al-Anṣār|Anṣār]] lay beside him, mutilated in the same way and without a shroud, so one garment was given to each, by lot because they differed in size.[^s4.224] The Prophet ﷺ said over Ḥamzah that, were it not that Ṣafiyyah would grieve (in one wording, "our women"), he would have left him to be gathered from the bellies of beasts and birds.[^s4.223] Ṣafiyyah also mourned her brother in verse.[^s4.239]
 
 ## The fort of Fāriʿ
 
 When the Messenger of Allāh ﷺ went out to al-Khandaq, he placed his womenfolk in a fort called Fāriʿ and left [[Ḥassān b. Thābit]] ﵁ with them. Ṣafiyyah related that a Jew climbed the fort until he looked down over them. She told Ḥassān to get up and kill him, and he replied, "If that were in me, I would be with the Messenger of Allāh ﷺ." She went to the man herself, struck him until she cut off his head, and asked Ḥassān to throw it down to the Jews below the fort. When he refused, she threw it at them herself. They said, "We knew that this man would not leave his family unguarded with no one with them," and dispersed.[^i8.214]
 
 In another report the Jew pressed close to the fort to listen, and Ḥassān seemed afraid to go down to him. Ṣafiyyah took a pole, went down, opened the door a little, attacked him and killed him. She is reported to have been the first woman to kill a man of the polytheists.[^i8.214]
+
+A further account has ten Jews come and shoot at the fort, one of them drawing near its gate. Ṣafiyyah tied a sword to her arm and killed him; in another wording she took a pole, came down and broke his head with it. She then asked Ḥassān to go down and strip him, since only his being a man had kept her from doing it, and Ḥassān answered that he had no need of the spoil. One version adds that the Prophet ﷺ was told of this and allotted Ṣafiyyah a share as men were allotted one.[^s4.372]
+
+The charge of cowardice that the story lays on Ḥassān is disputed. Abū ʿUmar and others rejected it, because the chain of [[Ibn Isḥāq]] is broken and Ḥassān would otherwise have been satirised for it.[^s4.398] The story also comes through ʿUrwah from Ṣafiyyah, his grandmother, and if ʿUrwah lived to meet her the chain is good and strong. It has also been suggested that Ḥassān was ill that day.[^s4.399]
 
 ## Banū Qurayẓah and Khaybar
 
@@ -94,6 +99,9 @@ When the Prophet ﷺ died, Ṣafiyyah came out waving her cloak and reciting ver
 [^s4.223]: *Subul al-Hudā*, 4:223, from al-Ḥākim.
 [^s4.224]: *Subul al-Hudā*, 4:224, from Ibn Isḥāq and others; the two garments from Aḥmad and others.
 [^s4.239]: *Subul al-Hudā*, 4:239.
+[^s4.372]: *Subul al-Hudā*, 4:372, from Ibn Isḥāq, al-Wāqidī, Abū Yaʿlā, al-Bazzār and al-Ṭabarānī; the share from Abū Yaʿlā.
+[^s4.398]: *Subul al-Hudā*, 4:398.
+[^s4.399]: *Subul al-Hudā*, 4:399; the suggestion of illness from *al-Rawḍ*.
 [^s5.16]: *Subul al-Hudā*, 5:16.
 [^s5.126]: *Subul al-Hudā*, 5:126, from al-Wāqidī; the other view from Ibn Isḥāq.
 [^s11.82]: *Subul al-Hudā*, 11:82.
