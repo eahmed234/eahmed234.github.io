@@ -1230,3 +1230,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sinān b. Abī Sinān al-Asadī
 - 2026-12-23 · rewrite · I3.157.01 — whether «وكان سنان على بني مالك» is still Sayf's report, and in what capacity; reading taken: "Sinān was over Banū Mālik", cited with the report, no office named
 - 2026-12-23 · rewrite · I3.157.03 — who is meant by «أنه وصف بذلك»; reading taken: Abū Sinān, whose entry it names
+
+## Yazīd b. Abī Sufyān
+- 2026-12-23 · ledger · I6.517.01 — where Abū ʿUmar's words end; reading taken: only "the best of the children of Abū Sufyān" and the name Yazīd al-Khayr attributed to him
+- 2026-12-23 · ledger · I6.517.04 — «لما قفل من الحج» does not name who returned; reading taken: Abū Bakr, the subject of the sentence
+- 2026-12-23 · ledger · I6.517.09 — «سننهم», «طريقتهم»: the abridged story does not say whose; reading taken: "their ways", no one named
+- 2026-12-23 · ledger · I6.517.11 — «ولم يعقب من بيت أبي سفيان ولدا» reads oddly; reading taken: "he left no child"
