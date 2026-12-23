@@ -1709,3 +1709,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.464.02 / .05 / .06 — «أبي القداح» / «ابن القداح», with «النداح» in one manuscript; reading taken: Abū al-Qaddāḥ as printed
 - 2026-12-23 · ledger · I3.464.04 — «الطبراني» among those who narrated from him looks like a misprint; reading taken: entry keeps the print
 - 2026-12-23 · rewrite · I3.464.01 — the speaker of «وقال: شهد أحدا وما بعدها» is not named; reading taken: his presence at Uḥud and after is stated, attributed to no one in the text
+- 2026-12-23 · fix · S 5:472 — the print is broken after «وقال بعضهم: أن رجالا من بني عمرو بن عوف … منهم», so it is unclear whether the hedge covers the sending of Mālik, Maʿn and ʿĀṣim and the offer of the site to ʿĀṣim; reading taken: the whole story is given as "According to one account"

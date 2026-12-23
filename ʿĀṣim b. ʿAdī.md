@@ -46,7 +46,7 @@ He is agreed to be mentioned among those of Badr.[^i3.463] He was one of eight m
 
 ## Tabūk and Masjid al-Ḍirār
 
-For the expedition of [[Ghazwat Tabūk|Tabūk]],[^s5.434] ʿĀṣim gave seventy *wasqs* of dates in charity.[^s5.435] The Prophet ﷺ called [[Mālik b. al-Dukhshum]], Maʿn b. ʿAdī and ʿĀṣim, and ordered them to demolish and burn the [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]]. They reached it between the sunset and night prayers, burned it and razed it to the ground. When the Prophet ﷺ came to Madīnah, he offered ʿĀṣim the site to take as a house. ʿĀṣim replied that he would not make a house of a mosque about which Allāh had sent down what He had sent down, and asked that it be given to [[Thābit b. Aqram]], who had no dwelling. The Prophet ﷺ gave it to Thābit.[^s5.472]
+For the expedition of [[Ghazwat Tabūk|Tabūk]],[^s5.434] ʿĀṣim gave seventy *wasqs* of dates in charity.[^s5.435] According to one account, the Prophet ﷺ called [[Mālik b. al-Dukhshum]], Maʿn b. ʿAdī and ʿĀṣim, and ordered them to demolish and burn the [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]]. In the same account they reached it between the sunset and night prayers, burned it and razed it to the ground. The account goes on to say that when the Prophet ﷺ came to Madīnah, he offered ʿĀṣim the site to take as a house. ʿĀṣim replied that he would not make a house of a mosque about which Allāh had sent down what He had sent down, and asked that it be given to [[Thābit b. Aqram]], who had no dwelling. The Prophet ﷺ gave it to Thābit.[^s5.472]
 
 ## The question of *liʿān*
 
