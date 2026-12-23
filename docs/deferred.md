@@ -1486,3 +1486,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S5.202.31 — Maymūnah's report in *Subul* prints «بكر بن وائل» where *al-Iṣābah* 4:522 has Banū Bakr; reading taken: Banū Bakr
 - 2026-12-23 · verify · I5.224.02 — «ولا وجه لاستدراكه» may be Ibn al-Athīr's words or Ibn Ḥajar's; reading taken: "has likewise been judged groundless", no speaker named
 - 2026-12-23 · verify · S5.203.31 — «فما برح» does not say who had not yet moved; reading taken: "A cloud then passed"
+
+## Abū Bakrah al-Thaqafī
+- 2026-12-23 · ledger · I6.369.03 — the report is printed «عن أبي بكر» although its speaker calls himself Nufayʿ b. Masrūḥ; reading taken: "from Abū Bakr (so printed)", noted as evidently Abū Bakrah
+- 2026-12-23 · ledger · I6.369.04 — «وقيل اسمه مسروح» does not say outright whose name; reading taken: the name of the man of the entry
