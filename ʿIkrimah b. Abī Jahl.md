@@ -29,7 +29,7 @@ battles:
   - "[[Ghazwat Uḥud|Uḥud]] (against the Muslims)"
   - "[[Ghazwat al-Khandaq|al-Khandaq]] (against the Muslims)"
   - "[[Ghazwat al-Yarmūk|al-Yarmūk]]"
-primary_source: "*al-Iṣābah*, no. 5654 (4:443–444), 4:488; 8:379–380; *Subul al-Hudā*, 4:50, 191–203, 377–385; 5:43–46, 193, 224–228, 252–253, 297; 6:13, 42; *al-Bidāyah*, 8:216–217; 9:458, 481, 544–564, 601–611"
+primary_source: "*al-Iṣābah*, no. 5654 (4:443–444), 4:488; 8:379–380; *Subul al-Hudā*, 4:50, 191–203, 377–385; 5:43–46, 193, 223–228, 252–253, 297; 6:13, 42; *al-Bidāyah*, 8:216–217; 9:458, 481, 544–564, 601–611"
 ---
 
 # ʿIkrimah b. Abī Jahl (عكرمة بن أبي جهل)
@@ -79,7 +79,7 @@ Abū Bakr sent ʿIkrimah against Musaylimah, with [[Shuraḥbīl b. Ḥasanah]] 
 
 He then went to Syria.[^b9.610] Abū Bakr sent him among the reinforcements for Khālid b. Saʿīd; when Khālid fled at Marj al-Ṣuffar, ʿIkrimah stood firm and remained a support for those who made for him.[^b9.544][^b9.545] He stood at the edge of Syria with six thousand men as a reserve.[^b9.547]
 
-At [[Ghazwat al-Yarmūk|al-Yarmūk]] he commanded one of the squadrons.[^i4.443][^b9.610] Khālid b. al-Walīd ordered him and al-Qaʿqāʿ b. ʿAmr, on the two flanks of the centre, to open the fighting, and they advanced reciting *rajaz* and calling for single combat.[^b9.558] When the Byzantines drove the Muslims from their positions, the defending troop under ʿIkrimah and al-Ḥārith b. Hishām held.[^b9.564] ʿIkrimah cried, "I fought the Messenger of Allāh ﷺ on many fields, and shall I flee from you today?" and called for a pledge to death. His uncle [[al-Ḥārith b. Hishām]] ﵁ and Ḍirār b. al-Azwar pledged to him among four hundred of the leading Muslims and horsemen, and they fought before Khālid's tent until wounds disabled them all; many of them were killed, Ḍirār among them.[^b9.561] Another version has all of them killed except Ḍirār, and places this in the year 15, in the caliphate of ʿUmar.[^i4.443s]
+At [[Ghazwat al-Yarmūk|al-Yarmūk]] he commanded one of the squadrons.[^i4.443][^b9.610] Khālid b. al-Walīd ordered him and al-Qaʿqāʿ b. ʿAmr, on the two flanks of the centre, to open the fighting, and they advanced reciting *rajaz* and calling for single combat.[^b9.558] When the Byzantines drove the Muslims from their positions, the defending troop under ʿIkrimah and al-Ḥārith b. Hishām held.[^b9.564] On the day of al-Yarmūk ʿIkrimah also cried, "I fought the Messenger of Allāh ﷺ on many fields, and shall I flee from you today?" and called for a pledge to death. His uncle [[al-Ḥārith b. Hishām]] ﵁ and Ḍirār b. al-Azwar pledged to him among four hundred of the leading Muslims and horsemen, and they fought before Khālid's tent until wounds disabled them all; many of them were killed, Ḍirār among them.[^b9.561] Another version has all of them killed except Ḍirār, and places this in the year 15, in the caliphate of ʿUmar.[^i4.443s]
 
 It is said that no sin of his was known after he accepted Islam, and that he used to kiss the *muṣḥaf* and weep, saying, "The speech of my Lord, the speech of my Lord." Al-Shāfiʿī judged that his service in Islam was praiseworthy.[^b9.611]
 
@@ -109,7 +109,7 @@ Umm Ḥakīm, who had gone out with him on the campaign against the Romans, was 
 [^s5.43]: *Subul al-Hudā*, 5:43.
 [^s5.46]: *Subul al-Hudā*, 5:46.
 [^s5.193]: *Subul al-Hudā*, 5:193.
-[^s5.224]: *Subul al-Hudā*, 5:224.
+[^s5.224]: *Subul al-Hudā*, 5:223–224.
 [^s5.227]: *Subul al-Hudā*, 5:227, from Ibn Isḥāq and al-Wāqidī.
 [^s5.228]: *Subul al-Hudā*, 5:228.
 [^s5.252]: *Subul al-Hudā*, 5:252, from al-Wāqidī, al-Bayhaqī and others.
