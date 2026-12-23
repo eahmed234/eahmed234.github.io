@@ -1288,3 +1288,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Thābit b. Qays
 - 2026-12-23 · ledger · I1.511.04 — the print does not mark where Jaʿfar b. Sulaymān's report from Anas ends; reading taken: only "Thābit b. Qays was the orator of the Anṣār" is attributed to it
 - 2026-12-23 · ledger · I1.511.13 — whether the story of the coat of mail belongs to al-Ṭabarānī's longer report; reading taken: told without attribution
+- 2026-12-23 · ledger · S10.095.02 — ʿĀṣim b. ʿAdī comes upon Thābit weeping here, Saʿd b. Muʿādh is asked in Muslim no. 119, an unnamed man in al-Bukhārī; reading taken: each as its page has it, the Ṣaḥīḥayn leading
+- 2026-12-23 · ledger · S11.378.02 — death at al-Yamāmah in the year eleven (Subul 11:378, 11:395) or twelve (ʿUrwah, 10:96); reading taken: both given
+- 2026-12-23 · ledger · I8.71.02 — whether the woman who sought khulʿ was Jamīlah bint Ubayy or bint ʿAbdillāh b. Ubayy, one woman or two; reading taken: al-Bukhārī's "sister of ʿAbdullāh b. Ubayy", Ibn Ḥajar's two-women view reported as their verdict
+- 2026-12-23 · ledger · I8.81.01 — whether Jamīlah, Ḥabībah bint Sahl or both obtained khulʿ from Thābit; reading taken: both reports, "it is possible both did"
