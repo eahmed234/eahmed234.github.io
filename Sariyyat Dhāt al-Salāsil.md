@@ -13,98 +13,104 @@ tags:
   - amr-b-al-as
   - abu-ubaydah
   - qudaah
-  - 8-ah
   - unverified
-date_hijri: Jumādā al-Ākhirah 8 AH
-location: "Dhāt al-Salāsil (a watering place in the territory of Balī and Quḍāʿah in northern Ḥijāz / Syrian marches)"
+date_hijri: "Jumādā al-Ākhirah 8 AH according to the majority; it is also said 7 AH"
+location: "Dhāt al-Salāsil, beyond Wādī al-Qurā"
 commanders_muslim:
-  - "[[ʿAmr b. al-ʿĀṣ]] ﵁ (Supreme Commander)"
-  - "[[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ (Commander of the Reinforcement detachment)"
-commanders_enemy:
-  - Chieftains of Quḍāʿah, Balī, and ʿUdhrah
-forces_muslim: 300 Muhājirūn and Anṣār initially, reinforced by 200 men including Abū Bakr and ʿUmar; total 500 fighters with 30 horses (*Subul al-Hudā*, 6:167–168)
-forces_enemy: Large confederated gathering of Quḍāʿah (*Subul al-Hudā*, 6:167)
-casualties_muslim: None
-casualties_enemy: Routed and dispersed (*Subul al-Hudā*, 6:168, 174)
-outcome: Decisive dispersal of the hostile confederacy of Quḍāʿah without pitched battle; complete pacification of the northern borderlands prior to the Conquest of Makkah; tactical precedents including forbidding campfires in freezing cold to conceal army size, forbidding pursuit in unknown territory, and performing tayammum due to severe cold (*Subul al-Hudā*, 6:168–170)
-primary_source: "*Subul al-Hudā*, 6:167–175; *al-Iṣābah*, 4:540–542"
+  - "[[ʿAmr b. al-ʿĀṣ]] ﵁"
+  - "[[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ (reinforcement)"
+forces_muslim: "300 with 30 horses, then 200 more under Abū ʿUbaydah; 500 in all"
+adversaries: A gathering of Quḍāʿah
+outcome: The gatherings dispersed or were routed
+quranic_references:
+  - "al-Nisāʾ 4:29 (recited by ʿAmr)"
+primary_source: "*Subul al-Hudā*, 6:167–173; *Ṣaḥīḥ al-Bukhārī*, no. 4358; *Ṣaḥīḥ Muslim*, no. 2384"
 ---
 
 # Sariyyat Dhāt al-Salāsil (سرية ذات السلاسل)
-*The Expedition of Dhāt al-Salāsil — The Northern Deterrence, The Strategic Precedents of ʿAmr b. al-ʿĀṣ, and The Command of the Companions*
 
-> [!NOTE] Scholarly Provenance & Primary Sources
-> This master entry is derived strictly from *Subul al-Hudā war-Rashād*, Volume 6, *al-Bāb al-Sābiʿ wal-Arbaʿūn fī Sariyyat ʿAmr b. al-ʿĀṣ rḍy Allāh taʿālā ʿanhu ilā Dhāt al-Salāsil fī Jumādā al-Ākhirah Sanah Thamān* (pp. 167–175), cross-referenced with *al-Iṣābah fī Tamyīz al-Ṣaḥābah* by al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī (Volume 4, pp. 540–542). Al-Ṣāliḥī synthesizes the transmissions of [[Ibn Isḥāq]], [[al-Wāqidī]], [[Ibn Saʿd]], Mūsā b. ʿUqbah, Imām Aḥmad, and the Ṣaḥīḥ collections.
+*The expedition of ʿAmr b. al-ʿĀṣ to Dhāt al-Salāsil*
 
----
+**Sariyyat Dhāt al-Salāsil** was an expedition that the Messenger of Allāh ﷺ sent under [[ʿAmr b. al-ʿĀṣ]] ﵁ in Jumādā al-Ākhirah of 8 AH, after word reached him that a gathering of Quḍāʿah meant to approach the outskirts of [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.167] ʿAmr was reinforced by [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁, subdued the enemy's country, routed a small gathering at its farthest end, and returned safely.[^s6.167][^s6.168] It is also called Ghazwat Dhāt al-Salāsil, the campaign of Lakhm and Judhām.[^bukh4357]
 
-## 1. Strategic Context & Prophetic Appointment
+## Name and place
 
-In Jumādā al-Ākhirah of the year eight AH (only months following the Battle of **[[Ghazwat Muʾtah]]** and shortly after ʿAmr b. al-ʿĀṣ accepted Islam), intelligence reached the Messenger of Allāh ﷺ in Madīnah that a massive confederacy from the tribes of **Quḍāʿah** (specifically **Balī**, **ʿUdhrah**, and **Balqayn**) were massing near the northern frontiers with intent to raid the outskirts of Madīnah (*Subul al-Hudā*, 6:167).
+Dhāt al-Salāsil lies beyond Wādī al-Qurā.[^s6.172] The expedition is said to take its name from a water in the land of Judhām called al-Salāsil, or al-Salsal.[^s6.167][^s6.172] According to ʿUrwah it was the land of Balī, ʿUdhrah and Banū al-Qayn.[^bukh4357]
 
-The Prophet ﷺ summoned **[[ʿAmr b. al-ʿĀṣ]]** ﵁, tied a white military banner for him, and gave him a black flag, placing him in supreme command over **three hundred** of the foremost Muhājirūn and Anṣār, accompanied by thirty horses (*Subul al-Hudā*, 6:167).
+## Cause and departure
 
-The appointment of ʿAmr was a masterstroke of tribal diplomacy and psychology (*Subul al-Hudā*, 6:167):
-- ʿAmr's paternal grandmother was from the tribe of **Balī** (Rayṭah bint Munabbih b. Ghayānah of Balī); the Prophet ﷺ sought to utilize this maternal kinship (*istiffālan lahum*) to soften their hostility and invite them peacefully to Islam (*Subul al-Hudā*, 6:167).
-- The Prophet ﷺ said to ʿAmr upon commissioning him: *«إِنِّي أُرِيدُ أَنْ أَبْعَثَكَ عَلَى جَيْشٍ فَيُسَلِّمَكَ اللَّهُ وَيُغْنِمَكَ، وَأَرْغَبُ لَكَ مِنَ الْمَالِ رَغْبَةً صَالِحَةً»* (*"I intend to send you at the head of an army, that Allāh may keep you safe and grant you spoils, and I desire for you a righteous portion of wealth."*) ʿAmr replied: *"O Messenger of Allāh! I did not embrace Islam for the sake of wealth, but out of genuine desire for Islam!"* The Prophet ﷺ responded with the immortal maxim: *«يَا عَمْرُو، نِعْمَ الْمَالُ الصَّالِحُ لِلْمَرْءِ الصَّالِحِ!»* (*"O ʿAmr, how excellent is righteous wealth for a righteous man!"*) (*Subul al-Hudā*, 6:167).
+Word had reached the Messenger of Allāh ﷺ that a gathering of Quḍāʿah wanted to draw near to the outskirts of Madīnah, and he summoned ʿAmr, a year after ʿAmr had accepted Islam.[^s6.167] In the account of [[Ibn Isḥāq]], he sent him to call the Arabs out to al-Shām.[^s6.167] He tied a white banner for him, gave him a black flag, and sent him with three hundred of the leading men of the [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]], with thirty horses.[^s6.167] He ordered him to seek help from the people of Balī, ʿUdhrah and Balqayn whom he passed. ʿAmr had kinship among them, since the mother of his father, al-ʿĀṣ b. Wāʾil, was of Balī, and the Prophet ﷺ wished to win them over through him.[^s6.167]
 
----
+ʿAmr lay hidden by day and travelled by night.[^s6.167] When he reached the water of al-Salāsil he learned that the enemy had gathered in large numbers, and he sent Rāfiʿ b. Makīth al-Juhanī to ask the Prophet ﷺ for reinforcement.[^s6.167] The Prophet ﷺ tied a banner for Abū ʿUbaydah and sent him with two hundred men, among them leading Muhājirūn such as [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄, and a number of the Anṣār. He ordered him to join ʿAmr, and that the two should act together and not differ.[^s6.167]
 
-## 2. Night Marches & The Reinforcements
+## The question of command
 
-ʿAmr marched his force swiftly by night and hid by day (*Subul al-Hudā*, 6:167). Upon reaching a watering place behind Wādī al-Qurā in the territory of Balī named **al-Salāsil** (named for its interconnected springs resembling links of a chain), ʿAmr discovered that the enemy mobilization was far larger than initial intelligence reported (*Subul al-Hudā*, 6:167).
+When the reinforcement arrived, Abū ʿUbaydah wanted to lead the people in prayer. ʿAmr objected that Abū ʿUbaydah had come only to reinforce him and that he himself was the commander. The Muhājirūn answered that each commanded his own companions, but ʿAmr insisted that they were his reinforcement.[^s6.167] Abū ʿUbaydah, a gentle and easy-going man to whom worldly matters weighed little, told ʿAmr that the last charge the Prophet ﷺ had given him was: «إذا قدمت على صاحبك فتطاوعا ولا تختلفا» ("When you come to your companion, comply with one another and do not differ"), and he swore that if ʿAmr disobeyed him, he would still obey ʿAmr.[^s6.167] ʿAmr then led the prayers, and the force with him numbered five hundred.[^s6.167][^s6.168]
 
-ʿAmr immediately dispatched **Rāfiʿ b. Makīth al-Juhanī** ﵁ as a swift courier to the Prophet ﷺ requesting reinforcements (*Subul al-Hudā*, 6:167).
+In a *mursal* report of al-Shaʿbī, [[al-Mughīrah b. Shuʿbah]] ﵁ reminded Abū ʿUbaydah that the Messenger of Allāh ﷺ had appointed him over them. Abū ʿUbaydah replied that the Prophet ﷺ had ordered them to comply with one another, and that he would obey him even if ʿAmr did not.[^s6.168]
 
-The Messenger of Allāh ﷺ promptly dispatched a relief detachment of **two hundred** elite warriors under the command of **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁ (*Subul al-Hudā*, 6:167). Among the ranks of Abū ʿUbaydah's force were the two paramount companions, **[[Abū Bakr al-Ṣiddīq]]** ﵁ and **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ (*Subul al-Hudā*, 6:167). 
+## The fires
 
-The Prophet ﷺ gave Abū ʿUbaydah strict parting counsel:
-> «لَا تَخْتَلِفَا، وَتَطَاوَعَا!»
-> *"Do not disagree with one another, and cooperate with mutual compliance!"* (*Subul al-Hudā*, 6:167).
+ʿAmr marched until he halted near the enemy. His companions gathered firewood to warm themselves against the cold, but he forbade them to light it, and this was hard on them. When one of the Muhājirūn spoke to him about it and harsh words passed between them, ʿAmr reminded the man that he had been ordered to listen to him.[^s6.168] The companions appealed to Abū Bakr, who spoke to ʿAmr, and ʿAmr said that he would throw into the fire anyone who lit one.[^s6.168] In another report, ʿUmar was angry and was about to go to ʿAmr, but Abū Bakr stopped him, saying that the Messenger of Allāh ﷺ had appointed ʿAmr only for his knowledge of war.[^s6.168] The chain of this report has been graded sound.[^s6.168n]
 
-### The Question of Unified Command
-When Abū ʿUbaydah's detachment joined the camp, Abū ʿUbaydah stepped forward to lead the communal prayer. ʿAmr b. al-ʿĀṣ stated: *"You were sent only as a reinforcement to me; I am the supreme commander."* The companions of Abū ʿUbaydah asserted that Abū ʿUbaydah commanded his detachment while ʿAmr commanded his (*Subul al-Hudā*, 6:167–168).
+## The fighting
 
-Displaying sublime altruism, gentleness, and strict adherence to the Prophet's instruction, **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁ said:
-> «إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ لِي: لَا تَخْتَلِفَا، وَإِنَّكَ إِنْ عَصَيْتَنِي أَطَعْتُكَ!»
-> *"Indeed, the Messenger of Allāh ﷺ said to me: 'Do not disagree.' Even if you disobey me, I shall obey you!"* (*Subul al-Hudā*, 6:168).
+ʿAmr travelled by night and hid by day until he had entered and subdued the enemy's country. A gathering that he had heard of dispersed when they learned of his approach. At the farthest part of their land he met a gathering that was not large; after fighting for a while, the Muslims charged and routed them.[^s6.168] When the Muslims wanted to pursue the enemy, ʿAmr forbade them.[^s6.168] He stayed some days, fighting any gathering of theirs that he heard of. His horsemen brought in sheep and camels, which the army slaughtered and ate, and there were no spoils to divide.[^s6.168] ʿAmr then sent ʿAwf b. Mālik al-Ashjaʿī ahead to the Prophet ﷺ with the news of their return and safety and of what had happened on the campaign.[^s6.168]
 
-Abū ʿUbaydah ceded leadership of the prayer and the army to ʿAmr, and the entire combined army of five hundred fighters prayed behind ʿAmr b. al-ʿĀṣ (*Subul al-Hudā*, 6:168).
+## ʿAwf and the slaughtered camel
 
----
+ʿAwf, who kept company with Abū Bakr and ʿUmar on the expedition, passed some people who had slaughtered a camel but could not cut it up.[^s6.170] Being a deft butcher, he agreed to divide it among them for a tenth of it, and he took his share to his companions, who cooked and ate it. When Abū Bakr and ʿUmar learned where the meat had come from, they told him he had done wrong to feed it to them, and they got up to vomit it.[^s6.170][^s6.171] It is explained that they disliked it as a wage of unknown amount, agreed before the camel had been skinned or seen, or else that they disliked a butcher's wage altogether.[^s6.173]
 
-## 3. Strict Operational Decisions of ʿAmr b. al-ʿĀṣ
+ʿAwf was the first to reach the Prophet ﷺ and found him praying in his house. The Prophet ﷺ asked, "The man of the slaughtered camel?" and added nothing.[^s6.171] In [[al-Wāqidī]]'s account, he then asked for the news, and on hearing how Abū ʿUbaydah had complied with ʿAmr he said: "May Allāh have mercy on Abū ʿUbaydah b. al-Jarrāḥ."[^s6.171]
 
-During the campaign, the weather became bitterly, dangerously cold (*laylah bāridah shadīdat al-bard*) (*Subul al-Hudā*, 6:168). ʿAmr instituted three strict tactical commands that initially sparked intense bewilderment among the veteran Muhājirūn:
+## ʿAmr's *tayammum*
 
-### 1. Prohibition of Campfires
-When the soldiers gathered dry wood to kindle fires to warm themselves against the freezing night, ʿAmr issued a military order strictly forbidding anyone from lighting a fire (*Subul al-Hudā*, 6:168). The soldiers were deeply distressed, and **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ moved to confront ʿAmr angrily, but **[[Abū Bakr al-Ṣiddīq]]** ﵁ restrained ʿUmar, saying: *"Leave him, for the Messenger of Allāh ﷺ only appointed him over us because of his superior knowledge of warfare"* (*Subul al-Hudā*, 6:168).
+It is reported that ʿAmr was in a state of major impurity on a cold night, performed *tayammum* (dry ablution) and recited "Do not kill yourselves; Allāh has been merciful to you" ([[Sūrat al-Nisāʾ|al-Nisāʾ]] 4:29); when this was mentioned to the Prophet ﷺ, he did not reproach him.[^bukh344]
 
-### 2. Prohibition of Pursuit
-When the Muslim army advanced upon the enemy's encampment, the polytheist confederates were overwhelmed by the sudden strike, broke ranks, and fled into the treacherous mountain ravines (*Subul al-Hudā*, 6:168). Some Muslims sought to pursue the fleeing enemy, but ʿAmr strictly forbade anyone from pursuing them (*Subul al-Hudā*, 6:168).
+In a fuller account, this happened on the way back, on a bitterly cold night. ʿAmr told his companions that he would die if he bathed; he performed *wuḍūʾ*, washed his private parts, performed *tayammum* and led them in prayer. When the Prophet ﷺ asked him about his prayer, ʿAmr swore that he would have died had he bathed and cited the verse, and the Prophet ﷺ laughed.[^s6.170] In another report the Prophet ﷺ asked him, "ʿAmr, did you lead your companions in prayer while in a state of major impurity?"[^s6.170]
 
-### 3. Tayammum in Severe Cold
-During the campaign, ʿAmr experienced a nocturnal emission (*iḥtilām*) on a freezing night (*Subul al-Hudā*, 6:169). Fearing that performing ritual washing (*ghusl*) with ice-cold water would cause his death, he performed dry ablution (*tayammum*) and led the army in the dawn prayer (*ṣalāt al-fajr*) (*Subul al-Hudā*, 6:169).
+## The return
 
----
+On their return the army told the Prophet ﷺ that ʿAmr had forbidden them to light fires and to pursue the enemy. ʿAmr explained that he had not wanted the enemy to see by the fires how few they were, nor his men to pursue a foe who might have reinforcements and turn on them. The Messenger of Allāh ﷺ commended what he had done.[^s6.171]
 
-## 4. The Prophetic Review in Madīnah
+ʿAmr also asked the Prophet ﷺ who was the most beloved of people to him. He answered "[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]". "Of the men?" He said "Her father", and then "ʿUmar", and went on to name other men. ʿAmr fell silent for fear that he would be placed last of them.[^bukh4358][^bukh3662][^musl2384] In another report, ʿAmr had asked because he thought that he had been given command over Abū Bakr and ʿUmar only on account of his standing with the Prophet ﷺ.[^s6.171]
 
-When the expedition returned victoriously to Madīnah having pacified the entire northern borderlands without casualties, certain companions approached the Messenger of Allāh ﷺ to report ʿAmr's decisions (*Subul al-Hudā*, 6:168–169).
+## Abū Bakr's counsel to Rāfiʿ
 
-The Prophet ﷺ summoned ʿAmr and questioned him on each point (*Subul al-Hudā*, 6:168–169):
-1. **Concerning the fires**: ʿAmr explained: *"O Messenger of Allāh, I disliked that they kindle fires lest the enemy discern their small numbers."* The Prophet ﷺ was pleased by his tactical acumen (*Subul al-Hudā*, 6:168).
-2. **Concerning the pursuit**: ʿAmr explained: *"I disliked that they pursue the enemy into unknown terrain lest they fall into an ambush."* The Prophet ﷺ approved his judgment (*Subul al-Hudā*, 6:168).
-3. **Concerning the prayer with tayammum**: The Prophet ﷺ smiled and asked: *«يَا عَمْرُو، صَلَّيْتَ بِأَصْحَابِكَ وَأَنْتَ جُنُبٌ؟»* (*"O ʿAmr, did you pray with your companions while in a state of major ritual impurity?"*) ʿAmr answered: *"O Messenger of Allāh, I remembered the word of Allāh:*
-   > ﴿وَلَا تَقْتُلُوا أَنْفُسَكُمْ إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا﴾
-   > *(And do not kill yourselves; indeed, Allāh is to you ever Merciful — al-Nisāʾ, 4:29).*
-   *So I performed tayammum and prayed."*
-   Upon hearing this profound legal deduction, the Messenger of Allāh ﷺ laughed until his molars showed and endorsed ʿAmr's reasoning (*Subul al-Hudā*, 6:169).
+Rāfiʿ b. Abī Rāfiʿ al-Ṭāʾī, a former Christian named Sarjis who had been an expert guide in the sands, joined the expedition after accepting Islam and chose Abū Bakr as his companion.[^s6.169] As they neared Madīnah he asked Abū Bakr for advice. Abū Bakr told him to worship Allāh alone, pray, give *zakāh*, fast Ramaḍān, perform *ḥajj*, bathe after major impurity, and never take command over even two Muslims, for those who enter Islam are under Allāh's protection, which a commander must beware of violating.[^s6.169] After the Prophet's ﷺ death, when Abū Bakr had become caliph, Rāfiʿ asked why he had accepted what he had forbidden. Abū Bakr answered that the people had differed and he feared their destruction.[^s6.169][^s6.170]
 
----
+## ʿAmr's command over Abū Bakr and ʿUmar
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 6, pp. 167–175 (*al-Bāb al-Sābiʿ wal-Arbaʿūn fī Sariyyat ʿAmr b. al-ʿĀṣ ilā Dhāt al-Salāsil*).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 540–542 (*ʿAmr b. al-ʿĀṣ*).
-3. *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Ghazwat Dhāt al-Salāsil.
-4. *Ṣaḥīḥ Muslim*, Kitāb Faḍāʾil al-Ṣaḥābah.
+In [[al-Ṣāliḥī]]'s judgement, the appointment did not mean that ʿAmr ranked above Abū Bakr and ʿUmar. The reason was his knowledge of war, for he was one of the shrewdest of the Arabs, and the tribes whose help he was to seek were his father's maternal kin and so readier to answer him.[^s6.172] It is also reported that the Prophet ﷺ said that he would appoint a man over people among whom was one better than him, because that man was more watchful and had more insight into war.[^s6.172]
+
+## Points of difference
+
+**Date.** The majority, [[Ibn Saʿd]] among them, place the expedition in Jumādā al-Ākhirah of 8 AH; it is also said to have been in 7 AH, which Ibn Abī Khālid asserted.[^s6.172]
+
+**Order with Muʾtah.** Ibn ʿAsākir reported agreement that it came after [[Ghazwat Muʾtah|Muʾtah]], except that Ibn Isḥāq put it before. Al-Ṣāliḥī answers that in Ziyād al-Bakkāʾī's transmission of Ibn Isḥāq it comes several expeditions after Muʾtah, though he may have said otherwise in another transmission.[^s6.172] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that placing it before Muʾtah follows from what is reported from Ibn Saʿd and Ibn Abī Khālid; al-Ṣāliḥī finds this unclear for Ibn Saʿd, who dated Muʾtah to Jumādā al-Ūlā of 8 AH, a month earlier.[^s6.172]
+
+**The name.** The first *sīn* of al-Salāsil is read with *a* according to the well-known view; Ibn al-Athīr read it with *u*, and both are also said to be dialect forms.[^s6.171] Abū ʿUbayd al-Bakrī explained the name from sand in the desert lying in chain-like layers. Al-Ṣāliḥī considers strange the view that it was so called because the polytheists tied themselves to one another for fear of attack.[^s6.172]
+
+**The fires.** One report has ʿUmar wishing to speak to ʿAmr and another has Abū Bakr speaking to him. They have been reconciled by supposing that Abū Bakr first deferred to ʿAmr and restrained ʿUmar, then spoke to ʿAmr when the people pressed him; the reverse order is also possible.[^s6.173]
+
+**Spoils.** Against the report that there were no spoils to divide,[^s6.168] al-Balādhurī said that ʿAmr met a gathering of Quḍāʿah, ʿĀmilah, Lakhm and Judhām, broke them, killed a great number and took spoils.[^s6.168]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^bukh344]: *Ṣaḥīḥ al-Bukhārī*, no. 344 (chapter heading on *tayammum* printed after it, without a chain).
+[^bukh3662]: *Ṣaḥīḥ al-Bukhārī*, no. 3662.
+[^bukh4357]: *Ṣaḥīḥ al-Bukhārī*, no. 4357 (heading of the chapter on Dhāt al-Salāsil printed after it), from Ismāʿīl b. Abī Khālid, and from Ibn Isḥāq, from Yazīd, from ʿUrwah.
+[^bukh4358]: *Ṣaḥīḥ al-Bukhārī*, no. 4358.
+[^musl2384]: *Ṣaḥīḥ Muslim*, no. 2384.
+[^s6.167]: *Subul al-Hudā*, 6:167.
+[^s6.168]: *Subul al-Hudā*, 6:168.
+[^s6.168n]: *Subul al-Hudā*, 6:168 n. 2 (taḥqīq): al-Ḥākim graded the chain sound and al-Dhahabī agreed.
+[^s6.169]: *Subul al-Hudā*, 6:169.
+[^s6.170]: *Subul al-Hudā*, 6:170.
+[^s6.171]: *Subul al-Hudā*, 6:171.
+[^s6.172]: *Subul al-Hudā*, 6:172.
+[^s6.173]: *Subul al-Hudā*, 6:173.
