@@ -363,7 +363,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Abū Salamah b. ʿAbd al-Raḥmān]] — *Son of ʿAbd al-Raḥmān and Tumāḍir; one of the Seven Jurists of Madīnah*
 
 ### Companions of al-Ḥudaybiyah & The Later Treaties
-- [[Sinān b. Abī Sinān al-Asadī]] ﵁ — *Badri veteran and the very first Companion to swear allegiance beneath the tree at Bayʿat al-Riḍwān*
+- [[Sinān b. Abī Sinān al-Asadī]] ﵁ — *Present at Badr; nephew of ʿUkkāshah b. Miḥṣan*
 - [[Abū Baṣīr (ʿUtbah b. Usayd)]] ﵁ — *Ally of Banū Zuhrah who escaped from Quraysh and intercepted their caravans from the coast*
 - [[Abū Jandal b. Suhayl]] ﵁ — *The bound believer of al-Ḥudaybiyah and commander of the believers at al-ʿĪṣ*
 - [[Salamah b. al-Akwaʿ]] ﵁ — *Who pledged three times beneath the tree and pursued the raiders on foot at Dhū Qarad*

@@ -1227,3 +1227,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Abū Baṣīr (ʿUtbah b. Usayd)
 - 2026-12-23 · rewrite · I4.359.05 — the father's name is vocalised Asīd (*al-Iṣābah* 4:359; *Subul* 5:61 «بوزن أمير») but the file name has "Usayd"; reading taken: "Asīd" in the body, file name and title unchanged, both spellings as aliases
+## Sinān b. Abī Sinān al-Asadī
+- 2026-12-23 · rewrite · I3.157.01 — whether «وكان سنان على بني مالك» is still Sayf's report, and in what capacity; reading taken: "Sinān was over Banū Mālik", cited with the report, no office named
+- 2026-12-23 · rewrite · I3.157.03 — who is meant by «أنه وصف بذلك»; reading taken: Abū Sinān, whose entry it names

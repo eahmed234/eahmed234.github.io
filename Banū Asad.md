@@ -77,7 +77,7 @@ Despite their tribe's delayed collective Islam, several elite early Companions (
 - **[[Zaynab bint Jaḥsh]]** ﵂ — Mother of the Believers (*Umm al-Muʾminīn*).
 - **[[ʿUkkāshah b. Miḥṣan]]** ﵁ — Badri hero whose sword broke at Badr and was replaced by a miraculous wooden branch; promised entry into Paradise without reckoning.
 - **[[Abū Sinān b. Miḥṣan]]** ﵁ — Elder brother of ʿUkkāshah, Badri veteran who died during the siege of Banū Qurayẓah.
-- **Sinān b. Abī Sinān** ﵁ — First to swear the oath of allegiance at [[Bayʿat al-Riḍwān]].
+- **Sinān b. Abī Sinān** ﵁ — Said by al-Wāqidī to have been the first to pledge at [[Bayʿat al-Riḍwān]]; other reports name Abū Sinān.
 - **Shujāʿ b. Wahb al-Asadī** ﵁ — Early Muhājir, commander of the expedition to the Hawāzin at al-Sīy, and the Prophet's envoy to al-Ḥārith b. Abī Shamir al-Ghassānī (*Subul al-Hudā*, 6:142).
 
 ---
