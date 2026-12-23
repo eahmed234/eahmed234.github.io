@@ -20,9 +20,9 @@ confederacy: Ally of al-Anṣār (of al-Aws)
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
   - "[[Ghazwat Muʾtah]]"
-death: "In the caliphate of Abū Bakr, 11 or 12 AH; one report from ʿUrwah has him struck on an expedition in the Prophet's ﷺ lifetime"
+death: "In the caliphate of Abū Bakr, in 11 AH (or, it is said, 12 AH); one report from ʿUrwah has him struck on an expedition in the Prophet's ﷺ lifetime"
 death_cause: Killed by Ṭulayḥah b. Khuwaylid al-Asadī
-primary_source: "*al-Iṣābah*, 1:500–501 (no. 874); *Subul al-Hudā*, 6:150; *al-Bidāyah*, 9:451, 9:491"
+primary_source: "*al-Iṣābah*, 1:500–501 (no. 874); *Subul al-Hudā*, 4:94, 5:472, 6:77–78, 6:148, 6:150; *al-Bidāyah*, 9:451, 9:491"
 ---
 
 # Thābit b. Aqram (ثابت بن أقرم البلوي)
@@ -32,7 +32,7 @@ primary_source: "*al-Iṣābah*, 1:500–501 (no. 874); *Subul al-Hudā*, 6:150;
 
 ## Lineage and campaigns
 
-He was Thābit b. Aqram b. Thaʿlabah b. ʿAdī b. al-ʿAjlān al-Balawī, of Banū al-ʿAjlān.[^i1.500][^s6.150] His alliance (*ḥilf*) was with the Anṣār,[^i1.500] and in particular with [[al-Aws]].[^s4.94] He was at Badr and in what came after it.[^i1.500][^b9.491]
+He was Thābit b. Aqram b. Thaʿlabah b. ʿAdī b. al-ʿAjlān al-Balawī, of Banū al-ʿAjlān.[^i1.500][^s6.150] His alliance (*ḥilf*) was with the Anṣār,[^i1.500] and in particular with [[al-Aws]].[^s4.94] He was at Badr and in what came after it.[^b9.491]
 
 ## The expedition to al-Ghamr
 
@@ -42,7 +42,7 @@ In Rabīʿ al-Awwal of the year 6 AH the Prophet ﷺ sent [[ʿUkkāshah b. Miḥ
 
 At Muʾtah, when the enemy drew near, [[Abū Hurayrah]] ﵁ saw numbers, arms, horses, silk and gold such as none could face.[^s6.148] Thābit told him: "You did not witness Badr with us: we were not given victory by numbers."[^i1.500][^s6.148]
 
-After Ibn Rawāḥah was killed, Thābit took the banner and said: "Company of Muslims, agree upon a man from among you." They answered that he should be the one, but he refused, and the people agreed on Khālid b. al-Walīd.[^s6.150] In a report from Abū al-Yasar al-Anṣārī ﵁, it was Abū al-Yasar who handed the banner to Thābit, and Thābit gave it to Khālid, saying: "You know more of fighting than I."[^s6.150-yasar]
+After Ibn Rawāḥah was killed, Thābit took the banner and said: "Company of Muslims, agree upon a man from among you." They answered that he should be the one, but he refused, and the people agreed on Khālid b. al-Walīd.[^s6.150] In a report from Abū al-Yasar al-Anṣārī ﵁, it was Abū al-Yasar who handed the banner to Thābit when Ibn Rawāḥah was struck; it was then passed to Khālid, and Thābit said to him: "You know more of fighting than I."[^s6.150-yasar]
 
 ## The mosque of harm
 
