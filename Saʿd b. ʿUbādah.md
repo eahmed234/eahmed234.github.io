@@ -54,7 +54,7 @@ Saʿd b. ʿUbādah ﵁ was the chief of [[al-Khazraj]] and one of the *nuqabāʾ
 
 He was Saʿd b. ʿUbādah b. Dulaym b. Ḥārithah b. Ḥarām b. Ḥuzaymah b. Thaʿlabah b. Ṭarīf b. al-Khazraj b. Sāʿidah b. Kaʿb b. al-Khazraj al-Anṣārī. His *kunyah* was Abū Thābit, and also Abū Qays.[^i3.55]
 
-His mother, ʿAmrah bint Masʿūd ﵂, was a Companion and died in the year 5, in the Prophet's ﷺ lifetime.[^i3.55] She died while Saʿd was away. He asked the Prophet ﷺ whether charity given on her behalf would benefit her, and on being told that it would, he made his garden al-Mikhrāf a charity for her.[^bukh2756] He also asked about a vow she had still owed when she died, and was told to fulfil it for her.[^bukh2761]
+His mother, ʿAmrah bint Masʿūd ﵂, was a Companion and died in the year 5, in the Prophet's ﷺ lifetime.[^i3.55] She died in Rabīʿ al-Awwal, while the Prophet ﷺ was on the [[Ghazwat Dūmat al-Jandal|expedition of Dūmat al-Jandal]]; when he came to Madīnah he went to her grave and prayed over her.[^i8.246] She died while Saʿd was away. He asked the Prophet ﷺ whether charity given on her behalf would benefit her, and on being told that it would, he made his garden al-Mikhrāf a charity for her.[^bukh2756] He also asked about a vow she had still owed when she died, and was told to fulfil it for her.[^bukh2761]
 
 His sons [[Qays b. Saʿd b. ʿUbādah|Qays]], Saʿīd and Isḥāq and his grandson Shuraḥbīl b. Saʿīd narrated from him, as did the Companions [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and Abū Umāmah b. Sahl.[^i3.56] He was among the most jealous of men: he married none but virgins, and no one dared to seek the hand of a woman he had divorced.[^b9.608]
 
@@ -62,7 +62,7 @@ His sons [[Qays b. Saʿd b. ʿUbādah|Qays]], Saʿīd and Isḥāq and his grand
 
 Saʿd was present at al-ʿAqabah and was one of the *nuqabāʾ*.[^i3.55] When the news of the pledge was confirmed and pursuers set out from [[Minā]], they overtook him at Adhākhir; [[al-Mundhir b. ʿAmr]], also a *naqīb*, escaped them. They tied Saʿd's hands to his neck with the strap of his saddle and brought him into [[Makkah al-Mukarramah|Makkah]], beating him and dragging him by his hair. He had been accustomed to protect the trade of Jubayr b. Muṭʿim and al-Ḥārith b. Ḥarb in his own country, and on a man's advice he called out their names; the two came and freed him.[^s3.207]
 
-By his own account, he went to Ḥaḍramawt on business after the pledge, and learned that the Prophet ﷺ had emigrated only from a voice he heard one night on the way back.[^s3.251]
+By his own account, he went to Ḥaḍramawt on business after the pledge, and learned that the Prophet ﷺ had emigrated only from a voice he heard one night on the way back.[^s3.251] When the Prophet ﷺ entered Madīnah and passed Banū Sāʿidah, Saʿd, al-Mundhir b. ʿAmr and [[Abū Dujānah]] invited him to stay with them. He answered: "Abū Thābit, let her go her way, for she is under command," meaning his she-camel.[^s3.272]
 
 ## Generosity in Madīnah
 
@@ -72,7 +72,7 @@ His large bowl used to go round with the Prophet ﷺ to the houses of his wives.
 
 The Prophet ﷺ visited him at home, raised his hand and said: "O Allāh, bestow Your blessings and Your mercy on the family of Saʿd b. ʿUbādah."[^i3.55] When Saʿd was ill, the Prophet ﷺ came to him with [[ʿAbd al-Raḥmān b. ʿAwf]], [[Saʿd b. Abī Waqqāṣ]] and [[ʿAbdullāh b. Masʿūd]] ﵃, found him surrounded by his family, asked whether he had died, and wept.[^bukh1304] On another occasion, when the Prophet ﷺ was in Saʿd's gathering, [[Bashīr b. Saʿd]] ﵁ asked him how they should invoke blessings upon him.[^musl405]
 
-Before Badr the Prophet ﷺ, on his way to visit Saʿd among Banū al-Ḥārith b. al-Khazraj, passed a gathering in which was [[ʿAbdullāh b. Ubayy b. Salūl]]. Saʿd afterwards asked him to pardon Ibn Ubayy: the people of the town had agreed to crown him, and when Allāh refused that through the truth He had given the Prophet ﷺ, Ibn Ubayy choked on it.[^bukh4566] Another account has Saʿd say this on a different occasion, and it is possible that he said it twice.[^s3.272]
+Before Badr the Prophet ﷺ, on his way to visit Saʿd among Banū al-Ḥārith b. al-Khazraj, passed a gathering in which was [[ʿAbdullāh b. Ubayy b. Salūl]]. Saʿd afterwards asked him to pardon Ibn Ubayy: the people of the town had agreed to crown him, and when Allāh refused that through the truth He had given the Prophet ﷺ, Ibn Ubayy choked on it.[^bukh4566] Another account places such words from Saʿd on the day of the Prophet's ﷺ arrival in Madīnah, and it is possible that he said it twice.[^s3.272]
 
 ## Campaigns
 
@@ -88,7 +88,7 @@ Whether he fought at [[Ghazwat Badr al-Kubrā|Badr]] is disputed. ʿUrwah, [[Mū
 
 Before Uḥud, Saʿd was with [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ and a party of the Anṣār who told the Prophet ﷺ that they feared the enemy would think them too cowardly to go out to meet them.[^s4.185] The two Saʿds, each in a coat of mail, ran in front of him as he set out. The banner of al-Khazraj was given to [[al-Ḥubāb b. al-Mundhir]], or, it is said, to Saʿd b. ʿUbādah.[^s4.186] Saʿd narrated that when the Muslims were routed, the Prophet ﷺ took a pledge to death from a band of his Companions, who stood firm in front of him.[^i3.431] Among the seven Anṣār who stayed with him is named Saʿd b. Muʿādh, or, it is said, Saʿd b. ʿUbādah.[^s4.197]
 
-For [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] Saʿd brought thirty camels of provisions, mostly dates, and animals for slaughter.[^s4.310] He was one of the fewer than ten Companions with the Prophet ﷺ when he went to [[Banū al-Naḍīr]] to ask their help with a blood money.[^s4.318] During the [[Ghazwat Banī al-Naḍīr|campaign against them]] he sent a tent of wood and haircloth that was carried with the Prophet ﷺ,[^s4.322] and he used to bring dates to the Muslims.[^s4.323] When their property was to be divided, he and Saʿd b. Muʿādh asked that it be shared among the Muhājirūn while these stayed on in the houses of the Anṣār as before.[^s4.325]
+For [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], where the army's provisions were mostly dates, Saʿd brought thirty camels of provisions and animals for slaughter.[^s4.310] He was one of the fewer than ten Companions with the Prophet ﷺ when he went to [[Banū al-Naḍīr]] to ask their help with a blood money.[^s4.318] During the [[Ghazwat Banī al-Naḍīr|campaign against them]] he sent a tent of wood and haircloth that was carried with the Prophet ﷺ,[^s4.322] and he used to bring dates to the Muslims.[^s4.323] When their property was to be divided, he and Saʿd b. Muʿādh asked that it be shared among the Muhājirūn while these stayed on in the houses of the Anṣār as before.[^s4.325]
 
 In the [[Ghazwat Banī al-Muṣṭaliq|campaign against Banū al-Muṣṭaliq]] he held the banner of the Anṣār.[^s4.345] When the Prophet ﷺ broke camp at an unusual hour after Ibn Ubayy's words against him, the first to meet him was Saʿd b. ʿUbādah, or, it is said, [[Usayd b. Ḥuḍayr]], which Ibn Isḥāq states firmly and al-Wāqidī considers established.[^s4.350]
 
@@ -106,11 +106,11 @@ At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] his friend ʿAmr b. Sālim gave 
 
 At [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ gave a banner (*rāyah*) to al-Ḥubāb and another to Saʿd,[^s5.120] and, drawing up his Companions for battle, gave Saʿd his *liwāʾ* (standard).[^s5.149] During the [[ʿUmrat al-Qaḍāʾ]], two men came to tell the Prophet ﷺ, as he sat talking with Saʿd, that his term had ended and that he must leave; Saʿd grew angry at the harshness of their words to him.[^s5.194]
 
-At the [[Fatḥ Makkah|Conquest of Makkah]] Saʿd led the squadron of the Anṣār, bearing the banner. As it passed Abū Sufyān he said: "Abū Sufyān, today is the day of slaughter; today the Kaʿbah is made lawful." Abū Sufyān repeated his words to the Prophet ﷺ, who said: "Saʿd has spoken wrongly; this is a day on which Allāh will magnify the Kaʿbah and on which the Kaʿbah will be covered."[^bukh4280] In another report he said that it was the day of mercy.[^s5.221] The Prophet ﷺ took the banner from Saʿd and gave it to his son Qays, considering that it had not left Saʿd's hand since it had passed to his son.[^s5.222] It is also said that ʿAlī was ordered to take it, and it has been narrated that it was given to [[al-Zubayr b. al-ʿAwwām|al-Zubayr]].[^s5.222] The reports have been reconciled thus: Saʿd feared that his son might do something the Prophet ﷺ would dislike and asked him to take it from Qays, whereupon al-Zubayr took it.[^s5.223]
+At the [[Fatḥ Makkah|Conquest of Makkah]] Saʿd led the squadron of the Anṣār, bearing the banner. As it passed Abū Sufyān he said: "Abū Sufyān, today is the day of slaughter; today the Kaʿbah is made lawful." Abū Sufyān repeated his words to the Prophet ﷺ, who said: "Saʿd has spoken wrongly; this is a day on which Allāh will magnify the Kaʿbah and on which the Kaʿbah will be covered."[^bukh4280] In another report he said that it was the day of mercy.[^s5.221] The Prophet ﷺ took the banner from Saʿd and gave it to his son Qays, considering that it had not left Saʿd's hand since it had passed to his son.[^s5.222] According to al-Wāqidī, Saʿd would not give it up without a token from the Prophet ﷺ, who sent his turban, and Saʿd then handed the banner to Qays.[^s5.222] It is also said that ʿAlī was ordered to take it. It has been narrated that it was given to [[al-Zubayr b. al-ʿAwwām|al-Zubayr]], and Mūsā b. ʿUqbah states firmly that al-Zubayr was given it and entered with two banners.[^s5.222] The reports have been reconciled thus: Saʿd feared that his son might do something the Prophet ﷺ would dislike and asked him to take it from Qays, whereupon al-Zubayr took it.[^s5.223]
 
 At [[Ghazwat Ḥunayn|Ḥunayn]] Saʿd is named among the Anṣār who stood firm,[^s5.330] and he cried three times that day, "O Khazraj!"[^s5.331] When the spoils were divided, he went to the Prophet ﷺ and told him that the Anṣār were upset with him. Asked where he himself stood, he answered that he was only a man of his people. The Prophet ﷺ told him to gather them in an enclosure, and Saʿd went out calling until he had done so.[^s5.402]
 
-Saʿd gave towards the army of [[Ghazwat Tabūk|Tabūk]], as did [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] and Ṭalḥah.[^s5.435] When famine struck the men of [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|the expedition to Sayf al-Baḥr]], Saʿd said that if Qays was as he knew him, he would slaughter camels for them.[^s6.177] On Qays's return he approved of what his son had slaughtered,[^s6.178] and he complained to the Prophet ﷺ that [[ʿUmar b. al-Khaṭṭāb|Ibn al-Khaṭṭāb]] was making his son out to be a miser against him.[^s6.178] In the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] he and Qays came to the Prophet ﷺ with a pack camel carrying provisions, and found that Allāh ﷿ had already returned to him his own.[^s8.460]
+Saʿd gave towards the army of [[Ghazwat Tabūk|Tabūk]], as did [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] and [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]].[^s5.435] When famine struck the men of [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|the expedition to Sayf al-Baḥr]], Saʿd said that if Qays was as he knew him, he would slaughter for them.[^s6.177] On Qays's return he approved of what his son had slaughtered,[^s6.178] and he complained to the Prophet ﷺ that [[ʿUmar b. al-Khaṭṭāb|Ibn al-Khaṭṭāb]] was making his son out to be a miser against him.[^s6.178] In the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], hearing that the Prophet's ﷺ pack camel had strayed, he and Qays brought him another carrying provisions to take its place. Allāh ﷿ had already returned the Prophet's own, and he told them to take theirs back and prayed for Allāh's blessing on them both.[^s8.460]
 
 ## Merits and learning
 
@@ -122,13 +122,13 @@ He is named among six of the Anṣār who collected the Qurʾān in the Prophet'
 
 ## The Saqīfah
 
-When the Prophet ﷺ died, the Anṣār gathered to Saʿd in the Saqīfah of Banū Sāʿidah and said: "A commander from us and a commander from you."[^bukh3668] When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arrived with Abū Bakr, Saʿd was lying wrapped up among them, ill with a fever. As the men pressed forward to pledge to Abū Bakr, they leapt upon Saʿd, and someone said: "You have killed Saʿd b. ʿUbādah." ʿUmar answered: "Allāh killed Saʿd b. ʿUbādah."[^bukh6830] In another account a man of the Anṣār warned them not to trample him to death, and ʿUmar, angry, said: "May Allāh kill Saʿd; he is a man of discord."[^s12.314]
+When the Prophet ﷺ died, the Anṣār gathered to Saʿd in the Saqīfah of Banū Sāʿidah and said: "A commander from us and a commander from you."[^bukh3668] When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arrived with Abū Bakr, Saʿd was lying wrapped up among them, ill with a fever. After the Muhājirūn and then the Anṣār had pledged to Abū Bakr, they leapt upon Saʿd, and someone said: "You have killed Saʿd b. ʿUbādah." ʿUmar answered: "Allāh killed Saʿd b. ʿUbādah."[^bukh6830] In another account a man of the Anṣār warned them not to trample him to death, and ʿUmar, angry, said: "May Allāh kill Saʿd; he is a man of discord."[^s12.314]
 
-In one report Abū Bakr reminded Saʿd that he had been sitting there when the Prophet ﷺ said that [[Quraysh]] were the holders of this affair, and Saʿd answered: "You have spoken truly; we are the ministers and you are the commanders."[^s12.313] A report in the *Musnad* of Aḥmad likewise has him concede to Abū Bakr that the caliphs are from Quraysh.[^b9.607] The account of Saʿd's holding back from the pledge to Abū Bakr is nevertheless well known, and he went out to al-Shām.[^i3.56]
+In one report Abū Bakr reminded Saʿd that he had been sitting there when the Prophet ﷺ said that [[Quraysh]] were the holders of this affair, and Saʿd answered: "You have spoken truly; we are the ministers and you are the commanders."[^s12.313] A report in the *Musnad* of Aḥmad likewise has him concede to Abū Bakr that the caliphs are from Quraysh.[^b9.607] The account of Saʿd's holding back from the pledge to Abū Bakr is well known, and he went out to al-Shām.[^i3.56]
 
 ## Death
 
-It has been narrated that when he left Madīnah he divided his wealth among his sons, and that a child was born to him after his death. Abū Bakr and ʿUmar told Qays to include the child; Qays would not change what his father had done, but gave the child his own share.[^b9.608]
+It has been narrated that when he left Madīnah he divided his wealth among his sons, that a child was born to him after his death, and that Abū Bakr and ʿUmar told Qays to include the child; Qays would not change what his father had done, but gave the child his own share.[^b9.608]
 
 Ibn ʿAbd al-Barr reports no disagreement that he was found dead in the place where he washed, his body turned green. His death was not known until a voice was heard saying: "We have killed the chief of al-Khazraj, Saʿd b. ʿUbādah."[^b9.608] ʿAṭāʾ said that he had heard that these were verses spoken by the jinn.[^b9.608]
 
@@ -147,6 +147,7 @@ The year is disputed. Ibn Isḥāq, al-Madāʾinī and Khalīfah give the year 1
 [^i3.55]: *al-Iṣābah*, no. 3180 (3:55), from Ibn Saʿd, Miqsam from Ibn ʿAbbās, and Aḥmad in part.
 [^i3.56]: *al-Iṣābah*, no. 3180 (3:56), from Abū Yaʿlā, Ibn Abī al-Dunyā and al-Dāraquṭnī in part.
 [^i3.431]: *al-Iṣābah*, 3:431, from al-Zubayr with his chain to Ibn ʿAbbās.
+[^i8.246]: *al-Iṣābah*, no. 11512 (8:246), from Ibn Saʿd in part.
 [^bukh1304]: *Ṣaḥīḥ al-Bukhārī*, no. 1304.
 [^bukh2756]: *Ṣaḥīḥ al-Bukhārī*, no. 2756.
 [^bukh2761]: *Ṣaḥīḥ al-Bukhārī*, no. 2761.
@@ -180,8 +181,8 @@ The year is disputed. Ibn Isḥāq, al-Madāʾinī and Khalīfah give the year 1
 [^s4.376]: *Subul al-Hudā*, 4:376.
 [^s5.12]: *Subul al-Hudā*, 5:12.
 [^s5.42]: *Subul al-Hudā*, 5:42.
-[^s5.54]: *Subul al-Hudā*, 5:54.
-[^s5.100]: *Subul al-Hudā*, 5:100, from Ibn Hishām.
+[^s5.54]: *Subul al-Hudā*, 5:54, from al-Wāqidī.
+[^s5.100]: *Subul al-Hudā*, 5:100.
 [^s5.102]: *Subul al-Hudā*, 5:102.
 [^s5.120]: *Subul al-Hudā*, 5:120.
 [^s5.149]: *Subul al-Hudā*, 5:149.
