@@ -46,6 +46,18 @@ He said, "Get up, Ḥudhayfah, and bring us news of the people." "Since he calle
 > كان بين رجل من أهل العقبة وبين حذيفة بعض ما يكون بين الناس. فقال: أنشدك بالله! كم كان أصحاب العقبة؟
 (Abū al-Ṭufayl:) Between a man of the people of al-ʿAqabah and Ḥudhayfah there was something of what happens between people, and he asked, "I adjure you by Allāh, how many were the men of al-ʿAqabah?" Ḥudhayfah answered: "We used to be told they were fourteen; if you were one of them, they were fifteen. I testify by Allāh that twelve of them are at war with Allāh and His Messenger in this life and on the day the witnesses rise."
 
+### M2779.04 · matn · via
+> وعذر ثلاثة. قالوا: ما سمعنا منادي رسول الله صلى الله عليه وآله وسلم ولا علمنا بما أراد القوم.
+(Same report:) and three were excused; they said, "We did not hear the crier of the Messenger of Allāh ﷺ and did not know what the people intended."
+
+### M2891.03 · matn · plain
+> فذهب أولئك الرهط كلهم غيري.
+(Ḥudhayfah, after saying that the Messenger of Allāh ﷺ spoke of the *fitan* at a gathering he was in:) "All of that company have gone except me."
+
+### M144.03 · matn · plain
+> إن بينك وبينها بابا مغلقا.
+(Ḥudhayfah to ʿUmar:) "Between you and it is a closed door."
+
 ### M2779.03 · taḥqīq · gloss
 > وإنما هذه عقبة على طريق تبوك، اجتمع المنافقون فيها للغدر برسول الله صلى الله عليه وآله وسلم في غزوة تبوك.
 This ʿAqabah is a pass on the road to Tabūk, where the hypocrites gathered to betray the Messenger of Allāh ﷺ during the expedition of Tabūk (editor's note).
@@ -77,6 +89,7 @@ They were too awed to ask Ḥudhayfah who the door was, so Masrūq asked him, an
 ### K4987.01 · matn · via
 > أن حذيفة بن اليمان قدم على عثمان، وكان يغازي أهل الشأم في فتح إرمينية وأذربيجان مع أهل العراق، فأفزع حذيفة اختلافهم في القراءة
 (Anas:) Ḥudhayfah b. al-Yamān came to ʿUthmān; he had been campaigning with the people of al-Shām and of al-ʿIrāq in the conquest of Armenia and Azerbaijan, and their difference in recitation had alarmed him.
+- note: «وكان يغازي» can also be read with ʿUthmān as subject (he was sending the people of al-Shām on campaign with those of al-ʿIrāq); the note does not say that Ḥudhayfah campaigned.
 
 ### K4987.02 · matn · via
 > فقال حذيفة لعثمان: يا أمير المؤمنين، أدرك هذه الأمة قبل ⦗١٨٤⦘ أن يختلفوا في الكتاب، اختلاف اليهود والنصارى

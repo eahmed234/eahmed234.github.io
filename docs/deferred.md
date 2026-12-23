@@ -1148,3 +1148,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.39.05 — «وأراد شهود بدر فصدها المشركون», perhaps «فصدهما» (both of them); reading taken: he wished to be at Badr and the polytheists prevented it
 - 2026-12-23 · ledger · I2.39.12 — whether the forty days are counted from the killing of ʿUthmān or the pledge to ʿAlī; reading taken: after both, by forty days, in al-ʿIjlī's words
 - 2026-12-23 · rewrite · S5.466.16 — «فسماهم لهما», the two to whom the plotters were named are not named in the sentence; reading taken: "two of those with him"
+- 2026-12-23 · verify · K4987.01 — «وكان يغازي أهل الشأم»: whether Ḥudhayfah or ʿUthmān is the subject; reading taken: Ḥudhayfah came to ʿUthmān at the time of the campaigns, without saying who campaigned
+- 2026-12-23 · verify · I8.131.01 — the words on al-Rabāb bint Kaʿb stand under the heading of al-Rabāb bint Ḥārithah; reading taken: al-Rabāb bint Kaʿb is Ḥudhayfah's mother
