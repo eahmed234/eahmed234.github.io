@@ -1640,3 +1640,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · I7.357.06 — «والحديث المذكور من علامات النبوة» follows the report of advice but its reason is Abū Hurayrah's memory; reading taken: said of the spreading of the cloak
 - 2026-12-23 · fix · I 7:358 — al-Tirmidhī's «أنت كنت ألزمنا» is printed «عن عمر», while the like sentence below it is Ibn ʿUmar's; «عمر» may be a slip for «ابن عمر»; reading taken: only al-Baghawī's report from Ibn ʿUmar (I7.358.07), nothing attributed to ʿUmar
 - 2026-12-23 · fix · I 7:351 — ledger has no entry for Ibn Ḥajar's remark that the forty-four views are swollen by combining names («وجه تكثره … ولكن لا يوجد جميع ذلك منقولا»); reading taken: the note says so, citing 7:351
+
+## Asmāʾ bint ʿUmays
+- 2026-12-23 · ledger · I8.015.05 — «قيل عشر لأم وست لأم وأب», the second count of her sisters, is not clear as worded; reading taken: "it is said nine, and it is said ten through the mother and six through mother and father", as printed
