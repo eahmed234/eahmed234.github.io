@@ -1099,3 +1099,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Khālid b. al-Walīd
 - 2026-12-23 · rewrite · I5.435.07 / S5.227.01 — entry into Makkah from the upper part (al-Bukhārī as quoted) against al-Līṭ, the lower part; reading taken: both given, the Bukhārī report first
+- 2026-12-23 · verify · B9.511.01 / I2.216.13 — after al-Yamāmah Abū Bakr's order is to al-ʿIrāq on one page and to al-Shām in ʿUrwah's report; reading taken: both given, the second as "another report"
+- 2026-12-23 · verify · S8.478.12 / I2.217.09 — the forelock is given in the chapter of the Farewell Pilgrimage, while Khālid's own account speaks of an ʿUmrah; reading taken: the first names no occasion, the ʿUmrah stands inside his quoted words
