@@ -60,13 +60,13 @@ It is said that when the Prophet ﷺ made the ʿUmrah, Khālid left [[Makkah al-
 
 ### Muʾtah
 
-Khālid was at Muʾtah with [[Zayd b. Ḥārithah]] ﵁.[^i2.216] The Prophet ﷺ announced the deaths of the commanders before news of them arrived, his eyes shedding tears: Zayd had taken the banner and been struck down, then [[Jaʿfar b. Abī Ṭālib|Jaʿfar]], then [[ʿAbdullāh b. Rawāḥah|Ibn Rawāḥah]] ﵃, "until a sword from among the swords of Allāh took it, and Allāh granted them victory".[^bukh3757] In another report Khālid took it without having been appointed commander.[^bukh1246] According to one report, a man of the [[al-Anṣār|Anṣār]] raised the banner after a rout, gathered the people and took it to Khālid, who at first declined it.[^s6.150] The Muslims agreed upon him,[^s6.151] and he withdrew with the people.[^i2.216] Khālid said that nine swords broke in his hand that day, and only a broad Yemeni blade remained in it.[^bukh4265]
+Khālid was at Muʾtah with [[Zayd b. Ḥārithah]] ﵁.[^i2.216] The Prophet ﷺ announced the deaths of the commanders before news of them arrived, his eyes shedding tears: Zayd had taken the banner and been struck down, then [[Jaʿfar b. Abī Ṭālib|Jaʿfar]], then [[ʿAbdullāh b. Rawāḥah|Ibn Rawāḥah]] ﵃, "until a sword from among the swords of Allāh took it, and Allāh granted them victory".[^bukh3757] In another report Khālid took it without having been appointed commander.[^bukh1246] According to one report, a man of the [[al-Anṣār|Anṣār]] raised the banner after a rout, gathered the people and took it to Khālid, who at first declined it.[^s6.150] The Muslims agreed upon him.[^s6.151] By [[Ibn Isḥāq]]'s account he held off the enemy and then withdrew with the people,[^s6.150][^i2.216] but most hold that he and those with him fought the enemy until they routed them.[^s6.150] Khālid said that nine swords broke in his hand that day, and only a broad Yemeni blade remained in it.[^bukh4265]
 
 During the campaign he withheld from a man of Ḥimyar the spoils of an enemy the man had killed, considering them too much. The Prophet ﷺ told him to hand them over. But when ʿAwf b. Mālik, who had brought the complaint, taunted Khālid about it, the Prophet ﷺ became angry and said: "Do not give it to him, Khālid. Will you not leave my commanders alone for me?"[^musl1753]
 
 ### The Conquest of Makkah
 
-Khālid commanded the right wing, which included Aslam, [[Banū Sulaym|Sulaym]], Ghifār, Muzaynah and Juhaynah.[^s5.227] The Prophet ﷺ ordered him to enter from the upper part of Makkah.[^i5.435] In another account he was to enter from al-Līṭ, the lower part of the town.[^s5.227] A gathering at al-Khandamah barred his way and shot at him; he fought them, and twenty-four men of Quraysh and four of [[Banū Hudhayl|Hudhayl]] were killed.[^s5.228] Two of his horsemen, Ḥubaysh b. al-Ashʿar and [[Kurz b. Jābir al-Fihrī]], were also killed.[^i5.435] Seeing the flash of swords, the Prophet ﷺ asked whether he had not forbidden fighting. He was told that Khālid had been attacked and would not otherwise have fought, and he said, "The decree of Allāh is best."[^s5.229]
+Khālid commanded the right wing, which included Aslam, [[Banū Sulaym|Sulaym]], Ghifār, Muzaynah and Juhaynah.[^s5.227] The Prophet ﷺ ordered him to enter from the upper part of Makkah.[^i5.435] In another account he was to enter from al-Līṭ, the lower part of the town.[^s5.227] A gathering at al-Khandamah barred his way and shot at him; he fought them, and twenty-four men of Quraysh and four of [[Banū Hudhayl|Hudhayl]] were killed. Ibn Isḥāq put the polytheists' dead at about twelve or thirteen,[^s5.228] and in another report Khālid killed seventy.[^s5.229] On the Muslim side, two of his horsemen, Ḥubaysh b. al-Ashʿar and [[Kurz b. Jābir al-Fihrī]], were killed;[^i5.435] another account counts these two among the men of al-Zubayr and says that they took a different road and were killed.[^s5.229] Seeing the flash of swords, the Prophet ﷺ asked whether he had not forbidden fighting. He was told that Khālid had been attacked and would not otherwise have fought, and he said, "The decree of Allāh is best."[^s5.229]
 
 The Prophet ﷺ sent him with thirty horsemen to [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|demolish al-ʿUzzā]] on the day of the Conquest;[^s6.196] [[Ibn Saʿd]] dates the expedition to five nights before the end of Ramaḍān in the year eight.[^s6.196]
 
@@ -86,7 +86,7 @@ In Rabīʿ al-Ākhir or Jumādā al-Ūlā of the year ten he was sent to Banū a
 
 ## The Prophet's ﷺ words about him
 
-When the Prophet ﷺ ordered the *ṣadaqah* and was told that Ibn Jamīl, Khālid and al-ʿAbbās had withheld it, he said: "As for Khālid, you wrong Khālid; he has dedicated his coats of mail and his equipment in the way of Allāh."[^musl983] In another wording it is his coats of mail and his *aʿbud*.[^bukh1468]
+When the Prophet ﷺ sent ʿUmar to collect the *ṣadaqah* and was told that Ibn Jamīl, Khālid and al-ʿAbbās had withheld it, he said: "As for Khālid, you wrong Khālid; he has dedicated his coats of mail and his equipment in the way of Allāh."[^musl983] In another report the Prophet ﷺ ordered the *ṣadaqah* and was told the same, and in his reply the word for Khālid's equipment is *aʿbud*.[^bukh1468]
 
 [[Abū Hurayrah]] ﵁ related that as people were passing by at a halting place, Khālid went past; the Prophet ﷺ asked who he was, and on being told said: "What an excellent servant of Allāh! This is a sword of the swords of Allāh."[^i2.216t] Abū Bakr ﵁ reported that he had heard the Prophet ﷺ call Khālid an excellent servant of Allāh and brother of the clan, "a sword of the swords of Allāh whom Allāh has drawn against the unbelievers".[^i2.217] [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ reported similar words,[^i2.217] though the narrator of that report did not live to meet him.[^i2.217n] ʿAmr b. al-ʿĀṣ said that from the time the two of them accepted Islam the Prophet ﷺ held no one equal to them in his warfare.[^s11.343]
 
@@ -145,11 +145,11 @@ At his death Khālid said that no night on earth was dearer to him than a night 
 [^s5.38]: *Subul al-Hudā*, 5:38.
 [^s5.227]: *Subul al-Hudā*, 5:227.
 [^s5.228]: *Subul al-Hudā*, 5:228.
-[^s5.229]: *Subul al-Hudā*, 5:229.
+[^s5.229]: *Subul al-Hudā*, 5:229; the report of seventy dead is from al-Ṭabarānī, from Ibn ʿAbbās.
 [^s5.317]: *Subul al-Hudā*, 5:317.
 [^s5.335]: *Subul al-Hudā*, 5:335.
 [^s5.382]: *Subul al-Hudā*, 5:382.
-[^s6.150]: *Subul al-Hudā*, 6:150, from Ibn Saʿd.
+[^s6.150]: *Subul al-Hudā*, 6:150; the report of the man of the Anṣār is from Ibn Saʿd.
 [^s6.151]: *Subul al-Hudā*, 6:151, from al-Ṭabarānī, from Mūsā b. ʿUqbah.
 [^s6.196]: *Subul al-Hudā*, 6:196, from al-Wāqidī and Ibn Saʿd.
 [^s6.220]: *Subul al-Hudā*, 6:220, from Ibn Isḥāq, al-Bayhaqī and others.
