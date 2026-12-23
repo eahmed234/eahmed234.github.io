@@ -1284,3 +1284,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S11.40.06 — the report is attributed to «بريرة», possibly a slip for Buraydah; reading taken: the note says only "another report", naming no one
 - 2026-12-23 · verify · S11.49.07 — «إلا أنهم قد امتروا في طرف نابها» is obscure; reading taken: not seen laughing, with some doubt about a glimpse of a side tooth
 - 2026-12-23 · fix · S 11:50 (S11.50.06) — whether «منهم» in Ibn Kurayb's «ولمن أطاع الله منهم» means her offspring or those of al-Ḥasan and al-Ḥusayn; reading taken: "those of them who obey Allāh", unresolved
+
+## Thābit b. Qays
+- 2026-12-23 · ledger · I1.511.04 — the print does not mark where Jaʿfar b. Sulaymān's report from Anas ends; reading taken: only "Thābit b. Qays was the orator of the Anṣār" is attributed to it
+- 2026-12-23 · ledger · I1.511.13 — whether the story of the coat of mail belongs to al-Ṭabarānī's longer report; reading taken: told without attribution
