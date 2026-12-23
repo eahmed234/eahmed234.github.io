@@ -1072,3 +1072,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S 4:51 — whether «قال ابن مسعود: ثم حززت رأسه» is still Ibn Isḥāq's report after the words from Ibn ʿUqbah; reading taken: the footnote names no transmitter
 - 2026-12-23 · verify · S2.369.10 — whether «قلت: هذا هو الصحيح» is al-Ṣāliḥī's or belongs to the passage of *Zād al-Maʿād* he abridges; reading taken: al-Ṣāliḥī's, as the ledger has it
 - 2026-12-23 · fix · I 4:199 (I4.199.03) — the mother is printed «أم عبد الله», while he is called Ibn Umm ʿAbd on other pages; reading taken: the note now writes Umm ʿAbd Allāh, as printed (replacing the earlier reading Umm ʿAbd)
+
+## Budayl b. Warqāʾ al-Khuzāʿī
+- 2026-12-23 · ledger · I1.408.01 — «جري» in the nasab is printed without vowels; reading taken: Jurayy
+- 2026-12-23 · ledger · I1.408.05 — the Bishr who said Budayl died before the Prophet ﷺ is not identified; reading taken: "Bishr", nothing added
