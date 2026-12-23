@@ -15,45 +15,47 @@ tags:
   - habashah
   - unverified
 kunya: Abū Fukayhah
-relation: "Mawlā of Ṣafwān b. Umayyah, emancipated by Abū Bakr al-Ṣiddīq ﵁"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 306, 360, 407); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 6, p. 536, no. 9364; vol. 7, p. 268, no. 10397)"
+name: Yasār, or Aflaḥ
+nisbah: al-Jahmī
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 6, p. 536, no. 9364; vol. 7, p. 268, no. 10397)"
 ---
 
-# Abū Fukayhah (أبو فكيهة) ﵁
-*The Early Believer of the Burning Stones — Emancipated by al-Ṣiddīq and Emigrant to Abyssinia*
+# Abū Fukayhah (أبو فكيهة)
+*Early Muslim tortured in Makkah and freed by Abū Bakr*
 
-## 1. Nomenclature, Origin & Early Acceptance of Islam
-Abū Fukayhah is one of the celebrated early converts whose unyielding steadfastness under torture became an archetype of faith in early Islam:
-- **Name and Cognomen**: His personal name was **Yasār** (or Aflaḥ b. Yasār), though he is predominantly renowned across biographical literature by his kunya **Abū Fukayhah** (*bi-ḍamm al-fāʾ wa-fatḥ al-kāf*) (*Subul al-Hudā*, 2:407; *al-Iṣābah*, 6:536, entry 9364; 7:268, entry 10397).
-- **Lineage and Affiliation**: Attributed as *al-Jahmī*, he was an enslaved client (*mawlā*) of Ṣafwān b. Umayyah b. Khalaf al-Jumaḥī (and in other accounts, Banū ʿAbd al-Dār) (*al-Iṣābah*, 7:268). Classical authorities state that his ancestral roots traced to [[al-Azd]], while ʿUmar b. Shabbah noted an affiliation with the Ashʿarīs (*al-Iṣābah*, 7:268).
-- **Early Islam**: He embraced the faith at the dawn of the Prophetic mission at the same time as **[[Bilāl b. Rabāḥ]]** ﵁, forming part of the small nucleus of defenseless early believers (*al-mustaḍʿafūn*) who proclaimed tawḥīd in Makkah (*Subul al-Hudā*, 2:360).
+Abū Fukayhah al-Jahmī ﵁ was an early Muslim of [[Makkah al-Mukarramah|Makkah]] who was tortured for his faith by [[Umayyah b. Khalaf]] until [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ bought and freed him.[^i7.268][^s2.360] He was the *mawlā* (slave or client) of [[Ṣafwān b. Umayyah]] b. Khalaf.[^i7.268][^s2.306]
 
-## 2. Qurʾānic Occasion of Revelation (*Asbāb al-Nuzūl*)
-Because of his humble socioeconomic status, the proud aristocrats of Quraysh objected to sitting in the company of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ while slaves and destitute converts were present, demanding that they be expelled before any dialogue (*al-Iṣābah*, 6:536).
+## Name and origin
 
-Ibn Isḥāq explicitly documents that Abū Fukayhah was among the core believers concerning whom Allāh revealed the divine protection (*al-Iṣābah*, 6:536):
-> «وَلَا تَطْرُدِ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ»
-> *"And do not send away those who call upon their Lord morning and evening, seeking His Face."* ([[Sūrat al-Anʿām]], 6:52).
+He is best known by his *kunyah*, Abū Fukayhah,[^i6.536] pronounced with *u* after the *fāʾ* and *a* after the *kāf*.[^s2.407] His name was Yasār, though it is also said to have been Aflaḥ, or Aflaḥ b. Yasār.[^i6.536][^i7.268][^s2.360] He is called the *mawlā* of Ṣafwān b. Umayyah and, according to another statement, of [[Banū ʿAbd al-Dār]].[^i7.268] It is said that his origin was from al-Azd, and also that he was ascribed to the Ashʿarīs.[^i7.268b]
 
-## 3. The Ordeal of Torture in Makkah
-When his conversion was discovered, the chieftains of Banū Jumaḥ subjected Abū Fukayhah to barbaric torment to compel him to renounce his faith (*Subul al-Hudā*, 2:360):
-- **Dragging in Ropes**: [[Umayyah b. Khalaf]] tied a coarse rope around his ankle and ordered him dragged through the gravelly streets of Makkah, finally casting him out onto the sun-scorched black stones of the desert (*al-ramḍāʾ*) at midday (*Subul al-Hudā*, 2:360; *al-Iṣābah*, 7:268).
-- **The Dialogue of Tawḥīd**: As he lay bound upon the blazing ground, a dung beetle (*juʿal*) crawled past. Umayyah mocked him derisively: *"Is this beetle not your lord as well?"* Abū Fukayhah responded with majestic spiritual defiance (*Subul al-Hudā*, 2:360):
-  > «اللَّهُ رَبِّي، خَلَقَنِي وَخَلَقَكَ وَخَلَقَ هَذَا الْجُعَلَ!»
-  > *"Allāh is my Lord! He created me, He created you, and He created this beetle!"*
-- **The Crushing Stone**: Enraged by his unshakeable conviction, Umayyah seized him by the neck and began choking him violently (*Subul al-Hudā*, 2:360). His brother **[[Ubayy b. Khalaf]]** urged him on: *"Increase his torment, until Muḥammad comes and delivers him through his sorcery!"* (*Subul al-Hudā*, 2:360). They hauled him out at high noon, bound in iron fetters, and placed a massive burning boulder upon his chest until his tongue lolled from his mouth (*dalaʿa lisānuh*) (*Subul al-Hudā*, 2:360).
-- Muḥammad b. Kaʿb al-Quraẓī reported: *"Abū Fukayhah was tortured so relentlessly that he lost awareness of what he was saying"* (*Subul al-Hudā*, 2:360). The polytheists abandoned him upon the scorching gravel, presuming he was dead (*Subul al-Hudā*, 2:360; *al-Iṣābah*, 7:268).
+## Islam and persecution
 
-## 4. Emancipation by Abū Bakr al-Ṣiddīq
-When Abū Fukayhah regained consciousness, **[[Abū Bakr al-Ṣiddīq]]** ﵁ passed by the gruesome scene (*Subul al-Hudā*, 2:360). Moved by deep compassion and seeking only the countenance of Allāh, Abū Bakr purchased Abū Fukayhah from Umayyah b. Khalaf and immediately set him free (*Subul al-Hudā*, 2:360; *al-Iṣābah*, 7:268).
+Abū Fukayhah accepted Islam early,[^i7.268] at the same time as [[Bilāl b. Rabāḥ|Bilāl]] ﵁.[^s2.306][^s2.360] Umayyah b. Khalaf tied a rope to his leg, had him dragged and threw him on the sun-scorched ground.[^i7.268][^s2.360] A beetle passed, and Umayyah asked him, "Is this not your lord?" He answered, "Allāh is my Lord, who created me, created you and created this beetle." Umayyah treated him harshly and began to strangle him, while his brother [[Ubayy b. Khalaf]] urged him to increase the torment until [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ should come and free him by his sorcery.[^s2.360]
 
-Abū Fukayhah thus became one of the celebrated seven enslaved believers whom Abū Bakr emancipated in Makkah—alongside Bilāl b. Rabāḥ, ʿĀmir b. Fuhayrah, Umm ʿUbays, Zunnīrah, al-Nahdiyyah, and the maidservant of Banū Muʾammil (*Subul al-Hudā*, 2:360–361).
+Umayyah also took him out bound into the fierce midday heat and put a rock on his belly, so that his tongue hung out. He remained so until they thought he had died, but he came round.[^s2.360] According to a report of Muḥammad b. Kaʿb al-Quraẓī, Abū Fukayhah was tormented until he did not know what he was saying.[^s2.360] Abū Bakr passed by, bought him and set him free.[^i7.268][^s2.360] He was one of a group of people tortured for the sake of Allāh whom Abū Bakr bought, among them Bilāl and [[ʿĀmir b. Fuhayrah]] ﵄.[^s2.361]
 
-## 5. Migration to Abyssinia (*al-Hijrah al-Thāniyah*)
-Following his emancipation and the intensification of pagan persecutions in Makkah, Abū Fukayhah (Yasār) was granted permission by the Prophet ﷺ to emigrate (*Subul al-Hudā*, 2:407). He joined the Second Migration to the Kingdom of Aksum in Abyssinia, where he found sanctuary under the righteous Negus **[[al-Najāshī (Aṣḥamah)|al-Najāshī]]** (*Subul al-Hudā*, 2:407).
+He is named among those about whom the verse of [[Sūrat al-Anʿām]] was revealed: «ولا تطرد الذين يدعون ربهم بالغداة والعشي» ("Do not drive away those who call upon their Lord morning and evening").[^i6.536b]
 
----
+## Emigration
+
+Yasār Abū Fukayhah is listed among those who made the [[al-Hijrah ilā al-Ḥabashah|second emigration]] to [[Abyssinia|al-Ḥabashah]].[^s2.407]
+
+## Disputes
+
+[[ʿAmmār b. Yāsir]] ﵁ related that he saw the Messenger of Allāh ﷺ when only five slaves, two women and Abū Bakr were with him.[^s2.305][^s2.306] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] counts Abū Fukayhah among the five slaves. Another scholar puts ʿAmmār in his place, which [[al-Ṣāliḥī]] allows as possible.[^s2.306]
 
 ## References
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993, vol. 2, pp. 306, 360, 407.
-2. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995, vol. 6, p. 536 (entry 9364); vol. 7, p. 268 (entry 10397).
+
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 2.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vols. 6 and 7.
+
+[^i6.536]: *al-Iṣābah*, no. 9364 (6:536).
+[^i6.536b]: *al-Iṣābah*, no. 9364 (6:536), from Ibn Isḥāq.
+[^i7.268]: *al-Iṣābah*, no. 10397 (7:268).
+[^i7.268b]: *al-Iṣābah*, no. 10397 (7:268); the ascription to the Ashʿarīs is from ʿUmar b. Shabbah.
+[^s2.305]: *Subul al-Hudā*, 2:305, from al-Bukhārī.
+[^s2.306]: *Subul al-Hudā*, 2:306.
+[^s2.360]: *Subul al-Hudā*, 2:360; the report of Muḥammad b. Kaʿb is from Ibn Saʿd.
+[^s2.361]: *Subul al-Hudā*, 2:361.
+[^s2.407]: *Subul al-Hudā*, 2:407.
