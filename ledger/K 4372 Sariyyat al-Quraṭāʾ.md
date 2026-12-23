@@ -1,7 +1,7 @@
 # Sariyyat al-Quraṭāʾ — Ṣaḥīḥayn (the report of Thumāmah b. Uthāl)
 
 - pages read: K 4372; M 1764 (both narrations).
-- taḥqīq: M 1764 editor's notes read; none ledgered.
+- taḥqīq: M 1764 editor's notes read; one ledgered (M1764.03).
 - feeds: Sariyyat al-Quraṭāʾ
 - skipped: isnāds.
 - unsettled: K4372.04 («نجل» as printed, against «نخل» in Muslim).
@@ -43,3 +43,9 @@ The horsemen brought a man of Banū Ḥanīfah called Thumāmah b. Uthāl, chief
 ### M1764.02 · matn · plain
 > فانطلق إلى نخل قريب من المسجد. فاغتسل. ثم دخل المسجد
 He went to some palm trees near the mosque, washed, then entered the mosque.
+
+## Editors' notes (taḥqīq)
+
+### M1764.03 · taḥqīq · khilāf
+> وقال آخرون: معناه تقتل من عليه دم مطلوب به، وهو مستحق عليه. فلا عتب عليك في قتله
+Others said (of «تقتل ذا دم») that it means: you kill one who has blood upon him for which he is sought and which is due from him, so there is no blame on you for killing him.
