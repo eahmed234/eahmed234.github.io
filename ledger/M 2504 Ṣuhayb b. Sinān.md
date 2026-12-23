@@ -1,10 +1,32 @@
 # Ṣuhayb b. Sinān — Ṣaḥīḥayn reports
 
-- pages read: Ṣaḥīḥ Muslim no. 2504 (4:1947–1948), with its editor's notes.
+- pages read: Ṣaḥīḥ Muslim no. 2504 (4:1947–1948), with its editor's notes; Muslim no. 927 (the reports on Ṣuhayb's weeping); al-Bukhārī nos. 1290, 2219.
 - taḥqīq: Muslim no. 2504 (editor's note).
 - feeds: Ṣuhayb b. Sinān
 - skipped: the isnād; in the editor's note to no. 2504, the remarks on the wording of the reply and the vocalisation of «أخي».
 - unsettled: none.
+
+## His childhood and ʿUmar's death
+
+### K2219.01 · matn · plain
+> قال عبد الرحمن بن عوف رضي الله عنه لصهيب: اتق الله ولا تدع إلى غير أبيك.
+ʿAbd al-Raḥmān b. ʿAwf said to Ṣuhayb: "Fear Allāh and do not claim descent from other than your father."
+
+### K2219.02 · matn · plain
+> ما يسرني أن لي كذا وكذا، وأني قلت ذلك، ولكني سرقت وأنا صبي.
+Ṣuhayb said: "It would not please me to have such and such and to have said that; but I was stolen when I was a child."
+
+### K1290.01 · matn · plain
+> لما أصيب عمر رضي الله عنه، جعل صهيب يقول: وا أخاه
+When ʿUmar was struck, Ṣuhayb began saying, "Alas, my brother!"
+
+### K1290.02 · matn · plain
+> أما علمت أن النبي صلى الله عليه وآله وسلم قال: إن الميت ليعذب ببكاء الحي.
+ʿUmar said: "Do you not know that the Prophet ﷺ said: The dead man is punished for the weeping of the living?"
+
+### M927.01 · matn · plain
+> أقبل صهيب من منزله. حتى دخل على عمر. فقام بحياله يبكي.
+In another report: Ṣuhayb came from his house, went in to ʿUmar and stood facing him, weeping.
 
 ## Ṣaḥīḥayn
 

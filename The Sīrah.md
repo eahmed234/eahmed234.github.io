@@ -234,7 +234,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Nahdiyyah]] ﵂ — *Freed by Abū Bakr Alongside Her Daughter*
 - [[al-Arqam b. Abī al-Arqam]] ﵁ — *Host of the Muslims at Dār al-Arqam*
 - [[Abū Dharr al-Ghifārī]] ﵁ — *The Truthful Ascetic of Ghifār*
-- [[Ṣuhayb b. Sinān]] ﵁ — *al-Rūmī (The Profitable Trader of the Faith)*
+- [[Ṣuhayb b. Sinān]] ﵁ — *al-Rūmī*
 - [[al-Miqdād b. ʿAmr]] ﵁ — *Knight of the Prophet at Badr*
 - [[Khunays b. Ḥudhāfah]] ﵁ — *Early Sahmī Badri veteran, double-migrant, and first husband of Ḥafṣah bint ʿUmar*
 - [[ʿAbdullāh b. Masʿūd]] ﵁ — *Custodian of the Prophet's Secrets*

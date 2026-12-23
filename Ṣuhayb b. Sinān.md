@@ -15,107 +15,110 @@ tags:
   - badri
   - namir
   - unverified
-birth: ~35 BH (589 CE, Mesopotamia/Tigris)
-death: Shawwāl 38 AH (659 CE, Madīnah, aged 70; buried in al-Baqīʿ)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 359; vol. 3, pp. 77, 227; vol. 4, p. 105; vol. 11, p. 277); [[al-Iṣābah]] (vol. 3, pp. 364–366, no. 4124)"
+kunya: Abū Yaḥyā
+nisbah:
+  - al-Namarī
+  - al-Rūmī
+mother: A woman of Banū Mālik b. ʿAmr b. Tamīm
+siblings: Umaymah (sister)
+children:
+  - Ḥabīb
+  - Ḥamzah
+  - Saʿd
+  - Ṣāliḥ
+  - Ṣayfī
+  - ʿAbbād
+  - ʿUthmān
+  - Muḥammad
+death_hijri: 38 AH, or 39 AH
+death_place: al-Madīnah
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]] and the engagements after it"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 3:364–366 (no. 4124)"
 ---
 
 # Ṣuhayb b. Sinān (صهيب بن سنان الرومي) ﵁
-*Abū Yaḥyā al-Namarī — al-Rūmī, Sābiq al-Rūm (The Foremost of the Romans), The Profitable Trader of the Faith, and Imām of the Shūrā*
 
-> [!NOTE] Classical Scholarly Provenance
-> This biography is anchored directly in ***[[Subul al-Hudā war-Rashād]]*** by **[[al-Ṣāliḥī]]** (vol. 2, p. 359; vol. 3, pp. 77, 227; vol. 4, p. 105; vol. 11, p. 277) and ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*** by **[[Ibn Ḥajar al-ʿAsqalānī]]** (vol. 3, pp. 364–366, entry no. 4124).
+*Abū Yaḥyā al-Namarī, al-Rūmī*
 
----
+Ṣuhayb b. Sinān ﵁ was an early Muslim and Companion of the Prophet ﷺ, known as al-Rūmī because the Romans (*al-Rūm*) took him captive as a child.[^i3.364] He was tormented in [[Makkah al-Mukarramah|Makkah]] for his faith, gave up his wealth to [[Quraysh]] according to the accounts of his emigration, and was present at [[Ghazwat Badr al-Kubrā|Badr]] and the engagements after it.[^i3.365][^s3.227] The dying [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ charged him with leading the people in prayer until a successor was agreed upon.[^i3.366]
 
-## 1. Lineage, Roman Captivity, and Physical Description
+## Name and lineage
 
-### Pure Arab Lineage and Byzantine Upbringing
-- **Full Name**: Ṣuhayb b. Sinān b. Mālik al-Namarī, tracing back to al-Namir b. Qāsiṭ of the Rabīʿah branch of Adnānī Arabs (*Subul al-Hudā*, 3:77; *al-Iṣābah*, 3:364).
-- **Maternal Descent**: His mother was from Banū Mālik b. ʿAmr b. Tamīm (*al-Iṣābah*, 3:364).
-- **Kunya**: Abū Yaḥyā (conferred upon him personally by the Prophet ﷺ) (*Subul al-Hudā*, 3:77; *al-Iṣābah*, 3:366).
-- **Origins in Mesopotamia**: His father Sinān and his uncle served as governors over al-Ubullah near the Tigris (in modern Iraq) on behalf of the Persian king. During a Byzantine military raid, Ṣuhayb was captured as a young boy and reared within the Byzantine Empire (*al-Rūm*). He grew up speaking Greek and acquired a foreign accent (*lukhnah*), earning the lifelong epithet **«الرُّومِيُّ»** (*al-Rūmī* — The Roman) (*Subul al-Hudā*, 3:77; *al-Iṣābah*, 3:364).
-- **Arrival in Makkah**: He was eventually purchased by a merchant of [[Banū Kalb]], who brought him to Makkah and sold him to the chieftain **[[ʿAbdullāh b. Judʿān]]** al-Taymī. Ibn Judʿān was so impressed by Ṣuhayb’s intelligence and honesty that he emancipated him and entered into a commercial confederation (*ḥilf*) with him, allowing Ṣuhayb to amass significant personal wealth as a merchant (*Subul al-Hudā*, 3:77; *al-Iṣābah*, 3:364).
+He was Ṣuhayb b. Sinān b. Mālik al-Namarī, of the line of al-Namir b. Qāsiṭ, and his *kunyah* was Abū Yaḥyā. His lineage is also given with Khālid b. ʿAbd ʿAmr b. ʿAqīl, or with Ṭufayl b. ʿĀmir b. Jandalah, the latter traced through Zayd Manāh to al-Namir b. Qāsiṭ. His mother was of Banū Mālik b. ʿAmr b. Tamīm.[^i3.364] According to Abū al-Qāsim al-Maghribī, his name was ʿUmayrah and the Romans named him Ṣuhayb, while ʿUmārah b. Wathīmah claimed that it was ʿAbd al-Malik.[^i3.365]
 
-### Physical Appearance
-Ṣuhayb was of medium height, strikingly fair with a reddish-ruddy complexion (*aḥmar shadīd al-ṣuhūbah*), possessed abundant head hair, and was known for dyeing his hair and beard with red henna (*yakhtaḍibu bil-ḥinnāʾ*) (*al-Iṣābah*, 3:365).
+## Captivity and arrival in Makkah
 
----
+His father and his paternal uncle governed al-Ubullah on behalf of Kisrā, and their dwellings were on the Tigris in the direction of al-Mawṣil.[^i3.364] His sister Umaymah and his paternal uncles Labīd and Zaḥr, the sons of Mālik, used to call out in search of him at the seasonal gatherings.[^i3.365] He grew up among the Romans and came to speak Arabic with a foreign accent. A man of [[Banū Kalb]] then bought him and sold him in Makkah, where [[ʿAbdullāh b. Judʿān]] bought and freed him. According to another report, he fled from the Romans, came to Makkah and became the ally (*ḥalīf*) of Ibn Judʿān.[^i3.364] He is also described as a *mawlā* of Ibn Judʿān.[^s2.312] When [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ told him to fear Allāh and not claim descent from anyone but his father, Ṣuhayb replied that he would not say such a thing for any price, but that he had been stolen as a child.[^bukh2219]
 
-## 2. Early Conversion & Persecution in Makkah
+## Islam and persecution
 
-Ṣuhayb embraced Islam at the very threshold of the Daʿwah. He met **[[ʿAmmār b. Yāsir]]** at the door of **[[Dār al-Arqam]]**; Ṣuhayb asked: *"What do you desire?"* ʿAmmār replied: *"I desire to enter upon Muḥammad and hear his words."* Ṣuhayb said: *"And I desire the exact same thing."* Both entered together, heard the Messenger of Allāh ﷺ, and accepted Islam on the very same day (*Subul al-Hudā*, 2:359; 3:77; *al-Iṣābah*, 3:364).
+Ṣuhayb said that he had been a companion of the Messenger of Allāh ﷺ before his mission.[^i3.365] He and [[ʿAmmār b. Yāsir]] ﵁ accepted Islam while the Prophet ﷺ was in [[Dār al-Arqam]].[^i3.364] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] and Mujāhid counted him among the first seven who made their Islam public.[^s2.307][^i3.365]
 
-He was counted as one of the **first seven persons to openly manifest Islam in Makkah** (*al-Iṣābah*, 3:365). Lacking tribal protection in Makkah following the death of Ibn Judʿān, the polytheists subjected him to severe torture, beating him until he lost consciousness and forcing him onto burning gravel (*Subul al-Hudā*, 2:359; *al-Iṣābah*, 3:365).
+He was one of the weak believers who were tormented for Allāh's sake.[^s2.359][^i3.365] ʿAmmār, Ṣuhayb, Abū Fāʾid, [[ʿĀmir b. Fuhayrah]] and others were tormented until they did not know what they were saying, and the verse «ثم إن ربك للذين هاجروا من بعد ما فتنوا» ("Then your Lord, to those who emigrated after they had been put to trial", [[Sūrat al-Naḥl|al-Naḥl]] 16:110) came down about them.[^i3.365]
 
-### The Foremost Four of the Nations
-The Prophet ﷺ established his unique station among the civilizations of the earth:
-> «السُّبَّاقُ أَرْبَعَةٌ: أَنَا سَابِقُ الْعَرَبِ، وَصُهَيْبٌ سَابِقُ الرُّومِ، وَبِلَالٌ سَابِقُ الْحَبَشَةِ، وَسَلْمَانُ سَابِقُ الْفُرْسِ!»
-> *"The foremost pioneers are four: I am the foremost of the Arabs, Ṣuhayb is the foremost of the Romans, Bilāl is the foremost of the Abyssinians, and Salmān is the foremost of the Persians!"* (*al-Iṣābah*, 3:365).
+## Emigration to Madīnah
 
----
+When Ṣuhayb wished to emigrate, the unbelievers of Quraysh objected that he had come to them a poor man, grown rich among them, and now meant to leave with both his wealth and his person. He asked whether they would let him go if he gave them his wealth, they agreed, and he gave it to them. When the news reached the Prophet ﷺ, he said: «ربح صهيب ربح صهيب» ("Ṣuhayb has profited, Ṣuhayb has profited").[^s3.227]
 
-## 3. The Profitable Transaction (*Rabiḥa al-Bayʿ*) (1 AH)
+It is also said that a band of polytheists followed him as he emigrated. He told them that he was one of their best archers, and that they would not reach him until he had shot every arrow he had at them and then struck them with his sword; but if it was his property they wanted, he would direct them to it. They made a pact, and went back and took it. When he came to the Prophet ﷺ, the Prophet said to him: "The sale has profited", and the verse "And among people is he who sells himself, seeking the good pleasure of Allāh" ([[Sūrat al-Baqarah|al-Baqarah]] 2:207) was sent down.[^i3.365] Saʿīd b. al-Musayyab gave this as the occasion of the verse, and it is also reported from Abū ʿUthmān al-Nahdī and from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]].[^i3.365]
 
-When the Prophet ﷺ migrated to Madīnah, Ṣuhayb set out alone on his mount to join him. A cohort of armed Quraysh horsemen pursued him into the desert. Sensing their approach, Ṣuhayb climbed a rocky knoll, strung his bow, and emptied his quiver onto the ground, shouting defiantly:
-> «يَا مَعْشَرَ قُرَيْشٍ! وَاللَّهِ لَقَدْ عَلِمْتُمْ أَنِّي مِنْ أَرْمَاكُمْ رَجُلًا، وَايْمُ اللَّهِ لَا تَصِلُونَ إِلَيَّ حَتَّى أَرْمِيَكُمْ بِكُلِّ سَهْمٍ فِي كِنَانَتِي، ثُمَّ أَضْرِبَكُمْ بِسَيْفِي مَا بَقِيَ فِي يَدِي مِنْهُ شَيْءٌ! فَإِنْ شِئْتُمْ دَلَلْتُكُمْ عَلَى مَالِي بِمَكَّةَ وَتُخَلُّونَ سَبِيلِي؟»
-> *"O assembly of Quraysh! By Allāh, you well know that I am among the sharpest archers among you! By Allāh, you shall not reach me until I shoot every single arrow in my quiver, and then strike you with my sword as long as anything remains in my hand! But if you desire, I will direct you to all of my hidden wealth in Makkah, and you let me go my way!"* (*Subul al-Hudā*, 3:227; *al-Iṣābah*, 3:365).
+He emigrated with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ among the last of those who emigrated that year, and the two arrived in the middle of Rabīʿ al-Awwal.[^i3.365] He and Ṭalḥah b. ʿUbayd Allāh ﵁ lodged with Khubayb b. Isāf at al-Sunḥ.[^s3.227] The Prophet ﷺ is reported to have made a brotherhood between him and [[al-Ḥārith b. al-Ṣimmah]] ﵁.[^i1.673]
 
-Greedy for his riches, the polytheists agreed to the pact, took directions to his buried gold and silver in Makkah, and turned back. Ṣuhayb continued his journey on foot and arrived at Qubāʾ in the middle of Rabīʿ al-Awwal alongside **[[ʿAlī b. Abī Ṭālib]]** ﵁ (*al-Iṣābah*, 3:365).
+## With the Prophet ﷺ
 
-When Ṣuhayb entered upon the Messenger of Allāh ﷺ, the Prophet's face beamed with joy, and he proclaimed twice:
-> «رَبِحَ الْبَيْعُ أَبَا يَحْيَى! رَبِحَ الْبَيْعُ أَبَا يَحْيَى!»
-> *"The transaction has profited, O Abū Yaḥyā! The transaction has profited, O Abū Yaḥyā!"* (*Subul al-Hudā*, 3:227; *al-Iṣābah*, 3:365).
+Ṣuhayb was present at Badr and the engagements after it.[^i3.365][^s4.105] In a report from members of his household, he said that the Messenger of Allāh ﷺ never attended an engagement or took a pledge without his being there, never sent out a *sariyyah* but he was present at it, and never went on a campaign without his being at his right or his left. Whatever the Muslims feared ahead of them or behind them, he placed himself there, and he never once put the Prophet ﷺ between himself and the enemy, until the Prophet's death.[^i3.366]
 
-Allāh ratified his sacrifice from above the seven heavens by revealing:
-> ﴿وَمِنَ النَّاسِ مَنْ يَشْرِي نَفْسَهُ ابْتِغَاءَ مَرْضَاتِ اللَّهِ ۗ وَاللَّهُ رَءُوفٌ بِالْعِبَادِ﴾
-> *(And of mankind is he who sells himself, seeking the pleasure of Allāh; and Allāh is full of kindness to His servants — al-Baqarah, 2:207)* (*Subul al-Hudā*, 3:227; *al-Iṣābah*, 3:365).
+He is among the Companions from whom the account of [[al-Isrāʾ wal-Miʿrāj|the Night Journey]] is reported.[^s3.77] The supplication that the Prophet ﷺ said on coming to any town he wished to enter is also related from him.[^s5.118]
 
----
+## Merits
 
-## 4. Military Devotion & The Shield of the Prophet ﷺ
+During the truce that followed [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Abū Sufyān b. Ḥarb|Abū Sufyān]], then still an unbeliever, came upon Salmān, Ṣuhayb and [[Bilāl b. Rabāḥ|Bilāl]] ﵃ among a group of people.[^musl2504b] They said that the swords of Allāh had not yet taken their due from the neck of the enemy of Allāh. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ rebuked them for speaking so to the elder and chief of Quraysh, and told the Prophet ﷺ, who said: "Abū Bakr, perhaps you have angered them. If you have angered them, you have angered your Lord." Abū Bakr went to them and asked, "Brothers, have I angered you?" They answered: "No. May Allāh forgive you, brother."[^musl2504]
 
-Ṣuhayb fought at **[[Ghazwat Badr al-Kubrā]]** (*Subul al-Hudā*, 4:105), **[[Ghazwat Uḥud]]**, and witnessed every single campaign of the Prophet ﷺ (*al-Iṣābah*, 3:366). 
+The Prophet ﷺ is also reported to have said: "The foremost are four: I am the foremost of the Arabs, Ṣuhayb is the foremost of the Romans, Bilāl is the foremost of the Abyssinians, and Sulaymān is the foremost of the Persians."[^i3.365]
 
-Ṣuhayb described his absolute devotion to the protection of the Messenger of Allāh ﷺ:
-> «لَمْ يَشْهَدْ رَسُولُ اللَّهِ ﷺ مَشْهَدًا قَطُّ إِلَّا كُنْتُ حَاضِرَهُ، وَلَمْ يُبَايِعْ بَيْعَةً قَطُّ إِلَّا كُنْتُ حَاضِرَهَا، وَلَا غَزَا غَزَاةً إِلَّا كُنْتُ فِيهَا عَنْ يَمِينِهِ أَوْ شِمَالِهِ، وَمَا خَافُوا أَمَامَهُمْ قَطُّ إِلَّا كُنْتُ أَمَامَهُمْ، وَلَا وَرَاءَهُمْ إِلَّا كُنْتُ وَرَاءَهُمْ، وَمَا جَعَلْتُ رَسُولَ اللَّهِ ﷺ بَيْنِي وَبَيْنَ الْعَدُوِّ قَطُّ حَتَّى تُوُفِّيَ!»
-> *"The Messenger of Allāh ﷺ never witnessed an engagement except that I was present; never took a pledge except that I was present; never marched upon a raid except that I was at his right hand or his left! Whenever the believers feared danger ahead, I placed myself before them; whenever they feared danger behind, I placed myself behind them; and never did I allow the Messenger of Allāh ﷺ to be between myself and the enemy until he passed away!"* (*al-Iṣābah*, 3:366).
+## With ʿUmar
 
----
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ once visited Ṣuhayb in al-ʿĀliyah. On seeing him, Ṣuhayb called out "Yā nās", and ʿUmar asked why he was calling "the people" (*al-nās*); he was in fact calling his servant boy Yuḥannas.[^i3.366] ʿUmar told him that he faulted only three things in him: he claimed to be an Arab while his tongue was foreign, he took a *kunyah* from the name of a prophet, and he squandered his wealth. Ṣuhayb answered that he spent his wealth only on what was right, that the Prophet ﷺ had given him his *kunyah*, and that as for his Arab descent, the Romans had captured him when he was small and so he had taken on their tongue.[^i3.365][^i3.366]
 
-## 5. The Dialogue with ʿUmar & Imām of the Shūrā
+When ʿUmar was stabbed, Ṣuhayb began crying, "Alas, my brother!" ʿUmar said: "Do you not know that the Prophet ﷺ said: The dead man is punished for the weeping of the living?"[^bukh1290] In another report, Ṣuhayb came from his house and stood before ʿUmar weeping.[^musl927]
 
-### The Three Inquiries of ʿUmar
-ʿUmar b. al-Khaṭṭāb ﵁ visited Ṣuhayb at his residence in al-ʿĀliyah and remarked affectionately:
-> *"O Ṣuhayb, there is nothing in you that I could reproach except three matters: you claim Arab ancestry while your tongue is foreign; you take the kunya of a Prophet (Abū Yaḥyā); and you squander your wealth (*tubadhdhiru mālak*)!"*
+ʿUmar charged that Ṣuhayb should pray over him and lead the people in prayer until the Muslims agreed upon an imam.[^i3.366] Ṣuhayb was to do so for three days while the consultation (*shūrā*) took place.[^b10.209] At the funeral [[ʿAlī b. Abī Ṭālib|ʿAlī]] and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵄ each came forward, but ʿAbd al-Raḥmān b. ʿAwf said that the prayer belonged to Ṣuhayb, and Ṣuhayb prayed over ʿUmar.[^s11.277]
 
-Ṣuhayb replied with effortless legal wit:
-> *"As for my spending, I never spend except in rightful charity and feeding the hungry, for I heard the Prophet ﷺ declare: 'The best of you is he who feeds food and returns greetings of peace!' As for my kunya, the Messenger of Allāh ﷺ conferred it upon me, and I shall never abandon it! And as for my Arab descent, the Byzantines captured me as a young boy, so I acquired their speech, but my lineage is from Banū al-Namir b. Qāsiṭ!"* (*al-Iṣābah*, 3:366).
+## Appearance, family and transmission
 
-Hearing this, ʿUmar rejoiced and praised his noble character.
+He was ruddy, of a deep reddish-fair colouring, had much hair on his head, and dyed it with henna.[^i3.365]
 
-### Imām of the Caliphate Transition (23 AH)
-When **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ lay fatally wounded following his assassination, he gave strict testamentary instructions regarding the interim leadership of the Ummah (*Subul al-Hudā*, 11:277; *al-Iṣābah*, 3:366):
-> «لِيُصَلِّ بِالنَّاسِ صُهَيْبٌ ثَلَاثَةَ أَيَّامٍ حَتَّى يَجْتَمِعُوا عَلَى إِمَامٍ»
-> *"Let Ṣuhayb lead the people in public prayer for three days until they agree upon an Imām!"*
+His sons Ḥabīb, Ḥamzah, Saʿd, Ṣāliḥ, Ṣayfī, ʿAbbād, ʿUthmān and Muḥammad narrated from him, as did his grandson Ziyād b. Ṣayfī. Others who narrated from him include the Companion [[Jābir b. ʿAbdillāh|Jābir]] ﵁, Saʿīd b. al-Musayyab and ʿAbd al-Raḥmān b. Abī Laylā.[^i3.366]
 
-Ṣuhayb led the funeral prayer over ʿUmar b. al-Khaṭṭāb and served as the supreme prayer leader and interim guardian of Madīnah until the consultative Shūrā council elected **[[ʿUthmān b. ʿAffān]]** ﵁ (*Subul al-Hudā*, 11:277; *al-Iṣābah*, 3:366).
+## Death
 
----
+Ṣuhayb died in the year 38 AH, or, by another view, 39 AH.[^i3.366] According to a report that [[al-Wāqidī]] took from one of Ṣuhayb's descendants, he died in Shawwāl 38 AH aged seventy.[^i3.366] He died in [[al-Madīnah al-Munawwarah|al-Madīnah]], aged over seventy.[^b10.671]
 
-## 6. Progeny, Demise, and Burial in al-Baqīʿ
+## References
 
-Ṣuhayb fathered several sons who became prominent scholars and narrators of the Tābiʿūn: **Ḥabīb**, **Ḥamzah**, **Saʿd**, **Ṣāliḥ**, **Ṣayfī**, **ʿAbbād**, **ʿUthmān**, and **Muḥammad**, as well as his grandson **Ziyād b. Ṣayfī** (*al-Iṣābah*, 3:366).
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*
 
-He passed away in Madīnah in **Shawwāl 38 AH** (or 39 AH) at the age of seventy (*al-Iṣābah*, 3:366). He was carried by the Companions and laid to rest in **[[Jannat al-Baqīʿ]]** (*Subul al-Hudā*, 3:227; *al-Iṣābah*, 3:366).
-
----
-
-## 7. Primary Source Citations
-1. **[[al-Ṣāliḥī]]**, Shams al-Dīn Muḥammad b. Yūsuf. *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād]]*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993:
-   - *Torture in Makkah*: Vol. 2, p. 359.
-   - *Lineage, Hijrah, & Revelation of 2:207*: Vol. 3, pp. 77, 227.
-   - *Presence at Badr*: Vol. 4, p. 105.
-   - *Appointment over Prayers by ʿUmar*: Vol. 11, p. 277.
-2. **[[Ibn Ḥajar al-ʿAsqalānī]]**. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995:
-   - *Comprehensive Biography, Lineage, Roman Captivity, & Virtues*: Vol. 3, pp. 364–366, entry no. 4124.
+[^bukh1290]: *Ṣaḥīḥ al-Bukhārī*, no. 1290.
+[^bukh2219]: *Ṣaḥīḥ al-Bukhārī*, no. 2219.
+[^musl927]: *Ṣaḥīḥ Muslim*, no. 927.
+[^musl2504]: *Ṣaḥīḥ Muslim*, no. 2504.
+[^musl2504b]: *Ṣaḥīḥ Muslim*, no. 2504, editor's note (taḥqīq).
+[^s2.307]: *Subul al-Hudā*, 2:307, from Aḥmad and Ibn Mājah.
+[^s5.118]: *Subul al-Hudā*, 5:118, from al-Nasāʾī and Ibn Ḥibbān.
+[^i1.673]: *al-Iṣābah*, entry on al-Ḥārith b. al-Ṣimmah (1:673), from Ibn Shāhīn.
+[^s2.312]: *Subul al-Hudā*, 2:312.
+[^s2.359]: *Subul al-Hudā*, 2:359, from Ibn Saʿd from ʿUrwah.
+[^s3.77]: *Subul al-Hudā*, 3:77, from al-Ṭabarānī and Ibn Mardawayh.
+[^s3.227]: *Subul al-Hudā*, 3:227; the exchange with Quraysh from Ibn Saʿd from Saʿīd b. al-Musayyab.
+[^s4.105]: *Subul al-Hudā*, 4:105.
+[^s11.277]: *Subul al-Hudā*, 11:277.
+[^i3.364]: *al-Iṣābah*, no. 4124 (3:364).
+[^i3.365]: *al-Iṣābah*, no. 4124 (3:365).
+[^i3.366]: *al-Iṣābah*, no. 4124 (3:366).
+[^b10.209]: *al-Bidāyah wa-l-Nihāyah*, 10:209.
+[^b10.671]: *al-Bidāyah wa-l-Nihāyah*, 10:671.
