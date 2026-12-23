@@ -1583,3 +1583,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I4.373.03 — «أمه أم سعيد بن الأوس», «بن» after a woman's name; reading taken: "Umm Saʿīd b. al-Aws", as printed
 - 2026-12-23 · verify · S5.237.02 vs I4.373.03 — his mother is «سلافة» in *Subul* and «أم سعيد بن الأوس» in *al-Iṣābah*; reading taken: each as printed, not identified with one another
 - 2026-12-23 · fix · S 5:245 — ledger has no entry for the other report of Ibn Abī Mulaykah («قال لعلي يومئذ حين كلمه في المفتاح»); reading taken: ʿAlī spoke to the Prophet ﷺ about the key in one report, al-ʿAbbās asked in another
+
+## Kaʿb b. Mālik
+- 2026-12-23 · ledger · I5.457.06 — where Ismāʿīl's report ends and Ibn Ḥajar's narrative resumes; reading taken: the report ends after «ولم يكن لمالك ولد غير كعب» (I5.457.05), al-ʿAqabah onward stated with no speaker
+- 2026-12-23 · ledger · I5.457.15 — the print of the Daws verses has «تخبرنا», which looks doubtful; reading taken: "They tell us", as printed
+- 2026-12-23 · ledger · I5.457.21 — who says «ولم نجد له في حرب علي ومعاوية خبرا»; reading taken: no speaker named
