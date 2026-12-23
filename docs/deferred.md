@@ -1726,3 +1726,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.106.04 — works "more than 132" against al-Sakhāwī's "more than 150" (same page); reading taken: both figures kept
 - 2026-12-23 · ledger · I1.108.01 — «البداية والنهاية» is listed among his works; reading taken: not to be used
 - 2026-12-23 · ledger · I1.111.02 — the illness began in Dhū al-Ḥijjah 852 and he died late in that month, yet 1:112 says it lasted more than a month; reading taken: no duration given
+- 2026-12-23 · ledger · I1.128.02 — «اختلاف الأسماء من قبل بعض الكذابين» is perhaps a misprint for «اختلاق»; reading taken: "names varying (as printed)"
+- 2026-12-23 · ledger · I1.136.07 — «تملك حق روايتها» is odd wording; reading taken: he held the right to transmit most of his sources
+- 2026-12-23 · ledger · I1.138.05 — the referent of the judgements of Ibn al-Faraḍī on Ibn Wahb is unclear; reading taken: as printed
+- 2026-12-23 · ledger · I1.139.10 — «أربعة في تسعة» is perhaps a misprint for «نسق»; reading taken: "four", with no rendering of the phrase
