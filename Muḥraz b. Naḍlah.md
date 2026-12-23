@@ -55,7 +55,7 @@ Muḥraz met ʿAbd al-Raḥmān and disabled his horse, but ʿAbd al-Raḥmān s
 
 [[Ibn Isḥāq]] said that no one but Muḥraz was killed that day. [[Ibn Hishām]] transmitted from more than one scholar that Waqqāṣ b. Mujazziz al-Mudlijī was also killed on the expedition.[^i6.479] The name is also given as Ibn Waqqāṣ b. Mujazziz.[^s5.104]
 
-The date of the expedition, and so of his death, is disputed. Ibn Isḥāq, [[al-Wāqidī]] and [[Ibn Saʿd]] placed it in 6 AH, before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. Al-Bukhārī held that it took place after al-Ḥudaybiyah, three days before [[Ghazwat Khaybar|Khaybar]].[^s5.106]
+The date of the expedition, and so of his death, is disputed. Ibn Isḥāq, [[al-Wāqidī]] and [[Ibn Saʿd]] placed it in 6 AH, before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. Al-Bukhārī held that it took place after al-Ḥudaybiyah, three days before [[Ghazwat Khaybar|Khaybar]]. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged what is in the *Ṣaḥīḥ* sounder than what the scholars of *sīrah* mentioned.[^s5.106]
 
 ## References
 - *Ṣaḥīḥ Muslim*
