@@ -975,3 +975,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S2.164.08 — whom «مستحييا منها» refers to; reading taken: Khadījah, a note may say only that he was shy
 - 2026-12-22 · ledger · S2.165.11 — what "year twenty-six" counts from; reading taken: no era named
 - 2026-12-22 · ledger · S2.166.06 — print «أبو عمرو الحافظ عبد الغني» (one man or two); reading taken: as printed, a note says ʿAbd al-Ghanī al-Maqdisī stated it
+
+## Riḥlat al-Shām al-Ūlā
+- 2026-12-22 · ledger · S2.141.07 — where the quotation in al-Zahr from al-Wāqidī (Muḥammad b. ʿUmar al-Aslamī) ends; reading taken: only the tree's splitting is attributed, the rest is the chapter's narrative
+- 2026-12-22 · ledger · S2.144.01 — print «يناشد جده»; reading taken: the object is left out
+- 2026-12-22 · ledger · S2.145.14 — whether «اسم نبي» is said of Jirjīs or Baḥīrā; reading taken: no name supplied
