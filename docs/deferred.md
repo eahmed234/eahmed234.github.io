@@ -958,3 +958,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.198.05 — print «وأمرت أصحابه» ("his companions"), perhaps «أصحابي»; reading taken: ʿAmr gave the order and the treasury house was demolished, without saying whose the men were
 - 2026-12-22 · ledger · S6.198.07 — elliptical «سمي سواع بن شيث بن آدم»; reading taken: quoted as printed
 - 2026-12-22 · ledger · S6.198.09 — whether the Ruhāṭ sentence is still al-Jawharī's; reading taken: stated with no speaker named
+- 2026-12-22 · rewrite · S6.198.07 — how the naming after Suwāʿ b. Shīth stands beside K4920's names of righteous men of Nūḥ's people; reading taken: both given, the first as "the name is also connected with", neither preferred

@@ -35,7 +35,7 @@ In the chronicle of pre-Islamic idol worship, Imām al-Ṣāliḥī records that
 > «وَاتَّخَذَتْ هُذَيْلُ بْنُ مُدْرِكَةَ سُوَاعًا، كَانَ بِرُهَاطَ»
 > *"And Hudhayl b. Mudrikah adopted Suwāʿ, which was located at Ruhāṭ."* (*Subul al-Hudā*, 2:178; 6:198).
 
-Suwāʿ was an idol fashioned in the likeness of a woman, stationed at the oasis settlement of Ruhāṭ on the Red Sea coastal road three miles from the pilgrim routes, where tribes of the region made pilgrimage and offerings to it (*Subul al-Hudā*, 6:198).
+Suwāʿ was an idol in the form of a woman, at Ruhāṭ, a large village on the sea coast three miles from Makkah, to which people made pilgrimage (*Subul al-Hudā*, 6:198).
 
 ## 3. Role Across Major Sīrah Milestones
 
