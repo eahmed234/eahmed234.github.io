@@ -1514,3 +1514,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.425.11 — the ransom story opens «قال:» with no named speaker; reading taken: no speaker named
 - 2026-12-23 · rewrite · S5.36.05 — al-Kharāʾiṭī's report names Bishr b. Sufyān al-ʿAtakī as bringing news of the march (the voice on Abū Qubays); the nisbah differs; reading taken: left out of the note
 - 2026-12-23 · rewrite · S6.212.02 — the collector of the ṣadaqah of Banū Kaʿb is printed Bishr b. Sufyān al-Kaʿbī and not expressly identified with Busr; reading taken: reported in the note under the name as printed ("a Bishr b. Sufyān al-Kaʿbī")
+- 2026-12-23 · verify · I no. 662 — the entry of Bishr b. Sufyān al-ʿAtakī says the Prophet ﷺ then sent him to Makkah to find out its news, while 5:34 and 5:83 name Busr as the scout; reading taken: Busr as the scout, the al-ʿAtakī report left out as another man's entry
+- 2026-12-23 · verify · S5.33.09 — «فكان يبعث بها إلى ذي الجدر … فأمر بها فجلبت» does not clearly name who sent the camels and who ordered them brought; reading taken: passive, "were sent … were then brought"
