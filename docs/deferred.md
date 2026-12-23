@@ -1142,3 +1142,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S4.216.08 — where Waḥshī's account ends and ʿUmayr b. Isḥāq's words begin; reading taken: only the stumble and the throw are given as ʿUmayr's
 - 2026-12-23 · ledger · S4.218.01 — reports differ on who opened Ḥamzah's body and cut off his nose and ears; reading taken: al-Wāqidī's account, attributed to him
 - 2026-12-23 · ledger · S11.82.01 — the print calls Ḥamzah's mother «بنت آمنة بنت وهب», evidently corrupt; reading taken: not entered
+- 2026-12-23 · verify · I8.119.01 — «يقال: هي زوج حمزة بن عبد المطلب، ثم قيل غيرها» (the entry of Khawlah bint Qays b. Qahd; *Subul* 11:92 prints «خولة بنت قيس بن مالك بن النجار»); reading taken: said to have been his wife, and also said that his wife was another

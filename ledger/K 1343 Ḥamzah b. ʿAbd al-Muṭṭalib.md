@@ -39,7 +39,11 @@ Qays heard Abū Dharr swear that this verse came down about those who came out t
 
 ### K4003.01 · matn · plain
 > فإذا أنا بشارفي قد أجبت أسنمتهما، وبقرت خواصرهما، وأخذ من أكبادهما
-(ʿAlī had two old she-camels from the booty of Badr and was preparing for his marriage to Fāṭimah;) he found their humps cut off, their flanks slit and part of their livers taken.
+(ʿAlī, preparing for his marriage to Fāṭimah:) he found his two old she-camels with their humps cut off, their flanks slit and part of their livers taken.
+
+### K4003.05 · matn · plain
+> كانت لي شارف من نصيبي من المغنم يوم بدر، وكان النبي صلى الله عليه وآله وسلم أعطاني مما أفاء الله عليه من الخمس يومئذ
+(ʿAlī:) I had an old she-camel from my share of the booty on the day of Badr, and the Prophet ﷺ had given me (another) from the fifth that day.
 
 ### K4003.02 · matn · plain
 > فعله حمزة بن عبد المطلب، وهو في هذا البيت في شرب من الأنصار، عنده قينة وأصحابه
