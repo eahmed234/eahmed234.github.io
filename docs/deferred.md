@@ -1590,3 +1590,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I5.457.21 — who says «ولم نجد له في حرب علي ومعاوية خبرا»; reading taken: no speaker named
 - 2026-12-23 · rewrite · S 4:207, 4:309 — three figures for his wounds at Uḥud (seventeen; twenty or twenty-odd; some ten-odd); reading taken: all three given, none preferred
 - 2026-12-23 · rewrite · S4.115.01 — his uncle is printed «قيس بن أبي بن كعب», where his own lineage has «أبي كعب»; reading taken: "Qays b. Ubayy b. Kaʿb b. al-Qayn", as printed
+- 2026-12-23 · fix · S 4:115 — the blind audit too reads «أبي بن كعب» as a likely slip for «أبي كعب»; no ruling covers it; reading taken: note unchanged, as printed
+- 2026-12-23 · fix · B 10:421 — ledger has no entry for al-Wāqidī's «ولم يتخلف أحد من الأنصار إلا بايع فيما نعلم»; reading taken: the note gives it beside the claim that some of the Anṣār did not pledge
