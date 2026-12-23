@@ -952,3 +952,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sariyyat al-Mayfaʿah
 - 2026-12-22 · verify · S6.193.01 — print «قال: ثبت أن أسامة كان أمير الجيش», apparently «فإن ثبت»; reading taken: a conditional verdict
 - 2026-12-22 · verify · S6.193.02 — «غالب بن عبيد الله» against «عبد الله» at 6:133, and «مرداس بن نهيك» against «نهيك بن مرداس»; reading taken: both names as printed in that report
+- 2026-12-22 · fix · S6.193.04 — whose is the closing «ولعل المصير إلى ما في البخاري … بل الصواب»; reading taken: reported as a judgement with no speaker named
