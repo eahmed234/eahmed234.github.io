@@ -14,7 +14,6 @@ aliases:
   - Umm Ḥakīm al-Makhzūmiyyah
   - Umm Hakim bint al-Harith
 clan: Banū Makhzūm
-tribe: Quraysh
 father: "[[al-Ḥārith b. Hishām]]"
 spouses:
   - "[[ʿIkrimah b. Abī Jahl]]"
