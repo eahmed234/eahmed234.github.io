@@ -874,3 +874,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S6.71.16–20 — the Ṣaḥīḥayn do not name the expedition that took Thumāmah, and al-Bayhaqī from Ibn Isḥāq has him seized in Madīnah; reading taken: the lead says the capture "is placed in this expedition", with al-Balādhurī and al-Ḥākim named in the disputes section
 - 2026-12-22 · rewrite · S6.73.07 — the gloss «خزمة» does not say whose name it is; reading taken: applied to al-Ḥārith's father, in the disputes section only
 - 2026-12-22 · verify · S6.71.15 — in «فض على أصحابه» the companions may be Muḥammad's or the Prophet's ﷺ; reading taken: "his companions", as the Arabic has it
+
+## Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā
+
+- 2026-12-22 · ledger · S6.196.09 — the print has «سادتها السلمي», apparently for «سادنها»; reading taken: its Sulamī custodian, not named
+- 2026-12-22 · ledger · S6.196.13 — «فلما رأيت السدنة خالدا», apparently for «رأت»; reading taken: the custodians saw Khālid
+- 2026-12-22 · ledger · S6.197.01 — the date is printed «لخمس ليال من شهر رمضان», without the «بقين» of 6:196; reading taken: as printed, the full form cited from 6:196
+- 2026-12-22 · ledger · S6.196.20 — it is not marked whether «والذي ذكره غير واحد…» is still *al-Zahr*'s or al-Ṣāliḥī's; reading taken: attributed to neither
