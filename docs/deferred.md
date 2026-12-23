@@ -923,3 +923,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S6.190.10 / S6.191.11 — the note must name the place on the party's route; reading taken: "Yayn", the form the gharīb vocalises
 - 2026-12-22 · rewrite · S6.190.01 — Ramaḍān is named but the chapter states no year and no count from the hijrah; reading taken: the old `8-ah` tag and "8 AH" removed from the note (the hub line still has "Ramaḍān 8 AH")
 - 2026-12-22 · verify · I5.584.02 — «جزم بالأول ابن السكن»: "the first" can be read as the first statement (Muḥallim killed ʿĀmir) or the first man; reading taken: Ibn al-Sakan was certain that he was the killer
+
+## Sariyyat al-Fuls
+- 2026-12-22 · ledger · S6.218.11 — «كان الحارث بن أبي شمر قلّده إياهما»: the pronoun's referent is not named; reading taken: al-Ḥārith had hung the two swords on al-Fuls
