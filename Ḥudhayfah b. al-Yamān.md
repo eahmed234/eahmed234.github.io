@@ -17,7 +17,7 @@ tags:
 epithet: Keeper of the Prophet's ﷺ secret
 nisbah: al-ʿAbsī
 father: Ḥusayl b. Jābir (al-Yamān)
-mother: al-Rabāb bint Kaʿb
+mother: al-Rabāb bint Kaʿb (according to al-Wāqidī)
 siblings:
   - Saʿd
   - Ṣafwān
@@ -45,7 +45,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (2:39–40, no. 16
 
 His father was Ḥusayl, also called Ḥisl, b. Jābir b. Rabīʿah b. Farwah b. al-Ḥārith b. Māzin b. Qaṭīʿah b. ʿAbs, known as al-Yamān.[^i2.66][^i2.39] Al-Yamān had shed blood and fled to [[al-Madīnah al-Munawwarah|Madīnah]], where he made an alliance with [[Banū ʿAbd al-Ashhal]]. His people named him al-Yamān because he had allied himself with the Yamānīs. He married Ḥudhayfah's mother and had children born to him in Madīnah.[^i2.39]
 
-Ḥudhayfah's mother was al-Rabāb bint Kaʿb b. ʿAdī b. ʿAbd al-Ashhal, of the [[al-Anṣār|Anṣār]], who was among the women who gave the pledge to the Messenger of Allāh ﷺ. She bore al-Yamān Ḥudhayfah, Saʿd, Ṣafwān, Mudlij and Laylā.[^i8.131] Ḥudhayfah's son Bilāl narrated from him.[^i2.39]
+According to [[al-Wāqidī]], Ḥudhayfah's mother was al-Rabāb bint Kaʿb b. ʿAdī b. ʿAbd al-Ashhal, of the [[al-Anṣār|Anṣār]]; she is also named al-Rabāb bint Ḥārithah b. Sinān. She was among the women who gave the pledge to the Messenger of Allāh ﷺ, and she bore al-Yamān Ḥudhayfah, Saʿd, Ṣafwān, Mudlij and Laylā.[^i8.131] Ḥudhayfah's son Bilāl narrated from him.[^i2.39]
 
 ## Islam and early years in Madīnah
 
@@ -77,11 +77,11 @@ On the way back from [[Ghazwat Tabūk|Tabūk]] some of the hypocrites plotted to
 
 [[Abū al-Dardāʾ]] ﵁ asked ʿAlqamah, a man of al-Kūfah, whether they did not have among them the keeper of the secret that no one but he knew, meaning Ḥudhayfah.[^bukh3743] [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ narrated from Ḥudhayfah that the Prophet ﷺ said that among his Companions were twelve hypocrites, eight of whom would not enter Paradise until the camel passes through the eye of the needle. In another wording the twelve were in his community, and none of them would enter it until then.[^musl2779] When a man of the people of al-ʿAqabah, the pass on the road to [[Tabūk]],[^musl2779b] adjured Ḥudhayfah to say how many they had been, he answered that they used to be told there were fourteen, and that if the man was one of them there were fifteen. He testified that twelve of them were at war with Allāh and His Messenger in this life and on the day the witnesses rise. Three were excused, who said that they had not heard the Messenger of Allāh's ﷺ crier and had not known what the people intended.[^musl2779]
 
-People used to ask the Messenger of Allāh ﷺ about good, but Ḥudhayfah asked him about evil, for fear that it would reach him.[^bukh7084] He said that he knew better than anyone every *fitnah* (trial, strife) that would come between him and the Hour. The Prophet ﷺ had spoken of these trials at a gathering in which Ḥudhayfah was present, and of that company all but Ḥudhayfah had since gone.[^musl2891] He also said that the Messenger of Allāh ﷺ had told him what had been and what would be until the Hour came.[^i2.40] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked those with him who remembered the Prophet's ﷺ words about the *fitnah*, and Ḥudhayfah said that he did. He told ʿUmar that between him and it was a closed door that would be broken. Those present were too awed to ask who the door was, so Masrūq asked him, and he said, "ʿUmar."[^musl144]
+People used to ask the Messenger of Allāh ﷺ about good, but Ḥudhayfah asked him about evil, for fear that it would reach him.[^bukh7084] He said that he knew better than anyone every *fitnah* (trial, strife) that would come between him and the Hour. The Prophet ﷺ had spoken of these trials at a gathering in which Ḥudhayfah was present, and of that company all but Ḥudhayfah had since gone.[^musl2891] He also said that the Messenger of Allāh ﷺ had told him what had been and what would be until the Hour came.[^i2.40] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked those with him who remembered the Prophet's ﷺ words about the *fitnah*, and Ḥudhayfah said that he did. He told ʿUmar that between him and it was a closed door that would be broken. Those who heard this from Ḥudhayfah were too awed to ask him who the door was, so Masrūq asked him, and he said, "ʿUmar."[^musl144]
 
 ## The prayer at Bayt al-Maqdis
 
-Ḥudhayfah is among the Companions who narrated the [[al-Isrāʾ wal-Miʿrāj|Night Journey]].[^s3.76] He denied that the Prophet ﷺ prayed at [[Bayt al-Maqdis]] that night, arguing that had he prayed there, prayer there would have been prescribed for Muslims. Al-Bayhaqī and [[Ibn Kathīr]] answered that the one who affirms takes precedence over the one who denies, since the majority of the Companions, who affirmed the prayer, had knowledge that he lacked.[^s3.112]
+Ḥudhayfah is among the Companions who narrated the [[al-Isrāʾ wal-Miʿrāj|Night Journey]].[^s3.76] He denied that the Prophet ﷺ prayed at [[Bayt al-Maqdis]] that night, arguing that had he prayed there, prayer there would have been prescribed for Muslims. Al-Bayhaqī and [[Ibn Kathīr]] answered that the one who affirms takes precedence over the one who denies. The majority of the Companions affirmed the prayer, and so had knowledge beyond that of those who denied it.[^s3.112]
 
 ## Service and narration
 
@@ -93,7 +93,7 @@ He narrated much from the Prophet ﷺ, and also narrated from ʿUmar. Those who 
 
 Ḥudhayfah was present at the conquests of Iraq, where he has many notable deeds.[^i2.40] At Nahāwand, ʿUmar named him to command if al-Nuʿmān b. Muqarrin were killed, and he marched with a large army to join al-Nuʿmān.[^b10.116][^b10.117] It is said that when al-Nuʿmān fell, his brother concealed his death and gave the banner to Ḥudhayfah, who put al-Nuʿmān's brother Nuʿaym in his place and ordered the death kept secret until the battle was decided, lest the army be routed.[^b10.122]
 
-ʿUmar appointed him over al-Madāʾin.[^i2.39] There, when a *dihqān* (a Persian landholder) brought him water in a silver cup, he threw it at him, saying that he had forbidden him before and that the Prophet ﷺ had forbidden silk, brocade and drinking from vessels of gold and silver.[^bukh5632] Some days before ʿUmar was struck, he stood in Madīnah by Ḥudhayfah and ʿUthmān b. Ḥunayf and asked whether they feared they had laid on the land more than it could bear; they said they had not.[^bukh3700]
+ʿUmar appointed him over al-Madāʾin.[^i2.39] There, when a *dihqān* brought him water in a silver cup, he threw it at him, saying that he had forbidden him before and that the Prophet ﷺ had forbidden silk, brocade and drinking from vessels of gold and silver.[^bukh5632] Some days before ʿUmar was struck, he stood in Madīnah by Ḥudhayfah and ʿUthmān b. Ḥunayf and asked whether they feared they had laid on the land more than it could bear; they said they had not.[^bukh3700]
 
 Ḥudhayfah came to [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ at the time when the people of al-Shām and al-ʿIrāq were campaigning in the conquest of Armenia and Azerbaijan. Alarmed by their differences in reciting the Qurʾān, he said, "Amīr al-Muʾminīn, reach this community before they differ over the Book as the Jews and Christians differed." ʿUthmān then had the sheets [[Jamʿ al-Qurʾān|copied into *muṣḥaf*s]].[^bukh4987]
 
