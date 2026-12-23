@@ -807,3 +807,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S6.240.08 — al-Sidrah is glossed as near Madīnah, but the narrative has the meeting there after ʿAlī reached Makkah; reading taken: named without a location
 - 2026-12-22 · rewrite · K4351.01 — which of the two missions the gold was sent from is not stated; reading taken: told apart from both
 - 2026-12-22 · rewrite · S 6:246 — chapter 77 (ʿAlī and Khālid b. Saʿīd sent to Yemen) is not tied by the page to either mission; reading taken: left out of the note
+
+## Sariyyat Sayf al-Baḥr (al-Khabaṭ)
+- 2026-12-22 · ledger · S6.176.05 — the addition is introduced as «زاد محمد بن عمرو ابن سعد، والقطب», apparently a garbled list of names; reading taken: "an addition follows", no one named
+- 2026-12-22 · ledger · S6.176.14 — «فأقسم أخطأها رجل منا يوما فإن انقلب به تنعشه» is garbled; reading taken: only that a man was passed over, testimony was given for him and he received the date
+- 2026-12-22 · ledger · S6.176.16 — «عند أبي بكر، ومحمد بن الحسن بن علي المقري» may be one name or two; reading taken: as printed, no one to be named
+- 2026-12-22 · ledger · S6.178.08 — «لأجبنا» is unclear, perhaps «لأحببنا»; reading taken: "would [have liked] to have some of it", not to be quoted in Arabic
+- 2026-12-22 · ledger · S6.179.08 — whether the correction of al-ʿAlāʾ to ʿAmr b. al-Ḥaḍramī is al-Burhān's or the author's; reading taken: no name given
+- 2026-12-22 · ledger · S6.180.13 — who says «الجمع الذي ذكرته أولى»; reading taken: "I", no speaker named
