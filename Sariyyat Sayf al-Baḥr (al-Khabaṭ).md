@@ -3,10 +3,10 @@ title: "Sariyyat Sayf al-Baḥr (al-Khabaṭ)"
 arabic: سرية سيف البحر (سرية الخبط)
 aliases:
   - Sariyyat al-Khabat
-  - Expedition of the Fish
-  - Sariyyat al-Anbar
+  - Sariyyat Sīf al-Baḥr
+  - Jaysh al-Khabaṭ
   - سرية الخبط
-  - سرية العنبر
+  - جيش الخبط
   - سرية أبي عبيدة بن الجراح إلى سيف البحر
 type: event
 tags:
@@ -14,95 +14,103 @@ tags:
   - sariyyah
   - abu-ubaydah
   - miracles
-  - 8-ah
   - unverified
-date_hijri: Rajab 8 AH
-location: "Sayf al-Baḥr (Red Sea coast in the territory of Juhaynah, five nights from Madīnah)"
+date_hijri: "Disputed: Rajab 8 AH, or before the truce of al-Ḥudaybiyah (6 AH or earlier)"
+location: "The sea coast (Sīf al-Baḥr)"
 commanders_muslim:
-  - "[[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ (Commander, Amīn al-Ummah)"
-commanders_enemy:
-  - Caravans and detachments of Juhaynah
-forces_muslim: 300 elite Muhājirūn and Anṣār warriors (*Subul al-Hudā*, 6:176)
-forces_enemy: Coastal tribes of Juhaynah
-casualties_muslim: None
-casualties_enemy: None
-outcome: Successful reconnaissance and maritime deterrence along the Red Sea coast; the army experienced extreme famine, surviving by beating acacia leaves (*khabaṭ*) from trees; miraculous stranding of an enormous sea creature (*al-ʿAnbar* / colossal whale) on the shore from which the entire army of 300 ate for a half month, gaining immense strength and carrying meat and oil back to Madīnah to present to the Prophet ﷺ (*Subul al-Hudā*, 6:176–181)
-primary_source: "*Subul al-Hudā*, 6:176–183; *al-Iṣābah*, 3:475–477 (no. 4410)"
+  - "[[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁"
+adversaries: "A caravan of Quraysh; in another account, a clan of Juhaynah"
+forces_muslim: "300"
+outcome: "No report mentions fighting; after severe hunger the army lived on a great sea creature cast up on the shore"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 2483, 2983, 4360–4362, 5493–5494; *Ṣaḥīḥ Muslim*, no. 1935; *Subul al-Hudā*, 6:176–184"
 ---
 
 # Sariyyat Sayf al-Baḥr (al-Khabaṭ) (سرية سيف البحر - سرية الخبط)
-*The Expedition of the Coast & The Foliage of the Acacia Trees — The Severe Trial of Famine, The Generosity of Qays b. Saʿd, and The Miracle of the Colossal Whale*
 
-> [!NOTE] Scholarly Provenance & Primary Sources
-> This master entry is derived strictly from *Subul al-Hudā war-Rashād*, Volume 6, *al-Bāb al-Thāmin wal-Arbaʿūn fī Sariyyat Abī ʿUbaydah b. al-Jarrāḥ rḍy Allāh taʿālā ʿanhu... wa-tuʿrafu bi-Sariyyat al-Khabaṭ wa-Sariyyat Sayf al-Baḥr* (pp. 176–183), cross-referenced with *al-Iṣābah fī Tamyīz al-Ṣaḥābah* by al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī (Volume 3, pp. 475–477, no. 4410). Al-Ṣāliḥī synthesizes the canonical transmissions of *Ṣaḥīḥ al-Bukhārī*, *Ṣaḥīḥ Muslim*, [[Ibn Isḥāq]], [[al-Wāqidī]], and [[Ibn Saʿd]].
+*The expedition of the sea coast under Abū ʿUbaydah b. al-Jarrāḥ ﵁, in which hunger drove the army to eat beaten-down leaves*
 
----
+**Sariyyat Sayf al-Baḥr**, also called **Sariyyat al-Khabaṭ**, was an expedition of three hundred men whom the Messenger of Allāh ﷺ sent toward the coast under [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ to watch for a caravan of [[Quraysh]].[^bukh4361][^s6.176] Its provisions ran out, and the men ate *khabaṭ*, leaves beaten from trees, until the sea cast up a huge creature called *al-ʿanbar*, on which they fed.[^bukh4361] Most authorities on the *maghāzī* date it to Rajab 8 AH, but it has been argued that it took place before the truce of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s6.176][^s6.179]
 
-## 1. Strategic Context & Mandate
+## Purpose and force
 
-In the month of Rajab of the year eight AH (shortly prior to the Conquest of Makkah), the Messenger of Allāh ﷺ commissioned **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁ at the head of a detachment of **three hundred** Muhājirūn and Anṣār warriors (*Subul al-Hudā*, 6:176).
+The Messenger of Allāh ﷺ put Abū ʿUbaydah in command of the three hundred, [[Jābir b. ʿAbdillāh]] ﵄ among them, and sent them toward the coast.[^bukh2483] They were riders, and their object was a caravan of Quraysh.[^bukh4361] According to another account, they were sent to a clan of Juhaynah at al-Qabaliyyah, near the sea coast.[^s6.176] The force is also described as made up of [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]], with [[ʿUmar b. al-Khaṭṭāb]] ﵁ among them.[^s6.176] For provision the Prophet ﷺ gave them a leather bag of dates, having nothing else to give them.[^musl1935]
 
-The expedition was directed toward the Red Sea coastal littoral (*Sayf al-Baḥr*) in the territory of **Juhaynah**, approximately five nights' journey from Madīnah, to observe movements along the coastal trade route and maintain regional deterrence (*Subul al-Hudā*, 6:176).
+## Hunger
 
-The detachment departed with limited provisions; the Prophet ﷺ provided them with a single leather bag (*jirāb*) filled with dates, finding nothing else to furnish (*Subul al-Hudā*, 6:176, 180).
+The men carried their provisions on their necks.[^bukh2983] When these ran out on part of the road, Abū ʿUbaydah had all the army's provisions collected, and they came to two bags of dates.[^bukh2483] In another report they were gathered into one bag.[^musl1935] He fed the men from it a little each day; he gave them a handful each and later a single date, until the dates were gone.[^bukh2483][^musl1935]
 
----
+When Jābir was asked what use one date was, he answered that they had felt its loss when the dates ran out.[^bukh2483] They would suck the date as an infant sucks and drink water after it, and it sufficed them for the day until night.[^musl1935] One day the dates fell one short, and a man was passed over; his companions testified that he had not been given his share, and it was given to him.[^s6.176]
 
-## 2. The Trial of Severe Hunger & The Foliage (*al-Khabaṭ*)
+They beat down leaves with their sticks, moistened them with water and ate them.[^musl1935] In another report they beat them down with their bows, and the corners of their mouths became ulcerated.[^s6.176] The hunger was so severe that the army was named the army of *al-Khabaṭ*.[^bukh4361] One of them said that if they had met an enemy, hardship would have left them unable to move against him.[^s6.176]
 
-As the detachment advanced along the arid coastal wilderness, their food supply was exhausted (*Subul al-Hudā*, 6:176). 
+## Qays b. Saʿd and the camels
 
-Abū ʿUbaydah rationed the remaining dates with extreme scrupulousness, issuing each warrior a handful, then a small cluster, until the rationing was reduced to **a single date per soldier each day** (*tamrah tamrah*) (*Subul al-Hudā*, 6:176, 180). **[[Jābir b. ʿAbdillāh]]** ﵄ was asked: *"What good was a single date to you?"* He replied:
-> «لَقَدْ وَجَدْنَا فَقْدَهَا حِينَ فَنِيَتْ! كُنَّا نَمُصُّهَا كَمَا يَمُصُّ الصَّبِيُّ، ثُمَّ نَشْرَبُ عَلَيْهَا مِنَ الْمَاءِ فَتَكْفِينَا يَوْمَنَا إِلَى اللَّيْلِ!»
-> *"We truly recognized its immense value when it was completely finished! We would suck upon the single date just as an infant sucks, and then drink water over it, and it would suffice us for the entire day until nightfall!"* (*Subul al-Hudā*, 6:176; *Ṣaḥīḥ Muslim*).
+One man of the army slaughtered three camels, then three, then three, and then Abū ʿUbaydah forbade him.[^bukh4361][^musl1935] Another report has two sets of three.[^bukh5494] [[Qays b. Saʿd b. ʿUbādah|Qays b. Saʿd]] ﵁ later told his father that he had been in the army when it went hungry, and that he had slaughtered until he was forbidden.[^bukh4361]
 
-### The Beating of the Acacia Trees (*al-Khabaṭ*)
-When even the single date ran out, the soldiers were reduced to beating the thorny *Salam* and acacia desert trees with their bowstaves and sticks so that the dry leaves (*al-khabaṭ*) fell upon their garments (*Subul al-Hudā*, 6:176, 182). They softened the harsh leaves with water and chewed them to sustain life, which caused the sides of their mouths to develop sores and ulcers (*Subul al-Hudā*, 6:176, 182). 
+A further account relates that Qays offered to buy camels on the spot and pay for them in dates at [[al-Madīnah al-Munawwarah|Madīnah]]. ʿUmar wondered that a young man with no property of his own should run into debt against another's. Qays found a man of Juhaynah who did not know him; on hearing that he was the son of [[Saʿd b. ʿUbādah]], the man spoke of the friendship between himself and Saʿd, the chief of the people of Yathrib. He sold Qays five camels, each for a *wasq* of dates, stipulating *dhakhīrah* dates of the family of Dulaym, and asked for witnesses. Some of the Anṣār and Muhājirūn were called to witness, but ʿUmar refused, saying that the property belonged to Qays's father. The Juhanī answered that Saʿd would not forsake his son over some dates. Qays slaughtered a camel a day at three places, and on the fourth day his commander forbade him.[^s6.177]
 
-Because of this intense trial, the expedition was perpetually known in Sīrah annals as **Sariyyat al-Khabaṭ** (*Subul al-Hudā*, 6:176).
+In one version Abū ʿUbaydah asked whether Qays wished to break his pledge when he had no property. Qays replied that Abū Thābit, his father, who paid people's debts and fed them in famine, would surely pay some dates on his behalf for men striving in the way of Allāh. Abū ʿUbaydah almost gave way, but ʿUmar urged him to be firm, and he forbade the slaughter. Qays brought the two remaining camels to Madīnah, and the men took turns riding them.[^s6.177] Saʿd, hearing of the army's famine, had said that if Qays was as he knew him, he would slaughter for the people.[^s6.177]
 
-### The Nobility of Qays b. Saʿd b. ʿUbādah
-Witnessing the suffering of the army, the young champion **Qays b. Saʿd b. ʿUbādah** ﵁ stepped forward (*Subul al-Hudā*, 6:176–177). Having no cash on hand, he proclaimed: *"Who will sell me a camel to slaughter here, and I will repay him with dried dates in Madīnah?"* A Bedouin of Juhaynah stepped forward, recognized Qays as the son of the supreme chief of Yathrib, and sold him slaughter camels on credit (*Subul al-Hudā*, 6:177).
+When Qays came home and told his father that he had been forbidden, he explained that Abū ʿUbaydah had said the property was his father's and not his. Saʿd thereupon made four gardens over to him, the least of which yielded fifty *wasq*, in a written deed witnessed by Abū ʿUbaydah and others. Qays paid the Juhanī, who had come with him, gave him a mount and clothed him.[^s6.178] When the Prophet ﷺ heard what Qays had done, he said that generosity was of the nature of the people of that house.[^s6.178] It is also reported that Saʿd came to him complaining that [[ʿUmar b. al-Khaṭṭāb|Ibn al-Khaṭṭāb]] was making his son out to be a miser.[^s6.178] A narrator in the chain of this last report is unknown.[^s6.178b]
 
-Qays slaughtered a camel on the first day, another on the second, and a third on the third day, feeding the famished army (*Subul al-Hudā*, 6:176). Seeing this, **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ expressed astonishment at the youth contracting debts without personal property, and the commander **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁ intervened to forbid Qays from further slaughters, fearing he would exhaust his mounts and drown his father's house in unpayable debt (*Subul al-Hudā*, 6:176–177). 
+## The creature from the sea
 
-When the army returned to Madīnah and Caliph ʿUmar reported the matter to the Prophet ﷺ, the Messenger of Allāh ﷺ smiled and affirmed: *«إِنَّ الْجُودَ لَمِنْ شِيمَةِ أَهْلِ ذَلِكَ الْبَيْتِ!»* (*"Indeed, generosity is the innate character of the people of that household!"*) (*Subul al-Hudā*, 6:177).
+Going along the coast, the army saw something shaped like a huge sand hill; it proved to be a beast called *al-ʿanbar*.[^musl1935] It is also described as a fish like a small mountain.[^bukh2483] It was dead, and they had never seen its like.[^bukh4362] Abū ʿUbaydah at first said that it was carrion, then ruled otherwise: they were the envoys of the Messenger of Allāh ﷺ, in the way of Allāh, and in dire need, so they should eat.[^musl1935]
 
----
+The three hundred fed on it until they grew fat,[^musl1935] and anointed themselves with its fat until their bodies became sound.[^bukh5494] They scooped oil from the socket of its eye with large jars and cut from it pieces the size of a bull. Abū ʿUbaydah seated thirteen men in the eye socket. He took one of its ribs, set it upright, and had the biggest camel saddled, which passed beneath it.[^musl1935] The man mounted on it was the tallest with him;[^bukh4361] he is supposed to have been Qays b. Saʿd.[^s6.178] In another report two ribs were set up, and a saddled camel passed under them without touching them.[^bukh2483] The men took away strips of its boiled and dried meat as provision.[^musl1935]
 
-## 3. The Miracle of the Colossal Whale (*Dābbat al-ʿAnbar*)
+## Return to Madīnah
 
-When the army reached the shore of the Red Sea in an extreme state of exhaustion, the sea surged violently and cast ashore an enormous marine beast known as **al-ʿAnbar** (a colossal whale) resembling a vast rocky hill (*Subul al-Hudā*, 6:176, 181).
+On reaching Madīnah they told the Prophet ﷺ what had happened. He said that it was a provision which Allāh had brought out for them, and asked whether they had any of its flesh to give him. They sent him some, and he ate it.[^musl1935]
 
-At first, when the companions sighted it from afar, they thought it was an immense mountain (*tilāl ḍakhm*). Approaching it, they found a dead creature (*maytah*) (*Subul al-Hudā*, 6:176). 
+## Disputed points
 
-Abū ʿUbaydah initially hesitated, saying: *"It is carrion (*maytah*)."* But considering their dire extremity and their sacred mission, he exercised his jurisprudential authority:
-> «لَا، بَلْ نَحْنُ رُسُلُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ، وَفِي سَبِيلِ اللَّهِ، وَقَدِ اضْطُرِرْتُمْ، فَكُلُوا!»
-> *"No! Rather, we are the envoys of the Messenger of Allāh ﷺ, marching in the cause of Allāh, and you have been compelled by dire necessity, so eat!"* (*Subul al-Hudā*, 6:176; *Ṣaḥīḥ al-Bukhārī*).
+### Date and object
 
-### The Vastness of the Sea Creature
-The entire army of three hundred men remained encamped by the whale for **half a month** (or eighteen to twenty days), carving huge chunks of meat, roasting and boiling it, and extracting immense barrels of pure oil from its eye sockets (*Subul al-Hudā*, 6:176, 181). Jābir b. ʿAbdillāh ﵄ testified (*Subul al-Hudā*, 6:176, 181):
-- The soldiers scooped oil out of the whale's eye socket with large vessels; **thirteen men** could sit comfortably inside its single eye cavity without crowding!
-- They carved strips of salted fat and meat to take back to Madīnah.
-- When they prepared to march home, Abū ʿUbaydah ordered one of the beast's ribs (*ḍilʿ*) to be propped upright on the sand. He then selected the **tallest man** in the army (Qays b. Saʿd) mounted upon the **tallest camel**, and the rider passed directly beneath the arched rib without his head or spear touching it! (*Subul al-Hudā*, 6:176, 181).
+Most authorities on the *maghāzī* place the expedition in Rajab of 8 AH.[^s6.176] It is objected in *Zād al-Maʿād*, *al-Bidāyah* and *al-Nūr* that the reports of [[Ṣaḥīḥ al-Bukhārī|al-Bukhārī]] and [[Ṣaḥīḥ Muslim|Muslim]] have the army watching for a caravan of Quraysh, which points to a time before the truce of [[al-Ḥudaybiyah]]: from that truce until the [[Fatḥ Makkah|Conquest]] there was peace, and the Prophet ﷺ would not have lain in wait for their caravans. It is unlikely that the same expedition happened twice, before the truce and after it.[^s6.178][^s6.179]
 
----
+The author of *al-Hady* also rejects Rajab as an error, since it is not preserved that the Prophet ﷺ raided or sent an expedition in a sacred month. He cites the polytheists' reproach over fighting at the beginning of Rajab, about which [[Sūrat al-Baqarah|al-Baqarah]] 2:217 was revealed, and holds that no abrogation of the prohibition is established. The expedition concerned in that reproach was commanded by [[ʿAbdullāh b. Jaḥsh]], and the man named in the story should be ʿAmr b. al-Ḥaḍramī, not his brother al-ʿAlāʾ as printed in the objection. Al-Burhān called the argument fine but contrary to the majority view, as it rests on the position that the prohibition of fighting in the sacred month was not abrogated.[^s6.179]
 
-## 4. The Prophetic Confirmation in Madīnah
+[[Ibn Saʿd]] has the force sent to a clan of Juhaynah in Rajab. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes in *al-Fatḥ* that the two objects can be reconciled, the army making for Juhaynah while also meeting the caravan, and that a report in Muslim speaks of an expedition to the land of Juhaynah. He holds, however, that a caravan of Quraysh cannot have been intercepted in Rajab 8 AH, during the truce, and that the account in the *Ṣaḥīḥ* requires the year 6 or earlier. He also allows that the army may have gone to meet the caravan not to fight it but to guard it from Juhaynah; no version of the report says that they fought anyone.[^s6.179]
 
-When the expedition returned to Madīnah in full health and vigor, they narrated their experiences to the Messenger of Allāh ﷺ (*Subul al-Hudā*, 6:176). The Prophet ﷺ comforted their hearts, erased any lingering doubts concerning the legality of the meat, and affirmed:
+### Commander
 
-> «هُوَ رِزْقٌ أَخْرَجَهُ اللَّهُ لَكُمْ، فَهَلْ مَعَكُمْ مِنْ لَحْمِهِ شَيْءٌ تُطْعِمُونَا؟»
-> *"It was provision that Allāh brought forth for you! Do you have any of its meat with you that you could feed us?"* (*Subul al-Hudā*, 6:176; *Ṣaḥīḥ al-Bukhārī*).
+One report from Jābir names Qays b. Saʿd as the commander. Ibn Ḥajar holds that the sound version, on which the reports of [[al-Bukhārī]] and [[Muslim]] agree, is that it was Abū ʿUbaydah, and that a narrator probably mistook Qays for the commander because of his slaughtering of the camels.[^s6.179]
 
-A portion of the dried whale meat was brought to the Messenger of Allāh ﷺ, and he ate from it (*Subul al-Hudā*, 6:176). This prophetic endorsement permanently established the legal principle in Islamic jurisprudence:
-> «هُوَ الطَّهُورُ مَاؤُهُ، الْحِلُّ مَيْتَتُهُ»
-> *"Its water is purifying, and its dead creatures are lawful."* (*Subul al-Hudā*, 6:179).
+### Provisions
 
----
+The Prophet's ﷺ bag of dates and the collecting of the army's own provisions have been reconciled by supposing a common store and private stores: when the common one ran out, Abū ʿUbaydah pooled the private ones, which happened to fill one bag, and the single dates were given out at a later stage. ʿIyāḍ's suggestion that the men had no dates besides the Prophet's ﷺ bag has been rejected, and so, as far from the sense of the wording, has the suggestion that the single dates came from that bag, for the sake of its blessing, while more was given from the rest.[^s6.179][^s6.180]
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 6, pp. 176–183 (*al-Bāb al-Thāmin wal-Arbaʿūn fī Sariyyat Abī ʿUbaydah b. al-Jarrāḥ rḍy Allāh taʿālā ʿanhu ilā Sayf al-Baḥr*).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 3, pp. 475–477, no. 4410 (*Abū ʿUbaydah b. al-Jarrāḥ*).
-3. *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Ghazwat Sayf al-Baḥr.
-4. *Ṣaḥīḥ Muslim*, Kitāb al-Ṣayd wal-Dhabāʾiḥ, Bāb Ibāḥat Maytat al-Baḥr.
+### Length of stay
+
+The reports say that they ate from the creature for half a month,[^bukh4362] for eighteen nights[^bukh2483] or for a month.[^musl1935] These have been reconciled by supposing that "half a month" drops the extra three days of the eighteen, while "a month" rounds up and includes the time before the fish was found. [[al-Nawawī|Al-Nawawī]] preferred the month, as giving more, and Ibn al-Tīn held that one of two reports is an error. A report of twelve days is anomalous, and another, that they stayed three before it, more so.[^s6.180] It is also reported from Jābir that they ate *khabaṭ* for three months.[^s6.176]
+
+### The Prophet's ﷺ share
+
+In another report the Prophet ﷺ said that, had they known it would reach him before turning rank, they would have wished to have some of it.[^s6.178] This is reconciled with his eating of it: he said so either wishing for more after receiving some, or before any was brought, and what they had brought had not spoiled.[^s6.180]
+
+### A related report in Muslim
+
+A long report in *Ṣaḥīḥ Muslim* has Jābir travelling with the Messenger of Allāh ﷺ, each man living on one date a day.[^musl3011] Later in it the people complain of hunger, the Prophet ﷺ says that Allāh may feed them, and at Sīf al-Baḥr the sea casts up a beast. They cook and eat it; five men go into its eye socket unseen; and the biggest man, on the biggest camel, passes under its rib without lowering his head.[^musl3014] Ibn Ḥajar observes that the wording appears to describe a campaign with the Prophet ﷺ himself, but that it can be read as omitting that he sent them on a journey, which would make it the same story as in al-Bukhārī.[^s6.181]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^bukh2483]: *Ṣaḥīḥ al-Bukhārī*, no. 2483.
+[^bukh2983]: *Ṣaḥīḥ al-Bukhārī*, no. 2983.
+[^bukh4361]: *Ṣaḥīḥ al-Bukhārī*, no. 4361.
+[^bukh4362]: *Ṣaḥīḥ al-Bukhārī*, no. 4362.
+[^bukh5494]: *Ṣaḥīḥ al-Bukhārī*, no. 5494.
+[^musl1935]: *Ṣaḥīḥ Muslim*, no. 1935.
+[^musl3011]: *Ṣaḥīḥ Muslim*, no. 3011.
+[^musl3014]: *Ṣaḥīḥ Muslim*, no. 3014.
+[^s6.176]: *Subul al-Hudā*, 6:176.
+[^s6.177]: *Subul al-Hudā*, 6:177, from al-Wāqidī and *al-Ghaylāniyyāt*.
+[^s6.178]: *Subul al-Hudā*, 6:178.
+[^s6.178b]: *Subul al-Hudā*, 6:178, editors' note (taḥqīq).
+[^s6.179]: *Subul al-Hudā*, 6:179.
+[^s6.180]: *Subul al-Hudā*, 6:180.
+[^s6.181]: *Subul al-Hudā*, 6:181.

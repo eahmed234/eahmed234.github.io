@@ -90,7 +90,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 - [[ʿUmrat al-Qaḍāʾ]] (Dhū al-Qaʿdah 7 AH) — *The Compensatory Pilgrimage & Return to the Kaʿbah*
 - [[Ghazwat Muʾtah]] (8 AH) — *The Epic Clash in Jordan & The 3 Martyr Commanders*
 - [[Sariyyat Dhāt al-Salāsil]] (Jumādā al-Ākhirah 8 AH) — *Expedition of ʿAmr b. al-ʿĀṣ to the Northern Border Clans of Quḍāʿah*
-- [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)]] (Rajab 8 AH) — *Expedition of the Fish (ʿAnbar) under Abū ʿUbaydah b. al-Jarrāḥ*
+- [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)]] (Rajab 8 AH, disputed) — *Expedition of the Fish (ʿAnbar) under Abū ʿUbaydah b. al-Jarrāḥ*
 - [[Sariyyat Baṭn Iḍam]] (Ramaḍān 8 AH) — *Diversionary Expedition Preceding the Conquest of Makkah*
 - [[Fatḥ Makkah]] (20 Ramaḍān 8 AH) — *The Supreme Conquest & Universal Pardon*
 - [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā]] (Ramaḍān 8 AH) — *Obliteration of the Supreme Idol of Quraysh & Kinānah*
