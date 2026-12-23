@@ -1300,3 +1300,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.156.21 — «أبو عبد الرحمن النهدي» among the Followers; reading taken: as printed
 - 2026-12-23 · ledger · I4.160.07 — the sentence after the report of his weeping runs al-Dārimī and al-Sarrāj's *Tārīkh* together; reading taken: al-Dārimī not named
 - 2026-12-23 · ledger · I4.161.07 — whether «والأول أثبت» is al-Bukhārī's or Ibn Ḥajar's; reading taken: the verdict is given with no speaker named
+- 2026-12-23 · ledger · B12.234.01 — the words on the judgeship («وقد أراده عثمان على القضاء فأبى ذلك، وكذلك أبوه») are unclear; reading taken: left out of the ledger
+- 2026-12-23 · ledger · B12.237.01 — death in 74 (the firmer for Ibn Kathīr) against 73 (the majority, I4.161.08); reading taken: a two-sided khilāf, each verdict with its holder
+- 2026-12-23 · ledger · K966.01 — the report of the spear wound does not say that he died of it; reading taken: the wound only, no cause of death stated
