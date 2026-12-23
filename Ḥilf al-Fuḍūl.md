@@ -33,7 +33,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:154–155)"
 
 A man of Zubayd came to Makkah with merchandise, which al-ʿĀṣī b. Wāʾil al-Sahmī, a man of standing and honour in the town, bought from him without giving him his due. The trader sought help from al-Aḥlāf, namely [[Banū ʿAbd al-Dār|ʿAbd al-Dār]], [[Banū Makhzūm|Makhzūm]], [[Banū Jumaḥ|Jumaḥ]] and [[Banū Sahm|Sahm]], but they refused to help him against al-ʿĀṣī, rebuked him and drove him off.[^s2.154]
 
-He then climbed [[Jabal Abū Qubays|Abū Qubays]] at sunrise, while Quraysh sat in their assemblies around the Kaʿbah, and cried out in verse at the top of his voice. He called on the people of [[Fihr b. Mālik|Fihr]] to help a man wronged of his goods in the valley of Makkah, far from home and kin, a dishevelled pilgrim in *iḥrām* who had not completed his *ʿumrah*. Sanctity, he said, belonged to the man of complete noble qualities, and there was none for the garment of the treacherous evildoer.[^s2.154]
+He then climbed [[Jabal Abū Qubays|Abū Qubays]] at sunrise, while Quraysh sat in their assemblies around the Kaʿbah, and cried out in verse at the top of his voice. He called on the people of [[Fihr b. Mālik|Fihr]] to help a man wronged of his goods in the valley of Makkah, far from home and kin, a dishevelled man in *iḥrām* who had not completed his *ʿumrah*. Sanctity, he said, belonged to the man of complete noble qualities, and there was none for the garment of the treacherous evildoer.[^s2.154]
 
 ## The covenant
 
@@ -51,9 +51,11 @@ The Prophet ﷺ said: "I witnessed in the house of ʿAbdullāh b. Judʿān a pac
 
 The reason for the name is disputed:[^s2.155]
 
-- Ibn Qutaybah held that Jurhum had made a similar pact in ancient times, in which three of their men and those who followed them took part: al-Faḍl b. Faḍālah, al-Faḍl b. Wadāʿah and al-Faḍl b. al-Ḥārith. An authority named al-Zubayr gave the names al-Faḍl b. Sharāʿah and al-Faḍl b. Quḍāʿah. Because the later pact resembled the deed of these men of Jurhum, it was called after them, *fuḍūl* being the plural of *faḍl*. [[al-Suhaylī]] judged Ibn Qutaybah's explanation good, but held that the ḥadīth offers a stronger one.[^s2.155]
-- A version of the Prophet's ﷺ words adds that the parties swore to return the *fuḍūl* to their owners and that no wrongdoer should overpower a wronged person. Al-Ṣāliḥī judged that this addition is apparently a narrator's insertion and not the Prophet's ﷺ words, and so proves nothing.[^s2.155]
-- It is also said that the name came from their setting aside the surplus (*fuḍūl*) of their wealth for guests.[^s2.155]
+Ibn Qutaybah held that Jurhum had made a similar pact in ancient times, in which three of their men and those who followed them took part: al-Faḍl b. Faḍālah, al-Faḍl b. Wadāʿah and al-Faḍl b. al-Ḥārith. An authority named al-Zubayr gave the names al-Faḍl b. Sharāʿah and al-Faḍl b. Quḍāʿah. Because the later pact resembled the deed of these men of Jurhum, it was called after them, *fuḍūl* being the plural of *faḍl*. [[al-Suhaylī]] judged Ibn Qutaybah's explanation good, but held that the ḥadīth offers a stronger one.[^s2.155]
+
+A version of the Prophet's ﷺ words adds that the parties swore to return the *fuḍūl* to their owners and that no wrongdoer should overpower a wronged person. Al-Ṣāliḥī judged that this addition is apparently a narrator's insertion and not the Prophet's ﷺ words, and so proves nothing.[^s2.155]
+
+It is also said that the name came from their setting aside the surplus (*fuḍūl*) of their wealth for guests.[^s2.155]
 
 ### The pact of al-Muṭayyabīn
 
