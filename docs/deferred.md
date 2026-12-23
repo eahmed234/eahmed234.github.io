@@ -1613,3 +1613,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.460.04 — «عاصم بن عمرو بن الخطاب», against «بن عمر» in al-Bukhārī 4086; reading taken: the entry keeps "ʿAmr" as printed; a note follows al-Bukhārī (ʿĀṣim b. ʿUmar)
 - 2026-12-23 · verify · S4.194.02 / S6.41.03 — 4:194 has ʿĀṣim kill Musāfiʿ and al-Ḥārith (al-Julās killed by Ṭalḥah); 6:41 has Musāfiʿ and al-Julās; reading taken: both accounts, under Disputed points, with a pointer in the Uḥud section
 - 2026-12-23 · fix · I 3:460 / S 3:184 n. 7 — the matn of *al-Iṣābah* prints «صبيعة»; the editors of *Subul*, quoting that entry, print «ضبيعة» (and «بن بدر» for «بن زيد»); reading taken: Ṣubayʿah b. Zayd, as in the *al-Iṣābah* matn
+
+## Ṣafiyyah bint ʿAbd al-Muṭṭalib
+- 2026-12-23 · ledger · I8.214.01 — how far back «قاله أبو عمر» reaches (it may cover her marriages too); reading taken: only the sentence on her sons, Islam, narrating and living to ʿUmar's caliphate is attributed to Abū ʿUmar
+- 2026-12-23 · ledger · I8.214.05 — Ḥassān's «لو كان ذلك في»; reading taken: "If that were in me" (*fiyya*)
+- 2026-12-23 · ledger · I8.214.10 — the print has «إله», evidently for «إليه»; reading taken: "to him"
+- 2026-12-23 · ledger · I8.214.17 — «روى عنها ...» with the names missing; reading taken: no one named as narrating from her
