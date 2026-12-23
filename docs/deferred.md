@@ -1049,3 +1049,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S2.414.01 — al-Zubayr's report has Suhayl b. Bayḍāʾ, the verse on 2:414–415 «سهل بن بيضاء»; reading taken: Suhayl, the verse's form not mentioned
 - 2026-12-23 · rewrite · S2.377.12 — which scribe the Prophet ﷺ prayed against is not clear; reading taken: "the writer", not named
 - 2026-12-23 · rewrite · S2.379.05 — the sense of «ما يدخل عليك أحد» is not clear; reading taken: only the other report's wording given
+
+## ʿĀm al-Fīl
+- 2026-12-23 · rewrite · S1.336.01 — across 1:335–336 it is not clear who "added" that fifty days is the best known view; reading taken: al-Masʿūdī and al-Suhaylī graded it sound, the addition not given
+- 2026-12-23 · rewrite · S1.222.03 — «يقوده»: who leads whom is not clear; reading taken: ʿAbd al-Muṭṭalib looked out "with Abū Masʿūd"
