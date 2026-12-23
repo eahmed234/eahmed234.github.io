@@ -1503,3 +1503,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S5.95.06 — whether «ونحن لا نأمن من عيينة» is still the Prophet's ﷺ speech; reading taken: only his fear of a raid from that side is attributed to him
 - 2026-12-23 · fix · B 10:234 — ledger has no entry for «وهي شرقي المدينة» (al-Rabadhah east of Madīnah, against north at M 1661, editor's note); reading taken: the note gives both
 - 2026-12-23 · fix · I 7:105-106 — «بربر» (7:105) and «بريرا» (7:106) may be one name, one of them misprinted; reading taken: both forms kept as printed, "Barīr" called a form
+
+## Abū Marthad al-Ghanawī
+- 2026-12-23 · rewrite · B9.539.01 — *al-Bidāyah* 9:539 calls him an ally of al-ʿAbbās, against Ḥamzah (I 7:305, S 6:11), and is cited only for what follows the Prophet's ﷺ death; reading taken: ally of Ḥamzah, al-ʿAbbās not mentioned

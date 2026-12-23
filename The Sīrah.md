@@ -256,7 +256,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Sālim Mawlā Abī Ḥudhayfah]] ﵁ — *Master reciter of the Qurʾān, imam of the early Muhājirūn at Qubāʾ, and standard-bearer at al-Yamāmah*
 - [[ʿUkkāshah b. Miḥṣan]] ﵁ — *Promised Paradise without reckoning, hero of the wooden branch turned sword (al-ʿAwn) at Badr*
 - [[Wāqid b. ʿAbdillāh]] ﵁ — *Ally of Banū ʿAdī, first combatant to slay an enemy in Islam (at Nakhlah), and Badri veteran*
-- [[Abū Marthad al-Ghanawī]] ﵁ — *Kināz b. Ḥuṣayn; Badri veteran and confederate elder of Banū Hāshim*
+- [[Abū Marthad al-Ghanawī]] ﵁ — *Kannāz b. al-Ḥuṣayn; ally of Ḥamzah, present at Badr*
 - [[Marthad b. Abī Marthad al-Ghanawī]] ﵁ — *Fought at Badr, and was martyred in the expedition of al-Rajīʿ*
 - [[Hishām b. al-ʿĀṣ]] ﵁ — *Brother of ʿAmr b. al-ʿĀṣ, persecuted early convert, captive in Makkah, and martyr of Yarmūk*
 - [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ — *Maternal brother of Abū Jahl, early emigrant, captive of Makkah, and subject of the prophetic qunūt*
