@@ -48,7 +48,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 3:55�
 
 *Abū Thābit, chief of al-Khazraj and bearer of the banner of the Anṣār*
 
-Saʿd b. ʿUbādah ﵁ was the chief of [[al-Khazraj]] and one of the *nuqabāʾ* (leaders) of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]].[^i3.55] In the battles of the Prophet ﷺ the banner of the [[al-Anṣār|Anṣār]] was with him, as that of the [[al-Muhājirūn|Muhājirūn]] was with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i3.55] He was famous for his generosity.[^i3.55] After the Prophet's ﷺ death the Anṣār gathered to him in the [[Saqīfat Banī Sāʿidah|Saqīfah of Banū Sāʿidah]].[^bukh3668] He held back from the pledge to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, went out to al-Shām and died there.[^i3.56]
+Saʿd b. ʿUbādah ﵁ was the chief of [[al-Khazraj]] and one of the *nuqabāʾ* (leaders) of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]].[^i3.55] According to Ibn ʿAbbās, in all the battles of the Prophet ﷺ the banner of the [[al-Anṣār|Anṣār]] was with him, as that of the [[al-Muhājirūn|Muhājirūn]] was with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i3.55] He was famous for his generosity.[^i3.55] After the Prophet's ﷺ death the Anṣār gathered to him in the [[Saqīfat Banī Sāʿidah|Saqīfah of Banū Sāʿidah]].[^bukh3668] He held back from the pledge to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, went out to al-Shām and died there.[^i3.56]
 
 ## Lineage and family
 
@@ -76,7 +76,7 @@ Before Badr the Prophet ﷺ, on his way to visit Saʿd among Banū al-Ḥārith 
 
 ## Campaigns
 
-The Prophet ﷺ had two banners in all the battles, that of the Muhājirūn with ʿAlī and that of the Anṣār with Saʿd.[^i3.55] When he set out for [[Ghazwat al-Abwāʾ|al-Abwāʾ]], he left Saʿd in charge of [[al-Madīnah al-Munawwarah|Madīnah]], according to Abū Saʿd and Abū ʿUmar.[^s4.14]
+According to Ibn ʿAbbās, the Prophet ﷺ had two banners in all the battles, that of the Muhājirūn with ʿAlī and that of the Anṣār with Saʿd.[^i3.55] When he set out for [[Ghazwat al-Abwāʾ|al-Abwāʾ]], he left Saʿd in charge of [[al-Madīnah al-Munawwarah|Madīnah]], according to Abū Saʿd and Abū ʿUmar.[^s4.14]
 
 ### Badr
 
@@ -122,7 +122,7 @@ He is named among six of the Anṣār who collected the Qurʾān in the Prophet'
 
 ## The Saqīfah
 
-When the Prophet ﷺ died, the Anṣār gathered to Saʿd in the Saqīfah of Banū Sāʿidah and said: "A commander from us and a commander from you."[^bukh3668] When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arrived with Abū Bakr, Saʿd was lying wrapped up among them, ill with a fever. After the Muhājirūn and then the Anṣār had pledged to Abū Bakr, they leapt upon Saʿd, and someone said: "You have killed Saʿd b. ʿUbādah." ʿUmar answered: "Allāh killed Saʿd b. ʿUbādah."[^bukh6830] In another account a man of the Anṣār warned them not to trample him to death, and ʿUmar, angry, said: "May Allāh kill Saʿd; he is a man of discord."[^s12.314]
+When the Prophet ﷺ died, the Anṣār gathered to Saʿd in the Saqīfah of Banū Sāʿidah and said: "A commander from us and a commander from you."[^bukh3668] When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arrived with Abū Bakr, Saʿd was lying wrapped up among them, ill with a fever. As ʿUmar told it, after the Muhājirūn and then the Anṣār had pledged to Abū Bakr, "we leapt upon Saʿd", and one of them said: "You have killed Saʿd b. ʿUbādah." ʿUmar answered: "Allāh killed Saʿd b. ʿUbādah."[^bukh6830] In another account a man of the Anṣār warned them not to trample him to death, and ʿUmar, angry, said: "May Allāh kill Saʿd; he is a man of discord."[^s12.314]
 
 In one report Abū Bakr reminded Saʿd that he had been sitting there when the Prophet ﷺ said that [[Quraysh]] were the holders of this affair, and Saʿd answered: "You have spoken truly; we are the ministers and you are the commanders."[^s12.313] A report in the *Musnad* of Aḥmad likewise has him concede to Abū Bakr that the caliphs are from Quraysh.[^b9.607] The account of Saʿd's holding back from the pledge to Abū Bakr is well known, and he went out to al-Shām.[^i3.56]
 

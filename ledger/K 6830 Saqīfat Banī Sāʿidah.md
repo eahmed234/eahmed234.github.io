@@ -86,7 +86,7 @@ Abū Bakr stretched out his hand and ʿUmar pledged to him; the Muhājirūn pled
 
 ### K6830.19 · matn · plain
 > ونزونا على سعد بن عبادة، فقال قائل منهم: قتلتم سعد بن عبادة
-They leapt upon Saʿd b. ʿUbādah, and one of them said: "You have killed Saʿd b. ʿUbādah."
+(ʿUmar:) We leapt upon Saʿd b. ʿUbādah, and one of them said: "You have killed Saʿd b. ʿUbādah."
 
 ### K6830.20 · matn · plain
 > وإنا والله ما وجدنا فيما حضرنا من أمر أقوى من مبايعة أبي بكر
