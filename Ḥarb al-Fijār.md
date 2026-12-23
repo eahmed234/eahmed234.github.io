@@ -4,7 +4,6 @@ arabic: حرب الفجار
 aliases:
   - The Sacrilegious War
   - The War of the Transgression
-  - The Fourth Fijār
 type: event
 tags:
   - event
@@ -12,90 +11,65 @@ tags:
   - pre_prophethood
   - war
   - unverified
-date_hijri: "Fourteen or fifteen years before the mission (Ibn Hishām), or twenty years (Ibn Isḥāq); fought in Shawwāl (al-Wāqidī) or Shaʿbān (al-Rawḍ)"
-location: "ʿUkāẓ, Majannah, and Nakhlah (between Makkah and al-Ṭāʾif)"
+date_hijri: "Before the mission; Shawwāl (al-Wāqidī) or, it is said, Shaʿbān"
+location: "ʿUkāẓ and Nakhlah"
 belligerents:
-  - "[[Quraysh]] and [[Kinānah b. Khuzaymah|Kinānah]]"
-  - "Qays ʿAylān (predominantly Hawāzin)"
-commanders_quraysh:
-  - "Ḥarb b. Umayyah (Supreme Commander of Quraysh & Kinānah)"
-  - "[[al-Zubayr b. ʿAbd al-Muṭṭalib]] (Commander of Banū Hāshim)"
-  - "ʿAbdullāh b. Judʿān (Banū Taym)"
-  - "Hishām b. al-Mughīrah (Banū Makhzūm)"
-commanders_hawazin:
-  - "Abū Barāʾ ʿĀmir b. Mālik (Mulāʿib al-Asinnah)"
-  - "Subayʿ b. Rabīʿah al-Naṣrī"
+  - "[[Quraysh]] with those of [[Kinānah b. Khuzaymah|Kinānah]] who were with them"
+  - "Qays ʿAylān"
+leader: "Ḥarb b. Umayyah, chief of Quraysh and Kinānah"
+outcome: "Peace: hostages handed to Hawāzin and then released when the blood claims were forgone"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 152–153)"
 ---
 
 # Ḥarb al-Fijār (حرب الفجار)
-*The Sacrilegious War — The Pre-Islamic Conflict That Violated the Sacred Months and Sacred Sanctuary*
+*The war fought in the sacred month*
 
-## 1. Historical Background & Definition
-*Ḥarb al-Fijār* (The Sacrilegious War) derives its name from *mufājarah*—a mutual descent into transgression and impiety (*fujūr*)—because the warring confederations violated two immutable Arabian sanctities: they shed blood during the **Sacred Months** (*al-Ashhur al-Ḥurum*) and engaged in warfare within the boundaries of the **Sacred Sanctuary** (*al-Ḥaram*) of Makkah (*Subul al-Hudā*, 2:152–153).
+**Ḥarb al-Fijār** was a war before the mission between [[Quraysh]], with those of [[Kinānah b. Khuzaymah|Kinānah]] who were with them, and Qays ʿAylān. It broke out when al-Barrāḍ b. Qays killed ʿUrwah al-Raḥḥāl in a sacred month. It was fought over several days, among them days near ʿUkāẓ and Nakhlah, and the Messenger of Allāh ﷺ was present on some of them with his uncles. It ended in a peace brought about by [[ʿUtbah b. Rabīʿah]].[^s2.152]
 
-Classical historians, including al-Masʿūdī, catalog four successive Fijār conflicts in pre-Islamic history:
-1. *Fijār al-Rajul (al-Ḥirbaḍ)*
-2. *Fijār al-Qurḍūb*
-3. *Fijār al-Marʾah*
-4. **Fijār al-Barrāḍ** (The Fourth and Greatest Fijār, fought between Quraysh/Kinānah and Qays ʿAylān/Hawāzin, witnessed by the Prophet ﷺ) (*Subul al-Hudā*, 2:153).
+## Name
 
-The war erupted when the Messenger of Allāh ﷺ was fourteen or fifteen years of age according to Ibn Hishām, or twenty years of age according to Ibn Isḥāq, roughly twenty years prior to the Prophetic Mission (*Subul al-Hudā*, 2:152).
+*Al-Fijār* has the sense of *al-mufājarah*, committing outrage against one another. The war was so called because the fighting was in the sacred month, so that all of them committed outrage in it.[^s2.153] The Arabs had four Fijār wars.[^s2.153]
 
-## 2. The Inciting Treachery: Al-Barrāḍ and ʿUrwah al-Raḥḥāl
-The conflict was provoked by betrayal along the royal trade routes:
-- **Al-Nuʿmān b. al-Mundhir**, the Lakhmid king of al-Ḥīrah, annually dispatched a lucrative royal caravan (*laṭīmah*) laden with perfumes, silks, and precious goods from Iraq to the seasonal trade fair of **ʿUkāẓ** in the Ḥijāz.
-- The king sought an influential Arabian noble to guarantee safe passage through tribal territories. **ʿUrwah al-Raḥḥāl b. ʿUtbah** of Hawāzin stepped forward, boasting: *"I grant it safe conduct across all of Najd and Tihāmah."*
-- **Al-Barrāḍ b. Qays**, an exiled, reckless renegade of Banū Ḍamrah (a sub-clan of Kinānah), challenged him: *"Do you grant it safe passage even against Kinānah?"* ʿUrwah haughtily replied: *"Yes, against Kinānah and against all creation!"* (*Subul al-Hudā*, 2:152).
-- Enraged by this slight, al-Barrāḍ stalked ʿUrwah's caravan until it reached **Taymin Dhī Ṭalāl** in the high plateau (*al-ʿĀliyah*). Seizing a moment when ʿUrwah was unguarded and unarmed, al-Barrāḍ ambushed and assassinated him—**in the midst of the Sacred Month**—and plundered the royal caravan (*Subul al-Hudā*, 2:152).
+## Cause
 
-## 3. Escalation & The Six Renowned Days of Battle
-A dispatch rider galloped to the fair of ʿUkāẓ, warning Quraysh in secret: *"Al-Barrāḍ has slain ʿUrwah!"*
-- Fearing immediate blood retribution from the superior numbers of Hawāzin assembled at the fair, the clans of Quraysh and Kinānah packed their encampments and fled toward the boundary of the Sacred Sanctuary (*Subul al-Hudā*, 2:152).
-- When Hawāzin discovered the murder, their cavalry gave furious chase, overtaking Quraysh at Nakhlah just outside the boundary stones of the Ḥaram. Fierce hand-to-hand fighting raged until nightfall intervened, allowing Quraysh to slip behind the sanctuary borders where Hawāzin halted out of reverence for the sacred territory (*Subul al-Hudā*, 2:152).
+ʿUrwah al-Raḥḥāl b. ʿUtbah took a caravan (*laṭīmah*) of al-Nuʿmān b. al-Mundhir under his protection. Al-Barrāḍ b. Qays, one of Banū Ḍamrah, asked him, "Do you give it protection against Kinānah?" He answered, "Yes, and against all creation." ʿUrwah set out with the caravan, and al-Barrāḍ set out looking for a moment when he was off his guard. At Tayman Dhī Ṭalāl in al-ʿĀliyah such a moment came, and al-Barrāḍ sprang on him and killed him in the sacred month.[^s2.152]
 
-The confrontation resumed over the ensuing seasons across **six major recorded battle days** (*Subul al-Hudā*, 2:152):
-1. **Yawm Shamẓah**: Fought near ʿUkāẓ.
-2. **Yawm al-ʿAblāʾ**: Also fought near ʿUkāẓ.
-3. **Yawm al-Sharb**: The fiercest and most destructive engagement of the entire war. 
-   - On this day, the sons of Umayyah b. ʿAbd Shams—**Ḥarb**, **Abū Ḥarb**, **Sufyān**, and **Abū Sufyān**—bound themselves with leather fetters to the ground so none of them could retreat, earning them the enduring tribal title **al-ʿAnābis** ("The Fierce Lions", singular *ʿAnbas*) (*Subul al-Hudā*, 2:152–153).
-4. **Yawm al-Ḥarīrah**: Fought at Nakhlah, where Quraysh suffered heavy losses and were driven back, except for Banū Naṣr who held their positions firm (*Subul al-Hudā*, 2:152).
+## The first day
 
-## 4. The Role of the Prophet ﷺ
-The Messenger of Allāh ﷺ attended some of these battle days in his youth, accompanying his paternal uncles (led by [[al-Zubayr b. ʿAbd al-Muṭṭalib]] and [[Abū Ṭālib]]) (*Subul al-Hudā*, 2:152).
+Someone came to Quraysh, who were at ʿUkāẓ in the sacred month, and told them that al-Barrāḍ had killed ʿUrwah. They departed without [[Banū Hawāzin|Hawāzin]] being aware of it. When the news reached Hawāzin, they followed them and caught up with them before they entered the Ḥaram. The two sides fought until night came and Quraysh entered the Ḥaram, and Hawāzin then held back from them.[^s2.152]
 
-Classical authorities document two distinct roles:
-1. **Gathering & Repelling Arrows**: In the early engagements, he retrieved enemy arrows that fell near his uncles and handed them back to supply their quivers (*Subul al-Hudā*, 2:152).
-2. **Archery**: Ibn Saʿd transmits that the Prophet ﷺ stated in his own words:
-   > «قَدْ حَضَرْتُهُ- يَعْنِي: حَرْبَ الْفِجَارِ- مَعَ عُمُومَتِي، وَرَمَيْتُ فِيهِ بِأَسْهُمٍ، وَمَا أُحِبُّ أَنِّي لَمْ أَكُنْ فَعَلْتُهُ، وَكُنْتُ أَنْبُلُ عَلَى أَعْمَامِي»
-   > *"I was present at it—meaning the War of al-Fijār—with my uncles, and I shot arrows in it, and I do not wish that I had not done so, and I supplied arrows to my uncles."* (*Subul al-Hudā*, 2:152; Ibn Saʿd, 1:126–128).
-While al-Suhaylī held that the Prophet ﷺ did not actively engage in hand-to-hand combat, al-Ṣāliḥī affirms this authentic transmission attesting to his physical presence and defense of his clan (*Subul al-Hudā*, 2:153).
+## The later days
 
-## 5. The Cessation of Arms: The Courage of ʿUtbah b. Rabīʿah
-When the opposing confederacies assembled for a decisive reckoning at ʿUkāẓ the following year, **Ḥarb b. Umayyah** (supreme commander of Quraysh and Kinānah) sought to protect his orphaned nephew and ward, the young **[[ʿUtbah b. Rabīʿah]]**, ordering him to stay behind (*Subul al-Hudā*, 2:152).
+The two sides met on several days after this one, and Kinānah and Qays had six recorded days in the war. They include Shamẓah and the Day of al-ʿAblāʾ, both near ʿUkāẓ, and the Day of al-Sharb, the greatest of them. On that day Abū Sufyān, Umayyah and Ḥarb, sons of Umayyah, shackled themselves so that they would not flee, and so they were called al-ʿAnābis.[^s2.152] The word is the plural of *ʿanbas*, a lion. The ʿAnābis of Quraysh are counted as six sons of Umayyah b. ʿAbd Shams the elder: Ḥarb, Abū Ḥarb, Sufyān, Abū Sufyān, ʿAmr and Abū ʿAmr.[^s2.153]
 
-Defying orders, ʿUtbah rode out on his camel and positioned himself directly between the two massed battle lines, calling out in a booming voice:
-> «يَا مَعْشَرَ مُضَرَ، عَلَامَ تَفَانَوْنَ؟»
-> *"O assembly of Muḍar! Upon what ground are you annihilating one another?"* (*Subul al-Hudā*, 2:152).
+On the Day of al-Ḥurayrah, near Nakhlah, a place close to [[Makkah al-Mukarramah|Makkah]], Quraysh were routed, except Banū Naṣr among them, who stood firm.[^s2.152][^s2.153]
 
-Hawāzin cried back: *"What do you propose?"* ʿUtbah answered:
-> *"Reconciliation! We shall count the dead on both sides; whichever faction has suffered surplus casualties, the other shall pay full blood-money (*diyah*), and you shall pardon the blood shed against you!"*
-Hawāzin demanded: *"Who will stand as surety for this covenant?"* ʿUtbah proudly answered:
-> «أَنَا: عُتْبَةُ بْنُ رَبِيعَةَ بْنِ عَبْدِ شَمْسٍ!»
-> *"I will: ʿUtbah b. Rabīʿah b. ʿAbd Shams!"* (*Subul al-Hudā*, 2:152).
+## The Prophet ﷺ in the war
 
-Both sides accepted ʿUtbah's mediation. Quraysh and Kinānah delivered **forty noble hostages** to Hawāzin to guarantee payment of the surplus blood indemnities. Among these forty hostages was the young **[[Ḥakīm b. Ḥizām]]** ﵁ (*Subul al-Hudā*, 2:152). 
+The uncles of the Messenger of Allāh ﷺ took him out with them, and he was present on some of the days.[^s2.152] He said of the war: "I was present at it with my uncles, and I shot some arrows in it, and I would not wish that I had not done it; and I used to supply my uncles with arrows."[^s2.152]
 
-Upon seeing the noble sons in their custody, the chieftains of Banū ʿĀmir b. Ṣaʿṣaʿah were moved to chivalry, pardoned the remaining blood debts, released all forty hostages unharmed, and the war was brought to an end (*Subul al-Hudā*, 2:152).
+## Peace
 
-Al-Ṣāliḥī records the famous Arabian historical adage regarding this peace:
-> «لَمْ يَسُدْ مِنْ قُرَيْشٍ مُمْلِقٌ- يَعْنِي فَقِيرًا- غَيْرَ عُتْبَةَ وَأَبِي طَالِبٍ، فَإِنَّهُمَا سَادَا بِغَيْرِ مَالٍ»
-> *"No man among Quraysh ever attained paramount chieftaincy while impoverished (*mumliq*) except two: ʿUtbah [b. Rabīʿah] and [[Abū Ṭālib]]; for both rose to supremacy through sheer nobility and wisdom without wealth."* (*Subul al-Hudā*, 2:152).
+The last of the days of al-Fijār came when Hawāzin and Kinānah agreed to meet the following year at ʿUkāẓ, and they came to the appointment. Ḥarb b. Umayyah was the chief of Quraysh and Kinānah. ʿUtbah b. Rabīʿah was an orphan in his care, and Ḥarb feared his going out with him. ʿUtbah went out without his permission, and the first Ḥarb knew of it, ʿUtbah was on his camel between the two lines, calling: "People of Muḍar, for what are you destroying one another?"[^s2.152]
 
-The bitter lessons of the Fijār War—the horror of lawlessness and the breakdown of sacred covenants—directly motivated the noble clans to assemble shortly thereafter in the house of Ibn Judʿān to ratify **[[Ḥilf al-Fuḍūl]]** (*Subul al-Hudā*, 2:154).
+Hawāzin asked him what he was calling to. He said it was to peace, on the terms that his side would pay the blood-money for the slain of Hawāzin and that Hawāzin would forgo its own claim of blood against them. Asked how that would be done, he said that they would hand over hostages. Hawāzin asked who would guarantee this, and he answered that he would: "I am ʿUtbah b. Rabīʿah b. ʿAbd Shams." Hawāzin and Kinānah agreed, and forty men were handed over to Hawāzin, among them [[Ḥakīm b. Ḥizām]] ﵁. When Banū ʿĀmir b. Ṣaʿṣaʿah saw the hostages in their hands, they forwent the blood and released them, and the war came to an end.[^s2.152]
 
-## 6. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 152–153 (The Tenth Chapter: His Presence at the War of al-Fijār, the Battle Days, ʿUtbah's Mediation, and Linguistic Exegesis).
-2. *al-Ṭabaqāt al-Kubrā* by Ibn Saʿd, vol. 1, pp. 126–128.
-3. *al-Rawḍ al-Unuf* by al-Suhaylī, vol. 1, pp. 209–213.
-4. *Sīrat Ibn Hishām*, vol. 1, pp. 184–188.
+It used to be said that no poor man of Quraysh became a chief except ʿUtbah and [[Abū Ṭālib]], who became chiefs without wealth.[^s2.152]
+
+## Aftermath
+
+The pact of [[Ḥilf al-Fuḍūl]] was made in Dhū al-Qaʿdah, twenty years before the mission, on the return of Quraysh from al-Fijār.[^s2.154]
+
+## Disputes
+
+**Date.** [[al-Wāqidī]] places the war in Shawwāl; it is also said to have been in Shaʿbān, as in *al-Rawḍ*. According to [[Ibn Hishām]], the Messenger of Allāh ﷺ had reached fourteen or fifteen years of age when it broke out; [[Ibn Isḥāq]] says twenty. It is also dated twenty years before the mission.[^s2.152] He was twenty years old at the time of Ḥilf al-Fuḍūl, which followed the return from al-Fijār.[^s2.154]
+
+**Whether the Prophet ﷺ fought.** [[al-Suhaylī]] mentioned that he did not fight in the war. Against this stands the report narrated by [[Ibn Saʿd]], that he did fight in it.[^s2.153]
+
+## References
+
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī, vol. 2.
+
+[^s2.152]: *Subul al-Hudā*, 2:152; the Prophet's ﷺ words about his part in the war are from Ibn Saʿd.
+[^s2.153]: *Subul al-Hudā*, 2:153; the four Fijār wars from al-Masʿūdī, the sons of Umayyah from *al-Ṣiḥāḥ*.
+[^s2.154]: *Subul al-Hudā*, 2:154.
