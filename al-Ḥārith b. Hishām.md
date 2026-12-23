@@ -7,7 +7,6 @@ tags:
   - sahabi
   - makhzumi
   - fath_makkah
-  - martyr
   - unverified
 aliases:
   - al-Ḥārith b. Hishām al-Makhzūmī
@@ -36,13 +35,13 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:697–699, no. 
 
 *The brother of Abū Jahl, who became Muslim on the day of the Conquest of Makkah and went to al-Shām to fight*
 
-Al-Ḥārith b. Hishām ﵁, the brother of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], fought against the Muslims at [[Ghazwat Badr al-Kubrā|Badr]] and [[Ghazwat Uḥud|Uḥud]], became Muslim on the day of the [[Fatḥ Makkah|Conquest of Makkah]], and was afterwards a chief of [[Banū Makhzūm]].[^i1.697][^i1.698][^i1.699] He asked the Prophet ﷺ how the revelation came to him.[^bukh2] He went to al-Shām in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ and strove there in jihād until his death.[^i1.698]
+Al-Ḥārith b. Hishām ﵁, the brother of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], was with the polytheists at [[Ghazwat Badr al-Kubrā|Badr]] and [[Ghazwat Uḥud|Uḥud]], became Muslim on the day of the [[Fatḥ Makkah|Conquest of Makkah]], and was afterwards a chief of [[Banū Makhzūm]].[^i1.697][^i1.698][^i1.699] He asked the Prophet ﷺ how the revelation came to him.[^bukh2] He went to al-Shām in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ and strove there in jihād until his death.[^i1.698]
 
 ## Lineage and family
 
-He was al-Ḥārith b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm, Abū ʿAbd al-Raḥmān al-Qurashī al-Makhzūmī. His mother was Fāṭimah bint al-Walīd b. al-Mughīrah, and he was a cousin of [[Khālid b. al-Walīd]] ﵁ through their fathers.[^i1.697] He was married to [[Fāṭimah al-Zahrāʾ|Fāṭimah]], the sister of Khālid.[^b9.575]
+He was al-Ḥārith b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm, Abū ʿAbd al-Raḥmān al-Qurashī al-Makhzūmī. His mother was Fāṭimah bint al-Walīd b. al-Mughīrah, and he was a cousin of [[Khālid b. al-Walīd]] ﵁ through their fathers.[^i1.697] He was married to Fāṭimah, the sister of Khālid.[^b9.575]
 
-According to al-Zubayr, al-Ḥārith left behind only his son ʿAbd al-Raḥmān. The boy was brought to ʿUmar with Nājiyah bint ʿUtbah b. Sahl b. ʿAmr, and ʿUmar said: "Marry the girl who is left to the boy who is left; perhaps Allāh will spread offspring from the two of them." Many children came from them.[^i1.698] His daughter [[Umm Ḥakīm bint al-Ḥārith|Umm Ḥakīm]] was the wife of [[ʿIkrimah b. Abī Jahl]],[^i8.379] and she is listed among the women whom ʿUmar married.[^b10.196]
+According to al-Zubayr, al-Ḥārith left behind only his son ʿAbd al-Raḥmān. ʿAbd al-Raḥmān was brought to ʿUmar with Nājiyah bint ʿUtbah b. Sahl b. ʿAmr, and ʿUmar said: "Marry the girl who is left to the boy who is left; perhaps Allāh will spread offspring from the two of them." Many children came from them.[^i1.698] In another report the girl is Fākhitah bint ʿUtbah b. Suhayl b. ʿAmr, and both she and ʿAbd al-Raḥmān were young.[^i4.361] His daughter [[Umm Ḥakīm bint al-Ḥārith|Umm Ḥakīm]] was the wife of [[ʿIkrimah b. Abī Jahl]],[^i8.379] and she is listed among the women whom ʿUmar married.[^b10.196]
 
 ## Before Islam
 
@@ -58,7 +57,7 @@ Al-Ḥārith was among those who fled from the battle, and [[Ḥassān b. Thābi
 
 ### Uḥud and al-Ḥudaybiyah
 
-He was present at Uḥud as a polytheist.[^i1.698] The Messenger of Allāh ﷺ used to supplicate against [[Ṣafwān b. Umayyah]], [[Suhayl b. ʿAmr]] and al-Ḥārith b. Hishām, and the words "Not for you is anything of the matter" were then revealed ([[Sūrat Āl ʿImrān|Āl ʿImrān]] 3:128).[^bukh4070] On the day of Uḥud he invoked a curse on [[Abū Sufyān b. Ḥarb|Abū Sufyān]], al-Ḥārith, Suhayl and Ṣafwān; the verse came down, and all of them were later forgiven.[^s4.246]
+He was present at Uḥud as a polytheist.[^i1.698] The Messenger of Allāh ﷺ used to supplicate against [[Ṣafwān b. Umayyah]], [[Suhayl b. ʿAmr]] and al-Ḥārith b. Hishām, and the words "Not for you is anything of the matter" were then revealed ([[Sūrat Āl ʿImrān|Āl ʿImrān]] 3:128).[^bukh4070] On the day of Uḥud the Prophet ﷺ invoked a curse on [[Abū Sufyān b. Ḥarb|Abū Sufyān]], al-Ḥārith, Suhayl and Ṣafwān; the verse came down, and all of them were later forgiven.[^s4.246]
 
 At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] returned to Quraysh from the Prophet ﷺ, Ṣafwān and al-Ḥārith asked him to tell them what he had seen and heard. Budayl answered that the Prophet ﷺ had not come to fight but to perform *ʿumrah*.[^s5.43]
 
@@ -70,7 +69,7 @@ At noon the Prophet ﷺ ordered [[Bilāl b. Rabāḥ|Bilāl]] ﵁ to give the ca
 
 Al-Ḥārith also related that after two days he and his companion went out to their homes and sat in their courtyards, and no one troubled them, though they feared ʿUmar. As he sat at his door in a wrap dyed with *wars*, ʿUmar passed with a number of Muslims, gave the greeting and went on. Al-Ḥārith felt ashamed that the Prophet ﷺ should see him, remembering that he had seen him in every encounter on the side of the polytheists.[^s5.249][^s5.250] Then he remembered his goodness, his mercy and his upholding of kinship, and met him as he was entering the mosque. The Prophet ﷺ received him with a cheerful face and stood until he came to him; al-Ḥārith greeted him and bore the testimony of truth. The Prophet ﷺ said: "Praise be to Allāh who has guided you; one like you would not be ignorant of Islam." Al-Ḥārith replied: "By Allāh, I have seen nothing like Islam that one could be ignorant of."[^s5.250]
 
-His Islam was good thereafter.[^i1.698] From the spoils of [[Ghazwat Ḥunayn|Ḥunayn]] the Prophet ﷺ gave him [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|a hundred camels]], among those whose hearts were to be won over.[^s5.396]
+His Islam was good thereafter.[^i1.698] From the spoils of [[Ghazwat Ḥunayn|Ḥunayn]] the Prophet ﷺ gave him [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|a hundred camels]], among those whose hearts were to be won over.[^s5.396] He used to charge in fighting the unbelievers, chanting that he believed in his Lord and the Prophet and was certain of the resurrection.[^i1.699]
 
 ## Ḥadīth
 
@@ -78,7 +77,7 @@ His Islam was good thereafter.[^i1.698] From the spoils of [[Ghazwat Ḥunayn|�
 
 ## After the Prophet ﷺ
 
-At the [[Saqīfat Banī Sāʿidah|Saqīfah]] al-Ḥārith was the chief of Banū Makhzūm, held to have no equal except among those of early precedence with the Messenger of Allāh ﷺ. He stood and said that but for the Prophet's words "The leaders are from Quraysh", they would not have kept the [[al-Anṣār|Anṣār]] from the command, for which they would have been worthy; but that saying admitted no doubt.[^i1.699] He used to charge in fighting the unbelievers, chanting that he believed in his Lord and the Prophet and was certain of the resurrection.[^i1.699]
+At the [[Saqīfat Banī Sāʿidah|Saqīfah]] al-Ḥārith was the chief of Banū Makhzūm, held to have no equal except among those of early precedence with the Messenger of Allāh ﷺ. He stood and said that but for the Prophet's words "The leaders are from Quraysh", they would not have kept the [[al-Anṣār|Anṣār]] from the command, for which they would have been worthy; but that saying admitted no doubt.[^i1.699]
 
 In the time of ʿUmar he left Makkah for al-Shām with his family and property, and the people of Makkah followed him out. He told them that if it were a matter of exchanging one home for another he would want no substitute for them, "but it is the removal to Allāh". He went on striving in jihād in al-Shām until Allāh sealed his life with good.[^i1.698] He accompanied Suhayl b. ʿAmr, who had also gone out to al-Shām with his household to fight.[^i4.361] According to one account, he went with seventy of his household, of whom only four returned.[^b10.44]
 
@@ -86,7 +85,7 @@ At [[Ghazwat al-Yarmūk|al-Yarmūk]] he went forward with [[Abū ʿUbaydah b. al
 
 ## Death
 
-How he died is disputed. Al-Wāqidī reported from those of his companions who knew the *siyar* that al-Ḥārith died in the plague of ʿAmwās. Al-Madāʾinī said that he was martyred on the day of al-Yarmūk, and [[Ibn Saʿd]] reported the same from Ḥabīb b. Abī Thābit.[^i1.698] The view that he was martyred in al-Shām in the year of the plague is also given as one opinion.[^b10.77] The majority place the plague in 18 AH, while Sayf b. ʿUmar and Ibn Jarīr place it a year earlier.[^b10.68] ʿUmar married his widow Fāṭimah after him.[^b10.77]
+How he died is disputed. Al-Wāqidī reported from those of his companions who knew the *siyar* that al-Ḥārith died in the plague of ʿAmwās. Al-Madāʾinī said that he was martyred on the day of al-Yarmūk, and [[Ibn Saʿd]] reported the same from Ḥabīb b. Abī Thābit.[^i1.698] According to one view, he was martyred in al-Shām in the year of the plague.[^b10.77] The majority place the plague in 18 AH, while Sayf b. ʿUmar and Ibn Jarīr place it a year earlier.[^b10.68] ʿUmar married his widow Fāṭimah after him.[^b10.77]
 
 Ibn Lahīʿah narrated that al-Ḥārith made a contract of manumission with a slave of his, in a story in which the matter was taken to [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] observes that this would seem to mean that al-Ḥārith lived into ʿUthmān's caliphate, but that Ibn Lahīʿah is weak, and the case may have been brought after al-Ḥārith's death.[^i1.698]
 
