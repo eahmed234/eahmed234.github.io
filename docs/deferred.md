@@ -1633,3 +1633,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I7.360.08 — Ibn Khuzaymah's addition has garbled genders; reading taken: a note leaves it out
 - 2026-12-23 · ledger · I7.361.04 — the sentence introducing ʿUmayr b. Hāniʾ's report is garbled; reading taken: only the saying from ʿUmayr
 - 2026-12-23 · ledger · I7.361.09 — «الوليد بن عقبة بن أبي سفيان», likely «عتبة»; reading taken: a note writes al-Walīd without the nasab
+- 2026-12-23 · ledger · M2493.04 — *Muslim* 4:1940 heads Ibn al-Musayyab's report «(٢٤٢٩)», within the run of no. 2493; reading taken: entered under no. 2493 (M2493.04–09)
