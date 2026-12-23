@@ -953,3 +953,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · verify · S6.193.01 — print «قال: ثبت أن أسامة كان أمير الجيش», apparently «فإن ثبت»; reading taken: a conditional verdict
 - 2026-12-22 · verify · S6.193.02 — «غالب بن عبيد الله» against «عبد الله» at 6:133, and «مرداس بن نهيك» against «نهيك بن مرداس»; reading taken: both names as printed in that report
 - 2026-12-22 · fix · S6.193.04 — whose is the closing «ولعل المصير إلى ما في البخاري … بل الصواب»; reading taken: reported as a judgement with no speaker named
+
+## Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ
+- 2026-12-22 · ledger · S6.198.05 — print «وأمرت أصحابه» ("his companions"), perhaps «أصحابي»; reading taken: ʿAmr gave the order and the treasury house was demolished, without saying whose the men were
+- 2026-12-22 · ledger · S6.198.07 — elliptical «سمي سواع بن شيث بن آدم»; reading taken: quoted as printed
+- 2026-12-22 · ledger · S6.198.09 — whether the Ruhāṭ sentence is still al-Jawharī's; reading taken: stated with no speaker named
