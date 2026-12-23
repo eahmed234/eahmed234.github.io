@@ -1611,3 +1611,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿĀṣim b. Thābit
 - 2026-12-23 · ledger · I3.460.03 — the nasab prints «صبيعة», perhaps «ضبيعة»; reading taken: Ṣubayʿah, as printed
 - 2026-12-23 · ledger · I3.460.04 — «عاصم بن عمرو بن الخطاب», against «بن عمر» in al-Bukhārī 4086; reading taken: the entry keeps "ʿAmr" as printed; a note follows al-Bukhārī (ʿĀṣim b. ʿUmar)
+- 2026-12-23 · verify · S4.194.02 / S6.41.03 — 4:194 has ʿĀṣim kill Musāfiʿ and al-Ḥārith (al-Julās killed by Ṭalḥah); 6:41 has Musāfiʿ and al-Julās; reading taken: both accounts, under Disputed points, with a pointer in the Uḥud section

@@ -28,7 +28,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3989, 4086; *al-Iṣābah*, n
 # ʿĀṣim b. Thābit (عاصم بن ثابت) ﵁
 *Ḥamiyy al-Dabr, the one protected by the hornets*
 
-ʿĀṣim b. Thābit ﵁ was a Companion of [[al-Aws]] who fought at Badr and Uḥud and was killed commanding the expedition of [[Sariyyat al-Rajīʿ|al-Rajīʿ]], where a swarm of hornets protected his body from those who came to take part of it. For this he was called *Ḥamī al-Dabr*.[^i3.461][^bukh3989][^s6.39]
+ʿĀṣim b. Thābit ﵁ was a Companion of [[al-Aws]] who fought at Badr and Uḥud and was killed commanding the expedition of [[Sariyyat al-Rajīʿ|al-Rajīʿ]], where a swarm of hornets protected his body from those who came to take part of it. For this he was called *Ḥamiyy al-Dabr*.[^i3.461][^bukh3989][^s4.106][^s4.194][^s6.39]
 
 ## Lineage and family
 
@@ -40,17 +40,17 @@ On the night of al-ʿAqabah or the night of [[Ghazwat Badr al-Kubrā|Badr]], the
 
 ## Badr
 
-ʿĀṣim was present at Badr.[^s4.106] On the way back, at ʿIrq al-Ẓubyah, the Prophet ﷺ ordered the captive ʿUqbah b. Abī Muʿayṭ to be killed, and ʿĀṣim carried out the order, though who did so is disputed (see below).[^s4.64]
+ʿĀṣim was present at Badr.[^s4.106] On the way back, at ʿIrq al-Ẓubyah, the Prophet ﷺ ordered the captive ʿUqbah b. Abī Muʿayṭ to be killed. ʿĀṣim is named as the one who carried out the order, though ʿAlī is also named (see below).[^s4.64]
 
 ## Uḥud
 
-At [[Ghazwat Uḥud|Uḥud]] the banner of the polytheists passed to Musāfiʿ b. Ṭalḥah, and ʿĀṣim shot him dead; al-Ḥārith b. Ṭalḥah took it up, and ʿĀṣim killed him too. Each, struck by the arrow, came to his mother, Sulāfah bint Saʿd, laid his head in her lap and told her that he had heard the man who shot him say: "Take it, I am Ibn al-Aqlaḥ." She vowed that if she gained ʿĀṣim's head she would drink wine from his skull, and offered a hundred camels to whoever brought it.[^s4.194][^s6.41]
+At [[Ghazwat Uḥud|Uḥud]] the banner of the polytheists passed to Musāfiʿ b. Ṭalḥah, and ʿĀṣim shot him dead; al-Ḥārith b. Ṭalḥah took it up, and ʿĀṣim killed him too. Each, struck by the arrow, came to his mother, Sulāfah bint Saʿd, laid his head in her lap and told her that he had heard the man who shot him say: "Take it, I am Ibn al-Aqlaḥ." She vowed that if she gained ʿĀṣim's head she would drink wine from his skull, and offered a hundred camels to whoever brought it.[^s4.194][^s6.41] Another account differs on which of her sons he killed (see below).
 
 ʿĀṣim is also named among the fifteen men who stood firm with the Prophet ﷺ that day,[^s4.197] and among the eight who pledged themselves to him to the death, none of whom was killed.[^s4.198]
 
 ## The expedition of al-Rajīʿ
 
-In Ṣafar of year 3 AH[^s6.39] the Prophet ﷺ sent ten men as spies and made ʿĀṣim their commander.[^bukh3989] According to another report, men of ʿAḍal and al-Qārah had asked for Companions to teach them the Qurʾān and Islam.[^s6.40]
+In Ṣafar of year 3 AH[^s6.39] the Prophet ﷺ sent ten men as spies and made ʿĀṣim their commander.[^bukh3989] According to another report, men of ʿAḍal and al-Qārah had asked for Companions to teach them the Qurʾān and Islam, and the Prophet ﷺ sent seven men with them.[^s6.40]
 
 Between ʿUsfān and [[Makkah al-Mukarramah|Makkah]], Banū Liḥyān, a clan of [[Banū Hudhayl|Hudhayl]], pursued the party with close to a hundred archers. ʿĀṣim and his companions took refuge on a height and were surrounded. Their pursuers promised to kill none of them if they came down, but ʿĀṣim answered: "As for me, I will not come down under the protection of an unbeliever. O Allāh, inform Your Prophet of us."[^bukh4086] In another report he also prayed: "O Allāh, I am protecting Your religion for You today, so protect my flesh."[^s6.40] The archers shot him dead, along with others of the party.[^bukh4086] The Prophet ﷺ told his Companions their news on the day they were struck.[^bukh3989] Those who then surrendered included [[Khubayb b. ʿAdī]] ﵁, who was later sold in Makkah and put to death.[^bukh4086]
 
@@ -62,7 +62,7 @@ Hudhayl wanted to take ʿĀṣim's head and sell it to Sulāfah.[^s6.41] Some of
 
 ## After his death
 
-The Prophet ﷺ grieved intensely for ʿĀṣim, Khubayb and their companions who were killed at al-Rajīʿ; he later led the [[Ghazwat Banī Liḥyān|expedition against Banū Liḥyān]].[^s5.30] Ḥassān composed verses on Khubayb and ʿĀṣim in which he denounced Hudhayl and Liḥyān.[^i3.461] When some hypocrites said of the men lost at al-Rajīʿ that they had neither stayed with their families nor delivered their master's message, verses of [[Sūrat al-Baqarah]] (2:204–206) were revealed, according to [[Ibn Isḥāq]]; others say they were revealed about [[al-Akhnas b. Sharīq]].[^s6.46] In a boast between al-Aws and [[al-Khazraj]], al-Aws counted among their own "the one whom the hornets protected, ʿĀṣim b. Thābit".[^s3.184]
+The Prophet ﷺ grieved intensely for ʿĀṣim, Khubayb and their companions who were killed at al-Rajīʿ; he later led the [[Ghazwat Banī Liḥyān|expedition against Banū Liḥyān]], and at Baṭn Ghurān, where his companions had been struck down, he asked Allāh's mercy on them and prayed for them.[^s5.30] [[Ḥassān b. Thābit|Ḥassān]] composed verses on Khubayb and ʿĀṣim in which he denounced Hudhayl and Liḥyān.[^i3.461] When some hypocrites said of the men lost at al-Rajīʿ that they had neither stayed with their families nor delivered their master's message, verses of [[Sūrat al-Baqarah]] (2:204–206) were revealed, according to [[Ibn Isḥāq]]; others say they were revealed about [[al-Akhnas b. Sharīq]].[^s6.46] In a boast between al-Aws and [[al-Khazraj]], al-Aws counted among their own "the one whom the hornets protected, ʿĀṣim b. Thābit".[^s3.184]
 
 ## Disputed points
 
