@@ -1501,3 +1501,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I7.105.05 — whose name «السكن بن جنادة» is; reading taken: left out of the note
 - 2026-12-23 · rewrite · S5.95.09, I2.337.01 — whose wife was with the son or was captured; reading taken: the son's killing and the wife's arrival are told as each page has them; the herdsman's captured wife appears only with Ibn Ḥajar's identification
 - 2026-12-23 · verify · S5.95.06 — whether «ونحن لا نأمن من عيينة» is still the Prophet's ﷺ speech; reading taken: only his fear of a raid from that side is attributed to him
+- 2026-12-23 · fix · B 10:234 — ledger has no entry for «وهي شرقي المدينة» (al-Rabadhah east of Madīnah, against north at M 1661, editor's note); reading taken: the note gives both
+- 2026-12-23 · fix · I 7:105-106 — «بربر» (7:105) and «بريرا» (7:106) may be one name, one of them misprinted; reading taken: both forms kept as printed, "Barīr" called a form
