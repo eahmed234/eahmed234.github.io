@@ -1059,3 +1059,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S2.436.08, S2.436.13 — the reports of the throttling and the camel's afterbirth stand in the chapter on harms after Abū Ṭālib's death but give no date; reading taken: "reported among the harms he met after his uncle's death"
 - 2026-12-23 · rewrite · S2.431.08, S2.431.02 — «الحافظ» without a name; reading taken: Ibn Ḥajar, as at S2.432.02
 - 2026-12-23 · rewrite · S2.429.08 — the name "Year of Grief" is the note's title; no ledgered page prints «عام الحزن»; reading taken: title kept, no claim of who named it
+
+## ʿAbdullāh b. Masʿūd
+- 2026-12-23 · ledger · K3761.02 — the report names Ibn Umm ʿAbd only for the recitation and does not say by name who the owner of the sandals, the cushion and the vessel is; reading taken: the descriptions are given to no one by name
