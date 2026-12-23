@@ -1448,3 +1448,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.28.08 — whose «وسمعته يقول: قتله أهل الشام» this is, and of whom, is not plain; reading taken: entered without naming them; I6.29.11 gives the statement to Ibn Abī Dāwūd
 - 2026-12-23 · ledger · S11.389.01 — *Subul* 11:389 calls him «الأنصاري الخزرجي», *al-Iṣābah* 6:28 «الأوسي»; reading taken: entered as printed; a note takes his lineage from *al-Iṣābah*
 - 2026-12-23 · rewrite · S4.349.04 — «برأسه» does not name whose head; reading taken: ʿAbdullāh b. Ubayy, from the surrounding Banū al-Muṣṭaliq narrative (S4.348.20–21)
+- 2026-12-23 · verify · S5.442.04 — «أبو عمرو» beside Ibn Diḥyah is not literally within the Abū ʿUmar ruling; reading taken: "Abū ʿAmr", as printed
