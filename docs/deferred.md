@@ -1115,3 +1115,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.111.07 — «الكور [العامة]» is probably for «العمامة»; reading taken: kūr left untranslated
 - 2026-12-23 · ledger · S4.108.01 — a list of Badr men gives ʿAbdullāh b. Jaʿfar a share «لغيبته بالحبشة», where 4:96 says this of Jaʿfar; reading taken: as printed
 - 2026-12-23 · ledger · I8.268.01 — Fāṭimah bint Asad is printed «والد علي وإخوته»; reading taken: mother of ʿAlī and his brothers
+- 2026-12-23 · rewrite · S6.149.03 / I1.593.07 — age at death: thirty-three (Ibn Hishām) against forty and more (Ibn Ḥajar); reading taken: both given under Disputed points
+- 2026-12-23 · rewrite · S6.149.05 — «sixty-odd» wounds as printed, against «ninety-odd» in K 4261; reading taken: the Ṣaḥīḥ's number
+- 2026-12-23 · rewrite · S11.106.10 — where ʿAwn was martyred («ستر»); reading taken: no place named

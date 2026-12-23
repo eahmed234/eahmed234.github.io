@@ -17,144 +17,133 @@ tags:
   - abyssinia
   - mutah
   - unverified
-birth: ~34 BH (588 CE, Makkah; ten years older than ʿAlī)
-death: Jumādā al-Ūlā 8 AH (629 CE, martyred at Muʾtah, aged ~41; buried in Muʾtah, Jordan)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 20–30; vol. 5, p. 135; vol. 6, pp. 154, 158; vol. 11, pp. 106–111); [[al-Iṣābah]] (vol. 1, pp. 592–594, no. 1169)"
+kunyah: Abū ʿAbdillāh
+epithet:
+  - al-Ṭayyār
+  - Dhū al-Janāḥayn
+  - Dhū al-Hijratayn
+  - al-Jawād
+  - Abū al-Masākīn
+father: Abū Ṭālib b. ʿAbd al-Muṭṭalib
+mother: Fāṭimah bint Asad b. Hāshim
+siblings:
+  - "[[ʿAlī b. Abī Ṭālib]] (full brother)"
+spouse: "[[Asmāʾ bint ʿUmays]]"
+children:
+  - "[[ʿAbdullāh b. Jaʿfar]]"
+  - Muḥammad b. Jaʿfar
+  - ʿAwn b. Jaʿfar
+relation: Cousin (son of his paternal uncle)
+battles:
+  - "[[Ghazwat Muʾtah]]"
+death_hijri: Jumādā al-Ūlā 8 AH
+death_place: Muʾtah, in al-Balqāʾ
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:592–594, no. 1169); [[Subul al-Hudā war-Rashād|Subul al-Hudā]] (11:106–111)"
 ---
 
 # Jaʿfar b. Abī Ṭālib (جعفر بن أبي طالب) ﵁
-*Abū ʿAbdillāh al-Hāshimī al-Qurashī — Dhū al-Janāḥayn (The Possessor of Two Wings), Jaʿfar al-Ṭayyār (The Flying Martyr), Abū al-Masākīn (Father of the Poor)*
+*Cousin of the Prophet ﷺ, emigrant to al-Ḥabashah, and Dhū al-Janāḥayn, the man of the two wings, martyred at Muʾtah*
 
-> [!NOTE] Classical Scholarly Provenance
-> This biography is anchored directly in ***[[Subul al-Hudā war-Rashād]]*** by **[[al-Ṣāliḥī]]**, specifically *al-Bāb al-Rābiʿ fī Baʿḍ Manāqib Sayyidinā Jaʿfar b. Abī Ṭālib* (Vol. 11, pp. 106–111), complemented by his chronicles of the Abyssinian migration (Vol. 3, pp. 20–30), the return at Khaybar (Vol. 5, p. 135), and the Battle of Muʾtah (Vol. 6, pp. 154, 158); together with the biographical entry in ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*** by **[[Ibn Ḥajar al-ʿAsqalānī]]** (Vol. 1, pp. 592–594, entry no. 1169).
+Jaʿfar b. Abī Ṭālib b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf b. Quṣayy, Abū ʿAbdillāh, was the son of the Prophet's ﷺ paternal uncle, the full brother of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and one of the foremost to Islam.[^i1.592] He emigrated to [[Abyssinia|al-Ḥabashah]], joined the Prophet ﷺ at [[Ghazwat Khaybar|Khaybar]], and was killed fighting the Romans at [[Ghazwat Muʾtah|Muʾtah]] in Jumādā al-Ūlā of the year 8 AH.[^i1.593] He was called al-Ṭayyār (the flyer), Dhū al-Janāḥayn, Dhū al-Hijratayn (the man of the two emigrations) and al-Jawād (the generous).[^s11.106]
 
----
+## Family and early Islam
 
-## 1. Lineage, Household, and Physical Resemblance
+His mother was Fāṭimah bint Asad b. Hāshim b. ʿAbd Manāf al-Hāshimiyyah, the mother also of ʿAlī and his brothers.[^i8.268] He was ten years older than ʿAlī.[^i1.593] He accepted Islam early,[^s11.106] after twenty-five men according to [[Ibn Isḥāq]], or, it is said, after thirty-one.[^i1.592] His wife [[Asmāʾ bint ʿUmays]] was also among the early Muslims.[^s2.310]
 
-### Patrilineal and Maternal Lineage
-- **Full Name**: Jaʿfar b. Abī Ṭālib (ʿAbd Manāf) b. ʿAbd al-Muṭṭalib (Shaybah) b. Hāshim (ʿAmr) b. ʿAbd Manāf b. Quṣayy al-Qurashī al-Hāshimī (*Subul al-Hudā*, 11:106; *al-Iṣābah*, 1:592).
-- **Kunyas and Titles**: Abū ʿAbdillāh; titled *Dhū al-Janāḥayn* (The Possessor of Two Wings), *al-Ṭayyār* (The Flying), *Dhū al-Hijratayn* (The One of the Two Migrations), *al-Jawād* (The Munificent), and *Abū al-Masākīn* (Father of the Destitute) (*Subul al-Hudā*, 11:106; *al-Iṣābah*, 1:592).
-- **Maternal Lineage**: His mother was **[[Fāṭimah bint Asad]]** b. Hāshim b. ʿAbd Manāf al-Hāshimiyyah, making him a pure Hāshimī on both paternal and maternal sides (*Subul al-Hudā*, 11:106).
-- **Fraternal Hierarchy**: He was the full brother of **[[ʿAlī b. Abī Ṭālib]]**, **ʿAqīl b. Abī Ṭālib**, and **Ṭālib b. Abī Ṭālib**. Each brother was ten years older than the next: Ṭālib was ten years older than ʿAqīl, ʿAqīl ten years older than Jaʿfar, and Jaʿfar ten years older than ʿAlī (*al-Iṣābah*, 1:593).
+## In al-Ḥabashah
 
-### Resemblance to the Prophet ﷺ
-Jaʿfar was distinguished by an extraordinary physical and moral likeness to the Messenger of Allāh ﷺ. The Prophet ﷺ famously declared to him:
-> «أَشْبَهْتَ خَلْقِي وَخُلُقِي، وَأَنْتَ مِنْ شَجَرَتِي الَّتِي أَنَا مِنْهَا»
-> *"You resemble my physical appearance and my moral character, and you are from the very tree from which I spring!"* (*Ṣaḥīḥ al-Bukhārī*; *Subul al-Hudā*, 11:108; *al-Iṣābah*, 1:592).
+Jaʿfar emigrated to al-Ḥabashah in the second emigration with Asmāʾ, who bore him his sons there.[^s11.106] [[Quraysh]] sent [[ʿAmr b. al-ʿĀṣ]] and ʿUmārah b. al-Walīd with gifts to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] and his patricians, to ask for the emigrants to be handed over.[^s2.389] When al-Najāshī summoned the Muslims, Jaʿfar said, "I am your spokesman today." On entering, he refused to prostrate to the king, saying that they prostrated only to Allāh.[^s2.390] Asked about their religion, he described how they had been a people of ignorance who worshipped idols, ate carrion and cut the ties of kinship, until Allāh sent them a messenger from among themselves whose lineage, truthfulness and chastity they knew. The messenger called them to worship Allāh alone and commanded prayer, alms, fasting, truthfulness and good treatment of neighbours.[^s2.390] Their people had then tortured them to turn them back to idols, so they had come to the king's land, hoping not to be wronged there.[^s2.391]
 
-### Marital Union and Progeny
-- **Marriage**: He married **[[Asmāʾ bint ʿUmays]]** al-Khathʿamiyyah early in Makkah, and she accepted Islam alongside him (*Subul al-Hudā*, 11:106; *al-Iṣābah*, 1:592).
-- **Children Born in Abyssinia**: She migrated with him across the sea to Abyssinia and gave birth in the land of Aksum to his three sons:
-  1. **ʿAbdullāh b. Jaʿfar**: The first child born to the Muslims in Abyssinia, who grew up to become legendary for his boundless hospitality and munificence (*Baḥr al-Jūd*) (*Subul al-Hudā*, 11:106, 111).
-  2. **ʿAwn b. Jaʿfar** (*Subul al-Hudā*, 11:111).
-  3. **Muḥammad b. Jaʿfar** (*Subul al-Hudā*, 11:111).
+At the king's request Jaʿfar recited the opening of [[Sūrat Maryam]], and al-Najāshī and his bishops wept. He refused to hand the Muslims over to the two envoys. The next day ʿAmr told him that the Muslims said a grave thing about ʿĪsā ﵊. Jaʿfar answered that they said what their Prophet had brought: that ʿĪsā is the servant of Allāh, His messenger, His spirit and His word which He cast to Maryam the virgin. Al-Najāshī declared that ʿĪsā did not exceed this, bore witness to the Messenger of Allāh ﷺ, and told the Muslims that they were safe.[^s2.391] Al-Najāshī and those who followed him accepted Islam at Jaʿfar's hands.[^i1.593]
 
----
+The Prophet ﷺ sent ʿAmr b. Umayyah al-Ḍamrī to al-Najāshī concerning Jaʿfar and his companions, with a letter in which he wrote that he had sent his cousin Jaʿfar with a number of Muslims and asked the king to give them hospitality.[^s2.394] When al-Najāshī married [[Umm Ḥabībah]] to the Prophet ﷺ, he summoned Jaʿfar and the Muslims who were there.[^s11.195]
 
-## 2. Early Conversion & "Father of the Poor" (*Abū al-Masākīn*)
+The Prophet ﷺ made Jaʿfar the brother of [[Muʿādh b. Jabal]] ﵁[^i1.592] while Jaʿfar was still in al-Ḥabashah.[^s3.365] He did not attend [[Ghazwat Badr al-Kubrā|Badr]], but the Prophet ﷺ assigned him his share and reward, so that he was as one who had been present.[^s4.96]
 
-Jaʿfar accepted Islam at the dawn of the Prophetic mission, embracing faith after twenty-five men (or according to others, after thirty-one men) (*al-Iṣābah*, 1:592). 
+## Return at Khaybar
 
-### Love for the Destitute
-He possessed an unmatched tenderness toward the impoverished and destitute. **[[Abū Hurayrah]]** ﵁, who was among the indigent Companions of the Suffah, frequently testified (*al-Iṣābah*, 1:592; *Subul al-Hudā*, 11:108):
-> *"None wore sandals, rode beasts of burden, or stepped on dust after the Messenger of Allāh ﷺ who was more virtuous than Jaʿfar b. Abī Ṭālib!"*
+[[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ and his companions, sailing from Yemen, were carried by their ship to al-Ḥabashah. There Jaʿfar told them that the Messenger of Allāh ﷺ had sent his party there and ordered them to stay, and asked them to stay too. They remained until all came together and met the Prophet ﷺ when he had conquered [[Khaybar]]. He gave them a share of its spoils, though he gave none to anyone else who had been absent from the conquest.[^musl2502] This was in the year 7 AH.[^s12.68]
 
-Abū Hurayrah explained that Jaʿfar would take the poor to his dwelling and feed them whatever food was available; if the leather butter-jar (*ʿukkah*) was empty, he would split it open with his knife so that the destitute could lick out whatever traces of clarified butter remained (*al-Bukhārī*, no. 3708; *Subul al-Hudā*, 11:108). For this boundless devotion, the Prophet ﷺ conferred upon him the beloved epithet **«أَبُو الْمَسَاكِينِ»** (*Abū al-Masākīn* — Father of the Destitute) (*Subul al-Hudā*, 11:108; *al-Iṣābah*, 1:592).
+The Prophet ﷺ said: "I do not know at which of the two I am more joyful: Jaʿfar's arrival or the conquest of Khaybar." He embraced him and kissed him between his eyes.[^s11.106] In a report with a weak chain, Jaʿfar on seeing him hopped on one leg out of veneration, and then told him of an old woman he had seen in al-Ḥabashah, thrown down by a young horseman, who warned her wrongdoer of the day when the King would sit on His throne and take the wronged one's due. The Prophet ﷺ wept and said: "May Allāh not sanctify a people in which the wronged one's due is not taken from the wrongdoer without his stammering."[^s11.107]
 
----
+## ʿUmrat al-Qaḍāʾ
 
-## 3. The Migration to Abyssinia (*al-Hijrah ilā al-Ḥabashah*)
+At the time of [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ sent Jaʿfar ahead to ask [[Maymūnah bint al-Ḥārith]] ﵂, Asmāʾ's sister through their mother, for her hand. She entrusted her affair to [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]].[^s11.208]
 
-During the second migration to [[Abyssinia]], the Prophet ﷺ selected Jaʿfar to head the contingent of over eighty Muslim men, women, and children seeking asylum under the Christian ruler, the Negus (**[[al-Najāshī (Aṣḥamah)]]**) (*Subul al-Hudā*, 3:20–30).
+When the Prophet ﷺ left [[Makkah al-Mukarramah|Makkah]], the daughter of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] followed him, and ʿAlī, Jaʿfar and [[Zayd b. Ḥārithah|Zayd]] disputed over her care. Jaʿfar argued that she was the daughter of his paternal uncle and that her maternal aunt was his wife. The Prophet ﷺ judged her to the aunt, saying that the maternal aunt is in the position of the mother, and told Jaʿfar: "You resemble me in my form and my character."[^bukh4251] In [[al-Wāqidī]]'s account Jaʿfar then rose and hopped around him, explaining that this was what a man did in al-Ḥabashah when al-Najāshī had satisfied him.[^s5.195]
 
-### The Makkan Extradition Mission & The Imperial Audience
-When Quraysh dispatched **[[ʿAmr b. al-ʿĀṣ]]** and ʿAbdullāh b. Abī Rabīʿah laden with sumptuous gifts to bribe the Abyssinian patriarchs and demand the extradition of the runaways, the Negus summoned the Muslims to his royal council. Jaʿfar stepped forward as the sole spokesman for Islam (*Subul al-Hudā*, 3:23–25).
+## Merits
 
-In an eloquent address that captured the moral transformation of Islam, Jaʿfar proclaimed:
-> «أَيُّهَا الْمَلِكُ، كُنَّا قَوْمًا أَهْلَ جَاهِلِيَّةٍ؛ نَعْبُدُ الْأَصْنَامَ، وَنَأْكُلُ الْمَيْتَةَ، وَنَأْتِي الْفَوَاحِشَ، وَنَقْطَعُ الْأَرْحَامَ، وَنُسِيءُ الْجِوَارَ، وَيَأْكُلُ الْقَوِيُّ مِنَّا الضَّعِيفَ؛ حَتَّى بَعَثَ اللَّهُ إِلَيْنَا رَسُولًا مِنَّا، نَعْرِفُ نَسَبَهُ وَصِدْقَهُ وَأَمَانَتَهُ وَعَفَافَهُ، فَدَعَانَا إِلَى اللَّهِ لِنُوَحِّدَهُ وَنَعْبُدَهُ...»
-> *"O King! We were a people steeped in ignorance: worshipping idols, eating carrion, committing abominations, severing ties of kinship, offending our neighbors, and the strong among us devouring the weak. Thus were we until Allāh raised up among us a Messenger from our midst, whose lineage, truthfulness, trustworthiness, and chastity we knew..."* (*Subul al-Hudā*, 3:24).
+The Prophet ﷺ said to Jaʿfar: "You resemble me in my form and my character" («أشبهت خلقي وخلقي»).[^i1.592] In other reports he added: "and you are of my tree of which I am."[^s11.108]
 
-When the Negus asked whether he possessed anything revealed to his Prophet, Jaʿfar recited the opening verses of **[[Sūrat Maryam]]** (19:1–33). Hearing the Quranic account of the miraculous conception and birth of ʿĪsā ﵊ and Maryam, the Negus wept until his beard was soaked with tears, and his bishops wept until their scrolls were drenched (*Subul al-Hudā*, 3:25). The Negus struck the floor with his staff and cried:
-> *"Verily, this and that which Jesus brought emanate from the very same source of light! Go forth, for you are safe in my land, and by Allāh, I will never surrender you to them!"* (*Subul al-Hudā*, 3:25).
+[[Abū Hurayrah]] ﵁, who kept close to the Prophet ﷺ to be fed, said that Jaʿfar was the best of people to the poor. He would take them home and feed them whatever he had, even bringing out an empty butter-skin, which they split open and licked.[^bukh3708] Jaʿfar loved the poor, sat with them and served them, and the Prophet ﷺ gave him the kunyah Abū al-Masākīn (father of the poor).[^i1.592] Abū Hurayrah also said that no one who had worn sandals or ridden mounts after the Messenger of Allāh ﷺ was better than Jaʿfar.[^i1.592] The Prophet ﷺ is reported to have called him the most generous of his community.[^s11.108]
 
-The Negus subsequently embraced Islam at the hands of Jaʿfar and provided royal sanctuary for the Muslims (*al-Iṣābah*, 1:593).
+After the return, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ told Asmāʾ, "We preceded you in the *hijrah*, so we have a better right to the Messenger of Allāh ﷺ than you." She answered that they had been harmed and afraid in a distant land for the sake of Allāh and His Messenger. The Prophet ﷺ said that ʿUmar and his companions had one emigration, and the people of the ship had two.[^musl2503]
 
----
+[[ʿAbdullāh b. Jaʿfar]] said that when ʿAlī refused him something, he had only to ask "by the right of Jaʿfar" and ʿAlī would give it.[^s11.108]
 
-## 4. Return to Madīnah at Khaybar (7 AH)
+## Martyrdom at Muʾtah
 
-In 7 AH, after nearly fifteen years of exile in Abyssinia, the Prophet ﷺ dispatched ʿAmr b. Umayyah al-Ḍamrī with two letters requesting the Negus to furnish ships to convey the remaining emigrants to Madīnah (*Subul al-Hudā*, 5:135; 11:366).
+The Prophet ﷺ put [[Zayd b. Ḥārithah]] in command of the army sent to Muʾtah, to be succeeded by Jaʿfar if he was killed, and then by [[ʿAbdullāh b. Rawāḥah]].[^bukh4261] Jaʿfar said that he had not feared that Zayd would be put over him, and the Prophet ﷺ told him to go, for he did not know which was better.[^s6.145]
 
-Jaʿfar arrived with his family and companions in Madīnah just as the Muslim armies had triumphed over the fortresses of **[[Ghazwat Khaybar]]**. When Jaʿfar entered, the Messenger of Allāh ﷺ stood up, walked to him, embraced him warmly, and kissed him between his eyes, declaring with overflowing happiness:
-> «مَا أَدْرِي بِأَيِّهِمَا أَنَا أَسَرُّ: بِفَتْحِ خَيْبَرَ، أَمْ بِقُدُومِ جَعْفَرٍ؟!»
-> *"By Allāh, I do not know which of the two delights me more: the victory of Khaybar, or the return of Jaʿfar?!"* (*Ṣaḥīḥ al-Bukhārī*; *Subul al-Hudā*, 5:135; 11:107; *al-Iṣābah*, 1:593).
+When Jaʿfar had taken the command and was hard pressed, he sprang from his sorrel horse, hamstrung it and fought until he was killed. He was the first Muslim to hamstring a horse of his in the way of Allāh.[^s6.148] He held the banner in his right hand until it was cut off, then in his left until that was cut off too, then with his upper arms until he was killed.[^s6.149] It is also said that a Roman struck him and cut him in two.[^s6.149] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, who was in the expedition, said that they found him among the slain with ninety-odd wounds from thrusts and shots.[^bukh4261] In another report Ibn ʿUmar counted fifty wounds from thrusts and blows, none of them in his back.[^bukh4260] It is reported that he, Zayd and Ibn Rawāḥah were buried in one grave.[^s6.150]
 
-Upon settlement in Madīnah, the Prophet ﷺ paired Jaʿfar in fraternization (*al-muʾākhāh*) with **[[Muʿādh b. Jabal]]** ﵁ (*al-Iṣābah*, 1:592).
+When news of the three deaths came, the Prophet ﷺ sat down with grief visible in him.[^bukh4263] He went to Jaʿfar's house, asked for his sons, smelt them and wept, and told Asmāʾ that they had been struck that day.[^s6.153] He said: "Make food for the family of Jaʿfar, for something has come to them that occupies them."[^s11.110] He prayed that Allāh take Jaʿfar's place among his offspring, and that ʿAbdullāh be blessed in his dealings.[^s11.110]
 
----
+## The two wings
 
-## 5. Supreme Sacrifice & Martyrdom at Muʾtah (8 AH)
+The Prophet ﷺ said that he had seen Jaʿfar flying in Paradise with the angels.[^i1.593] According to a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], with one narrator graded both weak and trustworthy, he told Asmāʾ that [[Jibrīl]] had informed him that Allāh had granted Jaʿfar martyrdom and two wings with which to fly in Paradise.[^s11.108] In another report, while sitting near Asmāʾ, he returned a greeting and said that Jaʿfar had passed with Jibrīl and [[Mīkāʾīl]]; Allāh had given him two wings in place of his hands.[^i1.594] Ibn ʿUmar used to greet Jaʿfar's son with the words: "Peace be upon you, son of the man of the two wings."[^bukh3709]
 
-In Jumādā al-Ūlā 8 AH, the Messenger of Allāh ﷺ mobilized an army of three thousand men for **[[Ghazwat Muʾtah]]** in southern Syria to avenge the murder of his emissary al-Ḥārith b. ʿUmayr al-Azdī. The Prophet ﷺ established the chain of command (*Subul al-Hudā*, 6:154; *al-Iṣābah*, 1:593):
-> «عَلَيْكُمْ زَيْدُ بْنُ حَارِثَةَ، فَإِنْ أُصِيبَ فَجَعْفَرُ بْنُ أَبِي طَالِبٍ، فَإِنْ أُصِيبَ فَعَبْدُ اللَّهِ بْنُ رَوَاحَةَ»
-> *"Zayd b. Ḥārithah shall be your commander; if he is struck down, then Jaʿfar b. Abī Ṭālib; and if he is struck down, then ʿAbdullāh b. Rawāḥah."*
+## Elegy
 
-### The Heroic Last Stand
-When Zayd b. Ḥārithah fell pierced by Byzantine spears, Jaʿfar seized the white standard of the Prophet ﷺ (*Subul al-Hudā*, 6:154). He dismounted from his reddish-blonde mare (*faras shaqrāʾ*) and hamstrung her so that neither he could flee nor could the enemy capture her—becoming the first in Islamic history to hamstring his mount in battle (*al-Iṣābah*, 1:593). 
+[[Ḥassān b. Thābit]] ﵁ lamented the dead of Muʾtah in an ode that names "the man of the two wings, Jaʿfar", with Zayd and ʿAbdullāh, and praises the faithfulness and resolve seen in Jaʿfar.[^i1.594]
 
-He charged deep into the dense ranks of the Byzantine-Ghassanid hosts of a hundred thousand, chanting his martial verses (*Subul al-Hudā*, 6:154):
-> «يَا حَبَّذَا الْجَنَّةُ وَاقْتِرَابُهَا ... طَيِّبَةً وَبَارِدًا شَرَابُهَا»
-> «وَالرُّومُ رُومٌ قَدْ دَنَا عَذَابُهَا ... كَافِرَةً بَعِيدَةً أَنْسَابُهَا»
-> «عَلَيَّ إِذْ لَاقَيْتُهَا ضِرَابُهَا!»
-> *"O how delightful is Paradise and its near approach! How sweet and cool is its drink!*  
-> *And the Romans—their punishment has drawn nigh, disbelieving and distant in lineage;*  
-> *Upon me lies the duty to strike them down when I confront them!"*
+## Children
 
-A Byzantine soldier struck off his right hand; Jaʿfar caught the banner with his left. A second blow severed his left hand; he gripped the standard between his upper arms and clamped it against his chest, refusing to let the banner of Islam fall, until he was struck down and martyred (*Subul al-Hudā*, 6:154; *al-Iṣābah*, 1:593). 
+Asmāʾ bore him three sons in al-Ḥabashah: ʿAbdullāh, Muḥammad and ʿAwn. ʿAbdullāh was the first child born in Islam there, and Jaʿfar's descendants are through him alone.[^s11.106] It is also said that he had a son named Aḥmad.[^s11.111] The Prophet ﷺ said that Muḥammad resembled his uncle [[Abū Ṭālib]]. ʿAlī later married Muḥammad, whose kunyah was Abū al-Qāsim, to his daughter Umm Kulthūm after ʿUmar; Muḥammad was martyred at Tustar. ʿAwn too was martyred and left no descendants.[^s11.106] After Jaʿfar, Asmāʾ married [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and bore him Muḥammad.[^s11.251]
 
-### The Ninety Wounds & The Gift of Two Wings
-When the Muslims recovered his body, **[[ʿAbdullāh b. ʿUmar]]** ﵄ examined his remains:
-> *"We sought Jaʿfar among the slain and found upon the front of his body over ninety wounds—between stab wounds of spears, cuts of swords, and strikes of arrows—and not a single wound was upon his back!"* (*Ṣaḥīḥ al-Bukhārī*, no. 4261; *Subul al-Hudā*, 6:158; *al-Iṣābah*, 1:593).
+## Disputed points
 
-At that very hour in Madīnah, hundreds of miles away, the Prophet ﷺ informed the Companions through divine revelation of the progression of the battle, his eyes welling with tears as he narrated the martyrdom of Zayd, Jaʿfar, and Ibn Rawāḥah (*Ṣaḥīḥ al-Bukhārī*). The Prophet ﷺ announced to the assembly:
-> «أُرِيتُ جَعْفَرَ بْنَ أَبِي طَالِبٍ مَلَكًا فِي الْجَنَّةِ، ذَا جَنَاحَيْنِ يَطِيرُ بِهِمَا حَيْثُ شَاءَ، مُضَرَّجَةً قَوَادِمُهُ بِالدِّمَاءِ!»
-> *"I was shown Jaʿfar b. Abī Ṭālib as an angel in Paradise, possessing two wings with which he flies wherever he wills, his fore-feathers stained with blood!"* (*Subul al-Hudā*, 11:109; *al-Iṣābah*, 1:594).
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the sound view is that Jaʿfar had completed forty years and more at his death.[^i1.593] A report given by [[Ibn Hishām]] from an unnamed trusted source makes him thirty-three.[^s6.149]
 
-In another narration, the Prophet ﷺ entered upon **[[Asmāʾ bint ʿUmays]]** and said:
-> *"O Asmāʾ, this is Jaʿfar passing by alongside Jibrīl and Mīkāʾīl; return peace unto him! For Allāh has replaced his severed hands with two wings with which he flies in Paradise wherever he wills."* (*al-Iṣābah*, 1:594; *Subul al-Hudā*, 11:109).
+## References
 
-### Prophetic Care for His Orphans
-The Prophet ﷺ visited Jaʿfar's house, embraced his young sons ʿAbdullāh, ʿAwn, and Muḥammad, and wept over them until his tears bathed their heads (*Subul al-Hudā*, 11:110). He then instructed his household:
-> «اصْنَعُوا لِآلِ جَعْفَرٍ طَعَامًا، فَإِنَّهُ قَدْ أَتَاهُمْ مَا يَشْغَلُهُمْ!»
-> *"Prepare food for the family of Jaʿfar, for there has befallen them that which preoccupies them!"* (*Subul al-Hudā*, 11:110).
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād* (Beirut 1414/1993).
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah* (Beirut 1415/1995).
 
-He wiped the heads of the orphans and prayed: *“O Allāh, be the guardian of Jaʿfar’s family in his absence, and bless ʿAbdullāh in the transaction of his right hand!”* (*Subul al-Hudā*, 11:110).
-
-Whenever **[[ʿAbdullāh b. ʿUmar]]** ﵄ greeted ʿAbdullāh b. Jaʿfar, he would say out of profound veneration:
-> «السَّلَامُ عَلَيْكَ يَا ابْنَ ذِي الْجَنَاحَيْنِ»
-> *"Peace be upon you, O son of the Possessor of Two Wings!"* (*Ṣaḥīḥ al-Bukhārī*; *Subul al-Hudā*, 6:154; *al-Iṣābah*, 1:594).
-
----
-
-## 6. Poetic Eulogy by Ḥassān b. Thābit
-The poet **[[Ḥassān b. Thābit]]** ﵁ lamented Jaʿfar and his companions of Muʾtah with celebrated verses (*al-Iṣābah*, 1:594):
-> «فَلَا يَبْعَدَنَّ اللَّهُ قَتْلَى تَتَابَعُوا ... بِمُؤْتَةَ مِنْهُمْ ذُو الْجَنَاحَيْنِ جَعْفَرُ»
-> «وَزَيْدٌ وَعَبْدُ اللَّهِ حِينَ تَتَابَعُوا ... جَمِيعًا وَأَسْبَابُ الْمَنِيَّةِ تَخْطُرُ»
-> «وَكُنَّا نَرَى فِي جَعْفَرٍ مِنْ مُحَمَّدٍ ... وَفَاءً وَأَمْرًا صَارِمًا حَيْثُ يُؤْمَرُ»
-> «فَلَا زَالَ فِي الْإِسْلَامِ مِنْ آلِ هَاشِمٍ ... دَعَائِمُ عِزٍّ لَا تَزُولُ وَمَفْخَرُ»
-> *"May Allāh never deem distant those slain in succession at Muʾtah—among them the Possessor of Two Wings, Jaʿfar!*  
-> *And Zayd and ʿAbdullāh, when they fell one after another, while the causes of death loomed overhead.*  
-> *We ever perceived in Jaʿfar the fidelity of Muḥammad, and resolute decisiveness whenever commanded.*  
-> *May there ever remain in Islam, from the House of Hāshim, pillars of glory that never perish, and an enduring pride!"*
-
----
-
-## 7. Primary Source Citations
-1. **[[al-Ṣāliḥī]]**, Shams al-Dīn Muḥammad b. Yūsuf. *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād]]*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993:
-   - *Abyssinian Hijrah & Discourse with al-Najāshī*: Vol. 3, pp. 20–30.
-   - *Return at Khaybar*: Vol. 5, p. 135.
-   - *Battle of Muʾtah & Severed Hands*: Vol. 6, pp. 154, 158.
-   - *Virtues, Wings of Paradise, & Household*: Vol. 11, pp. 106–111.
-2. **[[Ibn Ḥajar al-ʿAsqalānī]]**. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Ed. ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995:
-   - Vol. 1, pp. 592–594, entry no. 1169.
+[^bukh3708]: *Ṣaḥīḥ al-Bukhārī*, no. 3708.
+[^bukh3709]: *Ṣaḥīḥ al-Bukhārī*, no. 3709.
+[^bukh4251]: *Ṣaḥīḥ al-Bukhārī*, no. 4251.
+[^bukh4260]: *Ṣaḥīḥ al-Bukhārī*, no. 4260.
+[^bukh4261]: *Ṣaḥīḥ al-Bukhārī*, no. 4261.
+[^bukh4263]: *Ṣaḥīḥ al-Bukhārī*, no. 4263.
+[^musl2502]: *Ṣaḥīḥ Muslim*, no. 2502.
+[^musl2503]: *Ṣaḥīḥ Muslim*, no. 2503.
+[^i1.592]: *al-Iṣābah*, no. 1169 (1:592).
+[^i1.593]: *al-Iṣābah*, no. 1169 (1:593).
+[^i1.594]: *al-Iṣābah*, no. 1169 (1:594).
+[^i8.268]: *al-Iṣābah*, no. 11588 (8:268).
+[^s2.310]: *Subul al-Hudā*, 2:310.
+[^s2.389]: *Subul al-Hudā*, 2:389.
+[^s2.390]: *Subul al-Hudā*, 2:390.
+[^s2.391]: *Subul al-Hudā*, 2:391.
+[^s2.394]: *Subul al-Hudā*, 2:394, from Ibn Isḥāq, through al-Bayhaqī.
+[^s3.365]: *Subul al-Hudā*, 3:365.
+[^s4.96]: *Subul al-Hudā*, 4:96.
+[^s5.195]: *Subul al-Hudā*, 5:195.
+[^s6.145]: *Subul al-Hudā*, 6:145, from Aḥmad, al-Nasāʾī, Ibn Ḥibbān and al-Bayhaqī.
+[^s6.148]: *Subul al-Hudā*, 6:148.
+[^s6.149]: *Subul al-Hudā*, 6:149.
+[^s6.150]: *Subul al-Hudā*, 6:150, from Saʿīd b. Abī Hilāl, as having reached him.
+[^s6.153]: *Subul al-Hudā*, 6:153.
+[^s11.106]: *Subul al-Hudā*, 11:106.
+[^s11.107]: *Subul al-Hudā*, 11:107, from al-Ṭabarānī.
+[^s11.108]: *Subul al-Hudā*, 11:108.
+[^s11.110]: *Subul al-Hudā*, 11:110.
+[^s11.111]: *Subul al-Hudā*, 11:111, from Ibn Saʿd.
+[^s11.195]: *Subul al-Hudā*, 11:195.
+[^s11.208]: *Subul al-Hudā*, 11:208.
+[^s11.251]: *Subul al-Hudā*, 11:251.
+[^s12.68]: *Subul al-Hudā*, 12:68.

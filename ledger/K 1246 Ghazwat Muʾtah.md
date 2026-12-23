@@ -2,7 +2,7 @@
 
 - pages read: K nos. 1246, 1299, 1305, 2798, 3063, 3630, 3709, 3757, 4260–4267; M nos. 935, 1753 (both narrations, with the editor's notes).
 - taḥqīq: the editor's notes on M 935 and M 1753; only those on M 1753 are entered.
-- feeds: Ghazwat Muʾtah
+- feeds: Ghazwat Muʾtah, Jaʿfar b. Abī Ṭālib
 - skipped: isnāds; the chapter headings printed after some reports; K 4267 and its second wording (ʿAbdullāh b. Rawāḥah's fainting, not about the expedition); the editor's notes that explain words only.
 - unsettled: none.
 
