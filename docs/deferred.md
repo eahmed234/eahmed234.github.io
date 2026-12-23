@@ -1036,3 +1036,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-23 · rewrite · S2.438.02 — «سنة عشر» does not say from what the year ten is counted; reading taken: "Shawwāl of the year ten", no era named, no year tag
 - 2026-12-23 · verify · S2.441.03 — «فجلس معه حتى قضى» does not name who sat with whom (Abū Sufyān or al-Muṭʿim); reading taken: the sentence is left out, only that they went with the Prophet ﷺ when he went to his house
+
+## Tajdīd al-Kaʿbah
+- 2026-12-23 · ledger · S2.169.07 — «لرجل من تجار الروم اسمه باقوم» could be read as naming the owner or another man; reading taken: the Rūmī merchant is Bāqūm, as «الرومي باقوم» follows
+- 2026-12-23 · ledger · S2.171.05 — «مكة الله الحرام» may have dropped a word; reading taken: as printed, "Makkah, the sacred (city) of Allāh"
+- 2026-12-23 · ledger · S2.171.07 — «أجل كما يجتنى من الشوك العنب» reads as irony but the print does not mark it; reading taken: "Yes — as grapes are picked from thorns!"
