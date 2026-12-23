@@ -1651,3 +1651,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Khubayb b. ʿAdī
 - 2026-12-23 · ledger · I2.226.12 — Ibn Abī Shaybah's report says al-Miqdād and al-Zubayr were sent to take Khubayb down, then «بعثه وحده» and continues in one man's first person; reading taken: entered as printed, "he sent him alone" with no one named
+- 2026-12-23 · rewrite · S6.39.02, S6.41.21 — the expedition is dated Ṣafar of year 3, yet the captives are said to have been brought into Makkah in Dhū al-Qaʿdah; reading taken: both given, the second as one account; no year of death and no year tag
+- 2026-12-23 · rewrite · S6.41.20, S6.42.15 — the prices do not say which of the two captives was "the first", and Ibn Hishām's remark on Ḥujayr's kinship is elliptical; reading taken: both left out
+- 2026-12-23 · rewrite · S6.124.02 — who carried the stake to the ravine is not clear from the wording; reading taken: passive, no one named

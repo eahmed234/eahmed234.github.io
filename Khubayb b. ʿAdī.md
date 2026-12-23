@@ -15,55 +15,98 @@ tags:
   - martyr
   - karamat
   - unverified
-death: 4 AH (al-Tanʿīm, Makkah)
-burial: "al-Tanʿīm (miraculously swallowed by the earth — Balīʿ al-Arḍ)"
-lineage: "Khubayb b. ʿAdī b. Mālik al-Anṣārī al-Awsī (Banū ʿAmr b. ʿAwf)"
-primary_source: "[[al-Iṣābah]] (vol. 2, pp. 225–227, entry 2227); [[Subul al-Hudā war-Rashād]] (vol. 5, p. 30)"
+tribe: al-Aws
+clan: Banū Jaḥjabā
+lineage: "Khubayb b. ʿAdī b. Mālik b. ʿĀmir b. Majdaʿah b. Jaḥjabā b. ʿAwf b. Kulfah b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. al-Aws"
+death: Killed at al-Tanʿīm, outside Makkah, after his capture on the expedition of al-Rajīʿ
+death_place: al-Tanʿīm
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:225–227, no. 2227); [[Subul al-Hudā war-Rashād]] (6:39–46)"
 ---
 
-# Khubayb b. ʿAdī (خبيب بن عدي الأوسي) ﵁
-*The Martyr of al-Tanʿīm, Balīʿ al-Arḍ, and Originator of the Two Rakʿahs before Execution*
+# Khubayb b. ʿAdī (خبيب بن عدي)
+*The captive of al-Rajīʿ who prayed two rakʿahs before he was killed*
 
-## 1. Lineage & Early Islam
-He is Khubayb b. ʿAdī b. Mālik b. ʿĀmir b. Majdaʿah b. Jaḥjabā b. ʿAwf b. Kulfah b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. al-Aws al-Anṣārī al-Awsī (*al-Iṣābah*, 2:225, entry no. 2227). 
+Khubayb b. ʿAdī al-Anṣārī al-Awsī ﵁ was a Companion who was captured on the expedition of [[Sariyyat al-Rajīʿ|al-Rajīʿ]], sold in [[Makkah al-Mukarramah|Makkah]][^bukh4086] and killed at al-Tanʿīm.[^s6.43] He was the first to establish the prayer of two rakʿahs by one about to be killed.[^bukh4086]
 
-He embraced Islam early in Madīnah among the Anṣār of Banū ʿAmr b. ʿAwf. He marched alongside the Prophet ﷺ in **[[Ghazwat Badr al-Kubrā]]** (2 AH), fighting heroically as a Badri veteran (*al-Iṣābah*, 2:225). During the battle, he slew al-Ḥārith b. ʿĀmir b. Nawfal b. ʿAbd Manāf, a senior aristocrat of Quraysh (*al-Iṣābah*, 2:225–226).
+## Lineage
 
-## 2. The Tragedy of al-Rajīʿ & Captivity (4 AH)
-In 4 AH, the Prophet ﷺ dispatched a reconnaissance detachment of Companions commanded by **[[ʿĀṣim b. Thābit]]** ﵁ (*Ṣaḥīḥ al-Bukhārī*; *al-Iṣābah*, 2:225). At the watering place of **al-Rajīʿ**, the bedouin tribe of Banū Liḥyān betrayed the party with approximately one hundred archers (*al-Iṣābah*, 2:225; *Subul al-Hudā*, 5:30). While ʿĀṣim and several companions refused safe conduct and achieved martyrdom on site, Khubayb b. ʿAdī and Zayd b. al-Dathinah were captured bound and taken to Makkah to be sold to Quraysh (*al-Iṣābah*, 2:225).
+He was Khubayb b. ʿAdī b. Mālik b. ʿĀmir b. Majdaʿah b. Jaḥjabā b. ʿAwf b. Kulfah b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. al-Aws, of the [[al-Anṣār|Anṣār]].[^i2.225] He belonged to Banū Jaḥjabā.[^s6.39] In the [[al-Muʾākhāh|pairing of the Companions as brothers]] he was paired with ʿĀmir b. Abī Waqqāṣ.[^s3.366]
 
-Khubayb was purchased by the family of al-Ḥārith b. ʿĀmir (or by Ḥujayr b. Abī Ihāb on behalf of ʿUqbah b. al-Ḥārith) in order to execute him in blood revenge for their father slain at Badr (*al-Iṣābah*, 2:225–226).
+## Badr
 
-## 3. The Miracle of the Heavenly Grapes (*Karamāt*)
-While imprisoned in chains in Makkah in the house of Māwiyah (who later embraced Islam), an extraordinary miracle of saintly grace (*karāmah*) was manifested (*al-Iṣābah*, 2:226; *Ṣaḥīḥ al-Bukhārī*). Māwiyah testified:
-> «لَقَدِ اطَّلَعْتُ عَلَيْهِ مِنْ صِيرِ الْبَابِ وَإِنَّ فِي يَدِهِ لَقِطْفًا مِنْ عِنَبٍ مِثْلَ رَأْسِ الرَّجُلِ يَأْكُلُ مِنْهُ، وَمَا أَعْلَمُ فِي الْأَرْضِ كُلِّهَا مِنْ عِنَبٍ يُؤْكَلُ!»
-> *"I peered at him through a crevice in the door, and behold, in his hand was a bunch of grapes as large as a man's head from which he was eating, yet I knew of not a single grape to be found upon the entire earth [of Makkah]!"* (*al-Iṣābah*, 2:226).
-She declared that it was nothing other than provision bestowed upon Khubayb directly by Allāh.
+Khubayb is counted among those present at [[Ghazwat Badr al-Kubrā|Badr]],[^s4.98][^i2.225] where he killed al-Ḥārith b. ʿĀmir b. Nawfal.[^bukh4086] His presence there and this killing have been disputed.
 
-## 4. Execution at al-Tanʿīm & Immortal Verses
-When the sacred months expired, the polytheists took Khubayb outside the sanctuary to **al-Tanʿīm** to crucify him (*al-Iṣābah*, 2:225–226). 
+## The expedition of al-Rajīʿ
 
-Before his execution, Khubayb requested: *“Allow me to pray two rakʿahs.”* They consented. He performed two concise and beautiful units of prayer, then turned to his captors and said:
-> «وَاللَّهِ لَوْلَا أَنْ تَظُنُّوا أَنَّ مَا بِي جَزَعٌ مِنَ الْمَوْتِ لَاسْتَكْثَرْتُ مِنَ الصَّلَاةِ!»
-> *“By Allāh, were it not that you would think I lengthened them out of fear of death, I would have prayed much longer!”* (*al-Iṣābah*, 2:226).
-Thus, Khubayb became the first in Islamic history to establish the Sunnah of praying two *rakʿahs* before execution (*al-Iṣābah*, 2:225).
+In Ṣafar of year 3[^s6.39] the Prophet ﷺ sent a party as scouts under [[ʿĀṣim b. Thābit]] ﵁,[^bukh4086] ten men in the report of [[Abū Hurayrah]].[^i2.225] Banū Liḥyān, a clan of [[Banū Hudhayl|Hudhayl]], followed them with close to a hundred archers and surrounded them. ʿĀṣim refused to come down under an unbeliever's protection and was killed with arrows among seven men. Khubayb, Zayd b. al-Dathinah and a third man remained. They came down on a covenant and pledge, and once their captors had them in their power they bound them with their bowstrings. The third man called this the first betrayal, refused to go with them and was killed. Khubayb and Zayd were taken to Makkah and sold.[^bukh4086]
 
-As they raised him upon the wooden beam, he composed and chanted his immortal lines of faith and defiance:
-> «وَلَسْتُ أُبَالِي حِينَ أُقْتَلُ مُسْلِمًا ... عَلَى أَيِّ جَنْبٍ كَانَ فِي اللَّهِ مَصْرَعِي»
-> «وَذَلِكَ فِي ذَاتِ الْإِلَهِ وَإِنْ يَشَأْ ... يُبَارِكْ عَلَى أَوْصَالِ شِلْوٍ مُمَزَّعِ»
-> *"I care not, so long as I am slain as a Muslim, upon which side my death for Allāh shall fall;*
-> *For that is for the sake of the Divine, and if He wills, He will shower blessings upon the severed sinews of torn limbs!"* (*al-Iṣābah*, 2:226).
+The Prophet ﷺ grieved intensely for ʿĀṣim, Khubayb and their companions, and set out against Banū Liḥyān in [[Ghazwat Banī Liḥyān]].[^s5.30]
 
-Whenever the polytheists tried to forcibly face his crucified body away from the Qiblah, it miraculously turned back to face the Kaʿbah until they abandoned their attempts in exasperation (*al-Iṣābah*, 2:227).
+## Captivity in Makkah
 
-## 5. Balīʿ al-Arḍ (The Earth Swallowing His Body)
-To recover the martyr's body from the crucifix, the Prophet ﷺ dispatched **[[al-Zubayr b. al-ʿAwwām]]** ﵁ and **[[al-Miqdād b. Amr|al-Miqdād b. ʿAmr]]** ﵁ (or ʿAmr b. Umayyah al-Ḍamrī) to Makkah (*al-Iṣābah*, 2:226). 
+The sons of al-Ḥārith b. ʿĀmir bought Khubayb,[^bukh4086] whom they wanted for the killing of their father at Badr.[^s6.46] According to one account the captives were brought into Makkah in Dhū al-Qaʿdah and held until the sacred months were over.[^s6.41] Khubayb was kept in the house of a woman called Māwiyah, who later became Muslim. He was at first ill-treated; when he asked, "What do noble people do here with their captive?", they treated him well.[^s6.42] He asked for sweet water, for no food slaughtered on the stone altars, and to be told when they meant to kill him.[^s6.42] He prayed at night with the Qurʾān, and the women who heard him wept and felt tenderness towards him.[^s6.43]
 
-They reached al-Tanʿīm at night, lowered Khubayb's body—which remained completely fresh and unchanged—and mounted him upon a horse (*al-Iṣābah*, 2:226). When polytheist pursuers caught up with them, al-Zubayr cast the body down; instantly, the ground opened and swallowed Khubayb's body whole without leaving a trace, shielding him from desecration (*al-Iṣābah*, 2:226). From that day, he was celebrated among the Companions as **Balīʿ al-Arḍ** (The One Swallowed by the Earth) (*al-Iṣābah*, 2:226).
+A daughter of al-Ḥārith used to say that she had never seen a better captive than Khubayb: she saw him eating from a bunch of grapes when there was no fruit in Makkah, while he was bound in iron, and it was nothing but provision from Allāh.[^bukh4086] Māwiyah likewise said that she looked through the crack of the door and saw in his hand a bunch of grapes like a man's head.[^s6.43][^i2.226]
 
-The Prophet ﷺ subsequently launched **[[Ghazwat Banī Liḥyān]]** (6 AH) to take direct retribution against Banū Liḥyān for the betrayal of Khubayb and ʿĀṣim (*Subul al-Hudā*, 5:30).
+When his captors had agreed on killing him, he borrowed a razor from one of the daughters of al-Ḥārith to shave. A small son of hers crept to him while she was not watching, and Khubayb put the child on his thigh with the razor in his hand. Seeing her alarm, he said: "Are you afraid I will kill him? I would not do that, if Allāh wills."[^bukh4086] Māwiyah related that she too sent him a razor, with a boy, and then feared that he would kill the boy in revenge for himself. Khubayb took it, asked the boy whether his mother had not feared treachery from him, and let him go, saying that treachery was not lawful in his religion.[^s6.43] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] reconciles the two accounts: he asked each woman for a razor, and the boy who brought it was not the child who crept to him.[^s6.43]
 
-## 6. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, pp. 225–227 (entry no. 2227).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 30 (*Ghazwat Banī Liḥyān*).
-3. *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Ghazwat al-Rajīʿ.
+## Death
+
+His captors took him out of the Ḥaram to kill him.[^bukh4086] They led him in irons to al-Tanʿīm, with women, boys, slaves and others of the people of Makkah following.[^s6.43] He asked to be allowed to pray two rakʿahs, and afterwards told them: «لولا أن تروا أن ما بي جزع من الموت لزدت» ("Were it not that you would think I was dismayed at death, I would have prayed more"). He was thus the first to establish these two rakʿahs at the time of being killed.[^bukh4086] He prayed them where the mosque of al-Tanʿīm later stood.[^s6.44] Al-Suhaylī explains that it became a sunnah because he did it in the lifetime of the Prophet ﷺ, who approved it.[^s6.47]
+
+He then prayed against his captors: "O Allāh, count them one by one, kill them scattered, and do not leave any of them."[^s6.44] [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ recalled that [[Abū Sufyān b. Ḥarb|Abū Sufyān]] threw him to the ground for fear of this supplication, and Ḥuwayṭib b. ʿAbd al-ʿUzzā that he put his finger in his ear and fled so as not to hear it.[^s6.44] To the question whether the supplication was answered, [[al-Suhaylī]] replies that it took those who were destined to die as unbelievers, who were thereafter killed in scattered fashion, and that Khubayb did not intend those who later became Muslim.[^s6.47]
+
+He was put on a wooden stake with his face towards [[al-Madīnah al-Munawwarah|Madīnah]] and bound fast. Offered release if he would leave Islam, he refused, and said that he would not wish Muḥammad ﷺ to be pricked by so much as a thorn while he himself sat in his house. He asked Allāh to convey his greeting of peace to His Messenger, since no one there would do so.[^s6.44] [[Usāmah b. Zayd]] ﵄ related that the Prophet ﷺ, sitting among his Companions, received revelation, answered the greeting, and said that Jibrīl had brought him Khubayb's greeting.[^s6.44] According to another report the Prophet ﷺ was heard, on the day Khubayb and Zayd were killed, saying: "And upon you two be peace."[^s6.42]
+
+Among the verses he spoke were these:[^bukh4086]
+
+«ما أبالي حين أقتل مسلما … على أي شق كان لله مصرعي وذلك في ذات الإله وإن يشأ … يبارك على أوصال شلو ممزع»
+
+("I do not mind, when I am killed a Muslim, on which side I fall for Allāh; that is for the sake of the Deity, and if He wills He will bless the limbs of a torn body.") A longer poem of ten verses is also attributed to him.[^s6.45]
+
+The polytheists gave spears to forty boys whose fathers had been killed at Badr, and they stabbed him lightly. He writhed and turned so that his face was towards the Kaʿbah, praised Allāh for it, and was then killed.[^s6.44] According to another account, when he had been killed they turned his face away from the qiblah and found it facing the qiblah again, until after repeated attempts they gave up.[^i2.227] ʿUqbah b. al-Ḥārith then rose and killed him.[^bukh4086]
+
+When the expedition was lost, some of the hypocrites said that its men had neither stayed with their families nor delivered their master's message. [[Ibn Isḥāq]] holds that [[Sūrat al-Baqarah]] 2:204–206 was revealed about this; others hold that the verses came down about [[al-Akhnas b. Sharīq]].[^s6.46]
+
+## His body
+
+ʿAmr b. Umayyah al-Ḍamrī related that the Prophet ﷺ sent him alone as a scout to [[Quraysh]]. He climbed Khubayb's stake and untied him, and the body fell to the ground; he drew a short way off, then turned and did not see it, as though the earth had swallowed it.[^s6.45] In another wording the stake was seized and carried off, with the guards in pursuit, and thrown into a ravine at Yaʾjaj, where Allāh hid it from them.[^s6.124]
+
+According to al-Ḍaḥḥāk, the Prophet ﷺ sent [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ and [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵁ to take him down. They found forty drunken men around him at al-Tanʿīm. Al-Zubayr carried him away on his horse, the body still fresh and unchanged; when the polytheists caught up with them he threw it down and the earth swallowed it. Khubayb was therefore called *Balīʿ al-Arḍ*, "the one swallowed by the earth".[^s6.45][^i2.226]
+
+## Disputed points
+
+**Capture.** In Ibn Isḥāq's account Khubayb, Zayd and ʿAbdullāh b. Ṭāriq, the third man, softened and desired to live, and so gave themselves up,[^s6.41] whereas in the report in [[al-Bukhārī]] they came down on a covenant and were then bound.[^bukh4086]
+
+**Purchase.** Ibn Isḥāq says that he was bought by Ḥujayr b. Abī Ihāb al-Tamīmī, an ally of the family and al-Ḥārith's brother through his mother, for ʿUqbah b. al-Ḥārith to kill in return for his father.[^i2.226] According to a report that Ibn ʿUqbah gives only as a claim, several men whose fathers had been killed at Badr shared in buying him, among them [[ʿIkrimah b. Abī Jahl]] and [[Ṣafwān b. Umayyah]].[^s6.42] [[Ibn Hishām]] says that Khubayb and Zayd were exchanged for two captives of Hudhayl.[^s6.41]
+
+**Māwiyah.** She is called the daughter of Ḥujayr b. Abī Ihāb[^i2.226] and also his freedwoman.[^s6.42] A report from Mawhab, a freedman of al-Ḥārith, says that Khubayb was placed with him, so he was apparently her husband.[^s6.42]
+
+**The killer.** Al-Bukhārī has ʿUqbah b. al-Ḥārith,[^bukh4086] and also, from Jābir, Abū Sirwaʿah.[^i2.226] Scholars differ whether Abū Sirwaʿah was ʿUqbah himself or his brother.[^i2.226] ʿUqbah is reported, with a sound chain, to have said that he was too weak for that, and that Abū Maysarah al-ʿAbdarī put the spear in his hand and held it with him as he stabbed.[^s6.45] Abū ʿUmar names Abū Ṣubayrah al-ʿAbdarī as having killed him with ʿUqbah; the correct name is held to be Abū Maysarah.[^s6.45]
+
+**Badr.** Al-Dimyāṭī objected that none of the authorities on the campaigns mentions Khubayb b. ʿAdī at Badr or as the killer of al-Ḥārith, and that they give the killing to Khubayb b. Isāf, a Khazrajī; the objection was taken up in *al-ʿUyūn*. Ibn Ḥajar answers that this would mean rejecting a sound hadith, and that al-Ḥārith's family would have had no reason to seek Khubayb had he not killed their father.[^s6.46] It has also been suggested as possible that they killed him for what Khubayb b. Isāf had done, after the pre-Islamic custom of killing one of a group for another, or that Khubayb b. ʿAdī had a share in the killing.[^s6.46]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh4086]: *Ṣaḥīḥ al-Bukhārī*, no. 4086.
+[^i2.225]: *al-Iṣābah*, no. 2227 (2:225).
+[^i2.226]: *al-Iṣābah*, no. 2227 (2:226).
+[^i2.227]: *al-Iṣābah*, no. 2227 (2:227), from al-Qayrawānī.
+[^s3.366]: *Subul al-Hudā*, 3:366.
+[^s4.98]: *Subul al-Hudā*, 4:98.
+[^s5.30]: *Subul al-Hudā*, 5:30.
+[^s6.39]: *Subul al-Hudā*, 6:39.
+[^s6.41]: *Subul al-Hudā*, 6:41.
+[^s6.42]: *Subul al-Hudā*, 6:42.
+[^s6.43]: *Subul al-Hudā*, 6:43.
+[^s6.44]: *Subul al-Hudā*, 6:44.
+[^s6.45]: *Subul al-Hudā*, 6:45.
+[^s6.46]: *Subul al-Hudā*, 6:46.
+[^s6.47]: *Subul al-Hudā*, 6:47.
+[^s6.124]: *Subul al-Hudā*, 6:124.
