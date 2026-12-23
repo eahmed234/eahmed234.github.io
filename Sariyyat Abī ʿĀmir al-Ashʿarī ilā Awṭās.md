@@ -30,7 +30,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, no. 4323; *Ṣaḥīḥ Muslim*, n
 # Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās (سرية أبي عامر الأشعري إلى أوطاس)
 *The expedition of Abū ʿĀmir al-Ashʿarī to Awṭās, between Ḥunayn and al-Ṭāʾif*
 
-The expedition of [[Abū ʿĀmir al-Ashʿarī]] ﵁ to Awṭās was a force that the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ sent against a party of [[Banū Hawāzin|Hawāzin]] who had encamped there after their defeat at [[Ghazwat Ḥunayn|Ḥunayn]].[^s6.206] [[Ḥunayn]] was fought in Shawwāl of the year 8.[^s5.341] The Muslims routed the enemy at Awṭās. Abū ʿĀmir was mortally shot, and his nephew [[Abū Mūsā al-Ashʿarī]] ﵁ took over the command.[^bukh4323][^s6.207] It is also called the campaign (*ghazwah*) of Awṭās.[^bukh4323]
+The expedition of [[Abū ʿĀmir al-Ashʿarī]] ﵁ to Awṭās was a force that the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ sent against a party of [[Banū Hawāzin|Hawāzin]] who had encamped there after their defeat at [[Ghazwat Ḥunayn|Ḥunayn]].[^s6.206] Ḥunayn was fought in Shawwāl of the year 8.[^s5.341] The Muslims routed the enemy at Awṭās. Abū ʿĀmir was mortally shot, and his nephew [[Abū Mūsā al-Ashʿarī]] ﵁ took over the command.[^bukh4323][^s6.207] It is also called the campaign (*ghazwah*) of Awṭās.[^bukh4323]
 
 ## Background
 
@@ -40,7 +40,7 @@ Abū ʿĀmir was ʿUbayd b. Sulaym b. Ḥaḍḍār b. Ḥarb b. ʿAnz b. Bakr b
 
 ## The fighting
 
-The Muslims reached the camp and found the enemy holding out in defence.[^s6.206] A man wearing a distinguishing mark came out seeking combat. Abū ʿĀmir met him and called him to Islam, saying, "O Allāh, bear witness against him." The man answered, "O Allāh, do not bear witness against me," and Abū ʿĀmir held back, so that he got away. He later became a good Muslim, and when the Messenger of Allāh ﷺ saw him he would call him the one who had escaped from Abū ʿĀmir (*sharīd Abī ʿĀmir*).[^s6.206]
+Hawāzin had formed a great camp at Awṭās, though by then some of them had scattered, been killed or been taken captive. The Muslims reached the camp and found the enemy holding out in defence.[^s6.206] A man wearing a distinguishing mark came out seeking combat. Abū ʿĀmir met him and called him to Islam, saying, "O Allāh, bear witness against him." The man answered, "O Allāh, do not bear witness against me," and Abū ʿĀmir held back, so that he got away. He later became a good Muslim, and when the Messenger of Allāh ﷺ saw him he would call him the one who had escaped from Abū ʿĀmir (*sharīd Abī ʿĀmir*).[^s6.206]
 
 Abū ʿĀmir met Durayd b. al-Ṣimmah; Durayd was killed and Allāh routed his companions.[^bukh4323] In the account of Ḥunayn, it is Rabīʿah b. Rufayʿ of [[Banū Sulaym]] who overtakes the aged Durayd and kills him.[^s5.333][^s5.334]
 
@@ -48,7 +48,7 @@ Abū ʿĀmir met Durayd b. al-Ṣimmah; Durayd was killed and Allāh routed his 
 
 A man of Jusham shot an arrow that lodged in Abū ʿĀmir's knee. Abū Mūsā reached him and asked, "Uncle, who shot you?" Abū ʿĀmir pointed the man out to him.[^bukh4323] According to [[Salamah b. al-Akwaʿ]] ﵁, he told Abū Mūsā that his killer was the man with the yellow headband.[^s6.206] Abū Mūsā made for the man, who turned away when he saw him. Abū Mūsā followed him, calling, "Are you not ashamed? Will you not stand firm?"[^bukh4323] In another report he also asked, "Are you not an Arab of the desert?"[^musl2498] The man stopped, they exchanged two blows with the sword, and Abū Mūsā killed him.[^bukh4323]
 
-Abū Mūsā returned and told Abū ʿĀmir that Allāh had killed the man. At his uncle's request he pulled out the arrow, and water gushed from the wound.[^bukh4323] Salamah said that they carried Abū ʿĀmir off while there was still some life in him.[^s6.206] Abū ʿĀmir asked his nephew to give the Prophet ﷺ his greeting of peace and to ask him to pray for his forgiveness. He appointed Abū Mūsā over the people, lingered a little while and died.[^bukh4323] He also handed him the banner and told him to deliver his horse and weapons to the Messenger of Allāh ﷺ.[^s6.207]
+Abū Mūsā returned and told Abū ʿĀmir that Allāh had killed the man. At his uncle's request he pulled out the arrow, and water gushed from the wound.[^bukh4323] Salamah said that they carried Abū ʿĀmir off while there was still some life in him.[^s6.206] Abū ʿĀmir asked his nephew to give the Prophet ﷺ his greeting of peace and to ask him to pray for his forgiveness. He appointed Abū Mūsā over the people, lingered a little while and died.[^bukh4323] He also handed him the banner and told him to deliver his horse and weapons to the Messenger of Allāh ﷺ.[^s6.207] Abū ʿĀmir is counted among those martyred at Ḥunayn.[^s5.334]
 
 ## Victory and captives
 
@@ -76,15 +76,15 @@ Ibn Hishām's statement that the people put Abū Mūsā in command is contradict
 
 ### Abū ʿĀmir's kinship with Abū Mūsā
 
-Ibn Isḥāq said that Abū ʿĀmir was the son of Abū Mūsā's paternal uncle, not his uncle. That he was his uncle is the better-known view.[^s6.207]
+Ibn Isḥāq said that Abū ʿĀmir was the son of Abū Mūsā's paternal uncle, not his uncle. Ibn Ḥajar judged the view that he was his uncle the better known.[^s6.207]
 
 ### The valley of Awṭās
 
-al-Qāḍī placed Awṭās near Ḥunayn. Ibn Ḥajar said that some authorities on the *Sīrah* held this, but that the preponderant view is that the valley of Awṭās is not that of Ḥunayn, since Ibn Isḥāq has the battle in the valley of Ḥunayn and a party of the defeated going to Awṭās. Abū ʿUbayd al-Bakrī said that Hawāzin and [[Banū Thaqīf|Thaqīf]] encamped at Awṭās and then met in battle at Ḥunayn.[^s6.207]
+al-Qāḍī placed Awṭās near [[Ḥunayn]], a view that some authorities on the *Sīrah* shared. Ibn Ḥajar held the preponderant view to be that the valley of Awṭās is not that of Ḥunayn, since Ibn Isḥāq has the battle in the valley of Ḥunayn and a party of the defeated going to Awṭās. Abū ʿUbayd al-Bakrī said that Hawāzin and [[Banū Thaqīf|Thaqīf]] encamped at Awṭās and then met in battle at Ḥunayn.[^s6.207]
 
 ### The Prophet's bedstead
 
-It has been argued that the words "with bedding on it" should read "with no bedding on it", the negative having dropped out, since Abū Mūsā says that the cords had marked the Prophet's ﷺ back and sides. Ibn Ḥajar rejected this as a strange objection: that he once lay without bedding does not mean there was never any on his bedstead.[^s6.209]
+Abū al-Ḥasan held that the words "with bedding on it" should read "with no bedding on it", the negative having dropped out. Ibn Ḥajar rejected this as a strange objection: that the Prophet ﷺ once lay without bedding does not mean there was never any on his bedstead. al-Ṣāliḥī sided with Abū al-Ḥasan, since Abū Mūsā says that the cords had marked the Prophet's ﷺ back and sides.[^s6.209]
 
 ## References
 
