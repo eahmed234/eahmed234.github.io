@@ -905,3 +905,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.273.05 — «والذين قادهم», apparently for «والذي قادهم»; reading taken: "those whom ʿAmr b. al-Ḥamiq led", no speaker named
 - 2026-12-22 · ledger · S6.273.09 — «وأحمد بن أنس», apparently for «عن أنس»; reading taken: Aḥmad [from] Anas
 - 2026-12-22 · ledger · S6.274.07 — whose «قال» precedes the account of their Islam; reading taken: no speaker named
+
+## Ghazwat Banī Liḥyān
+
+- 2026-12-22 · ledger · S5.30.11 — «ابن عمر» beside Ibn Saʿd, apparently «محمد بن عمر»; reading taken: kept as printed, a note names Ibn Saʿd only for the ten horsemen
+- 2026-12-22 · ledger · S5.31.04 — «على رأس ستة أشهر» does not say from what; reading taken: given as Ibn Isḥāq's "six months, in Jumādā al-Ūlā", starting point not stated
+- 2026-12-22 · ledger · S5.31.13 — the gloss puts al-Rajīʿ three miles from Madīnah, against the narrative (5:30); reading taken: a note does not use it
