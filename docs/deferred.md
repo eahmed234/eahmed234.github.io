@@ -1364,3 +1364,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Najāshī (Aṣḥamah)
 - 2026-12-23 · ledger · I1.347.07 — the print has «رواية عطاء بن جابر», apparently "ʿAṭāʾ, from Jābir"; reading taken: the snippet keeps the print and the English names no narrator
+- 2026-12-23 · rewrite · S2.421.08 — whether the al-Māʾidah 82–83 verses belong to al-Zuhrī's answer about the Negus; reading taken: the note gives only al-Qaṣaṣ 52–55
+- 2026-12-23 · rewrite · S11.344.10/.12 — where Zād al-Maʿād's quotation of the view it rejects begins; reading taken: the note gives the dispatch to Aṣḥamah in 7 AH as the view of al-Wāqidī and others

@@ -11,43 +11,119 @@ tags:
   - person
   - king
   - abyssinia
-  - righteous_monarch
   - unverified
-death: Rajab 9 AH (Aksum, Abyssinia; funeral prayer in absentia led by the Prophet ﷺ in Madīnah)
-title_office: "Monarch (Negus) of the Kingdom of Aksum (Abyssinia)"
-notable_status: "Righteous Christian monarch who recognized the Prophethood; sheltered the Muslim emigrants; prayed over in absentia by the Prophet ﷺ"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 385–402; vol. 5, p. 485; vol. 11, p. 365)"
+name: "Aṣḥamah b. Abjar"
+father: "Abjar"
+role: "Negus (king) of al-Ḥabashah"
+children:
+  - "Arīḥā"
+death_hijri: "Rajab 9 AH, or, by another view, before the Conquest of Makkah"
+primary_source: "al-Iṣābah, no. 473 (1:347–348)"
 ---
 
-# al-Najāshī: Aṣḥamah b. Abjar (النجاشي أصحمة بن أبجر) ﵁
-*The Righteous Sovereign of Abyssinia and Royal Protector of the Early Believers*
+# al-Najāshī (النجاشي أصحمة)
 
-## 1. Lineage & Early Reign
-His personal name was Aṣḥamah b. Abjar (meaning *ʿAṭiyyah*, "Gift", in the Ge'ez tongue), holding the imperial royal title of **al-Najāshī** (the Negus), hereditary emperor of the Christian Kingdom of Aksum in Abyssinia (*Subul al-Hudā*, 2:385).
+*The king of al-Ḥabashah who protected the Muslim emigrants*
 
-When severe persecution in Makkah threatened the survival of the infant Muslim community, the Prophet ﷺ instructed his companions to seek refuge across the Red Sea, praising the Negus:
-> «إِنَّ بِأَرْضِ الْحَبَشَةِ مَلِكًا لَا يُظْلَمُ أَحَدٌ عِنْدَهُ، فَالْحَقُوا بِبِلَادِهِ حَتَّى يَجْعَلَ اللَّهُ لَكُمْ فَرَجًا وَمَخْرَجًا مِمَّا أَنْتُمْ فِيهِ»
-> *"Verily, in the land of Abyssinia there is a king in whose realm no one is wronged; join his realm until Allāh grants you relief and a way out from your affliction!"* (*Subul al-Hudā*, 2:385).
+Aṣḥamah b. Abjar, the Negus (*al-Najāshī*), was the king of [[Abyssinia|al-Ḥabashah]] (Abyssinia) who gave refuge and good treatment to the Muslims who [[al-Hijrah ilā al-Ḥabashah|emigrated to his land]] in the early days of Islam. He accepted Islam in the time of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ but did not emigrate to him, and when he died the Prophet ﷺ prayed the funeral prayer for him in his absence.[^i1.347]
 
-## 2. Sanctuary & Hearing the Qurʾān
-During [[al-Hijrah ilā al-Ḥabashah]], over eighty Muslim emigrants arrived at his court. When Quraysh dispatched **[[ʿAmr b. al-ʿĀṣ]]** and ʿAbdullāh b. Abī Rabīʿah laden with gifts to bribe his generals and demand the refugees' return, the Negus summoned the Muslims to hear their testimony (*Subul al-Hudā*, 2:388–389).
+## Name
 
-**[[Jaʿfar b. Abī Ṭālib]]** ﵁ delivered a masterly exposition of the darkness of Jāhiliyyah, the moral transformation brought by Islam, and recited the opening of Sūrat Maryam describing the miraculous birth of ʿĪsā (Jesus) ﵊ (*Subul al-Hudā*, 2:389). Al-Najāshī wept until his beard was soaked, and his bishops wept until their scrolls were wet. The Negus declared:
-> «إِنَّ هَذَا وَالَّذِي جَاءَ بِهِ مُوسَى لَيَخْرُجُ مِنْ مِشْكَاةٍ وَاحِدَةٍ!»
-> *"Truly, this and that which Moses brought emanate from the very same niche of divine light!"* (*Subul al-Hudā*, 2:389).
+"al-Najāshī" is a title, and his name Aṣḥamah means in Arabic *ʿAṭiyyah* ("gift").[^i1.347] His father's name is given as Abjar;[^s11.344] it also appears as Abḥar and as Anjar.[^i1.347] Six forms of his own name have been counted from the disagreement over it, among them Aṣḥamah, Aṣkhamah, Aṣḥabah and Ṣaḥmah.[^i1.347][^i1.348]
 
-He expelled the Qurashī delegates, returned their gifts, and granted the Muslims perpetual sanctuary. When Quraysh returned the next day accusing Muslims of uttering grave things concerning Jesus, Jaʿfar answered: *“We say of him that he is the servant of Allāh, His Messenger, His spirit, and His word cast unto Maryam.”* The Negus picked up a small twig from the floor and proclaimed: *“By Allāh, Jesus the son of Mary does not exceed what you have said by the length of this twig!”* (*Subul al-Hudā*, 2:390).
+## Accession
 
-## 3. Secret Islam & Prophetic Letters
-Al-Najāshī embraced Islam at the hands of Jaʿfar, testifying to the Messenger of Allāh ﷺ (*Subul al-Hudā*, 2:390). In 7 AH, the Prophet ﷺ dispatched ʿAmr b. Umayyah al-Ḍamrī with an official letter; the Negus placed the letter upon his eyes, descended from his throne onto the floor in humility, and arranged the two ships that conveyed Jaʿfar and the remaining emigrants safely back to the Prophet ﷺ at **[[Ghazwat Khaybar]]** (*Subul al-Hudā*, 5:135; 11:365).
+According to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, his father was king of his people and had no other child, while the king's brother had twelve sons. The Abyssinians killed the father and made the brother king, hoping that the kingship would long stay among them without dissension. The boy grew up with his uncle and came to manage his affairs, being resolute and intelligent. Fearing that he would be made king and avenge his father, they demanded that the uncle kill or expel him, and he was sold to a merchant for six hundred or seven hundred dirhams and put on a ship.[^s2.393][^s2.394] That evening the uncle was killed by a thunderbolt. His sons proved unfit to rule and the country fell into disorder, so the Abyssinians overtook the ship, brought the boy back and crowned him. The merchant then asked for his money, and the new king ruled that it be returned to him or the boy given back, so they paid.[^s2.394]
 
-## 4. Demise & Funeral Prayer in Absentia
-The Negus passed away in Aksum in Rajab 9 AH. On the very day he died, the Messenger of Allāh ﷺ in Madīnah received divine tidings and informed his companions:
-> «قَدْ مَاتَ الْيَوْمَ رَجُلٌ صَالِحٌ، فَقُومُوا فَصَلُّوا عَلَى أَخِيكُمْ أَصْحَمَةَ»
-> *"Today a righteous man has died; arise and perform the funeral prayer over your brother Aṣḥamah!"* (*Subul al-Hudā*, 2:400–401; 5:485; *Ṣaḥīḥ al-Bukhārī*, no. 3877).
-The Prophet ﷺ led the companions out to the prayer ground (*al-Muṣallā*), lined them in rows, and performed the funeral prayer in absentia (*Ṣalāt al-Janāzah ʿalā al-Ghāʾib*) with four Takbīrs, asking forgiveness for him (*Subul al-Hudā*, 2:401). It was related that celestial light continued to be seen emanating above his tomb in Abyssinia (*Subul al-Hudā*, 2:402).
+## Protection of the emigrants
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 385–402 (*Hijrat al-Ḥabashah wa-Qiṣṣat al-Najāshī*).
-2. *Subul al-Hudā*, vol. 5, p. 485 (*Wafāt al-Najāshī wa-Ṣalāt al-Nabī ﷺ ʿalayhi*).
-3. *Subul al-Hudā*, vol. 11, p. 365 (*al-Bāb al-sābiʿ wa-al-ʿishrūn fī irsālihi ﷺ ʿAmr b. Umayyah ilā al-Najāshī*).
+The Prophet ﷺ advised his Companions to go to al-Ḥabashah, a land of truthfulness, "for in it is a king with whom no one is wronged", until Allāh should bring them relief.[^s2.363] [[Umm Salamah]] ﵂ described him as the best of protectors: the Muslims were safe in their religion and worshipped Allāh unharmed.[^s2.389]
+
+### The embassy of Quraysh
+
+[[Quraysh]] sent [[ʿAmr b. al-ʿĀṣ]] and ʿUmārah b. al-Walīd with gifts for the king and each of his patricians, asking that the emigrants be handed over before he had heard them. The patricians supported the request, but the king angrily refused to surrender people who had sought his protection and chosen him over others until he had questioned them.[^s2.389][^s2.390] With his bishops around him, he heard [[Jaʿfar b. Abī Ṭālib]] ﵁ describe their former life and what the Messenger ﷺ had taught them.[^s2.390] He asked for something of what the Prophet ﷺ had brought, and Jaʿfar recited the opening of [[Sūrat Maryam]]. The king wept until his beard was wet, and his bishops wept until their scrolls were wet. He said, "This and what Mūsā brought come out of one lamp-niche," and refused to give the Muslims up.[^s2.391]
+
+The next day ʿAmr told him that they said a grave thing about ʿĪsā ﵇. Jaʿfar answered that ʿĪsā was the servant of Allāh, His messenger, His spirit and His word which He cast to Maryam. The king took up a twig and said that ʿĪsā was no more than this, even by the measure of the twig, though his patricians snorted at it. He bore witness that the one from whom they had come was the Messenger of Allāh, of whom ʿĪsā had given glad tidings, and said that were it not for his kingship he would go to him. He declared the Muslims secure, fining whoever reviled them,[^s2.391] and ordered the envoys' gifts returned, saying that Allāh had taken no bribe from him when He restored his kingdom.[^s2.392]
+
+### The rising against him
+
+The Abyssinians then rose against him, saying that he had left their religion. He prepared ships for Jaʿfar and his companions in case he was defeated. He wrote on a sheet the testimony that there is no god but Allāh, that Muḥammad is His servant and messenger, and that ʿĪsā is His servant, messenger, spirit and word, and wore it under his outer garment. Laying his hand on it, he told his people that he bore witness that ʿĪsā was no more than "this", and they were satisfied. Later a man disputed his kingship; the Muslims prayed for the king, and [[al-Zubayr b. al-ʿAwwām]] ﵁ swam the Nile to watch the battle and returned with news of his victory.[^s2.392]
+
+### After Badr
+
+When [[Ghazwat Badr al-Kubrā|Badr]] was won, the king sent for Jaʿfar and his companions, who found him in worn clothes, sitting on the dust. He gave them the news of the victory, which a scout of his had brought, and explained that they found in what was sent down to ʿĪsā that the servants of Allāh should show Him humility when He grants them a favour.[^s4.68] Quraysh sent ʿAmr, this time with ʿAbdullāh b. Abī Rabīʿah, to ask for the Muslims again, and the king sent them back disappointed.[^s4.73]
+
+## Islam and correspondence with the Prophet ﷺ
+
+Jaʿfar stayed with him, and the Negus and those who followed him accepted Islam at Jaʿfar's hands.[^i1.593] The Prophet ﷺ sent ʿAmr b. Umayyah al-Ḍamrī to him with two letters, one calling him to Islam. The king placed the letter on his eyes, came down from his throne to sit on the ground in humility, and bore the testimony of truth, saying that he would come to the Prophet ﷺ if he could.[^s11.365] In his reply he affirmed what the Prophet ﷺ had said of ʿĪsā, testified that he was the Messenger of Allāh, stated that he had submitted to Allāh at Jaʿfar's hands, and said that he had sent his son Arīḥā and would come himself if told to.[^s2.395] He put the two letters in an ivory casket and said that al-Ḥabashah would continue in good as long as they remained there.[^s11.365]
+
+[[ʿAmr b. al-ʿĀṣ]] is also reported to have accepted Islam at the Negus's hands while in al-Ḥabashah.[^i4.538]
+
+## The marriage of Umm Ḥabībah
+
+The other letter asked him to marry [[Umm Ḥabībah]] ﵂, who was in his land, to the Prophet ﷺ.[^s11.365] His slave girl Abrahah brought her the news.[^s11.194] In the evening he summoned Jaʿfar and the Muslims, pronounced the testimony of faith, and announced that he had accepted the Prophet's ﷺ request and given her on his behalf a dower of four hundred dinars.[^s11.195] Khālid b. Saʿīd b. al-ʿĀṣ concluded the contract for her.[^s11.193] It is related that the king then sent her to the Prophet ﷺ with [[Shuraḥbīl b. Ḥasanah]].[^s11.196] The amount of the dower and the person who concluded the contract are disputed.[^s11.193]
+
+## The return of the emigrants
+
+The Prophet ﷺ had also asked him to send the Companions who were with him, and he fitted them out in two ships with ʿAmr b. Umayyah.[^s11.365] Jaʿfar and those with him, among them [[Abū Mūsā al-Ashʿarī]] ﵁, reached the Prophet ﷺ when he had conquered [[Ghazwat Khaybar|Khaybar]].[^bukh3876]
+
+When the Prophet ﷺ married [[Umm Salamah]] ﵂, he told her that he had sent the Negus a gift of a suit of garments and an ounce of musk, and he thought the king had died and that the gift would be returned. It was returned, and he gave each of his wives an ounce and gave Umm Salamah the rest of the musk and the suit.[^s11.190]
+
+## Death and funeral prayer
+
+The Prophet ﷺ announced the Negus's death on the day he died, saying, "Ask forgiveness for your brother."[^bukh1327] "A righteous man has died today," he said, "so rise and pray over your brother Aṣḥamah."[^bukh3877] He went out with the people to the place of prayer, drew them up in rows and said four *takbīrs*.[^bukh1245][^musl951] [[Jābir b. ʿAbdillāh|Jābir]] ﵁ was in the second or third row.[^bukh3878]
+
+According to a report from Anas, some objected to praying over an *ʿilj* from al-Ḥabashah, and Allāh sent down "And among the People of the Book are those who believe in Allāh" (Āl ʿImrān 3:199). al-Dāraquṭnī knew of only one narrator of this report from Muʿtamir b. Sulaymān.[^i1.348]
+
+al-Ṭabarī and others date his death to Rajab of 9 AH; it has also been said that he died before [[Fatḥ Makkah|the Conquest]].[^i1.348] ʿĀʾishah ﵂ said that when he died they used to say among themselves that a light was continually seen over his grave.[^i1.348]
+
+## Qurʾān
+
+al-Zuhrī reported having always heard from the scholars that the verses of al-Qaṣaṣ (28:52–55), "Those to whom We gave the Book before it", came down about the Negus and his companions.[^s2.421]
+
+## Disputed points
+
+**ʿAmr's companion.** [[Ibn Isḥāq]] named ʿAbdullāh b. Abī Rabīʿah as ʿAmr's companion on the first embassy. It has been said that the sound view is that it was ʿUmārah, and that ʿAbdullāh went with ʿAmr after Badr.[^s2.395]
+
+**The Negus of the letters.** Anas said that the Negus to whom the Prophet ﷺ wrote, among the kings and tyrants, was not the one over whom he prayed.[^musl1774] A group, among them [[al-Wāqidī]], held that ʿAmr b. Umayyah was sent in al-Muḥarram of 7 AH to Aṣḥamah, who accepted Islam and was the one the Prophet ﷺ later prayed over. *Zād al-Maʿād* rejects this: Aṣḥamah, over whom he prayed, was not the one to whom he wrote.[^s11.344] [[Ibn Saʿd]] and others held that this other Negus accepted Islam; Ibn Ḥazm held that he did not, and Ibn al-Qayyim considered Ibn Ḥazm's view the apparent one.[^s11.345]
+
+**The letter of Ibn Isḥāq.** Ibn Isḥāq's text of a letter from the Prophet ﷺ to "the Negus al-Aṣḥam" calls him to Islam. [[Ibn Kathīr]] considered that it was addressed to the Negus at the time when the Prophet ﷺ wrote to the kings of the earth, shortly before the Conquest, and the word "al-Aṣḥam" in it is perhaps an insertion by a narrator.[^s11.366]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+
+[^i1.347]: *al-Iṣābah*, no. 473 (1:347).
+[^i1.348]: *al-Iṣābah*, no. 473 (1:348).
+[^i1.593]: *al-Iṣābah*, 1:593.
+[^i4.538]: *al-Iṣābah*, 4:538, from al-Zubayr b. Bakkār and al-Wāqidī.
+[^s2.363]: *Subul al-Hudā*, 2:363, from Ibn Isḥāq.
+[^s2.389]: *Subul al-Hudā*, 2:389.
+[^s2.390]: *Subul al-Hudā*, 2:390.
+[^s2.391]: *Subul al-Hudā*, 2:391.
+[^s2.392]: *Subul al-Hudā*, 2:392.
+[^s2.393]: *Subul al-Hudā*, 2:393.
+[^s2.394]: *Subul al-Hudā*, 2:394.
+[^s2.395]: *Subul al-Hudā*, 2:395.
+[^s2.421]: *Subul al-Hudā*, 2:421, from Ibn Isḥāq.
+[^s4.68]: *Subul al-Hudā*, 4:68, from al-Bayhaqī.
+[^s4.73]: *Subul al-Hudā*, 4:73, from Abū ʿUmar and Ibn Diḥyah.
+[^s11.190]: *Subul al-Hudā*, 11:190, from Aḥmad.
+[^s11.193]: *Subul al-Hudā*, 11:193.
+[^s11.194]: *Subul al-Hudā*, 11:194.
+[^s11.195]: *Subul al-Hudā*, 11:195.
+[^s11.196]: *Subul al-Hudā*, 11:196.
+[^s11.344]: *Subul al-Hudā*, 11:344.
+[^s11.345]: *Subul al-Hudā*, 11:345.
+[^s11.365]: *Subul al-Hudā*, 11:365, from Ibn Saʿd.
+[^s11.366]: *Subul al-Hudā*, 11:366.
+[^bukh1245]: *Ṣaḥīḥ al-Bukhārī*, no. 1245.
+[^bukh1327]: *Ṣaḥīḥ al-Bukhārī*, no. 1327.
+[^bukh3876]: *Ṣaḥīḥ al-Bukhārī*, no. 3876.
+[^bukh3877]: *Ṣaḥīḥ al-Bukhārī*, no. 3877.
+[^bukh3878]: *Ṣaḥīḥ al-Bukhārī*, no. 3878.
+[^musl951]: *Ṣaḥīḥ Muslim*, no. 951.
+[^musl1774]: *Ṣaḥīḥ Muslim*, no. 1774.
