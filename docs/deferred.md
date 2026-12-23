@@ -1743,3 +1743,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I5.38.04 — the preacher on the plague is printed «معاوية», though the sequel has Muʿādh answering; reading taken: no name given to the preacher
 - 2026-12-23 · rewrite · I5.38.06 — unclear whether the reconciliation on his children is Ibn al-Athīr's or Ibn Ḥajar's; reading taken: "It has been suggested", no one named
 - 2026-12-23 · verify · I6.107.06, S5.312.10 — «شهد المشاهد كلها» beside his being left in Makkah during Ḥunayn; reading taken: "is reported to have been present at all the campaigns"
+- 2026-12-23 · fix · S 10:58 — ledger has no entry for the she-camel refusing to kneel at al-Janad («دارت به الناقة وأبت أن تبرك») or for the name «جند ركامة» (also printed «ركانة»); reading taken: "she knelt at Janad Rukāmah"

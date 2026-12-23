@@ -80,9 +80,10 @@ Muʿādh travelled in his territory near his companion Abū Mūsā, and came rid
 > فقال النبي صلى الله عليه وآله وسلم: يا معاذ، أفتان أنت؟
 The Prophet ﷺ said (on the man's complaint): "O Muʿādh, are you one who puts people to trial?"
 
-### K705.03 · matn · plain
+### K705.03 · matn · hedge
 > فلولا صليت بسبح اسم ربك، ﴿والشمس وضحاها﴾ ﴿والليل إذا يغشى﴾ فإنه يصلي وراءك الكبير والضعيف وذو الحاجة
 "Why did you not pray with 'Glorify the name of your Lord', 'By the sun and its brightness' and 'By the night when it covers'? For behind you pray the old, the weak and the one with a need."
+- note: the print adds after it «أحسب في الحديث»: a transmitter only thinks the closing clause («فإنه يصلي وراءك …») is part of the ḥadīth.
 
 ### M706.01 · matn · plain
 > خرجنا مع رسول الله صلى الله عليه وآله وسلم في غزوة تبوك. فكان يصلي الظهر والعصر جميعا. والمغرب والعشاء جميعا
