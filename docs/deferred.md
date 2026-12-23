@@ -1341,3 +1341,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S5.255.02 — «على طريق يدعوني» has no subject for "calling me"; reading taken: "[one] calling me", no caller named
 - 2026-12-23 · ledger · S5.255.08 — the print has «لتمسني رحمتك»; reading taken: as printed, "may your mercy touch me"
 - 2026-12-23 · ledger · S5.255.11 — «وقد», sent with the two kids, is not glossed; reading taken: left as *qadd*
+- 2026-12-23 · ledger · K3825.03 — the print has «قالت» before the reply to Hind's words («وأيضا والذي نفسي بيده»); reading taken: the reply as printed, no speaker named
