@@ -1325,3 +1325,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.698.14 — «عتبة بن سهل بن عمرو», likely a misprint for Suhayl; reading taken: "ʿUtbah b. Sahl b. ʿAmr", as printed
 - 2026-12-23 · ledger · I1.698.14 — «فأتى به» does not say clearly who brought ʿAbd al-Raḥmān to ʿUmar; reading taken: "was brought", no bringer named
 - 2026-12-23 · ledger · S5.231.01 — Umm Hāniʾ's report does not name the two men of Banū Makhzūm; al-Ḥārith's own report (5:249) has him and ʿAbdullāh b. Abī Rabīʿah enter her house; reading taken: the men are unnamed in S5.231, and each report is kept to what it says
+- 2026-12-23 · rewrite · S3.226.01 / I1.697.03 — ʿAyyāsh is called the brother of Abū Jahl and al-Ḥārith by their mother, while al-Iṣābah names al-Ḥārith's mother Fāṭimah bint al-Walīd; reading taken: each is stated as its page has it
+- 2026-12-23 · rewrite · I1.698.13 / I8.379.02 — al-Zubayr says al-Ḥārith left only his son ʿAbd al-Raḥmān, though a daughter Umm Ḥakīm is named; reading taken: the statement is given as al-Zubayr's, and the daughter is recorded

@@ -414,7 +414,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 ### Later Converts, Statesmen & Chieftains
 - [[Ḥakīm b. Ḥizām]] ﵁ — *Noble chieftain born inside the Kaʿbah, merchant-philanthropist, and nephew of Khadījah*
 - [[al-Mughīrah b. Shuʿbah]] ﵁ — *Mughīrat al-Raʾy; statesman, armed bodyguard of the Prophet ﷺ at Ḥudaybiyah, and destroyer of al-Lāt*
-- [[al-Ḥārith b. Hishām]] ﵁ — *Brother of Abū Jahl, noble convert at the Conquest, altruist of the water-skin, and martyr of Yarmūk*
+- [[al-Ḥārith b. Hishām]] ﵁ — *Brother of Abū Jahl, who became Muslim on the day of the Conquest and died in al-Shām*
 - [[ʿAbdullāh b. Suhayl]] ﵁ — *Son of Suhayl b. ʿAmr, early Abyssinian emigrant, hero who crossed lines to the Muslims at Badr, and martyr of al-Yamāmah*
 - [[ʿAbdullāh b. al-Zubayr]] ﵁ — *Firstborn of the Muhājirūn in Madīnah, lion of the Sanctuary, and intrepid commander*
 - [[Muʿāwiyah b. Abī Sufyān]] ﵁ — *Scribe of revelation, statesman, and founder of the Umayyad Caliphate*
