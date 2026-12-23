@@ -1533,3 +1533,19 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Zayd b. Arqam
 - 2026-12-23 · ledger · S4.10.01 — the page quotes «الحافظ» without saying who is meant, and has him say «تسع عشرة» after Zayd's answer; reading taken: unnamed, only the hedged remark that Zayd missed two campaigns, perhaps al-Abwāʾ and Buwāṭ
 - 2026-12-23 · fix · M 957 / M957.01 — the ḥadīth names only «زيد», and no page read says he is Zayd b. Arqam; reading taken: the report of the five takbīrs is left out of the note
+
+## al-Ḥusayn b. ʿAlī
+- 2026-12-23 · ledger · S11.56.09, S11.58.05, S11.63.05, S11.72.11, S11.81.02 — the print has lacunae («[......]») or runs two wordings together; reading taken: only the surviving words are entered
+- 2026-12-23 · ledger · S11.59.02 — «روي» report repeating the supplication; reading taken: kept as "it has been narrated"
+- 2026-12-23 · ledger · S11.60.07–09 — the reconciliation of the likeness reports is compressed and its speakers unclear; reading taken: rendered as printed, no one further named
+- 2026-12-23 · ledger · S11.62.06 — «أرادهما» is unclear; reading taken: left untranslated
+- 2026-12-23 · ledger · S11.62.09 — «ابن إياس عن أبيه» (Muslim's report); reading taken: as printed
+- 2026-12-23 · ledger · S11.63.03 — «وتحشر بنا فاطمة», where the heading suggests «ابنا فاطمة»; reading taken: "the two sons of Fāṭimah", flagged in the entry
+- 2026-12-23 · ledger · S11.71.04 — «حنكه … بريقه … في أذنه» seems to lack words; reading taken: as printed
+- 2026-12-23 · ledger · S11.71.09 — «أنت عين بقه، فرمى الغلام» looks corrupt; reading taken: words left untranslated
+- 2026-12-23 · ledger · S11.72.07 — «عيينة بن بدر الأزدي»; reading taken: as printed
+- 2026-12-23 · ledger · S11.77.02 — «ألا ترون الحق يعمل به» lacks the negative the sense calls for; reading taken: "[not]" bracketed
+- 2026-12-23 · ledger · S11.77.08 — Zaynab bint ʿAqīl called al-Ḥusayn's sister; reading taken: as printed, flagged
+- 2026-12-23 · ledger · S11.78.01–03 — where al-Ḥusayn's sayings end before ʿAbd al-Malik's letter; reading taken: the letter is a separate statement
+- 2026-12-23 · ledger · S11.81.04 — three daughters counted, two named; reading taken: as printed
+- 2026-12-23 · ledger · S11.81.05 — «قيل الحسين…» looks like «قتل»; reading taken: as printed, not to be used in a note
