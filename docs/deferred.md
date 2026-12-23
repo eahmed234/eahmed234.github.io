@@ -1156,3 +1156,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Bilāl b. Rabāḥ
 - 2026-12-23 · rewrite · S8.475.14 — whether the man some commentators take for Bilāl is Bilāl or Abū Bakrah, the passage having no clear antecedent; reading taken: left out of the note
 - 2026-12-23 · verify · B10.104.04 — what Ibn Kathīr's «والأول أصح» refers to (Damascus, or also the year 18); reading taken: the place only
+
+## Salmān al-Fārisī
+- 2026-12-23 · ledger · I3.119.20 — the print has «أبو ربيعة الإيادي، عن أبي بريدة»; reading taken: Abū Buraydah, as printed
+- 2026-12-23 · ledger · I3.119.21 — the print has «سلمان بن المغيرة», possibly a slip for «سليمان»; reading taken: Salmān b. al-Mughīrah, as printed
