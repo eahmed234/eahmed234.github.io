@@ -1076,3 +1076,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Budayl b. Warqāʾ al-Khuzāʿī
 - 2026-12-23 · ledger · I1.408.01 — «جري» in the nasab is printed without vowels; reading taken: Jurayy
 - 2026-12-23 · ledger · I1.408.05 — the Bishr who said Budayl died before the Prophet ﷺ is not identified; reading taken: "Bishr", nothing added
+- 2026-12-23 · ledger · S5.203.01 — the print has «ورقاء الخزاعي» as leading the party to the Prophet ﷺ; reading taken: as printed, not identified with Budayl
+- 2026-12-23 · ledger · S5.204.01 — Muḥammad b. ʿUmar's report that Budayl did not leave Makkah until Marr al-Ẓahrān stands against the reports that he came to the Prophet ﷺ after the attack on Khuzāʿah; reading taken: both reported, with his verdict
