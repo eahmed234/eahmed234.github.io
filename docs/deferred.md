@@ -1556,3 +1556,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · K3753.02 — the report does not name the daughter's son; reading taken: Ibn ʿUmar's words quoted beside the *rayḥānah* saying, with *al-Iṣābah* 2:68 for whom it refers to
 - 2026-12-23 · rewrite · S11.71.02 — day of birth (five nights of Shaʿbān); reading taken: given in the body, month and year only in the infobox
 - 2026-12-23 · verify · S11.56.02 — «وكنى الحسن أبا محمد، والحسين أبا عبد الله» does not clearly say who gave the kunyahs; reading taken: "al-Ḥusayn was given the kunyah", no giver named
+- 2026-12-23 · verify · I2.68.01 — «وليس بشيء» after «وقيل سنة ست وقيل سنة سبع» could reject year 7 alone or both; reading taken: Ibn Ḥajar rejects both
