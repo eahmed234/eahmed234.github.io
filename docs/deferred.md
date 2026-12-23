@@ -1054,3 +1054,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S1.336.01 — across 1:335–336 it is not clear who "added" that fifty days is the best known view; reading taken: al-Masʿūdī and al-Suhaylī graded it sound, the addition not given
 - 2026-12-23 · rewrite · S1.222.03 — «يقوده»: who leads whom is not clear; reading taken: ʿAbd al-Muṭṭalib looked out "with Abū Masʿūd"
 - 2026-12-23 · verify · S1.218.09 — the print has «وبثها في الحرام» where al-Ḥaram appears meant; reading taken: "let them loose in the Ḥaram"
+
+## ʿĀm al-Ḥuzn
+- 2026-12-23 · rewrite · S2.436.08, S2.436.13 — the reports of the throttling and the camel's afterbirth stand in the chapter on harms after Abū Ṭālib's death but give no date; reading taken: "reported among the harms he met after his uncle's death"
+- 2026-12-23 · rewrite · S2.431.08, S2.431.02 — «الحافظ» without a name; reading taken: Ibn Ḥajar, as at S2.432.02
+- 2026-12-23 · rewrite · S2.429.08 — the name "Year of Grief" is the note's title; no ledgered page prints «عام الحزن»; reading taken: title kept, no claim of who named it
