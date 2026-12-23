@@ -41,7 +41,7 @@ The men carried their provisions on their necks.[^bukh2983] When these ran out o
 
 When Jābir was asked what use one date was, he answered that they had felt its loss when the dates ran out.[^bukh2483] They would suck the date as an infant sucks and drink water after it, and it sufficed them for the day until night.[^musl1935] One day the dates fell one short, and a man was passed over; his companions testified that he had not been given his share, and it was given to him.[^s6.176]
 
-They beat down leaves with their sticks, moistened them with water and ate them.[^musl1935] In another report they beat them down with their bows, and the corners of their mouths became ulcerated, so that the corner of a man's mouth was like a camel's lip.[^s6.176] The hunger was so severe that the army was named the army of *al-Khabaṭ*.[^bukh4361] One of them said that if they had met an enemy, hardship would have left them unable to move against him.[^s6.176]
+They beat down leaves with their sticks, moistened them with water and ate them.[^musl1935] In another report they beat them down with their bows, and the corners of their mouths became ulcerated.[^s6.176] A further account adds that the corner of a man's mouth came to be like a camel's lip.[^s6.176] The hunger was so severe that the army was named the army of *al-Khabaṭ*.[^bukh4361] One of them said that if they had met an enemy, hardship would have left them unable to move against him.[^s6.176]
 
 ## Qays b. Saʿd and the camels
 
@@ -87,7 +87,7 @@ The reports say that they ate from the creature for half a month,[^bukh4362] for
 
 ### The Prophet's ﷺ share
 
-In another report the Prophet ﷺ said that, if they knew they would reach it before it turned rank, they would have liked to have some of it with them.[^s6.178] This is reconciled with his eating of it: he said so either wishing for more after receiving some, or before any was brought, and what they had brought had not spoiled, so he ate of it.[^s6.180]
+In another report the Prophet ﷺ said, "If we knew that we would reach it before it turned rank, we would have liked to have some of it with us."[^s6.178] This is reconciled with his eating of it: he said so either wishing for more after receiving some, or before any was brought, and what they had brought had not spoiled, so he ate of it.[^s6.180]
 
 ### A related report in Muslim
 
