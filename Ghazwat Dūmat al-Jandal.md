@@ -4,67 +4,58 @@ arabic: غزوة دومة الجندل
 aliases:
   - Ghazwat Dumat al-Jandal
   - Expedition of Dumat al-Jandal
-  - March to the Syrian Border
 type: event
 tags:
   - event
   - ghazwah
   - syria
-  - ghatafan
-  - 5-ah
   - unverified
-date_hijri: Rabīʿ al-Awwal / Rabīʿ al-Ākhir 5 AH (August–September 626 CE)
-location: "Dūmat al-Jandal (northern frontier towards Syria)"
+location: "[[Dūmat al-Jandal]]"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
-commanders_enemy: "Tribal bandits of Dūmat al-Jandal (fled into wilderness)"
-guide: "Madhkūr al-ʿUdhrī ﵁"
-deputy_in_medina: "Sibāʿ b. ʿUrfuṭah al-Ghifārī ﵁"
-strength_muslim: "1,000 warriors (*Subul al-Hudā*, 4:342)"
-strength_enemy: "Massed regional tribesmen and bandits"
-casualties_muslim: 0
-casualties_enemy: "0 (fled; herds and flocks captured)"
-duration: "Departed late Rabīʿ al-Awwal, returned 20 Rabīʿ al-Ākhir (*Subul al-Hudā*, 4:342)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 342–343)"
+deputy_in_medina: "Sibāʿ b. ʿUrfuṭah al-Ghifārī"
+strength_muslim: 1,000
+booty: Camels
+outcome: "The people of Dūmat al-Jandal scattered"
+primary_source: "[[Subul al-Hudā war-Rashād]] (4:342–343)"
 ---
 
 # Ghazwat Dūmat al-Jandal (غزوة دومة الجندل)
-*The Northern Imperial Demonstration — The Night Marches of 1,000 Warriors, The Guide Madhkūr, and The Striking of Awe into Caesar*
+*The march of a thousand towards the nearest part of al-Shām*
 
-## 1. Strategic Context & Geopolitical Rationale
-In Rabīʿ al-Awwal 5 AH, intelligence reached Madīnah that a large congregation of hostile tribes had assembled at **Dūmat al-Jandal**—a strategic commercial crossroads five nights south of Damascus, marking the gateway to southern Syria (*adnā al-Shām*) (*Subul al-Hudā*, 4:342). 
+The expedition of Dūmat al-Jandal was led by [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ with a thousand of his Companions against [[Dūmat al-Jandal]], a town five nights from Damascus. He wished to draw near to al-Shām, and had been told of a large gathering there that wronged passers-by. Its people scattered, and he returned to [[al-Madīnah al-Munawwarah|Madīnah]] on the twentieth of Rabīʿ al-Ākhir.[^s4.342]
 
-These desert forces were extorting passing merchant caravans, plundering travelers, and actively preparing an advance toward Madīnah (*Subul al-Hudā*, 4:342). 
+## Cause
 
-Recognizing that northern Arabia was critical to securing the perimeter of the Islamic state, the Messenger of Allāh ﷺ resolved upon a grand strategic march. Biographers note that a major motivation was to project power toward the Byzantine sphere:
-> «أَرَادَ أَنْ يَدْنُوَ إِلَى أَدْنَى الشَّامِ، وَقِيلَ لَهُ: إِنَّهَا طَرَفٌ مِنْ أَفْوَاهِ الشَّامِ، فَلَوْ دَنَوْتَ لَهَا لَكَانَ ذَلِكَ مِمَّا يُفْزِعُ قَيْصَرَ»
-> *"He resolved to advance toward the Syrian frontier, for it was said to him: 'It is a gateway to the portals of Syria, and if you approach it, it will strike terror into Caesar!'”* (*Subul al-Hudā*, 4:342).
+The Prophet ﷺ wished to draw near to the nearest part of al-Shām, meaning the part closest to Madīnah. It was said to him that Dūmat al-Jandal was one of the entrances to al-Shām, and that drawing near to it would alarm Caesar. He was also told that a large gathering was there, that they wronged whoever passed by them, and that they wanted to draw near to Madīnah.[^s4.342]
 
-## 2. Mobilization & Night-March Tactics
-The Prophet ﷺ appointed **Sibāʿ b. ʿUrfuṭah al-Ghifārī** ﵁ as his deputy governor over Madīnah (*Subul al-Hudā*, 4:342). 
+## The march
 
-He mobilized an army of one thousand (1,000) Muslim warriors (*Subul al-Hudā*, 4:342). To ensure absolute operational surprise across hundreds of miles of open northern desert, the Prophet ﷺ employed rigorous infiltration tactics:
-> «فَكَانَ يَسِيرُ اللَّيْلَ وَيَكْمُنُ النَّهَارَ»
-> *"He would march by night and conceal his forces by day."* (*Subul al-Hudā*, 4:342).
+The Prophet ﷺ called the people out, left Sibāʿ b. ʿUrfuṭah al-Ghifārī as his deputy over Madīnah, and set out with a thousand of his Companions. He marched by night and lay hidden by day. His guide was a man of Banū ʿUdhrah named Madhkūr ﵁, an expert who knew the hidden paths of the desert. The Prophet ﷺ pressed on with haste, turning aside from their road.[^s4.342]
 
-He enlisted an expert desert navigator from Banū ʿUdhrah named **Madhkūr** ﵁—a master tracker skilled in desert ways (*hādikh khirrīt*) (*Subul al-Hudā*, 4:342). Madhkūr guided the army off the beaten caravan tracks (*nakaba ʿan ṭarīqihim*), marching with maximum speed across untrodden defiles.
+As he drew near Dūmat al-Jandal, Madhkūr told him that the people's herds were grazing close by and asked him to wait while he scouted. He went out alone, found the tracks of the camels and the sheep or goats, and came back knowing where they were.[^s4.342]
 
-## 3. The Raid on Dūmat al-Jandal
-As the army closed within striking distance of Dūmat al-Jandal, Madhkūr rode forward alone as a scout (*ṭalīʿah*) (*Subul al-Hudā*, 4:342). He discovered the grazing tracks of the enemy's cattle, sheep, and camels while their owners were unaware (*Subul al-Hudā*, 4:342).
+## At Dūmat al-Jandal
 
-Madhkūr returned to the Prophet ﷺ with exact coordinates. The Prophet ﷺ launched a rapid dawn assault, capturing their livestock and herdsmen (*Subul al-Hudā*, 4:342). The armed population of Dūmat al-Jandal panicked at the sudden emergence of a Madīnan army in their distant northern redoubt and scattered into the deep desert (*Subul al-Hudā*, 4:342).
+The Prophet ﷺ marched until he fell upon their livestock and herdsmen, and took some of the livestock. The rest fled, and the people of Dūmat al-Jandal scattered. He halted in their open ground, found no one there and stayed some days. He sent out raiding parties, and each came back with camels without having met anyone.[^s4.342]
 
-The Prophet ﷺ encamped in their main settlement for several days (*Subul al-Hudā*, 4:342). He dispatched search parties (*sarāyā*) in all directions; each returned with herds without meeting military resistance (*Subul al-Hudā*, 4:342). **[[Muḥammad b. Maslamah]]** ﵁ captured a solitary local inhabitant who explained: *“They fled yesterday as soon as they heard you seized their herds!”* The Prophet ﷺ presented Islam to him, and he embraced the faith (*Subul al-Hudā*, 4:342).
+[[Muḥammad b. Maslamah]] ﵁, however, seized one of their men and brought him to the Prophet ﷺ. Asked about his companions, the man said that they had fled the day before, on hearing that the Prophet ﷺ had taken their camels. The Prophet ﷺ put Islam to him over some days, and he accepted it.[^s4.342]
 
-## 4. Truce with Ghaṭafān & Return to Madīnah
-On the return journey, the Prophet ﷺ entered into a diplomatic grazing agreement (*muwādaʿah*) with ʿUyaynah b. Ḥiṣn al-Fazārī, allowing the famine-stricken herds of Banū Fazārah to graze at Taghlamīn down to al-Marāḍ (thirty-six miles from Madīnah) (*Subul al-Hudā*, 4:342–343).
+## Return
 
-The Prophet ﷺ reentered Madīnah on the 20th of Rabīʿ al-Ākhir 5 AH, having completed a massive desert sweep without a single Muslim casualty (*Subul al-Hudā*, 4:342).
+The Prophet ﷺ returned to Madīnah on the twentieth of Rabīʿ al-Ākhir. On the way he made a truce with ʿUyaynah b. Ḥiṣn al-Fazārī, whose own country was stricken by drought, allowing him to graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] Taghlamīn is a place among Banū Fazārah, and al-Marāḍ a place or valley thirty-six miles from Madīnah.[^s4.343]
 
-> [!NOTE]
-> **Distinction from Sariyyat Dūmat al-Jandal (6 AH)**:
-> This campaign (*Ghazwat Dūmat al-Jandal*, 5 AH) was led by the Prophet ﷺ in person with 1,000 men. It is distinct from the later **[[Sariyyat Dūmat al-Jandal]]** (Shaʿbān 6 AH), which was commanded by **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁, during which the Christian king al-Aṣbagh b. ʿAmr al-Kalbī embraced Islam (*Subul al-Hudā*, 6:94).
+## Date
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 342–343 (al-Bāb al-Sābiʿ ʿAshar fī Ghazwat Dūmat al-Jandal).
-2. *Ibn Saʿd*, *al-Ṭabaqāt al-Kubrā*, Ghazwat Dūmat al-Jandal.
+The year of the expedition is not given in its account, nor the month of departure.[^s4.342] In one list of the Prophet's ﷺ expeditions it comes after [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] and before [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], though some ḥadīth scholars order parts of that list differently.[^s4.8]
+
+A later expedition (*sariyyah*) to the same town, the [[Sariyyat Dūmat al-Jandal]] under [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, took place in Shaʿbān of the year 6.[^s6.93]
+
+## References
+
+- *[[Subul al-Hudā war-Rashād]]*, al-Ṣāliḥī.
+
+[^s4.8]: *Subul al-Hudā*, 4:8.
+[^s4.342]: *Subul al-Hudā*, 4:342.
+[^s4.343]: *Subul al-Hudā*, 4:343.
+[^s6.93]: *Subul al-Hudā*, 6:93.

@@ -69,7 +69,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 - [[Maʾsāt Biʾr Maʿūnah]] (4 AH) — *Massacre of the 70 Reciters & Qunūt al-Nāzilah*
 - [[Ghazwat Banī al-Naḍīr]] (4 AH) — *Siege & Expulsion (Sūrat al-Ḥashr)*
 - [[Ghazwat Badr al-Mawʿid]] (4 AH) — *The Rendezvous of Honor & Fulfillment of Sūrat Āl ʿImrān*
-- [[Ghazwat Dūmat al-Jandal]] (Rabīʿ 5 AH) — *The Preemptive March of 1,000 Warriors to the Syrian Border*
+- [[Ghazwat Dūmat al-Jandal]] — *The March of a Thousand towards the Nearest Part of al-Shām*
 - [[Ghazwat al-Khandaq]] (5 AH) — *Battle of the Trench (The Grand Confederate Siege)*
 - [[Ghazwat Banī Qurayẓah]] (5 AH) — *Judgment of Saʿd b. Muʿādh on Wartime Treason*
 - [[Ghazwat Banī al-Muṣṭaliq]] (5/6 AH) — *The Expedition of al-Muraysīʿ & Sūrat al-Munāfiqūn*
