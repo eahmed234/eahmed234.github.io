@@ -40,7 +40,7 @@ The Prophet ﷺ celebrated the spiritual weight of the Stone in relation to the 
 ### The Proclamation of Ḥilf al-Fuḍūl
 Before the advent of Islam, when an influential chieftain of Banū Sahm defrauded an incoming merchant from the Yemeni tribe of Zabīd, the oppressed merchant climbed to the summit of Mount Abū Qubays at sunrise and recited stirring poetic verses summoning the noble conscience of the descendants of Fihr (*Subul al-Hudā*, 2:154). 
 
-His cry from the heights of Abū Qubays stirred the noble houses of Quraysh—led by Banū Hāshim, Banū al-Muṭṭalib, and Banū Zuhrah—to assemble at the residence of ʿAbdullāh b. Judʿān and ratify the historic justice alliance, **[[Ḥilf al-Fuḍūl]]**, which the Prophet ﷺ attended in his youth (*Subul al-Hudā*, 2:154).
+His cry from the heights of Abū Qubays stirred the noble houses of Quraysh—led by Banū Hāshim, Banū Zuhrah, and Banū Taym—to assemble at the residence of ʿAbdullāh b. Judʿān and ratify the historic justice alliance, **[[Ḥilf al-Fuḍūl]]**, which the Prophet ﷺ attended in his youth (*Subul al-Hudā*, 2:154).
 
 ### The Miracle of the Splitting of the Moon (*Inshiqāq al-Qamar*)
 When the leaders of Quraysh gathered around the Prophet ﷺ demanding a celestial proof of his divine messengership, Allāh caused the moon to split into two distinct parts (*Subul al-Hudā*, 9:430). 
