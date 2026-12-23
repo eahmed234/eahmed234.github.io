@@ -863,3 +863,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.208.03 — «فكأن النبي … يسميه» is probably a misprint for «فكان»; reading taken: "the Prophet ﷺ would call him"
 - 2026-12-22 · ledger · S6.208.06 — «ابنا الحارث بن جشم» against «من بني جشم» at 6:206; reading taken: each as printed on its page, a note follows 6:206
 - 2026-12-22 · rewrite · S5.333.22–S5.334.08 — Rabīʿah b. Rufayʿ's killing of Durayd is told in the Ḥunayn narrative and is not tied there to Abū ʿĀmir's force (K 4323 names no killer); reading taken: reported as the account of Ḥunayn, without reconciling
+
+## Sariyyat al-Quraṭāʾ
+- 2026-12-22 · ledger · S6.71.03 — the print has «محمد بن عمر بن جعفر بن محمود», perhaps «عن جعفر»; reading taken: as printed, no transmitter beyond Muḥammad b. Maslamah to be named in a note
+- 2026-12-22 · ledger · S6.72.08 — «خليلك أخذتني» is probably a misprint for «خيلك»; reading taken: as printed, the word not to be quoted in a note
+- 2026-12-22 · ledger · S6.73.07 — the gharīb heads the name «خزمة» (with a diminutive reading reported) against «الحارث بن خزيمة» in the narrative; reading taken: al-Ḥārith b. Khuzaymah, as in the narrative
+- 2026-12-22 · ledger · S6.73.12 — the gharīb glosses Muḥārib as a clan of Quraysh and of ʿAbd al-Qays; reading taken: not applied to the Muḥārib met at al-Sharabbah
+- 2026-12-22 · ledger · S6.74.05 — al-Yamāmah glossed as a city in al-Yaman; reading taken: as printed
