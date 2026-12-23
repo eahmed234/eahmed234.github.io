@@ -2,6 +2,27 @@
 title: "ʿAbd al-Raḥmān b. Abī Bakr"
 arabic: "عبد الرحمن بن أبي بكر"
 type: person
+kunya: "Abū Muḥammad; also given as Abū ʿAbd Allāh or Abū ʿUthmān"
+nisbah: "al-Qurashī al-Taymī"
+father: "[[Abū Bakr al-Ṣiddīq]]"
+mother: "Umm Rūmān"
+siblings:
+  - "[[ʿĀʾishah bint Abī Bakr]]"
+  - "Muḥammad b. Abī Bakr"
+spouses:
+  - "Qurībah, sister of [[Umm Salamah]]"
+  - "Laylā bint al-Jūdī"
+children:
+  - "ʿAbdullāh"
+  - "Umm Ḥakīm"
+  - "Ḥafṣah"
+  - "Muḥammad (Abū ʿAtīq)"
+  - "Asmāʾ"
+death_hijri: "53, 54, 55, 56 or 58"
+burial: "[[Makkah al-Mukarramah|Makkah]]"
+battles:
+  - "al-Yamāmah"
+  - "al-Jamal"
 tags:
   - person
   - sahabi
@@ -13,68 +34,122 @@ aliases:
   - "عبد الرحمن بن أبي بكر"
   - Abū Muḥammad
   - Abū ʿAbd Allāh
-primary_source: "*al-Iṣābah*, 4:274–276; *Subul al-Hudā*, 8:27, 484; 9:491; 12:247, 261–262"
+primary_source: "*al-Iṣābah*, 4:274–276"
 ---
 
 # ʿAbd al-Raḥmān b. Abī Bakr (عبد الرحمن بن أبي بكر)
-*Bikr Walad al-Ṣiddīq, Rāmī al-Muslimīn yawm al-Yamāmah, Rāwī Ākhir Aḥwāl al-Nabiyy ﷺ ﵁*
 
-## 1. Lineage, Household & Kinship
+*Son of Abū Bakr al-Ṣiddīq and brother of ʿĀʾishah*
 
-**ʿAbd al-Raḥmān b. Abī Bakr** ﵁ was a prominent member of the Banū Taym clan of [[Quraysh]]:
-- **Ancestral Lineage**: ʿAbd al-Raḥmān b. ʿAbd Allāh (Abū Bakr al-Ṣiddīq) b. ʿUthmān (Abū Quḥāfah) b. ʿĀmir b. ʿAmr b. Kaʿb b. Saʿd b. Taym b. Murrah al-Qurashī al-Taymī (*al-Iṣābah*, 4:274, entry 5167).
-- **Maternal Descent**: His mother was Umm Rūmān bint ʿĀmir b. ʿUwaymir of Banū Kinānah, making him the full brother of the Mother of the Believers **[[ʿĀʾishah bint Abī Bakr]]** ﵂ (*al-Iṣābah*, 4:274).
-- **Eldest Son of al-Ṣiddīq**: He was the eldest born son of **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*asannu waladi Abī Bakr*, *al-Iṣābah*, 4:274).
-- **Kunya & Names**: His kunya was recorded as Abū Muḥammad, Abū ʿAbd Allāh, or Abū ʿUthmān (*al-Iṣābah*, 4:274). Prior to Islam, his name was ʿAbd al-Kaʿbah (or ʿAbd al-ʿUzzā), but the Prophet ﷺ changed it to ʿAbd al-Raḥmān (*al-Iṣābah*, 4:274).
-- **Marriage to Laylā bint al-Jūdī**: During a pre-Islamic trade journey to Syria, he saw Laylā bint al-Jūdī, daughter of the Ghassānid ruler of Damascus, and became captivated by her beauty, composing passionate verses (*al-Iṣābah*, 4:275). When Damascus was later liberated during the caliphate of ʿUmar b. al-Khaṭṭāb ﵁, ʿUmar recalled ʿAbd al-Raḥmān's poetry and instructed the Muslim commander to grant her to him as part of his share (*al-Iṣābah*, 4:275). He favored her deeply above all his household, prompting counsel from his sister ʿĀʾishah (*al-Iṣābah*, 4:275).
+**ʿAbd al-Raḥmān b. Abī Bakr** b. Abī Quḥāfah al-Qurashī al-Taymī ﵁ was a son of [[Abū Bakr al-Ṣiddīq]] ﵁. He became a Muslim later than the people of his house, killed seven leading men of the enemy at al-Yamāmah, and refused to give allegiance to Yazīd b. Muʿāwiyah as his father's successor.[^i4.274][^i4.275][^i4.276]
 
-## 2. Conversion & Moral Integrity
+## Name and family
 
-Unlike the rest of the household of Abū Bakr al-Ṣiddīq, ʿAbd al-Raḥmān did not accept Islam early and did not join the initial Hijrah to Madīnah (*al-Iṣābah*, 4:274). Being a formidable warrior among the Quraysh, he fought on the side of the polytheists at the Battle of Badr (*al-Iṣābah*, 4:274).
+His kunyah was Abū Muḥammad; it is also given as Abū ʿAbd Allāh or Abū ʿUthmān, and the name ʿAbd al-ʿUzzā is also reported of him. He had been called ʿAbd al-Kaʿbah, and the Prophet ﷺ changed his name.[^i4.274] His mother was Umm Rūmān bint ʿĀmir b. ʿUwaymir of [[Banū Kinānah]], who was also the mother of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^i4.274][^i8.391] It is said that he was the eldest of Abū Bakr's children.[^i4.274]
 
-He embraced Islam during the period of the Truce of Ḥudaybiyah prior to the Conquest of Makkah (or at the Conquest), and his adherence to Islam was exemplary (*aslama wa-ḥasuna islāmuh*, *al-Iṣābah*, 4:274). He was universally celebrated for unflinching truthfulness; the eminent jurist Saʿīd b. al-Musayyib attested:
-> «وكان عبد الرحمن بن أبي بكر لم يجرب عليه كذبة قط»
-> *"And a lie was never experienced from ʿAbd al-Raḥmān b. Abī Bakr at any time."* (*al-Iṣābah*, 4:275).
+## Before Islam
 
-## 3. Roles in the Prophetic Era & Final Sickness
+It is said that he was at [[Ghazwat Badr al-Kubrā|Badr]] with the polytheists.[^i4.274] He is also reported to have come out for single combat on their side on the days of Badr and [[Ghazwat Uḥud|Uḥud]]. His father Abū Bakr stepped forward to him, and the Messenger of Allāh ﷺ said to Abū Bakr: "Let us keep the benefit of you."[^b11.328]
 
-ʿAbd al-Raḥmān served alongside the Prophet ﷺ in subsequent expeditions and witnessed great miracles:
-- **Multiplication of Food**: He narrated the famous incident in which over three hundred Companions were traveling with the Messenger of Allāh ﷺ and were abundantly fed from a single portion of dough and slaughtered sheep until all were satisfied (*Subul al-Hudā*, 9:491).
-- **The Farewell Pilgrimage (Ḥajjat al-Wadāʿ)**: When his sister ʿĀʾishah ﵂ desired to perform an individual ʿumrah after the Hajj rites, the Prophet ﷺ instructed ʿAbd al-Raḥmān to mount behind her on a camel and escort her to al-Tanʿīm so she could enter ihrām (*Subul al-Hudā*, 8:484).
-- **The Document of Succession**: In the Prophet's final illness, the Messenger of Allāh ﷺ initially called upon ʿAbd al-Raḥmān:
-  > «لما ثقل رسول الله صلى الله عليه وآله وسلم قال لعبد الرحمن بن أبي بكر: ائتني بكتف أو لوح أكتب لأبي بكر كتابا لا يختلف عليه، فلما ذهب عبد الرحمن ليقوم قال: يأبى الله والمؤمنون أن يختلف عليك يا أبا بكر»
-  > *"When the Messenger of Allāh ﷺ grew heavy with illness, he said to ʿAbd al-Raḥmān b. Abī Bakr: 'Bring me a shoulder-blade or tablet that I may write for Abū Bakr a document concerning which none shall differ.' When ʿAbd al-Raḥmān arose to fetch it, the Prophet ﷺ said: 'Allāh and the believers refuse that any should differ regarding you, O Abū Bakr!'"* (*Subul al-Hudā*, 12:247).
-- **The Prophetic Siwāk at Death**: As the Prophet ﷺ was in his final moments resting against ʿĀʾishah's chest, ʿAbd al-Raḥmān entered holding a fresh green tooth-stick (*siwāk*):
-  > «فدخل عليّ عبد الرحمن وبيده سواك... فرأيته ينظر إليه، فعرفت أنه يحب السواك فقلت: آخذه لك، فأشار برأسه أي نعم فقضمته ثم مضغته ونقضته فأخذه، فاستنّ به أحسن ما كان مستتنا»
-  > *"ʿAbd al-Raḥmān entered upon me holding a siwāk... I saw the Prophet ﷺ looking toward it, and I knew he loved the tooth-stick. I asked: 'Shall I take it for you?' He nodded his head in assent. So I took it, clipped its end, chewed it to soften it, and handed it to him, and he brushed his teeth with it in the most excellent manner."* (*Subul al-Hudā*, 12:261–262).
+## Islam and emigration
 
-## 4. Archery & Heroism at al-Yamāmah
+His acceptance of Islam was delayed until the days of the truce, when he became a Muslim, and his Islam was good.[^i4.274] He emigrated before the [[Fatḥ Makkah|Conquest of Makkah]],[^b11.329] going out to the Prophet ﷺ in [[al-Madīnah al-Munawwarah|Madīnah]] among some young men of [[Quraysh]].[^i4.274][^i8.393]
 
-ʿAbd al-Raḥmān was renowned as an exceptional marksman and valiant warrior (*kāna shujāʿan rāmiyan ḥasan al-ramy*, *al-Iṣābah*, 4:275).
+## With the Prophet ﷺ
 
-During the Riddah Wars under Caliph Abū Bakr at the **[[Battle of al-Yamāmah]]**, he personally felled seven prominent commanders among the apostate legions (*al-Iṣābah*, 4:275). Foremost among them was Muḥakkam al-Yamāmah (Muḥakkam b. al-Ṭufayl), the chief military commander of Musaylimah al-Kadhdhāb:
-- Muḥakkam was rallying his fighters through a breach in the fortress wall when ʿAbd al-Raḥmān took aim and shot an arrow directly into his throat (*aṣāba naḥrah*), killing him on the spot (*al-Iṣābah*, 4:275).
-- The fall of Muḥakkam broke the defenders' spirit, and the Muslim forces poured through that very breach to overwhelm the fortress (*al-Iṣābah*, 4:275).
+The Messenger of Allāh ﷺ allotted him forty *wasq* every year from [[Khaybar]].[^b11.329]
 
-## 5. Defense of the Shūrā & Death
+He related that the people of the [[Ahl al-Ṣuffah|Ṣuffah]] were poor, and that the Prophet ﷺ told whoever had food for two to take a third with him. Abū Bakr brought three home, while the Prophet ﷺ took ten.[^bukh602] Abū Bakr used to talk with the Prophet ﷺ at night, and he went off, telling ʿAbd al-Raḥmān to look after the guests. They would not eat until the master of the house came. When Abū Bakr returned, ʿAbd al-Raḥmān kept out of his way until his father adjured him to come.[^musl2057] When they ate, the food grew from beneath each morsel they took, and after they had eaten their fill there was more than before. Abū Bakr carried it to the Prophet ﷺ, and in the morning a large company ate from it.[^bukh602]
 
-During the caliphate of Muʿāwiyah b. Abī Sufyān, when the governor of Madīnah Marwān b. al-Ḥakam stood upon the pulpit demanding allegiance for Yazīd and claiming it was the precedent (*sunnah*) of Abū Bakr and ʿUmar, ʿAbd al-Raḥmān stood up in fearless opposition (*al-Iṣābah*, 4:275–276):
-> «فقال مروان: سنة أبي بكر وعمر. فقال عبد الرحمن: سنة هرقل وقيصر!... أهرقلية كلما مات قيصر كان قيصر مكانه؟ لا نفعل والله أبدا»
-> *"Marwān said: 'It is the tradition of Abū Bakr and ʿUmar!' ʿAbd al-Raḥmān retorted: 'Rather, it is the tradition of Heraclius and Caesar!... Is it an empire of Heraclius, where whenever a Caesar dies another Caesar takes his place? By Allāh, we shall never do so!'"* (*al-Iṣābah*, 4:276).
+He also related that he was among a hundred and thirty men with the Prophet ﷺ when one of them was found to have about a *ṣāʿ* of food, which was kneaded. A tall polytheist with dishevelled hair came driving sheep, and the Prophet ﷺ bought one. He cut a piece of its liver for every one of the hundred and thirty. All ate their fill, food remained in the two bowls, and they loaded it on the camel.[^bukh2618]
 
-When Muʿāwiyah subsequently sent him one hundred thousand dirhams in an attempt to soften his resistance, ʿAbd al-Raḥmān rejected the sum outright, declaring:
-> «لا أبيع ديني بدنياي»
-> *"I shall never sell my religion for my worldly gain!"* (*al-Iṣābah*, 4:276).
+At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ ordered him to take ʿĀʾishah up behind him and bring her to al-Tanʿīm so that she could perform ʿumrah.[^bukh1784] He carried her there on his camel.[^musl1211]
 
-### Demise & Burial
-ʿAbd al-Raḥmān left Madīnah for Makkah, and died suddenly in his sleep at a location ten miles outside Makkah (*al-Iṣābah*, 4:276). He was carried to Makkah and buried there (*al-Iṣābah*, 4:276).
+## The Prophet's ﷺ final illness
 
-When his sister ʿĀʾishah arrived in Makkah for pilgrimage, she visited his resting place, wept profoundly, and recited the elegiac verses of Mutammim b. Nuwayrah:
-> «وكنا كندماني جذيمة حقبة ... من الدهر حتى قيل لن يتصدعا»
-> *"And we were like the two drinking companions of Jadhīmah for an age of time, until it was said we would never be parted..."*
-She then said: *"Had I been present with you at your death, I would have buried you where you passed away, and I would not have wept over you."* (*al-Iṣābah*, 4:276).
+In his [[Wafāt al-Nabī|final illness]] the Prophet ﷺ told ʿĀʾishah: "Call Abū Bakr and your brother to me, that I may write a document."[^musl2387] In another report he said to ʿAbd al-Raḥmān: "Bring me a shoulder-blade or a tablet, that I may write for Abū Bakr a document over which there will be no disagreement about him."[^s12.247] ʿAbd al-Raḥmān himself related that the Prophet ﷺ asked for an inkwell and writing material, then said: "Allāh and the believers refuse all but Abū Bakr."[^s11.257]
+
+As the Prophet ﷺ lay resting against ʿĀʾishah's chest, ʿAbd al-Raḥmān came in with a fresh tooth-stick (*siwāk*) with which he was cleaning his teeth. The Prophet ﷺ fixed his gaze on it, and ʿĀʾishah took it, broke off its end, prepared it and gave it to him, and he cleaned his teeth with it.[^bukh4438]
+
+The Prophet ﷺ was wrapped in a Yamanī robe (*ḥullah*) belonging to ʿAbd al-Raḥmān, which was then removed from him.[^s12.326]
+
+## After the Prophet ﷺ
+
+### Al-Yamāmah and al-Shām
+
+He was brave and a good archer. At [[Ḥurūb al-Riddah|al-Yamāmah]] he killed seven of the enemy's leading men, among them Muḥakkam of al-Yamāmah. Muḥakkam was standing in a breach of the fortress; ʿAbd al-Raḥmān shot him in the upper chest and killed him, and the Muslims entered through the breach.[^i4.275] He was also present at the conquest of al-Shām, and was held in great esteem among the Muslims.[^b11.329]
+
+### The Camel and Egypt
+
+He was at the battle of the Camel with ʿĀʾishah, while his brother Muḥammad was with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i4.275] He went to Egypt with [[ʿAmr b. al-ʿĀṣ]] ﵁. When Muḥammad was seized there, ʿAbd al-Raḥmān asked ʿAmr: "Is my brother to be put to death as a captive?" ʿAmr sent word to Muʿāwiyah b. Ḥudayj to bring Muḥammad to him and not kill him, but Muʿāwiyah refused.[^b10.660]
+
+### The pledge to Yazīd
+
+Marwān, whom [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] had appointed over the Ḥijāz, preached and put forward Yazīd b. Muʿāwiyah to receive allegiance after his father. ʿAbd al-Raḥmān said something to him, Marwān ordered him seized, and he went into ʿĀʾishah's house. Marwān then said that he was the one about whom had been revealed the verse of [[al-Aḥqāf]], "And he who said to his parents: Fie on you both" (46:17). ʿĀʾishah answered from behind the curtain that Allāh had revealed nothing of the Qurʾān about their family except her exoneration.[^i4.275][^bukh4827] In a longer report, Marwān called the pledge the way of Abū Bakr and ʿUmar, and ʿAbd al-Raḥmān replied that it was the way of Heraclius and Caesar. ʿĀʾishah declared that ʿAbd al-Raḥmān was not the man meant by the verse, and that she could name him if she wished.[^i4.276]
+
+When Muʿāwiyah himself preached and called for the pledge, [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]], [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]] and ʿAbd al-Raḥmān spoke to him. ʿAbd al-Raḥmān said: "Is it the way of Heraclius, where whenever a Caesar dies a Caesar takes his place? By Allāh, we will never do it." Muʿāwiyah afterwards sent him a hundred thousand, which he returned, saying: "I will not sell my religion for my worldly life."[^i4.276]
+
+## Marriages and children
+
+He married Qurībah the younger, sister of [[Umm Salamah]] ﵂, and she bore him ʿAbdullāh, Umm Ḥakīm and Ḥafṣah. There was a harshness in him, and one day she told him that she had been warned against him. He put her affair in her own hands, but she said that she would choose no one over the son of al-Ṣiddīq, and they remained married.[^i8.286] His other children included Muḥammad, known as Abū ʿAtīq,[^i7.246] and Asmāʾ.[^i8.235]
+
+He had seen Laylā, daughter of al-Jūdī b. ʿAdī al-Ghassānī, on a trading journey to al-Shām before Damascus was conquered; her father was the commander of Damascus. He fell in love with her and composed verses about her.[^i4.275][^i8.309] When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ heard the poetry, he told the commander of the army to give her to ʿAbd al-Raḥmān if he captured her, and this was done. ʿAbd al-Raḥmān preferred her to his other women, and ʿĀʾishah's reproaches had no effect. Later he turned cold to her until she complained to ʿĀʾishah, who said that he had gone to excess both ways.[^i4.275] In the end he returned her to her family.[^i8.309]
+
+## Character and narration
+
+He was a righteous man with a playful side.[^i4.275] Saʿīd b. al-Musayyib said that he was never found to have told a single lie.[^i4.275]
+
+He narrated from the Prophet ﷺ, some of these reports being in the *Ṣaḥīḥ*, and from his father. Those who narrated from him include ʿAbdullāh, Ḥafṣah, his nephew al-Qāsim b. Muḥammad, Abū ʿUthmān al-Nahdī, ʿAbd al-Raḥmān b. Abī Laylā and ʿAmr b. Aws al-Thaqafī.[^i4.274][^i4.275]
+
+Once, when he made *wuḍūʾ* in ʿĀʾishah's presence, she told him to perform it fully, for she had heard the Messenger of Allāh ﷺ warn: "Woe to the heels from the Fire."[^musl240] When she was ill and unwilling to receive [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, ʿAbd al-Raḥmān told her that he was one of the righteous of her house and had come to visit her, and she let him in.[^s11.169]
+
+## Death
+
+He went out to [[Makkah al-Mukarramah|Makkah]] and died there before the pledge to Yazīd was completed. He died suddenly, in his sleep, at a place ten miles from Makkah, and was carried to the city and buried there.[^i4.276] According to another account he died at al-Ḥubshī, six miles (or, it is said, twelve) from Makkah, and men carried him on their shoulders until he was buried in the upper part of the city.[^b11.331] ʿĀʾishah freed slaves on his behalf.[^b11.331]
+
+When the news reached her, she went out on pilgrimage, stood at his grave and wept, and recited the verses of Mutammim b. Nuwayrah on his brother Mālik. She said: "Had I been with you, I would have buried you where you died, and I would not have wept over you."[^i4.276] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] saw a tent that she had pitched over the grave and ordered it removed, saying: "Only his deeds shade him."[^b11.331]
+
+## Disputed points
+
+**When he became a Muslim.** [[Ibn Saʿd]] places it during the truce of [[al-Ḥudaybiyah]],[^i8.393] and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] between [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and the Conquest.[^i8.393] It is also said that he accepted Islam only on the day of the Conquest.[^i4.274]
+
+**Why he did not emigrate with his father.** Abū al-Faraj attributes it to his youth. Ibn Ḥajar questions this and holds that it was by his own choice, since he had not entered Islam with the people of his house.[^i4.274]
+
+**Who gave him Laylā.** Ibn ʿAbd al-Barr names ʿUmar;[^i4.275] in a report from ʿUrwah b. al-Zubayr it was Abū Bakr.[^i8.309]
+
+**The year of his death.** Ibn Saʿd and others give 53 AH, as does Abū Nuʿaym; Yaḥyā b. Bukayr gives 54, and Ibn Ḥibbān 58. It is also said to have been 55 or 56. Abū Zurʿah al-Dimashqī places it in the year Muʿāwiyah came to Madīnah to take the pledge for Yazīd, a year before ʿĀʾishah died in 59. Al-Bukhārī says only that he died before ʿĀʾishah and after [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁.[^i4.276]
 
 ## References
 
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993.
-2. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995.
+1. *Ṣaḥīḥ al-Bukhārī*.
+2. *Ṣaḥīḥ Muslim*.
+3. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993.
+4. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995.
+5. Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*, ed. al-Turkī.
+
+[^bukh602]: *Ṣaḥīḥ al-Bukhārī*, no. 602.
+[^bukh1784]: *Ṣaḥīḥ al-Bukhārī*, no. 1784.
+[^bukh2618]: *Ṣaḥīḥ al-Bukhārī*, no. 2618.
+[^bukh4438]: *Ṣaḥīḥ al-Bukhārī*, no. 4438.
+[^bukh4827]: *Ṣaḥīḥ al-Bukhārī*, no. 4827.
+[^musl240]: *Ṣaḥīḥ Muslim*, no. 240.
+[^musl1211]: *Ṣaḥīḥ Muslim*, no. 1211.
+[^musl2057]: *Ṣaḥīḥ Muslim*, no. 2057.
+[^musl2387]: *Ṣaḥīḥ Muslim*, no. 2387.
+[^s11.169]: *Subul al-Hudā*, 11:169.
+[^s11.257]: *Subul al-Hudā*, 11:257, from al-Ṭabarānī.
+[^s12.247]: *Subul al-Hudā*, 12:247, from Aḥmad, from ʿĀʾishah.
+[^s12.326]: *Subul al-Hudā*, 12:326, from al-Bukhārī, Muslim and Abū Dāwūd.
+[^i4.274]: *al-Iṣābah*, no. 5167 (4:274).
+[^i4.275]: *al-Iṣābah*, no. 5167 (4:275).
+[^i4.276]: *al-Iṣābah*, no. 5167 (4:276).
+[^i7.246]: *al-Iṣābah*, 7:246.
+[^i8.235]: *al-Iṣābah*, 8:235.
+[^i8.286]: *al-Iṣābah*, 8:286, from Ibn Saʿd.
+[^i8.309]: *al-Iṣābah*, 8:309.
+[^i8.391]: *al-Iṣābah*, 8:391.
+[^i8.393]: *al-Iṣābah*, 8:393.
+[^b10.660]: *al-Bidāyah wa-l-Nihāyah*, 10:660.
+[^b11.328]: *al-Bidāyah wa-l-Nihāyah*, 11:328.
+[^b11.329]: *al-Bidāyah wa-l-Nihāyah*, 11:329.
+[^b11.331]: *al-Bidāyah wa-l-Nihāyah*, 11:331.

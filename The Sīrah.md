@@ -251,7 +251,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Abū Sufyān b. Ḥarb]] ﵁ — *Chieftain of Quraysh (Later Convert)*
 - [[al-Najāshī (Aṣḥamah)]] ﵁ — *Righteous Monarch of Abyssinia*
 - [[Zayd b. al-Khaṭṭāb]] ﵁ — *Elder brother of ʿUmar, veteran of Badr & standard-bearer at al-Yamāmah*
-- [[ʿAbd al-Raḥmān b. Abī Bakr]] ﵁ — *Eldest son of al-Ṣiddīq, hero of al-Yamāmah, and narrator of the Prophet's final illness*
+- [[ʿAbd al-Raḥmān b. Abī Bakr]] ﵁ — *Son of al-Ṣiddīq, who killed Muḥakkam at al-Yamāmah and refused the pledge to Yazīd*
 - [[ʿUtbah b. Ghazwān]] ﵁ — *Seventh convert to Islam, Badri veteran, conqueror and founder of Basra*
 - [[Sālim Mawlā Abī Ḥudhayfah]] ﵁ — *Master reciter of the Qurʾān, imam of the early Muhājirūn at Qubāʾ, and standard-bearer at al-Yamāmah*
 - [[ʿUkkāshah b. Miḥṣan]] ﵁ — *Promised Paradise without reckoning, hero of the wooden branch turned sword (al-ʿAwn) at Badr*
