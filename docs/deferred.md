@@ -795,3 +795,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.248.14 — the sermon is dated Saturday 10 Muḥarram 11, earlier than the order for the expedition (Monday, late Ṣafar); reading taken: the entry gives the date as printed; a note leaves the sermon undated
 - 2026-12-22 · ledger · S6.250.11 — «ونخلعهم», probably a misprint for «ونخلهم»; reading taken: palms not mentioned, only dwellings and tillage
 - 2026-12-22 · ledger · S6.251.05 — «فيها أبو بكر وعمرو» in Ibn Saʿd's report, perhaps «وعمر»; reading taken: only Abū Bakr is named
+- 2026-12-22 · verify · S6.250.13 — «وقتل قاتل أبيه», active or passive; reading taken: the killer was killed in the raid, no slayer named
+- 2026-12-22 · verify · S6.249.09 — «وعيناه تهملان» does not strictly say whose eyes; reading taken: the tears are not mentioned
