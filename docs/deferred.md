@@ -1588,3 +1588,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I5.457.06 — where Ismāʿīl's report ends and Ibn Ḥajar's narrative resumes; reading taken: the report ends after «ولم يكن لمالك ولد غير كعب» (I5.457.05), al-ʿAqabah onward stated with no speaker
 - 2026-12-23 · ledger · I5.457.15 — the print of the Daws verses has «تخبرنا», which looks doubtful; reading taken: "They tell us", as printed
 - 2026-12-23 · ledger · I5.457.21 — who says «ولم نجد له في حرب علي ومعاوية خبرا»; reading taken: no speaker named
+- 2026-12-23 · rewrite · S 4:207, 4:309 — three figures for his wounds at Uḥud (seventeen; twenty or twenty-odd; some ten-odd); reading taken: all three given, none preferred
+- 2026-12-23 · rewrite · S4.115.01 — his uncle is printed «قيس بن أبي بن كعب», where his own lineage has «أبي كعب»; reading taken: "Qays b. Ubayy b. Kaʿb b. al-Qayn", as printed
