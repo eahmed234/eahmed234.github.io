@@ -1435,3 +1435,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.121.11 — the narrator is printed «سويد بن شعبة» and then «صويد»; reading taken: both as printed, neither corrected
 - 2026-12-23 · ledger · I6.122.03 — «أبو سجلز» looks like a misprint; reading taken: as printed, Abū Sijlaz
 - 2026-12-23 · ledger · I6.122.09 — the sense of «أن لقد عرفت الحياء في عمر»; reading taken: rendered literally
+- 2026-12-23 · ledger · M2501.03 — the editor's note on the difficulty of the report (Umm Ḥabībah was already married to the Prophet ﷺ); reading taken: entered as taḥqīq; it bears on the offer of marriage, not on the request for Muʿāwiyah
+- 2026-12-23 · ledger · S11.390.06 — al-Haythamī and Ibn al-Jawzī reject the report of the consultation («قوي أمين»); reading taken: verdicts entered beside it (.06, .07); not to be used without them
+- 2026-12-23 · ledger · S11.392.01 — the death notice from al-Layth has no month and is garbled; reading taken: as printed
+- 2026-12-23 · ledger · B11.146.02 — al-Bidāyah puts his Islam on the day of the Conquest, al-Iṣābah relates earlier dates; reading taken: both entered as a khilāf
