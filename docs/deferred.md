@@ -1002,3 +1002,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.359.10 — whose verdict «وهو الثبت» is (al-Aswad b. ʿAbd Yaghūth as Khabbāb's tormentor); reading taken: stated as the established view, no holder named
 - 2026-12-23 · ledger · S2.360.11 — print «وسمية بن عمار», apparently «أم عمار»; reading taken: Sumayyah, no relationship taken from this word
 - 2026-12-23 · ledger · S2.361.04 — the tormented slave-girl is «جارية بني المؤمل بن حبيب» and, in Ḥassān's report, «جارية بني عمرو بن المؤمل»; reading taken: each as printed
+- 2026-12-23 · ledger · S2.372.11 — «وفي رواية مجاهد عمن روى» is an unclear chain; reading taken: Mujāhid from an unnamed narrator
+- 2026-12-23 · ledger · S2.377.12 — on which scribe of the document the Prophet ﷺ prayed; reading taken: no scribe named
+- 2026-12-23 · ledger · S2.379.05 — sense of «ما يدخل عليك أحد»; reading taken: rendered literally, not to be used
