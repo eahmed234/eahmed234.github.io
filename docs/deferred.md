@@ -1740,3 +1740,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.108.02 — «ابن عدي», «ابن أبي أوفى الأشعري» and «جابر بن أنس» among his narrators look like misprints; reading taken: names kept as printed
 - 2026-12-23 · ledger · I6.108.15 — the chain is printed «معمر، والزهري»; reading taken: "with a chain to Ibn Kaʿb b. Mālik"
 - 2026-12-23 · ledger · I6.109.08 — unclear whether «وهو قول الأكثر» refers to the year 18 alone or to "17 or 18"; reading taken: "17 or the one after it; that is the view of the majority"
+- 2026-12-23 · ledger · I5.38.04 — the preacher on the plague is printed «معاوية», though the sequel has Muʿādh answering; reading taken: no name given to the preacher
