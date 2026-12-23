@@ -39,6 +39,7 @@ Abū Isḥāq asked Zayd b. Arqam: what was the first campaign he (the Prophet �
 ### M957.01 · matn · plain
 > كان زيد يكبر على جنائزنا أربعا. وإنه كبر على جنازة خمسا. فسألته فقال: كان رسول الله صلى الله عليه وآله وسلم يكبرها
 ʿAbd al-Raḥmān b. Abī Laylā said: Zayd used to say four *takbīr*s over our funerals, and over one funeral he said five; I asked him, and he said: the Messenger of Allāh ﷺ used to say them.
+- note: the page names only «زيد», not which Zayd.
 
 ### M2408.01 · matn · plain
 > انطلقت أنا وحصين بن سبرة وعمر بن مسلم إلى زيد بن أرقم. فلما جلسنا إليه قال له حصين: لقد لقيت، يا زيد! خيرا كثيرا. رأيت رسول الله صلى الله عليه وآله وسلم. وسمعت حديثه. وغزوت معه. وصليت خلفه

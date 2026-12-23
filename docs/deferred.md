@@ -1532,3 +1532,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Zayd b. Arqam
 - 2026-12-23 · ledger · S4.10.01 — the page quotes «الحافظ» without saying who is meant, and has him say «تسع عشرة» after Zayd's answer; reading taken: unnamed, only the hedged remark that Zayd missed two campaigns, perhaps al-Abwāʾ and Buwāṭ
+- 2026-12-23 · fix · M 957 / M957.01 — the ḥadīth names only «زيد», and no page read says he is Zayd b. Arqam; reading taken: the report of the five takbīrs is left out of the note
