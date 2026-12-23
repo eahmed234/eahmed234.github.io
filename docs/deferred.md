@@ -1378,3 +1378,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S2.408.10 — «فاطمة بنت صفوان بن أمية» among the emigrants to al-Ḥabashah: the page does not say whether her father is this man; reading taken: she is not mentioned in the note
 - 2026-12-23 · rewrite · S11.360.01 — al-Ṣalṣal was sent to «صفوان بن أمية»: the page does not identify him; reading taken: not mentioned in the note
 - 2026-12-23 · verify · I8.380.01 — the wife of Ṣafwān who accepted Islam is Fākhitah bint al-Walīd here and Nājiyah bint al-Walīd at I 3:350; reading taken: both named, not reconciled
+
+## Anas b. Mālik
+- 2026-12-23 · ledger · I1.276.07 — «ببقله كان يجتنبها»: "avoid" as printed, perhaps «يجتنيها» "gather"; reading taken: the kunyah was for a herb of his, neither verb rendered
+- 2026-12-23 · ledger · I1.276.14 — the page does not mark where Abū al-ʿĀliyah's words end (I1.276.13–15); reading taken: the garden and the later life stated without naming a speaker
+- 2026-12-23 · ledger · I1.277.02 — «حضر أنس بن مالك سنة اثنتين وتسعين»: what he was present at is not said; reading taken: "was present with Anas" in 92, not stated as a death date
+- 2026-12-23 · ledger · I1.277.06 — «مائة سن وسنة», evidently «سنة»; reading taken: a hundred and one years
+- 2026-12-23 · ledger · I1.277.15 — «تلتثم», perhaps «تلتئم»; reading taken: the clouds gathering
+- 2026-12-23 · ledger · I1.278.02 — «وقال: لا نعلم …» names no speaker (evidently al-Ṭabarānī); reading taken: "He said"
