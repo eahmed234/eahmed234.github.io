@@ -819,3 +819,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · M3011.01, S6.176.14 — the passed-over man comes from the report "with the Messenger of Allāh ﷺ", which *Subul* 6:176 uses in this chapter; reading taken: told in the narrative, with the question of the report set out under "A related report in Muslim"
 - 2026-12-22 · rewrite · K2483.02, M1935.18 — «مزودي تمر» (two bags) against one *mizwad* in Muslim and *Subul* 6:180; reading taken: two bags, "in another report" one
 - 2026-12-22 · verify · S6.178.15 — «فأوفاه أو سقه وحمله وكساه»: the subject is not named (Qays or Saʿd); reading taken: passive, "was paid his dates in full, given a mount and clothed"
+
+## Sariyyat Dhāt al-Salāsil
+- 2026-12-22 · ledger · S6.167.05–09 — the page does not mark where Ibn Isḥāq's words end; reading taken: only the sending to al-Shām is put under his name, the rest entered as narrative
+- 2026-12-22 · ledger · S6.168.02 — «وإن ابن فلان قد اتبع أمير القوم» looks like a misprint; reading taken: rendered word for word and marked "as printed"
+- 2026-12-22 · ledger · S6.168.06 — «وهم شاقون» is unclear; reading taken: left untranslated
+- 2026-12-22 · ledger · S6.168.14–18 — no mark of where al-Ḥākim's report from Buraydah ends; reading taken: the report ends at «فهدأ عنه», the march and fighting are not attributed to Buraydah
+- 2026-12-22 · ledger · S6.171.07 — «بل ذكر لأبي بكر فيها» is unclear; reading taken: word for word, only that Mālik b. Haram's narration does not have the two eating
