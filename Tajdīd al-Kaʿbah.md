@@ -79,9 +79,9 @@ The lawful funds did not suffice for its full breadth, so some cubits were left 
 
 ## Disputes over the date and the Prophet's age
 
-Ibn Isḥāq states that Quraysh rebuilt the Kaʿbah five years before the mission, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers this the better-known view. Mujāhid and Muḥammad b. Jubayr are reported as placing it fifteen years before, which [[Mūsā b. ʿUqbah]] states decisively.[^s2.173]
+Ibn Isḥāq states that Quraysh rebuilt the Kaʿbah five years before the mission, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers this the better-known view. Mujāhid and Muḥammad b. Jubayr are reported as placing it fifteen years before, which [[Mūsā b. ʿUqbah]] states decisively. Ibn Ḥajar suggests that the two dates, five years and fifteen, can be reconciled if the fire took place before the building was begun.[^s2.173]
 
-The Prophet's ﷺ age at the time is also disputed. It is said that he was thirty-five. Al-Azraqī relates a view that he was still a youth,[^s2.173] and a report from Ibn Shihāb al-Zuhrī likewise calls him a youth when he judged over the Stone.[^s2.171s] Ibn Ḥajar suggests that al-Azraqī's view may rest on another report from al-Zuhrī, which puts the fire at the time the Prophet ﷺ reached puberty, and that the two datings can be reconciled if the fire took place before the building was begun. A further view that he was twenty-five has been judged mistaken.[^s2.173]
+The Prophet's ﷺ age at the time is also disputed. It is said that he was thirty-five. Al-Azraqī relates a view that he was still a youth,[^s2.173] and a report from Ibn Shihāb al-Zuhrī likewise calls him a youth when he judged over the Stone.[^s2.171s] Ibn Ḥajar suggests that al-Azraqī's view may rest on another report from al-Zuhrī, which puts the fire at the time the Prophet ﷺ reached puberty. A further view that he was twenty-five has been judged mistaken.[^s2.173]
 
 ## References
 
