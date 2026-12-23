@@ -1359,3 +1359,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.341.02 — the sentence after the ages is garbled («ولما توفي أبو بكر فأغار على ناحية البلقان»); reading taken: left out of the ledger
 - 2026-12-23 · ledger · S11.341.07 — «والأول أصح» may refer to the place of death or the age; reading taken: no preference attached to either
 - 2026-12-23 · verify · M 1815 — Salamah's expeditions are nine in one narration and seven in the other; reading taken: no number given
+- 2026-12-23 · fix · S 11:341 — «والأول أصح» after two places of death and two ages does not say which it judges; reading taken: both places and both ages given, no preference stated
+- 2026-12-23 · fix · S 12:336 — ledger has no entry for al-Shaʿbī's addition, from Marḥab or Ibn Abī Marḥab, that ʿAbd al-Raḥmān b. ʿAwf was admitted into the grave; reading taken: the note gives it, cited to 12:336

@@ -80,7 +80,7 @@ Some criticised his appointment; [[ʿAyyāsh b. Abī Rabīʿah]] ﵁, the most o
 
 Usāmah came in from his camp at [[al-Jurf]] while the Prophet ﷺ was gravely ill, bent over him and kissed him. The Prophet ﷺ did not speak, but began raising his hands to the sky and placing them on Usāmah, as though praying for him.[^s6.249][^s12.239] On Monday the Prophet ﷺ had recovered and told him to set out with the blessing of Allāh. Usāmah was about to mount when a messenger from his mother told him that the Prophet ﷺ was dying, and he came back to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.249]
 
-At the washing of the Prophet's ﷺ body, Usāmah was among those who poured the water.[^s12.323] According to al-Shaʿbī, those who entered the grave were ʿAlī, al-Faḍl and Usāmah ﵃; Ibn ʿAbbās named five men, Usāmah not among them.[^s12.336]
+At the washing of the Prophet's ﷺ body, Usāmah was among those who poured the water.[^s12.323] According to al-Shaʿbī, ʿAlī, al-Faḍl and Usāmah ﵃ entered the grave; al-Shaʿbī also had it from Marḥab, or Ibn Abī Marḥab, that they brought [[ʿAbd al-Raḥmān b. ʿAwf]] into it with them.[^s12.336] Ibn ʿAbbās named five men, Usāmah not among them.[^s12.336]
 
 ## After the Prophet ﷺ
 
