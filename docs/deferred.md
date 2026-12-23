@@ -1368,3 +1368,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S11.344.10/.12 — where Zād al-Maʿād's quotation of the view it rejects begins; reading taken: the note gives the dispatch to Aṣḥamah in 7 AH as the view of al-Wāqidī and others
 - 2026-12-23 · verify · S 11:190 — the print has the gift as «أوقية مسك» (one ounce), yet each wife receives an ounce and Umm Salamah the musk; reading taken: the note follows the print and no longer says "the rest of the musk"
 - 2026-12-23 · fix · S 2:421 — «حين بلغهم خبره من الحبشة» may mean the news reached them from al-Ḥabashah or that the men came from there; reading taken: the note says word reached them from al-Ḥabashah and adds that they are also said to be from Najrān
+
+## Ṣafwān b. Umayyah
+- 2026-12-23 · ledger · I3.350.17 — al-Madāʾinī's «سنة إحدى» has no tens printed; reading taken: the entry says "the year one", beside Khalīfah's forty-two
+- 2026-12-23 · ledger · I3.351.02 — whether «وكان أحد المطعمين … والفصحاء» continues Ibn Saʿd's words; reading taken: no speaker named
+- 2026-12-23 · ledger · I3.351.14 — the closing words «أي عم أمير المؤمنين» are unclear; reading taken: rendered as a gloss "meaning the uncle of the Commander of the Faithful", not to be relied on
+- 2026-12-23 · ledger · I3.351.16 — the bracketed «مات قبل عثمان …» names no one and cannot be about ʿAbdullāh b. Ṣafwān, whom it follows; reading taken: recorded as printed, not to be used in the note
