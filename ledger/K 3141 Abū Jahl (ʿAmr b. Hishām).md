@@ -57,3 +57,21 @@ His spoils (salab) went to Muʿādh b. ʿAmr b. al-Jamūḥ.
 ### K3141.12 · matn · plain
 > وكانا معاذ ابن عفراء ومعاذ بن عمرو بن الجموح
 The two were Muʿādh b. ʿAfrāʾ and Muʿādh b. ʿAmr b. al-Jamūḥ.
+
+## Added at verification
+
+### K1360.01 · matn · plain
+> فقال أبو جهل وعبد الله بن أبي أمية: يا أبا طالب، أترغب عن ملة عبد المطلب؟
+At Abū Ṭālib's death, Abū Jahl and ʿAbdullāh b. Abī Umayyah asked him whether he would turn away from the religion of ʿAbd al-Muṭṭalib, and kept repeating it.
+
+### K3962.01 · matn · plain
+> فانطلق ابن مسعود فوجده قد ضربه ابنا عفراء حتى برد
+Ibn Masʿūd went and found that the two sons of ʿAfrāʾ had struck him until he *barada*; he took him by the beard, and Abū Jahl asked whether there was more than a man you have killed, or a man killed by his own people.
+
+### K4648.01 · matn · plain
+> فنزلت: ﴿وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون
+Anas: Abū Jahl asked for stones from the sky if this was the truth, and Qurʾān 8:33–34 came down.
+
+### M1800.01 · matn · plain
+> فلو غير أكار قتلني
+Abū Jahl said: would that someone other than a farmer had killed me.
