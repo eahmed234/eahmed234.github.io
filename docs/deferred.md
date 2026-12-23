@@ -1218,3 +1218,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.333.17 — «أدما» is unvocalised (hides or condiment) and not glossed; reading taken: left as *adam*
 - 2026-12-23 · ledger · I3.334.08 — «أيده ببني الأصفر» looks corrupt; reading taken: kept in Arabic, not to be rendered in a note
 - 2026-12-23 · ledger · I3.335.03 — «لست خلون من خلافة عثمان», «لتسع خلون» print no unit; reading taken: "six", "nine" passed, years not stated
+- 2026-12-23 · rewrite · S5.319.10–11 — «وكان إسلامه- بعد- مدخولا»: whose judgement it is the page does not say; reading taken: "is described as flawed", under Ibn Isḥāq's report in the footnote
+- 2026-12-23 · rewrite · S5.321.13 — the narrator who counts Abū Sufyān among those still on their religion at Ḥunayn has no ledger entry naming them; reading taken: "one who went out with him"
