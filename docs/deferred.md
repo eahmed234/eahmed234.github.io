@@ -1474,3 +1474,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. Umm Maktūm
 - 2026-12-23 · rewrite · I4.495.01 — the nasab prints «حمير بن معيص», possibly a misprint; reading taken: "Ḥumayr", as printed
 - 2026-12-23 · rewrite · I4.495.10 — "thirteen times", but twelve occasions are named, one printed «استحلف»; reading taken: "thirteen times", the occasions "include" those named, deputyship read for «استحلف»
+- 2026-12-23 · verify · I4.495.10 / S8.462.11 — Ibn Umm Maktūm is named deputy at the Farewell Pilgrimage, and also as holding the she-camel's halter at the ṭawāf in that Ḥajj (speaker of «قال» not named); reading taken: both stated, the second "according to one report", not reconciled
