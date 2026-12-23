@@ -1717,3 +1717,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Abū Salamah b. ʿAbd al-Raḥmān
 - 2026-12-23 · ledger · S12.50.02 — the speaker is printed «عمر بن أبي أنس», where the ledger of 3:348–349 has ʿImrān; reading taken: the name as printed, ʿUmar b. Abī Anas
+
+## Ibn Ḥajar al-ʿAsqalānī
+- 2026-12-23 · ledger · I1.90.01–I1.118.01 — the biography is the editors' introduction to *al-Iṣābah*, but the EPUB prints it in the page body, so the ledger headings must say `matn` to pass `audit.py --ledger`; reading taken: every entry is cited as (taḥqīq)
+- 2026-12-23 · ledger · I1.91.01 — the sources differ on whether the fourth grandfather is Maḥmūd or Aḥmad (the lineage at 1:90 has both, in that order); reading taken: the lineage as printed, with the difference reported
+- 2026-12-23 · ledger · I1.97.06 — the father's birth is printed «في حدود سنة ٨٢٠», after his death in 777; reading taken: no birth year for the father
+- 2026-12-23 · ledger · I1.99.04 — the son's kunyah is printed «بن المعالي» at 1:99 and «أبو المعالي» at 1:101; reading taken: Abū al-Maʿālī, from 1:101
+- 2026-12-23 · ledger · I1.106.04 — works "more than 132" against al-Sakhāwī's "more than 150" (same page); reading taken: both figures kept
+- 2026-12-23 · ledger · I1.108.01 — «البداية والنهاية» is listed among his works; reading taken: not to be used
+- 2026-12-23 · ledger · I1.111.02 — the illness began in Dhū al-Ḥijjah 852 and he died late in that month, yet 1:112 says it lasted more than a month; reading taken: no duration given
