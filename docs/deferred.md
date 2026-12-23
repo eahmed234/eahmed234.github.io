@@ -981,3 +981,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S2.144.01 — print «يناشد جده»; reading taken: the object is left out
 - 2026-12-22 · ledger · S2.145.14 — whether «اسم نبي» is said of Jirjīs or Baḥīrā; reading taken: no name supplied
 - 2026-12-23 · verify · S2.144.01 / I1.476.02 — the report with the Bilāl wording is «حديث أبي سعيد» in Subul and Abū Mūsā al-Ashʿarī's in al-Iṣābah; reading taken: Abū Mūsā, cited to al-Iṣābah only
+
+## al-Daʿwah al-Sirriyyah wal-Jahriyyah
+- 2026-12-23 · ledger · S2.302.03 — who says «قال: وكان أبو بكر أول من أظهر الإسلام»; reading taken: Muḥammad b. Kaʿb, within his report
+- 2026-12-23 · ledger · S2.303.03 — print «وتمثيل بأبيات حسان» is garbled; reading taken: only Ibn ʿAbbās's statement, then al-Suhaylī on the verses
+- 2026-12-23 · ledger · S2.306.09 — print «وكذا عند ابن إسحاق», perhaps «وكأن»; reading taken: as printed
+- 2026-12-23 · ledger · S2.306.15 — print «حديث عمار … وبين حديثي عمار وسعد» is corrupt; reading taken: not to be used
+- 2026-12-23 · ledger · S2.307.06 — the sense of «فان الحادي عشر»; reading taken: ʿUtbah b. Ghazwān named, a note gives him no number
+- 2026-12-23 · ledger · S2.320.07 — whose verdict on the date of ʿUmar's Islam; reading taken: the author's, stated without quoting anyone
