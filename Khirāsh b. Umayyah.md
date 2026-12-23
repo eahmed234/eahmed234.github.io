@@ -14,44 +14,63 @@ aliases:
   - Khirash ibn Umayyah
   - Abu Nadlah
 kunya: Abū Naḍlah
-tribe: Banū Khuzāʿah
-clan: Banū Kulayb b. Ḥubshiyyah
-confederacy: Banū Makhzūm (ḥalīf)
-primary_source: "*al-Iṣābah*, 2:231 (no. 2238); *Subul al-Hudā*, 5:45–46, 58"
+nisbah: al-Khuzāʿī, al-Kulaybī, al-Kaʿbī
+tribe: "[[Banū Khuzāʿah]]"
+confederacy: "[[Banū Makhzūm]] (ḥalīf)"
+battles:
+  - "[[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]]"
+  - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"
+  - "[[Ghazwat Khaybar|Khaybar]]"
+primary_source: "*al-Iṣābah*, 2:231 (no. 2238); *Subul al-Hudā*, 5:46, 57, 256"
 ---
 
 # Khirāsh b. Umayyah (خراش بن أمية الخزاعي)
-*The Envoy to Makkah — Bearer of the Prophetic Message and Shaver of the Sacred Locks*
+*Envoy to Quraysh at al-Ḥudaybiyah, who shaved the head of the Prophet ﷺ*
 
-## 1. Lineage & Confederacies
-His full genealogy is **Khirāsh b. Umayyah b. Rabīʿah b. al-Faḍl b. Munqidh b. ʿAfīf b. Kulayb b. Ḥubshiyyah b. Salūl al-Khuzāʿī al-Kulaybī** (*al-Iṣābah*, 2:231). His *kunyah* was **Abū Naḍlah** (*al-Iṣābah*, 2:231).
+Khirāsh b. Umayyah al-Khuzāʿī ﵁ was a Companion whom the Prophet ﷺ sent to [[Quraysh]] in [[Makkah al-Mukarramah|Makkah]] at the time of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]],[^s5.46] and who shaved the Prophet's ﷺ head.[^i2.231]
 
-He belonged to the prominent southern tribe of **[[Banū Khuzāʿah]]**, specifically the sub-clan of Banū Kulayb b. Ḥubshiyyah. In pre-Islamic Makkah, he lived as a sworn confederate ally (*ḥalīf*) of the aristocratic Qurashī clan of **Banū Makhzūm** (*al-Iṣābah*, 2:231). Ibn al-Kalbī notes that he practiced the trade of cupping and shaving (*ḥajjām*) (*al-Iṣābah*, 2:231).
+## Lineage
 
-## 2. Key Sīrah Milestones
+He was Khirāsh b. Umayyah b. Rabīʿah b. al-Faḍl b. Munqidh b. ʿAfīf b. Kulayb b. Ḥubshiyyah b. Salūl al-Khuzāʿī, then al-Kulaybī. His *kunyah* was Abū Naḍlah, and he was an ally (*ḥalīf*) of [[Banū Makhzūm]].[^i2.231k] He was a cupper (*ḥajjām*).[^i2.231k]
 
-### Ghazwat Banī al-Muṣṭaliq (al-Muraysīʿ)
-Khirāsh participated in the expedition of al-Muraysīʿ against Banū al-Muṣṭaliq (a branch of Khuzāʿah) in Shaʿbān 5 or 6 AH (*al-Iṣābah*, 2:231). During the chaos following the clash, when the warriors were scouring the field, Khirāsh threw his own body over **ʿĀmir b. Abī Ḍirār al-Khuzāʿī** (the brother of the chieftain al-Ḥārith b. Abī Ḍirār and uncle of Umm al-Muʾminīn Juwayriyah) to protect him from being mistakenly slain by an Anṣārī warrior (*al-Iṣābah*, 2:231).
+## Al-Muraysīʿ
 
-### The Perilous Diplomatic Mission at al-Ḥudaybiyah (6 AH)
-During **[[Ṣulḥ al-Ḥudaybiyah]]** in Dhū al-Qaʿdah 6 AH, when the Muslims were halted at the borders of the Sanctuary, the Prophet ﷺ selected Khirāsh as his very first official diplomatic ambassador dispatched directly into the heart of Makkah (*al-Iṣābah*, 2:231; *Subul al-Hudā*, 5:45). 
+Khirāsh was present at [[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]].[^i2.231] On that day he threw himself on ʿĀmir b. Abī Ḍirār al-Khuzāʿī, for fear that the [[al-Anṣār|Anṣār]] would kill him.[^i2.231k]
 
-The mission was to deliver a direct message to the Qurashī assembly: that the Messenger of Allāh ﷺ had not marched out for war, but solely as peaceful pilgrims honoring the Sacred House and driving sacrificial camels (*al-Iṣābah*, 2:231; *Subul al-Hudā*, 5:45). To dignify the embassy, the Prophet ﷺ mounted Khirāsh upon his own personal riding camel, named **al-Thaʿlab** (*al-Iṣābah*, 2:231; *Subul al-Hudā*, 5:45).
+## Al-Ḥudaybiyah
 
-When Khirāsh entered Makkah, Quraysh flagrantly violated ancient Arabian diplomatic immunity:
-1. They hamstrung and slaughtered the Prophet's camel *al-Thaʿlab* (*ʿaqarū jamalahu*) (*al-Iṣābah*, 2:231; *Subul al-Hudā*, 5:45).
-2. They drew weapons and surrounded Khirāsh intending to execute him (*al-Iṣābah*, 2:231; *Subul al-Hudā*, 5:45).
+When the Prophet ﷺ had settled at [[al-Ḥudaybiyah]], [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] came to him with men of [[Banū Khuzāʿah|Khuzāʿah]], Khirāsh among them.[^s5.43]
 
-At this critical juncture, the tribal leadership of **al-Aḥābīsh** (the allied confederates of Quraysh) intervened forcefully, shielding Khirāsh from harm, rebuking Quraysh for violating diplomatic sanctuary, and safely escorting him out of Makkah (*al-Iṣābah*, 2:231; *Subul al-Hudā*, 5:45). 
+The Prophet ﷺ then sent Khirāsh to Quraysh on a camel of his called al-Thaʿlab, to tell their nobles what he had come for. [[ʿIkrimah b. Abī Jahl]], who later became Muslim, hamstrung the camel, and they meant to kill Khirāsh, but the Aḥābīsh protected him. He barely made his way back, and told the Prophet ﷺ what he had met with.[^s5.46] The Prophet ﷺ then sent [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^i2.231]
 
-Following Khirāsh's narrow escape and return to the Muslim camp, the Prophet ﷺ recognized that any future envoy must have powerful clan protection inside Makkah, leading directly to the dispatch of **[[ʿUthmān b. ʿAffān]]** ﵁ under the aegis of Banū Umayyah (*Subul al-Hudā*, 5:46).
+When the Prophet ﷺ had finished slaughtering his sacrifice, he went into a tent of red leather, called Khirāsh, and Khirāsh shaved his head. The hair was thrown onto a green acacia beside him, and the people took it from the tree and shared it among themselves.[^s5.57]
 
-### Shaving of the Prophet ﷺ
-Following the signing of the treaty and the sacrifice of the camels, Khirāsh b. Umayyah had the exalted privilege of serving as the barber who shaved the blessed head of the Messenger of Allāh ﷺ upon his desacralization at al-Ḥudaybiyah (and similarly at the climax of *ʿUmrat al-Qaḍāʾ* at al-Marwah in 7 AH) (*al-Iṣābah*, 2:231; *Subul al-Hudā*, 5:58).
+## The Conquest of Makkah
 
-### Subsequent Campaigns
-Ibn ʿAbd al-Barr and Ibn Ḥajar record that Khirāsh participated in **[[Ghazwat Khaybar]]** (7 AH) and all major campaigns thereafter alongside the Messenger of Allāh ﷺ (*al-Iṣābah*, 2:231).
+In the Jāhiliyyah a raiding party of [[Banū Hudhayl|Hudhayl]], among them Junaydib b. al-Adlaʿ, had gone out against the clan of a man of Aslam called Aḥmar Baʾsan. A day after [[Fatḥ Makkah|the Conquest]], Ibn al-Adlaʿ entered Makkah while the people were safe. Jundub b. al-Aʿjam al-Aslamī saw him and asked whether he was Aḥmar Baʾsan's killer, and he said that he was. Jundub went to rouse his clan against him, and the first he met was Khirāsh. Khirāsh took his sword and stabbed Ibn al-Adlaʿ in the belly as he leaned against one of the walls of Makkah, and he fell dead.[^s5.256]
 
-## 3. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 2, p. 231 (biography no. 2238).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 5, pp. 45–46 (*Dhikr Irsāl Khirāsh b. Umayyah*); p. 58 (*Dhikr al-Ḥalq wan-Naḥr*).
+When the Prophet ﷺ heard of it, he told Khuzāʿah to hold back their hands from killing, for there had been much of it, and said that he would pay the blood-money of the man they had killed. He reproached Khirāsh as a man much given to killing, and said: "Were I to kill a believer for a disbeliever, I would have killed Khirāsh."[^s5.256]
+
+## Later campaigns and narration
+
+Khirāsh was present at al-Ḥudaybiyah, [[Ghazwat Khaybar|Khaybar]] and what came after them.[^i2.231] One ḥadīth is narrated from him.[^i2.231s]
+
+## Disputed points
+
+**When he shaved the Prophet's ﷺ head.** It was on the day of al-Ḥudaybiyah or in the *ʿumrah* that followed it.[^i2.231] In a report from Khirāsh himself, he shaved the head of the Messenger of Allāh ﷺ at [[al-Marwah]] in [[ʿUmrat al-Qaḍāʾ|ʿUmrat al-Qaḍiyyah]].[^i2.231h]
+
+**One man or two.** Abū ʿUmar gave an entry to Khirāsh b. Umayyah b. al-Faḍl al-Kaʿbī and then mentioned a Khirāsh al-Kaʿbī al-Salūlī among the Companions, of whom he knew nothing further. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that they are without doubt one man, and that Abū ʿUmar took them for two because he had not traced the lineage in the first entry.[^i2.231]
+
+## References
+
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+
+[^i2.231]: *al-Iṣābah*, no. 2238 (2:231).
+[^i2.231k]: *al-Iṣābah*, no. 2238 (2:231), from Ibn al-Kalbī.
+[^i2.231s]: *al-Iṣābah*, no. 2238 (2:231), from Ibn al-Sakan.
+[^i2.231h]: *al-Iṣābah*, no. 2238 (2:231), by way of Muḥammad b. Sulaymān Masmūl from Ḥarām b. Hishām, from Umayyah, from Khirāsh.
+[^s5.43]: *Subul al-Hudā*, 5:43.
+[^s5.46]: *Subul al-Hudā*, 5:46, from Ibn Isḥāq, Muḥammad b. ʿUmar and others.
+[^s5.57]: *Subul al-Hudā*, 5:57.
+[^s5.256]: *Subul al-Hudā*, 5:255–256, from Ibn Abī Shaybah, from al-Zuhrī, and from Muḥammad b. ʿUmar, from his shaykhs.
