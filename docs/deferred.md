@@ -1500,3 +1500,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S10.103.04 — *Subul* 10:103 prints «إني أراك منفيا» where Muslim 1826 has «ضعيفا» in the same sentence; reading taken: the entry keeps "banished (so printed)"; a note follows Muslim 1826
 - 2026-12-23 · rewrite · I7.105.05 — whose name «السكن بن جنادة» is; reading taken: left out of the note
 - 2026-12-23 · rewrite · S5.95.09, I2.337.01 — whose wife was with the son or was captured; reading taken: the son's killing and the wife's arrival are told as each page has them; the herdsman's captured wife appears only with Ibn Ḥajar's identification
+- 2026-12-23 · verify · S5.95.06 — whether «ونحن لا نأمن من عيينة» is still the Prophet's ﷺ speech; reading taken: only his fear of a raid from that side is attributed to him
