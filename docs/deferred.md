@@ -1483,3 +1483,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.521.19 — «جئت بسرح» is unclear and the reciter is not named; reading taken: the word left out, no reciter named
 - 2026-12-23 · ledger · I4.522.04 — who says «قال: فأقمنا» and who «ذكرت»; reading taken: no speaker named
 - 2026-12-23 · ledger · I5.224.03 — the speaker of «قال» and which nasab Ibn Shāhīn gave; reading taken: "He said", taken as Ibn al-Athīr, nasab not identified
+- 2026-12-23 · rewrite · S5.202.31 — Maymūnah's report in *Subul* prints «بكر بن وائل» where *al-Iṣābah* 4:522 has Banū Bakr; reading taken: Banū Bakr
