@@ -1008,3 +1008,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.393.07 — print «ابن عمة عبد الله بن أبي ربيعة», possibly «ابن عمه»; reading taken: "cousin", side not to be used (S2.393.10 «وأبي … إن يرسله» read as «وأبى … أن»)
 - 2026-12-23 · ledger · S2.397.08 — the print does not show which statement of Ibn Kathīr's about Jaʿfar is objected to; reading taken: the objection reported without saying what it is about
 - 2026-12-23 · ledger · S2.403.04 — print «عبد الله بن غافل» with no «مسعود»; reading taken: as printed
+- 2026-12-23 · ledger · S2.413.14 — print «زهير بن أمية» beside «زهير بن أبي أمية»; reading taken: each as printed
+- 2026-12-23 · ledger · S2.414.01 — «سهيل ابن بيضاء» in the prose, «سهل بن بيضاء» in Abū Ṭālib's verse; reading taken: each as printed
+- 2026-12-23 · ledger · S2.418.05 — al-Ṭufayl's arrival at Madinah and at Khaybar stands in a confused order; reading taken: rendered in the print's order
+- 2026-12-23 · ledger · S2.421.08 — whether the verses of al-Māʾidah belong to al-Zuhrī's answer; reading taken: no speaker named
+- 2026-12-23 · ledger · S2.427.05 — print «فكفله ابنة عبد الله», likely «ابنه»; reading taken: ʿAbdullāh stood surety, no relationship from this word
+- 2026-12-23 · ledger · S2.429.08 — «عبد الله بن المغيرة» then «عبد الله بن أمية» in one report; reading taken: each as printed, a note uses Ibn Abī Umayyah only with S2.429.10
+- 2026-12-23 · ledger · S2.437.02 — «الوليد بن عقبة» among those prayed against; reading taken: as printed
+- 2026-12-23 · ledger · S2.437.12 — al-Dāraquṭnī's report of ʿUthmān breaks off mid-sentence; reading taken: not to be used
