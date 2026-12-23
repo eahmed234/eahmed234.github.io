@@ -760,3 +760,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sariyyat al-Ghamr
 - 2026-12-22 · fix · S 6:77 — the lookout's answer about the herds, «ما معهم», can be read as "what they have is with them" or "they have none with them"; reading taken: the note reports only the answer about the people and says nothing of where the herds were said to be
 - 2026-12-22 · fix · S 6:77 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the tribe's flight («فهربوا من مالهم», where «مالهم» may be a misprint for «مائهم») and the lookout's answer; reading taken: the tribe "fled and withdrew to the high ground of its country", with no pastures or water named
+
+## Abū Bakr al-Ṣiddīq
+- 2026-12-22 · fix · S 11:260 (S11.260.01) — «أنه أوحى أن يدفن», apparently «أوصى», and the closing «بين القبر والمنبر» repeats where ʿUmar prayed; reading taken: a report has it that he asked to be buried beside the Messenger of Allāh ﷺ, with no further place named
+- 2026-12-22 · fix · I 4:145, 4:150 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger for these pages): that it was Abū Bakr, not his father, who narrated from the Prophet ﷺ, and the sickness and death a year after the poisoned dish; reading taken: as the pages have them, in the note

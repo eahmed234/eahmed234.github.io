@@ -25,13 +25,13 @@ mother: "Umm al-Khayr Salmā bint Ṣakhr b. ʿĀmir"
 clan: "[[Banū Taym]] of [[Quraysh]]"
 birth: "Two years and six months after the Year of the Elephant"
 death: "Jumādā al-Ākhirah 13 AH (August 634 CE), aged 63; another report gives Jumādā al-Ūlā"
-primary_source: "*al-Iṣābah*, no. 4835 (4:144–150); *Subul al-Hudā*, 2:302–306; 3:94, 238–242; 4:30, 36, 365; 5:52–53, 233; 11:251–262; 12:73–74, 300; *Ṣaḥīḥ al-Bukhārī*, nos. 678, 3653, 3662; *Ṣaḥīḥ Muslim*, no. 2381"
+primary_source: "*al-Iṣābah*, no. 4835 (4:144–150); *Subul al-Hudā*, 2:302–306, 410–411; 3:94, 238–242; 4:30, 36, 365; 5:52–53, 233; 11:251–262; 12:73–74, 300; *Ṣaḥīḥ al-Bukhārī*, nos. 678, 3653, 3662, 3856; *Ṣaḥīḥ Muslim*, no. 2381"
 ---
 
 # Abū Bakr al-Ṣiddīq (أبو بكر الصديق) ﵁
 *The Prophet's companion in the cave, and his successor*
 
-**Abū Bakr ʿAbdullāh b. ʿUthmān al-Qurashī al-Taymī**, called **al-Ṣiddīq** and **ʿAtīq**, was a Companion of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ and his first successor.[^i4.145][^i4.146] He knew him before the mission, was among the very first to believe in him, stayed beside him through the years in Makkah, and was his only companion in the cave during the [[al-Hijrah ilā al-Madīnah|Hijrah]]. He was with him at every campaign until his death, led the pilgrimage in the ninth year, and was told to lead the prayer during his last illness. After the Prophet ﷺ died the Muslims gave him their allegiance and called him *Khalīfat Rasūl Allāh*, the successor of the Messenger of Allāh.[^i4.145][^s11.252][^s11.258] He died in 13 AH, aged sixty-three.[^i4.150][^s11.260]
+**Abū Bakr ʿAbdullāh b. ʿUthmān al-Qurashī al-Taymī**, called **al-Ṣiddīq** and **ʿAtīq**, was a Companion of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ and his first successor.[^i4.145][^i4.146] He knew him before the mission, was among the very first to believe in him, stayed beside him through the years in [[Makkah al-Mukarramah|Makkah]], and was his only companion in the cave during the [[al-Hijrah ilā al-Madīnah|Hijrah]]. He was with him at every campaign until his death, led the pilgrimage in the ninth year, and was told to lead the prayer during his last illness. After the Prophet ﷺ died the Muslims gave him their allegiance and called him *Khalīfat Rasūl Allāh*, the successor of the Messenger of Allāh.[^i4.145][^s11.252][^s11.258] He died in 13 AH, aged sixty-three.[^i4.150][^s11.260]
 
 ## Name and lineage
 
@@ -47,7 +47,7 @@ He is described as fair-skinned and thin, with a sparse beard on his cheeks, a l
 
 Abū Bakr was born two years and six months after the Year of the Elephant.[^i4.145] ʿĀʾishah ﵂ recalled the Prophet ﷺ and her father comparing their births in her presence, and the Prophet ﷺ was the elder.[^i4.145] Another account puts his birth "two years and some months" after the Prophet's ﷺ, and at [[Minā]].[^s11.251]
 
-He grew up in Makkah and left it only to trade. He was a wealthy merchant, one of the leading men of Quraysh before Islam and among those they consulted, and he was well liked.[^s11.251] Ibn Isḥāq describes him as an easy, friendly man whom his people sought out for his knowledge, his experience and his good company; he knew the genealogies of Quraysh, and the good and bad in their past, better than anyone.[^i4.147][^s2.305] Blood-money cases were entrusted to him: when he took on such a debt and asked Quraysh to help with it, they honoured his pledge, which they would not do for another.[^i4.149] ʿĀʾishah ﵂ said that he never composed poetry, before Islam or after it, and that he and [[ʿUthmān b. ʿAffān|ʿUthmān]] had given up wine even before Islam.[^s11.251]
+He grew up in Makkah and left it only to trade. He was a wealthy merchant, one of the leading men of Quraysh before Islam and among those they consulted, and he was well liked.[^s11.251] [[Ibn Isḥāq]] describes him as an easy, friendly man whom his people sought out for his knowledge, his experience and his good company; he knew the genealogies of Quraysh, and the good and bad in their past, better than anyone.[^i4.147][^s2.305] Blood-money cases were entrusted to him: when he took on such a debt and asked Quraysh to help with it, they honoured his pledge, which they would not do for another.[^i4.149] ʿĀʾishah ﵂ said that he never composed poetry, before Islam or after it, and that he and [[ʿUthmān b. ʿAffān|ʿUthmān]] had given up wine even before Islam.[^s11.251]
 
 ## Acceptance of Islam
 
@@ -57,11 +57,15 @@ Ibn Isḥāq relates that Abū Bakr met the Prophet ﷺ and asked whether what Q
 
 Having declared his Islam, Abū Bakr began to call to it those of his people whom he trusted. Through him, according to Ibn Isḥāq, came [[ʿUthmān b. ʿAffān]], [[al-Zubayr b. al-ʿAwwām]], [[ʿAbd al-Raḥmān b. ʿAwf]], [[Saʿd b. Abī Waqqāṣ]] and [[Ṭalḥah b. ʿUbaydillāh]] ﵃. When he and Ṭalḥah accepted Islam, Nawfal b. Khuwaylid seized them and tied them together with one rope, and Banū Taym did not protect them; the two were known afterwards as "the two bound together" (*al-qarīnayn*).[^s2.305][^i4.147]
 
-He had forty thousand dirhams when he accepted Islam, and he spent them in the way of Allāh, freeing slaves and supporting the Muslims, so that he reached Madīnah with five thousand. He freed seven people who were being tortured for their faith: [[Bilāl b. Rabāḥ|Bilāl]], [[ʿĀmir b. Fuhayrah]], Zinnīrah, [[al-Nahdiyyah]] and her daughter, a slave-girl of Banū al-Muʾammal, and Umm ʿUbays.[^i4.147][^i4.148]
+He had forty thousand dirhams when he accepted Islam, and he spent them in the way of Allāh, freeing slaves and supporting the Muslims, so that he reached [[al-Madīnah al-Munawwarah|Madīnah]] with five thousand. He freed seven people who were being tortured for their faith: [[Bilāl b. Rabāḥ|Bilāl]], [[ʿĀmir b. Fuhayrah]], Zinnīrah, [[al-Nahdiyyah]] and her daughter, a slave-girl of Banū al-Muʾammal, and Umm ʿUbays.[^i4.147][^i4.148]
+
+While the Prophet ﷺ was praying in the Ḥijr of the Kaʿbah, ʿUqbah b. Abī Muʿayṭ put his garment round his neck and throttled him violently. Abū Bakr came, took ʿUqbah by the shoulder and pushed him away from the Prophet ﷺ, saying, "Will you kill a man because he says, My Lord is Allāh?"[^bukh3856]
+
+When the Muslims were afflicted, Abū Bakr set out to emigrate towards [[Abyssinia|al-Ḥabashah]]. At Bark al-Ghimād he was met by Ibn al-Daghinnah, the chief of al-Qārah, who took him under his protection and told him to go back; Quraysh accepted the protection on condition that Abū Bakr worship in his house and not do so openly.[^s2.410] He then built a mosque in the courtyard of his house, where he prayed and, weeping, recited the Qurʾān, and the women and children of the polytheists crowded round him. When Ibn al-Daghinnah asked him either to confine himself to his house or to give back the protection, Abū Bakr gave it back and said that he was content with the protection of Allāh.[^s2.410][^s2.411]
 
 ## The Night Journey
 
-When the Prophet ﷺ told Quraysh of his journey by night to Jerusalem, they challenged him to describe the mosque there, and as he described it Abū Bakr kept saying, "You have spoken the truth. I bear witness that you are the Messenger of Allāh." They asked Abū Bakr whether he really believed that the Prophet ﷺ had gone to Jerusalem and returned in one night. He answered that he believed him in something greater than that: in news from heaven that came to him in a morning or an evening. For this, the account says, he was named al-Ṣiddīq.[^s3.94]
+When the Prophet ﷺ told Quraysh of his journey by night to [[Bayt al-Maqdis|Jerusalem]], they challenged him to describe the mosque there, and as he described it Abū Bakr kept saying, "You have spoken the truth. I bear witness that you are the Messenger of Allāh." They asked Abū Bakr whether he really believed that the Prophet ﷺ had gone to Jerusalem and returned in one night. He answered that he believed him in something greater than that: in news from heaven that came to him in a morning or an evening. For this, the account says, he was named al-Ṣiddīq.[^s3.94]
 
 ## The Hijrah
 
@@ -89,7 +93,7 @@ At [[Ghazwat Badr al-Kubrā|Badr]] a shelter ([[al-ʿArīsh|ʿarīsh]]) was buil
 
 When the trench was dug before [[Ghazwat al-Khandaq|al-Khandaq]], no Muslim held back from the work. Abū Bakr and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] carried the earth away in their own garments, in their haste, because they found no baskets. They were never apart, the account adds, in work, on the march or in camp.[^s4.365]
 
-At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], ʿUmar was distressed by the terms of the truce and put his objections to the Prophet ﷺ. He then went to Abū Bakr with the same questions. Abū Bakr gave him the same answers: that he was the Messenger of Allāh, that he did not disobey his Lord, and that Allāh would help him. He told ʿUmar to hold fast to the Prophet's stirrup until he died.[^s5.52]
+At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], ʿUmar was distressed by the terms of the truce and put his objections to the Prophet ﷺ. He then went to Abū Bakr with the same questions. Abū Bakr gave him the same answers: that he was the Messenger of Allāh, that he did not disobey his Lord, and that Allāh would help him. He told ʿUmar to hold fast to the Prophet's stirrup until ʿUmar himself died.[^s5.52]
 
 On the day of the [[Fatḥ Makkah|conquest of Makkah]], when the Prophet ﷺ had entered the mosque, Abū Bakr came leading his father, whose hair had turned white. The Prophet ﷺ asked why he had not left the old man at home so that he might go to him, and Abū Bakr said that it was more fitting for his father to walk to the Prophet ﷺ. The Prophet ﷺ stroked Abū Quḥāfah's chest and invited him to Islam, and he accepted.[^s5.233]
 
@@ -115,25 +119,25 @@ He then recited, "Muḥammad is only a messenger; messengers have passed away be
 
 ## Caliphate
 
-When the Anṣār proposed a leader from each side, ʿUmar reminded them that the Prophet ﷺ had ordered Abū Bakr to lead the people in prayer, and asked which of them would be content to step ahead of him. ʿUmar took his hand and the people gave him their pledge.[^s11.254][^s11.258] Someone once addressed him as "Khalīfat Allāh"; he answered that he was the successor of the Messenger of Allāh ﷺ and was content with that.[^s11.253]
+When the [[al-Anṣār|Anṣār]] proposed a leader from each side, ʿUmar reminded them that the Prophet ﷺ had ordered Abū Bakr to lead the people in prayer, and asked which of them would be content to step ahead of him. ʿUmar took his hand and the people gave him their pledge.[^s11.254][^s11.258] Someone once addressed him as "Khalīfat Allāh"; he answered that he was the successor of the Messenger of Allāh ﷺ and was content with that.[^s11.253]
 
 Among his merits as caliph are counted sending out the [[Sariyyat Usāmah b. Zayd|army of Usāmah]] against the advice of all, because the Prophet ﷺ had ordered it; fighting the [[Ḥurūb al-Riddah|people of the Riddah]] and going out against them in person; and appointing ʿUmar to succeed him.[^s11.262] His caliphate, in Ibn Isḥāq's reckoning, lasted two years, three months and twenty-two days.[^i4.150] It is treated in [[Khilāfat Abī Bakr al-Ṣiddīq]] and [[Saqīfat Banī Sāʿidah]].
 
 ## Family
 
-Before Islam Abū Bakr married Qutaylah bint ʿAbd al-ʿUzzā, who bore him ʿAbdullāh and [[Asmāʾ bint Abī Bakr|Asmāʾ]], and Umm Rūmān bint ʿĀmir, who bore him ʿAbd al-Raḥmān and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]. In Islam he married [[Asmāʾ bint ʿUmays]], who had been married to [[Jaʿfar b. Abī Ṭālib]] before him and who bore him Muḥammad, and Ḥabībah bint [[Khārijah b. Zayd]], whose daughter Umm Kulthūm was born after his death.[^s11.251] His father accepted Islam and narrated from the Prophet ﷺ.[^i4.145]
+Before Islam Abū Bakr married Qutaylah bint ʿAbd al-ʿUzzā, who bore him ʿAbdullāh and [[Asmāʾ bint Abī Bakr|Asmāʾ]], and Umm Rūmān bint ʿĀmir, who bore him ʿAbd al-Raḥmān and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]. In Islam he married [[Asmāʾ bint ʿUmays]], who had been married to [[Jaʿfar b. Abī Ṭālib]] before him and who bore him Muḥammad, and Ḥabībah bint [[Khārijah b. Zayd]], whose daughter Umm Kulthūm was born after his death.[^s11.251] His father accepted Islam, and Abū Bakr narrated from the Prophet ﷺ.[^i4.145]
 
 ## Standing with the Prophet ﷺ
 
 [[ʿAmr b. al-ʿĀṣ]] asked the Prophet ﷺ who was dearest to him. "ʿĀʾishah," he said. "And among men?" "Her father."[^bukh3662][^i4.149] The Prophet ﷺ also said that no one had been more generous to him with his company and his wealth than Abū Bakr, and that if he were to take an intimate friend (*khalīl*) other than his Lord, he would take Abū Bakr.[^s11.255]
 
-He was called *al-Awwāh*, the tender-hearted, for his compassion.[^i4.149][^s11.258] Ibn Ḥajar remarks that when Ibn al-Daghinnah, the chief of al-Qārah, restored his protection to Abū Bakr in Makkah, he described him in the same terms Khadījah had used of the Prophet ﷺ at the start of revelation, without any agreement between the two.[^i4.149]
+He was called *al-Awwāh*, the tender-hearted, for his compassion.[^i4.149][^s11.258] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] remarks that when Ibn al-Daghinnah, the chief of al-Qārah, restored his protection to Abū Bakr in Makkah, he described him in the same terms Khadījah had used of the Prophet ﷺ at the start of revelation, without any agreement between the two.[^i4.149]
 
 ## Death
 
-According to ʿĀʾishah ﵂, his illness began when he bathed on a cold day, Monday the seventh of Jumādā al-Ākhirah. He had a fever for fifteen days and could not go out to the prayer, which he told ʿUmar to lead. He died on the night of Tuesday, with eight nights of Jumādā al-Ākhirah remaining, in 13 AH.[^s11.260] Another account, from al-Zuhrī, says that he and al-Ḥārith b. Kaladah ate a dish that had been poisoned, and that both sickened and died on the same day a year later.[^i4.149]
+According to ʿĀʾishah ﵂, his illness began when he bathed on a cold day, Monday the seventh of Jumādā al-Ākhirah. He had a fever for fifteen days and could not go out to the prayer, which he told ʿUmar to lead. He died on the night of Tuesday, with eight nights of Jumādā al-Ākhirah remaining, in 13 AH.[^s11.260] Another account, from al-Zuhrī, says that he and al-Ḥārith b. Kaladah ate a dish that had been poisoned, and that both sickened and died on the same day a year later.[^i4.149][^i4.150]
 
-As he lay dying he asked ʿĀʾishah ﵂ on what day the Prophet ﷺ had died. She said Monday, and he said that he hoped for the same before night fell. He died on the night of Tuesday and was buried before morning.[^s11.261] ʿUmar prayed over him.[^s11.260]
+As he lay dying he asked ʿĀʾishah ﵂ on what day the Prophet ﷺ had died. She said Monday, and he said that he hoped for the same before night fell. He died on the night of Tuesday and was buried before morning.[^s11.261] ʿUmar prayed over him.[^s11.260] A report has it that he had asked to be buried beside the Messenger of Allāh ﷺ.[^s11.260]
 
 The best-known and most widely held view is that he was sixty-three when he died, though his age is disputed.[^s11.260] The month is disputed as well. His death is also dated to a Monday in Jumādā al-Ūlā of 13 AH; of the two, the report of "eight nights remaining of Jumādā al-Ākhirah" is the one that fits the length of his caliphate.[^i4.150]
 
@@ -143,7 +147,7 @@ Before he died he told ʿĀʾishah ﵂ that since taking charge of the Muslims' 
 
 1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, ed. ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ (Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995), vol. 4, pp. 144–150, no. 4835.
 2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]* (Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993), vols. 2–5, 11–12, at the pages cited.
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī* (al-Sulṭāniyyah edition), nos. 678, 3653, 3662.
+3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī* (al-Sulṭāniyyah edition), nos. 678, 3653, 3662, 3856.
 4. Muslim, *Ṣaḥīḥ Muslim*, ed. Muḥammad Fuʾād ʿAbd al-Bāqī, no. 2381.
 
 [^nasab]: *al-Iṣābah*, no. 4835 (4:144–145). The digital text of 4:145 prints the nisbah as التميمي; the lineage on the same lines runs through Taym b. Murrah.
@@ -157,6 +161,9 @@ Before he died he told ʿĀʾishah ﵂ that since taking charge of the Muslims' 
 [^s2.302]: *Subul al-Hudā*, 2:302.
 [^s2.303]: *Subul al-Hudā*, 2:303–304. The reconciliation is al-Muḥibb al-Ṭabarī's, following Ibn al-Ṣalāḥ.
 [^s2.305]: *Subul al-Hudā*, 2:305.
+[^s2.410]: *Subul al-Hudā*, 2:410.
+[^s2.411]: *Subul al-Hudā*, 2:411.
+[^bukh3856]: *Ṣaḥīḥ al-Bukhārī*, no. 3856.
 [^s3.94]: *Subul al-Hudā*, 3:94.
 [^s3.238]: *Subul al-Hudā*, 3:238.
 [^s3.239]: *Subul al-Hudā*, 3:239.
