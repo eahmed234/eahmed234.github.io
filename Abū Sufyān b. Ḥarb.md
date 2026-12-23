@@ -58,7 +58,7 @@ He was also among the nobles of [[Quraysh]] who went to [[Abū Ṭālib]] to see
 
 ### Rābigh and Badr
 
-The expedition of [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|ʿUbaydah b. al-Ḥārith]] met Abū Sufyān at a water called Aḥyāʾ, in Baṭn Rābigh.[^s6.13]
+The expedition of [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|ʿUbaydah b. al-Ḥārith]] met Abū Sufyān at a water called Aḥyāʾ, in Baṭn Rābigh. Abū Sufyān was over the polytheists, which al-Wāqidī holds to be the sound view; it is also said that it was Mikraz b. Ḥafṣ, or [[ʿIkrimah b. Abī Jahl]].[^s6.13]
 
 The cause of the expedition of [[Ghazwat Badr al-Kubrā|Badr]] was the news that Abū Sufyān was coming from al-Shām with a thousand camels of Quraysh carrying great wealth.[^s4.18] Learning from some riders that Muḥammad ﷺ had called people out against him, he hired Ḍamḍam b. ʿAmr al-Ghifārī for twenty *mithqāl*s and sent him to [[Makkah al-Mukarramah|Makkah]].[^s4.19] He then turned the caravan off the road and took it along the coast, leaving Badr on his left. Once it was safe he sent word to Quraysh that they had come out to protect their caravan, men and wealth, that Allāh had saved them, and that they should go back.[^s4.28][^s4.29]
 
@@ -90,7 +90,7 @@ After the peace of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Abū Baṣīr
 
 ### Before Heraclius
 
-During the truce Abū Sufyān was trading in al-Shām with a party of Quraysh when Heraclius summoned them to him at Īliyāʾ. As the nearest of them in lineage to the Prophet ﷺ, he was questioned about him, with his companions placed behind him to contradict him if he lied; he said that only shame at being reported a liar kept him from lying. He answered that the Prophet ﷺ was of noble lineage, that the weak followed him and were increasing, that he did not break his word, and that he commanded the worship of Allāh alone, prayer, truthfulness, chastity and the keeping of ties. Heraclius said that if this was true, the man would come to possess the ground beneath his feet, and had the Prophet's ﷺ letter read. Sent out amid the clamour, Abū Sufyān told his companions that the affair of "Ibn Abī Kabshah" had become great, since the king of the Romans feared him. He remained certain that the Prophet ﷺ would prevail until Allāh brought Islam into him.[^bukh7]
+During the truce Abū Sufyān was trading in al-Shām with a party of Quraysh when Heraclius summoned them to him at Īliyāʾ. As the nearest of them in lineage to the Prophet ﷺ, he was questioned about him, with his companions placed behind him to contradict him if he lied; he said that only shame at being reported a liar kept him from lying. He answered that the Prophet ﷺ was of noble lineage, that the weak followed him and were increasing, that he did not break his word, and that he commanded the worship of Allāh alone, prayer, truthfulness, chastity and the keeping of ties. Heraclius said that if this was true, the man would come to possess "the place of these two feet of mine", and had the Prophet's ﷺ letter read. Sent out amid the clamour, Abū Sufyān told his companions that the affair of "Ibn Abī Kabshah" had become great, since the king of the Romans feared him. He remained certain that the Prophet ﷺ would prevail until Allāh brought Islam into him.[^bukh7]
 
 ### His visit to Madīnah
 
