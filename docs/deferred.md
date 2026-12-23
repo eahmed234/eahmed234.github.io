@@ -1386,3 +1386,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.277.06 — «مائة سن وسنة», evidently «سنة»; reading taken: a hundred and one years
 - 2026-12-23 · ledger · I1.277.15 — «تلتثم», perhaps «تلتئم»; reading taken: the clouds gathering
 - 2026-12-23 · ledger · I1.278.02 — «وقال: لا نعلم …» names no speaker (evidently al-Ṭabarānī); reading taken: "He said"
+- 2026-12-23 · ledger · B12.446.01 — *al-Bidāyah* gives Anas's mother as «أم حرام مليكة», against Umm Sulaym elsewhere (I1.412.03, M2481.01); reading taken: entry as printed; the note should name the mother Umm Sulaym and not repeat «أم حرام»
+- 2026-12-23 · ledger · S11.414.02 — «مائة سنة إلا ستة», against «إلا سنة» (I1.277.01); reading taken: "less six" as printed, not to be preferred
+- 2026-12-23 · ledger · I1.412.01 — whether al-Barāʾ b. Mālik was Anas's full or paternal half-brother; reading taken: both views kept
