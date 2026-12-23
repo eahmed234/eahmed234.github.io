@@ -6,6 +6,14 @@ aliases:
   - al-Bara ibn Ma'rur
   - Abū Bishr
 type: person
+kunya: Abū Bishr
+nisbah: al-Anṣārī al-Khazrajī al-Salamī
+spouse: Khulaysah bint Qays
+children:
+  - "[[Bishr b. al-Barāʾ]]"
+  - Umm Bishr
+role: Naqīb
+death: A month before the Prophet's ﷺ arrival in Madīnah
 tags:
   - person
   - sahabi
@@ -14,38 +22,70 @@ tags:
   - naqib
   - chieftain
   - unverified
-death: Ṣafar 1 AH (Madīnah, buried in al-Baqīʿ)
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 132, 201–203, 215; vol. 8, p. 372); [[al-Iṣābah]] (1:415–416, entry 622)"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:415–416, no. 622); [[Subul al-Hudā war-Rashād]] (3:201–208)"
 ---
 
-# al-Barāʾ b. Maʿrūr (البراء بن معرور السلمي) ﵁
-*Abū Bishr al-Khazrajī al-Salamī — Chieftain of Banū Salimah, Chief Naqīb of al-ʿAqabah, The First to Face the Kaʿbah, and The First to Bequeath One-Third*
+# al-Barāʾ b. Maʿrūr (البراء بن معرور) ﵁
+*Abū Bishr al-Salamī, chief of his people, one of the naqībs of al-ʿAqabah, and the first to face the Kaʿbah in prayer*
 
-## 1. Lineage, Clan Associations & Leadership
-He is al-Barāʾ b. Maʿrūr b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanam b. Kaʿb b. Salimah b. Saʿd b. ʿAlī b. Asad b. Sāridah b. Tazīd b. Jusham b. al-Khazraj al-Anṣārī al-Khazrajī al-Salamī (kunya: Abū Bishr) (*al-Iṣābah*, 1:415). He was the supreme chieftain, venerable elder, and obeyed leader of the Banū Salimah clan of the Khazraj (*Subul al-Hudā*, 3:201; *al-Iṣābah*, 1:415). 
+Al-Barāʾ b. Maʿrūr ﵁ was one of the [[al-Anṣār|Anṣār]], a chief of his people and one of the *naqībs* (the leaders named at al-ʿAqabah). He faced the Kaʿbah in prayer before the Messenger of Allāh ﷺ did, and died before the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]].[^i1.415][^s3.202][^s8.372]
 
-He was the father of the noble Companion and warrior **[[Bishr b. al-Barāʾ]]** ﵁, who was later martyred alongside the Messenger of Allāh ﷺ following the eating of the poisoned sheep at Khaybar (*al-Iṣābah*, 1:427; *Subul al-Hudā*, 5:134).
+## Lineage and family
+He was al-Barāʾ b. Maʿrūr b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanm b. Kaʿb b. Salimah b. Saʿd b. ʿAlī b. Asad b. Sāridah b. Tazīd b. Jusham b. [[al-Khazraj]] al-Anṣārī al-Khazrajī al-Salamī, Abū Bishr.[^i1.415] He is also named as one of the two maternal uncles of [[Jābir b. ʿAbdillāh]] ﵄ who brought Jābir to witness al-ʿAqabah.[^bukh3890]
 
-## 2. The Second Pledge of al-ʿAqabah
-At [[Bayʿat al-ʿAqabah al-Thāniyah]] (13th year of Nubūwah), al-Barāʾ set out from Madīnah as the elder and leader of the Yathrib delegation (*Subul al-Hudā*, 3:201; *al-Iṣābah*, 1:415). When the meeting convened in secret at the mountain pass near Mina in the presence of the Prophet ﷺ and his uncle **[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]**, al-ʿAbbās delivered an opening address emphasizing the solemnity and perils of the covenant (*Subul al-Hudā*, 3:201–202).
+His wife was Khulaysah bint Qays b. Thābit al-Ashjaʿiyyah, of Banū Duhmān, who gave the pledge, transmitted ḥadīth and was the mother of his son [[Bishr b. al-Barāʾ|Bishr]] ﵁.[^i8.106] Her name also appears as Khulaydah.[^i8.364] Bishr witnessed al-ʿAqabah with his father, then [[Ghazwat Badr al-Kubrā|Badr]] and what came after it. He died after [[Ghazwat Khaybar|Khaybar]] from a mouthful of the poisoned sheep that he ate with the Prophet ﷺ.[^i1.426]
 
-Al-Barāʾ stepped forward as the official spokesman of the Anṣār, responding with resolute courage:
-> *"We have heard what you said... By Him Who sent you with the Truth as a Prophet, we shall surely protect you from whatever we protect our own women and children! Take our covenant, O Messenger of Allāh, for by Allāh, we are people of war and inheritors of weapons from generation to generation!"* (*Subul al-Hudā*, 3:202).
+Al-Barāʾ also had a daughter, Umm Bishr; her own name is said to have been Khulaydah, and also al-Sulāf. When [[Kaʿb b. Mālik]] ﵁ was dying, she came to him and asked him to give her greeting to her father if he met him.[^i8.364]
 
-When the pledge of allegiance was enacted, al-Barāʾ b. Maʿrūr was the very first person whose hand struck the hand of the Messenger of Allāh ﷺ in fealty (*al-Iṣābah*, 1:415; *Subul al-Hudā*, 3:203, 215). The Prophet ﷺ designated him as one of the twelve Nuqabāʾ (*al-Iṣābah*, 1:415).
+## The journey to Makkah and the qiblah
+Kaʿb b. Mālik related that they set out among the pilgrims of their people who were still polytheists, having already prayed and gained understanding, and that al-Barāʾ, their chief and elder, was with them. At the outskirts of al-Baydāʾ he told them that he had decided not to put "this structure", the Kaʿbah, behind his back, and to pray towards it. They answered that they had heard only that the Prophet ﷺ prayed towards al-Shām and would not oppose him. When the time of prayer came they therefore faced al-Shām and he faced the Kaʿbah. They faulted him for it, but he persisted until they reached [[Makkah al-Mukarramah|Makkah]].[^s3.201][^s3.202]
 
-## 3. Historic Precedents in Islam
-Classical biographers record three historic precedents established by al-Barāʾ b. Maʿrūr in the early development of Islamic rites:
-1. **The First to Strike the Prophetic Hand in Fealty**: According to the narration of Ibn Isḥāq and the consensus of the scholars of Sīrah, he was the very first pledger at the Second Pledge of al-ʿAqabah (*al-Iṣābah*, 1:415; *Subul al-Hudā*, 3:215).
-2. **The First to Face the Kaʿbah in Prayer**: While traveling from Madīnah to Makkah prior to the pledge, al-Barāʾ announced that he refused to place the Ancient House behind his back in prayer, so he prayed facing directly toward the Kaʿbah while the rest of the Companions faced Jerusalem (*Bayt al-Maqdis*) (*Subul al-Hudā*, 3:132, 215; *al-Iṣābah*, 1:415). When he inquired of the Prophet ﷺ in Makkah, the Messenger of Allāh ﷺ advised him to adhere to the appointed Qiblah of the time until divine instruction descended (*al-Iṣābah*, 1:415).
-3. **The First to Bequeath One-Third of Wealth**: In his final illness, al-Barāʾ established the legal precedent of the testamentary bequest of one-third (*al-waṣiyyah bil-thuluth*), instructing that one-third of his wealth be bequeathed to the Messenger of Allāh ﷺ to distribute as he pleased in the path of Allāh (*al-Iṣābah*, 1:415; *Subul al-Hudā*, 3:215).
+There he asked Kaʿb to take him to the Messenger of Allāh ﷺ, for their opposition had left him uneasy. They found the Prophet ﷺ sitting in the mosque with [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, who introduced al-Barāʾ as the chief of his people. Al-Barāʾ told the Prophet ﷺ what he had done, and the Prophet ﷺ answered: «قد كنت على قبلة لو صبرت عليها» ("You were upon a qiblah, had you been patient with it"). Al-Barāʾ returned to the qiblah of the Messenger of Allāh ﷺ and prayed towards al-Shām. His family claimed that he prayed towards the Kaʿbah until he died, but Kaʿb denied this.[^s3.202]
 
-## 4. Demise & Prophetic Funeral Prayer
-Al-Barāʾ fell gravely ill in Madīnah in Ṣafar 1 AH, approximately one month prior to the arrival of the Prophet ﷺ during the Hijrah (*al-Iṣābah*, 1:416; *Subul al-Hudā*, 8:372). Upon his deathbed, he instructed his family that his face and his grave be directed toward the Kaʿbah (*al-Iṣābah*, 1:415).
+According to another report from Kaʿb, al-Barāʾ was the first to face the Kaʿbah, both in his life and at his death, before the Messenger of Allāh ﷺ faced it. When word of this reached the Prophet ﷺ, he ordered him to face [[Bayt al-Maqdis]], and he obeyed; but at his death he told his family to turn him towards the Kaʿbah.[^i1.415b] A verse of ʿAwn b. Ayyūb al-Anṣārī claims for his people "the one who prayed, the first of the people, facing the Kaʿbah", meaning al-Barāʾ.[^s3.202]
 
-When the Messenger of Allāh ﷺ arrived in Madīnah, he went with his Companions to the newly made grave of al-Barāʾ b. Maʿrūr in **[[Jannat al-Baqīʿ]]** (*Subul al-Hudā*, 8:372; *al-Iṣābah*, 1:415). The Prophet ﷺ aligned the ranks behind him and performed the funeral prayer over his grave, pronouncing four Takbīrs (*ṣallā ʿalā qabrihi wa-kabbara ʿalayhi arbaʿ takbīrāt*) (*Subul al-Hudā*, 8:372; *al-Iṣābah*, 1:415). The Messenger of Allāh ﷺ accepted the one-third bequest al-Barāʾ had willed to him, and then generously restored the entire amount back to al-Barāʾ's children (*al-Iṣābah*, 1:415).
+## The pledge at al-ʿAqabah
+On the night of the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge at al-ʿAqabah]], al-ʿAbbās spoke first. Al-Barāʾ replied: "We have heard what you said. By Allāh, if there were in our souls other than what you say, we would have said it; but we want faithfulness and truthfulness, and we give our lives in defence of the Messenger of Allāh ﷺ."[^s11.96] The Prophet ﷺ asked for their pledge to protect him as they protected their women and children. Al-Barāʾ took his hand and said: "Yes, by the One who sent you with the truth, we shall protect you as we protect our womenfolk. Take our pledge, O Messenger of Allāh, for we are sons of war and people of arms, which we have inherited from elder to elder."[^s3.203][^s3.204][^s3.209] While he was still speaking, Abū al-Haytham b. al-Tayyihān interrupted to ask whether the Prophet ﷺ would return to his own people and leave them once Allāh had given him victory.[^s3.204]
 
-## 5. Classical References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 1, pp. 415–416 (entry no. 622).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 3, p. 132 (*Qiṣṣat Qiblat al-Kaʿbah*); vol. 3, pp. 201–203 (*Bayʿat al-ʿAqabah al-Thāniyah*); vol. 3, p. 215 (*Awāʾil al-Barāʾ b. Maʿrūr*).
-3. *Subul al-Hudā*, vol. 8, p. 372 (*Ṣalāt al-Nabī ﷺ ʿalā Qabr al-Barāʾ b. Maʿrūr*).
+In Kaʿb's account, al-Barāʾ was the first to strike the hand of the Messenger of Allāh ﷺ in pledge, and the others pledged after him;[^s3.206][^i1.415] [[Ibn Isḥāq]] also holds that he was first.[^i1.415][^s3.214] [[Banū al-Najjār]], however, claimed that [[Asʿad b. Zurārah]] was first, and [[Banū ʿAbd al-Ashhal]] that it was Abū al-Haytham.[^s3.206] Al-Barāʾ was one of the *naqībs*.[^i1.415][^s3.204]
+
+## Death and bequest
+Al-Barāʾ died before the Prophet ﷺ arrived in Madīnah,[^s8.372] a month before his arrival.[^i1.416] He had instructed that he be turned towards the Kaʿbah,[^s12.53] and his grave was turned that way.[^i1.415c] He was the first to bequeath a third of his wealth.[^i1.415][^s3.215] The bequest was to the Prophet ﷺ, to spend as he wished; the Prophet ﷺ returned it,[^i1.415d] accepting it and then giving it back to al-Barāʾ's children.[^i1.415c]
+
+When the Prophet ﷺ arrived, he prayed over al-Barāʾ's grave with four *takbīrs*.[^s8.372][^i1.415c] Al-Barāʾ is counted among the Muslims who died before the prayer was made obligatory and before the qiblah was changed.[^s3.374]
+
+## Disputed points
+- **Which pledge:** a report from al-Zuhrī places him among those who made the first pledge at al-ʿAqabah.[^i1.415e]
+- **Why he was not told to repeat his prayers:** it has been said that the Prophet ﷺ did not order him to repeat the prayers he had made towards the Kaʿbah because he became Muslim only on seeing the Prophet ﷺ. Al-Ṣāliḥī rejects this, holding that the course of the story requires that he was already Muslim, and suggests that he may have followed what he had learned from Jewish scholars, that the awaited prophet's qiblah was the Kaʿbah. Al-Suhaylī's explanation is that he had acted on an interpretation of his own.[^s3.208]
+- **A visit during illness:** a report of al-Ṭabarānī from Kaʿb b. Mālik says that the Prophet ﷺ visited al-Barāʾ when he was seized by *dhubḥah* (an ailment) and ordered that he be cauterised.[^s12.160] One of its narrators is weak,[^s12.160n] and other reports have al-Barāʾ die before the Prophet ﷺ reached Madīnah.[^s8.372]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar
+
+[^bukh3890]: *Ṣaḥīḥ al-Bukhārī*, no. 3890; the identification of al-Barāʾ is from Ibn ʿUyaynah.
+[^i1.415]: *al-Iṣābah*, no. 622 (1:415).
+[^i1.415b]: *al-Iṣābah*, no. 622 (1:415), from Yaʿqūb b. Sufyān.
+[^i1.415c]: *al-Iṣābah*, no. 622 (1:415), from Ibn Shāhīn with a soft (*layyin*) chain.
+[^i1.415d]: *al-Iṣābah*, no. 622 (1:415), from al-Ṭabarānī.
+[^i1.415e]: *al-Iṣābah*, no. 622 (1:415), from Mūsā b. ʿUqbah.
+[^i1.416]: *al-Iṣābah*, no. 622 (1:416), from Ibn Isḥāq and others.
+[^i1.426]: *al-Iṣābah*, no. 654 (1:426), from Ibn Isḥāq.
+[^i8.106]: *al-Iṣābah*, no. 11106 (8:106–107), from Ibn Saʿd.
+[^i8.364]: *al-Iṣābah*, nos. 11911 and 11913 (8:364).
+[^s3.201]: *Subul al-Hudā*, 3:201, from Ibn Isḥāq.
+[^s3.202]: *Subul al-Hudā*, 3:202.
+[^s3.203]: *Subul al-Hudā*, 3:203.
+[^s3.204]: *Subul al-Hudā*, 3:204.
+[^s3.206]: *Subul al-Hudā*, 3:206.
+[^s3.208]: *Subul al-Hudā*, 3:208.
+[^s3.209]: *Subul al-Hudā*, 3:209.
+[^s3.214]: *Subul al-Hudā*, 3:214.
+[^s3.215]: *Subul al-Hudā*, 3:215.
+[^s3.374]: *Subul al-Hudā*, 3:374.
+[^s8.372]: *Subul al-Hudā*, 8:372, from Musaddad and al-Ḥārith.
+[^s11.96]: *Subul al-Hudā*, 11:96, from Ibn Isḥāq, Ibn Qutaybah, Ibn Saʿd and Abū ʿUmar.
+[^s12.53]: *Subul al-Hudā*, 12:53.
+[^s12.160]: *Subul al-Hudā*, 12:160.
+[^s12.160n]: *Subul al-Hudā*, 12:160 n. 2 (taḥqīq), citing al-Haythamī.
