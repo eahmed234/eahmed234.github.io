@@ -797,3 +797,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.251.05 — «فيها أبو بكر وعمرو» in Ibn Saʿd's report, perhaps «وعمر»; reading taken: only Abū Bakr is named
 - 2026-12-22 · verify · S6.250.13 — «وقتل قاتل أبيه», active or passive; reading taken: the killer was killed in the raid, no slayer named
 - 2026-12-22 · verify · S6.249.09 — «وعيناه تهملان» does not strictly say whose eyes; reading taken: the tears are not mentioned
+
+## Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman
+- 2026-12-22 · ledger · S6.238.02 — the page does not mark where the words of Muḥammad b. ʿUmar and Ibn Saʿd end; reading taken: only the opening is entered as theirs, the rest as plain narrative
+- 2026-12-22 · ledger · S6.239.11 — the report of the well opens «قالوا» with no named subject or date; reading taken: "They said", placed as the chapter has it, not tied to a moment of the expedition
+- 2026-12-22 · ledger · S6.239.09 — «ما أشكيتهم»; reading taken: the gharīb's sense, "I did not remove their grievance"
+- 2026-12-22 · ledger · S6.240.04 — the gharīb on Masʿūd b. Sinān is garbled («نسب أسليما», «أسلمياف»); reading taken: "perhaps Aslamī, an ally of the Banū Salimah", kept as a hedge
