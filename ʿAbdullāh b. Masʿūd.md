@@ -19,7 +19,7 @@ tags:
   - unverified
 kunya: Abū ʿAbd al-Raḥmān
 nisbah: al-Hudhalī
-mother: Umm ʿAbd bint ʿAbd Wadd b. Suwāʾah
+mother: Umm ʿAbd Allāh bint ʿAbd Wadd b. Suwāʾah
 tribe: "[[Banū Hudhayl|Hudhayl]]"
 confederacy: "[[Banū Zuhrah]]"
 spouse: Zaynab al-Thaqafiyyah
@@ -47,7 +47,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]], no. 
 
 ## Lineage and family
 
-He was ʿAbdullāh b. Masʿūd b. Ghāfil b. Ḥabīb b. Shamkh b. Fār b. Makhzūm b. Ṣāhilah b. Kāhil b. al-Ḥārith b. Taym b. Saʿd b. Hudhayl al-Hudhalī.[^i4.198][^i4.199] He was an ally (*ḥalīf*) of [[Banū Zuhrah]], with whose ʿAbd al-Ḥārith b. Zuhrah his father had made an alliance. His mother, Umm ʿAbd bint ʿAbd Wadd b. Suwāʾah, became a Muslim and was a Companion.[^i4.199] His brother ʿUtbah b. Masʿūd was among the emigrants to [[Abyssinia|al-Ḥabashah]].[^s2.403]
+He was ʿAbdullāh b. Masʿūd b. Ghāfil b. Ḥabīb b. Shamkh b. Fār b. Makhzūm b. Ṣāhilah b. Kāhil b. al-Ḥārith b. Taym b. Saʿd b. Hudhayl al-Hudhalī.[^i4.198][^i4.199] He was an ally (*ḥalīf*) of [[Banū Zuhrah]], with whose ʿAbd al-Ḥārith b. Zuhrah his father had made an alliance. His mother, Umm ʿAbd Allāh bint ʿAbd Wadd b. Suwāʾah, became a Muslim and was a Companion.[^i4.199] His brother ʿUtbah b. Masʿūd was among the emigrants to [[Abyssinia|al-Ḥabashah]].[^s2.403]
 
 His wife Zaynab al-Thaqafiyyah and his sons ʿAbd al-Raḥmān and Abū ʿUbaydah narrated from him.[^i4.199] Zaynab used to spend on him and on orphans in her care. When she asked the Prophet ﷺ through [[Bilāl b. Rabāḥ|Bilāl]] whether this counted as charity, he said: "Yes; she has two rewards: the reward of kinship and the reward of charity."[^bukh1466]
 
