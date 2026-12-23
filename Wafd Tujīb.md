@@ -2,18 +2,20 @@
 title: "Wafd Tujīb"
 arabic: "وفد تجيب"
 type: event
+date_hijri: "9 AH"
 tags:
   - event
   - wufud
   - madinan_era
+  - 9-ah
   - unverified
-primary_source: "*Subul al-Hudā*, 6:285–286"
+primary_source: "*Subul al-Hudā*, 6:285–286; 10:202"
 ---
 
 # Wafd Tujīb (وفد تجيب)
 *The delegation of Tujīb, of al-Sakūn, to the Prophet ﷺ*
 
-The delegation of Tujīb, who are of al-Sakūn, a clan of Yemen, was a party of thirteen men who came to the Messenger of Allāh ﷺ bringing the *ṣadaqāt* (alms due) that Allāh had made obligatory on their wealth.[^s6.285][^s6.286] They stayed some days, asking him about the Qurʾān and the *sunan*, and left with gifts. A youth among them asked him to pray for his forgiveness and for wealth of the heart, and later held firm when people of Yemen turned back from Islam.[^s6.285]
+The delegation of Tujīb, who are of al-Sakūn, a clan of Yemen, was a party of thirteen men who came to the Messenger of Allāh ﷺ bringing the *ṣadaqāt* (alms due) that Allāh had made obligatory on their wealth.[^s6.285][^s6.286] They came in the year 9 AH.[^s10.202] They stayed some days, asking him about the Qurʾān and the *sunan*, and left with gifts. A youth among them asked him to pray for his forgiveness and for wealth of the heart, and the prayer was answered.[^s6.285][^s10.202] When people of Yemen later turned back from Islam, he reminded his people of Allāh and Islam, and none of them turned back.[^s6.285]
 
 ## Arrival
 
@@ -31,7 +33,7 @@ The youth introduced himself as one of Banū Abdhā, of the group whose needs th
 
 ## Later meeting at Minā
 
-The delegation went back to their families. In the year 10 AH they met the Messenger of Allāh ﷺ at [[Minā]] and said that they were Banū Abdhā. He asked them about the youth, and they swore that they had never seen his like, nor heard of anyone more content with what Allāh had provided him: if people were dividing up the world, he would not look towards it.[^s6.285]
+The delegation went back to their families. In the year 10 AH they met the Messenger of Allāh ﷺ during the season at [[Minā]] and said that they were Banū Abdhā.[^s6.285][^s10.202] He asked them about the youth, and they swore that they had never seen his like, nor heard of anyone more content with what Allāh had provided him: if people were dividing up the world, he would not look towards it.[^s6.285]
 
 The Prophet ﷺ praised Allāh and said: "I hope that he will die whole." One of them asked whether a man did not die whole, and he answered that a man's desires and cares branch out into the valleys of the world, that his appointed time may overtake him in one of those valleys, and that Allāh does not care in which of them he perishes. The delegates related that the youth lived among them in the best state, the most renouncing of the world and the most content with his provision.[^s6.285]
 
@@ -41,7 +43,8 @@ When the Messenger of Allāh ﷺ died and some of the people of Yemen [[Ḥurūb
 
 ## References
 
-- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 6 (Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993).
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vols. 6, 10 (Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993).
 
 [^s6.285]: *Subul al-Hudā*, 6:285.
 [^s6.286]: *Subul al-Hudā*, 6:286.
+[^s10.202]: *Subul al-Hudā*, 10:202.
