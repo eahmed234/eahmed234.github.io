@@ -1212,3 +1212,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S10.243.02 — the report of his oaths is marked *munqaṭiʿ*, and prints «فغلبوا أهل البصرة»; reading taken: the grading kept, the people of al-Baṣrah overcome
 - 2026-12-23 · verify · I4.474.07 — unclear whether «وأجمعوا» covers his age (ninety-three) as well as his death at Ṣiffīn, since *al-Bidāyah* 10:652 gives 91, 93 or 94; reading taken: the three ages reported, ninety-three said to stand in the statement of agreement, the agreement not extended to the age in so many words
 - 2026-12-23 · fix · S 3:267 — ledger has no entry for the gloss limiting «أول من بنى مسجدا» («يعني لعامة المسلمين أو للنبي … بالمدينة … وإن كان قد بني غيره من المساجد»); reading taken: the first, with the limit stated
+
+## Abū Sufyān b. Ḥarb
+- 2026-12-23 · ledger · I3.333.09 — «وكان عاملها حينئذ عمرو بن حزم»: unclear whether «عاملها» refers to Makkah (nearest) or Najrān; reading taken: "its governor", a note does not name the place
+- 2026-12-23 · ledger · I3.333.17 — «أدما» is unvocalised (hides or condiment) and not glossed; reading taken: left as *adam*
+- 2026-12-23 · ledger · I3.334.08 — «أيده ببني الأصفر» looks corrupt; reading taken: kept in Arabic, not to be rendered in a note
+- 2026-12-23 · ledger · I3.335.03 — «لست خلون من خلافة عثمان», «لتسع خلون» print no unit; reading taken: "six", "nine" passed, years not stated
