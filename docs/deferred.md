@@ -1703,3 +1703,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S3.272.05 — «وهو آخذ بزمام راحلته» does not say whether ʿUtbān or Nawfal held the rein and spoke; reading taken: "one holding the rein", neither named
 - 2026-12-23 · rewrite · S3.272.04 / S4.110.20 — *Subul* vocalises the name ʿItbān (kasrah), while the file name is "ʿUtbān"; reading taken: file name kept, ʿItbān given as a vocalisation and alias
 - 2026-12-23 · verify · I8.305.01 — «ذكرها ابن حبيب أيضا، وكانت زوج عتبان بن مالك» can be read with the marriage either inside or outside Ibn Ḥabīb's mention; reading taken: marriage stated as fact, not attributed to Ibn Ḥabīb
+
+## ʿĀṣim b. ʿAdī
+- 2026-12-23 · ledger · I3.464.02 — «من طريق أبيه إلى أبي القداح بن عاصم عنه» looks disturbed and does not say what is narrated; reading taken: the wording rendered as printed
+- 2026-12-23 · ledger · I3.464.02 / .05 / .06 — «أبي القداح» / «ابن القداح», with «النداح» in one manuscript; reading taken: Abū al-Qaddāḥ as printed
+- 2026-12-23 · ledger · I3.464.04 — «الطبراني» among those who narrated from him looks like a misprint; reading taken: entry keeps the print
