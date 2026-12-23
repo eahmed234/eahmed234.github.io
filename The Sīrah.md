@@ -375,7 +375,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 
 ### Companions of the Supreme Conquest (Fatḥ Makkah)
 - [[ʿUthmān b. Ṭalḥah]] ﵁ — *Hereditary custodian of the Kaʿbah key entrusted with the eternal trust by the Prophet ﷺ fulfilling Qurʾān 4:58*
-- [[ʿAmr b. Sālim al-Khuzāʿī]] ﵁ — *Chieftain of Banū Kaʿb, reciter of the stirring plea of al-Watīr, and standard-bearer of Khuzāʿah*
+- [[ʿAmr b. Sālim al-Khuzāʿī]] ﵁ — *Head of Khuzāʿah, who sought the Prophet's ﷺ help after al-Watīr and carried one of its banners at the Conquest*
 - [[Abū Quḥāfah]] ﵁ — *Venerable father of Abū Bakr al-Ṣiddīq who embraced Islam on the Day of Conquest and first whose hair was dyed in Islam*
 - [[Suhayl b. ʿAmr]] ﵁ — *Khaṭīb Quraysh, negotiator of al-Ḥudaybiyah, eloquent orator who held Makkah to Islam upon the Prophet's death; died, on the more common view, in the plague of ʿAmwās*
 - [[ʿIkrimah b. Abī Jahl]] ﵁ — *Son of Abū Jahl who accepted Islam after the Conquest of Makkah and was martyred after the Prophet's ﷺ death*

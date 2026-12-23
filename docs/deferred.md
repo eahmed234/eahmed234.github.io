@@ -1484,3 +1484,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.522.04 — who says «قال: فأقمنا» and who «ذكرت»; reading taken: no speaker named
 - 2026-12-23 · ledger · I5.224.03 — the speaker of «قال» and which nasab Ibn Shāhīn gave; reading taken: "He said", taken as Ibn al-Athīr, nasab not identified
 - 2026-12-23 · rewrite · S5.202.31 — Maymūnah's report in *Subul* prints «بكر بن وائل» where *al-Iṣābah* 4:522 has Banū Bakr; reading taken: Banū Bakr
+- 2026-12-23 · verify · I5.224.02 — «ولا وجه لاستدراكه» may be Ibn al-Athīr's words or Ibn Ḥajar's; reading taken: "has likewise been judged groundless", no speaker named
+- 2026-12-23 · verify · S5.203.31 — «فما برح» does not say who had not yet moved; reading taken: "A cloud then passed"
