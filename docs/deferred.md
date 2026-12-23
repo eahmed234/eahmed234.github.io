@@ -920,3 +920,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.190.10 — «فانصرف القوم…» turns to the third person with no source named; reading taken: a separate entry, not attributed to the joint report
 - 2026-12-22 · ledger · S6.190.10 / S6.191.11 — «يبين» in the narrative, «يين» in the gharīb; reading taken: each kept as printed
 - 2026-12-22 · ledger · S6.191.03 — «أما ذلك فوقع ثلاث مرات» reads oddly; reading taken: "it happened three times"
+- 2026-12-22 · rewrite · S6.190.10 / S6.191.11 — the note must name the place on the party's route; reading taken: "Yayn", the form the gharīb vocalises
+- 2026-12-22 · rewrite · S6.190.01 — Ramaḍān is named but the chapter states no year and no count from the hijrah; reading taken: the old `8-ah` tag and "8 AH" removed from the note (the hub line still has "Ramaḍān 8 AH")

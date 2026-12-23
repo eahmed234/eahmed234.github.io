@@ -5,72 +5,60 @@ type: event
 tags:
   - event
   - sariyyah
-  - 8-ah
   - madinan_era
   - unverified
-date_hijri: "al-Awwal min Ramaḍān 8 AH"
+date_hijri: "Beginning of Ramaḍān, before the conquest of Makkah"
+location: "Baṭn Iḍam"
 leader: "[[Abū Qatādah al-Anṣārī]] ﵁"
-adversaries:
-  - "Tactical Diversion; Incident of ʿĀmir b. al-Aḍbaṭ and Muḥallim b. Jaththāmah"
-strength_muslim: 8 men
-casualties_enemy: "1 killed (ʿĀmir b. al-Aḍbaṭ al-Ashjaʿī)"
-casualties_muslim: 0
-location: "Baṭn Iḍam (Valley 3 postal stages from Madīnah)"
+strength_muslim: "Eight men sent with Abū Qatādah"
+outcome: "No gathering met; ʿĀmir b. al-Aḍbaṭ killed after greeting the party with the greeting of Islam"
 quranic_reference: "Sūrat al-Nisāʾ (4:94)"
 primary_source: "*Subul al-Hudā*, 6:190–191"
 ---
 
 # Sariyyat Baṭn Iḍam (سرية أبي قتادة إلى بطن إضم)
-*The eight-man strategic diversionary detachment commanded by Abū Qatādah al-Anṣārī prior to Fatḥ Makkah and the revelation of Qurʾān 4:94*
+*The expedition of Abū Qatādah to Baṭn Iḍam before the conquest of Makkah*
 
-## 1. Strategic Diversion for the Conquest of Makkah
+The Sariyyat Baṭn Iḍam was an expedition that the Prophet ﷺ sent under [[Abū Qatādah al-Anṣārī|Abū Qatādah al-Ḥārith b. Ribʿī]] ﵁ at the beginning of Ramaḍān, before the [[Fatḥ Makkah|conquest of Makkah]], to draw attention away from his intended march on Makkah. The party met no enemy gathering, but one of its members, Muḥallim b. Jaththāmah al-Laythī, killed ʿĀmir b. al-Aḍbaṭ al-Ashjaʿī after ʿĀmir had greeted them with the greeting of Islam, and a verse of [[Sūrat al-Nisāʾ]] was revealed concerning them.[^s6.190]
 
-In the beginning of Ramaḍān 8 AH, when the Prophet ﷺ resolved to march secretly upon Makkah for **[[Fatḥ Makkah]]**, he maintained total operational security (*Subul al-Hudā*, 6:190). To conceal the actual axis of advance and deceive enemy informants into believing that the Muslim army was targeting the northern desert tribes, the Prophet ﷺ dispatched a mobile detachment of **eight men** northward toward **Baṭn Iḍam** (*Subul al-Hudā*, 6:190). 
+## Purpose and dispatch
 
-Baṭn Iḍam was a prominent valley located three postal stages (*thalāthati burud*) north of Madīnah (*Subul al-Hudā*, 6:190, 191). The Prophet ﷺ placed the detachment under the trusted cavalry commander **[[Abū Qatādah al-Anṣārī]]** ﵁ (*Subul al-Hudā*, 6:190). Among the eight men in the unit were:
-- **[[ʿAbdullāh b. Abī Ḥadrad al-Aslamī]]** ﵁
-- **Muḥallim b. Jaththāmah al-Laythī**
+When the Prophet ﷺ wanted to head for [[Makkah al-Mukarramah|Makkah]], he sent Abū Qatādah with eight men to Baṭn Iḍam, so that it would be thought that he had set out for that district and reports to that effect would spread. Muḥallim b. Jaththāmah was among them.[^s6.190] Iḍam is a valley and a mountain at [[al-Madīnah al-Munawwarah|Madīnah]], three *burud* (stages of the post road) from the city.[^s6.191]
 
-## 2. The Encounter at Baṭn Iḍam
+## The killing of ʿĀmir b. al-Aḍbaṭ
 
-While the patrol traversed the valley bed of Baṭn Iḍam, a traveler named **ʿĀmir b. al-Aḍbaṭ al-Ashjaʿī** rode past them mounted upon a young camel (*qaʿūd*), carrying provisions and a leather vessel of milk (*waṭb min laban*) (*Subul al-Hudā*, 6:190). 
+When the party was at Baṭn Iḍam, ʿĀmir b. al-Aḍbaṭ passed them on a young camel, carrying a few goods and a skin of milk. He greeted them with the greeting of Islam, and they held back from him. Muḥallim, however, attacked and killed him on account of something that had been between them, and took his camel and goods.[^s6.190]
 
-Upon seeing the armed Muslim detachment, ʿĀmir greeted them with the Islamic greeting of peace (*sallama ʿalaynā bi-taḥiyyat al-Islām*) (*Subul al-Hudā*, 6:190). Recognizing the greeting, Abū Qatādah and the rest of the company withheld their weapons (*Subul al-Hudā*, 6:190). 
+## Return
 
-However, Muḥallim b. Jaththāmah harbored an old blood feud from the pre-Islamic Jahiliyyah against ʿĀmir (*Subul al-Hudā*, 6:190). Overriding the greeting of peace, Muḥallim charged ʿĀmir, killed him, and seized his mount and provisions (*Subul al-Hudā*, 6:190).
+The party turned back without having met any gathering. At Dhū Khushub, a valley one night's journey from Madīnah,[^s6.191] they learned that the Prophet ﷺ had set out for Makkah. They went by way of Yayn, a valley with a spring, and caught up with him at al-Suqyā,[^s6.190] a large village of the district of al-Furʿ.[^s6.191]
 
-## 3. Revelation of Qurʾān 4:94 (Āyat al-Tabayyun)
+## Revelation
 
-Finding no enemy mobilization at Iḍam, the detachment turned back toward Madīnah (*Subul al-Hudā*, 6:190). Upon reaching Dhū Khashab, they learned that the Prophet ﷺ had already mobilized the grand army of ten thousand and marched south toward Makkah (*Subul al-Hudā*, 6:190). Accelerating their pace along the route of Yubayyin, they overtook the Prophet ﷺ at **al-Suqyā** (*Subul al-Hudā*, 6:190).
+When they came to the Messenger of Allāh ﷺ and told him what had happened, this verse came down concerning them:[^s6.190]
 
-When they reported the tragic slaying of ʿĀmir b. al-Aḍbaṭ, Allāh revealed the momentous divine decree in **Sūrat al-Nisāʾ (4:94)** (*Subul al-Hudā*, 6:190):
-> ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا ضَرَبْتُمْ فِي سَبِيلِ اللَّهِ فَتَبَيَّنُوا وَلَا تَقُولُوا لِمَنْ أَلْقَىٰ إِلَيْكُمُ السَّلَامَ لَسْتَ مُؤْمِنًا تَبْتَغُونَ عَرَضَ الْحَيَاةِ الدُّنْيَا فَعِندَ اللَّهِ مَغَانِمُ كَثِيرَةٌ﴾
-> *«O you who have believed, when you go forth in the cause of Allāh, investigate; and do not say to one who offers you peace: 'You are not a believer,' aspiring for the goods of worldly life; for with Allāh are abundant gains.»*
+> «يا أَيُّهَا الَّذِينَ آمَنُوا إِذا ضَرَبْتُمْ فِي سَبِيلِ اللَّهِ فَتَبَيَّنُوا»
+> "O you who believe, when you go forth in the way of Allāh, investigate…" (al-Nisāʾ 4:94)
 
-## 4. The Stern Rebuke of Muḥallim & Prophetic Lesson
+*Fa-tabayyanū* means to seek the clarity and certainty of a matter and not to rush into it without reflection; Ḥamzah and al-Kisāʾī read *fa-tathabbatū*, "make sure and do not be hasty". To offer someone *al-salām* is to greet him with the greeting of Islam. Nāfiʿ, Ibn ʿĀmir and Ḥamzah read *al-salam*, meaning surrender and submission, and *al-salām* has also been explained in that sense.[^s6.191]
 
-When Muḥallim came before the Prophet ﷺ seeking forgiveness, the Messenger of Allāh ﷺ questioned him with profound gravity:
-> «أقتلته بعد ما قال إني مسلم؟ أفلا شققت عن قلبه لتعلم أصادق هو أم كاذب؟... لا ما في قلبه تعلم ولا لسانه صدّقت»
-> *"Did you kill him after he declared: 'I am a Muslim'? Did you tear open his heart to know whether he was truthful or lying?... You neither knew what was in his heart nor did you believe what his tongue proclaimed!"* (*Subul al-Hudā*, 6:190).
+## The Prophet ﷺ and Muḥallim
 
-When Muḥallim wept and pleaded: *"Ask forgiveness for me, O Messenger of Allāh!"*, the Prophet ﷺ responded with severe prophetic deterrence: *«Lā ghafara Allāhu laka»* (*"May Allāh not forgive you!"*) (*Subul al-Hudā*, 6:190). Muḥallim departed weeping bitterly, and within seven days he passed away (*Subul al-Hudā*, 6:190). 
+The Prophet ﷺ asked Muḥallim, "Did you kill him after he had said, 'I believe in Allāh'?" Muḥallim came wearing two cloaks and sat before him, and the Prophet ﷺ asked, "Did you kill him after he had said, 'I am a Muslim'?" Muḥallim answered that the man had only said it to protect himself. The Prophet ﷺ said, "Then why did you not split open his heart?" Muḥallim asked why, and he replied, "So that you would know whether he was truthful or lying." Muḥallim asked whether he would then have known, the heart being only a piece of flesh, and the Prophet ﷺ said that it was only the man's tongue that told of what was in it. In another report he said, "You neither knew what was in his heart nor believed his tongue."[^s6.190]
 
-When his companions attempted to bury him, the earth repeatedly cast his corpse out of the grave (*Subul al-Hudā*, 6:191). The Prophet ﷺ declared:
-> «إن الأرض تقبل من هو شرّ من صاحبكم ولكن اللَّه تعالى يريد أن يعظكم»
-> *"Verily, the earth accepts those who are far worse than your companion, but Allāh the Exalted desires to admonish you!"* (*Subul al-Hudā*, 6:191).
+Muḥallim asked him to seek forgiveness for him, and the Prophet ﷺ said, "May Allāh not forgive you." Muḥallim rose, catching his tears with his cloaks, and died before a "seventh" had passed.[^s6.190]
 
-They subsequently placed him in a mountain ravine and covered him with stones (*Subul al-Hudā*, 6:191). The Prophet ﷺ subsequently mediated the payment of full blood-money (*diyah*) to the tribe of Ashjaʿ between ʿUyaynah b. Ḥiṣn and al-Aqraʿ b. Ḥābis (*Subul al-Hudā*, 6:191).
+His companions dug a grave for him, but in the morning the earth had cast him out; they dug again, and it cast him out beside his grave.[^s6.191] By one report they buried him two or three times, and by another it happened three times, the earth not accepting him on any of them. When they told the Messenger of Allāh ﷺ, he said, "The earth accepts one who is worse than your companion, but Allāh the Exalted wishes to admonish you." They then took him by his legs, threw him into one of the ravines and threw stones over him.[^s6.191]
 
----
+The Prophet ﷺ later gave judgment between ʿUyaynah b. Ḥiṣn and al-Aqraʿ b. Ḥābis concerning the blood of ʿĀmir, during the campaign of [[Ghazwat Ḥunayn|Ḥunayn]].[^s6.191]
 
-## 5. Strategic Significance
+## The status of ʿĀmir b. al-Aḍbaṭ
 
-1. **Mastery of Operational Deception**: The dispatch of Abū Qatādah's detachment to northern Baṭn Iḍam entirely misled Quraysh's intelligence network, ensuring that the 10,000-strong army arrived undetected at Marr al-Ẓahrān outside Makkah (*Subul al-Hudā*, 6:190).
-2. **The Inviolability of the Islamic Salām**: The revelation of Qurʾān 4:94 irrevocably enshrined the legal principle that anyone who extends the greeting of peace (*al-Salām*) is entitled to absolute sanctity of life and property, forbidding any soldier from judging inner intent (*Subul al-Hudā*, 6:190).
-3. **Repudiation of Jahiliyyah Vengeance**: The severe prophetic reaction extinguished tribal blood-feuds from surviving under the guise of military operations (*Subul al-Hudā*, 6:190–191).
-
----
+ʿĀmir is classed as a senior Successor (*tābiʿī*), one of those called *mukhaḍram*, on the ground that he did not see the Prophet ﷺ.[^s6.191]
 
 ## References
 
 1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 6, pp. 190–191.
+
+[^s6.190]: *Subul al-Hudā*, 6:190; the dispatch from al-Wāqidī; the killing and what followed from Ibn Isḥāq, al-Wāqidī, Ibn Saʿd, Aḥmad, al-Tirmidhī (who graded it *ḥasan*), al-Ṭabarānī and others, from ʿAbdullāh b. Abī Ḥadrad, Jundab al-Bajalī, Ibn ʿUmar, al-Ḥasan and Qatādah.
+[^s6.191]: *Subul al-Hudā*, 6:191; the burial from Ibn Isḥāq, al-Ḥasan, Jundab and Qatādah.
