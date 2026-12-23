@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 3620, 3621 (4:203), 4373–4375 (5:170–171), 4376–4377 (5:171); Muslim nos. 2273, 2274 (4:1780–1781), with the editor's notes.
 - taḥqīq: the editor's notes on Muslim 2273 and 2274 that bear on the subject; vocalisation and linguistic remarks left out.
-- feeds: Wafd Banī Ḥanīfah
+- feeds: Wafd Banī Ḥanīfah, Thābit b. Qays
 - skipped: the isnāds; no. 4376 (Abū Rajāʾ on stone worship and Rajab), which does not tell this subject.
 - unsettled: K4374.01 (print «إنك أرى»).
 
