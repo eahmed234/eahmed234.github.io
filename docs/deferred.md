@@ -1439,3 +1439,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.390.06 — al-Haythamī and Ibn al-Jawzī reject the report of the consultation («قوي أمين»); reading taken: verdicts entered beside it (.06, .07); not to be used without them
 - 2026-12-23 · ledger · S11.392.01 — the death notice from al-Layth has no month and is garbled; reading taken: as printed
 - 2026-12-23 · ledger · B11.146.02 — al-Bidāyah puts his Islam on the day of the Conquest, al-Iṣābah relates earlier dates; reading taken: both entered as a khilāf
+- 2026-12-23 · fix · S 11:390 — ledger has no entry for the reservation on the narrators of Ibn ʿUmar's report («برجال وثقوا وتكلم فيهم», noted under S11.390.10); reading taken: "a report whose narrators, though held trustworthy, have been criticised"

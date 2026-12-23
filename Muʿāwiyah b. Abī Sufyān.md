@@ -81,17 +81,17 @@ When he accepted Islam is disputed. According to one view he, his father and his
 
 [[Abū Sufyān b. Ḥarb|Abū Sufyān]] asked the Prophet ﷺ to make Muʿāwiyah a scribe in his service, and the Prophet ﷺ agreed.[^musl2501] While [[Zayd b. Thābit]] ﵁ wrote the revelation, Muʿāwiyah wrote for the Prophet ﷺ in matters between him and the Arabs.[^i6.121] [[ʿAbdullāh b. ʿUmar]] ﵄ said that he used to write before the Messenger of Allāh ﷺ, in a report with a *ḥasan* chain.[^s11.391] He is also described as a scribe of the revelation.[^b11.146]
 
-When ʿUyaynah b. Ḥiṣn and al-Aqraʿ b. Ḥābis asked the Prophet ﷺ for something, he told Muʿāwiyah to write it for them.[^s11.391] He also told him to write on behalf of Masrūq b. Wāʾil to the chiefs of Ḥaḍramawt.[^s11.391]
+When ʿUyaynah b. Ḥiṣn and al-Aqraʿ b. Ḥābis asked the Prophet ﷺ for something, he told Muʿāwiyah to write it for them.[^s11.391] He also told him to write a letter for Masrūq b. Wāʾil to the chiefs of Ḥaḍramawt.[^s11.391]
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, then a boy, was sent by the Prophet ﷺ to call Muʿāwiyah. He returned to say that he was eating, was sent again and returned with the same answer, and the Prophet ﷺ said, "May Allāh not fill his belly."[^musl2604] In another report this was said the third time, and his belly was never filled.[^s10.215]
 
 ### Other occasions
 
-When Wāʾil b. Ḥujr came to him, the Prophet ﷺ told Muʿāwiyah to take him to a lodging at al-Ḥarrah. Muʿāwiyah walked while Wāʾil rode, and when he complained of the scorching ground and asked to ride behind him, Wāʾil refused, telling him that he was not one of those who ride behind kings.[^s6.431]
+When Wāʾil b. Ḥujr came to him, the Prophet ﷺ told Muʿāwiyah to take him to a lodging at al-Ḥarrah. Muʿāwiyah walked while Wāʾil rode, and when he complained of the scorching ground and asked to ride behind him, Wāʾil refused, telling him that he was not one of those who ride behind kings.[^s6.431][^s6.432]
 
 After [[Fāṭimah bint Qays]] was divorced, Muʿāwiyah and Abū Jahm both proposed to her. The Prophet ﷺ said that Muʿāwiyah was poor, with no wealth, and told her to marry [[Usāmah b. Zayd]] ﵁.[^musl1480]
 
-At [[Ghazwat Ḥunayn|Ḥunayn]], when morning came, Abū Sufyān, Muʿāwiyah, [[Ṣafwān b. Umayyah]] and [[Ḥakīm b. Ḥizām]] looked down from a hill to see which way the day would turn.[^s5.317] At [[Ghazwat Tabūk|Tabūk]], when the messenger of Heraclius delivered his letter, the Prophet ﷺ handed it to a man on his left, and the messenger was told that their reader was Muʿāwiyah.[^s5.458]
+At [[Ghazwat Ḥunayn|Ḥunayn]], when morning came, Abū Sufyān, Muʿāwiyah, [[Ṣafwān b. Umayyah]] and [[Ḥakīm b. Ḥizām]] looked down from a hill to see which way the day would turn.[^s5.317] Muʿāwiyah is listed among those whose hearts were to be won over (*al-muʾallafah qulūbuhum*), to whom the Prophet ﷺ gave from the spoils before other people.[^s5.396][^s5.400] At [[Ghazwat Tabūk|Tabūk]], when the messenger of Heraclius delivered his letter, the Prophet ﷺ handed it to a man on his left, and the messenger was told that their reader was Muʿāwiyah.[^s5.458]
 
 Muʿāwiyah said that he had shortened the hair of the Messenger of Allāh ﷺ with a *mishqaṣ*,[^bukh1730][^i6.120] a long, narrow arrowhead.[^i6.120t] In the [[Ḥajjat al-Wadāʿ|Farewell Ḥajj]] the Prophet ﷺ took him up behind him on the way from Minā to [[Makkah al-Mukarramah|Makkah]].[^s8.479]
 
@@ -103,7 +103,7 @@ The Prophet ﷺ is reported to have prayed, "O Allāh, teach him the Book, estab
 
 Another report has the Prophet ﷺ summon him to a consultation with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and ʿUmar ﵁, calling him strong and trustworthy. Al-Haythamī judged it *munkar* despite its narrators, and Ibn al-Jawzī counted it among the fabrications.[^s11.390]
 
-[[Abū al-Dardāʾ]] ﵁ said that he had seen no one after the Messenger of Allāh ﷺ whose prayer was more like his than Muʿāwiyah's.[^s11.390] Ibn ʿUmar ﵄ said that he had seen no one after the Messenger of Allāh ﷺ more fit to lead than Muʿāwiyah,[^s11.390] and Ibn ʿAbbās ﵄ that he had seen no one better suited to kingship.[^i6.121]
+[[Abū al-Dardāʾ]] ﵁ said that he had seen no one after the Messenger of Allāh ﷺ whose prayer was more like his than Muʿāwiyah's.[^s11.390] Ibn ʿUmar ﵄ said that he had seen no one after the Messenger of Allāh ﷺ more fit to lead than Muʿāwiyah, in a report whose narrators, though held trustworthy, have been criticised;[^s11.390] and Ibn ʿAbbās ﵄ that he had seen no one better suited to kingship.[^i6.121]
 
 ## Learning and narration
 
@@ -113,7 +113,7 @@ He narrated from the Prophet ﷺ, Abū Bakr, ʿUmar, ʿUthmān and his sister Um
 
 ## Under the first three caliphs
 
-Abū Bakr ﵁ put him over a body of men and sent him after his brother Yazīd to al-Shām.[^b9.545] When Yazīd died, having appointed Muʿāwiyah to succeed him, ʿUmar ﵁ confirmed him and put him over the army of Damascus and its *kharāj*.[^b10.43][^b11.414] ʿUthmān ﵁ confirmed him and added other lands to his command.[^b11.146] He is named as commander at the conquest of Qaysāriyyah, though some name Yazīd.[^b10.85] The first time the Muslims went to sea, they did so with Muʿāwiyah; Umm Ḥarām went on the expedition with her husband [[ʿUbādah b. al-Ṣāmit]] ﵁.[^bukh2799] She fell from her mount on coming out of the sea, and died.[^bukh6282] He also conquered Cyprus.[^b11.462]
+Abū Bakr ﵁ put him over a body of men and sent him after his brother Yazīd to al-Shām.[^b9.545] When Yazīd died, having appointed Muʿāwiyah to succeed him, ʿUmar ﵁ confirmed him and put him over the army of Damascus and its *kharāj*.[^b10.43][^b11.414] ʿUthmān ﵁ confirmed him and added other lands to his command.[^b11.147] He is named as commander at the conquest of Qaysāriyyah, though some name Yazīd.[^b10.85] The first time the Muslims went to sea, they did so with Muʿāwiyah; Umm Ḥarām went on the expedition with her husband [[ʿUbādah b. al-Ṣāmit]] ﵁.[^bukh2799] She fell from her mount on coming out of the sea, and died.[^bukh6282] He also conquered Cyprus.[^b11.462]
 
 When ʿUmar looked at him he would say, "This is the Kisrā of the Arabs."[^i6.121] On a pilgrimage with ʿUmar, Muʿāwiyah, who was among the most handsome of people, was told by the caliph that he pampered himself with the best food and slept late while those in need waited at his door. When they reached [[Dhū Ṭuwā]] and he put on a suit that smelled as if perfumed, ʿUmar rebuked him, and he changed back into his garments of *iḥrām*; the chain of this report is strong.[^i6.122] In another report ʿUmar struck him with his whip when he came in wearing a green suit, and explained that he had seen nothing but good in him but wished to bring him down.[^i6.122] ʿUmar is also reported, through an unnamed narrator, to have warned against division after him, saying that Muʿāwiyah was in al-Shām and would wrest power from them.[^i6.122]
 
@@ -127,7 +127,7 @@ During his rule Marwān, whom he had appointed over al-Ḥijāz, called for the 
 
 ## Death
 
-He died in [[Damascus]] in Rajab of 60 AH.[^b11.458][^i6.122] He is said to have had a distortion of the face (*laqwah*), and to have died the same day.[^b11.456] He asked to be shrouded in a garment that the Messenger of Allāh ﷺ had given him, and that what he had of the Prophet's ﷺ hair and nail parings be placed in his mouth, nose, eyes and ears.[^b11.458] He is said to have been buried in the government house, al-Khaḍrāʾ, or in the cemetery of al-Bāb al-Ṣaghīr, the latter being the view of the majority.[^b11.459]
+He died in [[Damascus]] in Rajab of 60 AH.[^b11.458][^i6.122] He is said to have had a distortion of the face (*laqwah*), and to have died the same day.[^b11.456] He asked to be shrouded in a garment that the Messenger of Allāh ﷺ had given him, and that what he had of the Prophet's ﷺ hair and nail parings be placed in his mouth, nose, eyes and ears.[^b11.458][^b11.459] He is said to have been buried in the government house, al-Khaḍrāʾ, or in the cemetery of al-Bāb al-Ṣaghīr, the latter being the view of the majority.[^b11.459]
 
 By Fākhitah bint Qaraẓah he had two sons, ʿAbd al-Raḥmān, from whom he took his kunyah, and ʿAbdullāh. He later married her sister Kanūd, who was with him at the conquest of Cyprus, and also Nāʾilah bint ʿUmārah al-Kalbiyyah.[^b11.462] Among the best known of his children is Yazīd, born to Maysūn bint Baḥdal. His daughter Ramlah married ʿAmr b. ʿUthmān,[^b11.463] and his daughter Hind married ʿAbdullāh b. ʿĀmir.[^b11.464]
 
@@ -141,7 +141,7 @@ By Fākhitah bint Qaraẓah he had two sons, ʿAbd al-Raḥmān, from whom he to
 
 **Date and age at death.** The day is given as the middle of Rajab, or when eight nights of it remained, or after four had passed, or at its start.[^b11.458] His age is given as seventy-eight, or as over eighty, which is the better known.[^b11.459] It is also given as between seventy-odd and eighty.[^s11.392]
 
-**The funeral prayer.** Ibn Isḥāq and al-Shāfiʿī said that his son Yazīd led it. Others said that Yazīd was away and that al-Ḍaḥḥāk b. Qays prayed over him in the mosque of Damascus after the noon prayer.[^b11.458] The majority hold that Yazīd entered Damascus only after his father's death, and led the people in prayer at his grave.[^b11.461]
+**The funeral prayer.** Ibn Isḥāq and al-Shāfiʿī said that his son Yazīd led it.[^b11.458] Others said that Yazīd was away and that al-Ḍaḥḥāk b. Qays prayed over him in the mosque of Damascus after the noon prayer.[^b11.459] The majority hold that Yazīd entered Damascus only after his father's death, and led the people in prayer at his grave.[^b11.461]
 
 ## References
 
@@ -165,10 +165,13 @@ By Fākhitah bint Qaraẓah he had two sons, ʿAbd al-Raḥmān, from whom he to
 [^musl2604]: *Ṣaḥīḥ Muslim*, no. 2604.
 [^s4.388]: *Subul al-Hudā*, 4:388.
 [^s5.317]: *Subul al-Hudā*, 5:317, from Ibn ʿUqbah.
+[^s5.396]: *Subul al-Hudā*, 5:396.
+[^s5.400]: *Subul al-Hudā*, 5:400.
 [^s5.458]: *Subul al-Hudā*, 5:458.
 [^s6.44]: *Subul al-Hudā*, 6:44.
 [^s6.124]: *Subul al-Hudā*, 6:124, from Ibn Saʿd.
 [^s6.431]: *Subul al-Hudā*, 6:431.
+[^s6.432]: *Subul al-Hudā*, 6:432.
 [^s8.457]: *Subul al-Hudā*, 8:457.
 [^s8.479]: *Subul al-Hudā*, 8:479.
 [^s10.87]: *Subul al-Hudā*, 10:87.
