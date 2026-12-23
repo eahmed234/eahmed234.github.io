@@ -965,3 +965,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.97.08 — sense of the closing «ويقومون عليهم»; reading taken: left untranslated
 - 2026-12-22 · ledger · S6.97.16 — sense of «فهربوا في جمعهم»; reading taken: "fled in their company"
 - 2026-12-22 · ledger · S6.97.24 — which figure al-Sayyid calls correct; reading taken: Ibn Saʿd's six nights, which the remark directly follows
+
+## Riḥlat al-Shām al-Thāniyah
+- 2026-12-22 · ledger · S2.158.02 — whether fourteen nights of Dhū al-Ḥijjah had passed or remained; reading taken: "at fourteen nights", neither stated
+- 2026-12-22 · ledger · S2.159.03 — who answers «ما أنتم» with "Maysarah, servant of Khadījah"; reading taken: "he said", no speaker named
+- 2026-12-22 · ledger · S2.159.04 — the one who approaches «سرا من ميسرة» is the monk, yet «فوعى ميسرة ذلك» follows; reading taken: both as printed
+- 2026-12-22 · ledger · S2.159.10 — print «قال الميسرة»; reading taken: said to Maysarah
+- 2026-12-22 · ledger · S2.164.03 — al-Naysābūrī is «أبي سعيد» here, «أبي سعد» at 2:159; reading taken: each as printed, a note writes "al-Naysābūrī" alone for 2:164–165
+- 2026-12-22 · ledger · S2.164.08 — whom «مستحييا منها» refers to; reading taken: Khadījah, a note may say only that he was shy
+- 2026-12-22 · ledger · S2.165.11 — what "year twenty-six" counts from; reading taken: no era named
+- 2026-12-22 · ledger · S2.166.06 — print «أبو عمرو الحافظ عبد الغني» (one man or two); reading taken: as printed, a note says ʿAbd al-Ghanī al-Maqdisī stated it
