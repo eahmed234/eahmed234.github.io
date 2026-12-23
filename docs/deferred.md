@@ -1361,3 +1361,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · M 1815 — Salamah's expeditions are nine in one narration and seven in the other; reading taken: no number given
 - 2026-12-23 · fix · S 11:341 — «والأول أصح» after two places of death and two ages does not say which it judges; reading taken: both places and both ages given, no preference stated
 - 2026-12-23 · fix · S 12:336 — ledger has no entry for al-Shaʿbī's addition, from Marḥab or Ibn Abī Marḥab, that ʿAbd al-Raḥmān b. ʿAwf was admitted into the grave; reading taken: the note gives it, cited to 12:336
+
+## al-Najāshī (Aṣḥamah)
+- 2026-12-23 · ledger · I1.347.07 — the print has «رواية عطاء بن جابر», apparently "ʿAṭāʾ, from Jābir"; reading taken: the snippet keeps the print and the English names no narrator
