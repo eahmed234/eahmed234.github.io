@@ -11,163 +11,96 @@ tags:
   - boycott
   - hardship
   - unverified
-date_period: "Three years, ending in the tenth year of the mission — three years before the Hijrah"
-location: "Shiʿb Abī Ṭālib (the ravine of [[Banū Hāshim]]), [[Makkah al-Mukarramah]]"
-victims: "[[Banū Hāshim]] and Banū al-Muṭṭalib b. ʿAbd Manāf (Muslims and their protecting kinsmen)"
-annulment_leaders: "Hishām b. ʿAmr, Zuhayr b. Abī Umayyah, al-Muṭʿim b. ʿAdī, Abū al-Bakhtarī b. Hishām, Zamʿah b. al-Aswad"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 377–388, 413–415)"
+date_period: "Three years; ended in the tenth year of the mission, three years before the Hijrah"
+duration: "Three years"
+location: "Shiʿb Abī Ṭālib, [[Makkah al-Mukarramah]]"
+adversaries: "Quraysh and [[Banū Kinānah]]"
+victims: "[[Banū Hāshim]] and [[Banū al-Muṭṭalib]]"
+annulment_leaders:
+  - "Hishām b. ʿAmr"
+  - "Zuhayr b. Abī Umayyah"
+  - "[[al-Muṭʿim b. ʿAdī]]"
+  - "Abū al-Bakhtarī b. Hishām"
+  - "Zamʿah b. al-Aswad"
+outcome: "The boycott document was annulled"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 377–382, 413–415)"
 ---
 
 # al-Ḥiṣār fī Shiʿb Abī Ṭālib (الحصار في شعب أبي طالب)
-*Quraysh's Boycott Document and the Three-Year Confinement of Banū Hāshim and Banū al-Muṭṭalib*
+*The boycott of Banū Hāshim and Banū al-Muṭṭalib and their three years in the Shiʿb*
 
-## 1. The Assassination Plot
-Seeing the Muslims' safety in Abyssinia, al-Najāshī's refusal to surrender them, **ʿUmar**'s conversion,
-and Islam's continuing spread through the tribes, Quraysh resolved to kill the Prophet ﷺ outright.
-Recognizing that **Banū Hāshim** would demand blood vengeance, they offered the clan a doubled
-blood-price (*diyah muḍāʿafah*) and proposed that a man from outside Quraysh entirely strike the fatal
-blow, so that no single clan would bear Hāshim's retaliation. **Banū Hāshim refused**, and
-**Banū al-Muṭṭalib b. ʿAbd Manāf** stood with them in that refusal (*Subul al-Hudā*, 2:377).
+The siege in the Shiʿb (ravine) of [[Abū Ṭālib]] was a boycott that [[Quraysh]] imposed at [[Makkah al-Mukarramah|Makkah]] on [[Banū Hāshim]] and [[Banū al-Muṭṭalib]], after the two clans refused to let the Prophet ﷺ be killed. Quraysh bound themselves by a written document neither to intermarry nor to trade with them until they handed him over.[^s2.377] The confinement lasted three years,[^s2.379] until a group of Quraysh rose to annul the document.[^s2.413]
 
-## 2. The Boycott Document
-Unable to reach the Prophet ﷺ through his own protecting clan, Quraysh's polytheists resolved
-collectively to **cut off and expel** Banū Hāshim and Banū al-Muṭṭalib into the ravine (*al-Shiʿb*),
-and drew up a document to that effect (*Subul al-Hudā*, 2:377). **[[Abū Ṭālib]]** answered the
-gathering storm with verse, addressing Luʾayy's sons directly:
+## Cause
 
-> «أَلَمْ يَعْلَمُوا أَنَّا وَجَدْنَا مُحَمَّدًا … نَبِيًّا كَمُوسَى خُطَّ فِي أَوَّلِ الْكُتُبِ»
-> *"Do they not know that we have found Muḥammad to be a prophet like Mūsā, inscribed in the earliest
-> scriptures?"*
+Quraysh saw that the Companions who [[al-Hijrah ilā al-Ḥabashah|had emigrated]] had found safety in a land where the Negus protected them, that [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ had accepted Islam, that the Companions were strengthened by him and by [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, and that Islam was spreading among the tribes. They agreed to kill the Messenger of Allāh ﷺ, and offered his people a multiplied blood-money if they would let a man not of Quraysh kill him. Banū Hāshim refused, and Banū al-Muṭṭalib supported them. The idolaters of Quraysh then resolved to break with them and to expel them from Makkah to the Shiʿb.[^s2.377]
 
-> «فَلَا وَرَبِّ الْبَيْتِ نُسْلِمُ أَحْمَدَا … لِعَزَّاءَ مِنْ عَضِّ الزَّمَانِ وَلَا كَرْبِ»
-> *"No — by the Lord of the House, we will not hand over Aḥmad, for any calamity time may bite us
-> with, nor for any distress."* (*Subul al-Hudā*, 2:378)
+## The document
 
-## 3. Three Years in the Ravine
-The two clans remained confined together **"until three full years had passed"** (*Subul al-Hudā*,
-2:379).
+Quraysh wrote a document binding themselves not to give wives to Banū Hāshim and Banū al-Muṭṭalib or take wives from them, not to sell to them or buy from them, and to accept no peace from them and show them no pity until they handed over the Messenger of Allāh ﷺ to be killed. They hung it inside the Kaʿbah to bind themselves the more firmly.[^s2.377] In the Ṣaḥīḥayn, Quraysh and [[Banū Kinānah|Kinānah]] swore an alliance not to intermarry or trade with the two clans until they handed the Prophet ﷺ over;[^bukh1590][^musl1314] in another report, neither to trade with Banū Hāshim nor to give them shelter.[^bukh3058]
 
-## 4. The Termite and the Parchment
-Allāh sent a termite (*al-araḍah*) against the document, which *"ate,"* or in another wording
-*"licked away,"* what was written of covenant and pact in it — one report specifying that it left
-nothing of Allāh's name untouched while sparing what recorded their shirk, wrongdoing, and severance of
-kinship. Al-Ṣāliḥī notes both versions are transmitted and defers on which is correct: *"Allāh knows
-best the truth of that"* (*Subul al-Hudā*, 2:379, 382).
+## In the Shiʿb
 
-Allāh informed His Messenger ﷺ of this, and the Prophet ﷺ told his uncle. Abū Ṭālib asked, *"Did your
-Lord tell you this?"* The Prophet ﷺ said yes, and Abū Ṭālib answered — in one wording — *"By the
-[celestial] piercing stars, you have not lied to me"* (*Subul al-Hudā*, 2:379).
+The Shiʿb meant here is that of Banū Hāshim. It was a camping place of theirs, apart from their dwellings, and is the one known as the Shiʿb of Ibn Yūsuf.[^s2.382] Banū Hāshim and Banū al-Muṭṭalib withdrew to Abū Ṭālib and entered it with him, believers and unbelievers alike, the believers out of religion and the unbelievers out of clan loyalty. [[Abū Lahab]] left his clan and sided with Quraysh.[^s2.377] Meeting [[Hind bint ʿUtbah]], he asked her whether he had helped [[al-Lāt]] and al-ʿUzzā, and she answered that he had.[^s2.377]
 
-## 5. Abū Ṭālib's Confrontation
-Abū Ṭālib went out with a band of Banū Hāshim and Banū al-Muṭṭalib to the mosque, fearful of Quraysh.
-Seeing them gathered, Quraysh assumed they had come, worn down by hardship, to hand the Prophet ﷺ
-over. Abū Ṭālib instead said: *"Matters have passed between us that we have not raised with you —
-bring your document with the pacts in it, that there may yet be peace between us."* He said this,
-al-Ṣāliḥī notes, precisely so they would not think to inspect the parchment before producing it.
-Quraysh brought it confidently, certain the Prophet ﷺ would now be surrendered, and told Abū Ṭālib it
-was time he abandoned what he and his had begun. Abū Ṭālib answered:
+Quraysh cut the two clans off from the markets, and hastened to buy up any food or goods before they could.[^s2.377] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ recalled that a man would go out with money and find no one to sell to him, until those who perished had perished.[^s2.377] Nothing reached them except secretly, from those of Quraysh who wished to keep their ties with them.[^s2.378]
 
-> *"I have come to you over a matter that will judge fairly between us: my nephew has told me — and he
-> has never lied to me — that Allāh has sent a creature against this document in your hands, which has
-> spared Allāh's name and devoured your treachery and your collective wrongdoing against us. If it is
-> as he says, then by Allāh we will not hand him over until the last of us is dead; and if what he says
-> is false, then we will deliver our companion to you, to kill or to spare as you wish."*
+[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] once met [[Ḥakīm b. Ḥizām]], whose boy was carrying wheat to Ḥakīm's aunt [[Khadījah bint Khuwaylid|Khadījah]] ﵂, who was in the Shiʿb with the Prophet ﷺ. He seized Ḥakīm and would not let the food pass. Abū al-Bakhtarī b. Hishām, who died an unbeliever, objected that it was her own food; when the two had abused each other, he struck Abū Jahl with a camel's jawbone, wounded his head and trampled him.[^s2.378]
 
-Quraysh agreed to this test. They opened the parchment and found *"the truthful, the trusted one"* ﷺ
-had described its contents exactly, before it was even opened (*Subul al-Hudā*, 2:379).
+Throughout this time Abū Ṭālib would have the Messenger of Allāh ﷺ go to his bed each night, where anyone plotting against him would see him. When people slept, he had one of his sons, brothers or cousins lie in the Prophet's ﷺ bed, while the Prophet ﷺ slept in one of theirs.[^s2.378]
 
-## 6. Vindication Refused
-Rather than relent, Quraysh's response was to say, *"This is your nephew's sorcery,"* which only
-increased their transgression and hostility. The men of Banū Hāshim and Banū al-Muṭṭalib retorted that
-those most deserving of the charge of falsehood and sorcery were not themselves — *"for we know that
-what you have agreed upon in cutting us off is nearer to idolatry (*al-jibt*) and sorcery."* Abū Ṭālib
-pressed them directly: *"O assembly of Quraysh, why should we remain confined and imprisoned now that
-the matter has become clear, and it is plain that you are the ones foremost in wrongdoing, severance of
-kinship, and ill-treatment?"* He then entered with his companions between the curtains of the Kaʿbah
-and prayed: *"O Allāh, grant us victory over whoever has wronged us, severed our ties of kinship, and
-made lawful against us what is unlawful."* **They then returned to the ravine** (*Subul al-Hudā*,
-2:379).
+Abū Ṭālib also composed verses against what Quraysh had done, declaring of Muḥammad ﷺ that they had found him a prophet like Mūsā ﵇.[^s2.378] Fearing that the mass of the Arabs would set upon him and his people, he composed his long ode rhyming in *lām*, in which he sought protection by the sanctuary of Makkah and courted the nobles of his people, while telling them that he would never hand over the Messenger of Allāh ﷺ and would die in his defence.[^s2.379] [[Ibn Kathīr]] judged it more powerful than the Seven *Muʿallaqāt*, and thought it likelier that it was composed after the entry into the Shiʿb.[^s2.381]
 
-The chapter entirely devoted to the boycott's imposition (2:377–388) ends here, without narrating the
-siege's formal lifting — that material belongs to a separate, later chapter (below).
+## The termite and the document
 
-## 7. The Annulment of the Document
-A further chapter, *al-Bāb al-Ḥādī wal-ʿIshrūn fī Naqḍ al-Ṣaḥīfah al-Ẓālimah* ("On the Annulment of
-the Unjust Document"), narrates how the siege was actually ended. Ibn Isḥāq names **Hishām b. ʿAmr b.
-al-Ḥārith** — nephew, through his mother, of Naḍlah b. Hāshim b. ʿAbd Manāf — as foremost among those
-who worked to undo it. Being close to Banū Hāshim, Hishām had already been smuggling food into the
-Shiʿb by night on camel-back, loosing the animal's head-rope and striking its flank so it would wander
-in to them loaded with grain. Ibn Saʿd adds that on one night he brought in three camel-loads at once;
-confronted by Quraysh the next morning, he promised not to repeat it, then did so again regardless
-(*Subul al-Hudā*, 2:413).
+Allāh sent a termite upon the document, and it ate, or licked away, the covenant in it. Allāh informed His Messenger ﷺ, who told his uncle. Abū Ṭālib asked whether his Lord had told him this, and he said yes; in one report Abū Ṭālib replied, "No, by the shining stars, you have not lied to me."[^s2.379]
 
-Hishām then approached **Zuhayr b. Abī Umayyah** — whose mother, ʿĀtikah bint ʿAbd al-Muṭṭalib, made
-Banū Hāshim his own maternal uncles — and shamed him: *"Are you content to eat food and wear clothes
-and marry women while your own uncles are as you know — neither bought from nor sold to, neither
-married nor giving in marriage? By Allāh, if they were Abū al-Ḥakam b. Hishām's [Abū Jahl's] uncles and
-you called him to what you are calling me to, he would not answer you."* Zuhayr agreed but said he was
-only one man; Hishām offered himself as a second, and the two recruited **al-Muṭʿim b. ʿAdī** as a
-third, then **Abū al-Bakhtarī b. Hishām** as a fourth, and **Zamʿah b. al-Aswad** as a fifth (a report
-via al-Zubayr b. Abī Bakr names Suhayl b. Bayḍāʾ instead; Ibn Saʿd adds ʿAdī b. Qays to the group — of
-these conspirators, Hishām, Zuhayr, Suhayl, and ʿAdī later accepted Islam) (*Subul al-Hudā*,
-2:413–414).
+Abū Ṭālib went to the mosque with a band of the two clans, and Quraysh supposed that hardship had driven them to hand over the Prophet ﷺ. Abū Ṭālib asked them to bring the document, saying that there might be a settlement between them; he put it this way so that they would not look into it before bringing it. He then told them what his nephew had said. If it was true, the clans would not give him up until the last of them had died; if it was false, Quraysh could have him, to kill or to spare. They agreed, opened the document and found it as the Prophet ﷺ had described. They called this his sorcery and grew more hostile. Abū Ṭālib asked why his people should remain besieged when the matter was now clear. He and his companions went in among the curtains of the Kaʿbah, where he prayed for help against those who had wronged them and severed their kinship, and they returned to the Shiʿb.[^s2.379]
 
-The five met by night at **Khaṭm al-Ḥajūn**, above Makkah, and pledged themselves to undoing the
-document, with Zuhayr agreeing to speak first. The next morning, Zuhayr circled the Kaʿbah in fine
-dress, then addressed the people: *"O people of Makkah, shall we eat food and wear clothes while Banū
-Hāshim perish, neither bought from nor sold to? By Allāh, I will not sit until this cutting, unjust
-document is torn up."* **Abū Jahl**, from a corner of the mosque, shouted him down — *"You lie, by
-Allāh, it will not be torn up"* — but **Zamʿah b. al-Aswad**, **Abū al-Bakhtarī**, **al-Muṭʿim b.
-ʿAdī**, and **Hishām b. ʿAmr** each spoke in turn to disown the document and declare Quraysh had never
-truly agreed to it. Abū Jahl protested that the matter had been decided by night, elsewhere — while
-**Abū Ṭālib** himself sat silently in a corner of the mosque, watching (*Subul al-Hudā*, 2:414).
+## Annulment
 
-**Al-Muṭʿim b. ʿAdī** then went to the document to tear it — and found, exactly as foretold, that the
-termite had eaten it away save for the words *"Bismika Allāhumma"* (*Subul al-Hudā*, 2:414; see §4
-above).
+Of those who rose against the document, none did better than Hishām b. ʿAmr b. al-Ḥārith ﵁, the son of a maternal half-brother of Naḍlah b. Hāshim b. ʿAbd Manāf. By night he would bring a camel laden with food or wheat to the mouth of the Shiʿb, take off its halter and strike its side so that it went in to them.[^s2.413] One night he sent in three loads. When Quraysh spoke to him he said he would not again do anything that opposed them, but he did it a second time; they were about to attack him when [[Abū Sufyān b. Ḥarb]] told them to leave alone a man who had kept his ties of kin.[^s2.413]
 
-## 8. The Duration, and Abū Ṭālib's Praise of the Five
-Ibn ʿAbbās ﵄ (via Abū Nuʿaym) gives the duration confined in the Shiʿb as **three years**. Muḥammad b.
-ʿUmar al-Aslamī reports that Muḥammad b. Ṣāliḥ and ʿAbd al-Raḥmān b. ʿAbd al-ʿAzīz dated the exit from
-the Shiʿb to **the tenth year of the mission, three years before the Hijrah**; Ṣāʿid's *al-Fuṣūṣ*
-states the Prophet ﷺ was **forty-nine years old** when he left it (*Subul al-Hudā*, 2:414).
+Hishām went to Zuhayr b. Abī Umayyah ﵁, whose mother was ʿĀtikah bint ʿAbd al-Muṭṭalib, and asked whether he was content to eat, dress and marry while his maternal uncles could neither trade nor marry. Zuhayr said that with one more man he would act to annul the document, and Hishām offered himself. In the same way they won over [[al-Muṭʿim b. ʿAdī]], Abū al-Bakhtarī and Zamʿah b. al-Aswad.[^s2.413] According to al-Zubayr b. Abī Bakr, it was Suhayl b. Bayḍāʾ al-Fihrī who went round to them, and [[Ibn Saʿd]] added ʿAdī b. Qays to the group. Hishām, Zuhayr, Suhayl and ʿAdī later accepted Islam.[^s2.414]
 
-Once the document was torn up and voided, Abū Ṭālib composed verse in praise of the five who had acted
-against it:
+They met by night at Khaṭm al-Ḥajūn in the upper part of Makkah and pledged to have the document annulled, Zuhayr undertaking to speak first. In the morning Zuhayr circled the Kaʿbah and then addressed the people, swearing that he would not sit down while Banū Hāshim perished and until the unjust document was torn up. Abū Jahl shouted that he lied and that it would not be torn, but Zamʿah, Abū al-Bakhtarī, al-Muṭʿim and Hishām each disowned it. Abū Jahl protested that the matter had been settled by night somewhere else, while Abū Ṭālib sat at the side of the mosque. Al-Muṭʿim went to tear the document and found that the termite had eaten it all except the words «باسمك اللهم» ("In Your name, O Allāh").[^s2.414]
 
-> «جَزَى اللَّهُ رَهْطًا بِالْحَجُونِ تَتَابَعُوا … عَلَى مَلَإٍ يَهْدِي لِحَزْمٍ وَيُرْشِدُ»
-> *"May Allāh reward a band [who gathered] at al-Ḥajūn, who acted together upon a counsel that guides
-> to resolve and to right conduct."*
+Abū Ṭālib then praised in verse the men who had annulled it.[^s2.414][^s2.415]
 
-> «هُمْ رَجَعُوا سَهْلَ بْنَ بَيْضَاءَ رَاضِيًا … وَسُرَّ أَبُو بَكْرٍ بِهَا وَمُحَمَّدُ»
-> *"They won back Sahl b. Bayḍāʾ content, and Abū Bakr and Muḥammad rejoiced at it."*
-> (*Subul al-Hudā*, 2:415)
+## Aftermath
 
-## 9. Abū Ṭālib's Earlier Ode
-Composed in this period out of fear that the wider Arabs would be turned against his clan, Abū
-Ṭālib's *lāmiyyah* invokes the sanctuary of Makkah and his own standing within it, while making plain
-to Quraysh's nobles that he would never surrender the Prophet ﷺ:
+Banū Hāshim left the Shiʿb in the tenth year of the mission, three years before the [[al-Hijrah ilā al-Madīnah|Hijrah]], when the Prophet ﷺ is said to have been forty-nine.[^s2.414] According to one report, Abū Ṭālib died twenty-eight days after they came out.[^s2.428] A report from Ḥakīm b. Ḥizām places the death of Khadījah ﵂ in the same year, after the exit.[^s2.434]
 
-> «ثِمَالُ الْيَتَامَىٰ عِصْمَةٌ لِلْأَرَامِلِ … يَلُوذُ بِهِ الْهُلَّاكُ مِنْ آلِ هَاشِمِ»
-> *"[Muḥammad,] sustainer of orphans, refuge of widows, to whom the ruined of the House of Hāshim take
-> refuge."*
+## The Prophet's later mention of the oath
 
-> «وَلَوْلَا أَنْ أَجِيءَ بِسُبَّةٍ … تُجَرُّ عَلَىٰ أَشْيَاخِنَا فِي الْقَبَائِلِ … لَكُنَّا اتَّبَعْنَاهُ عَلَىٰ كُلِّ حَالَةٍ»
-> *"Were it not that I should bring upon our elders, before the tribes, a reproach that would be
-> dragged after them — we would have followed him in every circumstance."*
-> (*Subul al-Hudā*, 2:381, 388)
+The Prophet ﷺ later announced that he would halt at Khayf Banī Kinānah, that is al-Muḥaṣṣab, «حيث تقاسموا على الكفر» ("where they swore together upon unbelief").[^bukh1590] *Al-khayf* means the valley.[^bukh3058] The editor of *Ṣaḥīḥ Muslim* takes this to be the ravine to which they agreed to expel the Prophet ﷺ and the two clans.[^musl1314b]
 
-## 10. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 377 (the assassination plot; Banū Hāshim's refusal; the
-   decision to write the boycott document).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 378 (Abū Ṭālib's initial verse).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 379 (the three years; the termite; Abū Ṭālib's
-   confrontation with Quraysh and its aftermath).
-4. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 382 (the two versions of what the parchment retained).
-5. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 380–388 (the fuller text of Abū Ṭālib's *lāmiyyah* ode,
-   with philological commentary).
-6. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 413–414 (the annulment of the document: Hishām b. ʿAmr's
-   smuggling and recruitment of Zuhayr, al-Muṭʿim, Abū al-Bakhtarī, and Zamʿah; the confrontation at
-   the Kaʿbah; al-Muṭʿim's discovery of the termite-eaten parchment).
-7. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 414 (the duration and dating of the siege).
-8. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 415 (Abū Ṭālib's verse praising the five).
+## Points of difference
+
+- **The two clans.** One wording of the report in [[al-Bukhārī]] has "Banū Hāshim and Banū ʿAbd al-Muṭṭalib, or Banū al-Muṭṭalib", another "Banū Hāshim and Banū al-Muṭṭalib"; al-Bukhārī judged "Banū al-Muṭṭalib" the more likely.[^bukh1590]
+- **The occasion of the Prophet's ﷺ words.** They are placed at [[Minā]] on the day of sacrifice[^bukh1590][^musl1314] during his [[Ḥajjat al-Wadāʿ|Ḥajj]],[^bukh3058] when he intended to go to [[Ghazwat Ḥunayn|Ḥunayn]],[^bukh3882] and in connection with [[Fatḥ Makkah|the conquest]].[^bukh4284]
+- **Who wrote the document.** [[Ibn Isḥāq]] named Manṣūr b. ʿIkrimah; it is also said to have been al-Naḍr b. al-Ḥārith, Baghīḍ b. ʿĀmir, or Hishām b. ʿAmr b. al-Ḥārith al-ʿĀmirī, who later accepted Islam. The Prophet ﷺ prayed against the writer and some of his fingers were paralysed; Baghīḍ's hand is also reported to have been paralysed. The views have been reconciled by supposing that several copies were written.[^s2.377]
+- **What the termite ate.** In one report it removed every mention of Allāh and left the idolatry, injustice and severing of kinship;[^s2.379] in another it removed the injustice and left the name of Allāh. These too have been reconciled by supposing several copies, some losing the one and some the other; Allāh knows best the truth of it.[^s2.381][^s2.382]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^bukh1590]: *Ṣaḥīḥ al-Bukhārī*, no. 1590.
+[^bukh3058]: *Ṣaḥīḥ al-Bukhārī*, no. 3058.
+[^bukh3882]: *Ṣaḥīḥ al-Bukhārī*, no. 3882.
+[^bukh4284]: *Ṣaḥīḥ al-Bukhārī*, no. 4284.
+[^musl1314]: *Ṣaḥīḥ Muslim*, no. 1314.
+[^musl1314b]: *Ṣaḥīḥ Muslim*, no. 1314, editor's note (taḥqīq).
+[^s2.377]: *Subul al-Hudā*, 2:377; the report of Ibn ʿAbbās from al-Balādhurī.
+[^s2.378]: *Subul al-Hudā*, 2:378; the secret supplies from Ibn Isḥāq and others.
+[^s2.379]: *Subul al-Hudā*, 2:379.
+[^s2.381]: *Subul al-Hudā*, 2:381.
+[^s2.382]: *Subul al-Hudā*, 2:382; the camping place from *al-Maṭāliʿ*.
+[^s2.413]: *Subul al-Hudā*, 2:413, from Ibn Isḥāq and Ibn Saʿd.
+[^s2.414]: *Subul al-Hudā*, 2:414; the year of the exit from Muḥammad b. ʿUmar al-Aslamī, the age from Ṣāʿid's *al-Fuṣūṣ*.
+[^s2.415]: *Subul al-Hudā*, 2:415.
+[^s2.428]: *Subul al-Hudā*, 2:428, from Ṣāʿid's *al-Fuṣūṣ*.
+[^s2.434]: *Subul al-Hudā*, 2:434.

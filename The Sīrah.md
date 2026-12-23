@@ -34,7 +34,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 - [[Mabʿath al-Nabī]] (13 BH / 610 CE) — *Dawn of Revelation in Cave Ḥirāʾ*
 - [[al-Daʿwah al-Sirriyyah wal-Jahriyyah]] (13–10 BH) — *Dār al-Arqam & Mount al-Ṣafā*
 - [[al-Hijrah ilā al-Ḥabashah]] (5 BH / 615 CE) — *First & Second Migrations to Aksum*
-- [[al-Ḥiṣār fī Shiʿb Abī Ṭālib]] (7–4 BH) — *The Three-Year Boycott of Banū Hāshim*
+- [[al-Ḥiṣār fī Shiʿb Abī Ṭālib]] (ended 3 BH) — *The Three-Year Boycott of Banū Hāshim*
 - [[ʿĀm al-Ḥuzn]] (3 BH / 619 CE) — *The Year of Sorrow: Passing of Khadījah & Abū Ṭālib*
 - [[Riḥlat al-Ṭāʾif]] (3 BH / 619 CE) — *The Mission to Thaqīf & The Supplication of Helplessness*
 - [[al-Isrāʾ wal-Miʿrāj]] (3 BH / 620 CE) — *The Night Journey, Ascension, and Ordination of Prayer*

@@ -1046,3 +1046,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Ḥiṣār fī Shiʿb Abī Ṭālib
 - 2026-12-23 · ledger · M1314.02 — the print of Muslim has «بني هشام»; reading taken: Banū Hāshim, as K 1590 has it
 - 2026-12-23 · ledger · K3882.01 — K 3882 and 4285 place the saying on the way to Ḥunayn, K 1590, 3058 and M 1314 in the Ḥajj; reading taken: each report's own occasion, not reconciled
+- 2026-12-23 · rewrite · S2.414.01 — al-Zubayr's report has Suhayl b. Bayḍāʾ, the verse on 2:414–415 «سهل بن بيضاء»; reading taken: Suhayl, the verse's form not mentioned
+- 2026-12-23 · rewrite · S2.377.12 — which scribe the Prophet ﷺ prayed against is not clear; reading taken: "the writer", not named
+- 2026-12-23 · rewrite · S2.379.05 — the sense of «ما يدخل عليك أحد» is not clear; reading taken: only the other report's wording given
