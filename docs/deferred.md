@@ -1492,3 +1492,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.369.04 — «وقيل اسمه مسروح» does not say outright whose name; reading taken: the name of the man of the entry
 - 2026-12-23 · rewrite · S11.409.01 — «والصحيح نافع بن الحارث» (perhaps a slip for Nufayʿ); reading taken: the note does not report this preference
 - 2026-12-23 · fix · B 11:227 — ledger has no entry for the year heading «ثم دخلت سنة إحدى وخمسين», under which the notices of 11:244 and 11:249 stand; reading taken: died in 51, footnoted to 11:227, 11:244, 11:249 and *Subul* 11:409
+
+## Abū Dharr al-Ghifārī
+- 2026-12-23 · ledger · I7.105.05 — «وقيل اسمه هو السكن بن جنادة…»: unclear whether this is his name or his father's; reading taken: rendered "it is said his name is al-Sakan", referent left open
+- 2026-12-23 · ledger · I7.107.14 — after «ويقال: إن إسلامه كان بعد أربعة» it is unclear whether the hedge covers the return to his people; reading taken: only "after four" is hedged, the return and late hijrah are stated plainly
+- 2026-12-23 · ledger · I7.108.02 — «إلا وقد نشب فيها بشيء غيري» is printed inside the Prophet's ﷺ words but may be Abū Dharr's; reading taken: "except me" is not attributed to the Prophet ﷺ
