@@ -835,3 +835,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · M161.01–06 — the print gives these reports the bracketed number 161, where 162 might be expected; reading taken: cited as no. 161, as printed
 - 2026-12-22 · ledger · S1.391.07–08 — «تزيره جده» has no clear subject, and it is not clear whether the two later visits are still al-Umawī's words; reading taken: age six under al-Umawī, the visits with no speaker named
 - 2026-12-22 · rewrite · S1.389.05, S2.60.01 — the report of the two birds is from «عبد الله بن عتبة» at 1:389 and from «عتبة بن عبد» at 1:386 and 2:60; reading taken: ʿUtbah b. ʿAbd al-Sulamī, cited at 2:60
+
+## Ḥajjat Abī Bakr al-Ṣiddīq
+- 2026-12-22 · rewrite · S12.74.09 — the page prints «البزّاز» with a «جامع» and a *ḥasan* grading; reading taken: written "al-Bazzāz" as printed, not identified
+- 2026-12-22 · rewrite · S 12:74 — the closing words of al-Nūr's remark («أما على القول بأنه فرض فهذا قريب») repeat the condition they are meant to contrast with; reading taken: only the first part is given
