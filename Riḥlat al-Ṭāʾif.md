@@ -3,7 +3,7 @@ title: Riḥlat al-Ṭāʾif
 arabic: رحلة الطائف
 aliases:
   - The Journey to Taif
-  - Daʿwah of Thaqīf
+  - The Journey to al-Ṭāʾif
 type: event
 tags:
   - event
@@ -11,127 +11,99 @@ tags:
   - dawah
   - trial
   - unverified
-date_period: "Some nights of Shawwāl, the 10th year of the mission (Jubayr b. Muṭʿim's report, per Ibn Saʿd)"
+date_period: "After the death of Abū Ṭālib; some nights of Shawwāl of the year ten, in the report of Jubayr b. Muṭʿim"
+duration: "Ten days in al-Ṭāʾif; it is said a month"
 location: "al-Ṭāʾif"
-companion: "[[Zayd b. Ḥārithah]] ﵁"
-opposing_chieftains: "ʿAbd Yālīl, Masʿūd, and Ḥabīb, sons of ʿAmr b. ʿUmayr b. ʿAwf, of Thaqīf"
-notable_figure: "ʿAddās (Christian slave of ʿUtbah and Shaybah b. Rabīʿah, of Nineveh)"
+companion: "Alone, according to Mūsā b. ʿUqbah, Ibn Isḥāq and others; [[Zayd b. Ḥārithah]] ﵁ with him, in the report of Jubayr b. Muṭʿim"
+adversaries: "The chiefs of Thaqīf"
+opposing_chieftains: "ʿAbd Yālīl, Masʿūd and Ḥabīb, sons of ʿAmr b. ʿUmayr b. ʿAwf"
+notable_figure: "ʿAddās, a Christian servant of the two sons of Rabīʿah, from Nīnawā"
+outcome: "Thaqīf rejected the call and drove him out; he re-entered Makkah under the protection of al-Muṭʿim b. ʿAdī"
+quranic_references:
+  - "al-Aḥqāf 29"
 protector_on_return: "[[al-Muṭʿim b. ʿAdī]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 438–444)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 438–441)"
 ---
 
 # Riḥlat al-Ṭāʾif (رحلة الطائف)
-*The Prophetic Mission to al-Ṭāʾif and the Supplication of Helplessness*
 
-## 1. The Journey
-When Abū Ṭālib died and Quraysh inflicted upon the Prophet ﷺ persecution they had never dared in his
-uncle's lifetime, he set out for **al-Ṭāʾif**, seeking support and refuge among **Thaqīf**. Mūsā b.
-ʿUqbah and Ibn Isḥāq say he went alone, on foot; Jubayr b. Muṭʿim's report, per Ibn Saʿd, has
-**[[Zayd b. Ḥārithah]]** ﵁ accompanying him, in some nights of **Shawwāl of the tenth year** of the
-mission, seeking Thaqīf's backing and protection from his own people, hoping they would accept what he
-brought from Allāh (*Subul al-Hudā*, 2:438).
+*The Prophet's ﷺ journey to Thaqīf after the death of Abū Ṭālib*
 
-## 2. Before the Chiefs of Thaqīf
-Arriving, he sought out the three brothers who were then Thaqīf's chiefs and nobles — **ʿAbd Yālīl,
-Masʿūd, and Ḥabīb, sons of ʿAmr b. ʿUmayr b. ʿAwf** (one of them married to a Qurashī woman of Banū
-Jumaḥ, Ṣafiyyah bint Muʿammar, mother of Ṣafwān b. Umayyah). He sat with them and spoke of his mission
-and of standing against his own people's opposition. Each answered him with open contempt: one said,
-*"Let him go tear up the coverings of the Kaʿbah, if Allāh really sent him!"*; another, *"Could Allāh
-find no one but you to send?"*; the third refused to speak to him at all — *"If you are truly a
-messenger from Allāh as you claim, you are too great in station for me to answer; and if you are lying
-against Allāh, it is not fitting that I speak with you either."* The Prophet ﷺ left them, despairing of
-any good from Thaqīf, but asked them to keep the encounter secret, not wishing word to reach his own
-people (*Subul al-Hudā*, 2:438).
+The journey to al-Ṭāʾif was made by the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ after the death of [[Abū Ṭālib]], when [[Quraysh]] did to him what they had not done in his uncle's lifetime.[^s2.438] He sought help from [[Banū Thaqīf|Thaqīf]] and protection through them against his own people, and hoped that they would accept what he had brought from Allāh.[^s2.438] Their chiefs rejected him and set their fools and slaves on him, and not one man or woman answered his call.[^s2.438][^s2.439] He returned to [[Makkah al-Mukarramah|Makkah]] under the protection of [[al-Muṭʿim b. ʿAdī]].[^s2.440]
 
-## 3. Ten Days of Rejection, Then Expulsion
-He remained in al-Ṭāʾif — ten days, by one report, a month by another — going to every one of Thaqīf's
-notables in turn; none answered him. Fearing his effect on their youths, they told him, *"O Muḥammad,
-leave our land,"* and incited their fools and slaves to jeer and cry out after him until a crowd had
-gathered.
+## The journey
 
-## 4. Stoned Between Two Ranks
-Ibn ʿUqbah (Mūsā b. ʿUqbah) records that they lined up **in two ranks** along his path; as the Prophet
-ﷺ passed between them, they pelted his feet with stones every time he set them down, until his feet
-bled. Sulaymān al-Taymī adds: whenever the stones' pain forced him to sit on the ground, they would
-seize him under the arms, stand him up again, and — laughing — resume stoning him as he walked. Ibn
-Saʿd records that **Zayd b. Ḥārithah** shielded him with his own body, suffering head wounds himself in
-the process. He finally broke free of them, his feet running with blood, and took shelter in the shade
-of a vine-trellis inside an orchard, in pain and distress (*Subul al-Hudā*, 2:438).
+The Prophet ﷺ went out to al-Ṭāʾif alone and on foot, according to [[Mūsā b. ʿUqbah]], [[Ibn Isḥāq]] and others. In the report of Jubayr b. Muṭʿim, [[Zayd b. Ḥārithah]] ﵁ was with him, and the journey took place in some nights of Shawwāl of the year ten.[^s2.438]
 
-## 5. The Orchard of ʿUtbah and Shaybah, and the Supplication
-The orchard belonged to **ʿUtbah and Shaybah, sons of Rabīʿah**, who were themselves inside it. Al-Ṭabarānī
-records, through ʿAbdullāh b. Jaʿfar, that once settled in the shade the Prophet ﷺ prayed two rakʿahs
-and then supplicated:
+## Before the chiefs of Thaqīf
 
-> «اللَّهُمَّ إِنِّي أَشْكُو إِلَيْكَ ضَعْفَ قُوَّتِي، وَقِلَّةَ حِيلَتِي، وَهَوَانِي عَلَى النَّاسِ، يَا أَرْحَمَ الرَّاحِمِينَ، أَنْتَ رَبُّ الْمُسْتَضْعَفِينَ وَأَنْتَ رَبِّي، إِلَى مَنْ تَكِلُنِي؟ إِلَى بَعِيدٍ يَتَجَهَّمُنِي، أَوْ إِلَى عَدُوٍّ مَلَّكْتَهُ أَمْرِي؟ إِنْ لَمْ يَكُنْ بِكَ عَلَيَّ غَضَبٌ فَلَا أُبَالِي، وَلَكِنَّ عَافِيَتَكَ هِيَ أَوْسَعُ لِي، أَعُوذُ بِنُورِ وَجْهِكَ الَّذِي أَشْرَقَتْ لَهُ الظُّلُمَاتُ، وَصَلُحَ عَلَيْهِ أَمْرُ الدُّنْيَا وَالْآخِرَةِ، مِنْ أَنْ تُنْزِلَ بِي غَضَبَكَ أَوْ تُحِلَّ عَلَيَّ سَخَطَكَ، لَكَ الْعُتْبَى حَتَّى تَرْضَى، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِكَ»
-> *"O Allāh, unto You I complain of the weakness of my strength, the paucity of my resources, and my
-> insignificance before the people. O Most Merciful of the merciful, You are the Lord of the
-> oppressed, and You are my Lord — to whom will You entrust me? To a distant stranger who will greet
-> me with a scowl, or to an enemy You have given power over my affairs? If You are not angry with me,
-> I do not care, though Your pardon is more spacious for me. I seek refuge in the light of Your Face,
-> by which the darknesses are illuminated and the affairs of this world and the next are set right,
-> from Your anger descending upon me or Your wrath alighting upon me. Yours is the right to be
-> displeased until You are pleased, and there is no power nor strength except by You."*
-> (*Subul al-Hudā*, 2:439)
+In [[al-Ṭāʾif]] he went to three brothers who were then the chiefs and nobles of Thaqīf: ʿAbd Yālīl, Masʿūd and Ḥabīb, sons of ʿAmr b. ʿUmayr b. ʿAwf. One of them was married to a woman of Quraysh, Ṣafiyyah bint Maʿmar of [[Banū Jumaḥ]], the mother of [[Ṣafwān b. Umayyah]]. He asked them to help him for Islam and to stand with him against those of his people who opposed him. One said that he would tear up the coverings of the Kaʿbah if Allāh had sent him; another asked, "Could Allāh find no one to send but you?" The third swore that he would never speak to him: if he was a messenger of Allāh as he said, he was too great to be answered, and if he was lying about Allāh, he ought not to be spoken to. The Prophet ﷺ rose, despairing of any good from Thaqīf. He asked them to keep the matter secret, as he did not wish it to reach his own people.[^s2.438]
 
-## 6. ʿAddās
-Moved with pity at what they had witnessed, ʿUtbah and Shaybah sent their slave **ʿAddās** with a
-cluster of grapes. As the Prophet ﷺ took the food he said, *"Bismillāh,"* before eating. ʿAddās,
-struck, remarked that this was not how the people of that land spoke. Asked his origin, he said he
-was a Christian of **Nineveh**. The Prophet ﷺ said, *"From the town of the righteous man, Yūnus b.
-Mattā?"* — and ʿAddās, astonished, asked how an unlettered man among an unlettered people could know
-of Yūnus, when scarcely ten people in Nineveh itself knew of him (*Subul al-Hudā*, 2:439).
+He stayed in al-Ṭāʾif ten days (it is said a month) and went to every one of their nobles, but they did not answer him.[^s2.438] Khālid al-ʿAdwānī saw him in the market of Thaqīf, leaning on a bow or a staff as he sought their help, and heard him recite "By the sky and the night-comer" (*Sūrat al-Ṭāriq*) to its end. Khālid, then a polytheist, memorised it and repeated it to Thaqīf when they asked what he had heard. Those of Quraysh who were with them said that they knew their man better, and would have followed him had they known what he said to be true.[^s2.439][^s2.440]
 
-## 7. "The Hardest Day I Ever Faced"
-ʿĀʾishah ﵂ once asked the Prophet ﷺ whether any day had been harder upon him than Uḥud. He answered:
-*"I met from your people what I met, and the worst of it was the day of al-ʿAqabah, when I offered
-myself to Ibn ʿAbd Yālīl b. ʿAbd Kulāl and he did not respond to what I asked. I went off, distressed,
-and did not come to myself until I was at Qarn al-Thaʿālib."* Lifting his head, he saw a cloud casting
-its shade over him, and within it **Jibrīl** ﵊, who told him Allāh had heard his people's rejection and
-sent the **Angel of the Mountains** to obey whatever he commanded concerning them. The angel greeted
-him and offered: *"If you wish, I will bring the two mountains [of Makkah] together over them."* The
-Prophet ﷺ answered:
+## The expulsion
 
-> «بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلَابِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ لَا يُشْرِكُ بِهِ شَيْئًا»
-> *"Rather, I hope that Allāh will bring forth from their loins those who will worship Allāh alone,
-> associating nothing with Him."*
-> (*Subul al-Hudā*, 2:440)
+Fearing his effect on their young men, they told him, "Muḥammad, leave our town." Their fools and slaves reviled him and shouted at him until the people gathered around him.[^s2.438] They stood in two rows along his way, and as he passed between them they struck his feet with stones at every step until the feet bled. When the stones hurt him he would sit down on the ground, but they took him by the upper arms, stood him up, and pelted him again as he walked, laughing. Zayd b. Ḥārithah shielded him with his own body and received several wounds to the head.[^s2.438]
 
-A further, mursal narration via ʿIkrimah has the Angel of the Mountains instead offer either to crash
-the mountains upon them or to swallow them into the earth, with the same reply from the Prophet ﷺ —
-who was told in response, *"You are as your Lord named you: Raʾūf, Raḥīm [Gentle, Merciful]"*
-(*Subul al-Hudā*, 2:440).
+## In the garden of the sons of Rabīʿah
 
-## 8. Return to Makkah Under Protection
-Al-Amawī and Ibn Hishām record that after Thaqīf's refusal the Prophet ﷺ stayed some days at
-**Nakhlah**, seeking a man of standing to grant him protection (*jiwār*) to re-enter Makkah, since
-Abū Ṭālib was no longer alive to shield him. **al-Muṭʿim b. ʿAdī** agreed. The Prophet ﷺ entered
-Makkah and went straight to the Kaʿbah to perform ṭawāf; al-Muṭʿim came out armed with his sons — six
-or seven of them — and stood beside him, their sword-belts slung, through the whole of his circuit.
-**Abū Sufyān** approached al-Muṭʿim and asked whether he was granting protection or had himself
-followed the Prophet's ﷺ religion; al-Muṭʿim answered, *"Rather, protection"* — and Abū Sufyān
-conceded the pledge would be honoured. Because of this precedent, when the captives of Badr were
-later brought before him, the Prophet ﷺ said: *"Had al-Muṭʿim b. ʿAdī been alive and interceded with
-me for these vile men, I would have released them for his sake"* (*Subul al-Hudā*, 2:441).
+He got away from them with his feet running with blood and took shade under a vine in one of their gardens, distressed and in pain. In the garden were [[ʿUtbah b. Rabīʿah|ʿUtbah]] and Shaybah, sons of Rabīʿah,[^s2.438] and he disliked their presence, knowing their enmity to Allāh and His Messenger.[^s2.439]
 
-## 9. The Jinn at Nakhlah
-On the same return journey, halting by night at **Nakhlah** to pray, the Prophet ﷺ was overheard by a
-company of jinn — seven or nine, of the jinn of Naṣībīn (or, per another wording, of Nineveh) — who
-listened to his recitation of the Qurʾān, believed, and returned to warn and summon their own people,
-occasioning **Sūrat al-Jinn**'s account of them (*Subul al-Hudā*, 2:443–444). This episode belongs to
-its own chapter in the book, *al-Bāb al-Thānī wal-Thalāthūn fī Islām al-Jinn* (2:443).
+According to a report from [[ʿAbdullāh b. Jaʿfar]] ﵄, when he left the people of Thaqīf he came to the shade of a tree, prayed two *rakʿah*s and said:[^s2.439]
 
-## 10. What Follows
-Having lost both the shield of Abū Ṭālib's protection and the hope of a refuge at al-Ṭāʾif, the
-Prophet ﷺ was granted the consolation of **[[al-Isrāʾ wal-Miʿrāj]]**, before eventually finding, at
-**[[Bayʿat al-ʿAqabah al-Ūlā]]**, the support of Yathrib that Thaqīf had refused him.
+> «اللهم إني أشكوا إليك ضعف قوتي وقلة حيلتي وهواني على الناس يا أرحم الراحمين أنت رب المستضعفين وأنت ربي إلى من تكلني إلى بعيد يتجهمني أو إلى عدو ملكته أمري إن لم يكن بك علي غضب فلا أبال ولكن عافيتك هي أوسع لي، أعوذ بنور وجهك الذي أشرقت له الظلمات وصلح عليه أمر الدنيا والآخرة من أن تنزل بي غضبك أو تحل علي سخطك لك العتبى حتى ترضى ولا حول ولا قوة إلا بك»
 
-## 11. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 438 (the journey; the chiefs of Thaqīf's refusal; the
-   stoning).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 439 (the supplication in the orchard; ʿAddās).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 440 (ʿĀʾishah's report of "the hardest day"; the Angel of
-   the Mountains, in two narrations).
-4. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 441 (return to Makkah under al-Muṭʿim b. ʿAdī's
-   protection).
-5. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 443–444 (the jinn of Nakhlah, in the following chapter).
+"O Allāh, to You I complain of the weakness of my strength, my lack of means and my lowliness before people. O Most Merciful of the merciful, You are the Lord of the oppressed and You are my Lord. To whom do You entrust me? To a stranger who will meet me with a frown, or to an enemy to whom You have given power over my affair? If You are not angry with me I do not care, but Your well-being is wider for me. I seek refuge in the light of Your Face, by which the darkness is lit and the affairs of this world and the next are set right, from Your sending down Your anger on me or Your displeasure alighting on me. Yours is the right to reproach until You are pleased; there is no power and no strength but through You."[^s2.439]
+
+## ʿAddās
+
+When the two sons of Rabīʿah saw what had happened to him, their sense of kinship was stirred, and they sent their servant ʿAddās to him with a bunch of grapes on a tray. The Prophet ﷺ said "In the name of Allāh" as he put out his hand to eat, and ʿAddās remarked that the people of that land did not say these words. Asked about his country and religion, he said that he was a Christian from the people of Nīnawā. "From the town of the righteous man Yūnus b. Mattā," said the Prophet ﷺ. ʿAddās asked how he knew of Yūnus, being unlettered among an unlettered people, when there were not ten in Nīnawā who knew of him. He answered, "That is my brother; he was a prophet and I am a prophet." ʿAddās bent over him, kissing his head, hands and feet.[^s2.439]
+
+One of the brothers told the other that the man had spoiled his servant. ʿAddās told them that there was no one on earth better than this man, who had told him something only a prophet knows, and they warned him not to let himself be turned from his religion. Later, when they ordered him to set out with them to [[Ghazwat Badr al-Kubrā|Badr]], he asked whether they meant to fight the man he had seen in their garden, and swore that the mountains could not stand against him.[^s2.439]
+
+## The Angel of the Mountains
+
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ asked the Prophet ﷺ whether he had known a day harder than that of [[Ghazwat Uḥud|Uḥud]]. He answered that he had met much from her people, and that the hardest was the day of al-ʿAqabah, when he offered himself to Ibn ʿAbd Yālīl b. ʿAbd Kulāl, who did not respond to what he wanted. He went off distressed, heading wherever his face led, and did not come to himself until he was at Qarn al-Thaʿālib,[^bukh3231] which is Qarn al-Manāzil, a day and a night's distance from Makkah.[^s2.442] There he raised his head and saw a cloud shading him, and in it was Jibrīl ﵇. Jibrīl told him that Allāh had heard what his people said to him and how they answered him, and had sent him the Angel of the Mountains to command as he wished concerning them. The angel greeted him and offered to bring the two mountains, al-Akhshabayn, together upon them. The Prophet ﷺ replied:[^bukh3231]
+
+> «بل أرجو أن يخرج الله من أصلابهم من يعبد الله وحده لا يشرك به شيئا»
+
+"Rather, I hope that Allāh will bring out of their loins those who will worship Allāh alone, associating nothing with Him."[^bukh3231]
+
+In another report, from ʿIkrimah and *mursal* (lacking the Companion who transmitted it), the angel offered to cast the mountains upon them or to make the earth swallow them. The Prophet ﷺ said that he would bear with them, in the hope that offspring would come from them who would say "There is no god but Allāh", and the angel said, "You are as your Lord named you: kind, merciful."[^s2.440]
+
+## The jinn at Nakhlah
+
+On the way back to Makkah, having despaired of good from Thaqīf, the Prophet ﷺ rose at Nakhlah in the depth of the night to pray, and a company of jinn passed by him.[^s2.443] According to Ibn Isḥāq they were seven of the jinn of Naṣībīn; they listened, and when he had finished they went back to their people as warners, having believed.[^s2.443] In a report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁, graded *ṣaḥīḥ* by al-Ḥākim, they were nine, one of them Zawbaʿah, who came down upon him as he recited at Baṭn Nakhlah, and Allāh revealed al-Aḥqāf 29 about them.[^s2.444] According to a report of Kaʿb al-Aḥbār, their people then came to him, three hundred strong, and he appointed them a time of the night at al-Ḥajūn.[^s2.444]
+
+## Return to Makkah
+
+The Prophet ﷺ stayed some days at Nakhlah and wished to return to Makkah. Zayd asked him how he would go in among Quraysh when they had driven him out, and he answered, "Zayd, Allāh will make for what you see relief and a way out; Allāh will make His religion prevail and help His Prophet." On reaching [[Ḥirāʾ]] he sent ʿAbdullāh b. Urayqiṭ to [[al-Akhnas b. Sharīq]] (who, it is said, later accepted Islam) to ask for his protection. Al-Akhnas replied that he was an ally, and an ally could not grant protection against a full member of the tribe. [[Suhayl b. ʿAmr]], who later accepted Islam, answered that [[Banū ʿĀmir b. Luʾayy]] did not grant protection against Banū Kaʿb. Al-Muṭʿim b. ʿAdī, who died an unbeliever, agreed, and the Prophet ﷺ went in and spent that night with him.[^s2.440]
+
+Al-Muṭʿim then came out armed with his sons, six or seven of them, and told him to make the circuit, while they sat there girded with their sword-belts. [[Abū Sufyān b. Ḥarb|Abū Sufyān]] asked al-Muṭʿim whether he was a protector or a follower. "A protector," he said, and Abū Sufyān replied that his protection would then not be violated. Al-Muṭʿim sat until the circuit was finished and left with the Prophet ﷺ when he went to his house. He died after the Prophet ﷺ had emigrated. Because of this deed the Prophet ﷺ said of the captives of Badr, "Were al-Muṭʿim b. ʿAdī alive and spoke to me about these foul ones, I would release them to him."[^s2.441]
+
+As to why the Prophet ﷺ should have entered the protection of an unbeliever, Ibn al-Jawzī answers that the All-Powerful does nothing without a wisdom, to which one must submit when it is hidden, and that such hardships test the one afflicted, so that his heart rests content with the trial.[^s2.441]
+
+When he came back to Makkah his people were more opposed to him and his religion than ever, apart from a few oppressed believers. At the seasonal gatherings he offered himself to the Arab tribes, asking them to believe him and protect him.[^s2.451] (See [[al-Daʿwah al-Sirriyyah wal-Jahriyyah]].)
+
+## Disputed points
+
+The ḥadīth of ʿĀʾishah names Ibn ʿAbd Yālīl b. ʿAbd Kulāl.[^bukh3231] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] observes that the authorities on the *maghāzī* (the Prophet's ﷺ campaigns) say that the man addressed was ʿAbd Yālīl himself, and that according to the genealogists ʿAbd Kulāl was his brother, not his father. The name of Ibn ʿAbd Yālīl is given as Kinānah, and it is also said to be Masʿūd.[^s2.442]
+
+The jinn are variously said to have been seven or nine, of Naṣībīn or of Nīnawā.[^s2.443] A report from Abū Jaʿfar places the coming of the jinn to the Prophet ﷺ in Rabīʿ al-Awwal of the eleventh year of prophethood.[^s2.443] [[Ibn Kathīr]] and Ibn Ḥajar hold that the statement that the jinn came after the return from al-Ṭāʾif does not clearly mean that this was the first coming of any of them.[^s2.443] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ relates that jinn heard the Prophet ﷺ at Nakhlah while he was making for the market of ʿUkāẓ with a group of his Companions and leading them in the dawn prayer.[^s2.448] Ibn Ḥajar holds that this happened at the start of the mission, and al-Bayhaqī that it was the first time the jinn heard his recitation, when he did not see them.[^s2.449]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 2.
+
+[^bukh3231]: *Ṣaḥīḥ al-Bukhārī*, no. 3231.
+[^s2.438]: *Subul al-Hudā*, 2:438, from Mūsā b. ʿUqbah, Ibn Isḥāq, Ibn Saʿd, Sulaymān al-Taymī and others.
+[^s2.439]: *Subul al-Hudā*, 2:439; the prayer is narrated by al-Ṭabarānī with trustworthy narrators.
+[^s2.440]: *Subul al-Hudā*, 2:440, from Aḥmad, Ibn Abī Ḥātim, al-Umawī and Ibn Hishām.
+[^s2.441]: *Subul al-Hudā*, 2:441.
+[^s2.442]: *Subul al-Hudā*, 2:442.
+[^s2.443]: *Subul al-Hudā*, 2:443, from Ibn Isḥāq, Ibn Saʿd, al-Wāqidī, Abū Nuʿaym and others.
+[^s2.444]: *Subul al-Hudā*, 2:444, from Ibn Abī Shaybah, al-Ḥākim, al-Wāqidī, Abū Nuʿaym and others.
+[^s2.448]: *Subul al-Hudā*, 2:448, from the two *Ṣaḥīḥ*s.
+[^s2.449]: *Subul al-Hudā*, 2:449.
+[^s2.451]: *Subul al-Hudā*, 2:451, from Ibn Isḥāq.
