@@ -35,13 +35,13 @@ primary_source: "*al-Iṣābah*, 8:346–347 (no. 11860); *Subul al-Hudā*, 5:25
 # Hind bint ʿUtbah (هند بنت عتبة)
 *Mother of Muʿāwiyah, enemy of the Prophet ﷺ at Uḥud who accepted Islam at the conquest of Makkah*
 
-Hind bint ʿUtbah was one of the leading women of [[Quraysh]], a woman of judgment, shrewdness and leadership among her people.[^b9.646] The wife of [[Abū Sufyān b. Ḥarb|Abū Sufyān]] ﵁ and the mother of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁,[^i8.346][^b11.395] she was present at [[Ghazwat Uḥud|Uḥud]] against the Muslims, where she mutilated the body of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, and she accepted Islam at the [[Fatḥ Makkah|conquest of Makkah]].[^i8.346] Her words to the Prophet ﷺ when the women gave their pledge are well known.[^i8.346]
+Hind bint ʿUtbah was one of the leading women of [[Quraysh]], a woman of judgment, shrewdness and leadership among her people.[^b9.646] The wife of [[Abū Sufyān b. Ḥarb|Abū Sufyān]] ﵁ and the mother of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁,[^i8.346][^b11.395] she was present at [[Ghazwat Uḥud|Uḥud]] against the Muslims, where she mutilated the body of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, and she accepted Islam at the [[Fatḥ Makkah|conquest of Makkah]].[^i8.346][^b9.646] Her words to the Prophet ﷺ when the women gave their pledge are well known.[^i8.346]
 
 ## Lineage and family
 
 She was Hind bint [[ʿUtbah b. Rabīʿah|ʿUtbah b. Rabīʿah]] b. ʿAbd Shams b. ʿAbd Manāf al-Qurashiyyah.[^i8.346] Fāṭimah bint ʿUtbah was her sister.[^i8.275]
 
-She was first married to al-Fākih b. al-Mughīrah al-Makhzūmī.[^b11.393] He saw a man leaving the guest house where she lay asleep, went to her and kicked her.[^b11.394] She swore to her father that al-Fākih was lying about her, and ʿUtbah challenged him to take the case to one of the soothsayers of Yemen.[^b11.394] The soothsayer struck her on the shoulder and said: "Rise, neither ugly nor an adulteress; and you shall bear a king called Muʿāwiyah."[^b11.395] She refused to return to al-Fākih, and Abū Sufyān married her.[^b11.395]
+She was first married to al-Fākih b. al-Mughīrah al-Makhzūmī.[^b11.393] He saw a man leaving the guest house where she had lain down for the midday rest, went to her and kicked her.[^b11.394] She swore to her father that al-Fākih was lying about her, and ʿUtbah challenged him to take the case to one of the soothsayers of Yemen.[^b11.394] The soothsayer struck her on the shoulder and said: "Rise, neither ugly nor an adulteress; and you shall bear a king called Muʿāwiyah."[^b11.395] She refused to return to al-Fākih, and Abū Sufyān married her.[^b11.395]
 
 Muʿāwiyah's full brother ʿUtbah b. Abī Sufyān[^i5.47] and his full sister Juwayriyah[^i8.75] were also children of Abū Sufyān.
 
