@@ -39,7 +39,7 @@ He was Muʿādh b. Jabal b. ʿAmr b. Aws b. ʿĀʾidh b. ʿAdī b. Kaʿb b. ʿAm
 
 Al-Wāqidī said that no child was born to Muʿādh; others that he had a son, ʿAbd al-Raḥmān.[^b10.80] It has been suggested that those who denied him a child meant that he left none behind, since ʿAbd al-Raḥmān died before him.[^i5.38]
 
-He was fair and bright of face, with gleaming front teeth and dark-rimmed eyes, and was among the most handsome of men.[^i6.107] He was tall, with fine hair.[^b10.80] He was a handsome, generous young man, among the best of the youths of his people,[^i6.107] noted for forbearance, modesty and generosity.[^i6.108] It was said that he asked Allāh for nothing but that He gave it to him.[^i6.108]
+He was fair and bright of face, with gleaming front teeth and dark-rimmed eyes, and was among the most handsome of men.[^i6.107] He was tall, with fine hair.[^b10.80] He was a handsome, generous young man, among the best of the youths of his people,[^i6.107] noted for forbearance, modesty and generosity.[^i6.108]
 
 ## Islam
 
@@ -132,7 +132,7 @@ Muʿādh died east of Ghawr Baysān.[^b10.82] He died in 17 or 18;[^i6.109] it i
 [^s11.371]: *Subul al-Hudā*, 11:371, from Ibn Saʿd.
 [^s11.372]: *Subul al-Hudā*, 11:372.
 [^i3.477]: *al-Iṣābah*, 3:477, from Ibn Saʿd with a good chain.
-[^i5.38]: *al-Iṣābah*, no. 6248 (5:38), from Abū ʿUmar and Abū Ḥudhayfah al-Bukhārī.
+[^i5.38]: *al-Iṣābah*, no. 6248 (5:38), from Abū ʿUmar and Abū Ḥudhayfah al-Bukhārī and, on whether Muʿādh had a child, from Ibn al-Athīr.
 [^i6.107]: *al-Iṣābah*, no. 8055 (6:107), from Abū Idrīs al-Khawlānī, Kaʿb b. Mālik and al-Wāqidī.
 [^i6.108]: *al-Iṣābah*, no. 8055 (6:108), including reports of Sayf in *al-Futūḥ*, Abū Dāwūd and Abū Nuʿaym.
 [^i6.109]: *al-Iṣābah*, no. 8055 (6:109), including reports of al-Tirmidhī and Ibn Saʿd.

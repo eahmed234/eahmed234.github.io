@@ -1744,3 +1744,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I5.38.06 — unclear whether the reconciliation on his children is Ibn al-Athīr's or Ibn Ḥajar's; reading taken: "It has been suggested", no one named
 - 2026-12-23 · verify · I6.107.06, S5.312.10 — «شهد المشاهد كلها» beside his being left in Makkah during Ḥunayn; reading taken: "is reported to have been present at all the campaigns"
 - 2026-12-23 · fix · S 10:58 — ledger has no entry for the she-camel refusing to kneel at al-Janad («دارت به الناقة وأبت أن تبرك») or for the name «جند ركامة» (also printed «ركانة»); reading taken: "she knelt at Janad Rukāmah"
+- 2026-12-23 · fix · I6.108.15 — «لا يسأل الله شيئا إلا أعطاه» can be read as his asking Allāh and being given, or as his being asked "for Allāh's sake" and giving; reading taken: the sentence is left out of the note
