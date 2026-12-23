@@ -912,3 +912,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.31.04 — «على رأس ستة أشهر» does not say from what; reading taken: given as Ibn Isḥāq's "six months, in Jumādā al-Ūlā", starting point not stated
 - 2026-12-22 · ledger · S5.31.13 — the gloss puts al-Rajīʿ three miles from Madīnah, against the narrative (5:30); reading taken: a note does not use it
 - 2026-12-22 · rewrite · S5.30 / K4086 — *Subul* calls ʿĀṣim, Khubayb and their companions «المقتولين بالرجيع», while al-Bukhārī has Khubayb killed after being sold in Makkah; reading taken: the note says they were "lost" in the expedition of al-Rajīʿ and gives al-Bukhārī's account of Khubayb
+- 2026-12-22 · verify · S5.30.11–12 — the purpose («لتسمع به قريش») and the ride to Kurāʿ al-Ghamīm follow the second report without a break; reading taken: both given under Ibn Saʿd's ten horsemen only
