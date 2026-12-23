@@ -67,7 +67,7 @@ Abū Bakr, whose house was among Banū Jumaḥ, passed while Bilāl was being to
 
 Bilāl emigrated to [[al-Madīnah al-Munawwarah|Madīnah]] ahead of the Prophet ﷺ; he, ʿAmmār and Saʿd arrived after [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]].[^bukh3924][^bukh3925] There Abū Bakr and Bilāl took fever.[^bukh1889] When the fever left him, Bilāl would recite verses asking whether he would again come to the waters of Majannah and see Shāmah and Ṭafīl.[^bukh5654]
 
-In the [[al-Muʾākhāh|pairing of brothers]] before the [[al-Hijrah ilā al-Madīnah|hijrah]] the Prophet ﷺ joined him with [[ʿUbaydah b. al-Ḥārith]].[^s3.363] His brother in Islam is also named as [[Abū ʿUbaydah b. al-Jarrāḥ]],[^i1.455] or as Abū Ruwayḥah ʿAbdullāh b. ʿAbd al-Raḥmān al-Khathʿamī.[^s3.366]
+In the [[al-Muʾākhāh|pairing of brothers]] before the [[al-Hijrah ilā al-Madīnah|hijrah]] the Prophet ﷺ joined him with [[ʿUbaydah b. al-Ḥārith]].[^s3.363] His brother in Islam is also named as [[Abū ʿUbaydah b. al-Jarrāḥ]].[^i1.455] In the second pairing, made after the Prophet ﷺ came to Madīnah, Bilāl was joined with Abū Ruwayḥah ʿAbdullāh b. ʿAbd al-Raḥmān al-Khathʿamī.[^s3.363][^s3.366]
 
 ## The call to prayer
 
@@ -79,7 +79,7 @@ The Prophet ﷺ had two muʾadhdhins, Bilāl and Ibn Umm Maktūm.[^musl380] He t
 
 Bilāl kept close to the Prophet ﷺ[^i1.455] and was his treasurer.[^i1.455] He stood guard over him at Wādī al-Qurā.[^s11.398] He weighed out an *ūqiyyah* for [[Jābir b. ʿAbdillāh|Jābir]] at the Prophet's ﷺ order, letting the scale tip in his favour.[^bukh2097] A woman's question about spending charity on her husband and orphans was put to the Prophet ﷺ through him.[^bukh1466] When [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ married [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, the Prophet ﷺ sent Bilāl to buy perfume,[^s11.40] and had him prepare the wedding meal and invite the [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]].[^s11.42]
 
-He looked after delegations and visitors. He distributed gifts to the riders of Bajīlah, beginning with the Aḥmasīs,[^s6.261] fed and rewarded a party of Banū Thaʿlabah in year 8,[^s6.295] entertained the delegation of Tujīb and gave them larger gifts than usual,[^s6.285] and brought the delegation of Muḥārib their morning and evening meals.[^s6.409] In the story of Ruʿyah al-Suḥaymī, the Prophet ﷺ told him to go out with Ruʿyah, ask "Is this your father?" and, if the answer was yes, hand him over.[^s6.242] Al-Ḥārith b. Ḥassān saw him standing before the Prophet ﷺ girt with a sword, near a fluttering black banner.[^s6.318]
+He looked after delegations and visitors. He distributed gifts to the riders of Bajīlah, beginning with the Aḥmasīs,[^s6.261] fed and rewarded a party of Banū Thaʿlabah in year 8,[^s6.295] entertained the delegation of Tujīb and gave them larger gifts than usual,[^s6.285] and brought the delegation of Muḥārib their morning and evening meals.[^s6.409] In the story of Ruʿyah al-Suḥaymī, when Ruʿyah pointed out his son, the Prophet ﷺ told Bilāl to go out with Ruʿyah, ask the son whether this was his father and, if he said yes, hand the son over to Ruʿyah.[^s6.242] Al-Ḥārith b. Ḥassān saw him standing before the Prophet ﷺ girt with a sword, near a fluttering black banner.[^s6.318]
 
 ## Campaigns
 
@@ -183,7 +183,7 @@ His place of death and burial is disputed. Other reports say that he died at Dā
 [^s3.352]: *Subul al-Hudā*, 3:352.
 [^s3.358]: *Subul al-Hudā*, 3:358, from al-Nawawī and al-Ḥāfiẓ Ibn Ḥajar; the words from Saʿīd b. al-Musayyab.
 [^s3.361]: *Subul al-Hudā*, 3:361.
-[^s3.363]: *Subul al-Hudā*, 3:363, from Abū Yaʿlā, from Zayd b. Ḥārithah.
+[^s3.363]: *Subul al-Hudā*, 3:363; the pre-hijrah report from Abū Yaʿlā, from Zayd b. Ḥārithah.
 [^s3.366]: *Subul al-Hudā*, 3:366.
 [^s4.47]: *Subul al-Hudā*, 4:47.
 [^s4.93]: *Subul al-Hudā*, 4:93.
