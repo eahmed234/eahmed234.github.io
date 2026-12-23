@@ -1599,3 +1599,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.441.04 — where Abū ʿUmar's words end (on narration from her) is not marked; reading taken: the narrators stated with no speaker named
 - 2026-12-23 · verify · S4.202.04 — «وجرحت اثني عشر رجلا» could be read as wounding or being wounded; reading taken: she wounded twelve men
 - 2026-12-23 · verify · S5.330.20 — «قلت أم عمارة» is faulty as printed; reading taken: the account of the four women is given as hers
+
+## ʿAdī b. Ḥātim al-Ṭāʾī
+- 2026-12-23 · ledger · I4.389.02 — who had said «إني لأرجو الله أن يجعل يده في يدي» is not named; reading taken: "He had said before that", with no name supplied
+- 2026-12-23 · ledger · I4.390.04 — the print has «ثمان وسنتين» for the year of his death; reading taken: sixty-eight, as a slip for «وستين»
