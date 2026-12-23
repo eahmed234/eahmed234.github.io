@@ -1203,3 +1203,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Thābit b. Aqram
 - 2026-12-23 · ledger · S6.77.03 — «وذكر ابن عائذ أنه كان الأمير» follows Thābit's name in a chapter headed as ʿUkkāshah's expedition; reading taken: "Ibn ʿĀʾidh mentioned that he was the commander", "he" being Thābit
 - 2026-12-23 · verify · S6.150.08 — «فدفعت إلى خالد» is unvowelled: Abū al-Yasar passing the banner on, or its being passed; reading taken: "it was passed to Khālid", no one named as passing it
+
+## ʿAmmār b. Yāsir
+- 2026-12-23 · ledger · I4.473.02 — the nasab has «بأمّ», apparently a misprint of a name; reading taken: as printed
+- 2026-12-23 · ledger · I4.474.07 — the year of his death at Ṣiffīn is printed «سبع وثمانين» (87), evidently a misprint; reading taken: no year taken from this entry
+- 2026-12-23 · ledger · I4.474.01 — unclear whether «أخرجه الترمذي، وابن ماجة، وسنده حسن» belongs to ʿAlī's report before it or Khālid's after it; reading taken: the grading attached to neither
