@@ -38,14 +38,14 @@ battles:
   - "[[Fatḥ Makkah]] (at al-Khandamah, against the Muslims)"
   - "[[Ghazwat Ḥunayn]]"
   - al-Yarmūk
-death: In the plague of ʿAmwās, 18 AH (the more common view); also said at al-Yarmūk or Marj al-Ṣuffar
+death: In the plague of ʿAmwās, 18 AH (the more common view); also said at al-Yarmūk or Marj al-Ṣuffar; al-Dhahabī lists him among the dead of 15 AH
 ---
 
 # Suhayl b. ʿAmr (سهيل بن عمرو العامري)
 
 *The orator of Quraysh*
 
-**Suhayl b. ʿAmr**, Abū Yazīd, was one of the orators and nobles of [[Quraysh]], and is known as the man who negotiated for them the settlement of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^i3.177][^b9.669] He fought the Muslims at [[Ghazwat Badr al-Kubrā|Badr]], accepted Islam around the time of the [[Fatḥ Makkah|conquest of Makkah]], and after the death of the Prophet ﷺ addressed the people of [[Makkah al-Mukarramah|Makkah]] and held them to Islam.[^s4.78][^s5.250][^b8.172]
+**Suhayl b. ʿAmr**, Abū Yazīd, was one of the orators and nobles of [[Quraysh]], and is known as the man who negotiated for them the settlement of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^i3.177][^b9.669] He fought the Muslims at [[Ghazwat Badr al-Kubrā|Badr]], accepted Islam around the time of the [[Fatḥ Makkah|conquest of Makkah]], and after the death of the Prophet ﷺ addressed the people of [[Makkah al-Mukarramah|Makkah]] and held them to Islam.[^s4.70][^s4.78][^s5.250][^b8.172]
 
 ## Lineage and family
 
@@ -61,7 +61,7 @@ Abū Jandal was among the early Muslims and was tortured for his Islam.[^i7.58] 
 
 ## Badr
 
-Suhayl was among those who urged Quraysh to go out to Badr. He called on them not to leave Muḥammad ﷺ and the people of Yathrib to take their caravans and goods, and offered his money and his strength to whoever wanted them.[^s4.21] He slaughtered ten camels for the army at Qudayd.[^s4.22] He later related that on that day he saw white men on piebald horses between heaven and earth, bearing marks, fighting and taking captives.[^s4.40][^i3.178]
+Suhayl was among those who urged Quraysh to go out to Badr. He asked them whether they would leave Muḥammad ﷺ and the young men who had gone over to him, while the people of Yathrib took their caravans and goods, and offered his money and his strength to whoever wanted them.[^s4.21] He slaughtered ten camels for the army at Qudayd.[^s4.22] He later related that on that day he saw white men on piebald horses between heaven and earth, bearing marks, fighting and taking captives.[^s4.40][^i3.178]
 
 [[Mālik b. al-Dukhshum]] ﵁ took him captive.[^s4.70] Sawdah ﵂ saw him in a side of the chamber with his hands tied to his neck, and reproached him for giving himself up instead of dying nobly. The Prophet ﷺ asked her whether she was stirring him up against Allāh and His Messenger.[^s4.65] The Prophet ﷺ said of him that Abū Yazīd used to give food but had striven to put out the light of Allāh, so Allāh had given power over him.[^s4.66]
 
@@ -71,7 +71,7 @@ Mikraz b. Ḥafṣ came about his ransom and offered to be held in his place unt
 
 ## Between Badr and al-Ḥudaybiyah
 
-The Prophet ﷺ used to supplicate against [[Ṣafwān b. Umayyah]], Suhayl and [[al-Ḥārith b. Hishām]], until the verse "Not for you is anything of the matter" ([[Sūrat Āl ʿImrān|Āl ʿImrān]] 128) came down.[^bukh4070] In another report this was on the day of [[Ghazwat Uḥud|Uḥud]], when he also cursed [[Abū Sufyān b. Ḥarb|Abū Sufyān]], and all of them were later forgiven.[^s4.246]
+The Prophet ﷺ used to supplicate against [[Ṣafwān b. Umayyah]], Suhayl and [[al-Ḥārith b. Hishām]], until the verse "Not for you is anything of the matter" ([[Sūrat Āl ʿImrān|Āl ʿImrān]] 128) came down.[^bukh4070] In another report this was on the day of [[Ghazwat Uḥud|Uḥud]], when he also cursed [[Abū Sufyān b. Ḥarb|Abū Sufyān]], and all of them were forgiven.[^s4.246]
 
 Before [[Ghazwat Badr al-Mawʿid]], Abū Sufyān set aside twenty camels, to be held by Suhayl, for [[Nuʿaym b. Masʿūd]] on condition that he dissuade the Muslims from marching to the appointment.[^s4.337]
 
@@ -79,9 +79,9 @@ Before [[Ghazwat Badr al-Mawʿid]], Abū Sufyān set aside twenty camels, to be 
 
 At [[al-Ḥudaybiyah]] Quraysh sent Suhayl with Ḥuwayṭib b. ʿAbd al-ʿUzzā and Mikraz, and told him to make a settlement on condition that the Prophet ﷺ not enter Makkah that year, so that the Arabs would not say he had entered by force.[^s5.48][^s5.52] When Suhayl came, the Prophet ﷺ said: «لقد سهل لكم من أمركم» ("Your affair has been made easy for you").[^bukh2731]
 
-Suhayl asked for a document to be written. He objected to "al-Raḥmān", which he said he did not know, and had "In Your name, O Allāh" written instead. He also refused "the Messenger of Allāh", saying that had Quraysh known him to be so they would not have barred him from the House or fought him, and had "Muḥammad b. ʿAbdillāh" written. He would not let the Muslims perform *ṭawāf* that year, lest the Arabs say Quraysh had been forced.[^bukh2731][^musl1784] He also required that any man of Quraysh who came to the Prophet ﷺ be returned, even if he followed his religion, and would make terms on no other condition.[^bukh2731][^bukh4180]
+Suhayl asked for a document to be written. He objected to "al-Raḥmān", which he said he did not know, and had "In Your name, O Allāh" written instead.[^bukh2731][^musl1784] He also refused "the Messenger of Allāh", saying that had Quraysh known him to be so they would not have barred him from the House or fought him, and had "Muḥammad b. ʿAbdillāh" written. He would not let the Muslims perform *ṭawāf* that year, lest the Arabs say Quraysh had been forced.[^bukh2731] He also required that any man of Quraysh who came to the Prophet ﷺ be returned, even if he followed his religion, and would make terms on no other condition.[^bukh2731][^bukh4180]
 
-While this was going on, Abū Jandal arrived hobbling in his fetters and threw himself among the Muslims.[^bukh2731] His father had bound him in iron and imprisoned him, and on seeing him struck his face with a thorn branch.[^s5.55] The Prophet ﷺ asked Suhayl to let him have Abū Jandal; Suhayl refused, though it meant there would be no peace at all. Mikraz said they had granted him.[^bukh2731] Mikraz and Ḥuwayṭib took Abū Jandal into a tent and protected him, and his father left off him.[^s5.55] ʿAbdullāh b. Suhayl was among the witnesses to the document.[^s5.56]
+While this was going on, Abū Jandal arrived hobbling in his fetters and threw himself among the Muslims.[^bukh2731] His father had bound him in iron and imprisoned him, and on seeing him struck his face with a thorn branch.[^s5.55] Suhayl declared that he would then make no settlement at all, and when the Prophet ﷺ asked him to let him have Abū Jandal, he refused. Mikraz said they had granted him.[^bukh2731] Mikraz and Ḥuwayṭib took Abū Jandal into a tent and protected him, and his father left off him.[^s5.55] ʿAbdullāh b. Suhayl was among the witnesses to the document.[^s5.56]
 
 When the camel of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], which the Prophet ﷺ had brought for sacrifice, strayed to Makkah, some there refused to give it up until Suhayl ordered them to hand it over.[^s5.57] Abū Jandal later escaped and joined [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] on the coast.[^bukh2731] When Suhayl heard that Abū Baṣīr had killed a man of Banū ʿĀmir, it weighed heavily on him.[^s5.62]
 
@@ -91,13 +91,13 @@ During [[ʿUmrat al-Qaḍāʾ]], Suhayl and men with him covered their faces whe
 
 ## The Conquest of Makkah and his Islam
 
-In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ said on the night he drew near Makkah that there were four of Quraysh whom he held too good for polytheism and for whom he desired Islam: ʿAttāb b. Asīd, Jubayr b. Muṭʿim, [[Ḥakīm b. Ḥizām]] and Suhayl.[^s5.219] Suhayl nevertheless joined Ṣafwān and [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] in calling for resistance and gathering people,[^s5.227] and was with them at al-Khandamah.[^s5.228]
+In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ said on the night he drew near Makkah that there were four of Quraysh whom he held too good for polytheism and for whom he desired Islam: ʿAttāb b. Asīd, Jubayr b. Muṭʿim, [[Ḥakīm b. Ḥizām]] and Suhayl.[^s5.219] Suhayl joined Ṣafwān and [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] in calling for resistance and gathering people,[^s5.227] and was with them at al-Khandamah.[^s5.228]
 
-When the Prophet ﷺ entered the city, Suhayl shut himself in his house and sent ʿAbdullāh to ask for his safety, fearing he would be killed. The Prophet ﷺ granted it: «هو آمن بأمان الله فليظهر» ("He is safe by the safety of Allāh, so let him show himself").[^s5.250] He told those around him not to stare hard at Suhayl, who had sense and honour, and one like him could not remain ignorant of Islam. Suhayl remarked that the Prophet ﷺ had been dutiful both when young and when grown, and he went about in safety.[^s5.250]
+When the Prophet ﷺ entered the city, Suhayl shut himself in his house and sent ʿAbdullāh to ask for his safety, fearing he would be killed. The Prophet ﷺ granted it: «هو آمن بأمان الله فليظهر» ("He is safe by the safety of Allāh, so let him show himself").[^s5.250] He told those around him not to stare hard at Suhayl, who had sense and honour, and one like him was not ignorant of Islam. Suhayl remarked that the Prophet ﷺ had been dutiful both when young and when grown, and he went about in safety.[^s5.250]
 
 According to another report, the Prophet ﷺ came out of the Kaʿbah, put his hands on the doorposts and asked, "What do you say?" Suhayl answered: "We say good and we think good: a noble brother, the son of a noble brother, and you have the power." The Prophet ﷺ replied with the words of Yūsuf ﵇: "No blame is on you today."[^i3.177]
 
-Suhayl went out with the Prophet ﷺ to [[Ghazwat Ḥunayn|Ḥunayn]] while still a polytheist and accepted Islam at al-Jiʿrānah.[^s5.250] At [[Ḥunayn]] he had gone with others of Quraysh who meant to raid the Muslims if the battle turned against them.[^s5.321] The Prophet ﷺ gave him a hundred camels as one of those whose hearts were to be won over (*al-muʾallafah*).[^i3.177][^s5.398]
+Suhayl went out with the Prophet ﷺ to [[Ghazwat Ḥunayn|Ḥunayn]] while still a polytheist and accepted Islam at al-Jiʿrānah.[^s5.250] Al-Naḍīr b. al-Ḥārith related that at [[Ḥunayn]] Suhayl was among a group of Quraysh, still on their religion, who meant to join in raiding Muḥammad ﷺ if the battle turned against him.[^s5.321] The Prophet ﷺ gave him a hundred camels as one of those whose hearts were to be won over (*al-muʾallafah*).[^i3.177][^s5.398]
 
 ## With the Prophet ﷺ
 
@@ -119,7 +119,7 @@ He went to al-Shām with his household, accompanied by al-Ḥārith b. Hishām,[
 
 Suhayl died of the plague of ʿAmwās, in al-Shām, in the year 18; this is the more common view.[^i3.178] It is also said that he was killed at al-Yarmūk, and Khalīfah places his death at Marj al-Ṣuffar.[^i3.178] [[al-Wāqidī]] and al-Shāfiʿī held that he died in the plague,[^b9.670] while [[al-Dhahabī]] listed him among those who died in the year 15.[^b9.669]
 
-On the date of his Islam, another account has him accept it on the day of the Conquest itself, not at al-Jiʿrānah.[^b9.670] As for the son who obtained his safety that day, it was ʿAbdullāh;[^i4.107] it is also said of Abū Jandal.[^i7.59]
+On the date of his Islam, another account has him accept it on the day of the Conquest itself, not at al-Jiʿrānah.[^b9.670] As for the son who obtained his safety that day, it was ʿAbdullāh;[^i4.107] another account gives this to Abū Jandal.[^i7.59]
 
 A copy of the treaty of al-Ḥudaybiyah was held by Suhayl's family, written by [[Muḥammad b. Maslamah]] ﵁. This is reconciled with the report that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ wrote it: the original was in ʿAlī's hand, and Muḥammad b. Maslamah made a copy for Suhayl.[^s5.76]
 
@@ -162,7 +162,7 @@ A copy of the treaty of al-Ḥudaybiyah was held by Suhayl's family, written by 
 [^s5.227]: *Subul al-Hudā*, 5:227, from Ibn Isḥāq and al-Wāqidī.
 [^s5.228]: *Subul al-Hudā*, 5:228.
 [^s5.250]: *Subul al-Hudā*, 5:250, from al-Wāqidī.
-[^s5.321]: *Subul al-Hudā*, 5:321, from al-Wāqidī.
+[^s5.321]: *Subul al-Hudā*, 5:321, from al-Wāqidī, in al-Naḍīr's account.
 [^s5.398]: *Subul al-Hudā*, 5:398.
 [^s10.97]: *Subul al-Hudā*, 10:97, from al-Bayhaqī, Ibn Saʿd and others.
 [^i3.177]: *al-Iṣābah*, no. 3586 (3:177).
