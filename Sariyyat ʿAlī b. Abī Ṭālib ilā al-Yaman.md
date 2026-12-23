@@ -33,7 +33,7 @@ The Prophet ﷺ sent Khālid to the people of Yemen to call them to Islam. [[al-
 
 As ʿAlī's force drew near, the people came out to meet them. ʿAlī led the prayer, drew his men up in a single rank, went forward and read out the letter of the Messenger of Allāh ﷺ, and all of Hamdān accepted Islam. When the Prophet ﷺ read ʿAlī's letter reporting it, he prostrated, then raised his head and said twice: "Peace be upon Hamdān."[^s6.235]
 
-In another report, the Prophet ﷺ sent two armies to Yemen, one under ʿAlī and the other under Khālid, with ʿAlī to command if there was fighting. ʿAlī took a fortress and took a girl from it, and Khālid sent al-Barāʾ to the Prophet ﷺ with a letter about this. The Prophet's ﷺ colour changed as he read it, and he asked al-Barāʾ: "What do you think of a man who loves Allāh and His Messenger, and whom Allāh and His Messenger love?"[^s6.235]
+In another report, the Prophet ﷺ sent two armies to Yemen, one under ʿAlī and the other under Khālid, with ʿAlī to command if there was fighting. ʿAlī took a fortress and took a girl from it, and Khālid sent al-Barāʾ to the Prophet ﷺ with a letter about this. The Prophet's ﷺ colour changed as he read it, and he asked al-Barāʾ: "What do you think of a man who loves Allāh and His Messenger, and whom Allāh and His Messenger love?" Al-Barāʾ answered that he sought refuge in Allāh from the anger of Allāh and of His Messenger, and that he was only a messenger; the Prophet ﷺ then fell silent.[^s6.235]
 
 ### Buraydah's complaint
 
@@ -65,7 +65,7 @@ The Prophet ﷺ sent ʿAlī to Yemen in Ramaḍān.[^s6.238] He ordered him to c
 
 ### The return
 
-The Prophet ﷺ ordered that ʿAlī meet him at the pilgrimage, and ʿAbdullāh b. ʿAmr took the order back to him. At al-Fatq, a place at [[al-Ṭāʾif]], ʿAlī hurried ahead to give the Prophet ﷺ his news, leaving [[Abū Rāfiʿ]] ﵁ in charge of his companions and the fifth, and reached him at Makkah. The fifth contained bales of Yemeni garments, camels and sheep from the booty, and camels from the people's *ṣadaqah*.[^s6.239]
+The Prophet ﷺ ordered that ʿAlī meet him at the pilgrimage, and ʿAbdullāh b. ʿAmr took the order back to him.[^s6.239] At al-Fatq, a place at [[al-Ṭāʾif]],[^s6.240] ʿAlī hurried ahead to give the Prophet ﷺ his news, leaving [[Abū Rāfiʿ]] ﵁ in charge of his companions and the fifth, and reached him at Makkah. The fifth contained bales of Yemeni garments, camels and sheep from the booty, and camels from the people's *ṣadaqah*.[^s6.239]
 
 ʿAlī's companions asked Abū Rāfiʿ for garments in which to enter *iḥrām*, and he gave them two each. ʿAlī went out to meet them at al-Sidrah as they came in, saw the garments and questioned him. Abū Rāfiʿ said that he had feared their complaint, had thought that ʿAlī would not mind, and that earlier commanders used to do this. ʿAlī answered that Abū Rāfiʿ had seen him refuse it and had been ordered to keep what was left with him, and he stripped the robes from the men. They complained to the Prophet ﷺ, who asked ʿAlī why. ʿAlī said that he had not satisfied their grievance: he had divided among them what they had taken, and had held back the fifth for the Prophet ﷺ to decide on. The Prophet ﷺ was silent.[^s6.239]
 
@@ -75,15 +75,15 @@ The Prophet ﷺ ordered that ʿAlī meet him at the pilgrimage, and ʿAbdullāh 
 
 ## Gold from Yemen
 
-From Yemen ʿAlī sent the Prophet ﷺ a piece of gold in tanned hide, not yet separated from its earth. The Prophet ﷺ divided it among four men: ʿUyaynah b. Badr, al-Aqraʿ b. Ḥābis, Zayd al-Khayl, and either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^bukh4351][^musl1064] The mention of ʿĀmir is a mistake, since he had died years earlier; the man was ʿAlqamah b. ʿUlāthah.[^musl1064b]
+From Yemen ʿAlī sent the Prophet ﷺ a piece of gold in tanned hide, not yet separated from its earth. The Prophet ﷺ divided it among four men: ʿUyaynah b. Badr, al-Aqraʿ b. Ḥābis, Zayd al-Khayl, and either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^bukh4351][^musl1064] The mention of ʿĀmir has been judged a clear mistake, since he had died years before, and the man identified as ʿAlqamah b. ʿUlāthah.[^musl1064b]
 
 ## The judgement of the well
 
-It is also reported that some people in Yemen dug a well, into which a lion fell. As they looked at it, a man fell in and caught hold of another, and he of another, until four were in the well, and the lion killed them. A man killed the lion with a spear, and they brought the case to ʿAlī. He awarded a quarter of the blood-money for the lowest, because three had perished above him; a third for the second, because two had perished above him; a half for the third, because one had perished above him; and the whole for the uppermost. If they accepted, this was to be the judgement between them; if not, they had no claim until they came to the Messenger of Allāh ﷺ. When they came to him and told him what ʿAlī had ruled, he said: "It is as he judged."[^s6.239]
+It is also reported that some people in Yemen dug a well, into which a lion fell. As they looked at it, a man fell in and caught hold of another, and he of another, until four were in the well, and the lion killed them. A man killed the lion with a spear, and they brought the case to ʿAlī. He awarded a quarter of the blood-money for the lowest, because three had perished above him; a third for the second, because two had perished above him; a half for the third, because one had perished above him; and the whole for the uppermost. He told them that if they accepted, this was the judgement between them; if not, they had no claim until they came to the Messenger of Allāh ﷺ. When they came to him and told him what ʿAlī had ruled, he said: "It is as he judged."[^s6.239]
 
 ## Disputes
 
-[[Ibn Isḥāq]] and others say that ʿAlī's campaign to Yemen took place twice. According to *al-ʿUyūn*, the mission to Hamdān appears to be the first and the expedition that [[Ibn Saʿd]] mentions the second.[^s6.236] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] places the sending of ʿAlī after the return from [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] and the division of the booty at al-Jiʿrānah.[^s6.236]
+[[Ibn Isḥāq]] and others say that ʿAlī's campaign to Yemen took place twice. The mission to Hamdān appears to be the first, and the expedition that [[Ibn Saʿd]] mentions the second.[^s6.236] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] places the sending of ʿAlī after the return from [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] and the division of the booty at al-Jiʿrānah.[^s6.236]
 
 Abū Dharr al-Harawī explains that Buraydah hated ʿAlī only because he saw him take from the booty and thought that he had misappropriated it, and that he loved him once told that ʿAlī had taken less than his due. Ibn Ḥajar considers this a good interpretation but unlikely in view of the opening of Aḥmad's report, and suggests that the dislike had another cause, which passed.[^s6.236] To the objection about ʿAlī's relations with the girl it is answered that she may not have been of age, ʿAlī holding, as other Companions did, that such a girl needs no waiting period (*istibrāʾ*); or that she menstruated after coming to him and then became pure; or that she was a virgin. To the objection that he allotted a share to himself it is answered that one who is a partner in what he divides may do so, like the imam and hence his deputy.[^s6.236] Of the words "Whoever's *walī* I am, ʿAlī is his *walī*", Ibn Ḥajar says that their chains strengthen one another.[^s6.237]
 
@@ -101,8 +101,9 @@ Abū Dharr al-Harawī explains that Buraydah hated ʿAlī only because he saw hi
 [^musl1064b]: *Ṣaḥīḥ Muslim*, no. 1064, editor's note (taḥqīq).
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
 [^s6.235]: *Subul al-Hudā*, 6:235, from al-Bayhaqī, al-Tirmidhī (who grades the report of the two armies *ḥasan gharīb*), Aḥmad, al-Bukhārī and others.
-[^s6.236]: *Subul al-Hudā*, 6:236.
+[^s6.236]: *Subul al-Hudā*, 6:236; the view on which mission came first is that of *al-ʿUyūn*.
 [^s6.237]: *Subul al-Hudā*, 6:237.
 [^s6.238]: *Subul al-Hudā*, 6:238, from al-Wāqidī and Ibn Saʿd.
 [^s6.239]: *Subul al-Hudā*, 6:239.
+[^s6.240]: *Subul al-Hudā*, 6:240.
 [^s8.467]: *Subul al-Hudā*, 8:467, from Ibn Kathīr.
