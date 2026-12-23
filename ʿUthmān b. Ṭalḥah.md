@@ -45,7 +45,7 @@ While still a polytheist he met [[Umm Salamah]] ﵂ at al-Tanʿīm as she was se
 ## The Conquest of Makkah
 On the day of the Conquest the Prophet ﷺ came from the upper part of Makkah on his riding-camel, with [[Usāmah b. Zayd]] ﵁ behind him and with [[Bilāl b. Rabāḥ|Bilāl]] ﵁ and ʿUthmān, one of the keepers of the Kaʿbah, until he made the camel kneel in the mosque.[^bukh4289] He alighted in the courtyard of the Kaʿbah and sent for ʿUthmān to bring the key.[^musl1329] In another report, he sent Bilāl to ʿUthmān for it when he had finished his circumambulation.[^s5.237]
 
-ʿUthmān went to his mother, who refused to give him the key. He swore that she would give it to him or this sword would come out through his back, and she gave it to him.[^musl1329] In a fuller account, he had told Bilāl that the key was with his mother Sulāfah. She swore by [[al-Lāt]] and al-ʿUzzā that she would never hand it to the messenger of the Prophet ﷺ, and ʿUthmān asked to be sent to get it from her. He told her that there was no Lāt and no ʿUzzā, that things had changed, and that if she did not give it up he and his brother would be killed. According to another report, she gave way after the voices of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ were heard in the house, saying that she would rather her son took the key than that Taym and ʿAdī should. As ʿUthmān came near the Prophet ﷺ with it he stumbled and the key fell, and the Prophet ﷺ rose and bent over it with his garment.[^s5.237]
+ʿUthmān went to his mother, who refused to give him the key. He swore that she would give it to him or this sword would come out through his back, and she gave it to him.[^musl1329] In a fuller account, he had told Bilāl that the key was with his mother Sulāfah. She swore by [[al-Lāt]] and al-ʿUzzā that she would never hand it to the messenger of the Prophet ﷺ, and ʿUthmān asked to be sent to get it from her. He told her that there was no Lāt and no ʿUzzā, that things had changed, and that if she did not give it up he and his brother would be killed. She gave way after the voices of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ were heard in the house, saying that she would rather her son took the key than that Taym and ʿAdī should. As ʿUthmān came near the Prophet ﷺ with it he stumbled and the key fell, and the Prophet ﷺ rose and bent over it with his garment.[^s5.237]
 
 ʿUthmān brought the key and opened the door. The Prophet ﷺ entered with Bilāl, Usāmah and ʿUthmān, ordered the door to be shut, and they stayed inside a long while.[^musl1329] In one narration it was ʿUthmān who shut the door on them.[^s5.239] In another report, Banū Abī Ṭalḥah used to say that none but they could open the Kaʿbah, and the Prophet ﷺ took the key and opened it with his own hand.[^s5.237]
 
@@ -68,7 +68,7 @@ After him the keeping of the Kaʿbah was held by Shaybah b. ʿUthmān, among who
 
 **Who was asked for the key.** In a report with a good chain, the Prophet ﷺ called Shaybah b. ʿUthmān for the key; Shaybah delayed, and ʿUmar was told to go with him.[^s5.237]
 
-**Who asked for the keeping of the Kaʿbah.** In Ibn Jurayj's report too it was ʿAlī who asked, and the verse of trusts came down at his request. In al-Zuhrī's, ʿAlī said that they had been given prophethood, the *siqāyah* and the *ḥijābah*, and the Prophet ﷺ disliked his words.[^s5.244][^s5.245] Ibn Abī Mulaykah names [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁.[^s5.245]
+**Who asked for the keeping of the Kaʿbah.** In Ibn Jurayj's report too it was ʿAlī who asked, and the verse of trusts came down at his request. In al-Zuhrī's, ʿAlī said that they had been given prophethood, the *siqāyah* and the *ḥijābah*, and the Prophet ﷺ disliked his words.[^s5.244][^s5.245] In one report from Ibn Abī Mulaykah it was ʿAlī who spoke to the Prophet ﷺ about the key; in another it was [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ who asked.[^s5.245]
 
 **The words spoken with the key.** The reports differ in wording. The family addressed is Banū Abī Ṭalḥah in one, Banū Shaybah in another, and Banū Ṭalḥah in a third, from Saʿīd b. al-Musayyab, which ends "none will wrong you of it but an unbeliever".[^s5.245] In another, the Prophet ﷺ says that it was not he who gave them the key but Allāh.[^s5.244]
 
@@ -86,7 +86,7 @@ After him the keeping of the Kaʿbah was held by Shaybah b. ʿUthmān, among who
 [^i8.405]: *al-Iṣābah*, 8:405.
 [^s3.224]: *Subul al-Hudā*, 3:224, from Ibn Isḥāq.
 [^s5.236]: *Subul al-Hudā*, 5:236, from ʿAbdullāh b. ʿUmar through al-Wāqidī.
-[^s5.237]: *Subul al-Hudā*, 5:237, including reports from al-Zuhrī, al-Fākihī and Ibn Abī Shaybah.
+[^s5.237]: *Subul al-Hudā*, 5:237, including reports from al-Fākihī and Ibn Abī Shaybah.
 [^s5.239]: *Subul al-Hudā*, 5:239.
 [^s5.241]: *Subul al-Hudā*, 5:241, from al-Ṭabarānī, Ibn Qāniʿ and al-Ṭaḥāwī.
 [^s5.244]: *Subul al-Hudā*, 5:244, including reports from Ibn Saʿd, al-Wāqidī, al-Fākihī, Ibn ʿĀʾidh, Ibn Abī Shaybah and al-Azraqī.
