@@ -1,6 +1,6 @@
-# ʿĀm al-Ḥuzn — *Ṣaḥīḥ al-Bukhārī* 1360, 3883, 3885
+# ʿĀm al-Ḥuzn — *Ṣaḥīḥ al-Bukhārī* 1360, 3856, 3883, 3885
 
-- pages read: K 1360, 3883, 3885 (each report in full).
+- pages read: K 1360, 3856, 3883, 3885 (each report in full).
 - taḥqīq: none.
 - feeds: ʿĀm al-Ḥuzn
 - skipped: isnāds; the chapter headings and other matter printed after K 1360 and K 3885.
@@ -27,6 +27,18 @@ At last Abū Ṭālib said, as the last thing he spoke to them, that he was upon
 ### K1360.05 · matn · plain
 > فقال رسول الله صلى الله عليه وآله وسلم: أما والله لأستغفرن لك ما لم أنه عنك. فأنزل الله تعالى فيه: ﴿ما كان للنبي﴾ الآية
 The Messenger of Allāh ﷺ said, "By Allāh, I will surely ask forgiveness for you as long as I am not forbidden to do so regarding you." Allāh then sent down concerning it "It is not for the Prophet…", the verse.
+
+### K3856.01 · matn · plain
+> حدثني عروة بن الزبير قال: سألت ابن عمرو بن العاص: «أخبرني بأشد شيء صنعه المشركون بالنبي صلى الله عليه وآله وسلم
+ʿUrwah b. al-Zubayr asked the son of ʿAmr b. al-ʿĀṣ to tell him of the worst thing the polytheists did to the Prophet ﷺ.
+
+### K3856.02 · matn · plain
+> بينا النبي صلى الله عليه وآله وسلم يصلي في حجر الكعبة، إذ أقبل عقبة بن أبي معيط، فوضع ثوبه في عنقه، فخنقه خنقا شديدا، فأقبل أبو بكر حتى أخذ بمنكبه، ودفعه عن النبي صلى الله عليه وآله وسلم
+He said: while the Prophet ﷺ was praying in the Ḥijr of the Kaʿbah, ʿUqbah b. Abī Muʿayṭ came, put his garment round his neck and throttled him hard; Abū Bakr came, seized ʿUqbah by the shoulder and pushed him away from the Prophet ﷺ.
+
+### K3856.03 · matn · khilāf
+> تابعه ابن إسحاق: حدثني يحيى بن عروة، عن عروة، قلت لعبد الله بن عمرو. وقال عبدة، عن هشام، عن أبيه: قيل لعمرو بن العاص
+In Ibn Isḥāq's version ʿUrwah put the question to ʿAbdullāh b. ʿAmr; in ʿAbdah's, from Hishām from his father, it was put to ʿAmr b. al-ʿĀṣ.
 
 ### K3883.01 · matn · plain
 > حدثنا العباس بن عبد المطلب رضي الله عنه: قال للنبي صلى الله عليه وآله وسلم: ما أغنيت عن عمك، فإنه كان يحوطك ويغضب لك؟
