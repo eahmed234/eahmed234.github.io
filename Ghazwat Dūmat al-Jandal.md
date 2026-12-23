@@ -15,7 +15,7 @@ commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
 deputy_in_medina: "Sibāʿ b. ʿUrfuṭah al-Ghifārī"
 strength_muslim: 1,000
-booty: Camels
+booty: "Livestock, including camels"
 outcome: "The people of Dūmat al-Jandal scattered"
 primary_source: "[[Subul al-Hudā war-Rashād]] (4:342–343)"
 ---
@@ -33,7 +33,7 @@ The Prophet ﷺ wished to draw near to the nearest part of al-Shām, meaning the
 
 The Prophet ﷺ called the people out, left Sibāʿ b. ʿUrfuṭah al-Ghifārī as his deputy over Madīnah, and set out with a thousand of his Companions. He marched by night and lay hidden by day. His guide was a man of Banū ʿUdhrah named Madhkūr ﵁, an expert who knew the hidden paths of the desert. The Prophet ﷺ pressed on with haste, turning aside from their road.[^s4.342]
 
-As he drew near Dūmat al-Jandal, Madhkūr told him that the people's herds were grazing close by and asked him to wait while he scouted. He went out alone, found the tracks of the camels and the sheep or goats, and came back knowing where they were.[^s4.342]
+As he drew near Dūmat al-Jandal, Madhkūr told him that the people's herds were grazing close by and asked him to wait while he scouted. He went out alone, found the tracks of the camels and the sheep or goats, and came back to tell him, having learnt where they were.[^s4.342]
 
 ## At Dūmat al-Jandal
 
@@ -45,11 +45,11 @@ The Prophet ﷺ marched until he fell upon their livestock and herdsmen, and too
 
 The Prophet ﷺ returned to Madīnah on the twentieth of Rabīʿ al-Ākhir. On the way he made a truce with ʿUyaynah b. Ḥiṣn al-Fazārī, whose own country was stricken by drought, allowing him to graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] Taghlamīn is a place among Banū Fazārah, and al-Marāḍ a place or valley thirty-six miles from Madīnah.[^s4.343]
 
-## Date
+## Place among the expeditions
 
-The year of the expedition is not given in its account, nor the month of departure.[^s4.342] In one list of the Prophet's ﷺ expeditions it comes after [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] and before [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], though some ḥadīth scholars order parts of that list differently.[^s4.8]
+In one list of the Prophet's ﷺ expeditions it comes after [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] and before [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], though some ḥadīth scholars order parts of that list differently.[^s4.8]
 
-A later expedition (*sariyyah*) to the same town, the [[Sariyyat Dūmat al-Jandal]] under [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, took place in Shaʿbān of the year 6.[^s6.93]
+An expedition (*sariyyah*) to the same town, the [[Sariyyat Dūmat al-Jandal]] under [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, took place in Shaʿbān of the year 6.[^s6.93]
 
 ## References
 
