@@ -46,4 +46,4 @@ He then went up to the idol and broke it. On his order its treasury house was de
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
 
 [^bukh4920]: *Ṣaḥīḥ al-Bukhārī*, no. 4920, from Ibn ʿAbbās.
-[^s6.198]: *Subul al-Hudā*, 6:198, from al-Wāqidī and Ibn Saʿd.
+[^s6.198]: *Subul al-Hudā*, 6:198; the account of the expedition is from al-Wāqidī and Ibn Saʿd.
