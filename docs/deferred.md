@@ -1658,3 +1658,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Salāmah b. Hishām
 - 2026-12-23 · rewrite · S6.156.03, I3.130.02 — *Subul* prints «سلمة بن هشام بن العاص بن المغيرة», *al-Iṣābah* has no «العاص»; reading taken: the lineage as in *al-Iṣābah*
 - 2026-12-23 · rewrite · S2.368.08, I3.130.06 — *Subul* (from Ibn Isḥāq) says his uncle held him, *al-Iṣābah* that the unbelievers did, his brother being Abū Jahl; reading taken: both as printed, no jailer otherwise named
+
+## Zayd b. Thābit
+- 2026-12-23 · ledger · I2.491.19 — the Prophet's ﷺ words after «يا أبا رقاد» seem to be missing in the print; reading taken: the address alone, nothing supplied
+- 2026-12-23 · ledger · I2.492.01 — «هذا لام، وذا لام، وذا لام» is unclear (perhaps «لأم»); reading taken: left as printed, not to be used in a note
+- 2026-12-23 · ledger · I2.492.14 — the elegy is ascribed to Ḥassān but its line says "after Ḥassān"; reading taken: both as printed
