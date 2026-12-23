@@ -1,6 +1,6 @@
 ---
 title: Shaqq al-Ṣadr
-arabic: شق الصدر الشريف وغسل القلب
+arabic: شق الصدر
 aliases:
   - The Splitting of the Chest
   - Opening of the Breast
@@ -13,68 +13,91 @@ tags:
   - childhood
   - makkan_era
   - unverified
-date_hijri: Around four years of age (approx. 575 CE)
-location: "Territory of [[Banū Saʿd]] b. Bakr (near al-Ṭāʾif)"
+date_period: "Early childhood, among Banū Saʿd"
+location: "Land of [[Banū Saʿd]]"
 participants:
-  - "[[Muḥammad b. ʻAbdullah|The Child Muḥammad]] ﷺ"
-  - "The Archangel Jibrīl ﵊ and accompanying celestial envoys"
-  - "[[Ḥalīmah al-Saʿdiyyah]] ﵂ and her family"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 388–395)"
+  - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
+  - "Jibrīl ﵊"
+  - "[[Ḥalīmah al-Saʿdiyyah]]"
+quranic_reference: "al-Sharḥ 94:1, on one explanation"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:386–399; 2:58–66)"
 ---
 
-# Shaqq al-Ṣadr (شق الصدر الشريف وغسل القلب)
-*The Miraculous Cleansing of the Prophetic Heart, the Extirpation of Shayṭān's Clot, and the Inscribing of the Celestial Seal*
+# Shaqq al-Ṣadr (شق الصدر)
 
-## 1. Historical Setting in the Encampment of Banū Saʿd
-Following his weaning (*fiṣāl*) at two years of age, **[[Ḥalīmah al-Saʿdiyyah]]** ﵂ returned the infant Prophet ﷺ to his mother, **[[Āminah bint Wahb]]**, in Makkah (*Subul al-Hudā*, 1:388). However, due to the unprecedented celestial blessings (*barakah*) that had enriched Ḥalīmah's household and livestock, coupled with fears of an epidemic in Makkah, Ḥalīmah pleaded with Āminah to allow him to remain in the pure desert air of **[[Banū Saʿd]]** b. Bakr.
+*The opening of the Prophet's chest and the removal of Shayṭān's portion*
 
-When he reached approximately **four years of age**, while out in the desert pastures accompanying his foster-brother grazing young lambs (*buhm*) behind the tents, the landmark event of *Shaqq al-Ṣadr* occurred (*Subul al-Hudā*, 1:388).
+*Shaqq al-Ṣadr*, the splitting of the chest, befell [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ as a small child in the care of his wet-nurse [[Ḥalīmah al-Saʿdiyyah]] among [[Banū Saʿd]].[^s1.386][^s2.59] Jibrīl ﵊ came to him while he was playing with other boys, opened over his heart, drew from it a clot that he called Shayṭān's portion, washed the heart and returned it to its place.[^musl161] Ḥalīmah then took him back to his mother.[^s1.390] The opening of his chest is reported to have been repeated later in his life, including on the night of the [[al-Isrāʾ wal-Miʿrāj|Isrāʾ]].[^s2.59][^s2.62]
 
-## 2. The Descents & The Cleansing Ritual
-The foster-brother came sprinting in sheer terror back to the encampment, crying to Ḥalīmah and her husband al-Ḥārith:
-> «يَا أَبَةِ وَيَا أُمَّاهُ! إِلْحَقَا أَخِي مُحَمَّدًا، فَقَدْ جَاءَهُ رَجُلٌ فَأَخَذَهُ فَعَلَا بِهِ ذِرْوَةَ الْجَبَلِ وَشَقَّ عَنْ بَطْنِهِ!»
-> *"O father! O mother! Rush to my brother Muḥammad! For a man has seized him, taken him to the summit of the hill, and split open his belly!"* (*Subul al-Hudā*, 1:388).
+## Background
 
-Ḥalīmah and al-Ḥārith raced to the hilltop and found the young child seated alone upon the crest, gazing serenely upward into the heavens, though his face was pale (*muntaqaʿan lawnuhu*). Embracing him, Ḥalīmah asked in distress what had transpired. The child ﷺ comforted her and narrated the celestial intervention (*Subul al-Hudā*, 1:388):
+Ḥalīmah took him to suckle as an orphan, and her household and flocks saw blessing from then on.[^s1.386][^s1.387] When he reached two years she and her family brought him to his mother, [[Āminah bint Wahb]], on a visit. Eager to keep him for the blessing they had seen, and saying that they feared for him the plague of [[Makkah al-Mukarramah|Makkah]], they pressed her until she let him return with them.[^s1.387][^s1.388] Two or three months later he asked why he did not see his foster-brothers by day, and from then on he went out with them to their sheep.[^s1.388]
 
-### The Canonical Transmission in Ṣaḥīḥ Muslim
-As narrated by **[[Anas b. Mālik]]** ﵁:
-> «أَنَّ رَسُولَ اللَّهِ ﷺ أَتَاهُ جِبْرِيلُ ﵊ وَهُوَ يَلْعَبُ مَعَ الْغِلْمَانِ، فَأَخَذَهُ فَصَرَعَهُ، فَشَقَّ عَنْ قَلْبِهِ، فَاسْتَخْرَجَ الْقَلْبَ، فَاسْتَخْرَجَ مِنْهُ عَلَقَةً، فَقَالَ: هَٰذَا حَظُّ الشَّيْطَانِ مِنْكَ! ثُمَّ غَسَلَهُ فِي طَسْتٍ مِنْ ذَهَبٍ بِمَاءِ زَمْزَمَ، ثُمَّ لَأَمَهُ ثُمَّ أَعَادَهُ فِي مَكَانِهِ»
-> *"The Archangel Jibrīl ﵊ came to the Messenger of Allāh ﷺ while he was playing with the youths. He took him, laid him gently down, opened his chest, and drew out his heart. He then extracted from it a dark blood-clot (*ʿalaqah*) and declared: 'This is the portion of Shayṭān from you!' Then he washed it in a golden basin with Zamzam water, sealed it together, and restored it to its place."* (*Subul al-Hudā*, 1:389; *Ṣaḥīḥ Muslim*, no. 162).
+## The opening of the chest
 
-### The Infilling with Sakīnah & The Celestial Seal
-Other authentic transmissions (including those of Ibn ʿAbbās, Shaddād b. Aws, and ʿAbdullāh b. ʿUtbah) detail that two or three angelic figures descended in dazzling white robes, carrying a silver ewer and an emerald basin filled with pure celestial snow (*Subul al-Hudā*, 1:388–389):
-- They opened his chest without pain or sensation of wound (*Subul al-Hudā*, 1:389).
-- After washing the viscera and heart with snow water, they filled the cavity with divine tranquility (**sakīnah**), wisdom (*ḥikmah*), and faith (*īmān*).
-- Jibrīl ﵊ stamped his chest/heart with the **Seal of Prophethood** (*Khātam al-Nubuwwah*) of luminous light, leaving an enduring physical mark. Anas b. Mālik ﵁ testified:
-  > «وَقَدْ كُنْتُ أَرَى أَثَرَ ذَلِكَ الْمِخْيَطِ فِي صَدْرِهِ»
-  > *"And indeed, I used to clearly see the trace of that stitching across his chest!"* (*Subul al-Hudā*, 1:389; *Ṣaḥīḥ Muslim*, no. 162).
+In the report of [[Anas b. Mālik]] ﵁, Jibrīl took the boy and laid him down, opened over his heart, took the heart out, drew a clot from it and said, "This is Shayṭān's portion of you." He washed the heart in a basin of gold with water of [[Zamzam]], closed it up and returned it to its place. The other boys ran to his wet-nurse saying that Muḥammad had been killed, and he was met with his colour changed. Anas said that he used to see the mark of the stitching on his chest.[^musl161]
 
-## 3. The Symbolism of the Weighing (*al-Wazn*)
-Directly following the cleansing, one angel instructed the other:
-> «زِنْهُ بِعَشَرَةٍ مِنْ أُمَّتِهِ!»
-> *"Weigh him against ten men of his nation!"*
-He was placed on a celestial scale, and he outweighed all ten. The angel said: *"Weigh him against a hundred of his nation!"* He outweighed all one hundred. The angel said: *"Weigh him against a thousand of his nation!"* He outweighed all one thousand (*Subul al-Hudā*, 1:389–390). The angel then exclaimed:
-> «دَعْهُ عَنْكَ! فَوَاللَّهِ لَوْ وَزَنْتَهُ بِأُمَّتِهِ كُلِّهَا لَرَجَحَ بِهَا!»
-> *"Leave him be! For by Allāh, were you to weigh him against his entire nation combined, he would surely outweigh them all!"* (*Subul al-Hudā*, 1:390, 1:393).
+In another account, his foster-brother came running at midday and told his parents that a man had snatched Muḥammad from among them, carried him to the top of a mountain and split him from the chest downwards. Ḥalīmah and her husband ran there and found him sitting on the summit, gazing at the sky, his colour changed.[^s1.388] He told them that three had come to him with a silver ewer and a basin of green emerald full of snow, and had laid him down gently. One of them split him open without his feeling any pain, washed his insides with the snow and returned them.[^s1.388][^s1.389a] He was then sealed with a seal of prophethood made of light, whose coolness he said he still felt in his veins and joints, and the third passed his hand along the opening, which closed by Allāh's leave.[^s1.389]
 
-Al-Ṣāliḥī notes that this spiritual weighing represented the immense weight of moral excellence, spiritual virtue, and cosmic superiority granted to him over the entirety of humanity (*Subul al-Hudā*, 1:393).
+A further report describes two white birds like eagles, which laid him on his back, split and washed his heart, removed two black clots from it and scattered *sakīnah* (tranquillity) in it.[^s1.389b] One then stitched the opening and sealed it with the seal of prophethood.[^s2.60]
 
-## 4. Multiplicity of the Openings of the Chest
-Classical scholars, synthesizing the diverse authentic narrations, establish that the physical opening of the Prophet's chest occurred at multiple critical junctures in his life (*Subul al-Hudā*, 1:390; 3:65):
-1. **In Early Childhood (Banū Saʿd)**: At age four, to purge the subtle origin of satanic whisperings (*ḥaẓẓ al-shayṭān*) and fortify him with pristine purity from early youth.
-2. **At the Dawn of Revelation (al-Mabʿath)**: At age forty, to prepare his heart to receive the crushing weight of the divine Word (*Qawlan Thaqīlan*).
-3. **Prior to the Ascension ([[al-Isrāʾ wal-Miʿrāj]])**: In the chamber next to the Kaʿbah, where his chest was reopened and filled with faith and light to enable him to witness the celestial realms and converse in the Divine Presence (*Subul al-Hudā*, 3:65).
+### The weighing
 
-## 5. Aftermath: The Return to Makkah
-Terrified by this miraculous manifestation and dreading that unseen forces or hostile sorcerers might harm their precious foster-child, Ḥalīmah and al-Ḥārith resolved to return him immediately to his mother in Makkah (*Subul al-Hudā*, 1:390).
+In the accounts of the opening he was then weighed against ten of his community, then a hundred, then a thousand, and outweighed them all, until it was said that he would outweigh the whole community if weighed against it.[^s1.389] Some scholars took the weighing to be figurative, meaning that he surpassed them in merit.[^s1.393]
 
-When Āminah asked why they had brought him back so precipitously after having previously insisted upon keeping him, Ḥalīmah confessed what had transpired. Āminah comforted her with serene conviction:
-> «كَلَّا، وَاللَّهِ مَا لِلشَّيْطَانِ عَلَيْهِ مِنْ سَبِيلٍ! وَإِنَّ لِابْنِي هَذَا لَشَأْنًا عَظِيمًا!»
-> *"Never! By Allāh, Shayṭān has no path of influence over him! Indeed, for this son of mine there is a magnificent destiny!"* (*Subul al-Hudā*, 1:390).
+## Return to Āminah
 
-## 6. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 388–395 (The Fourth Chapter: Narrative of the Suckling, the Signs, the Splitting of the Chest, the Weighing, and Scholarly Tanbīhāt).
-2. *Ṣaḥīḥ Muslim*, Kitāb al-Īmān, Bāb al-Isrāʾ bi-Rasūlillāh ﷺ (no. 162).
-3. *Musnad al-Imām Aḥmad* (nos. 17561, 21258).
-4. *Dalāʾil al-Nubuwwah* by al-Bayhaqī, vol. 1, pp. 146–150.
+Ḥalīmah brought him to the dwellings of Banū Saʿd, where people said that madness or a touch of the jinn had befallen him and urged that he be taken to a soothsayer. When the soothsayer heard the boy's account, he cried out that he should be killed, for on reaching manhood he would call them to a Lord they did not know. Ḥalīmah snatched the child from him.[^s1.389] Her husband advised returning him to his mother so that she might have him treated, holding that what had happened came from another family's envy of his blessing.[^s1.389][^s1.390]
+
+Āminah asked why they had brought him back after being so eager for him, and would not leave them until they told her. She said: "Did you fear Shayṭān for him? No, by Allāh, Shayṭān has no way against him; this son of mine will have a great affair."[^s1.390]
+
+## Later openings of the chest
+
+The opening of his chest is counted as having occurred four times, the first being that among Banū Saʿd.[^s2.59]
+
+- **At ten years of age.** [[Ubayy b. Kaʿb]] ﵁ related that [[Abū Hurayrah]] ﵁ asked the Prophet ﷺ about the first sign of prophethood that came to him. He told of two men who, when he was ten, laid him down and split his chest without blood or pain, removed rancour and envy and put compassion and mercy into his heart.[^s2.60][^s2.61]
+- **At the start of his mission.** In a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, Jibrīl laid him on his back, took out his heart, washed it in a basin of Zamzam water, returned it and sealed his back.[^s2.61][^s2.62]
+- **On the night of the Isrāʾ.** The Prophet ﷺ said that a gold basin filled with wisdom and faith was brought, that he was split from the throat to the lower belly, and that he was washed with Zamzam water and filled with wisdom and faith.[^bukh3207] In the report of [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁, the roof of his house in Makkah was opened and Jibrīl descended, opened his chest and washed it before taking him up to the heaven.[^bukh349]
+
+A further report from Abū Dharr, which gives no time, places two angels with him in a valley of Makkah, where they weighed him, split him open, removed from his heart the place Shayṭān pricks and clots of blood, and set the seal between his shoulders.[^s2.63]
+
+## In the Qurʾān
+
+Al-Sharḥ 94:1 asks, «ألم نشرح لك صدرك» ("Did We not open for you your chest?"). One explanation, reported as "it is said", takes it to point to Jibrīl's taking out and washing his heart in childhood or on the day of the covenant.[^s2.59] Al-Ṭabarī and [[Ibn Kathīr]] indicate that the splitting is part of the opening of the chest meant, so that it does not conflict with the other explanations.[^s2.59]
+
+## Explanations and disputes
+
+**Literal reality.** Al-Qurṭubī, al-Ṭībī, [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] and others hold that what is reported of the splitting of the chest and the removal of the heart must be accepted as it stands, without being explained away, and the denial of it as merely figurative has been condemned as ignorance.[^s2.64][^s2.65]
+
+**The night of the Isrāʾ.** Ibn Ḥazm and ʿIyāḍ rejected the opening on that night as a confusion of the narrator Sharīk. Al-ʿIrāqī answered that it is established in the two *Ṣaḥīḥ*s by routes other than his.[^s2.64]
+
+**The clot and the wisdom of the openings.** Al-Subkī explained the clot as a part created in human hearts to receive what Shayṭān casts into them; once it was removed, Shayṭān had no place in his heart.[^s2.65] According to Ibn Ḥajar, the opening in childhood was so that he would grow up fully protected from Shayṭān, the one at the start of his mission so that he would receive revelation with a strong heart, and the one before the ascension to prepare him for converse with his Lord.[^s2.66] Ibn Abī Jamrah held that seeing his body split without harm strengthened his certainty and freed him from ordinary fears.[^s2.66]
+
+**Whether others shared it.** It is disputed whether the splitting and washing of the chest were peculiar to him; [[al-Ṣāliḥī]] considers the sound view to be that others shared in it.[^s2.66]
+
+**His age on returning to Āminah.** [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵁ is reported to have said that he returned to his mother at five, others at four, and according to another report at six.[^s1.391]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+
+[^bukh349]: *Ṣaḥīḥ al-Bukhārī*, no. 349.
+[^bukh3207]: *Ṣaḥīḥ al-Bukhārī*, no. 3207, from Mālik b. Ṣaʿṣaʿah.
+[^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
+[^s1.386]: *Subul al-Hudā*, 1:386, from Ibn Isḥāq and others.
+[^s1.387]: *Subul al-Hudā*, 1:387.
+[^s1.388]: *Subul al-Hudā*, 1:388.
+[^s1.389]: *Subul al-Hudā*, 1:389; the account of the three is from Ibn ʿAbbās in al-Bayhaqī and Shaddād b. Aws in Abū Yaʿlā and Abū Nuʿaym.
+[^s1.390]: *Subul al-Hudā*, 1:390.
+[^s1.391]: *Subul al-Hudā*, 1:391, from al-Wāqidī and al-Umawī.
+[^s1.393]: *Subul al-Hudā*, 1:393.
+[^s2.59]: *Subul al-Hudā*, 2:59.
+[^s2.60]: *Subul al-Hudā*, 2:60; the report of the birds is from ʿUtbah b. ʿAbd al-Sulamī.
+[^s2.61]: *Subul al-Hudā*, 2:61.
+[^s2.62]: *Subul al-Hudā*, 2:62.
+[^s2.63]: *Subul al-Hudā*, 2:63.
+[^s2.64]: *Subul al-Hudā*, 2:64.
+[^s2.65]: *Subul al-Hudā*, 2:65.
+[^s2.66]: *Subul al-Hudā*, 2:66.
