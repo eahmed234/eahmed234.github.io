@@ -1460,3 +1460,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · B11.354.01 — *al-Bidāyah* alone says the Prophet ﷺ employed Qays over the *ṣadaqah*, and *al-Bidāyah* is cited only for events after the Prophet's ﷺ death; reading taken: left out of the note
 - 2026-12-23 · verify · B11.133.01 / B11.359.05 — *al-Bidāyah* 11:133 has Qays give Muʿāwiyah the pledge "after a few days", 11:359 (and 11:354) has him go to Madīnah and pledge later in a delegation of the Anṣār; reading taken: both, the second as "in another account"
 - 2026-12-23 · fix · B 11:357 — ledger has no entry for Saʿd's division of his wealth, his leaving for al-Shām and the child born after his death (B11.358.01 starts on 11:358); reading taken: the note says it, footnoted to 11:357
+
+## Umm Ḥakīm bint al-Ḥārith
+- 2026-12-23 · rewrite · I8.379.08 — the print has «فقالت أم حكيم يومئذ [فقتلت]»; the editors give one manuscript without the bracket; reading taken: she killed seven Romans
+- 2026-12-23 · rewrite · I8.379.05 — unclear whether Abū ʿUmar's words run on through the story of Marj al-Ṣuffar; reading taken: told as fact, no authority named
+- 2026-12-23 · rewrite · B10.194.01 — ʿUmar married her «بعد زوجها - حين قتل في الشام», the husband unnamed; reading taken: left unnamed

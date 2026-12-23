@@ -9,81 +9,54 @@ tags:
   - makhzum
   - warrior
   - fath_makkah
-  - yarmuk
   - unverified
 aliases:
   - Umm Ḥakīm al-Makhzūmiyyah
   - Umm Hakim bint al-Harith
-  - Heroine of Marj al-Ṣuffar
-birth: Makkah
-death: After the year 15 AH (Madīnah)
 clan: Banū Makhzūm
 tribe: Quraysh
-spouses: "[[ʿIkrimah b. Abī Jahl]] ﵁, [[Khālid b. Saʿīd b. al-ʿĀṣ]] ﵁, [[ʿUmar b. al-Khaṭṭāb]] ﵁"
-father: "[[al-Ḥārith b. Hishām]] ﵁"
-role: Emissary of Pardon at Fatḥ Makkah & Heroine of Marj al-Ṣuffar
-primary_source: "*al-Iṣābah*, 8:379–380 (entry 11984); *Subul al-Hudā*, 5:252–253, 294–295"
+father: "[[al-Ḥārith b. Hishām]]"
+spouses:
+  - "[[ʿIkrimah b. Abī Jahl]]"
+  - Khālid b. Saʿīd b. al-ʿĀṣ
+  - "[[ʿUmar b. al-Khaṭṭāb]]"
+children:
+  - Fāṭimah bint ʿUmar
+battles:
+  - Marj al-Ṣuffar
+primary_source: "*al-Iṣābah*, 8:379–380 (no. 11984); *Subul al-Hudā*, 5:252–253; *al-Bidāyah*, 10:194"
 ---
 
 # Umm Ḥakīm bint al-Ḥārith (أم حكيم بنت الحارث المخزومية)
-*The Chivalric Matron of Banū Makhzūm, Emissary of Clemency, and the Heroine of Marj al-Ṣuffar*
+*Who sought safety for her husband ʿIkrimah at the Conquest of Makkah*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from *al-Iṣābah*, 8:379–380 (entry 11984), and *Subul al-Hudā*, 5:252–253, 294–295.
+Umm Ḥakīm bint al-Ḥārith ﵂ was a woman of [[Banū Makhzūm]] and the wife of [[ʿIkrimah b. Abī Jahl]] ﵁.[^i8.379] At the [[Fatḥ Makkah|Conquest of Makkah]] she obtained safety for him from the Prophet ﷺ and went after him to bring him back.[^i8.380][^s5.253] She later fought the Romans at Marj al-Ṣuffar, where she killed seven of them with a tent pole.[^i8.379]
 
----
+## Lineage and early life
+She was Umm Ḥakīm bint [[al-Ḥārith b. Hishām]] b. al-Mughīrah al-Makhzūmiyyah.[^i8.379] Her husband ʿIkrimah was her paternal cousin.[^s5.252] She was present at [[Ghazwat Uḥud|Uḥud]] while still an unbeliever.[^i8.379]
 
-## 1. Lineage & Nobility
-Umm Ḥakīm belonged to the aristocratic house of **Banū Makhzūm** of Quraysh (*al-Iṣābah*, 8:379).
+## Islam and the safety of ʿIkrimah
+Umm Ḥakīm accepted Islam on the day of the Conquest.[^i8.380] ʿIkrimah had fled, meaning to throw himself into the sea rather than enter Islam. His wife, in his own words a woman of sense, had followed the Messenger of Allāh ﷺ.[^s5.252] She told the Prophet ﷺ that ʿIkrimah had gone towards Yemen for fear that he would be killed, and asked safety for him. The Prophet ﷺ answered, «هو آمن» ("He is safe").[^s5.252] He also gave her permission to go and seek him.[^i8.380]
 
-- **Full Paternal Lineage**: Umm Ḥakīm bint al-Ḥārith b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm al-Qurashiyyah al-Makhzūmiyyah (*al-Iṣābah*, 8:379).
-- **Kinship & First Marriage**: Her father was the nobleman **[[al-Ḥārith b. Hishām]]** ﵁ (brother of Abū Jahl), and she was married to her first cousin, the formidable commander **[[ʿIkrimah b. Abī Jahl]]** ﵁ (*al-Iṣābah*, 8:379).
-- **Pre-Islamic Days**: Present alongside Quraysh at the Battle of Uḥud prior to her conversion (*al-Iṣābah*, 8:379).
+She set out with a Byzantine slave of hers, who tried to seduce her. She kept him hoping until they reached a clan of ʿAkk, whose help she sought against him, and they bound him fast. She overtook ʿIkrimah when he had reached the sea and boarded a ship.[^s5.252] She told him that she had come from the most dutiful of people, the most mindful of kinship and the best of them, urged him not to destroy himself, and said that she had obtained safety for him. He returned with her. She told him about the slave, and ʿIkrimah, not yet a Muslim, killed him.[^s5.253]
 
----
+ʿIkrimah sought to lie with her, but she refused, saying that he was an unbeliever and she a Muslim.[^s5.253] She stood veiled beside him when he came before the Prophet ﷺ, who confirmed that he was safe, and ʿIkrimah accepted Islam.[^s5.253]
 
-## 2. Conversion & The Mission to Rescue ʿIkrimah (8 AH)
-On the Day of the Supreme Conquest (**[[Fatḥ Makkah]]**, the twentieth of Ramaḍān in the year eight AH), Umm Ḥakīm embraced Islam and pledged allegiance to the Messenger of Allāh ﷺ upon Mount al-Ṣafā (*al-Iṣābah*, 8:379).
+## Syria and Marj al-Ṣuffar
+She went out with ʿIkrimah on the campaign against the Romans. After he was martyred, Khālid b. Saʿīd b. al-ʿĀṣ ﵁ married her.[^i8.379] At the battle of Marj al-Ṣuffar Khālid wished to consummate the marriage. She asked him to wait until Allāh had routed the enemy's hosts, but he said that his soul told him he would be killed, and she consented. The marriage was consummated at a bridge that was afterwards called the Bridge of Umm Ḥakīm (*Qanṭarat Umm Ḥakīm*).[^i8.379]
 
-### Securing the Prophetic Amān
-When she learned that her husband ʿIkrimah had fled toward Yemen to escape execution, she approached the Messenger of Allāh ﷺ and pleaded:
-> «يَا رَسُولَ اللَّهِ، قَدْ هَرَبَ مِنْكَ عِكْرِمَةُ إِلَى الْيَمَنِ خَوْفًا أَنْ تَقْتُلَهُ، فَآمِنْهُ آمَنَكَ اللَّهُ!»
-> *"O Messenger of Allāh! ʿIkrimah has fled from you to Yemen in terror of death; grant him a pledge of safety, and may Allāh grant you safety!"* (*Subul al-Hudā*, 5:252).
+In the morning Khālid gave a wedding feast. The guests had not finished eating when the Romans came upon them, and Khālid was killed in the fighting. Umm Ḥakīm tied her garments about her and came out, the traces of *khalūq*, a perfume, still on her. The two sides fought at the river, and that day she killed seven Romans with the pole of the tent in which the marriage had been consummated.[^i8.379]
 
-The Messenger of Allāh ﷺ granted her petition, proclaiming: *«He is granted safety (*huwa āmin*)»* (*al-Iṣābah*, 8:380).
+## Marriage to ʿUmar
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar b. al-Khaṭṭāb]] ﵁ married her after her husband had been killed in Syria, and she bore him [[Fāṭimah al-Zahrāʾ|Fāṭimah]]. He then divorced her, though it is also said that he did not.[^b10.194]
 
-### The Journey into the Tihāmah
-Armed with the Prophet's royal pardon, Umm Ḥakīm mounted her camel and traversed the southern deserts of the Tihāmah until she caught up with ʿIkrimah at the Red Sea shore as he was boarding a ship (*al-Iṣābah*, 8:379). She called out to him:
-> «يَا ابْنَ عَمِّ، جِئْتُكَ مِنْ عِنْدِ أَبَرِّ النَّاسِ وَأَوْصَلِ النَّاسِ وَخَيْرِ النَّاسِ! لَا تُهْلِكْ نَفْسَكَ، فَقَدِ اسْتَأْمَنْتُ لَكَ مِنْهُ فَآمَنَكَ!»
-> *"O son of my uncle! I come to you from the most righteous of men, the most faithful to kinship, and the best of all mankind! Do not destroy yourself, for I have secured a pledge of safety for you from him, and he has granted you safety!"* (*Subul al-Hudā*, 5:252).
+## References
+- Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8.
+- al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5.
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*, vol. 10.
 
-ʿIkrimah returned with her to Makkah, entered upon the Prophet ﷺ, and embraced Islam with a devotion that culminated in his epic martyrdom (*Subul al-Hudā*, 5:252).
-
----
-
-## 3. The Syrian Campaign & The Heroism of Marj al-Ṣuffar
-Umm Ḥakīm accompanied ʿIkrimah to the northern campaigns against the Byzantine Empire. Following ʿIkrimah's heroic martyrdom at the **Battle of Yarmūk** (15 AH), she completed her prescribed waiting period in the encampments of the army (*al-Iṣābah*, 8:379).
-
-She was subsequently married to the venerable early companion **Khālid b. Saʿīd b. al-ʿĀṣ** ﵁ (*al-Iṣābah*, 8:379).
-
-### The Bridge of Umm Ḥakīm (*Qanṭarat Umm Ḥakīm*)
-At the **Battle of Marj al-Ṣuffar** in Syria, Khālid wished to consummate their marriage near a stream crossing. Umm Ḥakīm cautioned him: *«If you would only delay until Allāh shatters these Byzantine hosts!»* Khālid replied with prophetic intuition: *«My soul tells me that I shall be slain today.»* They wed beside the bridge, which was known ever after as **Qanṭarat Umm Ḥakīm** (*al-Iṣābah*, 8:379).
-
-The next morning, Khālid hosted a wedding feast (*walīmah*) for his fellow warriors. Before the soldiers had finished eating, a massive Byzantine division launched an unexpected dawn assault (*al-Iṣābah*, 8:379). Khālid b. Saʿīd rushed into the fray and was struck down as a martyr.
-
-### Combat with the Tent Pole
-Witnessing the fall of her bridegroom, Umm Ḥakīm tightened her skirts and mantle—still bearing the fragrant bridal perfume (*khalūq*) of the previous night—wrenched the thick **wooden tent pole (*ʿamūd al-fusṭāṭ*)** from the earth, and plunged directly into the melee against the armored Byzantine infantry (*al-Iṣābah*, 8:379).
-
-Wielding the tent pole with astonishing fury and strength, she struck down and killed **seven fully armed Roman soldiers** (*qatalat bihi sabʿatan min al-Rūm*), defending the Muslim camp until the Byzantine charge was completely broken (*al-Iṣābah*, 8:379).
-
----
-
-## 4. Later Life
-Following the Syrian conquests, Umm Ḥakīm returned to Madīnah, where her extraordinary nobility, courage, and lineage were deeply revered. She was later married to the Commander of the Faithful **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, bearing him a daughter named Fāṭimah (*al-Iṣābah*, 8:379).
-
----
-
-## 5. References
-1. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8, pp. 379–380, entry no. 11984 (*Umm Ḥakīm bint al-Ḥārith al-Makhzūmiyyah*).
-2. al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 252–253 (*Dhikr Islām ʿIkrimah b. Abī Jahl*); pp. 294–295.
-3. Ibn ʿAbd al-Barr, *al-Istīʿāb fī Maʿrifat al-Aṣḥāb*, biographical notice of Umm Ḥakīm and the battle of Marj al-Ṣuffar.
+[^i8.379]: *al-Iṣābah*, no. 11984 (8:379).
+[^i8.380]: *al-Iṣābah*, no. 11984 (8:380), from Mūsā b. ʿUqbah, from al-Zuhrī; and from ʿUrwah.
+[^s5.252]: *Subul al-Hudā*, 5:252, from al-Wāqidī and al-Bayhaqī.
+[^s5.253]: *Subul al-Hudā*, 5:253, from al-Wāqidī, al-Bayhaqī and others.
+[^b10.194]: *al-Bidāyah wa-l-Nihāyah*, 10:194.
