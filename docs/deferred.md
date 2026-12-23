@@ -1679,3 +1679,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S 11:88 — ʿAbd Allāh was "about thirty" on the day the Prophet ﷺ died, against 11:140, where «كانت سنة نحوا من ثلاثين سنة» follows his death at Ajnādayn; reading taken: his age is not stated
 - 2026-12-23 · verify · S 11:88 — after "three" children of al-Zubayr, a later list prints «ضباعة وأم هانئ، وأم الزبير، وصفية» as his "two" daughters; reading taken: the son and two daughters of 11:140, the other names left out
 - 2026-12-23 · verify · S 11:88 — the Prophet's ﷺ words to ʿAbd Allāh are printed «ابن عمتي وحبي», or «ابن أبي وحبي», against «ابن عمي وحبي» / «ابن أمي» at 11:140; reading taken: as at 11:140
+
+## al-Ḥubāb b. al-Mundhir
+- 2026-12-23 · ledger · I2.9.03 — the kunyah is printed «أبا عمر», Abū ʿUmar (the unrewritten note has Abū ʿAmr); reading taken: Abū ʿUmar, as printed
