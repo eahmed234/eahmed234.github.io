@@ -1292,3 +1292,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.378.02 — death at al-Yamāmah in the year eleven (Subul 11:378, 11:395) or twelve (ʿUrwah, 10:96); reading taken: both given
 - 2026-12-23 · ledger · I8.71.02 — whether the woman who sought khulʿ was Jamīlah bint Ubayy or bint ʿAbdillāh b. Ubayy, one woman or two; reading taken: al-Bukhārī's "sister of ʿAbdullāh b. Ubayy", Ibn Ḥajar's two-women view reported as their verdict
 - 2026-12-23 · ledger · I8.81.01 — whether Jamīlah, Ḥabībah bint Sahl or both obtained khulʿ from Thābit; reading taken: both reports, "it is possible both did"
+
+## ʿAbdullāh b. ʿUmar
+- 2026-12-23 · ledger · I4.156.04 — al-Wāqidī's death year is printed «أربع وثمانين», manuscript أ reads «سبعين» (I4.156.05); reading taken: both as printed, the variant cited as taḥqīq
+- 2026-12-23 · ledger · I4.156.14 — «ابن إسحاق، عن البراء», perhaps Abū Isḥāq; reading taken: as printed
+- 2026-12-23 · ledger · I4.156.20 — «عبد الله» printed twice among the sons, and «حفص بن عامر» (أ: عاصم); reading taken: as printed
+- 2026-12-23 · ledger · I4.156.21 — «أبو عبد الرحمن النهدي» among the Followers; reading taken: as printed
+- 2026-12-23 · ledger · I4.160.07 — the sentence after the report of his weeping runs al-Dārimī and al-Sarrāj's *Tārīkh* together; reading taken: al-Dārimī not named
+- 2026-12-23 · ledger · I4.161.07 — whether «والأول أثبت» is al-Bukhārī's or Ibn Ḥajar's; reading taken: the verdict is given with no speaker named
