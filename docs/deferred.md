@@ -1094,3 +1094,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.216.15 — «ووضعت لما رفعه», perhaps «لواء رفعه»; reading taken: "you have lowered what the Messenger of Allāh ﷺ raised"
 - 2026-12-23 · ledger · I2.218.02 — «الحرة», perhaps al-Ḥīrah; reading taken: al-Ḥarrah as printed, a note may leave the place out
 - 2026-12-23 · ledger · I2.219.07 — «طليحة بن عبيد الله», perhaps Ṭalḥah; reading taken: as printed, the man better left unnamed
+- 2026-12-23 · ledger · S11.342.01 — the grandfather is printed «عمر», against «عمرو» in al-Iṣābah 2:215; reading taken: as printed in each
+- 2026-12-23 · ledger · I6.485.02 — the end of the saying, «سقط عليه الإسلام في عقد», seems garbled; reading taken: only "if Khālid came to us we would honour him"
