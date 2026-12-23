@@ -911,3 +911,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.30.11 — «ابن عمر» beside Ibn Saʿd, apparently «محمد بن عمر»; reading taken: kept as printed, a note names Ibn Saʿd only for the ten horsemen
 - 2026-12-22 · ledger · S5.31.04 — «على رأس ستة أشهر» does not say from what; reading taken: given as Ibn Isḥāq's "six months, in Jumādā al-Ūlā", starting point not stated
 - 2026-12-22 · ledger · S5.31.13 — the gloss puts al-Rajīʿ three miles from Madīnah, against the narrative (5:30); reading taken: a note does not use it
+- 2026-12-22 · rewrite · S5.30 / K4086 — *Subul* calls ʿĀṣim, Khubayb and their companions «المقتولين بالرجيع», while al-Bukhārī has Khubayb killed after being sold in Makkah; reading taken: the note says they were "lost" in the expedition of al-Rajīʿ and gives al-Bukhārī's account of Khubayb

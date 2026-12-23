@@ -3,81 +3,86 @@ title: Ghazwat Banī Liḥyān
 arabic: غزوة بني لحيان
 aliases:
   - Ghazwat Bani Lihyan
-  - Expedition of Bani Lihyan
-  - Ghazwat Batn Ghuran
-  - Ghazwat Usfan
+  - Expedition of Banu Lihyan
 type: event
 tags:
   - event
   - ghazwah
   - hudhayl
   - usfan
-  - 6-ah
   - unverified
-date_hijri: Rabīʿ al-Awwal / Jumādā al-Ūlā 6 AH (September 627 CE)
-location: "Baṭn Ghurān, ʿUsfān & Kurāʿ al-Ghamīm"
+date_hijri: "Disputed: year 6 (Rabīʿ al-Awwal, Rajab, Jumādā al-Ūlā or Shaʿbān), year 5 or year 4"
+location: "Baṭn Ghurān and ʿUsfān"
 commanders_muslim:
-  - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
-  - "Vanguard: [[Abū Bakr al-Ṣiddīq]] ﵁"
-commanders_enemy: "Chieftains of Banū Liḥyān (Banū Hudhayl)"
-deputy_in_medina: "[[Abdullāh b. Umm Maktūm|ʿAbdullāh b. Umm Maktūm]] ﵁ (or Numaylah b. ʿAbdillāh al-Laythī)"
-strength_muslim: "200 footmen and 20 cavalry (*Subul al-Hudā*, 5:30)"
-strength_enemy: "Tribal force of Banū Liḥyān (fled to mountain summits)"
-casualties_muslim: 0
-casualties_enemy: "0 (evaded engagement)"
-duration: "14 nights (*Subul al-Hudā*, 5:30)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 30–33)"
+  - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+deputy_in_medina: "[[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁"
+adversaries: "Banū Liḥyān of Hudhayl"
+strength_muslim: "200 men with 20 horses"
+duration: "Fourteen nights away from Madīnah"
+outcome: "Banū Liḥyān fled to the mountain tops; none of them was caught"
+primary_source: "[[Subul al-Hudā war-Rashād]] (5:30–32)"
 ---
 
 # Ghazwat Banī Liḥyān (غزوة بني لحيان)
-*The Punitive March to Baṭn Ghurān & ʿUsfān — Avenging the Martyrs of al-Rajīʿ and the Deterrence of Quraysh*
 
-## 1. Strategic Context & Provocation
-The Messenger of Allāh ﷺ grieved with profound intensity over the tragic martyrdom and betrayal of the reconnaissance party of al-Rajīʿ, where his noble Companions **[[ʿĀṣim b. Thābit]]** ﵁, **[[Khubayb b. ʿAdī]]** ﵁, and their comrades were ambushed in cold blood by the bedouin tribe of Banū Liḥyān (*Subul al-Hudā*, 5:30). Banū Liḥyān belonged to the ferocious clan of **Hudhayl** (Banū Liḥyān b. Hudhayl b. Mudrikah b. Ilyās b. Muḍar), dwelling in the rugged wilderness bordering the sacred territory of Makkah (*Subul al-Hudā*, 5:31).
+*The march against Banū Liḥyān in the district of ʿUsfān*
 
-For two years following the incident, geopolitical exigencies—including the Confederate Siege of Madīnah (**[[Ghazwat al-Khandaq]]**) and the subjection of **[[Ghazwat Banī Qurayẓah|Banū Qurayẓah]]**—precluded a distant southward expedition (*Subul al-Hudā*, 5:30). Once internal security in Madīnah was firmly consolidated in 6 AH, the Prophet ﷺ mobilized a rapid punitive force to hold Banū Liḥyān accountable and demonstrate that Muslim blood could never be spilled with impunity (*Subul al-Hudā*, 5:30).
+Ghazwat Banī Liḥyān was an expedition of the [[Muḥammad b. ʻAbdullah|Prophet Muḥammad b. ʿAbdullāh]] ﷺ against Banū Liḥyān, a clan of [[Banū Hudhayl|Hudhayl b. Mudrikah]], in the district of ʿUsfān. He set out in grief for his companions lost at al-Rajīʿ. Banū Liḥyān fled into the mountains and none of them was caught; he went on to ʿUsfān, so that the people of [[Makkah al-Mukarramah|Makkah]] would see that he had come their way, and returned to [[al-Madīnah al-Munawwarah|Madīnah]].[^s5.30] The month and year are disputed.[^s5.31]
 
-## 2. Feigned Route & Swift March
-To catch the vigilant desert tribe off guard (*li-yuṣība min al-qawmi ghirrah*), the Prophet ﷺ employed operational deception (*tawriyah*). He openly proclaimed that his target was Syria to the north, marching his men out of Madīnah and establishing camp at **al-Jurf** (*Subul al-Hudā*, 5:30). 
+## Cause
 
-He mobilized a light, highly mobile strike force of two hundred (200) seasoned warriors accompanied by twenty (20) warhorses (*Subul al-Hudā*, 5:30). He appointed **[[Abdullāh b. Umm Maktūm|ʿAbdullāh b. Umm Maktūm]]** ﵁ (or Numaylah b. ʿAbdillāh al-Laythī) as deputy governor over Madīnah (*Subul al-Hudā*, 5:30).
+The Messenger of Allāh ﷺ grieved intensely for [[ʿĀṣim b. Thābit]] ﵁, [[Khubayb b. ʿAdī]] ﵁ and their companions, who were lost in the [[Sariyyat al-Rajīʿ|expedition of al-Rajīʿ]].[^s5.30] The Prophet ﷺ had sent that party out under ʿĀṣim. Between ʿUsfān and Makkah, Banū Liḥyān pursued them with close to a hundred archers, surrounded them, and shot them with arrows until they had killed ʿĀṣim among seven men. Khubayb was later put to death after being sold in Makkah.[^bukh4086]
 
-Once in motion, the Prophet ﷺ abruptly turned westward and southward, navigating complex desert tracks across Mount Ghurāb, Muḥayṣ, and al-Batrāʾ, swinging left through the ravine of Yayan, and traversing Ṣukhayrāt al-Thumām before joining the coastal pilgrim route at **al-Sayyālah** (*Subul al-Hudā*, 5:30). The force accelerated at full march until they reached **Baṭn Ghurān**—a desolate valley five miles north of **ʿUsfān** where the blood of the martyrs of al-Rajīʿ had been spilled (*Subul al-Hudā*, 5:30).
+## Departure and route
 
-## 3. Halting at al-Rajīʿ & Supplication for the Martyrs
-Arriving at the very rocks where ʿĀṣim b. Thābit and his comrades had made their heroic last stand, the Prophet ﷺ halted the entire army (*Subul al-Hudā*, 5:30). He stood over the battlefield, invoked divine mercy upon the souls of the martyrs, and supplicated extensively for them (*Subul al-Hudā*, 5:30).
+The Prophet ﷺ gave out that he was heading for al-Shām, in order to catch the people off guard. He encamped in the direction of [[al-Jurf]] and set out with two hundred men, who had twenty horses with them, leaving [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ as his deputy over Madīnah.[^s5.30]
 
-Alerted to the rapid approach of the Muslim cavalry, the scouts of Banū Liḥyān sounded the alarm. The tribesmen evacuated their villages and fled into the rugged, inaccessible peaks of the surrounding mountains (*ruʾūs al-jibāl*) (*Subul al-Hudā*, 5:30). The Prophet ﷺ encamped in the valley for one or two days, dispatching search detachments (*sarāyā*) into every mountain pass, but the enemy remained completely concealed in the cliffs (*Subul al-Hudā*, 5:30).
+He went by Ghurāb, a mountain on the al-Shām side of Madīnah, then by Maḥīṣ and al-Batrāʾ. He then turned off to the left, came out at Yayn and then at Ṣukhayrāt al-Thumām, and the road took him straight on to al-Sayālah. From there he pressed on quickly until he halted at Baṭn Ghurān, five miles from ʿUsfān, where his companions had been struck down. He asked Allāh's mercy on them and prayed for them.[^s5.30][^s5.31]
 
-## 4. Demonstration of Strength at ʿUsfān & Kurāʿ al-Ghamīm
-Having denied Banū Liḥyān any operational footing and demonstrated that the Muslim army could penetrate their territorial sanctuary at will, the Prophet ﷺ resolved to deliver a powerful psychological shock to Quraysh in Makkah (*Subul al-Hudā*, 5:30). He declared to his companions:
-> «لَوْ أَنَّا هَبَطْنَا عُسْفَانَ لَرَأَى أَهْلُ مَكَّةَ أَنَّا قَدْ جِئْنَا مَكَّةَ»
-> *"If we descend into ʿUsfān, the people of Makkah will see that we have marched to the very gates of Makkah!"* (*Subul al-Hudā*, 5:30).
+## Flight of Banū Liḥyān
 
-The Prophet ﷺ marched his force southward and took up position at **ʿUsfān** (*Subul al-Hudā*, 5:30). From there, he dispatched **[[Abū Bakr al-Ṣiddīq]]** ﵁ at the head of a cavalry vanguard of ten horsemen to ride forward into **Kurāʿ al-Ghamīm**—the northern boundary of the Makkan outer perimeter (*Subul al-Hudā*, 5:30). 
+Banū Liḥyān heard of his coming and fled to the mountain tops. He stayed a day or two and sent detachments in every direction, but they could not get hold of anyone.[^s5.30]
 
-The sudden arrival of Muslim cavalry at Kurāʿ al-Ghamīm struck immense terror into Quraysh, demonstrating that the Prophet ﷺ held undisputed military initiative throughout the Ḥijāz. Having achieved this psychological deterrence, the vanguard rejoined the Prophet ﷺ at ʿUsfān, and the army began its orderly return to Madīnah (*Subul al-Hudā*, 5:30).
+## ʿUsfān and Kurāʿ al-Ghamīm
 
-## 5. The Sunnah of Return Supplication (*Duʿāʾ al-Qufūl*)
-During the return march from this campaign, the Messenger of Allāh ﷺ instituted the foundational Sunnah invocation recited upon returning from travel and military campaigns (*Subul al-Hudā*, 5:30). **[[Jābir b. ʿAbdillāh]]** ﵄ narrated:
-> «آئِبُونَ تَائِبُونَ، إِنْ شَاءَ اللَّهُ تَعَالَى، لِرَبِّنَا حَامِدُونَ، لِرَبِّنَا عَابِدُونَ، أَعُوذُ بِاللَّهِ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمُنْقَلَبِ، وَسُوءِ الْمَنْظَرِ فِي الْأَهْلِ وَالْمَالِ»
-> *"We return, repentant—if Allāh wills—to our Lord praising, to our Lord worshiping! I seek refuge in Allāh from the hardships of travel, the sadness of return, and an unfortunate sight in family and wealth."* (*Subul al-Hudā*, 5:30).
-Muḥammad b. ʿUmar al-Wāqidī affirmed: *“This was the very first occasion on which the Prophet ﷺ uttered this renowned supplication.”* (*Subul al-Hudā*, 5:30).
+Having missed the surprise he had wanted, the Prophet ﷺ said that if they went down to ʿUsfān, the people of Makkah would see that they had come to Makkah. He went down with his companions and halted there. He then sent horsemen ahead: two according to [[Ibn Isḥāq]], or, according to [[Ibn Saʿd]], [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ with ten, so that [[Quraysh]] would hear of it and be alarmed. They reached Kurāʿ al-Ghamīm and came back without having met anyone.[^s5.30]
 
-The Prophet's ﷺ absence from Madīnah lasted fourteen (14) nights (*Subul al-Hudā*, 5:30).
+## Return
 
-## 6. Classical Commemorative Poetry
-The renowned poet of Islam **[[Kaʿb b. Mālik]]** ﵁ commemorated the panic of Banū Liḥyān and the might of the Prophetic army in verse (*Subul al-Hudā*, 5:30):
-> «لَوْ أَنَّ بَنِي لِحْيَانَ كَانُوا تَنَاظَرُوا ... لَقُوا عُصَبًا فِي دَارِهِمْ ذَاتَ مَصْدَقِ»
-> «لَقُوا سُرْعَانَ يَمْلَأُ السَّرْبَ رَوْعُهُ ... أَمَامَ طَحُونٍ كَالْمَجَرَّةِ فَيْلَقِ»
-> «وَلَكِنَّهُمْ كَانُوا وَبَارًا تَتَبَّعَتْ ... شِعَابَ حِجَانٍ غَيْرِ ذِي مُتَنَفَّقِ»
-> *"Had Banū Liḥyān dared to stand and face us, they would have met formidable cohorts in their homeland of steadfast resolve;*
-> *They would have met an advance vanguard whose awe fills the horizon, ahead of a crushing battalion like the vast Milky Way!*
-> *Instead, they were like cowardly rock hyraxes, fleeing into the twisting, dead-end ravines of the mountains!"* (*Subul al-Hudā*, 5:30).
+The Prophet ﷺ then set off for Madīnah. Jābir reported hearing him say on the way back: "We are returning, repenting, if Allāh Most High wills, praising our Lord." A version continues: "worshipping our Lord. I seek refuge in Allāh from the hardship of travel, the grief of the return, and an evil sight in family and property."[^s5.30] [[al-Wāqidī]] adds the words: "O Allāh, bring us to a good attainment that reaches to the good of Your forgiveness and Your good pleasure." This is reported to have been the first time he said this supplication. He had been away from Madīnah for fourteen nights.[^s5.30]
 
-## 7. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 30–33 (al-Bāb al-Ḥādī wal-ʿIshrūn fī Ghazwat Banī Liḥyān).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*:
-   - Biography of ʿĀṣim b. Thābit (*al-Iṣābah*, vol. 3, pp. 460–461, entry no. 4365).
-   - Biography of Khubayb b. ʿAdī (*al-Iṣābah*, vol. 2, pp. 225–227, entry no. 2227).
-3. *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Ghazwat al-Rajīʿ.
+According to Ibn Isḥāq, he had been back only some nights when ʿUyaynah b. Ḥiṣn raided his milch camels, which led to the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^s5.106]
+
+## Verse of Kaʿb b. Mālik
+
+[[Kaʿb b. Mālik]] ﵁ composed verses about the expedition:[^s5.30]
+
+> «لو أن بني لحيان كانوا تناظروا ... لقوا عصبا في دارهم ذات مصدق»
+>
+> «لقوا سرعان يملأ السرب روعه ... أمام طحون كالمجرة فيلق»
+>
+> «ولكنهم كانوا وبارا تتبعت ... شعاب حجان غير ذي متنفق»
+
+Their sense is that had Banū Liḥyān waited for one another, they would have met in their homeland bands that stand firm, and a vanguard spreading terror ahead of a crushing host like the Milky Way. Instead they were like *wibār*, small animals the size of a cat to which the Arabs likened the weak, making off along winding clefts with no way out.[^s5.30][^s5.32]
+
+## Date
+
+The month and year of the expedition are disputed:[^s5.30][^s5.31]
+
+- Ibn Saʿd placed it at the new moon of Rabīʿ al-Awwal of the year six.
+- His teacher al-Wāqidī held it sound that it was in Rajab of the year six.
+- Ibn Isḥāq, in the transmission of al-Bakkāʾī and Salamah b. al-Faḍl, placed it in Jumādā al-Ūlā, "at the head of six months"; in the transmission of Yūnus, in Shaʿbān.[^s5.31] He is also quoted as placing it in Shaʿbān of the year six.[^s5.106]
+- Ibn Ḥazm held that the sound view is the fifth year.[^s5.31]
+- Some placed it in the fourth year.[^s5.31]
+- [[al-Dhahabī]] and other scholars affirmed that it was in the sixth year, and *al-Bidāyah* held this to be sound.[^s5.31]
+
+## References
+
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *Ṣaḥīḥ al-Bukhārī*.
+
+[^s5.30]: *Subul al-Hudā*, 5:30.
+[^s5.31]: *Subul al-Hudā*, 5:31.
+[^s5.32]: *Subul al-Hudā*, 5:32.
+[^s5.106]: *Subul al-Hudā*, 5:106.
+[^bukh4086]: *Ṣaḥīḥ al-Bukhārī*, no. 4086.
