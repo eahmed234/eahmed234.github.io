@@ -32,6 +32,14 @@ From Anas: the Prophet ﷺ said to Abū Ṭalḥah: "Look for a boy among your b
 > فإني لمن أكثر الأنصار مالا، وحدثتني ابنتي أمينة: أنه دفن لصلبي مقدم حجاج البصرة بضع وعشرون ومائة
 (Anas:) "I am among the wealthiest of the Anṣār, and my daughter Umaynah told me that by the time Ḥajjāj came to al-Baṣrah a hundred and twenty-odd of my own offspring had been buried."
 
+### K2768.01 · matn · plain
+> فأخذ أبو طلحة بيدي فانطلق بي إلى رسول الله صلى الله عليه وآله وسلم فقال: يا رسول الله إن أنسا غلام كيس فليخدمك
+(Anas:) "Abū Ṭalḥah took me by the hand and went with me to the Messenger of Allāh ﷺ and said: Messenger of Allāh, Anas is a clever boy, so let him serve you."
+
+### K6038.01 · matn · plain
+> خدمت النبي صلى الله عليه وآله وسلم عشر سنين، فما قال لي أف، ولا لم صنعت، ولا ألا صنعت
+Anas said: "I served the Prophet ﷺ ten years, and he never said 'uff' to me, nor 'Why did you do it?', nor 'Why did you not do it?'"
+
 ### K1454.01 · matn · plain
 > أن أبا بكر رضي الله عنه، كتب له هذا الكتاب، لما وجهه إلى البحرين
 From Anas: Abū Bakr wrote him this document (setting out the obligation of *ṣadaqah*) when he sent him to al-Baḥrayn.

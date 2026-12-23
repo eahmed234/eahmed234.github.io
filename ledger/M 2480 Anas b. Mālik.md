@@ -8,6 +8,14 @@
 
 ## Ṣaḥīḥayn
 
+### M2309.01 · matn · plain
+> أخذ أبو طلحة بيدي. فانطلق بي إلى رسول الله صلى الله عليه وآله وسلم. فقال: يا رسول الله! إن أنسا غلام كيس فليخدمك
+(Anas:) "Abū Ṭalḥah took me by the hand and went with me to the Messenger of Allāh ﷺ and said: Messenger of Allāh! Anas is a clever boy, so let him serve you."
+
+### M2309.02 · matn · khilāf
+> خدمت رسول الله صلى الله عليه وآله وسلم تسع سنين
+(In the report of Saʿīd b. Abī Burdah, Anas:) "I served the Messenger of Allāh ﷺ nine years."
+
 ### M2480.01 · matn · plain
 > عن أنس، عن أم سليم؛ أنها قالت: يا رسول الله! خادمك أنس. ادع الله له
 From Anas, from Umm Sulaym, that she said: "Messenger of Allāh! Your servant Anas; pray to Allāh for him."
