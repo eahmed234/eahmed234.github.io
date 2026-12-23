@@ -1,2 +1,1 @@
 # note	date	reason — delete a line to let the queue try that note again
-Abū Bakr al-Ṣiddīq	2026-12-22 19:40	2 major after the re-audit: GAP · MAJOR · Campaigns; GAP · MAJOR · Caliphate (review/Abū Bakr al-Ṣiddīq.blind.md, .blind.1.md, .fixes.md)

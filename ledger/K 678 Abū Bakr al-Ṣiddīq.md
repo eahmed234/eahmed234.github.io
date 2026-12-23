@@ -1,6 +1,6 @@
-# Abū Bakr — further reports of *Ṣaḥīḥ al-Bukhārī*: 678, 1392, 1399–1400, 3665, 3666, 3675, 3905
+# Abū Bakr — further reports of *Ṣaḥīḥ al-Bukhārī*: 678, 1392, 1399–1400, 3665, 3666, 3675, 3905, 4367, 4750, 4845
 
-- pages read: K 678, 1392, 1399, 1400, 3665, 3666, 3675, 3905 in full.
+- pages read: K 678, 1392, 1399, 1400, 3665, 3666, 3675, 3905 in full; K 4367, 4845, and of 4750 only what concerns Abū Bakr and Misṭaḥ (added after the second blind audit).
 - feeds: Abū Bakr al-Ṣiddīq
 - skipped: isnāds; in 1392 ʿUmar's testament.
 - unsettled: none.
@@ -98,3 +98,21 @@ Abū Bakr said: "By Allāh, I will fight whoever separates the prayer from the *
 ### K1392.01 · matn · plain
 > ثم سلها أن أدفن مع صاحبي، قالت: كنت أريده لنفسي، فلأوثرنه اليوم على نفسي
 (ʿAmr b. Maymūn: ʿUmar, dying, sent to ask ʿĀʾishah) that he be buried with his two companions; she said: "I wanted it for myself, but today I will prefer him to myself."
+
+## Verses about him
+
+### K4367.01 · matn · plain
+> فتماريا حتى ارتفعت أصواتهما، فنزل في ذلك: ﴿يا أيها الذين آمنوا لا تقدموا﴾ حتى انقضت
+(ʿAbdullāh b. al-Zubayr: of Abū Bakr and ʿUmar, over whom to set over the party of Banū Tamīm) they disputed until their voices rose, and on that came down: "O you who believe, do not put yourselves forward" (al-Ḥujurāt 1).
+
+### K4750.01 · matn · plain
+> قال أبو بكر الصديق رضي الله عنه، وكان ينفق على مسطح بن أثاثة لقرابته منه وفقره: والله لا أنفق على مسطح شيئا أبدا، بعد الذي قال لعائشة ما قال
+(ʿĀʾishah: when Allāh had sent down her innocence) Abū Bakr, who used to spend on Misṭaḥ b. Uthāthah for his kinship and his poverty, said: "By Allāh, I will never spend anything on Misṭaḥ again, after what he said about ʿĀʾishah."
+
+### K4750.02 · matn · plain
+> قال أبو بكر: بلى والله إني أحب أن يغفر الله لي، فرجع إلى مسطح النفقة التي كان ينفق عليه، وقال: والله لا أنزعها منه أبدا
+(Al-Nūr 22 came down.) Abū Bakr said: "Yes, by Allāh, I love that Allāh should forgive me", restored to Misṭaḥ what he used to spend on him, and said: "By Allāh, I will never take it from him."
+
+### K4845.01 · matn · plain
+> فارتفعت أصواتهما في ذلك، فأنزل الله: ﴿يا أيها الذين آمنوا لا ترفعوا أصواتكم﴾ الآية
+(Ibn Abī Mulaykah, of the same dispute:) their voices rose over that, and Allāh sent down: "O you who believe, do not raise your voices" (al-Ḥujurāt 2).
