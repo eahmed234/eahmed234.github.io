@@ -728,6 +728,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.94.15 — printed «رافع بن مكيث الجهيني», the usual nisbah being al-Juhanī; reading taken: snippet keeps the print, English "al-Juhaynī"
 
 ## Fatḥ Makkah
+- 2026-12-22 · fix · S 5:208 — «ما زاد على من أن لعب بك تلعبا»: the subject may be ʿAlī («على» printed without dots) or the Prophet ﷺ, whose answer has just been told; reading taken: "he had merely been made sport of", no one named
 - 2026-12-22 · fix · S 5:204–260 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger of its own): the replies to Abū Sufyān, the report that Budayl did not leave Makkah, «ما يدريك يا عمر», the key, «موضع قبته», Abū Quḥāfah's daughter, the gloss on «لا تغزى»; reading taken: as the pages have them, in the note
 
 ## Ghazwat Badr al-Kubrā
