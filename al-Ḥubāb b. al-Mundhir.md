@@ -1,8 +1,7 @@
 ---
 title: al-Ḥubāb b. al-Mundhir
 arabic: الحباب بن المنذر
-kunya: Abū ʿAmr
-laqab: Dhū al-Raʾy (The Man of Expert Counsel)
+kunya: Abū ʿUmar
 type: person
 tags:
   - person
@@ -11,82 +10,89 @@ tags:
   - khazraji
   - badri
   - unverified
+tribe: "[[al-Khazraj]]"
+clan: "[[Banū Salimah]]"
+lineage: "al-Ḥubāb b. al-Mundhir b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Ghanm b. Kaʿb b. Salimah, al-Anṣārī al-Khazrajī"
+death: "In the caliphate of ʿUmar, aged over fifty"
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
   - "[[Ghazwat Uḥud]]"
-  - "[[Ghazwat al-Khandaq]]"
+  - "[[Ghazwat Badr al-Mawʿid]]"
+  - "[[Ghazwat Banī Qurayẓah]]"
   - "[[Ghazwat Khaybar]]"
-  - "[[Ghazwat Ḥunayn]]"
-lineage: "Anṣārī of [[al-Khazraj]], [[Banū Salimah]]"
-role: "Standard-bearer of al-Khazraj at Badr, tactician of the wells (Dhū al-Raʾy)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 24, 27–28; vol. 5, p. 12); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 2, pp. 9–10, entry 1557)"
+primary_source: "*al-Iṣābah*, no. 1557 (2:9); *Ṣaḥīḥ al-Bukhārī*, no. 3668; *Subul al-Hudā*, 4:24, 30, 183, 186, 197–198, 204, 207, 337; 5:12, 119–120, 122–123, 149, 443; *al-Bidāyah*, 8:85"
 ---
 
 # al-Ḥubāb b. al-Mundhir (الحباب بن المنذر)
-*Abū ʿAmr al-Khazrajī — Dhū al-Raʾy (The Possessor of Sound Counsel)*
 
-> [!NOTE] Biographical Summary
-> **al-Ḥubāb b. al-Mundhir b. al-Jumūḥ al-Anṣārī al-Khazrajī** (raḍiya Allāhu ʿanh) was a prominent chieftain of the [[Banū Salimah]] clan of the [[al-Khazraj]]. Known among the Arabs for his sharp military acumen, tactical foresight, and poetic eloquence, he was honored with the title ***Dhū al-Raʾy*** (*The Man of Sound Counsel*). He was thirty-three years old during [[Ghazwat Badr al-Kubrā]].
+*The Anṣārī whose counsel the Prophet ﷺ took over the water at Badr*
 
----
+**Al-Ḥubāb b. al-Mundhir** ﵁ was a Companion of [[Banū Salimah]], of [[al-Khazraj]], who was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i2.9] He is known for advising the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ to move the army to the water nearest the enemy at Badr,[^s4.30] and for speaking for the [[al-Anṣār|Anṣār]] on the day of the [[Saqīfat Banī Sāʿidah|Saqīfah]].[^bukh3668]
 
-## 1. Decisive Role in Ghazwat Badr al-Kubrā
+## Name and lineage
 
-Al-Ḥubāb’s most famous historical achievement occurred when the Muslim army encamped before the clash at [[Badr]]. Observing the water geography of the valley, he approached the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ with the utmost reverence and inquired:
+He was al-Ḥubāb b. al-Mundhir b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Ghanm b. Kaʿb b. Salimah, al-Anṣārī al-Khazrajī, and his *kunyah* was Abū ʿUmar.[^i2.9]
 
-> «يَا رَسُولَ اللَّهِ: أَرَأَيْتَ هَذَا الْمَنْزِلَ، أَمَنْزِلاً أَنْزَلَكَهُ اللَّهُ لَيْسَ لَنَا أَنْ نَتَقَدَّمَهُ وَلَا نَتَأَخَّرَ عَنْهُ، أَمْ هُوَ الرَّأْيُ وَالْحَرْبُ وَالْمَكِيدَةُ؟»
-> *"O Messenger of Allāh: Have you viewed this encampment as a station that Allāh has revealed to you, such that we may neither advance beyond it nor retreat from it? Or is it a matter of tactical opinion, warfare, and military strategy?"*
+## Badr
 
-The Prophet ﷺ answered:
-> «بَلْ هُوَ الرَّأْيُ وَالْحَرْبُ وَالْمَكِيدَةُ»
-> *"Rather, it is a matter of tactical opinion, warfare, and military strategy."*
+At Badr he held the banner (*liwāʾ*) of al-Khazraj, while [[Muṣʿab b. ʿUmayr]] ﵁ held that of the [[al-Muhājirūn|Muhājirūn]] and [[Saʿd b. Muʿādh]] ﵁ that of [[al-Aws]].[^s4.24]
 
-Al-Ḥubāb responded:
-> *"O Messenger of Allāh, this is not the station. Advance the men until we come to the water well nearest to the enemy. We shall encamp there, seal up and bury all the other wells behind us, construct a reservoir over our well, and fill it with water. Thus, we shall engage them while we have water to drink and they have none!"*
+The Prophet ﷺ set out in the evening to reach the water before the enemy, and halted at the nearest water of Badr. Al-Ḥubāb asked him whether Allāh had made him halt there, so that they could neither go beyond the place nor fall back from it, or whether it was a matter of judgement, war and stratagem. The Prophet ﷺ answered that it was judgement, war and stratagem. Al-Ḥubāb then said that this was not the place: they should move on to the water nearest the enemy, stop up the wells behind it, build a cistern there and fill it, so that they would drink while their opponents could not. The Prophet ﷺ said, «لقد أشرت بالرأي» ("You have given the right counsel"), and it is also related that Jibrīl came down to him and said that the right counsel was what al-Ḥubāb had advised. The army moved, reached that water at midnight, stopped up the wells and built the cistern.[^s4.30]
 
-The Messenger of Allāh ﷺ accepted his counsel immediately:
-> «لَقَدْ أَشَرْتَ بِالرَّأْيِ»
-> *"You have indeed indicated the sound counsel!"* (*[[Subul al-Hudā war-Rashād]]*, 4:27–28; *al-Sīrah al-Nabawiyyah* by [[Ibn Hishām]], 1:620).
+## Uḥud
 
----
+Before [[Ghazwat Uḥud|Uḥud]] the Prophet ﷺ sent al-Ḥubāb to look at the army of [[Quraysh]], and he came back with an estimate of their number and what they had with them.[^s4.183] The Prophet ﷺ gave him the banner of al-Khazraj; according to another view it went to [[Saʿd b. ʿUbādah]] ﵁.[^s4.186]
 
-## 2. Juristic Significance: Revelation vs. Worldly Strategy
+In the battle al-Ḥubāb ranged through the polytheists as one drives through a flock of sheep, until they closed round him and it was said that he had been killed; he then came out sword in hand, and they scattered from him.[^s4.204] He called, "O family of Salimah!", and they came to him in one body.[^s4.207] He was one of the Anṣār who stood firm with the Prophet ﷺ,[^s4.197] and one of the five of them among the eight men who pledged themselves to him to the death that day; none of the eight was killed.[^s4.198]
 
-In Sunni jurisprudence (*uṣūl al-fiqh*), al-Ḥubāb’s inquiry established a foundational legal and theological demarcation:
-1. **Tawqīfī (Divine Injunction)**: Matters of creed (*ʿaqīdah*), ritual acts of worship (*ʿibādāt*), and revealed law cannot be modified by human reason or worldly convenience.
-2. **Ijtihādī / Dunyawī (Tactical Discretion)**: Matters of logistical strategy, agricultural engineering, military placement, and medical administration are open to human deduction, expert consultation, and empirical trial.
+## Later campaigns
 
-This precedent directly parallels the famous hadith in *Ṣaḥīḥ Muslim*:
-> «أَنْتُمْ أَعْلَمُ بِأَمْرِ دُنْيَاكُمْ»
-> *"You know better regarding the affairs of your world."*
+His was one of the horses in the army at [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]].[^s4.337] During the execution of the men of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], he and Saʿd b. ʿUbādah told the Prophet ﷺ that al-Aws disliked the killing because of their alliance with the tribe. Saʿd b. Muʿādh replied that no one of al-Aws in whom there was any good disliked it.[^s5.12]
 
----
+At [[Ghazwat Khaybar|Khaybar]] al-Ḥubāb again asked whether the Prophet ﷺ had camped by command or by opinion. Told that it was opinion, he pointed out that the camp was close to the forts, among palms and damp ground, and within range of the archers of al-Naṭāh, who were above them and might attack by night; he proposed moving to a healthy place with the lava field between the two sides. The Prophet ﷺ said that he had advised well, but that they would fight that day,[^s5.119] and that they would move in the evening if Allāh willed.[^s5.120]
 
-## 3. Other Events in the Sīrah
+He was given one of the banners (*rāyāt*) at [[Khaybar]].[^s5.120] During the siege of the fort of al-Ṣaʿb b. Muʿādh the Prophet ﷺ gave him the *liwāʾ* and called the men forward, and they did not return until the fort had fallen.[^s5.122] He killed a Jew named Yūshaʿ in single combat,[^s5.122] and in the fighting for the forts of al-Shiqq he cut off the right hand of another, Ghazūl, pursued him and killed him.[^s5.123] At Wādī al-Qurā, on the way from Khaybar, he again carried a *rāyah*.[^s5.149]
 
-Al-Ḥubāb witnessed all major campaigns alongside the Prophet ﷺ:
-- **[[Ghazwat Uḥud]] (3 AH)**: When panic spread following the archers' descent, al-Ḥubāb stood resolute amongst the steadfast cadre guarding the Prophet ﷺ.
-- **[[Ghazwat Banī Qurayẓah]] (5 AH)**: he came to the Prophet ﷺ together with
-  **[[Saʿd b. ʿUbādah]]** ﵁ and the two of them said: *"O Messenger of Allāh, **[[al-Aws]] have found
-  the killing of Banū Qurayẓah hard, because of their alliance with them**"* — to which
-  [[Saʿd b. Muʿādh]] ﵁ replied that no one of the Aws in whom there was good disliked it
-  (*Subul al-Hudā*, 5:12).
-- **The standard of al-Khazraj at Badr**: [[Ibn Saʿd]] states that *"the standard of the Muhājirūn
-  was with [[Muṣʿab b. ʿUmayr]], the standard of **al-Khazraj with al-Ḥubāb b. al-Mundhir**, and the
-  standard of al-Aws with [[Saʿd b. Muʿādh]]"* (*Subul al-Hudā*, 4:24).
+At [[Ghazwat Tabūk|Tabūk]] the *rāyah* of al-Khazraj was given to [[Abū Dujānah]] ﵁; it is also said that it was given to al-Ḥubāb.[^s5.443]
 
+## The Saqīfah
 
-- **[[Saqīfat Banī Sāʿidah]] (11 AH)**: Following the demise of the Prophet ﷺ, al-Ḥubāb was the chief spokesman for the Anṣār advocating a dual leadership arrangement (*"minnā amīr wa-minkum amīr"*), before **[[Abū Bakr al-Ṣiddīq]]** and **[[ʿUmar b. al-Khaṭṭāb]]** established the consensus (*ijmāʿ*) upon the Caliphate of Abū Bakr. Al-Ḥubāb subsequently gave his pledge of allegiance (*bayʿah*) and remained loyal to the unified state.
+When the Prophet ﷺ died, the Anṣār gathered to Saʿd b. ʿUbādah at the Saqīfah of [[Banū Sāʿidah]] and said, "A commander from us and a commander from you." [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who had gone to them, said, "We are the commanders and you are the viziers." Al-Ḥubāb refused: "No, by Allāh, we will not: a commander from us and a commander from you." Abū Bakr repeated his answer, and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ then pledged allegiance to him, followed by the people.[^bukh3668]
 
----
+Al-Ḥubāb was also the man who said that day, "I am its much-rubbed little rubbing-post and its propped little palm",[^i2.9][^b8.85] meaning that people sought a cure in his counsel, as mangy camels find relief by rubbing against a post.[^i2.9n]
 
-## 4. Ḥadīth Transmission
+## The two counsels
 
-- Al-Ḥubāb transmitted reports regarding the military dispositions and logistics of [[Ghazwat Badr al-Kubrā]], documented through [[ʿUrwah b. al-Zubayr]] and [[Mūsā b. ʿUqbah]].
+In a report with a weak chain, al-Ḥubāb said that the Prophet ﷺ accepted two counsels from him. The first was at Badr. The second came when the Prophet ﷺ, near his death, was given a choice and consulted his Companions. They wished him to stay with them; al-Ḥubāb advised him to choose what his Lord had chosen for him, and he accepted it.[^i2.9]
 
----
+## Poetry and death
 
-## 5. References
+In verses of his, al-Ḥubāb declared that the Anṣār had aided and sheltered the Prophet ﷺ when he had no other helper.[^i2.9] He died in the caliphate of ʿUmar, having passed the age of fifty.[^i2.9]
 
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 24, 27–28; vol. 5, p. 12.
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, pp. 9–10, entry 1557.
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh3668]: *Ṣaḥīḥ al-Bukhārī*, no. 3668.
+[^i2.9]: *al-Iṣābah*, no. 1557 (2:9).
+[^i2.9n]: *al-Iṣābah*, 2:9, editors' note (taḥqīq).
+[^s4.24]: *Subul al-Hudā*, 4:24, from Ibn Saʿd.
+[^s4.30]: *Subul al-Hudā*, 4:30, from Ibn Isḥāq and Ibn Saʿd.
+[^s4.183]: *Subul al-Hudā*, 4:183.
+[^s4.186]: *Subul al-Hudā*, 4:186.
+[^s4.197]: *Subul al-Hudā*, 4:197.
+[^s4.198]: *Subul al-Hudā*, 4:198.
+[^s4.204]: *Subul al-Hudā*, 4:204.
+[^s4.207]: *Subul al-Hudā*, 4:207.
+[^s4.337]: *Subul al-Hudā*, 4:337.
+[^s5.12]: *Subul al-Hudā*, 5:12.
+[^s5.119]: *Subul al-Hudā*, 5:119, from al-Wāqidī.
+[^s5.120]: *Subul al-Hudā*, 5:120.
+[^s5.122]: *Subul al-Hudā*, 5:122.
+[^s5.123]: *Subul al-Hudā*, 5:123.
+[^s5.149]: *Subul al-Hudā*, 5:149.
+[^s5.443]: *Subul al-Hudā*, 5:443.
+[^b8.85]: *al-Bidāyah wa-l-Nihāyah*, 8:85, from Saʿīd b. al-Musayyab.

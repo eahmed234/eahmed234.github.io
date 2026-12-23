@@ -282,7 +282,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Ubayy b. Kaʿb]] ﵁ — *Sayyid al-Qurrāʾ & Scribe of Revelation*
 - [[Anas b. Mālik]] ﵁ — *Khādim Rasūlillāh for Ten Years*
 - [[Kaʿb b. Mālik]] ﵁ — *Shāʿir al-Islām & Penitent of Tabūk*
-- [[al-Ḥubāb b. al-Mundhir]] ﵁ — *Dhū al-Raʾy (Tactician of the Wells of Badr)*
+- [[al-Ḥubāb b. al-Mundhir]] ﵁ — *Counsellor on the Wells of Badr*
 - [[ʿAbdullāh b. Rawāḥah]] ﵁ — *Shāʿir Rasūlillāh & Third Commander at Muʾtah*
 - [[Abū Ayyūb al-Anṣārī]] ﵁ — *Host of the Prophet ﷺ on his arrival in Madīnah*
 - [[Abū Lubābah b. ʿAbd al-Mundhir]] ﵁ — *Deputy over Madīnah; the binding repentance*
