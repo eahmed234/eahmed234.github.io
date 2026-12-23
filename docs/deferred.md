@@ -1550,3 +1550,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.81.04 — three daughters counted, two named; reading taken: as printed
 - 2026-12-23 · ledger · S11.81.05 — «قيل الحسين…» looks like «قتل»; reading taken: as printed, not to be used in a note
 - 2026-12-23 · ledger · K3748.02 — «أشبههم» does not name whom he is compared with, and it is unclear whether «وكان مخضوبا بالوسمة» is Anas's speech; reading taken: "of them", no speaker named for the dyeing
+- 2026-12-23 · ledger · I2.68.02 — Jaʿfar b. Muḥammad's report reads «الحمل بالحسين بعد ولادة الحسن», *Subul* 11:71 «الحمل بالحسين وبين ولادة الحسن»; reading taken: each as printed
+- 2026-12-23 · ledger · B11.580.01 — «في مشهد علي بمكان من الطف» is unclear (whose shrine is meant); reading taken: as printed
