@@ -1035,3 +1035,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Riḥlat al-Ṭāʾif
 
 - 2026-12-23 · rewrite · S2.438.02 — «سنة عشر» does not say from what the year ten is counted; reading taken: "Shawwāl of the year ten", no era named, no year tag
+- 2026-12-23 · verify · S2.441.03 — «فجلس معه حتى قضى» does not name who sat with whom (Abū Sufyān or al-Muṭʿim); reading taken: the sentence is left out, only that they went with the Prophet ﷺ when he went to his house
