@@ -1692,3 +1692,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S5.179.09 — «أصاب في نخل المشركين … امرأة»: *nakhl* may be the place Nakhl or the polytheists' palm groves; reading taken: "at the polytheists' Nakhl", as the ledger has it
 - 2026-12-23 · fix · S 5:97 (S5.97.06) — «أول فارس وقف … بعد المقداد من الأنصار عباد … وسعد … وأسيد …» can name ʿAbbād alone or head the list of horsemen who came; reading taken: he was among the first horsemen of the Anṣār after al-Miqdād
 - 2026-12-23 · fix · I 3:496 (I3.496.10) — «فتحولوا إليه» can end the man's words ("so turn to it") or be narrative ("so they turned"); reading taken: the note gives only the man's news
+
+## ʿAbdullāh b. al-Zibaʿrā
+- 2026-12-23 · ledger · I4.76.07 — «رمى حسان بأبيات» prints no object; reading taken: "Ḥassān aimed some verses (at him)", from the context of the flight
+- 2026-12-23 · ledger · I4.76.08 — «فبلغ ذلك عبد الله، فقدم فأسلم» may still be Saʿīd b. ʿAbd al-Raḥmān's report or Ibn Ḥajar's own; reading taken: stated without attributing it to either
+- 2026-12-23 · ledger · I4.77.01 — the print has «إني لمعتذر إليك من النبي … أسديت», where «من الذي» would be expected; reading taken: "what I did", and the hemistich is not to be quoted in Arabic
