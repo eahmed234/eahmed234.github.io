@@ -29,7 +29,7 @@ battles:
   - "[[Ghazwat al-Khandaq|al-Khandaq]]"
   - "[[Ghazwat Banī Qurayẓah|Banū Qurayẓah]]"
   - "[[Ghazwat Khaybar|Khaybar]]"
-death: In the caliphate of ʿUmar
+death: 20 AH, in the caliphate of ʿUmar
 burial: "[[Jannat al-Baqīʿ|al-Baqīʿ]]"
 primary_source: "*al-Iṣābah*, no. 11411 (8:213–215)"
 ---
@@ -83,7 +83,7 @@ When the Prophet ﷺ died, Ṣafiyyah came out waving her cloak and reciting ver
 
 ## Death and burial
 
-Ṣafiyyah died in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i8.214] Her grave is among those visited at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s12.400]
+Ṣafiyyah died in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁,[^i8.214] in 20 AH, at the age of seventy-three, and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.86] Hers is among the graves visited there.[^s12.400]
 
 ## References
 
@@ -105,6 +105,7 @@ When the Prophet ﷺ died, Ṣafiyyah came out waving her cloak and reciting ver
 [^s5.16]: *Subul al-Hudā*, 5:16.
 [^s5.126]: *Subul al-Hudā*, 5:126, from al-Wāqidī; the other view from Ibn Isḥāq.
 [^s11.82]: *Subul al-Hudā*, 11:82.
+[^s11.86]: *Subul al-Hudā*, 11:86.
 [^s11.239]: *Subul al-Hudā*, 11:239.
 [^s12.400]: *Subul al-Hudā*, 12:400, from al-Nawawī and others.
 [^i8.213]: *al-Iṣābah*, no. 11411 (8:213).
