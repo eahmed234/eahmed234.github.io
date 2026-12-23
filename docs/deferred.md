@@ -1345,3 +1345,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S4.193.01 — «ثم رأيته» does not name who brought the sword down on Hind's head; reading taken: Abū Dujānah, from the preceding sentences
 - 2026-12-23 · ledger · S11.29.01 — words seem to be missing before «وكانت تقول» in the sentence on Hind and Zaynab; reading taken: only that Hind would say "this is on account of your father"
 - 2026-12-23 · verify · B 9:646 — *al-Bidāyah* prints her lineage «بن عبد شمس بن أمية الأموية», against «بن عبد شمس بن عبد مناف القرشية» in *al-Iṣābah* 8:346; reading taken: the lineage of *al-Iṣābah*
+
+## Marthad b. Abī Marthad al-Ghanawī
+- 2026-12-23 · ledger · I6.56.05 — the print has «القاسم بن أبي عبد الرحمن السامي» (with *sīn*); reading taken: al-Sāmī, as printed
+- 2026-12-23 · ledger · I6.56.07 — al-Ṭabarānī's wording is printed «وقدكم»; reading taken: «وفدكم», "your delegation"
+- 2026-12-23 · ledger · I6.56.08 — the wording Ibn ʿAbd al-Barr calls an error is printed «حدثني أبو مرثد», against «حدثني مرثد» in Ibn Ḥajar's reply (I6.56.09); reading taken: each entry as printed, the error being the claim that al-Qāsim heard it from him directly
