@@ -1675,3 +1675,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.87.02 — al-Zubayr is not among the four sons of ʿAbd al-Muṭṭalib who left issue, though 11:140 names his children; reading taken: both as printed
 - 2026-12-23 · ledger · S11.140.07 — «كانت سنة نحوا من ثلاثين سنة» read as ʿAbd Allāh's age (about thirty); «عشرة حوله مثلا» unclear; reading taken: "ten around him", «مثلا» not rendered
 - 2026-12-23 · ledger · S11.140.10 — Ḍubāʿah was ordered «(بالاستمرار)» in the Ḥajj, a manuscript has «بالأشواط»; reading taken: the instruction left unspecified in a note unless another cited page gives it
+- 2026-12-23 · rewrite · S11.87.01 — the print has «مخذوم» in the mother's lineage; reading taken: Makhzūm
