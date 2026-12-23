@@ -69,7 +69,7 @@ In another report the Jew pressed close to the fort to listen, and Ḥassān see
 
 A further account has ten Jews come and shoot at the fort, one of them drawing near its gate. Ṣafiyyah tied a sword to her arm and killed him; in another wording she took a pole, came down and broke his head with it. She then asked Ḥassān to go down and strip him, since only his being a man had kept her from doing it, and Ḥassān answered that he had no need of the spoil. One version adds that the Prophet ﷺ was told of this and allotted Ṣafiyyah a share as men were allotted one.[^s4.372]
 
-The charge of cowardice that the story lays on Ḥassān is disputed. Abū ʿUmar and others rejected it, because the chain of [[Ibn Isḥāq]] is broken and Ḥassān would otherwise have been satirised for it.[^s4.398] The story also comes through ʿUrwah from Ṣafiyyah, his grandmother, and if ʿUrwah lived to meet her the chain is good and strong. It has also been suggested that Ḥassān was ill that day.[^s4.399]
+The charge of cowardice that the story lays on Ḥassān is disputed. Besides the account of [[Ibn Isḥāq]] and others, it is narrated from ʿUrwah with a sound chain and from al-Zubayr, and many authorities stated it. Abū ʿUmar and others nevertheless rejected it, because what Ibn Isḥāq reported has a broken chain and Ḥassān would otherwise have been satirised for it.[^s4.398] The story also comes through ʿUrwah from Ṣafiyyah, his grandmother, and if ʿUrwah lived to meet her the chain is good and strong. It has also been suggested that Ḥassān was ill that day.[^s4.399]
 
 ## Banū Qurayẓah and Khaybar
 

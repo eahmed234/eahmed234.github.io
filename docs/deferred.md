@@ -1619,3 +1619,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.214.05 — Ḥassān's «لو كان ذلك في»; reading taken: "If that were in me" (*fiyya*)
 - 2026-12-23 · ledger · I8.214.10 — the print has «إله», evidently for «إليه»; reading taken: "to him"
 - 2026-12-23 · ledger · I8.214.17 — «روى عنها ...» with the names missing; reading taken: no one named as narrating from her
+- 2026-12-23 · fix · S 4:398 — ledger has no entry for the affirming side on Ḥassān («وأنه روي عن عروة بسند صحيح، وأنه روي عن أبيه الزبير، وصرح بذلك خلائق»); reading taken: the note sets it beside the rejection by Abū ʿUmar and others
