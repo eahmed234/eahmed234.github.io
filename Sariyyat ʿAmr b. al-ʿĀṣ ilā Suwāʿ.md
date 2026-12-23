@@ -30,13 +30,13 @@ The expedition of [[ʿAmr b. al-ʿĀṣ]] ﵁ to Suwāʿ took place in Ramaḍā
 
 ## The idol
 
-The idols that had been among the people of Nūḥ ﵊ later came to be among the Arabs, and Suwāʿ became the idol of Hudhayl. The names of these idols were those of righteous men of Nūḥ's people. When those men died, Satan prompted their people to set up stones where they used to sit and to call them by their names. The stones were not worshipped until that generation had died and knowledge was lost.[^bukh4920] The name Suwāʿ is also connected with Suwāʿ b. Shīth b. Ādam.[^s6.198]
+The idols that had been among the people of Nūḥ ﵊ later came to be among the Arabs, and Suwāʿ became the idol of Hudhayl. The names of these idols were those of righteous men of Nūḥ's people. When those men died, Satan prompted their people to set up stones where they used to sit and to call them by their names. They did so, and the stones were not worshipped until that generation had died and knowledge was lost.[^bukh4920] The name Suwāʿ is also connected with Suwāʿ b. Shīth b. Ādam.[^s6.198]
 
 Suwāʿ was in the form of a woman. It stood at Ruhāṭ, a large village on the sea coast three miles from [[Makkah al-Mukarramah|Makkah]], and people made pilgrimage to it.[^s6.198]
 
 ## The demolition
 
-When ʿAmr reached the idol, its custodian (*sādin*, a servant) was with it and asked him what he wanted. ʿAmr answered that the Messenger of Allāh ﷺ had ordered him to demolish it. The custodian said that he would not be able to do so, because he would be prevented. ʿAmr replied: "Are you still upon falsehood even now? Woe to you! Does it hear or see?"[^s6.198]
+When ʿAmr reached the idol, its custodian (*sādin*, a servant) was with it and asked him what he wanted. ʿAmr answered that the Messenger of Allāh ﷺ had ordered him to demolish it. The custodian said that he would not be able to do so. ʿAmr asked why, and the custodian said, "You will be prevented." ʿAmr replied: "Are you still upon falsehood even now? Woe to you! Does it hear or see?"[^s6.198]
 
 He then went up to the idol and broke it. On his order its treasury house was demolished, and nothing was found in it. ʿAmr asked the custodian, "What do you think now?" He answered, "I submit to Allāh, the Exalted."[^s6.198]
 
@@ -46,4 +46,4 @@ He then went up to the idol and broke it. On his order its treasury house was de
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
 
 [^bukh4920]: *Ṣaḥīḥ al-Bukhārī*, no. 4920, from Ibn ʿAbbās.
-[^s6.198]: *Subul al-Hudā*, 6:198, from al-Wāqidī, Ibn Saʿd and al-Jawharī.
+[^s6.198]: *Subul al-Hudā*, 6:198, from al-Wāqidī and Ibn Saʿd.
