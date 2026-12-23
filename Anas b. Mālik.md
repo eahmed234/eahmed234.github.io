@@ -36,7 +36,7 @@ Anas b. Mālik ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khaz
 
 ## Lineage and family
 
-He was Anas b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār, Abū Ḥamzah al-Anṣārī al-Khazrajī.[^i1.275][^i1.276] He was also called Abū Thumāmah al-Anṣārī al-Najjārī.[^b12.446] His mother, Umm Sulaym bint Milḥān, married [[Mālik b. al-Naḍr]] in the Jāhiliyyah and bore him Anas. She was among the first of the Anṣār to accept Islam; Mālik was angered, left for al-Shām and died there, and she later married [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]].[^i8.409] She used to say that she would not marry until Anas was grown and sat in gatherings, and Anas would say: "May Allāh reward my mother well on my behalf; she took good care of me."[^i8.409]
+He was Anas b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār, Abū Ḥamzah al-Anṣārī al-Khazrajī.[^i1.275][^i1.276] He was also called Abū Thumāmah al-Anṣārī al-Najjārī.[^b12.446] His mother, Umm Sulaym bint Milḥān, married [[Mālik b. al-Naḍr]] in the Jāhiliyyah and bore him Anas. She was among the first of the Anṣār to accept Islam; Mālik was angered, left for al-Shām and died there, and she later married [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]].[^i8.409] She used to say that she would not marry until Anas was grown, sat in gatherings and said: "May Allāh reward my mother well on my behalf; she took good care of me."[^i8.409]
 
 [[Anas b. al-Naḍr]] ﵁ was his paternal uncle.[^bukh2805] Umm Ḥarām was his maternal aunt,[^musl2481] and Ḥarām and Sulaym, the sons of Milḥān, were his maternal uncles.[^s6.62] [[al-Barāʾ b. Mālik]] ﵁ was his brother, through their father according to Abū Ḥātim, and through both parents according to [[Ibn Saʿd]] (see [[#Differences in the reports]]).[^i1.412]
 
@@ -84,7 +84,7 @@ He asked Thābit al-Bunānī to place a hair of the Messenger of Allāh ﷺ unde
 
 The year of his death is given as 90, 91, 92 or 93 AH; 93 is the well-known view and that of the majority.[^b12.456] Shuʿayb b. al-Ḥabḥāb gave 90,[^i1.276] while Saʿīd b. ʿUfayr, al-Haytham b. ʿAdī and Muʿtamir b. Sulaymān gave 91.[^i1.276][^i1.277] Abū Nuʿaym al-Kūfī, al-Madāʾinī and Khalīfah gave 93.[^i1.277]
 
-His age is variously given as ninety-nine, a hundred and one, or a hundred and three years, and it is also said to have been a hundred and seven.[^i1.277] Another report gives a hundred less six.[^s11.414]
+His age is variously given as ninety-nine, a hundred and one, or a hundred and three years, and it is also said to have been a hundred and seven.[^i1.277]
 
 On his brother al-Barāʾ, Ibn Ḥajar questions Ibn Saʿd's view that the two shared a mother, since al-Barāʾ is elsewhere said to have been the brother of Sharīk b. Saḥmāʾ through their mother Saḥmāʾ, whereas Anas's mother was without disagreement Umm Sulaym.[^i1.412]
 

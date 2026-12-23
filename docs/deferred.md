@@ -1390,3 +1390,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.414.02 — «مائة سنة إلا ستة», against «إلا سنة» (I1.277.01); reading taken: "less six" as printed, not to be preferred
 - 2026-12-23 · ledger · I1.412.01 — whether al-Barāʾ b. Mālik was Anas's full or paternal half-brother; reading taken: both views kept
 - 2026-12-23 · verify · B12.447.04 — *al-Bidāyah* 12:447 prints «أجتنيها» where *al-Iṣābah* 1:276 has «يجتنبها» (I1.276.07); reading taken: "a herb that he used to gather", both pages cited
+- 2026-12-23 · fix · S 11:414 (S11.414.02) — «مائة سنة إلا ستة» is perhaps a misprint of «إلا سنة» (I 1:277, B 12:456); reading taken: the note no longer reports "a hundred less six"
