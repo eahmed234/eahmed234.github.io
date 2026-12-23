@@ -1029,3 +1029,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S3.197.02 — twelve men are stated but eleven names are printed; reading taken: "Those named are", no name supplied
 - 2026-12-23 · rewrite · K3892.02 / M1709.01 — neither report states the date of the pledge it quotes; reading taken: tied to the pledge of the twelve, as S3.197.03 does
 - 2026-12-23 · rewrite · S3.194.04 / S3.197.02 — the first meeting is dated both to the pilgrimage season and to Rajab; reading taken: both stated as printed
+- 2026-12-23 · verify · S3.197.09 — «وذلك أن الأوس كره بعضهم أن يؤمه بعض» is given as the reason for the lodging, and words about Muṣʿab leading the prayer seem to be missing; reading taken: as printed, "for some of al-Aws disliked being led in prayer by others of them"

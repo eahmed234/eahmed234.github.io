@@ -20,12 +20,12 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 194–199)"
 # Bayʿat al-ʿAqabah al-Ūlā (بيعة العقبة الأولى)
 *The pledge of the twelve men of the Anṣār at al-ʿAqabah*
 
-The First Pledge of al-ʿAqabah was given to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ by twelve men of the [[al-Anṣār|Anṣār]] at a pilgrimage season, on the terms of the "pledge of women", before war was made obligatory on them. It followed a meeting a year earlier between the Prophet ﷺ and a group of [[al-Khazraj]] at al-ʿAqabah, and after it [[Muṣʿab b. ʿUmayr]] ﵁ was sent to teach Islam in [[al-Madīnah al-Munawwarah|Madīnah]].[^s3.194][^s3.197]
+The First Pledge of al-ʿAqabah was given to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ by twelve men of the [[al-Anṣār|Anṣār]] at a pilgrimage season, on the terms of the "pledge of women", before war was made obligatory on them. It followed a meeting a year earlier at al-ʿAqabah between the Prophet ﷺ and a group of [[al-Khazraj]], who took him to be the prophet of whom the Jews had spoken. After the pledge [[Muṣʿab b. ʿUmayr]] ﵁ was sent to teach Islam in [[al-Madīnah al-Munawwarah|Madīnah]].[^s3.194][^s3.197]
 
 ## The meeting at al-ʿAqabah
 When Allāh willed to make His religion prevail, the Prophet ﷺ went out in the pilgrimage season and offered himself to the Arab tribes, as he did every season. At al-ʿAqabah he met a group of al-Khazraj, who told him that they were allies of the Jews. They sat with him, and he called them to Allāh, put Islam before them and recited the Qurʾān to them.[^s3.194]
 
-They were idolaters, while the Jews who lived with them in their land were people of scripture and knowledge. When a quarrel arose between them, the Jews would say that a prophet was about to be sent, whom they would follow, and with him kill them as ʿĀd and Iram had been killed. On hearing the Prophet ﷺ the men told one another that this was the prophet with whom the Jews threatened them, and that the Jews must not reach him first. They believed him and accepted Islam. Speaking of the discord and bloodshed among their people, they hoped that Allāh would unite them, and appointed to meet him at the season of the following year. They returned home as believers.[^s3.194] This meeting was in Rajab.[^s3.194]
+They were idolaters, while the Jews who lived with them in their land were people of scripture and knowledge. When a quarrel arose between them, the Jews would say that a prophet was about to be sent, whom they would follow, and with him kill them as ʿĀd and Iram had been killed. On hearing the Prophet ﷺ the men told one another that this was the prophet with whom the Jews threatened them, and that the Jews must not reach him first. They believed him and accepted Islam. Speaking of the discord and bloodshed among their people, they asked him to wait until they had returned to them, told them of him and called them to Allāh and His Messenger, in the hope that Allāh would unite them. They appointed to meet him at the season of the following year, and returned home as believers. This meeting was in Rajab.[^s3.194]
 
 According to one report of [[Ibn Isḥāq]] they were six: [[Asʿad b. Zurārah]] ﵁, ʿAwf b. al-Ḥārith (Ibn ʿAfrāʾ), Rāfiʿ b. Mālik, Quṭbah b. ʿĀmir, ʿUqbah b. ʿĀmir b. Nābī and Jābir b. ʿAbdillāh b. Riʾāb.[^s3.194][^s3.195] Ibn al-Kalbī held that Rāfiʿ was the first of the Anṣār to accept Islam.[^s3.195]
 
@@ -37,16 +37,16 @@ The following year twelve men of the Anṣār came to the season and pledged the
 The "pledge of women" means that these terms agreed with the pledge of women as it was later revealed in the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s3.197]
 
 ## The mission of Muṣʿab b. ʿUmayr
-When the men left, the Prophet ﷺ sent Muṣʿab b. ʿUmayr with them, ordering him to teach them the Qurʾān and Islam and to instruct them in the religion. In Madīnah he was called *al-muqriʾ* and *al-qāriʾ*, the teacher and reciter of the Qurʾān. He lodged with Asʿad b. Zurārah; [[al-Aws]] disliked that some of them should lead others in prayer.[^s3.197] It is also mentioned that Asʿad was the first to lead the Companions in the Friday prayer before the Prophet's ﷺ emigration.[^s3.197]
+When the men left, the Prophet ﷺ sent Muṣʿab b. ʿUmayr with them, ordering him to teach them the Qurʾān and Islam and to instruct them in the religion. In Madīnah he was called *al-muqriʾ* and *al-qāriʾ*, the teacher and reciter of the Qurʾān. He lodged with Asʿad b. Zurārah, for some of [[al-Aws]] disliked being led in prayer by others of them. It is also mentioned that Asʿad was the first to lead the Companions in the Friday prayer before the Prophet's ﷺ emigration.[^s3.197]
 
-Asʿad took Muṣʿab to the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓafar.[^s3.198] After the chiefs [[Saʿd b. Muʿādh]] and [[Usayd b. Ḥuḍayr]] ﵄ accepted Islam, every man and woman of Banū ʿAbd al-Ashhal had become Muslim by evening, except [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim]] ʿAmr b. Thābit, who delayed until [[Ghazwat Uḥud|Uḥud]]. The preaching went on until there were Muslim men and women in every quarter of the Anṣār except those of Banū Umayyah b. Zayd, Khaṭmah, Wāʾil and Wāqif.[^s3.199] A larger pledge followed, [[Bayʿat al-ʿAqabah al-Thāniyah]].[^s3.201]
+Asʿad took Muṣʿab to the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓafar.[^s3.198] The chiefs [[Saʿd b. Muʿādh]] and [[Usayd b. Ḥuḍayr]] ﵄ accepted Islam, and Saʿd told his clan that he would not speak to their men or women until they believed in Allāh and His Messenger. By evening every man and woman of Banū ʿAbd al-Ashhal had become Muslim, except [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim]] ʿAmr b. Thābit, who delayed until [[Ghazwat Uḥud|Uḥud]]. Saʿd and Muṣʿab then returned to Asʿad's lodging and went on calling people to Islam until there were Muslim men and women in every quarter of the Anṣār except those of Banū Umayyah b. Zayd, Khaṭmah, Wāʾil and Wāqif. These were held back by their poet and leader Abū Qays b. al-Aslat.[^s3.199][^s3.200] A larger pledge of seventy men followed, [[Bayʿat al-ʿAqabah al-Thāniyah]].[^s3.201]
 
 ## Differing reports
 The name "the First Pledge of al-ʿAqabah" is used here for the pledge of the twelve. Al-Ṣāliḥī gives that title to the meeting of the year before, calls the pledge of the twelve the second, and calls the larger pledge the third.[^s3.194][^s3.197][^s3.201]
 
 In Jarīr b. Ḥāzim's report from Ibn Isḥāq, Muʿādh b. ʿAfrāʾ takes the place of ʿUqbah b. ʿĀmir among the first group. [[Mūsā b. ʿUqbah]], from al-Zuhrī from ʿUrwah, says that they were eight, and names among them Muʿādh b. ʿAfrāʾ, Dhakwān, ʿUbādah, Yazīd b. Thaʿlabah, Abū al-Haytham b. al-Tayyihān and ʿUwaym b. Sāʿidah.[^s3.195]
 
-In another report of Ibn Isḥāq the Prophet ﷺ sent Muṣʿab only when the Anṣār wrote asking for him. Mūsā b. ʿUqbah also says this, but makes the second occasion the first. Al-Bayhaqī judged Ibn Isḥāq's account the fuller.[^s3.197]
+In another report of Ibn Isḥāq the Prophet ﷺ sent Muṣʿab when the Anṣār wrote asking him to send him. Mūsā b. ʿUqbah also says this, but makes the second occasion the first. Al-Bayhaqī judged Ibn Isḥāq's account the fuller.[^s3.197]
 
 As to the place, al-Muḥibb al-Ṭabarī thought it apparently the ʿAqabah after which the Jamrah is named. Near it, on the left of the road from [[Makkah al-Mukarramah|Makkah]] to [[Minā]], is a ravine with a mosque on raised ground that the Makkans knew as the Mosque of the Pledge, and he allowed that *al-ʿaqabah* might mean that rise. Another authority stated firmly that it is the ʿAqabah of the Jamrah.[^s3.195]
 
@@ -60,6 +60,7 @@ As to the place, al-Muḥibb al-Ṭabarī thought it apparently the ʿAqabah aft
 [^s3.197]: *Subul al-Hudā*, 3:197, mainly from Ibn Isḥāq; ʿUbādah's report in al-Bayhaqī's wording, also in al-Bukhārī and Muslim.
 [^s3.198]: *Subul al-Hudā*, 3:198, from Ibn Isḥāq.
 [^s3.199]: *Subul al-Hudā*, 3:199, from Ibn Isḥāq.
+[^s3.200]: *Subul al-Hudā*, 3:200, from Ibn Isḥāq.
 [^s3.201]: *Subul al-Hudā*, 3:201.
 [^bukh3892]: *Ṣaḥīḥ al-Bukhārī*, no. 3892.
 [^musl1709]: *Ṣaḥīḥ Muslim*, no. 1709.
