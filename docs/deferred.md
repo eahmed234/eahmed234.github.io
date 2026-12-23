@@ -1752,3 +1752,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · B9.607.02–03, B9.641.01 — the views on the year of death are 13, early in ʿUmar's caliphate, 14, 15 and 16; reading taken: all are given, with Ibn Kathīr's "the year before" the one he is listing under (heading at 9:613), and no year is preferred (replaces the first reading above)
 - 2026-12-23 · rewrite · S4.80.04 — whose verdict «وهذا أولى بالصواب» is (Ibn Ḥajar or al-Ṣāliḥī); reading taken: "has been judged nearer to being correct", no judge named
 - 2026-12-23 · rewrite · K6830.22, S12.314.03 — «قتل الله سعد بن عبادة» as statement or imprecation; reading taken: al-Bukhārī's as "Allāh killed", the *Subul* report as "May Allāh kill"
+- 2026-12-23 · fix · S 4:80 (S4.80.03) — ledger has no entry for the second consultation («والثانية: بعد أن خرج … وحينئذ قال سعد بن معاذ ما قال»); reading taken: the note states it, footnoted to 4:80
+- 2026-12-23 · fix · S 4:349 — ledger has no entry for the march at an unusual hour and «فكان أول من لقيه»; reading taken: the note's sentence now cites 4:349 with 4:350
+- 2026-12-23 · fix · S 5:222–223 — ledger has no entry for the first step of the reconciliation (ʿAlī sent to take the banner and enter with it, then it was ordered to Qays); reading taken: the note gives it, footnoted to 5:222–223
+- 2026-12-23 · fix · S 11:326 (S11.326.01) — the blind audit raised «باليمن» again; the print looks wrong and no ruling covers it; reading taken: note unchanged ("by an oath together with a witness")
