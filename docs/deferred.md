@@ -1382,6 +1382,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S2.408.10 — «فاطمة بنت صفوان بن أمية» among the emigrants to al-Ḥabashah: the page does not say whether her father is this man; reading taken: she is not mentioned in the note
 - 2026-12-23 · rewrite · S11.360.01 — al-Ṣalṣal was sent to «صفوان بن أمية»: the page does not identify him; reading taken: not mentioned in the note
 - 2026-12-23 · verify · I8.380.01 — the wife of Ṣafwān who accepted Islam is Fākhitah bint al-Walīd here and Nājiyah bint al-Walīd at I 3:350; reading taken: both named, not reconciled
+- 2026-12-23 · fix · S 5:254 — ledger has no entry for «فلما سلم رسول الله … صاح صفوان» (Ṣafwān called out only after the closing salām); reading taken: the note says so, as the page does
 
 ## Anas b. Mālik
 - 2026-12-23 · ledger · I1.276.07 — «ببقله كان يجتنبها»: "avoid" as printed, perhaps «يجتنيها» "gather"; reading taken: the kunyah was for a herb of his, neither verb rendered
