@@ -9,102 +9,78 @@ tags:
   - madinan_era
   - unverified
 date_hijri: "al-Muḥarram 6 AH"
+duration: "19 nights"
 leader: "[[Muḥammad b. Maslamah]] ﵁"
 adversaries:
   - "Banū Bakr b. Kilāb (al-Quraṭāʾ)"
   - "Banū Muḥārib"
-  - "[[Thumāmah b. Uthāl]]"
-strength_muslim: 30 horsemen
-casualties_enemy: "10 killed (Banū Bakr) + several killed (Banū Muḥārib)"
-casualties_muslim: 0
-booty: "Camels and sheep; 1 camel equivalent to 10 sheep"
-location: "al-Bakarat near Dariyyah (Najd)"
-primary_source: "*Subul al-Hudā*, 6:71–74"
+strength_muslim: "30 mounted men"
+casualties_enemy: "10 of Banū Bakr; a few of Banū Muḥārib"
+booty: "Camels and sheep"
+location: "District of Ḍariyyah"
+quranic_references:
+  - "al-Muʾminūn 23:76"
+primary_source: "*Subul al-Hudā*, 6:71–76"
 ---
 
 # Sariyyat al-Quraṭāʾ (سرية القرطاء)
-*The thirty-horseman nocturnal strike against Banū Bakr b. Kilāb and the capture and conversion of Thumāmah b. Uthāl*
 
-## 1. Strategic Context & Mandate
+*The expedition of Muḥammad b. Maslamah to Banū Bakr b. Kilāb*
 
-Following the Confederate siege of [[Ghazwat al-Khandaq]] and the subsequent expedition against [[Ghazwat Banī Qurayẓah]], the Prophet ﷺ initiated aggressive outer patrols into Najd to deter hostile nomadic coalitions of Qays ʿAylān (*Subul al-Hudā*, 6:71). 
+Sariyyat al-Quraṭāʾ was an expedition (*sariyyah*) of thirty mounted men under [[Muḥammad b. Maslamah]] ﵁, whom the Prophet ﷺ sent against Banū Bakr b. Kilāb in al-Muḥarram of 6 AH. They raided a party of Muḥārib on the way and then Banū Bakr, killing ten of the latter, and brought camels and sheep back to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.71] The capture of [[Thumāmah b. Uthāl]] ﵁, chief of the people of al-Yamāmah, who then accepted Islam, is placed in this expedition.[^s6.71]
 
-At the head of 59 months from the Hijrah—specifically on the 10th of al-Muḥarram, 6 AH—the Prophet ﷺ dispatched **[[Muḥammad b. Maslamah]]** ﵁ in command of thirty horsemen (*Subul al-Hudā*, 6:71). Among the distinguished warriors accompanying him were:
-- **[[ʿAbbād b. Bishr]]** ﵁
-- **Salamah b. Salāmah b. Waqsh** ﵁
-- **al-Ḥārith b. Khuzaymah** ﵁
+## Background
 
-The target of the detachment was **al-Quraṭāʾ**, clans descended from Banū Bakr b. Kilāb of Qays ʿAylān, who encamped at al-Bakarāt in the vicinity of Dariyyah (*Subul al-Hudā*, 6:71, 73). The Prophet ﷺ gave Muḥammad b. Maslamah strict tactical orders: to march covertly by night, conceal his force by day (*yakmunu al-nahār*), and execute a swift, surprise dawn attack (*yashunnu al-ghārah*) (*Subul al-Hudā*, 6:71).
+Al-Quraṭāʾ were clans of Banū Bakr of Qays ʿAylān who camped at al-Bakarāt, in the district of Ḍariyyah,[^s6.71] a village of Banū Kilāb.[^s6.73] The expedition is dated at the head of fifty-nine months from the [[al-Hijrah ilā al-Madīnah|hijrah]].[^s6.71] Its occasion is not recorded.
 
-## 2. Reconnaissance & Initial Skirmish at al-Sharabbah
+The thirty riders included [[ʿAbbād b. Bishr]], Salamah b. Salāmah b. Waqsh and al-Ḥārith b. Khuzaymah ﵃. The Prophet ﷺ ordered Muḥammad to travel by night, lie hidden by day and then launch the raid.[^s6.71] Muḥammad b. Maslamah set out when ten nights of al-Muḥarram had passed.[^s6.71]
 
-Advancing along the northern desert routes, Muḥammad b. Maslamah reached **al-Sharabbah**, where he encountered a traveling party (*ẓuʿun*) (*Subul al-Hudā*, 6:71, 73). He dispatched an advance scout who returned reporting that they belonged to the hostile tribe of **Banū Muḥārib**. 
+## The raids
 
-The Muslim company remained concealed while the men of Muḥārib made camp and led their herds to pasture (*rawwaḥū māshiyatahum*). Once they had halted their camels around the watering troughs (*ʿaṭanū*), Muḥammad b. Maslamah launched a sudden assault, slaying several combatants while the rest fled into the wilderness (*Subul al-Hudā*, 6:71). Muḥammad strictly restrained his men from pursuing the fleeing nomads or harming the traveling party of women and families (*wa-lam yataʿarraḍ lil-ẓuʿun*), seizing only their pasturing camels and sheep (*Subul al-Hudā*, 6:71).
+At al-Sharabbah he came upon a party travelling with women's litters and sent a man to ask who they were; they proved to be people of Muḥārib. They halted near him and sent their livestock out to graze. He waited until they had settled their camels at the water and then raided them, killing a few while the rest fled. He did not pursue the fugitives or molest the women's litters, but drove off camels and sheep.[^s6.71]
 
-## 3. The Strike on Banū Bakr b. Kilāb
+He went on to a place overlooking Banū Bakr and sent ʿĀʾidh b. Busr to them, who came in view of the people encamped at the water. Muḥammad then raided them with his companions, killed ten and drove off their camels and sheep.[^s6.71]
 
-Muḥammad b. Maslamah then pressed forward toward the settlements of Banū Bakr at **al-Bakarāt** near Dariyyah (*Subul al-Hudā*, 6:71). Approaching their encampment, he sent forward **ʿĀʾidh b. Busr** to perform close reconnaissance on the watering place (*al-ḥāḍir*) (*Subul al-Hudā*, 6:71, 74). 
+## Return to Madīnah
 
-Upon confirmation of their disposition, Muḥammad led his thirty horsemen in a decisive dawn charge (*Subul al-Hudā*, 6:71). Ten warriors of Banū Bakr were slain, while the rest scattered into the rugged countryside. The detachment rounded up the vast herds of camels and sheep (*al-naʿam wal-shāʾ*) and commenced an immediate strategic withdrawal toward Madīnah, anticipating pursuit (*khāfa al-ṭalab*) (*Subul al-Hudā*, 6:71).
+The company turned back towards Madīnah and by morning was at Ḍariyyah, a journey of a night or two. Fearing pursuit, Muḥammad drove the sheep so hard that they ran along like horses. By al-ʿAddāsah they were falling behind, at al-Rabadhah, so he left them with some of his companions and pressed on with the camels; the sheep arrived after him.[^s6.71] He reached Madīnah with one night of al-Muḥarram remaining, having been away twenty nights less one.[^s6.71]
 
-Driving the livestock relentlessly through Dariyyah and al-ʿAddāsah, the sheep slowed their pace upon reaching **al-Rabadhah** (*Subul al-Hudā*, 6:71, 74). Muḥammad b. Maslamah stationed a guard detachment over the sheep to shepherd them carefully, while he hastened forward with the camels to ensure the safety of the main prize, re-entering Madīnah on the final night of al-Muḥarram after a total absence of nineteen nights (*Subul al-Hudā*, 6:71). 
+The Prophet ﷺ took the fifth of what had been brought and distributed the rest among Muḥammad's companions, a slaughter camel being reckoned equal to ten sheep.[^s6.71]
 
-Upon their arrival, the Prophet ﷺ set aside the fifth (*khumus*) for the public treasury and divided the remaining four-fifths among the expeditionary force, valuing each slaughtered camel as equivalent to ten sheep (*fa-ʿadalū al-jazūra bi-ʿashrin min al-ghanam*) (*Subul al-Hudā*, 6:71).
+## Capture of Thumāmah b. Uthāl
 
-## 4. The Interception of Thumāmah b. Uthāl
+The horsemen whom the Prophet ﷺ had sent towards Najd brought back a man of [[Banū Ḥanīfah]], Thumāmah b. Uthāl, chief of the people of al-Yamāmah, and tied him to a pillar of the [[al-Masjid al-Nabawī|mosque]].[^bukh4372][^musl1764] His captors had not known who he was until they brought him to the Prophet ﷺ, who told them and ordered them to treat him well. He had food gathered from his household and sent to him, and had his milch camel brought to him morning and evening,[^s6.71] though this did not suffice Thumāmah.[^s6.72]
 
-During the patrol operations across the Najd roads in that same month of al-Muḥarram 6 AH, the Muslim cavalry apprehended a noble traveler traveling without escort (*Subul al-Hudā*, 6:71; *al-Iṣābah*, 1:525). Unaware of his identity, they brought him into Madīnah and bound him securely to one of the pillars of the Prophetic Mosque (*Subul al-Hudā*, 6:71).
+The Prophet ﷺ came out to him and asked, «ما عندك يا ثمامة» ("What do you have, Thumāmah?"). Thumāmah answered: "I have good, Muḥammad. If you kill me, you kill one whose blood counts; if you show favour, you show favour to one who is grateful; and if you want wealth, ask of it what you wish." The question was put again the next day and the day after, with the same reply, and the Prophet ﷺ then said, "Release Thumāmah."[^bukh4372] In another report the Prophet ﷺ urged him, "Accept Islam, Thumāmah."[^s6.72]
 
-When the Prophet ﷺ came into the Mosque, he immediately recognized him and said to the Companions:
-> «أتدرون من أخذتم؟ هذا ثمامة بن أثال الحنفي، أحسنوا إسارة»
-> *"Do you know whom you have taken? This is Thumāmah b. Uthāl al-Ḥanafī; treat his captivity with kindness!"* (*Subul al-Hudā*, 6:71).
+Thumāmah went to some palm trees near the mosque, washed, came back in and testified that there is no god but Allāh and that Muḥammad is His Messenger. He swore that no face, religion or town on earth had been more hateful to him than the Prophet's, and that each had now become the dearest to him.[^bukh4372][^musl1764] He said that the horsemen had seized him while he was intending to make the ʿumrah; the Prophet ﷺ gave him glad tidings and told him to make it.[^bukh4372]
 
-The Prophet ﷺ ordered food collected from his household and instructed that his own milch-camel (*liqḥah*) be brought morning and evening to provide milk for Thumāmah (*Subul al-Hudā*, 6:71).
+When food and the milch camel were brought to him after his acceptance of Islam, he took only a little of the milk, and the Muslims wondered. The Prophet ﷺ said that the unbeliever eats with seven intestines and the Muslim with one.[^s6.72] This is explained as a parable of the believer's restraint and the unbeliever's greed, said of a particular man who had eaten much and ate less after accepting Islam.[^s6.75]
 
-## 5. Magnanimity & Conversion
+## Thumāmah in Makkah and the withholding of grain
 
-Over three successive days, the Prophet ﷺ approached the pillar and inquired:
-> «ما عندك يا ثمامة؟»
-> *"What do you have to say, O Thumāmah?"* (*Subul al-Hudā*, 6:72).
+When Thumāmah came to [[Makkah al-Mukarramah|Makkah]], someone accused him of leaving his religion. He answered that he had not, but had accepted Islam with the Messenger of Allāh ﷺ, and swore that not a grain of wheat would come to them from al-Yamāmah until the Prophet ﷺ permitted it.[^bukh4372][^musl1764] It is also reported that he entered the valley of Makkah pronouncing the *talbiyah*, the first to enter the city doing so. [[Quraysh]] seized him and brought him forward to behead him, until one of them told them to let him go because they needed al-Yamāmah for their food.[^s6.72] A verse by a man of Banū Ḥanīfah later boasted of the *talbiyah* he had raised openly in Makkah.[^s6.72]
 
-Thumāmah replied with proud tribal resolve:
-> «عندي خير يا محمد، إن تقتل تقتل ذا دم، وإن تنعم تنعم على شاكر، وإن ترد الفداء فسل منه ما شئت»
-> *"I have good news, O Muḥammad. If you kill, you kill one whose blood will be claimed; if you show favor, you show favor to one who is grateful; and if you desire ransom, ask whatever you wish!"* (*Subul al-Hudā*, 6:72).
+Thumāmah went to al-Yamāmah and stopped anything being carried from it to Makkah, until Quraysh were eating *ʿilhiz*,[^s6.72] a famine food of blood mixed with camel hair and roasted.[^s6.76] [[Abū Sufyān b. Ḥarb|Abū Sufyān]] came to the Prophet ﷺ; in one report he said, "You have killed the fathers with the sword and the sons with hunger." In another, Quraysh wrote to him that he commanded the keeping of kinship ties yet had cut theirs, and the Prophet ﷺ wrote to Thumāmah to let the supplies reach them. Allāh sent down: "We have already seized them with punishment, but they did not humble themselves to their Lord, nor do they entreat" (al-Muʾminūn 23:76).[^s6.72]
 
-On the third day, observing his character and dignity, the Prophet ﷺ commanded:
-> «أطلقوا ثمامة»
-> *"Release Thumāmah!"* (*Subul al-Hudā*, 6:72).
+## Differences in the reports
 
-Thumāmah walked to a cluster of date palms near the mosque, performed ritual purification (*ghusl*), and returned to enter the presence of the Prophet ﷺ, professing the Shahādah:
-> «أشهد ألا إله إلا اللَّه وأشهد أن محمدا عبده ورسوله... واللَّه ما كان على الأرض وجه أبغض إليّ من وجهك فقد أصبح وجهك أحبّ الوجوه كلها إليّ»
-> *"I bear witness that there is no god but Allāh, and I bear witness that Muḥammad is His servant and Messenger... By Allāh, there was no face on earth more hated to me than your face, but now your face has become the most beloved of all faces to me!"* (*Subul al-Hudā*, 6:72; *al-Iṣābah*, 1:525).
+**The capture.** The report of [[Abū Hurayrah]] ﵁ has horsemen sent towards Najd bring Thumāmah in,[^bukh4372][^musl1764] and al-Balādhurī and al-Ḥākim hold that he was taken on this expedition, in al-Muḥarram of 6 AH.[^s6.71] According to [[Ibn Isḥāq]], as al-Bayhaqī transmits from him, Thumāmah had earlier come to the Prophet ﷺ as the envoy of Musaylimah, meaning to assassinate him, and the Prophet ﷺ prayed to be given power over him; he later entered Madīnah as a polytheist making the ʿumrah, lost his way there and was seized.[^s6.71]
 
-## 6. The First Public Talbiyah & The Grain Embargo of al-Yamāmah
+**His words.** Most narrate *dhā damin*, one whose killing would give satisfaction and whose killer would have his revenge. Some narrate *dhā dhimmin*, one who enjoys protection among his people; al-Qāḍī judged the first sounder, since it would not have been lawful to kill a man under protection.[^s6.75] The place where he washed is also read *najl*, flowing water, as given by Ibn Durayd.[^s6.75] The "valley of Makkah" (*baṭn Makkah*) has been explained as the side towards [[al-Ḥudaybiyah]], as the valley of Makkah itself, and as al-Tanʿīm.[^s6.75]
 
-After embracing Islam, **[[Thumāmah b. Uthāl]]** ﵁ sought permission to perform ʿUmrah in Makkah (*Subul al-Hudā*, 6:72). Entering the valley of Makkah, he raised his voice with the Talbiyah (*labbayk allāhumma labbayk*), becoming the very first person in history to enter Makkah openly chanting the Islamic Talbiyah (*Subul al-Hudā*, 6:72).
-
-Quraysh seized him in outrage, threatening execution, until a townsman warned them:
-> «دعوه فإنكم تحتاجون إلى اليمامة لطعامكم فخلّوه»
-> *"Leave him alone! For you are utterly dependent on al-Yamāmah for your food!"* (*Subul al-Hudā*, 6:72).
-
-Thumāmah proclaimed to the assembled Quraysh:
-> «وواللَّه لا تصل إليكم من اليمامة حبّة حنطة حتى يأذن فيها رسول اللَّه صلى الله عليه وآله وسلم»
-> *"By Allāh, not a single grain of wheat from al-Yamāmah shall reach you until the Messenger of Allāh ﷺ gives permission!"* (*Subul al-Hudā*, 6:72; *al-Iṣābah*, 1:526).
-
-Returning to his homeland of al-Yamāmah—the breadbasket of the Ḥijāz—Thumāmah instituted a complete economic blockade against Quraysh, reducing Makkah to such severe famine that the inhabitants were forced to eat dried blood mixed with camel hair (*al-ʿilhiz*) (*Subul al-Hudā*, 6:72). In desperation, Quraysh dispatched Abū Sufyān to appeal to the Prophet ﷺ on grounds of kinship (*ṣilat al-raḥim*), prompting the Prophet ﷺ to write to Thumāmah to permit the grain convoys to resume (*Subul al-Hudā*, 6:72; *al-Iṣābah*, 1:526), an occasion associated with the revelation of Qurʾān 23:76 (*Subul al-Hudā*, 6:72).
-
----
-
-## 7. Strategic Significance
-
-1. **Inner-Desert Power Projection**: The expedition demonstrated that even after the exhausting siege of the Trench, the Muslim state maintained the cavalry reach to strike hostile tribes deep within Najd across nineteen days and hundreds of miles (*Subul al-Hudā*, 6:71).
-2. **Exemplary Conduct in Warfare**: Muḥammad b. Maslamah strictly adhered to Prophetic directives by refraining from harming non-combatant women (*al-ẓuʿun*) and restricting engagements to active hostiles (*Subul al-Hudā*, 6:71).
-3. **The Pacification of al-Yamāmah**: The capture and gracious release of Thumāmah transformed the foremost chieftain of Banū Ḥanīfah into an ardent defender of Islam, securing the agricultural lifelines of central Arabia and exerting decisive economic pressure on Quraysh ahead of [[Ṣulḥ al-Ḥudaybiyah]] (*Subul al-Hudā*, 6:72).
-
----
+**Names.** Al-Quraṭāʾ are identified as Qurṭ, Qurayṭ and Qarīṭ.[^s6.72][^s6.73] The name al-Bakarāt, that of lofty mountains beside a water called al-Bakrah, has also been read as the dual al-Bakrān, a place in the district of Ḍariyyah, with the suggestion that the plural is a copyist's slip. Al-Ṣāliḥī rejects this as very far-fetched, since the books of *maghāzī* agree on the plural.[^s6.73] The name of al-Ḥārith's father is also read Khazmah, or Khazamah, the latter affirmed in *al-Iṣābah*.[^s6.73]
 
 ## References
 
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 6, pp. 71–74.
-2. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995. Vol. 1, pp. 525–526 (no. 963).
+- al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*.
+- Muslim, *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 6.
+
+[^bukh4372]: *Ṣaḥīḥ al-Bukhārī*, no. 4372.
+[^musl1764]: *Ṣaḥīḥ Muslim*, no. 1764.
+[^s6.71]: *Subul al-Hudā*, 6:71, from Muḥammad b. ʿUmar, Ibn ʿĀʾidh, al-Bayhaqī and others.
+[^s6.72]: *Subul al-Hudā*, 6:72, including reports from Ibn Hishām.
+[^s6.73]: *Subul al-Hudā*, 6:73.
+[^s6.75]: *Subul al-Hudā*, 6:75.
+[^s6.76]: *Subul al-Hudā*, 6:76.

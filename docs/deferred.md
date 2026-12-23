@@ -870,3 +870,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S6.73.07 — the gharīb heads the name «خزمة» (with a diminutive reading reported) against «الحارث بن خزيمة» in the narrative; reading taken: al-Ḥārith b. Khuzaymah, as in the narrative
 - 2026-12-22 · ledger · S6.73.12 — the gharīb glosses Muḥārib as a clan of Quraysh and of ʿAbd al-Qays; reading taken: not applied to the Muḥārib met at al-Sharabbah
 - 2026-12-22 · ledger · S6.74.05 — al-Yamāmah glossed as a city in al-Yaman; reading taken: as printed
+- 2026-12-22 · ledger · K4372.04 — al-Bukhārī prints «نجل» where Muslim 1764 has «نخل»; reading taken: the note gives palm trees, with *najl* as another reading (S6.75.04)
+- 2026-12-22 · rewrite · S6.71.16–20 — the Ṣaḥīḥayn do not name the expedition that took Thumāmah, and al-Bayhaqī from Ibn Isḥāq has him seized in Madīnah; reading taken: the lead says the capture "is placed in this expedition", with al-Balādhurī and al-Ḥākim named in the disputes section
+- 2026-12-22 · rewrite · S6.73.07 — the gloss «خزمة» does not say whose name it is; reading taken: applied to al-Ḥārith's father, in the disputes section only
