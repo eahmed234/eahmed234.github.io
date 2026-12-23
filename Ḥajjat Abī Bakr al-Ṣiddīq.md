@@ -34,7 +34,7 @@ Abū Bakr left [[al-Madīnah al-Munawwarah|Madīnah]] with three hundred men. Th
 
 The Messenger of Allāh ﷺ then sent ʿAlī b. Abī Ṭālib after Abū Bakr and ordered him to announce Barāʾah.[^bukh4655] ʿAlī, riding al-ʿAḍbāʾ, caught up with him at al-ʿArj, or, in another report, at Ḍajnān. When Abū Bakr saw him he asked, "Commander or commanded?" ʿAlī answered, "Commanded," and the two went on.[^s12.73][^s12.74]
 
-The reason ʿAlī was sent, and no one else, was a custom of the Arabs: a pact or covenant made by a leader could be dissolved only by him or by a member of his household.[^s12.75] It is also said that Sūrat Barāʾah contained praise of Abū Bakr, and the Prophet ﷺ wished it to be delivered by someone else.[^s12.75] According to *al-Hady*, the sūrah was revealed after Abū Bakr had left for the pilgrimage.[^s12.75]
+The reason ʿAlī was sent, and no one else, was a custom of the Arabs: a pact or covenant made by a leader could be dissolved only by him or by a member of his household. It is also said that Sūrat Barāʾah contained praise of Abū Bakr, and the Prophet ﷺ wished it to be delivered by someone else. A further explanation is that the sūrah was revealed after Abū Bakr had left for the pilgrimage.[^s12.75]
 
 ## The announcement at Minā
 
@@ -46,7 +46,7 @@ The Day of Sacrifice is the day of the greater pilgrimage; it was called "the gr
 
 ### The month
 
-The pilgrimage is placed in Dhū al-Qaʿdah,[^s12.73] a view also mentioned by al-Muḥibb al-Ṭabarī in *al-Aḥkām* and ascribed to al-Māwardī, al-Thaʿlabī, al-Rummānī and others. The other view is that it was in Dhū al-Ḥijjah. In a report that al-Bazzāz graded *ḥasan*, ʿAlī was asked what he had been sent with in Dhū al-Ḥijjah, and he answered that he was sent with four things; this is taken as an explicit text for that month. *Zād al-Maʿād* connects the question with *nasīʾ*, the pre-Islamic practice of putting months back and forward, on account of which the pilgrimage might have fallen in Dhū al-Qaʿdah. The author of *al-Nūr* found it unlikely that the Prophet ﷺ would have appointed Abū Bakr to a pilgrimage falling in Dhū al-Qaʿdah if the pilgrimage was then obligatory.[^s12.74]
+The pilgrimage is placed in Dhū al-Qaʿdah,[^s12.73] a view also mentioned by al-Muḥibb al-Ṭabarī in *al-Aḥkām* and also connected with al-Māwardī, al-Thaʿlabī, al-Rummānī and others. The other view is that it was in Dhū al-Ḥijjah. In a report that al-Bazzāz graded *ḥasan*, ʿAlī was asked what he had been sent with in Dhū al-Ḥijjah, and he answered that he was sent with four things; this is taken as an explicit text for that month. *Zād al-Maʿād* connects the question with *nasīʾ*, the pre-Islamic practice of putting months back and forward, on account of which the pilgrimage might have fallen in Dhū al-Qaʿdah. The author of *al-Nūr* found it unlikely that the Prophet ﷺ would have appointed Abū Bakr over a pilgrimage, and ordered him to perform it, when it fell in Dhū al-Qaʿdah, if the pilgrimage was then obligatory.[^s12.74]
 
 ### The year of his appointment
 
@@ -54,7 +54,7 @@ A report from Abū Hurayrah says that when the Messenger of Allāh ﷺ returned 
 
 ### Whether it discharged the obligation
 
-There are two views on whether this pilgrimage discharged the obligation of the pilgrimage, or whether it was the Farewell Pilgrimage with the Prophet ﷺ that did so. *Zād al-Maʿād* judges the second the sounder.[^s12.74]
+There are two views on whether this pilgrimage discharged the obligation of the pilgrimage, or whether it was the Farewell Pilgrimage with the Prophet ﷺ that did so. *Zād al-Maʿād* judges the second the sounder. The two views turn partly on whether the pilgrimage had been made obligatory before the year of the Farewell Pilgrimage, and partly on the month in which Abū Bakr's pilgrimage fell.[^s12.74]
 
 ## References
 
@@ -67,4 +67,4 @@ There are two views on whether this pilgrimage discharged the obligation of the 
 [^bukh4655]: *Ṣaḥīḥ al-Bukhārī*, no. 4655; the sending of ʿAlī is in the words of Ḥumayd b. ʿAbd al-Raḥmān.
 [^s12.73]: *Subul al-Hudā*, 12:73.
 [^s12.74]: *Subul al-Hudā*, 12:74.
-[^s12.75]: *Subul al-Hudā*, 12:75.
+[^s12.75]: *Subul al-Hudā*, 12:75; the last explanation is quoted from *al-Hady*.

@@ -839,3 +839,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥajjat Abī Bakr al-Ṣiddīq
 - 2026-12-22 · rewrite · S12.74.09 — the page prints «البزّاز» with a «جامع» and a *ḥasan* grading; reading taken: written "al-Bazzāz" as printed, not identified
 - 2026-12-22 · rewrite · S 12:74 — the closing words of al-Nūr's remark («أما على القول بأنه فرض فهذا قريب») repeat the condition they are meant to contrast with; reading taken: only the first part is given
+- 2026-12-22 · verify · S12.74.10 — «وعزى ذلك الماوردي … والثعلبي والرماني» does not show clearly whether these authors ascribe the view or have it ascribed to them; reading taken: "also connected with al-Māwardī" and the others
+- 2026-12-22 · verify · S12.75.03 — the remark from «الهدي» may be a further reason for sending ʿAlī or a support for the "it is said" before it; reading taken: given as a further explanation, attributed to *al-Hady* in the footnote
