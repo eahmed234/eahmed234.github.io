@@ -913,3 +913,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S5.31.13 — the gloss puts al-Rajīʿ three miles from Madīnah, against the narrative (5:30); reading taken: a note does not use it
 - 2026-12-22 · rewrite · S5.30 / K4086 — *Subul* calls ʿĀṣim, Khubayb and their companions «المقتولين بالرجيع», while al-Bukhārī has Khubayb killed after being sold in Makkah; reading taken: the note says they were "lost" in the expedition of al-Rajīʿ and gives al-Bukhārī's account of Khubayb
 - 2026-12-22 · verify · S5.30.11–12 — the purpose («لتسمع به قريش») and the ride to Kurāʿ al-Ghamīm follow the second report without a break; reading taken: both given under Ibn Saʿd's ten horsemen only
+
+## Sariyyat Baṭn Iḍam
+- 2026-12-22 · ledger · S6.190.05 — «قال» after a joint list of sources does not name the speaker; reading taken: no speaker named
+- 2026-12-22 · ledger · S6.190.08 — «لشيء كان بينه وبين» seems to lack a word; reading taken: "something between them"
+- 2026-12-22 · ledger · S6.190.10 — «فانصرف القوم…» turns to the third person with no source named; reading taken: a separate entry, not attributed to the joint report
+- 2026-12-22 · ledger · S6.190.10 / S6.191.11 — «يبين» in the narrative, «يين» in the gharīb; reading taken: each kept as printed
+- 2026-12-22 · ledger · S6.191.03 — «أما ذلك فوقع ثلاث مرات» reads oddly; reading taken: "it happened three times"
