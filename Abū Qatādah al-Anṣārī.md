@@ -8,7 +8,6 @@ tags:
   - ansari
   - khazraj
   - knight
-  - 54-ah
   - unverified
 aliases:
   - Abū Qatādah
@@ -16,67 +15,104 @@ aliases:
   - Abu Qatadah
   - Fāris Rasūlillāh
 kunya: Abū Qatādah
-epithet: Fāris Rasūlillāh (Knight of the Messenger of Allāh)
+epithet: Fāris Rasūlillāh (horseman of the Messenger of Allāh)
 tribe: al-Khazraj
-clan: Banū Salimah
+clan: "[[Banū Salimah]]"
 mother: Kabshah bint Muṭahhar b. Ḥarām
 battles:
   - "[[Ghazwat Uḥud]]"
-  - "[[Ghazwat al-Khandaq]]"
+  - "[[Ghazwat Badr al-Mawʿid]]"
+  - "[[Ghazwat Banī al-Muṣṭaliq]]"
   - "[[Ghazwat Dhī Qarad]]"
   - "[[Ṣulḥ al-Ḥudaybiyah]]"
-  - "[[Ghazwat Khaybar]]"
-  - "[[Fatḥ Makkah]]"
   - "[[Ghazwat Ḥunayn]]"
-  - "[[Ghazwat al-Ṭāʾif]]"
   - "[[Ghazwat Tabūk]]"
-death: 54 AH (674 CE) (or 38 AH / 40 AH in Kufa)
-death_place: Madīnah (or Kufa)
-primary_source: "*al-Iṣābah*, 1:667 (no. 1409); 7:272–274 (no. 10411); *Subul al-Hudā*, 5:95–105"
+death: 54 AH (also reported as 38 or 40 AH)
+death_place: Madīnah or al-Kūfah
+primary_source: "*al-Iṣābah*, no. 10411 (7:272–274)"
 ---
 
 # Abū Qatādah al-Anṣārī (أبو قتادة الحارث بن ربعي الأنصاري)
-*The Knight of the Messenger of Allāh ﷺ — Champion of Dhī Qarad and Vanguard of the Cavalry*
+*The horseman of the Messenger of Allāh ﷺ*
 
-## 1. Lineage & Confederacies
-His predominantly accepted name is **al-Ḥārith**, though some early authorities recorded **al-Nuʿmān** or **ʿAmr** (*al-Iṣābah*, 7:272). He is universally recognized across Islamic history by his *kunyah* **Abū Qatādah** and his celebrated martial title **Fāris Rasūlillāh** (Knight of the Messenger of Allāh ﷺ) (*al-Iṣābah*, 7:272).
+Abū Qatādah al-Anṣārī ﵁ was a Companion of the [[al-Khazraj|Khazraj]], known as the horseman of the Messenger of Allāh ﷺ.[^i7.272] At [[Ghazwat Dhī Qarad|Dhū Qarad]] the Prophet ﷺ named him the best of the horsemen that day.[^musl1807]
 
-His full ancestral chain is **al-Ḥārith b. Ribʿī b. Baldamah b. Khunās b. ʿUbayd b. Ghanam b. Salimah al-Anṣārī al-Khazrajī al-Sulamī** (*al-Iṣābah*, 7:272). His mother was **Kabshah bint Muṭahhar b. Ḥarām b. Sawād b. Ghanam**, connecting him to the noble matriarchal houses of the **[[Banū Salimah]]** clan of the Khazraj (*al-Iṣābah*, 7:272).
+## Name and family
+The well-known view is that his name was al-Ḥārith; [[al-Wāqidī]], Ibn al-Qaddāḥ and Ibn al-Kalbī held that it was al-Nuʿmān, and it is also said to have been ʿAmr. His father was Ribʿī b. Baldamah b. Khunās b. ʿUbayd b. Ghanm b. Salimah al-Anṣārī al-Khazrajī al-Sulamī, and his mother was Kabshah bint Muṭahhar b. Ḥarām b. Sawād b. Ghanm.[^i7.272] His people were [[Banū Salimah]], a clan of the [[al-Anṣār|Anṣār]].[^s5.369] [[Kaʿb b. Mālik]] ﵁ was his cousin.[^bukh4418]
 
-While some scholars claimed he witnessed Badr, the consensus of early historians (including Mūsā b. ʿUqbah and Ibn Isḥāq) confirms that his first campaign was **[[Ghazwat Uḥud]]**, followed by every subsequent major expedition alongside the Prophet ﷺ (*al-Iṣābah*, 7:272).
+## Campaigns
+Whether he was at [[Ghazwat Badr al-Kubrā|Badr]] is disputed, but it is agreed that he was at [[Ghazwat Uḥud|Uḥud]] and in what came after it.[^i7.272] His horse was one of those with the Muslims in the expedition of [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]].[^s4.337] In the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] he attacked Ṣafwān Dhū al-Shuqrah, who carried the polytheists' banner, and victory followed.[^s4.345]
 
-## 2. Key Sīrah Milestones
+### Dhū Qarad
+When raiders drove off the Prophet's ﷺ milch camels, [[Salamah b. al-Akwaʿ]] ﵁ saw the Muslim horsemen coming through the trees: first al-Akhram al-Asadī, then Abū Qatādah, then [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵃.[^musl1807] Al-Akhram, [[Muḥraz b. Naḍlah]] ﵁,[^i5.582] was killed by ʿAbd al-Raḥmān (al-Fazārī), who took his horse; Abū Qatādah overtook ʿAbd al-Raḥmān and killed him with his spear.[^musl1807] [[Ibn Isḥāq]] has Abū Qatādah also kill Ḥabīb b. ʿUyaynah and cover him with his cloak, so that the Muslims who passed the body thought that Abū Qatādah had been killed, until the Prophet ﷺ told them that it was a man Abū Qatādah had slain.[^s5.99][^s5.100] Muḥammad b. ʿUmar and [[Ibn Saʿd]] say that it was al-Miqdād who killed Ḥabīb.[^s5.99]
 
-### The Hero of Ghazwat Dhī Qarad (al-Ghābah) (6 AH)
-Abū Qatādah's most famous operational exploit occurred during **[[Ghazwat Dhī Qarad]]** when the raiders of Ghaṭafān ambushed the milch-camels of the Prophet ﷺ outside Madīnah (*al-Iṣābah*, 7:272; *Subul al-Hudā*, 5:95).
+A longer account relates that before the raid Masʿadah al-Fazārī had taunted him over a horse he had bought, and Abū Qatādah had asked Allāh to let him meet Masʿadah while riding it. During the pursuit they met, dismounted and wrestled, and Abū Qatādah killed him and brought back the milch camels. He had been struck by an arrow; the Prophet ﷺ drew out the head, spat lightly on the wound and laid his palm on it, and it never throbbed or festered.[^s5.99][^s5.100][^s5.101]
 
-As **[[Salamah b. al-Akwaʿ]]** ﵁ harassed the raiders on foot, the Madīnan cavalry galloped into the thickets of al-Ghābah. Abū Qatādah rode directly behind **[[Muḥraz b. Naḍlah]]** ﵁ (*al-Iṣābah*, 5:582). When Muḥraz fell as a martyr, Abū Qatādah charged the enemy commander **ʿAbd al-Raḥmān b. ʿUyaynah** (or Ḥabīb b. ʿUyaynah), struck him with his spear, and slew him on the spot, avenging Muḥraz and throwing the raiders into panic (*al-Iṣābah*, 5:582; 7:273; *Subul al-Hudā*, 5:98).
+The Prophet ﷺ prayed for him: "O Allāh, bless his hair and his skin."[^i7.272] When he returned driving the camels, the Prophet ﷺ said: "May your face prosper, Abū Qatādah! Abū Qatādah is the lord of horsemen."[^s5.101] The next morning he said: "The best of our horsemen today was Abū Qatādah, and the best of our footmen Salamah."[^musl1807]
 
-When the engagement concluded, the Messenger of Allāh ﷺ gazed upon Abū Qatādah and supplicated for him with a miraculous benediction:
-> «أَفْلَحَ وَجْهُكَ! اللَّهُمَّ بَارِكْ لَهُ فِي شَعْرِهِ وَبَشَرِهِ!»
-> *"May your face prosper! O Allāh, bless him in his hair and his skin!"* (*al-Iṣābah*, 7:273).
+### Al-Ḥudaybiyah
+In the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] his companions entered *iḥrām* (the state of pilgrim consecration) and he did not. He saw an onager, rode at it and speared it; his companions refused to help him, but ate of its flesh.[^bukh1821] They then had doubts, being in *iḥrām*. The Prophet ﷺ asked whether any of them had told him or signalled to him to hunt it, and on hearing that none had, told them to eat what was left.[^musl1196] In another report he said: "It is only food that Allāh has fed you."[^musl1196]
 
-As a direct consequence of this prayer, classical biographers record that when Abū Qatādah reached seventy years of age, his visage, hair, and youthful complexion remained as radiant as an eighteen-year-old youth (*al-Iṣābah*, 7:273).
+### Commands in the year 8
+In Shaʿbān of 8 AH he led a raiding party (*sariyyah*) to Khaḍirah, a land of Muḥārib in Najd.[^s6.185][^s6.187] It numbered sixteen men, sent against [[Ghaṭafān]]; the Prophet ﷺ told them to travel by night, lie hidden by day and not to kill women and children, and Abū Qatādah charged his men to fear Allāh and paired them off. They were away fifteen nights and returned with two hundred camels, a thousand sheep and goats, and many captives.[^s6.185][^s6.187] A girl among the captives fell to his share; the Prophet ﷺ asked him to give her up, and he did so, and she was given to Maḥmiyah b. Jazʾ al-Zubaydī.[^s6.187] *Al-ʿUyūn* treats this expedition as distinct from that of ʿAbdullāh b. Abī Ḥadrad, while Muḥammad b. ʿUmar makes them one.[^s6.187]
 
-The Prophet ﷺ then made his historic proclamation before the entire army:
-> «خَيْرُ فُرْسَانِنَا اليَوْمَ أَبُو قَتَادَةَ، وَخَيْرُ رَجَّالَتِنَا سَلَمَةُ»
-> *"The best of our cavalrymen today is Abū Qatādah, and the best of our infantrymen is [[Salamah b. al-Akwaʿ]]!"* (*al-Iṣābah*, 7:272; *Subul al-Hudā*, 5:99).
+At the beginning of Ramaḍān, before the [[Fatḥ Makkah|conquest of Makkah]], the Prophet ﷺ sent him with eight men to [[Sariyyat Baṭn Iḍam|Baṭn Iḍam]], so that it would be thought that he was heading there.[^s6.190] On the way Muḥallim b. Jaththāmah, one of the party, killed ʿĀmir b. al-Aḍbaṭ, who had greeted them with the greeting of Islam, and a verse of [[Sūrat al-Nisāʾ]] (4:94) came down concerning them. The party met no enemy force and rejoined the Prophet ﷺ at al-Suqyā.[^s6.190]
 
-### Heroism at Ghazwat Ḥunayn (8 AH)
-At **[[Ghazwat Ḥunayn]]**, when the ambush momentarily shattered the front line, Abū Qatādah saw an armored polytheist warrior wrestling a Muslim to the ground. Abū Qatādah struck the enemy from behind, severing his shoulder sinews. The warrior turned and crushed Abū Qatādah with an embrace so fierce Abū Qatādah scented the fragrance of death, until the polytheist collapsed from blood loss. 
+### Ḥunayn
+At [[Ghazwat Ḥunayn|Ḥunayn]], when the Muslims were thrown back, Abū Qatādah saw a polytheist overpowering a Muslim and struck him from behind, cutting through his coat of mail. The man turned and gripped him so hard that he felt the smell of death, until death overtook the man and he let go.[^bukh4321] Afterwards the Prophet ﷺ said that whoever had proof that he had killed a man should have his spoils (*salab*). Abū Qatādah stood to ask who would testify for him, and when he told the Prophet ﷺ the story, a man said that he had spoken the truth and that the spoils were with him, and asked that Abū Qatādah be compensated in their place. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ objected that the Prophet ﷺ would not take the spoils due to one of the lions of Allāh, who fought for Allāh and His Messenger, and give them to the other man. The Prophet ﷺ agreed and had them handed over. With them Abū Qatādah bought an orchard among Banū Salimah, the first property he acquired in Islam.[^bukh4321][^musl1751] In one account he sold the arms to [[Ḥāṭib b. Abī Baltaʿah]] ﵁ for seven *ūqiyyah*.[^s5.337]
 
-When the Prophet ﷺ declared that whoever slew an enemy combatant was entitled to his personal equipment (*salab*), [[Abū Bakr al-Ṣiddīq]] ﵁ intervened when another man attempted to claim the armor, asserting: *«No, by Allāh! The Messenger of Allāh ﷺ shall never pass over a lion from the lions of Allāh who fights for Allāh and His Messenger, to give his spoils to you!»* The Prophet ﷺ affirmed Abū Bakr and awarded the heavy chainmail and weapons to Abū Qatādah (*al-Iṣābah*, 7:273).
+In a report from Anas it is [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ who makes the objection; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds it more likely that it was Abū Bakr, as Abū Qatādah, to whom the story belongs, reported.[^s5.337]
 
-## 3. Caliphate & Civil Wars
-Abū Qatādah was among the most steadfast partisans of **[[ʿAlī b. Abī Ṭālib]]** ﵁. He fought under ʿAlī's banner at the Battle of the Camel, the Battle of Ṣiffīn, and the Battle of al-Nahrawān against the Khawārij (*al-Iṣābah*, 7:273). ʿAlī appointed him as governor over Makkah for a period during his caliphate (*al-Iṣābah*, 7:273).
+### Al-Fuls and Tabūk
+On the expedition to [[Sariyyat al-Fuls|al-Fuls]], [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ put him in charge of the captives.[^s6.218]
 
-He narrated numerous traditions recorded in *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*, transmitted through figures such as Anas b. Mālik, Saʿīd b. al-Musayyib, ʿAṭāʾ b. Yasār, and his son ʿAbdullāh (*al-Iṣābah*, 7:273).
+On the return from [[Ghazwat Tabūk|Tabūk]], according to a report of Muḥammad b. ʿUmar and Abū Nuʿaym, the Prophet ﷺ dozed on his mount at night and Abū Qatādah propped him up, and the Prophet ﷺ said: "May Allāh protect you as you protected His Messenger."[^s5.464] Muslim has a long account of such a night journey, without naming the expedition. Abū Qatādah propped the Prophet ﷺ three times, and the Prophet ﷺ said: "May Allāh guard you for your having guarded His Prophet." The travellers then slept past the dawn prayer. After making *wuḍūʾ* from Abū Qatādah's vessel, the Prophet ﷺ told him to keep it, for there would be news of it. When the people later complained of thirst, the Prophet ﷺ poured from it while Abū Qatādah gave them to drink. Abū Qatādah would not drink before him, and he said: "The one who gives the people to drink is the last of them to drink."[^musl681]
 
-## 4. Death & Burial
-Historians differ regarding the date and location of his passing:
-1. Some authorities record that he died in **Kufa** during the Caliphate of [[ʿAlī b. Abī Ṭālib]] ﵁ around **38–40 AH**, and that ʿAlī personally led the funeral prayer over him, pronouncing seven Takbīrs (*al-Iṣābah*, 7:274).
-2. The predominant majority record that he returned to **Madīnah** and passed away in **54 AH** (674 CE) during the reign of Muʿāwiyah (*al-Iṣābah*, 7:274). He was buried in **[[Jannat al-Baqīʿ]]**.
+When speaking to Kaʿb b. Mālik had been forbidden after Tabūk, Kaʿb climbed the wall of Abū Qatādah's orchard, but Abū Qatādah did not return his greeting. Asked by Allāh whether he did not know that Kaʿb loved Allāh and His Messenger, he was silent, and when pressed said only: "Allāh and His Messenger know best."[^bukh4418][^s5.481]
 
-## 5. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1, p. 667 (biography no. 1409); vol. 7, pp. 272–274 (biography no. 10411).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 5, pp. 95–105 (*al-Bāb al-Thālith wal-ʿIshrūn fī Ghazwat Dhī Qarad*).
+## Narration
+He narrated from the Prophet ﷺ and from [[Muʿādh b. Jabal|Muʿādh]] and ʿUmar ﵄. Those who narrated from him include his sons Thābit and ʿAbdullāh, his *mawlā* Abū Muḥammad Nāfiʿ, [[Anas b. Mālik|Anas]], Jābir, ʿAbdullāh b. Rabāḥ, Saʿīd b. Kaʿb b. Mālik and ʿAṭāʾ b. Yasār.[^i7.273] [[Abū Saʿīd al-Khudrī]] ﵁ called him "one better than me".[^i7.273] In one chain he is the unnamed man from whom Abū Saʿīd reported that the Prophet ﷺ told [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, at the digging of the trench, that a transgressing party would kill him.[^musl2915]
+
+## After the Prophet's ﷺ death
+When the detachments of [[Khālid b. al-Walīd]] ﵁ at al-Buṭāḥ took Mālik b. Nuwayrah and his companions captive, Abū Qatādah testified that they had performed the prayer, while others denied it. It is said that the captives were then killed because a call of Khālid's to keep them warm was taken as an order to kill them. Abū Qatādah remonstrated with Khālid and then complained of him to Abū Bakr. ʿUmar urged Abū Bakr to remove Khālid, and Abū Bakr refused.[^b9.462]
+
+He was with ʿAlī in his battles,[^i7.274] and according to Khalīfah he was for a time put in charge of [[Makkah al-Mukarramah|Makkah]], before [[Qutham b. al-ʿAbbās]].[^i7.274]
+
+## Disputes
+**Badr.** [[Mūsā b. ʿUqbah]] and Ibn Isḥāq do not name him among those at Badr,[^i7.272] and Ibn Saʿd counts him from Uḥud on, while Abū Aḥmad al-Ḥākim records that it is said he fought at Badr.[^i7.273] In a report he guarded the Prophet ﷺ on the night of Badr; Ibn Ḥajar considers the mention of Badr there a mistake, since Abū Qatādah was not at it.[^i7.273]
+
+**Death.** One account is that he died at al-Kūfah in the caliphate of ʿAlī; it is said that six *takbīr*s were said over him, with the remark that he had fought at Badr. The people of al-Kūfah put his death there in 38 AH, and al-Ḥasan b. ʿUthmān in 40 AH. Al-Wāqidī says that he died at [[al-Madīnah al-Munawwarah|Madīnah]] in 54 AH aged seventy-two, or, as is also said, seventy, and that he knew of no disagreement on this among his scholars. Al-Bukhārī counts him among those who died between 50 and 60 AH and relates that [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah's]] governor of Madīnah, Marwān, sent for him to show him the places where the Prophet ﷺ and his Companions had stood. Ibn Ḥajar also takes a report of an exchange between Muʿāwiyah and Abū Qatādah at Madīnah as a sign that he died late.[^i7.274] Another report gives his age at death as seventy and says that he looked like a boy of fifteen.[^s5.101]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*
+
+[^i7.272]: *al-Iṣābah*, no. 10411 (7:272).
+[^i7.273]: *al-Iṣābah*, no. 10411 (7:273).
+[^i7.274]: *al-Iṣābah*, no. 10411 (7:274).
+[^i5.582]: *al-Iṣābah*, no. 7762 (5:582).
+[^bukh1821]: *Ṣaḥīḥ al-Bukhārī*, no. 1821.
+[^bukh4321]: *Ṣaḥīḥ al-Bukhārī*, no. 4321.
+[^bukh4418]: *Ṣaḥīḥ al-Bukhārī*, no. 4418.
+[^musl681]: *Ṣaḥīḥ Muslim*, no. 681.
+[^musl1196]: *Ṣaḥīḥ Muslim*, no. 1196.
+[^musl1751]: *Ṣaḥīḥ Muslim*, no. 1751.
+[^musl1807]: *Ṣaḥīḥ Muslim*, no. 1807.
+[^musl2915]: *Ṣaḥīḥ Muslim*, no. 2915.
+[^s4.337]: *Subul al-Hudā*, 4:337.
+[^s4.345]: *Subul al-Hudā*, 4:345.
+[^s5.99]: *Subul al-Hudā*, 5:99.
+[^s5.100]: *Subul al-Hudā*, 5:100.
+[^s5.101]: *Subul al-Hudā*, 5:101.
+[^s5.337]: *Subul al-Hudā*, 5:337.
+[^s5.369]: *Subul al-Hudā*, 5:369.
+[^s5.464]: *Subul al-Hudā*, 5:464.
+[^s5.481]: *Subul al-Hudā*, 5:481.
+[^s6.185]: *Subul al-Hudā*, 6:185.
+[^s6.187]: *Subul al-Hudā*, 6:187.
+[^s6.190]: *Subul al-Hudā*, 6:190.
+[^s6.218]: *Subul al-Hudā*, 6:218.
+[^b9.462]: *al-Bidāyah*, 9:462.

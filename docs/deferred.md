@@ -1400,3 +1400,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.171.03 — whether «استشهد يوم بئر معونة» is still Saʿd b. ʿAbd al-Ḥamīd's words; reading taken: entered separately, no speaker named (I6.171.04)
 - 2026-12-23 · ledger · I6.172.04 — nothing follows «قال:» after Ibn Mandah's chain through al-Suddī; reading taken: only that the story was brought out by that way
 - 2026-12-23 · verify · S6.59 — whether «فذلك قول رسول الله: أعنق ليموت» is still Muḥammad b. ʿUmar's words or the author's; reading taken: kept within al-Wāqidī's account
+
+## Abū Qatādah al-Anṣārī
+- 2026-12-23 · ledger · I7.274.02 — who said six *takbīr*s over him and "he was a Badrī" (ʿAlī is the last person named); reading taken: no speaker named
+- 2026-12-23 · ledger · I7.274.04 — who put him over Makkah in Khalīfah's words (ʿAlī by context); reading taken: "he was for a time put in charge of Makkah", no one named as appointing him

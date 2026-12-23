@@ -399,7 +399,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Mālik b. ʿAwf al-Naṣrī]] ﵁ — *Supreme commander of Hawāzin at Ḥunayn who embraced Islam, received 100 camels, and besieged Thaqīf*
 
 ### Knights & Champions of Dhī Qarad
-- [[Abū Qatādah al-Anṣārī]] ﵁ — *Fāris Rasūlillāh ﷺ, supreme cavalry champion, and slayer of ʿAbd al-Raḥmān b. ʿUyaynah*
+- [[Abū Qatādah al-Anṣārī]] ﵁ — *Fāris Rasūlillāh ﷺ, horseman of the Messenger of Allāh at Dhū Qarad*
 - [[Muḥraz b. Naḍlah]] ﵁ — *al-Akhram; Badri champion and sole martyr of Dhī Qarad who chose martyrdom over safety*
 
 ### Companions & Sentry of Dhāt al-Riqāʿ
