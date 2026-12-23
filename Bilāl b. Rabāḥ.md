@@ -71,13 +71,13 @@ In the [[al-Muʾākhāh|pairing of brothers]] before the [[al-Hijrah ilā al-Mad
 
 ## The call to prayer
 
-ʿUmar proposed sending a man to call to the prayer, and the Prophet ﷺ said, "Bilāl, rise and call to the prayer."[^bukh604] The words of this early call are said to have been *al-ṣalātu jāmiʿah*, and to have preceded the dream in which ʿAbdullāh b. Zayd was shown the adhān.[^s3.358] The Prophet ﷺ told ʿAbdullāh to teach the words to Bilāl, whose voice carried further than his own. As Bilāl called them, ʿUmar heard and came out dragging his cloak.[^s3.352] Bilāl was ordered to say the phrases of the adhān in pairs and those of the *iqāmah* singly.[^bukh603] Some have suggested that he was singled out for the adhān as a reward for saying "One, One" under torture.[^s3.361]
+ʿUmar proposed sending a man to call to the prayer, and the Prophet ﷺ said, "Bilāl, rise and call to the prayer."[^bukh604] This first call is held to have been a summons other than the adhān, apparently made before the dream in which ʿAbdullāh b. Zayd was shown the adhān; a *mursal* report gives its words as *al-ṣalātu jāmiʿah*.[^s3.358] The Prophet ﷺ told ʿAbdullāh to teach the words to Bilāl, whose voice carried further than his own. As Bilāl called them, ʿUmar heard and came out dragging his cloak.[^s3.352] Bilāl was ordered to say the phrases of the adhān in pairs and those of the *iqāmah* singly.[^bukh603] Some have suggested that he was singled out for the adhān as a reward for saying "One, One" under torture.[^s3.361]
 
 The Prophet ﷺ had two muʾadhdhins, Bilāl and Ibn Umm Maktūm.[^musl380] He told the people, "Bilāl gives the call while it is still night, so eat and drink until Ibn Umm Maktūm gives the call."[^bukh622] Bilāl gave that call before dawn and then waited in supplication and the like.[^musl1092b] Once on a journey, after Ziyād al-Ṣudāʾī had given the dawn call, the Prophet ﷺ stopped Bilāl from giving the *iqāmah*, since "the man of Ṣudāʾ gave the adhān, so he gives the *iqāmah*".[^s6.350]
 
 ## Service to the Prophet ﷺ
 
-Bilāl kept close to the Prophet ﷺ[^i1.455] and was his treasurer.[^i1.455] He weighed out an *ūqiyyah* for [[Jābir b. ʿAbdillāh|Jābir]] at the Prophet's ﷺ order, letting the scale tip in his favour.[^bukh2097] A woman's question about spending charity on her husband and orphans was put to the Prophet ﷺ through him.[^bukh1466] When [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ married [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, the Prophet ﷺ sent Bilāl to buy perfume,[^s11.40] and had him prepare the wedding meal and invite the [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]].[^s11.42]
+Bilāl kept close to the Prophet ﷺ[^i1.455] and was his treasurer.[^i1.455] He stood guard over him at Wādī al-Qurā.[^s11.398] He weighed out an *ūqiyyah* for [[Jābir b. ʿAbdillāh|Jābir]] at the Prophet's ﷺ order, letting the scale tip in his favour.[^bukh2097] A woman's question about spending charity on her husband and orphans was put to the Prophet ﷺ through him.[^bukh1466] When [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ married [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, the Prophet ﷺ sent Bilāl to buy perfume,[^s11.40] and had him prepare the wedding meal and invite the [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]].[^s11.42]
 
 He looked after delegations and visitors. He distributed gifts to the riders of Bajīlah, beginning with the Aḥmasīs,[^s6.261] fed and rewarded a party of Banū Thaʿlabah in year 8,[^s6.295] entertained the delegation of Tujīb and gave them larger gifts than usual,[^s6.285] and brought the delegation of Muḥārib their morning and evening meals.[^s6.409] In the story of Ruʿyah al-Suḥaymī, the Prophet ﷺ told him to go out with Ruʿyah, ask "Is this your father?" and, if the answer was yes, hand him over.[^s6.242] Al-Ḥārith b. Ḥassān saw him standing before the Prophet ﷺ girt with a sword, near a fluttering black banner.[^s6.318]
 
@@ -91,13 +91,13 @@ He is listed among those present at [[Ghazwat Badr al-Kubrā|Badr]].[^s4.93] [[�
 
 ### From Uḥud to Khaybar
 
-At [[Ghazwat Uḥud|Uḥud]] Bilāl gave the adhān and the *iqāmah* within sight of the polytheists, and the Prophet ﷺ led the dawn prayer.[^s4.189] The next day, at [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], he called the adhān and was ordered to proclaim that only those who had fought the day before should go out in pursuit of the enemy.[^s4.308] At [[Ghazwat Dhī Amr|Dhū Amr]] a man named Jabbār became Muslim and was attached to Bilāl.[^s4.176] During the siege of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] he called the dawn adhān and pitched the Prophet's ﷺ domed tent.[^s4.322] On the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] he rode the she-camel al-Qaṣwāʾ in a race, which she won.[^s4.353] At [[Ghazwat Dhī Qarad|Dhū Qarad]] he slaughtered one of the recovered camels and roasted its hump and liver for the Prophet ﷺ.[^s5.102] For [[Sariyyat Dūmat al-Jandal|the expedition to Dūmat al-Jandal]] he handed the banner to ʿAbd al-Raḥmān b. ʿAwf at the Prophet's ﷺ order.[^s6.94]
+At [[Ghazwat Uḥud|Uḥud]] Bilāl gave the adhān and the *iqāmah* while the Muslims could see the polytheists, and the Prophet ﷺ led the dawn prayer.[^s4.189] The next morning he gave the dawn adhān, and after the prayer the Prophet ﷺ had him proclaim that only those who had fought the day before should go out [[Ghazwat Ḥamrāʾ al-Asad|in pursuit of the enemy]].[^s4.308] At [[Ghazwat Dhī Amr|Dhū Amr]] a man named Jabbār became Muslim and was attached to Bilāl.[^s4.176] During the siege of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] he called the dawn adhān and pitched the Prophet's ﷺ domed tent.[^s4.322] On the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] he rode the she-camel al-Qaṣwāʾ in a race, which she won.[^s4.353] At [[Ghazwat Dhī Qarad|Dhū Qarad]] he slaughtered one of the recovered camels and roasted its hump and liver for the Prophet ﷺ.[^s5.102] For [[Sariyyat Dūmat al-Jandal|the expedition to Dūmat al-Jandal]] he handed the banner to ʿAbd al-Raḥmān b. ʿAwf at the Prophet's ﷺ order.[^s6.94]
 
 At [[Ghazwat Khaybar|Khaybar]] he announced that anyone with a weak or unruly mount should turn back,[^s5.117] and called out three times that Paradise is not lawful for the disobedient.[^s5.117] On a night march he undertook to watch for the dawn, but after praying he leaned against his camel and fell asleep. When the Prophet ﷺ woke and asked him about it, he said, "What seized my soul seized yours," and the Prophet ﷺ agreed. He then had Bilāl give the *iqāmah*.[^s5.149][^s5.150] Bilāl brought [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] and her cousin from the captured fortress, taking them past their slain, and the Prophet ﷺ rebuked him: "Was mercy stripped from your heart?"[^i8.210] At Ṣafiyyah's wedding feast he spread the leather mats for dates, dried curd and clarified butter.[^bukh4213]
 
 ### ʿUmrat al-Qaḍāʾ and the Conquest
 
-In [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ entered the Kaʿbah, and at his order Bilāl gave the dawn adhān from its roof. [[ʿIkrimah b. Abī Jahl]], [[Ṣafwān b. Umayyah]] and Khālid b. Asīd, who became Muslims later, spoke against it.[^s5.193]
+In one report of [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ entered the Kaʿbah, and at his order Bilāl gave the dawn adhān from its roof; [[ʿIkrimah b. Abī Jahl]], [[Ṣafwān b. Umayyah]] and Khālid b. Asīd, who became Muslims later, spoke against it. Ibn Abī Awfā ﵁, however, said that the Prophet ﷺ did not enter the Kaʿbah during that ʿUmrah.[^s5.193]
 
 At the [[Fatḥ Makkah|Conquest of Makkah]] the Prophet ﷺ sent him to [[ʿUthmān b. Ṭalḥah]] for the key of the Kaʿbah.[^s5.237] Bilāl entered the Kaʿbah with the Prophet ﷺ, [[Usāmah b. Zayd]] and ʿUthmān, and later told [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] that the Prophet ﷺ had prayed inside between the two pillars.[^musl1329] At noon the Prophet ﷺ ordered him to call the adhān on top of the Kaʿbah, to vex the polytheists, while [[Quraysh]] were on the mountain tops.[^s5.248] Some of them scorned "this black man" and "the slave of Banū Jumaḥ". Jibrīl told the Prophet ﷺ, who informed them that he knew what they had said.[^s5.249]
 
@@ -125,11 +125,11 @@ In the final illness Bilāl came to announce the prayer, and the Prophet ﷺ ord
 
 Bilāl gave up the adhān when the Prophet ﷺ died. A report that he called it for Abū Bakr during his caliphate is not sound.[^b10.103] He went out to al-Shām on jihād.[^b10.103] When ʿUmar came to al-Jābiyah, Bilāl gave the adhān before him for the noon prayer, and the people broke into loud weeping.[^b10.103] It is said that he also visited Madīnah and gave the adhān there, to great weeping.[^b10.103]
 
-In a report of Ibn ʿAsākir with a good chain, Bilāl, while at Dārayyā, saw the Prophet ﷺ in a dream asking why he did not visit him. He went to Madīnah and wept at the grave. At the request of al-Ḥasan and al-Ḥusayn he gave the adhān from the roof of the mosque, and no day saw more weeping in Madīnah after the Prophet's ﷺ death.[^s12.359]
+In a report of Ibn ʿAsākir with a good chain, Bilāl, while at Dārayyā, saw the Prophet ﷺ in a dream asking why he did not visit him. He went to Madīnah and wept at the grave. At the request of [[al-Ḥasan b. ʿAlī|al-Ḥasan]] and [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] he gave the adhān from the roof of the mosque, and no day saw more weeping in Madīnah after the Prophet's ﷺ death.[^s12.359]
 
 ## Death
 
-Bilāl died in al-Shām in the time of ʿUmar.[^i1.456] Ibn Bukayr places his death in the plague of ʿAmwās, in the year 18;[^b10.104] ʿAmr b. ʿAlī, [[Ibn Isḥāq]] and others give the year 20.[^i1.456][^b10.104] Al-Wāqidī says that he was sixty-odd and was buried at Bāb al-Ṣaghīr in Damascus.[^b10.104]
+Bilāl died in al-Shām in the time of ʿUmar.[^i1.456] Ibn Bukayr places his death at Damascus in the plague of ʿAmwās, in the year 18;[^b10.104] ʿAmr b. ʿAlī, [[Ibn Isḥāq]] and others give the year 20.[^i1.456][^b10.104] Al-Wāqidī says that he was sixty-odd and was buried at Bāb al-Ṣaghīr in Damascus.[^b10.104]
 
 His place of death and burial is disputed. Other reports say that he died at Dārayyā,[^i1.456] that he was buried there or at Bāb Kaysān,[^b10.104] that he was buried or died at Ḥalab,[^i1.456][^b10.104] or that he died at Madīnah.[^s11.415] [[Ibn Kathīr]] considers Damascus the sounder.[^b10.104] Al-Nawawī calls Madīnah a mistake and states that the majority place him at Bāb al-Ṣaghīr; the man who died at Ḥalab is held to have been his brother Khālid.[^s11.415]
 
@@ -181,7 +181,7 @@ His place of death and burial is disputed. Other reports say that he died at Dā
 [^s2.362]: *Subul al-Hudā*, 2:362.
 [^s3.90]: *Subul al-Hudā*, 3:90.
 [^s3.352]: *Subul al-Hudā*, 3:352.
-[^s3.358]: *Subul al-Hudā*, 3:358, from al-Ḥāfiẓ Ibn Ḥajar.
+[^s3.358]: *Subul al-Hudā*, 3:358, from al-Nawawī and al-Ḥāfiẓ Ibn Ḥajar; the words from Saʿīd b. al-Musayyab.
 [^s3.361]: *Subul al-Hudā*, 3:361.
 [^s3.363]: *Subul al-Hudā*, 3:363, from Abū Yaʿlā, from Zayd b. Ḥārithah.
 [^s3.366]: *Subul al-Hudā*, 3:366.
@@ -197,7 +197,7 @@ His place of death and burial is disputed. Other reports say that he died at Dā
 [^s5.117]: *Subul al-Hudā*, 5:117, from al-Ḥārith b. Abī Usāmah and al-Bayhaqī.
 [^s5.149]: *Subul al-Hudā*, 5:149.
 [^s5.150]: *Subul al-Hudā*, 5:150.
-[^s5.193]: *Subul al-Hudā*, 5:193, from al-Bayhaqī, by way of Muḥammad b. ʿUmar.
+[^s5.193]: *Subul al-Hudā*, 5:193, from al-Bayhaqī, by way of Muḥammad b. ʿUmar; Ibn Abī Awfā's words from al-Bukhārī.
 [^s5.237]: *Subul al-Hudā*, 5:237.
 [^s5.248]: *Subul al-Hudā*, 5:248, from Abū Yaʿlā, Ibn Hishām and others.
 [^s5.249]: *Subul al-Hudā*, 5:249.
@@ -220,6 +220,7 @@ His place of death and burial is disputed. Other reports say that he died at Dā
 [^s11.40]: *Subul al-Hudā*, 11:40.
 [^s11.42]: *Subul al-Hudā*, 11:42.
 [^s11.253]: *Subul al-Hudā*, 11:253.
+[^s11.398]: *Subul al-Hudā*, 11:398.
 [^s11.415]: *Subul al-Hudā*, 11:415.
 [^s12.316]: *Subul al-Hudā*, 12:316.
 [^s12.335]: *Subul al-Hudā*, 12:335, from Ibn Saʿd and al-Bayhaqī.
