@@ -1665,6 +1665,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.492.14 — the elegy is ascribed to Ḥassān but its line says "after Ḥassān"; reading taken: both as printed
 - 2026-12-23 · verify · S5.139.43 — the print says ʿUmar expelled "the Jews of Khaybar", in the section on the lands of Fadak; reading taken: the Jews of Khaybar were expelled and the land valued is that of Fadak, as in Ghazwat Khaybar
 - 2026-12-23 · verify · S11.334.01 — «وعاش بعدهم» does not restate whom he outlived; reading taken: "other leading reciters", no names
+- 2026-12-23 · fix · M 1097 — ledger has no entry for Muslim's interval («كم كان قدر ما بينهما؟ قال: خمسين آية», between the meal and the prayer); reading taken: given as "in another report" beside al-Bukhārī's "between the call and the meal"
 - 2026-12-23 · ledger · S11.382.01 — «البخاري» is printed for al-Najjārī; reading taken: nisbah left out of the rendering
 - 2026-12-23 · ledger · S11.383.02 — «فإني لو أضع القلم على أذني» is garbled; reading taken: "I had the pen at my ear", not to be quoted
 - 2026-12-23 · ledger · S11.383.05 — the death years on 11:383 (56 in one sentence; 54, 53, 55 … 40, 45, 41, 43 in another) disagree with each other and with I 2:492; reading taken: each as printed, the majority view 45 (I2.492.11, B11.171.01) to lead

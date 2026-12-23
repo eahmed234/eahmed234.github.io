@@ -27,7 +27,6 @@ role:
 battles:
   - "[[Ghazwat al-Khandaq|al-Khandaq]]"
   - "[[Ghazwat Khaybar|Khaybar]]"
-  - "[[Ghazwat Ḥunayn|Ḥunayn]]"
   - "[[Ghazwat Tabūk|Tabūk]]"
 death_hijri: "45 (the view of most); other years are reported"
 death_place: "[[al-Madīnah al-Munawwarah|al-Madīnah]]"
@@ -56,7 +55,7 @@ The Prophet ﷺ ordered him to learn the writing of the Jews, saying that he did
 
 The Prophet ﷺ was dictating to him the verse "Not equal are those who sit among the believers" when [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁, who was blind, came and said that he would fight if he could. Allāh then sent down revelation to the Prophet ﷺ while his thigh lay on Zayd's, and it grew so heavy that Zayd feared it would crush his thigh. When it lifted, there had come down "except those with a disability" (4:95).[^bukh4592] In another report Zayd had the pen at his ear when they were ordered to fight, and a blind man came and asked how he was to follow the Prophet ﷺ; there then came down "There is no blame on the blind" (al-Nūr 24:61).[^s11.383]
 
-Zayd also reported that he recited Sūrat al-Najm to the Prophet ﷺ, who did not prostrate in it,[^bukh1073] and that he ate the pre-dawn meal with him before the prayer, with an interval of about fifty verses between the call and the meal.[^bukh1921][^musl1097]
+Zayd also reported that he recited Sūrat al-Najm to the Prophet ﷺ, who did not prostrate in it,[^bukh1073] and that he ate the pre-dawn meal with him before the prayer, with an interval of about fifty verses between the call and the meal;[^bukh1921] in another report the fifty verses lie between the meal and rising to the prayer.[^musl1097]
 
 ## Campaigns
 
