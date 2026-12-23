@@ -366,7 +366,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Sinān b. Abī Sinān al-Asadī]] ﵁ — *Badri veteran and the very first Companion to swear allegiance beneath the tree at Bayʿat al-Riḍwān*
 - [[Abū Baṣīr (ʿUtbah b. Usayd)]] ﵁ — *Hero of the coastal outpost at al-ʿĪṣ and striker of the Red Sea blockade*
 - [[Abū Jandal b. Suhayl]] ﵁ — *The bound believer of al-Ḥudaybiyah and commander of the believers at al-ʿĪṣ*
-- [[Salamah b. al-Akwaʿ]] ﵁ — *Hero of the three pledges beneath the tree and swift knight of Dhī Qarad*
+- [[Salamah b. al-Akwaʿ]] ﵁ — *Who pledged three times beneath the tree and pursued the raiders on foot at Dhū Qarad*
 - [[Khirāsh b. Umayyah]] ﵁ — *First envoy dispatched to Makkah at al-Ḥudaybiyah and barber of the Prophet ﷺ*
 - [[Maʿqil b. Yasār]] ﵁ — *Guardian who held the tree branch during Bayʿat al-Riḍwān and builder of Nahr Maʿqil*
 - [[Budayl b. Warqāʾ al-Khuzāʿī]] ﵁ — *Chieftain of Khuzāʿah, repository of prophetic counsel, and diplomatic intermediary*

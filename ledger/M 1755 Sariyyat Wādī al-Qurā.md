@@ -2,7 +2,7 @@
 
 - pages read: M 1755 in full (3:1375–1376), with the editors' notes.
 - taḥqīq: the editors' notes are glosses of words; not ledgered.
-- feeds: Sariyyat Wādī al-Qurā
+- feeds: Sariyyat Wādī al-Qurā; Salamah b. al-Akwaʿ
 - skipped: the isnād; the gloss of *qashʿ* inside the report.
 - unsettled: none. (The report names neither Wādī al-Qurā nor Zayd b. Ḥārithah; it is quoted at S 6:92, chapter 25, on Abū Bakr's expedition.)
 
