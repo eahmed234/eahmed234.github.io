@@ -66,7 +66,7 @@ Budayl also had a letter from the Prophet ﷺ, in the handwriting of [[ʿAlī b.
 
 ## Children
 
-- ʿAbdullāh, who was killed at Ṣiffīn.[^i1.408] He and his brother ʿAbd al-Raḥmān are said by al-Kalbī to have been the Prophet's ﷺ two messengers to Yemen, and both were at Ṣiffīn. ʿAbdullāh became Muslim with his father before the Conquest.[^s11.363]
+- ʿAbdullāh, who was killed at Ṣiffīn.[^i1.408] He and his brother ʿAbd al-Raḥmān are said by al-Kalbī to have been the Prophet's ﷺ two messengers to Yemen, and both were at Ṣiffīn. ʿAbdullāh is said to have become Muslim with his father before the Conquest,[^s11.363] though Budayl's own Islam is also placed on the day of the Conquest.[^i1.409]
 - Nāfiʿ, named among those killed at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^s6.63]
 - Abū ʿAmr, one of the four who commanded the party that went from Egypt against [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^b10.271]
 - Salamah, to whom he entrusted the Prophet's ﷺ letter.[^i1.409][^i1.410]
