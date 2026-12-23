@@ -1304,3 +1304,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B12.237.01 — death in 74 (the firmer for Ibn Kathīr) against 73 (the majority, I4.161.08); reading taken: a two-sided khilāf, each verdict with its holder
 - 2026-12-23 · ledger · K966.01 — the report of the spear wound does not say that he died of it; reading taken: the wound only, no cause of death stated
 - 2026-12-23 · rewrite · I4.156.04 — al-Wāqidī's «مات سنة أربع وثمانين» does not fit the other death years; reading taken: left out of the note
+- 2026-12-23 · fix · B 12:236 — Mālik's figure for his age is printed «ستا وثمانين», against «سبعا وثمانين» from Mālik at I 4:161; reading taken: note unchanged (eighty-seven, cited to I 4:161)

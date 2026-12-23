@@ -50,7 +50,7 @@ He would become angry when it was said that he had emigrated before his father. 
 
 As an unmarried youth he used to sleep in the [[al-Masjid al-Nabawī|mosque]]. People who saw dreams would relate them to the Prophet ﷺ, and Ibn ʿUmar wished to have one to relate. He dreamt that two angels took him to the Fire, which was lined round like a well and had two posts like a well's, and in it were people he recognised. He sought refuge in Allāh from the Fire, and another angel met them and told him that he would not be frightened. He told [[Ḥafṣah bint ʿUmar|Ḥafṣah]], who related it to the Prophet ﷺ, and he said: "What an excellent man ʿAbdullāh is, if only he would pray at night." After that ʿAbdullāh slept only a little of the night.[^bukh3738][^bukh3739][^musl2479]
 
-He also saw in his sleep a piece of *istabraq*, a thick silk brocade,[^musl2478b] in his hand, which flew with him to whatever place in Paradise he wished; when Ḥafṣah related this, the Prophet ﷺ said: "I see ʿAbdullāh as a righteous man."[^musl2478]
+He also saw in his sleep that in his hand was a piece of *istabraq*, a thick silk brocade,[^musl2478b] which flew to whatever place in Paradise he wished; when Ḥafṣah related this, the Prophet ﷺ said: "I see ʿAbdullāh as a righteous man."[^musl2478]
 
 The Prophet ﷺ once took him by the shoulder and said: "Be in this world as though you were a stranger or a passer-by." Ibn ʿUmar used to say: "When you reach evening, do not wait for morning, and when you reach morning, do not wait for evening; take from your health for your sickness, and from your life for your death."[^bukh6416]
 
@@ -116,7 +116,7 @@ He died at Makkah.[^b12.237] Saʿīd b. Jubayr was with him at Minā when the po
 
 **The two pledges.** The reason he pledged before his father is differently reported.[^s5.75] One reconciliation is that ʿUmar, having sent him for the horse, also told him to see why the people had gathered, and that he pledged, brought the horse, and pledged again when his father did.[^s5.75]
 
-**His death.** Ḍamrah b. Rabīʿah gave the year as 72 or 73, and once affirmed 73, as did Abū Nuʿaym, Yaḥyā b. Bukayr and the majority; some added that it was in Dhū al-Ḥijjah. Al-Fallās once said 74, which Khalīfah, Saʿīd b. Jubayr and Ibn Zabr affirmed.[^i4.161] [[Ibn Kathīr]] considers 74 the firmer date over 73.[^b12.237] His age is given as eighty-seven by Mālik and as eighty-four by others, the former being called the firmer;[^i4.161] eighty-four is also the age in an account that places his death at the end of the year, after the Ḥajj.[^b12.237]
+**His death.** Ḍamrah b. Rabīʿah gave the year as 72 or 73, and once affirmed 73, as did Abū Nuʿaym, Yaḥyā b. Bukayr and the majority; some added that it was in Dhū al-Ḥijjah. Al-Fallās once said 74, which Khalīfah, Saʿīd b. Jubayr and Ibn Zabr affirmed.[^i4.161] [[Ibn Kathīr]] considers 74 the firmer date over 73.[^b12.236][^b12.237] His age is given as eighty-seven by Mālik and as eighty-four by others, the former being called the firmer;[^i4.161] eighty-four is also the age in an account that places his death at the end of the year, after the Ḥajj.[^b12.237]
 
 ## References
 
@@ -175,5 +175,6 @@ He died at Makkah.[^b12.237] Saʿīd b. Jubayr was with him at Minā when the po
 [^b12.233]: *al-Bidāyah wa-l-Nihāyah*, 12:233.
 [^b12.234]: *al-Bidāyah wa-l-Nihāyah*, 12:234.
 [^b12.235]: *al-Bidāyah wa-l-Nihāyah*, 12:235.
+[^b12.236]: *al-Bidāyah wa-l-Nihāyah*, 12:236.
 [^b12.237]: *al-Bidāyah wa-l-Nihāyah*, 12:237.
 [^b12.238]: *al-Bidāyah wa-l-Nihāyah*, 12:238.
