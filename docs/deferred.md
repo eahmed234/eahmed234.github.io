@@ -841,3 +841,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · rewrite · S 12:74 — the closing words of al-Nūr's remark («أما على القول بأنه فرض فهذا قريب») repeat the condition they are meant to contrast with; reading taken: only the first part is given
 - 2026-12-22 · verify · S12.74.10 — «وعزى ذلك الماوردي … والثعلبي والرماني» does not show clearly whether these authors ascribe the view or have it ascribed to them; reading taken: "also connected with al-Māwardī" and the others
 - 2026-12-22 · verify · S12.75.03 — the remark from «الهدي» may be a further reason for sending ʿAlī or a support for the "it is said" before it; reading taken: given as a further explanation, attributed to *al-Hady* in the footnote
+
+## Ḥarb al-Fijār
+- 2026-12-22 · ledger · S2.152.03 — the print does not show whether «كان قبل المبعث بعشرين سنة» is still Ibn Isḥāq's; reading taken: attributed to no one
+- 2026-12-22 · ledger · S2.152.13 — six recorded days are announced and four are named; reading taken: six announced, only the four named
+- 2026-12-22 · ledger · S2.152.15 — «أبو سفيان وأمية وحرب أبناء أمية» names an Umayyah among Umayyah's sons, against the list in the gharīb (S2.153.07); reading taken: as printed
+- 2026-12-22 · ledger · S2.152.22 — the print has «فضربه حرب», the gharīb glosses «ضن به»; reading taken: neither verb rendered, only that Ḥarb feared his going out with him
