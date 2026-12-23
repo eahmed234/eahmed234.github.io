@@ -1529,3 +1529,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S10.096.01 / S11.378.02 — al-Yamāmah is dated 12 and 11 AH (on the pages about Thābit b. Qays); reading taken: both given, no death year in the frontmatter and no year tag
 - 2026-12-23 · rewrite · I3.13.06–08 / S10.095.05 — one report has him struck down holding the banner, another fighting from a pit beside Thābit; reading taken: both told, not reconciled
 - 2026-12-23 · verify · I3.12.03 — «وفي السندين جميعا ضعف وانقطاع» may mean the two chains of the second ḥadīth or the chains of both ḥadīths; reading taken: neither ḥadīth is authentically established from him, no chains counted
+
+## Zayd b. Arqam
+- 2026-12-23 · ledger · S4.10.01 — the page quotes «الحافظ» without saying who is meant, and has him say «تسع عشرة» after Zayd's answer; reading taken: unnamed, only the hedged remark that Zayd missed two campaigns, perhaps al-Abwāʾ and Buwāṭ
