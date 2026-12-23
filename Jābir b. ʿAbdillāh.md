@@ -27,6 +27,7 @@ battles:
   - "[[Ghazwat Dhāt al-Riqāʿ]]"
   - "[[Ṣulḥ al-Ḥudaybiyah]]"
   - "[[Sariyyat Sayf al-Baḥr (al-Khabaṭ)]]"
+  - "Ghazwat Ḥunayn"
 death: "78 AH; also given as 74 or 73 AH"
 death_place: Madīnah
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:546–547, no. 1028)"
@@ -84,6 +85,10 @@ Jābir was among those who pledged to the Prophet ﷺ at [[Ṣulḥ al-Ḥudaybi
 
 [[Ghazwat Khaybar|Khaybar]] was divided among the people of al-Ḥudaybiyah, whether or not they had been at [[Khaybar]]. Jābir was the only one of them who was absent, and the Prophet ﷺ gave him a share like that of those who attended.[^s5.142]
 
+### Ḥunayn
+
+In an account given from Jābir and from [[Anas b. Mālik]], the Muslims went down into the valley of [[Ḥunayn]] in the dimness of dawn, where the enemy had got there ahead of them and lay ready in its paths and narrow places; squadrons of archers fell on them as one man. Jābir said that the Messenger of Allāh ﷺ drew off to the right and called the people to him: "I am the Messenger of Allāh, I am Muḥammad b. ʿAbdillāh."[^s5.318]
+
 ### Sayf al-Baḥr, Tabūk and the Farewell Pilgrimage
 
 Jābir was one of three hundred men sent towards the coast under [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁. When their provisions ran short each man received a single date, until they reached the sea and found a fish like a small mountain, from which the army ate for eighteen nights.[^bukh2483] This was the expedition of [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|Sayf al-Baḥr]].[^s6.176]
@@ -100,7 +105,7 @@ He also related that a caravan arrived one Friday while they were with the Proph
 
 ## After the Prophet ﷺ
 
-The Prophet ﷺ had promised Jābir a gift from the wealth of al-Baḥrayn, which did not arrive before his death. When it came, Abū Bakr had it proclaimed that anyone owed a promise or a debt by the Prophet ﷺ should come forward. He gave Jābir a double handful, which came to five hundred, and told him to take twice as much again.[^bukh2296] Jābir had a circle in the Prophet's ﷺ mosque where people took knowledge from him.[^i1.546] When al-Ḥajjāj came, he was asked about the times of prayer.[^bukh560] He transmitted 1,540 ḥadīths.[^b12.281]
+The Prophet ﷺ had promised Jābir a gift from the wealth of al-Baḥrayn, which did not arrive before his death. When it came, Abū Bakr had it proclaimed that anyone owed a promise or a debt by the Prophet ﷺ should come forward. He gave Jābir a double handful, which came to five hundred, and told him to take twice as much again.[^bukh2296] Jābir had a circle in the Prophet's ﷺ mosque where people took knowledge from him.[^i1.546] When al-Ḥajjāj came, Jābir was asked about the times of prayer.[^bukh560] He transmitted 1,540 ḥadīths.[^b12.281]
 
 ## Death
 
@@ -108,7 +113,8 @@ His sight failed, and he was seen after that with a touch of yellow on his head 
 
 ## Disputes
 
-- **Badr.** In a report with a sound chain in [[al-Bukhārī]]'s *Tārīkh*, Jābir said that he drew water for his companions on the day of Badr.[^i1.546] In Muslim's report he said that he was not present at Badr or Uḥud. Al-Wāqidī rejected the water-drawing report.[^i1.546]- **His sisters.** Their number is given as nine,[^bukh4052] as six[^bukh4053] and as "seven or nine".[^bukh5367] In the account of his request to march to [[Ḥamrāʾ al-Asad]] it is seven, with nine in another wording that is judged the sound one.[^s4.309]
+- **Badr.** In a report with a sound chain in [[al-Bukhārī]]'s *Tārīkh*, Jābir said that he drew water for his companions on the day of Badr.[^i1.546] In Muslim's report he said that he was not present at Badr or Uḥud. Al-Wāqidī rejected the water-drawing report.[^i1.546]
+- **His sisters.** Their number is given as nine,[^bukh4052] as six[^bukh4053] and as "seven or nine".[^bukh5367] In the account of his request to march to [[Ḥamrāʾ al-Asad]] it is seven, with nine in another wording that is judged the sound one.[^s4.309]
 - **Numbers at [[al-Ḥudaybiyah]].** Jābir is reported to have counted fourteen hundred[^bukh4154] and also fifteen hundred.[^bukh4153] Saʿīd b. al-Musayyab held that Jābir had been mistaken in saying fourteen hundred, since Jābir himself had told him fifteen hundred.[^s5.50][^s5.51]
 - **Year of death.** Besides 78, al-Haytham b. ʿAdī gave 74, and it is also said that he died in 73.[^i1.547] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] found support for 74 in reports that al-Ḥajjāj attended his funeral.[^i1.547] ʿAlī b. al-Madīnī reported that Jābir left instructions that al-Ḥajjāj should not pray over him.[^i1.547]
 - **Last Companion in Madīnah.** Qatādah said that Jābir was the last of the Companions to die in Madīnah. Al-Baghawī called this an error and said that the last was Sahl b. Saʿd.[^i1.546][^i1.547]
@@ -153,6 +159,7 @@ His sight failed, and he was seen after that with a touch of yellow on his head 
 [^s5.142]: *Subul al-Hudā*, 5:142.
 [^s5.175]: *Subul al-Hudā*, 5:175.
 [^s5.177]: *Subul al-Hudā*, 5:177, from Aḥmad, al-Bukhārī, Muslim and others.
+[^s5.318]: *Subul al-Hudā*, 5:318, from Ibn Isḥāq, Aḥmad and others.
 [^s5.463]: *Subul al-Hudā*, 5:463, from Ibn Saʿd.
 [^s6.176]: *Subul al-Hudā*, 6:176.
 [^s9.479]: *Subul al-Hudā*, 9:479, from Aḥmad, al-Bukhārī and others.
