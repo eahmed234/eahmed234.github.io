@@ -1311,3 +1311,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.443.09 — death at Marj al-Ṣuffar dated «سنة ثلاث» in Abū Bakr's caliphate, evidently 13; reading taken: the print kept, no year to be stated from it
 - 2026-12-23 · ledger · B9.610.01 — nasab printed «عمر بن مخزوم» against «عمرو» (I 4:443); reading taken: the nasab as al-Iṣābah gives it
 - 2026-12-23 · ledger · S5.253.03 — «من غلامك الرومي» (your slave) against «غلام لها» (S5.252.08); reading taken: each as printed; a note should call him only the Byzantine slave who went with her
+- 2026-12-23 · verify · B9.611.01 — whether «ويقال» covers only that no sin of his was known, or also that he used to kiss the muṣḥaf; reading taken: "it is said" covers both
