@@ -1342,3 +1342,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S5.255.08 — the print has «لتمسني رحمتك»; reading taken: as printed, "may your mercy touch me"
 - 2026-12-23 · ledger · S5.255.11 — «وقد», sent with the two kids, is not glossed; reading taken: left as *qadd*
 - 2026-12-23 · ledger · K3825.03 — the print has «قالت» before the reply to Hind's words («وأيضا والذي نفسي بيده»); reading taken: the reply as printed, no speaker named
+- 2026-12-23 · ledger · S4.193.01 — «ثم رأيته» does not name who brought the sword down on Hind's head; reading taken: Abū Dujānah, from the preceding sentences
+- 2026-12-23 · ledger · S11.29.01 — words seem to be missing before «وكانت تقول» in the sentence on Hind and Zaynab; reading taken: only that Hind would say "this is on account of your father"
