@@ -1184,3 +1184,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I7.59.11 — death at al-Yamāmah aged thirty-eight, on Khalīfah, Ibn Isḥāq, Abū Maʿshar and others (the old note had ʿAmwās, 18 AH); reading taken: as printed, with those authorities
 - 2026-12-23 · rewrite · I4.107.01–03 — ʿAbdullāh's entry gives him the flight at Badr, the safety at the Conquest and death at al-Yamāmah, which I7.59 gives Abū Jandal; B10.83.02 has Abū Jandal die at ʿAmwās; reading taken: all three stated in the disputes section, no verdict
 - 2026-12-23 · verify · I7.59.07 — *al-Iṣābah* prints «سهل بن سعد» for the words at Ṣiffīn, which K 4189 and M 1785 give to Sahl b. Ḥunayf; reading taken: Sahl b. Ḥunayf, footnoted to the Ṣaḥīḥayn only
+
+## Ṣuhayb b. Sinān
+- 2026-12-23 · ledger · I3.364.02 — unclear whether the alternative names «خالد بن عبد عمرو…» and «طفيل بن عامر…» replace Mālik or more of the nasab; reading taken: listed as printed with "it is said"
+- 2026-12-23 · ledger · I3.365.05–06 — unclear whether al-Baghawī's transmission covers the hijrah with ʿAlī and presence at Badr; reading taken: stated plainly, no speaker named
+- 2026-12-23 · ledger · I3.365.08 — «فسئل» does not say by whom or about what; reading taken: "he was asked"
+- 2026-12-23 · ledger · I3.365.15 — the print has «سليمان سابق الفرس», apparently for Salmān; reading taken: as printed
