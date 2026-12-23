@@ -60,7 +60,7 @@ On one night of the expedition to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asa
 
 At [[Ghazwat al-Khandaq|al-Khandaq]] he and [[al-Zubayr b. al-ʿAwwām]] ﵁ were over the Prophet's guard.[^s4.375] [[Umm Salamah]] ﵂ said that of all the Companions he kept closest to the Prophet's tent, always guarding it.[^s4.376] On a very cold night the Prophet ﷺ called him, found that he was with some of his companions around the tent, and sent them to go round the trench against the enemy's horsemen. ʿAbbād found [[Abū Sufyān b. Ḥarb]] among horsemen of the polytheists at a narrow place of the trench, where the Muslims were pelting them with stones and arrows.[^s4.375] The horsemen fled to their camps, and ʿAbbād returned, found the Prophet ﷺ praying and told him.[^s4.376] When terms with [[Ghaṭafān]] were about to be written, ʿAbbād stood over the Prophet's head, masked in iron.[^s4.376]
 
-The Prophet ﷺ sent [[Muḥammad b. Maslamah]] with thirty riders, ʿAbbād among them, against Banū Bakr b. Kilāb in the [[Sariyyat al-Quraṭāʾ]].[^s6.71] In [[Ghazwat Dhī Qarad]] he was the first horseman of the Anṣār to reach the Prophet ﷺ after al-Miqdād.[^s5.97]
+The Prophet ﷺ sent [[Muḥammad b. Maslamah]] with thirty riders, ʿAbbād among them, against Banū Bakr b. Kilāb in the [[Sariyyat al-Quraṭāʾ]].[^s6.71] In [[Ghazwat Dhī Qarad]] he was among the first horsemen of the Anṣār to reach the Prophet ﷺ after al-Miqdād.[^s5.97]
 
 On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ sent him ahead as a vanguard with twenty horsemen;[^s5.34] it is said that [[Saʿd b. Zayd al-Ashhalī]] was made their commander.[^s5.34] When [[Khālid b. al-Walīd]] drew up his horsemen between the Prophet ﷺ and the qiblah, ʿAbbād was ordered to draw up facing him.[^s5.38] He took turns with [[Aws b. Khawlī]] and Muḥammad b. Maslamah in guarding by night.[^s5.47] During the negotiation he and Salamah b. Aslam stood over the Prophet's head, masked in iron, and he told [[Suhayl b. ʿAmr]] to lower his voice.[^s5.52]
 
@@ -76,7 +76,7 @@ A ḥadīth is transmitted from him through [[Ibn Isḥāq]]; Ibn al-Madīnī sa
 
 According to one account, ʿAbbād b. Bishr, having prayed with the Prophet ﷺ when the [[Taḥwīl al-Qiblah|qiblah was changed]], passed by some of the Anṣār at Banū Ḥārithah as they were bowing in the afternoon prayer, and testified to them that he had prayed facing the Kaʿbah, whereupon they turned round.[^s3.370] Ibn Ṭāhir al-Maqdisī held that it was also ʿAbbād b. Bishr who brought the news to the people at Qubāʾ during the dawn prayer.[^s3.371]
 
-Another report names a man of Banū Ḥārithah, ʿAbbād b. Bishr b. Qayẓī, as the one who came with word that the Prophet ﷺ had turned to face the Sacred House, whereupon those he told turned towards it. This was a different Companion, who used to lead Banū Ḥārithah in prayer.[^i3.496] Ibn Mandah's placing of him in Banū ʿAbd al-Ashhal is an error, apparently from confusing the two men, and Abū Nuʿaym also erred by making them one.[^i3.496]
+Another report names a man of Banū Ḥārithah, ʿAbbād b. Bishr b. Qayẓī, as the one who came with word that the Prophet ﷺ had turned to face the Sacred House. This was a different Companion, who used to lead Banū Ḥārithah in prayer.[^i3.496] Ibn Mandah's placing of him in Banū ʿAbd al-Ashhal is an error, apparently from confusing the two men, and Abū Nuʿaym also erred by making them one.[^i3.496]
 
 ## References
 

@@ -1690,3 +1690,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B9.499.01 — ʿAbbād's Islam at Muṣʿab's hands is put before that of Muʿādh (no father's name printed) and Usayd, with no source named; reading taken: as printed, «معاذ» not expanded
 - 2026-12-23 · rewrite · S3.370.21, I3.496.10 — *Subul* names ʿAbbād b. Bishr as the man who told Banū Ḥārithah of the new qiblah; *al-Iṣābah*'s report names Ibn Qayẓī; reading taken: both reports given, neither man preferred
 - 2026-12-23 · verify · S5.179.09 — «أصاب في نخل المشركين … امرأة»: *nakhl* may be the place Nakhl or the polytheists' palm groves; reading taken: "at the polytheists' Nakhl", as the ledger has it
+- 2026-12-23 · fix · S 5:97 (S5.97.06) — «أول فارس وقف … بعد المقداد من الأنصار عباد … وسعد … وأسيد …» can name ʿAbbād alone or head the list of horsemen who came; reading taken: he was among the first horsemen of the Anṣār after al-Miqdād
+- 2026-12-23 · fix · I 3:496 (I3.496.10) — «فتحولوا إليه» can end the man's words ("so turn to it") or be narrative ("so they turned"); reading taken: the note gives only the man's news
