@@ -7,72 +7,79 @@ tags:
   - sahabi
   - muhajir
   - hudaybiyah
-  - 7-ah
   - unverified
 aliases:
   - Abū Baṣīr
   - ʿUtbah b. Usayd
+  - ʿUtbah b. Asīd
   - Utbah ibn Usayd
   - Abu Basir
 kunya: Abū Baṣīr
-tribe: Thaqīf
-clan: Banū Ghīrah
-confederacy: Banū Zuhrah (ḥalīf)
-death: 7 AH
-death_place: al-ʿĪṣ (Sayf al-Baḥr)
-primary_source: "*al-Iṣābah*, 4:359 (no. 5413); 7:37 (no. 9633); *Subul al-Hudā*, 5:60–64"
+tribe: "[[Banū Thaqīf|Thaqīf]]"
+confederacy: "[[Banū Zuhrah]] (ḥalīf)"
+death_place: Sīf al-Baḥr
+primary_source: "*al-Iṣābah*, 4:359 (no. 5413); *Ṣaḥīḥ al-Bukhārī*, nos. 2731–2732; *Subul al-Hudā*, 5:61–63"
 ---
 
 # Abū Baṣīr (ʿUtbah b. Usayd) (أبو بصير عتبة بن أسيد الثقفي)
-*The Hero of al-ʿĪṣ — Striker of the Coastal Redoubt and Breaker of the Extradition Clause*
+*Ally of Banū Zuhrah who escaped from Quraysh after al-Ḥudaybiyah*[^s5.61]
 
-## 1. Lineage & Background
-His full name and lineage is **ʿUtbah b. Usayd b. Jāriyah b. Usayd b. ʿAbdillāh b. Ghīrah b. ʿAwf b. Thaqīf al-Thaqafī** (*al-Iṣābah*, 4:359). He was widely known by his *kunyah* **Abū Baṣīr** (*al-Iṣābah*, 4:359). Although belonging by blood to the prominent tribe of Thaqīf, he resided in Makkah as a confederate ally (*ḥalīf*) of **[[Banū Zuhrah]]** (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:61). 
+Abū Baṣīr ʿUtbah b. Asīd al-Thaqafī ﵁ was a Companion whom the Prophet ﷺ handed back to [[Quraysh]] under the terms agreed at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. He killed one of the men taking him back and went to the seashore, where others who had fled from Quraysh joined him and intercepted their caravans, until Quraysh asked the Prophet ﷺ to take them in.[^bukh2731]
 
-Ibn Ḥajar clarifies that his name is agreed upon by scholars as *ʿUtbah*, and that those who recorded his name as *ʿUbayd* committed a clerical corruption (*ṣaḥḥaf*) (*al-Iṣābah*, 4:359).
+## Name and lineage
 
-## 2. Early Islam & Imprisonment in Makkah
-Abū Baṣīr embraced Islam in Makkah during the era of persecution, but was numbered among the vulnerable and oppressed believers (*al-mustaḍʿafīn*) prevented by Quraysh from migrating to Madīnah (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:61). When the Prophet ﷺ concluded the historic treaty of **[[Ṣulḥ al-Ḥudaybiyah]]** with Quraysh in Dhū al-Qaʿdah 6 AH—stipulating that any man who came from Quraysh to Madīnah without the permission of his guardian must be extradited back to Makkah—Abū Baṣīr seized an opportunity, broke free from confinement, and escaped on foot across the desert to Madīnah (*Subul al-Hudā*, 5:61).
+He was ʿUtbah b. Asīd b. Jāriyah b. Asīd b. ʿAbd Allāh b. Ghiyarah b. ʿAwf b. [[Banū Thaqīf|Thaqīf]], an ally of [[Banū Zuhrah]], and was known by his kunyah.[^i4.359] He was among the weak and oppressed Muslims in [[Makkah al-Mukarramah|Makkah]],[^i4.359] where he was held.[^s5.79]
 
-## 3. Extradition Demand & The Slaying at Dhū al-Ḥulayfah
-Soon after his arrival in Madīnah, two leaders of Banū Zuhrah—[[al-Akhnas b. Sharīq]] and Azhar b. ʿAbd ʿAwf—sent a formal letter carried by two emissaries (a man from Banū ʿĀmir b. Luʾayy and his *mawlā*) to the Prophet ﷺ demanding the enforcement of the extradition article (*Subul al-Hudā*, 5:61).
+## Return to Quraysh
 
-Fulfilling the solemn oath of the covenant, the Prophet ﷺ handed Abū Baṣīr over to the two guards, counselling him to place his trust in Divine deliverance (*Subul al-Hudā*, 5:61). The two captors bound him and set out toward Makkah. When they reached **Dhū al-Ḥulayfah**, approximately six or seven miles outside Madīnah, they dismounted beneath the shade of a wall to eat dates (*Subul al-Hudā*, 5:61). 
+At [[al-Ḥudaybiyah]] [[Suhayl b. ʿAmr]] stipulated that any man who came to the Prophet ﷺ from Quraysh, even if he followed his religion, should be returned to them. After the Prophet ﷺ had gone back to [[al-Madīnah al-Munawwarah|Madīnah]], Abū Baṣīr came to him as a Muslim.[^bukh2731] He had escaped from his people and hurried there on foot. [[al-Akhnas b. Sharīq]] and Azhar b. ʿAbd ʿAwf al-Zuhrī wrote asking for his return and sent Khunays b. Jābir of [[Banū ʿĀmir b. Luʾayy]], hired for a young camel, who took with him a client named Kawthar as guide. They arrived three days after Abū Baṣīr, and [[Ubayy b. Kaʿb]] read the letter to the Prophet ﷺ.[^s5.61]
 
-Abū Baṣīr engaged the ʿĀmirī guardsman in friendly conversation, admiring his fine sword:
-> «يا أخا بني عامر، أصارم سيفك هذا؟ قال: نعم، قال: أنظر إليه؟ قال: إن شئت»
-> *"O brother of Banū ʿĀmir, is this sword of yours truly sharp? He replied: 'Yes.' Abū Baṣīr said: 'May I inspect it?' The man answered: 'If you wish.'"* (*Subul al-Hudā*, 5:61).
+The Prophet ﷺ handed him over to the two men.[^bukh2731] Abū Baṣīr asked whether he was being returned to polytheists who would try to turn him from his religion. The Prophet ﷺ answered that treachery was not right in their religion, and that Allāh would make for him and the Muslims with him relief and a way out. As he left, Muslims whispered to him to take heart, urging him to kill his two escorts, and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said to him: "You are a man, and you have the sword with you."[^s5.61]
 
-The moment Abū Baṣīr gripped the blade, he drew it and struck the ʿĀmirī down (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:61). The *mawlā* panicked and fled on foot back to Madīnah, running so violently that dust and gravel flew from beneath his sandals (*Subul al-Hudā*, 5:62). As the terrified guard burst into the Prophet's Mosque during the ʿAṣr assembly, the Messenger of Allāh ﷺ remarked:
-> «لَقَدْ رَأَى هَذَا ذُعْرًا»
-> *"This man has indeed seen a terrifying sight!"* (*Subul al-Hudā*, 5:62).
+## The killing at Dhū al-Ḥulayfah
 
-The guard cried out that his companion had been slain and begged for sanctuary. Moments later, Abū Baṣīr rode up on the slain captor's camel, entered the mosque girt with the sword, and said:
-> «يَا رَسُولَ اللهِ، قَدْ وَفَتْ ذِمَّتُكَ وَأَدَّى اللهُ عَنْكَ، قَدْ أَسْلَمْتَنِي بِيَدِ الْعَدُوِّ فَامْتَنَعْتُ بِدِينِي أَنْ أُفْتَنَ فِيهِ أَوْ يُعْبَثَ بِي»
-> *"O Messenger of Allāh! Your pledge has been fully honored and Allāh has absolved your covenant: you delivered me into the hands of the enemy, and I defended my religion lest I be seduced from it or mocked!"* (*Subul al-Hudā*, 5:62).
+The party halted at [[Dhū al-Ḥulayfah]] to eat some dates.[^bukh2731] Abū Baṣīr arrived there at the noon prayer and prayed two units, the prayer of a traveller, in its mosque.[^s5.61] He told one of the men that his sword looked a fine one; the man drew it, agreed, and said that he had tried it again and again. Abū Baṣīr asked to look at it, and once it was in his hands he struck the man dead.[^bukh2731] It is also said that he took the sword in his mouth while its owner slept, cut his bonds and then killed him.[^s5.61]
 
-Observing Abū Baṣīr's ferocious independence and martial resolve, the Prophet ﷺ uttered his legendary pronouncement:
-> «وَيْلُ أُمِّهِ مِسْعَرَ حَرْبٍ لَوْ كَانَ مَعَهُ رِجَالٌ!»
-> *"Woe to his mother! An igniter of war (*misʿara ḥarb*), if only he had men with him!"* (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:62).
+The other man fled to Madīnah and ran into the mosque. The Prophet ﷺ said on seeing him: "This man has seen something terrifying." The man said that his companion had been killed and that he was as good as dead.[^bukh2731] He appealed to the Prophet ﷺ, who granted him safety. Abū Baṣīr then arrived on the dead man's camel, wearing his sword.[^s5.62] He said: "O Prophet of Allāh, Allāh has fulfilled your undertaking: you returned me to them, then Allāh saved me from them." The Prophet ﷺ said: «ويل أمه، مسعر حرب، لو كان له أحد» ("Woe to his mother, a kindler of war, if only he had someone with him!"). On hearing this Abū Baṣīr knew that he would be returned to them, and he left for the seashore (Sīf al-Baḥr).[^bukh2731]
 
-## 4. Establishing the Coastal Bastion at al-ʿĪṣ
-Recognizing that remaining in Madīnah would subject him to renewed extradition under treaty terms, Abū Baṣīr departed immediately and established an independent camp on the Red Sea coastal route at **al-ʿĪṣ** in the territory of Dhū al-Marwah (near Baṭn Idam) (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:62–63).
+The dead man's belongings were brought to the Prophet ﷺ so that he might take a fifth. He declined, lest Quraysh think he had not kept his covenant, told Abū Baṣīr that the spoil was his own affair, and bade him go where he wished.[^s5.62]
 
-When the news of the Prophet's words reached Makkah, **[[Abū Jandal b. Suhayl]]** ﵁ broke his chains and escaped to join Abū Baṣīr (*al-Iṣābah*, 7:58; *Subul al-Hudā*, 5:63). Other oppressed Muslims fleeing Makkah followed, accompanied by warriors from the surrounding tribes of Banū Ghifār, Aslam, and Juhaynah, until a formidable autonomous guerrilla brigade of three hundred fighters had assembled under their command (*Subul al-Hudā*, 5:63). Abū Baṣīr deferentially yielded command of the prayers to Abū Jandal due to the latter's noble Qurashī lineage (*Subul al-Hudā*, 5:63).
+When the news reached Makkah, Suhayl swore that he would not move from where he leaned against the Kaʿbah until blood-money was paid for the man. [[Abū Sufyān b. Ḥarb]] called this folly, and al-Akhnas refused to pay, as they had neither killed him nor ordered it. Abū Sufyān held that Muḥammad ﷺ owed nothing, and no blood-money was paid.[^s5.62]
 
-Operating outside the legal jurisdiction of the Madīnan state, Abū Baṣīr's force blockaded the primary maritime trade corridor between Makkah and the Levant:
-> «لَا تَمُرُّ بِهِمْ عِيرٌ لِقُرَيْشٍ إِلَّا أَخَذُوهَا وَقَتَلُوا مَنْ فِيهَا، وَضَيَّقُوا عَلَى قُرَيْشٍ»
-> *"Not a single trade caravan of Quraysh passed them except that they seized it and executed those escorting it, placing Quraysh in an intolerable strangulation."* (*Subul al-Hudā*, 5:63).
+## On the coast
 
-Desperate and economically crippled, the leadership of Quraysh dispatched urgent envoys to Madīnah begging the Prophet ﷺ by the sacred bonds of kinship to revoke the extradition clause entirely, pleading that any fugitive who reached Madīnah be granted full asylum (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63).
+Five men who had come with him from Makkah as Muslims left with him.[^s5.62] He settled between al-ʿĪṣ and Dhū al-Marwah, in the land of Juhaynah, on the route of the caravans of Quraysh. He had set out with only a handful of dates, which lasted him three days, and then ate fish that the sea had cast ashore.[^s5.62b]
 
-## 5. Death & Burial at al-ʿĪṣ
-The Messenger of Allāh ﷺ dispatched a written epistle to Abū Baṣīr and Abū Jandal summoning them and their men to Madīnah (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63). 
+The Muslims held in Makkah heard of him and slipped away to join him; ʿUmar had written to them what the Prophet ﷺ had said of him and that he was on the coast.[^s5.62] [[Abū Jandal b. Suhayl]] ﵁ escaped and joined him,[^bukh2731] with seventy riders who had become Muslim.[^s5.62] Abū Baṣīr gave the command to Abū Jandal, a man of Quraysh, who led them in prayer.[^s5.63] Abū Baṣīr used to pray, and often said: "Praise be to Allāh, the Most High, the Greatest; whoever helps Allāh will be helped."[^i4.359]
 
-However, when the courier reached al-ʿĪṣ, Abū Baṣīr was lying on his deathbed stricken with severe illness. He passed away holding the blessed letter of the Prophet ﷺ pressed against his chest (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63). 
+People of [[Banū Ghifār]], Aslam, Juhaynah and others gathered to them until they were three hundred fighting men.[^s5.63] They did not hear of a caravan of Quraysh setting out for al-Shām without intercepting it, killing its men and taking their goods. Quraysh then sent to the Prophet ﷺ, adjuring him by Allāh and by kinship to send word to them, so that whoever came to him would be safe.[^bukh2731] Their envoy was Abū Sufyān b. Ḥarb.[^s5.63]
 
-**[[Abū Jandal b. Suhayl]]** ﵁ ritually washed and shrouded him, led the funeral prayer over him, buried him at his encampment at al-ʿĪṣ, and erected a mosque over his gravesite (*al-Iṣābah*, 4:359; *Subul al-Hudā*, 5:63). Abū Jandal then led the remaining three hundred fighters to join the Prophet ﷺ in Madīnah.
+## Death
 
-## 6. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 4, p. 359 (biography no. 5413); vol. 7, p. 37 (biography no. 9633).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 5, pp. 60–64 (*Dhikr Qudūm Abī Baṣīr ʿalā Rasūlillāh ﷺ*).
+The Prophet ﷺ wrote ordering Abū Baṣīr and Abū Jandal to come to him, and their followers to return to their lands and families without molesting Quraysh or their caravans. The letter reached Abū Baṣīr as he was dying. He began to read it and died with it in his hands. Abū Jandal buried him where he was and made a mosque by his grave,[^s5.63] and prayed over him.[^i4.359] Abū Jandal then came to the Prophet ﷺ with some of his companions, the rest went home, and the caravans of Quraysh were safe from then on.[^s5.63]
+
+## Disputes and rulings
+
+His name is given as ʿUtbah, which is the well-known form. Ibn ʿAbd al-Barr reported that it was also said to be ʿUbayd;[^i7.37] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers that form a misreading.[^i4.359]
+
+Al-Ṣāliḥī does not count the killing of his escort as treachery: Abū Baṣīr was not among those included in the compact with Quraysh, being then held in Makkah; he acted to defend himself and his religion when he feared being returned to the polytheists, and the Prophet ﷺ did not rebuke him for it.[^s5.79]
+
+In the report of al-Miswar and Marwān, after the story of Abū Baṣīr, Allāh sent down: "It is He who held back their hands from you and your hands from them" ([[Sūrat al-Fatḥ|al-Fatḥ]] 24).[^bukh2731] Al-Ṣāliḥī notes that the apparent sense is that the verse came down about Abū Baṣīr, but that there is room for objection to this.[^s5.79]
+
+The scholars differ over whether a truce may be made on condition of returning those who come over as Muslims. Some hold that it may, on the evidence of the story of Abū Jandal and Abū Baṣīr; others that it may not, and that what happened then was abrogated.[^s5.77]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar
+
+[^bukh2731]: *Ṣaḥīḥ al-Bukhārī*, no. 2731.
+[^s5.61]: *Subul al-Hudā*, 5:61, from al-Bukhārī and others and from al-Zuhrī; the report of the sword taken while its owner slept is from Ibn ʿUqbah.
+[^s5.62]: *Subul al-Hudā*, 5:62; the spoil from ʿUrwah and Muḥammad b. ʿUmar; ʿUmar's letter and the seventy riders from Muḥammad b. ʿUmar.
+[^s5.62b]: *Subul al-Hudā*, 5:62, the place from Ibn Shihāb, the food from Muḥammad b. ʿUmar.
+[^s5.63]: *Subul al-Hudā*, 5:63; the number of three hundred from Ibn Shihāb, in al-Bayhaqī.
+[^s5.77]: *Subul al-Hudā*, 5:77.
+[^s5.79]: *Subul al-Hudā*, 5:79.
+[^i4.359]: *al-Iṣābah*, no. 5413 (4:359); the prayer and the saying from Mūsā b. ʿUqbah.
+[^i7.37]: *al-Iṣābah*, no. 9633 (7:37).

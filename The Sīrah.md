@@ -364,7 +364,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 
 ### Companions of al-Ḥudaybiyah & The Later Treaties
 - [[Sinān b. Abī Sinān al-Asadī]] ﵁ — *Badri veteran and the very first Companion to swear allegiance beneath the tree at Bayʿat al-Riḍwān*
-- [[Abū Baṣīr (ʿUtbah b. Usayd)]] ﵁ — *Hero of the coastal outpost at al-ʿĪṣ and striker of the Red Sea blockade*
+- [[Abū Baṣīr (ʿUtbah b. Usayd)]] ﵁ — *Ally of Banū Zuhrah who escaped from Quraysh and intercepted their caravans from the coast*
 - [[Abū Jandal b. Suhayl]] ﵁ — *The bound believer of al-Ḥudaybiyah and commander of the believers at al-ʿĪṣ*
 - [[Salamah b. al-Akwaʿ]] ﵁ — *Who pledged three times beneath the tree and pursued the raiders on foot at Dhū Qarad*
 - [[Khirāsh b. Umayyah]] ﵁ — *First envoy dispatched to Makkah at al-Ḥudaybiyah and barber of the Prophet ﷺ*

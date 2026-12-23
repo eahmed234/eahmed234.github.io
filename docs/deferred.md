@@ -1220,3 +1220,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.335.03 — «لست خلون من خلافة عثمان», «لتسع خلون» print no unit; reading taken: "six", "nine" passed, years not stated
 - 2026-12-23 · rewrite · S5.319.10–11 — «وكان إسلامه- بعد- مدخولا»: whose judgement it is the page does not say; reading taken: "is described as flawed", under Ibn Isḥāq's report in the footnote
 - 2026-12-23 · rewrite · S5.321.13 — the narrator who counts Abū Sufyān among those still on their religion at Ḥunayn has no ledger entry naming them; reading taken: "one who went out with him"
+
+## Abū Baṣīr (ʿUtbah b. Usayd)
+- 2026-12-23 · rewrite · I4.359.05 — the father's name is vocalised Asīd (*al-Iṣābah* 4:359; *Subul* 5:61 «بوزن أمير») but the file name has "Usayd"; reading taken: "Asīd" in the body, file name and title unchanged, both spellings as aliases
