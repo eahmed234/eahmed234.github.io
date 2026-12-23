@@ -13,92 +13,99 @@ tags:
   - ansari
   - khazraj
   - badri
-  - uhud
   - saqifah
   - martyr
   - unverified
 kunya: Abū al-Nuʿmān
-death_hijri: 12 AH
-burial: "ʿAyn al-Tamr (Iraq)"
-clan: Banū al-Ḥārith b. al-Khazraj
 father: Saʿd b. Thaʿlabah
 spouse: ʿAmrah bint Rawāḥah
 children:
   - al-Nuʿmān b. Bashīr
-role: "Distinguished Badri Anṣārī chieftain, expedition commander to Fadak and Yaman/Jubār, and the first Anṣārī to give the pledge to Abū Bakr at Saqīfat Banī Sāʿidah"
-primary_source: "*al-Iṣābah* (vol. 1, p. 442, entry 694); [[Subul al-Hudā war-Rashād]] (vol. 6, pp. 132, 134; vol. 12, pp. 313, 433)"
+battles:
+  - "[[Ghazwat Badr al-Kubrā]]"
+  - "[[Ghazwat al-Khandaq]]"
+death_hijri: 12 AH
+death_place: ʿAyn al-Tamr
+role: "Anṣārī of Badr; commander of the sariyyahs to Fadak and to Yumn and Jubār"
+primary_source: "*al-Iṣābah*, no. 694 (1:442)"
 ---
 
 # Bashīr b. Saʿd (بشير بن سعد) ﵁
-*Abū al-Nuʿmān — Badri Veteran, Commander of the Expeditions of Fadak and Jubār, and the First Anṣārī to Swear Allegiance at al-Saqīfah*
 
-> [!NOTE]
-> **Canonical Sourcing**: This biographical profile is established upon *al-Iṣābah fī Tamyīz al-Ṣaḥābah* by al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī (vol. 1, p. 442, entry 694; vol. 8, p. 244) and *[[Subul al-Hudā war-Rashād]]* by Imām Muḥammad b. Yūsuf al-Ṣāliḥī (vol. 4, p. 354; vol. 6, pp. 132, 134; vol. 12, pp. 313, 433).
+*Abū al-Nuʿmān of the Anṣār, a man of Badr who was martyred at ʿAyn al-Tamr*
 
----
+Bashīr b. Saʿd ﵁ was an Anṣārī Companion of Badr and the father of al-Nuʿmān b. Bashīr ﵄.[^i1.442] He led two sariyyahs (expeditions) in the year 7,[^s6.132][^s6.134] is named among the first to pledge allegiance to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁,[^b9.538] and was martyred at ʿAyn al-Tamr in the year 12.[^i1.442]
 
-## 1. Lineage, Family & Kinship Networks
-- **Full Lineage**: Bashīr b. Saʿd b. Thaʿlabah b. Julās (or Khallās) b. Zayd b. Mālik b. Thaʿlabah b. Kaʿb b. al-Khazraj al-Anṣārī al-Khazrajī (*al-Iṣābah*, 1:442, no. 694). Kunyah: **Abū al-Nuʿmān**.
-- **Clan & Kinship**: From the noble branch of Banū al-Ḥārith b. al-Khazraj, kinsman of **[[Saʿd b. ʿUbādah]]** ﵁ and brother-in-faith to the foremost Anṣār.
-- **Marriage & Progeny**:
-  - He married **ʿAmrah bint Rawāḥah**, the noble sister of the martyr-commander and poet **[[ʿAbdullāh b. Rawāḥah]]** ﵁ (*al-Iṣābah*, 8:244, no. 11502).
-  - She bore him **al-Nuʿmān b. Bashīr** ﵁, who was celebrated as the very first child born to the Anṣār in Islam after the Hijrah (*al-Iṣābah*, 6:346, no. 8749).
-- **The Legal Precedent of Equal Gifts (*al-Hibah*)**:
-  - It was regarding Bashīr and his son al-Nuʿmān that the famous foundation in Islamic family law occurred: ʿAmrah requested that Bashīr endow a dedicated garden or slave exclusively to al-Nuʿmān, and insisted that the Prophet ﷺ witness the transaction.
-  - When Bashīr approached the Prophet ﷺ, the Messenger of Allāh ﷺ asked: *«Have you given the like of this to all of your children?»* Bashīr answered in the negative. The Prophet ﷺ replied:
-    > «اتَّقُوا اللهَ وَاعْدِلُوا بَيْنَ أَوْلَادِكُمْ... فَإِنِّي لَا أَشْهَدُ عَلَى جَوْرٍ»
-    > *"Fear Allāh and be equitable among your children... For indeed, I do not bear witness to an injustice."* (*Ṣaḥīḥ al-Bukhārī*; *Ṣaḥīḥ Muslim*; *al-Iṣābah*, 1:442).
+## Lineage and family
 
----
+He was Bashīr b. Saʿd b. Thaʿlabah b. Julās b. Zayd b. Mālik b. Thaʿlabah b. Kaʿb b. al-Khazraj al-Anṣārī. The name Julās is also vowelled Khallās, by al-Dāraquṭnī.[^i1.442] His kunyah was Abū al-Nuʿmān.[^s12.313]
 
-## 2. Early Sīrah Milestones & Major Campaigns
-- **[[Bayʿat al-ʿAqabah al-Thāniyah]]**: Attended the solemn Second Pledge of al-ʿAqabah as an early Anṣārī pioneer.
-- **[[Ghazwat Badr al-Kubrā]] (2 AH)**: Fought as a distinguished Badri knight among the Anṣār (*al-Iṣābah*, 1:442).
-- **[[Ghazwat Uḥud]] (3 AH)**: Fought steadfastly beside the Messenger of Allāh ﷺ throughout the engagement.
-- **Inquiry Regarding the Ṣalāt upon the Prophet ﷺ**:
-  - In the assembly of Saʿd b. ʿUbādah, it was Bashīr b. Saʿd who stood and asked the historic question:
-    > «أَمَرَنَا اللهُ أَنْ نُصَلِّيَ عَلَيْكَ يَا رَسُولَ اللهِ، فَكَيْفَ نُصَلِّي عَلَيْكَ؟»
-    > *"Allāh has commanded us to invoke prayers of blessing upon you, O Messenger of Allāh; how should we invoke prayers of blessing upon you?"*
-  - The Prophet ﷺ paused until the Companions wished he had not asked, and then taught them the universal *al-Ṣalāt al-Ibrāhīmiyyah*: *«Say: Allāhumma ṣalli ʿalā Muḥammad wa-ʿalā āli Muḥammad...»* (*Ṣaḥīḥ Muslim*; *Subul al-Hudā*, 12:433).
+His wife was ʿAmrah bint Rawāḥah ﵂, the sister of [[ʿAbdullāh b. Rawāḥah]] ﵁.[^i8.244] Their son al-Nuʿmān, also a Companion,[^i6.346] was the first child born in Islam among the [[al-Anṣār|Anṣār]], fourteen months after the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i6.346b] Bashīr also had a daughter.[^s4.369]
 
----
+## Islam and campaigns
 
-## 3. Independent Expeditionary Commands (7 AH)
-The Prophet ﷺ appointed Bashīr b. Saʿd commander over two strategic military expeditions in the year 7 AH (*al-Iṣābah*, 1:442; *Subul al-Hudā*, 6:132, 134):
+He was present at the second pledge of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]], at [[Ghazwat Badr al-Kubrā|Badr]] and in what came after it.[^b9.538] It is said that he was the first of the Anṣār to accept Islam.[^b9.538]
 
-### 1. Sariyyat Bashīr b. Saʿd to Banū Murrah at Fadak (Shaʿbān 7 AH)
-- Dispatched in Shaʿbān with thirty men toward Banū Murrah at Fadak (*Subul al-Hudā*, 6:132).
-- They encountered the enemy shepherds and seized cattle and sheep. However, the confederates rallied an overwhelming host (*al-dahm*) under the cover of night, engaging in a fierce archery duel until the Muslims exhausted their arrows.
-- At daybreak, the enemy charged. Bashīr fought with immense bravery until he was severely wounded (*urtuththa*) and struck in his heel, left for dead among the fallen (*Subul al-Hudā*, 6:132).
-- When evening fell, Bashīr dragged himself to Fadak, sheltered for several days until his wounds began to heal, and then made his way back safely to Madīnah (*Subul al-Hudā*, 6:132).
+While the [[Ghazwat al-Khandaq|trench]] was being dug, his wife sent their daughter with a bowl of dates, carried in the edge of her garment, to Bashīr and to her maternal uncle ʿAbdullāh b. Rawāḥah. The Messenger of Allāh ﷺ called her, took the dates in his palm, which they did not fill, and scattered them over a cloth.[^s4.369] He then had the people of the trench called to the morning meal. They ate, and the dates kept increasing until they left, still falling from the edges of the cloth.[^s4.370]
 
-### 2. Sariyyat Bashīr b. Saʿd to Yaman & Jubār (Shawwāl 7 AH)
-- In Shawwāl of the same year, intelligence reached Madīnah that a coalition of Ghaṭafān had assembled under ʿUyaynah b. Ḥiṣn al-Fazārī to march upon Madīnah (*Subul al-Hudā*, 6:134).
-- The Prophet ﷺ summoned Bashīr, tied a war banner for him, and dispatched him with three hundred men, guided by Ḥusayl b. Nuwayrah (*Subul al-Hudā*, 6:134).
-- Marching by night and concealing themselves by day, they struck Yaman and Jubār near al-Janāb, scattering the enemy forces, neutralizing ʿUyaynah's scout, capturing two prisoners who subsequently accepted Islam before the Prophet ﷺ, and securing extensive livestock (*Subul al-Hudā*, 6:134).
+On the way to [[ʿUmrat al-Qaḍāʾ]], when the Prophet ﷺ reached [[Dhū al-Ḥulayfah]], he sent the horses ahead and put Bashīr over the weapons.[^s5.190] Those who saw the many weapons with Bashīr hurried to [[Quraysh]] and told them of the horses and arms.[^s5.190]
 
----
+## The sariyyah to Fadak
 
-## 4. Decisive Statesmanship at Saqīfat Banī Sāʿidah (11 AH)
-Following the passing of the Messenger of Allāh ﷺ, when the Anṣār convened at **[[Saqīfat Banī Sāʿidah]]** and debate arose between the Anṣār and the Muhājirūn over the succession, Bashīr b. Saʿd played a historic, pivotal role (*al-Iṣābah*, 1:442; *Subul al-Hudā*, 12:313).
-- **The Voice of Unity & Principle**: Standing before his own tribe of Khazraj, Bashīr addressed the assembly with supreme piety:
-  > «يَا مَعْشَرَ الْأَنْصَارِ، إِنَّا وَإِنْ كُنَّا أُولِي فَضِيلَةٍ فِي جِهَادِ الْمُشْرِكِينَ وَسَابِقَةٍ فِي هَذَا الدِّينِ، فَمَا أَرَدْنَا بِهِ إِلَّا رِضَا رَبِّنَا وَطَاعَةَ نَبِيِّنَا... أَلَا فَلَا تَبْتَغُوا بِهِ عَرَضَ الدُّنْيَا... وَإِنَّ مُحَمَّدًا ﷺ كَانَ مِنْ قُرَيْشٍ، وَقَوْمُهُ أَحَقُّ بِهِ وَأَوْلَى»
-  > *"O assembly of the Anṣār! Though we possess preeminence in striving against the polytheists and precedence in this faith, we sought thereby nothing except the pleasure of our Lord and obedience to our Prophet... Let us not seek worldly dominion through it! Indeed, Muḥammad ﷺ was from Quraysh, and his people have the greatest right and claim to him."*
-- **The First Anṣārī to Give the Pledge**:
-  - When **[[Abū Bakr al-Ṣiddīq]]** ﵁ offered the pledge to ʿUmar and Abū ʿUbaydah, they refused to precede him.
-  - Bashīr b. Saʿd sprang forward and was the first man among the Anṣār to place his hand in the hand of Abū Bakr and take the pledge of allegiance (*al-Iṣābah*, 1:442; *Subul al-Hudā*, 12:313).
-  - Seeing Bashīr's resolute initiative, **[[Usayd b. Ḥuḍayr]]** ﵁ and the chieftains of Aws rose immediately to follow, sealing the consensus of the Ummah and averting civil fracture (*Subul al-Hudā*, 12:313).
+In Shaʿbān of the year 7 the Prophet ﷺ sent Bashīr with thirty men against Banū Murrah at Fadak. He met their shepherds, who told him that the people were out in their desert grounds, and he drove off the camels and sheep towards [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.132] A large force, alerted to the raid, overtook him at night, and the two sides exchanged arrows until those of Bashīr's men were used up. In the morning the men of Murrah charged and struck down his companions, and some fled. Bashīr fought fiercely until he was carried down wounded. He was struck on the ankle and was said to have died, and the enemy went back with their animals.[^s6.132]
 
----
+He remained among the slain until evening, then dragged himself to Fadak and stayed with Jews there for some days until he had recovered from his wounds, after which he returned to Madīnah. ʿUlbah b. Zayd al-Ḥārithī was the first to bring news of the loss.[^s6.132] When it reached the Prophet ﷺ, he made [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ ready to go to the place where Bashīr's companions had fallen. Ghālib b. ʿAbdillāh al-Laythī then arrived victorious from al-Kadīd, and the Prophet ﷺ told al-Zubayr to stay and sent Ghālib with two hundred men.[^s6.140]
 
-## 5. Campaigns in Iraq & Martyrdom at ʿAyn al-Tamr (12 AH)
-- During the caliphate of Abū Bakr al-Ṣiddīq ﵁, Bashīr marched to the Iraqi frontier under the supreme command of **[[Khālid b. al-Walīd]]** ﵁.
-- He participated with distinction in the early engagements against the Persian forces and their Arab confederates.
-- In the year 12 AH, during the siege and storming of the fortress of **ʿAyn al-Tamr**, Bashīr b. Saʿd was struck down in battle, attaining the coveted crown of martyrdom (*al-Iṣābah*, 1:442).
+## The sariyyah to Yumn and Jubār
 
----
+In Shawwāl of the same year word reached the Prophet ﷺ that ʿUyaynah b. Ḥiṣn al-Fazārī, not yet a Muslim, had arranged with a body of [[Ghaṭafān]] at al-Jināb to march with them against him. He tied a banner for Bashīr and sent him with three hundred men, with Ḥusayl b. Nuwayrah as guide.[^s6.134] They travelled by night and hid by day until they reached Yumn and Jubār, towards al-Jināb, [[Khaybar]] and Wādī al-Qurā. They took many camels, while the herdsmen fled and warned the gathering, which dispersed to the upper parts of its land.[^s6.134]
 
-## 6. References
-1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1, p. 442 (entry 694); vol. 8, p. 244 (entry 11502).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 4, p. 354; vol. 6, pp. 132, 134 (*Sarāyā Bashīr b. Saʿd*); vol. 12, p. 313 (*Saqīfat Banī Sāʿidah*), p. 433 (*Kayfiyyat al-Ṣalāt*).
-3. *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Hibah; *Ṣaḥīḥ Muslim*, Kitāb al-Hibāt and Kitāb al-Ṣalāt.
+Bashīr found their camping places empty. His men killed a spy of ʿUyaynah's, then came upon ʿUyaynah's force unawares and skirmished with it until it was routed. They took two prisoners and brought them with the camels to the Prophet ﷺ. The two accepted Islam, and he let them go.[^s6.134]
+
+## The gift to al-Nuʿmān
+
+Al-Nuʿmān's mother asked Bashīr for a gift to her son from his property. Bashīr put it off for a year and then decided to give it.[^musl1623] ʿAmrah said that she would not be content until the Messenger of Allāh ﷺ witnessed it,[^bukh2587] and Bashīr took the boy by the hand to him.[^bukh2650] He said that he had given his son a slave. The Prophet ﷺ asked whether he had given all his children the like of it, and when Bashīr said no, he told him to take it back.[^bukh2586] In another report he said, "Fear Allāh and be just between your children," and Bashīr went back and took back the gift.[^bukh2587] In others he said, "Do not make me a witness to injustice,"[^bukh2650] or "Then have someone other than me witness this," and asked whether Bashīr would not like his children to be equally dutiful to him. Bashīr said that he would, and the Prophet ﷺ said, "Then do not."[^musl1623] Al-Nasāʾī narrated the ḥadīth of the gift from Bashīr.[^b9.538]
+
+## The blessing on the Prophet ﷺ
+
+The Messenger of Allāh ﷺ came to a gathering of [[Saʿd b. ʿUbādah]] ﵁, and Bashīr said to him, "Allāh has commanded us to invoke blessings upon you, Messenger of Allāh; how shall we do so?" The Prophet ﷺ was silent until those present wished that Bashīr had not asked. He then said: "Say: O Allāh, bless Muḥammad and the family of Muḥammad as You blessed the family of Ibrāhīm, and send benediction on Muḥammad and the family of Muḥammad as You sent benediction on the family of Ibrāhīm; among all peoples You are Praiseworthy, Glorious. And the greeting of peace is as you have learned."[^musl405]
+
+## The pledge at al-Saqīfah
+
+At the [[Saqīfat Banī Sāʿidah|Saqīfah]] Bashīr was among the first to give Abū Bakr the pledge of allegiance.[^b9.538] Accounts differ on whether he or [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ pledged first:
+
+- According to Ibn ʿUqbah, [[Usayd b. Ḥuḍayr]] ﵁ and Bashīr rose, racing each other to pledge. ʿUmar got there before them both, and then the two pledged together.[^s12.313]
+- [[Ibn Isḥāq]], in some narrations, and [[Ibn Saʿd]] have it that Bashīr got there before ʿUmar.[^s12.313] A report of Ibn Saʿd from al-Qāsim b. Muḥammad likewise names Bashīr as the man who pledged before ʿUmar.[^b8.86]
+
+He is also described as the first of the Anṣār to pledge,[^b9.538] a point elsewhere reported only as something said.[^i1.442]
+
+## Death
+
+Bashīr was with [[Khālid b. al-Walīd]] ﵁ in his wars[^b9.538] and was martyred with him at ʿAyn al-Tamr in the year 12, in the caliphate of Abū Bakr.[^i1.442]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh2586]: *Ṣaḥīḥ al-Bukhārī*, no. 2586.
+[^bukh2587]: *Ṣaḥīḥ al-Bukhārī*, no. 2587.
+[^bukh2650]: *Ṣaḥīḥ al-Bukhārī*, no. 2650.
+[^musl405]: *Ṣaḥīḥ Muslim*, no. 405.
+[^musl1623]: *Ṣaḥīḥ Muslim*, no. 1623.
+[^s4.369]: *Subul al-Hudā*, 4:369, from Ibn Isḥāq and Abū Nuʿaym.
+[^s4.370]: *Subul al-Hudā*, 4:370.
+[^s5.190]: *Subul al-Hudā*, 5:190.
+[^s6.132]: *Subul al-Hudā*, 6:132, from al-Wāqidī and Ibn Saʿd.
+[^s6.134]: *Subul al-Hudā*, 6:134, from Ibn Saʿd.
+[^s6.140]: *Subul al-Hudā*, 6:140, from al-Wāqidī and Ibn Isḥāq.
+[^s12.313]: *Subul al-Hudā*, 12:313, where the name is printed «بشر», with the kunyah Abū al-Nuʿmān b. Bashīr.
+[^i1.442]: *al-Iṣābah*, no. 694 (1:442).
+[^i6.346]: *al-Iṣābah*, 6:346.
+[^i6.346b]: *al-Iṣābah*, 6:346, from al-Wāqidī.
+[^i8.244]: *al-Iṣābah*, 8:244.
+[^b8.86]: *al-Bidāyah wa-l-Nihāyah*, 8:86.
+[^b9.538]: *al-Bidāyah wa-l-Nihāyah*, 9:538.
