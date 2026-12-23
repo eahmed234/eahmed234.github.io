@@ -1183,3 +1183,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I7.59.09 — Abū Jandal is said to have asked safety for Suhayl, while the report quoted (I7.59.10) names «ابني عبد الله»; reading taken: both as printed, the two not identified
 - 2026-12-23 · ledger · I7.59.11 — death at al-Yamāmah aged thirty-eight, on Khalīfah, Ibn Isḥāq, Abū Maʿshar and others (the old note had ʿAmwās, 18 AH); reading taken: as printed, with those authorities
 - 2026-12-23 · rewrite · I4.107.01–03 — ʿAbdullāh's entry gives him the flight at Badr, the safety at the Conquest and death at al-Yamāmah, which I7.59 gives Abū Jandal; B10.83.02 has Abū Jandal die at ʿAmwās; reading taken: all three stated in the disputes section, no verdict
+- 2026-12-23 · verify · I7.59.07 — *al-Iṣābah* prints «سهل بن سعد» for the words at Ṣiffīn, which K 4189 and M 1785 give to Sahl b. Ḥunayf; reading taken: Sahl b. Ḥunayf, footnoted to the Ṣaḥīḥayn only
