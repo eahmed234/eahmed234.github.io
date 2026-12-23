@@ -118,7 +118,7 @@ All entries follow strict academic **IJMES transliteration** (e.g., *ʾalā kull
 
 ### 4. The Culmination & Departure (10–11 AH)
 - [[Ḥajjat al-Wadāʿ]] (Dhū al-Ḥijjah 10 AH) — *The Farewell Pilgrimage & Universal Charter*
-- [[Sariyyat Usāmah b. Zayd]] (Ṣafar–Rabīʿ 11 AH) — *The Final Deployment of the Prophet ﷺ and First Victory of the Caliphate*
+- [[Sariyyat Usāmah b. Zayd]] (Ṣafar–Rabīʿ 11 AH) — *To Ubnā, ordered by the Prophet ﷺ and sent out by Abū Bakr*
 - [[Wafāt al-Nabī]] (12 Rabīʿ al-Awwal 11 AH) — *Passing to the Highest Companion (al-Rafīq al-Aʿlā)*
 - [[Saqīfat Banī Sāʿidah]] (11 AH) — *The Council and Consensus upon the First Caliph*
 

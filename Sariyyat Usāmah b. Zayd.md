@@ -5,129 +5,97 @@ aliases:
   - Expedition of Usamah ibn Zayd
   - Jaysh Usamah
   - Army of Usama
-  - البعث الأخير
 type: event
 tags:
   - event
+  - 11-ah
   - sariyyah
   - byzantine
   - sham
   - usamah
   - unverified
-date_hijri: Ṣafar–Rabīʿ al-Ākhar in the year eleven AH (May–June 632 CE)
-location: "Ubnā (in the land of al-Sharāh near al-Balqāʾ, southern Jordan) and [[al-Jurf]]"
+date_hijri: Ordered in late Ṣafar 11 AH; set out at the new moon of Rabīʿ al-Ākhir
+date_gregorian: May–June 632 CE
+location: "Ubnā, in the land of al-Sharāh in the region of al-Balqāʾ"
 commanders_muslim:
-  - "[[Usāmah b. Zayd]] ﵁ (Supreme Commander)"
-  - "[[Buraydah b. al-Ḥuṣayb]] ﵁ (Standard-Bearer)"
-commanders_enemy: Byzantine frontier garrisons and Ghassānid auxiliaries
-forces_muslim: 3,000 warriors (including 1,000 cavalry; Subul al-Hudā 6:250)
-casualties_muslim: None; the entire army returned safely without a single casualty (Subul al-Hudā 6:250)
-casualties_enemy: Garrison combatants at Ubnā slain (including the killer of Zayd b. Ḥārithah); prisoners and livestock captured
-outcome: Decisive Muslim victory; strategic border secured; Roman offensive thwarted; Heraclius posted frontier guards at al-Balqāʾ
-primary_source: "*Subul al-Hudā*, 6:248–254; *al-Iṣābah*, 1:202–203; *al-Iṣābah*, 2:497"
+  - "[[Usāmah b. Zayd]] ﵁"
+standard_bearer: "[[Buraydah b. al-Ḥuṣayb]] ﵁"
+adversaries: The people of Ubnā
+forces_muslim: 3,000, among them 1,000 horsemen
+casualties_muslim: None
+booty: Spoils and captives
+outcome: Ubnā raided; the force returned to Madīnah without loss
+primary_source: "*Subul al-Hudā*, 6:248–252"
 ---
 
 # Sariyyat Usāmah b. Zayd (سرية أسامة بن زيد إلى أبنى)
-*The Expedition of Usāmah b. Zayd to Ubnā — The Final Deployment of the Prophet ﷺ and the First Imperial Triumph of the Caliphate*
+*The expedition to Ubnā, ordered by the Prophet ﷺ before his death and sent out by Abū Bakr ﵁*
 
-> [!NOTE] Scholarly Provenance & Primary Source
-> This master entry is derived strictly from *Subul al-Hudā*, Volume 6, *al-Bāb al-Thamānūn fī Sariyyat Usāmah b. Zayd b. Ḥārithah ilā Ubnā* (pp. 248–254), cross-referenced with *al-Iṣābah*, 1:202–203; *al-Iṣābah*, 2:497. Al-Ṣāliḥī synthesizes the accounts of [[Ibn Isḥāq]], [[al-Wāqidī]], and [[Ibn Saʿd]].
+The expedition (*sariyyah*) of [[Usāmah b. Zayd]] ﵄ was sent to Ubnā, in the land of al-Sharāh, a mountain, in the region of al-Balqāʾ.[^s6.248][^s6.251] The Prophet ﷺ ordered it in late Ṣafar of 11 AH, against the Romans, and told Usāmah to march to the place where his father had been killed.[^s6.248] He died before it left, and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent it on.[^i1.202] Usāmah raided Ubnā, took captives and spoils, and returned to [[al-Madīnah al-Munawwarah|Madīnah]] without any Muslim being struck.[^s6.250]
 
----
+## The order
 
-## 1. Context & Strategic Objectives
+After [[Ḥajjat al-Wadāʿ|his Ḥajj]] the Prophet ﷺ stayed in Madīnah for the rest of Dhū al-Ḥijjah and for al-Muḥarram. He kept mentioning the killing of [[Zayd b. Ḥārithah]], [[Jaʿfar b. Abī Ṭālib]] and his companions ﵃, and grieved over them greatly.[^s6.248] Zayd had been killed commanding the [[Ghazwat Muʾtah|expedition of Muʾtah]].[^i2.497]
 
-Following the Farewell Pilgrimage (**[[Ḥajjat al-Wadāʿ]]**) in Dhū al-Ḥijjah 10 AH, the Messenger of Allāh ﷺ returned to Madīnah (*Subul al-Hudā*, 6:248). Throughout the winter months of 11 AH, the memory of the heroic martyrdom of his adopted son **[[Zayd b. Ḥārithah]]** ﵁, **[[Jaʿfar b. Abī Ṭālib]]** ﵁, and **[[ʿAbdullāh b. Rawāḥah]]** ﵁ at the Battle of Muʾtah (**[[Ghazwat Muʾtah]]**, 8 AH) weighed heavily upon his noble heart (*Subul al-Hudā*, 6:248).
+On Monday, with four nights remaining of Ṣafar in the year eleven, he ordered the people to prepare earnestly for a campaign against the Romans. The next day he summoned Usāmah, put him in command of the army and told him: "March in the name of Allāh and with His blessing until you reach the place where your father was killed, and let the horses trample them." He was to raid the people of Ubnā in the morning and set fire upon them, march fast enough to outrun the news, stay only briefly if Allāh granted him victory, take guides, and send spies and scouts ahead.[^s6.248] Usāmah was then twenty according to Ibn Saʿd, or eighteen according to Ibn Abī Khaythamah, these being the ages given for him at the Prophet's ﷺ death.[^i1.202]
 
-On Monday, four nights remaining in Ṣafar of the year eleven AH, the Messenger of Allāh ﷺ ordered the mobilization of a major military expedition against the Byzantine Empire (*al-Rūm*) (*Subul al-Hudā*, 6:248). On the following day (Tuesday), the Prophet ﷺ summoned **[[Usāmah b. Zayd]]** ﵁—then a youth of eighteen or twenty years—and formally invested him with supreme command:
+On Wednesday the Prophet's ﷺ illness began, with fever and headache. On Thursday morning he tied a banner for Usāmah with his own hand and told him to campaign in the name of Allāh against whoever disbelieved in Allāh, not to act treacherously, not to kill a child or a woman, and not to wish to meet the enemy, "for you may be tried by them". They were to ask Allāh to suffice them against the enemy and hold back their might; if the enemy met them with clamour, they were to keep calm and silent and not dispute among themselves, lest they lose heart; and they were to know that Paradise is beneath the flashing (*al-bāriqah*).[^s6.248]
 
-> «يَا أُسَامَةُ، سِرْ عَلَى اسْمِ اللَّهِ وَبَرَكَتِهِ حَتَّى تَنْتَهِيَ إِلَى مَقْتَلِ أَبِيكَ فَأَوْطِئْهُمُ الْخَيْلَ! فَقَدْ وَلَّيْتُكَ هَٰذَا الْجَيْشَ، فَأَغِرْ صَبَاحًا عَلَى أَهْلِ أُبْنَى وَحَرِّقْ عَلَيْهِمْ، وَأَسْرِعِ السَّيْرَ تَسْبِقِ الْأَخْبَارَ، فَإِنْ أَظْفَرَكَ اللَّهُ فَأَقْلِلِ اللُّبْثَ فِيهِمْ، وَخُذْ مَعَكَ الْأَدِلَّاءَ، وَقَدِّمِ الْعُيُونَ وَالطَّلَائِعَ أَمَامَكَ!»
-> *"O Usāmah! March upon the Name of Allāh and His blessing until you reach the place where your father was slain, and trample them with cavalry! For I have placed you in command of this army. Launch a morning assault upon the folk of Ubnā, set fire to their positions, and hasten your march so as to outstrip the news. If Allāh grants you victory, shorten your stay among them, take reliable guides with you, and send forward scouts and vanguards before you!"* (*Subul al-Hudā*, 6:248).
+Usāmah went out with the banner, handed it to [[Buraydah b. al-Ḥuṣayb]] al-Aslamī ﵁, and encamped at [[al-Jurf]], three miles from Madīnah.[^s6.248][^s6.251] The leading men of the first [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]] answered the call, among them [[ʿUmar b. al-Khaṭṭāb]], [[Abū ʿUbaydah b. al-Jarrāḥ]], [[Saʿd b. Abī Waqqāṣ]], [[Saʿīd b. Zayd]], [[Qatādah b. al-Nuʿmān]] and Salamah b. Aslam ﵃. Abū Bakr ﵁ is also named among them, though this is disputed.[^s6.248]
 
----
+## Objections to Usāmah's command
 
-## 2. The Binding of the Banner & The Rules of Just Engagement
+The Prophet ﷺ felt some relief in his illness, came out with his head bound and said «أيها الناس أنفذوا بعث أسامة» ("O people, send off the force of Usāmah"), then went in. [[ʿAyyāsh b. Abī Rabīʿah]] al-Makhzūmī ﵁, the most outspoken of the objectors, said: "Is this boy put in command over the Muhājirūn?" The talk grew. ʿUmar ﵁ rebutted some of those who said such things and informed the Prophet ﷺ, who became very angry.[^s6.248] With a band round his head and wearing a cloak, he went up the pulpit and praised Allāh.[^s6.249]
 
-On Wednesday, two nights remaining in Ṣafar, the Prophet's fatal illness began with severe fever and headache (*Subul al-Hudā*, 6:248). 
+He said: "If you criticise his command, you used to criticise the command of his father before. By Allāh, he was fit for command, and he was among the people dearest to me, and this one is among the people dearest to me after him."[^bukh4469] In another report he said on the pulpit that Usāmah too was fit for command, and charged them concerning him, "for he is one of the righteous among you".[^musl2426]
 
-Despite his suffering, on Thursday morning the Prophet ﷺ tied the great military banner with his own blessed hands and presented it to **[[Usāmah b. Zayd]]** ﵁, delivering his martial charter (*Subul al-Hudā*, 6:248):
-> «اغْزُ بِسْمِ اللَّهِ فِي سَبِيلِ اللَّهِ، فَقَاتِلْ مَنْ كَفَرَ بِاللَّهِ! اغْزُوا وَلَا تَغْدِرُوا، وَلَا تَقْتُلُوا وَلِيدًا وَلَا امْرَأَةً، وَلَا تَتَمَنَّوْا لِقَاءَ الْعَدُوِّ، فَإِنَّكُمْ لَا تَدْرُونَ لَعَلَّكُمْ تُبْتَلَوْنَ بِهِمْ، وَلَٰكِنْ قُولُوا: اللَّهُمَّ اكْفِنَاهُمْ بِمَا شِئْتَ وَاكْفُفْ بَأْسَهُمْ عَنَّا! فَإِنْ لَقُوكُمْ قَدْ جَلَبُوا وَضَجُّوا فَعَلَيْكُمْ بِالسَّكِينَةِ وَالصَّمْتِ، وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ... وَاعْلَمُوا أَنَّ الْجَنَّةَ تَحْتَ الْبَارِقَةِ!»
-> *"March in the Name of Allāh, in the cause of Allāh, and fight those who disbelieve in Allāh! March and do not betray, do not kill a newborn child nor a woman, and do not wish to encounter the enemy, for you do not know if you may be tested through them; rather say: 'O Allāh, suffice us against them however You will, and withhold their might from us!' And if they encounter you shouting and clamoring, maintain serenity and silence, and do not dispute lest you falter and your strength depart... And know that Paradise lies beneath the flash of swords!"* (*Subul al-Hudā*, 6:248).
+The Muslims who were going out with Usāmah, ʿUmar among them, then took leave of the Prophet ﷺ and went on to the camp. [[Umm Ayman]] ﵂ asked him to let Usāmah stay in camp until he recovered, since Usāmah would get no good of himself if he left in such a state; he answered: "Send off the force of Usāmah." The people spent the night of Sunday at the camp.[^s6.249]
 
-Usāmah marched out of Madīnah and handed the tied standard to **[[Buraydah b. al-Ḥuṣayb]]** al-Aslamī ﵁ (*Subul al-Hudā*, 6:248). The army encamped at **[[al-Jurf]]**, three miles north of Madīnah.
+## The Prophet's death
 
-The muster included the foremost elders of the Muhājirūn and Anṣār: **[[Abū Bakr al-Ṣiddīq]]** ﵁, **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, **[[Abū ʿUbaydah b. al-Jarrāḥ]]** ﵁, **[[Saʿd b. Abī Waqqāṣ]]** ﵁, **[[Saʿīd b. Zayd]]** ﵁, **[[Qatādah b. al-Nuʿmān]]** ﵁, and **Salamah b. Aslam b. Ḥarīsh** ﵁ (*Subul al-Hudā*, 6:248).
+Usāmah came in from the camp on Sunday, when the Prophet ﷺ was gravely ill; it was the day they gave him medicine by the side of the mouth.[^s6.249][^s6.252] With eyes streaming, Usāmah bent over him and kissed him. The Prophet ﷺ did not speak, but began raising his hands to the sky and placing them on Usāmah, as though praying for him, and Usāmah returned to the camp.[^s6.249]
 
----
+On Monday the Prophet ﷺ woke recovered, and told Usāmah: "Set out in the morning with the blessing of Allāh." Abū Bakr ﵁ asked leave to go to al-Sunḥ and went. Usāmah returned to the camp and, when the day was well advanced, ordered the people to set off. He was about to mount when a messenger from his mother Umm Ayman told him that the Prophet ﷺ was dying. He came to Madīnah with ʿUmar and Abū ʿUbaydah ﵄, and they reached the Prophet ﷺ as he was giving up his soul; he died that day. The Muslims camped at al-Jurf came back into Madīnah, and Buraydah planted the tied banner at the Prophet's ﷺ door.[^s6.249]
 
-## 3. The Prophetic Defence of Usāmah's Command
+## Abū Bakr sends the army
 
-Certain individuals expressed hesitation at appointing an unproven youth of eighteen or twenty years over the venerable senior companions of Badr and Ḥudaybiyah (*Subul al-Hudā*, 6:248; *al-Iṣābah*, 1:202).
+When allegiance had been given to Abū Bakr ﵁, he ordered Buraydah to take the banner to Usāmah's house and not to untie it until Usāmah had campaigned against the enemy, and he told Usāmah to carry through the mission on which the Prophet ﷺ had sent him. The people were ordered out and encamped where they had been before. When the Arabs apostatised, Abū Bakr was urged to hold Usāmah back, and he refused.[^s6.249]
 
-When news reached the Messenger of Allāh ﷺ, he became exceedingly angered. Despite his intense physical weakness, he walked out with a cloth bound tightly around his head, wrapped in a velvet cloak (*qaṭīfah*), ascended the pulpit (*minbar*), and proclaimed (*Subul al-Hudā*, 6:249; *al-Iṣābah*, 1:202):
+He walked to Usāmah's house and asked him to leave ʿUmar behind with his permission, and Usāmah agreed. His crier then announced that none of those who had answered the call in the Prophet's ﷺ lifetime was to stay behind, and that anyone slow to leave who was brought to him would be made to catch up on foot. No one stayed behind.[^s6.250]
 
-> «أَمَّا بَعْدُ أَيُّهَا النَّاسُ، فَمَا مَقَالَةٌ بَلَغَتْنِي عَنْ بَعْضِكُمْ فِي تَأْمِيرِي أُسَامَةَ؟! وَلَئِنْ طَعَنْتُمْ فِي إِمَارَتِي أُسَامَةَ لَقَدْ طَعَنْتُمْ فِي إِمَارَتِي أَبَاهُ مِنْ قَبْلِهِ! وَايْمُ اللَّهِ إِنْ كَانَ لَلْإِمَارَةِ لَخَلِيقًا، وَإِنَّ ابْنَهُ مِنْ بَعْدِهِ لَخَلِيقٌ لِلْإِمَارَةِ، وَإِنْ كَانَ لَمِنْ أَحَبِّ النَّاسِ إِلَيَّ، وَإِنَّهُمَا لَمَخِيلَانِ لِكُلِّ خَيْرٍ، فَاسْتَوْصُوا بِهِ خَيْرًا فَإِنَّهُ مِنْ خِيَارِكُمْ!»
-> *"As to what follows, O mankind! What is this talk that has reached me from some of you concerning my appointing Usāmah as commander?! If you criticize my appointing Usāmah, you have already criticized my appointing his father before him! And by Allāh, his father was truly worthy of command, and his son after him is truly worthy of command! Indeed, his father was among the most beloved of people to me, and this one is among the most beloved of people to me after him; both are suited for every good, so receive my counsel to treat him well, for he is among the best of you!"* (*Subul al-Hudā*, 6:249).
+Usāmah rode from al-Jurf at the new moon of Rabīʿ al-Ākhir with three thousand, among them a thousand horsemen. Abū Bakr went beside him for a while and said: "I commit to Allāh your religion, your trust and the last of your deeds." He told him to carry out the command of the Prophet ﷺ: "I neither order you to it nor forbid you it; I am only carrying out a command which the Messenger of Allāh ﷺ gave."[^s6.250]
 
-The Prophet ﷺ descended and entered his house. The Companions continued joining the camp at al-Jurf. When Usāmah's mother **[[Umm Ayman]]** ﵂ pleaded: *"O Messenger of Allāh, if you would only permit Usāmah to remain in camp until you recover, for if he departs in this state he will not profit himself,"* the Prophet ﷺ insisted: **«أنفذوا بعث أسامة»** (*"Dispatch the army of Usāmah!"*) (*Subul al-Hudā*, 6:249).
+## The raid on Ubnā
 
----
+Usāmah set out quickly through quiet country, among Juhaynah and others of Quḍāʿah who had not turned back from Islam. He halted at Wādī al-Qurā and marched to Ubnā in twenty nights. His scout Ḥurayth, of Banū ʿUdhrah, went ahead to Ubnā and met him again two nights short of it, reporting that the people were off their guard and had gathered no forces, and urging him to march before they did.[^s6.250]
 
-## 4. The Last Parting & The Passing of the Prophet ﷺ
+Usāmah drew up his men and launched the raid, spreading them against the enemy from every side.[^s6.250][^s6.252] He killed whoever came out against him and took captive those he could, burned their dwellings and tillage, so that the smoke rose in whirls, and sent the horses ranging through their open grounds. He rode his father's horse, Sabḥah, and killed his father's killer. The army spent the rest of the day gathering the spoils. He gave two shares to the horse and one to the horseman, and took the like for himself.[^s6.250]
 
-On Sunday, the illness overcame the Prophet ﷺ. Usāmah walked from al-Jurf into Madīnah to visit him. The Prophet ﷺ was unable to speak; he raised his hands to the heavens and gently lowered them upon Usāmah in silent supplication (*Subul al-Hudā*, 6:249).
+## Return
 
-On Monday morning (12 Rabīʿ al-Awwal 11 AH), the Prophet ﷺ awoke feeling refreshed. Usāmah entered upon him, and the Prophet ﷺ smiled and commanded him:
-> «اغْدُ عَلَى بَرَكَةِ اللَّهِ!»
-> *"Depart at dawn upon the blessing of Allāh!"* (*Subul al-Hudā*, 6:249).
+That evening Usāmah ordered the army to set off. He marched hard and reached Wādī al-Qurā in nine nights, sent a messenger to Madīnah with news of their safety, and then covered the rest of the way at a moderate pace in six. Not one of the Muslims had been struck. Abū Bakr went out with the Muhājirūn and the people of Madīnah to meet them, rejoicing at their safety. Usāmah entered on Sabḥah behind the banner carried by Buraydah, prayed two *rakʿah*s in the mosque and went home.[^s6.250]
 
-Rejoicing at the Prophet's apparent recovery, Usāmah returned to al-Jurf and ordered the 3,000 warriors to mount. Just as he prepared to ride, a courier arrived from Umm Ayman reporting that the Prophet's condition had turned grave and that he was passing away (*Subul al-Hudā*, 6:249). Usāmah, ʿUmar, and Abū ʿUbaydah rushed into Madīnah, arriving as the Messenger of Allāh ﷺ breathed his last (*Subul al-Hudā*, 6:249). 
+Word of what he had done reached Heraclius at Ḥimṣ, and he stationed a guard force at al-Balqāʾ. It remained there until the armies came to Syria in the caliphate of Abū Bakr and ʿUmar ﵄.[^s6.250]
 
-The troops returned from al-Jurf to Madīnah, and Buraydah planted the tied banner beside the door of the Prophet's dwelling (*Subul al-Hudā*, 6:249).
+## Whether Abū Bakr was in the army
 
----
+[[al-Wāqidī]] and [[Ibn Saʿd]] state that Abū Bakr ﵁ was among those the Prophet ﷺ ordered out with Usāmah, and others follow them.[^s6.250] A report of [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] likewise says that the Prophet ﷺ sent a force with Abū Bakr in it under Usāmah's command.[^s6.251]
 
-## 5. The Decision of Abū Bakr al-Ṣiddīq ﵁
+Ibn Taymiyyah denied it: none of the people of knowledge, he said, had transmitted that the Prophet ﷺ sent Abū Bakr or ʿUthmān in Usāmah's army, and he could not have ordered Abū Bakr on campaign while ordering him to lead the people in prayer during his illness.[^s6.250] Al-Ṣāliḥī rejects both arguments: al-Wāqidī and Ibn Saʿd, authorities on the campaigns, did transmit it; and the army was intended before the illness began, and when it grew severe the Prophet ﷺ excepted Abū Bakr and ordered him to lead the prayer.[^s6.251]
 
-Following the allegiance at the Portico (**[[Saqīfat Banī Sāʿidah]]**), news arrived that Bedouin tribes across the Peninsula were renouncing Islam. The senior Companions approached the new Caliph **[[Abū Bakr al-Ṣiddīq]]** ﵁, counseling him:
-> *"The Arabs have rebelled against you; do not send away the sword and armor of the Muslims while Madīnah stands exposed!"* (*Subul al-Hudā*, 6:249).
+## References
 
-Abū Bakr delivered his historic, unshakeable reply (*Subul al-Hudā*, 6:249; *al-Iṣābah*, 1:202):
-> «وَالَّذِي لَا إِلَٰهَ إِلَّا هُوَ، لَوْ جَرَّتِ الْكِلَابُ بِأَرْجُلِ أَزْوَاجِ رَسُولِ اللَّهِ ﷺ مَا رَدَدْتُ جَيْشًا وَجَّهَهُ رَسُولُ اللَّهِ ﷺ، وَلَا حَلَلْتُ لِوَاءً عَقَدَهُ رَسُولُ اللَّهِ ﷺ!»
-> *"By Him besides Whom there is no deity! Even if wild dogs were to drag the feet of the wives of the Messenger of Allāh ﷺ, I would never recall an army dispatched by the Messenger of Allāh ﷺ, nor untie a banner tied by the Messenger of Allāh ﷺ!"*
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
 
-Abū Bakr ordered Buraydah to carry the banner back to al-Jurf and issued an imperial decree: *"I resolve that not a single man who was enlisted by the Messenger of Allāh ﷺ shall stay behind; whoever tarries shall be made to march on foot!"* (*Subul al-Hudā*, 6:250). 
-
-Abū Bakr visited Usāmah in his tent and requested permission to retain **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ in Madīnah to assist him in governing the state, to which Usāmah graciously agreed (*Subul al-Hudā*, 6:250). 
-
-On the first of Rabīʿ al-Ākhar in the year eleven AH, the Caliph walked on foot beside Usāmah's horse to see the army off, telling him: *"I entrust to Allāh your religion, your trust, and the seals of your deeds. Fulfill the command of the Messenger of Allāh ﷺ, for I neither command you nor forbid you, but merely execute what the Messenger of Allāh ﷺ commanded!"* (*Subul al-Hudā*, 6:250).
-
----
-
-## 6. The Raid on Ubnā & Decisive Victory
-
-Usāmah marched rapidly along the coastal highway through Juhaynah and Quḍāʿah—tribes that had remained steadfast upon Islam—until he reached Wādī al-Qurā, completing the distance to Ubnā in twenty days (*Subul al-Hudā*, 6:250).
-
-- **Intelligence**: A scout from Banū ʿUdhrah named Ḥurayth rode ahead, discovered that the Byzantine garrisons and local tribes were completely unaware of the approaching force, and returned two nights away from Ubnā urging immediate action (*Subul al-Hudā*, 6:250).
-- **The Dawn Attack**: Usāmah organized his battle lines and launched a lightning dawn raid upon Ubnā (*Subul al-Hudā*, 6:250). 
-- **Vindication of Zayd b. Ḥārithah**: Riding his father's renowned war-horse *Sabḥah*, Usāmah located and personally executed the man who had slain his father at Muʾtah (*Subul al-Hudā*, 6:250).
-- **Destruction of Enemy Depots**: The Muslim troops set fire to enemy encampments, captured livestock and prisoners, and spent the remainder of the day collecting the spoils (*Subul al-Hudā*, 6:250). Usāmah awarded two shares to each horse and one share to each rider, reserving an identical share for himself (*Subul al-Hudā*, 6:250).
-
----
-
-## 7. Return to Madīnah & Strategic Impact
-
-Usāmah ordered an immediate withdrawal to prevent Byzantine reinforcements from assembling. He covered the return to Wādī al-Qurā in nine days, dispatched a mounted messenger to announce their safety to Madīnah, and arrived outside the capital in six further days (*Subul al-Hudā*, 6:250).
-
-- **Triumphal Reception**: Caliph **[[Abū Bakr al-Ṣiddīq]]** ﵁, the Muhājirūn, and the citizens of Madīnah marched out to meet the returning warriors in jubilation (*Subul al-Hudā*, 6:250). 
-- Usāmah entered Madīnah riding *Sabḥah*, with the victorious white banner borne before him by **[[Buraydah b. al-Ḥuṣayb]]** ﵁ until he reached the Prophet's Mosque, where he prayed two units (*rakʿatayn*) of thanksgiving (*Subul al-Hudā*, 6:250).
-- Not a single Muslim was slain in the entire campaign (*Subul al-Hudā*, 6:250).
-- **Psychological Deterrence**: The Byzantine Emperor Heraclius, residing in Homs, was stunned by the boldness of the expedition, remarking that the Muslims must possess overwhelming domestic strength to launch an offensive force into Syria immediately upon the death of their Prophet (*Subul al-Hudā*, 6:250). Heraclius ordered permanent garrison guards stationed at al-Balqāʾ, while wavering Bedouin tribes abandoned ideas of attacking Madīnah, saying: *"Had these people lacked immense power, their army would never have departed!"*
-
----
-
-## 8. References
-
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 6, pp. 248–254 (*al-Bāb al-Thamānūn fī Sariyyat Usāmah b. Zayd b. Ḥārithah ilā Ubnā*).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 1, pp. 202–203, entry no. 89 (*Usāmah b. Zayd*); vol. 2, p. 497, entry no. 2897.
-3. *Ṣaḥīḥ al-Bukhārī*, *Kitāb al-Maghāzī: Baʿth Usāmah b. Zayd*.
+[^bukh4469]: *Ṣaḥīḥ al-Bukhārī*, no. 4469; see also no. 4468.
+[^musl2426]: *Ṣaḥīḥ Muslim*, no. 2426.
+[^s6.248]: *Subul al-Hudā*, 6:248.
+[^s6.249]: *Subul al-Hudā*, 6:249.
+[^s6.250]: *Subul al-Hudā*, 6:250.
+[^s6.251]: *Subul al-Hudā*, 6:251.
+[^s6.252]: *Subul al-Hudā*, 6:252.
+[^i1.202]: *al-Iṣābah*, no. 89 (1:202).
+[^i2.497]: *al-Iṣābah*, 2:497, from al-Wāqidī.
