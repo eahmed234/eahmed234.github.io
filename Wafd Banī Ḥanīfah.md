@@ -5,80 +5,65 @@ type: event
 tags:
   - event
   - wufud
-  - 10-ah
   - madinan_era
   - unverified
-date_hijri: "Late 10 AH"
-date_gregorian: "631/632 CE"
-leader: "Musaylimah b. Ḥabīb al-Kadhdhāb & Chieftains of Banū Ḥanīfah"
-adversaries:
-  - "[[Musaylimah al-Kadhdhāb]]"
-location: "Madīnah (The Prophetic Mosque & Dar Ramlah bint al-Ḥadath)"
+location: "Madīnah"
+outcome: "The Prophet ﷺ refused Musaylimah's demand; on returning to al-Yamāmah Musaylimah claimed to be a prophet"
 primary_source: "*Subul al-Hudā*, 6:326–328"
 ---
 
 # Wafd Banī Ḥanīfah (وفد بني حنيفة ومسيلمة الكذاب)
-*The delegation of Banū Ḥanīfah from al-Yamāmah, the confrontation with Musaylimah the Arch-Liar, the vision of the twin golden bracelets, and the diplomatic inviolability of envoys*
+*The delegation of Banū Ḥanīfah, with Musaylimah the Liar, to the Prophet ﷺ*
 
-## 1. Arrival of the Delegation in Madīnah
+The delegation of [[Banū Ḥanīfah]] came to the Messenger of Allāh ﷺ with Musaylimah b. Ḥabīb, called the Liar (*al-Kadhdhāb*), among them.[^s6.326] Musaylimah came to [[al-Madīnah al-Munawwarah|Madīnah]] with many of his people and said that he would follow Muḥammad ﷺ if he were given the affair after him. The Prophet ﷺ refused him even a piece of palm branch.[^bukh3620][^musl2273] Back in al-Yamāmah, Musaylimah claimed to be a prophet and a partner in the affair.[^s6.326]
 
-In late 10 AH, during **[[ʿĀm al-Wufūd]]**, the tribal delegation of **Banū Ḥanīfah** arrived in Madīnah from the fertile central plateau of al-Yamāmah (*Subul al-Hudā*, 6:326). They were accommodated at the residence of an Anṣārī woman from Banū al-Najjār, Ramlah bint al-Ḥadath (*Subul al-Hudā*, 6:326, 328). 
+## Arrival
+The delegation lodged in the house of a woman of the [[al-Anṣār|Anṣār]] from [[Banū al-Najjār]].[^s6.326] She was Ramlah bint al-Ḥadath, whose house was among [[Banū Qurayẓah]].[^s6.328] Banū Ḥanīfah are named for Ḥanīfah b. Lujaym b. Ṣaʿb.[^s6.328]
 
-Among their members was **Musaylimah b. Ḥabīb** (subsequently branded by the Prophet ﷺ as *al-Kadhdhāb*, the Arch-Liar) (*Subul al-Hudā*, 6:326). Seeking religious and political autonomy, Musaylimah arrogantly demanded:
-> «إن جعل لي محمد الأمر من بعده تبعته»
-> *"If Muḥammad grants me the leadership of authority after him, I will follow him!"* (*Subul al-Hudā*, 6:327).
+## Musaylimah and the Prophet ﷺ
+Musaylimah came to Madīnah in the Prophet's ﷺ time with many of his people and began saying, "If Muḥammad gives me the affair after him, I will follow him." The Messenger of Allāh ﷺ came to him with [[Thābit b. Qays|Thābit b. Qays b. Shammās]] ﵁, holding a piece of palm branch, and stood over him among his companions. He said: "If you asked me for this piece, I would not give it to you. You will not go beyond Allāh's command concerning you, and if you turn your back, Allāh will surely destroy you. I think you are the one about whom I was shown what I saw."[^bukh3620][^musl2273] He added, "This is Thābit, who will answer you for me," and left him.[^bukh4373][^musl2273] Thābit was the orator of the Messenger of Allāh ﷺ and used to answer the speeches of the delegations.[^musl2273b]
 
-## 2. Confrontation with the Palm Branch (*al-ʿAsīb*)
+## The two bracelets
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ asked what the Prophet ﷺ had meant by what he had been shown, and [[Abū Hurayrah]] ﵁ told him.[^bukh4374] The Messenger of Allāh ﷺ had said that while he was asleep he saw two bracelets of gold on his hands, and they troubled him. It was revealed to him in the dream to blow on them; he did so, and they flew away. He interpreted them as two liars who would come out after him: al-ʿAnsī, the man of Ṣanʿāʾ, and Musaylimah, the man of al-Yamāmah.[^bukh3621][^musl2274] In another report he was brought the treasuries of the earth, two bracelets of gold were put in his palm, and he interpreted them as the two liars between whom he was.[^bukh4375][^musl2274] Both men were already living in his time; their "coming out after" him refers to the showing of their strength and their claim to prophethood.[^musl2274b]
 
-The Messenger of Allāh ﷺ walked out to confront him directly, accompanied by the orator of the Prophet, **[[Thābit b. Qays]]** ﵁ (*Subul al-Hudā*, 6:327). In his hand, the Prophet ﷺ carried a single dry date-palm twig or leaf-stalk (*qiṭʿat jarīd / ʿasīb min saʿaf al-nakhl*) (*Subul al-Hudā*, 6:326, 327).
+## Return to al-Yamāmah
+When the delegation reached al-Yamāmah, Musaylimah apostatised and claimed to be a prophet, saying that he had been made a partner with Muḥammad ﷺ in the affair. He asked his people whether the Prophet ﷺ had not told them, when they mentioned him, "He is not the worst of you in position", and said that this was only because the Prophet ﷺ knew of the partnership. He composed rhymed prose in imitation of the Qurʾān, lifted the prayer from his followers and made wine and fornication lawful to them, while still testifying that the Messenger of Allāh ﷺ was a prophet. Banū Ḥanīfah agreed with him on that.[^s6.326]
 
-Standing over Musaylimah amidst his entourage, the Prophet ﷺ delivered a devastating, uncompromising rebuke:
-> «لَوْ سَأَلْتَنِي هَذِهِ الْقِطْعَةَ مَا أَعْطَيْتُكَهَا! وَلَنْ تَعْدُوَ أَمْرَ اللَّهِ فِيكَ، وَلَئِنْ أَدْبَرْتَ لَيَعْقِرَنَّكَ اللَّهُ! وَإِنِّي لَأَرَاكَ الَّذِي أُرِيتُ فِيهِ مَا رَأَيْتُ، وَهَذَا ثَابِتُ بْنُ قَيْسٍ يُجِيبُكَ عَنِّي!»
-> *"Even if you were to ask me for this dry palm-splinter in my hand, I would not give it to you! You shall never exceed what Allāh has decreed concerning you; and if you turn your back in rebellion, Allāh shall surely destroy you! Verily, I see that you are the very man shown to me in my vision; and this Thābit b. Qays shall answer you on my behalf!"* (*Subul al-Hudā*, 6:327).
+[[Abū Rajāʾ al-ʿUṭāridī]] recalled that he was a boy tending his family's camels when the Prophet ﷺ was sent, and that when they heard of his coming out they fled "to the Fire, to Musaylimah the Liar".[^bukh4377]
 
-The Prophet ﷺ then turned away and departed (*Subul al-Hudā*, 6:327).
+Allāh killed Musaylimah on the day of al-Yamāmah, which is counted among the miracles of prophethood.[^musl2273b]
 
-## 3. The Vision of the Twin Golden Bracelets
+## The letters and the envoys
+Musaylimah wrote to the Prophet ﷺ: "From Musaylimah, messenger of Allāh, to Muḥammad, Messenger of Allāh: I have been made a partner with you in the affair; half of the affair is ours; but [[Quraysh]] are not a people who act justly." The Messenger of Allāh ﷺ replied: "In the name of Allāh, the All-Merciful, the Compassionate. From Muḥammad, Messenger of Allāh, to Musaylimah the Liar: peace be upon whoever follows guidance. The earth is Allāh's; He gives it as inheritance to whom He wills of His servants, and the outcome belongs to the God-fearing." This exchange took place at the end of the year 10.[^s6.326]
 
-Explaining his words *«Verily, I see that you are the very man shown to me in my vision»*, the Prophet ﷺ related the authentic prophetic dream preserved in the Sahīhayn:
-> «بَيْنَا أَنَا نَائِمٌ رَأَيْتُ فِي يَدَيَّ سِوَارَيْنِ مِنْ ذَهَبٍ فَأَهَمَّنِي شَأْنُهُمَا، فَأُوحِيَ إِلَيَّ فِي الْمَنَامِ أَنْ أَنْفُخَهُمَا فَنَفَخْتُهُمَا فَطَارَا، فَأَوَّلْتُهُمَا كَذَّابَيْنِ يَخْرُجَانِ مِنْ بَعْدِي: أَحَدُهُمَا الْعَنْسِيُّ صَاحِبُ صَنْعَاءَ، وَالْآخَرُ مُسَيْلِمَةُ صَاحِبُ الْيَمَامَةِ»
-> *"While I was sleeping, I saw two bracelets of gold placed upon my hands, which distressed me. Then it was revealed to me in the dream to blow upon them; so I blew upon them and they flew away! I interpreted them as two grand impostors who would emerge after me: one of them al-ʿAnsī the ruler of Ṣanʿāʾ in Yemen, and the other Musaylimah the ruler of al-Yamāmah!"* (*Subul al-Hudā*, 6:327–328).
+When Musaylimah's two messengers brought his letter, the Prophet ﷺ asked them whether they said the same as Musaylimah, and the answer was yes. He said: "By Allāh, were it not that messengers are not killed, I would strike your necks."[^s6.327a] In another report the messengers were Ibn al-Nawwāḥah and Ibn Uthāl. Asked whether they testified that he was the Messenger of Allāh, they said, "We testify that Musaylimah is the messenger of Allāh." He said: "I believe in Allāh and His messengers; were I to kill any messenger, I would have killed you both." [[ʿAbdullāh b. Masʿūd]] ﵁ said that the Sunnah thus became established that messengers are not killed.[^s6.327b]
 
-## 4. Apostasy in al-Yamāmah & Exchange of Letters
+## Differences between the accounts
+In one account Musaylimah was brought to the Messenger of Allāh ﷺ screened with garments, while the Prophet ﷺ sat among his Companions holding a palm stalk (*ʿasīb*, a stripped branch). Musaylimah spoke to him and made a request, and the Prophet ﷺ replied that he would not give him even that stalk.[^s6.326]
 
-When the delegation returned to al-Yamāmah, Musaylimah apostatized, fabricated a false claim of co-prophethood, and claimed: *"I have been made a partner in authority with him!"* (*Subul al-Hudā*, 6:326). He composed absurd rhymed prose (*sajʿ*) mimicking the Qurʾān, abolished ritual prayers, and permitted wine and fornication (*Subul al-Hudā*, 6:326).
+[[Ibn Isḥāq]] reports a different story from an old man of Banū Ḥanīfah of al-Yamāmah. The delegation came to the Prophet ﷺ and left Musaylimah behind with their baggage. After accepting Islam they mentioned that a companion of theirs was guarding their baggage and riding camels. The Messenger of Allāh ﷺ ordered for him the same as he had ordered for them and said, "He is not the worst of you in position," meaning that he was guarding his companions' property. They then left and brought Musaylimah what the Prophet ﷺ had given him.[^s6.326]
 
-Musaylimah dispatched a letter to the Prophet ﷺ declaring:
-> «من مسيلمة رسول الله إلى محمد رسول الله: أما بعد فإني قد أشركت في الأمر معك، وإن لنا نصف الأمر، ولكن قريشا قوم يعتدون»
-> *"From Musaylimah the Messenger of Allāh to Muḥammad the Messenger of Allāh: I have been made a partner with you in authority; we possess half the earth, but Quraysh are a people who transgress!"* (*Subul al-Hudā*, 6:326).
+The report in the two *Ṣaḥīḥ*s, in which the Prophet ﷺ went to Musaylimah, is judged sounder than the earlier report of Ibn Isḥāq.[^s6.327c]
 
-The Prophet ﷺ dictated the definitive reply:
-> «بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ. مِنْ مُحَمَّدٍ رَسُولِ اللَّهِ إِلَى مُسَيْلِمَةَ الْكَذَّابِ: سَلَامٌ عَلَى مَنِ اتَّبَعَ الْهُدَى. أَمَّا بَعْدُ، فَإِنَّ الْأَرْضَ لِلَّهِ يُورِثُهَا مَنْ يَشَاءُ مِنْ عِبَادِهِ وَالْعَاقِبَةُ لِلْمُتَّقِينَ»
-> *"In the Name of Allāh, the Entirely Merciful, the Especially Merciful. From Muḥammad the Messenger of Allāh to Musaylimah the Arch-Liar: Peace be upon him who follows true guidance. To proceed: Verily, the earth belongs to Allāh; He causes to inherit it whom He wills of His servants, and the ultimate outcome is for the righteous!"* (*Subul al-Hudā*, 6:326).
-
-## 5. Diplomatic Immunity of Envoys
-
-When the two envoys bearing Musaylimah's letter—Ibn al-Nawwāḥah and Ibn Uthāl—arrived in Madīnah, the Prophet ﷺ asked them:
-> «تشهدان أني رسول الله؟»
-> *"Do you bear witness that I am the Messenger of Allāh?"*
-They insolently replied: *"We bear witness that Musaylimah is the messenger of Allāh!"* (*Subul al-Hudā*, 6:327).
-
-The Prophet ﷺ declared:
-> «آمَنْتُ بِاللَّهِ وَرُسُلِهِ! أَمَا وَاللَّهِ لَوْلَا أَنَّ الرُّسُلَ لَا تُقْتَلُ لَضَرَبْتُ أَعْنَاقَكُمَا!»
-> *"I believe in Allāh and His Messengers! By Allāh, were it not that diplomatic envoys are never killed, I would have struck off your necks!"* (*Subul al-Hudā*, 6:327).
-
-ʿAbdullāh b. Masʿūd ﵁ noted that from this prophetic judgment, the permanent normative principle of Islamic international law was established: *«fa-maḍat al-sunnah bi-anna al-rusula lā tuqtal»* (*"Thus it was enacted as the enduring Sunnah that diplomatic envoys may not be executed"*) (*Subul al-Hudā*, 6:327).
-
----
-
-## 6. Strategic Significance
-
-1. **Repudiation of Religious Compromise**: The Prophet's refusal to concede even a dry palm branch to Musaylimah established the indivisible finality of Prophetic Revelation (*Khatm al-Nubuwwah*) (*Subul al-Hudā*, 6:327).
-2. **Foundational International Diplomatic Law**: Refusing to execute Musaylimah's openly apostate emissaries codified the absolute immunity of diplomatic envoys under Islamic jurisprudence (*Subul al-Hudā*, 6:327).
-3. **Foreshadowing of the Yamāmah Conflict**: The rejection of Musaylimah laid the theological and historical groundwork for the decisive confrontation of **[[Ḥurūb al-Riddah]]** at the Garden of Death under [[Khālid b. al-Walīd]] ﵁ in 12 AH (*Subul al-Hudā*, 6:326).
-
----
+In the Prophet's ﷺ words to Musaylimah, [[al-Bukhārī]] has "you will not go beyond Allāh's command concerning you" and Muslim "I will not go beyond Allāh's command concerning you". Al-Qāḍī held both wordings sound. The first of these two has been explained as meaning that the Prophet ﷺ would not grant Musaylimah the succession or partnership he asked for, which was not due to him.[^musl2273b]
 
 ## References
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 6.
 
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 6, pp. 326–328.
+[^bukh3620]: *Ṣaḥīḥ al-Bukhārī*, no. 3620.
+[^bukh3621]: *Ṣaḥīḥ al-Bukhārī*, no. 3621.
+[^bukh4373]: *Ṣaḥīḥ al-Bukhārī*, no. 4373.
+[^bukh4374]: *Ṣaḥīḥ al-Bukhārī*, no. 4374.
+[^bukh4375]: *Ṣaḥīḥ al-Bukhārī*, no. 4375.
+[^bukh4377]: *Ṣaḥīḥ al-Bukhārī*, no. 4377.
+[^musl2273]: *Ṣaḥīḥ Muslim*, no. 2273.
+[^musl2273b]: *Ṣaḥīḥ Muslim*, no. 2273, editor's note (taḥqīq).
+[^musl2274]: *Ṣaḥīḥ Muslim*, no. 2274.
+[^musl2274b]: *Ṣaḥīḥ Muslim*, no. 2274, editor's note (taḥqīq).
+[^s6.326]: *Subul al-Hudā*, 6:326.
+[^s6.327a]: *Subul al-Hudā*, 6:327, from Ibn Isḥāq, with his chain to Salamah b. Nuʿaym b. Masʿūd, from his father.
+[^s6.327b]: *Subul al-Hudā*, 6:327, from Abū Dāwūd and al-Ṭayālisī.
+[^s6.327c]: *Subul al-Hudā*, 6:327.
+[^s6.328]: *Subul al-Hudā*, 6:328.
