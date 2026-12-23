@@ -927,3 +927,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sariyyat al-Fuls
 - 2026-12-22 · ledger · S6.218.11 — «كان الحارث بن أبي شمر قلّده إياهما»: the pronoun's referent is not named; reading taken: al-Ḥārith had hung the two swords on al-Fuls
 - 2026-12-22 · fix · S6.218.02 — «في خمسين ومائة رجل أو مائتين كما ذكره ابن سعد»: «كما ذكره ابن سعد» may cover only «أو مائتين» or the whole count; reading taken: "150 men, or 200", with Ibn Saʿd tied to neither figure
+
+## Ghazwat Dūmat al-Jandal
+- 2026-12-22 · ledger · S4.342.11 — «وهم مغربون» is vocalised but not explained; reading taken: the word left untranslated (*mugharribūn*), its referent unstated
+- 2026-12-22 · ledger · S4.342.13 — «وفر باقيهم» has no clear referent; reading taken: "the rest of them fled", without saying who
