@@ -35,7 +35,7 @@ Marthad b. Abī Marthad al-Ghanawī ﵁ was a Companion, as was his father, and 
 
 His father was [[Abū Marthad al-Ghanawī|Abū Marthad]] Kannāz b. al-Ḥuṣayn ﵁.[^i6.56] The father's name is also given as Ḥuṣayn b. Kannāz or Ayman. Kannāz's father is also called Ḥiṣn, though al-Ḥuṣayn is held to be the well-known form. The father's lineage is also recorded as Kannāz b. Ḥiṣn b. Yarbūʿ b. ʿAmr b. Kharashah b. Saʿd b. Ṭarīf b. Jallān b. Ghanm b. Ghanī b. Yaʿṣur b. Saʿd b. Qays b. Ghaylān b. Muḍar. Father and son were allies (*ḥalīf*) of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁.[^i7.305]
 
-Marthad had a brother, Anas,[^i1.280] who is also called Unays.[^i1.281] There is also mention of a Unays b. Marthad, Marthad's son, who was a Companion like his father and grandfather, served the Prophet ﷺ as a scout on the day of [[Ghazwat Ḥunayn|Ḥunayn]], and died in Rabīʿ al-Awwal, 20 AH.[^b10.102] In the judgment of [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], however, the description of this Unays as the Prophet's ﷺ scout at Awṭās who died in the year 20 belongs wholly to Anas, Marthad's brother.[^i1.280][^i1.281]
+Marthad had a brother, Anas,[^i1.280] who is also said to have been called Unays;[^i1.281] al-Baghawī, however, held Anas b. Abī Marthad and Unays b. Abī Marthad to be two different men.[^i1.280] There is also mention of a Unays b. Marthad, Marthad's son, who was a Companion like his father and grandfather, served the Prophet ﷺ as a scout on the day of [[Ghazwat Ḥunayn|Ḥunayn]], and died in Rabīʿ al-Awwal, 20 AH.[^b10.102] In the judgment of [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], however, the description of this Unays as the Prophet's ﷺ scout at Awṭās who died in the year 20 belongs wholly to Anas, Marthad's brother.[^i1.280][^i1.281]
 
 ## Carrying captives
 
