@@ -1262,3 +1262,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S10.255.01 — the report of Hind b. Khadījah names only «أبي الحكم»; reading taken: not identified with Abū Jahl
 - 2026-12-23 · rewrite · S4.79 — the pages cited date Badr to 17 Ramaḍān without stating the year; reading taken: no `2-ah` tag and no year in the note
 - 2026-12-23 · ledger · K3141.11 — whether «سلبه لمعاذ بن عمرو بن الجموح» is the Prophet's ﷺ speech or the narrator's; reading taken: the spoils went to Muʿādh b. ʿAmr, no speaker named
+
+## Fāṭimah al-Zahrāʾ
+- 2026-12-23 · ledger · I8.263.05 — whether «وكان مولدها قبل البعثة بقليل» is Ibn Ḥajar's own or part of the report of her birth in year 41; reading taken: stated without a speaker, as a separate entry
+- 2026-12-23 · ledger · I8.264.08 — «إلى عمر», perhaps ʿAmr (b. Dīnār); reading taken: "ʿUmar", as printed
+- 2026-12-23 · ledger · I8.266.10 — the sentence «وقال الواقدي، وهو ثبت» is broken; reading taken: said of the six months
+- 2026-12-23 · ledger · I8.268.02 — «يا أهل الطروق» is unclear; reading taken: left in transliteration
+- 2026-12-23 · ledger · I8.268.04 — the sense of «لا إمرة لامرأة…» is unclear; reading taken: literal, "imrah" untranslated
+- 2026-12-23 · ledger · I8.268.10 — «أنه سأله فأخبره» after Ibn ʿAbbās has no clear referents; reading taken: pronouns left unresolved
