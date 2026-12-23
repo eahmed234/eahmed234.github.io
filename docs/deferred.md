@@ -989,3 +989,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.306.15 — print «حديث عمار … وبين حديثي عمار وسعد» is corrupt; reading taken: not to be used
 - 2026-12-23 · ledger · S2.307.06 — the sense of «فان الحادي عشر»; reading taken: ʿUtbah b. Ghazwān named, a note gives him no number
 - 2026-12-23 · ledger · S2.320.07 — whose verdict on the date of ʿUmar's Islam; reading taken: the author's, stated without quoting anyone
+- 2026-12-23 · ledger · S2.322.08 — «نسخ بآية السيف» names no holder; reading taken: stated by the page, no scholar named
+- 2026-12-23 · ledger · S2.326.03 — al-ʿUtaqī's «سنة أربع» gives no era; reading taken: "the year four", era not supplied
+- 2026-12-23 · ledger · S2.327.08 — where Ibn Isḥāq's words end after the ʿUmārah report; reading taken: through «وبادر بعضهم بعضا» (S2.327.15)
+- 2026-12-23 · ledger · S2.330.01 — gloss «تركه ونصرته» is likely a misprint; reading taken: as printed, not to be used
+- 2026-12-23 · ledger · S2.332.07 — «يعقوب عن عتبة بن المغيرة», perhaps «يعقوب بن عتبة»; reading taken: as printed
+- 2026-12-23 · ledger · S2.333.04 — whom Ḥamzah addresses in «أنت سيد قريش»; reading taken: no addressee named
+- 2026-12-23 · ledger · S2.334.03 — «تابع» or «بايع»; reading taken: both reported, the author finds «تابع» more evident
+- 2026-12-23 · ledger · S2.343.07 — print «باب الحرمة», likely «باب الرحمة»; reading taken: door of mercy
