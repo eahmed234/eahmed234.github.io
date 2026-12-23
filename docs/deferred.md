@@ -1735,3 +1735,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I1.111.02, I1.112.02 — length of the last illness; reading taken: began Dhū al-Ḥijjah 852, "also said to have lasted more than a month" under disputes
 - 2026-12-23 · verify · I1.92.07 — the editors call «هذا الرأي» on the name "Ibn Ḥajar" preponderant, but which of the views just listed it means is unclear; reading taken: the dispute is reported with no preference
 - 2026-12-23 · fix · I 1:131, 1:140 — ledger has no entry for the list of three reports closing the second chapter on 1:131 (newborns in place of al-Aws and al-Khazraj; I1.141.01 has the newborns from 1:141), and 1:140 places the three reports in the third chapter; reading taken: both lists given as on 1:130–131, the 1:140 chapter reference not stated
+
+## Muʿādh b. Jabal
+- 2026-12-23 · ledger · I6.108.02 — «ابن عدي», «ابن أبي أوفى الأشعري» and «جابر بن أنس» among his narrators look like misprints; reading taken: names kept as printed
+- 2026-12-23 · ledger · I6.108.15 — the chain is printed «معمر، والزهري»; reading taken: "with a chain to Ibn Kaʿb b. Mālik"
+- 2026-12-23 · ledger · I6.109.08 — unclear whether «وهو قول الأكثر» refers to the year 18 alone or to "17 or 18"; reading taken: "17 or the one after it; that is the view of the majority"
