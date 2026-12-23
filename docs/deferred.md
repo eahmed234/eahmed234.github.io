@@ -1498,3 +1498,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I7.107.14 — after «ويقال: إن إسلامه كان بعد أربعة» it is unclear whether the hedge covers the return to his people; reading taken: only "after four" is hedged, the return and late hijrah are stated plainly
 - 2026-12-23 · ledger · I7.108.02 — «إلا وقد نشب فيها بشيء غيري» is printed inside the Prophet's ﷺ words but may be Abū Dharr's; reading taken: "except me" is not attributed to the Prophet ﷺ
 - 2026-12-23 · ledger · S10.103.04 — *Subul* 10:103 prints «إني أراك منفيا» where Muslim 1826 has «ضعيفا» in the same sentence; reading taken: the entry keeps "banished (so printed)"; a note follows Muslim 1826
+- 2026-12-23 · rewrite · I7.105.05 — whose name «السكن بن جنادة» is; reading taken: left out of the note
+- 2026-12-23 · rewrite · S5.95.09, I2.337.01 — whose wife was with the son or was captured; reading taken: the son's killing and the wife's arrival are told as each page has them; the herdsman's captured wife appears only with Ibn Ḥajar's identification
