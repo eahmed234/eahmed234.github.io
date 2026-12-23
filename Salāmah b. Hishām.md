@@ -1,6 +1,6 @@
 ---
 title: Salāmah b. Hishām
-arabic: سلمة بن هشام بن المغيرة
+arabic: سلمة بن هشام
 aliases:
   - Salamah ibn Hisham
   - Salamah b. Hisham
@@ -13,68 +13,67 @@ tags:
   - mustadafun
   - habashah
   - unverified
-clan: "[[Banū Makhzūm]] (Quraysh)"
-lineage: "Salāmah b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī"
-kinship: "Brother of Abū Jahl and al-Ḥārith b. Hishām, cousin of Khālid b. al-Walīd and Umm Salamah"
-death: "14 AH (Martyred at Marj al-Ṣuffar or Ajnādayn in the Levant)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 400; vol. 4, p. 246; vol. 6, p. 156; vol. 10, p. 219); *al-Iṣābah*, 3:130–131 (no. 3415)"
+kunya: "Abū Hāshim"
+lineage: "Salāmah b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm"
+clan: "[[Banū Makhzūm]]"
+mother: "Ḍubāʿah"
+siblings:
+  - "[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]"
+  - "[[al-Ḥārith b. Hishām]]"
+death: "Marj al-Ṣuffar, al-Muḥarram 14 AH, or Ajnādayn"
+battles:
+  - "[[Ghazwat Muʾtah|Muʾtah]]"
+primary_source: "*al-Iṣābah*, no. 3415 (3:130–131)"
 ---
 
-# Salāmah b. Hishām (سلمة بن هشام بن المغيرة)
-*The Steadfast Muhājir of Abyssinia, Oppressed Confinee of Makkah, and Hero of the Levant*
+# Salāmah b. Hishām (سلمة بن هشام)
 
-## 1. Lineage & Early Preeminence
+*One of the early Muslims of Banū Makhzūm, for whose deliverance the Prophet ﷺ prayed*
 
-**Salāmah b. Hishām** b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī (kunya: *Abū Hāshim*) was one of the foremost early converts (*al-Sābiqūn al-Awwalūn*) from the noble house of **[[Banū Makhzūm]]** (*al-Iṣābah*, 3:130).
-- **Brothers**: Brother of the arch-adversary ʿAmr b. Hishām (**[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]**) and the later repentant nobleman **[[al-Ḥārith b. Hishām]]** ﵁ (*al-Iṣābah*, 3:130).
-- **Cousins**: First cousin of **[[Khālid b. al-Walīd]]** ﵁ and **[[Umm Salamah]]** ﵂.
-- **Mother**: Ḍubāʿah (*al-Iṣābah*, 3:131).
+**Salāmah b. Hishām** ﵁ was a Companion of [[Banū Makhzūm]] and one of the early Muslims. He was held back from the emigration and harmed, and the Prophet ﷺ named him in his prayer, asking Allāh to save him from the unbelievers.[^i3.130]
 
----
+## Name and family
 
-## 2. Early Conversion & The Migration to Abyssinia
+He was Salāmah b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Makhzūmī, the brother of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] and [[al-Ḥārith b. Hishām|al-Ḥārith]], and his kunyah was Abū Hāshim.[^i3.130] His mother was Ḍubāʿah.[^i3.131]
 
-Salāmah accepted Islam in the dawn of the Daʿwah at Makkah, defying the entrenched pagan tyranny of his brother Abū Jahl (*al-Iṣābah*, 3:130). Facing fierce familial hostility, he participated in the Second Migration to Abyssinia (*al-Hijrah al-Thāniyah ilā Arḍ al-Ḥabashah*) to preserve his religion (*Subul al-Hudā*, 2:400).
+## Al-Ḥabashah and confinement in Makkah
 
-Upon returning to Makkah from Abyssinia, his brother Abū Jahl and clan members seized him, shackled him in iron chains, and subjected him to intense starvation, beatings, and torture to force apostasy, successfully preventing him from joining **[[al-Hijrah ilā al-Madīnah]]** (*al-Iṣābah*, 3:130).
+Salāmah was among those who made the second [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]].[^s2.396][^s2.400] He was also among those who came back from there to [[Makkah al-Mukarramah|Makkah]]. There his uncle held him, and he did not arrive until after [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Khandaq]].[^s2.368] The unbelievers had kept him from emigrating and had harmed him.[^i3.130]
 
----
+## The Prophet's ﷺ prayer for him
 
-## 3. The Prophetic Qunūt for the Oppressed
+When the Prophet ﷺ raised his head from the bowing, he would pray for men by name: "O Allāh, save [[al-Walīd b. al-Walīd]], Salamah b. Hishām, [[ʿAyyāsh b. Abī Rabīʿah]] and the oppressed among the believers."[^bukh804] This was his *qunūt* (a supplication made standing in prayer), which he made after the bowing when he wished to pray for or against someone, and he said these words aloud.[^bukh4560] One report places it in the night prayer (*ʿishāʾ*),[^bukh4598] another in the dawn prayer.[^musl675] In one report he made *qunūt* for a month. [[Abū Hurayrah]] noticed that he had afterwards stopped praying for these men, and was answered: "Do you not see that they have arrived?"[^musl675]
 
-Throughout his years of confinement in Makkah, Salāmah remained unyielding in his faith. The Messenger of Allāh ﷺ remembered him continuously from the pulpit in Madīnah, regularly supplicating for him by name in the *Qunūt al-Nāzilah*:
-> «اللَّهُمَّ أَنْجِ سَلَمَةَ بْنَ هِشَامٍ، اللَّهُمَّ أَنْجِ الْوَلِيدَ بْنَ الْوَلِيدِ، اللَّهُمَّ أَنْجِ عَيَّاشَ بْنَ أَبِي رَبِيعَةَ، اللَّهُمَّ أَنْجِ الْمُسْتَضْعَفِينَ مِنَ الْمُؤْمِنِينَ...»
-> *"O Allāh! Rescue Salāmah b. Hishām, O Allāh! Rescue al-Walīd b. al-Walīd, O Allāh! Rescue ʿAyyāsh b. Abī Rabīʿah, O Allāh! Rescue the oppressed among the believers!"* (*Subul al-Hudā*, 4:246; 10:219; *al-Iṣābah*, 3:130).
+In another account, ʿAyyāsh, Salāmah and al-Walīd fled from the polytheists, and the Prophet ﷺ, learning that they had got out, prayed for them on raising his head from the bowing.[^i3.131a] When Salāmah escaped from [[Quraysh]], his mother Ḍubāʿah spoke verses in *rajaz* metre, calling on the Lord of the Kaʿbah to make him prevail over every enemy.[^i3.131b]
 
-When he eventually broke his bonds and escaped through the deserts to reach Madīnah, his mother Ḍubāʿah supplicated for his safety:
-> «لَاهُمَّ رَبَّ الْكَعْبَةِ الْمُحَرَّمَةْ ... أَظْهِرْ عَلَى كُلِّ عَدُوٍّ سَلَمَهْ»
-> *"O Allāh, Lord of the Sacred Kaʿbah, grant Salāmah triumph over every adversary!"* (*al-Iṣābah*, 3:131).
+## Muʾtah
 
----
+Salāmah was in the campaign of [[Ghazwat Muʾtah|Muʾtah]].[^s6.156] When the army came back, the people threw dust at the men, and the Prophet ﷺ said: "They are not runaways; they are those who return to the charge, if Allāh wills."[^s6.155] [[Umm Salamah]] ﵂ asked Salāmah's wife why she did not see him praying with the Prophet ﷺ. His wife answered that whenever he went out, people shouted at him, "O runaway!", so that he stayed at home.[^s6.156][^i3.131c] According to [[al-Wāqidī]]'s report, the Prophet ﷺ said of him: "Rather, he is one who returns to the charge (*al-karrār*)."[^i3.131d]
 
-## 4. The Campaign of Muʾtah & The Honor of al-Karrār
+## Death
 
-Salāmah b. Hishām participated in the epic northern expedition of **[[Ghazwat Muʾtah]]** (8 AH) (*Subul al-Hudā*, 6:156; *al-Iṣābah*, 3:131). Following the orderly tactical disengagement executed by [[Khālid b. al-Walīd]] against the overwhelming Byzantine legions, some townspeople in Madīnah unthinkingly reproached the returning soldiers, shouting: *«O you who fled! Have you fled from the path of Allāh?»* (*Subul al-Hudā*, 6:156).
+After the Prophet ﷺ died, Salāmah went out to al-Shām. The place of his death is disputed. According to one report he was martyred at Marj al-Ṣuffar in al-Muḥarram of 14 AH. ʿUrwah and [[Mūsā b. ʿUqbah]] held that he was martyred at Ajnādayn; Abū Zurʿah al-Dimashqī affirmed this, and Aḥmad judged it correct.[^i3.131e]
 
-Grief-stricken and mortified by this reaction, Salāmah confined himself to his home and ceased attending the congregational prayer in the Mosque (*Subul al-Hudā*, 6:156; *al-Iṣābah*, 3:131). His cousin [[Umm Salamah]] ﵂ asked his wife:
-> *"Why do I not see Salāmah attending prayer with the Messenger of Allāh ﷺ and the Muslims?"*
-She replied:
-> *"By Allāh, he cannot bear to step outside; whenever he emerges, people shout: 'O you who fled!' so he sits weeping in his house."* (*Subul al-Hudā*, 6:156; *al-Iṣābah*, 3:131).
+## References
 
-When the Prophet ﷺ heard of this distress, he forcefully rejected the epithet and restored their honor, proclaiming:
-> «لَيْسُوا بِالْفُرَّارِ، وَلَكِنَّهُمُ الْكُرَّارُ إِنْ شَاءَ اللَّهُ تَعَالَى، وَأَنَا فِئَتُهُمْ!»
-> *"They are not runners-away (furrār)! Nay, they are the relentless chargers (karrār), if Allāh wills, and I am their refuge!"* (*Subul al-Hudā*, 6:156; *al-Iṣābah*, 3:131).
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
 
----
-
-## 5. Martyrdom in the Levant
-
-Following the demise of the Prophet ﷺ, Salāmah rode forth with the armies dispatched to the Syrian front (*al-Shām*) during the Caliphate of [[Abū Bakr al-Ṣiddīq]] and [[ʿUmar b. al-Khaṭṭāb]]. He fell as a martyr in the opening campaigns of the conquest:
-- Transmitted as having achieved martyrdom at the **Battle of Marj al-Ṣuffar** in the month of Muḥarram in the year fourteen AH (*al-Iṣābah*, 3:131).
-- Alternatively recorded by ʿUrwah b. al-Zubayr, Mūsā b. ʿUqbah, and Abū Zurʿah al-Dimashqī as having fallen as a martyr at the **Battle of Ajnādayn** (*al-Iṣābah*, 3:131).
-
----
-
-## 6. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 400 (*Hijrat al-Ḥabashah*); vol. 4, p. 246 (*Qunūt al-Nabī ﷺ*); vol. 6, p. 156 (*Ghazwat Muʾtah*); vol. 10, p. 219 (*al-Duʿāʾ fī al-Qunūt*).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 3, pp. 130–131 (biography no. 3415).
+[^bukh804]: *Ṣaḥīḥ al-Bukhārī*, no. 804.
+[^bukh4560]: *Ṣaḥīḥ al-Bukhārī*, no. 4560.
+[^bukh4598]: *Ṣaḥīḥ al-Bukhārī*, no. 4598.
+[^musl675]: *Ṣaḥīḥ Muslim*, no. 675.
+[^s2.368]: *Subul al-Hudā*, 2:368, from Ibn Isḥāq.
+[^s2.396]: *Subul al-Hudā*, 2:396.
+[^s2.400]: *Subul al-Hudā*, 2:400.
+[^s6.155]: *Subul al-Hudā*, 6:155–156, from ʿUrwah.
+[^s6.156]: *Subul al-Hudā*, 6:156, from Ibn Isḥāq.
+[^i3.130]: *al-Iṣābah*, no. 3415 (3:130).
+[^i3.131]: *al-Iṣābah*, no. 3415 (3:131), from Ibn Saʿd.
+[^i3.131a]: *al-Iṣābah*, no. 3415 (3:130–131), from ʿAbd al-Razzāq, from ʿAbd al-Malik b. Abī Bakr b. al-Ḥārith b. Hishām.
+[^i3.131b]: *al-Iṣābah*, no. 3415 (3:131), from Ibn Saʿd.
+[^i3.131c]: *al-Iṣābah*, no. 3415 (3:131), from Ibn Isḥāq.
+[^i3.131d]: *al-Iṣābah*, no. 3415 (3:131), from al-Wāqidī.
+[^i3.131e]: *al-Iṣābah*, no. 3415 (3:131), the first report from Ibn Saʿd.

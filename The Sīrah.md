@@ -260,7 +260,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Marthad b. Abī Marthad al-Ghanawī]] ﵁ — *Fought at Badr, and was martyred in the expedition of al-Rajīʿ*
 - [[Hishām b. al-ʿĀṣ]] ﵁ — *Brother of ʿAmr b. al-ʿĀṣ, persecuted early convert, captive in Makkah, and martyr of Yarmūk*
 - [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ — *Maternal brother of Abū Jahl, early emigrant, captive of Makkah, and subject of the prophetic qunūt*
-- [[Salāmah b. Hishām]] ﵁ — *Early convert of Banū Makhzūm, imprisoned and tortured in Makkah, and deliveree of prophetic qunūt*
+- [[Salāmah b. Hishām]] ﵁ — *Early Muslim of Banū Makhzūm, held in Makkah and named in the Prophet's ﷺ prayer for deliverance*
 - [[al-Walīd b. al-Walīd]] ﵁ — *Brother of Khālid b. al-Walīd, captive of Badr who embraced Islam and rescued fellow believers*
 - [[Shuraḥbīl b. Ḥasanah]] ﵁ — *Early Abyssinian emigrant, scribe of revelation, and supreme army commander in the conquest of the Levant*
 - [[Shuqrān]] ﵁ — *Ṣāliḥ b. ʿAdī; loyal freedman of the Prophet ﷺ, custodian of Badr spoils, and attendant who laid the shroud in the prophetic grave*
