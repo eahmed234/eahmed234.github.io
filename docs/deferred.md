@@ -1454,3 +1454,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I5.360.17 — the print has «أبي جمرة بن جابر», apparently a misprint; reading taken: the name as printed
 - 2026-12-23 · ledger · I5.361.01 — «وشهد … المشاهد» follows Mūsā b. Abī ʿĪsā's report without a new speaker; reading taken: the entry's own statement, no name attached
 - 2026-12-23 · ledger · I5.361.07 — the print has «الحسين بن علي حتى صالح معاوية»; reading taken: al-Ḥusayn, as printed; a note does not name al-Ḥasan from this page
+- 2026-12-23 · ledger · S11.416.01 — the report from Anas prints «قيس بن عبادة» under the heading «قيس بن سعد بن عبادة»; reading taken: the print kept in the ledger, the man is the one in the heading
+- 2026-12-23 · ledger · B11.355.01 — *al-Bidāyah* prints Qays's wife as «قريبة بنت أبي عتيق أخت أبي بكر الصديق», against Quraybah bint Abī Quḥāfah (I8.287.01); reading taken: as printed, a note takes her name from *al-Iṣābah*
+- 2026-12-23 · ledger · B11.361.01 — ʿAmr b. Dīnār's report gives him a beard on his chin, against al-Zubayr's report that he had no hair on his face (I5.360.11); reading taken: both reports kept
