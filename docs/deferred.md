@@ -1127,3 +1127,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S3.207.04 — the page's «they» who questioned him is not named there; reading taken: "men of Quraysh", from the narrative around it
 - 2026-12-23 · verify · S4.349.11 — whether «ويقال» covers only the camp's surprise or also the departure at an unaccustomed hour; reading taken: the departure is given as «it is said»
 - 2026-12-23 · fix · I 4:133 — ledger has no entry for Ibn Ḥibbān's view that the son was not at Badr («وقال ابن حبان: لم يشهدها»); reading taken: the note gives it after the son's presence at Badr
+
+## Ḥamzah b. ʿAbd al-Muṭṭalib
+
+- 2026-12-23 · ledger · I2.106.01 — whether the sentences after «وقد ذكر ابن إسحاق قصة إسلامه مطولة» (brotherhood, Badr, the banner) are still Ibn Isḥāq's; reading taken: only the story of the Islam is attributed to him
+- 2026-12-23 · ledger · I2.106.17 — «حمزة بن زيد» in the chain, though the report goes on «قال حماد» (perhaps Ḥammād b. Zayd); reading taken: the name as printed
