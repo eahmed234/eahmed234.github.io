@@ -21,7 +21,7 @@ primary_source: "al-Bidāyah wa-l-Nihāyah, 11:180"
 # Abū Salamah b. ʿAbd al-Raḥmān (أبو سلمة بن عبد الرحمن بن عوف)
 *Son of ʿAbd al-Raḥmān b. ʿAwf, of the senior Successors, and judge of Madīnah*
 
-**Abū Salamah b. ʿAbd al-Raḥmān b. ʿAwf** was one of the senior Successors.[^i8.235] He was the son of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ and [[Tumāḍir bint al-Aṣbagh]],[^i8.56] transmitted reports from a number of Companions, and was appointed judge of [[al-Madīnah al-Munawwarah|Madīnah]] in 49 AH.[^b11.180]
+**Abū Salamah b. ʿAbd al-Raḥmān b. ʿAwf** was one of the senior Successors.[^i8.235] He was the son of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ and [[Tumāḍir bint al-Aṣbagh]],[^i8.56] transmitted reports from a number of Companions,[^i3.430][^i4.539] and was appointed judge of [[al-Madīnah al-Munawwarah|Madīnah]] in 49 AH.[^b11.180]
 
 ## Parentage
 
