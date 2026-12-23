@@ -73,4 +73,10 @@ Quraysh sent to the Prophet ﷺ, adjuring him by Allāh and by kinship to send (
 ### K2731.16 · matn · plain
 > فأرسل النبي صلى الله عليه وآله وسلم إليهم، فأنزل الله تعالى: ﴿وهو الذي كف أيديهم عنكم وأيديكم عنهم ببطن مكة من بعد أن أظفركم عليهم﴾
 The Prophet ﷺ sent to them, and Allāh revealed: "It is He who held back their hands from you and your hands from them in the valley of Makkah after He had given you the upper hand over them."
-- note: M 1808 gives another occasion for this verse (eighty men of Makkah who came down from al-Tanʿīm); it does not name Abū Baṣīr. *Subul* 5:79 says of the link with his story that there is room for objection (S5.79.14).
+- note: M 1808 gives another occasion for this verse (M1808.01); it does not name Abū Baṣīr. *Subul* 5:80 says of the link with his story that there is room for objection (S5.80.11) and names the well-known occasion (S5.80.01).
+
+## Another occasion of the verse (*Ṣaḥīḥ Muslim* no. 1808)
+
+### M1808.01 · matn · plain
+> أن ثمانين رجلا من أهل مكة هبطوا على رسول الله صلى الله عليه وآله وسلم من جبل التنعيم متسلحين. يريدون غرة النبي صلى الله عليه وآله وسلم وأصحابه. فأخذهم سلما. فاستحياهم. فأنزل الله عز وجل: ﴿وهو الذي كف أيديهم عنكم
+(Anas:) eighty armed men of Makkah came down upon the Messenger of Allāh ﷺ from Mount al-Tanʿīm, seeking to take him and his Companions unawares; he took them captive and spared their lives, and Allāh sent down: "It is He who held back their hands from you…"
