@@ -26,6 +26,10 @@
 > أن اليهود كانوا، إذا حاضت المرأة فيهم، لم يؤاكلوها ولم يجامعوهن في البيوت
 (Anas:) Among the Jews, when a woman menstruated, they did not eat with her or keep company with them in the houses.
 
+### M302.05 · matn · plain
+> فأنزل الله تعالى: ﴿ويسألونك عن المحيض قل هو أذى فاعتزلوا النساء في المحيض إلى آخر الآية﴾ [٢/البقرة/ الآية ٢٢٢] فقال رسول الله صلى الله عليه وآله وسلم &quot;اصنعوا كل شيء إلا النكاح&quot; فبلغ ذلك اليهود
+Allāh sent down "They ask you about menstruation" (al-Baqarah 2:222), and the Messenger of Allāh ﷺ said: "Do everything except intercourse"; this reached the Jews.
+
 ### M302.02 · matn · plain
 > فجاء أسيد بن حضير وعباد بن بشر فقالا: يا رسول الله! إن اليهود تقول: كذا وكذا.
 Usayd b. Ḥuḍayr and ʿAbbād b. Bishr came and said: "O Messenger of Allāh, the Jews say such and such."
