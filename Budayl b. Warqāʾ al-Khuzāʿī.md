@@ -70,7 +70,7 @@ Budayl also had a letter from the Prophet ﷺ, in the handwriting of [[ʿAlī b.
 - Nāfiʿ, named among those killed at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^s6.63]
 - Abū ʿAmr, one of the four who commanded the party that went from Egypt against [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^b10.271]
 - Salamah, to whom he entrusted the Prophet's ﷺ letter.[^i1.409][^i1.410]
-- Ḥabīb, a narrator of the ḥadīth «من كنت مولاه» ("Whoever I am the *mawlā* of").[^s11.294]
+- Ḥabīb, named, in a report whose isnād [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades weak, among those who, when ʿAlī ﵁ asked, testified that they had heard the Prophet ﷺ say «من كنت مولاه فعلي مولاه» ("Whoever I am the *mawlā* of, ʿAlī is his *mawlā*").[^i2.13][^i2.14]
 
 ## Death
 
@@ -99,6 +99,7 @@ Bishr, asked about Budayl, said that he died before the Prophet ﷺ. It is also 
 [^s5.216]: *Subul al-Hudā*, 5:216.
 [^s5.339]: *Subul al-Hudā*, 5:339, with al-Ṭabarānī's report from Budayl.
 [^s6.63]: *Subul al-Hudā*, 6:63.
-[^s11.294]: *Subul al-Hudā*, 11:294.
+[^i2.13]: *al-Iṣābah*, no. 1572 (2:13), from Ibn ʿUqdah's *Kitāb al-Muwālāh*.
+[^i2.14]: *al-Iṣābah*, no. 1572 (2:14).
 [^s11.363]: *Subul al-Hudā*, 11:363, from Ibn ʿAbd al-Barr.
 [^b10.271]: *al-Bidāyah wa-l-Nihāyah*, 10:271.
