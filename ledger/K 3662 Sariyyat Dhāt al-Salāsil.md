@@ -2,7 +2,7 @@
 
 - pages read: K nos. 344 (with the chapter heading printed after it), 345, 3662, 4357 (with the chapter heading printed after it), 4358; M no. 2384 (with the editor's note).
 - taḥqīq: the editor's note on M 2384.
-- feeds: Sariyyat Dhāt al-Salāsil
+- feeds: Sariyyat Dhāt al-Salāsil, ʿAmr b. al-ʿĀṣ
 - skipped: isnāds; the reports printed with the headings that are not about the expedition.
 - unsettled: none.
 
