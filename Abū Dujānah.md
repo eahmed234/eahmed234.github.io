@@ -32,7 +32,7 @@ primary_source: "*al-Iṣābah*, no. 9866 (7:99–100), no. 2904 (2:500), no. 34
 
 ## Name
 
-His name was Simāk b. Kharashah. Some give it as Simāk b. Aws b. Kharashah, but most authorities leave out [[al-Aws|Aws]].[^i7.99][^i3.146] He is not to be confused with another Simāk b. Kharashah al-Anṣārī, who held one of the garrisons in the region of Hamadhān and was present at al-Qādisiyyah; the claim that Abū Dujānah fought at [[Waqʿat Ṣiffīn|Ṣiffīn]] probably comes from confusing the two men.[^i3.146b]
+His name was Simāk b. Kharashah. Some give it as Simāk b. Aws b. Kharashah, but most authorities leave out Aws.[^i7.99][^i3.146] He is not to be confused with another Simāk b. Kharashah al-Anṣārī, who held one of the garrisons in the region of Hamadhān and was present at al-Qādisiyyah; the claim that Abū Dujānah fought at [[Waqʿat Ṣiffīn|Ṣiffīn]] probably comes from confusing the two men.[^i3.146b]
 
 ## The Prophet's arrival in Madīnah
 
