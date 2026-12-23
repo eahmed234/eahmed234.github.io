@@ -39,11 +39,13 @@ He was Ḥāṭib b. Abī Baltaʿah b. ʿAmr b. ʿUmayr b. Salamah b. Ṣaʿb b.
 
 ## With the Prophet ﷺ
 
-In the [[al-Muʾākhāh|brotherhood]], Ḥāṭib was paired with ʿUwaym b. Sāʿidah.[^s3.366] His presence at Badr is agreed upon.[^i2.4] His *mawlā* Saʿd b. Khawlī al-Kalbī was also at Badr,[^s4.102] and Saʿd, the *mawlā* of Ḥāṭib, was among those killed at [[Ghazwat Uḥud|Uḥud]].[^s4.256]
+In the [[al-Muʾākhāh|brotherhood]], Ḥāṭib was paired with ʿUwaym b. Sāʿidah.[^s3.366] His presence at Badr is agreed upon,[^i2.4] and he was also present at what came after it.[^b10.235] His *mawlā* Saʿd b. Khawlī al-Kalbī was at Badr too,[^s4.102] and Saʿd, the *mawlā* of Ḥāṭib, was among those killed at [[Ghazwat Uḥud|Uḥud]].[^s4.256]
 
 At Uḥud, when Ḥāṭib saw what had been done to the Messenger of Allāh ﷺ, he asked who had done it and was told that it was ʿUtbah b. Abī Waqqāṣ. He went the way the Prophet ﷺ pointed, caught ʿUtbah, cut off his head with his sword and took his head and his horse. The Prophet ﷺ handed these over to him and prayed for him, saying twice, "May Allāh be pleased with you."[^s4.198]
 
-During the campaign against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], the Prophet ﷺ ordered him to dig a well.[^s4.353] He was present at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]],[^musl2195] and was one of the Muslims who had entered Makkah with the Prophet's ﷺ permission at that time.[^s5.48] It was Ḥāṭib whom the Messenger of Allāh ﷺ sent to [[Umm Salamah]] ﵂ to ask for her hand for him.[^musl918] At [[Ghazwat Ḥunayn|Ḥunayn]] he bought arms from [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ for seven *ūqiyyah*s.[^s5.337]
+During the campaign against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], the Prophet ﷺ ordered him to dig a well.[^s4.353] He was present at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^musl2195] At that time he was one of the Muslims who had entered Makkah with the Prophet's ﷺ permission, under the protection of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ or, it is said, secretly. They were found out and seized, and Quraysh later sent them back with ʿUthmān.[^s5.48]
+
+It was Ḥāṭib whom the Messenger of Allāh ﷺ sent to [[Umm Salamah]] ﵂ to ask for her hand for him.[^musl918] [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ was awarded the spoils of a man he had struck down at [[Ghazwat Ḥunayn|Ḥunayn]], and Ḥāṭib bought the arms from him for seven *ūqiyyah*s.[^s5.337]
 
 A slave of Ḥāṭib once came to the Prophet ﷺ complaining of him and said, "Messenger of Allāh, Ḥāṭib will surely enter the Fire." The Prophet ﷺ answered, "You have lied; he will not enter it, for he was present at Badr and [[al-Ḥudaybiyah]]."[^musl2195]
 
@@ -51,7 +53,7 @@ A slave of Ḥāṭib once came to the Prophet ﷺ complaining of him and said, 
 
 The Prophet ﷺ sent Ḥāṭib with a [[Kutub al-Nabī ﷺ ilā al-Mulūk|letter]] to al-Muqawqis Jurayj b. Mīnāʾ, king of Alexandria and chief of the Copts.[^s11.348][^i2.5] Al-Muqawqis lodged him in his house.[^s11.348] Ḥāṭib warned him to take a lesson from a man before him who had claimed to be the Lord Most High and whom Allāh had punished, and called him to Islam. Al-Muqawqis replied that he had looked into the Prophet's ﷺ affair and had not found him a sorcerer or a lying soothsayer. He asked why, if he was a prophet, he had not prayed against his people when they drove him out of Makkah. Ḥāṭib asked in turn why ʿĪsā ﵇ had not prayed against his people when they wanted to kill him, and al-Muqawqis told him that he was a wise man who had come from a wise man.[^s11.348]
 
-Al-Muqawqis gave Ḥāṭib a hundred dīnārs and five garments and entertained him for five days.[^s11.348] He put the Prophet's ﷺ letter in an ivory casket, and wrote back that he had known that a prophet was still to come but had thought he would appear in al-Shām, and that he had honoured the messenger. With the reply he sent gifts, among them Māriyah the Copt and her sister Sīrīn, whom the Prophet ﷺ gave to [[Ḥassān b. Thābit]] ﵁, the mule Duldul, a horse, a donkey and garments. The gifts reached the Prophet ﷺ in the year 7 (it is said, 8), and al-Muqawqis did not accept Islam.[^s11.349]
+Al-Muqawqis gave Ḥāṭib a hundred dīnārs and five garments and entertained him for five days.[^s11.348] He put the Prophet's ﷺ letter in an ivory casket, and wrote back that he had known that a prophet was still to come but had thought he would appear in al-Shām, and that he had honoured the messenger. With the reply he sent gifts, among them Māriyah the Copt and her sister Sīrīn, the mule Duldul, a horse, a donkey and garments; the Prophet ﷺ gave Sīrīn to [[Ḥassān b. Thābit]] ﵁. The gifts reached the Prophet ﷺ in the year 7 (it is said, 8), and al-Muqawqis did not accept Islam.[^s11.349]
 
 ## The letter to Quraysh
 
@@ -71,12 +73,12 @@ Allāh then sent down, concerning him: "O you who believe, do not take My enemy 
 
 ## Death
 
-Ḥāṭib died in the year 30, in the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, aged sixty-five.[^i2.5][^b10.235]
+Ḥāṭib died in the year 30, in the caliphate of ʿUthmān, aged sixty-five.[^i2.5][^b10.235]
 
 ## Disputed points
 
 - **Who was sent for the letter.** One report from ʿAlī names al-Zubayr and al-Miqdād with him,[^bukh3007] another names Abū Marthad and al-Zubayr.[^bukh3983] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held it possible that all three were with ʿAlī and that each narrator mentioned what the other did not, and then said that it appears that each of the two had another accompanying him.[^s5.266]
-- **Where the woman was caught, and the search.** The meeting place is Rawḍat Khākh,[^bukh3007] while Ibn ʿUqbah places it at Baṭn Rīm.[^s5.210] She is said to have brought the letter out of her braids,[^bukh3007] and in another report from her waist-band, after they had made her camel kneel and searched without finding it.[^bukh3983]
+- **Where the woman was caught, and the search.** ʿAlī's report has them reach her at Rawḍat Khākh,[^bukh3007] while Ibn ʿUqbah has the two who were sent overtake her at Baṭn Rīm.[^s5.210] In one report she brought the letter out of her braids;[^bukh3007] in another they made her camel kneel and searched without finding it, and she then brought it out from her waist-band.[^bukh3983]
 - **Who the woman was.** Muḥammad b. Jaʿfar held that she was of Muzaynah; [[al-Wāqidī]] that she was called Kanūd; another informant of [[Ibn Isḥāq]] that she was Sārah, a *mawlāh* of one of [[Banū al-Muṭṭalib]]. Her fee is given as one dīnār by al-Wāqidī, and it is said to have been ten.[^s5.209] Sārah, the *mawlāh* of ʿAmr b. Hāshim b. al-Muṭṭalib, a singer and wailer in Makkah whom the Prophet ﷺ ordered killed on the day of the Conquest, is identified as the woman with whom the letter was found; she accepted Islam and lived into ʿUmar's caliphate.[^s5.225]
 - **The wording of the letter.** It is said to have warned that the Prophet ﷺ had set out with an army like the night, moving like the flood. In Ibn Sallām's version it said that Muḥammad ﷺ had mobilised, either against them or against others; in Ibn ʿUqbah's, that he had announced a campaign which Ḥāṭib thought was aimed at none but them, and that Ḥāṭib wished to have a favour owed him.[^s5.210]
 - **The verse.** One narrator of the ḥadīth was unsure whether the mention of the verse belongs to it or is the saying of ʿAmr, an earlier narrator.[^bukh4890] Some of Muslim's narrators do not mention the verse.[^musl2494]
@@ -112,7 +114,7 @@ Allāh then sent down, concerning him: "O you who believe, do not take My enemy 
 [^s5.210]: *Subul al-Hudā*, 5:210, from al-Suhaylī, Ibn Sallām, Ibn ʿUqbah, Abū Rāfiʿ and others.
 [^s5.225]: *Subul al-Hudā*, 5:225.
 [^s5.266]: *Subul al-Hudā*, 5:266.
-[^s5.337]: *Subul al-Hudā*, 5:337, from al-Wāqidī.
+[^s5.337]: *Subul al-Hudā*, 5:337, including al-Wāqidī.
 [^s11.348]: *Subul al-Hudā*, 11:348, from *Zād al-Maʿād*, al-Bayhaqī and Ibn al-Rabīʿ.
 [^s11.349]: *Subul al-Hudā*, 11:349, partly from *Zād al-Maʿād*.
 [^b10.235]: *al-Bidāyah wa-l-Nihāyah*, 10:235.
