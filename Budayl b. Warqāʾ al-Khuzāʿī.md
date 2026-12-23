@@ -38,13 +38,13 @@ He was Budayl b. Warqāʾ b. ʿAmr b. Rabīʿah b. ʿAbd al-ʿUzzā b. Rabīʿah
 
 When the Prophet ﷺ had settled at [[al-Ḥudaybiyah]], Budayl, who became Muslim later, came to him with men of Khuzāʿah, among them [[ʿAmr b. Sālim al-Khuzāʿī|ʿAmr b. Sālim]].[^s5.43] His people were the trusted advisers of the Messenger of Allāh ﷺ among the people of Tihāmah.[^bukh2731] Some of them were Muslims and others were at peace with him, and they hid nothing from him.[^s5.43]
 
-Budayl told him that he had left [[Kaʿb b. Luʾayy]] and ʿĀmir b. Luʾayy halted at the perennial waters of al-Ḥudaybiyah with their milch camels and young, ready to fight him and bar him from the House. The Prophet ﷺ answered: "We have not come to fight anyone; we have come for ʿumrah." War, he said, had worn Quraysh down and harmed them, and if they wished he would grant them a term, and they would leave him to deal with the people. Budayl undertook to convey this and went to Quraysh. The foolish among them said that they had no need of any news from him, but those of judgement asked to hear it, and he told them what the Prophet ﷺ had said.[^bukh2731] In another account, those who refused to hear him included [[ʿIkrimah b. Abī Jahl]] and al-Ḥakam b. al-ʿĀṣ, and ʿUrwah b. Masʿūd al-Thaqafī urged Quraysh to listen to him and then to accept the sound proposal he had brought.[^s5.43]
+Budayl told him that he had left [[Kaʿb b. Luʾayy]] and ʿĀmir b. Luʾayy halted at the perennial waters of al-Ḥudaybiyah with their milch camels and young, and that they would fight him and bar him from the House. The Prophet ﷺ answered: "We have not come to fight anyone; we have come for ʿumrah." War, he said, had worn Quraysh down and harmed them, and if they wished he would grant them a term, and they would leave him to deal with the people. Budayl undertook to convey this and went to Quraysh. The foolish among them said that they had no need of any news from him, but those of judgement asked to hear it, and he told them what the Prophet ﷺ had said.[^bukh2731] In another account, [[ʿIkrimah b. Abī Jahl]] and al-Ḥakam b. al-ʿĀṣ said that they had no need to hear about the Prophet ﷺ, while ʿUrwah b. Masʿūd al-Thaqafī advised Quraysh to hear Budayl and accept what he said if it pleased them. After Budayl had told them, ʿUrwah said that he had brought them a sound proposal and that they should accept it.[^s5.43]
 
 ## The attack on Khuzāʿah
 
 When Banū Bakr, helped by men of Quraysh, attacked Khuzāʿah by night, Khuzāʿah fled to the Ḥaram and took refuge in the house of Budayl and the house of a *mawlā* of theirs named Rāfiʿ. By morning their slain lay at the door of the two men.[^s5.201] Banū Bakr kept them confined in the two houses for three days while others interceded for them.[^s5.206]
 
-According to one account, Budayl was among the Khuzāʿīs who had gone to the Prophet ﷺ with [[ʿAmr b. Sālim al-Khuzāʿī|ʿAmr b. Sālim]]; told to return and scatter through the valleys, he kept to the road with a group of his people.[^s5.203] [[Abū Sufyān b. Ḥarb|Abū Sufyān]], on his way to [[al-Madīnah al-Munawwarah|Madīnah]], met him at ʿUsfān and was sure that he had been to the Prophet ﷺ.[^s5.205][^s5.206] Budayl denied it, saying that he had been along the coast making peace between Banū Kaʿb and Khuzāʿah over a slain man. After Budayl's party had left, Abū Sufyān broke up their camels' dung, found the stones of *ʿajwah* dates in it, and swore that they had been to Muḥammad.[^s5.206] Miḥjan b. Wahb, on the other hand, reported that Budayl did not leave Makkah from the time the Prophet ﷺ left al-Ḥudaybiyah until he met him at Marr al-Ẓahrān at the Conquest; [[al-Wāqidī]] held this to be the better established.[^s5.204]
+According to one account, Budayl was among the Khuzāʿīs who had gone to the Prophet ﷺ with [[ʿAmr b. Sālim al-Khuzāʿī|ʿAmr b. Sālim]]; told to return and scatter through the valleys, he kept to the road with a group of his people.[^s5.203] [[Abū Sufyān b. Ḥarb|Abū Sufyān]], on his way to [[al-Madīnah al-Munawwarah|Madīnah]], met him at ʿUsfān and was sure that he had been to the Prophet ﷺ.[^s5.205][^s5.206] Budayl denied it, saying that he had gone through the country of Banū Kaʿb and Khuzāʿah on that coast over a slain man among them, and had made peace between them. After Budayl's party had left, Abū Sufyān broke up their camels' dung, found the stones of *ʿajwah* dates in it, and swore that they had been to Muḥammad.[^s5.206] Miḥjan b. Wahb, on the other hand, reported that Budayl did not leave Makkah from the time the Prophet ﷺ left al-Ḥudaybiyah until he met him at Marr al-Ẓahrān at the Conquest; [[al-Wāqidī]] held this to be the better established.[^s5.204]
 
 ## The conquest of Makkah
 
@@ -54,11 +54,11 @@ Abū Sufyān then rode behind al-ʿAbbās to the Prophet ﷺ. In the report of [
 
 It is also reported that on the day of the Conquest Quraysh took refuge in the house of Budayl and the house of his *mawlā* Rāfiʿ.[^i1.409]
 
-According to a report handed down through his descendants, al-ʿAbbās stood Budayl before the Prophet ﷺ, who saw that the sides of his face were still black and asked his age. Budayl said he was ninety-seven, and the Prophet ﷺ said, "May Allāh increase you in beauty and blackness."[^i1.410][^i1.409]
+According to a report handed down through his descendants, on the day of the Conquest al-ʿAbbās stood Budayl before the Prophet ﷺ, who saw blackness on the sides of his face and asked his age. Budayl said he was ninety-seven, and the Prophet ﷺ said, "May Allāh increase you in beauty and blackness."[^i1.410][^i1.409]
 
 ## After the Conquest
 
-The Prophet ﷺ ordered Budayl to hold the captives and the property at al-Jiʿrānah until he came to him, and Budayl did so. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades the isnād of this report good.[^i1.409][^s5.339] Al-Jiʿrānah is a water between [[al-Ṭāʾif]] and Makkah, nearer to Makkah.[^i1.409t] Others are also named: according to Ibn Isḥāq the Prophet ﷺ put Masʿūd b. ʿAmr al-Ghifārī over the spoils, and in a report from Saʿīd b. al-Musayyab he put Abū Sufyān over the captives.[^s5.339]
+The Prophet ﷺ ordered Budayl to hold the captives and the property at al-Jiʿrānah until he came to him, and Budayl did so. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades the isnād of this report good.[^i1.409] Al-Jiʿrānah is a water between [[al-Ṭāʾif]] and Makkah, nearer to Makkah.[^i1.409t] Others are also named: according to Ibn Isḥāq the Prophet ﷺ put Masʿūd b. ʿAmr al-Ghifārī over the spoils, and in a report from Saʿīd b. al-Musayyab he put Abū Sufyān over the captives.[^s5.339]
 
 Umm al-Ḥārith bint ʿAyyāsh saw Budayl going round at [[Minā]] on an ash-coloured camel and announcing that the Messenger of Allāh ﷺ forbade the people to fast those days, "for they are days of eating and drinking."[^i1.409]
 
@@ -66,7 +66,7 @@ Budayl also had a letter from the Prophet ﷺ, in the handwriting of [[ʿAlī b.
 
 ## Children
 
-- ʿAbdullāh, who was killed at Ṣiffīn.[^i1.408] He and his brother ʿAbd al-Raḥmān are said by al-Kalbī to have been the Prophet's ﷺ two messengers to Yemen, and both were at Ṣiffīn.[^s11.363]
+- ʿAbdullāh, who was killed at Ṣiffīn.[^i1.408] He and his brother ʿAbd al-Raḥmān are said by al-Kalbī to have been the Prophet's ﷺ two messengers to Yemen, and both were at Ṣiffīn. ʿAbdullāh became Muslim with his father before the Conquest.[^s11.363]
 - Nāfiʿ, named among those killed at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^s6.63]
 - Abū ʿAmr, one of the four who commanded the party that went from Egypt against [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^b10.271]
 - Salamah, to whom he entrusted the Prophet's ﷺ letter.[^i1.409][^i1.410]
