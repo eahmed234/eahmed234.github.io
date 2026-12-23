@@ -20,7 +20,7 @@ tribe: al-Khazraj (al-Anṣār)
 father: "[[Saʿd b. ʿUbādah]] ﵁"
 mother: Fukayhah bint ʿUbayd b. Dulaym
 spouse: Quraybah bint Abī Quḥāfah
-death: "At the end of the caliphate of Muʿāwiyah (preferred by Ibn Ḥajar); Ibn Ḥibbān gives 85 AH"
+death: "At the end of the caliphate of Muʿāwiyah (preferred by Ibn Ḥajar); Ibn Ḥibbān gives 85 AH, Ibn al-Jawzī 59 AH"
 death_place: Madīnah
 role: "Bearer of the banner of the Anṣār; before the Prophet ﷺ in the position of a chief of police"
 battles:
@@ -33,13 +33,13 @@ primary_source: "al-Iṣābah, no. 7192 (5:359–361)"
 
 *Bearer of the banner of the Anṣār, known for his open-handedness and shrewdness*
 
-Qays b. Saʿd b. ʿUbādah b. Dulaym al-Anṣārī al-Khazrajī ﵁ was a Companion who stood before the Prophet ﷺ in the position of a chief of police before a commander.[^bukh7155][^i5.359] He carried the banner of the [[al-Anṣār|Anṣār]], was known for his generosity and shrewdness, and later governed Egypt for [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i5.360]
+Qays b. Saʿd b. ʿUbādah b. Dulaym al-Anṣārī al-Khazrajī ﵁ was a Companion who was to the Prophet ﷺ in the position of a chief of police to a commander.[^bukh7155][^i5.359] He carried the banner of the [[al-Anṣār|Anṣār]], was known for his generosity and shrewdness, and later governed Egypt for [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i5.360]
 
 ## Family and appearance
 
 His father was [[Saʿd b. ʿUbādah]] ﵁. His mother, Fukayhah bint ʿUbayd b. Dulaym, was the daughter of his father's paternal uncle. His kunyah is disputed: it is given as Abū al-Faḍl, Abū ʿAbdillāh or Abū ʿAbd al-Malik, and also as Abū al-Qāsim.[^i5.360] He married Quraybah bint Abī Quḥāfah, the sister of [[Abū Bakr al-Ṣiddīq|al-Ṣiddīq]] ﵁ and full sister of Umm Farwah; she bore him no children.[^i8.287]
 
-Qays was large, handsome and so tall that when he rode a donkey his feet traced lines on the ground. He is said to have had no hair on his face, and the Anṣār used to say that they wished they could buy him a beard with their wealth.[^i5.360]
+Qays was large, handsome and so tall that when he rode a donkey his feet traced lines on the ground.[^i5.360] He is also described as bulky, with a small head and a beard on his chin.[^b11.361] It is said, on the other hand, that he had no hair on his face, and that the Anṣār used to say that they wished they could buy him a beard with their wealth.[^i5.360] When [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁, on the expedition to the coast, had one of the ribs of a great sea creature set upright, the tallest man in the army was mounted on the tallest camel and passed under it; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] supposes that this man was Qays.[^s6.178]
 
 ## With the Prophet ﷺ
 
@@ -47,13 +47,17 @@ Qays was large, handsome and so tall that when he rode a donkey his feet traced 
 
 ### The expedition to the coast
 
-Qays took part in the [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|expedition of al-Khabaṭ]] under [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁. When the army went hungry, he slaughtered three camels, then three, then three, until Abū ʿUbaydah forbade him.[^bukh4361] He fed the men until he went into debt.[^i5.360] In another account he bought camels from a man of Juhaynah, to be paid for in dates at [[Madīnah]]. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ objected that he was running into debt with no property of his own, but Qays slaughtered a camel on each of three days before his commander stopped him.[^s6.177]
+Qays took part in the [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|expedition of al-Khabaṭ]]. When the army went hungry, he slaughtered camels and fed the men until he went into debt, and its commander, Abū ʿUbaydah, forbade him.[^i5.360][^bukh4361] He slaughtered three camels, then three, then three.[^bukh4361][^s6.177] In another account he bought camels from a man of Juhaynah, to be paid for in dates at Madīnah. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ objected that he was running into debt with no property of his own, but Qays slaughtered a camel on each of three days before his commander stopped him.[^s6.177]
 
-At home his father, hearing that he had been forbidden on the ground that the property was not his, made over to him four gardens, the least of which yielded fifty *wasq*.[^s6.178] When the Prophet ﷺ heard what Qays had done, he said that open-handedness was of the nature of the people of that house.[^s6.178][^i5.360] When Abū ʿUbaydah had one of the ribs of a great sea creature set upright, the tallest man in the army was mounted on the tallest camel and passed under it; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] supposes that this man was Qays.[^s6.178]
+On his return his father, hearing that he had been forbidden on the ground that the property was not his, made over to him four gardens, the least of which yielded fifty *wasq*.[^s6.178] When the Prophet ﷺ heard what Qays had done, he said that open-handedness was of the nature of the people of that house.[^s6.178][^i5.360]
+
+One report from [[Jābir b. ʿAbdillāh|Jābir]] ﵁ names Qays as the commander of the expedition. Ibn Ḥajar held this to be wrong, a narrator having apparently supposed it from the camels Qays slaughtered.[^s6.179]
 
 ### The Conquest of Makkah
 
-At the [[Fatḥ Makkah|Conquest]], Saʿd carried the banner of the Anṣār and told [[Abū Sufyān b. Ḥarb|Abū Sufyān]] that it was the day of slaughter. When Abū Sufyān reported this, the Prophet ﷺ said that Saʿd had said what was not so.[^bukh4280] After Ḍirār b. al-Khaṭṭāb had addressed verses to him, the Prophet ﷺ took the banner from Saʿd and gave it to Qays, considering that it had not left Saʿd's hand, since it passed to his son.[^s5.222][^i5.361] In one report Saʿd would not surrender it without a token from the Prophet ﷺ, who sent him his turban.[^s5.222]
+At the [[Fatḥ Makkah|Conquest]], Saʿd carried the banner of the Anṣār and told [[Abū Sufyān b. Ḥarb|Abū Sufyān]] that it was the day of slaughter. When Abū Sufyān reported this, the Prophet ﷺ said that Saʿd had said what was not so.[^bukh4280] After the verses of Ḍirār b. al-Khaṭṭāb, the Prophet ﷺ took the banner from Saʿd and gave it to Qays, considering that it had not left Saʿd's hand, since it passed to his son.[^s5.222][^i5.361] In one report Saʿd would not surrender it without a token from the Prophet ﷺ, who sent him his turban.[^s5.222]
+
+It is also said that [[ʿAlī b. Abī Ṭālib|ʿAlī]] was ordered to take the banner and carried it into [[Makkah al-Mukarramah|Makkah]], and it has been narrated that it was given to [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, a view [[Mūsā b. ʿUqbah]] held firmly.[^s5.222] The reconciliation that Ibn Ḥajar thought apparent is that ʿAlī was sent to take it and enter with it; it was then given to Qays, to spare Saʿd's feelings; and Saʿd, fearing that his son might do something the Prophet ﷺ disliked, asked that it be taken back, whereupon al-Zubayr received it. In support he cited a report from Anas that Qays was in the vanguard and that Saʿd, fearing he would venture upon something, asked the Prophet ﷺ to move him from that place, which he did.[^s5.223]
 
 ### The expedition to Ṣudāʾ
 
@@ -73,21 +77,15 @@ Qays narrated from the Prophet ﷺ and from his father. Those who narrated from 
 
 ## After the Prophet ﷺ
 
-Qays was present at the conquest of Egypt and marked out a house there.[^i5.360] In 36 AH ʿAlī made him governor of Egypt, where he conducted himself well and held the country firmly.[^b11.359] Most of the Egyptians pledged allegiance, while a party refused to do so until they had killed the killers of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^b10.429] Muʿāwiyah and ʿAmr wrote urging him to side with them against ʿAlī, and he refused, though he made a show to the people of sincere counsel towards the two. Word of this spread to ʿAlī, who removed him.[^b11.359] Muʿāwiyah, having failed to deceive Qays, had worked on ʿAlī's companions until they commended the appointment of Muḥammad b. Abī Bakr in his place.[^i5.361]
+Qays was present at the conquest of Egypt and marked out a house there.[^i5.360] In 36 AH ʿAlī made him governor of Egypt, where he conducted himself well and held the country firmly.[^b11.359] Most of the Egyptians pledged allegiance, while a party refused to do so until they had killed the killers of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^b10.429] Muʿāwiyah and ʿAmr wrote urging him to side with them against ʿAlī, and he refused, though he made a show to the people of sincere counsel towards the two. Word of this spread to ʿAlī, who removed him.[^b11.359] Muʿāwiyah, having failed to deceive Qays, had worked on ʿAlī's companions until they commended the appointment of Muḥammad b. Abī Bakr in his place.[^i5.361] Before sending Muḥammad, ʿAlī sent al-Ashtar al-Nakhaʿī, who died at al-Ramlah before reaching Egypt.[^b11.359]
 
-He kept ʿAlī's company and fought at his battles,[^i5.361] including Ṣiffīn and al-Nahrawān, and stayed by him until ʿAlī was killed.[^b11.354] He then held the command of Ādharbayjān, with forty thousand fighters who had pledged to ʿAlī unto death, and was the first to come forward to pledge allegiance to [[al-Ḥasan b. ʿAlī|al-Ḥasan]] ﵁. He pressed al-Ḥasan to march against the people of al-Shām, and al-Ḥasan removed him from Ādharbayjān.[^b11.131] Al-Ḥasan later put him in command of a vanguard of twelve thousand.[^b11.132] When al-Ḥasan told him to obey Muʿāwiyah, Qays refused and withdrew with those who followed him, but after a few days he gave Muʿāwiyah his pledge.[^b11.133] He came to Muʿāwiyah in a delegation of the Anṣār and pledged after reproaches and harsh words, after which Muʿāwiyah honoured him.[^b11.359] He returned to Madīnah and stayed there.[^i5.361]
+He kept ʿAlī's company and fought at his battles,[^i5.361] including Ṣiffīn and al-Nahrawān, and stayed by him until ʿAlī was killed.[^b11.354] At ʿAlī's death he had the command of Ādharbayjān, with forty thousand fighters who had pledged to ʿAlī unto death.[^b11.131] He was the first to come forward to pledge allegiance to [[al-Ḥasan b. ʿAlī|al-Ḥasan]] ﵁. He pressed al-Ḥasan to march against the people of al-Shām, and al-Ḥasan removed him from Ādharbayjān.[^b11.131] Al-Ḥasan later put him in command of a vanguard of twelve thousand.[^b11.132] When al-Ḥasan told him to obey Muʿāwiyah, Qays refused and withdrew with those who followed him, but after a few days he gave Muʿāwiyah his pledge.[^b11.133]
+
+In another account, al-Ḥasan's own pledge to Muʿāwiyah grieved Qays, who refused to obey Muʿāwiyah and went to Madīnah. He later came to Muʿāwiyah in a delegation of the Anṣār and pledged after reproaches and harsh words, after which Muʿāwiyah honoured him.[^b11.359] He returned to Madīnah and stayed there.[^i5.361]
 
 ## Death
 
 Khalīfah b. Khayyāṭ, [[al-Wāqidī]] and others held that Qays died in Madīnah at the end of the caliphate of Muʿāwiyah,[^i5.361][^s11.416][^b11.361] and Ibn Ḥajar judged this the correct view. Ibn Ḥibbān held that Qays had fled from Muʿāwiyah and died in 85 AH, in the caliphate of ʿAbd al-Malik.[^i5.361] Ibn al-Jawzī placed his death in 59 AH.[^b11.353][^b11.361]
-
-## Differences in the reports
-
-Other accounts of the banner at the Conquest say that [[ʿAlī b. Abī Ṭālib|ʿAlī]] was ordered to take it and carried it into [[Makkah al-Mukarramah|Makkah]], or that it was given to [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁.[^s5.222] Ibn Ḥajar reconciled the reports: ʿAlī was sent to take it; it was then given to Qays, to spare Saʿd's feelings; and Saʿd, fearing that his son might do something the Prophet ﷺ disliked, asked that it be taken back, whereupon al-Zubayr received it. In support he cited a report from Anas that Qays was in the vanguard and was moved from that place at Saʿd's request.[^s5.223]
-
-One report from [[Jābir b. ʿAbdillāh|Jābir]] ﵁ names Qays as the commander of the expedition of al-Khabaṭ. Ibn Ḥajar held this to be wrong, a narrator having apparently supposed it from the camels Qays slaughtered.[^s6.179]
-
-Against the report that his face was hairless, ʿAmr b. Dīnār described him as a bulky man with a small head and a beard on his chin.[^b11.361]
 
 ## References
 
@@ -123,4 +121,4 @@ Against the report that his face was hairless, ʿAmr b. Dīnār described him as
 [^b11.355]: *al-Bidāyah wa-l-Nihāyah*, 11:355–356, from ʿUrwah b. al-Zubayr.
 [^b11.358]: *al-Bidāyah wa-l-Nihāyah*, 11:358, with the reports of al-Zuhrī and Hishām b. ʿAmmār.
 [^b11.359]: *al-Bidāyah wa-l-Nihāyah*, 11:359.
-[^b11.361]: *al-Bidāyah wa-l-Nihāyah*, 11:361.
+[^b11.361]: *al-Bidāyah wa-l-Nihāyah*, 11:361, from ʿAmr b. Dīnār and others.
