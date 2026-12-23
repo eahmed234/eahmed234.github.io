@@ -5,7 +5,6 @@ aliases:
   - "Abdullāh b. Umm Maktūm"
   - Ibn Umm Maktūm
   - ʿAmr b. Umm Maktūm
-  - ʿAbdullāh b. Qays
   - ʿAmr b. Qays
 type: person
 tags:
@@ -14,75 +13,91 @@ tags:
   - muhajir
   - muadhin
   - governor
-  - shahid
   - amir_luayy
-  - 15-ah
   - unverified
-death: "~15 AH (martyred bearing the standard at the Battle of al-Qādisiyyah)"
-kunya: Abū ʿAmr
-lineage: "Banū ʿĀmir b. Luʾayy (Quraysh); son of Qays b. Zāʾidah and maternal cousin of [[Khadījah bint Khuwaylid]] ﵂"
-notable_status: "Muezzin of the Prophet ﷺ; appointed deputy governor over Madīnah during thirteen military expeditions; standard-bearer at al-Qādisiyyah"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 423–424; vol. 4, pp. 24, 172, 178, 309; vol. 11, pp. 340–341); [[al-Iṣābah]] (vol. 4, pp. 494–495, no. 5780)"
+death: "Disputed: killed at al-Qādisiyyah, or died in Madīnah after it"
+lineage: "Ibn Qays b. Zāʾidah b. al-Aṣamm, of Banū ʿĀmir b. Luʾayy (Quraysh)"
+mother: "Umm Maktūm ʿĀtikah bint ʿAbdillāh b. ʿAnkathah b. ʿĀʾidh b. Makhzūm"
+relation: "Son of the maternal uncle of [[Khadījah bint Khuwaylid|Khadījah]] ﵂"
+role: "Muʾadhdhin of the Prophet ﷺ; deputy over Madīnah"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:494–495, no. 5780)"
 ---
 
 # ʿAbdullāh b. Umm Maktūm (عبد الله بن أم مكتوم) ﵁
-*The Sightless Noble, Co-Muezzin of the Prophet ﷺ, and Thirteen-Time Vicegerent of Madīnah*
+*The blind muʾadhdhin of the Prophet ﷺ*
 
-## 1. Lineage, Clan & Kinship with Khadījah ﵂
-He is ʿAbdullāh (or ʿAmr) b. Qays b. Zāʾidah b. al-Aṣamm (Jundub) b. Hadm b. Rawāḥah b. Ḥujayr b. Muʿayṣ b. ʿĀmir b. Luʾayy al-Qurashī al-ʿĀmirī (*al-Iṣābah*, 4:494, no. 5780; *Subul al-Hudā*, 11:340). See **[[Banū ʿĀmir b. Luʾayy]]**. 
+ʿAbdullāh, or ʿAmr, b. Umm Maktūm was a blind Companion of [[Quraysh]] who gave the call to prayer for the Messenger of Allāh ﷺ and was repeatedly left as his deputy over [[al-Madīnah al-Munawwarah|Madīnah]].[^musl381][^i4.495] He was among the first Emigrants, and the opening of Sūrat ʿAbasa came down about him.[^i4.495][^s2.423]
 
-The scholars of Madīnah traditionally transmitted his name as **ʿAbdullāh**, while the scholars of Iraq transmitted it as **ʿAmr** (*al-Iṣābah*, 4:494). Ibn Ḥibbān recorded that his pre-Islamic name was al-Ḥuṣayn, and the Prophet ﷺ renamed him ʿAbdullāh (*al-Iṣābah*, 4:494).
+## Name and lineage
+His name is given as ʿAbdullāh or ʿAmr, the latter more often. The people of Madīnah called him ʿAbdullāh and the people of Iraq ʿAmr. It is also said that he was called al-Ḥuṣayn and that the Prophet ﷺ named him ʿAbdullāh.[^i4.494] His father is named as Qays b. Zāʾidah b. al-Aṣamm, al-Aṣamm being Jundub b. Hadm b. Rawāḥah b. Ḥumayr b. Muʿayṣ b. ʿĀmir b. Luʾayy, of [[Banū ʿĀmir b. Luʾayy]] of Quraysh.[^i4.494][^i4.495]
 
-His mother was **Umm Maktūm**, whose name was **ʿĀtikah bint ʿAbdillāh b. ʿAnkathah b. ʿĀʾidh b. Makhzūm**, of the aristocratic Banū Makhzūm (*al-Iṣābah*, 4:495). Through his paternal ancestry, he held intimate kinship with the Prophetic household: he was the maternal first cousin (*ibn khāl*) of Umm al-Muʾminīn **[[Khadījah bint Khuwaylid]]** ﵂, because Khadījah's mother was Fāṭimah bint Zāʾidah, the sister of Qays b. Zāʾidah (*al-Iṣābah*, 4:495).
+His mother, Umm Maktūm, was ʿĀtikah bint ʿAbdillāh b. ʿAnkathah b. ʿĀʾidh b. Makhzūm. He was the son of the maternal uncle of [[Khadījah bint Khuwaylid|Khadījah]] ﵂, whose mother [[Fāṭimah al-Zahrāʾ|Fāṭimah]] was the sister of Qays b. Zāʾidah.[^i4.495]
 
-## 2. Early Conversion & The Occasion of Sūrat ʿAbasa
-Though born blind, Ibn Umm Maktūm was among the very earliest believers to embrace Islam in Makkah (*al-Iṣābah*, 4:495). 
+## Islam and Sūrat ʿAbasa
+He accepted Islam early, in [[Makkah al-Mukarramah|Makkah]].[^i4.495] The Messenger of Allāh ﷺ was once calling leading men of Quraysh to Islam, hoping they would accept, when Ibn Umm Maktūm came, not knowing that he was occupied. He kept asking to be taught the Qurʾān: "Messenger of Allāh, guide me; teach me of what Allāh has taught you." This distracted the Prophet ﷺ from the men and his hope for them, and when Ibn Umm Maktūm persisted, he turned away and left him. Allāh then reproached him in the opening of Sūrat ʿAbasa.[^s2.423]
 
-He was the direct occasion for the revelation of the opening of **Sūrat ʿAbasa** (80:1–10). The Messenger of Allāh ﷺ was earnestly engaged in summoning the chieftains of Quraysh—including ʿUtbah b. Rabīʿah, Abū Jahl, and Umayyah b. Khalaf—hoping their acceptance of Islam would guide their followers (*Subul al-Hudā*, 2:423). Not knowing the Prophet ﷺ was engaged with them, Ibn Umm Maktūm entered the gathering and said: *“O Messenger of Allāh, teach me from what Allāh has taught you!”* The Prophet ﷺ momentarily frowned and turned back to address the chieftains, whereupon Allāh immediately sent down divine admonition (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 2:423–424):
-> «عَبَسَ وَتَوَلَّى • أَنْ جَاءَهُ الْأَعْمَى • وَمَا يُدْرِيكَ لَعَلَّهُ يَزَّكَّى»
-> *"He frowned and turned away, because there came to him the blind man! But what would make you perceive [O Muḥammad] that perhaps he might be purified?!"*
+After these verses came down the Prophet ﷺ called him and honoured him. When Ibn Umm Maktūm came to him, he would spread out his cloak for him and welcome him as the one on whose account his Lord had reproached him.[^s2.423][^s2.424]
 
-Thereafter, whenever the Messenger of Allāh ﷺ met Ibn Umm Maktūm, he spread his cloak for him, showed him immense reverence, and welcomed him with honor:
-> «مَرْحَبًا بِمَنْ عَاتَبَنِي فِيهِ رَبِّي!»
-> *"Welcome to him on whose account my Lord reproached me!"* (*Subul al-Hudā*, 2:424).
+## Emigration
+He came to Madīnah before the Prophet ﷺ emigrated.[^i4.495] [[al-Barāʾ b. ʿĀzib|al-Barāʾ]] ﵁ said that the first to come to them were [[Muṣʿab b. ʿUmayr]] and Ibn Umm Maktūm, followed by [[ʿAmmār b. Yāsir]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵃,[^bukh3924] and that the first two taught the people to recite the Qurʾān.[^bukh3925]
 
-## 3. Early Hijrah & Teaching the Qurʾān in Madīnah
-Ibn Umm Maktūm was among the very first believers to perform the migration from Makkah to Madīnah. The eminent Companion al-Barāʾ b. ʿĀzib ﵁ testified:
-> «أَوَّلُ مَنْ قَدِمَ عَلَيْنَا مِنْ أَصْحَابِ النَّبِيِّ ﷺ مُصْعَبُ بْنُ عُمَيْرٍ، ثُمَّ قَدِمَ ابْنُ أُمِّ مَكْتُومٍ، فَجَعَلَا يُقْرِئَانِ النَّاسَ الْقُرْآنَ»
-> *"The very first of the Companions of the Prophet ﷺ to arrive among us was Muṣʿab b. ʿUmayr, then Ibn Umm Maktūm arrived; and both began teaching the recitation of the Qurʾān to the people!"* (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 3:227; *Ṣaḥīḥ al-Bukhārī*).
+## Muʾadhdhin
+The Messenger of Allāh ﷺ had two muʾadhdhins in Madīnah, Bilāl and Ibn Umm Maktūm, the blind man.[^musl380][^s8.86] The Prophet ﷺ said: "Bilāl gives the call while it is still night, so eat and drink until Ibn Umm Maktūm calls." Being blind, Ibn Umm Maktūm would not call until he was told that morning had come.[^bukh617] There was nothing between the two calls but one man coming down and the other going up.[^musl1092]
 
-## 4. Official Muezzin & The Exemption in Sūrat al-Nisāʾ
-- **Muezzin of al-Masjid al-Nabawī**: Appointed by the Prophet ﷺ as an official muezzin of Madīnah, alternating the call to prayer with **[[Bilāl b. Rabāḥ]]** ﵁ (*Subul al-Hudā*, 11:340). The Prophet ﷺ declared:
-  > «إِنَّ بِلَالًا يُؤَذِّنُ بِلَيْلٍ، فَكُلُوا وَاشْرَبُوا حَتَّى يُؤَذِّنَ ابْنُ أُمِّ مَكْتُومٍ»
-  > *"Indeed, Bilāl calls the adhān by night; so eat and drink until Ibn Umm Maktūm calls the adhān!"* (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 11:340; *Ṣaḥīḥ al-Bukhārī*).
-  Because of his blindness, Ibn Umm Maktūm only ascended to call the adhān when the people informed him: *“The morning has broken! The morning has broken!”*
-- **Sabab al-Nuzūl of Sūrat al-Nisāʾ (4:95)**: When Allāh revealed the verse praising the fighters: *«لَا يَسْتَوِي الْقَاعِدُونَ مِنَ الْمُؤْمِنِينَ وَالْمُجَاهِدُونَ فِي سَبِيلِ اللَّهِ»*, Ibn Umm Maktūm was present and wept aloud, saying: *“O Messenger of Allāh, by Allāh, if I had the physical capability to fight in Jihād I would surely fight, but I am a blind man!”* Divine inspiration descended immediately upon the Prophet ﷺ, and Allāh revealed the divine exemption:
-  > «غَيْرُ أُولِي الضَّرَرِ»
-  > *"...except those who have a disabling handicap"* (Sūrat al-Nisāʾ 4:95; *al-Iṣābah*, 4:495; *Ṣaḥīḥ al-Bukhārī*).
+## "Except those with an impairment"
+When the Prophet ﷺ was dictating to [[Zayd b. Thābit]] ﵁ the verse "Not equal are those who sit among the believers" ([[Sūrat al-Nisāʾ]] 4:95), Ibn Umm Maktūm came and said: "Messenger of Allāh, by Allāh, if I were able to fight in jihād, I would." Allāh then sent down the words "except those with an impairment".[^bukh4592] In al-Barāʾ's account he was behind the Prophet ﷺ and said that he was blind, and the verse came down with the exception in it.[^bukh4594][^bukh4990][^musl1898]
 
-## 5. Vicegerency over Madīnah & Martyrdom at al-Qādisiyyah
-The scholars of Prophetic biography and genealogy record that the Messenger of Allāh ﷺ appointed Ibn Umm Maktūm as his deputy governor over **[[al-Madīnah al-Munawwarah]]** to lead the communal prayers in the Prophet's Mosque during thirteen military expeditions (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 11:341). These included:
-1. Ghazwat al-Abwāʾ (Waddān)
-2. Ghazwat Buwāṭ
-3. Ghazwat Dhī al-ʿUshayrah
-4. Ghazwat Safawān (the pursuit of Karz b. Jābir)
-5. Ghazwat al-Sawīq
-6. Ghazwat Ghaṭafān (Dhū Amarr)
-7. **[[Ghazwat Uḥud]]** (*Subul al-Hudā*, 4:172, 178)
-8. **[[Ghazwat Ḥamrāʾ al-Asad]]** (*Subul al-Hudā*, 4:309)
-9. Ghazwat Najrān
-10. Ghazwat Dhāt al-Riqāʿ
-11. Departure toward **[[Ghazwat Badr al-Kubrā]]** (prior to dispatching Abū Lubābah back) (*Subul al-Hudā*, 4:24)
-12. Ghazwat Banī al-Muṣṭaliq
-13. **[[Ḥajjat al-Wadāʿ]]** (The Farewell Pilgrimage) (*al-Iṣābah*, 4:495).
+## Deputy over Madīnah
+The Prophet ﷺ made him deputy over Madīnah in most of his campaigns, to lead the people in prayer,[^i4.495] and put him in charge of the prayer and other affairs of the city.[^s11.340] He did so thirteen times. The occasions named include [[Ghazwat al-Abwāʾ|al-Abwāʾ]], [[Ghazwat Buwāṭ|Buwāṭ]], [[Ghazwat al-ʿUshayrah|Dhū al-ʿUshayrah]], [[Ghazwat Safawān|the pursuit of Kurz b. Jābir]], [[Ghazwat al-Suwayq|al-Sawīq]], [[Ghaṭafān]], [[Ghazwat Uḥud|Uḥud]], [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], Najrān, [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]] and the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]]. When the Prophet ﷺ set out for [[Ghazwat Badr al-Kubrā|Badr]] he was also left in charge, until [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ was sent back from the road to replace him.[^i4.495]
 
-Despite his blindness, Ibn Umm Maktūm longed for martyrdom on the battlefield. During the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, when the Muslim forces mobilized under **[[Saʿd b. Abī Waqqāṣ]]** ﵁ for the momentous Battle of al-Qādisiyyah (~15 AH), Ibn Umm Maktūm put on a full coat of iron mail and insisted on taking the front line, saying: *“Place me between the two battle ranks and entrust me with the standard; I will carry it and hold it high, for I am blind and cannot flee!”* (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 11:341).
+He was likewise deputy during the campaigns against [[Ghazwat Banī al-Naḍīr|Banī al-Naḍīr]],[^s4.322] [[Ghazwat Banī Liḥyān|Banī Liḥyān]][^s5.30] and [[Ghazwat Dhī Qarad|Dhū Qarad]].[^s5.100] For the campaign against [[Ghazwat Banī Sulaym|Banī Sulaym]] the deputy was either Sibāʿ b. ʿUrfuṭah or Ibn Umm Maktūm.[^s4.172]
 
-Al-Zubayr b. Bakkār recorded that he stood firm holding the army's black standard until he was martyred upon the battlefield of al-Qādisiyyah (*al-Iṣābah*, 4:495; *Subul al-Hudā*, 11:341).
+## Other reports
+When [[Fāṭimah bint Qays]] ﵂ was divorced, the Prophet ﷺ told her to stay in the house of Ibn Umm Maktūm, since he was blind;[^musl1480] one report calls him her cousin.[^musl2942] According to one report, when the Prophet ﷺ circumambulated the Kaʿbah on his she-camel al-Jadʿāʾ during his Ḥajj, Ibn Umm Maktūm held her halter and recited *rajaz* verse.[^s8.462] On the day the Prophet ﷺ died, he was at the back of the mosque reciting [[Sūrat Āl ʿImrān]] 3:144.[^s12.298]
 
-## 6. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 494–495, no. 5780 (*Tarjamatu ʿAmr b. Umm Maktūm*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 423–424 (*Sabab Nuzūl Sūrat ʿAbasa*).
-3. *Subul al-Hudā*, vol. 3, p. 227 (*Hijrat Ibn Umm Maktūm*).
-4. *Subul al-Hudā*, vol. 4, pp. 24, 172, 178, 309 (*Istikhlāf Ibn Umm Maktūm ʿalā al-Madīnah*).
-5. *Subul al-Hudā*, vol. 11, pp. 340–341 (*Muʾadhdhinū al-Nabī ﷺ: Ibn Umm Maktūm*).
+He narrated from the Prophet ﷺ, and his ḥadīth is in the *Sunan* collections, among them a report in which he raises his blindness, on the stress laid on prayer in congregation. Those who narrated from him include ʿAbdullāh b. Shaddād, ʿAbd al-Raḥmān b. Abī Laylā and Abū Razīn al-Asadī.[^i4.495]
+
+## Death
+Al-Zubayr b. Bakkār states that he went out to al-Qādisiyyah and was killed in the fighting while holding the banner. It is also said that he returned to Madīnah after the battle and died there. Al-Wāqidī likewise holds that he was present and returned to die in Madīnah, and that nothing more was heard of him after [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i4.495]
+
+## Disputed points
+**Name.** Some call his father Zāʾidah without mentioning Qays, or put Qays in place of Zāʾidah; Ibn Ḥibbān explains "Ibn Zāʾidah" as tracing him to his grandfather. He has also been called ʿAbdullāh b. ʿAmr, ʿAmr b. Qays b. Shurayḥ, and, by al-Thaʿlabī, ʿAbdullāh b. Shurayḥ. [[Ibn Saʿd]] held that his lineage as the son of Qays b. Zāʾidah was agreed upon, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] questions.[^i4.494]
+
+**Arrival in Madīnah.** Al-Wāqidī placed his arrival shortly after Badr. Ibn Ḥajar judges the earlier date sounder on the strength of al-Barāʾ's report.[^i4.495]
+
+**Sūrat ʿAbasa.** The man the Prophet ﷺ was addressing is named as al-Walīd b. al-Mughīrah by [[Ibn Isḥāq]] and as [[Umayyah b. Khalaf]] by Anas and Abū Mālik, while [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] and Mujāhid describe a sitting with several leaders of Quraysh, among them [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], [[ʿUtbah b. Rabīʿah]] and Umayyah; [[al-Ṣāliḥī]] takes this last account to reconcile the others.[^s2.423][^s2.424] Abū Bakr b. al-ʿArabī rejected the naming of al-Walīd or Umayyah on the ground that they were in Makkah and Ibn Umm Maktūm in Madīnah, and [[al-Suhaylī]] and al-Qurṭubī accepted this. Al-Ṣāliḥī dismisses the objection, since Ibn Umm Maktūm was without dispute a Makkan and the sūrah Makkan. He also counts as strange al-Suhaylī's view that Ibn Umm Maktūm had not yet believed, against which stand the statements that he accepted Islam early.[^s2.424]
+
+**Deputyship.** Ibn ʿAbd al-Barr remarks that Qatādah's report from Anas, of the Prophet ﷺ making Ibn Umm Maktūm deputy, shows that what others transmitted had not reached him.[^i4.495] For [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[al-Wāqidī]] and Ibn Saʿd name him as deputy, while [[Ibn Hishām]] names [[Numaylah b. ʿAbdillāh al-Laythī]]; Abū Ruhm is also mentioned, and some say all were left in charge, Ibn Umm Maktūm over the prayer.[^s5.33] For [[Ghazwat Tabūk|Tabūk]] it is said that he was deputy, but al-Wāqidī holds it established that it was [[Muḥammad b. Maslamah]].[^s5.442]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh617]: *Ṣaḥīḥ al-Bukhārī*, no. 617.
+[^bukh3924]: *Ṣaḥīḥ al-Bukhārī*, no. 3924.
+[^bukh3925]: *Ṣaḥīḥ al-Bukhārī*, no. 3925.
+[^bukh4592]: *Ṣaḥīḥ al-Bukhārī*, no. 4592.
+[^bukh4594]: *Ṣaḥīḥ al-Bukhārī*, no. 4594.
+[^bukh4990]: *Ṣaḥīḥ al-Bukhārī*, no. 4990, where he is called ʿAmr.
+[^musl380]: *Ṣaḥīḥ Muslim*, no. 380.
+[^musl381]: *Ṣaḥīḥ Muslim*, no. 381.
+[^musl1092]: *Ṣaḥīḥ Muslim*, no. 1092.
+[^musl1480]: *Ṣaḥīḥ Muslim*, no. 1480.
+[^musl1898]: *Ṣaḥīḥ Muslim*, no. 1898.
+[^musl2942]: *Ṣaḥīḥ Muslim*, no. 2942.
+[^i4.494]: *al-Iṣābah*, no. 5780 (4:494).
+[^i4.495]: *al-Iṣābah*, no. 5780 (4:495).
+[^s2.423]: *Subul al-Hudā*, 2:423.
+[^s2.424]: *Subul al-Hudā*, 2:424.
+[^s4.172]: *Subul al-Hudā*, 4:172.
+[^s4.322]: *Subul al-Hudā*, 4:322.
+[^s5.30]: *Subul al-Hudā*, 5:30.
+[^s5.33]: *Subul al-Hudā*, 5:33.
+[^s5.100]: *Subul al-Hudā*, 5:100.
+[^s5.442]: *Subul al-Hudā*, 5:442.
+[^s8.86]: *Subul al-Hudā*, 8:86.
+[^s8.462]: *Subul al-Hudā*, 8:462.
+[^s11.340]: *Subul al-Hudā*, 11:340, from al-Ṭabarānī through Ibn ʿAbbās, with trustworthy narrators.
+[^s12.298]: *Subul al-Hudā*, 12:298.

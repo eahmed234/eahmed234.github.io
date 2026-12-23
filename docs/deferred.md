@@ -1470,3 +1470,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · K3730.02 — the print has «أَنْ تَطْعُنُوا» before «فقد»; reading taken: conditional, "If you find fault with his command"
 - 2026-12-23 · ledger · I2.497.05 — whether the sentence on the Qurʾān naming him alone is still al-Wāqidī's; reading taken: no speaker named
 - 2026-12-23 · rewrite · S4.344.09 — the print has «وابن سعيد» beside Muḥammad b. ʿUmar; reading taken: only al-Wāqidī named for Zayd as deputy
+
+## ʿAbdullāh b. Umm Maktūm
+- 2026-12-23 · rewrite · I4.495.01 — the nasab prints «حمير بن معيص», possibly a misprint; reading taken: "Ḥumayr", as printed
+- 2026-12-23 · rewrite · I4.495.10 — "thirteen times", but twelve occasions are named, one printed «استحلف»; reading taken: "thirteen times", the occasions "include" those named, deputyship read for «استحلف»
