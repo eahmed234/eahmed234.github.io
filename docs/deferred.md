@@ -2760,3 +2760,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbd Manāf b. Quṣayy
 - 2026-12-24 · ledger · S1.272.13 — the *kunyah* is printed «أبو شمس», though he had a son ʿAbd Shams (perhaps «أبو عبد شمس»); reading taken: Abū Shams, as printed
 - 2026-12-24 · rewrite · S1.276.05 / S1.271.06 — the *rifādah* is given by Quṣayy to ʿAbd al-ʿUzzā, yet Hāshim takes it over as what had been ʿAbd Manāf's; reading taken: both reported under Disputes, not reconciled
+- 2026-12-24 · verify · S1.276.04 / S1.271.06 — no page presents the two *rifādah* statements as a disagreement; reading taken: the Disputes section is removed, each statement stands where it belongs (Standing, Children), not reconciled

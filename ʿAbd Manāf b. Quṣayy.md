@@ -42,7 +42,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 271–272)"
 
 His name was al-Mughīrah, a descriptive word with a final *hāʾ* for intensiveness. It is explained as "one who raids" his enemies, or as coming from the twisting of a rope firmly. According to [[al-Suhaylī]], the *hāʾ* may instead be a feminine ending.[^s1.271][^s1.272]
 
-His mother was Ḥubbā bint Ḥulayl of [[Banū Khuzāʿah|Khuzāʿah]]. She had dedicated him to the service of Manāh, a great idol of her people, and he was named ʿAbd Manāh after it. Quṣayy saw that this coincided with the name of ʿAbd Manāh b. Kinānah and changed it to ʿAbd Manāf.[^s1.272] The word *Manāf* is derived from a verb meaning to rise; al-Mufaḍḍal explains *al-ināfah* as towering over and increase.[^s1.271]
+His mother was Ḥubbā bint Ḥulayl of [[Banū Khuzāʿah|Khuzāʿah]]. She had dedicated him to the service of Manāh, a great idol of her people, and he was named ʿAbd Manāh after it. Quṣayy saw that this coincided with the name of ʿAbd Manāh b. Kinānah and changed it to ʿAbd Manāf.[^s1.272] The word *Manāf* is derived from a verb meaning to rise, and *al-ināfah* is towering over and increase.[^s1.271]
 
 His *kunyah* was Abū Shams. He was called *Qamar al-Baṭḥāʾ*, "the moon of al-Baṭḥāʾ", for his beauty.[^s1.272]
 
@@ -56,7 +56,7 @@ It is claimed that a writing was found on a stone in which al-Mughīrah enjoined
 
 ## Children
 
-[[Hāshim b. ʿAbd Manāf|Hāshim]], ʿAbd Shams and al-Muṭṭalib were brothers by one mother, ʿĀtikah bint Murrah, while Nawfal was their brother by their father.[^bukh3140] ʿĀtikah al-Sulamiyyah, of the line of [[Banū Sulaym|Sulaym]], was also the mother of Tumāḍir and Qilābah. Nawfal, Abū ʿAmr (whose name was ʿUbayd) and Umaymah were born to Wāfidah bint Abī ʿAdī of Banū Māzin b. Ṣaʿṣaʿah; Ibn Qutaybah says that Abū ʿAmr left no descendants. Another daughter, Rayṭah, whose mother was of [[Banū Thaqīf|Thaqīf]], bore children among Banū Hilāl b. Muʿayṭ of [[Banū Kinānah]].[^s1.271]
+[[Hāshim b. ʿAbd Manāf|Hāshim]], ʿAbd Shams and al-Muṭṭalib were brothers by one mother, ʿĀtikah bint Murrah, while Nawfal was their brother by their father.[^bukh3140] ʿĀtikah al-Sulamiyyah, of the line of [[Banū Sulaym|Sulaym]], was also the mother of Tumāḍir and Qilābah. Nawfal, Abū ʿAmr (whose name was ʿUbayd) and Umaymah were born to Wāfidah bint Abī ʿAdī b. ʿAbd Fahm of Banū Māzin b. Ṣaʿṣaʿah; Abū ʿAmr left no descendants. Another daughter, Rayṭah, whose mother was of [[Banū Thaqīf|Thaqīf]], bore children among Banū Hilāl b. Muʿayṭ of [[Banū Kinānah]].[^s1.271]
 
 It is said that Hāshim and ʿAbd Shams were twins, with a finger of one stuck to the forehead of the other; when it was drawn away blood flowed, and it was said that there would be blood between them.[^s1.271]
 
@@ -68,10 +68,6 @@ When the verse "And warn your nearest kinsfolk" was sent down, the Prophet ﷺ a
 
 Jubayr b. Muṭʿim and [[ʿUthmān b. ʿAffān]] ﵁ went to the Prophet ﷺ and said that he had given a share to [[Banū al-Muṭṭalib]] and left them out, though they and Banū al-Muṭṭalib stood in the same position to him. The Prophet ﷺ answered that Banū al-Muṭṭalib and Banū Hāshim were but one thing. He gave no share to Banū ʿAbd Shams or Banū Nawfal.[^bukh3140]
 
-## Disputes
-
-The office of the *rifādah* is given to ʿAbd al-ʿUzzā in the account of Quṣayy's division of his honours,[^s1.276] but it is counted, with the *siqāyah*, among what Hāshim took over after ʿAbd Manāf.[^s1.271]
-
 ## References
 
 - *Ṣaḥīḥ al-Bukhārī*
@@ -79,8 +75,8 @@ The office of the *rifādah* is given to ʿAbd al-ʿUzzā in the account of Qu�
 
 [^s1.239]: *Subul al-Hudā*, 1:239.
 [^s1.269]: *Subul al-Hudā*, 1:269.
-[^s1.271]: *Subul al-Hudā*, 1:271.
-[^s1.272]: *Subul al-Hudā*, 1:272.
+[^s1.271]: *Subul al-Hudā*, 1:271; the meaning of *al-ināfah* is from al-Mufaḍḍal, and that Abū ʿAmr left no descendants from Ibn Qutaybah.
+[^s1.272]: *Subul al-Hudā*, 1:272; the report of the girl reciting the verse is al-Balādhurī's, from Zayd b. Aslam.
 [^s1.275]: *Subul al-Hudā*, 1:275.
 [^s1.276]: *Subul al-Hudā*, 1:276.
 [^bukh2753]: *Ṣaḥīḥ al-Bukhārī*, no. 2753.
