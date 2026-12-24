@@ -128,7 +128,7 @@ He narrated thirty-five ḥadīths from the Prophet ﷺ, of which [[al-Bukhārī
 
 ## Family
 
-His wife Umm al-Faḍl was Lubābah al-Kubrā bint al-Ḥārith al-Hilāliyyah.[^i8.449] He had ten sons: [[al-Faḍl b. al-ʿAbbās|al-Faḍl]], [[ʿAbdullāh b. ʿAbbās|ʿAbdullāh]], ʿUbaydullāh, [[Qutham b. al-ʿAbbās|Qutham]], ʿAbd al-Raḥmān, al-Ḥārith, ʿAwn, Kathīr, Maʿbad and Tammām, the youngest.[^b10.248] His daughters were Umm Ḥabībah, Zamīmah and Ṣafiyyah, and most of his children were by Umm al-Faḍl.[^s11.134] The Prophet ﷺ made him and Nawfal b. al-Ḥārith, who had loved one another as polytheists, brothers.[^s11.137]
+His wife Umm al-Faḍl was Lubābah al-Kubrā bint al-Ḥārith al-Hilāliyyah.[^i8.449] He had ten sons: [[al-Faḍl b. al-ʿAbbās|al-Faḍl]], [[ʿAbdullāh b. ʿAbbās|ʿAbdullāh]], ʿUbaydullāh, [[Qutham b. al-ʿAbbās|Qutham]], ʿAbd al-Raḥmān, al-Ḥārith, ʿAwn, Kathīr, Maʿbad and Tammām.[^b10.248] His daughters were Umm Ḥabībah, Zamīmah and Ṣafiyyah, and most of his children were by Umm al-Faḍl.[^s11.134] Tammām is called the youngest of his children, but ʿAbd al-Raḥmān is also called the youngest of his brothers; it is objected too that Kathīr, born some months before the Prophet's ﷺ death, must have been younger than Tammām, who narrated from the Prophet ﷺ.[^s11.134] The Prophet ﷺ made al-ʿAbbās and Nawfal b. al-Ḥārith, who had loved one another as polytheists, brothers.[^s11.137]
 
 ## After the Prophet's death
 

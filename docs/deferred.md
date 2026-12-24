@@ -1772,6 +1772,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S11.98.08 — «قال أبو عمرو» (Islam before Khaybar); the Glossary ruling on Abū ʿUmar does not name this page; reading taken: "another view", no name
 - 2026-12-23 · ledger · S11.93.05 — the print has «خفيرتان»; reading taken: «ضفيرتان», two braids
 - 2026-12-23 · ledger · S11.93.07 — the print has «عبد الله بن أبي» and the narrators «ابن أبي عاصم وابن عمر»; reading taken: ʿAbd Allāh b. Ubayy; narrators as printed
+- 2026-12-23 · fix · S 11:134 — ledger has no entry for «وكان أصغر إخوته» (ʿAbd al-Raḥmān) or for the *tanbīh* that Kathīr must be younger than Tammām (it prints «تميما» for Tammām); reading taken: both are given beside the report that Tammām was the youngest, none preferred
 - 2026-12-23 · ledger · S11.96.01 — the print has «ابن هريرة»; reading taken: Abū Hurayrah
 - 2026-12-23 · ledger · S11.96.06 — «أبو عمرو» in the ʿAqabah chain (and at 11:98) may be Abū ʿUmar, and the Glossary ruling does not name these pages; reading taken: Abū ʿAmr as printed
 - 2026-12-23 · ledger · S11.96.07 — the print has «النفر الآخران»; reading taken: the later departure from Minā
