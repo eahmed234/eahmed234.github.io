@@ -51,19 +51,19 @@ When Quraysh [[Tajdīd al-Kaʿbah|rebuilt the Kaʿbah]], they divided it among t
 Al-Muṭṭalib b. Azhar b. ʿAbd ʿAwf was also among the early Muslims, with his wife Ramlah bint ʿAwf.[^s2.311] Those of the clan who emigrated to [[Abyssinia|al-Ḥabashah]] included ʿAbd al-Raḥmān,[^s2.403] ʿĀmir b. Abī Waqqāṣ, the brother of Saʿd,[^s2.401] al-Muṭṭalib b. Azhar,[^s2.405] Ṭulayb b. Azhar[^s2.400] and ʿAbdullāh b. Shihāb.[^s2.402]
 
 ## Al-Aswad b. ʿAbd Yaghūth
-Al-Aswad b. ʿAbd Yaghūth b. Wahb b. Zuhrah, the son of a maternal uncle of the Prophet ﷺ, was one of those who mocked him and were destroyed. In a report with a sound chain, Jibrīl ﵇ bent al-Aswad's back until his chest was bowed; the Prophet ﷺ said, "My uncle, my uncle!", and Jibrīl told him to leave him, for he had been spared him.[^s2.460]
+Al-Aswad b. ʿAbd Yaghūth b. Wahb b. Zuhrah, the son of a maternal uncle of the Prophet ﷺ, was one of those who mocked him and were destroyed. In a report with a sound chain, Jibrīl ﵇ bent al-Aswad's back until his chest was bowed; the Prophet ﷺ said, "My uncle, my uncle!", and Jibrīl answered, "Leave him; you have been spared him." In another report with a sound chain, Jibrīl pointed to al-Aswad's head, and a canker struck him so that his head churned with pus. Weakly transmitted reports have him die of thirst after the hot wind had blackened his face, or of a swollen belly.[^s2.460]
 
 ## Allies and dependants
 [[ʿAbdullāh b. Masʿūd]] ﵁ was an ally of Banū Zuhrah; his father had made the alliance with ʿAbd al-Ḥārith b. Zuhrah.[^i4.199]
 
-[[Khabbāb b. al-Aratt]] ﵁ was taken captive before Islam, sold in Makkah and became an ally of the clan.[^i2.221] According to al-Ṭabarī he was affiliated to them only because the family of Sibāʿ, the son of his mistress Umm Anmār, were allies of ʿAmr b. ʿAbd ʿAwf b. al-Ḥārith b. Zuhrah.[^i2.221] The man who tormented him for his Islam is named as ʿUtbah b. Abī Waqqāṣ, but the established view is that it was al-Aswad b. ʿAbd Yaghūth.[^s2.359] [[Umm ʿUnays]] ﵂, a slave-woman of Banū Zuhrah, was also tormented by al-Aswad until Abū Bakr bought her.[^s2.361]
+[[Khabbāb b. al-Aratt]] ﵁ was taken captive before Islam, sold in Makkah and became an ally of the clan.[^i2.221] According to al-Ṭabarī he was affiliated to them only because the family of Sibāʿ, the son of his mistress Umm Anmār, were allies of ʿAmr b. ʿAbd ʿAwf b. al-Ḥārith b. Zuhrah.[^i2.221] The man who tormented him when he accepted Islam is named as ʿUtbah b. Abī Waqqāṣ, but the established view is that it was al-Aswad b. ʿAbd Yaghūth.[^s2.359] [[Umm ʿUnays]] ﵂, a slave-woman of Banū Zuhrah, was also tormented by al-Aswad, and Abū Bakr bought her.[^s2.361]
 
 [[al-Miqdād b. ʿAmr]] ﵁ fled to Makkah and made an alliance with al-Aswad,[^i6.160] who adopted him, so that he was called al-Miqdād b. al-Aswad.[^s2.406] He was an ally of Banū Zuhrah and was present at Badr with the Prophet ﷺ.[^bukh4019]
 
-[[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] al-Thaqafī ﵁, another ally, escaped from his people and came to the Prophet ﷺ as a Muslim at [[al-Madīnah al-Munawwarah|Madīnah]] after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s5.61] [[Shuraḥbīl b. Ḥasanah]] ﵁ became their ally after Sufyān and Sufyān's two sons died in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i3.266]
+[[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] al-Thaqafī ﵁, another ally, escaped from his people and came to the Prophet ﷺ as a Muslim at [[al-Madīnah al-Munawwarah|Madīnah]] after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s5.61] In one account, [[Shuraḥbīl b. Ḥasanah]] ﵁ became their ally after Sufyān, to whom his mother had been married, and Sufyān's two sons died in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i3.265][^i3.266]
 
 ## The withdrawal before Badr
-Al-Akhnas b. Sharīq al-Thaqafī was an ally of Banū Zuhrah.[^i1.192] When news came that [[Abū Sufyān b. Ḥarb|Abū Sufyān]] had got away safely with the caravan,[^i1.192] he told the clan that Allāh had saved their goods and their companion Makhramah b. Nawfal, for whose protection alone they had marched. He urged them to lay the blame for cowardice on him and go back. They returned, about a hundred men, or three hundred as it is also said. Of those of Zuhrah only two were present at Badr, two uncles of Muslim b. Shihāb al-Zuhrī, and both were killed as unbelievers.[^s4.29] Banū Zuhrah were afterwards glad of his advice, and he remained obeyed and honoured among them.[^s4.29] It was for turning back with them (*khanasa*, to slink away) that he was called al-Akhnas.[^i1.192]
+Al-Akhnas b. Sharīq al-Thaqafī was an ally of Banū Zuhrah.[^i1.192] When news came that [[Abū Sufyān b. Ḥarb|Abū Sufyān]] had got away safely with the caravan,[^i1.192] he told the clan that Allāh had saved their goods and their companion Makhramah b. Nawfal, for whose protection alone they had marched. He urged them to lay the blame for cowardice on him and go back. They returned, about a hundred men, or three hundred as it is also said. Of the Zuhrites who had set out with Quraysh, only two were present at Badr, two uncles of Muslim b. Shihāb al-Zuhrī, and both were killed as unbelievers.[^s4.29] Banū Zuhrah were afterwards glad of his advice, and he remained obeyed and honoured among them.[^s4.29] It was for turning back with them (*khanasa*, to slink away) that he was called al-Akhnas.[^i1.192]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
@@ -90,12 +90,13 @@ Al-Akhnas b. Sharīq al-Thaqafī was an ally of Banū Zuhrah.[^i1.192] When news
 [^s2.403]: *Subul al-Hudā*, 2:403.
 [^s2.405]: *Subul al-Hudā*, 2:405.
 [^s2.406]: *Subul al-Hudā*, 2:406.
-[^s2.460]: *Subul al-Hudā*, 2:460, from Ibn Abī Ḥātim and al-Balādhurī.
+[^s2.460]: *Subul al-Hudā*, 2:460, from Ibn Abī Ḥātim, al-Balādhurī, al-Ṭabarānī, al-Bayhaqī, al-Ḍiyāʾ and Abū Nuʿaym.
 [^s4.29]: *Subul al-Hudā*, 4:29, partly from Ibn Saʿd.
 [^s5.61]: *Subul al-Hudā*, 5:61.
 [^i1.192]: *al-Iṣābah*, 1:192.
 [^i2.221]: *al-Iṣābah*, 2:221.
 [^i3.62]: *al-Iṣābah*, no. 3202 (3:62); the saying from al-Tirmidhī.
+[^i3.265]: *al-Iṣābah*, 3:265.
 [^i3.266]: *al-Iṣābah*, 3:266.
 [^i4.199]: *al-Iṣābah*, 4:199.
 [^i4.290]: *al-Iṣābah*, 4:290.
