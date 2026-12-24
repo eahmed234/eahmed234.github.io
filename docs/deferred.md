@@ -386,6 +386,20 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I4.485.10 — «وكان أحبهما إلى الله عمر بن الخطاب» is not marked as the report's or the author's; reading taken: stated with no speaker named
 - 2026-12-15 · ledger · I4.486.13–14 — the subject of «خرج» and of «امتنع» is not named in the print; reading taken: as printed, no subject added
 - 2026-12-15 · verify · S6.41.11 (6:41) — «حين بلغه خبره» has no named antecedent; the nearest is ʿĀṣim b. Thābit (just discussed); reading taken: "the news of ʿĀṣim b. Thābit, of the party at al-Rajīʿ"
+- 2026-12-24 · ledger · S11.263.03–04 (11:263) — his mother's father: Hāshim (called correct) or Hishām, with an unclosed parenthesis; reading taken: both sides, verdict credited to al-Zubayr b. Bakkār as printed
+- 2026-12-24 · ledger · S11.264.07 (11:264) — «خرجنا إلى مكة» and the city of «أسواقها» are unclear; reading taken: as printed, no city named
+- 2026-12-24 · ledger · S11.268.02 (11:268) — the words to ʿUmar and the report of the angels run together with no occasion; reading taken: as printed, no occasion given
+- 2026-12-24 · ledger · S11.270.02 (11:270) — the list of agreements runs into the headings of later sections; reading taken: the list ends at al-Tawbah 84
+- 2026-12-24 · rewrite · S11.275.11, .13 (11:275) — stabbed with four nights of Dhū al-Ḥijjah left, yet one report has him die with four left; reading taken: both given, buried 1 al-Muḥarram 24
+- 2026-12-24 · ledger · B10.196.03 (10:196) — «سبع» wives, but the list that follows names Umm Kulthūm bint Jarwal twice (as Mulaykah and as «أم كلثوم أخرى»); reading taken: the count stated as Ibn Kathīr's, no list reconciled
+- 2026-12-24 · verify · S11.270.09–S11.271.02, S11.275.22 (11:270–271, 11:275) — the Sāriyah story is placed in the year ʿUmar died with the troops at Nihāwand, while the same chapter dates Nihāwand to year 21; reading taken: the story told with "It is told", as printed, no date reconciled
+- 2026-12-24 · verify · I4.484.16–17 (4:484) — whether the Year of al-Ramādah sentences are still the words of ʿUmar's son or of the report's narrator or author; reading taken: stated with no speaker named
+- 2026-12-24 · ledger · S11.272.07–S11.273.01 (11:272–273) — the text of the endowment document is garbled in places; reading taken: only its plain terms
+- 2026-12-24 · ledger · S11.274.03 (11:274) — «وروى عنه عنها»; reading taken: reported from ʿĀʾishah
+- 2026-12-24 · fix · K 3830, S 3:349 — al-Bukhārī has ʿUmar wall «البيت» (the House), *Subul* prints «بيته» (the Prophet's ﷺ house) in a report from ʿAmr b. Dīnār; reading taken: al-Bukhārī's first, *Subul*'s as "another report", under Caliphate
+- 2026-12-24 · fix · B 10:194–195, K 4086, I 3:460 — Jamīlah is called ʿĀṣim b. Thābit's sister, while he is grandfather of ʿĀṣim b. ʿUmar, "through his mother" (I 3:460); no page read here names that mother; reading taken: both facts stated apart, no link drawn
+- 2026-12-24 · ledger · S11.275.11–13 (11:275) — stabbed with four nights left of Dhū al-Ḥijjah, yet "died with four left" is also reported as *qīla*; reading taken: both as printed
+- 2026-12-24 · ledger · S11.275.18–24 (11:275) — the list of conquests has garbled names («وزنيم», «باب النون», «النعمان بن ميمون»), al-Ahwāz twice and doubtful years; reading taken: as printed; a note should not take conquest dates from it
 
 ## ʿUthmān b. ʿAffān
 - 2026-12-15 · verify · I4.377.09 — the sentence on the two marriages and the nickname runs on from Ibn Isḥāq's quotation with no mark of where his words end; reading taken: stated as fact, footnote says it continues the quotation
