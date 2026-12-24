@@ -2734,3 +2734,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I6.466.01 — the man who says he named a son after Wāqid is introduced at the foot of 6:465 and printed «ابن عمير» at 6:466; reading taken: "a man", not named
 - 2026-12-24 · rewrite · S6.16.10 — Wāqid is printed «الليثي» in the list of the party, «التميمي» elsewhere; reading taken: al-Tamīmī, al-Laythī not mentioned
 - 2026-12-24 · rewrite · B 10:206 — Ibn Kathīr's obituary gives Islam before Dār al-Arqam and brotherhood with Bishr b. al-Barāʾ, matters of the Prophet's ﷺ lifetime, for which al-Bidāyah is not a source here; reading taken: both left out
+## Zunnīrah al-Rūmiyyah
+- 2026-12-24 · ledger · I8.151.02 — al-Wāqidī's version of Ḥassān's report prints «عمرو» for the man tormenting the slave-girl and Zunnīrah, where Subul 2:361 has «عمر» for the slave-girl; reading taken: "ʿAmr" as printed, with the other transmission beside it
+- 2026-12-24 · ledger · I8.151.01 — the cross-reference prints «أم عيسى», apparently Umm ʿUbays (8:434); reading taken: the cross-reference not used
