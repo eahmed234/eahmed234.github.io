@@ -3362,3 +3362,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.19.07 — the name is «سعية» at 7:19 and «سعنة» at 7:22; reading taken: each as printed, al-Dhahabī's verdict for Saʿnah
 - 2026-12-24 · ledger · S7.22.01 — «قول أبي سفيان وقد قال له: يا عم» is unclear; reading taken: neither man identified further
 - 2026-12-24 · ledger · S7.25.01 — «مخرق بن نوفل» (perhaps Makhramah); reading taken: as printed, not to be named in the note
+- 2026-12-24 · ledger · S7.27.02 — «من رحمه الله» is probably «من رحمة الله»; reading taken: the gnostic's saying that the prophets were created from mercy
+- 2026-12-24 · ledger · S7.27.04 — «فناداه أن ارجع»: who called whom is unclear; reading taken: "he called to him to come back"
+- 2026-12-24 · ledger · S7.27.05 — Subul has «أرحم بالعباد», Muslim no. 2316 «بالعيال»; reading taken: as printed, the note to follow Muslim's wording
+- 2026-12-24 · ledger · S7.27.09 — «نشوؤك» is apparently «نسوؤك»; reading taken: "will not grieve you"
+- 2026-12-24 · ledger · S7.28.05 — «زيد بن هالة عن أبيه»; reading taken: names as printed
+- 2026-12-24 · ledger · S7.32.02 — «فإذا هو علاه قبلي ستر» is garbled; reading taken: a man screened him with a cloth and he put it down
+- 2026-12-24 · ledger · S7.32.05 — «ما رفع … شيئا قط» looks defective; reading taken: literal, not to be used
+- 2026-12-24 · ledger · S7.32.09 — «البزار» is apparently a misprint; reading taken: no narrator named
+- 2026-12-24 · ledger · S7.36.01 — «حسنة بن خالد»; reading taken: as printed
+- 2026-12-24 · ledger · S7.37.03 — the last clauses of the ʿUmarī report are unclear; reading taken: literal, with a note
+- 2026-12-24 · ledger · S7.39.04 — «وثيابه عليها» is a fragment; reading taken: not to be used
+- 2026-12-24 · ledger · S7.40.11 — «غذاء» is apparently «غداء»; reading taken: the morning meal
+- 2026-12-24 · ledger · S7.41.05 — «الغداء» is apparently «الفداء»; reading taken: "your ransom"
+- 2026-12-24 · ledger · S7.47.07 — al-Barāʾ's wording «استقبلنا القوم بوجه» as printed by Subul; reading taken: as printed, the note to quote Muslim's own text
