@@ -2820,3 +2820,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.382.07 — whether the words on Ibrāhīm's death belong to al-Tirmidhī's report from ʿĀʾishah; reading taken: stated without a source
 - 2026-12-24 · rewrite · S3.336.14 — the print does not say who held the palm branch or spoke the threat; reading taken (changed by fix after the blind audit): the words are addressed to «ابن سمية» (ʿAmmār), so the note gives them and the palm branch to ʿUthmān
 - 2026-12-24 · verify · I8.138.20 — whose is «أو يحمل على أنه أتى قبرها»; reading taken: given as an alternative ("or the Prophet ﷺ may have visited her grave"), no one named for it
+
+## Banū Thaqīf
+- 2026-12-24 · ledger · M1795.05 — the editors of Muslim place the day of al-ʿAqabah at Minā, while *Subul* gives the same report in its chapter on the journey to al-Ṭāʾif; reading taken: the report is entered as it stands, which names neither al-Ṭāʾif nor Thaqīf, and the editors' view separately as taḥqīq
