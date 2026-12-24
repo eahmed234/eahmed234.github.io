@@ -65,9 +65,9 @@ The Prophet ﷺ prayed toward Bayt al-Maqdis for sixteen or seventeen months, wi
 
 ## Barred from the mosque, and the ʿumrah
 
-After the raid of [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|Baṭn Nakhlah]], a verse declared that turning people away from al-Masjid al-Ḥarām and expelling its people from it were graver with Allāh than fighting in the sacred month.[^s6.18] At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the unbelievers of Quraysh came between the Prophet ﷺ and the House,[^musl1230] barring him and his Companions from the Sacred Mosque.[^s5.68]
+After the raid of [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|Baṭn Nakhlah]], a verse declared that turning people away from al-Masjid al-Ḥarām and expelling its people from it were graver with Allāh than fighting in the sacred month.[^s6.17][^s6.18] At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the unbelievers of Quraysh came between the Prophet ﷺ and the House, barring him and his Companions from the Sacred Mosque.[^musl1230][^s5.68]
 
-When he performed ʿumrah, he went round the House, prayed two rakʿahs behind the Maqām and went between [[al-Ṣafā]] and [[al-Marwah]], while his Companions screened him from the people of Makkah lest anyone shoot at him. He did not enter the Kaʿbah.[^bukh1600][^bukh1791]
+When he performed ʿumrah, he went round the House, prayed two rakʿahs behind the Maqām and came to [[al-Ṣafā]] and [[al-Marwah]], while his Companions screened him from the people of Makkah lest anyone shoot at him. He did not enter the Kaʿbah.[^bukh1600][^bukh1791]
 
 ## The Conquest
 
@@ -79,9 +79,9 @@ He declared that day that Allāh had made the town sacred when He created the he
 
 ## The last pilgrimages
 
-In the pilgrimage that Abū Bakr ﵁ led before the Farewell Pilgrimage, it was proclaimed that no polytheist was to make pilgrimage after that year and that no one was to go round the House naked.[^bukh1622] The Qurʾān likewise forbade the polytheists to approach al-Masjid al-Ḥarām after that year.[^s5.433]
+In the pilgrimage that Abū Bakr ﵁ led before the Farewell Pilgrimage, it was proclaimed that no polytheist was to make pilgrimage after that year and that no one was to go round the House naked.[^bukh1622] The Qurʾān calls the polytheists impure and forbids them to approach al-Masjid al-Ḥarām after "this year of theirs" (9:28).[^s5.433]
 
-In [[Ḥajjat al-Wadāʿ]] the Prophet ﷺ entered the mosque and made for the House without first praying the two rakʿahs of greeting, for the greeting of al-Masjid al-Ḥarām is the *ṭawāf*, the circuit of the House.[^s8.462]
+In [[Ḥajjat al-Wadāʿ]] the Prophet ﷺ entered the mosque and made for the House without praying the greeting-prayer of the mosque, for the greeting of al-Masjid al-Ḥarām is the *ṭawāf*, the circuit of the House.[^s8.462]
 
 ## Merits
 
@@ -89,13 +89,13 @@ The Prophet ﷺ said that no journey is to be made except to three mosques: al-M
 
 ## After the Prophet ﷺ
 
-The House burnt when the people of al-Shām attacked Makkah in the time of Yazīd b. Muʿāwiyah. Ibn al-Zubayr ﵄ then rebuilt it, taking in part of al-Ḥijr, raising its height and giving it two doors. After he was killed, ʿAbd al-Malik had al-Ḥajjāj keep the added height, remove what had been added from al-Ḥijr and block the new door.[^s1.165][^musl1333]
+The House burnt when the people of al-Shām attacked Makkah in the time of Yazīd b. Muʿāwiyah. Ibn al-Zubayr ﵄ then rebuilt it, taking in part of al-Ḥijr, raising its height and giving it two doors. After he was killed, ʿAbd al-Malik had al-Ḥajjāj keep the added height, remove what had been added from al-Ḥijr and block the new door.[^s1.165][^s1.166][^musl1333]
 
 ## Disputed points
 
-**Makkah or Madīnah.** Scholars differ over whether the mosque of Makkah or that of [[al-Madīnah al-Munawwarah|Madīnah]] is the more excellent.[^s12.353] Al-Shāfiʿī and the majority hold that the mosque of Makkah is superior, so that the exception in the ḥadīth means that prayer in it is better than prayer in the Prophet's mosque. Mālik and those who agree with him hold that prayer in the Prophet's mosque is the better, but by less than a thousand.[^musl1394b] In a report of Ibn ʿUmar ﵄, prayer in al-Masjid al-Ḥarām is superior to prayer in the Prophet's mosque by a hundred prayers.[^s12.352] A report from Anas, in Ibn Mājah, values a prayer in al-Masjid al-Ḥarām at a hundred thousand prayers.[^s3.108]
+**Makkah or Madīnah.** Scholars differ over whether the mosque of Makkah or that of [[al-Madīnah al-Munawwarah|Madīnah]] is the more excellent.[^s12.353] Al-Shāfiʿī and the majority hold that the mosque of Makkah is superior, so that the exception in the ḥadīth means that prayer in it is better than prayer in the Prophet's mosque. Mālik and those who agree with him hold that prayer in the Prophet's mosque is the better, but by less than a thousand.[^musl1394b] In a report of Ibn ʿUmar ﵄ from the Prophet ﷺ, prayer in al-Masjid al-Ḥarām is superior to prayer in his mosque by a hundred prayers.[^s12.352] A report from Anas, in Ibn Mājah, values a prayer in al-Masjid al-Ḥarām at a hundred thousand prayers.[^s3.108]
 
-**The forty years.** Ibn al-Jawzī noted a difficulty: Ibrāhīm built the Kaʿbah and Sulaymān built Bayt al-Maqdis, with more than a thousand years between them.[^s1.143] His answer was that the ḥadīth refers to the first founding of each mosque, which was not by these two.[^s1.144] Ibn Ḥibbān instead took the report at its apparent sense.[^s1.144]
+**The forty years.** Ibn al-Jawzī noted a difficulty in the forty years: Ibrāhīm built the Kaʿbah and Sulaymān built Bayt al-Maqdis, with more than a thousand years between them.[^s1.143] His answer was that the ḥadīth refers to the first founding of each mosque, which was not by these two.[^s1.144] Ibn Ḥibbān instead took the report at its apparent sense.[^s1.144]
 
 **Where the night journey began.** Besides the report that places the Prophet ﷺ at the House, others say that he was in his own house, in the house of Umm Hāniʾ, or in the Shiʿb of [[Abū Ṭālib]]. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] reconciled them: he was in Umm Hāniʾ's house, by the Shiʿb, and was taken from there to the mosque and then mounted on al-Burāq at its door.[^s3.64]
 
@@ -135,6 +135,7 @@ The House burnt when the people of al-Shām attacked Makkah in the time of Yazī
 [^s1.146]: *Subul al-Hudā*, 1:146.
 [^s1.147]: *Subul al-Hudā*, 1:147.
 [^s1.165]: *Subul al-Hudā*, 1:165.
+[^s1.166]: *Subul al-Hudā*, 1:166.
 [^s1.169]: *Subul al-Hudā*, 1:169.
 [^s1.170]: *Subul al-Hudā*, 1:170.
 [^s1.181]: *Subul al-Hudā*, 1:181.
@@ -151,6 +152,7 @@ The House burnt when the people of al-Shām attacked Makkah in the time of Yazī
 [^s5.244]: *Subul al-Hudā*, 5:244, from Ibn Saʿd and al-Wāqidī.
 [^s5.245]: *Subul al-Hudā*, 5:245, from al-Azraqī and others.
 [^s5.433]: *Subul al-Hudā*, 5:433.
+[^s6.17]: *Subul al-Hudā*, 6:17.
 [^s6.18]: *Subul al-Hudā*, 6:18.
 [^s8.462]: *Subul al-Hudā*, 8:462.
 [^s11.93]: *Subul al-Hudā*, 11:93.
