@@ -2244,3 +2244,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I6.486.06 — the force of «إن كدتم تتخذون الوليد حنانا» is not explained; reading taken: quoted in Arabic, untranslated
 - 2026-12-24 · rewrite · I1.425.09 — verses speak of Makhzūm seeking from Khuzāʿah the blood (and blood money) of al-Walīd b. al-Walīd b. al-Mughīrah, which does not fit the accounts of his death in his own entry; reading taken: left out of the note
 - 2026-12-24 · rewrite · M675 — the prayer was left off and it was said «وما تراهم قد قدموا», which the editor's gloss explains as "they have died"; reading taken: the report's words, "Do you not see that they have arrived?", without the gloss
+
+## al-Faḍl b. al-ʿAbbās
+- 2026-12-24 · ledger · I5.288.07 — the author's «والأول هو المعتمد» does not say which view is "the first"; the first listed (plague of ʿAmawās) does not fit al-Bukhārī's "in Abū Bakr's caliphate", which he says it follows; reading taken: the relied-upon view is that he died in Abū Bakr's caliphate, without naming the place
+- 2026-12-24 · verify · S 3:299 — a report is given from «عبد الله بن الفضل بن العباس», while S 11:116 (S11.116.01) says al-Faḍl left no offspring but a daughter; the page does not say which al-Faḍl b. al-ʿAbbās is meant; reading taken: not taken as a son of this al-Faḍl, the note keeps S 11:116

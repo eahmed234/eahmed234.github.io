@@ -2,7 +2,7 @@
 
 - pages read: K 171, 1514, 1541, 1546, 1552, 1553, 1561, 1562, 1691, 1692, 1697, 1739, 1742, 2865, 5930, 6043, 6785; M 1186, 1187 (nos. 27–29 of the book, i.e. the three reports of ihlāl at Dhū al-Ḥulayfah), 1189, 1190, 1211, 1213, 1218, 1297, 1305, 1306, 1319. Only the reports that tell the Farewell Pilgrimage (or a rite of it) are entered; the rest of the numbers the editors cite are in `review/Ḥajjat al-Wadāʿ.sahihayn.md`.
 - taḥqīq: Muslim's printed commentary (the notes after a report) is entered where it gives a gloss, a year, or a dispute (M1189.04, M1190.06, M1211.07, M1211.08, M1211.20, M1211.21, M1211.26, M1218.73–75); each is tier `taḥqīq`.
-- feeds: Ḥajjat al-Wadāʿ, Jābir b. ʿAbdillāh, Rabīʿah b. al-Ḥārith
+- feeds: Ḥajjat al-Wadāʿ, Jābir b. ʿAbdillāh, Rabīʿah b. al-Ḥārith, al-Faḍl b. al-ʿAbbās
 - skipped: chains of narrators, the editors' grammatical and lexical notes, and the second and later chains of a report that only repeat an earlier wording (M1211 nos. 114, 116, 117, 121, 124, 126–129, 131, 134, 385, 386).
 - unsettled: none beyond the notes inside entries. In Muslim the print has «دماؤكم وأموالم» (M1218), «فافضي» (M1211, no. 119), «بالممعروف» (M1218), «ووهو يلبي» (M1190) and «أوجمع» (M1211, no. 118); the English follows the sense and the snippet keeps the print.
 
