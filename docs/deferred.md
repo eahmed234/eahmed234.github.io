@@ -1894,3 +1894,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S11.110.02 — the report of the man of Banū Murrah at Muʾtah is printed as from ʿAbdullāh b. al-Zubayr, «أبي الذي أرضعني»; reading taken: as printed
 - 2026-12-23 · verify · B12.205.01 — «بنت الحسن» does not say which al-Ḥasan; reading taken: "a daughter of al-Ḥasan", unlinked
 - 2026-12-23 · fix · B 12:196 — ledger has no entry for «وجرح يومئذ تسع عشرة جراحة» (his wounds at al-Jamal, against forty-odd at I 4:82; B 12:197 also gives forty-odd as «قيل»); reading taken: both figures given
+
+## Furāt b. Ḥayyān
+- 2026-12-23 · rewrite · S6.32.17 — the exchange before Abū Bakr's «فأسلم» has an unclear verb («تقصير») and unnamed speakers; reading taken: the exchange is left out, only Abū Bakr telling him to become Muslim
+- 2026-12-23 · rewrite · S6.32.18 / I5.273.15 — his Islam is told after al-Qaradah (year 3) and, in another report, on the day of al-Khandaq; reading taken: both reports given, not reconciled
+- 2026-12-23 · rewrite · I5.273.02 / I5.273.11 — land in al-Baḥrayn (giver not named in the clause) and land in al-Yamāmah; reading taken: both given, the Baḥrayn grant with no giver named
