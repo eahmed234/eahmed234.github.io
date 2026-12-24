@@ -2353,3 +2353,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.135.09 — Umm Salamah's words are garbled («لا تكفر», missing from one manuscript); reading taken: only that she spoke to him of his two cousins, her sentence not quoted
 - 2026-12-24 · ledger · S11.135.10 — the print has «أنت رسول الله … من قبل وجهه», evidently for «ائت»; reading taken: ʿAlī told him to go to the Prophet ﷺ from in front of his face
 - 2026-12-24 · ledger · S11.136.14 — after «وكعب», «وله رواية وكان يلقب ببه» has no clear referent (11:137 gives the nickname to al-Ḥārith b. Nawfal); reading taken: attached to no one
+- 2026-12-24 · ledger · M2489.01 — the print has «ائذن لي في سفيان» (the second wording says «ولم يذكر أبا سفيان»); reading taken: "(Abū) Sufyān", identified by the editor's note as b. al-Ḥārith (taḥqīq)
+- 2026-12-24 · ledger · S6.247.01 — the narrator is printed «عمرو بن عمرة», in a chapter headed ʿAmr b. Murrah al-Juhanī; reading taken: the narrator's name as printed
