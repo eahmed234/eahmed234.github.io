@@ -1,6 +1,6 @@
 # Sūrat al-Baqarah — Ṣaḥīḥayn (coverage pass)
 
-- pages read: K 2311, 4483, 4505, 4507, 4508, 4510, 4512, 4516, 4517, 4520, 4528, 4529, 4533, 4534, 4993; M 125, 302, 780, each report whole.
+- pages read: K 402, 2311, 4483, 4505, 4507, 4508, 4510, 4512, 4516, 4517, 4520, 4528, 4529, 4533, 4534, 4993; M 125, 302, 700, 780, each report whole.
 - taḥqīq: none entered.
 - feeds: Sūrat al-Baqarah
 - skipped: the verse headings printed between reports; isnāds.
@@ -15,6 +15,14 @@
 ### K4483.01 · matn · plain
 > قال عمر : «وافقت الله في ثلاث، أو وافقني ربي في ثلاث، قلت: يا رسول الله، لو اتخذت مقام إبراهيم مصلى
 ʿUmar said: "I agreed with Allah in three things, or my Lord agreed with me in three: I said: Messenger of Allah, if only you took the Station of Ibrāhīm as a place of prayer."
+
+### K402.01 · matn · plain
+> لو اتخذنا من مقام إبراهيم مصلى، فنزلت: ﴿واتخذوا من مقام إبراهيم مصلى﴾
+ʿUmar: "(I said: Messenger of Allāh,) if only we took the Station of Ibrāhīm as a place of prayer; so there came down «And take the Station of Ibrāhīm as a place of prayer»" [2:125].
+
+### M700.01 · matn · plain
+> كان رسول الله صلى الله عليه وآله وسلم يصلي، وهو مقبل من مكة إلى المدينة، على راحلته حيث كان كان وجهه. قال: وفيه نزلت: ﴿فأينما تولوا فثم وجه الله﴾
+Ibn ʿUmar: the Messenger of Allāh ﷺ used to pray, as he came from Makkah to Madīnah, on his mount wherever it faced; and about this came down «Wherever you turn, there is the Face of Allāh» [2:115].
 
 ### K4505.01 · matn · plain
 > قال ابن عباس: ليست بمنسوخة، هو الشيخ الكبير، والمرأة الكبيرة، لا يستطيعان أن يصوما، فليطعمان مكان كل يوم مسكينا
