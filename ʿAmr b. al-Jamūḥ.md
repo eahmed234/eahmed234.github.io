@@ -52,7 +52,7 @@ The young Muslims of Banū Salimah, among them Muʿādh b. ʿAmr and [[Muʿādh 
 
 [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ related that ʿAmr asked the Prophet ﷺ whether, if he fought in the way of Allāh until he was killed, he would walk in Paradise with this leg of his, and was told "Yes".[^i4.508] He went out facing the qiblah and saying, "O Allāh, do not return me to my family disappointed," and was killed a martyr.[^s4.214] He was killed together with his nephew and a client of theirs. The Messenger of Allāh ﷺ passed by him and said, "It is as though I see you walking with this leg of yours, sound, in Paradise."[^s4.214]
 
-A servant of ʿAmr's named [[Banū Sulaym|Sulaym]] was with him. ʿAmr told him to go back to his family, but Sulaym answered, "What harm is it to you if I gain some good with you today?" He went forward and fought until he was killed.[^i3.143]
+A servant of ʿAmr's named Sulaym was with him. ʿAmr told him to go back to his family, but Sulaym answered, "What harm is it to you if I gain some good with you today?" He went forward and fought until he was killed.[^i3.143]
 
 ## Burial
 
@@ -62,7 +62,7 @@ The Messenger of Allāh ﷺ ordered that ʿAmr and ʿAbdullāh b. ʿAmr b. Ḥar
 
 ## Differing reports
 
-**Who was chief of Banū Salimah.** Jābir's report names ʿAmr,[^i4.507] and in one version of it the Prophet ﷺ calls him "the fair, curly-haired ʿAmr b. al-Jamūḥ".[^i4.507] A report from [[Abū Hurayrah]] to the same effect has a *gharīb* chain.[^i4.507] In a report from [[Kaʿb b. Mālik]] ﵁, followed by [[Ibn Isḥāq]], the chief whom the Prophet ﷺ named is instead [[Bishr b. al-Barāʾ]] ﵁; other narrators related that report without naming a Companion as its source.[^i1.427]
+**Who was chief of Banū Salimah.** Jābir's report names ʿAmr,[^i4.507] and in one version of it the Prophet ﷺ calls him "the fair, curly-haired ʿAmr b. al-Jamūḥ".[^i4.507] A report from [[Abū Hurayrah]] to the same effect has a *gharīb* chain.[^i4.507] In a report from [[Kaʿb b. Mālik]] ﵁, followed by [[Ibn Isḥāq]], the chief whom the Prophet ﷺ named is instead [[Bishr b. al-Barāʾ]] ﵁; other narrators related that report without naming a Companion as its source.[^i1.427] A report from Jābir by way of ʿAbd al-Malik b. Jābir b. ʿAtīk, and one from Abū Hurayrah, are also cited in support of the naming of Bishr.[^i1.427]
 
 **Who shared his grave.** One report says that ʿAmr, his nephew and their client were put in one grave,[^s4.214] and another that the Prophet ﷺ ordered "the two of them and their client" to be put in one grave.[^i4.508] Ibn Isḥāq's report and the one in *al-Muwaṭṭaʾ* have ʿAmr sharing a grave with ʿAbdullāh b. ʿAmr.[^s4.225][^i4.163]
 
