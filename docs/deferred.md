@@ -1639,6 +1639,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I7.358.03 — who asked «ما تحب؟», the Prophet ﷺ or al-ʿAlāʾ, is not clear; reading taken: no one named
 
 ## Ruqayyah bint Rasūlillāh
+- 2026-12-23 · rewrite · S11.35.05 — the defective «وقال ﷺ: ونزل في حفرته أبوه عثمان»; reading taken: "It is reported that ʿUthmān went down into his son's grave", not quoted and no speaker named
+- 2026-12-23 · rewrite · S12.59.02 — «وقيل: في الرابعة» may mean the fourth year or an age; reading taken: the fourth year
 - 2026-12-23 · ledger · I8.138.05 — whether «وقيل: كانت فاطمة أصغرهن» is still taken from Abū ʿUmar or al-Jurjānī; reading taken: "it is said", no speaker named
 - 2026-12-23 · ledger · I8.138.12 — where Abū ʿUmar's words end; reading taken: the cross-reference is Ibn Ḥajar's own, the earlier sentences on Umm Kulthūm within Abū ʿUmar's
 - 2026-12-23 · ledger · I8.138.20 — whose is «أو يحمل على أنه أتى قبرها»; reading taken: given as an alternative explanation, no speaker named

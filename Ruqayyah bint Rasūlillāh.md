@@ -13,46 +13,88 @@ tags:
   - hashim
   - 2-ah
   - unverified
-death: Ramaḍān 2 AH (Madīnah, aged ~22; buried in al-Baqīʿ on the day of victory at Badr)
-lineage: "Daughter of the Prophet ﷺ and Umm al-Muʾminīn Khadījah bint Khuwaylid"
-matrimony: "Married to ʿUthmān b. ʿAffān ﵁; earned him the title Dhū al-Nūrayn alongside her sister"
-notable_status: "Daughter of the Messenger of Allāh ﷺ; emigrant of both migrations (Abyssinia and Madīnah); mother of ʿAbdullāh b. ʿUthmān"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 382; vol. 4, pp. 24, 138; vol. 11, pp. 33–36); [[al-Iṣābah]] (vol. 8, pp. 138–139, no. 11187)"
+father: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
+mother: "[[Khadījah bint Khuwaylid]]"
+lineage: "Ruqayyah bint Muḥammad b. ʿAbdullāh b. ʿAbd al-Muṭṭalib, al-Hāshimiyyah"
+spouses:
+  - "ʿUtbah b. Abī Lahab (divorced before consummation)"
+  - "[[ʿUthmān b. ʿAffān]]"
+children: "ʿAbdullāh b. ʿUthmān"
+death: "2 AH, at the time of Badr (Ramaḍān; al-Nawawī: Dhū al-Ḥijjah)"
+death_place: "[[al-Madīnah al-Munawwarah|al-Madīnah]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:138–139, no. 11187); [[Subul al-Hudā war-Rashād]] (4:57; 11:33–35, 185; 12:55, 59); Ṣaḥīḥ al-Bukhārī, no. 3130"
 ---
 
 # Ruqayyah bint Rasūlillāh (رقية بنت رسول الله) ﵂
-*The Noble Daughter of the Prophet ﷺ, Emigrant of Two Migrations, and Mother of ʿAbdullāh b. ʿUthmān*
+*Daughter of the Prophet ﷺ, wife of ʿUthmān ﵁ and emigrant to al-Ḥabashah and Madīnah*
 
-## 1. Lineage & Early Life in Makkah
-She is Ruqayyah bint Sayyid al-Bashar Muḥammad b. ʿAbdillāh ﷺ b. ʿAbd al-Muṭṭalib al-Hāshimiyyah, born to the Prophet ﷺ and Umm al-Muʾminīn **[[Khadījah bint Khuwaylid]]** ﵂ (*al-Iṣābah*, 8:138, no. 11187; *Subul al-Hudā*, 11:33). See **[[Banū Hāshim]]**.
+Ruqayyah was a daughter of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ b. ʿAbd al-Muṭṭalib, of the Hāshimī line, and the wife of [[ʿUthmān b. ʿAffān]] ﵁.[^i8.138] She emigrated with him to [[Abyssinia|al-Ḥabashah]] and then to [[al-Madīnah al-Munawwarah|Madīnah]].[^s11.33] Her illness kept him from [[Ghazwat Badr al-Kubrā|Badr]], and she died at the time of the battle.[^bukh3130][^i8.139]
 
-She was born in Makkah when the Messenger of Allāh ﷺ was approximately thirty-three years of age (*Subul al-Hudā*, 11:33). According to the majority of genealogists and historians, she was the second daughter of the Prophet ﷺ, younger than Zaynab and older than Umm Kulthūm and **[[Fāṭimah al-Zahrāʾ]]** (*al-Iṣābah*, 8:138).
+## Birth and family
 
-In the pre-Islamic Jāhiliyyah, she was contracted in marriage to ʿUtbah b. Abī Lahab. When the Prophet ﷺ was sent with divine revelation and Sūrat al-Masad (111:1) was revealed condemning Abū Lahab, Abū Lahab commanded his son: *“My head is forbidden to your head if you do not divorce the daughter of Muḥammad!”* ʿUtbah divorced her before the marriage had been consummated, by which Allāh preserved her from polytheist association (*al-Iṣābah*, 8:138; *Subul al-Hudā*, 11:33).
+Her mother was [[Khadījah bint Khuwaylid]] ﵂. Ruqayyah was born when the Prophet ﷺ was thirty-three years old, and he gave her her name. She accepted Islam when her mother did, and gave her pledge to him when the women pledged.[^s11.33] She and her sisters are also reported to have pledged allegiance to him.[^i8.138]
 
-## 2. Marriage to ʿUthmān & The Two Migrations
-Following her divorce, the Messenger of Allāh ﷺ wed Ruqayyah to **[[ʿUthmān b. ʿAffān]]** ﵁ in a marriage renowned across Makkah for their combined nobility, piety, and striking beauty (*al-Iṣābah*, 8:138; *Subul al-Hudā*, 11:33).
+Zaynab was the eldest of the Prophet's ﷺ daughters. The order of Ruqayyah, [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and Umm Kulthūm after her is disputed.[^i8.138]
 
-When the persecution against the early Muslims escalated, Ruqayyah and ʿUthmān were among the foremost pioneers who embarked upon **[[al-Hijrah ilā al-Ḥabashah]]** (*al-Iṣābah*, 8:138–139; *Subul al-Hudā*, 2:382). The Prophet ﷺ commended their journey, declaring:
-> «صَحِبَهُمَا اللَّهُ! إِنَّ عُثْمَانَ لَأَوَّلُ مَنْ هَاجَرَ بِأَهْلِهِ بَعْدَ إِبْرَاهِيمَ وَلُوطٍ ﵊»
-> *"May Allāh accompany them! Truly, ʿUthmān is the first to migrate with his wife after Abraham and Lot ﵊!"* (*al-Iṣābah*, 8:139; *Subul al-Hudā*, 2:382; 11:33).
+## Marriages
 
-While in Abyssinia, Ruqayyah gave birth to their son **ʿAbdullāh**, through whom ʿUthmān took his lifelong kunya **Abū ʿAbdillāh** (*al-Iṣābah*, 8:138; *Subul al-Hudā*, 11:33). Later, when conditions permitted, they returned to Makkah and subsequently undertook the second great migration during **[[al-Hijrah ilā al-Madīnah]]** (*al-Iṣābah*, 8:139).
+Before the prophethood Ruqayyah was married to ʿUtbah b. Abī Lahab,[^i8.138] and her sister Umm Kulthūm to his brother ʿUtaybah. When [[Sūrat al-Masad]] came down, [[Abū Lahab]] told his two sons that his head was forbidden to theirs unless they divorced the two daughters of Muḥammad.[^s11.33] The Prophet ﷺ asked ʿUtbah to divorce Ruqayyah, and she asked him for the same. His mother, "the carrier of firewood", urged him to divorce her because she had left her religion. Neither marriage had been consummated.[^s11.33] It is also reported from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ that [[Quraysh]] went to ʿUtbah and offered to marry him to another if he divorced her.[^s11.33]
 
-## 3. Illness & Demise during Badr (2 AH)
-In Ramaḍān 2 AH, as the Muslim army mobilized to intercept the Qurayshite caravan at **[[Ghazwat Badr al-Kubrā]]**, Ruqayyah fell gravely ill in Madīnah with measles or smallpox (*Subul al-Hudā*, 4:24; 11:34). 
+ʿUthmān then married her in [[Makkah al-Mukarramah|Makkah]].[^s11.33] In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵁, the Prophet ﷺ said that Allāh had revealed to him that he should give his noble daughter in marriage to ʿUthmān.[^s11.33]
 
-Deeply devoted to his daughter, the Messenger of Allāh ﷺ instructed ʿUthmān to remain behind in Madīnah at her bedside to nurse her, guaranteeing him the status of the Badriyyūn:
-> «إِنَّ لَكَ أَجْرَ رَجُلٍ مِمَّنْ شَهِدَ بَدْرًا وَسَهْمَهُ»
-> *"Indeed, you shall have the spiritual reward and the full battle-share of a man who witnessed Badr!"* (*Subul al-Hudā*, 4:24; 11:34; *al-Iṣābah*, 8:139; *Ṣaḥīḥ al-Bukhārī*).
+She was strikingly beautiful, and it used to be said that she and her husband were the finest couple anyone had seen.[^s11.33] According to a report from [[Usāmah b. Zayd]] ﵁, the Prophet ﷺ sent him to ʿUthmān with a dish of meat. He found Ruqayyah sitting there and had never seen two people more beautiful, and his eyes kept moving from one to the other. The Prophet ﷺ afterwards asked him whether he had seen a finer couple, and he said that he had not. This was before the veil (*ḥijāb*) was enjoined. One narrator of the report is unnamed; the others are narrators of the Ṣaḥīḥ.[^s11.34]
 
-Ruqayyah succumbed to her illness in Madīnah at the age of approximately twenty-two years while ʿUthmān was attending to her (*Subul al-Hudā*, 4:138; 11:34). She was washed and shrouded, and laid to rest in **[[Jannat al-Baqīʿ]]**, becoming the first member of the Prophetic household to be buried in the blessed cemetery (*Subul al-Hudā*, 11:34).
+## Emigration
 
-At the exact moment the earth was being leveled over her grave, **[[Zayd b. Ḥārithah]]** ﵁ rode into the city atop the Prophet's camel al-Qaṣwāʾ, shouting aloud the joyous news of the decisive victory at Badr and the slaying of Quraysh's tyrannical chieftains (*Subul al-Hudā*, 4:138; 11:34).
+ʿUthmān was the [[al-Hijrah ilā al-Ḥabashah|first to emigrate to al-Ḥabashah]], and Ruqayyah went with him. News of them was slow to reach the Prophet ﷺ until a woman of Quraysh arrived and told him that she had seen Ruqayyah riding a donkey that ʿUthmān was driving. The Prophet ﷺ said that ʿUthmān was the first to emigrate to Allāh with his family after Lūṭ ﵊.[^s11.34] Another report of his words adds the explanation that he was the first of this community to emigrate with his wife.[^i8.139]
 
-Following her demise, the Prophet ﷺ wed her younger sister, **Umm Kulthūm** ﵂, to ʿUthmān, conferring upon him the everlasting honorific title ***Dhū al-Nūrayn*** (*"The Possessor of the Two Lights"*) (*Subul al-Hudā*, 11:36).
+It is said that young men of al-Ḥabashah used to put themselves in her way to gaze at her beauty. This hurt her, she prayed against them, and they all perished.[^s11.34]
 
-## 4. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 8, pp. 138–139, no. 11187 (*Tarjamatu Ruqayyah bint Sayyid al-Bashar ﷺ*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 382 (*Hijrat al-Ḥabashah*); vol. 4, pp. 24, 138 (*Badr: Istikhlāf ʿUthmān ʿalā Ruqayyah wa-Bashīr al-Fatḥ*).
-3. *Subul al-Hudā*, vol. 11, pp. 33–36 (*al-Bāb al-sābiʿ fī baʿḍ manāqib al-Sayyidah Ruqayyah*).
+According to the authorities on the *Sīrah*, ʿUthmān returned from al-Ḥabashah to Makkah with others who came back, and then [[al-Hijrah ilā al-Madīnah|emigrated to Madīnah]] with his wife.[^i8.139]
+
+## Her son ʿAbdullāh
+
+Ruqayyah miscarried a child of ʿUthmān's, and afterwards, in al-Ḥabashah, bore him a son, ʿAbdullāh, from whom ʿUthmān took his *kunyah*. A rooster pecked the boy in his eyes; his face swelled, he fell ill and died. She had no other child after him.[^i8.138][^s11.35] It is reported that ʿUthmān went down into his son's grave.[^s11.35]
+
+## Illness and death
+
+Ruqayyah fell ill with measles in Madīnah when the Prophet ﷺ set out for Badr.[^i8.139] ʿUthmān stayed behind for her sake at his command,[^s11.34] and the Prophet ﷺ told him that he had the reward of a man who had witnessed Badr, and his share.[^bukh3130] Usāmah b. Zayd was also left behind with her.[^s4.57]
+
+She died while still ʿUthmān's wife.[^s11.34] It was the day [[Zayd b. Ḥārithah]] ﵁ arrived with the news of the victory, though it is also said that he arrived after she had been buried.[^i8.139] In one account the burial was still under way: ʿUthmān heard a *takbīr* and asked Usāmah what it was, and they saw Zayd on al-Jadʿāʾ, the Prophet's ﷺ she-camel, bringing word that the polytheists had been killed.[^i8.139] Another places her death on the day the men of Badr reached Madīnah.[^s11.34]
+
+After her death [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ offered his daughter [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ to ʿUthmān, who at that time wished to marry Umm Kulthūm and so turned away from the offer.[^s11.185] He married Umm Kulthūm in the third year.[^s12.59]
+
+## Disputed points
+
+**Her age.** Most hold that the sisters were born in the order Ruqayyah, Fāṭimah, Umm Kulthūm. Al-Jurjānī held it sound that Ruqayyah was the youngest, and it is also said that Fāṭimah was.[^i8.138]
+
+**The date of the marriage to ʿUthmān.** Al-Dūlābī placed it in the Jāhiliyyah; others place it after ʿUthmān accepted Islam.[^s11.33]
+
+**The time of the emigration.** In a report with a very weak chain, Asmāʾ bint [[Abū Bakr al-Ṣiddīq|Abī Bakr]] ﵂ says that ʿUthmān asked leave to emigrate while the Prophet ﷺ was in the cave.[^i8.138][^i8.139] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this as false, since it would put the emigration to al-Ḥabashah at the time of the Prophet's ﷺ own emigration, unless a different cave is meant.[^i8.139]
+
+**Whether she had a child.** Qatādah said that she bore ʿUthmān no child. This was judged a mistake that no one else had made; Abū ʿUmar suggested that Qatādah may have meant Umm Kulthūm, who also died as ʿUthmān's wife and who, according to Ibn Shihāb and the majority, bore him no child.[^i8.138][^s11.35]
+
+**The death of ʿAbdullāh.** Muṣʿab b. al-Zubayr said that he reached the age of two, or, it is said, six.[^s11.35] It is also said that he died after his mother in the year four,[^s11.35] or in the third year aged six, or, on another view, in the fourth.[^s12.59] Al-Dūlābī said that he died while still a suckling.[^s11.35]
+
+**The month and timing of her death.** She died in the second year. Al-Nawawī gave the month as Dhū al-Ḥijjah, but what the authorities on the *Sīrah* report requires that it was Ramaḍān.[^s12.55] It is also stated that she died at the head of seventeen months from the Hijrah.[^s11.35]
+
+**The weeping at her grave.** A report from Ibn ʿAbbās says that when Ruqayyah died the Prophet ﷺ said, "Join our predecessor, [[ʿUthmān b. Maẓʿūn]]." The women wept, and ʿUmar began to strike them; the Prophet ﷺ told him that what comes from the eye and the heart is from Allāh and is mercy, and what comes from the hand and the tongue is from Satan. Fāṭimah sat weeping at the edge of the grave while he wiped her eye with the end of his garment.[^i8.138] Al-Wāqidī held the report mistaken, since it is established that Ruqayyah died at the time of Badr, and suggested that it concerned another daughter. It may otherwise be understood to mean that the Prophet ﷺ came to her grave after returning from Badr.[^i8.138]
+
+**Who entered the grave.** Ḥammād b. Salamah related from Thābit, from [[Anas b. Mālik|Anas]] ﵁, that at Ruqayyah's death the Prophet ﷺ said that no man who had had intercourse (*qārafa*) should enter the grave, and so ʿUthmān did not. Abū ʿUmar judged this an error of Ḥammād, the incident belonging only to Umm Kulthūm.[^i8.139]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh3130]: *Ṣaḥīḥ al-Bukhārī*, no. 3130, from Ibn ʿUmar; the daughter is not named there.
+[^i8.138]: *al-Iṣābah*, no. 11187 (8:138), citing Abū ʿUmar, Ibn Hishām, Ibn Saʿd, Ibn Mandah and al-Wāqidī.
+[^i8.139]: *al-Iṣābah*, no. 11187 (8:139), citing al-Zuhrī, al-Sarrāj, Ibn Mandah and others.
+[^s4.57]: *Subul al-Hudā*, 4:57, from al-Ḥākim and al-Bayhaqī.
+[^s11.33]: *Subul al-Hudā*, 11:33, citing Ibn Abī Khaythamah, al-Ṭabarānī and others.
+[^s11.34]: *Subul al-Hudā*, 11:34, citing al-Ṭabarānī, Ibn Abī Khaythamah, Ibn Qudāmah and others.
+[^s11.35]: *Subul al-Hudā*, 11:35, citing Ibn Abī Khaythamah, *al-ʿUyūn* and al-Dūlābī.
+[^s11.185]: *Subul al-Hudā*, 11:185, from Ibn Saʿd.
+[^s12.55]: *Subul al-Hudā*, 12:55.
+[^s12.59]: *Subul al-Hudā*, 12:59.
