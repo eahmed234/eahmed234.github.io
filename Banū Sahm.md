@@ -29,7 +29,7 @@ primary_source: "*Subul al-Hudā*, 2:154, 397–408; *Ṣaḥīḥ al-Bukhārī*
 
 *A clan of Quraysh in Makkah*
 
-Banū Sahm were a clan of [[Quraysh]], descended from Sahm b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy.[^s2.311][^i4.537] Among them were al-ʿĀṣ b. Wāʾil, one of those who mocked the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s2.462] and his sons [[ʿAmr b. al-ʿĀṣ|ʿAmr]] ﵁ and [[Hishām b. al-ʿĀṣ|Hishām]] ﵁.[^s2.407][^i4.537] Several men of the clan emigrated to [[Abyssinia|al-Ḥabashah]].[^s2.397][^s2.399]
+Banū Sahm were a clan of [[Quraysh]], descended from Sahm b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy.[^s2.311][^i4.537][^i4.538] Among them were al-ʿĀṣ b. Wāʾil, one of those who mocked the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s2.462] and his sons [[ʿAmr b. al-ʿĀṣ|ʿAmr]] ﵁ and [[Hishām b. al-ʿĀṣ|Hishām]] ﵁.[^s2.407][^i4.537] Several men of the clan emigrated to [[Abyssinia|al-Ḥabashah]].[^s2.397][^s2.398][^s2.399]
 
 ## In Makkah before Islam
 
@@ -41,15 +41,15 @@ Al-ʿĀṣ b. Wāʾil, a man of standing and honour in [[Makkah al-Mukarramah|Ma
 
 ### Early Muslims
 
-[[Khunays b. Ḥudhāfah]] ﵁ was among the early Muslims,[^s2.309] and so was Hishām b. al-ʿĀṣ.[^i6.423]
+[[Khunays b. Ḥudhāfah]] ﵁ was among the early Muslims,[^s2.309] and so was Hishām b. al-ʿĀṣ.[^i6.423] ʿAbdullāh b. Qays b. al-Ḥārith of the clan is also counted among the first to accept Islam.[^s2.309]
 
 ### Opponents
 
-Al-ʿĀṣ b. Wāʾil was one of four elders of Quraysh, with al-Aswad b. al-Muṭṭalib, al-Walīd b. al-Mughīrah and [[Umayyah b. Khalaf]], who accosted the Prophet ﷺ as he circled the Kaʿbah. They offered him wealth and marriage if he would stop reviling their gods, or else that each side worship what the other worshipped, and [[Sūrat al-Kāfirūn]] was sent down.[^s2.425] [[Khabbāb b. al-Aratt]] ﵁, a smith who was owed money by al-ʿĀṣ, was told that he would not be paid until he disbelieved in Muḥammad ﷺ. When Khabbāb refused, al-ʿĀṣ promised to pay him after the resurrection, with the wealth and children he would be given then. Verses of [[Sūrat Maryam]] (19:77 onwards) were sent down about him.[^bukh2091][^s2.462] According to one report, he died when a thorn pierced his leg on the way to [[al-Ṭāʾif]] and the leg swelled; a report with a weak chain says that he was stung and died on the spot.[^s2.462] He died an idolater.[^s2.374]
+Al-ʿĀṣ b. Wāʾil, al-Aswad b. al-Muṭṭalib, al-Walīd b. al-Mughīrah and [[Umayyah b. Khalaf]], elders among their people, accosted the Prophet ﷺ as he circled the Kaʿbah. They offered him wealth and marriage if he would stop reviling their gods, or else that each side worship what the other worshipped, and [[Sūrat al-Kāfirūn]] was sent down.[^s2.425] [[Khabbāb b. al-Aratt]] ﵁, a smith who was owed money by al-ʿĀṣ, was told that he would not be paid until he disbelieved in Muḥammad ﷺ. When Khabbāb refused, al-ʿĀṣ promised to pay him after the resurrection, with the wealth and children he would be given then. Verses of [[Sūrat Maryam]] (19:77 onwards) were sent down about him.[^bukh2091][^s2.462] According to one report, he died when a thorn pierced his leg on the way to [[al-Ṭāʾif]] and the leg swelled; a report with a weak chain says that he was stung and died on the spot.[^s2.462] He died an idolater.[^s2.374]
 
-Al-Ḥārith b. Qays al-Sahmī, called Ibn al-ʿAnṭalah after his mother, was another of the mockers. He worshipped stones, leaving one for a finer one when he saw it, and denied life after death; the verse on the man who takes his desire as his god (Qurʾān 25:43) came down about him. He is said to have died after eating salted fish and drinking water until his belly burst, or, it is said, of quinsy.[^s2.461]
+Al-Ḥārith b. Qays al-Sahmī, called Ibn al-ʿAnṭalah after his mother, was another of the mockers. He worshipped stones, leaving one for a finer one when he saw it, and denied life after death; the verse on the man who takes his desire as his god (Qurʾān 25:43) came down about him. He is said to have died after eating salted fish and drinking water until his belly burst; it is also said that he died of quinsy, or that his head filled with pus.[^s2.461]
 
-[[ʿAbdullāh b. al-Zibaʿrā]], a poet of Quraysh, was harsh against the Muslims. He accepted Islam at the [[Fatḥ Makkah|Conquest of Makkah]],[^i4.76] and in a poem of apology he recalled the days when Sahm and Makhzūm urged him to the most misguided course.[^i4.77]
+[[ʿAbdullāh b. al-Zibaʿrā]] of Banū Sahm, one of the foremost poets of Quraysh, was harsh against the Muslims. He accepted Islam at the [[Fatḥ Makkah|Conquest of Makkah]],[^i4.76] and in a poem of apology he recalled the days when Sahm and Makhzūm urged him to the most misguided course.[^i4.77]
 
 ### Emigration to al-Ḥabashah
 
@@ -74,11 +74,11 @@ When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ accepted Islam and was in his hous
 
 ## After the Hijrah
 
-The guide whom the Prophet ﷺ and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ hired for the [[al-Hijrah ilā al-Madīnah|hijrah]], a man of Banū al-Dīl still on the religion of Quraysh, was bound by alliance to the family of al-ʿĀṣ b. Wāʾil.[^bukh3905] Hishām was held back in Makkah by his people and reached [[al-Madīnah al-Munawwarah|Madīnah]] only after [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Khandaq]].[^s3.226][^s2.369] Khunays emigrated to Madīnah, was present at Badr and died there; his widow [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ then married the Prophet ﷺ.[^bukh4005]
+The guide whom the Prophet ﷺ and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ hired for the [[al-Hijrah ilā al-Madīnah|hijrah]], a man of Banū al-Dīl still on the religion of Quraysh, was bound by alliance to the family of al-ʿĀṣ b. Wāʾil.[^bukh3905] Hishām was held back in Makkah by his people and reached [[al-Madīnah al-Munawwarah|Madīnah]] only after [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Khandaq]].[^s3.226][^s2.369] Khunays was present at Badr and died in Madīnah; his widow [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ then married the Prophet ﷺ.[^bukh4005]
 
 At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], ʿAbdullāh b. Ḥudhāfah and Hishām were among ten Muslims who had gone into Makkah and were seized there.[^s5.48] The Prophet ﷺ sent ʿAbdullāh with his letter to Kisrā of Persia, to be handed to the governor of al-Baḥrayn.[^bukh4424] ʿAbdullāh is also named as the crier who announced at [[Minā]], during the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], that its days were days of eating, drinking and remembrance of Allāh; it is also said that the crier was [[Kaʿb b. Mālik]] ﵁.[^s8.478] Al-Sāʾib b. al-Ḥārith b. Qays and his brother ʿAbdullāh were martyred at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^s5.389]
 
-ʿAmr b. al-ʿĀṣ accepted Islam before the Conquest, in Ṣafar of 8 AH, though other dates are given.[^i4.538] The Prophet ﷺ gave him command of the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]],[^s6.167] sent him to [[Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ|demolish Suwāʿ]], the idol of [[Banū Hudhayl|Hudhayl]],[^s6.198] and made him governor of ʿUmān.[^i4.539] After the Prophet's ﷺ death he conquered Egypt and governed it.[^i4.540]
+ʿAmr b. al-ʿĀṣ accepted Islam before the Conquest, in Ṣafar of 8 AH; it is also said that he did so between [[al-Ḥudaybiyah]] and [[Khaybar]].[^i4.538] The Prophet ﷺ gave him command of the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]],[^s6.167] sent him to [[Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ|demolish Suwāʿ]], the idol of [[Banū Hudhayl|Hudhayl]],[^s6.198] and made him governor of ʿUmān.[^i4.539] In the time of ʿUmar ﵁ he conquered Egypt and governed it.[^i4.540]
 
 ## Allies of the clan
 
@@ -86,9 +86,9 @@ At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], ʿAbdullāh b. Ḥudhāfah and 
 
 ## Disputed points
 
-Not all the names given among the emigrants are agreed. The emigration of al-Ḥārith b. al-Ḥārith b. Qays with his two brothers is not established.[^s2.398] Ibn ʿUqbah and [[Ibn Isḥāq]] count al-Ḥajjāj b. al-Ḥārith b. Qays among the emigrants, which Ibn al-Kalbī and al-Zubayr b. Bakkār deny. Abū ʿUmar holds that Ḥāṭib b. al-Ḥārith b. ʿAdī accepted Islam and emigrated; Ibn al-Athīr objected that he was one of the mockers. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered that others also list him among the emigrants and that he may have repented and emigrated.[^s2.398]
+Not all the names given among the emigrants are agreed. The emigration of al-Ḥārith b. al-Ḥārith b. Qays with his two brothers is not established.[^s2.398] Ibn ʿUqbah and [[Ibn Isḥāq]] count al-Ḥajjāj b. al-Ḥārith b. Qays among the emigrants, which Ibn al-Kalbī and al-Zubayr b. Bakkār deny. Abū ʿUmar holds that Ḥāṭib b. al-Ḥārith b. ʿAdī accepted Islam and emigrated. Ibn al-Athīr objected that he was one of the mockers, and [[al-Dhahabī]] that only Abū ʿUmar mentions his Islam. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered that others, among them [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], Muṣʿab and al-Ṭabarī, also list him among the emigrants, and that he may have repented and emigrated.[^s2.398]
 
-The name of Banū Sahm is also borne by people of Aslam: two sons of Sufyān b. Ṭalq sent from Aslam as scouts are described as of Banū Sahm.[^s4.310]
+Aslam also had a Banū Sahm: Salīṭ and Nuʿmān, sons of Sufyān b. Ṭalq, whom the Prophet ﷺ sent from Aslam as scouts, belonged to it.[^s4.310]
 
 ## References
 
@@ -127,7 +127,7 @@ The name of Banū Sahm is also borne by people of Aslam: two sons of Sufyān b. 
 [^s5.389]: *Subul al-Hudā*, 5:389.
 [^s6.167]: *Subul al-Hudā*, 6:167.
 [^s6.198]: *Subul al-Hudā*, 6:198.
-[^s8.478]: *Subul al-Hudā*, 8:478–479.
+[^s8.478]: *Subul al-Hudā*, 8:478.
 [^i4.76]: *al-Iṣābah*, no. 4697 (4:76).
 [^i4.77]: *al-Iṣābah*, no. 4697 (4:77).
 [^i4.537]: *al-Iṣābah*, no. 5897 (4:537).
