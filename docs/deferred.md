@@ -2453,3 +2453,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S4.208.09 — «وقد رأى رسول الله ﷺ وهو يقول: أين محمد؟» can be read with either Ubayy or the Prophet ﷺ as the one who saw; reading taken: Ubayy says «أين محمد», and the sighting is left as the print has it
 - 2026-12-24 · rewrite · S11.207.09 — «فولدت له أبا أبي» may be a name or a misprint; reading taken: she "bore him a child", no name given
 - 2026-12-24 · rewrite · S2.427.05 — the surety Ubayy took is printed «ابنة عبد الله»; reading taken: Ubayy required a surety, and no one is named as giving it
+
+## ʿAmr b. al-Jamūḥ
+- 2026-12-24 · rewrite · B8.327.01 — the Prophet's ﷺ praise «نعم الرجل عمرو بن الجموح» is found in *al-Bidāyah* 8:326–327, past 8:79 but not an event after his death; reading taken: left out of the note
+- 2026-12-24 · ledger · S4.214.14 — *Subul* prints «قتادة بن الحارث بن ربعي» for the narrator of Aḥmad's report, where *al-Iṣābah* 4:508 has Abū Qatādah; reading taken: the note names Abū Qatādah only with the *al-Iṣābah* citation
+- 2026-12-24 · verify · S4.225.02 — «أشياخ من بني سليم», possibly a slip for Banū Salimah; reading taken: the note names no informants for Ibn Isḥāq's report
+- 2026-12-24 · verify · I1.427.15 / I4.507.03, .05 — *al-Iṣābah* cites the reports of ʿAbd al-Malik b. Jābir from Jābir and of Abū Hurayrah as support for the naming of Bishr (no. 654) and also as naming ʿAmr (no. 5814); reading taken: the note reports both citations without reconciling them
+- 2026-12-24 · verify · K 1351 / I4.163.01 — al-Bukhārī has Jābir move his father out of the shared grave after six months, while the report in *al-Muwaṭṭaʾ* finds ʿAmr and ʿAbdullāh in one grave forty-six years on; reading taken: the note gives the *Muwaṭṭaʾ* report as a report and does not reconcile them (al-Bukhārī does not name the other man)

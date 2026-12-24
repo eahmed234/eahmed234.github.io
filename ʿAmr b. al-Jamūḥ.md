@@ -12,38 +12,74 @@ tags:
   - shahid
   - uhud
   - unverified
-lineage: "Anṣārī of [[al-Khazraj]], [[Banū Salimah]]"
-kinship: "Brother-in-law of [[ʿAbdullāh b. ʿAmr b. Ḥarām]], father of [[Muʿādh b. ʿAmr b. al-Jamūḥ]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 213–215, 225); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 4, pp. 506–508, entry 5814)"
+lineage: "ʿAmr b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Ghanm b. Kaʿb b. Salimah al-Salamī"
+tribe: "[[al-Khazraj]]"
+clan: "[[Banū Salimah]]"
+spouse: "Hind bint ʿAmr b. Ḥarām"
+children:
+  - Khallād
+  - Muʿawwidh
+  - "[[Muʿādh b. ʿAmr b. al-Jamūḥ]]"
+  - Abū Ayman
+death: "Martyred at Uḥud"
+battles:
+  - "[[Ghazwat Uḥud]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] (3:222–223; 4:213–214); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (no. 5814, 4:506–508; no. 3465, 3:143)"
 ---
 
 # ʿAmr b. al-Jamūḥ (عمرو بن الجموح)
-*Chieftain of Banū Salimah — Who Trod the Soil of Paradise with His Lame Foot*
+*The lame chief of Banū Salimah who was martyred at Uḥud*
 
-## 1. Lineage & Chieftaincy
-ʿAmr b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Ghanam b. Kaʿb b. Salimah al-Anṣārī al-Khazrajī al-Sulamī was a noble elder and recognized chieftain of [[Banū Salimah]] of **[[al-Khazraj]]** (*al-Iṣābah*, 4:506; *Subul al-Hudā*, 4:213). 
+ʿAmr b. al-Jamūḥ was one of the chiefs of the [[al-Anṣār|Anṣār]], of the clan of [[Banū Salimah]].[^i4.506] He gave up his idol and accepted Islam. Though severely lame, he went out to [[Ghazwat Uḥud|Uḥud]] hoping to walk in Paradise with that leg, and was killed there.[^i4.506][^s4.213][^s4.214]
 
-When the Prophet ﷺ asked Banū Salimah: *"Who is your chief, O Banū Salimah?"* they replied: *"Al-Jadd b. Qays, though we fault him for miserliness."* The Prophet ﷺ responded: «وَأَيُّ دَاءٍ أَدْوَأُ مِنَ الْبُخْلِ؟! بَلْ سَيِّدُكُمُ الْأَبْيَضُ الْجَعْدُ عَمْرُو بْنُ الْجَمُوحِ» (*"What disease is worse than miserliness?! Rather, your chief is the fair-skinned, curly-haired ʿAmr b. al-Jamūḥ!"*) (*al-Iṣābah*, 4:507). ʿAmr was renowned for providing the wedding feast (*walīmah*) on behalf of the Messenger of Allāh ﷺ whenever he married (*al-Iṣābah*, 4:507).
+## Lineage and family
 
-He married Hind bint ʿAmr b. Ḥarām, the sister of his fellow chieftain **[[ʿAbdullāh b. ʿAmr b. Ḥarām]]** ﵁ (*al-Iṣābah*, 4:163; 8:348). He had four lion-hearted sons—Khallād, Muʿawwidh, **[[Muʿādh b. ʿAmr b. al-Jamūḥ]]** (the striker of Abū Jahl at Badr), and Abū Ayman—as well as a daughter, Hind (*al-Iṣābah*, 4:506; 6:113; 8:348; *Subul al-Hudā*, 4:213).
+He was ʿAmr b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Ghanm b. Kaʿb b. Salimah al-Salamī, of Banū Jusham b. [[al-Khazraj]].[^s3.222] His wife was Hind bint ʿAmr b. Ḥarām, sister of [[ʿAbdullāh b. ʿAmr b. Ḥarām]] ﵁.[^s4.214] He had four sons "like lions", who attended the battles with the Messenger of Allāh ﷺ: Khallād, Muʿawwidh, Muʿādh and Abū Ayman.[^s4.213] [[Muʿādh b. ʿAmr b. al-Jamūḥ|Muʿādh]] ﵁ was present at al-ʿAqabah and [[Ghazwat Badr al-Kubrā|Badr]], and was one of those who killed [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]].[^i6.113]
 
-## 2. Conversion to Islam
-Before accepting Islam, ʿAmr had a carved wooden idol named Manāf in his household which he venerated (*al-Iṣābah*, 4:506). His Muslim sons and their young companions took the idol by night and hurled it headfirst into a cesspool of Banū Salimah (*al-Iṣābah*, 4:506). ʿAmr retrieved it, cleansed and perfumed it, and placed his sword around its neck, saying: *"If there is any good in you, defend yourself!"* The following morning, he found the idol tied to a dead dog at the bottom of a filthy well (*al-Iṣābah*, 4:506). Realizing the absurdity of worshiping a powerless figurine, he embraced Islam and recited his celebrated verses renouncing paganism (*al-Iṣābah*, 4:506). Ibn al-Kalbī noted that ʿAmr was among the last Anṣārī notables to accept Islam (*al-Iṣābah*, 4:506).
+## Acceptance of Islam
 
-## 3. Pleading for Battle and Martyrdom at Uḥud (3 AH)
-ʿAmr suffered from severe lameness in one leg (*aʿraj shadīd al-ʿaraj*) (*Subul al-Hudā*, 4:213; *al-Iṣābah*, 4:508). At Badr, his sons had persuaded him to stay behind due to his disability. When mobilization began for **[[Ghazwat Uḥud]]**, his sons again tried to hold him back. ʿAmr came before the Prophet ﷺ and pleaded:
-> «يَا رَسُولَ اللَّهِ، أَرَأَيْتَ إِنْ قَاتَلْتُ فِي سَبِيلِ اللَّهِ حَتَّى أُقْتَلَ، أَمْشِي بِرِجْلِي هَذِهِ فِي الْجَنَّةِ؟ قَالَ: نَعَمْ»
-> *"O Messenger of Allāh! If I fight in the cause of Allāh until I am slain, will I walk with this foot of mine healthy in Paradise?" The Prophet ﷺ replied: "Yes!"* (*al-Iṣābah*, 4:508; *Subul al-Hudā*, 4:214).
+ʿAmr was one of the chiefs and nobles of Banū Salimah, and, as the nobles used to do, he kept in his house a wooden idol that he venerated, called Manāh. When those who had pledged themselves to the Prophet ﷺ returned to [[al-Madīnah al-Munawwarah|Madīnah]] and made Islam open there, he was among the elders of his people who remained polytheists. His son Muʿādh had given the pledge at al-ʿAqabah.[^s3.222]
 
-The Prophet ﷺ told his sons: *"What harm is there if you do not prevent him? Perhaps Allāh will grant him martyrdom"* (*Subul al-Hudā*, 4:214). In combat, ʿAmr fought heroically alongside his son Khallād and their client until all three fell as martyrs (*al-Iṣābah*, 4:508; *Subul al-Hudā*, 4:214). Passing by his corpse, the Prophet ﷺ attested:
-> «إِنِّي لَأَنْظُرُ إِلَيْكَ تَمْشِي بِرِجْلِكَ هَذِهِ صَحِيحَةً فِي الْجَنَّةِ»
-> *"Indeed, I see you walking with this leg of yours completely healthy in Paradise!"* (*al-Iṣābah*, 4:508; *Subul al-Hudā*, 4:214).
+The young Muslims of Banū Salimah, among them Muʿādh b. ʿAmr and [[Muʿādh b. Jabal]] ﵄, would carry off the idol by night and throw it head down into one of the clan's pits where people's filth was. Each morning ʿAmr searched for it, washed and perfumed it, and swore that he would disgrace whoever had done this if he knew him. After this had happened many times, he hung his sword on it and told it to defend itself if there was any good in it. That night they took the sword, tied a dead dog to the idol with a rope and threw it into one of the wells of Banū Salimah. When ʿAmr found it so, he understood what it was; those of his people who were Muslims spoke to him, and he accepted Islam and was good in his Islam.[^s3.222] He said verses on this, thanking Allāh for saving him, among them: "By Allāh, if you were a god you would not be tied with a dog in the middle of a well."[^s3.222] According to Ibn al-Kalbī, he was the last of the Anṣār to accept Islam.[^i4.506]
 
-## 4. Burial in a Single Grave
-The Prophet ﷺ ordered that ʿAmr b. al-Jamūḥ and his beloved brother-in-law **[[ʿAbdullāh b. ʿAmr b. Ḥarām]]** ﵁ be buried together in a single grave, saying:
-> «ادْفِنُوا هَذَيْنِ جَمِيعًا، فَإِنَّهُمَا كَانَا مُتَصَافِيَيْنِ فِي الدُّنْيَا»
-> *"Bury these two together, for they were devoted companions in this worldly life!"* (*Subul al-Hudā*, 4:225; *al-Iṣābah*, 4:163).
+## Chief of Banū Salimah
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 213–215, 225.
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 163, 506–508, entry 5814; vol. 8, p. 348.
+[[Jābir b. ʿAbdillāh]] ﵁ related that the Messenger of Allāh ﷺ asked Banū Salimah who their chief was. They named al-Jadd b. Qays, though they considered him miserly, and he said: "And what disease is worse than miserliness? Rather, your chief is ʿAmr b. al-Jamūḥ." Jābir's report adds that ʿAmr used to give the wedding feast for the Messenger of Allāh ﷺ when he married.[^i4.507] A poet of the Anṣār said in verse that ʿAmr was made chief for his generosity.[^i4.507]
+
+## Uḥud
+
+ʿAmr was severely lame.[^s4.213] On the day of Uḥud his sons wanted to keep him back, telling him that Allāh had excused him.[^s4.213][^s4.214] He complained of this to the Messenger of Allāh ﷺ and said that he hoped to tread Paradise with his lameness. The Prophet ﷺ told him that Allāh had excused him and that no jihad was due from him, but told his sons that there was no harm to them if they did not prevent him, for Allāh might grant him martyrdom.[^s4.214] The excuse is that of [[Sūrat al-Nūr|Q. 24:61]]: "There is no blame on the blind, nor blame on the lame".[^s4.277]
+
+[[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ related that ʿAmr asked the Prophet ﷺ whether, if he fought in the way of Allāh until he was killed, he would walk in Paradise with this leg of his, and was told "Yes".[^i4.508] He went out facing the qiblah and saying, "O Allāh, do not return me to my family disappointed," and was killed a martyr.[^s4.214] He was killed together with his nephew and a client of theirs. The Messenger of Allāh ﷺ passed by him and said, "It is as though I see you walking with this leg of yours, sound, in Paradise."[^s4.214]
+
+A servant of ʿAmr's named Sulaym was with him. ʿAmr told him to go back to his family, but Sulaym answered, "What harm is it to you if I gain some good with you today?" He went forward and fought until he was killed.[^i3.143]
+
+## Burial
+
+His son Khallād was also martyred. Hind loaded her husband, her son and her brother on a camel to take them to Madīnah, and on the way met [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂. The camel knelt when she urged it on, but moved quickly once she turned it back towards Uḥud. When she told the Prophet ﷺ, he said that the camel was under command, and asked whether ʿAmr had said anything. She repeated his prayer on setting out, and he said: "Among you, company of the Anṣār, are some who, if they swore by Allāh, He would fulfil it; among them is ʿAmr b. al-Jamūḥ, and I saw him treading Paradise with his lameness." He stayed until he had buried them, and told Hind that they had become companions in Paradise.[^s4.214]
+
+The Messenger of Allāh ﷺ ordered that ʿAmr and ʿAbdullāh b. ʿAmr b. Ḥarām be put in one grave, because they had been sincere friends in this world.[^s4.225] A report in Mālik's *al-Muwaṭṭaʾ*, which its narrator says had reached him, relates that a torrent later dug away the grave the two shared. When they were dug up they were found unchanged, as though they had died the day before; one of them had been buried with his hand on his wound, and when the hand was moved away and let go it returned to its place. The report puts forty-six years between the two times.[^i4.163]
+
+## Differing reports
+
+**Who was chief of Banū Salimah.** Jābir's report names ʿAmr,[^i4.507] and in one version of it the Prophet ﷺ calls him "the fair, curly-haired ʿAmr b. al-Jamūḥ".[^i4.507] A report from [[Abū Hurayrah]] to the same effect has a *gharīb* chain.[^i4.507] In a report from [[Kaʿb b. Mālik]] ﵁, followed by [[Ibn Isḥāq]], the chief whom the Prophet ﷺ named is instead [[Bishr b. al-Barāʾ]] ﵁; other narrators related that report without naming a Companion as its source.[^i1.427] A report from Jābir by way of ʿAbd al-Malik b. Jābir b. ʿAtīk, and one from Abū Hurayrah, are also cited in support of the naming of Bishr.[^i1.427]
+
+**Who shared his grave.** One report says that ʿAmr, his nephew and their client were put in one grave,[^s4.214] and another that the Prophet ﷺ ordered "the two of them and their client" to be put in one grave.[^i4.508] Ibn Isḥāq's report and the one in *al-Muwaṭṭaʾ* have ʿAmr sharing a grave with ʿAbdullāh b. ʿAmr.[^s4.225][^i4.163]
+
+## References
+
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
+
+[^s3.222]: *Subul al-Hudā*, 3:222, from Ibn Isḥāq and others.
+[^s4.213]: *Subul al-Hudā*, 4:213.
+[^s4.214]: *Subul al-Hudā*, 4:214, partly from Aḥmad.
+[^s4.225]: *Subul al-Hudā*, 4:225, from Ibn Isḥāq.
+[^s4.277]: *Subul al-Hudā*, 4:277.
+[^i1.427]: *al-Iṣābah*, no. 654 (1:426–427).
+[^i3.143]: *al-Iṣābah*, no. 3465 (3:143), from Ibn ʿAbbās; al-Ḥākim's longer version appears from its wording to be *mursal*.
+[^i4.163]: *al-Iṣābah*, no. 4856 (4:163).
+[^i4.506]: *al-Iṣābah*, no. 5814 (4:506), partly from Ibn Isḥāq.
+[^i4.507]: *al-Iṣābah*, no. 5814 (4:507).
+[^i4.508]: *al-Iṣābah*, no. 5814 (4:508), from Aḥmad and Ibn Abī Shaybah.
+[^i6.113]: *al-Iṣābah*, no. 8069 (6:113).
