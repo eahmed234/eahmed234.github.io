@@ -2,7 +2,7 @@
 
 - pages read: K 602, 890, 1784, 2216, 2618, 4438, 4827, 5666, 7217; M 240, 2056, 2057, 2387
 - taḥqīq: the editor's notes to M 240, 2056 and 2057 explain words; no entry is taken from them.
-- feeds: ʿAbd al-Raḥmān b. Abī Bakr
+- feeds: ʿAbd al-Raḥmān b. Abī Bakr, Ahl al-Ṣuffah
 - skipped: K 890 and 4438 (the siwāk; in ledger S 12.250b), K 2216 (the same purchase as K 2618), K 7217 (= K 5666), M 2056 (= K 2618); chains.
 - unsettled: K5666.01 and M2387.01 (the son/brother of the report is not named).
 

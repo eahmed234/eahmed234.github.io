@@ -2884,3 +2884,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S12.349.04 — who says the literal reading of the Rawḍah is the strongest is not marked; reading taken: "it has also been judged the strongest", no speaker named
 - 2026-12-24 · verify · S3.337.04 — the page prints that the Successor in Abū Yaʿlā's chain "did not hear" (لم يسمع) from ʿĀʾishah; the editors' footnote quotes al-Haythamī as saying he is "not named" (لم يسم); reading taken: the note follows the print, "did not hear from her"
 - 2026-12-24 · verify · S12.353.03 — al-Nawawī's «معناه الأفضلية في شد الرحال إلى مسجد غير هذه الثلاثة», reported from the majority, reads as if a word is missing; reading taken: left out of the note
+
+## Ahl al-Ṣuffah
+- 2026-12-24 · ledger · S6.433.01 — «أخذ كل رجل منهم رجلا», who took whom; reading taken: each of the people of the Ṣuffah was taken by a man
+- 2026-12-24 · ledger · S7.95.02 — «كل يوم اثنين مدان من تمر»; reading taken: two mudd daily for each two men
+- 2026-12-24 · ledger · S7.379.01 — how far Abū Zurʿah al-Rāzī's words run; reading taken: he is credited with Thābit's being of the Ṣuffah and of those who pledged under the tree
+- 2026-12-24 · ledger · S9.488.01 — «أتى بقصعة» unvocalised; reading taken: the Prophet ﷺ was there with a bowl, without saying who brought it
