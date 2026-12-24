@@ -28,7 +28,7 @@ The *nuqabāʾ* were twelve men of the [[al-Anṣār|Anṣār]], nine of [[al-Kh
 
 ## The choosing
 
-The Anṣār from Yathrib met the Messenger of Allāh ﷺ by night in a ravine at al-ʿAqabah, during the days of the pilgrimage.[^s3.201][^s3.202][^s3.203] [[Jābir b. ʿAbdillāh]] ﵄ put their number at seventy men,[^s3.201] and [[Kaʿb b. Mālik]] ﵁ at seventy-three men and two women.[^s3.203] The Prophet ﷺ said: "Bring out to me from among you twelve *nuqabāʾ*, to be over their people in their affairs", and they brought them out.[^s3.204] He told them: "You are guarantors over your people for what is in them, as the disciples were guarantors for ʿĪsā b. Maryam, and I am guarantor over my own people." They agreed.[^s3.204]
+The Anṣār from Yathrib met the Messenger of Allāh ﷺ by night in a ravine at al-ʿAqabah, during the days of the pilgrimage.[^s3.201][^s3.202][^s3.203] [[Jābir b. ʿAbdillāh]] ﵄ put their number at seventy men,[^s3.201] and [[Kaʿb b. Mālik]] ﵁ at seventy-three men and two women.[^s3.203] The Prophet ﷺ said: "I pledge you on the condition that you protect me from what you protect your women and your sons from", and [[al-Barāʾ b. Maʿrūr]] ﵁ took his hand and pledged to protect him.[^s3.203][^s3.204] The Prophet ﷺ also said: "Bring out to me from among you twelve *nuqabāʾ*, to be over their people in their affairs", and they brought them out.[^s3.204] He told them: "You are guarantors over your people for what is in them, as the disciples were guarantors for ʿĪsā b. Maryam, and I am guarantor over my own people." They agreed.[^s3.204]
 
 An old man of the Anṣār related that Jibrīl ﵊ pointed out to the Prophet ﷺ on that night whom to make a *naqīb*. Mālik, who transmitted this, said that he had wondered why two men came from one tribe and one from another until he heard it. In another report the Prophet ﷺ said: "Let no one take it to heart; I have only taken those to whom Jibrīl pointed."[^s3.204] The number of twelve followed the words of Allāh about the people of Mūsā ﵊, "and We raised up from among them twelve *naqībs*" ([[Sūrat al-Māʾidah|Qurʾān]] 5:12).[^s3.205]
 
@@ -40,7 +40,7 @@ The nine of al-Khazraj were:[^s3.204]
 - Rāfiʿ b. Mālik b. al-ʿAjlān ﵁, *naqīb* of Banū Zurayq
 - [[Saʿd b. al-Rabīʿ]] ﵁ and [[ʿAbdullāh b. Rawāḥah]] ﵁, of Banū al-Ḥārith b. al-Khazraj
 - [[Saʿd b. ʿUbādah]] ﵁ and [[al-Mundhir b. ʿAmr]] ﵁, of [[Banū Sāʿidah]]
-- [[al-Barāʾ b. Maʿrūr]] ﵁
+- al-Barāʾ b. Maʿrūr ﵁
 - [[ʿAbdullāh b. ʿAmr b. Ḥarām]] ﵁
 - [[ʿUbādah b. al-Ṣāmit]] ﵁
 
@@ -56,15 +56,15 @@ The three of al-Aws were:[^s3.204]
 
 ## After the pledge
 
-The people left [[Minā]], and a party that had gone out in pursuit overtook two of the *nuqabāʾ*, Saʿd b. ʿUbādah and al-Mundhir b. ʿAmr, at Adhākhir. Al-Mundhir outran them. Saʿd was bound and taken into [[Makkah al-Mukarramah|Makkah]], beaten and dragged by his hair, until Jubayr b. Muṭʿim and al-Ḥārith b. Ḥarb, whose traders he used to protect in his own country, freed him.[^s3.207]
+The people left [[Minā]], and a party that had gone out in pursuit overtook two of the *nuqabāʾ*, Saʿd b. ʿUbādah at Adhākhir, and al-Mundhir b. ʿAmr. Al-Mundhir outran them. Saʿd was bound and taken into [[Makkah al-Mukarramah|Makkah]], beaten and dragged by his hair, until Jubayr b. Muṭʿim and al-Ḥārith b. Ḥarb, whose traders he used to protect in his own country, freed him.[^s3.207]
 
 It is reported that the Prophet ﷺ set Asʿad over the other *nuqabāʾ*.[^s3.204] When Asʿad died while the [[al-Masjid al-Nabawī|mosque]] was being built, Banū al-Najjār asked the Prophet ﷺ to appoint another of them as their *naqīb*. He answered, "You are my maternal uncles, and I am your *naqīb*", not wishing to single out some of them over others.[^s3.204][^s12.53]
 
 ## Their deaths
 
-Al-Barāʾ died before the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]],[^s8.372] a month before his arrival.[^i1.416] Asʿad died in the first year of the [[al-Hijrah ilā al-Madīnah|hijrah]], before the mosque was finished.[^s12.52][^s12.53] Saʿd b. al-Rabīʿ[^i3.50] and ʿAbdullāh b. ʿAmr were martyred at [[Ghazwat Uḥud|Uḥud]].[^i4.162] Al-Mundhir was martyred at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]],[^i6.171] and Ibn Rawāḥah at [[Ghazwat Muʾtah|Muʾtah]].[^bukh4262]
+Al-Barāʾ died before the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]],[^s8.372] a month before his arrival.[^i1.416] Asʿad died in the first year of the [[al-Hijrah ilā al-Madīnah|hijrah]], before the mosque was finished; Ibn al-Jawzī placed his death in the second year.[^s12.52][^s12.53] Saʿd b. Khaythamah was martyred at Badr.[^i3.46][^i3.47] Saʿd b. al-Rabīʿ[^i3.50] and ʿAbdullāh b. ʿAmr were martyred at [[Ghazwat Uḥud|Uḥud]].[^i4.162] Al-Mundhir was martyred at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]],[^i6.171] and Ibn Rawāḥah at [[Ghazwat Muʾtah|Muʾtah]].[^i4.72]
 
-After the Prophet's ﷺ death, Usayd died in the year 20, or 21 according to al-Madāʾinī.[^i1.235] Saʿd b. ʿUbādah went out to al-Shām and died in Ḥawrān.[^i3.56] ʿUbādah died at al-Ramlah in the year 34 according to [[Ibn Saʿd]]; others say that he died at [[Bayt al-Maqdis]], or that he lived longer.[^i3.507]
+After the Prophet's ﷺ death, Usayd died in the year 20, or 21 according to al-Madāʾinī.[^i1.235] Saʿd b. ʿUbādah went out to al-Shām and died in Ḥawrān in the year 15, or, it is said, 16; Saʿīd b. ʿAbd al-ʿAzīz reported that he died at Buṣrā.[^i3.56] ʿUbādah died at al-Ramlah in the year 34 according to [[Ibn Saʿd]]; others say that he died at [[Bayt al-Maqdis]], or that he lived longer.[^i3.507]
 
 ## Disputed points
 
@@ -81,7 +81,6 @@ The third *naqīb* of al-Aws is disputed. [[Ibn Hishām]] said that the people o
 
 [^bukh18]: *Ṣaḥīḥ al-Bukhārī*, no. 18.
 [^bukh3893]: *Ṣaḥīḥ al-Bukhārī*, no. 3893.
-[^bukh4262]: *Ṣaḥīḥ al-Bukhārī*, no. 4262.
 [^musl1709b]: *Ṣaḥīḥ Muslim*, no. 1709, editor's note (taḥqīq).
 [^s3.201]: *Subul al-Hudā*, 3:201, from Jābir b. ʿAbdillāh.
 [^s3.202]: *Subul al-Hudā*, 3:202, from Kaʿb b. Mālik.
@@ -94,9 +93,12 @@ The third *naqīb* of al-Aws is disputed. [[Ibn Hishām]] said that the people o
 [^s12.53]: *Subul al-Hudā*, 12:53, from Ibn Isḥāq in part.
 [^i1.235]: *al-Iṣābah*, no. 185 (1:235).
 [^i1.416]: *al-Iṣābah*, no. 622 (1:416), from Ibn Isḥāq and others.
+[^i3.46]: *al-Iṣābah*, no. 3155 (3:46), from Ibn Isḥāq.
+[^i3.47]: *al-Iṣābah*, no. 3155 (3:47).
 [^i3.50]: *al-Iṣābah*, no. 3160 (3:50).
 [^i3.56]: *al-Iṣābah*, no. 3180 (3:56).
 [^i3.507]: *al-Iṣābah*, no. 4515 (3:507).
+[^i4.72]: *al-Iṣābah*, no. 4694 (4:72).
 [^i4.162]: *al-Iṣābah*, no. 4856 (4:162).
 [^i6.171]: *al-Iṣābah*, no. 8242 (6:171).
 [^i7.289]: *al-Iṣābah*, 7:289.

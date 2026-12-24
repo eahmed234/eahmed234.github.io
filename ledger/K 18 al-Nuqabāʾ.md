@@ -5,6 +5,7 @@
 - feeds: al-Nuqabāʾ
 - skipped: the isnāds; the pledge wording of K 18 (the report does not say there that it was the pledge of al-ʿAqabah); the other narrations of M 1709, which do not mention the nuqabāʾ; in M 367 all but the remark on Usayd.
 - unsettled: none.
+- added at verification: *al-Iṣābah* 3:46–47, the death of Saʿd b. Khaythamah (section at the end).
 
 ## Ṣaḥīḥayn
 
@@ -48,3 +49,17 @@ The Prophet ﷺ had, on the night of al-ʿAqabah, made each one of the company w
 ### M1709.04 · taḥqīq · plain
 > وكانوا اثني عشر نقيبا. كلهم من الأنصار. وكان عبادة بن الصامت منهم
 They were twelve nuqabāʾ, all of them of the Anṣār, and ʿUbādah b. al-Ṣāmit was one of them.
+
+## Saʿd b. Khaythamah (*al-Iṣābah*, no. 3155)
+
+### I3.46.01 · matn · plain
+> يكنى أبا خيثمة، وكان أحد النقباء بالعقبة
+(Saʿd b. Khaythamah's) kunyah was Abū Khaythamah, and he was one of the nuqabāʾ at al-ʿAqabah.
+
+### I3.46.02 · matn · via
+> وقال ابن إسحاق: استشهد سعد بن خيثمة يوم بدر
+Ibn Isḥāq said: Saʿd b. Khaythamah was martyred on the day of Badr.
+
+### I3.47.01 · matn · verdict
+> لإطباق أهل السير على أن صاحب هذه الترجمة استشهد ببدر
+(Ibn Ḥajar:) the scholars of the sīrah are agreed that the man of this entry was martyred at Badr.
