@@ -24,7 +24,7 @@ battles:
 death_hijri: 4 AH
 death_place: "[[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]]"
 role: "Companion of the Anṣār who stood firm at Uḥud and was martyred at Biʾr Maʿūnah"
-primary_source: "*al-Iṣābah* (no. 1431, 1:673); [[Subul al-Hudā war-Rashād]] (4:197–229; 6:58–61)"
+primary_source: "*al-Iṣābah* (no. 1431, 1:673); [[Subul al-Hudā war-Rashād]] (3:367; 4:62–229; 6:57–61)"
 ---
 
 # al-Ḥārith b. al-Ṣimmah (الحارث بن الصمة) ﵁
@@ -59,19 +59,13 @@ While in the ravine the Prophet ﷺ asked him about [[ʿAbd al-Raḥmān b. ʿAw
 
 The Prophet ﷺ kept asking what had become of his uncle [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁. Al-Ḥārith went out to look for him and was slow to return, and [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ then went out and found Ḥamzah killed in the bottom of the valley.[^s4.222]
 
-When ʿAlī brought back his bent sword that day, the Prophet ﷺ said, in a report with a sound chain: "If you have struck well with your sword, so have [[Sahl b. Ḥunayf]], Abū Dujānah, [[ʿĀṣim b. Thābit]] and al-Ḥārith b. al-Ṣimmah."[^s4.229]
+When ʿAlī came with his sword, bent, that day, the Prophet ﷺ said, in a report with a sound chain: "If you have struck well with your sword, so have [[Sahl b. Ḥunayf]], Abū Dujānah, [[ʿĀṣim b. Thābit]] and al-Ḥārith b. al-Ṣimmah."[^s4.229]
 
 ## Death at Biʾr Maʿūnah
 
-He was on the expedition of [[al-Mundhir b. ʿAmr]] to Biʾr Maʿūnah, in Ṣafar, at the head of thirty-six months from the [[al-Hijrah ilā al-Madīnah|hijrah]].[^s6.57][^s6.61] When the company camped there, their riding animals were sent out with ʿAmr b. Umayyah al-Ḍamrī and a second man, al-Ḥārith.[^s6.58] The two grew suspicious at the birds hovering over the camp, climbed a rise and saw their companions slain. ʿAmr was for joining the Messenger of Allāh ﷺ and telling him the news, but the other would not hold back from a place where al-Mundhir had been killed. They came on, and al-Ḥārith fought until he had killed two of the enemy, when he was taken prisoner along with ʿAmr.[^s6.59]
+He was martyred at Biʾr Maʿūnah.[^i1.673] The expedition of [[al-Mundhir b. ʿAmr]] there, on which he went, was in Ṣafar, at the head of thirty-six months from the [[al-Hijrah ilā al-Madīnah|hijrah]].[^s6.57][^s6.61] When the company camped there, their riding animals were sent out with ʿAmr b. Umayyah al-Ḍamrī and a second man. Abū ʿUmar names him as al-Ḥārith; Ibn Isḥāq, followed by [[Ibn Hishām]], names al-Mundhir b. Muḥammad b. ʿUqbah in his place.[^s6.58] In the account that follows, the two grew suspicious at the birds hovering over the camp, climbed a rise and saw their companions slain. ʿAmr was for joining the Messenger of Allāh ﷺ and telling him the news, but the other would not hold back from a place where al-Mundhir had been killed. They came on, and al-Ḥārith fought until he had killed two of the enemy, when he was taken prisoner along with ʿAmr.[^s6.59]
 
 His captors said that they did not like to kill him and asked what he wished done with him. He asked to be taken to where al-Mundhir and [[Ḥarām b. Milḥān]] had fallen, after which their pledge would be quit of him. They took him there and released him; he fought them, killed two more, and was killed, but only after they had levelled their spears at him and run him through with them.[^s6.59]
-
-Ibn Isḥāq and, from ʿUrwah, Abū al-Aswad record his martyrdom at Biʾr Maʿūnah.[^i1.673]
-
-## Disputed points
-
-Abū ʿUmar names al-Ḥārith as the man who was with ʿAmr b. Umayyah and the animals at Biʾr Maʿūnah; Ibn Isḥāq, followed by [[Ibn Hishām]], names al-Mundhir b. Muḥammad b. ʿUqbah in his place.[^s6.58]
 
 ## References
 
