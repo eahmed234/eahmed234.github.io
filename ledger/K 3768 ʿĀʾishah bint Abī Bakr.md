@@ -1,12 +1,16 @@
 # ʿĀʾishah bint Abī Bakr — the Ṣaḥīḥayn reports about her
 
-- pages read: K 3768–3775 (5:29–30), 3894–3896 (5:55–56), 4141–4146 (5:116–121), 6130 (8:31); M 2438–2447 (4:1889–1896), 2770 (4:2129–2139); K 2, 493, 5122 read and not ledgered here.
+- pages read: K 3662 (5:5), 3768–3775 (5:29–30), 3894–3896 (5:55–56), 4141–4146 (5:116–121), 6130 (8:31); M 2438–2447 (4:1889–1896), 2770 (4:2129–2139); K 2, 493, 5122 read and not ledgered here.
 - taḥqīq: Muslim editor's notes on nos. 2438 and 2770, where they bear on her.
 - feeds: ʿĀʾishah bint Abī Bakr
 - skipped: isnāds beyond the reporter; the chapter headings printed after nos. 3775, 3896, 4146 and 6130; of no. 2770, the wording that only repeats al-Bukhārī no. 4141; the lexical notes of the editor.
 - unsettled: K4142.11, «مسلما» is unvowelled.
 
 ## Ṣaḥīḥayn
+
+### K3662.11 · matn · via
+> أي الناس أحب إليك؟ قال: عائشة
+ʿAmr b. al-ʿĀṣ said that he asked the Prophet ﷺ, "Which of people is most beloved to you?" He said, "ʿĀʾishah."
 
 ### K3768.11 · matn · via
 > إن عائشة رضي الله عنها قالت: قال رسول الله صلى الله عليه وآله وسلم يوما: «يا عائش، هذا جبريل يقرئك السلام فقلت: وعليه السلام ورحمة الله وبركاته
