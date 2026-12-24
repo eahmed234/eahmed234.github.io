@@ -55,7 +55,7 @@ When the Messenger of Allāh ﷺ entered [[Fatḥ Makkah|Makkah]], Suhayl shut h
 
 ## Differences in the accounts
 
-His age at death is printed as eighty-eight,[^i4.107] but one manuscript reads "thirty" in place of "eighty".[^i4.107n] One manuscript also gives his mother's name as [[Fāṭimah al-Zahrāʾ|Fāṭimah]] instead of Fākhitah.[^i4.107n]
+His age at death is printed as eighty-eight,[^i4.107] but one manuscript reads "thirty" in place of "eighty".[^i4.107n] One manuscript also gives his mother's name as Fāṭimah instead of Fākhitah.[^i4.107n]
 
 Crossing over from the polytheists at Badr is also told of his brother Abū Jandal, and so is the seeking of safety for their father at the Conquest, although the report of it names ʿAbdullāh as the son whom Suhayl sent.[^i7.59] It is also said that Abū Jandal's name was ʿAbdullāh.[^i7.58]
 
