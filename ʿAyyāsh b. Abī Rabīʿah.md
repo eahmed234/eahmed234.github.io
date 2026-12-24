@@ -37,7 +37,7 @@ His wife was Asmāʾ bint Salāmah (or Salamah) b. Mukharribah, of Banū Dārim 
 
 ## Islam and emigration
 
-He embraced Islam early, before the Prophet ﷺ entered [[Dār al-Arqam|the house of al-Arqam]], and emigrated to al-Ḥabashah with his wife.[^s11.369]
+He embraced Islam early, before the Prophet ﷺ entered [[Dār al-Arqam|the house of al-Arqam]], and emigrated to al-Ḥabashah with his wife.[^s11.369] He is named among those who came back from there when word reached the emigrants that the people of Makkah had accepted Islam.[^s2.368]
 
 When the Companions were emigrating to Madīnah, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arranged to meet ʿAyyāsh and [[Hishām b. al-ʿĀṣ]] ﵁ at al-Tanāḍub, above Sarif; whoever had not appeared by morning was to be taken as held back. ʿUmar and ʿAyyāsh were there in the morning, but Hishām's people had prevented him from leaving.[^s3.226]
 
@@ -45,7 +45,7 @@ When the Companions were emigrating to Madīnah, [[ʿUmar b. al-Khaṭṭāb|ʿU
 
 Abū Jahl and [[al-Ḥārith b. Hishām]], his cousins and maternal brothers, followed him to Madīnah while the Prophet ﷺ was still in Makkah. They told him that his mother had vowed that no comb would touch her head, and that she would not take shade from the sun, until she saw him, and he was moved. ʿUmar warned him that they meant only to turn him from his religion, and that his mother would comb her hair if lice troubled her and seek shade if the heat of Makkah grew hard on her. ʿAyyāsh replied that he would fulfil his mother's oath and collect property he had there. ʿUmar offered him half of his own wealth to stay; when ʿAyyāsh still refused, ʿUmar gave him a swift, docile she-camel and told him to stay on her back and escape on her if anything made him suspicious.[^s3.226]
 
-On the road Abū Jahl complained of his own camel and asked to ride behind him on the she-camel. When they made the camels kneel and were on the ground, the two fell upon ʿAyyāsh, bound him and put him to trial, and he gave way. They brought him into Makkah in bonds by daylight and said, "People of Makkah, do with your foolish ones as we have done with this foolish one of ours."[^s3.226]
+On the road Abū Jahl complained of his own camel and asked ʿAyyāsh for a turn on the she-camel, and ʿAyyāsh agreed. When they had made the camels kneel for the change and were on the ground, the two fell upon ʿAyyāsh, bound him and put him to trial, and he gave way. They brought him into Makkah in bonds by daylight and said, "People of Makkah, do with your foolish ones as we have done with this foolish one of ours."[^s3.226]
 
 ʿUmar said that the Muslims used to say that Allāh would accept no repentance from those who had given way under trial and returned to unbelief, and that such people said the same of themselves. After the Prophet ﷺ came to Madīnah, Allāh sent down concerning them the verses of Sūrat al-Zumar beginning "Say: O My servants who have transgressed against themselves, do not despair of the mercy of Allāh" (39:53–55). ʿUmar wrote them out and sent them to Hishām b. al-ʿĀṣ.[^s3.226]
 
@@ -65,7 +65,7 @@ The Prophet ﷺ sent him to Yemen.[^s11.369] When the Prophet ﷺ, during his la
 
 ## Narrations
 
-ʿAyyāsh narrated that the Prophet ﷺ said that this community would remain in good as long as it venerated the sanctity of Makkah as it ought, and would perish when it neglected that.[^s1.204] His son ʿAbdullāh transmitted from him, from the Prophet ﷺ, on the veneration of Makkah.[^i4.624] [[Anas b. Mālik]] and ʿAbd al-Raḥmān b. Sābiṭ also transmitted from him, while ʿUmar b. ʿAbd al-ʿAzīz and Nāfiʿ transmitted from him with a break in the chain.[^i4.624]
+ʿAyyāsh narrated that the Prophet ﷺ said that this community would remain in good as long as it venerated the sanctity of Makkah as it ought, and would perish when it neglected that.[^s1.204] The chain of this report includes Yazīd b. Abī Ziyād, who became confused late in life.[^s1.204n4] His son ʿAbdullāh transmitted from him, from the Prophet ﷺ, on the veneration of Makkah.[^i4.624] [[Anas b. Mālik]] and ʿAbd al-Raḥmān b. Sābiṭ also transmitted from him, while ʿUmar b. ʿAbd al-ʿAzīz and Nāfiʿ transmitted from him with a break in the chain.[^i4.624]
 
 ## Death and disputed points
 
@@ -90,6 +90,8 @@ Al-ʿAskarī mentioned that he was present at [[Ghazwat Badr al-Kubrā|Badr]], w
 [^i8.11]: *al-Iṣābah*, no. 10801 (8:11).
 [^i8.12]: *al-Iṣābah*, no. 10801 (8:12), from Abū ʿUmar.
 [^s1.204]: *Subul al-Hudā*, 1:204, from Ibn Mājah.
+[^s1.204n4]: *Subul al-Hudā*, 1:204 n. 4 (taḥqīq).
+[^s2.368]: *Subul al-Hudā*, 2:368, from Ibn Isḥāq.
 [^s3.226]: *Subul al-Hudā*, 3:226, from Ibn Isḥāq and Ibn Hishām.
 [^s3.227]: *Subul al-Hudā*, 3:227, from Ibn Hishām.
 [^s5.48]: *Subul al-Hudā*, 5:48.
