@@ -2912,3 +2912,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Ḥanīfah
 - 2026-12-24 · rewrite · S6.328.02–03 — the print calls Ḥanīfah «أبو حي من اليمن» and gives a garbled nasab «صعب بن بكر علي بن بكر بن وائل»; reading taken: Ḥanīfah b. Lujaym b. Ṣaʿb of the line of Bakr b. Wāʾil, "of al-Yaman" left out
 - 2026-12-24 · verify · S2.453.03 — ʿĀmir b. Salamah al-Ḥanafī says «جاءنا» without naming Banū Ḥanīfah; reading taken: "came to them", told under the dealings of Banū Ḥanīfah on the strength of the nisbah and Hajar
+## Sūrat al-Nisāʾ
+- 2026-12-24 · rewrite · K 4583, K 336, S 4:344 — the reports on tayammum say «آية التيمم» without saying whether it is al-Nisāʾ 43 or al-Māʾidah 6; reading taken: left out of the note
+- 2026-12-24 · rewrite · S8.252.01 — the sentence after Makḥūl's opinion («على أن الخطاب خطاب مواجهة…») is unclear in the print; reading taken: only the opinion and the verse it rests on are stated
+- 2026-12-24 · rewrite · S 3:320, 7:14 — al-Nisāʾ 97 and 113 are quoted as proofs of the merit of Madīnah and of the Prophet's ﷺ knowledge, not as occasions; reading taken: left out of the note
