@@ -22,7 +22,7 @@ notable_members:
   - "[[Ṣafiyyah bint Ḥuyayy]]"
   - "[[Yāmīn b. ʿUmayr]]"
   - "[[Abū Saʿd b. Wahb]]"
-  - "[[Mukhayrīq]]"
+  - "[[Mukhayrīq]] (also said to be of Banū Qaynuqāʿ or Banū Thaʿlabah b. al-Fiṭyawn)"
 primary_event: "[[Ghazwat Banī al-Naḍīr]]"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 317–336)"
 ---
@@ -35,15 +35,17 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 317–336)"
 
 ## Lineage and land
 
-Al-Naḍīr were a clan of Jews who came in among the Arabs while keeping their descent from Hārūn ﵊. They belonged to a tribe that had not suffered exile before.[^s4.330] Al-Buwayrah was a place in their land; according to another explanation it was a stand of palms near Madīnah.[^s4.336] They had a contract and alliance (*ḥilf*) with Banū ʿĀmir b. Ṣaʿṣaʿah.[^s4.318]
+Al-Naḍīr were a clan of Jews who came in among the Arabs while keeping their descent from Hārūn ﵊. They belonged to a tribe that had not suffered exile before.[^s4.330] [[Banū Qurayẓah]] were their brother tribe.[^s3.384] Al-Buwayrah was a place in their land; according to another explanation it was a stand of palms near Madīnah.[^s4.336] They had a contract and alliance (*ḥilf*) with Banū ʿĀmir b. Ṣaʿṣaʿah.[^s4.318]
 
 ## Leading members
 
-[[Ṣafiyyah bint Ḥuyayy]] ﵂ belonged to the tribe,[^i8.210] and her father Ḥuyayy b. Akhṭab was its chief.[^s11.212] Sallām b. Mishkam is also described as its chief and as the keeper of its treasure.[^s4.174] Among those of al-Naḍīr known for leadership when the Prophet ﷺ came to Madīnah were Ḥuyayy, his brother Abū Yāsir, Kaʿb b. al-Ashraf and [[Abū Rāfiʿ]] Salām b. al-Rabīʿ b. Abī al-Ḥuqayq.[^s3.384]
+[[Ṣafiyyah bint Ḥuyayy]] ﵂ belonged to the tribe,[^i8.210] and her father Ḥuyayy b. Akhṭab was its chief.[^s11.212] At the time of the raid of al-Suwayq, Sallām b. Mishkam was chief of al-Naḍīr and keeper of their treasure.[^s4.174] Among those of al-Naḍīr known for leadership when the Prophet ﷺ came to Madīnah were Ḥuyayy, his brother Abū Yāsir, Kaʿb b. al-Ashraf and Abū Rāfiʿ Salām b. al-Rabīʿ b. Abī al-Ḥuqayq.[^s3.384]
+
+Kaʿb's descent is disputed: Ibn ʿUqbah counts him as one of Banū al-Naḍīr, while [[Ibn Isḥāq]] and Abū ʿUmar count him as one of Banū Nabhān of Ṭayyiʾ whose mother was of al-Naḍīr. He was a poet who harmed the Prophet ﷺ, satirised the Companions and incited the unbelievers against them.[^s6.25] [[Muḥammad b. Maslamah]] ﵁ and those with him killed him,[^bukh4037] in an expedition dated to Rabīʿ al-Awwal of the year 3.[^s6.25]
 
 Abū Yāsir was the first of the Jews to come to the Prophet ﷺ. He listened to him, returned to his people and told them to obey him, for this was the prophet they had been awaiting. Ḥuyayy opposed him, and the people followed Ḥuyayy.[^s3.383]
 
-[[Mukhayrīq]] is named as one of al-Naḍīr.[^i6.46] It is disputed whether the walled gardens that came to the Prophet ﷺ had been Mukhayrīq's or were property of Banū al-Naḍīr.[^s8.407]
+[[Mukhayrīq]] was of al-Naḍīr;[^i6.46] it is also said that he was of [[Banū Qaynuqāʿ]], or of Banū Thaʿlabah b. al-Fiṭyawn.[^s4.212] He is reported to have accepted Islam and been killed at [[Ghazwat Uḥud|Uḥud]].[^i6.46][^s4.212] It is disputed whether the seven walled gardens that the Prophet ﷺ endowed had been Mukhayrīq's or were property of Banū al-Naḍīr.[^s8.407]
 
 ## With the Prophet ﷺ
 
@@ -83,6 +85,9 @@ Al-Zuhrī, transmitting from ʿUrwah, placed the campaign against al-Naḍīr si
 [^s3.383]: *Subul al-Hudā*, 3:383, from ʿUrwah b. al-Zubayr, through Ibn ʿĀʾidh.
 [^s3.384]: *Subul al-Hudā*, 3:384; the list of leaders is quoted within Ibn Ḥajar's discussion.
 [^s4.174]: *Subul al-Hudā*, 4:174.
+[^s4.212]: *Subul al-Hudā*, 4:212, from al-Wāqidī.
+[^s6.25]: *Subul al-Hudā*, 6:25.
+[^bukh4037]: *Ṣaḥīḥ al-Bukhārī*, no. 4037.
 [^s4.317]: *Subul al-Hudā*, 4:317; with a sound isnād from a man of the Companions.
 [^s4.318]: *Subul al-Hudā*, 4:318; from Ibn Isḥāq, Ibn Saʿd and others.
 [^s4.319]: *Subul al-Hudā*, 4:319.
