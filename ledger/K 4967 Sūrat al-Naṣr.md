@@ -36,7 +36,7 @@ He said: "What do you say, Ibn ʿAbbās?" He said: "A term, or a likeness struck
 
 ### M484.02 · matn · plain
 > فقال &quot;خبرني ربي أني سأرى علامة في أمتي. فإذا رأيتها أكثرت من قول
-He said: "My Lord told me that I would see a sign in my community, and that when I saw it I should often say (these words)."
+He said: "My Lord told me that I would see a sign in my community, and that when I saw it I would often say (these words)."
 
 ### M484.03 · matn · plain
 > فقد رأيتها. إذا جاء نصر الله والفتح. فتح مكة. ورأيت الناس يدخلون في دين الله أفواجا
