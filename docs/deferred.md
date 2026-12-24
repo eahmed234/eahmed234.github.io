@@ -2661,3 +2661,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.279.04 — al-Suhaylī's gloss of *laʾy* continues «ضد الأناة وترك العجلة», which reads as garbled; reading taken: only "slowness".
 - 2026-12-24 · ledger · S1.280.04 — «وأمهم ماوية» does not say whom "their" covers; reading taken: apparently Kaʿb, ʿĀmir and Sāmah, no wider.
 - 2026-12-24 · ledger · S1.280.08 — the pronouns of «كان جشم عبدا للؤي حضنه فغلب عليه» are not explicit; reading taken: Jusham was Luʾayy's slave, al-Ḥārith's descendants are called Jusham, and the name came from that slave's fostering.
+- 2026-12-24 · rewrite · S1.280.04 — whom «وأمهم ماوية» covers is not stated; reading taken: Māwiyah is named only as Kaʿb's mother (1:278).
