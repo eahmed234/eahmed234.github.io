@@ -2730,3 +2730,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S1.69.01 — the matn prints «محمد بن عمر العدني», the editors' note 4 gives Muḥammad b. Yaḥyā b. Abī ʿUmar; reading taken: as printed, "Muḥammad b. ʿUmar al-ʿAdanī"
 ## al-Dhahabī
 - 2026-12-24 · ledger · B18.500.01 — al-Bidāyah prints «محمد بن عثمان الذهبي», *Subul* 1:74 n. 4 «محمد بن أحمد بن عثمان»; reading taken: the B entry keeps the print; the fuller name rests on S1.74.01
+- 2026-12-24 · verify · S5.183.16 — «لم يغير ذلك للصحيح» (apparently «لم يعز»); reading taken: al-Dhahabī had not ascribed it to the *Ṣaḥīḥ*
+- 2026-12-24 · verify · I 1:128–129 — these pages are the editors' modern introduction, but `ledger/I 1.123b Ibn Ḥajar al-ʿAsqalānī.md` marks them (I1.128.06–I1.129.04 and possibly others) as matn; reading taken: this note cites Ibn Ḥajar's own preface at 1:154; the Ibn Ḥajar ledger and note are unchanged and need a tier check
