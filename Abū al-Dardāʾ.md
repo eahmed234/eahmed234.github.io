@@ -61,7 +61,7 @@ Abū al-Dardāʾ narrated from the Prophet ﷺ and from Zayd b. Thābit, [[ʿĀ�
 
 When ʿAlqamah came to al-Shām from al-Kūfah, Abū al-Dardāʾ asked him whether the people of al-Kūfah did not have among them the keeper of the secret that no one else knew, meaning [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]], and the one whom Allāh had protected from Satan by the tongue of His Prophet ﷺ, meaning [[ʿAmmār b. Yāsir|ʿAmmār]] ﵄.[^bukh3743] When news of the death of [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ reached him, he said: "He has left none like him after him."[^i4.200] Of Muʿāwiyah he said that he had seen no one after the Messenger of Allāh ﷺ whose prayer was more like his than that of "this commander of yours".[^s11.390]
 
-After the killing of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, Abū al-Dardāʾ was among the Companions with Muʿāwiyah who urged the people to demand retribution for his blood from those who had killed him.[^b10.425]
+Abū al-Dardāʾ is also named among the Companions with Muʿāwiyah who, after the killing of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, urged the people to demand retribution for his blood from those who had killed him.[^b10.425] That he was still alive then is disputed: the soundest view among the scholars of ḥadīth is that he died in ʿUthmān's caliphate.[^i4.622]
 
 ## Disputed points
 
