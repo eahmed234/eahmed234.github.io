@@ -1924,3 +1924,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sahl b. Ḥunayf
 - 2026-12-23 · ledger · I3.165.04 — *al-Iṣābah* prints «روى له ابناه» where «روى عنه» is expected; reading taken: his two sons and the others named narrated from him
 - 2026-12-23 · ledger · I3.166.05 — the speaker of «نبلوا سهلا فإنه سهل» is not named («فيقول»); reading taken: no speaker named
+- 2026-12-23 · ledger · I5.10.01 — *al-Iṣābah* prints «وأنه أميمة» in the entry on ʿAbdullāh b. Sahl; reading taken: "his mother was Umaymah"
+- 2026-12-23 · ledger · B10.474.01 — Ibn Kathīr lists Sahl among those present at al-Jamal, but at 10:669 says Sahl missed it as ʿAlī's deputy over Madīnah; reading taken: both reported as they stand
+- 2026-12-23 · ledger · B10.678.01 — the expulsion from Fāris stands under year 39, after the year 38 given for Sahl's death (cf. B10.668.01); reading taken: the event stated without a year
+- 2026-12-23 · ledger · S12.167.03 — the washing story is one composite account from several chains; reading taken: speakers named only where the page names them
