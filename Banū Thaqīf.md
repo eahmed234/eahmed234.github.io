@@ -15,7 +15,7 @@ tags:
   - 9-ah
   - unverified
 territory: "[[al-Ṭāʾif]]"
-lineage: "Thaqīf (Qasiyy) b. Munabbih b. Bakr b. Hawāzin b. Manṣūr, of Qays ʿAylān"
+lineage: "Thaqīf (Qasiyy) b. Munabbih b. Bakr b. Hawāzin b. Manṣūr, of Qays ʿAylān; it is also reported that Abū Righāl, of Thamūd, was their father"
 chieftains:
   - "ʿAbd Yālīl, Masʿūd and Ḥabīb, sons of ʿAmr b. ʿUmayr"
   - "ʿUrwah b. Masʿūd"
@@ -40,7 +40,7 @@ Banū Thaqīf were a tribe of [[al-Ṭāʾif]]. They rejected the Prophet ﷺ wh
 
 ## Lineage and home
 
-Thaqīf, whose name was Qasiyy, was the son of Munabbih b. Bakr b. Hawāzin b. Manṣūr b. ʿIkrimah b. Khaṣafah b. Qays ʿAylān, so that the tribe was of the stock of [[Banū Hawāzin|Hawāzin]].[^s5.351] Banū Ghiyarah were one of their clans.[^s5.366] The tribe also had two parts known as the Aḥlāf and Banū Mālik.[^s6.296] At al-Ṭāʾif they venerated a house called [[al-Lāt]], somewhat as the Kaʿbah is venerated.[^s1.217]
+Thaqīf, whose name was Qasiyy, was the son of Munabbih b. Bakr b. Hawāzin b. Manṣūr b. ʿIkrimah b. Khaṣafah b. Qays ʿAylān, so that the tribe was of the stock of [[Banū Hawāzin|Hawāzin]].[^s5.351] It is also reported that the Prophet ﷺ, on the way to al-Ṭāʾif, passed a grave and said, "This is the grave of Abū Righāl, who is the father of Thaqīf and was of Thamūd."[^s5.383] Banū Ghiyarah were one of their clans.[^s5.366] At al-Ṭāʾif they venerated a house called [[al-Lāt]], somewhat as the Kaʿbah is venerated.[^s1.217]
 
 ## Before Islam
 

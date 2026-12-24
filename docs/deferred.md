@@ -2823,3 +2823,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū Thaqīf
 - 2026-12-24 · ledger · M1795.05 — the editors of Muslim place the day of al-ʿAqabah at Minā, while *Subul* gives the same report in its chapter on the journey to al-Ṭāʾif; reading taken: the report is entered as it stands, which names neither al-Ṭāʾif nor Thaqīf, and the editors' view separately as taḥqīq
+- 2026-12-24 · fix · S 5:383 — ledger has no entry for the report «هذا قبر أبي رغال، وهو أبو ثقيف، وكان من ثمود», which differs from the Hawāzin descent (S 5:351); reading taken: the note gives both, the report as "It is also reported", unreconciled, no narrator named
