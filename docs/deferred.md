@@ -2470,3 +2470,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Barāʾ b. ʿĀzib
 - 2026-12-24 · ledger · I1.412.09 — the names «أبو جحيفة، وعبد الله بن يزيد الخطميّ…» run on with no words joining them to «وقد روى عن النبي…» (apparently «وعنه» dropped); reading taken: the entry gives the names as printed and does not say they narrated from him
+## Sawād b. Ghaziyyah
+- 2026-12-24 · ledger · I3.181.07 — «كان يتخطى بعرجون» may be a misprint; reading taken: the verb is not rendered, only that the Prophet ﷺ struck Sawād with a date-bunch stalk
+- 2026-12-24 · ledger · I3.181.09 — «سوادة بن عمر» against «سوادة بن عمرو» in the same entry; reading taken: printed form kept, and the report is not applied to Sawād b. Ghaziyyah
