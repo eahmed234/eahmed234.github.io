@@ -50,7 +50,7 @@ His *kunyah* was Abū Shams. He was called *Qamar al-Baṭḥāʾ*, "the moon of
 
 A poet meant him in the line «كانت قريش بيضة فتفلقت ... فالمح خالصه لعبد مناف», "Quraysh were an egg that split open, and the pure yolk of it belongs to ʿAbd Manāf." The Prophet ﷺ once heard a girl recite the line with "ʿAbd al-Dār" at its end. He asked [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ whether that was what the poet had said; Abū Bakr answered that the poet had said "ʿAbd Manāf", and the Prophet ﷺ said, "Just so."[^s1.272]
 
-Quṣayy divided his honours among his sons. He gave ʿAbd Manāf the *siqāyah* (giving the pilgrims drink) and the *nadwah* (council), "and in him were prophethood and wealth"; to ʿAbd al-Dār he gave the *ḥijābah* (keeping of the Kaʿbah) and the *liwāʾ* (war banner), and to ʿAbd al-ʿUzzā the *rifādah* (feeding the pilgrims) and hospitality in the days of [[Minā]].[^s1.275][^s1.276]
+Quṣayy divided his honours among his sons. He gave ʿAbd Manāf the *siqāyah* (giving the pilgrims drink) and the *nadwah* (council), "and in him were prophethood and wealth"; to ʿAbd al-Dār he gave the *ḥijābah* (doorkeeping) and the *liwāʾ* (war banner), and to ʿAbd al-ʿUzzā the *rifādah* (feeding the pilgrims) and hospitality in the days of [[Minā]].[^s1.276]
 
 It is claimed that a writing was found on a stone in which al-Mughīrah enjoined on Quraysh the fear of Allāh and the keeping of the ties of kinship.[^s1.272]
 
@@ -60,7 +60,7 @@ It is claimed that a writing was found on a stone in which al-Mughīrah enjoined
 
 It is said that Hāshim and ʿAbd Shams were twins, with a finger of one stuck to the forehead of the other; when it was drawn away blood flowed, and it was said that there would be blood between them.[^s1.271]
 
-Hāshim, ʿAbd Shams, al-Muṭṭalib and Nawfal obtained pacts of safe passage for the trade of Quraysh in different lands; they were called *al-Mujīzūn*, and all became chiefs.[^s1.269] After ʿAbd Manāf, Hāshim took charge of what had been his, the *siqāyah* and the *rifādah*. Umayyah b. ʿAbd Shams envied him for it, and their contest of honour was the first enmity between [[Banū Hāshim]] and Umayyah.[^s1.271]
+Hāshim, ʿAbd Shams, al-Muṭṭalib and Nawfal obtained pacts of safe passage for the trade of Quraysh in different lands; they were called *al-Mujīzūn*, and all became chiefs.[^s1.269] After ʿAbd Manāf, Hāshim took charge of what had been his, the *siqāyah* and the *rifādah*,[^s1.271] though in the account of Quṣayy's division of his honours the *rifādah* went to ʿAbd al-ʿUzzā.[^s1.276] When Hāshim took charge, Umayyah b. ʿAbd Shams envied him, and their contest of honour was the first enmity between [[Banū Hāshim]] and Umayyah.[^s1.271]
 
 ## Descendants in the Prophet's ﷺ time
 
@@ -77,7 +77,6 @@ Jubayr b. Muṭʿim and [[ʿUthmān b. ʿAffān]] ﵁ went to the Prophet ﷺ an
 [^s1.269]: *Subul al-Hudā*, 1:269.
 [^s1.271]: *Subul al-Hudā*, 1:271; the meaning of *al-ināfah* is from al-Mufaḍḍal, and that Abū ʿAmr left no descendants from Ibn Qutaybah.
 [^s1.272]: *Subul al-Hudā*, 1:272; the report of the girl reciting the verse is al-Balādhurī's, from Zayd b. Aslam.
-[^s1.275]: *Subul al-Hudā*, 1:275.
 [^s1.276]: *Subul al-Hudā*, 1:276.
 [^bukh2753]: *Ṣaḥīḥ al-Bukhārī*, no. 2753.
 [^bukh3140]: *Ṣaḥīḥ al-Bukhārī*, no. 3140; the parentage of the four brothers there is from Ibn Isḥāq.
