@@ -500,6 +500,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I8.99.04–05 — where al-Zubayr b. Bakkār's words end is unclear; reading taken: the order of her marriages is given as Ibn ʿAbd al-Barr's
 - 2026-12-15 · verify · I8.103.09 — who says «فقال: فذكرت له يوما» is not named; reading taken: "He is also reported to have said", no hearer named
 - 2026-12-15 · verify · I8.99.06 — which view «القول الأخير» that al-Zubayr also relates from some people refers to is open; reading taken: the clause is left out of the note
+- 2026-12-24 · ledger · S11.155.09 — «فاستعلى الغنم فكان يرعى الإبل … فأكريا أخت خديجة» is terse; reading taken: he moved from sheep to camels, and he and a partner hired out to Khadījah's sister
+- 2026-12-24 · ledger · S11.156.03 — «يرغب أن يزوجه» seems to lack «عن»; reading taken: her father was averse to the marriage, as the sequel shows
+- 2026-12-24 · ledger · S11.156.11 — «كيسا» may be a slip for «كبشا»; reading taken: as printed, a purse
+- 2026-12-24 · ledger · S11.156.15 — the narrator «بريك» is probably a misprint; reading taken: kept as printed, not to be named in the note
+- 2026-12-24 · ledger · S11.156.16 — «قتادة بن زعامة» is probably «دعامة»; reading taken: kept as printed, "Qatādah" alone in a note
+- 2026-12-24 · ledger · S11.157.05 — whose words follow the second «قال» is open; reading taken: no speaker named
+- 2026-12-24 · ledger · S11.158.03 — «عبد الرحمن بن جعفر» may be a misprint; reading taken: kept as printed
+- 2026-12-24 · ledger · S11.159.11 — «هند بن هند» follows «هند بن أبي هالة», so which Hind the account concerns is open; reading taken: kept as printed
+- 2026-12-24 · ledger · S11.161.03 — the clause on preferring a group over a group is garbled; reading taken: left out of the English
+- 2026-12-24 · ledger · S11.161.13 — Abū Dāwūd's question names Fāṭimah but the answer compares ʿĀʾishah; reading taken: rendered as printed
+- 2026-12-24 · ledger · S11.162.02 — whom «أمها» and «تفضيلها» refer to in 11:161–162; reading taken: Fāṭimah and Khadījah, as the summary at S11.162.14 has it
 
 ## Ḥafṣah bint ʿUmar
 
