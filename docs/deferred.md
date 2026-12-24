@@ -2978,6 +2978,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S 4:373, S 5:7 — 4:373 has «بنو سعنة: أسد وأسيد وثعلبة» leaving Banū Qurayẓah to join the Prophet ﷺ at the breach; 5:7 has Thaʿlabah and Asīd sons of Saʿyah with Asad b. ʿUbayd, of Hudhayl, accepting Islam on the eve of the surrender; reading taken: the note gives 5:7 only
 - 2026-12-24 · verify · S5.11.51 — the page does not show whether Ibn ʿĀʾidh's ḥadīth of Jābir still runs where Saʿd gives the homes to the Muhājirūn; reading taken: "a further account", no speaker named
 - 2026-12-24 · fix · S 5:23 — ledger has no entry for the gloss «هدل» (5:7 prints «هذيل»); reading taken: Hadl, footnoted to 5:7 and 5:23
+- 2026-12-24 · fix · S 4:373, S 5:7 — the blind audit reads 4:373 «بنو سعنة: أسد وأسيد وثعلبة» (of Banū Qurayẓah, at the breach) as a rival account of the three men of 5:7; the print «سعنة» leaves the identification unsettled; reading taken: 5:7's account is now given as "According to one account"
 ## Banū ʿĀmir b. Luʾayy
 - 2026-12-24 · rewrite · S2.377.13, S 5:397 — Hishām b. ʿAmr and Ḥuwayṭib are called «العامري» without "b. Luʾayy" on the page; reading taken: both counted as of this clan
 - 2026-12-24 · verify · S 5:398 — «سهل بن عمرو … وأخوه سهيل بن عمرو، أعطاه مائة» has a singular pronoun, so it is unclear whether Sahl too received a hundred; reading taken: Sahl "is named with him among the recipients", no amount given for him
