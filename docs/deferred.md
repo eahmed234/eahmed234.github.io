@@ -451,6 +451,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿĀʾishah bint Abī Bakr
 
+- 2026-12-24 · ledger · K4142.11 — «كان علي مسلما في شأنها» is unvowelled; reading taken: ʿAlī had kept clear of it in her case
 - 2026-12-15 · ledger · I8.232.10 — «حتى أسألها منهم فاستلبثها» looks misprinted; reading taken: "until I ask for her from them", the last word left as *istalbathahā*
 - 2026-12-15 · ledger · I8.232.11 — «عن الأسود، قالت» has no «عن عائشة»; reading taken: the first-person words are ʿĀʾishah's
 - 2026-12-15 · ledger · I8.234.05 — «سفيان بن سعد» may be a misprint; reading taken: name as printed
