@@ -2797,3 +2797,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S 1:254ff — the verify pass read on to 1:253 (the testing of the people of the interval); reading taken: the note reports the first approach with that testing, and not the further approaches
 - 2026-12-24 · verify · S1.249.02 — the *tatimmah* on Abū Ṭālib's punishment may be the Shaykh's words or al-Ṣāliḥī's; reading taken: "It is also argued", no speaker named
 - 2026-12-24 · verify · S1.253.02 — whether «ولا شك أن الظن بهما» is al-Ṣāliḥī's own or continues a quotation is not clear; reading taken: "It is also said", no speaker named
+
+## Banū Qaynuqāʿ
+
+- 2026-12-24 · rewrite · S4.172.34 — Ibn Isḥāq lists the expedition after al-Furuʿ, giving no date for it there, against the mid-Shawwāl of year 2 on 4:179 and 4:181; reading taken: the order reported in Disputes, the tag 2-ah kept
