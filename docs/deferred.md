@@ -2087,3 +2087,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · rewrite · I1.682.04, S11.350.02 — the second nisbah is printed «اللهي» in *al-Iṣābah* and «أحد بني المهلب» (vocalised «بفتح الميم وسكون الهاء») in *Subul*; either may be a misprint; reading taken: "al-Lihī" as printed in *al-Iṣābah*, the *Subul* affiliation left out
 - 2026-12-24 · rewrite · I1.682.02 — no page dates al-Ḥārith's death; the year 8 is that of the expedition sent afterwards; reading taken: no death date and no `8-ah` tag
+
+## Abū Laylā al-Māzinī
+
+- 2026-12-24 · rewrite · B10.207.01, I4.298.02, S5.439.20 — al-Bidāyah says he stayed behind from Tabūk; Ibn Ḥibbān (in al-Iṣābah) has him at Uḥud, al-Khandaq «وما بعدها»; Subul has Yāmīn give him a camel and dates without saying he went; reading taken: the exception reported as Ibn Kathīr's, Tabūk left out of `battles`

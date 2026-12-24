@@ -46,7 +46,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 323; vol. 5, p. 439)
 ## 3. Altruism for the Weepers at Ghazwat Tabūk
 - During the preparations for **[[Ghazwat Tabūk]]** (*Jaysh al-ʿUsrah*), the *Bakkāʾūn* (the Weepers mentioned in Qurʾān 9:92) approached the Prophet ﷺ seeking mounts to ride to the northern frontier, but none could be found (*Subul al-Hudā*, 5:439).
 - When they turned away with eyes overflowing with tears, Yāmīn met **Abū Laylā ʿAbd al-Raḥmān b. Kaʿb** and **ʿAbdullāh b. Mughaffal** ﵃ weeping.
-- When they told him they could find neither mounts nor provisions to join the Messenger of Allāh ﷺ, Yāmīn immediately provided them with a water-bearing camel (*nāḍiḥ*) and provisioned each of them with two *ṣāʿ*s of dates, enabling them to join the march to Tabūk (*Subul al-Hudā*, 5:439; *al-Iṣābah*, 6:502).
+- When they told him they could find neither mounts nor provisions to join the Messenger of Allāh ﷺ, Yāmīn immediately provided them with a water-bearing camel (*nāḍiḥ*) and provisioned each of them with two *ṣāʿ*s of dates (*Subul al-Hudā*, 5:439; *al-Iṣābah*, 6:502).
 
 ## 4. References
 1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, p. 323 (*Ghazwat Banī al-Naḍīr*); vol. 5, p. 439 (*Ghazwat Tabūk*).

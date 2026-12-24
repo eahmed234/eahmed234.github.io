@@ -1,12 +1,11 @@
 ---
 title: Abū Laylā al-Māzinī
-arabic: أبو ليلى عبد الرحمن بن كعب المازني
+arabic: أبو ليلى المازني
 type: person
 tags:
   - person
   - sahabi
   - ansari
-  - khazraj
   - bakkaun
   - unverified
 aliases:
@@ -15,53 +14,59 @@ aliases:
   - Abu Layla al-Mazini
   - أبو ليلى
 kunya: Abū Laylā
-tribe: al-Khazraj
+name: ʿAbd al-Raḥmān b. Kaʿb
+nisbah: al-Māzinī
 clan: Banū Māzin b. al-Najjār
+siblings:
+  - "[[Nusaybah bint Kaʿb]]"
+  - ʿAbdullāh b. Kaʿb
 battles:
   - "[[Ghazwat Uḥud]]"
   - "[[Ghazwat Banī al-Naḍīr]]"
   - "[[Ghazwat al-Khandaq]]"
-  - "[[Ghazwat Tabūk]]"
-death: Late in the Caliphate of ʿUmar b. al-Khaṭṭāb
-primary_source: "*al-Iṣābah*, 4:297–298 (no. 5205); 8:441 (no. 12182); *Subul al-Hudā*, 4:323; 5:438–439"
+death: Late in the caliphate of ʿUmar
+primary_source: "*al-Iṣābah*, 4:297–298 (no. 5205)"
 ---
 
-# Abū Laylā al-Māzinī (أبو ليلى عبد الرحمن بن كعب المازني) ﵁
-*Hero of Banū Māzin b. al-Najjār, Officer of the Palms at Banū al-Naḍīr, and Weeper of Tabūk*
+# Abū Laylā al-Māzinī (أبو ليلى المازني) ﵁
+*Companion of the Anṣār, set over the cutting of the palms of Banū al-Naḍīr, and one of the weepers of Tabūk*
 
-## 1. Lineage & Family Network
-**Abū Laylā al-Māzinī** was a distinguished Companion from the Anṣār whose personal name was **ʿAbd al-Raḥmān b. Kaʿb** (*al-Iṣābah*, 4:297).
+**Abū Laylā al-Māzinī**, ʿAbd al-Raḥmān b. Kaʿb, was a Companion from the [[al-Anṣār|Anṣār]]. The Prophet ﷺ put him in charge, with [[ʿAbdullāh b. Salām]] ﵁, of cutting the palms of [[Banū al-Naḍīr]], and he was one of those who wept when there were no mounts to carry them to [[Ghazwat Tabūk|Tabūk]].[^i4.298][^s5.438]
 
-His full lineage is **ʿAbd al-Raḥmān b. Kaʿb b. ʿAmr b. ʿAwf b. Mabdhūl b. ʿAmr b. Ghanm b. Māzin b. al-Najjār al-Anṣārī al-Khazrajī al-Māzinī** (*al-Iṣābah*, 4:297).
+## Lineage and family
 
-### Prominent Kinship Network
-Abū Laylā was member of one of the most celebrated and devout households of the Anṣār:
-- **Brother of Nusaybah bint Kaʿb**: He was the full brother of the celebrated heroine of Uḥud and al-ʿAqabah, **[[Nusaybah bint Kaʿb]]** (Umm ʿUmārah) ﵂ (*al-Iṣābah*, 4:298; 8:441).
-- **Brother of ʿAbdullāh b. Kaʿb**: His brother **ʿAbdullāh b. Kaʿb** was a veteran of Badr who was appointed by the Messenger of Allāh ﷺ to oversee the collection and custody of the spoils of Badr (*al-Iṣābah*, 4:187, 298).
-- **Father of ʿAbd al-Raḥmān b. Abī Laylā**: He was the father of the eminent early Kufan jurist and elder Tābiʿī, ʿAbd al-Raḥmān b. Abī Laylā al-Anṣārī (*al-Iṣābah*, 4:298).
+He was ʿAbd al-Raḥmān b. Kaʿb b. ʿAmr b. ʿAwf b. Mabdhūl b. ʿAmr al-Anṣārī al-Māzinī.[^i4.297] His sister was [[Nusaybah bint Kaʿb]] (Umm ʿUmārah) ﵂, of Banū Māzin b. al-Najjār.[^i8.441] His brother ʿAbdullāh b. Kaʿb[^i4.298] was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i8.441]
 
-## 2. Key Sīrah Milestones & Military Service
-According to Ibn Ḥibbān and other classical authorities, Abū Laylā participated in **[[Ghazwat Uḥud]]**, **[[Ghazwat al-Khandaq]]**, and all subsequent campaigns alongside the Prophet ﷺ (*al-Iṣābah*, 4:298).
+## The palms of Banū al-Naḍīr
 
-### The Cutting of the Date-Palms of Banū al-Naḍīr
-During **[[Ghazwat Banī al-Naḍīr]]**, the Messenger of Allāh ﷺ issued orders to fell the adversary's date-palms at al-Buwayrah to break their intransigence and induce surrender (*Subul al-Hudā*, 4:323). The Prophet ﷺ commissioned two trusted companions to oversee this operation: **Abū Laylā al-Māzinī** and **[[ʿAbdullāh b. Salām]]** ﵄ (*al-Iṣābah*, 4:298; *Subul al-Hudā*, 4:323).
+During the [[Ghazwat Banī al-Naḍīr|campaign against Banū al-Naḍīr]], the Messenger of Allāh ﷺ ordered their palms to be cut and appointed Abū Laylā and ʿAbdullāh b. Salām to the task. Abū Laylā cut the *ʿajwah* palms and ʿAbdullāh the *lūn*, and they were spoken to about this. Abū Laylā answered that the loss of the *ʿajwah* was more grievous to the enemy; ʿAbdullāh said that he had known Allāh would give the Prophet ﷺ their property as booty.[^s4.323] Concerning the burning and cutting of these palms came down the verse of [[Sūrat al-Ḥashr]]: "What you cut of palm trees or left standing on their roots, it was by Allāh's leave" (59:5).[^bukh4031]
 
-The two companions adopted contrasting, thoughtful approaches rooted in sincere conviction:
-- Abū Laylā selectively cut down the premium, cherished *ʿajwah* palms in order to afflict the belligerents with profound distress and humiliation (*Subul al-Hudā*, 4:323).
-- ʿAbdullāh b. Salām selectively cut down the lower grade *lawn* palms, explaining that he knew Allāh would ultimately grant the finest orchards to the Muslims as war booty (*Subul al-Hudā*, 4:323).
+## Tabūk
 
-When Jewish leaders protested and some Muslims wondered whether felling trees constituted corruption, Allāh revealed divine vindication in **[[Sūrat al-Ḥashr]]** (59:5), approving both actions as undertaken by divine decree to disgrace the transgressors (*Subul al-Hudā*, 4:323).
+Abū Laylā was one of the weepers (*al-bakkāʾūn*),[^i4.298] poor men who came to the Prophet ﷺ asking for mounts for the expedition of Tabūk. He told them that he had nothing to carry them on, and they turned back with their eyes overflowing with tears. They were seven; their names are disputed, but Abū Laylā's is among those agreed upon.[^s5.438] Concerning the weepers came down the words «تولوا وأعينهم تفيض من الدمع حزنا», "they turned back, their eyes overflowing with tears in grief" ([[Sūrat al-Tawbah]] 9:92).[^i4.298]
 
-### One of the Weepers (*al-Bakkāʾūn*) at Tabūk
-When the Messenger of Allāh ﷺ prepared the expedition of **[[Ghazwat Tabūk]]** during extreme summer heat and economic hardship (*Jaysh al-ʿUsrah*), several impoverished believers approached the Prophet ﷺ pleading for mounts so they could join the campaign (*Subul al-Hudā*, 5:438). 
+As they left, [[Yāmīn b. ʿUmayr|Yāmīn b. ʿAmr]] al-Naḍrī met Abū Laylā and ʿAbdullāh b. Mughaffal, both weeping, and asked them why. They said that the Messenger of Allāh ﷺ had nothing to carry them on, that they had nothing to sustain them on the march, and that they hated to miss a campaign with him. He gave them a camel of his used for carrying water, and two *ṣāʿ*s of dates each.[^s5.439]
 
-Because no spare mounts remained, the Prophet ﷺ informed them that he could find nothing upon which to carry them. In their sorrow at missing the expedition, tears streamed from their eyes. Allāh immortalized their devotion in the Qurʾān:
-> «وَلَا عَلَى الَّذِينَ إِذَا مَا أَتَوْكَ لِتَحْمِلَهُمْ قُلْتَ لَا أَجِدُ مَا أَحْمِلُكُمْ عَلَيْهِ تَوَلَّوْا وَأَعْيُنُهُمْ تَفِيضُ مِنَ الدَّمْعِ حَزَنًا أَلَّا يَجِدُوا مَا يُنْفِقُونَ»
-> *"Nor [is there blame] upon those who, when they came to you that you might give them mounts, you said: 'I find nothing upon which to carry you.' They turned back while their eyes overflowed with tears out of grief that they could not find wherewithal to spend."* (*al-Iṣābah*, 4:298; *Subul al-Hudā*, 5:438).
+## Campaigns
 
-The consensus of classical commentators and historians—including Ibn Isḥāq, Ibn Saʿd, and al-Kalbī from Ibn ʿAbbās—identifies **Abū Laylā ʿAbd al-Raḥmān b. Kaʿb** as one of this elite group of weeping Companions (*al-Iṣābah*, 4:298; *Subul al-Hudā*, 5:438).
+Abū Laylā was present at [[Ghazwat Uḥud|Uḥud]], [[Ghazwat al-Khandaq|al-Khandaq]] and the campaigns that followed.[^i4.298] [[Ibn Kathīr]] excepts [[Tabūk]], saying that he stayed behind from it, excused by his poverty.[^b10.207]
 
-As Abū Laylā and his companion ʿAbdullāh b. Mughaffal departed weeping, they met **[[Yāmīn b. ʿUmayr]]** al-Naḍrī ﵁ (*Subul al-Hudā*, 5:439). When Yāmīn inquired about their grief, they explained their inability to march with the Prophet ﷺ. Moved by their sincerity, Yāmīn provided them with a camel (*nāḍiḥ*) and provisions of two *ṣāʿ* of dates for each, enabling both companions to participate in the blessed campaign (*Subul al-Hudā*, 5:439).
+## Death
 
-## 3. Demise
-Abū Laylā al-Māzinī passed away late in the caliphate of the Commander of the Faithful **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ (*al-Iṣābah*, 4:298).
+He died late in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i4.298]
+
+## References
+
+1. *Ṣaḥīḥ al-Bukhārī*.
+2. *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+3. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
+4. *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr.
+
+[^i4.297]: *al-Iṣābah*, no. 5205 (4:297).
+[^i4.298]: *al-Iṣābah*, no. 5205 (4:298), with Ibn Ḥibbān on his Companionship, campaigns and death; Ibn Isḥāq and al-Kalbī's exegesis name him among the weepers.
+[^i8.441]: *al-Iṣābah*, no. 12182 (8:441), from Ibn Saʿd.
+[^s4.323]: *Subul al-Hudā*, 4:323.
+[^bukh4031]: *Ṣaḥīḥ al-Bukhārī*, no. 4031.
+[^s5.438]: *Subul al-Hudā*, 5:438.
+[^s5.439]: *Subul al-Hudā*, 5:439, from Ibn Isḥāq and al-Wāqidī.
+[^b10.207]: *al-Bidāyah wa-l-Nihāyah*, 10:207.
