@@ -1957,3 +1957,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Zayd b. al-Khaṭṭāb
 - 2026-12-23 · verify · S 12:22 — a report from Ibn Saʿd (bracketed) calls «محمد بن زيد بن الخطاب» ʿUmar's nephew, while I 5:30 names a Muḥammad who is Zayd's grandson and B 9:496 names ʿAbd al-Raḥmān and Asmāʾ among his children; reading taken: no son Muḥammad is listed
+## Umm Ayman
+
+- 2026-12-23 · ledger · I8.359.14 — the text names Sufyān b. ʿUyaynah, the editors' footnote Sufyān b. ʿUqbah; reading taken: as each prints it, the matn entry saying ʿUyaynah
+- 2026-12-23 · ledger · I8.361.04 — the chain «عن ابن أم أيمن، عن أيمن، قالت» looks disordered; reading taken: the chain left unrendered, only the report and the verdict on its chain
+- 2026-12-23 · rewrite · S11.412.01 — her grandfather's father is printed «حصين», against «حصن» at *al-Iṣābah* 8:358; reading taken: Ḥiṣn, from her own entry
+- 2026-12-23 · verify · S11.412.03 — unclear whether al-Ḥāfiẓ's words run on to her death early in ʿUthmān's caliphate and the two women being distinct; reading taken: stated without naming him
+- 2026-12-23 · fix · S 2:120 — ledger has no entry for the other ages given for him at his mother's death; reading taken: six "according to one report", the other figures listed as disputed
