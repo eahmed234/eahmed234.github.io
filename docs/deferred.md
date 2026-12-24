@@ -2372,3 +2372,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · K1352, I4.163.01–03 — Jābir moved his father to a grave of his own after six months, while Mālik's report has him and ʿAmr b. al-Jamūḥ in one grave when the torrent exposed it; reading taken: both reported, not reconciled
 - 2026-12-24 · rewrite · I8.348.02 — al-Shumūs bint ʿAmr b. Ḥarām b. Thaʿlabah is not called ʿAbdullāh's sister on the page; reading taken: not mentioned
 - 2026-12-24 · verify · S4.214.01, S4.226.01–07 — three accounts of who set out to carry the body (Hind; Jābir sent by his sisters; Jābir's paternal aunt); reading taken: all three reported, not reconciled, no one identified with another
+
+## Maslamah b. Mukhallad
+
+- 2026-12-24 · ledger · I6.92.12 — *al-Iṣābah* 6:92 prints «أغروا النساء يلزمن الحجال» (likely a misprint) and «بالسماء» for «بالسماع», and gives his birth in the year of the hijrah as a second "ḥadīth"; reading taken: the first left in Arabic, untranslated, the rest as printed
+- 2026-12-24 · ledger · I6.92.15 — «وهذا قول ابن حبان، وابن البرقي»: unclear how much of the preceding statement it covers; reading taken: the statement just before it, without narrowing further
+- 2026-12-24 · ledger · I6.93.01 — «بعث إلى حنظلة … فقال شيخ»: the opening of Abū Qabīl's report is unclear; reading taken: Ḥanẓalah sent for Abū Qabīl, the old man left unnamed
