@@ -2,7 +2,7 @@
 
 - pages read: K 4317 (*Bukhārī* 5:153), K 4321 with the report of al-Layth that follows it (5:154–155), M 1751 (3:1370–1372) with the editor's notes on it.
 - taḥqīq: M 1751, the editor's notes (opening «ش»-style glosses on «جولة», «قد علا…», «حبل عاتقه», «له عليه بينة», «فله سلبه», «من يشهد لي», «لا يعمد», «صدق») are ledgered as tier `taḥqīq`. The discussion of «لاها الله إذا», of «مخرفا», of «أضيبع» and the cross-references are left out. The report of al-Layth after K 4321 is ledgered under K4321 ids (it is printed on the same page).
-- feeds: Ghazwat Ḥunayn
+- feeds: Ghazwat Ḥunayn, Ḥunayn
 - skipped: K 3051 (the spy of the polytheists on a journey; no mention of Ḥunayn), M 1743 (a supplication on the day of Uḥud/Badr) — see `review/Ghazwat Ḥunayn.sahihayn.md`. Isnāds kept out except where the narrator is named in an entry.
 - unsettled: none.
 
