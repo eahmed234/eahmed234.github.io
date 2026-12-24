@@ -291,7 +291,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Muʿawwidh b. ʿAfrāʾ]] ﵁ — *Of the sons of ʿAfrāʾ; his companion in that strike*
 - [[Muʿādh b. Jabal]] ﵁ — *Master of Halal and Haram, collector of the Qurʾān, envoy to Yemen*
 - [[Abū al-Dardāʾ]] ﵁ — *The Sage of the Ummah (Ḥakīm al-Ummah), collector of the Qurʾān*
-- [[Sahl b. Ḥunayf]] ﵁ — *Badri knight and steadfast archer shielding the Prophet at Uḥud*
+- [[Sahl b. Ḥunayf]] ﵁ — *Badri who stood firm at Uḥud and defended the Prophet with arrows*
 - [[Khārijah b. Zayd]] ﵁ — *Anṣārī of Badr, brother in Islam to Abū Bakr, killed at Uḥud*
 - [[Zayd b. Khārijah]] ﵁ — *Badri veteran of al-Khazraj, narrator of prophetic blessings, and sign of speech after death*
 - [[ʿUtbān b. Mālik]] ﵁ — *Badri Anṣārī, brother-in-faith to ʿUmar b. al-Khaṭṭāb*

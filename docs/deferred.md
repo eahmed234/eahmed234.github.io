@@ -2071,3 +2071,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.375.02 — *Subul* prints the nasab «أبي بن كعب بن المنذر بن قيس», *al-Iṣābah* 1:180 «… كعب بن قيس بن عبيد»; reading taken: each as printed, the note follows *al-Iṣābah*
 - 2026-12-24 · ledger · I6.192.02 — Umm al-Ṭufayl's father al-Ṭufayl b. ʿAmr is printed «السدوسي»; reading taken: as printed (al-Sadūsī)
 - 2026-12-24 · verify · I6.192.02 — whether this al-Ṭufayl b. ʿAmr «السدوسي» is al-Ṭufayl b. ʿAmr al-Dawsī is not said on the page; reading taken: the name in this sentence is not linked to al-Dawsī's note
+## Sahl b. Ḥunayf
+- 2026-12-23 · ledger · I3.165.04 — *al-Iṣābah* prints «روى له ابناه» where «روى عنه» is expected; reading taken: his two sons and the others named narrated from him
+- 2026-12-23 · ledger · I3.166.05 — the speaker of «نبلوا سهلا فإنه سهل» is not named («فيقول»); reading taken: no speaker named
+- 2026-12-23 · ledger · I5.10.01 — *al-Iṣābah* prints «وأنه أميمة» in the entry on ʿAbdullāh b. Sahl; reading taken: "his mother was Umaymah"
+- 2026-12-23 · ledger · B10.474.01 — Ibn Kathīr lists Sahl among those present at al-Jamal, but at 10:669 says Sahl missed it as ʿAlī's deputy over Madīnah; reading taken: both reported as they stand
+- 2026-12-23 · ledger · B10.678.01 — the expulsion from Fāris stands under year 39, after the year 38 given for Sahl's death (cf. B10.668.01); reading taken: the event stated without a year
+- 2026-12-23 · ledger · S12.167.03 — the washing story is one composite account from several chains; reading taken: speakers named only where the page names them
+- 2026-12-23 · verify · S12.168.06 — «يصب الماء عليه من حلقه», apparently for «من خلفه»; reading taken: "from behind"
+- 2026-12-23 · verify · B 10:491 — al-Ḥakam, through Shuʿbah, finds no Badrī at Ṣiffīn but Khuzaymah b. Thābit, with "it is said" for Sahl; reading taken: Sahl at Ṣiffīn as fact, on the Ṣaḥīḥayn; the report not given
+- 2026-12-23 · fix · I 3:166 (I3.166.05) — «فيقول» is active, "and he would say", and the Messenger ﷺ is the nearest one named, but the page does not repeat who speaks; reading taken: "it was said", no speaker named
+- 2026-12-23 · fix · I 3:166 (I3.166.14) — *al-Iṣābah* prints «عبد الله بن مغفل» for the takbīr report, where K 4004 has «ابن معقل»; reading taken: the narrator is not named in the note
