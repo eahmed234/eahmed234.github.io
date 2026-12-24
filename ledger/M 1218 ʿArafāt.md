@@ -7,6 +7,34 @@
 - unsettled: none. The print has «دماؤكم وأموالم» and «بالممعروف»; the English follows the sense and the snippet keeps the print.
 - note: ids shared with `K 171 Ḥajjat al-Wadāʿ.md` carry the same snippets; .76–.78 are new here.
 
+## Further Ṣaḥīḥayn reports (added at verification)
+
+Pages also read and entered: K 45, 1661, 1664; M 1220, 1348.
+
+### K45.01 · matn · plain
+> نزلت فيه على النبي صلى الله عليه وآله وسلم، وهو قائم بعرفة يوم جمعة
+(ʿUmar, of the verse "This day I have perfected for you your religion":) it was revealed to the Prophet ﷺ while he was standing at ʿArafah on a Friday.
+
+### K1661.01 · matn · plain
+> أن ناسا اختلفوا عندها يوم عرفة في صوم النبي صلى الله عليه وآله وسلم
+From Umm al-Faḍl bint al-Ḥārith: some people disagreed in her presence on the day of ʿArafah over whether the Prophet ﷺ was fasting.
+
+### K1661.02 · matn · plain
+> فأرسلت إليه بقدح لبن، وهو واقف على بعيره، فشربه
+So she sent him a cup of milk while he was standing on his camel, and he drank it.
+
+### K1664.01 · matn · plain
+> أضللت بعيرا لي، فذهبت أطلبه يوم عرفة، فرأيت النبي صلى الله عليه وآله وسلم واقفا بعرفة
+Jubayr b. Muṭʿim: I lost a camel of mine and went looking for it on the day of ʿArafah, and I saw the Prophet ﷺ standing at ʿArafah.
+
+### M1220.01 · matn · plain
+> فقلت: والله إن هذا لمن الحمس. فما شأنه ههنا؟ وكانت قريش تعد من الحمس
+(Jubayr:) I said: By Allāh, this man is one of the Ḥums, so what is he doing here? And Quraysh were counted among the Ḥums.
+
+### M1348.01 · matn · plain
+> ما من يوم أكثر من أن يعتق الله فيه عبدا من النار، من يوم عرفة. وإنه ليدنو ثم يباهي بهم الملائكة
+ʿĀʾishah: the Messenger of Allāh ﷺ said: "There is no day on which Allāh frees more servants from the Fire than the day of ʿArafah. He draws near and then boasts of them to the angels."
+
 ## Ṣaḥīḥ Muslim
 
 ### M1218.36 · matn · plain
