@@ -397,6 +397,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.285.10 (11:285) — Ibn ʿAbbās is introduced on al-Naḥl 76 but no comment follows; reading taken: not to be stated as said about ʿUthmān
 - 2026-12-24 · ledger · B10.398.02 (10:398) — «وبه كان يكنى»: that ʿAbdullāh gave him his kunyah; reading taken: as printed
 - 2026-12-24 · ledger · B10.398.04 (10:398) — «وأبان وعمر» is read as two sons, Abān and ʿUmar; reading taken: as printed
+- 2026-12-24 · verify · S11.283.06 (11:283) — «ودفن بالبقيع سنة خمس وثلاثين، وقيل: يوم الأربعاء»: whether Wednesday is the day of burial or of the killing is not marked; reading taken: "Wednesday is also mentioned"
 
 ## ʿAlī b. Abī Ṭālib
 - 2026-12-15 · ledger · I4.464.02 — «ابن عبد المطلب» follows «علي بن أبي طالب الهاشمي» directly, with no Abū Ṭālib between; reading taken: the chain written exactly as printed
