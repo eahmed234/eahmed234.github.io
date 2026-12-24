@@ -28,3 +28,11 @@ Abū Lubābah said: "Do not kill it, for the Messenger of Allāh ﷺ forbade kil
 ### M2233.05 · matn · via
 > أن أبا لبابة بن عبد المنذر الأنصاري - وكان مسكنه بقباء فانتقل إلى المدينة
 Nāfiʿ: Abū Lubābah b. ʿAbd al-Mundhir al-Anṣārī, whose dwelling had been at Qubāʾ and who moved to Madīnah.
+
+### M2233.06 · matn · khilāf
+> مر بي زيد بن الخطاب أو أبو لبابة. وأنا أطاردها
+(Ibn ʿUmar:) Zayd b. al-Khaṭṭāb or Abū Lubābah passed by me while I was chasing it (a house snake).
+
+### M2233.07 · matn · khilāf
+> حتى رآني أبو لبابة ابن عبد المنذر وزيد بن الخطاب
+(In Ṣāliḥ's narration:) until Abū Lubābah b. ʿAbd al-Mundhir and Zayd b. al-Khaṭṭāb saw me.

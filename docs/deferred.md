@@ -1954,3 +1954,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.044.02 — «وكان أبوه أو أخوه سعد بن خارجة أصيبا» (or, with a dual verb); reading taken: as printed, "his father or his brother Saʿd"
 - 2026-12-23 · rewrite · I4.79.09 — whether «مليكة بنت خارجة بن زيد» is a daughter of this man and who «أبوه» is who married her; reading taken: Mulaykah is left out of the note
 - 2026-12-23 · rewrite · S3.363.13 — the nasab is printed «خارجة بن زيد بن الحارث», unlike S 3:215; reading taken: the same man, the pairing cited without that nasab
+
+## Zayd b. al-Khaṭṭāb
+- 2026-12-23 · verify · S 12:22 — a report from Ibn Saʿd (bracketed) calls «محمد بن زيد بن الخطاب» ʿUmar's nephew, while I 5:30 names a Muḥammad who is Zayd's grandson and B 9:496 names ʿAbd al-Raḥmān and Asmāʾ among his children; reading taken: no son Muḥammad is listed
