@@ -9,35 +9,82 @@ type: person
 tags:
   - person
   - sahabi
-  - muhajir
   - khaybar
   - fath_makkah
   - unverified
-clan: Banū Aslam
-role: "Companion of early conversion, veteran of Khaybar, Fatḥ Makkah, and slayer of Ibn Khaṭal"
-primary_source: "*al-Iṣābah* (vol. 6, pp. 341–342, entry 8737; vol. 7, p. 33, entry 9616); [[Subul al-Hudā war-Rashād]] (vol. 5, p. 268)"
+kunya: Abū Barzah
+name: "Naḍlah b. ʿUbayd, according to the sound view (other forms are reported)"
+nisbah: al-Aslamī
+children: al-Mughīrah
+battles:
+  - "[[Ghazwat Khaybar]]"
+  - "[[Fatḥ Makkah]]"
+  - "[[Ghazwat Ḥunayn]]"
+death: "Disputed: 64 or 65 AH, or in the caliphate of Muʿāwiyah"
+death_place: "Disputed: Marw, al-Baṣrah, Khurāsān, or the desert of Sijistān and Harāh"
+role: "Companion and narrator; reported killer of Ibn Khaṭal at the Conquest of Makkah"
+primary_source: "*al-Iṣābah* (6:341–342, no. 8737; 7:33, no. 9616)"
 ---
 
-# Abū Barzah al-Aslamī (أبو برزة الأسلمي) ﵁
-*Naḍlah b. ʿUbayd — The Early Aslamī Veteran, Warrior of Khaybar and Fatḥ Makkah*
+# Abū Barzah al-Aslamī (أبو برزة الأسلمي)
+*The Companion of early Islam who is reported to have killed Ibn Khaṭal at the Conquest*
 
-## 1. Lineage, Name & Early Islam
-- **Identity & Name**: Renowned universally by his kunyah **Abū Barzah**. Biographical authorities identify his proper name as **Naḍlah b. ʿUbayd** on the soundest opinion (*al-Iṣābah*, 6:341, no. 8737; 7:33, no. 9616).
-- **Lineage**: Naḍlah b. ʿUbayd b. al-Ḥārith b. Ḥibāl b. Rabīʿah b. Diʿbil b. Anas b. Judhaymah b. Mālik b. Salāmān b. Aslam al-Aslamī (*al-Iṣābah*, 6:341).
-- **Early Conversion**: Accepted Islam early in the prophetic era (*«وكان إسلامه قديما»*) (*al-Iṣābah*, 6:341).
+Abū Barzah al-Aslamī ﵁ was a Companion, well known by his kunyah, whose Islam was early. He was present at [[Ghazwat Khaybar|Khaybar]], the [[Fatḥ Makkah|Conquest of Makkah]] and [[Ghazwat Ḥunayn|Ḥunayn]], and he is reported to have killed Ibn Khaṭal on the day of the Conquest.[^i6.341][^s5.268] He narrated from the Prophet ﷺ, later settled in al-Baṣrah and campaigned in Khurāsān.[^i6.341][^i6.342]
 
-## 2. Major Campaigns & Historical Achievements
-- **Military Participation**: Witnessed the conquest of **[[Ghazwat Khaybar]]**, the Conquest of Makkah (**[[Fatḥ Makkah]]**), and the Battle of **[[Ghazwat Ḥunayn]]** (*al-Iṣābah*, 6:341).
-- **Execution of Ibn Khaṭal at Fatḥ Makkah**: On the Day of the Conquest, the Prophet ﷺ ordered the execution of the apostate antagonist Ibn Khaṭal. When he was found clinging to the drapes of the Kaʿbah, Abū Barzah was the companion who carried out the order and executed him (*Subul al-Hudā*, 5:268; *al-Iṣābah*, 6:341).
+## Name and lineage
+According to the sound view his name was Naḍlah b. ʿUbayd,[^i7.33] which is also the view of the majority.[^i6.341] Other forms are reported, and are set out under [[#Disputes]]. One report gives his name as ʿAbdullāh b. Naḍlah b. ʿUbayd b. al-Ḥārith b. Ḥibāl b. Rabīʿah b. Diʿbil b. Anas b. Judhaymah b. Mālik b. Salāmān b. Aslam.[^i6.341]
 
-## 3. Post-Prophetic Service & Later Life
-- Following the prophetic era, Abū Barzah resided in Madīnah, later settled in Basra, and participated in campaigns into Khurasan (*al-Iṣābah*, 6:342).
-- Stood firmly for unity during civil dissension and avoided partisan warfare for worldly status (*al-Iṣābah*, 6:342).
-- Transmitted hadith from the Prophet ﷺ and Abū Bakr al-Ṣiddīq; among his narrators were his son al-Mughīrah, Abū ʿUthmān al-Nahdī, and Abū al-ʿĀliyah (*al-Iṣābah*, 6:341).
+## Life with the Prophet ﷺ
+His Islam was early, and he was present at the conquest of [[Khaybar]], the Conquest of Makkah and [[Ḥunayn]].[^i6.341] He himself said that he had gone on six, seven or eight campaigns with the Messenger of Allāh ﷺ and had seen how he made things easy.[^bukh1211]
 
-## 4. Death
-- Passed away in Khurasan (or Basra); dates reported by historians include 64 AH and 65 AH (*al-Iṣābah*, 6:342).
+### Ibn Khaṭal
+On the day of the Conquest the Prophet ﷺ was told that Ibn Khaṭal was clinging to the coverings of the Kaʿbah, and said: "Kill him."[^s5.224] According to a report with a sound chain, though *mursal* (missing the Companion's link), Abū Barzah killed him as he clung there; a supporting report comes from Abū Barzah himself.[^s5.268] Who killed him is disputed (see [[#Disputes]]).
 
-## 5. References
-1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 6, pp. 341–342 (entry 8737); vol. 7, p. 33 (entry 9616).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 268 (*Fatḥ Makkah*).
+## What he narrated
+He narrated from the Prophet ﷺ and from [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. Those who narrated from him include his son al-Mughīrah, Munyah bint ʿUbayd b. Abī Barzah, Abū ʿUthmān al-Nahdī, Abū al-ʿĀliyah, Abū al-Wāziʿ, Abū al-Waḍīʾ, Abū al-Minhāl Sayyār b. Salāmah and al-Azraq b. Qays.[^i6.341]
+
+Asked how the Messenger of Allāh ﷺ performed the prescribed prayers, he described their times: the Prophet ﷺ liked to delay the *ʿishāʾ*, disliked sleep before it and talk after it, and finished the dawn prayer when a man could recognise the one sitting beside him, having recited from sixty to a hundred verses.[^bukh547] He once asked: "Prophet of Allāh, teach me something by which I may benefit," and was told: "Remove what is harmful from the road of the Muslims."[^musl2618]
+
+He also related that on one of his campaigns the Prophet ﷺ missed Julaybīb and had him searched for, and he was found beside seven men whom he had killed;[^musl2472] and that when a man sent to one of the Arab tribes was reviled and beaten, the Prophet ﷺ told him that the people of ʿUmān would not have treated him so.[^musl2544]
+
+He related too that he once found [[Abū Bakr al-Ṣiddīq|Abū Bakr]] angry with a man who had answered him back, and asked leave to strike off the man's head; Abū Bakr told him to sit down, for that was for no one but the Messenger of Allāh ﷺ.[^s12.31]
+
+## Later life
+He had lived in [[al-Madīnah al-Munawwarah|Madīnah]], then settled in al-Baṣrah and campaigned in Khurāsān.[^i6.342] He had a house in al-Baṣrah, went to Khurāsān and stayed in Marw, and then returned to al-Baṣrah.[^i6.342] He was with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ at the fighting against the Khawārij at al-Nahrawān and campaigned in Khurāsān afterwards; it is also said that he was present at Ṣiffīn with him.[^i6.342] [[Abū Bakrah al-Thaqafī|Abū Bakrah]] ﵁, whom the Prophet ﷺ had made his brother, was prayed over by Abū Barzah.[^b11.249]
+
+According to one report, when the head of [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵁ was placed before Yazīd b. Muʿāwiyah and Yazīd tapped at its teeth with a rod, Abū Barzah rebuked him, saying that he had seen the Messenger of Allāh ﷺ kiss the place the rod touched.[^b11.559]
+
+In the discord after Yazīd's death, when Marwān was in al-Shām, [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]] had risen in [[Makkah al-Mukarramah|Makkah]] and the Qurrāʾ (Qurʾān reciters) in al-Baṣrah, he was asked at his house what he thought of it. He said that he was angry with the clans of [[Quraysh]]: Allāh had rescued the Arabs by Islam and by Muḥammad ﷺ, and the one in al-Shām was fighting only for this world.[^bukh7112] His criticism was of Marwān, Ibn al-Zubayr and the Qurrāʾ alike, all of whom he held to be fighting for worldly ends.[^i6.342]
+
+He was also present at the fighting against the Khawārij at al-Ahwāz, in one report with al-Muhallab b. Abī Ṣufrah, while Bishr b. Marwān governed al-Baṣrah for his brother ʿAbd al-Malik.[^i6.342] There he was seen praying on a river bank with the rein of his mount in his hand, following the animal as it pulled. When a man of the Khawārij spoke against him, he answered that he had campaigned with the Messenger of Allāh ﷺ and seen his making things easy, and that going after his mount was better than letting it run home and put him to hardship.[^bukh1211] He added that no one had rebuked him since he parted from the Messenger of Allāh ﷺ.[^bukh6127]
+
+## Death
+Khalīfah said that he died in Khurāsān in 64 AH, after Ibn Ziyād had been put out of al-Baṣrah; another view is that he died in the caliphate of Muʿāwiyah.[^i6.342] It is also said that he lived into the caliphate of ʿAbd al-Malik, which [[al-Bukhārī]] affirmed by counting him among those who died between 60 and 70 AH. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] finds support for this in the statement of Muḥammad b. Qudāmah and others that he died in 65 AH.[^i6.342] According to one report he settled in Marw, died there and was buried in the cemetery of Kalābādh, and his children were in Marw; it is also said that he died in al-Baṣrah, or in the desert of Sijistān and Harāh.[^i6.341]
+
+## Disputes
+**His name.** Besides Naḍlah b. ʿUbayd, he is called Naḍlah b. ʿAbdullāh, Naḍlah b. ʿĀʾidh, ʿAbdullāh b. Naḍlah (which [[al-Wāqidī]] reports his children as saying) and, according to al-Haytham b. ʿAdī, Khālid b. Naḍlah.[^i6.341][^i7.33] In another report he was Naḍlah b. Niyār, and the Prophet ﷺ renamed him ʿAbdullāh, saying: "Niyār is a devil."[^i6.341] Ibn Durayd named Naḍlah b. ʿAbdullāh as the killer of Hilāl b. Khaṭal, and Ibn Ḥajar suggests that perhaps his name was ʿAbdullāh and he was called ʿUbayd.[^i6.341]
+
+**The killing of Ibn Khaṭal.** Ibn Ḥajar judged the report naming Abū Barzah the soundest on the matter, and al-Balādhurī and others affirmed it. The other reports have been taken to mean that several men raced to kill Ibn Khaṭal and Abū Barzah struck him, though another may have shared in it. [[Ibn Hishām]] held that Saʿīd b. Ḥurayth and Abū Barzah killed him together; it is also said that the killer was [[al-Zubayr b. al-ʿAwwām]], or Sharīk b. ʿAbdah al-ʿAjlānī.[^s5.268]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^i6.341]: *al-Iṣābah*, no. 8737 (6:341).
+[^i6.342]: *al-Iṣābah*, no. 8737 (6:342).
+[^i7.33]: *al-Iṣābah*, no. 9616 (7:33).
+[^bukh547]: *Ṣaḥīḥ al-Bukhārī*, no. 547.
+[^bukh1211]: *Ṣaḥīḥ al-Bukhārī*, no. 1211.
+[^bukh6127]: *Ṣaḥīḥ al-Bukhārī*, no. 6127.
+[^bukh7112]: *Ṣaḥīḥ al-Bukhārī*, no. 7112.
+[^musl2472]: *Ṣaḥīḥ Muslim*, no. 2472.
+[^musl2544]: *Ṣaḥīḥ Muslim*, no. 2544.
+[^musl2618]: *Ṣaḥīḥ Muslim*, no. 2618.
+[^s5.224]: *Subul al-Hudā*, 5:224.
+[^s5.268]: *Subul al-Hudā*, 5:268.
+[^s12.31]: *Subul al-Hudā*, 12:31.
+[^b11.249]: *al-Bidāyah*, 11:249.
+[^b11.559]: *al-Bidāyah*, 11:559, from Abū Mikhnaf; a like report from Ibn Abī al-Dunyā.
