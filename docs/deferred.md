@@ -2915,3 +2915,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿArafāt
 - 2026-12-24 · rewrite · S8.470.22 — who «ووهماه» and «وقال» are, on when Umm al-Faḍl's milk was drunk; reading taken: one account places it earlier, corrected to the time of the standing, no speaker named
+
+## Banū Sahm
+- 2026-12-24 · rewrite · S2.461.01 / S2.397.06 — the page does not say that al-Ḥārith b. Qays the mocker is the father of the emigrants «ابن الحارث بن قيس»; reading taken: the two are told apart, neither identified with the other

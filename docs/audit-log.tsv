@@ -470,3 +470,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 05:29	Banū Ḥanīfah	2	72	0	1	1	0	0	passed, fixed
 2026-12-24 05:29	ʿArafāt	1	62	0	0	-	-	-	clean
 2026-12-24 05:29	Sūrat Maryam	1	52	0	0	-	-	-	clean
+2026-12-24 05:30	Banū Sahm	1	104	1	4	5	0	0	fixed, re-audit
+2026-12-24 05:31	Banū Sahm	2	90	0	0	-	-	-	passed
