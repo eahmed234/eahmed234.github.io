@@ -1764,3 +1764,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.106.01 — his wife, the mother of Bishr, is printed «خليسة» in her entry (8:106) and «خليدة» at 8:364; reading taken: each as printed (Khulaysah at 8:106, Khulaydah at 8:364); a note gives Khulaydah only with the 8:364 citation and can note both
 - 2026-12-23 · ledger · S12.053.01 — the sentence on al-Barāʾ's death has no verb; reading taken: he died before the Prophet's ﷺ arrival
 - 2026-12-23 · ledger · S12.160.01 — a report has the Prophet ﷺ visiting al-Barāʾ in illness, against the reports that al-Barāʾ died before he arrived; the editors give al-Haythamī's verdict that a narrator is weak; reading taken: the note leaves the report out or gives it only as al-Ṭabarānī's, with that verdict
+
+## ʿAbdullāh b. Suhayl
+- 2026-12-23 · rewrite · I4.107.03 — age at al-Yamāmah printed «ثمان وثمانون», with «ثلاثون» in one manuscript (n. 5); reading taken: both given, neither preferred, no age in the frontmatter
+- 2026-12-23 · rewrite · I7.59.08–10 — the crossing at Badr and the safe-conduct for Suhayl are told in Abū Jandal's entry, against 4:107 and *Subul* 2:369; reading taken: told of ʿAbdullāh, with the other attribution reported
