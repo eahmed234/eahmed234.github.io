@@ -420,6 +420,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I3.431.13 — «فقال: حس حس، فقال: لو قلت بسم الله…» names no speaker; reading taken: no speaker named in the English
 - 2026-12-15 · ledger · I3.432.01 — «قال: تفرد به هشيم» names no speaker; reading taken: "he said", unidentified
 - 2026-12-15 · ledger · I3.432.10 — death month given as Jumādā al-Ūlā (unattributed) and, from Ibn Saʿd, Thursday ten nights into Jumādā al-Ākhirah; reading taken: both reported as two views, no date or year tag asserted beyond the page
+- 2026-12-24 · ledger · S11.308.05 — «وأمهم إبان بنت عتبة» (likely Umm Abān); reading taken: "Ibān", as printed
+- 2026-12-24 · ledger · S11.308.07 — «وأسلم أخواه عثمان وعبد الرحمن» follows the list of children; reading taken: Ṭalḥah's two brothers
+- 2026-12-24 · ledger · S11.309.02 — «ضعفاء بني تميم» (likely Taym); reading taken: "Banū Tamīm", as printed
+- 2026-12-24 · ledger · S11.309.03 — «وسماه أيضا طلحة الطلحات» restates no namer, and 11:311 gives that name to al-Khuzāʿī; reading taken: "he also named him", namer not stated
+- 2026-12-24 · ledger · S11.311.05 — the reburial sentence («قد رأى … يشكو إليها الغلاوة») looks corrupt; reading taken: seen in a dream complaining, taken out fresh and reburied, dreamer and complaint not stated
+- 2026-12-24 · rewrite · S11.311.03 — whether Marwān's acknowledgement stands under the preceding «وقيل» is not marked; reading taken: "It is also reported that Marwān acknowledged having shot him"
+- 2026-12-24 · verify · S11.309.11 — the second mention in the report is printed «طلحة بن عبد الله»; reading taken: Ṭalḥah b. ʿUbaydillāh, the man it names at its start
+- 2026-12-24 · fix · S 3:266 — ledger has no entry for «فبصر برسول الله … وأصحابه مبيضين», which gives the referent of the gloss in S3.269.01; reading taken: the Prophet ﷺ and his Companions arrived in the white garments
+- 2026-12-24 · fix · S3.363.08 — «سعد بن أبي زيد [بن عمرو بن نفيل]» may be a misprint; reading taken: "Saʿd b. Abī Zayd", as printed
 
 ## al-Zubayr b. al-ʿAwwām
 

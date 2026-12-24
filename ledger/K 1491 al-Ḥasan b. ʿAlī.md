@@ -2,7 +2,7 @@
 
 - pages read: K 1491 (2:127–128); K 3543–3544 (4:187); K 7100 (9:55–56); M 1069 (2:751); M 2343 (4:1822); M 2404 (4:1870–1871).
 - taḥqīq: none used.
-- feeds: al-Ḥasan b. ʿAlī
+- feeds: Ṭalḥah b. ʿUbaydillāh, al-Ḥasan b. ʿAlī
 - skipped: isnāds; the parts of M 2404 and K 3544 that do not concern al-Ḥasan.
 - unsettled: none.
 
