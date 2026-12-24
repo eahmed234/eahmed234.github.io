@@ -2766,3 +2766,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · B16.574.03 — «أنه أملى عليه نسبه»: the pronouns do not say who dictated the lineage to whom; reading taken: Ibn Khallikān related from Ibn Diḥyah "that he dictated his lineage to him", no names put to the pronouns
 ## al-Ṣāliḥī
 - 2026-12-24 · rewrite · S 1:3–5 — the death year 942 AH, the laqab Shams al-Dīn and al-Shaʿrānī's account come from the editors' introduction, which is not in the source files (1:1–2 missing), and no page read gives them; reading taken: all left out of the note (the hub and «Subul al-Hudā war-Rashād» still give them)
+
+## Āminah bint Wahb
+
+- 2026-12-24 · ledger · S2.120.08 — whether «وكانت أمه قدمت به على أخواله» is still Ibn Saʿd speaking; reading taken: stated without a speaker
+- 2026-12-24 · ledger · S2.124.03 — who «الشيخ» is (not named on 2:120-128); reading taken: "al-Shaykh", unnamed
+- 2026-12-24 · rewrite · S1.395.01 — who «الحافظ» is who suggests a miscarriage; reading taken: "a ḥāfiẓ", unnamed
+- 2026-12-24 · verify · S1.331.17 — whether «وآمنة لم تتزوج قط غير عبد الله» is still al-Wāqidī speaking; reading taken: both marriage statements attributed to al-Wāqidī in the footnote
