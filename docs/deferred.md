@@ -441,6 +441,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.320.06 — the chain prints «يسرة بنت صفوان» and «ابن عم أم كلثوم»; reading taken: as printed
 - 2026-12-24 · ledger · S11.321.11 — the gloss heads «القافلة» but explains «القتب»; reading taken: a gloss of al-qatab
 - 2026-12-24 · rewrite · I8.203.10 — whether «فأعتق عنها» is the Prophet's ﷺ words or the narrative that he did so; reading taken: he asked and was told to do so
+- 2026-12-24 · verify · I3.87.16 — the print has «سعيد بن حبيب» for the speaker of the report on the station of the Companions, and «سعد» and «سعيد» in it are bare; reading taken: the name as printed, in the footnote, and the two left unidentified
 
 ## Saʿd b. Abī Waqqāṣ
 

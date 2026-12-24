@@ -62,11 +62,11 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]], no. 
 
 He was ʿAbd al-Raḥmān b. ʿAwf b. ʿAbd ʿAwf b. ʿAbd al-Ḥārith b. Zuhrah b. Kilāb al-Qurashī al-Zuhrī,[^i4.290] and his lineage meets that of the Prophet ﷺ at Kilāb.[^s11.318] He was born ten years after the Year of the Elephant.[^i4.290]
 
-His mother, [[al-Shifāʾ bint ʿAwf]] ﵂, was also of [[Banū Zuhrah|Zuhrah]].[^i4.290] She was the midwife who attended the birth of the Prophet ﷺ.[^s1.341] She became Muslim and emigrated.[^s11.318] ʿAbd al-Raḥmān asked the Prophet ﷺ whether he should free a slave on her behalf, and was told to do so.[^i8.203] His father was killed in the Jāhiliyyah, and ʿAbd al-Raḥmān said that he had killed the man who killed him.[^s6.202]
+His mother, [[al-Shifāʾ bint ʿAwf]] ﵂, became Muslim and emigrated.[^s11.318] She was also of [[Banū Zuhrah|Zuhrah]],[^i4.290] and she was the midwife who attended the birth of the Prophet ﷺ.[^s1.341] ʿAbd al-Raḥmān asked the Prophet ﷺ whether he should free a slave on her behalf, and was told to do so.[^i8.203] His father was killed in the Jāhiliyyah, and ʿAbd al-Raḥmān said that he had killed the man who killed him.[^s6.202]
 
 ## Islam and emigration
 
-His name had been ʿAbd al-Kaʿbah or ʿAbd ʿAmr, and the Prophet ﷺ changed it.[^i4.291] He became Muslim early, before the Prophet ﷺ entered [[Dār al-Arqam]],[^i4.290] and was one of those who accepted Islam at the hands of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^s11.318]
+His name had been ʿAbd al-Kaʿbah or ʿAbd ʿAmr, and the Prophet ﷺ changed it.[^i4.291] He became Muslim early, before the Prophet ﷺ entered [[Dār al-Arqam]],[^i4.290] and was one of the five who accepted Islam at the hands of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^s11.318]
 
 He was among the first emigrants to [[Abyssinia|al-Ḥabashah]],[^s2.363] among those who returned,[^s2.368] and among those listed in the second emigration.[^s2.403] In the brotherhood made among the [[al-Muhājirūn|Muhājirūn]] before the [[al-Hijrah ilā al-Madīnah|hijrah]], a report from [[Zayd b. Ḥārithah]] ﵁ has the Prophet ﷺ pair him with ʿUthmān.[^s3.363]
 
@@ -88,7 +88,7 @@ He was among those who stood firm with the Prophet ﷺ on the day of [[Ghazwat U
 
 ### Dūmat al-Jandal
 
-In Shaʿbān of 6 AH the Prophet ﷺ gave him command of [[Sariyyat Dūmat al-Jandal|an expedition to Dūmat al-Jandal]].[^s6.93] The Prophet ﷺ undid his turban with his own hand, wound a black one on him with its end hanging between his shoulders, and handed him the banner. He set out with seven hundred men and called the people to Islam for three days. On the third their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], who had been a Christian, accepted Islam with many of his people, and the rest agreed to pay the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]] ﵂ and brought her back with him. She was the mother of his son [[Abū Salamah b. ʿAbd al-Raḥmān|Abū Salamah]].[^s6.94]
+In Shaʿbān of 6 AH the Prophet ﷺ gave him command of [[Sariyyat Dūmat al-Jandal|an expedition to Dūmat al-Jandal]].[^s6.93] The Prophet ﷺ undid his turban with his own hand, wound a black one on him with its end hanging between his shoulders, and had Bilāl ﵁ hand him the banner. He set out with seven hundred men and called the people to Islam for three days. On the third their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], who had been a Christian, accepted Islam with many of his people, and others of them stayed on paying the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]] ﵂ and brought her back with him. She was the mother of his son [[Abū Salamah b. ʿAbd al-Raḥmān|Abū Salamah]].[^s6.94]
 
 ### Al-Ḥudaybiyah and Khaybar
 
@@ -96,13 +96,13 @@ At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he was one of the witnesses to t
 
 ### Banū Jadhīmah and Khālid
 
-When [[Khālid b. al-Walīd]] ﵁ came to the Prophet ﷺ after what he had done to [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah|Banū Jadhīmah]], ʿAbd al-Raḥmān faulted him, saying that he had acted in the way of the Jāhiliyyah within Islam and killed them for his uncle al-Fākih. ʿUmar supported ʿAbd al-Raḥmān. Khālid answered that he had killed them to avenge ʿAbd al-Raḥmān's father. ʿAbd al-Raḥmān denied it: he had killed his father's killer himself, as ʿUthmān then confirmed, and even had he not, Khālid could not kill a Muslim people for a man of the Jāhiliyyah.[^s6.202]
+When [[Khālid b. al-Walīd]] ﵁ came to the Prophet ﷺ after what he had done to [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah|Banū Jadhīmah]], ʿAbd al-Raḥmān faulted him, saying that he had acted in the way of the Jāhiliyyah within Islam and killed them for his uncle al-Fākih. ʿUmar supported ʿAbd al-Raḥmān. Khālid answered that he had killed them to avenge ʿAbd al-Raḥmān's father. ʿAbd al-Raḥmān denied it: he had killed his father's killer himself, as ʿUthmān then confirmed. He asked Khālid whether, even had he not done so, Khālid would kill a Muslim people for his father, a man of the Jāhiliyyah.[^s6.202]
 
 There was a quarrel between the two, in which Khālid reviled him, and the Prophet ﷺ said: "Do not revile any of my Companions, for if one of you spent the like of Uḥud in gold, it would not attain a *mudd* of one of them, nor half of it."[^musl2541] In another report, ʿAbd al-Raḥmān complained of Khālid, and the Prophet ﷺ told Khālid not to hurt a man of the people of Badr.[^s11.342]
 
 ### Tabūk
 
-For [[Ghazwat Tabūk|Tabūk]] he carried two hundred ūqiyyahs to the Prophet ﷺ.[^s5.435] On that expedition the Prophet ﷺ was away with [[al-Mughīrah b. Shuʿbah|al-Mughīrah]] ﵁ at the dawn prayer. The people waited until it grew light and they feared sunrise, then put ʿAbd al-Raḥmān forward to lead them.[^s5.449] The Prophet ﷺ arrived after one rakʿah. ʿAbd al-Raḥmān, sensing him, began to step back, but the Prophet ﷺ signalled to him to continue, and prayed the second rakʿah behind him.[^musl274] Al-Mughīrah wanted to move ʿAbd al-Raḥmān back, but the Prophet ﷺ said: "Leave him."[^musl421] When ʿAbd al-Raḥmān gave the salām, the Prophet ﷺ stood to complete his prayer. This alarmed the Muslims, and when he had finished he told them that they had done well, approving of their having prayed at the proper time.[^musl274]
+For [[Ghazwat Tabūk|Tabūk]] he carried two hundred ūqiyyahs to the Prophet ﷺ.[^s5.435] On that expedition the Prophet ﷺ was away with [[al-Mughīrah b. Shuʿbah|al-Mughīrah]] ﵁ at the dawn prayer. The people waited until it grew light and they feared sunrise, then put ʿAbd al-Raḥmān forward to lead them.[^s5.449] The Prophet ﷺ arrived after one rakʿah. ʿAbd al-Raḥmān, sensing him, began to step back, but the Prophet ﷺ signalled to him to continue, and prayed the second rakʿah behind him.[^musl274] Al-Mughīrah wanted to move ʿAbd al-Raḥmān back, but the Prophet ﷺ said: "Leave him."[^musl421] When ʿAbd al-Raḥmān gave the salām, the Prophet ﷺ stood to complete his prayer. This alarmed the Muslims, and when he had finished he told them that they had done well, approving of their having prayed at the proper time.[^musl274] In another report he then added that no prophet had died without a righteous man of his community first leading him in prayer.[^s5.449]
 
 ### Other events
 
@@ -114,13 +114,13 @@ Most of his wealth came from trade.[^i4.291] Through the Prophet's ﷺ prayer fo
 
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ once heard a noise that shook Madīnah and was told that it was his caravan of seven hundred camels arriving from al-Shām. She said that she had heard the Prophet ﷺ say: "I saw ʿAbd al-Raḥmān b. ʿAwf entering Paradise crawling." When this reached him he came and asked her about it, and on her confirming it he called her to witness that the caravan, with its loads and saddles, was given in the way of Allāh.[^s11.319] In a related report the Prophet ﷺ told him to lend to Allāh so that his feet would be set free, and then sent word that Jibrīl ﵇ had said that he should host the guest, feed the poor, give to whoever asked and begin with his own dependants.[^s11.320]
 
-He freed many slaves, thirty-one of them in a single day;[^s11.318] the figure of thirty is also given.[^i4.291][^s11.319] He once sold a piece of land to ʿUthmān for forty thousand dīnārs and divided the money among Zuhrah, the poor Muslims and the wives of the Prophet ﷺ.[^s11.319] The people of Madīnah depended on him: some he lent money, some he freed of debt, and some he gave gifts.[^s11.319] He could not be told apart from his slaves: he would wear a garment worth five hundred dirhams or more and clothe his servants in the like.[^s11.319]
+He freed many slaves, thirty-one of them in a single day;[^s11.318] the figure of thirty is also given.[^i4.291][^s11.319] He once sold a piece of land to ʿUthmān for forty thousand dīnārs and divided the money among Zuhrah, the poor Muslims and the wives of the Prophet ﷺ.[^s11.319] The people of Madīnah depended on him: to a third of them he lent his wealth, the debts of a third he paid from it, and to a third he made gifts.[^s11.319] He could not be told apart from his slaves: he would wear a garment worth five hundred dirhams or more and clothe his servants in the like.[^s11.319]
 
 ## Merits
 
 The Prophet ﷺ named him among the ten of Quraysh who are in Paradise.[^s11.240] In another report he was with the Prophet ﷺ on [[Ḥirāʾ]] with others of the ten when the mountain moved.[^s9.506] The Prophet ﷺ is reported to have called him trustworthy in heaven and on earth, in a report from ʿAlī whose chain includes Abū Muʿallā al-Jazarī,[^i4.292] and to have said: "Give ʿAbd al-Raḥmān b. ʿAwf in marriage, for he is one of the best of the Muslims."[^s11.320] When a soft-voiced man recited before the Prophet ﷺ and every eye but ʿAbd al-Raḥmān's overflowed, he said: "If ʿAbd al-Raḥmān b. ʿAwf's eyes did not overflow, his heart has overflowed."[^s11.320] He also taught him words to say on entering and leaving the mosque.[^s11.320]
 
-[[Saʿīd b. Zayd]] ﵁ described the ten, ʿAbd al-Raḥmān among them, as standing in front of the Prophet ﷺ in battle and behind him in prayer.[^i3.88]
+The station of Abū Bakr ﵁, ʿUmar ﵁, ʿUthmān ﵁, ʿAlī ﵁, Saʿd, Saʿīd, Ṭalḥah ﵁, al-Zubayr ﵁ and ʿAbd al-Raḥmān with the Prophet ﷺ is said to have been one: they were in front of him in fighting and behind him in prayer.[^i3.87][^i3.88]
 
 On the words of [[Sūrat al-Nisāʾ]] (102) about those who are sick, Ibn ʿAbbās said that ʿAbd al-Raḥmān was wounded.[^bukh4599] Asked by his nephew al-Miswar b. Makhramah about Uḥud, he told him to read [[Sūrat Āl ʿImrān]] after its hundred and twentieth verse, where he would find their story.[^s4.231]
 
@@ -130,7 +130,7 @@ According to Marḥab, or Ibn Abī Marḥab, he was among those who went down in
 
 ### Under ʿUmar
 
-In the year ʿUmar became caliph he put ʿAbd al-Raḥmān in charge of the Ḥajj.[^i4.292] ʿUmar did not take the *jizyah* from the Majūs until ʿAbd al-Raḥmān testified that the Prophet ﷺ had taken it from the Majūs of Hajar.[^bukh3157] When ʿUmar, on his way to al-Shām, was told at Sargh that the plague had broken out there, ʿAbd al-Raḥmān reported that he had heard the Prophet ﷺ say: "If you hear of it in a land, do not go in to it, and if it occurs in a land while you are in it, do not go out fleeing from it." ʿUmar praised Allāh and turned back.[^bukh5729][^i4.291] ʿUmar called him "a master among the masters of the Muslims".[^i4.292]
+In the year ʿUmar became caliph he put ʿAbd al-Raḥmān in charge of the Ḥajj.[^i4.292] ʿUmar did not take the *jizyah* from the Majūs until ʿAbd al-Raḥmān testified that the Prophet ﷺ had taken it from the Majūs of Hajar.[^bukh3157] When ʿUmar, on his way to al-Shām, was told at Sargh that the plague had broken out there, ʿAbd al-Raḥmān reported that he had heard the Prophet ﷺ say: "If you hear of it in a land, do not go in to it, and if it occurs in a land while you are in it, do not go out fleeing from it." ʿUmar praised Allāh and turned back.[^bukh5729][^i4.291] ʿUmar called him "a master among the masters of the Muslims",[^i4.292] and, narrating from him, called him "the just, the approved".[^i4.291]
 
 The Prophet ﷺ is reported to have said that the one who looked after his wives after him would be truthful and dutiful. ʿAbd al-Raḥmān used to take them on the Ḥajj, put shawls over their howdahs and halt with them in a mountain pass with no way through.[^i4.292] In ʿUmar's last Ḥajj, he sent ʿUthmān and ʿAbd al-Raḥmān with them.[^bukh1860]
 
@@ -142,7 +142,7 @@ After the burial he proposed that the six narrow the matter to three: al-Zubayr 
 
 ## Character and appearance
 
-He used to pray a long prayer before Ẓuhr.[^i4.291] Brought food while fasting, he said that [[Muṣʿab b. ʿUmayr]] ﵁, who was better than he, had been killed and shrouded in a single cloak,[^bukh1275] and so had [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, after which the world had been spread out for those who remained.[^bukh4045] On another occasion he wept over a bowl of bread and meat, because the Prophet ﷺ had died without he or his family having had their fill of barley bread.[^i4.292] He had forbidden himself wine in the Jāhiliyyah.[^i4.293] Once, after fainting in an illness, he said that two men had come to take him to judgement, and that another had told them to leave him, since happiness had been decreed for him in his mother's womb.[^i4.291]
+He used to pray a long prayer before Ẓuhr.[^i4.291] Brought food while fasting, he said that [[Muṣʿab b. ʿUmayr]] ﵁, who was better than he, had been killed and shrouded in a single cloak; and, as the narrator thinks he said, that [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, also better than he, had been killed, after which the world had been spread out for them. "We have feared", he said, "that our good deeds have been hastened to us," and he wept until he left the food.[^bukh1275][^bukh4045] On another occasion he wept over a bowl of bread and meat, because the Prophet ﷺ had died without his or his family's having had their fill of barley bread.[^i4.292] He had forbidden himself wine in the Jāhiliyyah.[^i4.293] Once, after fainting in an illness, he said that two men had come to take him to judgement, and that another had told them to leave him, since happiness had been decreed for him in his mother's womb.[^i4.291]
 
 He was tall and good-looking, white with a tinge of red, fine-skinned, with large eyes, long lashes and a high-bridged nose. His hair hung below his ears, and he did not dye it.[^i4.292]
 
@@ -152,13 +152,13 @@ He narrated from the Prophet ﷺ and from ʿUmar. Those who narrated from him in
 
 ## Marriages and children
 
-His other wives included Umm Kulthūm bint ʿUtbah, who bore him Sālim the elder, who died before Islam;[^i8.462] to Sahlah bint ʿĀṣim b. ʿAdī, mother of ʿAmr, Maʿn and Zayd;[^i3.464] and to Umm Kulthūm bint ʿUqbah, after al-Zubayr had parted from her, who bore him Ibrāhīm and Ḥumayd.[^i8.463] Umm Kulthūm bint ʿUqbah told ʿUmar that the Prophet ﷺ had said to her: "Marry the master of the Muslims, ʿAbd al-Raḥmān b. ʿAwf."[^i8.463] He had twenty-eight sons and daughters, some of whom died in his lifetime.[^s11.319]
+His wives also included Umm Kulthūm bint ʿUtbah, who bore him Sālim the elder, who died before Islam.[^i8.462] Sahlah bint ʿĀṣim b. ʿAdī was the mother of his children ʿAmr, Maʿn and Zayd.[^i3.464] He married Umm Kulthūm bint ʿUqbah after al-Zubayr had parted from her, and she bore him Ibrāhīm and Ḥumayd.[^i8.463] She is reported to have confirmed to ʿUmar that the Prophet ﷺ had said to her: "Marry the master of the Muslims, ʿAbd al-Raḥmān b. ʿAwf."[^i8.463] He had twenty-eight sons and daughters, some of whom died in his lifetime.[^s11.319]
 
 ## Death
 
 He died in 31 AH or, as is more widely known, 32 AH,[^i4.293] in the caliphate of ʿUthmān, and was buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.321]
 
-He bequeathed four hundred dīnārs to each surviving veteran of Badr, a hundred men.[^i4.293][^s11.319] He left the wives of the Prophet ﷺ a garden that was sold for four hundred thousand, in a report al-Tirmidhī graded *ḥasan*, and left fifty thousand dīnārs and a thousand horses in the way of Allāh.[^s11.319] Each of his four wives inherited eighty thousand, or, it is said, a hundred thousand.[^s11.319]
+He bequeathed four hundred dīnārs to each surviving veteran of Badr, a hundred men.[^i4.293][^s11.319] He left the wives of the Prophet ﷺ a garden that was sold for four hundred thousand, in a report al-Tirmidhī graded *ḥasan*, and left fifty thousand dīnārs and a thousand horses in the way of Allāh.[^s11.319] Each of his four wives inherited eighty thousand, or, it is said, a hundred thousand; it is also said that one of them, whom he had divorced, was instead given an agreed settlement.[^s11.319]
 
 ## Disputes
 
@@ -168,7 +168,7 @@ He bequeathed four hundred dīnārs to each surviving veteran of Badr, a hundred
 
 **Tumāḍir's grandfather.** Her father is called al-Aṣbagh b. ʿAmr,[^s6.94] and also al-Aṣbagh b. Thaʿlabah.[^i4.291]
 
-**His age and the funeral prayer.** He lived seventy-two years, or, it is said, seventy-eight, the first being better established;[^i4.293] seventy-five is also given. ʿAlī is said to have prayed over him, or al-Zubayr.[^s11.321] According to another account it was ʿUthmān, or, it is said, al-Zubayr.[^i4.293]
+**His age and the funeral prayer.** He lived seventy-two years, or, it is said, seventy-eight, the first being better established;[^i4.293] seventy-five is also given. ʿAlī prayed over him, or, it is said, al-Zubayr.[^s11.321] According to another account it was ʿUthmān, or, it is said, al-Zubayr.[^i4.293]
 
 ## References
 
@@ -177,6 +177,7 @@ He bequeathed four hundred dīnārs to each surviving veteran of Badr, a hundred
 - *Ṣaḥīḥ al-Bukhārī*
 - *Ṣaḥīḥ Muslim*
 
+[^i3.87]: *al-Iṣābah*, 3:87, from Saʿīd b. Ḥabīb.
 [^i3.88]: *al-Iṣābah*, 3:88.
 [^i3.284]: *al-Iṣābah*, 3:284, from Muṣʿab.
 [^i3.464]: *al-Iṣābah*, 3:464, from al-Zubayr b. Bakkār.
@@ -202,7 +203,7 @@ He bequeathed four hundred dīnārs to each surviving veteran of Badr, a hundred
 [^s5.57]: *Subul al-Hudā*, 5:57.
 [^s5.130]: *Subul al-Hudā*, 5:130, from Aḥmad and the two Shaykhs.
 [^s5.435]: *Subul al-Hudā*, 5:435.
-[^s5.449]: *Subul al-Hudā*, 5:449.
+[^s5.449]: *Subul al-Hudā*, 5:449, from Ibn Saʿd with a sound chain.
 [^s6.93]: *Subul al-Hudā*, 6:93.
 [^s6.94]: *Subul al-Hudā*, 6:94.
 [^s6.202]: *Subul al-Hudā*, 6:202, from al-Wāqidī and others, from Salamah b. al-Akwaʿ.
