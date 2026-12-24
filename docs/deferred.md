@@ -2897,3 +2897,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Jannat al-Baqīʿ
 - 2026-12-24 · fix · S 12:52 / S12.52.02 — whether «فكان أول من مات من المسلمين ودفن بالبقيع» is Ibn al-Jawzī's statement or the author's own narrative; reading taken: Ibn al-Jawzī is given only the second-year date, and Asʿad "is also called" the first, with no speaker named
+
+## ʿArafāt
+- 2026-12-24 · rewrite · S8.470.22 — who «ووهماه» and «وقال» are, on when Umm al-Faḍl's milk was drunk; reading taken: one account places it earlier, corrected to the time of the standing, no speaker named
