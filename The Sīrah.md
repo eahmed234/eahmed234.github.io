@@ -544,7 +544,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Jabal Salʿ]] — *Mount Salʿ; the basaltic bastion of the Trench*
 - [[al-Ḥudaybiyah]] — *The Boundary Plain of the Sacred Covenant*
 - [[Ḥunayn]] — *The Historic Valley of Ambush and Ultimate Victory near Dhū al-Majāz*
-- [[al-Ṭāʾif]] — *The Mountain Stronghold of Thaqīf, Wādī Wajj, and City of Orchards*
+- [[al-Ṭāʾif]] — *The town of Thaqīf, rich in vines and date palms*
 - [[Khaybar]] — *The Fortress Oasis of the North*
 - [[Dūmat al-Jandal]] — *The Strategic Oasis Frontier*
 - [[Tabūk]] — *The Northern Border Facing Byzantium*
