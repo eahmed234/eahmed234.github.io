@@ -44,6 +44,14 @@ It burst from his upper chest (*labbah*); the people of a tent of Banū Ghifār 
 > فانفجر من ليلته. فما زال يسيل حتى مات
 In another narration: it burst that very night, and did not cease flowing until he died.
 
+### K2805.02 · matn · plain
+> ثم تقدم فاستقبله سعد بن معاذ فقال: يا سعد بن معاذ الجنة ورب النضر إني أجد ريحها من دون أحد
+(Anas, of his uncle at Uḥud:) he went forward and Saʿd b. Muʿādh met him, and he said: "Saʿd b. Muʿādh, Paradise, by the Lord of al-Naḍr! I smell its fragrance from this side of Uḥud."
+
+### K2805.03 · matn · plain
+> قال سعد: فما استطعت يا رسول الله ما صنع
+Saʿd said: "Messenger of Allāh, I was not able to do what he did."
+
 ### K4141.39 · matn · plain
 > يا معشر المسلمين، من يعذرني من رجل قد بلغني عنه أذاه في أهلي
 ʿĀʾishah (in the story of the slander): the Messenger of Allāh ﷺ said on the pulpit: "Company of Muslims, who will excuse me (for dealing) with a man whose harm concerning my family has reached me?"

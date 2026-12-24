@@ -1776,3 +1776,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S12.67.11 — «وفيها ماتت أم سعد بن معاذ» in year five, unclear whether Saʿd's mother or a slip for another Saʿd's; reading taken: not to be used in the note
 - 2026-12-23 · rewrite · S4.80 — the speaker of «وهذا أولى بالصواب» (on al-Ṭabarānī's report that Saʿd b. ʿUbādah spoke at al-Ḥudaybiyah) is not clear; reading taken: "judged nearer to correct", no one named
 - 2026-12-23 · rewrite · I3.476.10–12 — the pairing of Abū ʿUbaydah: how the manuscripts divide it between al-Wāqidī and Ibn Isḥāq; reading taken: given from al-Wāqidī, one manuscript giving Saʿd as Ibn Isḥāq's view
+- 2026-12-23 · verify · S11.322.11; I3.476.12; I6.28.13 — *Subul* 11:322 and the manuscript note at *al-Iṣābah* 3:476 print «محمد بن سلمة», *al-Iṣābah* 6:28 pairs Muḥammad b. Maslamah with Abū ʿUbaydah; reading taken: each name as its page prints it
