@@ -2601,3 +2601,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.342.08 — which view «بالأول» al-Ḥākim Abū Aḥmad affirmed; reading taken: "the first", not identified
 - 2026-12-24 · ledger · I7.33.02 — «عن أصله», possibly «عن أهله»; reading taken: not used as a source for al-Wāqidī's report
 - 2026-12-24 · ledger · I7.33.03 — which name «بالتصغير» applies to; reading taken: "in the diminutive", no form supplied
+- 2026-12-24 · fix · I6.341.02 — «اسمه عبد الله» apparently means the father's name, but the pronoun is not explicit; reading taken: "perhaps ʿAbdullāh was the name, and ʿUbayd what its bearer was called"
+- 2026-12-24 · fix · M 2472 — ledger has no entry for «فطلب في القتلى» or «ثم قتلوه»; reading taken: Julaybīb searched for among the slain, found beside seven he had killed before being killed
