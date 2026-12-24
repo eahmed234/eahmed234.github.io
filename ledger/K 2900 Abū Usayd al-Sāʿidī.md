@@ -2,7 +2,7 @@
 
 - pages read: K 2900, 3789, 3790, 3807, 3984, 3985, 5176, 5182, 5255–5256, 5637, 6053, 6191; M 2006, 2007, 2149, 2511.
 - taḥqīq: editor's notes on M 2006, 2007, 2149, 2511 (glosses of words; none ledgered).
-- feeds: Abū Usayd al-Sāʿidī, Banū Sāʿidah
+- feeds: Abū Usayd al-Sāʿidī, Banū Sāʿidah, Banū al-Najjār
 - skipped: chains.
 - unsettled: whether the woman of K 5637 / M 2007 is the Jawniyyah of K 5255 (not identified here).
 

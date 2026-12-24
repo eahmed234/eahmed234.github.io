@@ -3,7 +3,7 @@
 - book: M
 - pages read: M 1392 (all its routes, with the editor's notes)
 - taḥqīq: two entries from the editor's notes (M1392.03, M1392.04)
-- feeds: Banū ʿAbd al-Ashhal
+- feeds: Banū ʿAbd al-Ashhal, Banū al-Najjār
 - skipped: the isnāds; the rest of Abū Ḥumayd's account of Tabūk; Saʿd b. ʿUbādah's question about Banū Sāʿidah
 - unsettled: M1392.02 prints «بني عبد الحارث», which the editor's note (M1392.04) gives as an error for «بني الحارث»
 
