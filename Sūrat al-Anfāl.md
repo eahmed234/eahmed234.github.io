@@ -13,75 +13,113 @@ tags:
   - sabab_al_nuzul
   - unverified
 surah_number: 8
-total_ayahs: 75
-period: Madanī (revealed immediately after Badr, 2 AH)
+period: Madīnan
 primary_event: "[[Ghazwat Badr al-Kubrā]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 18–177)"
+primary_source: "[[Subul al-Hudā war-Rashād]]"
 ---
 
 # Sūrat al-Anfāl (سورة الأنفال)
-*The Spoils of War — Known Classically as Sūrat Badr*
 
-> [!NOTE] The Name: Sūrat Badr
-> In *Ṣaḥīḥ al-Bukhārī* (no. 4882), Saʿīd b. Jubayr asked [[ʿAbdullāh b. ʿAbbās]] ﵁:
-> *"What say you regarding Sūrat al-Anfāl?"*
-> Ibn ʿAbbās replied:
-> > «نَزَلَتْ فِي بَدْرٍ، قُلْ: سُورَةُ بَدْرٍ!»
-> > *"It was revealed concerning Badr. Say: Sūrat Badr!"*
+*The sūrah of Badr*
 
----
+Sūrat al-Anfāl is a Madīnan sūrah of the Qurʾān.[^s3.233] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵁ said that it came down concerning [[Ghazwat Badr al-Kubrā|Badr]],[^bukh4645] and called it the sūrah of Badr.[^musl3031] Badr is also called the Day of the Criterion (*yawm al-furqān*), because on it Allāh distinguished between truth and falsehood.[^s4.18]
 
-## 1. Overview and Structural Theme
+## A verse on the plot in Makkah
 
-Sūrat al-Anfāl constitutes the comprehensive divine commentary on the geopolitical, psychological, military, and spiritual dynamics of [[Ghazwat Badr al-Kubrā]]. Revealed directly after the return to [[al-Madīnah al-Munawwarah]], it deconstructs human reliance upon material parity, attributes absolute triumph to Allāh alone, and codifies the international laws of armed conflict, wartime treaties, and treatment of captives.
+Among what Allāh sent down about the day the polytheists agreed on a plan against the Prophet ﷺ, before the [[al-Hijrah ilā al-Madīnah|hijrah]], was the verse "when those who disbelieved plotted against you, to confine you, or kill you, or drive you out" (8:30). The event took place in [[Makkah al-Mukarramah|Makkah]], although the sūrah is Madīnan.[^s3.233]
 
----
+## The march to Badr
 
-## 2. Table of Verses & Asbāb al-Nuzūl (Occasions of Revelation)
+Allāh had promised the Muslims one of the two parties, the caravan or the army, and they would rather have met the caravan, which was the lighter in might (8:7).[^s4.26] After a day or two on the road the Prophet ﷺ asked what they thought of fighting the enemy, who had learnt of their coming out. They answered that they had no strength to fight them and had wanted the caravan. [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁ related that there then came down: "As your Lord brought you out from your house with the truth, while a party of the believers were unwilling" (8:5).[^s4.27]
 
-The following table delineates the specific verses revealed concerning the events and figures of Badr, as synthesized by **[[al-Ṣāliḥī]]** in *[[Subul al-Hudā war-Rashād]]* (Vol. 4):
+When [[Quraysh]] made ready to march, they feared an attack from behind by Banū Bakr of [[Banū Kinānah|Kinānah]], with whom there was blood between them. [[Iblīs]] appeared to them in the form of [[Surāqah b. Mālik b. Juʿshum|Surāqah b. Mālik]] and offered them his protection. They went out "boastfully and to be seen by people" (8:47). Iblīs went with them, telling them that no people could overcome them that day and that he was their protector (8:48), until he had brought them to the place and then abandoned them.[^s4.22]
 
-| Ayah (Verse) | Arabic Excerpt | Classical Sabab al-Nuzūl (Occasion of Revelation) | Historical Person / Group Involved |
-| :--- | :--- | :--- | :--- |
-| **8:1** | ﴿يَسْأَلُونَكَ عَنِ الْأَنفَالِ...﴾ | Dispute between the young vanguard who routed the enemy and the elders who guarded the standards and ʿArīsh over who owned the spoils. Allāh revoked personal claims, placing them under divine and Prophetic jurisdiction (*Subul al-Hudā*, 4:58). | [[Ahl Badr]], [[Saʿd b. Abī Waqqāṣ]] |
-| **8:5–6** | ﴿كَمَا أَخْرَجَكَ رَبُّكَ مِن بَيْتِكَ بِالْحَقِّ...﴾ | Initial hesitation of some believers when realizing they were to confront the heavily armed Makkan army (*dhāt al-shawkah*) instead of the lightly defended trading caravan (*Subul al-Hudā*, 4:27). | Early Muslim Contingent |
-| **8:7** | ﴿وَإِذْ يَعِدُكُمُ اللَّهُ إِحْدَى الطَّائِفَتَيْنِ...﴾ | Divine promise that Muslims would obtain either the caravan of [[Abū Sufyān b. Ḥarb]] or triumph over the army of [[Abū Jahl (ʿAmr b. Hishām)]]. | [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ |
-| **8:9–10** | ﴿إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ أَنِّي مُمِدُّكُم بِأَلْفٍ مِّنَ الْمَلَائِكَةِ مُرْدِفِينَ﴾ | The Prophet's ﷺ fervent, weeping supplication inside [[al-ʿArīsh]] with [[Abū Bakr al-Ṣiddīq]], resulting in the dispatch of the angelic legions led by Jibrīl (*Subul al-Hudā*, 4:38). | [[Abū Bakr al-Ṣiddīq]], Jibrīl ﵊ |
-| **8:11** | ﴿إِذْ يُغَشِّيكُمُ النُّعَاسَ أَمَنَةً مِّنْهُ وَيُنَزِّلُ عَلَيْكُم مِّنَ السَّمَاءِ مَاءً...﴾ | Miraculous slumber casting peace upon the anxious believers on the eve of battle, and the cleansing rain that firmed the sand beneath Muslim feet while turning Quraysh's slope into mud (*Subul al-Hudā*, 4:30). | The Muslim Army at Badr |
-| **8:12** | ﴿إِذْ يُوحِي رَبُّكَ إِلَى الْمَلَائِكَةِ أَنِّي مَعَكُمْ فَثَبِّتُوا الَّذِينَ آمَنُوا...﴾ | Divine operational command to the angels to strike the necks and fingertips of the polytheists (*Subul al-Hudā*, 4:38). | Angels, [[al-Zubayr b. al-ʿAwwām]] |
-| **8:17** | ﴿فَلَمْ تَقْتُلُوهُمْ وَلَكِنَّ اللَّهَ قَتَلَهُمْ ۚ وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَكِنَّ اللَّهَ رَمَىٰ...﴾ | The Prophet ﷺ casting a handful of pebbles (*ḥaṣbāʾ*) handed to him by ʿAlī into the eyes of the polytheist host, crying *"Shāhat al-wujūh!"* (*Subul al-Hudā*, 4:47). | [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ, [[ʿAlī b. Abī Ṭālib]] |
-| **8:41** | ﴿وَاعْلَمُوا أَنَّمَا غَنِمْتُم مِّن شَيْءٍ فَأَنَّ لِلَّهِ خُمُسَهُ... يَوْمَ الْفُرْقَانِ يَوْمَ الْتَقَى الْجَمْعَانِ﴾ | Codification of the *Khumus* (one-fifth division) of war booty for public welfare, orphans, and the Prophet's kin, naming Badr *Yawm al-Furqān* (*Subul al-Hudā*, 4:58). | The Ummah |
-| **8:48** | ﴿وَإِذْ زَيَّنَ لَهُمُ الشَّيْطَانُ أَعْمَالَهُمْ... فَلَمَّا تَرَاءَتِ الْفِئَتَانِ نَكَصَ عَلَىٰ عَقِبَيْهِ...﴾ | [[Iblīs]] appearing in the guise of Surāqah b. Mālik encouraging Quraysh, but fleeing into the sea when beholding Jibrīl and the descent of the angels (*Subul al-Hudā*, 4:22, 4:42). | [[Iblīs]], [[Surāqah b. Mālik b. Juʿshum]] |
-| **8:67–68** | ﴿مَا كَانَ لِنَبِيٍّ أَن يَكُونَ لَهُ أَسْرَىٰ حَتَّىٰ يُثْخِنَ فِي الْأَرْضِ...﴾ | Divine gentle reproof regarding the decision to accept financial ransom from the seventy Makkan captives instead of executing the chief instigators of tyranny (*Subul al-Hudā*, 4:61). | [[Abū Bakr al-Ṣiddīq]], [[ʿUmar b. al-Khaṭṭāb]] |
-| **8:70** | ﴿يَا أَيُّهَا النَّبِيُّ قُل لِّمَن فِي أَيْدِيكُم مِّنَ الْأَسْرَىٰ إِن يَعْلَمِ اللَّهُ فِي قُلُوبِكُمْ خَيْرًا...﴾ | Comfort and guarantee of restitution given to [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] and other captives who claimed internal faith (*Subul al-Hudā*, 4:18). | [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] |
+## Before the fighting
 
+At Badr the valley flowed with rain, and the Muslims drank, filled their water-skins, watered their mounts and washed. This is the water of which the sūrah says that Allāh sent it down from the sky to purify them (8:11). That night slumber fell on them and they slept.[^s4.30] The same verse speaks of the slumber as a security from Him, and it was a sign of calm and firmness.[^s4.45] The two armies were brought together without an appointment: "had you made an appointment, you would have differed over it" (8:42).[^s4.31] Some of the polytheists, among them [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], seeing how few the Companions were, said, "Their religion has deluded these people", and 8:49, which repeats their words, came down.[^s4.33]
 
+## The prayer and the angels
 
-## 2b. Further Anfāl Verses the Book Quotes in the Badr Chapter
+On the day of Badr the Prophet ﷺ saw that the polytheists were a thousand and his Companions three hundred and nineteen. He faced the *qiblah* and called on his Lord until his cloak fell from his shoulders. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ put it back and told him that Allāh would fulfil His promise to him. Allāh then sent down: "When you sought help from your Lord, and He answered you: I will support you with a thousand of the angels, following one another" (8:9), and supported him with the angels.[^musl1763] In 8:12 the angels are told to strengthen the believers and to strike the necks and every finger-joint of the unbelievers.[^s4.38]
 
-These are bracket-tagged in volume 4 and were absent from the table above:
+## In the battle
 
-| Ayah | Page | Context in the book |
-| :--- | :--- | :--- |
-| **8:19** | 4:46 | In the section on Abū Jahl's supplication against himself |
-| **8:42** | 4:31 | The two camps and the marking of the *maṣāriʿ* |
-| **8:45** | 4:59 | Following the division of the *fayʾ* |
-| **8:47** | 4:22 | With 8:48, at Iblīs's incitement of Quraysh |
-| **8:49** | 4:33 | The opening of the fighting |
+When the two sides drew near, Abū Jahl prayed that whichever of them had more severed the ties of kinship and brought what was unknown should be destroyed that morning, and that the one dearer to Allāh should be helped. He had thus sought judgment against himself, and there came down: "If you sought judgment, the judgment has come to you" (8:19).[^s4.46]
 
----
+The Prophet ﷺ asked [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ for a handful of pebbles and threw it in the faces of the unbelievers, and the eyes of every one of them were filled with it. Allāh sent down: "You did not kill them, but Allāh killed them; and you did not throw when you threw, but Allāh threw" (8:17).[^s4.48]
 
-## 3. Thematic Synergy with the Sīrah
+## The spoils
 
-Sūrat al-Anfāl illustrates how the Qurʾānic text and the historical events of the Sīrah are inseparable:
-1. **Divine Authorship of Victory**: The Sūrah negates boastful militarism by stating: *«وَمَا النَّصْرُ إِلَّا مِنْ عِندِ اللَّهِ»* (*"And victory is not but from Allāh"* - 8:10).
-2. **Moral Law of Warfare**: Even in total victory, ethical restraint, fulfillment of covenants (8:58), and gentle treatment of prisoners (8:70) remain paramount.
+[[Saʿd b. Abī Waqqāṣ|Saʿd b. Abī Waqqāṣ]] ﵁ got a sword and asked the Prophet ﷺ to grant it to him. He was told to put it back where he had taken it from, and there came down: "They ask you about the spoils (*al-anfāl*). Say: the spoils belong to Allāh and the Messenger" (8:1).[^musl1748] In another report Saʿd's brother ʿUmayr was killed at Badr, Saʿd killed Saʿīd b. al-ʿĀṣ and took his sword, and after the sūrah had come down the Prophet ﷺ told him to go and take it.[^s4.59]
 
----
+The verse is also connected with a quarrel in the army. [[ʿUbādah b. al-Ṣāmit]] ﵁ related that one group pursued the enemy, another gathered the spoil and a third surrounded the Prophet ﷺ to guard him, and each claimed the spoil. In the account of Ibn ʿAbbās the elders had held to the standards while the young men hastened to the killing and the spoil. The verse took the matter out of their hands and gave it to the Messenger of Allāh ﷺ, who divided the spoil among the Muslims.[^s4.58]
 
-## 4. References
+It is reported from Saʿīd b. Jubayr that 8:1 was then abrogated by the verse of the fifth, "Know that whatever you take as spoil, a fifth of it belongs to Allāh" (8:41).[^s4.59]
 
-1. **[[al-Ṣāliḥī]]**. *[[Subul al-Hudā war-Rashād]]*. Vol. 4, pp. 18–177.
-2. **[[al-Wāḥidī]]**. *Asbāb al-Nuzūl*. Ed. ʿIṣām al-Ḥumaydān. Dammam: Dār al-Iṣlāḥ, pp. 235–248.
-3. **[[Ibn Kathīr]]**. *Tafsīr al-Qurʾān al-ʿAẓīm*. Vol. 4, pp. 3–95.
-4. **[[al-Bukhārī]]**. *Ṣaḥīḥ al-Bukhārī*, *Kitāb al-Tafsīr: Sūrat al-Anfāl*.
+## The captives
+
+The Prophet ﷺ consulted Abū Bakr and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ about the captives. Abū Bakr advised taking ransom from them, as they were kinsmen, and ʿUmar advised beheading them. The Prophet ﷺ inclined to Abū Bakr's view. The next day ʿUmar found the two of them weeping, and Allāh sent down "It is not for a prophet to have captives until he has inflicted slaughter in the land" up to "so eat of what you have taken as spoil, lawful and good" (8:67–69), making the spoil lawful to them.[^musl1763] The ruling of 8:67 is held to have been abrogated afterwards by "then either grace or ransom" (Muḥammad 4).[^s4.61]
+
+Some of the captives, among them [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, said that they had been Muslims and had come out only under compulsion, and asked why ransom was taken from them. There came down: "O Prophet, say to the captives in your hands: if Allāh knows any good in your hearts, He will give you better than what was taken from you" (8:70–71). Al-ʿAbbās later said that he wished many times as much had been taken from him, for Allāh had given him better, forty slaves.[^s4.71]
+
+## Other occasions
+
+- **8:22**, on "the worst of creatures", the deaf and dumb who do not understand: Ibn ʿAbbās said that they were a group of [[Banū ʿAbd al-Dār]].[^bukh4646]
+- **8:24**: Abū Saʿīd b. al-Muʿallā ﵁ was praying when the Prophet ﷺ called him, and came only after finishing. The Prophet ﷺ asked him, "Did Allāh not say: answer Allāh and the Messenger when he calls you?"[^bukh4647]
+- **8:27**, "do not betray Allāh and the Messenger": it came down about [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁, who had indicated to [[Banū Qurayẓah]] by a sign that submitting to the Prophet's ﷺ judgment meant slaughter.[^s5.8]
+- **8:33–34**: Abū Jahl asked Allāh to rain stones on them or bring a painful punishment if this was the truth, and there came down: "Allāh would not punish them while you were among them", with the verse after it.[^bukh4648][^musl2796]
+- **8:36**, on those who spend their wealth to turn people from the way of Allāh: it came down when Quraysh set aside the profit of [[Abū Sufyān b. Ḥarb|Abū Sufyān's]] caravan for the march that led to [[Ghazwat Uḥud|Uḥud]].[^s4.182]
+- **8:58**, on throwing back the treaty of a people from whom treachery is feared: it came down about [[Banū Qaynuqāʿ]], after they had broken their covenant, and the Prophet ﷺ then [[Ghazwat Banī Qaynuqāʿ|marched against them]].[^s4.179]
+
+## Explanations of particular verses
+
+A man cited to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵁ the command to fight "until there is no *fitnah*" (8:39). Ibn ʿUmar answered that they had done so in the time of the Messenger of Allāh ﷺ, when Muslims were few and a man was persecuted for his religion, killed or bound, until Islam grew and there was no *fitnah*.[^bukh4650]
+
+The Prophet ﷺ said from the pulpit of the "strength" that the Muslims are told to prepare (8:60): "Strength is shooting."[^musl1917]
+
+When 8:65 laid on the Muslims that one of them should not flee from ten, it was hard on them. The lightening then came in 8:66, and Ibn ʿAbbās said that their endurance was reduced by as much as the number had been lightened.[^bukh4653]
+
+## Inheritance between the Emigrants and the Anṣār
+
+The Prophet ﷺ had [[al-Muʾākhāh|paired the Emigrants with the Anṣār]] as brothers, and the paired inherited from one another to the exclusion of their relatives. Verses 8:72–74 confirmed this bond. After Badr, 8:75, "those related by blood are nearer to one another in the Book of Allāh", abrogated it in the matter of inheritance.[^s3.364]
+
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ used to say that a believer does not inherit from an unbeliever, and Ibn Shihāb said that they used to interpret accordingly the verse on those who believed, emigrated and strove, and those who sheltered and helped them, being allies of one another (8:72).[^bukh1588]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+
+[^bukh1588]: *Ṣaḥīḥ al-Bukhārī*, no. 1588.
+[^bukh4645]: *Ṣaḥīḥ al-Bukhārī*, no. 4645.
+[^bukh4646]: *Ṣaḥīḥ al-Bukhārī*, no. 4646.
+[^bukh4647]: *Ṣaḥīḥ al-Bukhārī*, no. 4647.
+[^bukh4648]: *Ṣaḥīḥ al-Bukhārī*, no. 4648.
+[^bukh4650]: *Ṣaḥīḥ al-Bukhārī*, no. 4650.
+[^bukh4653]: *Ṣaḥīḥ al-Bukhārī*, no. 4653.
+[^musl1748]: *Ṣaḥīḥ Muslim*, no. 1748.
+[^musl1763]: *Ṣaḥīḥ Muslim*, no. 1763.
+[^musl1917]: *Ṣaḥīḥ Muslim*, no. 1917.
+[^musl2796]: *Ṣaḥīḥ Muslim*, no. 2796.
+[^musl3031]: *Ṣaḥīḥ Muslim*, no. 3031.
+[^s3.233]: *Subul al-Hudā*, 3:233.
+[^s3.364]: *Subul al-Hudā*, 3:364.
+[^s4.18]: *Subul al-Hudā*, 4:18.
+[^s4.22]: *Subul al-Hudā*, 4:22.
+[^s4.26]: *Subul al-Hudā*, 4:26.
+[^s4.27]: *Subul al-Hudā*, 4:27.
+[^s4.30]: *Subul al-Hudā*, 4:30.
+[^s4.31]: *Subul al-Hudā*, 4:31.
+[^s4.33]: *Subul al-Hudā*, 4:33.
+[^s4.38]: *Subul al-Hudā*, 4:38.
+[^s4.45]: *Subul al-Hudā*, 4:45.
+[^s4.46]: *Subul al-Hudā*, 4:46.
+[^s4.48]: *Subul al-Hudā*, 4:48.
+[^s4.58]: *Subul al-Hudā*, 4:58.
+[^s4.59]: *Subul al-Hudā*, 4:59.
+[^s4.61]: *Subul al-Hudā*, 4:61.
+[^s4.71]: *Subul al-Hudā*, 4:71.
+[^s4.179]: *Subul al-Hudā*, 4:179.
+[^s4.182]: *Subul al-Hudā*, 4:182.
+[^s5.8]: *Subul al-Hudā*, 5:8.

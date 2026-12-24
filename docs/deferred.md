@@ -2904,3 +2904,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S6.346.07 — «وشعارنا مقدما» may name the watchword or ask that it be in front; reading taken: the watchword *muqaddam*
 - 2026-12-24 · verify · K4280.44 — al-Bukhārī has Khālid ordered to enter Makkah from Kadāʾ, the upper part; *Subul* 5:227 has him ordered to enter from al-Līṭ, the lower; reading taken: both, the Ṣaḥīḥ first, the other as another account
 - 2026-12-24 · fix · K 4280 — ledger has no entry for the order of the tribes passing before Abū Sufyān (Ghifār, Juhaynah, Saʿd b. Hudhaym, then Sulaym); reading taken: the order as printed, *Subul* 5:219's "Sulaym first" as another account
+
+## Sūrat al-Anfāl
+- 2026-12-24 · rewrite · S4.59.03 — the print numbers the verse of the fifth «الأنفال ٤٥»; the words are those of 8:41; reading taken: 8:41
