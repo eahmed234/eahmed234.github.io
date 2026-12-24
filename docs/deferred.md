@@ -2491,3 +2491,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I2.119.06 — *al-Iṣābah* 2:119 prints «عبد الله بن أبي ابن سلول» as asking leave with Ḥanẓalah to kill his father (his son is probably meant); reading taken: the note reports only Ḥanẓalah's request, naming no second man
 - 2026-12-24 · rewrite · S4.213.07 — *Subul* 4:213 prints the wife as «جميلة بنت أبي ابن سلول», *al-Iṣābah* 4:58 and 8:70 as bint ʿAbdillāh b. Ubayy; reading taken: bint ʿAbdillāh, with the other form under disputed points
 - 2026-12-24 · rewrite · S4.221 — Abū Sufyān's «وحنظلة بحنظلة» does not say who is meant; reading taken: left out of the note
+
+## Mālik b. al-Naḍr
+- 2026-12-24 · ledger · S1.284.06 — in «والصلت وأمه برة بنت مر» the «أمه» may be al-Ṣalt's or al-Naḍr's mother; reading taken: not read as naming Mālik's mother
+- 2026-12-24 · ledger · S1.280.01 — «وكان رئيس أهل مكة» after Jandalah's nasab does not say which man is meant; reading taken: "he", unnamed
+- 2026-12-24 · ledger · S1.284.03 — «عرابة» is not vowelled; reading taken: ʿArābah
