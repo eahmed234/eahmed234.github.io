@@ -1,0 +1,59 @@
+# Ledger — Ṣaḥīḥayn: the Prophet's ﷺ arrival in Madīnah, the end of al-Khandaq, his appearance and character (coverage pass)
+
+- source: *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
+- pages read: K 3548, 3549, 3560, 3906, 4110; M 746, 2328, 2337, 2340 (the reports named, whole)
+- taḥqīq: none entered
+- feeds: Muḥammad b. ʻAbdullah
+- skipped: isnāds; in K 3906 the story of Surāqah (ledgered elsewhere) and the verse; in M 746 what concerns night prayer and witr
+- unsettled: none
+
+## Ṣaḥīḥayn
+
+### K3906.01 · matn · plain
+> حتى نزل بهم في بني عمرو بن عوف، وذلك يوم الاثنين من شهر ربيع الأول
+(ʿUrwah, on the arrival in Madīnah:) he went on until he alighted with them among Banū ʿAmr b. ʿAwf, and that was on a Monday in the month of Rabīʿ al-Awwal.
+
+### K3906.02 · matn · plain
+> فلبث رسول الله صلى الله عليه وآله وسلم في بني عمرو بن عوف بضع عشرة ليلة، وأسس المسجد الذي أسس على التقوى
+The Messenger of Allāh ﷺ stayed among Banū ʿAmr b. ʿAwf ten-odd nights and founded the mosque that was founded on God-fearing.
+
+### K3906.03 · matn · plain
+> ثم ركب راحلته، فسار يمشي معه الناس حتى بركت عند مسجد الرسول صلى الله عليه وآله وسلم بالمدينة
+Then he rode his mount and went on, the people walking with him, until it knelt at the site of the Messenger's ﷺ mosque in Madīnah.
+
+### K4110.01 · matn · via
+> يقول، حين أجلى الأحزاب عنه: الآن نغزوهم ولا يغزوننا نحن نسير إليهم
+Sulaymān b. Ṣurad heard the Prophet ﷺ say, when the Confederates had been driven away from him: "Now we campaign against them and they do not campaign against us; we march to them."
+
+### K3549.01 · matn · via
+> كان رسول الله صلى الله عليه وآله وسلم أحسن الناس وجها وأحسنه خلقا ليس بالطويل البائن ولا بالقصير
+Al-Barāʾ: the Messenger of Allāh ﷺ was the most handsome of people in face and the best of them in form; he was neither conspicuously tall nor short.
+- note: «خلقا» is vocalised *khalqan* (bodily form) in the editor's note to Muslim no. 2337.
+
+### M2337.01 · matn · via
+> كان رسول الله صلى الله عليه وآله وسلم رجلا مربوعا. بعيد ما بين المنكبين
+Al-Barāʾ: the Messenger of Allāh ﷺ was a man of medium height, broad between the shoulders.
+
+### K3548.01 · matn · via
+> ليس بالطويل البائن ولا بالقصير ولا بالأبيض الأمهق وليس بالآدم وليس بالجعد القطط ولا بالسبط
+Anas: he was neither conspicuously tall nor short, neither stark white nor dark brown, and his hair was neither tightly curled nor lank.
+
+### M2340.01 · matn · via
+> كان أبيض، مليح الوجه
+Abū al-Ṭufayl: he was fair, with a comely face.
+
+### M746.01 · matn · via
+> فإن خلق نبي الله صلى الله عليه وآله وسلم كان القرآن
+ʿĀʾishah: the character of the Prophet of Allāh ﷺ was the Qurʾān.
+
+### M2328.01 · matn · via
+> ما ضرب رسول الله صلى الله عليه وآله وسلم شيئا قط بيده. ولا امرأة. ولا خادما. إلا أن يجاهد في سبيل الله
+ʿĀʾishah: the Messenger of Allāh ﷺ never struck anything with his hand, neither a woman nor a servant, except when striving in the way of Allāh.
+
+### K3560.01 · matn · via
+> ما خير رسول الله صلى الله عليه وآله وسلم بين أمرين إلا أخذ أيسرهما ما لم يكن إثما فإن كان إثما كان أبعد الناس منه
+ʿĀʾishah: the Messenger of Allāh ﷺ was never given a choice between two matters but he took the easier of them, so long as it was not a sin; if it was a sin, he was the furthest of people from it.
+
+### K3560.02 · matn · via
+> وما انتقم رسول الله صلى الله عليه وآله وسلم لنفسه إلا أن تنتهك حرمة الله فينتقم لله بها
+ʿĀʾishah: the Messenger of Allāh ﷺ did not take revenge for himself; but when what Allāh had made inviolable was violated, he took retribution for it for Allāh's sake.

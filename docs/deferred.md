@@ -3133,3 +3133,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Muhājirūn
 - 2026-12-24 · verify · S 12:252 — «زاد سيف … فقال» introduces the speech enjoining good treatment of the first emigrants; whether the whole speech is Sayf b. ʿUmar's addition or al-Bukhārī's too; reading taken: "In one report", footnoted "from Sayf b. ʿUmar"
 - 2026-12-24 · verify · K 3782 — the speakers after «قال: لا» are not marked (who proposes «يكفونا المئونة»); reading taken: "it was agreed", no proposer named
+
+## Muḥammad b. ʻAbdullah
+- 2026-12-24 · ledger · S11.143.02 — the chapter gives the wives with whom he consummated marriage as eleven, but the same page quotes reports it calls very weak or abandoned with other numbers; reading taken: eleven, as the author states
