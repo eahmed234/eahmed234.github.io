@@ -2550,3 +2550,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.271.12 — which age «وهذا أثبت» prefers; reading taken: twenty-five, the figure it follows
 - 2026-12-24 · ledger · S1.271.13 — where al-Balādhurī's words end; reading taken: the order of the brothers' deaths is his
 - 2026-12-24 · rewrite · S1.270.18 — whose description «صفته» Qayṣar had found in the Injīl; reading taken: "a description", no one named
+
+## Khabbāb b. al-Aratt
+- 2026-12-24 · ledger · I2.221.04–05 — it is unmarked whether «وأسلم قديما، وكان من المستضعفين» is still Ibn Saʿd's; reading taken: stated with no speaker named
+- 2026-12-24 · ledger · I2.221.06–07 — whether «وهو أول من أظهر إسلامه وعذب» is still al-Bāwardī's report; reading taken: only «سادس ستة» given as al-Bāwardī's
+- 2026-12-24 · ledger · I2.222.08 — «قال: وعاش ثلاثا وستين سنة» may be Ibn al-Khabbāb's or al-Ṭabarī's; reading taken: no speaker named
+- 2026-12-24 · rewrite · S2.359.10 — it is unsaid whose verdict «وهو الثبت» is (al-Wāqidī's or al-Ṣāliḥī's); reading taken: "judged the established view", no judge named
+- 2026-12-24 · rewrite · S2.358.19 — whether the speech impediment that gave the name al-Aratt was Khabbāb's or his father's; reading taken: left out
+- 2026-12-24 · verify · S2.359.03 / B10.648.01 — al-Shaʿbī's version of ʿUmar's words names ʿAmmār in *Subul* and Bilāl in *al-Bidāyah*; reading taken: "Bilāl, or, in one version, ʿAmmār", al-Shaʿbī not named
+- 2026-12-24 · verify · I2.222.02 / I2.221.12 — Ibn Ḥibbān has ʿAlī pray over Khabbāb, while Zayd b. Wahb's report has ʿAlī pass by his grave on returning from Ṣiffīn; reading taken: both given, not reconciled
+- 2026-12-24 · fix · I 2:221 (I2.221.07) — «وهو أول من أظهر إسلامه» may continue al-Bāwardī's report or be Ibn Ḥajar's own; reading taken: given with «سادس ستة» under "According to one report"
