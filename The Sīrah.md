@@ -493,7 +493,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 
 ### Jewish Tribes of Yathrib
 - [[Banū Qaynuqāʿ]] — *Goldsmith clan expelled after Badr*
-- [[Banū al-Naḍīr]] — *Chieftains of al-ʿĀliyah, siege and expulsion to Khaybar (Sūrat al-Ḥashr)*
+- [[Banū al-Naḍīr]] — *Jewish tribe of Madīnah, besieged and expelled (Sūrat al-Ḥashr)*
 - [[Banū Qurayẓah]] — *Southern bastion; treaty breach during the Trench*
 
 ### Allied, Regional & Frontier Tribes

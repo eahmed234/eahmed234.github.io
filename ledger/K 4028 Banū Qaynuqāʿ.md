@@ -2,7 +2,7 @@
 
 - pages read: K 4028 (5:88) and M 1766 (3:1387–1388) in full.
 - taḥqīq: none entered.
-- feeds: Banū Qaynuqāʿ
+- feeds: Banū Qaynuqāʿ, Banū al-Naḍīr
 - skipped: the isnāds, and in M the second chain with its remark that Ibn Jurayj's report is fuller. K 4028 was not among the numbers of the Ṣaḥīḥayn pass; it was found by searching «بني قينقاع».
 - unsettled: none.
 
