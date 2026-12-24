@@ -2321,3 +2321,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S3.245.16 — «مفند» is unvowelled and not glossed (found fault with, or finding fault); reading taken: "neither frowning nor finding fault"
 - 2026-12-24 · rewrite · S3.245.14 — «في أسفاره وطف», apparently for «أشفاره» (glossed 3:261); reading taken: "his lashes long"
 - 2026-12-24 · rewrite · S3.246.13 — «بسند حسنه والحافظ ابن كثير» does not clearly say who graded the chain; reading taken: "graded as having a good chain", no one named
+- 2026-12-24 · verify · S3.244.12 — «وإذا القوم مرملون مسنتون» can mean her people or the travellers (I8.476.04 «وكان القوم مرملين»); reading taken: "the people were out of provisions and stricken by drought", not identified
