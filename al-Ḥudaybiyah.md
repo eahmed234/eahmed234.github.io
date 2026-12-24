@@ -28,7 +28,7 @@ Al-Ḥudaybiyah is a place near [[Makkah al-Mukarramah|Makkah]] where the Prophe
 
 ## Location and name
 
-The place takes its name from a well that stood there, after which the whole area came to be known. It lies about one stage from Makkah and nine stages from [[al-Madīnah al-Munawwarah|Madīnah]].[^s5.70] Al-Muḥibb al-Ṭabarī places it near Makkah, with most of it inside the sanctuary (*al-Ḥaram*).[^s5.69] During the halt the Prophet's ﷺ tent stood outside the sanctuary, and he prayed inside it.[^s5.92] The last *yāʾ* of the name is pronounced both single and doubled; the people of Iraq double it and the people of the Ḥijāz do not.[^s5.69]
+The place takes its name from a well that stood there, after which the whole area came to be known. It lies about one stage from Makkah and nine stages from [[al-Madīnah al-Munawwarah|Madīnah]].[^s5.70] Al-Muḥibb al-Ṭabarī places it near Makkah, with most of it inside the sanctuary (*al-Ḥaram*).[^s5.69] During the halt the Prophet's ﷺ tent stood outside the sanctuary, and he prayed inside it.[^s5.92] The last *yāʾ* of the name is pronounced both single and doubled; the people of Iraq double it and the people of the Ḥijāz do not.[^s5.69] Some, Aḥmad b. Yaḥyā among them, allow only the single.[^s5.69]
 
 ## The halt and the water
 
@@ -50,7 +50,7 @@ The Prophet ﷺ slaughtered his camels at al-Ḥudaybiyah, where he had been hel
 
 ## The tree
 
-The tree was a *samurah*, a kind of acacia;[^musl1856] it is also said to have been a lote tree (*sidrah*).[^s5.67] Jābir ﵁ said that the Prophet ﷺ took no pledge at any tree except the one at al-Ḥudaybiyah.[^musl1856]
+The tree was a *samurah*;[^musl1856] it is also said to have been a lote tree (*sidrah*).[^s5.67] Jābir ﵁ said that the Prophet ﷺ took no pledge at any tree except the one at al-Ḥudaybiyah.[^musl1856]
 
 Al-Musayyab, the father of Saʿīd, had been among those who pledged, and said that when they came out the following year they had forgotten the tree and could not find it.[^bukh4163][^s5.76] Jābir, by then unable to see, said that if he could still see he would show the place of the tree.[^bukh4154] A later traveller on pilgrimage found people praying at a mosque which they said was the site of the tree; Saʿīd b. al-Musayyab objected that the Companions had not known it.[^bukh4163] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, hearing that people were coming to the tree and praying at it, threatened them and ordered it cut down.[^s5.50] It is also reported, with a good chain, that Companions who went out years later did not recognise the tree and differed about it.[^s5.50]
 
@@ -79,9 +79,9 @@ On the day of al-Ḥudaybiyah the Prophet ﷺ told those with him that they were
 [^musl1856]: *Ṣaḥīḥ Muslim*, no. 1856.
 [^s5.40]: *Subul al-Hudā*, 5:40.
 [^s5.41]: *Subul al-Hudā*, 5:41, from Ibn Isḥāq and al-Wāqidī.
-[^s5.42]: *Subul al-Hudā*, 5:42, from Ibn Saʿd.
+[^s5.42]: *Subul al-Hudā*, 5:42, from al-Bukhārī on the water and from Ibn Saʿd on the light rain.
 [^s5.48]: *Subul al-Hudā*, 5:48.
-[^s5.50]: *Subul al-Hudā*, 5:50, from Ibn Abī Shaybah and Ibn Saʿd.
+[^s5.50]: *Subul al-Hudā*, 5:50, from al-Bayhaqī and Ibn Isḥāq on ʿUthmān, and from Ibn Abī Shaybah and Ibn Saʿd on the tree.
 [^s5.51]: *Subul al-Hudā*, 5:51, from Aḥmad, Abū Dāwūd, al-Tirmidhī and Muslim.
 [^s5.52]: *Subul al-Hudā*, 5:52.
 [^s5.57]: *Subul al-Hudā*, 5:57.
