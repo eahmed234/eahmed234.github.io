@@ -2610,3 +2610,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.284.11 — «والصلت وأمه برة بنت مر» may give the mother of al-Ṣalt or of al-Naḍr; reading taken: "his mother", not specified
 - 2026-12-24 · ledger · S1.285.01 — the end of the quotation from *al-Mawrid* is not marked; reading taken: it runs up to the author's «قلت» (S1.285.14)
 - 2026-12-24 · ledger · S1.287.02 — al-Balādhurī's «وأمهم برة بنت مر» (mother of Khuzaymah's sons, Kinānah among them) does not agree with al-Jāḥiẓ, who makes her Kinānah's wife (S1.285.05); «تيم بن مرة» as printed; reading taken: both reports as printed, the difference not resolved
+
+## Ghālib b. Fihr
+- 2026-12-24 · ledger · S1.280.04 — the kunyah is printed «أبو تميم», but the next sentence ties it to a son «تيم»; reading taken: Abū Tamīm, as printed
+- 2026-12-24 · ledger · S1.280.07 — whether «وكان كاهنا وأمه ليلى» is about Taym al-Adram or Ghālib; reading taken: follows Taym al-Adram as printed; Laylā is not called Ghālib's mother
+- 2026-12-24 · verify · S1.280.07 — same sentence, can be read of either man (the author's pattern of «وأمه» favours Ghālib); reading taken (replaces the line above): the note states neither the soothsaying nor the mother for either
