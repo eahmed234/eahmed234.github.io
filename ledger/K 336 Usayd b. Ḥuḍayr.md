@@ -2,7 +2,7 @@
 
 - pages read: K 336, 3773, 3792, 4607, 4608, 5018, 7057; M 367, 796, 1802, 1845 — each report whole.
 - taḥqīq: none ledgered.
-- feeds: Usayd b. Ḥuḍayr
+- feeds: Usayd b. Ḥuḍayr, Sūrat al-Baqarah
 - skipped: isnāds; K 3773 (the wording of M 367's second version, ledgered there); parts of the reports not about Usayd.
 - unsettled: none.
 

@@ -445,7 +445,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 ---
 
 ## 📜 Key Scriptural Nodes (*al-Qurʾān wa-Asbāb al-Nuzūl*)
-- **[[Sūrat al-Baqarah]]** — *The Legislative and Theological Keystone of the Madīnan Commonwealth*
+- **[[Sūrat al-Baqarah]]** — *The sūrah of the Cow*
 - **[[Sūrat Āl ʿImrān]]** — *The Sixty Verses of Commentary on Uḥud and Badr*
 - **[[Sūrat al-Nisāʾ]]** — *Decrees on Orphans, Warfare, Ties of Kinship, and the Hypocrites*
 - **[[Sūrat al-Māʾidah]]** — *The Table Spread (al-ʿUqūd) & The Perfection of Religion at Arafat*

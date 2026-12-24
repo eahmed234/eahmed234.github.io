@@ -1,0 +1,101 @@
+# Sūrat al-Baqarah — Ṣaḥīḥayn (coverage pass)
+
+- pages read: K 4483, 4505, 4507, 4508, 4510, 4512, 4516, 4517, 4520, 4528, 4529, 4533, 4534, 4993; M 125, 302, each report whole.
+- taḥqīq: none entered.
+- feeds: Sūrat al-Baqarah
+- skipped: the verse headings printed between reports; isnāds.
+- unsettled: none.
+
+## Ṣaḥīḥayn
+
+### K4993.01 · matn · plain
+> وما نزلت سورة البقرة والنساء إلا وأنا عنده
+(ʿĀʾishah:) Sūrat al-Baqarah and al-Nisāʾ did not come down except while I was with him.
+
+### K4483.01 · matn · plain
+> قال عمر : «وافقت الله في ثلاث، أو وافقني ربي في ثلاث، قلت: يا رسول الله، لو اتخذت مقام إبراهيم مصلى
+ʿUmar said: "I agreed with Allah in three things, or my Lord agreed with me in three: I said: Messenger of Allah, if only you took the Station of Ibrāhīm as a place of prayer."
+
+### K4505.01 · matn · plain
+> قال ابن عباس: ليست بمنسوخة، هو الشيخ الكبير، والمرأة الكبيرة، لا يستطيعان أن يصوما، فليطعمان مكان كل يوم مسكينا
+Ibn ʿAbbās said (of «those who can bear it … a ransom, the feeding of a poor person»): it is not abrogated; it is the very old man and woman who cannot fast; let them feed a poor person for each day.
+
+### K4507.01 · matn · plain
+> لما نزلت: ﴿وعلى الذين يطيقونه فدية طعام مسكين﴾ كان من أراد أن يفطر ويفتدي، حتى نزلت الآية التي بعدها فنسختها
+Salamah: when «for those who can bear it, a ransom, the feeding of a poor person» came down, whoever wished broke the fast and ransomed, until the verse after it came down and abrogated it.
+
+### K4508.01 · matn · plain
+> لما نزل صوم رمضان، كانوا لا يقربون النساء رمضان كله، وكان رجال يخونون أنفسهم، فأنزل الله: ﴿علم الله أنكم كنتم تختانون أنفسكم فتاب عليكم وعفا عنكم﴾
+al-Barāʾ: when the fast of Ramaḍān came down, they did not approach women the whole of Ramaḍān, and some men deceived themselves; so Allah sent down «Allah knew that you were deceiving yourselves, so He turned to you and pardoned you».
+
+### K4510.01 · matn · plain
+> قلت: يا رسول الله، ما ﴿الخيط الأبيض من الخيط الأسود﴾ أهما الخيطان؟
+ʿAdī b. Ḥātim: "Messenger of Allah, what is «the white thread from the black thread»? Are they two threads?"
+
+### K4510.02 · matn · plain
+> لا، بل هو سواد الليل، وبياض النهار
+(He ﷺ:) No, it is the blackness of night and the whiteness of day.
+
+### K4512.01 · matn · plain
+> كانوا إذا أحرموا في الجاهلية أتوا البيت من ظهره، فأنزل الله: ﴿وليس البر بأن تأتوا البيوت من ظهورها
+al-Barāʾ: in the Jāhiliyyah, when they entered *iḥrām*, they came to the house from its back; so Allah sent down «It is not piety that you come to houses from their backs».
+
+### K4516.01 · matn · plain
+> ﴿وأنفقوا في سبيل الله ولا تلقوا بأيديكم إلى التهلكة﴾ قال: نزلت في النفقة
+Ḥudhayfah: «spend in the path of Allah and do not throw yourselves with your own hands into ruin» came down about spending.
+
+### K4517.01 · matn · plain
+> حملت إلى النبي صلى الله عليه وآله وسلم والقمل يتناثر على وجهي
+Kaʿb b. ʿUjrah: I was carried to the Prophet ﷺ with lice scattering over my face.
+
+### K4517.02 · matn · plain
+> صم ثلاثة أيام، أو أطعم ستة مساكين لكل مسكين نصف صاع من طعام، واحلق رأسك، فنزلت في خاصة، وهي لكم عامة
+(He ﷺ:) "Fast three days, or feed six poor persons, half a *ṣāʿ* of food to each, and shave your head." (Kaʿb:) So it came down about me in particular, and it is for you all.
+
+### K4520.01 · matn · plain
+> كانت قريش ومن دان دينها يقفون بالمزدلفة، وكانوا يسمون الحمس، وكان سائر العرب يقفون بعرفات
+ʿĀʾishah: Quraysh and those who followed their religion used to stand at al-Muzdalifah and were called the Ḥums, while the rest of the Arabs stood at ʿArafāt.
+
+### K4520.02 · matn · plain
+> فلما جاء الإسلام، أمر الله نبيه صلى الله عليه وآله وسلم أن يأتي عرفات، ثم يقف بها، ثم يفيض منها، فذلك قوله تعالى: ﴿ثم أفيضوا من حيث أفاض الناس﴾
+When Islam came, Allah commanded His Prophet ﷺ to go to ʿArafāt, stand there and then press on from it; that is His saying «Then press on from where the people press on».
+
+### K4528.01 · matn · plain
+> كانت اليهود تقول: إذا جامعها من ورائها جاء الولد أحول، فنزلت: ﴿نساؤكم حرث لكم فأتوا حرثكم أنى شئتم﴾
+Jābir: the Jews used to say that if a man came to her from behind, the child would be born cross-eyed; then there came down «Your women are a tilth for you, so come to your tilth as you wish».
+
+### K4529.01 · matn · plain
+> أن أخت معقل بن يسار طلقها زوجها، فتركها حتى انقضت عدتها فخطبها، فأبى معقل، فنزلت: ﴿فلا تعضلوهن أن ينكحن أزواجهن﴾
+al-Ḥasan: the sister of Maʿqil b. Yasār was divorced by her husband, who left her until her waiting period ended and then sought her hand; Maʿqil refused, and there came down «do not prevent them from marrying their husbands».
+
+### K4533.01 · matn · plain
+> أن النبي صلى الله عليه وآله وسلم قال يوم الخندق: حبسونا عن صلاة الوسطى حتى غابت الشمس
+ʿAlī: the Prophet ﷺ said on the day of al-Khandaq: "They kept us from the middle prayer until the sun set."
+
+### K4534.01 · matn · plain
+> كنا نتكلم في الصلاة، يكلم أحدنا أخاه في حاجته، حتى نزلت هذه الآية: ﴿حافظوا على الصلوات والصلاة الوسطى وقوموا لله قانتين﴾ فأمرنا بالسكوت
+Zayd b. Arqam: we used to talk in the prayer, one of us speaking to his brother about his need, until this verse came down: «Guard the prayers and the middle prayer, and stand before Allah devoutly»; so we were commanded to be silent.
+
+### M125.01 · matn · plain
+> لما نزلت على رسول الله صلى الله عليه وآله وسلم: ﴿لله ما في السماوات وما في الأرض وإن تبدوا ما في أنفسكم أو تخفوه يحاسبكم به الله
+Abū Hurayrah: when «To Allah belongs what is in the heavens and what is in the earth; and whether you show what is within yourselves or hide it, Allah will call you to account for it» came down to the Messenger of Allah ﷺ [al-Baqarah 284],
+
+### M125.02 · matn · plain
+> فاشتد ذلك على أصحاب رسول الله صلى الله عليه وآله وسلم
+it weighed heavily on the Companions of the Messenger of Allah ﷺ.
+
+### M125.03 · matn · plain
+> بل قولوا: سمعنا وأطعنا غفرانك ربنا وإليك المصير
+(He ﷺ:) "Rather say: We hear and obey; Your forgiveness, our Lord, and to You is the return."
+
+### M125.04 · matn · plain
+> فلما اقترأها القوم ذلت بها ألسنتهم. فأنزل الله في إثرها: ﴿آمن الرسول بما أنزل إليه
+When the people recited it and their tongues became submissive with it, Allah sent down after it «The Messenger has believed in what was sent down to him» [2:285].
+
+### M125.05 · matn · plain
+> فلما فعلوا ذلك نسخها الله تعالى. وأنزل الله عز وجل: لا يكلف الله نفسا إلا وسعها
+When they did that, Allah abrogated it, and sent down «Allah does not burden a soul beyond its capacity» [2:286].
+
+### M302.01 · matn · plain
+> أن اليهود كانوا، إذا حاضت المرأة فيهم، لم يؤاكلوها ولم يجامعوهن في البيوت. فسأل أصحاب النبي صلى الله عليه وآله وسلم
+Anas: among the Jews, when a woman menstruated they did not eat with her or keep company with them in the houses; so the Companions of the Prophet ﷺ asked.
