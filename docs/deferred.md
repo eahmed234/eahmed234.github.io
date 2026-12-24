@@ -1835,3 +1835,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Ṭufayl b. ʿAmr al-Dawsī
 - 2026-12-23 · ledger · I3.423.04 — print «أن رأسه خلق», apparently for «حلق», as the interpretation that follows suggests; reading taken: his head was shaved
 - 2026-12-23 · ledger · I3.423.10 — whom Ibn Abī Ḥātim means in «ولا أعلم روى عنه شيئا» is not named; reading taken: "I do not know that he related anything from him"
+- 2026-12-23 · ledger · S6.210.04 — the subject of «وقدم بدبابة ومنجنيق» is not named; reading taken: "he came with a testudo and a catapult", apparently al-Ṭufayl
+- 2026-12-23 · ledger · S6.210.05 — the speaker of «يا معشر الأزد» is not named, and «اللهي» in the text stands against «اللهبي» in the gloss; reading taken: speaker unnamed, al-Lahbī
