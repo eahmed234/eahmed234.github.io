@@ -2082,3 +2082,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · B 10:491 — al-Ḥakam, through Shuʿbah, finds no Badrī at Ṣiffīn but Khuzaymah b. Thābit, with "it is said" for Sahl; reading taken: Sahl at Ṣiffīn as fact, on the Ṣaḥīḥayn; the report not given
 - 2026-12-23 · fix · I 3:166 (I3.166.05) — «فيقول» is active, "and he would say", and the Messenger ﷺ is the nearest one named, but the page does not repeat who speaks; reading taken: "it was said", no speaker named
 - 2026-12-23 · fix · I 3:166 (I3.166.14) — *al-Iṣābah* prints «عبد الله بن مغفل» for the takbīr report, where K 4004 has «ابن معقل»; reading taken: the narrator is not named in the note
+
+## ʿUkkāshah b. Miḥṣan
+- 2026-12-24 · ledger · I4.440.09 — the Umm Qays report prints «قال» (masculine) after her name; reading taken: the words are hers
+- 2026-12-24 · ledger · I4.440.11 — «قيل» before the martyrdom in the riddah fighting may or may not cover the killer; reading taken: both kept as "it is said"
+- 2026-12-24 · ledger · I4.441.02 — Ibn al-Sakan distinguishes ʿUkkāshah al-Ghanmī from Ibn Miḥṣan, and Ibn Ḥajar says Ibn Miḥṣan may be so called; reading taken: the report is not attributed to Ibn Miḥṣan
