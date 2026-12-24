@@ -2555,3 +2555,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · I6.500.12 — the doubled «وزاد» and which report the addition belongs to; reading taken: an addition in the report of Ibn al-Kalbī from Abū Ṣāliḥ from Ibn ʿAbbās
 - 2026-12-24 · ledger · I6.500.14 — whether «ورمى عبد الله» is active or passive; reading taken: "was shot at (or thrown), and fell", no doer named
+- 2026-12-24 · rewrite · I4.473.02 — the nasab has a garbled link («بأمّ») and a bracketed part missing from one manuscript; reading taken: the nasab is given as far as ʿAwf, then "of ʿAns"
