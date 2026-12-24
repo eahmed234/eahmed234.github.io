@@ -52,7 +52,7 @@ Shās b. Qays, an aged man bitter against the Muslims, passed by men of al-Aws a
 
 ## Campaigns
 
-At [[Ghazwat Badr al-Kubrā|Badr]] the banner of al-Khazraj was with [[al-Ḥubāb b. al-Mundhir]] ﵁.[^s4.24] A total of 195 men of al-Khazraj are listed among those present, against 94 of al-Aws,[^s4.91] and six of the eight Anṣār killed there were of al-Khazraj.[^s4.75]
+At [[Ghazwat Badr al-Kubrā|Badr]] the banner of al-Khazraj was with [[al-Ḥubāb b. al-Mundhir]] ﵁.[^s4.24] A total of 195 men of al-Khazraj are listed among those present, against 94 of al-Aws, though the whole list holds more names than the number of those at Badr, because of disagreement over some of them.[^s4.91] Six of the eight Anṣār killed there were of al-Khazraj.[^s4.75]
 
 Before [[Ghazwat Uḥud|Uḥud]] the Prophet ﷺ gave the banner of al-Khazraj to al-Ḥubāb, or, it is said, to Saʿd b. ʿUbādah.[^s4.186] Banū Salimah, with Banū Ḥārithah of al-Aws, nearly lost heart.[^s4.189][^s3.398] When the Prophet ﷺ returned from the battle, the leading men of al-Aws and al-Khazraj spent the night at his door, fearing that the enemy would come back.[^s4.308]
 
