@@ -53,16 +53,17 @@ His wife Umm ʿAbdullāh and his children Mūsā, Ibrāhīm, Abū Burdah and Ab�
 
 ## Islam and emigration
 
-According to one view he accepted Islam and emigrated to [[Abyssinia|al-Ḥabashah]]. The majority hold that he returned to the land of his people and did not emigrate there, since [[Mūsā b. ʿUqbah]], Ibn Isḥāq and [[al-Wāqidī]] did not name him among the emigrants to al-Ḥabashah.[^i4.181]
-When news of the Prophet ﷺ reached him in Yemen, he set out as an emigrant to him with his two brothers.[^s5.135] With them were men of his people: fifty-three, or fifty-two, or simply "some", as the report has it.[^bukh4230] Their ship cast them ashore in al-Ḥabashah at the court of [[al-Najāshī (Aṣḥamah)|al-Najāshī]], where they met [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ and his companions. They reached the Prophet ﷺ when he had conquered [[Ghazwat Khaybar|Khaybar]], and he gave them a share of it.[^musl2502] The [[Wafd al-Ashʿariyyīn|Ashʿarīs]], Abū Mūsā among them, chanted as they drew near Madīnah, "Tomorrow we meet the loved ones, Muḥammad and his party."[^s6.273]
+According to one view he accepted Islam and emigrated to [[Abyssinia|al-Ḥabashah]]. The majority hold that he returned to the land of his people and did not emigrate there, since [[Mūsā b. ʿUqbah]], Ibn Isḥāq and [[al-Wāqidī]] did not name him among the emigrants to al-Ḥabashah.[^i4.181] By another account Ibn Isḥāq did list him among them. Abū ʿUmar rejected this: Abū Mūsā had set out from Yemen with a party of his people for Madīnah, the wind drove them to al-Ḥabashah, and he stayed there until he came with Jaʿfar. In support of Ibn Isḥāq, [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] cited in *al-Fatḥ* a report of Aḥmad, with a good chain, from Ibn Masʿūd, which names Abū Mūsā among some eighty men whom the Prophet ﷺ sent to al-Najāshī.[^s2.402]
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ claimed a greater right to the Prophet ﷺ than those of the ship because of his earlier hijrah. The Prophet ﷺ told [[Asmāʾ bint ʿUmays]] ﵂ that ʿUmar and his companions had one hijrah, while the people of the ship had two. Abū Mūsā and the others from the ship came to her in groups to ask about these words.[^musl2503]
+When news of the Prophet ﷺ reached him in Yemen, he set out as an emigrant to him with his two brothers.[^s5.135] With them were men of his people, whose number is reported as "a few" (*biḍʿ*), fifty-three or fifty-two.[^bukh4230] Their ship cast them ashore in al-Ḥabashah at the court of [[al-Najāshī (Aṣḥamah)|al-Najāshī]], where they met [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ and his companions. They reached the Prophet ﷺ when he had conquered [[Ghazwat Khaybar|Khaybar]], and he gave them a share of it.[^musl2502] The [[Wafd al-Ashʿariyyīn|Ashʿarīs]], Abū Mūsā among them, chanted as they drew near Madīnah, "Tomorrow we meet the loved ones, Muḥammad and his party."[^s6.273]
+
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ claimed a greater right to the Prophet ﷺ than those of the ship because of his earlier hijrah.[^bukh4230] The Prophet ﷺ told [[Asmāʾ bint ʿUmays]] ﵂ that ʿUmar and his companions had one hijrah, while the people of the ship had two. Abū Mūsā and the others from the ship came to her in groups to ask about these words.[^musl2503]
 
 Abū Mūsā said that after he and his brother came from Yemen they thought for a time that [[ʿAbdullāh b. Masʿūd]] ﵁ belonged to the Prophet's ﷺ household, so often did he and his mother go in to him.[^bukh3763]
 
 ## With the Prophet ﷺ
 
-On the way back to Madīnah from [[Khaybar]] the people raised their voices in *takbīr* over a valley. The Prophet ﷺ heard Abū Mūsā, behind his mount, saying "There is no power and no strength save with Allāh", and pointed him to these words as a treasure of Paradise.[^s5.150]
+When the Prophet ﷺ campaigned against [[Khaybar]], or set out for it, the people came over a valley and raised their voices in *takbīr*. The Prophet ﷺ heard Abū Mūsā, behind his mount, saying "There is no power and no strength save with Allāh", and pointed him to these words as a treasure of Paradise.[^bukh4205] The incident is also placed on the return from Khaybar to Madīnah.[^s5.150]
 
 Abū Mūsā related that he went out with the Prophet ﷺ on an expedition as one of six men who had a single camel, which they rode by turns. Their feet wore through, his nails fell off, and they wrapped rags (*riqāʿ*) on their feet. Having told this, he disliked having done so, as though he did not wish to make known something of his deeds.[^bukh4128] This is one explanation of the name of [[Ghazwat Dhāt al-Riqāʿ]], and [[al-Suhaylī]] and al-Nawawī preferred it. Al-Bukhārī and those who followed him placed that expedition after Khaybar, because Abū Mūsā was present at it and had arrived only after Khaybar.[^s5.180]
 
@@ -94,9 +95,9 @@ He narrated from the Prophet ﷺ, the four caliphs, Muʿādh, Ibn Masʿūd, [[Ub
 
 ## After the Prophet's ﷺ death
 
-When the Prophet ﷺ died he came to Madīnah, and he was present at the conquests of al-Shām and at the death of [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁.[^i4.182] ʿUmar appointed him over al-Baṣrah after dismissing [[al-Mughīrah b. Shuʿbah|al-Mughīrah]], and he conquered al-Ahwāz and Aṣbahān.[^i4.181][^i4.182] He also conquered al-Rayy, after its people broke the pact they had made with [[Ḥudhayfah b. al-Yamān]].[^b10.221] ʿUmar directed in his testament that no governor of his be kept for more than a year, but that al-Ashʿarī be kept for four.[^i4.182]
+When the Prophet ﷺ died he came to Madīnah, and he was present at the conquests of al-Shām and at the death of [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁.[^i4.182] ʿUmar appointed him over al-Baṣrah after dismissing [[al-Mughīrah b. Shuʿbah|al-Mughīrah]], and he conquered al-Ahwāz and Aṣbahān.[^i4.181][^i4.182] ʿUmar directed in his testament that no governor of his be kept for more than a year, but that al-Ashʿarī be kept for four.[^i4.182]
 
-ʿUthmān kept him at al-Baṣrah for a short while and then replaced him with ʿAbdullāh b. ʿĀmir;[^i4.182] the removal is also dated to the year 29, after six years as governor, or, as it is said, three.[^b10.230] He settled in al-Kūfah, where the people learned the law from him, until ʿUthmān appointed him its governor after dismissing Saʿīd b. al-ʿĀṣ.[^i4.182] When Saʿīd was turned back from the city, al-Ashtar put Abū Mūsā over the prayer and the frontier, the people accepted this, and ʿUthmān confirmed it.[^b11.320]
+ʿUthmān kept him at al-Baṣrah for a short while and then replaced him with ʿAbdullāh b. ʿĀmir.[^i4.182] The removal is placed in the year 29, after six years as governor, or, as it is said, three.[^b10.230] Earlier in ʿUthmān's caliphate, in the year 24, Abū Mūsā had conquered al-Rayy, after its people broke the pact they had made with [[Ḥudhayfah b. al-Yamān]].[^b10.208][^b10.221] He settled in al-Kūfah, where the people learned the law from him, until ʿUthmān appointed him its governor after dismissing Saʿīd b. al-ʿĀṣ.[^i4.182] When Saʿīd was turned back from the city, al-Ashtar put Abū Mūsā over the prayer and the frontier, the people accepted this, and ʿUthmān confirmed it.[^b11.320]
 
 When ʿAlī sent [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ to call out the people of al-Kūfah, Abū Mūsā and Abū Masʿūd told him that they disliked his haste in the matter, and he replied that he disliked their holding back.[^bukh7102]
 
@@ -106,13 +107,9 @@ Abū Mūsā had withdrawn from the conflict when he was sent for as ʿAlī's arb
 
 ## Death
 
-In an illness Abū Mūsā fainted, and his wife Umm ʿAbdullāh came crying aloud. When he came round he declared himself quit of those of whom the Messenger of Allāh ﷺ had declared himself quit: the woman who wails, shaves her head or tears her clothes in affliction.[^bukh1296][^musl104] The date and place of his death are disputed; his funeral prayer and burial are not recorded.
+In an illness Abū Mūsā fainted, and his wife Umm ʿAbdullāh came crying aloud. When he came round he declared himself quit of those of whom the Messenger of Allāh ﷺ had declared himself quit: the woman who wails, shaves her head or tears her clothes in affliction.[^bukh1296][^musl104]
 
-## Disputed points
-
-**Emigration to al-Ḥabashah.** Ibn Isḥāq listed him among the emigrants to al-Ḥabashah. Abū ʿUmar rejected this: Abū Mūsā had set out from Yemen with a party of his people for Madīnah, the wind drove them to al-Ḥabashah, and he stayed there until he came with Jaʿfar.[^s2.402] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] wrote in *al-Fatḥ* that Ibn Isḥāq's statement is supported by a report of Aḥmad, with a good chain, from Ibn Masʿūd, which names Abū Mūsā among some eighty men whom the Prophet ﷺ sent to al-Najāshī.[^s2.402]
-
-**Year and place of death.** Al-Baghawī reported that he died in "the year two", the decade not being stated, and also that it is said he died in 44, aged sixty-odd. Ibn Numayr and others affirmed the first date, and Abū Nuʿaym and others the second. Al-Haytham and others gave the year 50; Khalīfah added that it is also said to be (fifty-)one; al-Madāʾinī gave 53. Abū Bakr b. Abī Shaybah said that he lived sixty-three years. Whether he died in al-Kūfah or in Makkah is also disputed.[^i4.183]
+The year of his death is disputed. Al-Baghawī reported that he died in "the year two", the decade not being stated, and also that it is said he died in 44, aged sixty-odd. Ibn Numayr and others affirmed the first date, and Abū Nuʿaym and others the second. Al-Haytham and others gave the year 50; Khalīfah added that it is also said to be (fifty-)one; al-Madāʾinī gave 53. Abū Bakr b. Abī Shaybah said that he lived sixty-three years. Whether he died in al-Kūfah or in Makkah is also disputed.[^i4.183]
 
 ## References
 
@@ -128,6 +125,7 @@ In an illness Abū Mūsā fainted, and his wife Umm ʿAbdullāh came crying alou
 [^bukh3674]: *Ṣaḥīḥ al-Bukhārī*, no. 3674.
 [^bukh3763]: *Ṣaḥīḥ al-Bukhārī*, no. 3763.
 [^bukh4128]: *Ṣaḥīḥ al-Bukhārī*, no. 4128.
+[^bukh4205]: *Ṣaḥīḥ al-Bukhārī*, no. 4205.
 [^bukh4230]: *Ṣaḥīḥ al-Bukhārī*, no. 4230.
 [^bukh4232]: *Ṣaḥīḥ al-Bukhārī*, no. 4232.
 [^bukh4341]: *Ṣaḥīḥ al-Bukhārī*, no. 4341.
@@ -163,6 +161,7 @@ In an illness Abū Mūsā fainted, and his wife Umm ʿAbdullāh came crying alou
 [^i4.183]: *al-Iṣābah*, no. 4916 (4:183).
 [^i7.322]: *al-Iṣābah*, no. 10590 (7:322).
 [^b9.429]: *al-Bidāyah wa-l-Nihāyah*, 9:429.
+[^b10.208]: *al-Bidāyah wa-l-Nihāyah*, 10:208.
 [^b10.221]: *al-Bidāyah wa-l-Nihāyah*, 10:221.
 [^b10.230]: *al-Bidāyah wa-l-Nihāyah*, 10:230.
 [^b10.554]: *al-Bidāyah wa-l-Nihāyah*, 10:554.

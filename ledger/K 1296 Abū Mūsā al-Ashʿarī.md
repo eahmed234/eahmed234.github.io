@@ -1,12 +1,36 @@
 # Abū Mūsā al-Ashʿarī — Ṣaḥīḥayn (coverage pass)
 
-- pages read: K 1296, 1559, 2486, 3674, 4232, 4341–4345, 4415, 5048, 7097, 7102; M 104, 793, 2500, 2502–2503.
+- pages read: K 1296, 1559, 2486, 3674, 4128, 4205, 4230, 4232, 4341–4345, 4415, 5048, 7097, 7102; M 104, 793, 2500, 2502–2503.
 - taḥqīq: none entered.
 - feeds: Abū Mūsā al-Ashʿarī
 - skipped: isnāds; the parts of these reports that do not concern Abū Mūsā.
 - unsettled: M2502.01 (the brothers' names, against S5.135.02 which names only Abū Ruhm).
 
 ## Ṣaḥīḥayn
+
+### K4128.01 · matn · plain
+> خرجنا مع النبي صلى الله عليه وآله وسلم في غزاة ونحن ستة نفر، بيننا بعير نعتقبه، فنقبت أقدامنا، ونقبت قدماي وسقطت أظفاري، وكنا نلف على أرجلنا الخرق، فسميت غزوة ذات الرقاع
+Abū Mūsā: we went out with the Prophet ﷺ on an expedition, six men with one camel which we rode by turns; our feet wore through, my feet wore through and my nails fell off, and we wrapped rags on our feet; so it was named the expedition of Dhāt al-Riqāʿ.
+
+### K4128.02 · matn · plain
+> وحدث أبو موسى بهذا، ثم كره ذاك، قال: ما كنت أصنع بأن أذكره، كأنه كره أن يكون شيء من عمله أفشاه
+Abū Mūsā related this and then disliked having done so, as though he disliked making known anything of his deeds.
+
+### K4205.01 · matn · khilāf
+> لما غزا رسول الله صلى الله عليه وآله وسلم خيبر، أو قال: لما توجه رسول الله صلى الله عليه وآله وسلم، أشرف الناس على واد
+Abū Mūsā: when the Messenger of Allāh ﷺ campaigned against Khaybar — or he said: when he set out — the people looked down on a valley.
+
+### K4230.01 · matn · plain
+> إما قال: بضع، وإما قال: في ثلاثة وخمسين، أو: اثنين وخمسين رجلا من قومي
+(With Abū Mūsā were) men of his people: the narrator said either "a few" (*biḍʿ*), or fifty-three, or fifty-two.
+
+### K4230.02 · matn · plain
+> سبقناكم بالهجرة، فنحن أحق برسول الله صلى الله عليه وآله وسلم منكم
+ʿUmar said (to Asmāʾ): "We preceded you in the hijrah, so we have a better right to the Messenger of Allāh ﷺ than you."
+
+### K7102.03 · matn · plain
+> ما رأيناك أتيت أمرا أكره عندنا من إسراعك في هذا الأمر منذ أسلمت
+Abū Mūsā and Abū Masʿūd told ʿAmmār: since you accepted Islam we have not seen you do anything more hateful to us than your haste in this matter.
 
 ### M2502.01 · matn · plain
 > أنا وأخوان لي. أنا أصغرهما. أحدهما أبو بردة والآخر أبو رهم
