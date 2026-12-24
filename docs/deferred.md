@@ -2935,3 +2935,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Tamīm
 - 2026-12-24 · verify · I 1:252 — al-Aqraʿ's nisbah is printed «الدرامي»; reading taken: the note gives Mujāshiʿ only
 - 2026-12-24 · verify · S6.212.13 — the chapter heading does not say who «كانوا» are; reading taken: those ʿUyaynah went against were between al-Suqyā and the land of Banū Tamīm
+
+## al-Ṣafā
+- 2026-12-24 · verify · S2.231.04 — «فقلت: فإن شئت نبيا ملكا…» is printed in the first person beside third-person «فقال», so who puts the choice is unclear; reading taken: the note says the choice was offered, naming no speaker
