@@ -2827,3 +2827,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Masjid al-Ḥarām
 - 2026-12-24 · ledger · M1333.04 — «زمن زيد بن معاوية» as printed; reading taken: the name kept as printed, and a note need not name him
+- 2026-12-24 · fix · S 2:319 — the narrator is printed «سليمان بن خيثمة», and may be a reversal of the name; reading taken: the footnote gives it as printed, Sulaymān b. Khaythamah

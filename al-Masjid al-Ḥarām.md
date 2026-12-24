@@ -35,7 +35,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3425, 4289; *Subul al-Hudā*,
 
 ## The name and its extent
 
-In its strict sense the name denotes the Kaʿbah alone,[^s3.16] and the Kaʿbah is what is meant by it in the Qurʾānic command to turn one's face toward al-Masjid al-Ḥarām.[^s1.170] It is also used, by figurative extension, of the mosque surrounding the Kaʿbah, as in the ḥadīth on the merit of prayer in it, and of the houses of Makkah and the Ḥaram, the sacred precinct, around it.[^s3.17] According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the whole Ḥaram is al-Masjid al-Ḥarām.[^s1.198] Al-Māwardī held that wherever Allāh mentions al-Masjid al-Ḥarām the Ḥaram is meant, except in the command to turn toward it, where the Kaʿbah is meant.[^s3.16] Some take the name in the verse of the night journey to mean Makkah.[^s3.17]
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that in its strict sense the name denotes the Kaʿbah alone.[^s3.16] The Kaʿbah is what is meant by it in the Qurʾānic command to turn one's face toward al-Masjid al-Ḥarām.[^s1.170] The name is also used, by figurative extension, of the mosque surrounding the Kaʿbah, as in the ḥadīth on the merit of prayer in it, and of the houses of Makkah and the Ḥaram, the sacred precinct, around it.[^s3.17] According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the whole Ḥaram is al-Masjid al-Ḥarām.[^s1.198] Al-Māwardī held that wherever Allāh mentions al-Masjid al-Ḥarām the Ḥaram is meant, except in the command to turn toward it, where the Kaʿbah is meant.[^s3.16] Some take the name in the verse of the night journey to mean Makkah.[^s3.17]
 
 In the lifetime of the Prophet ﷺ no wall surrounded the House, and people prayed around it, until [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ built a low wall around it; [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]] ﵄ later built it.[^bukh3830]
 
@@ -43,7 +43,7 @@ In the lifetime of the Prophet ﷺ no wall surrounded the House, and people pray
 
 The Kaʿbah is also called al-Bayt al-Ḥarām, the Sacred House, and al-Bayt al-ʿAtīq, the Ancient House.[^s1.169][^s1.170] The Prophet ﷺ is reported to have said that Allāh named it al-ʿAtīq only because He freed it from tyrants, so that none has ever prevailed over it. Others explain the name by its being saved from drowning in the time of Nūḥ ﵊, or by its being the first house set up, but the ḥadīth is the preferable explanation.[^s1.170] Reports differ on who first built it. One gives the first building to the angels,[^s1.146] while in a report of Ibn ʿAbbās, Ādam ﵊ was the first to found it, and its site was effaced in the Flood until Ibrāhīm and Ismāʿīl ﵉ raised its foundations.[^s1.147]
 
-When the Kaʿbah was being built, the Prophet ﷺ carried stones with [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁.[^bukh1582] He later told [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ that [[Quraysh]] had fallen short of Ibrāhīm's foundations, and that were her people not so recently in unbelief, he would have pulled the House down, rebuilt it on those foundations and given it a rear door.[^bukh1585] Al-Ḥijr is the round wall on its western side,[^musl1333b] and part of the House lies within it.[^musl1333]
+When the Kaʿbah was being built, the Prophet ﷺ carried stones with [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁.[^bukh1582] When the building reached the place of the Corner (the Black Stone), the clans of Quraysh quarrelled, each wishing to raise it into place to the exclusion of the others. They agreed to accept the judgement of the first to come in upon them, and it was the Prophet ﷺ. He placed the Corner in a cloth, had each clan take a side of it and raise it together, and then set it in its place with his own hand.[^s2.171] He later told [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ that [[Quraysh]] had fallen short of Ibrāhīm's foundations, and that were her people not so recently in unbelief, he would have pulled the House down, rebuilt it on those foundations and given it a rear door.[^bukh1585] Al-Ḥijr is the round wall on its western side,[^musl1333b] and part of the House lies within it.[^musl1333]
 
 The Prophet ﷺ touched the Black Stone and kissed it.[^bukh1611] ʿUmar ﵁ kissed it, saying that he knew it was a stone that neither harmed nor benefited, and that he would not have kissed it had he not seen the Prophet ﷺ do so.[^bukh1597] After going round the House, the Prophet ﷺ prayed two rakʿahs behind the Maqām.[^bukh1600] He said of the water of [[Zamzam]] that it is food that nourishes and a cure for sickness.[^s1.181]
 
@@ -95,9 +95,9 @@ The House burnt when the people of al-Shām attacked Makkah in the time of Yazī
 
 **Makkah or Madīnah.** Scholars differ over whether the mosque of Makkah or that of [[al-Madīnah al-Munawwarah|Madīnah]] is the more excellent.[^s12.353] Al-Shāfiʿī and the majority hold that the mosque of Makkah is superior, so that the exception in the ḥadīth means that prayer in it is better than prayer in the Prophet's mosque. Mālik and those who agree with him hold that prayer in the Prophet's mosque is the better, but by less than a thousand.[^musl1394b] In a report of Ibn ʿUmar ﵄ from the Prophet ﷺ, prayer in al-Masjid al-Ḥarām is superior to prayer in his mosque by a hundred prayers.[^s12.352] A report from Anas, in Ibn Mājah, values a prayer in al-Masjid al-Ḥarām at a hundred thousand prayers.[^s3.108]
 
-**The forty years.** Ibn al-Jawzī noted a difficulty in the forty years: Ibrāhīm built the Kaʿbah and Sulaymān built Bayt al-Maqdis, with more than a thousand years between them.[^s1.143] His answer was that the ḥadīth refers to the first founding of each mosque, which was not by these two.[^s1.144] Ibn Ḥibbān instead took the report at its apparent sense.[^s1.144]
+**The forty years.** Ibn al-Jawzī noted a difficulty in the forty years: Ibrāhīm built the Kaʿbah and Sulaymān built Bayt al-Maqdis, with more than a thousand years between them.[^s1.143] His answer was that the ḥadīth refers to the first founding of each mosque, which was not by these two.[^s1.144] Ibn Ḥibbān instead took the report at its apparent sense.[^s1.144] Ḍiyāʾ al-Dīn al-Maqdisī answered him much as Ibn al-Jawzī had answered the difficulty,[^s1.144] and Ibn Ḥajar favoured Ibn al-Jawzī's explanation.[^s1.145]
 
-**Where the night journey began.** Besides the report that places the Prophet ﷺ at the House, others say that he was in his own house, in the house of Umm Hāniʾ, or in the Shiʿb of [[Abū Ṭālib]]. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] reconciled them: he was in Umm Hāniʾ's house, by the Shiʿb, and was taken from there to the mosque and then mounted on al-Burāq at its door.[^s3.64]
+**Where the night journey began.** Besides the report that places the Prophet ﷺ at the House, others say that he was in his own house, in the house of Umm Hāniʾ, or in the Shiʿb of [[Abū Ṭālib]]. Ibn Ḥajar reconciled them: he was in Umm Hāniʾ's house, by the Shiʿb, and was taken from there to the mosque and then mounted on al-Burāq at its door.[^s3.64]
 
 ## References
 
@@ -132,6 +132,7 @@ The House burnt when the people of al-Shām attacked Makkah in the time of Yazī
 [^musl2797]: *Ṣaḥīḥ Muslim*, no. 2797.
 [^s1.143]: *Subul al-Hudā*, 1:143.
 [^s1.144]: *Subul al-Hudā*, 1:144.
+[^s1.145]: *Subul al-Hudā*, 1:145.
 [^s1.146]: *Subul al-Hudā*, 1:146.
 [^s1.147]: *Subul al-Hudā*, 1:147.
 [^s1.165]: *Subul al-Hudā*, 1:165.
@@ -141,7 +142,8 @@ The House burnt when the people of al-Shām attacked Makkah in the time of Yazī
 [^s1.181]: *Subul al-Hudā*, 1:181.
 [^s1.198]: *Subul al-Hudā*, 1:198, from Saʿīd b. Manṣūr.
 [^s3.4]: *Subul al-Hudā*, 3:4.
-[^s2.319]: *Subul al-Hudā*, 2:319, from Khaythamah b. Sulaymān.
+[^s2.171]: *Subul al-Hudā*, 2:171.
+[^s2.319]: *Subul al-Hudā*, 2:319, from Sulaymān b. Khaythamah.
 [^s3.16]: *Subul al-Hudā*, 3:16, from al-Māwardī and Ibn Ḥajar.
 [^s3.17]: *Subul al-Hudā*, 3:17, from Ibn Ḥajar.
 [^s3.23]: *Subul al-Hudā*, 3:23, from Abū Ḥayyān.
