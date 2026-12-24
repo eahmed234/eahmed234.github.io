@@ -2175,8 +2175,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Abū Usayd al-Sāʿidī
 
-- 2026-12-24 · ledger · I5.536.03 — the first age at death is printed «ثمان» with no tens; reading taken: "eight", as printed, a figure a note should not supply or complete
-- 2026-12-24 · ledger · I5.536.04 — whether «وهو آخر البدريين موتا» is still al-Wāqidī's; reading taken: stated with no speaker named
+- 2026-12-24 · ledger · I5.536.03 — the first age at death is printed «ثمان» with no tens; settled by the fix after the blind audit: it shares the «وسبعين» that follows, seventy-eight
+- 2026-12-24 · ledger · I5.536.04 — whether «وهو آخر البدريين موتا» is still al-Wāqidī's; reading taken: stated with no speaker named, beside al-Wāqidī's date of 60 AH and the rival years 40 and 30
+- 2026-12-24 · fix · K 3807 — ledger has no entry for the reply to Saʿd «قد فضلكم على ناس كثير»; reading taken: the Prophet ﷺ had preferred Saʿd's people to many others
 - 2026-12-24 · rewrite · I5.535.10 — «المبذر» among the children (perhaps a misprint; al-Bukhārī names a son al-Mundhir); reading taken: both kept, al-Mubadhdhir as printed
 - 2026-12-24 · rewrite · K5637 — whether the woman in the fort of Banū Sāʿidah is the Jawniyyah of K5255; reading taken: told on Sahl's authority, neither identified with it nor called another occasion
 - 2026-12-24 · rewrite · S11.226.01 — the man sent is printed «أبا أسد»; reading taken: only Qatādah's report naming Abū Usayd is used

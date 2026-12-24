@@ -37,7 +37,7 @@ primary_source: "*al-Iṣābah*, 5:535–536 (no. 7644)"
 
 *Mālik b. Rabīʿah of Banū Sāʿidah, standard-bearer of his clan at the Conquest*
 
-Abū Usayd Mālik b. Rabīʿah al-Sāʿidī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and the campaigns after them, and carried the banner of [[Banū Sāʿidah]] on the day of [[Fatḥ Makkah|the Conquest]].[^i5.535] He was the last of those who were at Badr to die.[^i5.536]
+Abū Usayd Mālik b. Rabīʿah al-Sāʿidī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and the campaigns after them, and carried the banner of [[Banū Sāʿidah]] on the day of [[Fatḥ Makkah|the Conquest]].[^i5.535] He was the last of those who were at Badr to die, in 60 AH by [[al-Wāqidī]]'s date; it is also said that he died in 40 or 30 AH.[^i5.536]
 
 ## Name and lineage
 
@@ -65,13 +65,13 @@ When his son al-Mundhir was born, the child was brought to the Prophet ﷺ, who 
 
 Abū Usayd narrated ḥadīths from the Prophet ﷺ. Those who narrated from him include his children Ḥumayd, al-Zubayr and al-Mubadhdhir; his *mawālī* ʿAlī b. ʿUbayd and Abū Saʿīd; the Companions [[Anas b. Mālik|Anas]] and Sahl b. Saʿd ﵄; and, among the Successors, ʿAbbās b. Sahl, ʿAbd al-Malik b. Saʿīd b. Suwayd, Abū Salamah and others.[^i5.535][^i5.536]
 
-He reported that the Prophet ﷺ said: "The best of the houses of the Anṣār are [[Banū al-Najjār]], then [[Banū ʿAbd al-Ashhal]], then Banū al-Ḥārith b. al-Khazraj, then Banū Sāʿidah, and in all the houses of the Anṣār there is good."[^bukh3789] When [[Saʿd b. ʿUbādah]] ﵁ felt that others had been preferred to his people, he was told that they had been preferred to many.[^bukh3807] Abū Usayd defended his report: "Had I been lying, I would have begun with my own people, Banū Sāʿidah."[^musl2511]
+He reported that the Prophet ﷺ said: "The best of the houses of the Anṣār are [[Banū al-Najjār]], then [[Banū ʿAbd al-Ashhal]], then Banū al-Ḥārith b. al-Khazraj, then Banū Sāʿidah, and in all the houses of the Anṣār there is good."[^bukh3789] When [[Saʿd b. ʿUbādah]] ﵁ felt that others had been preferred to his people, he was told that the Prophet ﷺ had preferred his people to many others.[^bukh3807] Abū Usayd defended his report: "Had I been lying, I would have begun with my own people, Banū Sāʿidah."[^musl2511]
 
 He also narrated how the Prophet ﷺ gathered [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ and his children and covered them with his wrap,[^s11.445] and how [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ was shrouded in a woollen cloak too short to cover both his head and his feet.[^s4.225]
 
 ## Old age and death
 
-He was short, with much hair, white of head and beard, and his sight had gone. [[al-Wāqidī|Al-Wāqidī]] put his death in 60 AH; it is said that he was seventy-five, and it is said eighty.[^i5.536]
+He was short, with much hair, white of head and beard, and his sight had gone. Al-Wāqidī put his death in 60 AH, at the age of seventy-eight; it is also said that he was seventy-five, and it is said eighty.[^i5.536]
 
 It is also said that he died in 40 AH, and that he died in 30 AH, in the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁. Abū ʿUmar called this a very wide disagreement.[^i5.536]
 
