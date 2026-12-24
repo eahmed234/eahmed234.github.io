@@ -4,7 +4,6 @@ arabic: قتادة بن النعمان
 aliases:
   - Qatadah b. al-Nu'man
   - Qatadah ibn al-Nu'man
-  - Dhū al-ʿAyn
 type: person
 tags:
   - person
@@ -15,43 +14,70 @@ tags:
   - uhudi
   - unverified
 lineage: "Qatādah b. al-Nuʿmān b. Zayd b. ʿĀmir b. Sawād b. Ẓafar al-Awsī al-Ẓafarī"
-clan: "Banū Ẓafar (clan of [[al-Aws]])"
-kunya: "Abū ʿAmr, and said to be Abū ʿAbdillāh or Abū ʿUthmān"
+clan: "Ẓafar, of [[al-Aws]]"
+kunya: "Abū ʿAmr; also given as Abū ʿAbdillāh; it is said Abū ʿUthmān"
+mother: "Unaysah bint Qays al-Najjāriyyah"
+siblings: "[[Abū Saʿīd al-Khudrī]] (maternal half-brother)"
+children: "ʿUmar b. Qatādah"
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
   - "[[Ghazwat Uḥud]]"
   - "[[Ghazwat Ḥunayn]]"
+death: "23 AH, in the caliphate of ʿUmar, aged 65; it is also said 22 AH"
 primary_source: "*al-Iṣābah*, 5:317–319 (no. 7091)"
 ---
 
 # Qatādah b. al-Nuʿmān (قتادة بن النعمان)
-*The Badri Archer of Banū Ẓafar, Maternal Brother of Abū Saʿīd al-Khudrī, and He Whose Eye Was Restored by the Prophetic Palm*
 
-## 1. Lineage & Early Islam
-**Qatādah b. al-Nuʿmān** ﵁ belongs to the clan of Banū Ẓafar of the Aws tribe. His lineage traces through Qatādah b. al-Nuʿmān b. Zayd b. ʿĀmir b. Sawād b. Ẓafar al-Awsī al-Ẓafarī (*al-Iṣābah*, 5:317).
+*The Companion of Badr whose eye the Prophet ﷺ restored*
 
-He was the maternal brother of the eminent Companion **[[Abū Saʿīd al-Khudrī]]** ﵁, their mother being Unaysah bint Qays al-Najjāriyyah (*al-Iṣābah*, 5:318).
+**Qatādah b. al-Nuʿmān** ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who fought at [[Ghazwat Badr al-Kubrā|Badr]] and is known for the eye that was struck from its place and that the Prophet ﷺ put back.[^i5.318][^b10.200] He was one of the noted archers, and the maternal half-brother of [[Abū Saʿīd al-Khudrī]] ﵁.[^b10.200]
 
-According to Ibn Shāhīn citing Ibn Abī Dāwūd, Qatādah was the very first Companion to enter Madīnah bringing a chapter of the Qurʾān—namely **[[Sūrat Maryam]]** (*al-Iṣābah*, 5:318).
+## Lineage and family
 
-## 2. Key Sīrah Milestones
+He was Qatādah b. al-Nuʿmān b. Zayd b. ʿĀmir b. Sawād b. Ẓafar, of [[al-Aws]] and then of Ẓafar.[^i5.317] His mother, Unaysah bint Qays al-Najjāriyyah, was also the mother of Abū Saʿīd al-Khudrī.[^i5.318] Qatādah was the elder of the two brothers.[^b10.200] His kunyah was Abū ʿAmr; he is also given the kunyah Abū ʿAbdillāh, and it is said that it was Abū ʿUthmān.[^i5.318]
 
-### The Veteran of Badr & The Miracle of the Restored Eye
-Qatādah witnessed **[[Ghazwat Badr al-Kubrā]]** alongside the Messenger of Allāh ﷺ and stood steadfast in the subsequent campaigns (*al-Iṣābah*, 5:318).
+He is reported to have been the first to enter [[al-Madīnah al-Munawwarah|al-Madīnah]] with a sūrah of the Qurʾān, [[Sūrat Maryam]].[^i5.318]
 
-During battle (transmitted in narrations regarding Badr, and through other well-attested routes regarding **[[Ghazwat Uḥud]]**), an enemy missile struck Qatādah in the eye, causing his eyeball to dislodge and spill down upon his cheek (*al-Iṣābah*, 5:318). When the Companions intended to sever the tendon, they halted to consult the Prophet ﷺ. The Messenger of Allāh ﷺ forbade cutting it, took the displaced eyeball in his blessed palm, placed it back into its socket, and gently pressed it into place (*al-Iṣābah*, 5:318).
+## Campaigns
 
-The eye was miraculously restored to perfect health; it became the sharper and more beautiful of his two eyes, such that observers could not distinguish which eye had been injured (*al-Iṣābah*, 5:318).
+He was present at Badr,[^bukh3997][^i5.318] and was with the Prophet ﷺ on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^i5.319] He was also among the men of the Anṣār in the army that was to march under [[Usāmah b. Zayd]] ﵄ in the [[Sariyyat Usāmah b. Zayd|expedition]] the Prophet ﷺ ordered in Ṣafar of the year 11.[^s6.248]
 
-### The Luminous Palm Branch
-On a stormy, pitch-black night, the Prophet ﷺ stepped out for the ʿIshāʾ prayer when a flash of lightning illuminated the courtyard. Seeing Qatādah present, the Prophet ﷺ inquired why he ventured out in such darkness; Qatādah replied that he wished to attend the prayer because attendees were few (*al-Iṣābah*, 5:319). 
+## The restored eye
 
-Upon completing the prayer, the Prophet ﷺ handed him a dry palm stalk (*ʿurjūn*), telling him: *"Take this, for it will illuminate ten spans before you and ten spans behind you"* (*al-Iṣābah*, 5:319).
+Qatādah's eye was struck so that the eyeball flowed down onto his cheek. In one report, which places this at Badr, those present wanted to cut it off but first consulted the Prophet ﷺ, who forbade it. He called for Qatādah, set his palm on the eyeball and pressed it back, and afterwards it could not be told which eye had been injured.[^i5.318] Other reports place the injury at [[Ghazwat Uḥud|Uḥud]], where the Prophet ﷺ returned the eye, and it became the sounder of the two.[^i5.318][^b9.397]
 
-### Later Campaigns & Passing
-Qatādah accompanied the Prophet ﷺ at **[[Ghazwat Ḥunayn]]** as recorded by al-Wāqidī (*al-Iṣābah*, 5:319).
+The day of the injury is disputed. Some routes from his grandson ʿĀṣim b. ʿUmar b. Qatādah place it at Badr, and others at Uḥud, as does a route from Abū Saʿīd.[^i5.318] [[Ibn Isḥāq]] and others also place it at Uḥud.[^b9.397] Al-Dāraquṭnī further reported that both his eyes were struck and that the Prophet ﷺ returned both, but the well-known account is that of a single eye.[^b9.398]
 
-He passed away during the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁. ʿUmar led the funeral prayer over him and personally descended into his grave to lay him to rest (*al-Iṣābah*, 5:319).
+## The night of the lightning
 
-## 3. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 5, pp. 317–319 (biography no. 7091).
+One stormy night, as the Prophet ﷺ came out for the ʿIshāʾ prayer, a flash of lightning showed him Qatādah. He asked what had brought him out at night, and Qatādah answered: "Messenger of Allāh, those who attend ʿIshāʾ are few, so I wished to attend it." The Prophet ﷺ told him to come to him after praying, and when he had finished gave him a palm stalk (*ʿurjūn*), saying that it would give him light. He also told him that when he entered his house and saw a dark shape in a corner, he should strike it before it spoke, for it was a devil. Another version of the account says that it was in the form of a hedgehog.[^i5.319]
+
+## Narration
+
+He narrated ḥadīths from the Prophet ﷺ, and his brother Abū Saʿīd, his son ʿUmar b. Qatādah, Maḥmūd b. Labīd and others narrated from him.[^i5.318] Abū Saʿīd related from him that in the time of the Prophet ﷺ a man stood in the last part of the night reciting *Qul huwa Allāhu aḥad* and adding nothing to it, and that in the morning a man came to the Prophet ﷺ about it.[^bukh5014] In Abū Saʿīd's like report, the man who came seemed to think it little, and the Prophet ﷺ swore that it equals a third of the Qurʾān.[^bukh5013] Another report from Qatādah has the Prophet ﷺ say that when Allāh loves a servant, He shields him from this world as one of you keeps water from his sick one.[^s12.130]
+
+When Abū Saʿīd returned from a journey and was offered meat from the ʿĪd al-Aḍḥā sacrifice, he would not eat it until he had asked about it. He went to Qatādah, who told him that after he had left, a new ruling had abrogated the prohibition on eating sacrificial meat after three days.[^bukh3997]
+
+## Later life and death
+
+He commanded the vanguard of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ when ʿUmar came to al-Shām.[^b10.200] He died in ʿUmar's caliphate at the age of sixty-five. ʿUmar prayed over him and went down into his grave.[^i5.319] His death is placed in the year 23 according to the well-known view; it is also said that he died the year before.[^b10.200]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^i5.317]: *al-Iṣābah*, no. 7091 (5:317).
+[^i5.318]: *al-Iṣābah*, no. 7091 (5:318).
+[^i5.319]: *al-Iṣābah*, no. 7091 (5:319): Ḥunayn from al-Wāqidī; the night of the lightning from Aḥmad and al-Ṭabarānī; his death from Ibn Abī Ḥātim, Ibn Ḥibbān and others.
+[^s6.248]: *Subul al-Hudā*, 6:248.
+[^s12.130]: *Subul al-Hudā*, 12:130, from Abū Nuʿaym.
+[^bukh3997]: *Ṣaḥīḥ al-Bukhārī*, no. 3997.
+[^bukh5013]: *Ṣaḥīḥ al-Bukhārī*, no. 5013.
+[^bukh5014]: *Ṣaḥīḥ al-Bukhārī*, no. 5014.
+[^b9.397]: *al-Bidāyah*, 9:397.
+[^b9.398]: *al-Bidāyah*, 9:398.
+[^b10.200]: *al-Bidāyah*, 10:199–200.
