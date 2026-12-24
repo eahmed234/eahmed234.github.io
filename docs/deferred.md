@@ -2186,3 +2186,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.220.10 — the talbiyah is printed «وتحللي من الأرض حيث حسبت», apparently for «حبست»; reading taken: the sense of release where held, the Arabic not to be quoted
 - 2026-12-24 · ledger · I8.221.05 — whether «وهو أرجح» is Ibn Mandah's judgement or Ibn Ḥajar's; reading taken: the verdict stated with no one named
 - 2026-12-24 · rewrite · I8.221.05 — Ḍubāʿah's sister is printed «أم حكيم» here and «أم الحكم» on 8:220; reading taken: each as printed, not equated
+
+## Asmāʾ bint Abī Bakr
+- 2026-12-24 · ledger · I8.014.06 — Abū Nuʿaym's year of her death is printed «سنة أربع وعشرين», impossible beside her outliving her son, apparently for seventy-four; reading taken: entered as printed, not to be used for the year
+- 2026-12-24 · ledger · S12.83.01 — the word for where her swelling was is broken across 12:82–83 and unclear; reading taken: the place is not named
