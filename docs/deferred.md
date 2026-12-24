@@ -2333,3 +2333,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S3.245.14 — «في أسفاره وطف», apparently for «أشفاره» (glossed 3:261); reading taken: "his lashes long"
 - 2026-12-24 · rewrite · S3.246.13 — «بسند حسنه والحافظ ابن كثير» does not clearly say who graded the chain; reading taken: "graded as having a good chain", no one named
 - 2026-12-24 · verify · S3.244.12 — «وإذا القوم مرملون مسنتون» can mean her people or the travellers (I8.476.04 «وكان القوم مرملين»); reading taken: "the people were out of provisions and stricken by drought", not identified
+
+## al-Akhnas b. Sharīq
+- 2026-12-24 · ledger · I1.192.01 — the lineage prints «عبد العزى», where the editors' note at *Subul* 6:42 has «عبد العزيز»; reading taken: ʿAbd al-ʿUzzā, as in the *al-Iṣābah* matn
+- 2026-12-24 · ledger · I1.192.06 — how much of the preceding account «ذكره أبو موسى عن ابن شاهين» covers is not marked; reading taken: the byname, Islam and death stated with no speaker named
