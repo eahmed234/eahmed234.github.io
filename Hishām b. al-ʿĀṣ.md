@@ -34,11 +34,11 @@ He was Hishām b. al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Sahm, of [[Ban�
 
 ## Islam and emigration to al-Ḥabashah
 
-He accepted Islam early and emigrated to al-Ḥabashah.[^i6.423] He is listed among those of the second emigration there.[^s2.407] He was among those who came back to Makkah from al-Ḥabashah.[^s2.369]
+He accepted Islam early and emigrated to al-Ḥabashah.[^i6.423] He became Muslim before ʿAmr.[^b9.612] He is listed among those of the second emigration to al-Ḥabashah.[^s2.407] He was among those who came back from there to Makkah.[^s2.369]
 
 ## Held back in Makkah
 
-When the Muslims were emigrating to Madīnah, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, [[ʿAyyāsh b. Abī Rabīʿah|ʿAyyāsh]] ﵁ and Hishām arranged to meet at al-Tanāḍub, above [[Sarif]], agreeing that if one of them had not arrived by morning, he had been held back and the others should go on. ʿUmar and ʿAyyāsh arrived, but Hishām's people had found him out and stopped him. He was put to trial over his religion and succumbed.[^s3.226]
+When the Muslims were emigrating to Madīnah, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, [[ʿAyyāsh b. Abī Rabīʿah|ʿAyyāsh]] ﵁ and Hishām arranged to meet at al-Tanāḍub, above [[Sarif]], agreeing that if one of them had not arrived by morning, he had been held back and the others should go on. ʿUmar and ʿAyyāsh arrived, but Hishām's people had found him out and stopped him. He was put to trial and succumbed.[^s3.226]
 
 ʿUmar and those with him used to say that Allāh would accept no repentance from people who had known Him and then returned to unbelief because of a trial, and those who had succumbed said the same of themselves. After the Prophet ﷺ came to Madīnah, Allāh sent down the verses that begin "O My servants who have transgressed against themselves, do not despair of the mercy of Allāh" (al-Zumar 39:53–55). ʿUmar wrote them on a sheet and sent it to Hishām. Hishām read it at [[Dhū Ṭuwā]] without understanding it until he asked Allāh to make him understand; it then came to his heart that the verses had been sent down about them and about what they had been saying of themselves.[^s3.226]
 
@@ -60,7 +60,7 @@ The Prophet ﷺ said: "The two sons of al-ʿĀṣ are believers: Hishām and ʿA
 
 ## Death
 
-At Ajnādayn, Hishām, a righteous man, saw some of the Muslims drawing back. He threw the *mighfar* (mail covering) from his face and advanced into the front of the enemy, shouting: "Company of Muslims, to me, to me! I am Hishām b. al-ʿĀṣ! Is it from Paradise that you flee?" He fought until he was killed.[^i6.424] When the Rūm were routed, they reached a place that only one person at a time could cross and fought over it; Hishām fought there until he was killed, and his body fell across the gap and blocked it. The Muslims, reaching it, shrank from treading on him. ʿAmr told them that Allāh had granted him martyrdom and raised up his spirit, and that this was only a body. He rode over it and the people followed until it was cut to pieces; ʿAmr afterwards gathered the remains and buried them.[^i6.424]
+At Ajnādayn, Hishām, a righteous man, saw some of the Muslims drawing back. He threw the *mighfar* (mail covering) from his face and advanced into the front of the enemy, shouting: "Company of Muslims, to me, to me! I am Hishām b. al-ʿĀṣ! Is it from Paradise that you flee?" He fought until he was killed.[^i6.424] According to another account, when the Rūm were routed at Ajnādayn, they reached a place that only one person at a time could cross and fought over it; Hishām fought there until he was killed, and his body fell across the gap and blocked it. The Muslims, reaching it, shrank from treading on him. ʿAmr told them that Allāh had granted him martyrdom and raised up his spirit, and that this was only a body. He rode over it and the people followed until it was cut to pieces; ʿAmr afterwards gathered the remains and buried them.[^i6.424]
 
 ## Disputes
 
