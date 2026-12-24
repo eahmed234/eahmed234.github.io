@@ -2167,3 +2167,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I3.266.02 — same point; reading taken now: the settling in Banū Zurayq is told as part of "the account of Sufyān"
 - 2026-12-24 · verify · B9.543.93 — whether «ويقال» opening the passage on where the commanders encamped also covers Shuraḥbīl in al-Urdunn; reading taken: "it is said"
 - 2026-12-24 · fix · I3.266.09 — whether «ويقال» before the same-day plague clause also covers the age of sixty-seven; reading taken: "He is said to have been sixty-seven"
+## al-Barāʾ b. Mālik
+
+- 2026-12-24 · ledger · I1.414.03 — «يعني بالحريق» is unclear (a place name or a misprint); reading taken: "meaning at al-Ḥarīq", as printed, to be left out of notes
+- 2026-12-24 · rewrite · S10.98.06 — the gloss of «يتستر» ("the one who goes out in the expedition") does not suit the sentence it glosses, where Tustar seems meant; reading taken: the gloss and that clause are left out
+- 2026-12-24 · rewrite · I1.414.04 — the page does not say the fortress where hooks caught Anas was at Tustar; reading taken: "one of the enemy's fortresses", not placed

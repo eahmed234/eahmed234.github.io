@@ -13,77 +13,93 @@ tags:
 aliases:
   - al-Barāʾ b. Mālik al-Anṣārī
   - Bara ibn Malik
-  - Hero of the Garden of Death
 clan: Banū al-Najjār
 tribe: al-Khazraj
-birth: Madīnah
-death: 20 AH (Tustar)
 father: Mālik b. al-Naḍr
 brother: "[[Anas b. Mālik]] ﵁"
-role: Intrepid Warrior of the Anṣār, Breacher of the Garden of Death at Yamāmah, and Martyr of Tustar
-primary_source: "*al-Iṣābah*, 1:413–414 (entry 620)"
+battles:
+  - "The campaigns with the Prophet ﷺ except Badr"
+  - al-Yamāmah
+  - Tustar
+death_hijri: "20; it is also said earlier, or 23"
+death_place: Tustar
+primary_source: "*al-Iṣābah*, no. 620 (1:412–414)"
 ---
 
 # al-Barāʾ b. Mālik (البراء بن مالك الأنصاري)
-*The Fearless Champion of the Anṣār, Hero of the Garden of Death, and the Supplicant whose Oath Allāh Fulfilled*
+*Camel-chanter of the Prophet ﷺ, who threw himself into the garden at al-Yamāmah and was martyred at Tustar*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 1:413–414 (entry 620).
+al-Barāʾ b. Mālik al-Anṣārī ﵁, the brother of [[Anas b. Mālik]] ﵁, chanted to the camels for the Prophet ﷺ.[^i1.412] The Prophet ﷺ named him among those whose oath Allāh would fulfil. He fought in the walled garden where Musaylimah had taken refuge on the day of al-Yamāmah, and was martyred at Tustar.[^i1.413][^i1.414]
 
----
+## Lineage and family
 
-## 1. Lineage & Kinship
+His father was [[Mālik b. al-Naḍr]],[^i1.412] and the line of his brother Anas runs al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār, of the [[al-Anṣār|Anṣār]] and [[al-Khazraj]].[^i1.275][^i1.276] He was the elder of the two brothers.[^b9.333] Whether they shared a mother is disputed.[^i1.412]
 
-al-Barāʾ was an intrepid Anṣārī hero belonging to the clan of Banū al-Najjār of the Khazraj (*al-Iṣābah*, 1:412–413).
+## With the Prophet ﷺ
 
-- **Full Paternal Lineage**: al-Barāʾ b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundub b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār al-Anṣārī al-Khazrajī al-Najjārī (*al-Iṣābah*, 1:412).
-- **Brotherhood**: He was the brother of the venerable servant of the Prophet ﷺ, **[[Anas b. Mālik]]** ﵁ (*al-Iṣābah*, 1:412).
-- **Vocal Gifts & Chanting**: Possessing a resonant, melodious voice, al-Barāʾ chanted camel-driving poetry (*ḥudāʾ*) for the men during expeditions with the Prophet ﷺ (*al-Iṣābah*, 1:413).
+al-Barāʾ was present with the Messenger of Allāh ﷺ at all the campaigns except [[Ghazwat Badr al-Kubrā|Badr]].[^i1.413]
 
----
+He had a fine voice and used to chant *rajaz* verses for the Messenger of Allāh ﷺ on some of his journeys. The Prophet ﷺ said to him, "Beware of the glass vessels," and he stopped.[^i1.413] Anas called him the camel-chanter of the men.[^i1.413]
 
-## 2. Participation in Sīrah Campaigns
+## The oath that is fulfilled
 
-al-Barāʾ witnessed the military expeditions alongside the Messenger of Allāh ﷺ following the Battle of Badr, fighting steadfastly at **[[Ghazwat Uḥud]]**, **[[Ghazwat al-Khandaq]]**, and subsequent campaigns (*al-Iṣābah*, 1:413). 
+[[Abū Hurayrah]] ﵁ narrated that the Prophet ﷺ said: "Many a dishevelled one, turned away from doors, were he to swear an oath by Allāh, Allāh would fulfil it."[^musl2622] In another report he named al-Barāʾ: "Many a one dishevelled and dust-covered, to whom no heed is paid, were he to swear an oath by Allāh, Allāh would fulfil it; among them is al-Barāʾ b. Mālik."[^i1.414] A further wording, which also names him, speaks of the weak who are held of no account, wearing two ragged garments.[^s10.98]
 
-He was renowned for an unmatched courage in single combat; it is recorded that in his lifetime of jihad he personally vanquished one hundred warriors in single duel combat, beyond those he slew in collective skirmishes (*al-Iṣābah*, 1:413).
+## After the Prophet's ﷺ death
 
----
+Anas told of an encounter with an enemy in which the Muslims turned in flight while [[Khālid b. al-Walīd]] ﵁ and al-Barāʾ stood firm. Khālid told al-Barāʾ to rise, the two mounted, and Khālid addressed the Muslims: "There is nothing but Paradise, and there is no way to al-Madīnah." He then charged with them and routed the polytheists.[^b10.132]
 
-## 3. The Prophetic Distinction
+### al-Yamāmah
 
-The Messenger of Allāh ﷺ singled out al-Barāʾ for an extraordinary spiritual distinction, declaring:
-> «رُبَّ أَشْعَثَ أَغْبَرَ لَا يُؤْبَهُ لَهُ، لَوْ أَقْسَمَ عَلَى اللَّهِ لَأَبَرَّهُ، مِنْهُمُ الْبَرَاءُ بْنُ مَالِكٍ»
-> *"How many a disheveled, dust-covered soul whom people disregard, if he were to swear an oath upon Allāh, Allāh would surely fulfill it for him; among them is al-Barāʾ b. Mālik!"* (*al-Iṣābah*, 1:414).
+On the day of al-Yamāmah Khālid said to al-Barāʾ, "Rise, Barāʾ." He mounted his horse, praised Allāh and said: "People of [[al-Madīnah al-Munawwarah|al-Madīnah]], there is no Madīnah for you today; there is only Allāh alone and Paradise." He charged, the people charged with him, and the people of al-Yamāmah were routed.[^i1.413][^i1.414]
 
----
+The Muslims drove their enemy into a walled garden in which was Musaylimah.[^i1.413] al-Barāʾ said, "Company of Muslims, throw me to them."[^i1.413] He was raised on leather shields lifted with spears and thrown over the wall,[^b9.469] and he fought them alone until he opened the gate. The Muslims entered, and Allāh killed Musaylimah.[^i1.413][^b9.333] In one report he killed ten or more before he opened the gate.[^b9.333] al-Barāʾ had eighty-odd wounds from arrows and blows. He was carried to his quarters to be treated, and Khālid stayed with him for a month.[^i1.413]
 
-## 4. The Garden of Death at al-Yamāmah (12 AH)
+He also struck and felled Muḥakkam al-Yamāmah, then took Muḥakkam's sword and fought with it until it broke.[^i1.414] al-Barāʾ related that on the day of Musaylimah he met a huge man called Ḥimār al-Yamāmah, who held a white sword. He struck at the man's legs, and it was as though he had missed him; the man toppled onto his back, and al-Barāʾ took the man's sword and sheathed his own; the captured sword broke at the first blow.[^i1.414]
 
-During the Wars of Apostasy (**[[Ḥurūb al-Riddah]]**), the Muslim army under [[Khālid b. al-Walīd]] faced the entrenched forces of the false prophet Musaylimah at the Battle of al-Yamāmah (*al-Iṣābah*, 1:413).
+When he saw war a shivering would seize him, and men would sit on his back while he shook until he wet his trousers; then he would spring up like a lion.[^b9.468]
 
-- **The Call to Arms**: Khālid commanded al-Barāʾ to rally the Muslims. Mounting his horse, al-Barāʾ proclaimed:
-  > «يَا أَهْلَ الْمَدِينَةِ، لَا مَدِينَةَ لَكُمُ الْيَوْمَ، وَإِنَّمَا هُوَ اللَّهُ وَحْدَهُ وَالْجَنَّةُ!»
-  > *"O people of Madīnah! There is no Madīnah for you this day! It is only Allāh alone, and Paradise!"* (*al-Iṣābah*, 1:413).
-- **Breaching the Fortress**: When the enemy fortified themselves within an impregnable enclosed orchard (*Ḥadīqat al-Mawt*), al-Barāʾ demanded:
-  > «يَا مَعْشَرَ الْمُسْلِمِينَ، أَلْقُونِي إِلَيْهِمْ!»
-  > *"O company of Muslims! Cast me over the wall unto them!"* (*al-Iṣābah*, 1:413).
-- Cast over the parapet into the midst of the enemy, he fought furiously until he unbolted the massive fortress gates from within, sustaining over eighty wounds from arrows and sword strikes (*al-Iṣābah*, 1:413). His heroic sacrifice enabled the Muslims to breach the garden and defeat the apostates (*al-Iṣābah*, 1:413).
+### The wish for martyrdom
 
----
+Anas once came in to him while he was singing and told him that Allāh had given him something better in its place. al-Barāʾ answered: "Do you fear that I will die on my bed? No, by Allāh, Allāh would not deprive me of that, when I have killed a hundred on my own, besides those in whose killing I shared."[^i1.413]
 
-## 5. Heroism at Tustar & Martyrdom (20 AH)
+While he and Anas were at one of the enemy's fortresses, the defenders were letting down hooks on heated chains and hauling men up, and they caught Anas. al-Barāʾ came forward until he could be seen on the wall, seized the chain and did not let go until he had cut the rope. The flesh was gone from his hand and its bones showed, and Allāh saved Anas by this.[^i1.414]
 
-During the conquest of the Persian fortress city of **Tustar** under the caliphate of ʿUmar, the Persian defenders suspended red-hot iron grappling hooks from chains along the ramparts (*al-Iṣābah*, 1:414).
-- One such white-hot chain caught his brother [[Anas b. Mālik]] ﵁. al-Barāʾ scaled the wall and seized the glowing iron with his bare hands, desperately prying the links open until the chain severed, freeing his brother while the burning metal stripped the flesh down to his own bare bones (*al-Iṣābah*, 1:414).
-- When the Muslim battle lines experienced a temporary setback, the companions implored: *"O Barāʾ! Swear an oath upon your Lord!"*
-- al-Barāʾ beseeched:
-  > «أَقْسَمْتُ عَلَيْكَ يَا رَبِّ لَمَّا مَنَحْتَنَا أَكْتَافَهُمْ، وَأَلْحَقْتَنِي بِنَبِيِّكَ ﷺ»
-  > *"I swear an oath upon You, O my Lord, that You grant us their shoulders in defeat, and that You unite me with Your Prophet ﷺ!"* (*al-Iṣābah*, 1:414).
-- He charged into the fray, slew the Persian chieftain Marzubān al-Zārah, and fell as a martyr, his oath fulfilled (*al-Iṣābah*, 1:414).
+### Tustar
 
----
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ wrote to [[Abū Mūsā al-Ashʿarī]] ﵁ at al-Baṣrah to send a large force to al-Ahwāz under Suhayl b. ʿAdī, with al-Barāʾ among those with him.[^b10.58] At the siege of Tustar al-Barāʾ killed a hundred men in single combat, besides those he killed otherwise.[^b10.59]
 
-## 6. References
+On the day of Tustar, in the land of Persia, the Muslims fell back. They asked him to swear an oath upon his Lord. He said: "I adjure You, O Lord, to grant us their shoulders and to join me to Your Prophet." He charged with the people, killed the Marzubān of al-Zārah, one of the great men of the Persians, and took his spoils. The Persians were routed, and al-Barāʾ was killed.[^i1.414]
 
-1. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1415/1995, 1:413–414 (no. 620).
+In another account the Muslims reminded him that the Prophet ﷺ had said Allāh would fulfil his oath. He first asked only for victory, which was granted. When the two sides met again at the bridge of al-Sūs and the Muslims suffered badly, he asked for victory and to be joined to the Prophet ﷺ; the Muslims charged, the Persians were routed, and al-Barāʾ was martyred.[^s10.98] In yet another, the Muslims asked him, as one whose prayer was answered, to swear the oath in the last advance of the siege, and he said: "O Allāh, rout them for us, and grant me martyrdom."[^b10.59]
+
+His brother Anas narrated from him.[^i1.413]
+
+## Disputed points
+
+**His mother.** Abū Ḥātim held that al-Barāʾ was Anas's brother through their father. [[Ibn Saʿd]] held that he was his full brother, their mother being Umm Sulaym. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] questions this: al-Barāʾ's brother through his mother was Sharīk b. Saḥmāʾ, whose mother was Saḥmāʾ, whereas Anas's mother was without disagreement Umm Sulaym.[^i1.412]
+
+**The year of his death.** He was martyred on the day of the fortress of Tustar in the caliphate of ʿUmar ﵁, in the year 20; it is also said before that, and in the year 23.[^i1.413] Sayf b. ʿUmar's account places the taking of Tustar by force in the year 17.[^b10.34][^b10.57] Sayf also mentioned that al-Hurmuzān was the one who killed him.[^i1.413]
+
+## References
+
+- *Ṣaḥīḥ Muslim*.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī (Beirut 1414/1993).
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar (Beirut 1415/1995).
+- *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr (al-Turkī).
+
+[^i1.275]: *al-Iṣābah*, no. 277 (1:275), entry of Anas b. Mālik.
+[^i1.276]: *al-Iṣābah*, no. 277 (1:276), entry of Anas b. Mālik.
+[^i1.412]: *al-Iṣābah*, no. 620 (1:412).
+[^i1.413]: *al-Iṣābah*, no. 620 (1:413), with reports from al-Ḥākim, al-Sarrāj, al-Baghawī and Baqī b. Makhlad.
+[^i1.414]: *al-Iṣābah*, no. 620 (1:414), with reports from al-Baghawī, al-Ṭabarānī and al-Tirmidhī.
+[^s10.98]: *Subul al-Hudā*, 10:98, from al-Tirmidhī, al-Ḥākim, who graded it sound, and al-Bayhaqī.
+[^musl2622]: *Ṣaḥīḥ Muslim*, no. 2622.
+[^b9.333]: *al-Bidāyah wa-l-Nihāyah*, 9:333.
+[^b9.468]: *al-Bidāyah wa-l-Nihāyah*, 9:468.
+[^b9.469]: *al-Bidāyah wa-l-Nihāyah*, 9:469.
+[^b10.34]: *al-Bidāyah wa-l-Nihāyah*, 10:34.
+[^b10.57]: *al-Bidāyah wa-l-Nihāyah*, 10:57.
+[^b10.58]: *al-Bidāyah wa-l-Nihāyah*, 10:58.
+[^b10.59]: *al-Bidāyah wa-l-Nihāyah*, 10:59.
+[^b10.132]: *al-Bidāyah wa-l-Nihāyah*, 10:132.
