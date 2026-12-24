@@ -2674,3 +2674,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.286.08 — Kinānah's mother is given as ʿAwānah or Hind (1:286), against al-Balādhurī's Barrah bint Murr for Khuzaymah's sons (1:287); reading taken: each reported where the page puts it, not reconciled
 - 2026-12-24 · ledger · S1.291.01 — «خزيمة» in Ibn ʿAbbās's list of those who died upon Islam has no nasab; reading taken: as printed, not identified (S1.287.15 says it of Khuzaymah by the section's own placing)
 - 2026-12-24 · fix · S 1:287 (S1.287.12) — «أسد المكنى» may mean the Asad by whom Khuzaymah had his kunyah («به» not printed) rather than a byname; reading taken: the note says "Asad" alone, with no byname and no count of sons
+
+## Murrah b. Kaʿb
+- 2026-12-24 · ledger · S1.278.02 — «وتميم، رهط أبي بكر الصديق، وطلحة» is probably a misprint for «تيم» (other pages give their line through Taym b. Murrah); reading taken: the name as printed, Tamīm
+- 2026-12-24 · ledger · S1.278.04 — «وأمهما البارقة» is dual after three sons are named; reading taken: "the mother of two of them", neither pair identified
