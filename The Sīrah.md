@@ -537,7 +537,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Jurf]] — *Encampment of expeditions, three miles from Madīnah toward al-Shām*
 - [[Badr]] — *The Valley of the Wells & Yawm al-Furqān*
 - [[al-ʿArīsh]] — *The Prophetic command booth at Badr*
-- [[Wādī al-Ṣafrāʾ]] — *The return road; burial place of ʿUbaydah b. al-Ḥārith ﵁*
+- [[Wādī al-Ṣafrāʾ]] — *A village on the road to Badr; where ʿUbaydah b. al-Ḥārith ﵁ died*
 - [[Jabal Uḥud]] — *The Mountain of Love and Martyrdom*
 - [[Jabal al-Rumāh]] — *The Archers' Hill at Uḥud*
 - [[Ḥamrāʾ al-Asad]] — *Plain of the Five Hundred Fires & pursuit of deterrence*

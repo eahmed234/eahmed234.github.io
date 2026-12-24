@@ -2575,6 +2575,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Khawwāt b. Jubayr
 - 2026-12-24 · verify · S4.62.01, S4.99.01 — Khawwāt's injury is placed at al-Rawḥāʾ (4:62), while he is sent back from al-Ṣafrāʾ (4:99; al-Iṣābah 2:291); reading taken: both, the fracture at al-Rawḥāʾ as "another account"
+## Wādī al-Ṣafrāʾ
+- 2026-12-24 · verify · S4.62.72 — «وقيل: بل استعمل عليها خباب بن الأرت» does not say which part of the preceding clause the "rather" replaces (the dividing at Sayr, or who had charge of the spoil); reading taken: the dividing at Sayr stated, then "it is also said that, rather, Khabbāb was put in charge of it"
 ## Ḥalīmah al-Saʿdiyyah
 - 2026-12-24 · ledger · S1.386.09 — Ḥalīmah says «زوجي أبو ذؤيب», while Abū Dhuʾayb is elsewhere her father and her husband is Abū ʿAbdillāh al-Ḥārith; reading taken: recorded as printed, not to be used for the husband's name
 - 2026-12-24 · ledger · S1.378.07 — «اسم أبيه الذي أرضعه الحارث بن عبد العزى»; reading taken: the name of the Prophet's ﷺ father through nursing
