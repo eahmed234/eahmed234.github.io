@@ -38,17 +38,19 @@ She was Asmāʾ bint ʿAbdillāh b. ʿUthmān al-Taymiyyah,[^i8.012] the daughte
 
 ## Islam in Makkah
 
-Asmāʾ accepted Islam early, in [[Makkah al-Mukarramah|Makkah]];[^i8.013] according to [[Ibn Isḥāq]], after seventeen persons.[^i8.013] She once saw Zayd b. ʿAmr b. Nufayl leaning his back against the Kaʿbah and telling Quraysh that none of them but he followed the religion of Ibrāhīm ﵇.[^bukh3828]
+Asmāʾ accepted Islam early, in [[Makkah al-Mukarramah|Makkah]], after seventeen persons.[^i8.013] She once saw Zayd b. ʿAmr b. Nufayl leaning his back against the Kaʿbah and telling Quraysh that none of them but he followed the religion of Ibrāhīm ﵇.[^bukh3828]
 
 ## The hijrah
 
-When the Prophet ﷺ and Abū Bakr meant to leave for [[al-Madīnah al-Munawwarah|al-Madīnah]], a provision bag was made ready for them in Abū Bakr's house.[^bukh3907] ʿĀʾishah related that they equipped the two with all speed, and that Asmāʾ cut a piece from her girdle and tied the mouth of the leather sack with it.[^bukh3905] In Asmāʾ's own account, she found nothing to tie the bag and the water-skin with; she told Abū Bakr that she had only her girdle, and he said: "Split it in two and tie the water-skin with one and the bag with the other." She did so, and for that she was named Dhāt al-Niṭāqayn.[^bukh2979] While the two were in the cave, she used to bring them suitable food in the evening.[^s3.243]
+When the Prophet ﷺ and Abū Bakr meant to leave for [[al-Madīnah al-Munawwarah|al-Madīnah]], Asmāʾ made a provision bag for them.[^bukh3907] The two were equipped with all speed, and by ʿĀʾishah's account Asmāʾ cut a piece from her girdle and tied the mouth of the leather sack with it.[^bukh3905] In Asmāʾ's own account, she made the bag in Abū Bakr's house and found nothing to tie it and the water-skin with; she told Abū Bakr that she had only her girdle, and he said: "Split it in two and tie the water-skin with one and the bag with the other." She did so, and for that she was named Dhāt al-Niṭāqayn.[^bukh2979] While the two were in the cave, she used to bring them suitable food in the evening.[^s3.243]
 
-After they had gone, some men of Quraysh, [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] among them, came and asked her where her father was. When she answered that by Allāh she did not know, Abū Jahl slapped her so hard that her earring came off.[^s3.245][^s3.246]
+In her account, Abū Bakr took his money with him, five thousand dirhams. Her grandfather [[Abū Quḥāfah]], who had lost his sight, came in and said that he thought Abū Bakr had deprived them of his money as well as of himself. She answered that he had left them much good. She put stones in a niche of the house where her father used to keep his money, spread a cloth over them and placed her grandfather's hand on it. He said that if Abū Bakr had left them this, he had done well. In fact, she said, he had left them nothing, but she wished to set the old man at ease.[^s3.239][^s3.240]
+
+After the Prophet ﷺ and Abū Bakr had gone, some men of Quraysh, [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] among them, came and asked her where her father was. When she answered that by Allāh she did not know, Abū Jahl slapped her so hard that her earring came off.[^s3.245][^s3.246]
 
 ## Emigration and the birth of ʿAbdullāh
 
-Asmāʾ emigrated while pregnant with ʿAbdullāh.[^musl2146] In [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s reading of the reports, she set out some months after the Prophet ﷺ had emigrated.[^i4.79] She set out when her term was complete, came to al-Madīnah, alighted at Qubāʾ and gave birth there. She brought the child to the Prophet ﷺ, who placed him in his lap, chewed a date and put his saliva in the child's mouth, so that it was the first thing to enter his belly. He then rubbed the child's palate with a date (*taḥnīk*) and prayed for blessing on him. ʿAbdullāh was the first child born in Islam.[^bukh3909] The Muslims rejoiced greatly, because they had been told that the Jews had bewitched them and that no child would be born to them.[^bukh5469] The Prophet ﷺ named him ʿAbdullāh, and when the boy was seven or eight he came, at al-Zubayr's bidding, to give the Prophet ﷺ his pledge.[^musl2146]
+Asmāʾ emigrated while pregnant with ʿAbdullāh.[^musl2146] In [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s reading of the reports, she set out some months after the Prophet ﷺ had emigrated.[^i4.79] She set out when her term was complete, came to al-Madīnah, alighted at Qubāʾ and gave birth there. She brought the child to the Prophet ﷺ, who placed him in his lap, chewed a date and put his saliva in the child's mouth, so that it was the first thing to enter his belly. He then rubbed the child's palate with a date (*taḥnīk*) and prayed for blessing on him. ʿAbdullāh was the first child born in Islam.[^bukh3909] There was great rejoicing at his birth, because the Muslims had been told that the Jews had bewitched them and that no child would be born to them.[^bukh5469] The Prophet ﷺ named him ʿAbdullāh, and when the boy was seven or eight he came, at al-Zubayr's bidding, to give the Prophet ﷺ his pledge.[^musl2146]
 
 ## In al-Zubayr's household
 
@@ -62,7 +64,7 @@ Al-Zubayr and Asmāʾ had ʿAbdullāh, and after him ʿUrwah and al-Mundhir.[^b1
 
 The Prophet ﷺ told her: "Do not hoard, lest Allāh withhold from you; give what little you can."[^bukh1434]
 
-Her mother, still a polytheist, came to her during the time of the Prophet's ﷺ covenant with Quraysh.[^musl1003] Asmāʾ asked him whether she should keep the tie with her, and he said: "Yes, keep the tie with your mother."[^bukh2620] The covenant period is explained as the time between [[al-Ḥudaybiyah]] and the Conquest of Makkah.[^musl1003b]
+Her mother, still a polytheist, came to her during the time of the Prophet's ﷺ covenant with Quraysh.[^musl1003] Asmāʾ asked him whether she should keep the tie with her, and he said: "Yes, keep the tie with your mother."[^bukh2620] The covenant period is explained as the time between [[al-Ḥudaybiyah]] and the [[Fatḥ Makkah|Conquest]].[^musl1003b]
 
 When an abscess came out on her neck and she feared it, he told her to put her hand on it and pray three times in the name of Allāh that He remove its harm.[^s12.202] In another report, when she had a swelling, he placed his hand on it over her clothes and prayed for her three times; he told her to say the same prayer, she did so for three days, and the swelling went.[^s12.83]
 
@@ -70,11 +72,11 @@ When an abscess came out on her neck and she feared it, he told her to put her h
 
 On a journey on which they had entered *iḥrām*, the Prophet ﷺ told those who had a sacrificial animal to remain in it and those who had none to leave it. Asmāʾ had none and left it, while al-Zubayr had one and did not.[^musl1236] Whenever she passed al-Ḥajūn she would ask Allāh's blessing on Muḥammad and recall that they had halted there with him, lightly laden, with few mounts and little provision, and that she, ʿĀʾishah, al-Zubayr and others had made *ʿumrah*.[^bukh1796]
 
-On the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], at al-ʿArj, she was sitting beside Abū Bakr, with the Prophet ﷺ and ʿĀʾishah, while Abū Bakr waited for his servant and camel.[^s8.459][^s8.460] On that pilgrimage she was among the women who threw at the *jamrah* before dawn, together with [[Umm Salamah]] ﵂.[^s8.473] Her freedman ʿAbdullāh related that at al-Muzdalifah she waited until the moon had set, threw at the *jamrah* and then prayed the dawn prayer in her lodging; when he remarked that they had come in the dark, she replied that the Messenger of Allāh ﷺ had given leave to the women.[^bukh1679]
+On the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], at al-ʿArj, she was sitting with the Prophet ﷺ, Abū Bakr and ʿĀʾishah while Abū Bakr waited for his servant and camel.[^s8.459][^s8.460] On that pilgrimage she was among the women who threw at the *jamrah* before dawn, together with [[Umm Salamah]] ﵂.[^s8.473] At al-Muzdalifah on the night of Jamʿ she waited until the moon had set, threw at the *jamrah* and then prayed the dawn prayer in her lodging; when her freedman ʿAbdullāh remarked that they had come in the dark, she replied that the Messenger of Allāh ﷺ had given leave to the women.[^bukh1679]
 
 ## Narration
 
-Asmāʾ narrated a number of ḥadīths from the Prophet ﷺ, found in the two *Ṣaḥīḥ*s and the *Sunan* collections. Those who narrated from her include her sons ʿAbdullāh and ʿUrwah, her grandchildren, among them Fāṭimah bint al-Mundhir, her freedman ʿAbdullāh b. Kaysān, [[ʿAbdullāh b. ʿAbbās]], Ṣafiyyah bint Shaybah and Ibn Abī Mulaykah.[^i8.013] She is among the Companions from whom an account of [[al-Isrāʾ wal-Miʿrāj|the Night Journey]] is reported.[^s3.78] She also related how, when the Prophet ﷺ halted at [[Dhū Ṭuwā]] in the year of the [[Fatḥ Makkah|Conquest]], [[Abū Quḥāfah]], who had lost his sight, had one of his youngest daughters lead him up Abū Qubays.[^i4.375]
+Asmāʾ narrated a number of ḥadīths from the Prophet ﷺ, found in the two *Ṣaḥīḥ*s and the *Sunan* collections. Those who narrated from her include her sons ʿAbdullāh and ʿUrwah, her grandchildren, among them Fāṭimah bint al-Mundhir, her freedman ʿAbdullāh b. Kaysān, [[ʿAbdullāh b. ʿAbbās]], Ṣafiyyah bint Shaybah and Ibn Abī Mulaykah.[^i8.013] She is among the Companions from whom an account of [[al-Isrāʾ wal-Miʿrāj|the Night Journey]] is reported.[^s3.78] She also related how, when the Prophet ﷺ halted at [[Dhū Ṭuwā]] in the year of the Conquest, Abū Quḥāfah, who had lost his sight, had one of his youngest daughters lead him up Abū Qubays.[^i4.375]
 
 ## Later life and death
 
@@ -82,15 +84,17 @@ In her old age al-Zubayr divorced her. It is also said that he did so after her 
 
 She lived to see her son hold the caliphate and be killed.[^i8.013] The people of al-Shām used to taunt him as "son of the woman of the two girdles"; she told him that it was her girdle, which she had split in two, tying the water-skin of the Messenger of Allāh ﷺ with one half and putting the other to his provision bag.[^bukh5388]
 
-After his death, al-Ḥajjāj sent for her and she refused to come. He sent again, threatening to have her dragged by her braids, and she still refused, so he went to her himself. He asked what she thought of what he had done to "the enemy of Allāh", and she said: "I see that you ruined his worldly life for him, and he ruined your hereafter for you." She told him that she had heard he called her son "son of the woman of the two girdles", and that she was indeed that woman: with one girdle she had kept the food of the Messenger of Allāh ﷺ and Abū Bakr from the animals, and the other was the girdle a woman cannot do without. She then said that the Messenger of Allāh ﷺ had told them there would be a great liar and a destroyer in [[Banū Thaqīf|Thaqīf]]: "the liar we have seen, and as for the destroyer, I think he is none but you." Al-Ḥajjāj rose and left without answering her.[^musl2545] In another report, she went in to al-Ḥajjāj and asked whether it was not time for "this rider" to dismount, and defended her son as a man who fasted and prayed much and was no hypocrite.[^i8.014]
+In his last days ʿAbdullāh came to her, complaining that the people had deserted him. She told him that if he knew he was on the truth and was calling to it, he should hold firm, for his companions had been killed for it; but if he had only wanted this world, what a wretched servant he was.[^b12.180] When he took his leave, she kissed and embraced him. She had lost her sight by then, and finding him in a coat of mail, she told him that this was not the dress of one who wanted the martyrdom he wanted, and he took it off. She reminded him of his father al-Zubayr, his grandfather Abū Bakr, his grandmother [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] and his aunt ʿĀʾishah, and gave him hope of joining them if he was killed a martyr.[^b12.181]
 
-When she had a headache she would put her hand on her head and say: "It is through my sin, and what Allāh forgives is more."[^i8.014] She reached a hundred years without losing a tooth or showing any failing of mind.[^i8.014] According to Abū Nuʿaym, she was born twenty-seven years before the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i8.014] She died in 73 AH, after her son. The interval is given as five, ten, twenty or twenty-odd days, or a hundred days, the last being the best-known view.[^b12.224]
+After his death, al-Ḥajjāj sent for her and she refused to come. He sent again, threatening to have her dragged by her braids, and she still refused, so he went to her himself. He asked what she thought of what he had done to "the enemy of Allāh", and she said: "I see that you ruined his worldly life for him, and he ruined your hereafter for you." She told him that she had heard he called her son "son of the woman of the two girdles", and that she was indeed that woman: with one girdle she had kept the food of the Messenger of Allāh ﷺ and Abū Bakr from the animals, and the other was the girdle a woman cannot do without. She then said that the Messenger of Allāh ﷺ had told them there would be a great liar and a destroyer in [[Banū Thaqīf|Thaqīf]]: "the liar we have seen, and as for the destroyer, I think he is none but you." Al-Ḥajjāj rose and left without answering her.[^musl2545] In another report, she went in to al-Ḥajjāj and asked whether it was not time for "this rider" to dismount, and defended her son as a man who fasted and prayed much and was no hypocrite.[^i8.014] It is said that she washed her son's dismembered body, sewed it, shrouded it, prayed over him, carried him to al-Madīnah and buried him in the house of [[Ṣafiyyah bint Ḥuyayy]].[^b12.212]
+
+When she had a headache she would put her hand on her head and say: "It is through my sin, and what Allāh forgives is more."[^i8.014] She reached a hundred years without losing a tooth or showing any failing of mind.[^i8.014] She was born twenty-seven years before the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i8.014] She died in 73 AH, after her son. The interval is given as five, ten, twenty or twenty-odd days, or a hundred days, the last being the best-known view.[^b12.224]
 
 ## Differences in the reports
 
 **Who named her.** By her own account and that of ʿĀʾishah, she was named for tying the provisions with her girdle.[^bukh2979][^bukh3905] Abū ʿUmar says that the Messenger of Allāh ﷺ gave her the name, and that it was her head-cover (*khimār*) that she split, taking one half as a girdle.[^i8.013] Ibn Ḥajar observes that the core of the story is in *Ṣaḥīḥ Muslim*, without the naming being ascribed to the Prophet ﷺ.[^i8.013] In a report of al-Zubayr b. Bakkār, the Prophet ﷺ told her that Allāh had given her, in exchange for her girdle, two girdles in Paradise.[^i8.013] A report in al-Balādhurī likewise has him say that she has two girdles in Paradise.[^s3.239]
 
-**Her sight.** One report describes her after her son's death as a tall old woman who had lost her sight.[^i8.014] It is also said that her sight remained sound.[^b12.224]
+**Her sight.** She lost her sight at the end of her life,[^b12.224] and one report describes her after her son's death as a tall old woman who could not see.[^i8.014] It is also said that her sight remained sound.[^b12.224]
 
 ## References
 
@@ -119,6 +123,7 @@ When she had a headache she would put her hand on her head and say: "It is throu
 [^musl2182]: *Ṣaḥīḥ Muslim*, no. 2182.
 [^musl2545]: *Ṣaḥīḥ Muslim*, no. 2545.
 [^s3.239]: *Subul al-Hudā*, 3:239.
+[^s3.240]: *Subul al-Hudā*, 3:240.
 [^s3.243]: *Subul al-Hudā*, 3:243, from Ibn Isḥāq.
 [^s3.245]: *Subul al-Hudā*, 3:245.
 [^s3.246]: *Subul al-Hudā*, 3:246.
@@ -132,7 +137,10 @@ When she had a headache she would put her hand on her head and say: "It is throu
 [^i4.79]: *al-Iṣābah*, 4:79.
 [^i4.375]: *al-Iṣābah*, 4:375, from Ibn Isḥāq with a sound chain.
 [^i8.012]: *al-Iṣābah*, no. 10804 (8:12).
-[^i8.013]: *al-Iṣābah*, no. 10804 (8:13).
-[^i8.014]: *al-Iṣābah*, no. 10804 (8:14).
+[^i8.013]: *al-Iṣābah*, no. 10804 (8:13); the count of seventeen persons before her Islam is from Ibn Isḥāq.
+[^i8.014]: *al-Iṣābah*, no. 10804 (8:14); the report on her headaches is from Ibn Saʿd with a good chain, and the year of her birth from Abū Nuʿaym.
+[^b12.180]: *al-Bidāyah wa-l-Nihāyah*, 12:180.
+[^b12.181]: *al-Bidāyah wa-l-Nihāyah*, 12:181.
+[^b12.212]: *al-Bidāyah wa-l-Nihāyah*, 12:212.
 [^b12.223]: *al-Bidāyah wa-l-Nihāyah*, 12:223.
 [^b12.224]: *al-Bidāyah wa-l-Nihāyah*, 12:224.
