@@ -2620,3 +2620,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S4.11.02 / S1.68.01 — his kunyah is Abū Bakr in the matn (4:11) and Abū ʿAbd Allāh in the editors' note (1:68 n. 5); reading taken: each as printed
 - 2026-12-24 · ledger · S4.11.04 — «وأجمع الثلاثة»: the page does not list the three; reading taken: "the most comprehensive of the three", not named
 - 2026-12-24 · ledger · S4.11.09 — «ورواها عن جمع» may be a slip for «عنه جمع»; reading taken: no statement of whom he took it from or who took it from him rests on it
+- 2026-12-24 · ledger · I6.555.02 — «جد محمد بن يسار صاحب المغازي» omits «إسحاق»; reading taken: the ledger renders it as printed; Yasār is the grandfather of Muḥammad b. Isḥāq b. Yasār, author of the Maghāzī
