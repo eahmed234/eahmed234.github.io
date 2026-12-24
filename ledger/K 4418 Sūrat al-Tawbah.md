@@ -178,6 +178,10 @@ Allāh sent down 9:113 (after the refusal of Abū Ṭālib).
 > أي المسجدين الذي أسس على التقوى؟ قال: فأخذ كفا من حصاء فضرب به الأرض. ثم قال
 Abū Saʿīd asked which of the two mosques was the one founded on piety; the Prophet ﷺ struck the ground with a handful of pebbles and said: "It is this mosque of yours" (the mosque of Madīnah).
 
+### M1398.02 · matn · plain
+> هو مسجدكم هذا
+"It is this mosque of yours."
+
 ### K4679.06 · matn · plain
 > حتى وجدت من سورة التوبة آيتين مع خزيمة الأنصاري لم أجدهما مع أحد غيره: ﴿لقد جاءكم رسول من أنفسكم
 Zayd b. Thābit, collecting the Qurʾān: he found two verses of Sūrat al-Tawbah (9:128 onward) with Khuzaymah al-Anṣārī and with no one else.
