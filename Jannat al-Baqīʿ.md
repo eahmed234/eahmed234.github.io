@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (12:400) and Ṣaḥīḥ Muslim
 # Jannat al-Baqīʿ (بقيع الغرقد)
 *The graveyard of the people of Madīnah*
 
-**Al-Baqīʿ**, or Baqīʿ al-Gharqad, is the burial ground of the people of [[al-Madīnah al-Munawwarah|Madīnah]]. The Prophet ﷺ went out to it to pray for its dead, and members of his family and many of his Companions were buried there.[^musl974b][^s12.400]
+**Al-Baqīʿ**, or Baqīʿ al-Gharqad, is the burial ground of the people of [[al-Madīnah al-Munawwarah|Madīnah]].[^musl974b] The Prophet ﷺ went out to it to pray for its dead,[^musl974] and members of his family and Companions of his were buried there.[^s12.400]
 
 ## Name and place
 
@@ -28,7 +28,7 @@ The place took the name Baqīʿ al-Gharqad from the *gharqad* that grew in it, a
 
 ## The first burials
 
-The [[al-Anṣār|Anṣār]] held that [[Asʿad b. Zurārah]] ﵁ was the first to be buried in al-Baqīʿ, and the [[al-Muhājirūn|Muhājirūn]] that it was [[ʿUthmān b. Maẓʿūn]] ﵁.[^i1.209] ʿUthmān died after taking part in [[Ghazwat Badr al-Kubrā|Badr]], in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]], and was the first of the Muhājirūn to die in Madīnah and to be buried in al-Baqīʿ.[^i4.382]
+The [[al-Anṣār|Anṣār]] held that [[Asʿad b. Zurārah]] ﵁ was the first to be buried in al-Baqīʿ, and the [[al-Muhājirūn|Muhājirūn]] that it was [[ʿUthmān b. Maẓʿūn]] ﵁.[^i1.209] Ibn al-Jawzī placed Asʿad's death in the second year and called him the first of the Muslims to die and be buried there.[^s12.52] ʿUthmān died after taking part in [[Ghazwat Badr al-Kubrā|Badr]], in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]], and was the first of the Muhājirūn to die in Madīnah and to be buried in al-Baqīʿ.[^i4.382]
 
 ## In the Prophet's lifetime
 
@@ -40,15 +40,17 @@ The [[al-Anṣār|Anṣār]] held that [[Asʿad b. Zurārah]] ﵁ was the first 
 
 Māʿiz b. Mālik, a man of Aslam, confessed to an indecency; the Prophet ﷺ turned him away repeatedly and then ordered that he be stoned, and he was taken to Baqīʿ al-Gharqad.[^musl1694]
 
-The Prophet's ﷺ son Ibrāhīm died in the year 10.[^s11.24] When he buried him, the Prophet ﷺ had a skin of water brought by a man of the Anṣār sprinkled on the grave.[^s11.24] The grave is counted among those of al-Baqīʿ.[^s12.400]
+The Prophet's ﷺ son Ibrāhīm died in the year 10. When he buried him, the Prophet ﷺ had a skin of water brought by a man of the Anṣār sprinkled on the grave, which is near the road, towards the house of ʿAqīl.[^s11.24] It is among the graves of al-Baqīʿ.[^s12.400]
 
 ## The Prophet's prayers for its dead
 
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ reported that on the nights that were hers the Prophet ﷺ would go out at the end of the night to al-Baqīʿ and say: "Peace be upon you, abode of a believing people. What you were promised for tomorrow has come to you; you are given a term. And we, if Allāh wills, will join you. O Allāh, forgive the people of Baqīʿ al-Gharqad."[^musl974]
 
-On one such night she followed him without his knowing. He stood long at al-Baqīʿ, raised his hands three times and turned home, and she hurried to get back before him. He told her that Jibrīl ﵊ had come to him with the command of his Lord to go to the people of al-Baqīʿ and seek forgiveness for them. When she asked what she should say to them, he taught her: "Peace be upon the people of the dwellings, of the believers and the Muslims; may Allāh have mercy on those of us who have gone ahead and those who come later; and we, if Allāh wills, will join you."[^musl974]
+On one such night she followed him without his knowing. He stood long at al-Baqīʿ, raised his hands three times and turned home, and she hurried to get back before him. He told her that Jibrīl ﵊ had come to him with the command of his Lord to go to the people of al-Baqīʿ and seek forgiveness for them. When she asked what she should say to them, he taught her: "Peace be upon the people of the dwellings, of the believers and the Muslims; may Allāh have mercy on those of us who have gone ahead and those who come later; and we, if Allāh wills, will join you."[^musl974] In another report she sent her servant Barīrah after him, and he said in the morning that he had been sent to the people of al-Baqīʿ to pray for them.[^s12.233]
 
-Near the end of his life, Abū Muwayhibah related, the Prophet ﷺ woke him in the middle of the night, said that he had been commanded to seek forgiveness for the people of al-Baqīʿ, and had him saddle his mount. He sought forgiveness for them and went back, and in the morning [[Wafāt al-Nabī|his final illness]] began.[^s12.233] After the Prophet's ﷺ death, when the Muslims differed over where to bury him, one of them proposed al-Baqīʿ, with his Companions.[^s12.333]
+Near the end of his life, Abū Muwayhibah related, the Prophet ﷺ was commanded to pray for the people of al-Baqīʿ and did so three times. The second time he woke Abū Muwayhibah in the middle of the night, said that he had been commanded to seek forgiveness for them, and had him saddle his mount. Standing among the graves he greeted their people and spoke of trials coming like pieces of the dark night. He told Abū Muwayhibah that he had been given the choice between the keys of the treasuries of this world, with lasting life in it and then the Garden, and meeting his Lord and the Garden, and that he had chosen to meet his Lord. He sought forgiveness for the dead and went back, and in the morning [[Wafāt al-Nabī|his final illness]] began.[^s12.233]
+
+After the Prophet's ﷺ death, when the Muslims differed over where to bury him, one of them proposed al-Baqīʿ, with his Companions.[^s12.333]
 
 ## Later burials
 
@@ -68,14 +70,14 @@ Those buried in al-Baqīʿ after the Prophet's ﷺ death include:
 
 ## Merits and visiting
 
-It is reported that seventy thousand will be raised from al-Baqīʿ, with faces like the moon, and will enter the Garden without reckoning, and that angels are charged with its graveyard: whenever it fills, they take it by its edges and empty it into the Garden.[^s3.322] In a report from Umm Qays, the Prophet ﷺ took her by the hand to al-Baqīʿ and told her of the seventy thousand. A man asked whether he was one of them and was told that he was; when another then stood up, the Prophet ﷺ said that [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] had preceded him to it.[^i4.440]
+It is reported that seventy thousand will be raised from al-Baqīʿ, in the likeness of the moon, and will enter the Garden without reckoning, and that angels are charged with its graveyard: whenever it fills, they take it by its edges and empty it into the Garden.[^s3.322] In a report from Umm Qays, the Prophet ﷺ took her by the hand to al-Baqīʿ and told her of the seventy thousand. A man asked whether he was one of them and was told that he was; when another then stood up, the Prophet ﷺ said that [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] had preceded him to it.[^i4.440]
 
-A visitor to Madīnah is recommended to go out to al-Baqīʿ every day after greeting the Prophet ﷺ, especially on Friday.[^s12.400]
+It is said that supplication is answered at the corner of the house of ʿAqīl in al-Baqīʿ.[^s3.322] A visitor to Madīnah is recommended to go out to al-Baqīʿ every day after greeting the Prophet ﷺ, especially on Friday.[^s12.400]
 
 ## Disputed points
 
-- **The first burial:** the Anṣār named Asʿad b. Zurārah, the Muhājirūn ʿUthmān b. Maẓʿūn.[^i1.209] Ibn al-Jawzī placed Asʿad's death in the second year and called him the first of the Muslims to die and be buried in al-Baqīʿ.[^s12.52]
 - **Fāṭimah's grave:** she is said to have been buried in al-Baqīʿ.[^b9.490] ʿAbd al-Raḥmān b. Abī al-Mawālī, told that people placed her grave there, answered that she was buried in a corner of the house of ʿAqīl, seven cubits from the road.[^i8.268]
+- **The head of [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]]** ﵁: in one report Yazīd sent it to ʿAmr b. Saʿīd, his deputy over Madīnah, who buried it beside al-Ḥusayn's mother in al-Baqīʿ. A report through two weak narrators has it stay in Yazīd's treasury until his death and then buried inside Bāb al-Farādīs in Damascus. In another account it was kept in the armouries until the time of Sulaymān b. ʿAbd al-Malik, who buried it in the graveyard of the Muslims.[^b11.581]
 
 ## References
 
@@ -92,7 +94,7 @@ A visitor to Madīnah is recommended to go out to al-Baqīʿ every day after gre
 [^s3.322]: *Subul al-Hudā*, 3:322.
 [^s4.57]: *Subul al-Hudā*, 4:57.
 [^s10.249]: *Subul al-Hudā*, 10:249.
-[^s11.24]: *Subul al-Hudā*, 11:24, from Ibn Saʿd for the water.
+[^s11.24]: *Subul al-Hudā*, 11:24, from Ibn Saʿd for the water and the place of the grave.
 [^s11.64]: *Subul al-Hudā*, 11:64.
 [^s11.86]: *Subul al-Hudā*, 11:86.
 [^s11.217]: *Subul al-Hudā*, 11:217.
@@ -102,7 +104,7 @@ A visitor to Madīnah is recommended to go out to al-Baqīʿ every day after gre
 [^s12.333]: *Subul al-Hudā*, 12:333.
 [^s12.400]: *Subul al-Hudā*, 12:400.
 [^s12.401]: *Subul al-Hudā*, 12:401, from al-Samhūdī.
-[^i1.209]: *al-Iṣābah*, 1:209.
+[^i1.209]: *al-Iṣābah*, 1:209, from al-Wāqidī.
 [^i2.65]: *al-Iṣābah*, 2:65, from al-Wāqidī.
 [^i4.293]: *al-Iṣābah*, 4:293.
 [^i4.379]: *al-Iṣābah*, 4:379.
@@ -115,3 +117,4 @@ A visitor to Madīnah is recommended to go out to al-Baqīʿ every day after gre
 [^b10.108]: *al-Bidāyah wa-l-Nihāyah*, 10:108.
 [^b10.249]: *al-Bidāyah wa-l-Nihāyah*, 10:249.
 [^b10.252]: *al-Bidāyah wa-l-Nihāyah*, 10:252.
+[^b11.581]: *al-Bidāyah wa-l-Nihāyah*, 11:581, from Muḥammad b. Saʿd, Ibn Abī al-Dunyā and Ibn ʿAsākir.
