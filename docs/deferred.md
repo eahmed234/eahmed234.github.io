@@ -2497,6 +2497,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I1.412.09 — the names «أبو جحيفة، وعبد الله بن يزيد الخطميّ…» run on with no words joining them to «وقد روى عن النبي…» (apparently «وعنه» dropped); reading taken: the entry gives the names as printed and does not say they narrated from him
 ## Sawād b. Ghaziyyah
 - 2026-12-24 · ledger · I3.181.07 — «كان يتخطى بعرجون» may be a misprint; reading taken: the verb is not rendered, only that the Prophet ﷺ struck Sawād with a date-bunch stalk
+
+## Luʾayy b. Ghālib
+- 2026-12-24 · verify · S1.279.04 — al-Suhaylī's gloss of *laʾy* continues in words that read as garbled; reading taken: only "slowness"
+- 2026-12-24 · verify · S1.280.04 — «وأمهم ماوية» after Kaʿb, ʿĀmir and Sāmah does not say whom it covers; reading taken: Māwiyah is given only as Kaʿb's mother (S 1:278)
+- 2026-12-24 · verify · S1.280.08 — the pronouns in the sentence on Jusham do not say who fostered whom; reading taken: Jusham was a slave of Luʾayy, and the name of al-Ḥārith's descendants came from that slave's fostering. Settled 2026-12-24 · fix: «حضنه» is the slave bringing up al-Ḥārith, and the note now says so
 - 2026-12-24 · ledger · I3.181.09 — «سوادة بن عمر» against «سوادة بن عمرو» in the same entry; reading taken: printed form kept, and the report is not applied to Sawād b. Ghaziyyah
 ## Qutham b. al-ʿAbbās
 - 2026-12-24 · ledger · I5.320.08 — «وأن الذي قبله يدل على أن سنه…» does not identify what comes before; reading taken: rendered as printed, the age read as Qutham's
@@ -2689,3 +2694,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Mudrikah b. Ilyās
 - 2026-12-24 · ledger · S1.288.05 — the list of sons names Mudrikah beside ʿAmr and ʿĀmir, although Mudrikah is one of the two; reading taken: the list as printed, with the sons ʿAmr, ʿĀmir and ʿUmayr in what follows
 - 2026-12-24 · ledger · S1.288.06 — what «فأدركها» refers to; reading taken: the camels, so the one named Mudrikah caught up with the camels and the other brother hunted the hare
+## Luʾayy b. Ghālib
+- 2026-12-24 · ledger · S1.279.04 — al-Suhaylī's gloss of *laʾy* continues «ضد الأناة وترك العجلة», which reads as garbled; reading taken: only "slowness".
+- 2026-12-24 · ledger · S1.280.04 — «وأمهم ماوية» does not say whom "their" covers; reading taken: apparently Kaʿb, ʿĀmir and Sāmah, no wider.
+- 2026-12-24 · ledger · S1.280.08 — the pronouns of «كان جشم عبدا للؤي حضنه فغلب عليه» are not explicit; reading taken: Jusham was Luʾayy's slave, al-Ḥārith's descendants are called Jusham, and the name came from that slave's fostering.
+- 2026-12-24 · rewrite · S1.280.04 — whom «وأمهم ماوية» covers is not stated; reading taken: Māwiyah is named only as Kaʿb's mother (1:278).
