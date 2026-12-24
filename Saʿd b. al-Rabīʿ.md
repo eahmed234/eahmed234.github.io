@@ -30,31 +30,31 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]], 3:49
 Saʿd b. al-Rabīʿ al-Anṣārī al-Khazrajī ﵁ was one of the [[al-Nuqabāʾ|nuqabāʾ]] (chosen leaders) of the [[al-Anṣār|Anṣār]].[^i3.49] He offered to share his wealth with [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, to whom the Prophet ﷺ had paired him in brotherhood,[^bukh2048] and he was martyred at [[Ghazwat Uḥud|Uḥud]].[^i3.50]
 
 ## Lineage
-He was Saʿd b. al-Rabīʿ b. ʿAmr b. Abī Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj.[^i3.49]
+He was Saʿd b. al-Rabīʿ b. ʿAmr b. Abī Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj.[^i3.49] One commentator on the Qurʾān called him Asʿad, which Ibn Ḥajar judges a corruption of his name.[^i3.50]
 
 ## Al-ʿAqabah
-He was among the men of the [[al-Khazraj|Khazraj]] named at the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge of al-ʿAqabah]],[^s3.204] and was one of the *nuqabāʾ* on the day of al-ʿAqabah.[^s4.222]
+At the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge of al-ʿAqabah]] the Prophet ﷺ asked for twelve *naqībs* to be brought out to him, to have charge of their people. Saʿd was among the nine from the [[al-Khazraj|Khazraj]].[^s3.204]
 
 ## Brotherhood with ʿAbd al-Raḥmān b. ʿAwf
 When ʿAbd al-Raḥmān b. ʿAwf came to [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ paired him in [[al-Muʾākhāh|brotherhood]] with Saʿd, who was a man of wealth.[^bukh2049] Saʿd said to him: "I am the wealthiest of the Anṣār, so I will divide half my property for you. Look which of my two wives you like and I will give her up for you, and when she is free to marry you may marry her." ʿAbd al-Raḥmān replied that he had no need of that and asked whether there was a market where there was trade.[^bukh2048] In another report he said: "May Allāh bless you in your family."[^bukh3781]
+
 ## Badr and Uḥud
 Saʿd was present at [[Ghazwat Badr al-Kubrā|Badr]].[^s4.102] At Uḥud he was among those who fought with great distinction.[^s4.193]
 
 After the fighting the Prophet ﷺ asked who would find out whether Saʿd was among the living or the dead, for he had seen twelve spears levelled at him.[^s4.221] In the account of [[Zayd b. Thābit]] ﵁, the Prophet ﷺ sent him to look for Saʿd, to greet him and ask how he found himself. Zayd found him at his last breath, with seventy wounds from spears, swords and arrows. Saʿd said that he was among the dead, and sent his greeting to the Prophet ﷺ: "May Allāh reward you on our behalf with the best He has rewarded a prophet on behalf of his community." He added that he could smell the fragrance of Paradise. To his people he sent word that they would have no excuse before Allāh if the Messenger of Allāh ﷺ were reached while an eye among them still blinked. He died soon afterwards, and the Prophet ﷺ was told what had happened.[^s4.222]
 
-In another report the man who went said, "I, O Messenger of Allāh", and searched among the slain until he found him. Saʿd told him that he had been stabbed twelve times and pierced in his vital places, and that his people would have no excuse before Allāh if the Messenger of Allāh ﷺ were killed while one of them was alive.[^i3.49]
+In another report the man who went said, "I, O Messenger of Allāh", and searched among the slain until he found him. Saʿd told him that he had been stabbed twelve times and pierced in his vital places, and that his people would have no excuse before Allāh if the Messenger of Allāh ﷺ were killed while one of them was alive.[^i3.49] Abū ʿUmar said that he knew no connected chain for this report, though it is preserved among the scholars of the *sīrah*. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that a report of Anas in the *Ṣaḥīḥ* supports part of it.[^i3.49b]
+
+The man is unnamed in that report.[^i3.49] Al-Wāqidī says he was [[Muḥammad b. Maslamah]] ﵁, Abū ʿUmar that he was [[Ubayy b. Kaʿb]] ﵁,[^s4.221] and Ibn al-Athīr likewise names Ubayy,[^i3.49] while in the other account Zayd b. Thābit himself says he was sent.[^s4.222]
+
+All are agreed that Saʿd was martyred at Uḥud.[^i3.50]
 
 ## Family
-ʿAmrah bt. Ḥazm was his wife and bore him a daughter. After he was killed at Uḥud, ʿAmrah came to the Prophet ﷺ asking for her daughter's inheritance, and the verse "They ask you for a ruling concerning women" ([[Sūrat al-Nisāʾ|al-Nisāʾ]] 127) came down about her.[^i3.50] Muqātil b. Sulaymān held that another verse of the same sūrah, "Men are in charge of women" (al-Nisāʾ 34), came down about Saʿd.[^i3.50a]
+ʿAmrah bt. Ḥazm was his wife and bore him a daughter. After he was killed at Uḥud, ʿAmrah came to the Prophet ﷺ asking for her daughter's inheritance, and the verse "They ask you for a ruling concerning women" ([[Sūrat al-Nisāʾ|al-Nisāʾ]] 127) came down about her.[^i3.50] Muqātil held that another verse of the same sūrah, "Men are in charge of women" (al-Nisāʾ 34), came down about Saʿd.[^i3.50a]
 
-His daughter Umm Saʿd came in to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who spread his garment for her to sit on. When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked who she was, Abū Bakr said that she was the daughter of one who was better than both of them, a man who had died in the time of the Messenger of Allāh ﷺ and taken his seat in Paradise, while the two of them remained.[^i3.49a] In another report a man found Abū Bakr with a little daughter of Saʿd on his chest, kissing her, and was told that she was the daughter of a man better than Abū Bakr: a *naqīb* at al-ʿAqabah who had been at Badr and was martyred at Uḥud.[^s4.222]
+His daughter Umm Saʿd was an orphan in the care of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. Her mother was Khallādah bt. Anas b. Sinān of [[Banū Sāʿidah]], who gave birth to her some months after Saʿd was killed, and Zayd b. Thābit married her.[^i8.401]
 
-## Points of difference
-The man who went to find Saʿd is unnamed in one report.[^i3.49] Al-Wāqidī says he was [[Muḥammad b. Maslamah]] ﵁, Abū ʿUmar that he was [[Ubayy b. Kaʿb]] ﵁,[^s4.221] and Ibn al-Athīr likewise names Ubayy,[^i3.49] while in another account Zayd b. Thābit himself says he was sent.[^s4.222]
-
-Of the report that begins with the man's answer, "I, O Messenger of Allāh", Abū ʿUmar said that he knew no connected chain for it, though it is preserved among the scholars of the *sīrah*. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that a report of Anas in the *Ṣaḥīḥ* supports part of it.[^i3.49b]
-
-All are agreed that he was martyred at Uḥud.[^i3.50] One commentator on the Qurʾān called him Asʿad, which Ibn Ḥajar judges a corruption of his name.[^i3.50]
+Umm Saʿd once came in to Abū Bakr, who spread his garment for her to sit on. When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked who she was, Abū Bakr said that she was the daughter of one who was better than both of them, a man who had died in the time of the Messenger of Allāh ﷺ and taken his seat in Paradise, while the two of them remained.[^i3.49a] In another report a man found Abū Bakr with a little daughter of Saʿd on his chest, kissing her, and was told that she was the daughter of a man better than Abū Bakr: a *naqīb* at al-ʿAqabah who had been at Badr and was martyred at Uḥud.[^s4.222]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
@@ -66,6 +66,7 @@ All are agreed that he was martyred at Uḥud.[^i3.50] One commentator on the Qu
 [^i3.49b]: *al-Iṣābah*, no. 3160 (3:49).
 [^i3.50]: *al-Iṣābah*, no. 3160 (3:50); the report of ʿAmrah is from Ismāʿīl al-Qāḍī. One manuscript reads "her father's" inheritance (3:50 n. 1, taḥqīq).
 [^i3.50a]: *al-Iṣābah*, no. 3160 (3:50), from Muqātil's *Tafsīr*.
+[^i8.401]: *al-Iṣābah*, no. 12050 (8:401); her being in Abū Bakr's care from Abū Dāwūd's report, by way of Dāwūd b. al-Ḥuṣayn; her mother, birth and marriage from Ibn Saʿd.
 [^bukh2048]: *Ṣaḥīḥ al-Bukhārī*, no. 2048.
 [^bukh2049]: *Ṣaḥīḥ al-Bukhārī*, no. 2049.
 [^bukh3781]: *Ṣaḥīḥ al-Bukhārī*, no. 3781.
