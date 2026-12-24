@@ -105,7 +105,7 @@ The number of his children is disputed: thirteen, twelve, ten or nine. Al-Ḥār
 - Lubnā bint Hājar: [[Abū Lahab]].
 - Mumannaʿah bint ʿAmr: al-Ghaydāq.
 
-Umaymah, the mother of [[Zaynab bint Jaḥsh]] ﵂, was also his daughter.[^s11.201] Of his sons only Abū Ṭālib, Abū Lahab, Ḥamzah and al-ʿAbbās lived to see Islam. Of his daughters, [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ certainly accepted Islam, while it is disputed whether Arwā and ʿĀtikah did.[^s11.87]
+Umaymah, the mother of [[Zaynab bint Jaḥsh]] ﵂, was also his daughter.[^s11.201] Of his sons only Abū Ṭālib, Abū Lahab, Ḥamzah and al-ʿAbbās lived to see Islam. Of his daughters, Ṣafiyyah ﵂ certainly accepted Islam, while it is disputed whether Arwā and ʿĀtikah did.[^s11.87]
 
 ## Disputes over his religion
 
