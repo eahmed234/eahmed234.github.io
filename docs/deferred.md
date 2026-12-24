@@ -2165,3 +2165,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥubaysh b. Khālid al-Khuzāʿī
 - 2026-12-24 · ledger · I2.24.02 — «خنيس» is printed with a nūn but the spelling given after it is of a bāʾ; reading taken: "Khunays", as printed
 - 2026-12-24 · rewrite · S5.229.01 — *Subul* makes the two dead men of al-Zubayr, al-Bukhārī 4280 of Khālid's horse; reading taken: al-Bukhārī leads, the other as "another account"
+- 2026-12-24 · verify · I2.24.02 — «والأشعر لقب» does not say whose by-name it is; reading taken: "Al-Ashʿar was a by-name", with the two views on its bearer from 3:244 n. 2
+- 2026-12-24 · verify · S3.244.02 — the story is a combined narration from several transmitters; reading taken: no wording given as Ḥubaysh's, he is one "from whom the story is narrated"

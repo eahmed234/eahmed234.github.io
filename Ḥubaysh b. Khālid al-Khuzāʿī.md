@@ -36,11 +36,11 @@ primary_source: "*al-Iṣābah* (2:24, no. 1612); *Ṣaḥīḥ al-Bukhārī*, n
 
 His lineage is given as Ḥubaysh b. Khālid b. Saʿd b. Munqidh b. Rabīʿah b. Aṣram b. Khunays b. Ḥarām b. Ḥubshiyyah b. Kaʿb b. ʿAmr al-Khuzāʿī, and his kunyah was Abū Ṣakhr.[^i2.24] He is also called al-Kaʿbī, in a shorter lineage, Ḥubaysh b. Khālid b. Rabīʿah b. al-Ashʿar,[^s5.229] and al-Qudaydī.[^s3.244] Al-Ashʿar was a by-name.[^i2.24] It is also said that his father Khālid was the one called al-Ashʿar, while Ibn al-Kalbī held that it was Ḥubaysh himself. [[Ibn Isḥāq]], in one transmission, gave his name as Khunays, but Ḥubaysh is judged the sounder form.[^s3.244n]
 
-His sister Umm Maʿbad was ʿĀtikah bint Khālid.[^i2.24][^s3.247] His son Hishām transmitted from him, as did Hishām's son Ḥarām from his father.[^i2.24]
+His sister Umm Maʿbad was ʿĀtikah bint Khālid.[^i2.24][^s3.247] His son Hishām transmitted from him, and Hishām's son Ḥarām transmitted from Hishām.[^i2.24]
 
 ## The story of Umm Maʿbad
 
-When the Prophet ﷺ left [[Makkah al-Mukarramah|Makkah]] for [[al-Madīnah al-Munawwarah|al-Madīnah]] with [[Abū Bakr al-Ṣiddīq|Abū Bakr]], Abū Bakr's freedman [[ʿĀmir b. Fuhayrah]] and their guide ʿAbdullāh b. al-Urayqiṭ, they passed by the tent of Umm Maʿbad. Ḥubaysh is among those from whom the story is narrated,[^s3.244] and it was transmitted from him at length through his son Hishām and grandson Ḥarām.[^i2.24]
+When the Prophet ﷺ left [[Makkah al-Mukarramah|Makkah]] for [[al-Madīnah al-Munawwarah|al-Madīnah]] with [[Abū Bakr al-Ṣiddīq|Abū Bakr]], Abū Bakr's freedman [[ʿĀmir b. Fuhayrah]] and their guide ʿAbdullāh b. al-Urayqiṭ, they passed by the tent of Umm Maʿbad. Ḥubaysh is among those from whom the story is narrated, and al-Ḥākim graded the report sound.[^s3.244] The story was transmitted from him at length through his son Hishām and grandson Ḥarām.[^i2.24]
 
 ## The Conquest of Makkah and death
 
