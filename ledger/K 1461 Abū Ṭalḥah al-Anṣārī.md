@@ -1,7 +1,7 @@
 # Abū Ṭalḥah al-Anṣārī — Ṣaḥīḥayn, coverage pass: al-Bukhārī 1342, 1461, 2464, 2627, 2902, 3976, 4068, 4562; Muslim 998
 
 - pages read: K 1342, 1461, 2464, 2627, 2857, 2902, 3976, 4068, 4562; M 998 (both narrations and the editor's notes); M 1809 (verify pass).
-- feeds: Abū Ṭalḥah al-Anṣārī
+- feeds: Abū Ṭalḥah al-Anṣārī, Sūrat Āl ʿImrān
 - skipped: isnāds; the editor's lexical notes to M 998 and M 1809.
 
 ## Ḥunayn

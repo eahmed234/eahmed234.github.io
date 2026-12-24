@@ -3075,3 +3075,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Dhū Ṭuwā
 - 2026-12-24 · rewrite · S8.461.16, S5.191.14 — the first says that in ʿumrah the Prophet ﷺ used to enter Makkah from its lower part; the second has him enter in ʿUmrat al-Qaḍāʾ by the pass over al-Ḥajūn, which the first calls the upper pass; reading taken: the general remark about ʿumrah is left out, the ʿUmrat al-Qaḍāʾ entry given as on its page
 - 2026-12-24 · rewrite · S 5:227 — the page does not say that the commanders were sent out from Dhū Ṭuwā; reading taken: the division of the army is not placed there
+
+## Sūrat Āl ʿImrān
+- 2026-12-24 · rewrite · S4.246.82 — unclear whether «والصواب أنها نزلت في شأن الذين دعا عليهم» is still al-Ḥāfiẓ's or the author's; reading taken: it is given as al-Ḥāfiẓ's (Ibn Ḥajar's) judgement
+- 2026-12-24 · verify · S 3:391 — «فيزعمون أن هذه الآيات نزلت فيهم» does not say who claims it; reading taken: "It is also claimed that this passage came down about" those Jews, no claimant named
+- 2026-12-24 · verify · S4.211.81 — the page does not say whether Ibn Jurayj's «وأنزل الله» (3:139) follows on the report before it (the Muslims' ascent of the mountain); reading taken: the saying alone, with no timing

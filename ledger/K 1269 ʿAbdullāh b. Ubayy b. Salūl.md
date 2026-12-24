@@ -2,7 +2,7 @@
 
 - pages read: K 4566, 2691, 4050, 4141, 4749, 4900, 4905, 3008, 1269, 1270, 1350, 4672; M 3029, 2773, 2774, 2400 — each in full.
 - taḥqīq: M 2400, editors' note on the name.
-- feeds: ʿAbdullāh b. Ubayy b. Salūl, Zayd b. Thābit, ʿAbdullāh b. ʿAbdillāh b. Ubayy, Sūrat al-Nūr
+- feeds: ʿAbdullāh b. Ubayy b. Salūl, Zayd b. Thābit, ʿAbdullāh b. ʿAbdillāh b. Ubayy, Sūrat al-Nūr, Sūrat Āl ʿImrān
 - skipped: isnāds; in K 4141 everything not about Ibn Ubayy; K 4672, M 2400 and M 2773 as repeating reports entered here.
 - unsettled: none.
 

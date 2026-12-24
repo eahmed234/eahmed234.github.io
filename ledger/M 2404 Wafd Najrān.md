@@ -2,7 +2,7 @@
 
 - pages read: M 2404 in full (4:1870–1871); M 2420 in full (4:1882).
 - taḥqīq: none used.
-- feeds: Wafd Najrān
+- feeds: Wafd Najrān, Sūrat Āl ʿImrān
 - skipped: the parts of 2404 on Tabūk and Khaybar; the isnāds.
 - unsettled: none.
 

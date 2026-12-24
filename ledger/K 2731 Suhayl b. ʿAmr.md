@@ -2,7 +2,7 @@
 
 - pages read: K 2731, K 4070, K 4180, M 1784
 - taḥqīq: none taken
-- feeds: Suhayl b. ʿAmr, Ṣafwān b. Umayyah
+- feeds: Suhayl b. ʿAmr, Ṣafwān b. Umayyah, Sūrat Āl ʿImrān
 - skipped: what K 2731 and the other reports tell that is not about Suhayl; the extradition clause and Abū Jandal's arrival (K2731.06–09 in the Abū Jandal ledger)
 - unsettled: M1784.01 (the print «سهل بن عمرو», then «سهيل»).
 
