@@ -49,7 +49,7 @@ As they left, [[Yāmīn b. ʿUmayr|Yāmīn b. ʿAmr]] al-Naḍrī met Abū Layl�
 
 ## Campaigns
 
-Abū Laylā was present at [[Ghazwat Uḥud|Uḥud]], [[Ghazwat al-Khandaq|al-Khandaq]] and the campaigns that followed.[^i4.298] [[Ibn Kathīr]] excepts [[Tabūk]], saying that he stayed behind from it, excused by his poverty.[^b10.207]
+Abū Laylā was present at [[Ghazwat Uḥud|Uḥud]], [[Ghazwat al-Khandaq|al-Khandaq]] and the campaigns that followed.[^i4.298] [[Ibn Kathīr]] excepts Tabūk, saying that he stayed behind from it, excused by his poverty.[^b10.207]
 
 ## Death
 
@@ -64,7 +64,7 @@ He died late in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i4.2
 
 [^i4.297]: *al-Iṣābah*, no. 5205 (4:297).
 [^i4.298]: *al-Iṣābah*, no. 5205 (4:298), with Ibn Ḥibbān on his Companionship, campaigns and death; Ibn Isḥāq and al-Kalbī's exegesis name him among the weepers.
-[^i8.441]: *al-Iṣābah*, no. 12182 (8:441), from Ibn Saʿd.
+[^i8.441]: *al-Iṣābah*, no. 12182 (8:441), with Ibn Saʿd on her brothers.
 [^s4.323]: *Subul al-Hudā*, 4:323.
 [^bukh4031]: *Ṣaḥīḥ al-Bukhārī*, no. 4031.
 [^s5.438]: *Subul al-Hudā*, 5:438.
