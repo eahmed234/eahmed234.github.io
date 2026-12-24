@@ -2734,3 +2734,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I6.466.01 — the man who says he named a son after Wāqid is introduced at the foot of 6:465 and printed «ابن عمير» at 6:466; reading taken: "a man", not named
 - 2026-12-24 · rewrite · S6.16.10 — Wāqid is printed «الليثي» in the list of the party, «التميمي» elsewhere; reading taken: al-Tamīmī, al-Laythī not mentioned
 - 2026-12-24 · rewrite · B 10:206 — Ibn Kathīr's obituary gives Islam before Dār al-Arqam and brotherhood with Bishr b. al-Barāʾ, matters of the Prophet's ﷺ lifetime, for which al-Bidāyah is not a source here; reading taken: both left out
+
+## al-Suhaylī
+- 2026-12-24 · ledger · B16.574.03 — «أنه أملى عليه نسبه»: the pronouns do not say who dictated the lineage to whom; reading taken: Ibn Khallikān related from Ibn Diḥyah "that he dictated his lineage to him", no names put to the pronouns
