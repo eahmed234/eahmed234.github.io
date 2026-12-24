@@ -2637,3 +2637,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Kaʿb b. Luʾayy
 - 2026-12-24 · ledger · S1.278.13 — «أحد من الجمع», apparently «أخذ من الجمع»; reading taken: the name is taken from *al-jamʿ* (gathering)
 - 2026-12-24 · ledger · S1.279.10 — whether «رواه أبو نعيم وغيره» covers Abū Salamah's whole report or only the interval of 560 years; reading taken: attached to the interval sentence only
+- 2026-12-24 · ledger · S12.45.03 — whether al-Ḥāfiẓ's words still run at «فيحتاج من قال…»; reading taken: no speaker named
