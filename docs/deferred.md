@@ -2649,3 +2649,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.288.15 — the sense and addressee of the second half of the verse; reading taken: rendered literally, no addressee named
 - 2026-12-24 · rewrite · S 5:351 against S1.292.01–02 — the gloss on Hawāzin runs «قيس عيلان بن إلياس بن مضر», while 1:292 has ʿAylān as al-Nās, brother of Ilyās; reading taken: Qays and Hawāzin are not listed among Ilyās's descendants
 - 2026-12-24 · rewrite · S1.292.02 — whether «وأمهما الرباب» means Ilyās and al-Nās; reading taken: as the ledger reads it, given in the disputes on his mother
+
+## Ibn Isḥāq
+- 2026-12-24 · ledger · S4.11.02 / S1.68.01 — his kunyah is Abū Bakr in the matn (4:11) and Abū ʿAbd Allāh in the editors' note (1:68 n. 5); reading taken: each as printed
+- 2026-12-24 · ledger · S4.11.04 — «وأجمع الثلاثة»: the page does not list the three; reading taken: "the most comprehensive of the three", not named
+- 2026-12-24 · ledger · S4.11.09 — «ورواها عن جمع» may be a slip for «عنه جمع»; reading taken: no statement of whom he took it from or who took it from him rests on it
+- 2026-12-24 · ledger · I6.555.02 — «جد محمد بن يسار صاحب المغازي» omits «إسحاق»; reading taken: the ledger renders it as printed; Yasār is the grandfather of Muḥammad b. Isḥāq b. Yasār, author of the Maghāzī
+- 2026-12-24 · verify · I5.319.01 — the page prints «عاصم بن قتادة» for the man Ibn Isḥāq took the account from; reading taken: "ʿĀṣim b. Qatādah", as printed
