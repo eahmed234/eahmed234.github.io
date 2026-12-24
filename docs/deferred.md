@@ -1855,3 +1855,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S4.69.01 — the print has «لبني:» before the names al-Faḍl, ʿAbdullāh and Qutham; reading taken: "for my sons"
 - 2026-12-23 · ledger · S4.71.02 — how far Saʿīd b. Jubayr's words reach and who «وقالوا» are; reading taken: a hundred ūqiyyah, "they said forty"
 - 2026-12-23 · ledger · B10.249.01 — al-Bidāyah has twelve nights of Rajab for his death, Subul 11:104 fourteen; reading taken: each kept as its page has it, the note reports both or gives no day
+
+## al-Ḥārith b. al-Ṣimmah
+- 2026-12-23 · verify · S6.61.11 — «ولقبه مبذول بن مالك» follows al-Najjār's nisbah and it is unclear whose laqab it is; reading taken: no laqab given in the note
+- 2026-12-23 · verify · S6.59.05 — «وقال ابن عمر» as printed, placing al-Ḥārith with the grazing animals; reading taken: the dispute is told from 6:58 (Abū ʿUmar against Ibn Isḥāq), «ابن عمر» not named
