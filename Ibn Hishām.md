@@ -25,26 +25,24 @@ primary_source: "al-Bidāyah wa-l-Nihāyah, 14:235–236"
 # Ibn Hishām (عبد الملك بن هشام بن أيوب)
 *Transmitter and reviser of the Sīrah of Ibn Isḥāq*
 
-**Abū Muḥammad ʿAbd al-Malik b. Hishām b. Ayyūb al-Ḥimyarī al-Maʿāfirī**,[^b14.235] also called Jamāl al-Dīn, was a historian learned in genealogies, the Arabic language and the reports of the Arabs.[^s1.145] He is known for the *Sīrah* that bears his name, *Sīrat Ibn Hishām*, which he transmitted from Ziyād b. ʿAbdillāh al-Bakkāʾī from its author, [[Ibn Isḥāq]].[^b14.236] He was an *imām* in language and grammar.[^b14.236]
+**Abū Muḥammad ʿAbd al-Malik b. Hishām b. Ayyūb al-Ḥimyarī al-Maʿāfirī**,[^b14.235] also called Jamāl al-Dīn, was a historian learned in genealogies, the Arabic language and the reports of the Arabs.[^s1.145] He is known for the *Sīrah* that bears his name, *Sīrat Ibn Hishām*, which he transmitted from Ziyād b. ʿAbdillāh al-Bakkāʾī from its author, [[Ibn Isḥāq]]. He was an *imām* in language and grammar.[^b14.236]
 
 ## Life
-He was born and grew up in al-Baṣrah[^s1.145] and later lived in Egypt. When al-Shāfiʿī came there, the two met and recited to each other much of the poetry of the Arabs.[^b14.236]
+He was born and grew up in al-Baṣrah[^s1.145] and lived in Egypt. When al-Shāfiʿī came there, the two met and recited to each other much of the poetry of the Arabs.[^b14.236]
 
 ## The *Sīrah*
-The book is ascribed to Ibn Hishām because he revised Ibn Isḥāq's work, adding to it and taking from it, setting parts of it right and supplying things that had been missed.[^b14.236] Its full title is *al-Sīrah al-Nabawiyyah*, and it is the best known of his books.[^s1.145]
+The book is ascribed to Ibn Hishām because he revised Ibn Isḥāq's work, adding to it and taking from it, setting parts of it right and supplying things that had been missed.[^b14.236] It is titled *al-Sīrah al-Nabawiyyah* and is the best known of his books.[^s1.145]
 
-His additions include reports taken from people he trusted. One concerns the killing of [[Abū ʿĀmir al-Ashʿarī]] ﵁ at [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|Awṭās]], which is not in al-Bakkāʾī's transmission of Ibn Isḥāq.[^s6.208] He also weighs the authenticity of poetry, noting for instance that most of those who knew poetry denied that certain verses were al-Zibriqān b. Badr's.[^s6.289] He explains words as well, such as *humazah*, one who reviles a man openly, and *lumazah*, one who finds fault with people secretly.[^s2.465]
+His additions include reports taken from people he trusted. One is about [[Abū ʿĀmir al-Ashʿarī]] ﵁ meeting ten brothers at [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|Awṭās]], which is not in al-Bakkāʾī's transmission of Ibn Isḥāq. Ibn Hishām does not have the tenth brother kill Abū ʿĀmir: he was killed by two brothers who shot him, al-ʿAlāʾ and Awfā, sons of al-Ḥārith.[^s6.208]
 
-On some points he differs from Ibn Isḥāq. For the expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]], Ibn Isḥāq named [[Abū Dharr al-Ghifārī]] ﵁ as the Prophet's ﷺ deputy over [[al-Madīnah al-Munawwarah|Madīnah]], while Ibn Hishām, like Muḥammad b. ʿUmar and [[Ibn Saʿd]], named [[ʿUthmān b. ʿAffān]] ﵁.[^s5.175]
+He also records that most of those who know poetry deny that certain verses are al-Zibriqān b. Badr's.[^s6.289] He explains words as well, such as *humazah*, one who reviles a man openly, and *lumazah*, one who finds fault with people secretly.[^s2.465]
 
-The scholar Abū Dharr Muṣʿab b. Muḥammad al-Khushanī dictated a commentary on the *Sīrah* of Ibn Hishām.[^s1.4]
+On some points he differs from Ibn Isḥāq. For the expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]], Ibn Isḥāq named [[Abū Dharr al-Ghifārī]] ﵁ as the Prophet's ﷺ deputy over [[al-Madīnah al-Munawwarah|Madīnah]], while Ibn Hishām, like [[al-Wāqidī|Muḥammad b. ʿUmar]] and [[Ibn Saʿd]], named [[ʿUthmān b. ʿAffān]] ﵁.[^s5.175]
+
+Al-Ḥāfiẓ Abū Dharr Muṣʿab b. Muḥammad b. Masʿūd al-Khushanī dictated a work on the *Sīrah* of Ibn Hishām.[^s1.4]
 
 ## Other works
-His other books include:[^s1.145]
-
-- *al-Qaṣāʾid al-Ḥimyariyyah*, on the reports of Yemen and its kings in the Jāhiliyyah;
-- *al-Tījān fī Mulūk Ḥimyar*, which he narrated from Asad b. Mūsā, from Ibn Sinān, from Wahb b. Munabbih;
-- *Sharḥ mā waqaʿa fī ashʿār al-siyar min al-gharīb*, an explanation of the rare words in the poems of the *sīrah* works.
+His other books include *al-Qaṣāʾid al-Ḥimyariyyah*, on the reports of Yemen and its kings in the Jāhiliyyah; *al-Tījān fī Mulūk Ḥimyar*, which he narrated from Asad b. Mūsā, from Ibn Sinān, from Wahb b. Munabbih; and *Sharḥ mā waqaʿa fī ashʿār al-siyar min al-gharīb*, an explanation of the rare words in the poems of the *sīrah* works.[^s1.145]
 
 In *al-Tījān* he relates, for example, that the house of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁, where the Prophet ﷺ lodged on arriving in Madīnah, had been built by the first Tubbaʿ.[^s3.274]
 
