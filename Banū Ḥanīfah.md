@@ -35,6 +35,10 @@ Horsemen whom the Prophet ﷺ sent towards Najd brought back a man of Banū Ḥa
 
 He went on to [[Makkah al-Mukarramah|Makkah]] for the ʿumrah and swore to [[Quraysh]] that not a grain of wheat would reach them from al-Yamāmah without the Prophet's ﷺ leave. He stopped all supplies until they were reduced to eating *ʿilhiz*, a food of famine years made of blood and camel hair. After they appealed to the Prophet ﷺ, he wrote to Thumāmah to let the supplies through.[^s6.72][^s6.76]
 
+## The letter to Hawdhah
+
+The Prophet ﷺ sent Salīṭ b. ʿAmr al-ʿĀmirī to Hawdhah b. ʿAlī al-Ḥanafī with a letter that called him to Islam and promised to leave him what was under his hands. Hawdhah received Salīṭ with honour and gave him a gift. He wrote back praising what the Prophet ﷺ called to and asking for some share in the affair, so that he would follow him.[^s11.357][^s11.358] The Prophet ﷺ refused, saying that he would not do it even if Hawdhah asked him for a mere scrap of land. When the Prophet ﷺ returned in the year of [[Fatḥ Makkah|the Conquest]], Jibrīl informed him that Hawdhah had died.[^s11.358]
+
 ## The delegation
 
 [[Wafd Banī Ḥanīfah|The delegation of Banū Ḥanīfah]] came to the Prophet ﷺ with Musaylimah b. Ḥabīb among them and lodged in the house of a woman of the [[al-Anṣār|Anṣār]] from [[Banū al-Najjār]].[^s6.326] Musaylimah had arrived with many of his people, saying that he would follow Muḥammad ﷺ if he were named to succeed him.[^bukh4373] The Prophet ﷺ came to him with [[Thābit b. Qays|Thābit b. Qays b. Shammās]] ﵁, holding a piece of palm branch, and said that he would not give him even that if he asked for it.[^s6.327]
@@ -53,7 +57,7 @@ After the Prophet's ﷺ death, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent [[K
 
 The Muslims drove Banū Ḥanīfah into a walled garden, the Garden of Death,[^b9.469] and broke into it. There [[Waḥshī b. Ḥarb]] ﵁ struck Musaylimah with his javelin, [[Abū Dujānah]] ﵁ struck him with the sword, and he fell. The dead of the enemy in the garden and on the field were about ten thousand fighters, or, as it is also said, twenty-one thousand. The Muslims lost six hundred, or, as it is also said, five hundred.[^b9.470]
 
-Mujjāʿah b. Murārah, a chief of Banū Ḥanīfah who was Khālid's prisoner, then arranged a peace. He deceived Khālid into thinking that the forts were full of fighting men, when only women, children and old men were left in them, and had the women put on armour and show themselves on the walls.[^b9.470][^b9.471] By the terms of the peace Banū Ḥanīfah gave up their silver, gold, arms, horses and half of the captives. Khālid called them to Islam, and all of them accepted it. He returned some of the captives to them and sent the rest to Abū Bakr.[^b9.467][^b9.471] The battle is placed in 11 AH by Khalīfah b. Khayyāṭ, Ibn Jarīr and others, at the end of that year by Ibn Qāniʿ, and in 12 AH by [[al-Wāqidī]] and others; it has been reconciled as beginning in the one year and ending in the other.[^b9.472]
+Mujjāʿah b. Murārah, a chief of Banū Ḥanīfah who was Khālid's prisoner,[^b9.467] then arranged a peace. He deceived Khālid into thinking that the forts were full of fighting men, when only women, children and old men were left in them, and had the women put on armour and show themselves on the walls.[^b9.470][^b9.471] By the terms of the peace Banū Ḥanīfah gave up their silver, gold, arms, horses and half of the slaves. Khālid called them to Islam, and all of them accepted it. He returned some of the captives to them and sent the rest to Abū Bakr.[^b9.471] The battle is placed in 11 AH by Khalīfah b. Khayyāṭ, Ibn Jarīr and others, at the end of that year by Ibn Qāniʿ, and in 12 AH by [[al-Wāqidī]] and others; it has been reconciled as beginning in the one year and ending in the other.[^b9.472]
 
 ## References
 
@@ -76,6 +80,7 @@ Mujjāʿah b. Murārah, a chief of Banū Ḥanīfah who was Khālid's prisoner, 
 [^s6.326]: *Subul al-Hudā*, 6:326.
 [^s6.327]: *Subul al-Hudā*, 6:327.
 [^s6.328]: *Subul al-Hudā*, 6:328.
+[^s11.357]: *Subul al-Hudā*, 11:357.
 [^s11.358]: *Subul al-Hudā*, 11:358.
 [^i1.526]: *al-Iṣābah*, no. 963 (1:526), from Ibn Isḥāq and Wathīmah.
 [^b9.465]: *al-Bidāyah*, 9:465.
