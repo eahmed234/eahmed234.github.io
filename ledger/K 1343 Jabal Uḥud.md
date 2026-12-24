@@ -138,6 +138,10 @@ Anas b. Mālik: seventy of them (the Anṣār) were killed on the day of Uḥud.
 
 ## The dead of Uḥud
 
+### K4072.42 · matn · plain
+> وكمنت لحمزة تحت صخرة، فلما دنا مني رميته بحربتي، فأضعها في ثنته حتى خرجت من بين وركيه
+Waḥshī: I lay in wait for Ḥamzah under a rock, and when he came near me I threw my javelin at him and put it into his lower belly, so that it came out between his hips.
+
 ### K1343.01 · matn · plain
 > كان النبي صلى الله عليه وآله وسلم يجمع بين الرجلين من قتلى أحد في ثوب واحد، ثم يقول: أيهم أكثر أخذا للقرآن؟. فإذا أشير له إلى أحدهما قدمه في اللحد
 Jābir: the Prophet ﷺ would put two men of the slain of Uḥud together in one cloth, then ask which of them had learnt more of the Qurʾān; when one of them was pointed out to him, he put him first into the niche of the grave.
