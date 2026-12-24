@@ -1831,3 +1831,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.64.03 — the speaker of «فنظر إليهم أمثال الجبال» and those looked at are not named at that point; reading taken: al-Ḥasan's words, no one else named
 - 2026-12-23 · ledger · I2.61.05 — «وابناه عبد الله، والباقر» among his transmitters is unclear; reading taken: rendered as printed, not for use as a list of his sons
 - 2026-12-23 · fix · S 11:70 — how far back «قتلوا مع الحسين» reaches is unclear; reading taken (replaces the S11.70.08 line): some of his sons were killed with al-Ḥusayn, none named outside the «قيل» views
+
+## ʿAbdullāh b. al-Zubayr
+- 2026-12-23 · ledger · I4.78.01 — «بن العوام» is printed twice in the nasab; reading taken: a repetition, al-ʿAwwām given once
+- 2026-12-23 · ledger · I4.79.09 — «وإنما سكن أبوه السنح» though the sentence before speaks of Asmāʾ's father; reading taken: rendered "his father", referent not named
+- 2026-12-23 · ledger · I4.80.04 — unclear whether "first born in Islam in Madīnah" and the saying of the Jews are still Ibn Mandah's report; reading taken: no speaker named
+- 2026-12-23 · ledger · I4.81.09 — the sentence on Asmāʾ and al-Baghawī's *Muʿjam* appears broken; reading taken: not used
+- 2026-12-23 · ledger · I4.81.12 — «وهو إلينا» is unclear; reading taken: only the seven days' continuous fast
+- 2026-12-23 · ledger · I4.82.07 — «فأرسل إليه يزيد سليمان» is unclear; reading taken: no messenger named
