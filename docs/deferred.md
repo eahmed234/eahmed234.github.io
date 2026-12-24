@@ -2467,3 +2467,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. ʿAbdillāh b. Ubayy
 - 2026-12-24 · ledger · I4.134.01 — *al-Iṣābah* 4:134 prints «أنفا من ذهب» (a gold nose) after a knocked-out front tooth; *Subul* 12:208 has a gold tooth; reading taken: as printed on each page, both reported
 - 2026-12-24 · ledger · S11.432.01 — «روى البخاري … لو شئت لأتيتك برأسه» (*Subul* 11:432) not found in the Ṣaḥīḥ; reading taken: recorded as the page's ascription, not to be cited as al-Bukhārī's Ṣaḥīḥ
+
+## Ḥanẓalah b. Abī ʿĀmir
+- 2026-12-24 · ledger · I2.119.06 — *al-Iṣābah* 2:119 prints «عبد الله بن أبي ابن سلول» as asking leave with Ḥanẓalah to kill his father (his son is probably meant); reading taken: the note reports only Ḥanẓalah's request, naming no second man
+- 2026-12-24 · rewrite · S4.213.07 — *Subul* 4:213 prints the wife as «جميلة بنت أبي ابن سلول», *al-Iṣābah* 4:58 and 8:70 as bint ʿAbdillāh b. Ubayy; reading taken: bint ʿAbdillāh, with the other form under disputed points
+- 2026-12-24 · rewrite · S4.221 — Abū Sufyān's «وحنظلة بحنظلة» does not say who is meant; reading taken: left out of the note

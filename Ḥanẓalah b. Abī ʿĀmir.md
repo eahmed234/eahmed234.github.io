@@ -12,41 +12,72 @@ tags:
   - awsi
   - shahid
   - uhud
+  - 3-ah
   - unverified
-lineage: "Anṣārī of [[al-Aws]], Banū ʿAmr b. ʿAwf"
-epithet: "Ghasīl al-Malāʾikah (The One Washed by the Angels)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 183, 199, 213); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 2, p. 119, entry 1868; vol. 8, pp. 67, 70)"
+epithet: "Ghasīl al-Malāʾikah (washed by the angels)"
+nisbah: "al-Anṣārī al-Awsī"
+tribe: "[[al-Aws]]"
+father: "Abū ʿĀmir ʿAmr (or ʿAbd ʿAmr) b. Ṣayfī, known as al-Rāhib"
+spouse: "Jamīlah bint ʿAbdillāh b. Ubayy"
+children: "ʿAbdullāh b. Ḥanẓalah"
+death: "Killed at Uḥud, Shawwāl 3 AH"
+battles:
+  - "[[Ghazwat Uḥud]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (2:119, no. 1868); [[Subul al-Hudā war-Rashād]] (4:213)"
 ---
 
 # Ḥanẓalah b. Abī ʿĀmir (حنظلة بن أبي عامر)
-*Ghasīl al-Malāʾikah — The Martyr Washed by the Angels between Heaven and Earth*
+*Ghasīl al-Malāʾikah — washed by the angels*
 
-## 1. Lineage & Family Network
-Ḥanẓalah b. Abī ʿĀmir b. Ṣayfī b. Mālik b. Umayyah b. Ḍubayʿah b. Zayd b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. al-Aws al-Anṣārī al-Awsī was a noble youth from the Banū ʿAmr b. ʿAwf clan of **[[al-Aws]]** (*al-Iṣābah*, 2:119; *Subul al-Hudā*, 4:213). 
+Ḥanẓalah b. Abī ʿĀmir ﵁ was a Companion of the [[al-Aws|Aws]] among the [[al-Anṣār|Anṣār]], known as *Ghasīl al-Malāʾikah*, the one washed by the angels. He was killed at [[Ghazwat Uḥud|Uḥud]] after leaving his bride for the battle while still in *janābah* (the state that requires a full bath).[^i2.119][^s4.213]
 
-His father was ʿAmr b. Ṣayfī, known in the Jahiliyyah as *al-Rāhib* (the monk), whom the Prophet ﷺ designated *al-Fāsiq* (the defiant transgressor) after he fled with fifty men to Makkah to instigate Quraysh against the Muslims and dug concealed pits across the field of Uḥud (*Subul al-Hudā*, 4:183, 199; *al-Iṣābah*, 5:496). In total contrast to his treasonous father, Ḥanẓalah was pure of faith and beloved to the Prophet ﷺ.
+## Lineage and father
 
-On the night before Uḥud, Ḥanẓalah wed Jamīlah bint ʿAbdillāh b. Ubayy b. Salūl, the sister of **[[ʿAbdullāh b. ʿAbdillāh b. Ubayy]]** ﵁ (*al-Iṣābah*, 8:67, 70; *Subul al-Hudā*, 4:213). She conceived his son, ʿAbdullāh b. Ḥanẓalah, who was born posthumously and grew up to become a prominent Anṣārī leader (*al-Iṣābah*, 4:59; 7:217). Following Ḥanẓalah's martyrdom, Jamīlah married Thābit b. Qays, and later Mālik b. al-Dukhshum (*al-Iṣābah*, 8:67, 70).
+He was Ḥanẓalah b. Abī ʿĀmir b. Ṣayfī b. Mālik b. Umayyah b. Ḍubayʿah b. Zayd b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. al-Aws al-Anṣārī al-Awsī. His father, ʿAmr or ʿAbd ʿAmr, was known before Islam as *al-Rāhib* (the monk) and used to speak of the resurrection and the *ḥanīf* religion. When the Prophet ﷺ was sent, he opposed and envied him. Ḥanẓalah accepted Islam and was good in it.[^i2.119]
 
-## 2. The Nuptial Night and the Call to Arms
-On the eve of **[[Ghazwat Uḥud]]**, Ḥanẓalah obtained permission from the Prophet ﷺ to spend his wedding night in Madīnah with his bride (*Subul al-Hudā*, 4:213). 
+The Prophet ﷺ named the father *al-Fāsiq* (the transgressor). Abū ʿĀmir had gone to [[Makkah al-Mukarramah|Makkah]] with a band of men and urged [[Quraysh]] to war, and at Uḥud he was the first to open the fighting.[^s4.183][^s4.191] He later went to the land of al-Rūm and died there in the year 9 or, it is said, 10.[^i2.119] Ḥanẓalah asked the Prophet's ﷺ leave to kill his father, and was forbidden.[^i2.119h]
 
-At dawn, after the morning prayer, as he was with his wife, he entered a state of major ritual impurity (*janābah*) (*Subul al-Hudā*, 4:213). Suddenly hearing the urgent war-shout (*al-hātifah / al-hayʿah*) summoning the believers to battle, Ḥanẓalah did not delay even to perform ritual bathing (*ghusl*); he grasped his armor and weapons and sprinted directly to Mount Uḥud (*al-Iṣābah*, 2:119; *Subul al-Hudā*, 4:213).
+In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Companions, Ḥanẓalah was paired with Shammās b. ʿUthmān.[^s3.366]
 
-## 3. Battlefield Valor and Duel with Abū Sufyān
-At Uḥud, Ḥanẓalah charged into the thickest Quraysh ranks until he closed with the supreme commander of the polytheists, **[[Abū Sufyān b. Ḥarb]]** (*al-Iṣābah*, 2:119; *Subul al-Hudā*, 4:213). Ḥanẓalah struck down Abū Sufyān's mount and stood over him, on the verge of killing him (*al-Iṣābah*, 2:119). Hearing Abū Sufyān's frantic cries, Shaddād b. al-Aswad (Ibn Shuʿūb) charged from behind and drove a spear through Ḥanẓalah (*al-Iṣābah*, 2:119; *Subul al-Hudā*, 4:213). Ḥanẓalah courageously attempted to close in on Shaddād even with the spear through him, until struck a second fatal blow (*Subul al-Hudā*, 4:213).
+## Marriage
 
-## 4. The Washing by the Angels
-Following the clash, the Prophet ﷺ announced to the assembly of companions:
-> «إِنَّ صَاحِبَكُمْ تُغَسِّلُهُ الْمَلَائِكَةُ، فَاسْأَلُوا صَاحِبَتَهُ»
-> *"Indeed, your companion is being washed by the angels; ask his wife [what his state was]!"* (*al-Iṣābah*, 2:119).
+Ḥanẓalah married Jamīlah bint ʿAbdillāh b. Ubayy b. Salūl,[^i8.70] the full sister of [[ʿAbdullāh b. ʿAbdillāh b. Ubayy]] ﵁.[^i8.70] The marriage was consummated on the night before Uḥud, with the Prophet's ﷺ permission. After the dawn prayer Ḥanẓalah set out to join him, but Jamīlah held on to him; he went back, was with her and became *junub*. She had sent for four of her people to witness that the marriage had been consummated, fearing a dispute. Asked why, she said that she had seen the sky open, Ḥanẓalah enter it and the sky close over him, and had taken this to mean martyrdom.[^s4.213]
 
-The Prophet ﷺ added: *«Indeed, I saw the angels washing him between heaven and earth with water of the clouds in silver basins!»* (*Subul al-Hudā*, 4:213). When Abū Usayd al-Sāʿidī went to inspect his body, water was dripping fresh from his head (*Subul al-Hudā*, 4:213). When his bride Jamīlah was asked, she confirmed: *"He rushed out in a state of ritual impurity when he heard the war-cry."* The Prophet ﷺ declared:
-> «لِذَلِكَ غَسَّلَتْهُ الْمَلَائِكَةُ»
-> *"For that reason the angels washed him."* (*al-Iṣābah*, 2:119; *Subul al-Hudā*, 4:213).
+## Death at Uḥud
 
-From that day onward, the tribe of al-Aws took immense pride in his honor, proclaiming: *"Among us is the one washed by the angels, Ḥanẓalah b. Abī ʿĀmir"* (*Subul al-Hudā*, 4:213).
+On hearing the war-cry, Ḥanẓalah went out without bathing.[^i2.119] When the polytheists gave way, he struck the horse of [[Abū Sufyān b. Ḥarb]], who fell to the ground and cried out as Ḥanẓalah was about to kill him. Ibn Shaʿūb reached them and ran Ḥanẓalah through with a spear. Though disabled, Ḥanẓalah advanced on him with the spear in his body, and was struck a second time and killed.[^s4.213]
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 183, 199, 213.
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, p. 119, entry 1868; vol. 8, pp. 67, 70.
+The Prophet ﷺ said: «إني رأيت الملائكة تغسّله بين السماء والأرض بماء المزن في صحاف الفضّة» ("I saw the angels washing him between heaven and earth with water of the rain clouds in vessels of silver"). [[Abū Usayd al-Sāʿidī]] said that when they went to him, water was dripping from his head. The Prophet ﷺ told them to ask his wife about his state, and she said that he had gone out in *janābah* when he heard the call. The Prophet ﷺ said that this was why the angels had washed him.[^s4.213][^i2.119]
+
+The Muslims found all their other dead mutilated, but the polytheists had left Ḥanẓalah's body alone for the sake of his father, who was with them.[^s4.221]
+
+The angels' washing of Ḥanẓalah and of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ is counted among the signs seen at Uḥud.[^s4.242] Scholars have differed over whether a martyr killed while *junub* should be washed, as the angels washed the two of them.[^s4.244]
+
+## His son
+
+Jamīlah conceived ʿAbdullāh b. Ḥanẓalah.[^s4.213] He was born in the year 4, seven months after Uḥud, in Rabīʿ al-Awwal or Rabīʿ al-Ākhir. He commanded the Anṣār on the day of al-Ḥarrah and was killed then, in Dhū al-Ḥijjah 63.[^i4.58] After Ḥanẓalah's death Jamīlah married [[Thābit b. Qays]] ﵁ and bore him Muḥammad.[^i8.70]
+
+## Disputed points
+
+The man who killed him is named as Shaddād b. Shaʿūb, who struck him with a sword after Ḥanẓalah had got the better of Abū Sufyān.[^i2.119] In another account he was al-Aswad b. Shaddād, called Ibn Shaʿūb, who used a spear, and the form "Shaddād b. al-Aswad" is rejected as incorrect.[^s4.213]
+
+His wife is also named Jamīlah bint Ubayy, which would make her the sister of [[ʿAbdullāh b. Ubayy b. Salūl]] rather than his daughter.[^s4.213][^i8.67] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that there were two women named Jamīlah, an aunt and her niece, both of whom married Thābit b. Qays.[^i8.71]
+
+## References
+
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+
+[^i2.119]: *al-Iṣābah*, no. 1868 (2:119), in part from Ibn Isḥāq.
+[^i2.119h]: *al-Iṣābah*, no. 1868 (2:119), from Ibn Shāhīn with a chain to ʿUrwah graded *ḥasan*.
+[^s3.366]: *Subul al-Hudā*, 3:366.
+[^s4.183]: *Subul al-Hudā*, 4:183.
+[^s4.191]: *Subul al-Hudā*, 4:191.
+[^s4.213]: *Subul al-Hudā*, 4:213, from Ibn Isḥāq, Ibn Saʿd, Abū Nuʿaym and al-Wāqidī.
+[^s4.221]: *Subul al-Hudā*, 4:221, from al-Bayhaqī.
+[^s4.242]: *Subul al-Hudā*, 4:242.
+[^s4.244]: *Subul al-Hudā*, 4:244.
+[^i4.58]: *al-Iṣābah*, no. 4656 (4:58), in part from Ibn Saʿd.
+[^i8.67]: *al-Iṣābah*, 8:67, from Abū ʿUmar.
+[^i8.70]: *al-Iṣābah*, no. 10996 (8:70), from Ibn Saʿd.
+[^i8.71]: *al-Iṣābah*, 8:71.
