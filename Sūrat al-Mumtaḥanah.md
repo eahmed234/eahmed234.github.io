@@ -21,7 +21,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, no. 4274"
 # Sūrat al-Mumtaḥanah (سورة الممتحنة)
 *The sūrah of the letter to Quraysh and of the testing of the emigrant women*
 
-**Sūrat al-Mumtaḥanah** is a sūrah of the Qurʾān. It opens by forbidding the believers to take the enemies of Allāh and their own enemies as allies, words that came down over a letter which [[Ḥāṭib b. Abī Baltaʿah]] ﵁ sent to [[Quraysh]] before [[Fatḥ Makkah|the Conquest of Makkah]].[^bukh4274] Later verses are connected with the believing women who emigrated after [[Ṣulḥ al-Ḥudaybiyah|the truce of al-Ḥudaybiyah]], with the pledge taken from women, and with the mother of [[Asmāʾ bint Abī Bakr]] ﵂.[^bukh2711][^bukh2731][^bukh4891][^bukh5978]
+**Sūrat al-Mumtaḥanah** is a sūrah of the Qurʾān. It opens by forbidding the believers to take the enemies of Allāh and their own enemies as allies, words that came down over a letter which [[Ḥāṭib b. Abī Baltaʿah]] ﵁ sent to [[Quraysh]] before [[Fatḥ Makkah|the Conquest of Makkah]].[^bukh4274][^s5.209] Later verses are connected with the believing women who emigrated after [[Ṣulḥ al-Ḥudaybiyah|the truce of al-Ḥudaybiyah]], with the pledge taken from women, and with the mother of [[Asmāʾ bint Abī Bakr]] ﵂.[^bukh2711][^bukh2731][^bukh4891][^bukh5978]
 
 ## Ḥāṭib's letter
 
@@ -37,25 +37,25 @@ Allāh then sent down the sūrah, from "O you who believe, do not take My enemy 
 
 At [[al-Ḥudaybiyah]], [[Suhayl b. ʿAmr]], treating for Quraysh, stipulated that any man of theirs who came to the Prophet ﷺ, even as a Muslim, should be returned to them.[^bukh2731][^bukh2711] Believing women then came as emigrants. Among them was Umm Kulthūm bt ʿUqbah b. Abī Muʿayṭ, then a young woman, whose family asked for her return. The Prophet ﷺ did not send her back, because of what Allāh had sent down about such women: "when believing women come to you as emigrants, examine them", up to the words that they are not lawful to the unbelievers, nor the unbelievers to them.[^bukh2711]
 
-The verse reached as far as the command concerning ties with unbelieving women. That day ʿUmar divorced two women whom he had married in the time of polytheism; [[Muʿāwiyah b. Abī Sufyān]] married one of them and [[Ṣafwān b. Umayyah]] the other.[^bukh2731]
+In another report, believing women came to the Prophet ﷺ at al-Ḥudaybiyah and Allāh sent down the verse on examining them, as far as the words on the ties of unbelieving women. That day ʿUmar divorced two women who had been his wives in the time of polytheism; [[Muʿāwiyah b. Abī Sufyān]] married one of them and [[Ṣafwān b. Umayyah]] the other.[^bukh2731]
 
 ## The testing and the pledge of women
 
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ reported that the Prophet ﷺ used to test the women who emigrated with the verse on examining them.[^bukh2713] In another report from her, the verse with which he tested them was "O Prophet, when believing women come to you pledging allegiance".[^bukh4891] To a woman who accepted its condition he said, "I have accepted your pledge", in words only; his hand never touched a woman's hand in taking the pledge.[^bukh4891] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ explained the clause that the women should not disobey him in what is right as a condition that Allāh laid down for women.[^bukh4893]
 
-Ibn ʿAbbās also described a day of al-Fiṭr on which the Prophet ﷺ, after the prayer and sermon, went through the men to the women with [[Bilāl b. Rabāḥ|Bilāl]] ﵁ and recited the verse of their pledge to the end. When he asked whether they held to it, one woman alone answered, "Yes, Messenger of Allāh". The women then gave alms into Bilāl's cloak.[^bukh4895] According to [[ʿUbādah b. al-Ṣāmit]] ﵁, the Prophet ﷺ also asked men to pledge that they would not associate anything with Allāh, commit fornication or steal, and recited the verse of the women.[^bukh4894]
+Ibn ʿAbbās also described a day of al-Fiṭr on which the Prophet ﷺ, after the prayer and sermon, went through the men to the women with [[Bilāl b. Rabāḥ|Bilāl]] ﵁ and recited the verse of their pledge to the end. When he asked whether they held to it, one woman alone answered, "Yes, Messenger of Allāh". He told them to give alms, Bilāl spread out his garment, and they began throwing their rings into it.[^bukh4895] When [[ʿUbādah b. al-Ṣāmit]] ﵁ and others were with the Prophet ﷺ, he asked them to pledge that they would not associate anything with Allāh, commit fornication or steal, and recited the verse of the women.[^bukh4894]
 
 ## Kin among the polytheists
 
-Asmāʾ's mother, a polytheist, came to her hoping for her kindness during the time of the treaty with Quraysh. Asmāʾ asked the Prophet ﷺ whether she should maintain ties with her, and he told her to do so.[^musl1003] Sufyān b. ʿUyaynah said that Allāh then sent down concerning her mother, "Allāh does not forbid you from those who have not fought you over religion".[^bukh5978]
+Asmāʾ's mother, a polytheist, came to her, hopeful, during the time of the treaty with Quraysh. Asmāʾ asked the Prophet ﷺ whether she should maintain ties with her, and he told her to do so.[^musl1003] Sufyān b. ʿUyaynah said that Allāh then sent down concerning her mother, "Allāh does not forbid you from those who have not fought you over religion".[^bukh5978]
 
 ## Differences in the reports
 
 On the first verse, ʿAmr b. Dīnār's statement that it came down concerning Ḥāṭib is transmitted with a doubt whether the verse belongs to the ḥadīth or is ʿAmr's own remark.[^bukh4890] Some of the narrators in Muslim do not mention the verse at all, while Isḥāq makes it part of Sufyān's recitation.[^musl2494]
 
-The woman who carried the letter is said by Muḥammad b. Jaʿfar to have been of Muzaynah and by [[al-Wāqidī]] to have been called Kanūd; another view, reported by [[Ibn Isḥāq]], is that she was Sārah, a freedwoman of one of [[Banū al-Muṭṭalib]].[^s5.209] Sārah is also described as the freedwoman of ʿAmr b. Hāshim b. al-Muṭṭalib, with whom the letter was found; she was among those ordered to be killed at the Conquest, accepted Islam and lived into the caliphate of ʿUmar.[^s5.225]
+The woman who carried the letter is said by Muḥammad b. Jaʿfar to have been of Muzaynah and by [[al-Wāqidī]] to have been called Kanūd; another view, reported by [[Ibn Isḥāq]], is that she was Sārah, a freedwoman of one of [[Banū al-Muṭṭalib]].[^s5.209] Sārah is also described as the freedwoman of ʿAmr b. Hāshim b. al-Muṭṭalib, with whom the letter was found; she was among those ordered to be killed at the Conquest, accepted Islam and lived into the caliphate of ʿUmar.[^s5.223][^s5.225]
 
-Some reports name al-Miqdād as the third man sent after her, while another from ʿAlī names [[Abū Marthad al-Ghanawī]] ﵁ instead.[^s5.210] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thought it possible that all three went with ʿAlī, and then said that what appears is that each of the two men sent had another with him as a follower.[^s5.266] Ibn ʿUqbah places the overtaking of the woman at Baṭn Rīm rather than Rawḍat Khākh.[^s5.210]
+Some reports name al-Miqdād as the third man sent after her, while another from ʿAlī names [[Abū Marthad al-Ghanawī]] ﵁ instead.[^s5.210][^musl2494] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thought it possible that all three went with ʿAlī, and then said that what appears is that each of the two had another with him, accompanying him.[^s5.266] Ibn ʿUqbah places the overtaking of the woman at Baṭn Rīm rather than Rawḍat Khākh.[^s5.210]
 
 The wording of the letter is also reported differently. It is said to have warned that the Prophet ﷺ had set out with an army like the night, moving like a flood. Another version says that he had mobilised either against Quraysh or against others, and Ibn ʿUqbah's says that he had announced a campaign, that Ḥāṭib thought it could only be against them, and that he wished to have a favour owed him.[^s5.210]
 
@@ -82,5 +82,6 @@ The wording of the letter is also reported differently. It is said to have warne
 [^s5.209]: *Subul al-Hudā*, 5:209.
 [^s5.210]: *Subul al-Hudā*, 5:210.
 [^s5.211]: *Subul al-Hudā*, 5:211.
+[^s5.223]: *Subul al-Hudā*, 5:223.
 [^s5.225]: *Subul al-Hudā*, 5:225.
 [^s5.266]: *Subul al-Hudā*, 5:266.

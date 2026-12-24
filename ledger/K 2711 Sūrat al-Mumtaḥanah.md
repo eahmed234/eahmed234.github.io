@@ -14,11 +14,23 @@
 
 ### K2711.62 · matn · plain
 > وكانت أم كلثوم بنت عقبة بن أبي معيط ممن خرج إلى رسول الله صلى الله عليه وآله وسلم يومئذ وهي عاتق، فجاء أهلها يسألون النبي صلى الله عليه وآله وسلم أن يرجعها إليهم، فلم يرجعها إليهم، لما أنزل الله فيهن
-The believing women came as emigrants, and Umm Kulthūm bt ʿUqbah b. Abī Muʿayṭ, then a young woman, was among those who came out to the Messenger of Allāh ﷺ; her family asked him to return her, and he did not, because of what Allāh had sent down about them (60:10).
+Umm Kulthūm bt ʿUqbah b. Abī Muʿayṭ, then a young woman, was among those who came out to the Messenger of Allāh ﷺ; her family asked him to return her, and he did not, because of what Allāh had sent down about them (60:10).
+
+### K2711.63 · matn · plain
+> وجاء المؤمنات مهاجرات
+The believing women came as emigrants.
 
 ### K2713.61 · matn · plain
 > أن رسول الله صلى الله عليه وآله وسلم كان يمتحنهن بهذه الآية: ﴿يا أيها الذين آمنوا إذا جاءكم المؤمنات مهاجرات فامتحنوهن﴾
 ʿĀʾishah: the Messenger of Allāh ﷺ used to test them with this verse (60:10).
+
+### K2731.60 · matn · plain
+> وعلى أنه لا يأتيك منا رجل، وإن كان على دينك إلا رددته إلينا
+(Suhayl:) "And on condition that no man of ours comes to you, even if he is of your religion, but you return him to us."
+
+### K2731.63 · matn · plain
+> ثم جاءه نسوة مؤمنات، فأنزل الله تعالى: ﴿يا أيها الذين آمنوا إذا جاءكم المؤمنات مهاجرات فامتحنوهن﴾ حتى بلغ ﴿بعصم الكوافر﴾
+Then believing women came to him, and Allāh sent down "O you who believe, when believing women come to you as emigrants, examine them", as far as "the ties of unbelieving women" (60:10).
 
 ### K2731.61 · matn · plain
 > فطلق عمر يومئذ امرأتين، كانتا له في الشرك
@@ -42,6 +54,10 @@ To those who accepted this condition he said, "I have accepted your pledge," in 
 > إنما هو شرط شرطه الله للنساء
 Ibn ʿAbbās on «ولا يعصينك في معروف»: it is a condition Allāh laid down for the women.
 
+### K4894.60 · matn · plain
+> كنا عند النبي صلى الله عليه وآله وسلم فقال
+ʿUbādah b. al-Ṣāmit: we were with the Prophet ﷺ, and he said (what follows).
+
 ### K4894.61 · matn · plain
 > أتبايعوني على ألا تشركوا بالله شيئا، ولا تزنوا، ولا تسرقوا، وقرأ آية النساء
 ʿUbādah b. al-Ṣāmit: the Prophet ﷺ said, "Will you pledge to me that you will not associate anything with Allāh, nor commit fornication, nor steal?" and he recited the verse of the women.
@@ -50,13 +66,21 @@ Ibn ʿAbbās on «ولا يعصينك في معروف»: it is a condition Allā
 > شهدت الصلاة يوم الفطر مع رسول الله صلى الله عليه وآله وسلم
 Ibn ʿAbbās: I attended the prayer on the day of al-Fiṭr with the Messenger of Allāh ﷺ.
 
+### K4895.64 · matn · plain
+> فكلهم يصليها قبل الخطبة، ثم يخطب بعد، فنزل نبي الله
+(The Prophet ﷺ, Abū Bakr, ʿUmar and ʿUthmān:) each of them prayed it before the sermon and then preached; the Prophet of Allāh ﷺ came down.
+
 ### K4895.62 · matn · plain
 > ثم أقبل يشقهم حتى أتى النساء مع بلال
 (After the sermon) he made his way through the men to the women, with Bilāl, and recited the verse (60:12) to them to its end.
 
 ### K4895.63 · matn · plain
 > وقالت امرأة واحدة، لم يجبه غيرها: نعم يا رسول الله
-He asked, "Do you hold to that?" One woman, and no other, answered, "Yes, Messenger of Allāh." Then they gave alms into Bilāl's cloak.
+He asked, "Do you hold to that?" One woman, and no other, answered, "Yes, Messenger of Allāh."
+
+### K4895.65 · matn · plain
+> قال: فتصدقن، وبسط بلال ثوبه، فجعلن يلقين الفتخ والخواتيم في ثوب بلال
+He said, "Then give alms." Bilāl spread out his garment, and they began throwing large rings and finger-rings into Bilāl's garment.
 
 ## Kin among the polytheists
 
