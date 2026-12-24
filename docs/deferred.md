@@ -3294,3 +3294,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Ḥādithat al-Ifk
 - 2026-12-24 · fix · K 4141 — ledger has no entry for ʿĀʾishah's words «لقد سمعتم هذا الحديث حتى استقر في أنفسكم وصدقتم به»; reading taken: the talk had settled in their minds and they had believed it
+
+## Zaynab bint Rasūlillāh
+
+- 2026-12-24 · rewrite · S11.29.06 — the print has «أتوا العاص بن الربيع», apparently Abū al-ʿĀṣ; reading taken: "her husband"
+- 2026-12-24 · rewrite · I8.151.21 — the print has «قيل البعثة», read as «قبل البعثة»; reading taken: born some time before the mission
+- 2026-12-24 · rewrite · S11.32.07 — the print has «أمية بنت أبي العاص» where the context is Umāmah; reading taken: Umāmah
+- 2026-12-24 · verify · S4.71.21, I8.151.24 — *Subul* has Zaynab send money «في فداء أبي العاص وأخيه عمرو», *al-Iṣābah* has ʿAmr come to ransom Abū al-ʿĀṣ with her necklace; reading taken: both, as two accounts
+- 2026-12-24 · verify · S6.83.14, S11.31.02 — al-Wāqidī has Abū al-ʿĀṣ captured (11:31) and, with Ibn Isḥāq, escaping the force (6:83); reading taken: capture, then "Ibn Isḥāq and al-Wāqidī also say that he escaped"
