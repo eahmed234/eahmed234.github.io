@@ -73,6 +73,40 @@ class LinkNames(unittest.TestCase):
         self.assertEqual(merge("link_names.json", dump(BASE), dump(BASE)[:-3], dump(changed(never=["p"])))[0], 1)
 
 
+class Notes(unittest.TestCase):
+    HUB = "# Hub\n\nIntro.\n\n- [[A]] — *one*\n- [[B]] — *two*\n- [[C]] — *three*\n"
+
+    def hub(self, ours, theirs):
+        return merge("The Sīrah.md", self.HUB, ours, theirs)
+
+    def test_neighbouring_entries(self):
+        a, b = self.HUB.replace("one", "ONE"), self.HUB.replace("two", "TWO")
+        both = self.HUB.replace("one", "ONE").replace("two", "TWO")
+        self.assertEqual(self.hub(a, b), (0, both))
+        self.assertEqual(self.hub(b, a), (0, both))
+
+    def test_both_add_an_entry(self):
+        rc, text = self.hub(self.HUB + "- [[D]]\n", self.HUB + "- [[E]]\n")
+        self.assertEqual((rc, text), (0, self.HUB + "- [[D]]\n- [[E]]\n"))
+
+    def test_an_entry_removed_beside_a_change(self):
+        rc, text = self.hub(self.HUB.replace("- [[A]] — *one*\n", ""), self.HUB.replace("two", "TWO"))
+        self.assertEqual((rc, text), (0, self.HUB.replace("- [[A]] — *one*\n", "").replace("two", "TWO")))
+
+    def test_one_entry_changed_twice_conflicts(self):
+        ours = self.HUB.replace("two", "TWO")
+        self.assertEqual(self.hub(ours, self.HUB.replace("two", "2")), (1, ours))
+
+    def test_prose_conflicts(self):
+        base = "One.\nTwo.\n"
+        self.assertEqual(merge("N.md", base, "ONE.\nTwo.\n", "One.\nTWO.\n")[0], 1)
+
+    def test_changes_far_apart(self):
+        base = "# N\n\nOne.\n\nTwo.\n\nThree.\n"
+        self.assertEqual(merge("N.md", base, base.replace("One", "1"), base.replace("Three", "3")),
+                         (0, base.replace("One", "1").replace("Three", "3")))
+
+
 class Logs(unittest.TestCase):
     def test_both_append(self):
         self.assertEqual(merge("docs/queue-done.txt", "a\n", "a\nb\n", "a\nc\n"), (0, "a\nb\nc\n"))

@@ -1312,7 +1312,7 @@ merge_note() {   # merge_note <note> <dir> <branch> — bring a finished note in
     drafts|queue/*) ;;
     *) echo "    ✗ the checkout is no longer on drafts — not merging there."; return 1 ;;
   esac
-  printf 'docs/*.txt merge=nabiqueue\ndocs/*.tsv merge=nabiqueue\ndocs/*.md merge=nabiqueue\nledger/*.md merge=nabiqueue\nlink_names.json merge=nabiqueue\n' > "$WORK/attributes"
+  printf 'docs/*.txt merge=nabiqueue\ndocs/*.tsv merge=nabiqueue\ndocs/*.md merge=nabiqueue\nledger/*.md merge=nabiqueue\nlink_names.json merge=nabiqueue\n/*.md merge=nabiqueue\n' > "$WORK/attributes"
   if ! gitc -c core.attributesFile="$WORK/attributes" -c merge.nabiqueue.driver='python3 queue_merge.py %O %A %B %P' \
        merge -q --no-edit -m "vault backup: merge $n" "$3" > "$WORK/merge.out" 2>&1; then
     sed 's/^/    /' "$WORK/merge.out" | head -n 8
@@ -1338,7 +1338,7 @@ stop_all() {   # every child has a process group of its own, so this reaches its
   exit 130
 }
 run_side_by_side() {
-  local pending=() line n k id dir src="" busy=0 started=0 merged=0 nheld=0 failed=0 stop="" rc pick i waiting t0
+  local pending=() apart=() line n k id dir src="" busy=0 started=0 merged=0 nheld=0 failed=0 stop="" rc pick i waiting t0
   S_NOTE=(); S_PID=(); S_DIR=(); S_SEEN=(); S_SRC=(); S_AT=()
   while IFS= read -r line || [ -n "$line" ]; do
     n="$(trim "$line")"; case "$n" in ""|\#*) continue ;; esac
@@ -1365,6 +1365,8 @@ run_side_by_side() {
       for i in "${!pending[@]}"; do
         [ -n "$ONLY" ] || src="$(pages_of "${pending[$i]}")"; pick=$i
         for k in "${!S_NOTE[@]}"; do if [ -n "${S_NOTE[$k]}" ] && overlap "$src" "${S_SRC[$k]}"; then pick=-1; fi; done
+        # Nor beside a note that could not be merged: its ledgers are not in drafts yet.
+        for k in ${apart[@]+"${apart[@]}"}; do if overlap "$src" "$k"; then pick=-1; fi; done
         [ "$pick" -lt 0 ] || break
       done
       [ "$pick" -ge 0 ] || break         # every note left shares source pages with a running one
@@ -1402,7 +1404,9 @@ run_side_by_side() {
       elif ! grep -qxF -- "$n" "$dir/$DONE" && ! awk -F'\t' -v n="$n" '$1 == n { f = 1 } END { exit !f }' "$dir/$HELD" 2> /dev/null; then
         stop="${stop:-$n stopped before it was finished (the budget); the next run resumes it.}"
       elif ! merge_note "$n" "$dir" "queue/$(work_id "$n")"; then
-        failed=$((failed + 1)); stop="${stop:-$n could not be merged.}"
+        # The others go on: only this note's commits are left out. Three of them mean that something is wrong.
+        failed=$((failed + 1)); apart+=("${S_SRC[$k]}")
+        [ ${#apart[@]} -lt 3 ] || stop="${stop:-Three notes could not be merged, so no further note is started.}"
         echo "[$n] ✗ finished, but its commits could not be merged into drafts. They are safe on the branch queue/$(work_id "$n"); run again to retry, or merge it by hand."
       else
         ! is_held "$n" || nheld=$((nheld + 1))

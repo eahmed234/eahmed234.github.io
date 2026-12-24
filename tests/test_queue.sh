@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Tests for rewrite-queue.sh: the queue's state machine, with a stub `claude` and a stub audit.py in a
-# throwaway repository per case. No network, no model, nothing outside a temporary folder. JOBS=1 only.
+# throwaway repository per case. No network, no model, nothing outside a temporary folder. JOBS=1, but for one case.
 #   bash tests/test_queue.sh                               # this checkout's script
 #   QUEUE_SCRIPT=/path/to/old.sh bash tests/test_queue.sh  # another one
 #   bash tests/test_queue.sh limit restyle                 # only the cases whose names contain these words
@@ -44,7 +44,7 @@ chmod +x "$TMP/bin/claude"
 setup() {   # setup — a new repository with two notes; leaves us in it
   R="$(mktemp -d "$TMP/case.XXXXXX")"; export HOOK="$R/hook" QUEUE_WORK="$R/work"
   mkdir -p "$HOOK" "$R/repo"; cd "$R/repo" || exit 1
-  cp "$SCRIPT" rewrite-queue.sh; cp "$ROOT/fix_check.py" .
+  cp "$SCRIPT" rewrite-queue.sh; cp "$ROOT/fix_check.py" "$ROOT/queue_merge.py" .
   cat > audit.py << 'PY'
 import os, sys
 if "--readability" in sys.argv: print("RESTYLE yes" if os.path.exists(os.environ["HOOK"] + "/restyle") else "RESTYLE no")
@@ -212,6 +212,36 @@ H
   run
   ! grep -q 'A new heading' N.md || fail "the restyle stayed" || return
   git stash list | grep -q 'discarded restyle: N' && git stash show -p 'stash@{0}' | grep -q 'A new heading' || fail "it was destroyed"
+}
+test_unmerged_note_lets_others_go_on() {   # N and Other give one name two meanings
+  # Other ends after N is merged, Staged after Other has failed: so Last can only start after the failure.
+  setup; printf '# Last\n' > Last.md; git add Last.md; git commit -qm last
+  printf 'N\nOther\nStaged\nLast\n' > review/queue.txt
+  hook << 'H'
+n="$(cat "$QUEUE_WORKER.txt")"
+case "$1" in
+  rewrite-note)
+    for i in $(seq 100); do
+      case "$n" in
+        Other) grep -qx N "$HOOK/../repo/docs/queue-done.txt" && break ;;
+        Staged) o="$(grep -rlx Other "$QUEUE_WORK" --include='*.txt' --exclude-dir=docs --exclude-dir=review | head -n 1)"
+          [ -n "$o" ] && [ -f "${o%.txt}.rc" ] && sleep 1 && break ;;
+        *) break ;;
+      esac; sleep 0.1
+    done
+    echo rewritten >> "$n.md"; case "$n" in Staged|Last) ;; *) printf '{"names": {"x": "%s"}}\n' "$n" > link_names.json ;; esac ;;
+  verify-note) echo "Supported: 1" > "review/$n.verify.md" ;;
+  audit-note) printf 'TALLY claims=3 major=0 minor=0\nPAGES READ: x\n' > "review/$n.blind.md" ;;
+esac
+echo '{"type":"result","subtype":"success","is_error":false}'; exit 10
+H
+  OUT="$(PATH="$TMP/bin:$PATH" JOBS=2 QUEUE_POLL=0.2 QUIET=1 timeout 60 bash ./rewrite-queue.sh 2>&1)"; RC=$?
+  [ "$RC" -eq 1 ] || fail "exit $RC" || return
+  [ "$(grep -c 'could not be merged into drafts' <<< "$OUT")" -eq 1 ] || fail "not one unmerged note" || return
+  grep -qx Last docs/queue-done.txt || fail "no note was started after the failure" || return
+  [ "$(grep -cxE 'N|Other|Staged' docs/queue-done.txt)" -eq 2 ] || fail "N and Staged were not merged, or Other was" || return
+  [ "$(git branch --list 'queue/*' | wc -l)" -eq 1 ] || fail "its branch is gone" || return
+  [ -z "$(git status --porcelain)" ] || fail "the vault was left mid-merge"
 }
 
 one() {   # one <test> — run it and report, in a subshell of its own
