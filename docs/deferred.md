@@ -2467,3 +2467,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. ʿAbdillāh b. Ubayy
 - 2026-12-24 · ledger · I4.134.01 — *al-Iṣābah* 4:134 prints «أنفا من ذهب» (a gold nose) after a knocked-out front tooth; *Subul* 12:208 has a gold tooth; reading taken: as printed on each page, both reported
 - 2026-12-24 · ledger · S11.432.01 — «روى البخاري … لو شئت لأتيتك برأسه» (*Subul* 11:432) not found in the Ṣaḥīḥ; reading taken: recorded as the page's ascription, not to be cited as al-Bukhārī's Ṣaḥīḥ
+
+## Ḥalīmah al-Saʿdiyyah
+- 2026-12-24 · ledger · S1.386.09 — Ḥalīmah says «زوجي أبو ذؤيب», while Abū Dhuʾayb is elsewhere her father and her husband is Abū ʿAbdillāh al-Ḥārith; reading taken: recorded as printed, not to be used for the husband's name
+- 2026-12-24 · ledger · S1.378.07 — «اسم أبيه الذي أرضعه الحارث بن عبد العزى»; reading taken: the name of the Prophet's ﷺ father through nursing
+- 2026-12-24 · ledger · S1.388.01 — two years at weaning (1:387), then «وكأنه أبن أربع سنين» at the visit to his mother; reading taken: both reported as printed, no age given for the visit as settled
