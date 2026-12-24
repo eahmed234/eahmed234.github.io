@@ -24,7 +24,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3058, 3491; *Ṣaḥīḥ Mus
 
 Their forefather Kinānah was the son of [[Khuzaymah b. Mudrikah]].[^s1.287] His name is taken from the word for a quiver, and he was so called because he was a cover over his people, as a quiver covers its arrows.[^s1.286] His sons included al-Naḍr, Malkān, ʿAmr and ʿĀmir.[^s1.287]
 
-The Prophet ﷺ was of the sons of [[al-Naḍr b. Kinānah]].[^bukh3491] Al-Ashʿath b. Qays, coming in the delegation of Kindah, asked him, "Are you not of us, Messenger of Allāh?" He answered, "No; we are the sons of al-Naḍr b. Kinānah. We do not impugn our mother, nor do we disown our father."[^s1.281] Which forefather's descendants are Quraysh is disputed. That they are the descendants of [[Fihr b. Mālik]] is ascribed to most of the learned, while al-ʿAlāʾī judged it sound that they are those of al-Naḍr.[^s1.280][^s1.281]
+The Prophet ﷺ was of the sons of [[al-Naḍr b. Kinānah]].[^bukh3491] Al-Ashʿath b. Qays, coming in the delegation of Kindah, asked him, "Are you not of us, Messenger of Allāh?" He answered, "No; we are the sons of al-Naḍr b. Kinānah. We do not impugn our mother, nor do we disown our father."[^s1.281] Which forefather's descendants are Quraysh is disputed. That they are the descendants of [[Fihr b. Mālik]] is ascribed to most of the learned and was judged sound by al-Dimyāṭī, al-ʿIrāqī and others, while al-ʿAlāʾī judged it sound that they are those of al-Naḍr.[^s1.280][^s1.281]
 
 Among the branches of Kinānah were Banū Bakr b. ʿAbd Manāt,[^s4.22] Banū Ḍamrah b. ʿAbd Manāt,[^s4.14] and Banū Jadhīmah b. ʿĀmir b. ʿAbd Manāt.[^s6.200] The Aḥābīsh included Banū al-Ḥārith and Banū ʿAbd Manāt of Kinānah.[^s5.81][^s5.82]
 
@@ -59,6 +59,8 @@ He went back and told Quraysh that he had not made his alliance with them to bar
 At [[al-Ḥudaybiyah]], Banū Bakr entered into alliance with Quraysh and [[Banū Khuzāʿah]] with the Prophet ﷺ.[^s5.200][^s5.201] A night raid by Banū Bakr on Khuzāʿah, led by Nawfal b. Muʿāwiyah al-Diʾlī and secretly helped by men of Quraysh, was the cause of the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.200][^s5.201] When [[Abū Sufyān b. Ḥarb|Abū Sufyān]] came to [[al-Madīnah al-Munawwarah|Madīnah]] to repair the truce, [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ told him that he was the chief of Banū Kinānah and might declare protection between the people. He did so, and Quraysh told him on his return that it was worthless.[^s5.206][^s5.207][^s5.208]
 
 In the army that marched on [[Makkah al-Mukarramah|Makkah]], a contingent of Kinānah, from Banū Layth, Ḍamrah and Saʿd b. Bakr, numbered two hundred, and Abū Wāqid al-Laythī carried its banner. Told by [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] that they were Banū Bakr, Abū Sufyān called them people of ill omen, on whose account Muḥammad had marched against Quraysh.[^s5.220]
+
+In his address on the day of the Conquest, the Prophet ﷺ told the Muslims to hold back their weapons, excepting Khuzāʿah, who might use theirs against Banū Bakr from the forenoon of that day until the ʿaṣr prayer. After that he told Khuzāʿah too to hold back their weapons.[^s5.243]
 
 ### Banū Jadhīmah
 
@@ -95,6 +97,7 @@ Wāthilah b. al-Asqaʿ al-Laythī came to the Prophet ﷺ in Madīnah as he was 
 [^s5.207]: *Subul al-Hudā*, 5:207.
 [^s5.208]: *Subul al-Hudā*, 5:208.
 [^s5.220]: *Subul al-Hudā*, 5:220.
+[^s5.243]: *Subul al-Hudā*, 5:243.
 [^s6.200]: *Subul al-Hudā*, 6:200.
 [^s6.201]: *Subul al-Hudā*, 6:201.
 [^s6.402]: *Subul al-Hudā*, 6:402, from Ibn Saʿd.
