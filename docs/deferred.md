@@ -3033,3 +3033,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū Hudhayl
 - 2026-12-24 · rewrite · S6.40.01 / S 6:36 — 6:40 places Banū Liḥyān's plot for al-Rajīʿ (Ṣafar, year three) after the killing of Sufyān, while 6:36 dates the setting out against Sufyān to Muḥarram at the head of thirty-five months; reading taken: the note gives no date for the expedition against Sufyān and states the sequence only as one account of the cause
+
+## Sūrat al-Fatḥ
+- 2026-12-24 · ledger · M1786.03 — the print has «آية», singular, for a passage the same report gives as al-Fatḥ 1–5; reading taken: the entry keeps "a verse", as printed
+- 2026-12-24 · verify · S5.195.16 — it is not clear whose gloss «يعني خيبر» on the "near victory" of al-Fatḥ 27 is; reading taken: the note gives it as the view of "others", naming no speaker

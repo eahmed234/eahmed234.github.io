@@ -2,7 +2,7 @@
 
 - pages read: K 3182, 4004, 4844, 6934 and M 1068, 1375 in full.
 - taḥqīq: the editors' glosses in Muslim on «يعدوا» and «يتيه» are not taken.
-- feeds: Sahl b. Ḥunayf
+- feeds: Sahl b. Ḥunayf, Sūrat al-Fatḥ
 - skipped: Qurʾān commentary printed after K 4844, which is not part of the report.
 - unsettled: none.
 
