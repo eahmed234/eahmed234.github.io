@@ -2918,3 +2918,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū Sahm
 - 2026-12-24 · rewrite · S2.461.01 / S2.397.06 — the page does not say that al-Ḥārith b. Qays the mocker is the father of the emigrants «ابن الحارث بن قيس»; reading taken: the two are told apart, neither identified with the other
+
+## al-Ṭāʾif
+- 2026-12-24 · verify · S5.388.05 — which of the three counts Ibn Ḥazm's «وهو الصحيح بلا شك» judges; reading taken: the last, ten-odd nights, as the ledger has it
