@@ -51,7 +51,7 @@ His father, [[Abū Quḥāfah]] ﵁, became Muslim when the Prophet ﷺ entered 
 
 [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah b. ʿUbaydillāh]] b. ʿUthmān b. ʿAmr b. Kaʿb b. Saʿd b. Taym ﵁ was one of the ten, one of the eight who were first to Islam and one of the five who became Muslim at the hand of Abū Bakr. At [[Ghazwat Uḥud|Uḥud]] he shielded the Prophet ﷺ with his own body and warded off arrows from him with his hand until a finger was paralysed.[^i3.430]
 
-[[Umm ʿUnays]] ﵂, a slave-girl of Banū Taym, became Muslim at the beginning of Islam and was tortured by the polytheists until Abū Bakr bought her and freed her. She is also said to have been a slave-woman of [[Banū Zuhrah]], tormented by al-Aswad b. ʿAbd Yaghūth.[^i8.434]
+[[Umm ʿUnays]] ﵂, also called Umm ʿUbays, a slave-girl of Banū Taym, became Muslim at the beginning of Islam and was tortured by the polytheists until Abū Bakr bought her and freed her. She is also said to have been a slave-woman of [[Banū Zuhrah]], tormented by al-Aswad b. ʿAbd Yaghūth.[^i8.434]
 
 ## The clan and the first Muslims
 
@@ -71,7 +71,7 @@ Banū Taym came to Abū Bakr's aid when he addressed the people in the Sacred Mo
 [^s2.154]: *Subul al-Hudā*, 2:154.
 [^s2.305]: *Subul al-Hudā*, 2:305, from Ibn Isḥāq.
 [^s2.312]: *Subul al-Hudā*, 2:312.
-[^s2.319]: *Subul al-Hudā*, 2:319, from ʿĀʾishah, through Khaythamah al-Aṭrābulusī.
+[^s2.319]: *Subul al-Hudā*, 2:319, from ʿĀʾishah, through Abū al-Ḥasan Sulaymān b. Khaythamah al-Aṭrābulusī.
 [^s5.233]: *Subul al-Hudā*, 5:233.
 [^i3.430]: *al-Iṣābah*, no. 4285 (3:430).
 [^i4.34]: *al-Iṣābah*, no. 4605 (4:34).
