@@ -2062,3 +2062,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Saʿd b. al-Rabīʿ
 - 2026-12-23 · rewrite · S3.204.09 — «نقيب» is singular after the pair Saʿd b. al-Rabīʿ / ʿAbdullāh b. Rawāḥah, so the page does not say which was naqīb of Banū al-Ḥārith; reading taken: the note names no clan for his office
 - 2026-12-23 · rewrite · I 3:49, S 4:222 — Umm Saʿd as a woman sitting on Abū Bakr's garment, and a little daughter on his chest, may be one story or two; reading taken: told as two reports, the little girl unnamed
+
+## Ubayy b. Kaʿb
+
+- 2026-12-23 · ledger · I1.181.06 — «ويروى ذلك عن النبي» may refer to the title "master of the Muslims", to "Recite, Ubayy", or both; reading taken: "that is also narrated from the Prophet ﷺ", not specified
+- 2026-12-23 · ledger · I1.181.10 — the description («وكان ربعة أبيض اللحية…») may be al-Wāqidī's or Ibn Ḥajar's; reading taken: read as continuing al-Wāqidī's words
+- 2026-12-23 · ledger · I1.181.14–15 — where al-Wāqidī's words end, and whose verdict «وهو أثبت الأقاويل» is, is not marked; reading taken: "he said", and a note names no one for the verdict
+- 2026-12-24 · ledger · S11.375.02 — *Subul* prints the nasab «أبي بن كعب بن المنذر بن قيس», *al-Iṣābah* 1:180 «… كعب بن قيس بن عبيد»; reading taken: each as printed, the note follows *al-Iṣābah*
+- 2026-12-24 · ledger · I6.192.02 — Umm al-Ṭufayl's father al-Ṭufayl b. ʿAmr is printed «السدوسي»; reading taken: as printed (al-Sadūsī)
+- 2026-12-24 · verify · I6.192.02 — whether this al-Ṭufayl b. ʿAmr «السدوسي» is al-Ṭufayl b. ʿAmr al-Dawsī is not said on the page; reading taken: the name in this sentence is not linked to al-Dawsī's note
