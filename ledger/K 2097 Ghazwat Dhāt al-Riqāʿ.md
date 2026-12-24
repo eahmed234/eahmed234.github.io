@@ -2,7 +2,7 @@
 
 - pages read: K 2097, 2910, 2913, 4125–4133, 4135–4137, 4139; M 715, 842, 843, 1816, 3012–3013 (each report printed in full).
 - taḥqīq: editor's notes on M 842, M 843, M 1816.
-- feeds: Ghazwat Dhāt al-Riqāʿ, ʿAbdullāh b. ʿUmar, Jābir b. ʿAbdillāh, Abū Hurayrah
+- feeds: Ghazwat Dhāt al-Riqāʿ, ʿAbdullāh b. ʿUmar, Jābir b. ʿAbdillāh, Abū Hurayrah, Abū Mūsā al-Ashʿarī
 - skipped: isnāds; the legal wording of Sahl b. Abī Ḥathmah (K 4131, M 841); parallels adding nothing (K 2913, K 4134, M 839); the parts of M 715 and M 3012–3013 that do not bear on the expedition.
 - unsettled: K2097.01 and M715.01 (the camel reports name no expedition), M3012.01 (the report names no expedition), K4130.01 («بنحل» as printed).
 

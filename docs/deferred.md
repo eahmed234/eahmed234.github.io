@@ -1030,9 +1030,19 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.453.12 — «هؤلاء عزر الناس» unclear and «هانئ وابن قبيصة» for Hāniʾ b. Qabīṣah; reading taken: the phrase is not to be used, the name follows 2:454
 - 2026-12-23 · ledger · S2.454.11 — «أتستحبون الله وتقدسونه», likely «أتسبحون»; reading taken: "glorify and sanctify"
 - 2026-12-23 · ledger · S2.463.10 — whose «قال:» introduces ʿĀʾishah's report on the two evil neighbours (and S2.470.02); reading taken: apparently al-Balādhurī, noted as such, no speaker named in the English
+
+## Abū Mūsā al-Ashʿarī
+- 2026-12-23 · ledger · I4.181.04 — print «وخالف سعيد بن العاص», perhaps «وحالف»; reading taken: kept as printed, the relation to Saʿīd not to be used
+- 2026-12-23 · ledger · I4.183.01 — «مات سنة اثنتين» gives no decade; reading taken: "the year two — and it is said forty-four", forty-two not supplied
 - 2026-12-23 · ledger · S2.468.17 — print «أبي أن يخرج» for «أبى»; reading taken: ʿUqbah refused to go out
 - 2026-12-23 · rewrite · S2.319.03 / S2.320.07 — 2:319 makes ʿUmar the fortieth at Dār al-Arqam, while 2:320 holds that he accepted Islam after the first hijrah; reading taken: the count of forty as stated in the narrative, the dating under "Dates and differing reports"
 - 2026-12-23 · verify · S2.414.14 — print «وقال المطعم … إلى الصحيفة», evidently «وقام»; reading taken: al-Muṭʿim went to tear it
+- 2026-12-23 · ledger · M2502.01 — Muslim names the brothers Abū Burdah and Abū Ruhm, Subul 5:135 names only Abū Ruhm; reading taken: as each prints
+- 2026-12-23 · ledger · S11.116.01 — whose daughter Umm Kulthūm is (al-Faḍl's or Muḥammad's); reading taken: al-Faḍl's line, "he left no offspring but a daughter"
+- 2026-12-23 · verify · I4.181.06 / S2.402.04 — al-Iṣābah 4:181 says Ibn Isḥāq did not name Abū Mūsā among the emigrants to al-Ḥabashah, Subul 2:402 says he listed him; reading taken: both reported
+- 2026-12-23 · verify · K4205.01 / S5.150.05 — al-Bukhārī puts the takbīr over the valley at the campaign against Khaybar or the setting out for it (Abū Mūsā arrived after the conquest, K 4230), Subul 5:150 on the return; reading taken: al-Bukhārī's wording first, the other placing added
+- 2026-12-23 · verify · M1649 — other reports of the request for mounts give three or five camels and do not name Tabūk; reading taken: the Tabūk report's six, the others not identified with it
+- 2026-12-23 · fix · S 2:402 — ledger has no entry for the reconciliation («ويمكن الجمع … فليعتمد»), and the page does not show whether it is still al-Ḥāfiẓ speaking or al-Ṣāliḥī; reading taken: reported with no speaker named, as possible and to be relied on
 
 ## Bayʿat al-ʿAqabah al-Ūlā
 - 2026-12-23 · rewrite · S3.195.02 — Mūsā b. ʿUqbah's group is said to be eight but six names are printed; reading taken: "eight, and names among them" the six
@@ -1190,6 +1200,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.540.03 — «أبي مليكة» in the grading, against «ابن أبي مليكة» in the next report; reading taken: as printed
 - 2026-12-23 · verify · S6.198.05 — «وأمرت أصحابه فهدموا بيت خزانته»: "his companions" may be a slip for "my companions"; reading taken: ʿAmr had the treasury house pulled down, without saying whose men did it
 - 2026-12-23 · fix · S 12:67 — ledger has no entry for «وقيل: في الثالثة» (the other view on the year of ʿAmr's and Khālid's Islam), which follows S12.067.01; reading taken: the note gives "or in the third", as printed
+
+- 2026-12-23 · rewrite · I4.181.04 / I4.181.16 — «وخالف سعيد بن العاص» may be a misprint for «حالف», and al-Ramlah is «Makkah» in manuscript أ; reading taken: the note says neither, only that on one view he accepted Islam and emigrated to al-Ḥabashah
+- 2026-12-23 · rewrite · S11.116.01 — the pronouns do not say outright whose daughter Umm Kulthūm is; reading taken: daughter of al-Faḍl b. al-ʿAbbās, in whose notice it stands
 
 ## Abū Jandal b. Suhayl
 - 2026-12-23 · ledger · I7.59.04 — the print has «سهيل بن عمر وأبوه»; reading taken: Suhayl b. ʿAmr, his father

@@ -2,7 +2,7 @@
 
 - pages read: K 2486, 4230, 4231, 4232, 4233, 4388, 4390; M 52, 2499, 2500, 2502 (with 2503, printed under it). The other numbers the pass was given are listed in `review/Wafd al-Ashʿariyyīn.sahihayn.md`.
 - taḥqīq: the editors' notes on M 52 and M 2502 are entered where they bear on the subject (M52.05, M2502.11–12).
-- feeds: Wafd al-Ashʿariyyīn
+- feeds: Wafd al-Ashʿariyyīn, Abū Mūsā al-Ashʿarī
 - skipped: isnāds; in M 52 the reports that do not mention the coming of the people of Yemen.
 - unsettled: none.
 
