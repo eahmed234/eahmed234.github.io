@@ -151,9 +151,9 @@ brings Opus back; run it on a few notes now and then, since writer and auditor a
   (entry by entry; one name given two meanings is a real conflict), and neighbouring list lines of a note such
   as the hub. A note that still cannot be merged stays on its branch while the others go on; the third stops
   the run. Two notes that would both ledger the same source page wait for each other. `JOBS=1` works in the vault folder.
-- **What a commit takes.** Only what the step was for: the note, the ledger files, `link_names.json` and
-  `docs/deferred.md` as far as they changed since the step began, and the script's own lists. Your staged or
-  unsaved work on other files stays as it is. A session may also edit *another* note (its line in the hub, a
+- **What a commit takes.** Only what the step was for: the note, the ledger files, `link_names.json`,
+  `site_search.json` and `docs/deferred.md` as far as they changed since the step began, and the script's own
+  lists. Your staged or unsaved work on other files stays as it is. A session may also edit *another* note (its line in the hub, a
   note on a ledger's `feeds:` line): that goes into the commit too, because the session's own log names the
   file. Any other note that changed meanwhile is taken to be yours: it is named (`! left uncommitted …`) and
   left alone, and it is not started until you commit or undo the change. Copilot leaves no such log, so with

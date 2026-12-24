@@ -263,6 +263,20 @@ H
   side; done_n || fail "not done the second time" || return
   [ "$(calls rewrite-note)" -eq 1 ] && [ "$(calls verify-note)" -eq 1 ] || fail "it was rewritten again"
 }
+test_alias_ruling_is_committed() {   # a session that settles a shared name does it in site_search.json
+  setup; echo '{}' > site_search.json; git add -A; git commit -qm search
+  hook << 'H'
+[ "$1" != verify-note ] || echo '{"ambiguous": ["x"]}' > site_search.json
+H
+  run
+  done_n || fail "not done" || return
+  git show HEAD:site_search.json | grep -q ambiguous || fail "the ruling was left uncommitted"
+}
+test_fault_in_drafts_starts_nothing() {
+  setup; echo 'import sys; sys.exit("--no-content" in sys.argv)' > audit.py; git commit -qam fault
+  OUT="$(PATH="$TMP/bin:$PATH" JOBS=2 QUEUE_POLL=0.2 QUIET=1 timeout 30 bash ./rewrite-queue.sh 2>&1)"; RC=$?
+  [ "$RC" -eq 1 ] && says 'no note is started' && [ ! -f "$HOOK/calls" ] || fail "exit $RC: a note was started"
+}
 
 one() {   # one <test> — run it and report, in a subshell of its own
   WHY=""; OUT=""

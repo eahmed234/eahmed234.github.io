@@ -88,8 +88,8 @@
 # A fix whose check did not get to run (limit, network) is not set aside: it stays uncommitted and the next
 # run resumes at the check.
 #
-# A commit takes only what its step was for: the note, the ledger files, link_names.json and docs/deferred.md
-# as far as they changed since the step began, another note if the session's own log shows that it edited it
+# A commit takes only what its step was for: the note, the ledger files, link_names.json, site_search.json and
+# docs/deferred.md as far as they changed since the step began, another note if the session's own log shows that it edited it
 # (a hub line; not with AGENT=copilot, which leaves no such log), and the script's own lists. Anything else stays uncommitted
 # (and is named if it changed during the step). A note with uncommitted edits is not started. Nothing is
 # committed on a branch other than drafts or queue/*.
@@ -218,7 +218,7 @@ on_queue_branch() {   # before every commit and merge: the branch can be switche
 
 # ── What a step may commit or set aside. A file that was already edited when the step began is not the step's.
 dirty_files() {   # every uncommitted file a commit of this script could concern, one per line
-  git status --porcelain -z --no-renames --untracked-files=all -- ':(glob)*.md' ledger link_names.json "$DEFERRED" \
+  git status --porcelain -z --no-renames --untracked-files=all -- ':(glob)*.md' ledger link_names.json site_search.json "$DEFERRED" \
     | tr '\0' '\n' | cut -c4-
 }
 take_baseline() {   # take_baseline <HEAD> <note> [<file that is the step's although it is edited>…]
@@ -257,7 +257,7 @@ step_files() {   # step_files <note> — what has changed since the step began a
   own="$(session_notes)"
   dirty_files | while IFS= read -r f; do
     case "$f" in
-      "$1.md"|ledger/*|link_names.json|"$DEFERRED") ;;
+      "$1.md"|ledger/*|link_names.json|site_search.json|"$DEFERRED") ;;
       *) grep -xF -- "$f" <<< "$own" > /dev/null || continue ;;
     esac
     in_baseline "$f" || printf '%s\n' "$f"
@@ -627,7 +627,7 @@ commit_step() {   # commit_step <note> <what> [<extra path>…] — commit what 
   while IFS= read -r f; do
     case "$f" in
       ""|"$1.md") ;;
-      ledger/*|link_names.json|"$DEFERRED") ! in_baseline "$f" || earlier+=("$f") ;;
+      ledger/*|link_names.json|site_search.json|"$DEFERRED") ! in_baseline "$f" || earlier+=("$f") ;;
       *) if ! in_baseline "$f"; then grep -xF -- "$f" <<< "$own" > /dev/null || others+=("$f")
          elif grep -xF -- "$f" <<< "$own" > /dev/null; then earlier+=("$f"); fi ;;
     esac
@@ -1312,7 +1312,7 @@ merge_note() {   # merge_note <note> <dir> <branch> — bring a finished note in
     drafts|queue/*) ;;
     *) echo "    ✗ the checkout is no longer on drafts — not merging there."; return 1 ;;
   esac
-  printf 'docs/*.txt merge=nabiqueue\ndocs/*.tsv merge=nabiqueue\ndocs/*.md merge=nabiqueue\nledger/*.md merge=nabiqueue\nlink_names.json merge=nabiqueue\n/*.md merge=nabiqueue\n' > "$WORK/attributes"
+  printf 'docs/*.txt merge=nabiqueue\ndocs/*.tsv merge=nabiqueue\ndocs/*.md merge=nabiqueue\nledger/*.md merge=nabiqueue\nlink_names.json merge=nabiqueue\nsite_search.json merge=nabiqueue\n/*.md merge=nabiqueue\n' > "$WORK/attributes"
   if ! gitc -c core.attributesFile="$WORK/attributes" -c merge.nabiqueue.driver='python3 queue_merge.py %O %A %B %P' \
        merge -q --no-edit -m "vault backup: merge $n" "$3" > "$WORK/merge.out" 2>&1; then
     sed 's/^/    /' "$WORK/merge.out" | head -n 8
@@ -1352,6 +1352,10 @@ run_side_by_side() {
   for ((k = 0; k < JOBS; k++)); do S_NOTE[$k]=""; S_PID[$k]=""; done
   if [ -n "$(git status --porcelain -- .claude/skills CLAUDE.md audit.py chapters.py chapter_names.json link_notes.py link_names.json fix_check.py ledger docs)" ]; then
     echo "Note: skills, tools, ledgers or docs have uncommitted changes here; the sessions work from the last commit and will not see them."
+  fi
+  # Every checkout starts from drafts: a fault there would fail each note after its last step.
+  if ! python3 audit.py --no-content > /dev/null; then
+    echo "The checks fail in drafts, so no note is started. Run: python3 audit.py --no-content"; return 1
   fi
   echo "Up to $JOBS notes at a time, each in its own checkout under $WORK. Full output: the .out file beside it."
   t0=$(date +%s); trap stop_all INT TERM

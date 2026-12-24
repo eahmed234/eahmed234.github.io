@@ -3,13 +3,14 @@
 
 Notes finished side by side touch the same few shared files. Git alone would stop on them, or (merge=union)
 interleave two appended sections around their common blank lines. Called by git only for docs/, ledger/,
-link_names.json and the notes:
+link_names.json, site_search.json and the notes:
   - a log both sides appended to (done lists, audit log, deferred points): ours, then their new lines;
   - a ledger whose `- feeds:` line both sides extended: the line lists every note, the rest merges as usual;
   - link_names.json, merged entry by entry: what either side added or removed. Both giving one name two
     different meanings is a real conflict;
   - a note, above all the hub: git calls it a conflict when the two sides changed neighbouring lines. Where
-    those lines are entries of a list or footnotes, each stands alone, and both changes are taken.
+    those lines are entries of a list or footnotes, each stands alone, and both changes are taken. The same
+    for the one-line entries of site_search.json.
 Anything else goes to `git merge-file`; a real conflict exits 1, and the queue leaves the note unmerged.
 """
 import difflib
@@ -89,13 +90,17 @@ def line_edits(base, side):
     return changed, added
 
 
-def merge_entries(base, ours, theirs):
-    """Merge line by line, if every line that either side touched is a list entry or a footnote."""
+ENTRY = r"\s*- |\[\^"                                   # a list entry or a footnote of a note
+JSON_ENTRY = r'\s*"[^"]+"(: "[^"]*")?,$'               # an entry on a line of its own, not the last of its list
+
+
+def merge_entries(base, ours, theirs, entry=ENTRY):
+    """Merge line by line, if every line that either side touched is an entry that stands alone."""
     base, ours, theirs = (t.splitlines(keepends=True) for t in (base, ours, theirs))
     (ch_a, add_a), (ch_b, add_b) = line_edits(base, ours), line_edits(base, theirs)
     touched = [base[i] for i in (*ch_a, *ch_b)] + [x for d in (ch_a, ch_b) for x in d.values() if x is not None]
     touched += [x for d in (add_a, add_b) for lines in d.values() for x in lines]
-    if not all(re.match(r"\s*- |\[\^", x) and x.endswith("\n") for x in touched):
+    if not all(re.match(entry, x) and x.endswith("\n") for x in touched):
         raise Conflict
     if any(ch_a[i] != ch_b[i] for i in ch_a.keys() & ch_b.keys()):
         raise Conflict
@@ -132,13 +137,16 @@ def main():
         base, ours, theirs = merge_feeds(base, ours, theirs)
         for f, t in ((base_f, base), (ours_f, ours), (theirs_f, theirs)):
             write(f, t)
-    if path.endswith(".md") and "/" not in path:
+    if path == "site_search.json" or path.endswith(".md") and "/" not in path:
         done = subprocess.run(["git", "merge-file", "-p", "-q", ours_f, base_f, theirs_f], capture_output=True)
         if done.returncode:
             try:
-                write(ours_f, merge_entries(base, ours, theirs))
-            except Conflict:
+                merged = merge_entries(base, ours, theirs, JSON_ENTRY if path.endswith(".json") else ENTRY)
+                if path.endswith(".json"):
+                    json.loads(merged)
+            except (Conflict, ValueError):
                 return 1
+            write(ours_f, merged)
             return 0
     rc = subprocess.run(["git", "merge-file", "-q"] + (["--union"] if log else []) + [ours_f, base_f, theirs_f]).returncode
     return 1 if rc else 0

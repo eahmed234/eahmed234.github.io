@@ -107,6 +107,19 @@ class Notes(unittest.TestCase):
                          (0, base.replace("One", "1").replace("Three", "3")))
 
 
+class SiteSearch(unittest.TestCase):
+    BASE = '{\n  "ambiguous": [\n    "Abū Bishr",\n    "Abū Khālid"\n  ]\n}\n'
+
+    def test_both_add_a_name(self):
+        ours, theirs = (self.BASE.replace('    "Abū B', '    "%s",\n    "Abū B' % x) for x in ("al-Fāḍiḥah", "al-Umm"))
+        rc, text = merge("site_search.json", self.BASE, ours, theirs)
+        self.assertEqual((rc, json.loads(text)["ambiguous"]), (0, ["al-Fāḍiḥah", "al-Umm", "Abū Bishr", "Abū Khālid"]))
+
+    def test_never_leaves_broken_json(self):
+        ours, theirs = (self.BASE.replace('Khālid"', 'Khālid",\n    "%s"' % x) for x in ("A", "B"))
+        self.assertEqual(merge("site_search.json", self.BASE, ours, theirs), (1, ours))
+
+
 class Logs(unittest.TestCase):
     def test_both_append(self):
         self.assertEqual(merge("docs/queue-done.txt", "a\n", "a\nb\n", "a\nc\n"), (0, "a\nb\nc\n"))
