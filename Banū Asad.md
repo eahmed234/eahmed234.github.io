@@ -64,17 +64,19 @@ In Rabīʿ al-Awwal of the year 6 the Prophet ﷺ sent [[ʿUkkāshah b. Miḥṣ
 
 At the beginning of the year 9 ten men of Banū Asad b. Khuzaymah came to the Prophet ﷺ. Among them were Ḥaḍramī b. ʿĀmir, Ḍirār b. al-Azwar, Wābiṣah b. Maʿbad, Qatādah b. al-Qāʾif, Salamah b. Ḥubaysh, Ṭulayḥah b. Khuwaylid and Naqādah b. ʿAbdillāh b. Khalaf. They greeted him in the mosque, where he sat with his Companions, and their spokesman declared that they had borne witness that there is no god but Allāh and that Muḥammad is His servant and messenger. Ḥaḍramī said: "We came to you wearing the pitch-dark night as armour, in a year of drought, and you had not sent any expedition to us." Then there was revealed about them: "They count it a favour to you that they have accepted Islam" (al-Ḥujurāt 17). In another report they said that they had accepted Islam without fighting him as other Arabs had, and the verse was then revealed.[^s6.266]
 
-With them were people of Banū al-Zinyah, that is, Banū Mālik b. Thaʿlabah b. Dūdān b. Asad. The Prophet ﷺ told them that they were Banū al-Rishdah, and they said that they would not be like Banū Muḥawwalah, meaning Banū ʿAbdullāh b. Ghaṭafān. The delegates asked him about taking omens from birds, soothsaying and casting pebbles, and he forbade all of these. They also asked about one practice that remained, and line-drawing (*al-khaṭṭ*) was named: one of the prophets had known it, and whoever matched his knowledge knew.[^s6.266]
+With them were people of Banū al-Zinyah, that is, Banū Mālik b. Thaʿlabah b. Dūdān b. Asad. The Prophet ﷺ told them that they were Banū al-Rishdah, and they said that they would not be like Banū Muḥawwalah, meaning Banū ʿAbdullāh b. Ghaṭafān. The delegates asked him about taking omens from birds, soothsaying and casting pebbles, and he forbade all of these. They also asked about one practice that remained, and line-drawing (*al-khaṭṭ*) was named: one of the prophets had known it, and whoever matched his knowledge knew.[^s6.266] *Al-khaṭṭ* has been explained as divination by drawing lines in sand, which more than one of the Shāfiʿīs, Ḥanbalīs and others have declared forbidden. It would be lawful only to one whose lines agreed with that prophet's, and there is no way to certain knowledge of such agreement.[^s6.267]
 
 The Prophet ﷺ also asked Naqādah for a she-camel good for milking and riding. Naqādah obtained one from a cousin of his, Sinān b. Ẓufayr. The Prophet ﷺ drank of her milk and gave his Companions to drink, and he prayed for blessing on the camel, on whoever had given her and, at Naqādah's request, on whoever had brought her.[^s6.266][^s6.267]
 
 ## Ṭulayḥah and the apostasy
 
-[[Sinān b. Abī Sinān al-Asadī|Sinān b. Abī Sinān]] ﵁, who is reported to have been over Banū Mālik, is said to have been the first to write to the Prophet ﷺ with the news of Ṭulayḥah.[^i3.156][^i3.157] The Prophet ﷺ, even in his final illness, fought al-Aswad, Musaylimah, Ṭulayḥah and their followers by means of envoys, and he sent Ḍirār b. al-Azwar to al-Aswad and Ṭulayḥah.[^s11.360]
+[[Sinān b. Abī Sinān al-Asadī|Sinān b. Abī Sinān]] ﵁, who is reported to have been over Banū Mālik, is said to have been the first to write to the Prophet ﷺ with the news of Ṭulayḥah.[^i3.156][^i3.157] The Prophet ﷺ, even in his final illness, fought al-Aswad, Musaylimah, Ṭulayḥah and their followers by means of envoys. He sent Ḍirār b. al-Azwar to ʿAwf al-Zurqānī of Banū al-Ṣaydāʾ, Sinān al-Asadī al-Ghanmī and Quḍāʿī al-Dīlamī.[^s11.360]
 
 When the Prophet ﷺ died, Banū Asad, Ṭayyiʾ and many others rallied round Ṭulayḥah, who claimed prophethood.[^b9.437] In [[Ḥurūb al-Riddah|the fighting against the apostates]] Ṭulayḥah and his brother Salamah killed ʿUkkāshah and [[Thābit b. Aqram]] ﵄, whom [[Khālid b. al-Walīd]] ﵁ had sent ahead as scouts,[^b9.501] in the year 11 or, it is said, 12.[^b9.491] Khālid met Ṭulayḥah's side at Buzākhah and defeated them, and Ṭulayḥah fled to al-Shām.[^i3.440] He later returned to Islam[^i4.440] and was present with the Muslims at al-Qādisiyyah and Nihāwand.[^i3.440]
 
 On Salamah b. Khuwaylid the reports differ: by one statement he did not accept Islam,[^s6.35] while in the report of Muḥammad b. Kaʿb he apostatised with Ṭulayḥah after the delegation.[^i3.440]
+
+The delegation of Buzākhah, made up of Asad and Ghaṭafān, came to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] asking for peace. He gave them the choice between a war that would drive them out and a humiliating settlement, under which their arms and horses would be taken from them.[^b9.455]
 
 ## Companions of Banū Asad
 
@@ -105,7 +107,7 @@ Shujāʿ b. Wahb, the scout of the expedition to Ghamr Marzūq,[^s6.77] was of B
 [^s6.77t]: *Subul al-Hudā*, 6:77 n. 3 (taḥqīq).
 [^s6.266]: *Subul al-Hudā*, 6:266, from Ibn Saʿd and others.
 [^s6.267]: *Subul al-Hudā*, 6:267.
-[^s11.360]: *Subul al-Hudā*, 11:360; the fighting by envoys from Sayf b. ʿUmar, from Ibn ʿAbbās.
+[^s11.360]: *Subul al-Hudā*, 11:360, from Sayf b. ʿUmar; the fighting by envoys is his report from Ibn ʿAbbās.
 [^i3.156]: *al-Iṣābah*, no. 3513 (3:156).
 [^i3.157]: *al-Iṣābah*, no. 3513 (3:157).
 [^i3.440]: *al-Iṣābah*, no. 4309 (3:440); the account of the apostasy from Muḥammad b. Kaʿb.
@@ -115,5 +117,6 @@ Shujāʿ b. Wahb, the scout of the expedition to Ghamr Marzūq,[^s6.77] was of B
 [^i7.163]: *al-Iṣābah*, no. 10062 (7:163).
 [^i8.153]: *al-Iṣābah*, no. 11227 (8:153).
 [^b9.437]: *al-Bidāyah wa-l-Nihāyah*, 9:437.
+[^b9.455]: *al-Bidāyah wa-l-Nihāyah*, 9:455, from Ṭāriq b. Shihāb.
 [^b9.491]: *al-Bidāyah wa-l-Nihāyah*, 9:491.
 [^b9.501]: *al-Bidāyah wa-l-Nihāyah*, 9:501.
