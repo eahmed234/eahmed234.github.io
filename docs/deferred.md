@@ -2284,3 +2284,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Hilāl b. Umayyah
 - 2026-12-24 · rewrite · I8.118.01 — the entry of Khawlah bint ʿĀṣim makes her the wife accused in the liʿān but prints the husband as «بلال بن أمية», and S5.476.13 names a Khawlah bint ʿĀṣim as his wife at Tabūk; reading taken: she is named only as his wife at Tabūk, the liʿān wife left unnamed
+
+## Ḥakīm b. Ḥizām
+- 2026-12-24 · ledger · I2.97.02 — it is unclear whether «بنت زهير بن الحارث» belongs to all three names given for the mother or only to Zaynab; reading taken: the names and «bint Zuhayr» are given in the printed order, without saying which it covers
+- 2026-12-24 · ledger · I2.98.15 — «شطرها في الجاهلية في الإسلام» appears to lack a word; reading taken: rendered as printed, "half of them in the Jāhiliyyah, in Islam"
+- 2026-12-24 · ledger · S11.283.01 — «وقيل: حكيم بن حزام» stands after other statements about the prayer over ʿUthmān; reading taken: it is said Ḥakīm led the prayer (against Jubayr b. Muṭʿim)
+- 2026-12-24 · ledger · B11.276.03 — «توفي حكيم في هذه السنة» does not name the year, which is given in the neighbouring obituary (11:273) as fifty-four; reading taken: the year 54
+- 2026-12-24 · fix · I2.98.02 — settled, replacing the verify line on two birth dates: «وذلك قبل مولد النبي ﷺ بخمس سنين» dates the incident of ʿAbd al-Muṭṭalib, not Ḥakīm's birth; reading taken: the note says so, and the infobox gives only thirteen years before the Elephant
+- 2026-12-24 · verify · B8.509.01 / B11.274.05 — the robe of Dhū Yazan: 8:509–510 has it refused as a gift and then bought, 11:274 says only that Ḥakīm gave it and the Prophet ﷺ wore it; reading taken: the detailed report of 8:509–510
