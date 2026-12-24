@@ -31,7 +31,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (2:190, no. 2140);
 
 *Anṣārī of Badr, brother in Islam to Abū Bakr, killed at Uḥud*
 
-Khārijah b. Zayd ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of the Banū al-Ḥārith b. [[al-Khazraj]]. He was present at [[Ghazwat Badr al-Kubrā|Badr]] and was killed on the day of [[Ghazwat Uḥud|Uḥud]].[^i2.190][^s3.266] [[Abū Bakr al-Ṣiddīq]] ﵁ married his daughter.[^i2.190]
+Khārijah b. Zayd ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of the Banū al-Ḥārith b. [[al-Khazraj]].[^s3.266] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and was killed on the day of [[Ghazwat Uḥud|Uḥud]].[^i2.190] [[Abū Bakr al-Ṣiddīq]] ﵁ married his daughter.[^i2.190]
 
 ## Lineage and family
 
@@ -40,10 +40,9 @@ He was Khārijah b. Zayd b. Abī Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik al
 His son [[Zayd b. Khārijah]] ﵁ is the one who spoke after death.[^i2.190] Another son, Saʿd b. Khārijah, was also killed on the day of Uḥud.[^i3.44]
 
 His daughter Ḥabībah ﵂ became the wife of Abū Bakr; her name is also given as Ḥabībah bint Zayd b. Khārijah. Her mother was Huzaylah bint ʿUtbah b. ʿAmr b. Khadīj b. ʿĀmir b. Jusham. Ḥabībah accepted Islam and gave the pledge.[^i8.80] She was Abū Bakr's second wife in Islam.[^s11.251]
-
 ## Al-ʿAqabah and the Hijrah
 
-Khārijah was among those who gave the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]], on the night when seventy-three men and two women did so.[^s3.213][^s3.215]
+Khārijah was among those who gave the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]], on the night whose known number is seventy-three men and two women.[^s3.213][^s3.215]
 
 After the [[al-Hijrah ilā al-Madīnah|Hijrah]], Abū Bakr lodged at al-Sunḥ with Khubayb b. Isāf of Banū al-Ḥārith; it is also said that he lodged with Khārijah.[^s3.266] In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Companions, he paired Abū Bakr with Khārijah.[^s3.363][^s3.365]
 
@@ -53,7 +52,7 @@ Khārijah was present at Badr.[^i2.190][^s4.98] In one transmission of [[Mūsā 
 
 ## Death at Uḥud
 
-At Uḥud, Khārijah, ʿAbbās b. ʿUbādah and Aws b. Arqam were raising their voices to the Muslims. ʿAbbās took off his helmet and coat of mail and offered them to Khārijah, who replied, "No; I want what you want," and they all plunged into the enemy. ʿAbbās was saying, "What excuse have we before our Lord if the Messenger of Allāh ﷺ is struck while an eye of ours still blinks?" and Khārijah answered, "We have no excuse before our Lord, and no plea." Spears took Khārijah and he received some ten and more wounds, and [[Ṣafwān b. Umayyah]], who later accepted Islam, finished him off.[^s4.207]
+At Uḥud, Khārijah, ʿAbbās b. ʿUbādah and Aws b. Arqam were raising their voices. ʿAbbās took off his helmet and coat of mail and offered them to Khārijah, who replied, "No; I want what you want," and they all plunged into the enemy. ʿAbbās was saying, "What excuse have we before our Lord if the Messenger of Allāh ﷺ is struck while an eye of ours still blinks?" and Khārijah answered, "We have no excuse before our Lord, and no plea." Spears took Khārijah and he received some ten and more wounds, and [[Ṣafwān b. Umayyah]], who later accepted Islam, finished him off.[^s4.207]
 
 [[Mālik b. al-Dukhshum]] passed by Khārijah as he sat with his entrails out, with thirteen wounds, every one of them mortal, and asked, "Do you not know that Muḥammad has been killed?" Khārijah said, "If the Messenger of Allāh ﷺ has been killed, then Allāh is Living and does not die. The Messenger of Allāh ﷺ has conveyed the message of his Lord, so fight for your religion!"[^s4.207]
 
