@@ -20,9 +20,11 @@ nisbah: al-Anṣārī al-Khazrajī al-Khudrī
 lineage: "Saʿd b. Mālik b. Sinān b. ʿUbayd b. Thaʿlabah b. al-Abjar (Khudrah) b. ʿAwf b. al-Ḥārith b. al-Khazraj"
 father: "[[Mālik b. Sinān]]"
 siblings: "[[Qatādah b. al-Nuʿmān]] (half-brother through his mother)"
+children: "ʿAbd al-Raḥmān, Saʿīd, Umm ʿAbd al-Raḥmān (daughter)"
 battles:
   - "[[Ghazwat al-Khandaq]]"
   - "[[Ghazwat Banī al-Muṣṭaliq]]"
+  - "[[Ṣulḥ al-Ḥudaybiyah|Ghazwat al-Ḥudaybiyah]]"
   - "[[Ghazwat Khaybar]]"
 death: "74 AH; also given as 63, 64 or 65 AH"
 primary_source: "al-Iṣābah, no. 3204 (3:65–67); the Ṣaḥīḥayn"
@@ -36,7 +38,7 @@ Abū Saʿīd Saʿd b. Mālik al-Khudrī ﵁ was a Companion of the [[al-Anṣār
 
 ## Name and family
 
-He was Saʿd b. Mālik b. Sinān b. ʿUbayd b. Thaʿlabah b. al-Abjar, who is Khudrah, b. ʿAwf b. al-Ḥārith b. al-Khazraj, al-Anṣārī al-Khazrajī, and is well known by his *kunyah*.[^i3.65] His father was [[Mālik b. Sinān]] ﵁.[^s4.200][^i3.66] [[Qatādah b. al-Nuʿmān]] ﵁, who had been at [[Ghazwat Badr al-Kubrā|Badr]], was his half-brother through his mother.[^bukh3997] His son ʿAbd al-Raḥmān reported from him,[^musl1374] and a son named Saʿīd also appears in the chain of a report.[^i3.66]
+He was Saʿd b. Mālik b. Sinān b. ʿUbayd b. Thaʿlabah b. al-Abjar, who is Khudrah, b. ʿAwf b. al-Ḥārith b. al-Khazraj, al-Anṣārī al-Khazrajī, and is well known by his *kunyah*.[^i3.65] His father was [[Mālik b. Sinān]] ﵁.[^i5.538] [[Qatādah b. al-Nuʿmān]] ﵁, who had been at [[Ghazwat Badr al-Kubrā|Badr]], was his half-brother through his mother.[^bukh3997] His son ʿAbd al-Raḥmān reported from him,[^musl1374] he also had a son named Saʿīd,[^i3.66] and his daughter Umm ʿAbd al-Raḥmān narrated from him.[^i5.538]
 
 ## Uḥud
 
@@ -48,7 +50,7 @@ His death left the family without property. Abū Saʿīd went to the Prophet ﷺ
 
 [[Ghazwat al-Khandaq|Al-Khandaq]] was the first of his battles.[^b12.232] There he and others asked the Prophet ﷺ for something to say, "for hearts have reached the throats", and were taught: "O Allāh, cover our weak places and calm our fears."[^s4.383]
 
-He went out with the Prophet ﷺ against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], where the Muslims took captives.[^bukh4138][^musl1438] He related that no sooner had [[Ghazwat Khaybar|Khaybar]] been conquered than the Companions, being hungry, fell upon the garlic there and ate much of it.[^musl565] In the account of the poisoned sheep, he said that the Prophet ﷺ told his companions to eat in the name of Allāh, and that it harmed none of them.[^s5.135] He also travelled with the Prophet ﷺ to [[Makkah al-Mukarramah|Makkah]] while they were fasting, until they were ordered to break the fast as they neared the enemy,[^musl1120] and went on a campaign with him when sixteen nights of Ramaḍān had passed, on which some fasted and some did not.[^musl1116]
+He went out with the Prophet ﷺ against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], where the Muslims took captives.[^bukh4138][^musl1438] He related that on the day of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ told them to light no fire by night, and afterwards told them to light fires and prepare food, for no people after them would attain their *ṣāʿ* or their *mudd*.[^s5.51] He related that no sooner had [[Ghazwat Khaybar|Khaybar]] been conquered than the Companions, being hungry, fell upon the garlic there and ate much of it.[^musl565] In the account of the poisoned sheep, he said that the Prophet ﷺ told his companions to eat in the name of Allāh, and that it harmed none of them; [[Ibn Kathīr]] judged this report to contain what is to be rejected (*nakārah*) and to be very strange.[^s5.135] He also travelled with the Prophet ﷺ to [[Makkah al-Mukarramah|Makkah]] while they were fasting, until they were ordered to break the fast as they neared the enemy,[^musl1120] and went on a campaign with him when sixteen nights of Ramaḍān had passed, on which some fasted and some did not.[^musl1116]
 
 ## With the Prophet
 
@@ -56,7 +58,7 @@ He accompanied the Prophet ﷺ to Qubāʾ on a Monday, when the Prophet ﷺ stop
 
 He once dreamed that he was reciting Sūrat Ṣād and that at the place of prostration everything prostrated, the inkwell, the tablet and the pen. When he told the Prophet ﷺ in the morning, he ordered prostration at that verse.[^s10.233] He was among those who dug the grave of [[Saʿd b. Muʿādh]] ﵁, and said that the scent of musk rose to them as they dug.[^s12.66]
 
-Together with [[Abū Dharr al-Ghifārī|Abū Dharr]], [[ʿUbādah b. al-Ṣāmit]], [[Muḥammad b. Maslamah]] ﵃ and a sixth man, he pledged to the Prophet ﷺ that no blame would hold them back in the cause of Allāh; the sixth asked to be released, and was.[^i3.66c] In the Prophet's ﷺ last illness, Abū Saʿīd found him with a fever so fierce that a hand could hardly be kept on him.[^s12.239]
+Together with Sahl b. Saʿd, [[Abū Dharr al-Ghifārī|Abū Dharr]], [[ʿUbādah b. al-Ṣāmit]], [[Muḥammad b. Maslamah]] ﵃ and a sixth man, he pledged to the Prophet ﷺ that no blame would hold them back in the cause of Allāh; the sixth asked to be released, and was.[^i3.66c] In the Prophet's ﷺ last illness, Abū Saʿīd found him with a fever so fierce that a hand could hardly be kept on him.[^s12.239]
 
 ## Knowledge and transmission
 
@@ -106,7 +108,9 @@ Al-Wāqidī and others placed his death in 74 AH; it is also said to have been t
 [^s4.187]: *Subul al-Hudā*, 4:187.
 [^s4.200]: *Subul al-Hudā*, 4:200, from Abū Saʿīd's ḥadīth in Muḥammad b. ʿUmar (al-Wāqidī).
 [^s4.383]: *Subul al-Hudā*, 4:383, from Aḥmad.
+[^s5.51]: *Subul al-Hudā*, 5:51, from Aḥmad, with a chain whose men are trustworthy.
 [^s5.135]: *Subul al-Hudā*, 5:135, from al-Bazzār.
+[^i5.538]: *al-Iṣābah*, no. 7651 (5:538).
 [^s10.52]: *Subul al-Hudā*, 10:52, from al-Bayhaqī.
 [^s10.233]: *Subul al-Hudā*, 10:233, from al-Bayhaqī.
 [^s11.61]: *Subul al-Hudā*, 11:61, from al-Tirmidhī.

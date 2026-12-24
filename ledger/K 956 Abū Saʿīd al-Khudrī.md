@@ -56,3 +56,7 @@ Abū Saʿīd: the people went on in that way (prayer before the address) until I
 ### M1064.11 · matn · plain
 > وأشهد أن علي بن أبي طالب رضي الله عنه قاتلهم وأنا معه.
 Abū Saʿīd: "And I bear witness that ʿAlī b. Abī Ṭālib ﵁ fought them and I was with him." (Them: the people the Prophet ﷺ described when Dhū al-Khuwayṣirah challenged his dividing.)
+
+### M1064.51 · matn · plain
+> يمرقون من اإسلام كما يمرق السهم من الرمية.
+(The Prophet ﷺ, in Abū Saʿīd's report:) "They pass out of Islam as an arrow passes through its target."
