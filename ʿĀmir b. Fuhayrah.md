@@ -58,7 +58,7 @@ He was present at [[Ghazwat Badr al-Kubrā|Badr]] and [[Ghazwat Uḥud|Uḥud]].
 
 In Ṣafar, thirty-six months after the hijrah, the Prophet ﷺ sent a party known as the Qurrāʾ (Qurʾān reciters) on the expedition that ended at Biʾr Maʿūnah.[^s6.57] ʿĀmir was among those killed there.[^bukh4093] His age is given as forty.[^b8.343]
 
-ʿAmr b. Umayyah al-Ḍamrī was taken prisoner. ʿĀmir b. al-Ṭufayl pointed to one of the slain and asked him who it was, and ʿAmr answered that it was ʿĀmir b. Fuhayrah. Ibn al-Ṭufayl said: "I saw him, after he was killed, raised up to the sky, until I saw the sky between him and the earth; then he was set down." News of the slain reached the Prophet ﷺ, and he announced their deaths to his Companions.[^bukh4093] In another report ʿAmr told Ibn al-Ṭufayl that ʿĀmir had been among the best of them and among the first of the Prophet's ﷺ Companions.[^s6.59]
+ʿAmr b. Umayyah al-Ḍamrī was taken prisoner. ʿĀmir b. al-Ṭufayl pointed to one of the slain and asked him who it was, and ʿAmr answered that it was ʿĀmir b. Fuhayrah. Ibn al-Ṭufayl said: "I saw him, after he was killed, raised up to the sky, until I saw the sky between him and the earth; then he was set down." News of the slain reached the Prophet ﷺ, and he announced their deaths to his Companions.[^bukh4093] In another report ʿAmr told Ibn al-Ṭufayl that ʿĀmir had been among the best of them and among the first of the Prophet's ﷺ Companions, and Ibn al-Ṭufayl told him that when the spear that struck ʿĀmir was drawn out, he was carried up into the sky until he could no longer be seen.[^s6.59]
 
 The man who stabbed him with a spear was Jabbār b. Salmā of Banū Kilāb.[^s6.59] Jabbār related that as he struck, the dying man said: "I have won, by the Lord of the Kaʿbah." Puzzled, he asked al-Ḍaḥḥāk b. Sufyān al-Kilābī what this meant and was told that he had won Paradise. Jabbār then accepted Islam, moved by what he had seen of ʿĀmir being raised high into the sky. When al-Ḍaḥḥāk wrote to the Prophet ﷺ of this, he said: "The angels have covered his body, and he has been sent down to ʿIlliyyīn."[^s6.60] ʿUrwah and ʿĀʾishah likewise related that his body was not found, and that people reported that the angels had covered it.[^s6.60]
 
@@ -68,9 +68,9 @@ The man who stabbed him with a spear was Jabbār b. Salmā of Banū Kilāb.[^s6.
 
 **Surāqah's document.** In one report the Prophet ﷺ told Abū Bakr, not ʿĀmir, to write it.[^s3.248]
 
-**His killer.** Abū ʿUmar names ʿĀmir b. al-Ṭufayl as his killer in his entry on ʿĀmir b. Fuhayrah, but Jabbār in his entry on Jabbār.[^s6.60]
+**His killer.** Abū ʿUmar names ʿĀmir b. al-Ṭufayl as his killer in his entry on ʿĀmir b. Fuhayrah, but Jabbār in his entry on Jabbār.[^s6.59][^s6.60]
 
-**Whether the body came down.** Al-Bayhaqī suggests that he may have been raised, set down and only afterwards lost, which would agree with the words "then he was set down"; a report from ʿĀʾishah of the sight of him raised to the sky does not contain those words.[^s6.60]
+**Whether the body came down.** Al-Bayhaqī suggests that he may have been raised, set down and only afterwards lost, which would agree with the words "then he was set down"; a report from ʿĀʾishah of the sight of him raised to the sky does not contain those words.[^s6.60] The report that he was hidden in the sky has been judged strengthened by the number of its chains.[^s6.60]
 
 **A report about Tabūk.** Ibn Mandah cited a report in which ʿĀmir speaks of Abū Bakr's provisions in the "army of hardship".[^i3.482] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects it as *munkar*: that army was the expedition of [[Ghazwat Tabūk|Tabūk]], and ʿĀmir had been killed six years earlier.[^i3.482] Its chain includes ʿAmr b. Ibrāhīm al-Kurdī, who is accused of lying.[^i3.483]
 
@@ -93,11 +93,11 @@ The man who stabbed him with a spear was Jabbār b. Salmā of Banū Kilāb.[^s6.
 [^s3.298]: *Subul al-Hudā*, 3:298.
 [^s3.367]: *Subul al-Hudā*, 3:367.
 [^s6.57]: *Subul al-Hudā*, 6:57.
-[^s6.59]: *Subul al-Hudā*, 6:59, from al-Wāqidī, from Abū al-Aswad, from ʿUrwah.
+[^s6.59]: *Subul al-Hudā*, 6:59, in part from al-Wāqidī, from Abū al-Aswad, from ʿUrwah.
 [^s6.60]: *Subul al-Hudā*, 6:60, from al-Bayhaqī, Ibn Saʿd and others.
 [^s6.61]: *Subul al-Hudā*, 6:61.
 [^i3.482]: *al-Iṣābah*, no. 4433 (3:482), in part from Ibn Isḥāq.
 [^i3.483]: *al-Iṣābah*, no. 4433 (3:483).
-[^i4.147]: *al-Iṣābah*, 4:147.
+[^i4.147]: *al-Iṣābah*, no. 4835 (4:147).
 [^b8.342]: *al-Bidāyah wa-l-Nihāyah*, 8:342.
 [^b8.343]: *al-Bidāyah wa-l-Nihāyah*, 8:343.
