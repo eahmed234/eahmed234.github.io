@@ -2463,3 +2463,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Qatādah b. al-Nuʿmān
 - 2026-12-24 · ledger · I5.318.01 — «يكنى أبا عمرو الأنصاري يكنونه أبا عبد الله» looks disturbed; reading taken: as printed, the kunyah Abū ʿAmr, also called Abū ʿAbdillāh, and said to be Abū ʿUthmān
 - 2026-12-24 · ledger · I5.319.02 — «وأنه من ظفر» after al-Wāqidī's mention of Ḥunayn has no clear purpose; reading taken: he was with the Prophet ﷺ at Ḥunayn and was of Ẓafar, nothing further (no banner)
+
+## ʿAbdullāh b. ʿAbdillāh b. Ubayy
+- 2026-12-24 · ledger · I4.134.01 — *al-Iṣābah* 4:134 prints «أنفا من ذهب» (a gold nose) after a knocked-out front tooth; *Subul* 12:208 has a gold tooth; reading taken: as printed on each page, both reported
+- 2026-12-24 · ledger · S11.432.01 — «روى البخاري … لو شئت لأتيتك برأسه» (*Subul* 11:432) not found in the Ṣaḥīḥ; reading taken: recorded as the page's ascription, not to be cited as al-Bukhārī's Ṣaḥīḥ
