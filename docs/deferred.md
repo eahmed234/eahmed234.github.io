@@ -3067,3 +3067,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S3.396.10 — what «وتعريفه بصمديته بخلاف أحديته» refers to (apparently the article on *al-Ṣamad*); reading taken: rendered literally, no reason supplied
 - 2026-12-24 · ledger · S3.397.05 — «الوالدية» is printed where the argument suggests "being born"; reading taken: kept as printed
 - 2026-12-24 · rewrite · S3.397.23 — «براءة المعبود عن كل ما يليق به» is printed where the sense calls for "does not befit"; reading taken: the note says only that the sūrah declares the freedom of the One worshipped
+
+## Sūrat al-Mumtaḥanah
+- 2026-12-24 · verify · S5.266.01 — «مع كل واحد منهما آخر» does not say who «منهما» are; reading taken: "two of those sent each had another with him as a follower", not identified
+- 2026-12-24 · verify · S5.210.05 — where the two overtook the woman is printed in different ways (al-Khulayqah in a broken sentence; Baṭn Rīm from Ibn ʿUqbah); reading taken: only Ibn ʿUqbah's Baṭn Rīm beside Rawḍat Khākh
