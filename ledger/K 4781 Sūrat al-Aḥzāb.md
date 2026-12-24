@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 4048, 4049, 4103, 4781–4799, 5088, 7420; Muslim nos. 177, 1428, 1464, 1475, 1903, 2170, 2424, 2425, 3020.
 - taḥqīq: none used.
-- feeds: Sūrat al-Aḥzāb
+- feeds: Sūrat al-Aḥzāb, Sawdah bint Zamʿah
 - skipped: chains; glosses of single words; no. 4796 (a ruling on riḍāʿah); no. 4798 (a parallel of no. 4797); no. 4048 (the same event as M 1903); no. 2425 (the same words as K 4782).
 - unsettled: none.
 

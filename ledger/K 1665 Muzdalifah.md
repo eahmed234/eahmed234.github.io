@@ -2,7 +2,7 @@
 
 - pages read: K 1665, 1672–1678, 1680, 1682–1684; M 1280, 1283, 1289, 1290, 1293, 1294, 1296; S 1:158–159, 1:163, 2:177–178, 8:481–482; I 4:408.
 - taḥqīq: none entered.
-- feeds: Muzdalifah
+- feeds: Muzdalifah, Sawdah bint Zamʿah
 - skipped: chains of narrators; repeated chains of the same report; what does not concern al-Muzdalifah.
 - unsettled: none.
 

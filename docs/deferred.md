@@ -518,6 +518,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I8.196.13 — «وصحح عن عائشة» names no authenticator; reading taken: "it has been authenticated", no one named
 - 2026-12-15 · rewrite · I8.196.12 — no ledger entry gives the Ṣaḥīḥayn text of the Muzdalifah report; reading taken: the note gives the request and the leave, and omits ʿĀʾishah's closing wish
 - 2026-12-15 · fix · I8.197.04 — «إذا متنا صلى لنا عثمان بن مظعون» has no interrogative particle or question mark, though an unmarked question is possible; reading taken: as printed, a statement, "said to him that"
+- 2026-12-24 · ledger · S11.198.05 — the list of al-Sakrān's brothers is garbled («أخي سهيل بن عامر بن لؤي، وشمر وسهل»); reading taken: kept as printed, Suhayl's nasab left broken
+- 2026-12-24 · ledger · S11.198.09 — the year of the marriage is «العاشرة أو (الثامنة)», copy ج «الثانية»; reading taken: "the tenth or the eighth", the variant as taḥqīq
+- 2026-12-24 · ledger · S11.198.11 — where Ibn Kathīr's words end is unmarked; reading taken: they end at «دخل بها بمكة», the sentence on Abū Nuʿaym and the majority is the author's
+- 2026-12-24 · ledger · S11.198.12 — «عبد الله محمد بن محمد بن عقيل» looks misprinted, and whether his view sides with the majority is unclear; reading taken: name as printed, his statement given alone
+- 2026-12-24 · ledger · S11.200.04 — «قالت» in Abū Hurayrah's report names no speaker; reading taken: no one named
+- 2026-12-24 · ledger · I4.322.04 — the brother who threw dust on his head is ʿAbd b. Zamʿah here, «عبد الله بن زمعة» at *Subul* 11:199; reading taken: each as printed, a difference between the two books
+- 2026-12-24 · ledger · S12.70.01 — the year of this run of events is named on an earlier page not read; reading taken: no year given from this entry
 
 ## ʿĀʾishah bint Abī Bakr
 
@@ -3260,3 +3267,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S5.229.01 — supersedes the rewrite line that says "left out of the note": the note reports it under Disputed points as another account, beside K 4280's placing of Kurz among Khālid's horsemen
 - 2026-12-24 · verify · I5.435.01–04 — the page does not say whose words follow al-Wāqidī's report («ثمانية فأسلموا …», «وفيه: …»); reading taken: the continuation of the report of Yazīd b. Rūmān, as the footnote says
 - 2026-12-24 · verify · I5.434.01 — the nasab «حسل بن الأجب» is printed without vowels; reading taken: "Ḥisl b. al-Ajab"
+
+## Sawdah bint Zamʿah
+- 2026-12-24 · rewrite · S11.198.11–.12 — «ومنهم قتادة» counts Qatādah with the majority for ʿĀʾishah's contract first, while S 11:145 has Qatādah order Sawdah before ʿĀʾishah; reading taken: Qatādah cited only for the order at 11:145
+- 2026-12-24 · rewrite · K1420.02 — the pronouns after «فعلمنا بعد» name no one, and M 2452 names Zaynab; reading taken: the note says the wording "can be read" to mean Sawdah was first, and gives Muslim's report and editor
+- 2026-12-24 · verify · S11.31.01 — the print does not mark whether the washing of Zaynab's body is still within al-Ṭabarānī's *mursal* report or the author's own narrative; reading taken: the footnote attaches it to the *mursal* report
+- 2026-12-24 · verify · I3.113.02 — «أبو عبيدة» has no nasab and was linked to Abū ʿUbaydah b. al-Jarrāḥ; reading taken: name as printed, unlinked
+- 2026-12-24 · fix · S11.198.11 — «وجزم به الجمهور» may refer to the contract with ʿĀʾishah coming first or only to the consummation with Sawdah in Makkah; reading taken: the majority is cited only for the consummation in Makkah
