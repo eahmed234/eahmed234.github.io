@@ -36,9 +36,9 @@ primary_source: "*Subul al-Hudā*, 2:335–337 and 4:31–36"
 
 ## Early life and standing
 
-ʿUtbah was an orphan in the care of Ḥarb b. Umayyah, the chief of Quraysh and Kinānah in the [[Ḥarb al-Fijār|War of al-Fijār]]. On the last of its days Ḥarb feared to let him go out with him, but ʿUtbah went without his leave. Riding between the two lines, he asked the people of Muḍar why they were destroying one another, and offered peace: his side would pay the blood-money of the enemy's slain and give up their own claim. He offered to guarantee this with hostages; forty men were handed over to [[Banū Hawāzin|Hawāzin]], among them [[Ḥakīm b. Ḥizām]], and the war came to an end. It used to be said that no poor man of Quraysh became a chief except ʿUtbah and [[Abū Ṭālib]], who led without wealth.[^s2.152]
+ʿUtbah was an orphan in the care of Ḥarb b. Umayyah, the chief of Quraysh and Kinānah in the [[Ḥarb al-Fijār|War of al-Fijār]]. On the last of its days Ḥarb feared to let him go out with him, but ʿUtbah went without his leave. Riding between the two lines, he asked the people of Muḍar why they were destroying one another, and offered peace: his side would pay the blood-money of the enemy's slain, and the enemy would forgo the blood of his side. He offered to guarantee this with hostages; forty men were handed over to [[Banū Hawāzin|Hawāzin]], among them [[Ḥakīm b. Ḥizām]], and the war came to an end. It used to be said that no poor man of Quraysh became a chief except ʿUtbah and [[Abū Ṭālib]], who led without wealth.[^s2.152]
 
-[[Asʿad b. Zurārah]] ﵁ and Dhakwān b. ʿAbd al-Qays once set out for [[Makkah al-Mukarramah|Makkah]] to have ʿUtbah judge which of them had precedence.[^i1.208] Umayyah b. Abī al-Ṣalt questioned Abū Sufyān about him, and Abū Sufyān answered that ʿUtbah's standing had only grown with age. Umayyah said that he had found in his books that a prophet would be sent from Banū ʿAbd Manāf, and had seen no one fit for this among them but ʿUtbah; on learning ʿUtbah's age he knew that he was not the one, since ʿUtbah had passed forty without receiving revelation.[^s2.190]
+[[Asʿad b. Zurārah]] ﵁ and Dhakwān b. ʿAbd al-Qays once set out for [[Makkah al-Mukarramah|Makkah]] to have ʿUtbah judge which of them had precedence.[^i1.208] Umayyah b. Abī al-Ṣalt questioned Abū Sufyān about him, and Abū Sufyān answered that ʿUtbah's standing had only grown with age. Umayyah said that he had found in his books that a prophet would be sent from "this *ḥarrah* of ours", and had learned from studying with people of knowledge that the prophet was of Banū ʿAbd Manāf. He had seen no one fit for this among them but ʿUtbah; on learning ʿUtbah's age he knew that he was not the one, since ʿUtbah had passed forty without receiving revelation.[^s2.190]
 
 He was the maternal uncle of Shammās b. ʿUthmān of Makhzūm. When a handsome deacon (*shammās*) came to Makkah and people marvelled at him, ʿUtbah said he would bring them a handsomer one and brought his sister's son, who was thereafter called Shammās.[^s2.400]
 
@@ -72,7 +72,7 @@ In [[al-Madīnah al-Munawwarah|Madīnah]], [[Bilāl b. Rabāḥ|Bilāl]] ﵁, si
 
 When Quraysh made ready to rescue their caravan, ʿUtbah, Shaybah, Umayyah and others cast lots before the idol Hubal. The arrow forbidding them to go came out, and they resolved to stay until Abū Jahl stirred them.[^s4.21] ʿUtbah also asked how they could leave Makkah with [[Banū Kinānah]] behind them, who could not be trusted with their children.[^s5.74] On the way he slaughtered ten camels for the army.[^s4.22] At [[al-Juḥfah]] Juhaym b. al-Ṣalt dreamed that a horseman announced the deaths of several chiefs, ʿUtbah among them.[^s4.23] After word came from [[Abū Sufyān b. Ḥarb|Abū Sufyān]] to turn back, ʿUtbah and Shaybah were among those reluctant to march on, until Abū Jahl reproached them with cowardice.[^s4.29]
 
-When two captured water-carriers named ʿUtbah and other nobles as being with the army, the Prophet ﷺ said that Makkah had cast to the Muslims the pieces of her liver.[^s4.28] Seeing ʿUtbah on a red camel, he said that if there was good in any of these people it was with its rider, and that if they obeyed him they would be rightly guided. On asking who the man was, he was told that it was ʿUtbah, who was forbidding the fighting.[^s4.31]
+When two captured water-carriers named ʿUtbah and other nobles as being with the army, the Prophet ﷺ said that Makkah had cast to the Muslims the pieces of her liver.[^s4.27][^s4.28] Seeing ʿUtbah on a red camel, he said that if there was good in any of these people it was with its rider, and that if they obeyed him they would be rightly guided. On asking who the man was, he was told that it was ʿUtbah, who was forbidding the fighting.[^s4.31]
 
 ### His counsel
 
@@ -112,7 +112,7 @@ His children included:
 
 **Who killed him.** ʿUbaydah fought ʿUtbah, and Ḥamzah and ʿAlī finished him off.[^s4.35] Ḥamzah either killed Shaybah and shared in the killing of ʿUtbah, or the reverse.[^i2.106] In Ibn Isḥāq's report it was Ḥamzah who killed ʿUtbah and ʿAlī who killed al-Walīd, while Shaybah struck ʿUbaydah.[^i4.353]
 
-**His gibe at Abū Jahl.** The phrase "you who dye your backside yellow" is explained as an imputation of indecency, as a taunt at a pampered man untried by hardship, or as a charge of cowardice; in *al-Imlāʾ* it is said that the Arabs use it of a coward without meaning a charge of effeminacy.[^s4.131] Al-Suhaylī supposed that Abū Jahl had used perfume, or meant to, once the caravan was safe, and that this prompted ʿUtbah's words.[^s4.131][^s4.143] Al-Ṣāliḥī rejects this as contrary to the apparent meaning of the words, and because [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] used the same phrase of Abū Jahl.[^s4.131][^s4.143]
+**His gibe at Abū Jahl.** The phrase "you who dye your backside yellow" is explained as an imputation of indecency, as a taunt at a pampered man untried by hardship, or as a charge of cowardice; in *al-Imlāʾ* it is said that the Arabs say this of a cowardly man.[^s4.131] Al-Suhaylī supposed that Abū Jahl had used perfume, or meant to, once the caravan was safe, and that this prompted ʿUtbah's words.[^s4.131][^s4.143] Al-Ṣāliḥī rejects this as contrary to the apparent meaning of the words, and because [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] used the same phrase of Abū Jahl.[^s4.131][^s4.143]
 
 ## References
 
@@ -145,6 +145,7 @@ His children included:
 [^s4.21]: *Subul al-Hudā*, 4:21.
 [^s4.22]: *Subul al-Hudā*, 4:22, from *al-Imtāʿ*.
 [^s4.23]: *Subul al-Hudā*, 4:23.
+[^s4.27]: *Subul al-Hudā*, 4:27.
 [^s4.28]: *Subul al-Hudā*, 4:28.
 [^s4.29]: *Subul al-Hudā*, 4:29.
 [^s4.31]: *Subul al-Hudā*, 4:31.

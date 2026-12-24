@@ -2772,3 +2772,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S4.68.51 — «ورهط أبي الوليد» in al-Aswad b. al-Muṭṭalib's verse: the page does not say who Abū al-Walīd is; reading taken: the kunyah as printed, no identification
 - 2026-12-24 · ledger · K3967.01, K1371.01, K4026.01 — none of these reports names ʿUtbah; reading taken: each says only what it says, with a note that it names no one
 - 2026-12-24 · ledger · I8.261.51 — Fāriʿah's father is printed «عتبة بن عبد شمس», without «ربيعة», though the entry calls her Hind's sister; reading taken: the nasab as printed, with the sisterhood
+- 2026-12-24 · fix · S 4:131 (S4.131.52) — «ولا تريد به التأنيب» is printed "reproach"; it may be a slip for «التأنيث» (effeminacy); reading taken: only that the Arabs say it of a cowardly man, the second clause left out
+- 2026-12-24 · fix · S 2:190 — ledger has no entry for «إني أجد في كتبي نبيا يبعث من حرتنا هذه … فلما دارست أهل العلم إذا هو من بني عبد مناف» (only summarised before S2.190.53); reading taken: the note follows the page
