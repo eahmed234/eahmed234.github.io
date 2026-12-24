@@ -69,6 +69,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ghazwat Badr al-Mawʿid]] (4 AH; the month is disputed[^s4.339]) — the return to Badr to keep the appointment Abū Sufyān had named[^s4.337], which he did not keep[^s4.338]
 - [[Ghazwat Dūmat al-Jandal]] (Rabīʿ al-Awwal 5 AH[^i8.246]) — an expedition with a thousand Companions towards al-Shām, whose people scattered before it[^s4.342]
 - [[Ghazwat Banī al-Muṣṭaliq]] (Shaʿbān of 5 or 6 AH[^s4.355]) — the expedition also called al-Muraysīʿ, on which Ibn Ubayy spoke the words that Sūrat al-Munāfiqūn answers[^s4.344][^s4.354]
+- [[Ḥādithat al-Ifk]] — entry in preparation
 - [[Ghazwat al-Khandaq]] (5 AH, according to the majority[^s4.396]) — the Battle of the Trench, the siege of Madīnah by Quraysh, Ghaṭafān and their allies[^s4.363][^s4.364]
 - [[Ghazwat Banī Qurayẓah]] (5 AH, directly after the Trench[^s4.396]) — the march against the Jewish tribe that had broken its treaty[^s5.3], and the judgement of Saʿd b. Muʿādh ﵁[^bukh4122]
 
@@ -191,6 +192,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Sawdah bint Zamʿah]] ﵂ — wife of the Prophet ﷺ who gave her day and night to ʿĀʾishah ﵂[^bukh2593]
 - [[ʿĀʾishah bint Abī Bakr]] ﵂ — wife of the Prophet ﷺ, declared innocent of slander in the Qurʾān[^i8.232][^bukh4141]
 - [[Ḥafṣah bint ʿUmar]] ﵂ — wife of the Prophet ﷺ with whom the gathered sheets of the Qurʾān remained[^bukh4986]
+- [[Zaynab bint Khuzaymah]] ﵂ — entry in preparation
 - [[Zaynab bint Jaḥsh]] ﵂ — cousin and wife of the Prophet ﷺ, known for charity from her own handiwork[^i8.153][^musl2452]
 - [[Umm Salamah]] ﵂ — wife of the Prophet ﷺ, known for her counsel on the day of al-Ḥudaybiyah[^i8.406]
 - [[Juwayriyah bint al-Ḥārith]] ﵂ — wife of the Prophet ﷺ, after whose marriage her captive people were freed[^i8.73]
@@ -199,8 +201,12 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Maymūnah bint al-Ḥārith]] ﵂ — wife whom the Prophet ﷺ married at the time of ʿUmrat al-Qaḍāʾ[^bukh4258]
 
 ### His children and grandchildren
+- [[Zaynab bint Rasūlillāh]] ﵂ — entry in preparation
 - [[Ruqayyah bint Rasūlillāh]] ﵂ — daughter of the Prophet ﷺ and wife of ʿUthmān ﵁[^i8.138]
+- [[Umm Kulthūm bint Rasūlillāh]] ﵂ — entry in preparation
 - [[Fāṭimah al-Zahrāʾ]] ﵂ — daughter of the Prophet ﷺ, through whom alone his line of descendants continued[^i8.263]
+- [[Ibrāhīm b. Rasūlillāh]] — entry in preparation
+- [[Māriyah al-Qibṭiyyah]] ﵂ — entry in preparation
 - [[al-Ḥasan b. ʿAlī]] ﵄ — grandson of the Prophet ﷺ[^i2.60] who gave up the caliphate and made peace[^s11.67]
 - [[al-Ḥusayn b. ʿAlī]] ﵄ — grandson of the Prophet ﷺ, killed at Karbalāʾ in 61 AH[^i2.67][^s11.71]
 - [[Umm Kulthūm bint ʿAlī]] ﵂ — granddaughter of the Prophet ﷺ who married ʿUmar b. al-Khaṭṭāb ﵁[^i8.464]
@@ -373,6 +379,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 
 ### Of the Jews of Madīnah
 - [[ʿAbdullāh b. Salām]] ﵁ — scholar of the People of the Book who became Muslim in Madīnah[^s3.379]
+- [[Kaʿb b. al-Ashraf]] — entry in preparation
 - [[Mukhayrīq]] ﵁ — learned man of the Jews of Banū al-Naḍīr, said to have accepted Islam, who was killed at Uḥud and bequeathed his properties to the Prophet ﷺ[^i6.46]
 - [[Yāmīn b. ʿUmayr]] ﵁ — man of Banū al-Naḍīr who accepted Islam and so kept his property[^i6.502]
 - [[Abū Saʿd b. Wahb]] ﵁ — one of two men of Banū al-Naḍīr who accepted Islam[^i7.146]
