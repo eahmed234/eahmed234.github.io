@@ -15,37 +15,90 @@ aliases:
   - Abu Usayd al-Saidi
   - Mālik b. Rabīʿah al-Sāʿidī
   - Malik b. Rabi'ah
-primary_source: "*al-Iṣābah*, 5:535–536 (no. 7644); *Subul al-Hudā*, 4:116, 213, 353"
+kunya: Abū Usayd
+name: Mālik b. Rabīʿah
+clan: "[[Banū Sāʿidah]]"
+spouse: Umm Usayd
+children:
+  - al-Mundhir
+  - Ḥamzah
+  - Ḥumayd
+  - al-Zubayr
+  - al-Mubadhdhir
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+  - "[[Fatḥ Makkah]]"
+death_hijri: "60; it is also said 40, or 30"
+primary_source: "*al-Iṣābah*, 5:535–536 (no. 7644)"
 ---
 
 # Abū Usayd al-Sāʿidī (أبو أسيد الساعدي)
-*Mālik b. Rabīʿah — Archer of Badr, Standard-Bearer of Banū Sāʿidah, and Venerated Last Badri Veteran*
 
-> [!NOTE] Canonical Sourcing
-> Profile documented in *al-Iṣābah fī Tamyīz al-Ṣaḥābah* (*al-Iṣābah*, 5:535–536, entry 7644) and *Subul al-Hudā war-Rashād* (*Subul al-Hudā*, 4:116, 213, 353).
+*Mālik b. Rabīʿah of Banū Sāʿidah, standard-bearer of his clan at the Conquest*
 
----
+Abū Usayd Mālik b. Rabīʿah al-Sāʿidī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and the campaigns after them, and carried the banner of [[Banū Sāʿidah]] on the day of [[Fatḥ Makkah|the Conquest]].[^i5.535] He was the last of those who were at Badr to die.[^i5.536]
 
-## 1. Lineage & Identity
+## Name and lineage
 
-**Mālik b. Rabīʿah** b. al-Badan b. ʿĀmir b. ʿAwf b. Ḥārithah b. ʿAmr b. al-Khazraj b. Sāʿidah b. Kaʿb b. al-Khazraj al-Anṣārī al-Sāʿidī (*al-Iṣābah*, 5:535).
+He was Mālik b. Rabīʿah b. al-Badan b. ʿĀmir b. ʿAwf b. Ḥārithah b. ʿAmr b. al-Khazraj b. Sāʿidah b. Kaʿb b. al-Khazraj, al-Anṣārī al-Sāʿidī. He is well known by his kunyah, Abū Usayd, which is in the diminutive form.[^i5.535] There was a disagreement over whether its hamzah takes a *fatḥah*; Ibn Maʿīn held the *ḍammah* to be more correct.[^i5.535]
 
-- **Kunya**: Universally renowned by his kunya **Abū Usayd** (with a ḍammah on the hamzah in diminutive form: أُسَيْد) (*al-Iṣābah*, 5:535; *Subul al-Hudā*, 4:116).
-- **Physical Appearance**: Described as short in stature, with a thick beard and hair that turned pure white in his advanced age (*al-Iṣābah*, 5:536).
+## Campaigns
 
----
+At Badr, when the Muslims and [[Quraysh]] had drawn up in ranks against each other, the Prophet ﷺ told them: "When they come near you, shoot them, and save your arrows."[^bukh3984] At Uḥud the Prophet ﷺ said that he had seen the angels washing [[Ḥanẓalah b. Abī ʿĀmir|Ḥanẓalah]] ﵁, who had been killed. Abū Usayd related: "We went to him, and his head was dripping water."[^s4.213]
 
-## 2. Key Sīrah Milestones & Martial Valor
+In the campaign against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] the Prophet ﷺ raced horses and camels. Abū Usayd rode his horse al-Ẓarib, which won among the horses, while [[Bilāl b. Rabāḥ|Bilāl]] ﵁ rode the camel.[^s4.353] On the day of the Conquest Abū Usayd had the banner of Banū Sāʿidah with him.[^i5.535]
 
-- **Veteran of Badr**: He fought at [[Ghazwat Badr al-Kubrā]], standing firmly in the ranks of the Anṣārī archers (*al-Iṣābah*, 5:535; *Subul al-Hudā*, 4:116).
-- **Witness to the Washing of Ḥanẓalah**: At [[Ghazwat Uḥud]], following the martyrdom of [[Ḥanẓalah b. Abī ʿĀmir]], Abū Usayd was among those dispatched to inspect the martyr's body. He testified before the Prophet ﷺ: *"We went to him, and water was dripping from his head,"* affirming the angelic washing (*ghasīl al-malāʾikah*) (*Subul al-Hudā*, 4:213).
-- **The Prophetic Horse Race**: When the Prophet ﷺ held horse races at al-Nuqayʿ, Abū Usayd rode the Prophet's swift horse **al-Ẓarb** and won the race (*Subul al-Hudā*, 4:353).
-- **Standard-Bearer at the Conquest**: On the day of [[Fatḥ Makkah]], Abū Usayd bore the supreme military banner (*rāyah*) of the clan of [[Banū Sāʿidah]] (*al-Iṣābah*, 5:535).
+## In the Prophet's ﷺ service
 
----
+Abū Usayd went out with the Prophet ﷺ to a garden called al-Shawṭ, where al-Jawniyyah had been brought and lodged in a house among palm trees. When the Prophet ﷺ went in to her, she sought refuge in Allāh from him. He came out and said: "Abū Usayd, clothe her with two *rāziqī* garments and return her to her family."[^bukh5255] Another report, from Abū Usayd and the father of Sahl b. Saʿd, names the woman the Prophet ﷺ married on this occasion Umaymah bint Sharāḥīl.[^bukh5256]
 
-## 3. Transmission, Longevity & Demise
+On another occasion a woman of the Arabs was mentioned to the Prophet ﷺ, and he ordered Abū Usayd to send for her. She came and stayed in the fort of Banū Sāʿidah, and when the Prophet ﷺ visited her she sought refuge from him, not knowing who he was.[^bukh5637] According to Qatādah, the Prophet ﷺ also sent Abū Usayd to ask for the hand of a woman of Banū Kilāb whom he had not seen. Abū Usayd married her to him, equipped her and brought her to him; when she was led to him he saw a whiteness on her and divorced her.[^s11.226]
 
-- **Hadīth Transmission**: Abū Usayd narrated numerous canonical traditions from the Prophet ﷺ, transmitted by his sons Ḥumayd, al-Zubayr, and al-Mubadhdhir, as well as Companions including [[Anas b. Mālik]] and [[Sahl b. Saʿd al-Sāʿidī]] (*al-Iṣābah*, 5:535).
-- **Last Surviving Veteran of Badr**: Having lost his sight in old age, he outlived his fellow veterans and was recognized by classical biographical authorities as the final surviving warrior of Badr (*ākhir al-badriyyīn mawtā*) (*al-Iṣābah*, 5:536).
-- **Demise**: He passed away in Madīnah around 60 AH at the age of approximately seventy-five to eighty years (*al-Iṣābah*, 5:536).
+## Family
+
+When Abū Usayd married, he invited the Prophet ﷺ and his Companions. His bride, Umm Usayd, served them herself: she alone made their food and set it before them, and she gave the Prophet ﷺ a drink of dates that she had soaked overnight in a stone vessel.[^bukh5176][^bukh5182]
+
+When his son al-Mundhir was born, the child was brought to the Prophet ﷺ, who put him on his thigh while Abū Usayd sat by. The Prophet ﷺ asked the boy's name, rejected the one he was told, and named him al-Mundhir that day.[^bukh6191] His son Ḥamzah also narrated from him.[^bukh2900]
+
+## Narration
+
+Abū Usayd narrated ḥadīths from the Prophet ﷺ. Those who narrated from him include his children Ḥumayd, al-Zubayr and al-Mubadhdhir; his *mawālī* ʿAlī b. ʿUbayd and Abū Saʿīd; the Companions [[Anas b. Mālik|Anas]] and Sahl b. Saʿd ﵄; and, among the Successors, ʿAbbās b. Sahl, ʿAbd al-Malik b. Saʿīd b. Suwayd, Abū Salamah and others.[^i5.535][^i5.536]
+
+He reported that the Prophet ﷺ said: "The best of the houses of the Anṣār are [[Banū al-Najjār]], then [[Banū ʿAbd al-Ashhal]], then Banū al-Ḥārith b. al-Khazraj, then Banū Sāʿidah, and in all the houses of the Anṣār there is good."[^bukh3789] When [[Saʿd b. ʿUbādah]] ﵁ felt that others had been preferred to his people, he was told that they had been preferred to many.[^bukh3807] Abū Usayd defended his report: "Had I been lying, I would have begun with my own people, Banū Sāʿidah."[^musl2511]
+
+He also narrated how the Prophet ﷺ gathered [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ and his children and covered them with his wrap,[^s11.445] and how [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ was shrouded in a woollen cloak too short to cover both his head and his feet.[^s4.225]
+
+## Old age and death
+
+Al-Wāqidī describes him as short, with much hair, white of head and beard, and says that his sight had gone. He places Abū Usayd's death in 60 AH; his age at death is also given as seventy-five or as eighty.[^i5.536]
+
+## Disputes
+
+It is also said that he died in 40 AH, and that he died in 30 AH, in the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁. Abū ʿUmar called this a very wide disagreement.[^i5.536]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+
+[^i5.535]: *al-Iṣābah*, no. 7644 (5:535).
+[^i5.536]: *al-Iṣābah*, no. 7644 (5:536).
+[^bukh2900]: *Ṣaḥīḥ al-Bukhārī*, no. 2900.
+[^bukh3789]: *Ṣaḥīḥ al-Bukhārī*, no. 3789.
+[^bukh3807]: *Ṣaḥīḥ al-Bukhārī*, no. 3807.
+[^bukh3984]: *Ṣaḥīḥ al-Bukhārī*, no. 3984.
+[^bukh5176]: *Ṣaḥīḥ al-Bukhārī*, no. 5176.
+[^bukh5182]: *Ṣaḥīḥ al-Bukhārī*, no. 5182.
+[^bukh5255]: *Ṣaḥīḥ al-Bukhārī*, no. 5255.
+[^bukh5256]: *Ṣaḥīḥ al-Bukhārī*, no. 5256.
+[^bukh5637]: *Ṣaḥīḥ al-Bukhārī*, no. 5637.
+[^bukh6191]: *Ṣaḥīḥ al-Bukhārī*, no. 6191.
+[^musl2511]: *Ṣaḥīḥ Muslim*, no. 2511.
+[^s4.213]: *Subul al-Hudā*, 4:213.
+[^s4.225]: *Subul al-Hudā*, 4:225, from Ibn Abī Shaybah and al-Ṭabarānī, with trustworthy narrators.
+[^s4.353]: *Subul al-Hudā*, 4:353, from al-Wāqidī.
+[^s11.226]: *Subul al-Hudā*, 11:226.
+[^s11.445]: *Subul al-Hudā*, 11:445, from al-Bayhaqī.
