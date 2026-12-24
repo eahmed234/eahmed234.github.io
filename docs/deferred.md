@@ -3215,3 +3215,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · K3129.02–.03 — the wording of the bequest of a third («وأوصى بالثلث، وثلثه لبنيه») is compressed; reading taken: a third bequeathed, a third of that third for ʿAbdullāh's children
 - 2026-12-24 · rewrite · S11.314.02–.03 — whose verdict is not marked; reading taken: the note calls 59,800,000 a reckoning "held to be the correct one", names no one, and omits the *Majmaʿ al-Aḥbāb* remark
 - 2026-12-24 · rewrite · S5.229.01 — the two Muslims killed at the Conquest are called al-Zubayr's companions, though Kurz b. Jābir is elsewhere among Khālid's horsemen; reading taken: left out of the note
+
+## Sawdah bint Zamʿah
+- 2026-12-24 · rewrite · S11.198.11–.12 — «ومنهم قتادة» counts Qatādah with the majority for ʿĀʾishah's contract first, while S 11:145 has Qatādah order Sawdah before ʿĀʾishah; reading taken: Qatādah cited only for the order at 11:145
+- 2026-12-24 · rewrite · K1420.02 — the pronouns after «فعلمنا بعد» name no one, and M 2452 names Zaynab; reading taken: the note says the wording "can be read" to mean Sawdah was first, and gives Muslim's report and editor
