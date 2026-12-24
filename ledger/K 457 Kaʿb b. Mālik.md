@@ -2,7 +2,7 @@
 
 - pages read: K 457, 2304; M 1142, 1558, 2490 (the part naming him).
 - taḥqīq: none ledgered (Muslim's editor's notes are word glosses).
-- feeds: ʿAbdullāh b. Rawāḥah, Kaʿb b. Mālik
+- feeds: ʿAbdullāh b. Rawāḥah, Kaʿb b. Mālik, Jabal Salʿ
 - skipped: isnāds; the repeats K 471, 2418, 2710 of the debt report; the rest of M 2490 (Ḥassān's part); the chapter headings printed after K 2304 and M 1142.
 - unsettled: none.
 

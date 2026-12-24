@@ -3049,3 +3049,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū Sāʿidah
 - 2026-12-24 · rewrite · S3.204.09 — «نقيب بني ساعدة» is singular after Saʿd b. ʿUbādah and al-Mundhir b. ʿAmr, so the page does not say which of the two it names; reading taken: both are "named with Banū Sāʿidah"
+
+## Jabal Salʿ
+- 2026-12-24 · rewrite · S4.371.61 — «المسجد الأعلى الذي بأصل الجبل- جبل الأحزاب»: the page does not say outright that Jabal al-Aḥzāb is Salʿ; reading taken: the tent was by the upper mosque "at the foot of the mountain, Jabal al-Aḥzāb", with no claim that this is another name of Salʿ (no alias added)
+- 2026-12-24 · fix · S 5:476–477 — al-Wāqidī is cited for Abū Bakr as the man who climbed Salʿ and for Ḥamzah b. ʿAmr al-Aslamī as the Aslam runner who climbed the mountain; reading taken: both given, not reconciled
