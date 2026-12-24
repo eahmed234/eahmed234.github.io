@@ -4,51 +4,82 @@ arabic: بنو حنيفة
 aliases:
   - Banu Hanifah
   - Banu Hanifa
-  - al-Hanafiyyah
 type: group
 tags:
   - group
   - tribe
-  - najd
   - yamamah
   - unverified
-lineage: "A major branch of the Bakr b. Wāʾil confederation (Rabīʿah), inhabiting the fertile plateau of al-Yamāmah"
-territory: "[[al-Yamāmah]] in central eastern Arabia"
-notable_figures:
+lineage: "Descendants of Ḥanīfah b. Lujaym b. Ṣaʿb, of the line of Bakr b. Wāʾil"
+territory: "al-Yamāmah"
+notable_members:
   - "[[Thumāmah b. Uthāl]] ﵁"
-  - "Musaylimah al-Kadhdhāb ☠"
-primary_source: "*Subul al-Hudā*, 6:71–72, 6:326–327"
+  - "Musaylimah b. Ḥabīb, the Liar"
+  - "Mujjāʿah b. Murārah"
+primary_event: "[[Wafd Banī Ḥanīfah]]"
+primary_source: "*Subul al-Hudā*, 6:326–328"
 ---
 
 # Banū Ḥanīfah (بنو حنيفة)
-*The Agrarian Masters of al-Yamāmah, the Chieftaincy of Thumāmah b. Uthāl, and the Trial of the False Prophet*
+*The people of al-Yamāmah from whom came Thumāmah b. Uthāl and Musaylimah the Liar*
 
-## 1. Lineage & Territory
-**Banū Ḥanīfah** were a powerful, sedentary Arab tribe belonging to the great confederation of Bakr b. Wāʾil of Rabīʿah (*Subul al-Hudā*, 6:71, 6:326).
+Banū Ḥanīfah were descendants of Ḥanīfah b. Lujaym b. Ṣaʿb, of the line of Bakr b. Wāʾil.[^s6.328] Their country was al-Yamāmah, a large land with villages, forts and palms.[^s6.74] Thumāmah b. Uthāl, chief of its people, was one of them and accepted Islam after being taken captive.[^musl1764][^s6.72] So was Musaylimah, who claimed to be a prophet after their delegation came to the Prophet ﷺ.[^s6.326]
 
-They inhabited the vast and fertile agricultural oases of **[[al-Yamāmah]]** in central-eastern Arabia, controlling the vital grain supply that sustained the towns of the Ḥijāz, including Makkah (*Subul al-Hudā*, 6:72).
+## Before the Hijrah
 
-## 2. Role in the Sīrah
+Banū Ḥanīfah were among the tribes to which the Prophet ﷺ offered himself, along with Kindah, Kalb and Banū ʿĀmir b. Ṣaʿṣaʿah. None of the Arabs gave him an uglier answer than they did.[^s2.452]
 
-### The Capture and Conversion of Thumāmah b. Uthāl
-During the expedition of Muḥammad b. Maslamah ﵁ to al-Qurṭāʾ in 6 AH, a Muslim scouting party captured **[[Thumāmah b. Uthāl]]** ﵁, the paramount chieftain of Banū Ḥanīfah, who was traveling toward Makkah (*Subul al-Hudā*, 6:71).
+## Thumāmah b. Uthāl
 
-Brought to Madīnah, he was bound to one of the pillars of the Prophet's Mosque. For three consecutive days, the Prophet ﷺ visited him, asking: *«What do you have, O Thumāmah?»* Thumāmah replied: *«If you execute me, you execute one with blood [to avenge]; if you show favor, you show favor to one who is grateful; and if you desire wealth, ask whatever you wish!»* (*Subul al-Hudā*, 6:72).
+Horsemen whom the Prophet ﷺ sent towards Najd brought back a man of Banū Ḥanīfah, [[Thumāmah b. Uthāl]], and tied him to one of the pillars of the mosque.[^bukh4372] Al-Balādhurī and al-Ḥākim place his capture in the [[Sariyyat al-Quraṭāʾ|expedition of Muḥammad b. Maslamah to al-Quraṭāʾ]], in al-Muḥarram of 6 AH.[^s6.71] Released on the Prophet's ﷺ order, he washed, entered the mosque and accepted Islam.[^s6.72]
 
-On the third day, the Prophet ﷺ commanded: *«Release Thumāmah!»* Overwhelmed by Prophetic magnanimity, Thumāmah proceeded to a nearby date palm grove, bathed, returned to the mosque, and proclaimed the testimony of faith (*Subul al-Hudā*, 6:72). He subsequently proceeded to Makkah and performed the first Islamic ʿumrah within the Kaʿbah, placing the pagan Quraysh under an economic embargo until the Prophet ﷺ requested him to permit grain shipments to reach them (*Subul al-Hudā*, 6:72).
+He went on to [[Makkah al-Mukarramah|Makkah]] for the ʿumrah and swore to [[Quraysh]] that not a grain of wheat would reach them from al-Yamāmah without the Prophet's ﷺ leave. He stopped all supplies until they were reduced to eating *ʿilhiz*, a food of famine years made of blood and camel hair. After they appealed to the Prophet ﷺ, he wrote to Thumāmah to let the supplies through.[^s6.72][^s6.76]
 
-### The Delegation of Banū Ḥanīfah & Musaylimah's Claim (9–10 AH)
-During the Year of Delegations (**[[ʿĀm al-Wufūd]]**), a delegation of Banū Ḥanīfah arrived in Madīnah (*Subul al-Hudā*, 6:326).
+## The delegation
 
-Among them was Musaylimah b. Ḥabīb al-Kadhdhāb (the Liar) ☠. When the delegation met the Messenger of Allāh ﷺ—who sat holding a palm stalk (*ʿusīb*)—Musaylimah insolently demanded that authority after the Prophet be shared with him or bequeathed to his tribe. The Prophet ﷺ declared:
-> «لَوْ سَأَلْتَنِي هَذَا الْعَسِيبَ الَّذِي فِي يَدِي مَا أَعْطَيْتُكَهُ!»
-> *"Even if you were to ask me for this dry palm branch in my hand, I would not give it to you!"* (*Subul al-Hudā*, 6:326).
+[[Wafd Banī Ḥanīfah|The delegation of Banū Ḥanīfah]] came to the Prophet ﷺ with Musaylimah b. Ḥabīb among them and lodged in the house of a woman of the [[al-Anṣār|Anṣār]] from [[Banū al-Najjār]].[^s6.326] Musaylimah had arrived with many of his people, saying that he would follow Muḥammad ﷺ if he were named to succeed him.[^bukh4373] The Prophet ﷺ came to him with [[Thābit b. Qays|Thābit b. Qays b. Shammās]] ﵁, holding a piece of palm branch, and said that he would not give him even that if he asked for it.[^s6.327]
 
-Upon returning to al-Yamāmah, Musaylimah apostatized, claimed partnership in prophethood, fabricated mock verses, and dispatched envoys to the Prophet ﷺ claiming joint jurisdiction over the earth (*Subul al-Hudā*, 6:326–327).
+In another account, from an old man of Banū Ḥanīfah, the delegation left Musaylimah behind with their baggage. When they had accepted Islam and mentioned him, the Prophet ﷺ ordered the same for him as for them and said that he was "not the worst of you in position", meaning that he was guarding his companions' property.[^s6.326] The report in the two *Ṣaḥīḥ*s, in which the Prophet ﷺ went to Musaylimah, is judged sounder than [[Ibn Isḥāq]]'s.[^s6.327]
 
-### Aftermath in the Caliphate
-Following the death of the Prophet ﷺ, Banū Ḥanīfah rallied in large numbers around Musaylimah during the Wars of Apostasy (**[[Ḥurūb al-Riddah]]**). The Caliph **[[Abū Bakr al-Ṣiddīq]]** ﵁ dispatched the Muslim army under **[[Khālid b. al-Walīd]]** ﵁ to al-Yamāmah, where in the catastrophic clash at the Garden of Death (*Ḥadīqat al-Mawt*), Musaylimah was slain — **[[Waḥshī b. Ḥarb]]** ﵁ relating that his javelin struck him while a man of the Anṣār struck him with the sword, whose identity is disputed (*Subul al-Hudā*, 4:217–218) — and the surviving remnant of Banū Ḥanīfah returned to Islam (*Subul al-Hudā*, 6:327).
+## Musaylimah's claim
 
-## 3. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 6, pp. 71–72.
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 6, pp. 326–327.
+Back in al-Yamāmah, Musaylimah apostatised and claimed to be a prophet and a partner with Muḥammad ﷺ in the affair. He composed rhymed prose in imitation of the Qurʾān, lifted the prayer from his followers and made wine and fornication lawful to them, while still testifying that the Messenger of Allāh ﷺ was a prophet. Banū Ḥanīfah agreed with him on this.[^s6.326]
+
+Musaylimah wrote to the Prophet ﷺ claiming half of the affair. The Prophet ﷺ replied, addressing him as the Liar, that the earth is Allāh's and He gives it to whom He wills of His servants; the exchange is dated to the end of 10 AH.[^s6.326] When two messengers of Musaylimah brought his letter and professed what he professed, the Prophet ﷺ told them that he would have struck their necks were it not that messengers are not killed.[^s6.327] The Prophet ﷺ had also dreamed of two gold bracelets on his hands, which flew away when he blew on them. He interpreted them as two liars who would come out after him, al-ʿAnsī and Musaylimah, the man of al-Yamāmah.[^bukh3621]
+
+## The battle of al-Yamāmah
+
+After the Prophet's ﷺ death, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent [[Khālid b. al-Walīd]] ﵁ to fight Banū Ḥanīfah at al-Yamāmah. [[ʿIkrimah b. Abī Jahl]] ﵁ and [[Shuraḥbīl b. Ḥasanah]] ﵁, sent earlier against Musaylimah, had been unable to withstand them.[^b9.465] Musaylimah camped at ʿAqrabāʾ. One of the two commanders of his wings was al-Rajjāl b. ʿUnfuwah, who had testified that he heard the Prophet ﷺ say Musaylimah had been made his partner.[^b9.466] Thumāmah held firm to Islam during the apostasy and spoke verses condemning his people.[^i1.526]
+
+The Muslims drove Banū Ḥanīfah into a walled garden, the Garden of Death,[^b9.469] and broke into it. There [[Waḥshī b. Ḥarb]] ﵁ struck Musaylimah with his javelin, another man struck him with the sword, and he fell. About ten thousand fighters were killed in the garden and on the field, or, as it is also said, twenty-one thousand.[^b9.470]
+
+Mujjāʿah b. Murārah, a chief of Banū Ḥanīfah who was Khālid's prisoner, then arranged a peace by which they gave up their silver, gold, arms, horses and half of the captives. Khālid called them to Islam, and all of them accepted it. He returned some of the captives to them and sent the rest to Abū Bakr.[^b9.467][^b9.471] The battle is placed in 11 AH by Khalīfah b. Khayyāṭ, Ibn Jarīr and others, and in 12 AH by [[al-Wāqidī]] and others; it has been reconciled as beginning in the one year and ending in the other.[^b9.472]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh3621]: *Ṣaḥīḥ al-Bukhārī*, no. 3621.
+[^bukh4372]: *Ṣaḥīḥ al-Bukhārī*, no. 4372.
+[^bukh4373]: *Ṣaḥīḥ al-Bukhārī*, no. 4373.
+[^musl1764]: *Ṣaḥīḥ Muslim*, no. 1764.
+[^s2.452]: *Subul al-Hudā*, 2:452, from Ibn Isḥāq.
+[^s6.71]: *Subul al-Hudā*, 6:71.
+[^s6.72]: *Subul al-Hudā*, 6:72.
+[^s6.74]: *Subul al-Hudā*, 6:74 n. 5 (taḥqīq).
+[^s6.76]: *Subul al-Hudā*, 6:76.
+[^s6.326]: *Subul al-Hudā*, 6:326.
+[^s6.327]: *Subul al-Hudā*, 6:327.
+[^s6.328]: *Subul al-Hudā*, 6:328.
+[^i1.526]: *al-Iṣābah*, no. 963 (1:526), from Wathīmah.
+[^b9.465]: *al-Bidāyah*, 9:465.
+[^b9.466]: *al-Bidāyah*, 9:466.
+[^b9.467]: *al-Bidāyah*, 9:467.
+[^b9.469]: *al-Bidāyah*, 9:469.
+[^b9.470]: *al-Bidāyah*, 9:470.
+[^b9.471]: *al-Bidāyah*, 9:471.
+[^b9.472]: *al-Bidāyah*, 9:472.
