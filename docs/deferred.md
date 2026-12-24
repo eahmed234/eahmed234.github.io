@@ -3000,3 +3000,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Zamzam
 - 2026-12-24 · verify · M2473.14 — «ثلاثين، بين ليلة ويوم» can be read as thirty nights and days together or thirty of each; reading taken: "thirty, counting nights and days together"
+
+## Banū ʿAbd al-Ashhal
+- 2026-12-24 · ledger · M1392.02 — the matn prints «بني عبد الحارث بن الخزرج», which the editor's note (M1392.04) gives from al-Qāḍī as the transmitters' error for «بني الحارث»; reading taken: the entry keeps the print and M1392.04 records the correction
