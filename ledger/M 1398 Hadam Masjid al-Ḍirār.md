@@ -2,7 +2,7 @@
 
 - pages read: M 1398
 - taḥqīq: none taken
-- feeds: Hadam Masjid al-Ḍirār
+- feeds: Hadam Masjid al-Ḍirār, Abū Saʿīd al-Khudrī
 - skipped: the second chain
 - unsettled: none
 

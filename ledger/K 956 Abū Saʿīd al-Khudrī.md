@@ -41,6 +41,14 @@ Abū Saʿīd: "We went on campaign with the Messenger of Allāh ﷺ when sixteen
 > (ليالي الحرة) يعني الفتنة المشهورة التي نهبت فيها المدينة سنة ثلاث وستين.
 (Editor:) "the nights of al-Ḥarrah" means the well-known *fitnah* in which Madīnah was plundered in the year sixty-three.
 
+### M1374.03 · matn · plain
+> حدثني سعيد بن عبد الرحمن بن أبي سعيد الخدري؛ أن عبد الرحمن حدثه عن أبيه أبي سعيد
+(In one of the chains:) Saʿīd b. ʿAbd al-Raḥmān b. Abī Saʿīd al-Khudrī related that ʿAbd al-Raḥmān related to him from his father Abū Saʿīd.
+
+### M1374.04 · matn · plain
+> لا آمرك بذلك. إني سمعت رسول الله صلى الله عليه وآله وسلم يقول
+(Abū Saʿīd to the man:) "I do not tell you to do that; I heard the Messenger of Allāh ﷺ say (that whoever endures the hardship of Madīnah until he dies, he will intercede or bear witness for him on the Day of Resurrection, if he is a Muslim)."
+
 ### K956.01 · matn · plain
 > قَالَ أَبُو سَعِيدٍ: فَلَمْ يَزَلِ النَّاسُ عَلَى ذَلِكَ حَتَّى خَرَجْتُ مَعَ مَرْوَانَ، وَهُوَ أَمِيرُ الْمَدِينَةِ، فِي أَضْحًى أَوْ فِطْرٍ … فَإِذَا مَرْوَانُ يُرِيدُ أَنْ يَرْتَقِيَهُ قَبْلَ أَنْ يُصَلِّيَ، فَجَبَذْتُ بِثَوْبِهِ، فَجَبَذَنِي، فَارْتَفَعَ فَخَطَبَ قَبْلَ الصَّلَاةِ، فَقُلْتُ لَهُ: غَيَّرْتُمْ وَاللهِ
 Abū Saʿīd: the people went on in that way (prayer before the address) until I went out with Marwān, governor of Madīnah, on an Aḍḥā or Fiṭr … Marwān wanted to mount the pulpit before praying; I pulled at his garment, he pulled me, then went up and gave the address before the prayer. I said to him, "You have changed it, by Allāh."
