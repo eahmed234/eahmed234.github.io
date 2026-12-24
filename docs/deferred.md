@@ -2728,3 +2728,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · B14.555.07 — unmarked whether «هذا ولم يترك البخاري…» is still al-Khaṭīb's account or Ibn Kathīr's own; reading taken: no speaker named
 - 2026-12-24 · ledger · M404.02–.03 — the turns of the exchange are compressed («فقال: وعندي صحيح. فقال: لم لم تضعه ههنا») and «ما أجمعوا عليه» names no one; reading taken: Muslim calls the addition sound, is asked why he did not put it here, and answers; those who agreed are not named
 - 2026-12-24 · verify · S1.69.01 — the matn prints «محمد بن عمر العدني», the editors' note 4 gives Muḥammad b. Yaḥyā b. Abī ʿUmar; reading taken: as printed, "Muḥammad b. ʿUmar al-ʿAdanī"
+## al-Dhahabī
+- 2026-12-24 · ledger · B18.500.01 — al-Bidāyah prints «محمد بن عثمان الذهبي», *Subul* 1:74 n. 4 «محمد بن أحمد بن عثمان»; reading taken: the B entry keeps the print; the fuller name rests on S1.74.01
