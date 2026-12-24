@@ -22,13 +22,13 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 361); [[al-Iṣābah
 # Umm ʿUnays (أم عنيس) ﵂
 *An early Muslim slave-woman freed by Abū Bakr*
 
-Umm ʿUnays, also called Umm ʿUbays, was a slave-woman in [[Makkah al-Mukarramah|Makkah]] and one of the early Muslims whom the polytheists tormented for their faith.[^i8.434][^s2.361] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ bought her and freed her.[^i8.434][^s2.361]
+Umm ʿUnays, also called Umm ʿUbays, was a slave-woman and one of the early Muslims whom the polytheists tormented for their faith.[^i8.434][^s2.361] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ bought her[^s2.361] and freed her.[^i8.434]
 
 ## Family
-She accepted Islam while she was the wife of Kurayz b. Rabīʿah b. Ḥabīb b. ʿAbd Shams. She bore him a son, ʿUbays, from whom she received her *kunyah* (the name "mother of so-and-so").[^i8.434]
+She accepted Islam while she was the wife of Kurayz b. Rabīʿah b. Ḥabīb b. ʿAbd Shams. She bore him a son, ʿUbays, from whom she received her *kunyah*.[^i8.434]
 
 ## Persecution and freedom
-She was among those early in entering Islam, and the polytheists deemed her weak and tormented her.[^i8.434] Al-Aswad b. ʿAbd Yaghūth used to torment her.[^i8.434][^s2.361] Abū Bakr bought her and freed her.[^i8.434][^s2.361]
+She was among those early in entering Islam, and the polytheists deemed her weak and tormented her.[^i8.434] Al-Aswad b. ʿAbd Yaghūth used to torment her.[^i8.434][^s2.361] Abū Bakr bought her[^s2.361] and freed her.[^i8.434]
 
 She is counted among seven people, all tormented for Allāh, whom Abū Bakr freed. The others were [[Bilāl b. Rabāḥ|Bilāl]], [[ʿĀmir b. Fuhayrah]], [[Zunnīrah al-Rūmiyyah|Zanbarah]], [[Lubaybah|the slave-girl of the two sons of al-Muʾammal]], [[al-Nahdiyyah]] and al-Nahdiyyah's daughter.[^i8.434] Umm Hāniʾ bint Abī Ṭālib also said that Abū Bakr freed Bilāl and six others with him, among them Umm ʿUbays.[^i8.434]
 
