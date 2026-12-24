@@ -2132,3 +2132,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · B 9:505 — the list of the dead of al-Yamāmah has «وسلمة بن مسعود. وقيل: مسعود بن سنان», which may or may not mean this man; reading taken: not used
 ## Maʿn b. ʿAdī
 - 2026-12-24 · ledger · I6.151.09 — the page does not show where the report opening «فبلغنا» ends, or who says «فبلغنا» (I6.151.07); reading taken: no speaker named for «فبلغنا», and the death at al-Yamāmah entered as its own statement with a note
+
+## al-Aṣbagh b. ʿAmr al-Kalbī
+
+- 2026-12-24 · ledger · I1.346.10 — the print has «ابنه الأصبغ» (read as «ابنة») and gives no speaker for «أن تزوج»; reading taken: the words are quoted after the letter with no speaker named
+- 2026-12-24 · rewrite · I1.156.01, I8.56.02 — the entry is in *al-Iṣābah*'s third section (no report that he met or saw the Prophet ﷺ), while the old note and hub treated him as a Companion; reading taken: `sahabi` tag and ﵁ removed from the note and its hub line
