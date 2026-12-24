@@ -34,7 +34,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:411–412, no. 
 # al-Barāʾ b. ʿĀzib (البراء بن عازب)
 *Companion of the Anṣār who went on fifteen campaigns with the Prophet ﷺ*
 
-Al-Barāʾ b. ʿĀzib ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Aws]]; his father was also a Companion.[^i1.411] He went on fifteen campaigns with the Prophet ﷺ.[^bukh4472] He was judged too young for [[Ghazwat Badr al-Kubrā|Badr]],[^bukh3956] later reported on al-Khandaq, [[al-Ḥudaybiyah]] and [[Ḥunayn]], and settled in al-Kūfah.[^bukh4106][^bukh4150][^bukh4315][^i1.412]
+Al-Barāʾ b. ʿĀzib ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Aws]]; his father was also a Companion.[^i1.411] He went on fifteen campaigns with the Prophet ﷺ.[^bukh4472] Judged too young for [[Ghazwat Badr al-Kubrā|Badr]],[^bukh3956] he was present at [[Ghazwat Uḥud|Uḥud]].[^i1.411] He narrated what he saw and knew of [[Ghazwat al-Khandaq|al-Khandaq]], [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and [[Ghazwat Ḥunayn|Ḥunayn]],[^bukh4106][^bukh4150][^bukh4315] and settled in al-Kūfah.[^i1.412]
 
 ## Name and family
 
@@ -44,7 +44,7 @@ His father ʿĀzib accepted Islam; no mention of him is heard in the accounts of
 
 ## The Hijrah
 
-The first of the Companions to come to [[al-Madīnah al-Munawwarah|al-Madīnah]] were [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]], who began teaching the people there, al-Barāʾ among them, to recite the Qurʾān; [[ʿAmmār b. Yāsir|ʿAmmār]] and [[Bilāl b. Rabāḥ|Bilāl]] came after them.[^bukh3924][^bukh4941] By the time the Prophet ﷺ arrived, al-Barāʾ had learned Sūrat al-Aʿlā («سبح اسم ربك الأعلى») among other sūrahs like it. He said that he never saw the people of al-Madīnah rejoice at anything as they rejoiced at the Prophet's ﷺ coming.[^bukh4941]
+Al-Barāʾ said that the first of the Companions to come to them in [[al-Madīnah al-Munawwarah|al-Madīnah]] were [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]], who began teaching them to recite the Qurʾān; [[ʿAmmār b. Yāsir|ʿAmmār]] and [[Bilāl b. Rabāḥ|Bilāl]] came after them.[^bukh3924][^bukh4941] By the time the Prophet ﷺ arrived, al-Barāʾ had learned Sūrat al-Aʿlā («سبح اسم ربك الأعلى») among other sūrahs like it. He said that he never saw the people of al-Madīnah rejoice at anything as they rejoiced at the Prophet's ﷺ coming.[^bukh4941]
 
 [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ bought a saddle from ʿĀzib for thirteen dirhams and asked him to have al-Barāʾ carry it. ʿĀzib would not agree until Abū Bakr had told them how he and the Prophet ﷺ had left [[Makkah al-Mukarramah|Makkah]].[^bukh3652] Al-Barāʾ also went in with Abū Bakr to his family and found his daughter [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ lying down with a fever.[^bukh3918]
 
@@ -58,11 +58,11 @@ On the day of the Confederates al-Barāʾ saw the Messenger of Allāh ﷺ carryi
 
 ## Al-Ḥudaybiyah, Khaybar and Ḥunayn
 
-Al-Barāʾ said that while others reckoned the victory to be the [[Fatḥ Makkah|conquest of Makkah]], which was indeed a victory, he and those with him reckoned it to be the [[Bayʿat al-Riḍwān|Pledge of al-Riḍwān]] on the day of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. They were fourteen hundred with the Prophet ﷺ. The well of al-Ḥudaybiyah had been drawn dry; the Prophet ﷺ sat at its edge, made ablution from a vessel, rinsed his mouth, supplicated and poured the water into the well, and it then supplied the people and their mounts with as much as they wished.[^bukh4150]
+Al-Barāʾ said that while others reckoned the victory to be the [[Fatḥ Makkah|conquest of Makkah]], which was indeed a victory, he and those with him reckoned it to be the [[Bayʿat al-Riḍwān|Pledge of al-Riḍwān]] on the day of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. They were fourteen hundred with the Prophet ﷺ. The well of [[al-Ḥudaybiyah]] had been drawn dry; the Prophet ﷺ sat at its edge, made ablution from a vessel, rinsed his mouth, supplicated and poured the water into the well, and it then supplied the people and their mounts with as much as they wished.[^bukh4150]
 
 On the campaign of [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ commanded them to throw out the meat of domestic donkeys, raw and cooked.[^bukh4226]
 
-A man asked him, "Abū ʿUmārah, did you turn back on the day of [[Ghazwat Ḥunayn|Ḥunayn]]?" He testified that the Prophet ﷺ had not turned back, but said that the hasty ones among the people had rushed ahead and [[Banū Hawāzin|Hawāzin]] showered them with arrows.[^bukh4315]
+A man asked al-Barāʾ, "Abū ʿUmārah, did you turn back on the day of [[Ghazwat Ḥunayn|Ḥunayn]]?" He testified that the Prophet ﷺ had not turned back, but said that the hasty ones among the people had rushed ahead and [[Banū Hawāzin|Hawāzin]] showered them with arrows.[^bukh4315]
 
 ## The mission to al-Yaman
 
@@ -74,9 +74,9 @@ The Prophet ﷺ taught him a supplication for going to bed: to make ablution as 
 
 ## Narration
 
-Al-Barāʾ narrated a number of ḥadīths from the Prophet ﷺ, and also from his father, Abū Bakr, ʿUmar and other senior Companions.[^i1.412] He also narrated from [[Abū Ayyūb al-Anṣārī]],[^i2.200] [[Zayd b. Ḥārithah]][^i2.498] and ʿAlī.[^i4.465] Abū Isḥāq al-Sabīʿī transmitted from him.[^bukh4349] He explained that he had not heard from the Messenger of Allāh ﷺ himself everything he related from him: some of it his companions had told him, as the herding of the camels used to occupy them.[^i1.412]
+Al-Barāʾ narrated a number of ḥadīths from the Prophet ﷺ, and also from his father, Abū Bakr, ʿUmar and other senior Companions.[^i1.412] He also narrated from [[Abū Ayyūb al-Anṣārī]],[^i2.200] [[Zayd b. Ḥārithah]][^i2.498] and ʿAlī.[^i4.465] Abū Isḥāq heard ḥadīth from him.[^bukh4349] He explained that he had not heard from the Messenger of Allāh ﷺ himself everything he related from him: some of it his companions had told him, as the herding of the camels used to occupy them.[^i1.412]
 
-His reports include the Prophet's ﷺ prayer toward [[Bayt al-Maqdis]] for sixteen or seventeen months before the [[Taḥwīl al-Qiblah|change of the qiblah]],[^bukh399] that [[ʿAlī b. Abī Ṭālib|ʿAlī]] wrote the treaty of al-Ḥudaybiyah,[^s5.76] and that he saw [[al-Ḥasan b. ʿAlī]] ﵁ on the Prophet's ﷺ shoulder as the Prophet said, "O Allāh, I love him, so love him."[^musl2422]
+His reports include the Prophet's ﷺ prayer toward [[Bayt al-Maqdis]] for sixteen or seventeen months before the [[Taḥwīl al-Qiblah|change of the qiblah]],[^bukh399] that [[ʿAlī b. Abī Ṭālib|ʿAlī]] wrote the treaty between the Prophet ﷺ and [[Suhayl b. ʿAmr|Suhayl]],[^s5.76] and that he saw [[al-Ḥasan b. ʿAlī]] ﵁ on the Prophet's ﷺ shoulder as the Prophet said, "O Allāh, I love him, so love him."[^musl2422]
 
 ## After the Prophet ﷺ
 
@@ -90,7 +90,7 @@ He settled in al-Kūfah, built a house there, and died during the governorship o
 
 The number of his campaigns with the Prophet ﷺ is given as fifteen by al-Barāʾ himself,[^bukh4472] and in reports from him with a sound chain as fourteen, or in one version fifteen.[^i1.411] In another report he said that he travelled with the Prophet ﷺ on eighteen journeys.[^i1.412]
 
-At al-Ḥudaybiyah, al-Barāʾ is reported to have said that it was he who went down into the well with the arrow.[^s5.41] Who did so is disputed: according to men of Aslam, cited by [[Ibn Isḥāq]], it was Nājiyah b. Jundub; some of the learned claimed, as Ibn Isḥāq relates, that it was al-Barāʾ; and [[al-Wāqidī]] narrates that Khālid b. ʿUbādah al-Ghifārī said he was the one.[^s5.73]
+At al-Ḥudaybiyah, al-Barāʾ is reported to have said that it was he who went down into the well with the arrow.[^s5.41] Who did so is disputed: according to men of Aslam, cited by [[Ibn Isḥāq]], it was Nājiyah b. Jundub; some of the learned claimed, as Ibn Isḥāq relates, that it was al-Barāʾ; and [[al-Wāqidī]] narrates that Khālid b. ʿUbādah al-Ghifārī said he was the one. The reports may be reconciled on the view that they helped one another in it.[^s5.73]
 
 ## References
 
