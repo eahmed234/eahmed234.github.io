@@ -2058,3 +2058,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.181.06 — «ويروى ذلك عن النبي» may refer to the title "master of the Muslims", to "Recite, Ubayy", or both; reading taken: "that is also narrated from the Prophet ﷺ", not specified
 - 2026-12-23 · ledger · I1.181.10 — the description («وكان ربعة أبيض اللحية…») may be al-Wāqidī's or Ibn Ḥajar's; reading taken: read as continuing al-Wāqidī's words
 - 2026-12-23 · ledger · I1.181.14–15 — where al-Wāqidī's words end, and whose verdict «وهو أثبت الأقاويل» is, is not marked; reading taken: "he said", and a note names no one for the verdict
+- 2026-12-24 · ledger · S11.375.02 — *Subul* prints the nasab «أبي بن كعب بن المنذر بن قيس», *al-Iṣābah* 1:180 «… كعب بن قيس بن عبيد»; reading taken: each as printed, the note follows *al-Iṣābah*
+- 2026-12-24 · ledger · I6.192.02 — Umm al-Ṭufayl's father al-Ṭufayl b. ʿAmr is printed «السدوسي»; reading taken: as printed (al-Sadūsī)
