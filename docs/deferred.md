@@ -2512,3 +2512,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Abū Ṭālib
 - 2026-12-24 · ledger · I7.199.06 — «فهذا هو الصحيح برد الرواية» is perhaps a misprint for «يرد»; reading taken: the report of the two Ṣaḥīḥs is the sound one and refutes Ibn Isḥāq's
+- 2026-12-24 · ledger · S2.137.06 — the sense of «ولاذ بإصبعه الغلام» in the rain report is unclear; reading taken: the boy "pointed or clung with his finger", no more
+- 2026-12-24 · ledger · I8.269.02 — no page read states that Fāṭimah bint Asad was Abū Ṭālib's wife; reading taken: she is given as the mother of ʿAlī and his brothers, and the Prophet's ﷺ words on her kindness after Abū Ṭālib
+- 2026-12-24 · ledger · I8.424.01 — «أولاد طالب بن أبي طالب» looks like a slip for «أولاد أبي طالب»; reading taken: the print
