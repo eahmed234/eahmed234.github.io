@@ -147,8 +147,9 @@ brings Opus back; run it on a few notes now and then, since writer and auditor a
 - **`JOBS`** (default 3; 1 with Copilot) is how many notes are worked on at once. Each has its own checkout (a
   git worktree under `~/.local/state/nabiwiki-queue`, or `QUEUE_WORK`) on a branch `queue/<id>`, and is merged
   into `drafts` when it is finished or held. `queue_merge.py` merges the files every note touches: the done
-  lists, the audit log, `docs/deferred.md`, and the `feeds:` lines of shared ledgers. Two notes that would
-  both ledger the same source page wait for each other. `JOBS=1` works in the vault folder.
+  lists, the audit log, `docs/deferred.md`, the `feeds:` lines of shared ledgers, and `link_names.json`
+  (entry by entry; one name given two meanings is a real conflict). Two notes that would both ledger the same
+  source page wait for each other. `JOBS=1` works in the vault folder.
 - **What a commit takes.** Only what the step was for: the note, the ledger files, `link_names.json` and
   `docs/deferred.md` as far as they changed since the step began, and the script's own lists. Your staged or
   unsaved work on other files stays as it is. A session may also edit *another* note (its line in the hub, a

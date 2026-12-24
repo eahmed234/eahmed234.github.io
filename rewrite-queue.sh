@@ -1312,7 +1312,7 @@ merge_note() {   # merge_note <note> <dir> <branch> — bring a finished note in
     drafts|queue/*) ;;
     *) echo "    ✗ the checkout is no longer on drafts — not merging there."; return 1 ;;
   esac
-  printf 'docs/*.txt merge=nabiqueue\ndocs/*.tsv merge=nabiqueue\ndocs/*.md merge=nabiqueue\nledger/*.md merge=nabiqueue\n' > "$WORK/attributes"
+  printf 'docs/*.txt merge=nabiqueue\ndocs/*.tsv merge=nabiqueue\ndocs/*.md merge=nabiqueue\nledger/*.md merge=nabiqueue\nlink_names.json merge=nabiqueue\n' > "$WORK/attributes"
   if ! gitc -c core.attributesFile="$WORK/attributes" -c merge.nabiqueue.driver='python3 queue_merge.py %O %A %B %P' \
        merge -q --no-edit -m "vault backup: merge $n" "$3" > "$WORK/merge.out" 2>&1; then
     sed 's/^/    /' "$WORK/merge.out" | head -n 8
