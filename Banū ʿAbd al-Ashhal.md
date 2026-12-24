@@ -30,7 +30,7 @@ primary_source: "*Subul al-Hudā*, 3:198–199; *Ṣaḥīḥ al-Bukhārī*, no.
 # Banū ʿAbd al-Ashhal (بنو عبد الأشهل)
 *A clan of the Anṣār, of al-Aws*
 
-**Banū ʿAbd al-Ashhal** were a clan of [[al-Aws]] among the [[al-Anṣār|Anṣār]] of [[al-Madīnah al-Munawwarah|Madīnah]], the clan of [[Saʿd b. Muʿādh]] ﵁ and [[Usayd b. Ḥuḍayr]] ﵁.[^s3.198] All of them but one man accepted Islam in a single day,[^s3.199] and the Prophet ﷺ named them among the best houses of the Anṣār.[^bukh3789]
+**Banū ʿAbd al-Ashhal** were a clan of [[al-Aws]] among the [[al-Anṣār|Anṣār]] of [[al-Madīnah al-Munawwarah|Madīnah]],[^i3.70][^i2.39] the clan of [[Saʿd b. Muʿādh]] ﵁ and [[Usayd b. Ḥuḍayr]] ﵁.[^s3.198] All of them but one man accepted Islam in a single day,[^s3.199] and the Prophet ﷺ named them among the best houses of the Anṣār.[^bukh3789]
 
 ## Lineage and quarter
 
@@ -50,21 +50,21 @@ At the time of their conversion the two chiefs of the clan were Saʿd b. Muʿād
 
 ## Acceptance of Islam
 
-After the [[Bayʿat al-ʿAqabah al-Ūlā|pledge of the twelve at al-ʿAqabah]], the Prophet ﷺ sent [[Muṣʿab b. ʿUmayr]] ﵁ to Madīnah with them.[^s3.197] [[Asʿad b. Zurārah]] ﵁ took Muṣʿab towards the quarters of Banū ʿAbd al-Ashhal and Banū Ẓafar, and they sat in a garden of Banū Ẓafar with men who had accepted Islam. Saʿd and Usayd were still polytheists, and Saʿd sent Usayd to drive the two visitors away.[^s3.198] Usayd came with his spear, but agreed to sit and listen; after hearing Muṣʿab and the Qurʾān he washed, purified his garments, testified to the truth and prayed. He then sent Saʿd to them, and Saʿd too heard them and accepted Islam.[^s3.199]
+After the [[Bayʿat al-ʿAqabah al-Ūlā|pledge of the twelve at al-ʿAqabah]], the Prophet ﷺ sent [[Muṣʿab b. ʿUmayr]] ﵁ to Madīnah with them.[^s3.197] [[Asʿad b. Zurārah]] ﵁ took Muṣʿab towards the quarters of Banū ʿAbd al-Ashhal and Banū Ẓafar, and they sat in a garden of Banū Ẓafar with men who had accepted Islam. Saʿd and Usayd were still polytheists, and Saʿd sent Usayd to drive the two visitors away.[^s3.198] Usayd came with his spear, but agreed to sit and listen; after hearing Muṣʿab and the Qurʾān he washed, purified his garments, testified to the truth and prayed.[^s3.198][^s3.199] He then sent Saʿd to them, and Saʿd too heard them and accepted Islam.[^s3.199]
 
 Saʿd told his clan that the speech of their men and women was forbidden to him until they believed in Allāh and His Messenger. By evening every man and woman in the quarter of Banū ʿAbd al-Ashhal was Muslim, except al-Uṣayrim ʿAmr b. Thābit, who held back until the day of [[Ghazwat Uḥud|Uḥud]].[^s3.199]
 
 ## The pledge of the seventy and the qiblah
 
-At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of the seventy at al-ʿAqabah]] Banū ʿAbd al-Ashhal held that the first to give his hand to the Prophet ﷺ was Abū al-Haytham b. al-Tayyihān. [[Banū al-Najjār]] claimed this for Asʿad b. Zurārah, while [[Kaʿb b. Mālik]] ﵁ named [[al-Barāʾ b. Maʿrūr]].[^s3.206]
+At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of the seventy at al-ʿAqabah]],[^s3.201] Banū ʿAbd al-Ashhal held that the first to give his hand to the Prophet ﷺ was Abū al-Haytham b. al-Tayyihān. [[Banū al-Najjār]] claimed this for Asʿad b. Zurārah, while [[Kaʿb b. Mālik]] ﵁ named [[al-Barāʾ b. Maʿrūr]].[^s3.206]
 
 [[Rāfiʿ b. Khadīj]] ﵁ was praying among Banū ʿAbd al-Ashhal when a man came with the news that the Prophet ﷺ had been commanded to face the Kaʿbah, and their imām turned them towards it ([[Taḥwīl al-Qiblah|the change of the qiblah]]).[^s3.371]
 
 ## Uḥud and after
 
-At Uḥud al-Uṣayrim accepted Islam, joined the fighting and was badly wounded. Men of the clan searching for their dead found him, and he told them that he had come out of desire for Islam. When he was mentioned to the Prophet ﷺ, he said that he was one of the people of Paradise.[^s4.212] Abū Hurayrah ﵁ used to speak of him as the man who entered Paradise without ever having prayed.[^i4.501]
+While the Prophet ﷺ and his Companions were at Uḥud, al-Uṣayrim accepted Islam, took up his arms, joined the fighting and was badly wounded. Men of the clan searching for their dead found him, and he told them that he had come out of desire for Islam. He died soon afterwards in their hands. When he was mentioned to the Prophet ﷺ, he said that he was one of the people of Paradise.[^s4.212] Abū Hurayrah ﵁ used to speak of him as the man who entered Paradise without ever having prayed.[^i4.501]
 
-Returning from Uḥud, the Prophet ﷺ came upon Banū ʿAbd al-Ashhal weeping over their slain. His eyes filled with tears and he said: "But [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] has no women to weep for him."[^s4.228] Two men of the clan, ʿAbdullāh b. Sahl and Rāfiʿ b. Sahl, both badly wounded at Uḥud, nevertheless set out after him to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] without a mount, ʿAbdullāh at times carrying Rāfiʿ on his back, and the Prophet ﷺ prayed for good for them. It is also said that the two men were Anas and Muʾnis, sons of Faḍālah, of Banū Ẓafar.[^s4.310]
+After the dead had been buried, most of the Muslims around the Prophet ﷺ were wounded, above all [[Banū Salimah]] and Banū ʿAbd al-Ashhal.[^s4.227] Returning from Uḥud, he came upon Banū ʿAbd al-Ashhal weeping over their slain. His eyes filled with tears and he said: "But [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] has no women to weep for him."[^s4.228] Two men of the clan, ʿAbdullāh b. Sahl and Rāfiʿ b. Sahl, both badly wounded at Uḥud, nevertheless set out after him to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] without a mount, ʿAbdullāh at times carrying Rāfiʿ on his back, and the Prophet ﷺ prayed for good for them. It is also said that the two men were Anas and Muʾnis, sons of Faḍālah, of Banū Ẓafar, though nothing rules out that this happened to both pairs.[^s4.310]
 
 When the alarm was raised for [[Ghazwat Dhī Qarad|Dhū Qarad]], a horse of Maḥmūd b. Maslamah was circling the palm trunk to which it was tied in a garden. Women of Banū ʿAbd al-Ashhal urged Muḥriz b. Naḍlah, called Qumayr, to ride it and join the Prophet ﷺ. He did so and was killed, and the horse returned to its tether among the clan.[^s5.98]
 
@@ -86,10 +86,12 @@ When the Prophet ﷺ died, Usayd b. Ḥuḍayr, among Banū ʿAbd al-Ashhal, joi
 [^s3.197]: *Subul al-Hudā*, 3:197, from Ibn Isḥāq.
 [^s3.198]: *Subul al-Hudā*, 3:198, from Ibn Isḥāq.
 [^s3.199]: *Subul al-Hudā*, 3:199, from Ibn Isḥāq.
+[^s3.201]: *Subul al-Hudā*, 3:201, from Jābir b. ʿAbdullāh.
 [^s3.204]: *Subul al-Hudā*, 3:204.
 [^s3.206]: *Subul al-Hudā*, 3:206, from Ibn Isḥāq and from the ḥadīth of Kaʿb b. Mālik.
 [^s3.371]: *Subul al-Hudā*, 3:371.
 [^s4.212]: *Subul al-Hudā*, 4:212, from Ibn Isḥāq, Abū Dāwūd and al-Ḥākim.
+[^s4.227]: *Subul al-Hudā*, 4:227, from Rifāʿah b. Rāfiʿ.
 [^s4.228]: *Subul al-Hudā*, 4:228.
 [^s4.310]: *Subul al-Hudā*, 4:310, from Ibn Isḥāq and al-Wāqidī.
 [^s5.16]: *Subul al-Hudā*, 5:16, from Ibn Isḥāq and others.
