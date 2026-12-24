@@ -16,7 +16,7 @@ primary_events:
   - "[[Ghazwat al-Khandaq]]"
   - "[[Ghazwat Banī Qurayẓah]]"
   - "Marriage to [[Zaynab bint Jaḥsh]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 373–387)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 373–392)"
 ---
 
 # Sūrat al-Aḥzāb (سورة الأحزاب)
@@ -66,7 +66,7 @@ As to what was concealed, ʿAlī b. Ḥusayn explained that Allāh had informed 
 
 Allāh brought about Zayd's divorce of her and the Prophet's ﷺ marriage to her to remove the prohibition that adoption carried and to abolish its practice, in keeping with His words "Muḥammad is not the father of any of your men" (33:40) and "so that there be no blame on the believers concerning the wives of their adopted sons" (33:37).[^s12.11]
 
-When her waiting period ended, the Prophet ﷺ sent Zayd to propose to her on his behalf. She said that she would do nothing until she had sought her Lord's direction, and went to her place of prayer. The Qurʾān came down, and the Messenger of Allāh ﷺ came in to her without asking leave.[^musl1428] She used to boast to his other wives that their families had married them to him, but Allāh had married her from above seven heavens.[^bukh7420] The marriage took place in the year 4, or, it is said, in the year 5.[^s12.62]
+When her waiting period ended, the Prophet ﷺ sent Zayd to propose to her on his behalf. She said that she would do nothing until she had sought her Lord's direction, and went to her place of prayer. The Qurʾān came down, and the Messenger of Allāh ﷺ came in to her without asking leave.[^musl1428] She used to boast to his other wives that their families had married them to him, but Allāh had married her from above seven heavens.[^bukh7420] The marriage is placed variously in the year 3, 4 or 5.[^s11.201][^s12.62]
 
 ## Wives who offered themselves
 
@@ -76,7 +76,7 @@ When her waiting period ended, the Prophet ﷺ sent Zayd to propose to her on hi
 
 Anas ﵁ said that when the Prophet ﷺ married Zaynab ﵂ he invited people to eat. Afterwards three of them stayed talking while he waited for them to leave. Once they had gone he let down the screen between himself and Anas, and Allāh sent down "You who believe, do not enter the houses of the Prophet" (33:53).[^bukh4791][^musl1428]
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said that he had asked the Prophet ﷺ to have the Mothers of the Believers screened, since both the good and the wicked came in to him, and Allāh then sent down the verse of the screen.[^bukh4790] In one report he called out to [[Sawdah bint Zamʿah|Sawdah]] ﵂ when she went out at night, to let her know she had been recognised, eager for the screen to be imposed, and Allāh then imposed it.[^musl2170] In another, Sawdah went out after the screen had been imposed and ʿUmar told her that she could still be recognised; she returned to tell the Prophet ﷺ, and revelation came to him that women were permitted to go out for their needs.[^bukh4795][^musl2170]
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said that he had asked the Prophet ﷺ to have the Mothers of the Believers screened, since both the good and the wicked came in to him, and Allāh then sent down the verse of the screen.[^bukh4790] In one report he called out to [[Sawdah bint Zamʿah|Sawdah]] ﵂ when she went out at night, to let her know she had been recognised, eager for the screen to be imposed, and Allāh then imposed it.[^musl2170] In another, Sawdah went out after the screen had been imposed and ʿUmar told her that she could still be recognised; she returned to tell the Prophet ﷺ, and revelation came to him that his wives were permitted to go out for their needs.[^bukh4795][^musl2170]
 
 ## Blessing the Prophet ﷺ, and Mūsā
 
@@ -127,6 +127,7 @@ He also said that Mūsā ﵊ was a modest man, and that this is the sense of "Yo
 [^s4.391]: *Subul al-Hudā*, 4:391–392.
 [^s5.3]: *Subul al-Hudā*, 5:3.
 [^s11.12]: *Subul al-Hudā*, 11:12, from Muslim, al-Tirmidhī, Aḥmad and others.
+[^s11.201]: *Subul al-Hudā*, 11:201, from Maʿmar b. al-Muthannā.
 [^s12.10]: *Subul al-Hudā*, 12:10.
 [^s12.11]: *Subul al-Hudā*, 12:11; al-Zuhrī's report is from ʿAmr b. Fāʾid.
 [^s12.62]: *Subul al-Hudā*, 12:62–63.

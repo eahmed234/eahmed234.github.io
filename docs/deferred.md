@@ -3083,3 +3083,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Sūrat al-Aḥzāb
 - 2026-12-24 · verify · S4.386.01 — «ودفنت الرجال» ("buried the men") may be a misprint for «الرحال» (the baggage); reading taken: the clause is left out of the note
+- 2026-12-24 · fix · S 11:14 — Zayd b. Arqam (from Muslim) counts the Prophet's ﷺ wives, and those barred from ṣadaqah, among the people of his house; the words answer a ḥadīth on the household, not 33:33, and the note's ledgers have no entry for it; reading taken: the section on the people of the house is unchanged
