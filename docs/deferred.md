@@ -2951,3 +2951,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S6.255.02 — al-Biqāʿī's sentence on when the sūrah came down ends in garbled words («وقبل منصرفه من غزوة حنين قبل ذلك»), possibly a second view; reading taken: his timing is not given, the Farewell Pilgrimage report is told from 12:229 and 8:482
 - 2026-12-24 · rewrite · S6.257.03 — 6:257 prints «أبي عمر» for the report of the days of al-tashrīq that 12:229 gives from Ibn ʿUmar; reading taken: Ibn ʿUmar, from 12:229
 - 2026-12-24 · rewrite · S12.229.10 — Ibn ʿAbbās's report on the Prophet's ﷺ exertion for the Hereafter has an unclear subject; reading taken: left out
+
+## al-Ṣafā
+- 2026-12-24 · verify · S2.231.04 — «فقلت: فإن شئت نبيا ملكا…» is printed in the first person beside third-person «فقال», so who puts the choice is unclear; reading taken: the note says the choice was offered, naming no speaker

@@ -485,3 +485,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 07:17	Banū Kinānah	2	62	1	0	-	-	-	held
 2026-12-24 07:17	Sūrat al-Naṣr	1	62	0	0	-	-	-	clean
 2026-12-24 07:18	Banū Ghifār	1	66	0	0	-	-	-	clean
+2026-12-24 07:18	al-Ṣafā	1	82	1	2	3	0	0	fixed, re-audit
+2026-12-24 07:19	al-Ṣafā	2	82	0	0	-	-	-	passed
