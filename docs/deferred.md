@@ -1917,3 +1917,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S3.266.01 — whose words the two views on Abū Bakr's host are (the passage closes a quotation); reading taken: Khubayb b. Isāf, "it is said" Khārijah, no speaker named
 - 2026-12-23 · ledger · S4.207.05 — «إن رسول الله قد قتل» is printed without «كان»; reading taken: conditional, "If the Messenger of Allāh ﷺ has been killed"
 - 2026-12-23 · ledger · I3.044.02 — «وكان أبوه أو أخوه سعد بن خارجة أصيبا» (or, with a dual verb); reading taken: as printed, "his father or his brother Saʿd"
+- 2026-12-23 · rewrite · I4.79.09 — whether «مليكة بنت خارجة بن زيد» is a daughter of this man and who «أبوه» is who married her; reading taken: Mulaykah is left out of the note
+- 2026-12-23 · rewrite · S3.363.13 — the nasab is printed «خارجة بن زيد بن الحارث», unlike S 3:215; reading taken: the same man, the pairing cited without that nasab
