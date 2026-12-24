@@ -1637,6 +1637,23 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S5.136.13–14 — *Subul* 5:136 prints «أوس» for Abū Hurayrah's eighty households, likely «دوس»; reading taken: the tribe of the households is not named
 - 2026-12-23 · rewrite · I7.362.04 — the old note buried him in al-Baqīʿ; the pages say only that he was carried to al-Madīnah; reading taken: burial place left out
 - 2026-12-23 · rewrite · I7.358.03 — who asked «ما تحب؟», the Prophet ﷺ or al-ʿAlāʾ, is not clear; reading taken: no one named
+
+## Ruqayyah bint Rasūlillāh
+- 2026-12-23 · rewrite · S11.35.05 — the defective «وقال ﷺ: ونزل في حفرته أبوه عثمان»; reading taken: "It is reported that ʿUthmān went down into his son's grave", not quoted and no speaker named
+- 2026-12-23 · rewrite · S12.59.02 — «وقيل: في الرابعة» may mean the fourth year or an age; reading taken: the fourth year
+- 2026-12-23 · ledger · I8.138.05 — whether «وقيل: كانت فاطمة أصغرهن» is still taken from Abū ʿUmar or al-Jurjānī; reading taken: "it is said", no speaker named
+- 2026-12-23 · ledger · I8.138.12 — where Abū ʿUmar's words end; reading taken: the cross-reference is Ibn Ḥajar's own, the earlier sentences on Umm Kulthūm within Abū ʿUmar's
+- 2026-12-23 · ledger · I8.138.20 — whose is «أو يحمل على أنه أتى قبرها»; reading taken: given as an alternative explanation, no speaker named
+- 2026-12-23 · ledger · I8.139.04 — «رجع مكة من الحبشة مع إلى من رجع» is garbled; reading taken: "with those who returned"
+- 2026-12-23 · ledger · I8.139.12 — the print has «قبحهما الله», apparently for «صحبهما الله», and the speaker of «يعني من هذه الأمة» is not shown; reading taken: the first words left untranslated and not to be quoted, the gloss given with no speaker
+- 2026-12-23 · ledger · S11.33.05–06 — where the report of Qatādah and Muṣʿab ends on *Subul* 11:33; reading taken: only the marriages and Abū Lahab's demand given to them, the rest entered as the author's
+- 2026-12-23 · ledger · S11.33.11 — the report from ʿUrwah is a printed gap «[.....]»; reading taken: nothing taken from it
+- 2026-12-23 · ledger · S11.33.12 — «كريمتي» may be singular or dual; reading taken: "my noble daughter", with a note
+- 2026-12-23 · ledger · S11.33.13 — «قال أبو عمرو» on her beauty, possibly «أبو عمر» (the glossary ruling does not cover this place); reading taken: "Abū ʿAmr", as printed
+- 2026-12-23 · ledger · S11.34.08 — «منحهما الله» looks like a misprint; reading taken: left transliterated, not to be quoted
+- 2026-12-23 · ledger · S11.35.04 — whether «ولم تلد شيئا غيره» is from *al-ʿUyūn*, against the miscarriage reported above it; reading taken: entered within the *al-ʿUyūn* sentence, with a note
+- 2026-12-23 · ledger · S11.35.05 — «وقال ﷺ: ونزل في حفرته أبوه عثمان» reads as defective; reading taken: entered as printed, not to be quoted as a saying
+- 2026-12-23 · verify · S4.57.03 — whether «وقدم زيد حين سووا … بالبقيع» is still Usāmah speaking; reading taken: "in another" account, no speaker named; al-Baqīʿ given as her burial place
 - 2026-12-23 · verify · I7.357.06 — «والحديث المذكور من علامات النبوة» follows the report of advice but its reason is Abū Hurayrah's memory; reading taken: said of the spreading of the cloak
 - 2026-12-23 · fix · I 7:358 — al-Tirmidhī's «أنت كنت ألزمنا» is printed «عن عمر», while the like sentence below it is Ibn ʿUmar's; «عمر» may be a slip for «ابن عمر»; reading taken: only al-Baghawī's report from Ibn ʿUmar (I7.358.07), nothing attributed to ʿUmar
 - 2026-12-23 · fix · I 7:351 — ledger has no entry for Ibn Ḥajar's remark that the forty-four views are swollen by combining names («وجه تكثره … ولكن لا يوجد جميع ذلك منقولا»); reading taken: the note says so, citing 7:351
