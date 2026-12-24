@@ -98,7 +98,7 @@ He lived in Madīnah and was the last of the [[Banū Hāshim]] who had seen the 
 
 ## Disputes over the date of death
 
-Against the well-known date of 80,[^i4.37e] [[al-Wāqidī]] gave the year 90, at the age of ninety.[^i4.37f] Al-Madāʾinī gave 84 or 85, at the age of eighty, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers an error. Khalīfah gave 82, and 84 is also reported. Ibn al-Barqī and Muṣʿab gave 87, though one manuscript has 80 in its place. Ibn Ḥajar remarks that with the date of 87, al-Wāqidī's age of ninety can be correct, which would put his birth three years before the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i4.38c]
+Against the well-known date of 80,[^i4.37e] [[al-Wāqidī]] gave the year 90, at the age of ninety.[^i4.37f] Al-Madāʾinī gave 84 or 85, at the age of eighty, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers an error. Khalīfah gave 82, and 84 is also reported. Ibn al-Barqī and Muṣʿab gave 87,[^i4.38c] though one manuscript has 80 in its place.[^i4.38d] Ibn Ḥajar remarks that with the date of 87, al-Wāqidī's age of ninety can be correct, which would put his birth three years before the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i4.38c]
 
 ## References
 
@@ -140,6 +140,7 @@ Against the well-known date of 80,[^i4.37e] [[al-Wāqidī]] gave the year 90, at
 [^i4.38]: *al-Iṣābah*, no. 4609 (4:38), from Ibn Abī al-Dunyā and al-Kharāʾiṭī with a *ḥasan* chain to Muḥammad b. Sīrīn.
 [^i4.38b]: *al-Iṣābah*, no. 4609 (4:38), from al-Dāraquṭnī, al-Ṭabarī and al-Bayhaqī.
 [^i4.38c]: *al-Iṣābah*, no. 4609 (4:38).
+[^i4.38d]: *al-Iṣābah*, no. 4609 (4:38), n. 1 (taḥqīq).
 [^i4.149]: *al-Iṣābah*, 4:149, with a good chain.
 [^i4.158]: *al-Iṣābah*, 4:158, from al-Bayhaqī.
 [^b8.243]: *al-Bidāyah wa-l-Nihāyah*, 8:243–244.
