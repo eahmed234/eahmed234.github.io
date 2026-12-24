@@ -2830,3 +2830,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I2.56.10 — who added "120 years" is unclear (Ibn al-Barqī or Ibn Hishām); reading taken: both named as possible, no speaker to be named in the note
 - 2026-12-24 · rewrite · S5.104.06 / I3.52.07 — the *Dīwān* ties the "al-Miqdād's horsemen" line to ʿUyaynah's raid and *Subul* to the verses on Dhū Qarad; reading taken: the two are told as one episode
 - 2026-12-24 · verify · B10.421.03 — al-Wāqidī's "none of the Anṣār held back without pledging" sits beside his own list of seven who did not, which names Anṣārīs (Zayd b. Thābit, Muḥammad b. Maslamah); reading taken: the sentence is reported as al-Wāqidī's, with "as far as is known"
+
+## Banū Thaqīf
+- 2026-12-24 · ledger · M1795.05 — the editors of Muslim place the day of al-ʿAqabah at Minā, while *Subul* gives the same report in its chapter on the journey to al-Ṭāʾif; reading taken: the report is entered as it stands, which names neither al-Ṭāʾif nor Thaqīf, and the editors' view separately as taḥqīq
+- 2026-12-24 · fix · S 5:383 — ledger has no entry for the report «هذا قبر أبي رغال، وهو أبو ثقيف، وكان من ثمود», which differs from the Hawāzin descent (S 5:351); reading taken: the note gives both, the report as "It is also reported", unreconciled, no narrator named
