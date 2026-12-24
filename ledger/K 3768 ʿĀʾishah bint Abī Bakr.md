@@ -2,7 +2,7 @@
 
 - pages read: K 3662 (5:5), 3768–3775 (5:29–30), 3894–3896 (5:55–56), 4141–4146 (5:116–121), 6130 (8:31); M 2438–2447 (4:1889–1896), 2770 (4:2129–2139); K 2, 493, 5122 read and not ledgered here.
 - taḥqīq: Muslim editor's notes on nos. 2438 and 2770, where they bear on her.
-- feeds: ʿĀʾishah bint Abī Bakr
+- feeds: ʿĀʾishah bint Abī Bakr, Ḥādithat al-Ifk
 - skipped: isnāds beyond the reporter; the chapter headings printed after nos. 3775, 3896, 4146 and 6130; of no. 2770, the wording that only repeats al-Bukhārī no. 4141; the lexical notes of the editor.
 - unsettled: K4142.11, «مسلما» is unvowelled.
 
@@ -273,6 +273,14 @@ On hearing from a woman of the Anṣār that the Messenger of Allah ﷺ and Abū
 > والله لئن حلفت لا تصدقوني، ولئن قلت لا تعذروني، مثلي ومثلكم كيعقوب وبنيه
 ʿĀʾishah said: "By Allah, if I swear you will not believe me, and if I speak you will not excuse me. My likeness and yours is that of Yaʿqūb and his sons."
 
+### K4143.14 · matn · plain
+> قالت: وانصرف ولم يقل شيئا، فأنزل الله عذرها
+(Umm Rūmān:) he left without saying anything, and Allāh then sent down her excuse.
+
+### K4143.15 · matn · plain
+> قالت: بحمد الله لا بحمد أحد ولا بحمدك
+(ʿĀʾishah) said: "With praise to Allāh, not with praise to anyone, nor with praise to you."
+
 ### K4144.11 · matn · via
 > كانت تقرأ: إذ تلقونه بألسنتكم وتقول: الولق الكذب
 ʿĀʾishah used to recite "*idh taliqūnahu bi-alsinatikum*" and to say that *al-walq* is lying.
@@ -452,3 +460,11 @@ Muslim's editor quotes al-Qāḍī ʿIyāḍ: this affair took place in the camp
 ### M2770.10 · taḥqīq · khilāf
 > وقد ذكر موسى بن عقبة أن غزوة المريسيع كانت سنة أربع، وهي سنة الخندق … وقد ذكر الطبري عن الواقدي أن المريسيع كانت سنة خمس
 Al-Qāḍī ʿIyāḍ, as quoted there: Mūsā b. ʿUqbah said that al-Muraysīʿ was in year 4, the year of al-Khandaq; al-Ṭabarī reported from al-Wāqidī that it was in year 5.
+
+### M2770.11 · taḥqīq · khilāf
+> ذكر سعد بن معاذ، في هذا، وهم. والأشبه أنه غيره. ولهذا لم يذكره ابن إسحاق في السير. وإنما قال: إن المتكلم أولا وآخرا أسيد بن حضير
+Al-Qāḍī ʿIyāḍ, as quoted there, reports from one of his teachers that the mention of Saʿd b. Muʿādh here is an error, and that for this reason Ibn Isḥāq does not mention him, but says the speaker first and last was Usayd b. Ḥuḍayr.
+
+### M2770.12 · taḥqīq · verdict
+> فعلى هذا يستقيم فيه ذكر سعد بن معاذ، وهو الذي في الصحيحين
+Al-Qāḍī ʿIyāḍ: on this (al-Muraysīʿ being before al-Khandaq) the mention of Saʿd b. Muʿādh stands, and it is what is in the two Ṣaḥīḥs.
