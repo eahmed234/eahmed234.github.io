@@ -2,7 +2,7 @@
 
 - pages read: K 5:25 (nos. 3742, 3743).
 - taḥqīq: none used.
-- feeds: ʿAmmār b. Yāsir
+- feeds: ʿAmmār b. Yāsir, Abū al-Dardāʾ
 - skipped: isnāds; what concerns only Ibn Masʿūd, Ḥudhayfah and the reading of *Sūrat al-Layl*, not about this subject.
 - unsettled: none.
 
