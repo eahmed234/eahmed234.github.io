@@ -33,7 +33,7 @@ primary_source: "*al-Iṣābah*, 4:500–502 (no. 5801); *Subul al-Hudā*, 4:212
 
 ## Name and family
 
-He was ʿAmr b. Thābit b. Waqsh (also written Waqīsh, and said to be Uqaysh) b. Zughbah b. Zaʿūrāʾ b. ʿAbd al-Ashhal al-Anṣārī.[^i4.500][^s4.212] He is sometimes ascribed to his grandfather as ʿAmr b. Uqaysh, and was nicknamed Uṣayrim.[^i4.500] His mother was the daughter of [[Ḥusīl b. Jābir (al-Yamān)|al-Yamān]] and sister of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁.[^i4.500]
+He was ʿAmr b. Thābit b. Waqīsh (or, it is said, Uqaysh) b. Zughbah b. Zaʿūrāʾ b. ʿAbd al-Ashhal al-Anṣārī.[^i4.500] His grandfather's name is also given as Waqsh.[^s4.212] He is sometimes ascribed to his grandfather as ʿAmr b. Uqaysh, and was nicknamed Uṣayrim.[^i4.500] His mother was the daughter of [[Ḥusīl b. Jābir (al-Yamān)|al-Yamān]] and sister of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁.[^i4.500]
 
 ## Holding back from Islam
 
@@ -49,17 +49,17 @@ In another report he was carried wounded to his family, where Saʿd b. Muʿādh 
 
 ## Death and the Prophet's words
 
-He soon died in their hands. When he was mentioned to the Messenger of Allāh ﷺ, he said, "He is indeed of the people of Paradise."[^i4.501] Uḥud was fought in Shawwāl of the year 3.[^s4.242]
+He soon died in the hands of the men of his clan. When he was mentioned to the Messenger of Allāh ﷺ, he said, "He is indeed of the people of Paradise."[^i4.501] Uḥud was fought in Shawwāl of the year 3, by the agreement of the majority.[^s4.242]
 
 Abū Hurayrah used to say, "Tell me of a man who entered Paradise and never prayed a single prayer." When people did not know the answer and asked him who it was, he would name Uṣayrim of Banū ʿAbd al-Ashhal, ʿAmr b. Thābit.[^i4.501][^s4.213]
 
 ## The reports and their reconciliation
 
-[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades the chain of Abū Hurayrah's question, transmitted through [[Ibn Isḥāq]], as good (*ḥasan*), and likewise the chain of the report about the usury, which Abū Dāwūd, al-Ḥākim and others transmitted.[^i4.501] He reconciles the two accounts in this way: those who first told ʿAmr to keep away were Muslims who did not belong to Banū ʿAbd al-Ashhal, and those who found him on the battlefield carried him to some of his family.[^i4.501]
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades the chain of the report through [[Ibn Isḥāq]] as good (*ḥasan*), and likewise the chain of the report about the usury, which Abū Dāwūd, al-Ḥākim and others transmitted.[^i4.501] He reconciles the two accounts in this way: those who first told ʿAmr to keep away were Muslims who did not belong to Banū ʿAbd al-Ashhal, and after he was found on the battlefield he was carried to some of his family. The second report also identifies who asked him why he had fought.[^i4.501]
 
-Ibn Ḥajar also cites in ʿAmr's entry some reports that do not name their subject.[^i4.502] In one, a man covered in iron asked the Prophet ﷺ whether he should fight or accept Islam. He was told to accept Islam and then fight; he did so and was killed, and the Prophet ﷺ said, "He did little and was rewarded much."[^bukh2808][^i4.502] In another report the man was of Banū al-Nabīt, a clan of the [[al-Anṣār|Anṣār]]; he testified to Allāh and His Messenger and fought until he was killed.[^musl1900] In a further wording he asked whether it would be good for him to charge the enemy and fight until he was killed, though he had not prayed a single prayer, and the answer was yes.[^i4.502]
+Some reports that do not name their man are also cited in ʿAmr's biography. In one, a man covered in iron asked the Prophet ﷺ whether he should fight and accept Islam. He was told to accept Islam and then fight; he did so and was killed, and the Prophet ﷺ said, "He did little and was rewarded much."[^bukh2808][^i4.502] In another wording the man was of Banū al-Nabīt, a clan of the [[al-Anṣār|Anṣār]]; he testified to Allāh and His Messenger and fought until he was killed, and the Prophet ﷺ said that he had done little and been rewarded much.[^musl1900] In a further wording he asked whether it would be good for him to charge the enemy and fight until he was killed, though he had not prayed a prayer, and the answer was yes.[^i4.502]
 
-Ibn Ḥajar also finds two mistakes in Ibn Mandah's account of him: a miswriting in his lineage, where Ibn Mandah made Uṣayrim one of his forefathers, and the treatment of ʿAmr b. Thābit and ʿAmr b. Uqaysh as two different men.[^i4.501][^i4.502]
+In Ibn Ḥajar's judgement, Ibn Mandah's account of him contains two mistakes: a miswriting in his lineage, where Ibn Mandah made Uṣayrim one of his forefathers, and the treatment of ʿAmr b. Thābit and ʿAmr b. Uqaysh as two different men.[^i4.501][^i4.502]
 
 ## References
 
@@ -70,7 +70,7 @@ Ibn Ḥajar also finds two mistakes in Ibn Mandah's account of him: a miswriting
 
 [^i4.500]: *al-Iṣābah*, no. 5801 (4:500).
 [^i4.501]: *al-Iṣābah*, no. 5801 (4:501), from Ibn Isḥāq, Abū Dāwūd, al-Ḥākim and others.
-[^i4.502]: *al-Iṣābah*, no. 5801 (4:502).
+[^i4.502]: *al-Iṣābah*, no. 5801 (4:502), citing al-Bukhārī, Muslim and al-Nasāʾī.
 [^s3.199]: *Subul al-Hudā*, 3:199.
 [^s4.212]: *Subul al-Hudā*, 4:212, from Ibn Isḥāq, Abū Dāwūd and al-Ḥākim.
 [^s4.213]: *Subul al-Hudā*, 4:213.
