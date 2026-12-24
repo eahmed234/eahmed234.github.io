@@ -36,17 +36,17 @@ He was ʿAbdullāh b. Jubayr b. al-Nuʿmān b. Umayyah b. Imriʾ al-Qays, who is
 
 ## Al-ʿAqabah, brotherhood and Badr
 
-He was among those present at [[Bayʿat al-ʿAqabah al-Thāniyah|the pledge of al-ʿAqabah]].[^s3.218][^i4.31] In the [[al-Muʾākhāh|brotherhood]], the Prophet ﷺ paired him with al-Ḥuṣayn b. al-Ḥārith, the brother of ʿUbaydah.[^s3.366]
+He was among those present at [[Bayʿat al-ʿAqabah al-Thāniyah|the pledge of al-ʿAqabah]].[^s3.218][^i4.31] In the [[al-Muʾākhāh|brotherhood]], the Prophet ﷺ paired him with al-Ḥuṣayn b. al-Ḥārith, the brother of [[ʿUbaydah b. al-Ḥārith|ʿUbaydah]].[^s3.366]
 
 He fought at Badr.[^i4.31] According to [[Ibn Isḥāq]], it was he who captured Abū al-ʿĀṣ b. al-Rabīʿ that day; [[al-Wāqidī]] names Khirāsh b. al-Ṣimmah as the captor.[^i7.208]
 
 ## Uḥud
 
-The Prophet ﷺ put ʿAbdullāh in command of the archers, fifty men on foot,[^bukh3039] and he was marked out that day by white clothes.[^s4.190] The Prophet ﷺ told them: "If you see the birds snatching us, do not leave this place of yours until I send to you; and if you see that we have routed the people and trampled them, do not leave until I send to you."[^bukh3039] In another report he ordered them to drive the enemy's horsemen off, so that the Muslims would not be attacked from behind.[^s4.190]
+The Prophet ﷺ put ʿAbdullāh in command of the archers,[^bukh4043] fifty men on foot,[^bukh3039] and he was marked out that day by white clothes.[^s4.190] The Prophet ﷺ told them: "If you see the birds snatching us, do not leave this place of yours until I send to you; and if you see that we have routed the people and trampled them, do not leave until I send to you."[^bukh3039] In another report he ordered them to drive the enemy's horsemen off, so that the Muslims would not be attacked from behind.[^s4.190]
 
 The polytheists were routed, and ʿAbdullāh's companions said, "The spoils, O people, the spoils! Your companions have won; what are you waiting for?" He answered, "Have you forgotten what the Messenger of Allāh ﷺ said to you?" They insisted on taking their share, and when they reached the people their faces were turned and they came on in flight.[^bukh3039] Fewer than ten men remained with their commander.[^s4.195]
 
-[[Khālid b. al-Walīd]], seeing how few were left on the hill, wheeled round with the horsemen, followed by [[ʿIkrimah b. Abī Jahl]] (both later became Muslims), and they charged the remaining archers and killed them. ʿAbdullāh stood firm and fought until he was killed. His body was stripped and foully mutilated: spears had torn his belly from the navel to the flank and the groin, and his entrails had come out.[^s4.195]
+[[Khālid b. al-Walīd]], seeing how few were left on the hill, wheeled round with the horsemen, followed by [[ʿIkrimah b. Abī Jahl]] (both later became Muslims), and they charged the remaining archers and killed them. ʿAbdullāh stood firm and fought until he was killed. They stripped him and mutilated him most foully. The spears driven into his belly had torn it from the navel to the flank and the groin, and his entrails had come out.[^s4.195]
 
 Uḥud was fought in Shawwāl of 3 AH according to the majority; the view that it was in the year 4 is an isolated one.[^s4.242]
 
@@ -64,3 +64,4 @@ Uḥud was fought in Shawwāl of 3 AH according to the majority; the view that i
 [^s4.195]: *Subul al-Hudā*, 4:195.
 [^s4.242]: *Subul al-Hudā*, 4:242.
 [^bukh3039]: *Ṣaḥīḥ al-Bukhārī*, no. 3039.
+[^bukh4043]: *Ṣaḥīḥ al-Bukhārī*, no. 4043.
