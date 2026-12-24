@@ -30,7 +30,7 @@ notable_members:
 primary_event:
   - Expedition of Abū Salamah to Qaṭan
   - "[[Ghazwat al-Khandaq]]"
-  - Expedition of ʿUkkāshah b. Miḥṣan to Ghamr Marzūq
+  - "[[Sariyyat al-Ghamr|Expedition of ʿUkkāshah b. Miḥṣan to Ghamr Marzūq]]"
   - Delegation of Banū Asad
 primary_source: "[[Subul al-Hudā war-Rashād]] (4:364; 6:34–35, 77–78, 266–269)"
 ---
@@ -48,9 +48,9 @@ The Prophet ﷺ said that the tribes of Juhaynah, Muzaynah, Aslam and Ghifār we
 
 ## Expedition of Abū Salamah to Qaṭan
 
-At the beginning of Muḥarram, thirty-five months after the [[al-Hijrah ilā al-Madīnah|Hijrah]], a man of Ṭayyiʾ brought news to Madīnah that Ṭulayḥah and his brother Salamah, sons of Khuwaylid, were calling their people and followers to war on the Prophet ﷺ. Qays b. al-Ḥārith b. ʿUmayr tried to dissuade them: they had no blood-claim against the Muslims, their land was far from Yathrib, and they had no host like that of Quraysh. They did not listen to him.[^s6.34]
+A man of Ṭayyiʾ who came to Madīnah reported that Ṭulayḥah and his brother Salamah, sons of Khuwaylid, were calling their people and followers to war on the Prophet ﷺ. Qays b. al-Ḥārith b. ʿUmayr tried to dissuade them: they had no blood-claim against the Muslims, their land was far from Yathrib, and they had no host like that of Quraysh. They did not listen to him.[^s6.34]
 
-The Prophet ﷺ gave Abū Salamah ﵁ a banner and a hundred and fifty men, and ordered him to raid the land of Banū Asad before their forces gathered against him. Travelling night and day off the usual road, he outran the news and reached Dhū Qaṭan, where their host was assembled. The Muslims seized grazing herds and three slave herdsmen; those who escaped warned the others and made Abū Salamah's force out to be large, and the host scattered. Abū Salamah sent parties after the camels and sheep, and they returned safely with their booty, having met no one.[^s6.34]
+The Prophet ﷺ gave Abū Salamah ﵁ a banner and a hundred and fifty men, and ordered him to raid the land of Banū Asad before their forces gathered against him. The expedition is dated to the beginning of Muḥarram, thirty-five months after the [[al-Hijrah ilā al-Madīnah|Hijrah]]. Travelling night and day off the usual road, Abū Salamah outran the news and reached Dhū Qaṭan, where their host was assembled. The Muslims seized grazing herds and three slave herdsmen; those who escaped warned the others and made Abū Salamah's force out to be large, and the host scattered. Abū Salamah sent parties after the camels and sheep, and they returned safely with their booty, having met no one.[^s6.34]
 
 ## At al-Khandaq
 
@@ -58,34 +58,31 @@ Banū Asad b. Khuzaymah marched out with the confederates under Ṭulayḥah b. 
 
 ## Expedition to Ghamr Marzūq
 
-In Rabīʿ al-Awwal of the year 6 the Prophet ﷺ sent [[ʿUkkāshah b. Miḥṣan]] ﵁, himself of Asad, with forty men to Ghamr Marzūq. The people learned of their approach and fled to the upper parts of their land, and the Muslims found the settlement deserted. A captured lookout, promised his life, led them to grazing camels. The Bedouin there fled, ʿUkkāshah forbade pursuit, and the expedition brought two hundred camels to Madīnah without fighting.[^s6.77]
+In Rabīʿ al-Awwal of the year 6 the Prophet ﷺ sent [[ʿUkkāshah b. Miḥṣan]] ﵁, himself of Asad, with forty men [[Sariyyat al-Ghamr|to Ghamr Marzūq]]. The people learned of their approach and fled to the upper parts of their land, and the Muslims found the settlement deserted. A captured lookout, promised his life, led them to grazing camels. The Bedouin there fled, ʿUkkāshah forbade pursuit, and the expedition brought two hundred camels to Madīnah without fighting.[^s6.77]
 
 ## The delegation
 
-At the beginning of the year 9 ten men of Banū Asad b. Khuzaymah came to the Prophet ﷺ. Among them were Ḥaḍramī b. ʿĀmir, Ḍirār b. al-Azwar, Wābiṣah b. Maʿbad, Qatādah b. al-Qāʾif, Salamah b. Ḥubaysh, Ṭulayḥah b. Khuwaylid and Naqādah b. ʿAbdillāh b. Khalaf. They greeted him in the mosque, where he sat with his Companions, and their spokesman declared that they had borne witness that there is no god but Allāh and that Muḥammad is His servant and messenger. Ḥaḍramī said: "We came to you wearing the pitch-dark night as armour, in a year of drought, and you had not sent any expedition to us." Then there was revealed about them: "They count it a favour to you that they have accepted Islam" (al-Ḥujurāt 17).[^s6.266] In another report they said that they had accepted Islam without fighting him as other Arabs had, and the verse was then revealed.[^s6.266]
+At the beginning of the year 9 ten men of Banū Asad b. Khuzaymah came to the Prophet ﷺ. Among them were Ḥaḍramī b. ʿĀmir, Ḍirār b. al-Azwar, Wābiṣah b. Maʿbad, Qatādah b. al-Qāʾif, Salamah b. Ḥubaysh, Ṭulayḥah b. Khuwaylid and Naqādah b. ʿAbdillāh b. Khalaf. They greeted him in the mosque, where he sat with his Companions, and their spokesman declared that they had borne witness that there is no god but Allāh and that Muḥammad is His servant and messenger. Ḥaḍramī said: "We came to you wearing the pitch-dark night as armour, in a year of drought, and you had not sent any expedition to us." Then there was revealed about them: "They count it a favour to you that they have accepted Islam" (al-Ḥujurāt 17). In another report they said that they had accepted Islam without fighting him as other Arabs had, and the verse was then revealed.[^s6.266]
 
-With them were people of Banū al-Zinyah, that is, Banū Mālik b. Thaʿlabah b. Dūdān b. Asad. The Prophet ﷺ told them that they were Banū al-Rishdah.[^s6.266] The delegates asked him about taking omens from birds, soothsaying and casting pebbles, and he forbade all of these. They also asked about one practice that remained, and line-drawing (*al-khaṭṭ*) was named: one of the prophets had known it, and whoever matched his knowledge knew.[^s6.266]
+With them were people of Banū al-Zinyah, that is, Banū Mālik b. Thaʿlabah b. Dūdān b. Asad. The Prophet ﷺ told them that they were Banū al-Rishdah, and they said that they would not be like Banū Muḥawwalah, meaning Banū ʿAbdullāh b. Ghaṭafān. The delegates asked him about taking omens from birds, soothsaying and casting pebbles, and he forbade all of these. They also asked about one practice that remained, and line-drawing (*al-khaṭṭ*) was named: one of the prophets had known it, and whoever matched his knowledge knew.[^s6.266]
 
 The Prophet ﷺ also asked Naqādah for a she-camel good for milking and riding. Naqādah obtained one from a cousin of his, Sinān b. Ẓufayr. The Prophet ﷺ drank of her milk and gave his Companions to drink, and he prayed for blessing on the camel, on whoever had given her and, at Naqādah's request, on whoever had brought her.[^s6.266][^s6.267]
 
 ## Ṭulayḥah and the apostasy
 
-[[Sinān b. Abī Sinān al-Asadī|Sinān b. Abī Sinān]] ﵁, who is reported to have been over Banū Mālik, is said to have been the first to write to the Prophet ﷺ with the news of Ṭulayḥah.[^i3.156][^i3.157] According to Sayf b. ʿUmar, the Prophet ﷺ, even in his final illness, fought al-Aswad, Musaylimah, Ṭulayḥah and their followers by means of envoys. Ḍirār b. al-Azwar was sent by him to al-Aswad and Ṭulayḥah.[^s11.360]
+[[Sinān b. Abī Sinān al-Asadī|Sinān b. Abī Sinān]] ﵁, who is reported to have been over Banū Mālik, is said to have been the first to write to the Prophet ﷺ with the news of Ṭulayḥah.[^i3.156][^i3.157] The Prophet ﷺ, even in his final illness, fought al-Aswad, Musaylimah, Ṭulayḥah and their followers by means of envoys, and he sent Ḍirār b. al-Azwar to al-Aswad and Ṭulayḥah.[^s11.360]
 
-When the Prophet ﷺ died, Banū Asad, Ṭayyiʾ and many others rallied round Ṭulayḥah, who claimed prophethood.[^b9.437] Ṭulayḥah and his brother Salamah killed ʿUkkāshah and [[Thābit b. Aqram]] ﵄, whom [[Khālid b. al-Walīd]] ﵁ had sent ahead as scouts,[^b9.501] in the year 11 or, it is said, 12.[^b9.491] Khālid met Ṭulayḥah's side at Buzākhah and defeated them, and Ṭulayḥah fled to al-Shām.[^i3.440] He later returned to Islam[^i4.440] and was present with the Muslims at al-Qādisiyyah and Nihāwand.[^i3.440]
+When the Prophet ﷺ died, Banū Asad, Ṭayyiʾ and many others rallied round Ṭulayḥah, who claimed prophethood.[^b9.437] In [[Ḥurūb al-Riddah|the fighting against the apostates]] Ṭulayḥah and his brother Salamah killed ʿUkkāshah and [[Thābit b. Aqram]] ﵄, whom [[Khālid b. al-Walīd]] ﵁ had sent ahead as scouts,[^b9.501] in the year 11 or, it is said, 12.[^b9.491] Khālid met Ṭulayḥah's side at Buzākhah and defeated them, and Ṭulayḥah fled to al-Shām.[^i3.440] He later returned to Islam[^i4.440] and was present with the Muslims at al-Qādisiyyah and Nihāwand.[^i3.440]
+
+On Salamah b. Khuwaylid the reports differ: by one statement he did not accept Islam,[^s6.35] while in the report of Muḥammad b. Kaʿb he apostatised with Ṭulayḥah after the delegation.[^i3.440]
 
 ## Companions of Banū Asad
 
-- [[ʿUkkāshah b. Miḥṣan]] ﵁, an ally of Banū ʿAbd Shams, was among the first Muslims and was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i4.440] The Prophet ﷺ told him that he was one of the seventy thousand who will enter the Garden without reckoning.[^bukh5752]
-- His brother [[Abū Sinān b. Miḥṣan|Abū Sinān]] ﵁ was also present at Badr.[^i7.163] Sinān b. Abī Sinān, Abū Sinān's son, was there too.[^i3.156]
-- [[ʿAbdullāh b. Jaḥsh]] ﵁, an early emigrant, led the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]] and was killed at [[Ghazwat Uḥud|Uḥud]].[^i4.31][^i4.32]
-- His sister [[Zaynab bint Jaḥsh]] ﵂ was a wife of the Prophet ﷺ and a Mother of the Believers.[^i8.153]
-- Shujāʿ b. Wahb, the scout of the expedition to Ghamr Marzūq,[^s6.77] was of Banū Asad b. Khuzaymah.[^s6.77t]
-- [[Muḥraz b. Naḍlah]] ﵁ was killed in the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^s5.104]
+[[ʿUkkāshah b. Miḥṣan]] ﵁, an ally of Banū ʿAbd Shams, was among the first Muslims and was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i4.440] The Prophet ﷺ told him that he was one of the seventy thousand who will enter the Garden without reckoning.[^bukh5752] His brother [[Abū Sinān b. Miḥṣan|Abū Sinān]] ﵁ was also present at Badr,[^i7.163] as was Abū Sinān's son Sinān.[^i3.156]
 
-## Differences in the reports
+[[ʿAbdullāh b. Jaḥsh]] ﵁, one of the early Muslims, led the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]] and was killed at [[Ghazwat Uḥud|Uḥud]].[^i4.31][^i4.32] His sister [[Zaynab bint Jaḥsh]] ﵂ was a wife of the Prophet ﷺ and a Mother of the Believers.[^i8.153]
 
-Salamah b. Khuwaylid, according to [[al-Ṣāliḥī]], did not accept Islam.[^s6.35] In the report of Muḥammad b. Kaʿb, however, he apostatised together with Ṭulayḥah after the delegation.[^i3.440]
+Shujāʿ b. Wahb, the scout of the expedition to Ghamr Marzūq,[^s6.77] was of Banū Asad b. Khuzaymah.[^s6.77t] [[Muḥraz b. Naḍlah]] ﵁ was killed in the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^s5.104]
 
 ## References
 
@@ -108,7 +105,7 @@ Salamah b. Khuwaylid, according to [[al-Ṣāliḥī]], did not accept Islam.[^s
 [^s6.77t]: *Subul al-Hudā*, 6:77 n. 3 (taḥqīq).
 [^s6.266]: *Subul al-Hudā*, 6:266, from Ibn Saʿd and others.
 [^s6.267]: *Subul al-Hudā*, 6:267.
-[^s11.360]: *Subul al-Hudā*, 11:360.
+[^s11.360]: *Subul al-Hudā*, 11:360; the fighting by envoys from Sayf b. ʿUmar, from Ibn ʿAbbās.
 [^i3.156]: *al-Iṣābah*, no. 3513 (3:156).
 [^i3.157]: *al-Iṣābah*, no. 3513 (3:157).
 [^i3.440]: *al-Iṣābah*, no. 4309 (3:440); the account of the apostasy from Muḥammad b. Kaʿb.
