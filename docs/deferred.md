@@ -2741,3 +2741,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Zunnīrah al-Rūmiyyah
 - 2026-12-24 · ledger · I8.151.02 — al-Wāqidī's version of Ḥassān's report prints «عمرو» for the man tormenting the slave-girl and Zunnīrah, where Subul 2:361 has «عمر» for the slave-girl; reading taken: "ʿAmr" as printed, with the other transmission beside it
 - 2026-12-24 · ledger · I8.151.01 — the cross-reference prints «أم عيسى», apparently Umm ʿUbays (8:434); reading taken: the cross-reference not used
+
+## al-Ṣāliḥī
+- 2026-12-24 · rewrite · S 1:3–5 — the death year 942 AH, the laqab Shams al-Dīn and al-Shaʿrānī's account come from the editors' introduction, which is not in the source files (1:1–2 missing), and no page read gives them; reading taken: all left out of the note (the hub and «Subul al-Hudā war-Rashād» still give them)
