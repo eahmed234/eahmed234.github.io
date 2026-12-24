@@ -23,6 +23,7 @@ Ibn ʿAbbās recited "except the oppressed among the men, the women and the chil
 ### K977.01 · matn · plain
 > سمعت ابن عباس قيل له: أشهدت العيد مع النبي صلى الله عليه وآله وسلم؟ قال: نعم، ولولا مكاني من الصغر ما شهدته
 Ibn ʿAbbās was asked: "Did you attend the festival prayer with the Prophet ﷺ?" He said: "Yes; and but for my standing, young as I was, I would not have attended it."
+- note: «لولا مكاني من الصغر» can be read two ways (whether his youth, or a standing despite it, let him attend); a note says only that he attended while young.
 
 ### K1677.01 · matn · plain
 > عن ابن عباس رضي الله عنهما قال: «بعثني رسول الله صلى الله عليه وآله وسلم من جمع بليل»

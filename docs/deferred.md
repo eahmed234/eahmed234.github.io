@@ -1787,3 +1787,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.131.05 — «بداوية», and in S11.131.06 «الحوخة», «القتيبة», are garbled; reading taken: forelock for the first, the others not used
 - 2026-12-23 · ledger · K4665.05 — the closing words («برز يمشي القدمية … لوى ذنبه») are glossed only by the names meant; reading taken: rendered literally, a note does not interpret them
 - 2026-12-23 · ledger · B12.112.01 — «وأمهم زرعة بنت مسرح» may or may not cover al-ʿAbbās and ʿAlī; reading taken: Zurʿah is named as mother only of Muḥammad, al-Faḍl, ʿAbdullāh and Lubābah
+- 2026-12-23 · verify · K977.01 — «لولا مكاني من الصغر ما شهدته» can be read two ways; reading taken: the note says only that he attended the festival prayer while still young
