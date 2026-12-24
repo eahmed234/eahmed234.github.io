@@ -2522,3 +2522,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · fix · S 1:385 — ledger has no entry for «حتى أعرفك حديثك اليوم», the end of the Prophet's ﷺ words begun in S1.384.08; reading taken: "until he made him recognise what he was saying that day"
 ## Ibn Saʿd
 - 2026-12-24 · ledger · S1.083.06 — «(د)» in the list of those who narrated from Ibn Saʿd is a siglum the page does not expand; reading taken: recorded as «(د)», no name given
+- 2026-12-24 · ledger · B14.208.02 — «وأبو مسلم مستملي يزيد بن هارون ويحيى بن معين» may make Abū Muslim the *mustamlī* of both, or list Yaḥyā b. Maʿīn as another of those summoned; reading taken: Yaḥyā b. Maʿīn as another of the group
