@@ -2002,3 +2002,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-23 · ledger · I2.200.07 — it is not certain whether «قال ذلك الحكم بن عيينة» also covers the sentence before it; reading taken: attributed for the deputyship and the Khawārij sentence only
 - 2026-12-23 · ledger · I2.200.08 — «وروى عن سعيد بن المسيب» names no narrator; reading taken: passive, "it is narrated"
+- 2026-12-23 · ledger · B11.251.02 — *al-Bidāyah* 11:251 has the Prophet ﷺ staying «شهرا» (a month) with Abū Ayyūb, *Subul* 3:275 seven months; reading taken: each as printed, *Subul* to lead
+- 2026-12-23 · ledger · S3.274.03 — «كان عبد أبي أيوب» looks like a misprint for «عند»; reading taken: "was with Abū Ayyūb", kept as "it is said" and *gharīb*
