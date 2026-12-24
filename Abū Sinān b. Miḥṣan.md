@@ -28,11 +28,11 @@ primary_source: "*al-Iṣābah*, no. 10062 (7:163); *Subul al-Hudā*, 4:121, 5:1
 # Abū Sinān b. Miḥṣan (أبو سنان بن محصن) ﵁
 *Brother of ʿUkkāshah, present at Badr*
 
-**Abū Sinān b. Miḥṣan al-Asadī** ﵁ was a Companion, the brother of [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] ﵁.[^i7.163][^i6.491] He was among those present at [[Ghazwat Badr al-Kubrā|Badr]] and died while the Prophet ﷺ was besieging [[Banū Qurayẓah]].[^i7.163][^s5.15]
+**Abū Sinān b. Miḥṣan al-Asadī** ﵁ was a Companion, the brother of [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] ﵁.[^i7.163][^i3.156] He was among those present at [[Ghazwat Badr al-Kubrā|Badr]] and died while the Prophet ﷺ was besieging [[Banū Qurayẓah]].[^i7.163][^s5.15]
 
 ## Name and family
 
-He is known by his kunyah, and his name is given as Wahb b. Miḥṣan.[^s4.121][^i6.491] Besides ʿUkkāshah, Umm Qays is named as his sibling.[^i7.162] His son [[Sinān b. Abī Sinān al-Asadī|Sinān]] was also present at Badr.[^i3.156]
+His name is given as Wahb b. Miḥṣan.[^s4.121] He was also the brother of Umm Qays.[^i7.162] His son [[Sinān b. Abī Sinān al-Asadī|Sinān]] was also present at Badr.[^i3.156]
 
 ## Badr and death
 
@@ -42,7 +42,7 @@ Abū Sinān was present at Badr.[^i7.163][^s4.121] He had been fighting alongsid
 
 The first man to give the pledge under the tree ([[Bayʿat al-Riḍwān]]) is named in several reports as Abū Sinān al-Asadī.[^s5.50] al-Shaʿbī calls him Abū Sinān b. Wahb, and it is said that this was a different man from Abū Sinān b. Miḥṣan, since Ibn Miḥṣan died during the siege of Banū Qurayẓah, before the pledge.[^i7.162] [[al-Wāqidī]] claimed that the one who pledged first was Abū Sinān's son Sinān.[^i7.162]
 
-[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that Abū Sinān is also not the same man as Abū Sufyān b. Miḥṣan, who attended the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^i7.163] An Abū Sinān al-Asadī is also recorded as Wahb b. ʿAbdillāh b. Miḥṣan; it is said too that the name was ʿAbdullāh b. Wahb, or Wahb b. Miḥṣan, and Muslim was certain of the first form.[^i6.491]
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that Abū Sinān b. Miḥṣan is not the same man as Abū Sinān b. Wahb, nor as Abū Sufyān b. Miḥṣan, who attended the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^i7.163] An Abū Sinān al-Asadī is also recorded as Wahb b. ʿAbdillāh b. Miḥṣan; it is said too that the name was ʿAbdullāh b. Wahb, or Wahb b. Miḥṣan.[^i6.491]
 
 ## References
 

@@ -2025,3 +2025,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S4.121.01 — the Badr list says Wahb b. Miḥṣan, brother of ʿUkkāshah, is other than «أبي سنان بن محصن» of the kunyahs, who is not listed there (perhaps «بن وهب» is meant); reading taken: the clause is left out, Wahb b. Miḥṣan given as the name
 - 2026-12-23 · ledger · I6.491.01 — it is not said which Abū Sinān the entry no. 9188 (Wahb b. ʿAbdillāh b. Miḥṣan) is; reading taken: reported as "an Abū Sinān al-Asadī"
 - 2026-12-23 · ledger · I7.163.04 — «وأن كلام الواقدي يخالف ذلك» does not say what al-Wāqidī contradicts; reading taken: left out
+- 2026-12-23 · verify · I6.491.01 — «وبالأول جزم مسلم» may mean the heading name (Wahb b. ʿAbdillāh) or the first alternative (ʿAbdullāh b. Wahb); reading taken: Muslim's assertion is left out
+- 2026-12-23 · verify · S 4:121 — the line above S4.121.01, «وهب بن محصن هو ابن عبد الله», may identify Wahb b. Miḥṣan with Wahb b. ʿAbdillāh; reading taken: not used, the two left unjoined
