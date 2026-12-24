@@ -2570,3 +2570,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.135.04 — not marked whether «وهذه القصة ذكرها أبو إسحاق» is still Abū ʿUmar's; reading taken: his words end at «إلى المدينة», no speaker named for the rest.
 - 2026-12-24 · ledger · I6.136.01 — «أبو إسحاق», apparently a slip for Ibn Isḥāq; reading taken: Abū Isḥāq, as printed.
 - 2026-12-24 · ledger · I6.136.18 — «الأبيات الدالية التي تقدمت» is taken to point to the *rajaz* of entry 8124 but the page does not quote them again; reading taken: "the verses rhyming in *dāl*", not identified in the entry itself.
+## Ibn Saʿd
+- 2026-12-24 · ledger · S1.083.06 — «(د)» in the list of those who narrated from Ibn Saʿd is a siglum the page does not expand; reading taken: recorded as «(د)», no name given
+- 2026-12-24 · ledger · B14.208.02 — «وأبو مسلم مستملي يزيد بن هارون ويحيى بن معين» may make Abū Muslim the *mustamlī* of both, or list Yaḥyā b. Maʿīn as another of those summoned; reading taken: Yaḥyā b. Maʿīn as another of the group
+- 2026-12-24 · verify · M 1775, editor's note (taḥqīq) — the editor says the white and grey mule are one, that no other mule of the Prophet ﷺ is known and that it is the one called Duldul, against *Subul* 5:349, which holds Duldul to be al-Muqawqis's gift and the mule of Ḥunayn Farwah's; reading taken: the note gives *Subul* and the matn of Muslim, then the editor's view as something also said, cited as taḥqīq
+- 2026-12-24 · fix · M 1775, editor's note (taḥqīq) — ledger has no entry for «لا يعرف له صلى الله عليه وآله وسلم بغلة سواها، وهي التي يقال لها: دلدل»; reading taken: "no mule of his is known besides this white one, and … it is the one called Duldul"
+- 2026-12-24 · fix · S 11:229 — ledger has no entry for «ويحتمل أنه أراد بعدم الزواج الدخول»; reading taken: the denial may mean only that the marriage was not consummated, otherwise the many routes stand against it
