@@ -43,7 +43,7 @@ His name was al-Faḍl both in the Jāhiliyyah and in Islam.[^s11.116] He was th
 
 Al-Faḍl and ʿAbd al-Muṭṭalib b. Rabīʿah were sent by al-ʿAbbās and [[Rabīʿah b. al-Ḥārith]] to ask the Prophet ﷺ to put them in charge of some of the *ṣadaqāt* (alms). The two young men told him that they had reached the age of marriage. He answered that the *ṣadaqah* was not fitting for the family of Muḥammad, as it was only the impurities of people. He then told Maḥmiyah to marry his daughter to al-Faḍl, which Maḥmiyah did, and ordered that the dower be paid for the two young men from the *khums* (the fifth of the spoils).[^musl1072] Al-Faḍl's wife has been named as Ṣafiyyah bint Maḥmiyah b. Jazʾ al-Zubaydī.[^i5.287]
 
-His son was Muḥammad, from whom he took a kunyah. He left no descendants except a daughter, Umm Kulthūm, who was married to [[Abū Mūsā al-Ashʿarī]] ﵁.[^s11.116] Abū Burdah once visited Abū Mūsā while he was in her house.[^musl2992]
+His son was Muḥammad, from whom he took a kunyah. He left no descendants except a daughter, Umm Kulthūm, who was married to [[Abū Mūsā al-Ashʿarī]] ﵁.[^s11.116] Abū Burdah came in to Abū Mūsā while he was in the house of al-Faḍl's daughter.[^musl2992]
 
 ## Campaigns
 
@@ -53,15 +53,15 @@ Al-Faḍl campaigned with the Prophet ﷺ at [[Fatḥ Makkah|the conquest of Mak
 
 [[Usāmah b. Zayd]] ﵄ rode behind the Prophet ﷺ from [[ʿArafāt|ʿArafah]] to al-Muzdalifah, and al-Faḍl from al-Muzdalifah to [[Minā]].[^bukh1544] He was a handsome man, fair and with fine hair.[^musl1218][^bukh6228] On the way the Prophet ﷺ ordered him to pick up seven pebbles for the stoning.[^s8.473] When women in howdahs went past, al-Faḍl began to look at them, and the Prophet ﷺ put his hand on his face to turn it away.[^musl1218]
 
-On the Day of Sacrifice a woman of Khathʿam came to ask the Prophet ﷺ whether she could perform the ḥajj for her aged father, who could not stay on a mount. Al-Faḍl began to look at her and she at him, and the Prophet ﷺ reached back, took al-Faḍl's chin and turned his face from her. He answered the woman that she could.[^bukh1513][^bukh6228] One of al-Faḍl's own reports of the pilgrimage, on his face being screened from her, has the words: "I saw a young man and a young woman, and I did not feel they were safe from Satan."[^i5.287]
+On the Day of Sacrifice a woman of Khathʿam came to ask the Prophet ﷺ whether she could perform the ḥajj for her aged father, who could not stay on a mount. Al-Faḍl began to look at her and she at him, and the Prophet ﷺ reached back, took al-Faḍl's chin and turned his face from her. He answered the woman that she could.[^bukh1513][^bukh6228] Al-ʿAbbās said to the Prophet ﷺ, "You have twisted your cousin's neck," and he answered, "I saw a young man and a young woman, and I did not feel they were safe from Satan."[^s8.474]
 
 Al-Faḍl reported that the Prophet ﷺ continued to recite the *talbiyah* until he reached the *jamrah*.[^bukh1670] A report of Umm Jundab, in Abū Dāwūd and others, has al-Faḍl shading the Prophet ﷺ as he rode; it is judged *gharīb* (singular) and at odds with the sound narrations.[^s8.474]
 
 ## The Prophet's ﷺ last illness and burial
 
-When the Prophet ﷺ fell ill, he went out to be nursed in [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah's]] ﵂ house with one hand on al-Faḍl and the other on a second man, whom [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] identified as [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^musl418] Al-Faḍl related that the Prophet ﷺ later asked him to bind his head so that he might go out to the mosque. He bound it, and the Prophet ﷺ went out supported between two men until he reached the pulpit, and had al-Faḍl call the people together. He invited anyone with a claim against him to take it; when a man said that he was owed three dirhams, the Prophet ﷺ told al-Faḍl to give them to him.[^s12.242]
+When the Prophet ﷺ fell ill, he went out to be nursed in [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah's]] ﵂ house with one hand on al-Faḍl and the other on a second man, whom [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] identified as [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^musl418] Al-Faḍl related that the Prophet ﷺ asked him to bind his head so that he might go out to the mosque. He bound it, and the Prophet ﷺ went out supported between two men until he reached the pulpit, and had al-Faḍl call the people together. He invited anyone with a claim against him to take it; when a man said that he was owed three dirhams, the Prophet ﷺ told al-Faḍl to give them to him.[^s12.242]
 
-When the Prophet ﷺ died, al-Faḍl was present at the washing.[^i5.287] He held the Prophet ﷺ to his chest while ʿAlī washed him.[^s12.323] According to another report, he and Usāmah handed the water from behind a screen, both blindfolded.[^s12.322] He was one of four who took charge of the burial, with ʿAlī, al-ʿAbbās and Ṣāliḥ, the Prophet's ﷺ freedman.[^s12.336] Ibn ʿAbbās named those who went down into the grave as ʿAlī, al-Faḍl, [[Qutham b. al-ʿAbbās|Qutham]], [[Shuqrān]] and [[Aws b. Khawlī]].[^s12.336]
+When the Prophet ﷺ died, al-Faḍl was present at the washing.[^i5.287] He held the Prophet ﷺ to his chest while ʿAlī washed him.[^s12.323] According to another report, whose chain has some weakness, he and Usāmah handed the water from behind a screen, both blindfolded.[^s12.322] He was one of four who took charge of the burial, with ʿAlī, al-ʿAbbās and Ṣāliḥ, the Prophet's ﷺ freedman.[^s12.336] Ibn ʿAbbās named those who went down into the grave as ʿAlī, al-Faḍl, [[Qutham b. al-ʿAbbās|Qutham]], [[Shuqrān]] and [[Aws b. Khawlī]].[^s12.336]
 
 ## Narration
 
