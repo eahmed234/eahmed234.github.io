@@ -462,6 +462,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · rewrite · I3.88.07 — «وقيل سنة اثنتين» is printed with no tens; reading taken: given as printed, "the year two", not read as 52
 - 2026-12-15 · rewrite · I3.88.02 — the feminine pronoun in «أخرجها البخاري ومسلم» is unresolved; reading taken: the Ṣaḥīḥayn clause is left out of the note
 - 2026-12-15 · rewrite · I3.87.10–11 — where ʿUrwah and Ibn Isḥāq's report ends is unclear; reading taken: only the Badr share is attributed to them
+- 2026-12-24 · ledger · K3862.03 — the sentence is printed ending at «لكان», and «أحدا» is unvowelled; reading taken: "if anyone were to collapse …, it would be so", as K3867.02 reads "anyone"
 
 ## Abū ʿUbaydah b. al-Jarrāḥ
 
