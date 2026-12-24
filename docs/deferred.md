@@ -1764,3 +1764,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.106.01 — his wife, the mother of Bishr, is printed «خليسة» in her entry (8:106) and «خليدة» at 8:364; reading taken: each as printed (Khulaysah at 8:106, Khulaydah at 8:364); a note gives Khulaydah only with the 8:364 citation and can note both
 - 2026-12-23 · ledger · S12.053.01 — the sentence on al-Barāʾ's death has no verb; reading taken: he died before the Prophet's ﷺ arrival
 - 2026-12-23 · ledger · S12.160.01 — a report has the Prophet ﷺ visiting al-Barāʾ in illness, against the reports that al-Barāʾ died before he arrived; the editors give al-Haythamī's verdict that a narrator is weak; reading taken: the note leaves the report out or gives it only as al-Ṭabarānī's, with that verdict
+
+## ʿAbdullāh b. ʿAbbās
+
+- 2026-12-23 · ledger · I4.125.02 — the chain prints «يسر بن سعيد»; reading taken: as printed (Yusr b. Saʿīd)
+- 2026-12-23 · ledger · I4.125.03 — the chain prints «زكريا بن عامر- هو الشعبي»; reading taken: a note names only al-Shaʿbī
+- 2026-12-23 · ledger · I4.126.04 — ʿAlī's saying prints «إلى الغيث» (rain), where the sense suggests another word; reading taken: rendered as printed
+- 2026-12-23 · ledger · I4.127.11 — «في العضل» may stand for «المعضل»; reading taken: left as al-ʿaḍl, a note does not explain it
+- 2026-12-23 · ledger · I4.130.04 — the speaker of «مات رباني هذه الأمة» is not named in the text (manuscript A: Ibn al-Ḥanafiyyah); reading taken: no speaker named
+- 2026-12-23 · ledger · I4.130.05 — the print has «نصلي عليه ابن الحنفية»; reading taken: Ibn al-Ḥanafiyyah prayed over him
+- 2026-12-23 · ledger · I4.131.03 — «واتفقوا» on death at al-Ṭāʾif in 68, on the same page as views of 65 and 67; reading taken: 68 is given as the sound view of the majority, with the other years, and no agreement on the year is claimed
