@@ -3009,3 +3009,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.183.71 — the page prints «السبحة», 4:191 «السبخة» (salt ground); reading taken: "al-Sabḥah", as printed on 4:183
 - 2026-12-24 · verify · S4.189.41, K4072 — supersedes the reading on the first line above: a note may not narrate what its sources lack, and the hub line asserted the identity; reading taken: the sentence on the accounts not naming the hill is removed, the ʿAynayn section states only what the pages say of ʿAynayn, and the hub line no longer says "Mount ʿAynayn" (the piped link in `Jabal Uḥud.md` is left as navigation to that section)
 - 2026-12-24 · fix · S4.183.71, K4072.61 — supersedes the two ʿAynayn lines above: with no page identifying ʿAynayn with the archers' hill, a ʿAynayn section in this note implies it; reading taken: the section is removed, and the piped link "ʿAynayn" in `Jabal Uḥud.md` now needs removing by that note's own audit
+
+## Dhū al-Ḥulayfah
+- 2026-12-24 · verify · S8.451.18 — «دون الروسة عن يمين الطريق» looks like K 487's «دون الرويثة، عن يمين الطريق», said of another tree; K 484 has no such phrase; reading taken: the note gives the tree only as at the spot of the mosque (K 484)

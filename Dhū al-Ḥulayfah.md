@@ -21,7 +21,7 @@ key_landmarks:
   - "The mosque of Dhū al-Ḥulayfah"
   - "The acacia tree (samurah)"
   - "Al-Muʿarras, the Prophet's ﷺ night halting-place"
-primary_source: "*Subul al-Hudā*, 5:33–34, 5:189–190, 8:79, 8:451–455"
+primary_source: "*Subul al-Hudā*, 5:33–34, 5:61, 5:189–190, 8:79, 8:450–458, 8:485"
 ---
 
 # Dhū al-Ḥulayfah (ذو الحليفة)
@@ -33,7 +33,7 @@ Dhū al-Ḥulayfah, also called al-Shajarah ("the tree"), is a place near [[al-M
 
 Dhū al-Ḥulayfah lies six miles from Madīnah. A man could pray the afternoon prayer (ʿAṣr) with the Prophet ﷺ and reach it before sunset.[^s8.79] It is part of Wādī al-ʿAqīq.[^s8.451] Towards [[Makkah al-Mukarramah|Makkah]], in front of it, rises the high ground called al-Baydāʾ.[^s5.198]
 
-A mosque stood there, and the Prophet ﷺ used to alight under an acacia (*samurah*) at the spot of the mosque.[^bukh484] The tree was below al-Rawsah, on the right of the road.[^s8.451] His night halting-place (*al-muʿarras*) was lower than the mosque in the bottom of the valley, between it and the qiblah.[^musl1346] It was not at the mosque built of stones, nor on the mound on which that mosque stood.[^bukh484]
+A mosque stood there, and the Prophet ﷺ used to alight under an acacia (*samurah*) at the spot of the mosque.[^bukh484] His night halting-place (*al-muʿarras*) was lower than the mosque in the bottom of the valley, between it and the qiblah.[^musl1346] It was not at the mosque built of stones, nor on the mound on which that mosque stood.[^bukh484]
 
 ## Merits and rulings
 
@@ -49,7 +49,7 @@ The Prophet ﷺ used to leave Madīnah by the road of al-Shajarah and return by 
 
 ## On the way to al-Ḥudaybiyah
 
-Before the [[Ṣulḥ al-Ḥudaybiyah|expedition of al-Ḥudaybiyah]], Nājiyah b. Jundub al-Aslamī took the sacrificial camels ahead to Dhū al-Ḥulayfah.[^s5.33] The Prophet ﷺ set out on a Monday, at the new moon of Dhū al-Qaʿdah, halted there and prayed the noon prayer (Ẓuhr). The sacrificial camels numbered seventy. He marked some of them and ordered Nājiyah to mark the rest and hang a sandal on each, and the Muslims marked and garlanded their own. He sent Busr b. Sufyān out as his scout. He then prayed two rakʿahs, mounted at the door of the mosque and, when his mount rose facing the qiblah, entered iḥrām for ʿumrah, so that people would know he had come only to visit the House and would be safe from war from him.[^s5.34] Most of his Companions, and [[Umm Salamah]] ﵂, entered iḥrām when he did; some waited until al-Juḥfah.[^s5.34]
+Before the [[Ṣulḥ al-Ḥudaybiyah|expedition of al-Ḥudaybiyah]], Nājiyah b. Jundub al-Aslamī took the sacrificial camels ahead to Dhū al-Ḥulayfah.[^s5.33] The Prophet ﷺ set out on a Monday, at the new moon of Dhū al-Qaʿdah, halted there and prayed the noon prayer (Ẓuhr). The sacrificial camels numbered seventy. He marked some of them and ordered Nājiyah to mark the rest and hang a sandal on each, and the Muslims marked and garlanded their own. He sent [[Bisr b. Sufyān al-Khuzāʿī|Busr b. Sufyān]] out as his scout. He then prayed two rakʿahs, mounted at the door of the mosque and, when his mount rose facing the qiblah, entered iḥrām for ʿumrah, so that people would know he had come only to visit the House and would be safe from war from him. Most of his Companions, and [[Umm Salamah]] ﵂, entered iḥrām when he did; some waited until al-Juḥfah.[^s5.34]
 
 ## Abū Baṣīr
 
@@ -57,7 +57,7 @@ After the treaty, the Prophet ﷺ handed [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū
 
 ## ʿUmrat al-Qaḍāʾ
 
-On [[ʿUmrat al-Qaḍāʾ]], in Dhū al-Qaʿdah of the year 7,[^s5.189] the Prophet ﷺ sent the horses ahead when he reached Dhū al-Ḥulayfah, and put [[Bashīr b. Saʿd]] ﵁ in charge of the weapons.[^s5.190] He entered iḥrām at the door of the mosque, because he took the road of al-Farʿ; otherwise he would have begun the *talbiyah* at al-Baydāʾ.[^s5.190]
+On [[ʿUmrat al-Qaḍāʾ]], in Dhū al-Qaʿdah of the year 7,[^s5.189] the Prophet ﷺ sent the horses ahead when he reached Dhū al-Ḥulayfah, and put [[Bashīr b. Saʿd]] ﵁ in charge of the weapons. He entered iḥrām at the door of the mosque, because he took the road of al-Farʿ; otherwise he would have begun the *talbiyah* at al-Baydāʾ.[^s5.190]
 
 ## The Farewell Pilgrimage
 
@@ -67,17 +67,17 @@ The Prophet ﷺ prayed four rakʿahs of Ẓuhr at Madīnah and left after it, wi
 
 After the dawn prayer (Ṣubḥ) the Prophet ﷺ prepared for iḥrām: he bathed a second time and washed his head, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ perfumed him.[^s8.452] After praying Ẓuhr he called for his she-camel, marked it on the right side of its hump, wiped away the blood and garlanded it with two sandals. He then mounted his riding-camel.[^musl1243] Nājiyah b. Jundub al-Aslamī was in charge of the sacrificial animals.[^s8.452]
 
-On his way back to Madīnah he spent the night at Dhū al-Ḥulayfah until morning and prayed in the bottom of the valley.[^s8.485]
+On his way back to Madīnah he spent the night at Dhū al-Ḥulayfah until morning and prayed in the bottom of the valley. When he halted at al-Muʿarras he forbade them to come to their wives by night; two men did so, and each found what he disliked.[^s8.485]
 
 ## Disputes: where he began the talbiyah
 
 The reports differ on the spot at which the Prophet ﷺ raised the *talbiyah* (*ihlāl*) for his ḥajj:
 
 * **At the mosque.** [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ denied that it was at al-Baydāʾ and said that the Prophet ﷺ began it only from beside the mosque of Dhū al-Ḥulayfah.[^bukh1541][^musl1186] In another wording he said it was from beside the tree, when his camel stood up with him.[^s8.454]
-* **When his mount stood upright with him.** [[Anas b. Mālik|Anas]] ﵁ reported that he stayed the night until morning and began it when his camel stood up with him.[^bukh1546] Jābir ﵁ reported the same.[^s8.454]
+* **When his mount stood upright with him.** [[Anas b. Mālik|Anas]] ﵁ reported that he stayed the night until morning and began it when his camel stood up with him.[^bukh1546] Jābir ﵁ reported the same, and Ibn ʿUmar said that he did not see him begin it until his mount rose with him.[^s8.454]
 * **At al-Baydāʾ.** [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ reported that he began it when his camel stood upright with him on al-Baydāʾ.[^musl1243]
 
-A report from Abū Dāwūd al-Māzinī ﵁ combines these: the Prophet ﷺ prayed four rakʿahs in the mosque and raised the *talbiyah* there, again when he mounted, and again on al-Baydāʾ, and each group reported what it had heard.[^s8.454] Its chain contains an unknown narrator and others not identified.[^s8.454t] [[Ibn Kathīr]] preferred the report that he began when his mount stood upright with him, and held that the routes show, with certainty or strong probability, that he entered iḥrām after the prayer and after his mount had begun to move.[^s8.455] All of this took place after the Ẓuhr prayer, contrary to Ibn Ḥazm and the author of *al-Iṭṭilāʿ*.[^s8.458]
+A report from Abū Dāwūd al-Māzinī ﵁ combines these: the Prophet ﷺ prayed four rakʿahs in the mosque and raised the *talbiyah* there, again when he mounted, and again on al-Baydāʾ, and each group reported what it had heard.[^s8.454] Its chain contains an unknown narrator and others not identified.[^s8.454t] [[Ibn Kathīr]] preferred the report that he began when his mount stood upright with him, and held that the routes show, with certainty or strong probability, that he entered iḥrām after the prayer and after his mount had begun to move. He also held the report in the *Ṣaḥīḥ* from Ibn ʿAbbās, that he began when his mount stood upright with him, to be sounder than the one through Khuṣayf from Saʿīd b. Jubayr, which al-Ṭaḥāwī, among others, took as reconciling the views.[^s8.455] A further account has him raise the *talbiyah* at his place of prayer, again when he mounted his she-camel and again when it rose with him on al-Baydāʾ, all of it after the Ẓuhr prayer, contrary to Ibn Ḥazm and the author of *al-Iṭṭilāʿ*.[^s8.458]
 
 Ibn al-Qayyim held that no report says the Prophet ﷺ prayed two rakʿahs for iḥrām. Against this stands Ibn ʿUmar's report in the two *Ṣaḥīḥ*s that he used to pray two rakʿahs at Dhū al-Ḥulayfah and then begin the *talbiyah* when his she-camel stood upright at its mosque.[^s8.453]
 
