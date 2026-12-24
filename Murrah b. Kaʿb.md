@@ -28,25 +28,25 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 277–278)"
 Murrah b. [[Kaʿb b. Luʾayy|Kaʿb]] b. [[Luʾayy b. Ghālib|Luʾayy]] b. [[Ghālib b. Fihr|Ghālib]] b. [[Fihr b. Mālik|Fihr]] was an ancestor of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ through his son [[Kilāb b. Murrah|Kilāb]].[^bukh3850] The lineage of the Prophet's ﷺ mother, [[Āminah bint Wahb]], also goes back to Kilāb b. Murrah,[^s1.239] and the line of [[Ṭalḥah b. ʿUbaydillāh]] ﵁ meets that of the Prophet ﷺ at Murrah.[^s11.308]
 
 ## Family
-His kunyah was Abū Yaqaẓah. His mother was Makhshiyyah, or according to another report Waḥshiyyah, daughter of Shaybān b. Muḥārib b. Fihr.[^s1.277][^s1.278] He was one of three sons of Kaʿb, the others being Huṣayṣ and ʿAdī.[^s1.279]
+His kunyah was Abū Yaqaẓah. His mother was Makhshiyyah, or, as it is also said, Waḥshiyyah, daughter of Shaybān b. Muḥārib b. Fihr.[^s1.277][^s1.278] He was one of three sons of Kaʿb, the others being Huṣayṣ and ʿAdī.[^s1.279]
 
 Murrah had three children. The first was Kilāb. The second, from whose line came the clan of [[Abū Bakr al-Ṣiddīq]] ﵁ and of Ṭalḥah ﵁, one of the Ten, is named Tamīm.[^s1.278] The lineages of Abū Bakr ﵁ and Ṭalḥah ﵁, however, run through Taym b. Murrah.[^i4.144][^s11.308] The third was Yaqaẓah, from whom Murrah took his kunyah and from whom [[Banū Makhzūm]] descend. Al-Bāriqah was the mother of two of the sons.[^s1.278]
 
 Kilāb's mother was Hind, or as it is said Nuʿm, bint Surayr b. Thaʿlabah; al-Balādhurī considered Hind the better established.[^s1.277] She is also named as Daʿd bint Shurayd b. Thaʿlabah b. al-Ḥārith al-Kindī, of Kindah, while according to another view Daʿd was the mother of Kilāb's mother Hind.[^s6.403]
 
 ## The well and his descendants
-Before [[Quṣayy b. Kilāb|Quṣayy]], [[Quraysh]] drank from several sources, among them a well that Murrah dug on the side of [[Makkah al-Mukarramah|Makkah]] towards [[ʿArafāt|ʿArafah]].[^s1.275]
+Before [[Quṣayy b. Kilāb|Quṣayy]], [[Quraysh]] drank from several sources, among them a well that Murrah dug on the side towards [[ʿArafāt|ʿArafah]].[^s1.275]
 
-When the verse "And warn your nearest kin" came down, the Prophet ﷺ called Quraysh together and addressed them both generally and particularly; among those he called were his descendants: "O Banū Murrah b. Kaʿb, save yourselves from the Fire."[^musl204]
+When the verse "And warn your nearest kin" came down, the Prophet ﷺ called Quraysh together and addressed them both generally and particularly; among those he addressed were Murrah's descendants: "O Banū Murrah b. Kaʿb, save yourselves from the Fire."[^musl204]
 
 ## The meaning of his name
 There are several views on what the name Murrah was taken from:
 
-1. From the description of colocynth (*ḥanẓalah*) and *ʿalqamah*, plants after which people were often named Ḥanẓalah and ʿAlqamah.[^s1.277]
+1. From the description of colocynth (*ḥanẓalah*) and *ʿalqamah*, after which people were often named Ḥanẓalah and ʿAlqamah.[^s1.277]
 2. From describing a man as bitter, a view held by Abū ʿUbayd. [[al-Suhaylī]] found support for it in the name "Tamīm b. Murr".[^s1.277]
 3. From a herb called *murrah*, eaten cut up with vinegar, whose leaves resemble those of endive; al-Suhaylī, citing Abū Ḥanīfah, thought Murrah was one of those named after plants.[^s1.277]
 4. From strength, as in the Qurʾānic «ذو مرة»; a man who does his craft well is also described with this root.[^s1.277]
-5. From the saying that a thing has grown intensely bitter, as in the verse «والساعة أدهى وأمر»; Ibn Diḥyah transmitted this from [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]].[^s1.277]
+5. From the saying that a thing has grown intensely bitter, as in the verse «والساعة أدهى وأمر»; Ibn Diḥyah transmitted this from Abū ʿUbaydah.[^s1.277]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
