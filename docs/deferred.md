@@ -2986,3 +2986,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S 3:370 — a report has the Prophet ﷺ pray first toward the Kaʿbah and then toward Bayt al-Maqdis, so "the first qiblah" (old epithet; still on the note's line in `The Sīrah.md`) is disputed; reading taken: the epithet says "a qiblah of the Prophet ﷺ"
 - 2026-12-24 · verify · S3.112.03 — where the words of al-Bayhaqī and Ibn Kathīr end is unmarked («والمثبت مقدم على النافي، يعني …»); reading taken: they answered that affirmation takes precedence, and "those who affirm the prayer are most of the Companions" is stated without a speaker
 - 2026-12-24 · verify · S3.374.08 — «وهذا لا ينبغي إلا بتوقيف» after Abū al-ʿĀliyah's view can be read as a rejection of it or a qualification; reading taken: "though such a thing would be done only at Allāh's direction"
+## Sūrat al-Isrāʾ
+- 2026-12-24 · verify · S 11.364 — the print gives «بسم الله الرحمن الرحيم» both after 17:110 and after al-Naml 30, so the first may be a misprint; reading taken: the note follows the print
+- 2026-12-24 · verify · S3.4.06 — «والسخر» may be a misprint for «والسحر»; reading taken: the note names only the charge of lying
