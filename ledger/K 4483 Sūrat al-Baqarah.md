@@ -1,6 +1,6 @@
 # Sūrat al-Baqarah — Ṣaḥīḥayn (coverage pass)
 
-- pages read: K 4483, 4505, 4507, 4508, 4510, 4512, 4516, 4517, 4520, 4528, 4529, 4533, 4534, 4993; M 125, 302, each report whole.
+- pages read: K 2311, 4483, 4505, 4507, 4508, 4510, 4512, 4516, 4517, 4520, 4528, 4529, 4533, 4534, 4993; M 125, 302, 780, each report whole.
 - taḥqīq: none entered.
 - feeds: Sūrat al-Baqarah
 - skipped: the verse headings printed between reports; isnāds.
@@ -123,3 +123,19 @@ When they did that, Allah abrogated it, and sent down «Allah does not burden a 
 ### M302.01 · matn · plain
 > أن اليهود كانوا، إذا حاضت المرأة فيهم، لم يؤاكلوها ولم يجامعوهن في البيوت. فسأل أصحاب النبي صلى الله عليه وآله وسلم
 Anas: among the Jews, when a woman menstruated they did not eat with her or keep company with them in the houses; so the Companions of the Prophet ﷺ asked.
+
+### M780.01 · matn · plain
+> لا تجعلوا بيوتكم مقابر. إن الشيطان ينفر من البيت الذي تقرأ فيه سورة البقرة
+Abū Hurayrah: the Messenger of Allāh ﷺ said: "Do not make your houses graveyards. Satan flees from the house in which Sūrat al-Baqarah is recited."
+
+### K2311.01 · matn · plain
+> وكلني رسول الله صلى الله عليه وآله وسلم بحفظ زكاة رمضان فأتاني آت فجعل يحثو من الطعام
+Abū Hurayrah: the Messenger of Allāh ﷺ put me in charge of guarding the zakāh of Ramaḍān, and someone came and began to scoop up some of the food. (He caught him three times, and twice let him go.)
+
+### K2311.02 · matn · plain
+> إذا أويت إلى فراشك فاقرأ آية الكرسي ﴿الله لا إله إلا هو الحي القيوم﴾ حتى تختم الآية فإنك لن يزال عليك من الله حافظ ولا يقربنك شيطان حتى تصبح
+The third time the man told him: "When you go to your bed, recite Āyat al-Kursī, «Allāh, there is no god but He, the Living, the Self-Subsisting», to the end of the verse: a guardian from Allāh will not cease to be over you, and no devil will come near you until morning."
+
+### K2311.03 · matn · plain
+> أما إنه قد صدقك وهو كذوب تعلم من تخاطب منذ ثلاث ليال يا أبا هريرة؟ قال: لا، قال: ذاك شيطان
+The Prophet ﷺ said: "He told you the truth, though he is a liar. Do you know to whom you have been speaking for three nights, Abū Hurayrah?" He said: "No." He said: "That was a devil."

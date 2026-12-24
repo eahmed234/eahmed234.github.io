@@ -55,7 +55,9 @@ With those of Kinānah they fought Qays ʿAylān in [[Ḥarb al-Fijār]].[^s2.15
 
 ## Opposition to the Prophet ﷺ
 
-When the verse "And warn your nearest kin" (al-Shuʿarāʾ 26:214) was revealed, the Prophet ﷺ went up [[al-Ṣafā]] and called the clans of Quraysh until they gathered.[^bukh4770] Quraysh complained to [[Abū Ṭālib]] that his nephew had harmed them.[^i7.197] Each clan turned on the Muslims within it to turn them from their religion, imprisoning those they held to be weak and tormenting them with beating, hunger, thirst and the burning ground of Makkah.[^s2.357] Some of the Muslims [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]], and Quraysh pursued them as far as the sea without overtaking any of them.[^s2.364]
+When the verse "And warn your nearest kin" (al-Shuʿarāʾ 26:214) was revealed, the Prophet ﷺ went up [[al-Ṣafā]] and called the clans of Quraysh until they gathered.[^bukh4770] When he called them openly to Islam, his people did not draw away from him or answer him back until he spoke of their gods and found fault with them. Then they agreed to oppose him, except those few whom Allāh protected through Islam. Some of their nobles went to [[Abū Ṭālib]] and asked him to restrain his nephew or leave them free to deal with him; he spoke to them gently and turned them away.[^s2.326] They also complained to him that his nephew had harmed them.[^i7.197]
+
+Each clan turned on the Muslims within it to turn them from their religion, imprisoning those they held to be weak and tormenting them with beating, hunger, thirst and the burning ground of Makkah.[^s2.357] Some of the Muslims [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]], and Quraysh pursued them as far as the sea without overtaking any of them.[^s2.364]
 
 Quraysh then bound themselves by a written document neither to intermarry nor to trade with Banū Hāshim and [[Banū al-Muṭṭalib]] until they handed over the Prophet ﷺ to be killed.[^s2.377] [[Banū Kinānah|Kinānah]] made a pact with them against Banū Hāshim.[^bukh3058] The [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|confinement in the ravine]] lasted three years,[^s2.379] until a group of Quraysh rose to annul the document.[^s2.413] After Abū Ṭālib died, they did to the Prophet ﷺ what they had not done in his lifetime.[^s2.438]
 
@@ -73,7 +75,7 @@ In year 6[^s5.70] the Prophet ﷺ set out for *ʿumrah*, and Quraysh refused to 
 
 ## The Conquest and Islam
 
-The Prophet ﷺ marched on Makkah in Ramaḍān of year 8 with ten thousand men; the number is also given as twelve thousand.[^s5.200][^s5.266] Standing at the door of the Kaʿbah, he asked Quraysh what they thought he would do with them. They answered that they thought well of him, as a noble brother and the son of a noble brother. He replied in the words of Yūsuf, "No blame upon you today" (Yūsuf 12:92), and said, «اذهبوا فأنتم الطّلقاء», "Go, for you are free." They entered Islam.[^s5.242] In the same address he told them that Allāh had removed from them the pride of the Jāhiliyyah and its boasting of ancestors.[^s5.242] He then took the pledge of the people, men and women.[^s5.247]
+The Prophet ﷺ marched on Makkah in Ramaḍān of year 8 with ten thousand men; the number is also given as twelve thousand.[^s5.200][^s5.266] Standing at the door of the Kaʿbah, he asked Quraysh, "What do you say? What do you think?" They answered that they thought well of him, as a noble brother and the son of a noble brother. He replied in the words of Yūsuf, "No blame upon you today" (Yūsuf 12:92), and said, «اذهبوا فأنتم الطّلقاء», "Go, for you are free." They entered Islam.[^s5.242] In the same address he told them that Allāh had removed from them the pride of the Jāhiliyyah and its boasting of ancestors.[^s5.242] He then took the pledge of the people, men and women.[^s5.247]
 
 At [[Ghazwat Ḥunayn|Ḥunayn]] those set free at the Conquest marched with him.[^bukh4333] Afterwards he began giving men of Quraysh a hundred camels from the spoils, explaining to the [[al-Anṣār|Anṣār]] that he was giving to men who had only lately left unbelief.[^bukh3147] The Arabs had been waiting to see how matters ended between him and Quraysh. When Makkah was conquered and Quraysh submitted, they knew that they could not make war on him, and they entered Islam in companies.[^s6.254]
 
@@ -123,6 +125,7 @@ After the Prophet's ﷺ death Abū Bakr told the Anṣār at the [[Saqīfah Ban�
 [^s2.152]: *Subul al-Hudā*, 2:152.
 [^s2.154]: *Subul al-Hudā*, 2:154.
 [^s2.171]: *Subul al-Hudā*, 2:171.
+[^s2.326]: *Subul al-Hudā*, 2:326, from al-Zuhrī and Ibn Isḥāq.
 [^s2.357]: *Subul al-Hudā*, 2:357.
 [^s2.364]: *Subul al-Hudā*, 2:364.
 [^s2.377]: *Subul al-Hudā*, 2:377.

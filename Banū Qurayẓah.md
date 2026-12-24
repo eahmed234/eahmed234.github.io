@@ -85,7 +85,7 @@ Khallād b. Suwayd and Mundhir b. Muḥammad were martyred on the day of Banū Q
 [^bukh4121]: *Ṣaḥīḥ al-Bukhārī*, no. 4121.
 [^musl1769]: *Ṣaḥīḥ Muslim*, no. 1769.
 [^s1.339]: *Subul al-Hudā*, 1:339, from Ibn Saʿd.
-[^s3.284]: *Subul al-Hudā*, 3:284, from al-Sharqī b. al-Quṭāmī.
+[^s3.284]: *Subul al-Hudā*, 3:284, from al-Zubayr b. Bakkār, through ʿUthmān b. ʿAbd al-Raḥmān al-Taymī and others of the people of Madīnah.
 [^s3.384]: *Subul al-Hudā*, 3:384.
 [^s4.320]: *Subul al-Hudā*, 4:320.
 [^s4.322]: *Subul al-Hudā*, 4:322.
