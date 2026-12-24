@@ -3144,3 +3144,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.314.02–.03 — unclear whose «وهذا هو الصحيح» is and how «وما في البخاري … وفيه نظر» joins it; reading taken: the total of 59,800,000 is "also reckoned", no verdict on al-Bukhārī's figure
 - 2026-12-24 · ledger · K3129.05 — «وله يومئذ تسعة بنين وتسع بنات» does not mark whether al-Zubayr or ʿAbdullāh is meant; reading taken: "he", left open
 - 2026-12-24 · ledger · K3129.02–.03 — the wording of the bequest of a third («وأوصى بالثلث، وثلثه لبنيه») is compressed; reading taken: a third bequeathed, a third of that third for ʿAbdullāh's children
+- 2026-12-24 · rewrite · S11.314.02–.03 — whose verdict is not marked; reading taken: the note calls 59,800,000 a reckoning "held to be the correct one", names no one, and omits the *Majmaʿ al-Aḥbāb* remark
+- 2026-12-24 · rewrite · S5.229.01 — the two Muslims killed at the Conquest are called al-Zubayr's companions, though Kurz b. Jābir is elsewhere among Khālid's horsemen; reading taken: left out of the note
