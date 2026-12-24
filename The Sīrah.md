@@ -415,7 +415,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Ḥakīm b. Ḥizām]] ﵁ — *Noble chieftain born inside the Kaʿbah, merchant-philanthropist, and nephew of Khadījah*
 - [[al-Mughīrah b. Shuʿbah]] ﵁ — *Mughīrat al-Raʾy; statesman, armed bodyguard of the Prophet ﷺ at Ḥudaybiyah, and destroyer of al-Lāt*
 - [[al-Ḥārith b. Hishām]] ﵁ — *Brother of Abū Jahl, who became Muslim on the day of the Conquest and died in al-Shām*
-- [[ʿAbdullāh b. Suhayl]] ﵁ — *Son of Suhayl b. ʿAmr, early Abyssinian emigrant, hero who crossed lines to the Muslims at Badr, and martyr of al-Yamāmah*
+- [[ʿAbdullāh b. Suhayl]] ﵁ — *Son of Suhayl b. ʿAmr, emigrant to al-Ḥabashah who went over to the Muslims at Badr, martyred at al-Yamāmah or, it is said, at Juwāthā*
 - [[ʿAbdullāh b. al-Zubayr]] ﵁ — *Firstborn of the Muhājirūn in Madīnah, lion of the Sanctuary, and intrepid commander*
 - [[Muʿāwiyah b. Abī Sufyān]] ﵁ — *Companion and scribe of the Prophet ﷺ, governor of al-Shām and later caliph*
 - [[Yazīd b. Abī Sufyān]] ﵁ — *Yazīd al-Khayr; a commander of the armies in al-Shām and governor of Damascus, who died in the plague of ʿAmwās*

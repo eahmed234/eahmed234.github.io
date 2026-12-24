@@ -1768,3 +1768,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥusīl b. Jābir (al-Yamān)
 - 2026-12-23 · rewrite · I2.66.01, S4.211.01 — the pages give the diminutive (Ḥusayl, per S 4:211) and a form without it (Ḥisl, I 2:60), but the file name reads "Ḥusīl"; reading taken: the body writes Ḥusayl and Ḥisl, the file name and its links are left unchanged
 - 2026-12-23 · verify · I8.131.01 — al-Rabāb's passage stands under the heading «الرباب بنت حارثة بن سنان» and gives «بنت كعب» as al-Wāqidī's; reading taken: the note names her bint Kaʿb as al-Wāqidī's naming and does not give the heading's form
+
+## ʿAbdullāh b. Suhayl
+- 2026-12-23 · rewrite · I4.107.03 — age at al-Yamāmah printed «ثمان وثمانون», with «ثلاثون» in one manuscript (n. 5); reading taken: both given, neither preferred, no age in the frontmatter
+- 2026-12-23 · rewrite · I7.59.08–10 — the crossing at Badr and the safe-conduct for Suhayl are told in Abū Jandal's entry, against 4:107 and *Subul* 2:369; reading taken: told of ʿAbdullāh, with the other attribution reported
+- 2026-12-23 · verify · I4.107.07 — al-Balādhurī's «هو مجمع عليه» does not name what is agreed upon; it follows the reports of the emigration to al-Ḥabashah (n. 3 has a variant «مجتمع»); reading taken: said of the emigration
