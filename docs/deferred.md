@@ -2473,3 +2473,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sawād b. Ghaziyyah
 - 2026-12-24 · ledger · I3.181.07 — «كان يتخطى بعرجون» may be a misprint; reading taken: the verb is not rendered, only that the Prophet ﷺ struck Sawād with a date-bunch stalk
 - 2026-12-24 · ledger · I3.181.09 — «سوادة بن عمر» against «سوادة بن عمرو» in the same entry; reading taken: printed form kept, and the report is not applied to Sawād b. Ghaziyyah
+## Qutham b. al-ʿAbbās
+- 2026-12-24 · ledger · I5.320.08 — «وأن الذي قبله يدل على أن سنه…» does not identify what comes before; reading taken: rendered as printed, the age read as Qutham's
+- 2026-12-24 · ledger · I5.321.09 — «قلت: الله ورسوله أعلم بالخبر» may be the report's narrator or Ibn Ḥajar, and «بالخبر» may be a misprint; reading taken: no speaker named, kept as printed
+- 2026-12-24 · ledger · S11.120.01 — the print has «سهيل بن عثمان», «سعدا» and «سعيد» for the governor of Khurāsān; reading taken: Saʿīd b. ʿUthmān, as *al-Iṣābah* 5:321 prints it
+- 2026-12-24 · rewrite · S11.119.02 — Qutham is called foster-brother of al-Ḥusayn, while the report of Umm al-Faḍl names al-Ḥasan; reading taken: al-Ḥasan nursed with him, "also called the foster-brother of al-Ḥusayn"
+- 2026-12-24 · rewrite · B11.303.01 — his death stands in a list of the dead before the year 56, B11.305.01 places the Samarqand campaign in 56; reading taken: 56 AH for the campaign, "it is said" he died in it, no death year in frontmatter
+- 2026-12-24 · fix · S 11:120 — ledger has no entry for the second half of the saying on generosity (S11.120.06 stops at «عطية»), and «فكان على يد عظيمة» is unclear as printed; reading taken: the note adds that the generous man regards the asker as having done him a favour, and leaves out the unclear words
