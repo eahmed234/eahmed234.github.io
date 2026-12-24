@@ -33,7 +33,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:50
 # Abū Ṭalḥah al-Anṣārī (أبو طلحة الأنصاري) ﵁
 *Zayd b. Sahl, the archer who shielded the Prophet ﷺ at Uḥud*
 
-Abū Ṭalḥah Zayd b. Sahl al-Anṣārī al-Khazrajī ﵁ was a Companion of the [[al-Anṣār|Anṣār]], an archer who shielded the Prophet ﷺ at [[Ghazwat Uḥud|Uḥud]] and the owner of the orchard of Bayruḥāʾ, which he gave away in charity.[^i2.502][^bukh3811][^bukh1461] He was one of the most excellent of the Companions.[^i2.502]
+Abū Ṭalḥah Zayd b. Sahl al-Anṣārī al-Khazrajī ﵁ was a Companion of the [[al-Anṣār|Anṣār]], an archer who shielded the Prophet ﷺ at [[Ghazwat Uḥud|Uḥud]] and the owner of the orchard of Bayruḥāʾ, which he gave away in charity.[^i2.502][^bukh3811][^bukh1461] He was one of the excellent Companions.[^i2.502]
 
 ## Name and family
 
@@ -43,7 +43,7 @@ He was the husband of Umm Sulaym bint Milḥān ﵂.[^i2.502][^s5.330] When he p
 
 ## In Madīnah
 
-ʿUrwah and [[Mūsā b. ʿUqbah]] state that he was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]].[^i2.503] The Prophet ﷺ made him the brother of [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁.[^s3.365][^musl2528] Abū Ṭalḥah took Anas by the hand to the Prophet ﷺ and offered him as a servant, saying that he was a clever boy.[^bukh2768]
+ʿUrwah and [[Mūsā b. ʿUqbah]] state firmly that he was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]], though Ibn Ḥajar raises a possible conflict with this view.[^i2.503] The Prophet ﷺ made him the brother of [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁.[^s3.365][^musl2528] Abū Ṭalḥah took Anas by the hand to the Prophet ﷺ and offered him as a servant, saying that he was a clever boy.[^bukh2768]
 
 Once, when there was an alarm in [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ borrowed from him a horse called al-Mandūb and rode it.[^bukh2627] When a daughter of the Prophet ﷺ was buried, the Prophet ﷺ, sitting by the grave with tears in his eyes, asked whether there was anyone present who had not «يقارف» that night. Abū Ṭalḥah said that he had not, and at the Prophet's ﷺ bidding went down into the grave and buried her.[^bukh1342]
 
