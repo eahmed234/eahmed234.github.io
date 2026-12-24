@@ -36,31 +36,35 @@ When [[Quraysh]] made ready to march, they feared an attack from behind by Banū
 
 ## Before the fighting
 
-At Badr the valley flowed with rain, and the Muslims drank, filled their water-skins, watered their mounts and washed. This is the water of which the sūrah says that Allāh sent it down from the sky to purify them (8:11). That night slumber fell on them and they slept.[^s4.30] The same verse speaks of the slumber as a security from Him, and it was a sign of calm and firmness.[^s4.45] The two armies were brought together without an appointment: "had you made an appointment, you would have differed over it" (8:42).[^s4.31] Some of the polytheists, among them [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], seeing how few the Companions were, said, "Their religion has deluded these people", and 8:49, which repeats their words, came down.[^s4.33]
+At first the polytheists reached the water before the Muslims, who suffered thirst and great distress, and Satan whispered to them that they claimed to be the friends of Allāh, with His Messenger among them, yet the polytheists had beaten them to the water. That night Allāh sent down much rain. It fell on the polytheists as a heavy downpour that kept them from advancing, and on the Muslims as a light rain that purified them, removed from them the filth of Satan, hardened the sand and made their feet firm.[^s4.29] The valley flowed, and the Muslims drank, filled their water-skins, watered their mounts and washed. This is the water of which the sūrah says that Allāh sent it down from the sky to purify them (8:11). That night slumber fell on them and they slept.[^s4.30] Calm also came over them while they still stood in their ranks, before they had charged the enemy, and with it slumber, a sign of calm, firmness and faith, of which the sūrah says that Allāh covered them with it as a security from Him (8:11).[^s4.45]
+
+The two armies were brought together without an appointment: "had you made an appointment, you would have differed over it" (8:42).[^s4.31] Some of the polytheists, among them [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], seeing how few the Companions were, said, "Their religion has deluded these people", and 8:49, which repeats their words, came down.[^s4.33]
 
 ## The prayer and the angels
 
-On the day of Badr the Prophet ﷺ saw that the polytheists were a thousand and his Companions three hundred and nineteen. He faced the *qiblah* and called on his Lord until his cloak fell from his shoulders. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ put it back and told him that Allāh would fulfil His promise to him. Allāh then sent down: "When you sought help from your Lord, and He answered you: I will support you with a thousand of the angels, following one another" (8:9), and supported him with the angels.[^musl1763] In 8:12 the angels are told to strengthen the believers and to strike the necks and every finger-joint of the unbelievers.[^s4.38]
+On the day of Badr the Prophet ﷺ saw that the polytheists were a thousand and his Companions three hundred and nineteen. He faced the *qiblah* and called on his Lord until his cloak fell from his shoulders. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ put it back and told him that Allāh would fulfil His promise to him. Allāh then sent down: "When you sought help from your Lord, and He answered you: I will support you with a thousand of the angels, following one another" (8:9), and supported him with the angels.[^musl1763]
+
+In 8:12 the angels are told to strengthen the believers, to strike above the necks of the unbelievers and to strike every *banān* of them. The angels did not know how to kill human beings, and Allāh taught them by these words: "above the necks" means the heads, and *banān* means the joints.[^s4.38]
 
 ## In the battle
 
 When the two sides drew near, Abū Jahl prayed that whichever of them had more severed the ties of kinship and brought what was unknown should be destroyed that morning, and that the one dearer to Allāh should be helped. He had thus sought judgment against himself, and there came down: "If you sought judgment, the judgment has come to you" (8:19).[^s4.46]
 
-The Prophet ﷺ asked [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ for a handful of pebbles and threw it in the faces of the unbelievers, and the eyes of every one of them were filled with it. Allāh sent down: "You did not kill them, but Allāh killed them; and you did not throw when you threw, but Allāh threw" (8:17).[^s4.48]
+The Prophet ﷺ asked [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ for a handful of pebbles and threw it in the faces of the unbelievers, and the eyes of every one of them were filled with it. In another report [[Jibrīl]] told him to take a handful of dust and throw it in their faces; it struck the eyes, nostrils and mouth of every one of the polytheists, and they turned in flight. Allāh sent down: "You did not kill them, but Allāh killed them; and you did not throw when you threw, but Allāh threw" (8:17).[^s4.48]
 
 ## The spoils
 
 [[Saʿd b. Abī Waqqāṣ|Saʿd b. Abī Waqqāṣ]] ﵁ got a sword and asked the Prophet ﷺ to grant it to him. He was told to put it back where he had taken it from, and there came down: "They ask you about the spoils (*al-anfāl*). Say: the spoils belong to Allāh and the Messenger" (8:1).[^musl1748] In another report Saʿd's brother ʿUmayr was killed at Badr, Saʿd killed Saʿīd b. al-ʿĀṣ and took his sword, and after the sūrah had come down the Prophet ﷺ told him to go and take it.[^s4.59]
 
-The verse is also connected with a quarrel in the army. [[ʿUbādah b. al-Ṣāmit]] ﵁ related that one group pursued the enemy, another gathered the spoil and a third surrounded the Prophet ﷺ to guard him, and each claimed the spoil. In the account of Ibn ʿAbbās the elders had held to the standards while the young men hastened to the killing and the spoil. The verse took the matter out of their hands and gave it to the Messenger of Allāh ﷺ, who divided the spoil among the Muslims.[^s4.58]
+The verse is also connected with a quarrel in the army. [[ʿUbādah b. al-Ṣāmit]] ﵁ related that one group pursued the enemy, another gathered the spoil and a third surrounded the Prophet ﷺ to guard him, and each claimed the spoil. In the account of Ibn ʿAbbās the Prophet ﷺ had promised a reward to whoever killed an enemy or took a captive; the elders held to the standards while the young men hastened to the killing and the spoil. The verse took the matter out of their hands and gave it to the Messenger of Allāh ﷺ, who divided the spoil among the Muslims.[^s4.58]
 
-It is reported from Saʿīd b. Jubayr that 8:1 was then abrogated by the verse of the fifth, "Know that whatever you take as spoil, a fifth of it belongs to Allāh" (8:41).[^s4.59]
+According to Saʿīd b. Jubayr, Saʿd and a man of the [[al-Anṣār|Anṣār]] found a sword lying and each claimed it. The Prophet ﷺ told them that it belonged to neither of them but to him, and 8:1 came down. It was then abrogated by the verse of the fifth, "Know that whatever you take as spoil, a fifth of it belongs to Allāh" (8:41). In another report of Ibn ʿAbbās the spoils had belonged to the Messenger of Allāh ﷺ alone; the people asked him to give them some, and 8:1 came down. When 8:41 came down after it, the fifth was divided among those it was due to, and the people shared the other four fifths equally: two shares for a horse, one for its owner and one for a man on foot.[^s4.59]
 
 ## The captives
 
-The Prophet ﷺ consulted Abū Bakr and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ about the captives. Abū Bakr advised taking ransom from them, as they were kinsmen, and ʿUmar advised beheading them. The Prophet ﷺ inclined to Abū Bakr's view. The next day ʿUmar found the two of them weeping, and Allāh sent down "It is not for a prophet to have captives until he has inflicted slaughter in the land" up to "so eat of what you have taken as spoil, lawful and good" (8:67–69), making the spoil lawful to them.[^musl1763] The ruling of 8:67 is held to have been abrogated afterwards by "then either grace or ransom" (Muḥammad 4).[^s4.61]
+The Prophet ﷺ consulted Abū Bakr and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ about the captives. Abū Bakr advised taking ransom from them, as they were kinsmen, and ʿUmar advised beheading them. The Prophet ﷺ inclined to Abū Bakr's view. The next day ʿUmar found the two of them weeping, and Allāh sent down "It is not for a prophet to have captives until he has inflicted slaughter in the land" up to "so eat of what you have taken as spoil, lawful and good" (8:67–69), making the spoil lawful to them.[^musl1763] The ruling of 8:67 was afterwards abrogated by "then either grace or ransom" (Muḥammad 4).[^s4.61]
 
-Some of the captives, among them [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, said that they had been Muslims and had come out only under compulsion, and asked why ransom was taken from them. There came down: "O Prophet, say to the captives in your hands: if Allāh knows any good in your hearts, He will give you better than what was taken from you" (8:70–71). Al-ʿAbbās later said that he wished many times as much had been taken from him, for Allāh had given him better, forty slaves.[^s4.71]
+Some of the captives, among them [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, said that they had been Muslims and had come out only under compulsion, and asked why ransom was taken from them. There came down: "O Prophet, say to the captives in your hands: if Allāh knows any good in your hearts, He will give you better than what was taken from you" (8:70–71). In another report the verse came down when al-ʿAbbās complained that his ransom had left him the poorest man of [[Quraysh]] for the rest of his life. He said when it came down that he wished many times as much had been taken from him, for Allāh had given him better, forty slaves.[^s4.71] In another account he was given twenty slaves, who traded for him with his money, in place of twenty *ūqiyah*s.[^s4.18]
 
 ## Other occasions
 
@@ -81,9 +85,9 @@ When 8:65 laid on the Muslims that one of them should not flee from ten, it was 
 
 ## Inheritance between the Emigrants and the Anṣār
 
-The Prophet ﷺ had [[al-Muʾākhāh|paired the Emigrants with the Anṣār]] as brothers, and the paired inherited from one another to the exclusion of their relatives. Verses 8:72–74 confirmed this bond. After Badr, 8:75, "those related by blood are nearer to one another in the Book of Allāh", abrogated it in the matter of inheritance.[^s3.364]
+The Prophet ﷺ had [[al-Muʾākhāh|paired the Emigrants with the Anṣār]] as brothers, and the paired inherited from one another to the exclusion of their relatives who were living in Makkah. Verses 8:72–74 confirmed this bond. After Badr, 8:75, "those related by blood are nearer to one another in the Book of Allāh", abrogated it in the matter of inheritance.[^s3.364]
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ used to say that a believer does not inherit from an unbeliever, and Ibn Shihāb said that they used to interpret accordingly the verse on those who believed, emigrated and strove, and those who sheltered and helped them, being allies of one another (8:72).[^bukh1588]
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ used to say that a believer does not inherit from an unbeliever, and Ibn Shihāb said that they used to interpret the verse on those who believed, emigrated and strove, and those who sheltered and helped them, being allies of one another (8:72).[^bukh1588]
 
 ## References
 
@@ -109,10 +113,11 @@ The Prophet ﷺ had [[al-Muʾākhāh|paired the Emigrants with the Anṣār]] as
 [^s4.22]: *Subul al-Hudā*, 4:22.
 [^s4.26]: *Subul al-Hudā*, 4:26.
 [^s4.27]: *Subul al-Hudā*, 4:27.
+[^s4.29]: *Subul al-Hudā*, 4:29.
 [^s4.30]: *Subul al-Hudā*, 4:30.
 [^s4.31]: *Subul al-Hudā*, 4:31.
 [^s4.33]: *Subul al-Hudā*, 4:33.
-[^s4.38]: *Subul al-Hudā*, 4:38.
+[^s4.38]: *Subul al-Hudā*, 4:38, the explanation from Ibn al-Anbārī.
 [^s4.45]: *Subul al-Hudā*, 4:45.
 [^s4.46]: *Subul al-Hudā*, 4:46.
 [^s4.48]: *Subul al-Hudā*, 4:48.
