@@ -1912,3 +1912,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Duʿthūr b. al-Ḥārith
 
 - 2026-12-23 · ledger · I2.324.02 — the text prints «أبو سعيد النقاش»; editors' footnote 2 (garbled) seems to give «أبو سعد»; reading taken: Abū Saʿīd al-Naqqāsh, as in the text
+
+## Maʿqil b. Yasār
+
+- 2026-12-23 · ledger · I6.147.08 — «في فضل من مات ما بين الستين إلى السبعين»: «فضل» looks like a slip for «فصل», and the line does not say whether these are hijrah years or ages; reading taken: "those who died between sixty and seventy", neither years nor ages named
