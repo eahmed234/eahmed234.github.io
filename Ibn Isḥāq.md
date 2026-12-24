@@ -23,7 +23,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:11)"
 # Ibn Isḥāq (محمد بن إسحاق بن يسار)
 *Muḥammad b. Isḥāq b. Yasār al-Muṭṭalibī al-Madanī, author of the* Maghāzī
 
-**Muḥammad b. Isḥāq b. Yasār**, known as Ibn Isḥāq, was the author of a work on the *maghāzī* (the campaigns) and the *Sīrah*, the most famous work of its kind.[^s4.11][^b13.424] A *mawlā* (client) of the family of al-Muṭṭalib, he was from [[al-Madīnah al-Munawwarah|Madīnah]], settled in al-ʿIrāq and died in 151 AH.[^s4.11][^b13.424]
+**Muḥammad b. Isḥāq b. Yasār**, known as Ibn Isḥāq, was the author of a work on the *maghāzī* (the campaigns) and the *Sīrah*.[^s4.11][^b13.424] A *mawlā* (client) of the family of al-Muṭṭalib, he was from [[al-Madīnah al-Munawwarah|Madīnah]], settled in al-ʿIrāq and died in 151 AH.[^s4.11][^b13.424]
 
 ## Name and family
 
@@ -33,13 +33,13 @@ His grandfather Yasār was the *mawlā* of Qays b. Makhramah.[^i6.555] Yasār wa
 
 ## Transmission
 
-Ibn Isḥāq related reports from his father,[^i3.506] al-Zuhrī,[^i4.521] Ṣāliḥ b. Kaysān,[^i6.555] Yazīd b. Rūmān[^i2.9] and ʿĀṣim b. ʿUmar b. Qatādah,[^i5.319] among others. The judge Abū Yūsuf, the senior companion of Abū Ḥanīfah, related ḥadīth from him.[^b13.616] In the *Ṣaḥīḥ* of [[al-Bukhārī]] he is cited for supporting or additional reports.[^bukh3856][^bukh4127][^bukh4259]
+Ibn Isḥāq related reports from his father,[^i3.506] al-Zuhrī,[^i4.521] Ṣāliḥ b. Kaysān,[^i6.555] Yazīd b. Rūmān[^i2.9] and ʿĀṣim b. Qatādah,[^i5.319] among others. The judge Abū Yūsuf, the senior companion of Abū Ḥanīfah, related ḥadīth from him.[^b13.616] The *Ṣaḥīḥ* of [[al-Bukhārī]] cites his version of the report of ʿUqbah b. Abī Muʿayṭ throttling the Prophet ﷺ,[^bukh3856] his report from Jābir of the prayer of fear at [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]],[^bukh4127] and his addition, from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], that the Prophet ﷺ married [[Maymūnah bint al-Ḥārith|Maymūnah]] during the ʿUmrah of al-Qaḍāʾ.[^bukh4259]
 
 ## The *Maghāzī*
 
 The first to compose a work on the *maghāzī* was ʿUrwah b. al-Zubayr, followed by his two pupils [[Mūsā b. ʿUqbah]] and Ibn Shihāb al-Zuhrī.[^s4.11] Ibn Isḥāq's *Maghāzī* has been judged the most famous, and the most comprehensive of three such works, while Mālik held that the *Maghāzī* of Mūsā b. ʿUqbah was the soundest.[^s4.11] His book is also called *al-Sīrah al-Nabawiyyah*,[^b13.424] and a work of his entitled *al-Mubtadaʾ* is also cited.[^s2.164][^s3.274]
 
-Its transmissions differ, some having material that others lack.[^s4.11] One of those who transmitted from him was Yūnus b. Bukayr.[^i8.322] Another was Ziyād b. ʿAbd Allāh al-Bakkāʾī, who is judged truthful and firm in the *maghāzī*, though somewhat weak in his ḥadīth from others than Ibn Isḥāq.[^s4.11] [[Ibn Hishām]] relied on al-Bakkāʾī's transmission. He pruned and revised it, added much to it and objected to some things in it, so that the *Sīrah* came to be ascribed to him.[^s4.11][^b14.236] Abū ʿUthmān Saʿīd b. Yaḥyā al-Umawī also gathered most of the transmissions from Ibn Isḥāq in a book of his own, with many additions.[^s4.11]
+Its transmissions differ, some having material that others lack.[^s4.11] One of those who transmitted from him was Yūnus b. Bukayr.[^i8.322] Another was Ziyād b. ʿAbd Allāh al-Bakkāʾī, who is judged truthful and firm in the *maghāzī*, though somewhat weak in his ḥadīth from others than Ibn Isḥāq.[^s4.11] [[Ibn Hishām]] relied on al-Bakkāʾī's transmission. He pruned and revised it, added much to it and objected to some things in it, many of which objections are conceded to him, so that the *Sīrah* came to be ascribed to him.[^s4.11][^b14.236] Abū ʿUthmān Saʿīd b. Yaḥyā al-Umawī also gathered most of the transmissions from Ibn Isḥāq in a book of his own, with many additions.[^s4.11]
 
 ## Standing
 

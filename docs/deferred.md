@@ -2621,3 +2621,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S4.11.04 — «وأجمع الثلاثة»: the page does not list the three; reading taken: "the most comprehensive of the three", not named
 - 2026-12-24 · ledger · S4.11.09 — «ورواها عن جمع» may be a slip for «عنه جمع»; reading taken: no statement of whom he took it from or who took it from him rests on it
 - 2026-12-24 · ledger · I6.555.02 — «جد محمد بن يسار صاحب المغازي» omits «إسحاق»; reading taken: the ledger renders it as printed; Yasār is the grandfather of Muḥammad b. Isḥāq b. Yasār, author of the Maghāzī
+- 2026-12-24 · verify · I5.319.01 — the page prints «عاصم بن قتادة» for the man Ibn Isḥāq took the account from; reading taken: "ʿĀṣim b. Qatādah", as printed
