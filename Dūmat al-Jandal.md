@@ -39,7 +39,7 @@ He fell upon their herds and herdsmen and took some of the livestock, and the pe
 
 ## The expedition of ʿAbd al-Raḥmān b. ʿAwf
 
-In Shaʿbān of the year 6 the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on an [[Sariyyat Dūmat al-Jandal|expedition to the town]].[^s6.93] His seven hundred men were encamped at [[al-Jurf]], and the Prophet ﷺ handed him the banner.[^s6.94]
+In Shaʿbān of the year 6 the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on an [[Sariyyat Dūmat al-Jandal|expedition to the town]].[^s6.93] His seven hundred men were encamped at [[al-Jurf]], and the Prophet ﷺ had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ hand him the banner.[^s6.94]
 
 On arriving he called the people to Islam for three days, though they had at first refused to give anything but the sword. On the third day their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], a Christian, accepted Islam with many of his people, and others stayed on payment of the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]], who became the mother of his son Abū Salamah.[^s6.94] [[Ibn Isḥāq]] also mentions an expedition to Dūmat al-Jandal under [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁.[^s6.94]
 
@@ -47,9 +47,9 @@ On arriving he called the people to Islam for three days, though they had at fir
 
 In Rajab of the year 9, as the Prophet ﷺ turned back from [[Ghazwat Tabūk|Tabūk]], he sent Khālid with 420 horsemen to Ukaydir b. ʿAbd al-Malik, a Christian of Kindah, at Dūmat al-Jandal. He told Khālid that he would find Ukaydir by night hunting wild cattle. On a moonlit summer night wild cattle came rubbing their horns against the gate of the fortress, and Ukaydir rode out after them. Khālid's horsemen seized him; his brother Ḥassān fought until he was killed.[^s6.220][^s6.221]
 
-Ukaydir agreed to open the town, and settled with Khālid for two thousand camels, eight hundred head, four hundred coats of mail and four hundred spears, he and his brother to be taken to the Prophet ﷺ for judgement. Khālid entered the fortress and then brought Ukaydir and his other brother, Muḍād, to Madīnah.[^s6.221] The Prophet ﷺ spared their lives, made peace with Ukaydir on the *jizyah* and let them go.[^s6.222] According to Ibn al-Athīr, the *jizyah* came to three hundred dinars. The Prophet ﷺ also wrote them a document of safeguard and terms.[^s6.222]
+Ukaydir agreed to open the town, and settled with Khālid for two thousand camels, eight hundred head, four hundred coats of mail and four hundred spears, he and his brother to be taken to the Prophet ﷺ for judgement. Khālid entered the fortress and then brought Ukaydir and his other brother, Muḍād, to Madīnah.[^s6.221] The Prophet ﷺ spared their lives, made peace with Ukaydir on the *jizyah* and let them go. According to Ibn al-Athīr, the *jizyah* came to three hundred dinars. The Prophet ﷺ also wrote them a document of safeguard and terms.[^s6.222]
 
-A text of that document was reported by an old man of Dūmah. It speaks of Ukaydir as having answered to Islam and cast off the idols. It assigns the outlying and unworked land, the arms, horses and fortress to the Muslims, and the palms within the town and the flowing water to its people, and it binds them to prayer and *zakāh*.[^s6.222]
+A text of that document was reported by an old man of Dūmah. It speaks of Ukaydir as having answered to Islam and cast off the idols. It assigns the outlying and unworked land, the arms, horses and fortress to the Muslims, and the palms within the town and the flowing water to its people, after the fifth, and it binds them to prayer and *zakāh*.[^s6.222]
 
 ### Ukaydir's gift
 
@@ -57,13 +57,13 @@ Ukaydir of Dūmah sent the Prophet ﷺ a gift.[^bukh2616] It was a garment of si
 
 ## After the Prophet ﷺ
 
-In the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, after finishing at ʿAyn al-Tamr, Khālid marched on Dūmat al-Jandal.[^b9.530][^i1.378] Its people were led by Ukaydir and al-Jūdī b. Rabīʿah, who disagreed.[^b9.530] Ukaydir advised making peace and left when he was refused; he was seized and beheaded on Khālid's order. Khālid then stormed the fortress, killed its fighting men and took their families captive.[^b9.531]
+In the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, after finishing at ʿAyn al-Tamr, Khālid marched on Dūmat al-Jandal.[^b9.530][^i1.378] Its people were led by Ukaydir and al-Jūdī b. Rabīʿah, who disagreed.[^b9.530] Ukaydir advised making peace and left when he was refused; he was seized and beheaded on Khālid's order. In the fighting that followed Khālid captured al-Jūdī and ordered him beheaded with the other captives, except those of Kalb. He then stormed the fortress, killed its fighting men and took their families captive.[^b9.531]
 
 The two arbiters appointed at Ṣiffīn, [[Abū Mūsā al-Ashʿarī]] and [[ʿAmr b. al-ʿĀṣ]] ﵄, later met at Dūmat al-Jandal. They met in Ramaḍān, as had been agreed; [[al-Wāqidī]] places the meeting in Shaʿbān.[^b10.570]
 
 ## Disputed points
 
-**Whether Ukaydir became a Muslim.** Ibn Mandah and Abū Nuʿaym listed him among the Companions. Ibn al-Athīr held that he gave a gift and made peace but remained a Christian, and was killed by Khālid as an unbeliever in Abū Bakr's days.[^i1.378] Al-Balādhurī held that he accepted Islam and apostatised when the Prophet ﷺ died.[^i1.379] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thinks it apparent that he made peace on the *jizyah*, and possible that he accepted Islam afterwards, then apostatised and died so.[^i1.381] Ibn al-Kalbī has it that when Ukaydir withheld what he had agreed to pay, Abū Bakr expelled him to al-Ḥīrah, or, it is said, that ʿUmar did.[^i1.379]
+**Whether Ukaydir became a Muslim.** Ibn Mandah and Abū Nuʿaym listed him among the Companions. Ibn al-Athīr held that he gave a gift and made peace but remained a Christian, and was killed by Khālid as an unbeliever in Abū Bakr's days.[^i1.378] Al-Balādhurī held that he accepted Islam, apostatised when the Prophet ﷺ died, and was killed by Khālid on his march from al-ʿIrāq to al-Shām.[^i1.379] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thinks it apparent that he made peace on the *jizyah*, and possible that he accepted Islam afterwards, then apostatised and died so.[^i1.381] Ibn al-Kalbī has it that when Ukaydir withheld what he had agreed to pay, Abū Bakr expelled him to al-Ḥīrah, or, it is said, that ʿUmar did.[^i1.379]
 
 **Abū Bakr's part in the expedition to Ukaydir.** One report has the Prophet ﷺ send Abū Bakr over the [[al-Muhājirūn|Muhājirūn]] to Dūmat al-Jandal, with Khālid over the bedouin. Al-Ṣāliḥī considers the mention of Abū Bakr very strange, having found it in none of the authorities on the campaigns.[^s6.223]
 
