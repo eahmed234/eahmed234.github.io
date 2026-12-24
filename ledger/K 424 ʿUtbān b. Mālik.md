@@ -2,7 +2,7 @@
 
 - pages read: K 424, 425, 667, 686, 840, 1186, 4009, 4010, 5401, 6423, 6938; M 33, 343, 347, 348.
 - taḥqīq: the editor's notes on M 33 and M 343 are glosses; no entries taken.
-- feeds: ʿUtbān b. Mālik
+- feeds: ʿUtbān b. Mālik, Abū Ayyūb al-Anṣārī
 - skipped: chains; chapter headings printed after the reports (except the one after M 347); M 33's remarks on later obligations (al-Zuhrī) and Maḥmūd's memory of the Prophet ﷺ.
 - unsettled: none.
 
@@ -63,6 +63,14 @@ Maḥmūd told it to people among whom was Abū Ayyūb, on the expedition in whi
 ### K1186.03 · matn · plain
 > ثم سألته عن ذلك الحديث، فحدثنيه كما حدثنيه أول مرة
 "I asked him about that ḥadīth, and he told it to me as he had the first time."
+
+### K1186.04 · matn · plain
+> فإن الله قد حرم على النار من قال لا إله إلا الله، يبتغي بذلك وجه الله
+(The Messenger of Allāh ﷺ, in ʿUtbān's report:) "Allāh has forbidden to the Fire whoever says 'There is no god but Allāh', seeking thereby the face of Allāh."
+
+### K1186.05 · matn · plain
+> والله ما أظن رسول الله صلى الله عليه وآله وسلم قال ما قلت
+(Abū Ayyūb to Maḥmūd:) "By Allāh, I do not think the Messenger of Allāh ﷺ ever said what you have said."
 
 ### M33.01 · matn · plain
 > حدثني محمود بن الربيع، عن عتبان بن مالك
