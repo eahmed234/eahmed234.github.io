@@ -2844,3 +2844,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Masjid al-Nabawī
 - 2026-12-24 · rewrite · S12.349.04 — who says the literal reading of the Rawḍah is the strongest is not marked; reading taken: "it has also been judged the strongest", no speaker named
+- 2026-12-24 · verify · S3.337.04 — the page prints that the Successor in Abū Yaʿlā's chain "did not hear" (لم يسمع) from ʿĀʾishah; the editors' footnote quotes al-Haythamī as saying he is "not named" (لم يسم); reading taken: the note follows the print, "did not hear from her"

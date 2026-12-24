@@ -1,6 +1,6 @@
-# al-Masjid al-Nabawī — Ṣaḥīḥayn: K 1189, 1190, 1195, 1196, 1197; M 1390, 1391, 1394, 1395, 1396, 1397, 1398
+# al-Masjid al-Nabawī — Ṣaḥīḥayn: K 1189, 1190, 1195, 1196, 1197; M 1390, 1391, 1394, 1395, 1396, 1397, 1398; K 454, 917, 2095; M 544
 
-- pages read: K 1189–1190 (2:60), 1195–1196 (2:61), 1197 (2:61–62); M 1390 (2:1010–1011), 1391 (2:1011), 1394 (2:1012–1013), 1395 (2:1013–1014), 1396 (2:1014), 1397 (2:1014–1015), 1398 (2:1015–1016).
+- pages read: K 454 (1:98), 917 (2:9), 2095 (3:61–62); M 544 (1:386–387); K 1189–1190 (2:60), 1195–1196 (2:61), 1197 (2:61–62); M 1390 (2:1010–1011), 1391 (2:1011), 1394 (2:1012–1013), 1395 (2:1013–1014), 1396 (2:1014), 1397 (2:1014–1015), 1398 (2:1015–1016).
 - taḥqīq: the Muslim editor's notes on 1390, 1391, 1394, 1396, 1397, 1398 are entered where they bear on the mosque; the grammar note on 1397 and word glosses are not.
 - feeds: al-Masjid al-Nabawī
 - skipped: chains of transmitters; repeat chains; M 1390 second narration (the same words, printed «ما بيم»); K 1197's three other prohibitions. The building reports (K 428, M 524) are in `S 3.335 Bināʾ al-Masjid al-Nabawī`.
@@ -107,3 +107,29 @@ Abū Saʿīd al-Khudrī said: I came in to the Messenger of Allāh ﷺ in the ho
 ### M1398.03 · taḥqīq · verdict
 > هذا نص بأنه المسجد الذي أسس على التقوى، المذكور في القرآن
 (Editor's note:) This is an explicit text that it is the mosque founded on piety mentioned in the Qurʾān.
+
+## The pulpit and events in the mosque (coverage pass: K 454, 917, 2095; M 544)
+
+### K917.01 · matn · plain
+> أرسل رسول الله صلى الله عليه وآله وسلم إلى فلانة، امرأة قد سماها سهل: مري غلامك النجار أن يعمل لي أعوادا أجلس عليهن إذا كلمت الناس. فأمرته فعملها من طرفاء الغابة
+(Sahl b. Saʿd:) The Messenger of Allāh ﷺ sent to a woman whom Sahl named: "Order your slave the carpenter to make me pieces of wood that I may sit on when I speak to the people." She ordered him, and he made it from the tamarisk of al-Ghābah.
+
+### K917.02 · matn · plain
+> ثم نزل القهقرى، فسجد في أصل المنبر ثم عاد، فلما فرغ أقبل على الناس فقال: أيها الناس، إنما صنعت هذا لتأتموا ولتعلموا صلاتي
+(Sahl, after describing him praying on it:) Then he stepped down backwards and prostrated at the foot of the pulpit, then went back up; when he had finished he turned to the people and said: "O people, I did this only so that you would follow me and learn my prayer."
+
+### M544.01 · matn · plain
+> فعمل هذه الثلاث درجات
+(Sahl b. Saʿd:) He made these three steps.
+
+### K2095.01 · matn · plain
+> أن امرأة من الأنصار، قالت لرسول الله صلى الله عليه وآله وسلم: يا رسول الله، ألا أجعل لك شيئا تقعد عليه، فإن لي غلاما نجارا. قال: إن شئت
+(Jābir:) A woman of the Anṣār said to the Messenger of Allāh ﷺ: "Shall I not make you something to sit on, for I have a slave who is a carpenter?" He said: "If you wish."
+
+### K2095.02 · matn · plain
+> قعد النبي صلى الله عليه وآله وسلم على المنبر الذي صنع، فصاحت النخلة التي كان يخطب عندها، حتى كادت أن تنشق، فنزل النبي صلى الله عليه وآله وسلم حتى أخذها فضمها إليه، فجعلت تئن أنين الصبي الذي يسكت، حتى استقرت
+(Jābir: on Friday) the Prophet ﷺ sat on the pulpit that had been made, and the palm tree beside which he used to preach cried out until it almost split; the Prophet ﷺ came down, took hold of it and embraced it, and it moaned like a child being quietened until it settled.
+
+### K454.01 · matn · plain
+> لقد رأيت رسول الله صلى الله عليه وآله وسلم يوما على باب حجرتي، والحبشة يلعبون في المسجد، ورسول الله صلى الله عليه وآله وسلم يسترني بردائه، أنظر إلى لعبهم
+(ʿĀʾishah:) I saw the Messenger of Allāh ﷺ one day at the door of my chamber while the Abyssinians were playing in the mosque, the Messenger of Allāh ﷺ screening me with his cloak as I watched their play.
