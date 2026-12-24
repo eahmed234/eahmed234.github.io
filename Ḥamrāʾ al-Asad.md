@@ -27,7 +27,7 @@ He sent ahead three scouts of Aslam: Salīṭ and Nuʿmān, sons of Sufyān b. �
 
 He stayed on Monday, Tuesday and Wednesday. The Muslims gathered firewood by day, and in the evening each man lit a fire at his command; the five hundred fires were seen from far off, and word of the camp spread in every direction.[^s4.310] Their provisions were mostly dates, and [[Saʿd b. ʿUbādah]] brought thirty camels of supplies and drove animals for slaughter to the camp.[^s4.310]
 
-[[Maʿbad b. Abī Maʿbad al-Khuzāʿī|Maʿbad b. Abī Maʿbad]] of [[Banū Khuzāʿah|Khuzāʿah]], then still a polytheist, met the Prophet ﷺ there.[^s4.310] He went on to Abū Sufyān at [[al-Rawḥāʾ]], told him that Muḥammad had come out after him with a great host, and warned him against going back. This, together with Ṣafwān's words, turned Quraysh away, and they left quickly, fearing pursuit.[^s4.311] Abū Sufyān then asked a party of ʿAbd al-Qays bound for Madīnah to tell the Prophet ﷺ that Quraysh had resolved to march against him and finish off his Companions. When the riders delivered the message at Ḥamrāʾ al-Asad, the Prophet ﷺ said: "Allāh is sufficient for us, and excellent is the Disposer of affairs."[^s4.311] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] reports that Ibrāhīm ﵇ said these words when he was thrown into the fire, and Muḥammad ﷺ when he was told that the people had gathered against him.[^bukh4563]
+[[Maʿbad b. Abī Maʿbad al-Khuzāʿī|Maʿbad b. Abī Maʿbad]] of [[Banū Khuzāʿah|Khuzāʿah]], then still a polytheist, met the Prophet ﷺ there.[^s4.310] He went on to Abū Sufyān at [[al-Rawḥāʾ]], told him that Muḥammad had come out after him with a great host, and warned him against going back. This, together with Ṣafwān's words, turned Quraysh away, and they left quickly, fearing pursuit.[^s4.311] Abū Sufyān then asked a party of ʿAbd al-Qays bound for Madīnah to tell the Prophet ﷺ that Quraysh had resolved to march against him and finish off his Companions. When the riders delivered the message at Ḥamrāʾ al-Asad, the Prophet ﷺ said: "Allāh is sufficient for us, and excellent is the Disposer of affairs."[^s4.311] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] reports that Ibrāhīm ﵊ said these words when he was thrown into the fire, and Muḥammad ﷺ when he was told that the people had gathered against him.[^bukh4563]
 
 ## Revelation
 
@@ -35,7 +35,7 @@ The occasion of the verse "Those who responded to Allāh and the Messenger" ([[S
 
 ## After al-Khandaq
 
-When the confederates had withdrawn from [[Ghazwat al-Khandaq|al-Khandaq]], Jibrīl ﵇ told the Prophet ﷺ that the angels had only just returned from pursuing them as far as Ḥamrāʾ al-Asad, and that Allāh had routed them. He then brought the command to fight [[Banū Qurayẓah]].[^s5.4]
+When the confederates had withdrawn from [[Ghazwat al-Khandaq|al-Khandaq]], Jibrīl ﵊ told the Prophet ﷺ that the angels had only just returned from pursuing them as far as Ḥamrāʾ al-Asad, and that Allāh had routed them. He then brought the command to fight [[Banū Qurayẓah]].[^s5.4]
 
 ## References
 

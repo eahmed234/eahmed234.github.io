@@ -28,7 +28,7 @@ primary_source: "*Subul al-Hudā*, 6:254–260"
 
 ## Background
 
-The Arabs had been waiting, before deciding on Islam, to see how matters would turn out between the Messenger of Allāh ﷺ and [[Quraysh]]. Quraysh were the leaders and guides of the people, the people of the House and the Sanctuary, descendants of [[Ismāʿīl]] ﵇ and leaders of the Arabs, and it was they who had taken up war and opposition against him. When [[Makkah al-Mukarramah|Makkah]] was conquered and Quraysh submitted, the Arabs knew that they had no power to fight him or be his enemies, and they entered the religion of Allāh in companies.[^s6.254]
+The Arabs had been waiting, before deciding on Islam, to see how matters would turn out between the Messenger of Allāh ﷺ and [[Quraysh]]. Quraysh were the leaders and guides of the people, the people of the House and the Sanctuary, descendants of [[Ismāʿīl]] ﵊ and leaders of the Arabs, and it was they who had taken up war and opposition against him. When [[Makkah al-Mukarramah|Makkah]] was conquered and Quraysh submitted, the Arabs knew that they had no power to fight him or be his enemies, and they entered the religion of Allāh in companies.[^s6.254]
 
 ʿAmr b. Salamah ﵁ related that the Arabs had delayed their Islam until the Conquest, saying: "Leave him and his people; if he prevails over them, he is a truthful prophet." When the Conquest took place, every people hastened to accept Islam, and his father went ahead of his people in doing so.[^s6.254] Not two years passed after the conquest of Makkah before the Arabian Peninsula was firmly in faith, and all the tribes of the Arabs were professing Islam.[^s6.257]
 

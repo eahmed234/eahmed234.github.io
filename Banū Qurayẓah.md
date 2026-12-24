@@ -29,7 +29,7 @@ Banū Qurayẓah were one of the three Jewish tribes of [[al-Madīnah al-Munawwa
 
 ## Background and alliances
 
-Qurayẓah and al-Naḍīr were two brothers among the descendants of Hārūn ﵇. Qurayẓah is the name of a man whose children settled in a strong fortress near Madīnah and were called after him.[^s5.18]
+Qurayẓah and al-Naḍīr were two brothers among the descendants of Hārūn ﵊. Qurayẓah is the name of a man whose children settled in a strong fortress near Madīnah and were called after him.[^s5.18]
 
 According to one account, [[al-Aws]] and [[al-Khazraj]] made an alliance with the Jews of Yathrib and lived by it for a long time, until Qurayẓah and al-Naḍīr, fearing that they would be overcome, turned hostile and broke it.[^s3.284] In the Prophet's ﷺ time Qurayẓah were allies of al-Aws.[^s5.10] It is reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that the Jews of Qurayẓah, al-Naḍīr, Fadak and [[Khaybar]] used to find the description of the Messenger of Allāh ﷺ before he was sent, and that Madīnah would be the place of his emigration.[^s1.339]
 
@@ -49,7 +49,7 @@ The alliance with the confederates then collapsed through [[Nuʿaym b. Masʿūd]
 
 ## The siege
 
-When the Prophet ﷺ returned from the Trench and had laid down his arms, [[Jibrīl]] ﵇ came and told him to go out against Banū Qurayẓah.[^musl1769] He set out with seven days left of Dhū al-Qaʿdah,[^s5.5] after [[Ghazwat al-Khandaq|al-Khandaq]], which most date to 5 AH, though it is also reported that it was in 4 AH, a view al-Nawawī upheld.[^s4.396] The campaign is described in [[Ghazwat Banī Qurayẓah]].
+When the Prophet ﷺ returned from the Trench and had laid down his arms, [[Jibrīl]] ﵊ came and told him to go out against Banū Qurayẓah.[^musl1769] He set out with seven days left of Dhū al-Qaʿdah,[^s5.5] after [[Ghazwat al-Khandaq|al-Khandaq]], which most date to 5 AH, though it is also reported that it was in 4 AH, a view al-Nawawī upheld.[^s4.396] The campaign is described in [[Ghazwat Banī Qurayẓah]].
 
 The besieged offered to leave on the terms given to al-Naḍīr, and then on harsher ones, but the Prophet ﷺ would accept nothing but surrender to his judgement.[^s5.6] Kaʿb urged them to follow the Prophet ﷺ and believe him; they answered that they would never leave the judgement of the Torah, and they also rejected his other proposals.[^s5.7] According to one account, Thaʿlabah and Asīd, the sons of Saʿyah, and Asad b. ʿUbayd, men of Hadl who were cousins of the tribe but not of it, came down the night before the surrender, accepted Islam and secured their lives, families and property.[^s5.7][^s5.23]
 

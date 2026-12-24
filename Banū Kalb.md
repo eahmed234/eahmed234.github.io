@@ -36,7 +36,7 @@ The tribe's ancestor is named as Kalb b. Wabarah b. Thaʿlabah b. Ḥulwān b. �
 
 ## Before Islam
 
-The idols of the people of Nūḥ ﵇ later came to be among the Arabs, and Wadd belonged to Kalb at Dūmat al-Jandal.[^bukh4920]
+The idols of the people of Nūḥ ﵊ later came to be among the Arabs, and Wadd belonged to Kalb at Dūmat al-Jandal.[^bukh4920]
 
 [[Zayd b. Ḥārithah]] ﵁, whose lineage goes back to Kalb b. Wabarah,[^i1.202] was carried off as a youth by horsemen of Banū al-Qayn and came into the Prophet's ﷺ household. Some people of Kalb who made the pilgrimage saw him, and he and they recognised one another. They took word to his father, who came to [[Makkah al-Mukarramah|Makkah]] with his brother to ransom him.[^i2.495] Given the choice, Zayd chose to stay with the Prophet ﷺ.[^i2.496]
 
@@ -58,7 +58,7 @@ In Shaʿbān of the year 6 the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on a
 
 ## Notable members
 
-Diḥyah b. Khalīfah al-Kalbī ﵁ was a well-known Companion whose first campaign was [[Ghazwat al-Khandaq|al-Khandaq]], or, it is said, [[Ghazwat Uḥud|Uḥud]].[^i2.321] Jibrīl ﵇ used to come to the Prophet ﷺ in Diḥyah's form. Diḥyah carried the Prophet's ﷺ message to Caesar.[^i2.322]
+Diḥyah b. Khalīfah al-Kalbī ﵁ was a well-known Companion whose first campaign was [[Ghazwat al-Khandaq|al-Khandaq]], or, it is said, [[Ghazwat Uḥud|Uḥud]].[^i2.321] Jibrīl ﵊ used to come to the Prophet ﷺ in Diḥyah's form. Diḥyah carried the Prophet's ﷺ message to Caesar.[^i2.322]
 
 The lineage of [[Usāmah b. Zayd]] b. Ḥārithah ﵄ likewise runs back to Kalb b. Wabarah.[^i1.202]
 

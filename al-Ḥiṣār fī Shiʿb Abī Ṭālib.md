@@ -51,7 +51,7 @@ Quraysh cut the two clans off from the markets, and hastened to buy up any food 
 
 Throughout this time Abū Ṭālib would have the Messenger of Allāh ﷺ go to his bed each night, where anyone plotting against him would see him. When people slept, he had one of his sons, brothers or cousins lie in the Prophet's ﷺ bed, while the Prophet ﷺ slept in one of theirs.[^s2.378]
 
-Abū Ṭālib also composed verses against what Quraysh had done, declaring of Muḥammad ﷺ that they had found him a prophet like Mūsā ﵇.[^s2.378] Fearing that the mass of the Arabs would set upon him and his people, he composed his long ode rhyming in *lām*, in which he sought protection by the sanctuary of Makkah and courted the nobles of his people, while telling them that he would never hand over the Messenger of Allāh ﷺ and would die in his defence.[^s2.379] [[Ibn Kathīr]] judged it more powerful than the Seven *Muʿallaqāt*, and thought it likelier that it was composed after the entry into the Shiʿb.[^s2.381]
+Abū Ṭālib also composed verses against what Quraysh had done, declaring of Muḥammad ﷺ that they had found him a prophet like Mūsā ﵊.[^s2.378] Fearing that the mass of the Arabs would set upon him and his people, he composed his long ode rhyming in *lām*, in which he sought protection by the sanctuary of Makkah and courted the nobles of his people, while telling them that he would never hand over the Messenger of Allāh ﷺ and would die in his defence.[^s2.379] [[Ibn Kathīr]] judged it more powerful than the Seven *Muʿallaqāt*, and thought it likelier that it was composed after the entry into the Shiʿb.[^s2.381]
 
 ## The termite and the document
 

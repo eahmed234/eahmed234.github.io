@@ -42,9 +42,9 @@ Shās b. Qays, an aged man bitter against the Muslims, saw men of [[al-Aws]] and
 
 ## The delegation of Najrān
 
-The Christians of Najrān disputed with the Prophet ﷺ about ʿĪsā ﵇, and Allāh sent down that the likeness of ʿĪsā with Allāh is as the likeness of Ādam, whom He created from dust (3:59), with the verses that follow, including the call to mutual imprecation (3:61).[^s6.417][^s6.418] When that verse came down, the Prophet ﷺ called [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[Fāṭimah al-Zahrāʾ|Fāṭimah]], [[al-Ḥasan b. ʿAlī|al-Ḥasan]] and [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵃ and said: "O Allāh, these are my family."[^musl2404]
+The Christians of Najrān disputed with the Prophet ﷺ about ʿĪsā ﵊, and Allāh sent down that the likeness of ʿĪsā with Allāh is as the likeness of Ādam, whom He created from dust (3:59), with the verses that follow, including the call to mutual imprecation (3:61).[^s6.417][^s6.418] When that verse came down, the Prophet ﷺ called [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[Fāṭimah al-Zahrāʾ|Fāṭimah]], [[al-Ḥasan b. ʿAlī|al-Ḥasan]] and [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵃ and said: "O Allāh, these are my family."[^musl2404]
 
-The rabbis of the Jews and the Christians of Najrān also disputed before him whether Ibrāhīm ﵇ had been a Jew or a Christian, and 3:65–68 came down. Further exchanges, over whether he wished to be worshipped as the Christians worship ʿĪsā, were answered by 3:79–81.[^s6.421] The verse inviting the People of the Book to "a common word" (3:64) is quoted in the Prophet's ﷺ letter to Heraclius.[^bukh7]
+The rabbis of the Jews and the Christians of Najrān also disputed before him whether Ibrāhīm ﵊ had been a Jew or a Christian, and 3:65–68 came down. Further exchanges, over whether he wished to be worshipped as the Christians worship ʿĪsā, were answered by 3:79–81.[^s6.421] The verse inviting the People of the Book to "a common word" (3:64) is quoted in the Prophet's ﷺ letter to Heraclius.[^bukh7]
 
 ## Oaths and charity
 
@@ -86,7 +86,7 @@ Asked about "Do not think of those killed in the way of Allāh as dead" (3:169),
 
 ## Ḥamrāʾ al-Asad
 
-When the polytheists had withdrawn from Uḥud, the Prophet ﷺ feared that they would return and asked who would go after them. Seventy men answered, among them Abū Bakr and al-Zubayr ﵄. ʿĀʾishah ﵂ told ʿUrwah that these two, his forefathers, were among those meant by "those who answered Allāh and the Messenger after the wound had struck them" (3:172).[^bukh4077] The verses that follow (3:173–175) praise those who, told that the people had gathered against them, only grew in faith and said, "Allāh is sufficient for us, and excellent is the Disposer of affairs"; the one who brought them that warning is identified as [[Nuʿaym b. Masʿūd]] al-Ashjaʿī.[^s4.312] Ibn ʿAbbās said that these words were said by Ibrāhīm ﵇ when he was thrown into the fire, and by Muḥammad ﷺ when he was told that the people had gathered against him.[^bukh4563] The expedition is told under [[Ghazwat Ḥamrāʾ al-Asad]].
+When the polytheists had withdrawn from Uḥud, the Prophet ﷺ feared that they would return and asked who would go after them. Seventy men answered, among them Abū Bakr and al-Zubayr ﵄. ʿĀʾishah ﵂ told ʿUrwah that these two, his forefathers, were among those meant by "those who answered Allāh and the Messenger after the wound had struck them" (3:172).[^bukh4077] The verses that follow (3:173–175) praise those who, told that the people had gathered against them, only grew in faith and said, "Allāh is sufficient for us, and excellent is the Disposer of affairs"; the one who brought them that warning is identified as [[Nuʿaym b. Masʿūd]] al-Ashjaʿī.[^s4.312] Ibn ʿAbbās said that these words were said by Ibrāhīm ﵊ when he was thrown into the fire, and by Muḥammad ﷺ when he was told that the people had gathered against him.[^bukh4563] The expedition is told under [[Ghazwat Ḥamrāʾ al-Asad]].
 
 ## Other occasions
 

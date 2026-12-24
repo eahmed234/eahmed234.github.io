@@ -61,7 +61,7 @@ At al-Jiʿrānah a Bedouin woman came to the Prophet ﷺ, and he spread his cloa
 
 ## Complaints about the division
 
-A man said that justice had not been done in this division and that Allāh's face had not been sought by it. [[ʿAbdullāh b. Masʿūd]] reported this to the Prophet ﷺ, who asked who would be just if Allāh and His Messenger were not, and said that Mūsā ﵇ had been harmed with more than this and had been patient.[^bukh3150][^musl1062] The man was one of the Anṣār; [[al-Wāqidī]] names him as Muʿattib b. Qushayr.[^s5.404]
+A man said that justice had not been done in this division and that Allāh's face had not been sought by it. [[ʿAbdullāh b. Masʿūd]] reported this to the Prophet ﷺ, who asked who would be just if Allāh and His Messenger were not, and said that Mūsā ﵊ had been harmed with more than this and had been patient.[^bukh3150][^musl1062] The man was one of the Anṣār; [[al-Wāqidī]] names him as Muʿattib b. Qushayr.[^s5.404]
 
 Another man, Dhū al-Khuwayṣirah of Tamīm, stood over him as he was dividing and told him to be just. The Prophet ﷺ answered: "Woe to you! If justice is not with me, with whom is it?" [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to kill the man, but the Prophet ﷺ refused, lest people say that he killed his companions. He foretold that the man would have followers who would pass out of the religion as an arrow passes through its quarry.[^s5.404][^s5.405] [[Abū Saʿīd al-Khudrī]] ﵁ testified that [[ʿAlī b. Abī Ṭālib]] ﵁ fought them and that he was with him.[^s5.405]
 

@@ -33,7 +33,7 @@ Banū Qaynuqāʿ were one of the three Jewish tribes of [[al-Madīnah al-Munawwa
 
 Their allies included [[ʿAbdullāh b. Ubayy b. Salūl]] and [[ʿUbādah b. al-Ṣāmit]] ﵁,[^s4.179] and they were allies of the [[al-Khazraj|Khazraj]].[^s4.180] They had a market in Madīnah, known by their name.[^s4.179] The Prophet ﷺ once went to it,[^musl2421] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, on being shown it after he came to Madīnah, traded there.[^bukh3780]
 
-[[ʿAbdullāh b. Salām]] ﵁, a descendant of the Prophet Yūsuf ﵇, was of Banū Qaynuqāʿ and an ally of the Qawāfil of the Khazraj.[^i4.102] He was among those well known for leadership among the Jews of Banū Qaynuqāʿ when the Prophet ﷺ came. Saʿd b. Ḥunayf, Finḥāṣ and Rifāʿah b. Zayd b. al-Tābūt of the tribe were also chiefs among the Jews.[^s3.384] Zayd b. al-Luṣayt, one of Banū Qaynuqāʿ, became Muslim and then became a hypocrite; he was on the expedition of [[Ghazwat Tabūk|Tabūk]].[^s5.448] [[Mukhayrīq]], a learned rabbi of Banū al-Naḍīr, is also said to have been of Banū Qaynuqāʿ,[^s4.212][^i6.46] or of Banū Thaʿlabah b. al-Fiṭyawn.[^s4.212]
+[[ʿAbdullāh b. Salām]] ﵁, a descendant of the Prophet Yūsuf ﵊, was of Banū Qaynuqāʿ and an ally of the Qawāfil of the Khazraj.[^i4.102] He was among those well known for leadership among the Jews of Banū Qaynuqāʿ when the Prophet ﷺ came. Saʿd b. Ḥunayf, Finḥāṣ and Rifāʿah b. Zayd b. al-Tābūt of the tribe were also chiefs among the Jews.[^s3.384] Zayd b. al-Luṣayt, one of Banū Qaynuqāʿ, became Muslim and then became a hypocrite; he was on the expedition of [[Ghazwat Tabūk|Tabūk]].[^s5.448] [[Mukhayrīq]], a learned rabbi of Banū al-Naḍīr, is also said to have been of Banū Qaynuqāʿ,[^s4.212][^i6.46] or of Banū Thaʿlabah b. al-Fiṭyawn.[^s4.212]
 
 ## The covenant with the Prophet ﷺ
 

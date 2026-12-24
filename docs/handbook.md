@@ -578,6 +578,8 @@ number must agree, so this is never a blind find-and-replace:
 | ﵄ | U+FD44 | raḍiya Allāhu ʿanhumā | two people |
 | ﵅ | U+FD45 | raḍiya Allāhu ʿanhunna | a group of women |
 | ﵊ | U+FD4A | ʿalayhi al-salām | prophets and angels |
+| ﵉ | U+FD49 | ʿalayhimā al-salām | two prophets together |
+| ﵍ | U+FD4D | ʿalayhā al-salām | Maryam alone |
 | ☠ | — | — | antagonists who died in opposition |
 
 **Tags** repeat `type` first, then era (`makkan_era`), Hijrī year (`2-ah`, under the rule in **Hijrī year

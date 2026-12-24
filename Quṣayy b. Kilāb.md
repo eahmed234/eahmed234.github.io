@@ -63,7 +63,7 @@ He was the first of the sons of [[Kaʿb b. Luʾayy]] to attain a kingship in whi
 
 He built Dār al-Nadwah, where Quraysh gathered for consultation. No woman was given in marriage, no man of Quraysh married and no matter was discussed except in his house, and war banners were tied only there, by Quṣayy or one of his sons.[^s1.275] It was in this house that Quraysh later met to consult on what to do about the Prophet ﷺ.[^s3.231]
 
-Quṣayy is counted as one of the builders of the Kaʿbah, his being the seventh building, before [[Tajdīd al-Kaʿbah|that of Quraysh]].[^s1.164] He also renewed the boundary markers of the sanctuary that Ibrāhīm ﵇ had set up.[^s1.203]
+Quṣayy is counted as one of the builders of the Kaʿbah, his being the seventh building, before [[Tajdīd al-Kaʿbah|that of Quraysh]].[^s1.164] He also renewed the boundary markers of the sanctuary that Ibrāhīm ﵊ had set up.[^s1.203]
 
 ## Care of the pilgrims
 On taking charge of Makkah, Quṣayy told Quraysh that they were the neighbours of Allāh and of His House and the people of His sanctuary, and that the pilgrims, as visitors of the House, were the guests of Allāh and the most deserving of honour. He asked them to contribute food and drink for the pilgrims until they left, saying that he would have provided it himself had his wealth sufficed. He imposed a levy on their wealth, with which he prepared food, drink and milk for the pilgrims at Makkah and ʿArafah, a practice that continued until Islam arose.[^s1.275]

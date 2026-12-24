@@ -95,7 +95,7 @@ In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn �
 
 When the Prophet ﷺ entered the city, Suhayl shut himself in his house and sent ʿAbdullāh to ask for his safety, fearing he would be killed. The Prophet ﷺ granted it: «هو آمن بأمان الله فليظهر» ("He is safe by the safety of Allāh, so let him show himself").[^s5.250] He told those around him not to stare hard at Suhayl, who had sense and honour, and one like him was not ignorant of Islam. Suhayl remarked that the Prophet ﷺ had been dutiful both when young and when grown, and he went about in safety.[^s5.250]
 
-According to another report, the Prophet ﷺ came out of the Kaʿbah, put his hands on the doorposts and asked, "What do you say?" Suhayl answered: "We say good and we think good: a noble brother, the son of a noble brother, and you have the power." The Prophet ﷺ replied with the words of Yūsuf ﵇: "No blame is on you today."[^i3.177]
+According to another report, the Prophet ﷺ came out of the Kaʿbah, put his hands on the doorposts and asked, "What do you say?" Suhayl answered: "We say good and we think good: a noble brother, the son of a noble brother, and you have the power." The Prophet ﷺ replied with the words of Yūsuf ﵊: "No blame is on you today."[^i3.177]
 
 Suhayl went out with the Prophet ﷺ to [[Ghazwat Ḥunayn|Ḥunayn]] while still a polytheist and accepted Islam at al-Jiʿrānah.[^s5.250] Al-Naḍīr b. al-Ḥārith related that at [[Ḥunayn]] Suhayl was among a group of Quraysh, still on their religion, who meant to join in raiding Muḥammad ﷺ if the battle turned against him.[^s5.321] The Prophet ﷺ gave him a hundred camels as one of those whose hearts were to be won over (*al-muʾallafah*).[^i3.177][^s5.398]
 

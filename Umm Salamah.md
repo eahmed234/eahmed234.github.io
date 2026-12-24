@@ -102,7 +102,7 @@ He took her with him to [[Ghazwat Khaybar|Khaybar]].[^s5.115] At the [[Fatḥ Ma
 
 ## Character and learning
 
-She was described as outstandingly beautiful, mature in intellect and sound in judgement, and her counsel at al-Ḥudaybiyah is evidence of these last two.[^i8.406] Jibrīl ﵇ once came to the Prophet ﷺ while she was with him. She took the visitor to be Diḥyah, and did not think otherwise until she heard the Prophet's ﷺ address.[^musl2451] She is counted among the reciters of the Qurʾān from the [[al-Muhājirūn|Muhājirūn]].[^s11.332]
+She was described as outstandingly beautiful, mature in intellect and sound in judgement, and her counsel at al-Ḥudaybiyah is evidence of these last two.[^i8.406] Jibrīl ﵊ once came to the Prophet ﷺ while she was with him. She took the visitor to be Diḥyah, and did not think otherwise until she heard the Prophet's ﷺ address.[^musl2451] She is counted among the reciters of the Qurʾān from the [[al-Muhājirūn|Muhājirūn]].[^s11.332]
 
 She narrated from the Prophet ﷺ, Abū Salamah and Fāṭimah. Those who narrated from her include her children ʿUmar and Zaynab, her brother ʿĀmir, her nephew Muṣʿab b. ʿAbdillāh, her freed clients such as Nāfiʿ and Safīnah, and Successors including Saʿīd b. al-Musayyab, ʿUrwah and Sulaymān b. Yasār.[^i8.406]
 

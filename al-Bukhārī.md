@@ -35,7 +35,7 @@ He was Muḥammad b. Ismāʿīl b. Ibrāhīm b. al-Mughīrah b. Bardizbah (also 
 
 Al-Bukhārī was born on the night of Friday, 13 Shawwāl 194. His father died while he was young, and he grew up in his mother's care. Allāh inspired him to memorise ḥadīth while he was still at elementary school, and it is said that as a boy he could recite seventy thousand ḥadīths from memory. He read the well-known books at sixteen and made the ḥajj at eighteen, staying in [[Makkah al-Mukarramah|Makkah]] to seek ḥadīth. He then travelled to the other masters of ḥadīth in the lands he was able to reach, and wrote from more than a thousand shaykhs.[^b14.527]
 
-His sight had been afflicted when he was young. His mother saw Ibrāhīm al-Khalīl ﵇, who told her that Allāh had returned her son's sight because of her abundant supplication (or her weeping), and in the morning he could see.[^b14.528]
+His sight had been afflicted when he was young. His mother saw Ibrāhīm al-Khalīl ﵊, who told her that Allāh had returned her son's sight because of her abundant supplication (or her weeping), and in the morning he could see.[^b14.528]
 
 ## Memory and learning
 

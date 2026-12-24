@@ -46,7 +46,7 @@ He had relations with her by right of ownership, and nevertheless imposed the *�
 
 ## Ibrāhīm
 
-Māriyah conceived and gave birth to Ibrāhīm in al-ʿĀliyah in Dhū al-Ḥijjah of the year 8.[^i8.311] In a report of [[Anas b. Mālik|Anas]] ﵁ with a good chain, when Ibrāhīm was born something about him came into the Prophet's ﷺ mind, until Jibrīl ﵇ came to him and greeted him as "father of Ibrāhīm".[^s11.219b]
+Māriyah conceived and gave birth to Ibrāhīm in al-ʿĀliyah in Dhū al-Ḥijjah of the year 8.[^i8.311] In a report of [[Anas b. Mālik|Anas]] ﵁ with a good chain, when Ibrāhīm was born something about him came into the Prophet's ﷺ mind, until Jibrīl ﵊ came to him and greeted him as "father of Ibrāhīm".[^s11.219b]
 
 ## The accusation concerning her cousin
 

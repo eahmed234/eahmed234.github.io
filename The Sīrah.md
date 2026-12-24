@@ -113,7 +113,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
   - [[Wafd Thaqīf]] (Ramaḍān, on the return from Tabūk[^s6.296]) — the envoys of al-Ṭāʾif, whose people accepted Islam[^s6.296][^s6.297]
   - [[Wafd Tujīb]] (9 AH[^s10.202]) — thirteen men of Yemen who brought the alms due on their wealth[^s6.285]
   - [[Wafd Bahrāʾ]] — thirteen men who lodged with al-Miqdād b. ʿAmr ﵁ and became Muslims[^s6.284]
-  - [[Wafd Najrān]] — Christians who disputed about ʿĪsā ﵇[^s6.417], declined the mutual imprecation[^s6.419] and made peace on tribute[^s6.420]
+  - [[Wafd Najrān]] — Christians who disputed about ʿĪsā ﵊[^s6.417], declined the mutual imprecation[^s6.419] and made peace on tribute[^s6.420]
   - [[Wafd Banī Ḥanīfah]] — the delegation of al-Yamāmah, among whom was Musaylimah the Liar[^s6.326]
   - [[Wafd Kindah]] (10 AH[^i1.239]) — horsemen of Kindah, among them al-Ashʿath b. Qays[^i1.239]
 - [[Ḥajjat Abī Bakr al-Ṣiddīq]] (9 AH[^s12.74]) — the pilgrimage led by Abū Bakr ﵁, at which Sūrat Barāʾah was announced[^bukh369]

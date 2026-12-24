@@ -29,7 +29,7 @@ The name is read Dūmah or Dawmah, and the form Dūmāʾ is also given. The town
 
 ## The idol Wadd
 
-The idols of the people of Nūḥ ﵇ later came to be among the Arabs, and Wadd belonged to [[Banū Kalb|Kalb]] at Dūmat al-Jandal.[^bukh4920]
+The idols of the people of Nūḥ ﵊ later came to be among the Arabs, and Wadd belonged to [[Banū Kalb|Kalb]] at Dūmat al-Jandal.[^bukh4920]
 
 ## The expedition of the Prophet ﷺ
 
