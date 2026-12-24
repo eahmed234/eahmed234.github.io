@@ -1773,3 +1773,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I4.107.03 — age at al-Yamāmah printed «ثمان وثمانون», with «ثلاثون» in one manuscript (n. 5); reading taken: both given, neither preferred, no age in the frontmatter
 - 2026-12-23 · rewrite · I7.59.08–10 — the crossing at Badr and the safe-conduct for Suhayl are told in Abū Jandal's entry, against 4:107 and *Subul* 2:369; reading taken: told of ʿAbdullāh, with the other attribution reported
 - 2026-12-23 · verify · I4.107.07 — al-Balādhurī's «هو مجمع عليه» does not name what is agreed upon; it follows the reports of the emigration to al-Ḥabashah (n. 3 has a variant «مجتمع»); reading taken: said of the emigration
+
+## Thumāmah b. Uthāl
+- 2026-12-23 · verify · I3.471.02–06 — al-Wāqidī places the capture after al-ʿAlāʾ's mission of Rajab 9, against al-Muḥarram 6 (*Subul* 6:71); reading taken: both given, neither preferred, year tag `6-ah` removed
+- 2026-12-23 · verify · I3.471.04 — «لا تصل إليه أبدا» does not say whom al-ʿAlāʾ will never reach; reading taken: quoted as "You will never reach him"
