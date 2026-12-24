@@ -3293,3 +3293,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.36.12 — after «فيحرر» it is not marked whether the burial sentence is still from al-ʿUyūn; reading taken: the burial is stated as reported, with no speaker named
 - 2026-12-24 · verify · S11.36.03 — «أسلمت أخواتها حين أسلمت وبايعت معهن» is oddly worded; reading taken: as printed, "her sisters accepted Islam when she did"
 - 2026-12-24 · verify · I 8:461 — Ibn Ḥajar's «فكأنه الفراق وقع قبل ذلك» after his comment on the early marriage is unclear; reading taken: the note leaves it out
+- 2026-12-24 · fix · S 11:16 — ledger has no entry for «وقال الزبير بن بكار وغيره رقية… والأول أصح» (Ruqayyah as eldest daughter); reading taken: the note reports it, with the majority's view judged sounder
