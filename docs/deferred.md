@@ -3049,3 +3049,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū Sāʿidah
 - 2026-12-24 · rewrite · S3.204.09 — «نقيب بني ساعدة» is singular after Saʿd b. ʿUbādah and al-Mundhir b. ʿAmr, so the page does not say which of the two it names; reading taken: both are "named with Banū Sāʿidah"
+
+## Sūrat Āl ʿImrān
+- 2026-12-24 · rewrite · S4.246.82 — unclear whether «والصواب أنها نزلت في شأن الذين دعا عليهم» is still al-Ḥāfiẓ's or the author's; reading taken: it is given as al-Ḥāfiẓ's (Ibn Ḥajar's) judgement
