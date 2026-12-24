@@ -32,7 +32,6 @@ battles:
   - "[[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh]]"
   - "[[Ghazwat Buwāṭ]]"
   - "[[Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār]]"
-  - "[[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah]]"
   - "[[Ghazwat Badr al-Kubrā]]"
   - "[[Ghazwat Uḥud]]"
   - "[[Ṣulḥ al-Ḥudaybiyah]]"
@@ -64,7 +63,7 @@ His mother swore that she would never speak to him, eat or drink until he disbel
 The Companions at [[Makkah al-Mukarramah|Makkah]] used to conceal their prayer. While Saʿd was in one of the mountain passes with a group of them, the polytheists came upon them, disputed with them and found fault with their religion until they fought them. Saʿd struck one of the polytheists with the jawbone of a camel and wounded his head; it was the first blood shed in Islam.[^i3.62][^s2.320]
 
 ## Emigration and brotherhood
-He made the emigration (*hijrah*).[^b11.284] A "Saʿd", with no further name, is named with [[Bilāl b. Rabāḥ|Bilāl]] and [[ʿAmmār b. Yāsir]] ﵄ among those who arrived before the Prophet ﷺ.[^bukh3925] In one report the Prophet ﷺ [[al-Muʾākhāh|paired]] him in brotherhood with [[Muṣʿab b. ʿUmayr]];[^s3.363] in others, with [[Muḥammad b. Maslamah]].[^s3.365]
+He made the emigration (*hijrah*).[^b11.284] A "Saʿd", with no further name, is named with [[Bilāl b. Rabāḥ|Bilāl]] and [[ʿAmmār b. Yāsir]] ﵄ among those who arrived before the Prophet ﷺ.[^bukh3925] Before the hijrah, in the brotherhood made among the Muhājirūn, the Prophet ﷺ [[al-Muʾākhāh|paired]] him with [[Muṣʿab b. ʿUmayr]];[^s3.363] in the second brotherhood, made at Madīnah between the Muhājirūn and the Anṣār, he paired him with [[Muḥammad b. Maslamah]].[^s3.363][^s3.365]
 
 On coming to [[al-Madīnah al-Munawwarah|Madīnah]] the Messenger of Allāh ﷺ lay sleepless one night and said: "Would that a righteous man of my Companions would guard me tonight." The sound of weapons was heard, and Saʿd said that he had come to guard him, because fear for the Messenger of Allāh ﷺ had come into his mind. The Prophet ﷺ prayed for him and slept.[^musl2410]
 
@@ -84,7 +83,7 @@ At [[Ghazwat Uḥud|Uḥud]] the Prophet ﷺ emptied out his quiver for him and 
 
 [[ʿAbdullāh b. Jaḥsh]] asked him on that day: "Will you not pray to Allāh?" They drew aside, and Saʿd prayed to meet a fierce enemy, to overcome and kill him and to take his spoil; ʿAbdullāh said Amen, and then prayed for his own part to meet such a man and to be killed and mutilated in the cause of Allāh and His Messenger. Saʿd said that ʿAbdullāh's supplication was better than his own, for at the end of the day he saw ʿAbdullāh's nose and ear hanging on a thread.[^s10.241]
 
-He also told of a man of the polytheists who had inflicted heavy harm on the Muslims. The Prophet ﷺ told him to shoot, and Saʿd drew an arrow that had no head and struck the man in the side; he fell with his nakedness uncovered, and the Messenger of Allāh ﷺ laughed until his back teeth showed.[^musl2412] The laughter is explained as joy at the killing of an enemy, not at the man's being uncovered.[^musl2412b] According to [[al-Wāqidī]] the man was Ḥabbān b. al-ʿAriqah, who had shot an arrow that struck the hem of [[Umm Ayman]] ﵂ as she came to give drink to the wounded, and laughed at her; the Prophet ﷺ handed Saʿd an arrow, which struck Ḥabbān in the throat, and said: "Saʿd sought refuge for her."[^i3.64]
+He also told of a man of the polytheists who had inflicted heavy harm on the Muslims. The Prophet ﷺ told him to shoot, and Saʿd drew an arrow that had no head and struck the man in the side; he fell with his nakedness uncovered, and the Messenger of Allāh ﷺ laughed until his back teeth showed.[^musl2412] The laughter is explained as joy at the killing of an enemy, not at the man's being uncovered.[^musl2412b] According to [[al-Wāqidī]] the man was Ḥabbān b. al-ʿAriqah, who had shot an arrow that struck the hem of [[Umm Ayman]] ﵂ as she came to give drink to the wounded, and laughed at her; the Prophet ﷺ handed Saʿd an arrow, which struck Ḥabbān in the throat.[^i3.64]
 
 ## From al-Ḥudaybiyah to the Farewell Pilgrimage
 Saʿd was one of the witnesses to the [[Ṣulḥ al-Ḥudaybiyah|treaty of al-Ḥudaybiyah]].[^s5.56] His brother ʿUtbah had charged him to take the son of Zamʿah's slave-woman, claiming him as his own son. At the [[Fatḥ Makkah|Conquest of Makkah]] Saʿd took the boy to the Messenger of Allāh ﷺ, and ʿAbd b. Zamʿah came too; the Prophet ﷺ said that the boy was ʿAbd's brother, because he had been born on his father's bed.[^bukh4303]
@@ -127,7 +126,7 @@ When ʿUthmān was killed, he withdrew from the *fitnah* (the civil strife) and 
 Saʿd reported much from the Prophet ﷺ. Among those who reported from him were, of the Companions, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]], [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] and Jābir b. Samurah, and of the senior Followers Saʿīd b. al-Musayyab, Qays b. Abī Ḥāzim and others.[^i3.62] Two hundred and seventy ḥadīths are narrated from him, of which [[al-Bukhārī]] and [[Muslim]] agree on fifteen, al-Bukhārī alone has five and Muslim alone eighteen.[^s11.315] He told his son Muṣʿab: "My son, if you seek something, seek it with contentment, for wealth does not enrich one who has no contentment."[^s11.316] He is described as short, stout, thick-fingered, flat-nosed and hairy, and as dyeing with black.[^b11.302][^b11.303] [[al-Arqam b. Abī al-Arqam]] ﵁ left instructions that Saʿd should pray over him.[^i1.197]
 
 ## Death
-In his last illness Saʿd said: "Dig a *laḥd* (a niche grave) for me, and set up the unbaked bricks over me, as was done for the Messenger of Allāh ﷺ."[^musl966] His son Muṣʿab wept with his father's head in his lap, and Saʿd told him that Allāh would never punish him and that he was of the people of Paradise.[^b11.301] He had asked to be shrouded in a woollen cloak in which he had met the polytheists at Badr, saying that he had been keeping it for this, and he was.[^s11.316]
+In his last illness Saʿd said: "Dig a *laḥd* (a niche grave) for me, and set up the unbaked bricks over me, as was done for the Messenger of Allāh ﷺ."[^musl966] His son Muṣʿab wept with his father's head in his lap, and Saʿd said to him: "Allāh will never punish me, and I am of the people of Paradise."[^b11.301] He had asked to be shrouded in a woollen cloak in which he had met the polytheists at Badr, saying that he had been keeping it for this, and he was.[^s11.316]
 
 He died in his castle at al-ʿAqīq, ten miles from Madīnah, and was carried to Madīnah.[^s11.316] The wives of the Prophet ﷺ asked that his bier be brought through the mosque so that they might pray over him, and it was halted at their apartments while they did.[^musl973] Marwān b. al-Ḥakam, then governor of Madīnah, prayed over him, and he was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.316] He was the last of the ten and of the Muhājirūn to die.[^i3.62][^s11.316]
 

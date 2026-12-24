@@ -450,6 +450,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Saʿd b. Abī Waqqāṣ
 
+- 2026-12-24 · fix · I 3:64 (I3.64.05) — «استعاذ لها سعد» reads oddly after the shot and may be a misprint for «استقاد لها»; reading taken: the saying omitted from the note
+
 - 2026-12-24 · verify · K3925.01 — the report names «سعد» with no nasab; reading taken: emigration stated from B11.284.01, and the arrival before the Prophet ﷺ given of "a Saʿd, with no further name"
 
 - 2026-12-15 · rewrite · I 3:62 — «وقيل ست. وقيل سبع. وقيل ثمان. والثاني أشهر» gives no tens and names no year; reading taken: tens understood from 51, and "the second" is 56
