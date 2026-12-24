@@ -2345,3 +2345,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S4.250.01 — *Subul* prints «فاطمة بنت عمرة» and «مجزعا» where Muslim 2471 has «عمرو» and «مجدعا»; reading taken: notes follow the Ṣaḥīḥayn wording
 - 2026-12-24 · rewrite · K1352, I4.163.01–03 — Jābir moved his father to a grave of his own after six months, while Mālik's report has him and ʿAmr b. al-Jamūḥ in one grave when the torrent exposed it; reading taken: both reported, not reconciled
 - 2026-12-24 · rewrite · I8.348.02 — al-Shumūs bint ʿAmr b. Ḥarām b. Thaʿlabah is not called ʿAbdullāh's sister on the page; reading taken: not mentioned
+- 2026-12-24 · verify · S4.214.01, S4.226.01–07 — three accounts of who set out to carry the body (Hind; Jābir sent by his sisters; Jābir's paternal aunt); reading taken: all three reported, not reconciled, no one identified with another

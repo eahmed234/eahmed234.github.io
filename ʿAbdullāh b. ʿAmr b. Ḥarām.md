@@ -26,7 +26,7 @@ role: "Naqīb at al-ʿAqabah"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
   - "[[Ghazwat Uḥud|Uḥud]]"
-death: "Killed at Uḥud"
+death: "Killed at Uḥud, Shawwāl 3 AH"
 burial: "Uḥud"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:162–163, no. 4856); [[Subul al-Hudā war-Rashād]] (vols. 3–4)"
 ---
@@ -35,11 +35,11 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:162–163, no. 
 
 *Abū Jābir, naqīb of al-ʿAqabah and martyr of Uḥud*
 
-ʿAbdullāh b. ʿAmr b. Ḥarām ﵁, Abū Jābir, was one of the [[al-Anṣār|Anṣār]], a *naqīb* (leader of his people) at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]] who fought at [[Ghazwat Badr al-Kubrā|Badr]] and was martyred at [[Ghazwat Uḥud|Uḥud]].[^i4.162] He was the father of the Companion [[Jābir b. ʿAbdillāh]] ﵁, to whom the Prophet ﷺ said that the angels had shaded his father with their wings.[^bukh1244]
+ʿAbdullāh b. ʿAmr b. Ḥarām ﵁, Abū Jābir,[^s3.202] was one of the [[al-Anṣār|Anṣār]] and a *naqīb* (leader of his people) at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]]. He is counted among the people of [[Ghazwat Badr al-Kubrā|Badr]], and was martyred at [[Ghazwat Uḥud|Uḥud]].[^i4.162] He was the father of the Companion [[Jābir b. ʿAbdillāh]] ﵁.[^i4.162] The Prophet ﷺ said that the angels did not cease to shade ʿAbdullāh's body with their wings until it was lifted up.[^bukh1244]
 
 ## Lineage and family
 
-He was ʿAbdullāh b. ʿAmr b. Ḥarām b. Thaʿlabah b. Ḥarām, al-Anṣārī al-Khazrajī al-Salamī.[^i4.162] His sister Hind bint ʿAmr ﵂ was the wife of [[ʿAmr b. al-Jamūḥ]] ﵁.[^s4.214] Another sister was [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂.[^bukh1244][^musl2471] Besides Jābir he left daughters, six in number;[^bukh4053] in another report Jābir gives the number as nine.[^bukh4052]
+He was ʿAbdullāh b. ʿAmr b. Ḥarām b. Thaʿlabah b. Ḥarām, al-Anṣārī al-Khazrajī al-Salamī.[^i4.162] His sister Hind bint ʿAmr ﵂ was the wife of [[ʿAmr b. al-Jamūḥ]] ﵁.[^s4.214] Another sister was Fāṭimah ﵂.[^bukh1244][^musl2471] Besides Jābir he left daughters, six in number;[^bukh4053] in another report Jābir gives the number as nine.[^bukh4052]
 
 ## Islam and al-ʿAqabah
 
@@ -57,23 +57,23 @@ In one report, ʿAbdullāh told Jābir that he might stay among the onlookers fr
 
 ### Death
 
-He was the first to be killed the next morning.[^bukh1351] His killer was Sufyān b. ʿAbd Shams, the father of Abū al-Aʿwar al-Sulamī.[^s4.215] His body had been mutilated,[^bukh1293] its nose and ears cut off,[^musl2471b] and it was brought and placed before the Messenger of Allāh ﷺ covered with a cloth.[^bukh1293] Jābir kept uncovering his father's face and weeping. People forbade him, but the Prophet ﷺ did not. When Fāṭimah began to weep, the Prophet ﷺ said: "Whether you weep or do not weep, the angels did not cease to shade him with their wings until you lifted him up."[^bukh1244]
+He was the first to be killed the next morning.[^bukh1351] Uḥud was in Shawwāl of the year 3.[^s4.339] His killer was Sufyān b. ʿAbd Shams, the father of Abū al-Aʿwar al-Sulamī.[^s4.215] His body had been mutilated,[^bukh1293] its nose and ears cut off,[^musl2471b] and it was brought and placed before the Messenger of Allāh ﷺ covered with a cloth.[^bukh1293] Jābir kept uncovering his father's face and weeping. People forbade him, but the Prophet ﷺ did not. When Fāṭimah began to weep, the Prophet ﷺ said: "Whether you weep or do not weep, the angels did not cease to shade him with their wings until you lifted him up."[^bukh1244]
 
 ### Burial
 
-Hind loaded her brother, her son Khallād and her husband ʿAmr on a camel to bury them in Madīnah. The camel knelt instead of going there, and moved quickly once she turned it back towards Uḥud. The Prophet ﷺ told her that the angels had been shading her brother from the time he was killed, waiting to see where he would be buried. He stayed until the dead had been buried, and told her that they had become companions in Paradise.[^s4.214] In another report Jābir's sisters sent him with a camel to carry their father to the graveyard of [[Banū Salimah]], but the Messenger of Allāh ﷺ said that he was to be buried nowhere but with his companions at Uḥud.[^s4.226]
+Hind loaded her brother, her son Khallād and her husband ʿAmr on a camel to bury them in Madīnah. The camel knelt instead of going there, and moved quickly once she turned it back towards Uḥud. The Prophet ﷺ told her that the angels had been shading her brother from the time he was killed, waiting to see where he would be buried. He stayed until the dead had been buried, and told her that they had become companions in Paradise.[^s4.214] In another report Jābir's sisters sent him with a camel to carry their father to the graveyard of [[Banū Salimah]], but the Messenger of Allāh ﷺ said that he was to be buried nowhere but with his companions at Uḥud. In yet another, Jābir's paternal aunt carried his father and his maternal uncle on a camel into Madīnah, until a man came calling out that the Messenger of Allāh ﷺ ordered the slain to be taken back and buried where they had been killed.[^s4.226]
 
-The slain of Uḥud were buried in their blood, without being washed and without a funeral prayer.[^bukh1343] When ordering their burial, the Prophet ﷺ told the people to look for ʿAmr b. al-Jamūḥ and ʿAbdullāh and put them in one grave, since they had been sincere friends in this world.[^s4.225] Jābir said that another man was buried with his father in one grave.[^bukh1351] He was not at ease leaving him with another, and after six months took him out and found him almost as he had been on the day he laid him there, apart from his ear.[^bukh1351] He then put him in a grave on his own.[^bukh1352]
+The slain of Uḥud were buried in their blood, without being washed and without a funeral prayer.[^bukh1343] Jābir said that his father and his uncle were shrouded in one striped cloth.[^s4.225] When ordering the burial of the slain, the Prophet ﷺ told the people to look for ʿAmr b. al-Jamūḥ and ʿAbdullāh and put them in one grave, since they had been sincere friends in this world.[^s4.225] Jābir said that another man was buried with his father in one grave.[^bukh1351] He was not at ease leaving him with another, and after six months took him out and found him almost as he had been on the day he laid him there, apart from his ear.[^bukh1351] He then put him in a grave on his own.[^bukh1352] In another report Jābir said that when he moved his father after six months, he found nothing about him changed except some hairs of his beard that the earth had touched.[^i4.162]
 
 According to a report that had reached ʿAbd al-Raḥmān b. Abī Ṣaʿṣaʿah, a torrent dug away the grave of ʿAmr b. al-Jamūḥ and ʿAbdullāh, who were in one grave. When they were dug up they were found unchanged, as though they had died the day before. One of them had been buried with his hand on his wound; when the hand was moved away and released, it returned to its place. Forty-six years had passed between the two times.[^i4.163]
 
 ## His debt
 
-ʿAbdullāh died owing a debt. Jābir asked the Prophet ﷺ to get the creditors to remit part of it, but they would not. The Prophet ﷺ then sat by the dates and told Jābir to measure them out, and after all had been paid the dates seemed undiminished.[^bukh2127] One creditor, a Jew, was owed thirty *wasq*s (a measure); Jābir paid him in full and had seventeen *wasq*s left.[^bukh2396] In another report he paid all his father's creditors and had thirteen *wasq*s over.[^bukh2709]
+ʿAbdullāh died owing a debt. Jābir asked the Prophet ﷺ to get the creditors to remit part of it, but they would not. The Prophet ﷺ then sat on top of the dates, or in the middle of them, and told Jābir to measure them out to the creditors; after all had been paid, the dates seemed undiminished.[^bukh2127] One creditor, a Jew, was owed thirty *wasq*s (a measure); Jābir paid him in full and had seventeen *wasq*s left.[^bukh2396] In another report he paid all his father's creditors and had thirteen *wasq*s over.[^bukh2709]
 
 ## Merits
 
-The Prophet ﷺ found Jābir downcast over his father's death and the debt and dependants he had left.[^i4.162] He gave him the good news that Allāh had never spoken to anyone except from behind a veil, but had given his father life and spoken to him face to face. Allāh told him to wish for what he would be given, and ʿAbdullāh asked to be returned to life to be killed for His sake a second time. Allāh answered that He had already decreed that the dead do not return. ʿAbdullāh then asked that word be conveyed to those he had left behind, and Qurʾān 3:169, "Do not think of those killed in the way of Allāh as dead", came down.[^s4.251] In a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, ʿAbdullāh said that he had not worshipped Allāh as He should be worshipped, and wished to return to the world to be killed once more before His Prophet.[^s4.251]
+The Prophet ﷺ found Jābir downcast over his father's death and the debt and dependants he had left.[^i4.162] He gave him the good news that Allāh had never spoken to anyone except from behind a veil, but had given his father life and spoken to him face to face. Allāh told him to wish for what he would be given, and ʿAbdullāh asked to be given life so that he might fight for His sake a second time. Allāh answered that He had already decreed that the dead do not return. ʿAbdullāh then asked that word be conveyed to those he had left behind, and Qurʾān 3:169, "Do not think of those killed in the way of Allāh as dead", came down.[^s4.251] In a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, ʿAbdullāh said that he had not worshipped Allāh as He should be worshipped, and wished to return to the world to be killed once more before His Prophet.[^s4.251]
 
 The Prophet ﷺ also prayed that Allāh reward the Anṣār well, especially ʿAbdullāh b. ʿAmr b. Ḥarām and [[Saʿd b. ʿUbādah]].[^i3.56] In another wording the prayer singles out the family of ʿAmr b. Ḥarām.[^i4.163]
 
@@ -103,9 +103,10 @@ The Prophet ﷺ also prayed that Allāh reward the Anṣār well, especially ʿA
 [^s4.188]: *Subul al-Hudā*, 4:188.
 [^s4.214]: *Subul al-Hudā*, 4:214.
 [^s4.215]: *Subul al-Hudā*, 4:215; the dream from Muḥammad b. ʿUmar (al-Wāqidī) and his teachers.
-[^s4.225]: *Subul al-Hudā*, 4:225, from Ibn Isḥāq, from old men of Banū Sulaym.
+[^s4.225]: *Subul al-Hudā*, 4:225; the order to bury the two together from Ibn Isḥāq, from old men of Banū Sulaym.
 [^s4.226]: *Subul al-Hudā*, 4:226, from Aḥmad, Abū Dāwūd and al-Nasāʾī.
 [^s4.251]: *Subul al-Hudā*, 4:251; the first report from al-Tirmidhī, who graded it *ḥasan*, Ibn Mājah and Ibn Khuzaymah.
+[^s4.339]: *Subul al-Hudā*, 4:339.
 [^i3.56]: *al-Iṣābah*, no. 3180 (3:56), from Abū Yaʿlā.
 [^i4.162]: *al-Iṣābah*, no. 4856 (4:162).
 [^i4.163]: *al-Iṣābah*, no. 4856 (4:163); the grave from Mālik's *al-Muwaṭṭaʾ*, the prayer's other wording from al-Nasāʾī.
