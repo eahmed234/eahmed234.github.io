@@ -36,7 +36,7 @@ He was among those present at al-ʿAqabah and at Badr.[^i5.278] On the Prophet's
 
 At Khaybar the Prophet ﷺ ordered the spoils to be gathered and appointed Farwah over them. They were divided into five parts, and the Prophet ﷺ ordered four of the fifths to be sold to whoever wished; Farwah sold them, and that was divided among the Prophet's ﷺ Companions.[^s5.143]
 
-The Prophet ﷺ used to send him to estimate (*kharṣ*) the fruit of the people of Madīnah.[^i5.278] On entering a garden he would count the clusters of dates in it and multiply them one by another according to what he saw in them, and he would not err.[^i5.279]
+The Prophet ﷺ used to send him to estimate (*kharṣ*) the fruit of the people of Madīnah.[^i5.278] On entering a garden he would count the clusters of dates in it and multiply them one by another according to what he saw in them, and he would not err.[^i5.278][^i5.279]
 
 He was one of those who led two horses in the way of Allāh with the Messenger of Allāh ﷺ, and every year he gave a thousand *wasq* from his date palms in charity.[^i5.279] Jarīr b. ʿAbdullāh al-Bajalī stayed with him when he came to the Prophet ﷺ.[^s6.312]
 
@@ -55,7 +55,7 @@ Ibn Sīrīn and Ibn Waḍḍāḥ used to say that Mālik left him unnamed only 
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
 
-[^i5.278]: *al-Iṣābah*, no. 6993 (5:278), from Ibn Ḥibbān, Ibn Isḥāq and others, Abū ʿUmar, and ʿAbd al-Razzāq.
+[^i5.278]: *al-Iṣābah*, no. 6993 (5:278), from Ibn Ḥibbān, Ibn Isḥāq and others, Abū ʿUmar, ʿAbd al-Razzāq, and Rāfiʿ b. Khadīj.
 [^i5.278t]: *al-Iṣābah*, no. 6993 (5:278 n. 4) (taḥqīq).
 [^i5.279]: *al-Iṣābah*, no. 6993 (5:279), from Rāfiʿ b. Khadīj, Wathīmah, Abū ʿUmar and al-Dānī.
 [^s3.273]: *Subul al-Hudā*, 3:273.
