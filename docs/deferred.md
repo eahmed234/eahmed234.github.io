@@ -2621,3 +2621,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.280.03 — «وكان رئيس أهل مكة» after the mother's nasab: who was head of the people of Makkah is not clear; reading taken: no one is named for it
 - 2026-12-24 · ledger · S1.280.04, S1.283.14 — the two lists of sons differ («ريص»/«ريث», «محارب»/«محارث», Qays only in the first); reading taken: both lists recorded as printed
 - 2026-12-24 · ledger · S1.280.21 — «وأمه ليلى بنت الحارث» closes the section on Ghālib just after a clause about his son Taym al-Adram: whose mother is meant is not clear; reading taken: she is not named as Fihr's wife
+
+## Ilyās b. Muḍar
+- 2026-12-24 · ledger · S1.289.09, S1.289.15 — «ابن الزبير» (with «رضي الله تعالى عنهما» at the second), while the same section cites «الزبير»; reading taken: written "Ibn al-Zubayr" as printed, not identified
+- 2026-12-24 · ledger · S1.289.09 — the print does not mark where Ibn al-Zubayr's words end; reading taken: the narration through the Arabs' honouring him is read as his
+- 2026-12-24 · ledger · S1.288.04 — the list of sons «مدركة وعمرو وعامر وعمير» names Mudrikah beside ʿAmr and ʿĀmir; reading taken: recorded as printed, Mudrikah being the nickname of one of the two
+- 2026-12-24 · ledger · S1.289.05 — whether the kunyah Abū ʿAmr belongs to the report of the name Ḥabīb; reading taken: given as part of what "some related"
+- 2026-12-24 · ledger · S1.288.15 — the sense and addressee of the second half of the verse; reading taken: rendered literally, no addressee named
