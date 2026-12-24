@@ -1771,6 +1771,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.125.03 — the chain prints «زكريا بن عامر- هو الشعبي»; reading taken: a note names only al-Shaʿbī
 - 2026-12-23 · ledger · I4.126.04 — ʿAlī's saying prints «إلى الغيث» (rain), where the sense suggests another word; reading taken: rendered as printed
 - 2026-12-23 · ledger · I4.127.11 — «في العضل» may stand for «المعضل»; reading taken: left as al-ʿaḍl, a note does not explain it
+- 2026-12-23 · rewrite · S11.121.09 — Abū ʿUmar judges "the first" age sound without saying which; reading taken: verdict not reported
+- 2026-12-23 · rewrite · I4.131.03 — "they agreed" on the year 68 against other years listed on the same page; reading taken: 68 given as the majority's sound view
+- 2026-12-23 · rewrite · S11.133.01 — «علي البحار» may be a misprint; reading taken: the note writes ʿAlī without the epithet
 - 2026-12-23 · ledger · I4.130.04 — the speaker of «مات رباني هذه الأمة» is not named in the text (manuscript A: Ibn al-Ḥanafiyyah); reading taken: no speaker named
 - 2026-12-23 · ledger · I4.130.05 — the print has «نصلي عليه ابن الحنفية»; reading taken: Ibn al-Ḥanafiyyah prayed over him
 - 2026-12-23 · ledger · I4.131.03 — «واتفقوا» on death at al-Ṭāʾif in 68, on the same page as views of 65 and 67; reading taken: 68 is given as the sound view of the majority, with the other years, and no agreement on the year is claimed
