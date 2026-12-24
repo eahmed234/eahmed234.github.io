@@ -2372,3 +2372,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · K1352, I4.163.01–03 — Jābir moved his father to a grave of his own after six months, while Mālik's report has him and ʿAmr b. al-Jamūḥ in one grave when the torrent exposed it; reading taken: both reported, not reconciled
 - 2026-12-24 · rewrite · I8.348.02 — al-Shumūs bint ʿAmr b. Ḥarām b. Thaʿlabah is not called ʿAbdullāh's sister on the page; reading taken: not mentioned
 - 2026-12-24 · verify · S4.214.01, S4.226.01–07 — three accounts of who set out to carry the body (Hind; Jābir sent by his sisters; Jābir's paternal aunt); reading taken: all three reported, not reconciled, no one identified with another
+
+## Abū Sufyān b. al-Ḥārith
+
+- 2026-12-24 · ledger · I7.151.03 — the print has «والمغيرة أخوه»; the editors' footnote gives «أبوه» from one manuscript; reading taken: "al-Mughīrah was his brother", as printed
+- 2026-12-24 · ledger · I7.153.10 — «فصلى عليه» names no subject; reading taken: ʿUmar, named just before, prayed over him
+- 2026-12-24 · ledger · S11.135.08 — the print has «وقيل: بل لقيهما هو وعبد الله بن أبي أمية», which does not construe (who met whom); reading taken: Abū Sufyān and ʿAbd Allāh b. Abī Umayyah met the Prophet ﷺ between al-Suqyā and al-ʿArj
+- 2026-12-24 · ledger · S11.135.09 — Umm Salamah's words are garbled («لا تكفر», missing from one manuscript); reading taken: only that she spoke to him of his two cousins, her sentence not quoted
+- 2026-12-24 · ledger · S11.135.10 — the print has «أنت رسول الله … من قبل وجهه», evidently for «ائت»; reading taken: ʿAlī told him to go to the Prophet ﷺ from in front of his face
+- 2026-12-24 · ledger · S11.136.14 — after «وكعب», «وله رواية وكان يلقب ببه» has no clear referent (11:137 gives the nickname to al-Ḥārith b. Nawfal); reading taken: attached to no one
+- 2026-12-24 · ledger · M2489.01 — the print has «ائذن لي في سفيان» (the second wording says «ولم يذكر أبا سفيان»); reading taken: "(Abū) Sufyān", identified by the editor's note as b. al-Ḥārith (taḥqīq)
+- 2026-12-24 · ledger · S6.247.01 — the narrator is printed «عمرو بن عمرة», in a chapter headed ʿAmr b. Murrah al-Juhanī; reading taken: the narrator's name as printed
+- 2026-12-24 · rewrite · S11.135.08, S5.213.01 — where he met the Prophet ﷺ (al-Abwāʾ; between al-Suqyā and al-ʿArj; Naqb al-ʿUqāb) and whether with Jaʿfar or ʿAbd Allāh b. Abī Umayyah; reading taken: all given in the narrative, none preferred
