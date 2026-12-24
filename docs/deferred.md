@@ -2747,3 +2747,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I7.008.02 — who «وليست له صحبة» refers to; reading taken: the father of al-Arqam al-Makhzūmī, ʿAbd Manāf
 - 2026-12-24 · verify · B 10:649 — a death list calls ʿAbd Allāh b. al-Arqam b. Abī al-Arqam a convert of the Conquest year, against Ibn ʿAbd al-Barr (I1.198.04), for whom ʿAbd Allāh's father is the Zuhrī; reading taken: Ibn ʿAbd al-Barr's correction only
 - 2026-12-24 · verify · B10.350.01 — who the «قال» before Abū Bakr's bringing al-Arqam is (ʿUthmān or the narrator); reading taken: "an account of the Islam of ʿUthmān", no speaker named
+
+## Āminah bint Wahb
+
+- 2026-12-24 · ledger · S2.120.08 — whether «وكانت أمه قدمت به على أخواله» is still Ibn Saʿd speaking; reading taken: stated without a speaker
+- 2026-12-24 · ledger · S2.124.03 — who «الشيخ» is (not named on 2:120-128); reading taken: "al-Shaykh", unnamed
