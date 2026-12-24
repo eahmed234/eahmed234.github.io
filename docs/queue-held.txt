@@ -2,3 +2,4 @@
 Wāqid b. ʿAbdillāh	2026-12-24 04:07	2 major after the re-audit: GAP · MAJOR · Badr; GAP · MAJOR · Name and lineage (review/Wāqid b. ʿAbdillāh.blind.md, .blind.1.md, .fixes.md)
 Quraysh	2026-12-24 04:50	1 major after the re-audit: GAP · MAJOR · Opposition to the Prophet ﷺ (review/Quraysh.blind.md, .blind.1.md, .fixes.md)
 Sūrat al-Baqarah	2026-12-24 05:29	2 major after the re-audit: GAP · MAJOR · Recitation and memory; GAP · MAJOR · Recitation and memory (review/Sūrat al-Baqarah.blind.md, .blind.1.md, .fixes.md)
+Sūrat al-Nisāʾ	2026-12-24 07:15	2 major after the re-audit: GAP · MAJOR · Obedience and judgement; GAP · MAJOR · Obedience and judgement (review/Sūrat al-Nisāʾ.blind.md, .blind.1.md, .fixes.md)
