@@ -45,7 +45,7 @@ Khunays was present at Badr and died at Madīnah.[^bukh4005] When Ḥafṣah was
 
 The wounds of which Khunays died are placed at Badr or at [[Ghazwat Uḥud|Uḥud]]. Each view has had those who preferred it, and the first is the better known.[^s11.184] On the first view the Prophet ﷺ married Ḥafṣah in Shaʿbān, thirty months after his [[al-Hijrah ilā al-Madīnah|hijrah]]; on the second, after Uḥud.[^s11.184]
 
-[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that a wound received on the day of Uḥud caused his death.[^i2.291] The marriage is dated to year 2 of the hijrah by [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] and to year 3 by another; Ibn Ḥajar judges year 3 the stronger, on the ground that Ḥafṣah's husband was killed at Uḥud that year.[^i8.86]
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that a wound received on the day of Uḥud caused his death.[^i2.291] The marriage is dated to year 2 of the hijrah by Abū ʿUbaydah and to year 3 by another; Ibn Ḥajar judges year 3 the stronger, on the ground that Ḥafṣah's husband was killed at Uḥud that year.[^i8.86]
 
 In the narration of Maʿmar his name appears as Ḥubaysh; al-Ḥumaydī judged this a miscopying.[^i2.291]
 
