@@ -2,7 +2,7 @@
 
 - pages read: K 2731–2732 (the whole report); ledgered here only the treaty's term of return and the report's closing part on Abū Baṣīr. Found from the *Subul* matn's «وفي الصحيح» (S 5:62, S5.62.06).
 - taḥqīq: no entries taken.
-- feeds: Abū Baṣīr (ʿUtbah b. Usayd), Sūrat al-Fatḥ
+- feeds: Abū Baṣīr (ʿUtbah b. Usayd), Sūrat al-Fatḥ, al-Ḥudaybiyah
 - skipped: the rest of the report (the march to al-Ḥudaybiyah, the envoys, the writing of the treaty, Abū Jandal's arrival in chains, ʿUmar's questions, the sacrifice, the believing women).
 - unsettled: none.
 
