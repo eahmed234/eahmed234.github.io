@@ -2600,3 +2600,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · S6.439.05 — whose words «وبمجموع هذه الطرق يعلم أن الحديث ضعيف لا موضوع» are, after «قلت»; reading taken: the verdict given, with no speaker named
 - 2026-12-24 · ledger · M2814.01 — *Subul* 11:459 gives the report of the companion from the jinn as al-Bukhārī's, but it was found in Muslim only; reading taken: the report is entered and cited from Muslim no. 2814
+- 2026-12-24 · rewrite · S 4:42, 10:263, 11:459 — whether every report of «الشيطان» is of Iblīs; reading taken: al-Shayṭān kept as an alias (4:42), and reports naming only al-Shayṭān, an ʿifrīt or a companion keep their own wording
