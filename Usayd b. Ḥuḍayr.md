@@ -72,13 +72,13 @@ Before the march to [[Ghazwat Uḥud|Uḥud]], he and Saʿd b. Muʿādh told the
 
 When [[Ghazwat Banī al-Naḍīr|Banī al-Naḍīr]] were expelled, Usayd owed Abū Rāfiʿ Sallām b. Abī al-Ḥuqayq 120 dinars, due in a year. Abū Rāfiʿ settled for his capital of 80 dinars and cancelled the rest.[^s4.324]
 
-On the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], the Prophet ﷺ set out at an unusual hour after hearing what [[ʿAbdullāh b. Ubayy b. Salūl|Ibn Ubayy]] had said. The first to meet him was [[Saʿd b. ʿUbādah]] ﵁; it is also said to have been Usayd, which [[Ibn Isḥāq]] affirms. This man said that the Prophet ﷺ was the mightier and could expel Ibn Ubayy if he wished, but asked him to be gentle, since Ibn Ubayy's people had been preparing to crown him when the Prophet ﷺ came, and he believed he had been robbed of a kingdom.[^s4.349][^s4.350] Later, when Zayd b. al-Luṣayt, a hypocrite, gloated over the loss of the Prophet's ﷺ she-camel, Usayd told him that, if only he knew it would please the Messenger of Allāh ﷺ, he would run him through with his spear.[^s4.351][^s4.352]
+On the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], the Prophet ﷺ set out at an unusual hour after hearing what [[ʿAbdullāh b. Ubayy b. Salūl|Ibn Ubayy]] had said. The first to meet him was [[Saʿd b. ʿUbādah]] ﵁; it is also said to have been Usayd, which [[Ibn Isḥāq]] affirms. This man said that the Prophet ﷺ was the mightier and could expel Ibn Ubayy if he wished, but asked him to be gentle, since Ibn Ubayy's people had been preparing to crown him when the Prophet ﷺ came, and he believed he had been robbed of a kingdom.[^s4.349][^s4.350] Later, when Zayd b. al-Luṣayt, a hypocrite, gloated over the loss of the Prophet's ﷺ she-camel, Usayd told him that, if only he knew it would please the Messenger of Allāh ﷺ, he would pierce Zayd's testicles with his spear.[^s4.351][^s4.352]
 
 ### Al-Khandaq and Banū Qurayẓah
 
 At [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ was about to make terms with [[Ghaṭafān]] over a third of Madīnah's dates when Usayd arrived with his spear, not knowing what had been said. On learning what they wanted, he told [[ʿUyaynah b. Ḥiṣn]], who had his legs stretched out before the Prophet ﷺ, to draw them in. He then said that if this was a command from heaven the Prophet ﷺ should carry it out, but otherwise they would give Ghaṭafān nothing but the sword.[^s4.376] He held the edge of the trench with two hundred Muslims and skirmished for a while with the polytheist horse under [[Khālid b. al-Walīd]].[^s4.380] According to [[al-Wāqidī]] he was also among those sent to learn whether [[Banū Qurayẓah]] had broken their pact,[^s4.374] and he rebuked Kaʿb b. Asad for reviling his master.[^s4.374]
 
-At the siege of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] he went ahead of the Prophet ﷺ and told them that the Muslims would not leave their fortress until they died of hunger.[^s5.6] Later, when it was said that al-Aws disliked the killing of Banū Qurayẓah, he asked the Prophet ﷺ to distribute them among every quarter of al-Aws.[^s5.12]
+At the siege of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] he went ahead of the Prophet ﷺ and told them: "Enemies of Allāh, we will not leave your fortress until you die of hunger."[^s5.6] Later, when it was said that al-Aws disliked the killing of Banū Qurayẓah, he asked the Prophet ﷺ to distribute them among every quarter of al-Aws.[^s5.12]
 
 ### Al-Ḥudaybiyah and Khaybar
 
@@ -112,7 +112,7 @@ Usayd has ḥadīths in the two *Ṣaḥīḥs* and elsewhere.[^i1.234] In one, 
 
 ## After the Prophet ﷺ
 
-When the Anṣār gathered to Saʿd b. ʿUbādah in the [[Saqīfat Banī Sāʿidah|*saqīfah* of Banū Sāʿidah]], Usayd sided with the [[al-Muhājirūn|Muhājirūn]] and Abū Bakr, among Banū ʿAbd al-Ashhal.[^s12.311] He and [[Bashīr b. Saʿd]] ﵁ raced to pledge allegiance to Abū Bakr; [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ got there first, and then the two pledged together.[^s12.313] He was also among those who came with ʿUmar to ʿAlī and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄ at the house of [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂.[^s12.317] Abū Bakr did not put anyone of the Anṣār before him.[^i1.235] He came to al-Shām with ʿUmar.[^b10.102]
+When the Anṣār gathered to Saʿd b. ʿUbādah in the [[Saqīfat Banī Sāʿidah|*saqīfah* of Banū Sāʿidah]], Usayd sided with the [[al-Muhājirūn|Muhājirūn]] and Abū Bakr, among Banū ʿAbd al-Ashhal.[^s12.311] He and [[Bashīr b. Saʿd]] ﵁ raced to pledge allegiance to Abū Bakr; [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ got there first, and then the two pledged together; some narrations of [[Ibn Isḥāq]], and [[Ibn Saʿd]], have it that Bashīr pledged before ʿUmar.[^s12.313] Usayd was also among those who came with ʿUmar to ʿAlī and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄ at the house of [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂.[^s12.317] Abū Bakr did not put anyone of the Anṣār before him.[^i1.235] He came to al-Shām with ʿUmar.[^b10.102]
 
 ## Death
 
