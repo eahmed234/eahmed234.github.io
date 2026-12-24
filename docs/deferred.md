@@ -3111,3 +3111,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū al-Muṭṭalib
 - 2026-12-24 · rewrite · S4.114.61 — the Badr roll prints Misṭaḥ's ancestor as «عبد المطلب», where *al-Iṣābah* 6:74 and *Subul* 6:13 have «المطلب»; reading taken: al-Muṭṭalib
 - 2026-12-24 · verify · S4.106.61, I3.360.01 — no cited page calls al-Ṭufayl ʿUbaydah's brother or al-Ṣalt Qays's; only the matching nasab; reading taken: each named by nasab, "brother" not said
+
+## al-ʿArīsh
+- 2026-12-24 · rewrite · K 2915 — the report places the Prophet ﷺ in a *qubbah* and does not call it the *ʿarīsh* (*Subul* 4:38 quotes it among the supplication reports without saying so); reading taken: the note gives the report with the word *qubbah* and does not state that the two are one
