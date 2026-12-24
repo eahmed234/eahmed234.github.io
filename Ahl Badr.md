@@ -55,7 +55,7 @@ Al-Ṣāliḥī devotes a section to the spiritual station of the Badriyyūn, an
 
 ## 3. The Martyrs
 Among those who fell at Badr, this vault records
-**[[ʿUmayr b. al-Ḥumām]]** ﵁, the first of the Anṣār to be martyred, and
+**[[ʿUmayr b. al-Ḥumām]]** ﵁, of Banū Salimah, and
 **[[ʿUbaydah b. al-Ḥārith]]** ﵁, who died of his wounds on the return and lies at
 **[[Wādī al-Ṣafrāʾ]]**.
 
