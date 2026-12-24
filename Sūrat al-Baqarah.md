@@ -30,6 +30,8 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (3:370–409)"
 
 The words «Children of Israel, remember My favour» and «fulfil My covenant» (2:40) were addressed to the rabbis of the Jews, the covenant being the one laid upon them regarding the Prophet ﷺ when he came to them. The command not to confound truth with falsehood (2:42) was a command not to conceal the truth when they knew that Muḥammad ﷺ is the Messenger of Allāh.[^s3.376]
 
+Before the Prophet ﷺ came, the Jews of [[al-Madīnah al-Munawwarah|Madīnah]], when they fought the Arab polytheists near them, used to call on Allāh for victory over them through him. When there came to them what they knew, they disbelieved in it out of envy of the Arabs, though they knew that he was the Messenger of Allāh.[^s3.377]
+
 Abū Yāsir b. Akhṭab passed the Prophet ﷺ while he was reciting the opening of the sūrah, «Alif Lām Mīm», and told his brother Ḥuyayy b. Akhṭab, who went to the Prophet ﷺ with a group of Jews. Ḥuyayy reckoned these letters as numbers, making seventy-one years, and asked his companions whether they would enter the religion of a prophet whose community was to last no longer. After the Prophet ﷺ had named other opening letters, they said that his affair had become confused to them.[^s3.391] It is claimed that the verse of Āl ʿImrān on the clear and the ambiguous verses (3:7) came down about them. [[Ibn Isḥāq]] also reports from a source he trusted that those verses came down about the people of Najrān.[^s3.391]
 
 ## The questions about Jibrīl
@@ -54,6 +56,8 @@ When the fast of Ramaḍān came down, people did not approach their wives the w
 
 ## Pilgrimage, the sacred months and spending
 
+ʿĀʾishah ﵂ said that «al-Ṣafā and al-Marwah are among the rites of Allāh» (2:158) came down about the [[al-Anṣār|Anṣār]], who used to enter *iḥrām* for Manāt and held it sinful to go between the two hills; when Islam came, they asked the Prophet ﷺ about it.[^bukh4495] Abū Bakr b. ʿAbd al-Raḥmān heard that the verse came down both about those who had held this sinful in the Jāhiliyyah and about those who used to go round the two hills and then held it sinful to do so in Islam.[^bukh1643]
+
 In the Jāhiliyyah those who entered *iḥrām* came into a house from its back, and «It is not piety that you come to houses from their backs» (2:189) came down.[^bukh4512]
 
 When the new moon of Dhū al-Qaʿdah of the year 7 appeared, the month in which the idolaters had earlier barred the Prophet ﷺ from the House, «The sacred month for the sacred month, and for sacred things there is retribution» (2:194) was sent down, and he ordered his Companions to prepare for [[ʿUmrat al-Qaḍāʾ]].[^s5.189]
@@ -61,6 +65,8 @@ When the new moon of Dhū al-Qaʿdah of the year 7 appeared, the month in which 
 [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ said that the command to spend in the path of Allāh and not to throw oneself into ruin (2:195) came down about spending.[^bukh4516]
 
 Kaʿb b. ʿUjrah ﵁ was carried to the Prophet ﷺ with lice falling over his face. Finding that Kaʿb had no sheep, the Prophet ﷺ told him to shave his head and to fast three days or feed six poor persons, half a *ṣāʿ* each. Kaʿb said that the verse of ransom (2:196) came down about him in particular and applies to all.[^bukh4517]
+
+ʿUkāẓ, Majannah and Dhū al-Majāz were markets in the Jāhiliyyah, and people held it sinful to trade in the pilgrimage seasons; then came down «There is no blame on you in seeking bounty from your Lord» (2:198).[^bukh4519]
 
 [[Quraysh]] and those who followed their religion, called the Ḥums, used to stand at al-Muzdalifah while the other Arabs stood at [[ʿArafāt]]. With Islam, Allāh commanded the Prophet ﷺ to go to ʿArafāt, stand there and press on from it, as in «Then press on from where the people press on» (2:199).[^bukh4520]
 
@@ -90,6 +96,8 @@ After «Who is it that will lend Allāh a goodly loan» (2:245) came down, [[Ab�
 
 ## The closing verses
 
+ʿĀʾishah ﵂ said that when the verses on usury at the end of Sūrat al-Baqarah came down, the Messenger of Allāh ﷺ recited them to the people and then forbade trade in wine.[^bukh4540] Ibn ʿAbbās ﵄ said that the last verse to come down to the Prophet ﷺ was the verse of usury.[^bukh4544]
+
 When the verse saying that Allāh will call people to account for what is within themselves, shown or hidden (2:284), came down, it weighed heavily on the Companions. The Prophet ﷺ told them to say, "We hear and obey." When they had done so, Allāh sent down «The Messenger has believed» (2:285), then abrogated the earlier burden and sent down «Allāh does not burden a soul beyond its capacity» (2:286).[^musl125]
 
 An angel told the Prophet ﷺ to rejoice at two lights that no prophet before him had been given: al-Fātiḥah and the closing verses of al-Baqarah.[^s2.230][^s2.231] In the accounts of the [[al-Isrāʾ wal-Miʿrāj|Night Journey and Ascension]], he was given the five prayers and these closing verses.[^s3.92] He ﷺ said that they were given to him from a treasure beneath the Throne.[^s3.144]
@@ -108,8 +116,13 @@ At [[Ghazwat Ḥunayn|Ḥunayn]] the companions of Sūrat al-Baqarah were called
 - Ibn Ḥajar, *al-Iṣābah*
 
 [^bukh399]: *Ṣaḥīḥ al-Bukhārī*, no. 399.
+[^bukh1643]: *Ṣaḥīḥ al-Bukhārī*, no. 1643.
 [^bukh4483]: *Ṣaḥīḥ al-Bukhārī*, no. 4483.
 [^bukh4486]: *Ṣaḥīḥ al-Bukhārī*, no. 4486.
+[^bukh4495]: *Ṣaḥīḥ al-Bukhārī*, no. 4495.
+[^bukh4519]: *Ṣaḥīḥ al-Bukhārī*, no. 4519.
+[^bukh4540]: *Ṣaḥīḥ al-Bukhārī*, no. 4540.
+[^bukh4544]: *Ṣaḥīḥ al-Bukhārī*, no. 4544.
 [^bukh4505]: *Ṣaḥīḥ al-Bukhārī*, no. 4505.
 [^bukh4507]: *Ṣaḥīḥ al-Bukhārī*, no. 4507.
 [^bukh4508]: *Ṣaḥīḥ al-Bukhārī*, no. 4508.
@@ -131,6 +144,7 @@ At [[Ghazwat Ḥunayn|Ḥunayn]] the companions of Sūrat al-Baqarah were called
 [^s3.92]: *Subul al-Hudā*, 3:92, from the ḥadīth of Ibn Masʿūd.
 [^s3.144]: *Subul al-Hudā*, 3:144, from Aḥmad, from Abū Dharr.
 [^s3.376]: *Subul al-Hudā*, 3:376, from Ibn Isḥāq, Ibn Jarīr and others.
+[^s3.377]: *Subul al-Hudā*, 3:377, from Ibn ʿAbbās and Qatādah.
 [^s3.379]: *Subul al-Hudā*, 3:379.
 [^s3.380]: *Subul al-Hudā*, 3:380.
 [^s3.391]: *Subul al-Hudā*, 3:391, from Ibn Isḥāq.

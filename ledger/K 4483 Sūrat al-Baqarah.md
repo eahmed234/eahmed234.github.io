@@ -56,6 +56,18 @@ Kaʿb b. ʿUjrah: I was carried to the Prophet ﷺ with lice scattering over my 
 > ما كنت أرى أن الجهد قد بلغ بك هذا، أما تجد شاة، قلت: لا
 (He ﷺ:) "I did not think hardship had reached you to this degree. Can you not find a sheep?" I said: "No."
 
+### K4495.01 · matn · plain
+> إنما أنزلت هذه الآية في الأنصار، كانوا يهلون لمناة، وكانت مناة حذو قديد، وكانوا يتحرجون أن يطوفوا بين الصفا والمروة، فلما جاء الإسلام سألوا رسول الله صلى الله عليه وآله وسلم عن ذلك، فأنزل الله: ﴿إن الصفا والمروة من شعائر الله
+ʿĀʾishah: this verse was sent down about the Anṣār; they used to enter *iḥrām* for Manāt, which was opposite Qudayd, and held it sinful to go between al-Ṣafā and al-Marwah; when Islam came they asked the Messenger of Allah ﷺ about that, and Allah sent down «al-Ṣafā and al-Marwah are among the rites of Allah» [2:158].
+
+### K1643.03 · matn · via
+> فأسمع هذه الآية نزلت في الفريقين كليهما، في الذين كانوا يتحرجون أن يطوفوا بالجاهلية بالصفا والمروة، والذين يطوفون ثم تحرجوا أن يطوفوا بهما في الإسلام
+Abū Bakr b. ʿAbd al-Raḥmān: I hear that this verse came down about both groups: those who held it sinful to go round al-Ṣafā and al-Marwah in the Jāhiliyyah, and those who used to go round them and then held it sinful to do so in Islam.
+
+### K4519.01 · matn · plain
+> كانت عكاظ ومجنة وذو المجاز أسواقا في الجاهلية، فتأثموا أن يتجروا في المواسم، فنزلت: ﴿ليس عليكم جناح أن تبتغوا فضلا من ربكم﴾ في مواسم الحج
+Ibn ʿAbbās: ʿUkāẓ, Majannah and Dhū al-Majāz were markets in the Jāhiliyyah, and they held it sinful to trade in the pilgrimage seasons; then came down «There is no blame on you in seeking bounty from your Lord» [2:198], in the pilgrimage seasons.
+
 ### K4520.01 · matn · plain
 > كانت قريش ومن دان دينها يقفون بالمزدلفة، وكانوا يسمون الحمس، وكان سائر العرب يقفون بعرفات
 ʿĀʾishah: Quraysh and those who followed their religion used to stand at al-Muzdalifah and were called the Ḥums, while the rest of the Arabs stood at ʿArafāt.
@@ -63,6 +75,14 @@ Kaʿb b. ʿUjrah: I was carried to the Prophet ﷺ with lice scattering over my 
 ### K4520.02 · matn · plain
 > فلما جاء الإسلام، أمر الله نبيه صلى الله عليه وآله وسلم أن يأتي عرفات، ثم يقف بها، ثم يفيض منها، فذلك قوله تعالى: ﴿ثم أفيضوا من حيث أفاض الناس﴾
 When Islam came, Allah commanded His Prophet ﷺ to go to ʿArafāt, stand there and then press on from it; that is His saying «Then press on from where the people press on».
+
+### K4540.01 · matn · plain
+> لما نزلت الآيات من آخر سورة البقرة في الربا، قرأها رسول الله صلى الله عليه وآله وسلم على الناس، ثم حرم التجارة في الخمر
+ʿĀʾishah: when the verses at the end of Sūrat al-Baqarah about usury came down, the Messenger of Allah ﷺ recited them to the people, then forbade trade in wine.
+
+### K4544.01 · matn · plain
+> آخر آية نزلت على النبي صلى الله عليه وآله وسلم آية الربا
+Ibn ʿAbbās: the last verse that came down to the Prophet ﷺ was the verse of usury.
 
 ### K4528.01 · matn · plain
 > كانت اليهود تقول: إذا جامعها من ورائها جاء الولد أحول، فنزلت: ﴿نساؤكم حرث لكم فأتوا حرثكم أنى شئتم﴾
