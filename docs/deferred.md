@@ -2497,6 +2497,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I1.412.09 — the names «أبو جحيفة، وعبد الله بن يزيد الخطميّ…» run on with no words joining them to «وقد روى عن النبي…» (apparently «وعنه» dropped); reading taken: the entry gives the names as printed and does not say they narrated from him
 ## Sawād b. Ghaziyyah
 - 2026-12-24 · ledger · I3.181.07 — «كان يتخطى بعرجون» may be a misprint; reading taken: the verb is not rendered, only that the Prophet ﷺ struck Sawād with a date-bunch stalk
+
+## Luʾayy b. Ghālib
+- 2026-12-24 · verify · S1.279.04 — al-Suhaylī's gloss of *laʾy* continues in words that read as garbled; reading taken: only "slowness"
+- 2026-12-24 · verify · S1.280.04 — «وأمهم ماوية» after Kaʿb, ʿĀmir and Sāmah does not say whom it covers; reading taken: Māwiyah is given only as Kaʿb's mother (S 1:278)
+- 2026-12-24 · verify · S1.280.08 — the pronouns in the sentence on Jusham do not say who fostered whom; reading taken: Jusham was a slave of Luʾayy, and the name of al-Ḥārith's descendants came from that slave's fostering
 - 2026-12-24 · ledger · I3.181.09 — «سوادة بن عمر» against «سوادة بن عمرو» in the same entry; reading taken: printed form kept, and the report is not applied to Sawād b. Ghaziyyah
 ## Qutham b. al-ʿAbbās
 - 2026-12-24 · ledger · I5.320.08 — «وأن الذي قبله يدل على أن سنه…» does not identify what comes before; reading taken: rendered as printed, the age read as Qutham's

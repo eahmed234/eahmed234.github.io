@@ -46,11 +46,11 @@ Luʾayy had seven sons:[^s1.280]
 - al-Ḥārith, whose descendants are called Jusham. Jusham was a slave of Luʾayy, and the name came from that slave's fostering.[^s1.280]
 - ʿAwf, whose descendants belong to [[Ghaṭafān]].[^s1.280]
 
-The lines of Kaʿb and ʿĀmir are the pure line of Luʾayy.[^s1.280] Hishām b. al-Kalbī held that these two are of pure descent without doubt, whereas there is dispute about Sāmah and ʿAwf; the two pure lines are the [[Quraysh]] of the valley bed.[^s5.73]
+The lines of Kaʿb and ʿĀmir are the pure line of Luʾayy.[^s1.280] Hishām b. al-Kalbī held that their descent is pure without doubt, unlike that of Sāmah and ʿAwf, about which there is dispute, and that they are the [[Quraysh]] of the valley bed.[^s5.73]
 
-At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] warned the Prophet ﷺ that Kaʿb b. Luʾayy and ʿĀmir b. Luʾayy had halted at the waters there to bar him from the House.[^bukh2731] He named only these two because all of Quraysh then in [[Makkah al-Mukarramah|Makkah]] traced their lineage to them; Banū Sāmah b. Luʾayy also remained of Quraysh, but none of them was in Makkah.[^s5.73]
+At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] warned the Prophet ﷺ that Kaʿb b. Luʾayy and ʿĀmir b. Luʾayy had halted at the perennial waters there, and that they would fight him and bar him from the House.[^bukh2731] He named only these two because all of Quraysh then in [[Makkah al-Mukarramah|Makkah]] traced their lineage to them; Banū Sāmah b. Luʾayy also remained of Quraysh, but none of them was in Makkah.[^s5.73]
 
-A verse on the burning of the palms of [[Banū al-Naḍīr]] speaks of "the chiefs of Banū Luʾayy". In [[al-Bukhārī]] it is by [[Ḥassān b. Thābit]];[^bukh4032] Abū ʿAmr al-Shaybānī attributed it to [[Abū Sufyān b. al-Ḥārith]], but the attribution in the *Ṣaḥīḥ* has been judged the sounder.[^s4.331]
+A verse on the burning of the palms of [[Banū al-Naḍīr]] speaks of "the chiefs of Banū Luʾayy",[^bukh4032] that is, of Quraysh.[^s4.331] In the *Ṣaḥīḥ* of [[al-Bukhārī]] the verse is by [[Ḥassān b. Thābit]];[^bukh4032] Abū ʿAmr al-Shaybānī attributed it to [[Abū Sufyān b. al-Ḥārith]], but the attribution in the *Ṣaḥīḥ* has been judged the sounder.[^s4.331]
 
 When the delegation of Banū Murrah came to the Prophet ﷺ in 9 AH, after his return from [[Ghazwat Tabūk|Tabūk]], they told him that they were his people and clan, being of the sons of Luʾayy b. Ghālib.[^s6.410]
 
