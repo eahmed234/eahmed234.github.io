@@ -40,7 +40,7 @@ Their country lay in Najd. Nakhl, a place in Najd, was part of their land,[^s6.1
 
 ## Campaigns before the Trench
 
-Word reached the Prophet ﷺ of a gathering of [[Banū Sulaym]] and Ghaṭafān, and he went out against it, but found no one in their camps.[^s4.172] On another occasion Banū Thaʿlabah of Ghaṭafān and Banū Muḥārib assembled at Dhū Amr to strike at the outskirts of his territory. They fled to the mountain tops when he marched, and their chief [[Duʿthūr b. al-Ḥārith]] accepted Islam after standing over him with a drawn sword; this is [[Ghazwat Dhī Amr]], also called the expedition of Ghaṭafān.[^s4.176]
+Word reached the Prophet ﷺ of a gathering of [[Banū Sulaym]] and Ghaṭafān, and he went out against it, but found no one in their camps.[^s4.172] On another occasion Banū Thaʿlabah of Ghaṭafān and Banū Muḥārib assembled at Dhū Amr to strike at the outskirts of his territory. They fled to the mountain tops when he marched, and their chief [[Duʿthūr b. al-Ḥārith]] al-Ghaṭafānī[^s10.257] accepted Islam after standing over him with a drawn sword; this is [[Ghazwat Dhī Amr]], also called the expedition of Ghaṭafān.[^s4.176]
 
 Before [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], ʿĀmir b. al-Ṭufayl offered the Prophet ﷺ a choice of three things, the last being that he would raid him with the people of Ghaṭafān, "with a thousand and a thousand".[^bukh4091] At [[Ghazwat Dhāt al-Riqāʿ]] the Prophet ﷺ met a gathering of Ghaṭafān. There was no fighting, each side feared the other, and he prayed the prayer of fear.[^bukh4127]
 
@@ -50,7 +50,7 @@ Leaders of the Jews went out to Ghaṭafān and called them to war on the Prophe
 
 When [[Banū Qurayẓah]] broke their treaty, the Prophet ﷺ sent for ʿUyaynah and al-Ḥārith and asked whether they would take their men home, and turn the Bedouin away, for a third of Madīnah's dates. They asked for half, then accepted the third, and a sheet was brought to write the terms.[^s4.376] When [[Saʿd b. Muʿādh]] and [[Saʿd b. ʿUbādah]] ﵄ were consulted, they said that they would obey if this was a command from Allāh or something the Prophet ﷺ himself wished, but that if it was only an opinion, the tribe would have nothing from them but the sword. Saʿd b. Muʿādh then objected to giving up their property, and with the Prophet's ﷺ consent he wiped out the writing.[^s4.376][^s4.377] In another, brief account al-Ḥārith demanded half of Madīnah's dates, threatening to fill the city against the Prophet ﷺ with horse and men; the men named Saʿd whom he consulted refused.[^s4.377]
 
-[[Nuʿaym b. Masʿūd]] ﵁, a man of Ghaṭafān, then became Muslim secretly and set the allies against one another.[^s4.383][^s4.384] [[Quraysh]] and Ghaṭafān refused Qurayẓah the hostages they asked for, and Allāh divided the parties at Nuʿaym's hands. A wind then struck the confederates on a cold night and they fled.[^s4.386]
+[[Nuʿaym b. Masʿūd]] ﵁, a man of Ghaṭafān, then became Muslim secretly and set the allies against one another.[^s4.383][^s4.384][^s4.385] [[Quraysh]] and Ghaṭafān refused Qurayẓah the hostages they asked for, and Allāh divided the parties at Nuʿaym's hands. A wind then struck the confederates on a cold night and they fled.[^s4.386]
 
 Ashjaʿ made a truce with the Prophet ﷺ. In one account a hundred of them, headed by Masʿūd b. Rukhaylah, came in the year of the Trench, saying that they were distressed by the war with him and his people. It is also said that seven hundred of them came after the campaign against Banū Qurayẓah, and that they accepted Islam later.[^s6.273]
 
@@ -60,7 +60,7 @@ Ashjaʿ made a truce with the Prophet ﷺ. In one account a hundred of them, hea
 
 On the way to [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ asked his guide to bring him to the town from the side of al-Shām, so that he would come between its people and both al-Shām and their allies of Ghaṭafān.[^s5.117] Banū Fazārah were among those who came to help Khaybar. The Prophet ﷺ offered them a share of Khaybar if they would leave its people, and they refused. After Khaybar was taken, those of them who had been there came to claim what he had promised. He named as theirs Dhū al-Ruqaybah, a mountain of Khaybar; they threatened to fight him, but fled when he answered that they would meet at Janafā.[^s5.137] ʿUyaynah had taken his men back to their families, and he arrived again after Khaybar had been taken. He asked for a share on the ground that he had withdrawn from the fight, and the Prophet ﷺ answered that this was a lie: it was the shouting he had heard that had made him hurry home. Al-Ḥārith b. ʿAwf told ʿUyaynah that Muḥammad would surely prevail over what lay between east and west.[^s5.138]
 
-In Shaʿbān of the year 7 [[Bashīr b. Saʿd]] ﵁ led thirty men against Banū Murrah at Fadak. The men of Murrah overtook him and struck down his companions, some of whom fled, and he fought until he was carried off the field badly wounded.[^s6.132] In Shawwāl of that year he led three hundred men against a body of Ghaṭafān at al-Jināb who had arranged with ʿUyaynah to march on the Prophet ﷺ; they dispersed, and ʿUyaynah's force was routed.[^s6.134] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, or in another view [[Zayd b. Ḥārithah]] ﵁, led a raid on Fazārah at Wādī al-Qurā.[^s6.92] In Shaʿbān of the year 8 [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ was sent to Ghaṭafān towards Najd. One report gives his party as sixteen men counting him; another speaks of fourteen men.[^s6.185]
+In Shaʿbān of the year 7 [[Bashīr b. Saʿd]] ﵁ led thirty men against Banū Murrah at Fadak. The men of Murrah overtook him and struck down his companions, some of whom fled, and he fought until he fell badly wounded.[^s6.132] In Shawwāl of that year he led three hundred men against a body of Ghaṭafān at al-Jināb who had arranged with ʿUyaynah to march on the Prophet ﷺ; they dispersed, and ʿUyaynah's force was routed.[^s6.134] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, or in another view [[Zayd b. Ḥārithah]] ﵁, led a raid on Fazārah at Wādī al-Qurā.[^s6.92] In Shaʿbān of the year 8 [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ was sent to Ghaṭafān towards Najd. One report gives his party as sixteen men counting him; another speaks of fourteen men.[^s6.185]
 
 At the [[Fatḥ Makkah|conquest of Makkah]] Ashjaʿ marched with the Prophet ﷺ, three hundred men with two banners, one of them carried by Nuʿaym b. Masʿūd. Abū Sufyān remarked that they had been the fiercest of the Arabs against Muḥammad, and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] answered that Allāh had put Islam into their hearts.[^s5.219][^s5.220]
 
@@ -89,6 +89,7 @@ The Prophet ﷺ said that Juhaynah, Muzaynah, Aslam and Ghifār were better than
 [^s4.377]: *Subul al-Hudā*, 4:377; the brief account from al-Bazzār and al-Ṭabarānī, from Abū Hurayrah.
 [^s4.383]: *Subul al-Hudā*, 4:383.
 [^s4.384]: *Subul al-Hudā*, 4:384.
+[^s4.385]: *Subul al-Hudā*, 4:385.
 [^s4.386]: *Subul al-Hudā*, 4:386.
 [^s5.95]: *Subul al-Hudā*, 5:95.
 [^s5.106]: *Subul al-Hudā*, 5:106.
@@ -109,6 +110,7 @@ The Prophet ﷺ said that Juhaynah, Muzaynah, Aslam and Ghifār were better than
 [^s6.273]: *Subul al-Hudā*, 6:273, from Ibn Saʿd.
 [^s6.394]: *Subul al-Hudā*, 6:394, from Ibn Saʿd and al-Bayhaqī.
 [^s6.410]: *Subul al-Hudā*, 6:410, from Ibn Saʿd.
+[^s10.257]: *Subul al-Hudā*, 10:257.
 [^i1.593]: *al-Iṣābah*, 1:593, editor's note (taḥqīq).
 [^bukh3515]: *Ṣaḥīḥ al-Bukhārī*, no. 3515.
 [^bukh4091]: *Ṣaḥīḥ al-Bukhārī*, no. 4091.
