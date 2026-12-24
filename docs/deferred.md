@@ -456,6 +456,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · fix · I 3:64 — «كما تجمع الذرة» may be the ant (*dharrah*) or a grain (*dhurah*), the print being unvocalised; reading taken: "as the ant gathers", the verb being active and feminine
 - 2026-12-15 · rewrite · S 8:485 — the subject of «أتى … يعوده» and of «خلف … رجلا» is unnamed; reading taken: "a man was left over Saʿd with the words…", no speaker named
 - 2026-12-15 · rewrite · I 3:61 — «ويقال له ابن وهيب» has an open referent; reading taken: kept as printed in the lineage
+- 2026-12-24 · ledger · S11.315.11 — «رمي يوم أحد ألف سهم» may be active («رمى», he shot) or passive; reading taken: "a thousand arrows were shot", no archer named
+- 2026-12-24 · ledger · S11.315.21 — the sense of «لا يجد في قلبه لأحد من المسلمين شيئا لا يقوله» is obscure; reading taken: rendered literally, best left out of the note
+- 2026-12-24 · ledger · S11.315.23 — «في رواية» after «كما رواه مسلم» may or may not be Muslim's report; reading taken: "in a report", no collector named
+- 2026-12-24 · ledger · S11.315.24 — «لنعلمن» is likely a misprint for «لتعلمن»; reading taken: "[know] that"
 
 ## Saʿīd b. Zayd
 
