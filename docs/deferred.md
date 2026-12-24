@@ -2649,3 +2649,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.288.15 — the sense and addressee of the second half of the verse; reading taken: rendered literally, no addressee named
 - 2026-12-24 · rewrite · S 5:351 against S1.292.01–02 — the gloss on Hawāzin runs «قيس عيلان بن إلياس بن مضر», while 1:292 has ʿAylān as al-Nās, brother of Ilyās; reading taken: Qays and Hawāzin are not listed among Ilyās's descendants
 - 2026-12-24 · rewrite · S1.292.02 — whether «وأمهما الرباب» means Ilyās and al-Nās; reading taken: as the ledger reads it, given in the disputes on his mother
+
+## Kinānah b. Khuzaymah
+- 2026-12-24 · ledger · S1.286.11 — ʿAwānah bint Saʿd (or Hind bint ʿAmr) is given as Kinānah's mother, while al-Balādhurī (S1.287.05) gives Barrah bint Murr as mother of Khuzaymah's sons; reading taken: both reports as printed, the difference not resolved
+- 2026-12-24 · ledger · S1.286.12 — «وقال أبو الحسن … الإشبيلي. قال أبو عمرو» is awkwardly punctuated and Abū ʿAmr is not identified; reading taken: al-Ishbīlī said that Abū ʿAmr said, and a note need not name Abū ʿAmr
+- 2026-12-24 · ledger · S1.287.07 — Khuzaymah's «four» sons are followed by five names as punctuated; reading taken: names as printed
