@@ -2,7 +2,7 @@
 
 - pages read: K 3746–3753 (5:26–27, the chapter of the merits of al-Ḥasan and al-Ḥusayn); M 2421–2423 (4:1882–1883), with the editors' notes printed with them.
 - taḥqīq: nothing taken (the editors' notes on these pages gloss words of M 2421 and M 2422, which are not ledgered).
-- feeds: al-Ḥusayn b. ʿAlī
+- feeds: al-Ḥusayn b. ʿAlī, al-Ḥasan b. ʿAlī
 - skipped: isnāds; K 3746, 3747, 3749, 3750, 3751 and M 2421, 2422 (not about al-Ḥusayn); the opening of the next chapter printed under K 3753.
 - unsettled: K3748.02 (whom «أشبههم» compares him with; who states that he was dyed).
 

@@ -2,7 +2,7 @@
 
 - pages read: K nos. 71, 1730, 2704, 2799–2800, 4827, 6282–6283; M nos. 2501, 2604 (with the editors' notes).
 - taḥqīq: M no. 2501, editors' note.
-- feeds: Muʿāwiyah b. Abī Sufyān, ʿUbādah b. al-Ṣāmit
+- feeds: Muʿāwiyah b. Abī Sufyān, ʿUbādah b. al-Ṣāmit, al-Ḥasan b. ʿAlī
 - skipped: isnāds; the parts of the reports not about Muʿāwiyah.
 - unsettled: M2501.03 (the editors' note on the difficulty of the report).
 

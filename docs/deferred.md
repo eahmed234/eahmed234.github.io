@@ -1814,3 +1814,20 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S4.80 — the speaker of «وهذا أولى بالصواب» (on al-Ṭabarānī's report that Saʿd b. ʿUbādah spoke at al-Ḥudaybiyah) is not clear; reading taken: "judged nearer to correct", no one named
 - 2026-12-23 · rewrite · I3.476.10–12 — the pairing of Abū ʿUbaydah: how the manuscripts divide it between al-Wāqidī and Ibn Isḥāq; reading taken: given from al-Wāqidī, one manuscript giving Saʿd as Ibn Isḥāq's view
 - 2026-12-23 · verify · S11.322.11; I3.476.12; I6.28.13 — *Subul* 11:322 and the manuscript note at *al-Iṣābah* 3:476 print «محمد بن سلمة», *al-Iṣābah* 6:28 pairs Muḥammad b. Maslamah with Abū ʿUbaydah; reading taken: each name as its page prints it
+
+## al-Ḥasan b. ʿAlī
+- 2026-12-23 · ledger · S11.64.05 — the page prefers death in al-Muḥarram 45 over Rabīʿ al-Awwal 49, 50, 51 and 58; reading taken: all views kept, the preference recorded as the author's
+- 2026-12-23 · ledger · S11.65.02 — al-Tirmidhī's mount report names al-Ḥusayn inside the chapter on al-Ḥasan; reading taken: as printed
+- 2026-12-23 · ledger · S11.65.09 — «ببركة الخلافة، والقتال» is garbled; reading taken: only the reconciliation of the two parties
+- 2026-12-23 · ledger · S11.67.05 — lacuna in the sermon after the verse of al-Shūrā; reading taken: the broken clause not quoted
+- 2026-12-23 · ledger · S11.67.07 — «لثلاث عشرة بقيت من رمضان» may date ʿAlī's killing or the pledge; reading taken: neither stated
+- 2026-12-23 · ledger · S11.67.09 — where Aḥmad's words end and on whose terms «الخلافة له بعده»; reading taken: the terms are the author's narrative, referents left unnamed
+- 2026-12-23 · ledger · S11.68.11 — printed «إنما هو لأمري»; reading taken: left unrendered
+- 2026-12-23 · ledger · S11.68.13 — words dropped before «قال: إني أستحي»; reading taken: the speaker is al-Ḥasan
+- 2026-12-23 · ledger · S11.68.19 — the slave boy's words about the garden are cut; reading taken: recipient not named
+- 2026-12-23 · ledger · S11.69.02–03 — unclear whether «أخ لي» and the quarrel describe al-Ḥasan or someone he describes; reading taken: the description is al-Ḥasan's of an unnamed brother
+- 2026-12-23 · ledger · S11.70.01 — lacuna after «قال أبو عمر: هو»; reading taken: the report of the dream as Abū ʿUmar's
+- 2026-12-23 · ledger · S11.70.08 — to which sons «قتلوا مع الحسين» applies is unclear; reading taken: no son said to be killed except by the named «قيل» views
+- 2026-12-23 · ledger · I2.64.03 — the speaker of «فنظر إليهم أمثال الجبال» and those looked at are not named at that point; reading taken: al-Ḥasan's words, no one else named
+- 2026-12-23 · ledger · I2.61.05 — «وابناه عبد الله، والباقر» among his transmitters is unclear; reading taken: rendered as printed, not for use as a list of his sons
+- 2026-12-23 · fix · S 11:70 — how far back «قتلوا مع الحسين» reaches is unclear; reading taken (replaces the S11.70.08 line): some of his sons were killed with al-Ḥusayn, none named outside the «قيل» views
