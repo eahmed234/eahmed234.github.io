@@ -1,8 +1,18 @@
 # Abū Ṭalḥah al-Anṣārī — Ṣaḥīḥayn, coverage pass: al-Bukhārī 1342, 1461, 2464, 2627, 2902, 3976, 4068, 4562; Muslim 998
 
-- pages read: K 1342, 1461, 2464, 2627, 2857, 2902, 3976, 4068, 4562; M 998 (both narrations and the editor's notes).
+- pages read: K 1342, 1461, 2464, 2627, 2857, 2902, 3976, 4068, 4562; M 998 (both narrations and the editor's notes); M 1809 (verify pass).
 - feeds: Abū Ṭalḥah al-Anṣārī
-- skipped: isnāds; the editor's lexical notes to M 998.
+- skipped: isnāds; the editor's lexical notes to M 998 and M 1809.
+
+## Ḥunayn
+
+### M1809.01 · matn · plain
+> أن أم سليم اتخذت يوم حنين خنجرا. فكان معها. فرآها أبو طلحة. فقال: يا رسول الله! هذه أم سليم معها خنجر
+(Anas:) Umm Sulaym took a dagger on the day of Ḥunayn and had it with her. Abū Ṭalḥah saw her and said: "Messenger of Allāh, here is Umm Sulaym with a dagger."
+
+### M1809.02 · matn · plain
+> (ما هذا الخنجر؟) قالت: اتخذته. إن دنا مني أحد من المشركين بقرت به بطنه. فجعل رسول الله صلى الله عليه وآله وسلم يضحك
+(Anas:) The Prophet ﷺ asked her: "What is this dagger?" She said: "I took it so that if one of the polytheists comes near me I will rip open his belly with it." The Messenger of Allāh ﷺ began to laugh.
 
 ## Badr
 
