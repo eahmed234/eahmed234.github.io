@@ -1,12 +1,16 @@
 # Sūrat al-Fatḥ — Ṣaḥīḥayn (*al-Bukhārī* 4172, 4177, 4833–4835; *Muslim* 794, 1786)
 
-- pages read: K 4172, 4177, 4833, 4834, 4835; M 794, 1786.
+- pages read: K 4150, 4172, 4177, 4833, 4834, 4835; M 794, 1786.
 - taḥqīq: editors' notes to M 1786 and M 794; only those that add a fact about the sūrah or its recitation are entered.
 - feeds: Sūrat al-Fatḥ
 - skipped: isnāds; in M 794 the reports on the sakīnah and al-Kahf (another subject); the discussion of recitation with melodies in the note to M 794; the verse printed after K 4835, which opens the next section.
 - unsettled: M1786.03 (the print says «آية», where the report is about the verses 1–5).
 
 ## Ṣaḥīḥayn
+
+### K4150.01 · matn · plain
+> تعدون أنتم الفتح فتح مكة، وقد كان فتح مكة فتحا، ونحن نعد الفتح بيعة الرضوان يوم الحديبية
+(al-Barāʾ:) You count the victory as the conquest of Makkah, and the conquest of Makkah was a victory; but we count the victory as the Bayʿat al-Riḍwān on the day of al-Ḥudaybiyah.
 
 ### K4172.01 · matn · plain
 > عن أنس بن مالك رضي الله عنه: «﴿إنا فتحنا لك فتحا مبينا﴾ قال: الحديبية.»
