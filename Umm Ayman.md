@@ -46,7 +46,7 @@ The accounts of how she came to the Prophet ﷺ differ. According to one, he inh
 
 [[Āminah bint Wahb|Āminah]] gave birth to the Prophet ﷺ after his father had died, and Umm Ayman looked after him until he grew up.[^i8.360] She has been named among the women who suckled him, but the well-known view is that she was one of those who cared for him, not one of those who suckled him.[^s1.378]
 
-When he was six, his mother took him to visit his maternal uncles of Banū ʿAdī b. al-Najjār in [[al-Madīnah al-Munawwarah|Madīnah]], with Umm Ayman looking after him, and they stayed a month. Umm Ayman related that she heard one of a group of Jews say of him that he was the prophet of this community and that this was the place of his emigration.[^s2.120] Āminah died at [[Ghazwat al-Abwāʾ|al-Abwāʾ]] and was buried there, and Umm Ayman brought him back to [[Makkah al-Mukarramah|Makkah]].[^s2.121]
+According to one report, when he was six, his mother took him to visit his maternal uncles of Banū ʿAdī b. al-Najjār in [[al-Madīnah al-Munawwarah|Madīnah]], with Umm Ayman looking after him, and they stayed a month. Umm Ayman related that she heard one of a group of Jews say of him that he was the prophet of this community and that this was the place of his emigration.[^s2.120] Āminah died at [[Ghazwat al-Abwāʾ|al-Abwāʾ]] and was buried there, and Umm Ayman brought him back to [[Makkah al-Mukarramah|Makkah]].[^s2.121] His age when his mother died is disputed: it is also given as four, five, seven or nine, or as twelve years, one month and ten days.[^s2.120]
 
 She related that one day, while he was in her care, she lost sight of him, and [[ʿAbd al-Muṭṭalib]] warned her not to neglect him, for the People of the Book claimed that he was the prophet of this community, and he did not trust them with him.[^s2.130] She also related that the boy wept behind the bier of ʿAbd al-Muṭṭalib when he was eight, and that she never saw him complain of hunger or thirst, either as a child or grown.[^s2.135]
 
@@ -111,7 +111,7 @@ In another report, Umm Ayman drank by mistake at night from an earthen vessel in
 [^musl2454]: *Ṣaḥīḥ Muslim*, no. 2454.
 [^s1.332]: *Subul al-Hudā*, 1:332, from al-Wāqidī.
 [^s1.378]: *Subul al-Hudā*, 1:378.
-[^s2.120]: *Subul al-Hudā*, 2:120, from Ibn Saʿd.
+[^s2.120]: *Subul al-Hudā*, 2:120; the account of the visit is from Ibn Saʿd.
 [^s2.121]: *Subul al-Hudā*, 2:121.
 [^s2.130]: *Subul al-Hudā*, 2:130, from Ibn al-Jawzī.
 [^s2.135]: *Subul al-Hudā*, 2:135, from al-Wāqidī and Abū Nuʿaym.
