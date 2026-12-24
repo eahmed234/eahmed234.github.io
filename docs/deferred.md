@@ -2309,3 +2309,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I1.418.08–09 — it is unmarked where Abū ʿAlī al-Ṭūsī's words end; reading taken: only the name and byname (I1.418.07) are given as al-Ṭūsī's
 - 2026-12-24 · ledger · B11.611.04 — the death is listed under the year 62 (al-Bidāyah), against 63 (I1.418.10, from Ibn Saʿd) and «62 or 63» (S4.9.03, taḥqīq); reading taken: both years reported, no year tag chosen between them
 - 2026-12-24 · verify · S11.253.12 — «فجاء بريدة وإنسان آخر» (the Prophet ﷺ leaning on them in his last illness) gives no nasab; reading taken: not used in the note
+
+## Shuqrān
+- 2026-12-24 · ledger · I3.284.02 — the print reads «يقال: كما كان اسمه صالح بن عدي», which looks garbled; reading taken: it is said that his name was Ṣāliḥ b. ʿAdī
+- 2026-12-24 · ledger · I3.284.07 — the print has «في رجال أهل المريسيع», apparently for «رحال» (compare S4.346.11); reading taken: what was found in their camp
+- 2026-12-24 · ledger · I3.284.08 — it is unmarked whether «وكان فيمن حضر غسل رسول الله … ودفنه» is still Ibn Saʿd's report; reading taken: stated plainly, attributed to no one
+- 2026-12-24 · ledger · I3.284.13 — «ورواه ابن السكن» follows the qaṭīfah report but quotes who went down into the grave; reading taken: Ibn al-Sakan's chain is cited only for what he quotes
