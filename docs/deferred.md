@@ -13,6 +13,11 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
 ```
 
+## Maʿbad b. Abī Maʿbad al-Khuzāʿī
+- 2026-12-24 · rewrite · S4.310.18 — the print has «عمرو بن الجوزي» for the author of *al-Talqīḥ*; reading taken: the note writes "Ibn al-Jawzī" and gives no first name.
+- 2026-12-24 · rewrite · I6.135.01, I6.136.15 — Ibn Ḥajar counts Abū ʿUmar's Maʿbad al-Khuzāʿī one with Maʿbad b. Abī Maʿbad, yet other than the son of Umm Maʿbad who has entry 8124 under that name; reading taken: both statements are given, and the note's subject is the man of Ḥamrāʾ al-Asad.
+- 2026-12-24 · rewrite · I6.133.06 — which of the two men stayed with al-Muthannā b. Ḥārithah is not settled; reading taken: the note says "a Maʿbad b. Abī Maʿbad".
+
 ## Ḥanẓalah b. Abī ʿĀmir
 - 2026-12-24 · verify · I8.67.01, I8.71.04 — Abū ʿUmar reports Ḥanẓalah's marriage of Jamīlah bint Ubayy, while Ibn Ḥajar says no one has said the elder Jamīlah married him; reading taken: both reported, neither preferred beyond Ibn Ḥajar's words attributed to him.
 
@@ -2560,3 +2565,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S2.359.03 / B10.648.01 — al-Shaʿbī's version of ʿUmar's words names ʿAmmār in *Subul* and Bilāl in *al-Bidāyah*; reading taken: "Bilāl, or, in one version, ʿAmmār", al-Shaʿbī not named
 - 2026-12-24 · verify · I2.222.02 / I2.221.12 — Ibn Ḥibbān has ʿAlī pray over Khabbāb, while Zayd b. Wahb's report has ʿAlī pass by his grave on returning from Ṣiffīn; reading taken: both given, not reconciled
 - 2026-12-24 · fix · I 2:221 (I2.221.07) — «وهو أول من أظهر إسلامه» may continue al-Bāwardī's report or be Ibn Ḥajar's own; reading taken: given with «سادس ستة» under "According to one report"
+## Maʿbad b. Abī Maʿbad al-Khuzāʿī
+- 2026-12-24 · ledger · I6.133.08 — the page does not name who speaks the *rajaz* verses in entry 8124; reading taken: the speaker is not named in the entry.
+- 2026-12-24 · ledger · I6.135.04 — not marked whether «وهذه القصة ذكرها أبو إسحاق» is still Abū ʿUmar's; reading taken: his words end at «إلى المدينة», no speaker named for the rest.
+- 2026-12-24 · ledger · I6.136.01 — «أبو إسحاق», apparently a slip for Ibn Isḥāq; reading taken: Abū Isḥāq, as printed.
+- 2026-12-24 · ledger · I6.136.18 — «الأبيات الدالية التي تقدمت» is taken to point to the *rajaz* of entry 8124 but the page does not quote them again; reading taken: "the verses rhyming in *dāl*", not identified in the entry itself.
