@@ -1899,3 +1899,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S6.32.17 — the exchange before Abū Bakr's «فأسلم» has an unclear verb («تقصير») and unnamed speakers; reading taken: the exchange is left out, only Abū Bakr telling him to become Muslim
 - 2026-12-23 · rewrite · S6.32.18 / I5.273.15 — his Islam is told after al-Qaradah (year 3) and, in another report, on the day of al-Khandaq; reading taken: both reports given, not reconciled
 - 2026-12-23 · rewrite · I5.273.02 / I5.273.11 — land in al-Baḥrayn (giver not named in the clause) and land in al-Yamāmah; reading taken: both given, the Baḥrayn grant with no giver named
+- 2026-12-23 · verify · I5.273.12–13 — the speaker of «لضرس أحدهم» and of «فبلغنا ذلك، فما آمنا» is not named; reading taken: "he said" as printed, and the second quoted as the report's own words

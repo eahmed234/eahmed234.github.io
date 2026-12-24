@@ -38,10 +38,10 @@ Furāt emigrated to the Prophet ﷺ.[^i5.273e] [[Ibn Saʿd]] placed him in the c
 
 It is reported that the Messenger of Allāh ﷺ sent him to [[Thumāmah b. Uthāl]] concerning the killing of Musaylimah and the fight against him.[^s11.369]
 
-According to one report, when Furāt, [[Abū Hurayrah]] ﵁ and al-Rajjāl b. ʿUnfuwah left the Prophet's ﷺ presence, he said: "The molar of one of them in the Fire is greater than Uḥud, and with him is a treacherous nape." They did not feel safe until al-Rajjāl did what he did. When al-Rajjāl was killed, Abū Hurayrah and Furāt fell prostrate in thanks to Allāh.[^i5.273i] Al-Rajjāl had apostatised, been seduced by Musaylimah, and was killed with him as an unbeliever.[^i5.273j]
+According to one report, when Furāt, [[Abū Hurayrah]] ﵁ and al-Rajjāl b. ʿUnfuwah left the Prophet's ﷺ presence, he said: "The molar of one of them in the Fire is greater than Uḥud, and with him is a treacherous nape." The report continues: "That reached us, and we did not feel safe until al-Rajjāl did what he did." When al-Rajjāl was killed, Abū Hurayrah and Furāt fell prostrate in thanks to Allāh.[^i5.273i] Al-Rajjāl had apostatised and been seduced by Musaylimah, and was killed with him as an unbeliever.[^i5.273j]
 
 ## Later life
-Furāt settled in al-Kūfah, where he built a house and left descendants.[^i5.273k] In the Muslim force that ʿAbdullāh b. al-Muʿtamm led against Takrīt, he commanded the left wing,[^b10.27] and after the victory the fifths of the spoils were sent with him.[^b10.28] The year of his death is not recorded.
+Furāt settled in al-Kūfah, where he built a house and left descendants.[^i5.273k] In the Muslim force that ʿAbdullāh b. al-Muʿtamm led against Takrīt, he commanded the left wing,[^b10.27] and after the victory the fifths of the spoils were sent with him.[^b10.28]
 
 Ḥārithah b. Muḍarrib, Qays b. Zuhayr and al-Ḥasan al-Baṣrī narrated from him,[^i5.273l] as did Ḥanẓalah b. al-Rabīʿ.[^s11.369]
 
@@ -64,6 +64,6 @@ Furāt settled in al-Kūfah, where he built a house and left descendants.[^i5.27
 [^i5.273k]: *al-Iṣābah*, no. 6980 (5:273), from al-Baghawī and Ibn Saʿd.
 [^i5.273l]: *al-Iṣābah*, no. 6980 (5:273).
 [^s6.32]: *Subul al-Hudā*, 6:32.
-[^s11.369]: *Subul al-Hudā*, 11:369, from Ibn ʿAbd al-Barr and others.
+[^s11.369]: *Subul al-Hudā*, 11:369; the lineage and narrators from Ibn ʿAbd al-Barr.
 [^b10.27]: *al-Bidāyah wa-l-Nihāyah*, 10:27.
 [^b10.28]: *al-Bidāyah wa-l-Nihāyah*, 10:28.
