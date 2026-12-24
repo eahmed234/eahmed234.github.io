@@ -13,6 +13,12 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
 ```
 
+## al-Naḍr b. Kinānah
+- 2026-12-24 · verify · S6.276.05 — what al-Ashʿath's «يقولها» ("say it") refers to is not stated (the denial of descent from al-Naḍr, or the claim to Ākil al-Murār); reading taken: "any man he heard say it", with no referent.
+- 2026-12-24 · verify · S1.284.11 — «وأمه برة» may refer to al-Ṣalt or to al-Naḍr; reading taken: al-Naḍr's mother is Barrah bint Murr as al-Jāḥiẓ states (1:285).
+- 2026-12-24 · verify · S1.287.02 — al-Balādhurī makes Barrah bint Murr mother of Khuzaymah's sons, Kinānah among them, against al-Jāḥiẓ; reading taken: reported as al-Balādhurī's statement, not reconciled.
+- 2026-12-24 · fix · S1.281.06 — «أي لا نترك النسب إلى الآباء…» may gloss the ḥadīth's words or state why it proves the view that Quraysh are al-Naḍr's descendants; reading taken: the sentence on the point of the proof is left out, and the gloss stands only with the ḥadīth's words (6:403).
+
 ## Maʿbad b. Abī Maʿbad al-Khuzāʿī
 - 2026-12-24 · rewrite · S4.310.18 — the print has «عمرو بن الجوزي» for the author of *al-Talqīḥ*; reading taken: the note writes "Ibn al-Jawzī" and gives no first name.
 - 2026-12-24 · rewrite · I6.135.01, I6.136.15 — Ibn Ḥajar counts Abū ʿUmar's Maʿbad al-Khuzāʿī one with Maʿbad b. Abī Maʿbad, yet other than the son of Umm Maʿbad who has entry 8124 under that name; reading taken: both statements are given, and the note's subject is the man of Ḥamrāʾ al-Asad.
@@ -2599,3 +2605,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. Jaḥsh
 - 2026-12-24 · ledger · S2.310.02 — the name after Yaʿmar is printed «ضبيرة» (with a gloss allowing ṣād); reading taken: Ḍabīrah, as printed
 - 2026-12-24 · ledger · I4.32.02 — al-Ṭabarānī's report from Jundab is printed «بعث … جحش على سرية», probably for Ibn Jaḥsh; reading taken: not used in the note
+
+## al-Naḍr b. Kinānah
+- 2026-12-24 · ledger · S1.284.11 — «والصلت وأمه برة بنت مر» may give the mother of al-Ṣalt or of al-Naḍr; reading taken: "his mother", not specified
+- 2026-12-24 · ledger · S1.285.01 — the end of the quotation from *al-Mawrid* is not marked; reading taken: it runs up to the author's «قلت» (S1.285.14)
+- 2026-12-24 · ledger · S1.287.02 — al-Balādhurī's «وأمهم برة بنت مر» (mother of Khuzaymah's sons, Kinānah among them) does not agree with al-Jāḥiẓ, who makes her Kinānah's wife (S1.285.05); «تيم بن مرة» as printed; reading taken: both reports as printed, the difference not resolved
