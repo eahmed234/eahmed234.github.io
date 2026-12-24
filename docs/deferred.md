@@ -2591,3 +2591,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Nahdiyyah
 - 2026-12-24 · rewrite · I 8:438 (no. 12174) — whether Umm ʿAfīf al-Nahdiyyah, who reported the women's pledge, is this woman; no page identifies them; reading taken: not mentioned, alias removed
+
+## Ghālib b. Fihr
+- 2026-12-24 · ledger · S1.280.04 — the kunyah is printed «أبو تميم», but the next sentence ties it to a son «تيم»; reading taken: Abū Tamīm, as printed
+- 2026-12-24 · ledger · S1.280.07 — whether «وكان كاهنا وأمه ليلى» is about Taym al-Adram or Ghālib; reading taken: follows Taym al-Adram as printed; Laylā is not called Ghālib's mother
