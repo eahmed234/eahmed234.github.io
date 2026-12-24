@@ -31,7 +31,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 272–283; vol. 5, 
 # Quraysh (قريش)
 *The tribe of the Prophet ﷺ at Makkah*
 
-**Quraysh** were the tribe of [[Makkah al-Mukarramah|Makkah]] to which the Prophet ﷺ belonged. He said that Allāh chose Kinānah from the children of Ismāʿīl, Quraysh from Kinānah, [[Banū Hāshim]] from Quraysh, and him from Banū Hāshim.[^musl2276] They had charge of the House and the sanctuary, and the Arabs regarded them as their leaders and guides.[^s6.254] They led the opposition to the Prophet ﷺ and made war on him until the [[Fatḥ Makkah|Conquest of Makkah]], after which they submitted and accepted Islam.[^s6.254][^s5.242]
+**Quraysh** were the tribe of [[Makkah al-Mukarramah|Makkah]] to which the Prophet ﷺ belonged. He said that Allāh chose Kinānah from the children of Ismāʿīl, Quraysh from Kinānah, [[Banū Hāshim]] from Quraysh, and him from Banū Hāshim.[^musl2276] They were the leaders and guides of the people, and the people of the House and the sanctuary.[^s6.254] They led the opposition to the Prophet ﷺ and made war on him until the [[Fatḥ Makkah|Conquest of Makkah]], after which they submitted and accepted Islam.[^s6.254][^s5.242]
 
 ## Lineage
 
@@ -57,23 +57,23 @@ With those of Kinānah they fought Qays ʿAylān in [[Ḥarb al-Fijār]].[^s2.15
 
 When the verse "And warn your nearest kin" (al-Shuʿarāʾ 26:214) was revealed, the Prophet ﷺ went up [[al-Ṣafā]] and called the clans of Quraysh until they gathered.[^bukh4770] Quraysh complained to [[Abū Ṭālib]] that his nephew had harmed them.[^i7.197] Some of the Muslims [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]], and Quraysh pursued them as far as the sea without overtaking any of them.[^s2.364]
 
-Quraysh then bound themselves by a written document neither to intermarry nor to trade with Banū Hāshim and [[Banū al-Muṭṭalib]] until they handed over the Prophet ﷺ.[^s2.377] [[Banū Kinānah|Kinānah]] were their allies against the two clans.[^bukh3058] The [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|confinement in the ravine]] lasted three years,[^s2.379] until a group of Quraysh rose to annul the document.[^s2.413] After Abū Ṭālib died, they did to the Prophet ﷺ what they had not done in his lifetime.[^s2.438]
+Quraysh then bound themselves by a written document neither to intermarry nor to trade with Banū Hāshim and [[Banū al-Muṭṭalib]] until they handed over the Prophet ﷺ to be killed.[^s2.377] [[Banū Kinānah|Kinānah]] made a pact with them against Banū Hāshim.[^bukh3058] The [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|confinement in the ravine]] lasted three years,[^s2.379] until a group of Quraysh rose to annul the document.[^s2.413] After Abū Ṭālib died, they did to the Prophet ﷺ what they had not done in his lifetime.[^s2.438]
 
 When they saw that his Companions were leaving to join followers in another town, they met in the Dār al-Nadwah and agreed to kill him.[^s3.231][^s3.232] When he left on the [[al-Hijrah ilā al-Madīnah|Hijrah]], they offered the blood-money for him or for [[Abū Bakr al-Ṣiddīq]] ﵁ to whoever killed or captured either of them.[^bukh3906]
 
 ## War and truce
 
-The Prophet ﷺ sent out parties, and went out himself, to intercept the caravans of Quraysh.[^s4.14][^s6.11] One such expedition led to the [[Ghazwat Badr al-Kubrā|battle of Badr]]: the caravan escaped, but the army Quraysh had raised to protect it marched on.[^s4.18][^s4.28] They were routed, and among their dead were [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], [[ʿUtbah b. Rabīʿah]], his brother Shaybah and [[Umayyah b. Khalaf]].[^s4.57]
+The Prophet ﷺ sent out parties, and went out himself, to intercept the caravans of Quraysh.[^s4.14][^s6.11] One such expedition led to the [[Ghazwat Badr al-Kubrā|battle of Badr]]: the caravan escaped, but the army Quraysh had raised to protect it marched on.[^s4.18][^s4.28][^s4.29] They were routed, and among their dead were [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], [[ʿUtbah b. Rabīʿah]], his brother Shaybah and [[Umayyah b. Khalaf]].[^s4.57]
 
-With their great men gone, [[Abū Sufyān b. Ḥarb]], who accepted Islam later, became their chief. He gathered nearly three thousand men of Quraysh, their allies and the Aḥābīsh,[^s4.182] and fought the Muslims at [[Ghazwat Uḥud|Uḥud]] in year 3 to avenge Badr. The Muslims had the upper hand at first, but the battle turned against them, and about seventy of them were killed.[^s4.182][^s4.195][^s4.256]
+With their great men gone, [[Abū Sufyān b. Ḥarb]], who accepted Islam later, became their chief. He gathered nearly three thousand men of Quraysh, their allies and the Aḥābīsh,[^s4.182] and fought the Muslims at [[Ghazwat Uḥud|Uḥud]] in year 3[^s4.242] to avenge Badr. The Muslims had the upper hand at first, but the battle turned against them, and about seventy of them were killed.[^s4.182][^s4.195][^s4.256]
 
-Leaders of the exiled [[Banū al-Naḍīr]] later came to Makkah and called on Quraysh to make war on him.[^s4.363] Quraysh set out four thousand strong in the alliance of ten thousand that besieged [[al-Madīnah al-Munawwarah|Madīnah]] at [[Ghazwat al-Khandaq|the Trench]].[^s4.364] The confederates withdrew after a bitter wind struck their camp,[^s4.386] and the Prophet ﷺ said, "Now we will march against them, and they will not march against us."[^s4.389]
+Leaders of the exiled [[Banū al-Naḍīr]] later came to Makkah and called on Quraysh to make war on the Prophet ﷺ.[^s4.363] Quraysh set out four thousand strong in the alliance of ten thousand that besieged [[al-Madīnah al-Munawwarah|Madīnah]] at [[Ghazwat al-Khandaq|the Trench]].[^s4.364] The confederates withdrew after a bitter wind struck their camp,[^s4.386] and the Prophet ﷺ said, "Now we will march against them, and they will not march against us."[^s4.389]
 
-In year 6 the Prophet ﷺ set out for *ʿumrah*, and Quraysh refused to let him reach the Kaʿbah.[^s5.33][^s5.36] He said that war had worn them down, and offered them a term if they wished.[^bukh2731] The [[Ṣulḥ al-Ḥudaybiyah|truce of al-Ḥudaybiyah]] that followed laid war aside for ten years.[^s5.52] It was broken when men of Quraysh secretly helped Banū Bakr in a night raid on Khuzāʿah, who were in the Prophet's ﷺ compact.[^s5.200][^s5.201]
+In year 6[^s5.70] the Prophet ﷺ set out for *ʿumrah*, and Quraysh refused to let him reach the Kaʿbah.[^s5.33][^s5.36] He said that war had worn them down, and offered them a term if they wished.[^bukh2731] The [[Ṣulḥ al-Ḥudaybiyah|truce of al-Ḥudaybiyah]] that followed laid war aside for ten years.[^s5.52] It was broken when men of Quraysh secretly helped Banū Bakr, who had entered the compact of Quraysh, in a night raid on Khuzāʿah, who were in the Prophet's ﷺ compact.[^s5.52][^s5.200][^s5.201]
 
 ## The Conquest and Islam
 
-The Prophet ﷺ marched on Makkah in Ramaḍān of year 8 with ten thousand men.[^s5.200][^s5.266] Standing at the door of the Kaʿbah, he asked Quraysh what they thought he would do with them. They answered that they thought well of him, as a noble brother and the son of a noble brother. He replied in the words of Yūsuf, "No blame upon you today" (Yūsuf 12:92), and said, «اذهبوا فأنتم الطّلقاء», "Go, for you are free." They entered Islam.[^s5.242] In the same address he told them that Allāh had removed from them the pride of the Jāhiliyyah and its boasting of ancestors.[^s5.242] He then took the pledge of the people, men and women.[^s5.247]
+The Prophet ﷺ marched on Makkah in Ramaḍān of year 8 with ten thousand men; the number is also given as twelve thousand.[^s5.200][^s5.266] Standing at the door of the Kaʿbah, he asked Quraysh what they thought he would do with them. They answered that they thought well of him, as a noble brother and the son of a noble brother. He replied in the words of Yūsuf, "No blame upon you today" (Yūsuf 12:92), and said, «اذهبوا فأنتم الطّلقاء», "Go, for you are free." They entered Islam.[^s5.242] In the same address he told them that Allāh had removed from them the pride of the Jāhiliyyah and its boasting of ancestors.[^s5.242] He then took the pledge of the people, men and women.[^s5.247]
 
 At [[Ghazwat Ḥunayn|Ḥunayn]] those set free at the Conquest marched with him.[^bukh4333] Afterwards he began giving men of Quraysh a hundred camels from the spoils, explaining to the [[al-Anṣār|Anṣār]] that he was giving to men who had only lately left unbelief.[^bukh3147] The Arabs had been waiting to see how matters ended between him and Quraysh. When Makkah was conquered and Quraysh submitted, they knew that they could not make war on him, and they entered Islam in companies.[^s6.254]
 
@@ -85,7 +85,7 @@ After the Prophet's ﷺ death Abū Bakr told the Anṣār at the [[Saqīfah Ban�
 
 ## Disputes
 
-**Who Quraysh are.** Al-Zuhrī held that Fihr is Quraysh, so that no one descended from above him belongs to the tribe. Al-Shaʿbī, Ibn al-Kalbī, Muṣʿab al-Zubayrī and others agreed, and this is ascribed to most scholars and genealogists.[^s1.280][^s1.281] [[Ibn Isḥāq]], [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], Abū ʿUbayd and al-Shāfiʿī held that they are the descendants of al-Naḍr. Al-ʿAlāʾī judged this the sound view, on the strength of the Prophet's ﷺ words to al-Ashʿath b. Qays, "We are the sons of al-Naḍr b. Kinānah."[^s1.281] Other views trace them to all the descendants of [[Ilyās b. Muḍar]] or of [[Muḍar b. Nizār]].[^s1.281][^s1.282] Al-Mubarrad limited them to the descendants of Quṣayy, a view rejected as false because it would exclude Abū Bakr and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄.[^s1.282]
+**Who Quraysh are.** Al-Zuhrī held that Fihr is Quraysh, so that no one descended from above him belongs to the tribe. Al-Shaʿbī, Ibn al-Kalbī, Muṣʿab al-Zubayrī and others agreed, and this is ascribed to most scholars and genealogists; al-Dimyāṭī, al-ʿIrāqī and others judged it sound.[^s1.280][^s1.281] [[Ibn Isḥāq]], Abū ʿUbaydah Maʿmar b. al-Muthannā, Abū ʿUbayd al-Qāsim b. Sallām and al-Shāfiʿī held that they are the descendants of al-Naḍr. Al-ʿAlāʾī judged this the sound view, on the strength of the Prophet's ﷺ words to al-Ashʿath b. Qays, "We are the sons of al-Naḍr b. Kinānah."[^s1.281] Other views trace them to all the descendants of [[Ilyās b. Muḍar]] or of [[Muḍar b. Nizār]]; Abū Manṣūr ʿAbd al-Qāhir b. Ṭāhir judged the first of these sound.[^s1.281][^s1.282] Al-Mubarrad limited them to the descendants of Quṣayy, a view rejected as false because it would exclude Abū Bakr and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄.[^s1.282]
 
 **The name.** [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] explained it from *al-qirsh*, a great sea beast that eats and is not eaten; Muḥammad b. Sallām took this view and Abū Bakr b. al-Anbārī preferred it.[^s1.282] It is also said to come from their trading; from the clashing of banners and spears; from inciting people against one another; from searching out the needy to relieve them; or from a guide of Banū al-Naḍr named Quraysh b. Badr, whose coming the Arabs announced as "the caravan of Quraysh".[^s1.283] According to another report they were so called when Quṣayy gathered them, *taqarrush* meaning gathering together.[^s1.283] A further derivation, from the adorning of speech, al-Zajjājī judged far-fetched.[^s1.283]
 
@@ -133,9 +133,11 @@ After the Prophet's ﷺ death Abū Bakr told the Anṣār at the [[Saqīfah Ban�
 [^s4.14]: *Subul al-Hudā*, 4:14.
 [^s4.18]: *Subul al-Hudā*, 4:18.
 [^s4.28]: *Subul al-Hudā*, 4:28.
+[^s4.29]: *Subul al-Hudā*, 4:29.
 [^s4.57]: *Subul al-Hudā*, 4:57.
 [^s4.182]: *Subul al-Hudā*, 4:182.
 [^s4.195]: *Subul al-Hudā*, 4:195.
+[^s4.242]: *Subul al-Hudā*, 4:242.
 [^s4.256]: *Subul al-Hudā*, 4:256.
 [^s4.363]: *Subul al-Hudā*, 4:363.
 [^s4.364]: *Subul al-Hudā*, 4:364.
@@ -144,6 +146,7 @@ After the Prophet's ﷺ death Abū Bakr told the Anṣār at the [[Saqīfah Ban�
 [^s5.33]: *Subul al-Hudā*, 5:33.
 [^s5.36]: *Subul al-Hudā*, 5:36.
 [^s5.52]: *Subul al-Hudā*, 5:52.
+[^s5.70]: *Subul al-Hudā*, 5:70.
 [^s5.200]: *Subul al-Hudā*, 5:200.
 [^s5.201]: *Subul al-Hudā*, 5:201.
 [^s5.242]: *Subul al-Hudā*, 5:242.
