@@ -230,7 +230,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Abū Fukayhah]] ﵁ — *Slave of Ṣafwān b. Umayyah, Tortured on the Burning Stones*
 - [[Zunnīrah al-Rūmiyyah]] ﵂ — *Blinded Under Torture, Her Sight Miraculously Restored*
 - [[Lubaybah]] ﵂ — *Tortured by ʿUmar Before His Own Conversion*
-- [[Umm ʿUnays]] ﵂ — *Slave of Banū Zuhrah, Tortured by al-Aswad b. ʿAbd Yaghūth*
+- [[Umm ʿUnays]] ﵂ — *Early Muslim Slave-Woman, Freed by Abū Bakr*
 - [[al-Nahdiyyah]] ﵂ — *Freed by Abū Bakr Alongside Her Daughter*
 - [[al-Arqam b. Abī al-Arqam]] ﵁ — *Host of the Muslims at Dār al-Arqam*
 - [[Abū Dharr al-Ghifārī]] ﵁ — *The Truthful Ascetic of Ghifār*
