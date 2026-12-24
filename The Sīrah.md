@@ -503,7 +503,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Banū Sulaym]] — *Warrior tribe of the volcanic harrahs who fielded 1,000 warriors at Fatḥ Makkah*
 - [[Banū Hawāzin]] — *The vast Qaysite confederation of the uplands defeated at Ḥunayn*
 - [[Banū Thaqīf]] — *The formidable fortress-dwellers and masters of al-Ṭāʾif*
-- [[Banū Saʿd]] — *Saʿd b. Bakr; the desert tribe of fosterage and pure Arabic eloquence*
+- [[Banū Saʿd]] — *Saʿd b. Bakr of Hawāzin; the people among whom the Prophet ﷺ was nursed*
 - [[Banū Ghifār]] — *Highway bedouins transformed into pious early converts led by Abū Dharr*
 - [[Banū Tamīm]] — *The vast, legendary tribe of warrior-poets and orators of central Arabia*
 - [[Banū Ḥanīfah]] — *The agricultural powerhouse of al-Yamāmah, plagued by the false prophet Musaylimah*

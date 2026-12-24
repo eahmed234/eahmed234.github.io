@@ -2858,3 +2858,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abyssinia
 - 2026-12-24 · rewrite · S2.389.09 — «عمارة بن الوليد» is unvowelled; the two ledgers of the page and the notes differ (ʿUmārah / ʿAmmārah, the latter in al-Hijrah ilā al-Ḥabashah); reading taken: ʿUmārah
 - 2026-12-24 · rewrite · S2.364.05 / S2.369.12 — the port is printed «الشعيبية» in the text and «الشعيبة» in the gharīb; reading taken: al-Shuʿaybiyyah, as in the narrative
+
+## Banū Saʿd
+- 2026-12-24 · rewrite · S5.375.01 — Hawāzin's ancestry is printed «منصور بن عكرمة بن حفصة بن قيس», where «حفصة» looks like a misprint; reading taken: the lineage stops at ʿIkrimah, "of Qays"
+- 2026-12-24 · rewrite · S5.333.07 — «فأخذته الخيل فضموه إلى الشيماء» does not say plainly how al-Shaymāʾ was taken; reading taken: the horsemen seized Bujād, and al-Shaymāʾ with him
