@@ -3323,3 +3323,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.439.21 — the gloss that al-Ṭāghūt (al-Nisāʾ 64) is Kaʿb stands in or after a quoted passage and its speaker is not marked; reading taken: the gloss, no speaker named
 - 2026-12-24 · ledger · S12.30.21 — where the quoted argument on the ground of Kaʿb's killing begins is not marked; reading taken: the argument, no speaker named
 - 2026-12-24 · verify · S6.29.35 — after al-Bukhārī's wording, «قال: وهذا له عندي وجه» may be al-Qāḍī ʿIyāḍ or his teacher; reading taken: "It is added that", no speaker named
+## Māriyah al-Qibṭiyyah
+- 2026-12-24 · ledger · I8.311.09 — «حتى فزعنا لها، فجزعت» is obscure and the subject of «فجزعت» unclear; reading taken: nothing asserted beyond her being moved to al-ʿĀliyah
+- 2026-12-24 · ledger · I8.311.11 — al-Wāqidī's «ممن حفر كورة الصفا» is obscure, apparently a misprint about her place of origin; reading taken: no claim drawn from it
+- 2026-12-24 · ledger · S11.219.03 — «فكاد بها نساءه» is unclear as printed; reading taken: the words are left unrendered
+- 2026-12-24 · ledger · S11.219.05 — «ما أدري ما أخبرك به» looks like a misprint; reading taken: Zaynab's words are not rendered
+- 2026-12-24 · ledger · S11.219.10 — a bracket opened before «اليوم مشربة أم إبراهيم» is never closed; reading taken: author's text (matn)
+- 2026-12-24 · ledger · S11.219.12 — «يختلف إليها هناك إلى أن ماتت» runs the Prophet's ﷺ visits on to a death after his own; reading taken: only the date of her death is drawn from the clause
+- 2026-12-24 · verify · M2771.01 — *Muslim* 2771 names neither the *umm walad* nor the man; reading taken: told under the accusation section as a report that names neither, not merged with ʿAlī's report in *Subul* 11:219
+- 2026-12-24 · verify · S11.219.17 — «قال قتادة» stands inside ʿAlī's report and its end is not marked; reading taken: the footnote says the detail is in Qatādah's words
+- 2026-12-24 · fix · I 8:311 (I8.311.06), S 11:219 — *al-Iṣābah* prints «سرية أم إبراهيم», apparently a misprint for «مشربة» (*Subul*); reading taken: only Mashrabat Umm Ibrāhīm is given
