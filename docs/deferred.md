@@ -1637,6 +1637,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S5.136.13–14 — *Subul* 5:136 prints «أوس» for Abū Hurayrah's eighty households, likely «دوس»; reading taken: the tribe of the households is not named
 - 2026-12-23 · rewrite · I7.362.04 — the old note buried him in al-Baqīʿ; the pages say only that he was carried to al-Madīnah; reading taken: burial place left out
 - 2026-12-23 · rewrite · I7.358.03 — who asked «ما تحب؟», the Prophet ﷺ or al-ʿAlāʾ, is not clear; reading taken: no one named
+
+## Ruqayyah bint Rasūlillāh
+- 2026-12-23 · ledger · I8.138.05 — whether «وقيل: كانت فاطمة أصغرهن» is still taken from Abū ʿUmar or al-Jurjānī; reading taken: "it is said", no speaker named
+- 2026-12-23 · ledger · I8.138.12 — where Abū ʿUmar's words end; reading taken: the cross-reference is Ibn Ḥajar's own, the earlier sentences on Umm Kulthūm within Abū ʿUmar's
+- 2026-12-23 · ledger · I8.138.20 — whose is «أو يحمل على أنه أتى قبرها»; reading taken: given as an alternative explanation, no speaker named
+- 2026-12-23 · ledger · I8.139.04 — «رجع مكة من الحبشة مع إلى من رجع» is garbled; reading taken: "with those who returned"
+- 2026-12-23 · ledger · I8.139.12 — the print has «قبحهما الله», apparently for «صحبهما الله», and the speaker of «يعني من هذه الأمة» is not shown; reading taken: the first words left untranslated and not to be quoted, the gloss given with no speaker
 - 2026-12-23 · verify · I7.357.06 — «والحديث المذكور من علامات النبوة» follows the report of advice but its reason is Abū Hurayrah's memory; reading taken: said of the spreading of the cloak
 - 2026-12-23 · fix · I 7:358 — al-Tirmidhī's «أنت كنت ألزمنا» is printed «عن عمر», while the like sentence below it is Ibn ʿUmar's; «عمر» may be a slip for «ابن عمر»; reading taken: only al-Baghawī's report from Ibn ʿUmar (I7.358.07), nothing attributed to ʿUmar
 - 2026-12-23 · fix · I 7:351 — ledger has no entry for Ibn Ḥajar's remark that the forty-four views are swollen by combining names («وجه تكثره … ولكن لا يوجد جميع ذلك منقولا»); reading taken: the note says so, citing 7:351
