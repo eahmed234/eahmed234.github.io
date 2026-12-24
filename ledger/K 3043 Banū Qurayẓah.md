@@ -104,7 +104,7 @@ Kaʿb said: "Let us follow him and believe him." They said: "We will never leave
 
 ### S5.7.52 · matn · plain
 > نزلوا تلك الليلة التي في صبحها نزلت بنو قريظة فأسلموا وأمنوا على أنفسهم وأهليهم وأموالهم
-Thaʿlabah and Asīd the sons of Saʿyah and Asad b. ʿUbayd, men of Hudhayl and cousins of the people, came down on the night before Banū Qurayẓah surrendered, accepted Islam, and secured their lives, families and property.
+Thaʿlabah and Asīd the sons of Saʿyah and Asad b. ʿUbayd, men of Hadl (printed «هذيل» here; the gloss on 5:23 vocalises «هدل») and cousins of the people, came down on the night before Banū Qurayẓah surrendered, accepted Islam, and secured their lives, families and property.
 
 ### S5.10.51 · matn · plain
 > فقالوا: يا رسول الله حلفاؤنا دون الخزرج
@@ -149,6 +149,32 @@ The captives were sold and the palm trees divided into shares.
 ### S5.15.54 · matn · plain
 > وكان السبي ألفا من النساء والصبيان، فأخرج رسول اللهصلى الله عليه وآله وسلم- خمسه
 The captives were a thousand women and children, and the Messenger of Allāh ﷺ set aside a fifth of them.
+
+## Added after the blind audit (Tanbīhāt, 5:18–20)
+
+### S5.18.51 · matn · via
+> قال السمعاني هو اسم رجل نزل أولاده قلعة حصينة بقرب المدينة فنسبت إليهم
+Al-Samʿānī said: it is the name of a man whose children settled in a strong fortress near Madīnah, which was called after them.
+
+### S5.18.52 · matn · plain
+> وقريظة والنضير أخوان من أولاد هارون
+Qurayẓah and al-Naḍīr were two brothers among the descendants of Hārūn.
+
+### S5.20.51 · matn · khilāf
+> فعند ابن إسحاق: أنهم كانوا ستمائة، وبه جزم أبو عمر في ترجمة سعد بن معاذ، وعند ابن عائذ من مرسل قتادة: كانوا سبعمائة
+According to Ibn Isḥāq they (those killed) were six hundred, which Abū ʿUmar affirmed in the biography of Saʿd b. Muʿādh; in Ibn ʿĀʾidh, from a mursal report of Qatādah, seven hundred.
+
+### S5.20.52 · matn · khilāf
+> المكثر يقول: إنهم ما بين الثمانمائة إلى التسعمائة
+Al-Suhaylī said: the one who puts the number high says they were between eight hundred and nine hundred.
+
+### S5.20.53 · matn · khilāf
+> وفي حديث جابر عند الترمذي والنسائي وابن حبان بإسناد صحيح أنهم كانوا أربعمائة مقاتل
+In the ḥadīth of Jābir in al-Tirmidhī, al-Nasāʾī and Ibn Ḥibbān, with a sound chain, they were four hundred fighting men.
+
+### S5.20.54 · matn · qīla
+> وقد حكى ابن إسحاق أنه قيل: إنهم كانوا تسعمائة
+Ibn Isḥāq related that it was said they were nine hundred.
 
 ## Added at verification
 

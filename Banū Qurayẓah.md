@@ -29,6 +29,8 @@ Banū Qurayẓah were one of the three Jewish tribes of [[al-Madīnah al-Munawwa
 
 ## Background and alliances
 
+Qurayẓah and al-Naḍīr were two brothers among the descendants of Hārūn ﵇. Qurayẓah is the name of a man whose children settled in a strong fortress near Madīnah and were called after him.[^s5.18]
+
 According to one account, [[al-Aws]] and [[al-Khazraj]] made an alliance with the Jews of Yathrib and lived by it for a long time, until Qurayẓah and al-Naḍīr, fearing that they would be overcome, turned hostile and broke it.[^s3.284] In the Prophet's ﷺ time Qurayẓah were allies of al-Aws.[^s5.10] It is reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that the Jews of Qurayẓah, al-Naḍīr, Fadak and [[Khaybar]] used to find the description of the Messenger of Allāh ﷺ before he was sent, and that Madīnah would be the place of his emigration.[^s1.339]
 
 The tribe included the Banū Kaʿb b. Qurayẓah and the Banū ʿAmr b. Qurayẓah.[^s5.14] Their chief men included Kaʿb b. Asad, who held the tribe's covenant, al-Zubayr b. Bāṭā and Shamwīl b. Zayd.[^s3.384]
@@ -49,7 +51,7 @@ The alliance with the confederates then collapsed through [[Nuʿaym b. Masʿūd]
 
 When the Prophet ﷺ returned from the Trench and had laid down his arms, [[Jibrīl]] ﵇ came and told him to go out against Banū Qurayẓah.[^musl1769] He set out with seven days left of Dhū al-Qaʿdah,[^s5.5] after [[Ghazwat al-Khandaq|al-Khandaq]], which most date to 5 AH, though it is also reported that it was in 4 AH, a view al-Nawawī upheld.[^s4.396] The campaign is described in [[Ghazwat Banī Qurayẓah]].
 
-The besieged offered to leave on the terms given to al-Naḍīr, and then on harsher ones, but the Prophet ﷺ would accept nothing but surrender to his judgement.[^s5.6] Kaʿb urged them to follow the Prophet ﷺ and believe him; they answered that they would never leave the judgement of the Torah, and they also rejected his other proposals.[^s5.7] Thaʿlabah and Asīd, the sons of Saʿyah, and Asad b. ʿUbayd, men of [[Banū Hudhayl|Hudhayl]] who were cousins of the tribe but not of it, came down the night before the surrender, accepted Islam and secured their lives, families and property.[^s5.7]
+The besieged offered to leave on the terms given to al-Naḍīr, and then on harsher ones, but the Prophet ﷺ would accept nothing but surrender to his judgement.[^s5.6] Kaʿb urged them to follow the Prophet ﷺ and believe him; they answered that they would never leave the judgement of the Torah, and they also rejected his other proposals.[^s5.7] Thaʿlabah and Asīd, the sons of Saʿyah, and Asad b. ʿUbayd, men of Hadl who were cousins of the tribe but not of it, came down the night before the surrender, accepted Islam and secured their lives, families and property.[^s5.7][^s5.23]
 
 The tribe asked for [[Abū Lubābah b. ʿAbd al-Mundhir]] ﵁ to advise them. When they asked whether they should surrender to the Prophet's ﷺ judgement, he said yes but pointed to his throat, meaning slaughter. He at once realised that he had betrayed Allāh and His Messenger, and tied himself to a pillar of the mosque until his repentance was accepted.[^s5.8][^s5.9] [[Ibn Isḥāq]] connects his tying himself with this affair; reports from Ibn ʿAbbās and Saʿīd b. al-Musayyab indicate that it was because he stayed behind from [[Ghazwat Tabūk|Tabūk]].[^s5.479]
 
@@ -62,6 +64,8 @@ Saʿd came on a donkey, and the Prophet ﷺ told the [[al-Anṣār|Anṣār]] to
 ## The end of the tribe
 
 The men were brought out in groups and beheaded at trenches dug in the market of Madīnah.[^s5.12] Every male who had reached puberty was killed, and the executions went on until the twilight had gone.[^s5.13] Ḥuyayy b. Akhṭab,[^s5.12] who had joined Kaʿb in his fort, and Kaʿb himself were among those put to death.[^s5.7][^s5.13] One woman was executed, Nubātah of al-Naḍīr, married to a man of Qurayẓah, who had dropped a millstone from a fort and killed [[Khallād b. Suwayd]] ﵁.[^s5.13][^s5.14]
+
+The number of men killed is disputed. Ibn Isḥāq put it at 600, though he also related that it was said to be 900; a mursal report of Qatādah has 700; the highest estimates are between 800 and 900; and a report from Jābir with a sound chain gives 400 fighting men.[^s5.20]
 
 [[Thābit b. Qays]] ﵁ asked for the life of al-Zubayr b. Bāṭā, who had once done him a favour, and was granted it, together with al-Zubayr's family and property except the arms. Al-Zubayr, hearing that the leading men of his people were dead, asked to join them and was killed.[^s5.14][^s5.15] Among those spared were ʿAṭiyyah al-Quraẓī, then a boy who had not reached puberty, and Rifāʿah b. Shamwāl, who was given to Salmā bt. Qays at her request and later accepted Islam.[^s5.13] Some of the tribe joined the Prophet ﷺ, who gave them safety, and they accepted Islam.[^bukh4028]
 
@@ -102,4 +106,7 @@ Khallād b. Suwayd and Mundhir b. Muḥammad were martyred on the day of Banū Q
 [^s5.14]: *Subul al-Hudā*, 5:14.
 [^s5.15]: *Subul al-Hudā*, 5:15.
 [^s5.16]: *Subul al-Hudā*, 5:16.
+[^s5.18]: *Subul al-Hudā*, 5:18; the account of the name is from al-Samʿānī.
+[^s5.20]: *Subul al-Hudā*, 5:20.
+[^s5.23]: *Subul al-Hudā*, 5:23, where the name is vocalised Hadl; 5:7 prints «هذيل».
 [^s5.479]: *Subul al-Hudā*, 5:479, from al-Bayhaqī.

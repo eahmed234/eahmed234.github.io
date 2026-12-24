@@ -2965,3 +2965,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Qurayẓah
 - 2026-12-24 · rewrite · S 4:373, S 5:7 — 4:373 has «بنو سعنة: أسد وأسيد وثعلبة» leaving Banū Qurayẓah to join the Prophet ﷺ at the breach; 5:7 has Thaʿlabah and Asīd sons of Saʿyah with Asad b. ʿUbayd, of Hudhayl, accepting Islam on the eve of the surrender; reading taken: the note gives 5:7 only
 - 2026-12-24 · verify · S5.11.51 — the page does not show whether Ibn ʿĀʾidh's ḥadīth of Jābir still runs where Saʿd gives the homes to the Muhājirūn; reading taken: "a further account", no speaker named
+- 2026-12-24 · fix · S 5:23 — ledger has no entry for the gloss «هدل» (5:7 prints «هذيل»); reading taken: Hadl, footnoted to 5:7 and 5:23
