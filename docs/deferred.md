@@ -2116,3 +2116,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · I6.79.07 — Ibn al-Athīr distinguishes «الأول» from the man killed at al-Yamāmah, and «الأول» is not named; reading taken: "the first", as printed, with no identification in the entry
 - 2026-12-24 · verify · B 9:505 — the list of the dead of al-Yamāmah has «وسلمة بن مسعود. وقيل: مسعود بن سنان», which may or may not mean this man; reading taken: not used
+
+## Shuraḥbīl b. Ḥasanah
+
+- 2026-12-24 · ledger · I3.265.04 — «وأبو عبد الله بن المطاع» looks like a slip for «وأبوه عبد الله»; reading taken: print kept; descent from al-Muṭāʿ upwards only, father's name not stated
+- 2026-12-24 · ledger · I3.266.01 — unclear whether his early Islam and the emigrations continue the «ويقال» report; reading taken: separate plain entry, with a note
+- 2026-12-24 · ledger · I3.266.06 — «ابناه» is followed by three names; reading taken: the three narrated from him, without saying which are his sons
+- 2026-12-24 · ledger · I3.266.12 — «الذي افتتح طبرية» is a broken sentence; reading taken: said of Shuraḥbīl, attributed to Ibn Zabr
