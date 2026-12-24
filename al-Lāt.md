@@ -13,71 +13,70 @@ aliases:
   - al-Lat
   - al-Rabbah
   - al-Taghiyah
-primary_event: "[[Ghazwat al-Ṭāʾif]]"
-location: "al-Ṭāʾif"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 6, pp. 226–227; vol. 12, p. 48)"
+primary_event: "[[Wafd Thaqīf]]"
+location: "[[al-Ṭāʾif]]"
+primary_source: "[[Subul al-Hudā war-Rashād]]"
 ---
 
 # al-Lāt (اللات)
-*The Ancient Idol Sanctuary of Thaqīf at al-Ṭāʾif, Designated al-Rabbah and al-Ṭāghiyah, Demolished by al-Mughīrah b. Shuʿbah and Abū Sufyān*
+*The idol of Thaqīf at al-Ṭāʾif, called al-Rabbah, demolished after Thaqīf accepted Islam*
 
-> [!NOTE] Primary Sourcing & Geographical Provenance
-> Sourced directly from *Subul al-Hudā war-Rashād*, vol. 6, pp. 226–227 (*al-Bāb al-Sābiʿ wal-Sittūn fī Baʿthatihi ﷺ Abā Sufyān b. Ḥarb wal-Mughīrah b. Shuʿbah li-Hadm al-Ṭāghiyah*); vol. 12, p. 48.
+**al-Lāt** was an idol of [[Banū Thaqīf|Thaqīf]] at [[al-Ṭāʾif]].[^musl1647b] Thaqīf, who also called it al-Rabbah, venerated its house there somewhat as the Kaʿbah is venerated.[^s1.217][^s6.226] After their [[Wafd Thaqīf|delegation]] accepted Islam, the Prophet ﷺ sent [[Abū Sufyān b. Ḥarb]] and [[al-Mughīrah b. Shuʿbah]] ﵄ to demolish it.[^s6.226]
 
----
+## Name and place
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ explained that al-Lāt was a man who used to mix *sawīq* (a food of parched grain) for the pilgrims.[^bukh4859] According to another view, the idol stood at Nakhlah and was worshipped by [[Quraysh]].[^musl1647b] ʿAmr b. Luḥayy had told the Arabs that the Lord passed the winter at al-Ṭāʾif with al-Lāt and the summer with [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|al-ʿUzzā]].[^s6.196]
 
-## 1. Description & Jāhiliyyah Veneration
-**al-Lāt** (referred to by her devotees as *al-Rabbah* and termed by the Prophet ﷺ and the believers *al-Ṭāghiyah*) was the premier idol and patron deity of the tribe of **Thaqīf** at **[[al-Ṭāʾif]]** (*Subul al-Hudā*, 6:226).
+When Abrahah passed al-Ṭāʾif on his march against [[Makkah al-Mukarramah|Makkah]], men of Thaqīf told him that their house, al-Lāt, was not the one he wanted, and sent Abū Righāl with him to show him the road to the House at Makkah.[^s1.217]
 
-It consisted of a massive white carved cubic granite rock (*ḥajar wa-madar*), housed within an ornate temple edifice surrounded by an enclosed sacred precinct (*ḥimā*) (*Subul al-Hudā*, 6:226–227). The sanctuary possessed:
-- A hereditary keeper (*sādin*).
-- An inner treasure chamber filled with gold, silver, jewels, rich vestments (*kiswah*), and expensive perfumes and unguents offered by Arab pilgrims (*Subul al-Hudā*, 6:227).
-- Mention in the Qurʾān alongside al-ʿUzzā and Manāt in Sūrat al-Najm: *«Have you then considered al-Lāt and al-ʿUzzā?»* (Qurʾān 53:19).
+## In the Prophet's ﷺ lifetime
+People swore by al-Lāt together with al-ʿUzzā. On the Prophet's [[Riḥlat al-Shām al-Ūlā|first journey to al-Shām]], the monk Baḥīrā asked him by the two to answer his questions, having heard his people swear by them; he replied that he had never hated anything as he hated them.[^s2.141] On the [[Riḥlat al-Shām al-Thāniyah|second journey]] he told a man who asked him to swear by them that he had never done so.[^s2.159]
 
----
+When [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ asked about the new religion, the Prophet ﷺ called him to worship Allāh alone and to disbelieve in al-Lāt and al-ʿUzzā.[^s2.300] Persecuted Muslims were pressed to call the two their gods, and some said yes to save themselves; Umayyah demanded that [[Bilāl b. Rabāḥ|Bilāl]] ﵁ worship them, and he answered "One, One."[^s2.357] When [[Zunnīrah al-Rūmiyyah|Zinnīrah]] ﵂ lost her sight, the polytheists said that al-Lāt and al-ʿUzzā had blinded her. She rejected the claim, and Allāh restored her sight.[^i8.151] [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] swore by the two that he would tread on the neck of the Prophet ﷺ if he saw him prostrate, but drew back when he approached him at prayer.[^musl2797]
 
-## 2. Diplomatic Negotation with Wafd Thaqīf (9 AH)
-In Ramaḍān 9 AH, when the delegation of Thaqīf (**[[Wafd Thaqīf]]**) arrived in Madīnah to negotiate their submission and entry into Islam, their leaders (including ʿAbd Yālīl b. ʿAmr) pleaded with the Messenger of Allāh ﷺ regarding al-Lāt:
-> *"What shall we do with al-Rabbah?"* 
-The Prophet ﷺ replied:
-> «اهْدِمُوهَا»
-> *"Demolish her!"* (*Subul al-Hudā*, 6:226).
+At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when ʿUrwah said that the Prophet's ﷺ followers were likely to desert him, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ answered him with a coarse insult that named al-Lāt.[^s5.44] After the [[Fatḥ Makkah|conquest of Makkah]], [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] took to the sea and called on al-Lāt and al-ʿUzzā in a storm, and the people of the ship told him that their gods would avail them nothing.[^s5.252]
 
-They protested that the common folk, women, and youths would be terrified that the idol would slay them. They pleaded:
-1. To leave her standing untouched for three years; the Prophet ﷺ refused (*Subul al-Hudā*, 6:226).
-2. For two years, then one year, then for a single month; the Prophet ﷺ adamantly refused any reprieve (*Subul al-Hudā*, 6:226).
-3. They requested to be exempted from demolishing it with their own hands: *"Relieve us of destroying it, for we shall never demolish it ourselves!"* (*Subul al-Hudā*, 6:226).
+## The delegation of Thaqīf
+The delegation of Thaqīf came to the Prophet ﷺ in Ramaḍān, on his return from [[Ghazwat Tabūk|Tabūk]].[^s6.296] They asked him to leave al-Lāt standing for three years.[^s6.296] He refused, and they came down to a month, but he would not leave it for any stated time. As they made out, they wished to be safe from their foolish ones, women and children, and did not want to alarm their people by demolishing it before Islam had entered them.[^s6.297] They also asked to be excused from breaking their idols with their own hands, and he granted this.[^s6.297]
 
-The Prophet ﷺ accepted their exemption from manual demolition and declared:
-> «أَنَا أَبْعَثُ أَبَا سُفْيَانَ بْنَ حَرْبٍ وَالْمُغِيرَةَ بْنَ شُعْبَةَ يَهْدِمَانِهَا»
-> *"I shall dispatch Abū Sufyān b. Ḥarb and [[al-Mughīrah b. Shuʿbah]] to demolish her!"* (*Subul al-Hudā*, 6:226).
+After accepting Islam, ʿAbd Yālīl b. ʿAmr and ʿAmr b. Umayyah asked what should be done with al-Rabbah, and the Prophet ﷺ said: «اهدموها» ("Demolish it"). They replied that if al-Rabbah knew they were hastening to demolish it, it would kill their families. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said that it was only a stone that did not know who worshipped it, and ʿAbd Yālīl answered, "We did not come to you, ʿUmar." When they insisted that they would never demolish it, the Prophet ﷺ said that he would send Abū Sufyān and al-Mughīrah to do so.[^s6.226] An old man of Thaqīf, in whose heart polytheism remained, said that this would be the test: if al-Mughīrah could demolish it, the Prophet ﷺ was in the right, and if it resisted, there was still doubt. [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ told him that he was deluded.[^s6.226]
 
----
+On returning home, the delegates first told Thaqīf that the Prophet ﷺ demanded hard things, among them the demolition of al-Lāt, and told them to prepare to fight. After two or three days Thaqīf were seized with fear and told them to go back and give him what he asked. The delegates then disclosed that they had already made terms, and Thaqīf accepted Islam.[^s6.299]
 
-## 3. Demolition by al-Mughīrah b. Shuʿbah & Abū Sufyān
-Following the conclusion of the treaty, **[[al-Mughīrah b. Shuʿbah]]** ﵁ (himself a native son of Thaqīf) and **[[Abū Sufyān b. Ḥarb]]** ﵁ departed for al-Ṭāʾif with a detachment of companions (*Subul al-Hudā*, 6:226).
+## Demolition
+As the party neared al-Ṭāʾif, al-Mughīrah wished to send Abū Sufyān ahead to Thaqīf, but Abū Sufyān told him to go in to his own people and stayed at his property at Dhū al-Harm.[^s6.226][^s6.297] Al-Mughīrah entered with ten-odd men. They arrived in the evening and set about the demolition the next morning.[^s6.226] He climbed up with a pickaxe while his clan, the Banū Muʿattib, stood armed around him for fear that he would be shot or struck as his uncle ʿUrwah b. Masʿūd had been.[^s6.226][^s6.297] All Thaqīf came out, even the young women from their curtained rooms, supposing that the idol would defend itself.[^s6.299]
 
-### The Dramatic Ruse
-When they arrived at the sanctuary, the entire population of Thaqīf—men, women, and secluded maidens (*al-ʿawātiq*)—assembled in grief and dread, convinced that al-Lāt would strike down anyone who dared harm her (*Subul al-Hudā*, 6:226).
+Al-Mughīrah had told his companions, "Today I will make you laugh at Thaqīf."[^s6.226] He struck with the axe and then fell down. The people of al-Ṭāʾif raised an uproar, saying that al-Rabbah had killed him, and rejoiced.[^s6.299] He sprang up and said: "May Allāh disgrace you, people of Thaqīf! It is only a worthless thing, stones and clay."[^s6.227] He broke the door and climbed the wall with the men, and they demolished it stone by stone until it was level with the ground.[^s6.227]
 
-Al-Mughīrah announced to his companions: *"Today I shall make you laugh at Thaqīf!"* 
-He took the pickaxe (*al-miʿwal*), climbed upon the structure, and struck a blow; then he intentionally collapsed to the ground, kicking his legs as if struck dead (*Subul al-Hudā*, 6:226–227). 
+The custodian kept saying that the foundation would be angered and would swallow them.[^s6.227] Al-Mughīrah then dug up the foundation, and they stripped its ornaments, covering, perfume, gold, silver and garments, leaving Thaqīf dumbfounded.[^s6.227] He sent Abū Sufyān its gold, silver and onyx beads.[^s6.297] The party brought its ornaments and covering to the Prophet ﷺ, who praised Allāh for helping His Prophet and strengthening His religion and distributed the idol's wealth that day.[^s6.227]
 
-A massive roar erupted from the polytheists: *"May Allāh destroy al-Mughīrah! The Rabbah has slain him! None can ever destroy her!"* (*Subul al-Hudā*, 6:227). 
+Abū al-Mulayḥ b. ʿUrwah and Qārib b. al-Aswad asked him to pay from this wealth the debts of their fathers, ʿUrwah and al-Aswad. Al-Aswad had died a polytheist, but Qārib pointed out that the debt now lay on himself, a Muslim kinsman, and the Prophet ﷺ ordered Abū Sufyān to pay both debts.[^s6.297][^s6.298] According to a report of ʿUthmān b. Abī al-ʿĀṣ, the Prophet ﷺ ordered him to place the mosque of al-Ṭāʾif where the idol had been.[^s6.299]
 
-Al-Mughīrah sprang immediately to his feet, mocking their superstition:
-> «قَبَّحَكُمُ اللَّهُ يَا مَعْشَرَ ثَقِيفٍ! إِنَّمَا هِيَ لَكَاعٌ، حِجَارَةٌ وَمَدَرٌ، فَاقْبَلُوا عَافِيَةَ اللَّهِ تَعَالَى وَلَا تَعْبُدُوهَا!»
-> *"May Allāh confound you, O people of Thaqīf! It is nothing but worthless stone and clay; accept the grace of Allāh the Exalted and worship her not!"* (*Subul al-Hudā*, 6:227).
+## Swearing by al-Lāt
+The Prophet ﷺ said that whoever swears "By al-Lāt and al-ʿUzzā" should say "There is no god but Allāh."[^bukh4860][^musl1647]
 
-### Obliteration and Distribution of Spoils
-Al-Mughīrah and his detachment smashed the gates, climbed the walls, and dismantled the idol stone by stone until it was leveled with the ground (*sawwūhā bil-arḍ*) (*Subul al-Hudā*, 6:227). 
-When the idol keeper warned that the foundation would cause the earth to swallow them, al-Mughīrah personally excavated the very foundations (*Subul al-Hudā*, 6:227).
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah*
 
-They retrieved the extensive treasures, jewelry, gold, silver, and ornamental robes from the vault, loading them upon camels and delivering them directly to the Messenger of Allāh ﷺ in Madīnah (*Subul al-Hudā*, 6:227). The Prophet ﷺ praised Allāh for the triumph of Islam, and utilized the recovered wealth to settle outstanding debts, including the debts of ʿUrwah b. Masʿūd al-Thaqafī (*Subul al-Hudā*, 6:227).
-
----
-
-## 4. References
-1. Imām Shams al-Dīn Muḥammad b. Yūsuf al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 6, pp. 226–227 (*al-Bāb al-Sābiʿ wal-Sittūn fī Baʿthatihi ﷺ Abā Sufyān b. Ḥarb wal-Mughīrah b. Shuʿbah li-Hadm al-Ṭāghiyah*); vol. 12, p. 48.
-2. al-Bayhaqī, *Dalāʾil al-Nubuwwah*, vol. 5, p. 302.
-3. Ibn Kathīr, *al-Bidāyah wan-Nihāyah*, vol. 5, p. 33.
+[^bukh4859]: *Ṣaḥīḥ al-Bukhārī*, no. 4859.
+[^bukh4860]: *Ṣaḥīḥ al-Bukhārī*, no. 4860.
+[^musl1647]: *Ṣaḥīḥ Muslim*, no. 1647.
+[^musl1647b]: *Ṣaḥīḥ Muslim*, no. 1647, editor's note (taḥqīq).
+[^musl2797]: *Ṣaḥīḥ Muslim*, no. 2797.
+[^s1.217]: *Subul al-Hudā*, 1:217.
+[^s2.141]: *Subul al-Hudā*, 2:141.
+[^s2.159]: *Subul al-Hudā*, 2:159.
+[^s2.300]: *Subul al-Hudā*, 2:300.
+[^s2.357]: *Subul al-Hudā*, 2:357.
+[^s5.44]: *Subul al-Hudā*, 5:44.
+[^s5.252]: *Subul al-Hudā*, 5:252.
+[^s6.196]: *Subul al-Hudā*, 6:196.
+[^s6.226]: *Subul al-Hudā*, 6:226, from al-Bayhaqī, Muḥammad b. ʿUmar and Ibn Isḥāq.
+[^s6.227]: *Subul al-Hudā*, 6:227.
+[^s6.296]: *Subul al-Hudā*, 6:296, from Ibn Isḥāq and others.
+[^s6.297]: *Subul al-Hudā*, 6:297.
+[^s6.298]: *Subul al-Hudā*, 6:298.
+[^s6.299]: *Subul al-Hudā*, 6:299.
+[^i8.151]: *al-Iṣābah*, no. 11222 (8:151).
