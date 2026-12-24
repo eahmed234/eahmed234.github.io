@@ -3033,3 +3033,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū Hudhayl
 - 2026-12-24 · rewrite · S6.40.01 / S 6:36 — 6:40 places Banū Liḥyān's plot for al-Rajīʿ (Ṣafar, year three) after the killing of Sufyān, while 6:36 dates the setting out against Sufyān to Muḥarram at the head of thirty-five months; reading taken: the note gives no date for the expedition against Sufyān and states the sequence only as one account of the cause
+
+## Biʾr Rūmah
+- 2026-12-24 · ledger · S7.227.04, S7.227.05 — «علق عليها العلق» and «هذا المتاع» are unclear; reading taken: the first as the hanging of the drawing tackle, the second left untranslated
+- 2026-12-24 · ledger · S7.230.03, S7.231.02 — the third *tanbīh* is headed «بئر إهاب», Ibn Baṭṭāl's sentence is broken, and the print has «لبني عمار» (against «بني غفار», 11:280) and «لعينها»; reading taken: kept as printed, nothing supplied
+- 2026-12-24 · ledger · S11.280.01 — the chain prints «عن أم سلمة» where *al-Iṣābah* 2:448 has «عن أبي سلمة»; reading taken: the chain is given only from Bishr b. Bashīr
