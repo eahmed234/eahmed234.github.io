@@ -53,7 +53,7 @@ His wife Umm ʿAbdullāh and his children Mūsā, Ibrāhīm, Abū Burdah and Ab�
 
 ## Islam and emigration
 
-According to one view he accepted Islam and emigrated to [[Abyssinia|al-Ḥabashah]]. The majority hold that he returned to the land of his people and did not emigrate there, since [[Mūsā b. ʿUqbah]], Ibn Isḥāq and [[al-Wāqidī]] did not name him among the emigrants to al-Ḥabashah.[^i4.181] By another account Ibn Isḥāq did list him among them. Abū ʿUmar rejected this: Abū Mūsā had set out from Yemen with a party of his people for Madīnah, the wind drove them to al-Ḥabashah, and he stayed there until he came with Jaʿfar. In support of Ibn Isḥāq, [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] cited in *al-Fatḥ* a report of Aḥmad, with a good chain, from Ibn Masʿūd, which names Abū Mūsā among some eighty men whom the Prophet ﷺ sent to al-Najāshī.[^s2.402]
+According to one view he accepted Islam and emigrated to [[Abyssinia|al-Ḥabashah]]. The majority hold that he returned to the land of his people and did not emigrate there, since [[Mūsā b. ʿUqbah]], Ibn Isḥāq and [[al-Wāqidī]] did not name him among the emigrants to al-Ḥabashah.[^i4.181] By another account Ibn Isḥāq did list him among them. Abū ʿUmar rejected this: Abū Mūsā had set out from Yemen with a party of his people for Madīnah, the wind drove them to al-Ḥabashah, and he stayed there until he came with Jaʿfar. In support of Ibn Isḥāq, [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] cited in *al-Fatḥ* a report of Aḥmad, with a good chain, from Ibn Masʿūd, which names Abū Mūsā among some eighty men whom the Prophet ﷺ sent to al-Najāshī.[^s2.402] The accounts may be reconciled by supposing that Abū Mūsā first emigrated to Makkah and was sent by the Prophet ﷺ with those bound for al-Ḥabashah, but made for his own country, which faces it from the east; and that when he and those of his people who had accepted Islam were sure that the Prophet ﷺ had settled in Madīnah, they emigrated there, and a high wind drove their ship to al-Ḥabashah. This is held to be possible, and the view to be relied on.[^s2.402]
 
 When news of the Prophet ﷺ reached him in Yemen, he set out as an emigrant to him with his two brothers.[^s5.135] With them were men of his people, whose number is reported as "a few" (*biḍʿ*), fifty-three or fifty-two.[^bukh4230] Their ship cast them ashore in al-Ḥabashah at the court of [[al-Najāshī (Aṣḥamah)|al-Najāshī]], where they met [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ and his companions. They reached the Prophet ﷺ when he had conquered [[Ghazwat Khaybar|Khaybar]], and he gave them a share of it.[^musl2502] The [[Wafd al-Ashʿariyyīn|Ashʿarīs]], Abū Mūsā among them, chanted as they drew near Madīnah, "Tomorrow we meet the loved ones, Muḥammad and his party."[^s6.273]
 
@@ -99,7 +99,7 @@ When the Prophet ﷺ died he came to Madīnah, and he was present at the conques
 
 ʿUthmān kept him at al-Baṣrah for a short while and then replaced him with ʿAbdullāh b. ʿĀmir.[^i4.182] The removal is placed in the year 29, after six years as governor, or, as it is said, three.[^b10.230] Earlier in ʿUthmān's caliphate, in the year 24, Abū Mūsā had conquered al-Rayy, after its people broke the pact they had made with [[Ḥudhayfah b. al-Yamān]].[^b10.208][^b10.221] He settled in al-Kūfah, where the people learned the law from him, until ʿUthmān appointed him its governor after dismissing Saʿīd b. al-ʿĀṣ.[^i4.182] When Saʿīd was turned back from the city, al-Ashtar put Abū Mūsā over the prayer and the frontier, the people accepted this, and ʿUthmān confirmed it.[^b11.320]
 
-When ʿAlī sent [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ to call out the people of al-Kūfah, Abū Mūsā and Abū Masʿūd told him that they disliked his haste in the matter, and he replied that he disliked their holding back.[^bukh7102]
+When ʿAlī sent [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ to call out the people of al-Kūfah, Abū Mūsā and Abū Masʿūd told him that they disliked his haste in the matter, and he replied that he disliked their holding back.[^bukh7102] In al-Kūfah Abū Mūsā held the people back from ʿAlī's call. He told them that he had heard the Prophet ﷺ say that there would be a *fitnah* in which the one sitting would be better than the one standing, and he ordered them to restrain their hands and keep to their houses.[^b10.446] When [[al-Ḥasan b. ʿAlī]] and ʿAmmār called on the people from the pulpit to march out to ʿAlī, Abū Mūsā went on holding them back from that same pulpit, until al-Ḥasan told him to stand aside from them and leave their pulpit. It is said that ʿAlī sent al-Ashtar, who removed him from al-Kūfah and put him out of the governor's palace that same night.[^b10.447]
 
 ### The arbitration
 
@@ -164,6 +164,8 @@ The year of his death is disputed. Al-Baghawī reported that he died in "the yea
 [^b10.208]: *al-Bidāyah wa-l-Nihāyah*, 10:208.
 [^b10.221]: *al-Bidāyah wa-l-Nihāyah*, 10:221.
 [^b10.230]: *al-Bidāyah wa-l-Nihāyah*, 10:230.
+[^b10.446]: *al-Bidāyah wa-l-Nihāyah*, 10:446.
+[^b10.447]: *al-Bidāyah wa-l-Nihāyah*, 10:447.
 [^b10.554]: *al-Bidāyah wa-l-Nihāyah*, 10:554.
 [^b10.555]: *al-Bidāyah wa-l-Nihāyah*, 10:555.
 [^b10.570]: *al-Bidāyah wa-l-Nihāyah*, 10:570.

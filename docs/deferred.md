@@ -1042,6 +1042,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · I4.181.06 / S2.402.04 — al-Iṣābah 4:181 says Ibn Isḥāq did not name Abū Mūsā among the emigrants to al-Ḥabashah, Subul 2:402 says he listed him; reading taken: both reported
 - 2026-12-23 · verify · K4205.01 / S5.150.05 — al-Bukhārī puts the takbīr over the valley at the campaign against Khaybar or the setting out for it (Abū Mūsā arrived after the conquest, K 4230), Subul 5:150 on the return; reading taken: al-Bukhārī's wording first, the other placing added
 - 2026-12-23 · verify · M1649 — other reports of the request for mounts give three or five camels and do not name Tabūk; reading taken: the Tabūk report's six, the others not identified with it
+- 2026-12-23 · fix · S 2:402 — ledger has no entry for the reconciliation («ويمكن الجمع … فليعتمد»), and the page does not show whether it is still al-Ḥāfiẓ speaking or al-Ṣāliḥī; reading taken: reported with no speaker named, as possible and to be relied on
 
 ## Bayʿat al-ʿAqabah al-Ūlā
 - 2026-12-23 · rewrite · S3.195.02 — Mūsā b. ʿUqbah's group is said to be eight but six names are printed; reading taken: "eight, and names among them" the six
