@@ -13,7 +13,7 @@ tags:
   - unverified
 location: "At [[Jabal Uḥud|Uḥud]]"
 primary_event: "[[Ghazwat Uḥud]]"
-primary_source: "*Subul al-Hudā*, 4:183–196"
+primary_source: "*Subul al-Hudā*, 4:190–195"
 ---
 
 # Jabal al-Rumāh (جبل الرماة)
@@ -38,11 +38,6 @@ The polytheists were routed, and the companions of ʿAbdullāh b. Jubayr called 
 
 [[Khālid b. al-Walīd]] saw the hill and how few were on it, and wheeled round with the horsemen, followed by [[ʿIkrimah b. Abī Jahl]]; both became Muslims afterwards. They charged the archers who remained and killed them. ʿAbdullāh stood firm and fought until he was killed, and his body was stripped and mutilated. The horsemen came in among the Muslims while they were busy with the spoil and felt secure; when the polytheists saw their horse prevailing, they returned to the attack and routed the Muslims.[^s4.195] The Muslims lost seventy killed that day.[^bukh4043]
 
-## ʿAynayn
-
-ʿAynayn is a hill opposite [[Jabal Uḥud|Uḥud]], with a valley between them.[^bukh4072] It stands at the edge of the valley of Qanāh, in al-Sabḥah, facing [[al-Madīnah al-Munawwarah|al-Madīnah]]. The polytheists halted outside the city at ʿAynayn on the Wednesday before the battle.[^s4.183] When the Prophet ﷺ drew up the Muslims at the foot of Uḥud, facing al-Madīnah, he had ʿAynayn on his right.[^s4.189] [[Waḥshī b. Ḥarb|Waḥshī]] called the year in which he went out with the people to that battle "the year of ʿAynayn".[^bukh4072]
-During the fighting al-Shayṭān, in the form of Juʿāl b. Surāqah ﵁, cried three times at Jabal ʿAynayn that Muḥammad had been killed, and no one doubted that it was true.[^s4.196]
-
 ## References
 
 1. *[[al-Bukhārī|Ṣaḥīḥ al-Bukhārī]]*
@@ -50,11 +45,7 @@ During the fighting al-Shayṭān, in the form of Juʿāl b. Surāqah ﵁, cried
 
 [^bukh3039]: *Ṣaḥīḥ al-Bukhārī*, no. 3039.
 [^bukh4043]: *Ṣaḥīḥ al-Bukhārī*, no. 4043.
-[^bukh4072]: *Ṣaḥīḥ al-Bukhārī*, no. 4072.
-[^s4.183]: *Subul al-Hudā*, 4:183.
-[^s4.189]: *Subul al-Hudā*, 4:189.
 [^s4.190]: *Subul al-Hudā*, 4:190.
 [^s4.193]: *Subul al-Hudā*, 4:193.
 [^s4.195]: *Subul al-Hudā*, 4:195.
-[^s4.196]: *Subul al-Hudā*, 4:196.
 [^s4.242]: *Subul al-Hudā*, 4:242.
