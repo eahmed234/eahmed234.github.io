@@ -1685,6 +1685,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.464.01 — the entry stands under «القسم الرابع», though it says she was born in the Prophet's ﷺ time; reading taken: nothing said of the section
 - 2026-12-24 · ledger · B8.267.01, B8.270.01, B8.272.01 — the client she narrated from is called Ṭahmān or Dhakwān, Kaysān, and Hurmuz, and one report names her or Fāṭimah bint ʿAlī; reading taken: each report as printed, the doubt kept
 - 2026-12-24 · ledger · B11.126.01 — no narrator for her words on the dawn prayer is shown on the pages read; reading taken: stated as on the page, no one named
+- 2026-12-24 · verify · B8.270.02, B8.272.02 — the client is also called Mihrān (said to be Ṭahmān), and Hurmuz or Kaysān; reading taken: all the names listed as printed
+- 2026-12-24 · verify · B10.179.01–02 — «كنحو ما تقدم من قصة أم كلثوم… فقال» can be read as ʿUmar's words in the earlier story of Umm Kulthūm or in the story of Salamah's messenger; reading taken: the request and reply are told as part of the like story about that messenger
+- 2026-12-24 · verify · B10.179 — «طلحة» is not further identified; reading taken: named "Ṭalḥah", not linked
 - 2026-12-23 · verify · S11.41.07 — al-Dūlābī's report from Asmāʾ bint ʿUmays on Fāṭimah's outfit at her marriage to ʿAlī has the same conflict with her stay in al-Ḥabashah; reading taken: the note leaves it out
 
 ## Khubayb b. ʿAdī
