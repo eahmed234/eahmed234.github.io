@@ -1859,3 +1859,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Ḥārith b. al-Ṣimmah
 - 2026-12-23 · verify · S6.61.11 — «ولقبه مبذول بن مالك» follows al-Najjār's nisbah and it is unclear whose laqab it is; reading taken: no laqab given in the note
 - 2026-12-23 · verify · S6.59.05 — «وقال ابن عمر» as printed, placing al-Ḥārith with the grazing animals; reading taken: the dispute is told from 6:58 (Abū ʿUmar against Ibn Isḥāq), «ابن عمر» not named
+
+## Abū al-Dardāʾ
+- 2026-12-23 · ledger · I4.621.02 — the chain prints «عمرو بن الفلاس», possibly a slip for another form of al-Fallās's name; reading taken: ʿAmr b. al-Fallās, as printed
+- 2026-12-23 · ledger · I4.621.04, I4.622.08 — the narrator from Saʿīd b. ʿAbd al-ʿAzīz is printed «أبو شهر», possibly a slip for another kunyah; reading taken: as printed, a note need not name the narrator
+- 2026-12-23 · ledger · I4.622.02 — whether «هو حكيم أمتي» was also said on the day of Uḥud; reading taken: a second saying of the same report, no occasion given
