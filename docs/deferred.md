@@ -1841,3 +1841,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.82.07 — «فأرسل إليه يزيد سليمان» is unclear; reading taken: no messenger named
 - 2026-12-23 · rewrite · I8.235.05 — Asmāʾ's grandsons are printed «عباد، وحبيب»; Ḥabīb may be a slip for Khubayb; reading taken: Ḥabīb is not listed among the children
 - 2026-12-23 · rewrite · I4.82.13–14 — Mālik's figure is printed «اثنتين وستين», one manuscript «وسبعين»; reading taken: the printed figure, the variant cited as taḥqīq
+- 2026-12-23 · verify · S11.110.02 — the report of the man of Banū Murrah at Muʾtah is printed as from ʿAbdullāh b. al-Zubayr, «أبي الذي أرضعني»; reading taken: as printed
+- 2026-12-23 · verify · B12.205.01 — «بنت الحسن» does not say which al-Ḥasan; reading taken: "a daughter of al-Ḥasan", unlinked
