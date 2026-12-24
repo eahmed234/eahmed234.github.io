@@ -2989,3 +2989,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Isrāʾ
 - 2026-12-24 · verify · S 11.364 — the print gives «بسم الله الرحمن الرحيم» both after 17:110 and after al-Naml 30, so the first may be a misprint; reading taken: the note follows the print
 - 2026-12-24 · verify · S3.4.06 — «والسخر» may be a misprint for «والسحر»; reading taken: the note names only the charge of lying
+## al-Jurf
+- 2026-12-24 · verify · S5.31.10 — «وآخر قرب المدينة واليمن واليمامة» can be read as places "in al-Yaman and al-Yamāmah" or "near" them; reading taken: "in al-Yaman and in al-Yamāmah"

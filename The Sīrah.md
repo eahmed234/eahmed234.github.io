@@ -534,7 +534,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Dhū al-Ḥulayfah]] — *The Mīqāt of the People of Madīnah and starting station of the Farewell Pilgrimage*
 - [[al-Rawḥāʾ]] — *A village on the road between Makkah and Madīnah*
 - [[al-Juḥfah]] — *Historic Mīqāt of the north & site of the Zuhrah withdrawal*
-- [[al-Jurf]] — *Northern military encampment and staging ground of Madīnah*
+- [[al-Jurf]] — *Encampment of expeditions, three miles from Madīnah toward al-Shām*
 - [[Badr]] — *The Valley of the Wells & Yawm al-Furqān*
 - [[al-ʿArīsh]] — *The Prophetic command booth at Badr*
 - [[Wādī al-Ṣafrāʾ]] — *The return road; burial place of ʿUbaydah b. al-Ḥārith ﵁*
