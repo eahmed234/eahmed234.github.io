@@ -2433,3 +2433,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Tumāḍir bint al-Aṣbagh
 - 2026-12-24 · rewrite · I8.57.01 — «وكانت على تطليقتين»: the page does not spell out whether two pronouncements had already been made; reading taken: two pronouncements of divorce already stood against her
+
+## al-Barāʾ b. ʿĀzib
+- 2026-12-24 · ledger · I1.412.09 — the names «أبو جحيفة، وعبد الله بن يزيد الخطميّ…» run on with no words joining them to «وقد روى عن النبي…» (apparently «وعنه» dropped); reading taken: the entry gives the names as printed and does not say they narrated from him
