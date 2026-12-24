@@ -2760,3 +2760,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Suhaylī
 - 2026-12-24 · ledger · B16.574.03 — «أنه أملى عليه نسبه»: the pronouns do not say who dictated the lineage to whom; reading taken: Ibn Khallikān related from Ibn Diḥyah "that he dictated his lineage to him", no names put to the pronouns
+
+## ʿAdnān
+- 2026-12-24 · ledger · S1.295.04 — whether «قال البلاذري» closes the kunyah or opens the report of the first clothing of the Kaʿbah; reading taken: the report kept as "it is said", al-Balādhurī noted
+- 2026-12-24 · ledger · S1.295.07 — «والحارث والمذهب»: two sons or one man with a by-name; reading taken: as printed, "al-Ḥārith and al-Mudhhab"
+- 2026-12-24 · ledger · S1.295.09 — the first objection about ʿAkk is compressed («أن عدنان والد عك بفتح العين وهو ابن عبد الله بن الأزد»); reading taken: the ʿAdnān who is father of ʿAkk is the son of ʿAbdullāh b. al-Azd, held by the scholars of ʿAkk per Ibn al-Muʿallā
+- 2026-12-24 · ledger · S1.296.03 — «ابن مسعود في تواريخهم» looks like a misprint (al-Masʿūdī?); reading taken: as printed; a note should not name him
