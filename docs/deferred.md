@@ -3016,3 +3016,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · coverage — no page read states whether the sūrah is Makkan or Madinan; reading taken: the note says neither, and the old `madani` tag and `period` are removed
 - 2026-12-24 · rewrite · B11.252.04 — al-Bidāyah ties 24:12 to Abū Ayyūb and his wife, in a volume cited only for events after the Prophet's ﷺ death; reading taken: left out
 - 2026-12-24 · verify · S4.371.01 — the page does not show clearly whether Ibn Isḥāq's words run on to the sentence on 24:63–64; reading taken: the note cites 4:371 without naming him
+## Banū Khuzāʿah
+- 2026-12-24 · verify · K3520.41 / S6.212.41 — the Ṣaḥīḥ makes ʿAmr b. Luḥayy b. Qamaʿah b. Khindif the father of Khuzāʿah, the gloss at *Subul* 6:212 calls them a clan of al-Azd; reading taken: the Ṣaḥīḥ leads, the second is given as "also described"
+- 2026-12-24 · verify · K112.41 / S5.256.42 — the man Khuzāʿah killed is of Banū Layth in the Ṣaḥīḥayn and of Hudhayl in *Subul*, and it is unclear whether this is one killing or two; reading taken: the Ṣaḥīḥayn account first, *Subul*'s as "another report", no identification made
