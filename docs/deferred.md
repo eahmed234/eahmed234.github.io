@@ -2179,3 +2179,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I2.24.02 — «والأشعر لقب» does not say whose by-name it is; reading taken: "Al-Ashʿar was a by-name", with the two views on its bearer from 3:244 n. 2
 - 2026-12-24 · verify · S3.244.02 — the story is a combined narration from several transmitters; reading taken: no wording given as Ḥubaysh's, he is one "from whom the story is narrated"
 - 2026-12-24 · fix · I 2:24, S 3:244 n. 2 — the spelling-out after «خنيس» (dotted letter, bāʾ, yāʾ, undotted letter) points to Khubays, and the editors' note on *Subul* has «حبيش» in that place of the lineage; reading taken: "Khunays", as *al-Iṣābah* prints it
+
+## Ḍubāʿah bint al-Zubayr
+
+- 2026-12-24 · ledger · I8.220.05 — the «قال:» before the words on her mother may be Ibn Saʿd's or al-Zubayr's; reading taken: no speaker named
+- 2026-12-24 · ledger · I8.220.10 — the talbiyah is printed «وتحللي من الأرض حيث حسبت», apparently for «حبست»; reading taken: the sense of release where held, the Arabic not to be quoted
+- 2026-12-24 · ledger · I8.221.05 — whether «وهو أرجح» is Ibn Mandah's judgement or Ibn Ḥajar's; reading taken: the verdict stated with no one named
+- 2026-12-24 · rewrite · I8.221.05 — Ḍubāʿah's sister is printed «أم حكيم» here and «أم الحكم» on 8:220; reading taken: each as printed, not equated
