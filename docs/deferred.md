@@ -2111,3 +2111,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.423.10 — the report through ʿAmr b. Shuʿayb from his grandfather does not name the narrator or "my brother"; reading taken: neither is named
 - 2026-12-24 · ledger · I6.424.07 — whether al-Umawī of no. 8986 م is this man (ʿAdī b. Kaʿb's entry has "al-Sahmī" in a like story) is not settled; reading taken: both statements recorded, no identification
 - 2026-12-24 · rewrite · I6.423.08–10 — the Qurʾān-dispute report does not say which of its narrator or "my brother" is Hishām; reading taken: the report is left out of the note
+
+## Masʿūd b. Sinān al-Sulamī
+
+- 2026-12-24 · ledger · I6.79.07 — Ibn al-Athīr distinguishes «الأول» from the man killed at al-Yamāmah, and «الأول» is not named; reading taken: "the first", as printed, with no identification in the entry
+- 2026-12-24 · verify · B 9:505 — the list of the dead of al-Yamāmah has «وسلمة بن مسعود. وقيل: مسعود بن سنان», which may or may not mean this man; reading taken: not used
