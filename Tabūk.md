@@ -10,42 +10,66 @@ tags:
   - byzantine_frontier
   - 9-ah
   - unverified
-location_coords: "Northwestern Arabian frontier, approx. 700 km north of Madīnah on the pilgrimage and commercial route to Syria"
-key_landmarks:
-  - "ʿAyn Tabūk (The Spring of Tabūk, miraculously gushed with roaring water)"
-  - "Masjid al-Tawbah (The station where the Prophet prayed for twenty nights)"
-  - "Camp of Jaysh al-ʿUsrah (30,000 Muslim troops)"
+location: "At the edge of al-Shām on the side of the qiblah, twelve stages from Madīnah"
 primary_event: "[[Ghazwat Tabūk]] (Rajab 9 AH)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 430–480)"
+key_landmarks:
+  - "The spring of Tabūk"
+  - "The mosque of Tabūk"
+primary_source: "Subul al-Hudā, 5:450–464, 479"
 ---
 
 # Tabūk (تبوك)
-*The Northern Limit of Prophetic Expeditions — The Frontier of the Roman Border*
+*The goal of the Prophet's ﷺ farthest expedition*
 
-## 1. Topography & Strategic Horizon
-Tabūk is an oasis situated in northwestern Arabia, lying near the border marches of the Byzantine Levant. It was the northernmost point ever reached by the Prophet ﷺ in person during his military campaigns (*Subul al-Hudā*, 5:430).
+Tabūk is a place at the edge of al-Shām, on the side of the qiblah, twelve stages from [[al-Madīnah al-Munawwarah|Madīnah]] and, by another reckoning, eleven from Damascus. It was the farthest point the Prophet ﷺ reached.[^s5.479] He went there on the [[Ghazwat Tabūk|expedition of Tabūk]], in Rajab of 9 AH.[^s5.479]
 
-In Rajab 9 AH, during the blistering heat of midsummer and intense material hardship, the Messenger of Allāh ﷺ led thirty thousand Muslim fighters in the expedition of hardship (**Jaysh al-ʿUsrah**) during **[[Ghazwat Tabūk]]** to confront Byzantine imperial mobilizations and their Arab client confederates (*Subul al-Hudā*, 5:430–435).
+## Name
+According to Ibn Qutaybah, the expedition was named after the spring of Tabūk. Two men reached the spring before the Prophet ﷺ and put two arrows into it to make its trickle of water more plentiful. He rebuked them, saying «ما زلتما تبوكانها منذ اليوم», from *būk*, a kind of digging, and so the spring was called Tabūk. The name also occurs in sound ḥadīths, as [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] noted, among them the Prophet's ﷺ words, spoken a day before he arrived, "You will come tomorrow to the spring of Tabūk". Al-Ṣāliḥī concluded that Tabūk is the name of the place where the spring is.[^s5.479]
 
-## 2. The Miracle of the Spring of Tabūk (ʿAyn Tabūk)
-Before reaching the oasis, the Prophet ﷺ announced to the army:
-> «إِنَّكُمْ سَتَأْتُونَ غَدًا إِنْ شَاءَ اللَّهُ تَعَالَى عَيْنَ تَبُوكَ، وَإِنَّكُمْ لَنْ تَأْتُوهَا حَتَّى يُضْحِيَ النَّهَارُ، فَمَنْ جَاءَهَا فَلَا يَمَسَّ مِنْ مَائِهَا شَيْئًا حَتَّى آتِيَ»
-> *"Tomorrow, if Allāh wills, you shall arrive at the spring of Tabūk; yet you will not reach it until the heat of mid-morning. Whoever arrives first must not touch any of its water until I come"* (*Subul al-Hudā*, 5:450).
+## The spring
+The Prophet ﷺ told the army that they would reach the spring of Tabūk the next day, when the day was bright, and that whoever came to it first was not to touch its water until he arrived. Two men had got there before him, and the spring was oozing only a little water, thin as a sandal strap. He rebuked them. The water was then scooped out little by little into a vessel; he washed his hands and face in it and poured it back, and the spring flowed abundantly until the people had drawn what they needed. He told [[Muʿādh b. Jabal]] ﵁ that if he lived long he would soon see the place filled with gardens.[^musl706] In another report the water burst out with a sound like thunderclaps, and it is the gushing spring of Tabūk.[^s5.451]
 
-When the Prophet ﷺ reached the spring, it was trickling with only a thread of water like a shoe strap (*mithla al-shirāk tabuḍḍu*). The companions scooped small droplets into a leather bowl, wherein the Prophet ﷺ washed his face and hands and rinsed his mouth, pouring it back into the spring (*Subul al-Hudā*, 5:451). 
+## The stay
+### The camp
+On reaching Tabūk the Prophet ﷺ set a stone as the qiblah of a mosque there and led the people in the noon prayer.[^s5.451] He appointed [[ʿAbbād b. Bishr]] ﵁ over his guard from the day he arrived until he left.[^s5.453] During the expedition he used to combine the noon and afternoon prayers, and the sunset and night prayers.[^musl706] Leaning against a palm tree, he preached on the best of people, a man who strives in the way of Allāh until death comes to him, and the worst, a wicked man who recites the Book of Allāh and is restrained by nothing in it.[^s5.452] Sitting at the place of his mosque, he pointed towards the people of Yemen and said, "Faith is Yemeni", and pointed eastward, saying that harshness and hardness of heart were among the camel-herding tent dwellers there.[^s5.455] It is also reported that he said at Tabūk that he had been given five things given to no one before him.[^s5.456]
 
-Instantly, the spring burst forth with a roar resembling thunderbolts (*ka-ḥiss al-ṣawāʿiq*), creating the roaring fountain of Tabūk (*fawwārat Tabūk*) from which the thirty-thousand-strong host and their beasts drank to overflowing. Turning to **[[Muʿādh b. Jabal]]** ﵁, the Prophet ﷺ prophesied:
-> «يَا مُعَاذُ، يُوشِكُ إِنْ طَالَتْ بِكَ حَيَاةٌ أَنْ تَرَى مَا هَاهُنَا مُلِئَ جِنَانًا»
-> *"O Muʿādh! If your life is prolonged, you will soon see what is here filled with lush gardens"* (*Subul al-Hudā*, 5:451).
+It was at Tabūk, sitting among the people, that he asked what [[Kaʿb b. Mālik]] ﵁, who had stayed behind, had done. A man of [[Banū Salimah]] spoke against him, Muʿādh b. Jabal defended him, and the Prophet ﷺ was silent.[^bukh4418] He warned the army of a strong wind that night, telling them not to stand up in it and to hobble their camels. A man who stood up was carried off by the wind to the two mountains of Ṭayyiʾ.[^musl1392]
 
-## 3. The Twenty-Night Encampment and Imperial Diplomacy
-The Prophet ﷺ encamped at Tabūk for **twenty nights**, during which the Roman legions chose not to advance across the desert frontier (*Subul al-Hudā*, 5:455, 465).
+[[ʿAbdullāh Dhū al-Bijādayn]] ﵁ of Muzaynah died after the army had stayed some days at Tabūk. The Prophet ﷺ went down into his grave by night, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ lowered the body to him, and he prayed, "O Allāh, I have come to the evening pleased with him, so be pleased with him."[^s5.459][^s5.460]
 
-From his headquarters at Tabūk:
-- Delegations of northern frontier rulers arrived to submit to Islamic suzerainty, including **Yuḥannah b. Ruʾbah**, the Christian prince of Aylah (Aqaba), and the peoples of Jarbāʾ and Adhruḥ, with whom the Prophet ﷺ concluded peace covenants based upon the annual payment of the jizyah (*Subul al-Hudā*, 5:458–459).
-- **[[Khālid b. al-Walīd]]** ﵁ was detached with 420 cavalrymen to seize the castle of Ukaydir at **[[Dūmat al-Jandal]]** (*Subul al-Hudā*, 6:220–223).
+It is also reported that he prayed at Tabūk over Muʿāwiyah b. Muʿāwiyah al-Muzanī ﵁, who had died that day in Madīnah.[^s5.456] The report is strong on the sum of its routes in the judgement of Ibn Ḥajar, and [[al-Ṣāliḥī]] rejected the view that it is fabricated.[^s5.457]
 
-The demonstration of military power at Tabūk permanently dismantled Byzantine prestige in northern Arabia and secured the northern frontier of the Islamic state (*Subul al-Hudā*, 5:465).
+### Heraclius and the neighbouring towns
+Heraclius was at Ḥimṣ when the Prophet ﷺ reached Tabūk.[^s5.457] The Prophet ﷺ sent Diḥyah al-Kalbī to him from there, and Heraclius sent back a man of Tanūkh with a letter, who found the Prophet ﷺ sitting among his Companions at the water.[^s5.457][^s5.458] Heraclius stayed at Ḥimṣ and did not advance.[^s5.459]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 430–480 (*al-Bāb al-Thalāthūn fī Ghazwat Tabūk*).
+Yuḥannah b. Ruʾbah, the ruler of Aylah, a town on the sea coast, came to the Prophet ﷺ with the people of Jarbā, Adhruḥ and Maqnā and made him a gift of a mule.[^s5.460][^s5.494] The people of Aylah were given a writ of safety for their ships and travellers and a *jizyah* of three hundred dinars a year. Adhruḥ and Jarbā were to pay a hundred dinars every Rajab, and Maqnā a quarter of its fruit and spun yarn.[^s5.461] Muslim's report calls the lord of Aylah Ibn al-ʿAlmāʾ: his envoy brought a letter and a white mule, and the Prophet ﷺ wrote to him and sent him a cloak.[^musl1392] [[Khālid b. al-Walīd]] ﵁ was also sent, with horsemen, to Ukaydir at [[Dūmat al-Jandal]].[^s5.460][^s6.220]
+
+## Departure
+The Prophet ﷺ consulted his Companions about going on beyond Tabūk towards Damascus. ʿUmar pointed out that the Romans had large forces, that there were no Muslims there, and that the Prophet's ﷺ approach had already alarmed them, and suggested returning that year.[^s5.461][^s5.462] As the army prepared to leave, it ran very short of food. The Prophet ﷺ had what remained of the provisions gathered and prayed for blessing on it, and the people filled their vessels and ate their fill.[^s5.463]
+
+The length of the stay is disputed. [[Jābir b. ʿAbdillāh]] ﵄ reported that the Prophet ﷺ stayed twenty nights, shortening the prayer, and [[al-Wāqidī]] and Ibn Ḥazm followed this. Ibn ʿUqbah and [[Ibn Isḥāq]] gave it as between ten and twenty nights.[^s5.463][^s5.464]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^bukh4418]: *Ṣaḥīḥ al-Bukhārī*, no. 4418.
+[^musl706]: *Ṣaḥīḥ Muslim*, no. 706.
+[^musl1392]: *Ṣaḥīḥ Muslim*, no. 1392.
+[^s5.451]: *Subul al-Hudā*, 5:451, from Ibn Isḥāq and the shaykhs of al-Wāqidī.
+[^s5.452]: *Subul al-Hudā*, 5:452, from Aḥmad.
+[^s5.453]: *Subul al-Hudā*, 5:453, from the shaykhs of al-Wāqidī.
+[^s5.455]: *Subul al-Hudā*, 5:455.
+[^s5.456]: *Subul al-Hudā*, 5:456.
+[^s5.457]: *Subul al-Hudā*, 5:457.
+[^s5.458]: *Subul al-Hudā*, 5:458, from Aḥmad and Abū Yaʿlā with a *ḥasan* chain.
+[^s5.459]: *Subul al-Hudā*, 5:459.
+[^s5.460]: *Subul al-Hudā*, 5:460.
+[^s5.461]: *Subul al-Hudā*, 5:461.
+[^s5.462]: *Subul al-Hudā*, 5:462.
+[^s5.463]: *Subul al-Hudā*, 5:463.
+[^s5.464]: *Subul al-Hudā*, 5:464.
+[^s5.479]: *Subul al-Hudā*, 5:479.
+[^s5.494]: *Subul al-Hudā*, 5:494.
+[^s6.220]: *Subul al-Hudā*, 6:220.
