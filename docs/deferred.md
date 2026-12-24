@@ -2991,3 +2991,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S3.4.06 — «والسخر» may be a misprint for «والسحر»; reading taken: the note names only the charge of lying
 ## al-Jurf
 - 2026-12-24 · verify · S5.31.10 — «وآخر قرب المدينة واليمن واليمامة» can be read as places "in al-Yaman and al-Yamāmah" or "near" them; reading taken: "in al-Yaman and in al-Yamāmah"
+## Sūrat al-Nūr
+- 2026-12-24 · ledger · S9.219.01 — «من طريق علي عن ابن عباس» may be a misprint in the chain; reading taken: "Al-Bukhārī narrated from Ibn ʿAbbās", as printed, no chain needed in a note
+- 2026-12-24 · ledger · S9.219.01 — the woman's alleged partner is printed «سمحاء», al-Bukhārī (K2671.01) has «سحماء»; reading taken: the entry keeps the print (Samḥāʾ); a note follows al-Bukhārī's Saḥmāʾ
