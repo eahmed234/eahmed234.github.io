@@ -23,7 +23,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (1:286–287)"
 # Kinānah b. Khuzaymah (كنانة بن خزيمة)
 *Forefather of the Prophet ﷺ who spoke of the coming of a prophet called Aḥmad*
 
-Kinānah b. [[Khuzaymah b. Mudrikah|Khuzaymah]] b. Mudrikah b. [[Ilyās b. Muḍar|Ilyās]] b. [[Muḍar b. Nizār|Muḍar]] was a forefather of the Prophet ﷺ.[^s1.239] The Prophet ﷺ said, "Allāh chose Kinānah from the children of Ismāʿīl, chose [[Quraysh]] from Kinānah, chose [[Banū Hāshim]] from Quraysh, and chose me from Banū Hāshim."[^musl2276] Kinānah was an aged elder of great standing, to whom the Arabs made pilgrimage for his knowledge and excellence, and he told of a prophet from [[Makkah al-Mukarramah|Makkah]] called Aḥmad.[^s1.286]
+Kinānah b. [[Khuzaymah b. Mudrikah|Khuzaymah]] b. Mudrikah b. [[Ilyās b. Muḍar|Ilyās]] b. [[Muḍar b. Nizār|Muḍar]] was a forefather of the Prophet ﷺ.[^s1.239] The Prophet ﷺ said, "Allāh chose Kinānah from the children of Ismāʿīl, chose [[Quraysh]] from Kinānah, chose [[Banū Hāshim]] from Quraysh, and chose me from Banū Hāshim."[^musl2276] ʿĀmir al-ʿAdwānī, who met him, described him as an aged elder of great standing, to whom the Arabs made pilgrimage for his knowledge and excellence, and related that he told of a prophet from [[Makkah al-Mukarramah|Makkah]] called Aḥmad.[^s1.286]
 
 ## Name and family
 
@@ -33,7 +33,7 @@ His mother was ʿAwānah bint Saʿd b. Qays b. ʿAylān b. Muḍar; it is also s
 
 ## The prophet called Aḥmad
 
-In his testament to his son, ʿĀmir al-ʿAdwānī said that he had met Kinānah in his old age, and reported these words of his: "The time has come for the appearance of a prophet from Makkah, called Aḥmad, who will call to Allāh and to righteousness, doing good and noble traits of character. So follow him, and you will increase in honour, and in might added to your might."[^s1.286]
+In his testament to his son, ʿĀmir al-ʿAdwānī said that he had met Kinānah, then an aged elder, and reported these words of his: "The time has come for the appearance of a prophet from Makkah, called Aḥmad, who will call to Allāh, to righteousness, to doing good and to noble traits of character. So follow him, and you will increase in honour, and in might added to your might."[^s1.286]
 
 ## His vision
 
@@ -41,7 +41,7 @@ While asleep in al-Ḥijr, Kinānah had a vision in which he was told: "Choose, 
 
 ## The dispute over al-Naḍr's mother
 
-[[al-Suhaylī]] stated that Kinānah took his father's widow as his wife and that she bore him al-Naḍr, a marriage which in his view an earlier sacred law had permitted in the Jāhiliyyah.[^s1.284] Al-Jāḥiẓ rejected this. On his account the widow whom Kinānah took was Barrah bint Udd b. Ṭābikhah, who bore him no son, while al-Naḍr's mother was her brother's daughter, Barrah bint Murr, and the shared name of the two women led many to confuse them.[^s1.285] Al-Ṣāliḥī commended al-Jāḥiẓ's account.[^s1.285] The arguments on each side are set out in the article on [[al-Naḍr b. Kinānah]].
+[[al-Suhaylī]] stated that Kinānah took his father's widow as his wife and that she bore him al-Naḍr, a marriage which in his view an earlier sacred law had permitted in the Jāhiliyyah.[^s1.284] Al-Jāḥiẓ, however, held that the widow whom Kinānah took was Barrah bint Udd b. Ṭābikhah, who bore him no son, while al-Naḍr's mother was her brother's daughter, Barrah bint Murr, and the shared name of the two women led many to confuse them.[^s1.285] Al-Ṣāliḥī commended al-Jāḥiẓ's account.[^s1.285] The arguments on each side are set out in the article on [[al-Naḍr b. Kinānah]].
 
 ## References
 
