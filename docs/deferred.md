@@ -2766,3 +2766,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · B16.574.03 — «أنه أملى عليه نسبه»: the pronouns do not say who dictated the lineage to whom; reading taken: Ibn Khallikān related from Ibn Diḥyah "that he dictated his lineage to him", no names put to the pronouns
 ## al-Ṣāliḥī
 - 2026-12-24 · rewrite · S 1:3–5 — the death year 942 AH, the laqab Shams al-Dīn and al-Shaʿrānī's account come from the editors' introduction, which is not in the source files (1:1–2 missing), and no page read gives them; reading taken: all left out of the note (the hub and «Subul al-Hudā war-Rashād» still give them)
+
+## ʿUtbah b. Rabīʿah
+- 2026-12-24 · ledger · S4.31.52 — «فقال: هو عتبة»: the print does not name who answered the Prophet ﷺ; reading taken: "The answer was", no speaker named
