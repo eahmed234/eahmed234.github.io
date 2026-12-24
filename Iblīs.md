@@ -41,7 +41,7 @@ When those of the [[al-Anṣār|Anṣār]] who accepted Islam did so at [[Bayʿa
 
 ## The council of Quraysh
 
-When Quraysh met in Dār al-Nadwah to decide what to do about the Prophet ﷺ, Iblīs stood at the door in the guise of a venerable old man in a coarse cloak. He said he was from Najd, had heard what they were meeting about and might have counsel for them, and they let him in. He rejected the proposal to shut the Prophet ﷺ up in irons, and then the proposal to banish him. When [[Abū Jahl]] proposed that a young man from every tribe strike him together, he declared that this was the only opinion he could see.[^s3.231][^s3.232]
+When Quraysh met in Dār al-Nadwah to decide what to do about the Prophet ﷺ, Iblīs stood at the door in the guise of a venerable old man in a coarse cloak. He said he was from Najd, had heard what they were meeting about and might have counsel for them, and they let him in. He rejected the proposal to shut the Prophet ﷺ up in irons, and then the proposal to banish him. When [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] proposed that a young man from every tribe strike him together, he declared that this was the only opinion he could see.[^s3.231][^s3.232]
 
 ## Badr
 
@@ -49,7 +49,7 @@ When Quraysh had made ready to march, they held back for fear of Banū Bakr b. �
 
 In another account he came with a troop of devils and his banner in the form of men of Banū Mudlij, and al-Shayṭān was in the form of Surāqah. When Iblīs saw Jibrīl, he pulled his hand out of the hand of one of the polytheists and fled with his party. Challenged over his promise of protection, he answered that he saw what they did not see and that he feared Allāh. [[al-Ḥārith b. Hishām]], who became Muslim later, took hold of him, thinking he was Surāqah, and was struck in the chest and fell. Iblīs made off until he fell into the sea, raised his hands and called on his Lord for what He had promised him,[^s4.42] asking for his respite and fearing that he would be killed.[^s4.42][^s4.43]
 
-[[Abū Jahl]] told his men not to be troubled by Surāqah's desertion. It is related that they later saw Surāqah in Makkah and reproached him for breaking the ranks, and that he swore he had not been there. They did not believe him until they had become Muslims and heard what Allāh had sent down about it, and then knew that it had been Iblīs.[^s4.43]
+[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] told his men not to be troubled by Surāqah's desertion. It is related that they later saw Surāqah in Makkah and reproached him for breaking the ranks, and that he swore he had not been there. They did not believe him until they had become Muslims and heard what Allāh had sent down about it, and then knew that it had been Iblīs.[^s4.43]
 
 ## Uḥud and the Conquest
 

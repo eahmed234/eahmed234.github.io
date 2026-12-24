@@ -374,7 +374,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Umm Ḥakīm bint al-Ḥārith]] ﵂ — wife of ʿIkrimah ﵁ who obtained safety for him at the Conquest of Makkah[^i8.380]
 - [[al-Ḥārith b. Hishām]] ﵁ — brother of Abū Jahl[^i1.697] who became Muslim on the day of the Conquest[^i1.698]
 - [[Ṣafwān b. Umayyah]] ﵁ — man of Quraysh[^i3.349] who lent the Prophet ﷺ arms for Ḥunayn while still a polytheist[^s5.312]
-- [[Ḥakīm b. Ḥizām]] ﵁ — chief of Quraysh, nephew of Khadījah ﵂[^i2.97], reported to have been born inside the Kaʿbah[^i2.98]
+- [[Ḥakīm b. Ḥizām]] ﵁ — chief of Quraysh, nephew of Khadījah ﵂[^i2.97], born inside the Kaʿbah[^musl1532]
 - [[ʿAbdullāh b. al-Zibaʿrā]] ﵁ — poet of Quraysh, harsh against the Muslims, who accepted Islam at the Conquest[^i4.76]
 
 ### Of the Jews of Madīnah
@@ -983,7 +983,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i3.349]: *al-Iṣābah*, no. 4093 (3:349).
 [^s5.312]: *Subul al-Hudā*, 5:312.
 [^i2.97]: *al-Iṣābah*, no. 1805 (2:97).
-[^i2.98]: *al-Iṣābah*, no. 1805 (2:98).
+[^musl1532]: *Ṣaḥīḥ Muslim*, no. 1532.
 [^i4.76]: *al-Iṣābah*, no. 4697 (4:76).
 [^s3.379]: *Subul al-Hudā*, 3:379.
 [^i6.46]: *al-Iṣābah*, no. 7867 (6:46).

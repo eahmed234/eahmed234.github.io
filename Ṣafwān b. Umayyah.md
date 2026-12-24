@@ -26,7 +26,7 @@ children:
   - ʿAbd al-Raḥmān
   - Umayyah
 death: "Disputed: at the time of the killing of ʿUthmān, at the march to al-Jamal, or at the beginning of the caliphate of Muʿāwiyah"
-death_place: "[[Makkah]]"
+death_place: "[[Makkah al-Mukarramah|Makkah]]"
 battles:
   - "[[Ghazwat Uḥud]] (with Quraysh)"
   - "[[Fatḥ Makkah]] (against the Muslims)"

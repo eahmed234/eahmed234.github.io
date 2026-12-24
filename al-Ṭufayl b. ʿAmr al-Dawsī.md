@@ -32,7 +32,7 @@ primary_source: "*al-Iṣābah*, 3:422–424 (no. 4273); *Subul al-Hudā*, 2:417
 # al-Ṭufayl b. ʿAmr al-Dawsī (الطفيل بن عمرو الدوسي)
 *Dhū al-Nūr, who called Daws to Islam*
 
-**Al-Ṭufayl b. ʿAmr al-Dawsī** ﵁, known as Dhū al-Nūr (the man of the light), was a Companion of [[Daws]] who accepted Islam in [[Makkah al-Mukarramah|Makkah]] and returned to call his people to it.[^i3.422][^s2.417][^s2.418] The Prophet ﷺ prayed for Daws to be guided when al-Ṭufayl came to him about their refusal,[^bukh4392] and later sent him to destroy the idol Dhū al-Kaffayn.[^s6.210]
+**Al-Ṭufayl b. ʿAmr al-Dawsī** ﵁, known as Dhū al-Nūr (the man of the light),[^i3.424] was a Companion of [[Daws]] who accepted Islam in [[Makkah al-Mukarramah|Makkah]] and returned to call his people to it.[^i3.422][^s2.417][^s2.418] The Prophet ﷺ prayed for Daws to be guided when al-Ṭufayl came to him about their refusal,[^bukh4392] and later sent him to destroy the idol Dhū al-Kaffayn.[^s6.210]
 
 ## Lineage and family
 

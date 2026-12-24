@@ -6,7 +6,7 @@ tags:
   - person
   - sahabi
   - sahaba
-  - umm_al-muminin
+  - umm_al_muminin
   - banu_hilal
   - unverified
 aliases:

@@ -32,7 +32,7 @@ There are differing views on what the name Kaʿb was taken from. One is that it 
 
 His kunyah was Abū Huṣayṣ. His mother was Māwiyyah bint Kaʿb b. al-Qayn, of Quḍāʿah.[^s1.278] His father Luʾayy took the kunyah Abū Kaʿb from him and had seven sons, among them Kaʿb, ʿĀmir and Sāmah, whose mother was Māwiyyah.[^s1.280] Kaʿb had three sons: Murrah, Huṣayṣ, from whom he took his kunyah, and ʿAdī.[^s1.279] Murrah's mother was Makhshiyyah, or, it is also said, Waḥshiyyah, bint Shaybān b. Muḥārib b. Fihr.[^s1.277][^s1.278]
 
-The Arabs dated by the death of Kaʿb until the Year of the Elephant came; they then dated by that year, and afterwards by the death of [[ʿAbd al-Muṭṭalib b. Hāshim|ʿAbd al-Muṭṭalib]].[^s1.278]
+The Arabs dated by the death of Kaʿb until the Year of the Elephant came; they then dated by that year, and afterwards by the death of [[ʿAbd al-Muṭṭalib]].[^s1.278]
 
 ## The address on the day of al-ʿArūbah
 

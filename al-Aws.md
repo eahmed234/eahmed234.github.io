@@ -24,7 +24,7 @@ primary_source: "*Subul al-Hudā*, 3:198–200, 3:283–285, 5:9–12"
 # al-Aws (الأوس)
 *One of the two tribes of the Anṣār*
 
-Al-Aws were, with [[al-Khazraj]], one of the two clans of the [[al-Anṣār|Anṣār]].[^s3.184] They were allies of [[Banū Qurayẓah]].[^s5.10][^s5.12] Their chief [[Saʿd b. Muʿādh]] ﵁[^i3.70] accepted Islam before the [[al-Hijrah ilā al-Madīnah|hijrah]] of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s3.198][^s3.199] and later gave the judgement on Qurayẓah.[^s5.11]
+Al-Aws were, with [[al-Khazraj]], one of the two tribes of the [[al-Anṣār|Anṣār]].[^s3.184] They were allies of [[Banū Qurayẓah]].[^s5.10][^s5.12] Their chief [[Saʿd b. Muʿādh]] ﵁[^i3.70] accepted Islam before the [[al-Hijrah ilā al-Madīnah|hijrah]] of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s3.198][^s3.199] and later gave the judgement on Qurayẓah.[^s5.11]
 
 ## Lineage and settlement
 

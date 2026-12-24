@@ -23,7 +23,7 @@ battles:
   - "[[Ghazwat Badr al-Kubrā]]"
   - "[[Ghazwat Uḥud]]"
   - "[[Ghazwat Badr al-Mawʿid]]"
-  - "[[Ghazwat al-Ḥudaybiyah]]"
+  - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"
   - "[[Ghazwat Dhī Qarad]]"
 tags:
   - person
@@ -81,7 +81,7 @@ At the battle al-Miqdād rode a mare named Sabḥah;[^i6.160-karimah] according 
 
 ### Uḥud and after
 
-Of [[Ghazwat Uḥud|Uḥud]] al-Miqdād related that the Prophet ﷺ did not give up a single span of ground but stayed facing the enemy, shooting with his bow and throwing stones, while a group of his Companions would come back to him at one time and scatter from him at another.[^s4.196][^s4.197] His horse was among those on the expedition of [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]].[^s4.337] On the way to [[Ghazwat al-Ḥudaybiyah|al-Ḥudaybiyah]], when the Prophet ﷺ sought counsel, al-Miqdād spoke after Abū Bakr and declared that they would not answer as the Children of Israel had, but would fight alongside him.[^s5.37]
+Of [[Ghazwat Uḥud|Uḥud]] al-Miqdād related that the Prophet ﷺ did not give up a single span of ground but stayed facing the enemy, shooting with his bow and throwing stones, while a group of his Companions would come back to him at one time and scatter from him at another.[^s4.196][^s4.197] His horse was among those on the expedition of [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]].[^s4.337] On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when the Prophet ﷺ sought counsel, al-Miqdād spoke after Abū Bakr and declared that they would not answer as the Children of Israel had, but would fight alongside him.[^s5.37]
 
 ### Dhī Qarad
 

@@ -81,7 +81,7 @@ The Prophet ﷺ marched on Makkah in Ramaḍān of year 8 with ten thousand men;
 
 At [[Ghazwat Ḥunayn|Ḥunayn]] those set free at the Conquest marched with him.[^bukh4333] Afterwards he began giving men of Quraysh a hundred camels from the spoils, explaining to the [[al-Anṣār|Anṣār]] that he was giving to men who had only lately left unbelief.[^bukh3147] The Arabs had been waiting to see how matters ended between him and Quraysh. When Makkah was conquered and Quraysh submitted, they knew that they could not make war on him, and they entered Islam in companies.[^s6.254]
 
-After the Prophet's ﷺ death Abū Bakr told the Anṣār at the [[Saqīfah Banī Sāʿidah|Saqīfah]] that this matter would never be recognised except for this clan of Quraysh.[^bukh6830] When the Qurʾān was copied under [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, he told the three men of Quraysh among the copyists that where they differed from [[Zayd b. Thābit]] they should write in the tongue of Quraysh, in which it had been sent down.[^bukh4987]
+After the Prophet's ﷺ death Abū Bakr told the Anṣār at the [[Saqīfat Banī Sāʿidah|Saqīfah]] that this matter would never be recognised except for this clan of Quraysh.[^bukh6830] When the Qurʾān was copied under [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, he told the three men of Quraysh among the copyists that where they differed from [[Zayd b. Thābit]] they should write in the tongue of Quraysh, in which it had been sent down.[^bukh4987]
 
 ## Leading men
 

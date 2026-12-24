@@ -73,7 +73,7 @@ Near al-Ṭāʾif Abū Sufyān stayed behind at his property, and al-Mughīrah w
 
 ### The Prophet's ﷺ death and burial
 
-When the Prophet ﷺ died and had been covered with a cloth, al-Mughīrah came with [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to [[ʿĀʾishah bt. Abī Bakr|ʿĀʾishah]] ﵂, who admitted them and drew a screen.[^s12.298] At the burial he threw his ring into the grave, and in one account was told to go in and take it.[^s12.338] He used to say that he had done so in order to touch the Messenger of Allāh ﷺ and be the last of the people in contact with him.[^s12.339]
+When the Prophet ﷺ died and had been covered with a cloth, al-Mughīrah came with [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, who admitted them and drew a screen.[^s12.298] At the burial he threw his ring into the grave, and in one account was told to go in and take it.[^s12.338] He used to say that he had done so in order to touch the Messenger of Allāh ﷺ and be the last of the people in contact with him.[^s12.339]
 
 ## After the Prophet ﷺ
 

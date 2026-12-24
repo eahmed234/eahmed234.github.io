@@ -22,7 +22,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:593–594, no. 
 
 *Anṣārī of Banū Salimah, martyred at Badr*
 
-ʿUmayr b. al-Ḥumām ﵁ was a Companion of the [[Anṣār]], of [[Banū Salimah]], who on the day of [[Ghazwat Badr al-Kubrā|Badr]] threw away the dates he was eating, fought and was killed, after the Prophet ﷺ had told him that he was one of the people of the Garden.[^musl1901][^i4.593]
+ʿUmayr b. al-Ḥumām ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[Banū Salimah]], who on the day of [[Ghazwat Badr al-Kubrā|Badr]] threw away the dates he was eating, fought and was killed, after the Prophet ﷺ had told him that he was one of the people of the Garden.[^musl1901][^i4.593]
 
 ## Name and lineage
 

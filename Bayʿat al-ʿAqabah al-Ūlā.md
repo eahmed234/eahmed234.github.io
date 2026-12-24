@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 194–199)"
 # Bayʿat al-ʿAqabah al-Ūlā (بيعة العقبة الأولى)
 *The pledge of the twelve men of the Anṣār at al-ʿAqabah*
 
-The First Pledge of al-ʿAqabah was given to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ by twelve men of the [[al-Anṣār|Anṣār]] at a pilgrimage season, on the terms of the "pledge of women", before war was made obligatory on them. It followed a meeting a year earlier at al-ʿAqabah between the Prophet ﷺ and a group of [[al-Khazraj]], who took him to be the prophet of whom the Jews had spoken. After the pledge [[Muṣʿab b. ʿUmayr]] ﵁ was sent to teach Islam in [[al-Madīnah al-Munawwarah|Madīnah]].[^s3.194][^s3.197]
+The First Pledge of al-ʿAqabah was given to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ by twelve men of the [[al-Anṣār|Anṣār]] at a pilgrimage season, on the terms of the "pledge of women", before war was made obligatory on them. It followed a meeting a year earlier at al-ʿAqabah between the Prophet ﷺ and a group of [[al-Khazraj]], who took him to be the prophet of whom the Jews had spoken. After the pledge [[Muṣʿab b. ʿUmayr]] ﵁ was sent to teach Islam in [[al-Madīnah al-Munawwarah|Madīnah]].[^s3.194][^s3.197] It is also called the Second Pledge of al-ʿAqabah, the earlier meeting being counted as the first.[^s3.194][^s3.197]
 
 ## The meeting at al-ʿAqabah
 When Allāh willed to make His religion prevail, the Prophet ﷺ went out in the pilgrimage season and offered himself to the Arab tribes, as he did every season. At al-ʿAqabah he met a group of al-Khazraj, who told him that they were allies of the Jews. They sat with him, and he called them to Allāh, put Islam before them and recited the Qurʾān to them.[^s3.194]

@@ -19,7 +19,7 @@ primary_source: "*Subul al-Hudā*, 10:297–298"
 # Sūrat al-Anʿām (سورة الأنعام)
 *The sūrah reported to have come down in Makkah at night, all at once*
 
-**Sūrat al-Anʿām** is a sūrah of the Qurʾān. It is reported that it came down in [[Makkah]], at night and all at once, with seventy thousand angels around it glorifying Allāh.[^s10.298] Occasions are reported for several of its verses, among them the polytheists' demand that the Prophet ﷺ drive away some of his Companions.[^musl2413]
+**Sūrat al-Anʿām** is a sūrah of the Qurʾān. It is reported that it came down in [[Makkah al-Mukarramah|Makkah]], at night and all at once, with seventy thousand angels around it glorifying Allāh.[^s10.298] Occasions are reported for several of its verses, among them the polytheists' demand that the Prophet ﷺ drive away some of his Companions.[^musl2413]
 
 ## Revelation
 

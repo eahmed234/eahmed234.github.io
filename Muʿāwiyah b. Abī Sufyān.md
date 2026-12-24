@@ -65,13 +65,13 @@ He was tall, fair and bald at the sides of the head.[^i6.120] He was skilled in 
 
 ## Before his Islam
 
-When ʿAmr b. Umayyah was sent against Abū Sufyān, a man of [[Makkah]] recognised him; this was Muʿāwiyah, who told [[Quraysh]] where he was, and they searched for him.[^s6.124] Muʿāwiyah was also with Abū Sufyān when [[Khubayb b. ʿAdī|Khubayb]] ﵁ was put to death, and recalled that his father threw him to the ground for fear of Khubayb's supplication.[^s6.44]
+When ʿAmr b. Umayyah was sent against Abū Sufyān, a man of [[Makkah al-Mukarramah|Makkah]] recognised him; this was Muʿāwiyah, who told [[Quraysh]] where he was, and they searched for him.[^s6.124] Muʿāwiyah was also with Abū Sufyān when [[Khubayb b. ʿAdī|Khubayb]] ﵁ was put to death, and recalled that his father threw him to the ground for fear of Khubayb's supplication.[^s6.44]
 
 On the night at the [[Ghazwat al-Khandaq|Trench]] when [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ slipped into the enemy camp and Abū Sufyān told every man to take the hand of the one beside him, Ḥudhayfah seized the man on his right, who answered that he was Muʿāwiyah b. Abī Sufyān.[^s4.388]
 
 ## Acceptance of Islam
 
-When he accepted Islam is disputed. According to one view he, his father and his mother did so on the day of the [[Fatḥ Makkah|Conquest of Makkah]].[^b11.146] Al-Wāqidī related that he became a Muslim after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], was already one at the [[ʿUmrat al-Qaḍāʾ]], and concealed it until the year of the Conquest.[^i6.120] He is reported to have said that he accepted Islam before that ʿumrah but was afraid to go out to [[Madīnah]], because his mother had threatened to cut off his sustenance.[^i6.121]
+When he accepted Islam is disputed. According to one view he, his father and his mother did so on the day of the [[Fatḥ Makkah|Conquest of Makkah]].[^b11.146] Al-Wāqidī related that he became a Muslim after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], was already one at the [[ʿUmrat al-Qaḍāʾ]], and concealed it until the year of the Conquest.[^i6.120] He is reported to have said that he accepted Islam before that ʿumrah but was afraid to go out to [[al-Madīnah al-Munawwarah|Madīnah]], because his mother had threatened to cut off his sustenance.[^i6.121]
 
 [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds these early dates to be contradicted by the authentic statement of [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁ about ʿumrah in the months of ḥajj, "We performed it, and this man was at that time an unbeliever." He allows that, if the early date is established, Saʿd may not have known of a conversion that was kept secret.[^i6.120]
 
