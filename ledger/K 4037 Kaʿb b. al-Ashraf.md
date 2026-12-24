@@ -76,7 +76,7 @@ He said: "It is only my brother Muḥammad b. Maslamah and my foster-brother Ab�
 
 ### K4037.37 · matn · plain
 > فنزل إليهم متوشحا وهو ينفح منه ريح الطيب، فقال: ما رأيت كاليوم ريحا، أي أطيب
-He (Kaʿb) came down to them wrapped in his garment, the scent of perfume wafting from him; and he said: "I have never seen a scent like today's" — that is, more pleasant.
+He (Kaʿb) came down to them wrapped in his garment, the scent of perfume wafting from him; and he (Muḥammad) said: "I have never seen a scent like today's" — that is, more pleasant.
 
 ### K4037.38 · matn · via
 > وقال غير عمرو: قال: عندي أعطر نساء العرب وأكمل العرب
