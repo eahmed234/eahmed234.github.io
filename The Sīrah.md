@@ -476,7 +476,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Banū al-Muṭṭalib]] — *The collateral line that shared the boycott*
 - [[Banū Zuhrah]] — *His maternal clan, through [[Āminah bint Wahb]]*
 - [[Banū ʿAbd al-Dār]] — *Hereditary custodians of the Kaʿbah key and standard-bearers of Quraysh in war*
-- [[Banū ʿAdī]] — *The diplomatic envoys of Quraysh and clan of [[ʿUmar b. al-Khaṭṭāb]]*
+- [[Banū ʿAdī]] — *The clan of Quraysh to which [[ʿUmar b. al-Khaṭṭāb]] belonged*
 - [[Banū Taym]] — *The aristocratic clan of civil arbitration and family of [[Abū Bakr al-Ṣiddīq]]*
 - [[Banū Makhzūm]] — *The military leaders and cavalry aristocracy of Quraysh*
 - [[Banū Jumaḥ]] — *The custodians of divination arrows and prominent opponents turned sincere believers*
