@@ -26,20 +26,27 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 # Banū Zuhrah (بنو زهرة)
 *The clan of Quraysh to which the mother of the Prophet ﷺ belonged*
 
-Banū Zuhrah were a clan of [[Quraysh]] descended from Zuhrah b. Kilāb.[^i3.62][^i4.290] The mother of [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ, [[Āminah bint Wahb]], was of them,[^s1.239] as were two early Muslims, [[Saʿd b. Abī Waqqāṣ]] ﵁ and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁.[^s2.305] Several people were joined to the clan by alliance.[^i4.199][^i2.221] On the march to [[Ghazwat Badr al-Kubrā|Badr]] they turned back on the advice of their ally [[al-Akhnas b. Sharīq]].[^s4.29]
+Banū Zuhrah were a clan of [[Quraysh]] descended from Zuhrah b. Kilāb.[^i3.62][^i4.290] The mother of [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ, [[Āminah bint Wahb]], was of them,[^s1.239] as were two early Muslims, [[Saʿd b. Abī Waqqāṣ]] ﵁ and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁.[^s2.305] Before the mission the clan was among those who made [[Ḥilf al-Fuḍūl]].[^s2.154] Several people were joined to the clan by alliance.[^i4.199][^i2.221] On the march to [[Ghazwat Badr al-Kubrā|Badr]] they turned back on the advice of their ally [[al-Akhnas b. Sharīq]].[^s4.29]
 
 ## Lineage
-Āminah's line runs: Āminah bint Wahb b. ʿAbd Manāf b. Zuhrah b. Kilāb b. Murrah b. Kaʿb b. Luʾayy b. Ghālib b. Fihr, and so on up to [[ʿAdnān]].[^s1.239]
+The clan goes back to Zuhrah, one of the two sons of [[Kilāb b. Murrah]], the other being [[Quṣayy b. Kilāb|Quṣayy]].[^s1.277] The well-known view among the genealogists is that Zuhrah was a man. Ibn Qutaybah's claim that it was a woman's name is rejected, and Hishām b. al-Kalbī gave Zuhrah's name as al-Mughīrah.[^s1.277]
+
+Āminah's line runs: Āminah bint Wahb b. ʿAbd Manāf b. Zuhrah b. Kilāb b. Murrah b. Kaʿb b. Luʾayy b. Ghālib b. Fihr b. Mālik b. al-Naḍr b. Kinānah b. Khuzaymah b. Mudrikah b. Ilyās b. Muḍar b. Nizār b. Maʿadd b. [[ʿAdnān]].[^s1.239]
 
 ## The marriage of ʿAbdullāh
-In one report, [[ʿAbd al-Muṭṭalib]] stayed on a winter journey to Yemen with a Jewish rabbi, who examined him and said that he found kingship in one of his hands and prophethood in the other, "and we find that among Banū Zuhrah". He advised him to marry from among them. On returning to [[Makkah al-Mukarramah|Makkah]], ʿAbd al-Muṭṭalib married Hālah bint Uhayb b. ʿAbd Manāf and married his son [[ʿAbdullāh b. ʿAbd al-Muṭṭalib|ʿAbdullāh]] to Āminah, who bore him the Messenger of Allāh ﷺ.[^s1.325]
+In one report, [[ʿAbd al-Muṭṭalib]] stayed on a winter journey to Yemen with a Jewish rabbi, where a man of the people of the scripture examined him and said that he found kingship in one of his hands and prophethood in the other, "and we find that among Banū Zuhrah". He advised him to marry from among them. On returning to [[Makkah al-Mukarramah|Makkah]], ʿAbd al-Muṭṭalib married Hālah bint Uhayb b. ʿAbd Manāf and married his son [[ʿAbdullāh b. ʿAbd al-Muṭṭalib|ʿAbdullāh]] to Āminah, who bore him the Messenger of Allāh ﷺ.[^s1.325]
 
 It is also reported that Sawdah bint Zuhrah b. Kilāb, a soothsayer, told Banū Zuhrah that among them was a woman who was a warner or would bear one, and asked them to present their daughters to her. When Āminah was brought before her, she said that this was the one.[^s1.325]
 
-When ʿAbd al-Muṭṭalib brought ʿAbdullāh to Wahb b. ʿAbd Manāf b. Zuhrah, Wahb was the chief of Banū Zuhrah in lineage and nobility, and Āminah was then the best woman of Quraysh in lineage and standing.[^s1.326]
+When ʿAbd al-Muṭṭalib brought ʿAbdullāh to Wahb b. ʿAbd Manāf b. Zuhrah, Wahb was the chief of Banū Zuhrah in lineage and nobility. He married ʿAbdullāh to Āminah, who was then the best woman of Quraysh in lineage and standing.[^s1.326]
+
+## Before the mission
+Twenty years before the mission, in Dhū al-Qaʿdah, as Quraysh came back from al-Fijār, Banū Zuhrah gathered with Hāshim and Taym in the house of [[ʿAbdullāh b. Judʿān]]. They pledged to be one hand with the wronged against the wrongdoer until his right was given to him, and Quraysh named this pact [[Ḥilf al-Fuḍūl]]. The Prophet ﷺ, then twenty years old, witnessed it.[^s2.154]
+
+When Quraysh [[Tajdīd al-Kaʿbah|rebuilt the Kaʿbah]], they divided it among themselves, and the side of the door fell to Banū ʿAbd Manāf and Zuhrah.[^s2.170]
 
 ## Early Muslims
-ʿAbd al-Raḥmān b. ʿAwf and Saʿd b. Abī Waqqāṣ (Mālik b. Uhayb b. ʿAbd Manāf b. Zuhrah) were among the first eight to accept Islam, coming to it through [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^s2.305] Saʿd said that for seven days he had been a third of Islam.[^bukh3727] The Prophet ﷺ said of him, "This is my maternal uncle; let a man show me his maternal uncle."[^i3.62] When polytheists attacked a group of Muslims praying in one of the ravines of Makkah, Saʿd wounded one of them with a camel's jawbone, the first blood shed in Islam.[^s2.320] The mother of ʿAbd al-Raḥmān, [[al-Shifāʾ bint ʿAwf|al-Shifāʾ]] ﵂, was the midwife at the Prophet's ﷺ birth.[^s1.341]
+ʿAbd al-Raḥmān b. ʿAwf and Saʿd b. Abī Waqqāṣ (Mālik b. Uhayb b. ʿAbd Manāf b. Zuhrah) were among the first eight to accept Islam; they are reported to have come to it through [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^s2.305] Saʿd said that for seven days he had been a third of Islam.[^bukh3727] The Prophet ﷺ said of him, "This is my maternal uncle; let a man show me his maternal uncle."[^i3.62] Once some polytheists came upon Saʿd and other Companions praying in one of the ravines of Makkah and found fault with what they were doing until fighting broke out; Saʿd wounded one of them with a camel's jawbone, the first blood shed in Islam.[^s2.320] The mother of ʿAbd al-Raḥmān, [[al-Shifāʾ bint ʿAwf|al-Shifāʾ]] ﵂, was the midwife at the Prophet's ﷺ birth.[^s1.341]
 
 Al-Muṭṭalib b. Azhar b. ʿAbd ʿAwf was also among the early Muslims, with his wife Ramlah bint ʿAwf.[^s2.311] Those of the clan who emigrated to [[Abyssinia|al-Ḥabashah]] included ʿAbd al-Raḥmān,[^s2.403] ʿĀmir b. Abī Waqqāṣ, the brother of Saʿd,[^s2.401] al-Muṭṭalib b. Azhar,[^s2.405] Ṭulayb b. Azhar[^s2.400] and ʿAbdullāh b. Shihāb.[^s2.402]
 
@@ -66,6 +73,9 @@ Al-Akhnas b. Sharīq al-Thaqafī was an ally of Banū Zuhrah.[^i1.192] When news
 [^bukh3727]: *Ṣaḥīḥ al-Bukhārī*, no. 3727.
 [^bukh4019]: *Ṣaḥīḥ al-Bukhārī*, no. 4019.
 [^s1.239]: *Subul al-Hudā*, 1:239.
+[^s1.277]: *Subul al-Hudā*, 1:277, partly from Ibn Ḥajar.
+[^s2.154]: *Subul al-Hudā*, 2:154.
+[^s2.170]: *Subul al-Hudā*, 2:170.
 [^s1.325]: *Subul al-Hudā*, 1:325, from Ibn Saʿd and others, and from al-Zubayr b. Bakkār.
 [^s1.326]: *Subul al-Hudā*, 1:326, from Ibn Isḥāq.
 [^s1.341]: *Subul al-Hudā*, 1:341.
