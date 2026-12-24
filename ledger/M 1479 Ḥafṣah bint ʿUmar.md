@@ -2,7 +2,7 @@
 
 - pages read: M 1479 (all its chains), M 2496 (whole report).
 - taḥqīq: none ledgered.
-- feeds: Ḥafṣah bint ʿUmar
+- feeds: Ḥafṣah bint ʿUmar, Sūrat Maryam
 - skipped: isnāds, and the parts of each report that are not about Ḥafṣah.
 - unsettled: none (one chain of M 1479 names «حفصة وأم سلمة» where the others name Ḥafṣah and ʿĀʾishah: M1479.04).
 
