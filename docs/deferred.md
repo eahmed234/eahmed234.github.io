@@ -3348,3 +3348,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.28.12 — the gloss prints «القين … هو الجراد», evidently a misprint; reading taken: gloss not to be used
 - 2026-12-24 · rewrite · S11.27.09 — Ibn ʿAbd al-Barr's consensus is on praying over children «إذا استشهدوا», an odd qualifier (perhaps «استهلوا»); reading taken: "agree on praying over children", neither qualifier stated
 - 2026-12-24 · verify · S11.28.03 — «والمثبت أولى» follows the broken sentence of the third party and may be its words or al-Ṣāliḥī's; reading taken: "it is also argued", no speaker named
+
+## Khuluq al-Nabī
+- 2026-12-24 · ledger · S7.5.03 — «لو أومئ» is probably «لو أوصي»; reading taken: printed word kept, not to be used
+- 2026-12-24 · ledger · S7.6.07 — «عبد الله بن حميد» (probably ʿAbd b. Ḥumayd) and «في الآية مثال» read oddly; reading taken: as printed
+- 2026-12-24 · ledger · S7.7.08 — «لماما» is probably «لعانا»; reading taken: word left untranslated
+- 2026-12-24 · ledger · S7.9.01 — «عبد الرحمن بن حميد» is probably ʿAbd b. Ḥumayd; reading taken: as printed
+- 2026-12-24 · ledger · S7.13.02 — «ذكر في سيرته» names no author; reading taken: no author named
+- 2026-12-24 · ledger · S7.14.04 — the second «العلمية» is probably «العملية»; reading taken: printed word noted, not to be relied on
+- 2026-12-24 · ledger · S7.15.08 — «أمر بلدهم» is probably «أمر بلدّهم»; reading taken: he ordered that they be dosed likewise
+- 2026-12-24 · ledger · S7.17.06 — «فقلت: الله» after the quotation; reading taken: printed form kept, the reply understood as the Prophet's ﷺ
+- 2026-12-24 · ledger · S7.19.01 — «فانفضحت حياء» is unclear; reading taken: ʿUmar was put to shame
+- 2026-12-24 · ledger · S7.19.07 — the name is «سعية» at 7:19 and «سعنة» at 7:22; reading taken: each as printed, al-Dhahabī's verdict for Saʿnah
+- 2026-12-24 · ledger · S7.22.01 — «قول أبي سفيان وقد قال له: يا عم» is unclear; reading taken: neither man identified further
+- 2026-12-24 · ledger · S7.25.01 — «مخرق بن نوفل» (perhaps Makhramah); reading taken: as printed, not to be named in the note
