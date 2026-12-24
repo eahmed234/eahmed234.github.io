@@ -2243,3 +2243,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.104.01 — «فإن تركته لا نراه أبدا»; reading taken: "we will never see it", as printed
 - 2026-12-24 · ledger · S3.379.11–12 — the line with the aunt's words on hearing the takbīr is printed twice, the first time before «كبرت»; reading taken: both entered as printed, a note tells it once
 - 2026-12-24 · ledger · S3.379.13 — «أي عمة وهو، الله أخو موسى» as printed; reading taken: an oath, "he is, by Allāh, the brother of Mūsā"
+- 2026-12-24 · ledger · M2383.01 — Saʿd's report on ʿAbdullāh b. Salām is printed as «١٤٧ - (٢٣٨٣)», the number that otherwise holds reports on Abū Bakr; reading taken: entered under 2383, as printed
+- 2026-12-24 · ledger · K3812.02 — «لا أدري، قال مالك الآية، أو في الحديث»; reading taken: it is not known whether the words on the verse are Mālik's or part of the ḥadīth
+- 2026-12-24 · ledger · K3813.11, M2484.11 — the print does not say who states that the man is ʿAbdullāh b. Salām; reading taken: no speaker named
+- 2026-12-24 · ledger · K3813.07 — «فقيل له: ارقه» in a first-person account (Muslim: «فقيل لي»); reading taken: "he was told", as printed
