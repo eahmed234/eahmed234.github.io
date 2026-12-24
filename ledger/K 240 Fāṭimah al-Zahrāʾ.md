@@ -2,7 +2,7 @@
 
 - pages read: K 240, 357, 2911, 3705, 4240; M 1790, 1794, 2424, 2442, 2727.
 - taḥqīq: the editor's note on «جويرية» (M 1794) only.
-- feeds: Fāṭimah al-Zahrāʾ
+- feeds: Fāṭimah al-Zahrāʾ, al-Ḥasan b. ʿAlī
 - skipped: isnāds; the parts of each report not about Fāṭimah; M 1790 and M 2727 (same matter as K 2911 and K 3705).
 - unsettled: none.
 
