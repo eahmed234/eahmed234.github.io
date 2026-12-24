@@ -1677,6 +1677,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B10.672.01 / S2.52.01 — al-Bidāyah lists Asmāʾ among those who died in year 38, while the editors' note at Subul 2:52 says she died after ʿAlī; reading taken: both entered as printed; the cautious note reports the two, attributed, with no year tag or death_hijri
 - 2026-12-23 · ledger · B11.25.01 — al-Bidāyah names her sons by ʿAlī as Yaḥyā and Muḥammad al-Aṣghar, others ʿAwn and Yaḥyā; reading taken: entered as printed
 - 2026-12-23 · rewrite · S11.42.13, S11.43.10, S11.45.03 — reports place Asmāʾ bint ʿUmays in Madīnah at Fāṭimah's wedding, and have Fāṭimah complain that Asmāʾ is marrying ʿAlī in Fāṭimah's lifetime, against her stay in al-Ḥabashah until Khaybar and her later marriage order; reading taken: the note leaves both out
+
+## Umm Kulthūm bint ʿAlī
+- 2026-12-24 · ledger · I8.465.11–12 — the page prints «عوف بن جعفر»; al-Bidāyah 8:243 (B8.243.01) has «عون»; reading taken: "ʿAwf", as printed
+- 2026-12-24 · ledger · I8.465.08–09, 11 — the Dūlābī report reads as abridged (a sentence of ʿAlī's without its main clause, «فأخذا شأنها»); reading taken: rendered literally, no motive supplied
+- 2026-12-24 · ledger · I8.466.02–03 — the subject of «وأخرج» and «وساق» is not named (Ibn Saʿd is the last named), and the two differ on who led the funeral prayer; reading taken: passive, both reports kept
+- 2026-12-24 · ledger · I8.464.01 — the entry stands under «القسم الرابع», though it says she was born in the Prophet's ﷺ time; reading taken: nothing said of the section
 - 2026-12-23 · verify · S11.41.07 — al-Dūlābī's report from Asmāʾ bint ʿUmays on Fāṭimah's outfit at her marriage to ʿAlī has the same conflict with her stay in al-Ḥabashah; reading taken: the note leaves it out
 
 ## Khubayb b. ʿAdī
