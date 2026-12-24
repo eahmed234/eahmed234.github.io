@@ -12,7 +12,7 @@ tags:
   - makkah
   - unverified
 lineage: "The descendants of Kinānah b. Khuzaymah b. Mudrikah"
-primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3058, 3491; *Ṣaḥīḥ Muslim*, no. 2276; *Subul al-Hudā*, 1:280–287, 2:152, 4:14–22, 4:182, 4:218, 4:388, 5:45, 5:200–220, 6:200–201, 6:402"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3058, 3491; *Ṣaḥīḥ Muslim*, no. 2276; *Subul al-Hudā*, 1:280–287, 2:152, 4:14–22, 4:182, 4:218, 4:388, 5:45, 5:200–228, 5:243, 6:200–201, 6:402"
 ---
 
 # Banū Kinānah (بنو كنانة)
@@ -64,6 +64,8 @@ At [[al-Ḥudaybiyah]], Banū Bakr entered into alliance with Quraysh and [[Ban�
 
 In the army that marched on [[Makkah al-Mukarramah|Makkah]], a contingent of Kinānah, from Banū Layth, Ḍamrah and Saʿd b. Bakr, numbered two hundred, and Abū Wāqid al-Laythī carried its banner. Told by [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] that they were Banū Bakr, Abū Sufyān called them people of ill omen, on whose account Muḥammad had marched against Quraysh.[^s5.220]
 
+On the day of the Conquest, men of Banū Bakr joined the force that [[Ṣafwān b. Umayyah]], [[ʿIkrimah b. Abī Jahl]] and [[Suhayl b. ʿAmr]] gathered at al-Khandamah to fight the Prophet ﷺ. The gathered force barred [[Khālid b. al-Walīd]] from entering Makkah and shot arrows at his men; he fought them, and they were routed.[^s5.227][^s5.228]
+
 In his address on the day of the Conquest, the Prophet ﷺ told the Muslims to hold back their weapons, excepting Khuzāʿah, who might use theirs against Banū Bakr from the forenoon of that day until the ʿaṣr prayer. After that he told Khuzāʿah too to hold back their weapons.[^s5.243]
 
 ### Banū Jadhīmah
@@ -103,6 +105,8 @@ Wāthilah b. al-Asqaʿ al-Laythī came to the Prophet ﷺ in Madīnah as he was 
 [^s5.207]: *Subul al-Hudā*, 5:207.
 [^s5.208]: *Subul al-Hudā*, 5:208.
 [^s5.220]: *Subul al-Hudā*, 5:220.
+[^s5.227]: *Subul al-Hudā*, 5:227.
+[^s5.228]: *Subul al-Hudā*, 5:228.
 [^s5.243]: *Subul al-Hudā*, 5:243.
 [^s6.200]: *Subul al-Hudā*, 6:200.
 [^s6.201]: *Subul al-Hudā*, 6:201.
