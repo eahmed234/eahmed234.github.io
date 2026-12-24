@@ -2644,3 +2644,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Kilāb b. Murrah
 - 2026-12-24 · ledger · S1.277.03 — what «والصحيح الأول» (Ibn al-Hāʾim) refers to; reading taken: "the first is the correct one", taken in the ledger note to be the first of the names, Ḥakīm
 - 2026-12-24 · ledger · S1.277.10 — whether «وهو جد النبي … من قبل أمه» is said of Zuhrah or of Kilāb; reading taken: left as "he", both lines of descent being given at S1.239.02
+- 2026-12-24 · ledger · S1.278.01 — «تميم» named as the clan of Abū Bakr and Ṭalḥah, perhaps a misprint for Taym; reading taken: "Tamīm", as printed
+- 2026-12-24 · ledger · S1.278.02 — which two sons «وأمهما البارقة» refers to; reading taken: "the mother of the two", not named; taken in the ledger note to be the two other than Kilāb
