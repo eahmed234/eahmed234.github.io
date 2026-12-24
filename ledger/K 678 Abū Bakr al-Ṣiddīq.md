@@ -1,7 +1,7 @@
 # Abū Bakr — further reports of *Ṣaḥīḥ al-Bukhārī*: 678, 1392, 1399–1400, 3665, 3666, 3675, 3905, 4367, 4750, 4845
 
 - pages read: K 678, 1392, 1399, 1400, 3665, 3666, 3675, 3905 in full; K 4367, 4845, and of 4750 only what concerns Abū Bakr and Misṭaḥ (added after the second blind audit).
-- feeds: Abū Bakr al-Ṣiddīq, ʿĀmir b. Fuhayrah
+- feeds: Abū Bakr al-Ṣiddīq, ʿĀmir b. Fuhayrah, ʿĀʾishah bint Abī Bakr
 - skipped: isnāds; in 1392 ʿUmar's testament.
 - unsettled: none.
 

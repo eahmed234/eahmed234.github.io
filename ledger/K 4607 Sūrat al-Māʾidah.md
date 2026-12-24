@@ -2,7 +2,7 @@
 
 - pages read: K 4607–4624 (6:50–6:55), M 272 (1:227–228), M 1700 (3:1327–1328), K 2780 (4:13–14), M 1404 (2:1022), M 1748 (4:1877–1878), M 1406 (2:1023–1027)
 - taḥqīq: none ledgered.
-- feeds: Sūrat al-Māʾidah
+- feeds: Sūrat al-Māʾidah, ʿĀʾishah bint Abī Bakr
 - skipped: the isnāds; the chapter headings and word glosses; K 4610 (the report does not say a verse came down about the people), K 4611 (retaliation, no coming down), K 4618's parallel wording, K 4623–4624 (the meaning of *baḥīrah* and *sāʾibah*, no occasion).
 - unsettled: none.
 

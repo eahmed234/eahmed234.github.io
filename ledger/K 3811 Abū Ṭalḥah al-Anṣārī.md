@@ -2,7 +2,7 @@
 
 - pages read: K 3811 (5:37, the whole of باب مناقب أبي طلحة); M 2144, all its narrations (3:1689–1690 and 4:1909–1910, the latter being باب من فضائل أبي طلحة).
 - taḥqīq: editor's notes to M 2144 (two entries; the other notes explain single words or give rulings).
-- feeds: Abū Ṭalḥah al-Anṣārī
+- feeds: Abū Ṭalḥah al-Anṣārī, ʿĀʾishah bint Abī Bakr
 - skipped: isnāds; the editor's vocalisation, lexical and legal notes.
 - unsettled: M2144.09 (the print's «فقال: ثم تصنعت»). Logged in `docs/deferred.md`.
 
