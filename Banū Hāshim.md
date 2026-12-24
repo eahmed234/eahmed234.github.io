@@ -32,11 +32,11 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 # Banū Hāshim (بنو هاشم)
 *The clan of the Prophet ﷺ within Quraysh*
 
-Banū Hāshim are the descendants of Hāshim b. ʿAbd Manāf b. Quṣayy b. Kilāb, and the clan of the Prophet ﷺ, [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] b. ʿAbd al-Muṭṭalib b. Hāshim.[^s1.239] The Prophet ﷺ said that Allāh chose Kinānah from the children of Ismāʿīl, [[Quraysh]] from Kinānah, Banū Hāshim from Quraysh, and him from Banū Hāshim.[^musl2276]
+Banū Hāshim are the descendants of [[Hāshim b. ʿAbd Manāf]] b. Quṣayy b. Kilāb, and the clan of the Prophet ﷺ, [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] b. ʿAbd al-Muṭṭalib b. Hāshim.[^s1.239] The Prophet ﷺ said that Allāh chose [[Kinānah b. Khuzaymah|Kinānah]] from the children of Ismāʿīl, [[Quraysh]] from Kinānah, Banū Hāshim from Quraysh, and him from Banū Hāshim.[^musl2276]
 
 ## Hāshim and his descendants
 
-Hāshim's name was ʿAmr al-ʿUlā. He was called Hāshim because he was the first to break bread into *tharīd* (a dish of bread in broth) for his people at [[Makkah al-Mukarramah|Makkah]], in a time of hardship.[^s1.268] He is also credited with instituting the two trading journeys of winter and summer.[^s1.268] After his father [[ʿAbd Manāf b. Quṣayy|ʿAbd Manāf]] he held the *siqāyah* and the *rifādah*, the watering and provisioning of the pilgrims. Umayyah b. ʿAbd Shams envied him and challenged him to a contest of honour; Hāshim won it, and Umayyah went to al-Shām for ten years. This was the first enmity between Banū Hāshim and Umayyah.[^s1.271]
+Hāshim's name was ʿAmr al-ʿUlā. He was called Hāshim because he was the first to break bread into *tharīd* (a dish of bread in broth) for his people at [[Makkah al-Mukarramah|Makkah]], in a time of hardship.[^s1.268] He was also the first to institute the two trading journeys of winter and summer.[^s1.268] After his father [[ʿAbd Manāf b. Quṣayy|ʿAbd Manāf]] he held the *siqāyah* and the *rifādah*, the watering and provisioning of the pilgrims. Umayyah b. ʿAbd Shams envied him and challenged him to a contest of honour; Hāshim won it, and Umayyah went to al-Shām for ten years. This was the first enmity between Banū Hāshim and Umayyah.[^s1.271]
 
 Hāshim married Salmā bint ʿAmr of [[Banū al-Najjār]] in [[al-Madīnah al-Munawwarah|Madīnah]]. He died at Ghazzah, and she bore him [[ʿAbd al-Muṭṭalib]].[^s1.262] His line continued through ʿAbd al-Muṭṭalib. His other children included Asad, the father of ʿAlī's mother Fāṭimah.[^s1.270]
 
@@ -48,7 +48,7 @@ The clan's home was Makkah.[^s2.377] The ravine known as the Shiʿb of Banū Hā
 
 ## Chief men
 
-Among the sons of ʿAbd al-Muṭṭalib were al-Ḥārith, [[Abū Ṭālib]], [[al-Zubayr b. ʿAbd al-Muṭṭalib|al-Zubayr]], [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, [[Abū Lahab]] and [[ʿAbdullāh b. ʿAbd al-Muṭṭalib|ʿAbdullāh]], the father of the Prophet ﷺ. Al-Zubayr, a poet and one of the arbiters of Quraysh, was chief of Banū Hāshim and Banū al-Muṭṭalib in the War of al-Fijār. He did not live to see Islam.[^s11.82] Al-ʿAbbās fed the hungry of the clan; his food-bowl went round its poor.[^s11.104]
+Among the sons of ʿAbd al-Muṭṭalib were al-Ḥārith, [[Abū Ṭālib]], [[al-Zubayr b. ʿAbd al-Muṭṭalib|al-Zubayr]], [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, [[Abū Lahab]] and [[ʿAbdullāh b. ʿAbd al-Muṭṭalib|ʿAbdullāh]], the father of the Prophet ﷺ.[^s11.82] Al-Zubayr, a poet and one of the arbiters of Quraysh, was chief of Banū Hāshim and Banū al-Muṭṭalib in the War of al-Fijār. He did not live to see Islam.[^s11.82] Al-ʿAbbās fed the hungry of the clan; his food-bowl went round its poor.[^s11.104]
 
 Abū Ṭālib's sons included [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁[^s5.329] and [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁.[^s2.397]
 
@@ -60,9 +60,9 @@ Abū Ṭālib called the two clans to join him in defending the Messenger of All
 
 ## The boycott
 
-Quraysh and Kinānah then swore an alliance against Banū Hāshim and Banū al-Muṭṭalib: they would not intermarry or trade with them until they handed over the Prophet ﷺ.[^bukh1590][^musl1314] One narration names Banū ʿAbd al-Muṭṭalib or Banū al-Muṭṭalib as the second clan, and [[al-Bukhārī]] judged "Banū al-Muṭṭalib" the more likely.[^bukh1590] Quraysh wrote the terms in a document, hung it inside the Kaʿbah and cut the two clans off from the markets. Both drew together to Abū Ṭālib in his ravine, the believers out of religion and the unbelievers out of loyalty to the clan. [[Abū Lahab]] left Banū Hāshim and sided with Quraysh.[^s2.377] In one wording the siege began at the new moon of al-Muḥarram in the seventh year of the prophethood.[^s10.59] [[ʿAbdullāh b. ʿAbbās]] ﵄ was born in the ravine three years before the [[al-Hijrah ilā al-Madīnah|hijrah]].[^s11.121]
+Quraysh and Kinānah then swore an alliance against Banū Hāshim and Banū al-Muṭṭalib: they would not intermarry or trade with them until they handed over the Prophet ﷺ.[^bukh1590][^musl1314] One narration names Banū ʿAbd al-Muṭṭalib or Banū al-Muṭṭalib as the second clan, and [[al-Bukhārī]] judged "Banū al-Muṭṭalib" the more likely.[^bukh1590] Quraysh wrote the terms in a document, hung it inside the Kaʿbah and cut the two clans off from the markets. Both drew together to Abū Ṭālib in his ravine, the believers out of religion and the unbelievers out of loyalty to the clan. [[Abū Lahab]] left Banū Hāshim and sided with Quraysh.[^s2.377] In one wording the siege began at the new moon of al-Muḥarram in the seventh year of the prophethood.[^s10.59] [[ʿAbdullāh b. ʿAbbās]] ﵄ was born in the ravine three years before the [[al-Hijrah ilā al-Madīnah|hijrah]]; it is also said five, but three is better established.[^s11.121][^i4.122]
 
-Some men of Quraysh sent food to them. Hishām b. ʿAmr, who kept up ties with Banū Hāshim, would load a camel by night and drive it into the ravine.[^s2.413] He then gathered others to have the document annulled.[^s2.413] Zuhayr b. Abī Umayyah declared before the people that he would not sit down while Banū Hāshim perished until the unjust document was torn. When [[al-Muṭʿim b. ʿAdī]] went to tear it, he found that woodworm had eaten all of it except "In Your name, O Allāh". Ibn ʿAbbās said that the siege lasted three years, and [[al-Wāqidī]]'s informants placed the clan's coming out in the tenth year of the mission.[^s2.414] See [[al-Ḥiṣār fī Shiʿb Abī Ṭālib]].
+Hishām b. ʿAmr, who kept up ties with Banū Hāshim, would load a camel with food by night and drive it into the ravine.[^s2.413] He then gathered others to have the document annulled.[^s2.413] Zuhayr b. Abī Umayyah declared before the people that he would not sit down while Banū Hāshim perished until the unjust document was torn. When [[al-Muṭʿim b. ʿAdī]] went to tear it, he found that woodworm had eaten all of it except "In Your name, O Allāh". Ibn ʿAbbās said that the siege lasted three years, and [[al-Wāqidī]]'s informants placed the clan's coming out in the tenth year of the mission.[^s2.414] See [[al-Ḥiṣār fī Shiʿb Abī Ṭālib]].
 
 ## Badr, Ḥunayn and the Conquest
 
@@ -70,7 +70,7 @@ On the day of [[Ghazwat Badr al-Kubrā|Badr]] the Prophet ﷺ told some of his C
 
 According to one report, when the people fled on the day of [[Ghazwat Ḥunayn|Ḥunayn]], only four remained with the Prophet ﷺ, three of them of Banū Hāshim: ʿAlī, al-ʿAbbās and [[Abū Sufyān b. al-Ḥārith]].[^s5.329]
 
-After the [[Fatḥ Makkah|conquest of Makkah]] al-ʿAbbās asked the Prophet ﷺ to give the clan the custody of the Kaʿbah (*al-ḥijābah*) together with the *siqāyah*, but the Prophet ﷺ handed the key to [[ʿUthmān b. Ṭalḥah]].[^s5.245] The *siqāyah* was al-ʿAbbās's, and the Prophet ﷺ allowed him to spend the nights of [[Minā]] in Makkah on account of it.[^s11.103]
+After the [[Fatḥ Makkah|conquest of Makkah]] the Prophet ﷺ was asked to give the clan the custody of the Kaʿbah (*al-ḥijābah*) together with the *siqāyah*; in some reports it was ʿAlī who asked, in others al-ʿAbbās. The Prophet ﷺ handed the key to [[ʿUthmān b. Ṭalḥah]].[^s5.244][^s5.245] The *siqāyah* was al-ʿAbbās's, and the Prophet ﷺ allowed him to spend the nights of [[Minā]] in Makkah on account of it.[^s11.103]
 
 ## Their share and the ban on charity
 
@@ -85,6 +85,7 @@ Charity (*ṣadaqah*) was not lawful to the Prophet's family. When [[al-Faḍl b
 - *Ṣaḥīḥ al-Bukhārī*
 - *Ṣaḥīḥ Muslim*
 - *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
 - *al-Bidāyah wa-l-Nihāyah*
 
 [^bukh1590]: *Ṣaḥīḥ al-Bukhārī*, no. 1590.
@@ -110,6 +111,7 @@ Charity (*ṣadaqah*) was not lawful to the Prophet's family. When [[al-Faḍl b
 [^s4.49]: *Subul al-Hudā*, 4:49, from Ibn Isḥāq.
 [^s4.328]: *Subul al-Hudā*, 4:328.
 [^s5.200]: *Subul al-Hudā*, 5:200.
+[^s5.244]: *Subul al-Hudā*, 5:244.
 [^s5.245]: *Subul al-Hudā*, 5:245.
 [^s5.329]: *Subul al-Hudā*, 5:329.
 [^s6.196]: *Subul al-Hudā*, 6:196, from Ibn Isḥāq and Ibn Saʿd.
@@ -118,4 +120,5 @@ Charity (*ṣadaqah*) was not lawful to the Prophet's family. When [[al-Faḍl b
 [^s11.103]: *Subul al-Hudā*, 11:103; also in al-Bukhārī and Muslim.
 [^s11.104]: *Subul al-Hudā*, 11:104, from al-Zubayr b. Bakkār and Ibn al-Musayyab.
 [^s11.121]: *Subul al-Hudā*, 11:121.
+[^i4.122]: *al-Iṣābah*, no. 4799 (4:122).
 [^b12.300]: *al-Bidāyah wa-l-Nihāyah*, 12:300.
