@@ -2538,3 +2538,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I2.221.04–05 — it is unmarked whether «وأسلم قديما، وكان من المستضعفين» is still Ibn Saʿd's; reading taken: stated with no speaker named
 - 2026-12-24 · ledger · I2.221.06–07 — whether «وهو أول من أظهر إسلامه وعذب» is still al-Bāwardī's report; reading taken: only «سادس ستة» given as al-Bāwardī's
 - 2026-12-24 · ledger · I2.222.08 — «قال: وعاش ثلاثا وستين سنة» may be Ibn al-Khabbāb's or al-Ṭabarī's; reading taken: no speaker named
+- 2026-12-24 · rewrite · S2.359.10 — it is unsaid whose verdict «وهو الثبت» is (al-Wāqidī's or al-Ṣāliḥī's); reading taken: "judged the established view", no judge named
+- 2026-12-24 · rewrite · S2.358.19 — whether the speech impediment that gave the name al-Aratt was Khabbāb's or his father's; reading taken: left out
