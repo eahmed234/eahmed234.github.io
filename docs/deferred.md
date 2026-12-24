@@ -2760,3 +2760,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbd al-Muṭṭalib
 - 2026-12-24 · ledger · S1.268.13 — whether «والظاهر أن إيراده له في القسم الرابع» is al-Ṣāliḥī's own remark; reading taken: the author's, as printed
 - 2026-12-24 · ledger · S2.131.09 — the gharīb gives «أبي صيفي بن هاشم بن عبد المطلب بن هاشم», against «أبي صيفي ابن هاشم» in the report; reading taken: Ruqayqah bint Abī Ṣayfī b. Hāshim
+- 2026-12-24 · rewrite · S11.87.12 — the sons of Hālah are printed «وصفية والعوام لأم»; al-ʿAwwām is not otherwise a son of ʿAbd al-Muṭṭalib (al-Muqawwam's kunyah, 11:84); reading taken: the note names Ḥamzah, al-Muqawwam, Ḥajl and Ṣafiyyah only
+- 2026-12-24 · rewrite · S11.87.13–14 — Qutham is listed among both Nutaylah's and Ṣafiyyah bint Jundab's children; reading taken: the note gives both and says so
