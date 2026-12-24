@@ -1,8 +1,8 @@
 # Ghazwat Banī al-Muṣṭaliq — the reports of the two Ṣaḥīḥs
 
-- pages read: K 2541, 4138, 4900, 4902, 4903, 4904, 4905; M 1438, 1730, 2584, 2772, 2782.
+- pages read: K 2541, 4138, 4900, 4901, 4902, 4903, 4904, 4905, 4906; M 877, 879, 1438, 1730, 2584, 2772, 2782.
 - taḥqīq: M1730.06, M1438.05.
-- feeds: Ghazwat Banī al-Muṣṭaliq, ʿAbdullāh b. ʿUmar, Zayd b. Arqam, Abū Saʿīd al-Khudrī
+- feeds: Ghazwat Banī al-Muṣṭaliq, ʿAbdullāh b. ʿUmar, Zayd b. Arqam, Abū Saʿīd al-Khudrī, Sūrat al-Munāfiqūn
 - skipped: isnāds; Qurʾānic lines and remarks printed after the matn; in M 1438, the narrations after the first, which do not name the expedition.
 - unsettled: none. K 4900–4905, M 2584, M 2772 and M 2782 do not name the expedition (see the notes on the entries).
 
@@ -172,6 +172,22 @@ Zayd b. Arqam said: I was with my paternal uncle and heard ʿAbdullāh b. Ubayy 
 > فأصابني غم لم يصبني مثله قط، فجلست في بيتي
 I was struck by a grief the like of which had never struck me, and I sat in my house.
 
+### K4901.01 · matn · plain
+> فأنزل الله عز وجل: ﴿إذا جاءك المنافقون﴾ إلى قوله: ﴿هم الذين يقولون لا تنفقوا على من عند رسول الله﴾ إلى قوله: ﴿ليخرجن الأعز منها الأذل﴾ فأرسل إلي رسول الله صلى الله عليه وآله وسلم فقرأها علي
+Then Allah sent down "When the hypocrites come to you" up to "They are those who say, 'Do not spend on those who are with the Messenger of Allah'" up to "the mightier will surely drive the meaner out of it"; the Messenger of Allah ﷺ sent for me and recited it to me.
+
+### K4903.04 · matn · plain
+> وقوله: ﴿خشب مسندة﴾ قال: كانوا رجالا أجمل شيء
+On the words "timbers propped up" (63:4) he said: they were the most handsome of men.
+
+### K4904.03 · matn · plain
+> فأنزل الله تعالى: ﴿إذا جاءك المنافقون قالوا نشهد إنك لرسول الله﴾
+Then Allah sent down: "When the hypocrites come to you they say, 'We bear witness that you are the Messenger of Allah'" (63:1).
+
+### K4906.01 · matn · plain
+> فسأل أنسا بعض من كان عنده، فقال: هو الذي يقول رسول الله صلى الله عليه وآله وسلم: هذا الذي أوفى الله له بأذنه
+Someone present asked Anas (about Zayd b. Arqam), and he said: he is the one of whom the Messenger of Allah ﷺ says, "This is the one whose ear Allah has borne out."
+
 ### M2772.01 · matn · plain
 > خرجنا مع رسول الله صلى الله عليه وآله وسلم في سفر، أصاب الناس فيه شدة. فقال عبد الله بن أبي لأصحابه: لا تنفقوا على من عند رسول الله صلى الله عليه وآله وسلم حتى ينفضوا من حوله
 Zayd b. Arqam said: we went out with the Messenger of Allah ﷺ on a journey in which the people suffered hardship, and ʿAbdullāh b. Ubayy said to his companions: "Do not spend on those who are with the Messenger of Allah ﷺ until they disperse from around him."
@@ -197,3 +213,21 @@ The Messenger of Allah ﷺ said: "This wind has been sent for the death of a hyp
 ### M2782.04 · matn · plain
 > فلما قدم المدينة، فإذا منافق عظيم، من المنافقين، قد مات
 When he reached Madinah, a great one of the hypocrites had died.
+
+## Recitation of Sūrat al-Munāfiqūn
+
+### M877.01 · matn · plain
+> فصلى لنا أبا هريرة الجمعة. فقرأ بعد سورة الجمعة في الركعة الآخرة: إذا جاءك المنافقون
+Ibn Abī Rāfiʿ: Abū Hurayrah, left by Marwān over Madinah, led us in the Friday prayer and recited, after Sūrat al-Jumuʿah, in the last rakʿah, "When the hypocrites come to you".
+
+### M877.02 · matn · plain
+> فقال أبو هريرة: إني سمعت رسول الله صلى الله عليه وآله وسلم يقرأ بهما يوم الجمعة
+Abū Hurayrah said: I heard the Messenger of Allah ﷺ recite the two of them on Friday.
+
+### M877.03 · matn · plain
+> استخلف مروان أبا هريرة على المدينة
+Marwān left Abū Hurayrah in charge of Madinah.
+
+### M879.01 · matn · plain
+> وأن النبي صلى الله عليه وآله وسلم كان يقرأ، في صلاة الجمعة، سورة الجمعة والمنافقين
+Ibn ʿAbbās: the Prophet ﷺ used to recite in the Friday prayer Sūrat al-Jumuʿah and al-Munāfiqūn.
