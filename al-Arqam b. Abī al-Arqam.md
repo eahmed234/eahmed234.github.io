@@ -9,43 +9,79 @@ tags:
   - person
   - sahabi
   - makkan_era
+  - muhajir
   - badri
   - unverified
-nasab: "al-Arqam b. Abī al-Arqam ʿAbd Manāf b. Asad — Asad was called Abū Jundab — b. ʿAbdullāh b. ʿUmar b. Makhzūm b. Yaqẓah b. Murrah b. Kaʿb b. Luʾayy"
-relation: "Owner of the house (Dār al-Arqam) that sheltered the Prophet ﷺ and the earliest Muslims"
+kunya: "Abū ʿAbd Allāh"
+nasab: "al-Arqam b. Abī al-Arqam ʿAbd Manāf b. Asad b. ʿAbd Allāh b. ʿUmar b. Makhzūm"
+clan: "[[Banū Makhzūm]]"
+mother: "Tumāḍir bint Ḥidhyam al-Sahmiyyah; or, it is said, a daughter of ʿAbd al-Ḥārith al-Khuzāʿiyyah"
 son: "ʿUthmān b. al-Arqam"
-death: "Requested [[Saʿd b. Abī Waqqāṣ]] ﵁ lead his funeral prayer"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 305–319); [[al-Iṣābah]] (vol. 1, p. 196, no. 73)"
+role: "Owner of the house (Dār al-Arqam) in which the Prophet ﷺ sat in early Islam; scribe of the Prophet ﷺ"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+  - "All the other campaigns"
+death_hijri: "53 or 55 AH"
+death_place: "Madīnah"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:196–198, no. 73); [[Subul al-Hudā war-Rashād]] (11:377)"
 ---
 
 # al-Arqam b. Abī al-Arqam (الأرقم بن أبي الأرقم)
-*Among the First Ten Converts, and Owner of the House That Sheltered the Believers*
+*Early Companion, veteran of Badr, and owner of the house by al-Ṣafā where the Prophet ﷺ sat in early Islam*
 
-## 1. Lineage
-Al-Ṣāliḥī's register of the earliest converts gives his full nasab: **al-Arqam b. Abī al-Arqam ʿAbd
-Manāf b. Asad** — Asad being called Abū Jundab — **b. ʿAbdullāh b. ʿUmar b. Makhzūm b. Yaqẓah b.
-Murrah b. Kaʿb b. Luʾayy**, placing him among the first ten to accept Islam after Abū Bakr's own
-earliest converts (*Subul al-Hudā*, 2:305–316). Al-Iṣābah adds that he was **among the most handsome
-and most eloquent men of his time**, and that he was called to Islam and accepted it (*al-Iṣābah*,
-1:196, no. 73).
+al-Arqam b. Abī al-Arqam ﵁ was one of the first Muslims. His house by [[al-Ṣafā]], [[Dār al-Arqam]], was where the Prophet ﷺ used to sit in Islam's early period,[^i1.197][^s2.319] and it was a refuge for the Muslims.[^b11.282] He was present at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and all the other campaigns.[^i1.198]
 
-## 2. Dār al-Arqam
-His house at **al-Ṣafā** became the secret meeting-place of the Prophet ﷺ and the earliest Muslims in
-the period before the open proclamation of Islam — see **[[Dār al-Arqam]]** (*Subul al-Hudā*, 2:319).
+## Name and family
 
-## 3. Later Life
-Al-Iṣābah records that he **wrote a treaty document for a man named Arṭāh**, and that he **carried a
-banner at the Battle of al-Qādisiyyah**. His son, **ʿUthmān b. al-Arqam**, transmits a hadith from him
-— via Aḥmad — concerning stepping over people's necks on Friday (*al-Iṣābah*, 1:196, no. 73).
+He was al-Arqam b. Abī al-Arqam, of [[Banū Makhzūm]]; his father's name was ʿAbd Manāf b. Asad b. ʿAbd Allāh b. ʿUmar b. Makhzūm.[^s11.377] Asad's kunyah was Abū Jundub.[^s2.307] Al-Arqam's own kunyah was Abū ʿAbd Allāh.[^i1.196] His mother was Tumāḍir bint Ḥidhyam al-Sahmiyyah; it is also said that she was a daughter of ʿAbd al-Ḥārith al-Khuzāʿiyyah.[^i1.197] He had a son, ʿUthmān, who transmitted from him, and a grandson, ʿAbd Allāh b. ʿUthmān.[^i1.197]
 
-## 4. Death
-Al-Ḥākim reports that al-Arqam **requested [[Saʿd b. Abī Waqqāṣ]] ﵁ lead his funeral prayer**
-(*al-Iṣābah*, 1:196, no. 73).
+## Islam and the house by al-Ṣafā
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 305–316 (his place among the first ten converts, with
-   full nasab).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 319 (Dār al-Arqam as the gathering-place of the early
-   Muslims).
-3. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 1, p. 196, no. 73 (his character, the treaty for Arṭāh,
-   al-Qādisiyyah, and his funeral request).
+Al-Arqam was among the first and foremost in Islam, and [[al-Bukhārī]] affirmed his Companionship.[^i1.197] It is said that he accepted Islam after ten others,[^i1.197] and also that he was the seventh of seven.[^b11.282]
+
+The Prophet ﷺ entered al-Arqam's house and worshipped Allāh there in secret from his people, and a group entered with him.[^s2.319] He stayed in the house by al-Ṣafā until the Muslim men numbered forty, the last of them to accept Islam being [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁; when they had reached forty they went out.[^i1.197m]
+
+Al-Arqam made the house an endowment, and his grandsons later sold it to Abū Jaʿfar al-Manṣūr.[^i1.197] It came to al-Mahdī, who gave it to his wife al-Khayzurān, the mother of Mūsā al-Hādī and Hārūn al-Rashīd. She rebuilt it, and it came to be known by her name before passing to others.[^b11.282]
+
+## Madīnah
+
+Al-Arqam emigrated.[^s11.377] In the [[al-Muʾākhāh|brotherhood]] he was paired with Ṭalḥah b. Zayd al-Anṣārī.[^s3.366] He fought at Badr, Uḥud and all the other campaigns, and the Prophet ﷺ granted him a house in [[al-Madīnah al-Munawwarah|Madīnah]].[^i1.198]
+
+He also served as a scribe of the Prophet ﷺ.[^s11.377] He wrote the document for ʿAbd Yaghūth b. Waʿlah al-Ḥārithī, which confirmed to him the land and palms he held when he accepted Islam, so long as he performed the prayer and gave the zakāh. He also wrote one for ʿĀṣim b. al-Ḥārith al-Ḥārithī concerning *najmah* of Rākis, and one for al-Ajabb, a man of [[Banū Sulaym]], granting him Fālis.[^s11.377]
+
+## His ḥadīth
+
+His son ʿUthmān transmitted from him the saying that one who steps over people's necks on Friday, and separates two people after the imam has come out, is like one dragging his intestines in the Fire.[^i1.197a] According to al-Dāraquṭnī, Hishām b. Ziyād, Abū al-Miqdām, was alone in narrating it, and he has been judged weak;[^i1.197d] al-Haythamī said that they are agreed on his weakness.[^i1.197h]
+
+## Death
+
+Al-Arqam left instructions that [[Saʿd b. Abī Waqqāṣ]] ﵁ should pray over him, and Saʿd did so.[^b11.282] He died in Madīnah.[^b11.282]
+
+## Disputed points
+
+**Year of death and age.** Ibrāhīm b. al-Mundhir placed his death in the year 55, in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i1.197] Another report gives his age at death as eighty-odd.[^b11.282] His son ʿUthmān, in a report with a soft (*layyin*) chain, gave the year 53 and his age as eighty-five.[^i1.197s] Another account has him die in 53 aged eighty-three, and it is also said that he died in 55 aged eighty-odd.[^s11.377] A report with a broken chain says that he died on the day [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ died; Ibn ʿAbd al-Barr took this to refer to his father, Abū al-Arqam.[^i1.198n]
+
+**His father and namesakes.** Ibn Abī Khaythamah and al-Ṭabarī counted an Abū al-Arqam al-Qurashī, father of an al-Arqam, among the Companions. That al-Arqam is not al-Arqam al-Makhzūmī, whose father ʿAbd Manāf certainly had no Companionship, as Ibn ʿAbd al-Barr held.[^i7.8] Ibn ʿAbd al-Barr also pointed out that Ibn Abī Ḥātim erred in making al-Arqam the father of ʿAbd Allāh b. al-Arqam, who was over the treasury for ʿUthmān: ʿAbd Allāh's father was of Zuhrah, not Makhzūm, and was the son of ʿAbd Yaghūth b. Wahb.[^i1.198]
+
+## References
+
+1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]]*, 1:196–198 (no. 73); 7:8 (no. 9513).
+2. *[[Subul al-Hudā war-Rashād]]*, 2:307, 319; 3:366; 11:377.
+3. *al-Bidāyah wa-l-Nihāyah*, 11:282.
+
+[^i1.196]: *al-Iṣābah*, no. 73 (1:196).
+[^i1.197]: *al-Iṣābah*, no. 73 (1:197), from Ibn al-Sakan, al-Bukhārī, al-Ḥākim, Aḥmad and Ibn Mandah.
+[^i1.197m]: *al-Iṣābah*, no. 73 (1:197), from Ibn Mandah, from ʿAbd Allāh b. ʿUthmān b. al-Arqam, from his grandfather, by a route stronger than al-Ḥākim's.
+[^i1.197a]: *al-Iṣābah*, no. 73 (1:197), from Aḥmad; also recorded by al-Ḥākim.
+[^i1.197d]: *al-Iṣābah*, no. 73 (1:197), from al-Dāraquṭnī, *al-Afrād*.
+[^i1.197h]: *al-Iṣābah*, 1:197 n. 4 (taḥqīq), from al-Haythamī.
+[^i1.197s]: *al-Iṣābah*, no. 73 (1:197–198), from Ibn Mandah.
+[^i1.198]: *al-Iṣābah*, no. 73 (1:198).
+[^i1.198n]: *al-Iṣābah*, no. 73 (1:198), from Abū Nuʿaym and Ibn ʿAbd al-Barr.
+[^i7.8]: *al-Iṣābah*, no. 9513 (7:8).
+[^s2.307]: *Subul al-Hudā*, 2:307.
+[^s2.319]: *Subul al-Hudā*, 2:319.
+[^s3.366]: *Subul al-Hudā*, 3:366.
+[^s11.377]: *Subul al-Hudā*, 11:377.
+[^b11.282]: *al-Bidāyah wa-l-Nihāyah*, 11:282.
