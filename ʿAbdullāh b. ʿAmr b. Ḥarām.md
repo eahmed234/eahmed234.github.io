@@ -14,40 +14,98 @@ tags:
   - shahid
   - uhud
   - unverified
-lineage: "Anṣārī of [[al-Khazraj]], [[Banū Salimah]]"
-kinship: "Father of [[Jābir b. ʿAbdillāh]], brother-in-law of [[ʿAmr b. al-Jamūḥ]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 188, 213–215, 225, 251); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 4, pp. 162–163, entry 4856)"
+kunya: "Abū Jābir"
+lineage: "Anṣārī, [[al-Khazraj|Khazrajī]], [[Banū Salimah|Salamī]]"
+children:
+  - "[[Jābir b. ʿAbdillāh]]"
+  - "Daughters"
+siblings:
+  - "Hind bint ʿAmr"
+  - "Fāṭimah bint ʿAmr"
+role: "Naqīb at al-ʿAqabah"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+death: "Killed at Uḥud"
+burial: "Uḥud"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:162–163, no. 4856); [[Subul al-Hudā war-Rashād]] (vols. 3–4)"
 ---
 
 # ʿAbdullāh b. ʿAmr b. Ḥarām (عبد الله بن عمرو بن حرام)
-*Abū Jābir — Leader at al-ʿAqabah, First Martyr of Uḥud, Spoken to by Allāh Without Veil*
 
-## 1. Lineage & Family Network
-ʿAbdullāh b. ʿAmr b. Ḥarām b. Thaʿlabah b. Ḥarām b. Kaʿb b. Ghanam b. Kaʿb b. Salimah al-Anṣārī al-Khazrajī al-Sulamī, agnomen Abū Jābir, was one of the foremost chieftains of the [[Banū Salimah]] clan of **[[al-Khazraj]]** (*al-Iṣābah*, 4:162; *Subul al-Hudā*, 4:215).
+*Abū Jābir, naqīb of al-ʿAqabah and martyr of Uḥud*
 
-He was the father of the illustrious companion and prolific transmitter **[[Jābir b. ʿAbdillāh]]** ﵁ and left behind several daughters whom Jābir faithfully supported (*al-Iṣābah*, 4:162; *Subul al-Hudā*, 4:226). His sister Hind bint ʿAmr b. Ḥarām was married to his close friend and clan chieftain **[[ʿAmr b. al-Jamūḥ]]** ﵁ (*al-Iṣābah*, 4:163; 8:348). His sister al-Shumūs bint ʿAmr b. Ḥarām was also an early Muslim woman (*al-Iṣābah*, 8:348).
+ʿAbdullāh b. ʿAmr b. Ḥarām ﵁, Abū Jābir, was one of the [[al-Anṣār|Anṣār]], a *naqīb* (leader of his people) at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]] who fought at [[Ghazwat Badr al-Kubrā|Badr]] and was martyred at [[Ghazwat Uḥud|Uḥud]].[^i4.162] He was the father of the Companion [[Jābir b. ʿAbdillāh]] ﵁, to whom the Prophet ﷺ said that the angels had shaded his father with their wings.[^bukh1244]
 
-He embraced Islam early, attended **[[Bayʿat al-ʿAqabah al-Thāniyah]]** where he was selected as one of the twelve *nuqabāʾ*, and fought heroically at **[[Ghazwat Badr al-Kubrā]]** (*al-Iṣābah*, 4:162; *Subul al-Hudā*, 4:45, 215). The Prophet ﷺ supplicated for his household: «اللَّهُمَّ بَارِكْ فِي آلِ عَمْرِو بْنِ حَرَامٍ» (*"O Allāh, bless the family of ʿAmr b. Ḥarām"*) (*al-Iṣābah*, 4:163).
+## Lineage and family
 
-## 2. Rebuking the Hypocrites at al-Shawṭ
-During the march to **[[Ghazwat Uḥud]]**, when **[[ʿAbdullāh b. Ubayy b. Salūl]]** deserted with three hundred men at al-Shawṭ, ʿAbdullāh b. ʿAmr b. Ḥarām pursued them, admonishing:
-> «يَا قَوْمِ، أُذَكِّرُكُمُ اللَّهَ أَلَّا تَخْذُلُوا قَوْمَكُمْ وَنَبِيَّكُمْ عِنْدَ مَا حَضَرَ عَدُوُّهُمْ! تَعَالَوْا قَاتِلُوا فِي سَبِيلِ اللَّهِ أَوِ ادْفَعُوا!»
-> *"O my people! I remind you of Allāh, do not desert your people and your Prophet when their enemy is at hand! Come, fight in the path of Allāh or defend!"* (*Subul al-Hudā*, 4:188).
+He was ʿAbdullāh b. ʿAmr b. Ḥarām b. Thaʿlabah b. Ḥarām, al-Anṣārī al-Khazrajī al-Salamī.[^i4.162] His sister Hind bint ʿAmr ﵂ was the wife of [[ʿAmr b. al-Jamūḥ]] ﵁.[^s4.214] Another sister was [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂.[^bukh1244][^musl2471] Besides Jābir he left daughters, six in number;[^bukh4053] in another report Jābir gives the number as nine.[^bukh4052]
 
-When they refused, he proclaimed: *«May Allāh distance you, O enemies of Allāh! Allāh shall surely suffice His Prophet without you!»*—concerning which Allāh revealed Qurʾān 3:167 (*Subul al-Hudā*, 4:188).
+## Islam and al-ʿAqabah
 
-## 3. Martyrdom and Divine Audience
-On the morning of Uḥud, ʿAbdullāh advised his son Jābir to remain behind to look after his unmarried sisters (*Subul al-Hudā*, 4:226). When the engagement began, ʿAbdullāh b. ʿAmr b. Ḥarām was the **very first Muslim martyred on the field of Uḥud**, slain by Sufyān b. ʿAbd Shams (*Subul al-Hudā*, 4:215).
+ʿAbdullāh was a chief and noble of his people, and was still a polytheist when he travelled with them to the pilgrimage at which the pledge of al-ʿAqabah was made. The Muslims among them had been hiding their affair from the polytheists in the party. They now told him that they did not want him to remain as he was and become fuel for the Fire,[^s3.202] invited him to Islam and told him of their appointment with the Messenger of Allāh ﷺ. He accepted Islam, attended al-ʿAqabah with them and was a *naqīb*.[^s3.203] He is named among the nine *nuqabāʾ* of [[al-Khazraj]].[^s3.204] Jābir said that he, his father and his maternal uncle were among the people of al-ʿAqabah.[^bukh3891]
 
-When Jābir wept over his father's body, the Prophet ﷺ comforted him, declaring that the angels shaded him continuously with their wings (*al-Iṣābah*, 4:162), and imparted the unique divine honor bestowed upon him:
-> «أَلَا أُبَشِّرُكَ بِمَا لَقِيَ اللَّهُ تَعَالَى بِهِ أَبَاكَ؟ إِنَّ اللَّهَ لَمْ يُكَلِّمْ أَحَدًا قَطُّ إِلَّا مِنْ وَرَاءِ حِجَابٍ، وَإِنَّهُ كَلَّمَ أَبَاكَ كِفَاحًا لَيْسَ بَيْنَهُ وَبَيْنَهُ حِجَابٌ!»
-> *"Shall I not give you glad tidings of how Allāh met your father? Indeed, Allāh never spoke to anyone except from behind a veil, but He spoke to your father face to face directly without any veil!"* (*Subul al-Hudā*, 4:251; *al-Iṣābah*, 4:162).
+## Uḥud
 
-## 4. Burial and the Exhumation Forty-Six Years Later
-The Prophet ﷺ commanded that ʿAbdullāh b. ʿAmr b. Ḥarām and his brother-in-law **[[ʿAmr b. al-Jamūḥ]]** ﵁ be interred together in a single grave, stating: *"Bury these two loving companions together"* (*Subul al-Hudā*, 4:225; *al-Iṣābah*, 4:163).
+### Before the battle
 
-Imām Mālik recorded in *al-Muwaṭṭaʾ* that forty-six years after Uḥud (during the caliphate of Muʿāwiyah), seasonal torrents uncovered their graves near the flood channel (*al-Iṣābah*, 4:163). When the Muslims re-excavated them to relocate their resting place, they found their bodies completely fresh and unaltered, as though they had died only the day before: one of them had his hand resting over his wound; when his hand was lifted aside, fresh blood flowed, and when released, it returned precisely over the wound (*al-Iṣābah*, 4:163).
+Before Uḥud, ʿAbdullāh saw in his sleep Mubashshir b. ʿAbd al-Mundhir, who had been killed at Badr, telling him that he would be coming to them in a few days, and that he was in Paradise, roaming in it as he wished. When this was mentioned to the Prophet ﷺ, he said: "This is martyrdom, Abū Jābir."[^s4.215]
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 45, 188, 213–215, 225, 251.
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 162–163, entry 4856; vol. 8, p. 348.
+When [[ʿAbdullāh b. Ubayy b. Salūl]] turned back at al-Shawṭ with a third of the army, ʿAbdullāh followed those who left. He reminded them of Allāh, urged them not to desert their people and their Prophet with the enemy at hand, and called on them to fight in the way of Allāh or defend. They answered that they did not think there would be any fighting. When they insisted on going back, he said: "May Allāh keep you far, enemies of Allāh! Allāh will make His Prophet have no need of you." The words of [[Sūrat Āl ʿImrān|Qurʾān]] 3:167 about the hypocrites who were told to come and fight or defend refer to these men.[^s4.188]
+
+In one report, ʿAbdullāh told Jābir that he might stay among the onlookers from [[al-Madīnah al-Munawwarah|Madīnah]] until he knew how the fighting turned out, and that were it not for the daughters he was leaving behind, he would have wished Jābir to be killed before him.[^s4.226] He called his son in the night and told him that he expected to be among the first of the Companions to be killed. He said that he was leaving behind no one dearer to him than Jābir, apart from the Messenger of Allāh ﷺ, and charged him to pay his debt and to treat his sisters well.[^bukh1351]
+
+### Death
+
+He was the first to be killed the next morning.[^bukh1351] His killer was Sufyān b. ʿAbd Shams, the father of Abū al-Aʿwar al-Sulamī.[^s4.215] His body had been mutilated,[^bukh1293] its nose and ears cut off,[^musl2471b] and it was brought and placed before the Messenger of Allāh ﷺ covered with a cloth.[^bukh1293] Jābir kept uncovering his father's face and weeping. People forbade him, but the Prophet ﷺ did not. When Fāṭimah began to weep, the Prophet ﷺ said: "Whether you weep or do not weep, the angels did not cease to shade him with their wings until you lifted him up."[^bukh1244]
+
+### Burial
+
+Hind loaded her brother, her son Khallād and her husband ʿAmr on a camel to bury them in Madīnah. The camel knelt instead of going there, and moved quickly once she turned it back towards Uḥud. The Prophet ﷺ told her that the angels had been shading her brother from the time he was killed, waiting to see where he would be buried. He stayed until the dead had been buried, and told her that they had become companions in Paradise.[^s4.214] In another report Jābir's sisters sent him with a camel to carry their father to the graveyard of [[Banū Salimah]], but the Messenger of Allāh ﷺ said that he was to be buried nowhere but with his companions at Uḥud.[^s4.226]
+
+The slain of Uḥud were buried in their blood, without being washed and without a funeral prayer.[^bukh1343] When ordering their burial, the Prophet ﷺ told the people to look for ʿAmr b. al-Jamūḥ and ʿAbdullāh and put them in one grave, since they had been sincere friends in this world.[^s4.225] Jābir said that another man was buried with his father in one grave.[^bukh1351] He was not at ease leaving him with another, and after six months took him out and found him almost as he had been on the day he laid him there, apart from his ear.[^bukh1351] He then put him in a grave on his own.[^bukh1352]
+
+According to a report that had reached ʿAbd al-Raḥmān b. Abī Ṣaʿṣaʿah, a torrent dug away the grave of ʿAmr b. al-Jamūḥ and ʿAbdullāh, who were in one grave. When they were dug up they were found unchanged, as though they had died the day before. One of them had been buried with his hand on his wound; when the hand was moved away and released, it returned to its place. Forty-six years had passed between the two times.[^i4.163]
+
+## His debt
+
+ʿAbdullāh died owing a debt. Jābir asked the Prophet ﷺ to get the creditors to remit part of it, but they would not. The Prophet ﷺ then sat by the dates and told Jābir to measure them out, and after all had been paid the dates seemed undiminished.[^bukh2127] One creditor, a Jew, was owed thirty *wasq*s (a measure); Jābir paid him in full and had seventeen *wasq*s left.[^bukh2396] In another report he paid all his father's creditors and had thirteen *wasq*s over.[^bukh2709]
+
+## Merits
+
+The Prophet ﷺ found Jābir downcast over his father's death and the debt and dependants he had left.[^i4.162] He gave him the good news that Allāh had never spoken to anyone except from behind a veil, but had given his father life and spoken to him face to face. Allāh told him to wish for what he would be given, and ʿAbdullāh asked to be returned to life to be killed for His sake a second time. Allāh answered that He had already decreed that the dead do not return. ʿAbdullāh then asked that word be conveyed to those he had left behind, and Qurʾān 3:169, "Do not think of those killed in the way of Allāh as dead", came down.[^s4.251] In a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, ʿAbdullāh said that he had not worshipped Allāh as He should be worshipped, and wished to return to the world to be killed once more before His Prophet.[^s4.251]
+
+The Prophet ﷺ also prayed that Allāh reward the Anṣār well, especially ʿAbdullāh b. ʿAmr b. Ḥarām and [[Saʿd b. ʿUbādah]].[^i3.56] In another wording the prayer singles out the family of ʿAmr b. Ḥarām.[^i4.163]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*, vols. 3–4
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vols. 3–4
+
+[^bukh1244]: *Ṣaḥīḥ al-Bukhārī*, no. 1244.
+[^bukh1293]: *Ṣaḥīḥ al-Bukhārī*, no. 1293.
+[^bukh1343]: *Ṣaḥīḥ al-Bukhārī*, no. 1343.
+[^bukh1351]: *Ṣaḥīḥ al-Bukhārī*, no. 1351.
+[^bukh1352]: *Ṣaḥīḥ al-Bukhārī*, no. 1352.
+[^bukh2127]: *Ṣaḥīḥ al-Bukhārī*, no. 2127.
+[^bukh2396]: *Ṣaḥīḥ al-Bukhārī*, no. 2396.
+[^bukh2709]: *Ṣaḥīḥ al-Bukhārī*, no. 2709.
+[^bukh3891]: *Ṣaḥīḥ al-Bukhārī*, no. 3891.
+[^bukh4052]: *Ṣaḥīḥ al-Bukhārī*, no. 4052.
+[^bukh4053]: *Ṣaḥīḥ al-Bukhārī*, no. 4053; also no. 2781.
+[^musl2471]: *Ṣaḥīḥ Muslim*, no. 2471.
+[^musl2471b]: *Ṣaḥīḥ Muslim*, no. 2471, editor's note (taḥqīq).
+[^s3.202]: *Subul al-Hudā*, 3:202, from Kaʿb b. Mālik's account.
+[^s3.203]: *Subul al-Hudā*, 3:203, from Kaʿb b. Mālik's account.
+[^s3.204]: *Subul al-Hudā*, 3:204.
+[^s4.188]: *Subul al-Hudā*, 4:188.
+[^s4.214]: *Subul al-Hudā*, 4:214.
+[^s4.215]: *Subul al-Hudā*, 4:215; the dream from Muḥammad b. ʿUmar (al-Wāqidī) and his teachers.
+[^s4.225]: *Subul al-Hudā*, 4:225, from Ibn Isḥāq, from old men of Banū Sulaym.
+[^s4.226]: *Subul al-Hudā*, 4:226, from Aḥmad, Abū Dāwūd and al-Nasāʾī.
+[^s4.251]: *Subul al-Hudā*, 4:251; the first report from al-Tirmidhī, who graded it *ḥasan*, Ibn Mājah and Ibn Khuzaymah.
+[^i3.56]: *al-Iṣābah*, no. 3180 (3:56), from Abū Yaʿlā.
+[^i4.162]: *al-Iṣābah*, no. 4856 (4:162).
+[^i4.163]: *al-Iṣābah*, no. 4856 (4:163); the grave from Mālik's *al-Muwaṭṭaʾ*, the prayer's other wording from al-Nasāʾī.
