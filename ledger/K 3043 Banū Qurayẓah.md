@@ -75,3 +75,77 @@ The narration adds: that is when the poet said (the verses that follow).
 ### M1769.11 · taḥqīq · plain
 > وإنما قصد هذا الشاعر تحريض سعد على استبقاء بني قريظة حلفائه، ويلومه على حكمه فيهم
 (Editors:) the poet meant to urge Saʿd to spare Banū Qurayẓah, his allies, and blames him for his judgement on them.
+
+### K4028.51 · matn · plain
+> حتى حاربت قريظة، فقتل رجالهم، وقسم نساءهم وأولادهم وأموالهم بين المسلمين، إلا بعضهم لحقوا بالنبي صلى الله عليه وآله وسلم فآمنهم وأسلموا
+(Ibn ʿUmar:) until Qurayẓah made war; he killed their men and divided their women, children and property among the Muslims, except some of them who joined the Prophet ﷺ, and he gave them safety and they accepted Islam.
+
+## Subul al-Hudā — selected passages of 4:373 and 5:5–16 (not the whole chapter)
+
+### S4.373.51 · matn · plain
+> وكان قد وادع رسول الله صلى الله عليه وآله وسلم على قومه، وعاهده على ذلك
+Kaʿb b. Asad had made peace with the Messenger of Allāh ﷺ on behalf of his people and given him a covenant on it.
+
+### S4.373.52 · matn · plain
+> فلم يزل حيي بكعب يفتله في الذروة والغارب حتى سمح له على أن أعطاه عهدا وميثاقا
+Ḥuyayy kept working on Kaʿb until he yielded, on condition that Ḥuyayy pledged to enter his fort with him if Quraysh and Ghaṭafān went back without having struck Muḥammad.
+
+### S5.5.51 · matn · via
+> خرج رسول اللهصلى الله عليه وآله وسلم- إليهم لسبع بقين من ذي القعدة
+(Muḥammad b. ʿUmar:) the Messenger of Allāh ﷺ went out to them with seven days left of Dhū al-Qaʿdah.
+
+### S5.6.51 · matn · plain
+> فأبى رسول اللهصلى الله عليه وآله وسلم- إلا أن ينزلوا على حكمه
+(Through Nabbāsh b. Qays they offered to leave on the terms given to Banū al-Naḍīr, then less;) the Messenger of Allāh ﷺ refused anything but that they surrender to his judgement.
+
+### S5.7.51 · matn · plain
+> قال كعب: فتعالوا فلنتابعه ونصدقه، فقالوا: لا نفارق حكم التوراة أبدا
+Kaʿb said: "Let us follow him and believe him." They said: "We will never leave the judgement of the Tawrāh." (They also refused his other two proposals: to kill their women and children and fight, or to attack on the night of the Sabbath.)
+
+### S5.7.52 · matn · plain
+> نزلوا تلك الليلة التي في صبحها نزلت بنو قريظة فأسلموا وأمنوا على أنفسهم وأهليهم وأموالهم
+Thaʿlabah and Asīd the sons of Saʿyah and Asad b. ʿUbayd, men of Hudhayl and cousins of the people, came down on the night before Banū Qurayẓah surrendered, accepted Islam, and secured their lives, families and property.
+
+### S5.10.51 · matn · plain
+> فقالوا: يا رسول الله حلفاؤنا دون الخزرج
+Al-Aws said: "O Messenger of Allāh, they are our allies, not those of al-Khazraj" (and asked that they be given to them).
+
+### S5.12.51 · matn · plain
+> ودعا برجال بني قريظة، فكانوا يخرجون أرسالا، تضرب أعناقهم في تلك الخنادق
+He called for the men of Banū Qurayẓah; they were brought out in groups and beheaded at the trenches (dug in the market of Madīnah).
+
+### S5.13.51 · matn · plain
+> ولم يزل ذلك الدأب حتى فرغ منهم رسول اللهصلى الله عليه وآله وسلم- فقتلوا إلى أن غاب الشفق
+This went on until the Messenger of Allāh ﷺ had finished with them; they were killed until the twilight had gone.
+
+### S5.13.52 · matn · plain
+> فأمر رسول اللهصلى الله عليه وآله وسلم- بقتل كل من أنبت منهم.
+The Messenger of Allāh ﷺ ordered that every one of them who had grown pubic hair be killed.
+
+### S5.13.53 · matn · via
+> عن عطية القرظي قال: كنت غلاما فوجدوني لم أنبت، فخلوا سبيلي
+ʿAṭiyyah al-Quraẓī: "I was a boy; they found that I had not grown pubic hair, and let me go."
+
+### S5.13.54 · matn · plain
+> هب لي رفاعة، فإنه زعم أنه سيصلي، ويأكل لحم الجمل، فوهبه لها فاستحيته فأسلم بعد
+Salmā bt. Qays asked for Rifāʿah b. Shamwāl al-Quraẓī; he was given to her, she spared him, and he accepted Islam afterwards.
+
+### S5.14.51 · matn · plain
+> فما فعل المجلسان؟ يعني بني كعب بن قريظة وبني عمرو بن قريظة. قال: قتلوا
+Al-Zabīr asked Thābit what had become of the two assemblies, meaning Banū Kaʿb b. Qurayẓah and Banū ʿAmr b. Qurayẓah; Thābit said they had been killed.
+
+### S5.15.51 · matn · plain
+> فطلب ثابت من النبيصلى الله عليه وآله وسلم- أهل الزبير وماله وولده، فرد رسول اللهصلى الله عليه وآله وسلم- أهله وماله إلا السلاح
+Thābit asked the Prophet ﷺ for al-Zabīr's family, property and children, and he returned his family and property, except the arms. (Al-Zabīr himself asked to join his people and was killed.)
+
+### S5.15.52 · matn · plain
+> كانت ريحانة بنت زيد بن عمرو بن خنافة من بني النضير متزوجة في بني قريظة، اصطفاها رسول اللهصلى الله عليه وآله وسلم- لنفسه
+Rayḥānah bt. Zayd b. ʿAmr b. Khunāfah, of Banū al-Naḍīr and married among Banū Qurayẓah, was chosen by the Messenger of Allāh ﷺ for himself.
+
+### S5.15.53 · matn · plain
+> وبيع السبي وقسمت النخل أسهما
+The captives were sold and the palm trees divided into shares.
+
+### S5.15.54 · matn · plain
+> وكان السبي ألفا من النساء والصبيان، فأخرج رسول اللهصلى الله عليه وآله وسلم- خمسه
+The captives were a thousand women and children, and the Messenger of Allāh ﷺ set aside a fifth of them.
