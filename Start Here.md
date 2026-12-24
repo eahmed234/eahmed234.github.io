@@ -41,7 +41,7 @@ Use **Search** at the top of the page with any spelling ("Abu Bakr", "Aisha", "B
 - [[Ḥajjat al-Wadāʿ|The Farewell Pilgrimage]]
 - [[Wafāt al-Nabī|His passing]]
 
-All events, in order: **[[The Sīrah#🏛️ Chronological Master Index of Events (*al-Aḥdāth wal-Maghāzī*)|chronological index]]**.
+All events, in order: **[[The Sīrah#Chronological Master Index of Events|chronological index]]**.
 
 ## The Ten Promised Paradise
 

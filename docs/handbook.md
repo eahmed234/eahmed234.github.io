@@ -244,10 +244,18 @@ descriptions — and its lists follow the hub (the Ten and the Mothers of the Be
 sections). Keep it to one or two phone screens per section; anything longer belongs in the hub.
 `custom.scss` styles its lists as tap targets (`body[data-slug="start-here"]`).
 
-**The hub.** `The Sīrah.md` holds the chronological master index of events (Makkan era → early Madinan →
-major *ghazawāt* → culmination & departure → the era of the Rightly Guided Caliphs), plus registers for
-biographies, Qurʾānic nodes, tribes and clans, geography, and classical authorities. **Every new note must be added to the matching section of the hub**, or it is an
-orphan — there is no folder structure to discover it by. `audit.py` fails on orphans.
+**The hub.** `The Sīrah.md` lists every note, one line each: the chronological master index of events (before the
+Hijrah → years 1–5 → years 6–9 → the last years → the era of the Rightly Guided Caliphs), then people, Qurʾān
+sūrahs, tribes and clans, places, and the books and their authors. **Every new note must be added to the matching
+section of the hub**, or it is an orphan — there is no folder structure to discover it by. `audit.py` fails on orphans.
+
+A hub line is `- [[Note]] ﵁ — what it is, in 6–14 plain words[^key]`; an event has its date in brackets after the
+link, with its own footnote. It is held to the same rules as a note: the description and the date come from a cited
+clause of the note itself and carry that clause's footnote (each half of the line its own, where two pages carry it), a disputed date is
+marked as disputed, and there are no slogans. When a note's date or lead changes, change its hub line too. An event
+whose date is disputed stands where the evidence in its note best places it (Dhū Qarad just before Khaybar, as in the
+Ṣaḥīḥayn; al-Muraysīʿ before the Trench). The post-prophetic events are listed by title only until they are rewritten.
+The heading `Chronological Master Index` is read by `site_nav.py` and linked from `Start Here.md`: do not rename it.
 
 **Note types** (`type:` in frontmatter; counts as of Nov 2026, they drift):
 
