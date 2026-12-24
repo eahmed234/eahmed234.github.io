@@ -2820,3 +2820,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.382.07 — whether the words on Ibrāhīm's death belong to al-Tirmidhī's report from ʿĀʾishah; reading taken: stated without a source
 - 2026-12-24 · rewrite · S3.336.14 — the print does not say who held the palm branch or spoke the threat; reading taken (changed by fix after the blind audit): the words are addressed to «ابن سمية» (ʿAmmār), so the note gives them and the palm branch to ʿUthmān
 - 2026-12-24 · verify · I8.138.20 — whose is «أو يحمل على أنه أتى قبرها»; reading taken: given as an alternative ("or the Prophet ﷺ may have visited her grave"), no one named for it
+
+## Minā
+
+- 2026-12-24 · ledger · M1218.79 — the print has «فصلى به» after «توجهوا إلى منى»; reading taken: "prayed there", that is at Minā
+- 2026-12-24 · ledger · M1305.13 — the narrations differ on who was given the hair of the left side (Umm Sulaym, or Abū Ṭalḥah); reading taken: both kept, each as its narration has it
