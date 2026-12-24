@@ -2328,3 +2328,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.156.07 — «ومولاه. وزاد» looks like a slip for «ومولاه ورّاد»; reading taken: his freedman narrated from him, not named
 - 2026-12-24 · ledger · I6.156.08 — «حسن بن حبة», his father's cousin, looks doubtful; reading taken: the name as printed
 - 2026-12-24 · ledger · I6.157.14 — «رسول النعمان إلى امرئ القيس» looks wrong for a Persian campaign; reading taken: as printed, to be checked against the report in al-Bukhārī
+- 2026-12-24 · rewrite · I6.157.03 — «أبو بكر» testifying, where *al-Bidāyah* 11:249 has Abū Bakrah; reading taken: the witnesses as *al-Bidāyah* names them
+- 2026-12-24 · rewrite · S6.226.09 — the print leaves unclear who took the axe; reading taken: a blow with an axe, after which al-Mughīrah fell

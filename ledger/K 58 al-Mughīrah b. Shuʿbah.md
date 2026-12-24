@@ -52,6 +52,14 @@ Al-Mughīrah b. Shuʿbah reported that he took part with the Messenger of Allāh
 > فتبرز رسول الله صلى الله عليه وآله وسلم قبل الغائط. فحملت معه إداوة قبل صلاة الفجر
 (At Tabūk:) the Messenger of Allāh ﷺ went out to relieve himself, and al-Mughīrah carried a water-skin vessel with him, before the dawn prayer (and then poured for his ablution).
 
+### M274.03 · matn · plain
+> أخذت أهريق على يديه من الإداوة
+(At Tabūk, al-Mughīrah:) when the Messenger of Allāh ﷺ came back I began pouring from the vessel over his hands (for his ablution).
+
+### M274.04 · matn · plain
+> حتى نجد الناس قد قدموا عبد الرحمن بن عوف فصلى لهم. فأدرك رسول الله صلى الله عليه وآله وسلم إحدى الركعتين. فصلى مع الناس الركعة الآخرة
+(Al-Mughīrah:) we found that the people had put ʿAbd al-Raḥmān b. ʿAwf forward and he led them; the Messenger of Allāh ﷺ caught one of the two *rakʿah*s, praying the last *rakʿah* with the people.
+
 ### M2135.01 · matn · plain
 > لما قدمت نجران سألوني. فقالوا: إنكم تقرؤن: يا أخت هارون. وموسى قبل عيسى بكذا وكذا
 Al-Mughīrah: "When I came to Najrān they questioned me: 'You recite "O sister of Hārūn", yet Mūsā was so long before ʿĪsā.'"
