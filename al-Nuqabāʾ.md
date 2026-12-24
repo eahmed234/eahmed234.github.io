@@ -15,48 +15,89 @@ tags:
   - covenants
   - pioneers
   - unverified
-number_of_deputies: 12 (9 Khazraj, 3 Aws)
-institution: "The covenant guarantors established at Bayʿat al-ʿAqabah al-Thāniyah"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 204–206)"
+lineage: "Anṣār: nine of [[al-Khazraj]] and three of [[al-Aws]]"
+primary_event: "[[Bayʿat al-ʿAqabah al-Thāniyah]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] (3:201–207)"
 ---
 
 # al-Nuqabāʾ (النقباء الاثنا عشر)
-*The Twelve Chief Guarantors of al-ʿAqabah — Chosen by Angelic Direction as Sureties for the Faith*
 
-## 1. Establishment and Spiritual Institution
-During the pivotal night of **[[Bayʿat al-ʿAqabah al-Thāniyah]]** (the Second Pledge of al-ʿAqabah) at the defile of Minā prior to the Hijrah, seventy-three men and two women of the Anṣār pledged to protect the Messenger of Allāh ﷺ as they would protect their own families (*Subul al-Hudā*, 3:204). To establish institutional leadership and bind the clans under a unified covenant, the Prophet ﷺ commanded:
-> «أَخْرِجُوا إِلَيَّ مِنْكُمُ اثْنَيْ عَشَرَ نَقِيبًا لِيَكُونُوا عَلَى قَوْمِهِمْ بِمَا فِيهِمْ»
-> *"Bring forth to me from among yourselves twelve deputies (nuqabāʾ) to act as leaders and guarantors over their people regarding all that is among them."* (*Subul al-Hudā*, 3:204).
+*The twelve leaders of the Anṣār chosen at al-ʿAqabah*
 
-Al-Ṣāliḥī transmits via Imām Mālik that the selections were made under celestial instruction, wherein the Angel Jibrīl ﵊ personally pointed out to the Prophet ﷺ each man to be appointed as *naqīb* (*Subul al-Hudā*, 3:204). The Prophet ﷺ declared to them:
-> «أَنْتُمْ عَلَى قَوْمِكُمْ بِمَا فِيهِمْ كُفَلَاءُ كَكَفَالَةِ الْحَوَارِيِّينَ لِعِيسَى ابْنِ مَرْيَمَ، وَأَنَا كَفِيلٌ عَلَى قَوْمِي»
-> *"You are sureties over your people regarding what is among them, just as the Disciples were sureties to Jesus son of Mary, and I am the surety over my people!"* (*Subul al-Hudā*, 3:204).
+The *nuqabāʾ* were twelve men of the [[al-Anṣār|Anṣār]], nine of [[al-Khazraj]] and three of [[al-Aws]], chosen at the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]] to be over their people in their affairs.[^s3.204] The word is the plural of *naqīb*, one set over a people who acquaints himself with their news and inquires into their condition.[^musl1709b]
 
-Al-Suhaylī notes that the Prophet ﷺ specifically instituted twelve deputies following the archetype established in the Qurʾān for the twelve leaders of Israel: ﴿وَبَعَثْنَا مِنْهُمُ اثْنَيْ عَشَرَ نَقِيبًا﴾ (al-Māʾidah 5:12; *Subul al-Hudā*, 3:204–205).
+## The choosing
 
-## 2. The Nine Deputies of al-Khazraj
-From the greater tribe of **[[al-Khazraj]]**, nine paramount chieftains were confirmed (*Subul al-Hudā*, 3:204):
-1. **[[Asʿad b. Zurārah]]** ﵁ (Abū Umāmah) — Naqīb of [[Banū al-Najjār]], and the paramount chief deputy (*Naqīb al-Nuqabāʾ*). When he passed away during the building of the Prophet's Mosque in Madīnah, the Prophet ﷺ personally declared: *«I am your naqīb!»* to Banū al-Najjār (*Subul al-Hudā*, 3:204).
-2. **[[Saʿd b. al-Rabīʿ]]** ﵁ — Naqīb of Banū al-Ḥārith b. al-Khazraj; altruistic hero of the Muʾākhāh and martyr of Uḥud (*Subul al-Hudā*, 3:204).
-3. **[[ʿAbdullāh b. Rawāḥah]]** ﵁ — Fellow naqīb of Banū al-Ḥārith b. al-Khazraj; poet of the Prophet ﷺ and commander at Muʾtah (*Subul al-Hudā*, 3:204).
-4. **[[Rāfiʿ b. Mālik]]** ﵁ — Naqīb of Banū Zurayq; early pioneer of the Qurʾān in Madīnah and martyr of Uḥud (*Subul al-Hudā*, 3:204).
-5. **[[al-Barāʾ b. Maʿrūr]]** ﵁ — Naqīb of [[Banū Salimah]]; chieftain who swore the initial pact at al-ʿAqabah and first to face the Kaʿbah in prayer (*Subul al-Hudā*, 3:204).
-6. **[[ʿAbdullāh b. ʿAmr b. Ḥarām]]** ﵁ — Fellow naqīb of Banū Salimah; father of Jābir b. ʿAbdillāh and first martyr at Uḥud (*Subul al-Hudā*, 3:204).
-7. **[[ʿUbādah b. al-Ṣāmit]]** ﵁ — Naqīb of Banū Qawqal (Banū Ghanam b. ʿAwf); veteran of Badr and jurist (*Subul al-Hudā*, 3:204).
-8. **[[Saʿd b. ʿUbādah]]** ﵁ — Naqīb of [[Banū Sāʿidah]]; standard-bearer of the Anṣār seized and tortured by Quraysh at Adhākhir (*Subul al-Hudā*, 3:204, 207).
-9. **[[al-Mundhir b. ʿAmr]]** ﵁ — Fellow naqīb of Banū Sāʿidah; commander of the detachment of Biʾr Maʿūnah (*al-Muʿniq li-Yamūt*) (*Subul al-Hudā*, 3:204, 207).
+The Anṣār from Yathrib met the Messenger of Allāh ﷺ by night in a ravine at al-ʿAqabah, during the days of the pilgrimage.[^s3.201][^s3.202][^s3.203] [[Jābir b. ʿAbdillāh]] ﵄ put their number at seventy men,[^s3.201] and [[Kaʿb b. Mālik]] ﵁ at seventy-three men and two women.[^s3.203] The Prophet ﷺ said: "Bring out to me from among you twelve *nuqabāʾ*, to be over their people in their affairs", and they brought them out.[^s3.204] He told them: "You are guarantors over your people for what is in them, as the disciples were guarantors for ʿĪsā b. Maryam, and I am guarantor over my own people." They agreed.[^s3.204]
 
-## 3. The Three Deputies of al-Aws
-From the tribe of **[[al-Aws]]**, three noble leaders were confirmed (*Subul al-Hudā*, 3:204):
-1. **[[Usayd b. Ḥuḍayr]]** ﵁ — Naqīb of Banū ʿAbd al-Ashhal; chieftain of Aws and reciter whose voice attracted angels (*Subul al-Hudā*, 3:204).
-2. **[[Saʿd b. Khaythamah]]** ﵁ — Naqīb of Banū ʿAmr b. ʿAwf; host of the unmarried Muhājirūn at Dār al-ʿUzzāb and martyr of Badr (*Subul al-Hudā*, 3:204).
-3. **[[Rifāʿah b. ʿAbd al-Mundhir]]** ﵁ (or **[[Abū al-Haytham b. al-Tayyihān]]** ﵁) — Naqīb of Banū ʿAmr b. ʿAwf (*Subul al-Hudā*, 3:204). While Ibn Isḥāq names Rifāʿah b. ʿAbd al-Mundhir, Ibn Hishām and the poet Kaʿb b. Mālik record that the third deputy of Aws was Abū al-Haytham b. al-Tayyihān (*Subul al-Hudā*, 3:204–205).
+An old man of the Anṣār related that Jibrīl ﵊ pointed out to the Prophet ﷺ on that night whom to make a *naqīb*. Mālik, who transmitted this, said that he had wondered why two men came from one tribe and one from another until he heard it. In another report the Prophet ﷺ said: "Let no one take it to heart; I have only taken those to whom Jibrīl pointed."[^s3.204] The number of twelve followed the words of Allāh about the people of Mūsā ﵊, "and We raised up from among them twelve *naqībs*" ([[Sūrat al-Māʾidah|Qurʾān]] 5:12).[^s3.205]
 
-## 4. Historical Legacy and Verses of Kaʿb b. Mālik
-The twelve deputies bore the historic responsibility of receiving the Prophetic mission into their city, preparing their clans for the Hijrah, and establishing the territorial security that transformed Islam from an oppressed community in Makkah into a sovereign state in Madīnah (*Subul al-Hudā*, 3:204–207). Their names were immortalized by the poet **[[Kaʿb b. Mālik]]** ﵁ in his celebrated ode defying the polytheists of Quraysh (*Subul al-Hudā*, 3:205):
-> «أُولَاكَ نُجُومٌ لَا يُغِبُّكَ مِنْهُمُ ... عَلَيْكَ بِنَحْسٍ فِي دُجَى اللَّيْلِ طَالِعُ»
-> *"Those men are brilliant stars: none of them shall fail to confront you with misfortune, rising against you through the pitch darkness of night!"* (*Subul al-Hudā*, 3:205).
+## The twelve
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 204–206 (*al-Bāb al-Khāmis fī Wufūd al-Anṣār wa-Bayʿat al-ʿAqabah al-Thāniyah*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 207–212 (the pursuit of the deputies, the arrest and rescue of Saʿd b. ʿUbādah, and the poem of Kaʿb b. Mālik).
+The nine of al-Khazraj were:[^s3.204]
+
+- [[Asʿad b. Zurārah]] ﵁, Abū Umāmah, *naqīb* of [[Banū al-Najjār]]
+- Rāfiʿ b. Mālik b. al-ʿAjlān ﵁, *naqīb* of Banū Zurayq
+- [[Saʿd b. al-Rabīʿ]] ﵁ and [[ʿAbdullāh b. Rawāḥah]] ﵁, of Banū al-Ḥārith b. al-Khazraj
+- [[Saʿd b. ʿUbādah]] ﵁ and [[al-Mundhir b. ʿAmr]] ﵁, of [[Banū Sāʿidah]]
+- [[al-Barāʾ b. Maʿrūr]] ﵁
+- [[ʿAbdullāh b. ʿAmr b. Ḥarām]] ﵁
+- [[ʿUbādah b. al-Ṣāmit]] ﵁
+
+The three of al-Aws were:[^s3.204]
+
+- [[Usayd b. Ḥuḍayr]] ﵁, *naqīb* of [[Banū ʿAbd al-Ashhal]]
+- [[Abū Lubābah b. ʿAbd al-Mundhir|Rifāʿah b. ʿAbd al-Mundhir]] ﵁, of Banū ʿAmr b. ʿAwf
+- Saʿd b. Khaythamah ﵁, of Banū ʿAmr b. ʿAwf
+
+## Their pledge
+
+ʿUbādah, who was later present at [[Ghazwat Badr al-Kubrā|Badr]], said: "I am one of the *nuqabāʾ* who pledged allegiance to the Messenger of Allāh ﷺ." They pledged not to associate anything with Allāh, steal, commit unlawful intercourse, kill the soul which Allāh has forbidden, plunder or disobey, with Paradise for them if they kept to this; if they committed any of it, its judgement rested with Allāh.[^bukh18][^bukh3893]
+
+## After the pledge
+
+The people left [[Minā]], and a party that had gone out in pursuit overtook two of the *nuqabāʾ*, Saʿd b. ʿUbādah and al-Mundhir b. ʿAmr, at Adhākhir. Al-Mundhir outran them. Saʿd was bound and taken into [[Makkah al-Mukarramah|Makkah]], beaten and dragged by his hair, until Jubayr b. Muṭʿim and al-Ḥārith b. Ḥarb, whose traders he used to protect in his own country, freed him.[^s3.207]
+
+It is reported that the Prophet ﷺ set Asʿad over the other *nuqabāʾ*.[^s3.204] When Asʿad died while the [[al-Masjid al-Nabawī|mosque]] was being built, Banū al-Najjār asked the Prophet ﷺ to appoint another of them as their *naqīb*. He answered, "You are my maternal uncles, and I am your *naqīb*", not wishing to single out some of them over others.[^s3.204][^s12.53]
+
+## Their deaths
+
+Al-Barāʾ died before the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]],[^s8.372] a month before his arrival.[^i1.416] Asʿad died in the first year of the [[al-Hijrah ilā al-Madīnah|hijrah]], before the mosque was finished.[^s12.52][^s12.53] Saʿd b. al-Rabīʿ[^i3.50] and ʿAbdullāh b. ʿAmr were martyred at [[Ghazwat Uḥud|Uḥud]].[^i4.162] Al-Mundhir was martyred at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]],[^i6.171] and Ibn Rawāḥah at [[Ghazwat Muʾtah|Muʾtah]].[^bukh4262]
+
+After the Prophet's ﷺ death, Usayd died in the year 20, or 21 according to al-Madāʾinī.[^i1.235] Saʿd b. ʿUbādah went out to al-Shām and died in Ḥawrān.[^i3.56] ʿUbādah died at al-Ramlah in the year 34 according to [[Ibn Saʿd]]; others say that he died at [[Bayt al-Maqdis]], or that he lived longer.[^i3.507]
+
+## Disputed points
+
+The third *naqīb* of al-Aws is disputed. [[Ibn Hishām]] said that the people of knowledge count Abū al-Haytham b. al-Tayyihān ﵁ among the twelve and do not count Rifāʿah; Kaʿb b. Mālik likewise names Abū al-Haytham, and not Rifāʿah, in his verses on the *nuqabāʾ*.[^s3.204][^s3.205]
+
+[[Ibn Isḥāq]] and others give Rifāʿah as the name of Abū Lubābah, who is said to have been one of the *nuqabāʾ*; it is also said that Rifāʿah was a brother of his.[^i7.289][^i7.290]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh18]: *Ṣaḥīḥ al-Bukhārī*, no. 18.
+[^bukh3893]: *Ṣaḥīḥ al-Bukhārī*, no. 3893.
+[^bukh4262]: *Ṣaḥīḥ al-Bukhārī*, no. 4262.
+[^musl1709b]: *Ṣaḥīḥ Muslim*, no. 1709, editor's note (taḥqīq).
+[^s3.201]: *Subul al-Hudā*, 3:201, from Jābir b. ʿAbdillāh.
+[^s3.202]: *Subul al-Hudā*, 3:202, from Kaʿb b. Mālik.
+[^s3.203]: *Subul al-Hudā*, 3:203, from Kaʿb b. Mālik.
+[^s3.204]: *Subul al-Hudā*, 3:204, from Ibn Isḥāq, al-Bayhaqī and Abū Nuʿaym in part.
+[^s3.205]: *Subul al-Hudā*, 3:205, from al-Suhaylī and Ibn Hishām.
+[^s3.207]: *Subul al-Hudā*, 3:207, from Ibn Isḥāq.
+[^s8.372]: *Subul al-Hudā*, 8:372, from Musaddad and al-Ḥārith.
+[^s12.52]: *Subul al-Hudā*, 12:52.
+[^s12.53]: *Subul al-Hudā*, 12:53, from Ibn Isḥāq in part.
+[^i1.235]: *al-Iṣābah*, no. 185 (1:235).
+[^i1.416]: *al-Iṣābah*, no. 622 (1:416), from Ibn Isḥāq and others.
+[^i3.50]: *al-Iṣābah*, no. 3160 (3:50).
+[^i3.56]: *al-Iṣābah*, no. 3180 (3:56).
+[^i3.507]: *al-Iṣābah*, no. 4515 (3:507).
+[^i4.162]: *al-Iṣābah*, no. 4856 (4:162).
+[^i6.171]: *al-Iṣābah*, no. 8242 (6:171).
+[^i7.289]: *al-Iṣābah*, 7:289.
+[^i7.290]: *al-Iṣābah*, 7:290.
