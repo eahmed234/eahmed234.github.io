@@ -42,7 +42,7 @@ Hāshim married Salmā bint ʿAmr of [[Banū al-Najjār]] in [[al-Madīnah al-Mu
 
 ## Dwellings and alliances
 
-The clan's home was Makkah.[^s2.377] The ravine known as the Shiʿb of Banū Hāshim was their camping place, apart from their dwellings.[^s2.382] In one of the reports on where in Makkah the Prophet ﷺ was born, it was in this ravine.[^s1.338]
+The clan's home was Makkah.[^s2.377] The ravine known as the Shiʿb of Banū Hāshim was their camping place, apart from their dwellings.[^s2.382] Of the views on where in Makkah the Prophet ﷺ was born, two place his birth in this ravine, one of them in a house there.[^s1.338]
 
 [[Banū al-Muṭṭalib]], the line of Hāshim's brother, stood with them; the Prophet ﷺ said that Banū al-Muṭṭalib and Banū Hāshim were "but one thing".[^bukh3140] [[Banū Khuzāʿah|Khuzāʿah]] were allies of ʿAbd al-Muṭṭalib, and at [[al-Ḥudaybiyah]] they brought the Prophet ﷺ the document of that pact, which pledged that the two sides would have one hand and one help.[^s5.200] Banū Shaybān of [[Banū Sulaym]], the custodians of al-ʿUzzā, were also allies of Banū Hāshim.[^s6.196]
 
@@ -66,7 +66,7 @@ Hishām b. ʿAmr, who kept up ties with Banū Hāshim, would load a camel with f
 
 ## Badr, Ḥunayn and the Conquest
 
-On the day of [[Ghazwat Badr al-Kubrā|Badr]] the Prophet ﷺ told some of his Companions that men of Banū Hāshim and others had been brought out unwillingly and had no wish to fight the Muslims. He ordered that no one of Banū Hāshim be killed, and named al-ʿAbbās in particular.[^s4.49]
+On the day of [[Ghazwat Badr al-Kubrā|Badr]] the Prophet ﷺ told some of his Companions that men of Banū Hāshim and others had been brought out unwillingly and had no wish to fight the Muslims. He ordered that no one of Banū Hāshim be killed, and named al-ʿAbbās in particular.[^s4.49] Al-ʿAbbās, his nephew ʿAqīl and Nawfal were taken captive and ransomed.[^s4.69]
 
 According to one report, when the people fled on the day of [[Ghazwat Ḥunayn|Ḥunayn]], only four remained with the Prophet ﷺ, three of them of Banū Hāshim: ʿAlī, al-ʿAbbās and [[Abū Sufyān b. al-Ḥārith]].[^s5.329]
 
@@ -109,6 +109,7 @@ Charity (*ṣadaqah*) was not lawful to the Prophet's family. When [[al-Faḍl b
 [^s2.413]: *Subul al-Hudā*, 2:413, from Ibn Isḥāq.
 [^s2.414]: *Subul al-Hudā*, 2:414.
 [^s4.49]: *Subul al-Hudā*, 4:49, from Ibn Isḥāq.
+[^s4.69]: *Subul al-Hudā*, 4:69.
 [^s4.328]: *Subul al-Hudā*, 4:328.
 [^s5.200]: *Subul al-Hudā*, 5:200.
 [^s5.244]: *Subul al-Hudā*, 5:244.
