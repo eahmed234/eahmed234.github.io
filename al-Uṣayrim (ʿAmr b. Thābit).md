@@ -41,7 +41,7 @@ When [[Saʿd b. Muʿādh]] ﵁ accepted Islam and addressed his clan, every man 
 
 ## Uḥud
 
-On the day of Uḥud, after the Prophet ﷺ had gone out, Islam commended itself to him and he accepted it.[^i4.501] He came asking where Saʿd b. Muʿādh was, then Saʿd's nephews and his own people, and was told each time that they were at Uḥud.[^s4.212] He put on his armour, took his sword and spear, mounted his horse and made for them.[^i4.501][^s4.212] When the Muslims saw him they said, "Keep away from us, ʿAmr!" He answered that he had believed, and he fought until wounds disabled him.[^i4.501][^s4.212]
+He came when the Messenger of Allāh ﷺ and his Companions were at Uḥud, and asked where Saʿd b. Muʿādh was, then Saʿd's nephews and his own people; each time he was told that they were at Uḥud.[^s4.212] Islam then commended itself to him and he accepted it.[^i4.501][^s4.212] He put on his armour, took his sword and spear, mounted his horse and made for them.[^i4.501][^s4.212] When the Muslims saw him they said, "Keep away from us, ʿAmr!" He answered that he had believed, and he fought until wounds disabled him.[^i4.501][^s4.212]
 
 Men of Banū ʿAbd al-Ashhal, searching the battlefield for their slain, came upon him. They had left him still rejecting Islam, and asked what had brought him: concern for his people, or desire for Islam? He replied that it was desire for Islam: he had believed in Allāh and His Messenger, taken his sword and fought alongside the Messenger of Allāh until this befell him.[^i4.501] He also said that if he died, his property was to go to Muḥammad ﷺ, to place wherever he wished.[^s4.212]
 
