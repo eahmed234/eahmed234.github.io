@@ -505,7 +505,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Banū Thaqīf]] — *The formidable fortress-dwellers and masters of al-Ṭāʾif*
 - [[Banū Saʿd]] — *Saʿd b. Bakr of Hawāzin; the people among whom the Prophet ﷺ was nursed*
 - [[Banū Ghifār]] — *Highway bedouins transformed into pious early converts led by Abū Dharr*
-- [[Banū Tamīm]] — *The vast, legendary tribe of warrior-poets and orators of central Arabia*
+- [[Banū Tamīm]] — *The tribe whose delegation vied with the Muslims in speeches and verse*
 - [[Banū Ḥanīfah]] — *The people of al-Yamāmah from whom came Thumāmah b. Uthāl and Musaylimah the Liar*
 - [[Daws]] — *The southern mountain tribe of Yemen brought to Islam by al-Ṭufayl b. ʿAmr*
 - [[Ghaṭafān]] — *The Bedouin confederates of Najd (Khandaq & Khaybar)*

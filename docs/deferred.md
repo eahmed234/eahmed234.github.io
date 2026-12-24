@@ -2915,3 +2915,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿArafāt
 - 2026-12-24 · rewrite · S8.470.22 — who «ووهماه» and «وقال» are, on when Umm al-Faḍl's milk was drunk; reading taken: one account places it earlier, corrected to the time of the standing, no speaker named
+
+## Banū Tamīm
+- 2026-12-24 · verify · I 1:252 — al-Aqraʿ's nisbah is printed «الدرامي»; reading taken: the note gives Mujāshiʿ only
+- 2026-12-24 · verify · S6.212.13 — the chapter heading does not say who «كانوا» are; reading taken: those ʿUyaynah went against were between al-Suqyā and the land of Banū Tamīm
