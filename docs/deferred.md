@@ -2946,3 +2946,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū ʿAbd al-Dār
 - 2026-12-24 · verify · S4.194.52 / B11.602.62 — *Subul* has Ḥamzah kill ʿUthmān b. Abī Ṭalḥah at Uḥud; *al-Bidāyah* counts Shaybah's father among those ʿAlī killed; reading taken: Ḥamzah, with "another report counts ʿUthmān among those killed by ʿAlī"
+
+## Sūrat al-Naṣr
+- 2026-12-24 · rewrite · S6.255.02 — al-Biqāʿī's sentence on when the sūrah came down ends in garbled words («وقبل منصرفه من غزوة حنين قبل ذلك»), possibly a second view; reading taken: his timing is not given, the Farewell Pilgrimage report is told from 12:229 and 8:482
+- 2026-12-24 · rewrite · S6.257.03 — 6:257 prints «أبي عمر» for the report of the days of al-tashrīq that 12:229 gives from Ibn ʿUmar; reading taken: Ibn ʿUmar, from 12:229
+- 2026-12-24 · rewrite · S12.229.10 — Ibn ʿAbbās's report on the Prophet's ﷺ exertion for the Hereafter has an unclear subject; reading taken: left out

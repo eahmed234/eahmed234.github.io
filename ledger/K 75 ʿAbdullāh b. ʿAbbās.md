@@ -2,7 +2,7 @@
 
 - pages read: K 75, 76, 143, 3756, 4294, 4970, 6299, 6300, 6830; M 504, 2477 — each report as printed.
 - taḥqīq: none entered (the notes under M 504 are word-glosses).
-- feeds: ʿAbdullāh b. ʿAbbās
+- feeds: ʿAbdullāh b. ʿAbbās, Sūrat al-Naṣr
 - skipped: isnāds; the chapter headings and verses printed after a report; in K 6830 everything but what Ibn ʿAbbās tells of himself (the sermon and the Saqīfah are in K 6830 Saqīfat Banī Sāʿidah, whose entries K6830.01 and K6830.03 also hold his teaching at Minā and the return to Madīnah); in K 4970 the gloss on Sūrat al-Masad.
 - unsettled: none.
 
