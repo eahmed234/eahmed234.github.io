@@ -31,11 +31,11 @@ Muḥammad b. ʿAbdullāh ﷺ was the Messenger of Allāh. Revelation came to hi
 
 He was Muḥammad b. ʿAbdullāh b. [[ʿAbd al-Muṭṭalib]] b. [[Hāshim b. ʿAbd Manāf|Hāshim]] b. [[ʿAbd Manāf b. Quṣayy|ʿAbd Manāf]] b. [[Quṣayy b. Kilāb|Quṣayy]] b. [[Kilāb b. Murrah|Kilāb]] b. [[Murrah b. Kaʿb|Murrah]] b. [[Kaʿb b. Luʾayy|Kaʿb]] b. [[Luʾayy b. Ghālib|Luʾayy]] b. [[Ghālib b. Fihr|Ghālib]] b. [[Fihr b. Mālik|Fihr]] b. [[Mālik b. al-Naḍr|Mālik]] b. [[al-Naḍr b. Kinānah|al-Naḍr]] b. [[Kinānah b. Khuzaymah|Kinānah]] b. [[Khuzaymah b. Mudrikah|Khuzaymah]] b. [[Mudrikah b. Ilyās|Mudrikah]] b. [[Ilyās b. Muḍar|Ilyās]] b. [[Muḍar b. Nizār|Muḍar]] b. [[Nizār b. Maʿadd|Nizār]] b. [[Maʿadd b. ʿAdnān|Maʿadd]] b. [[ʿAdnān]].[^bukh3850] His mother was [[Āminah bint Wahb]] b. ʿAbd Manāf b. Zuhrah b. Kilāb, of [[Banū Zuhrah]].[^s1.239] There is no dispute that ʿAdnān was a descendant of Ismāʿīl b. Ibrāhīm; the number of forefathers between them is disputed.[^s1.239]
 
-His father, [[ʿAbdullāh b. ʿAbd al-Muṭṭalib]], died either while Āminah was still carrying him or after the birth, while he was in the cradle.[^s1.331]
+His father, [[ʿAbdullāh b. ʿAbd al-Muṭṭalib]], died while Āminah was still carrying him, according to most and on the view judged sound; it is also said that he died after the birth, while his son was in the cradle.[^s1.331]
 
 ## Birth and childhood
 
-He was born in Makkah on a Monday, in Rabīʿ al-Awwal according to the majority.[^s1.333][^s1.334] On the sound view, held by most scholars, it was [[ʿĀm al-Fīl|the Year of the Elephant]].[^s1.214] The signs reported of the birth are told in [[Mawlid al-Nabī]].
+He was born in Makkah; this is the sound view and that of the majority.[^s1.338] The birth was on a Monday, in Rabīʿ al-Awwal according to the majority.[^s1.333][^s1.334] On the sound view, held by most scholars, it was [[ʿĀm al-Fīl|the Year of the Elephant]].[^s1.214] The signs reported of the birth are told in [[Mawlid al-Nabī]].
 
 His mother nursed him for seven days. Thuwaybah, a freedwoman of [[Abū Lahab]], then nursed him for some days until [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] arrived; Thuwaybah had nursed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] before him.[^s1.375] While he was a small child in Ḥalīmah's care among [[Banū Saʿd]], Jibrīl ﵊ opened his chest, removed a clot that he called Shayṭān's portion, and washed the heart ([[Shaqq al-Ṣadr]]). Ḥalīmah then took him back to his mother.[^s1.388][^musl161][^s1.390]
 
@@ -49,7 +49,7 @@ At twenty-five he took the goods of [[Khadījah bint Khuwaylid]] ﵂ to al-Shām
 
 ## The mission in Makkah
 
-Revelation began with the righteous dream in sleep. Then seclusion was made beloved to him, and while he was in the cave of [[Ḥirāʾ]] the angel came to him and said, "Recite." After a pause in the revelation, "O you wrapped in your cloak" was sent down upon him.[^bukh3][^bukh4924] The first coming was on a Monday; its month is disputed ([[Mabʿath al-Nabī]]).[^s2.225]
+Revelation began with the righteous dream in sleep. Then seclusion was made beloved to him, and while he was in the cave of [[Ḥirāʾ]] the angel came to him and said, "Recite." After a pause in the revelation, "O you wrapped in your cloak" was sent down upon him.[^bukh3][^musl161] The first coming was on a Monday; its month is disputed ([[Mabʿath al-Nabī]]).[^s2.225]
 
 He at first called people to Islam in secret, for three years or, by another report, four, until he was commanded to proclaim it ([[al-Daʿwah al-Sirriyyah wal-Jahriyyah]]).[^s2.322] When "warn your closest kin" (Qurʾān 26:214) was sent down, he climbed [[al-Ṣafā]] and warned Quraysh of a severe punishment, and his uncle Abū Lahab cursed him for it.[^bukh4971] His people did not break with him until he found fault with their gods; they then pressed Abū Ṭālib to give him up and tormented the Muslims in their clans.[^s2.326][^s2.357]
 
@@ -57,7 +57,7 @@ In Rajab of the fifth year of the mission Muslims emigrated to [[Abyssinia|al-�
 
 Abū Ṭālib and then, on the well-known view, Khadījah died in one year, three years before the emigration ([[ʿĀm al-Ḥuzn]]). Quraysh now harmed him as they had not hoped to in his uncle's lifetime.[^s2.428][^s2.435] He went to [[al-Ṭāʾif]] seeking help and protection from [[Banū Thaqīf|Thaqīf]]; their chiefs rejected him and set their fools and slaves on him. He returned to Makkah under the protection of [[al-Muṭʿim b. ʿAdī]] ([[Riḥlat al-Ṭāʾif]]).[^s2.438][^s2.439][^s2.440]
 
-Before the emigration he was carried by night from [[al-Masjid al-Ḥarām]] to [[Bayt al-Maqdis]] and raised through the heavens ([[al-Isrāʾ wal-Miʿrāj]]). On that night the five prayers were made obligatory.[^s3.10][^s3.64][^s3.92] Twelve men of the [[al-Anṣār|Anṣār]] pledged themselves to him at al-ʿAqabah, and [[Muṣʿab b. ʿUmayr]] ﵁ was sent to teach Islam in Madīnah ([[Bayʿat al-ʿAqabah al-Ūlā]]).[^s3.194][^s3.197] At a later pilgrimage season some seventy of them pledged to protect him as they protected themselves, their wives and their sons, and twelve leaders were appointed over them ([[Bayʿat al-ʿAqabah al-Thāniyah]]).[^s3.201][^s3.203][^s3.204]
+Before the emigration he was carried by night from [[al-Masjid al-Ḥarām]] to [[Bayt al-Maqdis]] and raised through the heavens ([[al-Isrāʾ wal-Miʿrāj]]). On that night the five prayers were made obligatory.[^s3.10][^s3.64][^s3.67][^s3.92] Twelve men of the [[al-Anṣār|Anṣār]] pledged themselves to him at al-ʿAqabah, and [[Muṣʿab b. ʿUmayr]] ﵁ was sent to teach Islam in Madīnah ([[Bayʿat al-ʿAqabah al-Ūlā]]).[^s3.194][^s3.197] At a later pilgrimage season some seventy of them pledged to protect him as they protected themselves, their wives and their sons, and twelve leaders were appointed over them ([[Bayʿat al-ʿAqabah al-Thāniyah]]).[^s3.201][^s3.203][^s3.204]
 
 ## The Hijrah
 
@@ -65,7 +65,7 @@ He told [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ of his departure and ordered him 
 
 ## Madīnah
 
-His mosque was built on a ground for drying dates that belonged to two orphans, and he worked on the building with his own hands; two houses were built for two of his wives ([[Bināʾ al-Masjid al-Nabawī]]).[^s3.335][^s3.336][^s3.338] He paired the [[al-Muhājirūn|Muhājirūn]] and the Anṣār as brothers ([[al-Muʾākhāh]]),[^s3.363] and wrote a document between them in which he also made a covenant with the Jews ([[Dustūr al-Madīnah]]).[^s3.382] The qiblah was turned from Bayt al-Maqdis to the Kaʿbah ([[Taḥwīl al-Qiblah]]). Most hold that this happened while he was leading the Ẓuhr prayer, in a mosque among [[Banū Salimah]]; a report from al-Barāʾ in the *Ṣaḥīḥ* names the ʿAṣr prayer, and the two are reconciled by taking Ẓuhr as the first such prayer among Banū Salimah and ʿAṣr as the first in his own mosque.[^s3.370][^s3.373]
+His mosque was built on a ground for drying dates that belonged to two orphans, and he worked on the building with his own hands; two houses were built for two of his wives ([[Bināʾ al-Masjid al-Nabawī]]).[^s3.335][^s3.336][^s3.338] He paired the [[al-Muhājirūn|Muhājirūn]] and the Anṣār as brothers ([[al-Muʾākhāh]]),[^s3.363] and wrote a document between them in which he also made a covenant with the Jews ([[Dustūr al-Madīnah]]).[^s3.382] The qiblah was turned from Bayt al-Maqdis to the Kaʿbah ([[Taḥwīl al-Qiblah]]). Most hold that this happened in the Ẓuhr prayer, while a report from al-Barāʾ in the *Ṣaḥīḥ* names the ʿAṣr prayer. The two are reconciled by taking Ẓuhr, which he was leading in a mosque among [[Banū Salimah]], as the first such prayer there, and ʿAṣr as the first in his own mosque.[^s3.370][^s3.373]
 
 ## Campaigns
 
@@ -77,9 +77,9 @@ The first campaign he fought in person was [[Ghazwat al-Abwāʾ]], in Ṣafar of
 
 ### Uḥud and al-Khandaq
 
-[[Ghazwat Uḥud|Uḥud]] was fought in Shawwāl of the year 3.[^s4.242] Only twelve men remained with the Prophet ﷺ, and seventy of the Muslims were struck down.[^bukh3039] The next day he led those who had fought there in pursuit of Quraysh to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]].[^s4.308] The Muslims later suffered the losses of [[Sariyyat al-Rajīʿ|al-Rajīʿ]] and [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^s6.39][^s6.57] [[Banū al-Naḍīr]] were besieged and left Madīnah ([[Ghazwat Banī al-Naḍīr]]).[^s4.323][^s4.324]
+[[Ghazwat Uḥud|Uḥud]] was fought in Shawwāl of the year 3.[^s4.242] Only twelve men remained with the Prophet ﷺ, and seventy of the Muslims were struck down.[^bukh3039] The next day he led those who had fought there in pursuit of Quraysh to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]].[^s4.308] The Muslims later suffered the losses of [[Sariyyat al-Rajīʿ|al-Rajīʿ]] and [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^s6.40][^s6.41][^s6.57] [[Banū al-Naḍīr]] were besieged and left Madīnah ([[Ghazwat Banī al-Naḍīr]]).[^s4.323][^s4.324]
 
-In the expedition of [[Ghazwat al-Khandaq|al-Khandaq]], also called that of the Confederates, Quraysh, [[Banū Sulaym|Sulaym]], Asad and [[Ghaṭafān]] came to the Trench ten thousand strong.[^s4.363][^s4.364] When the Confederates had been driven away, he said, "Now we campaign against them and they do not campaign against us."[^bukh4110] He marched against Banū al-Muṣṭaliq in Shaʿbān of 5 or 6 ([[Ghazwat Banī al-Muṣṭaliq]]).[^s4.344][^s4.355]
+In the expedition of [[Ghazwat al-Khandaq|al-Khandaq]], also called that of the Confederates, Quraysh, [[Banū Sulaym|Sulaym]], Asad and [[Ghaṭafān]] came to the Trench ten thousand strong.[^s4.363][^s4.364] When the Confederates had been driven away, he said, "Now we campaign against them and they do not campaign against us."[^bukh4110] On his return from the Trench, Jibrīl ﵊ told him to go out against [[Banū Qurayẓah]]. They surrendered, and he referred the judgement on them to [[Saʿd b. Muʿādh]] ﵁, who ruled that their fighting men be killed, their women and children taken captive and their property divided.[^bukh4121][^bukh4122] The Prophet ﷺ marched against Banū al-Muṣṭaliq in Shaʿbān of 5 or 6 ([[Ghazwat Banī al-Muṣṭaliq]]).[^s4.344][^s4.355]
 
 ### From al-Ḥudaybiyah to Muʾtah
 
@@ -89,15 +89,15 @@ He then sent letters calling kings to Islam ([[Kutub al-Nabī ﷺ ilā al-Mulūk
 
 ### The Conquest, Ḥunayn and Tabūk
 
-Makkah was conquered in Ramaḍān of the year 8 ([[Fatḥ Makkah]]).[^s5.200] He entered the city wearing a helmet,[^s5.224] and struck the three hundred and sixty idols around the House with a stick, saying, "Truth has come and falsehood has vanished."[^bukh4287]
+At al-Ḥudaybiyah, [[Banū Khuzāʿah|Khuzāʿah]] had entered the Prophet's ﷺ pact. Quraysh later helped Banū Bakr against them with arms, horses and men, and so broke the covenant between themselves and him.[^s5.200][^s5.201] Makkah was conquered in Ramaḍān of the year 8 ([[Fatḥ Makkah]]).[^s5.200] He entered the city wearing a helmet,[^s5.224] and struck the three hundred and sixty idols around the House with a stick, saying, "Truth has come and falsehood has vanished."[^bukh4287]
 
-In Shawwāl he fought [[Banū Hawāzin|Hawāzin]] at [[Ghazwat Ḥunayn|Ḥunayn]]. The Muslims were routed at first; he stood firm, and the enemy were then routed.[^s5.318][^s5.332][^s5.341] He besieged [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] without taking it,[^s5.382][^s5.385] then divided the spoils of [[Ḥunayn]] at [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|al-Jiʿrānah]] and made an ʿumrah from there.[^s5.389][^s5.406]
+In Shawwāl he fought [[Banū Hawāzin|Hawāzin]] at [[Ghazwat Ḥunayn|Ḥunayn]]. The Muslims were routed at first; he stood firm, and the enemy were then routed.[^s5.318][^s5.332][^s5.341] He besieged [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] without taking it,[^s5.382][^s5.385][^s5.388] then divided the spoils of [[Ḥunayn]] at [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|al-Jiʿrānah]] and made an ʿumrah from there.[^s5.389][^s5.395][^s5.406]
 
-His last expedition was to [[Ghazwat Tabūk|Tabūk]], in intense heat. He set out in Rajab of the year 9 and came back in Ramaḍān.[^s5.442][^s5.470]
+His last expedition was to [[Ghazwat Tabūk|Tabūk]], in intense heat. He set out in Rajab of the year 9 and came back in Ramaḍān.[^s5.434][^s5.442][^s5.470]
 
 ## Delegations and the Farewell Pilgrimage
 
-The year 9 is called the [[ʿĀm al-Wufūd|Year of Delegations]], when delegations of the Arabs came to him from every direction. Their coming followed the Conquest, [[Ghazwat Tabūk|Tabūk]] and the acceptance of Islam by Thaqīf.[^s6.254] That year he appointed Abū Bakr to lead the pilgrimage and sent ʿAlī after him to announce [[Sūrat al-Tawbah|Sūrat Barāʾah]] ([[Ḥajjat Abī Bakr al-Ṣiddīq]]).[^bukh1622][^bukh369]
+The year 9 is called the [[ʿĀm al-Wufūd|Year of Delegations]], when delegations of the Arabs came to him from every direction. Their coming followed the Conquest, [[Ghazwat Tabūk|Tabūk]] and the acceptance of Islam by Thaqīf.[^s6.254] That year he appointed Abū Bakr to lead the pilgrimage and sent ʿAlī after him to announce [[Sūrat al-Tawbah|Sūrat Barāʾah]] ([[Ḥajjat Abī Bakr al-Ṣiddīq]]).[^s12.74][^bukh1622][^bukh369]
 
 In the year 10 he performed the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], his only ḥajj after the Hijrah, with a great multitude following him.[^musl1218][^musl1211b]
 
@@ -127,7 +127,7 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 
 **Day and hour of death.** There is no disagreement that he died on a Monday in Rabīʿ al-Awwal. Most put it on the twelfth; Ibn ʿUqbah, al-Layth and al-Khwārazmī on the first of the month; and Abū Mikhnaf and al-Kalbī on the second, which [[al-Suhaylī]] preferred, finding the twelfth irreconcilable with the standing at [[ʿArafāt|ʿArafah]] having been on a Friday in the Farewell Pilgrimage. [[Ibn Kathīr]] answered that the twelfth can be upheld only if the new moon of Dhū al-Ḥijjah was sighted in Madīnah a night later than in Makkah. Ibn ʿUqbah places the death when the sun had passed its zenith, while most are said to place it in the late forenoon.[^s12.305][^s12.306]
 
-**Campaigns.** al-Khandaq is placed in Shawwāl by [[Ibn Isḥāq]] and in Dhū al-Qaʿdah by [[al-Wāqidī]] and [[Ibn Saʿd]]. The majority date it to the year 5; [[Mūsā b. ʿUqbah]], from al-Zuhrī, and Mālik put it in the year 4.[^s4.396] The year of Khaybar and the manner of its conquest are also disputed.[^s5.115]
+**Campaigns.** al-Khandaq is placed in Shawwāl by [[Ibn Isḥāq]] and in Dhū al-Qaʿdah by [[al-Wāqidī]] and [[Ibn Saʿd]]. The majority date it to the year 5; [[Mūsā b. ʿUqbah]], from al-Zuhrī, and Mālik put it in the year 4.[^s4.396] Khaybar is placed in the year 6 by Mālik and in the year 7 by the majority, and it is disputed whether it was taken by force or on terms.[^s5.153][^s5.154]
 
 ## References
 
@@ -151,11 +151,23 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^bukh3906]: *Ṣaḥīḥ al-Bukhārī*, no. 3906.
 [^bukh3986]: *Ṣaḥīḥ al-Bukhārī*, no. 3986.
 [^bukh4110]: *Ṣaḥīḥ al-Bukhārī*, no. 4110.
+[^bukh4121]: *Ṣaḥīḥ al-Bukhārī*, no. 4121.
+[^bukh4122]: *Ṣaḥīḥ al-Bukhārī*, no. 4122.
 [^bukh4251]: *Ṣaḥīḥ al-Bukhārī*, no. 4251.
+[^s1.338]: *Subul al-Hudā*, 1:338.
+[^s3.67]: *Subul al-Hudā*, 3:67.
+[^s5.153]: *Subul al-Hudā*, 5:153.
+[^s5.154]: *Subul al-Hudā*, 5:154.
+[^s5.201]: *Subul al-Hudā*, 5:201.
+[^s5.388]: *Subul al-Hudā*, 5:388.
+[^s5.395]: *Subul al-Hudā*, 5:395.
+[^s5.434]: *Subul al-Hudā*, 5:434.
+[^s6.40]: *Subul al-Hudā*, 6:40.
+[^s6.41]: *Subul al-Hudā*, 6:41.
+[^s12.74]: *Subul al-Hudā*, 12:74.
 [^bukh4262]: *Ṣaḥīḥ al-Bukhārī*, no. 4262.
 [^bukh4287]: *Ṣaḥīḥ al-Bukhārī*, no. 4287.
 [^bukh4450]: *Ṣaḥīḥ al-Bukhārī*, no. 4450.
-[^bukh4924]: *Ṣaḥīḥ al-Bukhārī*, no. 4924.
 [^bukh4971]: *Ṣaḥīḥ al-Bukhārī*, no. 4971.
 [^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
 [^musl746]: *Ṣaḥīḥ Muslim*, no. 746.
@@ -257,7 +269,6 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^s6.11]: *Subul al-Hudā*, 6:11.
 [^s6.13]: *Subul al-Hudā*, 6:13.
 [^s6.16]: *Subul al-Hudā*, 6:16.
-[^s6.39]: *Subul al-Hudā*, 6:39.
 [^s6.57]: *Subul al-Hudā*, 6:57.
 [^s6.144]: *Subul al-Hudā*, 6:144, from al-Wāqidī.
 [^s6.248]: *Subul al-Hudā*, 6:248.

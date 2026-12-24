@@ -1,7 +1,7 @@
 # Ledger — Ṣaḥīḥayn: the Prophet's ﷺ arrival in Madīnah, the end of al-Khandaq, his appearance and character (coverage pass)
 
 - source: *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
-- pages read: K 3548, 3549, 3560, 3906, 4110, 4450; M 746, 2328, 2337, 2340 (the reports named, whole)
+- pages read: K 3548, 3549, 3560, 3906, 4110, 4121, 4122, 4450; M 746, 2328, 2337, 2340 (the reports named, whole)
 - taḥqīq: none entered
 - feeds: Muḥammad b. ʻAbdullah
 - skipped: isnāds; in K 3906 the story of Surāqah (ledgered elsewhere) and the verse; in M 746 what concerns night prayer and witr
@@ -28,6 +28,18 @@ Sulaymān b. Ṣurad heard the Prophet ﷺ say, when the Confederates had been d
 ### K4450.01 · matn · via
 > فمات في اليوم الذي كان يدور علي فيه في بيتي، فقبضه الله وإن رأسه لبين نحري وسحري
 ʿĀʾishah: he died on the day on which it was her turn, in her house; Allāh took him while his head was between her throat and her chest.
+
+### K4121.01 · matn · via
+> نزل أهل قريظة على حكم سعد بن معاذ
+Abū Saʿīd al-Khudrī: the people of Qurayẓah surrendered to the judgement of Saʿd b. Muʿādh.
+
+### K4122.02 · matn · plain
+> فلما رجع رسول الله صلى الله عليه وآله وسلم من الخندق وضع السلاح واغتسل، فأتاه جبريل عليه السلام
+ʿĀʾishah: when the Messenger of Allāh ﷺ returned from al-Khandaq, laid down arms and washed, Jibrīl ﵇ came to him (and told him to go out, pointing to Banū Qurayẓah).
+
+### K4122.03 · matn · plain
+> فنزلوا على حكمه، فرد الحكم إلى سعد، قال: فإني أحكم فيهم: أن تقتل المقاتلة، وأن تسبى النساء والذرية، وأن تقسم أموالهم
+They surrendered to his judgement, and he referred the judgement to Saʿd, who ruled that the fighting men be killed, the women and offspring taken captive and their property divided.
 
 ### K3549.01 · matn · via
 > كان رسول الله صلى الله عليه وآله وسلم أحسن الناس وجها وأحسنه خلقا ليس بالطويل البائن ولا بالقصير
