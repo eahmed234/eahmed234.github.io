@@ -2073,6 +2073,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Waḥshī b. Ḥarb
 - 2026-12-24 · ledger · I6.470.11 — the print names a transmitter «عبد الله بن عدي بن الخيار», while al-Bukhārī no. 4072 has «عبيد الله»; reading taken: kept as printed, «ʿAbdullāh»
+- 2026-12-24 · verify · S4.217.15 — the point of «فقالت له قريش: أتحبه وهو قاتل حمزة؟!» is unclear; reading taken: the remark is left out of the note
 
 ## Abū Rāfiʿ
 
