@@ -2244,3 +2244,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I6.486.06 — the force of «إن كدتم تتخذون الوليد حنانا» is not explained; reading taken: quoted in Arabic, untranslated
 - 2026-12-24 · rewrite · I1.425.09 — verses speak of Makhzūm seeking from Khuzāʿah the blood (and blood money) of al-Walīd b. al-Walīd b. al-Mughīrah, which does not fit the accounts of his death in his own entry; reading taken: left out of the note
 - 2026-12-24 · rewrite · M675 — the prayer was left off and it was said «وما تراهم قد قدموا», which the editor's gloss explains as "they have died"; reading taken: the report's words, "Do you not see that they have arrived?", without the gloss
+
+## ʿUmayr b. al-Ḥumām
+
+- 2026-12-24 · ledger · I4.594.03 — the page does not show whether «فكان أول قتيل» is still Ibn Isḥāq's or Ibn Ḥajar's; reading taken: stated with no speaker named
+- 2026-12-24 · ledger · I4.594.07 — «قتل عمير بن الحمام خالد بن الأعلم» is unvowelled and either name could be the killer; reading taken: Khālid b. al-Aʿlam killed ʿUmayr, whom the entry reports killed at Badr
