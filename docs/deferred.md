@@ -1920,3 +1920,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Khunays b. Ḥudhāfah
 - 2026-12-23 · rewrite · S2.309 — the nasab is also printed «ابن عدي بن سعيد بن سهم» (as in the Sīrah), with al-Khushanī correcting Ibn Isḥāq's Saʿīd to Saʿd; reading taken: the *al-Iṣābah* nasab (with Saʿd), the variant not mentioned
+
+## Sahl b. Ḥunayf
+- 2026-12-23 · ledger · I3.165.04 — *al-Iṣābah* prints «روى له ابناه» where «روى عنه» is expected; reading taken: his two sons and the others named narrated from him
+- 2026-12-23 · ledger · I3.166.05 — the speaker of «نبلوا سهلا فإنه سهل» is not named («فيقول»); reading taken: no speaker named
