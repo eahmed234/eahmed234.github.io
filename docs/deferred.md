@@ -2596,3 +2596,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.280.09 — «وقيس. وهو قريش»: the pronoun follows the name of the son Qays, but the argument that follows (and 1:283) is about Fihr; reading taken: Fihr
 - 2026-12-24 · ledger · S1.280.03 — «وكان رئيس أهل مكة» after the mother's nasab: who was head of the people of Makkah is not clear; reading taken: no one is named for it
 - 2026-12-24 · ledger · S1.280.04, S1.283.14 — the two lists of sons differ («ريص»/«ريث», «محارب»/«محارث», Qays only in the first); reading taken: both lists recorded as printed
+- 2026-12-24 · ledger · S1.280.21 — «وأمه ليلى بنت الحارث» closes the section on Ghālib just after a clause about his son Taym al-Adram: whose mother is meant is not clear; reading taken: she is not named as Fihr's wife
