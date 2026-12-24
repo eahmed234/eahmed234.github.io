@@ -64,7 +64,7 @@ The verse on the recompense of those who make war on Allāh and His Messenger an
 
 ## The stoning of a Jew (5:41–47)
 
-A Jew whose face had been blackened and who had been flogged was taken past the Prophet ﷺ. Adjured by Allāh, one of their scholars admitted that the penalty for adultery in the Torah was stoning, but said that it had become frequent among their nobles, and that they had put blackening and flogging in its place. The Prophet ﷺ had the man stoned, and Allāh sent down "O Messenger, let not those who hasten into unbelief grieve you" and the verses after it. The verses on those who do not judge by what Allāh has sent down (5:44, 45 and 47) are said in the same report to concern the unbelievers.[^musl1700]
+A Jew whose face had been blackened and who had been flogged was taken past the Prophet ﷺ. Adjured by Allāh, one of their scholars admitted that the penalty for adultery in the Torah was stoning, but said that adultery had become frequent among their nobles, and that they had put blackening and flogging in place of stoning. The Prophet ﷺ had the man stoned, and Allāh sent down "O Messenger, let not those who hasten into unbelief grieve you" and the verses after it. The verses on those who do not judge by what Allāh has sent down (5:44, 45 and 47) are said in the same report to concern the unbelievers.[^musl1700]
 
 ## Allies (5:51–56)
 
@@ -82,7 +82,7 @@ Al-Zuhrī said of certain verses that he had always heard from their scholars th
 
 ## Oaths and lawful things (5:87–89)
 
-[[ʿAbdullāh b. Masʿūd]] ﵁ related that on campaigns without their wives the Companions asked whether they should castrate themselves. The Prophet ﷺ forbade it and then allowed them to marry a woman for a garment, and the verse "O you who believe, do not forbid the good things that Allāh has made lawful to you" was then recited.[^bukh4615] In another report the marriage is for a term, and it is ʿAbdullāh ﵁ who recites the verse.[^musl1404]
+[[ʿAbdullāh b. Masʿūd]] ﵁ related that on campaigns without their wives the Companions asked whether they should castrate themselves. The Prophet ﷺ forbade it and then allowed them to marry a woman for a garment, and the verse "O you who believe, do not forbid the good things that Allāh has made lawful to you" was then recited.[^bukh4615] In another report the marriage is for a term, and it is ʿAbdullāh ﵁ who recites the verse.[^musl1404] The Prophet ﷺ later declared that he had permitted temporary marriage with women, and that Allāh had forbidden it until the Day of Resurrection.[^musl1406]
 
 ʿĀʾishah ﵂ said that the verse on unintended oaths came down about a man's saying "No, by Allāh" and "Yes, by Allāh".[^bukh4613] Her father never broke an oath until Allāh sent down its expiation.[^bukh4614]
 
@@ -129,6 +129,7 @@ A man of [[Banū Sahm]] travelled with Tamīm al-Dārī and ʿAdī b. Baddāʾ a
 [^bukh7268]: *Ṣaḥīḥ al-Bukhārī*, no. 7268.
 [^musl272]: *Ṣaḥīḥ Muslim*, no. 272.
 [^musl1404]: *Ṣaḥīḥ Muslim*, no. 1404.
+[^musl1406]: *Ṣaḥīḥ Muslim*, no. 1406.
 [^musl1700]: *Ṣaḥīḥ Muslim*, no. 1700.
 [^musl1748]: *Ṣaḥīḥ Muslim*, no. 1748.
 [^musl3017]: *Ṣaḥīḥ Muslim*, no. 3017.

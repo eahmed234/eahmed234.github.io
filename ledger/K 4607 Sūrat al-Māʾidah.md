@@ -1,6 +1,6 @@
 # Sūrat al-Māʾidah — Ṣaḥīḥayn reports on the occasions of its verses
 
-- pages read: K 4607–4624 (6:50–6:55), M 272 (1:227–228), M 1700 (3:1327–1328), K 2780 (4:13–14), M 1404 (2:1022), M 1748 (4:1877–1878)
+- pages read: K 4607–4624 (6:50–6:55), M 272 (1:227–228), M 1700 (3:1327–1328), K 2780 (4:13–14), M 1404 (2:1022), M 1748 (4:1877–1878), M 1406 (2:1023–1027)
 - taḥqīq: none ledgered.
 - feeds: Sūrat al-Māʾidah
 - skipped: the isnāds; the chapter headings and word glosses; K 4610 (the report does not say a verse came down about the people), K 4611 (retaliation, no coming down), K 4618's parallel wording, K 4623–4624 (the meaning of *baḥīrah* and *sāʾibah*, no occasion).
@@ -86,7 +86,11 @@ The Messenger of Allāh ﷺ rose when morning came with no water, and Allāh sen
 
 ### M1700.02 · matn · plain
 > قال: لا. ولولا أنك نشدتني بهذا لم أخبرك. نجده الرجم. ولكنه كثر في أشرافنا
-(The Prophet ﷺ adjured one of their scholars by Allāh, and) he said: "No; had you not adjured me by this I would not have told you. We find it to be stoning; but it became frequent among our nobles" (and they had put blackening and flogging in its place).
+(The Prophet ﷺ adjured one of their scholars by Allāh, and) he said: "No; had you not adjured me by this I would not have told you. We find it to be stoning; but it (adultery) became frequent among our nobles" (and they had put blackening and flogging in place of stoning).
+
+### M1406.01 · matn · plain
+> يا أيها الناس! إني قد كنت أذنت لكم في الاستمتاع من النساء. وإن الله قد حرم ذلك إلى يوم القيامة
+(Sabrah al-Juhanī: the Prophet ﷺ said:) "People, I had permitted you temporary marriage with women, and Allāh has forbidden that until the Day of Resurrection."
 
 ### M1700.03 · matn · plain
 > فأمر به فرجم. فأنزل الله عز وجل: ﴿يا أيها الرسول لا يحزنك الذين يسارعون في الكفر. إلى قوله: إن أوتيتم هذا فخذوه﴾
