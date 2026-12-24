@@ -75,7 +75,7 @@ Abū al-Ṭufayl, then a boy, saw the Prophet ﷺ dividing meat at al-Jiʿrānah
 
 Al-Shaymāʾ too came to him and said that she was his sister through nursing, giving as proof a bite he had given her on the back while she carried him. He recognised the mark, seated her on his cloak and offered her the choice of staying with him, loved and honoured, or returning to her people with provision. She chose to return.[^s1.380]
 
-As for al-Ḥārith, he came to the Prophet ﷺ at Makkah, where [[Quraysh]] asked him whether he had heard what this son of his said about people being raised after death. The Prophet ﷺ told him that he did say so, and that when that day came he would take his father by the hand. Al-Ḥārith afterwards accepted Islam and was a good Muslim, and would say that if his son took him by the hand, he would not let go of him until he had brought him into Paradise, if Allāh willed.[^s1.384][^s1.385]
+As for al-Ḥārith, he came to the Prophet ﷺ at Makkah, where [[Quraysh]] asked him whether he had heard what this son of his said about people being raised after death. The Prophet ﷺ told him that he did say so, and that when that day came he would take his father by the hand until he made him recognise what he was saying at that meeting. Al-Ḥārith afterwards accepted Islam and was a good Muslim, and would say that if his son took him by the hand and made him recognise what he had said, his son would not let him go until he had brought him into Paradise, if Allāh willed.[^s1.384][^s1.385]
 
 After the Prophet's ﷺ death, Ḥalīmah is reported to have come to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and then to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, each of whom spread his cloak for her and met her need.[^s1.383]
 
