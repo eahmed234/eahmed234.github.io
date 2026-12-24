@@ -164,7 +164,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Mudrikah b. Ilyās]] — *"Son of Ilyās b. Muḍar, in the Prophet's ﷺ lineage"*
 - [[Ilyās b. Muḍar]] — *father of Mudrikah in the Prophet's ﷺ lineage*
 - [[Muḍar b. Nizār]] — *Muḍar al-Ḥamrāʾ; died upon the religion of Ibrāhīm ﵊*
-- [[Nizār b. Maʿadd]] — *Named, on one account, for the light of prophethood at his birth*
+- [[Nizār b. Maʿadd]] — *Forefather of the Prophet ﷺ who charged his four sons about the division of his property*
 - [[Maʿadd b. ʿAdnān]] — *Survivor of Bukht Naṣr; named by the Prophet ﷺ in his own voice*
 - [[ʿAdnān]] — *The boundary of the agreed lineage; a descendant of Ismāʿīl ﵊*
 

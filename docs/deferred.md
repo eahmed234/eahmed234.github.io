@@ -2711,3 +2711,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.277.20 — Kilāb's mother is Hind (or Nuʿm) bint Surayr at 1:277, but Daʿd bint Shurayd, or Daʿd as Hind's mother, at 6:403; reading taken: both reported
 ## Nizār b. Maʿadd
 - 2026-12-24 · ledger · S1.293.01 — Maʿadd married «معانة بنت جوشن» in al-Shām, and 1:292 names Nizār's mother Muʿānah bint Jawsham (or Jawshan), but the page does not say they are one; reading taken: not identified.
+- 2026-12-24 · verify · S1.294.02 — whether «وكلهم انتقلوا إلى اليمن إلا نزارا. وقيل في عددهم غير ذلك» still belongs to ʿAbd al-Malik b. Ḥabīb or is al-Ṣāliḥī's own; reading taken: stated as fact with no speaker named.
