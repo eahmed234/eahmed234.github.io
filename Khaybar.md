@@ -9,7 +9,6 @@ tags:
   - place
   - khaybar
   - fortresses
-  - 7-ah
   - unverified
 location: "Three days from Madīnah, on the left of the pilgrim coming from al-Shām"
 key_landmarks:
@@ -28,27 +27,29 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 115–156)"
 # Khaybar (خيبر)
 *A district of forts, farms and palms three days from Madīnah*
 
-Khaybar is a district of forts, farms and many palms, three days from [[al-Madīnah al-Munawwarah|Madīnah]], on the left of the pilgrim coming from al-Shām.[^s5.151] Its people were Jews, and the Prophet ﷺ conquered it in the campaign known as [[Ghazwat Khaybar]].[^bukh2730] [^s5.151]
+Khaybar is a district of forts, farms and many palms, three days from [[al-Madīnah al-Munawwarah|Madīnah]], on the left of the pilgrim coming from al-Shām.[^s5.151] Its people were Jews, and the Prophet ﷺ conquered it in the campaign known as [[Ghazwat Khaybar]].[^bukh2730] [^s5.152]
 
 ## Name and description
 
-In the language of the Jews *al-khaybar* means the fort, and the place was also called Khayābir.[^s5.151] It is also said that it was named after the first man to settle it, Khaybar, the brother of Yathrib.[^s5.152]
+In the language of the Jews *al-khaybar* means the fort, and the place was also called Khayābir.[^s5.151] It is also said that it was named after the first man to settle it, Khaybar, the brother of Yathrib.[^s5.151] [^s5.152]
 
-The district had many forts.[^s5.152] Its parts included al-Naṭāh, al-Shiqq and al-Katībah,[^s5.141] and it was divided over two valleys, al-Surayrah and Khāṣṣ.[^s5.142] Al-Ṣahbāʾ is among the nearest parts of Khaybar,[^bukh4195] al-Rajīʿ is a valley near it,[^s5.159] and Dhū al-Raqībah is one of its mountains.[^s5.137] In al-Shiqq is a spring called al-Ḥummah, whose water divides into two channels, one taking two thirds and the other one third.[^s5.152]
+The district had many forts.[^s5.152] Its parts included al-Naṭāh, al-Shiqq and al-Katībah,[^s5.141] and it was divided over two valleys, al-Surayrah and Khāṣṣ.[^s5.142] Al-Ṣahbāʾ is among the nearest parts of Khaybar,[^bukh4195] al-Rajīʿ is a valley near it,[^s5.159] and Dhū al-Raqībah is one of its mountains.[^s5.137] In al-Shiqq is a spring called al-Ḥummah, whose water divides into two channels, one taking two thirds and the other one third; the Prophet ﷺ is said to have named it "the division of the angels". Al-Katībah is reported to have forty thousand date-palms.[^s5.152]
 
 Khaybar was known for its many dates and for its frequent fever.[^s5.152] Ibn ʿUmar said that they did not eat their fill until they conquered it.[^bukh4243] When the Muslims arrived they ate its unripe fruit, which was unwholesome, and fever laid them low.[^s5.121] [[Quraysh]] knew it as the town of the Ḥijāz in pride, strength, cultivation, men and weapons.[^s5.140]
 
 ## Before the conquest
 
-When the Prophet ﷺ expelled [[Banū al-Naḍīr]], they went to Khaybar, where there were already Jews of numbers and hardiness; this stands at the start of the events that led to [[Ghazwat al-Khandaq|al-Khandaq]].[^s4.363] In Shawwāl of the year 6 AH [[ʿAbdullāh b. Rawāḥah]] led an expedition to Usayr, or Yusayr, b. Rizām at Khaybar.[^s6.111] Another, under ʿAbdullāh b. ʿAtīk, went against Abū Rāfiʿ b. Abī al-Ḥuqayq at Khaybar, or, it is said, at a fort of his in the Ḥijāz.[^s6.102] [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak|ʿAlī's expedition to Fadak]] was sent after word came that a force there meant to reinforce the Jews of Khaybar.[^s6.97]
+When the Prophet ﷺ expelled [[Banū al-Naḍīr]], they went to Khaybar, where there were already Jews of numbers and hardiness. From there Ḥuyayy b. Akhṭab, Kinānah b. Abī al-Ḥuqayq and others went to [[Makkah al-Mukarramah|Makkah]] to call [[Quraysh]] to war on him, which led to [[Ghazwat al-Khandaq|al-Khandaq]].[^s4.363]
+
+In Shaʿbān of the year 6 AH [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak|ʿAlī's expedition to Fadak]] was sent after word came that a force of [[Banū Saʿd|Banū Saʿd b. Bakr]] there meant to reinforce the Jews of Khaybar.[^s6.97] ʿAbdullāh b. ʿAtīk led an expedition against Abū Rāfiʿ b. Abī al-Ḥuqayq at Khaybar, or, as is established in the *Ṣaḥīḥ*, at a fort of his in the land of the Ḥijāz.[^s6.102] After [[Abū Rāfiʿ]] was killed, the Jews made Usayr, or Yusayr, b. Rizām their leader, and he set about gathering [[Ghaṭafān]] and others for war on the Prophet ﷺ. In Shawwāl of the year 6 AH [[ʿAbdullāh b. Rawāḥah]] led an expedition to him at Khaybar.[^s6.111] Al-Bayhaqī placed this expedition after the conquest of Khaybar; [[al-Ṣāliḥī]] holds that it more apparently came before.[^s6.112]
 
 ## The conquest
 
-Allāh had promised Khaybar to the Prophet ﷺ while he was at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], in [[Sūrat al-Fatḥ]].[^s5.115] He reached it by night and did not attack until morning, when he heard no call to prayer. The people came out with their baskets and spades, and he said that Khaybar was ruined.[^bukh610]
+Allāh had promised Khaybar to the Prophet ﷺ while he was at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], and [[Sūrat al-Fatḥ]], revealed between Makkah and Madīnah, speaks of it in the words "and has hastened this one for you".[^s5.115] He reached it by night and did not attack until morning, when he heard no call to prayer. The people came out with their baskets and spades, and he said that Khaybar was ruined.[^bukh610]
 
-He began with al-Naṭāh, where the first fort he besieged was that of Nāʿim.[^s5.120] The fort of al-Ṣaʿb b. Muʿādh, the richest in Khaybar in food and livestock, followed.[^s5.121] The last of al-Naṭāh was Qillat al-Zubayr, on a peak, which later fell to al-Zubayr's share.[^s5.122] [^s5.123] In al-Shiqq the fort of Ubayy was attacked first, and later the fort of al-Nizāl was besieged.[^s5.123] The survivors withdrew to the forts of al-Katībah, the greatest of which was al-Qamūṣ.[^s5.124] During the campaign the Prophet ﷺ gave the banner to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, saying that Allāh would grant victory at his hands.[^bukh4210]
+He began with al-Naṭāh, where the first fort he besieged was that of Nāʿim.[^s5.120] The fort of al-Ṣaʿb b. Muʿādh, the richest in Khaybar in food and livestock, followed.[^s5.121] The last of al-Naṭāh was Qillat al-Zubayr, on a peak, which later fell to the share of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]].[^s5.122] [^s5.123] In al-Shiqq the fort of Ubayy was attacked first, and later the fort of al-Nizāl was besieged.[^s5.123] The survivors withdrew to the forts of al-Katībah, the greatest of which was al-Qamūṣ; he is reported to have besieged it for about twenty nights.[^s5.124] During the campaign the Prophet ﷺ said that he would give the banner to a man at whose hands Allāh would grant victory, and gave it to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^bukh4210]
 
-The last forts to be taken were al-Waṭīḥ and al-Salālim. After a siege of fourteen days their people asked for terms: their fighters' lives would be spared and they would leave Khaybar with their children, giving up their property, land, gold, silver and arms.[^s5.131]
+The last forts to be taken were al-Waṭīḥ and al-Salālim. After a siege of fourteen days their people asked for peace. Kinānah b. Abī al-Ḥuqayq came down and agreed with the Prophet ﷺ that their fighters' lives would be spared and that they would leave Khaybar with their children, giving up their property, land, gold, silver, horses, armour and cloth, except the garment on a person's back. The Prophet ﷺ told them that the protection of Allāh and His Messenger would be withdrawn from them if they hid anything from him.[^s5.131]
 
 ## Events and rulings at Khaybar
 
@@ -122,5 +123,6 @@ Whether Khaybar was taken by force or by treaty is also disputed. Anas said that
 [^s6.97]: *Subul al-Hudā*, 6:97.
 [^s6.102]: *Subul al-Hudā*, 6:102.
 [^s6.111]: *Subul al-Hudā*, 6:111.
+[^s6.112]: *Subul al-Hudā*, 6:112.
 [^s6.346]: *Subul al-Hudā*, 6:346.
 [^s12.303]: *Subul al-Hudā*, 12:303.
