@@ -1,5 +1,8 @@
 # Deferred points
 
+## Kaʿb b. al-Ashraf
+- 2026-12-24 · rewrite · S6.25.22 — Kaʿb is given the kunyah Abū Nāʾilah (Ibn ʿUqbah), which the chapter otherwise gives Silkān b. Salāmah; reading taken: stated as Ibn ʿUqbah's, without comment
+
 ## Banū Kalb
 - 2026-12-24 · rewrite · S2.178.41 — the lineage of Kalb b. Wabarah is printed inside a garbled sentence on Yaghūth; reading taken: the lineage is given as printed, nothing said of Yaghūth
 - 2026-12-24 · rewrite · S2.452.01 — «ولم يكن أحد من العرب أقبح ردا عليه منهم» may mean Banū Ḥanīfah alone; reading taken: nothing said of how Kalb answered
