@@ -2214,3 +2214,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Zayd b. Khārijah
 - 2026-12-24 · rewrite · I3.044.03 / B9.057.02 — the man addressed is «عبد الله بن خولة» in *al-Iṣābah* and «عبد الله بن رواحة» in *al-Bidāyah*; reading taken: both versions reported
 - 2026-12-24 · ledger · I8.80.02 — «أمهما» does not name the second child of Huzaylah in the sentence; reading taken: Ibn Saʿd cited only for Ḥabībah's being Khārijah's daughter
+- 2026-12-24 · verify · S12.435.02 — «رواية زيد» does not say which Zayd (Zayd b. Ḥārithah or Zayd b. Khārijah) Aḥmad and ʿAlī b. al-Madīnī preferred; reading taken: "the narration of Zayd", unspecified
