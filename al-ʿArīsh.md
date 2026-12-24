@@ -23,17 +23,17 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 30–53)"
 
 ## Building
 
-[[Saʿd b. Muʿādh]] ﵁ asked the Messenger of Allāh ﷺ whether they should not build him an *ʿarīsh* to stay in, and keep his mounts ready beside him, while they met the enemy. If Allāh gave them victory, that was what they wished; if it went otherwise, he could mount and join those of their people who were behind them. Some who had stayed behind, he said, loved the Prophet ﷺ no less than those present, and would not have stayed had they thought that he would meet with war. The Prophet ﷺ praised him and prayed for good for him. The shelter was then built. He was in it with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and no one else, and Saʿd stood at its door girded with his sword.[^s4.30]
+[[Saʿd b. Muʿādh]] ﵁ asked the Messenger of Allāh ﷺ whether they should not build him an *ʿarīsh* to stay in, and keep his mounts ready beside him, while they met the enemy. If Allāh gave them victory, that was what they wished; if it went otherwise, he could mount and join those of their people who were behind them. Some who had stayed behind, he said, loved the Prophet ﷺ no less than those present, and would not have stayed had they thought that he would meet with war. The Prophet ﷺ praised him and prayed for good for him. The shelter was then built. The Prophet ﷺ was in it with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and no one else, and Saʿd stood at its door girded with his sword.[^s4.30]
 
 ## During the battle
 
 On the day of Badr, after straightening the ranks of his Companions, the Messenger of Allāh ﷺ returned to the shelter. He then woke and said: "Rejoice, Abū Bakr, Allāh's help has come to you; this is Jibrīl holding the rein of his horse and leading it, with the dust on its front teeth."[^s4.35] In the shelter, with Abū Bakr alone, he implored his Lord for the victory promised him, saying: "O Allāh, if this band perishes today, You will not be worshipped on earth." Abū Bakr said: "Messenger of Allāh, enough of your imploring your Lord; Allāh will fulfil what He promised you."[^s4.36]
 
-According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the Prophet ﷺ was in a tent (*qubbah*) on the day of Badr when he said: "O Allāh, I implore You for Your covenant and Your promise; O Allāh, if You will, You will not be worshipped after this day." Abū Bakr took his hand and said: "Enough, O Messenger of Allāh, for you have pressed your Lord." He came out in armour, saying: "The host will be routed and will turn their backs. Rather, the Hour is their appointed time, and the Hour is more grievous and more bitter" (al-Qamar 54:45–46).[^bukh2915]
+On the day of Badr the Prophet ﷺ, in a tent (*qubbah*), said: "O Allāh, I implore You for Your covenant and Your promise; O Allāh, if You will, You will not be worshipped after this day." Abū Bakr took his hand and said: "Enough, O Messenger of Allāh, for you have pressed your Lord." He came out in armour, saying: "The host will be routed and will turn their backs. Rather, the Hour is their appointed time, and the Hour is more grievous and more bitter" (Qurʾān 54:45–46).[^bukh2915]
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, in an account that does not name the place, relates that the Prophet ﷺ faced the qiblah with his hands stretched out, calling on his Lord until his cloak fell from his shoulders. Abū Bakr put it back, held him from behind and told him that Allāh would fulfil His promise. Allāh then sent down the verse "When you sought help of your Lord and He answered you" ([[Sūrat al-Anfāl|al-Anfāl]] 8:9) and reinforced him with the angels.[^musl1763]
+His supplication that day is also reported with no mention of the shelter: he faced the qiblah with his hands stretched out, calling on his Lord until his cloak fell from his shoulders. Abū Bakr put it back, held him from behind and told him that Allāh would fulfil His promise. Allāh then sent down the verse "When you sought help of your Lord and He answered you" ([[Sūrat al-Anfāl|al-Anfāl]] 8:9) and reinforced him with the angels.[^musl1763]
 
-In another report, Abū Bakr told him: "By Allāh, Allāh will surely help you and brighten your face." The Messenger of Allāh ﷺ nodded off for a moment in the shelter and woke, and Allāh sent down a thousand angels, following one another, at the sides of the enemy.[^s4.37]
+In another report, when the fighting came on, he raised his hands, asking Allāh for the victory promised him, and said: "O Allāh, if they prevail over this band, *shirk* will prevail and no religion will stand for You." Abū Bakr told him: "By Allāh, Allāh will surely help you and brighten your face." The Messenger of Allāh ﷺ nodded off for a moment in the shelter and woke, and Allāh sent down a thousand angels, following one another, at the sides of the enemy.[^s4.37]
 
 He came out of the shelter in armour and urged the people to fight.[^s4.44] He and Abū Bakr, who had striven in the shelter with supplication and entreaty, then fought in person.[^s4.45]
 
@@ -48,8 +48,8 @@ When the enemy had been routed, the Messenger of Allāh ﷺ returned to the shel
 - *Subul al-Hudā war-Rashād*
 - *al-Iṣābah*
 
-[^bukh2915]: *Ṣaḥīḥ al-Bukhārī*, no. 2915.
-[^musl1763]: *Ṣaḥīḥ Muslim*, no. 1763.
+[^bukh2915]: *Ṣaḥīḥ al-Bukhārī*, no. 2915, from Ibn ʿAbbās.
+[^musl1763]: *Ṣaḥīḥ Muslim*, no. 1763, from ʿUmar.
 [^s4.30]: *Subul al-Hudā*, 4:30.
 [^s4.35]: *Subul al-Hudā*, 4:35, from Ibn Isḥāq and Ibn al-Mundhir.
 [^s4.36]: *Subul al-Hudā*, 4:36, from Ibn Isḥāq.
