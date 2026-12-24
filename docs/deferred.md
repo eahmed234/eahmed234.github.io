@@ -2104,3 +2104,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Laylā al-Māzinī
 
 - 2026-12-24 · rewrite · B10.207.01, I4.298.02, S5.439.20 — al-Bidāyah says he stayed behind from Tabūk; Ibn Ḥibbān (in al-Iṣābah) has him at Uḥud, al-Khandaq «وما بعدها»; Subul has Yāmīn give him a camel and dates without saying he went; reading taken: the exception reported as Ibn Kathīr's, Tabūk left out of `battles`
+
+## Hishām b. al-ʿĀṣ
+
+- 2026-12-24 · ledger · I6.423.13 — «وكذا قال ابن سعد، وابن أبي حاتم، وأبو زرعة» does not say what they agreed on (al-Yarmūk, or the story); reading taken: "so too said", nothing more specified
+- 2026-12-24 · ledger · I6.423.10 — the report through ʿAmr b. Shuʿayb from his grandfather does not name the narrator or "my brother"; reading taken: neither is named
+- 2026-12-24 · ledger · I6.424.07 — whether al-Umawī of no. 8986 م is this man (ʿAdī b. Kaʿb's entry has "al-Sahmī" in a like story) is not settled; reading taken: both statements recorded, no identification
+- 2026-12-24 · rewrite · I6.423.08–10 — the Qurʾān-dispute report does not say which of its narrator or "my brother" is Hishām; reading taken: the report is left out of the note
