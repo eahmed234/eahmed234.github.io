@@ -3,37 +3,88 @@ title: al-Rawḥāʾ
 arabic: الروحاء
 aliases:
   - al-Rawha
-  - Wādī al-Rawḥāʾ
+  - al-Rawhaa
 type: place
 tags:
   - place
-  - waystation
-  - hijaz
   - badr
   - unverified
-location_coords: "Valley roughly 73 km southwest of Madīnah on the primary caravan road toward Makkah and Badr"
-primary_event: "[[Ghazwat Badr al-Kubrā]] & [[Ghazwat Ḥamrāʾ al-Asad]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 211–212; vol. 4, pp. 25, 136, 309–310)"
+location: "A village between Makkah and Madīnah, thirty-six miles from Madīnah"
+primary_events:
+  - "[[Ghazwat Badr al-Kubrā]]"
+  - "[[Ghazwat Ḥamrāʾ al-Asad]]"
+  - "[[Ḥajjat al-Wadāʿ]]"
+key_landmarks:
+  - "The well of al-Rawḥāʾ (Sajsaj)"
+  - "The mosque at Sharaf al-Rawḥāʾ"
+primary_source: "[[Subul al-Hudā war-Rashād]] (4:24–25, 4:64, 4:136, 4:310–311)"
 ---
 
 # al-Rawḥāʾ (الروحاء)
-*The Blessed Waystation of the Prophets and Pivot of Strategic Deterrence*
+*A village on the road between Makkah and Madīnah*
 
-## 1. Topography & Sacred Antiquity
-*Wādī al-Rawḥāʾ* is an expansive valley and famous historical oasis located approximately forty to forty-five miles (around seventy-three kilometers) southwest of Madīnah, serving as the crucial junction where the road from Madīnah branches toward Badr, Yanbuʿ, and Makkah (*Subul al-Hudā*, 1:211).
+**Al-Rawḥāʾ** is a populous village two nights' journey from [[al-Madīnah al-Munawwarah|Madīnah]],[^s4.136] thirty-six miles from it.[^musl388] The road through it, Fajj al-Rawḥāʾ, lies between [[Makkah al-Mukarramah|Makkah]] and Madīnah; it was the way the Prophet ﷺ took to Badr, and to Makkah in the years of the Conquest and of the Farewell Pilgrimage.[^musl1252b] Its well was called Sajsaj.[^s4.25]
 
-The valley holds distinguished spiritual renown in Prophetic tradition as the sacred pathway traversed by past messengers. The Prophet ﷺ related:
-> «لَقَدْ مَرَّ بِفَجِّ الرَّوْحَاءِ سَبْعُونَ نَبِيًّا حُفَاةً عَلَيْهِمُ الْعَبَاءُ، يَؤُمُّونَ بَيْتَ اللَّهِ الْعَتِيقَ!»
-> *"Seventy Prophets have surely traversed the pass of al-Rawḥāʾ, barefoot, clad in woolen cloaks, directing themselves toward the Ancient House of Allāh!"* (*Subul al-Hudā*, 1:211–212).
+## Merits and prayer places
+The Prophet ﷺ swore by Him in whose hand was his soul that the son of Maryam would raise the *talbiyah* on the road of al-Rawḥāʾ, as a pilgrim or performing *ʿumrah*, or joining the two.[^musl1252] In another report, the Hour will not come until ʿĪsā b. Maryam passes through the bed of al-Rawḥāʾ in this way.[^s1.213]
 
-The Prophet ﷺ drank from its well (*Biʾr al-Rawḥāʾ*) and prayed at its prayer stations during multiple journeys.
+Prophets of the past are also reported to have passed it. Mūsā crossed al-Rawḥāʾ on pilgrimage, riding a red camel and wearing two short white cloaks.[^s1.211] Seventy prophets passed by it as pilgrims, dressed in wool, their camels reined with palm fibre.[^s1.211]
 
-## 2. Strategic Role in the Campaigns
-- **En Route to [[Ghazwat Badr al-Kubrā]] (2 AH)**: The Muslim army halted at al-Rawḥāʾ on their outward march from Madīnah, praying there and dispatching advance scouts (Basbas b. ʿAmr and ʿAdī b. Abī al-Zaghbāʾ) forward to gather intelligence at Badr (*Subul al-Hudā*, 4:25).
-- **Return from Badr & Execution of the Antagonists**: Upon returning victorious from Badr with the prisoners of war, the army encamped at al-Rawḥāʾ. Here, delegations of Muslims from Madīnah met the Prophet ﷺ to congratulate him on the victory, and it was at al-Rawḥāʾ that the criminal instigator al-Naḍr b. al-Ḥārith was executed (*Subul al-Hudā*, 4:136).
-- **The Deterrence of [[Ghazwat Ḥamrāʾ al-Asad]] (3 AH)**: Following the crisis of Uḥud, the victorious polytheist army under **[[Abū Sufyān b. Ḥarb]]** encamped at al-Rawḥāʾ, debating whether to wheel around and launch an assault to annihilate Madīnah (*Subul al-Hudā*, 4:309). It was at al-Rawḥāʾ that the allied chieftain **[[Maʿbad b. Abī Maʿbad al-Khuzāʿī]]** met Abū Sufyān, terrifically exaggerating the size and fury of the pursuing Muslim army, which induced panic in the Makkans and forced their hasty retreat back to Makkah (*Subul al-Hudā*, 4:309–310).
+The Prophet ﷺ said that when Satan hears the call to prayer, he goes off until he is at al-Rawḥāʾ.[^musl388]
 
-## 3. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 211–212 (*Faḍl Fajj al-Rawḥāʾ*).
-2. *Subul al-Hudā*, vol. 4, p. 25 (*Masīr Badr*); vol. 4, p. 136 (*al-Rujūʿ min Badr*).
-3. *Subul al-Hudā*, vol. 4, pp. 309–310 (*Ghazwat Ḥamrāʾ al-Asad: Mawqif Maʿbad bi-al-Rawḥāʾ*).
+[[ʿAbdullāh b. ʿUmar]] reported that the Prophet ﷺ prayed where the small mosque stood, short of the mosque at Sharaf al-Rawḥāʾ. The small mosque was on the right edge of the road to Makkah, about a stone's throw from the larger one.[^bukh485] Sālim b. ʿAbdullāh sought out the places on the road where his father had prayed, having seen the Prophet ﷺ pray in them. Sālim and Nāfiʿ agreed on all of these places except a mosque at Sharaf al-Rawḥāʾ.[^bukh483] Ibn ʿUmar also used to pray facing the *ʿirq* at the Munṣaraf (turning) of al-Rawḥāʾ.[^bukh486]
+
+## Before the hijrah and the emigration
+Asked for news of a caravan after [[al-Isrāʾ wal-Miʿrāj|the Night Journey]], the Prophet ﷺ said that he had come upon a caravan at al-Rawḥāʾ whose people had gone to look for a lost she-camel, and that he had drunk from a cup of water among their saddles.[^s3.94]
+
+When [[Umm Ayman]] ﵂ emigrated to Madīnah without provisions, she became very thirsty near al-Rawḥāʾ.[^s10.245] In one report, evening overtook her while she was fasting at al-Munṣaraf, short of al-Rawḥāʾ, and a bucket of water on a white rope was let down to her from the sky.[^i8.359]
+
+## Badr
+On the march to [[Ghazwat Badr al-Kubrā|Badr]], the Prophet ﷺ halted at the well of al-Rawḥāʾ. He moved on, and at al-Munṣaraf left the Makkah road on his left.[^s4.25] From al-Rawḥāʾ he sent [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ back as his deputy over Madīnah.[^s4.24] [[al-Ḥārith b. al-Ṣimmah]] ﵁ and [[Khawwāt b. Jubayr]] ﵁ suffered fractures there; though absent from the fighting, they were allotted their shares and rewards.[^s4.62] It is said that [[ʿĀṣim b. ʿAdī]] ﵁ also suffered a fracture, was sent back from al-Rawḥāʾ and was left in charge of al-ʿĀliyah of Madīnah.[^i3.463]
+
+Rifāʿah and Khallād, the sons of Rāfiʿ, were sharing a camel with ʿUbayd b. Yazīd when it knelt exhausted at al-Rawḥāʾ. The Prophet ﷺ rinsed his mouth and made *wuḍūʾ* into a vessel, poured the water into the camel's mouth and over its body, and told them to ride. The camel carried them briskly until, on the way home, it knelt at the prayer ground of Madīnah and Khallād slaughtered it.[^s4.24]
+
+On the return, the Muslims met the Prophet ﷺ at al-Rawḥāʾ to congratulate him on the victory. Salamah b. Salāmah b. Waqsh asked what they were congratulating them for, since they had met only "bald old women", like hobbled camels, and slaughtered them. The Prophet ﷺ smiled and told him that those men were the chiefs, and that had he seen them he would have stood in awe of them.[^s4.64]
+
+## After Uḥud
+On their way back from [[Ghazwat Uḥud|Uḥud]], [[Abū Sufyān b. Ḥarb|Abū Sufyān]] and his army reached al-Rawḥāʾ and regretted having turned back.[^i6.136] They resolved to return and finish off the remaining Muslims. [[Maʿbad b. Abī Maʿbad al-Khuzāʿī|Maʿbad al-Khuzāʿī]], then still a polytheist, had met the Prophet ﷺ at [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]]. He came upon them at al-Rawḥāʾ and told them that Muḥammad had come out after them with a host the like of which he had never seen. His news, together with the counsel of [[Ṣafwān b. Umayyah]] against returning, turned them back, and they left quickly, fearing pursuit.[^s4.310][^s4.311]
+
+## Return from Khaybar
+[[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ was chosen by the Prophet ﷺ after the conquest of [[Ghazwat Khaybar|Khaybar]]. According to a report of Anas, when they reached Sadd al-Rawḥāʾ on the way she became lawful to him, he consummated the marriage there and served *ḥays* (a dish) on a small leather mat.[^bukh2235] Other reports of Anas name the place Sadd al-Ṣahbāʾ.[^bukh4211]
+
+## The Farewell Pilgrimage
+On the way to Makkah in the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], the Prophet ﷺ saw at al-Rawḥāʾ a wounded wild donkey and told the people to leave it, as its owner was likely to come. The owner came, and the Prophet ﷺ had [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ divide it among the companies of travellers.[^s8.459]
+
+At al-Rawḥāʾ the Prophet ﷺ met a party of riders, who said they were Muslims and asked who he was; he told them he was the Messenger of Allāh. A woman lifted up a boy to him and asked, "Is there ḥajj for this one?" He said, "Yes, and you will have a reward."[^musl1336] This was on his way back to Madīnah from the pilgrimage.[^s8.485]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh483]: *Ṣaḥīḥ al-Bukhārī*, no. 483.
+[^bukh485]: *Ṣaḥīḥ al-Bukhārī*, no. 485.
+[^bukh486]: *Ṣaḥīḥ al-Bukhārī*, no. 486.
+[^bukh2235]: *Ṣaḥīḥ al-Bukhārī*, no. 2235.
+[^bukh4211]: *Ṣaḥīḥ al-Bukhārī*, no. 4211; also no. 2893.
+[^musl388]: *Ṣaḥīḥ Muslim*, no. 388.
+[^musl1252]: *Ṣaḥīḥ Muslim*, no. 1252.
+[^musl1252b]: *Ṣaḥīḥ Muslim*, no. 1252, editor's note (taḥqīq).
+[^musl1336]: *Ṣaḥīḥ Muslim*, no. 1336.
+[^s1.211]: *Subul al-Hudā*, 1:211, from al-Azraqī.
+[^s1.213]: *Subul al-Hudā*, 1:213, from Saʿīd b. Manṣūr.
+[^s3.94]: *Subul al-Hudā*, 3:94.
+[^s4.24]: *Subul al-Hudā*, 4:24; the camel from al-Bazzār and al-Ṭabarānī.
+[^s4.25]: *Subul al-Hudā*, 4:25.
+[^s4.62]: *Subul al-Hudā*, 4:62.
+[^s4.64]: *Subul al-Hudā*, 4:64.
+[^s4.136]: *Subul al-Hudā*, 4:136.
+[^s4.310]: *Subul al-Hudā*, 4:310.
+[^s4.311]: *Subul al-Hudā*, 4:311.
+[^s8.459]: *Subul al-Hudā*, 8:459.
+[^s8.485]: *Subul al-Hudā*, 8:485.
+[^s10.245]: *Subul al-Hudā*, 10:245, from al-Bayhaqī.
+[^i3.463]: *al-Iṣābah*, 3:463.
+[^i6.136]: *al-Iṣābah*, 6:136.
+[^i8.359]: *al-Iṣābah*, 8:359, from Ibn Saʿd.
