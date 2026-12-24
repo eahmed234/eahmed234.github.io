@@ -2440,3 +2440,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Tumāḍir bint al-Aṣbagh
 - 2026-12-24 · rewrite · I8.57.01 — «وكانت على تطليقتين»: the page does not spell out whether two pronouncements had already been made; reading taken: two pronouncements of divorce already stood against her
+## Surāqah b. Mālik b. Juʿshum
+
+- 2026-12-24 · ledger · I3.35.07 — «ثم إنه طلب منه الخلاص، وألا يدل عليه» does not say who would not point to whom; reading taken: Surāqah asked for deliverance and would not point others to the Prophet ﷺ, no writer of the guarantee named
+- 2026-12-24 · ledger · I3.36.02 — «وروى ذلك عنه» may refer to the report of the bracelets or to the whole story; reading taken: "narrated that from him", without saying which
+- 2026-12-24 · ledger · I3.36.05 — the print does not show whether «وقيل: بعد عثمان» is Abū ʿUmar's; reading taken: entered with no speaker
