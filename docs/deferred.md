@@ -2943,3 +2943,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S8.252.01 — the sentence after Makḥūl's opinion («على أن الخطاب خطاب مواجهة…») is unclear in the print; reading taken: only the opinion and the verse it rests on are stated
 - 2026-12-24 · rewrite · S 3:320, 7:14 — al-Nisāʾ 97 and 113 are quoted as proofs of the merit of Madīnah and of the Prophet's ﷺ knowledge, not as occasions; reading taken: left out of the note
 - 2026-12-24 · verify · S8.252.02 — «على أنها مشروعة بعده» could mean after him (the Prophet ﷺ) or after al-Khandaq, named in the line before; reading taken: "remained prescribed after the Prophet ﷺ", as the contrast with Makḥūl's view indicates
+
+## Banū ʿAbd al-Dār
+- 2026-12-24 · verify · S4.194.52 / B11.602.62 — *Subul* has Ḥamzah kill ʿUthmān b. Abī Ṭalḥah at Uḥud; *al-Bidāyah* counts Shaybah's father among those ʿAlī killed; reading taken: Ḥamzah, with "another report counts ʿUthmān among those killed by ʿAlī"
