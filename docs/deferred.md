@@ -2227,3 +2227,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.139.06 — Ādam is printed as nursed among Banū Hudhayl, against Banū Saʿd in Muslim 1218; reading taken: a note follows Muslim for the fosterage
 - 2026-12-24 · ledger · S11.139.08 — what Ibn Ḥibbān narrated from al-Muṭṭalib b. Rabīʿah is not printed; reading taken: left out of a note
 - 2026-12-24 · ledger · S11.139.09 — Hind bint Rabīʿah stands as a numbered heading among the children of al-Ḥārith, her father's full name not given; reading taken: named as his daughter only with that caution, or left out
+
+## al-Walīd b. al-Walīd
+
+- 2026-12-24 · rewrite · I6.484.05–07 — the words around his reply to his brothers («فقال: أجبت. فقال:») are unclear; reading taken: only the reply itself is given, with no question put to him
+- 2026-12-24 · rewrite · I6.485.08 — the close of the saying about Khālid is garbled; reading taken: only "If Khālid came to us we would honour him"
+- 2026-12-24 · rewrite · I6.486.06 — the force of «إن كدتم تتخذون الوليد حنانا» is not explained; reading taken: quoted in Arabic, untranslated
+- 2026-12-24 · rewrite · I1.425.09 — verses speak of Makhzūm seeking from Khuzāʿah the blood (and blood money) of al-Walīd b. al-Walīd b. al-Mughīrah, which does not fit the accounts of his death in his own entry; reading taken: left out of the note
+- 2026-12-24 · rewrite · M675 — the prayer was left off and it was said «وما تراهم قد قدموا», which the editor's gloss explains as "they have died"; reading taken: the report's words, "Do you not see that they have arrived?", without the gloss
