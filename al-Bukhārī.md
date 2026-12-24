@@ -39,7 +39,7 @@ His sight had been afflicted when he was young. His mother saw Ibrāhīm al-Khal
 
 ## Memory and learning
 
-Al-Bukhārī said that he had written about two hundred thousand ḥadīths with their chains in his compilations, and he had them all by heart. In a single night he would wake, light the lamp, write down a point that had crossed his mind and put the lamp out, nearly twenty times over. He entered Baghdad eight times and met Aḥmad b. Ḥanbal on each visit; Aḥmad urged him to stay there and reproached him for living in Khurāsān.[^b14.528]
+Al-Bukhārī said that he had written about two hundred thousand ḥadīths with their chains in his compilations. He had them all by heart. In a single night he would wake, light the lamp, write down a point that had crossed his mind and put the lamp out, nearly twenty times over. He entered Baghdad eight times and met Aḥmad b. Ḥanbal on each visit; Aḥmad urged him to stay there and reproached him for living in Khurāsān.[^b14.528]
 
 Once in Samarqand, where four hundred scholars of ḥadīth had gathered with him,[^b14.528] chains and texts were deliberately mixed up and read to him. He returned every ḥadīth to its proper chain without a single slip. He did likewise with a hundred ḥadīth scholars among the people of Baghdad. It was also reported that he could memorise the contents of a book from one reading.[^b14.529]
 
@@ -67,7 +67,7 @@ Al-Bukhārī moved to Khartank, a town two *farsakhs* from Samarqand, where he s
 
 ## Works and transmission
 
-About ninety thousand people heard *al-Ṣaḥīḥ* from him, according to al-Firabrī. It has been transmitted through al-Firabrī, by whose line it was usually transmitted in [[Ibn Kathīr]]'s day, and through Ḥammād b. Shākir, Ibrāhīm b. Maʿqil and Ṭāhir b. Muḥammad b. Makhlad. The last to narrate from al-Bukhārī was [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] Manṣūr b. Muḥammad al-Bazdawī al-Nasafī,[^b14.527] who died in 329.[^b14.528] Muslim narrated from him outside his own *Ṣaḥīḥ*, al-Tirmidhī in his *Jāmiʿ*, and, according to some, al-Nasāʾī in his *Sunan*.[^b14.528]
+About ninety thousand people heard *al-Ṣaḥīḥ* from him, according to al-Firabrī. It has been transmitted through al-Firabrī, by whose line it was usually transmitted in [[Ibn Kathīr]]'s day, and through Ḥammād b. Shākir, Ibrāhīm b. Maʿqil and Ṭāhir b. Muḥammad b. Makhlad. The last to narrate from al-Bukhārī was Abū Ṭalḥah Manṣūr b. Muḥammad b. ʿAlī al-Bazdawī al-Nasafī,[^b14.527] who died in 329.[^b14.528] Muslim narrated from him outside his own *Ṣaḥīḥ*, al-Tirmidhī in his *Jāmiʿ*, and, according to some, al-Nasāʾī in his *Sunan*.[^b14.528]
 
 Ibn Kathīr judged the condition al-Bukhārī set for his *Ṣaḥīḥ* more exacting than that of any other collection of sound ḥadīth, including *Ṣaḥīḥ Muslim*.[^b14.534] His other works include *al-Tārīkh al-Kabīr*,[^s12.156] *al-Awsaṭ*,[^i7.274] *al-Tārīkh al-Ṣaghīr*[^s5.115] and *al-Adab*.[^s3.349]
 
