@@ -1938,6 +1938,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S3.368.01 — whether «وليس باللازم…» is still al-Ḥāfiẓ's answer or al-Ṣāliḥī's comment; reading taken: the sentence is stated with no speaker
 - 2026-12-23 · verify · B10.425.01 — al-Bidāyah has Abū al-Dardāʾ urging retribution after ʿUthmān's killing, while I 4:622 calls soundest that he died in ʿUthmān's caliphate; reading taken: the note says his being alive then is disputed, giving the soundest view (changed at fix)
 
+## Saʿd b. Zayd al-Ashhalī
+- 2026-12-24 · ledger · I3.51.03 — the lineage prints «عبد بن كعب», possibly a slip for another form of the name; reading taken: ʿAbd b. Kaʿb, as printed
+- 2026-12-24 · ledger · I3.52.02 — «فإن اسم ذاك سعد» seems short of a word; reading taken: rendered as printed, the confusion with no. 3163 rejected as Ibn Ḥajar rejects it
+- 2026-12-24 · ledger · I3.52.04 — «المنار» at al-Mushallal is evidently a misprint for Manāt; reading taken: the entry keeps the print, a note names Manāt only from *Subul* 6:199
+
 ## Furāt b. Ḥayyān
 - 2026-12-23 · rewrite · S6.32.17 — the exchange before Abū Bakr's «فأسلم» has an unclear verb («تقصير») and unnamed speakers; reading taken: the exchange is left out, only Abū Bakr telling him to become Muslim
 - 2026-12-23 · rewrite · S6.32.18 / I5.273.15 — his Islam is told after al-Qaradah (year 3) and, in another report, on the day of al-Khandaq; reading taken: both reports given, not reconciled
