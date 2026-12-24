@@ -10,49 +10,47 @@ tags:
   - pre_islamic
   - unverified
 kunya: Abū al-Naḍr
-parents: "[[Khuzaymah b. Mudrikah]]"
-children: "[[al-Naḍr b. Kinānah]]"
-mother: "ʿAwānah bint Saʿd b. Qays b. ʿAylān, or Hind bint ʿAmr b. Qays b. ʿAylān"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 286–287)"
+father: "[[Khuzaymah b. Mudrikah]]"
+mother: ʿAwānah bint Saʿd, or Hind bint ʿAmr, or Barrah bint Murr (disputed)
+children:
+  - "[[al-Naḍr b. Kinānah]]"
+  - Malkān
+  - ʿAmr
+  - ʿĀmir
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:286–287)"
 ---
 
 # Kinānah b. Khuzaymah (كنانة بن خزيمة)
-*Named as a Shield for His People — and the Elder Who Foretold Aḥmad ﷺ*
+*Forefather of the Prophet ﷺ who spoke of the coming of a prophet called Aḥmad*
 
-## 1. Name
-*Kinānah* is taken from *al-kinānah*, the quiver — he was named for being, like a quiver over its
-arrows, a protective shelter over his people (*Subul al-Hudā*, 1:286). His kunyah was **Abū
-al-Naḍr**, and his mother is given as **ʿAwānah bint Saʿd b. Qays b. ʿAylān**, or in another report
-**Hind bint ʿAmr b. Qays b. ʿAylān**.
+Kinānah b. [[Khuzaymah b. Mudrikah|Khuzaymah]] b. Mudrikah b. [[Ilyās b. Muḍar|Ilyās]] b. [[Muḍar b. Nizār|Muḍar]] was a forefather of the Prophet ﷺ.[^s1.239] The Prophet ﷺ said, "Allāh chose Kinānah from the children of Ismāʿīl, chose [[Quraysh]] from Kinānah, chose [[Banū Hāshim]] from Quraysh, and chose me from Banū Hāshim."[^musl2276] ʿĀmir al-ʿAdwānī, who met him, described him as an aged elder of great standing, to whom the Arabs made pilgrimage for his knowledge and excellence, and related that he told of a prophet from [[Makkah al-Mukarramah|Makkah]] called Aḥmad.[^s1.286]
 
-## 2. The Testament of ʿĀmir al-ʿAdwānī
-Al-Ṣāliḥī transmits a remarkable testament from **ʿĀmir al-ʿAdwānī** to his son:
+## Name and family
 
-> «يَا بُنَيَّ، أَدْرَكْتُ كِنَانَةَ بْنَ خُزَيْمَةَ وَكَانَ شَيْخًا مُسِنًّا عَظِيمَ الْقَدْرِ، وَكَانَتِ الْعَرَبُ تَحُجُّ إِلَيْهِ لِعِلْمِهِ وَفَضْلِهِ، فَقَالَ: إِنَّهُ قَدْ آنَ خُرُوجُ نَبِيٍّ مِنْ مَكَّةَ يُدْعَىٰ أَحْمَدَ، يَدْعُو إِلَى اللَّهِ وَإِلَى الْبِرِّ وَالْإِحْسَانِ وَمَكَارِمِ الْأَخْلَاقِ، فَاتَّبِعُوهُ تَزْدَادُوا شَرَفًا وَعِزًّا إِلَى عِزِّكُمْ»
-> *"My son, I lived to see Kinānah b. Khuzaymah — an elderly man, greatly esteemed, whom the Arabs
-> made pilgrimage to for his knowledge and excellence — and he said: the time has drawn near for a
-> Prophet to emerge from Makkah, called **Aḥmad**, who will call to Allāh, to righteousness, to good
-> conduct, and to noble character — so follow him, that you may increase in honour and might beyond
-> your own."* (*Subul al-Hudā*, 1:286)
+The name is taken from *al-kinānah*, the quiver: he was a cover over his people, like the quiver that covers the arrows. His kunyah was Abū al-Naḍr.[^s1.286] His sons were Malkān, [[al-Naḍr b. Kinānah|al-Naḍr]], from whom he took the kunyah, ʿAmr and ʿĀmir. His brothers included Asad, Asadah, ʿAbdullāh and al-Hūn.[^s1.287]
 
-## 3. The Dream Vision
-Abū al-Rabīʿ transmits that Kinānah saw, while sleeping in the sacred precinct (*al-Ḥijr*), that he
-was told: *"choose, O Abū al-Naḍr, between neighing (*al-ṣahīl*), thunder (*al-hadr*), the building of
-walls (*ʿimārat al-judur*), and the might of the age (*ʿizz al-dahr*)."* He answered:
+His mother was ʿAwānah bint Saʿd b. Qays b. ʿAylān b. Muḍar; it is also said that she was Hind bint ʿAmr b. Qays b. ʿAylān.[^s1.286] Al-Balādhurī, however, named Barrah bint Murr b. Udd b. Ṭābikhah as the mother of Khuzaymah's sons, Kinānah among them.[^s1.287]
 
-> «كُلَّ يَا رَبِّ»
-> *"All of them, O Lord."*
+## The prophet called Aḥmad
 
-Al-Ṣāliḥī records that all of these blessings accordingly came to rest in Quraysh
-(*Subul al-Hudā*, 1:286–287).
+In his testament to his son, ʿĀmir al-ʿAdwānī said that he had met Kinānah, then an aged elder, and reported these words of his: "The time has come for the appearance of a prophet from Makkah, called Aḥmad, who will call to Allāh, to righteousness, to doing good and to noble traits of character. So follow him, and you will increase in honour, and in might added to your might."[^s1.286]
 
-## 4. Confusion With a Later Namesake
-A separate al-Naḍr appears in the record: the mother of **[[al-Naḍr b. Kinānah|al-Naḍr b. Kinānah]]**
-(Kinānah's own son) was reportedly widowed and then remarried **by Kinānah** himself, bearing him a
-further child also named al-Naḍr. Al-Suhaylī notes this practice — a man marrying his father's widow —
-was permitted before Islam under an earlier law, and was not counted among the forbidden matters later
-practices of the Jāhiliyyah introduced (*Subul al-Hudā*, 1:284). See **[[al-Naḍr b. Kinānah]]**.
+## His vision
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 286 (name; the testament of ʿĀmir al-ʿAdwānī).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 286–287 (the dream vision).
+While asleep in al-Ḥijr, Kinānah had a vision in which he was told: "Choose, O Abū al-Naḍr, between neighing (*al-ṣahīl*), bellowing (*al-hadr*), the building of walls and the might of the age." He answered, "All, O Lord." All of this then came to be in Quraysh.[^s1.286][^s1.287]
+
+## The dispute over al-Naḍr's mother
+
+[[al-Suhaylī]] stated that Kinānah took his father's widow as his wife and that she bore him al-Naḍr, a marriage which in his view an earlier sacred law had permitted in the Jāhiliyyah.[^s1.284] Al-Jāḥiẓ, however, held that the widow whom Kinānah took was Barrah bint Udd b. Ṭābikhah, who bore him no son, while al-Naḍr's mother was her brother's daughter, Barrah bint Murr, and the shared name of the two women led many to confuse them.[^s1.285] Al-Ṣāliḥī commended al-Jāḥiẓ's account. In his judgement al-Suhaylī had followed al-Zubayr, who seems to have followed al-Kalbī, a narrator whose reports are abandoned;[^s1.285] even a trustworthy narrator's word on such a matter would not be accepted, given the remoteness of the time, the lack of any witness and the conflict with the ḥadīths on the purity of the Prophet's ﷺ lineage.[^s1.285][^s1.286] The arguments on each side are set out in the article on [[al-Naḍr b. Kinānah]].
+
+## References
+
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^musl2276]: *Ṣaḥīḥ Muslim*, no. 2276.
+[^s1.239]: *Subul al-Hudā*, 1:239.
+[^s1.284]: *Subul al-Hudā*, 1:284.
+[^s1.285]: *Subul al-Hudā*, 1:285.
+[^s1.286]: *Subul al-Hudā*, 1:286; the testament from Abū al-Ḥasan al-Ishbīlī, the vision from Abū al-Rabīʿ.
+[^s1.287]: *Subul al-Hudā*, 1:287.

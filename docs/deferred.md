@@ -2680,3 +2680,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.277.10 — whether «وهو جد النبي … من قبل أمه» is said of Zuhrah or of Kilāb; reading taken: left as "he", both lines of descent being given at S1.239.02
 - 2026-12-24 · ledger · S1.278.01 — «تميم» named as the clan of Abū Bakr and Ṭalḥah, perhaps a misprint for Taym; reading taken: "Tamīm", as printed
 - 2026-12-24 · ledger · S1.278.02 — which two sons «وأمهما البارقة» refers to; reading taken: "the mother of the two", not named; taken in the ledger note to be the two other than Kilāb
+
+## Kinānah b. Khuzaymah
+- 2026-12-24 · ledger · S1.286.11 — ʿAwānah bint Saʿd (or Hind bint ʿAmr) is given as Kinānah's mother, while al-Balādhurī (S1.287.05) gives Barrah bint Murr as mother of Khuzaymah's sons; reading taken: both reports as printed, the difference not resolved
+- 2026-12-24 · ledger · S1.286.12 — «وقال أبو الحسن … الإشبيلي. قال أبو عمرو» is awkwardly punctuated and Abū ʿAmr is not identified; reading taken: al-Ishbīlī said that Abū ʿAmr said, and a note need not name Abū ʿAmr
+- 2026-12-24 · ledger · S1.287.07 — Khuzaymah's «four» sons are followed by five names as punctuated; reading taken: names as printed
