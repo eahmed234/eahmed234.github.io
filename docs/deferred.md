@@ -1197,6 +1197,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S6.198.05 — «وأمرت أصحابه فهدموا بيت خزانته»: "his companions" may be a slip for "my companions"; reading taken: ʿAmr had the treasury house pulled down, without saying whose men did it
 - 2026-12-23 · fix · S 12:67 — ledger has no entry for «وقيل: في الثالثة» (the other view on the year of ʿAmr's and Khālid's Islam), which follows S12.067.01; reading taken: the note gives "or in the third", as printed
 
+- 2026-12-23 · rewrite · I4.181.04 / I4.181.16 — «وخالف سعيد بن العاص» may be a misprint for «حالف», and al-Ramlah is «Makkah» in manuscript أ; reading taken: the note says neither, only that on one view he accepted Islam and emigrated to al-Ḥabashah
+- 2026-12-23 · rewrite · S11.116.01 — the pronouns do not say outright whose daughter Umm Kulthūm is; reading taken: daughter of al-Faḍl b. al-ʿAbbās, in whose notice it stands
+
 ## Abū Jandal b. Suhayl
 - 2026-12-23 · ledger · I7.59.04 — the print has «سهيل بن عمر وأبوه»; reading taken: Suhayl b. ʿAmr, his father
 - 2026-12-23 · ledger · I7.59.08 — presence at Badr and crossing from the polytheists is said of Abū Jandal, and may belong to his brother ʿAbdullāh; reading taken: as printed, attributed to the authors of the maghāzī
