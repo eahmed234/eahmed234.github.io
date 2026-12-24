@@ -53,27 +53,27 @@ When he was commanded to dig the well and had only one son, he vowed that if ten
 
 ## In the Prophet's ﷺ time
 
-Jibrīl came to the Prophet ﷺ as a boy at play, [[Shaqq al-Ṣadr|opened his breast]] and washed his heart with water of Zamzam in a basin of gold.[^musl161] Before the [[al-Isrāʾ wal-Miʿrāj|ascent]], the roof of his house in Makkah was opened, and Jibrīl opened his chest and washed it with Zamzam water.[^bukh349][^bukh3207]
+Jibrīl came to the Prophet ﷺ as a boy at play, [[Shaqq al-Ṣadr|opened his breast]] and washed his heart with water of Zamzam in a basin of gold.[^musl161] Before the [[al-Isrāʾ wal-Miʿrāj|ascent]], the roof of his house in Makkah was opened, and Jibrīl opened his chest and washed it with Zamzam water.[^bukh349] In another report he was by the House; he was split open from the throat to the lower belly, and the belly was washed with Zamzam water.[^bukh3207]
 
-[[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁, on coming to Makkah in search of the Prophet ﷺ, was beaten and then washed off the blood at Zamzam. He stayed thirty days and nights, counted together, with no food but its water, and grew fat on it.[^musl2473] Another report gives fifteen.[^i7.107] When he told the Prophet ﷺ, he answered that the water was blessed, a food that nourishes.[^musl2473]
+[[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁, on coming to Makkah in search of the Prophet ﷺ, was beaten and then washed off the blood at Zamzam. He stayed thirty, counting nights and days together, with no food but its water, and grew fat on it.[^musl2473] Another report gives fifteen.[^musl2473][^i7.107] When he told this to the Prophet ﷺ, the Prophet ﷺ said that the water was blessed, a food that nourishes.[^musl2473]
 
-[[Abū Rāfiʿ]] was making cups in the chamber of Zamzam, with Umm al-Faḍl sitting by him, when the news of the defeat of Quraysh at [[Ghazwat Badr al-Kubrā|Badr]] was brought to [[Abū Lahab]] there.[^s4.67]
+[[Abū Rāfiʿ]] was making cups in the chamber of Zamzam, with Umm al-Faḍl sitting by him and the news of [[Ghazwat Badr al-Kubrā|Badr]] already gladdening them, when [[Abū Lahab]] came and sat down there. [[Abū Sufyān b. al-Ḥārith]] arrived, and at Abū Lahab's asking told him how Quraysh had fared in the battle.[^s4.67]
 
 Before the [[Fatḥ Makkah|Conquest of Makkah]], while in [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ wrote to [[Suhayl b. ʿAmr]] to send him Zamzam water without delay, and Suhayl sent him two water-skins. The report is graded *ḥasan* by its supporting reports.[^s1.183]
 
-In the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] he came to Banū ʿAbd al-Muṭṭalib as they were giving drink at Zamzam and said: "Draw, Banū ʿAbd al-Muṭṭalib; were it not that the people would overcome you in your giving of drink, I would draw with you." They handed him a bucket and he drank from it.[^musl1218]
+In the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ came to Banū ʿAbd al-Muṭṭalib as they were giving drink at Zamzam and said: "Draw, Banū ʿAbd al-Muṭṭalib; were it not that the people would overcome you in your giving of drink, I would draw with you." They handed him a bucket and he drank from it.[^musl1218]
 
 ## Merits and rulings
 
-The description of Zamzam as food that nourishes is in *Ṣaḥīḥ Muslim*.[^musl2473] Another report adds "and a cure for sickness".[^s1.181] The Prophet ﷺ is also reported to have said: "The water of Zamzam is for whatever it is drunk for."[^s1.181] In another report it is the best water on the face of the earth, holding food and a cure; Ibn Ḥibbān graded it *ṣaḥīḥ*.[^s1.181][^s1.182] When the Prophet ﷺ wished to honour a man with a gift, he gave him Zamzam water to drink, in a report whose chain al-Dimyāṭī graded sound.[^s1.182]
+The Prophet ﷺ called the water blessed and a food that nourishes;[^musl2473] another report adds "and a cure for sickness".[^s1.181] He is also reported to have said: "The water of Zamzam is for whatever it is drunk for."[^s1.181] In another report it is the best water on the face of the earth, holding food and a cure for sickness; Ibn Ḥibbān graded it *ṣaḥīḥ*.[^s1.181][^s1.182] When the Prophet ﷺ wished to honour a man with a gift, he gave him Zamzam water to drink, in a report whose chain al-Dimyāṭī graded sound.[^s1.182]
 
 A further report makes not drinking one's fill of it a sign of the hypocrites: "The sign between us and the hypocrites is that they do not drink their fill of Zamzam." Its chains taken together are graded *ḥasan*.[^s1.191]
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ carried the water in flasks, and said that the Prophet ﷺ had carried it in vessels and skins, pouring it on the sick and giving it to them to drink.[^s1.183] The four imāms agree that it may be carried away, and the Shāfiʿīs and Mālikīs recommend doing so.[^s1.183] The saying that its merit is lost when it is carried elsewhere has no basis.[^s1.183]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ carried the water in flasks, and said that the Prophet ﷺ had carried it in vessels and skins, pouring it on the sick and giving it to them to drink; al-Tirmidhī graded the report *ḥasan*.[^s1.183] The four imāms agree that it may be carried away, and the Shāfiʿīs and Mālikīs recommend doing so.[^s1.183] The saying that its merit changes when it is carried elsewhere has been judged to have no basis.[^s1.183]
 
-Other reports ascribe to it that it cools fever, on the Prophet's ﷺ instruction,[^s1.184] that it removes headache and will not sink away when other waters do before the Day of Resurrection,[^s1.184] and that looking into it is worship.[^s1.184] Al-Bulqīnī held it better than the water of Paradise.[^s1.184]
+It is also said to cool fever, as the Prophet ﷺ ordered. Al-Ḍaḥḥāk held that it removes headache, that it will not be taken up or sink away when other waters are before the Day of Resurrection, and that looking into it clears the sight. In a *mursal* report (one with a gap in its chain) from Makḥūl, the Prophet ﷺ said: "Looking into Zamzam is worship, and it removes sins." Al-Bulqīnī held it better than the water of Paradise.[^s1.184]
 
-The ground between the corner of the Kaʿbah, the Maqām, Zamzam and the Ḥijr is called al-Ḥaṭīm.[^s1.207] It is also reported that seventy prophets who came as pilgrims are buried between the corner, the Maqām and Zamzam.[^s1.212]
+The ground between the corner of the Kaʿbah, the Maqām, Zamzam and the Ḥijr is called al-Ḥaṭīm.[^s1.207] ʿAbd al-Raḥmān b. Ḍamrah al-Salūlī said that seventy prophets who came as pilgrims are buried between the corner, the Maqām and Zamzam.[^s1.212]
 
 ## Names
 
@@ -82,11 +82,11 @@ The names given to Zamzam include Hazmat Jibrīl (the pressing of Jibrīl), Suqy
 ## Disputed points
 
 - **The name Zamzam.** It is said to come from the abundance of its water, from the movement of the water in it, from its being gathered, or from its being held in so that it would not run off to right and left.[^s1.181] Mujāhid derived it from *hazmah*, a pressing into the ground with the heel, in a report with a sound chain.[^s1.181]
-- **"For whatever it is drunk for".** Of the report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the narrators are counted reliable, but al-Ḥāfiẓ held it more soundly *mursal* (with a gap in its chain) than connected.[^s1.181] A saying of Muʿāwiyah to the same effect has a *ḥasan* chain, which al-Ḥāfiẓ judged the best he had found for these words.[^s1.182] The editors quote al-Suyūṭī that the ḥadīth masters differed, some grading it sound, some *ḥasan* and some weak, the first view being relied upon.[^s1.182t]
+- **"For whatever it is drunk for".** Of the report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the narrators are counted reliable, but al-Ḥāfiẓ held it more soundly *mursal* than connected.[^s1.181] The editors quote al-Ḥākim as grading a chain from Ibn ʿAbbās sound.[^s1.182t] The saying is also reported from [[Jābir b. ʿAbdillāh]],[^s1.182] by a chain that *al-Zawāʾid*, quoted by the editors, calls weak.[^s1.182t] A saying of Muʿāwiyah to the same effect has a *ḥasan* chain, which al-Ḥāfiẓ judged the best he had found for these words.[^s1.182] The editors quote al-Suyūṭī that the ḥadīth masters differed, some grading it sound, some *ḥasan* and some weak, the first view being relied upon.[^s1.182t]
 - **"It never runs dry nor is found scant".** Al-Suhaylī held that the well had never run dry: when an Abyssinian fell into it and it was drained, water gushed from three springs, the strongest from the side of the Black Stone. The second phrase (*lā tudhamm*) is explained as meaning that its water is not found little, or that it is not found blameworthy.[^s1.192]
 - **Ẓabyah.** The name is explained as that of a bag that gathers what is in it. Al-Suhaylī and al-Khushanī read it instead as Ṭaybah, from goodness.[^s1.192]
 - **The signs.** Al-Suhaylī explained the dung and blood by the nourishment and healing in the water, the crow as a figure of the Abyssinian who will demolish the Kaʿbah at the end of time, and the ants' village by the food carried to Makkah, which does not farm, from every side.[^s1.190]
-- **The gazelles and swords.** They are said to have been a gift to the Kaʿbah from the Persian king Sāsān, or, it is said, Sābūr.[^s1.189][^s1.190]
+- **The gazelles and swords.** Al-Suhaylī held that they had been a gift to the Kaʿbah from the Persian king Sāsān; it is also said, from Sābūr.[^s1.189][^s1.190]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
