@@ -2281,3 +2281,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · K3813.11, M2484.11 — the print does not say who states that the man is ʿAbdullāh b. Salām; reading taken: no speaker named
 - 2026-12-24 · ledger · K3813.07 — «فقيل له: ارقه» in a first-person account (Muslim: «فقيل لي»); reading taken: "he was told", as printed
 - 2026-12-24 · rewrite · S3.379.02 with I4.102.02 — *Subul* prints «حليف القواقل», *al-Iṣābah* «القوافل»; reading taken: the note says "al-Qawāqil" and its footnote gives the other print
+
+## Khallād b. Suwayd
+
+- 2026-12-24 · ledger · I2.286.04 — «واختلف في اسم أبيه» after al-ʿAskarī's two forms of the name: unclear who differed; reading taken: there was a difference over his father's name, no one named
+- 2026-12-24 · ledger · I2.286.07 — whether the millstone account is still what Ibn Isḥāq, Mūsā b. ʿUqbah and others mentioned; reading taken: stated without attributing the millstone to them
