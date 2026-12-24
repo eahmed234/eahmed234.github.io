@@ -325,3 +325,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 00:59	Abū Saʿīd al-Khudrī	1	92	0	1	1	0	0	fixed
 2026-12-24 01:05	Aws b. Khawlī	1	55	0	1	1	0	0	fixed
 2026-12-24 01:05	Farwah b. ʿAmr al-Bayāḍī	1	45	0	1	1	0	0	fixed
+2026-12-24 01:04	Asmāʾ bint Abī Bakr	1	135	1	3	4	0	0	fixed, re-audit
+2026-12-24 01:06	Asmāʾ bint Abī Bakr	2	112	0	2	1	0	1	passed, fixed

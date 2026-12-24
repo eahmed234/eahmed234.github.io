@@ -2,7 +2,7 @@
 
 - pages read: K 3720, 3909, 3910, 3973, 3975; M 2146, 2148, 2416, 2545
 - taḥqīq: Muslim's editor's notes on 2416 and 2545
-- feeds: ʿAbdullāh b. al-Zubayr
+- feeds: ʿAbdullāh b. al-Zubayr, Asmāʾ bint Abī Bakr
 - skipped: chains; in K 3973 and K 3975 what concerns al-Zubayr's wounds and sword; K 3909's and M 2146's supporting chains
 - unsettled: none
 
@@ -109,6 +109,14 @@ Then he sent for his mother Asmāʾ bint Abī Bakr, and she refused to come to h
 ### M2545.10 · matn · plain
 > أن في ثقيف كذابا ومبيرا
 (Asmāʾ:) the Messenger of Allāh ﷺ told us that in Thaqīf there would be a great liar and a destroyer; "the liar we have seen, and as for the destroyer, I think he is none but you." Al-Ḥajjāj rose and left her without answering.
+
+### M2545.12 · matn · plain
+> فأعاد عليها الرسول: لتأتيني أو لأبعثن إليك من يسحبك بقرونك
+The messenger came to her again (from al-Ḥajjāj): "You will come to me, or I will send to you one who will drag you by your braids."
+
+### M2545.13 · matn · plain
+> أما أحدهما فكنت أرفع به طعام رسول الله صلى الله عليه وآله وسلم، وطعام أبي بكر من الدواب. وأما الآخر فنطاق المرأة التي لا تستغني عنه
+(Asmāʾ:) "With one of them I used to hang up the food of the Messenger of Allāh ﷺ and of Abū Bakr out of reach of the animals; the other is the girdle a woman cannot do without."
 
 ### M2545.11 · taḥqīq · gloss
 > (أبا خبيب) كنية ابن الزبير. كنى بابنه خبيب، وكان أكبر أولاده.

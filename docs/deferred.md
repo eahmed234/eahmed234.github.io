@@ -2210,3 +2210,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I5.279.09 — «ابن سيرين وابن وضاح», possibly a misprint in one of the names; reading taken: both as printed
 - 2026-12-24 · rewrite · S 6:262 — the Azd delegation stayed with «فروة بن عمرو», no nisbah, so it is not certain that this is al-Bayāḍī; reading taken: left out of the note
 - 2026-12-24 · verify · S 5:143 — the subject of «وقسم ذلك بين أصحابه» after «فباعها فروة» can be read as the Prophet ﷺ or Farwah; reading taken: "that was divided among the Prophet's ﷺ Companions", no one named
+
+## Asmāʾ bint Abī Bakr
+- 2026-12-24 · ledger · I8.014.06 — Abū Nuʿaym's year of her death is printed «سنة أربع وعشرين», impossible beside her outliving her son, apparently for seventy-four; reading taken: entered as printed, not to be used for the year
+- 2026-12-24 · ledger · S12.83.01 — the word for where her swelling was is broken across 12:82–83 and unclear; reading taken: the place is not named
+- 2026-12-24 · verify · B 12:223 — says she and al-Zubayr emigrated together, while I 4:79 (from al-Bukhārī) has al-Zubayr in al-Shām when the Prophet ﷺ emigrated; reading taken: the note says nothing of whether he travelled with her
+- 2026-12-24 · verify · S8.460.01 — whose side she sat at on the Farewell Pilgrimage is unclear across 8:459–460; reading taken: she was sitting "with" the Prophet ﷺ, Abū Bakr and ʿĀʾishah
+- 2026-12-24 · verify · B12.212.03 — her washing her son and burying him in Madīnah is reported with *qīla* on a page that first has al-Ḥajjāj bury him in the cemetery of the Jews; reading taken: "It is said"
+- 2026-12-24 · fix · I 8:14 (I8.014.06) — Abū Nuʿaym's «وعاشت إلى أوائل سنة أربع وعشرين» would, if a misprint for seventy-four, put her death in a later year than B 12:224's 73; the print (24) cannot be reported as a rival; reading taken: the note keeps 73
