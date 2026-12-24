@@ -392,6 +392,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.270.02 (11:270) — the list of agreements runs into the headings of later sections; reading taken: the list ends at al-Tawbah 84
 - 2026-12-24 · rewrite · S11.275.11, .13 (11:275) — stabbed with four nights of Dhū al-Ḥijjah left, yet one report has him die with four left; reading taken: both given, buried 1 al-Muḥarram 24
 - 2026-12-24 · ledger · B10.196.03 (10:196) — «سبع» wives, but the list that follows names Umm Kulthūm bint Jarwal twice (as Mulaykah and as «أم كلثوم أخرى»); reading taken: the count stated as Ibn Kathīr's, no list reconciled
+- 2026-12-24 · verify · S11.270.09–S11.271.02, S11.275.22 (11:270–271, 11:275) — the Sāriyah story is placed in the year ʿUmar died with the troops at Nihāwand, while the same chapter dates Nihāwand to year 21; reading taken: the story told with "It is told", as printed, no date reconciled
+- 2026-12-24 · verify · I4.484.16–17 (4:484) — whether the Year of al-Ramādah sentences are still the words of ʿUmar's son or of the report's narrator or author; reading taken: stated with no speaker named
 - 2026-12-24 · ledger · S11.272.07–S11.273.01 (11:272–273) — the text of the endowment document is garbled in places; reading taken: only its plain terms
 - 2026-12-24 · ledger · S11.274.03 (11:274) — «وروى عنه عنها»; reading taken: reported from ʿĀʾishah
 - 2026-12-24 · ledger · S11.275.11–13 (11:275) — stabbed with four nights left of Dhū al-Ḥijjah, yet "died with four left" is also reported as *qīla*; reading taken: both as printed
