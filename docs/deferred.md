@@ -410,6 +410,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.288.06–07 — several of ʿAlī's sons are said to have died «بالطائف», which looks like a slip; reading taken: no place of death from this passage
 - 2026-12-24 · ledger · S11.288.08 — «وحمانة» among the daughters may be a misprint; reading taken: name not used
 - 2026-12-24 · ledger · S11.289.03 — «فإذا ثبت لنا الشيء…» may or may not continue Ibn ʿAbbās; reading taken: no speaker named
+- 2026-12-24 · verify · S 11:288, I 8:464 — Subul's run of daughters after «من غيرها» includes «أم كلثوم الكبرى», while al-Iṣābah gives Umm Kulthūm's mother as Fāṭimah; reading taken: note follows al-Iṣābah
 - 2026-12-24 · ledger · S11.292.00 — «نفد» in ʿUmar's report is unclear (perhaps «ونفر»); reading taken: word not rendered
 - 2026-12-24 · ledger · S11.303.03 — «لا يسألني» (on Ibn al-Sawdāʾ) looks corrupt; reading taken: only that ʿAlī sent him to al-Madāʾin
 - 2026-12-24 · ledger · S11.305.04 — «صبيحة قدر لسبع عشرة من رمضان» looks misprinted; reading taken: night of Friday, seventeenth of Ramaḍān
