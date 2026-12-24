@@ -2236,3 +2236,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I3.044.03 / B9.057.02 — the man addressed is «عبد الله بن خولة» in *al-Iṣābah* and «عبد الله بن رواحة» in *al-Bidāyah*; reading taken: both versions reported
 - 2026-12-24 · ledger · I8.80.02 — «أمهما» does not name the second child of Huzaylah in the sentence; reading taken: Ibn Saʿd cited only for Ḥabībah's being Khārijah's daughter
 - 2026-12-24 · verify · S12.435.02 — «رواية زيد» does not say which Zayd (Zayd b. Ḥārithah or Zayd b. Khārijah) Aḥmad and ʿAlī b. al-Madīnī preferred; reading taken: "the narration of Zayd", unspecified. Superseded 2026-12-24 · fix: read as Zayd b. Khārijah, the narration set against Khārijah b. Zayd in the same sentence
+
+## ʿAbdullāh b. Salām
+- 2026-12-24 · ledger · I4.102.02 — the print has «حليف القوافل»; reading taken: "al-Qawāfil", as printed
+- 2026-12-24 · ledger · I4.102.06 — «روى عن ابنه: يوسف، ومحمد» reads as "he narrated from his son" but is followed by two names and a list of narrators; reading taken: his sons Yūsuf and Muḥammad narrated from him
+- 2026-12-24 · ledger · I4.104.01 — «فإن تركته لا نراه أبدا»; reading taken: "we will never see it", as printed
