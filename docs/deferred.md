@@ -1975,3 +1975,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.139.09 — the reply to ʿUmar's «أمراء هو؟» is printed with no «قال» and no speaker; reading taken: "the reply", no one named
 - 2026-12-23 · ledger · I4.139.19 — who gives the explanation of «إنه أواه» is not said, and «قال لرجل» may be "to" or "of" a man; reading taken: no speaker named, "said of a man"
 - 2026-12-23 · ledger · I4.140.02 — the hijrah report has his father strip him, while I4.139.05 has him an orphan in his uncle's care; reading taken: each as printed
+- 2026-12-23 · rewrite · S5.459.07 — the *Subul* heading speaks of the Prophet's ﷺ «صلاته» over him, but the reports under it describe only the burial and supplication; reading taken: no funeral prayer is stated
