@@ -478,7 +478,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Banū ʿAbd al-Dār]] — *Hereditary custodians of the Kaʿbah key and standard-bearers of Quraysh in war*
 - [[Banū ʿAdī]] — *The clan of Quraysh to which [[ʿUmar b. al-Khaṭṭāb]] belonged*
 - [[Banū Taym]] — *The aristocratic clan of civil arbitration and family of [[Abū Bakr al-Ṣiddīq]]*
-- [[Banū Makhzūm]] — *The military leaders and cavalry aristocracy of Quraysh*
+- [[Banū Makhzūm]] — *A clan of Quraysh al-Biṭāḥ in Makkah*
 - [[Banū Jumaḥ]] — *The custodians of divination arrows and prominent opponents turned sincere believers*
 - [[Banū Sahm]] — *A clan of Quraysh in Makkah*
 - [[Banū ʿĀmir b. Luʾayy]] — *Noble suburban clan of Quraysh, kin of Suhayl b. ʿAmr and Sawdah bint Zamʿah*

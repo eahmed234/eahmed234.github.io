@@ -493,3 +493,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 07:24	Banū Salimah	1	84	0	2	2	0	0	fixed
 2026-12-24 07:28	Tabūk	1	78	1	0	1	0	0	fixed, re-audit
 2026-12-24 07:29	Tabūk	2	85	0	0	-	-	-	passed
+2026-12-24 07:28	Banū Makhzūm	1	75	1	1	2	0	0	fixed, re-audit
+2026-12-24 07:30	Banū Makhzūm	2	74	0	2	2	0	0	passed, fixed
