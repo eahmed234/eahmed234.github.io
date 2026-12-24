@@ -2337,3 +2337,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Akhnas b. Sharīq
 - 2026-12-24 · ledger · I1.192.01 — the lineage prints «عبد العزى», where the editors' note at *Subul* 6:42 has «عبد العزيز»; reading taken: ʿAbd al-ʿUzzā, as in the *al-Iṣābah* matn
 - 2026-12-24 · ledger · I1.192.06 — how much of the preceding account «ذكره أبو موسى عن ابن شاهين» covers is not marked; reading taken: the byname, Islam and death stated with no speaker named
+
+## ʿAbdullāh b. ʿAmr b. Ḥarām
+- 2026-12-24 · ledger · I4.163.04 — the print has «عبد الرحمن بن عمرو بن حرام» where the same Abū Yaʿlā report at I 3:56 has «عبد الله»; reading taken: the name as printed, flagged as a likely misprint
+- 2026-12-24 · ledger · I8.348.01 — Hind bint ʿAmr, Jābir's paternal aunt, is printed «بن حزام», apparently for «حرام»; reading taken: Ḥizām as printed, and ʿAbdullāh not named as her brother by the page
