@@ -45,6 +45,8 @@ On the day of the Conquest the Prophet ﷺ ordered [[Khālid b. al-Walīd]] to e
 ## Disputed points
 **The commander against the ʿUraniyyūn.** [[Ibn Isḥāq]] and most say that it was Kurz. [[Mūsā b. ʿUqbah]] names Saʿīd, whom others give as [[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]] al-Anṣārī al-Ashhalī; it is possible that Saʿd was the head of the [[al-Anṣār|Anṣār]] and Kurz the commander of the whole group.[^s6.117] The report of [[Salamah b. al-Akwaʿ]] that names Kurz as commander has a weak narrator, Mūsā b. Muḥammad al-Taymī, though Yazīd b. Rūmān corroborated him.[^i5.434] Some name Jarīr b. ʿAbdillāh al-Bajalī as commander, but his Islam came about four years after the expedition.[^s6.117]
 
+**The date of the pursuit.** Ibn Isḥāq places the coming of the men of ʿUraynah after the expedition of [[Ghazwat Dhī Qarad|Dhū Qarad]], which was in Jumādā al-Ākhirah of year 6. [[al-Bukhārī]] mentions it after al-Ḥudaybiyah, which was in Dhū l-Qaʿdah of that year. [[al-Wāqidī]], followed by [[Ibn Saʿd]], Ibn Ḥibbān and others, puts it in Shawwāl of that year.[^s6.117]
+
 **His company at the Conquest.** In another account Kurz and Ḥubaysh were of the companions of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, not of Khālid's horsemen; they missed the road, took another and were killed, the only Muslims to die.[^s5.229]
 
 ## References

@@ -3228,3 +3228,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · K3129.02–.03 — the wording of the bequest of a third («وأوصى بالثلث، وثلثه لبنيه») is compressed; reading taken: a third bequeathed, a third of that third for ʿAbdullāh's children
 - 2026-12-24 · rewrite · S11.314.02–.03 — whose verdict is not marked; reading taken: the note calls 59,800,000 a reckoning "held to be the correct one", names no one, and omits the *Majmaʿ al-Aḥbāb* remark
 - 2026-12-24 · rewrite · S5.229.01 — the two Muslims killed at the Conquest are called al-Zubayr's companions, though Kurz b. Jābir is elsewhere among Khālid's horsemen; reading taken: left out of the note
+
+## Kurz b. Jābir al-Fihrī
+- 2026-12-24 · verify · S5.229.01 — supersedes the rewrite line that says "left out of the note": the note reports it under Disputed points as another account, beside K 4280's placing of Kurz among Khālid's horsemen
+- 2026-12-24 · verify · I5.435.01–04 — the page does not say whose words follow al-Wāqidī's report («ثمانية فأسلموا …», «وفيه: …»); reading taken: the continuation of the report of Yazīd b. Rūmān, as the footnote says
+- 2026-12-24 · verify · I5.434.01 — the nasab «حسل بن الأجب» is printed without vowels; reading taken: "Ḥisl b. al-Ajab"
