@@ -2399,3 +2399,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.212.11 / I6.46.02 — al-Wāqidī mentions that he accepted Islam, while the reports call him a Jew and *Subul* says attachment to his religion had prevailed over him; reading taken: "He is reported to have accepted Islam", both kept
 - 2026-12-24 · verify · I6.46.04 / S4.212.11 — *al-Iṣābah* prints «بني القطيون», *Subul* «بني ثعلبة بن الفطيون», possibly one name with a misprint; reading taken: both listed as printed
 - 2026-12-24 · verify · I6.47.08 — «مهروز», where *Subul* 8:406–407 has «مهزور» as a watercourse of these gardens; reading taken: "the further name Mahrūz", as printed
+
+## Mālik b. al-Dukhshum
+- 2026-12-24 · rewrite · I5.534.03 / S4.70.41 — the clan is printed «بني [غانم] عوف بن عمرو بن عوف» (no «بن»; blank in one manuscript) and at *Subul* 4:70 «[بني نبهان] بن عوف»; reading taken: the line of ʿAwf b. ʿAmr b. ʿAwf, "Ghānim" left out, Banū Nabhān given as printed
+- 2026-12-24 · rewrite · I5.534.14 — the page does not mark whether the remark that the two hypocrisy stories differ is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "This is held to be a different occasion", no speaker

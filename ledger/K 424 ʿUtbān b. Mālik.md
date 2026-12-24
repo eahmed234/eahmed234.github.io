@@ -2,7 +2,7 @@
 
 - pages read: K 424, 425, 667, 686, 840, 1186, 4009, 4010, 5401, 6423, 6938; M 33, 343, 347, 348.
 - taḥqīq: the editor's notes on M 33 and M 343 are glosses; no entries taken.
-- feeds: ʿUtbān b. Mālik, Abū Ayyūb al-Anṣārī, Abū Saʿīd al-Khudrī
+- feeds: ʿUtbān b. Mālik, Abū Ayyūb al-Anṣārī, Abū Saʿīd al-Khudrī, Mālik b. al-Dukhshum
 - skipped: chains; chapter headings printed after the reports (except the one after M 347); M 33's remarks on later obligations (al-Zuhrī) and Maḥmūd's memory of the Prophet ﷺ.
 - unsettled: none.
 
