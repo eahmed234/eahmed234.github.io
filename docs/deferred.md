@@ -2520,3 +2520,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S1.391.09–10; S1.383.06–08 — al-Umawī counts only two visits (after the marriage; Ḥunayn), Ibn al-Jawzī a visit after the marriage and one after the prophethood; reading taken: both reported, al-Umawī's as "it is also said"
 - 2026-12-24 · fix · S 1:378 (S1.378.02) — «حليمة بنت أبي ذؤيب …، ابن عبد الله بن سجنة»: «ابن» after the kunyah can be read as Abū Dhuʾayb's father or as his own name (*al-Iṣābah* 8:87 names him ʿAbdullāh); reading taken: as printed, "Abī Dhuʾayb b. ʿAbdullāh"
 - 2026-12-24 · fix · S 1:385 — ledger has no entry for «حتى أعرفك حديثك اليوم», the end of the Prophet's ﷺ words begun in S1.384.08; reading taken: "until he made him recognise what he was saying that day"
+## Ibn Saʿd
+- 2026-12-24 · ledger · S1.083.06 — «(د)» in the list of those who narrated from Ibn Saʿd is a siglum the page does not expand; reading taken: recorded as «(د)», no name given
