@@ -40,9 +40,9 @@ She was the first woman of Kalb to be married by a man of [[Quraysh]]. Abū Sala
 
 ## Divorce and inheritance
 
-According to one report, Tumāḍir had a difficult temper, and two pronouncements of divorce already stood against her when, during ʿAbd al-Raḥmān's illness, something passed between them. He swore that if she asked him for divorce he would grant it, and she swore that she would ask. He told her to let him know when she had menstruated and become pure again. When she sent word, a member of his family urged the messenger to tell her not to, since he would not go back on his oath. She replied that she would not go back on hers, and he divorced her. He gave her a black slave girl as a parting gift.[^i8.57]
+According to one report, Tumāḍir had a difficult temper, and two pronouncements of divorce already stood against her when, during ʿAbd al-Raḥmān's illness, something passed between them. He swore that if she asked him for divorce he would grant it, and she swore that she would ask. He told her to let him know when she had menstruated and become pure again. When she sent word, a member of his family urged the messenger to tell her not to, since he would not go back on his oath. She replied that she would not go back on hers, and he divorced her.[^i8.57]
 
-[[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ gave her a share in ʿAbd al-Raḥmān's inheritance. In one report ʿAbd al-Raḥmān had divorced her in his illness with a single pronouncement, the last that remained; in another he divorced her three times, and ʿUthmān let her inherit after her waiting period (*ʿiddah*) had ended.[^i8.57]
+When ʿAbd al-Raḥmān divorced her, he gave her a black slave girl as a parting gift.[^i8.57] [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ gave her a share in ʿAbd al-Raḥmān's inheritance. In one report ʿAbd al-Raḥmān had divorced her in his illness with a single pronouncement, the last that remained; in another he divorced her three times, and ʿUthmān let her inherit after her waiting period (*ʿiddah*) had ended.[^i8.57]
 
 ## Later marriage
 
