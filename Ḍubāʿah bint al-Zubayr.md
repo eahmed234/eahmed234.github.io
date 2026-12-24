@@ -47,17 +47,17 @@ In another report she came to him herself, said that she was a heavy woman who w
 
 ## The delegation of Bahrāʾ
 
-Ḍubāʿah lived with her household among the Banū Ḥudaylah. When thirteen men of [[Wafd Bahrāʾ|the delegation of Bahrāʾ]] arrived from the Yemen at al-Miqdād's door, he welcomed them, lodged them and served them a large bowl of *ḥays* (dried curd with dates and clarified butter), which she and her household had prepared for themselves. What was left she sent in a small bowl with her *mawlāh* Sidrah to the Prophet ﷺ, who was in the house of [[Umm Salamah]] ﵂. He and those with him ate their fill, as did Sidrah, and he sent the rest back for the guests. They ate from it for as long as they stayed without its diminishing. Al-Miqdād told them that this was the blessing of the Prophet's ﷺ fingers, and they became Muslims.[^s6.284]
+Ḍubāʿah lived with her household among the Banū Ḥudaylah. When thirteen men of [[Wafd Bahrāʾ|the delegation of Bahrāʾ]] arrived from the Yemen at al-Miqdād's door, he welcomed them, lodged them and served them a large bowl of *ḥays* (dried curd with dates and clarified butter), which she and her household had prepared for themselves. What was left was gathered into a small bowl and sent with her *mawlāh* Sidrah to the Prophet ﷺ, who was in the house of [[Umm Salamah]] ﵂. He and those with him ate their fill, as did Sidrah, and he sent the rest back for the guests. They ate from it for as long as they stayed without its diminishing. Al-Miqdād told them that this was the blessing of the Prophet's ﷺ fingers, and they became Muslims.[^s6.284]
 
 ## Narration
 
 Ḍubāʿah narrated from the Prophet ﷺ and from her husband. Those who narrated from her include [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵁, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, her daughter Karīmah, Ibn al-Musayyab, ʿUrwah and al-Aʿraj.[^i8.220] One report from her is that she saw the Prophet ﷺ eat a shoulder of meat and then rise to the prayer without performing *wuḍūʾ*.[^i8.221]
 
-Her son ʿAbdullāh was killed on the Day of the Camel, fighting on the side of ʿĀʾishah.[^i8.220]
+Her son ʿAbdullāh was killed on the Day of the Camel, with ʿĀʾishah.[^i8.220]
 
 ## Differences over a report
 
-The report of the shoulder of meat is transmitted from Qatādah, from Isḥāq b. ʿAbdillāh, by two routes. Mūsā b. Khalaf has it from Umm ʿAṭiyyah, from her sister Ḍubāʿah. Hammām has it from Isḥāq's grandmother Umm Ḥakīm, from her sister Ḍubāʿah, and this is judged the stronger version. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that Abū ʿUmar was misled by Mūsā's version: taking Umm ʿAṭiyyah to be the Anṣārī woman of that name, he gave a separate entry to a Ḍubāʿah bint al-Ḥārith al-Anṣāriyyah as her sister. Ibn al-Athīr indicated that this was an error.[^i8.221]
+The report of the shoulder of meat is transmitted from Qatādah, from Isḥāq b. ʿAbdillāh, by two routes. Mūsā b. Khalaf has it from Umm ʿAṭiyyah, from her sister Ḍubāʿah. Hammām has it from Isḥāq's grandmother Umm Ḥakīm, from her sister Ḍubāʿah, and this is judged the stronger version. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that Abū ʿUmar was misled by Mūsā's version: taking Umm ʿAṭiyyah to be the Anṣārī woman of that name, he gave a separate entry to a Ḍubāʿah bint al-Ḥārith al-Anṣāriyyah, as the sister of Umm ʿAṭiyyah. Ibn al-Athīr indicated that this was an error.[^i8.221]
 
 ## References
 
