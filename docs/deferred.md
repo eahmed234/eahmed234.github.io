@@ -3301,3 +3301,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.219.12 — «يختلف إليها هناك إلى أن ماتت» runs the Prophet's ﷺ visits on to a death after his own; reading taken: only the date of her death is drawn from the clause
 - 2026-12-24 · verify · M2771.01 — *Muslim* 2771 names neither the *umm walad* nor the man; reading taken: told under the accusation section as a report that names neither, not merged with ʿAlī's report in *Subul* 11:219
 - 2026-12-24 · verify · S11.219.17 — «قال قتادة» stands inside ʿAlī's report and its end is not marked; reading taken: the footnote says the detail is in Qatādah's words
+- 2026-12-24 · fix · I 8:311 (I8.311.06), S 11:219 — *al-Iṣābah* prints «سرية أم إبراهيم», apparently a misprint for «مشربة» (*Subul*); reading taken: only Mashrabat Umm Ibrāhīm is given

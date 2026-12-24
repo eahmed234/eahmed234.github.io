@@ -40,7 +40,7 @@ Al-Muqawqis, the ruler of Alexandria, sent Māriyah and Sīrīn to the Prophet �
 
 ## In the Prophet's household
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that when Māriyah was first brought, the Prophet ﷺ lodged her in a house belonging to Ḥārithah b. al-Nuʿmān, so that she was their neighbour, and he spent most of the night and day with her. He then moved her to al-ʿĀliyah and visited her there, which was harder on them.[^i8.311] ʿĀʾishah said that no woman had been as hard for her to bear as Māriyah, because she was beautiful and curly-haired and the Prophet ﷺ was taken with her.[^i8.311] The property in al-ʿĀliyah came to be called *Surriyyat Umm Ibrāhīm*,[^i8.311] or Mashrabat Umm Ibrāhīm.[^s11.219]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that when Māriyah was first brought, the Prophet ﷺ lodged her in a house belonging to Ḥārithah b. al-Nuʿmān, so that she was their neighbour, and he spent most of the night and day with her. He then moved her to al-ʿĀliyah and visited her there, which was harder on them.[^i8.311] ʿĀʾishah said that no woman had been as hard for her to bear as Māriyah, because she was beautiful and curly-haired and the Prophet ﷺ was taken with her.[^i8.311] The property in al-ʿĀliyah is called Mashrabat Umm Ibrāhīm.[^s11.219]
 
 He had relations with her by right of ownership, and nevertheless imposed the *ḥijāb* on her.[^i8.311] She is counted among his concubines: in one report he had four slave women, Māriyah and Rayḥānah among them.[^s11.219]
 
