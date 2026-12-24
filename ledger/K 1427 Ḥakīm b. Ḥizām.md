@@ -66,4 +66,4 @@ Muslim b. al-Ḥajjāj said: Ḥakīm b. Ḥizām was born inside the Kaʿbah an
 
 ### K3129.02 · matn · via
 > فقال حكيم: والله ما أرى أموالكم تسع لهذه … قال: ما أراكم تطيقون هذا، فإن عجزتم عن شيء منه فاستعينوا بي
-Ḥakīm said, "By Allāh, I do not think your wealth will cover this." (On hearing it was two million two hundred thousand) he said, "I do not think you can bear this; if you are unable to pay any of it, seek my help."
+Ḥakīm said, "By Allāh, I do not think your wealth will cover this." (Asked by ʿAbdullāh, "What if it were two million two hundred thousand?") he said, "I do not think you can bear this; if you are unable to pay any of it, seek my help."

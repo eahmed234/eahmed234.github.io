@@ -2,7 +2,7 @@
 
 - pages read: K 2731–2732 and K 4280, whole.
 - taḥqīq: none.
-- feeds: Budayl b. Warqāʾ al-Khuzāʿī
+- feeds: Budayl b. Warqāʾ al-Khuzāʿī, Ḥakīm b. Ḥizām
 - skipped: everything in both reports that does not concern Budayl.
 - unsettled: none.
 

@@ -13,67 +13,121 @@ aliases:
   - Ḥakīm b. Ḥizām al-Asadī
   - Hakim ibn Hizam
   - Abū Khālid
+kunya: Abū Khālid
 clan: Banū Asad b. ʿAbd al-ʿUzzā
 tribe: Quraysh
-birth: Inside the Kaʿbah (Makkah, 13 years before the Year of the Elephant)
-death: 54 AH / 60 AH (Madīnah)
+birth: Inside the Kaʿbah, thirteen years before the Year of the Elephant
+death: "50, 54, 58 or 60 AH"
 father: Ḥizām b. Khuwaylid
-role: Nephew of Khadījah ﵂, Aristocrat Born inside the Kaʿbah, and Philanthropist of Makkah
-primary_source: "*al-Iṣābah*, 2:97–98 (entry 1805)"
+mother: Ṣafiyyah, Fākhitah or Zaynab (disputed)
+children:
+  - Ḥizām
+  - Hishām
+siblings:
+  - Khālid b. Ḥizām
+relation: "Nephew of [[Khadījah bint Khuwaylid|Khadījah]] ﵂"
+primary_source: "*al-Iṣābah*, no. 1805 (2:97–98)"
 ---
 
-# Ḥakīm b. Ḥizām (حكيم بن حزام الأسدي)
-*The Noble Chieftain Born Within the Kaʿbah, Master of Genealogies, and Philanthropist of the Sacred House*
+# Ḥakīm b. Ḥizām (حكيم بن حزام)
+*Nephew of Khadījah ﵂, born inside the Kaʿbah*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 2:97–98 (entry 1805).
+Ḥakīm b. Ḥizām ﵁, Abū Khālid, was a chief of [[Quraysh]], the son of the brother of [[Khadījah bint Khuwaylid|Khadījah]] ﵂ and a friend of the Prophet ﷺ before the prophetic mission.[^i2.97][^i2.98] He accepted Islam in the year of the [[Fatḥ Makkah|Conquest of Makkah]], and after asking the Prophet ﷺ for wealth and being counselled by him, he vowed to take nothing from anyone again.[^i2.98][^bukh1472] He was known for his good works, such as freeing slaves, and for his knowledge of the genealogies of Quraysh.[^i2.98][^bukh2538]
 
----
+## Lineage and family
+He was Ḥakīm b. Ḥizām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy al-Asadī.[^i2.97] Khālid b. Ḥizām was his brother.[^i2.196] Of his sons, Ḥizām narrated ḥadīth from him, and Hishām died a long time before him.[^i2.97][^i6.422]
 
-## 1. Lineage & Unprecedented Birth
+## Birth and life before Islam
+Ḥakīm was born inside the Kaʿbah.[^i2.98][^musl1532] He said that his birth was thirteen years before the Year of the Elephant, and that he was old enough to understand when [[ʿAbd al-Muṭṭalib]] wanted to slaughter his son ʿAbdullāh. According to [[al-Wāqidī]], his birth was five years before that of the Prophet ﷺ.[^i2.98]
 
-Ḥakīm b. Ḥizām was an esteemed nobleman of Quraysh belonging to the house of Banū Asad b. ʿAbd al-ʿUzzā (*al-Iṣābah*, 2:97).
+His father was killed in the war of [[Ḥarb al-Fijār|al-Fijār]], at which Ḥakīm was present.[^i2.98] The war ended when Quraysh and Kinānah agreed to pay [[Banū Hawāzin|Hawāzin]] blood-money for their slain and handed over forty men as hostages, Ḥakīm among them; Hawāzin then forwent the blood and released them.[^s2.152]
 
-- **Full Paternal Lineage**: Ḥakīm b. Ḥizām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy al-Asadī al-Qurashī, Abū Khālid (*al-Iṣābah*, 2:97).
-- **Kinship with Khadījah ﵂**: He was the nephew of the Mother of the Believers, **[[Khadījah bint Khuwaylid]]** ﵂ (*al-Iṣābah*, 2:97).
-- **Birth Inside the Kaʿbah**: Ḥakīm possesses the unique historical distinction of having been born within the interior of the Sacred Kaʿbah (*al-Iṣābah*, 2:98).
-- **Birth Date & Longevity**: Born thirteen years before the Year of the Elephant (*ʿĀm al-Fīl*), five years before the birth of the Prophet ﷺ (*al-Iṣābah*, 2:98). He lived to the age of one hundred and twenty years, spending sixty years in the Jāhiliyyah and sixty years in Islam (*al-Iṣābah*, 2:98).
+He bought [[Zayd b. Ḥārithah]] at the market of ʿUkāẓ for four hundred dirhams for his aunt Khadījah, who later gave Zayd to the Prophet ﷺ.[^i2.495] The *rifādah* (the provisioning of the pilgrims) was in his hands when Islam came, and he did good works and maintained the ties of kinship.[^i2.98]
 
----
+## In Makkah before the Conquest
+He held the Prophet ﷺ in affection after the mission, but did not accept Islam until the year of the Conquest.[^i2.98] During [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|the confinement in the ravine of Abū Ṭālib]], [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] met him with a boy carrying wheat to Khadījah, seized him and tried to stop him. Abū al-Bakhtarī b. Hishām objected that it was food belonging to Ḥakīm's aunt, and when Abū Jahl persisted, struck Abū Jahl with a camel's jawbone.[^s2.378]
 
-## 2. Pre-Islamic Nobility & Friendship with the Prophet ﷺ
+He was also among the nobles of Quraysh who gathered in Dār al-Nadwah to consult on what to do about the Prophet ﷺ.[^s3.231]
 
-- In pre-Islamic times, Ḥakīm was entrusted with the office of *al-Rifādah* (providing food and provisions to the pilgrims), renowned for upholding ties of kinship and immense charity (*al-Iṣābah*, 2:98).
-- He maintained a warm friendship and deep affection for the Prophet ﷺ both before the prophetic commission and throughout the Makkan persecution (*al-Iṣābah*, 2:98).
-- He escaped with the survivors of Badr; whenever he took a solemn oath thereafter, he would declare: *«By the One Who saved me on the Day of Badr!»* (*al-Iṣābah*, 2:98).
+## Badr
+Ḥakīm marched to [[Ghazwat Badr al-Kubrā|Badr]] with the unbelievers,[^i2.98] although he was among those who at first held back from the march, until Abū Jahl reproached them with cowardice.[^s4.29] Some men of Quraysh, Ḥakīm among them, came to the Prophet's ﷺ basin. The Prophet ﷺ told his Companions to leave them, and of those who drank from it Ḥakīm alone was not killed.[^s4.31]
 
----
+When he heard how resolved the Muslims were, he urged [[ʿUtbah b. Rabīʿah]] to lead the people back and to take on the matter of his ally ʿAmr b. al-Ḥaḍramī. ʿUtbah agreed, but when Ḥakīm carried his message to Abū Jahl, Abū Jahl accused ʿUtbah of fear and refused to turn back.[^s4.32] In another report the Prophet ﷺ sent [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to tell Quraysh to go back, and Ḥakīm advised them to accept this sincere counsel.[^s4.33]
 
-## 3. Conversion at the Conquest of Makkah (8 AH)
+He later related that on that day he saw something like a striped cloth fall from the sky and cover the horizon, and the valley flowing with ants. It occurred to him that Muḥammad ﷺ was being supported by it, and the rout followed; these were the angels.[^s4.40] He escaped, and afterwards, when he swore an earnest oath, he would say, "By Him who saved me on the day of Badr."[^i2.98][^s4.31]
 
-Ḥakīm embraced Islam during the Supreme Conquest (**[[Fatḥ Makkah]]**) in the eighth year of the Hijrah (*al-Iṣābah*, 2:98).
-- Honouring his dignity and standing among Quraysh, the Messenger of Allāh ﷺ declared his residence a general sanctuary:
-  > «مَنْ دَخَلَ دَارَ أَبِي سُفْيَانَ فَهُوَ آمِنٌ، وَمَنْ دَخَلَ دَارَ حَكِيمِ بْنِ حِزَامٍ فَهُوَ آمِنٌ»
-  > *"Whoever enters the house of Abū Sufyān is safe, and whoever enters the house of Ḥakīm b. Ḥizām is safe!"* (*al-Iṣābah*, 2:98).
-- At **[[Ḥunayn]]**, the Prophet ﷺ bestowed upon him one hundred camels from the spoils of war (*al-Iṣābah*, 2:98). Ḥakīm subsequently embraced Islam with exemplary sincerity and asceticism, resolving never to take anything from anyone again (*al-Iṣābah*, 2:98).
+## The Conquest of Makkah
+It is reported that on the night he drew near [[Makkah al-Mukarramah|Makkah]], the Prophet ﷺ named Ḥakīm as one of four men of Quraysh whom he held too good for polytheism and for whom he desired Islam, the others being ʿAttāb b. Asīd, Jubayr b. Muṭʿim and [[Suhayl b. ʿAmr]].[^s5.219]
 
----
+When word of the Prophet's ﷺ advance reached Quraysh, [[Abū Sufyān b. Ḥarb|Abū Sufyān]], Ḥakīm and [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] went out seeking news.[^bukh4280] Scouts of the Muslims seized them,[^s5.215] and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ gave them protection and brought them to the Prophet ﷺ, where Ḥakīm and Budayl testified that there is no god but Allāh and that he is His Messenger.[^s5.216]
 
-## 4. Deeds of Righteousness in Islam
+Abū Sufyān and Ḥakīm asked whether Quraysh would be safe if they kept apart and held back their hands, and the Prophet ﷺ said that they would.[^s5.218] He declared, "Whoever enters the house of Ḥakīm b. Ḥizām is safe."[^i2.98][^s5.218] Ḥakīm's house was in the lower part of Makkah.[^s5.218]
 
-- **Pre-Islamic Deeds**: In an authentic tradition in the *Ṣaḥīḥ*, Ḥakīm inquired: *"O Messenger of Allāh! What think you of deeds of charity, emancipating slaves, and upholding kinship that I performed in the Jāhiliyyah; is there a reward for me in them?"* The Prophet ﷺ replied:
-  > «أَسْلَمْتَ عَلَى مَا سَلَفَ لَكَ مِنْ خَيْرٍ»
-  > *"You have accepted Islam with all the good you previously performed!"* (*al-Iṣābah*, 2:98).
-- **Sale of Dār al-Nadwah**: Ḥakīm held ownership of the historic municipal council chamber of Quraysh, **Dār al-Nadwah**. He sold it during the caliphate of Muʿāwiyah for one hundred thousand dirhams. When [[ʿAbdullāh b. al-Zubayr]] reproached him for selling a priceless ancestral heritage, Ḥakīm replied: *"O son of my brother! I have purchased with it a home in Paradise!"* and distributed every single dirham to the poor (*al-Iṣābah*, 2:98).
+## Ḥunayn and the Prophet's ﷺ counsel
+He was present at [[Ghazwat Ḥunayn|Ḥunayn]].[^i2.98] On the morning of the battle he, Abū Sufyān, Muʿāwiyah and [[Ṣafwān b. Umayyah]] looked down from a hill, watching to see which way it would turn.[^s5.317] He was one of those whose hearts were reconciled (*al-muʾallafah*), was given a hundred camels of the spoils, and his Islam then became good.[^i2.98]
 
----
+Ḥakīm related that he asked the Messenger of Allāh ﷺ and was given, and asked twice more and was given each time. The Prophet ﷺ then said, "Ḥakīm, this wealth is green and sweet. Whoever takes it with a generous soul is blessed in it, and whoever takes it with a covetous soul is not blessed in it, like one who eats and is not filled. The upper hand is better than the lower hand." Ḥakīm replied, "Messenger of Allāh, by Him who sent you with the truth, I will not take anything from anyone after you until I leave this world."[^bukh1472] In another report this took place at [[Ḥunayn]], where he asked for a hundred camels and then for another hundred; Ibn Abī al-Zinād said that he took only the first hundred and left the rest.[^s5.397]
 
-## 5. Demise
+He kept his vow. He refused the stipend that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and ʿUmar ﵁ offered him, so that ʿUmar called the Muslims to witness that he had offered Ḥakīm his due from the *fayʾ*, and Ḥakīm took nothing from anyone until he died.[^bukh1472]
 
-Ḥakīm b. Ḥizām passed away in Madīnah around the year fifty-four AH (or sixty AH) at the age of one hundred and twenty years (*al-Iṣābah*, 2:98).
+## Good works and trade
+In the Jāhiliyyah Ḥakīm freed a hundred slaves and provided mounts on a hundred camels, and after accepting Islam he did the same again.[^bukh2538] He asked the Prophet ﷺ whether there was any reward for the acts of piety he had done in the Jāhiliyyah, such as charity, freeing slaves and maintaining kinship.[^bukh1436] The Prophet ﷺ answered, "You have accepted Islam along with the good you did before."[^bukh2538] Ḥakīm then swore that he would not leave anything he had done in the Jāhiliyyah without doing the like of it in Islam.[^musl123]
 
----
+The Prophet ﷺ once sent him with a dīnār to buy a sacrificial animal. He bought one, sold it for two dīnārs, bought another for one and brought it back with a dīnār, and the Prophet ﷺ prayed that he be blessed in his trade.[^s10.209] It is related that he never sold anything without making a profit.[^s10.209]
 
-## 6. References
+## Narrations
+His ḥadīth are in the Six Books, and those who narrated from him include Saʿīd b. al-Musayyab, Mūsā b. Ṭalḥah and ʿUrwah.[^i2.97] Among them are "The upper hand is better than the lower hand; begin with those you maintain; and the best charity is that given from surplus"[^bukh1427] and the ruling that the two parties to a sale have the option so long as they have not parted.[^musl1532]
 
-1. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1415/1995, 2:97–98 (no. 1805).
+## After the Prophet ﷺ
+It is said that Ḥakīm led the funeral prayer over [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, though Jubayr b. Muṭʿim and al-Miswar b. Makhramah are also named.[^s11.283] He was among the few Companions who carried ʿUthmān's body out for burial.[^b10.325] After [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ was killed, Ḥakīm asked [[ʿAbdullāh b. al-Zubayr]] ﵁ how much his "brother" owed. ʿAbdullāh concealed it and said a hundred thousand, and Ḥakīm said that he did not think their wealth would cover it. ʿAbdullāh then asked what if it were two million two hundred thousand, and Ḥakīm said that he did not think they could bear it, and that if they were unable to pay any of it they should seek his help.[^bukh3129]
+
+He sold Dār al-Nadwah to Muʿāwiyah for a hundred thousand dirhams.[^i2.98] In another report the price was forty thousand dīnārs.[^b11.275] When Ibn al-Zubayr reproached him for selling the honour of Quraysh, he answered that honours were gone except piety, that he had bought the house in the Jāhiliyyah for a skin of wine, and that he would buy with it a house in Paradise.[^b11.275] He gave the whole price in charity.[^i2.98]
+
+## Death
+Ḥakīm lived a hundred and twenty years,[^musl1532] sixty of them reportedly in the Jāhiliyyah and sixty in Islam.[^b11.274] ʿUrwah said that he died when ten years of Muʿāwiyah's caliphate had passed.[^i2.98]
+
+## Disputed points
+- **His mother.** She is named as Ṣafiyyah, or, it is said, Fākhitah or Zaynab bint Zuhayr b. al-Ḥārith b. Asad b. ʿAbd al-ʿUzzā.[^i2.97]
+- **The year of his death.** The years 50, 54, 58 and 60 AH are all given.[^i2.98] Al-Bukhārī gave 60, at the age of a hundred and twenty, citing Ibrāhīm b. al-Mundhir.[^i2.98] [[Ibn Kathīr]] holds 54 to be the sound view.[^b11.273][^b11.276]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
+- *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr.
+
+[^i2.97]: *al-Iṣābah*, no. 1805 (2:97).
+[^i2.98]: *al-Iṣābah*, no. 1805 (2:98), in part from al-Zubayr b. Bakkār, Mūsā b. ʿUqbah and al-Wāqidī.
+[^i2.196]: *al-Iṣābah*, no. 2159 (2:196).
+[^i2.495]: *al-Iṣābah*, 2:495, from Hishām b. al-Kalbī and others.
+[^i6.422]: *al-Iṣābah*, no. 8984 (6:422).
+[^bukh1427]: *Ṣaḥīḥ al-Bukhārī*, no. 1427.
+[^bukh1436]: *Ṣaḥīḥ al-Bukhārī*, no. 1436.
+[^bukh1472]: *Ṣaḥīḥ al-Bukhārī*, no. 1472.
+[^bukh2538]: *Ṣaḥīḥ al-Bukhārī*, no. 2538.
+[^bukh3129]: *Ṣaḥīḥ al-Bukhārī*, no. 3129.
+[^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280, from ʿUrwah.
+[^musl123]: *Ṣaḥīḥ Muslim*, no. 123.
+[^musl1532]: *Ṣaḥīḥ Muslim*, no. 1532.
+[^s2.152]: *Subul al-Hudā*, 2:152.
+[^s2.378]: *Subul al-Hudā*, 2:378.
+[^s3.231]: *Subul al-Hudā*, 3:231, from Ibn Isḥāq and others.
+[^s4.29]: *Subul al-Hudā*, 4:29.
+[^s4.31]: *Subul al-Hudā*, 4:31.
+[^s4.32]: *Subul al-Hudā*, 4:32.
+[^s4.33]: *Subul al-Hudā*, 4:33, from al-Wāqidī and others.
+[^s4.40]: *Subul al-Hudā*, 4:40, from al-Bayhaqī.
+[^s5.215]: *Subul al-Hudā*, 5:215, from Mūsā b. ʿUqbah.
+[^s5.216]: *Subul al-Hudā*, 5:216, from Mūsā b. ʿUqbah and al-Wāqidī.
+[^s5.218]: *Subul al-Hudā*, 5:218, from Mūsā b. ʿUqbah.
+[^s5.219]: *Subul al-Hudā*, 5:219, from Ibn ʿAsākir, from ʿAṭāʾ.
+[^s5.317]: *Subul al-Hudā*, 5:317, from Mūsā b. ʿUqbah.
+[^s5.397]: *Subul al-Hudā*, 5:397, citing al-Bukhārī, Muslim and others, in al-Wāqidī's wording.
+[^s10.209]: *Subul al-Hudā*, 10:209, from Ibn Saʿd and others.
+[^s11.283]: *Subul al-Hudā*, 11:283.
+[^b10.325]: *al-Bidāyah wa-l-Nihāyah*, 10:325, from al-Wāqidī and Sayf b. ʿUmar.
+[^b11.273]: *al-Bidāyah wa-l-Nihāyah*, 11:273.
+[^b11.274]: *al-Bidāyah wa-l-Nihāyah*, 11:274, from al-Bukhārī and others.
+[^b11.275]: *al-Bidāyah wa-l-Nihāyah*, 11:275.
+[^b11.276]: *al-Bidāyah wa-l-Nihāyah*, 11:276.
