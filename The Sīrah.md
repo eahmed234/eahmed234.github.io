@@ -314,7 +314,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Bashīr b. Saʿd]] ﵁ — *Badri veteran, named as the first of the Anṣār to pledge allegiance at Saqīfat Banī Sāʿidah, and father of al-Nuʿmān b. Bashīr*
 - [[Qatādah b. al-Nuʿmān]] ﵁ — *Badri veteran whose gouged eye was miraculously restored by the hand of the Prophet ﷺ at Uḥud*
 - [[Saʿd b. Zayd al-Ashhalī]] ﵁ — *Badrī of the Anṣār, commander of the horsemen at Dhū Qarad and of the expedition to demolish the idol Manāt*
-- [[Aws b. Khawlī]] ﵁ — *Badri veteran who represented the Anṣār in descending into the sacred grave of the Prophet ﷺ*
+- [[Aws b. Khawlī]] ﵁ — *Anṣārī veteran of Badr who was admitted to the washing and the grave of the Prophet ﷺ*
 - [[Khawwāt b. Jubayr]] ﵁ — *Badri veteran, knight of the Prophet ﷺ, and veteran of all major campaigns*
 - [[Mālik b. al-Dukhshum]] ﵁ — *Badri veteran falsely accused of hypocrisy whom the Prophet ﷺ declared a believer who said 'Lā ilāha illā Allāh'*
 - [[ʿĀṣim b. ʿAdī]] ﵁ — *Chieftain of Banū al-ʿAjlān, deputy over Qubāʾ and the Upper Quarter at Badr, and centenarian companion*
