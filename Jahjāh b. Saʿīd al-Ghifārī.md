@@ -28,13 +28,13 @@ Jahjāh b. Saʿīd al-Ghifārī ﵁, of [[Banū Ghifār]], was a Companion known
 
 ## Acceptance of Islam
 
-Jahjāh came with a group of his people who wished to embrace Islam. They attended the sunset prayer with the Messenger of Allāh ﷺ, who on finishing it told each man present to take the hand of the one sitting beside him. The report goes on to say that before becoming Muslim Jahjāh drank the milk of seven ewes, and that after becoming Muslim he could not finish the milk of one.[^i1.622] The report comes through a single narrator, Mūsā b. ʿUbaydah,[^i1.622] who is graded weak.[^i1.622t]
+Jahjāh came with a group of his people who wished to embrace Islam. They attended the sunset prayer with the Messenger of Allāh ﷺ, who on finishing it told each man present to take the hand of the one sitting beside him. Before becoming Muslim, it is reported, Jahjāh drank the milk of seven ewes, and after becoming Muslim he could not finish the milk of one. The ḥadīth is *gharīb*, narrated by Mūsā b. ʿUbaydah alone from ʿUbayd al-Agharr,[^i1.622] and Mūsā is graded weak.[^i1.622t]
 
 ## The quarrel at al-Muraysīʿ
 
 Jahjāh took part in the campaign of al-Muraysīʿ as a hired man of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i1.622] When the fighting was over, the Muslims were at the water there, which was so scant that a bucket came up only half full. Jahjāh and Sinān b. Wabar al-Juhanī let down their buckets, which became entangled. The two quarrelled, and Jahjāh struck Sinān so that blood flowed. Sinān called out "O Anṣār!" and Jahjāh "O Muhājirūn!" (in one wording, "O [[Quraysh]]!"). Men of both sides came with drawn weapons, and a great strife almost broke out.[^s4.348]
 
-The Messenger of Allāh ﷺ came out and said: "What is this call of the Jāhiliyyah?" On being told that a man of the Muhājirūn had struck a man of the Anṣār, he said: «دعوها فإنها منتنة» ("Leave it, for it is foul").[^bukh4905] One report of Jābir describes the Muhājir as a playful man,[^bukh3518] and another calls the two who fought youths. In it the Prophet ﷺ, on learning that one had merely struck the other on the rear, said that there was then no harm, and that a man should help his brother whether he did wrong or was wronged: by stopping him if he did wrong.[^musl2584] Some of the Muhājirūn then spoke to [[ʿUbādah b. al-Ṣāmit]] and some of the Anṣār to Sinān, and Sinān gave up his claim.[^s4.348]
+The Messenger of Allāh ﷺ heard this and said: "What is this call of the Jāhiliyyah?" On being told that a man of the Muhājirūn had struck a man of the Anṣār, he said: «دعوها فإنها منتنة» ("Leave it, for it is foul").[^bukh4905] One report of Jābir describes the Muhājir as a playful man,[^bukh3518] and another calls the two who fought youths. In it the Prophet ﷺ, on learning that it was only that two youths had fought and one had struck the other on the rear, said that there was then no harm, and that a man should help his brother whether he did wrong or was wronged: by stopping him if he did wrong, and by helping him if he was wronged.[^musl2584] Some of the Muhājirūn then spoke to [[ʿUbādah b. al-Ṣāmit]] and some of the Anṣār to Sinān, and Sinān gave up his claim.[^s4.348]
 
 When Ibn Ubayy heard of the affair he said: "By Allāh, if we return to [[al-Madīnah al-Munawwarah|Madīnah]], the mightier will surely drive out of it the weaker." ʿUmar asked leave to strike off his head, but the Prophet ﷺ refused, so that people would not say that Muḥammad killed his companions.[^bukh4905] [[Sūrat al-Munāfiqūn]] came down about Ibn Ubayy.[^s4.354]
 
@@ -44,7 +44,7 @@ Jahjāh lived into the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁. He 
 
 ## Disputed points
 
-The man of the Anṣār is not named in the reports of Jābir. He is identified as Sinān, and the Muhājir as Jahjāh.[^i1.621b] In [[Mūsā b. ʿUqbah]]'s account of the campaign, however, the voices raised are those of Jahjāh and a man called Juʿāl, said to be of Banū Thaʿlabah.[^i1.588]
+The reports of Jābir name neither man. The Muhājir is identified as Jahjāh, and the man of the Anṣār as Sinān.[^i1.621b] In [[Mūsā b. ʿUqbah]]'s account of the campaign, however, the voices raised are those of Jahjāh and a man called Juʿāl, said to be of Banū Thaʿlabah.[^i1.588]
 
 ## References
 
