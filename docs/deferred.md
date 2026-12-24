@@ -3016,3 +3016,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · coverage — no page read states whether the sūrah is Makkan or Madinan; reading taken: the note says neither, and the old `madani` tag and `period` are removed
 - 2026-12-24 · rewrite · B11.252.04 — al-Bidāyah ties 24:12 to Abū Ayyūb and his wife, in a volume cited only for events after the Prophet's ﷺ death; reading taken: left out
 - 2026-12-24 · verify · S4.371.01 — the page does not show clearly whether Ibn Isḥāq's words run on to the sentence on 24:63–64; reading taken: the note cites 4:371 without naming him
+
+## Sūrat al-Anʿām
+- 2026-12-24 · ledger · S10.298.04 — «الحافظ» who answered al-Nawawī is not named on the page; reading taken: "al-Ḥāfiẓ", no name
+- 2026-12-24 · ledger · S10.299.07 — «مكان الزبور المبين» may be a misprint; reading taken: kept as printed (not about this sūrah)
