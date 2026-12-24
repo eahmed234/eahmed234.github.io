@@ -108,7 +108,7 @@ Scholars agreed that Makkah and Madīnah stand above all other lands and differe
 [^s3.253]: *Subul al-Hudā*, 3:253.
 [^s3.281]: *Subul al-Hudā*, 3:281.
 [^s3.282]: *Subul al-Hudā*, 3:282, from Abū Nuʿaym and Ibn ʿAsākir.
-[^s3.284]: *Subul al-Hudā*, 3:284, from the narration of al-Sharqī b. al-Quṭāmī.
+[^s3.284]: *Subul al-Hudā*, 3:284, from al-Zubayr b. Bakkār, through ʿUthmān b. ʿAbd al-Raḥmān al-Taymī and others of the people of Madīnah.
 [^s3.285]: *Subul al-Hudā*, 3:285, from the same narration.
 [^s3.286]: *Subul al-Hudā*, 3:286.
 [^s3.296]: *Subul al-Hudā*, 3:296, from Aḥmad and others.

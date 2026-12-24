@@ -2,7 +2,7 @@
 
 - pages read: K 2010, 4481, 5005; M 762, 810, 820, 2207.
 - taḥqīq: none used.
-- feeds: Ubayy b. Kaʿb
+- feeds: Ubayy b. Kaʿb, Sūrat al-Baqarah
 - skipped: isnāds; parallel wordings.
 - unsettled: none.
 

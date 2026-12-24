@@ -28,7 +28,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (3:370–409)"
 
 ## The opening verses and the Jews
 
-The words «Children of Israel, remember My favour» and «fulfil My covenant» (2:40) were addressed to the rabbis of the Jews, the covenant being the one laid upon them regarding the Prophet ﷺ when he came to them. The command not to confound truth with falsehood (2:42) was a command not to conceal the truth when they knew that Muḥammad ﷺ is the Messenger of Allāh.[^s3.376]
+The words «Children of Israel, remember My favour» and «fulfil My covenant» (2:40) were addressed to the rabbis of the Jews, the covenant being the one laid upon them regarding the Prophet ﷺ when he came to them. The command not to confound truth with falsehood (2:42) was a command not to mix truthfulness with lying, and the words that follow it forbade them to conceal the truth when they knew that Muḥammad ﷺ is the Messenger of Allāh.[^s3.376]
 
 Before the Prophet ﷺ came, the Jews of [[al-Madīnah al-Munawwarah|Madīnah]], when they fought the Arab polytheists near them, used to call on Allāh for victory over them through him. When there came to them what they knew, they disbelieved in it out of envy of the Arabs, though they knew that he was the Messenger of Allāh.[^s3.377]
 
@@ -104,6 +104,10 @@ An angel told the Prophet ﷺ to rejoice at two lights that no prophet before hi
 
 ## Recitation and memory
 
+The Prophet ﷺ said, "Do not make your houses graveyards. Satan flees from the house in which Sūrat al-Baqarah is recited."[^musl780] He asked [[Ubayy b. Kaʿb]] ﵁ which verse of the Book of Allāh was the greatest, and Ubayy answered, «Allāh, there is no god but He, the Living, the Self-Subsisting» (2:255). The Prophet ﷺ struck him on the chest and said, "By Allāh, may knowledge delight you, Abū al-Mundhir."[^musl810]
+
+This is Āyat al-Kursī. [[Abū Hurayrah]] ﵁, set to guard the *zakāh* of Ramaḍān, three times caught someone taking from the food. The third time the man told him to recite Āyat al-Kursī when he went to bed: a guardian from Allāh would stay with him, and no devil would come near him until morning. The Prophet ﷺ said, "He told you the truth, though he is a liar," and that it was a devil.[^bukh2311]
+
 [[Usayd b. Ḥuḍayr]] ﵁ was reciting the sūrah at night when his tethered horse became agitated, and it grew still when he fell silent. When he told the Prophet ﷺ, he was told that angels had drawn near to his voice.[^bukh5018] [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ said that the Messenger of Allāh ﷺ appointed him only because he had recited al-Baqarah.[^s6.299]
 
 At [[Ghazwat Ḥunayn|Ḥunayn]] the companions of Sūrat al-Baqarah were called back to the Prophet ﷺ.[^s5.322] Two explanations are given for naming the sūrah then: that it contains «How often has a small company overcome a large company by the permission of Allāh» (2:249), or that it contains «fulfil My covenant» (2:40) and the verse on the one who sells himself (2:207).[^s5.361] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁, standing at the cleft in [[al-Ṣafā]], swore that it was the standing place of the one to whom Sūrat al-Baqarah was revealed.[^s8.465]
@@ -117,6 +121,7 @@ At [[Ghazwat Ḥunayn|Ḥunayn]] the companions of Sūrat al-Baqarah were called
 
 [^bukh399]: *Ṣaḥīḥ al-Bukhārī*, no. 399.
 [^bukh1643]: *Ṣaḥīḥ al-Bukhārī*, no. 1643.
+[^bukh2311]: *Ṣaḥīḥ al-Bukhārī*, no. 2311.
 [^bukh4483]: *Ṣaḥīḥ al-Bukhārī*, no. 4483.
 [^bukh4486]: *Ṣaḥīḥ al-Bukhārī*, no. 4486.
 [^bukh4495]: *Ṣaḥīḥ al-Bukhārī*, no. 4495.
@@ -139,6 +144,8 @@ At [[Ghazwat Ḥunayn|Ḥunayn]] the companions of Sūrat al-Baqarah were called
 [^bukh5018]: *Ṣaḥīḥ al-Bukhārī*, no. 5018.
 [^musl125]: *Ṣaḥīḥ Muslim*, no. 125.
 [^musl302]: *Ṣaḥīḥ Muslim*, no. 302.
+[^musl780]: *Ṣaḥīḥ Muslim*, no. 780.
+[^musl810]: *Ṣaḥīḥ Muslim*, no. 810.
 [^s2.230]: *Subul al-Hudā*, 2:230, from Muslim.
 [^s2.231]: *Subul al-Hudā*, 2:231.
 [^s3.92]: *Subul al-Hudā*, 3:92, from the ḥadīth of Ibn Masʿūd.

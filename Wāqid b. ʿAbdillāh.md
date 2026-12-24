@@ -20,7 +20,7 @@ confederacy: "Ally of [[Banū ʿAdī]] b. Kaʿb"
 death: At the beginning of the caliphate of ʿUmar b. al-Khaṭṭāb
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
-primary_source: "*al-Iṣābah*, no. 9117 (6:465–466); *Subul al-Hudā*, 4:120; 6:16–18"
+primary_source: "*al-Iṣābah*, no. 9117 (6:465–466); *Subul al-Hudā*, 4:120; 6:16–18; *al-Bidāyah*, 10:206"
 ---
 
 # Wāqid b. ʿAbdillāh (واقد بن عبد الله التميمي) ﵁
@@ -31,6 +31,10 @@ Wāqid b. ʿAbdillāh al-Tamīmī al-Yarbūʿī ﵁ was a Companion known for sh
 ## Name and lineage
 
 He was Wāqid b. ʿAbdillāh b. ʿAbd Manāf b. ʿArīn b. Thaʿlabah b. Yarbūʿ b. Ḥanẓalah b. Mālik b. Zayd Manāh b. Tamīm, al-Tamīmī al-Ḥanẓalī al-Yarbūʿī, an ally of [[Banū ʿAdī]] b. Kaʿb.[^i6.465] It is said that he was also called Waqdān.[^i6.465] Ibn Mandah treated Wāqid b. ʿAbdillāh al-Yarbūʿī and Wāqid b. ʿAbdillāh al-Ḥanẓalī as two men; Ibn al-Athīr held that they are one.[^i6.497]
+
+## Islam and brotherhood
+
+Wāqid accepted Islam before [[Dār al-Arqam]], and the Messenger of Allāh ﷺ made him and [[Bishr b. al-Barāʾ]] b. Maʿrūr brothers.[^b10.206]
 
 ## The expedition to Nakhlah
 
@@ -46,9 +50,9 @@ Banū Yarbūʿ used to boast that the first man to kill one of the polytheists i
 >
 > "We gave our spears to drink of Ibn al-Ḥaḍramī at Nakhlah, when Wāqid kindled the war."[^i6.465]
 
-## Badr
+## Badr and after
 
-Wāqid was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i6.465][^s4.120]
+Wāqid was present at [[Ghazwat Badr al-Kubrā|Badr]][^i6.465][^s4.120] and at what came after it.[^b10.206]
 
 ## Death and remembrance
 
@@ -58,7 +62,9 @@ He died at the beginning of the caliphate of ʿUmar ﵁.[^i6.466] A man told Sa�
 
 1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 6, pp. 465–466 (no. 9117), 497 (no. 9215).
 2. *Subul al-Hudā war-Rashād*, vol. 4, p. 120; vol. 6, pp. 16–18.
+3. *al-Bidāyah wa-l-Nihāyah*, vol. 10, p. 206.
 
+[^b10.206]: *al-Bidāyah wa-l-Nihāyah*, 10:206.
 [^i6.465]: *al-Iṣābah*, no. 9117 (6:465); Waqdān and Badr from Mūsā b. ʿUqbah, Badr also from Ibn Isḥāq; the Nakhlah account from Ibn Isḥāq, through ʿUrwah b. al-Zubayr; the boast and the verse from Abū ʿUbaydah.
 [^i6.466]: *al-Iṣābah*, no. 9117 (6:465–466); the naming through Saʿīd b. al-Musayyab; the death from Ibn Abī Ḥātim, from his father.
 [^i6.497]: *al-Iṣābah*, no. 9215 (6:497).

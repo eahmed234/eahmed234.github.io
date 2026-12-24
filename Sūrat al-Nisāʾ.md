@@ -55,6 +55,10 @@ The command to obey Allāh, the Messenger and those in authority (4:59) came dow
 
 ʿĀʾishah ﵂ had heard the Prophet ﷺ say that no prophet falls ill without being given the choice between this world and the next. In the illness in which he died, his voice very hoarse, she heard him reciting «﴿مع الذين أنعم الله عليهم من النبيين والصديقين والشهداء والصالحين﴾» (4:69), and knew that he had been given the choice.[^bukh4586]
 
+Before [[Ghazwat al-Khandaq|the Trench]], Ḥuyayy b. Akhṭab and others came to Makkah and called [[Quraysh]] to war against the Prophet ﷺ. [[Abū Sufyān b. Ḥarb|Abū Sufyān]] asked the Jews, as the people of the first Book, whether the religion of Quraysh or that of Muḥammad was better, and they answered that Quraysh were nearer to the truth than he. The verses on those given a portion of the Book who say that the disbelievers are better guided than the believers (4:51–55) came down about this.[^s4.363]
+
+[[Qatādah b. al-Nuʿmān]] ﵁ told of a household among his people called Banū Ubayriq. His uncle Rifāʿah b. Zayd bought a load of fine flour and put it in an upper room of his, which was broken into by night. The long report of this is about the coming down of «Do not be an advocate for the treacherous» (4:105). Al-Tirmidhī called it *gharīb*: one transmitter alone gave it a connected chain, and others related it as *mursal*.[^i2.407]
+
 When the Prophet ﷺ withdrew from his wives, people said that he had divorced them. ʿUmar ﵁ learned from him that he had not, and called out at the door of the mosque that the Messenger of Allāh ﷺ had not divorced his wives. The verse on those who spread abroad any matter of safety or fear that reaches them (4:83) came down, and ʿUmar said that it was he who had drawn out the truth of that matter.[^musl1479]
 
 ## Uḥud
@@ -78,7 +82,7 @@ Verse 4:94 orders those who go out in the way of Allāh to verify, and not to te
 - A party that included [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵁ found a man of much property who declared that there is no god but Allāh, and al-Miqdād killed him. The Prophet ﷺ asked how he would fare with that declaration on the morrow, and the verse came down.[^s6.233]
 - A man of [[Banū Sulaym]] driving sheep greeted some Companions, who took the greeting for a mere shield, killed him and brought the sheep to the Prophet ﷺ.[^s6.233][^s6.234]
 - ʿAbdullāh b. Abī Ḥadrad said that during [[Sariyyat Baṭn Iḍam]], ʿĀmir b. al-Aḍbaṭ greeted the party with the greeting of Islam, and Muḥallim b. Jaththāmah killed him over something that had been between them and took his camel and goods; the verse came down concerning the party.[^s6.190]
-- In a report from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], the Prophet ﷺ refused to ask forgiveness for Muḥallim, who died within the hour and was cast out by the earth after burial. The Prophet ﷺ said that the earth accepts worse men, but that Allāh wished to admonish them; the body was covered with stones on a mountain, and the verse came down.[^s6.234]
+- In a report from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], the Prophet ﷺ refused to ask forgiveness for Muḥallim, who then died and was cast out by the earth after burial. The Prophet ﷺ said that the earth accepts worse men, but that Allāh wished to admonish them; the body was covered with stones on a mountain, and the verse came down.[^s6.234]
 
 ## Prayer in travel, danger and cold
 
@@ -136,10 +140,12 @@ As the army of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] was returning, [
 [^musl3021]: *Ṣaḥīḥ Muslim*, no. 3021.
 [^musl3023]: *Ṣaḥīḥ Muslim*, no. 3023.
 [^musl3025]: *Ṣaḥīḥ Muslim*, no. 3025.
+[^i2.407]: *al-Iṣābah*, no. 2672 (2:407), from al-Tirmidhī and al-Ṭabarī.
 [^s2.398]: *Subul al-Hudā*, 2:398, from al-Balādhurī and Ibn Mandah.
 [^s3.179]: *Subul al-Hudā*, 3:179.
 [^s3.320]: *Subul al-Hudā*, 3:320.
 [^s4.77]: *Subul al-Hudā*, 4:77.
+[^s4.363]: *Subul al-Hudā*, 4:363.
 [^s5.38]: *Subul al-Hudā*, 5:38.
 [^s5.244]: *Subul al-Hudā*, 5:244, from Ibn ʿĀʾidh and al-Azraqī.
 [^s5.245]: *Subul al-Hudā*, 5:245, from al-Azraqī, ʿAbd al-Razzāq and others.
