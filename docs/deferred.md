@@ -2790,3 +2790,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · I2.55.08 — «وكان مع ذلك جبانا» follows Abū ʿUbaydah's words and may or may not be his; reading taken: stated in the entry with no speaker named
 - 2026-12-24 · ledger · I2.56.10 — who added "120 years" is unclear (Ibn al-Barqī or Ibn Hishām); reading taken: both named as possible, no speaker to be named in the note
+- 2026-12-24 · rewrite · S5.104.06 / I3.52.07 — the *Dīwān* ties the "al-Miqdād's horsemen" line to ʿUyaynah's raid and *Subul* to the verses on Dhū Qarad; reading taken: the two are told as one episode
