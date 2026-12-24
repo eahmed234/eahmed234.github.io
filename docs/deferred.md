@@ -2122,3 +2122,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · I6.79.07 — Ibn al-Athīr distinguishes «الأول» from the man killed at al-Yamāmah, and «الأول» is not named; reading taken: "the first", as printed, with no identification in the entry
 - 2026-12-24 · verify · B 9:505 — the list of the dead of al-Yamāmah has «وسلمة بن مسعود. وقيل: مسعود بن سنان», which may or may not mean this man; reading taken: not used
+## Maʿn b. ʿAdī
+- 2026-12-24 · ledger · I6.151.09 — the page does not show where the report opening «فبلغنا» ends, or who says «فبلغنا» (I6.151.07); reading taken: no speaker named for «فبلغنا», and the death at al-Yamāmah entered as its own statement with a note
