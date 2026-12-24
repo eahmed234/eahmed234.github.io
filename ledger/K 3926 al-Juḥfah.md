@@ -46,6 +46,20 @@ Jābir (Abū al-Zubayr thinks he traced it to the Prophet ﷺ): the people of Ma
 > قيل: سميت بذلك لأن السيل أجحفها في وقت أي ذهب بأهلها. ويقال لها: مهيعة. وهي على ثلاث مراحل من مكة على طريق المدينة
 Editor: it is said it was so named because a flood once swept away its people; it is called Mahyaʿah, three stages from Makkah on the road to Madīnah.
 
+### M1181.03 · taḥqīq · gloss
+> هي ميقات لهم ولأهل مصر
+Editor: it (al-Juḥfah) is the station for them (the people of al-Shām) and for the people of Egypt.
+
+## Added at verify: the editors on 4:23, Rābigh
+
+### S4.23.91 · taḥqīq · gloss
+> كانت قرية كبيرة، ذات منبر، على طريق مكة على أربع مراحل، وهي ميقات أهل مصر والشام، إن لم يمروا على المدينة
+Editors: it was a large village with a minbar, on the road to Makkah, at four stages; it is the station of the people of Egypt and al-Shām if they do not pass through Madīnah.
+
+### S6.13.91 · matn · plain
+> على ماء يقال له أحياء من بطن رابغ [على عشرة أميال من الجحفة وأنت تريد قديدا على يسار الطريق
+(ʿUbaydah met Abū Sufyān) at a water called Aḥyāʾ in the bed of Rābigh, ten miles from al-Juḥfah on the left of the road as one goes to Qudayd.
+
 ### K7038.01 · matn · plain
 > رأيت كأن امرأة سوداء ثائرة الرأس، خرجت من المدينة، حتى قامت بمهيعة وهي الجحفة فأولت أن وباء المدينة نقل إليها
 The Prophet ﷺ said: I saw (in a dream) a black woman with dishevelled hair leave Madīnah and stop at Mahyaʿah, which is al-Juḥfah; I took it that the epidemic of Madīnah had been moved there.

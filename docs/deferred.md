@@ -2914,3 +2914,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S2.453.03 — ʿĀmir b. Salamah al-Ḥanafī says «جاءنا» without naming Banū Ḥanīfah; reading taken: "came to them", told under the dealings of Banū Ḥanīfah on the strength of the nisbah and Hajar
 ## al-Juḥfah
 - 2026-12-24 · rewrite · S6.15.13 — the gharīb gives «على خمس مراحل من مكة ونحو ثلثي مرحلة من المدينة», whose second figure does not fit the first; the editor of Muslim (no. 1181) has three stages from Makkah; reading taken: five stages from Makkah with the editor's figure beside it, the distance from Madīnah left out
+- 2026-12-24 · verify · S4.23.91 — the editors of *Subul* (4:23 n. 1) give a third figure, four stages from Makkah; reading taken: the note gives five, three and four side by side and prefers none
