@@ -491,3 +491,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 07:23	Banū ʿAdī	1	60	0	0	-	-	-	clean
 2026-12-24 07:24	Sūrat Yā-Sīn	1	47	0	0	-	-	-	clean
 2026-12-24 07:24	Banū Salimah	1	84	0	2	2	0	0	fixed
+2026-12-24 07:28	Tabūk	1	78	1	0	1	0	0	fixed, re-audit
+2026-12-24 07:29	Tabūk	2	85	0	0	-	-	-	passed
