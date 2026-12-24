@@ -26,7 +26,7 @@ aliases:
   - Tufayl b. Amr
   - Dhu al-Nur
   - Dhū al-Nūr
-primary_source: "*al-Iṣābah*, 3:422–424 (no. 4273); *Subul al-Hudā*, 2:417–418, 6:210"
+primary_source: "*al-Iṣābah*, 3:422–424 (no. 4273); *Subul al-Hudā*, 2:417–418, 6:210, 6:336–337"
 ---
 
 # al-Ṭufayl b. ʿAmr al-Dawsī (الطفيل بن عمرو الدوسي)
@@ -36,7 +36,7 @@ primary_source: "*al-Iṣābah*, 3:422–424 (no. 4273); *Subul al-Hudā*, 2:417
 
 ## Lineage and family
 
-He was al-Ṭufayl b. ʿAmr b. Ṭarīf b. al-ʿĀṣ b. Thaʿlabah b. Sulaym b. Fahm b. Ghanm b. Daws al-Dawsī. It is also said that he was the son of ʿAbd ʿAmr b. ʿAbdillāh b. Mālik b. ʿAmr b. Fahm, and according to another account he was al-Ṭufayl b. ʿAmr b. Ḥumamah.[^i3.422] His father was ʿAmr b. Ṭarīf.[^i4.536] His sons included ʿAmr[^i4.536] and Dhābil,[^i2.335] from whom the report of the delegation of Khufāf b. Naḍlah is narrated.[^s6.329]
+He was al-Ṭufayl b. ʿAmr b. Ṭarīf b. al-ʿĀṣ b. Thaʿlabah b. Sulaym b. Fahm b. Ghanm b. Daws al-Dawsī. It is also said that he was the son of ʿAbd ʿAmr b. ʿAbdillāh b. Mālik b. ʿAmr b. Fahm, and according to another account he was al-Ṭufayl b. ʿAmr b. Ḥumamah.[^i3.422] His sons included ʿAmr[^i4.536] and Dhābil,[^i2.335] from whom the report of the delegation of Khufāf b. Naḍlah is narrated.[^s6.329]
 
 ## Acceptance of Islam
 
@@ -46,13 +46,13 @@ He followed the Prophet ﷺ when he left, told him what Quraysh had said, and re
 
 ## The light
 
-He told the Prophet ﷺ that he was obeyed among his people, and asked him to pray for a sign that would help him call them; the Prophet ﷺ said: "O Allāh, give him a sign."[^s2.417] In another wording the prayer was "O Allāh, give him light", and this was why he was named Dhū al-Nūr.[^i3.424] On a dark, rainy night, on a mountain path overlooking his people's settlement, a light like a lamp appeared between his eyes. Fearing that they would think it a disfigurement that had befallen him for leaving their religion, he asked for it to be elsewhere than his face, and it moved to the tip of his whip, like a hanging lantern.[^s2.417] It used to give him light on dark nights.[^i3.424]
+He told the Prophet ﷺ that he was obeyed among his people, and asked him to pray for a sign that would help him call them; the Prophet ﷺ said: "O Allāh, give him a sign."[^s2.417] In another wording the prayer was "O Allāh, give him light", and this was why he was named Dhū al-Nūr.[^i3.424] On a dark, rainy night, on a mountain path overlooking his people's settlement, a light like a lamp appeared between his eyes. Fearing that they would think it a disfigurement that had befallen him for leaving their religion, he asked for it to be elsewhere than his face, and it moved to the tip of his whip, like a hanging lantern.[^s2.417][^s6.337] It used to give him light on dark nights.[^i3.424]
 
 ## Calling Daws
 
-His father, a very old man, came to him, and al-Ṭufayl told him to keep away, for he had become a Muslim. His father replied that his son's religion was his own; he washed, purified his clothes and accepted Islam.[^s2.417] His wife did the same, but his mother did not accept Islam.[^s2.418] When he called Daws, according to one report [[Abū Hurayrah]] alone answered him.[^i3.424]
+His father, a very old man, came to him, and al-Ṭufayl told him to keep away, for he had become a Muslim. His father replied that his son's religion was his own; he washed, purified his clothes and accepted Islam.[^s2.417][^s6.337] His wife did the same, but his mother did not accept Islam.[^s2.418] When he called Daws, according to one report [[Abū Hurayrah]] alone answered him.[^i3.424]
 
-Al-Ṭufayl came to the Prophet ﷺ with his companions and said that Daws had disobeyed and refused, and asked him to invoke Allāh against them. It was said, "Daws are destroyed," but he said: «اللهم اهد دوسا وأت بهم» ("O Allāh, guide Daws and bring them").[^bukh2937][^bukh4392][^bukh6397][^musl2524] In another report al-Ṭufayl complained that fornication had defeated his efforts with Daws, and the Prophet ﷺ, after praying for them, told him to go back to his people and be gentle with them.[^s2.418] Al-Ṭufayl said that this was not what he had wanted, and the Prophet ﷺ answered that there were many like him among them.[^i3.424]
+Al-Ṭufayl came to the Prophet ﷺ with his companions and said that Daws had disobeyed and refused, and asked him to invoke Allāh against them. It was said, "Daws are destroyed," but he said: «اللهم اهد دوسا وأت بهم» ("O Allāh, guide Daws and bring them").[^bukh2937][^bukh4392][^bukh6397][^musl2524] In another report Daws were slow to answer, al-Ṭufayl complained that fornication had defeated his efforts with them, and the Prophet ﷺ, after praying for them, told him to go back to his people and be gentle with them.[^s2.418] In one account, when the Prophet ﷺ prayed for them, al-Ṭufayl said that this was not what he had wanted, and the Prophet ﷺ answered that there were many like him among them.[^i3.424]
 
 He also offered the Prophet ﷺ a strong fortress and protection, a stronghold that Daws had held in the Jāhiliyyah. The Prophet ﷺ declined, because of what Allāh had kept in store for the [[al-Anṣār|Anṣār]].[^musl116]
 
@@ -64,19 +64,17 @@ In another report al-Ṭufayl stayed in his people's land, calling them to Islam
 
 ## Dhū al-Kaffayn and al-Ṭāʾif
 
-In Shawwāl of 8 AH, when the Prophet ﷺ intended to march to [[al-Ṭāʾif]], he sent al-Ṭufayl to destroy Dhū al-Kaffayn, a wooden idol that had belonged to ʿAmr b. Ḥumamah al-Dawsī. He ordered him to seek reinforcement from his people and to meet him at al-Ṭāʾif. Al-Ṭufayl went quickly, destroyed the idol and set it alight, saying: «يا ذا الكفين لست من عبادكا» ("O Dhū al-Kaffayn, I am not one of your worshippers"), adding that his people's birth was older than the idol's and that he had stuffed fire into its heart.[^s6.210]
+In Shawwāl of 8 AH, when the Prophet ﷺ intended to march to [[al-Ṭāʾif]], he sent al-Ṭufayl to destroy Dhū al-Kaffayn, a wooden idol that had belonged to ʿAmr b. Ḥumamah al-Dawsī. He ordered him to seek reinforcement from his people and to meet him at al-Ṭāʾif. Al-Ṭufayl went quickly, destroyed the idol and set it alight, saying: «يا ذا الكفين لست من عبادكا» ("O Dhū al-Kaffayn, I am not one of your worshippers"), adding "our birth is older than yours" and that he had stuffed fire into its heart.[^s6.210]
 
 Four hundred of his people came down with him in haste and reached the Prophet ﷺ at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] four days after his arrival.[^s6.210] It is said that al-Ṭufayl brought a catapult and testudos (covered siege devices used to approach and breach walls), though others name Yazīd b. Zamʿah or Khālid b. Saʿīd.[^s5.385][^s6.210] When the people of al-Azd were asked who would carry their banner, al-Ṭufayl named al-Nuʿmān b. al-Rāziyah al-Lahbī, who used to carry it in the Jāhiliyyah, and the answer was approved.[^s6.210]
 
 ## Later life and death
 
-After the Prophet's ﷺ death, when the Arabs [[Ḥurūb al-Riddah|apostatised]], al-Ṭufayl went out with the Muslims until they had finished with Ṭulayḥah, and then marched with them to al-Yamāmah, accompanied by his son ʿAmr.[^s6.337] In the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ he dreamed that his head was shaved, that a bird came out of his mouth, that a woman admitted him into her womb, and that his son sought him urgently but could not reach him.[^i3.423] His companions said that he had seen something good, but he gave his own interpretation: his head would fall, the bird was his spirit, the woman was the earth in which he would be buried, and his son would strive for the martyrdom that he himself would gain.[^s6.337][^i3.423] Al-Ṭufayl was killed at al-Yamāmah. His son was severely wounded there and was later martyred in the year of al-Yarmūk, in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^s6.337]
+After the Prophet's ﷺ death, when the Arabs [[Ḥurūb al-Riddah|apostatised]], al-Ṭufayl went out with the Muslims until they had finished with Ṭulayḥah, and then marched with them to al-Yamāmah, accompanied by his son ʿAmr.[^s6.337] In the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ he dreamed that his head was shaved, that a bird came out of his mouth, that a woman admitted him into her womb, and that his son sought him urgently but could not reach him.[^i3.423] His companions said that he had seen something good, but he gave his own interpretation: his head would fall, the bird was his spirit, the woman was the earth in which he would be buried, and his son would strive for the martyrdom that he himself would gain.[^s6.337]
 
-It is reported that he said [[Ubayy b. Kaʿb]] ﵁ had taught him to recite the Qurʾān and that he had given Ubayy a bow as a gift; the report is judged *gharīb* (uncorroborated), and its narrator did not hear from al-Ṭufayl.[^i3.423][^i3.424] Al-Baghawī reckoned that al-Ṭufayl settled in al-Shām.[^i3.422]
+The place of his death is disputed. It is said that he was martyred at al-Yamāmah, the view of Ibn Saʿd, following Ibn al-Kalbī; at [[Ghazwat al-Yarmūk|al-Yarmūk]], the view of Ibn Ḥibbān; or at Ajnādīn, the view of [[Mūsā b. ʿUqbah]], from Ibn Shihāb, and of Abū al-Aswad, from ʿUrwah.[^i3.424] According to [[Ibn Isḥāq]] he was killed at al-Yamāmah, where his son was severely wounded; the son was later martyred in the year of al-Yarmūk, in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^s6.337] It is likewise stated that it was the son who was martyred at al-Yarmūk, and the father at al-Yamāmah.[^i4.536]
 
-## Disputes over the place of his death
-
-Ibn Saʿd, following Ibn al-Kalbī, says that he was martyred at al-Yamāmah; Ibn Ḥibbān says at al-Yarmūk; and [[Mūsā b. ʿUqbah]], from Ibn Shihāb, and Abū al-Aswad, from ʿUrwah, say at Ajnādīn.[^i3.424] In the account of his son ʿAmr, it is the son who was martyred at al-Yarmūk and the father at al-Yamāmah.[^i3.424][^i4.536]
+Al-Baghawī reckoned that al-Ṭufayl settled in al-Shām.[^i3.422] It is reported that al-Ṭufayl said [[Ubayy b. Kaʿb]] ﵁ had taught him to recite the Qurʾān and that he had given Ubayy a bow as a gift; the report is judged *gharīb*, and its narrator did not hear from al-Ṭufayl.[^i3.423][^i3.424]
 
 ## References
 

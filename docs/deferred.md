@@ -1838,3 +1838,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S6.210.04 — the subject of «وقدم بدبابة ومنجنيق» is not named; reading taken: "he came with a testudo and a catapult", apparently al-Ṭufayl
 - 2026-12-23 · ledger · S6.210.05 — the speaker of «يا معشر الأزد» is not named, and «اللهي» in the text stands against «اللهبي» in the gloss; reading taken: speaker unnamed, al-Lahbī
 - 2026-12-23 · rewrite · M116 / S 2:418 — al-Ṭufayl emigrated when the Prophet ﷺ did (Muslim) against his staying with Daws until after al-Khandaq (Subul); reading taken: Muslim's first, the other as "another report", neither reconciled
+- 2026-12-23 · verify · I3.423.05 / S6.337.06 — in the dream's interpretation the son seeks martyrdom and does not attain it (al-Iṣābah), or strives to gain what his father gained (Subul); reading taken: Subul's wording, footnoted to Subul alone
