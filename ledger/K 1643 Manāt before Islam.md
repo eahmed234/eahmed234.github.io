@@ -2,7 +2,7 @@
 
 - pages read: K 1643, K 4861 and M 1277 in full.
 - taḥqīq: M 1277, editor's notes on «إساف ونائلة».
-- feeds: Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt
+- feeds: Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt, al-Marwah
 - skipped: the rest of the reports on the saʿy between al-Ṣafā and al-Marwah that does not concern Manāt.
 - unsettled: none.
 

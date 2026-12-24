@@ -519,7 +519,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Masjid al-Ḥarām]] — *The Inviolable Sanctuary, the Mother Mosque, and Universal Qiblah*
 - [[Zamzam]] — *The Primordial Well of the Sanctuary, drink of Ismāʿīl, and legacy of ʿAbd al-Muṭṭalib*
 - [[al-Ṣafā]] — *The hill where the Prophet ﷺ called the clans of Quraysh, and where the going to al-Marwah begins*
-- [[al-Marwah]] — *The White Quartz Crest and terminus of the ritual Saʿy*
+- [[al-Marwah]] — *The hill across the valley from al-Ṣafā, where the going between the two ends*
 - [[Ḥirāʾ]] — *Jabal al-Nūr; the Peak of Solitude and Dawn of Prophetic Revelation*
 - [[Jabal Abū Qubays]] — *The Ancient Mountain of Makkah, repository of the Black Stone during the Deluge*
 - [[Dār al-Arqam]] — *The house by al-Ṣafā where the Prophet ﷺ worshipped in secret*
