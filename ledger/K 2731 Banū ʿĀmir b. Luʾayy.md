@@ -89,3 +89,49 @@ Sufyān said: Saʿd b. Khawlah was a man of Banū ʿĀmir b. Luʾayy.
 > وأم شريك إحدى نساء بني عامر بن لؤي
 Umm Sharīk was one of the women of Banū ʿĀmir b. Luʾayy.
 - note: the sentence follows her report that she consulted the Prophet ﷺ about killing geckos and he ordered them killed.
+
+## Added at verification (S 2:400, 4:377–378, 5:224; I 3:71, 4:107)
+
+### S2.400.21 · matn · qīla
+> سليط بن عمرو بن عبد شمس القرشي العامري، ويقال إنه أول من هاجر إلى الحبشة
+Salīṭ b. ʿAmr b. ʿAbd Shams al-Qurashī al-ʿĀmirī; it is said that he was the first to emigrate to al-Ḥabashah.
+
+### S4.377.21 · matn · plain
+> ذكر قتل علي بن أبي طالب رضي الله عنه عمرو بن عبد ود العامري
+The account of ʿAlī b. Abī Ṭālib's killing of ʿAmr b. ʿAbd Wudd al-ʿĀmirī.
+
+### S4.377.22 · matn · via
+> فعبر عكرمة، ونوفل بن عبد الله، وضرار بن الخطاب، وهبيرة بن أبي وهب، وعمرو بن عبد ود
+ʿIkrimah, Nawfal b. ʿAbdullāh, Ḍirār b. al-Khaṭṭāb, Hubayrah b. Abī Wahb and ʿAmr b. ʿAbd Wudd crossed (the trench).
+
+### S4.378.21 · matn · plain
+> وكان عمرو بن عبد ود قد قاتل يوم بدر حتى أثبتته الجراحة، وارتث فلم يشهد أحدا
+ʿAmr b. ʿAbd Wudd had fought at Badr until wounds disabled him; he was carried off and did not attend Uḥud.
+
+### S4.378.22 · matn · via
+> وكان من شجعان المشركين وأبطالهم المسمين
+He was one of the brave men and named champions of the polytheists.
+
+### S4.378.23 · matn · plain
+> فلما وقف هو وخيله دعا إلى البراز، فقام علي بن أبي طالب
+When he and his horse stood, he called for single combat, and ʿAlī b. Abī Ṭālib rose.
+
+### S4.378.24 · matn · plain
+> وسمع رسول الله صلى الله عليه وآله وسلم التكبير فعرف أن عليا قد قتله
+The Messenger of Allāh ﷺ heard the *takbīr* and knew that ʿAlī had killed him.
+
+### S5.224.21 · matn · plain
+> كان أسلم، ثم ارتد، فشفع فيه عثمان يوم الفتح، فحقن دمه، وأسلم بعد ذلك فقبل إسلامه، وحسن إسلامه بعد ذلك
+(ʿAbdullāh b. Saʿd b. Abī Sarḥ) had accepted Islam, then apostatised; ʿUthmān interceded for him on the day of the Conquest, so his blood was spared; he accepted Islam afterwards, it was accepted from him, and his Islam was good.
+
+### S5.224.22 · matn · plain
+> وكان فارس بني عامر بن لؤي المقدم فيهم
+He was the foremost horseman of Banū ʿĀmir b. Luʾayy.
+
+### I3.71.21 · matn · qīla
+> وقيل: إن الذي أصاب سعدا أبو أمامة الجشمي
+It is said that the one who hit Saʿd was Abū Umāmah al-Jushamī.
+
+### I4.107.21 · matn · via
+> وقال الواقدي: أخذه أبوه بعد أن رجع من الحبشة ففتنه عن دينه، فأظهر الرجوع، وخرج معهم إلى بدر ففر إلى المسلمين
+Al-Wāqidī said: his father seized him after he returned from al-Ḥabashah and pressed him to leave his religion, and he made a show of returning; he went out with them to Badr and fled to the Muslims.

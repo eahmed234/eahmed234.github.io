@@ -2964,3 +2964,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū ʿĀmir b. Luʾayy
 - 2026-12-24 · rewrite · S2.377.13, S 5:397 — Hishām b. ʿAmr and Ḥuwayṭib are called «العامري» without "b. Luʾayy" on the page; reading taken: both counted as of this clan
+- 2026-12-24 · verify · S 5:398 — «سهل بن عمرو … وأخوه سهيل بن عمرو، أعطاه مائة» has a singular pronoun, so it is unclear whether Sahl too received a hundred; reading taken: Sahl "is named with him among the recipients", no amount given for him
+- 2026-12-24 · verify · S 4:377 — ʿAmr b. ʿAbd Wudd is called «العامري» without "b. Luʾayy"; reading taken: "al-ʿĀmirī" in the clan's note

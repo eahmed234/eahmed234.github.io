@@ -26,7 +26,7 @@ primary_source: "*Subul al-Hudā*, 1:420, 5:48–63; *Ṣaḥīḥ al-Bukhārī*
 # Banū ʿĀmir b. Luʾayy (بنو عامر بن لؤي)
 *A clan of Quraysh, the clan of Suhayl b. ʿAmr and of Sawdah, Mother of the Believers*
 
-**Banū ʿĀmir b. Luʾayy** were a clan of [[Quraysh]]. Hishām b. al-Kalbī held that they and Banū Kaʿb b. Luʾayy were the two branches of undoubted pure descent, unlike Sāmah and ʿAwf, about whom there was dispute.[^s5.73] Their chief man at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] was [[Suhayl b. ʿAmr]] ﵁, the orator of Quraysh, who negotiated the truce with the Prophet ﷺ and later accepted Islam.[^i3.177][^s5.52]
+**Banū ʿĀmir b. Luʾayy** were a clan of [[Quraysh]]. Hishām b. al-Kalbī held that they and Banū Kaʿb b. Luʾayy were the two branches of undoubted pure descent, unlike Sāmah and ʿAwf, about whom there was dispute.[^s5.73] At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the truce was undertaken for Quraysh by [[Suhayl b. ʿAmr]] ﵁ of this clan, the orator of Quraysh, who later accepted Islam.[^i3.177][^s5.52]
 
 ## Lineage and quarters
 
@@ -38,17 +38,17 @@ When [[Quṣayy b. Kilāb|Quṣayy]] took charge of the House and of [[Makkah al
 
 One of the names given for the man who wrote the document of Quraysh against [[Banū Hāshim]] is Hishām b. ʿAmr b. al-Ḥārith al-ʿĀmirī.[^s2.377] Hishām ﵁ kept up ties with Banū Hāshim while they were confined with [[Banū al-Muṭṭalib]] in the *Shiʿb* (the ravine), sending them camels loaded with food by night, and none did more than he to annul the document.[^s2.413]
 
-A number of the clan emigrated to [[Abyssinia|al-Ḥabashah]]. Among them were Ḥāṭib b. ʿAmr ﵁, who is said to have been the first to emigrate there;[^s2.398] Saʿd b. Khawlah ﵁;[^s2.399] al-Sakrān b. ʿAmr ﵁, brother of Suhayl, and Salīṭ b. ʿAmr ﵁;[^s2.400] [[ʿAbdullāh b. Suhayl]] ﵁;[^s2.401] ʿAbdullāh b. Makhramah ﵁;[^s2.403] Mālik b. Zamʿah ﵁;[^s2.405] and Abū Sabrah b. Abī Ruhm ﵁.[^s2.407] The women included [[Sawdah bint Zamʿah]] ﵂ and Sahlah[^s2.408] and Umm Kulthūm,[^s2.409] daughters of Suhayl. Sawdah had been married to al-Sakrān; after his death the Prophet ﷺ married her, the first woman he married after [[Khadījah bint Khuwaylid|Khadījah]] ﵂.[^i8.196]
+A number of the clan emigrated to [[Abyssinia|al-Ḥabashah]]. Among them were Ḥāṭib b. ʿAmr ﵁[^s2.398] and Salīṭ b. ʿAmr ﵁, each of whom is said to have been the first to emigrate there;[^s2.398][^s2.400] Saʿd b. Khawlah ﵁;[^s2.399] al-Sakrān b. ʿAmr ﵁, brother of Suhayl;[^s2.400] [[ʿAbdullāh b. Suhayl]] ﵁;[^s2.401] ʿAbdullāh b. Makhramah ﵁;[^s2.403] Mālik b. Zamʿah ﵁;[^s2.405] and Abū Sabrah b. Abī Ruhm ﵁.[^s2.407] The women included [[Sawdah bint Zamʿah]] ﵂ and Sahlah[^s2.408] and Umm Kulthūm,[^s2.409] daughters of Suhayl. Sawdah had been married to al-Sakrān; after his death the Prophet ﷺ married her, the first woman he married after [[Khadījah bint Khuwaylid|Khadījah]] ﵂.[^i8.196]
 
-[[ʿAbdullāh b. Umm Maktūm]] ﵁, of this clan, was the son of Khadījah's maternal uncle. He accepted Islam early in Makkah and was among the first Emigrants to [[al-Madīnah al-Munawwarah|Madīnah]], and the Prophet ﷺ used to leave him as his deputy there during most of his campaigns.[^i4.495] Khadījah's mother, Fāṭimah bint Zāʾidah, was also of Banū ʿĀmir,[^i8.99] as was Qutaylah bint ʿAbd al-ʿUzzā, the mother of [[Asmāʾ bint Abī Bakr]] ﵄.[^i8.13]
+[[ʿAbdullāh b. Umm Maktūm]] ﵁, of this clan, was the son of Khadījah's maternal uncle. He accepted Islam early in Makkah and was among the first Emigrants to [[al-Madīnah al-Munawwarah|Madīnah]], and the Prophet ﷺ used to leave him as his deputy there during most of his campaigns.[^i4.495] Khadījah's mother, Fāṭimah bint Zāʾidah, was also of Banū ʿĀmir,[^i8.99] as was the mother of [[Asmāʾ bint Abī Bakr]] ﵄, Qatlah or Qutaylah bint ʿAbd al-ʿUzzā.[^i8.13]
 
 When the Prophet ﷺ sought someone's protection on his way back from [[al-Ṭāʾif]], he sent to Suhayl, who replied that Banū ʿĀmir b. Luʾayy did not grant protection against Banū Kaʿb.[^s2.440]
 
 ## Badr and al-Khandaq
 
-Members of the clan stood on both sides at [[Ghazwat Badr al-Kubrā|Badr]]. Suhayl was among those who urged Quraysh to march out.[^s4.21] He was taken captive by [[Mālik b. al-Dukhshum]] and released when Mikraz b. Ḥafṣ was held in his place until the ransom was sent.[^s4.69][^s4.70] His son ʿAbdullāh, whom he had forced from his religion on his return from al-Ḥabashah, went out with the polytheists and fled to the Muslims.[^i4.107] Saʿd b. Khawlah was also among those present at Badr.[^bukh3991]
+Members of the clan stood on both sides at [[Ghazwat Badr al-Kubrā|Badr]]. Suhayl was among those who urged Quraysh to march out.[^s4.21] He was taken captive by [[Mālik b. al-Dukhshum]] and released when Mikraz b. Ḥafṣ was held in his place until the ransom was sent.[^s4.69][^s4.70] His son ʿAbdullāh, whom he had seized on his return from al-Ḥabashah and pressed to leave his religion until he made a show of returning, went out with the polytheists and fled to the Muslims.[^i4.107] Saʿd b. Khawlah was also among those present at Badr.[^bukh3991]
 
-At [[Ghazwat al-Khandaq|al-Khandaq]], the man who shot [[Saʿd b. Muʿādh]] ﵁ with an arrow, calling himself Ibn al-ʿAriqah, was Ḥibbān b. ʿAbd Manāf of Banū ʿĀmir b. Luʾayy.[^i3.71]
+At [[Ghazwat al-Khandaq|al-Khandaq]], ʿAmr b. ʿAbd Wudd al-ʿĀmirī, one of the champions of the polytheists, was among the horsemen who forced their way across the trench. Wounds received at Badr had kept him from Uḥud. He called for single combat, and [[ʿAlī b. Abī Ṭālib]] ﵁ killed him.[^s4.377][^s4.378] The man who shot [[Saʿd b. Muʿādh]] ﵁ with an arrow there, calling himself Ibn al-ʿAriqah, was Ḥibbān b. ʿAbd Manāf of Banū ʿĀmir b. Luʾayy; it is also said that the one who hit Saʿd was Abū Umāmah al-Jushamī.[^i3.71]
 
 ## Al-Ḥudaybiyah
 
@@ -56,13 +56,15 @@ At [[Ghazwat al-Khandaq|al-Khandaq]], the man who shot [[Saʿd b. Muʿādh]] ﵁
 
 Quraysh sent Suhayl, with Ḥuwayṭib b. ʿAbd al-ʿUzzā ﵁, a fellow clansman,[^s5.397] and Mikraz b. Ḥafṣ, to make the settlement, on condition that the Prophet ﷺ not enter Makkah that year.[^s5.52] Suhayl objected to "al-Raḥmān" at the head of the document and had "In Your name, O Allāh" written instead, and he had "Muḥammad b. ʿAbdullāh" written in place of the title of Messenger of Allāh. He also stipulated that any man of Quraysh who came to the Prophet ﷺ be sent back, even if he followed his religion.[^bukh2731]
 
-Before the document was finished, Suhayl's son [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁, who had been severely tortured for his Islam, came hobbling in his fetters and threw himself among the Muslims. Suhayl demanded his return.[^bukh2731] The Prophet ﷺ told Abū Jandal to be patient, for Allāh would make a way out for him, and that the Muslims would not break faith.[^s5.56] His brother ʿAbdullāh was among the witnesses to the settlement.[^s5.56]
+Before the document was finished, Suhayl's son [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁, who had been severely tortured for his Islam, came hobbling in his fetters and threw himself among the Muslims. Suhayl demanded his return.[^bukh2731] The Prophet ﷺ told Abū Jandal to be patient, for Allāh would make a way out for him, and that the Muslims would not break faith. His brother ʿAbdullāh was among the witnesses to the settlement.[^s5.56]
 
-Another man of the clan, Khunays b. Jābir, was afterwards hired to carry a letter asking for the return of [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] ﵁.[^s5.61] Abū Baṣīr was handed over to him and killed him on the road. Suhayl swore to have the blood-money paid, and Abū Sufyān swore that it would not be.[^s5.62] Abū Jandal later escaped and joined Abū Baṣīr on the coast,[^bukh2731] where he was given command of the band. After Abū Baṣīr's death he came to the Prophet ﷺ.[^s5.63]
+Another man of the clan, Khunays b. Jābir, was afterwards hired to carry a letter asking for the return of [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] ﵁.[^s5.61] Abū Baṣīr was handed over to him and his companion, and killed Khunays on the road. Suhayl swore to have the blood-money paid, and Abū Sufyān swore that it would not be.[^s5.61][^s5.62] Abū Jandal later escaped and joined Abū Baṣīr on the coast,[^bukh2731] where he was given command of the band. After Abū Baṣīr's death he came to the Prophet ﷺ.[^s5.63]
 
 ## The Conquest and after
 
-Suhayl was among those who gathered men to fight at the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.227] When the Prophet ﷺ prevailed, Suhayl shut himself in his house and sent to his son ʿAbdullāh to seek safety for him, which the Prophet ﷺ granted. Suhayl then went out to [[Ghazwat Ḥunayn|Ḥunayn]] still a polytheist, and accepted Islam at al-Jiʿrānah.[^s5.250] Of the spoils of [[Ḥunayn]] he, his brother Sahl[^s5.398] and Ḥuwayṭib were each given a hundred camels.[^s5.397][^i3.177]
+Suhayl was among those who gathered men to fight at the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.227] When the Prophet ﷺ prevailed, Suhayl shut himself in his house and sent to his son ʿAbdullāh to seek safety for him, which the Prophet ﷺ granted. Suhayl then went out to [[Ghazwat Ḥunayn|Ḥunayn]] still a polytheist, and accepted Islam at al-Jiʿrānah.[^s5.250] Of the spoils of [[Ḥunayn]], Suhayl and Ḥuwayṭib were each given a hundred camels;[^s5.397][^s5.398][^i3.177] Suhayl's brother Sahl is named with him among the recipients.[^s5.398]
+
+ʿAbdullāh b. Saʿd b. Abī Sarḥ ﵁, the foremost horseman of Banū ʿĀmir b. Luʾayy, had accepted Islam and then apostatised. On the day of the Conquest [[ʿUthmān b. ʿAffān]] ﵁ interceded for him and his life was spared; he accepted Islam afterwards and was good in it.[^s5.224]
 
 When the Prophet ﷺ died and most of the people of Makkah thought of turning back from Islam, Suhayl stood and addressed them, and they desisted.[^b8.172]
 
@@ -99,12 +101,15 @@ When the Prophet ﷺ died and most of the people of Makkah thought of turning ba
 [^s4.21]: *Subul al-Hudā*, 4:21.
 [^s4.69]: *Subul al-Hudā*, 4:69, from Ibn Isḥāq.
 [^s4.70]: *Subul al-Hudā*, 4:70.
+[^s4.377]: *Subul al-Hudā*, 4:377, from Ibn Isḥāq and Muḥammad b. ʿUmar.
+[^s4.378]: *Subul al-Hudā*, 4:378.
 [^s5.52]: *Subul al-Hudā*, 5:52.
 [^s5.56]: *Subul al-Hudā*, 5:56.
 [^s5.61]: *Subul al-Hudā*, 5:61.
 [^s5.62]: *Subul al-Hudā*, 5:62.
 [^s5.63]: *Subul al-Hudā*, 5:63.
 [^s5.73]: *Subul al-Hudā*, 5:73.
+[^s5.224]: *Subul al-Hudā*, 5:224.
 [^s5.227]: *Subul al-Hudā*, 5:227, from Ibn Isḥāq and Muḥammad b. ʿUmar.
 [^s5.250]: *Subul al-Hudā*, 5:250, from Muḥammad b. ʿUmar.
 [^s5.397]: *Subul al-Hudā*, 5:397.
