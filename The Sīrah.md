@@ -356,7 +356,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Murārah b. al-Rabīʿ]] ﵁ — *Badri veteran and one of the three penitent Companions forgiven in Sūrat al-Tawbah*
 - [[Hilāl b. Umayyah]] ﵁ — *Badri veteran, occasion of Liʿān, and one of the three penitents forgiven in Sūrat al-Tawbah*
 - [[Bishr b. al-Barāʾ]] ﵁ — *Veteran of Badr and martyr of Khaybar*
-- [[al-Ṭufayl b. ʿAmr al-Dawsī]] ﵁ — *Dhū al-Nūr; Chieftain of Daws and heroic martyr of al-Yamāmah*
+- [[al-Ṭufayl b. ʿAmr al-Dawsī]] ﵁ — *Dhū al-Nūr, who called Daws to Islam and was sent to destroy the idol Dhū al-Kaffayn*
 - [[Abū Hurayrah]] ﵁ — *Preserver of Hadith who joined the Prophet ﷺ at Khaybar*
 - [[al-Aṣbagh b. ʿAmr al-Kalbī]] ﵁ — *Paramount king of Banū Kalb at Dūmat al-Jandal who embraced Islam*
 - [[Tumāḍir bint al-Aṣbagh]] ﵂ — *Princess of Banū Kalb, wife of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁*
