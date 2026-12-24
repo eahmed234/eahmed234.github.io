@@ -28,7 +28,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (3:370–409)"
 
 ## The opening verses and the Jews
 
-The words «Children of Israel, remember My favour» and «fulfil My covenant» (2:40) were addressed to the rabbis of the Jews, the covenant being the one laid upon them regarding the Prophet ﷺ when he came to them. The command not to confound truth with falsehood (2:42) was a command not to mix truthfulness with lying, and the words that follow it forbade them to conceal the truth when they knew that Muḥammad ﷺ is the Messenger of Allāh.[^s3.376]
+The words «Children of Israel, remember My favour» and «fulfil My covenant» (2:40) were addressed to the rabbis of the Jews, the covenant being the one laid upon them regarding the Prophet ﷺ when he came to them. Ibn ʿAbbās took the command not to confound truth with falsehood (2:42) as one not to mix truthfulness with lying, and the words that follow it as forbidding them to conceal the truth when they knew that Muḥammad ﷺ is the Messenger of Allāh. Qatādah took it as a command not to mix Judaism and Christianity with Islam.[^s3.376]
 
 Before the Prophet ﷺ came, the Jews of [[al-Madīnah al-Munawwarah|Madīnah]], when they fought the Arab polytheists near them, used to call on Allāh for victory over them through him. When there came to them what they knew, they disbelieved in it out of envy of the Arabs, though they knew that he was the Messenger of Allāh.[^s3.377]
 
@@ -66,6 +66,8 @@ When the new moon of Dhū al-Qaʿdah of the year 7 appeared, the month in which 
 
 Kaʿb b. ʿUjrah ﵁ was carried to the Prophet ﷺ with lice falling over his face. Finding that Kaʿb had no sheep, the Prophet ﷺ told him to shave his head and to fast three days or feed six poor persons, half a *ṣāʿ* each. Kaʿb said that the verse of ransom (2:196) came down about him in particular and applies to all.[^bukh4517]
 
+The people of Yemen used to make the pilgrimage without provisions, saying that they were those who put their trust in Allāh, and when they came to Makkah they begged from the people. Then Allāh sent down «Take provision, and the best provision is piety» (2:197).[^bukh1523]
+
 ʿUkāẓ, Majannah and Dhū al-Majāz were markets in the Jāhiliyyah, and people held it sinful to trade in the pilgrimage seasons; then came down «There is no blame on you in seeking bounty from your Lord» (2:198).[^bukh4519]
 
 [[Quraysh]] and those who followed their religion, called the Ḥums, used to stand at al-Muzdalifah while the other Arabs stood at [[ʿArafāt]]. With Islam, Allāh commanded the Prophet ﷺ to go to ʿArafāt, stand there and press on from it, as in «Then press on from where the people press on» (2:199).[^bukh4520]
@@ -88,7 +90,7 @@ The sister of [[Maʿqil b. Yasār]] ﵁ was divorced, and her husband sought her
 
 ## Prayer
 
-[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the Messenger of Allāh ﷺ used to pray on his mount, facing wherever it faced, as he came from [[Makkah al-Mukarramah|Makkah]] to Madīnah, and that «Wherever you turn, there is the Face of Allāh» (2:115) came down about this.[^musl700]
+[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the Messenger of Allāh ﷺ used to pray on his mount, facing wherever it faced, as he came from [[Makkah al-Mukarramah|Makkah]] to Madīnah, and that «Wherever you turn, there is the Face of Allāh» (2:115) came down about this. These were voluntary prayers; he did not pray the obligatory prayers on his mount.[^musl700]
 
 [[Zayd b. Arqam]] ﵁ said that people used to speak to one another during the prayer until «Guard the prayers and the middle prayer, and stand before Allāh devoutly» (2:238) came down, and they were commanded to be silent.[^bukh4534] On the day of [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ said that the enemy had kept them from the middle prayer until the sun set.[^bukh4533]
 
@@ -123,6 +125,7 @@ At [[Ghazwat Ḥunayn|Ḥunayn]] the companions of Sūrat al-Baqarah were called
 
 [^bukh399]: *Ṣaḥīḥ al-Bukhārī*, no. 399.
 [^bukh402]: *Ṣaḥīḥ al-Bukhārī*, no. 402.
+[^bukh1523]: *Ṣaḥīḥ al-Bukhārī*, no. 1523, from Ibn ʿAbbās; Ibn ʿUyaynah narrates it from ʿIkrimah as *mursal*.
 [^bukh1643]: *Ṣaḥīḥ al-Bukhārī*, no. 1643.
 [^bukh2311]: *Ṣaḥīḥ al-Bukhārī*, no. 2311.
 [^bukh4483]: *Ṣaḥīḥ al-Bukhārī*, no. 4483.

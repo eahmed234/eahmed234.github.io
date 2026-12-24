@@ -132,7 +132,8 @@ From al-Zubayr b. Bakkār's narration: the children of Ḥimyar b. Sabaʾ and of
 
 ### S3.283.02 · matn · via
 > ثعلبة أبو الأوس والخزرج
-(Among ʿAmr's sons:) Thaʿlabah, the father of al-Aws and al-Khazraj.
+(Among ʿAmr's sons:) Thaʿlabah, the forefather ("father") of al-Aws and al-Khazraj.
+- note: the lineages on 3:195 end «الخزرج بن حارثة» and «الأوس بن حارثة», so «أبو» is used here of a forefather.
 
 ### S4.256.02 · matn · via
 > قتل منهم يوم أحد سبعون
@@ -145,3 +146,7 @@ Ubayy b. Kaʿb: sixty-four of the Anṣār were struck down at Uḥud, and six o
 ### S4.256.04 · matn · via
 > ومن الأنصار خمسة وثمانون
 (In the names to be listed in *al-ʿUyūn*) eighty-five were of the Anṣār.
+
+### S5.12.71 · matn · plain
+> لا تبقين دارا من دور الأوس إلا فرقتهم فيها، فمن سخط فلا يرغم الله إلا أنفه، فابعث إلى داري أول دورهم، ففرقهم في دور الأوس فقتلوهم
+(Usayd b. al-Ḥuḍayr, of the men of Banū Qurayẓah being put to death:) "Leave no quarter of al-Aws without distributing them in it … and send to my quarter first." So he distributed them among the quarters of al-Aws, and they put them to death.

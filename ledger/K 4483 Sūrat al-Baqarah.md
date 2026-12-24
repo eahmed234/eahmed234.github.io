@@ -1,6 +1,6 @@
 # Sūrat al-Baqarah — Ṣaḥīḥayn (coverage pass)
 
-- pages read: K 402, 2311, 4483, 4505, 4507, 4508, 4510, 4512, 4516, 4517, 4520, 4528, 4529, 4533, 4534, 4993; M 125, 302, 700, 780, each report whole.
+- pages read: K 402, 1523, 2311, 4483, 4505, 4507, 4508, 4510, 4512, 4516, 4517, 4520, 4528, 4529, 4533, 4534, 4993; M 125, 302, 700, 780, each report whole.
 - taḥqīq: none entered.
 - feeds: Sūrat al-Baqarah
 - skipped: the verse headings printed between reports; isnāds.
@@ -147,3 +147,12 @@ The third time the man told him: "When you go to your bed, recite Āyat al-Kurs�
 ### K2311.03 · matn · plain
 > أما إنه قد صدقك وهو كذوب تعلم من تخاطب منذ ثلاث ليال يا أبا هريرة؟ قال: لا، قال: ذاك شيطان
 The Prophet ﷺ said: "He told you the truth, though he is a liar. Do you know to whom you have been speaking for three nights, Abū Hurayrah?" He said: "No." He said: "That was a devil."
+
+### K1523.01 · matn · plain
+> كان أهل اليمن يحجون ولا يتزودون، ويقولون: نحن المتوكلون، فإذا قدموا مكة سألوا الناس، فأنزل الله تعالى: ﴿وتزودوا فإن خير الزاد التقوى﴾
+Ibn ʿAbbās: the people of Yemen used to make the pilgrimage without taking provisions, saying "We are those who put their trust in Allāh"; when they came to Makkah they begged from the people, so Allāh sent down «Take provision, and the best provision is piety».
+- note: al-Bukhārī adds that Ibn ʿUyaynah narrated it from ʿAmr from ʿIkrimah as *mursal*.
+
+### M700.31 · matn · plain
+> كان رسول الله صلى الله عليه وآله وسلم يسبح على الراحلة قبل أي وجه توجه. ويوتر عليها. غير أنه لا يصلي عليها المكتوبة
+Ibn ʿUmar: the Messenger of Allāh ﷺ used to pray voluntary prayers on his mount, whichever way it faced, and pray the *witr* on it, but he did not pray the obligatory prayers on it.

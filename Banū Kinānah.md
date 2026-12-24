@@ -12,7 +12,7 @@ tags:
   - makkah
   - unverified
 lineage: "The descendants of Kinānah b. Khuzaymah b. Mudrikah"
-primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3058, 3491; *Ṣaḥīḥ Muslim*, no. 2276; *Subul al-Hudā*, 1:280–287, 2:152, 4:14–22, 4:388, 5:45, 5:200–220, 6:200–201, 6:402"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3058, 3491; *Ṣaḥīḥ Muslim*, no. 2276; *Subul al-Hudā*, 1:280–287, 2:152, 4:14–22, 4:182, 4:218, 4:388, 5:45, 5:200–220, 6:200–201, 6:402"
 ---
 
 # Banū Kinānah (بنو كنانة)
@@ -44,19 +44,23 @@ On the campaign of [[Ghazwat al-Abwāʾ|al-Abwāʾ]] in the second year of the [
 
 When Quraysh were setting out for [[Ghazwat Badr al-Kubrā|Badr]], they remembered the blood between them and Banū Bakr, and feared being attacked from behind. [[Iblīs]] appeared to them in the form of [[Surāqah b. Mālik b. Juʿshum]], one of the nobles of Banū Kinānah, and offered them his protection against Kinānah.[^s4.22]
 
+### Uḥud
+
+The army that [[Abū Sufyān b. Ḥarb|Abū Sufyān]] gathered for [[Ghazwat Uḥud|Uḥud]] was nearly three thousand strong, from Quraysh, their allies and the Aḥābīsh.[^s4.182] Al-Ḥulays b. Zabbān, then the chief of the Aḥābīsh, passed Abū Sufyān as he was striking the corner of the mouth of the dead [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ with the butt of his spear. He called out to Banū Kinānah to see what the chief of Quraysh was doing to his cousin. Abū Sufyān asked him to keep it hidden, for it had been a slip.[^s4.218]
+
 ### The Trench
 
 At [[Ghazwat al-Khandaq|the Trench]], Banū Kinānah were in the besieging camp. In one report the Prophet ﷺ told [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ to go among the enemy and warn Quraysh, Banū Kinānah and Qays that they would be put in the front of the next day's fighting, so that the killing would fall on them; Ḥudhayfah delivered the message to Banū Kinānah and Qays.[^s4.388]
 
 ### Al-Ḥudaybiyah
 
-While the Prophet ﷺ was at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], al-Ḥulays b. ʿAlqamah al-Kinānī, one of the heads of the Aḥābīsh, asked Quraysh to let him go to him. The Prophet ﷺ said that he was of a people who honour the sacrificial camels, and had them sent out to him. Al-Ḥulays saw them garlanded, their hair eaten away from long detention, and the people unkempt after half a month and reciting the *talbiyah*. He cried out that such people should not be barred from the House and had come only for ʿumrah, and the Prophet ﷺ answered, "Yes, brother of Banū Kinānah." [[Ibn Isḥāq]], [[al-Wāqidī]] and [[Ibn Saʿd]] say instead that he did not reach the Prophet ﷺ, out of awe at what he had seen.[^s5.45]
+While the Prophet ﷺ was at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], al-Ḥulays b. ʿAlqamah al-Kinānī, one of the heads of the Aḥābīsh, asked Quraysh to let him go to him. The Prophet ﷺ said that he was of a people who honour the sacrificial camels, and had them sent out to him. Al-Ḥulays saw them garlanded, their hair eaten away from long detention, and the people unkempt after half a month and reciting the *talbiyah*. He cried out that such people should not be barred from the House and had come only for ʿumrah, and the Prophet ﷺ answered, "Yes, brother of Banū Kinānah." [[Ibn Isḥāq]], [[al-Wāqidī]] and [[Ibn Saʿd]] say that he did not reach the Prophet ﷺ, out of awe at what he had seen; it may be that the Prophet ﷺ spoke to him from a distance.[^s5.45]
 
 He went back and told Quraysh that he had not made his alliance with them to bar from the House someone who came to honour it. He swore that they must let the Prophet ﷺ do what he had come for, or he would lead the Aḥābīsh away as one man. He is not known to have accepted Islam.[^s5.45]
 
 ### The Conquest of Makkah
 
-At [[al-Ḥudaybiyah]], Banū Bakr entered into alliance with Quraysh and [[Banū Khuzāʿah]] with the Prophet ﷺ.[^s5.200][^s5.201] A night raid by Banū Bakr on Khuzāʿah, led by Nawfal b. Muʿāwiyah al-Diʾlī and secretly helped by men of Quraysh, was the cause of the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.200][^s5.201] When [[Abū Sufyān b. Ḥarb|Abū Sufyān]] came to [[al-Madīnah al-Munawwarah|Madīnah]] to repair the truce, [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ told him that he was the chief of Banū Kinānah and might declare protection between the people. He did so, and Quraysh told him on his return that it was worthless.[^s5.206][^s5.207][^s5.208]
+At [[al-Ḥudaybiyah]], Banū Bakr entered into alliance with Quraysh and [[Banū Khuzāʿah]] with the Prophet ﷺ.[^s5.200][^s5.201] A night raid by Banū Bakr on Khuzāʿah, led by Nawfal b. Muʿāwiyah al-Diʾlī and secretly helped by men of Quraysh, was the cause of the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.200][^s5.201] When Abū Sufyān came to [[al-Madīnah al-Munawwarah|Madīnah]] to repair the truce, [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ told him that he was the chief of Banū Kinānah and might declare protection between the people. He did so, and Quraysh told him on his return that it was worthless.[^s5.206][^s5.207][^s5.208]
 
 In the army that marched on [[Makkah al-Mukarramah|Makkah]], a contingent of Kinānah, from Banū Layth, Ḍamrah and Saʿd b. Bakr, numbered two hundred, and Abū Wāqid al-Laythī carried its banner. Told by [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] that they were Banū Bakr, Abū Sufyān called them people of ill omen, on whose account Muḥammad had marched against Quraysh.[^s5.220]
 
@@ -87,6 +91,8 @@ Wāthilah b. al-Asqaʿ al-Laythī came to the Prophet ﷺ in Madīnah as he was 
 [^s4.14]: *Subul al-Hudā*, 4:14.
 [^s4.17]: *Subul al-Hudā*, 4:17.
 [^s4.22]: *Subul al-Hudā*, 4:22.
+[^s4.182]: *Subul al-Hudā*, 4:182.
+[^s4.218]: *Subul al-Hudā*, 4:218.
 [^s4.388]: *Subul al-Hudā*, 4:388.
 [^s5.81]: *Subul al-Hudā*, 5:81.
 [^s5.82]: *Subul al-Hudā*, 5:82.

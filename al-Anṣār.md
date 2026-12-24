@@ -11,7 +11,7 @@ tags:
   - medina
   - unverified
 definition: "The people of [[al-Madīnah al-Munawwarah|Madīnah]], of al-Aws and al-Khazraj, who gave the Prophet ﷺ and the Muhājirūn shelter and help"
-lineage: "al-Aws and al-Khazraj, sons of Thaʿlabah b. ʿAmr Muzayqiyāʾ"
+lineage: "al-Aws and al-Khazraj, the sons of Ḥārithah, descended from Thaʿlabah b. ʿAmr Muzayqiyāʾ"
 composition: "[[al-Aws]] and [[al-Khazraj]]"
 territory: "[[al-Madīnah al-Munawwarah]] (Yathrib)"
 chieftains:
@@ -28,7 +28,7 @@ The Anṣār ("Helpers") were the two peoples of [[al-Madīnah al-Munawwarah|Mad
 
 ## In Yathrib before Islam
 
-Thaʿlabah, the father of al-Aws and al-Khazraj, was a son of ʿAmr Muzayqiyāʾ b. ʿĀmir Māʾ al-Samāʾ, the elder of the lords of Yemen.[^s3.283] When the people left Yemen, al-Aws, al-Khazraj and Banū Kaʿb b. ʿAmr set out for Yathrib. There al-Aws and al-Khazraj made an alliance with the Jews and lived by it for a long time, until [[Banū Qurayẓah|Qurayẓah]] and [[Banū al-Naḍīr|al-Naḍīr]], fearing they would be overcome, broke it.[^s3.284] A king from al-Shām, Abū Jubaylah, then killed the nobles of the Children of Israel, and al-Aws and al-Khazraj became the mightiest of the people of the town.[^s3.284][^s3.285]
+Al-Aws and al-Khazraj were the sons of Ḥārithah.[^s3.195] Their forefather Thaʿlabah was a son of ʿAmr Muzayqiyāʾ b. ʿĀmir Māʾ al-Samāʾ, the elder of the lords of Yemen.[^s3.283] When the people left Yemen, al-Aws, al-Khazraj and Banū Kaʿb b. ʿAmr set out for Yathrib. There al-Aws and al-Khazraj made an alliance with the Jews and lived by it for a long time, until [[Banū Qurayẓah|Qurayẓah]] and [[Banū al-Naḍīr|al-Naḍīr]], fearing they would be overcome, broke it.[^s3.284] A king from al-Shām, Abū Jubaylah, then killed the nobles of the Children of Israel, and al-Aws and al-Khazraj became the mightiest of the people of the town.[^s3.284][^s3.285]
 
 The day of Buʿāth, on which al-Aws were led by Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]],[^i1.234] left their leading body divided and their chiefs killed and wounded. [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ, towards their entering Islam.[^bukh3777]
 
@@ -36,7 +36,7 @@ The day of Buʿāth, on which al-Aws were led by Ḥuḍayr, the father of [[Usa
 
 In a pilgrimage season the Prophet ﷺ met a group of al-Khazraj at al-ʿAqabah. They had heard from the Jews of a prophet about to be sent; they believed him, and returned to call their people to Islam.[^s3.194] The following year twelve men of the Anṣār gave [[Bayʿat al-ʿAqabah al-Ūlā|the first pledge of al-ʿAqabah]],[^s3.197] and [[Muṣʿab b. ʿUmayr]] ﵁ went to teach them the Qurʾān.[^s3.197]
 
-Islam spread until no house in Yathrib was without a group of Muslims, and seventy men of them then travelled to the Prophet ﷺ.[^s3.201] At [[Bayʿat al-ʿAqabah al-Thāniyah|the second pledge of al-ʿAqabah]] they pledged to hear and obey, to spend in hardship and in ease, and to protect him as they protected themselves, their wives and their sons, with Paradise as their reward.[^s3.201] [[Kaʿb b. Mālik]] ﵁ put their number at seventy-three men and two women.[^s3.203] Twelve [[al-Nuqabāʾ|leaders]] (*nuqabāʾ*) were chosen from them, nine of al-Khazraj and three of al-Aws.[^s3.204]
+Islam spread until no house in Yathrib was without a group of Muslims, and seventy men of them then travelled to the Prophet ﷺ.[^s3.201] At [[Bayʿat al-ʿAqabah al-Thāniyah|the second pledge of al-ʿAqabah]] they pledged to hear and obey, to spend in hardship and in ease, and to protect him as they protected themselves, their wives and their sons, with Paradise as their reward.[^s3.201] When the meeting with the group of al-Khazraj is itself counted as a pledge, these two are the second and the third.[^s3.194][^s3.197][^s3.201] [[Kaʿb b. Mālik]] ﵁ put their number at seventy-three men and two women.[^s3.203] Twelve [[al-Nuqabāʾ|leaders]] (*nuqabāʾ*) were chosen from them, nine of al-Khazraj and three of al-Aws.[^s3.204]
 
 ## The hijrah and the brotherhood
 
@@ -52,7 +52,7 @@ At [[Ghazwat Uḥud|Uḥud]] two of their clans, [[Banū Salimah]] and Banū Ḥ
 
 During the siege of [[Ghazwat al-Khandaq|the Trench]] the Prophet ﷺ considered giving [[Ghaṭafān]] a third of the dates of Madīnah to turn back, and consulted Saʿd b. Muʿādh and [[Saʿd b. ʿUbādah]] ﵄.[^s4.376] Saʿd b. Muʿādh answered that now that Allāh had honoured them with Islam they would give Ghaṭafān nothing but the sword. The Prophet ﷺ left the matter to him, and Saʿd erased the writing.[^s4.377]
 
-Al-Aws were allies of Banū Qurayẓah. When the Prophet ﷺ gave the judgement on [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] to Saʿd b. Muʿādh, a man of their own, those of al-Aws who were present asked him to deal well with their allies. He judged that the grown men be killed, the women and children taken captive and the property divided, and the Prophet ﷺ said that he had judged by the judgement of Allāh.[^s5.11] Saʿd b. ʿUbādah and [[al-Ḥubāb b. al-Mundhir]] ﵄ then told the Prophet ﷺ that al-Aws disliked the killing because of that alliance. Saʿd b. Muʿādh replied that no one of al-Aws in whom there was good disliked it, and Usayd b. Ḥuḍayr asked that the prisoners be shared out among all the quarters of al-Aws.[^s5.12]
+Al-Aws were allies of Banū Qurayẓah. When the Prophet ﷺ gave the judgement on [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] to Saʿd b. Muʿādh, a man of their own, those of al-Aws who were present asked him to deal well with their allies. He judged that the grown men be killed, the women and children taken captive and the property divided, and the Prophet ﷺ said that he had judged by the judgement of Allāh.[^s5.11] Saʿd b. ʿUbādah and [[al-Ḥubāb b. al-Mundhir]] ﵄ then told the Prophet ﷺ that al-Aws disliked the killing because of that alliance. Saʿd b. Muʿādh replied that no one of al-Aws in whom there was good disliked it, and Usayd b. Ḥuḍayr asked that the condemned men be shared out among all the quarters of al-Aws. They were, and were put to death there.[^s5.12]
 
 In [[Ḥādithat al-Ifk|the affair of the slander]] al-Aws and al-Khazraj rose against each other until they were about to fight, while the Prophet ﷺ stood on the pulpit.[^bukh4141]
 
@@ -115,6 +115,7 @@ When he died, the Anṣār gathered to Saʿd b. ʿUbādah in [[Saqīfat Banī S�
 [^musl2506]: *Ṣaḥīḥ Muslim*, no. 2506.
 [^musl2508]: *Ṣaḥīḥ Muslim*, no. 2508.
 [^s3.194]: *Subul al-Hudā*, 3:194.
+[^s3.195]: *Subul al-Hudā*, 3:195.
 [^s3.197]: *Subul al-Hudā*, 3:197.
 [^s3.201]: *Subul al-Hudā*, 3:201.
 [^s3.203]: *Subul al-Hudā*, 3:203.
