@@ -52,7 +52,7 @@ In the report of ʿĀʾishah he stood on al-Ṣafā and addressed [[Fāṭimah a
 The people of Makkah asked the Prophet ﷺ to turn al-Ṣafā into gold for them and to move the mountains away so that they could farm. Jibrīl brought him word from his Lord that if he wished al-Ṣafā would become gold, but whoever of them disbelieved afterwards would be punished as no one else in all the worlds;[^s2.343] or, if he wished, the door of repentance and mercy would be opened to them. He chose the door of mercy.[^s2.344]
 
 ### Jibrīl and Isrāfīl
-In a report with a good (*ḥasan*) chain, the Prophet ﷺ was on al-Ṣafā with Jibrīl one day and told him that his family had not had a handful of flour that evening. Isrāfīl then came down and offered him the keys of the treasuries of the earth. Offered the choice of being a prophet and king or a prophet and servant, and motioned by Jibrīl to be humble, the Prophet ﷺ answered three times: "Rather, a prophet and servant."[^s2.231]
+In a report with a good (*ḥasan*) chain, the Prophet ﷺ was on al-Ṣafā with Jibrīl one day and told him that his family had not had so much as a mouthful of flour or a handful of *sawīq* (parched-grain meal) that evening. Isrāfīl then came down and offered him the keys of the treasuries of the earth. Offered the choice of being a prophet and king or a prophet and servant, and motioned by Jibrīl to be humble, the Prophet ﷺ answered three times: "Rather, a prophet and servant."[^s2.231]
 
 ### The house by al-Ṣafā
 The Prophet ﷺ stayed in the house of al-Arqam by al-Ṣafā until the Muslim men numbered forty, the last of them [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, and they then went out.[^i1.197] It is reported that when ʿUmar set out to accept Islam, [[Khabbāb b. al-Aratt|Khabbāb]] told him that the Prophet ﷺ was in his house by al-Ṣafā with a group of his Companions.[^s2.373]
@@ -61,6 +61,8 @@ The Prophet ﷺ stayed in the house of al-Arqam by al-Ṣafā until the Muslim m
 In [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ went between al-Ṣafā and al-Marwah on his mount.[^s5.193] ʿAbdullāh b. Abī Awfā related that when the Prophet ﷺ performed *ʿumrah* and went between the two, his Companions screened him from the people of Makkah, so that no one would strike him.[^bukh4188]
 
 On the day of the [[Fatḥ Makkah|Conquest of Makkah]] the Prophet ﷺ told the Anṣār to meet him at al-Ṣafā. When he had finished circling the House, he climbed al-Ṣafā until he could see it, raised his hands, praised Allāh and supplicated. The Anṣār came and surrounded the hill. Some of them had said that longing for his town and pity for his clan had taken hold of him; he told them that he had emigrated to Allāh and to them, and said: "My life is your life and my death is your death."[^musl1780]
+
+When the people gathered in Makkah to pledge themselves to Islam, the Prophet ﷺ sat for them on al-Ṣafā, according to what reached Ibn Jarīr, with ʿUmar ﵁ below him, and took their pledge to hear and obey Allāh and His Messenger as far as they were able. When the men had pledged, the women did, [[Hind bint ʿUtbah]] among them. Al-Aswad b. Khalaf ﵁, however, related that on the day of the Conquest he saw the Prophet ﷺ taking the people's pledge sitting at Qarn Masfalah.[^s5.247]
 
 ## The Farewell Pilgrimage
 In [[Ḥajjat al-Wadāʿ]] the Prophet ﷺ touched the Black Stone and went out by the gate to al-Ṣafā. As he drew near it he recited the verse of the rites and said, "I begin with what Allāh began with." He climbed al-Ṣafā until he saw the House, faced the *qiblah*, declared the oneness and greatness of Allāh, and said:[^musl1218]
@@ -75,7 +77,7 @@ He supplicated in between and said this three times. Then he went down towards a
 [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ stood on the *ṣadʿ*, a cleft in al-Ṣafā, and swore that this was the standing place of the one to whom [[Sūrat al-Baqarah]] was revealed.[^s8.465]
 
 ## Whether the Prophet ﷺ walked or rode
-The reports differ on how he went between the two hills in the Farewell Pilgrimage. Jābir's account has him walking and running in the valley bed, while another report from him says that he went on his mount so that the people might see him.[^s8.465] Qudāmah b. ʿAmmār also reported seeing him going between them on a camel.[^s8.466] Ibn Ḥazm held firmly that he rode, and explained that when a camel goes down into the valley its rider's feet go down with it; [[Ibn Kathīr]] judged this very far-fetched. It has also been proposed that he began on foot and finished riding. [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that when the people crowded round him he rode, and that walking is better.[^s8.465]
+The reports differ on how he went between the two hills in the Farewell Pilgrimage. Jābir's account has him walking and running in the valley bed, while another report from him says that he went on his mount so that the people might see him.[^s8.465] Qudāmah b. ʿAmmār also reported seeing him going between them on a camel.[^s8.466] Ibn Ḥazm held firmly that he rode, and explained that when a camel goes down into the valley its rider's feet go down with it; [[Ibn Kathīr]] judged this very far-fetched. A better way of reconciling the reports, it has been held, is that he began on foot and finished riding, and this is said to be stated explicitly in a report: [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that when the people crowded round him he rode, and that walking is better.[^s8.465]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
@@ -103,6 +105,7 @@ The reports differ on how he went between the two hills in the Farewell Pilgrima
 [^s2.344]: *Subul al-Hudā*, 2:344.
 [^s2.373]: *Subul al-Hudā*, 2:373.
 [^s5.193]: *Subul al-Hudā*, 5:193, from Muḥammad b. ʿUmar.
+[^s5.247]: *Subul al-Hudā*, 5:247, from Ibn Jarīr, and from Aḥmad and al-Bayhaqī.
 [^s8.465]: *Subul al-Hudā*, 8:465.
 [^s8.466]: *Subul al-Hudā*, 8:466.
 [^i1.197]: *al-Iṣābah*, 1:197, from Ibn Mandah.
