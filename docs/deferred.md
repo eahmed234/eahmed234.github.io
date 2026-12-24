@@ -2453,3 +2453,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S4.208.09 — «وقد رأى رسول الله ﷺ وهو يقول: أين محمد؟» can be read with either Ubayy or the Prophet ﷺ as the one who saw; reading taken: Ubayy says «أين محمد», and the sighting is left as the print has it
 - 2026-12-24 · rewrite · S11.207.09 — «فولدت له أبا أبي» may be a name or a misprint; reading taken: she "bore him a child", no name given
 - 2026-12-24 · rewrite · S2.427.05 — the surety Ubayy took is printed «ابنة عبد الله»; reading taken: Ubayy required a surety, and no one is named as giving it
+## Sawād b. Ghaziyyah
+- 2026-12-24 · ledger · I3.181.07 — «كان يتخطى بعرجون» may be a misprint; reading taken: the verb is not rendered, only that the Prophet ﷺ struck Sawād with a date-bunch stalk
+- 2026-12-24 · ledger · I3.181.09 — «سوادة بن عمر» against «سوادة بن عمرو» in the same entry; reading taken: printed form kept, and the report is not applied to Sawād b. Ghaziyyah
