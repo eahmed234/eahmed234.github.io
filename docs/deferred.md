@@ -2668,3 +2668,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · B18.711.01 — «والمصنف الشيخ عماد الدين بن كثير» names him in the third person inside the matn; reading taken: it is Ibn Kathīr, "the author" as printed
 - 2026-12-24 · verify · B18.699.01 — «وختمت أنا وهو» names no object; reading taken: the note says they completed the Qurʾān, the setting being the Qurʾān school
 - 2026-12-24 · verify · S1.382.03 — «الحافظ في شرح الدرر», who rejects Ibn Kathīr's view on Ḥalīmah, is not named further on the page; reading taken: the rejection is reported with its ground and no speaker named (the Ḥalīmah note says Ibn Ḥajar)
+
+## Mudrikah b. Ilyās
+- 2026-12-24 · ledger · S1.288.05 — the list of sons names Mudrikah beside ʿAmr and ʿĀmir, although Mudrikah is one of the two; reading taken: the list as printed, with the sons ʿAmr, ʿĀmir and ʿUmayr in what follows
+- 2026-12-24 · ledger · S1.288.06 — what «فأدركها» refers to; reading taken: the camels, so the one named Mudrikah caught up with the camels and the other brother hunted the hare
