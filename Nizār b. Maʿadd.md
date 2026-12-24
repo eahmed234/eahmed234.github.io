@@ -9,35 +9,49 @@ tags:
   - nasab
   - pre_islamic
   - unverified
-kunya: Abū Iyād, or Abū Rabīʿah
-parents: "[[Maʿadd b. ʿAdnān]]"
-children: "[[Muḍar b. Nizār]], Rabīʿah, Iyād, Anmār"
-mother: "Muʿānah bint Jawsham"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, p. 292)"
+kunya: Abū Iyād; it is said, Abū Rabīʿah
+father: "[[Maʿadd b. ʿAdnān]]"
+mother: "Muʿānah bint Jawsham; it is said, ʿAnnah bint Jawshan"
+children:
+  - "[[Muḍar b. Nizār]]"
+  - Rabīʿah
+  - Iyād
+  - Anmār
+relation: Forefather of the Prophet ﷺ
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 289–294)"
 ---
 
 # Nizār b. Maʿadd (نزار بن معد)
-*Named, on One Account, for the Light of Prophethood Seen at His Birth*
+*Son of Maʿadd and forefather of the Prophet ﷺ*
 
-## 1. The Name
-Al-Ṣāliḥī records competing derivations. **Abū al-Faraj al-Umawī** says it is from *al-tanazzur*, "he
-was the sole one of his age." **Al-Suhaylī** gives a different account tying the name directly to the
-Prophet ﷺ:
+Nizār b. [[Maʿadd b. ʿAdnān|Maʿadd]] b. [[ʿAdnān]] was a forefather of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, whose lineage runs back through [[Muḍar b. Nizār|Muḍar]] to Nizār, Maʿadd and ʿAdnān.[^bukh3850] He is known for the charge he gave his four sons on the division of his property when death came to him.[^s1.289][^s1.290]
 
-> *"His father, when he was born to him and looked upon the light between his eyes — the light of
-> prophethood that was transmitted through the loins — rejoiced in him greatly, and slaughtered and
-> fed a great deal, and said: **'this is a small (nazr) [gift], little, for the sake of this
-> newborn.'** So he was named Nizār for that."* (*Subul al-Hudā*, 1:292)
+## Name and family
 
-A third account, from **al-Māwardī**'s *Aʿlām al-Nubuwwah*, says his name was originally **Khaldān**,
-and that the king of Persia — seeing that he was thin of body — called him *"nizār"*, which in the
-Persian tongue means *"O emaciated one"*, and the name overtook him (*Subul al-Hudā*, 1:292).
+His kunyah was Abū Iyād; it is also said to have been Abū Rabīʿah. His mother was Muʿānah bint Jawsham. It is also said that she was ʿAnnah bint Jawshan, and other names are given, but it is agreed that she was of Jurhum.[^s1.292]
 
-## 2. Kunyah, Mother, and Sons
-His kunyah is given as **Abū Iyād** or **Abū Rabīʿah**. His mother was **Muʿānah bint Jawsham**
-(*Subul al-Hudā*, 1:292). His four sons — **[[Muḍar b. Nizār|Muḍar]]**, Rabīʿah, Iyād, and Anmār —
-are the four brothers of the famous tracking legend and the inheritance judgment of al-Afʿā
-al-Jurhumī: see **[[Muḍar b. Nizār]]**.
+The name is spelled with a single *zāy*. Abū al-Faraj al-Umawī derived it from *al-tanazzur*, because Nizār was the unique one of his age. [[al-Suhaylī]] derived it from *al-nazr*, "the little". When Nizār was born, his father saw between his eyes the light of prophethood, which was passed on through the loins. He rejoiced greatly, slaughtered and gave much food, and said that this was little for what was due to the newborn, so the child was named Nizār.[^s1.292]
 
-## 3. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 292.
+According to al-Māwardī, Nizār's name was Khaldān. He was a man of precedence who had a free hand with the kings, and he was lean of body. The king of the Persians said to him, "What is the matter with you, *yā Nizār*?", meaning in Persian "O lean one", and the name prevailed over him.[^s1.292] Ibn al-Hāʾim judged this account very strange.[^s1.292]
+
+## Among the sons of Maʿadd
+
+The number of Maʿadd's sons is disputed. ʿAbd al-Malik b. Ḥabīb counted seventeen, of whom eight left descendants, Nizār among them. All of them moved to al-Yaman except Nizār. Other numbers are also given.[^s1.294]
+
+## His bequest
+
+Nizār's sons were Muḍar, whose mother was Sawdah bint ʿAkk b. ʿAdnān, Rabīʿah, Iyād and Anmār. In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, when death came to Nizār he charged them concerning his property.[^s1.289] A red leather tent and what resembled it was to be Muḍar's, a black tent and what resembled it Rabīʿah's, and a grey-haired servant-woman and what resembled her Iyād's. A purse (*badrah*) and the sitting-place were for Anmār. If the matter became unclear to them and they differed over the division, they were to go to al-Afʿā al-Jurhumī in Najrān.[^s1.289][^s1.290] Al-Balādhurī said that Nizār also bequeathed Anmār a donkey.[^s1.290]
+
+After Nizār died the sons differed over the division and set out for al-Afʿā.[^s1.290] He gave Muḍar the dīnārs and camels, so that Muḍar was called Muḍar al-Ḥamrāʾ. The horses, which were black, went to Rabīʿah, who was called Rabīʿah al-Faras. The piebald livestock went to Iyād, who was called Iyād al-Shamṭāʾ. The dirhams and land were adjudged to Anmār.[^s1.291]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+
+[^bukh3850]: *Ṣaḥīḥ al-Bukhārī*, heading of the chapter on the mission of the Prophet ﷺ, printed after no. 3850.
+[^s1.289]: *Subul al-Hudā*, 1:289; the bequest from Ibn Jarīr, al-Māwardī, al-Zubayr and al-Balādhurī.
+[^s1.290]: *Subul al-Hudā*, 1:290.
+[^s1.291]: *Subul al-Hudā*, 1:291.
+[^s1.292]: *Subul al-Hudā*, 1:292.
+[^s1.294]: *Subul al-Hudā*, 1:294.
