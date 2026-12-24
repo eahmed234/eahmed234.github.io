@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:170–171; 4:22)"
 # Banū ʿAdī (بنو عدي)
 *The clan of Quraysh descended from ʿAdī b. Kaʿb*
 
-Banū ʿAdī b. Kaʿb were a clan of [[Quraysh]], the clan of [[ʿUmar b. al-Khaṭṭāb|ʿUmar b. al-Khaṭṭāb]] ﵁.[^i4.484] ʿAdī was one of the three sons of [[Kaʿb b. Luʾayy]], with [[Murrah b. Kaʿb|Murrah]] and Huṣayṣ.[^s1.279] His line runs ʿAdī b. Kaʿb b. Luʾayy b. Ghālib.[^i4.484] They are distinct from Banū ʿAdī b. al-Najjār of the [[al-Anṣār|Anṣār]], the maternal relatives of the Prophet ﷺ.[^s2.120]
+Banū ʿAdī b. Kaʿb were a clan of [[Quraysh]], the clan of [[ʿUmar b. al-Khaṭṭāb|ʿUmar b. al-Khaṭṭāb]] ﵁.[^i4.484] ʿAdī was one of the three sons of [[Kaʿb b. Luʾayy]], with [[Murrah b. Kaʿb|Murrah]] and Huṣayṣ.[^s1.279] His line runs ʿAdī b. Kaʿb b. Luʾayy b. Ghālib.[^i4.484] The maternal relatives of the Prophet ﷺ were another clan of the name, Banū ʿAdī b. al-Najjār.[^s2.120]
 
 ## Rebuilding of the Kaʿbah
 
@@ -37,7 +37,7 @@ Before the mission of the Prophet ﷺ, Quraysh [[Tajdīd al-Kaʿbah|rebuilt the 
 
 When the verse "And warn your nearest kindred" was revealed, the Prophet ﷺ went up on [[al-Ṣafā]] and called to the clans of Quraysh, among them "O Banū ʿAdī!"[^bukh4770]
 
-[[Saʿīd b. Zayd]] ﵁ accepted Islam before the Prophet ﷺ entered the house of al-Arqam.[^i3.87] In one account of how ʿUmar came to Islam, he set out to kill the Prophet ﷺ and was told that Saʿīd and his wife, ʿUmar's sister Fāṭimah bint al-Khaṭṭāb ﵂, had already become Muslims. He went to their house and struck them, then read what they had been reciting and professed Islam.[^s2.371][^s2.372]
+[[Saʿīd b. Zayd]] ﵁ accepted Islam before the Prophet ﷺ entered the house of al-Arqam.[^i3.87] In one account of how ʿUmar came to Islam, he set out to kill the Prophet ﷺ and was told that Saʿīd and his wife, ʿUmar's sister Fāṭimah bint al-Khaṭṭāb ﵂, had already become Muslims. He went to their house and struck them, then read the sheet they had been reciting from, went to the Prophet ﷺ and declared his belief.[^s2.371][^s2.372][^s2.373]
 
 [[Banū Sahm]] had been the clan's allies in the Jāhiliyyah. When ʿUmar was in fear of his life for accepting Islam, al-ʿĀṣ b. Wāʾil of Sahm gave him protection and turned the people away.[^bukh3864] In another report, an old man of Quraysh stopped those fighting ʿUmar by asking whether they thought Banū ʿAdī b. Kaʿb would hand their man over to them; ʿUmar later named him as al-ʿĀṣ, who died a polytheist.[^s2.374]
 
@@ -56,7 +56,7 @@ On the night of the [[Fatḥ Makkah|Conquest of Makkah]], when ʿUmar opposed [[
 - Saʿīd b. Zayd ﵁, one of the ten to whom Paradise was attested.[^i3.87]
 - [[Ḥafṣah bint ʿUmar]] ﵂, Mother of the Believers.[^i8.85]
 - [[ʿAbdullāh b. ʿUmar]] ﵄.[^i4.155]
-- Āminah bint ʿAbd al-ʿUzzā, the mother of [[Abū Quḥāfah]].[^i4.374]
+- Āminah bint ʿAbd al-ʿUzzā, the mother of [[Abū Quḥāfah]]; it is also said that her name was Qaylah.[^i4.374]
 
 The allies of the clan included [[Wāqid b. ʿAbdillāh]] al-Tamīmī ﵁, who was present at Badr,[^s4.120] and Khālid, ʿĀmir, ʿĀqil and Iyās, the sons of al-Bukayr ﵃.[^s2.312]
 
@@ -83,7 +83,7 @@ The allies of the clan included [[Wāqid b. ʿAbdillāh]] al-Tamīmī ﵁, who w
 [^i2.500]: *al-Iṣābah*, no. 2904 (2:500).
 [^i3.87]: *al-Iṣābah*, no. 3271 (3:87).
 [^i4.155]: *al-Iṣābah*, no. 4852 (4:155).
-[^i4.374]: *al-Iṣābah*, 4:374.
+[^i4.374]: *al-Iṣābah*, no. 5458 (4:374).
 [^i4.484]: *al-Iṣābah*, no. 5752 (4:484).
 [^i7.200]: *al-Iṣābah*, 7:200, from Ibn Isḥāq.
 [^i8.85]: *al-Iṣābah*, no. 11053 (8:85).
