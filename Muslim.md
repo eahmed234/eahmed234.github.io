@@ -53,7 +53,7 @@ Muslim used to defend al-Bukhārī. A dispute arose at Naysābūr between al-Buk
 
 ## Standing
 
-Abū Zurʿah and Abū Ḥātim put Muslim before the shaykhs of their age in knowledge of sound ḥadīth.[^b14.552] Isḥāq b. Rāhawayh, hearing him mentioned, exclaimed in a non-Arabic tongue words meaning "What a man this was!", and Isḥāq b. Manṣūr told him: "We shall not lack good so long as Allāh keeps you for the Muslims."[^b14.553] A number of scholars of ḥadīth and others praised him.[^b14.553] Muḥammad b. Yaʿqūb al-Akhram said that little of what is established in ḥadīth escapes al-Bukhārī and Muslim.[^b14.553] [[al-Ṣāliḥī]] uses "the two Shaykhs" for al-Bukhārī and Muslim, and "agreed upon" for what the two narrated.[^s1.4]
+Abū Zurʿah and Abū Ḥātim put Muslim before the shaykhs of their age in knowledge of sound ḥadīth.[^b14.552] Isḥāq b. Rāhawayh, hearing him mentioned, exclaimed in a non-Arabic tongue words meaning "What a man this was!", and Isḥāq b. Manṣūr said to Muslim: "We shall not lack good so long as Allāh keeps you for the Muslims."[^b14.553] A number of scholars of ḥadīth and others praised him.[^b14.553] Muḥammad b. Yaʿqūb al-Akhram said that little of what is established in ḥadīth escapes al-Bukhārī and Muslim.[^b14.553] [[al-Ṣāliḥī]] uses "the two Shaykhs" for al-Bukhārī and Muslim, and "agreed upon" for what the two narrated.[^s1.4]
 
 He is graded trustworthy, a ḥāfiẓ, an imām, an author and learned in *fiqh*.[^s1.69n]
 
