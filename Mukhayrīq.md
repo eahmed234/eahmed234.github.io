@@ -7,51 +7,56 @@ aliases:
 type: person
 tags:
   - person
+  - 3-ah
   - sahabi
   - israelite
   - uhud
   - martyr
   - unverified
-burial: "Uḥud (Madīnah)"
-death_hijri: 3 AH
-clan: Banū al-Naḍīr (or Banū Qaynuqāʿ)
-role: "Rabbi of Madīnah who accepted Islam at Uḥud, endowed the seven orchards of the Prophet's waqf, and fell as a martyr"
-primary_source: "*al-Iṣābah* (vol. 6, pp. 46–47, entry 7867); [[Subul al-Hudā war-Rashād]] (vol. 4, p. 212)"
+nisbah: "al-Naḍrī al-Isrāʾīlī"
+clan: "Banū al-Naḍīr; also said Banū Qaynuqāʿ, Banū al-Qiṭyawn or Banū Thaʿlabah b. al-Fiṭyawn"
+role: "Jewish scholar killed fighting at Uḥud, who left his properties to the Prophet ﷺ"
+battles:
+  - "[[Ghazwat Uḥud|Uḥud]]"
+death_hijri: "3 AH, at Uḥud"
+primary_source: "*al-Iṣābah*, 6:46–47 (no. 7867); *Subul al-Hudā*, 4:212, 8:406–407"
 ---
 
 # Mukhayrīq (مخيريق) ﵁
-*The Foremost of the Jews — Rabbi of Madīnah, First Endower of Prophetic Waqf, and Martyr of Uḥud*
+*The Jewish scholar who fought at Uḥud and left his properties to the Prophet ﷺ*
 
-## 1. Origins, Scholarly Rank & Lineage
-- **Background**: Mukhayrīq al-Naḍrī al-Isrāʾīlī. Prominent classical authorities including al-Wāqidī and al-Balādhurī record that he belonged either to **[[Banū al-Naḍīr]]** or was from a remnant clan of **[[Banū Qaynuqāʿ]]** (or Banū al-Quṭayūn) (*al-Iṣābah*, 6:46–47, no. 7867).
-- **Rabbinic Erudition**: He was an accomplished Jewish scholar (*ḥabr* / *ʿālim*) of Yathrib possessing comprehensive knowledge of the Torah and the prophetic signs (*al-Iṣābah*, 6:46).
+**Mukhayrīq al-Naḍrī al-Isrāʾīlī** was a learned Jew who was killed at [[Ghazwat Uḥud|Uḥud]] in Shawwāl of the year 3, having bequeathed his properties to the Prophet ﷺ.[^i6.46][^s4.212][^s4.242] He is reported to have accepted Islam.[^i6.46][^s4.212] The seven walled gardens that the Prophet ﷺ made a charitable endowment (*ṣadaqah*) are said to have been his, though it is also said that they came from the property of [[Banū al-Naḍīr]].[^i6.46][^s8.407]
 
-## 2. Decision on the Sabbath & Ghazwat Uḥud (3 AH)
-- On Saturday morning, 7 Shawwāl 3 AH, the Messenger of Allāh ﷺ marched out to Mount Uḥud to confront the Quraysh polytheists.
-- Mukhayrīq addressed his Jewish compatriots in Madīnah, declaring: *«O company of Jews! By Allāh, you know full well that aiding Muḥammad is an incumbent duty upon you according to our Scriptures!»* (*al-Iṣābah*, 6:47; *Subul al-Hudā*, 4:212).
-- They objected: *«Today is the Sabbath day (*yawm al-sabt*)!»*
-- Mukhayrīq answered emphatically: *«There is no Sabbath for you today!»* (*lā sabta lakum!*) (*al-Iṣābah*, 6:47).
+## Lineage and learning
 
-## 3. The Seven Orchards of Prophetic Waqf
-- Before departing for the battlefield, Mukhayrīq drew up his last will and testament before witnesses: *«If I am slain today, my properties and wealth belong entirely to Muḥammad ﷺ, to place wherever Allāh directs him»* (*al-Iṣābah*, 6:46–47).
-- His vast fortune comprised **seven fertile date-palm orchards** across Madīnah:
-  1. **al-Mīthab** (or al-Mīthar)
-  2. **al-Ṣāʾifah**
-  3. **al-Dalāl**
-  4. **Ḥusnā**
-  5. **Barqah**
-  6. **al-Aʿwāf** (or al-Maʿwān)
-  7. **Mashrabat Umm Ibrāhīm** (*al-Iṣābah*, 6:46–47).
-- When Mukhayrīq was slain, the Messenger of Allāh ﷺ received these orchards, and they formed the foundational **first charitable religious endowments (*awqāf*) of Islam in Madīnah**, from which the Prophet ﷺ provided for the poor and travellers (*al-Iṣābah*, 6:46–47; *Subul al-Hudā*, 4:212).
+He was of Banū al-Naḍīr.[^i6.46] It is also said that he was of [[Banū Qaynuqāʿ]] (in one report, of their remnants), of Banū al-Qiṭyawn, or of Banū Thaʿlabah b. al-Fiṭyawn.[^i6.46][^i6.47][^s4.212]
 
-## 4. Martyrdom & The Prophetic Eulogy
-- Mukhayrīq took his sword and armor, galloped out to Uḥud, and joined the ranks of the Muslim fighters (*al-Iṣābah*, 6:47).
-- He fought valiantly against the Quraysh until he was mortally wounded and passed away on the field (*al-Iṣābah*, 6:47).
-- Standing over his body, the Messenger of Allāh ﷺ declared:
-  > *«Mukhayrīq is the foremost of the Jews, Salmān is the foremost of the Persians, and Bilāl is the foremost of the Abyssinians»*
-  > (*Mukhayrīq sābiq Yahūd, wa-Salmān sābiq Fāris, wa-Bilāl sābiq al-Ḥabashah*) (*al-Iṣābah*, 6:47).
-- In another sound narration, the Prophet ﷺ eulogized him: *«Mukhayrīq is the best of the Jews!»* (*Mukhayrīq khayr Yahūd*) (*Subul al-Hudā*, 4:212).
+He was one of the learned rabbis of the Jews. He knew the Prophet ﷺ by his description and from what he found in his own learning, but attachment to his religion had prevailed over him.[^s4.212]
 
-## 5. References
-1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 6, pp. 46–47 (entry 7867).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 4, p. 212 (*Ghazwat Uḥud*).
+## Uḥud and death
+
+When the Prophet ﷺ went out to Uḥud, on a Saturday, Mukhayrīq said to the Jews: "Will you not help Muḥammad? By Allāh, you surely know that helping him is a duty upon you." They answered that it was the Sabbath, and he replied: "There is no Sabbath for you."[^s4.212][^i6.47] He charged those of his people who stayed behind that if he were killed that day, his properties were to go to Muḥammad, to do with them as he wished. He then took his weapons, went out, and fought until he was killed.[^s4.212] In another report he fought until his wounds disabled him, and said as death came to him: "My properties go to Muḥammad; he may put them wherever he wishes."[^i6.47]
+
+The Prophet ﷺ used to say: "Mukhayrīq is the best of the Jews."[^s4.212] He is also reported to have said: "Mukhayrīq is the foremost of the Jews, [[Salmān al-Fārisī|Salmān]] the foremost of the Persians, and [[Bilāl b. Rabāḥ|Bilāl]] the foremost of the Abyssinians", a report that Ibn Shihāb transmits without naming a Companion (*mursal*).[^s4.212][^i6.47]
+
+## The seven gardens
+
+The Prophet ﷺ took possession of Mukhayrīq's properties.[^s4.212] They are given as seven walled gardens, al-Mīthab, al-Ṣāʾifah, al-Dalāl, Ḥusnā, Barqah, al-Aʿwāf and Mashrabat Umm Ibrāhīm, which the Prophet ﷺ made a charitable endowment.[^i6.46] Another list of the endowed gardens has al-Ṣāfiyah in place of al-Ṣāʾifah,[^i6.46][^s8.407] and another report calls two of them al-Mīthar and al-Miʿwān and gives Mashrabat Umm Ibrāhīm the further name Mahrūz.[^i6.47] The Mashrabah, in al-ʿĀliyah, took its name from Māriyah's giving birth there to Ibrāhīm, the Prophet's ﷺ son.[^s8.406]
+
+According to Muḥammad b. Kaʿb al-Quraẓī, this endowment of the Prophet ﷺ, made when Mukhayrīq was killed, was the first charitable endowment in Islam.[^s8.407] [[ʿUmar b. ʿAbd al-ʿAzīz]], during his caliphate, said that he had heard from elders of the [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]] in [[al-Madīnah al-Munawwarah|Madīnah]] that the gardens the Prophet ﷺ endowed came from Mukhayrīq's property.[^s8.407]
+
+## Dispute over the gardens
+
+Whose the gardens were before they came to the Prophet ﷺ is disputed: it is said that they were Mukhayrīq's, and it is said that they were property of Banū al-Naḍīr.[^s8.407] Muḥammad b. Sahl b. Abī Ḥathmah held that the endowment came from the property of Banū al-Naḍīr and had belonged to Sallām b. Mishkam. ʿUthmān b. Waththāb likewise held that the gardens came only from the property of Banū al-Naḍīr, and said that the Prophet ﷺ had distributed Mukhayrīq's property on returning from Uḥud.[^s8.407]
+
+## References
+
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 6:46–47 (no. 7867).
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, 4:212, 4:242, 8:406–407.
+
+[^i6.46]: *al-Iṣābah*, no. 7867 (6:46), in part from al-Wāqidī and al-Balādhurī.
+[^i6.47]: *al-Iṣābah*, no. 7867 (6:47), from the histories of Madīnah by ʿUmar b. Shabbah and al-Zubayr b. Bakkār.
+[^s4.212]: *Subul al-Hudā*, 4:212, from al-Wāqidī and al-Zubayr b. Bakkār.
+[^s4.242]: *Subul al-Hudā*, 4:242.
+[^s8.406]: *Subul al-Hudā*, 8:406.
+[^s8.407]: *Subul al-Hudā*, 8:407, largely from Ibn Saʿd.
