@@ -2635,3 +2635,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · fix · M 2472 — ledger has no entry for «فطلب في القتلى» or «ثم قتلوه»; reading taken: Julaybīb searched for among the slain, found beside seven he had killed before being killed
 ## Ibn Hishām
 - 2026-12-24 · ledger · S1.145.16 — the editors' note gives Ibn Hishām's death as «٣١٢ ه», at odds with *al-Bidāyah* 14:189–190 and 14:236 (218; 213 per al-Suhaylī), probably a misprint; reading taken: kept as printed in the ledger, the note to give the year from *al-Bidāyah*
+
+## Khuzaymah b. Mudrikah
+- 2026-12-24 · ledger · S1.287.12 — «وله من الذكور أربعة» is followed by five names, and «المكنى» lacks its complement; reading taken: the names as printed (the note to give no count), «المكنى» left as "al-mukannā"
+- 2026-12-24 · ledger · S1.286.08 — Kinānah's mother is given as ʿAwānah or Hind (1:286), against al-Balādhurī's Barrah bint Murr for Khuzaymah's sons (1:287); reading taken: each reported where the page puts it, not reconciled
+- 2026-12-24 · ledger · S1.291.01 — «خزيمة» in Ibn ʿAbbās's list of those who died upon Islam has no nasab; reading taken: as printed, not identified (S1.287.15 says it of Khuzaymah by the section's own placing)
