@@ -15,10 +15,11 @@ tags:
 primary_events:
   - "[[Ḥajjat al-Wadāʿ]]"
   - "[[Ghazwat Dhī Amr]]"
+  - "[[Ghazwat Banī al-Naḍīr]]"
   - "[[Ghazwat Banī Qaynuqāʿ]]"
   - "[[Sariyyat al-ʿUraniyyīn]]"
   - "[[Wafd Najrān]]"
-primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 45, 4607–4622; *Subul al-Hudā*, 2:257–258"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 45, 2780, 4607–4622; *Subul al-Hudā*, 2:257–258"
 ---
 
 # Sūrat al-Māʾidah (سورة المائدة)
@@ -33,13 +34,13 @@ Asmāʾ bint Yazīd was holding the halter of the Prophet's ﷺ she-camel when t
 
 The sūrah had come down before Jarīr accepted Islam. Ibrāhīm said that Jarīr's report of the Prophet ﷺ wiping over his leather socks pleased those who heard it for this reason.[^musl272]
 
-As to the last sūrah to be revealed, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ named [[Sūrat al-Naṣr]], while Ibn ʿUmar ﵄ is reported to have named al-Māʾidah and al-Fatḥ.[^s6.257]
+As to the last sūrah to be revealed, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ named [[Sūrat al-Naṣr]], while Ibn ʿUmar ﵄ is reported to have named al-Māʾidah and al-Fatḥ, the latter explained as meaning Sūrat al-Naṣr.[^s6.257]
 
 ## The perfecting of the religion (5:3)
 
 A Jew told [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ that had the verse "This day I have perfected for you your religion, completed My favour upon you and approved Islam for you as a religion" come down upon the Jews, they would have taken that day as a festival. ʿUmar ﵁ answered that they knew the day and the place: it came down while the Prophet ﷺ was standing at ʿArafah, on a Friday.[^bukh45][^bukh7268] It was during the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s8.472]
 
-Sufyān, one of the transmitters, doubted whether the day was a Friday.[^bukh4606][^musl3017] In one route of the report ʿUmar ﵁ said that it came down on the night of Jamʿ, while they were with the Messenger of Allāh ﷺ at ʿArafāt.[^musl3017] The night of Jamʿ is the night of [[Muzdalifah|al-Muzdalifah]], and it is explained as the evening of the day of ʿArafah.[^musl3017b] According to some routes with Ibn ʿAsākir, the verse came down on a Monday.[^s1.333]
+Sufyān, one of the transmitters, doubted whether the day was a Friday.[^bukh4606][^musl3017] In one route of the report ʿUmar ﵁ said that it came down on the night of Jamʿ, while they were with the Messenger of Allāh ﷺ at ʿArafāt.[^musl3017] The night of Jamʿ is the night of [[Muzdalifah|al-Muzdalifah]], and it is explained as the evening of the day of ʿArafah.[^musl3017b] According to some routes with Ibn ʿAsākir, the verse came down on a Monday; Ibn ʿAsākir held that what is established is that it came down on a Friday.[^s1.333]
 
 ## Purification and *tayammum* (5:6)
 
@@ -47,7 +48,7 @@ Sufyān, one of the transmitters, doubted whether the day was a Friday.[^bukh460
 
 ## The hand withheld (5:11)
 
-During [[Ghazwat Dhī Amr]], [[Duʿthūr b. al-Ḥārith]] stood over the Prophet ﷺ with a drawn sword. The sword fell from his hand, and he accepted Islam. Allāh sent down the verse telling the believers to remember His favour when a people resolved to stretch out their hands against them and He withheld their hands.[^s4.176]
+The verse telling the believers to remember Allāh's favour when a people resolved to stretch out their hands against them, and He withheld their hands, is tied to two events. During [[Ghazwat Dhī Amr]], [[Duʿthūr b. al-Ḥārith]] stood over the Prophet ﷺ with a drawn sword. The sword fell from his hand, he accepted Islam, and Allāh sent down the verse.[^s4.176] It is also related that it came down when the Jews of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] intended treachery against the Prophet ﷺ, and Allāh informed him, so that he rose and left.[^s4.319]
 
 ## The Christians of Najrān (5:17)
 
@@ -77,15 +78,17 @@ The time of the words "and Allāh will protect you from the people" is disputed.
 
 ## Al-Najāshī and his companions (5:82–83)
 
-Al-Zuhrī said that he had always heard from their scholars that certain verses came down about [[al-Najāshī (Aṣḥamah)|al-Najāshī]] and his companions. Verses 5:82–83, on the nearness in affection of those who say "we are Christians", are named after his answer.[^s2.421]
+Al-Zuhrī said of certain verses that he had always heard from their scholars that they came down about [[al-Najāshī (Aṣḥamah)|al-Najāshī]] and his companions. The report goes on to name verses 5:82–83, on the nearness in affection of those who say "we are Christians".[^s2.421]
 
 ## Oaths and lawful things (5:87–89)
 
-[[ʿAbdullāh b. Masʿūd]] ﵁ related that on campaigns without their wives the Companions asked whether they should castrate themselves. The Prophet ﷺ forbade it and then allowed them to marry a woman for a garment, and he recited "O you who believe, do not forbid the good things that Allāh has made lawful to you".[^bukh4615]
+[[ʿAbdullāh b. Masʿūd]] ﵁ related that on campaigns without their wives the Companions asked whether they should castrate themselves. The Prophet ﷺ forbade it and then allowed them to marry a woman for a garment, and the verse "O you who believe, do not forbid the good things that Allāh has made lawful to you" was then recited.[^bukh4615] In another report the marriage is for a term, and it is ʿAbdullāh ﵁ who recites the verse.[^musl1404]
 
 ʿĀʾishah ﵂ said that the verse on unintended oaths came down about a man's saying "No, by Allāh" and "Yes, by Allāh".[^bukh4613] Her father never broke an oath until Allāh sent down its expiation.[^bukh4614]
 
 ## The prohibition of wine (5:90–93)
+
+[[Saʿd b. Abī Waqqāṣ]] ﵁ said that the matter of wine was sent down concerning him. Before it was forbidden, some of the [[al-Anṣār|Anṣār]] and [[al-Muhājirūn|Muhājirūn]] had offered him food and wine; he said that the Muhājirūn were better than the Anṣār, and a man struck him with one of the jawbones of a roasted camel's head and wounded his nose. He told the Messenger of Allāh ﷺ, and Allāh sent down the verse on wine.[^musl1748]
 
 When wine was prohibited there were five drinks in [[al-Madīnah al-Munawwarah|Madīnah]], none of them made from grapes.[^bukh4616] ʿUmar ﵁ said from the Prophet's ﷺ pulpit that it was made from grapes, dates, honey, wheat and barley, and that wine is whatever clouds the mind.[^bukh4619] [[Anas b. Mālik|Anas]] ﵁ was pouring drinks for [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ and others when a man brought word that wine had been forbidden; they told him to pour out the jars.[^bukh4617]
 
@@ -95,6 +98,10 @@ Some had drunk wine on the morning of [[Ghazwat Uḥud|Uḥud]] and were killed 
 
 After a sermon of the Prophet ﷺ that left the Companions sobbing, a man asked, "Who is my father?" He answered him, and the verse came down forbidding the believers to ask about things which, if shown to them, would trouble them.[^bukh4621] Ibn ʿAbbās ﵄ said that some people used to question the Messenger of Allāh ﷺ in mockery, one asking who his father was and another where his strayed she-camel was, and that the verse came down about them.[^bukh4622]
 
+## Testimony at a death (5:106)
+
+A man of [[Banū Sahm]] travelled with Tamīm al-Dārī and ʿAdī b. Baddāʾ and died in a land where there was no Muslim. When the two brought back what he had left, a silver cup inlaid with gold was missing, and the Messenger of Allāh ﷺ had them swear. The cup was later found at [[Makkah al-Mukarramah|Makkah]] with people who said they had bought it from the two. Two of the dead man's next of kin then swore that their testimony was truer than that of the two, and that the cup was his. Ibn ʿAbbās ﵄ said that the verse on testimony, beginning "O you who believe, testimony among you", came down about them.[^bukh2780]
+
 ## References
 
 - *Ṣaḥīḥ al-Bukhārī*
@@ -103,6 +110,7 @@ After a sermon of the Prophet ﷺ that left the Companions sobbing, a man asked,
 - Ibn Ḥajar, *al-Iṣābah*
 
 [^bukh45]: *Ṣaḥīḥ al-Bukhārī*, no. 45; also no. 4407.
+[^bukh2780]: *Ṣaḥīḥ al-Bukhārī*, no. 2780.
 [^bukh4606]: *Ṣaḥīḥ al-Bukhārī*, no. 4606.
 [^bukh4607]: *Ṣaḥīḥ al-Bukhārī*, no. 4607.
 [^bukh4608]: *Ṣaḥīḥ al-Bukhārī*, no. 4608.
@@ -120,20 +128,23 @@ After a sermon of the Prophet ﷺ that left the Companions sobbing, a man asked,
 [^bukh4622]: *Ṣaḥīḥ al-Bukhārī*, no. 4622.
 [^bukh7268]: *Ṣaḥīḥ al-Bukhārī*, no. 7268.
 [^musl272]: *Ṣaḥīḥ Muslim*, no. 272.
+[^musl1404]: *Ṣaḥīḥ Muslim*, no. 1404.
 [^musl1700]: *Ṣaḥīḥ Muslim*, no. 1700.
+[^musl1748]: *Ṣaḥīḥ Muslim*, no. 1748.
 [^musl3017]: *Ṣaḥīḥ Muslim*, no. 3017.
 [^musl3017b]: *Ṣaḥīḥ Muslim*, no. 3017, editor's note (taḥqīq).
 [^s1.333]: *Subul al-Hudā*, 1:333, from Ibn ʿAsākir.
-[^s2.257]: *Subul al-Hudā*, 2:257, related by Aḥmad and al-Ṭabarānī.
-[^s2.258]: *Subul al-Hudā*, 2:258, related by Aḥmad and al-Ṭabarānī.
+[^s2.257]: *Subul al-Hudā*, 2:257–258, related by Aḥmad and al-Ṭabarānī.
+[^s2.258]: *Subul al-Hudā*, 2:258.
 [^s2.421]: *Subul al-Hudā*, 2:421, from Ibn Isḥāq.
 [^s4.176]: *Subul al-Hudā*, 4:176.
 [^s4.180]: *Subul al-Hudā*, 4:180.
 [^s4.181]: *Subul al-Hudā*, 4:181.
+[^s4.319]: *Subul al-Hudā*, 4:319, from Ibn ʿUtbah; also related by ʿAbd b. Ḥumayd from ʿIkrimah.
 [^s5.155]: *Subul al-Hudā*, 5:155.
 [^s5.347]: *Subul al-Hudā*, 5:347, quoting *Zād al-Maʿād*.
 [^s6.117]: *Subul al-Hudā*, 6:117.
 [^s6.257]: *Subul al-Hudā*, 6:257; the report of Ibn ʿAbbās from Muslim and al-Nasāʾī, that of Ibn ʿUmar from al-Tirmidhī and al-Ḥākim.
-[^s6.417]: *Subul al-Hudā*, 6:417–418, from Ibn Jarīr and Ibn al-Mundhir.
+[^s6.417]: *Subul al-Hudā*, 6:417, from Ibn Jarīr, Ibn Abī Ḥātim, Ibn Saʿd and Ibn al-Mundhir.
 [^s8.472]: *Subul al-Hudā*, 8:472.
 [^i3.506]: *al-Iṣābah*, no. 4515 (3:506).

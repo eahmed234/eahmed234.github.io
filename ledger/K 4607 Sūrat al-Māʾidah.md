@@ -1,6 +1,6 @@
 # Sūrat al-Māʾidah — Ṣaḥīḥayn reports on the occasions of its verses
 
-- pages read: K 4607–4624 (6:50–6:55), M 272 (1:227–228), M 1700 (3:1327–1328)
+- pages read: K 4607–4624 (6:50–6:55), M 272 (1:227–228), M 1700 (3:1327–1328), K 2780 (4:13–14), M 1404 (2:1022), M 1748 (4:1877–1878)
 - taḥqīq: none ledgered.
 - feeds: Sūrat al-Māʾidah
 - skipped: the isnāds; the chapter headings and word glosses; K 4610 (the report does not say a verse came down about the people), K 4611 (retaliation, no coming down), K 4618's parallel wording, K 4623–4624 (the meaning of *baḥīrah* and *sāʾibah*, no occasion).
@@ -101,3 +101,37 @@ He gave the order and the man was stoned; then Allāh sent down «O Messenger, l
 ### M272.01 · matn · plain
 > قال الأعمش: قال إبراهيم: كان يعجبهم هذا الحديث. لأن إسلام جرير كان بعد نزول المائدة
 al-Aʿmash said: Ibrāhīm said: this report (of Jarīr, that he saw the Messenger of Allāh ﷺ wipe over his leather socks) pleased them, because Jarīr's acceptance of Islam was after al-Māʾidah had come down.
+
+## Added at verification
+
+### K2780.01 · matn · plain
+> خرج رجل من بني سهم مع تميم الداري وعدي بن بداء فمات السهمي بأرض ليس بها مسلم
+(Ibn ʿAbbās:) a man of Banū Sahm went out with Tamīm al-Dārī and ʿAdī b. Baddāʾ, and the Sahmī died in a land in which there was no Muslim.
+
+### K2780.02 · matn · plain
+> فلما قدما بتركته فقدوا جاما من فضة مخوصا من ذهب فأحلفهما رسول الله صلى الله عليه وآله وسلم
+When the two arrived with what he had left, they (his people) missed a silver cup inlaid with gold, and the Messenger of Allāh ﷺ had the two swear.
+
+### K2780.03 · matn · plain
+> ثم وجد الجام بمكة فقالوا: ابتعناه من تميم وعدي فقام رجلان من أوليائه فحلفا: ﴿لشهادتنا أحق من شهادتهما﴾ وإن الجام لصاحبهم
+Then the cup was found at Makkah, and they said: "We bought it from Tamīm and ʿAdī." Two men of his next of kin rose and swore: «Our testimony is truer than their testimony», and that the cup was their man's.
+
+### K2780.04 · matn · plain
+> قال: وفيهم نزلت هذه الآية: ﴿يا أيها الذين آمنوا شهادة بينكم﴾
+He said: and about them this verse came down: «O you who believe, testimony among you».
+
+### M1404.01 · matn · plain
+> ثم رخص لنا أن ننكح المرأة بالثوب إلى أجل. ثم قرأ عبد الله
+(ʿAbdullāh:) then he allowed us to marry a woman for a garment, for a term. Then ʿAbdullāh recited (5:87).
+
+### M1748.01 · matn · plain
+> قال: وأتيت على نفر من الأنصار والمهاجرين. فقالوا: تعال نطعمك ونسقيك خمرا. وذلك قبل أن تحرم الخمر
+(Saʿd:) "I came upon a group of the Anṣār and the Muhājirūn, and they said, 'Come, we will give you food and wine to drink' — that was before wine was forbidden."
+
+### M1748.03 · matn · plain
+> فإذا رأس جزور مشوي عندهم، وزق من خمر
+"There they had a roasted camel's head and a skin of wine."
+
+### M1748.02 · matn · plain
+> فقلت: المهاجرون ⦗١٨٧٨⦘ خير من الأنصار. قال فأخذ رجل أحد لحي الرأس فضربني به فجرح بأنفي. فأتيت رسول الله صلى الله عليه وآله وسلم فأخبرته. فأنزل الله عز وجل في - يعني نفسه - شأن الخمر
+"I said, 'The Muhājirūn are better than the Anṣār,' and a man took one of the jawbones of the head and struck me with it and wounded my nose. I came to the Messenger of Allāh ﷺ and told him, and Allāh sent down concerning me — meaning himself — the matter of wine" (5:90).

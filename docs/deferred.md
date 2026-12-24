@@ -2962,3 +2962,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Māʾidah
 - 2026-12-24 · rewrite · S2.421.08 — whether the naming of al-Māʾidah 82–83 belongs to al-Zuhrī's answer is not clear; reading taken: the verses "are named after his answer"
 - 2026-12-24 · rewrite · the sūrah as a whole — no page read states that it is Madinan or gives its number in the order of revelation; reading taken: the `period` and `surah_order` fields and the `madani` tag are removed
+- 2026-12-24 · verify · S4.319.16 — «ابن عتبة» is perhaps a misprint for Ibn ʿUqbah; reading taken: the footnote gives Ibn ʿUtbah, as printed
+- 2026-12-24 · verify · S2.421.08 — the sentence was reworded, the doubt standing; reading taken: "The report goes on to name verses 5:82–83"
