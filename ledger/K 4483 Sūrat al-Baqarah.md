@@ -26,7 +26,7 @@ Ibn ʿUmar: the Messenger of Allāh ﷺ used to pray, as he came from Makkah to 
 
 ### K4505.01 · matn · plain
 > قال ابن عباس: ليست بمنسوخة، هو الشيخ الكبير، والمرأة الكبيرة، لا يستطيعان أن يصوما، فليطعمان مكان كل يوم مسكينا
-Ibn ʿAbbās said (of «those who can bear it … a ransom, the feeding of a poor person»): it is not abrogated; it is the very old man and woman who cannot fast; let them feed a poor person for each day.
+Ibn ʿAbbās (heard reciting the verse with «يطوقونه», «a ransom, the feeding of a poor person») said: it is not abrogated; it is the very old man and woman who cannot fast; let them feed a poor person for each day.
 
 ### K4507.01 · matn · plain
 > لما نزلت: ﴿وعلى الذين يطيقونه فدية طعام مسكين﴾ كان من أراد أن يفطر ويفتدي، حتى نزلت الآية التي بعدها فنسختها

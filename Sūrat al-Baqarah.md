@@ -50,7 +50,7 @@ The Messenger of Allāh ﷺ prayed toward [[Bayt al-Maqdis]] for sixteen or seve
 
 ## Fasting
 
-[[Salamah b. al-Akwaʿ]] ﵁ said that when the verse allowing those who could bear the fast to ransom it by feeding a poor person came down (2:184), whoever wished broke the fast and paid the ransom, until the following verse abrogated it.[^bukh4507] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ held that it was not abrogated and applies to the very old man and woman who cannot fast.[^bukh4505]
+[[Salamah b. al-Akwaʿ]] ﵁ said that when the verse allowing those who could bear the fast to ransom it by feeding a poor person came down (2:184), whoever wished broke the fast and paid the ransom, until the following verse abrogated it.[^bukh4507] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, who read the verb of the verse as «يطوقونه», held that it was not abrogated and applies to the very old man and woman who cannot fast, who feed a poor person for each day.[^bukh4505]
 
 When the fast of Ramaḍān came down, people did not approach their wives the whole month, and some men deceived themselves; then came down «Allāh knew that you were deceiving yourselves, so He turned to you and pardoned you» (2:187).[^bukh4508] [[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]] ﵁ asked whether «the white thread» and «the black thread» were two threads, and the Prophet ﷺ answered that they were the blackness of night and the whiteness of day.[^bukh4510]
 
