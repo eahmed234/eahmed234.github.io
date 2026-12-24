@@ -1942,6 +1942,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I3.51.03 — the lineage prints «عبد بن كعب», possibly a slip for another form of the name; reading taken: ʿAbd b. Kaʿb, as printed
 - 2026-12-24 · ledger · I3.52.02 — «فإن اسم ذاك سعد» seems short of a word; reading taken: rendered as printed, the confusion with no. 3163 rejected as Ibn Ḥajar rejects it
 - 2026-12-24 · ledger · I3.52.04 — «المنار» at al-Mushallal is evidently a misprint for Manāt; reading taken: the entry keeps the print, a note names Manāt only from *Subul* 6:199
+- 2026-12-24 · rewrite · S3.365.12 — Sunayd pairs "Saʿd b. Zayd" (no nisbah) with Ubayy b. Kaʿb; reading taken: left out, only the pairing with ʿAmr b. Surāqah (S3.366.18) is given
+- 2026-12-24 · rewrite · S4.102.21 — the Badr line runs on «وقيل: سعيد بن سهل، وقيل: سهل بن مالك الأنصاري الخزرجي»; reading taken: left out as apparently another man's
 
 ## Furāt b. Ḥayyān
 - 2026-12-23 · rewrite · S6.32.17 — the exchange before Abū Bakr's «فأسلم» has an unclear verb («تقصير») and unnamed speakers; reading taken: the exchange is left out, only Abū Bakr telling him to become Muslim
