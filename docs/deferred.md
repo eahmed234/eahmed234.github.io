@@ -3030,3 +3030,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S10.298.04 — «الحافظ» who answered al-Nawawī is not named on the page; reading taken: "al-Ḥāfiẓ", no name
 - 2026-12-24 · ledger · S10.299.07 — «مكان الزبور المبين» may be a misprint; reading taken: kept as printed (not about this sūrah)
 - 2026-12-24 · verify · S3.400.02, S3.401.01 — the Jew's father's name is printed «الضيف» on 3:401 (the ledger had rendered al-Ṣayf); reading taken: "Mālik b. al-Ḍayf", as printed
+
+## Banū Hudhayl
+- 2026-12-24 · rewrite · S6.40.01 / S 6:36 — 6:40 places Banū Liḥyān's plot for al-Rajīʿ (Ṣafar, year three) after the killing of Sufyān, while 6:36 dates the setting out against Sufyān to Muḥarram at the head of thirty-five months; reading taken: the note gives no date for the expedition against Sufyān and states the sequence only as one account of the cause
