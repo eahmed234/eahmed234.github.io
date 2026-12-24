@@ -3286,3 +3286,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S11.31.01 — the print does not mark whether the washing of Zaynab's body is still within al-Ṭabarānī's *mursal* report or the author's own narrative; reading taken: the footnote attaches it to the *mursal* report
 - 2026-12-24 · verify · I3.113.02 — «أبو عبيدة» has no nasab and was linked to Abū ʿUbaydah b. al-Jarrāḥ; reading taken: name as printed, unlinked
 - 2026-12-24 · fix · S11.198.11 — «وجزم به الجمهور» may refer to the contract with ʿĀʾishah coming first or only to the consummation with Sawdah in Makkah; reading taken: the majority is cited only for the consummation in Makkah
+
+## Umm Kulthūm bint Rasūlillāh
+- 2026-12-24 · ledger · I8.460.10 — Asmāʾ's «أنا غسلت أم كلثوم وصفية بنت عبد المطلب» does not show whether Ṣafiyyah washed with her or was also washed by her; reading taken: the note says only that Asmāʾ washed Umm Kulthūm
+- 2026-12-24 · ledger · S11.36.02 — «وولدت هي أكبر من أختها فاطمة» seems to lack words; reading taken: "one account has her older than Fāṭimah"
+- 2026-12-24 · ledger · S11.36.12 — after «فيحرر» it is not marked whether the burial sentence is still from al-ʿUyūn; reading taken: the burial is stated as reported, with no speaker named
