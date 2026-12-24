@@ -1998,3 +1998,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B12.302.02 — «زوج الحجاج بنت رسول الله» cannot be right as printed; reading taken: no claim about whose daughter she was
 - 2026-12-23 · verify · S2.116.01 / S11.113.07 — the words «أشبه خلقي وخلقي» are reported of ʿAwn (al-Nasāʾī, 2:116) and of ʿAbdullāh (11:113; I 4:37); reading taken: ʿAbdullāh's report in the narrative, ʿAwn's as another report
 - 2026-12-23 · fix · I 4:38 — «وهو غلط أيضا» on al-Madāʾinī's date may imply that al-Wāqidī's date before it is also an error, but no verdict on it is printed and the same page says al-Wāqidī's age can be correct with the date of 87; reading taken: the note calls only al-Madāʾinī's statement an error (note unchanged)
+## Abū Ayyūb al-Anṣārī
+
+- 2026-12-23 · ledger · I2.200.07 — it is not certain whether «قال ذلك الحكم بن عيينة» also covers the sentence before it; reading taken: attributed for the deputyship and the Khawārij sentence only
+- 2026-12-23 · ledger · I2.200.08 — «وروى عن سعيد بن المسيب» names no narrator; reading taken: passive, "it is narrated"
