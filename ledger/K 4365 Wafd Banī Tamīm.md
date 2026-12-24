@@ -1,7 +1,7 @@
 # Wafd Banī Tamīm — *Ṣaḥīḥ al-Bukhārī* 4365–4367, 4845
 
 - pages read: K 4845; K 4365, 4366, 4367 (bāb wafd Banī Tamīm and the heading that follows 4365).
-- feeds: Wafd Banī Tamīm
+- feeds: Wafd Banī Tamīm, ʿAbdullāh b. al-Zubayr
 - skipped: isnāds. K 4847 repeats 4367; M 2525 (merits of Tamīm) not about the delegation.
 
 ## Ṣaḥīḥayn

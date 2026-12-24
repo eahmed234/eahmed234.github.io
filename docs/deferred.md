@@ -1839,3 +1839,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.81.09 — the sentence on Asmāʾ and al-Baghawī's *Muʿjam* appears broken; reading taken: not used
 - 2026-12-23 · ledger · I4.81.12 — «وهو إلينا» is unclear; reading taken: only the seven days' continuous fast
 - 2026-12-23 · ledger · I4.82.07 — «فأرسل إليه يزيد سليمان» is unclear; reading taken: no messenger named
+- 2026-12-23 · rewrite · I8.235.05 — Asmāʾ's grandsons are printed «عباد، وحبيب»; Ḥabīb may be a slip for Khubayb; reading taken: Ḥabīb is not listed among the children
+- 2026-12-23 · rewrite · I4.82.13–14 — Mālik's figure is printed «اثنتين وستين», one manuscript «وسبعين»; reading taken: the printed figure, the variant cited as taḥqīq
