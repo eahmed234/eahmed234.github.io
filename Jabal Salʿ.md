@@ -28,6 +28,7 @@ Jabal Salʿ, or Salʿ, is a mountain in [[al-Madīnah al-Munawwarah|Madīnah]].[
 
 ## Location
 A salt flat (*al-sabkhah*) lay between the site of the trench and the mountain.[^s3.305]
+
 ## The Trench
 The Prophet ﷺ rode out with some of the [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]] to look for a place to camp. What pleased him most was to have Salʿ at his back and to dig from al-Madhād to Dhubāb to Rātij. He told the people that the enemy was near and encamped them at the foot of the mountain.[^s4.365]
 
@@ -37,7 +38,7 @@ When he camped there, with the trench before him, a leather tent was pitched for
 When the Prophet's ﷺ milch camels were raided, the cause of the expedition of [[Ghazwat Dhī Qarad|Dhū Qarad]], [[Salamah b. al-Akwaʿ]] ﵁ stood on a hill in the direction of Salʿ, turned towards Madīnah and called «يا صباحاه», a cry of alarm, three times.[^s5.95][^s5.96][^s5.108]
 
 ## The tidings to Kaʿb b. Mālik
-After [[Ghazwat Tabūk|Tabūk]], on the morning of the fiftieth night, [[Kaʿb b. Mālik]] ﵁ heard a crier who had climbed Mount Salʿ shout, "O Kaʿb b. Mālik, rejoice!", and fell prostrate, knowing that relief had come.[^bukh4418][^s5.476] According to [[al-Wāqidī]] the man who climbed Salʿ was [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. In the account of [[Mūsā b. ʿUqbah]] two men ran to bring Kaʿb the news, and the one who was outrun climbed Salʿ and shouted. It is claimed that the two who ran were Abū Bakr and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄.[^s5.476]
+After [[Ghazwat Tabūk|Tabūk]], on the morning of the fiftieth night, [[Kaʿb b. Mālik]] ﵁ heard a crier who had climbed Mount Salʿ shout, "O Kaʿb b. Mālik, rejoice!", and fell prostrate, knowing that relief had come.[^bukh4418][^s5.476] A man rode to him on a horse, and a runner from Aslam ran and climbed the mountain; the voice was quicker than the horse.[^bukh4418] According to [[al-Wāqidī]] that runner was Ḥamzah b. ʿAmr al-Aslamī.[^s5.477] Al-Wāqidī also has it that the man who climbed Salʿ was [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. In the account of [[Mūsā b. ʿUqbah]] two men ran to bring Kaʿb the news, and the one who was outrun climbed Salʿ and shouted. It is claimed that the two who ran were Abū Bakr and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄.[^s5.476]
 
 ## The prayer for rain
 A man came into the mosque while the Prophet ﷺ was giving the Friday sermon and asked him to pray for rain. [[Anas b. Mālik]] ﵁ related that there was not a cloud in the sky, and that no house or dwelling stood between them and Salʿ. After the Prophet ﷺ prayed, a cloud like a shield rose from behind the mountain, spread across the middle of the sky and rained.[^bukh1013][^musl897]
@@ -63,6 +64,7 @@ It is reported that [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, wh
 [^s5.96]: *Subul al-Hudā*, 5:96.
 [^s5.108]: *Subul al-Hudā*, 5:108.
 [^s5.476]: *Subul al-Hudā*, 5:476.
+[^s5.477]: *Subul al-Hudā*, 5:477.
 [^s6.394]: *Subul al-Hudā*, 6:394, from Ibn Saʿd and al-Bayhaqī.
 [^s11.104]: *Subul al-Hudā*, 11:104, from al-Nawawī, citing al-Ḥāzimī.
 [^bukh1013]: *Ṣaḥīḥ al-Bukhārī*, no. 1013.

@@ -3036,3 +3036,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Jabal Salʿ
 - 2026-12-24 · rewrite · S4.371.61 — «المسجد الأعلى الذي بأصل الجبل- جبل الأحزاب»: the page does not say outright that Jabal al-Aḥzāb is Salʿ; reading taken: the tent was by the upper mosque "at the foot of the mountain, Jabal al-Aḥzāb", with no claim that this is another name of Salʿ (no alias added)
+- 2026-12-24 · fix · S 5:476–477 — al-Wāqidī is cited for Abū Bakr as the man who climbed Salʿ and for Ḥamzah b. ʿAmr al-Aslamī as the Aslam runner who climbed the mountain; reading taken: both given, not reconciled
