@@ -50,13 +50,13 @@ The Prophet ﷺ told him to lead his people in prayer. ʿUthmān said that he fo
 
 He complained that Satan came between him and his prayer and recitation, confusing him. The Prophet ﷺ said: "That is a devil called Khanzab. When you sense him, seek refuge in Allāh from him and spit to your left three times." ʿUthmān did so, and Allāh took it away from him.[^musl2203] In another report he said that the Qurʾān kept slipping from him; the Prophet ﷺ put his hand on his chest and said, "Satan, leave the chest of ʿUthmān," and after that he forgot nothing that he wished to memorise.[^s6.299]
 
-He also complained of a pain that he had felt in his body since he accepted Islam. The Prophet ﷺ told him to put his hand on the place, say "In the name of Allāh" three times, and then say seven times: "I seek refuge in Allāh and His power from the evil of what I find and fear."[^musl2203][^s12.214]
+He also complained of a pain that he had felt in his body since he accepted Islam. The Prophet ﷺ told him to put his hand on the place, say "In the name of Allāh" three times, and then say seven times: "I seek refuge in Allāh and His power from the evil of what I find and fear."[^musl2203]
 
 ## After the Prophet's ﷺ death
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ kept him over al-Ṭāʾif.[^i4.374] When Thaqīf were about to apostatise, he addressed them: "You were the last of the people to accept Islam, so do not be the first of them to apostatise."[^i4.374] In the [[Ḥurūb al-Riddah|wars of apostasy]] Abū Bakr wrote to him as governor of al-Ṭāʾif, and ʿUthmān sent out a force under his brother ʿAbd al-Raḥmān.[^i4.270]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ kept him over al-Ṭāʾif.[^i4.374] He held Thaqīf back from apostasy, addressing them: "You were the last of the people to accept Islam, so do not be the first of them to apostatise."[^i4.374] In the [[Ḥurūb al-Riddah|wars of apostasy]] Abū Bakr wrote to him as governor of al-Ṭāʾif, and ʿUthmān sent out a force under his brother ʿAbd al-Raḥmān.[^i4.270]
 
-In the year 15 AH ʿUmar made him governor of ʿUmān and al-Baḥrayn.[^i4.374] In the conquest of al-Jazīrah, ʿIyāḍ b. Ghanm sent him to Armenia, where, after some fighting in which Ṣafwān b. al-Muʿaṭṭal was killed, he made peace with its people on a *jizyah* of a dīnār for each household.[^b10.37] He conquered Jūr after fierce fighting,[^b10.172] and when Shahrak broke the treaty he sent his son and his brother al-Ḥakam against him, and al-Ḥakam killed Shahrak.[^b10.172][^b10.173] In the year 26 AH he took Sābūr by a peace for 3,300,000,[^b10.224] and Iṣṭakhr was conquered a second time at his hands.[^b10.227] [[ʿUthmān b. ʿAffān]] ﵁ later gave the governorship of Fārs to ʿAbdullāh b. ʿĀmir in his place.[^b11.327]
+In the year 15 AH ʿUmar made him governor of ʿUmān and al-Baḥrayn.[^i4.374] In the conquest of al-Jazīrah, ʿIyāḍ b. Ghanm sent him to Armenia, where, after some fighting in which Ṣafwān b. al-Muʿaṭṭal was killed, he made peace with its people on a *jizyah* of a dīnār for each household.[^b10.37] He conquered Jūr after fierce fighting,[^b10.172] and when Shahrak broke the treaty he sent his son and his brother al-Ḥakam against him, and al-Ḥakam killed Shahrak.[^b10.172][^b10.173] In the year 26 AH he took Sābūr by a peace for 3,300,000,[^b10.224] and in the year 27 Iṣṭakhr was conquered a second time at his hands.[^b10.225][^b10.227] [[ʿUthmān b. ʿAffān]] ﵁ later gave the governorship of Fārs to ʿAbdullāh b. ʿĀmir in his place.[^b11.327]
 
 ## Narration and descendants
 
@@ -69,7 +69,7 @@ He died in al-Baṣrah in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāw
 ## Disputed points
 
 - **Where he was at the end.** He settled in al-Baṣrah and remained there until his death.[^i4.374] Another account has him as commander and imam of al-Ṭāʾif for a long time, until he died.[^b11.218]
-- **His offices under ʿUmar.** For the year 15, Ibn Jarīr gives al-Ṭāʾif to Yaʿlā b. Umayyah, and al-Baḥrayn and al-Yamāmah to ʿUthmān.[^b9.668] For the year 16, [[al-Wāqidī]] names ʿUthmān as ʿUmar's deputy over al-Ṭāʾif.[^b10.31]
+- **His offices under ʿUmar.** For the year 15, Ibn Jarīr gives al-Ṭāʾif to Yaʿlā b. Umayyah, and al-Baḥrayn and al-Yamāmah to ʿUthmān.[^b9.668] For the year 16, [[al-Wāqidī]] names ʿUthmān as ʿUmar's deputy over al-Ṭāʾif, and al-ʿAlāʾ b. al-Ḥaḍramī as deputy over al-Yamāmah and al-Baḥrayn.[^b10.31]
 - **The date of the conquest of al-Jazīrah.** Ibn Jarīr places it in Dhū al-Ḥijjah 17 AH, agreeing with Sayf b. ʿUmar on the year; [[Ibn Isḥāq]] in 19.[^b10.37] It is also said that the battle of Armenia, under ʿUthmān's command, took place in the year 19.[^b10.85][^b10.86]
 - **His age.** A report has it that ʿUthmān himself was present with Āminah when she gave birth, and on that basis [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] reckons that he would have lived about a hundred and twenty years. In the story as transmitted from him, however, he says that his mother told him of it.[^i4.374]
 - **An encounter before Islam.** An ʿUthmān b. Bishr b. ʿAbd b. Duhmān is said to have charged ʿAmr b. Maʿdīkarib in the Jāhiliyyah, so that ʿAmr fled. Ibn Ḥajar does not know whether this is ʿUthmān, named after his grandfather, or his uncle.[^i4.374]
@@ -90,7 +90,6 @@ He died in al-Baṣrah in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāw
 [^s6.297]: *Subul al-Hudā*, 6:297, the account of the mounts from al-Ṭabarānī with trustworthy narrators.
 [^s6.298]: *Subul al-Hudā*, 6:298.
 [^s6.299]: *Subul al-Hudā*, 6:299, the order about the mosque from Abū Dāwūd.
-[^s12.214]: *Subul al-Hudā*, 12:214, from Mālik, Muslim, Abū Dāwūd, al-Tirmidhī, Ibn Mājah and al-Ṭayālisī.
 [^i4.270]: *al-Iṣābah*, 4:270, from Sayf.
 [^i4.373]: *al-Iṣābah*, no. 5457 (4:373).
 [^i4.374]: *al-Iṣābah*, no. 5457 (4:374); the birth story also in al-Bayhaqī and al-Ṭabarānī.
@@ -103,6 +102,7 @@ He died in al-Baṣrah in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāw
 [^b10.172]: *al-Bidāyah wa-l-Nihāyah*, 10:172, from Sayf.
 [^b10.173]: *al-Bidāyah wa-l-Nihāyah*, 10:173.
 [^b10.224]: *al-Bidāyah wa-l-Nihāyah*, 10:224.
+[^b10.225]: *al-Bidāyah wa-l-Nihāyah*, 10:225.
 [^b10.227]: *al-Bidāyah wa-l-Nihāyah*, 10:227, from al-Wāqidī.
 [^b11.218]: *al-Bidāyah wa-l-Nihāyah*, 11:218.
 [^b11.327]: *al-Bidāyah wa-l-Nihāyah*, 11:327.
