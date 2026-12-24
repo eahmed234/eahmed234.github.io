@@ -2595,3 +2595,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · S1.274.13 — «فودوا خمسمائة وعشرين دية وثلاثين جريحا»: who paid, and how the wounded are counted; reading taken: blood-wit was paid for five hundred and twenty, and thirty wounded, with no payer named
 - 2026-12-24 · ledger · S1.276.07 — «بنو قصي الثلاثة» after four sons are named; reading taken: "the three Banū Quṣayy became lords", without saying which three
+
+## Iblīs
+
+- 2026-12-24 · ledger · S6.439.05 — whose words «وبمجموع هذه الطرق يعلم أن الحديث ضعيف لا موضوع» are, after «قلت»; reading taken: the verdict given, with no speaker named
