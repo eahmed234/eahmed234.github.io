@@ -29,7 +29,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (6:15
 # Maʿn b. ʿAdī (معن بن عدي)
 *Confederate of the Anṣār, man of Badr and martyr of al-Yamāmah*
 
-Maʿn b. ʿAdī al-Balawī ﵁ was a confederate (*ḥalīf*) of the [[al-Anṣār|Anṣār]].[^i6.151] He gave the pledge at [[Bayʿat al-ʿAqabah al-Thāniyah|the third pledge of al-ʿAqabah]],[^s3.213] was present at [[Ghazwat Badr al-Kubrā|Badr]],[^bukh4021] and was killed as a martyr on the day of al-Yamāmah.[^i6.151]
+Maʿn b. ʿAdī al-Balawī ﵁ was a confederate (*ḥalīf*) of the [[al-Anṣār|Anṣār]].[^i6.151] He gave the pledge at [[Bayʿat al-ʿAqabah al-Thāniyah|the third pledge of al-ʿAqabah]],[^s3.213][^s3.220] was present at [[Ghazwat Badr al-Kubrā|Badr]],[^bukh4021] and was killed as a martyr on the day of al-Yamāmah.[^i6.151]
 
 ## Lineage and family
 
@@ -37,13 +37,13 @@ He was Maʿn b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḍubayʿah b. Ḥārithah b
 
 ## In the time of the Prophet ﷺ
 
-Maʿn was among those who gave the pledge on the night of the third ʿAqabah.[^s3.213] The Prophet ﷺ made him and [[Zayd b. al-Khaṭṭāb]] ﵁ brothers.[^s3.366]
+Maʿn was among those who gave the pledge on the night of the third ʿAqabah.[^s3.213][^s3.220] The Prophet ﷺ made him and [[Zayd b. al-Khaṭṭāb]] ﵁ brothers.[^s3.366]
 
-He was one of the men of Badr,[^bukh4021] and was also present at [[Ghazwat Uḥud|Uḥud]].[^i6.151]
+He was one of the men of Badr,[^bukh4021] and was also present at [[Ghazwat Uḥud|Uḥud]],[^i6.151] at [[Ghazwat al-Khandaq|al-Khandaq]][^b9.501] and at the rest of the campaigns.[^b9.502]
 
-During [[Ghazwat al-Khandaq|al-Khandaq]], Ḥuyayy b. Akhṭab had twenty camels sent out to [[Quraysh]] laden with barley, dates and straw. The convoy came upon twenty men of Banū ʿAmr b. ʿAwf who had gone out to bury one of their dead, among them Maʿn, [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] and ʿUwaym b. Sāʿidah. They attacked it, took it from the men of Quraysh and, after burying their dead, brought it to the Prophet ﷺ, and the people of the trench ate from it.[^s4.382]
+During al-Khandaq, [[Abū Sufyān b. Ḥarb|Abū Sufyān]] told Ḥuyayy b. Akhṭab that their fodder had run out, and Ḥuyayy sent word to [[Quraysh]] to send their pack animals for more. They sent twenty camels, loaded them with barley, dates and straw, and set out back with them. The convoy came upon twenty men of Banū ʿAmr b. ʿAwf who had gone out to bury one of their dead, among them Maʿn, [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] and ʿUwaym b. Sāʿidah. They attacked it, took it from the men of Quraysh and, after burying their dead, brought it to the Prophet ﷺ, and the people of the trench ate from it.[^s4.382]
 
-On the return from [[Ghazwat Tabūk|Tabūk]], after the Prophet ﷺ had halted at Dhū Awān, an hour from [[al-Madīnah al-Munawwarah|Madīnah]],[^s5.471] he called [[Mālik b. al-Dukhshum]], Maʿn and his brother ʿĀṣim and told them: "Go to this mosque whose people are wrongdoers, and demolish it and burn it." They hurried out, Mālik fetched palm fronds from his household and set them alight, and they reached [[Hadam Masjid al-Ḍirār|the mosque]] between the sunset and night prayers, with its people inside. They burned it and levelled it to the ground.[^s5.472]
+On the return from [[Ghazwat Tabūk|Tabūk]], the Prophet ﷺ halted at Dhū Awān, an hour from [[al-Madīnah al-Munawwarah|Madīnah]].[^s5.471] According to one account, he called [[Mālik b. al-Dukhshum]], Maʿn and his brother ʿĀṣim and told them: "Go to this mosque whose people are wrongdoers, and demolish it and burn it." They hurried out, Mālik fetched palm fronds from his household and set them alight, and they reached [[Hadam Masjid al-Ḍirār|the mosque]] between the sunset and night prayers, with its people inside. They burned it and levelled it to the ground.[^s5.472]
 
 ## After the death of the Prophet ﷺ
 
@@ -53,7 +53,7 @@ It is reported that the people wept over the Messenger of Allāh ﷺ and said th
 
 ## Al-Yamāmah and death
 
-Maʿn was with [[Khālid b. al-Walīd]] ﵁ in the [[Ḥurūb al-Riddah|fighting against the apostates]], and Khālid sent him ahead to al-Yamāmah as a scouting party with two hundred horsemen.[^i6.151] He was killed as a martyr on the day of al-Yamāmah.[^i6.151] Zayd b. al-Khaṭṭāb, whom the Prophet ﷺ had made his brother, was also killed there.[^b9.495] It is said that the battle of al-Yamāmah took place in 12 AH.[^b9.537]
+Maʿn was with [[Khālid b. al-Walīd]] ﵁ in the [[Ḥurūb al-Riddah|fighting against the apostates]], and Khālid sent him ahead to al-Yamāmah as a scouting party with two hundred horsemen.[^i6.151] He was killed as a martyr on the day of al-Yamāmah.[^i6.151] Zayd b. al-Khaṭṭāb, whom the Prophet ﷺ had made his brother, was also killed there.[^b9.495] He is counted among the dead of 11 AH, though it is also said that the battle of al-Yamāmah took place in 12 AH.[^b9.537]
 
 ## References
 
@@ -64,7 +64,7 @@ Maʿn was with [[Khālid b. al-Walīd]] ﵁ in the [[Ḥurūb al-Riddah|fighting
 
 [^i6.151]: *al-Iṣābah*, no. 8176 (6:151); the mission to al-Yamāmah from al-Wāqidī's *al-Riddah*.
 [^i3.463]: *al-Iṣābah*, no. 4371 (3:463).
-[^s3.213]: *Subul al-Hudā*, 3:213, 3:220.
+[^s3.213]: *Subul al-Hudā*, 3:213.
 [^s3.220]: *Subul al-Hudā*, 3:220.
 [^s3.366]: *Subul al-Hudā*, 3:366.
 [^s4.382]: *Subul al-Hudā*, 4:382, from al-Wāqidī.
@@ -73,4 +73,6 @@ Maʿn was with [[Khālid b. al-Walīd]] ﵁ in the [[Ḥurūb al-Riddah|fighting
 [^bukh4021]: *Ṣaḥīḥ al-Bukhārī*, no. 4021.
 [^bukh6830]: *Ṣaḥīḥ al-Bukhārī*, no. 6830.
 [^b9.495]: *al-Bidāyah wa-l-Nihāyah*, 9:495.
+[^b9.501]: *al-Bidāyah wa-l-Nihāyah*, 9:501.
+[^b9.502]: *al-Bidāyah wa-l-Nihāyah*, 9:502.
 [^b9.537]: *al-Bidāyah wa-l-Nihāyah*, 9:537.
