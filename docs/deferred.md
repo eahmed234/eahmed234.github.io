@@ -2867,3 +2867,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Masjid al-Ḥarām
 - 2026-12-24 · ledger · M1333.04 — «زمن زيد بن معاوية» as printed; reading taken: the name kept as printed, and a note need not name him
 - 2026-12-24 · fix · S 2:319 — the narrator is printed «سليمان بن خيثمة», and may be a reversal of the name; reading taken: the footnote gives it as printed, Sulaymān b. Khaythamah
+## Banū Saʿd
+- 2026-12-24 · rewrite · S5.375.01 — Hawāzin's ancestry is printed «منصور بن عكرمة بن حفصة بن قيس», where «حفصة» looks like a misprint; reading taken: the lineage stops at ʿIkrimah, "of Qays"
+- 2026-12-24 · rewrite · S5.333.07 — «فأخذته الخيل فضموه إلى الشيماء» does not say plainly how al-Shaymāʾ was taken; reading taken: the horsemen seized Bujād, and al-Shaymāʾ with him
