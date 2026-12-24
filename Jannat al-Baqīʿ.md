@@ -28,7 +28,7 @@ The place took the name Baqīʿ al-Gharqad from the *gharqad* that grew in it, a
 
 ## The first burials
 
-The [[al-Anṣār|Anṣār]] held that [[Asʿad b. Zurārah]] ﵁ was the first to be buried in al-Baqīʿ, and the [[al-Muhājirūn|Muhājirūn]] that it was [[ʿUthmān b. Maẓʿūn]] ﵁.[^i1.209] Asʿad died in the first year of the hijrah, while the mosque was being built; Ibn al-Jawzī placed his death in the second year and called him the first of the Muslims to die and be buried in al-Baqīʿ.[^s12.52] ʿUthmān died after taking part in [[Ghazwat Badr al-Kubrā|Badr]], in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]], and was the first of the Muhājirūn to die in Madīnah and to be buried in al-Baqīʿ.[^i4.382]
+The [[al-Anṣār|Anṣār]] held that [[Asʿad b. Zurārah]] ﵁ was the first to be buried in al-Baqīʿ, and the [[al-Muhājirūn|Muhājirūn]] that it was [[ʿUthmān b. Maẓʿūn]] ﵁.[^i1.209] Asʿad died in the first year of the hijrah, while the mosque was being built; Ibn al-Jawzī placed his death in the second year.[^s12.52] Asʿad is also called the first of the Muslims to die and be buried in al-Baqīʿ.[^s12.52] ʿUthmān died after taking part in [[Ghazwat Badr al-Kubrā|Badr]], in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]], and was the first of the Muhājirūn to die in Madīnah and to be buried in al-Baqīʿ.[^i4.382]
 
 ## In the Prophet's lifetime
 

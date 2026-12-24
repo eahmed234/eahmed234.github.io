@@ -2880,3 +2880,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S6.34.04, S6.34.06 — «لعبيدة» and «فتفرون» look like misprints; reading taken: "far", and "you will expose yourselves"
 - 2026-12-24 · ledger · S6.77.24, S6.77.26 — «علينا بلادهم» read as «عليا»; the sentence on the lookout is garbled; reading taken: its middle left untranslated
 - 2026-12-24 · ledger · S4.364.41 — the print has «طلحة بن خويلد» where 6:34 and 6:266 have «طليحة»; reading taken: the print kept in the snippet, Ṭulayḥah in English
+
+## Jannat al-Baqīʿ
+- 2026-12-24 · fix · S 12:52 / S12.52.02 — whether «فكان أول من مات من المسلمين ودفن بالبقيع» is Ibn al-Jawzī's statement or the author's own narrative; reading taken: Ibn al-Jawzī is given only the second-year date, and Asʿad "is also called" the first, with no speaker named
