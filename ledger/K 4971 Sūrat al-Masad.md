@@ -40,3 +40,12 @@ He said, "If I told you that the enemy would be upon you in the morning or in th
 ### K4972.03 · matn · plain
 > قال: فإني نذير لكم بين يدي عذاب شديد، فقال أبو لهب: ألهذا جمعتنا تبا لك، فأنزل الله عز وجل: ﴿تبت يدا أبي لهب﴾ إلى آخرها
 He said, "Then I am a warner to you ahead of a severe punishment." Abū Lahab said, "Was it for this that you gathered us? May you perish!" Allāh then sent down "May the hands of Abū Lahab perish" to its end.
+
+### K4973.01 · matn · via
+> ﴿وامرأته حمالة الحطب﴾ وقال مجاهد: حمالة الحطب تمشي بالنميمة.
+"And his wife, the carrier of firewood." Mujāhid said: "the carrier of firewood" goes about with slander.
+- note: printed in the chapter heading material of no. 4973.
+
+### K4973.02 · matn · qīla
+> ﴿في جيدها حبل من مسد﴾ يقال: من مسد ليف المقل، وهي السلسلة التي في النار.
+"Around her neck a rope of *masad*": it is said, of *masad*, the fibre of the *muql*; and it is the chain in the Fire.
