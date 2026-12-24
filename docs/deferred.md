@@ -2257,3 +2257,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥakīm b. Ḥizām
 - 2026-12-24 · ledger · I2.97.02 — it is unclear whether «بنت زهير بن الحارث» belongs to all three names given for the mother or only to Zaynab; reading taken: the names and «bint Zuhayr» are given in the printed order, without saying which it covers
 - 2026-12-24 · ledger · I2.98.15 — «شطرها في الجاهلية في الإسلام» appears to lack a word; reading taken: rendered as printed, "half of them in the Jāhiliyyah, in Islam"
+- 2026-12-24 · ledger · S11.283.01 — «وقيل: حكيم بن حزام» stands after other statements about the prayer over ʿUthmān; reading taken: it is said Ḥakīm led the prayer (against Jubayr b. Muṭʿim)
+- 2026-12-24 · ledger · B11.276.03 — «توفي حكيم في هذه السنة» does not name the year, which is given in the neighbouring obituary (11:273) as fifty-four; reading taken: the year 54
