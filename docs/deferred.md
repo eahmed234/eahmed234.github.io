@@ -2711,3 +2711,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.277.20 — Kilāb's mother is Hind (or Nuʿm) bint Surayr at 1:277, but Daʿd bint Shurayd, or Daʿd as Hind's mother, at 6:403; reading taken: both reported
 ## Muʿādh b. ʿAmr b. al-Jamūḥ
 - 2026-12-24 · fix · S 4:86–87 — the possibility that another mother was also called ʿAfrāʾ reads «أم معوذ» on 4:86 and «أم معاذ» on 4:87; reading taken: that possibility left out, only the one about a brother of Muʿawwidh called Muʿādh added
+## Wāqid b. ʿAbdillāh
+- 2026-12-24 · rewrite · I6.466.01 — the man who says he named a son after Wāqid is introduced at the foot of 6:465 and printed «ابن عمير» at 6:466; reading taken: "a man", not named
+- 2026-12-24 · rewrite · S6.16.10 — Wāqid is printed «الليثي» in the list of the party, «التميمي» elsewhere; reading taken: al-Tamīmī, al-Laythī not mentioned
+- 2026-12-24 · rewrite · B 10:206 — Ibn Kathīr's obituary gives Islam before Dār al-Arqam and brotherhood with Bishr b. al-Barāʾ, matters of the Prophet's ﷺ lifetime, for which al-Bidāyah is not a source here; reading taken: both left out
