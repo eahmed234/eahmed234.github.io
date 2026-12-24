@@ -2353,3 +2353,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.501.17 — Ibn Ḥajar's correction of Ibn Mandah prints «أصيرم بن عبد الأشهل» again; reading taken: as printed, the mistake not to be described beyond "miswriting"
 - 2026-12-24 · rewrite · S4.212.02 — al-Ḥākim's wording in *Subul* has «رئي» where *al-Iṣābah* 4:501 has «ربا»; reading taken: the note gives the usury from *al-Iṣābah* and leaves «رئي» out
 - 2026-12-24 · rewrite · S4.212.08 — *Subul* has «فقال لأخيه: سله» where *al-Iṣābah* 4:501 has «فقال لأخيه سلمة»; reading taken: Saʿd had the question put to him, no brother named
+
+## Abū Ṭalḥah al-Anṣārī
+
+- 2026-12-24 · ledger · I2.502.11 — «وفي رواية ابن سعد خير من ألف رجل» stands after the marriage report, with nothing there it can complete; reading taken: the words recorded as they stand, not attached to the report of his voice unless another page does so
+- 2026-12-24 · ledger · I2.503.01 — «وهذا قد يخالف قول من قال: إنه شهد العقبة» has no clear referent; reading taken: "this may conflict", the referent not named
+- 2026-12-24 · ledger · I2.502.08 — the print has «ما مثلك برد», evidently «يرد»; reading taken: "a man like you is not turned away"
+- 2026-12-24 · ledger · I2.502.05 — the verse has «في سلاحي صيد» at 2:502 and «في جرابي صيد» at 7:194; reading taken: each entry as printed
