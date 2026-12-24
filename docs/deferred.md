@@ -2773,3 +2773,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S2.124.03 — who «الشيخ» is (not named on 2:120-128); reading taken: "al-Shaykh", unnamed
 - 2026-12-24 · rewrite · S1.395.01 — who «الحافظ» is who suggests a miscarriage; reading taken: "a ḥāfiẓ", unnamed
 - 2026-12-24 · verify · S1.331.17 — whether «وآمنة لم تتزوج قط غير عبد الله» is still al-Wāqidī speaking; reading taken: both marriage statements attributed to al-Wāqidī in the footnote
+
+## ʿAdnān
+- 2026-12-24 · ledger · S1.295.04 — whether «قال البلاذري» closes the kunyah or opens the report of the first clothing of the Kaʿbah; reading taken: the report kept as "it is said", al-Balādhurī noted
+- 2026-12-24 · ledger · S1.295.07 — «والحارث والمذهب»: two sons or one man with a by-name; reading taken: as printed, "al-Ḥārith and al-Mudhhab"
+- 2026-12-24 · ledger · S1.295.09 — the first objection about ʿAkk is compressed («أن عدنان والد عك بفتح العين وهو ابن عبد الله بن الأزد»); reading taken: the ʿAdnān who is father of ʿAkk is the son of ʿAbdullāh b. al-Azd, held by the scholars of ʿAkk per Ibn al-Muʿallā
+- 2026-12-24 · ledger · S1.296.03 — «ابن مسعود في تواريخهم» looks like a misprint (al-Masʿūdī?); reading taken: as printed; a note should not name him
+- 2026-12-24 · rewrite · S1.296.04–05 — what al-ʿIrāqī graded sound («وصححه»), and what Ibn Isḥāq's view is (not restated on 1:296); reading taken: al-ʿIrāqī as approving the preceding preference, no figure given for Ibn Isḥāq
