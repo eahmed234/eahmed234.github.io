@@ -1037,6 +1037,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S2.468.17 — print «أبي أن يخرج» for «أبى»; reading taken: ʿUqbah refused to go out
 - 2026-12-23 · rewrite · S2.319.03 / S2.320.07 — 2:319 makes ʿUmar the fortieth at Dār al-Arqam, while 2:320 holds that he accepted Islam after the first hijrah; reading taken: the count of forty as stated in the narrative, the dating under "Dates and differing reports"
 - 2026-12-23 · verify · S2.414.14 — print «وقال المطعم … إلى الصحيفة», evidently «وقام»; reading taken: al-Muṭʿim went to tear it
+- 2026-12-23 · ledger · M2502.01 — Muslim names the brothers Abū Burdah and Abū Ruhm, Subul 5:135 names only Abū Ruhm; reading taken: as each prints
+- 2026-12-23 · ledger · S11.116.01 — whose daughter Umm Kulthūm is (al-Faḍl's or Muḥammad's); reading taken: al-Faḍl's line, "he left no offspring but a daughter"
 
 ## Bayʿat al-ʿAqabah al-Ūlā
 - 2026-12-23 · rewrite · S3.195.02 — Mūsā b. ʿUqbah's group is said to be eight but six names are printed; reading taken: "eight, and names among them" the six
