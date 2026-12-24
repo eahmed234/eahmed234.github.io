@@ -2591,3 +2591,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Nahdiyyah
 - 2026-12-24 · rewrite · I 8:438 (no. 12174) — whether Umm ʿAfīf al-Nahdiyyah, who reported the women's pledge, is this woman; no page identifies them; reading taken: not mentioned, alias removed
+## Quṣayy b. Kilāb
+
+- 2026-12-24 · ledger · S1.274.13 — «فودوا خمسمائة وعشرين دية وثلاثين جريحا»: who paid, and how the wounded are counted; reading taken: blood-wit was paid for five hundred and twenty, and thirty wounded, with no payer named
+- 2026-12-24 · ledger · S1.276.07 — «بنو قصي الثلاثة» after four sons are named; reading taken: "the three Banū Quṣayy became lords", without saying which three
