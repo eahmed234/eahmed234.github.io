@@ -2599,3 +2599,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. Jaḥsh
 - 2026-12-24 · ledger · S2.310.02 — the name after Yaʿmar is printed «ضبيرة» (with a gloss allowing ṣād); reading taken: Ḍabīrah, as printed
 - 2026-12-24 · ledger · I4.32.02 — al-Ṭabarānī's report from Jundab is printed «بعث … جحش على سرية», probably for Ibn Jaḥsh; reading taken: not used in the note
+
+## Ibn Hishām
+- 2026-12-24 · ledger · S1.145.16 — the editors' note gives Ibn Hishām's death as «٣١٢ ه», at odds with *al-Bidāyah* 14:189–190 and 14:236 (218; 213 per al-Suhaylī), probably a misprint; reading taken: kept as printed in the ledger, the note to give the year from *al-Bidāyah*
