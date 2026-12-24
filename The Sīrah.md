@@ -452,7 +452,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - **[[Sūrat al-Anʿām]]** — *The Cosmic Manifestation of Pure Monotheism revealed in Makkah*
 - **[[Sūrat al-Anfāl]]** — *Comprehensive Divine Commentary on Badr (Sūrat Badr)*
 - **[[Sūrat al-Tawbah]]** — *Jaysh al-ʿUsrah, Dissecting the Hypocrites, and Final Treaties*
-- **[[Sūrat Maryam]]** — *The Defense of Divine Transcendence Recited before the Negus of Aksum*
+- **[[Sūrat Maryam]]** — *The sūrah whose opening Jaʿfar recited to al-Najāshī*
 - **[[Sūrat al-Isrāʾ]]** — *The Miraculous Nocturnal Journey from al-Masjid al-Ḥarām to al-Masjid al-Aqṣā*
 - **[[Sūrat al-Nūr]]** — *The Divine Exoneration of the Mother of the Believers ʿĀʾishah and Sanctity of the Household*
 - **[[Sūrat al-Aḥzāb]]** — *The Terror of the Trench, Hypocrites, and Banū Qurayẓah*
