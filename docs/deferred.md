@@ -2615,3 +2615,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.280.04 — the kunyah is printed «أبو تميم», but the next sentence ties it to a son «تيم»; reading taken: Abū Tamīm, as printed
 - 2026-12-24 · ledger · S1.280.07 — whether «وكان كاهنا وأمه ليلى» is about Taym al-Adram or Ghālib; reading taken: follows Taym al-Adram as printed; Laylā is not called Ghālib's mother
 - 2026-12-24 · verify · S1.280.07 — same sentence, can be read of either man (the author's pattern of «وأمه» favours Ghālib); reading taken (replaces the line above): the note states neither the soothsaying nor the mother for either
+
+## Ibn Isḥāq
+- 2026-12-24 · ledger · S4.11.02 / S1.68.01 — his kunyah is Abū Bakr in the matn (4:11) and Abū ʿAbd Allāh in the editors' note (1:68 n. 5); reading taken: each as printed
+- 2026-12-24 · ledger · S4.11.04 — «وأجمع الثلاثة»: the page does not list the three; reading taken: "the most comprehensive of the three", not named
+- 2026-12-24 · ledger · S4.11.09 — «ورواها عن جمع» may be a slip for «عنه جمع»; reading taken: no statement of whom he took it from or who took it from him rests on it
