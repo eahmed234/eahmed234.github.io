@@ -2,7 +2,7 @@
 
 - pages read: K 3746–3753 (5:26–27); M 2421–2423 (4:1882–1883), with the editors' notes printed with them.
 - taḥqīq: M2421.04, M2421.05, M2422.03 (editors' glosses).
-- feeds: al-Ḥasan b. ʿAlī, al-Barāʾ b. ʿĀzib
+- feeds: al-Ḥasan b. ʿAlī, al-Barāʾ b. ʿĀzib, Banū Qaynuqāʿ
 - skipped: isnāds; K 3752, 3753 and M 2423 (in `ledger/K 3748 al-Ḥusayn b. ʿAlī.md`); K 3748 (about al-Ḥusayn) and K 3751 (does not name al-Ḥasan).
 - unsettled: none.
 

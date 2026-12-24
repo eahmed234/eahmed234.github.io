@@ -2808,3 +2808,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S2.131.09 — the gharīb gives «أبي صيفي بن هاشم بن عبد المطلب بن هاشم», against «أبي صيفي ابن هاشم» in the report; reading taken: Ruqayqah bint Abī Ṣayfī b. Hāshim
 - 2026-12-24 · rewrite · S11.87.12 — the sons of Hālah are printed «وصفية والعوام لأم»; al-ʿAwwām is not otherwise a son of ʿAbd al-Muṭṭalib (al-Muqawwam's kunyah, 11:84); reading taken: the note names Ḥamzah, al-Muqawwam, Ḥajl and Ṣafiyyah only
 - 2026-12-24 · rewrite · S11.87.13–14 — Qutham is listed among both Nutaylah's and Ṣafiyyah bint Jundab's children; reading taken: the note gives both and says so
+
+## Banū Qaynuqāʿ
+
+- 2026-12-24 · rewrite · S4.172.34 — Ibn Isḥāq lists the expedition after al-Furuʿ, giving no date for it there, against the mid-Shawwāl of year 2 on 4:179 and 4:181; reading taken: the order reported in Disputes, the tag 2-ah kept
+- 2026-12-24 · verify · S3.384.07 — «فهؤلاء لم يثبت أحد منهم» does not say in what; reading taken: the clause removed (as under the backlog line for this entry), only that each was a chief among the Jews
+- 2026-12-24 · verify · S4.212 / I6.46 — the clan is printed «بني ثعلبة بن الفطيون» in *Subul* and «بني القطيون» in *al-Iṣābah*; reading taken: Banū Thaʿlabah b. al-Fiṭyawn, as *Subul* 4:212 prints it
