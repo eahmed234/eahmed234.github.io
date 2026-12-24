@@ -2136,3 +2136,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Barāʾ b. Mālik
 
 - 2026-12-24 · ledger · I1.414.03 — «يعني بالحريق» is unclear (a place name or a misprint); reading taken: "meaning at al-Ḥarīq", as printed, to be left out of notes
+- 2026-12-24 · rewrite · S10.98.06 — the gloss of «يتستر» ("the one who goes out in the expedition") does not suit the sentence it glosses, where Tustar seems meant; reading taken: the gloss and that clause are left out
+- 2026-12-24 · rewrite · I1.414.04 — the page does not say the fortress where hooks caught Anas was at Tustar; reading taken: "one of the enemy's fortresses", not placed
