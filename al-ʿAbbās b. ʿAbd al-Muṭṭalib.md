@@ -18,7 +18,7 @@ tags:
   - unverified
 kunya: Abū al-Faḍl
 birth: "Two years before the Prophet ﷺ (it is also said three)"
-death: "Rajab or Ramaḍān 32 AH, in Madīnah"
+death: "Rajab or Ramaḍān 32 AH (it is also said 33 or 34), in Madīnah"
 burial: "[[Jannat al-Baqīʿ|al-Baqīʿ]]"
 clan: "[[Banū Hāshim]]"
 father: "[[ʿAbd al-Muṭṭalib]]"
@@ -52,17 +52,17 @@ battles:
 
 *Abū al-Faḍl, paternal uncle of the Prophet ﷺ*
 
-Al-ʿAbbās b. [[ʿAbd al-Muṭṭalib]] ﵁ was the paternal uncle of the Prophet ﷺ.[^i3.511] In charge of supplying water to the pilgrims before Islam, he attended the pledge of al-ʿAqabah while not yet a Muslim, was taken captive at [[Ghazwat Badr al-Kubrā|Badr]], emigrated shortly before the [[Fatḥ Makkah|Conquest of Makkah]] and stood firm at [[Ghazwat Ḥunayn|Ḥunayn]].[^i3.511] After the Prophet's ﷺ death, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ prayed for rain through him in times of drought.[^bukh3710] He was the father of the ʿAbbāsid caliphs.[^b10.247]
+Al-ʿAbbās b. [[ʿAbd al-Muṭṭalib]] ﵁ was the paternal uncle of the Prophet ﷺ.[^i3.511] In charge of the *siqāyah*, the supplying of water, before Islam, he attended the pledge of al-ʿAqabah while not yet a Muslim, was taken captive at [[Ghazwat Badr al-Kubrā|Badr]], emigrated shortly before the [[Fatḥ Makkah|Conquest of Makkah]] and stood firm at [[Ghazwat Ḥunayn|Ḥunayn]].[^i3.511] After the Prophet's ﷺ death, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ prayed for rain through him in times of drought.[^bukh3710] He was the father of the ʿAbbāsid caliphs.[^b10.247]
 
 ## Lineage and birth
 
-He was al-ʿAbbās b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf al-Qurashī al-Hāshimī, with the *kunyah* Abū al-Faḍl. His mother was Nutaylah bint Janāb b. Kalb.[^i3.511] He was born three years before the Year of the Elephant and was two years older than the Prophet ﷺ; it is also said three.[^s11.93] Asked which of them was the greater, he answered: "He is greater than me, and I was born before him."[^s11.93] He was lost as a small child, and his mother vowed to cover the Sacred House in silk if she found him. When she did, she fulfilled the vow and was the first to cover it so.[^i3.511]
+He was al-ʿAbbās b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf al-Qurashī al-Hāshimī, with the *kunyah* Abū al-Faḍl. His mother was Nutaylah bint Janāb b. Kalb.[^i3.511] He was born three years before the Year of the Elephant and was two years older than the Prophet ﷺ; it is also said three.[^s11.93] Asked which of them was the greater, he answered: "He is greater than me, and I was born before him."[^s11.93] He was lost as a small child, and his mother vowed to cover the House in silk if she found him. When she did, she fulfilled the vow and was the first to cover it so.[^i3.511]
 
 ## Before Islam
 
-In the Jāhiliyyah the *siqāyah*, the supplying of water, and the *ʿimārah*, the upkeep of [[al-Masjid al-Ḥarām]], were his charge.[^i3.511] He was a chief of [[Quraysh]] and let no one revile another or speak foul talk in the mosque, Quraysh having covenanted to help him in this. He was generous, fed people, kept the ties of kinship and was of good judgement.[^s11.93]
+In the Jāhiliyyah the *siqāyah*, the supplying of water, and the *ʿimārah*, the upkeep of [[al-Masjid al-Ḥarām]], were his charge.[^i3.511][^s11.93] He was a chief of [[Quraysh]] and let no one revile another or speak foul talk in the mosque, Quraysh having covenanted to help him in this. He was generous, fed people, kept the ties of kinship and was of good judgement.[^s11.93]
 
-When the [[Tajdīd al-Kaʿbah|Kaʿbah was rebuilt]], he carried stones with the Prophet ﷺ and advised him to put his waist-wrap on his shoulders against them.[^bukh364] In a year of dearth the Prophet ﷺ proposed that they relieve [[Abū Ṭālib]] of some of his dependants; the Prophet ﷺ took [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ into his household and al-ʿAbbās took [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁.[^s2.301] He later asked the Prophet ﷺ whether it had benefited Abū Ṭālib that he used to guard him and be angry on his behalf.[^bukh3883][^s2.430] The Prophet ﷺ answered that he had found him in the depths of the Fire and brought him out to a shallow part of it.[^s2.430]
+When the [[Tajdīd al-Kaʿbah|Kaʿbah was rebuilt]], he carried stones with the Prophet ﷺ[^bukh1582] and advised him to put his waist-wrap on his shoulders against them.[^bukh364] In a year of dearth the Prophet ﷺ proposed that they relieve [[Abū Ṭālib]] of some of his dependants; the Prophet ﷺ took [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ into his household and al-ʿAbbās took [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁.[^s2.301] He asked the Prophet ﷺ whether it had benefited Abū Ṭālib that he used to guard him and be angry on his behalf.[^bukh3883][^s2.430] The Prophet ﷺ answered that he had found him in the depths of the Fire and brought him out to a shallow part of it.[^s2.430]
 
 When [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ was beaten in [[Makkah al-Mukarramah|Makkah]] for declaring his Islam, al-ʿAbbās bent over him and warned the attackers that he was of Ghifār, past whom their merchants travelled to al-Shām, and so saved him.[^bukh3861]
 
@@ -72,7 +72,7 @@ Al-ʿAbbās used to visit [[al-Madīnah al-Munawwarah|Madīnah]] as a trader.[^s
 
 ## Islam
 
-The date of his Islam is disputed. According to the historians he accepted it early and concealed it.[^s11.98] His servant [[Abū Rāfiʿ]] ﵁ related that Islam had entered the household, that al-ʿAbbās and his wife Umm al-Faḍl ﵂ had accepted it,[^s4.66] and that al-ʿAbbās concealed it because he stood in awe of his people, among whom much of his wealth was spread.[^s4.67] It is said that he accepted Islam before Badr and wrote to the Prophet ﷺ with news of the polytheists; that the Muslims in Makkah drew strength from him; and that when he wished to join the Prophet ﷺ, he was told that his staying in Makkah was better for him.[^s11.98] It is also said that he accepted Islam on the day of Badr. Another view places it before the conquest of [[Ghazwat Khaybar|Khaybar]], and holds that he declared it on the day of the conquest of Makkah.[^s11.98]
+The date of his Islam is disputed. According to the historians he accepted it early and concealed it.[^s11.98] His servant [[Abū Rāfiʿ]] ﵁ related that Islam had entered the household, that al-ʿAbbās and his wife Umm al-Faḍl ﵂ had accepted it,[^s4.66] and that al-ʿAbbās concealed it because he stood in awe of his people, among whom much of his wealth was spread.[^s4.67] It is said that he accepted Islam before Badr and wrote to the Prophet ﷺ with news of the polytheists; that the Muslims in Makkah drew strength from him; and that when he wished to join the Prophet ﷺ, the Prophet ﷺ wrote to him that his staying in Makkah was better for him.[^s11.98] It is also said that he accepted Islam on the day of Badr. Another view places it before the conquest of [[Ghazwat Khaybar|Khaybar]], and holds that he declared it on the day of the conquest of Makkah.[^s11.98]
 
 ## Badr
 
@@ -102,7 +102,7 @@ During the march on Makkah he brought [[Abū Sufyān b. Ḥarb|Abū Sufyān]] to
 
 At [[Ghazwat Ḥunayn|Ḥunayn]] al-ʿAbbās and [[Abū Sufyān b. al-Ḥārith]] ﵁ stayed by the Prophet ﷺ when the Muslims fled. Al-ʿAbbās held the bridle of his white mule to restrain it, and Abū Sufyān the stirrup. The Prophet ﷺ told him to call the people of the acacia tree, and being a man with a loud voice he cried out to them. They turned back like cows to their young, fought, and Allāh routed the enemy.[^s11.102] A poem of al-ʿAbbās puts the number of those who stood firm with the Prophet ﷺ at only ten.[^s5.349]
 
-He was also present at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] and [[Ghazwat Tabūk|Tabūk]].[^s11.98] For [[Tabūk]] he provided mounts for two men,[^s5.440] and on the Prophet's ﷺ return he asked leave to praise him in verse; the Prophet ﷺ told him to speak and prayed for him.[^s5.469]
+He was also present at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] and [[Ghazwat Tabūk|Tabūk]].[^s11.98] For the [[Tabūk]] expedition he provided mounts for two men,[^s5.440] and on the Prophet's ﷺ return he asked leave to praise him in verse; the Prophet ﷺ told him to speak and prayed for him.[^s5.469]
 
 ## The Farewell Pilgrimage and the siqāyah
 
@@ -110,25 +110,25 @@ In his address at [[Ḥajjat al-Wadāʿ|the Farewell Pilgrimage]] the Prophet �
 
 ## The Prophet's final illness and burial
 
-In his final illness the Prophet ﷺ went to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]'s ﵂ house supported between al-ʿAbbās and another man.[^s12.237] Al-ʿAbbās took ʿAlī by the hand, told him that he thought the Prophet ﷺ would die of this illness, and urged that they ask him with whom authority would lie after him.[^bukh4447] At the washing of the body al-ʿAbbās poured water while ʿAlī washed,[^s12.323] though a report with a weak chain says that he was not present.[^s12.323] He was among those who laid the Prophet ﷺ in his grave.[^s12.337]
+In one report, the Prophet ﷺ in his final illness went to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]'s ﵂ house supported between al-ʿAbbās and another man.[^s12.237] Al-ʿAbbās took ʿAlī by the hand, told him that he thought the Prophet ﷺ would die of this illness, and urged that they ask him with whom authority would lie after him.[^bukh4447] At the washing of the body al-ʿAbbās poured water while ʿAlī washed, though a report with a weak chain says that he was not present.[^s12.323] He was among those who laid the Prophet ﷺ in his grave.[^s12.337]
 
 ## Merits
 
 ʿUmar, when drought struck, would pray: "O Allāh, we used to seek a means to You through our Prophet ﷺ and You would give us rain, and we seek a means to You through the uncle of our Prophet, so give us rain." And they would be given rain.[^bukh3710]
 
-When it was said that al-ʿAbbās had withheld the *ṣadaqah*, the Prophet ﷺ said that it was due from himself, and its like with it, and told ʿUmar that a man's paternal uncle is the *ṣinw* (like) of his father.[^s11.96] In one report he had taken two years' *ṣadaqah* from al-ʿAbbās in advance.[^s11.99] He said: "Whoever harms al-ʿAbbās has harmed me, for a man's paternal uncle is the *ṣinw* of his father."[^i3.511] He called him the most open-handed of Quraysh and the most dutiful of them to kin.[^i3.512] According to a report with a *ḥasan* chain, he rose to meet him and kissed him between the eyes.[^s11.99] Al-Tirmidhī graded *ḥasan gharīb* the report "Al-ʿAbbās is of me and I am of him". Abū ʿAwānah noted that scholars differed over its soundness, and Ibn Mandah held it established.[^s11.100] Al-Tirmidhī also graded *ḥasan gharīb* a report of the Prophet's ﷺ prayer for Allāh to help or forgive al-ʿAbbās.[^s11.101]
+When it was said that al-ʿAbbās had withheld the *ṣadaqah*, the Prophet ﷺ said that it was due from himself, and its like with it, and told ʿUmar that a man's paternal uncle is the *ṣinw* (like) of his father.[^musl983] In one report he had taken two years' *ṣadaqah* from al-ʿAbbās in advance.[^s11.99] He said: "Whoever harms al-ʿAbbās has harmed me, for a man's paternal uncle is the *ṣinw* of his father."[^i3.511] He called him the most open-handed of Quraysh and the most dutiful of them to kin.[^i3.512] According to a report with a *ḥasan* chain, he rose to meet him and kissed him between the eyes.[^s11.99] Al-Tirmidhī graded *ḥasan gharīb* the report "Al-ʿAbbās is of me and I am of him". Abū ʿAwānah noted that scholars differed over its soundness, and Ibn Mandah held it established; Abū Dāwūd graded it sound.[^s11.100] Al-Tirmidhī also graded *ḥasan gharīb* a report of the Prophet's ﷺ prayer for Allāh to help or forgive al-ʿAbbās.[^s11.101]
 
 The Companions acknowledged his merit, consulted him and took his opinion.[^i3.512] ʿUmar and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵄, if riding when he passed, would dismount until he had gone by.[^s11.103]
 
 ## Character, appearance and narration
 
-He is described as tall, handsome and fair,[^i3.512] and also as white, soft-skinned, with two braids and of middling stature.[^s11.93] His voice was powerful.[^s11.104] It is reported that he would call from [[Jabal Salʿ|Salʿ]] at the end of the night to his servants in al-Ghābah, eight miles away, and they would hear him.[^s11.104] He clothed and fed the needy of [[Banū Hāshim]], protected his neighbour and spent his wealth,[^s11.104] and freed seventy slaves.[^s11.104]
+He is described as tall, handsome and fair,[^i3.512] and also as white, soft-skinned, with two braids and of middling stature.[^s11.93] His voice was powerful.[^s11.104] It is reported that he would call from [[Jabal Salʿ|Salʿ]] at the end of the night to his servants in al-Ghābah, eight miles away, and they would hear him.[^s11.104] He clothed and fed the needy of [[Banū Hāshim]], protected his neighbour and spent his wealth, and freed seventy slaves.[^s11.104]
 
 He narrated thirty-five ḥadīths from the Prophet ﷺ, of which [[al-Bukhārī]] and [[Muslim]] agree on one, al-Bukhārī alone has one and Muslim alone three.[^s11.104] His children, ʿĀmir b. Saʿd, al-Aḥnaf b. Qays, ʿAbdullāh b. al-Ḥārith and others narrated from him.[^i3.511]
 
 ## Family
 
-His wife Umm al-Faḍl was Lubābah al-Kubrā bint al-Ḥārith al-Hilāliyyah.[^i8.449] He had ten sons: [[al-Faḍl b. al-ʿAbbās|al-Faḍl]], [[ʿAbdullāh b. ʿAbbās|ʿAbdullāh]], ʿUbaydullāh, [[Qutham b. al-ʿAbbās|Qutham]], ʿAbd al-Raḥmān, al-Ḥārith, ʿAwn, Kathīr, Maʿbad and Tammām, the youngest.[^b10.248] His daughters were [[Umm Ḥabībah]], Zamīmah and Ṣafiyyah, and most of his children were by Umm al-Faḍl.[^s11.134] The Prophet ﷺ made him and Nawfal b. al-Ḥārith, who had loved one another as polytheists, brothers.[^s11.137]
+His wife Umm al-Faḍl was Lubābah al-Kubrā bint al-Ḥārith al-Hilāliyyah.[^i8.449] He had ten sons: [[al-Faḍl b. al-ʿAbbās|al-Faḍl]], [[ʿAbdullāh b. ʿAbbās|ʿAbdullāh]], ʿUbaydullāh, [[Qutham b. al-ʿAbbās|Qutham]], ʿAbd al-Raḥmān, al-Ḥārith, ʿAwn, Kathīr, Maʿbad and Tammām, the youngest.[^b10.248] His daughters were Umm Ḥabībah, Zamīmah and Ṣafiyyah, and most of his children were by Umm al-Faḍl.[^s11.134] The Prophet ﷺ made him and Nawfal b. al-Ḥārith, who had loved one another as polytheists, brothers.[^s11.137]
 
 ## After the Prophet's death
 
@@ -147,6 +147,7 @@ Al-ʿAbbās died in Madīnah in Rajab or Ramaḍān of the year 32,[^i3.512] in 
 - Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah* (ed. al-Turkī)
 
 [^bukh364]: *Ṣaḥīḥ al-Bukhārī*, no. 364.
+[^bukh1582]: *Ṣaḥīḥ al-Bukhārī*, no. 1582.
 [^bukh1834]: *Ṣaḥīḥ al-Bukhārī*, no. 1834.
 [^bukh2537]: *Ṣaḥīḥ al-Bukhārī*, no. 2537.
 [^bukh3008]: *Ṣaḥīḥ al-Bukhārī*, no. 3008.
@@ -156,6 +157,7 @@ Al-ʿAbbās died in Madīnah in Rajab or Ramaḍān of the year 32,[^i3.512] in 
 [^bukh3883]: *Ṣaḥīḥ al-Bukhārī*, no. 3883.
 [^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280.
 [^bukh4447]: *Ṣaḥīḥ al-Bukhārī*, no. 4447.
+[^musl983]: *Ṣaḥīḥ Muslim*, no. 983.
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
 [^musl1757]: *Ṣaḥīḥ Muslim*, no. 1757.
 [^s2.301]: *Subul al-Hudā*, 2:301.
