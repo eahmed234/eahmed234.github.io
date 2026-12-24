@@ -434,7 +434,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Abū Jahl (ʿAmr b. Hishām)]] ☠ — *The Pharaoh of this Ummah (Slain at Badr)*
 - [[ʿUtbah b. Rabīʿah]] ☠ — *Qurashī chief who counselled against Badr and died in it*
 - [[Umayyah b. Khalaf]] ☠ — *Torturer of Bilāl ﵁, slain at Badr*
-- [[Ubayy b. Khalaf]] ☠ — *Sole adversary slain directly by the hand of the Prophet ﷺ*
+- [[Ubayy b. Khalaf]] ☠ — *Idolater of Quraysh mortally wounded by the Prophet ﷺ at Uḥud*
 - [[Iblīs]] ☠ — *The Adversary; the borrowed likeness at Badr*
 - [[Abū Lahab]] ☠ — *Paternal uncle condemned by name in Sūrat al-Masad*
 - [[ʿAbdullāh b. Ubayy b. Salūl]] ☠ — *Chief of the Hypocrites in Madīnah*

@@ -2445,3 +2445,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I3.35.07 — «ثم إنه طلب منه الخلاص، وألا يدل عليه» does not say who would not point to whom; reading taken: Surāqah asked for deliverance and would not point others to the Prophet ﷺ, no writer of the guarantee named
 - 2026-12-24 · ledger · I3.36.02 — «وروى ذلك عنه» may refer to the report of the bracelets or to the whole story; reading taken: "narrated that from him", without saying which
 - 2026-12-24 · ledger · I3.36.05 — the print does not show whether «وقيل: بعد عثمان» is Abū ʿUmar's; reading taken: entered with no speaker
+## Ubayy b. Khalaf
+- 2026-12-24 · ledger · S4.208.09 — «وقد رأى رسول الله ﷺ وهو يقول: أين محمد؟» can be read with either Ubayy or the Prophet ﷺ as the one who saw; reading taken: Ubayy says «أين محمد», and the sighting is left as the print has it
+- 2026-12-24 · rewrite · S11.207.09 — «فولدت له أبا أبي» may be a name or a misprint; reading taken: she "bore him a child", no name given
+- 2026-12-24 · rewrite · S2.427.05 — the surety Ubayy took is printed «ابنة عبد الله»; reading taken: Ubayy required a surety, and no one is named as giving it
