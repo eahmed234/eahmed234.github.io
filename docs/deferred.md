@@ -406,6 +406,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I3.431.13 — «فقال: حس حس، فقال: لو قلت بسم الله…» names no speaker; reading taken: no speaker named in the English
 - 2026-12-15 · ledger · I3.432.01 — «قال: تفرد به هشيم» names no speaker; reading taken: "he said", unidentified
 - 2026-12-15 · ledger · I3.432.10 — death month given as Jumādā al-Ūlā (unattributed) and, from Ibn Saʿd, Thursday ten nights into Jumādā al-Ākhirah; reading taken: both reported as two views, no date or year tag asserted beyond the page
+- 2026-12-24 · ledger · S11.308.05 — «وأمهم إبان بنت عتبة» (likely Umm Abān); reading taken: "Ibān", as printed
+- 2026-12-24 · ledger · S11.308.07 — «وأسلم أخواه عثمان وعبد الرحمن» follows the list of children; reading taken: Ṭalḥah's two brothers
+- 2026-12-24 · ledger · S11.309.02 — «ضعفاء بني تميم» (likely Taym); reading taken: "Banū Tamīm", as printed
+- 2026-12-24 · ledger · S11.309.03 — «وسماه أيضا طلحة الطلحات» restates no namer, and 11:311 gives that name to al-Khuzāʿī; reading taken: "he also named him", namer not stated
+- 2026-12-24 · ledger · S11.311.05 — the reburial sentence («قد رأى … يشكو إليها الغلاوة») looks corrupt; reading taken: seen in a dream complaining, taken out fresh and reburied, dreamer and complaint not stated
 
 ## al-Zubayr b. al-ʿAwwām
 
