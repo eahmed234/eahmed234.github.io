@@ -392,6 +392,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · verify · I4.379.43 — "killed on Friday, eighteen nights of Dhū al-Ḥijjah, after the ʿaṣr" may be al-Zubayr b. Bakkār's words or the author's; reading taken: attributed to al-Zubayr b. Bakkār in the disputed-points section, not stated as plain fact
 - 2026-12-15 · fix · I4.379.28 (4:379) — «فيدعوه فيناوله وضوءه»: who hands the ablution water to whom is not marked (ʿUthmān to the one awake, or the one awake to ʿUthmān); reading taken: "he would call him, and he would hand him his water for ablution", pronouns left as in the Arabic
 - 2026-12-15 · fix · I4.379.44 (4:379) — the burial on the night of Saturday in Ḥashsh Kawkab is joined by «و» to al-Zubayr b. Bakkār's Friday-killing report and may continue his words or be the author's; reading taken: attributed to al-Zubayr b. Bakkār's report, ledger kind plain → via
+- 2026-12-24 · ledger · S11.283.08 (11:283) — «ثمان وثمانين، وهو الصحيح» as his age at death, against eighty-two years and some months called the sound view (I 4:379); «وقيل: وعشرين» has lost its tens; reading taken: both reported as they stand, neither preferred
+- 2026-12-24 · ledger · S11.283.11 (11:283) — the sentence on the burial runs the views on who prayed over him into the names of his wives; reading taken: the names after «وقيل» are those said to have prayed, the two wives those who let him down into the grave
+- 2026-12-24 · ledger · S11.285.10 (11:285) — Ibn ʿAbbās is introduced on al-Naḥl 76 but no comment follows; reading taken: not to be stated as said about ʿUthmān
+- 2026-12-24 · ledger · B10.398.02 (10:398) — «وبه كان يكنى»: that ʿAbdullāh gave him his kunyah; reading taken: as printed
+- 2026-12-24 · ledger · B10.398.04 (10:398) — «وأبان وعمر» is read as two sons, Abān and ʿUmar; reading taken: as printed
 
 ## ʿAlī b. Abī Ṭālib
 - 2026-12-15 · ledger · I4.464.02 — «ابن عبد المطلب» follows «علي بن أبي طالب الهاشمي» directly, with no Abū Ṭālib between; reading taken: the chain written exactly as printed
