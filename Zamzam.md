@@ -21,13 +21,15 @@ primary_source: "*Subul al-Hudā*, 1:181–192"
 # Zamzam (زمزم)
 *The well by the Kaʿbah, given to Ismāʿīl and dug again by ʿAbd al-Muṭṭalib*
 
-Zamzam is a well in [[al-Masjid al-Ḥarām]] at [[Makkah al-Mukarramah|Makkah]], by the Kaʿbah.[^s1.188][^s1.189] It was the water given to Ismāʿīl ﵊.[^s1.187] It was later filled in and its place forgotten until [[ʿAbd al-Muṭṭalib]] dug it again.[^s1.187][^s1.188] The Prophet ﷺ drank from it,[^musl1218] and said of its water: "It is blessed; it is food that nourishes."[^musl2473]
+Zamzam is a well in [[al-Masjid al-Ḥarām]] at [[Makkah al-Mukarramah|Makkah]], by the Kaʿbah.[^s1.188][^s1.189] It was the water given to Ismāʿīl ﵊.[^s1.187] It was later filled in and its place forgotten until [[ʿAbd al-Muṭṭalib]] dug it again.[^s1.187][^s1.188] The Prophet ﷺ drank from it;[^musl1218] Ibn ʿAbbās gave him its water and he drank it standing,[^bukh1637][^musl2027] though ʿIkrimah swore that he was on a camel that day.[^bukh1637] He said of the water: "It is blessed; it is food that nourishes."[^musl2473]
 
 ## Ismāʿīl and Hājar
 
-Ibrāhīm ﵊ brought Hājar and her son Ismāʿīl, whom she was nursing, and left them by the House, by a large tree above the site of Zamzam in the upper part of the mosque.[^s1.149] Jibrīl ﵊ then appeared to her and led her to the site of the well. He dug with his heel, or his wing, and the water gushed out.[^s1.150] The Prophet ﷺ said: "May Allāh have mercy on Ismāʿīl's mother; had she left Zamzam," or "had she not scooped up the water, Zamzam would have been a flowing spring."[^s1.150] Hājar made do with its water, and her milk was food and drink for her son.[^s1.151] Years later Ibrāhīm found Ismāʿīl trimming arrows under a large tree near Zamzam.[^s1.154]
+Ibrāhīm ﵊ brought Hājar and her son Ismāʿīl, whom she was nursing, and left them by the House, by a large tree above Zamzam in the upper part of the mosque.[^s1.149] No one was then in Makkah and it had no water; he left them a bag of dates and a skin of water. When the water ran out, Ismāʿīl's mother went between [[al-Ṣafā]] and [[al-Marwah]] seven times looking for someone. Then she found the angel at the site of Zamzam, and he dug with his heel, or his wing, until the water appeared. She began to make a basin round it and to scoop the water into her skin, and it kept welling up.[^bukh3364] In another report it was Jibrīl ﵊ who appeared to her and led her to the site.[^s1.150] The Prophet ﷺ said: "May Allāh have mercy on Ismāʿīl's mother; had she left Zamzam," or "had she not scooped up the water, Zamzam would have been a flowing spring."[^bukh3364]
 
-According to one explanation, the digging with the heel rather than the hand indicated that the water would be an inheritance for those who came after, namely the Prophet ﷺ and his community.[^s1.187] Another account holds that Jibrīl brought forth Zamzam twice, first for Ādam ﵊, until it was cut off at the time of the Flood, and then for Ismāʿīl.[^s1.191]
+She drank and nursed her child, and the angel told her not to fear being lost, for here was the House of Allāh, which the boy and his father would build.[^bukh3364] In another report she made do with the water of Zamzam, and her milk was food and drink for her son.[^s1.151] A company of Jurhum saw a bird circling over the water, and asked her leave to settle by her; she agreed, on condition that they had no right to the water.[^bukh3364] In another report it was two youths of the ʿAmālīq who saw birds and found the water, and their people settled with her by it.[^s1.151] Some time later Ibrāhīm came while Ismāʿīl was trimming arrows under a large tree near Zamzam.[^bukh3364]
+
+According to one explanation, the digging with the heel rather than the hand indicated that the water would be an inheritance for Ismāʿīl's descendants, namely the Prophet ﷺ and his community.[^s1.187] Another account holds that Jibrīl brought forth Zamzam twice, first for Ādam ﵊, until it was cut off at the time of the Flood, and then for Ismāʿīl.[^s1.191]
 
 ## Burial of the well
 
@@ -47,7 +49,7 @@ In the well ʿAbd al-Muṭṭalib found the two golden gazelles that Jurhum had 
 
 He finished the digging and built a trough from which the pilgrims drank. Envious men of Quraysh broke it by night, until he was told in a dream to declare the water forbidden to bathers and free to drinkers. After that, whoever spoiled the trough was struck with a disease. The other watering places of Makkah were abandoned for Zamzam, and ʿAbd al-Muṭṭalib rose in honour among his people.[^s1.189]
 
-When he was commanded to dig the well and had only one son, he vowed that if ten sons were born to him and grew able to protect him, he would slaughter one of them at the Kaʿbah. Thirty years after the digging, when they numbered ten, he told them of the vow, and they obeyed him. The vow is part of the story of his son [[ʿAbdullāh b. ʿAbd al-Muṭṭalib]].[^s1.244]
+When he was commanded to dig the well and had only one son, he vowed that if ten sons were born to him and grew able to protect him, he would slaughter one of them at the Kaʿbah. Thirty years after the digging, when they numbered ten, he told them of the vow, and they obeyed him.[^s1.244] The lot-arrow fell on his son [[ʿAbdullāh b. ʿAbd al-Muṭṭalib]].[^s1.245]
 
 ## In the Prophet's ﷺ time
 
@@ -97,10 +99,12 @@ The names given to Zamzam include Hazmat Jibrīl (the pressing of Jibrīl), Suqy
 [^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
 [^musl2473]: *Ṣaḥīḥ Muslim*, no. 2473.
+[^bukh1637]: *Ṣaḥīḥ al-Bukhārī*, no. 1637.
+[^bukh3364]: *Ṣaḥīḥ al-Bukhārī*, no. 3364, from Ibn ʿAbbās.
+[^musl2027]: *Ṣaḥīḥ Muslim*, no. 2027.
 [^s1.149]: *Subul al-Hudā*, 1:149.
 [^s1.150]: *Subul al-Hudā*, 1:150.
 [^s1.151]: *Subul al-Hudā*, 1:151.
-[^s1.154]: *Subul al-Hudā*, 1:154.
 [^s1.181]: *Subul al-Hudā*, 1:181.
 [^s1.182]: *Subul al-Hudā*, 1:182.
 [^s1.182t]: *Subul al-Hudā*, 1:182 n. 3 (taḥqīq).
@@ -117,6 +121,7 @@ The names given to Zamzam include Hazmat Jibrīl (the pressing of Jibrīl), Suqy
 [^s1.207]: *Subul al-Hudā*, 1:207, from al-Azraqī.
 [^s1.212]: *Subul al-Hudā*, 1:212, from al-Azraqī.
 [^s1.244]: *Subul al-Hudā*, 1:244, from Ibn Isḥāq and others.
+[^s1.245]: *Subul al-Hudā*, 1:245, from Ibn Isḥāq.
 [^s1.270]: *Subul al-Hudā*, 1:270.
 [^s4.67]: *Subul al-Hudā*, 4:67, from Ibn Isḥāq.
 [^s11.82]: *Subul al-Hudā*, 11:82.
