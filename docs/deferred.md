@@ -2057,3 +2057,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I5.550.03 — the bracketed «قال ابن إسحاق بعد أن ذكر قصة مالك بن عوف بوفد حنين» before «كان رئيس المشركين» looks repeated from the next sentence; reading taken: the sentence is stated with no speaker named
 - 2026-12-23 · ledger · I5.550.07 — «وقد خرج من الجعرانة» does not say who had gone out (apparently the Prophet ﷺ); reading taken: left as "[he]", not identified
 - 2026-12-23 · ledger · I5.551.07 — «فكان رئيس هوازن بعد إسلامه إلى النبي» is awkwardly worded; reading taken: he came in a delegation to the Prophet ﷺ after accepting Islam, being chief of Hawāzin
+- 2026-12-23 · rewrite · S5.334.11 — «قصر بلية» may be a castle named Bulayyah or one at Liyyah (cf. S5.382.10 «وهو بلية»); reading taken: "the castle of Bulayyah", not identified with the fortress at Liyyah

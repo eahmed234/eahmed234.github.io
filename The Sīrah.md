@@ -396,7 +396,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 
 ### Companions of al-Ṭāʾif & The Envoys
 - [[Abū Bakrah al-Thaqafī]] ﵁ — *Freedman of the Prophet ﷺ who came down from the fortress of al-Ṭāʾif by a pulley*
-- [[Mālik b. ʿAwf al-Naṣrī]] ﵁ — *Supreme commander of Hawāzin at Ḥunayn who embraced Islam, received 100 camels, and besieged Thaqīf*
+- [[Mālik b. ʿAwf al-Naṣrī]] ﵁ — *Supreme commander of Hawāzin at Ḥunayn who embraced Islam, received 100 camels, and raided Thaqīf*
 
 ### Knights & Champions of Dhī Qarad
 - [[Abū Qatādah al-Anṣārī]] ﵁ — *Fāris Rasūlillāh ﷺ, horseman of the Messenger of Allāh at Dhū Qarad*
