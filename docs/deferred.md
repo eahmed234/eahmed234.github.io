@@ -511,6 +511,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.161.03 — the clause on preferring a group over a group is garbled; reading taken: left out of the English
 - 2026-12-24 · ledger · S11.161.13 — Abū Dāwūd's question names Fāṭimah but the answer compares ʿĀʾishah; reading taken: rendered as printed
 - 2026-12-24 · ledger · S11.162.02 — whom «أمها» and «تفضيلها» refer to in 11:161–162; reading taken: Fāṭimah and Khadījah, as the summary at S11.162.14 has it
+- 2026-12-24 · ledger · S2.297.01 — whose account resumes after «انتهى» at the foot of 2:296; reading taken: stated as the page's narrative, no speaker named
 
 ## Ḥafṣah bint ʿUmar
 
