@@ -56,7 +56,7 @@ In the army that marched on [[Makkah al-Mukarramah|Makkah]], a contingent of Kin
 
 ### Banū Jadhīmah
 
-In Shawwāl of the year 8, after taking Makkah, the Prophet ﷺ sent [[Khālid b. al-Walīd]] to Banū Jadhīmah of Kinānah, to call them to Islam and not to fight. When they had laid down their arms, Khālid had them taken captive, and some were killed.[^s6.200] The Prophet ﷺ declared to Allāh that he was clear of what Khālid had done, and sent [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who paid them the blood-money and made good their losses.[^s6.201] (See [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah]].)
+In Shawwāl of the year 8, after taking Makkah, the Prophet ﷺ sent [[Khālid b. al-Walīd]] to Banū Jadhīmah of Kinānah, to call them to Islam and not to fight. They told Khālid that they were Muslims, who had prayed, believed, built mosques in their courtyards and given the call to prayer in them, and that they had taken up arms for fear that his men were Arabs with whom they had a feud. When they had laid down their arms, Khālid had them taken captive, and some were killed. In another report he called them to Islam, and they could not rightly say "we have accepted Islam" but began saying *ṣabaʾnā, ṣabaʾnā* ("we have changed our religion"), whereupon Khālid set about killing them and taking them captive.[^s6.200] The Prophet ﷺ declared to Allāh that he was clear of what Khālid had done, and sent [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who paid them the blood-money and made good their losses.[^s6.201] (See [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah]].)
 
 ## Delegation
 
