@@ -33,7 +33,7 @@ The words "I do not worship what you worship" refer to the present: the Prophet 
 
 ## Recitation in prayer
 
-The Prophet ﷺ recited this sūrah and [[Sūrat al-Ikhlāṣ]] in the two *rakʿahs* of the dawn prayer (*fajr*), as [[Abū Hurayrah]] ﵁ related.[^musl726] In the account of the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], Jaʿfar b. Muḥammad relates that his father used to say that the Prophet ﷺ recited the same two sūrahs in the two *rakʿahs* at the Maqām of Ibrāhīm ﵊; Jaʿfar did not know his father to have mentioned it except from the Prophet ﷺ.[^musl1218]
+The Prophet ﷺ recited this sūrah and [[Sūrat al-Ikhlāṣ]] in the two *rakʿahs* of the dawn prayer (*fajr*).[^musl726] In the account of the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], Jaʿfar b. Muḥammad relates that his father used to say that the Prophet ﷺ recited the same two sūrahs in the two *rakʿahs* at the Maqām of Ibrāhīm ﵊; Jaʿfar did not know his father to have mentioned it except from the Prophet ﷺ.[^musl1218]
 
 ## References
 
@@ -41,5 +41,5 @@ The Prophet ﷺ recited this sūrah and [[Sūrat al-Ikhlāṣ]] in the two *rak�
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
 
 [^s2.425]: *Subul al-Hudā*, 2:425, from Ibn ʿAbbās, Saʿīd b. Mīnā, Wahb and Ibn Isḥāq.
-[^musl726]: *Ṣaḥīḥ Muslim*, no. 726.
+[^musl726]: *Ṣaḥīḥ Muslim*, no. 726, from [[Abū Hurayrah]] ﵁.
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
