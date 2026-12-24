@@ -497,7 +497,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Banū Qurayẓah]] — *Southern bastion; treaty breach during the Trench*
 
 ### Allied, Regional & Frontier Tribes
-- [[Banū Kinānah]] — *The grand parent tribe of Quraysh along the Tihāmah littoral*
+- [[Banū Kinānah]] — *The tribe from which Allāh chose Quraysh*
 - [[Banū Asad]] — *Muḍarite confederates of Najd who joined the Confederate Siege at Khandaq*
 - [[Banū Hudhayl]] — *Archers and poets of the mountains around Makkah, perpetrators of al-Rajīʿ*
 - [[Banū Sulaym]] — *Tribe of Qays that fought the Prophet ﷺ and later marched with him at the Conquest of Makkah and Ḥunayn*
