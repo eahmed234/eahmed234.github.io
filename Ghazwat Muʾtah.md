@@ -59,7 +59,7 @@ Zayd fought with the banner of the Messenger of Allāh ﷺ until he was killed a
 
 Ibn Rawāḥah then took the banner and advanced on horseback, urging himself to dismount and hesitating somewhat, and addressed his own soul in verse.[^s6.149] He dismounted, and a cousin brought him a bone with meat on it to strengthen him. He had taken one bite when he heard the crush of fighting; he threw it down, took his sword and fought until he was killed.[^s6.150]
 
-The banner fell, Muslims and polytheists became intermingled, and some of the people fled. Quṭbah b. ʿĀmir shouted that it was better for a man to be killed advancing than to be killed in flight.[^s6.150] In another report the Muslims suffered the worst rout the narrator had ever seen, so that no two of them were to be seen together.[^s6.150] It reached Saʿīd b. Abī Hilāl that Zayd, Jaʿfar and Ibn Rawāḥah were buried in one grave.[^s6.150]
+The banner fell, Muslims and polytheists became intermingled, and some of the people fled. Quṭbah b. ʿĀmir shouted that it was better for a man to be killed advancing than to be killed in flight.[^s6.150] The shout is also reported as that of Quṭbah b. Qatādah.[^i5.340] In another report the Muslims suffered the worst rout the narrator had ever seen, so that no two of them were to be seen together.[^s6.150] It reached Saʿīd b. Abī Hilāl that Zayd, Jaʿfar and Ibn Rawāḥah were buried in one grave.[^s6.150]
 
 ## Khālid takes the banner
 Thābit b. Aqram picked up the banner and told the Muslims to agree on a man. They chose him, but he declined, and they agreed on Khālid b. al-Walīd.[^s6.150] In another report Abū al-Yasar al-Anṣārī handed the banner to Thābit; it was passed to Khālid, and Thābit told him that he knew more about fighting than Thābit did.[^s6.150] Khālid had not been one of the appointed commanders.[^bukh1246] In the report of the rout, a man of the Anṣār took up the banner, rallied the people round it and carried it to Khālid, who at first declined it.[^s6.150]
@@ -117,6 +117,7 @@ Most narrators of the *Ṣaḥīḥ* read Muʾtah without a *hamzah*, as al-Muba
 [^bukh4265]: *Ṣaḥīḥ al-Bukhārī*, no. 4265.
 [^musl1753]: *Ṣaḥīḥ Muslim*, no. 1753.
 [^i1.682]: *al-Iṣābah*, no. 1464 (1:682), from al-Wāqidī.
+[^i5.340]: *al-Iṣābah*, no. 7136 (5:340), from al-Wāqidī.
 [^s6.144]: *Subul al-Hudā*, 6:144, from al-Wāqidī.
 [^s6.145]: *Subul al-Hudā*, 6:145, from ʿUrwah, and from Aḥmad, al-Nasāʾī and others.
 [^s6.146a]: *Subul al-Hudā*, 6:146, from al-Wāqidī.

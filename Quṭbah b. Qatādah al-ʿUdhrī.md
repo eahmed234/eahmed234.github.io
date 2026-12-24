@@ -13,41 +13,34 @@ aliases:
   - Quṭbah b. Qatādah
   - Qutbah ibn Qatadah
   - Qutbah al-Udhri
-tribe: Banū ʿUdhrah (Quḍāʿah)
+tribe: Banū ʿUdhrah
+role: Commander of the Muslim right wing at Muʾtah
 battles:
   - "[[Ghazwat Muʾtah]]"
-primary_source: "*al-Iṣābah*, 5:340 (no. 7136); *Subul al-Hudā*, 6:148"
+primary_source: "*al-Iṣābah*, 5:339–340 (no. 7136); *Subul al-Hudā*, 6:148, 6:150, 6:152"
 ---
 
 # Quṭbah b. Qatādah al-ʿUdhrī (قطبة بن قتادة العذري)
-*Commander of the Right Flank — Champion of Muʾtah and Slayer of Mālik b. Zāfilah*
+*Commander of the right wing at Muʾtah*
 
-## 1. Lineage & Identity
-His full name is **Quṭbah b. Qatādah al-ʿUdhrī** (*al-Iṣābah*, 5:340). He belonged to the noble northern Arab tribe of **Banū ʿUdhrah** (a branch of Quḍāʿah), famous in pre-Islamic Arabia for their poetic eloquence, chivalry, and mastery of desert navigation (*al-Iṣābah*, 5:340).
+Quṭbah b. Qatādah al-ʿUdhrī ﵁ was a Companion of Banū ʿUdhrah who commanded the Muslims' right wing at [[Ghazwat Muʾtah|Muʾtah]] and killed Mālik b. Rāfilah, a commander of the Christian Arabs.[^i5.340][^s6.152]
 
-Ibn Ḥajar notes that Ibn Isḥāq explicitly identified him as a man of Banū ʿUdhrah who held command on the day of Muʾtah (*al-Iṣābah*, 5:340).
+## At Muʾtah
+When the two sides met at a village called Muʾtah, the Muslims put Quṭbah over their right wing and ʿAbāyah b. Mālik of the [[al-Anṣār|Anṣār]], also called ʿUbādah, over their left.[^i5.340][^s6.148]
 
-## 2. Generalship at Ghazwat Muʾtah (8 AH)
-In Jumādā al-Ūlā 8 AH, when the Muslim expeditionary force of three thousand warriors deployed against the vast Byzantine-Arab confederacy at **[[Ghazwat Muʾtah]]**, the supreme commanders structured the battle lines into formal wings (*al-taʿbīʾah*) (*Subul al-Hudā*, 6:148). 
+When the people were routed, Quṭbah began to shout: "O people, for a man to be killed advancing is better than to be killed retreating."[^i5.340] In another report the one who shouted was Quṭbah b. ʿĀmir.[^s6.150]
 
-**Quṭbah b. Qatādah al-ʿUdhrī** was entrusted with the supreme command of the Right Flank (**Maymanah**), while ʿAbāyah (or Rāfiʿ) b. Mālik al-Anṣārī commanded the Left Flank (**Maysarah**) (*Subul al-Hudā*, 6:148).
+He charged Mālik b. Rāfilah, also called Ibn Rāfilah, the commander of the Christian Arabs, and killed him. He composed verses boasting of the deed, in which he also spoke of women of the enemy being taken captive.[^s6.152] Al-Ṣāliḥī took the killing and the captives as support for the Muslims having prevailed at Muʾtah, since when an army's commander is killed his men usually flee.[^s6.152]
 
-### Rallying the Troops and Slaying the Byzantine General
-During the climactic combat, as the Muslim front lines were subjected to crushing encirclement by superior enemy numbers and the ranks momentarily buckled, Quṭbah b. Qatādah rode across the lines shouting his resolute battle cry:
-> «يَا قَوْمِ، يُقْتَلُ الرَّجُلُ مُقْبِلًا خَيْرٌ مِنْ أَنْ يُقْتَلَ مُدْبِرًا!»
-> *"O my people! For a man to be slain charging forward is far nobler than to be slain fleeing backward!"* (*al-Iṣābah*, 5:340; *Subul al-Hudā*, 6:148).
+## Reports about him
+Ibn al-Athīr allowed that he may be the same man as Quṭbah b. Qatādah al-Sadūsī.[^i5.339][^i5.340] Ibn al-Kalbī reported the cry and the verses in much the same way, but gave the speaker's name as Qatādah b. Quṭbah and the verses as his.[^i5.340]
 
-Spurring his horse directly toward the enemy command division, Quṭbah locked eyes with the prominent Byzantine/Ghassānid prince and auxiliary commander, **Mālik b. Zāfilah** (or Rāfilah) (*al-Iṣābah*, 5:340; *Subul al-Hudā*, 6:148). 
+## References
+- *al-Iṣābah*, Ibn Ḥajar.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
 
-Quṭbah engaged him in a fierce mounted duel, struck him with his spear, and slew him on the battlefield, throwing the enemy vanguard into disarray (*al-Iṣābah*, 5:340; *Subul al-Hudā*, 6:148). 
-
-He commemorated this duel in his celebrated martial poetry:
-> طَعَنْتُ ابْنَ زَافِلَةَ الرُّومِيَّ طَعْنَةً ... فَأَثْبَتَّهُ بِالرَّمْحِ وَالْخَيْلُ تَنْفِرُ  
-> وَجَادَلْتُهُ بِالسَّيْفِ حَتَّى عَلَوْتُهُ ... بِأَبْيَضَ صَافٍ كَالْعَقِيقَةِ يَبْتُرُ  
-> *"I struck Ibn Zāfilah the Byzantine a piercing thrust, fixing him to the earth with my spear while the warhorses reared; and I duelled him with the sword until I overcame him with a gleaming blade like a flash of lightning that shears through armor!"* (*al-Iṣābah*, 5:340; *Subul al-Hudā*, 6:148).
-
-His steadfast defense of the right wing anchored the Muslim lines through the darkest hours of the confrontation, enabling **[[Khālid b. al-Walīd]]** ﵁ to successfully orchestrate the tactical withdrawal of the army (*Subul al-Hudā*, 6:151).
-
-## 3. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 5, p. 340 (biography no. 7136).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 6, p. 148 (*Dhikr Iltiḥām al-Qitāl bi-Muʾtah*).
+[^i5.339]: *al-Iṣābah*, no. 7136 (5:339).
+[^i5.340]: *al-Iṣābah*, no. 7136 (5:340), from Ibn Isḥāq; the cry from al-Wāqidī, with a chain to Kaʿb b. Mālik from a group of his people.
+[^s6.148]: *Subul al-Hudā*, 6:148, from Ibn Isḥāq; the second form of ʿAbāyah's name from Ibn Hishām.
+[^s6.150]: *Subul al-Hudā*, 6:150.
+[^s6.152]: *Subul al-Hudā*, 6:152, the charge from Ibn Isḥāq.
