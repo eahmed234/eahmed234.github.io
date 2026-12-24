@@ -2253,3 +2253,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S4.167.01 — «التيمي» in a Badr verse is glossed as ʿAbdullāh b. Judʿān, and the verse was not read against that; reading taken: the entry gives the gloss as printed, and a note need not use it
 - 2026-12-24 · ledger · S11.234.01, B8.224.01 — Ḍubāʿah's grandfather is printed «فرط» in *Subul* and «قرط» in *al-Bidāyah*; reading taken: each entry keeps its print
 - 2026-12-24 · verify · I4.34.01 — the entry is headed by a name taken from a report through a weak narrator, and Ibn Ḥajar sets the Qurashī apart from it; reading taken: the note gives the report's man as a separate namesake, without calling him a Companion
+
+## ʿUmayr b. al-Ḥumām
+
+- 2026-12-24 · ledger · I4.594.03 — the page does not show whether «فكان أول قتيل» is still Ibn Isḥāq's or Ibn Ḥajar's; reading taken: stated with no speaker named
+- 2026-12-24 · ledger · I4.594.07 — «قتل عمير بن الحمام خالد بن الأعلم» is unvowelled and either name could be the killer; reading taken: Khālid b. al-Aʿlam killed ʿUmayr, whom the entry reports killed at Badr

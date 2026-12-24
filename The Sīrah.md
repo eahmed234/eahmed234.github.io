@@ -286,7 +286,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[ʿAbdullāh b. Rawāḥah]] ﵁ — *Shāʿir Rasūlillāh & Third Commander at Muʾtah*
 - [[Abū Ayyūb al-Anṣārī]] ﵁ — *Host of the Prophet ﷺ on his arrival in Madīnah*
 - [[Abū Lubābah b. ʿAbd al-Mundhir]] ﵁ — *Deputy over Madīnah; the binding repentance*
-- [[ʿUmayr b. al-Ḥumām]] ﵁ — *First Martyr of the Anṣār at Badr*
+- [[ʿUmayr b. al-Ḥumām]] ﵁ — *Anṣārī of Banū Salimah, martyred at Badr*
 - [[Muʿādh b. ʿAmr b. al-Jamūḥ]] ﵁ — *«Both of you killed him» — slayer of Abū Jahl*
 - [[Muʿawwidh b. ʿAfrāʾ]] ﵁ — *Of the sons of ʿAfrāʾ; his companion in that strike*
 - [[Muʿādh b. Jabal]] ﵁ — *Master of Halal and Haram, collector of the Qurʾān, envoy to Yemen*

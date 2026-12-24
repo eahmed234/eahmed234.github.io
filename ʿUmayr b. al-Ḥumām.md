@@ -12,59 +12,52 @@ tags:
   - unverified
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
-lineage: "Anṣārī of [[al-Khazraj]], [[Banū Salimah]]"
-status: First Martyr of the Anṣār at Badr
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 45, 49); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 4, p. 593, entry 6045)"
+lineage: "b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Salimah, al-Anṣārī al-Salamī"
+clan: "[[Banū Salimah]]"
+death: "Killed at Badr"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:593–594, no. 6045); [[Ṣaḥīḥ Muslim]] (no. 1901); [[Subul al-Hudā war-Rashād]] (3:366; 4:45, 75)"
 ---
 
 # ʿUmayr b. al-Ḥumām (عمير بن الحمام)
-*First Martyr of the Anṣār at Badr*
 
-> [!NOTE] Biographical Summary
-> **ʿUmayr b. al-Ḥumām b. al-Jamūḥ b. Zayd al-Anṣārī al-Khazrajī al-Sulamī** (raḍiya Allāhu ʿanh) was a companion from the [[Banū Salimah]] clan of the [[al-Khazraj]]. He achieved renown across Islamic history as the exemplar of sublime longing for Paradise, immortalized during the opening clashes of [[Ghazwat Badr al-Kubrā]].
+*Anṣārī of Banū Salimah, martyred at Badr*
 
----
+ʿUmayr b. al-Ḥumām ﵁ was a Companion of the [[Anṣār]], of [[Banū Salimah]], who on the day of [[Ghazwat Badr al-Kubrā|Badr]] threw away the dates he was eating, fought and was killed, after the Prophet ﷺ had told him that he was one of the people of the Garden.[^musl1901][^i4.593]
 
-## 1. The Moment of Martyrdom at Badr
+## Name and lineage
 
-As the polytheist lines surged forward at [[Badr]], the Messenger of Allāh [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ exhorted the Muslim ranks, proclaiming:
+He was ʿUmayr b. al-Ḥumām b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Salimah, al-Anṣārī al-Salamī.[^i4.593] In the brotherhood that the Prophet ﷺ made among his Companions, he was paired with [[ʿUbaydah b. al-Ḥārith]] b. al-Muṭṭalib.[^s3.366]
 
-> «قُومُوا إِلَى جَنَّةٍ عَرْضُهَا السَّمَاوَاتُ وَالْأَرْضُ!»
-> *"Rise forth to a Paradise whose breadth is like that of the heavens and the earth!"*
+## Badr
 
-ʿUmayr b. al-Ḥumām was standing with a handful of dates in his hand, eating them to sustain himself. Hearing this description, he exclaimed:
-> *"O Messenger of Allāh! A Paradise whose breadth is like the heavens and the earth?!"*
-The Prophet ﷺ replied: *«نَعَمْ»* (*"Yes."*)
-ʿUmayr uttered:
-> *«بَخٍ بَخٍ!»*
-> *("Bakhin! Bakhin! — Splendid! Splendid!")*
+ʿUmayr was among those present at Badr.[^i4.593] The Muslims reached [[Badr]] before the polytheists. The Prophet ﷺ told them that none was to advance to anything until he was in front of it, and as the polytheists drew near he said: "Rise to a Garden whose breadth is that of the heavens and the earth." ʿUmayr asked: "O Messenger of Allāh, a Garden whose breadth is that of the heavens and the earth?" He said: "Yes." ʿUmayr said: "*Bakhin bakhin*!",[^musl1901] an expression that magnifies something good.[^musl1901b] Asked what made him say it, he answered: "Nothing, by Allāh, O Messenger of Allāh, but the hope that I may be one of its people." The Prophet ﷺ said: "You are indeed one of its people."[^musl1901]
 
-The Prophet ﷺ asked: *«مَا يَحْمِلُكَ عَلَى قَوْلِكَ: بَخٍ بَخٍ؟»* (*"What prompts you to say: 'Bakhin, bakhin'?"*).
-ʿUmayr replied:
-> «لَا وَاللَّهِ يَا رَسُولَ اللَّهِ، إِلَّا رَجَاءَ أَنْ أَكُونَ مِنْ أَهْلِهَا!»
-> *"Nothing, by Allāh, O Messenger of Allāh, except the yearning that I be among its inhabitants!"*
+ʿUmayr took some dates out of his quiver[^musl1901b] and began to eat them. Then he said: "If I live until I have eaten these dates of mine, it is a long life!" He threw them away and fought until he was killed.[^musl1901]
 
-The Prophet ﷺ gave him the infallible glad tiding:
-> «فَإِنَّكَ مِنْ أَهْلِهَا»
-> *"Indeed, you are among its inhabitants!"*
+In another report, the Prophet ﷺ urged the people on, saying: "By Him in whose hand is my soul, no man fights them today and is killed, steadfast, seeking the reward, advancing and not turning back, but Allāh will admit him to the Garden." ʿUmayr, with dates in his hand, asked whether there was nothing between him and entering the Garden but that these men should kill him. He threw down the dates, took his sword and fought until he was killed,[^i4.593][^i4.594][^s4.45] saying as he fought:[^i4.594]
 
-Hearing this divine certification, ʿUmayr looked down at the remaining dates in his hand and said:
-> «لَئِنْ أَنَا حَيِيتُ حَتَّى آكُلَ تَمَرَاتِي هَذِهِ، إِنَّهَا لَحَيَاةٌ طَوِيلَةٌ!»
-> *"If I live until I finish eating these dates of mine, that would indeed be a long life!"*
+> Running to Allāh with no provision,
+> except God-fearingness and work for the Return,
+> and patience, for Allāh's sake, in *jihād*.
 
-He cast the dates from his hand, drew his sword, and charged into the vanguard of the Makkan cavalry, reciting verses of martial devotion until he was martyred by Khālid b. al-Aʿlam (*[[Subul al-Hudā war-Rashād]]*, 4:49; *Ṣaḥīḥ Muslim*, no. 1901).
+Khālid b. al-Aʿlam killed him.[^i4.594] He is counted among the Muslims martyred at Badr.[^s4.75]
 
----
+## Points of difference
 
-## 2. Ḥadīth Transmission & Sabab al-Wurūd
+[[Mūsā b. ʿUqbah|Ibn ʿUqbah]] states that ʿUmayr was the first of the Muslims to be killed, while [[Ibn Saʿd]] names Mihjaʿ, the *mawlā* of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^s4.45] He is likewise described as the first to be killed in the way of Allāh in the war.[^i4.594]
 
-The narration of ʿUmayr b. al-Ḥumām represents a classical example of **Sabab al-Wurūd** (the historical context and trigger of a Prophetic tradition):
-- **Canonical Source**: *Ṣaḥīḥ Muslim*, *Kitāb al-Imārah: Bāb Thubūt al-Jannah lil-Shahīd* (no. 1901), narrated via Anas b. Mālik ﵁.
-- **Theological Precedent**: Sunni scholars deduce that giving preference to the Hereafter over the remaining seconds of earthly sustenance is the hallmark of the *Ṣiddīqīn* and *Shuhadāʾ*.
+A report of [[Jābir b. ʿAbdillāh|Jābir]] ﵁ tells of a man who asked the Prophet ﷺ where he would be if he were killed, was told "In the Garden", threw down the dates in his hand and fought until he was killed. ʿAbd al-Ghanī b. Saʿīd identified the man as ʿUmayr. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers this an error: it is agreed that ʿUmayr was martyred at Badr, so he could not have lived until the day of [[Ghazwat Uḥud|Uḥud]].[^i4.594]
 
----
+## References
 
-## 3. References
+- *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
 
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 45, 49.
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, p. 593, entry 6045.
+[^musl1901]: *Ṣaḥīḥ Muslim*, no. 1901.
+[^musl1901b]: *Ṣaḥīḥ Muslim*, no. 1901, editor's note (taḥqīq).
+[^i4.593]: *al-Iṣābah*, no. 6045 (4:593); his presence at Badr from Mūsā b. ʿUqbah and others, the Prophet's ﷺ words on those killed that day from Ibn Isḥāq.
+[^i4.594]: *al-Iṣābah*, no. 6045 (4:594); the name of his killer from Thābit al-Bunānī, in Saʿīd b. Yaʿqūb's *al-Ṣaḥābah*.
+[^s3.366]: *Subul al-Hudā*, 3:366.
+[^s4.45]: *Subul al-Hudā*, 4:45, from Ibn Isḥāq and others.
+[^s4.75]: *Subul al-Hudā*, 4:75.
