@@ -2,7 +2,7 @@
 
 - pages read: K 3807.
 - taḥqīq: none.
-- feeds: Saʿd b. ʿUbādah
+- feeds: Saʿd b. ʿUbādah, Banū Sāʿidah
 - skipped: chain.
 - unsettled: none.
 

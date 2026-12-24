@@ -3030,3 +3030,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S10.298.04 — «الحافظ» who answered al-Nawawī is not named on the page; reading taken: "al-Ḥāfiẓ", no name
 - 2026-12-24 · ledger · S10.299.07 — «مكان الزبور المبين» may be a misprint; reading taken: kept as printed (not about this sūrah)
 - 2026-12-24 · verify · S3.400.02, S3.401.01 — the Jew's father's name is printed «الضيف» on 3:401 (the ledger had rendered al-Ṣayf); reading taken: "Mālik b. al-Ḍayf", as printed
+
+## Banū Sāʿidah
+- 2026-12-24 · rewrite · S3.204.09 — «نقيب بني ساعدة» is singular after Saʿd b. ʿUbādah and al-Mundhir b. ʿAmr, so the page does not say which of the two it names; reading taken: both are "named with Banū Sāʿidah"
