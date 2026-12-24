@@ -46,7 +46,7 @@ In the early Makkan period, chiefs of Banū Jumaḥ spearheaded severe persecuti
 ## 3. Early Believers & Emigrants of Banū Jumaḥ
 
 Despite fierce persecution by clan chieftains, noble sons of Banū Jumaḥ were among the earliest champions of Islam (*Subul al-Hudā*, 2:307):
-- **[[ʿUthmān b. Maẓʿūn]]** ﵁ — Thirteenth convert to Islam, ascetic pioneer, and first Muhājir buried in al-Baqīʿ; full lineage: ʿUthmān b. Maẓʿūn b. Ḥabīb b. Wahb b. Ḥudhāfah b. Jumaḥ (*Subul al-Hudā*, 2:307).
+- **[[ʿUthmān b. Maẓʿūn]]** ﵁ — Early convert to Islam and first Muhājir buried in al-Baqīʿ; full lineage: ʿUthmān b. Maẓʿūn b. Ḥabīb b. Wahb b. Ḥudhāfah b. Jumaḥ (*Subul al-Hudā*, 2:307).
 - **Qudāmah b. Maẓʿūn** ﵁ & **ʿAbdullāh b. Maẓʿūn** ﵁ — Brothers of ʿUthmān and early converts (*Subul al-Hudā*, 2:307).
 - **al-Sāʾib b. ʿUthmān b. Maẓʿūn** ﵁ — Badri veteran and hero of early campaigns (*Subul al-Hudā*, 2:307).
 

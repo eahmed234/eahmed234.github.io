@@ -2814,3 +2814,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.172.34 — Ibn Isḥāq lists the expedition after al-Furuʿ, giving no date for it there, against the mid-Shawwāl of year 2 on 4:179 and 4:181; reading taken: the order reported in Disputes, the tag 2-ah kept
 - 2026-12-24 · verify · S3.384.07 — «فهؤلاء لم يثبت أحد منهم» does not say in what; reading taken: the clause removed (as under the backlog line for this entry), only that each was a chief among the Jews
 - 2026-12-24 · verify · S4.212 / I6.46 — the clan is printed «بني ثعلبة بن الفطيون» in *Subul* and «بني القطيون» in *al-Iṣābah*; reading taken: Banū Thaʿlabah b. al-Fiṭyawn, as *Subul* 4:212 prints it
+## ʿUthmān b. Maẓʿūn
+
+- 2026-12-24 · ledger · I4.382.02 — whose «له» is in al-Bazzār's «لا أعلم له غيره», and which ḥadīth it is; reading taken: "I know of no other of his", no one named
+- 2026-12-24 · ledger · I4.382.07 — whether the words on Ibrāhīm's death belong to al-Tirmidhī's report from ʿĀʾishah; reading taken: stated without a source
+- 2026-12-24 · rewrite · S3.336.14 — the print does not say who held the palm branch or spoke the threat; reading taken (changed by fix after the blind audit): the words are addressed to «ابن سمية» (ʿAmmār), so the note gives them and the palm branch to ʿUthmān
+- 2026-12-24 · verify · I8.138.20 — whose is «أو يحمل على أنه أتى قبرها»; reading taken: given as an alternative ("or the Prophet ﷺ may have visited her grave"), no one named for it
