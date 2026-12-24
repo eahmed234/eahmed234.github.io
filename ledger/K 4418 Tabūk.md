@@ -26,6 +26,10 @@ Muʿādh b. Jabal said: Evil is what you said; by Allāh, O Messenger of Allāh,
 > خرجنا مع رسول الله صلى الله عليه وآله وسلم في غزوة تبوك. فكان يصلي الظهر والعصر جميعا. والمغرب والعشاء جميعا
 Muʿādh said: we went out with the Messenger of Allāh ﷺ on the expedition of Tabūk, and he would pray the Ẓuhr and ʿAṣr together, and the Maghrib and ʿIshāʾ together.
 
+### M706.12 · matn · plain
+> فقلت: ما حمله على ذلك؟ قال فقال: أراد أن لا يحرج أمته
+(Of the Prophet's ﷺ combining the prayers on the expedition of Tabūk) I said: What led him to that? He (Muʿādh) said: He wished not to cause hardship to his community.
+
 ### M706.04 · matn · plain
 > إنكم ستأتون غدا، إن شاء الله، عين تبوك. وإنكم لن تأتوها حتى يضحي النهار. فمن جاءها منكم فلا يمس من مائها شيئا حتى آتي
 He then said: "Tomorrow, if Allāh wills, you will come to the spring of Tabūk, and you will not reach it until the day is bright; whoever of you comes to it must not touch any of its water until I come."

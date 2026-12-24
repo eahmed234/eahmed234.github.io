@@ -2525,6 +2525,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sawād b. Ghaziyyah
 - 2026-12-24 · ledger · I3.181.07 — «كان يتخطى بعرجون» may be a misprint; reading taken: the verb is not rendered, only that the Prophet ﷺ struck Sawād with a date-bunch stalk
 
+## Tabūk
+- 2026-12-24 · verify · M1392.05, S5.461.10 — «ابن العلماء» (lord of Aylah) is unvocalised; the two ledgers render it al-ʿUlamāʾ and al-ʿAlmāʾ; reading taken: the note says Ibn al-ʿAlmāʾ and does not identify him with Yuḥannah b. Ruʾbah
+
 ## Luʾayy b. Ghālib
 - 2026-12-24 · verify · S1.279.04 — al-Suhaylī's gloss of *laʾy* continues in words that read as garbled; reading taken: only "slowness"
 - 2026-12-24 · verify · S1.280.04 — «وأمهم ماوية» after Kaʿb, ʿĀmir and Sāmah does not say whom it covers; reading taken: Māwiyah is given only as Kaʿb's mother (S 1:278)
