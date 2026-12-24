@@ -2098,6 +2098,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Maʿadd b. ʿAdnān
 - 2026-12-24 · ledger · S1.293.07 — «قبيلة من عاد انقرضوا» is singular after «جديس … طسم», so it may describe Ṭasm alone or both; reading taken: Jadīs is not said to be of ʿĀd
 - 2026-12-24 · rewrite · S1.297.01–02 — «قال الحافظ» is not further named on the page; reading taken: the note says "al-Ḥāfiẓ" and does not identify him
+- 2026-12-24 · fix · S 1:293 — al-Suhaylī's «على القولين الأخيرين» does not say which two derivations are meant; reading taken: "on two of these views the root is al-maʿd"
+- 2026-12-24 · fix · S 1:297 — ledger has no entry for al-Suhaylī's qualification that Umm Salamah's report must be interpreted («حديث متأول … لا يريد أن الهميسع ومن دونه ابن لإسماعيل لصلبه»); reading taken: the note states it, footnoted 1:297
 
 ## Abū Rāfiʿ
 
