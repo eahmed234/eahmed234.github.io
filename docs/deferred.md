@@ -1977,3 +1977,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.38.02 — al-Madāʾinī's date is called an error "too", with no earlier verdict printed; reading taken: the verdict applies to al-Madāʾinī's date only
 - 2026-12-23 · ledger · I4.38.04 — the bracketed «سنة سبع وثمانين» reads «مات سنة ثمانين» in one manuscript; reading taken: the printed text, with the variant as taḥqīq (I4.38.05)
 - 2026-12-23 · ledger · I4.39.01 — «ألفي درهم» from Yazīd may be a slip for a larger sum; reading taken: two thousand dirhams, as printed
+- 2026-12-23 · ledger · S11.113.02 — the "ten" most generous Arabs come to eleven names as printed; reading taken: the names as printed, with the count given as the page's saying
+- 2026-12-23 · ledger · S11.113.04 — it is not marked whether «قلت: ليس في هؤلاء … أجود» is Abū ʿUmar's or al-Ṣāliḥī's; reading taken: no speaker named
+- 2026-12-23 · ledger · S11.113.09 — «العيلة تكافئين عليها» does not construe and may be a misprint; reading taken: only "I am their guardian in this world and the Hereafter" is used
