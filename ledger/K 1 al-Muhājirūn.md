@@ -39,3 +39,13 @@ Abū Hurayrah: the Messenger of Allah ﷺ said: "Were it not for the emigration,
 ### K7244.02 · matn · plain
 > ولو سلك الناس واديا وسلكت الأنصار واديا، أو شعبا، لسلكت وادي الأنصار، أو شعب الأنصار
 In the same report: "And if the people took a valley and the Anṣār took a valley, or a mountain path, I would take the valley of the Anṣār, or the mountain path of the Anṣār."
+
+## Subul (added at verify)
+
+### S4.256.41 · matn · via
+> قتل يوم أحد سبعون: أربعة من المهاجرين: حمزة، ومصعب، وعبد الله بن جحش، وشماس بن عثمان، وسائرهم من الأنصار
+Saʿīd b. Manṣūr, from Abū al-Ḍuḥā, mursal: seventy were killed on the day of Uḥud: four of the Muhājirūn — Ḥamzah, Muṣʿab, ʿAbdullāh b. Jaḥsh and Shammās b. ʿUthmān — and the rest of the Anṣār.
+
+### S4.365.41 · matn · plain
+> فكان المهاجرون يحفرون من ناحية راتج إلى ذباب، وكانت الأنصار يحفرون من ذباب إلى جبل أبي عبيدة
+The Muhājirūn dug from the side of Rātij to Dhubāb, and the Anṣār dug from Dhubāb to Jabal Abī ʿUbaydah.

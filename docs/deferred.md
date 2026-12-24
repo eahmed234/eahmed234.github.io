@@ -3129,3 +3129,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Khazraj
 - 2026-12-24 · rewrite · S 3:195, S3.283.02 — the tribe is "al-Khazraj b. Ḥārithah" while Thaʿlabah is called "the father of al-Aws and al-Khazraj"; reading taken: both as printed, the link between Thaʿlabah and Ḥārithah not stated
+
+## al-Muhājirūn
+- 2026-12-24 · verify · S 12:252 — «زاد سيف … فقال» introduces the speech enjoining good treatment of the first emigrants; whether the whole speech is Sayf b. ʿUmar's addition or al-Bukhārī's too; reading taken: "In one report", footnoted "from Sayf b. ʿUmar"
+- 2026-12-24 · verify · K 3782 — the speakers after «قال: لا» are not marked (who proposes «يكفونا المئونة»); reading taken: "it was agreed", no proposer named
