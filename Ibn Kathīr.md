@@ -24,7 +24,7 @@ primary_source: "*al-Bidāyah wa-l-Nihāyah*, vol. 18"
 # Ibn Kathīr (ابن كثير)
 *ʿImād al-Dīn, author of al-Bidāyah wa-l-Nihāyah*
 
-ʿImād al-Dīn Abū al-Fidāʾ Ismāʿīl b. ʿUmar b. Kathīr al-Qurashī al-Buṣrawī al-Shāfiʿī, known as Ibn Kathīr, was the author of the history *al-Bidāyah wa-l-Nihāyah*. He was born in 701 AH (1301–1302 CE), moved to Damascus as a child, studied with its scholars and later taught there.[^b18.5][^b18.14][^b18.42][^b18.383][^b18.548][^s8.450] His judgements on reports of the *Sīrah* are quoted in *Subul al-Hudā* by [[al-Ṣāliḥī]].[^s2.145][^s3.43]
+ʿImād al-Dīn Abū al-Fidāʾ Ismāʿīl b. ʿUmar b. Kathīr al-Qurashī al-Buṣrawī al-Shāfiʿī, known as Ibn Kathīr, was the author of the history *al-Bidāyah wa-l-Nihāyah*. He was born in 701 AH (1301–1302 CE), moved to Damascus as a child, studied with its scholars and later taught there.[^b18.5][^b18.15][^b18.42][^b18.383][^b18.548][^s8.450] His judgements on reports of the *Sīrah* are quoted in *Subul al-Hudā* by [[al-Ṣāliḥī]].[^s2.145][^s3.43]
 
 ## Family and childhood
 
@@ -40,7 +40,7 @@ In 709 he was among those who watched the sultan make his entry in royal splendo
 
 Among his teachers was the *ḥadīth* master Abū al-Ḥajjāj al-Mizzī, whom he calls "our shaykh and instructor".[^b18.181] He married al-Mizzī's daughter, Amat al-Raḥīm Zaynab, who had learned Qurʾān recitation from her mother, ʿĀʾishah bint Ibrāhīm b. Ṣiddīq.[^b18.141][^b18.428] He also heard Taqī al-Dīn Ibn Taymiyyah speak in praise of a learned woman.[^b18.141]
 
-He heard from al-Qāsim b. al-Muẓaffar Ibn ʿAsākir the register of that scholar's shaykhs,[^b18.232] recited some of the Qurʾān to Muḥammad b. Jaʿfar al-Labbād,[^b18.246] and heard al-Dāraquṭnī from the qāḍī Yaḥyā b. Isḥāq al-Shaybānī.[^b18.248] He heard part of al-Bayhaqī's *Sunan* from ʿAfīf al-Dīn al-Ṣiqillī,[^b18.258] and *Ṣaḥīḥ [[Muslim]]* and other works from Burhān al-Dīn al-Fazārī, of whom he said that he had seen no Shāfiʿī like him among his shaykhs.[^b18.316][^b18.317] From the long-lived *musnid* (authority in transmission) al-Ḥajjār he heard about five hundred *juzʾ* (small collections) at Dār al-Ḥadīth al-Ashrafiyyah.[^b18.327][^b18.328] In 733, on his return from [[Bayt al-Maqdis|Jerusalem]], he read many such collections to the Ḥanbalī Shams al-Dīn al-Maqdisī al-Nābulusī.[^b18.397]
+He heard from al-Qāsim b. al-Muẓaffar Ibn ʿAsākir the register of that scholar's shaykhs,[^b18.232] recited some of the Qurʾān to Muḥammad b. Jaʿfar al-Labbād,[^b18.246] and heard al-Dāraquṭnī from the qāḍī Yaḥyā b. Isḥāq al-Shaybānī.[^b18.248] He heard part of al-Bayhaqī's *Sunan* from ʿAfīf al-Dīn al-Ṣiqillī,[^b18.258] and *Ṣaḥīḥ [[Muslim]]* and other works from Burhān al-Dīn al-Fazārī, of whom he said that he had seen no Shāfiʿī like him among his shaykhs.[^b18.316][^b18.317] From the long-lived *musnid* (authority in transmission) al-Ḥajjār he received, by licence (*ijāzah*) and by hearing, about five hundred *juzʾ* (small collections) at Dār al-Ḥadīth al-Ashrafiyyah.[^b18.327][^b18.328] In 733, on his return from [[Bayt al-Maqdis|Jerusalem]], he read many such collections to the Ḥanbalī Shams al-Dīn al-Maqdisī al-Nābulusī.[^b18.397]
 
 ## Teaching career
 
@@ -52,13 +52,13 @@ Readings of [[al-Bukhārī]] were also held with him: in one series, six sitting
 
 ## Works
 
-His history, *al-Bidāyah wa-l-Nihāyah*, records events year by year, and he writes of himself in it.[^b18.5][^b18.14] In one such passage, on a grave south of Damascus popularly called the grave of Kathīr, he reports reading on it the name of the Companion [[Abū Marthad al-Ghanawī|Kannāz b. al-Ḥuṣayn]] ﵁.[^b9.539] He also wrote a commentary on the *Ṣaḥīḥ* of al-Bukhārī, which opened with a full biography of al-Bukhārī[^b14.526] and included one of al-Mizzī.[^b18.428]
+His history, *al-Bidāyah wa-l-Nihāyah*, records events year by year, and he writes of himself in it.[^b18.5][^b18.15] In one such passage, on a grave south of Damascus popularly called the grave of Kathīr, he reports reading on it the name of the Companion [[Abū Marthad al-Ghanawī|Kannāz b. al-Ḥuṣayn]] ﵁.[^b9.539] He also wrote a commentary on the *Ṣaḥīḥ* of al-Bukhārī, which opened with a full biography of al-Bukhārī[^b14.526] and included one of al-Mizzī.[^b18.428]
 
 ## Views on the Sīrah
 
 Some of the judgements quoted from him concern dates. He stated that the well-known view of the majority is that the Prophet's ﷺ [[Mabʿath al-Nabī|mission]] began in Ramaḍān.[^s2.226] He held that the expulsion of [[Banū al-Naḍīr]] came after [[Ghazwat Uḥud|Uḥud]], against its placing before that battle by al-Bukhārī and al-Bayhaqī, on the ground that wine was still lawful at Uḥud and was forbidden during the siege of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]].[^s4.181] For [[Ghazwat Badr al-Mawʿid]] he preferred [[Ibn Isḥāq]]'s date of Shaʿbān to [[al-Wāqidī]]'s Dhū al-Qaʿdah.[^s4.339] He, [[al-Suhaylī]] and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] stated that there is no disagreement that the Prophet ﷺ [[Wafāt al-Nabī|died]] on a Monday in Rabīʿ al-Awwal.[^s12.305]
 
-Others concern the content of reports. He judged from the course of the story that the monk Baḥīrā was a Christian, not a Jew.[^s2.145] He thought it apparent that the Prophet's ﷺ wet-nurse [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] did not live to the beginning of his mission, a view rejected on the strength of [[ʿAbdullāh b. Jaʿfar]], born after the mission began, reporting "Ḥalīmah told me".[^s1.382] He held it the sound interpretation that the one who drew near "at two bows' length or nearer" was Jibrīl.[^s3.43] In the chapter of *Subul al-Hudā* on the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], an unexplained dual such as "the two said" stands for him and Ibn al-Qayyim.[^s8.450]
+Others concern the content of reports. He judged from the course of the story that the monk Baḥīrā was a Christian, not a Jew.[^s2.145] He thought it apparent that the Prophet's ﷺ wet-nurse [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] did not live to the beginning of his mission, a view rejected on the strength of [[ʿAbdullāh b. Jaʿfar]], born after the mission began, reporting "Ḥalīmah told me". The report is also transmitted in other wordings, and Ibn Kathīr's ground has been identified as the form "I was told about Ḥalīmah"; to this it has been answered that ʿAbdullāh may have heard part of the story from her and part from someone who had heard it from her.[^s1.382] He held it the sound interpretation that the one who drew near "at two bows' length or nearer" was Jibrīl.[^s3.43] In the chapter of *Subul al-Hudā* on the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], an unexplained dual such as "the two said" stands for him and Ibn al-Qayyim.[^s8.450]
 
 On the period after the Prophet ﷺ, he described the days of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ as the beginning of kingship, and Muʿāwiyah as the first and best of the kings of Islam.[^b11.143]
 
@@ -71,7 +71,7 @@ On the period after the Prophet ﷺ, he described the days of [[Muʿāwiyah b. A
 [^b11.143]: *al-Bidāyah wa-l-Nihāyah*, 11:143.
 [^b14.526]: *al-Bidāyah wa-l-Nihāyah*, 14:526.
 [^b18.5]: *al-Bidāyah wa-l-Nihāyah*, 18:5.
-[^b18.14]: *al-Bidāyah wa-l-Nihāyah*, 18:14.
+[^b18.15]: *al-Bidāyah wa-l-Nihāyah*, 18:15.
 [^b18.40]: *al-Bidāyah wa-l-Nihāyah*, 18:40.
 [^b18.41]: *al-Bidāyah wa-l-Nihāyah*, 18:41.
 [^b18.42]: *al-Bidāyah wa-l-Nihāyah*, 18:42.
