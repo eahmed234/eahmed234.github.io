@@ -2349,3 +2349,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · I7.151.03 — the print has «والمغيرة أخوه»; the editors' footnote gives «أبوه» from one manuscript; reading taken: "al-Mughīrah was his brother", as printed
 - 2026-12-24 · ledger · I7.153.10 — «فصلى عليه» names no subject; reading taken: ʿUmar, named just before, prayed over him
+- 2026-12-24 · ledger · S11.135.08 — the print has «وقيل: بل لقيهما هو وعبد الله بن أبي أمية», which does not construe (who met whom); reading taken: Abū Sufyān and ʿAbd Allāh b. Abī Umayyah met the Prophet ﷺ between al-Suqyā and al-ʿArj
+- 2026-12-24 · ledger · S11.135.09 — Umm Salamah's words are garbled («لا تكفر», missing from one manuscript); reading taken: only that she spoke to him of his two cousins, her sentence not quoted
+- 2026-12-24 · ledger · S11.135.10 — the print has «أنت رسول الله … من قبل وجهه», evidently for «ائت»; reading taken: ʿAlī told him to go to the Prophet ﷺ from in front of his face
+- 2026-12-24 · ledger · S11.136.14 — after «وكعب», «وله رواية وكان يلقب ببه» has no clear referent (11:137 gives the nickname to al-Ḥārith b. Nawfal); reading taken: attached to no one
