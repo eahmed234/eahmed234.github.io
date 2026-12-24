@@ -2,7 +2,7 @@
 
 - pages read: K 3864 and 3865 in full.
 - taḥqīq: none.
-- feeds: Banū Sahm
+- feeds: Banū Sahm, Banū ʿAdī
 - also: the first clause of no. 3865 is K3865.01 in `K 3916 ʿAbdullāh b. ʿUmar.md`; numbering here starts at K3865.02. No. 3864 is the report quoted without its number at *Subul* 2:374.
 - skipped: the isnāds.
 - unsettled: none.
