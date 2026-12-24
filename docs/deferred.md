@@ -2218,3 +2218,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S8.460.01 — whose side she sat at on the Farewell Pilgrimage is unclear across 8:459–460; reading taken: she was sitting "with" the Prophet ﷺ, Abū Bakr and ʿĀʾishah
 - 2026-12-24 · verify · B12.212.03 — her washing her son and burying him in Madīnah is reported with *qīla* on a page that first has al-Ḥajjāj bury him in the cemetery of the Jews; reading taken: "It is said"
 - 2026-12-24 · fix · I 8:14 (I8.014.06) — Abū Nuʿaym's «وعاشت إلى أوائل سنة أربع وعشرين» would, if a misprint for seventy-four, put her death in a later year than B 12:224's 73; the print (24) cannot be reported as a rival; reading taken: the note keeps 73
+
+## Rabīʿah b. al-Ḥārith
+
+- 2026-12-24 · ledger · I2.384.04 — whether the sentence on his mother is still al-Zubayr's; reading taken: stated with no speaker named
+- 2026-12-24 · ledger · I2.384.05 — the chain of the report from Muslim is printed «… بن نوفل بن عبد المطلب بن ربيعة», where a word may have dropped out; reading taken: kept as printed, a note takes the chain from Muslim or leaves it out
+- 2026-12-24 · ledger · S5.242.01 — the Conquest sermon is printed «دم ربيعة بن الحارث», where the gharīb (5:293) and Muslim 1218 speak of his son; reading taken: kept as printed, a note says it was his son's blood
+- 2026-12-24 · ledger · S11.139.06 — Ādam is printed as nursed among Banū Hudhayl, against Banū Saʿd in Muslim 1218; reading taken: a note follows Muslim for the fosterage
+- 2026-12-24 · ledger · S11.139.08 — what Ibn Ḥibbān narrated from al-Muṭṭalib b. Rabīʿah is not printed; reading taken: left out of a note
+- 2026-12-24 · ledger · S11.139.09 — Hind bint Rabīʿah stands as a numbered heading among the children of al-Ḥārith, her father's full name not given; reading taken: named as his daughter only with that caution, or left out
