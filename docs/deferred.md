@@ -2633,3 +2633,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I7.33.03 — which name «بالتصغير» applies to; reading taken: "in the diminutive", no form supplied
 - 2026-12-24 · fix · I6.341.02 — «اسمه عبد الله» apparently means the father's name, but the pronoun is not explicit; reading taken: "perhaps ʿAbdullāh was the name, and ʿUbayd what its bearer was called"
 - 2026-12-24 · fix · M 2472 — ledger has no entry for «فطلب في القتلى» or «ثم قتلوه»; reading taken: Julaybīb searched for among the slain, found beside seven he had killed before being killed
+
+## Kaʿb b. Luʾayy
+- 2026-12-24 · ledger · S1.278.13 — «أحد من الجمع», apparently «أخذ من الجمع»; reading taken: the name is taken from *al-jamʿ* (gathering)
+- 2026-12-24 · ledger · S1.279.10 — whether «رواه أبو نعيم وغيره» covers Abū Salamah's whole report or only the interval of 560 years; reading taken: attached to the interval sentence only
