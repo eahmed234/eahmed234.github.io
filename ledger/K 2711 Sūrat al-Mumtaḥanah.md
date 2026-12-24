@@ -1,6 +1,6 @@
 # Sūrat al-Mumtaḥanah, later verses — Ṣaḥīḥayn: *Ṣaḥīḥ al-Bukhārī* 2711, 2713, 2731, 4891, 4893–4895, 5978; *Ṣaḥīḥ Muslim* 1003
 
-- pages read: K 2620, 2711, 2713, 2731, 4182, 4891, 4893, 4894, 4895, 5286, 5978; M 1003 (with its editors' notes).
+- pages read: K 2620, 2711, 2713, 2731, 2733, 4182, 4891, 4893, 4894, 4895, 5286, 5978; M 1003 (with its editors' notes).
 - taḥqīq: the editors' notes on M 1003.
 - feeds: Sūrat al-Mumtaḥanah
 - skipped: isnāds beyond the names; the rest of the ḥadīth of al-Ḥudaybiyah (K 2731); the headings of the next sūrah printed after K 4895.
@@ -39,6 +39,22 @@ Then believing women came to him, and Allāh sent down "O you who believe, when 
 ### K2731.62 · matn · plain
 > فتزوج إحداهما معاوية بن أبي سفيان، والأخرى صفوان بن أمية
 One of them was married by Muʿāwiyah b. Abī Sufyān and the other by Ṣafwān b. Umayyah.
+
+### K2733.61 · matn · hedge
+> وبلغنا أنه لما أنزل الله تعالى: أن يردوا إلى المشركين ما أنفقوا على من هاجر من أزواجهم
+(Introduced by "it has reached us":) when Allāh sent down that they should return to the polytheists what these had spent on those of their wives who had emigrated (what follows belongs to the same report).
+
+### K2733.62 · matn · hedge
+> فتزوج قريبة معاوية، وتزوج الأخرى أبو جهم
+(In the same report:) Muʿāwiyah married Qurayba, and Abū Jahm married the other.
+
+### K2733.63 · matn · hedge
+> فلما أبى الكفار أن يقروا بأداء ما أنفق المسلمون على أزواجهم أنزل الله تعالى: ﴿وإن فاتكم شيء من أزواجكم إلى الكفار فعاقبتم﴾
+When the unbelievers refused to undertake to pay what the Muslims had spent on their wives, Allāh sent down, "And if any of your wives goes from you to the unbelievers and you then have your turn" (60:11).
+
+### K2733.64 · matn · hedge
+> فأمر أن يعطى من ذهب له زوج من المسلمين ما أنفق من صداق نساء الكفار اللاتي هاجرن
+He commanded that a Muslim whose wife had gone be given what he had spent, out of the dowry of the unbelievers' women who had emigrated.
 
 ## The pledge of the women
 

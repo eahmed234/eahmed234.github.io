@@ -39,6 +39,8 @@ At [[al-Ḥudaybiyah]], [[Suhayl b. ʿAmr]], treating for Quraysh, stipulated th
 
 In another report, believing women came to the Prophet ﷺ at al-Ḥudaybiyah and Allāh sent down the verse on examining them, as far as the words on the ties of unbelieving women. That day ʿUmar divorced two women who had been his wives in the time of polytheism; [[Muʿāwiyah b. Abī Sufyān]] married one of them and [[Ṣafwān b. Umayyah]] the other.[^bukh2731]
 
+It has also been reported that Abū Jahm, not Ṣafwān, married the second woman, and that when the unbelievers refused to undertake to pay what the Muslims had spent on their wives, Allāh sent down, "And if any of your wives goes from you to the unbelievers and you then have your turn". The command was that a Muslim whose wife had gone be given what he had spent, out of the dowries of the unbelievers' women who had emigrated.[^bukh2733]
+
 ## The testing and the pledge of women
 
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ reported that the Prophet ﷺ used to test the women who emigrated with the verse on examining them.[^bukh2713] In another report from her, the verse with which he tested them was "O Prophet, when believing women come to you pledging allegiance".[^bukh4891] To a woman who accepted its condition he said, "I have accepted your pledge", in words only; his hand never touched a woman's hand in taking the pledge.[^bukh4891] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ explained the clause that the women should not disobey him in what is right as a condition that Allāh laid down for women.[^bukh4893]
@@ -55,9 +57,9 @@ On the first verse, ʿAmr b. Dīnār's statement that it came down concerning �
 
 The woman who carried the letter is said by Muḥammad b. Jaʿfar to have been of Muzaynah and by [[al-Wāqidī]] to have been called Kanūd; another view, reported by [[Ibn Isḥāq]], is that she was Sārah, a freedwoman of one of [[Banū al-Muṭṭalib]].[^s5.209] Sārah is also described as the freedwoman of ʿAmr b. Hāshim b. al-Muṭṭalib, with whom the letter was found; she was among those ordered to be killed at the Conquest, accepted Islam and lived into the caliphate of ʿUmar.[^s5.223][^s5.225]
 
-Some reports name al-Miqdād as the third man sent after her, while another from ʿAlī names [[Abū Marthad al-Ghanawī]] ﵁ instead.[^s5.210][^musl2494] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thought it possible that all three went with ʿAlī, and then said that what appears is that each of the two had another with him, accompanying him.[^s5.266] Ibn ʿUqbah places the overtaking of the woman at Baṭn Rīm rather than Rawḍat Khākh.[^s5.210]
+Some reports name al-Miqdād as the third man sent after her, while another from ʿAlī names [[Abū Marthad al-Ghanawī]] ﵁ instead.[^s5.210][^musl2494] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thought it possible that all three went with ʿAlī, and then said that what appears is that two of those sent each had another with him as a follower.[^s5.266] Ibn ʿUqbah places the overtaking of the woman at Baṭn Rīm rather than Rawḍat Khākh.[^s5.210]
 
-The wording of the letter is also reported differently. It is said to have warned that the Prophet ﷺ had set out with an army like the night, moving like a flood. Another version says that he had mobilised either against Quraysh or against others, and Ibn ʿUqbah's says that he had announced a campaign, that Ḥāṭib thought it could only be against them, and that he wished to have a favour owed him.[^s5.210]
+The wording of the letter is also reported differently. It is said to have warned that the Prophet ﷺ had set out towards Quraysh with an army like the night, moving like a flood. Another version says that he had mobilised either against Quraysh or against others, and Ibn ʿUqbah's says that he had announced a campaign, that Ḥāṭib thought it could only be against them, and that he wished to have a favour owed him.[^s5.210]
 
 ## References
 
@@ -68,6 +70,7 @@ The wording of the letter is also reported differently. It is said to have warne
 [^bukh2711]: *Ṣaḥīḥ al-Bukhārī*, no. 2711.
 [^bukh2713]: *Ṣaḥīḥ al-Bukhārī*, no. 2713.
 [^bukh2731]: *Ṣaḥīḥ al-Bukhārī*, no. 2731.
+[^bukh2733]: *Ṣaḥīḥ al-Bukhārī*, no. 2733.
 [^bukh3007]: *Ṣaḥīḥ al-Bukhārī*, no. 3007.
 [^bukh4274]: *Ṣaḥīḥ al-Bukhārī*, no. 4274.
 [^bukh4890]: *Ṣaḥīḥ al-Bukhārī*, no. 4890.
