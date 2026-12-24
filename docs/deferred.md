@@ -2841,3 +2841,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.261.51 — Fāriʿah's father is printed «عتبة بن عبد شمس», without «ربيعة», though the entry calls her Hind's sister; reading taken: the nasab as printed, with the sisterhood
 - 2026-12-24 · fix · S 4:131 (S4.131.52) — «ولا تريد به التأنيب» is printed "reproach"; it may be a slip for «التأنيث» (effeminacy); reading taken: only that the Arabs say it of a cowardly man, the second clause left out
 - 2026-12-24 · fix · S 2:190 — ledger has no entry for «إني أجد في كتبي نبيا يبعث من حرتنا هذه … فلما دارست أهل العلم إذا هو من بني عبد مناف» (only summarised before S2.190.53); reading taken: the note follows the page
+
+## Ghaṭafān
+- 2026-12-24 · rewrite · S6.295, S6.375 — the delegations of Banū Thaʿlabah and Banū ʿAbs are not said on the page to be the clans of Ghaṭafān (ʿAbs is also a clan of al-Azd, S5.357.02); reading taken: both delegations left out of the note
+- 2026-12-24 · verify · S6.185.02, S6.185.05 — Abū Qatādah's party is sixteen men counting him in one report and fourteen in another; reading taken: both numbers given, without saying whether the fourteen include him
