@@ -2997,3 +2997,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S10.256.01 — «والحاكم، وصححه ابن مردويه» can be read as al-Ḥākim grading the report sound or as the grading belonging to Ibn Mardawayh; reading taken: the note states no grading
 - 2026-12-24 · verify · I8.460.01 — Abū ʿUmar names ʿUtbah as husband of Umm Kulthūm, against *Subul* 11:33 and 11:36 (ʿUtaybah); reading taken: both are given, the second as Abū ʿUmar's
 - 2026-12-24 · fix · S 11:33 — ledger has no entry for al-Dūlābī's view that ʿUthmān married Ruqayyah in the Jāhiliyyah, against others' that it was after his Islam; reading taken: the note gives both
+
+## Zamzam
+- 2026-12-24 · verify · M2473.14 — «ثلاثين، بين ليلة ويوم» can be read as thirty nights and days together or thirty of each; reading taken: "thirty, counting nights and days together"
