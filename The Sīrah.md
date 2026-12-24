@@ -456,7 +456,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - **[[Sūrat al-Isrāʾ]]** — *The Miraculous Nocturnal Journey from al-Masjid al-Ḥarām to al-Masjid al-Aqṣā*
 - **[[Sūrat al-Nūr]]** — *The Divine Exoneration of the Mother of the Believers ʿĀʾishah and Sanctity of the Household*
 - **[[Sūrat al-Aḥzāb]]** — *The Terror of the Trench, Hypocrites, and Banū Qurayẓah*
-- **[[Sūrat Yā-Sīn]]** — *The Heart of the Qurʾān and Shield on the Night of the Hijrah*
+- **[[Sūrat Yā-Sīn]]** — *Its opening verses recited on the night of the Hijrah*
 - **[[Sūrat al-Fatḥ]]** — *The Manifest Victory of Ḥudaybiyah & Bayʿat al-Riḍwān*
 - **[[Sūrat al-Ḥashr]]** — *The Siege and Expulsion of Banū al-Naḍīr (Sūrat al-Naḍīr)*
 - **[[Sūrat al-Mumtaḥanah]]** — *The Prohibition of Alliance with Hostile Combatants and Interception at Rawḍat Khākh*
