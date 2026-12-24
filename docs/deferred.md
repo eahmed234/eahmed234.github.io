@@ -1867,3 +1867,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S6.210.05 — the speaker of «يا معشر الأزد» is not named, and «اللهي» in the text stands against «اللهبي» in the gloss; reading taken: speaker unnamed, al-Lahbī
 - 2026-12-23 · rewrite · M116 / S 2:418 — al-Ṭufayl emigrated when the Prophet ﷺ did (Muslim) against his staying with Daws until after al-Khandaq (Subul); reading taken: Muslim's first, the other as "another report", neither reconciled
 - 2026-12-23 · verify · I3.423.05 / S6.337.06 — in the dream's interpretation the son seeks martyrdom and does not attain it (al-Iṣābah), or strives to gain what his father gained (Subul); reading taken: Subul's wording, footnoted to Subul alone
+
+## Abū Lubābah b. ʿAbd al-Mundhir
+- 2026-12-23 · ledger · I7.290.01 — the second variant spelling of the name («بالمهملة أوله. ثم تحتانية ثانية») cannot be made out; reading taken: an undotted first letter and a second yāʾ, not written out as a name
+- 2026-12-23 · ledger · I7.290.08 — the print has «ومعشرا» as a brother, perhaps a misprint; reading taken: "Maʿshar", as printed
+- 2026-12-23 · ledger · I7.290.11 — the print has «ووالده سالم», "and his father Sālim"; reading taken: Sālim b. ʿAbdillāh listed as a narrator, no relationship stated
+- 2026-12-23 · ledger · S5.8.14, S5.9.04, S5.9.05 — the length of time tied differs (six, nearly twenty, ten-odd, twenty-five nights); reading taken: all kept, *al-Bidāyah*'s preference for nearly twenty given as its verdict
+- 2026-12-23 · ledger · S5.9.08 — «قال السهيلي» is left with nothing clearly his; reading taken: nothing attributed to al-Suhaylī
+- 2026-12-23 · ledger · I8.301.03 — who speaks the last words of the exchange with his brother is unclear; reading taken: no speaker named for them
+- 2026-12-23 · ledger · I8.301.04 — the second verse is al-Tawbah 106 here, 102 at *Subul* 5:9; reading taken: each as its page gives it
+
+## Abū Lubābah b. ʿAbd al-Mundhir
+- 2026-12-23 · rewrite · S4.174.13, I4.495.10 — the deputy at al-Sawīq is "Bashīr b. ʿAbd al-Mundhir" (no kunyah) on one page and Ibn Umm Maktūm on another; reading taken: both given, Bashīr not stated to be Abū Lubābah
+- 2026-12-23 · rewrite · S3.204.10, I7.290.08 — "Rifāʿah b. ʿAbd al-Mundhir" is a naqīb at al-ʿAqabah, and Rifāʿah is both a name given to Abū Lubābah and that of a reported brother; reading taken: the S 3:204 line not used, his being a naqīb cited from al-Iṣābah
+- 2026-12-23 · rewrite · I8.108.01 — «خذام» is printed with dhāl, the ledger had "Khidām"; reading taken: Khidhām
