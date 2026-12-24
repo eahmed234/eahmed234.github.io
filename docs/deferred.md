@@ -13,6 +13,9 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
 ```
 
+## Ḥanẓalah b. Abī ʿĀmir
+- 2026-12-24 · verify · I8.67.01, I8.71.04 — Abū ʿUmar reports Ḥanẓalah's marriage of Jamīlah bint Ubayy, while Ibn Ḥajar says no one has said the elder Jamīlah married him; reading taken: both reported, neither preferred beyond Ibn Ḥajar's words attributed to him.
+
 ## Lubaybah
 
 - 2026-12-24 · rewrite · S2.361.03 — the print reads «لم أعدك إلا سآمة», perhaps a misprint; reading taken: as the ledger, he stopped only out of weariness.
@@ -2484,3 +2487,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Anas b. al-Naḍr
 - 2026-12-24 · rewrite · I8.133.03 — *al-Iṣābah* 8:133 quotes «منهم أنس بن النضر» within a report it gives from al-Bukhārī; the words are not in al-Bukhārī 2703 or 4611; reading taken: "one citation of the report adds", cited to *al-Iṣābah* only
 - 2026-12-24 · rewrite · M1675.01, I8.134.01 — Muslim 1675 has the sister of al-Rubayyiʿ (Umm Ḥārithah) wounding a person, against al-Bukhārī 2703; reading taken: both reported, with Ibn Ḥajar's verdict
+## Ḥanẓalah b. Abī ʿĀmir
+- 2026-12-24 · ledger · I2.119.06 — *al-Iṣābah* 2:119 prints «عبد الله بن أبي ابن سلول» as asking leave with Ḥanẓalah to kill his father (his son is probably meant); reading taken: the note reports only Ḥanẓalah's request, naming no second man
+- 2026-12-24 · rewrite · S4.213.07 — *Subul* 4:213 prints the wife as «جميلة بنت أبي ابن سلول», *al-Iṣābah* 4:58 and 8:70 as bint ʿAbdillāh b. Ubayy; reading taken: bint ʿAbdillāh, with the other form under disputed points
+- 2026-12-24 · rewrite · S4.221 — Abū Sufyān's «وحنظلة بحنظلة» does not say who is meant; reading taken: left out of the note
