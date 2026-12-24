@@ -3286,3 +3286,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S11.31.01 — the print does not mark whether the washing of Zaynab's body is still within al-Ṭabarānī's *mursal* report or the author's own narrative; reading taken: the footnote attaches it to the *mursal* report
 - 2026-12-24 · verify · I3.113.02 — «أبو عبيدة» has no nasab and was linked to Abū ʿUbaydah b. al-Jarrāḥ; reading taken: name as printed, unlinked
 - 2026-12-24 · fix · S11.198.11 — «وجزم به الجمهور» may refer to the contract with ʿĀʾishah coming first or only to the consummation with Sawdah in Makkah; reading taken: the majority is cited only for the consummation in Makkah
+
+## Zaynab bint Khuzaymah
+- 2026-12-24 · rewrite · S11.205.07 — Ibn Isḥāq's report calls her «أول نسائه موتا», though Khadījah died before her; reading taken: the statement is left out of the note
+- 2026-12-24 · rewrite · S11.145 — Ibn ʿAqīl's order names «زينب بنت خزيمة الكندية» who asked for divorce, apparently another woman or a misprint; reading taken: left out of the note
+- 2026-12-24 · verify · I8.157.08 — «وهو تعقب قوي» may be Ibn al-Athīr's judgement or Ibn Ḥajar's; reading taken: the objection is called strong with no one named
