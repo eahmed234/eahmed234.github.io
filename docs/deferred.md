@@ -2640,3 +2640,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S6.439.05 — whose words «وبمجموع هذه الطرق يعلم أن الحديث ضعيف لا موضوع» are, after «قلت»; reading taken: the verdict given, with no speaker named
 - 2026-12-24 · ledger · M2814.01 — *Subul* 11:459 gives the report of the companion from the jinn as al-Bukhārī's, but it was found in Muslim only; reading taken: the report is entered and cited from Muslim no. 2814
 - 2026-12-24 · rewrite · S 4:42, 10:263, 11:459 — whether every report of «الشيطان» is of Iblīs; reading taken: al-Shayṭān kept as an alias (4:42), and reports naming only al-Shayṭān, an ʿifrīt or a companion keep their own wording
+
+## Kilāb b. Murrah
+- 2026-12-24 · ledger · S1.277.03 — what «والصحيح الأول» (Ibn al-Hāʾim) refers to; reading taken: "the first is the correct one", taken in the ledger note to be the first of the names, Ḥakīm
+- 2026-12-24 · ledger · S1.277.10 — whether «وهو جد النبي … من قبل أمه» is said of Zuhrah or of Kilāb; reading taken: left as "he", both lines of descent being given at S1.239.02
