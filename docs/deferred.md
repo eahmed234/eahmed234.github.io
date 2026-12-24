@@ -3286,3 +3286,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S11.31.01 — the print does not mark whether the washing of Zaynab's body is still within al-Ṭabarānī's *mursal* report or the author's own narrative; reading taken: the footnote attaches it to the *mursal* report
 - 2026-12-24 · verify · I3.113.02 — «أبو عبيدة» has no nasab and was linked to Abū ʿUbaydah b. al-Jarrāḥ; reading taken: name as printed, unlinked
 - 2026-12-24 · fix · S11.198.11 — «وجزم به الجمهور» may refer to the contract with ʿĀʾishah coming first or only to the consummation with Sawdah in Makkah; reading taken: the majority is cited only for the consummation in Makkah
+
+## Ibrāhīm b. Rasūlillāh
+- 2026-12-24 · ledger · I1.319.04 — al-Khaṭṭābī's «ولكن هي أولى» does not spell out what «هي» is; reading taken: "it is the more deserving", with the referent left to a note (the report that he prayed)
+- 2026-12-24 · ledger · I1.320.07 — the print has «ولكني لا نبيّ بعده», apparently for «ولكن»; reading taken: "but there is no prophet after him"
