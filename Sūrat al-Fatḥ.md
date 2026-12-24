@@ -25,7 +25,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 59–69)"
 # Sūrat al-Fatḥ (سورة الفتح)
 *The sūrah of the victory, sent down on the return from al-Ḥudaybiyah*
 
-**Sūrat al-Fatḥ**, the forty-eighth sūrah of the Qurʾān,[^musl1786] was sent down to the Prophet ﷺ between [[Makkah al-Mukarramah|Makkah]] and [[al-Madīnah al-Munawwarah|Madīnah]] as he returned from [[al-Ḥudaybiyah]],[^s5.152] after the [[Ṣulḥ al-Ḥudaybiyah|truce]] of the year 6 AH.[^s5.70][^s5.59] It opens: *"Indeed, We have granted you a clear victory."*[^bukh4177] Its verses speak of that truce, of the [[Bayʿat al-Riḍwān|pledge beneath the tree]], of those who stayed behind, of the spoils of [[Khaybar]] and of the Prophet's ﷺ vision that he would enter the Sacred Mosque.[^s5.65][^s5.66][^s5.67][^s5.68]
+**Sūrat al-Fatḥ**, the forty-eighth sūrah of the Qurʾān,[^musl1786b] was sent down to the Prophet ﷺ between [[Makkah al-Mukarramah|Makkah]] and [[al-Madīnah al-Munawwarah|Madīnah]] as he returned from [[al-Ḥudaybiyah]],[^s5.152] after the [[Ṣulḥ al-Ḥudaybiyah|truce]] of the year 6 AH.[^s5.70][^s5.59] It opens: *"Indeed, We have granted you a clear victory."*[^bukh4177] Its verses speak of that truce, of the [[Bayʿat al-Riḍwān|pledge beneath the tree]], of those who stayed behind, of the spoils of [[Khaybar]] and of the Prophet's ﷺ vision that he would enter the Sacred Mosque.[^s5.65][^s5.66][^s5.67][^s5.68]
 
 ## Revelation
 
@@ -33,15 +33,15 @@ The polytheists had barred the Muslims from the House at al-Ḥudaybiyah and a s
 
 ʿUmar also related that, travelling by night, he asked the Prophet ﷺ about something three times and received no answer. Reproaching himself for pressing him, he rode ahead of the Muslims, fearing that some Qurʾān would be sent down about him, until he heard someone calling for him. The Prophet ﷺ told him, "Tonight a sūrah has been sent down to me that is dearer to me than all that the sun has risen upon," and recited its first verse.[^bukh4177]
 
-Mujammiʿ b. Jāriyah al-Anṣārī ﵁ said that after they left al-Ḥudaybiyah they saw people at Kurāʿ al-Ghamīm urging on their camels because revelation had come to the Prophet ﷺ. When they had gathered he recited the opening verse, and a Companion asked whether it was a victory. He said, "Yes, by Him in whose hand is my soul, it is a victory." In the version of [[Ibn Saʿd]], [[Jibrīl]] congratulated him when he brought it down, and then the people did.[^s5.59] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ said that the revelation was hard on him when it came,[^s5.60] and it is established that it came down while he was on his mount.[^s2.258]
+Mujammiʿ b. Jāriyah al-Anṣārī ﵁ said that after they left al-Ḥudaybiyah they saw people at Kurāʿ al-Ghamīm urging on their camels because revelation had come to the Prophet ﷺ. When they had gathered he recited the opening verse, and a Companion asked whether it was a victory. He said, "Yes, by Him in whose hand is my soul, it is a victory." In the version of [[Ibn Saʿd]], [[Jibrīl]] congratulated him when he brought it down, and then the people did.[^s5.59] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ said that revelation came to him as they were returning from al-Ḥudaybiyah; it was always hard on him when it came, and when it had passed he was filled with joy and told them that the opening verse had been sent down to him,[^s5.60] and it is established that it came down while he was on his mount.[^s2.258]
 
-One of the Companions had said on the way back that this was no victory, since they and their sacrificial animals had been barred from the House. The Prophet ﷺ rejected the remark and called it the greatest of victories: the polytheists had been content to push them away gently from their land, had asked them for a settlement and sought safety from them.[^s5.58]
+One of the Companions had said on the way back that this was no victory, since they and their sacrificial animals had been barred from the House. The Prophet ﷺ rejected the remark and called it the greatest of victories: the polytheists had been content to push them from their land with the palm of the hand, to ask them for a settlement and to seek safety from them.[^s5.58]
 
 ## The clear victory (48:1–5)
 
 [[Anas b. Mālik]] ﵁ said that the "clear victory" of the first verse is al-Ḥudaybiyah.[^bukh4172] He related that verses 1–5 came down on the return from there, while grief and dejection had come over the Companions and after the Prophet ﷺ had slaughtered the sacrificial animals at al-Ḥudaybiyah, and that the Prophet ﷺ said that what had been sent down to him was dearer to him than the whole world.[^musl1786] The Companions wished him joy and asked, "But what is there for us?" Then came down: *"that He may admit the believing men and the believing women into gardens"* (48:5).[^bukh4172]
 
-The settlement is called a victory because it came after the Prophet ﷺ had prevailed over the polytheists, so that they asked him for peace, and because it led to the [[Fatḥ Makkah|conquest of Makkah]]. The completion of Allāh's favour in the second verse is explained as the exalting of the religion and the joining of rule to prophethood by this victory, and the *sakīnah* of the fourth verse as the firmness and calm sent into the hearts of the believers.[^s5.64][^s5.65]
+The settlement is called a victory because it came after the Prophet ﷺ had prevailed over the polytheists, so that they asked him for peace, and because it led to the [[Fatḥ Makkah|conquest of Makkah]]. The completion of Allāh's favour in the second verse is explained as the exalting of the religion and the joining of rule to prophethood by this victory, and the *sakīnah* of the fourth verse as the firmness and calm sent into the hearts of the believers, or as their repose in what the Messenger ﷺ brought.[^s5.64][^s5.65]
 
 ## The pledge (48:10, 48:18)
 
@@ -51,7 +51,7 @@ The eighteenth verse says that Allāh was pleased with the believers when they p
 
 ## Those who stayed behind (48:11–16)
 
-"Those who stayed behind" are the Bedouin around Madīnah whom the Prophet ﷺ had asked to go out with him to Makkah in the year of al-Ḥudaybiyah, for fear that [[Quraysh]] would oppose him. Their excuses were lies, and they had thought that the enemy would wipe out the Messenger ﷺ and the believers, so that they would never return.[^s5.66] The spoils that they would ask to share (48:15) are those of Khaybar, which Allāh had promised to the people of al-Ḥudaybiyah alone. The sixteenth verse warns them that if they turn away as they turned away from al-Ḥudaybiyah they will be painfully punished.[^s5.67] When the Prophet ﷺ prepared to march on Khaybar, those who had stayed behind came to go out with him in hope of booty, and he told them not to go with him unless they desired *jihād*; as for booty, they were to have none.[^s5.115]
+"Those who stayed behind" are the Bedouin around Madīnah whom the Prophet ﷺ had asked to go out with him to Makkah in the year of al-Ḥudaybiyah, for fear that [[Quraysh]] would oppose him. They would say on his return that their property and families had kept them from going, and ask him to seek forgiveness for them. Their excuses were lies, and they had thought that the enemy would wipe out the Messenger ﷺ and the believers, so that they would never return.[^s5.66] The spoils that they would ask to share (48:15) are those of Khaybar, which Allāh had promised to the people of al-Ḥudaybiyah alone. The sixteenth verse tells them that they will be called to fight a people of great might, and that if they obey they will have a good reward, booty in this world and the Garden in the next; it warns them that if they turn away as they turned away from al-Ḥudaybiyah they will be painfully punished.[^s5.67] When the Prophet ﷺ prepared to march on Khaybar, those who had stayed behind came to go out with him in hope of booty, and he told them not to go with him unless they desired *jihād*; as for booty, they were to have none.[^s5.115]
 
 ## Khaybar and later conquests (48:19–22)
 
@@ -98,6 +98,7 @@ The Prophet ﷺ had seen in a dream that he and his Companions would enter Makka
 [^bukh4844]: *Ṣaḥīḥ al-Bukhārī*, no. 4844, from Sahl b. Ḥunayf.
 [^musl794]: *Ṣaḥīḥ Muslim*, no. 794.
 [^musl1786]: *Ṣaḥīḥ Muslim*, no. 1786.
+[^musl1786b]: *Ṣaḥīḥ Muslim*, no. 1786, editor's note (taḥqīq).
 [^musl1808]: *Ṣaḥīḥ Muslim*, no. 1808.
 [^s2.258]: *Subul al-Hudā*, 2:258, from Ibn Kathīr, citing the two Ṣaḥīḥs.
 [^s2.332]: *Subul al-Hudā*, 2:332, from Ibn Abī Ḥātim, from al-Ajlaḥ.
