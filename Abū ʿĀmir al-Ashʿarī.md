@@ -5,7 +5,6 @@ type: person
 tags:
   - person
   - sahabi
-  - yemeni
   - commander
   - martyr
   - unverified
@@ -13,78 +12,75 @@ aliases:
   - Abu Amir al-Ashari
   - ʿUbayd b. Sulaym
   - Ubayd ibn Sulaym
-lineage: "ʿUbayd b. Sulaym b. Ḥaḍḍār al-Ashʿarī (Banū al-Ashʿar, Yemen)"
-death: 8 AH (Awṭās)
-primary_source: "[[al-Iṣābah]] (vol. 7, pp. 210–211, entry 10185); [[Subul al-Hudā war-Rashād]] (vol. 5, p. 334; vol. 6, pp. 206–207)"
+kunya: Abū ʿĀmir
+name: ʿUbayd b. Sulaym
+lineage: "ʿUbayd b. Sulaym b. Ḥaḍḍār b. Ḥarb b. ʿAnz b. Bakr b. ʿĀmir b. ʿUdhrah b. Wāʾil b. Nājiyah b. al-Jumāhir b. al-Ashʿar"
+death_hijri: 8 AH
+death_place: "Mortally wounded at Awṭās"
+role: "Commander of the expedition to Awṭās"
+battles: "[[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|Awṭās]], after [[Ghazwat Ḥunayn|Ḥunayn]]"
+primary_source: "*al-Iṣābah*, no. 10185 (7:210); *Subul al-Hudā*, 6:206–209"
 ---
 
 # Abū ʿĀmir al-Ashʿarī (أبو عامر الأشعري) ﵁
-*ʿUbayd b. Sulaym — Supreme Commander at Awṭās, Paternal Uncle of Abū Mūsā, and Bearer of the Prophetic Invocation*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 7, pp. 210–211 (entry no. 10185), and *Subul al-Hudā war-Rashād*, vol. 5, p. 334, and vol. 6, pp. 206–207 (*Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās*).
+*Paternal uncle of Abū Mūsā and commander of the expedition to Awṭās*
 
----
+Abū ʿĀmir al-Ashʿarī, ʿUbayd b. Sulaym ﵁, was a Companion and the paternal uncle of [[Abū Mūsā al-Ashʿarī]] ﵁.[^i7.210] The Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ put him in command of the army sent to Awṭās after [[Ghazwat Ḥunayn|Ḥunayn]]. There he was mortally wounded, and the Prophet ﷺ prayed for his forgiveness and for a high rank for him on the Day of Resurrection.[^bukh4323]
 
-## 1. Lineage & Early Islam
-He is ʿUbayd b. Sulaym b. Ḥaḍḍār b. Ḥarb b. ʿAnz b. Bakr b. ʿĀmir b. ʿUdhrah b. Wāʾil b. Nājiyah b. al-Jamāhir b. al-Ashʿar al-Ashʿarī (*Subul al-Hudā*, 6:207; *al-Iṣābah*, 7:210). He is universally known by his *kunyah* **Abū ʿĀmir al-Ashʿarī** (*Subul al-Hudā*, 6:206).
+## Lineage
 
-He was the paternal uncle (*ʿamm*) of **[[Abū Mūsā al-Ashʿarī]]** ﵁ (*al-Iṣābah*, 7:210; *Subul al-Hudā*, 6:207). Ibn Qutaybah recorded that he had early on lost his sight and then recovered it, and counted him among those who had made the emigration to Abyssinia (*al-Iṣābah*, 7:210).
+He was ʿUbayd b. Sulaym b. Ḥaḍḍār b. Ḥarb b. ʿAnz b. Bakr b. ʿĀmir b. ʿUdhrah b. Wāʾil b. Nājiyah b. al-Jumāhir b. al-Ashʿar.[^s6.207]
 
----
+## Islam
 
-## 2. Command at the Expedition of Awṭās (8 AH)
-Following the victory of **[[Ghazwat Ḥunayn]]** in Shawwāl 8 AH, a major faction of the defeated Hawāzin confederates retreated and fortified themselves in the valley of Awṭās (*Subul al-Hudā*, 6:206; *al-Iṣābah*, 7:210). 
+He is named among those who emigrated to [[Abyssinia|al-Ḥabashah]], so it seems that he came early and accepted Islam. He had been blind and then regained his sight.[^i7.210]
 
-While the Messenger of Allāh ﷺ marched toward al-Ṭāʾif, he dispatched an army to Awṭās and appointed **Abū ʿĀmir al-Ashʿarī** ﵁ as its supreme commander, dispatching his nephew **[[Abū Mūsā al-Ashʿarī]]** ﵁ and **[[Salamah b. al-Akwaʿ]]** ﵁ alongside him (*Subul al-Hudā*, 6:206; *al-Iṣābah*, 7:210).
+## The expedition to Awṭās
 
-### The Duel and the Spared Opponent
-Upon reaching Awṭās, the enemy was entrenched. A warrior stepped forth seeking combat (*yabḥathu lil-qitāl*); Abū ʿĀmir stepped forth to confront him and summoned him to Islam, saying:
-> «اللَّهُمَّ اشْهَدْ عَلَيْهِ»
-> *"O Allāh, bear witness against him!"* (*Subul al-Hudā*, 6:206).
+When [[Banū Hawāzin|Hawāzin]] were defeated at [[Ḥunayn]], which was fought in Shawwāl of the year 8,[^s5.341] a party of them encamped at Awṭās. The Messenger of Allāh ﷺ sent an [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|expedition]] against them under Abū ʿĀmir,[^s6.206] and Abū Mūsā went with him. Abū ʿĀmir met [[Durayd b. al-Ṣimmah]]; Durayd was killed and Allāh routed his companions.[^bukh4323]
 
-The man answered:
-> «اللَّهُمَّ لَا تَشْهَدُوا عَلَيَّ»
-> *"O Allāh, do not bear witness against me!"* (*Subul al-Hudā*, 6:206).
+At the enemy camp a man wearing a distinguishing mark came out seeking combat. Abū ʿĀmir met him and called him to Islam, saying, "O Allāh, bear witness against him." The man answered, "O Allāh, do not bear witness against me," and Abū ʿĀmir held back, so that he got away. He later became a good Muslim, and when the Messenger of Allāh ﷺ saw him he would call him the one who had escaped from Abū ʿĀmir (*sharīd Abī ʿĀmir*).[^s6.206]
 
-Abū ʿĀmir refrained from slaying him, thinking that his utterance indicated an inclination toward faith. The man fled, and subsequently embraced Islam with genuine devotion (*Subul al-Hudā*, 6:206, 208). Whenever the Messenger of Allāh ﷺ saw that man afterward, he would say:
-> «هَذَا شَرِيدُ أَبِي عَامِرٍ»
-> *"This is the one spared by Abū ʿĀmir!"* (*Subul al-Hudā*, 6:206).
+## Death
 
----
+A man of Jusham shot an arrow that lodged in Abū ʿĀmir's knee. Abū Mūsā reached him and asked, "Uncle, who shot you?" Abū ʿĀmir pointed the man out to him.[^bukh4323] In the account of [[Salamah b. al-Akwaʿ]] ﵁, he told Abū Mūsā that his killer was the man with the yellow headband.[^s6.206] Abū Mūsā pursued the man, exchanged two blows of the sword with him and killed him. He returned to tell his uncle that Allāh had killed the man, and at Abū ʿĀmir's request pulled out the arrow, whereupon water gushed from the wound.[^bukh4323]
 
-## 3. Martyrdom and Bequest to Abū Mūsā
-During the intense combat at Awṭās, an archer from Banū Jusham targeted Abū ʿĀmir with an arrow, striking him in the knee (*Subul al-Hudā*, 6:206; *al-Iṣābah*, 7:210). It was also related that two brothers from Banū Jusham—al-ʿAlāʾ and Awfā, sons of al-Ḥārith—shot at him, one arrow striking his heart and the other his knee (*Subul al-Hudā*, 6:206).
+Abū ʿĀmir asked his nephew to give the Prophet ﷺ his greeting of peace and to ask him to pray for his forgiveness. He appointed Abū Mūsā over the people in his place, lingered a little while and died.[^bukh4323] He also handed him the banner and told him to deliver his horse and weapons to the Messenger of Allāh ﷺ.[^s6.207] He is counted among those martyred at Ḥunayn, having been struck at Awṭās.[^s5.334]
 
-Abū Mūsā ﵁ reached his wounded uncle and asked who had shot him. Abū ʿĀmir indicated the fleeing archer, saying: *"That one who shot me is my slayer"* (*Subul al-Hudā*, 6:206; *al-Iṣābah*, 7:210). Abū Mūsā pursued the enemy warrior until he overtook him, struck him down with his sword, and killed him (*Subul al-Hudā*, 6:206; *al-Iṣābah*, 7:210).
+## The Prophet's prayer for him
 
-Abū Mūsā returned to his uncle and said: *"Allāh has slain your slayer"* (*Subul al-Hudā*, 6:206; *al-Iṣābah*, 7:210). Abū ʿĀmir requested:
-> «فَانْزِعْ هَذَا السَّهْمَ»
-> *"Extract this arrow."* (*al-Iṣābah*, 7:210; *Subul al-Hudā*, 6:206).
+Abū Mūsā returned and found the Prophet ﷺ in his house, on a bed woven with cords that had left marks on his back and sides. He gave him the news of the expedition and of Abū ʿĀmir, with Abū ʿĀmir's request. The Prophet ﷺ called for water, performed ablution and raised his hands, so that Abū Mūsā saw the whiteness of his armpits. He said, "O Allāh, forgive ʿUbayd Abū ʿĀmir," and then, "O Allāh, place him on the Day of Resurrection above many of Your creation, of the people." Abū Mūsā asked for a prayer for himself too, and the Prophet ﷺ said, "O Allāh, forgive ʿAbdullāh b. Qays his sin, and admit him on the Day of Resurrection to a noble entrance." Abū Burdah, Abū Mūsā's son, said that one of the two prayers was for Abū ʿĀmir and the other for Abū Mūsā.[^bukh4323]
 
-When Abū Mūsā pulled out the arrow, water and blood issued forth (*al-Iṣābah*, 7:210; *Subul al-Hudā*, 6:206). Abū ʿĀmir then bequeathed the command to Abū Mūsā, passed him the military banner, instructed that his horse and arms be delivered to the Prophet ﷺ, and said:
-> «يَا ابْنَ أَخِي انْطَلِقْ إِلَى رَسُولِ اللَّهِ ﷺ فَأَقْرِئْهُ مِنِّي السَّلَامَ، وَقُلْ لَهُ: يَقُولُ لَكَ اسْتَغْفِرْ لِي»
-> *"O son of my brother! Go to the Messenger of Allāh ﷺ, convey to him my greeting of peace, and say to him: he says to you: pray for forgiveness for me!"* (*al-Iṣābah*, 7:210; *Subul al-Hudā*, 6:206–207).
+## Disputed points
 
-Abū ʿĀmir ﵁ died shortly thereafter, and Abū Mūsā led the army until Allāh granted victory over Awṭās (*Subul al-Hudā*, 5:334; 6:207).
+### His kinship with Abū Mūsā
 
----
+[[Ibn Isḥāq]] said that Abū ʿĀmir was the son of Abū Mūsā's paternal uncle. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged the view that he was his uncle the better known.[^s6.207]
 
-## 4. The Sublime Prophetic Invocation
-After concluding the battle, Abū Mūsā returned to the Messenger of Allāh ﷺ, who was seated upon a woven rope bedstead (*sarīr murmal*) whose ropes had left their mark upon his back and side (*Subul al-Hudā*, 6:207). 
+### Who killed him
 
-Abū Mūsā recounted their campaign and conveyed Abū ʿĀmir's final request (*al-Iṣābah*, 7:210; *Subul al-Hudā*, 6:207). The Prophet ﷺ called for water, performed ablution (*wuḍūʾ*), and raised his hands so high that the whiteness of his armpits was visible, supplicating:
-> «اللَّهُمَّ اغْفِرْ لِعُبَيْدٍ أَبِي عَامِرٍ، اللَّهُمَّ اجْعَلْهُ يَوْمَ الْقِيَامَةِ فَوْقَ كَثِيرٍ مِنْ خَلْقِكَ مِنَ النَّاسِ»
-> *"O Allāh! Forgive ʿUbayd Abū ʿĀmir! O Allāh! Place him on the Day of Resurrection above many of the people of Your creation!"* (*al-Iṣābah*, 7:210; *Subul al-Hudā*, 6:207).
+According to Ibn Isḥāq, it was asserted that the man of Jusham who shot Abū ʿĀmir in the knee was Salamah, son of Durayd b. al-Ṣimmah.[^s6.207] A report from Abū Mūsā with a good (*ḥasan*) chain also says that the son of Durayd killed Abū ʿĀmir, and that Abū Mūsā then killed him and took the banner; in it Abū ʿĀmir had been sent in command of the horsemen pursuing the enemy.[^s6.208]
 
-Hearing this exquisite prayer, Abū Mūsā said: *"And for me, pray for forgiveness!"* Whereupon the Prophet ﷺ supplicated:
-> «اللَّهُمَّ اغْفِرْ لِعَبْدِ اللَّهِ بْنِ قَيْسٍ ذَنْبَهُ، وَأَدْخِلْهُ يَوْمَ الْقِيَامَةِ مُدْخَلًا كَرِيمًا»
-> *"O Allāh! Forgive ʿAbdullāh b. Qays his sins, and admit him on the Day of Resurrection through an honorable entrance!"* (*Subul al-Hudā*, 6:207).
+[[Ibn Hishām]] reported that two brothers of Banū Jusham, al-ʿAlāʾ and Awfā, the sons of al-Ḥārith, shot him, one hitting his heart and the other his knee.[^s6.206] No acceptance of Islam is recorded for either of them.[^s6.209]
 
----
+In the account of Salamah b. al-Akwaʿ, the tenth man struck Abū ʿĀmir and disabled him.[^s6.206] In one version, attributed to Ibn Isḥāq, Abū ʿĀmir met ten brothers and killed them one by one until he came to the tenth, whom he called to Islam and then spared, thinking that he had accepted it. The tenth killed him, later became a good Muslim, and was called by the Prophet ﷺ "the *shahīd* of Abū ʿĀmir". Ibn Ḥajar held that this contradicts the report of the *Ṣaḥīḥ* that Abū Mūsā killed Abū ʿĀmir's killer, which has the better claim to acceptance, and that the man may only have had a share in the killing. [[al-Ṣāliḥī]] objected that the story is not in al-Bakkāʾī's transmission of Ibn Isḥāq but was added by Ibn Hishām from someone he trusted, and that Ibn Hishām did not say the tenth killed Abū ʿĀmir. The word he found in the copies of the *Sīrah* was also *al-sharīd* (the one who escaped), not *shahīd* (martyr). [[al-Wāqidī]] and [[Ibn Saʿd]] stated firmly that the tenth did kill him and did not accept Islam.[^s6.208]
 
-## 5. References
-1. al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 7, pp. 210–211 (entry no. 10185).
-2. Imām Muḥammad b. Yūsuf al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 334 (*Dhikr man ustushhida bi-Ḥunayn*); vol. 6, pp. 206–207 (*Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās*).
-3. al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*, Kitāb al-Maghāzī, Bāb Ghazwat Awṭās (ḥadīth 4323).
-4. Muslim b. al-Ḥajjāj, *Ṣaḥīḥ Muslim*, Kitāb Faḍāʾil al-Ṣaḥābah, Bāb min Faḍāʾil Abī Mūsā wa-Abī ʿĀmir al-Ashʿariyyayn (ḥadīth 2498).
+### His successor
+
+Ibn Hishām's statement that the people put Abū Mūsā in command is contradicted by Abū Mūsā's own report that Abū ʿĀmir appointed him, which agrees with the account of Salamah and with what Ibn Saʿd stated.[^s6.208]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+
+[^i7.210]: *al-Iṣābah*, no. 10185 (7:210); the emigration and the blindness from Ibn Qutaybah.
+[^bukh4323]: *Ṣaḥīḥ al-Bukhārī*, no. 4323.
+[^s5.334]: *Subul al-Hudā*, 5:334.
+[^s5.341]: *Subul al-Hudā*, 5:341.
+[^s6.206]: *Subul al-Hudā*, 6:206.
+[^s6.207]: *Subul al-Hudā*, 6:207.
+[^s6.208]: *Subul al-Hudā*, 6:208.
+[^s6.209]: *Subul al-Hudā*, 6:209.
