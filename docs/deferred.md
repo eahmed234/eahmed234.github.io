@@ -2090,3 +2090,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I4.440.11, B9.501.13, S4.53.12 — *al-Iṣābah* gives the killing with «قيل», *al-Bidāyah* and *Subul* state it plainly; reading taken: stated as fact on B and S
 - 2026-12-24 · rewrite · S4.53.12 — *Subul* prints «طلحة بن خويلد» for the killer; reading taken: the killer is named from B 9:501 (Ṭulayḥah), and S 4:53 is cited only for his death in the riddah
 - 2026-12-24 · rewrite · S 12:243 — a ḥadīth about one «عكاشة» asking retaliation from the Prophet ﷺ, graded *bāṭil*, does not say which ʿUkkāshah; reading taken: left out
+- 2026-12-24 · verify · S5.99.07 — the killer of Awbār and his son is printed «عكاشة بن حصن», while the horsemen listed at 5:97 include «عكاشة ابن محصن»; reading taken: told of Ibn Miḥṣan, the printed form given in the footnote, no authority named
