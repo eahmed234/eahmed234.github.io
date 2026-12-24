@@ -2720,3 +2720,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.290.02 — whom al-Balādhurī's «أوصى له بحمار» means (Anmār precedes); reading taken: "him", unnamed
 - 2026-12-24 · ledger · S1.289.08 — where the report from Ibn ʿAbbās ends; reading taken: the testament-and-judgment story to S1.291.08 is the one report
 - 2026-12-24 · ledger · S1.292.05 — which view al-Jawwānī's «والأول أصح» means; reading taken: "the first is sounder", read as Qays son of ʿAylān
+
+## al-Arqam b. Abī al-Arqam
+- 2026-12-24 · ledger · I1.196.01 — whose name «وكان اسمه عبد مناف» gives (al-Arqam's or his father's); reading taken: kept as printed, "His name", with the note that *Subul* 2:307 gives ʿAbd Manāf to Abū al-Arqam
+- 2026-12-24 · ledger · I1.197.07 — what the editors' note «في أعليها» at «يجلس فيها» refers to; reading taken: the matn "used to sit in", the variant left out
+- 2026-12-24 · ledger · I1.198.05–07 — whether it was this al-Arqam (Makhzūmī) or al-Arqam al-Zuhrī who was put over the ṣadaqah; reading taken: the report names al-Zuhrī, Shuʿbah's "a man of Banū Makhzūm" stays unnamed
