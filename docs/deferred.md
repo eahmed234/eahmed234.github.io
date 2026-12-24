@@ -2912,3 +2912,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Ḥanīfah
 - 2026-12-24 · rewrite · S6.328.02–03 — the print calls Ḥanīfah «أبو حي من اليمن» and gives a garbled nasab «صعب بن بكر علي بن بكر بن وائل»; reading taken: Ḥanīfah b. Lujaym b. Ṣaʿb of the line of Bakr b. Wāʾil, "of al-Yaman" left out
 - 2026-12-24 · verify · S2.453.03 — ʿĀmir b. Salamah al-Ḥanafī says «جاءنا» without naming Banū Ḥanīfah; reading taken: "came to them", told under the dealings of Banū Ḥanīfah on the strength of the nisbah and Hajar
+
+## ʿArafāt
+- 2026-12-24 · rewrite · S8.470.22 — who «ووهماه» and «وقال» are, on when Umm al-Faḍl's milk was drunk; reading taken: one account places it earlier, corrected to the time of the standing, no speaker named
