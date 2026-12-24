@@ -2519,3 +2519,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.271.02 — whether «وأمهم عاتكة» includes Hāshim; reading taken: "their mother", of the siblings listed
 - 2026-12-24 · ledger · S1.271.12 — which age «وهذا أثبت» prefers; reading taken: twenty-five, the figure it follows
 - 2026-12-24 · ledger · S1.271.13 — where al-Balādhurī's words end; reading taken: the order of the brothers' deaths is his
+- 2026-12-24 · rewrite · S1.270.18 — whose description «صفته» Qayṣar had found in the Injīl; reading taken: "a description", no one named
