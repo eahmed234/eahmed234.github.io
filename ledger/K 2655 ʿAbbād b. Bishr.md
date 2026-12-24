@@ -2,7 +2,7 @@
 
 - pages read: K 2655, 4037; M 302, 1801.
 - taḥqīq: none entered.
-- feeds: ʿAbbād b. Bishr
+- feeds: ʿAbbād b. Bishr, Usayd b. Ḥuḍayr
 - skipped: the isnāds; the rest of the Kaʿb b. al-Ashraf report (ledgered in K 4037 Muḥammad b. Maslamah).
 - unsettled: none.
 

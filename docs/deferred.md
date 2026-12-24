@@ -1942,3 +1942,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I1.234.09 — whether Ibn Saʿd's words run on past «كان شريفا كاملا» to the brotherhood and Uḥud (I1.234.10); reading taken: only «كان شريفا كاملا» is his, the rest stated with no speaker named
 - 2026-12-23 · ledger · I1.235.04 — Usayd's saying seems to lack words after «لكنت»; reading taken: left incomplete, nothing supplied
 - 2026-12-23 · ledger · S4.23.21 — Usayd b. Ḥuḍayr, a *naqīb*, is listed among those sent back before Badr as too young, likely a slip for another name; reading taken: entered as printed, not to be used for his absence from Badr
+- 2026-12-23 · rewrite · S4.350.01 — whom Muḥammad b. ʿUmar's «إنه الثبت» refers to (Saʿd b. ʿUbādah or Usayd as first to meet the Prophet ﷺ); reading taken: both names and Ibn Isḥāq's affirmation given, al-Wāqidī's verdict left out
