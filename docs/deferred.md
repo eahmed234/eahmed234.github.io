@@ -2413,3 +2413,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I2.503.02 — the page says «العقبة» without saying which pledge; reading taken: the note says "al-ʿAqabah", its existing link to the second pledge left in place
 - 2026-12-24 · verify · M 1305 — in Abū Kurayb's wording the left side is done as the right («فصنع به مثل ذلك») before it is handed to Abū Ṭalḥah; reading taken: the note gives the version in which he received the whole left side and does not set this wording out separately
 - 2026-12-24 · fix · I 2:503 (I2.503.01) — «وهذا قد يخالف قول من قال: إنه شهد العقبة» does not show what «وهذا» refers to; reading taken: the note says Ibn Ḥajar raises a possible conflict with the view that he was at al-ʿAqabah, without naming what conflicts
+
+## Surāqah b. Mālik b. Juʿshum
+
+- 2026-12-24 · ledger · I3.35.07 — «ثم إنه طلب منه الخلاص، وألا يدل عليه» does not say who would not point to whom; reading taken: Surāqah asked for deliverance and would not point others to the Prophet ﷺ, no writer of the guarantee named
+- 2026-12-24 · ledger · I3.36.02 — «وروى ذلك عنه» may refer to the report of the bracelets or to the whole story; reading taken: "narrated that from him", without saying which
+- 2026-12-24 · ledger · I3.36.05 — the print does not show whether «وقيل: بعد عثمان» is Abū ʿUmar's; reading taken: entered with no speaker
