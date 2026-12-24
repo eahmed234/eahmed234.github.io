@@ -2875,3 +2875,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Dār al-Arqam
 - 2026-12-24 · rewrite · S2.373.06 — Khabbāb's «في بيته عند الصفا» ("in his house by al-Ṣafā") does not name al-Arqam; reading taken: the report told under ʿUmar's Islam with the words as printed, and said not to name al-Arqam
 - 2026-12-24 · rewrite · S2.319.03 / S2.320.07 — 2:319 ends the stay at ʿUmar's Islam, while 2:320 holds that he accepted Islam after the first hijrah; reading taken: the narrative as printed, the dating under "Dates and differing reports"
+- 2026-12-24 · verify · I3.475.04 — al-Wāqidī's «وأنكر الواقدي ذلك» is followed at once by «وزعم أن أباه مات قبل الإسلام», so a passage about Abū ʿUbaydah's father may have dropped out and «ذلك» may refer to it; reading taken: al-Wāqidī rejected the report of the Islam in one hour, as the print runs

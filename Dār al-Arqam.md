@@ -24,13 +24,13 @@ Dār al-Arqam, the house of [[al-Arqam b. Abī al-Arqam]] by [[al-Ṣafā]] in [
 
 ## The house
 
-The owner, al-Arqam b. Abī al-Arqam ʿAbd Manāf b. Asad b. ʿAbd Allāh b. ʿUmar b. Makhzūm, was one of the early Muslims.[^s2.307][^i1.197] It is said that he was the seventh of seven to accept Islam.[^i1.197] His house was by al-Ṣafā, and the Prophet ﷺ used to sit in it.[^i1.197]
+The owner, al-Arqam b. Abī al-Arqam ʿAbd Manāf b. Asad b. ʿAbd Allāh b. ʿUmar b. Makhzūm, was one of the early Muslims.[^s2.307][^i1.197] It is said that he accepted Islam after ten; it is also reported that he was the seventh of seven.[^i1.197] His house was by al-Ṣafā, and the Prophet ﷺ used to sit in it.[^i1.197]
 
 Al-Arqam made the house an endowment, and his grandsons later sold it to Abū Jaʿfar al-Manṣūr.[^i1.197] It came to al-Mahdī, who gave it to his wife al-Khayzurān, mother of Mūsā al-Hādī and Hārūn al-Rashīd. She built and renewed it, and it came to be known by her name before passing to others.[^b11.282]
 
 ## Worship in secret
 
-The Prophet ﷺ entered the house of al-Arqam to worship Allāh there, concealed from his people, and a group entered with him. They remained until the Muslims numbered forty men, the last of them [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, and then came out.[^s2.319] The Muslims concealed their worship: the Companions went into the ravines of Makkah to pray. When polytheists came upon [[Saʿd b. Abī Waqqāṣ]] ﵁ and others at prayer in one of them and fought them, Saʿd struck one of the attackers with a camel's jawbone and wounded him, the first blood shed in Islam.[^s2.320]
+The Prophet ﷺ entered the house of al-Arqam to worship Allāh there, concealed from his people, and a group entered with him. They remained until the Muslims numbered forty men, the last of them [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, and then came out.[^s2.319][^i1.197] The Muslims concealed their worship: the Companions went into the ravines of Makkah to pray. When polytheists came upon [[Saʿd b. Abī Waqqāṣ]] ﵁ and others at prayer in one of them and fought them, Saʿd struck one of the attackers with a camel's jawbone and wounded him, the first blood shed in Islam.[^s2.320]
 
 ## Islam before and during the stay
 
@@ -42,19 +42,19 @@ Among those who accepted Islam before the Prophet ﷺ entered the house were [[S
 
 According to a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, when the Companions numbered thirty-eight men, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ pressed the Prophet ﷺ to come out openly until he did. Abū Bakr addressed the people, the polytheists attacked, and he was beaten so badly that his clan, [[Banū Taym]], carried him home not doubting that he would die. When he could speak, at the end of the day, he asked after the Prophet ﷺ. Umm Jamīl bint al-Khaṭṭāb told him that the Prophet ﷺ was safe, in the house of al-Arqam, and he vowed to taste neither food nor drink until he had gone to him.[^s2.319][^s2.320]
 
-Once the streets were quiet he was taken there, leaning for support. The Prophet ﷺ bent over him and kissed him, as did the Muslims. Abū Bakr asked him to pray for his mother, Umm al-Khayr; the Prophet ﷺ prayed for her and called her to Allāh, and she accepted Islam. The Muslims, then thirty-nine men, stayed with the Prophet ﷺ in the house for a month.[^s2.320]
+Once the streets were quiet he was taken there, leaning for support. The Prophet ﷺ bent over him, kissing him, and the Muslims bent over him too. Abū Bakr asked him to pray for his mother, Umm al-Khayr; the Prophet ﷺ prayed for her and called her to Allāh, and she accepted Islam. The Muslims, then thirty-nine men, stayed with the Prophet ﷺ in the house for a month.[^s2.320]
 
 ## The Islam of ʿUmar
 
 In the same report, the Prophet ﷺ prayed for the Islam of ʿUmar b. al-Khaṭṭāb or Abū Jahl b. Hishām on a Wednesday, and ʿUmar accepted Islam on the Thursday. The Prophet ﷺ and those in the house proclaimed *Allāhu akbar* so that it was heard in the upper part of Makkah.[^s2.320] ʿUmar asked why they hid their religion when they were upon the truth. The Prophet ﷺ answered that they were few, and ʿUmar swore that he would show his faith in every gathering where he had sat as an unbeliever.[^s2.319]
 
-In one report of his conversion, [[Khabbāb b. al-Aratt|Khabbāb]] ﵁ told ʿUmar that the Prophet ﷺ was in "his house by al-Ṣafā" with some of his Companions; al-Arqam is not named there. ʿUmar came girded with his sword and knocked. [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ advised letting him in: if he intended good they would give it to him, and if evil they would kill him with his own sword. The Prophet ﷺ met him, seized him by his garment and asked what had brought him, and ʿUmar answered that he had come to believe in Allāh and His Messenger. The Prophet ﷺ proclaimed *Allāhu akbar*, and the Companions, knowing that ʿUmar had accepted Islam, did the same, so that it was heard in the streets of Makkah. They then dispersed, strengthened by the Islam of ʿUmar and of Ḥamzah.[^s2.373]
+In one report of his conversion, which speaks only of the Prophet's ﷺ "house by al-Ṣafā", [[Khabbāb b. al-Aratt|Khabbāb]] ﵁ told ʿUmar that he was there with some of his Companions. ʿUmar came girded with his sword and knocked. [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ advised letting him in: if he intended good they would give it to him, and if evil they would kill him with his own sword. The Prophet ﷺ met him, seized him by his garment and asked what had brought him, and ʿUmar answered that he had come to believe in Allāh and His Messenger. The Prophet ﷺ proclaimed *Allāhu akbar*, and the Companions, knowing that ʿUmar had accepted Islam, did the same, so that it was heard in the streets of Makkah. They then dispersed, strengthened by the Islam of ʿUmar and of Ḥamzah.[^s2.373]
 
 ## Dates and differing reports
 
-The date of ʿUmar's Islam, with which the account above ends the stay, is disputed. [[Ibn Isḥāq]] places it after the first hijrah to [[Abyssinia|al-Ḥabashah]]. It is also dated to Dhū al-Ḥijjah of the sixth year of the mission, and Ibn al-Jawzī gives the fifth year.[^s2.370] Al-Ṣāliḥī judges the mention of his Islam in ʿĀʾishah's report strange, the sound view being that he accepted Islam after the first hijrah.[^s2.320] The number of Muslims at the time also differs: Ibn Isḥāq has close to forty men and women, Ibn al-Musayyab forty men and ten women.[^s2.370]
+The date of ʿUmar's Islam, with which the account above ends the stay, is disputed. [[Ibn Isḥāq]] places it after the first hijrah to [[Abyssinia|al-Ḥabashah]]. It is also dated to Dhū al-Ḥijjah of the sixth year of the mission; Ibn al-Jawzī gives the fifth year, and Abū Nuʿaym places it three days after [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]]'s Islam.[^s2.370] Al-Ṣāliḥī judges the mention of his Islam in ʿĀʾishah's report strange, the sound view being that he accepted Islam after the first hijrah.[^s2.319][^s2.320] The number of Muslims at the time also differs: Ibn Isḥāq has close to forty men and women, Ibn al-Musayyab forty men and ten women.[^s2.370]
 
-Ḥamzah's Islam is placed in ʿĀʾishah's report on the day Abū Bakr was beaten.[^s2.320] It is also dated to the second year of the mission, while Ibn al-Jawzī places it in the sixth, after the Prophet ﷺ had entered the house of al-Arqam.[^s11.90]
+Ḥamzah's Islam is placed in ʿĀʾishah's report on the day Abū Bakr was beaten.[^s2.319][^s2.320] It is also dated to the second year of the mission, while Ibn al-Jawzī places it in the sixth, after the Prophet ﷺ had entered the house of al-Arqam.[^s11.90]
 
 ## References
 
