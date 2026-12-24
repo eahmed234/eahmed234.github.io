@@ -1926,3 +1926,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.147.08 — «في فضل من مات ما بين الستين إلى السبعين»: «فضل» looks like a slip for «فصل», and the line does not say whether these are hijrah years or ages; reading taken: "those who died between sixty and seventy", neither years nor ages named
 - 2026-12-23 · rewrite · B11.362.02 — Ibn Kathīr says ʿUmar gave him the governorship of al-Baṣrah, while *al-Iṣābah* speaks only of digging the canal at ʿUmar's command; reading taken: the governorship stated as Ibn Kathīr's
 - 2026-12-23 · rewrite · I6.146.08 — the page does not explain «أهنأ»; reading taken: "more agreeable (*ahnaʾ*)"
+
+## Khārijah b. Zayd
+- 2026-12-23 · ledger · I2.190.03 — who «قال: قتل يوم أحد» is, after several authorities; reading taken: "he said", no speaker named
+- 2026-12-23 · ledger · I2.190.06 — which report al-Baghawī's chain to Ibn Isḥāq carries (apparently the brotherhood); reading taken: "it", not identified
+- 2026-12-23 · ledger · I2.190.07 — whether «وهو والد زيد بن خارجة» is inside the report from Ibn Isḥāq; reading taken: stated with no speaker named
+- 2026-12-23 · ledger · I8.80.04 — «أمهما هزيلة» has no second person named; reading taken: it concerns Ḥabībah's mother, never Khārijah's
+- 2026-12-23 · ledger · S3.266.01 — whose words the two views on Abū Bakr's host are (the passage closes a quotation); reading taken: Khubayb b. Isāf, "it is said" Khārijah, no speaker named
+- 2026-12-23 · ledger · S4.207.05 — «إن رسول الله قد قتل» is printed without «كان»; reading taken: conditional, "If the Messenger of Allāh ﷺ has been killed"
+- 2026-12-23 · ledger · I3.044.02 — «وكان أبوه أو أخوه سعد بن خارجة أصيبا» (or, with a dual verb); reading taken: as printed, "his father or his brother Saʿd"
+- 2026-12-23 · rewrite · I4.79.09 — whether «مليكة بنت خارجة بن زيد» is a daughter of this man and who «أبوه» is who married her; reading taken: Mulaykah is left out of the note
+- 2026-12-23 · rewrite · S3.363.13 — the nasab is printed «خارجة بن زيد بن الحارث», unlike S 3:215; reading taken: the same man, the pairing cited without that nasab

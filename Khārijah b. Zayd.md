@@ -13,53 +13,67 @@ tags:
   - badri
   - martyr
   - unverified
-lineage: "Banū al-Ḥārith b. al-Khazraj ([[al-Khazraj]])"
-role: "Chieftain of Banū al-Ḥārith, Brother-in-faith and Father-in-law to Abū Bakr al-Ṣiddīq, Martyr of Uḥud"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 215, 266, 360, 363; vol. 4, pp. 98, 207, 225–226); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 2, p. 190, entry 2140; vol. 8, p. 80, entry 11029)"
+lineage: "Khārijah b. Zayd b. Abī Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj b. al-Ḥārith"
+tribe: "[[al-Khazraj]]"
+clan: "Banū al-Ḥārith b. al-Khazraj"
+children:
+  - "[[Zayd b. Khārijah]]"
+  - Saʿd b. Khārijah
+  - Ḥabībah bint Khārijah (also given as bint Zayd b. Khārijah)
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+death: "Killed on the day of [[Ghazwat Uḥud|Uḥud]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (2:190, no. 2140); [[Subul al-Hudā war-Rashād]] (4:207)"
 ---
 
-# Khārijah b. Zayd (خارجة بن زيد) ﵁
-*Chieftain of Banū al-Ḥārith — The Fraternal Host of al-Ṣiddīq and Heroic Martyr of Uḥud*
+# Khārijah b. Zayd (خارجة بن زيد)
 
-## 1. Lineage, Clan Affiliation & Household
-Khārijah b. Zayd was a noble chieftain of the Banū al-Ḥārith b. al-Khazraj clan of [[al-Khazraj]]:
-- **Full Ancestral Lineage**: Khārijah b. Zayd b. Abī Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik al-Agharr al-Anṣārī al-Khazrajī (*al-Iṣābah*, 2:190, entry 2140; 8:80).
-- **Maternal Descent**: His mother was Huzaylah bint ʿUtbah b. ʿAmr b. Khadīj b. ʿĀmir b. Jusham of the Khazraj (*al-Iṣābah*, 8:80).
-- **Children and Kinship Network**:
-  - Father of the famous Companion [[Zayd b. Khārijah]] ﵁ (*al-Iṣābah*, 2:190).
-  - Father of [[Ḥabībah bint Khārijah]] ﵂, who was married to **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*al-Iṣābah*, 2:190; 8:80). When Abū Bakr was on his deathbed in 13 AH, he famously said: *"The child carried in the womb of the daughter of Khārijah, I perceive that she is a girl"*—and she gave birth to his posthumous daughter, Umm Kulthūm bint Abī Bakr (*al-Iṣābah*, 8:80; *Subul al-Hudā*, 3:266). Following Abū Bakr's passing, Isāf b. ʿUtbah b. ʿAmr married Ḥabībah (*al-Iṣābah*, 8:80).
+*Anṣārī of Badr, brother in Islam to Abū Bakr, killed at Uḥud*
 
-## 2. Early Conversion and the Pledge of al-ʿAqabah
-Khārijah b. Zayd was among the earliest leaders of the Khazraj to accept Islam in Madīnah. He participated in the Second Pledge of al-ʿAqabah (**[[Bayʿat al-ʿAqabah al-Thāniyah]]**) alongside seventy-three men and two women of the Anṣār, pledging life and wealth to protect the Messenger of Allāh [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ (*Subul al-Hudā*, 3:215; *al-Iṣābah*, 2:190).
+Khārijah b. Zayd ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of the Banū al-Ḥārith b. [[al-Khazraj]].[^s3.266] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and was killed on the day of [[Ghazwat Uḥud|Uḥud]].[^i2.190] [[Abū Bakr al-Ṣiddīq]] ﵁ married his daughter.[^i2.190]
 
-## 3. Fraternal Brotherhood (*al-Muʾākhāh*) with Abū Bakr
-Upon the **[[al-Hijrah ilā al-Madīnah|Hijrah]]** to Madīnah, the Prophet ﷺ enacted the sacred fraternal covenant (**[[al-Muʾākhāh]]**) between the Emigrants and the Anṣār, formally pairing Khārijah b. Zayd in brotherhood with **[[Abū Bakr al-Ṣiddīq]]** ﵁ (*Subul al-Hudā*, 3:360, 363; *al-Iṣābah*, 2:190).
+## Lineage and family
 
-Abū Bakr took up residence in Khārijah's home in the suburban district of **al-Sunḥ** in the upper elevations of Madīnah (*Subul al-Hudā*, 3:266). This profound fraternal alliance was further cemented by Abū Bakr's marriage to Khārijah's daughter, Ḥabībah (*al-Iṣābah*, 2:190).
+He was Khārijah b. Zayd b. Abī Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj b. al-Ḥārith al-Khazrajī.[^s3.215]
 
-## 4. Battle of Badr (2 AH)
-Khārijah b. Zayd participated in **[[Ghazwat Badr al-Kubrā]]** in Ramaḍān 2 AH, fighting valiantly in the ranks of the Anṣār against the polytheists of Quraysh (*Subul al-Hudā*, 4:98). His name is permanently enshrined in the canonical register of the 313 Badri champions documented by Mūsā b. ʿUqbah, Ibn Isḥāq, and Imām al-Ṣāliḥī (*Subul al-Hudā*, 4:98; *al-Iṣābah*, 2:190).
+His son [[Zayd b. Khārijah]] ﵁ is the one who spoke after death.[^i2.190] Another son, Saʿd b. Khārijah, was also killed on the day of Uḥud.[^i3.44]
 
-## 5. Heroic Stand and Martyrdom at Uḥud (3 AH)
-In Shawwāl 3 AH, Khārijah stood in the frontline at **[[Ghazwat Uḥud]]** (*Subul al-Hudā*, 4:207). When the Muslim lines fell into disarray following the cavalry encirclement, Khārijah b. Zayd, [[ʿAbbās b. ʿUbādah]] al-Anṣārī, and Aws b. Arqam raised their voices, exhorting the Muslims to rally (*Subul al-Hudā*, 4:207).
+His daughter Ḥabībah ﵂ became the wife of Abū Bakr; her name is also given as Ḥabībah bint Zayd b. Khārijah. Her mother was Huzaylah bint ʿUtbah b. ʿAmr b. Khadīj b. ʿĀmir b. Jusham. Ḥabībah accepted Islam and gave the pledge.[^i8.80] She was Abū Bakr's second wife in Islam.[^s11.251]
+## Al-ʿAqabah and the Hijrah
 
-ʿAbbās b. ʿUbādah removed his helmet and iron cuirass, offering them to Khārijah: *"Will you take this armour?"* Khārijah refused steadfastly: *"No, I desire the very martyrdom that you desire!"* (*Subul al-Hudā*, 4:207). ʿAbbās said: *"What excuse will we have before our Lord if the Messenger of Allāh ﷺ is harmed while a single eye among us blinks?"* Khārijah replied (*Subul al-Hudā*, 4:207):
-> «لَا عُذْرَ لَنَا عِنْدَ رَبِّنَا وَلَا حُجَّةَ!»
-> *"We have no excuse before our Lord, nor any plea!"*
+Khārijah was among those who gave the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]], on the night whose known number is seventy-three men and two women.[^s3.213][^s3.215]
 
-Both men threw themselves into the advancing polytheist ranks. Khārijah fought tenaciously, receiving more than ten severe spear and arrow wounds until he collapsed (*Subul al-Hudā*, 4:207). Ṣafwān b. Umayyah (who subsequently embraced Islam) struck the final blow (*Subul al-Hudā*, 4:207).
+After the [[al-Hijrah ilā al-Madīnah|Hijrah]], Abū Bakr lodged at al-Sunḥ with Khubayb b. Isāf of Banū al-Ḥārith; it is also said that he lodged with Khārijah.[^s3.266] In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Companions, he paired Abū Bakr with Khārijah.[^s3.363][^s3.365]
 
-### The Dying Testimony to Mālik b. al-Dukhshum
-As Khārijah lay mortally wounded upon the battlefield with thirteen deep wounds, Mālik b. al-Dukhshum passed by him and cried out in distress: *"Do you not know that Muḥammad has been killed?"* (*Subul al-Hudā*, 4:207).
+## Badr
 
-Khārijah looked up and uttered the immortal words of faith (*Subul al-Hudā*, 4:207):
-> «إِنْ كَانَ رَسُولُ اللَّهِ ﷺ قَدْ قُتِلَ فَإِنَّ اللَّهَ حَيٌّ لَا يَمُوتُ! فَقَدْ بَلَّغَ رَسُولُ اللَّهِ ﷺ رِسَالَةَ رَبِّهِ، فَقَاتِلْ عَنْ دِينِكَ!»
-> *"Even if the Messenger of Allāh ﷺ has been killed, Allāh is Living and never dies! Verily, the Messenger of Allāh ﷺ has conveyed the message of his Lord—so fight on for your religion!"*
+Khārijah was present at Badr.[^i2.190][^s4.98] In one transmission of [[Mūsā b. ʿUqbah]]'s account the name appears as Ḥārithah b. Zayd, while another transmission of it has Khārijah.[^s4.97]
 
-Following the cessation of battle, the Prophet ﷺ ordered the martyrs buried where they fell on the field of Uḥud (*Subul al-Hudā*, 4:225–226). Khārijah b. Zayd was buried alongside his kinsman and fellow chieftain **[[Saʿd b. al-Rabīʿ]]** ﵁ in a single grave, wrapped in their blood-soaked garments (*Subul al-Hudā*, 4:225–226).
+## Death at Uḥud
 
----
+At Uḥud, Khārijah, ʿAbbās b. ʿUbādah and Aws b. Arqam were raising their voices. ʿAbbās took off his helmet and coat of mail and offered them to Khārijah, who replied, "No; I want what you want," and they all plunged into the enemy. ʿAbbās was saying, "What excuse have we before our Lord if the Messenger of Allāh ﷺ is struck while an eye of ours still blinks?" and Khārijah answered, "We have no excuse before our Lord, and no plea." Spears took Khārijah and he received some ten and more wounds, and [[Ṣafwān b. Umayyah]], who later accepted Islam, finished him off.[^s4.207]
+
+[[Mālik b. al-Dukhshum]] passed by Khārijah as he sat with his entrails out, with thirteen wounds, every one of them mortal, and asked, "Do you not know that Muḥammad has been killed?" Khārijah said, "If the Messenger of Allāh ﷺ has been killed, then Allāh is Living and does not die. The Messenger of Allāh ﷺ has conveyed the message of his Lord, so fight for your religion!"[^s4.207]
+
+## His household after him
+
+In the account of the Prophet's ﷺ death narrated by ʿUrwah from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, Abū Bakr, after what he saw of the Prophet ﷺ, asked his leave to go to the house of Khārijah, and he gave it. Abū Bakr died while Ḥabībah was pregnant. He had said of the child in the womb of "the daughter of Khārijah" that he thought it could only be a girl, and so it was: she bore Umm Kulthūm. After Abū Bakr, Isāf b. ʿUtbah b. ʿAmr married Ḥabībah.[^i8.80]
 
 ## References
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993, vol. 3, pp. 215, 266, 360, 363; vol. 4, pp. 98, 207, 225–226.
-2. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995, vol. 2, p. 190 (entry 2140); vol. 8, p. 80 (entry 11029).
+
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+
+[^i2.190]: *al-Iṣābah*, no. 2140 (2:190); for Badr, from Mūsā b. ʿUqbah (from Ibn Shihāb), Ibn Isḥāq and others.
+[^i3.44]: *al-Iṣābah*, no. 3150 (3:44).
+[^i8.80]: *al-Iṣābah*, no. 11029 (8:80); Ḥabībah's mother, her pledge and her later marriage from Ibn Saʿd.
+[^s3.213]: *Subul al-Hudā*, 3:213.
+[^s3.215]: *Subul al-Hudā*, 3:215.
+[^s3.266]: *Subul al-Hudā*, 3:266.
+[^s3.363]: *Subul al-Hudā*, 3:363, from Ibn ʿAbbās.
+[^s3.365]: *Subul al-Hudā*, 3:365, from Abū Umāmah.
+[^s4.97]: *Subul al-Hudā*, 4:97.
+[^s4.98]: *Subul al-Hudā*, 4:98.
+[^s4.207]: *Subul al-Hudā*, 4:207.
+[^s11.251]: *Subul al-Hudā*, 11:251.
