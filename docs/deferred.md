@@ -463,6 +463,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · rewrite · I3.88.02 — the feminine pronoun in «أخرجها البخاري ومسلم» is unresolved; reading taken: the Ṣaḥīḥayn clause is left out of the note
 - 2026-12-15 · rewrite · I3.87.10–11 — where ʿUrwah and Ibn Isḥāq's report ends is unclear; reading taken: only the Badr share is attributed to them
 - 2026-12-24 · ledger · K3862.03 — the sentence is printed ending at «لكان», and «أحدا» is unvowelled; reading taken: "if anyone were to collapse …, it would be so", as K3867.02 reads "anyone"
+- 2026-12-24 · ledger · S11.317.03 — «وذكره البخاري في مشهدها» is obscurely printed; reading taken: "al-Bukhārī mentioned him in (the matter of) its witnessing", no more
+- 2026-12-24 · ledger · S11.317.05 — «أروى بنت أويس» (*Subul*, *Ṣaḥīḥ Muslim* no. 1610) against «بنت أنيس» (*al-Iṣābah* 3:87); reading taken: each as printed, the note to follow the Ṣaḥīḥ
+- 2026-12-24 · ledger · M1610.04 — the print has «سعد بن يزيد» in a report that is of Saʿīd; reading taken: rendered Saʿīd, print noted
 
 ## Abū ʿUbaydah b. al-Jarrāḥ
 
