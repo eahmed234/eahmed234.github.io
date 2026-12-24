@@ -2542,3 +2542,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S10.216.01 / S10.220.01 / S11.84.02 — the son killed by the lion is printed as ʿUtbah, Lahab and ʿUtaybah; reading taken: all reported, with al-Ṣāliḥī's verdict for ʿUtaybah
 - 2026-12-24 · rewrite · S4.67.14 — «ثلاثا» with no unit; reading taken: "three (the unit is not stated)"
 - 2026-12-24 · verify · S4.67.14 — same «ثلاثا»; reading taken now (replacing the line above): "for three days or nights", without narrating what the page omits
+
+## Hāshim b. ʿAbd Manāf
+- 2026-12-24 · ledger · S1.262.01 — three lineages of Salmā's father (Muṣʿab, al-Zuhrī, Ibn Isḥāq); reading taken: all three, as printed
+- 2026-12-24 · ledger · S1.269.09 — whether al-Balādhurī's «والأول أثبت» is all that is his; reading taken: only that verdict is attributed to him
+- 2026-12-24 · ledger · S1.271.02 — whether «وأمهم عاتكة» includes Hāshim; reading taken: "their mother", of the siblings listed
+- 2026-12-24 · ledger · S1.271.12 — which age «وهذا أثبت» prefers; reading taken: twenty-five, the figure it follows
+- 2026-12-24 · ledger · S1.271.13 — where al-Balādhurī's words end; reading taken: the order of the brothers' deaths is his
+- 2026-12-24 · rewrite · S1.270.18 — whose description «صفته» Qayṣar had found in the Injīl; reading taken: "a description", no one named
