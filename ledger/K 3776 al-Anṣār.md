@@ -99,3 +99,33 @@ On the day of Ḥunayn, when the Messenger ﷺ was giving men of Quraysh a hundr
 ### M1061.03 · matn · plain
 > إنكم ستلقون بعدي أثرة. فاصبروا حتى تلقوني على الحوض
 "After me you will find others preferred over you; be patient until you meet me at the Ḥawḍ."
+
+### M2508.01 · matn · plain
+> أن النبي صلى الله عليه وآله وسلم رأى صبيانا ونساء مقبلين من عرس
+Anas: the Prophet ﷺ saw children and women coming from a wedding.
+
+### M2508.02 · matn · plain
+> اللهم! أنتم من أحب الناس إلي. اللهم! أنتم من أحب الناس إلي" يعني الأنصار
+"O Allāh, you are among the dearest of people to me", twice, meaning the Anṣār.
+
+## From *Subul al-Hudā* (added at verification)
+
+### S3.283.01 · matn · via
+> وكان أولاد حمير بن سبأ وأولاد كهلان بن سبأ سادة اليمن في ذلك الزمان وكان كبيرهم عمرو مزيقياء بن عامر ماء السماء
+From al-Zubayr b. Bakkār's narration: the children of Ḥimyar b. Sabaʾ and of Kahlān b. Sabaʾ were the lords of Yemen at that time, and their elder was ʿAmr Muzayqiyāʾ b. ʿĀmir Māʾ al-Samāʾ.
+
+### S3.283.02 · matn · via
+> ثعلبة أبو الأوس والخزرج
+(Among ʿAmr's sons:) Thaʿlabah, the father of al-Aws and al-Khazraj.
+
+### S4.256.02 · matn · via
+> قتل منهم يوم أحد سبعون
+Anas, by way of Qatādah: seventy of them (the Anṣār) were killed on the day of Uḥud.
+
+### S4.256.03 · matn · via
+> أصيب يوم أحد من الأنصار أربعة وستون ومن المهاجرين ستة
+Ubayy b. Kaʿb: sixty-four of the Anṣār were struck down at Uḥud, and six of the Muhājirūn.
+
+### S4.256.04 · matn · via
+> ومن الأنصار خمسة وثمانون
+(In the names to be listed in *al-ʿUyūn*) eighty-five were of the Anṣār.

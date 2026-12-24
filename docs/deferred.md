@@ -3108,3 +3108,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S1.325.04 — the page has ʿAbd al-Muṭṭalib stay with a rabbi («حبر») and then be addressed by «رجل من أهل الزبور» without saying they are one man; reading taken: "a man of the people of the scripture examined him"
 - 2026-12-24 · verify · S4.29.05 — «فما شهدها زهري إلا رجلين» is unqualified, though Zuhrīs fought at Badr as Muslims; reading taken: "Of the Zuhrites who had set out with Quraysh, only two were present at Badr"
 - 2026-12-24 · verify · I3.265.08–I3.266.02 — Shuraḥbīl's alliance with Banū Zuhrah after Sufyān's death may belong to the «ويقال» report; *Subul* 11:385 calls Shuraḥbīl's father an ally of the clan; reading taken: "In one account" he became their ally
+
+## al-Anṣār
+- 2026-12-24 · verify · I1.131.01 — the page is the editors' introductory study, not Ibn Ḥajar's text (the other I1.131 entries are too); reading taken: kept, cited as "editors' introduction, taḥqīq"
+- 2026-12-24 · verify · S3.194/3:197/3:201 — *Subul* titles the meeting of the six the first pledge, that of the twelve the second and that of the seventy the third; reading taken: the note keeps the vault's names (first = twelve, second = seventy)
