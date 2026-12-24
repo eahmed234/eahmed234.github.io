@@ -2778,3 +2778,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · I4.382.02 — whose «له» is in al-Bazzār's «لا أعلم له غيره», and which ḥadīth it is; reading taken: "I know of no other of his", no one named
 - 2026-12-24 · ledger · I4.382.07 — whether the words on Ibrāhīm's death belong to al-Tirmidhī's report from ʿĀʾishah; reading taken: stated without a source
+- 2026-12-24 · rewrite · S3.336.14 — the print does not say who held the palm branch or spoke the threat; reading taken: sharp words passed between them, with a threat, no speaker named

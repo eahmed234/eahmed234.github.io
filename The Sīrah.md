@@ -225,7 +225,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Sumayyah bint Khayyāṭ]] ﵂ — *Umm ʿAmmār, the First Martyr of Islam*
 - [[Khabbāb b. al-Aratt]] ﵁ — *Among the First to Openly Profess Islam, Tortured on Burning Coals*
 - [[ʿĀmir b. Fuhayrah]] ﵁ — *Mawlā of Abū Bakr, Martyred at Biʾr Maʿūnah*
-- [[ʿUthmān b. Maẓʿūn]] ﵁ — *Thirteenth Convert, First Muhājir to Die in Madīnah*
+- [[ʿUthmān b. Maẓʿūn]] ﵁ — *Early Convert, First Muhājir to Die in Madīnah*
 - [[ʿAbdullāh b. Jaḥsh]] ﵁ — *al-Mujaddaʿ fī Allāh, First Commander in Islam, Martyred at Uḥud*
 - [[Abū Fukayhah]] ﵁ — *Slave of Ṣafwān b. Umayyah, Tortured on the Burning Stones*
 - [[Zunnīrah al-Rūmiyyah]] ﵂ — *Blinded Under Torture, Her Sight Miraculously Restored*
