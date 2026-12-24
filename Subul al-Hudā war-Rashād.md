@@ -33,7 +33,7 @@ Its full title adds that it also mentions the Prophet's ﷺ virtues, the signs o
 
 The author wrote that he included no fabricated ḥadīth. He closed each chapter by clearing up its difficulties, explaining unfamiliar words, fixing the vowelling of difficult ones, and reconciling ḥadīths that might be thought to contradict one another. Where the narrators of a ḥadīth, or two or more of its compilers, agreed, he combined their wordings.[^s1.3]
 
-He used short names for the authorities he quoted most, and listed them in his introduction. "The two Shaykhs" are [[al-Bukhārī]] and [[Muslim]], "al-Ḥāfiẓ" is [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], and "al-Shaykh" or "our shaykh" is Jalāl al-Dīn al-Suyūṭī.[^s1.4]
+He used short names for many authorities and books, and listed them in his introduction. "The two Shaykhs" are [[al-Bukhārī]] and [[Muslim]], "al-Ḥāfiẓ" is [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], and "al-Shaykh" or "our shaykh" is Jalāl al-Dīn al-Suyūṭī.[^s1.4]
 
 ## Contents
 

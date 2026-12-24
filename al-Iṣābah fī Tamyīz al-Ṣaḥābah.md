@@ -28,9 +28,9 @@ edition: "Dār al-Kutub al-ʿIlmiyyah (Beirut, 1415 AH / 1995 CE), edited by ʿ�
 
 ## Why it was written
 
-Ibn Ḥajar counted telling the Companions apart from those who came after them among the greatest branches of the knowledge of ḥadīth.[^i1.153] The first he knew to have written a book on it was [[al-Bukhārī]].[^i1.153] Ibn ʿAbd al-Barr called his own book *al-Istīʿāb* because he thought it took in all that was in the books before him, yet he missed a great deal. Ibn al-Athīr's *Usd al-Ghābah* gathered many of the earlier works, but it followed them in mixing in people who were not Companions, and it left many of their errors unremarked.[^i1.154]
+Ibn Ḥajar counted telling the Companions apart from those who came after them among the greatest branches of the knowledge of ḥadīth.[^i1.153] The first he knew to have written a book on it was [[al-Bukhārī]].[^i1.153] Ibn ʿAbd al-Barr called his own book *al-Istīʿāb* because he thought it took in all that was in the books before him, yet he missed a great deal. Ibn al-Athīr's *Usd al-Ghābah* gathered many of the earlier works, but it followed them in mixing in people who were not Companions, and it left many of their errors unremarked. Al-Dhahabī then listed the names in it with additions, without coming near to a full count.[^i1.154]
 
-Searching further, Ibn Ḥajar found many names that were in none of these. Even so, he wrote, all of them together did not reach a tenth of the Companions, going by the saying of Abū Zurʿah al-Rāzī that more than a hundred thousand men and women had seen the Prophet ﷺ and heard from him by the time he died.[^i1.154] Their names are hidden because most of them were Bedouin, and most attended the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^i1.155]
+Searching further, Ibn Ḥajar found many names that were missing from both of these last two, though they met their terms. Even so, he wrote, all of them together did not reach a tenth of the Companions, going by the saying of Abū Zurʿah al-Rāzī that more than a hundred thousand men and women had seen the Prophet ﷺ and heard from him by the time he died.[^i1.154] Their names are hidden because most of them were Bedouin, and most attended the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^i1.155]
 
 ## Who counts as a Companion
 
@@ -42,7 +42,7 @@ The book is arranged by letter, and each letter is divided into four sections.[^
 
 The first is for those whose companionship is reported, by themselves or by others, whether the chain is sound, good or weak, or who are mentioned in a way that shows it. Ibn Ḥajar marks the difference in each entry, so a place in this section does not by itself mean that the report is sound. The second is for children born to Companions in the Prophet's ﷺ lifetime who had not reached the age of discernment when he died. They are added because it is most likely that he saw them.[^i1.155]
 
-The third is for those who lived in both the Jāhiliyyah and Islam and of whom no report says that they met the Prophet ﷺ or saw him, whether or not they accepted Islam in his lifetime. By agreement of the scholars of ḥadīth they are not Companions.[^i1.156] The fourth is for those whom earlier books listed by mistake, with the mistake explained, and only where it is clear. Ibn Ḥajar knew of no one who had done this before him.[^i1.156][^i1.157]
+The third is for those who lived in both the Jāhiliyyah and Islam and of whom no report says that they met the Prophet ﷺ or saw him, whether or not they accepted Islam in his lifetime. By agreement of the scholars of ḥadīth they are not Companions.[^i1.156] The fourth is for those whom earlier books listed by mistake, with the mistake explained, and only where it is clear or most probable. Ibn Ḥajar knew of no one who had done this before him.[^i1.156][^i1.157]
 
 ## Its unfinished state
 

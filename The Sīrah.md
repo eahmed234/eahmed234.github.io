@@ -208,7 +208,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Umm Kulthūm bint Rasūlillāh]] ﵂ — daughter of the Prophet ﷺ who married ʿUthmān ﵁ after her sister Ruqayyah died[^i8.460]
 - [[Fāṭimah al-Zahrāʾ]] ﵂ — daughter of the Prophet ﷺ, through whom alone his line of descendants continued[^i8.263]
 - [[Ibrāhīm b. Rasūlillāh]] — son of the Prophet ﷺ by Māriyah, born in the year 8, who died in infancy[^s11.21][^s11.22]
-- [[Māriyah al-Qibṭiyyah]] ﵂ — the Copt sent to the Prophet ﷺ by al-Muqawqis, mother of his son Ibrāhīm[^i8.310]
+- [[Māriyah al-Qibṭiyyah]] ﵂ — the Copt sent to the Prophet ﷺ by al-Muqawqis, mother of his son Ibrāhīm[^i8.310][^s11.21]
 - [[al-Ḥasan b. ʿAlī]] ﵄ — grandson of the Prophet ﷺ[^i2.60] who gave up the caliphate and made peace[^s11.67]
 - [[al-Ḥusayn b. ʿAlī]] ﵄ — grandson of the Prophet ﷺ, killed at Karbalāʾ in 61 AH[^i2.67][^s11.71]
 - [[Umm Kulthūm bint ʿAlī]] ﵂ — granddaughter of the Prophet ﷺ who married ʿUmar b. al-Khaṭṭāb ﵁[^i8.464]
