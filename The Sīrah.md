@@ -150,7 +150,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 **[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]]** §1 for the full table with citations.
 - [[Hāshim b. ʿAbd Manāf]] — *ʿAmr al-ʿAlā; crumbled bread for a starving Makkah*
 - [[ʿAbd Manāf b. Quṣayy]] — *Qamar al-Baṭḥāʾ, "the Moon of the Valley"*
-- [[Quṣayy b. Kilāb]] — *Mujammiʿ; united Quraysh and seized custody of the Kaʿbah*
+- [[Quṣayy b. Kilāb]] — *Mujammiʿ; gathered Quraysh to Makkah and took charge of the Kaʿbah*
 - [[Kilāb b. Murrah]] — *Ḥakīm b. Murrah; the Prophet's ﷺ ancestor twice over*
 - [[Murrah b. Kaʿb]] — *Common ancestor of the Prophet ﷺ, Abū Bakr ﵁, and Ṭalḥah ﵁*
 - [[Kaʿb b. Luʾayy]] — *Foretold "a noble prophet," 560 years before the mission*
