@@ -2,7 +2,7 @@
 
 - pages read: K 398, 504, 505, 1189, 1190, 1585, 1597, 1600, 1605, 1610, 1611, 1791, 3425, 3570, 4188, 4255, 4289 (K 1:88–5:149); M 1230, 1268, 1270, 1329, 1333, 1394, 1397; coverage pass: K 399, 520, 1582, 1622, 1834, 3830, 3856, 3886, 4287; M 2797
 - taḥqīq: the editors' notes of M 1329, 1333, 1394 (glosses and a khilāf that bear on the mosque or the House)
-- feeds: al-Masjid al-Ḥarām
+- feeds: al-Masjid al-Ḥarām, Bayt al-Maqdis
 - skipped: isnāds; repeated wordings within a number that add nothing
 - unsettled: M1333.04 («زيد بن معاوية» as printed)
 
