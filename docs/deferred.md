@@ -390,6 +390,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.264.07 (11:264) — «خرجنا إلى مكة» and the city of «أسواقها» are unclear; reading taken: as printed, no city named
 - 2026-12-24 · ledger · S11.268.02 (11:268) — the words to ʿUmar and the report of the angels run together with no occasion; reading taken: as printed, no occasion given
 - 2026-12-24 · ledger · S11.270.02 (11:270) — the list of agreements runs into the headings of later sections; reading taken: the list ends at al-Tawbah 84
+- 2026-12-24 · ledger · B10.196.03 (10:196) — «سبع» wives, but the list that follows names Umm Kulthūm bint Jarwal twice (as Mulaykah and as «أم كلثوم أخرى»); reading taken: the count stated as Ibn Kathīr's, no list reconciled
 - 2026-12-24 · ledger · S11.272.07–S11.273.01 (11:272–273) — the text of the endowment document is garbled in places; reading taken: only its plain terms
 - 2026-12-24 · ledger · S11.274.03 (11:274) — «وروى عنه عنها»; reading taken: reported from ʿĀʾishah
 - 2026-12-24 · ledger · S11.275.11–13 (11:275) — stabbed with four nights left of Dhū al-Ḥijjah, yet "died with four left" is also reported as *qīla*; reading taken: both as printed
