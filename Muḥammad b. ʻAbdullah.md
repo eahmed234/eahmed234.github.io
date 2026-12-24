@@ -16,7 +16,7 @@ father: "[[ʿAbdullāh b. ʿAbd al-Muṭṭalib]]"
 mother: "[[Āminah bint Wahb]]"
 primary_source: "[[Subul al-Hudā war-Rashād]]"
 lineage: "Muḥammad b. ʿAbdullāh b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf b. Quṣayy b. Kilāb"
-birth: "A Monday, in Rabīʿ al-Awwal according to the majority, in the Year of the Elephant"
+birth: "A Monday, in Rabīʿ al-Awwal according to the majority; on the sound view, in the Year of the Elephant"
 death: "A Monday in Rabīʿ al-Awwal, aged sixty-three"
 death_place: "The house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ in Madīnah"
 burial: "Beneath the place where he died"
@@ -39,7 +39,7 @@ He was born in Makkah on a Monday, in Rabīʿ al-Awwal according to the majority
 
 His mother nursed him for seven days. Thuwaybah, a freedwoman of [[Abū Lahab]], then nursed him for some days until [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] arrived; Thuwaybah had nursed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] before him.[^s1.375] While he was a small child in Ḥalīmah's care among [[Banū Saʿd]], Jibrīl ﵊ opened his chest, removed a clot that he called Shayṭān's portion, and washed the heart ([[Shaqq al-Ṣadr]]). Ḥalīmah then took him back to his mother.[^s1.388][^musl161][^s1.390]
 
-Āminah had taken him to visit his maternal relatives of Banū ʿAdī b. al-Najjār, and she died while returning with him to Makkah. He was then six years old, and she died at al-Abwāʾ, between Makkah and Madīnah; other ages and another place are also reported.[^s2.120] His grandfather ʿAbd al-Muṭṭalib took him into his care and felt for him a tenderness he had not felt for his own children.[^s2.129] When ʿAbd al-Muṭṭalib died, the boy, then eight, wept behind his bier. ʿAbd al-Muṭṭalib had entrusted him to [[Abū Ṭālib]], full brother of ʿAbdullāh, who loved him as he did not love his own children.[^s2.135]
+Āminah had taken him to visit his maternal relatives of Banū ʿAdī b. al-Najjār, and she died while returning with him to Makkah. She died at al-Abwāʾ, between Makkah and Madīnah; a report that she died in Makkah is rejected as an error. Ibn Isḥāq and Ibn Saʿd put his age then at six, and other ages, from four to twelve, are also reported.[^s2.120] His grandfather ʿAbd al-Muṭṭalib took him into his care and felt for him a tenderness he had not felt for his own children.[^s2.129] When ʿAbd al-Muṭṭalib died, the boy wept behind his bier; he was then eight, though other ages are also reported. ʿAbd al-Muṭṭalib had entrusted him to [[Abū Ṭālib]], full brother of ʿAbdullāh, who loved him as he did not love his own children.[^s2.135]
 
 ## Before the mission
 
@@ -61,11 +61,11 @@ Before the emigration he was carried by night from [[al-Masjid al-Ḥarām]] to 
 
 ## The Hijrah
 
-He told [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ of his departure and ordered him to stay behind until he had returned the deposits people had left with the Prophet ﷺ.[^s3.239] He went from his house to that of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and stayed until night, and the two then went out to the cave of Thawr.[^s3.238] The [[al-Hijrah ilā al-Madīnah|Hijrah]] was in Rabīʿ al-Awwal of the thirteenth year of prophethood. He is said to have left Makkah on a Thursday and, after three nights, the cave on the night of Monday.[^s3.253] He alighted among Banū ʿAmr b. ʿAwf on a Monday in Rabīʿ al-Awwal, stayed ten-odd nights and founded the mosque that was founded on God-fearing. He then rode on, the people walking with him, until his mount knelt at the site of his mosque in Madīnah.[^bukh3906]
+He told [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ of his departure and ordered him to stay behind until he had returned the deposits people had left with the Prophet ﷺ.[^s3.239] He went from his house to that of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and stayed until night, and the two then went out to the cave of Thawr.[^s3.238] The [[al-Hijrah ilā al-Madīnah|Hijrah]] was in Rabīʿ al-Awwal of the thirteenth year of prophethood. The reports that he left Makkah on a Monday are widespread, but it is also said that he left on a Thursday. One reconciliation is that he left Makkah on the Thursday and, after three nights, left the cave on the night of Monday.[^s3.253] He alighted among Banū ʿAmr b. ʿAwf on a Monday in Rabīʿ al-Awwal, stayed ten-odd nights and founded the mosque that was founded on God-fearing. He then rode on, the people walking with him, until his mount knelt at the site of his mosque in Madīnah.[^bukh3906]
 
 ## Madīnah
 
-His mosque was built on a ground for drying dates that belonged to two orphans, and he worked on the building with his own hands; two houses were built for two of his wives ([[Bināʾ al-Masjid al-Nabawī]]).[^s3.335][^s3.336][^s3.338] He paired the [[al-Muhājirūn|Muhājirūn]] and the Anṣār as brothers ([[al-Muʾākhāh]]),[^s3.363] and wrote a document between them in which he also made a covenant with the Jews ([[Dustūr al-Madīnah]]).[^s3.382] While he was leading the Ẓuhr prayer in a mosque among [[Banū Salimah]], the qiblah was turned from Bayt al-Maqdis to the Kaʿbah ([[Taḥwīl al-Qiblah]]).[^s3.370]
+His mosque was built on a ground for drying dates that belonged to two orphans, and he worked on the building with his own hands; two houses were built for two of his wives ([[Bināʾ al-Masjid al-Nabawī]]).[^s3.335][^s3.336][^s3.338] He paired the [[al-Muhājirūn|Muhājirūn]] and the Anṣār as brothers ([[al-Muʾākhāh]]),[^s3.363] and wrote a document between them in which he also made a covenant with the Jews ([[Dustūr al-Madīnah]]).[^s3.382] The qiblah was turned from Bayt al-Maqdis to the Kaʿbah ([[Taḥwīl al-Qiblah]]). Most hold that this happened while he was leading the Ẓuhr prayer, in a mosque among [[Banū Salimah]]; a report from al-Barāʾ in the *Ṣaḥīḥ* names the ʿAṣr prayer, and the two are reconciled by taking Ẓuhr as the first such prayer among Banū Salimah and ʿAṣr as the first in his own mosque.[^s3.370][^s3.373]
 
 ## Campaigns
 
@@ -77,13 +77,13 @@ The first campaign he fought in person was [[Ghazwat al-Abwāʾ]], in Ṣafar of
 
 ### Uḥud and al-Khandaq
 
-[[Ghazwat Uḥud|Uḥud]] was fought in Shawwāl of the year 3.[^s4.242] Only twelve men remained with him, and seventy of the Muslims were struck down.[^bukh3039] The next day he led those who had fought there in pursuit of Quraysh to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]].[^s4.308] The Muslims later suffered the losses of [[Sariyyat al-Rajīʿ|al-Rajīʿ]] and [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^s6.39][^s6.57] [[Banū al-Naḍīr]] were besieged and left Madīnah ([[Ghazwat Banī al-Naḍīr]]).[^s4.323][^s4.324]
+[[Ghazwat Uḥud|Uḥud]] was fought in Shawwāl of the year 3.[^s4.242] Only twelve men remained with the Prophet ﷺ, and seventy of the Muslims were struck down.[^bukh3039] The next day he led those who had fought there in pursuit of Quraysh to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]].[^s4.308] The Muslims later suffered the losses of [[Sariyyat al-Rajīʿ|al-Rajīʿ]] and [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^s6.39][^s6.57] [[Banū al-Naḍīr]] were besieged and left Madīnah ([[Ghazwat Banī al-Naḍīr]]).[^s4.323][^s4.324]
 
 In the expedition of [[Ghazwat al-Khandaq|al-Khandaq]], also called that of the Confederates, Quraysh, [[Banū Sulaym|Sulaym]], Asad and [[Ghaṭafān]] came to the Trench ten thousand strong.[^s4.363][^s4.364] When the Confederates had been driven away, he said, "Now we campaign against them and they do not campaign against us."[^bukh4110] He marched against Banū al-Muṣṭaliq in Shaʿbān of 5 or 6 ([[Ghazwat Banī al-Muṣṭaliq]]).[^s4.344][^s4.355]
 
 ### From al-Ḥudaybiyah to Muʾtah
 
-In Dhū al-Qaʿdah of the year 6, according to the majority, he set out for *ʿumrah*, not to fight. At [[al-Ḥudaybiyah]], when word came that his envoy [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ had been killed, the Companions gave him the pledge beneath the tree ([[Bayʿat al-Riḍwān]]).[^s5.46][^s5.48][^s5.70] A settlement with Quraysh followed ([[Ṣulḥ al-Ḥudaybiyah]]). When they objected to the wording of the document, he erased it with his own hand and said, "Write: Muḥammad b. ʿAbdullāh."[^s5.54]
+In Dhū al-Qaʿdah of the year 6, according to the majority, he set out for *ʿumrah*, not to fight. At [[al-Ḥudaybiyah]], when word came that his envoy [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ had been killed, the Companions gave him the pledge beneath the tree ([[Bayʿat al-Riḍwān]]).[^s5.46][^s5.48][^s5.70] A settlement with Quraysh followed ([[Ṣulḥ al-Ḥudaybiyah]]). When they objected to his being named the Messenger of Allāh in the document, he erased the words with his own hand and said, "Write: Muḥammad b. ʿAbdullāh."[^s5.54]
 
 He then sent letters calling kings to Islam ([[Kutub al-Nabī ﷺ ilā al-Mulūk]]).[^s11.344][^musl1774] Some twenty nights after returning to Madīnah he set out for [[Khaybar]], whose forts fell or were given up on terms ([[Ghazwat Khaybar]]).[^s5.115][^s5.123][^s5.131] In Dhū al-Qaʿdah of the year 7 he made the [[ʿUmrat al-Qaḍāʾ]].[^bukh4251][^s5.189] In Jumādā al-Ūlā of the year 8 he sent an army to al-Balqāʾ, where its three appointed commanders were killed ([[Ghazwat Muʾtah]]).[^s6.144][^bukh4262]
 
@@ -97,13 +97,13 @@ His last expedition was to [[Ghazwat Tabūk|Tabūk]], in intense heat. He set ou
 
 ## Delegations and the Farewell Pilgrimage
 
-The year 9 is called the [[ʿĀm al-Wufūd|Year of Delegations]], when delegations of the Arabs came to him from every direction. Their coming followed the Conquest, [[Tabūk]] and the acceptance of Islam by Thaqīf.[^s6.254] That year he appointed Abū Bakr to lead the pilgrimage and sent ʿAlī after him to announce [[Sūrat al-Tawbah|Sūrat Barāʾah]] ([[Ḥajjat Abī Bakr al-Ṣiddīq]]).[^bukh1622][^bukh369]
+The year 9 is called the [[ʿĀm al-Wufūd|Year of Delegations]], when delegations of the Arabs came to him from every direction. Their coming followed the Conquest, [[Ghazwat Tabūk|Tabūk]] and the acceptance of Islam by Thaqīf.[^s6.254] That year he appointed Abū Bakr to lead the pilgrimage and sent ʿAlī after him to announce [[Sūrat al-Tawbah|Sūrat Barāʾah]] ([[Ḥajjat Abī Bakr al-Ṣiddīq]]).[^bukh1622][^bukh369]
 
 In the year 10 he performed the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], his only ḥajj after the Hijrah, with a great multitude following him.[^musl1218][^musl1211b]
 
 ## Last illness, death and burial
 
-In late Ṣafar of the year 11 he ordered a campaign against the Romans under [[Usāmah b. Zayd]] ﵄.[^s6.248] Most put the length of his last illness at thirteen days.[^s12.244] When he became too ill to lead the prayer he ordered that Abū Bakr lead it.[^s12.244] He died on a Monday in Rabīʿ al-Awwal,[^s12.305] in the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, leaning on her chest,[^bukh3902] at the age of sixty-three.[^musl2349] His body was prepared on the Tuesday, the Muslims prayed over him in successive groups with no imām, and he was buried in the night of Wednesday, beneath the place where he had died ([[Wafāt al-Nabī]]).[^s12.321][^s12.329][^s12.334]
+In late Ṣafar of the year 11 he ordered a campaign against the Romans under [[Usāmah b. Zayd]] ﵄.[^s6.248] Most put the length of his last illness at thirteen days.[^s12.244] When he became too ill to lead the prayer he ordered that Abū Bakr lead it.[^s12.244] He died on a Monday in Rabīʿ al-Awwal,[^s12.305] in the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, his head between her chest and her throat,[^bukh4450] at the age of sixty-three.[^bukh3902][^musl2349] His body was prepared on the Tuesday, the Muslims prayed over him in successive groups with no imām, and he was buried in the night of Wednesday, beneath the place where he had died ([[Wafāt al-Nabī]]).[^s12.321][^s12.329][^s12.334]
 
 ## Wives and children
 
@@ -125,7 +125,7 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 
 **Number of sons.** Besides al-Qāsim and Ibrāhīm, the majority count a third, ʿAbdullāh; this is judged the soundest view.[^s11.16]
 
-**Day and hour of death.** There is no disagreement that he died on a Monday in Rabīʿ al-Awwal. Most put it on the twelfth; Abū Mikhnaf and al-Kalbī put it on the second, which [[al-Suhaylī]] preferred, finding the twelfth irreconcilable with the standing at [[ʿArafāt|ʿArafah]] having been on a Friday in the Farewell Pilgrimage. Ibn ʿUqbah places the death when the sun had passed its zenith, while most are said to place it in the late forenoon.[^s12.305][^s12.306]
+**Day and hour of death.** There is no disagreement that he died on a Monday in Rabīʿ al-Awwal. Most put it on the twelfth; Ibn ʿUqbah, al-Layth and al-Khwārazmī on the first of the month; and Abū Mikhnaf and al-Kalbī on the second, which [[al-Suhaylī]] preferred, finding the twelfth irreconcilable with the standing at [[ʿArafāt|ʿArafah]] having been on a Friday in the Farewell Pilgrimage. [[Ibn Kathīr]] answered that the twelfth can be upheld only if the new moon of Dhū al-Ḥijjah was sighted in Madīnah a night later than in Makkah. Ibn ʿUqbah places the death when the sun had passed its zenith, while most are said to place it in the late forenoon.[^s12.305][^s12.306]
 
 **Campaigns.** al-Khandaq is placed in Shawwāl by [[Ibn Isḥāq]] and in Dhū al-Qaʿdah by [[al-Wāqidī]] and [[Ibn Saʿd]]. The majority date it to the year 5; [[Mūsā b. ʿUqbah]], from al-Zuhrī, and Mālik put it in the year 4.[^s4.396] The year of Khaybar and the manner of its conquest are also disputed.[^s5.115]
 
@@ -154,6 +154,7 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^bukh4251]: *Ṣaḥīḥ al-Bukhārī*, no. 4251.
 [^bukh4262]: *Ṣaḥīḥ al-Bukhārī*, no. 4262.
 [^bukh4287]: *Ṣaḥīḥ al-Bukhārī*, no. 4287.
+[^bukh4450]: *Ṣaḥīḥ al-Bukhārī*, no. 4450.
 [^bukh4924]: *Ṣaḥīḥ al-Bukhārī*, no. 4924.
 [^bukh4971]: *Ṣaḥīḥ al-Bukhārī*, no. 4971.
 [^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
@@ -210,12 +211,13 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^s3.204]: *Subul al-Hudā*, 3:204.
 [^s3.238]: *Subul al-Hudā*, 3:238, from Ibn Saʿd.
 [^s3.239]: *Subul al-Hudā*, 3:239, from Ibn Isḥāq.
-[^s3.253]: *Subul al-Hudā*, 3:253; the reconciliation of the two days is al-Ḥāfiẓ's.
+[^s3.253]: *Subul al-Hudā*, 3:253; the Monday departure from Aḥmad (from Ibn ʿAbbās) and al-Ḥākim, the Thursday from al-Khwārazmī; the reconciliation is al-Ḥāfiẓ's.
 [^s3.335]: *Subul al-Hudā*, 3:335.
 [^s3.336]: *Subul al-Hudā*, 3:336.
 [^s3.338]: *Subul al-Hudā*, 3:338.
 [^s3.363]: *Subul al-Hudā*, 3:363.
 [^s3.370]: *Subul al-Hudā*, 3:370.
+[^s3.373]: *Subul al-Hudā*, 3:373; the reconciliation is al-Ḥāfiẓ's.
 [^s3.382]: *Subul al-Hudā*, 3:382.
 [^s4.14]: *Subul al-Hudā*, 4:14.
 [^s4.15]: *Subul al-Hudā*, 4:15.
@@ -275,4 +277,4 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^s12.329]: *Subul al-Hudā*, 12:329.
 [^s12.334]: *Subul al-Hudā*, 12:334.
 [^i1.475]: *al-Iṣābah*, no. 796 (1:475).
-[^i4.156]: *al-Iṣābah*, 4:156.
+[^i4.156]: *al-Iṣābah*, no. 4852 (4:156).

@@ -1,7 +1,7 @@
 # Ledger — Ṣaḥīḥayn: the Prophet's ﷺ arrival in Madīnah, the end of al-Khandaq, his appearance and character (coverage pass)
 
 - source: *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
-- pages read: K 3548, 3549, 3560, 3906, 4110; M 746, 2328, 2337, 2340 (the reports named, whole)
+- pages read: K 3548, 3549, 3560, 3906, 4110, 4450; M 746, 2328, 2337, 2340 (the reports named, whole)
 - taḥqīq: none entered
 - feeds: Muḥammad b. ʻAbdullah
 - skipped: isnāds; in K 3906 the story of Surāqah (ledgered elsewhere) and the verse; in M 746 what concerns night prayer and witr
@@ -24,6 +24,10 @@ Then he rode his mount and went on, the people walking with him, until it knelt 
 ### K4110.01 · matn · via
 > يقول، حين أجلى الأحزاب عنه: الآن نغزوهم ولا يغزوننا نحن نسير إليهم
 Sulaymān b. Ṣurad heard the Prophet ﷺ say, when the Confederates had been driven away from him: "Now we campaign against them and they do not campaign against us; we march to them."
+
+### K4450.01 · matn · via
+> فمات في اليوم الذي كان يدور علي فيه في بيتي، فقبضه الله وإن رأسه لبين نحري وسحري
+ʿĀʾishah: he died on the day on which it was her turn, in her house; Allāh took him while his head was between her throat and her chest.
 
 ### K3549.01 · matn · via
 > كان رسول الله صلى الله عليه وآله وسلم أحسن الناس وجها وأحسنه خلقا ليس بالطويل البائن ولا بالقصير
