@@ -65,7 +65,7 @@ In a further report, a flood then ran in al-ʿAqīq such as had never been seen 
 
 ## Merits
 
-Saʿīd narrated that the Messenger of Allāh ﷺ said "Ten are in Paradise" and named him among them; al-Tirmidhī graded the report *ḥasan ṣaḥīḥ*.[^s11.239][^s11.240] In another report he narrated the Prophet's ﷺ words on who is in Paradise in the great mosque of al-Kūfah while al-Mughīrah sat there, and when a man adjured him to say who the unnamed "follower of the believers" at the end of his list was, he answered that it was himself.[^s11.240] He also related that the Prophet ﷺ was on [[Ḥirāʾ]] when it moved, and that he struck it with his foot and told it to be still, for none were upon it but a prophet, a *ṣiddīq* or a martyr; with him were Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, al-Zubayr, Saʿd, ʿAbd al-Raḥmān b. ʿAwf and Saʿīd himself.[^s9.506]
+Saʿīd narrated that the Messenger of Allāh ﷺ said "Ten are in Paradise" and named him among them; al-Tirmidhī graded the report *ḥasan ṣaḥīḥ*.[^s11.239][^s11.240] In another report, in the great mosque of al-Kūfah while al-Mughīrah sat there, he narrated the Prophet's ﷺ words on who is in Paradise, and when a man adjured him to say who was meant by the last, unnamed, entry in the list, he answered that it was himself.[^s11.240] He also related that the Prophet ﷺ was on [[Ḥirāʾ]] when it moved, and that he struck it with his foot and told it to be still, for none were upon it but a prophet, a *ṣiddīq* or a martyr; with him were Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, al-Zubayr, Saʿd, ʿAbd al-Raḥmān b. ʿAwf and Saʿīd himself.[^s9.506]
 
 He was among the excellent ones of the Companions.[^i3.87] Saʿīd b. Ḥabīb said that [[Abū Bakr al-Ṣiddīq|Abū Bakr]], ʿUmar, [[ʿUthmān b. ʿAffān|ʿUthmān]], [[ʿAlī b. Abī Ṭālib|ʿAlī]], Saʿd, Saʿīd, Ṭalḥah, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵃ held one station with the Prophet ﷺ: they were in front of him in fighting and behind him in prayer.[^i3.87][^i3.88]
 
@@ -77,7 +77,7 @@ During ʿUmar's caliphate [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] found him one
 
 He fought at al-Yarmūk and took part in the conquest of Damascus.[^i3.87] At al-Yarmūk [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] put him in his place in the centre of the army,[^bidayah9.554] and Abū ʿUbaydah later left him in charge of Damascus when he went to besiege [[Bayt al-Maqdis]].[^bidayah9.655]
 
-In the mosque of al-Kūfah he spoke of what had been done to ʿUthmān,[^bukh3862] saying that if anyone were to collapse because of it, he would be right to do so.[^bukh3867] Also in al-Kūfah, when [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] had appointed [[al-Mughīrah b. Shuʿbah]] over it and preachers spoke ill of ʿAlī, Saʿīd rose in anger, denounced the man who was ordering the cursing of one of the people of Paradise, and testified that the nine were in Paradise, naming himself when asked who the tenth was.[^bidayah11.90][^bidayah11.91]
+In the mosque of al-Kūfah he spoke to his hearers of what they had done to ʿUthmān,[^bukh3862] saying that it would justify a collapse.[^bukh3867] Also in al-Kūfah, when [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] had appointed [[al-Mughīrah b. Shuʿbah]] over it and preachers spoke ill of ʿAlī, Saʿīd rose in anger, denounced the man who was ordering the cursing of one of the people of Paradise, and testified that the nine were in Paradise, naming himself when asked who the tenth was.[^bidayah11.90][^bidayah11.91]
 
 ## Death
 
