@@ -2845,3 +2845,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghaṭafān
 - 2026-12-24 · rewrite · S6.295, S6.375 — the delegations of Banū Thaʿlabah and Banū ʿAbs are not said on the page to be the clans of Ghaṭafān (ʿAbs is also a clan of al-Azd, S5.357.02); reading taken: both delegations left out of the note
 - 2026-12-24 · verify · S6.185.02, S6.185.05 — Abū Qatādah's party is sixteen men counting him in one report and fourteen in another; reading taken: both numbers given, without saying whether the fourteen include him
+
+## Minā
+
+- 2026-12-24 · ledger · M1218.79 — the print has «فصلى به» after «توجهوا إلى منى»; reading taken: "prayed there", that is at Minā
+- 2026-12-24 · ledger · M1305.13 — the narrations differ on who was given the hair of the left side (Umm Sulaym, or Abū Ṭalḥah); reading taken: both kept, each as its narration has it
+- 2026-12-24 · rewrite · S8.481.01 — «ونهى أن يبيت أحد بليالي منى» as printed forbids spending the nights of Minā, apparently a word is missing ("away from Minā"); reading taken: the sentence is left out; al-ʿAbbās's and the herdsmen's leave are given
+- 2026-12-24 · rewrite · K1657 — Ibn Masʿūd's two rakʿahs does not itself name Minā (only the chapter does); reading taken: not used in the note
+- 2026-12-24 · verify · S5.374.02 — «ويقال بل الجبل المشرق الأحمر هنا لك» is unclear as printed; reading taken: "it is said, rather as the red mountain overlooking there"
+- 2026-12-24 · fix · S 3:197, 3:201 — *Subul* numbers the pledge of the twelve the second and that of the seventy the third, against the vault's note titles "First" and "Second"; reading taken: Minā names neither by number
