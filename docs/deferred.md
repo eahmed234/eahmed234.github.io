@@ -3104,3 +3104,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · M 2195 — the report of Ḥāṭib's slave is printed under (2195), among the ruqyah reports' number, in the copy used; the number looks like a misprint; reading taken: cited as printed
 ## Quraysh
 - 2026-12-24 · fix · S 5:242 — ledger has no entry for the answer of Quraysh at the door of the Kaʿbah («نبي كريم، وأخ كريم، وابن أخ كريم»); reading taken: the note gives "a noble Prophet, a noble brother and the son of a noble brother"
+## Banū Zuhrah
+- 2026-12-24 · verify · S1.325.04 — the page has ʿAbd al-Muṭṭalib stay with a rabbi («حبر») and then be addressed by «رجل من أهل الزبور» without saying they are one man; reading taken: "a man of the people of the scripture examined him"
+- 2026-12-24 · verify · S4.29.05 — «فما شهدها زهري إلا رجلين» is unqualified, though Zuhrīs fought at Badr as Muslims; reading taken: "Of the Zuhrites who had set out with Quraysh, only two were present at Badr"
+- 2026-12-24 · verify · I3.265.08–I3.266.02 — Shuraḥbīl's alliance with Banū Zuhrah after Sufyān's death may belong to the «ويقال» report; *Subul* 11:385 calls Shuraḥbīl's father an ally of the clan; reading taken: "In one account" he became their ally
