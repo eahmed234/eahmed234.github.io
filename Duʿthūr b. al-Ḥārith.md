@@ -12,60 +12,43 @@ tags:
   - ghatafan
   - convert
   - unverified
-lineage: "Duʿthūr b. al-Ḥārith al-Muḥāribī al-Ghaṭafānī (Banū Muḥārib / Banū Thaʿlabah)"
-primary_source: "[[al-Iṣābah]] (vol. 2, p. 324, entry 2401); [[Subul al-Hudā war-Rashād]] (vol. 4, pp. 176–177)"
+nisbah: al-Ghaṭafānī
+tribe: "[[Ghaṭafān]]"
+role: "Chief of Ghaṭafān who had gathered a force at Dhū Amr"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:324); [[Subul al-Hudā war-Rashād]] (4:176–177; 5:183–185; 10:257–258)"
 ---
 
-# Duʿthūr b. al-Ḥārith (دعثور بن الحارث الغطفاني) ﵁
-*Chieftain of Ghaṭafān at Dhū Amr — The Drawn Sword, The Strike of Jibrīl ﵊, and The Reason for Sūrat al-Māʾidah 5:11*
+# Duʿthūr b. al-Ḥārith (دعثور بن الحارث)
+*A chief of Ghaṭafān who stood over the Prophet ﷺ with a drawn sword, then accepted Islam*
 
-## 1. Lineage & Chieftaincy
-He is Duʿthūr b. al-Ḥārith al-Muḥāribī al-Ghaṭafānī, of Banū Muḥārib and Banū Thaʿlabah of the great northern bedouin confederacy of **[[Ghaṭafān]]** (*al-Iṣābah*, 2:324, entry no. 2401; *Subul al-Hudā*, 4:176). Prior to his conversion, he was recognized as the foremost champion, paramount chieftain, and most valiant warrior of his tribe (*sayyiduhā wa-ashjaʿuhā*) (*Subul al-Hudā*, 4:176).
+**Duʿthūr b. al-Ḥārith al-Ghaṭafānī** ﵁ was a chief of [[Ghaṭafān]], known for coming upon the Prophet ﷺ with a drawn sword while he lay resting, and for becoming a Muslim after the sword passed into the Prophet's ﷺ hand.[^i2.324][^s4.176]
 
-In Ṣafar 3 AH, Duʿthūr assembled a large confederate force at the watering place of **Dhū Amr** in Najd with the intent of raiding the outer pastures and agricultural outskirts of Madīnah (*Subul al-Hudā*, 4:176).
+## The gathering at Dhū Amr
+A force of Banū Thaʿlabah and Banū Muḥārib assembled at Dhū Amr in Najd, intending to strike at the outskirts of the Prophet's ﷺ territory. The man who had gathered them was one of their own, named as Duʿthūr b. al-Ḥārith b. Muḥārib. The Prophet ﷺ marched against them with four hundred and fifty men, and they fled to the mountain tops.[^s4.176] This was the [[Ghazwat Dhī Amr|expedition of Dhū Amr]].
 
-## 2. The Encounter at Ghazwat Dhī Amr (3 AH)
-When the Messenger of Allāh ﷺ learned of their assembly, he marched into Najd at the head of 450 Muslim warriors in **[[Ghazwat Dhī Amr]]** (*Subul al-Hudā*, 4:176). Terrified by the rapid approach of the Prophetic army, the bedouin clans evacuated their camps and scattered across the mountain peaks (*Subul al-Hudā*, 4:176).
+## The drawn sword
+At Dhū Amr heavy rain soaked the clothes of the Prophet ﷺ and his Companions.[^s4.176] He had gone off for a need of his when the rain caught him, and had put the valley of Dhū Amr between himself and his Companions.[^s10.257] He spread his garments out to dry and lay down beneath a tree, in sight of the polytheists, while the Muslims were busy with their affairs.[^s4.176] The Bedouin tribesmen told Duʿthūr, their chief and the bravest of them, that Muḥammad had put himself in his power by separating from his companions.[^s10.257] He took a sharp sword, came down and stood at the Prophet's ﷺ head with the blade drawn.[^i2.324][^s4.176]
 
-The Prophet ﷺ encamped at the waters of Dhū Amr. A heavy rainstorm drenched the area, soaking the garments of the Prophet ﷺ and his Companions (*Subul al-Hudā*, 4:176). The Prophet ﷺ took off his outer cloak and spread it across the branch of a tree to dry, lying down beneath the shade to rest in full view of the surrounding hills while his Companions were occupied with their duties (*Subul al-Hudā*, 4:176).
+He asked, "O Muḥammad, who will protect you from me today?" The Prophet ﷺ answered, "Allāh." [[Jibrīl]] ﵊ pushed Duʿthūr in the chest and the sword fell from his hand. The Prophet ﷺ took it up and asked, "Who will protect you from me?" Duʿthūr replied, "No one," bore witness that there is no god but Allāh and that Muḥammad is the Messenger of Allāh, and swore never again to add to a gathering against him. The Prophet ﷺ gave him back his sword.[^s4.176] Duʿthūr turned to go, then turned back and said, "By Allāh, you are better than I." The Prophet ﷺ said, "I have more right to that than you."[^s10.257]
 
-Seeing the Prophet ﷺ resting alone, the tribesmen atop the hills urged Duʿthūr: *“Muhammad has isolated himself from his companions, and we shall never find him more vulnerable than this hour!”* (*al-Iṣābah*, 2:324; *Subul al-Hudā*, 4:176).
+## After his conversion
+When Duʿthūr returned to his people they asked what had happened to him,[^s4.176] and where his earlier talk had gone when the sword was in his hand.[^s10.257] He told them that he had seen a tall white man who pushed him in the chest so that he fell on his back, that he had known him to be an angel, and that he had borne witness to the Prophet's ﷺ messengership. He then began calling his people to Islam,[^s4.176][^s10.257] and many were guided through him.[^s5.184] The verse "O you who believe, remember the favour of Allāh upon you when a people resolved to stretch out their hands against you, and He withheld their hands from you" ([[Sūrat al-Māʾidah]] 5:11) was sent down.[^s4.176]
 
-## 3. The Drawn Sword & The Angelic Intervention
-Duʿthūr concealed a sharp, unsheathed sword beneath his garments, crept down from the mountain, and suddenly stood directly over the Prophet's ﷺ head with the bare blade drawn (*al-Iṣābah*, 2:324; *Subul al-Hudā*, 4:176). He shouted:
-> «يَا مُحَمَّدُ، مَنْ يَمْنَعُكَ مِنِّي الْيَوْمَ؟»
-> *"O Muhammad! Who will protect you from me today?"*
+## Disputes
+**The campaign.** The episode is placed in the expedition of Dhū Amr.[^s4.176][^s10.257] A version of [[al-Wāqidī]]'s report related from Rāfiʿ b. Khadīj puts it on the campaign of Anmār; there the Prophet ﷺ awoke to find Duʿthūr over him, and Duʿthūr accepted Islam afterwards.[^i2.324] It has also been held that al-Wāqidī mentioned Jibrīl's blow only in the expedition of Dhū Amr, not in that of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]], and that it was in his account of Dhū Amr that he named the man Duʿthūr.[^s5.184]
 
-The Messenger of Allāh ﷺ looked at him with complete tranquility and replied:
-> «اللَّهُ!»
-> *"Allāh!"*
+**Duʿthūr and Ghawrath.** A similar story is told of Ghawrath b. al-Ḥārith, reported in the *Ṣaḥīḥ* from Jābir. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] allowed that there may have been more than one such occurrence, or that one of the two names is a *laqab* (nickname), if it is established that the two are one.[^i2.324] Al-Bayhaqī, noting that a story resembling Duʿthūr's occurs in the campaign of Dhāt al-Riqāʿ, said that they are perhaps two stories,[^s4.176][^s4.177] and that there were two if al-Wāqidī preserved what he reported.[^s10.258] [[Ibn Kathīr]] held that, if the report about Duʿthūr is preserved, it is certainly a different event, since the other man was Ghawrath, who did not become a Muslim but made a covenant not to fight the Prophet ﷺ.[^s4.177]
 
-Instantly, the Archangel **Jibrīl** ﵊ thrust Duʿthūr forcefully in the chest (*dafaʿa Jibrīlu fī ṣadrih*) (*Subul al-Hudā*, 4:176; *al-Iṣābah*, 2:324). Duʿthūr collapsed backward onto the ground, and the sword flew from his grip. The Prophet ﷺ immediately seized the sword, stood over Duʿthūr, and said:
-> «مَنْ يَمْنَعُكَ مِنِّي؟»
-> *"Who will protect you from me?"*
+Ibn Ḥajar also noted that no version of Ghawrath's story in the *Ṣaḥīḥ* mentions his accepting Islam. He thought that [[al-Dhahabī]], who affirmed it, may have combined that story with al-Wāqidī's report of Duʿthūr's conversion, and he left the question open.[^s5.183] Ibn Mākūlā had, however, reported Ghawrath's Islam from [[al-Bukhārī]] before al-Dhahabī did; al-Dhahabī also affirmed it in *Mushtabih al-Nisbah*, and Ibn Ḥajar let that stand without objection in *al-Tabṣirah*.[^s5.183]
 
-Duʿthūr trembled and replied: *“No one! (Lā aḥad).”* He then professed his faith on the spot:
-> «وَأَنَا أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَاللَّهِ لَا أُكَثِّرُ عَلَيْكَ جَمْعًا أَبَدًا!»
-> *"And I bear witness that there is no god but Allāh, and that Muhammad is the Messenger of Allāh! And by Allāh, I shall never gather a force against you ever again!"* (*Subul al-Hudā*, 4:176).
+## References
+- *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]]*, Ibn Ḥajar (Beirut 1415/1995).
+- *[[Subul al-Hudā war-Rashād]]*, al-Ṣāliḥī (Beirut 1414/1993).
 
-Demonstrating supreme prophetic magnanimity, the Messenger of Allāh ﷺ returned the sword to Duʿthūr and allowed him to walk away freely (*Subul al-Hudā*, 4:176).
-
-## 4. Return to Ghaṭafān & Daʿwah
-Duʿthūr returned to his tribesmen on the mountain crest. Shocked to see him return empty-handed and unharmed, they exclaimed: *“What happened to you? Woe to you! You went down with the blade in your hand!”* (*Subul al-Hudā*, 4:176). Duʿthūr answered:
-> «نَظَرْتُ إِلَى رَجُلٍ طَوِيلٍ، فَدَفَعَ فِي صَدْرِي، فَوَقَعْتُ لِظَهْرِي، فَعَرَفْتُ أَنَّهُ مَلَكٌ، وَشَهِدْتُ بِأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَاللَّهِ لَا أُكَثِّرُ عَلَيْهِ جَمْعًا!»
-> *"I saw a tall man who struck me in my chest, so that I fell onto my back. I knew instantly that he was an angel! I bore witness that Muhammad is the Messenger of Allāh, and by Allāh, I shall never muster an army against him!"* (*Subul al-Hudā*, 4:176).
-
-Duʿthūr spent the remainder of his life as a devoted believer, actively preaching Islam among his tribe and turning them from enmity to submission (*Subul al-Hudā*, 4:176).
-
-## 5. Qurʾānic Occasion of Revelation (*Asbāb al-Nuzūl*)
-Scholars of Tafsīr and Sīrah record that Allāh revealed the following āyah commemorating the divine protection granted to the Prophet ﷺ from Duʿthūr (*Subul al-Hudā*, 4:176):
-> ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ إِذْ هَمَّ قَوْمٌ أَن يَبْسُطُوا إِلَيْكُمْ أَيْدِيَهُمْ فَكَفَّ أَيْدِيَهُمْ عَنكُمْ وَاتَّقُوا اللَّهَ وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ﴾
-> *"O you who have believed, remember the favor of Allāh upon you when a people intended to stretch forth their hands against you, but He withheld their hands from you. And fear Allāh, and upon Allāh let the believers rely."* (Sūrat al-Māʾidah 5:11).
-
-> [!NOTE]
-> **Distinction from Ghawrath b. al-Ḥārith**:
-> Classical scholars note that the story of Duʿthūr b. al-Ḥārith at Dhū Amr (3 AH) is distinct from the later incident of Ghawrath b. al-Ḥārith at **[[Ghazwat Dhāt al-Riqāʿ]]**. Duʿthūr was pushed by Jibrīl ﵊, embraced Islam immediately, returned to call his tribe, and was the occasion for Sūrat al-Māʾidah 5:11 (*al-Iṣābah*, 2:324; *Subul al-Hudā*, 4:177). Ghawrath b. al-Ḥārith, by contrast, merely pledged neutrality without embracing Islam at that time (*Subul al-Hudā*, 4:177; 5:185).
-
-## 6. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, p. 324 (entry no. 2401).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 176–177 (al-Bāb al-ʿĀshir fī Ghazwat Ghaṭafān ilā Najd: Dhū Amr).
+[^i2.324]: *al-Iṣābah*, no. 2401 (2:324), from Abū Saʿīd al-Naqqāsh and al-Wāqidī.
+[^s4.176]: *Subul al-Hudā*, 4:176.
+[^s4.177]: *Subul al-Hudā*, 4:177.
+[^s5.183]: *Subul al-Hudā*, 5:183.
+[^s5.184]: *Subul al-Hudā*, 5:184.
+[^s10.257]: *Subul al-Hudā*, 10:257, from al-Wāqidī.
+[^s10.258]: *Subul al-Hudā*, 10:258.
