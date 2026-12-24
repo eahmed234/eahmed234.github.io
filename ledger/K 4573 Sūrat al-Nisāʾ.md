@@ -1,6 +1,6 @@
 # Sūrat al-Nisāʾ — Ṣaḥīḥayn, the occasions of the verses
 
-- pages read: K 4574, 4578, 4579, 4580, 4582, 4584, 4585, 4586, 4590, 4595, 4596, 4599, 4605; M 1617, 1618, 1690, 2357, 3018, 3019, 3023.
+- pages read: K 4574, 4578, 4579, 4580, 4582, 4583, 4584, 4585, 4586, 4590, 4595, 4596, 4599, 4605; M 1617, 1618, 1690, 2357, 3018, 3019, 3023.
 - taḥqīq: M 1690, editor's note linking the ḥadīth to al-Nisāʾ 15.
 - feeds: Sūrat al-Nisāʾ
 - skipped: isnāds; word glosses and verse headings printed after the reports.
@@ -112,13 +112,17 @@ Ibn ʿAbbās: some Muslims were with the polytheists, swelling their numbers aga
 
 ### K4590.01 · matn · plain
 > نزلت هذه الآية: ﴿ومن يقتل مؤمنا متعمدا فجزاؤه جهنم﴾ هي آخر ما نزل، وما نسخها شيء
-Ibn ʿAbbās: al-Nisāʾ 93 came down; it is the last that came down (on the matter), and nothing abrogated it.
+Ibn ʿAbbās: al-Nisāʾ 93 came down; it is the last that came down, and nothing abrogated it.
 
 ### M3023.01 · matn · plain
 > فأما من دخل في الإسلام وعقله. ثم قتل، فلا توبة له
 Ibn ʿAbbās: but whoever entered Islam and understood it and then killed has no repentance.
 
 ## Prayer and the last verses
+
+### K4583.01 · matn · plain
+> هلكت قلادة لأسماء، فبعث النبي صلى الله عليه وآله وسلم في طلبها رجالا، فحضرت الصلاة، وليسوا على وضوء، ولم يجدوا ماء، فصلوا وهم على غير وضوء، فأنزل الله، يعني: آية التيمم
+ʿĀʾishah: a necklace of Asmāʾ's was lost, and the Prophet ﷺ sent men to look for it; the time of prayer came while they were not in a state of ablution and found no water, so they prayed without ablution, and Allāh sent down the verse of *tayammum*.
 
 ### K4599.01 · matn · plain
 > ﴿إن كان بكم أذى من مطر أو كنتم مرضى﴾ قال عبد الرحمن بن عوف: كان جريحا

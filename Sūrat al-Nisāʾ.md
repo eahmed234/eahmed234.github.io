@@ -71,7 +71,7 @@ According to a report from ʿUrwah, Khālid b. Ḥizām emigrated towards [[Abys
 
 ## Killing a believer
 
-Ibn ʿAbbās said of 4:93, on the killing of a believer on purpose, that it was the last to come down on the matter and that nothing abrogated it,[^bukh4590] and that one who had entered Islam, understood it and then killed had no repentance.[^musl3023]
+Ibn ʿAbbās said of 4:93, on the killing of a believer on purpose, that it was the last to come down and that nothing abrogated it,[^bukh4590] and that one who had entered Islam, understood it and then killed had no repentance.[^musl3023]
 
 Verse 4:94 orders those who go out in the way of Allāh to verify, and not to tell one who offers them peace that he is no believer. According to Ibn ʿAbbās, some Muslims met a man with a small flock who greeted them with peace; they killed him and took the flock, and the verse came down.[^bukh4591][^musl3025] Its occasion is also told in other ways:
 
@@ -82,11 +82,13 @@ Verse 4:94 orders those who go out in the way of Allāh to verify, and not to te
 
 ## Prayer in travel, danger and cold
 
+ʿĀʾishah ﵂ said that a necklace of Asmāʾ's was lost, and the Prophet ﷺ sent men to look for it. The time of prayer came while they were without ablution and found no water, so they prayed without it, and Allāh sent down the verse of *tayammum*.[^bukh4583]
+
 In [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s reconciliation of the reports, the prayers other than that of sunset were first made obligatory as two units on the night of the Isrāʾ, and after the [[al-Hijrah ilā al-Madīnah|hijrah]] all but the dawn prayer were increased; once the four units were established, they were lightened for travellers when 4:101 came down. The shortening is put in Rabīʿ al-Awwal of the second year; it is also said to have been in Rabīʿ al-Awwal of the first year, or forty days after the hijrah.[^s3.179]
 
 On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Khālid b. al-Walīd]] drew up his horsemen between the Prophet ﷺ and the direction of prayer. After the noon prayer he remarked that the Muslims could have been struck while off their guard, but that another prayer was coming. Jibrīl then came down, between the noon and afternoon prayers, with 4:102, and the Prophet ﷺ prayed the prayer of fear.[^s5.38] Ibn ʿAbbās said that the words excusing the sick from bearing arms applied to [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, who was wounded.[^bukh4599] The majority, among them Mālik, al-Shāfiʿī and Abū Ḥanīfah, held that this prayer remained prescribed after the Prophet ﷺ, while Makḥūl, Abū Yūsuf, al-Ḥasan al-Luʾluʾī, Muḥammad b. al-Ḥasan and some Shāfiʿī scholars held that it was particular to him, relying on the words «And when you are among them».[^s8.252]
 
-As the army of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] was returning, [[ʿAmr b. al-ʿĀṣ]] ﵁ had a wet dream on a bitterly cold night and feared that washing would kill him. He performed ablution, washed his private parts, performed *tayammum* and led the prayer. When the Prophet ﷺ asked about his prayer, he cited Allāh's words «Do not kill yourselves; Allāh has been merciful to you» (4:29). The Prophet ﷺ laughed, and is not reported to have said anything to him.[^s6.170]
+As the army of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] was returning, [[ʿAmr b. al-ʿĀṣ]] ﵁ had a wet dream on a bitterly cold night and feared that washing would kill him. He performed ablution, washed his private parts, performed *tayammum* and led the prayer. When the Prophet ﷺ asked about his prayer, he cited Allāh's words «Do not kill yourselves; Allāh has been merciful to you» (4:29). In this report the Prophet ﷺ laughed, and is not reported to have said anything to him. In another, from ʿAmr, the Prophet ﷺ said to him: "ʿAmr, did you lead your companions in prayer while you were in a state of major impurity?"[^s6.170]
 
 ## The last verse
 
@@ -105,6 +107,7 @@ As the army of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] was returning, [
 [^bukh4579]: *Ṣaḥīḥ al-Bukhārī*, no. 4579.
 [^bukh4580]: *Ṣaḥīḥ al-Bukhārī*, no. 4580.
 [^bukh4582]: *Ṣaḥīḥ al-Bukhārī*, no. 4582.
+[^bukh4583]: *Ṣaḥīḥ al-Bukhārī*, no. 4583.
 [^bukh4584]: *Ṣaḥīḥ al-Bukhārī*, no. 4584.
 [^bukh4585]: *Ṣaḥīḥ al-Bukhārī*, no. 4585.
 [^bukh4586]: *Ṣaḥīḥ al-Bukhārī*, no. 4586.
