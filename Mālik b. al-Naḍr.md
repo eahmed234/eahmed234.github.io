@@ -27,13 +27,13 @@ Mālik b. al-Naḍr b. Kinānah was the father of [[Fihr b. Mālik|Fihr]] and an
 
 ## Name and family
 
-The name *Mālik* is the active participle of the Arabic verb *malaka, yamliku*, "to own".[^s1.283] His kunyah was Abū al-Ḥārith. His mother was ʿĀtikah, nicknamed ʿIkrishah, bint ʿAdwān b. ʿAmr b. Qays b. ʿAylān. It is also said that she was ʿArābah bint Saʿd al-Qaysiyyah, and other things are said too.[^s1.284] Al-Naḍr's other sons were Yakhlud and al-Ṣalt.[^s1.284]
+The name *Mālik* is the active participle of the Arabic verb *malaka, yamliku*, "to own".[^s1.283] His kunyah was Abū al-Ḥārith. His mother was ʿĀtikah, nicknamed ʿIkrishah, bint ʿAdwān b. ʿAmr b. Qays b. ʿAylān. It is also said that she was ʿArābah bint Saʿd al-Qaysiyyah, and other things are said too. Al-Naḍr's other sons were Yakhlud and al-Ṣalt.[^s1.284]
 
 Mālik had no child other than Fihr.[^s1.284] Fihr's mother was Jandalah bint ʿĀmir b. al-Ḥārith b. Muḍāḍ al-Jurhumī.[^s1.280]
 
 ## Sayings
 
-Among his wise sayings is: «رب صورة تخالف المخبرة، قد غرت بجمالها، واختبر قبيح أفعالها فاحذر الصور، واطلب الخبر». It warns that outward appearance can be at odds with what lies behind it and can deceive by its beauty, and it closes by advising the hearer to beware of appearances and to seek knowledge of what lies within.[^s1.284]
+Among his wise sayings is: «رب صورة تخالف المخبرة، قد غرت بجمالها، واختبر قبيح أفعالها فاحذر الصور، واطلب الخبر». It warns that many an outward form is at odds with what is found on trial and has deceived by its beauty, and it closes with the advice to beware of forms and to seek knowledge of what lies within.[^s1.284]
 
 ## References
 
