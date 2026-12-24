@@ -68,7 +68,7 @@ At Uḥud, [[ʿAbdullāh b. Ubayy b. Salūl]] turned back with a third of the ar
 
 ## Later campaigns
 
-Sallām b. Abī al-Ḥuqayq, Abū Rāfiʿ, had been among those who mustered the confederates against the Prophet ﷺ. Al-Khazraj asked leave to kill him, and five men of Banū Salimah went out to him, among them ʿAbdullāh b. ʿAtīk, Abū Qatādah and ʿAbdullāh b. Unays al-Juhanī, an ally of the Anṣār.[^s6.102] At [[Ghazwat Khaybar|Khaybar]], Jabbār b. Ṣakhr of Banū Salimah had charge of the division of the spoil.[^s5.142] After [[Ghazwat Ḥunayn|Ḥunayn]], Abū Qatādah bought with the spoils of a man he had killed a *mikhraf* among Banū Salimah, the first property he acquired in Islam.[^bukh4321]
+Sallām b. Abī al-Ḥuqayq, Abū Rāfiʿ, had been among those who mustered the confederates against the Prophet ﷺ. Al-Khazraj asked leave to kill him, and five men of Banū Salimah went out to him, among them ʿAbdullāh b. ʿAtīk, Abū Qatādah and ʿAbdullāh b. Unays al-Juhanī, an ally of the Anṣār.[^s6.102] The whole party is also counted as six, in a report of al-Barāʾ b. ʿĀzib in the *Ṣaḥīḥ* that adds ʿAbdullāh b. ʿUtbah, or as seven, Mūsā b. ʿUqbah and [[al-Suhaylī]] adding Asʿad b. Ḥarām.[^s6.102] At [[Ghazwat Khaybar|Khaybar]], Jabbār b. Ṣakhr of Banū Salimah and [[Zayd b. Thābit]] of [[Banū al-Najjār]] had charge of the division of the spoil as reckoners.[^s5.142][^s5.143] After [[Ghazwat Ḥunayn|Ḥunayn]], Abū Qatādah bought with the spoils of a man he had killed a *mikhraf* among Banū Salimah, the first property he acquired in Islam.[^bukh4321]
 
 Before [[Ghazwat Tabūk|Tabūk]], al-Jadd b. Qays asked leave to stay behind, saying that he feared the temptation of the women of Banū al-Aṣfar, and urged Jabbār b. Ṣakhr and others of Banū Salimah not to go out in the heat. Qurʾān was revealed about him and about those who said this.[^s5.437] When Kaʿb b. Mālik, who had stayed behind without excuse, was told to wait for Allāh's judgement, men of Banū Salimah followed him and said that they had not known him to commit a sin before.[^bukh4418]
 
@@ -107,6 +107,7 @@ Allies of the clan included Masʿūd b. Sinān b. al-Aswad[^i6.79] and Makhshan 
 [^s4.226]: *Subul al-Hudā*, 4:226, from Aḥmad.
 [^s4.308]: *Subul al-Hudā*, 4:308.
 [^s5.142]: *Subul al-Hudā*, 5:142, from Ibn Isḥāq.
+[^s5.143]: *Subul al-Hudā*, 5:143.
 [^s5.369]: *Subul al-Hudā*, 5:369.
 [^s5.437]: *Subul al-Hudā*, 5:437, from Ibn ʿUqbah, al-Wāqidī and others.
 [^s5.445]: *Subul al-Hudā*, 5:445; the form Makhshiyy is from Abū ʿUmar and Ibn Hishām.
