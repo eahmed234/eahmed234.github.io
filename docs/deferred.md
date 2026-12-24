@@ -2922,3 +2922,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Taym
 - 2026-12-24 · rewrite · S1.278.02, S1.420.02 — the clan is printed «تميم» (b. Murrah) on both pages, where other pages give the line through Taym b. Murrah; reading taken: both pages used for Banū Taym, with the printed form given in the footnotes
 - 2026-12-24 · fix · S 2:319 (S2.319.01) — the transmitter is printed «أبو الحسن سليمان بن خيثمة الأطرابلسي», perhaps with the two names inverted; reading taken: as printed, Abū al-Ḥasan Sulaymān b. Khaythamah al-Aṭrābulusī
+## al-Juḥfah
+- 2026-12-24 · rewrite · S6.15.13 — the gharīb gives «على خمس مراحل من مكة ونحو ثلثي مرحلة من المدينة», whose second figure does not fit the first; the editor of Muslim (no. 1181) has three stages from Makkah; reading taken: five stages from Makkah with the editor's figure beside it, the distance from Madīnah left out
+- 2026-12-24 · verify · S4.23.91 — the editors of *Subul* (4:23 n. 1) give a third figure, four stages from Makkah; reading taken: the note gives five, three and four side by side and prefers none
