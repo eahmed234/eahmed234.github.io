@@ -1,6 +1,6 @@
 # Ghazwat Banī al-Muṣṭaliq — the reports of the two Ṣaḥīḥs
 
-- pages read: K 2541, 4138, 4900, 4901, 4902, 4903, 4904, 4905, 4906; M 1438, 1730, 2584, 2772, 2782.
+- pages read: K 2541, 4138, 4900, 4901, 4902, 4903, 4904, 4905, 4906; M 877, 879, 1438, 1730, 2584, 2772, 2782.
 - taḥqīq: M1730.06, M1438.05.
 - feeds: Ghazwat Banī al-Muṣṭaliq, ʿAbdullāh b. ʿUmar, Zayd b. Arqam, Abū Saʿīd al-Khudrī, Sūrat al-Munāfiqūn
 - skipped: isnāds; Qurʾānic lines and remarks printed after the matn; in M 1438, the narrations after the first, which do not name the expedition.
@@ -213,3 +213,21 @@ The Messenger of Allah ﷺ said: "This wind has been sent for the death of a hyp
 ### M2782.04 · matn · plain
 > فلما قدم المدينة، فإذا منافق عظيم، من المنافقين، قد مات
 When he reached Madinah, a great one of the hypocrites had died.
+
+## Recitation of Sūrat al-Munāfiqūn
+
+### M877.01 · matn · plain
+> فصلى لنا أبا هريرة الجمعة. فقرأ بعد سورة الجمعة في الركعة الآخرة: إذا جاءك المنافقون
+Ibn Abī Rāfiʿ: Abū Hurayrah, left by Marwān over Madinah, led us in the Friday prayer and recited, after Sūrat al-Jumuʿah, in the last rakʿah, "When the hypocrites come to you".
+
+### M877.02 · matn · plain
+> فقال أبو هريرة: إني سمعت رسول الله صلى الله عليه وآله وسلم يقرأ بهما يوم الجمعة
+Abū Hurayrah said: I heard the Messenger of Allah ﷺ recite the two of them on Friday.
+
+### M877.03 · matn · plain
+> استخلف مروان أبا هريرة على المدينة
+Marwān left Abū Hurayrah in charge of Madinah.
+
+### M879.01 · matn · plain
+> وأن النبي صلى الله عليه وآله وسلم كان يقرأ، في صلاة الجمعة، سورة الجمعة والمنافقين
+Ibn ʿAbbās: the Prophet ﷺ used to recite in the Friday prayer Sūrat al-Jumuʿah and al-Munāfiqūn.
