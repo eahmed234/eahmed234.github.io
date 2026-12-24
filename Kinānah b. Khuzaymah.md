@@ -41,7 +41,7 @@ While asleep in al-Ḥijr, Kinānah had a vision in which he was told: "Choose, 
 
 ## The dispute over al-Naḍr's mother
 
-[[al-Suhaylī]] stated that Kinānah took his father's widow as his wife and that she bore him al-Naḍr, a marriage which in his view an earlier sacred law had permitted in the Jāhiliyyah.[^s1.284] Al-Jāḥiẓ, however, held that the widow whom Kinānah took was Barrah bint Udd b. Ṭābikhah, who bore him no son, while al-Naḍr's mother was her brother's daughter, Barrah bint Murr, and the shared name of the two women led many to confuse them.[^s1.285] Al-Ṣāliḥī commended al-Jāḥiẓ's account.[^s1.285] The arguments on each side are set out in the article on [[al-Naḍr b. Kinānah]].
+[[al-Suhaylī]] stated that Kinānah took his father's widow as his wife and that she bore him al-Naḍr, a marriage which in his view an earlier sacred law had permitted in the Jāhiliyyah.[^s1.284] Al-Jāḥiẓ, however, held that the widow whom Kinānah took was Barrah bint Udd b. Ṭābikhah, who bore him no son, while al-Naḍr's mother was her brother's daughter, Barrah bint Murr, and the shared name of the two women led many to confuse them.[^s1.285] Al-Ṣāliḥī commended al-Jāḥiẓ's account. In his judgement al-Suhaylī had followed al-Zubayr, who seems to have followed al-Kalbī, a narrator whose reports are abandoned;[^s1.285] even a trustworthy narrator's word on such a matter would not be accepted, given the remoteness of the time, the lack of any witness and the conflict with the ḥadīths on the purity of the Prophet's ﷺ lineage.[^s1.285][^s1.286] The arguments on each side are set out in the article on [[al-Naḍr b. Kinānah]].
 
 ## References
 
