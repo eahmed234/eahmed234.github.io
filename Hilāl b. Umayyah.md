@@ -24,7 +24,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (6:428, no. 8998);
 # Hilāl b. Umayyah (هلال بن أمية) ﵁
 *Man of Badr, and one of the three whose repentance was accepted*
 
-Hilāl b. Umayyah ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at Badr and was one of the three whose repentance was accepted after they stayed behind from [[Ghazwat Tabūk|Tabūk]].[^i6.428][^bukh4418] He is also known for accusing his wife before the Prophet ﷺ, a case settled by *liʿān*, the exchange of sworn oaths between husband and wife.[^bukh4747]
+Hilāl b. Umayyah ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at Badr and was one of the three whose repentance was accepted after they stayed behind from [[Ghazwat Tabūk|Tabūk]].[^i6.428][^bukh4418] He is also known for accusing his wife before the Prophet ﷺ, a case settled by *liʿān*, the exchange of sworn oaths between husband and wife.[^bukh4747][^musl1496]
 
 ## Lineage
 
@@ -40,7 +40,7 @@ Hilāl accused his wife before the Prophet ﷺ with Sharīk b. Saḥmāʾ,[^bukh
 
 Hilāl came and testified while the Prophet ﷺ said that Allāh knew that one of the two was lying, and asked whether either would repent. His wife then testified. At the fifth oath she was stopped and told that it would bring the punishment down; she hesitated and drew back until those present thought that she would retract, but she said that she would not disgrace her people for all time, and went on. The Prophet ﷺ said that if the child she bore had eyes as if lined with kohl, full buttocks and fleshy shanks, it was Sharīk's. The child was so, and he said: "Were it not for what has already passed in the Book of Allāh, I would have had a matter with her."[^bukh4747]
 
-According to [[Anas b. Mālik|Anas]] ﵁, Hilāl was the first man to perform *liʿān* in Islam. In this report the Prophet ﷺ said that a child born white, lank-haired and with defective eyes would be Hilāl's, and one with kohl-lined eyes, curly hair and thin shanks Sharīk's; Anas was told that the child was the latter.[^musl1496] The Prophet ﷺ separated the couple and attached the child to its mother.[^s9.191]
+Hilāl was the first man to perform *liʿān* in Islam. In another report the Prophet ﷺ said that a child born white, lank-haired and with defective eyes would be Hilāl's, and one with kohl-lined eyes, curly hair and thin shanks Sharīk's, and the child was reported to have been the latter.[^musl1496] The Prophet ﷺ separated the couple and attached the child to its mother.[^s9.191]
 
 ## Tabūk and the three
 
@@ -48,11 +48,11 @@ Hilāl was among a group of Muslims whose intention held them back from the Mess
 
 When forty nights had passed, the three were ordered to keep away from their wives.[^bukh4418] Hilāl's wife, Khawlah bint ʿĀṣim ﵂,[^s5.476] came to the Prophet ﷺ and said that Hilāl was a helpless old man with no servant, and asked whether he disliked her serving him. He said: "No, but he must not approach you." She said that Hilāl had no movement toward anything, and had not ceased weeping since the affair began.[^bukh4418]
 
-The three are those meant by the words "and upon the three who were left behind" ([[Sūrat al-Tawbah]] 9:118); all of them were of the Anṣār.[^i6.52] The good news of his repentance was brought to Hilāl by [[Saʿīd b. Zayd]] ﵁. He was so worn out that it was not thought he would raise his head before he died, for he had been refusing food, fasting for days on end and weeping without pause.[^s5.477]
+The three are those meant by the words "and upon the three who were left behind" ([[Sūrat al-Tawbah]] 9:118); all of them were of the Anṣār.[^i6.52] The Prophet ﷺ announced Allāh's acceptance of their repentance when he prayed the dawn prayer.[^bukh4418] The good news of his repentance was brought to Hilāl by [[Saʿīd b. Zayd]] ﵁. He was so worn out that it was not thought he would raise his head before he died, for he had been refusing food, fasting for days on end and weeping without pause.[^s5.477]
 
 ## Disputes
 
-**His presence at Badr.** Some denied that Hilāl and Murārah were at Badr and held the statement to be an error of al-Zuhrī. In [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s view [[al-Bukhārī]] apparently knew of this and rejected it, since the words are attributed to Kaʿb.[^s4.117] Al-Dimyāṭī's statement that no one had named the two among those at Badr is rejected, as al-Bukhārī affirmed it and Hishām b. al-Kalbī also mentioned it. Ibn al-Qayyim argued that had they been at Badr they would not have been punished with shunning but pardoned, as [[Ḥāṭib b. Abī Baltaʿah]] was; Ibn Ḥajar answered that this is analogy in the face of a text, and that the two cases can be distinguished.[^s4.117] He is listed among those present at Badr.[^s4.120]
+**His presence at Badr.** Some denied that Hilāl and Murārah were at Badr and held the statement to be an error of al-Zuhrī. In [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s view [[al-Bukhārī]] apparently knew of this and rejected it, since the words are attributed to Kaʿb.[^s4.117] Al-Dimyāṭī's statement that no one had named the two among those at Badr is rejected, as al-Bukhārī affirmed it and Hishām b. al-Kalbī also mentioned it. Ibn al-Qayyim argued that had they been at Badr they would not have been punished with shunning but pardoned, as [[Ḥāṭib b. Abī Baltaʿah]] was; Ibn Ḥajar answered that this is analogy in the face of a text, and that the two cases can be distinguished. Ibn Ḥajar's verdict is that, on the sound view, both were present at Badr.[^s4.117] He is listed among those present at Badr.[^s4.120]
 
 **How long he lived.** A report from his son ʿIkrimah, giving the story of the *liʿān* at length, says that he came to ʿUmar. Ibn Ḥajar observes that, if it were established, it would show that Hilāl lived into the caliphate of Muʿāwiyah, so that ʿIkrimah could narrate from him, but that its transmitter ʿAṭāʾ b. ʿAjlān is abandoned as a narrator; it is also possible that ʿIkrimah narrated from him with a break in the chain.[^i6.428]
 
@@ -68,7 +68,7 @@ The three are those meant by the words "and upon the three who were left behind"
 [^i3.278]: *al-Iṣābah*, no. 3917 (3:278).
 [^bukh4418]: *Ṣaḥīḥ al-Bukhārī*, no. 4418.
 [^bukh4747]: *Ṣaḥīḥ al-Bukhārī*, no. 4747.
-[^musl1496]: *Ṣaḥīḥ Muslim*, no. 1496.
+[^musl1496]: *Ṣaḥīḥ Muslim*, no. 1496, from [[Anas b. Mālik|Anas]].
 [^s4.117]: *Subul al-Hudā*, 4:117.
 [^s4.120]: *Subul al-Hudā*, 4:120.
 [^s5.441]: *Subul al-Hudā*, 5:441, from Ibn Isḥāq and al-Wāqidī.
