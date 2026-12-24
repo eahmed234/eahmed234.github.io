@@ -509,3 +509,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 07:43	Bayt al-Maqdis	1	112	0	0	-	-	-	clean
 2026-12-24 07:50	Sūrat al-Isrāʾ	1	75	0	1	1	0	0	fixed
 2026-12-24 07:51	al-Jurf	1	42	0	0	-	-	-	clean
+2026-12-24 07:51	Sūrat al-Masad	1	58	1	1	2	0	0	fixed, re-audit
+2026-12-24 07:52	Sūrat al-Masad	2	68	0	0	-	-	-	passed
