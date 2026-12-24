@@ -2210,3 +2210,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I5.279.09 — «ابن سيرين وابن وضاح», possibly a misprint in one of the names; reading taken: both as printed
 - 2026-12-24 · rewrite · S 6:262 — the Azd delegation stayed with «فروة بن عمرو», no nisbah, so it is not certain that this is al-Bayāḍī; reading taken: left out of the note
 - 2026-12-24 · verify · S 5:143 — the subject of «وقسم ذلك بين أصحابه» after «فباعها فروة» can be read as the Prophet ﷺ or Farwah; reading taken: "that was divided among the Prophet's ﷺ Companions", no one named
+
+## Zayd b. Khārijah
+- 2026-12-24 · rewrite · I3.044.03 / B9.057.02 — the man addressed is «عبد الله بن خولة» in *al-Iṣābah* and «عبد الله بن رواحة» in *al-Bidāyah*; reading taken: both versions reported
+- 2026-12-24 · ledger · I8.80.02 — «أمهما» does not name the second child of Huzaylah in the sentence; reading taken: Ibn Saʿd cited only for Ḥabībah's being Khārijah's daughter
