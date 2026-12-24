@@ -2,7 +2,7 @@
 
 - pages read: K 1264 (2:75), 1390 (2:102–103), 3851 (5:45), 3902–3903 (5:57), 4447 (6:12), 4463 (6:15); M 941 (2:649–651), 966 (2:665), 967 (2:665–666), 2348–2349 (4:1825), 2353 (4:1827–1828), 2444 (4:1893–1894).
 - taḥqīq: none entered. The Muslim editor's notes (word-glosses on 941, 966, 967, 2353; the note on the red cloak at 967) are not entered.
-- feeds: Wafāt al-Nabī, Makkah al-Mukarramah
+- feeds: Wafāt al-Nabī, Makkah al-Mukarramah, Shuqrān
 - skipped: chains of transmitters; K 1390 m(1) (ʿUrwah's kunyah for the narrator) and m(3) (the wall falling in the time of al-Walīd, ʿUrwah on the foot) are kept only in part (m(2) and m(3) entered); the further chains of M 941 (without the story of ʿAbdullāh b. Abī Bakr), M 2349 (second chain) and M 2353 (repeat chains) are not entered, nor is the chapter heading printed at the end of M 941, 966, 967. The Ṣaḥīḥayn reports K 7218 (ʿUmar on appointing a successor) is not entered: not about this subject.
 - unsettled: (1) M941.03 — the print says «عبد الله بن أبي بكر» for the man who took the garment; as printed, no further identification. (2) K1390.01 — «خشي، أو خشي» is printed twice; entered as printed. (3) K4447.01 — whose «أنت والله بعد ثلاث عبد العصا» is: the print gives it as al-ʿAbbās's address to ʿAlī (after «فأخذ بيده عباس»); entered as printed.
 

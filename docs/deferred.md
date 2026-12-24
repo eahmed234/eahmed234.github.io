@@ -2317,3 +2317,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.75.61 — the martyr list's sentence on ʿAwf and Muʿawwidh is garbled («سنهما أربع عشرة سنة من المهاجرين») and may have lost words; reading taken: they are listed among the martyrs, no age given
 - 2026-12-24 · rewrite · I8.132.61 — al-Rubayyiʿ's lineage is printed «بنت معوذ بن عفراء بن حزام بن جندب», unlike her father's lineage elsewhere; reading taken: that lineage is not given
 - 2026-12-24 · verify · I 8:240 — Ibn al-Kalbī has Muʿādh and Muʿawwidh killed and their mother come to the Prophet ﷺ, with words that are unclear as printed («هذا سر بني عوف»); Ibn al-Athīr disputes that Muʿādh was killed at Badr; reading taken: the report is left out, Muʿawwidh's death at Badr rests on other pages
+
+## Shuqrān
+- 2026-12-24 · ledger · I3.284.02 — the print reads «يقال: كما كان اسمه صالح بن عدي», which looks garbled; reading taken: it is said that his name was Ṣāliḥ b. ʿAdī
+- 2026-12-24 · ledger · I3.284.07 — the print has «في رجال أهل المريسيع», apparently for «رحال» (compare S4.346.11); reading taken: what was found in their camp
+- 2026-12-24 · ledger · I3.284.08 — it is unmarked whether «وكان فيمن حضر غسل رسول الله … ودفنه» is still Ibn Saʿd's report; reading taken: stated plainly, attributed to no one
+- 2026-12-24 · ledger · I3.284.13 — «ورواه ابن السكن» follows the qaṭīfah report but quotes who went down into the grave; reading taken: Ibn al-Sakan's chain is cited only for what he quotes

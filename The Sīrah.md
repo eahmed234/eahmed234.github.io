@@ -263,7 +263,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Salāmah b. Hishām]] ﵁ — *Early Muslim of Banū Makhzūm, held in Makkah and named in the Prophet's ﷺ prayer for deliverance*
 - [[al-Walīd b. al-Walīd]] ﵁ — *Brother of Khālid b. al-Walīd, captive of Badr who embraced Islam, for whose deliverance the Prophet ﷺ prayed*
 - [[Shuraḥbīl b. Ḥasanah]] ﵁ — *Emigrant to al-Ḥabashah, scribe of the Prophet ﷺ and one of the commanders in al-Shām*
-- [[Shuqrān]] ﵁ — *Ṣāliḥ b. ʿAdī; loyal freedman of the Prophet ﷺ, custodian of Badr spoils, and attendant who laid the shroud in the prophetic grave*
+- [[Shuqrān]] ﵁ — *Ṣāliḥ b. ʿAdī; Abyssinian freedman of the Prophet ﷺ, who laid the cloak beneath him in his grave*
 - [[Abū Rāfiʿ]] ﵁ — *Freedman of the Prophet ﷺ who had charge of his baggage*
 - [[Asmāʾ bint Abī Bakr]] ﵂ — *Dhāt al-Niṭāqayn (She of the Two Waistbelts), heroine of the Hijrah, and mother of ʿAbdullāh b. al-Zubayr*
 - [[Asmāʾ bint ʿUmays]] ﵂ — *The Lady of the Two Sea Migrations, wife of Jaʿfar, Abū Bakr, and ʿAlī*
