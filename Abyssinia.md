@@ -28,7 +28,7 @@ The first emigrants sailed to al-Ḥabashah from al-Shuʿaybiyyah, a place on th
 
 [[Hāshim b. ʿAbd Manāf|Hāshim]] was the first to institute the two journeys of Quraysh, the winter journey to al-Ḥabashah and the summer journey to al-Shām.[^s1.268] In another report the winter journey that Hāshim arranged was to al-Yaman.[^s1.269] His brother ʿAbd Shams went to the Najāshī in al-Ḥabashah and obtained for them the like of the safe passage that Hāshim had secured towards al-Shām.[^s1.269]
 
-The Abyssinians also came to rule al-Yaman. The Najāshī of that time, to whom Qayṣar had written on behalf of [[Daws]] Dhū Thaʿlabān, sent an army under Aryāṭ and Abrahah that took the kingship from Ḥimyar.[^s1.215] Abrahah, who came to hold the Abyssinian rule there alone,[^s1.215] later marched towards Makkah with sixty thousand Abyssinians and an elephant, to demolish the Kaʿbah,[^s1.216] and Allāh destroyed them. That was in [[ʿĀm al-Fīl|the year]] of the Prophet's ﷺ birth, on the sound view held by most scholars.[^s1.214]
+The Abyssinians also came to rule al-Yaman. The Najāshī of that time, to whom Qayṣar had written on behalf of Daws Dhū Thaʿlabān, sent an army under Aryāṭ and Abrahah that took the kingship from Ḥimyar.[^s1.215] Abrahah, who came to hold the Abyssinian rule there alone,[^s1.215] later marched towards Makkah with sixty thousand Abyssinians and an elephant, to demolish the Kaʿbah,[^s1.216] and Allāh destroyed them. That was in [[ʿĀm al-Fīl|the year]] of the Prophet's ﷺ birth, on the sound view held by most scholars.[^s1.214]
 
 ## The first hijrah
 
@@ -44,7 +44,7 @@ The returnees met severe harm from their people, and the Prophet ﷺ permitted t
 
 Quraysh sent [[ʿAmr b. al-ʿĀṣ]] and ʿUmārah b. al-Walīd with gifts for the Najāshī and his patricians to have the Muslims handed over. The king refused to surrender people who had sought his neighbourhood until he had heard them.[^s2.389][^s2.390] [[Jaʿfar b. Abī Ṭālib]] ﵁ spoke for the Muslims and recited to him the opening of [[Sūrat Maryam]], at which the king and his bishops wept.[^s2.390][^s2.391] The next day, asked what they said about ʿĪsā, Jaʿfar answered that he was the servant of Allāh, His messenger, His spirit and His word, which He cast to Maryam. The Najāshī agreed, bore witness that the one from whom they had come was the Messenger of Allāh, told the Muslims that they were safe in his land,[^s2.391] and had the envoys' gifts returned to them.[^s2.392]
 
-Some of the Abyssinians then rose against the Najāshī, saying that he had left their religion, and he satisfied them.[^s2.392] Later a man of the Abyssinians disputed his kingdom. [[al-Zubayr b. al-ʿAwwām]] ﵁ swam the Nile on an inflated waterskin to watch the battle and brought the Muslims the news that the Najāshī had won.[^s2.392]
+Some of the Abyssinians then rose against the Najāshī, saying that he had left their religion, and he satisfied them.[^s2.392] A man of the Abyssinians disputed his kingdom. [[al-Zubayr b. al-ʿAwwām]] ﵁ swam the Nile on an inflated waterskin to watch the battle and brought the Muslims the news that the Najāshī had won.[^s2.392]
 
 After [[Ghazwat Badr al-Kubrā|Badr]] Quraysh sent ʿAmr again, with ʿAbdullāh b. Abī Rabīʿah, and the Najāshī sent them back disappointed.[^s4.73] [[Ibn Isḥāq]] names ʿAbdullāh as ʿAmr's companion on the first embassy too; it is said that the sound view is that the companion then was ʿUmārah.[^s2.395]
 
