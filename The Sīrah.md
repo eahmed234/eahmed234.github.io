@@ -162,7 +162,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Kinānah b. Khuzaymah]] — *Foretold a Prophet named Aḥmad would arise from Makkah*
 - [[Khuzaymah b. Mudrikah]]
 - [[Mudrikah b. Ilyās]] — *"The one who caught the rabbit"*
-- [[Ilyās b. Muḍar]] — *«لَا تَسُبُّوا إِلْيَاسَ فَإِنَّهُ كَانَ مُؤْمِنًا»*
+- [[Ilyās b. Muḍar]] — *father of Mudrikah in the Prophet's ﷺ lineage*
 - [[Muḍar b. Nizār]] — *Muḍar al-Ḥamrāʾ; died upon the religion of Ibrāhīm ﵊*
 - [[Nizār b. Maʿadd]] — *Named, on one account, for the light of prophethood at his birth*
 - [[Maʿadd b. ʿAdnān]] — *Survivor of Bukht Naṣr; named by the Prophet ﷺ in his own voice*

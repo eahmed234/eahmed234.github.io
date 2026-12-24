@@ -2640,3 +2640,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S6.439.05 — whose words «وبمجموع هذه الطرق يعلم أن الحديث ضعيف لا موضوع» are, after «قلت»; reading taken: the verdict given, with no speaker named
 - 2026-12-24 · ledger · M2814.01 — *Subul* 11:459 gives the report of the companion from the jinn as al-Bukhārī's, but it was found in Muslim only; reading taken: the report is entered and cited from Muslim no. 2814
 - 2026-12-24 · rewrite · S 4:42, 10:263, 11:459 — whether every report of «الشيطان» is of Iblīs; reading taken: al-Shayṭān kept as an alias (4:42), and reports naming only al-Shayṭān, an ʿifrīt or a companion keep their own wording
+
+## Ilyās b. Muḍar
+- 2026-12-24 · ledger · S1.289.09, S1.289.15 — «ابن الزبير» (with «رضي الله تعالى عنهما» at the second), while the same section cites «الزبير»; reading taken: written "Ibn al-Zubayr" as printed, not identified
+- 2026-12-24 · ledger · S1.289.09 — the print does not mark where Ibn al-Zubayr's words end; reading taken: the narration through the Arabs' honouring him is read as his
+- 2026-12-24 · ledger · S1.288.04 — the list of sons «مدركة وعمرو وعامر وعمير» names Mudrikah beside ʿAmr and ʿĀmir; reading taken: recorded as printed, Mudrikah being the nickname of one of the two
+- 2026-12-24 · ledger · S1.289.05 — whether the kunyah Abū ʿAmr belongs to the report of the name Ḥabīb; reading taken: given as part of what "some related"
+- 2026-12-24 · ledger · S1.288.15 — the sense and addressee of the second half of the verse; reading taken: rendered literally, no addressee named
+- 2026-12-24 · rewrite · S 5:351 against S1.292.01–02 — the gloss on Hawāzin runs «قيس عيلان بن إلياس بن مضر», while 1:292 has ʿAylān as al-Nās, brother of Ilyās; reading taken: Qays and Hawāzin are not listed among Ilyās's descendants
+- 2026-12-24 · rewrite · S1.292.02 — whether «وأمهما الرباب» means Ilyās and al-Nās; reading taken: as the ledger reads it, given in the disputes on his mother
