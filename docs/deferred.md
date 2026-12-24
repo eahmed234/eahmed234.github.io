@@ -396,6 +396,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I4.484.16–17 (4:484) — whether the Year of al-Ramādah sentences are still the words of ʿUmar's son or of the report's narrator or author; reading taken: stated with no speaker named
 - 2026-12-24 · ledger · S11.272.07–S11.273.01 (11:272–273) — the text of the endowment document is garbled in places; reading taken: only its plain terms
 - 2026-12-24 · ledger · S11.274.03 (11:274) — «وروى عنه عنها»; reading taken: reported from ʿĀʾishah
+- 2026-12-24 · fix · K 3830, S 3:349 — al-Bukhārī has ʿUmar wall «البيت» (the House), *Subul* prints «بيته» (the Prophet's ﷺ house) in a report from ʿAmr b. Dīnār; reading taken: al-Bukhārī's first, *Subul*'s as "another report", under Caliphate
+- 2026-12-24 · fix · B 10:194–195, K 4086, I 3:460 — Jamīlah is called ʿĀṣim b. Thābit's sister, while he is grandfather of ʿĀṣim b. ʿUmar, "through his mother" (I 3:460); no page read here names that mother; reading taken: both facts stated apart, no link drawn
 - 2026-12-24 · ledger · S11.275.11–13 (11:275) — stabbed with four nights left of Dhū al-Ḥijjah, yet "died with four left" is also reported as *qīla*; reading taken: both as printed
 - 2026-12-24 · ledger · S11.275.18–24 (11:275) — the list of conquests has garbled names («وزنيم», «باب النون», «النعمان بن ميمون»), al-Ahwāz twice and doubtful years; reading taken: as printed; a note should not take conquest dates from it
 
