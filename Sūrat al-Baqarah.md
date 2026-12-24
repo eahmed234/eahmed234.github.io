@@ -46,7 +46,7 @@ The Jews said that none would enter the Garden but Jews or Christians, and that 
 
 The Messenger of Allāh ﷺ prayed toward [[Bayt al-Maqdis]] for sixteen or seventeen months and liked to be turned toward the Kaʿbah. Allāh sent down «We have certainly seen the turning of your face in the sky» (2:144), and he turned toward the Kaʿbah. The foolish among the people, the Jews, asked what had turned them from their qiblah, in the words of 2:142.[^bukh399] Some men had been killed while the earlier qiblah stood, before the change, and the Muslims did not know what to say about them; Allāh sent down «Allāh would never have caused your faith to be lost» (2:143).[^bukh4486] The event is told in [[Taḥwīl al-Qiblah]].
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said that he had proposed to the Prophet ﷺ that the Station of Ibrāhīm be taken as a place of prayer, and counted this among three things in which his Lord agreed with him.[^bukh4483]
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said that he had proposed to the Prophet ﷺ that the Station of Ibrāhīm be taken as a place of prayer, and counted this among three things in which his Lord agreed with him.[^bukh4483] On that proposal «And take the Station of Ibrāhīm as a place of prayer» (2:125) came down.[^bukh402]
 
 ## Fasting
 
@@ -88,6 +88,8 @@ The sister of [[Maʿqil b. Yasār]] ﵁ was divorced, and her husband sought her
 
 ## Prayer
 
+[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the Messenger of Allāh ﷺ used to pray on his mount, facing wherever it faced, as he came from [[Makkah al-Mukarramah|Makkah]] to Madīnah, and that «Wherever you turn, there is the Face of Allāh» (2:115) came down about this.[^musl700]
+
 [[Zayd b. Arqam]] ﵁ said that people used to speak to one another during the prayer until «Guard the prayers and the middle prayer, and stand before Allāh devoutly» (2:238) came down, and they were commanded to be silent.[^bukh4534] On the day of [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ said that the enemy had kept them from the middle prayer until the sun set.[^bukh4533]
 
 ## The goodly loan
@@ -120,6 +122,7 @@ At [[Ghazwat Ḥunayn|Ḥunayn]] the companions of Sūrat al-Baqarah were called
 - Ibn Ḥajar, *al-Iṣābah*
 
 [^bukh399]: *Ṣaḥīḥ al-Bukhārī*, no. 399.
+[^bukh402]: *Ṣaḥīḥ al-Bukhārī*, no. 402.
 [^bukh1643]: *Ṣaḥīḥ al-Bukhārī*, no. 1643.
 [^bukh2311]: *Ṣaḥīḥ al-Bukhārī*, no. 2311.
 [^bukh4483]: *Ṣaḥīḥ al-Bukhārī*, no. 4483.
@@ -144,6 +147,7 @@ At [[Ghazwat Ḥunayn|Ḥunayn]] the companions of Sūrat al-Baqarah were called
 [^bukh5018]: *Ṣaḥīḥ al-Bukhārī*, no. 5018.
 [^musl125]: *Ṣaḥīḥ Muslim*, no. 125.
 [^musl302]: *Ṣaḥīḥ Muslim*, no. 302.
+[^musl700]: *Ṣaḥīḥ Muslim*, no. 700.
 [^musl780]: *Ṣaḥīḥ Muslim*, no. 780.
 [^musl810]: *Ṣaḥīḥ Muslim*, no. 810.
 [^s2.230]: *Subul al-Hudā*, 2:230, from Muslim.
