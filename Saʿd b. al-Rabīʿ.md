@@ -1,7 +1,6 @@
 ---
 title: Saʿd b. al-Rabīʿ
 arabic: سعد بن الربيع
-kunya: Abū ʿAmr
 type: person
 tags:
   - person
@@ -12,64 +11,67 @@ tags:
   - naqib
   - martyr
   - unverified
-birth: ~30 BH (592 CE, Yathrib)
-death: 3 AH (625 CE, Martyred at Ghazwat Uḥud)
+nisbah: al-Anṣārī al-Khazrajī
+death: Martyred at Uḥud
+death_place: "[[Ghazwat Uḥud|Uḥud]]"
+spouse: ʿAmrah bt. Ḥazm
+children:
+  - Umm Saʿd
+role: Naqīb of the Anṣār
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
   - "[[Ghazwat Uḥud]]"
-role_in_seerah:
-  - "Naqīb of the Khazraj at the Second Pledge of al-ʿAqabah"
-  - "Pact of Fraternization ([[al-Muʾākhāh]]) with [[ʿAbd al-Raḥmān b. ʿAwf]]"
-  - "Heroic Martyrdom at Uḥud"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, p. 365; vol. 4, pp. 102, 222); [[al-Iṣābah]] (3:49–50, entry 3160)"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]], 3:49–50 (no. 3160)"
 ---
 
-# Saʿd b. al-Rabīʿ (سعد بن الربيع الخزرجي) ﵁
-*Abū ʿAmr al-Anṣārī al-Khazrajī — Naqīb of al-ʿAqabah, Exemplar of Altruism, and Martyr of Uḥud*
+# Saʿd b. al-Rabīʿ (سعد بن الربيع) ﵁
+*Anṣārī naqīb of the Khazraj, martyred at Uḥud*
 
-## 1. Lineage & Leadership in Yathrib
-He is Saʿd b. al-Rabīʿ b. ʿAmr b. Abī Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj al-Anṣārī al-Khazrajī (kunya: Abū ʿAmr) (*al-Iṣābah*, 3:49). He was one of the twelve chosen leaders (**[[al-Nuqabāʾ]]**) appointed at [[Bayʿat al-ʿAqabah al-Thāniyah]], representing the Khazraj (*al-Iṣābah*, 3:49). 
+Saʿd b. al-Rabīʿ al-Anṣārī al-Khazrajī ﵁ was one of the [[al-Nuqabāʾ|nuqabāʾ]] (chosen leaders) of the [[al-Anṣār|Anṣār]].[^i3.49] He offered to share his wealth with [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, to whom the Prophet ﷺ had paired him in brotherhood,[^bukh2048] and he was martyred at [[Ghazwat Uḥud|Uḥud]].[^i3.50]
 
-He was married to **ʿAmrah bint Ḥazm**, with whom he had a daughter, Umm Saʿd (*al-Iṣābah*, 3:49–50). He was among the wealthiest and most esteemed chieftains of the Khazraj in pre-Islamic Yathrib (*Subul al-Hudā*, 3:365).
+## Lineage
+He was Saʿd b. al-Rabīʿ b. ʿAmr b. Abī Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj.[^i3.49] One commentator on the Qurʾān called him Asʿad, which Ibn Ḥajar judges a corruption of his name.[^i3.50]
 
-## 2. The Fraternization (*al-Muʾākhāh*) with ʿAbd al-Raḥmān b. ʿAwf
-Following [[al-Hijrah ilā al-Madīnah]], the Messenger of Allāh ﷺ established institutional brotherhood (**[[al-Muʾākhāh]]**) between the Muhājirūn and the Anṣār. He paired Saʿd b. al-Rabīʿ with **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁ (*Subul al-Hudā*, 3:365; *al-Iṣābah*, 3:49).
+## Al-ʿAqabah
+At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]] the Prophet ﷺ asked for twelve *naqībs* to be brought out to him, to have charge of their people. Saʿd was among the nine from the [[al-Khazraj|Khazraj]].[^s3.204]
 
-Saʿd offered an unmatched demonstration of Qurʾānic altruism (*īthār*), saying to ʿAbd al-Raḥmān:
-> *"I am the wealthiest among the Anṣār; I will divide half of my wealth with you. And I have two wives; see which of them is more pleasing to you so that I may divorce her, and when her waiting period ends, you may marry her!"* (*al-Iṣābah*, 3:49; *Subul al-Hudā*, 3:365).
+## Brotherhood with ʿAbd al-Raḥmān b. ʿAwf
+When ʿAbd al-Raḥmān b. ʿAwf came to [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ paired him in [[al-Muʾākhāh|brotherhood]] with Saʿd, who was a man of wealth.[^bukh2049] Saʿd said to him: "I am the wealthiest of the Anṣār, so I will divide half my property for you. Look which of my two wives you like and I will give her up for you, and when she is free to marry you may marry her." ʿAbd al-Raḥmān replied that he had no need of that and asked whether there was a market where there was trade.[^bukh2048] In another report he said: "May Allāh bless you in your family."[^bukh3781]
 
-ʿAbd al-Raḥmān was deeply moved by his sublime generosity, supplicated for blessings upon him, and replied:
-> «بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ، دُلُّونِي عَلَى السُّوقِ!»
-> *"May Allāh bless you in your family and your wealth! Direct me instead to the marketplace!"* (*al-Iṣābah*, 3:49).
+## Badr and Uḥud
+Saʿd was present at [[Ghazwat Badr al-Kubrā|Badr]].[^s4.102] At Uḥud he was among those who fought with great distinction.[^s4.193]
 
-## 3. Battles of Badr and Uḥud
-- **Presence at Badr (2 AH)**: Saʿd fought at **[[Ghazwat Badr al-Kubrā]]**; the classical register of the Badriyyūn records him among the foremost combatants of the Khazraj (*Subul al-Hudā*, 4:102; *al-Iṣābah*, 3:49).
-- **Martyrdom at Uḥud (3 AH)**: At **[[Ghazwat Uḥud]]**, Saʿd fought heroically amidst the tumult until he fell mortally wounded on the field (*Subul al-Hudā*, 4:222).
+After the fighting the Prophet ﷺ asked who would find out whether Saʿd was among the living or the dead, for he had seen twelve spears levelled at him.[^s4.221] In the account of [[Zayd b. Thābit]] ﵁, the Prophet ﷺ sent him to look for Saʿd, to greet him and ask how he found himself. Zayd found him at his last breath, with seventy wounds from spears, swords and arrows. Saʿd said that he was among the dead, and sent his greeting to the Prophet ﷺ: "May Allāh reward you on our behalf with the best He has rewarded a prophet on behalf of his community." He added that he could smell the fragrance of Paradise. To his people he sent word that they would have no excuse before Allāh if the Messenger of Allāh ﷺ were reached while an eye among them still blinked. He died soon afterwards, and the Prophet ﷺ was told what had happened.[^s4.222]
 
-## 4. The Final Testament & Prophetic Elegy
-Following the conclusion of the battle, the Messenger of Allāh ﷺ said:
-> «مَنْ رَجُلٌ يَنْظُرُ لِي مَا فَعَلَ سَعْدُ بْنُ الرَّبِيعِ، أَفِي الْأَحْيَاءِ هُوَ أَمْ فِي الْأَمْوَاتِ؟»
-> *"Who will search for me what has become of Saʿd b. al-Rabīʿ, whether he is among the living or the dead?"* (*Subul al-Hudā*, 4:222; *al-Iṣābah*, 3:49).
+In another report the man who went said, "I, O Messenger of Allāh", and searched among the slain until he found him. Saʿd told him that he had been stabbed twelve times and pierced in his vital places, and that his people would have no excuse before Allāh if the Messenger of Allāh ﷺ were killed while one of them was alive.[^i3.49] Abū ʿUmar said that he knew no connected chain for this report, though it is preserved among the scholars of the *sīrah*. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that a report of Anas in the *Ṣaḥīḥ* supports part of it.[^i3.49b]
 
-**[[Zayd b. Thābit]]** ﵁ (and in other transmissions, **[[Ubayy b. Kaʿb]]** ﵁) went out among the slain (*Subul al-Hudā*, 4:222; *al-Iṣābah*, 3:49). He discovered Saʿd in his final moments, having sustained twelve spear-thrusts according to one account (*al-Iṣābah*, 3:49), or seventy wounds between sword-strikes, spear-thrusts, and arrow-hits according to al-Ṣāliḥī (*Subul al-Hudā*, 4:222).
+The man is unnamed in that report.[^i3.49] Al-Wāqidī says he was [[Muḥammad b. Maslamah]] ﵁, Abū ʿUmar that he was [[Ubayy b. Kaʿb]] ﵁,[^s4.221] and Ibn al-Athīr likewise names Ubayy,[^i3.49] while in the other account Zayd b. Thābit himself says he was sent.[^s4.222]
 
-When Zayd conveyed the greetings of the Prophet ﷺ and asked of his condition, Saʿd replied: *“I am among the dead!”* (*Subul al-Hudā*, 4:222). He then uttered his immortal parting message to the Muslim community:
-> «عَلَى رَسُولِ اللَّهِ ﷺ السَّلَامُ، وَعَلَيْكَ السَّلَامُ! قُلْ لَهُ: يَا رَسُولَ اللَّهِ، إِنِّي أَجِدُ رِيحَ الْجَنَّةِ! وَقُلْ لِقَوْمِي الْأَنْصَارِ: لَا عُذْرَ لَكُمْ عِنْدَ اللَّهِ إِنْ خُلِصَ إِلَى رَسُولِ اللَّهِ ﷺ وَفِيكُمْ عَيْنٌ تَطْرِفُ!»
-> *"Upon the Messenger of Allāh ﷺ be peace, and upon you be peace! Tell him: 'O Messenger of Allāh, I perceive the fragrance of Paradise!' And tell my people the Anṣār: 'You have no excuse before Allāh if harm reaches the Messenger of Allāh ﷺ while a single eye among you still blinks!'"* (*Subul al-Hudā*, 4:222; *al-Iṣābah*, 3:49).
+All are agreed that Saʿd was martyred at Uḥud.[^i3.50]
 
-With these words, Saʿd breathed his last. When his testament was related to the Messenger of Allāh ﷺ, the Prophet ﷺ supplicated:
-> «رَحِمَهُ اللَّهُ، نَصَحَ لِلَّهِ وَلِرَسُولِهِ حَيًّا وَمَيِّتًا!»
-> *"May Allāh have mercy upon him; he was sincere to Allāh and His Messenger both in life and in death!"* (*Subul al-Hudā*, 4:222).
+## Family
+ʿAmrah bt. Ḥazm was his wife and bore him a daughter. After he was killed at Uḥud, ʿAmrah came to the Prophet ﷺ asking for her daughter's inheritance, and the verse "They ask you for a ruling concerning women" ([[Sūrat al-Nisāʾ|al-Nisāʾ]] 127) came down about her.[^i3.50] Muqātil held that another verse of the same sūrah, "Men are in charge of women" (al-Nisāʾ 34), came down about Saʿd.[^i3.50a]
 
-## 5. Familial Legacy & Revelation on Inheritance
-Following Saʿd's martyrdom, his widow ʿAmrah bint Ḥazm brought their daughter to the Prophet ﷺ seeking clarification on inheritance rights, as the paternal relatives had claimed the estate according to pre-Islamic custom (*al-Iṣābah*, 3:50). In response, Allāh revealed the legal rulings concerning female heirs:
-> «يَسْتَفْتُونَكَ فِي النِّسَاءِ...»
-> (*“They ask you for a legal ruling concerning women...”* — Qurʾān 4:127) (*al-Iṣābah*, 3:50).
+His daughter Umm Saʿd was an orphan in the care of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. Her mother was Khallādah bt. Anas b. Sinān of [[Banū Sāʿidah]], who gave birth to her some months after Saʿd was killed.[^i8.401] Umm Saʿd was married to Zayd b. Thābit.[^i8.401]
 
-Years later during the Caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁, Saʿd's daughter Umm Saʿd entered upon the Caliph (*al-Iṣābah*, 3:49). Abū Bakr immediately removed his outer mantle and spread it out upon the floor for her to sit upon in honor (*al-Iṣābah*, 3:49). When **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ inquired regarding her identity, Abū Bakr replied:
-> *"This is the daughter of a man who was better than me and you! A man who was taken during the lifetime of the Messenger of Allāh ﷺ and took his place in Paradise, while you and I remained behind!"* (*al-Iṣābah*, 3:49).
+Umm Saʿd once came in to Abū Bakr, who spread his garment for her to sit on. When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked who she was, Abū Bakr said that she was the daughter of one who was better than both of them, a man who had died in the time of the Messenger of Allāh ﷺ and taken his seat in Paradise, while the two of them remained.[^i3.49a] In another report a man found Abū Bakr with a little daughter of Saʿd on his chest, kissing her, and was told that she was the daughter of a man better than Abū Bakr: a *naqīb* at al-ʿAqabah who had been at Badr and was martyred at Uḥud.[^s4.222]
 
-## 6. Classical References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 3, pp. 49–50 (entry no. 3160).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 3, p. 365 (*al-Muʾākhāh bayna Saʿd b. al-Rabīʿ wa-ʿAbd al-Raḥmān b. ʿAwf*).
-3. *Subul al-Hudā*, vol. 4, p. 102 (*Shuhadāʾ wa-Ahl Badr*); vol. 4, p. 222 (*Istishhād Saʿd b. al-Rabīʿ bi-Uḥud*).
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^i3.49]: *al-Iṣābah*, no. 3160 (3:49); the report of the search is from Mālik's *al-Muwaṭṭaʾ*, from Yaḥyā b. Saʿīd.
+[^i3.49a]: *al-Iṣābah*, no. 3160 (3:49), from al-Ṭabarānī, by way of Khārijah b. Zayd b. Thābit from Umm Saʿd.
+[^i3.49b]: *al-Iṣābah*, no. 3160 (3:49).
+[^i3.50]: *al-Iṣābah*, no. 3160 (3:50); the report of ʿAmrah is from Ismāʿīl al-Qāḍī. One manuscript reads "her father's" inheritance (3:50 n. 1, taḥqīq).
+[^i3.50a]: *al-Iṣābah*, no. 3160 (3:50), from Muqātil's *Tafsīr*.
+[^i8.401]: *al-Iṣābah*, no. 12050 (8:401); her being in Abū Bakr's care from Abū Dāwūd's report, by way of Dāwūd b. al-Ḥuṣayn; her mother, birth and marriage from Ibn Saʿd.
+[^bukh2048]: *Ṣaḥīḥ al-Bukhārī*, no. 2048.
+[^bukh2049]: *Ṣaḥīḥ al-Bukhārī*, no. 2049.
+[^bukh3781]: *Ṣaḥīḥ al-Bukhārī*, no. 3781.
+[^s3.204]: *Subul al-Hudā*, 3:204.
+[^s4.102]: *Subul al-Hudā*, 4:102.
+[^s4.193]: *Subul al-Hudā*, 4:193.
+[^s4.221]: *Subul al-Hudā*, 4:221; the Prophet's ﷺ question from al-Ḥākim, al-Bayhaqī and Ibn Isḥāq.
+[^s4.222]: *Subul al-Hudā*, 4:222; Zayd's report from al-Ḥākim and al-Bayhaqī, the report of Abū Bakr from Ibn Hishām.
