@@ -2824,3 +2824,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿĀmir b. Fuhayrah
 - 2026-12-24 · ledger · K4093.01 — «أخو عائشة لأمها» is nominative, and the former owner is printed ʿAbdullāh b. al-Ṭufayl b. Sakhbarah (al-Ṭufayl b. ʿAbdullāh, I3.482.09; al-Ṭufayl b. al-Ḥārith, B8.343.02); reading taken: the owner as al-Bukhārī has him, the others as other reports
 - 2026-12-24 · ledger · B8.343.05 — brotherhood with Aws b. Muʿādh, against al-Ḥārith b. al-Ṣimmah (S3.367.08); reading taken: both reported
+## Ḥassān b. Thābit
+
+- 2026-12-24 · ledger · I2.55.08 — «وكان مع ذلك جبانا» follows Abū ʿUbaydah's words and may or may not be his; reading taken: stated in the entry with no speaker named
+- 2026-12-24 · ledger · I2.56.10 — who added "120 years" is unclear (Ibn al-Barqī or Ibn Hishām); reading taken: both named as possible, no speaker to be named in the note
+- 2026-12-24 · rewrite · S5.104.06 / I3.52.07 — the *Dīwān* ties the "al-Miqdād's horsemen" line to ʿUyaynah's raid and *Subul* to the verses on Dhū Qarad; reading taken: the two are told as one episode
+- 2026-12-24 · verify · B10.421.03 — al-Wāqidī's "none of the Anṣār held back without pledging" sits beside his own list of seven who did not, which names Anṣārīs (Zayd b. Thābit, Muḥammad b. Maslamah); reading taken: the sentence is reported as al-Wāqidī's, with "as far as is known"
