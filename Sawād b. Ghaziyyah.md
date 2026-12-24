@@ -36,13 +36,13 @@ In the battle Sawād took Khālid b. Hishām al-Makhzūmī captive.[^i3.180]
 
 ## Governor over Khaybar
 
-The Prophet ﷺ sent Sawād and made him governor over Khaybar, and Sawād came to him with *janīb* dates.[^i3.181] In the Ṣaḥīḥayn the governor is not named but called the man of [[Banū ʿAdī]], of the Anṣār.[^i3.181][^bukh7350][^musl1593] The Prophet ﷺ asked him whether all the dates of Khaybar were like these. He answered: "No, by Allāh, Messenger of Allāh; we buy a *ṣāʿ* for two *ṣāʿ*s of *jamʿ*," which is a poor date.[^bukh7350][^musl1593b] The Prophet ﷺ said: "Do not do that, but like for like; or sell this and buy of that with its price; and likewise with what is weighed."[^bukh7350] In another report he told him to sell the *jamʿ* for dirhams and then buy *janīb* with the dirhams.[^bukh4244]
+The Prophet ﷺ sent Sawād and made him governor over Khaybar, and Sawād came to him with *janīb* dates,[^i3.181] a kind of the best dates.[^musl1593b] In the Ṣaḥīḥayn the governor is not named but called the man of Banū ʿAdī, of the Anṣār.[^i3.181][^bukh7350][^musl1593] The Prophet ﷺ asked him whether all the dates of Khaybar were like these. He answered: "No, by Allāh, Messenger of Allāh; we buy a *ṣāʿ* for two *ṣāʿ*s of *jamʿ*," which is a poor date.[^bukh7350][^musl1593b] The Prophet ﷺ said: "Do not do that, but like for like; or sell this and buy of that with its price; and likewise with what is weighed."[^bukh7350] In another report he told him to sell the *jamʿ* for dirhams and then buy *janīb* with the dirhams.[^bukh4244]
 
 ## Differences in the reports
 
-The well-known view is that the *wāw* in his name is single; [[al-Suhaylī]] reported it doubled.[^i3.180] The report naming him as governor was narrated by al-Dāraquṭnī from [[Abū Hurayrah]] and [[Abū Saʿīd al-Khudrī]]. Some copies of al-Dāraquṭnī have "Sawwār", which Abū ʿUmar considered a miscopying, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that Ibn Shāhīn transmitted the name correctly. A report in al-Khaṭīb's *al-Mubhamāt* names the governor over Khaybar as "so-and-so b. Ṣaʿṣaʿah".[^i3.181]
+The well-known view is that the *wāw* in his name is single; [[al-Suhaylī]] reported it doubled.[^i3.180] The report naming him as governor was narrated by al-Dāraquṭnī from [[Abū Hurayrah]] and [[Abū Saʿīd al-Khudrī]]. Some copies of al-Dāraquṭnī have "Sawwār", which Abū ʿUmar considered a miscopying; Ibn Shāhīn transmitted the report from al-Dāraquṭnī's own shaykh with the name in its correct form. A report in al-Khaṭīb's *al-Mubhamāt* names the governor over Khaybar as "so-and-so b. Ṣaʿṣaʿah".[^i3.181]
 
-In another report the Prophet ﷺ struck Sawād with a date-bunch stalk, and the story follows; no place or occasion is given. A version from al-Ḥasan says that the man struck was Sawādah b. ʿAmr. In a further report from al-Ḥasan, Sawādah used to wear the perfume *khalūq* and the Prophet ﷺ forbade him; one day, meeting him, he prodded him in the belly with a palm branch, and when Sawādah asked to retaliate he uncovered his belly, and Sawādah threw down the branch and began kissing him. Abū ʿUmar said that the story of the retaliation has been told of Sawād b. ʿAmr. Ibn Ḥajar holds that it is not impossible that it happened more than once, especially as the cause differs.[^i3.181]
+In another report the Prophet ﷺ struck Sawād with a date-bunch stalk, and the story of the retaliation follows. A version from al-Ḥasan says that the man struck was Sawādah b. ʿAmr. In a further report from al-Ḥasan, Sawādah used to wear the perfume *khalūq* and the Prophet ﷺ forbade him; one day, meeting him, he prodded him in the belly with a palm branch, and when Sawādah asked to retaliate he uncovered his belly, and Sawādah threw down the branch and began kissing him. Al-Ḥasan said: "Islam held him back." Abū ʿUmar said that the story of the retaliation has been told of Sawād b. ʿAmr. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that it is not impossible that it happened more than once, especially as the cause differs.[^i3.181]
 
 ## References
 
@@ -52,7 +52,7 @@ In another report the Prophet ﷺ struck Sawād with a date-bunch stalk, and the
 - [[al-Iṣābah fī Tamyīz al-Ṣaḥābah|*al-Iṣābah fī Tamyīz al-Ṣaḥābah*]]
 
 [^i3.180]: *al-Iṣābah*, no. 3595 (3:180), with the report on Badr from Abū Ḥātim.
-[^i3.181]: *al-Iṣābah*, no. 3595 (3:181); the retaliation at Badr from Ibn Isḥāq.
+[^i3.181]: *al-Iṣābah*, no. 3595 (3:181); the governorship from al-Dāraquṭnī, the retaliation at Badr from Ibn Isḥāq, the other reports of retaliation from ʿAbd al-Razzāq and al-Baghawī.
 [^s4.33]: *Subul al-Hudā*, 4:33.
 [^s4.34]: *Subul al-Hudā*, 4:34.
 [^bukh7350]: *Ṣaḥīḥ al-Bukhārī*, no. 7350.
