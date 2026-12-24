@@ -60,7 +60,9 @@ In [[Ḥādithat al-Ifk|the affair of the slander]] al-Aws and al-Khazraj rose a
 
 At [[Fatḥ Makkah|the Conquest of Makkah]] Saʿd b. ʿUbādah carried the banner of the Anṣār.[^bukh4280] Some of them said that longing for his town and pity for his clan had taken hold of the Prophet ﷺ; he answered that he had emigrated to Allāh and to them, and that his life was their life and his death their death.[^musl1780]
 
-When he later gave men of [[Quraysh]] a hundred camels each from the spoils of [[Banū Hawāzin|Hawāzin]] after [[Ghazwat Ḥunayn|Ḥunayn]], some of the Anṣār complained.[^musl1059] He gathered them and reminded them that Allāh had guided, enriched and united them through him. He asked whether they were not content that others should go off with sheep and camels while they took the Messenger of Allāh to their homes. "The Anṣār", he said, "are the garment next to the body, and the people the outer garment."[^musl1061] In a report of Anas the complaint is dated to the day of the conquest of Makkah.[^bukh3778]
+On the day of [[Ghazwat Ḥunayn|Ḥunayn]], when [[Banū Hawāzin|Hawāzin]] and Ghaṭafān advanced with their children and livestock, those with the Prophet ﷺ turned back from him until he was left alone. He called to the Anṣār, and they answered, "At your service, O Messenger of Allāh! Be glad, we are with you." He dismounted from his white mule and said, "I am the servant of Allāh and His Messenger", and the polytheists were defeated.[^musl1059]
+
+When he later gave men of [[Quraysh]] a hundred camels each from the spoils of Hawāzin, some of the Anṣār complained.[^musl1059] He gathered them and reminded them that Allāh had guided, enriched and united them through him. He asked whether they were not content that others should go off with sheep and camels while they took the Messenger of Allāh to their homes. "The Anṣār", he said, "are the garment next to the body, and the people the outer garment."[^musl1061] In a report of Anas the complaint is dated to the day of the conquest of Makkah.[^bukh3778]
 
 ## Their standing
 

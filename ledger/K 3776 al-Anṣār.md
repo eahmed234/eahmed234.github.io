@@ -108,6 +108,22 @@ Anas: the Prophet ﷺ saw children and women coming from a wedding.
 > اللهم! أنتم من أحب الناس إلي. اللهم! أنتم من أحب الناس إلي" يعني الأنصار
 "O Allāh, you are among the dearest of people to me", twice, meaning the Anṣār.
 
+### M1059.02 · matn · plain
+> لما كان يوم حنين أقبلت هوازن وغطفان، بذراريهم ونعمهم
+Anas: on the day of Ḥunayn, Hawāzin and Ghaṭafān advanced with their children and their livestock.
+
+### M1059.03 · matn · plain
+> فأدبروا عنه. حتى بقي وحده
+(Those with the Prophet ﷺ) turned back from him until he was left alone.
+
+### M1059.04 · matn · plain
+> يا معشر الأنصار! " فقالوا: لبيك، يا رسول الله! أبشر نحن معك
+He called, "O company of the Anṣār!" They said, "At your service, O Messenger of Allāh! Be glad, we are with you."
+
+### M1059.05 · matn · plain
+> وهو على بغلة بيضاء. فنزل فقال: أنا عبد الله ورسوله. فانهزم المشركون
+He was on a white mule; he dismounted and said, "I am the servant of Allāh and His Messenger," and the polytheists were defeated.
+
 ## From *Subul al-Hudā* (added at verification)
 
 ### S3.283.01 · matn · via
