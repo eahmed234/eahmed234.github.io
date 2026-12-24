@@ -2007,3 +2007,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · B10.403.01 — ʿAbd al-Raḥmān b. Sahl, not al-Mughīrah, is said to have been put over al-Baṣrah after ʿUtbah's death (the sentence may be Ibn ʿAbd al-Barr's); reading taken: al-Mughīrah stated, the other added as "it is also said"
 - 2026-12-23 · verify · I3.78 — Abū ʿUmar says the mawlā Saʿd was at Badr, while Ibn Isḥāq names only «حبابا» (printed «خباب» at B 10:88) among ʿUtbah's mawālī there; reading taken: Khabbāb stated from B 10:88, nothing said of Saʿd at Badr
 - 2026-12-23 · fix · B9.640.01 — ledger has no entry for the letter's third step «وإلا فالسيف في غير هوادة» (the snippet stops before it); reading taken: the note adds "otherwise turning to the sword without leniency" from B 9:640
+
+## ʿAbdullāh b. Rawāḥah
+- 2026-12-23 · ledger · I4.73.05 — the Jew's name is printed «أسير بن رفرام» (a variant «ورام» is noted by the editors); reading taken: written Usayr b. Rifrām as printed
+- 2026-12-23 · ledger · I4.74.02 — the reply «قلت: نعم، فقمعني بها» is as printed and may be missing words; reading taken: rendered as printed, "I said, 'Yes', and he struck me down with it"
+- 2026-12-23 · ledger · K1155.01 — the page does not make plain whether «إن أخا لكم لا يقول الرفث» is the Prophet's ﷺ word or Abū Hurayrah's; reading taken: reported as Abū Hurayrah's telling, the speaker of the sentence left open
+- 2026-12-23 · rewrite · I4.73.05 / S 6:111–112 — *al-Iṣābah* says Ibn Rawāḥah killed Usayr; *Subul*, from ʿAbdullāh b. Unays, has Ibn Unays strike him down; reading taken: the *Subul* account, naming him b. Rizām as *Subul* does
+- 2026-12-23 · verify · I4.73.10 — *al-Iṣābah* prints «أجلسوه» ("seat him"), the editors' note «أجلسوا», *Subul* 2:91 «اجلسوا» ("sit down"); reading taken: the note says he "heard him give the word to sit"
