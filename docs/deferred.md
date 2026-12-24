@@ -2452,3 +2452,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Qutham b. al-ʿAbbās
 - 2026-12-24 · ledger · I5.320.08 — «وأن الذي قبله يدل على أن سنه…» does not identify what comes before; reading taken: rendered as printed, the age read as Qutham's
 - 2026-12-24 · ledger · I5.321.09 — «قلت: الله ورسوله أعلم بالخبر» may be the report's narrator or Ibn Ḥajar, and «بالخبر» may be a misprint; reading taken: no speaker named, kept as printed
+- 2026-12-24 · ledger · S11.120.01 — the print has «سهيل بن عثمان», «سعدا» and «سعيد» for the governor of Khurāsān; reading taken: Saʿīd b. ʿUthmān, as *al-Iṣābah* 5:321 prints it
+- 2026-12-24 · rewrite · S11.119.02 — Qutham is called foster-brother of al-Ḥusayn, while the report of Umm al-Faḍl names al-Ḥasan; reading taken: al-Ḥasan nursed with him, "also called the foster-brother of al-Ḥusayn"
+- 2026-12-24 · rewrite · B11.303.01 — his death stands in a list of the dead before the year 56, B11.305.01 places the Samarqand campaign in 56; reading taken: 56 AH for the campaign, "it is said" he died in it, no death year in frontmatter

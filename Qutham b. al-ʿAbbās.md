@@ -12,38 +12,72 @@ tags:
   - quraysh
   - ahl_al_bayt
   - unverified
-clan: "Banū Hāshim (Quraysh)"
-relation: "First cousin of the Prophet ﷺ; foster-brother of al-Ḥasan b. ʿAlī"
-death: "Martyred at Samarqand during the Caliphate of Muʿāwiyah (under Saʿīd b. ʿUthmān)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 11, p. 129; vol. 12, pp. 324, 336, 339); [[al-Iṣābah]] (vol. 5, pp. 320–321, no. 7096)"
+clan: "[[Banū Hāshim]]"
+father: "[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]"
+mother: "Umm al-Faḍl"
+siblings:
+  - "[[ʿAbdullāh b. ʿAbbās]]"
+relation: "Cousin of the Prophet ﷺ"
+death_place: "Samarqand"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (5:320–321, no. 7096); [[Subul al-Hudā war-Rashād]] (11:119–120)"
 ---
 
 # Qutham b. al-ʿAbbās (قثم بن العباس)
-*Cousin of the Prophet ﷺ, the Last Person to Touch his Blessed Body in the Noble Grave, and Martyr of Samarqand*
+*Cousin of the Prophet ﷺ, who resembled him and went down into his grave*
 
-## 1. Lineage, Resemblance, and Fosterage
-His full genealogy is recorded by Ibn Ḥajar as:
-**Qutham b. al-ʿAbbās b. ʿAbd al-Muṭṭalib b. Hāshim al-Qurashī al-Hāshimī** (*al-Iṣābah*, 5:320, no. 7096).
+Qutham b. al-ʿAbbās b. ʿAbd al-Muṭṭalib b. Hāshim was a cousin of the Prophet ﷺ who resembled him and is reported to have been the last person in contact with him at his burial.[^i5.320][^s12.338] He governed [[Makkah al-Mukarramah|Makkah]] for [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and died at Samarqand in the days of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i5.321][^s11.120]
 
-He was the first cousin of the Messenger of Allāh ﷺ, born to **[[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]]** ﵁ and **[[Umm al-Faḍl|Umm al-Faḍl Lubābah al-Kubrā]]** ﵂, and the full brother of **[[ʿAbdullāh b. ʿAbbās]]** ﵄ and **[[al-Faḍl b. al-ʿAbbās]]**. He bore an extraordinary physical resemblance to the Prophet ﷺ (*al-Iṣābah*, 5:320). When Fāṭimah al-Zahrāʾ ﵂ gave birth to **[[al-Ḥasan b. ʿAlī]]**, Umm al-Faḍl fostered and nursed al-Ḥasan alongside her infant son Qutham, making them foster-brothers through suckling (*al-Iṣābah*, 5:320).
+## Family
 
-In *Ṣaḥīḥ al-Bukhārī*, ʿAbdullāh b. Jaʿfar ﵄ related:
-> «لو رأيتني وقثم بن العباس وعبيد الله بن العباس نلعب، إذ مرّ النبيّ ﷺ على دابته فقال: ارفعوا هذا إليّ، فحملني أمامه، ثم قال لقثم: ارفعوا هذا إليّ، فحمله وراءه»
-> *"You should have seen me, Qutham b. al-ʿAbbās, and ʿUbaydullāh b. al-ʿAbbās playing as youths when the Prophet ﷺ passed by on his mount; he said, 'Lift this one up to me,' and seated me in front of him, then said of Qutham, 'Lift this one up to me,' and seated him behind him on his mount."* (*al-Iṣābah*, 5:321; *Ṣaḥīḥ al-Bukhārī*)
+His father was [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, the uncle of the Prophet ﷺ, and his mother was Umm al-Faḍl; [[ʿAbdullāh b. ʿAbbās|ʿAbdullāh]] ﵁ was among his brothers.[^i5.320][^s12.324] When he was small, al-ʿAbbās would hold him to his chest and recite verses calling him the likeness of a noble man.[^s11.119] Ibn al-Sakan and others said that he resembled the Prophet ﷺ.[^i5.320]
 
-## 2. Washing and Burial of the Prophet ﷺ
-Upon the demise of the Prophet ﷺ, Qutham was among the intimate group of the Prophetic household who washed his blessed body alongside his father al-ʿAbbās, his brother al-Faḍl, **[[ʿAlī b. Abī Ṭālib]]**, **[[Usāmah b. Zayd]]**, **[[Shuqrān]]**, and **[[Aws b. Khawlī]]** (*Subul al-Hudā*, 12:324; *al-Iṣābah*, 5:320).
+Umm al-Faḍl told the Prophet ﷺ that she had dreamed that one of his limbs was in her house. He told her that she had seen something good: [[Fāṭimah al-Zahrāʾ|Fāṭimah]] would give birth to a boy, whom she would nurse with the milk of her son Qutham. [[al-Ḥasan b. ʿAlī|Al-Ḥasan]] ﵁ was then born, and she nursed him.[^i5.320][^s11.119] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] infers from this that al-Ḥasan was younger than Qutham, and concludes that Qutham was more than eight years old at the end of the Prophet's ﷺ life.[^i5.320][^i5.321] He is also called the foster-brother of [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵁.[^s11.119]
 
-When the Prophet ﷺ was placed into the sacred grave, Qutham descended into the *laḥd* with ʿAlī, al-Faḍl, Shuqrān, and Aws. When they completed the burial, Qutham was the very last person to climb out of the grave, having adjusted the burial mantle and touched the Prophet's skin. ʿAlī b. Abī Ṭālib ﵁ affirmed:
-> «كَانَ قُثَمُ أَحْدَثَ النَّاسِ عَهْدًا بِرَسُولِ اللهِ ﷺ»
-> *"Qutham was the last of all mankind to be in physical contact with the Messenger of Allāh ﷺ."* (*Subul al-Hudā*, 12:339; *al-Iṣābah*, 5:320)
+## With the Prophet ﷺ
 
-## 3. Governorship of Makkah and Martyrdom at Samarqand
-During the Caliphate of **[[ʿAlī b. Abī Ṭālib]]** ﵁, ʿAlī appointed Qutham as the governor of **[[Makkah al-Mukarramah|Makkah]]**, replacing Khālid b. al-ʿĀṣ al-Makhzūmī (*al-Iṣābah*, 5:321).
+[[ʿAbdullāh b. Jaʿfar]] ﵁ recalled that he, Qutham and ʿUbaydullāh b. al-ʿAbbās were playing when the Prophet ﷺ passed by on his mount. He said, "Lift this one up to me," and seated ʿAbdullāh in front of him, then said the same of Qutham and seated him behind. ʿUbaydullāh was dearer to al-ʿAbbās than Qutham, but the Prophet ﷺ did not hold back out of shyness before his uncle from carrying Qutham and leaving ʿUbaydullāh.[^i5.321][^s11.119]
 
-During the reign of Muʿāwiyah, Qutham joined the Islamic campaigns in Central Asia under the command of Saʿīd b. ʿUthmān b. ʿAffān. He advanced across Transoxiana to **Samarqand** (in modern Uzbekistan), where he achieved martyrdom in the path of Allāh (*al-Iṣābah*, 5:321).
+A list of the Prophet's ﷺ household who stood by him on the day of [[Ghazwat Ḥunayn|Ḥunayn]] includes Qutham. An objection recorded after the list, which does not say clearly whom it concerns, asks how one whom the historians counted as still small at the Prophet's ﷺ death could have been at [[Ḥunayn]].[^s5.329]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 11, p. 129 (biographical notice of the sons of al-ʿAbbās).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 12, pp. 324, 336, 339 (washing and burial of the Prophet ﷺ).
-3. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 5, pp. 320–321, no. 7096 (comprehensive biographical entry).
+Ibn al-Sakan and others held that it is not sound that Qutham heard ḥadīth from the Prophet ﷺ,[^i5.320] and Abū Bakr al-Bardījī mentions a statement that he was not a Companion. A narration from him is nonetheless mentioned by Zuhayr b. Muʿāwiyah from Abū Isḥāq al-Sabīʿī.[^i5.321]
+
+## The Prophet's ﷺ burial
+
+Qutham was one of the household present at the washing of the Prophet ﷺ, where he, al-ʿAbbās and [[al-Faḍl b. al-ʿAbbās|al-Faḍl]] ﵄ turned the body with ʿAlī, while [[Usāmah b. Zayd|Usāmah]] ﵁ and Ṣāliḥ, the Prophet's ﷺ freedman, poured the water.[^s12.324] He went down into the grave with ʿAlī, al-Faḍl and [[Shuqrān]] ﵃;[^s12.334] in a report from Ibn ʿAbbās, [[Aws b. Khawlī]] ﵁ was a fifth.[^s12.336]
+
+### The last in contact with him
+
+Some people from al-ʿIrāq came to ask ʿAlī about the claim of [[al-Mughīrah b. Shuʿbah|al-Mughīrah]] ﵁ to have been the last in contact with the Prophet ﷺ. ʿAlī answered that the last was Qutham.[^s12.338] Al-Mughīrah is reported to have said that he went down into the grave after something he had dropped and so touched the Prophet ﷺ.[^s12.338][^s12.339] Al-Ḥākim judged the soundest view to be that the last was Qutham. [[Ibn Kathīr]] rejected al-Mughīrah's claim on the ground that he had not attended the burial, but [[al-Ṣāliḥī]] found that ground open to objection.[^s12.339]
+
+## Under ʿAlī
+
+When ʿAlī became caliph he removed Khālid b. al-ʿĀṣ b. Hishām from Makkah and put Qutham in charge of it.[^i5.321] According to Khalīfah, ʿAlī had also put [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ over Makkah before Qutham.[^i7.274] Qutham was also ʿAlī's deputy over [[al-Madīnah al-Munawwarah|Madīnah]] when ʿAlī prepared to march against the people of al-Shām,[^b10.431] and he was his deputy in Makkah in 37 AH.[^b10.647] He led the pilgrimage as governor of Makkah.[^b10.668] In another season Yazīd b. Shajarah, sent by Muʿāwiyah to lead the pilgrimage, disputed the office with ʿAlī's man, and the two agreed on Shaybah b. ʿUthmān. Al-Wāqidī says that ʿAlī's man was ʿUbaydullāh; al-Madāʾinī says that it was Qutham.[^b10.679]
+
+## Death
+
+In the days of Muʿāwiyah, Qutham went to Khurāsān and Samarqand with Saʿīd b. ʿUthmān b. ʿAffān. On one campaign Saʿīd offered to assign him a hundred shares, and he answered that one share for himself and two for his horse were enough, the same as other Muslims received.[^i5.321][^s11.120] He died at Samarqand,[^s11.120] a martyr according to ʿAbdullāh b. Jaʿfar and Ibn Ḥibbān.[^i5.321] It is said that he was among those killed when Saʿīd fought the Turks near Samarqand in 56 AH.[^b11.305] He left no descendants.[^s11.120]
+
+A saying related of him is that the generous man is the one who gives when he is asked.[^s11.120]
+
+## References
+
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *Subul al-Hudā war-Rashād*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^i5.320]: *al-Iṣābah*, no. 7096 (5:320); the dream is from al-Baghawī.
+[^i5.321]: *al-Iṣābah*, no. 7096 (5:321); the riding report is from al-Bukhārī's *al-Tārīkh*, the appointment to Makkah from Khalīfah.
+[^i7.274]: *al-Iṣābah*, no. 10411 (7:274).
+[^s5.329]: *Subul al-Hudā*, 5:329; the objection is quoted from *al-Zahr*.
+[^s11.119]: *Subul al-Hudā*, 11:119, from Ibn Abī ʿĀṣim, Aḥmad, Ibn ʿAsākir and others.
+[^s11.120]: *Subul al-Hudā*, 11:120; the saying is from al-Balādhurī.
+[^s12.324]: *Subul al-Hudā*, 12:324, from Aḥmad.
+[^s12.334]: *Subul al-Hudā*, 12:334.
+[^s12.336]: *Subul al-Hudā*, 12:336, from al-Ḥākim and al-Bayhaqī.
+[^s12.338]: *Subul al-Hudā*, 12:338, from Aḥmad and others.
+[^s12.339]: *Subul al-Hudā*, 12:339.
+[^b10.431]: *al-Bidāyah wa-l-Nihāyah*, 10:431.
+[^b10.647]: *al-Bidāyah wa-l-Nihāyah*, 10:647, from Ibn Jarīr.
+[^b10.668]: *al-Bidāyah wa-l-Nihāyah*, 10:668, from Ibn Jarīr and others.
+[^b10.679]: *al-Bidāyah wa-l-Nihāyah*, 10:679.
+[^b11.305]: *al-Bidāyah wa-l-Nihāyah*, 11:305.
