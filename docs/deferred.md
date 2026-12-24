@@ -2730,3 +2730,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S1.69.01 — the matn prints «محمد بن عمر العدني», the editors' note 4 gives Muḥammad b. Yaḥyā b. Abī ʿUmar; reading taken: as printed, "Muḥammad b. ʿUmar al-ʿAdanī"
 ## Mūsā b. ʿUqbah
 - 2026-12-24 · ledger · B13.340.02 — whether «في قول» covers Mūsā b. ʿUqbah's death in 141 or only Abū Isḥāq al-Shaybānī's; reading taken: the qualifier is Abū Isḥāq al-Shaybānī's alone, and Mūsā b. ʿUqbah is listed among the dead of 141.
+## Wāqid b. ʿAbdillāh
+- 2026-12-24 · rewrite · I6.466.01 — the man who says he named a son after Wāqid is introduced at the foot of 6:465 and printed «ابن عمير» at 6:466; reading taken: "a man", not named
+- 2026-12-24 · rewrite · S6.16.10 — Wāqid is printed «الليثي» in the list of the party, «التميمي» elsewhere; reading taken: al-Tamīmī, al-Laythī not mentioned
+- 2026-12-24 · rewrite · B 10:206 — Ibn Kathīr's obituary gives Islam before Dār al-Arqam and brotherhood with Bishr b. al-Barāʾ, matters of the Prophet's ﷺ lifetime, for which al-Bidāyah is not a source here; reading taken: both left out
