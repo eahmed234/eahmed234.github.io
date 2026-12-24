@@ -2097,6 +2097,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.440.11 — «قيل» before the martyrdom in the riddah fighting may or may not cover the killer; reading taken: both kept as "it is said"
 - 2026-12-24 · ledger · I4.441.02 — Ibn al-Sakan distinguishes ʿUkkāshah al-Ghanmī from Ibn Miḥṣan, and Ibn Ḥajar says Ibn Miḥṣan may be so called; reading taken: the report is not attributed to Ibn Miḥṣan
 - 2026-12-24 · rewrite · I4.440.11, B9.501.13, S4.53.12 — *al-Iṣābah* gives the killing with «قيل», *al-Bidāyah* and *Subul* state it plainly; reading taken: stated as fact on B and S
+
+## Quṭbah b. Qatādah al-ʿUdhrī
+- 2026-12-24 · ledger · I5.340.01 — «وفيه يعدّ» after Ibn al-Athīr's suggestion is probably «وفيه بعد» ("that is unlikely"); reading taken: only the suggestion, no verdict on it
+- 2026-12-24 · ledger · I5.340.05 — «يفتخر بقتله بمشهد القوم» names no one killed and «بمشهد» is awkward; reading taken: boasting of a killing in the sight of the people, the man not named from this sentence
 - 2026-12-24 · rewrite · S4.53.12 — *Subul* prints «طلحة بن خويلد» for the killer; reading taken: the killer is named from B 9:501 (Ṭulayḥah), and S 4:53 is cited only for his death in the riddah
 - 2026-12-24 · rewrite · S 12:243 — a ḥadīth about one «عكاشة» asking retaliation from the Prophet ﷺ, graded *bāṭil*, does not say which ʿUkkāshah; reading taken: left out
 - 2026-12-24 · verify · S5.99.07 — the killer of Awbār and his son is printed «عكاشة بن حصن», while the horsemen listed at 5:97 include «عكاشة ابن محصن»; reading taken: told of Ibn Miḥṣan, the printed form given in the footnote, no authority named
