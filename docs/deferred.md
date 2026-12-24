@@ -2467,3 +2467,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. ʿAbdillāh b. Ubayy
 - 2026-12-24 · ledger · I4.134.01 — *al-Iṣābah* 4:134 prints «أنفا من ذهب» (a gold nose) after a knocked-out front tooth; *Subul* 12:208 has a gold tooth; reading taken: as printed on each page, both reported
 - 2026-12-24 · ledger · S11.432.01 — «روى البخاري … لو شئت لأتيتك برأسه» (*Subul* 11:432) not found in the Ṣaḥīḥ; reading taken: recorded as the page's ascription, not to be cited as al-Bukhārī's Ṣaḥīḥ
+
+## al-Barāʾ b. ʿĀzib
+- 2026-12-24 · ledger · I1.412.09 — the names «أبو جحيفة، وعبد الله بن يزيد الخطميّ…» run on with no words joining them to «وقد روى عن النبي…» (apparently «وعنه» dropped); reading taken: the entry gives the names as printed and does not say they narrated from him
