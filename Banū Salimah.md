@@ -48,15 +48,15 @@ The Prophet ﷺ asked them who their chief was, and they named al-Jadd b. Qays. 
 
 ## Islam and al-ʿAqabah
 
-[[al-Barāʾ b. Maʿrūr]], whom [[Kaʿb b. Mālik]] calls "our chief and our elder", travelled with the pilgrims of his people to [[Makkah al-Mukarramah|Makkah]] and on the way prayed towards the Kaʿbah until the Prophet ﷺ brought him back to the direction of al-Shām.[^s3.201][^s3.202] Before the meeting at al-ʿAqabah they called [[ʿAbdullāh b. ʿAmr b. Ḥarām]], Abū Jābir, to Islam; he accepted it, attended the pledge and was made a *naqīb* (representative of his people).[^s3.202][^s3.203] Al-Barāʾ too was one of the [[al-Nuqabāʾ|*nuqabāʾ*]].[^s3.204] Kaʿb names al-Barāʾ as the first to strike the Prophet's ﷺ hand in pledge; others name [[Asʿad b. Zurārah]] or Abū al-Haytham b. al-Tayyihān.[^s3.206] One of the two women at the pledge, Asmāʾ bint ʿAmr, Umm Manīʿ, was of Banū Salimah.[^s3.203]
+[[al-Barāʾ b. Maʿrūr]], whom [[Kaʿb b. Mālik]] calls "our chief and our elder", travelled with the pilgrims of his people to [[Makkah al-Mukarramah|Makkah]] and on the way prayed towards the Kaʿbah. When he asked the Prophet ﷺ about it, he was told, "You were on a qiblah, had you but kept patiently to it," and he returned to the Prophet's qiblah and prayed towards al-Shām.[^s3.201][^s3.202] Before the meeting at al-ʿAqabah they called [[ʿAbdullāh b. ʿAmr b. Ḥarām]], Abū Jābir, to Islam; he accepted it, attended the pledge and was made a *naqīb*.[^s3.202][^s3.203] Al-Barāʾ too was one of the [[al-Nuqabāʾ|*nuqabāʾ*]].[^s3.204] Kaʿb names al-Barāʾ as the first to strike the Prophet's ﷺ hand in pledge; others name [[Asʿad b. Zurārah]] or Abū al-Haytham b. al-Tayyihān.[^s3.206] One of the two women at the pledge, Asmāʾ bint ʿAmr, Umm Manīʿ, was of Banū Salimah.[^s3.203]
 
 The young men of Banū Salimah who became Muslim, among them [[Muʿādh b. Jabal]] and [[Muʿādh b. ʿAmr b. al-Jamūḥ|Muʿādh b. ʿAmr]], used to take the wooden idol of ʿAmr b. al-Jamūḥ by night and throw it into one of the clan's pits of filth. In the end ʿAmr saw the right way and accepted Islam.[^s3.222][^i4.506]
 
 ## In Madīnah
 
-When the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]] and his she-camel knelt at the site of his mosque, Jabbār b. Ṣakhr goaded her, hoping that she would rise and stop in the quarter of Banū Salimah, but she did not.[^s3.273]
+When the Prophet's ﷺ she-camel knelt at the site of his mosque, Jabbār b. Ṣakhr goaded her, hoping that she would rise and stop in the quarter of Banū Salimah, but she did not.[^s3.273]
 
-The Prophet ﷺ visited Umm Bishr, of the family of Bishr b. al-Barāʾ, among Banū Salimah, and led the noon prayer in a mosque there. After two *rakʿahs* Jibrīl signalled to him to pray towards the Kaʿbah, and he turned round to it; the mosque came to be called Masjid al-Qiblatayn, the mosque of the two qiblahs.[^s3.370] There is a disagreement over which prayer it was; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s finding is that the first prayer he prayed towards the Kaʿbah among Banū Salimah was the noon prayer, and the first in his own mosque the afternoon prayer.[^s3.373] See [[Taḥwīl al-Qiblah]].
+The Prophet ﷺ visited Umm Bishr, the mother of Bishr b. al-Barāʾ, among Banū Salimah, and led the noon prayer in a mosque there. After two *rakʿahs* Jibrīl signalled to him to pray towards the Kaʿbah, and he turned round to it; the mosque came to be called Masjid al-Qiblatayn, the mosque of the two qiblahs.[^s3.370] There is a disagreement over which prayer it was: a report of [[al-Barāʾ b. ʿĀzib]] in the *Ṣaḥīḥ* gives the afternoon prayer as the first he prayed, while most hold that it was the noon prayer.[^s3.373] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s finding is that the first prayer he prayed towards the Kaʿbah among Banū Salimah was the noon prayer, and the first in his own mosque the afternoon prayer.[^s3.373] See [[Taḥwīl al-Qiblah]].
 
 ## Badr and Uḥud
 
@@ -64,17 +64,19 @@ At [[Ghazwat Badr al-Kubrā|Badr]], [[ʿUmayr b. al-Ḥumām]] of Banū Salimah 
 
 At Uḥud, [[ʿAbdullāh b. Ubayy b. Salūl]] turned back with a third of the army, and ʿAbdullāh b. ʿAmr went after those who left, urging them not to desert their people and their Prophet.[^s4.188] [[Jābir b. ʿAbdillāh]] said that the verse "When two parties among you were about to lose heart, and Allāh was their ally" ([[Sūrat Āl ʿImrān|Qurʾān]] 3:122) came down about Banū Salimah and Banū Ḥārithah, and that he would not wish it had not come down, because of the words "and Allāh was their ally".[^bukh4558][^musl2505] ʿUrwah and [[Mūsā b. ʿUqbah]] relate that when Ibn Ubayy went back the two clans were at a loss and about to fight each other, and Allāh made them firm.[^s4.188]
 
-ʿAbdullāh b. ʿAmr and ʿAmr b. al-Jamūḥ were killed in the battle, and the Prophet ﷺ ordered that the two, who had been sincere friends, be put in one grave.[^s4.225] Jābir's sisters had sent him to bring their father for burial in the graveyard of Banū Salimah, but the Prophet ﷺ ruled that he should be buried with his companions at Uḥud.[^s4.226] When the Muslims set out again for [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], forty wounded men of Banū Salimah went out; al-Ṭufayl b. al-Nuʿmān had thirteen wounds.[^s4.308]
+ʿAbdullāh b. ʿAmr and ʿAmr b. al-Jamūḥ were killed in the battle, and the Prophet ﷺ ordered that the two be put in one grave, for they had been sincere friends in this world.[^s4.225] Jābir's sisters had sent him to bring their father for burial in the graveyard of Banū Salimah, but the Prophet ﷺ ruled that he should be buried with his companions at Uḥud.[^s4.226] When the Muslims set out for [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], forty wounded men of Banū Salimah went out; al-Ṭufayl b. al-Nuʿmān had thirteen wounds.[^s4.308]
 
 ## Later campaigns
 
-Sallām b. Abī al-Ḥuqayq, [[Abū Rāfiʿ]], had been among those who mustered the confederates against the Prophet ﷺ. Al-Khazraj asked leave to kill him, and five men of Banū Salimah went out to him, among them ʿAbdullāh b. ʿAtīk, Abū Qatādah and ʿAbdullāh b. Unays al-Juhanī, an ally of the Anṣār.[^s6.102] At [[Ghazwat Khaybar|Khaybar]], Jabbār b. Ṣakhr of Banū Salimah had charge of the division of the spoil.[^s5.142] After [[Ghazwat Ḥunayn|Ḥunayn]], Abū Qatādah bought with the spoils of a man he had killed a *mikhraf* among Banū Salimah, the first property he acquired in Islam.[^bukh4321]
+Sallām b. Abī al-Ḥuqayq, Abū Rāfiʿ, had been among those who mustered the confederates against the Prophet ﷺ. Al-Khazraj asked leave to kill him, and five men of Banū Salimah went out to him, among them ʿAbdullāh b. ʿAtīk, Abū Qatādah and ʿAbdullāh b. Unays al-Juhanī, an ally of the Anṣār.[^s6.102] At [[Ghazwat Khaybar|Khaybar]], Jabbār b. Ṣakhr of Banū Salimah had charge of the division of the spoil.[^s5.142] After [[Ghazwat Ḥunayn|Ḥunayn]], Abū Qatādah bought with the spoils of a man he had killed a *mikhraf* among Banū Salimah, the first property he acquired in Islam.[^bukh4321]
 
 Before [[Ghazwat Tabūk|Tabūk]], al-Jadd b. Qays asked leave to stay behind, saying that he feared the temptation of the women of Banū al-Aṣfar, and urged Jabbār b. Ṣakhr and others of Banū Salimah not to go out in the heat. Qurʾān was revealed about him and about those who said this.[^s5.437] When Kaʿb b. Mālik, who had stayed behind without excuse, was told to wait for Allāh's judgement, men of Banū Salimah followed him and said that they had not known him to commit a sin before.[^bukh4418]
 
 ## Members
 
 Besides those above, [[Kaʿb b. Mālik]] counted Banū Salimah as his own people.[^s5.474] Jābir b. ʿAbdillāh's lineage runs back to Salimah;[^i1.546] the Prophet ﷺ and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ walked to visit him when he lay sick among them.[^bukh4577] [[al-Ḥubāb b. al-Mundhir]] was also of them,[^i2.9] and [[Abū Qatādah al-Anṣārī|Abū Qatādah]]'s people were Banū Salimah.[^s5.369]
+
+Allies of the clan included Masʿūd b. Sinān b. al-Aswad[^i6.79] and Makhshan (or Makhshiyy) b. Ḥumayyir of Ashjaʿ.[^s5.445]
 
 ## References
 
@@ -107,6 +109,7 @@ Besides those above, [[Kaʿb b. Mālik]] counted Banū Salimah as his own people
 [^s5.142]: *Subul al-Hudā*, 5:142, from Ibn Isḥāq.
 [^s5.369]: *Subul al-Hudā*, 5:369.
 [^s5.437]: *Subul al-Hudā*, 5:437, from Ibn ʿUqbah, al-Wāqidī and others.
+[^s5.445]: *Subul al-Hudā*, 5:445; the form Makhshiyy is from Abū ʿUmar and Ibn Hishām.
 [^s5.474]: *Subul al-Hudā*, 5:474.
 [^s6.102]: *Subul al-Hudā*, 6:102, from Ibn Isḥāq and Ibn Saʿd.
 [^i1.427]: *al-Iṣābah*, no. 654 (1:427).
@@ -116,3 +119,4 @@ Besides those above, [[Kaʿb b. Mālik]] counted Banū Salimah as his own people
 [^i4.507]: *al-Iṣābah*, no. 5814 (4:507).
 [^i4.593]: *al-Iṣābah*, no. 6045 (4:593).
 [^i4.594]: *al-Iṣābah*, no. 6045 (4:594).
+[^i6.79]: *al-Iṣābah*, no. 7967 (6:79).

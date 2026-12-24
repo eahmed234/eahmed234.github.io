@@ -38,6 +38,12 @@ Jābir: the plots around the mosque fell vacant, and Banū Salimah wished to mov
 > فقالوا: ما كان يسرنا أنا كنا تحولنا
 (In another chain:) they said: "It would not have pleased us had we moved."
 
+## The *naqībs* at al-ʿAqabah (3:204)
+
+### S3.204.51 · matn · plain
+> فمن الخزرج: أبو أمامة أسعد بن زرارة … والبراء بن معرور- بالعين المهملة وعبد الله بن عمرو بن حرام
+Among the *naqībs* of the Khazraj were Asʿad b. Zurārah … al-Barāʾ b. Maʿrūr and ʿAbdullāh b. ʿAmr b. Ḥarām.
+
 ## The arrival at Madīnah (3:273)
 
 ### S3.273.51 · matn · plain
