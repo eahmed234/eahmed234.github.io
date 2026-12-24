@@ -2542,3 +2542,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S10.216.01 / S10.220.01 / S11.84.02 — the son killed by the lion is printed as ʿUtbah, Lahab and ʿUtaybah; reading taken: all reported, with al-Ṣāliḥī's verdict for ʿUtaybah
 - 2026-12-24 · rewrite · S4.67.14 — «ثلاثا» with no unit; reading taken: "three (the unit is not stated)"
 - 2026-12-24 · verify · S4.67.14 — same «ثلاثا»; reading taken now (replacing the line above): "for three days or nights", without narrating what the page omits
+
+## Quṣayy b. Kilāb
+
+- 2026-12-24 · ledger · S1.274.13 — «فودوا خمسمائة وعشرين دية وثلاثين جريحا»: who paid, and how the wounded are counted; reading taken: blood-wit was paid for five hundred and twenty, and thirty wounded, with no payer named
+- 2026-12-24 · ledger · S1.276.07 — «بنو قصي الثلاثة» after four sons are named; reading taken: "the three Banū Quṣayy became lords", without saying which three
