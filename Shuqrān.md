@@ -57,7 +57,7 @@ He lived in [[al-Madīnah al-Munawwarah|al-Madīnah]], and it is said that he ha
 
 ## Who went down into the grave
 
-Ibn ʿAbbās names five: ʿAlī, al-Faḍl, [[Qutham b. al-ʿAbbās|Qutham]], Shuqrān and [[Aws b. Khawlī]].[^s12.336] ʿAlī b. al-Ḥusayn is reported to have named the same five,[^i1.300] and also, in another narration, al-ʿAbbās, al-Faḍl, Shuqrān and Aws.[^i3.284] A report from ʿAlī ﵁ with a chain graded sound says that four interred him: ʿAlī, al-ʿAbbās, al-Faḍl and Ṣāliḥ, the Prophet's ﷺ freedman;[^s12.336] Ibn Shihāb names the same four.[^s12.337] Al-Shaʿbī names only ʿAlī, al-Faḍl and Usāmah.[^s12.336]
+Ibn ʿAbbās names five: ʿAlī, al-Faḍl, [[Qutham b. al-ʿAbbās|Qutham]], Shuqrān and [[Aws b. Khawlī]].[^s12.336] ʿAlī b. al-Ḥusayn is reported to have named the same five,[^i1.300] and also, in another narration, al-ʿAbbās, al-Faḍl, Shuqrān and Aws.[^i3.284] A report from ʿAlī ﵁ with a chain graded sound says that four interred him: ʿAlī, al-ʿAbbās, al-Faḍl and Ṣāliḥ, the Prophet's ﷺ freedman;[^s12.336] Ibn Shihāb names the same four.[^s12.337] Al-Shaʿbī names ʿAlī, al-Faḍl and Usāmah, and adds that Marḥab, or Ibn Abī Marḥab, told him that they brought ʿAbd al-Raḥmān b. ʿAwf into the grave with them.[^s12.336]
 
 ## References
 
