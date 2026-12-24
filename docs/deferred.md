@@ -2576,3 +2576,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · M 1775, editor's note (taḥqīq) — the editor says the white and grey mule are one, that no other mule of the Prophet ﷺ is known and that it is the one called Duldul, against *Subul* 5:349, which holds Duldul to be al-Muqawqis's gift and the mule of Ḥunayn Farwah's; reading taken: the note gives *Subul* and the matn of Muslim, then the editor's view as something also said, cited as taḥqīq
 - 2026-12-24 · fix · M 1775, editor's note (taḥqīq) — ledger has no entry for «لا يعرف له صلى الله عليه وآله وسلم بغلة سواها، وهي التي يقال لها: دلدل»; reading taken: "no mule of his is known besides this white one, and … it is the one called Duldul"
 - 2026-12-24 · fix · S 11:229 — ledger has no entry for «ويحتمل أنه أراد بعدم الزواج الدخول»; reading taken: the denial may mean only that the marriage was not consummated, otherwise the many routes stand against it
+
+## al-Naḍr b. Kinānah
+- 2026-12-24 · ledger · S1.284.11 — «والصلت وأمه برة بنت مر» may give the mother of al-Ṣalt or of al-Naḍr; reading taken: "his mother", not specified
+- 2026-12-24 · ledger · S1.285.01 — the end of the quotation from *al-Mawrid* is not marked; reading taken: it runs up to the author's «قلت» (S1.285.14)
+- 2026-12-24 · ledger · S1.287.02 — al-Balādhurī's «وأمهم برة بنت مر» (mother of Khuzaymah's sons, Kinānah among them) does not agree with al-Jāḥiẓ, who makes her Kinānah's wife (S1.285.05); «تيم بن مرة» as printed; reading taken: both reports as printed, the difference not resolved
