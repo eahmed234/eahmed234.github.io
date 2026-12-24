@@ -2560,3 +2560,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S2.359.03 / B10.648.01 — al-Shaʿbī's version of ʿUmar's words names ʿAmmār in *Subul* and Bilāl in *al-Bidāyah*; reading taken: "Bilāl, or, in one version, ʿAmmār", al-Shaʿbī not named
 - 2026-12-24 · verify · I2.222.02 / I2.221.12 — Ibn Ḥibbān has ʿAlī pray over Khabbāb, while Zayd b. Wahb's report has ʿAlī pass by his grave on returning from Ṣiffīn; reading taken: both given, not reconciled
 - 2026-12-24 · fix · I 2:221 (I2.221.07) — «وهو أول من أظهر إسلامه» may continue al-Bāwardī's report or be Ibn Ḥajar's own; reading taken: given with «سادس ستة» under "According to one report"
+
+## al-Nahdiyyah
+- 2026-12-24 · rewrite · I 8:438 (no. 12174) — whether Umm ʿAfīf al-Nahdiyyah, who reported the women's pledge, is this woman; no page identifies them; reading taken: not mentioned, alias removed
