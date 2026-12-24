@@ -2161,3 +2161,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I3.266.02 — same point; reading taken now: the settling in Banū Zurayq is told as part of "the account of Sufyān"
 - 2026-12-24 · verify · B9.543.93 — whether «ويقال» opening the passage on where the commanders encamped also covers Shuraḥbīl in al-Urdunn; reading taken: "it is said"
 - 2026-12-24 · fix · I3.266.09 — whether «ويقال» before the same-day plague clause also covers the age of sixty-seven; reading taken: "He is said to have been sixty-seven"
+
+## Ḍubāʿah bint al-Zubayr
+
+- 2026-12-24 · ledger · I8.220.05 — the «قال:» before the words on her mother may be Ibn Saʿd's or al-Zubayr's; reading taken: no speaker named
+- 2026-12-24 · ledger · I8.220.10 — the talbiyah is printed «وتحللي من الأرض حيث حسبت», apparently for «حبست»; reading taken: the sense of release where held, the Arabic not to be quoted
+- 2026-12-24 · ledger · I8.221.05 — whether «وهو أرجح» is Ibn Mandah's judgement or Ibn Ḥajar's; reading taken: the verdict stated with no one named
