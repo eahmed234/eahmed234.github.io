@@ -2576,3 +2576,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · M 1775, editor's note (taḥqīq) — the editor says the white and grey mule are one, that no other mule of the Prophet ﷺ is known and that it is the one called Duldul, against *Subul* 5:349, which holds Duldul to be al-Muqawqis's gift and the mule of Ḥunayn Farwah's; reading taken: the note gives *Subul* and the matn of Muslim, then the editor's view as something also said, cited as taḥqīq
 - 2026-12-24 · fix · M 1775, editor's note (taḥqīq) — ledger has no entry for «لا يعرف له صلى الله عليه وآله وسلم بغلة سواها، وهي التي يقال لها: دلدل»; reading taken: "no mule of his is known besides this white one, and … it is the one called Duldul"
 - 2026-12-24 · fix · S 11:229 — ledger has no entry for «ويحتمل أنه أراد بعدم الزواج الدخول»; reading taken: the denial may mean only that the marriage was not consummated, otherwise the many routes stand against it
+## Abū Ṭālib
+- 2026-12-24 · ledger · I7.199.06 — «فهذا هو الصحيح برد الرواية» is perhaps a misprint for «يرد»; reading taken: the report of the two Ṣaḥīḥs is the sound one and refutes Ibn Isḥāq's
+- 2026-12-24 · ledger · S2.137.06 — the sense of «ولاذ بإصبعه الغلام» in the rain report is unclear; reading taken: the boy "pointed or clung with his finger", no more
+- 2026-12-24 · ledger · I8.269.02 — no page read states that Fāṭimah bint Asad was Abū Ṭālib's wife; reading taken: she is given as the mother of ʿAlī and his brothers, and the Prophet's ﷺ words on her kindness after Abū Ṭālib
+- 2026-12-24 · ledger · I8.424.01 — «أولاد طالب بن أبي طالب» looks like a slip for «أولاد أبي طالب»; reading taken: the print
+- 2026-12-24 · rewrite · S11.116.01 / I8.423.01 — *Subul* gives Abū Ṭālib two daughters, *al-Iṣābah* also has Umm Ṭālib; reading taken: two named, Umm Ṭālib "also recorded", no verdict

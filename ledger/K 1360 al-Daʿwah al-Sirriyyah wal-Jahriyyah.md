@@ -2,7 +2,7 @@
 
 - pages read: K 1360, 3231, 3852, 3883, 3885, 4722, 4971, 4972 (each report in full).
 - taḥqīq: none.
-- feeds: al-Daʿwah al-Sirriyyah wal-Jahriyyah
+- feeds: al-Daʿwah al-Sirriyyah wal-Jahriyyah, Abū Ṭālib
 - skipped: isnāds; the chapter headings and other matter printed after K 1360, 3885, 4971 and 4972.
 - unsettled: none.
 
