@@ -39,7 +39,7 @@ children:
   - Maryam
   - Ṣāliḥ
 death_hijri: 36 AH, on the day of the Camel
-burial: Qanṭarat al-Qurrah, later Dār al-Hijratayn at al-Baṣrah
+burial: Qanṭarat al-Qurrah (also given as beside al-Kallāʾ), later reburied at al-Baṣrah
 battles:
   - "[[Ghazwat Uḥud]]"
   - "[[Ghazwat Ḥamrāʾ al-Asad]]"
@@ -78,7 +78,7 @@ Nawfal b. Khuwaylid, who was called "the lion of [[Quraysh]]", seized Abū Bakr 
 
 ## Emigration and brotherhood
 
-On the [[al-Hijrah ilā al-Madīnah|emigration]], Ṭalḥah and [[Ṣuhayb b. Sinān]] lodged with [[Khubayb b. Isāf]] at al-Sunḥ.[^s3.227] When the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]], there were those wearing white garments in which al-Zubayr or Ṭalḥah had clothed them.[^s3.269]
+On the [[al-Hijrah ilā al-Madīnah|emigration]], Ṭalḥah and [[Ṣuhayb b. Sinān]] lodged with [[Khubayb b. Isāf]] at al-Sunḥ; it is also said that Ṭalḥah lodged instead with [[Asʿad b. Zurārah]].[^s3.227] When the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]], there were those wearing white garments in which al-Zubayr or Ṭalḥah had clothed them.[^s3.269]
 
 Before the hijrah, at Makkah, the Prophet ﷺ [[al-Muʾākhāh|made him a brother]] of al-Zubayr, and on coming to Madīnah, when he paired the [[al-Muhājirūn|Muhājirūn]] with the [[al-Anṣār|Anṣār]], he paired him with [[Abū Ayyūb al-Anṣārī]].[^i3.431] Other reports name a different partner (see below).
 
@@ -108,25 +108,25 @@ At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] Ṭalḥah was among those wh
 
 ## Merits
 
-The Prophet ﷺ was pleased with Ṭalḥah when he died.[^bukh3721] He was on Mount [[Ḥirāʾ]] with Abū Bakr, ʿUmar, [[ʿUthmān b. ʿAffān|ʿUthmān]], ʿAlī, Ṭalḥah and al-Zubayr ﵃ when the rock moved, and he said: "Be still, for there is none on you but a prophet, or a truthful one, or a martyr."[^musl2417] He called Ṭalḥah one of those who have fulfilled their vow. In one report the Companions had a Bedouin ask him who was meant by that phrase; the Prophet ﷺ turned away from the man twice, and then, when Ṭalḥah appeared at the door of the mosque in green clothes, said: "This is one of those who have fulfilled their vow."[^s11.309] *Naḥb* here means a vow, namely to be true to Allāh in fighting His enemies; it is also said to mean death, as though he had bound himself to fight until death.[^s11.311]
+The Prophet ﷺ was pleased with Ṭalḥah when he died.[^bukh3721] The Prophet ﷺ was on Mount [[Ḥirāʾ]] with Abū Bakr, ʿUmar, [[ʿUthmān b. ʿAffān|ʿUthmān]], ʿAlī, Ṭalḥah and al-Zubayr ﵃ when the rock moved, and he said: "Be still, for there is none on you but a prophet, or a truthful one, or a martyr."[^musl2417] He called Ṭalḥah one of those who have fulfilled their vow. In one report the Companions had a Bedouin ask him who was meant by that phrase; the Prophet ﷺ turned away from the man twice, and then, when Ṭalḥah appeared at the door of the mosque in green clothes, said: "This is one of those who have fulfilled their vow."[^s11.309] In another report the Prophet ﷺ recited on the pulpit the Qurʾānic words "and among them is he who has fulfilled his vow" and, asked who they were, turned to Ṭalḥah and said that he was one of them.[^s11.309] ʿAmmār is also counted among them, and in another interpretation Ḥamzah and his companions.[^s11.310] *Naḥb* here means a vow, namely to be true to Allāh in fighting His enemies; it is also said to mean death, as though he had bound himself to fight until death.[^s11.311]
 
 Among other sayings reported of him are: "Ṭalḥah and al-Zubayr are my two neighbours in Paradise"; "Ṭalḥah is the best martyr walking on the face of the earth"; and the prayer, "O Allāh, meet Ṭalḥah smiling upon him and he smiling to You."[^s11.310] He is also reported to have told Ṭalḥah that Jibrīl greeted him and promised to be with him through the terrors of the Resurrection.[^s11.309]
 
-Ṭalḥah once asked the Prophet ﷺ the meaning of "*subḥān Allāh*", and was told: "The exalting of Allāh above every evil."[^s3.6] He narrated from the Prophet ﷺ, and among those who narrated from him were his sons Yaḥyā, Mūsā and ʿĪsā, Qays b. Abī Ḥāzim, [[Abū Salamah b. ʿAbd al-Raḥmān]], al-Aḥnaf and Mālik b. Abī ʿĀmir.[^i3.430] He said that he did not doubt that [[Abū Hurayrah]] ﵁ had heard from the Prophet ﷺ what others had not.[^i7.357]
+Ṭalḥah once asked the Prophet ﷺ the meaning of "*subḥān Allāh*", and was told: "The exalting of Allāh above every evil."[^s3.6] He narrated from the Prophet ﷺ, and among those who narrated from him were his sons Yaḥyā, Mūsā and ʿĪsā, Qays b. Abī Ḥāzim, [[Abū Salamah b. ʿAbd al-Raḥmān]], al-Aḥnaf and Mālik b. Abī ʿĀmir.[^i3.430] He said that he did not doubt that [[Abū Hurayrah]] ﵁ had heard from the Prophet ﷺ what he and others had not.[^i7.357]
 
 ## Generosity
 
 The Prophet ﷺ named him Ṭalḥat al-Khayr ("of good"), Ṭalḥat al-Jūd ("of munificence") and Ṭalḥat al-Fayyāḍ for his great generosity.[^s11.308] In hardship he spent himself freely, and in plenty he kept up his ties.[^s11.308] Qabīṣah b. Jābir, who accompanied him, saw no one who gave more of great wealth without being asked.[^i3.432]
 
-He sold a piece of land to ʿUthmān for seven hundred thousand. Saying that a man with whom such a sum stayed overnight, not knowing what might come to him from Allāh, was heedless concerning Him, he passed the night sending messengers through the lanes of Madīnah to the poor, so that by morning not a dirham remained.[^s11.308][^s11.310] A Bedouin who sought his help by a tie of kinship was offered either a piece of land for which ʿUthmān had bid three hundred thousand or its price, and received the price. Ṭalḥah also provided for the weak of [[Banū Tamīm]] and paid their debts, sent ʿĀʾishah ﵂ ten thousand dirhams each year,[^s11.309] and once gave eight hundred thousand in alms.[^s11.310]
+He sold a piece of land to ʿUthmān for seven hundred thousand. Saying that a man with whom such a sum stayed overnight, not knowing what might come to him from Allāh, was heedless concerning Him, he passed the night sending messengers through the lanes of Madīnah to the poor, so that by morning not a dirham remained.[^s11.308][^s11.310] A Bedouin who sought his help by a tie of kinship was offered either a piece of land for which ʿUthmān had bid three hundred thousand or its price, and received the price. Ṭalḥah also provided for the weak of Banū Tamīm and paid their debts, sent ʿĀʾishah ﵂ ten thousand dirhams each year,[^s11.309] and once gave eight hundred thousand in alms.[^s11.310]
 
-He was also named Ṭalḥat al-Ṭalaḥāt, though he is not the Ṭalḥat al-Ṭalaḥāt of the well-known verse, a man of [[Banū Khuzāʿah|Khuzāʿah]] buried in Sijistān.[^s11.309] He is counted the greatest of seven men named Ṭalḥah renowned for generosity.[^s11.310]
+He was also named Ṭalḥat al-Ṭalaḥāt, though he is not the man so called in the well-known verse, who was of [[Banū Khuzāʿah|Khuzāʿah]] and was buried in Sijistān.[^s11.309] He is counted the greatest of seven men named Ṭalḥah renowned for generosity.[^s11.310]
 
 ## After the Prophet ﷺ
 
 The dying ʿUmar named him with ʿAlī, ʿUthmān, al-Zubayr, Saʿd and [[ʿAbd al-Raḥmān b. ʿAwf]] as the men with most right to the caliphate, those with whom the Prophet ﷺ had been pleased at his death. In the consultation that followed, Ṭalḥah gave his say to ʿUthmān.[^bukh3700]
 
-He held aloof from ʿUthmān when the affair against him arose, and some people accused him of bias against him.[^b10.476] Afterwards Ṭalḥah, al-Zubayr and ʿĀʾishah rose to seek the blood of ʿUthmān, which led to the battle of the Camel,[^i4.465] and they went to al-Baṣrah.[^bukh7100] On the day of the battle ʿAlī met him and admonished him, and he drew back and stood in one of the ranks, where an arrow struck his knee.[^b10.476]
+He held aloof from ʿUthmān when the affair against him arose, and some people accused him of bias against him.[^b10.476] Afterwards Ṭalḥah, al-Zubayr and ʿĀʾishah rose to seek the blood of ʿUthmān, which led to the battle of the Camel,[^i4.465] and they went to al-Baṣrah.[^bukh7100] On the day of the battle ʿAlī met him and admonished him, and he drew back and stood in one of the ranks, where a stray arrow struck his knee.[^b10.476]
 
 ## Death
 
@@ -140,11 +140,15 @@ He was buried at Qanṭarat al-Qurrah. Thirty years after his death, following a
 
 **When he was named.** Besides the account placing the name al-Fayyāḍ at Dhū Qarad,[^i3.430] a report from his descendants quotes Ṭalḥah as saying that the Prophet ﷺ named him Ṭalḥat al-Khayr on the day of Uḥud, al-Fayyāḍ on the day of al-ʿUsrah and al-Jūd on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^b10.477]
 
-**Who shot him.** Several reports say that [[Marwān b. al-Ḥakam]] shot him. In one with a sound chain, Marwān looked at him and said that he would not seek his revenge after that day, then drew an arrow and killed him; in another with a sound chain, he saw him among the horsemen, said that he had helped against ʿUthmān, and shot him in the knee.[^i3.432] It is also reported that Marwān acknowledged having shot him.[^s11.311] It has also been said that another man shot him, which [[Ibn Kathīr]] considered nearer the truth, although the first view is well known.[^b10.476]
+**Who shot him.** Several reports say that [[Marwān b. al-Ḥakam]] shot him. In one with a sound chain, Marwān looked at him and said that he would not seek his revenge after that day, then drew an arrow and killed him; in another with a sound chain, Marwān saw him among the horsemen, said that this man had helped against ʿUthmān, and shot him in the knee.[^i3.432] It is also reported that Marwān acknowledged having shot him.[^s11.311] It has also been said that another man shot him, which [[Ibn Kathīr]] considered nearer the truth, although the first view is well known.[^b10.476]
 
 **The wound.** The arrow is said to have struck his knee, or, in one view, his neck; the former is better known.[^b10.476] According to another report, he withdrew into one of the ranks and was shot by an arrow that severed the sciatic vein of his leg, and he bled until he died.[^s11.311]
 
 **The month.** His death is placed in Jumādā al-Ūlā 36 AH; [[Ibn Saʿd]] narrated that it was on Thursday, when ten nights had passed of Jumādā al-Ākhirah.[^i3.432]
+
+**His age.** He is said to have been sixty-four when he died;[^i3.432][^s11.311] he is also said to have been sixty, or sixty and some years.[^b10.476]
+
+**Where he died and was buried.** A freedman of his is reported to have taken him into al-Baṣrah, where he died in a house; it is also said that he died on the battlefield.[^b10.476] His burial place is given as Qanṭarat al-Qurrah[^s11.311] and as beside al-Kallāʾ.[^b10.476]
 
 **The report of the struck hand.** Of the report about his struck hand it has been remarked that Hushaym alone narrated it, and that it is from his early ḥadīth.[^i3.432]
 

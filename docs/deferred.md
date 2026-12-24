@@ -412,6 +412,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.309.03 — «وسماه أيضا طلحة الطلحات» restates no namer, and 11:311 gives that name to al-Khuzāʿī; reading taken: "he also named him", namer not stated
 - 2026-12-24 · ledger · S11.311.05 — the reburial sentence («قد رأى … يشكو إليها الغلاوة») looks corrupt; reading taken: seen in a dream complaining, taken out fresh and reburied, dreamer and complaint not stated
 - 2026-12-24 · rewrite · S11.311.03 — whether Marwān's acknowledgement stands under the preceding «وقيل» is not marked; reading taken: "It is also reported that Marwān acknowledged having shot him"
+- 2026-12-24 · verify · S11.309.11 — the second mention in the report is printed «طلحة بن عبد الله»; reading taken: Ṭalḥah b. ʿUbaydillāh, the man it names at its start
 
 ## al-Zubayr b. al-ʿAwwām
 
