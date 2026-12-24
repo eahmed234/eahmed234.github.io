@@ -13,52 +13,72 @@ aliases:
   - Maʿqil b. Yasār al-Muzanī
   - Ma'qil ibn Yasar
   - Abu Ali
-kunya: Abū ʿAlī (or Abū ʿAbdillāh, Abū Yasār)
+kunya: "Abū ʿAlī; it is said Abū ʿAbdillāh or Abū Yasār"
+nisbah: al-Muzanī
+father: Yasār b. ʿAbdillāh
 tribe: Muzaynah
-father: Yasār b. ʿAbdillāh al-Muzanī
-death: 60 AH (680 CE) (late caliphate of Muʿāwiyah)
-death_place: Basra (Iraq)
-primary_source: "*al-Iṣābah*, 6:146–147 (no. 8160); *Subul al-Hudā*, 5:48–50"
+death: "At the end of Muʿāwiyah's caliphate; it is said under Yazīd; also counted among the dead of 59 AH"
+death_place: al-Baṣrah
+battles:
+  - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"
+primary_source: "*al-Iṣābah*, 6:146–147 (no. 8160); *Ṣaḥīḥ al-Bukhārī*, no. 5130; *Ṣaḥīḥ Muslim*, no. 1858"
 ---
 
 # Maʿqil b. Yasār (معقل بن يسار المزني)
-*The Guardian of the Tree — Bearer of the Branch at al-Riḍwān and Builder of Nahr Maʿqil*
+*Companion of the Pledge under the tree, who held one of its branches from the Prophet's ﷺ head*
 
-## 1. Lineage & Background
-His full genealogy is **Maʿqil b. Yasār b. ʿAbdillāh b. Muʿabbar b. Ḥarrāq b. Ubayy b. Kaʿb b. ʿAbd Thawr b. Hadmah b. Lāṭim b. ʿUthmān b. ʿAmr al-Muzanī** (*al-Iṣābah*, 6:146). Muzaynah was the ancestral mother of ʿUthmān b. ʿAmr, after whom the entire noble tribe was named (*al-Iṣābah*, 6:146).
+**Maʿqil b. Yasār al-Muzanī** ﵁ was a Companion who accepted Islam before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and was present at the [[Bayʿat al-Riḍwān|Pledge of al-Riḍwān]], where he held a branch of the tree away from the Prophet's ﷺ head.[^i6.146][^musl1858] A verse of [[Sūrat al-Baqarah]] came down about him over his sister's remarriage,[^bukh5130] and the canal of al-Baṣrah called Nahr Maʿqil is named after him.[^i6.146]
 
-His predominant *kunyah* was **Abū ʿAlī**, though some authorities record **Abū ʿAbdillāh** or **Abū Yasār** (*al-Iṣābah*, 6:146). The early critic al-ʿIjlī remarked that among the Companions, none was known by the *kunyah* Abū ʿAlī except him (though Ibn Ḥajar clarifies that Qays b. ʿĀṣim and Ṭalq b. ʿAlī were also so addressed) (*al-Iṣābah*, 6:147).
+## Lineage
 
-## 2. Key Sīrah Milestones
+He was Maʿqil b. Yasār b. ʿAbdillāh b. Muʿabbar b. Ḥurāq b. Ubayy b. Kaʿb b. ʿAbd Thawr b. Hudmah b. Lāṭim b. ʿUthmān b. ʿAmr al-Muzanī. Muzaynah was the mother of ʿUthmān b. ʿAmr, and his descendants were named after her. His *kunyah* was Abū ʿAlī; it is also said to have been Abū ʿAbdillāh or Abū Yasār.[^i6.146] Al-ʿIjlī said that no Companion other than Maʿqil was known to have had the *kunyah* Abū ʿAlī. It has been objected that Qays b. ʿĀṣim ﵁ had it, and so did Ṭalq b. ʿAlī ﵁.[^i6.147]
 
-### Swearing Fealty Beneath the Tree at al-Ḥudaybiyah (6 AH)
-Maʿqil b. Yasār embraced Islam prior to **[[Ṣulḥ al-Ḥudaybiyah]]** in Dhū al-Qaʿdah 6 AH (*al-Iṣābah*, 6:146). 
+## The Pledge under the tree
 
-During the solemn assembly of **[[Bayʿat al-Riḍwān]]**, when fourteen hundred Companions pledged their lives to the Prophet ﷺ, Maʿqil stood directly behind the Messenger of Allāh ﷺ. Throughout the extended ceremony, he held up the dense, thorny branches of the tree (*al-samurah*) with his own hands to prevent them from pressing upon the Prophet's ﷺ head:
-> «لَقَدْ رَأَيْتُنِي يَوْمَ الشَّجَرَةِ وَإِنِّي لَرَافِعٌ غُصْنًا مِنْ أَغْصَانِهَا عَنْ رَأْسِ رَسُولِ اللهِ ﷺ وَنَحْنُ نُبَايِعُهُ»
-> *"I saw myself on the Day of the Tree holding up one of its branches away from the head of the Messenger of Allāh ﷺ while we were pledging allegiance to him!"* (*al-Iṣābah*, 6:146; *Subul al-Hudā*, 5:48).
+At the Pledge, while the Prophet ﷺ was taking the people's oath, Maʿqil held one of the branches of the tree up from the Prophet's ﷺ head. They were fourteen hundred. In Maʿqil's words, they did not pledge to him to die, but pledged not to flee.[^musl1858]
 
-### Occasion of Revelation (Sabab al-Nuzūl)
-Maʿqil b. Yasār was the direct cause for the revelation of the Qurʾānic ruling in **Sūrat al-Baqarah (2:232)**:
-> ﴿وَإِذَا طَلَّقْتُمُ النِّسَاءَ فَبَلَغْنَ أَجَلَهُنَّ فَلَا تَعْضُلُوهُنَّ أَن يَنكِحْنَ أَزْوَاجَهُنَّ إِذَا تَرَاضَوْا بَيْنَهُم بِالْمَعْرُوفِ﴾
-> *"And when you divorce women and they fulfill their term, do not prevent them from remarrying their husbands if they agree among themselves in a lawful manner."*
+## His sister and the verse
 
-Maʿqil had given his sister in marriage to a man who subsequently divorced her and left her until her waiting period ended. When both wished to reconcile, Maʿqil's protective pride was wounded, and he swore an oath that he would never marry her to him again. When the verse was revealed rebuking the prevention (*ʿaḍl*), Maʿqil immediately complied, expiated his oath, and gave her back in marriage to her former husband (*al-Iṣābah*, 6:146).
+Maʿqil married a sister of his to a man who later divorced her. When her waiting period had ended, the man came asking for her again. Maʿqil answered that he had married her to him and honoured him, only for him to divorce her, and swore that she would never return to him. There was nothing wrong with the man, and the woman wished to go back to him. Allāh then sent down the verse "do not prevent them from marrying their husbands" (Q 2:232).[^bukh5130] The Messenger of Allāh ﷺ called Maʿqil and recited it to him; he gave up his indignation and submitted to the command of Allāh,[^bukh5331] and married her to the man.[^bukh5130]
 
-## 3. Settlement in Basra & Public Works
-During the Caliphate of [[ʿUmar b. al-Khaṭṭāb]] ﵁, Maʿqil migrated to Iraq and settled in the newly founded garrison city of **Basra**, constructing a residence there (*al-Iṣābah*, 6:146). 
+## Tabūk
 
-Under the direct instructions of ʿUmar, Maʿqil supervised the excavation of an immense freshwater irrigation canal bringing fresh water from the Shatt al-Arab into the interior of Basra. The canal was permanently named in his honor as **Nahr Maʿqil** (*al-Iṣābah*, 6:146). The Tābiʿī master Yūnus b. ʿUbayd remarked of his wholesome reputation:
-> «مَا كَانَ هَاهُنَا—يَعْنِي بِالْبَصْرَةِ—أَحَدٌ مِنْ أَصْحَابِ النَّبِيِّ ﷺ أَهْنَأَ مِنْ مَعْقِلِ بْنِ يَسَارٍ»
-> *"There was none among the Companions of the Prophet ﷺ here in Basra whose life was more wholesome and beloved than Maʿqil b. Yasār."* (*al-Iṣābah*, 6:146).
+Before [[Ghazwat Tabūk|Tabūk]], a group of poor Companions came to the Prophet ﷺ asking for mounts, and he had none to give them; they are known as the weepers. They were seven, though their names are disputed.[^s5.438] In some reports Maʿqil b. Yasār is named among them.[^s5.439]
 
-## 4. Demise & Final Admonition
-Maʿqil lived into the latter years of the reign of Muʿāwiyah b. Abī Sufyān (or the early rule of Yazīd), passing away at an age between sixty and seventy (*al-Iṣābah*, 6:146–147).
+## Al-Baṣrah
 
-During his final illness on his deathbed in Basra, the Umayyad governor ʿUbaydullāh b. Ziyād visited him to pay his respects. Maʿqil utilized his dying breath to confront the ruler with a severe prophetic warning:
-> «سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: مَا مِنْ رَاعٍ يَسْتَرْعِيهِ اللهُ رَعِيَّةً، يَمُوتُ يَوْمَ يَمُوتُ وَهُوَ غَاشٌّ لِرَعِيَّتِهِ، إِلَّا حَرَّمَ اللهُ عَلَيْهِ الْجَنَّةَ»
-> *"I heard the Messenger of Allāh ﷺ declare: 'There is no guardian entrusted by Allāh with the care of a flock who dies on the day of his death having defrauded his flock, except that Allāh has made Paradise forbidden for him!'"* (*al-Iṣābah*, 6:146–147).
+Maʿqil settled in al-Baṣrah and built a house there.[^i6.146] He dug Nahr Maʿqil there at the command of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, and the canal was named after him.[^i6.146] [[Ibn Kathīr]] writes that ʿUmar gave him the governorship of al-Baṣrah.[^b11.362]
 
-## 5. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 6, pp. 146–147 (biography no. 8160).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 5, pp. 48–50 (*Dhikr Mubāyaʿatihi ﷺ Bayʿat al-Riḍwān*).
+Yūnus b. ʿUbayd said that no Companion of the Prophet ﷺ in al-Baṣrah was more agreeable (*ahnaʾ*) than Maʿqil. Maʿqil himself related that he was among people drinking *faḍīkh* when wine was forbidden, and that as he drank he said that this was the last he would have of wine.[^i6.146]
+
+## Narration
+
+He narrated from the Prophet ﷺ and from al-Nuʿmān b. Muqarrin ﵁. Those who narrated from him include ʿImrān b. Ḥuṣayn ﵁, ʿAmr b. Maymūn al-Awdī, Abū ʿUthmān al-Nahdī and al-Ḥasan al-Baṣrī. His ḥadīth is in the two *Ṣaḥīḥ*s and the four *Sunan*.[^i6.147] Among what he narrated is the Prophet's ﷺ saying: "Worship in times of turmoil is like emigration to me."[^musl2948]
+
+## Death
+
+In the illness of which he died, Maʿqil was visited by ʿUbaydullāh b. Ziyād.[^bukh7150] He told ʿUbaydullāh that he would relate to him something he had heard from the Messenger of Allāh ﷺ, and that he would not have done so had he known he had longer to live. The ḥadīth was: "There is no servant whom Allāh puts in charge of subjects and who dies, on the day he dies, deceiving them but Allāh forbids him Paradise."[^musl142] In another report it is: "There is no servant whom Allāh puts in charge of subjects and who does not guard them with sincere counsel but he will not find the scent of Paradise."[^bukh7150]
+
+He died in al-Baṣrah.[^i6.146] His death is placed at the end of the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], and it is also said that he lived into the rule of Yazīd. Al-Bukhārī mentioned him in *al-Awsaṭ* among those who died between sixty and seventy.[^i6.147] He is also counted among those who died in the year 59 AH.[^b11.344][^b11.361]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh5130]: *Ṣaḥīḥ al-Bukhārī*, no. 5130; also no. 4529.
+[^bukh5331]: *Ṣaḥīḥ al-Bukhārī*, no. 5331.
+[^bukh7150]: *Ṣaḥīḥ al-Bukhārī*, no. 7150.
+[^musl142]: *Ṣaḥīḥ Muslim*, no. 142.
+[^musl1858]: *Ṣaḥīḥ Muslim*, no. 1858.
+[^musl2948]: *Ṣaḥīḥ Muslim*, no. 2948.
+[^s5.438]: *Subul al-Hudā*, 5:438, from Ibn Isḥāq and others.
+[^s5.439]: *Subul al-Hudā*, 5:439, from Ibn Saʿd.
+[^i6.146]: *al-Iṣābah*, no. 8160 (6:146), partly from al-Baghawī and Aḥmad.
+[^i6.147]: *al-Iṣābah*, no. 8160 (6:147).
+[^b11.344]: *al-Bidāyah*, 11:344.
+[^b11.361]: *al-Bidāyah*, 11:361.
+[^b11.362]: *al-Bidāyah*, 11:362.

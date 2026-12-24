@@ -1920,3 +1920,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Khunays b. Ḥudhāfah
 - 2026-12-23 · rewrite · S2.309 — the nasab is also printed «ابن عدي بن سعيد بن سهم» (as in the Sīrah), with al-Khushanī correcting Ibn Isḥāq's Saʿīd to Saʿd; reading taken: the *al-Iṣābah* nasab (with Saʿd), the variant not mentioned
+
+## Maʿqil b. Yasār
+
+- 2026-12-23 · ledger · I6.147.08 — «في فضل من مات ما بين الستين إلى السبعين»: «فضل» looks like a slip for «فصل», and the line does not say whether these are hijrah years or ages; reading taken: "those who died between sixty and seventy", neither years nor ages named
+- 2026-12-23 · rewrite · B11.362.02 — Ibn Kathīr says ʿUmar gave him the governorship of al-Baṣrah, while *al-Iṣābah* speaks only of digging the canal at ʿUmar's command; reading taken: the governorship stated as Ibn Kathīr's
+- 2026-12-23 · rewrite · I6.146.08 — the page does not explain «أهنأ»; reading taken: "more agreeable (*ahnaʾ*)"

@@ -2,7 +2,7 @@
 
 - pages read: K 2958, 4150, 4152, 4153, 4154, 4155, 4163, 4169, 4186, 4187; M 1856, 1857, 1858, 2496, with the editor's notes printed under M 1856.
 - taḥqīq: the editor's notes on M 1856 that bear on the count, the tree and the terms of the pledge.
-- feeds: Bayʿat al-Riḍwān; Salamah b. al-Akwaʿ; ʿAbdullāh b. ʿUmar; Jābir b. ʿAbdillāh
+- feeds: Bayʿat al-Riḍwān; Salamah b. al-Akwaʿ; ʿAbdullāh b. ʿUmar; Jābir b. ʿAbdillāh; Maʿqil b. Yasār
 - skipped: isnāds; in K 4150 and M 1856 nothing but isnāds and notes of parallel chains.
 - unsettled: none. (The counts of those present differ between reports: 1,300, 1,400, 1,500; each is entered as printed.)
 
@@ -162,7 +162,7 @@ The editor: that is, "we will stand firm even if it brings us to death", not tha
 
 ### M1858.01 · matn · plain
 > لقد رأيتني يوم الشجرة، والنبي صلى الله عليه وآله وسلم يبايع الناس، وأنا رافع غصنا من أغصانها عن رأسه، ونحن أربع عشرة مائة
-Maʿqil b. Yasār said: on the day of the tree, while the Prophet ﷺ was taking the people's pledge, he was holding one of its branches up from his head; they were fourteen hundred.
+Maʿqil b. Yasār said: on the day of the tree, while the Prophet ﷺ was taking the people's pledge, he was holding one of its branches up from the Prophet's ﷺ head; they were fourteen hundred.
 
 ### M1858.02 · matn · plain
 > لم نبايعه على الموت. ولكن بايعناه على أن لا نفر
