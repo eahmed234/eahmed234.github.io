@@ -5,53 +5,108 @@ type: person
 tags:
   - person
   - antagonist
+  - makkan_era
   - slain_at_badr
   - unverified
-death: "Slain at [[Ghazwat Badr al-Kubrā]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] 4:46–47; 4:15; [[al-Bukhārī|Ṣaḥīḥ al-Bukhārī]] nos. 3950, 2301"
+kunya:
+  - Abū Ṣafwān
+  - Abū ʿAlī
+lineage: Umayyah b. Khalaf b. Wahb b. Ḥudhāfah b. Jumaḥ
+tribe: "[[Quraysh]]"
+clan: "[[Banū Jumaḥ]]"
+spouse: Umm Ṣafwān
+children:
+  - "[[Ṣafwān b. Umayyah]]"
+  - ʿAlī b. Umayyah
+  - Rabīʿah b. Umayyah
+siblings: "[[Ubayy b. Khalaf]]"
+death: "Killed at [[Ghazwat Badr al-Kubrā|Badr]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] 4:46–47; [[al-Bukhārī|Ṣaḥīḥ al-Bukhārī]] nos. 2301, 3950"
 ---
 
 # Umayyah b. Khalaf (أمية بن خلف) ☠
-*Abū Ṣafwān — friend of Saʿd b. Muʿādh and of ʿAbd al-Raḥmān b. ʿAwf, slain at Badr*
+*Abū Ṣafwān of Banū Jumaḥ, tormentor of Bilāl ﵁, killed at Badr*
 
-Umayyah b. Khalaf, whom his wife and [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] address as Abū Ṣafwān,[^bukh3950] was a man of [[Makkah al-Mukarramah|Makkah]] whom Abū Jahl calls "the master of the valley".[^s4.46] He was a friend of [[Saʿd b. Muʿādh]] ﵁[^bukh3950] and of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁,[^s4.47] and he is the man whom, by Saʿd's report, the Prophet ﷺ foretold would be killed. He went out to Badr, and Allāh killed him there.[^bukh3950]
+Umayyah b. Khalaf was a leading man of [[Quraysh]] in [[Makkah al-Mukarramah|Makkah]], of the clan of [[Banū Jumaḥ]].[^s2.428][^s2.358] He tortured [[Bilāl b. Rabāḥ|Bilāl]] ﵁ to make him give up Islam,[^s2.358] and was killed at [[Ghazwat Badr al-Kubrā|Badr]], where [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, an old friend of his, tried in vain to protect him.[^bukh2301]
 
-## Saʿd b. Muʿādh and the warning
+## Name and family
 
-Saʿd and Umayyah were friends: when Umayyah passed through [[al-Madīnah al-Munawwarah|Madīnah]] he stopped at Saʿd's, and when Saʿd passed through Makkah he stayed with Umayyah. After the Messenger of Allāh ﷺ came to Madīnah, Saʿd went to Makkah for ʿumrah and stayed with Umayyah, asking him to find an hour of seclusion so that he could circle the House. Umayyah took him out near midday, and Abū Jahl met them and asked who was with him. Told that it was Saʿd, he said that he saw him circling at Makkah in safety when they had sheltered the *ṣubāh* and claimed that they would help and support them, and that but for Abū Ṣafwān's company Saʿd would not have gone home safe. Saʿd raised his voice and answered that if Abū Jahl stopped him he would stop something harder for him, Abū Jahl's road to Madīnah.[^s4.46] Umayyah told him not to raise his voice at Abū al-Ḥakam, the master of the people of the valley.[^bukh3950]
+His lineage was Umayyah b. Khalaf b. Wahb b. Ḥudhāfah b. Jumaḥ.[^i3.349] He was addressed as Abū Ṣafwān,[^bukh3950] and also as Abū ʿAlī.[^s4.46] [[Ubayy b. Khalaf]] was his brother.[^s2.360] The mother of his son [[Ṣafwān b. Umayyah|Ṣafwān]] was Ṣafiyyah bint Maʿmar, also of Jumaḥ.[^i3.349] Another son, ʿAlī, was with him at Badr.[^s4.47] Rabīʿah b. Umayyah, is reported to have been the man who called out the Prophet's ﷺ words to the people at [[ʿArafāt|ʿArafah]] during the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s8.471] His wife is addressed as Umm Ṣafwān.[^bukh3950]
 
-Saʿd said: "Leave us, Umayyah. By Allāh, I heard the Messenger of Allāh ﷺ say: 'They are your killers.'" Umayyah asked: "At Makkah?" and Saʿd said that he did not know. Umayyah was greatly terrified.[^bukh3950] In another wording the Prophet's words are «إنه قاتلك» ("he is your killer"), and Umayyah asked "Me?", was told yes, and then asked whether at Makkah.[^s4.46] He said: "By Allāh, Muḥammad does not lie when he speaks."[^s4.46]
+## Persecution of the Muslims
 
-Back with his family he told Umm Ṣafwān what Saʿd had said, that Muḥammad had told them that they were his killers, and swore that he would not leave Makkah.[^bukh3950]
+Bilāl had been born among some of Banū Jumaḥ.[^i1.456] Umayyah would take him out in the fierce midday heat, throw him on his back in the valley of Makkah and have a great rock put on his chest, saying that he would stay so until he died or disbelieved in Muḥammad ﷺ and worshipped [[al-Lāt]] and al-ʿUzzā. Bilāl answered, "One, One." Enraged, Umayyah would add to the torment and choke him until he fainted.[^s2.357] Waraqah b. Nawfal swore to Umayyah and those of Banū Jumaḥ who did this that if they killed Bilāl he would make of him a place where mercy is sought.[^s2.358] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ asked Umayyah, "Will you not fear Allāh over this poor man?" Umayyah answered that Abū Bakr had corrupted him and should rescue him,[^s2.358] and Abū Bakr obtained him in exchange for a hardy black slave of his.[^i1.456] According to another report, with a sound chain, the price was seven *ūqiyyah*s.[^s2.358]
 
-## Going out to Badr
+Umayyah also tortured [[Abū Fukayhah]], a slave of his son Ṣafwān who accepted Islam when Bilāl did.[^s2.360] He tied a rope to his leg, had him dragged and threw him on the scorching ground.[^s2.360][^i7.268] When a beetle passed he asked, "Is this not your lord?" Abū Fukayhah answered that Allāh was his Lord, who had created him, Umayyah and the beetle. Umayyah began to strangle him while his brother Ubayy urged him on. He also laid him bound on the burning ground at midday with a rock on his belly until they thought him dead. Abū Bakr bought and freed him.[^s2.360]
 
-When Abū Jahl called the people out on the day of [[Ghazwat Badr al-Kubrā|Badr]] to reach their caravan, Umayyah disliked going. Abū Jahl came to him and said that when the people saw that he, the master of the valley, had held back, they would hold back with him, and he kept at him until Umayyah said that, since Abū Jahl had overcome him, he would buy the best camel in Makkah.[^bukh3950]
+## Opposition to the Prophet ﷺ
 
-ʿUqbah b. Abī Muʿayṭ came to Umayyah when he had resolved to stay behind, as he sat in the mosque among his people. ʿUqbah set a censer with fire and incense before him and said: "Abū ʿAlī, perfume yourself, for you are one of the women." Umayyah answered: "Allāh disfigure you and what you have brought."[^s4.46b] Umayyah then told Umm Ṣafwān to equip him, and she reminded him of what his "Yathribī brother" had said; he answered that he meant to go only a short way with them. As he travelled he would not leave a stopping-place without hobbling his camel, and he kept at it until Allāh killed him at Badr.[^bukh3950][^s4.47]
+Whenever Umayyah saw the Prophet ﷺ he would slander and backbite him, and the verse «ويل لكل همزة لمزة» ("Woe to every slanderer and backbiter", Qurʾān 104:1) was sent down.[^s2.464] He was among the nobles who went to [[Abū Ṭālib]] in his illness to seek terms by which the Prophet ﷺ and Quraysh would leave one another's religion alone. When the Prophet ﷺ asked them to say that there is no god but Allāh, they refused and dispersed.[^s2.428] With al-Aswad b. al-Muṭṭalib, al-Walīd b. al-Mughīrah and al-ʿĀṣī b. Wāʾil he accosted the Prophet ﷺ as he circled the Kaʿbah. They offered him wealth and wives if he would stop reviling their gods, or else proposed that he worship their gods for a year and they his God for a year, and [[Sūrat al-Kāfirūn]] was revealed.[^s2.425]
 
-Umayyah b. Khalaf is also named among those in the [[Quraysh]] caravan that the Prophet ﷺ was intercepting at [[Ghazwat Buwāṭ]], together with a hundred men of Quraysh and two thousand five hundred camels.[^s4.15]
+The opening of Sūrat ʿAbasa was revealed when the Prophet ﷺ, hoping that a noble of Quraysh would accept Islam, turned away from the blind [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁. Anas and Abū Mālik held that the man was Umayyah, and [[Ibn Isḥāq]] that he was al-Walīd b. al-Mughīrah. According to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and Mujāhid it was a sitting with several leading men, Umayyah among them.[^s2.423] When the Prophet ﷺ prostrated at al-Najm, the first sūrah revealed with a prostration, all the people prostrated but Umayyah, who took a handful of dust and prostrated on it. [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], who saw this, later saw him killed as a disbeliever.[^s3.23]
 
-## ʿAbd al-Raḥmān b. ʿAwf
+When [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] gave way to the Prophet ﷺ over the price of a Zubaydī trader's camels, Umayyah and others present taunted him that he had been humbled.[^s2.420] In one report Umayyah was also the close friend of ʿUqbah b. Abī Muʿayṭ who, returning from al-Shām to hear that ʿUqbah had uttered the testimony of faith, would not be content with him until he had spat in the Prophet's ﷺ face.[^s2.468]
 
-ʿAbd al-Raḥmān b. ʿAwf related that he wrote Umayyah a document, that Umayyah would guard his dependants at Makkah and he Umayyah's at Madīnah. When he mentioned al-Raḥmān, Umayyah said that he did not know al-Raḥmān and asked him to write with the name he had borne in the Jāhiliyyah, and he wrote it as ʿAbd ʿAmr.[^bukh2301] In a fuller account, Umayyah had been his friend at Makkah and used to meet him there and ask whether he had turned away from a name his father had given him; he said he knew no al-Raḥmān and asked for something else to call him by, and they settled on ʿAbd al-Ilāh, to which ʿAbd al-Raḥmān would answer. When he emigrated to Madīnah he made a written agreement with him, each to protect the other in his distress.[^s4.47]
+Umayyah was one of those against whom the Prophet ﷺ prayed by name after camel offal had been thrown on his back as he prostrated at the House.[^bukh240] In one narration the name is given as "Umayyah b. Khalaf or Ubayy b. Khalaf", the doubt being that of the transmitter Shuʿbah.[^bukh3854] In Madīnah, Bilāl, sick with fever and longing for Makkah, cursed Umayyah, [[ʿUtbah b. Rabīʿah]] and Shaybah b. Rabīʿah for having driven the Muslims out of their land.[^bukh1889]
 
-## His death at Badr
+## Saʿd b. Muʿādh's warning
 
-ʿAbd al-Raḥmān went out on the day of Badr, to a mountain when the people slept, to secure Umayyah; Bilāl saw him and stood at a gathering of the [[al-Anṣār|Anṣār]], saying: "Umayyah b. Khalaf — may I not be saved if Umayyah is saved." A band of the Anṣār went out with him on their tracks. ʿAbd al-Raḥmān, fearing they would catch up, left Umayyah's son behind to occupy them, and they killed him but would not stop. Umayyah was a heavy man; when they overtook them ʿAbd al-Raḥmān told him to kneel, threw himself over him to protect him, and they ran their swords through Umayyah from under him until they killed him. One of them struck ʿAbd al-Raḥmān's foot, and he used to show them the mark on the top of it.[^bukh2301]
+Umayyah and [[Saʿd b. Muʿādh]] ﵁ were friends: Umayyah stopped with Saʿd when he passed through [[al-Madīnah al-Munawwarah|Madīnah]], and Saʿd stayed with him in Makkah. After the Prophet ﷺ had come to Madīnah, Saʿd came to Makkah for *ʿumrah*, and Umayyah took him out near midday to circle the House. Abū Jahl met them and said that, but for Abū Ṣafwān's company, a man whose people had sheltered the *ṣubāh* would not have gone home safe. Saʿd raised his voice and threatened to cut off Abū Jahl's road to Madīnah. Umayyah told him not to raise his voice at Abū al-Ḥakam, the master of the people of the valley.[^s4.46]
 
-In another account, ʿAbd al-Raḥmān went out to secure him from being killed and found him holding the hand of his son ʿAlī b. Umayyah, while he himself carried coats of mail. Umayyah, calling him ʿAbd al-Ilāh, asked whether he wanted him, as he was better for him than the mail; ʿAbd al-Raḥmān threw the mail down and took the hands of father and son. The son asked who the man marked with an ostrich feather on his chest was, and was told that it was [[Ḥamzah b. ʿAbd al-Muṭṭalib]], who, he said, was the one who had done those deeds to them.[^s4.47]
+Saʿd answered, "Leave us, Umayyah. By Allāh, I heard the Messenger of Allāh ﷺ say: 'They are your killers.'" Umayyah asked, "At Makkah?" Saʿd said that he did not know, and Umayyah was greatly terrified.[^bukh3950] In another wording the words are "He is your killer", and Umayyah said, "By Allāh, Muḥammad does not lie when he speaks."[^s4.46] He told his wife what Saʿd had said and swore that he would not leave Makkah.[^bukh3950]
 
-While ʿAbd al-Raḥmān was leading them, Bilāl saw Umayyah, who used to torture him at Makkah until he would give up Islam, and said: "The head of disbelief, Umayyah b. Khalaf — may I not be saved if he is saved!" Bilāl called to the Anṣār, and a band of them followed. When ʿAbd al-Raḥmān feared they would catch up he let the son go to occupy them, and told Umayyah, a heavy man, to kneel, and threw himself over him. The Anṣār surrounded them, and while he defended Umayyah a man swung his sword and struck the son's leg, so that he fell; Umayyah cried out as ʿAbd al-Raḥmān had never heard anyone cry. ʿAbd al-Raḥmān told him to save himself, for there was no saving him, and said that he could do nothing for him. They cut Umayyah to pieces with their swords, and one of them struck the top of ʿAbd al-Raḥmān's foot. ʿAbd al-Raḥmān used to say: "May Allāh have mercy on Bilāl: my mail was lost and he bereaved me of my captive."[^s4.47]
+## The expedition to Badr
+
+At [[Ghazwat Buwāṭ|Buwāṭ]] the Prophet ﷺ had set out to intercept a caravan of Quraysh in which were Umayyah, a hundred men of Quraysh and 2,500 camels.[^s4.15]
+
+When Abū Jahl called the people out to save their caravan on the day of Badr, Umayyah was unwilling to go.[^bukh3950] He and others cast lots with arrows before Hubal, and drew the one forbidding them to set out.[^s4.21] When he had resolved to stay, ʿUqbah b. Abī Muʿayṭ came to him as he sat in the mosque among his people, set before him a censer with fire and incense, and said, "Abū ʿAlī, perfume yourself, for you are one of the women." Umayyah replied, "Allāh disfigure you and what you have brought."[^s4.46] Abū Jahl told him that if the people saw the master of the valley stay behind, they would stay with him. He pressed him until Umayyah gave in and said that he would buy the best camel in Makkah.[^bukh3950]
+
+His wife reminded him of what his "Yathribī brother" had said, and he answered that he meant to go only a short way with them.[^s4.47] At every stopping-place he hobbled his camel, and he continued so until Allāh killed him at Badr.[^bukh3950] When Abū Sufyān's message to turn back reached Quraysh at [[al-Juḥfah]] and Abū Jahl insisted on going on, Umayyah and his son ʿAlī were among those who held back, until Abū Jahl reproached them with cowardice.[^s4.29] There too Juhaym b. al-Ṣalt, dozing, saw a horseman who announced the deaths of several chiefs of Quraysh, Umayyah among them.[^s4.23]
+
+## Death
+
+ʿAbd al-Raḥmān b. ʿAwf had a written agreement with Umayyah: Umayyah was to guard ʿAbd al-Raḥmān's dependants in Makkah, and ʿAbd al-Raḥmān was to guard Umayyah's in Madīnah. Umayyah said that he did not know al-Raḥmān and had him sign with his pre-Islamic name, ʿAbd ʿAmr.[^bukh2301] In Makkah they had settled on his answering Umayyah to the name ʿAbd al-Ilāh.[^s4.47]
+
+On the day of Badr, when the people slept, ʿAbd al-Raḥmān went out to a mountain to secure Umayyah. Bilāl saw him, went to a gathering of the [[al-Anṣār|Anṣār]] and said, "Umayyah b. Khalaf! May I not be saved if Umayyah is saved!" A band of them followed. Fearing that they would catch up, ʿAbd al-Raḥmān left Umayyah's son behind to occupy them. They killed the son and came on. Umayyah was a heavy man; ʿAbd al-Raḥmān told him to kneel and threw himself over him, but they ran their swords through him from underneath until they killed him. One of them struck ʿAbd al-Raḥmān's foot, and he used to show the mark on the top of it.[^bukh2301]
+
+In Ibn Isḥāq's account ʿAbd al-Raḥmān, carrying coats of mail, found Umayyah holding the hand of his son ʿAlī. Umayyah offered himself as better for him than the mail, and ʿAbd al-Raḥmān threw it down and took them both by the hand. ʿAlī asked who the man with an ostrich feather on his chest was, and on hearing that it was [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ said that he was the one who had done such deeds against them. Bilāl then saw Umayyah and cried, "The head of disbelief, Umayyah b. Khalaf! May I not be saved if he is saved!" A man struck ʿAlī's leg, and Umayyah gave a cry such as ʿAbd al-Raḥmān had never heard. ʿAbd al-Raḥmān told him to save himself, though there was no saving him, and they cut him to pieces. ʿAbd al-Raḥmān used to say, "May Allāh have mercy on Bilāl: my mail was lost and he bereaved me of my captive."[^s4.47]
+
+The others named in the Prophet's ﷺ prayer who were killed at Badr were thrown into a well, but Umayyah (or Ubayy, in the narration that is in doubt) was not, for his limbs had come apart.[^bukh3854] The Prophet ﷺ named him among the dead when he called to them, "Have you found what your Lord promised to be true? For I have found what my Lord promised me to be true."[^musl2874]
+
+His son Ṣafwān later bought Zayd, one of those taken in the affair of [[Sariyyat al-Rajīʿ|al-Rajīʿ]], to kill him in retaliation for his father.[^s6.40][^s6.42]
 
 ## References
 
-1. *Subul al-Hudā wa-l-Rashād fī Sīrat Khayr al-ʿIbād*, al-Ṣāliḥī al-Shāmī, Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993, vol. 4, pp. 15, 46–47.
-2. *Ṣaḥīḥ al-Bukhārī*, al-Sulṭāniyyah edition, nos. 3950, 2301.
+1. *Ṣaḥīḥ al-Bukhārī*
+2. *Ṣaḥīḥ Muslim*
+3. *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+4. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar
 
-[^s4.15]: *Subul al-Hudā*, 4:15.
-[^s4.46]: *Subul al-Hudā*, 4:46.
-[^s4.46b]: *Subul al-Hudā*, 4:46, from Ibn Isḥāq.
-[^s4.47]: *Subul al-Hudā*, 4:47; the account of ʿAbd al-Raḥmān is in Ibn Isḥāq's wording, and also in al-Bukhārī.
-[^bukh3950]: *Ṣaḥīḥ al-Bukhārī*, no. 3950.
+[^bukh240]: *Ṣaḥīḥ al-Bukhārī*, no. 240.
+[^bukh1889]: *Ṣaḥīḥ al-Bukhārī*, no. 1889.
 [^bukh2301]: *Ṣaḥīḥ al-Bukhārī*, no. 2301.
+[^bukh3854]: *Ṣaḥīḥ al-Bukhārī*, no. 3854.
+[^bukh3950]: *Ṣaḥīḥ al-Bukhārī*, no. 3950.
+[^musl2874]: *Ṣaḥīḥ Muslim*, no. 2874.
+[^s2.357]: *Subul al-Hudā*, 2:357.
+[^s2.358]: *Subul al-Hudā*, 2:358.
+[^s2.360]: *Subul al-Hudā*, 2:360.
+[^s2.420]: *Subul al-Hudā*, 2:420.
+[^s2.423]: *Subul al-Hudā*, 2:423.
+[^s2.425]: *Subul al-Hudā*, 2:425.
+[^s2.428]: *Subul al-Hudā*, 2:428.
+[^s2.464]: *Subul al-Hudā*, 2:464, from Ibn Isḥāq.
+[^s2.468]: *Subul al-Hudā*, 2:468.
+[^s3.23]: *Subul al-Hudā*, 3:23, from al-Bukhārī, Muslim and others.
+[^s4.15]: *Subul al-Hudā*, 4:15.
+[^s4.21]: *Subul al-Hudā*, 4:21.
+[^s4.23]: *Subul al-Hudā*, 4:23, from al-Bayhaqī.
+[^s4.29]: *Subul al-Hudā*, 4:29.
+[^s4.46]: *Subul al-Hudā*, 4:46.
+[^s4.47]: *Subul al-Hudā*, 4:47.
+[^s6.40]: *Subul al-Hudā*, 6:40.
+[^s6.42]: *Subul al-Hudā*, 6:42, from Ibn Isḥāq and Ibn Saʿd.
+[^s8.471]: *Subul al-Hudā*, 8:471, from Ibn Isḥāq.
+[^i1.456]: *al-Iṣābah*, 1:456, from Ibn Isḥāq.
+[^i3.349]: *al-Iṣābah*, 3:349.
+[^i7.268]: *al-Iṣābah*, 7:268.
