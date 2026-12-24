@@ -41,7 +41,7 @@ primary_source: "*al-Iṣābah*, no. 1805 (2:97–98)"
 He was Ḥakīm b. Ḥizām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy al-Asadī.[^i2.97] Khālid b. Ḥizām was his brother.[^i2.196] Among his sons, Ḥizām narrated ḥadīth from him, and Hishām died a long time before him.[^i2.97][^i6.422]
 
 ## Birth and life before Islam
-Ḥakīm was born inside the Kaʿbah.[^i2.98][^musl1532] His mother had entered it on a visit when labour came upon her, and she delivered him on a leather mat.[^b11.274] He said that he was born thirteen years before the Year of the Elephant, and that he was old enough to understand when [[ʿAbd al-Muṭṭalib]] wanted to slaughter his son ʿAbdullāh. According to [[al-Wāqidī]], that was five years before the birth of the Prophet ﷺ.[^i2.98]
+Ḥakīm was born inside the Kaʿbah.[^i2.98][^musl1532] His mother had entered it on a visit when labour came upon her, and she delivered him on a leather mat.[^b11.274] He said that he was born thirteen years before the Year of the Elephant, and that he was old enough to understand when [[ʿAbd al-Muṭṭalib]] wanted to slaughter his son [[ʿAbdullāh b. ʿAbd al-Muṭṭalib|ʿAbdullāh]]. According to [[al-Wāqidī]], that was five years before the birth of the Prophet ﷺ.[^i2.98]
 
 His father was killed in the war of [[Ḥarb al-Fijār|al-Fijār]], at which Ḥakīm was present.[^i2.98] The war ended in a peace by which blood-money was to be paid for the slain of [[Banū Hawāzin|Hawāzin]], and forty men, Ḥakīm among them, were handed to Hawāzin as hostages. When Banū ʿĀmir b. Ṣaʿṣaʿah saw the hostages in their hands, they forwent the blood and released them.[^s2.152]
 
@@ -94,7 +94,7 @@ He sold Dār al-Nadwah to Muʿāwiyah for a hundred thousand dirhams.[^i2.98] In
 Ḥakīm lived a hundred and twenty years,[^musl1532] sixty of them reportedly in the Jāhiliyyah and sixty in Islam.[^b11.274] ʿUrwah said that he died when ten years of Muʿāwiyah's caliphate had passed.[^i2.98]
 
 ## Disputed points
-- **His mother.** She is named as Ṣafiyyah, or, it is said, Fākhitah or Zaynab, with the lineage bint Zuhayr b. al-Ḥārith b. Asad b. ʿAbd al-ʿUzzā.[^i2.97] [[Ibn Kathīr]] names her Fākhitah bint Zuhayr.[^b11.273]
+- **His mother.** She is named as Ṣafiyyah; it is also said Fākhitah, and it is also said Zaynab bint Zuhayr b. al-Ḥārith b. Asad b. ʿAbd al-ʿUzzā.[^i2.97] [[Ibn Kathīr]] names her Fākhitah bint Zuhayr.[^b11.273]
 - **The year of his death.** The years 50, 54, 58 and 60 AH are all given.[^i2.98] Al-Bukhārī gave 60, at the age of a hundred and twenty, citing Ibrāhīm b. al-Mundhir.[^i2.98] Ibn Kathīr holds 54 to be the sound view.[^b11.273][^b11.276]
 
 ## References
