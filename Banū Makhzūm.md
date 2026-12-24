@@ -30,11 +30,11 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 # Banū Makhzūm (بنو مخزوم)
 *A clan of Quraysh al-Biṭāḥ in Makkah*
 
-Banū Makhzūm were a clan of [[Quraysh]], descended through Yaqaẓah, the son of [[Murrah b. Kaʿb]].[^s1.278][^s1.420] They counted among Quraysh al-Biṭāḥ, the groups to whom [[Quṣayy b. Kilāb|Quṣayy]] allotted [[Makkah al-Mukarramah|Makkah]] in quarters.[^s1.420] Among them were [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], a fierce opponent of the Prophet ﷺ,[^i4.443] and Companions such as [[Umm Salamah]] ﵂[^i8.404] and [[Khālid b. al-Walīd]] ﵁.[^i2.215]
+Banū Makhzūm were a clan of [[Quraysh]], descended through Yaqaẓah, the son of [[Murrah b. Kaʿb]].[^s1.278][^s1.420] They counted among Quraysh al-Biṭāḥ of [[Makkah al-Mukarramah|Makkah]].[^s1.420] Among them were [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], a fierce opponent of the Prophet ﷺ,[^i4.443] and Companions such as [[Umm Salamah]] ﵂[^i8.404] and [[Khālid b. al-Walīd]] ﵁.[^i2.215]
 
 ## Lineage and home
 
-The clan descended from Makhzūm b. Yaqaẓah b. Murrah b. Kaʿb b. Luʾayy. Yaqaẓah was one of the sons of Murrah, whose kunyah Abū Yaqaẓah came from him.[^s1.278] Murrah was a son of [[Kaʿb b. Luʾayy]].[^s1.279] In Makkah they belonged to Quraysh al-Biṭāḥ.[^s1.420]
+The clan descended from Makhzūm b. Yaqaẓah b. Murrah b. Kaʿb b. Luʾayy. Yaqaẓah was one of the sons of Murrah, whose kunyah Abū Yaqaẓah came from him.[^s1.278] Murrah was a son of [[Kaʿb b. Luʾayy]].[^s1.278][^s1.279] In Makkah they belonged to Quraysh al-Biṭāḥ.[^s1.420]
 
 They were tied by marriage to the Prophet's ﷺ family: Fāṭimah bint ʿAmr b. ʿĀʾidh, of Makhzūm, was the mother of his father and of [[Abū Ṭālib]].[^i7.196] When [[ʿAbd al-Muṭṭalib]] set about sacrificing his son ʿAbdullāh, al-Mughīrah b. ʿAbdullāh b. ʿAmr b. Makhzūm was among those who stopped him, ʿAbdullāh being the son of a woman of the clan.[^s1.245]
 
@@ -54,23 +54,23 @@ As Abū Ṭālib lay dying, Abū Jahl and ʿAbdullāh b. Abī Umayyah b. al-Mugh
 
 [[al-Arqam b. Abī al-Arqam]] ﵁, one of the first Muslims, was of Makhzūm.[^i1.196] The Prophet ﷺ stayed in his house by [[al-Ṣafā]] until the Muslim men numbered forty.[^i1.197]
 
-[[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ was an ally of the clan.[^i4.473] His father Yāsir was also their ally, and Abū Ḥudhayfah married Yāsir to his slave Sumayyah, who bore ʿAmmār.[^i6.500] The Prophet ﷺ passed by the three while they were being tormented and said: "Patience, family of Yāsir! Your appointed place is Paradise." According to one report, Abū Jahl stabbed Sumayyah and she died, and Yāsir died under torture.[^i6.500]
+[[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ was an ally of the clan.[^i4.473] His father [[Yāsir b. ʿĀmir|Yāsir]] was also their ally, and Abū Ḥudhayfah married Yāsir to his slave [[Sumayyah bint Khayyāṭ|Sumayyah]], who bore ʿAmmār.[^i6.500] The Prophet ﷺ passed by the three while they were being tormented and said: "Patience, family of Yāsir! Your appointed place is Paradise." According to one report, Abū Jahl stabbed Sumayyah and she died, and Yāsir died under torture.[^i6.500]
 
-Abū Salamah b. ʿAbd al-Asad and his wife Umm Salamah emigrated to [[Abyssinia|al-Ḥabashah]].[^s2.363] When Abū Ṭālib gave Abū Salamah protection, men of Banū Makhzūm came to object. Abū Ṭālib answered that Abū Salamah was his sister's son and had sought his protection.[^s2.367] Al-Walīd b. al-Mughīrah likewise took [[ʿUthmān b. Maẓʿūn]] under his protection.[^s2.367] When Umm Salamah later set out for [[al-Madīnah al-Munawwarah|Madīnah]], her kinsmen of Banū al-Mughīrah held her back, and she was separated from her husband and her son.[^i8.405]
+Abū Salamah b. ʿAbd al-Asad and his wife Umm Salamah emigrated to [[Abyssinia|al-Ḥabashah]].[^s2.363] When Abū Ṭālib gave Abū Salamah protection, men of Banū Makhzūm came to object. Abū Ṭālib answered that Abū Salamah was his sister's son and had sought his protection.[^s2.367][^s2.368] Al-Walīd b. al-Mughīrah likewise took [[ʿUthmān b. Maẓʿūn]] under his protection.[^s2.367] When Umm Salamah later set out for [[al-Madīnah al-Munawwarah|Madīnah]], her kinsmen of Banū al-Mughīrah held her back, and she was separated from her husband and her son.[^i8.405]
 
 Others were also kept from emigrating. [[Salāmah b. Hishām|Salamah b. Hishām]] ﵁, a brother of Abū Jahl,[^i3.130] was held in Makkah by his uncle and did not come until after [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Khandaq]].[^s2.368] Abū Jahl and [[al-Ḥārith b. Hishām]] went to Madīnah and persuaded their cousin [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ to return,[^s3.226] and he was then imprisoned in Makkah.[^i4.624] The Prophet ﷺ prayed: "O Allāh, save al-Walīd b. al-Walīd, Salamah b. Hishām, ʿAyyāsh b. Abī Rabīʿah and the oppressed among the believers."[^bukh804]
 
 ## Badr
 
-On the march to Badr, Abū Jahl slaughtered ten camels for the army on the first day out of Makkah.[^s4.22] When word came that the caravan was safe, he swore that they would not turn back until they had reached Badr.[^s4.29] Al-Aswad b. ʿAbd al-Asad al-Makhzūmī vowed to drink from the Muslims' cistern or destroy it, and [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ went out against him.[^s4.34] Abū Jahl was struck down in the battle by the two sons of ʿAfrāʾ.[^bukh3962] [[al-Walīd b. al-Walīd]] was taken captive while fighting with the polytheists. His brothers ransomed him, and he then accepted Islam and was imprisoned.[^i6.484] He later escaped and joined the Prophet ﷺ during [[ʿUmrat al-Qaḍāʾ|ʿUmrat al-Qaḍiyyah]].[^i6.485]
+On the march to Badr, Abū Jahl slaughtered ten camels for the army on the first day out of Makkah.[^s4.22] When word came that the caravan was safe, he swore that they would not turn back until they had reached Badr.[^s4.29] Al-Aswad b. ʿAbd al-Asad al-Makhzūmī vowed to drink from the Muslims' cistern or destroy it, and [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ went out against him and killed him.[^s4.34] Abū Jahl was struck down in the battle by the two sons of ʿAfrāʾ.[^bukh3962] [[al-Walīd b. al-Walīd]] was taken captive while fighting with the polytheists. His brothers ransomed him, and he then accepted Islam and was imprisoned by his maternal uncles.[^i6.484] He later escaped and joined the Prophet ﷺ during [[ʿUmrat al-Qaḍāʾ|ʿUmrat al-Qaḍiyyah]].[^i6.485]
 
 ## The Conquest and after
 
-[[Khālid b. al-Walīd]], one of the nobles of Quraysh before Islam, had then been in charge of the horse.[^i2.215] He came to the Prophet ﷺ in Madīnah as a Muslim before the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.236] ʿAbdullāh b. Abī Umayyah met the Prophet ﷺ while he was on his way to the Conquest.[^s5.213] At the Conquest two men of Banū Makhzūm took refuge with Umm Hāniʾ, and the Prophet ﷺ upheld her protection; al-Ḥārith b. Hishām relates that he and ʿAbdullāh b. Abī Rabīʿah had entered her house.[^s5.231][^s5.249] [[ʿIkrimah b. Abī Jahl]] ﵁, who like his father had been among the fiercest opponents, accepted Islam in the year of the Conquest.[^i4.443] His wife [[Umm Ḥakīm bint al-Ḥārith]] ﵂, also of Makhzūm, became Muslim on the day of the Conquest and obtained safety for him.[^i8.379][^i8.380]
+[[Khālid b. al-Walīd]], was one of the nobles of Quraysh before Islam and had charge of the horse in those days.[^i2.215] He came to the Prophet ﷺ in Madīnah as a Muslim before the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.236] ʿAbdullāh b. Abī Umayyah met the Prophet ﷺ while he was on his way to the Conquest.[^s5.213] At the Conquest two men of Banū Makhzūm took refuge with Umm Hāniʾ, and the Prophet ﷺ upheld her protection; al-Ḥārith b. Hishām relates that he and ʿAbdullāh b. Abī Rabīʿah had entered her house.[^s5.231][^s5.249] [[ʿIkrimah b. Abī Jahl]] ﵁, who like his father had been among the fiercest opponents, accepted Islam in the year of the Conquest.[^i4.443] His wife [[Umm Ḥakīm bint al-Ḥārith]] ﵂, also of Makhzūm, became Muslim on the day of the Conquest and obtained safety for him.[^i8.379][^i8.380]
 
 During the Conquest campaign a woman of Banū Makhzūm stole.[^musl1688] Quraysh were troubled by her case and had [[Usāmah b. Zayd]] ﵁ speak for her. The Prophet ﷺ rebuked the attempt to intercede against a penalty of Allāh and said: "Had [[Fāṭimah al-Zahrāʾ|Fāṭimah]] the daughter of Muḥammad stolen, I would have cut off her hand."[^bukh3475] Her hand was cut off, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that her repentance was good afterwards and that she married.[^musl1688] Another report says that she used to borrow goods and deny it.[^musl1688] The editors explain that the penalty was for theft and that the borrowing is mentioned only to identify her.[^musl1688b]
 
-Zuhayr b. Abī Umayyah, Umm Salamah's brother, was among those given from the spoils of [[Ghazwat Ḥunayn|Ḥunayn]] to win their hearts.[^s5.397] ʿAbdullāh b. Abī Umayyah was hit by a shot from the fortress at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^s5.389]
+Zuhayr b. Abī Umayyah, Umm Salamah's brother, was among those given from the spoils of [[Ghazwat Ḥunayn|Ḥunayn]] to win their hearts, as was al-Ḥārith b. Hishām, who was given a hundred camels.[^s5.396][^s5.397] ʿAbdullāh b. Abī Umayyah was among the Muslims martyred at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], hit by a shot from the fortress.[^s5.388][^s5.389]
 
 At the time of the meeting at the Saqīfah, after the Prophet's ﷺ death, al-Ḥārith b. Hishām was the chief of Banū Makhzūm.[^i1.699] When [[Abū Quḥāfah]] was told in Makkah that the caliphate had passed to his son, he asked whether [[Banū Hāshim]] and Banū Makhzūm had accepted it, and was told that they had.[^b9.644]
 
@@ -107,7 +107,9 @@ A ḥadīth narrated by al-Bayhaqī mentions the pact of al-Muṭayyabīn, and o
 [^s5.231]: *Subul al-Hudā*, 5:231.
 [^s5.236]: *Subul al-Hudā*, 5:236.
 [^s5.249]: *Subul al-Hudā*, 5:249.
+[^s5.388]: *Subul al-Hudā*, 5:388.
 [^s5.389]: *Subul al-Hudā*, 5:389.
+[^s5.396]: *Subul al-Hudā*, 5:396.
 [^s5.397]: *Subul al-Hudā*, 5:397.
 [^s10.257]: *Subul al-Hudā*, 10:257.
 [^i1.196]: *al-Iṣābah*, no. 73 (1:196).
