@@ -2299,3 +2299,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I2.286.07 — whether the millstone account is still what Ibn Isḥāq, Mūsā b. ʿUqbah and others mentioned; reading taken: stated without attributing the millstone to them
 - 2026-12-24 · verify · I1.322.05 — the preserved chain prints «عن خلاد بن السائب، عن خلاد بن سويد، عن زيد بن خالد», with a man killed at Qurayẓah as a link after his grandson; reading taken: the note gives the verdict and Zayd b. Khālid without naming the links between
 - 2026-12-24 · fix · S 5:13–14 — ledger has no entry for «فأحب أن تقتل» (the husband wished her to be put to death; S5.13.02 stops at «تسبى»); reading taken: the note states it, footnoted to 5:13–14
+
+## Mālik b. Sinān
+- 2026-12-24 · verify · S 4:245 — tanbīh 12 prints «شرب أبي سعيد الخدري دم النبي», giving to Abū Saʿīd what S 4:200 and I 5:538 give to his father Mālik; reading taken: the note says Mālik
