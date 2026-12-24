@@ -6,6 +6,20 @@
 - skipped: the isnāds; the heading of the next section printed after K 3728 and K 3858; editors' notes that only explain grammar or vocalisation.
 - unsettled: M1748.12 (the sūrah reference the print gives for the verse).
 
+## Muʿāwiyah's question (M 2404, added at rewrite)
+
+### M2404.21 · matn · plain
+> أمر معاوية بن أبي سفيان سعدا فقال: ما منعك أن تسب أبا التراب؟ فقال: أما ذكرت ثلاثا قالهن له رسول الله
+Muʿāwiyah b. Abī Sufyān gave Saʿd an order and said: "What has kept you from reviling Abū al-Turāb?" He said: "As long as I remember three things that the Messenger of Allāh ﷺ said to him, I will not revile him."
+
+### M2404.22 · matn · plain
+> فلن أسبه. لأن تكون لي واحدة منهن أحب إلي من حمر النعم
+"…I will not revile him. To have one of them would be dearer to me than red camels." (The three: the saying about Hārūn and Mūsā; the banner on the day of Khaybar; the calling of ʿAlī, Fāṭimah, Ḥasan and Ḥusayn as "my family".)
+
+### M2404.23 · matn · plain
+> لأعطين الراية رجلا يحب الله ورسوله، ويحبه الله ورسوله
+Saʿd heard the Prophet ﷺ say on the day of Khaybar: "I will give the banner to a man who loves Allāh and His Messenger, and whom Allāh and His Messenger love"; he then gave it to ʿAlī.
+
 ## Ṣaḥīḥayn
 
 ### K3725.01 · matn · via

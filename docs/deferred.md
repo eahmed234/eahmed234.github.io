@@ -462,6 +462,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.315.21 — the sense of «لا يجد في قلبه لأحد من المسلمين شيئا لا يقوله» is obscure; reading taken: rendered literally, best left out of the note
 - 2026-12-24 · ledger · S11.315.23 — «في رواية» after «كما رواه مسلم» may or may not be Muslim's report; reading taken: "in a report", no collector named
 - 2026-12-24 · ledger · S11.315.24 — «لنعلمن» is likely a misprint for «لتعلمن»; reading taken: "[know] that"
+- 2026-12-24 · rewrite · S11.315.03–04 — *Subul* ends the lineage «بن كلاب بن عبد مناف» and says it meets the Prophet's ﷺ at ʿAbd Manāf; reading taken: the lineage of *al-Iṣābah*, to Kilāb, and nothing said of where the two meet
 
 ## Saʿīd b. Zayd
 
