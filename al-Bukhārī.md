@@ -53,7 +53,7 @@ His teachers and peers praised him. Aḥmad b. Ḥanbal said that Khurāsān had
 
 He was marked by great modesty, courage, generosity, scrupulousness and renunciation of the world. He prayed thirteen *rakʿahs* every night and completed a reading of the Qurʾān every night of Ramaḍān. He had a good fortune, from which he gave much charity, secretly and openly. His supplication was answered and his aim in shooting was true.[^b14.532]
 
-He said that he hoped to meet Allāh with no one accusing him of backbiting. When his *al-Tārīkh*, with its criticism and accrediting of narrators, was mentioned to him, he answered that this was not of that kind: the Prophet ﷺ had said, "Give him leave; what a bad brother of the clan he is", and "we only transmitted that; we did not say it of ourselves".[^b14.532]
+He said that he hoped to meet Allāh with no one accusing him of backbiting. When his *al-Tārīkh*, with its criticism and accrediting of narrators, was mentioned to him, he answered that this was not of that kind: the Prophet ﷺ had said, "Give him leave; what a bad brother of the clan he is". Al-Bukhārī went on, "We only transmitted that; we did not say it of ourselves."[^b14.532]
 
 ## The amīr of Bukhārā
 
