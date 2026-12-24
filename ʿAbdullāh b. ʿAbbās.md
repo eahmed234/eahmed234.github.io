@@ -70,7 +70,7 @@ Some 1,660 ḥadīths of the Prophet ﷺ are related through him: [[al-Bukhārī
 
 [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ used to bring him in with the elders of [[Ghazwat Badr al-Kubrā|Badr]]. When one of them asked why, since they had sons of his age, ʿUmar answered that he was "from where you know". One day he asked them about "When the help of Allāh and the victory come" ([[Sūrat al-Naṣr]]). Some said that they were commanded to praise Allāh and seek His forgiveness when victory was granted, and others were silent. Ibn ʿAbbās said that it was the appointed end of the Messenger of Allāh's ﷺ life, made known to him, the conquest of Makkah being its sign. ʿUmar said that he knew nothing of it but what Ibn ʿAbbās had said.[^bukh4970][^bukh4294] When the [[al-Muhājirūn|Muhājirūn]] asked him to call their sons as he called Ibn ʿAbbās, ʿUmar described him as a youth among mature men, with an inquiring tongue and an understanding heart.[^i4.125]
 
-Ibn ʿAbbās taught recitation to some of the Muhājirūn, among them [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁.[^s11.127] In ʿUmar's last ḥajj, at Minā, and afterwards in [[al-Madīnah al-Munawwarah|Madīnah]], he witnessed the events leading to ʿUmar's sermon on the Saqīfah.[^bukh6830]
+Ibn ʿAbbās taught recitation to some of the Muhājirūn, among them [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁.[^bukh6830] In ʿUmar's last ḥajj, at Minā, and afterwards in [[al-Madīnah al-Munawwarah|Madīnah]], he witnessed the events leading to ʿUmar's sermon on the Saqīfah.[^bukh6830]
 
 In the year [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ was killed (35 AH), Ibn ʿAbbās led the people in the ḥajj by his command.[^i4.129] Abū Wāʾil recalled him that season reciting and explaining [[Sūrat al-Nūr]] (in one wording, al-Baqarah) so that, he said, had the Persians and Romans heard it they would have accepted Islam.[^i4.129][^s11.124] Earlier, in 27 AH, he had campaigned in Ifrīqiyah with ʿAbdullāh b. Saʿd b. Abī Sarḥ.[^i4.122][^i4.123] It is said that Jurjīr, king of al-Maghrib, after speaking with him there, gave him the title *ḥabr al-ʿArab* (the learned man of the Arabs).[^i4.122]
 
@@ -110,9 +110,9 @@ Ibn ʿAbbās died at [[al-Ṭāʾif]], and Muḥammad b. al-Ḥanafiyyah prayed 
 
 ## Disputed points
 
-**Age at the Prophet's ﷺ death.** He is reported to have been thirteen,[^s11.121] and [[al-Wāqidī]] held that there was no disagreement about this among his authorities.[^i4.122] Other reports from him give ten, or fifteen, the latter also through narrators of the *Ṣaḥīḥ*.[^s11.121] The report of ten has been explained as dropping the fraction,[^i4.122] while al-Muḥibb al-Ṭabarī thought fifteen perhaps the most likely, since Ibn ʿAbbās said he had neared puberty at the Farewell Ḥajj.[^s11.121] He also said that he had been circumcised when the Prophet ﷺ died. Males were then not circumcised until they reached maturity.[^bukh6299]
+**Age at the Prophet's ﷺ death.** He is reported to have been thirteen,[^s11.121] and [[al-Wāqidī]] held that there was no disagreement about this among his authorities.[^i4.122] Other reports from him give ten, or fifteen, the latter also through narrators of the *Ṣaḥīḥ*.[^s11.121] The report of ten has been explained as dropping the fraction,[^i4.122] while al-Muḥibb al-Ṭabarī thought fifteen perhaps the most likely, since Ibn ʿAbbās said he had neared puberty at the Farewell Ḥajj; Abū ʿUmar, however, judged another of these ages sound.[^s11.121] He also said that he had been circumcised when the Prophet ﷺ died. Males were then not circumcised until they reached maturity.[^bukh6299]
 
-**Year of death and age.** The year is given as 65, 67 or 68, the last being the sound view according to the majority. His age is given as 71, 72 or 74, of which 71 is the strongest.[^i4.131]
+**Year of death and age.** The year is given as 65, 67 or 68, the last being the sound view according to the majority. His age is given as 71, 72 or 74, of which 71 has been judged the strongest,[^i4.131] and 72 the sounder.[^b12.110]
 
 ## References
 
@@ -171,5 +171,6 @@ Ibn ʿAbbās died at [[al-Ṭāʾif]], and Muḥammad b. al-Ḥanafiyyah prayed 
 [^b12.106]: *al-Bidāyah wa-l-Nihāyah*, 12:106.
 [^b12.108]: *al-Bidāyah wa-l-Nihāyah*, 12:108.
 [^b12.109]: *al-Bidāyah wa-l-Nihāyah*, 12:109.
+[^b12.110]: *al-Bidāyah wa-l-Nihāyah*, 12:110.
 [^b12.111]: *al-Bidāyah wa-l-Nihāyah*, 12:111.
 [^b12.112]: *al-Bidāyah wa-l-Nihāyah*, 12:112.

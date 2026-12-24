@@ -1790,3 +1790,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · K4665.05 — the closing words («برز يمشي القدمية … لوى ذنبه») are glossed only by the names meant; reading taken: rendered literally, a note does not interpret them
 - 2026-12-23 · ledger · B12.112.01 — «وأمهم زرعة بنت مسرح» may or may not cover al-ʿAbbās and ʿAlī; reading taken: Zurʿah is named as mother only of Muḥammad, al-Faḍl, ʿAbdullāh and Lubābah
 - 2026-12-23 · verify · K977.01 — «لولا مكاني من الصغر ما شهدته» can be read two ways; reading taken: the note says only that he attended the festival prayer while still young
+- 2026-12-23 · fix · S 11:121 (S11.121.09) — Abū ʿUmar's «الأول» is thirteen or ten, but not al-Muḥibb al-Ṭabarī's fifteen; reading taken: the note says Abū ʿUmar judged another of these ages sound
+- 2026-12-23 · fix · B 12:110 — ledger has no entry for «وكان عمره يوم مات ثنتين وسبعين سنة … والأول أصح»; reading taken: the note gives 71 as judged strongest (I 4:131) and 72 as judged sounder (B 12:110)
