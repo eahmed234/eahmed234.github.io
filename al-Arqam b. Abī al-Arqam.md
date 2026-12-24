@@ -38,7 +38,7 @@ He was al-Arqam b. Abī al-Arqam, of [[Banū Makhzūm]]; his father's name was �
 
 ## Islam and the house by al-Ṣafā
 
-Al-Arqam was among the first and foremost in Islam, and [[al-Bukhārī]] affirmed his Companionship.[^i1.197] It is said that he accepted Islam after ten others,[^i1.197] and also that he was the seventh of seven.[^b11.282]
+Al-Arqam was among the first and foremost in Islam, and [[al-Bukhārī]] affirmed his Companionship.[^i1.197] It is said that he accepted Islam after ten others,[^i1.197] and also that he was the seventh of seven.[^b11.282] In an account of the Islam of [[ʿUthmān b. ʿAffān]] ﵁, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought al-Arqam the following day, together with [[ʿUthmān b. Maẓʿūn]], [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿAbd al-Raḥmān b. ʿAwf]] and Abū Salamah b. ʿAbd al-Asad ﵃, and they accepted Islam, joining those gathered with the Prophet ﷺ, thirty-eight men.[^b10.350]
 
 The Prophet ﷺ entered al-Arqam's house and worshipped Allāh there in secret from his people, and a group entered with him.[^s2.319] He stayed in the house by al-Ṣafā until the Muslim men numbered forty, the last of them to accept Islam being [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁; when they had reached forty they went out.[^i1.197m]
 
@@ -46,9 +46,9 @@ Al-Arqam made the house an endowment, and his grandsons later sold it to Abū Ja
 
 ## Madīnah
 
-Al-Arqam emigrated.[^s11.377] In the [[al-Muʾākhāh|brotherhood]] he was paired with Ṭalḥah b. Zayd al-Anṣārī.[^s3.366] He fought at Badr, Uḥud and all the other campaigns, and the Prophet ﷺ granted him a house in [[al-Madīnah al-Munawwarah|Madīnah]].[^i1.198]
+Al-Arqam emigrated.[^s11.377] In the [[al-Muʾākhāh|brotherhood]] he was paired with Ṭalḥah b. Zayd al-Anṣārī.[^s3.366] He was present at Badr, Uḥud and all the other campaigns, and the Prophet ﷺ granted him a house in [[al-Madīnah al-Munawwarah|Madīnah]].[^i1.198]
 
-He also served as a scribe of the Prophet ﷺ.[^s11.377] He wrote the document for ʿAbd Yaghūth b. Waʿlah al-Ḥārithī, which confirmed to him the land and palms he held when he accepted Islam, so long as he performed the prayer and gave the zakāh. He also wrote one for ʿĀṣim b. al-Ḥārith al-Ḥārithī concerning *najmah* of Rākis, and one for al-Ajabb, a man of [[Banū Sulaym]], granting him Fālis.[^s11.377]
+He also served as a scribe of the Prophet ﷺ.[^s11.377] He wrote the document for ʿAbd Yaghūth b. Waʿlah al-Ḥārithī, which confirmed to him the land and palms he held when he accepted Islam, so long as he performed the prayer and gave the zakāh. He also wrote one granting ʿĀṣim b. al-Ḥārith al-Ḥārithī *najmah* of Rākis, in which no one was to dispute his right, and one for al-Ajabb, a man of [[Banū Sulaym]], granting him Fālis.[^s11.377]
 
 ## His ḥadīth
 
@@ -56,19 +56,19 @@ His son ʿUthmān transmitted from him the saying that one who steps over people
 
 ## Death
 
-Al-Arqam left instructions that [[Saʿd b. Abī Waqqāṣ]] ﵁ should pray over him, and Saʿd did so.[^b11.282] He died in Madīnah.[^b11.282]
+Al-Arqam died in Madīnah. He had left instructions that [[Saʿd b. Abī Waqqāṣ]] ﵁ should pray over him, and Saʿd did so.[^b11.282]
 
 ## Disputed points
 
-**Year of death and age.** Ibrāhīm b. al-Mundhir placed his death in the year 55, in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i1.197] Another report gives his age at death as eighty-odd.[^b11.282] His son ʿUthmān, in a report with a soft (*layyin*) chain, gave the year 53 and his age as eighty-five.[^i1.197s] Another account has him die in 53 aged eighty-three, and it is also said that he died in 55 aged eighty-odd.[^s11.377] A report with a broken chain says that he died on the day [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ died; Ibn ʿAbd al-Barr took this to refer to his father, Abū al-Arqam.[^i1.198n]
+**Year of death and age.** Ibrāhīm b. al-Mundhir placed his death in the year 55, in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i1.197] He is also given an age of eighty-odd at his death in that year.[^b11.282] His son ʿUthmān, in a report with a soft (*layyin*) chain, gave the year 53 and his age as eighty-five.[^i1.197s] Another account has him die in 53 aged eighty-three, and it is also said that he died in 55 aged eighty-odd.[^s11.377] A report with a broken chain says that he died on the day Abū Bakr ﵁ died; Ibn ʿAbd al-Barr took this to refer to his father, Abū al-Arqam.[^i1.198n]
 
-**His father and namesakes.** Ibn Abī Khaythamah and al-Ṭabarī counted an Abū al-Arqam al-Qurashī, father of an al-Arqam, among the Companions. That al-Arqam is not al-Arqam al-Makhzūmī, whose father ʿAbd Manāf certainly had no Companionship, as Ibn ʿAbd al-Barr held.[^i7.8] Ibn ʿAbd al-Barr also pointed out that Ibn Abī Ḥātim erred in making al-Arqam the father of ʿAbd Allāh b. al-Arqam, who was over the treasury for ʿUthmān: ʿAbd Allāh's father was of Zuhrah, not Makhzūm, and was the son of ʿAbd Yaghūth b. Wahb.[^i1.198]
+**His father and namesakes.** Ibn Abī Khaythamah and al-Ṭabarī counted an Abū al-Arqam al-Qurashī, father of an al-Arqam, among the Companions, and Muslim listed Abū al-Arqam and al-Arqam b. Abī al-Arqam as a father and son who were both Companions.[^i7.8j] That al-Arqam is other than al-Arqam al-Makhzūmī, for the Makhzūmī's father was ʿAbd Manāf, who certainly had no Companionship, as Ibn ʿAbd al-Barr held.[^i7.8] Ibn ʿAbd al-Barr also pointed out that Ibn Abī Ḥātim erred in making al-Arqam the father of ʿAbd Allāh b. al-Arqam, who was over the treasury for ʿUthmān: ʿAbd Allāh's father was a Zuhrī, not a Makhzūmī, and was the son of ʿAbd Yaghūth b. Wahb.[^i1.198]
 
 ## References
 
 1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]]*, 1:196–198 (no. 73); 7:8 (no. 9513).
 2. *[[Subul al-Hudā war-Rashād]]*, 2:307, 319; 3:366; 11:377.
-3. *al-Bidāyah wa-l-Nihāyah*, 11:282.
+3. *al-Bidāyah wa-l-Nihāyah*, 10:350; 11:282.
 
 [^i1.196]: *al-Iṣābah*, no. 73 (1:196).
 [^i1.197]: *al-Iṣābah*, no. 73 (1:197), from Ibn al-Sakan, al-Bukhārī, al-Ḥākim, Aḥmad and Ibn Mandah.
@@ -79,9 +79,11 @@ Al-Arqam left instructions that [[Saʿd b. Abī Waqqāṣ]] ﵁ should pray over
 [^i1.197s]: *al-Iṣābah*, no. 73 (1:197–198), from Ibn Mandah.
 [^i1.198]: *al-Iṣābah*, no. 73 (1:198).
 [^i1.198n]: *al-Iṣābah*, no. 73 (1:198), from Abū Nuʿaym and Ibn ʿAbd al-Barr.
+[^i7.8j]: *al-Iṣābah*, no. 9513 (7:8), Muslim's listing from Abū ʿAlī al-Jayyānī, from Muslim's *al-Ikhwah wa-l-Akhawāt*.
 [^i7.8]: *al-Iṣābah*, no. 9513 (7:8).
 [^s2.307]: *Subul al-Hudā*, 2:307.
 [^s2.319]: *Subul al-Hudā*, 2:319.
 [^s3.366]: *Subul al-Hudā*, 3:366.
-[^s11.377]: *Subul al-Hudā*, 11:377.
+[^s11.377]: *Subul al-Hudā*, 11:377; the documents are from Ibn Saʿd.
+[^b10.350]: *al-Bidāyah wa-l-Nihāyah*, 10:350, from Ibn ʿAsākir's account.
 [^b11.282]: *al-Bidāyah wa-l-Nihāyah*, 11:282.

@@ -2728,3 +2728,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.377.04 — al-Arqam's age at death: 83 (year 53; "eighty-odd" for 55) against 85 (I1.198.01) and "eighty-odd" (B11.282.06); reading taken: each figure as printed, reported as a difference
 - 2026-12-24 · ledger · S11.377.07 — the word «نجمة من راكس» is not glossed; reading taken: left untranslated
 - 2026-12-24 · ledger · I7.008.02 — who «وليست له صحبة» refers to; reading taken: the father of al-Arqam al-Makhzūmī, ʿAbd Manāf
+- 2026-12-24 · verify · B 10:649 — a death list calls ʿAbd Allāh b. al-Arqam b. Abī al-Arqam a convert of the Conquest year, against Ibn ʿAbd al-Barr (I1.198.04), for whom ʿAbd Allāh's father is the Zuhrī; reading taken: Ibn ʿAbd al-Barr's correction only
+- 2026-12-24 · verify · B10.350.01 — who the «قال» before Abū Bakr's bringing al-Arqam is (ʿUthmān or the narrator); reading taken: "an account of the Islam of ʿUthmān", no speaker named
