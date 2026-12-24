@@ -28,6 +28,18 @@ Kaʿb told him: by Allāh, I had no excuse; by Allāh, I was never stronger or b
 > فقال رسول الله صلى الله عليه وآله وسلم: أما هذا فقد صدق، فقم حتى يقضي الله فيك
 The Messenger of Allāh ﷺ said: "As for this man, he has told the truth; get up until Allāh decides about you."
 
+### K4418.30 · matn · plain
+> قالوا: نعم، رجلان قالا مثل ما قلت، فقيل لهما مثل ما قيل لك
+They said: yes, two men said what you said, and they were told what you were told.
+
+### M3024.01 · matn · plain
+> تعلم (وقال هارون: تدري) آخر سورة نزلت من القرآن، نزلت جميعا؟ قلت: نعم. إذا جاء نصر الله والفتح. قال: صدقت
+Ibn ʿAbbās asked ʿUbayd Allāh b. ʿAbd Allāh b. ʿUtbah whether he knew the last sūrah of the Qurʾān to come down as a whole; he said: "Yes: When the help of Allāh and the victory come." Ibn ʿAbbās said: "You have spoken the truth."
+
+### K4661.01 · matn · plain
+> خرجنا مع عبد الله بن عمر فقال: هذا قبل أن تنزل الزكاة، فلما أنزلت جعلها الله طهرا للأموال
+Khālid b. Aslam: we went out with ʿAbdullāh b. ʿUmar, and he said (of 9:34): "This was before zakāh was sent down; when it was sent down, Allāh made it a purification for wealth."
+
 ### K4418.31 · matn · plain
 > قالوا: مرارة بن الربيع العمري، وهلال بن أمية الواقفي، فذكروا لي رجلين صالحين قد شهدا بدرا
 (Kaʿb was told that two men had said what he said:) Murārah b. al-Rabīʿ al-ʿAmrī and Hilāl b. Umayyah al-Wāqifī, two righteous men who had witnessed Badr.
@@ -96,7 +108,7 @@ Al-Barāʾ: the last sūrah to come down was Barāʾah.
 
 ### M3031.01 · matn · plain
 > قلت لابن عباس: سورة التوبة؟ قال: آلتوبة؟ قال: بل هي الفاضحة. ما زالت تنزل: ومنهم، ومنهم، حتى ظنوا أن لا يبقى منا أحد إلا ذكر فيها
-Saʿīd b. Jubayr asked Ibn ʿAbbās about Sūrat al-Tawbah; he said it was rather al-Fāḍiḥah (the Exposer): "and of them, and of them" kept coming down until they thought none of them would remain unmentioned in it.
+Saʿīd b. Jubayr asked Ibn ʿAbbās about Sūrat al-Tawbah; he said it was rather al-Fāḍiḥah (the Exposer): "and of them, and of them" kept coming down until they thought that not one of us would remain without being mentioned in it.
 
 ### M1879.01 · matn · plain
 > فأنزل الله عز وجل: ﴿أجعلتم سقاية الحاج وعمارة المسجد الحرام كمن آمن بالله واليوم الآخر﴾
