@@ -3301,3 +3301,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.28.02 — the sentence of the «فرقة أخرى» breaks off; reading taken: no conflict in that he ordered the prayer, the rest left open
 - 2026-12-24 · ledger · S11.28.12 — the gloss prints «القين … هو الجراد», evidently a misprint; reading taken: gloss not to be used
 - 2026-12-24 · rewrite · S11.27.09 — Ibn ʿAbd al-Barr's consensus is on praying over children «إذا استشهدوا», an odd qualifier (perhaps «استهلوا»); reading taken: "agree on praying over children", neither qualifier stated
+- 2026-12-24 · verify · S11.28.03 — «والمثبت أولى» follows the broken sentence of the third party and may be its words or al-Ṣāliḥī's; reading taken: "it is also argued", no speaker named
