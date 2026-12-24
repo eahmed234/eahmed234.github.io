@@ -3080,3 +3080,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.246.82 — unclear whether «والصواب أنها نزلت في شأن الذين دعا عليهم» is still al-Ḥāfiẓ's or the author's; reading taken: it is given as al-Ḥāfiẓ's (Ibn Ḥajar's) judgement
 - 2026-12-24 · verify · S 3:391 — «فيزعمون أن هذه الآيات نزلت فيهم» does not say who claims it; reading taken: "It is also claimed that this passage came down about" those Jews, no claimant named
 - 2026-12-24 · verify · S4.211.81 — the page does not say whether Ibn Jurayj's «وأنزل الله» (3:139) follows on the report before it (the Muslims' ascent of the mountain); reading taken: the saying alone, with no timing
+
+## Ahl Badr
+- 2026-12-24 · rewrite · S4.91.02 — the group figures (94 Muhājirūn, 195 al-Khazraj, 94 al-Aws) add to 383, the page's total is 373; reading taken: the three figures without a total
+- 2026-12-24 · rewrite · S 4:73–74 — al-Bazzār's figure from Abū Mūsā is printed 317 in the copy used and «ثلاثة عشر» in al-Fatḥ, the page leaving it to be checked; reading taken: the figure is left out
+- 2026-12-24 · rewrite · S4.75.02 — the print gives the Muhājirūn among the martyrs no number; reading taken: only the eight Anṣār are counted
+- 2026-12-24 · rewrite · K4024.01, B10.669.03 — Saʿīd b. al-Musayyib says the strife of ʿUthmān's killing left none of the men of Badr, while Sahl b. Ḥunayf, one of them, died later under ʿAlī; reading taken: both reports given as they stand, unreconciled
