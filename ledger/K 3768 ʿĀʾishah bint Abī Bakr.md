@@ -273,6 +273,14 @@ On hearing from a woman of the Anṣār that the Messenger of Allah ﷺ and Abū
 > والله لئن حلفت لا تصدقوني، ولئن قلت لا تعذروني، مثلي ومثلكم كيعقوب وبنيه
 ʿĀʾishah said: "By Allah, if I swear you will not believe me, and if I speak you will not excuse me. My likeness and yours is that of Yaʿqūb and his sons."
 
+### K4143.14 · matn · plain
+> قالت: وانصرف ولم يقل شيئا، فأنزل الله عذرها
+(Umm Rūmān:) he left without saying anything, and Allāh then sent down her excuse.
+
+### K4143.15 · matn · plain
+> قالت: بحمد الله لا بحمد أحد ولا بحمدك
+(ʿĀʾishah) said: "With praise to Allāh, not with praise to anyone, nor with praise to you."
+
 ### K4144.11 · matn · via
 > كانت تقرأ: إذ تلقونه بألسنتكم وتقول: الولق الكذب
 ʿĀʾishah used to recite "*idh taliqūnahu bi-alsinatikum*" and to say that *al-walq* is lying.
