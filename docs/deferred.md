@@ -2628,3 +2628,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.288.04 — the list of sons «مدركة وعمرو وعامر وعمير» names Mudrikah beside ʿAmr and ʿĀmir; reading taken: recorded as printed, Mudrikah being the nickname of one of the two
 - 2026-12-24 · ledger · S1.289.05 — whether the kunyah Abū ʿAmr belongs to the report of the name Ḥabīb; reading taken: given as part of what "some related"
 - 2026-12-24 · ledger · S1.288.15 — the sense and addressee of the second half of the verse; reading taken: rendered literally, no addressee named
+- 2026-12-24 · rewrite · S 5:351 against S1.292.01–02 — the gloss on Hawāzin runs «قيس عيلان بن إلياس بن مضر», while 1:292 has ʿAylān as al-Nās, brother of Ilyās; reading taken: Qays and Hawāzin are not listed among Ilyās's descendants
+- 2026-12-24 · rewrite · S1.292.02 — whether «وأمهما الرباب» means Ilyās and al-Nās; reading taken: as the ledger reads it, given in the disputes on his mother
