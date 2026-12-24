@@ -53,7 +53,7 @@ In another account he came with a troop of devils and his banner in the form of 
 
 ## Uḥud and the Conquest
 
-On the day of [[Ghazwat Uḥud|Uḥud]], when the polytheists had been defeated, Iblīs shouted to the Muslims to look behind them. Their front ranks turned back and fought their own rear, and the father of [[Ḥudhayfah b. al-Yamān]] ﵁ was killed in the confusion.[^bukh3824]
+On the day of [[Ghazwat Uḥud|Uḥud]], when the polytheists had been defeated, Iblīs shouted to the Muslims to look behind them. Their front ranks turned back and fought their own rear, and the father of [[Ḥudhayfah b. al-Yamān]] ﵁ was killed in the confusion.[^bukh3824] At Jabal ʿAynayn, al-Shayṭān, who had taken the form of Juʿāl b. Surāqah ﵁, cried three times that Muḥammad had been killed, and no one doubted that it was true. When the Messenger of Allāh ﷺ learned what al-Shayṭān had cried, he said, "This is Izb al-ʿAqabah."[^s4.196]
 
 When the Prophet ﷺ [[Fatḥ Makkah|conquered Makkah]], Iblīs let out a cry and his offspring gathered to him. He told them to despair of turning the community of Muḥammad back to *shirk* after that day, but to spread wailing and poetry in Makkah.[^s5.232]
 
@@ -96,6 +96,7 @@ The Qurʾānic command to seek refuge in Allāh if a prompting from al-Shayṭā
 [^s3.231]: *Subul al-Hudā*, 3:231, from Ibn Isḥāq, Aḥmad, al-Ṭabarānī and others.
 [^s3.232]: *Subul al-Hudā*, 3:232.
 [^s4.22]: *Subul al-Hudā*, 4:22, from Ibn Isḥāq, Ibn ʿUqbah, Ibn ʿĀʾidh and others.
+[^s4.196]: *Subul al-Hudā*, 4:196.
 [^s4.42]: *Subul al-Hudā*, 4:42, from al-Ṭabarānī, Ibn Jarīr and others.
 [^s4.43]: *Subul al-Hudā*, 4:43.
 [^s5.232]: *Subul al-Hudā*, 5:232, from Abū Yaʿlā and Abū Nuʿaym.
@@ -104,4 +105,4 @@ The Qurʾānic command to seek refuge in Allāh if a prompting from al-Shayṭā
 [^s6.439]: *Subul al-Hudā*, 6:439.
 [^s10.263]: *Subul al-Hudā*, 10:263, from Aḥmad, Abū al-Shaykh, al-Ṭabarānī and Abū Nuʿaym.
 [^s11.459]: *Subul al-Hudā*, 11:459, from al-Bukhārī, Muslim and ʿAbd al-Razzāq.
-[^s11.460]: *Subul al-Hudā*, 11:460, from al-Qāḍī.
+[^s11.460]: *Subul al-Hudā*, 11:460; the answer on al-Aʿrāf 200 is from al-Qāḍī.
