@@ -2680,3 +2680,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.277.10 — whether «وهو جد النبي … من قبل أمه» is said of Zuhrah or of Kilāb; reading taken: left as "he", both lines of descent being given at S1.239.02
 - 2026-12-24 · ledger · S1.278.01 — «تميم» named as the clan of Abū Bakr and Ṭalḥah, perhaps a misprint for Taym; reading taken: "Tamīm", as printed
 - 2026-12-24 · ledger · S1.278.02 — which two sons «وأمهما البارقة» refers to; reading taken: "the mother of the two", not named; taken in the ledger note to be the two other than Kilāb
+
+## Muslim
+- 2026-12-24 · ledger · B14.552.04 — the print runs «وصالح بن محمد جزرة…» on directly after the words of al-Tirmidhī's ḥadīth; reading taken: the names continue the list of those who narrated from Muslim
+- 2026-12-24 · ledger · B14.555.07 — unmarked whether «هذا ولم يترك البخاري…» is still al-Khaṭīb's account or Ibn Kathīr's own; reading taken: no speaker named
