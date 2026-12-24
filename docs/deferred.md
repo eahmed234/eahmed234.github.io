@@ -1769,6 +1769,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.511.03 — the print has «فسكت البيت الحرير»; reading taken: «فكست», she covered the House in silk
 - 2026-12-23 · ledger · I3.511.07 — whether «فيقال» covers only his Islam or also his concealing it and writing to the Prophet ﷺ; reading taken: all three stay "it is said"
 - 2026-12-23 · ledger · I3.512.04 — whether the sentence on the Companions consulting him belongs to Abū Sufyān b. al-Ḥārith's report or is Ibn Ḥajar's own; reading taken: stated with no speaker named
+- 2026-12-23 · rewrite · S11.98.08 — «قال أبو عمرو» (Islam before Khaybar); the Glossary ruling on Abū ʿUmar does not name this page; reading taken: "another view", no name
 - 2026-12-23 · ledger · S11.93.05 — the print has «خفيرتان»; reading taken: «ضفيرتان», two braids
 - 2026-12-23 · ledger · S11.93.07 — the print has «عبد الله بن أبي» and the narrators «ابن أبي عاصم وابن عمر»; reading taken: ʿAbd Allāh b. Ubayy; narrators as printed
 - 2026-12-23 · ledger · S11.96.01 — the print has «ابن هريرة»; reading taken: Abū Hurayrah
