@@ -1805,3 +1805,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · K977.01 — «لولا مكاني من الصغر ما شهدته» can be read two ways; reading taken: the note says only that he attended the festival prayer while still young
 - 2026-12-23 · fix · S 11:121 (S11.121.09) — Abū ʿUmar's «الأول» is thirteen or ten, but not al-Muḥibb al-Ṭabarī's fifteen; reading taken: the note says Abū ʿUmar judged another of these ages sound
 - 2026-12-23 · fix · B 12:110 — ledger has no entry for «وكان عمره يوم مات ثنتين وسبعين سنة … والأول أصح»; reading taken: the note gives 71 as judged strongest (I 4:131) and 72 as judged sounder (B 12:110)
+
+## Saʿd b. Muʿādh
+- 2026-12-23 · ledger · I3.71.08 — inside ʿĀʾishah's report of the arrow the page has «قال» (masculine) without saying who narrates, and does not name who answered the archer; reading taken: the entry leaves both unnamed
+- 2026-12-23 · ledger · S4.381.12 — *Subul* 4:381 names the other man said to have struck Saʿd «أبو أسامة الجشمي», *al-Iṣābah* 3:71 «أبو أمامة الجشمي»; reading taken: each as its page prints it
+- 2026-12-23 · ledger · S12.64.14 — one report from ʿĀʾishah says the Prophet ﷺ did not weep but held his tears on his beard, the next that he returned from the funeral with tears running down it; reading taken: each as printed
+- 2026-12-23 · ledger · S12.67.11 — «وفيها ماتت أم سعد بن معاذ» in year five, unclear whether Saʿd's mother or a slip for another Saʿd's; reading taken: not to be used in the note
+- 2026-12-23 · rewrite · S4.80 — the speaker of «وهذا أولى بالصواب» (on al-Ṭabarānī's report that Saʿd b. ʿUbādah spoke at al-Ḥudaybiyah) is not clear; reading taken: "judged nearer to correct", no one named
+- 2026-12-23 · rewrite · I3.476.10–12 — the pairing of Abū ʿUbaydah: how the manuscripts divide it between al-Wāqidī and Ibn Isḥāq; reading taken: given from al-Wāqidī, one manuscript giving Saʿd as Ibn Isḥāq's view
+- 2026-12-23 · verify · S11.322.11; I3.476.12; I6.28.13 — *Subul* 11:322 and the manuscript note at *al-Iṣābah* 3:476 print «محمد بن سلمة», *al-Iṣābah* 6:28 pairs Muḥammad b. Maslamah with Abū ʿUbaydah; reading taken: each name as its page prints it
