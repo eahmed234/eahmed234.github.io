@@ -2867,3 +2867,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Masjid al-Ḥarām
 - 2026-12-24 · ledger · M1333.04 — «زمن زيد بن معاوية» as printed; reading taken: the name kept as printed, and a note need not name him
 - 2026-12-24 · fix · S 2:319 — the narrator is printed «سليمان بن خيثمة», and may be a reversal of the name; reading taken: the footnote gives it as printed, Sulaymān b. Khaythamah
+
+## Ahl al-Ṣuffah
+- 2026-12-24 · ledger · S6.433.01 — «أخذ كل رجل منهم رجلا», who took whom; reading taken: each of the people of the Ṣuffah was taken by a man
+- 2026-12-24 · ledger · S7.95.02 — «كل يوم اثنين مدان من تمر»; reading taken: two mudd daily for each two men
+- 2026-12-24 · ledger · S7.379.01 — how far Abū Zurʿah al-Rāzī's words run; reading taken: he is credited with Thābit's being of the Ṣuffah and of those who pledged under the tree
+- 2026-12-24 · ledger · S9.488.01 — «أتى بقصعة» unvocalised; reading taken: the Prophet ﷺ was there with a bowl, without saying who brought it
