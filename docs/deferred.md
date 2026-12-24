@@ -2095,6 +2095,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.470.11 — the print names a transmitter «عبد الله بن عدي بن الخيار», while al-Bukhārī no. 4072 has «عبيد الله»; reading taken: kept as printed, «ʿAbdullāh»
 - 2026-12-24 · verify · S4.217.15 — the point of «فقالت له قريش: أتحبه وهو قاتل حمزة؟!» is unclear; reading taken: the remark is left out of the note
 
+## Maʿadd b. ʿAdnān
+- 2026-12-24 · ledger · S1.293.07 — «قبيلة من عاد انقرضوا» is singular after «جديس … طسم», so it may describe Ṭasm alone or both; reading taken: Jadīs is not said to be of ʿĀd
+- 2026-12-24 · rewrite · S1.297.01–02 — «قال الحافظ» is not further named on the page; reading taken: the note says "al-Ḥāfiẓ" and does not identify him
+- 2026-12-24 · fix · S 1:293 — al-Suhaylī's «على القولين الأخيرين» does not say which two derivations are meant; reading taken: "on two of these views the root is al-maʿd"
+- 2026-12-24 · fix · S 1:297 — ledger has no entry for al-Suhaylī's qualification that Umm Salamah's report must be interpreted («حديث متأول … لا يريد أن الهميسع ومن دونه ابن لإسماعيل لصلبه»); reading taken: the note states it, footnoted 1:297
+
 ## Abū Rāfiʿ
 
 - 2026-12-23 · ledger · I7.113.09 — «أنه أسلم لما بشر العباس» does not name who «أسلم», and can be read as al-ʿAbbās receiving or being given the news; it sits against «وكان إسلامه قبل بدر»; reading taken: rendered "he accepted Islam when al-ʿAbbās was given the good news", not to be built on
