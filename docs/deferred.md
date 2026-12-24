@@ -3089,3 +3089,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Ḥashr
 - 2026-12-24 · rewrite · S4.327.09 — «آخره أن أجلاهم عمر في خلافته إلى خيبر» reads oddly (an expulsion by ʿUmar *to* Khaybar); reading taken: as printed
 - 2026-12-24 · rewrite · S 4:327–329 — no page read states outright that the sūrah is Madīnan; reading taken: the note does not call it Madīnan or Makkan, and the old `period` value and `madani` tag are dropped
+## Ahl Badr
+- 2026-12-24 · rewrite · S4.91.02 — the group figures (94 Muhājirūn, 195 al-Khazraj, 94 al-Aws) add to 383, the page's total is 373; reading taken: the three figures without a total
+- 2026-12-24 · rewrite · S 4:73–74 — al-Bazzār's figure from Abū Mūsā is printed 317 in the copy used and «ثلاثة عشر» in al-Fatḥ, the page leaving it to be checked; reading taken: the figure is left out
+- 2026-12-24 · rewrite · S4.75.02 — the print gives the Muhājirūn among the martyrs no number; reading taken: only the eight Anṣār are counted
+- 2026-12-24 · rewrite · K4024.01, B10.669.03 — Saʿīd b. al-Musayyib says the strife of ʿUthmān's killing left none of the men of Badr, while Sahl b. Ḥunayf, one of them, died later under ʿAlī; reading taken: both reports given as they stand, unreconciled
+- 2026-12-24 · verify · M 2195 — the report of Ḥāṭib's slave is printed under (2195), among the ruqyah reports' number, in the copy used; the number looks like a misprint; reading taken: cited as printed
