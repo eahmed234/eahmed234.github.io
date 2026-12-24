@@ -11,57 +11,77 @@ tags:
   - unverified
 aliases:
   - Maslamah b. Mukhallad al-Anṣārī
-  - Abū Maʿn
-  - Abū Saʿīd
-birth: 1 AH (Madīnah)
-death: 62 AH (Egypt)
-clan: Banū Sāʿidah
-tribe: al-Khazraj
-role: Companion of the Prophet ﷺ, Collector of the Qurʾān, & Governor of Egypt and the Maghrib
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (6:91–93, no. 8007); [[Subul al-Hudā war-Rashād]] (vol. 10, p. 88; vol. 11, p. 332)"
+kunya: Abū Saʿīd
+nasab: Maslamah b. Mukhallad b. al-Ṣāmit b. Niyār b. Lawdhān b. ʿAbd Wudd b. Zayd b. Thaʿlabah b. al-Khazraj b. Sāʿidah
+clan: "[[Banū Sāʿidah]] (also said to be of Zurayq)"
+birth_approx: The year of the hijrah, or four years before it (disputed)
+death_hijri: 62 AH
+death_place: Egypt or al-Madīnah (disputed)
+role: Companion, governor of Egypt and the Maghrib
+primary_source: "*al-Iṣābah*, no. 8007 (6:91–93); *al-Bidāyah*, 10:421, 487, 511, 657; 11:215, 260, 406, 434, 612; *Ṣaḥīḥ Muslim*, no. 1924; *Subul al-Hudā*, 11:332, 390, 420"
 ---
 
 # Maslamah b. Mukhallad (مسلمة بن مخلد الأنصاري)
-*Young Anṣārī Companion, Compiler of the Noble Qurʾān, and Ruler of Egypt and North Africa*
+*Anṣārī Companion and governor of Egypt and the Maghrib*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī's ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]***, vol. 6, pp. 91–93 (entry 8007), and Imām Muḥammad b. Yūsuf al-Ṣāliḥī's ***[[Subul al-Hudā war-Rashād]]***, vol. 10, p. 88; vol. 11, p. 332.
+Maslamah b. Mukhallad, Abū Saʿīd al-Anṣārī al-Khazrajī ﵁, was a young Companion of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ who governed Egypt for [[Muʿāwiyah b. Abī Sufyān]] ﵁ and into the caliphate of Yazīd b. Muʿāwiyah. He was the first governor for whom Egypt and the Maghrib were joined.[^i6.92]
 
----
+## Lineage
+He was Maslamah b. Mukhallad b. al-Ṣāmit b. Niyār b. Lawdhān b. ʿAbd Wudd b. Zayd b. Thaʿlabah b. al-Khazraj b. Sāʿidah.[^i6.91][^i6.92] His *kunyah* was Abū Saʿīd. He is also said to have been a Zuraqī.[^i6.92]
 
-## 1. Lineage & Early Life
-Maslamah b. Mukhallad was an Anṣārī Companion hailing from the noble clan of **[[Banū Sāʿidah]]** of the Khazraj tribe in Madīnah (*al-Iṣābah*, 6:91).
-- **Full Paternal Genealogy**: Maslamah b. Mukhallad b. al-Ṣāmit b. Niyār b. Lawdhān b. ʿAbd Wudd b. Zayd b. Thaʿlabah b. al-Khazraj b. Sāʿidah al-Anṣārī al-Khazrajī al-Sāʿidī (*al-Iṣābah*, 6:91–92).
-- **Kunyah**: Abū Saʿīd (and also reported as Abū Maʿn) (*al-Iṣābah*, 6:92).
-- **Birth & Prophetic Era**: Maslamah stated regarding his own youth: *«وُلِدْتُ حِينَ قَدِمَ النَّبِيُّ ﷺ الْمَدِينَةَ، وَقُبِضَ النَّبِيُّ ﷺ وَأَنَا ابْنُ عَشْرِ سِنِينَ»* (*"I was born when the Prophet ﷺ arrived in Madīnah, and the Prophet ﷺ passed away when I was ten years old"*) (*al-Iṣābah*, 6:92). He attained the blessing of Companionship (*ṣuḥbah*) during his childhood in Madīnah.
+## Companionship and the Qurʾān
+Maslamah related: "I was born when the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|al-Madīnah]], and the Prophet ﷺ died when I was ten years old." Ibn al-Sakan, Abū Nuʿaym and others counted him among the Companions.[^i6.92]
 
----
+He was one of the reciters of the [[al-Anṣār|Anṣār]], with [[ʿUbādah b. al-Ṣāmit]], Muʿādh b. Jabal, Mujammiʿ b. Jāriyah and Faḍālah b. ʿUbayd ﵃. Some of the reciters among the Companions completed the Qurʾān after the Prophet ﷺ.[^s11.332]
 
-## 2. Compilation of the Qurʾān
-Maslamah b. Mukhallad was celebrated among the dedicated reciters and memorizers of the Revelation:
-- **Among the Qurrāʾ of the Anṣār**: In his *Kitāb al-Qirāʾāt*, Abū ʿUbayd al-Qāsim b. Sallām enumerated the Companions who memorized and compiled the Qurʾān, including among the Anṣār: **[[ʿUbādah b. al-Ṣāmit]]** ﵁, **[[Muʿādh b. Jabal]]** ﵁, Mujammiʿ b. Jāriyah ﵁, Faḍālah b. ʿUbayd ﵁, and **Maslamah b. Mukhallad** ﵁ (*Subul al-Hudā*, 11:332). He completed his full mastery of the text following the demise of the Prophet ﷺ (*Subul al-Hudā*, 11:332).
+## In the fitnah
+Maslamah was present at the conquest of Egypt.[^b11.612] When Qays b. Saʿd governed Egypt for [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, its obedience to him was settled except for a village called Kharbatā. In it were people who held the killing of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ to be a grave matter, chiefs and notables numbering about ten thousand, and Maslamah was among them. He held back from the pledge, and [[Qays b. Saʿd b. ʿUbādah|Qays]] left him alone and made a truce with him.[^b10.487] Some also claim that he was one of a group of the Anṣār who did not pledge allegiance to ʿAlī.[^b10.421] Al-Wāqidī, however, said of the pledge at al-Madīnah that, as far as was known, none of the Anṣār held back from it.[^b10.421]
 
----
+He is named as commander of the people of Palestine when Muʿāwiyah marched towards ʿAlī to [[Waqʿat Ṣiffīn|Ṣiffīn]].[^b10.511] Later Muʿāwiyah wrote to him and to Muʿāwiyah b. Ḥudayj, the two heads of the party of ʿUthmān in Egypt, who had not pledged to ʿAlī or obeyed his deputies, telling them that the army would soon reach them. The two rejoiced at the letter and promised aid and support to Muʿāwiyah and to whatever army he sent.[^b10.657]
 
-## 3. Transmission of Prophetic Hadith
-Maslamah preserved and transmitted valuable Prophetic traditions:
-- **Supplication for Muʿāwiyah**: Maslamah b. Mukhallad narrated: *«سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ لِمُعَاوِيَةَ: اللَّهُمَّ عَلِّمْهُ الْكِتَابَ، وَمَكِّنْ لَهُ فِي الْبِلَادِ، وَقِهِ الْعَذَابَ»* (*"I heard the Prophet ﷺ say to Muʿāwiyah: 'O Allāh! Teach him the Book, establish him in the lands, and shield him from punishment!'"*) (*Subul al-Hudā*, 10:88).
-- **Brotherhood in Covering Faults**: When the great Companion ʿUqbah b. ʿĀmir ﵁ traveled to Egypt while Maslamah was governor, ʿUqbah asked him: *"Do you recall the day the Messenger of Allāh ﷺ said: 'Whoever knows of a fault in his brother and conceals it, Allāh will conceal him from the Fire on the Day of Resurrection'?"* Maslamah replied in the affirmative, upon which ʿUqbah remarked: *"It was for this very hadith that I took you as a brother!"* (*al-Iṣābah*, 6:92).
+## Governor of Egypt
+In the year 50 AH Muʿāwiyah removed Muʿāwiyah b. Ḥudayj and appointed Maslamah over Egypt and Ifrīqiyah.[^b11.215] According to another account, the governor removed in his favour was ʿUqbah b. ʿĀmir ﵁.[^s11.420] Egypt and the Maghrib were joined under him, in Muʿāwiyah's caliphate and the early part of Yazīd's,[^i6.92] and he had charge of the army in Egypt for both.[^b11.612] Ruwayfiʿ b. Thābit, who died at Barqah, was governing there on his behalf.[^b11.260] Maslamah was the first to have the people of Egypt build minarets.[^i6.92]
 
----
+Abū Qabīl related that Maslamah increased the levy for the sea, which the troops disliked, and that he said from the pulpit: "People of Egypt, what do you hold against me? By Allāh, I have added to your reinforcements, your number and your strength against your enemy. Know that I am better than whoever comes after me, and each later one is worse." In another wording he swore that each time to come would be worse than the last, and told whoever was able to take a tunnel into the earth to do so.[^i6.93]
 
-## 4. Governance of Egypt & The Maghrib
-During the Umayyad caliphate under **[[Muʿāwiyah b. Abī Sufyān]]** ﵁, Maslamah b. Mukhallad emerged as one of the paramount statesmen and military administrators of the Islamic empire:
-- **First Viceroy of Egypt and the Maghrib**: Muḥammad b. al-Rabīʿ recorded that Maslamah b. Mukhallad was the very first governor in Islamic history for whom the administration of both Egypt and the entirety of North Africa (*al-Maghrib*) was united under a single supreme authority (*al-Iṣābah*, 6:92). He governed with strength, justice, and devotion to frontier naval campaigns (*al-Iṣābah*, 6:92–93).
-- **Architectural Innovation of the Minaret**: Ibn al-Sakan noted that Maslamah was the first administrator to establish and order the construction of minarets (*al-manār*) for the mosques in Egypt (*al-Iṣābah*, 6:92).
+## Ḥadīth
+ʿUqbah b. ʿĀmir rode to Maslamah while he was amīr of Egypt and asked whether he remembered the day the Messenger of Allāh ﷺ said: "Whoever knows of a disgrace of his brother and covers it, Allāh will by it cover him from the Fire on the Day of Resurrection." Maslamah said that he did, and ʿUqbah told him that it was for this that he had taken him as a brother.[^i6.92]
 
----
+On another occasion [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ]] ﵄, sitting with Maslamah, said that the Hour would come only upon the worst of creation. When ʿUqbah arrived, Maslamah asked him to listen to this. ʿUqbah replied that ʿAbdullāh knew best, but that he had heard the Prophet ﷺ say that a band of his community would not cease to fight for the command of Allāh, overpowering their enemy and unharmed by their opponents, until the Hour came to them. ʿAbdullāh agreed, and added that Allāh would then send a wind like the scent of musk, after which the worst of people would remain and the Hour would come upon them.[^musl1924]
 
-## 5. Death & Legacy
-Maslamah b. Mukhallad passed away in Egypt (with one transmission from al-Wāqidī noting a brief return to Madīnah) during the reign of Yazīd b. Muʿāwiyah (*al-Iṣābah*, 6:92) (*al-Iṣābah*, 6:92). He left a lasting legacy combining youthful devotion to the Qurʾān with seasoned imperial governance.
+Maslamah also related that he saw Muʿāwiyah eating and remarked on him to [[ʿAmr b. al-ʿĀṣ]] ﵁, adding that he had heard the Prophet ﷺ say: "O Allāh, teach him the Book, establish him in the lands and protect him from the punishment." In one chain Maslamah may have had the report through another man.[^b11.406] In another version, whose narrators are held trustworthy though disputed and whose chain is broken, the prayer is for knowledge of the Book and reckoning and for establishment in the lands.[^s11.390]
 
----
+Al-Awzāʿī named him among the Companions who lived into Muʿāwiyah's caliphate, whom he called lamps of guidance and vessels of knowledge.[^b11.434]
 
-## 6. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 6, pp. 91–93 (entry 8007).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 10, p. 88; vol. 11, p. 332.
+## Death
+Maslamah died in 62 AH, in Dhū al-Qaʿdah.[^i6.92][^b11.612] The place is disputed.[^i6.92]
+
+## Disputed points
+**His age.** Besides the report that he was born when the Prophet ﷺ came to al-Madīnah, by another route Maslamah said: "The Prophet ﷺ came when I was four years old, and he died when I was fourteen." A further report from him, through the people of Egypt, is that he was born in the year of the [[al-Hijrah ilā al-Madīnah|hijrah]],[^i6.92] which is also the date [[Ibn Kathīr]] gives.[^b11.612]
+
+**His companionship.** Aḥmad narrated the report that Maslamah was ten at the Prophet's ﷺ death, yet said that he had no companionship. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] suggests that Aḥmad perhaps meant companionship in its special sense. Ibn al-Sakan said that in none of the ḥadīths Maslamah narrated from the Prophet ﷺ does he mention having heard them.[^i6.92] Ibn Kathīr, however, states that he heard from the Prophet ﷺ.[^b11.612]
+
+**Where he died.** Muḥammad b. al-Rabīʿ held that he died in Egypt, which is also the view of Ibn Ḥibbān and Ibn al-Barqī. [[al-Wāqidī|Al-Wāqidī]] said that he returned to al-Madīnah and died there, in 62.[^i6.92]
+
+## References
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^musl1924]: *Ṣaḥīḥ Muslim*, no. 1924.
+[^s11.332]: *Subul al-Hudā*, 11:332, from Abū ʿUbayd, *Kitāb al-Qirāʾāt*.
+[^s11.390]: *Subul al-Hudā*, 11:390, from al-Ṭabarānī.
+[^s11.420]: *Subul al-Hudā*, 11:420.
+[^i6.91]: *al-Iṣābah*, no. 8007 (6:91).
+[^i6.92]: *al-Iṣābah*, no. 8007 (6:92).
+[^i6.93]: *al-Iṣābah*, no. 8007 (6:93), from Muḥammad b. al-Rabīʿ.
+[^b10.421]: *al-Bidāyah wa-l-Nihāyah*, 10:421.
+[^b10.487]: *al-Bidāyah wa-l-Nihāyah*, 10:487.
+[^b10.511]: *al-Bidāyah wa-l-Nihāyah*, 10:511.
+[^b10.657]: *al-Bidāyah wa-l-Nihāyah*, 10:657.
+[^b11.215]: *al-Bidāyah wa-l-Nihāyah*, 11:215, among the events of the year 50 (11:213).
+[^b11.260]: *al-Bidāyah wa-l-Nihāyah*, 11:260.
+[^b11.406]: *al-Bidāyah wa-l-Nihāyah*, 11:406, from Ibn Saʿd.
+[^b11.434]: *al-Bidāyah wa-l-Nihāyah*, 11:434.
+[^b11.612]: *al-Bidāyah wa-l-Nihāyah*, 11:612, among the deaths of the year 62 (11:607).

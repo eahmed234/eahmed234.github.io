@@ -2413,3 +2413,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I2.503.02 — the page says «العقبة» without saying which pledge; reading taken: the note says "al-ʿAqabah", its existing link to the second pledge left in place
 - 2026-12-24 · verify · M 1305 — in Abū Kurayb's wording the left side is done as the right («فصنع به مثل ذلك») before it is handed to Abū Ṭalḥah; reading taken: the note gives the version in which he received the whole left side and does not set this wording out separately
 - 2026-12-24 · fix · I 2:503 (I2.503.01) — «وهذا قد يخالف قول من قال: إنه شهد العقبة» does not show what «وهذا» refers to; reading taken: the note says Ibn Ḥajar raises a possible conflict with the view that he was at al-ʿAqabah, without naming what conflicts
+
+## Maslamah b. Mukhallad
+
+- 2026-12-24 · ledger · I6.92.12 — *al-Iṣābah* 6:92 prints «أغروا النساء يلزمن الحجال» (likely a misprint) and «بالسماء» for «بالسماع», and gives his birth in the year of the hijrah as a second "ḥadīth"; reading taken: the first left in Arabic, untranslated, the rest as printed
+- 2026-12-24 · ledger · I6.92.15 — «وهذا قول ابن حبان، وابن البرقي»: unclear how much of the preceding statement it covers; reading taken: the statement just before it, without narrowing further
+- 2026-12-24 · ledger · I6.93.01 — «بعث إلى حنظلة … فقال شيخ»: the opening of Abū Qabīl's report is unclear; reading taken: Ḥanẓalah sent for Abū Qabīl, the old man left unnamed
+- 2026-12-24 · ledger · B10.511.01 — *al-Bidāyah* 10:511 adds Ibn al-Kalbī's details to a report from several narrators without marking where they end; reading taken: Maslamah's command of the people of Palestine at Ṣiffīn, no speaker named
+- 2026-12-24 · ledger · B11.406.01 — «إن ابن عمك هذا لمخضد»: the word is not glossed on the page; reading taken: left in Arabic
+- 2026-12-24 · fix · S11.332.51; I 6:109 — *Subul* 11:332 prints «معاذ بن جبل الذي يكنى أبا حليمة», but *al-Iṣābah* 6:109 (no. 8056) gives the kunyah Abū Ḥalīmah to Muʿādh b. al-Ḥārith al-Qārī; reading taken: "Muʿādh b. Jabal" as printed, not linked
+- 2026-12-24 · fix · B 10:421 — ledger has no entry for al-Wāqidī's statement «ولم يتخلف أحد من الأنصار إلا بايع فيما نعلم», which follows a list of seven who held back that includes Zayd b. Thābit and Muḥammad b. Maslamah; reading taken: the statement as printed, with "as far as was known"
