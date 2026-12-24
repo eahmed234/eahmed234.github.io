@@ -3046,3 +3046,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Ḥirāʾ
 - 2026-12-24 · rewrite · S8.74.03 — unclear whether «وعندي أن هذا التعبد يشتمل على أنواع» is al-Balqīnī's or the author's; reading taken: "another view", no name
+
+## Banū Sāʿidah
+- 2026-12-24 · rewrite · S3.204.09 — «نقيب بني ساعدة» is singular after Saʿd b. ʿUbādah and al-Mundhir b. ʿAmr, so the page does not say which of the two it names; reading taken: both are "named with Banū Sāʿidah"

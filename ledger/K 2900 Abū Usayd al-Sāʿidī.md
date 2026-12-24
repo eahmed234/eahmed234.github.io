@@ -2,7 +2,7 @@
 
 - pages read: K 2900, 3789, 3790, 3807, 3984, 3985, 5176, 5182, 5255–5256, 5637, 6053, 6191; M 2006, 2007, 2149, 2511.
 - taḥqīq: editor's notes on M 2006, 2007, 2149, 2511 (glosses of words; none ledgered).
-- feeds: Abū Usayd al-Sāʿidī
+- feeds: Abū Usayd al-Sāʿidī, Banū Sāʿidah
 - skipped: chains.
 - unsettled: whether the woman of K 5637 / M 2007 is the Jawniyyah of K 5255 (not identified here).
 
@@ -51,6 +51,10 @@ Then he came out to us and said: "Abū Usayd, clothe her with two rāziqī garme
 ### K5637.01 · matn · plain
 > ذكر للنبي صلى الله عليه وآله وسلم امرأة من العرب، فأمر أبا أسيد الساعدي أن يرسل إليها، فأرسل إليها فقدمت، فنزلت في أجم بني ساعدة
 Sahl b. Saʿd: a woman of the Arabs was mentioned to the Prophet ﷺ, and he ordered Abū Usayd al-Sāʿidī to send for her; he did, and she came and lodged in the fort of Banū Sāʿidah. (She sought refuge in Allāh from the Prophet ﷺ, not knowing who he was.)
+
+### K5637.02 · matn · plain
+> فأقبل النبي صلى الله عليه وآله وسلم يومئذ حتى جلس في سقيفة بني ساعدة هو وأصحابه، ثم قال: اسقنا يا سهل
+(Same report:) Then the Prophet ﷺ came that day and sat in the saqīfah of Banū Sāʿidah with his Companions, and said: "Give us to drink, Sahl."
 
 ### K6191.01 · matn · plain
 > أتي بالمنذر بن أبي أسيد إلى النبي صلى الله عليه وآله وسلم حين ولد، فوضعه على فخذه وأبو أسيد جالس
