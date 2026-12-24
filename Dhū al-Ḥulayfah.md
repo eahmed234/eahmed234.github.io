@@ -63,7 +63,7 @@ On [[ʿUmrat al-Qaḍāʾ]], in Dhū al-Qaʿdah of the year 7,[^s5.189] the Prop
 
 The Prophet ﷺ prayed four rakʿahs of Ẓuhr at Madīnah and left after it, with five nights remaining of Dhū al-Qaʿdah, in the year 10.[^s8.450][^s8.451] He went out by the road of al-Shajarah, alighted at Dhū al-Ḥulayfah and prayed ʿAṣr there, two rakʿahs. He halted so that his Companions could gather to him. He stayed the night and prayed five prayers there, from ʿAṣr to the Ẓuhr of the next day. All nine of his wives were with him; he visited them that night and bathed.[^s8.451]
 
-[[Asmāʾ bint ʿUmays]] ﵂, wife of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, gave birth there to Muḥammad b. Abī Bakr.[^musl1218] The Prophet ﷺ ordered Abū Bakr to tell her to bathe and enter iḥrām.[^musl1210] In one addition, she was to do all that the people did except circumambulate the House.[^s8.453]
+[[Asmāʾ bint ʿUmays]] ﵂, wife of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, gave birth there to Muḥammad b. Abī Bakr.[^musl1218][^s8.453] The Prophet ﷺ ordered Abū Bakr to tell her to bathe and enter iḥrām.[^musl1210] In one addition, she was to do all that the people did except circumambulate the House.[^s8.453]
 
 After the dawn prayer (Ṣubḥ) the Prophet ﷺ prepared for iḥrām: he bathed a second time and washed his head, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ perfumed him.[^s8.452] After praying Ẓuhr he called for his she-camel, marked it on the right side of its hump, wiped away the blood and garlanded it with two sandals. He then mounted his riding-camel.[^musl1243] Nājiyah b. Jundub al-Aslamī was in charge of the sacrificial animals.[^s8.452]
 
@@ -77,9 +77,9 @@ The reports differ on the spot at which the Prophet ﷺ raised the *talbiyah* (*
 * **When his mount stood upright with him.** [[Anas b. Mālik|Anas]] ﵁ reported that he stayed the night until morning and began it when his camel stood up with him.[^bukh1546] Jābir ﵁ reported the same, and Ibn ʿUmar said that he did not see him begin it until his mount rose with him.[^s8.454]
 * **At al-Baydāʾ.** [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ reported that he began it when his camel stood upright with him on al-Baydāʾ.[^musl1243]
 
-A report from Abū Dāwūd al-Māzinī ﵁ combines these: the Prophet ﷺ prayed four rakʿahs in the mosque and raised the *talbiyah* there, again when he mounted, and again on al-Baydāʾ, and each group reported what it had heard.[^s8.454] Its chain contains an unknown narrator and others not identified.[^s8.454t] [[Ibn Kathīr]] preferred the report that he began when his mount stood upright with him, and held that the routes show, with certainty or strong probability, that he entered iḥrām after the prayer and after his mount had begun to move. He also held the report in the *Ṣaḥīḥ* from Ibn ʿAbbās, that he began when his mount stood upright with him, to be sounder than the one through Khuṣayf from Saʿīd b. Jubayr, which al-Ṭaḥāwī, among others, took as reconciling the views.[^s8.455] A further account has him raise the *talbiyah* at his place of prayer, again when he mounted his she-camel and again when it rose with him on al-Baydāʾ, all of it after the Ẓuhr prayer, contrary to Ibn Ḥazm and the author of *al-Iṭṭilāʿ*.[^s8.458]
+A report from Abū Dāwūd al-Māzinī ﵁ combines these: the Prophet ﷺ prayed four rakʿahs in the mosque and raised the *talbiyah* there, again when he mounted, and again on al-Baydāʾ, and each group reported what it had heard.[^s8.454] Its chain contains an unknown narrator and others not identified.[^s8.454t] [[Ibn Kathīr]] preferred the report that he began when his mount stood upright with him, and held that the routes show, with certainty or strong probability, that he entered iḥrām after the prayer and after his mount had begun to move. He also held the report in the *Ṣaḥīḥ* from Ibn ʿAbbās, that he began when his mount stood upright with him, to be sounder than the one through Khuṣayf from Saʿīd b. Jubayr, which al-Ṭaḥāwī, among others, took as reconciling the views.[^s8.455] Ibn al-Qayyim held that the Prophet ﷺ raised the *talbiyah* at his place of prayer, again when he mounted his she-camel and again when it rose with him on al-Baydāʾ, all of it after the Ẓuhr prayer, contrary to Ibn Ḥazm and the author of *al-Iṭṭilāʿ*.[^s8.458]
 
-Ibn al-Qayyim held that no report says the Prophet ﷺ prayed two rakʿahs for iḥrām. Against this stands Ibn ʿUmar's report in the two *Ṣaḥīḥ*s that he used to pray two rakʿahs at Dhū al-Ḥulayfah and then begin the *talbiyah* when his she-camel stood upright at its mosque.[^s8.453]
+Ibn al-Qayyim also held that no report says the Prophet ﷺ prayed two rakʿahs for iḥrām. Against this stands Ibn ʿUmar's report in the two *Ṣaḥīḥ*s that he used to pray two rakʿahs at Dhū al-Ḥulayfah and then begin the *talbiyah* when his she-camel stood upright at its mosque.[^s8.453]
 
 ## References
 
@@ -115,5 +115,5 @@ Ibn al-Qayyim held that no report says the Prophet ﷺ prayed two rakʿahs for i
 [^s8.454]: *Subul al-Hudā*, 8:454.
 [^s8.454t]: *Subul al-Hudā*, 8:454 n. 2 (taḥqīq), from al-Haythamī and al-Dhahabī.
 [^s8.455]: *Subul al-Hudā*, 8:455.
-[^s8.458]: *Subul al-Hudā*, 8:458.
+[^s8.458]: *Subul al-Hudā*, 8:458; the speaker is identified by the convention set out at 8:450.
 [^s8.485]: *Subul al-Hudā*, 8:485.
