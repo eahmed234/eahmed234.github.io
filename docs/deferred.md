@@ -13,6 +13,9 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
 ```
 
+## Ḥanẓalah b. Abī ʿĀmir
+- 2026-12-24 · verify · I8.67.01, I8.71.04 — Abū ʿUmar reports Ḥanẓalah's marriage of Jamīlah bint Ubayy, while Ibn Ḥajar says no one has said the elder Jamīlah married him; reading taken: both reported, neither preferred beyond Ibn Ḥajar's words attributed to him.
+
 ## Lubaybah
 
 - 2026-12-24 · rewrite · S2.361.03 — the print reads «لم أعدك إلا سآمة», perhaps a misprint; reading taken: as the ledger, he stopped only out of weariness.

@@ -18,7 +18,7 @@ epithet: "Ghasīl al-Malāʾikah (washed by the angels)"
 nisbah: "al-Anṣārī al-Awsī"
 tribe: "[[al-Aws]]"
 father: "Abū ʿĀmir ʿAmr (or ʿAbd ʿAmr) b. Ṣayfī, known as al-Rāhib"
-spouse: "Jamīlah bint ʿAbdillāh b. Ubayy"
+spouse: "Jamīlah bint ʿAbdillāh b. Ubayy (also named Jamīlah bint Ubayy)"
 children: "ʿAbdullāh b. Ḥanẓalah"
 death: "Killed at Uḥud, Shawwāl 3 AH"
 battles:
@@ -41,11 +41,11 @@ In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Comp
 
 ## Marriage
 
-Ḥanẓalah married Jamīlah bint ʿAbdillāh b. Ubayy b. Salūl,[^i8.70] the full sister of [[ʿAbdullāh b. ʿAbdillāh b. Ubayy]] ﵁.[^i8.70] The marriage was consummated on the night before Uḥud, with the Prophet's ﷺ permission. After the dawn prayer Ḥanẓalah set out to join him, but Jamīlah held on to him; he went back, was with her and became *junub*. She had sent for four of her people to witness that the marriage had been consummated, fearing a dispute. Asked why, she said that she had seen the sky open, Ḥanẓalah enter it and the sky close over him, and had taken this to mean martyrdom.[^s4.213]
+Ḥanẓalah married Jamīlah bint ʿAbdillāh b. Ubayy b. Salūl, the full sister of [[ʿAbdullāh b. ʿAbdillāh b. Ubayy]] ﵁.[^i8.70] The marriage was consummated on the night before Uḥud, with the Prophet's ﷺ permission. After the dawn prayer Ḥanẓalah set out to join the Prophet ﷺ, but Jamīlah held on to him; he went back, was with her and became *junub*. She had sent for four of her people to witness that the marriage had been consummated, fearing a dispute. Asked why, she said that she had seen what was as though the sky opened, Ḥanẓalah entered it and it closed over him, and had taken this to mean martyrdom.[^s4.213]
 
 ## Death at Uḥud
 
-On hearing the war-cry, Ḥanẓalah went out without bathing.[^i2.119] When the polytheists gave way, he struck the horse of [[Abū Sufyān b. Ḥarb]], who fell to the ground and cried out as Ḥanẓalah was about to kill him. Ibn Shaʿūb reached them and ran Ḥanẓalah through with a spear. Though disabled, Ḥanẓalah advanced on him with the spear in his body, and was struck a second time and killed.[^s4.213]
+The battle of Uḥud was in Shawwāl of the year 3, by the agreement of the majority.[^s4.242] On hearing the war-cry, Ḥanẓalah went out without bathing.[^i2.119] When the polytheists gave way, he struck the horse of [[Abū Sufyān b. Ḥarb]], who fell to the ground and cried out as Ḥanẓalah was about to kill him. Ibn Shaʿūb reached them and ran Ḥanẓalah through with a spear. Though disabled, Ḥanẓalah advanced on him with the spear in his body, and was struck a second time and killed.[^s4.213]
 
 The Prophet ﷺ said: «إني رأيت الملائكة تغسّله بين السماء والأرض بماء المزن في صحاف الفضّة» ("I saw the angels washing him between heaven and earth with water of the rain clouds in vessels of silver"). [[Abū Usayd al-Sāʿidī]] said that when they went to him, water was dripping from his head. The Prophet ﷺ told them to ask his wife about his state, and she said that he had gone out in *janābah* when he heard the call. The Prophet ﷺ said that this was why the angels had washed him.[^s4.213][^i2.119]
 
@@ -61,7 +61,7 @@ Jamīlah conceived ʿAbdullāh b. Ḥanẓalah.[^s4.213] He was born in the year
 
 The man who killed him is named as Shaddād b. Shaʿūb, who struck him with a sword after Ḥanẓalah had got the better of Abū Sufyān.[^i2.119] In another account he was al-Aswad b. Shaddād, called Ibn Shaʿūb, who used a spear, and the form "Shaddād b. al-Aswad" is rejected as incorrect.[^s4.213]
 
-His wife is also named Jamīlah bint Ubayy, which would make her the sister of [[ʿAbdullāh b. Ubayy b. Salūl]] rather than his daughter.[^s4.213][^i8.67] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that there were two women named Jamīlah, an aunt and her niece, both of whom married Thābit b. Qays.[^i8.71]
+His wife is also named Jamīlah bint Ubayy.[^s4.213] The marriage to Ḥanẓalah is likewise reported of the Jamīlah bint Ubayy who was the sister of [[ʿAbdullāh b. Ubayy b. Salūl]] and was married to Thābit b. Qays.[^i8.66][^i8.67] Abū Nuʿaym and Ibn al-Athīr held that she and Jamīlah bint ʿAbdillāh were one woman. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that they were two, an aunt and her niece, both of whom married Thābit, and that no one has said that the aunt married Ḥanẓalah.[^i8.71]
 
 ## References
 
@@ -78,6 +78,7 @@ His wife is also named Jamīlah bint Ubayy, which would make her the sister of [
 [^s4.242]: *Subul al-Hudā*, 4:242.
 [^s4.244]: *Subul al-Hudā*, 4:244.
 [^i4.58]: *al-Iṣābah*, no. 4656 (4:58), in part from Ibn Saʿd.
+[^i8.66]: *al-Iṣābah*, no. 10987 (8:66), from Ibn Mandah.
 [^i8.67]: *al-Iṣābah*, 8:67, from Abū ʿUmar.
 [^i8.70]: *al-Iṣābah*, no. 10996 (8:70), from Ibn Saʿd.
 [^i8.71]: *al-Iṣābah*, 8:71.
