@@ -2,7 +2,7 @@
 
 - pages read: K 4280, in full; only the part on the entry into Makkah is entered.
 - taḥqīq: none.
-- feeds: Ḥubaysh b. Khālid al-Khuzāʿī
+- feeds: Ḥubaysh b. Khālid al-Khuzāʿī, Kurz b. Jābir al-Fihrī
 - skipped: the march, Abū Sufyān and the banner.
 - unsettled: nothing.
 

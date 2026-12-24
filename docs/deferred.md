@@ -3254,3 +3254,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · fix · S 11:161–163 — the question and answer printed under «أبو داود» on 11:161 recur on 11:162–163 under Abū Bakr, son of Dāwūd al-Ẓāhirī, so «أبو داود» may be a misprint; reading taken: "Abū Dāwūd", as printed
 - 2026-12-24 · fix · S 11:17 — ledger has no entry for «وأما القاسم والطيب والطاهر، فماتوا في الجاهلية» (S11.17.01 stops short of it); reading taken: the note reports it as Ibn Isḥāq's beside the report of birth in Islam
 - 2026-12-24 · fix · S3.65.07 — al-ʿAskarī's report that she died seven years before the hijrah is not in the note (not raised by the audit); reading taken: note unchanged on this
+
+## Kurz b. Jābir al-Fihrī
+- 2026-12-24 · verify · S5.229.01 — supersedes the rewrite line that says "left out of the note": the note reports it under Disputed points as another account, beside K 4280's placing of Kurz among Khālid's horsemen
+- 2026-12-24 · verify · I5.435.01–04 — the page does not say whose words follow al-Wāqidī's report («ثمانية فأسلموا …», «وفيه: …»); reading taken: the continuation of the report of Yazīd b. Rūmān, as the footnote says
+- 2026-12-24 · verify · I5.434.01 — the nasab «حسل بن الأجب» is printed without vowels; reading taken: "Ḥisl b. al-Ajab"
