@@ -29,14 +29,14 @@ primary_event:
   - "[[Ghazwat Ḥunayn]]"
   - "[[Ghazwat al-Ṭāʾif]]"
   - "[[Wafd Thaqīf]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (2:438–441; 5:310–389; 6:296–302)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (2:438–442; 5:310–389; 6:296–302)"
 ---
 
 # Banū Thaqīf (بنو ثقيف)
 
 *The people of al-Ṭāʾif and of the idol al-Lāt*
 
-Banū Thaqīf were a tribe of [[al-Ṭāʾif]]. They rejected the Prophet ﷺ when he sought their help before the [[al-Hijrah ilā al-Madīnah|Hijrah]], fought him at [[Ghazwat Ḥunayn|Ḥunayn]] and withstood his siege of their town, and accepted Islam through a delegation that came to him in Ramaḍān after the expedition of [[Ghazwat Tabūk|Tabūk]].[^s2.438][^s5.310][^s5.382][^s6.296]
+Banū Thaqīf were a tribe of [[al-Ṭāʾif]]. They rejected the Prophet ﷺ when he sought their help after the death of [[Abū Ṭālib]], fought him at [[Ghazwat Ḥunayn|Ḥunayn]] and withstood his siege of their town, and accepted Islam through a delegation that came to him in Ramaḍān after the expedition of [[Ghazwat Tabūk|Tabūk]].[^s2.438][^s5.310][^s5.382][^s6.296]
 
 ## Lineage and home
 
@@ -50,9 +50,9 @@ It is also reported that Jundab b. al-Ḥārith al-Thaqafī and a group of Thaq�
 
 ## The Prophet's journey to al-Ṭāʾif
 
-After the death of [[Abū Ṭālib]], the Prophet ﷺ went to al-Ṭāʾif to seek help from Thaqīf and protection through them from his own people, hoping that they would accept what he had brought from Allāh.[^s2.438] He went to three brothers who were then the chiefs and nobles of Thaqīf, ʿAbd Yālīl, Masʿūd and Ḥabīb, sons of ʿAmr b. ʿUmayr. One said that he would tear up the coverings of the Kaʿbah if Allāh had sent him, another asked whether Allāh could find no one else to send, and the third refused to speak to him at all.[^s2.438]
+After the death of Abū Ṭālib, the Prophet ﷺ went to al-Ṭāʾif to seek help from Thaqīf and protection through them from his own people, hoping that they would accept what he had brought from Allāh.[^s2.438] He went to three brothers who were then the chiefs and nobles of Thaqīf, ʿAbd Yālīl, Masʿūd and Ḥabīb, sons of ʿAmr b. ʿUmayr. One said that he would tear up the coverings of the Kaʿbah if Allāh had sent him, another asked whether Allāh could find no one else to send, and the third refused to speak to him at all.[^s2.438]
 
-He stayed ten days, or, it is said, a month, and spoke to all their nobles, but they did not answer him. Fearing his effect on their young men, they told him to leave their town and set their fools and slaves on him. His feet were bloodied by stones, and [[Zayd b. Ḥārithah]] ﵁, shielding him, was wounded in the head.[^s2.438] He took shelter in a garden belonging to the two sons of Rabīʿah.[^s2.438][^s2.439] The full account is given in [[Riḥlat al-Ṭāʾif]].
+He stayed ten days, or, it is said, a month, and spoke to all their nobles, but they did not answer him. Fearing his effect on their young men, they told him to leave their town and set their fools and slaves on him. His feet were bloodied by stones. In the report that he did not go alone, [[Zayd b. Ḥārithah]] ﵁ shielded him and was wounded in the head.[^s2.438] He took shelter in a garden belonging to the two sons of Rabīʿah.[^s2.438][^s2.439] The full account is given in [[Riḥlat al-Ṭāʾif]].
 
 ## Allies of Quraysh at al-Ḥudaybiyah
 
@@ -82,7 +82,7 @@ Some months later Thaqīf saw that they had no power to fight the Arabs around t
 
 They asked him to leave al-Lāt for three years, and then for as little as a month, but he refused to leave it for any stated time. They also asked to be excused from prayer and from breaking their idols with their own hands. He excused them from the breaking, but said, "There is no good in a religion without prayer."[^s6.296][^s6.297] They asked too about fornication, usury and wine, and he told them that these were forbidden.[^s6.298] When they accepted Islam he wrote them a document, which declared the thorn trees and game of Wajj, a valley of al-Ṭāʾif, sacred.[^s6.297][^s6.298][^s6.302] He made [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁, one of the youngest of them and keen to learn the Qurʾān, their commander.[^s6.297]
 
-On returning, the delegates first concealed their agreement and told Thaqīf to prepare for war. After two or three days Thaqīf lost heart and told them to go back and grant what he asked, whereupon the delegates revealed the terms and the people accepted Islam.[^s6.299] The Prophet ﷺ sent [[Abū Sufyān b. Ḥarb]] ﵁ and [[al-Mughīrah b. Shuʿbah]] ﵁ to demolish al-Lāt.[^s6.297] All Thaqīf came out to watch, not believing that it could be destroyed. al-Mughīrah, guarded by his clan, Banū Muʿattib, broke the door and levelled the building stone by stone.[^s6.297][^s6.299] From its wealth the Prophet ﷺ had the debts of ʿUrwah and his brother al-Aswad paid.[^s6.298] He ordered ʿUthmān to set the mosque of al-Ṭāʾif where the idol had stood.[^s6.299] The delegation is treated in [[Wafd Thaqīf]].
+On returning, the delegates first concealed their agreement and told Thaqīf to prepare for war. After two or three days Thaqīf lost heart and told them to go back and grant what he asked, whereupon the delegates revealed the terms and the people accepted Islam.[^s6.299] The Prophet ﷺ sent [[Abū Sufyān b. Ḥarb]] ﵁ and [[al-Mughīrah b. Shuʿbah]] ﵁ to demolish al-Lāt.[^s6.297] All Thaqīf came out to watch, not believing that it could be destroyed. al-Mughīrah, guarded by his clan, Banū Muʿattib, broke the door, and he and the men with him levelled the building stone by stone.[^s6.297][^s6.299] From its wealth the Prophet ﷺ had the debts of ʿUrwah and his brother al-Aswad paid.[^s6.298] He ordered ʿUthmān to set the mosque of al-Ṭāʾif where the idol had stood.[^s6.299] The delegation is treated in [[Wafd Thaqīf]].
 
 ## Afterwards
 
@@ -101,9 +101,9 @@ After Thaqīf had accepted Islam and given allegiance, the delegations of the Ar
 
 **The journey to al-Ṭāʾif.** [[Mūsā b. ʿUqbah]], [[Ibn Isḥāq]] and others say that the Prophet ﷺ went alone and on foot; in a report of Jubayr b. Muṭʿim in [[Ibn Saʿd]], Zayd was with him, in Shawwāl of "the year ten".[^s2.438]
 
-**The man he addressed.** A report of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, given in the account of this journey, has the Prophet ﷺ say that the hardest thing he met from her people was on the day of al-ʿAqabah, when he offered himself to "Ibn ʿAbd Yālīl b. ʿAbd Kulāl".[^s2.440][^bukh3231] Ibn ʿAbd Yālīl is said to have been named Kinānah, or Masʿūd. The writers on the campaigns say that the Prophet ﷺ spoke to ʿAbd Yālīl himself, and the genealogists that ʿAbd Kulāl was his brother, not his father.[^s2.442] The editors of Muslim take "your people" to mean Quraysh and place the day of al-ʿAqabah at [[Minā]].[^musl1795]
+**The man he addressed.** A report of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, given in the account of this journey, has the Prophet ﷺ say that the hardest thing he met from her people was on the day of al-ʿAqabah, when he offered himself to "Ibn ʿAbd Yālīl b. ʿAbd Kulāl".[^s2.440][^bukh3231] Ibn ʿAbd Yālīl was named Kinānah, or, it is said, Masʿūd. The writers on the campaigns say that the Prophet ﷺ spoke to ʿAbd Yālīl himself, and the genealogists that ʿAbd Kulāl was his brother, not his father.[^s2.442] The editors of Muslim take "your people" to mean Quraysh and place the day of al-ʿAqabah at [[Minā]].[^musl1795]
 
-**The head of the delegation.** Ibn Isḥāq names him as ʿAbd Yālīl b. ʿAmr b. ʿUmayr; Mūsā b. ʿUqbah, Ibn al-Kalbī and [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] name Masʿūd b. ʿAbd Yālīl.[^s6.300]
+**The head of the delegation.** Ibn Isḥāq names him as ʿAbd Yālīl b. ʿAmr b. ʿUmayr; Mūsā b. ʿUqbah, Ibn al-Kalbī and Abū ʿUbaydah name Masʿūd b. ʿAbd Yālīl.[^s6.300]
 
 ## References
 
