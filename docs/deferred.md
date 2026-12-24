@@ -2536,3 +2536,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿAyyāsh b. Abī Rabīʿah
 - 2026-12-24 · rewrite · S11.369.04 / I8.012.02 — the print gives the kunyah Umm al-Julās to his mother (11:369) and to his wife (8:12); reading taken: given for the wife only, not the mother.
+
+## Abū Lahab
+
+- 2026-12-24 · rewrite · S10.216.01 / S10.220.01 / S11.84.02 — the son killed by the lion is printed as ʿUtbah, Lahab and ʿUtaybah; reading taken: all reported, with al-Ṣāliḥī's verdict for ʿUtaybah
+- 2026-12-24 · rewrite · S4.67.14 — «ثلاثا» with no unit; reading taken: "three (the unit is not stated)"
+- 2026-12-24 · verify · S4.67.14 — same «ثلاثا»; reading taken now (replacing the line above): "for three days or nights", without narrating what the page omits
