@@ -2,6 +2,8 @@
 title: Abū Ṭalḥah al-Anṣārī
 arabic: أبو طلحة الأنصاري
 type: person
+kunya: Abū Ṭalḥah
+name: Zayd b. Sahl
 tags:
   - person
   - sahabi
@@ -14,75 +16,121 @@ aliases:
   - Abu Talha al-Ansari
   - Zayd b. Sahl
   - Zayd ibn Sahl
-death: 34 AH (or 51 AH)
-lineage: "Zayd b. Sahl b. al-Aswad al-Khazrajī al-Najjārī"
-primary_source: "[[al-Iṣābah]] (vol. 2, pp. 502–504, entry 2912); [[Subul al-Hudā war-Rashād]] (vol. 4, p. 204; vol. 5, p. 336)"
+death_hijri: "34, or two years earlier; or 50 or 51"
+lineage: "Zayd b. Sahl b. al-Aswad b. Ḥarām b. ʿAmr b. Zayd Manāt b. ʿAmr b. Mālik b. ʿAdī b. ʿAmr b. Mālik b. al-Najjār"
+spouse: Umm Sulaym bint Milḥān
+children:
+  - ʿAbdullāh
+  - Abū ʿUmayr
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+  - "[[Ghazwat Khaybar|Khaybar]]"
+  - "[[Ghazwat Ḥunayn|Ḥunayn]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:502–504, no. 2912)"
 ---
 
 # Abū Ṭalḥah al-Anṣārī (أبو طلحة الأنصاري) ﵁
-*Zayd b. Sahl — The Knight Whose Voice in the Army was Worth a Thousand Men, Shield of the Prophet at Uḥud, and Munificent Endower of Bayruḥāʾ*
+*Zayd b. Sahl, the archer who shielded the Prophet ﷺ at Uḥud*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 2, pp. 502–504 (entry no. 2912), and *Subul al-Hudā war-Rashād*, vol. 4, p. 204 (*Ghazwat Uḥud*); vol. 5, p. 336 (*Ghazwat Ḥunayn*).
+Abū Ṭalḥah Zayd b. Sahl al-Anṣārī al-Khazrajī ﵁ was a Companion of the [[al-Anṣār|Anṣār]], known as the archer who shielded the Prophet ﷺ at [[Ghazwat Uḥud|Uḥud]] and as the owner of the orchard of Bayruḥāʾ, which he gave away in charity.[^i2.502][^bukh3811][^bukh1461] He was one of the most excellent of the Companions.[^i2.502]
 
----
+## Name and family
 
-## 1. Lineage & Household
-He is Zayd b. Sahl b. al-Aswad b. Ḥarām b. ʿAmr b. Zayd Manāt b. ʿAmr b. Mālik b. ʿAdī b. ʿAmr b. Mālik b. al-Najjār al-Anṣārī al-Khazrajī al-Najjārī (*al-Iṣābah*, 2:502). He is universally renowned by his *kunyah* **Abū Ṭalḥah al-Anṣārī** (*al-Iṣābah*, 2:502).
+He was Zayd b. Sahl b. al-Aswad b. Ḥarām b. ʿAmr b. Zayd Manāt b. ʿAmr b. Mālik b. ʿAdī b. ʿAmr b. Mālik b. al-Najjār, al-Anṣārī al-Khazrajī. He is well known by his kunyah, and calling him Sahl b. Zayd is an error.[^i2.502] A line of verse is his: "I am Abū Ṭalḥah and my name is Zayd, and every day there is game in my weapon" (in another reading, "in my quiver").[^i2.502][^i7.194]
 
-He was known to declare:
-> «أَنَا أَبُو طَلْحَةَ وَاسْمِي زَيْدُ ... وَكُلَّ يَوْمٍ فِي سِلَاحِي صَيْدُ»
-> *"I am Abū Ṭalḥah and my name is Zayd, and every day my weapon makes a catch!"* (*al-Iṣābah*, 2:502).
+He was the husband of Umm Sulaym bint Milḥān ﵂.[^i2.502][^s5.330] When he proposed to her, she said that a man like him was not turned away, but that he was an unbeliever and she a Muslim, so she was not lawful for him; if he accepted Islam, that would be her dowry. He accepted Islam, and that was her dowry.[^i2.502] Her son [[Anas b. Mālik]] ﵁ was thus his stepson.[^i2.503] His own sons included ʿAbdullāh, Anas's maternal brother,[^i5.13] and Abū ʿUmayr.[^i7.246]
 
-### Marriage to Umm Sulaym
-When he sought the hand of **Umm Sulaym bint Milḥān** ﵂, she addressed him: *"O Abū Ṭalḥah! A man of your standing is not lightly turned away, yet you are an unbelieving man while I am a Muslim woman, and it is not lawful for me to marry you. If you embrace Islam, that shall be my dowry!"* Abū Ṭalḥah accepted Islam, and his conversion became her dowry (*al-Iṣābah*, 2:502). Through this marriage, he became the stepfather of **[[Anas b. Mālik]]** ﵁ (*al-Iṣābah*, 2:502).
+## In Madīnah
 
----
+ʿUrwah and [[Mūsā b. ʿUqbah]] state that he was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]].[^i2.503] The Prophet ﷺ made him the brother of [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁.[^s3.365][^musl2528] Abū Ṭalḥah took Anas by the hand to the Prophet ﷺ and offered him as a servant, saying that he was a clever boy.[^bukh2768]
 
-## 2. Prowess & Military Valor
-The Messenger of Allāh ﷺ praised his battlefield presence, saying:
-> «لَصَوْتُ أَبِي طَلْحَةَ فِي الْجَيْشِ خَيْرٌ مِنْ فِئَةٍ»
-> *"The voice of Abū Ṭalḥah in the army is better than a whole detachment!"* (and in the transmission of Ibn Saʿd: *"better than a thousand men"*) (*al-Iṣābah*, 2:502, 503).
+Once, when there was an alarm in [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ borrowed from him a horse called al-Mandūb and rode it.[^bukh2627] When a daughter of the Prophet ﷺ was buried, the Prophet ﷺ, sitting by the grave with tears in his eyes, asked whether there was anyone present who had not «يقارف» that night. Abū Ṭalḥah said that he had not, and at the Prophet's ﷺ bidding went down into the grave and buried her.[^bukh1342]
 
-### Heroism at Uḥud: "My Chest Before Your Chest"
-At **[[Ghazwat Uḥud]]** in 3 AH, when the Muslim lines buckled, Abū Ṭalḥah remained steadfastly before the Messenger of Allāh ﷺ, shielding him with his leather buckler (*ḥajafah*) (*Subul al-Hudā*, 4:204; *al-Iṣābah*, 2:502). Being an archer of tremendous force, he broke two or three bows on that day (*Subul al-Hudā*, 4:204). Whenever a man passed with a quiver of arrows, the Prophet ﷺ would say: *"Empty it before Abū Ṭalḥah!"* (*Subul al-Hudā*, 4:204).
+Anas was pouring *faḍīkh* for a company in Abū Ṭalḥah's house when a crier announced, at the Prophet's ﷺ command, that wine had been forbidden. Abū Ṭalḥah told him to go out and pour it away, and it ran in the lanes of Madīnah.[^bukh2464]
 
-When the Prophet ﷺ raised himself to survey the enemy, Abū Ṭalḥah shielded him with his chest, declaring:
-> «بِأَبِي أَنْتَ وَأُمِّي، لَا تُشْرِفْ يُصِبْكَ سَهْمٌ مِنْ سِهَامِ الْقَوْمِ، نَحْرِي دُونَ نَحْرِكَ!»
-> *"May my father and mother be ransomed for you! Do not look out lest an arrow of the enemy strike you; my chest is before your chest!"* (*Subul al-Hudā*, 4:204; *al-Iṣābah*, 2:502).
+## Campaigns
 
-During the battle, Allāh sent a protective drowsiness upon those who stood firm; Abū Ṭalḥah related that his sword dropped from his hands repeatedly from drowsiness and he would retrieve it (*Subul al-Hudā*, 4:204).
+### Badr and Uḥud
 
-### Valor at Ḥunayn
-At **[[Ghazwat Ḥunayn]]** in 8 AH, when the Prophet ﷺ declared that whoever slays an enemy combatant possesses his spoils (*salabuh*), Abū Ṭalḥah personally slew twenty enemy warriors and took their equipment (*Subul al-Hudā*, 5:336).
+He was present at [[Ghazwat Badr al-Kubrā|Badr]],[^i2.503] and related that the Prophet ﷺ ordered twenty-four of the chiefs of [[Quraysh]] to be thrown into one of its wells.[^bukh3976]
 
----
+On the day of Uḥud, when the people fell back from the Prophet ﷺ, Abū Ṭalḥah stayed in front of him, covering him with a leather shield.[^bukh3811] He was a good archer who drew hard, and he broke two or three bows that day. A man passing with a quiver would be told, "Scatter them out for Abū Ṭalḥah."[^bukh3811] He and the Prophet ﷺ sheltered behind a single shield, and when he shot, the Prophet ﷺ would raise himself to see where his arrows fell.[^bukh2902] Abū Ṭalḥah would say: "O Prophet of Allāh, may my father and mother be your ransom! Do not raise yourself, lest one of the enemy's arrows hit you. My throat is before your throat."[^bukh3811] He was among those whom drowsiness overcame in the ranks that day, so that his sword fell from his hand again and again.[^bukh4068][^bukh4562]
 
-## 3. The Endowment of Bayruḥāʾ
-Abū Ṭalḥah was among the wealthiest Anṣār in orchards of date palms in Madīnah. His favorite estate was the verdant garden of **Bayruḥāʾ**, located facing the Prophet's Mosque, which the Prophet ﷺ often entered to drink from its sweet fresh water (*al-Iṣābah*, 2:503–504).
+### Khaybar
 
-When Allāh revealed:
-> «لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ»
-> *"Never will you attain true righteousness until you spend from that which you love..."* (Qurʾān 3:92).
+When the Prophet ﷺ was about to set out for [[Ghazwat Khaybar|Khaybar]], he asked Abū Ṭalḥah for one of their boys to serve him, and Abū Ṭalḥah took Anas, seated behind him.[^bukh2893] At Khaybar the Prophet ﷺ ordered him to proclaim that the flesh of donkeys was forbidden.[^s5.130]
 
-Abū Ṭalḥah came to the Messenger of Allāh ﷺ and said: *"The most beloved of my properties to me is Bayruḥāʾ, and it is a charity for Allāh; I hope for its reward and treasure with Him."* The Prophet ﷺ exclaimed:
-> «بَخٍ بَخٍ، ذَاكَ مَالٌ رَابِحٌ!»
-> *"Bakhin, bakhin! That is indeed profitable wealth!"* (*al-Iṣābah*, 2:504).
-The Prophet ﷺ instructed him to distribute it among his near kinsmen, which he did (*al-Iṣābah*, 2:504).
+On a return from ʿUsfān, when the Prophet's ﷺ camel stumbled and he fell together with [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂, Abū Ṭalḥah rushed to him, saying "May Allāh make me your ransom!" The Prophet ﷺ told him to see to the woman.[^bukh3085]
 
-Furthermore, when the Prophet ﷺ shaved his blessed head at Minā during the Farewell Pilgrimage, he distributed individual hairs to the Companions from the right side, but bestowed the entire left side to Abū Ṭalḥah (*al-Iṣābah*, 2:503).
+### Ḥunayn
 
----
+Umm Sulaym was with him at [[Ghazwat Ḥunayn|Ḥunayn]], pregnant with ʿAbdullāh.[^s5.330] He came upon her carrying a dagger, and she told him that if one of the polytheists came near her she would rip open his belly with it. Abū Ṭalḥah asked the Prophet ﷺ whether he heard what she was saying, and the Prophet ﷺ laughed.[^s5.330] The Prophet ﷺ declared that whoever killed an enemy would have his spoils, and Abū Ṭalḥah killed twenty men that day and took their spoils.[^s5.336]
 
-## 4. Later Life & Passing
-Following the Prophet's ﷺ passing, Abū Ṭalḥah devoted himself to continuous fasting, having fasted little during the Prophet's lifetime due to the physical demands of continuous military campaigns (*al-Iṣābah*, 2:503).
+## Bayruḥāʾ
 
-He passed away either in 34 AH (under the caliphate of ʿUthmān b. ʿAffān, who led his funeral prayer), or according to other authorities, lived past fifty AH, passing away while campaigning at sea where his body was preserved unchanged for seven days until an island was reached for his burial (*al-Iṣābah*, 2:503).
+Abū Ṭalḥah had more wealth in date palms than any other of the Anṣār in Madīnah. The property dearest to him was Bayruḥāʾ, which faced the mosque; the Prophet ﷺ used to enter it and drink of its good water. When the verse "You will not attain piety until you spend of what you love" (Qurʾān 3:92) was revealed, he told the Prophet ﷺ that Bayruḥāʾ was a charity for Allāh, to be disposed of as Allāh showed him. The Prophet ﷺ said: "Well done! That is a profitable property," and advised him to give it to his nearest kin. Abū Ṭalḥah divided it among his relatives and paternal cousins.[^bukh1461] In another report, he gave it to [[Ḥassān b. Thābit]] and [[Ubayy b. Kaʿb]] ﵄.[^musl998]
 
----
+## Family life with Umm Sulaym
 
-## 5. References
-1. al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, pp. 502–504 (entry no. 2912); vol. 7, p. 194 (entry no. 10167).
-2. Imām Shams al-Dīn Muḥammad b. Yūsuf al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*:
-   - vol. 4, p. 204 (*Ghazwat Uḥud: Thabāt Abī Ṭalḥah*).
-   - vol. 5, p. 336 (*Ghazwat Ḥunayn: Qatl Abī Ṭalḥah ʿishrīn rajulan*).
+A son of Abū Ṭalḥah and Umm Sulaym died while he was away from the house, and she told her family to leave it to her to tell him. She gave him supper, beautified herself for him, and he lay with her. Then she asked whether people who had lent something to a household could be refused when they asked for it back. When he said no, she told him to seek his reward with Allāh for his son.[^musl2144] He was angry and went to tell the Prophet ﷺ, who prayed that Allāh bless them both in the night that had passed. She conceived.[^musl2144]
+
+She was with the Prophet ﷺ on a journey when, near Madīnah, labour pains seized her. Abū Ṭalḥah stayed behind with her and said: "You know, my Lord, that I love to go out with Your Messenger when he goes out and to come in with him when he comes in, and I have been held back by what You see." Umm Sulaym then said that she no longer felt the pains, and they went on; she gave birth to a boy when they arrived. The child was taken to the Prophet ﷺ, who chewed dates, put them in the boy's mouth and named him ʿAbdullāh.[^musl2144]
+
+## The Farewell Pilgrimage
+
+When the Prophet ﷺ had his head shaved at [[Minā]], Abū Ṭalḥah was the first to take of his hair.[^bukh171] The reports differ on how it was shared. In one, the Prophet ﷺ distributed the hair of the right side among his Companions, a hair or two each, and gave Abū Ṭalḥah all of the left side.[^i2.503][^musl1305] In another, he gave Abū Ṭalḥah the hair of the right side, then that of the left, and told him to divide it among the people. In a third, the hair of the left side was given to Umm Sulaym.[^musl1305]
+
+At the Prophet's [[Wafāt al-Nabī|death]], [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] sent for him, as it was he who dug graves for the people of Madīnah, with a niche in the side (*laḥd*). He was found, while Abū ʿUbaydah, who had also been sent for, was not, and so a *laḥd* was dug for the Prophet ﷺ.[^s12.334]
+
+## Later life and death
+
+He narrated from the Prophet ﷺ, and Anas, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], Abū al-Ḥubāb Saʿīd b. Yasār and others narrated from him.[^i2.503] According to Anas, Abū Ṭalḥah did not fast in the Prophet's ﷺ lifetime because of campaigning, but afterwards fasted for forty years, breaking his fast only on the days of al-Aḍḥā and al-Fiṭr.[^i2.503] He died on a campaign at sea; no island on which to bury him was found for seven days, and his body had not changed. The chain of this report is sound.[^i2.503]
+
+## Disputed points
+
+The year of his death is disputed. Al-Wāqidī, followed by Ibn Numayr, Yaḥyā b. Bukayr and others, placed it in 34, with [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ praying over him; it is also said to have been two years earlier. Abū Zurʿah al-Dimashqī held that he lived forty years after the Prophet ﷺ. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] reasons from Anas's report of the forty years of fasting that he died in 50 or 51, which al-Madāʾinī stated firmly, and finds support in a report that indicates that he died late.[^i2.503]
+
+A report tells of a man of the Anṣār called Abū Ṭalḥah who took in a guest and preferred him with his own food, and about whom was revealed "and they prefer others over themselves". Al-Khaṭīb held that this was not the husband of Umm Sulaym. Others stated firmly that it was he, and Ibn Ḥajar sees nothing against the incident having occurred early after [[Abū Hurayrah]] ﵁ came to Madīnah, before he knew most of its people.[^i7.194]
+
+His pairing in brotherhood with Abū ʿUbaydah is held to be sounder than what [[Ibn Isḥāq]] and Abū ʿUmar mention, the pairing of Abū ʿUbaydah with [[Saʿd b. Muʿādh]] ﵁, unless Abū ʿUbaydah was paired with both.[^s3.365]
+
+## Merits
+
+The Prophet ﷺ said: "The voice of Abū Ṭalḥah in the army is better than a band of men." It is transmitted as a *mursal* report.[^i2.503] It is also reported from Anas, and of its first version al-Haythamī said that its narrators are those of the *Ṣaḥīḥ*.[^i2.503t]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- [[Subul al-Hudā war-Rashād|*Subul al-Hudā war-Rashād*]]
+- [[al-Iṣābah fī Tamyīz al-Ṣaḥābah|*al-Iṣābah fī Tamyīz al-Ṣaḥābah*]]
+
+[^bukh171]: *Ṣaḥīḥ al-Bukhārī*, no. 171.
+[^bukh1342]: *Ṣaḥīḥ al-Bukhārī*, no. 1342. Fulayḥ, one of its narrators, thought that the word refers to sin.
+[^bukh1461]: *Ṣaḥīḥ al-Bukhārī*, no. 1461.
+[^bukh2464]: *Ṣaḥīḥ al-Bukhārī*, no. 2464.
+[^bukh2627]: *Ṣaḥīḥ al-Bukhārī*, no. 2627.
+[^bukh2768]: *Ṣaḥīḥ al-Bukhārī*, no. 2768.
+[^bukh2893]: *Ṣaḥīḥ al-Bukhārī*, no. 2893.
+[^bukh2902]: *Ṣaḥīḥ al-Bukhārī*, no. 2902.
+[^bukh3085]: *Ṣaḥīḥ al-Bukhārī*, no. 3085.
+[^bukh3811]: *Ṣaḥīḥ al-Bukhārī*, no. 3811.
+[^bukh3976]: *Ṣaḥīḥ al-Bukhārī*, no. 3976.
+[^bukh4068]: *Ṣaḥīḥ al-Bukhārī*, no. 4068.
+[^bukh4562]: *Ṣaḥīḥ al-Bukhārī*, no. 4562.
+[^musl998]: *Ṣaḥīḥ Muslim*, no. 998.
+[^musl1305]: *Ṣaḥīḥ Muslim*, no. 1305.
+[^musl2144]: *Ṣaḥīḥ Muslim*, no. 2144.
+[^musl2528]: *Ṣaḥīḥ Muslim*, no. 2528, which names him "Ṭalḥah".
+[^i2.502]: *al-Iṣābah*, no. 2912 (2:502); the marriage from al-Nasāʾī.
+[^i2.503]: *al-Iṣābah*, no. 2912 (2:503).
+[^i2.503t]: *al-Iṣābah*, 2:503 n. 1 (taḥqīq).
+[^i5.13]: *al-Iṣābah*, 5:13.
+[^i7.194]: *al-Iṣābah*, nos. 10167–10168 (7:194).
+[^i7.246]: *al-Iṣābah*, 7:246.
+[^s3.365]: *Subul al-Hudā*, 3:365.
+[^s5.130]: *Subul al-Hudā*, 5:130.
+[^s5.330]: *Subul al-Hudā*, 5:330.
+[^s5.336]: *Subul al-Hudā*, 5:336.
+[^s12.334]: *Subul al-Hudā*, 12:334.
