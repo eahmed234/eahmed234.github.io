@@ -58,7 +58,7 @@ He also said that the tribes of Juhaynah, Muzaynah, Aslam and Ghifār were bette
 
 ## After the Prophet's ﷺ death
 
-After the Prophet's ﷺ death, al-Zibriqān brought the *ṣadaqāt* of his people to Abū Bakr ﵁, to strengthen him against those who had apostatised.[^b9.451] Abū Bakr ordered [[Khālid b. al-Walīd]] ﵁ to go first against Ṭulayḥah al-Asadī and afterwards to Banū Tamīm.[^b9.451] When Khālid's detachments reached them at al-Buṭāḥ, the chiefs of the tribe received him with obedience and paid the *zakāh*, except for Mālik b. Nuwayrah.[^b9.462]
+After the Prophet's ﷺ death, al-Zibriqān brought the *ṣadaqāt* of his people to Abū Bakr ﵁, to strengthen him against those who had apostatised.[^b9.451] Abū Bakr ordered [[Khālid b. al-Walīd]] ﵁ to go first against Ṭulayḥah al-Asadī and afterwards to Banū Tamīm.[^b9.450][^b9.451] When Khālid's detachments reached them at al-Buṭāḥ, the chiefs of the tribe received him with obedience and paid the *zakāh*, except for Mālik b. Nuwayrah.[^b9.462]
 
 ## References
 
@@ -87,5 +87,6 @@ After the Prophet's ﷺ death, al-Zibriqān brought the *ṣadaqāt* of his peop
 [^i1.252]: *al-Iṣābah*, no. 231 (1:252).
 [^i1.253]: *al-Iṣābah*, no. 231 (1:253), from al-Madāʾinī through Ibn Shāhīn.
 [^i1.254]: *al-Iṣābah*, no. 231 (1:254).
+[^b9.450]: *al-Bidāyah wa-l-Nihāyah*, 9:450.
 [^b9.451]: *al-Bidāyah wa-l-Nihāyah*, 9:451.
 [^b9.462]: *al-Bidāyah wa-l-Nihāyah*, 9:462.
