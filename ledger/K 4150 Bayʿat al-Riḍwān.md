@@ -162,7 +162,7 @@ The editor: that is, "we will stand firm even if it brings us to death", not tha
 
 ### M1858.01 · matn · plain
 > لقد رأيتني يوم الشجرة، والنبي صلى الله عليه وآله وسلم يبايع الناس، وأنا رافع غصنا من أغصانها عن رأسه، ونحن أربع عشرة مائة
-Maʿqil b. Yasār said: on the day of the tree, while the Prophet ﷺ was taking the people's pledge, he was holding one of its branches up from his head; they were fourteen hundred.
+Maʿqil b. Yasār said: on the day of the tree, while the Prophet ﷺ was taking the people's pledge, he was holding one of its branches up from the Prophet's ﷺ head; they were fourteen hundred.
 
 ### M1858.02 · matn · plain
 > لم نبايعه على الموت. ولكن بايعناه على أن لا نفر

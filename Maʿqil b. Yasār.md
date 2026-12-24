@@ -35,7 +35,7 @@ He was Maʿqil b. Yasār b. ʿAbdillāh b. Muʿabbar b. Ḥurāq b. Ubayy b. Ka�
 
 ## The Pledge under the tree
 
-At the Pledge, while the Prophet ﷺ was taking the people's oath, Maʿqil held up one of the branches of the tree from his head. They were fourteen hundred. In Maʿqil's words, they did not pledge to him to die, but pledged not to flee.[^musl1858]
+At the Pledge, while the Prophet ﷺ was taking the people's oath, Maʿqil held one of the branches of the tree up from the Prophet's ﷺ head. They were fourteen hundred. In Maʿqil's words, they did not pledge to him to die, but pledged not to flee.[^musl1858]
 
 ## His sister and the verse
 
