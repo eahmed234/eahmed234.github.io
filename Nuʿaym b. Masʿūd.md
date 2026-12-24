@@ -17,6 +17,7 @@ clan: Ashjaʿ
 children: Salamah
 battles:
   - "[[Ghazwat al-Khandaq]]"
+  - "Fatḥ Makkah"
 role: "Sowed discord among the confederates at the Trench"
 death: "At the battle of the Camel or in the caliphate of ʿUthmān (disputed)"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 6, p. 363, no. 8802); [[Subul al-Hudā war-Rashād]] (vol. 4, pp. 383–386)"
@@ -39,7 +40,7 @@ Before he became Muslim, Nuʿaym came to [[Makkah al-Mukarramah|Makkah]] and tol
 
 Nuʿaym was a friend of Banū Qurayẓah. When the confederates marched against the Messenger of Allāh ﷺ, he marched with his people, still following their religion. As the siege wore on, the land grew barren and the camels and horses perished. Allāh then put Islam into his heart, and he hid it from his people. He came to the Prophet ﷺ between *Maghrib* and *ʿIshāʾ*, found him praying, bore witness that what he had brought was true, and became Muslim.[^s4.383]
 
-The Prophet ﷺ told him that he had received a call to make peace and to return [[Banū al-Naḍīr]] to their homes and property. Nuʿaym offered to carry out whatever he was commanded, saying that no one, his own people included, knew of his Islam. The Prophet ﷺ said: "You are only one man among us, so turn the people away from us as much as you can, for war is deception." Nuʿaym asked leave to speak as he would, and the Prophet ﷺ told him to say whatever he saw fit.[^s4.384]
+The Prophet ﷺ told him: "They have sent to me, calling me to make peace and to return [[Banū al-Naḍīr]] to their homes and property." Nuʿaym offered to carry out whatever he was commanded, saying that no one, his own people included, knew of his Islam. The Prophet ﷺ said: "You are only one man among us, so turn the people away from us as much as you can, for war is deception." Nuʿaym asked leave to speak as he would, and the Prophet ﷺ told him to say whatever he saw fit.[^s4.384]
 
 ## Dividing the confederates
 
@@ -48,6 +49,10 @@ Nuʿaym went first to Banū Qurayẓah, who welcomed him as a trusted friend. He
 Qurayẓah sent ʿAzzāl b. Samawʾal to Quraysh to propose a joint attack and to ask for hostages first. Abū Sufyān gave him no answer, and said after he had left, "This is what Nuʿaym said." Nuʿaym returned to Qurayẓah and told them that Abū Sufyān had said he would not give them so much as a young goat as a pledge. On the eve of the Sabbath, Abū Sufyān and the leaders of Ghaṭafān sent [[ʿIkrimah b. Abī Jahl]] with others to tell Qurayẓah to prepare to fight. Qurayẓah replied that they did no work on the Sabbath, and that in any case they would not fight alongside them without hostages.[^s4.385]
 
 Quraysh and Ghaṭafān concluded that Nuʿaym had told the truth and refused to send a single man, and Qurayẓah on hearing this concluded the same. Each side despaired of the other's help, and Allāh divided them at Nuʿaym's hands.[^s4.386] They fell to opposing one another and departed from Madīnah.[^i6.363]
+
+## Conquest of Makkah
+
+At the [[Fatḥ Makkah|conquest of Makkah]], Ashjaʿ, three hundred men with two banners, were the last of the tribes to pass before Abū Sufyān; Maʿqil b. Sinān carried one banner and Nuʿaym the other.[^s5.219][^s5.220]
 
 ## Qurʾān
 
@@ -75,6 +80,8 @@ Nuʿaym lived in Madīnah.[^s11.373] He survived the Prophet ﷺ.[^i6.364] The t
 [^s4.384]: *Subul al-Hudā*, 4:384, from al-Wāqidī and Abū Nuʿaym.
 [^s4.385]: *Subul al-Hudā*, 4:385.
 [^s4.386]: *Subul al-Hudā*, 4:386.
+[^s5.219]: *Subul al-Hudā*, 5:219.
+[^s5.220]: *Subul al-Hudā*, 5:220.
 [^s11.373]: *Subul al-Hudā*, 11:373; the report of the mission is from Sayf b. ʿUmar's *Kitāb al-Riddah*.
 [^b10.400]: *al-Bidāyah wa-l-Nihāyah*, 10:400.
 [^b10.408]: *al-Bidāyah wa-l-Nihāyah*, 10:408.
