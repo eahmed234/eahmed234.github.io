@@ -3000,3 +3000,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Zamzam
 - 2026-12-24 · verify · M2473.14 — «ثلاثين، بين ليلة ويوم» can be read as thirty nights and days together or thirty of each; reading taken: "thirty, counting nights and days together"
+
+## al-Lāt
+- 2026-12-24 · fix · S 2:364 — the recitation of al-Najm 19–20 sits inside the report of the gharānīq, weighed at 2:365 and rejected in the editor's note at Muslim no. 576; reading taken: the verse and its recitation only, nothing of the report
+- 2026-12-24 · fix · S 6:226 — «فإن قدر على هدمها فهو محق»: "he" who is able may be the Prophet ﷺ or al-Mughīrah; reading taken: "he", as printed, without naming al-Mughīrah

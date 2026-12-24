@@ -513,3 +513,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 07:52	Sūrat al-Masad	2	68	0	0	-	-	-	passed
 2026-12-24 07:54	Zamzam	1	132	1	0	1	0	0	fixed, re-audit
 2026-12-24 07:55	Zamzam	2	125	0	0	-	-	-	passed
+2026-12-24 07:54	al-Lāt	1	75	1	2	2	0	1	fixed, re-audit
+2026-12-24 07:55	al-Lāt	2	78	0	0	-	-	-	passed
