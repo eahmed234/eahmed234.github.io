@@ -2909,3 +2909,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S3.380.02 — the subject of «ثم قرأ» after «قال عدو اليهود من الملائكة» can be read as the Prophet ﷺ or as ʿAbdullāh b. Salām; reading taken: "2:97 was then recited", no reciter named
 - 2026-12-24 · verify · S8.465.03–04 — Ibn Masʿūd's words at the cleft in al-Ṣafā stand in the chapter on the Farewell Pilgrimage, but the page does not clearly date them to it; reading taken: the note gives no occasion
 - 2026-12-24 · fix · S 3:377 — the report of the Jews seeking victory through the Prophet ﷺ uses the wording of al-Baqarah 89 but the page names no verse and does not say it came down about them; reading taken: the report is given without a verse number
+## Banū Ḥanīfah
+- 2026-12-24 · rewrite · S6.328.02–03 — the print calls Ḥanīfah «أبو حي من اليمن» and gives a garbled nasab «صعب بن بكر علي بن بكر بن وائل»; reading taken: Ḥanīfah b. Lujaym b. Ṣaʿb of the line of Bakr b. Wāʾil, "of al-Yaman" left out
+- 2026-12-24 · verify · S2.453.03 — ʿĀmir b. Salamah al-Ḥanafī says «جاءنا» without naming Banū Ḥanīfah; reading taken: "came to them", told under the dealings of Banū Ḥanīfah on the strength of the nisbah and Hajar
