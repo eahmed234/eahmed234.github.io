@@ -2476,3 +2476,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Asʿad b. Zurārah
 - 2026-12-24 · rewrite · S12.52.02 — what «وقال ابن الجوزي في الثانية» refers to (perhaps a death in year two); reading taken: not used in the note
 - 2026-12-24 · rewrite · I8.168.01 — the sentence on who married Anas b. Mālik reads «زينب بنت أسعد بن زرارة», garbled beside Zaynab bint Nubayṭ; reading taken: the daughter Zaynab (8:153) is left out of the note
+- 2026-12-24 · verify · I8.250.01 — Asʿad's wife is headed «عميرة بنت سهيل» at 8:250 and «عميرة بنت سهل» at 8:78; reading taken: "ʿUmayrah bint Sahl", footnoted to 8:78
+- 2026-12-24 · verify · S 3:343 — whether «قال الحافظ والسيد: وهو الوجه» judges only the reading «أسعد» in the Ṣaḥīḥ or also the guardianship against Ibn Isḥāq's Muʿādh b. ʿAfrāʾ; reading taken: no verdict stated in the note

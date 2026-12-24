@@ -34,7 +34,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:208–209, no. 
 # Asʿad b. Zurārah (أسعد بن زرارة)
 *Abū Umāmah, naqīb of Banū al-Najjār*
 
-Abū Umāmah Asʿad b. Zurārah ﵁ was one of the earliest of the [[al-Anṣār|Anṣār]] to accept Islam and the *naqīb* of [[Banū al-Najjār]] at al-ʿAqabah.[^i1.208] [[Muṣʿab b. ʿUmayr]] ﵁ lodged with him in [[al-Madīnah al-Munawwarah|Madīnah]],[^s3.197] and he is reported to have been the first to hold the Friday prayer there before the Prophet ﷺ arrived.[^s3.334] He died in the first year of the [[al-Hijrah ilā al-Madīnah|Hijrah]], while the Prophet's mosque was being built.[^s12.52]
+Abū Umāmah Asʿad b. Zurārah ﵁ was one of the [[al-Anṣār|Anṣār]], early in Islam,[^i1.208] and the *naqīb* of [[Banū al-Najjār]] at al-ʿAqabah.[^s3.204] [[Muṣʿab b. ʿUmayr]] ﵁ lodged with him in [[al-Madīnah al-Munawwarah|Madīnah]],[^s3.197] and he is reported to have been the first to hold the Friday prayer there before the Prophet ﷺ arrived.[^s3.334] He died in the first year of the [[al-Hijrah ilā al-Madīnah|Hijrah]], while the Prophet's mosque was being built.[^s12.52]
 
 ## Lineage
 
@@ -42,21 +42,21 @@ He was Asʿad b. Zurārah b. ʿUdas b. ʿUbayd b. Thaʿlabah b. Ghanm b. Mālik 
 
 ## Islam
 
-According to one report, he had gone to al-Shām as a trader with forty men of his people when he saw in a dream someone who told him that a prophet would appear in [[Makkah al-Mukarramah|Makkah]] and that he should follow him. The sign given him was that his companions would be struck down where they halted; plague struck them in the night, and only he and one other, who was stricken in the eye, were spared.[^s1.133] The narrator of this report, Ḥarām b. ʿUthmān, is judged weak.[^s1.133n]
+According to one report, he was coming from al-Shām as a trader with forty men of his people when he saw in a dream someone who told him that a prophet would appear in [[Makkah al-Mukarramah|Makkah]] and that he should follow him. The sign given him was that his companions would be struck down where they halted; plague struck them in the night, and only he and one other, who was stricken in the eye, were spared.[^s1.133] The narrator of this report, Ḥarām b. ʿUthmān, is judged weak.[^s1.133n]
 
 In [[al-Wāqidī]]'s account, Asʿad and Dhakwān b. ʿAbd al-Qays went to Makkah to have [[ʿUtbah b. Rabīʿah]] judge which of them had the better claim to honour. There they heard of the Messenger of Allāh ﷺ and went to him; he put Islam before them and recited the Qurʾān, and they accepted Islam without going near ʿUtbah. They were the first to bring Islam to Madīnah. [[Ibn Isḥāq]], however, holds that Asʿad accepted Islam only at the first meeting of al-ʿAqabah, with a party of six.[^i1.208]
 
 ## Al-ʿAqabah
 
-In one report of Ibn Isḥāq, Asʿad was among six men of the Khazraj whom the Prophet ﷺ met at the pilgrimage season. They accepted Islam and agreed to meet him again the following year.[^s3.194] He was then among the twelve who gave the [[Bayʿat al-ʿAqabah al-Ūlā|first pledge of al-ʿAqabah]].[^s3.197]
+In one report of Ibn Isḥāq, Asʿad was among six men of the Khazraj whom the Prophet ﷺ met at the pilgrimage season. They accepted Islam and agreed to meet him again the following year.[^s3.194] He was then among the twelve who gave a [[Bayʿat al-ʿAqabah al-Ūlā|pledge at al-ʿAqabah]] that following year.[^s3.197]
 
-At the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge]], according to [[Jābir b. ʿAbdillāh|Jābir]] ﵁, Asʿad, the youngest of the seventy men apart from Jābir himself, took the Prophet's ﷺ hand and said, "Gently, O people of Yathrib." He warned them that taking the Prophet ﷺ away with them meant parting from all the Arabs, the killing of their best men and the biting of swords, and told them to accept him only if they could bear this. They answered, "Stretch out your hand, Asʿad b. Zurārah", and said that they would neither give up the pledge nor ask to be released from it.[^s3.201]
+At the [[Bayʿat al-ʿAqabah al-Thāniyah|last pledge of al-ʿAqabah]], Asʿad, the youngest of the seventy men apart from [[Jābir b. ʿAbdillāh|Jābir]] ﵁, took the Prophet's ﷺ hand and said, "Gently, O people of Yathrib." He warned them that taking the Prophet ﷺ away with them meant parting from all the Arabs, the killing of their best men and the biting of swords, and told them to accept him only if they could bear this. They answered, "Stretch out your hand, Asʿad b. Zurārah", and said that they would neither give up the pledge nor ask to be released from it.[^s3.201]
 
 He was the *naqīb* of Banū al-Najjār,[^s3.204] and none of the *nuqabāʾ* was younger than he.[^i1.208] It is also reported that the Prophet ﷺ set him over the other *nuqabāʾ*.[^s3.204]
 
 ## In Madīnah with Muṣʿab
 
-Muṣʿab, sent by the Prophet ﷺ to teach the people of Madīnah, lodged with Asʿad.[^s3.197] Asʿad took him toward the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓafar, and they sat in a walled garden where those who had accepted Islam gathered to them.[^s3.198] [[Saʿd b. Muʿādh]] ﵁, then still a polytheist, sent [[Usayd b. Ḥuḍayr]] ﵁ to drive them off, but Usayd accepted Islam. He then roused Saʿd by telling him that Banū Ḥārithah had gone out to kill Asʿad, the son of Saʿd's maternal aunt, meaning to violate Saʿd's protection. Saʿd came, heard Muṣʿab and accepted Islam, and he and Muṣʿab returned to Asʿad's lodging and stayed there, calling people to Islam.[^s3.199]
+Muṣʿab, sent by the Prophet ﷺ to teach the people of Madīnah, lodged with Asʿad.[^s3.197] Asʿad took him toward the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓafar, and they sat in a walled garden where those who had accepted Islam gathered to them.[^s3.198] [[Saʿd b. Muʿādh]] ﵁, then still a polytheist, sent [[Usayd b. Ḥuḍayr]] ﵁ to drive them off, but Usayd accepted Islam. He then roused Saʿd by saying he had been told that Banū Ḥārithah had gone out to kill Asʿad, the son of Saʿd's maternal aunt, meaning to violate Saʿd's protection. Saʿd came, heard Muṣʿab and accepted Islam, and he and Muṣʿab returned to Asʿad's lodging and stayed there, calling people to Islam.[^s3.199]
 
 ## The Friday prayer and the mosque
 
@@ -66,17 +66,17 @@ Al-Nawwār bint Mālik, the mother of [[Zayd b. Thābit]] ﵁, reported that bef
 
 ## Death
 
-Asʿad was seized by *al-shawkah*, a redness that spreads over the face. The Prophet ﷺ visited him[^i1.209] and had the side of his neck cauterised, but he lived only a little longer.[^s12.207] The Prophet ﷺ also said that Abū Umāmah's death would be an ill one for the Jews and the hypocrites, who would say that a true prophet's companion would not die, whereas he could do nothing against Allāh for himself or for his companion.[^s12.52]
+Asʿad was seized by *al-shawkah*, a redness that spreads over the face.[^s12.207] The Prophet ﷺ visited him[^i1.209] and had the side of his neck cauterised, but he lived only a little longer.[^s12.207] The Prophet ﷺ also said that Abū Umāmah's death would be an ill one for the Jews and the hypocrites, who would say that a true prophet's companion would not die, whereas he could do nothing against Allāh for himself or for his companion.[^s12.52]
 
 He died in the year of the Prophet's ﷺ arrival, before the mosque was finished, of *al-dhubḥah* and *al-shahqah*,[^s12.53] and before [[Ghazwat Badr al-Kubrā|Badr]].[^i1.209] Al-Wāqidī places his death at the head of nine months from the Hijrah,[^i1.208] Ibn Isḥāq in Shawwāl,[^i1.209] and Ibn al-Athīr in Shawwāl, seven months after the arrival.[^s12.52]
 
-Al-Baghawī had heard that he was the first of the Companions to die after the Hijrah and the first over whom the Prophet ﷺ offered the funeral prayer.[^i1.209] According to another account the first Muslim to die after the Prophet's ﷺ arrival was his host Kulthūm b. al-Hidm, and Asʿad died after him.[^s12.53] The Anṣār say that Asʿad was the first to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]]; the [[al-Muhājirūn|Muhājirūn]] say it was [[ʿUthmān b. Maẓʿūn]] ﵁.[^i1.209]
+Al-Baghawī had heard that he was the first of the Companions to die after the Hijrah and the first over whom the Prophet ﷺ offered the funeral prayer.[^i1.209] According to another account the first Muslim to die after the Prophet's ﷺ arrival was the Prophet's host, Kulthūm b. al-Hidm, and Asʿad died after him.[^s12.53] The Anṣār say that Asʿad was the first to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]]; the [[al-Muhājirūn|Muhājirūn]] say it was [[ʿUthmān b. Maẓʿūn]] ﵁.[^i1.209]
 
 After his death Banū al-Najjār asked the Prophet ﷺ to appoint them another *naqīb*. He replied, "You are my maternal uncles … and I am your *naqīb*", not wishing to single out some of them over others.[^s12.53]
 
 ## Family
 
-Asʿad married ʿUmayrah bint Sahl, who bore him al-Furayʿah, Kabshah and Ḥabībah; all three gave the pledge.[^i8.250] He entrusted his daughters to the Prophet ﷺ.[^i8.258] The Prophet ﷺ adorned two of them with earrings of gold set with pearls.[^i1.209]
+Asʿad married ʿUmayrah bint Sahl,[^i8.78] who bore him al-Furayʿah, Kabshah and Ḥabībah; all three gave the pledge.[^i8.250] He entrusted his daughters to the Prophet ﷺ.[^i8.258] The Prophet ﷺ adorned two of them with earrings of gold set with pearls.[^i1.209]
 
 - Al-Furayʿah, also called al-Fāriʿah, the eldest, was married to Nubayṭ b. Jābir.[^i8.258]
 - Ḥabībah married [[Sahl b. Ḥunayf]] ﵁ and bore him Abū Umāmah, who was given her father's name and kunyah.[^i8.78]
@@ -89,10 +89,10 @@ His full sister al-Furayʿah married Qays b. Fahd,[^i8.259] and another sister, 
 ## Disputed points
 
 - **First to pledge.** Banū al-Najjār held that Asʿad was the first to strike the Prophet's ﷺ hand on the night of al-ʿAqabah, and Banū ʿAbd al-Ashhal that it was Abū al-Haytham b. al-Tayyihān; Kaʿb b. Mālik said that it was [[al-Barāʾ b. Maʿrūr]] ﵁.[^s3.206]
-- **Meetings at al-ʿAqabah.** He is said to have attended two;[^i1.208] Ibn Isḥāq counts three.[^i1.208]
+- **Meetings at al-ʿAqabah.** He attended the two ʿAqabahs; Ibn Isḥāq counts three, all of which he attended.[^i1.208]
 - **His clan as *naqīb*.** Ibn Mandah's statement that he was *naqīb* of [[Banū Sāʿidah]] is an error.[^i1.208]
 - **First Friday prayer.** A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that Muṣʿab was the first to hold it has in its chain a narrator accused of forgery.[^s3.334]
-- **The orphans' guardian.** Ibn Isḥāq places the two boys in the care of Muʿādh b. ʿAfrāʾ, and Ibn Zabālah and Yaḥyā in that of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]]. These have been reconciled by supposing that they shared the guardianship, or that it passed from Asʿad to the others in turn.[^s3.343]
+- **The orphans' guardian.** Ibn Isḥāq places the two boys in the care of Muʿādh b. ʿAfrāʾ, and Ibn Zabālah and Yaḥyā in that of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]]. The accounts may be reconciled if they shared the guardianship, or if it passed from Asʿad to the others in turn.[^s3.343]
 - **A report to ʿUmar.** One narration has Asʿad b. Zurārah telling [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ of a letter of the Prophet ﷺ. Ibn Ḥajar questions it: the name is perhaps a miscopying of Saʿd b. Zurārah, or else another Asʿad is meant.[^i1.209]
 
 ## References
@@ -108,7 +108,7 @@ His full sister al-Furayʿah married Qays b. Fahd,[^i8.259] and another sister, 
 [^s3.197]: *Subul al-Hudā*, 3:197, from Ibn Isḥāq.
 [^s3.198]: *Subul al-Hudā*, 3:198, from Ibn Isḥāq.
 [^s3.199]: *Subul al-Hudā*, 3:199, from Ibn Isḥāq.
-[^s3.201]: *Subul al-Hudā*, 3:201, from Aḥmad and al-Bayhaqī.
+[^s3.201]: *Subul al-Hudā*, 3:201, from Jābir b. ʿAbdillāh (Aḥmad and al-Bayhaqī).
 [^s3.204]: *Subul al-Hudā*, 3:204.
 [^s3.206]: *Subul al-Hudā*, 3:206.
 [^s3.334]: *Subul al-Hudā*, 3:334.
