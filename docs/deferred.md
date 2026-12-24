@@ -3187,3 +3187,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S11.162.15 — «الخضري» (the ledger writes al-Khayḍarī); reading taken: not named in the note
 - 2026-12-24 · rewrite · S2.165.11 — Ibn Isḥāq's date of the marriage gives "year twenty-six" with no era stated; reading taken: the interval and Ṣafar only, the year left out
 - 2026-12-24 · verify · S11.159.17 — which of the details (seventeenth of Ramaḍān, three years before the Isrāʾ) «على الصحيح» covers is open; reading taken: the date is reported as one view ("it is also placed"), with no verdict
+- 2026-12-24 · fix · S 11:161–163 — the question and answer printed under «أبو داود» on 11:161 recur on 11:162–163 under Abū Bakr, son of Dāwūd al-Ẓāhirī, so «أبو داود» may be a misprint; reading taken: "Abū Dāwūd", as printed
+- 2026-12-24 · fix · S 11:17 — ledger has no entry for «وأما القاسم والطيب والطاهر، فماتوا في الجاهلية» (S11.17.01 stops short of it); reading taken: the note reports it as Ibn Isḥāq's beside the report of birth in Islam
+- 2026-12-24 · fix · S3.65.07 — al-ʿAskarī's report that she died seven years before the hijrah is not in the note (not raised by the audit); reading taken: note unchanged on this
