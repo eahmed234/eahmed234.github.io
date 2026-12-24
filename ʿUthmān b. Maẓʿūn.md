@@ -60,7 +60,7 @@ He is also named among the emigrants of the second emigration to al-Ḥabashah.[
 
 The [[al-Anṣār|Anṣār]] drew lots for lodging the Muhājirūn, and ʿUthmān fell to the household of Umm al-ʿAlāʾ.[^bukh1243][^bukh2687] In the [[al-Muʾākhāh|brotherhood]] the Prophet ﷺ paired him with al-ʿAbbās b. ʿUbādah b. Naḍlah; Sunayd names Abū al-Haytham b. al-Tayyihān instead.[^s3.366]
 
-According to a report of al-Ḥasan, ʿUthmān was a fastidious man. While the mosque was being built he would carry a brick holding it away from his garment and, having set it down, shake off any dust. [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ recited a verse contrasting one who toils at building mosques with one who turns aside from the dust, and [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ took it up without knowing whom it meant. When he passed ʿUthmān, sharp words passed between them, with a threat to strike with a palm branch. The Prophet ﷺ heard and was angered on ʿAmmār's behalf.[^s3.336]
+According to a report of al-Ḥasan, ʿUthmān was a fastidious man. While the mosque was being built he would carry a brick holding it away from his garment and, having set it down, shake off any dust. [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ recited a verse contrasting one who toils at building mosques with one who turns aside from the dust, and [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ took it up without knowing whom it meant. When ʿAmmār passed ʿUthmān, the latter, who had a palm branch with him, said that he knew well whom ʿAmmār was alluding to, and told him to stop or he would strike him in the face with it. The Prophet ﷺ heard and was angered on ʿAmmār's behalf.[^s3.336]
 
 ## Refusal of celibacy
 
