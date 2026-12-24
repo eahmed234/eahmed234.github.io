@@ -58,7 +58,7 @@ Quraysh sent Suhayl, with Ḥuwayṭib b. ʿAbd al-ʿUzzā ﵁, a fellow clansma
 
 Before the document was finished, Suhayl's son [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁, who had been severely tortured for his Islam, came hobbling in his fetters and threw himself among the Muslims. Suhayl demanded his return.[^bukh2731] The Prophet ﷺ told Abū Jandal to be patient, for Allāh would make a way out for him, and that the Muslims would not break faith. His brother ʿAbdullāh was among the witnesses to the settlement.[^s5.56]
 
-Another man of the clan, Khunays b. Jābir, was afterwards hired to carry a letter asking for the return of [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] ﵁.[^s5.61] Abū Baṣīr was handed over to him and his companion, and killed Khunays on the road. Suhayl swore to have the blood-money paid, and Abū Sufyān swore that it would not be.[^s5.61][^s5.62] Abū Jandal later escaped and joined Abū Baṣīr on the coast,[^bukh2731] where he was given command of the band. After Abū Baṣīr's death he came to the Prophet ﷺ.[^s5.63]
+Another man of the clan, Khunays b. Jābir, was afterwards hired to carry a letter asking for the return of [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁.[^s5.61] Abū Baṣīr was handed over to him and his companion, and killed Khunays on the road. Suhayl swore to have the blood-money paid, and Abū Sufyān swore that it would not be.[^s5.61][^s5.62] Abū Jandal later escaped and joined Abū Baṣīr on the coast,[^bukh2731] where he was given command of the band. After Abū Baṣīr's death he came to the Prophet ﷺ.[^s5.63]
 
 ## The Conquest and after
 

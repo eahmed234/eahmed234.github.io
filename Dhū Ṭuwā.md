@@ -41,7 +41,7 @@ A thousand prophets of Banū Isrāʾīl are said to have made the pilgrimage to 
 
 When [[Quraysh]] went out to protect their caravan before the battle of [[Ghazwat Badr al-Kubrā|Badr]], those who stayed behind used to go out to al-Abṭaḥ and Dhū Ṭuwā in search of news.[^s4.66] Before [[Ghazwat Uḥud|Uḥud]], [[ʿAmr b. Sālim al-Khuzāʿī]] arrived with a group who had left Quraysh at Dhū Ṭuwā, gave the Prophet ﷺ their news and went away.[^s4.183]
 
-In the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], the Prophet's ﷺ scout [[Bisr b. Sufyān al-Khuzāʿī|Bishr b. Sufyān]] reported that Quraysh had halted at Dhū Ṭuwā, pledging to Allāh that he would never enter Makkah against them.[^s5.36]
+In the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], the Prophet's ﷺ scout [[Busr b. Sufyān al-Khuzāʿī|Bishr b. Sufyān]] reported that Quraysh had halted at Dhū Ṭuwā, pledging to Allāh that he would never enter Makkah against them.[^s5.36]
 
 In the [[ʿUmrat al-Qaḍāʾ]], the Prophet ﷺ had the sacrificial animals sent ahead of him and held at Dhū Ṭuwā. When he reached it he halted on his mount, the Muslims around him, and then entered by the pass that brings one out over al-Ḥajūn.[^s5.191] He is also reported to have left [[Aws b. Khawlī]] ﵁ behind at Dhū Ṭuwā, to thwart any plot that Quraysh might make against him.[^i1.300]
 

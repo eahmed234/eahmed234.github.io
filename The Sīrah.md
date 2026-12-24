@@ -207,8 +207,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ruqayyah bint Rasūlillāh]] ﵂ — daughter of the Prophet ﷺ and wife of ʿUthmān ﵁[^i8.138]
 - [[Umm Kulthūm bint Rasūlillāh]] ﵂ — daughter of the Prophet ﷺ who married ʿUthmān ﵁ after her sister Ruqayyah died[^i8.460]
 - [[Fāṭimah al-Zahrāʾ]] ﵂ — daughter of the Prophet ﷺ, through whom alone his line of descendants continued[^i8.263]
-- [[Ibrāhīm b. Rasūlillāh]] — entry in preparation
-- [[Māriyah al-Qibṭiyyah]] ﵂ — entry in preparation
+- [[Ibrāhīm b. Rasūlillāh]] — son of the Prophet ﷺ by Māriyah, born in the year 8, who died in infancy[^s11.21][^s11.22]
+- [[Māriyah al-Qibṭiyyah]] ﵂ — the Copt sent to the Prophet ﷺ by al-Muqawqis, mother of his son Ibrāhīm[^i8.310]
 - [[al-Ḥasan b. ʿAlī]] ﵄ — grandson of the Prophet ﷺ[^i2.60] who gave up the caliphate and made peace[^s11.67]
 - [[al-Ḥusayn b. ʿAlī]] ﵄ — grandson of the Prophet ﷺ, killed at Karbalāʾ in 61 AH[^i2.67][^s11.71]
 - [[Umm Kulthūm bint ʿAlī]] ﵂ — granddaughter of the Prophet ﷺ who married ʿUmar b. al-Khaṭṭāb ﵁[^i8.464]
@@ -281,7 +281,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿUbaydah b. al-Ḥārith]] ﵁ — Muṭṭalibī[^i4.352] who duelled at Badr and died of his wound[^i4.353]
 - [[Abū Sinān b. Miḥṣan]] ﵁ — brother of ʿUkkāshah who died during the siege of Banū Qurayẓah[^i7.163]
 - [[Sinān b. Abī Sinān al-Asadī]] ﵁ — nephew of ʿUkkāshah ﵁ who fought at Badr[^i3.156]
-- [[Abū Baṣīr (ʿUtbah b. Usayd)]] ﵁ — Companion returned to Quraysh after al-Ḥudaybiyah, who escaped and intercepted their caravans[^bukh2731]
+- [[Abū Baṣīr (ʿUtbah b. Asīd)]] ﵁ — Companion returned to Quraysh after al-Ḥudaybiyah, who escaped and intercepted their caravans[^bukh2731]
 - [[Abū Jandal b. Suhayl]] ﵁ — Companion who escaped to the Muslims in fetters during the al-Ḥudaybiyah treaty[^i7.58]
 - [[ʿAbdullāh b. Suhayl]] ﵁ — son of Suhayl b. ʿAmr who went over to the Muslims at Badr[^i4.107]
 - [[ʿAbdullāh b. al-Zubayr]] ﵁ — first child born to the Muhājirūn after the hijrah[^i4.79], later caliph[^i4.78]
@@ -341,7 +341,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Khubayb b. ʿAdī]] ﵁ — captive of al-Rajīʿ, first to pray two rakʿahs before being killed[^bukh4086]
 - [[Mālik b. Sinān]] ﵁ — father of Abū Saʿīd al-Khudrī ﵁[^i3.65], who sucked blood from the Prophet's ﷺ wound at Uḥud[^s4.200]
 - [[al-Uṣayrim (ʿAmr b. Thābit)]] ﵁ — Anṣārī[^i4.500] who accepted Islam at Uḥud and entered Paradise without ever praying[^i4.501]
-- [[Ḥusīl b. Jābir (al-Yamān)]] ﵁ — father of Ḥudhayfah, killed at Uḥud by Muslims who did not recognise him[^s4.211]
+- [[Ḥusayl b. Jābir (al-Yamān)]] ﵁ — father of Ḥudhayfah, killed at Uḥud by Muslims who did not recognise him[^s4.211]
 - [[Ḥudhayfah b. al-Yamān]] ﵁ — Companion known as the keeper of the Prophet's ﷺ secret[^bukh3743]
 - [[Khallād b. Suwayd]] ﵁ — Anṣārī killed by a millstone during the campaign against Banū Qurayẓah[^i2.286]
 - [[ʿAbdullāh b. Jubayr]] ﵁ — commander whom the Prophet ﷺ placed over the archers at Uḥud[^i4.31]
@@ -381,7 +381,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 
 ### Of the Jews of Madīnah
 - [[ʿAbdullāh b. Salām]] ﵁ — scholar of the People of the Book who became Muslim in Madīnah[^s3.379]
-- [[Kaʿb b. al-Ashraf]] — entry in preparation
+- [[Kaʿb b. al-Ashraf]] — Jewish poet who satirised the Companions and was killed by Muḥammad b. Maslamah ﵁ and his party[^s6.25][^bukh4037]
 - [[Mukhayrīq]] ﵁ — learned man of the Jews of Banū al-Naḍīr, said to have accepted Islam, who was killed at Uḥud and bequeathed his properties to the Prophet ﷺ[^i6.46]
 - [[Yāmīn b. ʿUmayr]] ﵁ — man of Banū al-Naḍīr who accepted Islam and so kept his property[^i6.502]
 - [[Abū Saʿd b. Wahb]] ﵁ — one of two men of Banū al-Naḍīr who accepted Islam[^i7.146]
@@ -404,7 +404,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Khirāsh b. Umayyah]] ﵁ — envoy to Quraysh at al-Ḥudaybiyah[^s5.46] who shaved the Prophet's ﷺ head[^i2.231]
 - [[Maʿqil b. Yasār]] ﵁ — Companion who held a branch from the Prophet's ﷺ head at the Pledge of al-Riḍwān[^musl1858]
 - [[Budayl b. Warqāʾ al-Khuzāʿī]] ﵁ — man of Khuzāʿah who carried messages between the Prophet ﷺ and Quraysh at al-Ḥudaybiyah[^bukh2731]
-- [[Bisr b. Sufyān al-Khuzāʿī]] ﵁ — man of Khuzāʿah[^i1.424] whom the Prophet ﷺ sent ahead as a scout before al-Ḥudaybiyah[^s5.34]
+- [[Busr b. Sufyān al-Khuzāʿī]] ﵁ — man of Khuzāʿah[^i1.424] whom the Prophet ﷺ sent ahead as a scout before al-Ḥudaybiyah[^s5.34]
 - [[Numaylah b. ʿAbdillāh al-Laythī]] ﵁ — Companion who killed Miqyas b. Ṣubābah on the day of the Conquest of Makkah[^i6.373]
 - [[ʿAmr b. Sālim al-Khuzāʿī]] ﵁ — man of Khuzāʿah who sought the Prophet's ﷺ help after Banū Bakr's attack[^s5.202]
 - [[al-Ḥārith b. ʿUmayr al-Azdī]] ﵁ — envoy of the Prophet ﷺ whose killing led him to send the Muʾtah expedition[^i1.682]
@@ -1139,3 +1139,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s11.206]: *Subul al-Hudā*, 11:206.
 [^s11.29]: *Subul al-Hudā*, 11:29.
 [^i8.460]: *al-Iṣābah*, no. 12226 (8:460).
+[^s6.25]: *Subul al-Hudā*, 6:25.
+[^i8.310]: *al-Iṣābah*, no. 11741 (8:310).
+[^s11.21]: *Subul al-Hudā*, 11:21.
+[^s11.22]: *Subul al-Hudā*, 11:22.

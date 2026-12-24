@@ -1,5 +1,5 @@
 ---
-title: "Abū Baṣīr (ʿUtbah b. Usayd)"
+title: "Abū Baṣīr (ʿUtbah b. Asīd)"
 arabic: أبو بصير عتبة بن أسيد الثقفي
 type: person
 tags:
@@ -10,10 +10,11 @@ tags:
   - unverified
 aliases:
   - Abū Baṣīr
-  - ʿUtbah b. Usayd
   - ʿUtbah b. Asīd
   - Utbah ibn Usayd
   - Abu Basir
+  - ʿUtbah b. Usayd
+  - "Abū Baṣīr (ʿUtbah b. Usayd)"
 kunya: Abū Baṣīr
 tribe: "[[Banū Thaqīf|Thaqīf]]"
 confederacy: "[[Banū Zuhrah]] (ḥalīf)"
@@ -21,7 +22,7 @@ death_place: Sīf al-Baḥr
 primary_source: "*al-Iṣābah*, 4:359 (no. 5413); *Ṣaḥīḥ al-Bukhārī*, nos. 2731–2732; *Subul al-Hudā*, 5:61–63"
 ---
 
-# Abū Baṣīr (ʿUtbah b. Usayd) (أبو بصير عتبة بن أسيد الثقفي)
+# Abū Baṣīr (ʿUtbah b. Asīd) (أبو بصير عتبة بن أسيد الثقفي)
 *Ally of Banū Zuhrah who escaped from Quraysh after al-Ḥudaybiyah*[^s5.61]
 
 Abū Baṣīr ʿUtbah b. Asīd al-Thaqafī ﵁ was a Companion whom the Prophet ﷺ handed back to [[Quraysh]] under the terms agreed at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. He killed one of the men taking him back and went to the seashore, where others who had fled from Quraysh joined him and intercepted their caravans, until Quraysh asked the Prophet ﷺ to take them in.[^bukh2731]

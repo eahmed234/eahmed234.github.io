@@ -17,7 +17,7 @@ allies: "The Prophet ﷺ (covenant of al-Ḥudaybiyah); formerly ʿAbd al-Muṭ�
 notable_members:
   - "[[ʿAmr b. Sālim al-Khuzāʿī]]"
   - "[[Budayl b. Warqāʾ al-Khuzāʿī]]"
-  - "[[Bisr b. Sufyān al-Khuzāʿī]]"
+  - "[[Busr b. Sufyān al-Khuzāʿī]]"
   - "[[Maʿbad b. Abī Maʿbad al-Khuzāʿī]]"
 primary_event:
   - "[[Ṣulḥ al-Ḥudaybiyah]]"
@@ -55,7 +55,7 @@ Before [[Ghazwat Uḥud|Uḥud]], [[ʿAmr b. Sālim al-Khuzāʿī]] came with a 
 
 ## Al-Ḥudaybiyah
 
-On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ sent a scout from Khuzāʿah, who brought him word that Quraysh had gathered to fight him and bar him from the House.[^bukh4178] After he had halted there, [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] came with men of Khuzāʿah, among them ʿAmr b. Sālim and [[Khirāsh b. Umayyah]].[^s5.43][^bukh2731] The Prophet ﷺ told Budayl that he had come not to fight but to perform *ʿumrah*, and that he was willing to grant Quraysh a truce. Budayl took his words to Quraysh.[^bukh2731] ʿAmr and [[Bisr b. Sufyān al-Khuzāʿī|Busr b. Sufyān]] made the Prophet ﷺ a gift of sheep and a camel for slaughter.[^s5.42]
+On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ sent a scout from Khuzāʿah, who brought him word that Quraysh had gathered to fight him and bar him from the House.[^bukh4178] After he had halted there, [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] came with men of Khuzāʿah, among them ʿAmr b. Sālim and [[Khirāsh b. Umayyah]].[^s5.43][^bukh2731] The Prophet ﷺ told Budayl that he had come not to fight but to perform *ʿumrah*, and that he was willing to grant Quraysh a truce. Budayl took his words to Quraysh.[^bukh2731] ʿAmr and [[Busr b. Sufyān al-Khuzāʿī|Busr b. Sufyān]] made the Prophet ﷺ a gift of sheep and a camel for slaughter.[^s5.42]
 
 The treaty allowed whoever wished to enter the covenant of Muḥammad ﷺ or that of Quraysh. Khuzāʿah sprang up to enter his, and Banū Bakr entered that of Quraysh.[^s5.52] Khuzāʿah brought him the document of ʿAbd al-Muṭṭalib, which [[Ubayy b. Kaʿb]] read to him, and he said that Islam only strengthens an alliance made before it, and that there is no alliance in Islam.[^s5.200]
 
@@ -77,7 +77,7 @@ The Banū al-Muṣṭaliq were counted among the Aḥābīsh,[^s5.82] and their 
 
 ## Notable members
 
-[[ʿAmr b. Sālim al-Khuzāʿī]] ﵁ was the head of Khuzāʿah who carried their appeal to the Prophet ﷺ.[^s5.202] [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] later became Muslim,[^s5.43] and [[Bisr b. Sufyān al-Khuzāʿī]] ﵁ accepted Islam in the year 6.[^i1.424] Ibn al-Jawzī affirmed that [[Maʿbad b. Abī Maʿbad al-Khuzāʿī]] accepted Islam.[^s4.310] ʿAbdullāh b. Budayl, chief of Khuzāʿah, accepted Islam with his father before the Conquest and was killed at Ṣiffīn.[^s11.363]
+[[ʿAmr b. Sālim al-Khuzāʿī]] ﵁ was the head of Khuzāʿah who carried their appeal to the Prophet ﷺ.[^s5.202] [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] later became Muslim,[^s5.43] and [[Busr b. Sufyān al-Khuzāʿī]] ﵁ accepted Islam in the year 6.[^i1.424] Ibn al-Jawzī affirmed that [[Maʿbad b. Abī Maʿbad al-Khuzāʿī]] accepted Islam.[^s4.310] ʿAbdullāh b. Budayl, chief of Khuzāʿah, accepted Islam with his father before the Conquest and was killed at Ṣiffīn.[^s11.363]
 
 [[Umm Maʿbad|Umm Maʿbad al-Khuzāʿiyyah]] ﵂ was the woman at whose tent the Prophet ﷺ stopped during his [[al-Hijrah ilā al-Madīnah|emigration to al-Madīnah]].[^i8.476] Her brother [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. Khālid]] ﵁ was killed on the day of the Conquest.[^i2.24] [[Khabbāb b. al-Aratt]] ﵁ is counted of Banū Tamīm; it is also said that he was of Khuzāʿah.[^s2.308]
 

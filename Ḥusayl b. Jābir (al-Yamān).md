@@ -1,5 +1,5 @@
 ---
-title: "Ḥusīl b. Jābir (al-Yamān)"
+title: "Ḥusayl b. Jābir (al-Yamān)"
 arabic: حسيل بن جابر (اليمان)
 aliases:
   - Husayl b. Jabir
@@ -7,6 +7,8 @@ aliases:
   - Ḥisl b. Jābir
   - al-Yaman
   - al-Yamān
+  - Ḥusīl b. Jābir
+  - "Ḥusīl b. Jābir (al-Yamān)"
 type: person
 tags:
   - person

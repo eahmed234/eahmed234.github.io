@@ -18,7 +18,7 @@ chieftains:
   - "[[Saʿd b. Muʿādh]] ﵁"
   - "[[Usayd b. Ḥuḍayr]] ﵁"
 allies:
-  - "[[Ḥusīl b. Jābir (al-Yamān)|al-Yamān]]"
+  - "[[Ḥusayl b. Jābir (al-Yamān)|al-Yamān]]"
   - "[[Muḥammad b. Maslamah]]"
 notable_members:
   - "[[ʿAbbād b. Bishr]] ﵁"
@@ -46,7 +46,7 @@ At the time of their conversion the two chiefs of the clan were Saʿd b. Muʿād
 
 ## Allies
 
-[[Ḥusīl b. Jābir (al-Yamān)|al-Yamān]], the father of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]], had shed blood and fled to Madīnah, where he made an alliance with Banū ʿAbd al-Ashhal.[^i2.39] [[Muḥammad b. Maslamah]] al-Ḥārithī was also their ally (*ḥalīf*).[^i6.28]
+[[Ḥusayl b. Jābir (al-Yamān)|al-Yamān]], the father of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]], had shed blood and fled to Madīnah, where he made an alliance with Banū ʿAbd al-Ashhal.[^i2.39] [[Muḥammad b. Maslamah]] al-Ḥārithī was also their ally (*ḥalīf*).[^i6.28]
 
 ## Acceptance of Islam
 

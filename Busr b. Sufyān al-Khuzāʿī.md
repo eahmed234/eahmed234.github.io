@@ -1,5 +1,5 @@
 ---
-title: Bisr b. Sufyān al-Khuzāʿī
+title: Busr b. Sufyān al-Khuzāʿī
 arabic: بسر بن سفيان الخزاعي
 type: person
 tags:
@@ -12,10 +12,11 @@ tags:
   - 6-ah
   - unverified
 aliases:
-  - Bisr b. Sufyān
   - Busr b. Sufyān
-  - Bisr b. Sufyān al-Kaʿbī
+  - Busr b. Sufyān al-Kaʿbī
   - Busr ibn Sufyan
+  - Bisr b. Sufyān
+  - Bisr b. Sufyān al-Khuzāʿī
 tribe: "[[Banū Khuzāʿah]]"
 clan: Banū Kaʿb
 role: Scout of the Prophet ﷺ in the year of al-Ḥudaybiyah
@@ -25,7 +26,7 @@ battles:
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:424–425, no. 646); [[Subul al-Hudā war-Rashād]] (5:33–42, 5:83, 5:220, 6:212); [[Ṣaḥīḥ al-Bukhārī]] (no. 4178)"
 ---
 
-# Bisr b. Sufyān al-Khuzāʿī (بسر بن سفيان الخزاعي)
+# Busr b. Sufyān al-Khuzāʿī (بسر بن سفيان الخزاعي)
 *The Prophet's ﷺ scout in the year of al-Ḥudaybiyah*
 
 Busr b. Sufyān al-Khuzāʿī al-Kaʿbī ﵁ was a man of standing of [[Banū Khuzāʿah|Khuzāʿah]] whom the Prophet ﷺ sent as his scout to [[Makkah al-Mukarramah|Makkah]] in the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^i1.424][^i1.425][^s5.34][^s5.37] His lineage is Busr b. Sufyān b. ʿAmr b. ʿUwaymir b. Ṣirmah b. ʿAbdillāh b. ʿUmayr b. Ḥubshiyyah b. Salūl.[^i1.424] Ibn Mākūlā and others spell the name Busr, with an unpointed *sīn*, while [[Ibn Isḥāq]] reads it Bishr, with a pointed *shīn* and a *kasrah* on the *bāʾ*.[^i1.425][^s5.33]

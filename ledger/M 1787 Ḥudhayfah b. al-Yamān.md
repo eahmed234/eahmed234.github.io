@@ -2,7 +2,7 @@
 
 - pages read: M 1787, 1788, 2779, 2891, 144; K 7084, 3700, 4987, 5632.
 - taḥqīq: M2779.03 (editor's note on al-ʿAqabah).
-- feeds: Ḥudhayfah b. al-Yamān, Ḥusīl b. Jābir (al-Yamān)
+- feeds: Ḥudhayfah b. al-Yamān, Ḥusayl b. Jābir (al-Yamān)
 - skipped: isnāds; repeated wordings; in K 3700 everything but ʿUmar's question to Ḥudhayfah and ʿUthmān b. Ḥunayf.
 - unsettled: none.
 

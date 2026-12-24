@@ -22,7 +22,7 @@ chieftains:
 notable_members:
   - "[[al-Mughīrah b. Shuʿbah]]"
   - "[[ʿUthmān b. Abī al-ʿĀṣ]]"
-  - "[[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]]"
+  - "[[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]]"
   - "[[al-Akhnas b. Sharīq]]"
 primary_event:
   - "[[Riḥlat al-Ṭāʾif]]"
@@ -94,7 +94,7 @@ After Thaqīf had accepted Islam and given allegiance, the delegations of the Ar
 
 - [[al-Mughīrah b. Shuʿbah]] ﵁, of the clan of Muʿattib.[^s6.297]
 - [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁, of Banū Mālik.[^s6.296]
-- [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] ﵁, ʿUtbah b. Asīd, a descendant of Thaqīf.[^i4.359]
+- [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁, ʿUtbah b. Asīd, a descendant of Thaqīf.[^i4.359]
 - [[al-Akhnas b. Sharīq]], a Thaqafī who was a confederate of [[Banū Zuhrah]].[^i1.192]
 
 ## Disputes

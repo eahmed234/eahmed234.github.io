@@ -177,7 +177,7 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-23 05:23	Thābit b. Aqram	1	62	0	0	-	-	-	clean
 2026-12-23 05:36	ʿAmmār b. Yāsir	1	150	0	3	3	0	0	fixed
 2026-12-23 05:51	Abū Sufyān b. Ḥarb	1	172	0	2	2	0	0	fixed
-2026-12-23 05:57	Abū Baṣīr (ʿUtbah b. Usayd)	1	80	0	1	1	0	0	fixed
+2026-12-23 05:57	Abū Baṣīr (ʿUtbah b. Asīd)	1	80	0	1	1	0	0	fixed
 2026-12-23 06:02	Sinān b. Abī Sinān al-Asadī	1	26	0	0	-	-	-	clean
 2026-12-23 06:11	Yazīd b. Abī Sufyān	1	95	1	0	1	0	0	fixed, re-audit
 2026-12-23 06:13	Yazīd b. Abī Sufyān	2	85	1	1	-	-	-	held
@@ -224,7 +224,7 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-23 12:15	Abū Dharr al-Ghifārī	1	165	1	4	4	0	1	fixed, re-audit
 2026-12-23 12:17	Abū Dharr al-Ghifārī	2	165	0	1	1	0	0	passed, fixed
 2026-12-23 12:23	Abū Marthad al-Ghanawī	1	52	0	2	0	1	1	fixed
-2026-12-23 12:32	Bisr b. Sufyān al-Khuzāʿī	1	48	0	2	2	0	0	fixed
+2026-12-23 12:32	Busr b. Sufyān al-Khuzāʿī	1	48	0	2	2	0	0	fixed
 2026-12-23 12:37	Numaylah b. ʿAbdillāh al-Laythī	1	36	0	0	-	-	-	clean
 2026-12-23 12:47	Sālim Mawlā Abī Ḥudhayfah	1	82	0	0	-	-	-	clean
 2026-12-23 12:57	Zayd b. Arqam	1	74	0	2	1	0	1	fixed
@@ -261,7 +261,7 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-23 17:28	Saʿd b. ʿUbādah	1	165	1	6	5	1	1	fixed, re-audit
 2026-12-23 17:31	Saʿd b. ʿUbādah	2	165	0	3	2	0	1	passed, fixed
 2026-12-23 17:39	al-Barāʾ b. Maʿrūr	1	66	0	2	2	0	0	fixed
-2026-12-23 21:15	Ḥusīl b. Jābir (al-Yamān)	1	58	0	0	-	-	-	clean
+2026-12-23 21:15	Ḥusayl b. Jābir (al-Yamān)	1	58	0	0	-	-	-	clean
 2026-12-23 21:16	ʿAbdullāh b. Suhayl	1	47	0	1	1	0	0	fixed
 2026-12-23 21:25	Thumāmah b. Uthāl	1	92	0	1	1	0	0	fixed
 2026-12-23 21:36	ʿAbdullāh b. ʿAbbās	1	172	0	4	2	1	1	fixed

@@ -1401,7 +1401,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S5.319.10–11 — «وكان إسلامه- بعد- مدخولا»: whose judgement it is the page does not say; reading taken: "is described as flawed", under Ibn Isḥāq's report in the footnote
 - 2026-12-23 · rewrite · S5.321.13 — the narrator who counts Abū Sufyān among those still on their religion at Ḥunayn has no ledger entry naming them; reading taken: "one who went out with him"
 
-## Abū Baṣīr (ʿUtbah b. Usayd)
+## Abū Baṣīr (ʿUtbah b. Asīd)
 - 2026-12-23 · rewrite · I4.359.05 — the father's name is vocalised Asīd (*al-Iṣābah* 4:359; *Subul* 5:61 «بوزن أمير») but the file name has "Usayd"; reading taken: "Asīd" in the body, file name and title unchanged, both spellings as aliases
 ## Sinān b. Abī Sinān al-Asadī
 - 2026-12-23 · rewrite · I3.157.01 — whether «وكان سنان على بني مالك» is still Sayf's report, and in what capacity; reading taken: "Sinān was over Banū Mālik", cited with the report, no office named
@@ -1686,7 +1686,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · B9.539.01 — *al-Bidāyah* 9:539 calls him an ally of al-ʿAbbās, against Ḥamzah (I 7:305, S 6:11), and is cited only for what follows the Prophet's ﷺ death; reading taken: ally of Ḥamzah, al-ʿAbbās not mentioned
 - 2026-12-23 · verify · S 5:266 — Ibn Ḥajar's «كان مع كل واحد منهما آخر تبعا له» does not name the two meant; reading taken: "each of the two had another with him", as printed, no names supplied
 
-## Bisr b. Sufyān al-Khuzāʿī
+## Busr b. Sufyān al-Khuzāʿī
 - 2026-12-23 · ledger · I1.425.03 — Ibn Mākūlā and others vocalise the name Busr, while the note's file name is "Bisr"; reading taken: the ledger writes Busr as the page has it
 - 2026-12-23 · ledger · I1.424.05 — «وكتبها يومئذ» does not say who wrote the letter or on which day; reading taken: "it had been written on that day", neither identified
 - 2026-12-23 · ledger · I1.425.11 — the ransom story opens «قال:» with no named speaker; reading taken: no speaker named
@@ -1976,8 +1976,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S12.053.01 — the sentence on al-Barāʾ's death has no verb; reading taken: he died before the Prophet's ﷺ arrival
 - 2026-12-23 · ledger · S12.160.01 — a report has the Prophet ﷺ visiting al-Barāʾ in illness, against the reports that al-Barāʾ died before he arrived; the editors give al-Haythamī's verdict that a narrator is weak; reading taken: the note leaves the report out or gives it only as al-Ṭabarānī's, with that verdict
 
-## Ḥusīl b. Jābir (al-Yamān)
-- 2026-12-23 · rewrite · I2.66.01, S4.211.01 — the pages give the diminutive (Ḥusayl, per S 4:211) and a form without it (Ḥisl, I 2:60), but the file name reads "Ḥusīl"; reading taken: the body writes Ḥusayl and Ḥisl, the file name and its links are left unchanged
+## Ḥusayl b. Jābir (al-Yamān)
+- 2026-12-23 · rewrite · I2.66.01, S4.211.01 — the pages give the diminutive (Ḥusayl, per S 4:211) and a form without it (Ḥisl, I 2:60), but the file name reads "Ḥusīl"; reading taken: the body writes Ḥusayl and Ḥisl, the file name and its links are left unchanged · 2026-12-24: renamed to Ḥusayl
 - 2026-12-23 · verify · I8.131.01 — al-Rabāb's passage stands under the heading «الرباب بنت حارثة بن سنان» and gives «بنت كعب» as al-Wāqidī's; reading taken: the note names her bint Kaʿb as al-Wāqidī's naming and does not give the heading's form
 
 ## ʿAbdullāh b. Suhayl

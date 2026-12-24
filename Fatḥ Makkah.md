@@ -157,7 +157,7 @@ When Abū Sufyān set off to go back to his people, al-ʿAbbās feared he might 
 | 2 | [[al-Zubayr b. al-ʿAwwām]], with Muhājirūn and men of various Arab tribes | 500 | a black *rāyah* |
 | 3 | [[Banū Ghifār]] | 300 | borne by [[Abū Dharr al-Ghifārī|Abū Dharr]]; it is also said Īmāʾ b. Raḥaḍah |
 | 4 | Aslam | 400 | two *liwāʾ*s, borne by [[Buraydah b. al-Ḥuṣayb]] and Nājiyah b. al-Aʿjam |
-| 5 | Banū Kaʿb b. ʿAmr | 500 | borne by [[Bisr b. Sufyān al-Khuzāʿī\|Busr b. Sufyān]] |
+| 5 | Banū Kaʿb b. ʿAmr | 500 | borne by [[Busr b. Sufyān al-Khuzāʿī\|Busr b. Sufyān]] |
 | 6 | Muzaynah | 1,000, with 100 horses | three *liwāʾ*s, borne by al-Nuʿmān b. Muqarrin, ʿAbdullāh b. ʿAmr b. ʿAwf and Bilāl b. al-Ḥārith |
 | 7 | Juhaynah | 800 | four *liwāʾ*s, borne by Abū Rawʿah Maʿbad b. Khālid, Suwayd b. Ṣakhr, Rāfiʿ b. Makīth and ʿAbdullāh b. Badr |
 | 8 | Kinānah: Banū Layth, Ḍamrah and Saʿd b. Bakr | 200 | borne by Abū Wāqid al-Laythī |

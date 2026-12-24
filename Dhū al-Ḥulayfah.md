@@ -49,11 +49,11 @@ The Prophet ﷺ used to leave Madīnah by the road of al-Shajarah and return by 
 
 ## On the way to al-Ḥudaybiyah
 
-Before the [[Ṣulḥ al-Ḥudaybiyah|expedition of al-Ḥudaybiyah]], Nājiyah b. Jundub al-Aslamī took the sacrificial camels ahead to Dhū al-Ḥulayfah.[^s5.33] The Prophet ﷺ set out on a Monday, at the new moon of Dhū al-Qaʿdah, halted there and prayed the noon prayer (Ẓuhr). The sacrificial camels numbered seventy. He marked some of them and ordered Nājiyah to mark the rest and hang a sandal on each, and the Muslims marked and garlanded their own. He sent [[Bisr b. Sufyān al-Khuzāʿī|Busr b. Sufyān]] out as his scout. He then prayed two rakʿahs, mounted at the door of the mosque and, when his mount rose facing the qiblah, entered iḥrām for ʿumrah, so that people would know he had come only to visit the House and would be safe from war from him. Most of his Companions, and [[Umm Salamah]] ﵂, entered iḥrām when he did; some waited until al-Juḥfah.[^s5.34]
+Before the [[Ṣulḥ al-Ḥudaybiyah|expedition of al-Ḥudaybiyah]], Nājiyah b. Jundub al-Aslamī took the sacrificial camels ahead to Dhū al-Ḥulayfah.[^s5.33] The Prophet ﷺ set out on a Monday, at the new moon of Dhū al-Qaʿdah, halted there and prayed the noon prayer (Ẓuhr). The sacrificial camels numbered seventy. He marked some of them and ordered Nājiyah to mark the rest and hang a sandal on each, and the Muslims marked and garlanded their own. He sent [[Busr b. Sufyān al-Khuzāʿī|Busr b. Sufyān]] out as his scout. He then prayed two rakʿahs, mounted at the door of the mosque and, when his mount rose facing the qiblah, entered iḥrām for ʿumrah, so that people would know he had come only to visit the House and would be safe from war from him. Most of his Companions, and [[Umm Salamah]] ﵂, entered iḥrām when he did; some waited until al-Juḥfah.[^s5.34]
 
 ## Abū Baṣīr
 
-After the treaty, the Prophet ﷺ handed [[Abū Baṣīr (ʿUtbah b. Usayd)|Abū Baṣīr]] ﵁ over to two men whom [[Quraysh]] had sent for him. When they reached Dhū al-Ḥulayfah they halted to eat some dates. Abū Baṣīr asked to look at one man's sword, struck him dead with it, and the other fled to Madīnah.[^bukh2731] Before this Abū Baṣīr had prayed two rakʿahs, the prayer of a traveller, in the mosque of Dhū al-Ḥulayfah.[^s5.61]
+After the treaty, the Prophet ﷺ handed [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁ over to two men whom [[Quraysh]] had sent for him. When they reached Dhū al-Ḥulayfah they halted to eat some dates. Abū Baṣīr asked to look at one man's sword, struck him dead with it, and the other fled to Madīnah.[^bukh2731] Before this Abū Baṣīr had prayed two rakʿahs, the prayer of a traveller, in the mosque of Dhū al-Ḥulayfah.[^s5.61]
 
 ## ʿUmrat al-Qaḍāʾ
 
