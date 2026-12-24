@@ -15,41 +15,47 @@ tags:
   - fath_makkah
   - martyr
   - unverified
-death_hijri: 8 AH
-burial: "Makkah"
-clan: "Banū Kaʿb b. ʿAmr ([[Banū Khuzāʿah]])"
-father: Khālid b. Saʿd (known as al-Ashʿar)
-sister: "[[Umm Maʿbad]] (ʿĀtikah bint Khālid)"
-role: "Brother of Umm Maʿbad, primary narrator of the Hijrah tent description, and cavalry martyr of Fatḥ Makkah"
-primary_source: "*al-Iṣābah* (vol. 2, p. 24, entry 1612; vol. 5, p. 435, entry 7409); [[Subul al-Hudā war-Rashād]] (vol. 3, pp. 244–245; vol. 5, p. 229)"
+kunya: Abū Ṣakhr
+nisbah: al-Khuzāʿī al-Kaʿbī
+father: Khālid
+siblings: "[[Umm Maʿbad]] (sister)"
+children: Hishām
+death: "Killed on the day of the Conquest of Makkah"
+battles:
+  - "[[Fatḥ Makkah]]"
+role: "Brother of Umm Maʿbad and narrator of her story; killed on the day of the Conquest of Makkah"
+primary_source: "*al-Iṣābah* (2:24, no. 1612); *Ṣaḥīḥ al-Bukhārī*, no. 4280; *Subul al-Hudā* (3:244, 5:229)"
 ---
 
 # Ḥubaysh b. Khālid al-Khuzāʿī (حبيش بن خالد الخزاعي) ﵁
-*Ibn al-Ashʿar — Brother of Umm Maʿbad, Chronicler of the Hijrah, and Cavalry Martyr of Fatḥ Makkah*
+*Ibn al-Ashʿar, brother of Umm Maʿbad*
 
-## 1. Lineage, Clan Affiliation & Nomenclature
-Ḥubaysh b. Khālid was a prominent figure of the Banū Kaʿb branch of [[Banū Khuzāʿah]]:
-- **Full Ancestral Lineage**: Ḥubaysh (also recorded in variant vocalizations as Khunays) b. Khālid b. Saʿd b. Munqidh b. Rabīʿah b. Aṣram b. Khunays b. Ḥarām b. Ḥubshiyyah b. Kaʿb b. ʿAmr al-Khuzāʿī al-Kaʿbī (*al-Iṣābah*, 2:24, entry 1612).
-- **Kunya and Epithet**: He bore the kunya **Abū Ṣakhr**, and was widely celebrated by the title **Ibn al-Ashʿar** (*Subul al-Hudā*, 5:229; *al-Iṣābah*, 2:24). Imām al-Ṣāliḥī details the precise vocalization: *Ḥubaysh*—with an unpointed *ḥāʾ* bearing a dammah, a *bāʾ* with a fathah, a quiescent *yāʾ*, and a pointed *shīn*; and *al-Ashʿar*—with a pointed *shīn* and an unpointed *ʿayn* (*Subul al-Hudā*, 5:229).
-- **Sister (Umm Maʿbad)**: He was the biological brother of **[[Umm Maʿbad]]** (ʿĀtikah bint Khālid al-Khuzāʿiyyah) ﵂, whose desert tent at Qudayd was blessed during the Prophetic Hijrah to Madīnah (*Subul al-Hudā*, 3:244–245; *al-Iṣābah*, 2:24).
+**Ḥubaysh b. Khālid al-Khuzāʿī**, also called Ibn al-Ashʿar, was a Companion, the brother of [[Umm Maʿbad]],[^i2.24] and one of those who narrated the story of the Prophet's ﷺ stop at her tent during the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^s3.244] He was killed on the day of the [[Fatḥ Makkah|Conquest of Makkah]].[^i2.24]
 
-## 2. Chronicler of the Prophetic Description at Qudayd
-Ḥubaysh b. Khālid was the primary family authority who preserved and transmitted the renowned description of the physical traits, majestic demeanor, and noble character of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ as witnessed by his sister Umm Maʿbad during the **[[al-Hijrah ilā al-Madīnah|Hijrah]]** (*Subul al-Hudā*, 3:244–245; *al-Iṣābah*, 2:24).
+## Name and family
 
-This historical account—transmitted through Ḥubaysh's son Hishām and grandson Ḥarām b. Hishām b. Ḥubaysh—became one of the foundational canonical texts of *Shamāʾil* (Prophetic portraiture) across Islamic scholarship (*Subul al-Hudā*, 3:244–245; *al-Iṣābah*, 2:24).
+His lineage is given as Ḥubaysh b. Khālid b. Saʿd b. Munqidh b. Rabīʿah b. Aṣram b. Khunays b. Ḥarām b. Ḥubshiyyah b. Kaʿb b. ʿAmr al-Khuzāʿī, and his kunyah was Abū Ṣakhr.[^i2.24] He is also called al-Kaʿbī, in a shorter lineage, Ḥubaysh b. Khālid b. Rabīʿah b. al-Ashʿar,[^s5.229] and al-Qudaydī.[^s3.244] Al-Ashʿar was a by-name.[^i2.24] It is also said that his father Khālid was the one called al-Ashʿar, while Ibn al-Kalbī held that it was Ḥubaysh himself. [[Ibn Isḥāq]], in one transmission, gave his name as Khunays, but Ḥubaysh is judged the sounder form.[^s3.244n]
 
-## 3. Martyrdom at the Conquest of Makkah (8 AH)
-In Ramaḍān 8 AH, Ḥubaysh marched alongside the Prophet ﷺ in the army of ten thousand believers mobilized for **[[Fatḥ Makkah]]** (*Subul al-Hudā*, 5:229; *al-Iṣābah*, 2:24).
+His sister Umm Maʿbad was ʿĀtikah bint Khālid.[^i2.24][^s3.247] His son Hishām transmitted from him, as did Hishām's son Ḥarām from his father.[^i2.24]
 
-Upon reaching the outskirts of Makkah:
-- The Muslim cavalry wings were ordered to enter the sanctuary through separate mountain passes (*Subul al-Hudā*, 5:229).
-- Ḥubaysh b. Khālid and his companion **[[Kurz b. Jābir al-Fihrī]]** ﵁ rode on the flank of the cavalry detachment (*al-Iṣābah*, 5:435). During the rapid descent, the two horsemen strayed from the main body of the column (*shadhdhā ʿan al-ʿaskar wa-salakā ṭarīqan ukhrā*) (*al-Iṣābah*, 5:435; *Subul al-Hudā*, 5:229).
-- They encountered an armed band of polytheist resistance near Khandamah. Despite being isolated, both Ḥubaysh and Kurz engaged the enemy with unflinching courage, fighting until both achieved martyrdom (*Subul al-Hudā*, 5:229; *al-Iṣābah*, 2:24, 5:435).
+## The story of Umm Maʿbad
 
-Ḥubaysh b. Khālid and Kurz b. Jābir were the sole two Muslim horsemen martyred on the historic Day of the Conquest of Makkah (*lam yuqtal min al-muslimīna illā rajulāni... kuzz b. jābir wa-ḥubaysh b. khālid*, *Subul al-Hudā*, 5:229).
+When the Prophet ﷺ left [[Makkah al-Mukarramah|Makkah]] for [[al-Madīnah al-Munawwarah|al-Madīnah]] with [[Abū Bakr al-Ṣiddīq|Abū Bakr]], Abū Bakr's freedman [[ʿĀmir b. Fuhayrah]] and their guide ʿAbdullāh b. al-Urayqiṭ, they passed by the tent of Umm Maʿbad. Ḥubaysh is among those from whom the story is narrated,[^s3.244] and it was transmitted from him at length through his son Hishām and grandson Ḥarām.[^i2.24]
 
----
+## The Conquest of Makkah and death
+
+Ḥubaysh was present at the Conquest with the Messenger of Allāh ﷺ.[^i2.24] The Prophet ﷺ ordered [[Khālid b. al-Walīd]] to enter Makkah from its upper part, at Kadāʾ, and two men of Khālid's horse were killed that day: Ḥubaysh b. al-Ashʿar and [[Kurz b. Jābir al-Fihrī]].[^bukh4280] The two had strayed from the army and taken another road.[^i5.435] In another account they were two of the men of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, and were the only Muslims killed.[^s5.229]
 
 ## References
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993, vol. 3, pp. 244–245; vol. 5, p. 229.
-2. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995, vol. 2, p. 24 (entry 1612); vol. 5, p. 435 (entry 7409).
+
+- *Ṣaḥīḥ al-Bukhārī*.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Beirut, 1415/1995.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*. Beirut, 1414/1993.
+
+[^i2.24]: *al-Iṣābah*, no. 1612 (2:24).
+[^i5.435]: *al-Iṣābah*, no. 7409 (5:435), from Ibn Isḥāq.
+[^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280.
+[^s3.244]: *Subul al-Hudā*, 3:244.
+[^s3.244n]: *Subul al-Hudā*, 3:244 n. 2 (taḥqīq).
+[^s3.247]: *Subul al-Hudā*, 3:247.
+[^s5.229]: *Subul al-Hudā*, 5:229.

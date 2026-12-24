@@ -2161,3 +2161,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I3.266.02 — same point; reading taken now: the settling in Banū Zurayq is told as part of "the account of Sufyān"
 - 2026-12-24 · verify · B9.543.93 — whether «ويقال» opening the passage on where the commanders encamped also covers Shuraḥbīl in al-Urdunn; reading taken: "it is said"
 - 2026-12-24 · fix · I3.266.09 — whether «ويقال» before the same-day plague clause also covers the age of sixty-seven; reading taken: "He is said to have been sixty-seven"
+
+## Ḥubaysh b. Khālid al-Khuzāʿī
+- 2026-12-24 · ledger · I2.24.02 — «خنيس» is printed with a nūn but the spelling given after it is of a bāʾ; reading taken: "Khunays", as printed
+- 2026-12-24 · rewrite · S5.229.01 — *Subul* makes the two dead men of al-Zubayr, al-Bukhārī 4280 of Khālid's horse; reading taken: al-Bukhārī leads, the other as "another account"
