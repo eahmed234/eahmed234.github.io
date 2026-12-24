@@ -401,3 +401,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 03:29	Fihr b. Mālik	1	70	0	0	-	-	-	clean
 2026-12-24 03:30	Abū Barzah al-Aslamī	1	68	0	2	2	0	0	fixed
 2026-12-24 03:33	Ibn Hishām	1	46	0	1	1	0	0	fixed
+2026-12-24 03:34	Iblīs	1	92	1	1	2	0	0	fixed, re-audit
+2026-12-24 03:36	Iblīs	2	92	0	1	1	0	0	passed, fixed

@@ -2635,3 +2635,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · fix · M 2472 — ledger has no entry for «فطلب في القتلى» or «ثم قتلوه»; reading taken: Julaybīb searched for among the slain, found beside seven he had killed before being killed
 ## Ibn Hishām
 - 2026-12-24 · ledger · S1.145.16 — the editors' note gives Ibn Hishām's death as «٣١٢ ه», at odds with *al-Bidāyah* 14:189–190 and 14:236 (218; 213 per al-Suhaylī), probably a misprint; reading taken: kept as printed in the ledger, the note to give the year from *al-Bidāyah*
+## Iblīs
+
+- 2026-12-24 · ledger · S6.439.05 — whose words «وبمجموع هذه الطرق يعلم أن الحديث ضعيف لا موضوع» are, after «قلت»; reading taken: the verdict given, with no speaker named
+- 2026-12-24 · ledger · M2814.01 — *Subul* 11:459 gives the report of the companion from the jinn as al-Bukhārī's, but it was found in Muslim only; reading taken: the report is entered and cited from Muslim no. 2814
+- 2026-12-24 · rewrite · S 4:42, 10:263, 11:459 — whether every report of «الشيطان» is of Iblīs; reading taken: al-Shayṭān kept as an alias (4:42), and reports naming only al-Shayṭān, an ʿifrīt or a companion keep their own wording
