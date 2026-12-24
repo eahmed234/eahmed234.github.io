@@ -2027,3 +2027,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I7.163.04 — «وأن كلام الواقدي يخالف ذلك» does not say what al-Wāqidī contradicts; reading taken: left out
 - 2026-12-23 · verify · I6.491.01 — «وبالأول جزم مسلم» may mean the heading name (Wahb b. ʿAbdillāh) or the first alternative (ʿAbdullāh b. Wahb); reading taken: Muslim's assertion is left out
 - 2026-12-23 · verify · S 4:121 — the line above S4.121.01, «وهب بن محصن هو ابن عبد الله», may identify Wahb b. Miḥṣan with Wahb b. ʿAbdillāh; reading taken: not used, the two left unjoined
+
+## Abū Rāfiʿ
+
+- 2026-12-23 · ledger · I7.113.09 — «أنه أسلم لما بشر العباس» does not name who «أسلم», and can be read as al-ʿAbbās receiving or being given the news; it sits against «وكان إسلامه قبل بدر»; reading taken: rendered "he accepted Islam when al-ʿAbbās was given the good news", not to be built on
+- 2026-12-23 · ledger · I7.114.06, I7.114.18 — the print has «والد عبد الله بن أبي رافع» where the same passage has «والد عبيد الله»; reading taken: kept as printed
+- 2026-12-23 · rewrite · I7.114.06–07 — which son was ʿAlī's secretary (ʿAbdullāh or ʿUbaydullāh as printed), and «فأعتقه» after al-ʿAbbās against the gift to the Prophet ﷺ; reading taken: "a son of his", "had belonged to al-ʿAbbās"
+- 2026-12-23 · rewrite · S6.239.03–09 — the Abū Rāfiʿ whom ʿAlī left over the fifth on the Yaman expedition is not identified on the page; reading taken: left out of the note
+- 2026-12-23 · rewrite · S11.361.07–14 — the Abū Rāfiʿ narrating ʿUmar's army against the Romans is not identified; reading taken: left out
+- 2026-12-23 · verify · S11.406.01 — the page does not say that this Rāfiʿ (Abū al-Bahī) is the second Abū Rāfiʿ of I 7:113–114; reading taken: reported side by side as "likewise reported", not identified
+- 2026-12-23 · verify · S11.98.12 — the sentence lacks the word for what the good news about al-ʿAbbās was; reading taken: not cited for the news of his Islam
+- 2026-12-23 · fix · I 7:113 — «والمحفوظ أنه أسلم لما بشر العباس» may be a slip for the freeing, against «وكان إسلامه قبل بدر»; reading taken: "the preserved account is instead of an acceptance of Islam when al-ʿAbbās was given the good news" of Khaybar, without saying whose
+- 2026-12-23 · fix · S 5:194 — «فأمر أبا رافع بالرحيل» may mean he was to set out or to have the departure announced, and he is then left behind; reading taken: "gave Abū Rāfiʿ the order for departure"

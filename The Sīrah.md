@@ -264,7 +264,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Walīd b. al-Walīd]] ﵁ — *Brother of Khālid b. al-Walīd, captive of Badr who embraced Islam and rescued fellow believers*
 - [[Shuraḥbīl b. Ḥasanah]] ﵁ — *Early Abyssinian emigrant, scribe of revelation, and supreme army commander in the conquest of the Levant*
 - [[Shuqrān]] ﵁ — *Ṣāliḥ b. ʿAdī; loyal freedman of the Prophet ﷺ, custodian of Badr spoils, and attendant who laid the shroud in the prophetic grave*
-- [[Abū Rāfiʿ]] ﵁ — *Aslam; freedman of the Prophet ﷺ who brought the joyful tidings of al-ʿAbbās's conversion*
+- [[Abū Rāfiʿ]] ﵁ — *Freedman of the Prophet ﷺ who had charge of his baggage*
 - [[Asmāʾ bint Abī Bakr]] ﵂ — *Dhāt al-Niṭāqayn (She of the Two Waistbelts), heroine of the Hijrah, and mother of ʿAbdullāh b. al-Zubayr*
 - [[Asmāʾ bint ʿUmays]] ﵂ — *The Lady of the Two Sea Migrations, wife of Jaʿfar, Abū Bakr, and ʿAlī*
 - [[Maʿn b. ʿAdī]] ﵁ — *Ally of the Anṣār, Badri veteran, companion of al-ʿAqabah, and martyr of al-Yamāmah*

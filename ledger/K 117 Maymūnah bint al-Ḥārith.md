@@ -2,7 +2,7 @@
 
 - pages read: K 117, 1989, 2592, 4258 (with 4259), 5067, 5391, each in full.
 - taḥqīq: none entered.
-- feeds: Maymūnah bint al-Ḥārith
+- feeds: Maymūnah bint al-Ḥārith, Abū Rāfiʿ
 - skipped: isnāds.
 - unsettled: none.
 
