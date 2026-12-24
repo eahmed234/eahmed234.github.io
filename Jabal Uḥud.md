@@ -10,40 +10,66 @@ tags:
   - mountain
   - martyrs
   - unverified
-location_coords: "Approx. 5 km north of al-Masjid al-Nabawī, Madīnah"
+location: "North of [[al-Madīnah al-Munawwarah|al-Madīnah]], less than a farsakh away"
 key_landmarks:
-  - "Jabal al-Rumāh (Mount ʿAynayn / Hill of the Archers)"
-  - "Maqbarat Shuhadāʾ Uḥud (Cemetery of the 70 Martyrs, including Ḥamzah)"
-  - "al-Shiʿb (Ravine where the Prophet took refuge)"
-  - "al-Mihrās (Natural water basin in the upper rock of the mountain)"
-prophetic_praise: "«هذا أحد جبل يحبنا ونحبه»"
-primary_event: "[[Ghazwat Uḥud]] (7 Shawwāl 3 AH)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 182–307; vol. 5, p. 469)"
+  - "The hill of ʿAynayn, opposite Uḥud"
+  - "The shiʿb (ravine) of Uḥud"
+  - "al-Mihrās"
+primary_event: "[[Ghazwat Uḥud]] (Shawwāl 3 AH)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (4:189–243)"
 ---
 
 # Jabal Uḥud (جبل أحد)
-*The Mountain of Love and Martyrdom*
+*The mountain that loves us and we love it*
 
-## 1. Prophetic Affinity & Sacred Status
-A massive reddish-granite mountain standing approximately five kilometers north of **[[al-Madīnah al-Munawwarah]]**. The Messenger of Allāh ﷺ held an intimate spiritual love for the mountain; upon returning from **[[Ghazwat Tabūk]]** and looking upon Uḥud, he proclaimed to his companions:
-> «هَذَا أُحُدٌ، جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ»
-> *"This is Uḥud, a mountain that loves us and we love it!"* (*Subul al-Hudā*, 5:469).
+Uḥud is a mountain to the north of [[al-Madīnah al-Munawwarah|al-Madīnah]], less than a *farsakh* from it, red in colour and without peaks.[^s4.242] The battle of [[Ghazwat Uḥud|Uḥud]] was fought there in Shawwāl of 3 AH according to the majority.[^s4.242] The Prophet ﷺ said of it: "This is a mountain that loves us and we love it."[^bukh4083]
 
-## 2. Topography & Battlefield Alignment at Ghazwat Uḥud
-Mount Uḥud formed the defensive anchor during **[[Ghazwat Uḥud]]** (7 Shawwāl 3 AH). In deploying the Muslim army against the three-thousand-strong army of Quraysh, the Prophet ﷺ positioned his troops with their backs securely to Mount Uḥud, facing toward Madīnah (*Subul al-Hudā*, 4:189).
+## Name
 
-To protect the vulnerable rear and western flank of the army, the Prophet ﷺ stationed fifty archers under **[[ʿAbdullāh b. Jubayr]]** ﵁ atop the adjacent outcrop of Mount ʿAynayn (**[[Jabal al-Rumāh]]**), strictly enjoining them:
-> «انْضَحُوا الْخَيْلَ عَنَّا، لَا يَأْتُونَا مِنْ وَرَائِنَا، إِنْ كَانَتْ لَنَا أَوْ عَلَيْنَا فَاثْبُتُوا مَكَانَكُمْ لَا نُؤْتَيَنَّ مِنْ قِبَلِكُمْ...»
-> *"Fend off the cavalry from us with your arrows, lest they come upon us from our rear. Whether the day is for us or against us, remain firm in your station that we are not attacked from your flank..."* (*Subul al-Hudā*, 4:190).
+The name is said by Yāqūt to have been coined for this mountain. Al-Suhaylī explains that it was called Uḥud because it stands alone, cut off from the other mountains there, or because of the support its people gave to *tawḥīd*, the oneness of Allāh.[^s4.243]
 
-When the majority of archers deserted their post in pursuit of camp spoils, the Makkan cavalry under **[[Khālid b. al-Walīd]]** wheeled around the ridge, martyred ʿAbdullāh b. Jubayr and his steadfast companions, and enveloped the Muslim rear (*Subul al-Hudā*, 4:195).
+## The battle of Uḥud
 
-## 3. The Ravine, The Rock, and The Sanctuary of Martyrs
-During the crisis of the reversal, the Prophet ﷺ was encircled, wounded, and led up into the rugged ravine (**al-Shiʿb**) of Mount Uḥud:
-- **The Ascent upon the Rock**: When the Prophet ﷺ sought to ascend an overlooking boulder in the ravine but was weighed down by his two coats of chainmail and fatigue, **[[Ṭalḥah b. ʿUbaydillāh]]** ﵁ knelt down and lifted him onto his back. The Prophet ﷺ declared: «أَوْجَبَ طَلْحَةُ» (*"Ṭalḥah has made Paradise obligatory for himself!"*) (*Subul al-Hudā*, 4:210).
-- **Al-Mihrās (المهراس)**: **[[ʿAlī b. Abī Ṭālib]]** ﵁ brought water from the natural mountain cistern of al-Mihrās in his shield to quench the Prophet's thirst and wash the blood from his face and beard (*Subul al-Hudā*, 4:210).
-- **Maqbarat al-Shuhadāʾ**: At the foot of the mountain lie the seventy noble martyrs of the battle, foremost among them the Master of Martyrs **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** ﵁ and the standard-bearer **[[Muṣʿab b. ʿUmayr]]** ﵁ (*Subul al-Hudā*, 4:216–225).
+The Prophet ﷺ halted at the ravine (*shiʿb*) of Uḥud, on the side of the valley toward the mountain. He placed his army with its back to Uḥud, faced al-Madīnah and had the hill of [[Jabal al-Rumāh|ʿAynayn]] on his right, while the Muslims drew up in ranks at the foot of the mountain.[^s4.189] ʿAynayn stands opposite Uḥud, with a valley between them.[^bukh4072]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 182–307 (*al-Bāb al-Thālith ʿAshar fī Ghazwat Uḥud*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 469 (*Dhikr qawlihi ﷺ lammā ashrafa ʿalā al-Madīnah*).
+He put [[ʿAbdullāh b. Jubayr]] ﵁ in command of fifty archers[^s4.190] and told them not to leave their place, whether they saw the Muslims overcome the enemy or the enemy overcome the Muslims. When the polytheists fled and their women were seen hurrying on the mountain, the archers cried "Booty!" and would not heed ʿAbdullāh's reminder of the order. They were then turned about, and seventy were killed.[^bukh4043]
+
+The Prophet's ﷺ face was wounded, one of his teeth was broken and the helmet was crushed on his head.[^bukh2911] At the mouth of the ravine [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ filled his shield with water from al-Mihrās.[^s4.209][^s4.210] The Prophet ﷺ found that it had a smell and did not drink it, but washed the blood from his face.[^s4.210] [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ also washed the wound, and stopped the bleeding with the ash of a burnt mat.[^bukh2911]
+
+Wearing two coats of mail, he tried to climb a rock on the mountain and could not, until [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁ sat beneath him and raised him onto it. While he was in the ravine, [[Khālid b. al-Walīd]], then with the polytheists, went up the mountain with a party of them.[^s4.210]
+
+## The dead of Uḥud
+
+The Prophet ﷺ put two of the slain together in one cloth and laid first in the grave the one who had learnt more of the Qurʾān. He said, "I am a witness over these on the Day of Resurrection," and ordered that they be buried in their blood, without washing or funeral prayer.[^bukh1343] Eight years later he prayed over the slain of Uḥud, like one taking leave of the living and the dead.[^bukh4042]
+
+## Merits
+
+The Prophet ﷺ said more than once that Uḥud loves us and we love it.[^s4.243] He said it on coming within sight of al-Madīnah on the return from [[Ghazwat Tabūk|Tabūk]]: "This is Ṭābah, and this is Uḥud, a mountain that loves us and we love it."[^bukh4422][^musl1392] [[Anas b. Mālik|Anas]] ﵁ reports the same words said when Uḥud came into his view.[^musl1365]
+
+The Prophet ﷺ once climbed Uḥud with [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵃, and it shook with them. He said, "Be still, Uḥud, for on you are a prophet, a *ṣiddīq* (man of truth) and two martyrs."[^bukh3675] In another report he struck it with his foot as he said this.[^bukh3686]
+
+According to a report with a weak chain, Uḥud is one of the pillars of Paradise. Other reports place it at one of the gates of Paradise, telling those who pass it to eat of its trees, even its thorn trees, or on one of the *turaʿ* of Paradise.[^s4.243]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+
+[^bukh1343]: *Ṣaḥīḥ al-Bukhārī*, no. 1343.
+[^bukh2911]: *Ṣaḥīḥ al-Bukhārī*, no. 2911.
+[^bukh3675]: *Ṣaḥīḥ al-Bukhārī*, no. 3675.
+[^bukh3686]: *Ṣaḥīḥ al-Bukhārī*, no. 3686.
+[^bukh4042]: *Ṣaḥīḥ al-Bukhārī*, no. 4042.
+[^bukh4043]: *Ṣaḥīḥ al-Bukhārī*, no. 4043.
+[^bukh4072]: *Ṣaḥīḥ al-Bukhārī*, no. 4072.
+[^bukh4083]: *Ṣaḥīḥ al-Bukhārī*, no. 4083.
+[^bukh4422]: *Ṣaḥīḥ al-Bukhārī*, no. 4422.
+[^musl1365]: *Ṣaḥīḥ Muslim*, no. 1365.
+[^musl1392]: *Ṣaḥīḥ Muslim*, no. 1392.
+[^s4.189]: *Subul al-Hudā*, 4:189.
+[^s4.190]: *Subul al-Hudā*, 4:190.
+[^s4.209]: *Subul al-Hudā*, 4:209.
+[^s4.210]: *Subul al-Hudā*, 4:210.
+[^s4.242]: *Subul al-Hudā*, 4:242, the description from Yāqūt and others.
+[^s4.243]: *Subul al-Hudā*, 4:243, the weak report from al-Ṭabarānī, the others from ʿUmar b. Shabbah and ʿAbd al-Razzāq.
