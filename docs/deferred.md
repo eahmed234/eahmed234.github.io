@@ -3120,3 +3120,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Anṣār
 - 2026-12-24 · verify · I1.131.01 — the page is the editors' introductory study, not Ibn Ḥajar's text (the other I1.131 entries are too); reading taken: kept, cited as "editors' introduction, taḥqīq"
 - 2026-12-24 · verify · S3.194/3:197/3:201 — *Subul* titles the meeting of the six the first pledge, that of the twelve the second and that of the seventy the third; reading taken: the note keeps the vault's names (first = twelve, second = seventy)
+
+## al-Aws
+- 2026-12-24 · rewrite · S3.200.81, S3.200.82 — Abū Qays b. al-Aslat held Aws Allāh back until after al-Khandaq, but al-Umawī has him accept Islam when the Prophet ﷺ came; reading taken: both reported
+- 2026-12-24 · rewrite · S3.199.81, S3.283.02 — the tribe is "al-Aws b. Ḥārithah" while Thaʿlabah is called "the father of al-Aws and al-Khazraj"; reading taken: both as printed, the link between Thaʿlabah and Ḥārithah not stated
