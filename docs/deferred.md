@@ -2052,3 +2052,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S11.98.12 — the sentence lacks the word for what the good news about al-ʿAbbās was; reading taken: not cited for the news of his Islam
 - 2026-12-23 · fix · I 7:113 — «والمحفوظ أنه أسلم لما بشر العباس» may be a slip for the freeing, against «وكان إسلامه قبل بدر»; reading taken: "the preserved account is instead of an acceptance of Islam when al-ʿAbbās was given the good news" of Khaybar, without saying whose
 - 2026-12-23 · fix · S 5:194 — «فأمر أبا رافع بالرحيل» may mean he was to set out or to have the departure announced, and he is then left behind; reading taken: "gave Abū Rāfiʿ the order for departure"
+
+## Ubayy b. Kaʿb
+
+- 2026-12-23 · ledger · I1.181.06 — «ويروى ذلك عن النبي» may refer to the title "master of the Muslims", to "Recite, Ubayy", or both; reading taken: "that is also narrated from the Prophet ﷺ", not specified
+- 2026-12-23 · ledger · I1.181.10 — the description («وكان ربعة أبيض اللحية…») may be al-Wāqidī's or Ibn Ḥajar's; reading taken: read as continuing al-Wāqidī's words
+- 2026-12-23 · ledger · I1.181.14–15 — where al-Wāqidī's words end, and whose verdict «وهو أثبت الأقاويل» is, is not marked; reading taken: "he said", and a note names no one for the verdict
