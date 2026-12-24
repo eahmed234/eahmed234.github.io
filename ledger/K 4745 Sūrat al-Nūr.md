@@ -2,7 +2,7 @@
 
 - pages read: K 4745, 4746, 4748, 4749, 4750, 4755, 4756, 4757, 4758, 4759; M 1493, 1495, 3029.
 - taḥqīq: none taken.
-- feeds: Sūrat al-Nūr
+- feeds: Sūrat al-Nūr, Banū al-Muṭṭalib
 - note: M1496.01 is in `K 2671 Hilāl b. Umayyah.md`; I6.56.03 in `I 6.055 Marthad b. Abī Marthad al-Ghanawī.md`.
 - skipped: isnāds; the narrative of the Slander beyond what ties a person to a verse; the rulings of *liʿān*; K 4749, M 3029 (entered in `K 1269 ʿAbdullāh b. Ubayy b. Salūl.md`).
 - unsettled: none.

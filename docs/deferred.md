@@ -3108,3 +3108,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S1.325.04 — the page has ʿAbd al-Muṭṭalib stay with a rabbi («حبر») and then be addressed by «رجل من أهل الزبور» without saying they are one man; reading taken: "a man of the people of the scripture examined him"
 - 2026-12-24 · verify · S4.29.05 — «فما شهدها زهري إلا رجلين» is unqualified, though Zuhrīs fought at Badr as Muslims; reading taken: "Of the Zuhrites who had set out with Quraysh, only two were present at Badr"
 - 2026-12-24 · verify · I3.265.08–I3.266.02 — Shuraḥbīl's alliance with Banū Zuhrah after Sufyān's death may belong to the «ويقال» report; *Subul* 11:385 calls Shuraḥbīl's father an ally of the clan; reading taken: "In one account" he became their ally
+## Banū al-Muṭṭalib
+- 2026-12-24 · rewrite · S4.114.61 — the Badr roll prints Misṭaḥ's ancestor as «عبد المطلب», where *al-Iṣābah* 6:74 and *Subul* 6:13 have «المطلب»; reading taken: al-Muṭṭalib
+- 2026-12-24 · verify · S4.106.61, I3.360.01 — no cited page calls al-Ṭufayl ʿUbaydah's brother or al-Ṣalt Qays's; only the matching nasab; reading taken: each named by nasab, "brother" not said
