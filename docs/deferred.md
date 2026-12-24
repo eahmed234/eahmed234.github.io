@@ -1653,6 +1653,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.34.08 — «منحهما الله» looks like a misprint; reading taken: left transliterated, not to be quoted
 - 2026-12-23 · ledger · S11.35.04 — whether «ولم تلد شيئا غيره» is from *al-ʿUyūn*, against the miscarriage reported above it; reading taken: entered within the *al-ʿUyūn* sentence, with a note
 - 2026-12-23 · ledger · S11.35.05 — «وقال ﷺ: ونزل في حفرته أبوه عثمان» reads as defective; reading taken: entered as printed, not to be quoted as a saying
+- 2026-12-23 · verify · S4.57.03 — whether «وقدم زيد حين سووا … بالبقيع» is still Usāmah speaking; reading taken: "in another" account, no speaker named; al-Baqīʿ given as her burial place
 - 2026-12-23 · verify · I7.357.06 — «والحديث المذكور من علامات النبوة» follows the report of advice but its reason is Abū Hurayrah's memory; reading taken: said of the spreading of the cloak
 - 2026-12-23 · fix · I 7:358 — al-Tirmidhī's «أنت كنت ألزمنا» is printed «عن عمر», while the like sentence below it is Ibn ʿUmar's; «عمر» may be a slip for «ابن عمر»; reading taken: only al-Baghawī's report from Ibn ʿUmar (I7.358.07), nothing attributed to ʿUmar
 - 2026-12-23 · fix · I 7:351 — ledger has no entry for Ibn Ḥajar's remark that the forty-four views are swollen by combining names («وجه تكثره … ولكن لا يوجد جميع ذلك منقولا»); reading taken: the note says so, citing 7:351
