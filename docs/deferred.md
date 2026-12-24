@@ -1908,3 +1908,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S6.32.18 / I5.273.15 — his Islam is told after al-Qaradah (year 3) and, in another report, on the day of al-Khandaq; reading taken: both reports given, not reconciled
 - 2026-12-23 · rewrite · I5.273.02 / I5.273.11 — land in al-Baḥrayn (giver not named in the clause) and land in al-Yamāmah; reading taken: both given, the Baḥrayn grant with no giver named
 - 2026-12-23 · verify · I5.273.12–13 — the speaker of «لضرس أحدهم» and of «فبلغنا ذلك، فما آمنا» is not named; reading taken: "he said" as printed, and the second quoted as the report's own words
+
+## Khunays b. Ḥudhāfah
+- 2026-12-23 · rewrite · S2.309 — the nasab is also printed «ابن عدي بن سعيد بن سهم» (as in the Sīrah), with al-Khushanī correcting Ibn Isḥāq's Saʿīd to Saʿd; reading taken: the *al-Iṣābah* nasab (with Saʿd), the variant not mentioned
