@@ -2591,3 +2591,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Nahdiyyah
 - 2026-12-24 · rewrite · I 8:438 (no. 12174) — whether Umm ʿAfīf al-Nahdiyyah, who reported the women's pledge, is this woman; no page identifies them; reading taken: not mentioned, alias removed
+
+## Abū Barzah al-Aslamī
+- 2026-12-24 · ledger · I6.341.02 — whose name «اسمه عبد الله» means in Ibn Ḥajar's remark; reading taken: "perhaps his name was ʿAbdullāh, and he was called ʿUbayd", referent not supplied
+- 2026-12-24 · ledger · I6.341.04 — «أسلم بن أنصى» looks like a misprint; reading taken: kept as "Anṣā", lineage not to be extended past Aslam
+- 2026-12-24 · ledger · I6.341.11 — «قتلت ابن حطل» against «هلال بن خطل» on the same page; reading taken: kept as printed, "Ibn Ḥaṭal"
+- 2026-12-24 · ledger · I6.341.13 — «وابنه ابنه منية بنت عبيد بن أبي برزة», apparently «ابنة ابنه»; reading taken: only her name as printed, no relation stated
+- 2026-12-24 · ledger · I6.341.14 — whose father «وأبوه» means; reading taken: "and his father", not identified
+- 2026-12-24 · ledger · I6.342.08 — which view «بالأول» al-Ḥākim Abū Aḥmad affirmed; reading taken: "the first", not identified
+- 2026-12-24 · ledger · I7.33.02 — «عن أصله», possibly «عن أهله»; reading taken: not used as a source for al-Wāqidī's report
+- 2026-12-24 · ledger · I7.33.03 — which name «بالتصغير» applies to; reading taken: "in the diminutive", no form supplied
