@@ -2179,3 +2179,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I2.24.02 — «والأشعر لقب» does not say whose by-name it is; reading taken: "Al-Ashʿar was a by-name", with the two views on its bearer from 3:244 n. 2
 - 2026-12-24 · verify · S3.244.02 — the story is a combined narration from several transmitters; reading taken: no wording given as Ḥubaysh's, he is one "from whom the story is narrated"
 - 2026-12-24 · fix · I 2:24, S 3:244 n. 2 — the spelling-out after «خنيس» (dotted letter, bāʾ, yāʾ, undotted letter) points to Khubays, and the editors' note on *Subul* has «حبيش» in that place of the lineage; reading taken: "Khunays", as *al-Iṣābah* prints it
+
+## Abū ʿĀmir al-Ashʿarī
+- 2026-12-24 · ledger · I7.210.06 — the print has «فقتل دريدا» with no named killer, against «فقتل دريد» at *Subul* 6:206; reading taken: "Durayd was killed", no killer named
