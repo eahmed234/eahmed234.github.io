@@ -3,8 +3,8 @@ title: ʿAbdullāh b. ʿAbd al-Muṭṭalib
 arabic: عبد الله بن عبد المطلب
 aliases:
   - ʿAbdullāh
-  - Abū al-Nabī
-  - Ibn al-Dhabīḥayn (jointly with Ismāʿīl ﵊)
+  - Abdullah b. Abd al-Muttalib
+  - al-Dhabīḥ
 type: person
 tags:
   - person
@@ -12,65 +12,93 @@ tags:
   - quraysh
   - pre_prophethood
   - unverified
-death: "~53 BH (Madīnah/Yathrib, on a trading journey), before the Prophet's ﷺ birth"
-parents: "[[ʿAbd al-Muṭṭalib]] and Fāṭimah bint ʿAmr b. ʿĀʾidh b. ʿImrān b. Makhzūm"
+epithet: al-Dhabīḥ
+father: "[[ʿAbd al-Muṭṭalib]]"
+mother: Fāṭimah bint ʿAmr b. ʿĀʾidh b. ʿImrān b. Makhzūm
 spouse: "[[Āminah bint Wahb]]"
-relation: "Father of the Prophet ﷺ; his only child"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 244–246; vol. 1, pp. 325–335)"
+children:
+  - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
+relation: Father
+death: Before the Prophet's ﷺ birth according to the well-known view; other reports place it after
+death_place: al-Madīnah
+burial: Dār al-Nābighah
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:244–250, 1:325–332)"
 ---
 
 # ʿAbdullāh b. ʿAbd al-Muṭṭalib (عبد الله بن عبد المطلب)
-*The Father of the Messenger of Allāh ﷺ — the Youngest and Most Beloved Son, Twice Redeemed*
+*Father of the Messenger of Allāh ﷺ, called al-Dhabīḥ*
 
-## 1. Identity
-The most beloved son of **[[ʿAbd al-Muṭṭalib]]**, of **[[Banū Hāshim]]**, and — al-Ṣāliḥī states —
-his **youngest** son (*Subul al-Hudā*, 1:245). His father arranged his marriage to
-**[[Āminah bint Wahb]]** of **[[Banū Zuhrah]]** — the subject of a dedicated chapter on why that
-particular match was sought (*Subul al-Hudā*, 1:325).
+ʿAbdullāh b. [[ʿAbd al-Muṭṭalib]] was the father of the [[Muḥammad b. ʻAbdullah|Prophet Muḥammad]] ﷺ. He was called al-Dhabīḥ, "the one to be sacrificed", because his father, bound by a vow, came close to slaughtering him and ransomed him with a hundred camels.[^s1.244][^s1.246] He married [[Āminah bint Wahb]] and, according to the well-known view, died before his son was born.[^s1.326][^s1.331]
 
-His mother was **Fāṭimah bint ʿAmr b. ʿĀʾidh b. ʿImrān b. Makhzūm**. Ibn Ḥazm and Ibn Saʿd are both
-cited stating that **ʿAbdullāh had no offspring at all besides the Messenger of Allāh ﷺ** — no son and
-no daughter beyond him — and that Āminah likewise bore no child but him (*Subul al-Hudā*, 1:246).
+## Name and family
 
-## 2. Ibn al-Dhabīḥayn — "Son of the Two Redeemed"
-When [[ʿAbd al-Muṭṭalib]] was commanded in a dream to re-dig **[[Zamzam]]** and had at that time only
-one son, **al-Ḥārith**, he vowed that if he were given ten sons who lived to manhood, he would sacrifice
-one of them at the Kaʿbah. When the ten had grown, he gathered them, told them of his vow, and asked
-each to write his name upon a divining arrow. Taken before **Hubal** inside the Kaʿbah, the arrows were
-cast — **ʿAbdullāh's name was drawn**, being (as al-Ṣāliḥī notes, on the authority of Ibn Isḥāq) *"the
-youngest of his father's sons and the most beloved to him."* ʿAbd al-Muṭṭalib took him by the hand and
-the blade to slaughter him at the idols Isāf and Nāʾilah; **[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]** ﵁
-pulled him from beneath his father's leg (*Subul al-Hudā*, 1:245).
+His mother was Fāṭimah bint ʿAmr b. ʿĀʾidh b. ʿImrān b. Makhzūm.[^s1.246] [[Abū Ṭālib]] was born of the same mother,[^s2.135] as were [[al-Zubayr b. ʿAbd al-Muṭṭalib|al-Zubayr]], ʿAbd al-Kaʿbah, ʿĀtikah, Barrah and al-Bayḍāʾ.[^s11.87] His kunyah is given as Abū Qutham; it is also said to have been Abū Muḥammad or Abū Aḥmad.[^s1.244]
 
-Quraysh intervened, refusing to let the sacrifice proceed, and — at the counsel of al-Mughīrah b.
-ʿAbdullāh b. ʿAmr b. Makhzūm, ʿAbdullāh's maternal kinsman — the matter was referred to a soothsayer at
-Khaybar with a jinn-familiar. She instructed them to cast lots between ʿAbdullāh and **ten camels**,
-raising the stake by ten each time the lot fell on ʿAbdullāh, until at **one hundred camels** the lot
-finally fell on the camels. ʿAbd al-Muṭṭalib insisted on casting three times more to be certain, and
-each time the lot fell on the camels; the hundred were slaughtered and left for anyone — man or beast
-— to eat freely (*Subul al-Hudā*, 1:245–246).
+## The vow and the ransom
 
-Al-Zuhrī notes: *"ʿAbd al-Muṭṭalib was the first to establish the blood-price of a life at one hundred
-camels, and it continued among Quraysh and the Arabs, and the Messenger of Allāh ﷺ confirmed it"*
-(*Subul al-Hudā*, 1:246).
+When [[ʿAbd al-Muṭṭalib]] was commanded in a dream to dig [[Zamzam]], he had no son but al-Ḥārith. He vowed that if ten sons were born to him and grew old enough to protect him, he would slaughter one of them at the Kaʿbah. The cause, it is related, was a taunt from ʿAdī b. Nawfal b. ʿAbd Manāf that he was a lone man without sons.[^s1.244]
 
-The book records that a Bedouin once addressed the Prophet ﷺ as *"Ibn al-Dhabīḥayn"* — "son of the two
-redeemed" — and the Prophet ﷺ smiled and did not object. Asked who the two redeemed were, Muʿāwiyah ﵁
-answered: **Ismāʿīl ﵊ and ʿAbdullāh** (*Subul al-Hudā*, 1:246) — joining the near-sacrifice of
-ʿAbdullāh to that of Ismāʿīl ﵊ himself.
+Thirty years after the digging of Zamzam his sons numbered ten. He told them of the vow,[^s1.244] had each write his name on an arrow, and took them before Hubal inside the Kaʿbah. ʿAbdullāh was the youngest of his father's sons and the dearest to him. The arrow came out against him, and ʿAbd al-Muṭṭalib took a blade and led him to the idols Isāf and Nāʾilah to slaughter him. [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|Al-ʿAbbās]] pulled ʿAbdullāh from under his father's foot; it is said that this left a gash on ʿAbdullāh's face that remained until he died.[^s1.245]
 
-## 3. Death
-He died young, on a trading journey, while [[Āminah bint Wahb]] was carrying the Prophet ﷺ — so his
-son was born already fatherless. Al-Ṣāliḥī devotes a chapter to it: *al-Bāb al-Thālith fī wafāt
-ʿAbdullāh b. ʿAbd al-Muṭṭalib* (*Subul al-Hudā*, 1:331).
+[[Quraysh]] and ʿAbd al-Muṭṭalib's sons stopped him. Al-Mughīrah b. ʿAbdullāh b. ʿAmr b. Makhzūm, of the clan of ʿAbdullāh's mother, swore that they would ransom him with their wealth if that could be done. On their advice ʿAbd al-Muṭṭalib consulted a woman soothsayer who had a familiar among the jinn, and whom they found at [[Khaybar]]. The blood-money among them was then ten camels. She told them to cast lots between ʿAbdullāh and ten camels, adding more camels each time the lot fell on him.[^s1.245] It went on falling on ʿAbdullāh until the camels numbered a hundred, when it fell on them. ʿAbd al-Muṭṭalib had the lots cast three more times, with the same result. The camels were slaughtered and left for any man or beast to take.[^s1.246]
 
-His death is the first of the three bereavements that framed the Prophet's ﷺ childhood — father
-before birth, mother at a young age (see [[Āminah bint Wahb]]), grandfather at eight (see
-[[ʿAbd al-Muṭṭalib]]) — the condition the Qurʾān addresses in *«أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ»*
-(93:6). Guardianship then passed to **[[Abū Ṭālib]]**.
+ʿAbd al-Muṭṭalib was thus the first to fix the blood-money of a life at a hundred camels; the practice took hold among Quraysh and the Arabs, and the Messenger of Allāh ﷺ confirmed it.[^s1.246] A Bedouin once addressed the Prophet ﷺ as "son of the two sacrificed ones", and he smiled and did not object. [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, who related this, explained that the two were Ismāʿīl ﵊ and ʿAbdullāh.[^s1.246]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 244–246 (the vow, the drawing of lots, the ransom of
-   one hundred camels, his mother, and *Ibn al-Dhabīḥayn*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 325 (his marriage to Āminah).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 331 (his death).
+## Marriage
+
+On a winter journey to Yemen, ʿAbd al-Muṭṭalib was advised by a Jewish scholar to marry into [[Banū Zuhrah]]. On returning to [[Makkah al-Mukarramah|Makkah]] he married Hālah bint Uhayb and married ʿAbdullāh to Āminah bint Wahb.[^s1.325] He took ʿAbdullāh to her father, Wahb b. ʿAbd Manāf b. Zuhrah, then the chief of Banū Zuhrah, and Āminah was at that time the best woman of Quraysh in lineage and standing.[^s1.326] It is related that the marriage was consummated there and then, and that she conceived the Messenger of Allāh ﷺ.[^s1.326] ʿAbdullāh never married anyone but Āminah, and she never married anyone but him.[^s1.331]
+
+ʿAbdullāh is described as the most handsome man ever seen. A woman of Quraysh is said to have remarked on a light between his eyes.[^s1.325] According to one account, a woman of [[Banū Asad]], a sister of Waraqah b. Nawfal, offered him as many camels as had been slaughtered for him if he would lie with her; he refused to leave his father's side. When he passed her after the marriage, she told him that the light had left him.[^s1.326] In another account the woman was Fāṭimah bint Murr al-Khathʿamiyyah, a soothsayer of Tabālah, who offered him a hundred camels.[^s1.327]
+
+Verses ascribed to ʿAbdullāh boast of the nobility of his father and forefathers.[^s1.247]
+
+## Death
+
+ʿAbdullāh went to Ghazzah in al-Shām with a trading caravan of Quraysh. On the way back he passed through [[al-Madīnah al-Munawwarah|al-Madīnah]] while ill, and stayed behind with his maternal uncles, Banū ʿAdī b. al-Najjār. He remained with them, sick, for a month. When his companions reached Makkah without him, ʿAbd al-Muṭṭalib sent his eldest son al-Ḥārith, who found that he had died and been buried in Dār al-Nābighah. His father and his family grieved deeply for him. Āminah was then carrying the Prophet ﷺ, and ʿAbdullāh was twenty-five years old.[^s1.331] Āminah mourned him in verse.[^s1.332]
+
+He left [[Umm Ayman]], five camels and a small flock of sheep, which the Messenger of Allāh ﷺ inherited.[^s1.332] Umm Ayman, an Abyssinian, had been ʿAbdullāh's servant girl, and she looked after the Prophet ﷺ after his birth.[^i8.360] The Prophet ﷺ was his only child, and Āminah too had no other.[^s1.246] When [[ʿAbd al-Muṭṭalib]] later entrusted the boy to Abū Ṭālib, it was because Abū Ṭālib and ʿAbdullāh had the same mother.[^s2.135]
+
+## Disputed points
+
+### His place among his brothers
+
+The statement that ʿAbdullāh was the youngest of his father's sons was questioned by [[al-Suhaylī]], since Ḥamzah was younger than he and al-ʿAbbās younger than Ḥamzah. Al-Suhaylī suggested that the report may mean the youngest of his mother's sons, or that ʿAbdullāh was the youngest at the time of the vow and the other two were born later.[^s1.247]
+
+### The time of his death
+
+[[Ibn Isḥāq]] states that ʿAbdullāh died while Āminah was pregnant. Al-Wāqidī, [[Ibn Saʿd]] and al-Balādhurī preferred this, [[al-Dhahabī]] graded it sound, [[Ibn Kathīr]] called it the well-known view, and Ibn al-Jawzī said that most writers on the *Sīrah* hold it.[^s1.331] Another report specifies that she was two months pregnant. It is also said that the Prophet ﷺ was in the cradle when his father died, at the age of two months, nine months or twenty-eight months.[^s1.331]
+
+### His age
+
+Al-Wāqidī held twenty-five years to be the best established figure.[^s1.331] Al-ʿAlāʾī and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] put it at eighteen.[^s1.331][^s1.250]
+
+### His state in the Hereafter
+
+Muslim narrates from Anas that a man asked, "Messenger of Allāh, where is my father?" He said, "In the Fire." As the man turned away, he called him back and said, "My father and your father are in the Fire."[^musl203]
+
+The author of *Masālik al-Ḥunafā fī Wālidayy al-Muṣṭafā* argued that the last sentence is not agreed upon by the narrators. Ḥammād b. Salamah transmitted it from Thābit, whereas Maʿmar, whom he judged more reliable, transmitted from Thābit instead: "When you pass the grave of a disbeliever, give him tidings of the Fire." He found similar wording reported from [[Saʿd b. Abī Waqqāṣ]] with a chain meeting the conditions of [[al-Bukhārī]] and [[Muslim]], and concluded that the wording in Muslim is a narrator's rendering of the sense as he understood it.[^s1.247][^s1.248] Even if it were agreed upon, he held, stronger evidence would require it to be interpreted. He also reasoned that since [[Abū Ṭālib]] is reported to have the lightest punishment of the people of the Fire, the Prophet's ﷺ parents, who did not live to see his mission, are not in it.[^s1.249]
+
+A group of scholars answered the reports that the parents were not saved by saying that they preceded the verses and ḥadīths indicating otherwise. One approach is that no prophetic call reached the parents,[^s1.249] and that one whom the call did not reach dies saved, subject to a condition set out in other ḥadīths. This is described as the undisputed position of the Shāfiʿī jurists and the Ashʿarī theologians.[^s1.250]
+
+## References
+
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+
+[^musl203]: *Ṣaḥīḥ Muslim*, no. 203.
+[^s1.244]: *Subul al-Hudā*, 1:244, from Ibn al-Athīr, Ibn Saʿd, al-Balādhurī, Ibn Isḥāq and others.
+[^s1.245]: *Subul al-Hudā*, 1:245, from Ibn Isḥāq and others.
+[^s1.246]: *Subul al-Hudā*, 1:246, from al-Zuhrī, al-Ḥākim, Ibn Ḥazm, Ibn Saʿd and others.
+[^s1.247]: *Subul al-Hudā*, 1:247.
+[^s1.248]: *Subul al-Hudā*, 1:248.
+[^s1.249]: *Subul al-Hudā*, 1:249.
+[^s1.250]: *Subul al-Hudā*, 1:250.
+[^s1.325]: *Subul al-Hudā*, 1:325, from Ibn Saʿd, al-Ḥākim, al-Bayhaqī and others.
+[^s1.326]: *Subul al-Hudā*, 1:326, from Ibn Isḥāq by way of al-Bayhaqī.
+[^s1.327]: *Subul al-Hudā*, 1:327, from Abū Nuʿaym, Ibn Saʿd and others.
+[^s1.331]: *Subul al-Hudā*, 1:331, from Ibn Isḥāq, Ibn Saʿd, al-Wāqidī and others.
+[^s1.332]: *Subul al-Hudā*, 1:332, from Ibn Isḥāq, Ibn Saʿd and al-Wāqidī.
+[^s2.135]: *Subul al-Hudā*, 2:135.
+[^s11.87]: *Subul al-Hudā*, 11:87.
+[^i8.360]: *al-Iṣābah*, no. 11902 (8:360), from al-Zuhrī.
