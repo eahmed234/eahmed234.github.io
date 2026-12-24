@@ -78,7 +78,7 @@ Nawfal b. Khuwaylid, who was called "the lion of [[Quraysh]]", seized Abū Bakr 
 
 ## Emigration and brotherhood
 
-On the [[al-Hijrah ilā al-Madīnah|emigration]], Ṭalḥah and [[Ṣuhayb b. Sinān]] lodged with [[Khubayb b. Isāf]] at al-Sunḥ; it is also said that Ṭalḥah lodged instead with [[Asʿad b. Zurārah]].[^s3.227] When the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]], there were those wearing white garments in which al-Zubayr or Ṭalḥah had clothed them.[^s3.269]
+On the [[al-Hijrah ilā al-Madīnah|emigration]], Ṭalḥah and [[Ṣuhayb b. Sinān]] lodged with [[Khubayb b. Isāf]] at al-Sunḥ; it is also said that Ṭalḥah lodged instead with [[Asʿad b. Zurārah]].[^s3.227] When the Prophet ﷺ and his Companions arrived at [[al-Madīnah al-Munawwarah|Madīnah]], they were wearing white garments in which al-Zubayr or Ṭalḥah had clothed them.[^s3.266][^s3.269]
 
 Before the hijrah, at Makkah, the Prophet ﷺ [[al-Muʾākhāh|made him a brother]] of al-Zubayr, and on coming to Madīnah, when he paired the [[al-Muhājirūn|Muhājirūn]] with the [[al-Anṣār|Anṣār]], he paired him with [[Abū Ayyūb al-Anṣārī]].[^i3.431] Other reports name a different partner (see below).
 
@@ -126,7 +126,7 @@ He was also named Ṭalḥat al-Ṭalaḥāt, though he is not the man so called
 
 The dying ʿUmar named him with ʿAlī, ʿUthmān, al-Zubayr, Saʿd and [[ʿAbd al-Raḥmān b. ʿAwf]] as the men with most right to the caliphate, those with whom the Prophet ﷺ had been pleased at his death. In the consultation that followed, Ṭalḥah gave his say to ʿUthmān.[^bukh3700]
 
-He held aloof from ʿUthmān when the affair against him arose, and some people accused him of bias against him.[^b10.476] Afterwards Ṭalḥah, al-Zubayr and ʿĀʾishah rose to seek the blood of ʿUthmān, which led to the battle of the Camel,[^i4.465] and they went to al-Baṣrah.[^bukh7100] On the day of the battle ʿAlī met him and admonished him, and he drew back and stood in one of the ranks, where a stray arrow struck his knee.[^b10.476]
+He held aloof from ʿUthmān when the affair against him arose, and some people accused him of bias against him.[^b10.476] Afterwards Ṭalḥah, al-Zubayr and ʿĀʾishah rose to seek the blood of ʿUthmān, which led to the battle of the Camel,[^i4.465] and they went to al-Baṣrah.[^bukh7100] On the day of the battle ʿAlī met him and admonished him, and he drew back and stood in one of the ranks, where an arrow struck his knee.[^b10.476]
 
 ## Death
 
@@ -136,7 +136,7 @@ He was buried at Qanṭarat al-Qurrah. Thirty years after his death, following a
 
 ## Disputed points
 
-**His partner in brotherhood.** A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] pairs him with Kaʿb b. Mālik,[^s3.363] for whom Abū al-Faraj gives [[Ubayy b. Kaʿb]].[^s3.365] Another report pairs him with Saʿd b. Abī Zayd b. ʿAmr b. Nufayl.[^s3.363] Some explained Ṭalḥah's rising to greet Kaʿb by a brotherhood between the two, but the authorities on the campaigns make al-Zubayr Ṭalḥah's brother among the Muhājirūn.[^s5.481]
+**His partner in brotherhood.** For the brotherhood made at Madīnah, a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] pairs him with Kaʿb b. Mālik,[^s3.363] for whom Abū al-Faraj gives [[Ubayy b. Kaʿb]].[^s3.365] Some explained Ṭalḥah's rising to greet Kaʿb by a brotherhood between the two, but the authorities on the campaigns make al-Zubayr Ṭalḥah's brother among the Muhājirūn.[^s5.481] For the earlier brotherhood among the Muhājirūn, before the hijrah, another report pairs him not with al-Zubayr but with Saʿd b. Abī Zayd b. ʿAmr b. Nufayl.[^s3.363]
 
 **When he was named.** Besides the account placing the name al-Fayyāḍ at Dhū Qarad,[^i3.430] a report from his descendants quotes Ṭalḥah as saying that the Prophet ﷺ named him Ṭalḥat al-Khayr on the day of Uḥud, al-Fayyāḍ on the day of al-ʿUsrah and al-Jūd on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^b10.477]
 
@@ -174,6 +174,7 @@ He was buried at Qanṭarat al-Qurrah. Thirty years after his death, following a
 [^s2.404]: *Subul al-Hudā*, 2:404.
 [^s3.6]: *Subul al-Hudā*, 3:6, from al-Ḥākim.
 [^s3.227]: *Subul al-Hudā*, 3:227.
+[^s3.266]: *Subul al-Hudā*, 3:266.
 [^s3.269]: *Subul al-Hudā*, 3:269.
 [^s3.363]: *Subul al-Hudā*, 3:363.
 [^s3.365]: *Subul al-Hudā*, 3:365.

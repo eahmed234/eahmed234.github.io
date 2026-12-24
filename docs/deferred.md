@@ -413,6 +413,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.311.05 — the reburial sentence («قد رأى … يشكو إليها الغلاوة») looks corrupt; reading taken: seen in a dream complaining, taken out fresh and reburied, dreamer and complaint not stated
 - 2026-12-24 · rewrite · S11.311.03 — whether Marwān's acknowledgement stands under the preceding «وقيل» is not marked; reading taken: "It is also reported that Marwān acknowledged having shot him"
 - 2026-12-24 · verify · S11.309.11 — the second mention in the report is printed «طلحة بن عبد الله»; reading taken: Ṭalḥah b. ʿUbaydillāh, the man it names at its start
+- 2026-12-24 · fix · S 3:266 — ledger has no entry for «فبصر برسول الله … وأصحابه مبيضين», which gives the referent of the gloss in S3.269.01; reading taken: the Prophet ﷺ and his Companions arrived in the white garments
+- 2026-12-24 · fix · S3.363.08 — «سعد بن أبي زيد [بن عمرو بن نفيل]» may be a misprint; reading taken: "Saʿd b. Abī Zayd", as printed
 
 ## al-Zubayr b. al-ʿAwwām
 
