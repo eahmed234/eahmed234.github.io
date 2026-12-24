@@ -2922,3 +2922,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Taym
 - 2026-12-24 · rewrite · S1.278.02, S1.420.02 — the clan is printed «تميم» (b. Murrah) on both pages, where other pages give the line through Taym b. Murrah; reading taken: both pages used for Banū Taym, with the printed form given in the footnotes
 - 2026-12-24 · fix · S 2:319 (S2.319.01) — the transmitter is printed «أبو الحسن سليمان بن خيثمة الأطرابلسي», perhaps with the two names inverted; reading taken: as printed, Abū al-Ḥasan Sulaymān b. Khaythamah al-Aṭrābulusī
+
+## Banū ʿAbd al-Dār
+- 2026-12-24 · verify · S4.194.52 / B11.602.62 — *Subul* has Ḥamzah kill ʿUthmān b. Abī Ṭalḥah at Uḥud; *al-Bidāyah* counts Shaybah's father among those ʿAlī killed; reading taken: Ḥamzah, with "another report counts ʿUthmān among those killed by ʿAlī"
