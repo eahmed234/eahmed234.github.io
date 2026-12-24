@@ -3219,3 +3219,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sawdah bint Zamʿah
 - 2026-12-24 · rewrite · S11.198.11–.12 — «ومنهم قتادة» counts Qatādah with the majority for ʿĀʾishah's contract first, while S 11:145 has Qatādah order Sawdah before ʿĀʾishah; reading taken: Qatādah cited only for the order at 11:145
 - 2026-12-24 · rewrite · K1420.02 — the pronouns after «فعلمنا بعد» name no one, and M 2452 names Zaynab; reading taken: the note says the wording "can be read" to mean Sawdah was first, and gives Muslim's report and editor
+- 2026-12-24 · verify · S11.31.01 — the print does not mark whether the washing of Zaynab's body is still within al-Ṭabarānī's *mursal* report or the author's own narrative; reading taken: the footnote attaches it to the *mursal* report
+- 2026-12-24 · verify · I3.113.02 — «أبو عبيدة» has no nasab and was linked to Abū ʿUbaydah b. al-Jarrāḥ; reading taken: name as printed, unlinked
