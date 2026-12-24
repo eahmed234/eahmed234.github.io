@@ -23,3 +23,14 @@ When they were at Biʾr Maʿūnah, they killed them and betrayed them; the Proph
 ### M677.21 · taḥqīq · plain
 > (بئر معونة) في أرض بني سليم، فيما بين مكة والمدينة
 (Editor:) Biʾr Maʿūnah is in the land of Banū Sulaym, between Makkah and Madīnah.
+
+## The collector of their alms — K 1500, 7197
+
+### K1500.01 · matn · plain
+> استعمل رسول الله صلى الله عليه وآله وسلم رجلا من الأسد على صدقات بني سليم، يدعى ابن اللتبية، فلما جاء حاسبه
+The Messenger of Allāh ﷺ appointed a man of al-Asd, called Ibn al-Lutbiyyah, over the alms of Banū Sulaym, and when he came he called him to account.
+
+### K7197.01 · matn · plain
+> قال: هذا الذي لكم، وهذه هدية أهديت لي، فقال رسول الله صلى الله عليه وآله وسلم: فهلا جلست في بيت أبيك وبيت أمك حتى تأتيك هديتك إن كنت صادقا. ثم قام رسول الله صلى الله عليه وآله وسلم فخطب الناس
+He (the collector) said, "This is what is yours, and this is a gift that was given to me." The Messenger of Allāh ﷺ said, "Why did you not sit in your father's house and your mother's house until your gift came to you, if you are truthful?" Then the Messenger of Allāh ﷺ stood and addressed the people.
+- note: this narration prints the name «ابن الأتبية».

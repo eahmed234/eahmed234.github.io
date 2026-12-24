@@ -67,7 +67,7 @@ Another man of the tribe, Qudad b. ʿAmmār, came to Madīnah, accepted Islam an
 
 In the year of the Conquest Sulaym went out to meet the Prophet ﷺ at Qudayd, seven hundred strong, or, it is also said, a thousand. Among them were al-ʿAbbās b. Mirdās, Anas b. ʿAbbās and Rāshid b. ʿAbd Rabbih. They accepted Islam and asked him to place them in his vanguard, to make their banner red and their watchword *muqaddam* ("in front"), and he did so.[^s6.346] Another account has al-ʿAbbās b. Mirdās meet him at al-Mushallal with seven hundred of his people.[^i3.513]
 
-[[Khālid b. al-Walīd]] ﵁, with Sulaym, was the first the Prophet ﷺ sent forward when the tribes passed in review before [[Abū Sufyān b. Ḥarb|Abū Sufyān]]. They numbered a thousand or, it is said, nine hundred, with two banners, carried by al-ʿAbbās b. Mirdās and Khufāf b. Nudbah, and a standard carried by al-Ḥajjāj b. ʿIlāṭ. When Abū Sufyān was told who they were, he said: "What have I to do with Banū Sulaym!"[^s5.219][^bukh4280]
+When the tribes passed before [[Abū Sufyān b. Ḥarb|Abū Sufyān]] battalion by battalion, Ghifār went by first, then Juhaynah and Saʿd b. Hudhaym, and then Sulaym.[^bukh4280] In another account [[Khālid b. al-Walīd]] ﵁, with Sulaym, was the first the Prophet ﷺ sent forward. They numbered a thousand or, it is said, nine hundred, with two banners, carried by al-ʿAbbās b. Mirdās and Khufāf b. Nudbah, and a standard carried by al-Ḥajjāj b. ʿIlāṭ. When Abū Sufyān was told who they were, he said: "What have I to do with Banū Sulaym!"[^s5.219]
 
 For the entry into Makkah, the Prophet ﷺ ordered Khālid to enter from Kadāʾ, in the upper part of the town.[^bukh4280] In another account Khālid was over the right wing, in which Sulaym were, and was ordered to enter from al-Līṭ, the lower part of the town.[^s5.227]
 
@@ -81,6 +81,10 @@ Later, when the captives taken at Ḥunayn were to be returned, al-ʿAbbās b. M
 
 Sulaym were also with the Prophet ﷺ at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^s6.346]
 
+## The collector of their alms
+
+The Prophet ﷺ appointed a man named Ibn al-Lutbiyyah to collect the alms of Banū Sulaym, and when the man came back the Prophet ﷺ called him to account.[^bukh1500] The man set part of what he had brought apart from the rest, saying that it was a gift given to him. The Prophet ﷺ asked why he had not stayed in the house of his father and mother until his gift came to him, if he was truthful, and then stood and addressed the people.[^bukh7197]
+
 ## References
 
 - *Ṣaḥīḥ al-Bukhārī*
@@ -88,6 +92,8 @@ Sulaym were also with the Prophet ﷺ at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[
 - *Subul al-Hudā war-Rashād*
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
 
+[^bukh1500]: *Ṣaḥīḥ al-Bukhārī*, no. 1500.
+[^bukh7197]: *Ṣaḥīḥ al-Bukhārī*, no. 7197.
 [^bukh3513]: *Ṣaḥīḥ al-Bukhārī*, no. 3513.
 [^bukh4090]: *Ṣaḥīḥ al-Bukhārī*, no. 4090.
 [^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280.
@@ -110,7 +116,7 @@ Sulaym were also with the Prophet ﷺ at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[
 [^s6.136]: *Subul al-Hudā*, 6:136.
 [^s6.196]: *Subul al-Hudā*, 6:196, from Ibn Isḥāq and Ibn Saʿd.
 [^s6.200]: *Subul al-Hudā*, 6:200, from Ibn Saʿd.
-[^s6.201]: *Subul al-Hudā*, 6:201; also in al-Bukhārī.
+[^s6.201]: *Subul al-Hudā*, 6:201; the declaration also in al-Bukhārī.
 [^s6.346]: *Subul al-Hudā*, 6:346.
 [^s6.347]: *Subul al-Hudā*, 6:347.
 [^s10.125]: *Subul al-Hudā*, 10:125, from Abū Yaʿlā.
