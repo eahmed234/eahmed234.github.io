@@ -2363,3 +2363,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S6.227.01 — «أسعد اللَّه المغيرة قد قتلتم الرّبّة» looks like a misprint (perhaps a curse on al-Mughīrah and "al-Rabbah has killed him"); reading taken: a shout, not quoted, and their saying that the idol would defend itself
 - 2026-12-24 · fix · I3.477.06 — «ليس لك معه أمر» can mean that Abū ʿUbaydah had no authority alongside ʿAmr, or that he had nothing to do with ʿAmr's command; reading taken: the words quoted literally
 - 2026-12-24 · fix · S 12:338 n. 5 — ledger has no entry for the editors' grading of the report through Mujālid on this page; reading taken: the footnote definition cites it as taḥqīq
+
+## Farwah b. ʿAmr al-Judhāmī
+- 2026-12-24 · ledger · I6.79.02 — the print has Farwah governor over «عمان من البلقاء», where I 5:295 and S 6:391 give Maʿān as his dwelling; reading taken: each as printed
+- 2026-12-24 · ledger · S11.419.01 — the giver of the mule Fiḍḍah is printed «عمرو بن عمرو الجذامي», where 11:421 has Farwah b. ʿAmr; reading taken: Farwah named only from 11:421
