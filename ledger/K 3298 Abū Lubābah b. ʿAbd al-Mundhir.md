@@ -2,7 +2,7 @@
 
 - pages read: K 3297–3299, 3311–3313, 4016–4017.
 - taḥqīq: none.
-- feeds: Abū Lubābah b. ʿAbd al-Mundhir
+- feeds: Abū Lubābah b. ʿAbd al-Mundhir, Zayd b. al-Khaṭṭāb
 - skipped: the chains; no. 3297 (the command to kill snakes, he is not in it).
 - unsettled: none.
 

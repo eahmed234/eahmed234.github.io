@@ -11,57 +11,82 @@ tags:
 aliases:
   - Zayd ibn al-Khattab
   - "زيد بن الخطاب"
-  - Abū ʿAbd al-Raḥmān
-primary_source: "*al-Iṣābah*, 2:499–500; *Subul al-Hudā*, 3:366; 4:101, 193–194, 218"
+kunya: "Abū Muḥammad"
+nisbah: "al-Qurashī al-ʿAdawī"
+father: "al-Khaṭṭāb b. Nufayl"
+mother: "Asmāʾ bint Wahb, of Banū Asad"
+siblings: "[[ʿUmar b. al-Khaṭṭāb]] (paternal half-brother)"
+children:
+  - "ʿAbd al-Raḥmān"
+  - "Asmāʾ"
+death: "12 AH (year 11 is also given)"
+death_place: "al-Yamāmah"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+primary_source: "*al-Iṣābah*, 2:499–500"
 ---
 
 # Zayd b. al-Khaṭṭāb (زيد بن الخطاب)
-*Al-Sābiq ilā al-Islām wal-Shahādah, Ṣāḥib Rāyat al-Muslimīn yawm al-Yamāmah ﵁*
+*Elder brother of ʿUmar and bearer of the banner at al-Yamāmah ﵁*
 
-## 1. Lineage, Clan Affiliation & Household
+Zayd b. al-Khaṭṭāb ﵁ was a Companion and the elder brother of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ through their father. He accepted Islam before ʿUmar, was present at [[Ghazwat Badr al-Kubrā|Badr]] and the battles after it, and was killed carrying the banner at [[Ḥurūb al-Riddah|al-Yamāmah]] in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^i2.500][^b9.495]
 
-**Zayd b. al-Khaṭṭāb** ﵁ was a noble elder member of the Banū ʿAdī clan of [[Quraysh]]:
-- **Ancestral Lineage**: Zayd b. al-Khaṭṭāb b. Nufayl b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbd Allāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb b. Luʾayy al-Qurashī al-ʿAdawī (*al-Iṣābah*, 2:499; 4:484).
-- **Maternal Descent**: His mother was Asmāʾ bint Wahb from Banū Asad (*al-Iṣābah*, 2:500).
-- **Kinship & Fraternal Precedence**: He was the elder brother of the second Caliph, **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ (*al-Iṣābah*, 2:500; *Subul al-Hudā*, 4:101).
-- **Marriages & Progeny**:
-  - He married Lubābah bint Abī Lubābah al-Anṣāriyyah (*al-Iṣābah*, 5:29–30).
-  - She bore him his son **ʿAbd al-Raḥmān b. Zayd b. al-Khaṭṭāb**, who was brought as an infant wrapped in cloth by his maternal grandfather [[Abū Lubābah]] ﵁ to the Prophet ﷺ; the Messenger of Allāh ﷺ performed *taḥnīk*, stroked his head, and prayed for divine blessing (*al-Iṣābah*, 5:30). He grew to be exceptionally tall, and ʿUmar b. al-Khaṭṭāb later married his own daughter Fāṭimah bint ʿUmar to him (*al-Iṣābah*, 5:30).
-  - He was also father to Asmāʾ bint Zayd b. al-Khaṭṭāb (*al-Iṣābah*, 4:59).
+## Lineage and family
 
-## 2. Early Conversion & Migration
+He was Zayd b. al-Khaṭṭāb b. Nufayl[^i2.499] b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbdullāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb b. Luʾayy b. Ghālib, of [[Quraysh]] and of ʿAdī,[^i4.484] and his kunyah was Abū Muḥammad.[^b9.495] His mother was Asmāʾ bint Wahb of [[Banū Asad]].[^i2.500]
 
-Zayd embraced Islam in Makkah before his brother ʿUmar (*aslama qablahu*, *al-Iṣābah*, 2:500). He endured the early trials and persecution of Quraysh, and subsequently performed the Hijrah to Madīnah among the early Muhājirūn.
+His son ʿAbd al-Raḥmān was born to Lubābah bint Abī Lubābah al-Anṣāriyyah.[^i5.29] Her father, [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁, brought the infant in a cloth to the Prophet ﷺ, saying that he had never seen a smaller newborn. The Prophet ﷺ performed his *taḥnīk*, stroked his head and prayed for blessing for him.[^i5.30] Zayd also had a daughter, Asmāʾ, who married [[ʿAbdullāh b. ʿUmar]] ﵁.[^b9.496] It is said that ʿĀtikah bint Zayd b. ʿAmr b. Nufayl ﵂ was married to Zayd and that he was killed while she was his wife; ʿUmar later married her.[^b9.536][^b9.537]
 
-Upon arrival in Madīnah, the Messenger of Allāh ﷺ established a bond of formal brotherhood (*muʾākhāh*) between Zayd b. al-Khaṭṭāb and **[[Maʿn b. ʿAdī]]** ﵁ (*Subul al-Hudā*, 3:366). Remarkably, both sworn brothers would later attain martyrdom on the same battlefield at al-Yamāmah (*Subul al-Hudā*, 3:366; *al-Iṣābah*, 2:500).
+## Islam and the campaigns
 
-## 3. Military Campaigns under the Prophet ﷺ
+Zayd accepted Islam early, before ʿUmar.[^i2.500][^b9.495] The Prophet ﷺ made him and [[Maʿn b. ʿAdī]] al-Anṣārī ﵁ brothers.[^s3.366][^b9.495]
 
-Zayd participated alongside the Prophet ﷺ in the foundational military expeditions:
-- **Battle of Badr**: He fought valiantly as an early warrior of Badr (*ahl Badr*) and is recorded in the classical registers of the Badriyyūn (*Subul al-Hudā*, 4:101; *al-Iṣābah*, 2:498, 500).
-- **Battle of Uḥud**: During the fierce combat at Uḥud, his brother ʿUmar observed him in the midst of battle without body armor and affectionately offered him his own coat of mail:
-  > «وقال عمر بن الخطاب يوم أحد لأخيه زيد بن الخطاب: يا أخي، خذ درعي هذه، فقال له: إني أريد من الشهادة مثل ما تريد، فتركاها جميعا»
-  > *"ʿUmar b. al-Khaṭṭāb said on the day of Uḥud to his brother Zayd b. al-Khaṭṭāb: 'O my brother, take this coat of mail of mine!' Zayd answered: 'Indeed I desire martyrdom just as you desire it!' So both of them left it altogether."* (*Subul al-Hudā*, 4:193–194).
-- **Subsequent Expeditions**: He witnessed all the major campaigns and battles alongside the Messenger of Allāh ﷺ (*shahida badran wal-mashāhid*, *al-Iṣābah*, 2:500).
+He was present at Badr[^s4.101] and the other battles.[^i2.500] On the day of [[Ghazwat Uḥud|Uḥud]] ʿUmar said to him: "Brother, take this coat of mail of mine." Zayd answered that he wanted martyrdom as ʿUmar wanted it, and both of them left the armour.[^s4.193][^s4.194]
 
-## 4. Standard-Bearer of the Muslims at al-Yamāmah & Martyrdom
+## Al-Yamāmah
 
-During the Ridda Wars (**[[Battle of al-Yamāmah]]**) in the caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁, Zayd was entrusted with the supreme standard of the Muslim army (*al-Iṣābah*, 2:500).
+The banner of the Muslims was with Zayd at al-Yamāmah in 12 AH.[^i2.500] In another account it was the banner of the [[al-Muhājirūn|Muhājirūn]]: he kept advancing with it until he was killed and it fell, and [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁ took it up.[^b9.495]
 
-He rallied the believers with unyielding resolve against the apostate legions of the false prophet Musaylimah al-Kadhdhāb, advancing under the banner and striking deep into the enemy lines (*Subul al-Hudā*, 4:218). He was struck down and attained martyrdom while upholding the standard (*al-Iṣābah*, 2:500). The one who felled him was Abū Maryam al-Ḥanafī (Iyās b. Ṣabīḥ), who later renounced apostasy, accepted Islam sincerely, and was appointed a judge over al-Baṣrah during the caliphate of ʿUmar (*al-Iṣābah*, 1:362–363, entry 502; 7:327, entry 10603).
+Before his death Zayd killed al-Rajjāl b. ʿUnfuwah, a man who had accepted Islam and read [[Sūrat al-Baqarah]], then apostatised and testified that Musaylimah was a messenger.[^b9.495][^b9.507] [[Waḥshī b. Ḥarb|Waḥshī]] related that as he made for Musaylimah, a man of the [[al-Anṣār|Anṣār]] made for him from the other side.[^s4.217] It is said that this man, who struck Musaylimah with his sword, was Zayd, though the better-known identification is ʿAbdullāh b. Zayd b. ʿĀṣim.[^s4.218] Zayd's companion in brotherhood, Maʿn b. ʿAdī, was also killed at al-Yamāmah.[^b9.495]
 
-## 5. ʿUmar's Grief & Prophetic Transmission
+## ʿUmar's grief
 
-The martyrdom of Zayd weighed heavily upon his brother ʿUmar b. al-Khaṭṭāb ﵁, who wept profoundly for him (*al-Iṣābah*, 2:500). ʿUmar gave voice to his enduring sorrow and reverence in his famous declaration:
-> «سبقني إلى الحسنيين: أسلم قبلي، واستشهد قبلي»
-> *"He preceded me to the two good things: he accepted Islam before me, and was martyred before me."* (*al-Iṣābah*, 2:500).
+ʿUmar grieved deeply for him and said: «سبقني إلى الحسنيين: أسلم قبلي، واستشهد قبلي» ("He preceded me to the two good things: he accepted Islam before me and was martyred before me").[^i2.500] When Mutammim b. Nuwayrah was mourning his brother Mālik in verse, ʿUmar told him that if he were good at poetry he would have spoken as Mutammim had. Mutammim replied that had his brother gone the way ʿUmar's brother went, he would not have grieved for him, and ʿUmar said that no one had consoled him so well. He used to say that the east wind never blew without reminding him of Zayd.[^b9.495][^b9.496]
 
-Whenever a gentle breeze blew from the direction of Najd and al-Yamāmah, ʿUmar would remark that he perceived the sweet fragrance of Zayd.
+## Narration
 
-### Hadith Transmission
-In the sound traditions (*al-Ṣaḥīḥ*), Zayd has one recorded narration regarding the prohibition of killing harmless domestic snakes found within dwellings (*nahy ʿan qatl ḥayyāt al-buyūt*), transmitted by his nephew ʿAbd Allāh b. ʿUmar ﵄ (*al-Iṣābah*, 2:500).
+One ḥadīth of his is in the *Ṣaḥīḥ*, on the forbidding of killing snakes that live in houses, narrated from him by Ibn ʿUmar together with Abū Lubābah.[^i2.500] In [[al-Bukhārī]] the man who stopped Ibn ʿUmar from killing such a snake is named in some narrations as "Abū Lubābah or Zayd b. al-Khaṭṭāb" and in others as "Abū Lubābah and Zayd b. al-Khaṭṭāb".[^bukh3299]
+
+## Disputed points
+
+- **Who killed him.** A man called Abū Maryam al-Ḥanafī killed Zayd; he later accepted Islam and told ʿUmar that Allāh had honoured Zayd by his hand and had not humiliated him by Zayd's. It is also said that the killer was Salamah b. Ṣubayḥ, a cousin of Abū Maryam. Abū ʿUmar preferred this view because ʿUmar appointed Abū Maryam a judge, but [[Ibn Kathīr]] holds that the appointment does not disprove the first account.[^b9.495] Al-ʿAskarī asserted that Iyās b. Ṣubayḥ Abū Maryam, who had been a follower of Musaylimah and became judge of al-Baṣrah, was not the Abū Maryam who killed Zayd.[^i1.362][^i1.363]
+- **The year.** The banner is dated to 12 AH.[^i2.500] Ibn Kathīr lists those killed at al-Yamāmah among the dead of 11 AH, while noting that the battle and what followed it have been placed in 12 AH.[^b9.537]
+- **The snake ḥadīth.** Ṣāliḥ Jazarah judged it more likely that the report is from Abū Lubābah alone.[^i2.500]
 
 ## References
 
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993.
-2. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995.
+- Muḥammad b. Ismāʿīl al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*.
+- Muḥammad b. Yūsuf al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*.
+
+[^bukh3299]: *Ṣaḥīḥ al-Bukhārī*, no. 3299.
+[^s3.366]: *Subul al-Hudā*, 3:366.
+[^s4.101]: *Subul al-Hudā*, 4:101.
+[^s4.193]: *Subul al-Hudā*, 4:193, from Abū Nuʿaym.
+[^s4.194]: *Subul al-Hudā*, 4:194, from Abū Nuʿaym.
+[^s4.217]: *Subul al-Hudā*, 4:217.
+[^s4.218]: *Subul al-Hudā*, 4:218.
+[^i1.362]: *al-Iṣābah*, no. 502 (1:362), from Ibn Saʿd.
+[^i1.363]: *al-Iṣābah*, no. 502 (1:363).
+[^i2.499]: *al-Iṣābah*, no. 2904 (2:499).
+[^i2.500]: *al-Iṣābah*, no. 2904 (2:500).
+[^i4.484]: *al-Iṣābah*, no. 5752 (4:484), in the entry of ʿUmar.
+[^i5.29]: *al-Iṣābah*, no. 6227 (5:29).
+[^i5.30]: *al-Iṣābah*, no. 6227 (5:30), from al-Zubayr.
+[^b9.495]: *al-Bidāyah wa-l-Nihāyah*, 9:495.
+[^b9.496]: *al-Bidāyah wa-l-Nihāyah*, 9:496.
+[^b9.507]: *al-Bidāyah wa-l-Nihāyah*, 9:507.
+[^b9.536]: *al-Bidāyah wa-l-Nihāyah*, 9:536.
+[^b9.537]: *al-Bidāyah wa-l-Nihāyah*, 9:537.
