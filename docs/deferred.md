@@ -13,6 +13,11 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
 ```
 
+## Maʿbad b. Abī Maʿbad al-Khuzāʿī
+- 2026-12-24 · rewrite · S4.310.18 — the print has «عمرو بن الجوزي» for the author of *al-Talqīḥ*; reading taken: the note writes "Ibn al-Jawzī" and gives no first name.
+- 2026-12-24 · rewrite · I6.135.01, I6.136.15 — Ibn Ḥajar counts Abū ʿUmar's Maʿbad al-Khuzāʿī one with Maʿbad b. Abī Maʿbad, yet other than the son of Umm Maʿbad who has entry 8124 under that name; reading taken: both statements are given, and the note's subject is the man of Ḥamrāʾ al-Asad.
+- 2026-12-24 · rewrite · I6.133.06 — which of the two men stayed with al-Muthannā b. Ḥārithah is not settled; reading taken: the note says "a Maʿbad b. Abī Maʿbad".
+
 ## Ḥanẓalah b. Abī ʿĀmir
 - 2026-12-24 · verify · I8.67.01, I8.71.04 — Abū ʿUmar reports Ḥanẓalah's marriage of Jamīlah bint Ubayy, while Ibn Ḥajar says no one has said the elder Jamīlah married him; reading taken: both reported, neither preferred beyond Ibn Ḥajar's words attributed to him.
 

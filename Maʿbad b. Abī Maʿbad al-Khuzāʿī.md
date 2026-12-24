@@ -3,36 +3,53 @@ title: Maʿbad b. Abī Maʿbad al-Khuzāʿī
 arabic: معبد بن أبي معبد الخزاعي
 aliases:
   - Mabad b. Abi Mabad
+  - Maʿbad al-Khuzāʿī
 type: person
 tags:
   - person
   - khuzaah
   - tihamah
-  - 3-ah
   - unverified
 tribe: "[[Banū Khuzāʿah]]"
-role: "Confederate scout whose psychological warfare turned back Quraysh at al-Rawḥāʾ"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 310–311); *al-Iṣābah* (vol. 6, pp. 135–136, entry 8132)"
+role: "Turned Abū Sufyān back from returning to Madīnah after Uḥud"
+primary_source: "[[Subul al-Hudā war-Rashād]] (4:310–311); *al-Iṣābah* (6:133–136, no. 8132)"
 ---
 
 # Maʿbad b. Abī Maʿbad al-Khuzāʿī (معبد بن أبي معبد الخزاعي)
-*The Chieftain of Khuzāʿah — Whose Stratagem at al-Rawḥāʾ Deterred the Makkan Counter-Attack*
+*The man of Khuzāʿah who turned Abū Sufyān back after Uḥud*
 
-## 1. Tribal Loyalty & Heritage
-A respected elder of **[[Banū Khuzāʿah]]** in Tihāmah. In the classical historical tradition synthesized by al-Ṣāliḥī, the tribe of Khuzāʿah — both their Muslims and their polytheists — served as a repository of sincere counsel and confidentiality (*ʿaybat nuṣḥ*) for the Messenger of Allāh ﷺ in the lowlands of Tihāmah, never concealing intelligence from him (*Subul al-Hudā*, 4:310; *al-Iṣābah*, 6:135).
+Maʿbad b. Abī Maʿbad al-Khuzāʿī ﵁, also called Maʿbad al-Khuzāʿī, is known for turning [[Abū Sufyān b. Ḥarb]] back from returning to [[al-Madīnah al-Munawwarah|Madīnah]] after [[Ghazwat Uḥud|Uḥud]].[^s4.311][^i6.135] He was still a polytheist at the time.[^s4.310] Ibn al-Jawzī, in *al-Talqīḥ*, affirmed that he became a Muslim.[^s4.310]
 
-## 2. Psychological Deterrence at al-Rawḥāʾ
-Following **[[Ghazwat Uḥud]]**, Maʿbad met the Prophet ﷺ at **[[Ḥamrāʾ al-Asad]]** and offered heartfelt condolences for the martyrs (*Subul al-Hudā*, 4:310–311; *al-Iṣābah*, 6:136).
+## At Ḥamrāʾ al-Asad
+After Uḥud the Prophet ﷺ went out in pursuit of the enemy and camped at [[Ḥamrāʾ al-Asad]], where Maʿbad met him.[^s4.310][^i6.136] [[Banū Khuzāʿah|Khuzāʿah]], Muslims and polytheists alike, were the Prophet's ﷺ trusted confidants in Tihāmah and hid from him nothing that happened there.[^s4.310] Maʿbad told him that what had befallen him and his Companions was hard on his people, and that they wished Allāh had raised his standing and that the calamity had struck someone else.[^s4.310][^s4.311]
 
-Proceeding southward, Maʿbad arrived at **al-Rawḥāʾ**, where the Makkan army under **[[Abū Sufyān b. Ḥarb]]** had halted to organize a return march to Madīnah, saying: *«We killed the best of his companions, their commanders and notables; shall we return before exterminating the remainder?! Let us wheel back upon them!»* (*Subul al-Hudā*, 4:311; *al-Iṣābah*, 6:136).
+## The meeting with Abū Sufyān
+Maʿbad then went on to [[al-Rawḥāʾ]], where Abū Sufyān and those with him had resolved to go back against the Prophet ﷺ. They said that they had struck the best of his Companions, their leaders and nobles, and should not go home before wiping out those who remained.[^s4.311] When Abū Sufyān saw Maʿbad he asked him for news. Maʿbad answered that Muḥammad had set out after them with a host the like of which he had never seen, burning with rage against them; those of the [[al-Aws|Aws]] and [[al-Khazraj|Khazraj]] who had stayed behind the day before had joined him and pledged not to return until they had overtaken them and taken their revenge.[^s4.311] Abū Sufyān cried, "Woe to you! What are you saying?" Maʿbad replied, "By Allāh, I do not think you will set out before you see the forelocks of the horses."[^s4.311]
 
-When Abū Sufyān asked him for news, Maʿbad deployed a brilliant psychological deception:
-> *"I have left Muḥammad and his companions marching in pursuit of you with a host the like of which I have never seen! They are burning with rage against you, joined by every warrior of the Aws and Khazraj who remained behind yesterday, having sworn never to return until they overtake you and avenge their fallen!"* (*Subul al-Hudā*, 4:311; *al-Iṣābah*, 6:136).
+Abū Sufyān said that they had resolved to attack again and wipe out the rest, and Maʿbad told him that he forbade him to do so. He added that what he had seen had moved him to compose verses, and recited them.[^s4.311] They open by saying that his mount was all but brought down by the din as the ground flowed with short-haired horses.[^i6.136]
 
-When Abū Sufyān gasped in horror, Maʿbad added: *«By Allāh, I do not believe you will even pack your baggage before you see the forelocks of their cavalry!»* (*Subul al-Hudā*, 4:311). He then recited his poem describing the rumbling host of the believers (*Subul al-Hudā*, 4:311; *al-Iṣābah*, 6:136).
+His report, together with the counsel of [[Ṣafwān b. Umayyah]] against going back, turned Abū Sufyān and his men from their plan, and they left quickly, fearing pursuit.[^s4.311]
 
-Combined with the counsel of Ṣafwān b. Umayyah, Maʿbad's testimony shattered Makkan morale, causing Abū Sufyān and his army to abandon their proposed counter-assault and hasten back toward Makkah (*Subul al-Hudā*, 4:311; *al-Iṣābah*, 6:136).
+## After Badr al-Mawʿid
+When the market season at [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] was over, where Abū Sufyān had failed to keep his appointment with the Muslims, Maʿbad hurried to [[Makkah al-Mukarramah|Makkah]]. He reported that the Muslims were many, that they made up the people of that season and numbered two thousand, and he passed on what the Prophet ﷺ had said to Makhshī b. ʿAmr al-Ḍamrī. Ṣafwān then reproached Abū Sufyān for having made the appointment.[^s4.338]
 
-## 3. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 310–311 (*al-Bāb al-Rābiʿ ʿAshar fī Ghazwat Ḥamrāʾ al-Asad*).
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 6, pp. 135–136 (entry 8132).
+## Identity
+Abū ʿUmar gave Maʿbad al-Khuzāʿī, who turned Abū Sufyān back, an entry apart from Maʿbad b. Abī Maʿbad. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the two are one, since the story is one.[^i6.135]
+
+Some have said that he was the son of [[Umm Maʿbad]], whose tent the Prophet ﷺ passed during the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i6.136] That Maʿbad was then a young boy; the Prophet ﷺ sent him to call a ewe, milked it and gave him to drink.[^i6.133] Ibn Ḥajar considers them two different men: the son of Umm Maʿbad was too young to have become, by the time of Uḥud, about three years or more later, the chief of his people to whom such a deed could be ascribed, and the story of Umm Maʿbad suggests that her husband was not of that standing.[^i6.134][^i6.136]
+
+In Ibn Ḥajar's view the man who met Abū Sufyān is also the author of the verses rhyming in *dāl* that are quoted under the name Maʿbad b. Abī Maʿbad.[^i6.136] These are *rajaz* lines about his she-camel, which Abū ʿUbayd al-Bakrī cites in connection with Ḍajnān in the campaign of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]].[^i6.133]
+
+It is also reported that when [[Khālid b. al-Walīd]] left for al-Shām and divided the army with al-Muthannā b. Ḥārithah, a Maʿbad b. Abī Maʿbad was among the Companions who stayed with al-Muthannā.[^i6.133]
+
+## References
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
+
+[^s4.310]: *Subul al-Hudā*, 4:310.
+[^s4.311]: *Subul al-Hudā*, 4:311.
+[^s4.338]: *Subul al-Hudā*, 4:338.
+[^i6.133]: *al-Iṣābah*, no. 8124 (6:133), from Ibn Mandah, Sayf, al-Ṭabarī and Abū ʿUbayd al-Bakrī.
+[^i6.134]: *al-Iṣābah*, no. 8124 (6:134).
+[^i6.135]: *al-Iṣābah*, nos. 8131 and 8132 (6:135).
+[^i6.136]: *al-Iṣābah*, no. 8132 (6:136), with the story from Ibn Isḥāq.
