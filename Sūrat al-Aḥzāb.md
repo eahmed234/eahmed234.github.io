@@ -64,6 +64,8 @@ Zayd came to the Prophet ﷺ with a complaint, and he told him, "Fear Allāh and
 
 As to what was concealed, ʿAlī b. Ḥusayn explained that Allāh had informed His Prophet ﷺ that Zaynab would be one of his wives, and that he concealed this when Zayd complained of her. Al-Qāḍī judged this explanation of the exegetes the soundest.[^s12.10] Al-Zuhrī is reported to have said the like: Jibrīl ﵊ had told the Prophet ﷺ that Allāh was marrying him to her.[^s12.11]
 
+Allāh brought about Zayd's divorce of her and the Prophet's ﷺ marriage to her to remove the prohibition that adoption carried and to abolish its practice, in keeping with His words "Muḥammad is not the father of any of your men" (33:40) and "so that there be no blame on the believers concerning the wives of their adopted sons" (33:37).[^s12.11]
+
 When her waiting period ended, the Prophet ﷺ sent Zayd to propose to her on his behalf. She said that she would do nothing until she had sought her Lord's direction, and went to her place of prayer. The Qurʾān came down, and the Messenger of Allāh ﷺ came in to her without asking leave.[^musl1428] She used to boast to his other wives that their families had married them to him, but Allāh had married her from above seven heavens.[^bukh7420] The marriage took place in the year 4, or, it is said, in the year 5.[^s12.62]
 
 ## Wives who offered themselves
@@ -126,6 +128,6 @@ He also said that Mūsā ﵊ was a modest man, and that this is the sense of "Yo
 [^s5.3]: *Subul al-Hudā*, 5:3.
 [^s11.12]: *Subul al-Hudā*, 11:12, from Muslim, al-Tirmidhī, Aḥmad and others.
 [^s12.10]: *Subul al-Hudā*, 12:10.
-[^s12.11]: *Subul al-Hudā*, 12:11, from ʿAmr b. Fāʾid.
+[^s12.11]: *Subul al-Hudā*, 12:11; al-Zuhrī's report is from ʿAmr b. Fāʾid.
 [^s12.62]: *Subul al-Hudā*, 12:62–63.
 [^i6.160]: *al-Iṣābah*, no. 8201 (6:160).
