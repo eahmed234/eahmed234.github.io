@@ -39,7 +39,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:31
 
 ## Lineage and family
 
-He was ʿAbdullāh b. Jaḥsh b. Riʾāb b. Yaʿmar b. Ḍabīrah b. Murrah b. Kabīr b. Ghanm b. Dūdān b. Asad b. Khuzaymah,[^s2.310] an ally of Banū ʿAbd Shams.[^i4.31] His mother was a sister of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁.[^s11.92] His brother was Abū Aḥmad, whose name was ʿAbd,[^s2.310] and [[Zaynab bint Jaḥsh]] ﵂ was his sister; she narrated from her brother's son, Muḥammad b. ʿAbdillāh b. Jaḥsh.[^i8.154]
+He was ʿAbdullāh b. Jaḥsh b. Riʾāb b. Yaʿmar b. Ḍabīrah b. Murrah b. Kabīr b. Ghanm b. Dūdān b. Asad b. Khuzaymah,[^s2.310] an ally of Banū ʿAbd Shams.[^i4.31] His mother was a sister of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁.[^s11.92] His brother was Abū Aḥmad, whose name was ʿAbd,[^s2.310] and [[Zaynab bint Jaḥsh]] ﵂ was his sister; her brother's son, Muḥammad b. ʿAbdillāh b. Jaḥsh, narrated from her.[^i8.154]
 
 ## Early Islam and emigration
 
