@@ -36,13 +36,13 @@ He put [[ʿAbdullāh b. Jubayr]] ﵁ in command of fifty archers[^s4.190] and to
 
 The Prophet's ﷺ face was wounded, one of his teeth was broken and the helmet was crushed on his head.[^bukh2911] At the mouth of the ravine [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ filled his shield with water from al-Mihrās.[^s4.209][^s4.210] The Prophet ﷺ found that it had a smell and did not drink it, but washed the blood from his face.[^s4.210] [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ was washing the blood while ʿAlī held, and when she saw that it only flowed more, she stopped it with the ash of a burnt mat.[^bukh2911]
 
-Wearing two coats of mail, he tried to climb a rock on the mountain and could not, until [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁ sat beneath him and raised him onto it. While he was in the ravine, [[Khālid b. al-Walīd]], then with the polytheists, went up the mountain with a party of them.[^s4.210]
+Wearing two coats of mail, the Prophet ﷺ tried to climb a rock on the mountain and could not, until [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁ sat beneath him and raised him onto it. While he was in the ravine, [[Khālid b. al-Walīd]], then with the polytheists, went up the mountain with a party of them.[^s4.210]
 
 ## The dead of Uḥud
 
 [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ was among those killed there: [[Waḥshī b. Ḥarb|Waḥshī]] lay in wait for him under a rock and threw his javelin into him.[^bukh4072]
 
-The Prophet ﷺ put two of the slain together in one cloth and laid first in the grave the one who had learnt more of the Qurʾān. He said, "I am a witness over these on the Day of Resurrection," and ordered that they be buried in their blood, without washing or funeral prayer.[^bukh1343] Eight years later he prayed over the slain of Uḥud, like one taking leave of the living and the dead.[^bukh4042]
+The Prophet ﷺ put two of the slain together in one cloth and laid first in the grave the one who had learnt more of the Qurʾān. He said, "I am a witness over these on the Day of Resurrection," and ordered that they be buried in their blood, without washing or funeral prayer.[^bukh1343] Some people had carried their slain to al-Madīnah and buried them there; the Prophet ﷺ then forbade this and ordered that the slain be taken back and buried where they had fallen.[^s4.226] Eight years later he prayed over the slain of Uḥud, like one taking leave of the living and the dead.[^bukh4042]
 
 ## Merits
 
@@ -73,5 +73,6 @@ According to a report with a weak chain, Uḥud is one of the pillars of Paradis
 [^s4.190]: *Subul al-Hudā*, 4:190.
 [^s4.209]: *Subul al-Hudā*, 4:209.
 [^s4.210]: *Subul al-Hudā*, 4:210.
+[^s4.226]: *Subul al-Hudā*, 4:226.
 [^s4.242]: *Subul al-Hudā*, 4:242, the description from Yāqūt and others.
 [^s4.243]: *Subul al-Hudā*, 4:243, the coining of the name from Yāqūt, the weak report from al-Ṭabarānī, the others from ʿUmar b. Shabbah and ʿAbd al-Razzāq.

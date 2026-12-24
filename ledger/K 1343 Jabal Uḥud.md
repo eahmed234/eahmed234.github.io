@@ -1,6 +1,6 @@
 # Jabal Uḥud — the Ṣaḥīḥayn and Subul al-Hudā
 
-- pages read: al-Bukhārī 1343, 2911, 3675, 3686, 4042, 4043, 4059, 4072, 4078, 4083, 4422, 6184, 7035; Muslim 1365, 1392; Subul al-Hudā 4:189, 4:190, 4:209, 4:210, 4:225, 4:242, 4:243.
+- pages read: al-Bukhārī 1343, 2911, 3675, 3686, 4042, 4043, 4059, 4072, 4078, 4083, 4422, 6184, 7035; Muslim 1365, 1392; Subul al-Hudā 4:189, 4:190, 4:209, 4:210, 4:225, 4:226, 4:242, 4:243.
 - taḥqīq: none ledgered.
 - feeds: Jabal Uḥud
 - skipped: chains; in Muslim 1365 and 1392, what is not about Uḥud (Khaybar, the sanctity of al-Madīnah, Wādī al-Qurā, the houses of the Anṣār). Reports on "the day of Uḥud" are taken only for what happened at the place in outline. Of the Subul pages, only what concerns the mountain and what happened at it.
@@ -149,6 +149,10 @@ Jābir: the Prophet ﷺ would put two men of the slain of Uḥud together in one
 ### K1343.02 · matn · plain
 > وقال: أنا شهيد على هؤلاء يوم القيامة. وأمر بدفنهم في دمائهم، ولم يغسلوا، ولم يصل عليهم
 He said: "I am a witness over these on the Day of Resurrection." He ordered that they be buried in their blood; they were not washed and no prayer was said over them.
+
+### S4.226.41 · matn · via
+> وقد احتمل الناس قتلاهم إلى المدينة فدفنوهم بها، ثم نهى رسول الله صلى الله عليه وآله وسلم عن ذلك، وقال: «ردوهم وادفنوهم حيث صرعوا»
+Ibn Isḥāq: the people had carried their slain to al-Madīnah and buried them there; then the Messenger of Allāh ﷺ forbade that and said: "Take them back and bury them where they fell."
 
 ### K4042.01 · matn · plain
 > صلى رسول الله صلى الله عليه وآله وسلم على قتلى أحد بعد ثماني سنين، كالمودع للأحياء والأموات، ثم طلع المنبر
