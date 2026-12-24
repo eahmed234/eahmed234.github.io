@@ -1771,3 +1771,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Saʿd b. Muʿādh
 - 2026-12-23 · ledger · I3.71.08 — inside ʿĀʾishah's report of the arrow the page has «قال» (masculine) without saying who narrates, and does not name who answered the archer; reading taken: the entry leaves both unnamed
+- 2026-12-23 · ledger · S4.381.12 — *Subul* 4:381 names the other man said to have struck Saʿd «أبو أسامة الجشمي», *al-Iṣābah* 3:71 «أبو أمامة الجشمي»; reading taken: each as its page prints it
+- 2026-12-23 · ledger · S12.64.14 — one report from ʿĀʾishah says the Prophet ﷺ did not weep but held his tears on his beard, the next that he returned from the funeral with tears running down it; reading taken: each as printed
+- 2026-12-23 · ledger · S12.67.11 — «وفيها ماتت أم سعد بن معاذ» in year five, unclear whether Saʿd's mother or a slip for another Saʿd's; reading taken: not to be used in the note
