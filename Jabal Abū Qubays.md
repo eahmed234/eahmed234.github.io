@@ -24,7 +24,7 @@ primary_source: "*Subul al-Hudā*, 2:154; 3:262–263; 9:430–432"
 
 The mountain was named after a smith of the tribe of Madhḥij, because he was the first to build on it. It was also called al-Amīn (the trustworthy), because the *Rukn*, the Black Stone, had been deposited in it.[^s3.263]
 
-The name *al-Akhshabān* is applied both to Makkah and to Minā, and the two are one pair, Abū Qubays and Quʿayqiʿān; it is also said that the second is rather the red mountain that overlooks there. Ibn Wahb identified *al-Akhshabān* with the two mountains below al-ʿAqabah at Minā, above the mosque.[^s5.374]
+*Al-Akhshabān* are spoken of sometimes as the pair of Makkah and sometimes as the pair of Minā, and they are one and the same, Abū Qubays and Quʿayqiʿān; it is also said that the second is rather the red mountain that overlooks there. Ibn Wahb identified *al-Akhshabān* with the two mountains below al-ʿAqabah at Minā, above the mosque.[^s5.374]
 
 ## Creation and the earlier prophets
 
