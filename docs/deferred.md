@@ -1855,3 +1855,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S4.69.01 — the print has «لبني:» before the names al-Faḍl, ʿAbdullāh and Qutham; reading taken: "for my sons"
 - 2026-12-23 · ledger · S4.71.02 — how far Saʿīd b. Jubayr's words reach and who «وقالوا» are; reading taken: a hundred ūqiyyah, "they said forty"
 - 2026-12-23 · ledger · B10.249.01 — al-Bidāyah has twelve nights of Rajab for his death, Subul 11:104 fourteen; reading taken: each kept as its page has it, the note reports both or gives no day
+
+## Abū Lubābah b. ʿAbd al-Mundhir
+- 2026-12-23 · ledger · I7.290.01 — the second variant spelling of the name («بالمهملة أوله. ثم تحتانية ثانية») cannot be made out; reading taken: an undotted first letter and a second yāʾ, not written out as a name
+- 2026-12-23 · ledger · I7.290.08 — the print has «ومعشرا» as a brother, perhaps a misprint; reading taken: "Maʿshar", as printed
+- 2026-12-23 · ledger · I7.290.11 — the print has «ووالده سالم», "and his father Sālim"; reading taken: Sālim b. ʿAbdillāh listed as a narrator, no relationship stated
