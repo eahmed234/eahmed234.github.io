@@ -3186,3 +3186,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S11.159.11–13 — the print says "Hind b. Hind" after naming Hind b. Abī Hālah; reading taken: his life in the Prophet's ﷺ house, death at al-Jamal or in the plague are left out
 - 2026-12-24 · rewrite · S11.162.15 — «الخضري» (the ledger writes al-Khayḍarī); reading taken: not named in the note
 - 2026-12-24 · rewrite · S2.165.11 — Ibn Isḥāq's date of the marriage gives "year twenty-six" with no era stated; reading taken: the interval and Ṣafar only, the year left out
+- 2026-12-24 · verify · S11.159.17 — which of the details (seventeenth of Ramaḍān, three years before the Isrāʾ) «على الصحيح» covers is open; reading taken: the date is reported as one view ("it is also placed"), with no verdict
