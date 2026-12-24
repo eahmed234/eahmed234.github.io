@@ -3053,3 +3053,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Jabal Salʿ
 - 2026-12-24 · rewrite · S4.371.61 — «المسجد الأعلى الذي بأصل الجبل- جبل الأحزاب»: the page does not say outright that Jabal al-Aḥzāb is Salʿ; reading taken: the tent was by the upper mosque "at the foot of the mountain, Jabal al-Aḥzāb", with no claim that this is another name of Salʿ (no alias added)
 - 2026-12-24 · fix · S 5:476–477 — al-Wāqidī is cited for Abū Bakr as the man who climbed Salʿ and for Ḥamzah b. ʿAmr al-Aslamī as the Aslam runner who climbed the mountain; reading taken: both given, not reconciled
+
+## Dhū Ṭuwā
+- 2026-12-24 · rewrite · S8.461.16, S5.191.14 — the first says that in ʿumrah the Prophet ﷺ used to enter Makkah from its lower part; the second has him enter in ʿUmrat al-Qaḍāʾ by the pass over al-Ḥajūn, which the first calls the upper pass; reading taken: the general remark about ʿumrah is left out, the ʿUmrat al-Qaḍāʾ entry given as on its page
+- 2026-12-24 · rewrite · S 5:227 — the page does not say that the commanders were sent out from Dhū Ṭuwā; reading taken: the division of the army is not placed there
