@@ -3348,3 +3348,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.28.12 — the gloss prints «القين … هو الجراد», evidently a misprint; reading taken: gloss not to be used
 - 2026-12-24 · rewrite · S11.27.09 — Ibn ʿAbd al-Barr's consensus is on praying over children «إذا استشهدوا», an odd qualifier (perhaps «استهلوا»); reading taken: "agree on praying over children", neither qualifier stated
 - 2026-12-24 · verify · S11.28.03 — «والمثبت أولى» follows the broken sentence of the third party and may be its words or al-Ṣāliḥī's; reading taken: "it is also argued", no speaker named
+
+## Ṣifat al-Nabī
+- 2026-12-24 · ledger · S2.12.09 — «أبي يزيد الفارسي» here, «يزيد الفارسي» at 2:11; whose sentence and which «الرواية الثانية» are not plain; reading taken: the name as printed, the narration "brown inclining to whiteness" called an error, the second narration not identified
+- 2026-12-24 · ledger · S2.15.14 — a description of the hair is given under «علي بن حجر رضي الله تعالى عنه», apparently not a Companion's name; reading taken: as printed, a note is not to name the speaker
+- 2026-12-24 · ledger · S2.16.08 — «كأنه حبل الرمال», while the gharīb (2:19) explains «حبك»; reading taken: the ripples of the sands, the print noted
+- 2026-12-24 · ledger · S2.18.01 — «فوق الجمعة» is a misprint for «الجمة»; reading taken: jummah
+- 2026-12-24 · ledger · S2.23.10 — «أبحر العينين», with no gloss; reading taken: the word left as "abḥar", no meaning given
