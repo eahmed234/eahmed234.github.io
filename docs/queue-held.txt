@@ -1,1 +1,2 @@
 # note	date	reason — delete a line to let the queue try that note again
+Sūrat al-Baqarah	2026-12-24 14:07	1 major after the re-audit: GAP · MAJOR · Pilgrimage, the sacred months and spending (review/Sūrat al-Baqarah.blind.md, .blind.1.md, .fixes.md)
