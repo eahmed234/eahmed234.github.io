@@ -2,7 +2,7 @@
 
 - pages read: K 4920 in full.
 - taḥqīq: none.
-- feeds: Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ, Dūmat al-Jandal
+- feeds: Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ, Dūmat al-Jandal, Banū Kalb
 - skipped: what the report says of the other idols (Yaghūth, Yaʿūq, Nasr); the gloss on «لبدا» that follows.
 - unsettled: none.
 
