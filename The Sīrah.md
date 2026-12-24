@@ -318,7 +318,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Khawwāt b. Jubayr]] ﵁ — *Badri veteran, knight of the Prophet ﷺ, and veteran of all major campaigns*
 - [[Mālik b. al-Dukhshum]] ﵁ — *Badri veteran falsely accused of hypocrisy whom the Prophet ﷺ declared a believer who said 'Lā ilāha illā Allāh'*
 - [[ʿĀṣim b. ʿAdī]] ﵁ — *Chieftain of Banū al-ʿAjlān, deputy over Qubāʾ and the Upper Quarter at Badr, and centenarian companion*
-- [[Abū Laylā al-Māzinī]] ﵁ — *Bilāl b. Bilāl; Badri veteran and pious companion who wept when lacking mounts for Tabūk*
+- [[Abū Laylā al-Māzinī]] ﵁ — *ʿAbd al-Raḥmān b. Kaʿb; set over the cutting of the palms of Banū al-Naḍīr, and one of the weepers of Tabūk*
 - [[Maslamah b. Mukhallad]] ﵁ — *Early Anṣārī youth, statesman, and long-serving governor of Egypt and the Maghrib*
 
 ### The Companies of the Community
