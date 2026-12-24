@@ -1,5 +1,11 @@
 # Deferred points
 
+## Banū Kalb
+- 2026-12-24 · rewrite · S2.178.41 — the lineage of Kalb b. Wabarah is printed inside a garbled sentence on Yaghūth; reading taken: the lineage is given as printed, nothing said of Yaghūth
+- 2026-12-24 · rewrite · S2.452.01 — «ولم يكن أحد من العرب أقبح ردا عليه منهم» may mean Banū Ḥanīfah alone; reading taken: nothing said of how Kalb answered
+- 2026-12-24 · rewrite · S6.401.02, I4.314.01 — the companion is «عاصم … من بني رقاش» (Subul) or «عصام … من بني رواس» (al-Iṣābah); reading taken: "a man of Banū ʿĀmir", unnamed
+- 2026-12-24 · rewrite · I1.706.03 — the letter's dues («على الحارثة العشر وعلى العامرة نصف العشر») are obscure; reading taken: "dues of a tenth and half a tenth"
+
 Points that a ledger, rewrite, verify or fix session could not settle from the page, and that did not need
 the owner: whichever way they were answered, the note would not be wrong, only possibly less complete. The
 note follows the cautious reading stated on each line (says less, keeps the qualifier, writes the name as
