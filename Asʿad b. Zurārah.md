@@ -26,7 +26,7 @@ children:
 siblings:
   - al-Furayʿah bint Zurārah
   - Zughaybah bint Zurārah
-death: "1 AH, before Badr"
+death: "1 AH (2 AH according to Ibn al-Jawzī), before Badr"
 burial: "[[Jannat al-Baqīʿ|al-Baqīʿ]]"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:208–209, no. 111); [[Subul al-Hudā war-Rashād]] (3:194–206, 3:333–344, 12:52–53)"
 ---
@@ -34,7 +34,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:208–209, no. 
 # Asʿad b. Zurārah (أسعد بن زرارة)
 *Abū Umāmah, naqīb of Banū al-Najjār*
 
-Abū Umāmah Asʿad b. Zurārah ﵁ was one of the [[al-Anṣār|Anṣār]], early in Islam,[^i1.208] and the *naqīb* of [[Banū al-Najjār]] at al-ʿAqabah.[^s3.204] [[Muṣʿab b. ʿUmayr]] ﵁ lodged with him in [[al-Madīnah al-Munawwarah|Madīnah]],[^s3.197] and he is reported to have been the first to hold the Friday prayer there before the Prophet ﷺ arrived.[^s3.334] He died in the first year of the [[al-Hijrah ilā al-Madīnah|Hijrah]], while the Prophet's mosque was being built.[^s12.52]
+Abū Umāmah Asʿad b. Zurārah ﵁ was one of the [[al-Anṣār|Anṣār]], early in Islam,[^i1.208] and the *naqīb* of [[Banū al-Najjār]] at al-ʿAqabah.[^s3.204] [[Muṣʿab b. ʿUmayr]] ﵁ lodged with him in [[al-Madīnah al-Munawwarah|Madīnah]],[^s3.197] and he is reported to have been the first to hold the Friday prayer there before the Prophet ﷺ arrived.[^s3.334] He died in the first year of the [[al-Hijrah ilā al-Madīnah|Hijrah]], while the Prophet's mosque was being built; Ibn al-Jawzī places his death in the second year.[^s12.52]
 
 ## Lineage
 
@@ -68,7 +68,7 @@ Al-Nawwār bint Mālik, the mother of [[Zayd b. Thābit]] ﵁, reported that bef
 
 Asʿad was seized by *al-shawkah*, a redness that spreads over the face.[^s12.207] The Prophet ﷺ visited him[^i1.209] and had the side of his neck cauterised, but he lived only a little longer.[^s12.207] The Prophet ﷺ also said that Abū Umāmah's death would be an ill one for the Jews and the hypocrites, who would say that a true prophet's companion would not die, whereas he could do nothing against Allāh for himself or for his companion.[^s12.52]
 
-He died in the year of the Prophet's ﷺ arrival, before the mosque was finished, of *al-dhubḥah* and *al-shahqah*,[^s12.53] and before [[Ghazwat Badr al-Kubrā|Badr]].[^i1.209] Al-Wāqidī places his death at the head of nine months from the Hijrah,[^i1.208] Ibn Isḥāq in Shawwāl,[^i1.209] and Ibn al-Athīr in Shawwāl, seven months after the arrival.[^s12.52]
+He died in the year of the Prophet's ﷺ arrival, before the mosque was finished, of *al-dhubḥah* and *al-shahqah*,[^s12.53] and before [[Ghazwat Badr al-Kubrā|Badr]].[^i1.209] Al-Wāqidī places his death at the head of nine months from the Hijrah,[^i1.208] Ibn Isḥāq in Shawwāl,[^i1.209] and Ibn al-Athīr in Shawwāl, seven months after the arrival.[^s12.52] Ibn al-Jawzī, however, places it in the second year.[^s12.52]
 
 Al-Baghawī had heard that he was the first of the Companions to die after the Hijrah and the first over whom the Prophet ﷺ offered the funeral prayer.[^i1.209] According to another account the first Muslim to die after the Prophet's ﷺ arrival was the Prophet's host, Kulthūm b. al-Hidm, and Asʿad died after him.[^s12.53] The Anṣār say that Asʿad was the first to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]]; the [[al-Muhājirūn|Muhājirūn]] say it was [[ʿUthmān b. Maẓʿūn]] ﵁.[^i1.209]
 
