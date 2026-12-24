@@ -2780,3 +2780,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.295.09 — the first objection about ʿAkk is compressed («أن عدنان والد عك بفتح العين وهو ابن عبد الله بن الأزد»); reading taken: the ʿAdnān who is father of ʿAkk is the son of ʿAbdullāh b. al-Azd, held by the scholars of ʿAkk per Ibn al-Muʿallā
 - 2026-12-24 · ledger · S1.296.03 — «ابن مسعود في تواريخهم» looks like a misprint (al-Masʿūdī?); reading taken: as printed; a note should not name him
 - 2026-12-24 · rewrite · S1.296.04–05 — what al-ʿIrāqī graded sound («وصححه»), and what Ibn Isḥāq's view is (not restated on 1:296); reading taken: al-ʿIrāqī as approving the preceding preference, no figure given for Ibn Isḥāq
+## ʿAbd Manāf b. Quṣayy
+- 2026-12-24 · ledger · S1.272.13 — the *kunyah* is printed «أبو شمس», though he had a son ʿAbd Shams (perhaps «أبو عبد شمس»); reading taken: Abū Shams, as printed
+- 2026-12-24 · rewrite · S1.276.05 / S1.271.06 — the *rifādah* is given by Quṣayy to ʿAbd al-ʿUzzā, yet Hāshim takes it over as what had been ʿAbd Manāf's; reading taken: both reported under Disputes, not reconciled
+- 2026-12-24 · verify · S1.276.04 / S1.271.06 — no page presents the two *rifādah* statements as a disagreement; reading taken: the Disputes section is removed, each statement stands where it belongs (Standing, Children), not reconciled
+- 2026-12-24 · fix · S 1:271, 1:276 — the two *rifādah* statements differ and no page read says whether it passed later; reading taken: the Children sentence on Hāshim notes that Quṣayy's division gives the *rifādah* to ʿAbd al-ʿUzzā, neither preferred
