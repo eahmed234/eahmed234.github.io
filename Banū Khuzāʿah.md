@@ -43,7 +43,7 @@ Their country lay in Tihāmah,[^bukh2731] the lands of the Ḥijāz that descend
 
 When Jurhum acted wrongfully in Makkah, Banū Bakr b. ʿAbd Manāt of [[Banū Kinānah|Kinānah]] and Ghubshān of Khuzāʿah fought them, defeated them and drove them out.[^s1.187] Khuzāʿah controlled al-Abṭaḥ, while Quraysh lived in the ravines, hills and outskirts around Makkah.[^s1.274]
 
-Ḥulayl b. Ḥubshiyyah al-Khuzāʿī had charge of the Kaʿbah and the affairs of Makkah when he married his daughter Ḥubbā to [[Quṣayy b. Kilāb|Quṣayy]]. At his death he left the guardianship to her, and she passed it to his son Abū Ghubshān, from whom Quṣayy bought it for a skin of wine and a young riding camel. Khuzāʿah objected and resolved to drive Quṣayy and Quraysh out of Makkah. With Banū Bakr they fought him fiercely, until both sides accepted the arbitration of Yaʿmar b. ʿAwf. He ruled that Quṣayy had the better right to the Kaʿbah and Makkah, annulled the blood of Khuzāʿah that Quraysh had shed, and required blood-money for those of Quraysh and Kinānah whom Khuzāʿah and Banū Bakr had struck.[^s1.274] Ḥubbā was the mother of [[ʿAbd Manāf b. Quṣayy]].[^s1.272]
+Ḥulayl b. Ḥubshiyyah al-Khuzāʿī had charge of the Kaʿbah and the affairs of Makkah when he married his daughter Ḥubbā to [[Quṣayy b. Kilāb|Quṣayy]]. At his death he left the guardianship to her, but she said that she could not open and close the door, and the guardianship was given to his son Abū Ghubshān, from whom Quṣayy bought it for a skin of wine and a young riding camel. Khuzāʿah objected and resolved to drive Quṣayy and Quraysh out of Makkah. With Banū Bakr they fought him fiercely, until both sides accepted the arbitration of Yaʿmar b. ʿAwf. He ruled that Quṣayy had the better right to the Kaʿbah and Makkah, annulled the blood of Khuzāʿah that Quraysh had shed, and required blood-money for those of Quraysh and Kinānah whom Khuzāʿah and Banū Bakr had struck.[^s1.274] Ḥubbā was the mother of [[ʿAbd Manāf b. Quṣayy]].[^s1.272]
 
 Khuzāʿah were allies of ʿAbd al-Muṭṭalib b. Hāshim. The document of the alliance declared that "the hand is one and the help is one".[^s5.200]
 
@@ -65,7 +65,7 @@ In the time before Islam, Khuzāʿah and Banū Bakr had been at feud, and Khuzā
 
 ʿAmr b. Sālim set out with forty riders of Khuzāʿah to seek help, and recited verses before the Prophet ﷺ in the mosque.[^s5.202] The Prophet ﷺ said: "You have been helped, ʿAmr b. Sālim."[^s5.203] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] reported that he was angered by what had befallen Banū Kaʿb and said: "May Allāh not help me if I do not help Banū Kaʿb."[^s5.203] According to one account he sent to Quraysh to choose between paying blood-money for the slain of Khuzāʿah, renouncing their alliance with Banū Nufāthah, or an open end to the truce.[^s5.204]
 
-The Conquest followed in Ramaḍān of 8 AH.[^s5.200] ʿAmr b. Sālim was one of those who carried the banners of Khuzāʿah on that day.[^i4.522] That year Khuzāʿah killed a man of Banū Layth in return for a slain man of theirs. The Prophet ﷺ mounted his camel and gave a sermon declaring Makkah sacred, and ruled that the family of a slain person may choose either blood-money or retaliation.[^bukh112][^musl1355]
+The Conquest followed in Ramaḍān of 8 AH.[^s5.200] ʿAmr b. Sālim was one of those who carried the banners of Khuzāʿah on that day.[^i4.522] The Prophet ﷺ ordered arms to be put up, except that Khuzāʿah might use them against Banū Bakr until the *ʿaṣr* prayer. Khuzāʿah struck them for that time, the hour that was made lawful to the Messenger of Allāh ﷺ and to no one before him.[^s5.233][^s5.234] That year Khuzāʿah killed a man of Banū Layth in return for a slain man of theirs. The Prophet ﷺ mounted his camel and gave a sermon declaring Makkah sacred, and ruled that the family of a slain person may choose either blood-money or retaliation.[^bukh112][^musl1355]
 
 After the Conquest [[Khirāsh b. Umayyah|Khirāsh b. Umayyah al-Kaʿbī]] killed Junaydib b. al-Adlaʿ al-Hudhalī. The Prophet ﷺ told Khuzāʿah to stop killing, and said that he would pay the blood-money of the man they had killed.[^s5.256] According to another report, on the day after the Conquest Khuzāʿah killed a polytheist of [[Banū Hudhayl|Hudhayl]].[^s5.256] The Prophet ﷺ paid the blood-money of the man whom Khuzāʿah had killed.[^s5.257]
 
@@ -79,7 +79,7 @@ The Banū al-Muṣṭaliq were counted among the Aḥābīsh,[^s5.82] and their 
 
 [[ʿAmr b. Sālim al-Khuzāʿī]] ﵁ was the head of Khuzāʿah who carried their appeal to the Prophet ﷺ.[^s5.202] [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] later became Muslim,[^s5.43] and [[Bisr b. Sufyān al-Khuzāʿī]] ﵁ accepted Islam in the year 6.[^i1.424] Ibn al-Jawzī affirmed that [[Maʿbad b. Abī Maʿbad al-Khuzāʿī]] accepted Islam.[^s4.310] ʿAbdullāh b. Budayl, chief of Khuzāʿah, accepted Islam with his father before the Conquest and was killed at Ṣiffīn.[^s11.363]
 
-[[Umm Maʿbad|Umm Maʿbad al-Khuzāʿiyyah]] ﵂ was the woman at whose tent the Prophet ﷺ stopped during his [[al-Hijrah ilā al-Madīnah|emigration to al-Madīnah]].[^i8.475] Her brother [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. Khālid]] ﵁ was killed on the day of the Conquest.[^i2.24] [[Khabbāb b. al-Aratt]] ﵁ is counted of Banū Tamīm; it is also said that he was of Khuzāʿah.[^s2.308]
+[[Umm Maʿbad|Umm Maʿbad al-Khuzāʿiyyah]] ﵂ was the woman at whose tent the Prophet ﷺ stopped during his [[al-Hijrah ilā al-Madīnah|emigration to al-Madīnah]].[^i8.476] Her brother [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. Khālid]] ﵁ was killed on the day of the Conquest.[^i2.24] [[Khabbāb b. al-Aratt]] ﵁ is counted of Banū Tamīm; it is also said that he was of Khuzāʿah.[^s2.308]
 
 ## References
 
@@ -117,6 +117,8 @@ The Banū al-Muṣṭaliq were counted among the Aḥābīsh,[^s5.82] and their 
 [^s5.202]: *Subul al-Hudā*, 5:202.
 [^s5.203]: *Subul al-Hudā*, 5:203.
 [^s5.204]: *Subul al-Hudā*, 5:204.
+[^s5.233]: *Subul al-Hudā*, 5:233.
+[^s5.234]: *Subul al-Hudā*, 5:234.
 [^s5.256]: *Subul al-Hudā*, 5:256.
 [^s5.257]: *Subul al-Hudā*, 5:257.
 [^s6.212]: *Subul al-Hudā*, 6:212.
@@ -125,4 +127,4 @@ The Banū al-Muṣṭaliq were counted among the Aḥābīsh,[^s5.82] and their 
 [^i1.424]: *al-Iṣābah*, 1:424.
 [^i2.24]: *al-Iṣābah*, 2:24.
 [^i4.522]: *al-Iṣābah*, 4:522, from Ibn al-Kalbī, Abū ʿUbayd and al-Ṭabarī.
-[^i8.475]: *al-Iṣābah*, 8:475.
+[^i8.476]: *al-Iṣābah*, 8:476.
