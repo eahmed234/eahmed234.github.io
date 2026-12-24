@@ -33,7 +33,7 @@ The revelation began with true dreams; then seclusion was made beloved to him. H
 
 [[ʿAbd al-Muṭṭalib]] was the first of Quraysh to seclude himself at Ḥirāʾ, and those inclined to devotion followed him. The Prophet ﷺ went into seclusion in his grandfather's place, and his uncles did not dispute it with him.[^s2.238] One who stayed there could see the Kaʿbah, so that seclusion, worship and looking at the House were joined; Ibn Abī Jamrah gives this as the wisdom in his choosing it.[^s2.238]
 
-Al-Balqīnī found no description in the ḥadīths of how he worshipped there.[^s8.73] It is said that his worship was reflection, and Abū al-Suʿūd b. Abī al-ʿAshāʾir was certain of this; another view is that it took several forms, among them withdrawal from people and devotion to Allāh.[^s8.74]
+Al-Balqīnī found no description in the ḥadīths of how he worshipped there.[^s8.73] It is said that his worship was reflection, and Abū al-Suʿūd was certain of this; another view is that it took several forms, among them withdrawal from people and devotion to Allāh.[^s8.74]
 
 ## The first revelation
 
