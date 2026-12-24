@@ -42,7 +42,7 @@ The first to reach the people of al-Madīnah were [[Muṣʿab b. ʿUmayr]] and [
 
 ## Settling in al-Madīnah
 
-They arrived with nothing in their hands, while the Anṣār owned land and property.[^s5.150] No emigrant lodged with an Anṣārī except by drawing lots, so that they lived in the homes and on the wealth of the Anṣār;[^s4.325] [[ʿUthmān b. Maẓʿūn]] ﵁ fell by lot to the household of Umm al-ʿAlāʾ.[^bukh1243] The Anṣār asked the Prophet ﷺ to divide their date palms between themselves and the emigrants. He declined, and it was agreed that the emigrants would do the labour in their stead and share in the dates.[^bukh3782] The emigrants told the Prophet ﷺ that they had never seen people more generous, and feared that the Anṣār would take all the reward; he answered that this would not be so as long as they praised them and prayed for them.[^s3.364]
+They arrived with nothing in their hands, while the Anṣār owned land and property.[^s5.150] No emigrant lodged with an Anṣārī except by drawing lots, so that they lived in the homes and on the wealth of the Anṣār;[^s4.325] [[ʿUthmān b. Maẓʿūn]] ﵁ fell by lot to the household of Umm al-ʿAlāʾ.[^bukh1243] The Anṣār asked the Prophet ﷺ to divide their date palms between themselves and the emigrants. He declined, and it was agreed that the emigrants would do the labour in their stead and share in the dates.[^bukh3782] In another report the Anṣār gave them half the fruit of their property every year.[^musl1771] The emigrants told the Prophet ﷺ that they had never seen people more generous, and feared that the Anṣār would take all the reward; he answered that this would not be so as long as they praised them and prayed for them.[^s3.364]
 
 Abū Bakr and Bilāl ﵄ were stricken with fever, and the Prophet ﷺ asked Allāh to make al-Madīnah as beloved to them as Makkah or more, and to carry its fever away.[^bukh3926] The emigrants also found the water disagreeable.[^i2.448] They were kept busy trading in the markets.[^musl2492] The poor among them sheltered in a shaded part of the mosque and were known as the people of [[Ahl al-Ṣuffah|al-Ṣuffah]].[^musl803] [[ʿAbdullāh b. al-Zubayr]] ﵁ was the first child born to the emigrants after the hijrah.[^i4.79]
 
@@ -58,7 +58,7 @@ The inheritance by brotherhood was later abrogated. According to [[ʿAbdullāh b
 
 ## In the campaigns
 
-Sixty or eighty riders, all emigrants and none of the Anṣār, went with [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|ʿUbaydah b. al-Ḥārith to Baṭn Rābigh]];[^s6.13] twenty emigrants formed [[Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār|Saʿd b. Abī Waqqāṣ's expedition]];[^s6.15] and eight went with [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|ʿAbdullāh b. Jaḥsh to Nakhlah]],[^s6.16] though [[Ibn Saʿd]] has twelve.[^s6.17] The Prophet ﷺ himself led them, with no Anṣārī, on [[Ghazwat al-Abwāʾ|al-Abwāʾ]],[^s4.14] and took two hundred of them to [[Ghazwat Buwāṭ|Buwāṭ]].[^s4.15]
+Sixty or eighty riders, all emigrants and none of the Anṣār, went with [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|ʿUbaydah b. al-Ḥārith to Baṭn Rābigh]];[^s6.13] [[Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār|Saʿd b. Abī Waqqāṣ's expedition]] was of twenty emigrants, or, it is said, eight;[^s6.15] and eight went with [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|ʿAbdullāh b. Jaḥsh to Nakhlah]],[^s6.16] though [[Ibn Saʿd]] has twelve.[^s6.17] The Prophet ﷺ himself led them, with no Anṣārī, on [[Ghazwat al-Abwāʾ|al-Abwāʾ]],[^s4.14] and took two hundred of them to [[Ghazwat Buwāṭ|Buwāṭ]].[^s4.15]
 
 At Badr the emigrants were sixty and some, and the Anṣār two hundred and forty and some.[^bukh3956] At [[Ghazwat Uḥud|Uḥud]], according to [[Ubayy b. Kaʿb]], six of the emigrants were struck down, and sixty-four of the Anṣār. Another report, from Abū al-Ḍuḥā with no Companion named in its chain, has seventy killed, four of them emigrants: Ḥamzah, Muṣʿab, [[ʿAbdullāh b. Jaḥsh]] and Shammās b. ʿUthmān.[^s4.256]
 
@@ -66,13 +66,13 @@ When the property of [[Ghazwat Banī al-Naḍīr|Banī al-Naḍīr]] came to him
 
 At [[Ghazwat al-Khandaq|al-Khandaq]] the emigrants dug the trench from Rātij to Dhubāb, and the Anṣār from Dhubāb to Jabal Abī ʿUbaydah. Each side claimed [[Salmān al-Fārisī]], a strong man, as one of its own, and the Prophet ﷺ said, "Salmān is of the people of the house."[^s4.365] The banner of the emigrants was with Zayd b. Ḥārithah.[^s4.371] In judging [[Banū Qurayẓah]], Saʿd b. Muʿādh ruled that their homes should go to the emigrants and not the Anṣār.[^s5.11]
 
-On the campaign of [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]] an emigrant struck a man of the Anṣār.[^i1.621] Each called on his own side, and the Prophet ﷺ asked, "What is this call of the Jāhiliyyah?" and told them to leave it, for it was foul. [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] used the quarrel to threaten to expel "the meaner" from al-Madīnah.[^bukh4905] After Khaybar the emigrants returned to the Anṣār the gifts of produce they had been granted.[^musl1771] At [[Ghazwat Ḥunayn|Ḥunayn]] the Prophet ﷺ gave shares of the spoils to the *ṭulaqāʾ* and the emigrants, and nothing to the Anṣār.[^bukh4333] When he called the Anṣār to grant them fiefs in al-Baḥrayn, they would not accept unless their brothers among the emigrants received the like.[^bukh3794]
+On the campaign of [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]] an emigrant struck a man of the Anṣār.[^i1.621] Each called on his own side, and the Prophet ﷺ asked, "What is this call of the Jāhiliyyah?" and told them to leave it, for it was foul. [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] used the quarrel to threaten to expel "the meaner" from al-Madīnah.[^bukh4905] After Khaybar the emigrants returned to the Anṣār the gifts of produce they had been granted.[^musl1771] At the [[Fatḥ Makkah|conquest of Makkah]] the Anṣār passed Abū Sufyān as a battalion under Saʿd b. ʿUbādah, followed by the one in which were the Prophet ﷺ and his Companions, his banner with [[al-Zubayr b. al-ʿAwwām]].[^bukh4280] In another account al-Zubayr passed earlier with five hundred men of the emigrants and mixed Arabs, under a black banner,[^s5.219] and the Prophet's ﷺ own green battalion held both the emigrants and the Anṣār.[^s5.220] At [[Ghazwat Ḥunayn|Ḥunayn]] the Prophet ﷺ gave shares of the spoils to the *ṭulaqāʾ* and the emigrants, and nothing to the Anṣār.[^bukh4333] When he called the Anṣār to grant them fiefs in al-Baḥrayn, they would not accept unless their brothers among the emigrants received the like.[^bukh3794]
 
 ## The end of emigration
 
 On the day he conquered Makkah the Prophet ﷺ said: "There is no hijrah, but jihād and intention; and when you are called out, go out."[^bukh1834] In the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] he prayed, "O Allāh, carry out for my Companions their hijrah, and do not turn them back on their heels."[^s8.485] In one report he enjoined from the minbar, in his last illness, good treatment of the first emigrants and that they treat one another well.[^s12.252]
 
-The emigrants were fewer than the Anṣār when they came to al-Madīnah; later they became many.[^bukh4905] After his death they gathered to Abū Bakr, while the Anṣār assembled in the [[Saqīfat Banī Sāʿidah|Saqīfah of Banū Sāʿidah]]. There the emigrants pledged allegiance to Abū Bakr, and then the Anṣār.[^bukh6830]
+The emigrants were fewer than the Anṣār when they came to al-Madīnah; later they became many.[^bukh4905] After his death the emigrants gathered to Abū Bakr, though ʿAlī, al-Zubayr and those with them differed from the rest. The Anṣār assembled in the [[Saqīfat Banī Sāʿidah|Saqīfah of Banū Sāʿidah]], and there the emigrants pledged allegiance to Abū Bakr, and then the Anṣār.[^bukh6830]
 
 ## Notable Muhājirūn
 
@@ -81,7 +81,7 @@ The four caliphs, Abū Bakr, ʿUmar, ʿUthmān and [[ʿAlī b. Abī Ṭālib|ʿA
 ## Disputed points
 
 - **The banner at Badr.** [[Ibn Saʿd]] reports that the banner of the emigrants was with Muṣʿab b. ʿUmayr; Abū al-Fatḥ calls it well known that it was with ʿAlī. [[al-Ṣāliḥī]] answers that what Ibn Saʿd described was on the road.[^s4.24]
-- **Their number at Badr.** Against the figure of sixty and some, al-Ṣāliḥī's list counts ninety-four emigrants.[^s4.90] Ibn Shihāb gives the men of Quraysh who received a share as eighty-one, ʿUrwah speaks of a hundred shares, and al-Dāwūdī puts the men at eighty-four.[^s4.90][^s4.91]
+- **Their number at Badr.** Against the figure of sixty and some, al-Ṣāliḥī's list counts ninety-four emigrants; the list as a whole exceeds the number of those at Badr because of disagreement over some of those named.[^s4.90][^s4.91] Ibn Shihāb gives the men of Quraysh who received a share as eighty-one, ʿUrwah speaks of a hundred shares, and al-Dāwūdī puts the men at eighty-four.[^s4.90][^s4.91]
 - **When brotherhood began.** The dates given include five, nine and three months and a year after the hijrah, while the mosque was being built, before it was built, and Badr.[^s3.367]
 - **Brotherhood among the emigrants.** Ibn Taymiyyah denied it, especially the Prophet's ﷺ pairing with ʿAlī, holding that pairing one emigrant with another had no purpose. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered that this set analogy against a text: some emigrants were stronger than others in wealth and kin, and the stronger were paired with the weaker.[^s3.368]
 - **The first buried at [[Jannat al-Baqīʿ|al-Baqīʿ]].** The Anṣār say it was [[Asʿad b. Zurārah]]; the emigrants say it was ʿUthmān b. Maẓʿūn.[^i1.209]
@@ -104,6 +104,7 @@ The four caliphs, Abū Bakr, ʿUmar, ʿUthmān and [[ʿAlī b. Abī Ṭālib|ʿA
 [^bukh3926]: *Ṣaḥīḥ al-Bukhārī*, no. 3926.
 [^bukh3956]: *Ṣaḥīḥ al-Bukhārī*, no. 3956.
 [^bukh4155]: *Ṣaḥīḥ al-Bukhārī*, no. 4155.
+[^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280.
 [^bukh4333]: *Ṣaḥīḥ al-Bukhārī*, no. 4333.
 [^bukh4580]: *Ṣaḥīḥ al-Bukhārī*, no. 4580.
 [^bukh4890]: *Ṣaḥīḥ al-Bukhārī*, no. 4890.
@@ -136,6 +137,8 @@ The four caliphs, Abū Bakr, ʿUmar, ʿUthmān and [[ʿAlī b. Abī Ṭālib|ʿA
 [^s4.371]: *Subul al-Hudā*, 4:371.
 [^s5.11]: *Subul al-Hudā*, 5:11.
 [^s5.150]: *Subul al-Hudā*, 5:150, from al-Bukhārī, Muslim and others.
+[^s5.219]: *Subul al-Hudā*, 5:219, from Muḥammad b. ʿUmar.
+[^s5.220]: *Subul al-Hudā*, 5:220, from Muḥammad b. ʿUmar.
 [^s6.13]: *Subul al-Hudā*, 6:13.
 [^s6.15]: *Subul al-Hudā*, 6:15.
 [^s6.16]: *Subul al-Hudā*, 6:16, from Ibn Isḥāq and Abū ʿUmar.

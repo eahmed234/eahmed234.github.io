@@ -40,6 +40,32 @@ Abū Hurayrah: the Messenger of Allah ﷺ said: "Were it not for the emigration,
 > ولو سلك الناس واديا وسلكت الأنصار واديا، أو شعبا، لسلكت وادي الأنصار، أو شعب الأنصار
 In the same report: "And if the people took a valley and the Anṣār took a valley, or a mountain path, I would take the valley of the Anṣār, or the mountain path of the Anṣār."
 
+## Added at fix
+
+### M1771.41 · matn · plain
+> فقاسمهم الأنصار على أن أعطوهم أنصاف ثمار أموالهم، كل عام.
+Anas: the Anṣār shared with them on the terms that they gave them half the fruit of their property every year.
+
+### M1771.42 · matn · plain
+> ويكفونهم العمل والمؤونة
+In the same report: and they (the Anṣār) spared them the labour and the provision.
+
+### K4280.51 · matn · plain
+> ثم جاءت كتيبة، وهي أقل الكتائب، فيهم رسول الله صلى الله عليه وآله وسلم وأصحابه، وراية النبي صلى الله عليه وآله وسلم مع الزبير بن العوام
+ʿUrwah: then (after the Anṣār) a battalion came, the smallest of the battalions, in which were the Messenger of Allāh ﷺ and his Companions, the banner of the Prophet ﷺ being with al-Zubayr b. al-ʿAwwām.
+
+### S5.219.51 · matn · via
+> ثم مر على أثره الزبير بن العوام في خمسمائة من المهاجرين وأفناء العرب، ومعه راية سوداء
+(Muḥammad b. ʿUmar:) then al-Zubayr b. al-ʿAwwām passed after him (Khālid) with five hundred of the Muhājirūn and mixed Arabs, having a black banner.
+
+### S5.220.51 · matn · via
+> حتى طلعت كتيبة رسول اللهصلى الله عليه وآله وسلم- الخضراء التي فيها المهاجرون والأنصار
+(Same account) until the green battalion of the Messenger of Allāh ﷺ appeared, in which were the Muhājirūn and the Anṣār.
+
+### S4.91.41 · matn · plain
+> فجملة من ذكر ثلاثمائة وثلاثة وسبعون، وهذا العدد أكثر من عدد أهل بدر، وإنما جاء ذلك من جهة الخلاف في بعض من ذكر
+The total of those listed is three hundred and seventy-three; this is more than the number of those at Badr, which is only because of the disagreement over some of those listed.
+
 ## Subul (added at verify)
 
 ### S4.256.41 · matn · via
