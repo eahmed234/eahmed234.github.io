@@ -2769,3 +2769,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S 1:246 / 11:87 — his mother's grandfather is printed «عائذ» (1:246) and «عابد» (11:87); reading taken: ʿĀʾidh
 - 2026-12-24 · rewrite · S1.247.04 — «قال الشيخ … في مسالك الحنفا»: the Shaykh is not named on these pages; reading taken: "the author of Masālik al-Ḥunafā"
 - 2026-12-24 · rewrite · S 1:250ff — only the first approach of the *tanbīh* on the parents was read (to 1:250); reading taken: the note reports that approach alone
+- 2026-12-24 · verify · S 1:254ff — the verify pass read on to 1:253 (the testing of the people of the interval); reading taken: the note reports the first approach with that testing, and not the further approaches
+- 2026-12-24 · verify · S1.249.02 — the *tatimmah* on Abū Ṭālib's punishment may be the Shaykh's words or al-Ṣāliḥī's; reading taken: "It is also argued", no speaker named
+- 2026-12-24 · verify · S1.253.02 — whether «ولا شك أن الظن بهما» is al-Ṣāliḥī's own or continues a quotation is not clear; reading taken: "It is also said", no speaker named
