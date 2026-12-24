@@ -2020,3 +2020,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.200.08 — «وروى عن سعيد بن المسيب» names no narrator; reading taken: passive, "it is narrated"
 - 2026-12-23 · ledger · B11.251.02 — *al-Bidāyah* 11:251 has the Prophet ﷺ staying «شهرا» (a month) with Abū Ayyūb, *Subul* 3:275 seven months; reading taken: each as printed, *Subul* to lead
 - 2026-12-23 · ledger · S3.274.03 — «كان عبد أبي أيوب» looks like a misprint for «عند»; reading taken: "was with Abū Ayyūb", kept as "it is said" and *gharīb*
+
+## Abū Sinān b. Miḥṣan
+- 2026-12-23 · ledger · S4.121.01 — the Badr list says Wahb b. Miḥṣan, brother of ʿUkkāshah, is other than «أبي سنان بن محصن» of the kunyahs, who is not listed there (perhaps «بن وهب» is meant); reading taken: the clause is left out, Wahb b. Miḥṣan given as the name
+- 2026-12-23 · ledger · I6.491.01 — it is not said which Abū Sinān the entry no. 9188 (Wahb b. ʿAbdillāh b. Miḥṣan) is; reading taken: reported as "an Abū Sinān al-Asadī"
+- 2026-12-23 · ledger · I7.163.04 — «وأن كلام الواقدي يخالف ذلك» does not say what al-Wāqidī contradicts; reading taken: left out

@@ -9,40 +9,50 @@ type: person
 tags:
   - person
   - sahabi
-  - muhajir
-  - asad
   - badri
-  - martyr
+  - banu_asad
   - unverified
-death_hijri: 5 AH
-burial: "Madīnah (Banū Qurayẓah)"
-clan: Banū Asad b. Khuzaymah (Confederate of Banū ʿAbd Shams)
-father: Miḥṣan b. Ḥurthān
-brother: ʿUkkāshah b. Miḥṣan
-role: "Elder brother of ʿUkkāshah b. Miḥṣan, Badri veteran, and martyr of the siege of Banū Qurayẓah"
-primary_source: "*al-Iṣābah* (vol. 6, p. 491, entry 9188; vol. 7, p. 163, entry 10062); [[Subul al-Hudā war-Rashād]] (vol. 5, p. 15)"
+kunya: Abū Sinān
+nisbah: al-Asadī
+siblings:
+  - "[[ʿUkkāshah b. Miḥṣan]]"
+  - Umm Qays
+son: "[[Sinān b. Abī Sinān al-Asadī]]"
+death: During the siege of Banū Qurayẓah
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Banī Qurayẓah|Banū Qurayẓah]]"
+primary_source: "*al-Iṣābah*, no. 10062 (7:163); *Subul al-Hudā*, 4:121, 5:15"
 ---
 
 # Abū Sinān b. Miḥṣan (أبو سنان بن محصن) ﵁
-*Wahb b. Miḥṣan al-Asadī — Senior Badri Veteran and Fallen Fighter of Banū Qurayẓah*
+*Brother of ʿUkkāshah, present at Badr*
 
-## 1. Lineage, Clan & Kinship
-- **Ancestry**: Wahb (and said: ʿAbdullāh) b. Miḥṣan b. Ḥurthān b. Qays b. Murrah b. Buḥayt b. Khudhaymah b. Ghanam b. Dūdān b. Asad b. Khuzaymah al-Asadī (*al-Iṣābah*, 6:491, no. 9188; 7:163, no. 10062). Universally known by his kunyah **Abū Sinān**.
-- **Confederacy (Ḥilf)**: Confederates (*ḥulafāʾ*) of Banū ʿAbd Shams b. ʿAbd Manāf of the Quraysh in Makkah.
-- **Siblings**: Elder brother of the illustrious champion **[[ʿUkkāshah b. Miḥṣan]]** ﵁ (the hero who was promised entry into Paradise without reckoning) and the noble female companion **Umm Qays bint Miḥṣan** ﵂ (*al-Iṣābah*, 7:163).
+**Abū Sinān b. Miḥṣan al-Asadī** ﵁ was a Companion, the brother of [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] ﵁.[^i7.163][^i6.491] He was among those present at [[Ghazwat Badr al-Kubrā|Badr]] and died while the Prophet ﷺ was besieging [[Banū Qurayẓah]].[^i7.163][^s5.15]
 
-## 2. Early Milestones: Hijrah and Badr
-- Embraced Islam in the early Makkan period alongside his brother ʿUkkāshah.
-- Made the Hijrah to Madīnah, settling with the Muhājirūn.
-- **[[Ghazwat Badr al-Kubrā]] (2 AH)**: Fought as a veteran in the front ranks of the Muhājirūn at Badr (*al-Iṣābah*, 7:163; *Subul al-Hudā*, 4:45).
-- Fought with courage at **[[Ghazwat Uḥud]]** (3 AH) and the defense of the Trench (**[[Ghazwat al-Khandaq]]**, 5 AH).
+## Name and family
 
-## 3. Death at the Siege of Banū Qurayẓah (5 AH)
-- In Dhū al-Qaʿdah 5 AH, Abū Sinān marched out with the Muslim army of three thousand men to lay siege to the fortresses of **[[Ghazwat Banī Qurayẓah]]** (*Subul al-Hudā*, 5:15).
-- While fighting during the twenty-five days of the blockade, Abū Sinān fell severely ill (or was mortally injured in skirmishing) and passed away before the capitulation of the fortresses (*al-Iṣābah*, 7:163; *Subul al-Hudā*, 5:15).
-- The Messenger of Allāh ﷺ interred him at the siege line in Madīnah.
-- When the spoils and lands of Banū Qurayẓah were distributed following the verdict of Saʿd b. Muʿādh, the Prophet ﷺ specifically allocated a full warrior's portion (*sahm*) to Abū Sinān b. Miḥṣan posthumously in honor of his steadfast jihad (*Subul al-Hudā*, 5:15).
+He is known by his kunyah, and his name is given as Wahb b. Miḥṣan.[^s4.121][^i6.491] Besides ʿUkkāshah, Umm Qays is named as his sibling.[^i7.162] His son [[Sinān b. Abī Sinān al-Asadī|Sinān]] was also present at Badr.[^i3.156]
 
-## 4. References
-1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 6, p. 491 (entry 9188); vol. 7, p. 163 (entry 10062).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 4, p. 45; vol. 5, p. 15 (*Ghazwat Banī Qurayẓah*).
+## Badr and death
+
+Abū Sinān was present at Badr.[^i7.163][^s4.121] He had been fighting alongside the Muslims when he died during the [[Ghazwat Banī Qurayẓah|siege of Banū Qurayẓah]], and the Prophet ﷺ allotted him a share of the spoils.[^s5.15]
+
+## Distinguishing him from others
+
+The first man to give the pledge under the tree ([[Bayʿat al-Riḍwān]]) is named in several reports as Abū Sinān al-Asadī.[^s5.50] al-Shaʿbī calls him Abū Sinān b. Wahb, and it is said that this was a different man from Abū Sinān b. Miḥṣan, since Ibn Miḥṣan died during the siege of Banū Qurayẓah, before the pledge.[^i7.162] [[al-Wāqidī]] claimed that the one who pledged first was Abū Sinān's son Sinān.[^i7.162]
+
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that Abū Sinān is also not the same man as Abū Sufyān b. Miḥṣan, who attended the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^i7.163] An Abū Sinān al-Asadī is also recorded as Wahb b. ʿAbdillāh b. Miḥṣan; it is said too that the name was ʿAbdullāh b. Wahb, or Wahb b. Miḥṣan, and Muslim was certain of the first form.[^i6.491]
+
+## References
+
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *Subul al-Hudā war-Rashād*
+
+[^i3.156]: *al-Iṣābah*, no. 3513 (3:156), from Ibn Isḥāq.
+[^i6.491]: *al-Iṣābah*, no. 9188 (6:491).
+[^i7.162]: *al-Iṣābah*, no. 10061 (7:162).
+[^i7.163]: *al-Iṣābah*, no. 10062 (7:163); his presence at Badr from Ibn Isḥāq.
+[^s4.121]: *Subul al-Hudā*, 4:121.
+[^s5.15]: *Subul al-Hudā*, 5:15.
+[^s5.50]: *Subul al-Hudā*, 5:50, from al-Ṭabarānī, al-Bayhaqī and Ibn Mandah.
