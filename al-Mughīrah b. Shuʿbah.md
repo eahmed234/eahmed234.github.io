@@ -73,7 +73,7 @@ Near al-Ṭāʾif Abū Sufyān stayed behind at his property, and al-Mughīrah w
 
 ### The Prophet's ﷺ death and burial
 
-When the Prophet ﷺ died and had been covered with a cloth, al-Mughīrah came with [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, who admitted them and drew a screen.[^s12.298] At the burial he threw his ring into the grave, and in one account was told to go in and take it.[^s12.338] He used to say that he had done so in order to touch the Messenger of Allāh ﷺ and be the last of the people in contact with him.[^s12.339]
+When the Prophet ﷺ died and had been covered with a cloth, al-Mughīrah came with [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, who admitted them and drew a screen.[^s12.298] At the burial he threw his ring into the grave, and in one account was told to go in and take it.[^s12.338] He used to say that he had done so in order to touch the Messenger of Allāh ﷺ and be the last of the people in contact with him. [[Ibn Kathīr]] rejected this claim, holding that he was not present at the burial (see below).[^s12.339]
 
 ## After the Prophet ﷺ
 
@@ -108,7 +108,7 @@ He remained governor of al-Kūfah until he died there, in the year 50 according 
 - **Year of death.** The year 50 is that of most authorities, and al-Khaṭīb reported consensus on it.[^i6.157] Abū ʿUbayd gave 49, Ibn ʿAbd al-Barr 51, and it is also said 58.[^b11.221]
 - **His eye.** It was injured at al-Yarmūk; it is also said that he lost its sight by looking at an eclipsed sun.[^b11.221]
 - **His hair.** According to al-Ṭabarī he did not part his curly hair;[^i6.156] according to [[Ibn Saʿd]] he parted it into four locks.[^b11.222]
-- **The last to touch the Prophet ﷺ.** Al-Mughīrah said that he was the last.[^s12.338] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that it was [[Qutham b. al-ʿAbbās]] ﵁,[^s12.338] which al-Ḥākim held the soundest view. [[Ibn Kathīr]] rejected al-Mughīrah's claim on the ground that he was not present at the burial, but [[al-Ṣāliḥī]] objected that the preceding reports put this in question.[^s12.339] A report from al-Mughīrah that he threw an axe or a ring into the grave is weak because of its narrator Mujālid.[^s12.338]
+- **The last to touch the Prophet ﷺ.** Al-Mughīrah said that he was the last.[^s12.338] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that it was [[Qutham b. al-ʿAbbās]] ﵁,[^s12.338] which al-Ḥākim held the soundest view. Ibn Kathīr rejected al-Mughīrah's claim on the ground that he was not present at the burial, but [[al-Ṣāliḥī]] objected that the preceding reports put this in question.[^s12.339] A report from al-Mughīrah that he threw an axe or a ring into the grave is weak because of its narrator Mujālid.[^s12.338]
 - **The number of his wives.** ʿAbdullāh b. Nāfiʿ al-Ṣāʾigh put it at three hundred; others said a thousand, a hundred or eighty.[^b11.223]
 - **Successor at al-Baṣrah.** Another report says that ʿUmar appointed ʿAbd al-Raḥmān b. Sahl al-Anṣārī over al-Baṣrah after ʿUtbah's death.[^b10.403]
 - **An eclipse.** A report dates a solar eclipse in his time to Rajab of 59; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] corrects the year to 49.[^i6.158]

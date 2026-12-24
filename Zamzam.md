@@ -67,7 +67,7 @@ Al-ʿAbbās b. ʿAbd al-Muṭṭalib ﵁ asked the Prophet ﷺ for leave to spen
 
 ## Merits and rulings
 
-The Prophet ﷺ called the water blessed and a food that nourishes;[^musl2473] another report adds "and a cure for sickness".[^s1.181] He is also reported to have said: "The water of Zamzam is for whatever it is drunk for."[^s1.181] In another report it is the best water on the face of the earth, holding food and a cure for sickness; Ibn Ḥibbān graded it *ṣaḥīḥ*.[^s1.181][^s1.182] When the Prophet ﷺ wished to honour a man with a gift, he gave him Zamzam water to drink, in a report whose chain al-Dimyāṭī graded sound.[^s1.182]
+The Prophet ﷺ called the water blessed and a food that nourishes;[^musl2473] another report adds "and a cure for sickness".[^s1.181] He is also reported to have said, "The water of Zamzam is for whatever it is drunk for,"[^s1.181] a ḥadīth that some of the masters grade sound, some *ḥasan* and some weak (see below).[^s1.182t] In another report it is the best water on the face of the earth, holding food and a cure for sickness; Ibn Ḥibbān graded it *ṣaḥīḥ*.[^s1.181][^s1.182] When the Prophet ﷺ wished to honour a man with a gift, he gave him Zamzam water to drink, in a report whose chain al-Dimyāṭī graded sound.[^s1.182]
 
 A further report makes not drinking one's fill of it a sign of the hypocrites: "The sign between us and the hypocrites is that they do not drink their fill of Zamzam." Its chains taken together are graded *ḥasan*.[^s1.191]
 

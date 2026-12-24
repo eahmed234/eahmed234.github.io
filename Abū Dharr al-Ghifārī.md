@@ -77,7 +77,7 @@ At the [[Fatḥ Makkah|Conquest of Makkah]] he carried the banner of Ghifār, wh
 
 ### Tabūk
 
-On the march to [[Ghazwat Tabūk|Tabūk]] Abū Dharr fell behind because his camel was slow. He finally took his baggage on his back and followed on foot.[^s5.443] He came into sight at midday, suffering from thirst. The Prophet ﷺ said, "Be Abū Dharr!", and when the people recognised him, said: "May Allāh have mercy on Abū Dharr: he walks alone, dies alone, and will be raised alone." On hearing his story he told him that Allāh had forgiven him a sin for every step he had taken to reach him.[^s5.444]
+On the march to [[Ghazwat Tabūk|Tabūk]] Abū Dharr fell behind because his camel was slow. He finally took his baggage on his back and followed on foot.[^s5.443] He came into sight at midday, suffering from thirst. The Prophet ﷺ said, "Be Abū Dharr!", and when the people recognised him, said: "May Allāh have mercy on Abū Dharr: he walks alone, dies alone, and will be raised alone." On hearing his story he told him that Allāh had forgiven him a sin for every step he had taken to reach him.[^s5.444] In [[Ibn Isḥāq]]'s version, with a weak chain, the words are that he "lives alone, dies alone and will be gathered alone";[^i7.109] al-Ḥākim declared the report sound, and [[al-Dhahabī]] sound with a gap in its chain.[^i7.109h]
 
 ## What the Prophet ﷺ said of him and to him
 
@@ -85,7 +85,7 @@ The Prophet ﷺ said: «ما أقلت الغبراء ولا أظلّت الخض�
 
 When Abū Dharr asked to be appointed to an office, the Prophet ﷺ struck him on the shoulder and said that he was weak, that office was a trust, and that on the Day of Resurrection it was disgrace and regret except for one who took it by right and discharged its duties.[^musl1825] He also told him: "I love for you what I love for myself: do not take command over two, and do not take charge of an orphan's property."[^musl1826] When Abū Dharr once taunted a man about his mother, the Prophet ﷺ told him that he was a man with Jāhiliyyah in him and charged him to feed and clothe his servants as himself. Abū Dharr was later seen at al-Rabadhah with his servant boy dressed in a garment like his own.[^bukh30]
 
-Abū Dharr also reported that the Prophet ﷺ said that the nearest to him in seat on the Day of Resurrection would be whoever left the world as he had been when the Prophet ﷺ left him in it. The report goes on: "By Allāh, there is not one of you but has become caught up in something of it, except me."[^i7.108]
+Abū Dharr also reported that the Prophet ﷺ said that the nearest to him in seat on the Day of Resurrection would be whoever left the world as he had been when the Prophet ﷺ left him in it. The report goes on: "By Allāh, there is not one of you but has become caught up in something of it, except me." Its narrators are reliable, but the chain is broken between ʿIrāk b. Mālik and Abū Dharr; a connected route has a weak chain.[^i7.108]
 
 ## Knowledge and narration
 
@@ -113,8 +113,6 @@ In another report, he asked that after being washed and shrouded he be placed on
 - **His son.** The herdsman killed in the raid is not named in the accounts of [[Ibn Isḥāq]] and Muslim; since [[Ibn Saʿd]] says that Abū Dharr's son was killed in the expedition of Dhū Qarad, Ibn Ḥajar thinks that he was the herdsman, whose wife was captured.[^i2.337] In the ḥadīth of ʿImrān b. Ḥuṣayn, Abū Dharr's wife took the camel al-ʿAḍbāʾ from the enemy and rode it, whereas [[Salamah b. al-Akwaʿ]]'s has the Prophet ﷺ riding al-ʿAḍbāʾ home.[^s5.107]
 - **His arrival in Madīnah and the brotherhood.** One report pairs him in the [[al-Muʾākhāh|brotherhood]] with [[al-Mundhir b. ʿAmr]]. Al-Wāqidī rejected this because Abū Dharr came only after Badr and Uḥud.[^s3.365] The answer given is that the pairings were renewed as people arrived.[^s3.367][^s3.368] Al-Wāqidī also placed his coming after [[Ghazwat al-Khandaq|al-Khandaq]].[^s5.185]
 - **Deputy in Madīnah.** For [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]] Ibn Isḥāq names him, while [[al-Wāqidī]], Ibn Saʿd and [[Ibn Hishām]] name ʿUthmān.[^s5.175] Al-Ṣāliḥī notes that Ibn Isḥāq's view does not fit his own dating of that campaign before al-Khandaq.[^s5.185] For [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]] Ibn Hishām names him, others [[Zayd b. Ḥārithah]], and it is also said Numaylah b. ʿAbdillāh.[^s4.344] For the [[ʿUmrat al-Qaḍāʾ]] al-Balādhurī names him, al-Wāqidī and Ibn Saʿd name Abū Ruhm, and Ibn Hishām ʿUwayf b. al-Aḍbaṭ.[^s5.189]
-- **The report of [[Tabūk]].** The version in which he "lives alone, dies alone and will be gathered alone" comes from Ibn Isḥāq with a weak chain.[^i7.109] Al-Ḥākim declared it sound, and [[al-Dhahabī]] sound with a gap in its chain.[^i7.109h]
-- **The report on nearness.** Ibn Ḥajar judges its narrators reliable but its chain broken between ʿIrāk b. Mālik and Abū Dharr; a connected route has a weak chain.[^i7.108]
 - **His death.** It is also said that Ibn Masʿūd and his companions arrived only after Abū Dharr had died, and washed and buried him.[^b10.257] Al-Madāʾinī says that Ibn Masʿūd died in Madīnah shortly afterwards.[^i7.109]
 - **Al-Shām under ʿUmar.** A report puts him on campaign there under [[Yazīd b. Abī Sufyān]].[^b11.648] Al-Bukhārī judged it defective, as it is not known that Abū Dharr came to al-Shām in ʿUmar's time.[^b11.649]
 
