@@ -2854,3 +2854,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · K1657 — Ibn Masʿūd's two rakʿahs does not itself name Minā (only the chapter does); reading taken: not used in the note
 - 2026-12-24 · verify · S5.374.02 — «ويقال بل الجبل المشرق الأحمر هنا لك» is unclear as printed; reading taken: "it is said, rather as the red mountain overlooking there"
 - 2026-12-24 · fix · S 3:197, 3:201 — *Subul* numbers the pledge of the twelve the second and that of the seventy the third, against the vault's note titles "First" and "Second"; reading taken: Minā names neither by number
+
+## Abyssinia
+- 2026-12-24 · rewrite · S2.389.09 — «عمارة بن الوليد» is unvowelled; the two ledgers of the page and the notes differ (ʿUmārah / ʿAmmārah, the latter in al-Hijrah ilā al-Ḥabashah); reading taken: ʿUmārah
+- 2026-12-24 · rewrite · S2.364.05 / S2.369.12 — the port is printed «الشعيبية» in the text and «الشعيبة» in the gharīb; reading taken: al-Shuʿaybiyyah, as in the narrative
