@@ -72,7 +72,7 @@ Asked which mosque was founded on piety, the Prophet ﷺ struck the ground with 
 ## Differences of opinion
 
 ### The orphans and the price
-The orphans are called the sons of Rāfiʿ b. Abī ʿAmr of Banū al-Najjār.[^s3.335] [[Mūsā b. ʿUqbah]] made them sons of Rāfiʿ b. ʿAmr, while al-Zuhrī and [[Ibn Isḥāq]] made them sons of ʿAmr, which Ibn Ḥajar judged more probable; [[al-Suhaylī]] reconciled the two by taking them to be named after their grandfather.[^s3.343] Their guardian is also given as Muʿādh b. ʿAfrāʾ or [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]].[^s3.343] In one report the Prophet ﷺ refused the ground as a gift and bought it.[^s3.335] Al-Wāqidī said that he bought it from Banū ʿAfrāʾ for ten gold dinars, paid by Abū Bakr; other reports say that Asʿad compensated the boys with palm trees or that Abū Ayyūb undertook to satisfy them.[^s3.344]
+The orphans are called the sons of Rāfiʿ b. Abī ʿAmr of Banū al-Najjār.[^s3.335] [[Mūsā b. ʿUqbah]] made them sons of Rāfiʿ b. ʿAmr b. Abī ʿAmr, while al-Zuhrī and [[Ibn Isḥāq]] made them sons of ʿAmr, which Ibn Ḥajar judged more probable; [[al-Suhaylī]] reconciled the two by taking them to be named after their grandfather.[^s3.343] Their guardian is also given as Muʿādh b. ʿAfrāʾ or [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]].[^s3.343] In one report the Prophet ﷺ refused the ground as a gift and bought it.[^s3.335] Al-Wāqidī said that he bought it from Banū ʿAfrāʾ for ten gold dinars, paid by Abū Bakr; other reports say that Asʿad compensated the boys with palm trees or that Abū Ayyūb undertook to satisfy them.[^s3.344]
 
 ### The mosque founded on piety
 [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that most scholars take the mosque of Qurʾān 9:108 to be that of Qubāʾ, though it is also said to be the mosque of al-Madīnah, and that the truth is that both were founded on piety. Al-Dāwūdī and al-Suhaylī likewise held both to be so founded, al-Suhaylī adding that the words "from the first day" require Qubāʾ.[^s5.471] The editor of *Ṣaḥīḥ Muslim* regards the ḥadīth of the pebbles as an explicit text for the mosque of al-Madīnah.[^musl1398b]
@@ -84,7 +84,7 @@ The words about the garden have been read as meaning that the spot is like a gar
 On the exception of al-Masjid al-Ḥarām, al-Shāfiʿī and the majority held that prayer there is better than prayer in the Prophet's mosque, and Mālik that prayer in the Prophet's mosque is better by less than a thousand.[^musl1394b] A report of [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] from the Prophet ﷺ makes prayer in al-Masjid al-Ḥarām better by a hundred prayers.[^s12.352] Which of the two mosques is superior is disputed, though al-Qāḍī ʿIyāḍ said there is no disagreement that the site of the Prophet's ﷺ grave is the best spot on earth.[^s12.353] Al-Nawawī held that the merit belongs to the mosque as it was in the Prophet's time, not to later additions.[^musl1394b] In another report the Prophet ﷺ said: "If this mosque of mine were built as far as Ṣanʿāʾ, it would be my mosque."[^s12.351]
 
 ### Journeys to the three mosques
-It is disputed whether the ḥadīth of the three journeys is a prohibition or merely a statement.[^s12.352] Al-ʿIrāqī held that it concerns mosques alone, so that travel for knowledge, trade or visiting is not covered.[^s12.353]
+It is disputed whether the ḥadīth of the three journeys is a prohibition or merely a statement.[^s12.352] Al-ʿIrāqī held that one of the best ways of reading it is that it concerns mosques alone, so that travel for knowledge, trade or visiting is not covered.[^s12.353]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
