@@ -16,7 +16,7 @@ aliases:
 kunya: Abū Khālid
 clan: Banū Asad b. ʿAbd al-ʿUzzā
 tribe: Quraysh
-birth: "Inside the Kaʿbah, thirteen years before the Year of the Elephant; by another account, five years before the Prophet's ﷺ birth"
+birth: "Inside the Kaʿbah, thirteen years before the Year of the Elephant"
 death: "50, 54, 58 or 60 AH"
 father: Ḥizām b. Khuwaylid
 mother: Ṣafiyyah, Fākhitah or Zaynab (disputed)
@@ -41,7 +41,7 @@ primary_source: "*al-Iṣābah*, no. 1805 (2:97–98)"
 He was Ḥakīm b. Ḥizām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy al-Asadī.[^i2.97] Khālid b. Ḥizām was his brother.[^i2.196] Of his sons, Ḥizām narrated ḥadīth from him, and Hishām died a long time before him.[^i2.97][^i6.422]
 
 ## Birth and life before Islam
-Ḥakīm was born inside the Kaʿbah.[^i2.98][^musl1532] His mother had entered it on a visit when labour came upon her, and she delivered him on a leather mat.[^b11.274] He said that his birth was thirteen years before the Year of the Elephant, and that he was old enough to understand when [[ʿAbd al-Muṭṭalib]] wanted to slaughter his son ʿAbdullāh. According to [[al-Wāqidī]], his birth was five years before that of the Prophet ﷺ.[^i2.98]
+Ḥakīm was born inside the Kaʿbah.[^i2.98][^musl1532] His mother had entered it on a visit when labour came upon her, and she delivered him on a leather mat.[^b11.274] He said that his birth was thirteen years before the Year of the Elephant, and that he was old enough to understand when [[ʿAbd al-Muṭṭalib]] wanted to slaughter his son ʿAbdullāh. According to [[al-Wāqidī]], this incident was five years before the birth of the Prophet ﷺ.[^i2.98]
 
 His father was killed in the war of [[Ḥarb al-Fijār|al-Fijār]], at which Ḥakīm was present.[^i2.98] The war ended in a peace by which blood-money was to be paid for the slain of [[Banū Hawāzin|Hawāzin]], and forty men, Ḥakīm among them, were handed to Hawāzin as hostages. When Banū ʿĀmir b. Ṣaʿṣaʿah saw the hostages in their hands, they forwent the blood and released them.[^s2.152]
 
