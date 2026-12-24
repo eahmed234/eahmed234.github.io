@@ -2,9 +2,8 @@
 title: Sūrat al-Kāfirūn
 arabic: سورة الكافرون
 aliases:
-  - Sūrat al-Ikhlāṣ al-Thāniyah
-  - al-Munābadhah
-  - Sūrat al-Muqashqishah
+  - Surah al-Kafirun
+  - The Unbelievers
 type: text
 tags:
   - text
@@ -13,43 +12,34 @@ tags:
   - sabab_al_nuzul
   - tawhid
   - unverified
-period: Makkan (during the early public Daʿwah around the Kaʿbah)
+surah_number: 109
+period: "Makkah, before the command to fight"
 primary_source: "*Subul al-Hudā*, 2:425"
 ---
 
 # Sūrat al-Kāfirūn (سورة الكافرون)
-*The Declaration of Ultimate Disavowal from Polytheism and Compromise*
 
-## 1. Overview and Context
-**Sūrat al-Kāfirūn** is the decisive Makkan revelation establishing absolute theological demarcation between pure Islamic monotheism (*Tawḥīd*) and pagan idolatry (*Shirk*), shutting the door permanently against theological compromise, religious syncretism, or mutual concession (*Subul al-Hudā*, 2:425).
+*The sūrah sent down after a proposal that each side worship what the other worshipped*
 
-Classically known alongside Sūrat al-Ikhlāṣ as *al-Muqashqishatān* (the two cleansers of hypocrisy and polytheism), it was revealed in response to an official pagan delegation that attempted to strike an alternating religious pact with the Prophet ﷺ (*Subul al-Hudā*, 2:425).
+Sūrat al-Kāfirūn ("The Unbelievers") is the sūrah of the Qurʾān that opens "Say: O unbelievers". It came down after four men who were elders among their people proposed to the Prophet ﷺ that he worship their gods for a year and that they worship his God for a year.[^s2.425]
 
-## 2. Occasion of Revelation (*Sabab al-Nuzūl*)
-Imām al-Ṣāliḥī records from Ibn ʿAbbās, Saʿīd b. Mīnā, Wahb b. Munabbih, and Ibn Isḥāq that a delegation of the foremost elders of Quraysh confronted the Messenger of Allāh ﷺ while he was circumambulating the Kaʿbah (*Subul al-Hudā*, 2:425). 
+## Occasion of revelation
 
-This delegation comprised four paramount leaders:
-- **al-Aswad b. al-Muṭṭalib**
-- **al-Walīd b. al-Mughīrah**
-- **Umayyah b. Khalaf**
-- **al-ʿĀṣ b. Wāʾil al-Sahmī**
+Al-Aswad b. al-Muṭṭalib, al-Walīd b. al-Mughīrah, [[Umayyah b. Khalaf]] and al-ʿĀṣī b. Wāʾil al-Sahmī, elders among their people, accosted the Messenger of Allāh ﷺ while he was circling the Kaʿbah. They offered him wealth that would make him the richest man in [[Makkah al-Mukarramah|Makkah]], and whatever women he wished in marriage, if he would stop reviling their gods. If he would not, they had one further proposal: that he worship their gods for a year and they worship his God for a year. In one wording they said: "Come, Muḥammad, let us worship what you worship and you worship what we worship, so that we and you share in the matter. If what we worship is better than what you worship, you will have taken your share of it, and if what you worship is better than what we worship, we will have taken our share of it." Allāh then sent down "Say: O unbelievers".[^s2.425]
 
-They proposed:
-> «هَلُمَّ يَا مُحَمَّدُ فَلْنَعْبُدْ مَا تَعْبُدُ وَتَعْبُدُ مَا نَعْبُدُ، فَنَشْتَرِكُ نَحْنُ وَأَنْتَ فِي الْأَمْرِ، فَإِنْ كَانَ الَّذِي نَعْبُدُهُ خَيْرًا مِمَّا تَعْبُدُ كُنْتَ قَدْ أَخَذْتَ مِنْهُ بِحَظِّكَ، وَإِنْ كَانَ الَّذِي تَعْبُدُ خَيْرًا مِمَّا نَعْبُدُ كُنَّا قَدْ أَخَذْنَا مِنْهُ بِحَظِّنَا!»
-> *"Come, O Muḥammad! Let us worship what you worship, and you worship what we worship, so that we and you share equally in this matter! If what we worship is better than what you worship, you will have taken your share of it; and if what you worship is better than what we worship, we will have taken our share of it!"* (*Subul al-Hudā*, 2:425).
+## Meaning of the verses
 
-In another wording, they proposed that the Prophet ﷺ worship their idols for an entire year, and they would worship his God for an entire year (*Subul al-Hudā*, 2:425).
+The words "I do not worship what you worship" refer to the present: the Prophet ﷺ did not worship their idols, and they did not then worship what he worshipped, Allāh alone. "Nor will I be a worshipper of what you have worshipped, nor will you be worshippers of what I worship" refer to the future, for Allāh knew that those addressed would not believe. In the closing words, "For you your religion, and for me my religion", their religion is polytheism and his is Islam. This was before he was commanded to fight.[^s2.425]
 
-## 3. Divine Verdict & Linguistic Analysis
-In immediate and unequivocal repudiation of their proposal, Allāh revealed the entire sūrah:
+## Recitation in prayer
 
-> «قُلْ يَا أَيُّهَا الْكَافِرُونَ ۝ لَا أَعْبُدُ مَا تَعْبُدُونَ ۝ وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ ۝ وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ ۝ وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ ۝ لَكُمْ دِينُكُمْ وَلِيَ دِينِ»
-> *"Say: 'O disbelievers! I do not worship what you worship. Nor are you worshippers of what I worship. Nor will I be a worshipper of what you have worshipped. Nor will you be worshippers of what I worship. For you is your religion, and for me is my religion.'"* (*Subul al-Hudā*, 2:425).
+The Prophet ﷺ recited this sūrah and [[Sūrat al-Ikhlāṣ]] in the two *rakʿahs* prayed before the dawn prayer (*rakʿatā al-fajr*).[^musl726] In the account of the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], Jaʿfar b. Muḥammad relates that his father used to say that the Prophet ﷺ recited the same two sūrahs in the two *rakʿahs* at the Maqām of Ibrāhīm ﵊; Jaʿfar did not know his father to have mentioned it except from the Prophet ﷺ.[^musl1218]
 
-### Classical Exegesis of the Structure
-Imām al-Ṣāliḥī elucidates the linguistic precision and purpose behind the repetition:
-- «لَا أَعْبُدُ مَا تَعْبُدُونَ»: *I do not in the present state worship what you worship of idols.*
-- «وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ»: *Nor do you in the present state worship what I worship, namely Allāh alone.*
-- «وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ»: *Nor will I ever in the future worship what you worship.*
-- «وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ»: *Nor will you ever in the future worship what I worship,* for Allāh in His eternal knowledge knew that those particular individuals would die in unbelief without accepting Islam (*Subul al-Hudā*, 2:425).
-- «لَكُمْ دِينُكُمْ وَلِيَ دِينِ»: *To you your idolatry, and to me my Islam.* This declaration of disavowal was revealed prior to the divine command of armed struggle (*Subul al-Hudā*, 2:425).
+## References
+
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+
+[^s2.425]: *Subul al-Hudā*, 2:425; the occasion of revelation is from Ibn ʿAbbās, Saʿīd b. Mīnā, Wahb and Ibn Isḥāq.
+[^musl726]: *Ṣaḥīḥ Muslim*, no. 726, from [[Abū Hurayrah]] ﵁.
+[^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
