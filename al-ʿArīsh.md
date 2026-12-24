@@ -2,39 +2,63 @@
 title: al-ʿArīsh
 arabic: العريش
 aliases:
-  - The Prophetic Command Booth
+  - Arish
+  - al-Arish
+  - The shelter of the Prophet at Badr
 type: place
 tags:
   - place
   - badr
   - 2-ah
   - unverified
-location: "The nearer slope (al-ʿUdwah al-Dunyā) at [[Badr]]"
-built_by: "The Anṣār, at the counsel of [[Saʿd b. Muʿādh]] ﵁"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 36–37)"
+location: "A hill overlooking the battlefield at [[Badr]]"
+primary_event: "[[Ghazwat Badr al-Kubrā]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 30–53)"
 ---
 
 # al-ʿArīsh (العريش)
-*The Command Booth of the Messenger of Allāh ﷺ at Badr*
+*The shelter of the Messenger of Allāh ﷺ at Badr*
 
-## 1. What It Was
-A shelter of palm branches raised for the Prophet ﷺ on the nearer slope at **[[Badr]]**, on the
-counsel of **[[Saʿd b. Muʿādh]]** ﵁ — who proposed it so that, should the day go against them, the
-Prophet ﷺ would have a mount and a position from which to withdraw to the Anṣār still in Madīnah. Saʿd
-and a guard stood over it.
+**Al-ʿArīsh** was the shelter built for the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ on a hill overlooking the battlefield at [[Badr]].[^s4.30] The [[Ghazwat Badr al-Kubrā|battle]] was fought on 17 Ramaḍān in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]].[^s4.79][^i4.156] The word *ʿarīsh* means anything in which one takes shade.[^s5.487]
 
-## 2. What Happened There
-It was inside al-ʿArīsh, with **[[Abū Bakr al-Ṣiddīq]]** ﵁ beside him, that the Prophet ﷺ made the
-supplication of the battle — weeping and pressing his Lord until his cloak slipped from his
-shoulders, and Abū Bakr ﵁ urged him to relent. The answer was the descent of the angelic legions
-under Jibrīl ﵊ (*Subul al-Hudā*, 4:36–37).
+## Building
 
-This is the occasion of **[[Sūrat al-Anfāl]]** (8:9–10):
-> ﴿إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ﴾
-> *"When you were seeking help of your Lord, and He answered you…"*
+[[Saʿd b. Muʿādh]] ﵁ asked the Messenger of Allāh ﷺ whether they should not build him an *ʿarīsh* to stay in, and keep his mounts ready beside him, while they met the enemy. If Allāh gave them victory, that was what they wished; if it went otherwise, he could mount and join those of their people who were behind them. Some who had stayed behind, he said, loved the Prophet ﷺ no less than those present, and would not have stayed had they thought that he would meet with war. The Prophet ﷺ praised him and prayed for good for him. The shelter was then built. He was in it with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and no one else, and Saʿd stood at its door girded with his sword.[^s4.30]
 
-The dispute over the spoils afterward set the young men who had charged the enemy against those who
-had guarded the standards and the ʿArīsh — the occasion of 8:1.
+## During the battle
 
-## 3. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 36–37.
+On the day of Badr, after straightening the ranks of his Companions, the Messenger of Allāh ﷺ returned to the shelter. He then woke and said: "Rejoice, Abū Bakr, Allāh's help has come to you; this is Jibrīl holding the rein of his horse and leading it, with the dust on its front teeth."[^s4.35] In the shelter, with Abū Bakr alone, he implored his Lord for the victory promised him, saying: "O Allāh, if this band perishes today, You will not be worshipped on earth." Abū Bakr said: "Messenger of Allāh, enough of your imploring your Lord; Allāh will fulfil what He promised you."[^s4.36]
+
+According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the Prophet ﷺ was in a tent (*qubbah*) on the day of Badr when he said: "O Allāh, I implore You for Your covenant and Your promise; O Allāh, if You will, You will not be worshipped after this day." Abū Bakr took his hand and said: "Enough, O Messenger of Allāh, for you have pressed your Lord." He came out in armour, saying: "The host will be routed and will turn their backs. Rather, the Hour is their appointed time, and the Hour is more grievous and more bitter" (al-Qamar 54:45–46).[^bukh2915]
+
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, in an account that does not name the place, relates that the Prophet ﷺ faced the qiblah with his hands stretched out, calling on his Lord until his cloak fell from his shoulders. Abū Bakr put it back, held him from behind and told him that Allāh would fulfil His promise. Allāh then sent down the verse "When you sought help of your Lord and He answered you" ([[Sūrat al-Anfāl|al-Anfāl]] 8:9) and reinforced him with the angels.[^musl1763]
+
+In another report, Abū Bakr told him: "By Allāh, Allāh will surely help you and brighten your face." The Messenger of Allāh ﷺ nodded off for a moment in the shelter and woke, and Allāh sent down a thousand angels, following one another, at the sides of the enemy.[^s4.37]
+
+He came out of the shelter in armour and urged the people to fight.[^s4.44] He and Abū Bakr, who had striven in the shelter with supplication and entreaty, then fought in person.[^s4.45]
+
+## After the rout
+
+When the enemy had been routed, the Messenger of Allāh ﷺ returned to the shelter girded with his sword. A group of the [[al-Anṣār|Anṣār]] guarded him for fear that the enemy would return,[^s4.48] and Saʿd b. Muʿādh stood at its door, also girded with his sword.[^s4.49] As the Muslims took captives, the Prophet ﷺ saw in Saʿd's face that he disliked what they were doing, and remarked on it. Saʿd agreed: this was the first blow that Allāh had struck the people of *shirk*, and great slaughter was dearer to him than sparing men.[^s4.53]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+
+[^bukh2915]: *Ṣaḥīḥ al-Bukhārī*, no. 2915.
+[^musl1763]: *Ṣaḥīḥ Muslim*, no. 1763.
+[^s4.30]: *Subul al-Hudā*, 4:30.
+[^s4.35]: *Subul al-Hudā*, 4:35, from Ibn Isḥāq and Ibn al-Mundhir.
+[^s4.36]: *Subul al-Hudā*, 4:36, from Ibn Isḥāq.
+[^s4.37]: *Subul al-Hudā*, 4:37, from al-Bayhaqī.
+[^s4.44]: *Subul al-Hudā*, 4:44.
+[^s4.45]: *Subul al-Hudā*, 4:45.
+[^s4.48]: *Subul al-Hudā*, 4:48, from Ibn Isḥāq.
+[^s4.49]: *Subul al-Hudā*, 4:49.
+[^s4.53]: *Subul al-Hudā*, 4:53, from Ibn Isḥāq.
+[^s4.79]: *Subul al-Hudā*, 4:79.
+[^s5.487]: *Subul al-Hudā*, 5:487.
+[^i4.156]: *al-Iṣābah*, 4:156.
