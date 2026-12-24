@@ -2845,3 +2845,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghaṭafān
 - 2026-12-24 · rewrite · S6.295, S6.375 — the delegations of Banū Thaʿlabah and Banū ʿAbs are not said on the page to be the clans of Ghaṭafān (ʿAbs is also a clan of al-Azd, S5.357.02); reading taken: both delegations left out of the note
 - 2026-12-24 · verify · S6.185.02, S6.185.05 — Abū Qatādah's party is sixteen men counting him in one report and fourteen in another; reading taken: both numbers given, without saying whether the fourteen include him
+
+## Banū Asad
+- 2026-12-24 · ledger · S6.266.06 — «عبد الله بن أوفى» as printed; reading taken: ʿAbdullāh b. Awfā
+- 2026-12-24 · ledger · S6.34.04, S6.34.06 — «لعبيدة» and «فتفرون» look like misprints; reading taken: "far", and "you will expose yourselves"
+- 2026-12-24 · ledger · S6.77.24, S6.77.26 — «علينا بلادهم» read as «عليا»; the sentence on the lookout is garbled; reading taken: its middle left untranslated
+- 2026-12-24 · ledger · S4.364.41 — the print has «طلحة بن خويلد» where 6:34 and 6:266 have «طليحة»; reading taken: the print kept in the snippet, Ṭulayḥah in English
