@@ -1782,6 +1782,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.122.02 — the print has «تخالفت» (likely «تحالفت»); reading taken: a note does not use the clause
 - 2026-12-23 · ledger · S11.124.13 — «وكان يتجه نجدا غربا» is unintelligible; reading taken: not used
 - 2026-12-23 · ledger · S11.126.11 — the third objection prints «مجير نفسه» and the answers break off (S11.127.01); reading taken: only what is legible, and no number of those who returned
+- 2026-12-23 · verify · S11.127.01 — «فإن مقاتلهم لخلع الطاعة» is broken and can be read two ways; reading taken: the answer concerned a casting off of obedience, without saying who fought whom
+- 2026-12-23 · verify · S11.126.16 — that some Khawārij turned back is stated only in the section heading, not in the report as printed; reading taken: stated, with no number
 - 2026-12-23 · ledger · S11.127.02 — the section heading and report print «يغزي», «أقوى» for «يقرئ», «أقرئ»; reading taken: taught recitation, as al-Bukhārī (K6830.01)
 - 2026-12-23 · ledger · S11.129.07 — the chain prints «عن أبي هريرة … عن أبي بريدة», and the report «أماضي»; reading taken: a note names no narrator, "take a case to him"
 - 2026-12-23 · ledger · S11.131.05 — «بداوية», and in S11.131.06 «الحوخة», «القتيبة», are garbled; reading taken: forelock for the first, the others not used
