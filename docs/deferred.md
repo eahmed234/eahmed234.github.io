@@ -2508,3 +2508,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · rewrite · S10.216.01 / S10.220.01 / S11.84.02 — the son killed by the lion is printed as ʿUtbah, Lahab and ʿUtaybah; reading taken: all reported, with al-Ṣāliḥī's verdict for ʿUtaybah
 - 2026-12-24 · rewrite · S4.67.14 — «ثلاثا» with no unit; reading taken: "three (the unit is not stated)"
+- 2026-12-24 · verify · S4.67.14 — same «ثلاثا»; reading taken now (replacing the line above): "for three days or nights", without narrating what the page omits
