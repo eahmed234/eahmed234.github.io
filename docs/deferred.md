@@ -3038,3 +3038,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.227.04, S7.227.05 — «علق عليها العلق» and «هذا المتاع» are unclear; reading taken: the first as the hanging of the drawing tackle, the second left untranslated
 - 2026-12-24 · ledger · S7.230.03, S7.231.02 — the third *tanbīh* is headed «بئر إهاب», Ibn Baṭṭāl's sentence is broken, and the print has «لبني عمار» (against «بني غفار», 11:280) and «لعينها»; reading taken: kept as printed, nothing supplied
 - 2026-12-24 · ledger · S11.280.01 — the chain prints «عن أم سلمة» where *al-Iṣābah* 2:448 has «عن أبي سلمة»; reading taken: the chain is given only from Bishr b. Bashīr
+- 2026-12-24 · rewrite · S 4:372 — Quraysh camped for al-Khandaq at «مجتمع الأسيال من رومة»; the page does not say this is the well or its site; reading taken: the note does not mention the camp
