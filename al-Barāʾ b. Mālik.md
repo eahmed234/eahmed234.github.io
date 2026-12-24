@@ -43,7 +43,7 @@ He had a fine voice and used to chant *rajaz* verses for the Messenger of Allāh
 
 ## The oath that is fulfilled
 
-The Prophet ﷺ said: "Many a one dishevelled and dust-covered, to whom no heed is paid, were he to swear an oath by Allāh, Allāh would fulfil it; among them is al-Barāʾ b. Mālik."[^i1.414] In another wording he spoke of the weak who are held of no account, wearing two ragged garments.[^s10.98] [[Abū Hurayrah]] ﵁ also narrated from him the saying about a dishevelled man turned away from doors whose oath Allāh would fulfil, without naming al-Barāʾ.[^musl2622]
+[[Abū Hurayrah]] ﵁ narrated that the Prophet ﷺ said: "Many a dishevelled one, turned away from doors, were he to swear an oath by Allāh, Allāh would fulfil it."[^musl2622] In another report he named al-Barāʾ: "Many a one dishevelled and dust-covered, to whom no heed is paid, were he to swear an oath by Allāh, Allāh would fulfil it; among them is al-Barāʾ b. Mālik."[^i1.414] A further wording, which also names him, speaks of the weak who are held of no account, wearing two ragged garments.[^s10.98]
 
 ## After the Prophet's ﷺ death
 
@@ -51,21 +51,27 @@ The Prophet ﷺ said: "Many a one dishevelled and dust-covered, to whom no heed 
 
 On the day of al-Yamāmah [[Khālid b. al-Walīd]] ﵁ said to him, "Rise, Barāʾ." He mounted his horse, praised Allāh and said: "People of [[al-Madīnah al-Munawwarah|al-Madīnah]], there is no Madīnah for you today; there is only Allāh alone and Paradise." He charged, the people charged with him, and the people of al-Yamāmah were routed.[^i1.413][^i1.414]
 
-The Muslims drove their enemy into a walled garden in which was Musaylimah.[^i1.413] al-Barāʾ said, "Company of Muslims, throw me to them."[^i1.413] He was raised on leather shields lifted with spears and thrown over the wall,[^b9.469] and he fought them alone until he opened the gate. The Muslims entered, and Allāh killed Musaylimah.[^i1.413][^b9.333] al-Barāʾ had eighty-odd wounds from arrows and blows. He was carried to his quarters to be treated, and Khālid stayed with him for a month.[^i1.413]
+Anas also told of an encounter in which the Muslims turned in flight while Khālid and al-Barāʾ stood firm. Khālid told al-Barāʾ to rise, the two mounted, and Khālid addressed the Muslims: "There is nothing but Paradise, and there is no way to al-Madīnah." He then charged with them and routed the polytheists.[^b10.132]
 
-He also struck and felled Muḥakkam al-Yamāmah, then took his sword and fought with it until it broke.[^i1.414] al-Barāʾ related that on the day of Musaylimah he met a huge man called Ḥimār al-Yamāmah, who held a white sword. He struck at the man's legs, the man toppled onto his back, and al-Barāʾ took the sword, which broke at the first blow.[^i1.414]
+The Muslims drove their enemy into a walled garden in which was Musaylimah.[^i1.413] al-Barāʾ said, "Company of Muslims, throw me to them."[^i1.413] He was raised on leather shields lifted with spears and thrown over the wall,[^b9.469] and he fought them alone until he opened the gate. The Muslims entered, and Allāh killed Musaylimah.[^i1.413][^b9.333] In one report he killed ten or more before he opened the gate.[^b9.333] al-Barāʾ had eighty-odd wounds from arrows and blows. He was carried to his quarters to be treated, and Khālid stayed with him for a month.[^i1.413]
 
-It is related that when he saw war a shivering would seize him, and men would sit on his back while he shook until he wet his trousers; then he would spring up like a lion.[^b9.468]
+He also struck and felled Muḥakkam al-Yamāmah, then took Muḥakkam's sword and fought with it until it broke.[^i1.414] al-Barāʾ related that on the day of Musaylimah he met a huge man called Ḥimār al-Yamāmah, who held a white sword. He struck at the man's legs, and it was as though he had missed him; the man toppled onto his back, and al-Barāʾ took the man's sword and sheathed his own; the captured sword broke at the first blow.[^i1.414]
+
+When he saw war a shivering would seize him, and men would sit on his back while he shook until he wet his trousers; then he would spring up like a lion.[^b9.468]
 
 ### The wish for martyrdom
 
 Anas once came in to him while he was singing and told him that Allāh had given him something better in its place. al-Barāʾ answered: "Do you fear that I will die on my bed? No, by Allāh, Allāh would not deprive me of that, when I have killed a hundred on my own, besides those in whose killing I shared."[^i1.413]
 
-While he and Anas were at one of the enemy's fortresses, the defenders were letting down hooks on heated chains and hauling men up, and they caught Anas. al-Barāʾ came forward onto the wall, seized the chain and did not let go until he had cut the rope. The flesh was gone from his hand and its bones showed, and Allāh saved Anas by this.[^i1.414]
+While he and Anas were at one of the enemy's fortresses, the defenders were letting down hooks on heated chains and hauling men up, and they caught Anas. al-Barāʾ came forward until he could be seen on the wall, seized the chain and did not let go until he had cut the rope. The flesh was gone from his hand and its bones showed, and Allāh saved Anas by this.[^i1.414]
 
 ### Tustar
 
-At the siege of Tustar al-Barāʾ killed a hundred men in single combat, besides those he killed otherwise.[^b10.59] On the day of Tustar, in the land of Persia, the Muslims fell back. They asked him to swear an oath upon his Lord. He said: "I adjure You, O Lord, to grant us their shoulders and to join me to Your Prophet." He charged with the people, killed the Marzubān of al-Zārah, one of the great men of the Persians, and took his spoils. The Persians were routed, and al-Barāʾ was killed.[^i1.414] In another account he first asked only for victory, which was granted; when the two sides met again at the bridge of al-Sūs and the Muslims suffered badly, he asked for victory and to be joined to the Prophet ﷺ.[^s10.98]
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ wrote to [[Abū Mūsā al-Ashʿarī]] ﵁ at al-Baṣrah to send a large force to al-Ahwāz under Suhayl b. ʿAdī, with al-Barāʾ among those with him.[^b10.58] At the siege of Tustar al-Barāʾ killed a hundred men in single combat, besides those he killed otherwise.[^b10.59]
+
+On the day of Tustar, in the land of Persia, the Muslims fell back. They asked him to swear an oath upon his Lord. He said: "I adjure You, O Lord, to grant us their shoulders and to join me to Your Prophet." He charged with the people, killed the Marzubān of al-Zārah, one of the great men of the Persians, and took his spoils. The Persians were routed, and al-Barāʾ was killed.[^i1.414]
+
+In another account the Muslims reminded him that the Prophet ﷺ had said Allāh would fulfil his oath. He first asked only for victory, which was granted. When the two sides met again at the bridge of al-Sūs and the Muslims suffered badly, he asked for victory and to be joined to the Prophet ﷺ; the Muslims charged, the Persians were routed, and al-Barāʾ was martyred.[^s10.98] In yet another, the Muslims asked him, as one whose prayer was answered, to swear the oath in the last advance of the siege, and he said: "O Allāh, rout them for us, and grant me martyrdom."[^b10.59]
 
 His brother Anas narrated from him.[^i1.413]
 
@@ -73,7 +79,7 @@ His brother Anas narrated from him.[^i1.413]
 
 **His mother.** Abū Ḥātim held that al-Barāʾ was Anas's brother through their father. [[Ibn Saʿd]] held that he was his full brother, their mother being Umm Sulaym. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] questions this: al-Barāʾ's brother through his mother was Sharīk b. Saḥmāʾ, whose mother was Saḥmāʾ, whereas Anas's mother was without disagreement Umm Sulaym.[^i1.412]
 
-**The year of his death.** He was martyred on the day of the fortress of Tustar in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, in the year 20; it is also said before that, and in the year 23.[^i1.413] Sayf b. ʿUmar's account places the taking of Tustar by force in the year 17.[^b10.34][^b10.57] Sayf also mentioned that al-Hurmuzān was the one who killed him.[^i1.413]
+**The year of his death.** He was martyred on the day of the fortress of Tustar in the caliphate of ʿUmar ﵁, in the year 20; it is also said before that, and in the year 23.[^i1.413] Sayf b. ʿUmar's account places the taking of Tustar by force in the year 17.[^b10.34][^b10.57] Sayf also mentioned that al-Hurmuzān was the one who killed him.[^i1.413]
 
 ## References
 
@@ -94,4 +100,6 @@ His brother Anas narrated from him.[^i1.413]
 [^b9.469]: *al-Bidāyah wa-l-Nihāyah*, 9:469.
 [^b10.34]: *al-Bidāyah wa-l-Nihāyah*, 10:34.
 [^b10.57]: *al-Bidāyah wa-l-Nihāyah*, 10:57.
+[^b10.58]: *al-Bidāyah wa-l-Nihāyah*, 10:58.
 [^b10.59]: *al-Bidāyah wa-l-Nihāyah*, 10:59.
+[^b10.132]: *al-Bidāyah wa-l-Nihāyah*, 10:132.
