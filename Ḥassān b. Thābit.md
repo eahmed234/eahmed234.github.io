@@ -50,7 +50,7 @@ His poem in the same report includes the lines "You satirised Muḥammad, and I 
 
 The Prophet ﷺ said to him, "Ḥassān, answer on behalf of the Messenger of Allāh. O Allāh, support him with the Holy Spirit."[^bukh453][^musl2485] On the day of [[Ghazwat Banī Qurayẓah|Qurayẓah]] the Prophet ﷺ told him to satirise the polytheists, for Jibrīl was with him.[^bukh4124] The Prophet ﷺ used to set up a pulpit for him in [[al-Masjid al-Nabawī|the mosque]], on which he stood and satirised those who satirised the Prophet ﷺ, and said that the Holy Spirit was with Ḥassān so long as he defended him.[^i2.56]
 
-[[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] said that Ḥassān surpassed other poets in three things: he was the poet of the [[al-Anṣār|Anṣār]] in the Jāhiliyyah, the poet of the Prophet ﷺ in the days of prophethood, and the poet of all Yaman in Islam.[^i2.55] The Prophet's ﷺ poets who defended him against the unbelievers of Quraysh were three: Ḥassān, Ibn Rawāḥah and Kaʿb.[^s11.396]
+Abū ʿUbaydah said that Ḥassān surpassed other poets in three things: he was the poet of the [[al-Anṣār|Anṣār]] in the Jāhiliyyah, the poet of the Prophet ﷺ in the days of prophethood, and the poet of all Yaman in Islam.[^i2.55] The Prophet's ﷺ poets who defended him against the unbelievers of Quraysh were three: Ḥassān, Ibn Rawāḥah and Kaʿb.[^s11.396]
 
 ## Verses on the events of the time
 
@@ -78,7 +78,7 @@ When the Prophet ﷺ went out to al-Khandaq, he placed his womenfolk in Fāriʿ,
 
 ## After the Prophet's death
 
-Ḥassān composed odes on the death of the Messenger of Allāh ﷺ.[^b8.173] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ once passed him as he recited poetry in the mosque and looked at him; Ḥassān said that he used to recite there when one better than ʿUmar was in it, and called [[Abū Hurayrah]] to witness the Prophet's ﷺ prayer for him.[^bukh3212][^musl2485] Some people claim that he was among a group of the Anṣār who did not pledge allegiance to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁; [[al-Wāqidī]] states, on the contrary, that as far as is known none of the Anṣār held back without pledging.[^b10.421] In a report with a weak and broken chain, he went with Kaʿb b. Mālik and al-Nuʿmān b. Bashīr to ʿAlī and debated with him about the matter of ʿUthmān.[^i5.458] He also related that [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵁ pressed a difficult need of his with a commander until it was met.[^i4.123]
+Ḥassān composed odes on the death of the Messenger of Allāh ﷺ.[^b8.173] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ once passed him as he recited poetry in the mosque and looked at him; Ḥassān said that he used to recite there when one better than ʿUmar was in it, and called [[Abū Hurayrah]] to witness the Prophet's ﷺ prayer for him.[^bukh3212][^musl2485] Some people claim that he was among a group of the Anṣār who did not pledge allegiance to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁; [[al-Wāqidī]] states, on the contrary, that as far as is known none of the Anṣār held back without pledging.[^b10.421] In a report with a weak and broken chain, he went with Kaʿb b. Mālik and al-Nuʿmān b. Bashīr to ʿAlī and debated with him about the matter of ʿUthmān.[^i5.458] He also related that he and others took a difficult need to a commander, and that [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵁ pressed it until it was met.[^i4.123]
 
 ## Disputes
 
