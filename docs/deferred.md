@@ -459,6 +459,19 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · rewrite · I8.232.10 — the last words of Abū Bakr's reply are uncertain; reading taken: the note says only that he "asked for time regarding her with them"
 - 2026-12-15 · rewrite · I8.234.05 — «سفيان بن سعد»; reading taken: "according to one report", transmitter not named
 - 2026-12-15 · rewrite · I8.234.17 — «حمزة بنت عمرو»; reading taken: the name is left out of the list ("among others")
+- 2026-12-24 · ledger · S11.164.03 — the narrator is printed «علي بن (زيد)», a manuscript having «يزيد»; reading taken: ʿAlī b. Zayd
+- 2026-12-24 · ledger · S11.166.06 — «أم أهنى» and «ما تقول في أم هذه الجارية» (probably «أمر»); reading taken: Umm Ahnā as printed, "the matter of this girl"
+- 2026-12-24 · ledger · S11.166.08 — «فجاءت أمي من الأرجوحة» seems to lack a verb; reading taken: "my mother came (and took me) from the swing"
+- 2026-12-24 · ledger · S11.167.08 — a report "in the Musnad of Asmāʾ bint Yazīd" from «أسماء بنت عميس»; reading taken: both names as printed
+- 2026-12-24 · ledger · S11.168.04 — whether the remark on the Arabs and Shawwāl is still Abū ʿUbaydah's; reading taken: kept in the entry with the doubt noted
+- 2026-12-24 · ledger · S11.169.11 — «يحب الأطيبا» (11:181 has «إلا طيبا») and «قالت أيضا»; reading taken: "loved only what was good"
+- 2026-12-24 · ledger · S11.171.07 — «يتحدون», probably «يتحرون»; reading taken: "used to seek out ʿĀʾishah's day for their gifts"
+- 2026-12-24 · ledger · S11.174.03 — «طللت», probably «حللت»; reading taken: "released"
+- 2026-12-24 · ledger · S11.174.04 — the heading «الباب العشرون» stands inside the chapter's numbered sections; reading taken: part of this chapter
+- 2026-12-24 · ledger · S11.175.03 — «لا تلبث أن تصرع فصرعت», speaker's addressee and referent unclear; reading taken: left ambiguous
+- 2026-12-24 · ledger · S11.176.01 — «قال: وما قلت ذلك», probably «قالت»; reading taken: ʿĀʾishah's words
+- 2026-12-24 · ledger · S11.176.07 — the chain «عن عائشة (خاصين) عن أنس» is garbled; reading taken: as printed
+- 2026-12-24 · ledger · S11.178.09 — «أعطيت سبقا», probably «تسعا»; reading taken: "(nine things)" marked as a supplement
 
 ## Khadījah bint Khuwaylid
 
