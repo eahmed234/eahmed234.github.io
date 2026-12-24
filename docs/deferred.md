@@ -2533,3 +2533,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.284.03 — «عرابة» is not vowelled; reading taken: ʿArābah
 - 2026-12-24 · verify · I8.409.01, I1.412 — `Anas b. Mālik.md` (father, body) and `al-Barāʾ b. Mālik.md` link [[Mālik b. al-Naḍr]] for the father of Anas, a namesake of the Prophet's ﷺ ancestor; reading taken: this note says nothing of him; those two notes not edited, their links still to be removed
 - 2026-12-24 · fix · S1.284.05 — the sense of «واختبر قبيح أفعالها» within the saying is not certain; reading taken: the saying quoted as printed, only its closing advice given in English
+
+## Khabbāb b. al-Aratt
+- 2026-12-24 · ledger · I2.221.04–05 — it is unmarked whether «وأسلم قديما، وكان من المستضعفين» is still Ibn Saʿd's; reading taken: stated with no speaker named
+- 2026-12-24 · ledger · I2.221.06–07 — whether «وهو أول من أظهر إسلامه وعذب» is still al-Bāwardī's report; reading taken: only «سادس ستة» given as al-Bāwardī's
+- 2026-12-24 · ledger · I2.222.08 — «قال: وعاش ثلاثا وستين سنة» may be Ibn al-Khabbāb's or al-Ṭabarī's; reading taken: no speaker named
