@@ -14,43 +14,90 @@ tags:
   - hijaz
   - unverified
 lineage: "Hudhayl b. Mudrikah b. Ilyās b. Muḍar"
-territory: "The mountains of the Ḥijāz around Makkah, Nakhlah, and ʿUsfān"
-primary_source: "*Subul al-Hudā*, 2:178; 5:30–31; 6:40, 198"
+territory: "Places between ʿUsfān and Makkah, and ʿUranah near ʿArafah"
+notable_members:
+  - "[[ʿAbdullāh b. Masʿūd]]"
+primary_event:
+  - "[[Sariyyat al-Rajīʿ]]"
+  - "[[Ghazwat Banī Liḥyān]]"
+  - "[[Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ]]"
+primary_source: "*Subul al-Hudā*, 5:30–31; 6:36–45, 198"
 ---
 
 # Banū Hudhayl (بنو هذيل)
-*Hudhayl b. Mudrikah of Muḍar — Custodians of Suwāʿ and the Host of the Ḥijāz Mountains*
+*The tribe of Hudhayl b. Mudrikah of Muḍar, to which Banū Liḥyān belonged*
 
-## 1. Lineage and Ancestry
-**Banū Hudhayl** is an ancient and prominent North Arabian tribal confederation of Muḍar (*Subul al-Hudā*, 5:30; 6:198). 
+**Banū Hudhayl** were the descendants of Hudhayl b. [[Mudrikah b. Ilyās]] b. [[Muḍar b. Nizār|Muḍar]].[^s5.31] Their idol was Suwāʿ.[^bukh4920] A clan of theirs, Banū Liḥyān, attacked the Muslim party at [[Sariyyat al-Rajīʿ|al-Rajīʿ]],[^bukh4086] and the Prophet ﷺ marched against that clan in [[Ghazwat Banī Liḥyān]].[^s5.30]
 
-Their complete ancestral line ascends: **Hudhayl b. Mudrikah b. Ilyās b. Muḍar b. Nizār b. Maʿadd b. ʿAdnān** (*Subul al-Hudā*, 5:30). Through Mudrikah b. Ilyās, they share close paternal kinship with **[[Banū Kinānah]]** and **[[Quraysh]]** (*Subul al-Hudā*, 1:280; 5:30).
+## Lineage and lands
+Banū Liḥyān traced their name to Liḥyān b. Hudhayl.[^s5.31] The genealogist al-Hamdhānī held that they originated from remnants of Jurhum who entered Hudhayl and were counted among them.[^s6.50] Mudrikah, the father of Hudhayl, had the *kunyah* Abū Hudhayl, and was also called Abū Khuzaymah.[^s1.288] It is said that the mother of [[Luʾayy b. Ghālib]] was Salmā bint al-Ḥārith b. Tamīm b. Hudhayl, though she is also named as ʿĀtikah bint Yakhlud.[^s1.280]
 
-Major branches (*buṭūn*) of Hudhayl include:
-- **Banū Liḥyān**: Celebrated branch inhabiting the valleys around ʿUsfān and Ghurrān (*Subul al-Hudā*, 5:30).
-- **Banū Saʿd b. Hudhayl**: Renowned throughout Arabia for their unmatched mastery of classical Arabic poetry and marksmanship (*Subul al-Hudā*, 6:40).
+Al-Rajīʿ was a water of Hudhayl,[^s6.49] and Ghurān, a valley between Amaj and ʿUsfān, was where Banū Liḥyān lived.[^s6.51] Biʾr Maʿūnah, between [[Makkah al-Mukarramah|Makkah]] and ʿUsfān, is also described as lying in the lands of Hudhayl.[^s6.66]
 
-## 2. Pre-Islamic Devotion & The Idol Suwāʿ
-In the chronicle of pre-Islamic idol worship, Imām al-Ṣāliḥī records that Banū Hudhayl took the ancient idol **Suwāʿ** as their chief tribal deity (*Subul al-Hudā*, 2:178; 6:198):
-> «وَاتَّخَذَتْ هُذَيْلُ بْنُ مُدْرِكَةَ سُوَاعًا، كَانَ بِرُهَاطَ»
-> *"And Hudhayl b. Mudrikah adopted Suwāʿ, which was located at Ruhāṭ."* (*Subul al-Hudā*, 2:178; 6:198).
+## Before Islam
+Suwāʿ was one of the idols of the people of Nūḥ ﵊ that later came to the Arabs, and it belonged to Hudhayl.[^bukh4920] It was in the form of a woman.[^s6.198] It stood at Ruhāṭ, a large village on the sea coast three miles from Makkah, and was a place of pilgrimage.[^s6.198] According to Ibn al-Kalbī, the idol Manāt was also a rock belonging to Hudhayl, at Qudayd.[^musl1277b]
 
-Suwāʿ was an idol in the form of a woman, at Ruhāṭ, a large village on the sea coast three miles from Makkah, to which people made pilgrimage (*Subul al-Hudā*, 6:198).
+Some men of Hudhayl told Tubbaʿ, as he was returning to his country, of a house of treasure at Makkah, intending that he should perish, for they knew what befell those who meant it harm.[^s1.223] When Abrahah's men seized the herds around Makkah, [[Quraysh]], [[Banū Kinānah|Kinānah]], Hudhayl and others in the sanctuary thought of fighting him, but then saw that they had no power to do so.[^s1.217]
 
-## 3. Role Across Major Sīrah Milestones
+In the Prophet's ﷺ childhood, a diviner of Hudhayl at Dhū al-Majāz, seeing him with [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]], cried out to Hudhayl and stirred people against him; he soon lost his reason and died an unbeliever.[^s1.388]
 
-### The Treachery of al-Rajīʿ
-In the month of Ṣafar, tribesmen of Banū Liḥyān from Hudhayl sought retribution for the death of their chieftain Sufyān b. Khālid b. Nubayḥ (*Subul al-Hudā*, 6:40). They colluded with ʿAḍal and al-Qārah to lure an expedition of Muslim instructors from Madīnah. 
+## Sufyān b. Khālid
+The Prophet ﷺ learned that Sufyān b. Khālid b. Nubayḥ of Hudhayl, of the Liḥyān branch, who camped at ʿUranah and its neighbourhood, meant to gather forces against him. He sent [[ʿAbdullāh b. Unays al-Juhanī|ʿAbdullāh b. Unays]] ﵁ to kill him.[^s6.36] ʿAbdullāh did so and brought his head to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.37] ʿUranah is near [[ʿArafāt|ʿArafah]].[^s6.37]
 
-When the companions reached the well of al-Rajīʿ near ʿUsfān, approximately two hundred fighters of Banū Liḥyān ambushed them, resulting in the martyrdom of **[[ʿĀṣim b. Thābit]]**, **[[Marthad b. Abī Marthad al-Ghanawī]]**, and the capture and execution of **[[Khubayb b. ʿAdī]]** and Zayd b. al-Dathinah (*Subul al-Hudā*, 6:40–41).
+## Al-Rajīʿ
+In Ṣafar of the year three came the expedition of al-Rajīʿ.[^s6.39] According to one account of its cause, Banū Liḥyān went after the killing of Sufyān to the clans of ʿAḍal and al-Qārah and gave them camels to ask the Prophet ﷺ for Companions to teach Islam, so that some could be killed and others sold to Quraysh.[^s6.40] In the account of [[Abū Hurayrah]] ﵁, the Prophet ﷺ sent a party as scouts under [[ʿĀṣim b. Thābit]] ﵁. Between ʿUsfān and Makkah, Banū Liḥyān were told of them and pursued them with about a hundred archers.[^bukh4086] Another report puts the number at about two hundred men.[^s6.40] According to Abū Maʿshar, it was a woman of Hudhayl pasturing sheep who recognised from their date-stones that the travellers came from Yathrib.[^s6.40]
 
-### The Expedition of Banū Liḥyān (Ghazwat Banī Liḥyān)
-Deeply grieved by the betrayal of his companions at al-Rajīʿ, the Messenger of Allāh ﷺ marched personally at the head of two hundred warriors directly into the rugged mountain territory of Banū Liḥyān at Ghurrān near ʿUsfān (*Subul al-Hudā*, 5:30). Upon hearing of the approaching Muslim force, Banū Liḥyān fled into the mountain summits (*Subul al-Hudā*, 5:30).
+The pursuers surrounded the party and promised not to kill them if they came down. ʿĀṣim refused the protection of an unbeliever, and he was killed with arrows among seven men. [[Khubayb b. ʿAdī]], Zayd b. al-Dathinah and a third man, ʿAbdullāh b. Ṭāriq, came down on a covenant. The captors bound them with their bowstrings, and the third was killed when he refused to go with them.[^bukh4086][^s6.41] Hudhayl wanted ʿĀṣim's head to sell to Sulāfah bint Saʿd, whose two sons he had killed at [[Ghazwat Uḥud|Uḥud]], but a swarm of hornets or bees protected the body.[^s6.41][^s6.51]
 
-### The Demolition of Suwāʿ (Sariyyat ʿAmr b. al-ʿĀṣ)
-Following the Conquest of Makkah in Ramaḍān, the Prophet ﷺ dispatched **[[ʿAmr b. al-ʿĀṣ]]** ﵁ to eradicate the idol of Hudhayl at Ruhāṭ (*Subul al-Hudā*, 6:198). 
+Khubayb and Zayd were taken to Makkah and sold.[^bukh4086] Their sellers were two men of Hudhayl, Zuhayr and Jāmiʿ; [[Ibn Hishām]] says they exchanged them for two captives of Hudhayl.[^s6.41] Both captives were afterwards killed.[^s6.42] [[Ḥassān b. Thābit]] ﵁ said in verse that Hudhayl had been shamed by what happened to Khubayb and ʿĀṣim.[^i3.461]
 
-When ʿAmr arrived at the shrine, the hereditary guardian (*al-sādin*) warned him: *"You cannot destroy it; you will be prevented!"* ʿAmr retorted: *"Woe to you! Does it hear or see?"* ʿAmr shattered the idol into pieces, demolished the treasure house, and upon seeing its total impotence, the guardian renounced idolatry and embraced Islam (*Subul al-Hudā*, 6:198).
+## The expedition against Banū Liḥyān
+The Prophet ﷺ grieved intensely for those killed at al-Rajīʿ. Giving out that he intended al-Shām, so as to catch Banū Liḥyān off guard, he set out with two hundred men and twenty horses and pressed on to Ghurān, where his Companions had been killed, and prayed for them. Banū Liḥyān fled to the mountain tops, and neither he nor the detachments he sent out could lay hands on any of them.[^s5.30] The date of the expedition is disputed: [[Ibn Saʿd]] and others place it in the sixth year, Ibn Ḥazm holds that the fifth is correct, and some put it in the fourth.[^s5.30][^s5.31]
 
-## 4. Prominent Figures
-- **[[ʿAbdullāh b. Masʿūd]]** ﵁: The venerable Companion, custodian of the Prophet's secrets, and master Qurʾānic exegete belonged to the Banū Hudhayl tribe (*Subul al-Hudā*, 4:199; 11:400).
+## The Conquest and after
+On the day of the [[Fatḥ Makkah|Conquest of Makkah]], some of Hudhayl joined the men of Quraysh and Banū Bakr who gathered in arms at al-Khandamah, swearing that Muḥammad ﷺ would never enter Makkah by force. [[Khālid b. al-Walīd]] ﵁ fought them, and four men of Hudhayl were among the dead.[^s5.228]
+
+In the year of the Conquest [[Banū Khuzāʿah|Khuzāʿah]] killed a man of Banū Layth in return for one of their own.[^bukh112] In another report, the day after the Conquest they killed a man of Hudhayl, a polytheist.[^s5.256] He was Junaydib b. al-Adlaʿ, who had killed a man of Aslam in the Jāhiliyyah, and [[Khirāsh b. Umayyah]] stabbed him.[^s5.255][^s5.256] The Prophet ﷺ told Khuzāʿah to stop killing, said that he would pay the dead man's blood money, and reproached Khirāsh.[^s5.256]
+
+In Ramaḍān of the year eight, during the campaign of the Conquest, the Prophet ﷺ sent [[ʿAmr b. al-ʿĀṣ]] ﵁ to [[Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ|destroy Suwāʿ]]. ʿAmr broke the idol, its treasury was demolished and found empty, and its custodian submitted to Allāh.[^s6.198]
+
+On the march to [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], at Baḥrat al-Rughāʾ, the Prophet ﷺ had a man of Banū Layth put to death for killing a man of Hudhayl; according to [[Ibn Isḥāq]] it was the first retaliation for blood carried out in Islam.[^s5.382] At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] he annulled the blood claims of the Jāhiliyyah, beginning with one owed to his own kin: that for the son of [[Rabīʿah b. al-Ḥārith]], who had been nursing among [[Banū Saʿd]] when Hudhayl killed him.[^musl1218]
+
+## Members
+The Companion [[ʿAbdullāh b. Masʿūd]] ﵁ was of Hudhayl, through Saʿd b. Hudhayl.[^i4.199]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+
+[^bukh112]: *Ṣaḥīḥ al-Bukhārī*, no. 112.
+[^bukh4086]: *Ṣaḥīḥ al-Bukhārī*, no. 4086.
+[^bukh4920]: *Ṣaḥīḥ al-Bukhārī*, no. 4920, from Ibn ʿAbbās.
+[^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
+[^musl1277b]: *Ṣaḥīḥ Muslim*, no. 1277, editor's note (taḥqīq).
+[^s1.217]: *Subul al-Hudā*, 1:217.
+[^s1.223]: *Subul al-Hudā*, 1:223, from Ibn Isḥāq and others.
+[^s1.280]: *Subul al-Hudā*, 1:280.
+[^s1.288]: *Subul al-Hudā*, 1:288.
+[^s1.388]: *Subul al-Hudā*, 1:388, from Ibn Saʿd.
+[^s5.30]: *Subul al-Hudā*, 5:30.
+[^s5.31]: *Subul al-Hudā*, 5:31.
+[^s5.228]: *Subul al-Hudā*, 5:228.
+[^s5.255]: *Subul al-Hudā*, 5:255, from al-Zuhrī and al-Wāqidī.
+[^s5.256]: *Subul al-Hudā*, 5:256.
+[^s5.382]: *Subul al-Hudā*, 5:382.
+[^s6.36]: *Subul al-Hudā*, 6:36.
+[^s6.37]: *Subul al-Hudā*, 6:37.
+[^s6.39]: *Subul al-Hudā*, 6:39.
+[^s6.40]: *Subul al-Hudā*, 6:40.
+[^s6.41]: *Subul al-Hudā*, 6:41.
+[^s6.42]: *Subul al-Hudā*, 6:42.
+[^s6.49]: *Subul al-Hudā*, 6:49.
+[^s6.50]: *Subul al-Hudā*, 6:50.
+[^s6.51]: *Subul al-Hudā*, 6:51.
+[^s6.66]: *Subul al-Hudā*, 6:66.
+[^s6.198]: *Subul al-Hudā*, 6:198.
+[^i3.461]: *al-Iṣābah*, no. 4365 (3:461).
+[^i4.199]: *al-Iṣābah*, no. 4970 (4:199).

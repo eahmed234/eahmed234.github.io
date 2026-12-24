@@ -3022,3 +3022,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū ʿAbd al-Ashhal
 - 2026-12-24 · ledger · M1392.02 — the matn prints «بني عبد الحارث بن الخزرج», which the editor's note (M1392.04) gives from al-Qāḍī as the transmitters' error for «بني الحارث»; reading taken: the entry keeps the print and M1392.04 records the correction
+
+## Banū Hudhayl
+- 2026-12-24 · rewrite · S6.40.01 / S 6:36 — 6:40 places Banū Liḥyān's plot for al-Rajīʿ (Ṣafar, year three) after the killing of Sufyān, while 6:36 dates the setting out against Sufyān to Muḥarram at the head of thirty-five months; reading taken: the note gives no date for the expedition against Sufyān and states the sequence only as one account of the cause
