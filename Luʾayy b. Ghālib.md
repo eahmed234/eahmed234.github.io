@@ -43,7 +43,7 @@ Luʾayy had seven sons:[^s1.280]
 - Sāmah, whose descendants are Banū Nājiyah in ʿUmān.[^s1.280]
 - Khuzaymah, whose clan is known as ʿĀʾidhat Quraysh.[^s1.280]
 - Saʿd, whose clan is known as Bunānah.[^s1.280]
-- al-Ḥārith, whose descendants are called Jusham. Jusham was a slave of Luʾayy, and the name came from that slave's fostering.[^s1.280]
+- al-Ḥārith, whose descendants are called Jusham. Jusham was a slave of Luʾayy who brought al-Ḥārith up, and the slave's name prevailed over him.[^s1.280]
 - ʿAwf, whose descendants belong to [[Ghaṭafān]].[^s1.280]
 
 The lines of Kaʿb and ʿĀmir are the pure line of Luʾayy.[^s1.280] Hishām b. al-Kalbī held that their descent is pure without doubt, unlike that of Sāmah and ʿAwf, about which there is dispute, and that they are the [[Quraysh]] of the valley bed.[^s5.73]
