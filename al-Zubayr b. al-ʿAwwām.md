@@ -140,7 +140,7 @@ When the Muhājirūn gathered to Abū Bakr, ʿAlī, al-Zubayr and those with the
 
 al-Zubayr was present at al-Yarmūk and at the conquest of Egypt.[^s11.312] At al-Yarmūk the Companions asked him to charge so that they might charge with him, and he did.[^bukh3721] He never held a governorship or the collection of *kharāj*; he served only on campaign with the Prophet ﷺ, or with Abū Bakr, ʿUmar and ʿUthmān.[^bukh3129] The dying ʿUmar named him among the six with whom the Messenger of Allāh ﷺ had been pleased when he died, and in the consultation al-Zubayr gave his say to ʿAlī.[^bukh3700]
 
-He was among those who defended ʿUthmān.[^b10.481] After the pledge to ʿAlī, he, Ṭalḥah and other leading Companions asked him to exact retribution for ʿUthmān's blood, and al-Zubayr asked for the governorship of al-Kūfah.[^b10.426] The two then went to Makkah, with ʿAlī's leave to make ʿumrah,[^b10.427] and with ʿĀʾishah to al-Baṣrah.[^bukh7100] Their rising was in pursuit of vengeance for ʿUthmān's blood, and from it came the battle of [[Waqʿat al-Jamal|the Camel]].[^i4.465]
+He was among those who defended ʿUthmān.[^b10.481] After the pledge to ʿAlī, he, Ṭalḥah and other leading Companions asked him to exact retribution for ʿUthmān's blood, and al-Zubayr asked for the governorship of al-Kūfah, so that he might bring ʿAlī troops from there.[^b10.426] al-Zubayr and Ṭalḥah then went to Makkah, with ʿAlī's leave to make ʿumrah,[^b10.427] and with ʿĀʾishah to al-Baṣrah.[^bukh7100] Their rising was in pursuit of vengeance for ʿUthmān's blood, and from it came the battle of [[Waqʿat al-Jamal|the Camel]].[^i4.465]
 
 ## Death
 
