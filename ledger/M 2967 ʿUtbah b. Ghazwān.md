@@ -2,7 +2,7 @@
 
 - pages read: M 2967 (all three routes, and the editor's notes).
 - taḥqīq: the editor's notes; only the identification of Saʿd b. Mālik is ledgered (M2967.10).
-- feeds: ʿUtbah b. Ghazwān
+- feeds: Saʿd b. Abī Waqqāṣ, ʿUtbah b. Ghazwān
 - skipped: chains; the glosses of single words.
 - unsettled: none.
 

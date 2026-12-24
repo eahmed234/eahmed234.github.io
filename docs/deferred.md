@@ -476,12 +476,23 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Saʿd b. Abī Waqqāṣ
 
+- 2026-12-24 · fix · I 3:64 (I3.64.05) — «استعاذ لها سعد» reads oddly after the shot and may be a misprint for «استقاد لها»; reading taken: the saying omitted from the note
+
+- 2026-12-24 · verify · K3925.01 — the report names «سعد» with no nasab; reading taken: emigration stated from B11.284.01, and the arrival before the Prophet ﷺ given of "a Saʿd, with no further name"
+
 - 2026-12-15 · rewrite · I 3:62 — «وقيل ست. وقيل سبع. وقيل ثمان. والثاني أشهر» gives no tens and names no year; reading taken: tens understood from 51, and "the second" is 56
 - 2026-12-15 · ledger · I3.63.11 — «شريك … أخو بني عامر بن سعد … أن أباه» has no clear referent; reading taken: omitted from the note
 - 2026-12-15 · ledger · I3.63.03 — the speaker of «فقال: قطع الله يديك» is unnamed; reading taken: omitted from the note
+- 2026-12-24 · ledger · B11.283.02 — age at Islam: seventeen (*al-Bidāyah*, reported) against nineteen (S11.315.05); reading taken: both kept, *Subul* leading
+- 2026-12-24 · ledger · M1748.12 — the print references «ووصينا الإنسان بوالديه حسنا. وإن جاهداك…» to Luqmān 15, though the opening words may not be that verse's; reading taken: the verse given by its words as quoted, with no sūrah number
 - 2026-12-15 · fix · I 3:64 — «كما تجمع الذرة» may be the ant (*dharrah*) or a grain (*dhurah*), the print being unvocalised; reading taken: "as the ant gathers", the verb being active and feminine
 - 2026-12-15 · rewrite · S 8:485 — the subject of «أتى … يعوده» and of «خلف … رجلا» is unnamed; reading taken: "a man was left over Saʿd with the words…", no speaker named
 - 2026-12-15 · rewrite · I 3:61 — «ويقال له ابن وهيب» has an open referent; reading taken: kept as printed in the lineage
+- 2026-12-24 · ledger · S11.315.11 — «رمي يوم أحد ألف سهم» may be active («رمى», he shot) or passive; reading taken: "a thousand arrows were shot", no archer named
+- 2026-12-24 · ledger · S11.315.21 — the sense of «لا يجد في قلبه لأحد من المسلمين شيئا لا يقوله» is obscure; reading taken: rendered literally, best left out of the note
+- 2026-12-24 · ledger · S11.315.23 — «في رواية» after «كما رواه مسلم» may or may not be Muslim's report; reading taken: "in a report", no collector named
+- 2026-12-24 · ledger · S11.315.24 — «لنعلمن» is likely a misprint for «لتعلمن»; reading taken: "[know] that"
+- 2026-12-24 · rewrite · S11.315.03–04 — *Subul* ends the lineage «بن كلاب بن عبد مناف» and says it meets the Prophet's ﷺ at ʿAbd Manāf; reading taken: the lineage of *al-Iṣābah*, to Kilāb, and nothing said of where the two meet
 
 ## Saʿīd b. Zayd
 
