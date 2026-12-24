@@ -45,7 +45,7 @@ The Slander took place on the expedition against [[Ghazwat Banī al-Muṣṭaliq
 
 ## The head-coverings (24:31)
 
-When Allāh sent down "Let them draw their head-coverings over their bosoms", the women of the first [[al-Muhājirūn|Muhājirūn]] tore their wrappers and covered themselves with them; ʿĀʾishah ﵂ prayed for mercy on them.[^bukh4758]
+When Allāh sent down "Let them draw their head-coverings over their bosoms", the first emigrant women (the [[al-Muhājirūn|Muhājirāt]]) tore their wrappers and covered themselves with them; ʿĀʾishah ﵂ prayed for mercy on them.[^bukh4758]
 
 ## The slave girls of Ibn Ubayy (24:33)
 

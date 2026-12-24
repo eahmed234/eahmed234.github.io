@@ -67,4 +67,4 @@ Masrūq (after Ḥassān had come in to ʿĀʾishah and recited verses): "Do you
 
 ### K4758.01 · matn · plain
 > يرحم الله نساء المهاجرات الأول، لما أنزل الله ﴿وليضربن بخمرهن على جيوبهن﴾ شققن مروطهن فاختمرن به
-ʿĀʾishah: "May Allāh have mercy on the women of the first Muhājirūn": when Allāh sent down "Let them draw their head-coverings over their bosoms", the women of the first Muhājirūn tore their wrappers and covered themselves with them.
+ʿĀʾishah: "May Allāh have mercy on the first emigrant women (*al-Muhājirāt*)": when Allāh sent down "Let them draw their head-coverings over their bosoms", they tore their wrappers and covered themselves with them.
