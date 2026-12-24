@@ -507,7 +507,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Banū Ghifār]] — *Abū Dharr's people, half of whom accepted Islam before the Hijrah and the rest after it*
 - [[Banū Tamīm]] — *The tribe whose delegation vied with the Muslims in speeches and verse*
 - [[Banū Ḥanīfah]] — *The people of al-Yamāmah from whom came Thumāmah b. Uthāl and Musaylimah the Liar*
-- [[Daws]] — *The southern mountain tribe of Yemen brought to Islam by al-Ṭufayl b. ʿAmr*
+- [[Daws]] — *The people of al-Azd whom al-Ṭufayl b. ʿAmr called to Islam*
 - [[Ghaṭafān]] — *The Bedouin confederates of Najd (Khandaq & Khaybar)*
 - [[Banū Kalb]] — *Quḍāʿah of the northern marches around [[Dūmat al-Jandal]]*
 - [[Banū Khuzāʿah]] — *Tihāmah confederates and allies of the Prophetic mission*

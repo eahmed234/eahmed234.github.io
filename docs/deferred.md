@@ -2164,6 +2164,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.278.32 — «أبو حذيفة بن عقبة» looks like a slip for «بن عتبة»; reading taken: kept as printed in the snippet, a note calls him Abū Ḥudhayfah and gives no nasab from this page
 - 2026-12-24 · rewrite · K5088, I8.278.32 — whether Sālim's wife was Hind or Fāṭimah bint al-Walīd, or the two are one woman, is not settled on these pages; reading taken: the note gives both names and does not identify them
 
+## Daws
+- 2026-12-24 · rewrite · I7.348.01 — the Dawsī lineage is printed «دوس بن عدنان بن عبد الله»; reading taken: "ʿAdnān", as printed
+- 2026-12-24 · rewrite · M116 / S 2:418 — al-Ṭufayl emigrated when the Prophet ﷺ did (Muslim) against his staying with Daws until after al-Khandaq (Subul); reading taken: Muslim's first, the other as "another report", neither reconciled
+- 2026-12-24 · fix · I 3:424 (I3.424.11) — «حاكما على دوس» can mean ruler or judge; reading taken: "*ḥākim* (ruler or judge) over Daws"
+
 ## ʿUkkāshah b. Miḥṣan
 - 2026-12-24 · ledger · I4.440.09 — the Umm Qays report prints «قال» (masculine) after her name; reading taken: the words are hers
 - 2026-12-24 · ledger · I4.440.11 — «قيل» before the martyrdom in the riddah fighting may or may not cover the killer; reading taken: both kept as "it is said"
