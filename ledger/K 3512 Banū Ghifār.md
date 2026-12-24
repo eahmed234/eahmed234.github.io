@@ -32,6 +32,10 @@ The Prophet ﷺ answered that, by Him in Whose hand is his soul, they were bette
 > «أسلم وغفار وشيء من مزينة وجهينة أو قال شيء من جهينة أو مزينة خير عند الله أو قال يوم القيامة من أسد وتميم وهوازن وغطفان.»
 Aslam, Ghifār and some of Muzaynah and Juhaynah are better with Allāh, or on the Day of Resurrection, than Asad, Tamīm, Hawāzin and Ghaṭafān.
 
+### M2522.01 · matn · plain
+> أن الأقرع بن حابس جاء إلى رسول الله صلى الله عليه وآله وسلم. فقال: إنما بايعك سراق الحجيج من أسلم وغفار ومزينة. وأحسب جهينة
+al-Aqraʿ b. Ḥābis came to the Messenger of Allāh ﷺ and said: "Only the robbers of the pilgrims from Aslam, Ghifār and Muzaynah have pledged allegiance to you" (and, the narrator thinks, Juhaynah).
+
 ### M2473.01 · matn · plain
 > خرجنا من قومنا غفار. وكانوا يحلون الشهر الحرام.
 Abū Dharr said: "We left our people Ghifār; they used to treat the sacred month as lawful."
