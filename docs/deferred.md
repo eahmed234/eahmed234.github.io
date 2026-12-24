@@ -2028,3 +2028,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I7.114.06–07 — which son was ʿAlī's secretary (ʿAbdullāh or ʿUbaydullāh as printed), and «فأعتقه» after al-ʿAbbās against the gift to the Prophet ﷺ; reading taken: "a son of his", "had belonged to al-ʿAbbās"
 - 2026-12-23 · rewrite · S6.239.03–09 — the Abū Rāfiʿ whom ʿAlī left over the fifth on the Yaman expedition is not identified on the page; reading taken: left out of the note
 - 2026-12-23 · rewrite · S11.361.07–14 — the Abū Rāfiʿ narrating ʿUmar's army against the Romans is not identified; reading taken: left out
+- 2026-12-23 · verify · S11.406.01 — the page does not say that this Rāfiʿ (Abū al-Bahī) is the second Abū Rāfiʿ of I 7:113–114; reading taken: reported side by side as "likewise reported", not identified
+- 2026-12-23 · verify · S11.98.12 — the sentence lacks the word for what the good news about al-ʿAbbās was; reading taken: not cited for the news of his Islam
