@@ -480,7 +480,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Banū Taym]] — *The aristocratic clan of civil arbitration and family of [[Abū Bakr al-Ṣiddīq]]*
 - [[Banū Makhzūm]] — *The military leaders and cavalry aristocracy of Quraysh*
 - [[Banū Jumaḥ]] — *The custodians of divination arrows and prominent opponents turned sincere believers*
-- [[Banū Sahm]] — *The magistrates of civil decrees and financial custodians*
+- [[Banū Sahm]] — *A clan of Quraysh in Makkah*
 - [[Banū ʿĀmir b. Luʾayy]] — *Noble suburban clan of Quraysh, kin of Suhayl b. ʿAmr and Sawdah bint Zamʿah*
 
 ### The Anṣār of Yathrib
