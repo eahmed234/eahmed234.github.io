@@ -32,6 +32,10 @@ Ubayy: I was in the mosque; a man came in to pray and recited in a way I rejecte
 > فلما رأى رسول الله صلى الله عليه وآله وسلم ما قد غشيني ضرب في صدري. ففضت عرقا.
 (Ubayy, when doubt had come over him:) When the Messenger of Allāh ﷺ saw what had overcome me, he struck me on the chest, and I broke into a sweat.
 
+### M820.03 · matn · plain
+> أرسل إلي: أن اقرإ القرآن على حرف. فرددت إليه: أن هون على أمتي. فرد إلي الثانية: اقرأه على حرفين. فرددت إليه: أن هون على أمتي. فرد إلي الثالثة: اقرأه على سبعة أحرف
+(The Prophet ﷺ then said to Ubayy:) "Word was sent to me: recite the Qurʾān in one *ḥarf*. I replied: make it easy for my community. The second answer came: recite it in two *ḥarf*s. I replied: make it easy for my community. The third answer came: recite it in seven *ḥarf*s."
+
 ### M762.01 · matn · plain
 > ووالله! إني لأعلم أي ليلة هي. هي الليلة التي أمرنا بها رسول الله صلى الله عليه وآله وسلم بقيامها. هي ليلة صبيحة سبع وعشرين.
 Ubayy, on the Night of Decree, swore that he knew which night it was: the night the Messenger of Allāh ﷺ had ordered them to stand in prayer, the night whose morning is that of the twenty-seventh.
