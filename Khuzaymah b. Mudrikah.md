@@ -36,7 +36,7 @@ Khuzaymah was a man of noble character who showed much favour to people, and it 
 
 ## Family and descendants
 
-His sons are named as Kinānah, Asad "al-mukannā", Asadah (a man), ʿAbdullāh and al-Hūn.[^s1.287] [[ʿAbdullāh b. Jaḥsh]] ﵁ traced his lineage to Asad b. Khuzaymah,[^s2.310] and [[Muḥraz b. Naḍlah]] ﵁ was one of [[Banū Asad]] b. Khuzaymah.[^s5.104] Al-Qārah, a tribe proverbial for its archery, belonged to the descendants of al-Hūn b. Khuzaymah.[^s2.412] Banū al-Hūn were also counted among the Aḥābīsh.[^s5.82]
+His sons are named as Kinānah, Asad, Asadah (a man), ʿAbdullāh and al-Hūn.[^s1.287] [[ʿAbdullāh b. Jaḥsh]] ﵁ traced his lineage to Asad b. Khuzaymah,[^s2.310] and [[Muḥraz b. Naḍlah]] ﵁ was one of [[Banū Asad]] b. Khuzaymah.[^s5.104] Al-Qārah, a tribe proverbial for its archery, belonged to the descendants of al-Hūn b. Khuzaymah.[^s2.412] Banū al-Hūn were also counted among the Aḥābīsh.[^s5.82]
 
 ## The dispute over his wife
 
