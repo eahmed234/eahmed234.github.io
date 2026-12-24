@@ -4,68 +4,61 @@ arabic: فروة بن عمرو الجذامي
 type: person
 tags:
   - person
-  - sahabi
   - martyr
-  - yemen
   - judham
   - byzantine
   - unverified
 aliases:
   - Farwah b. ʿAmr b. al-Nāqidah
   - Farwah b. ʿĀmir al-Judhāmī
+  - Farwah b. Nufāthah
   - Governor of Maʿān
-birth: Before Hijrah
-death: Around the Prophetic era (Martyred at ʿAfrāʾ, Palestine)
-clan: Judhām
-tribe: Qaḥṭān (Yemen)
-role: Byzantine Governor of Maʿān, Early Convert of Greater Syria, & First Martyr of the Northern Frontier
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (5:295, no. 7035); [[Subul al-Hudā war-Rashād]] (vol. 6, p. 391; vol. 7, p. 403)"
+nisbah: al-Bunānī al-Judhāmī
+tribe: Judhām
+death: Killed by the Romans after they learned of his Islam
+death_place: A water in Palestine called ʿAfrāʾ
+role: Governor for the Romans over the neighbouring Arabs
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (5:295, no. 7035); [[Subul al-Hudā war-Rashād]] (6:391)"
 ---
 
 # Farwah b. ʿAmr al-Judhāmī (فروة بن عمرو الجذامي)
-*Byzantine Governor of Maʿān, Pioneer Believer of Greater Syria, and Crucified Martyr of the Northern Frontier*
+*The Roman governor of Maʿān who was killed for accepting Islam*
 
-> [!NOTE] Primary Sourcing & Biographical Provenance
-> Sourced directly from al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī's ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]***, vol. 5, p. 295 (entry 7035), and Imām Muḥammad b. Yūsuf al-Ṣāliḥī's ***[[Subul al-Hudā war-Rashād]]***, vol. 6, p. 391; vol. 7, p. 403.
+Farwah b. ʿAmr al-Judhāmī was a governor for the Romans over the Arabs adjoining them, who accepted Islam in the Prophet's ﷺ lifetime and sent him word of it with a gift.[^i5.295][^s6.391] When the Romans learned of his Islam they imprisoned him and killed him.[^i5.295] It has not been transmitted that he met the Prophet ﷺ.[^i5.295]
 
----
+## Name
+He was Farwah b. ʿAmr b. al-Nāqidah al-Bunānī al-Judhāmī.[^i5.295] He is also called Farwah b. ʿĀmir, though Ibn ʿAmr is the better-known form.[^i5.295] One manuscript of *al-Iṣābah* reads al-Nāqirah for his grandfather's name.[^i5.295n] Another view of his father's name is Nufāthah,[^i5.327] and Farwah b. Nufāthah, also called Ibn Nubātah and Ibn Naʿāmah, is identified with him.[^i5.296] He is distinct from the Farwah of Salūl, being of Judhām.[^i5.327]
 
-## 1. Lineage & Administrative Station
-Farwah b. ʿAmr belonged to the prominent southern Arab tribe of **Judhām** (*Subul al-Hudā*, 6:391; *al-Iṣābah*, 5:295).
-- **Full Genealogy**: Farwah b. ʿAmr (and in some transmissions b. ʿĀmir) b. al-Nāqidah al-Bunnānī al-Judhāmī (*al-Iṣābah*, 5:295).
-- **Imperial Governor of Maʿān**: Prior to his conversion, he served as the appointed Roman/Byzantine prefect (*ʿāmil li-Qayṣar*) presiding over the Arab border tribes in the strategic southern Syrian outpost of **Maʿān** and the adjacent marches of al-Balqāʾ and Palestine (*Subul al-Hudā*, 6:391).
+## Governorship and Islam
+His dwelling was Maʿān and the country around it in al-Shām.[^s6.391] He sent a messenger to the Prophet ﷺ with the news of his Islam and gave him a white mule.[^s6.391]
 
----
+Another account is set in the time when the Prophet ﷺ, having returned from [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] in Dhū al-Ḥijjah 6 AH, sent messengers to the kings to call them to Islam. It makes Farwah Caesar's governor over ʿAmmān in al-Balqāʾ. He wrote to the Prophet ﷺ of his Islam and sent a gift with a man of his people, Masʿūd b. Saʿd. The Prophet ﷺ read the letter, accepted the gift and rewarded the messenger with five hundred dirhams.[^i6.79]
 
-## 2. Conversion to Islam & Gift to the Prophet ﷺ
-When the call of the Messenger of Allāh ﷺ reached Greater Syria (*al-Shām*), Farwah embraced Islam in his heart, recognizing the truth of the Prophetic mission (*Subul al-Hudā*, 6:391).
-- **The Emissary & The White Mule**: Ibn Isḥāq transmitted that Farwah dispatched a personal messenger to the Messenger of Allāh ﷺ formally conveying his conversion to Islam (*Subul al-Hudā*, 6:391; *al-Iṣābah*, 5:295). Along with his letter of submission, he presented the Prophet ﷺ with a prized white mule (*baghlah bayḍāʾ*), identified as **al-Fiḍḍah** (and by some authorities linked to the steed al-Luḥayf) (*Subul al-Hudā*, 6:391; 7:403).
-- **Acceptance by the Prophet ﷺ**: The Messenger of Allāh ﷺ welcomed his emissary, accepted his conversion and gifts, and prayed for him (*Subul al-Hudā*, 6:391; *al-Iṣābah*, 6:79).
+## Gifts to the Prophet ﷺ
+Several of the Prophet's ﷺ mounts are reported to have been gifts from Farwah:
 
----
+- A horse called al-Luḥayf, sent from the land of al-Balqāʾ.[^s11.418]
+- A mule called Fiḍḍah, which the Prophet ﷺ gave to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^s11.421]
+- The mule Duldul, which the Prophet ﷺ rode in the fighting on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^s11.421] According to another report Duldul was a gift from al-Muqawqis.[^s11.421]
+- A donkey, Yaʿfūr, though it is also said that al-Muqawqis gave it. Another donkey, ʿUfayr, is attributed to al-Muqawqis, and it is also said that Farwah gave it.[^s11.420]
 
-## 3. Arrest, Incarceration, and Poetic Defiance
-When the Byzantine authorities discovered that their high-ranking Arab governor had abandoned Christianity and embraced the faith of Islam, they immediately arrested and imprisoned him (*Subul al-Hudā*, 6:391; *al-Iṣābah*, 5:295).
-- **The Prison Verses**: While languishing in chains under Roman guard, Farwah composed defiant verses rhyming in *nūn* declaring his unwavering faith:
-  > طَرَقَتْ سُلَيْمَى مَوْهِنًا أَصْحَابِي ... وَالرُّومُ بَيْنَ الْبَابِ وَالْقَرَوَانِ  
-  > صَدَّ الْخَيَالُ وَسَاءَهُ مَا قَدْ رَأَى ... وَهَمَمْتُ أَنْ أُغْفِيَ وَقَدْ أَبْكَانِي  
-  > وَلَقَدْ عَلِمْتُ أَبَا كُبَيْشَةَ أَنَّنِي ... وَسَطَ الأَعِزَّةِ لَا يُحَصُّ لِسَانِي  
-  > فَلَئِنْ هَلَكْتُ لَتَفْقِدُنَّ أَخَاكُمُ ... وَلَئِنْ بَقِيتُ لَتَعْرِفُنَّ مَكَانِي  
-  > وَلَقَدْ جَمَعْتُ أَجَلَّ مَا جَمَعَ الْفَتَى ... مِنْ جَوْدَةٍ وَشَجَاعَةٍ وَبَيَانِ
-  > *"Sulaymā visited my companions late in the night, while the Romans stood guard between the gate and the courtyard; the phantom turned away, grieved by the plight it witnessed, as I sought slumber through flowing tears; and indeed I knew, O Abū Kubayshah [the Prophet ﷺ], that amidst the noble and honorable my tongue would never falter; if I perish, you shall surely lose your brother, and if I survive, you shall know my station; for I have united the finest qualities a youth can assemble: generosity, valor, and eloquence!"* (*Subul al-Hudā*, 6:391).
+## Imprisonment and death
+News of his Islam reached the Romans, who sought him until they seized him and imprisoned him.[^s6.391] In prison he composed six verses rhyming in *nūn*,[^s6.391] among them the words "if I perish, you will surely miss your brother".[^s6.391]
 
----
+The Romans then resolved to crucify him at a water of theirs in Palestine called ʿAfrāʾ, and he recited further verses, beginning by asking whether word had reached Salmā that her husband was at the water of ʿAfrā.[^s6.391] Al-Zuhrī asserted that when he was brought forward to be killed he said: "Convey to the leading men of the Muslims that I have surrendered to my Lord my bones and my standing."[^s6.391] Another wording of the line has "my bones and my fingers".[^i5.295] His head was then struck off and he was crucified at that water.[^s6.391]
 
-## 4. Martyrdom & Crucifixion at ʿAfrāʾ
-The Byzantine imperial court offered Farwah release and restoration of his high office on condition of renouncing Islam. When he steadfastly refused, they resolved to execute and crucify him publicly as a deterrent to other Arab tribes (*Subul al-Hudā*, 6:391).
-- **The Springs of ʿAfrāʾ**: The Romans marched him to a watering place in Palestine known as **ʿAfrāʾ** (*Māʾ ʿAfrāʾ*) (*Subul al-Hudā*, 6:391).
-- **The Execution & Final Stanza**: As the executioners brought him forward to be beheaded and suspended upon the cross, he declared his sublime final testament, recorded by Ibn Shihāb al-Zuhrī:
-  > أَبْلِغْ سَرَاةَ الْمُسْلِمِينَ بِأَنَّنِي ... سَلَمٌ لِرَبِّي أَعْظُمِي وَمَقَامِي
-  > *"Convey unto the noble leaders of the Muslims that I have surrendered my bones and my station entirely unto my Lord!"* (*Subul al-Hudā*, 6:391; *al-Iṣābah*, 5:295).
-- They struck his neck and crucified his body at ʿAfrāʾ, sealing his destiny as one of the very first martyrs for Islam on Syrian soil (*Subul al-Hudā*, 6:391; *al-Iṣābah*, 5:295, 327).
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades the chain of one narration of his story, from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] by way of al-Zuhrī, as weak up to al-Zuhrī.[^i5.295]
 
----
+## References
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *Subul al-Hudā war-Rashād*
 
-## 5. References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 5, p. 295 (entry 7035); p. 327.
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 6, p. 391 (*al-Bāb al-Sādis wal-Sabʿūn fī Wufūd Farwah b. ʿAmr al-Judhāmī*); vol. 7, p. 403.
+[^i5.295]: *al-Iṣābah*, no. 7035 (5:295), in part from Ibn Isḥāq and Abū ʿUmar.
+[^i5.295n]: *al-Iṣābah*, 5:295 n. 4 (taḥqīq).
+[^i5.296]: *al-Iṣābah*, no. 7037 (5:296).
+[^i5.327]: *al-Iṣābah*, 5:327.
+[^i6.79]: *al-Iṣābah*, no. 7966 (6:79), from Ibn Saʿd; al-Wāqidī also mentions him.
+[^s6.391]: *Subul al-Hudā*, 6:391, in part from Ibn Isḥāq.
+[^s11.418]: *Subul al-Hudā*, 11:418.
+[^s11.420]: *Subul al-Hudā*, 11:420, from the *Sīrah* of al-Dimyāṭī.
+[^s11.421]: *Subul al-Hudā*, 11:421.
