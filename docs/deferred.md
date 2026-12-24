@@ -2689,3 +2689,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Mudrikah b. Ilyās
 - 2026-12-24 · ledger · S1.288.05 — the list of sons names Mudrikah beside ʿAmr and ʿĀmir, although Mudrikah is one of the two; reading taken: the list as printed, with the sons ʿAmr, ʿĀmir and ʿUmayr in what follows
 - 2026-12-24 · ledger · S1.288.06 — what «فأدركها» refers to; reading taken: the camels, so the one named Mudrikah caught up with the camels and the other brother hunted the hare
+
+## Muḍar b. Nizār
+- 2026-12-24 · ledger · S1.289.02 — «يضير قلب من رآه» looks like a misprint for a verb of the root m-ḍ-r; reading taken: the print, "affect (yaḍīr, lit. harm) the heart", the sense not pressed
+- 2026-12-24 · ledger · S1.290.02 — whom al-Balādhurī's «أوصى له بحمار» means (Anmār precedes); reading taken: "him", unnamed
+- 2026-12-24 · ledger · S1.289.08 — where the report from Ibn ʿAbbās ends; reading taken: the testament-and-judgment story to S1.291.08 is the one report
+- 2026-12-24 · ledger · S1.292.05 — which view al-Jawwānī's «والأول أصح» means; reading taken: "the first is sounder", read as Qays son of ʿAylān
