@@ -2473,3 +2473,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sawād b. Ghaziyyah
 - 2026-12-24 · ledger · I3.181.07 — «كان يتخطى بعرجون» may be a misprint; reading taken: the verb is not rendered, only that the Prophet ﷺ struck Sawād with a date-bunch stalk
 - 2026-12-24 · ledger · I3.181.09 — «سوادة بن عمر» against «سوادة بن عمرو» in the same entry; reading taken: printed form kept, and the report is not applied to Sawād b. Ghaziyyah
+## Asʿad b. Zurārah
+- 2026-12-24 · rewrite · S12.52.02 — what «وقال ابن الجوزي في الثانية» refers to (perhaps a death in year two); reading taken: not used in the note
+- 2026-12-24 · rewrite · I8.168.01 — the sentence on who married Anas b. Mālik reads «زينب بنت أسعد بن زرارة», garbled beside Zaynab bint Nubayṭ; reading taken: the daughter Zaynab (8:153) is left out of the note
