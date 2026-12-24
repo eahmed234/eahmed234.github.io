@@ -2258,3 +2258,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · I4.594.03 — the page does not show whether «فكان أول قتيل» is still Ibn Isḥāq's or Ibn Ḥajar's; reading taken: stated with no speaker named
 - 2026-12-24 · ledger · I4.594.07 — «قتل عمير بن الحمام خالد بن الأعلم» is unvowelled and either name could be the killer; reading taken: Khālid b. al-Aʿlam killed ʿUmayr, whom the entry reports killed at Badr
+
+## Abū Saʿd b. Wahb
+- 2026-12-24 · ledger · I7.146.03 — the print has «يامين بن عمرو», *Subul* 4:323 «يامين بن عمير»; reading taken: the entry keeps «Yāmīn b. ʿAmr» as printed
+- 2026-12-24 · ledger · I7.146.03 — «فأحرز أموالهما» has a singular verb with a dual object; reading taken: "their property was secured", no subject named
+- 2026-12-24 · ledger · I7.146.05 — «سيل مهرور» is likely a misprint; reading taken: the name is kept as printed, Mahrūr
+- 2026-12-24 · ledger · I7.146.07 — the page does not mark whether the reason for the error is al-Rushāṭī's or Ibn Ḥajar's; reading taken: stated with no speaker named
