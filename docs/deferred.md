@@ -1944,6 +1944,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I3.52.04 — «المنار» at al-Mushallal is evidently a misprint for Manāt; reading taken: the entry keeps the print, a note names Manāt only from *Subul* 6:199
 - 2026-12-24 · rewrite · S3.365.12 — Sunayd pairs "Saʿd b. Zayd" (no nisbah) with Ubayy b. Kaʿb; reading taken: left out, only the pairing with ʿAmr b. Surāqah (S3.366.18) is given
 - 2026-12-24 · rewrite · S4.102.21 — the Badr line runs on «وقيل: سعيد بن سهل، وقيل: سهل بن مالك الأنصاري الخزرجي»; reading taken: left out as apparently another man's
+- 2026-12-24 · verify · S6.117.16 — Mūsā b. ʿUqbah's «سعيد» (no father's name in the sentence) may be a form of Saʿd b. Zayd al-Ashhalī or Saʿīd b. Zayd, whom the chapter title (6:115) names; reading taken: "Saʿīd", as printed, with no link to Saʿīd b. Zayd
 
 ## Furāt b. Ḥayyān
 - 2026-12-23 · rewrite · S6.32.17 — the exchange before Abū Bakr's «فأسلم» has an unclear verb («تقصير») and unnamed speakers; reading taken: the exchange is left out, only Abū Bakr telling him to become Muslim
