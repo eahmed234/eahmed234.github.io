@@ -2,7 +2,7 @@
 
 - pages read: K 1073, 1921, 4679, 4987, 7195; M 1097.
 - taḥqīq: none taken.
-- feeds: Zayd b. Thābit
+- feeds: Zayd b. Thābit, ʿAbdullāh b. al-Zubayr
 - skipped: isnāds; the variant chains after K 4679 and M 1097; the matter in K 7195 about other interpreters.
 - unsettled: none.
 

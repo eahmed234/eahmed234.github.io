@@ -1881,3 +1881,16 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S4.174.13, I4.495.10 — the deputy at al-Sawīq is "Bashīr b. ʿAbd al-Mundhir" (no kunyah) on one page and Ibn Umm Maktūm on another; reading taken: both given, Bashīr not stated to be Abū Lubābah
 - 2026-12-23 · rewrite · S3.204.10, I7.290.08 — "Rifāʿah b. ʿAbd al-Mundhir" is a naqīb at al-ʿAqabah, and Rifāʿah is both a name given to Abū Lubābah and that of a reported brother; reading taken: the S 3:204 line not used, his being a naqīb cited from al-Iṣābah
 - 2026-12-23 · rewrite · I8.108.01 — «خذام» is printed with dhāl, the ledger had "Khidām"; reading taken: Khidhām
+
+## ʿAbdullāh b. al-Zubayr
+- 2026-12-23 · ledger · I4.78.01 — «بن العوام» is printed twice in the nasab; reading taken: a repetition, al-ʿAwwām given once
+- 2026-12-23 · ledger · I4.79.09 — «وإنما سكن أبوه السنح» though the sentence before speaks of Asmāʾ's father; reading taken: rendered "his father", referent not named
+- 2026-12-23 · ledger · I4.80.04 — unclear whether "first born in Islam in Madīnah" and the saying of the Jews are still Ibn Mandah's report; reading taken: no speaker named
+- 2026-12-23 · ledger · I4.81.09 — the sentence on Asmāʾ and al-Baghawī's *Muʿjam* appears broken; reading taken: not used
+- 2026-12-23 · ledger · I4.81.12 — «وهو إلينا» is unclear; reading taken: only the seven days' continuous fast
+- 2026-12-23 · ledger · I4.82.07 — «فأرسل إليه يزيد سليمان» is unclear; reading taken: no messenger named
+- 2026-12-23 · rewrite · I8.235.05 — Asmāʾ's grandsons are printed «عباد، وحبيب»; Ḥabīb may be a slip for Khubayb; reading taken: Ḥabīb is not listed among the children
+- 2026-12-23 · rewrite · I4.82.13–14 — Mālik's figure is printed «اثنتين وستين», one manuscript «وسبعين»; reading taken: the printed figure, the variant cited as taḥqīq
+- 2026-12-23 · verify · S11.110.02 — the report of the man of Banū Murrah at Muʾtah is printed as from ʿAbdullāh b. al-Zubayr, «أبي الذي أرضعني»; reading taken: as printed
+- 2026-12-23 · verify · B12.205.01 — «بنت الحسن» does not say which al-Ḥasan; reading taken: "a daughter of al-Ḥasan", unlinked
+- 2026-12-23 · fix · B 12:196 — ledger has no entry for «وجرح يومئذ تسع عشرة جراحة» (his wounds at al-Jamal, against forty-odd at I 4:82; B 12:197 also gives forty-odd as «قيل»); reading taken: both figures given

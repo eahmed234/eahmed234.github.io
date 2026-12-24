@@ -2,7 +2,7 @@
 
 - pages read: K 2, 3, 908, 1585, 1591, 1596, 1597, 1600, 1605, 1610, 1611, 1622, 1791, 1832, 1834, 3425, 4188, 4255, 4287; M 50, 602, 1268, 1270, 1329, 1333, 1780 (the numbers the editors' notes of the chapter's pages give). Reports not about the city are listed in `review/Makkah al-Mukarramah.sahihayn.md`.
 - taḥqīq: the editor's notes printed with the Muslim reports; only the definitions a note may use are entered, tier `taḥqīq`.
-- feeds: Makkah al-Mukarramah
+- feeds: Makkah al-Mukarramah, ʿAbdullāh b. al-Zubayr
 - skipped: isnāds; in K 3, the wording of the first revelation and Khadījah's reassurance; in K 1791, the report of Khadījah's house in Paradise; the editor's lexical and grammatical glosses; wordings within a number that only repeat an entry.
 - unsettled: M1333.09 (the print has «زيد بن معاوية»); M1333.08, M1333.13, M1333.17 (six, five and nearly seven cubits of the Ḥijr).
 
