@@ -471,7 +471,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 ## 🏕️ Tribes & Clans (*al-Qabāʾil wal-Buṭūn*)
 
 ### Quraysh & Sub-Clans of Makkah
-- [[Quraysh]] — *The Sovereign Custodians of the Sacred Sanctuary*
+- [[Quraysh]] — *The tribe of the Prophet ﷺ at Makkah*
 - [[Banū Hāshim]] — *The Prophet's ﷺ own clan; custodians of the pilgrim rites*
 - [[Banū al-Muṭṭalib]] — *The collateral line that shared the boycott*
 - [[Banū Zuhrah]] — *His maternal clan, through [[Āminah bint Wahb]]*
