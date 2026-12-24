@@ -1783,3 +1783,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.103.07 — the sentence on ʿAlī at the sickbed is defective; reading taken: he took al-ʿAbbās's feet from his son's hands and sat in his place
 - 2026-12-23 · ledger · S11.103.17 — no name follows «أمير المؤمنين يعني»; reading taken: the Commander of the Faithful is not named
 - 2026-12-23 · ledger · S11.104.07 — whether the sentences after al-Zuhrī's remark are still his; reading taken: stated with no speaker named
+- 2026-12-23 · ledger · S4.69.01 — the print has «لبني:» before the names al-Faḍl, ʿAbdullāh and Qutham; reading taken: "for my sons"
+- 2026-12-23 · ledger · S4.71.02 — how far Saʿīd b. Jubayr's words reach and who «وقالوا» are; reading taken: a hundred ūqiyyah, "they said forty"
+- 2026-12-23 · ledger · B10.249.01 — al-Bidāyah has twelve nights of Rajab for his death, Subul 11:104 fourteen; reading taken: each kept as its page has it, the note reports both or gives no day
