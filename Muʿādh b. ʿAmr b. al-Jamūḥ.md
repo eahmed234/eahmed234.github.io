@@ -16,7 +16,7 @@ lineage: "Muʿādh b. ʿAmr b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Ghanm
 tribe: "[[al-Khazraj]]"
 clan: "[[Banū Salimah]]"
 father: "[[ʿAmr b. al-Jamūḥ]]"
-death_hijri: "35, in the time of ʿUthmān"
+death_hijri: "In the time of ʿUthmān; he lived until 35"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
 role: "One of those who killed Abū Jahl at Badr; awarded his spoils"
@@ -48,7 +48,7 @@ He lived long after Badr, until the year 35,[^b10.406] and died in the time of [
 
 ## Disputes
 
-**Who killed Abū Jahl.** The report above names Muʿādh b. ʿAmr and Muʿādh b. ʿAfrāʾ. Another in [[al-Bukhārī]]'s *Maghāzī* names the two sons of ʿAfrāʾ, Muʿādh and [[Muʿawwidh b. ʿAfrāʾ|Muʿawwidh]].[^s4.86] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges the report of the two sons of ʿAfrāʾ, found in both Ṣaḥīḥs, sounder than the account from [[Ibn Isḥāq]].[^i6.113] He also observes that ʿAfrāʾ was not the name of Muʿādh b. ʿAmr's mother, and that "son of ʿAfrāʾ" was applied to him only by extension.[^s4.86] A wording of the report from ʿAbd al-Raḥmān b. ʿAwf names the two as Muʿādh b. ʿAmr and Muʿawwidh b. ʿAfrāʾ.[^s4.50]
+**Who killed Abū Jahl.** The report above names Muʿādh b. ʿAmr and Muʿādh b. ʿAfrāʾ. Another in [[al-Bukhārī]]'s *Maghāzī* names the two sons of ʿAfrāʾ, Muʿādh and [[Muʿawwidh b. ʿAfrāʾ|Muʿawwidh]].[^s4.86] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges the report of the two sons of ʿAfrāʾ, found in both Ṣaḥīḥs, sounder than the account from [[Ibn Isḥāq]].[^i6.113] He also observes that ʿAfrāʾ was not the name of Muʿādh b. ʿAmr's mother, and that "son of ʿAfrāʾ" was applied to him only by extension. He also allows that Muʿawwidh may have had a brother called Muʿādh, the same name as the man who shared in killing Abū Jahl, and that the narrator may have taken that man for the brother.[^s4.86][^s4.87] The report from ʿAbd al-Raḥmān b. ʿAwf is also quoted with Muʿawwidh b. ʿAfrāʾ in place of Muʿādh b. ʿAfrāʾ.[^s4.50]
 
 Much the same account of making for Abū Jahl is also reported from Muʿādh b. ʿAfrāʾ. Ibn Ḥajar holds that the two can be reconciled: each of them struck him.[^i6.113]
 

@@ -2685,3 +2685,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.286.11 — ʿAwānah bint Saʿd (or Hind bint ʿAmr) is given as Kinānah's mother, while al-Balādhurī (S1.287.05) gives Barrah bint Murr as mother of Khuzaymah's sons; reading taken: both reports as printed, the difference not resolved
 - 2026-12-24 · ledger · S1.286.12 — «وقال أبو الحسن … الإشبيلي. قال أبو عمرو» is awkwardly punctuated and Abū ʿAmr is not identified; reading taken: al-Ishbīlī said that Abū ʿAmr said, and a note need not name Abū ʿAmr
 - 2026-12-24 · ledger · S1.287.07 — Khuzaymah's «four» sons are followed by five names as punctuated; reading taken: names as printed
+
+## Muʿādh b. ʿAmr b. al-Jamūḥ
+- 2026-12-24 · fix · S 4:86–87 — the possibility that another mother was also called ʿAfrāʾ reads «أم معوذ» on 4:86 and «أم معاذ» on 4:87; reading taken: that possibility left out, only the one about a brother of Muʿawwidh called Muʿādh added
