@@ -1937,6 +1937,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S6.61.11 — «ولقبه مبذول بن مالك» follows al-Najjār's nisbah and it is unclear whose laqab it is; reading taken: no laqab given in the note
 - 2026-12-23 · verify · S6.59.05 — «وقال ابن عمر» as printed, placing al-Ḥārith with the grazing animals; reading taken: the dispute is told from 6:58 (Abū ʿUmar against Ibn Isḥāq), «ابن عمر» not named
 
+## al-Wāqidī
+- 2026-12-24 · rewrite · S8.251.01 — unclear whether the grading of Khawwāt's chain is still al-ʿIrāqī's or al-Ṣāliḥī's; reading taken: no one named
+- 2026-12-24 · rewrite · I1.137.04 — `ledger/I 1.123b` marks it matn, but the passage is the editors' introduction quoting Ibn Ḥajar; reading taken: cited in the note as taḥqīq
+- 2026-12-24 · rewrite · S11.140.05 — «محمد بن عمر الأسلمي» is identified with al-Wāqidī only by a ledger note; reading taken: the nisbah al-Aslamī is not given to him in the note
+
 ## al-Ṭufayl b. ʿAmr al-Dawsī
 - 2026-12-23 · ledger · I3.423.04 — print «أن رأسه خلق», apparently for «حلق», as the interpretation that follows suggests; reading taken: his head was shaved
 - 2026-12-23 · ledger · I3.423.10 — whom Ibn Abī Ḥātim means in «ولا أعلم روى عنه شيئا» is not named; reading taken: "I do not know that he related anything from him"

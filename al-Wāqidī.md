@@ -3,7 +3,13 @@ title: al-Wāqidī
 arabic: الواقدي
 aliases:
   - al-Wāqidī
+  - al-Waqidi
+  - Muḥammad b. ʿUmar al-Wāqidī
 type: person
+name: Muḥammad b. ʿUmar al-Wāqidī
+role: "Qāḍī of Baghdād; author of siyar and maghāzī"
+death_hijri: 207
+primary_source: "al-Bidāyah wa-l-Nihāyah (14:165); no full biography"
 tags:
   - person
   - scholar
@@ -11,39 +17,51 @@ tags:
   - maghazi
   - source
   - unverified
-grading: "Weak (ḍaʿīf) — per the editors' apparatus"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 8, p. 251 n. 4, taḥqīq); no biographical entry in the book"
 ---
 
 # al-Wāqidī (الواقدي)
-*Cited Throughout the Maghāzī — and Graded Weak*
+*Author of the siyar and maghāzī, qāḍī of Baghdād*
 
-> [!WARNING] The Book Supplies No Biography
-> *[[Subul al-Hudā war-Rashād]]* cites al-Wāqidī constantly but **gives him no biographical entry**
-> in either the matn or the apparatus. His dates, city and works are therefore **not stated here.**
+Muḥammad b. ʿUmar al-Wāqidī was an author of works of *siyar* (the Prophet's ﷺ life) and *maghāzī* (his campaigns) and *qāḍī* (judge) of Baghdād. He died in 207 AH.[^b14.161][^b14.165] His reliability as a transmitter has been sharply criticised.[^s2.52]
 
-## 1. What the Book Attests
-Two things, and they sit in tension:
+## Life and works
 
-**He is transmitted from freely.** Al-Ṣāliḥī reports on his authority throughout — as at
-*Subul al-Hudā*, 1:123 (*"and al-Wāqidī and Abū Nuʿaym narrated from Ḥuwayyiṣah b. Masʿūd"* ﵁), and
-1:122, on when a Companion accepted Islam and which battles he missed. He is named among the
-authorities in the provenance note of **[[Ghazwat Badr al-Kubrā]]** and cited in
-**[[Sariyyat Dūmat al-Jandal]]**.
+His death is recorded among those of the notables of the year 207, with no fuller account of his life.[^b14.161][^b14.165] His works include *al-Maghāzī*[^i5.551] and a book on the *Riddah* (the apostasy wars).[^i6.151] [[Ibn Saʿd]] was his secretary[^s1.83] and pupil.[^s6.197] Ibn Saʿd once asked him how a verse about those who mocked the Prophet ﷺ fitted a Makkan sūrah, and al-Wāqidī answered that he had put the question to Mālik and Ibn Abī Dhiʾb.[^s2.469]
 
-**He is graded weak.** The editors state it plainly when assessing a chain:
-> «إِسْنَادُهُ ضَعِيفٌ لِضَعْفِ الْوَاقِدِيِّ»
-> *"Its chain is weak, on account of the weakness of al-Wāqidī."*
-> (*Subul al-Hudā*, 8:251 n. 4, taḥqīq)
+## His reports
 
-**[[Ibn Saʿd]]** was his secretary (*kātib al-Wāqidī*) — *Subul al-Hudā*, 1:83 n. 1 (taḥqīq).
+He stated that the scholars of his circle were agreed that [[Khadījah bint Khuwaylid|Khadījah]] ﵂ was the first to answer the Prophet's ﷺ call.[^s2.300] He is, with [[Ibn Isḥāq]], an authority for the Prophet ﷺ summoning [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ for the [[Sariyyat Dūmat al-Jandal|expedition to Dūmat al-Jandal]].[^s6.93] He placed the expedition of [[Khālid b. al-Walīd]] ﵁ against al-ʿUzzā in Ramaḍān and his expedition to Banū Jadhīmah in Shawwāl of the year 8.[^s6.197] He also described the appearance of Companions, among them [[Ṭalḥah b. ʿUbaydillāh]] ﵁.[^i3.431]
 
-> [!NOTE] How to Read Material Resting on Him
-> The book both transmits him and marks his weakness. Detail in this vault that rests on al-Wāqidī
-> alone should be read accordingly — as reported in *Subul al-Hudā*, with the grading the book itself
-> attaches to him.
+## His standing as a transmitter
 
-## 2. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 8, p. 251 n. 4 (taḥqīq) (the grading).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 122–123 (reports on his authority).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 83 n. 1 (taḥqīq) (Ibn Saʿd as his secretary).
+He is described as *matrūk* (abandoned as a narrator), and a group declared him a liar.[^s2.52] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] called him *wāhin* (feeble) in the chain of one ḥadīth, and of another said that al-Wāqidī had related it "and he is a liar".[^i1.137] A chain for a report of the prayer of fear is judged weak because it comes through him,[^s8.251] and the editors give the same reason.[^s8.251t] One report of [[Ibn Saʿd]] is described as having reliable narrators apart from al-Wāqidī.[^s12.370]
+
+On particular points his word has been preferred. Al-Balādhurī judged his account of how those who mocked the Prophet ﷺ perished better established than the view that they all died at one time.[^s2.469] [[Ibn Kathīr]], setting his date for the death of [[Kaʿb b. Mālik]] ﵁ against Ibn al-Kalbī's, called him the more knowledgeable of the two.[^b11.220]
+
+Other statements of his have been rejected. Ibn Ḥajar held it false that [[Salamah b. al-Akwaʿ]] ﵁ lived eighty years, if Salamah died in the year 74,[^i3.127] and rejected as less sound al-Wāqidī's claim that [[ʿAbdullāh b. al-Zubayr]] ﵄ was born in the second year.[^i4.79] Al-Wāqidī dated the Prophet's ﷺ going out to [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] to the beginning of Dhū al-Qaʿdah of the year 4. Ibn Kathīr held that Ibn Isḥāq's date, Shaʿbān of that year, is the correct one.[^s4.339]
+
+## References
+
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Iṣābah*, Ibn Ḥajar al-ʿAsqalānī.
+- *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr.
+
+[^b14.161]: *al-Bidāyah wa-l-Nihāyah*, 14:161.
+[^b14.165]: *al-Bidāyah wa-l-Nihāyah*, 14:165.
+[^b11.220]: *al-Bidāyah wa-l-Nihāyah*, 11:220.
+[^s1.83]: *Subul al-Hudā*, 1:83 n. 1 (taḥqīq).
+[^s2.52]: *Subul al-Hudā*, 2:52.
+[^s2.300]: *Subul al-Hudā*, 2:300.
+[^s2.469]: *Subul al-Hudā*, 2:469.
+[^s4.339]: *Subul al-Hudā*, 4:339, quoting Ibn Kathīr.
+[^s6.93]: *Subul al-Hudā*, 6:93.
+[^s6.197]: *Subul al-Hudā*, 6:197.
+[^s8.251]: *Subul al-Hudā*, 8:251.
+[^s8.251t]: *Subul al-Hudā*, 8:251 n. 4 (taḥqīq).
+[^s12.370]: *Subul al-Hudā*, 12:370.
+[^i1.137]: *al-Iṣābah*, 1:137, editors' introduction (taḥqīq), quoting Ibn Ḥajar.
+[^i3.127]: *al-Iṣābah*, 3:127.
+[^i3.431]: *al-Iṣābah*, 3:431.
+[^i4.79]: *al-Iṣābah*, 4:79.
+[^i5.551]: *al-Iṣābah*, 5:551.
+[^i6.151]: *al-Iṣābah*, 6:151.
