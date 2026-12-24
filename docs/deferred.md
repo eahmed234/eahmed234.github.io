@@ -2699,3 +2699,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.280.04 — «وأمهم ماوية» does not say whom "their" covers; reading taken: apparently Kaʿb, ʿĀmir and Sāmah, no wider.
 - 2026-12-24 · ledger · S1.280.08 — the pronouns of «كان جشم عبدا للؤي حضنه فغلب عليه» are not explicit; reading taken: Jusham was Luʾayy's slave, al-Ḥārith's descendants are called Jusham, and the name came from that slave's fostering.
 - 2026-12-24 · rewrite · S1.280.04 — whom «وأمهم ماوية» covers is not stated; reading taken: Māwiyah is named only as Kaʿb's mother (1:278).
+## Mūsā b. ʿUqbah
+- 2026-12-24 · ledger · B13.340.02 — whether «في قول» covers Mūsā b. ʿUqbah's death in 141 or only Abū Isḥāq al-Shaybānī's; reading taken: the qualifier is Abū Isḥāq al-Shaybānī's alone, and Mūsā b. ʿUqbah is listed among the dead of 141.
