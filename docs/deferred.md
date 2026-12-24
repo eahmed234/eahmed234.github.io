@@ -6,6 +6,12 @@
 - 2026-12-24 · rewrite · S6.401.02, I4.314.01 — the companion is «عاصم … من بني رقاش» (Subul) or «عصام … من بني رواس» (al-Iṣābah); reading taken: "a man of Banū ʿĀmir", unnamed
 - 2026-12-24 · rewrite · I1.706.03 — the letter's dues («على الحارثة العشر وعلى العامرة نصف العشر») are obscure; reading taken: "dues of a tenth and half a tenth"
 
+## ʿAlī b. Abī Ṭālib
+- 2026-12-24 · rewrite · I4.468.15, S11.307.02 — killed on the night of 17 Ramaḍān 40, and «توفي … ليلة الأحد السابع والعشرين» (or 29th, 19th); reading taken: both given in the disputes section, not reconciled
+- 2026-12-24 · rewrite · S11.288.06–07 — several sons are said to have died at «الطائف», evidently a slip; reading taken: no place of death given for them
+- 2026-12-24 · rewrite · K 357, S 5:231 — the man or two men Umm Hāniʾ protected; reading taken: one man, "two men, in another report"
+- 2026-12-24 · verify · S 4:24 — «وكان سنه إذ ذاك عشرين سنة» (ʿAlī at Badr) does not fit birth ten years before the mission (I 4:464); reading taken: the note gives no age at Badr
+
 Points that a ledger, rewrite, verify or fix session could not settle from the page, and that did not need
 the owner: whichever way they were answered, the note would not be wrong, only possibly less complete. The
 note follows the cautious reading stated on each line (says less, keeps the qualifier, writes the name as
@@ -420,6 +426,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I4.468.06 — quotation marks of the print close after «ففتح الله عليه», placing the narrative inside the Prophet's words; reading taken: only «ادعوا لي عليا» as his saying
 - 2026-12-15 · fix · S 4:309 (S4.309.11) — ledger has no entry for «ويقال: دفعه إلى أبي بكر الصديق»; reading taken: note adds "it is said that he gave it to Abū Bakr al-Ṣiddīq"
 - 2026-12-15 · fix · S 12:324 — ledger has no entry for Ibn ʿAbbās's «وكان العباس، والفضل وقثم يقلبونه مع علي وكان أسامة بن زيد، وصالح مولاه يصبان الماء، وجعل علي يغسله»; reading taken: note gives it beside ʿIkrimah's report
+- 2026-12-24 · ledger · S11.288.02 — «حيث رمى بها رسول الله» (Ṭalḥah's withered hand) is unclear as printed; reading taken: withered since the day of Uḥud, no more
+- 2026-12-24 · ledger · S11.288.06–07 — several of ʿAlī's sons are said to have died «بالطائف», which looks like a slip; reading taken: no place of death from this passage
+- 2026-12-24 · ledger · S11.288.08 — «وحمانة» among the daughters may be a misprint; reading taken: name not used
+- 2026-12-24 · ledger · S11.289.03 — «فإذا ثبت لنا الشيء…» may or may not continue Ibn ʿAbbās; reading taken: no speaker named
+- 2026-12-24 · verify · S 11:288, I 8:464 — Subul's run of daughters after «من غيرها» includes «أم كلثوم الكبرى», while al-Iṣābah gives Umm Kulthūm's mother as Fāṭimah; reading taken: note follows al-Iṣābah
+- 2026-12-24 · ledger · S11.292.00 — «نفد» in ʿUmar's report is unclear (perhaps «ونفر»); reading taken: word not rendered
+- 2026-12-24 · ledger · S11.303.03 — «لا يسألني» (on Ibn al-Sawdāʾ) looks corrupt; reading taken: only that ʿAlī sent him to al-Madāʾin
+- 2026-12-24 · ledger · S11.305.04 — «صبيحة قدر لسبع عشرة من رمضان» looks misprinted; reading taken: night of Friday, seventeenth of Ramaḍān
+- 2026-12-24 · ledger · S11.306.00 — «ليلة عشرة من رمضان» may have lost a word; reading taken: no date from this entry
 
 ## Ṭalḥah b. ʿUbaydillāh
 
