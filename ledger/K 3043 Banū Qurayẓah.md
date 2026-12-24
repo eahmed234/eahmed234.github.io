@@ -149,3 +149,61 @@ The captives were sold and the palm trees divided into shares.
 ### S5.15.54 · matn · plain
 > وكان السبي ألفا من النساء والصبيان، فأخرج رسول اللهصلى الله عليه وآله وسلم- خمسه
 The captives were a thousand women and children, and the Messenger of Allāh ﷺ set aside a fifth of them.
+
+## Added at verification
+
+### S4.373.53 · matn · via
+> فإني لم أر من محمد إلا صدقا ووفاء
+(Kaʿb to Ḥuyayy:) "I have seen nothing from Muḥammad but truthfulness and good faith."
+
+### S4.373.54 · matn · plain
+> فنقض كعب بن أسد عهده وبرئ مما كان بينه وبين رسول الله
+So Kaʿb b. Asad broke his covenant and disowned what was between him and the Messenger of Allāh ﷺ.
+
+### S4.373.55 · matn · plain
+> وقال لهم: إذا لم تنصروه فاتركوه وعدوه، فأبوا
+(ʿAmr b. Suʿdā) said to them: "If you will not support him, leave him and his enemy"; they refused.
+
+### S4.374.51 · matn · via
+> وانتهى الخبر إلى المسلمين بنقض بني قريظة العهد، فاشتد الخوف وعظم البلاء، وخيف على الذراري والنساء
+(Ibn ʿUqbah:) the news that Banū Qurayẓah had broken the covenant reached the Muslims; fear grew intense, and they feared for the children and women.
+
+### S4.396.51 · matn · khilāf
+> أنها كانت سنة أربع، وصححه النووي في الروضة
+(Reported that al-Khandaq) was in the year 4, and al-Nawawī graded that sound in *al-Rawḍah*.
+
+### S5.9.51 · matn · plain
+> وأخرجوا النساء والذرية من الحصون فكانوا ناحية واستعمل عليهم عبد الله بن سلام
+The women and offspring were brought out of the forts to one side, and ʿAbdullāh b. Salām was put over them.
+
+### S5.9.52 · matn · plain
+> فلما مر عليه خارجا إلى صلاة الصبح أطلقه
+(After his repentance was revealed) the Prophet ﷺ released Abū Lubābah as he passed him on his way out to the dawn prayer.
+
+### S5.10.52 · matn · via
+> اختاروا من شئتم من أصحابي
+(Ibn ʿUqbah: the Prophet ﷺ said) "Choose whom you wish of my Companions"; they chose Saʿd b. Muʿādh.
+
+### S5.11.51 · matn · plain
+> وتكون الديار للمهاجرين دون الأنصار
+(In Saʿd's judgement) the homes were to be for the Muhājirūn and not the Anṣār.
+
+### S5.12.53 · matn · plain
+> فأمر بأخدود فخدت في السوق
+He ordered trenches, and they were dug in the market.
+
+### S5.13.55 · matn · plain
+> ولم يقتل من نسائهم إلا امرأة واحدة من بني النضير يقال لها نباتة تحت رجل من بني قريظة يقال له الحكم
+Only one of their women was killed, a woman of Banū al-Naḍīr called Nubātah, married to a man of Banū Qurayẓah called al-Ḥakam.
+
+### S5.14.52 · matn · plain
+> إن لك عندي يدا، وقدرت أن أجزيك بها
+Thābit told al-Zabīr that he owed him a favour and was now able to repay it.
+
+### S5.14.53 · matn · plain
+> فدلت رحى من فوق الحصن
+(Nubātah) let down a millstone from above the fort.
+
+### S5.15.55 · matn · plain
+> فعرض عليها رسول اللهصلى الله عليه وآله وسلم- الإسلام فأبت إلا اليهودية
+The Messenger of Allāh ﷺ offered her Islam, and she refused anything but Judaism (she accepted it later).
