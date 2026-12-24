@@ -2720,3 +2720,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.290.02 — whom al-Balādhurī's «أوصى له بحمار» means (Anmār precedes); reading taken: "him", unnamed
 - 2026-12-24 · ledger · S1.289.08 — where the report from Ibn ʿAbbās ends; reading taken: the testament-and-judgment story to S1.291.08 is the one report
 - 2026-12-24 · ledger · S1.292.05 — which view al-Jawwānī's «والأول أصح» means; reading taken: "the first is sounder", read as Qays son of ʿAylān
+## Nizār b. Maʿadd
+- 2026-12-24 · ledger · S1.293.01 — Maʿadd married «معانة بنت جوشن» in al-Shām, and 1:292 names Nizār's mother Muʿānah bint Jawsham (or Jawshan), but the page does not say they are one; reading taken: not identified.
+- 2026-12-24 · verify · S1.294.02 — whether «وكلهم انتقلوا إلى اليمن إلا نزارا. وقيل في عددهم غير ذلك» still belongs to ʿAbd al-Malik b. Ḥabīb or is al-Ṣāliḥī's own; reading taken: stated as fact with no speaker named.

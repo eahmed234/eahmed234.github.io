@@ -2,7 +2,7 @@
 
 - pages read: K 3850–3851 (al-Sulṭāniyyah 5:44–45).
 - taḥqīq: none.
-- feeds: Ghālib b. Fihr, Mudrikah b. Ilyās, Murrah b. Kaʿb
+- feeds: Ghālib b. Fihr, Mudrikah b. Ilyās, Murrah b. Kaʿb, Nizār b. Maʿadd
 - skipped: the reports nos. 3850 and 3851 themselves, which do not name Ghālib.
 - unsettled: none.
 
