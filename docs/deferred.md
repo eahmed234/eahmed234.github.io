@@ -2880,3 +2880,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S6.34.04, S6.34.06 — «لعبيدة» and «فتفرون» look like misprints; reading taken: "far", and "you will expose yourselves"
 - 2026-12-24 · ledger · S6.77.24, S6.77.26 — «علينا بلادهم» read as «عليا»; the sentence on the lookout is garbled; reading taken: its middle left untranslated
 - 2026-12-24 · ledger · S4.364.41 — the print has «طلحة بن خويلد» where 6:34 and 6:266 have «طليحة»; reading taken: the print kept in the snippet, Ṭulayḥah in English
+## al-Masjid al-Nabawī
+- 2026-12-24 · rewrite · S12.349.04 — who says the literal reading of the Rawḍah is the strongest is not marked; reading taken: "it has also been judged the strongest", no speaker named
+- 2026-12-24 · verify · S3.337.04 — the page prints that the Successor in Abū Yaʿlā's chain "did not hear" (لم يسمع) from ʿĀʾishah; the editors' footnote quotes al-Haythamī as saying he is "not named" (لم يسم); reading taken: the note follows the print, "did not hear from her"
+- 2026-12-24 · verify · S12.353.03 — al-Nawawī's «معناه الأفضلية في شد الرحال إلى مسجد غير هذه الثلاثة», reported from the majority, reads as if a word is missing; reading taken: left out of the note
