@@ -3047,3 +3047,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Ikhlāṣ
 - 2026-12-24 · ledger · S3.396.10 — what «وتعريفه بصمديته بخلاف أحديته» refers to (apparently the article on *al-Ṣamad*); reading taken: rendered literally, no reason supplied
 - 2026-12-24 · ledger · S3.397.05 — «الوالدية» is printed where the argument suggests "being born"; reading taken: kept as printed
+- 2026-12-24 · rewrite · S3.397.23 — «براءة المعبود عن كل ما يليق به» is printed where the sense calls for "does not befit"; reading taken: the note says only that the sūrah declares the freedom of the One worshipped
