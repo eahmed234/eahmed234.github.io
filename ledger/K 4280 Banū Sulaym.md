@@ -21,3 +21,8 @@ When he set out, he told al-ʿAbbās to hold Abū Sufyān at *ḥaṭm al-khayl*
 > ومرت سليم، فقال مثل ذلك
 Sulaym passed, and he said the like of that.
 - note: "the like of that" refers back to what Abū Sufyān said of Ghifār: «ما لي ولغفار» ("what have I to do with Ghifār?"); al-ʿAbbās's naming of Sulaym is not printed here.
+
+### K4280.44 · matn · via
+> وأمر رسول الله صلى الله عليه وآله وسلم يومئذ خالد بن الوليد أن يدخل من أعلى مكة من كداء
+(ʿUrwah:) the Messenger of Allāh ﷺ that day ordered Khālid b. al-Walīd to enter from the upper part of Makkah, from Kadāʾ.
+- note: *Subul* 5:227 has Khālid, over the right wing, ordered to enter from al-Līṭ, the lower part of Makkah.
