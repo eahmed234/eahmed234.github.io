@@ -35,7 +35,7 @@ Ruqayyah was a daughter of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]
 
 Her mother was [[Khadījah bint Khuwaylid]] ﵂. Ruqayyah was born when the Prophet ﷺ was thirty-three years old, and he gave her her name. She accepted Islam when her mother did, and gave her pledge to him when the women pledged.[^s11.33] She and her sisters are also reported to have pledged allegiance to him.[^i8.138]
 
-Zaynab was the eldest of the Prophet's ﷺ daughters. The order of Ruqayyah, [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and Umm Kulthūm after her is disputed. Most hold that they came in that order; al-Jurjānī held it sound that Ruqayyah was the youngest, and it is also said that Fāṭimah was.[^i8.138] Abū ʿUmar held that what can be relied on with certainty is the order Zaynab, Ruqayyah, Umm Kulthūm, Fāṭimah.[^i8.263]
+Zaynab was the eldest of the Prophet's ﷺ daughters. The order of Ruqayyah, [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] after her is disputed. Most hold that they came in that order; al-Jurjānī held it sound that Ruqayyah was the youngest, and it is also said that Fāṭimah was.[^i8.138] Abū ʿUmar held that what can be relied on with certainty is the order Zaynab, Ruqayyah, Umm Kulthūm, Fāṭimah.[^i8.263]
 
 ## Marriages
 

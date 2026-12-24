@@ -21,7 +21,7 @@ primary_events:
 
 *The twenty-fourth sūrah, in which the exoneration of ʿĀʾishah ﵂ was sent down*
 
-Sūrat al-Nūr ("The Light") is the twenty-fourth sūrah of the Qurʾān. Verses of it came down about the *liʿān*, in which a husband who accuses his wife and the wife curse one another,[^bukh4745] about the Slander (*al-Ifk*) against [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂,[^bukh4750] and about those who slipped away from the work on the trench.[^s4.371]
+Sūrat al-Nūr ("The Light") is the twenty-fourth sūrah of the Qurʾān. Verses of it came down about the *liʿān*, in which a husband who accuses his wife and the wife curse one another,[^bukh4745] about the [[Ḥādithat al-Ifk|Slander]] (*al-Ifk*) against [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂,[^bukh4750] and about those who slipped away from the work on the trench.[^s4.371]
 
 ## The fornicator (24:3)
 

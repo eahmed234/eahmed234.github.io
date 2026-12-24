@@ -48,7 +48,7 @@ The [[Dustūr al-Madīnah|document]] that the Prophet ﷺ drew up in Madīnah na
 
 Shās b. Qays, an aged man bitter against the Muslims, was angered to see men of al-Aws and al-Khazraj sitting together in friendship. At his bidding a young Jew who was with him recalled the day of Buʿāth among them until both sides called for arms. The Prophet ﷺ came out with the [[al-Muhājirūn|Muhājirūn]] and rebuked them for the call of the pre-Islamic age; they saw that it was a goading of Satan and a plot of their enemy, threw down their weapons, wept and embraced.[^s3.398] Verses of [[Sūrat Āl ʿImrān|Āl ʿImrān]] came down about the affair.[^s3.399]
 
-In the service of the Prophet ﷺ the two clans vied with each other. Al-Aws had killed Kaʿb b. al-Ashraf before Uḥud for his enmity to him; after the Trench and the affair of Qurayẓah, al-Khazraj asked leave to kill [[Abū Rāfiʿ]] Sallām b. Abī al-Ḥuqayq.[^s6.102] In [[Ḥādithat al-Ifk|the affair of the slander]] the two clans rose against each other until they were about to fight, while the Prophet ﷺ stood on the pulpit.[^bukh4141]
+In the service of the Prophet ﷺ the two clans vied with each other. Al-Aws had killed [[Kaʿb b. al-Ashraf]] before Uḥud for his enmity to him; after the Trench and the affair of Qurayẓah, al-Khazraj asked leave to kill [[Abū Rāfiʿ]] Sallām b. Abī al-Ḥuqayq.[^s6.102] In [[Ḥādithat al-Ifk|the affair of the slander]] the two clans rose against each other until they were about to fight, while the Prophet ﷺ stood on the pulpit.[^bukh4141]
 
 ## Badr and Uḥud
 

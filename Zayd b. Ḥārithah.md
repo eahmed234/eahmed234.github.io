@@ -65,7 +65,7 @@ In Shawwāl of the year ten the Prophet ﷺ went to [[al-Ṭāʾif]]. [[Mūsā b
 
 ## Madīnah
 
-After the Hijrah the Prophet ﷺ sent Zayd and [[Abū Rāfiʿ]] to Makkah with two camels and five hundred dirhams, and they brought him his daughters [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ and Umm Kulthūm ﵂ and his wife [[Sawdah bint Zamʿah|Sawdah]] ﵂. Zayd also brought his own wife, [[Umm Ayman]] ﵂, with her son [[Usāmah b. Zayd|Usāmah]] ﵁.[^s3.276]
+After the Hijrah the Prophet ﷺ sent Zayd and [[Abū Rāfiʿ]] to Makkah with two camels and five hundred dirhams, and they brought him his daughters [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ and [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] ﵂ and his wife [[Sawdah bint Zamʿah|Sawdah]] ﵂. Zayd also brought his own wife, [[Umm Ayman]] ﵂, with her son [[Usāmah b. Zayd|Usāmah]] ﵁.[^s3.276]
 
 The Prophet ﷺ left him as deputy over Madīnah on some of his journeys,[^i2.496] among them the expedition to [[Ghazwat Safawān|Safawān]].[^s4.16] For the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]] the deputy was Zayd according to [[al-Wāqidī]] and [[Abū Dharr al-Ghifārī|Abū Dharr]] according to [[Ibn Hishām]]; Numaylah b. ʿAbdillāh is also named.[^s4.344]
 
@@ -75,7 +75,7 @@ On the way to [[Ghazwat Badr al-Kubrā|Badr]] the Companions rode seventy camels
 
 After the battle the Prophet ﷺ sent Zayd and [[ʿAbdullāh b. Rawāḥah]] ﵁ ahead from al-Uthayl with the news. They arrived on Sunday late in the forenoon, Zayd riding the Prophet's she-camel and bringing the good news to the people of the lower district.[^s4.57] Ḥanẓalah b. Abī Sufyān is listed among the well-known dead of the polytheists as killed by Zayd.[^s4.76]
 
-About a month after Badr the Prophet ﷺ sent him and a man of the [[al-Anṣār|Anṣār]] to Baṭn Yaʾjaj to wait for his daughter Zaynab ﵂ and escort her to him.[^s4.71]
+About a month after Badr the Prophet ﷺ sent him and a man of the [[al-Anṣār|Anṣār]] to Baṭn Yaʾjaj to wait for his daughter [[Zaynab bint Rasūlillāh|Zaynab]] ﵂ and escort her to him.[^s4.71]
 
 After [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] the Prophet ﷺ sent Zayd and [[ʿAmmār b. Yāsir]] ﵁ after Muʿāwiyah b. al-Mughīrah, telling them where they would find him, and they killed him.[^s4.311][^s4.312]
 

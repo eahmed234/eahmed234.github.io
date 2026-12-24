@@ -40,7 +40,7 @@ The [[al-Anṣār|Anṣār]] held that [[Asʿad b. Zurārah]] ﵁ was the first 
 
 Māʿiz b. Mālik, a man of Aslam, confessed to an indecency; the Prophet ﷺ turned him away repeatedly and then ordered that he be stoned, and he was taken to Baqīʿ al-Gharqad.[^musl1694]
 
-The Prophet's ﷺ son Ibrāhīm died in the year 10. When he buried him, the Prophet ﷺ had a skin of water brought by a man of the Anṣār sprinkled on the grave, which is near the road, towards the house of ʿAqīl.[^s11.24] It is among the graves of al-Baqīʿ.[^s12.400]
+The Prophet's ﷺ son [[Ibrāhīm b. Rasūlillāh|Ibrāhīm]] died in the year 10. When he buried him, the Prophet ﷺ had a skin of water brought by a man of the Anṣār sprinkled on the grave, which is near the road, towards the house of ʿAqīl.[^s11.24] It is among the graves of al-Baqīʿ.[^s12.400]
 
 ## The Prophet's prayers for its dead
 

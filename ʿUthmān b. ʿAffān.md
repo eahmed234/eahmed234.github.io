@@ -78,7 +78,7 @@ In the [[al-Muʾākhāh|brotherhood]] made before the [[al-Hijrah ilā al-Madīn
 
 ### Badr
 
-Ruqayyah fell ill as the Prophet ﷺ set out for [[Ghazwat Badr al-Kubrā|Badr]], and ʿUthmān stayed behind for her sake.[^i8.139] The Prophet ﷺ told him: "You have the reward of a man who attended Badr, and his share."[^bukh3130] [[Usāmah b. Zayd]] stayed behind with him. She died on the day [[Zayd b. Ḥārithah]] arrived with the news of the victory; in one report they were burying her when he came.[^i8.139] After her death the Prophet ﷺ married her sister Umm Kulthūm to him,[^i4.377] in the third year.[^s12.59] She bore him no child, and died while his wife.[^i8.138] The Prophet ﷺ said: "Had we another, we would marry her to ʿUthmān."[^b10.350]
+Ruqayyah fell ill as the Prophet ﷺ set out for [[Ghazwat Badr al-Kubrā|Badr]], and ʿUthmān stayed behind for her sake.[^i8.139] The Prophet ﷺ told him: "You have the reward of a man who attended Badr, and his share."[^bukh3130] [[Usāmah b. Zayd]] stayed behind with him. She died on the day [[Zayd b. Ḥārithah]] arrived with the news of the victory; in one report they were burying her when he came.[^i8.139] After her death the Prophet ﷺ married her sister [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] to him,[^i4.377] in the third year.[^s12.59] She bore him no child, and died while his wife.[^i8.138] The Prophet ﷺ said: "Had we another, we would marry her to ʿUthmān."[^b10.350]
 
 ### From Uḥud to the Conquest
 

@@ -30,7 +30,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (3:418–419)"
 
 *Abū al-Ḥubāb, chief of al-Khazraj and head of the hypocrites*
 
-ʿAbdullāh b. Ubayy b. Salūl was a chief of [[al-Khazraj]] who became the head of the hypocrites in [[al-Madīnah al-Munawwarah|Madīnah]], and they gathered to him.[^s3.418] He entered Islam unwillingly, persisting in hypocrisy.[^s3.418] Under the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ he turned back with a third of the army before the battle of [[Ghazwat Uḥud|Uḥud]],[^s4.188] spoke the words about which [[Sūrat al-Munāfiqūn]] came down,[^s3.418] and took the greater part in the slander against [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^bukh4141] When he died the Prophet ﷺ prayed over him, and the Qurʾān then forbade praying over any hypocrite who died.[^bukh1366]
+ʿAbdullāh b. Ubayy b. Salūl was a chief of [[al-Khazraj]] who became the head of the hypocrites in [[al-Madīnah al-Munawwarah|Madīnah]], and they gathered to him.[^s3.418] He entered Islam unwillingly, persisting in hypocrisy.[^s3.418] Under the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ he turned back with a third of the army before the battle of [[Ghazwat Uḥud|Uḥud]],[^s4.188] spoke the words about which [[Sūrat al-Munāfiqūn]] came down,[^s3.418] and took the greater part in the [[Ḥādithat al-Ifk|slander]] against [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^bukh4141] When he died the Prophet ﷺ prayed over him, and the Qurʾān then forbade praying over any hypocrite who died.[^bukh1366]
 
 ## Lineage and family
 

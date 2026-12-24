@@ -77,7 +77,7 @@ His sword broke that day, and the Prophet ﷺ gave him a palm stalk, which becam
 
 **The first banner.** Zirr b. Ḥubaysh said that the first banner in Islam was that of ʿAbdullāh b. Jaḥsh.[^s6.17][^i4.32] Others hold that it was Ḥamzah's, while [[Ibn Isḥāq]] names that of [[ʿUbaydah b. al-Ḥārith]].[^s6.11]
 
-**Marriage to Zaynab bint Khuzaymah.** According to al-Zuhrī, Zaynab bint Khuzaymah ﵂ was married to ʿAbdullāh b. Jaḥsh until he was killed at Uḥud, and afterwards became a wife of the Prophet ﷺ. Other reports make her, before the Prophet ﷺ, the wife of al-Ṭufayl b. al-Ḥārith or of al-Ḥuṣayn, or the wife of al-Ṭufayl and then of his brother ʿUbaydah, who was killed at Badr.[^s11.205]
+**Marriage to Zaynab bint Khuzaymah.** According to al-Zuhrī, [[Zaynab bint Khuzaymah]] ﵂ was married to ʿAbdullāh b. Jaḥsh until he was killed at Uḥud, and afterwards became a wife of the Prophet ﷺ. Other reports make her, before the Prophet ﷺ, the wife of al-Ṭufayl b. al-Ḥārith or of al-Ḥuṣayn, or the wife of al-Ṭufayl and then of his brother ʿUbaydah, who was killed at Badr.[^s11.205]
 
 ## References
 

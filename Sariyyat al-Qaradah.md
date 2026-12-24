@@ -42,7 +42,7 @@ The Prophet ﷺ said: "Among you are men whom we entrust to their faith; among t
 
 **Furāt's tribe.** [[Ibn Isḥāq]] says he was of Banū Bakr b. Wāʾil; Muḥammad b. ʿUmar, [[Ibn Saʿd]] and [[Ibn Hishām]] say he was of Banū ʿIjl, and Ibn Hishām adds that he was an ally of Banū Sahm.[^s6.32]
 
-**Order of the expeditions.** Ibn Isḥāq mentions this expedition before the expedition of Kaʿb b. al-Ashraf; Muḥammad b. ʿUmar, Ibn Saʿd and al-Quṭb mention it after it.[^s6.32]
+**Order of the expeditions.** Ibn Isḥāq mentions this expedition before the expedition of [[Kaʿb b. al-Ashraf]]; Muḥammad b. ʿUmar, Ibn Saʿd and al-Quṭb mention it after it.[^s6.32]
 
 **The name.** The name is vocalised al-Qaradah, like *sajdah*, with qāf; it is also said with fāʾ.[^s6.32]
 

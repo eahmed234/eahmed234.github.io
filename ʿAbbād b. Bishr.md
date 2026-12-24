@@ -28,7 +28,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:49
 # ʿAbbād b. Bishr (عباد بن بشر) ﵁
 *A Companion of the Anṣār who guarded the Prophet ﷺ and was killed at al-Yamāmah*
 
-ʿAbbād b. Bishr ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[Banū ʿAbd al-Ashhal]], who was over the guard of the Prophet ﷺ.[^s11.398][^i3.496] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it, was one of those who killed Kaʿb b. al-Ashraf, and was killed a martyr at al-Yamāmah.[^b9.499]
+ʿAbbād b. Bishr ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[Banū ʿAbd al-Ashhal]], who was over the guard of the Prophet ﷺ.[^s11.398][^i3.496] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it, was one of those who killed [[Kaʿb b. al-Ashraf]], and was killed a martyr at al-Yamāmah.[^b9.499]
 
 ## Lineage and Islam
 

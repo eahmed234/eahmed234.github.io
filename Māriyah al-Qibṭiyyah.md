@@ -26,7 +26,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (11:219–220); [[al-Iṣābah f
 
 *The Copt whom al-Muqawqis sent to the Prophet ﷺ, mother of his son Ibrāhīm*
 
-Māriyah the Copt ﵂ was the *umm walad* (a slave woman who has borne her master a child) of the Messenger of Allāh ﷺ and the mother of his son Ibrāhīm.[^i8.310][^s11.219] All his children were from [[Khadījah bint Khuwaylid]] ﵂ except Ibrāhīm, who was from Māriyah.[^s11.16]
+Māriyah the Copt ﵂ was the *umm walad* (a slave woman who has borne her master a child) of the Messenger of Allāh ﷺ and the mother of his son [[Ibrāhīm b. Rasūlillāh|Ibrāhīm]].[^i8.310][^s11.219] All his children were from [[Khadījah bint Khuwaylid]] ﵂ except Ibrāhīm, who was from Māriyah.[^s11.16]
 
 ## Family
 

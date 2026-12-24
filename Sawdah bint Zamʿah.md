@@ -50,7 +50,7 @@ When her brother arrived and found her married to the Prophet ﷺ, he threw dust
 
 ## In Madīnah
 
-The Prophet ﷺ sent [[Zayd b. Ḥārithah]] and [[Abū Rāfiʿ]] to Makkah with two camels and five hundred dirhams, and they brought him his daughters [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and Umm Kulthūm ﵄ and his wife Sawdah.[^s3.276] He built dwellings for Sawdah and ʿĀʾishah in the manner of the mosque.[^s3.348]
+The Prophet ﷺ sent [[Zayd b. Ḥārithah]] and [[Abū Rāfiʿ]] to Makkah with two camels and five hundred dirhams, and they brought him his daughters [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] ﵄ and his wife Sawdah.[^s3.276] He built dwellings for Sawdah and ʿĀʾishah in the manner of the mosque.[^s3.348]
 
 When the captives of [[Ghazwat Badr al-Kubrā|Badr]] were brought in, before the veil had been prescribed, Sawdah was with the family of ʿAfrāʾ, who were mourning their sons ʿAwf and Muʿawwidh. Returning home, she saw Suhayl b. ʿAmr with his hands tied to his neck and could not stop herself saying, "Abū Yazīd, you gave yourselves up; could you not have died nobly?" The Prophet ﷺ asked, "Sawdah, are you stirring him up against Allāh and His Messenger?" She asked him to seek forgiveness for her, and he said, "May Allāh forgive you."[^s4.65]
 
@@ -58,7 +58,7 @@ After the veil (*ḥijāb*) had been imposed, Sawdah, a large woman whom those w
 
 In the year of the Conquest, [[Saʿd b. Abī Waqqāṣ]] ﵁ and her brother ʿAbd disputed over the son of a slave-woman of Zamʿah, whom Saʿd claimed for his brother ʿUtbah and ʿAbd as his own brother. The Prophet ﷺ saw a clear likeness to ʿUtbah but ruled, "He is yours, ʿAbd; the child belongs to the bed, and the adulterer gets the stone." He told Sawdah to veil herself from him, and Sawdah never saw him.[^bukh4303][^bukh2218]
 
-When the Prophet's ﷺ daughter Zaynab ﵂ died at the start of the year 8 of the hijrah, [[Umm Ayman]], Sawdah and [[Umm Salamah]] ﵅ washed her body.[^s11.31]
+When the Prophet's ﷺ daughter [[Zaynab bint Rasūlillāh|Zaynab]] ﵂ died at the start of the year 8 of the hijrah, [[Umm Ayman]], Sawdah and [[Umm Salamah]] ﵅ washed her body.[^s11.31]
 
 ## In the Prophet's ﷺ household
 

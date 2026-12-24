@@ -98,7 +98,7 @@ On a journey, at al-Baydāʾ or Dhāt al-Jaysh, a necklace that [[ʿĀʾishah bi
 
 ## The affair of the slander
 
-During the slander against ʿĀʾishah ﵂, Saʿd b. ʿUbādah disputed Saʿd b. Muʿādh's offer, made to the Prophet ﷺ as he stood on the pulpit, to kill the offender. Usayd answered: "You lie, by Allāh; we will kill him; you are a hypocrite arguing for the hypocrites." Al-Aws and al-Khazraj rose until they were about to fight.[^bukh4141]
+During the [[Ḥādithat al-Ifk|slander]] against ʿĀʾishah ﵂, Saʿd b. ʿUbādah disputed Saʿd b. Muʿādh's offer, made to the Prophet ﷺ as he stood on the pulpit, to kill the offender. Usayd answered: "You lie, by Allāh; we will kill him; you are a hypocrite arguing for the hypocrites." Al-Aws and al-Khazraj rose until they were about to fight.[^bukh4141]
 
 ## His recitation and merits
 

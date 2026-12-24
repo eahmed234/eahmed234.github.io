@@ -58,7 +58,7 @@ Maymūn b. Yāmīn, the head of the Jews, came to the Prophet ﷺ and asked to b
 The Prophet ﷺ said that if ten of the rabbis of the Jews believed in him, every Jew on the face of the earth would believe in him.[^s3.383] Among the leaders of the Jews were:
 
 - of Banū Qaynuqāʿ, [[ʿAbdullāh b. Salām]] ﵁, who was well known for leadership among them, with Saʿd b. Ḥunayf, Finḥāṣ and Rifāʿah b. Zayd b. al-Tābūt;[^s3.384]
-- of Banū al-Naḍīr, Abū Yāsir b. Akhṭab and his brother Ḥuyayy b. Akhṭab, Kaʿb b. al-Ashraf and Abū Rāfiʿ Salām b. al-Rabīʿ b. Abī al-Ḥuqayq;[^s3.384]
+- of Banū al-Naḍīr, Abū Yāsir b. Akhṭab and his brother Ḥuyayy b. Akhṭab, [[Kaʿb b. al-Ashraf]] and Abū Rāfiʿ Salām b. al-Rabīʿ b. Abī al-Ḥuqayq;[^s3.384]
 - of Banū Qurayẓah, al-Zubayr b. Bāṭā b. Wahb, Kaʿb b. Asad — the holder of the covenant of Banū Qurayẓah, which was broken in the year of al-Aḥzāb — and Shamwīl b. Zayd.[^s3.384]
 
 ## Enmity and the breach of the covenant

@@ -100,7 +100,7 @@ On this return the Prophet ﷺ ordered the pasture of al-Naqīʿ reserved for th
 
 ## Other events of the campaign
 
-The affair of the Slander (*al-Ifk*) took place during this expedition, and it is said that the verse of *tayammum* (dry ablution) came down in it.[^s4.357]
+The affair of the [[Ḥādithat al-Ifk|Slander]] (*al-Ifk*) took place during this expedition, and it is said that the verse of *tayammum* (dry ablution) came down in it.[^s4.357]
 
 ## Disputes of date
 

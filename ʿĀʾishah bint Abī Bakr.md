@@ -39,7 +39,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:23
 
 *Mother of the Believers, wife of the Prophet ﷺ*
 
-ʿĀʾishah bint [[Abū Bakr al-Ṣiddīq|Abī Bakr al-Ṣiddīq]] ﵄ was a wife of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ and the only virgin he married.[^i8.232] She was slandered and declared innocent in verses of the Qurʾān.[^bukh4141] She narrated a great deal from the Prophet ﷺ,[^i8.234] and was regarded as the most versed of people in *fiqh*.[^s11.180]
+ʿĀʾishah bint [[Abū Bakr al-Ṣiddīq|Abī Bakr al-Ṣiddīq]] ﵄ was a wife of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ and the only virgin he married.[^i8.232] She was [[Ḥādithat al-Ifk|slandered]] and declared innocent in verses of the Qurʾān.[^bukh4141] She narrated a great deal from the Prophet ﷺ,[^i8.234] and was regarded as the most versed of people in *fiqh*.[^s11.180]
 
 ## Lineage and early life
 

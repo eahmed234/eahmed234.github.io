@@ -41,7 +41,7 @@ The Prophet ﷺ used to say: "Mukhayrīq is the best of the Jews."[^s4.212] He i
 
 ## The seven gardens
 
-The Prophet ﷺ took possession of Mukhayrīq's properties.[^s4.212] They are given as seven walled gardens, al-Mīthab, al-Ṣāʾifah, al-Dalāl, Ḥusnā, Barqah, al-Aʿwāf and Mashrabat Umm Ibrāhīm, which the Prophet ﷺ made a charitable endowment.[^i6.46] Another list of the endowed gardens has al-Ṣāfiyah in place of al-Ṣāʾifah,[^i6.46][^s8.407] and another report calls two of them al-Mīthar and al-Miʿwān and gives Mashrabat Umm Ibrāhīm the further name Mahrūz.[^i6.47] The Mashrabah, in al-ʿĀliyah, took its name from Ibrāhīm's mother Māriyah, who gave birth to him there.[^s8.406]
+The Prophet ﷺ took possession of Mukhayrīq's properties.[^s4.212] They are given as seven walled gardens, al-Mīthab, al-Ṣāʾifah, al-Dalāl, Ḥusnā, Barqah, al-Aʿwāf and Mashrabat Umm Ibrāhīm, which the Prophet ﷺ made a charitable endowment.[^i6.46] Another list of the endowed gardens has al-Ṣāfiyah in place of al-Ṣāʾifah,[^i6.46][^s8.407] and another report calls two of them al-Mīthar and al-Miʿwān and gives Mashrabat Umm Ibrāhīm the further name Mahrūz.[^i6.47] The Mashrabah, in al-ʿĀliyah, took its name from [[Ibrāhīm b. Rasūlillāh|Ibrāhīm]]'s mother [[Māriyah al-Qibṭiyyah|Māriyah]], who gave birth to him there.[^s8.406]
 
 According to Muḥammad b. Kaʿb al-Quraẓī, this endowment of the Prophet ﷺ, made when Mukhayrīq was killed, was the first charitable endowment in Islam.[^s8.407] [[ʿUmar b. ʿAbd al-ʿAzīz]], during his caliphate, said that he had heard from elders of the [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]] in [[al-Madīnah al-Munawwarah|Madīnah]] that the gardens the Prophet ﷺ endowed came from Mukhayrīq's property.[^s8.407]
 

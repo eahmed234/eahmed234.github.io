@@ -50,7 +50,7 @@ The Prophet ﷺ used to take Usāmah and [[al-Ḥasan b. ʿAlī|al-Ḥasan]] and
 
 When [[Quraysh]] were troubled over a woman of [[Banū Makhzūm]] who had stolen, no one dared to speak to the Prophet ﷺ about her, and they said that only Usāmah, his beloved, would dare. Usāmah spoke to him. The Prophet ﷺ replied that the Children of Israel used to let a noble thief be and cut off the hand of a weak one, and that had it been [[Fāṭimah al-Zahrāʾ|Fāṭimah]], he would have cut off her hand.[^bukh3732][^bukh3733]
 
-During the slander against ʿĀʾishah ﵂, when revelation was delayed, the Prophet ﷺ called [[ʿAlī b. Abī Ṭālib]] and Usāmah ﵄ to consult them about parting from her. Usāmah spoke of what he knew of her innocence: "Your wife — and we know nothing but good."[^bukh4141]
+During the [[Ḥādithat al-Ifk|slander]] against ʿĀʾishah ﵂, when revelation was delayed, the Prophet ﷺ called [[ʿAlī b. Abī Ṭālib]] and Usāmah ﵄ to consult them about parting from her. Usāmah spoke of what he knew of her innocence: "Your wife — and we know nothing but good."[^bukh4141]
 
 ## Badr and Uḥud
 

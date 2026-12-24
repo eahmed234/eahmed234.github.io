@@ -83,7 +83,7 @@ Ibn al-Jazarī relates that Abū Lahab was seen after his death in a dream and s
 
 ## His children
 
-[[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, daughter of the Prophet ﷺ, was married to ʿUtbah, and her sister Umm Kulthūm to ʿUtaybah. Abū Lahab ordered his sons to divorce them; ʿUtbah parted from Ruqayyah before consummating the marriage, and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ married her.[^s11.33][^i8.138]
+[[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, daughter of the Prophet ﷺ, was married to ʿUtbah, and her sister [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] to ʿUtaybah. Abū Lahab ordered his sons to divorce them; ʿUtbah parted from Ruqayyah before consummating the marriage, and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ married her.[^s11.33][^i8.138]
 
 ʿUtbah and Muʿattib accepted Islam on the day of the [[Fatḥ Makkah|Conquest]]. They had fled, and al-ʿAbbās brought them to the Prophet ﷺ, who said that he had asked his Lord for these two sons of his uncle and had been granted them.[^s5.250][^s11.140] They stood firm with him at [[Ghazwat Ḥunayn|Ḥunayn]], where Muʿattib lost an eye, and were present at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]]. They remained in Makkah and did not come to [[al-Madīnah al-Munawwarah|Madīnah]].[^s11.84][^s11.140]
 

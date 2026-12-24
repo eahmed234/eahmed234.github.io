@@ -45,7 +45,7 @@ According to al-Zubayr, al-Ḥārith left behind only his son ʿAbd al-Raḥmān
 
 ## Before Islam
 
-He was a man of standing and renown, and Kaʿb b. al-Ashraf praised him.[^i1.697] He was proverbial for lordship: a poet held him up as the foremost of [[Quraysh]] in noble deeds and generosity, both in the Jāhiliyyah and in Islam.[^i1.698]
+He was a man of standing and renown, and [[Kaʿb b. al-Ashraf]] praised him.[^i1.697] He was proverbial for lordship: a poet held him up as the foremost of [[Quraysh]] in noble deeds and generosity, both in the Jāhiliyyah and in Islam.[^i1.698]
 
 He was among the men of Quraysh who came to the [[al-Khazraj|Khazraj]] after the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]], and he was wearing a pair of new sandals.[^s3.206] After [[ʿAyyāsh b. Abī Rabīʿah]] had emigrated to [[al-Madīnah al-Munawwarah|Madīnah]], while the Prophet ﷺ was still in [[Makkah al-Mukarramah|Makkah]], al-Ḥārith and Abū Jahl followed him there. ʿAyyāsh was their cousin and their brother by their mother, and they persuaded him to go back by telling him of a vow his mother had made. On the way they fell upon him and bound him, turned him from his religion, and brought him into Makkah in bonds in daylight.[^s3.226]
 

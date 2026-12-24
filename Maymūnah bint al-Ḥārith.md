@@ -46,7 +46,7 @@ Her sisters included:[^s11.207]
 
 These are counted as sisters by both her father and her mother.[^s11.207] The two Lubābahs are also given mothers of their own: Khawlah bint ʿAwf al-Qurashiyyah for the elder and Fākhitah bint ʿĀmir al-Thaqafiyyah for the younger.[^i8.299]
 
-Her sisters by her mother were [[Asmāʾ bint ʿUmays]], who married Jaʿfar, then Abū Bakr, then ʿAlī; Salmah bint ʿUmays, who married Ḥamzah and then Shaddād; and Sulāfah bint ʿUmays, wife of ʿAbdullāh b. Kaʿb b. Munabbih al-Khathʿamī.[^s11.207] Zaynab bint Khuzaymah, another wife of the Prophet ﷺ, was also her sister by her mother.[^s11.217]
+Her sisters by her mother were [[Asmāʾ bint ʿUmays]], who married Jaʿfar, then Abū Bakr, then ʿAlī; Salmah bint ʿUmays, who married Ḥamzah and then Shaddād; and Sulāfah bint ʿUmays, wife of ʿAbdullāh b. Kaʿb b. Munabbih al-Khathʿamī.[^s11.207] [[Zaynab bint Khuzaymah]], another wife of the Prophet ﷺ, was also her sister by her mother.[^s11.217]
 
 Before the Prophet ﷺ she was married to Abū Ruhm b. ʿAbd al-ʿUzzā, of [[Banū ʿĀmir b. Luʾayy]]. Other reports name instead his son Sakhbarah, or Ḥuwayṭib b. ʿAbd al-ʿUzzā, or Farwah, his brother.[^i8.322] In Qatādah's report her earlier husband was Farwah b. ʿAbd al-ʿUzzā b. Asad b. Ghanm b. Dūdān.[^s11.207][^s11.208]
 

@@ -47,7 +47,7 @@ Muʿāwiyah's full brother ʿUtbah b. Abī Sufyān[^i5.47] and his full sister J
 
 ## Enmity before Islam
 
-The accounts of her before Islam are well known.[^i8.346] When [[Abū Lahab]] left his clan and backed Quraysh against them, he met her and asked whether he had helped [[al-Lāt]] and al-ʿUzzā; she answered that he had, and wished him a good reward.[^s2.377] As she herself told it, she had been the Prophet's ﷺ enemy "with all enmity": whenever Quraysh sent out an expedition, she was with it in person or as its helper.[^s5.254] In an account of the emigration of Zaynab, the daughter of the Prophet ﷺ, who was married to Abū al-ʿĀṣ, Hind is quoted as saying: "This is on account of your father."[^s11.29]
+The accounts of her before Islam are well known.[^i8.346] When [[Abū Lahab]] left his clan and backed Quraysh against them, he met her and asked whether he had helped [[al-Lāt]] and al-ʿUzzā; she answered that he had, and wished him a good reward.[^s2.377] As she herself told it, she had been the Prophet's ﷺ enemy "with all enmity": whenever Quraysh sent out an expedition, she was with it in person or as its helper.[^s5.254] In an account of the emigration of [[Zaynab bint Rasūlillāh|Zaynab]], the daughter of the Prophet ﷺ, who was married to Abū al-ʿĀṣ, Hind is quoted as saying: "This is on account of your father."[^s11.29]
 
 ## Uḥud
 

@@ -40,7 +40,7 @@ primary_source: "al-Iṣābah, no. 7822 (6:28–29)"
 # Muḥammad b. Maslamah (محمد بن مسلمة) ﵁
 *Companion of the Anṣār, leader of the expedition against Kaʿb b. al-Ashraf*
 
-Muḥammad b. Maslamah al-Anṣārī al-Awsī was a Companion who fought at [[Ghazwat Badr al-Kubrā|Badr]] and in the later battles except Tabūk, and who with his companions killed Kaʿb b. al-Ashraf. He held aloof from the *fitnah* after the Prophet's ﷺ death.[^i6.28][^i6.29][^bukh4037]
+Muḥammad b. Maslamah al-Anṣārī al-Awsī was a Companion who fought at [[Ghazwat Badr al-Kubrā|Badr]] and in the later battles except Tabūk, and who with his companions killed [[Kaʿb b. al-Ashraf]]. He held aloof from the *fitnah* after the Prophet's ﷺ death.[^i6.28][^i6.29][^bukh4037]
 
 ## Name and family
 
