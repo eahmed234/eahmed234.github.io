@@ -2961,3 +2961,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Muzdalifah
 - 2026-12-24 · verify · S1.159.12 — «وقفا على أرجلهما حتى انتهيا إلى محسر» looks like a misprint for a verb of moving; reading taken: Ibrāhīm and Ismāʿīl "went on to Muḥassir"
 - 2026-12-24 · verify · K 1672, M 1280, S 8:472 — the Ṣaḥīḥayn have camels made to kneel between the two prayers and not unloaded until after ʿIshāʾ; *Subul* has the saddles put down before ʿIshāʾ; reading taken: the Ṣaḥīḥayn wording, with *Subul* as "another account"
+
+## Banū Jumaḥ
+- 2026-12-24 · rewrite · S 1:420, S 2:307 — no page read gives Jumaḥ's ancestry above Jumaḥ, or names the clan among Quraysh al-Biṭāḥ except through «بنو كعب بن لؤي»; reading taken: the note gives neither, and the old `lineage` and `territory` values are dropped
