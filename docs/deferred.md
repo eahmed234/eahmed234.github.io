@@ -2380,3 +2380,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.93.01 — «بعث إلى حنظلة … فقال شيخ»: the opening of Abū Qabīl's report is unclear; reading taken: Ḥanẓalah sent for Abū Qabīl, the old man left unnamed
 - 2026-12-24 · ledger · B10.511.01 — *al-Bidāyah* 10:511 adds Ibn al-Kalbī's details to a report from several narrators without marking where they end; reading taken: Maslamah's command of the people of Palestine at Ṣiffīn, no speaker named
 - 2026-12-24 · ledger · B11.406.01 — «إن ابن عمك هذا لمخضد»: the word is not glossed on the page; reading taken: left in Arabic
+- 2026-12-24 · fix · S11.332.51; I 6:109 — *Subul* 11:332 prints «معاذ بن جبل الذي يكنى أبا حليمة», but *al-Iṣābah* 6:109 (no. 8056) gives the kunyah Abū Ḥalīmah to Muʿādh b. al-Ḥārith al-Qārī; reading taken: "Muʿādh b. Jabal" as printed, not linked
+- 2026-12-24 · fix · B 10:421 — ledger has no entry for al-Wāqidī's statement «ولم يتخلف أحد من الأنصار إلا بايع فيما نعلم», which follows a list of seven who held back that includes Zayd b. Thābit and Muḥammad b. Maslamah; reading taken: the statement as printed, with "as far as was known"
