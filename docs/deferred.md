@@ -432,6 +432,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I4.291.08 — «وأخرجه أبو نعيم بسند حسن» has no stated referent (the naming story or the pairing); reading taken: not used in the note
 - 2026-12-15 · rewrite · I4.291.10 — the king's name is printed «الأصبغ بن ثعلبة الكلبي», where the vault has a note al-Aṣbagh b. ʿAmr al-Kalbī; reading taken: as printed, unlinked
 - 2026-12-15 · rewrite · S1.344 / I4.290.04 — his mother is «الشفاء بنت عمرو بن عوف» in *Subul*, al-Shifāʾ daughter of ʿAwf b. ʿAbd ʿAwf in *al-Iṣābah*, which also gives Ṣafiyyah and al-Ṣafāʾ; reading taken: "al-Shifāʾ, his mother" for the midwife, the names told under Disputes, unlinked
+- 2026-12-24 · ledger · S11.318.19 — «وصلى رسول الله … حين أدركه» prints no "behind him"; reading taken: the Prophet ﷺ prayed when he reached him, after he had led one rakʿah
+- 2026-12-24 · ledger · S11.319.04 — whether the prayer for drink from the Salsabīl is ʿĀʾishah's or part of the ḥadīth; reading taken: no speaker named for it
+- 2026-12-24 · ledger · S11.319.08 — where the quotation from al-Iktifāʾ ends; reading taken: only the sentence on the people of al-Madīnah is given to it
+- 2026-12-24 · ledger · S11.319.11 — «أعتق ثلاثين ألف بنت» looks faulty; reading taken: the figure is not to be used
+- 2026-12-24 · ledger · S11.319.13 — «حضر الذهب … بالقوس حتى تجلت» looks faulty (the gharīb implies axes and worn hands); reading taken: the print kept, the sense noted only
+- 2026-12-24 · ledger · S11.319.16 — thirty slaves freed in a day here, thirty-one at 11:318; reading taken: both entries kept as a difference
+- 2026-12-24 · ledger · S11.320.06 — the chain prints «يسرة بنت صفوان» and «ابن عم أم كلثوم»; reading taken: as printed
+- 2026-12-24 · ledger · S11.321.11 — the gloss heads «القافلة» but explains «القتب»; reading taken: a gloss of al-qatab
 
 ## Saʿd b. Abī Waqqāṣ
 
