@@ -3295,3 +3295,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Māriyah al-Qibṭiyyah
 - 2026-12-24 · ledger · I8.311.09 — «حتى فزعنا لها، فجزعت» is obscure and the subject of «فجزعت» unclear; reading taken: nothing asserted beyond her being moved to al-ʿĀliyah
 - 2026-12-24 · ledger · I8.311.11 — al-Wāqidī's «ممن حفر كورة الصفا» is obscure, apparently a misprint about her place of origin; reading taken: no claim drawn from it
+- 2026-12-24 · ledger · S11.219.03 — «فكاد بها نساءه» is unclear as printed; reading taken: the words are left unrendered
+- 2026-12-24 · ledger · S11.219.05 — «ما أدري ما أخبرك به» looks like a misprint; reading taken: Zaynab's words are not rendered
+- 2026-12-24 · ledger · S11.219.10 — a bracket opened before «اليوم مشربة أم إبراهيم» is never closed; reading taken: author's text (matn)
+- 2026-12-24 · ledger · S11.219.12 — «يختلف إليها هناك إلى أن ماتت» runs the Prophet's ﷺ visits on to a death after his own; reading taken: only the date of her death is drawn from the clause
