@@ -3071,3 +3071,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Mumtaḥanah
 - 2026-12-24 · verify · S5.266.01 — «مع كل واحد منهما آخر» does not say who «منهما» are; reading taken: "two of those sent each had another with him as a follower", not identified
 - 2026-12-24 · verify · S5.210.05 — where the two overtook the woman is printed in different ways (al-Khulayqah in a broken sentence; Baṭn Rīm from Ibn ʿUqbah); reading taken: only Ibn ʿUqbah's Baṭn Rīm beside Rawḍat Khākh
+
+## Dhū Ṭuwā
+- 2026-12-24 · rewrite · S8.461.16, S5.191.14 — the first says that in ʿumrah the Prophet ﷺ used to enter Makkah from its lower part; the second has him enter in ʿUmrat al-Qaḍāʾ by the pass over al-Ḥajūn, which the first calls the upper pass; reading taken: the general remark about ʿumrah is left out, the ʿUmrat al-Qaḍāʾ entry given as on its page
+- 2026-12-24 · rewrite · S 5:227 — the page does not say that the commanders were sent out from Dhū Ṭuwā; reading taken: the division of the army is not placed there
