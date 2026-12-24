@@ -2186,3 +2186,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.220.10 — the talbiyah is printed «وتحللي من الأرض حيث حسبت», apparently for «حبست»; reading taken: the sense of release where held, the Arabic not to be quoted
 - 2026-12-24 · ledger · I8.221.05 — whether «وهو أرجح» is Ibn Mandah's judgement or Ibn Ḥajar's; reading taken: the verdict stated with no one named
 - 2026-12-24 · rewrite · I8.221.05 — Ḍubāʿah's sister is printed «أم حكيم» here and «أم الحكم» on 8:220; reading taken: each as printed, not equated
+
+## Abū ʿĀmir al-Ashʿarī
+- 2026-12-24 · ledger · I7.210.06 — the print has «فقتل دريدا» with no named killer, against «فقتل دريد» at *Subul* 6:206; reading taken: "Durayd was killed", no killer named
