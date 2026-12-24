@@ -31,7 +31,7 @@ He was Anas b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir 
 
 ## The tooth of al-Rubayyiʿ
 
-Al-Rubayyiʿ broke the front tooth of a girl of the Anṣār. Her family sought to settle with compensation and asked for pardon, but the girl's people refused and demanded retaliation.[^bukh2703][^bukh4611] The Prophet ﷺ ordered retaliation, and Anas said: "Will the tooth of al-Rubayyiʿ be broken, Messenger of Allāh? No, by Him who sent you with the truth, her tooth will not be broken." The Prophet ﷺ answered that the Book of Allāh prescribed retaliation. The girl's people then became content and pardoned;[^bukh2703] in another wording, they accepted compensation.[^bukh4611] The Prophet ﷺ said: "Among the servants of Allāh is one who, were he to swear by Allāh, Allāh would fulfil his oath."[^bukh2703] One citation of the report adds: "Anas b. al-Naḍr is one of them."[^i8.133]
+Al-Rubayyiʿ broke the front tooth of a girl of the Anṣār. Her family sought to settle with compensation and asked for pardon, but the girl's people refused and demanded retaliation.[^bukh2703][^bukh4611] The Prophet ﷺ ordered retaliation, and Anas b. al-Naḍr said: "Will the tooth of al-Rubayyiʿ be broken, Messenger of Allāh? No, by Him who sent you with the truth, her tooth will not be broken." The Prophet ﷺ answered that the Book of Allāh prescribed retaliation. The girl's people then became content and pardoned;[^bukh2703] in another wording, they accepted compensation.[^bukh4611] The Prophet ﷺ said: "Among the servants of Allāh is one who, were he to swear by Allāh, Allāh would fulfil his oath."[^bukh2703] One citation of the report adds: "Anas b. al-Naḍr is one of them."[^i8.133]
 
 ## Badr
 
@@ -45,7 +45,7 @@ He then advanced and met [[Saʿd b. Muʿādh]] ﵁.[^bukh2805] Saʿd said, "I am
 
 ## Death
 
-He fought until he was killed. Some eighty sword blows, spear thrusts and arrow wounds were found on him, and the polytheists had mutilated him, so that no one recognised him except his sister, by his fingertips;[^bukh2805] in another report, by a mole or by his fingertips.[^bukh4048]
+He fought until he was killed.[^musl1903] Some eighty sword blows, spear thrusts and arrow wounds were found on him, and the polytheists had mutilated him, so that no one recognised him except his sister, by his fingertips;[^bukh2805] in another report, by a mole or by his fingertips.[^bukh4048]
 
 ## The verse of al-Aḥzāb
 
