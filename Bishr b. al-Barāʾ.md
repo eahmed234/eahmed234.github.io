@@ -12,6 +12,7 @@ role: Chief of his people, named by the Prophet ﷺ
 battles:
   - "[[Ghazwat Badr al-Kubrā]]"
   - "[[Ghazwat Uḥud]]"
+  - "[[Ghazwat Khaybar]]"
 death: After Khaybar, from the poisoned sheep
 tags:
   - person
@@ -22,7 +23,7 @@ tags:
   - martyr
   - khaybar
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:426–427, no. 654); [[Subul al-Hudā war-Rashād]] (3:213–215; 4:93, 204–205; 5:134–135, 145, 155)"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:415; 1:426–427, no. 654; 8:106–107, 364); [[Subul al-Hudā war-Rashād]] (3:213–215; 4:93, 204–205; 5:134–135, 144–145, 155)"
 ---
 
 # Bishr b. al-Barāʾ (بشر بن البراء بن معرور) ﵁
@@ -31,7 +32,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:42
 Bishr b. al-Barāʾ ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who witnessed al-ʿAqabah and Badr. The Prophet ﷺ named him chief of his people, and he died from a mouthful of poisoned sheep that he ate with the Prophet ﷺ after [[Ghazwat Khaybar|Khaybar]].[^i1.415][^i1.426][^i1.427]
 
 ## Lineage and family
-His father was [[al-Barāʾ b. Maʿrūr]] ﵁ b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanm b. Kaʿb b. Salimah, of al-Khazraj,[^i1.415] one of the *naqībs* (the leaders named at al-ʿAqabah), who died before the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^i1.426] His mother was Khulaysah bint Qays b. Thābit al-Ashjaʿiyyah, of Banū Duhmān, who gave the pledge and transmitted ḥadīth.[^i8.106] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that his mother was Khulaydah.[^i8.364] Al-Barāʾ also had a daughter, Umm Bishr.[^i8.364]
+His father was [[al-Barāʾ b. Maʿrūr]] ﵁ b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanm b. Kaʿb b. Salimah, of al-Khazraj,[^i1.415] one of the *naqībs*, who died before the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^i1.426] His mother was Khulaysah bint Qays b. Thābit al-Ashjaʿiyyah, of Banū Duhmān, who gave the pledge and transmitted ḥadīth.[^i8.106] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that his mother was Khulaydah.[^i8.364] His sister was Umm Bishr bint al-Barāʾ.[^i8.364]
 
 ## Al-ʿAqabah and the campaigns
 Bishr was among those who gave the pledge at the [[Bayʿat al-ʿAqabah al-Thāniyah|last pledge of al-ʿAqabah]],[^s3.213][^s3.215] which he witnessed with his father. He fought at [[Ghazwat Badr al-Kubrā|Badr]] and in what came after it.[^i1.426][^s4.93]
@@ -39,12 +40,12 @@ Bishr was among those who gave the pledge at the [[Bayʿat al-ʿAqabah al-Thāni
 At [[Ghazwat Uḥud|Uḥud]], when drowsiness came over the Muslims, Abū al-Yasar Kaʿb b. ʿAmr saw Bishr's sword fall from his hand without his being aware of it, until he took it up again, by then notched.[^s4.204][^s4.205]
 
 ## Chief of his people
-The Prophet ﷺ asked [[Banū Salimah]] who their chief was.[^i1.426][^i1.426n] They named Jadd b. Qays. He asked on what grounds they made him chief, and they answered that he was the richest of them, though they suspected him of miserliness. The Prophet ﷺ said: «وأيّ داء أدوأ من البخل؟ ليس ذا سيّدكم» ("And what disease is worse than miserliness? That one is not your chief"). They asked who their chief was, and he said: "Bishr b. al-Barāʾ b. Maʿrūr."[^i1.426][^i1.427] In another wording he said: «بل سيّدكم الأبيض الجعد بشر بن البراء» ("Rather, your chief is the fair, curly-haired Bishr b. al-Barāʾ").[^i1.427]
+The Prophet ﷺ asked Banū Naḍlah who their chief was.[^i1.426][^i1.426n] They named Jadd b. Qays. He asked on what grounds they made him chief, and they answered that he was the richest of them, though they suspected him of miserliness. The Prophet ﷺ said: «وأيّ داء أدوأ من البخل؟ ليس ذا سيّدكم» ("And what disease is worse than miserliness? That one is not your chief"). They asked who their chief was, and he said: "Bishr b. al-Barāʾ b. Maʿrūr."[^i1.426][^i1.427] In another wording he said: «بل سيّدكم الأبيض الجعد بشر بن البراء» ("Rather, your chief is the fair, curly-haired Bishr b. al-Barāʾ").[^i1.427]
 
 ## The poisoned sheep
-When [[Khaybar]] was conquered, a poisoned sheep was presented to the Prophet ﷺ.[^bukh3169] A Jewish woman brought it, and he ate of it.[^bukh2617][^musl2190] She was Zaynab bint al-Ḥārith, the wife of Sallām b. Mishkam, who had asked which part of a sheep he liked best and put much of the poison in the foreleg. The Prophet ﷺ went in to [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ with Bishr, and the roasted sheep was brought to him. He took the shoulder (in one wording, the foreleg) and chewed a bite of it, while Bishr took a bone and bit from it.[^s5.134]
+When [[Khaybar]] was conquered, a poisoned sheep was presented to the Prophet ﷺ.[^bukh3169] A Jewish woman brought it, and he ate of it.[^bukh2617][^musl2190] She was Zaynab bint al-Ḥārith, the wife of Sallām b. Mishkam. She made a gift of the roasted sheep to [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂, having asked which part of a sheep the Prophet ﷺ liked best, and put much of the poison in the foreleg. The Prophet ﷺ went in to Ṣafiyyah with Bishr, and the sheep was brought to him. He took the shoulder (in one wording, the foreleg) and chewed a bite of it, while Bishr took a bone and bit from it.[^s5.134]
 
-Bishr swallowed his mouthful. According to [[Ibn Isḥāq]] the Prophet ﷺ spat his out, while according to Ibn Shihāb al-Zuhrī he swallowed it. He told those present to put down what was in their hands, for the shoulder of the sheep was telling him that his death was announced in it. Bishr said that he had noticed this in the mouthful he ate, and that he had not spat it out only because he did not wish to spoil the Prophet's ﷺ food; once the Prophet ﷺ had swallowed, he would not prefer himself to him, and he had hoped that the Prophet ﷺ had not swallowed it. Bishr had not risen from his place before his colour turned like a *ṭaylasān*, and his pain lasted until he could not move unless he was moved.[^s5.134] He died of what he had eaten,[^s5.135] and is listed among the Muslims martyred at Khaybar.[^s5.144][^s5.145]
+Bishr swallowed his mouthful. According to [[Ibn Isḥāq]] the Prophet ﷺ spat his out, while according to Ibn Shihāb al-Zuhrī he swallowed it. The Prophet ﷺ told those present to put down what was in their hands, for the shoulder of the sheep was telling him that his death was announced in it. In Ibn Shihāb's account, Bishr said that he had noticed this in the mouthful he ate, and that he had not spat it out only because he did not wish to spoil the Prophet's ﷺ food; once the Prophet ﷺ had swallowed, he would not prefer himself to him, and he had hoped that the Prophet ﷺ had not swallowed it. Bishr had not risen from his place before his colour turned like a *ṭaylasān*, and his pain lasted until he could not move unless he was moved.[^s5.134] He died of what he had eaten,[^s5.135] and is listed among the Muslims martyred at Khaybar.[^s5.144][^s5.145]
 
 ## Disputed points
 - **The fate of the woman:** asked whether she should be killed, the Prophet ﷺ said no.[^bukh2617] It is also reported that he pardoned her and did not punish her, although Bishr died, and, from Abū Salamah from Jābir, that when Bishr died he ordered her to be killed.[^s5.135] In [[al-Wāqidī]]'s account he handed her to Bishr's next of kin, who killed her, and al-Wāqidī held this the more established. Al-Zuhrī related that she became Muslim and was left. Al-Bayhaqī suggested that the Prophet ﷺ left her at first and had her killed once Bishr died, and [[al-Suhaylī]] explained that he did not avenge himself but killed her in retaliation for Bishr.[^s5.155]
