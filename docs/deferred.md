@@ -1769,3 +1769,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I3.511.03 — the print has «فسكت البيت الحرير»; reading taken: «فكست», she covered the House in silk
 - 2026-12-23 · ledger · I3.511.07 — whether «فيقال» covers only his Islam or also his concealing it and writing to the Prophet ﷺ; reading taken: all three stay "it is said"
 - 2026-12-23 · ledger · I3.512.04 — whether the sentence on the Companions consulting him belongs to Abū Sufyān b. al-Ḥārith's report or is Ibn Ḥajar's own; reading taken: stated with no speaker named
+- 2026-12-23 · ledger · S11.93.05 — the print has «خفيرتان»; reading taken: «ضفيرتان», two braids
+- 2026-12-23 · ledger · S11.93.07 — the print has «عبد الله بن أبي» and the narrators «ابن أبي عاصم وابن عمر»; reading taken: ʿAbd Allāh b. Ubayy; narrators as printed
+- 2026-12-23 · ledger · S11.96.01 — the print has «ابن هريرة»; reading taken: Abū Hurayrah
+- 2026-12-23 · ledger · S11.96.06 — «أبو عمرو» in the ʿAqabah chain (and at 11:98) may be Abū ʿUmar, and the Glossary ruling does not name these pages; reading taken: Abū ʿAmr as printed
+- 2026-12-23 · ledger · S11.96.07 — the print has «النفر الآخران»; reading taken: the later departure from Minā
+- 2026-12-23 · ledger · S11.98.06 — «رواه أبو سعد» may be Ibn Saʿd; reading taken: Abū Saʿd as printed
+- 2026-12-23 · ledger · S11.98.07 — the print has «الأبراء», and the reach of «قيل» is unmarked; reading taken: al-Abwāʾ, and the whole sentence stays "it is said"
+- 2026-12-23 · ledger · S11.98.10 — how far «ويقال» reaches (S11.98.10–11); reading taken: all of it stays "it is said"
+- 2026-12-23 · ledger · S11.98.12 — the sentence on Abū Rāfiʿ lacks what the good news about al-ʿAbbās was; reading taken: "good news (concerning) al-ʿAbbās", his Islam not named
+- 2026-12-23 · ledger · S11.98.16 — who «وكان كاتب النبي» refers to; reading taken: no one named
+- 2026-12-23 · ledger · S11.100.10 — the referent of «عنه» in al-Khalīlī's and al-Ḥākim's reports; reading taken: "from him"
+- 2026-12-23 · ledger · S11.103.07 — the sentence on ʿAlī at the sickbed is defective; reading taken: he took al-ʿAbbās's feet from his son's hands and sat in his place
+- 2026-12-23 · ledger · S11.103.17 — no name follows «أمير المؤمنين يعني»; reading taken: the Commander of the Faithful is not named
+- 2026-12-23 · ledger · S11.104.07 — whether the sentences after al-Zuhrī's remark are still his; reading taken: stated with no speaker named
