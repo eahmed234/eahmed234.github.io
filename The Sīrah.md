@@ -448,7 +448,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - **[[Sūrat al-Baqarah]]** — *The sūrah of the Cow*
 - **[[Sūrat Āl ʿImrān]]** — *The Sixty Verses of Commentary on Uḥud and Badr*
 - **[[Sūrat al-Nisāʾ]]** — *Decrees on Orphans, Warfare, Ties of Kinship, and the Hypocrites*
-- **[[Sūrat al-Māʾidah]]** — *The Table Spread (al-ʿUqūd) & The Perfection of Religion at Arafat*
+- **[[Sūrat al-Māʾidah]]** — *The Table Spread: the occasions of its verses, and the perfecting of the religion at ʿArafah*
 - **[[Sūrat al-Anʿām]]** — *The Cosmic Manifestation of Pure Monotheism revealed in Makkah*
 - **[[Sūrat al-Anfāl]]** — *Comprehensive Divine Commentary on Badr (Sūrat Badr)*
 - **[[Sūrat al-Tawbah]]** — *Jaysh al-ʿUsrah, Dissecting the Hypocrites, and Final Treaties*
