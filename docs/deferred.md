@@ -2331,3 +2331,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I6.157.03 — «أبو بكر» testifying, where *al-Bidāyah* 11:249 has Abū Bakrah; reading taken: the witnesses as *al-Bidāyah* names them
 - 2026-12-24 · rewrite · S6.226.09 — the print leaves unclear who took the axe; reading taken: a blow with an axe, after which al-Mughīrah fell
 - 2026-12-24 · verify · S6.227.01 — «أسعد اللَّه المغيرة قد قتلتم الرّبّة» looks like a misprint (perhaps a curse on al-Mughīrah and "al-Rabbah has killed him"); reading taken: a shout, not quoted, and their saying that the idol would defend itself
+- 2026-12-24 · fix · I3.477.06 — «ليس لك معه أمر» can mean that Abū ʿUbaydah had no authority alongside ʿAmr, or that he had nothing to do with ʿAmr's command; reading taken: the words quoted literally
+- 2026-12-24 · fix · S 12:338 n. 5 — ledger has no entry for the editors' grading of the report through Mujālid on this page; reading taken: the footnote definition cites it as taḥqīq

@@ -53,7 +53,7 @@ He was present at al-Ḥudaybiyah and at the [[Bayʿat al-Riḍwān|Pledge of al
 
 ### Dhāt al-Salāsil
 
-On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] al-Mughīrah told [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ that the Messenger of Allāh ﷺ had made him commander over them, and that with [[ʿAmr b. al-ʿĀṣ]] he, Abū ʿUbaydah, had no authority.[^i3.477]
+On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] al-Mughīrah told [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ that the Messenger of Allāh ﷺ had made him commander over them, and said of [[ʿAmr b. al-ʿĀṣ]]: "You have no command with him."[^i3.477]
 
 ### Tabūk
 
@@ -137,7 +137,7 @@ He remained governor of al-Kūfah until he died there, in the year 50 according 
 [^s6.420]: *Subul al-Hudā*, 6:420.
 [^s11.393]: *Subul al-Hudā*, 11:393, from Ibn Saʿd.
 [^s12.298]: *Subul al-Hudā*, 12:298.
-[^s12.338]: *Subul al-Hudā*, 12:338, from Aḥmad, Ibn Saʿd, al-Bayhaqī and others; the editors grade the report through Mujālid weak (12:339 n. 1, taḥqīq).
+[^s12.338]: *Subul al-Hudā*, 12:338, from Aḥmad, Ibn Saʿd, al-Bayhaqī and others; the editors grade the report through Mujālid weak (12:338 n. 5, taḥqīq).
 [^s12.339]: *Subul al-Hudā*, 12:339.
 [^i3.477]: *al-Iṣābah*, no. 4418 (3:477), from al-Shaʿbī with a sound chain.
 [^i6.156]: *al-Iṣābah*, no. 8197 (6:156).
