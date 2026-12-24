@@ -2,7 +2,7 @@
 
 - pages read: K 3906, 3908, 3615, 3652, 1785, 7230; M 2009, 1216.
 - taḥqīq: not used.
-- feeds: Surāqah b. Mālik b. Juʿshum
+- feeds: Surāqah b. Mālik b. Juʿshum, ʿĀmir b. Fuhayrah
 - skipped: only the passages about Surāqah are entered; the rest of each report (the journey, the arrival in Madīnah, the other rites of the ḥajj) is not. K 3911 (a horseman who caught up with them) is left out: the report does not name him. M 1218 is in `ledger/K 171 Ḥajjat al-Wadāʿ.md`.
 - unsettled: none.
 
