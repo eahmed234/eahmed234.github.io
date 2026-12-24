@@ -2536,3 +2536,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿAyyāsh b. Abī Rabīʿah
 - 2026-12-24 · rewrite · S11.369.04 / I8.012.02 — the print gives the kunyah Umm al-Julās to his mother (11:369) and to his wife (8:12); reading taken: given for the wife only, not the mother.
+
+## Maʿbad b. Abī Maʿbad al-Khuzāʿī
+- 2026-12-24 · ledger · I6.133.08 — the page does not name who speaks the *rajaz* verses in entry 8124; reading taken: the speaker is not named in the entry.
+- 2026-12-24 · ledger · I6.135.04 — not marked whether «وهذه القصة ذكرها أبو إسحاق» is still Abū ʿUmar's; reading taken: his words end at «إلى المدينة», no speaker named for the rest.
+- 2026-12-24 · ledger · I6.136.01 — «أبو إسحاق», apparently a slip for Ibn Isḥāq; reading taken: Abū Isḥāq, as printed.
+- 2026-12-24 · ledger · I6.136.18 — «الأبيات الدالية التي تقدمت» is taken to point to the *rajaz* of entry 8124 but the page does not quote them again; reading taken: "the verses rhyming in *dāl*", not identified in the entry itself.
