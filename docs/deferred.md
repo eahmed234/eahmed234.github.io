@@ -2872,3 +2872,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S5.333.07 — «فأخذته الخيل فضموه إلى الشيماء» does not say plainly how al-Shaymāʾ was taken; reading taken: the horsemen seized Bujād, and al-Shaymāʾ with him
 ## Banū Hawāzin
 - 2026-12-24 · verify · S 5:351 — the print has «جشم … أبو قبيلة كبيرة، وهو معاوية بن بكر بن هوازن», which makes Jusham and Muʿāwiyah one man (a word may be missing); reading taken: Banū Hawāzin says only that the Jusham are of the line of Muʿāwiyah
+## Dār al-Arqam
+- 2026-12-24 · rewrite · S2.373.06 — Khabbāb's «في بيته عند الصفا» ("in his house by al-Ṣafā") does not name al-Arqam; reading taken: the report told under ʿUmar's Islam with the words as printed, and said not to name al-Arqam
+- 2026-12-24 · rewrite · S2.319.03 / S2.320.07 — 2:319 ends the stay at ʿUmar's Islam, while 2:320 holds that he accepted Islam after the first hijrah; reading taken: the narrative as printed, the dating under "Dates and differing reports"
