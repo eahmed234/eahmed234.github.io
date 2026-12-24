@@ -2071,3 +2071,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.375.02 — *Subul* prints the nasab «أبي بن كعب بن المنذر بن قيس», *al-Iṣābah* 1:180 «… كعب بن قيس بن عبيد»; reading taken: each as printed, the note follows *al-Iṣābah*
 - 2026-12-24 · ledger · I6.192.02 — Umm al-Ṭufayl's father al-Ṭufayl b. ʿAmr is printed «السدوسي»; reading taken: as printed (al-Sadūsī)
 - 2026-12-24 · verify · I6.192.02 — whether this al-Ṭufayl b. ʿAmr «السدوسي» is al-Ṭufayl b. ʿAmr al-Dawsī is not said on the page; reading taken: the name in this sentence is not linked to al-Dawsī's note
+
+## al-Ḥārith b. ʿUmayr al-Azdī
+
+- 2026-12-24 · rewrite · I1.682.04, S11.350.02 — the second nisbah is printed «اللهي» in *al-Iṣābah* and «أحد بني المهلب» (vocalised «بفتح الميم وسكون الهاء») in *Subul*; either may be a misprint; reading taken: "al-Lihī" as printed in *al-Iṣābah*, the *Subul* affiliation left out
+- 2026-12-24 · rewrite · I1.682.02 — no page dates al-Ḥārith's death; the year 8 is that of the expedition sent afterwards; reading taken: no death date and no `8-ah` tag
