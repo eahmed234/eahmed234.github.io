@@ -33,7 +33,7 @@ Saʿd b. al-Rabīʿ al-Anṣārī al-Khazrajī ﵁ was one of the [[al-Nuqabāʾ
 He was Saʿd b. al-Rabīʿ b. ʿAmr b. Abī Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj.[^i3.49] One commentator on the Qurʾān called him Asʿad, which Ibn Ḥajar judges a corruption of his name.[^i3.50]
 
 ## Al-ʿAqabah
-At the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge of al-ʿAqabah]] the Prophet ﷺ asked for twelve *naqībs* to be brought out to him, to have charge of their people. Saʿd was among the nine from the [[al-Khazraj|Khazraj]].[^s3.204]
+At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]] the Prophet ﷺ asked for twelve *naqībs* to be brought out to him, to have charge of their people. Saʿd was among the nine from the [[al-Khazraj|Khazraj]].[^s3.204]
 
 ## Brotherhood with ʿAbd al-Raḥmān b. ʿAwf
 When ʿAbd al-Raḥmān b. ʿAwf came to [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ paired him in [[al-Muʾākhāh|brotherhood]] with Saʿd, who was a man of wealth.[^bukh2049] Saʿd said to him: "I am the wealthiest of the Anṣār, so I will divide half my property for you. Look which of my two wives you like and I will give her up for you, and when she is free to marry you may marry her." ʿAbd al-Raḥmān replied that he had no need of that and asked whether there was a market where there was trade.[^bukh2048] In another report he said: "May Allāh bless you in your family."[^bukh3781]
@@ -52,7 +52,7 @@ All are agreed that Saʿd was martyred at Uḥud.[^i3.50]
 ## Family
 ʿAmrah bt. Ḥazm was his wife and bore him a daughter. After he was killed at Uḥud, ʿAmrah came to the Prophet ﷺ asking for her daughter's inheritance, and the verse "They ask you for a ruling concerning women" ([[Sūrat al-Nisāʾ|al-Nisāʾ]] 127) came down about her.[^i3.50] Muqātil held that another verse of the same sūrah, "Men are in charge of women" (al-Nisāʾ 34), came down about Saʿd.[^i3.50a]
 
-His daughter Umm Saʿd was an orphan in the care of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. Her mother was Khallādah bt. Anas b. Sinān of [[Banū Sāʿidah]], who gave birth to her some months after Saʿd was killed, and Zayd b. Thābit married her.[^i8.401]
+His daughter Umm Saʿd was an orphan in the care of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. Her mother was Khallādah bt. Anas b. Sinān of [[Banū Sāʿidah]], who gave birth to her some months after Saʿd was killed.[^i8.401] Umm Saʿd was married to Zayd b. Thābit.[^i8.401]
 
 Umm Saʿd once came in to Abū Bakr, who spread his garment for her to sit on. When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked who she was, Abū Bakr said that she was the daughter of one who was better than both of them, a man who had died in the time of the Messenger of Allāh ﷺ and taken his seat in Paradise, while the two of them remained.[^i3.49a] In another report a man found Abū Bakr with a little daughter of Saʿd on his chest, kissing her, and was told that she was the daughter of a man better than Abū Bakr: a *naqīb* at al-ʿAqabah who had been at Badr and was martyred at Uḥud.[^s4.222]
 
