@@ -1477,6 +1477,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B11.355.01 — *al-Bidāyah* prints Qays's wife as «قريبة بنت أبي عتيق أخت أبي بكر الصديق», against Quraybah bint Abī Quḥāfah (I8.287.01); reading taken: as printed, a note takes her name from *al-Iṣābah*
 - 2026-12-23 · ledger · B11.361.01 — ʿAmr b. Dīnār's report gives him a beard on his chin, against al-Zubayr's report that he had no hair on his face (I5.360.11); reading taken: both reports kept
 - 2026-12-23 · rewrite · B11.354.01 — *al-Bidāyah* alone says the Prophet ﷺ employed Qays over the *ṣadaqah*, and *al-Bidāyah* is cited only for events after the Prophet's ﷺ death; reading taken: left out of the note
+
+## al-Shifāʾ bint ʿAwf
+- 2026-12-24 · ledger · I8.203.03 — «ابنا عبد الرحمن بن الحارث بن زهرة», against «عبد بن الحارث» in the entry heading; reading taken: as printed, a note says only that the two grandfathers are brothers
+- 2026-12-24 · ledger · I8.203.05 — Ibn al-Athīr's quotation gives «عوف بن عبد الحارث», the heading «عوف بن عبد بن الحارث»; reading taken: both as printed, a note takes the lineage from the heading
+- 2026-12-24 · ledger · I8.203.10 — whether «فأعتق عنها» is part of the Prophet's ﷺ answer or the narrative that ʿAbd al-Raḥmān did so; reading taken: he said "Yes", and ʿAbd al-Raḥmān freed on her behalf
+- 2026-12-24 · rewrite · S1.344.04 — the report of the birth prints «الشفاء بنت عمرو بن عوف»; reading taken: told as al-Shifāʾ's (the chapter heading names her as ʿAbd al-Raḥmān's mother), with the printed name noted among the differing accounts
 - 2026-12-23 · verify · B11.133.01 / B11.359.05 — *al-Bidāyah* 11:133 has Qays give Muʿāwiyah the pledge "after a few days", 11:359 (and 11:354) has him go to Madīnah and pledge later in a delegation of the Anṣār; reading taken: both, the second as "in another account"
 - 2026-12-23 · fix · B 11:357 — ledger has no entry for Saʿd's division of his wealth, his leaving for al-Shām and the child born after his death (B11.358.01 starts on 11:358); reading taken: the note says it, footnoted to 11:357
 

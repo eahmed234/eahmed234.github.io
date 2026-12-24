@@ -15,34 +15,52 @@ tags:
   - pre_prophethood
   - unverified
 clan: "[[Banū Zuhrah]]"
-father: ʿAwf b. ʿAbd b. al-Ḥārith b. Zuhrah
-mother: Salmā bint ʿĀmir al-Khuzāʿiyyah
-spouse: ʿAwf b. ʿAbd ʿAwf al-Zuhrī
+father: "ʿAwf b. ʿAbd b. al-Ḥārith b. Zuhrah; also given as ʿAwf b. ʿAbd ʿAwf b. ʿAbd al-Ḥārith b. Zuhrah"
+mother: Salmā bint ʿĀmir b. Bayāḍah b. Subayʿ
+siblings:
+  - al-Ḍayziyyah bint Abī Qays (maternal half-sister)
 children:
   - "[[ʿAbd al-Raḥmān b. ʿAwf]]"
-role_in_seerah: "Midwife at the birth of the Prophet ﷺ; mother of ʿAbd al-Raḥmān b. ʿAwf ﵁"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 341–345); *al-Iṣābah* (vol. 8, p. 203, entry 11380)"
+role: "Midwife at the birth of the Prophet ﷺ"
+death: In the lifetime of the Prophet ﷺ
+primary_source: "[[Subul al-Hudā war-Rashād]] 1:344; al-Iṣābah no. 11380 (8:203)"
 ---
 
 # al-Shifāʾ bint ʿAwf (الشفاء بنت عوف) ﵂
-*Al-ʿAnqāʾ — The Midwife of the Mawlid, Emigrant Sahābiyyah, and Mother of ʿAbd al-Raḥmān b. ʿAwf ﵁*
 
-## 1. Lineage & Maternal Roots
-- **Ancestry**: Al-Shifāʾ bint ʿAwf b. ʿAbd b. al-Ḥārith b. Zuhrah al-Qurashiyyah al-Zuhriyyah; also known by the epithet *al-ʿAnqāʾ* (*al-Iṣābah*, 8:203).
-- **Maternal Roots**: Her mother was **Salmā bint ʿĀmir b. Bayāḍah b. Subayʿ al-Khuzāʿiyyah** (*al-Iṣābah*, 8:203).
-- **Clan & Kinship**: Belonging to **[[Banū Zuhrah]]** — the maternal clan of the Prophet’s ﷺ mother **[[Āminah bint Wahb]]** — she was the cousin of ʿAwf b. ʿAbd ʿAwf b. ʿAbd b. al-Ḥārith b. Zuhrah, whom she married, bearing him the illustrious companion **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁ (*al-Iṣābah*, 8:203).
+*Midwife at the Prophet's ﷺ birth and mother of ʿAbd al-Raḥmān b. ʿAwf*
 
-## 2. Midwife at the Mawlid al-Nabī
-- Al-Shifāʾ served as the personal **midwife (*qābilah*)** who attended Āminah bint Wahb at the birth of the Prophet ﷺ (*Subul al-Hudā*, 1:341).
-- She provided firsthand testimony of the miraculous signs (*dalāʾil al-nubuwwah*) that manifested at the moment of birth:
-  > *wa-mā raʾathu qābilatuhu al-Shifāʾ umm ʿAbd al-Raḥmān b. ʿAwf min al-āyāt*
-  > ("and what his midwife al-Shifāʾ, mother of ʿAbd al-Raḥmān b. ʿAwf, witnessed of the miraculous signs") (*Subul al-Hudā*, 1:341).
-- She recounted that upon delivery, the newborn Prophet ﷺ dropped into her hands and immediately prostrated, placing his hands upon the earth, accompanied by a radiant celestial illumination that unveiled the palaces of Syria (*Subul al-Hudā*, 1:341–345).
+Al-Shifāʾ bint ʿAwf ﵂ was the midwife who attended the birth of the Prophet ﷺ, and the mother of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁.[^s1.341] She became a Muslim and emigrated,[^s11.318] and she died in the Prophet's ﷺ lifetime.[^i8.203]
 
-## 3. Islam, Hijrah & Legal Sunnah
-- **Conversion & Emigration**: She accepted Islam early in Makkah as attested by Ibn ʿAbbās ﵄, and made the emigration (*hijrah*) to Madīnah alongside her maternal uterine sister al-Ḍayziyyah bint Abī Qays b. Manāf (*al-Iṣābah*, 8:203).
-- **Legal Precedent (*Sunnat al-ʿItāqah*)**: Following her passing in Madīnah, a foundational Sunnah in Islamic jurisprudence regarding the manumission of slaves on behalf of the deceased (*jāʾat fīhā sunnat al-ʿitāqah ʿan al-mayyit*) was established when her son ʿAbd al-Raḥmān b. ʿAwf manumitted slaves on her behalf (*al-Iṣābah*, 8:203).
+## Lineage and family
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 341–345 (*Mā raʾathu qābilatuhu al-Shifāʾ*).
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 8, p. 203 (entry 11380).
+She was al-Shifāʾ bint ʿAwf b. ʿAbd b. al-Ḥārith b. Zuhrah, and her mother was Salmā bint ʿĀmir b. Bayāḍah b. Subayʿ, of [[Banū Khuzāʿah|Khuzāʿah]].[^i8.203] Her name is read al-Shifāʾ, with a kasrah on the *shīn* and a light *fāʾ*; it is also said to take a fatḥah and a doubled *fāʾ*.[^s1.359]
+
+Abū ʿUmar observed that on this lineage ʿAbd ʿAwf, ʿAbd al-Raḥmān's paternal grandfather, and ʿAwf, his maternal grandfather, were brothers, so that ʿAbd al-Raḥmān's father ʿAwf seems to have been named after his own paternal uncle.[^i8.203] Another al-Shifāʾ bint ʿAwf, a sister of ʿAbd al-Raḥmān, is a different woman.[^i8.203]
+
+## The birth of the Prophet ﷺ
+
+Al-Shifāʾ related that when [[Āminah bint Wahb|Āminah]] gave birth, the child fell into her hands and cried out, and she heard a speaker say "May Allāh have mercy on you" or "May your Lord have mercy on you". What lay between east and west was lit up until she saw some of the palaces of the Romans. After she had clothed him and laid him down, a darkness, dread and shuddering came over her on her right, and she heard a speaker ask, "Where have you gone with him?" The answer was "To the west." It left her, then returned on her left, and to the same question the answer was "To the east." The matter stayed on her mind until Allāh sent him as a prophet.[^s1.344]
+
+## Islam, emigration and death
+
+It is reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, through a chain in which there is weakness, that the mother of ʿAbd al-Raḥmān b. ʿAwf accepted Islam.[^i8.9] She was one of the emigrant women,[^i8.203] and she emigrated with her maternal half-sister al-Ḍayziyyah bint Abī Qays b. Manāf.[^i8.203]
+
+She died while the Prophet ﷺ was alive. ʿAbd al-Raḥmān asked him, "O Messenger of Allāh, shall I free a slave on behalf of my mother?" He said, "Yes," and ʿAbd al-Raḥmān freed one on her behalf. The sunnah of freeing a slave on behalf of the dead thus came about in her case.[^i8.203]
+
+## Name and lineage: differing accounts
+
+Ibn Abī ʿĀṣim gave the name of ʿAbd al-Raḥmān's mother as al-ʿAnqāʾ, and she is also called al-Shifāʾ bint ʿAwf b. ʿAbd al-Ḥārith b. Zuhrah; on this Ibn al-Athīr noted that she was a daughter of the paternal uncle of ʿAbd al-Raḥmān's father.[^i8.203] His mother's name is also given as Ṣafiyyah, and it is said to be al-Ṣafāʾ, as Ibn Mandah related. It is also said to be al-Shifāʾ, a woman of Zuhrah too, whose father Abū ʿUmar gave as ʿAwf b. ʿAbd ʿAwf b. ʿAbd al-Ḥārith b. Zuhrah.[^i4.290] The report of the Prophet's ﷺ birth calls her al-Shifāʾ bint ʿAmr b. ʿAwf.[^s1.344]
+
+## References
+
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
+
+[^s1.341]: *Subul al-Hudā*, 1:341.
+[^s1.344]: *Subul al-Hudā*, 1:344, from Abū Nuʿaym, from ʿAbd al-Raḥmān b. ʿAwf, from his mother.
+[^s1.359]: *Subul al-Hudā*, 1:359.
+[^s11.318]: *Subul al-Hudā*, 11:318.
+[^i4.290]: *al-Iṣābah*, no. 5195 (4:290).
+[^i8.9]: *al-Iṣābah*, no. 10793 (8:9), from Ibn Abī ʿĀṣim and al-Ḥākim.
+[^i8.203]: *al-Iṣābah*, no. 11380 (8:203), from al-Zubayr, Ibn al-Athīr, Ibn Saʿd and others; the namesake is no. 11381 on the same page.
