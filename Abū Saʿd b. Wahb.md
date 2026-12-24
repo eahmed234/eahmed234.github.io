@@ -9,36 +9,33 @@ type: person
 tags:
   - person
   - sahabi
-  - israelite
   - nadir
   - unverified
-kunya: Abū Saʿd
-clan: Banū al-Naḍīr
-father: Wahb (or ʿAmr b. Wahb)
+nisbah: al-Naḍrī
+clan: "[[Banū al-Naḍīr]]"
 children:
   - Usāmah b. Abī Saʿd
-role: "Israeli Companion from Banū al-Naḍīr who embraced Islam during the siege and secured his property"
-primary_source: "*al-Iṣābah* (vol. 7, p. 146, entry 10010); [[Subul al-Hudā war-Rashād]] (vol. 4, p. 323)"
+role: "Companion of Banū al-Naḍīr who accepted Islam during the siege of his tribe and so secured his property"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (7:146, no. 10010); [[Subul al-Hudā war-Rashād]] (4:323)"
 ---
 
 # Abū Saʿd b. Wahb (أبو سعد بن وهب) ﵁
-*Abū Saʿd al-Naḍrī — Companion from Banū al-Naḍīr Who Embraced Islam During the Siege*
+*Companion of Banū al-Naḍīr*
 
-## 1. Lineage & Clan Affiliation
-- **Identity**: Abū Saʿd b. Wahb (or Abū Saʿīd b. ʿAmr b. Wahb) al-Isrāʾīlī al-Naḍrī (*al-Iṣābah*, 7:146, no. 10010). Kunyah: **Abū Saʿd** (or Abū Saʿīd).
-- **Clan**: Banū al-Naḍīr, the brethren of Banū Qurayẓah residing in southern Madīnah.
-- **Progeny**: Father of **Usāmah b. Abī Saʿd**, who narrated hadith regarding water distribution rights in Madīnah (*al-Iṣābah*, 7:146).
+Abū Saʿd b. Wahb al-Naḍrī was a Companion of [[Banū al-Naḍīr]], the brothers of [[Banū Qurayẓah]].[^i7.146] He and [[Yāmīn b. ʿUmayr]] were the only two men of Banū al-Naḍīr to accept Islam, and so their property was secured.[^i7.146]
 
-## 2. Conversion and Preservation of Wealth (4 AH)
-- In Rabīʿ al-Awwal 4 AH, when the fortress settlement of Banū al-Naḍīr was besieged by the Prophet ﷺ, Abū Saʿd recognized the prophetic proofs.
-- Joining his companion **[[Yāmīn b. ʿUmayr]]** ﵁, the two men stole away under the cover of night, presented themselves before the Messenger of Allāh ﷺ, and pronounced the testimony of faith (*Shahādah*) (*Subul al-Hudā*, 4:323; *al-Iṣābah*, 7:146).
-- **The Sole Preserved Properties of Banū al-Naḍīr**: Imām Ibn Isḥāq recorded: *«None of the tribe of Banū al-Naḍīr accepted Islam except two men: Yāmīn b. ʿAmr b. Kaʿb and Abū Saʿd b. Wahb, and thus both secured their wealth and blood»* (*al-Iṣābah*, 7:146; *Subul al-Hudā*, 4:323).
-- **Correction of Historical Confusion**: al-Ḥāfiẓ Ibn Ḥajar noted that Ibn ʿAbd al-Barr mentioned in *al-Istīʿāb* that Abū Saʿd surrendered on the day of Banū Qurayẓah; however, the genealogist al-Rushāṭī demonstrated that this was a clerical error, for the siege of Banū al-Naḍīr occurred far earlier in 4 AH (*al-Iṣābah*, 7:146).
+## Acceptance of Islam
+During the [[Ghazwat Banī al-Naḍīr|siege of Banū al-Naḍīr]], [[Ḥuyayy b. Akhṭab|Ḥuyayy]] refused for a day or two to accept the terms of departure. Seeing this, one of the two men said to the other: "By Allāh, you know that he is the Messenger of Allāh ﷺ, so what are we waiting for, to become Muslims and be secure in our blood and our wealth?" They came down by night and accepted Islam, securing their wealth and their lives.[^s4.323]
 
-## 3. Judicial Narration on Water Rights
-- Ibn Saʿd recorded via al-Wāqidī with an unbroken chain to Usāmah b. Abī Saʿd b. Wahb al-Naḍrī from his father Abū Saʿd:
-  > *«I witnessed the Messenger of Allāh ﷺ adjudicating regarding the seasonal flood water (*sayl*) of Mahzūr: that the upper orchard retains the water until it reaches ankle-height (*ḥattā yablugha al-kaʿbayn*), after which it is released to the lower orchard.»* (*al-Iṣābah*, 7:146).
+## Narration
+His son Usāmah transmitted from him a report on the sharing of flood water. Abū Saʿd said that he witnessed the Messenger of Allāh ﷺ give judgement on the flood water of Mahrūr: the holder higher up was to keep the water from the one lower down until it reached the ankles, and then let it go.[^i7.146]
 
-## 4. References
-1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 7, p. 146 (entry 10010).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 4, p. 323 (*Ghazwat Banī al-Naḍīr*).
+## The day of his acceptance
+According to Abū ʿUmar, Abū Saʿd came down to the Prophet ﷺ on the day of [[Ghazwat Banī Qurayẓah|Qurayẓah]]. This is an error, which al-Rushāṭī criticised: the affair of Banū al-Naḍīr was long before that of Banū Qurayẓah.[^i7.146]
+
+## References
+- Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+- Muḥammad b. Yūsuf al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+
+[^i7.146]: *al-Iṣābah*, no. 10010 (7:146); the two men from Ibn Isḥāq, the report on the flood water from Ibn Saʿd, from al-Wāqidī.
+[^s4.323]: *Subul al-Hudā*, 4:323.
