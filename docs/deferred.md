@@ -2760,3 +2760,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Suhaylī
 - 2026-12-24 · ledger · B16.574.03 — «أنه أملى عليه نسبه»: the pronouns do not say who dictated the lineage to whom; reading taken: Ibn Khallikān related from Ibn Diḥyah "that he dictated his lineage to him", no names put to the pronouns
+
+## ʿAbdullāh b. ʿAbd al-Muṭṭalib
+- 2026-12-24 · ledger · S1.331.08 — «أنه قول الأكثرين»: "it" may be the view that the Prophet ﷺ was in the cradle when his father died, or only the figure of nine months; reading taken: "that it is the view of the majority", referent not named
+- 2026-12-24 · ledger · S1.331.11 — «وعماته. وإخوته وأخواته»: whose aunts are meant is not clear; reading taken: "his paternal aunts, his brothers and his sisters", as printed
+- 2026-12-24 · ledger · S1.332.05 — the gharīb spells «التابعة» where the narrative (1:331) prints «دار النابغة»; reading taken: the narrative's Dār al-Nābighah, the gharīb's spelling recorded
