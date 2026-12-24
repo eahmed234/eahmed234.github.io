@@ -1970,3 +1970,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S4.23.21 — Usayd b. Ḥuḍayr, a *naqīb*, is listed among those sent back before Badr as too young, likely a slip for another name; reading taken: entered as printed, not to be used for his absence from Badr
 - 2026-12-23 · rewrite · S4.350.01 — whom Muḥammad b. ʿUmar's «إنه الثبت» refers to (Saʿd b. ʿUbādah or Usayd as first to meet the Prophet ﷺ); reading taken: both names and Ibn Isḥāq's affirmation given, al-Wāqidī's verdict left out
 - 2026-12-23 · verify · S4.186.21 — the print has «سعيد بن معاذ» beside Usayd before Uḥud; reading taken: Saʿd b. Muʿādh
+
+## ʿAbdullāh Dhū al-Bijādayn
+- 2026-12-23 · ledger · I4.139.09 — the reply to ʿUmar's «أمراء هو؟» is printed with no «قال» and no speaker; reading taken: "the reply", no one named
+- 2026-12-23 · ledger · I4.139.19 — who gives the explanation of «إنه أواه» is not said, and «قال لرجل» may be "to" or "of" a man; reading taken: no speaker named, "said of a man"
+- 2026-12-23 · ledger · I4.140.02 — the hijrah report has his father strip him, while I4.139.05 has him an orphan in his uncle's care; reading taken: each as printed
