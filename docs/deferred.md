@@ -2503,3 +2503,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I8.359.07 / B8.257.05 — Ibn Saʿd has Ayman martyred at Khaybar, the majority (Ibn Isḥāq and others) at Ḥunayn; reading taken: Ḥunayn as the majority view, Khaybar noted, no year tag
 - 2026-12-24 · rewrite · B 8:257 — whether the theft ḥadīth is from this Ayman (which would have him outlive the Prophet ﷺ); reading taken: both sides reported
 - 2026-12-24 · verify · S5.334.13 — «أيمن بن عبيد الله بن زيد الخزرجي وابن أم أيمن» may name one man or two; reading taken: the line quoted as printed, not said to be one man
+
+## Abū Lahab
+
+- 2026-12-24 · rewrite · S10.216.01 / S10.220.01 / S11.84.02 — the son killed by the lion is printed as ʿUtbah, Lahab and ʿUtaybah; reading taken: all reported, with al-Ṣāliḥī's verdict for ʿUtaybah
+- 2026-12-24 · rewrite · S4.67.14 — «ثلاثا» with no unit; reading taken: "three (the unit is not stated)"
