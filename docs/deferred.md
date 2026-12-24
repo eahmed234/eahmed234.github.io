@@ -3136,3 +3136,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Muḥammad b. ʻAbdullah
 - 2026-12-24 · ledger · S11.143.02 — the chapter gives the wives with whom he consummated marriage as eleven, but the same page quotes reports it calls very weak or abandoned with other numbers; reading taken: eleven, as the author states
+
+## al-Zubayr b. al-ʿAwwām
+- 2026-12-24 · ledger · S11.312.05, S11.312.11 — the same page gives his age at Islam as fifteen, and as eight or (it is said) sixteen; reading taken: each as printed, none preferred
+- 2026-12-24 · ledger · S11.313.02 — «قاله لطلحة الزبير» seems to lack an «و»; reading taken: said to Ṭalḥah [and] al-Zubayr, marked as the print's wording
+- 2026-12-24 · ledger · S11.313.04 — the two Shaykhs' Banū Qurayẓah report prints «إرم» before «فداك أبي وأمي»; reading taken: as printed, a note taking the wording of the Ṣaḥīḥayn themselves
+- 2026-12-24 · ledger · S11.314.02–.03 — unclear whose «وهذا هو الصحيح» is and how «وما في البخاري … وفيه نظر» joins it; reading taken: the total of 59,800,000 is "also reckoned", no verdict on al-Bukhārī's figure
