@@ -2423,3 +2423,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · B11.406.01 — «إن ابن عمك هذا لمخضد»: the word is not glossed on the page; reading taken: left in Arabic
 - 2026-12-24 · fix · S11.332.51; I 6:109 — *Subul* 11:332 prints «معاذ بن جبل الذي يكنى أبا حليمة», but *al-Iṣābah* 6:109 (no. 8056) gives the kunyah Abū Ḥalīmah to Muʿādh b. al-Ḥārith al-Qārī; reading taken: "Muʿādh b. Jabal" as printed, not linked
 - 2026-12-24 · fix · B 10:421 — ledger has no entry for al-Wāqidī's statement «ولم يتخلف أحد من الأنصار إلا بايع فيما نعلم», which follows a list of seven who held back that includes Zayd b. Thābit and Muḥammad b. Maslamah; reading taken: the statement as printed, with "as far as was known"
+
+## Tumāḍir bint al-Aṣbagh
+- 2026-12-24 · rewrite · I8.57.01 — «وكانت على تطليقتين»: the page does not spell out whether two pronouncements had already been made; reading taken: two pronouncements of divorce already stood against her

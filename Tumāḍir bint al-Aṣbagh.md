@@ -13,34 +13,48 @@ tags:
   - banu_kalb
   - 6-ah
   - unverified
-lineage: "Daughter of King [[al-Aṣbagh b. ʿAmr al-Kalbī]]; noblewoman of [[Banū Kalb]]"
-role: "First Kalbite noblewoman in Madīnah; wife of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁"
-clan: Banū Kalb (Quḍāʿah)
-father: "[[al-Aṣbagh b. ʿAmr al-Kalbī]]"
+father: "[[al-Aṣbagh b. ʿAmr al-Kalbī]]; it is also said Zabbān b. al-Aṣbagh"
+tribe: "[[Banū Kalb]]"
 spouse:
   - "[[ʿAbd al-Raḥmān b. ʿAwf]]"
+  - "[[al-Zubayr b. al-ʿAwwām]]"
 children:
   - "[[Abū Salamah b. ʿAbd al-Raḥmān]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 6, pp. 94–95); *al-Iṣābah* (vol. 8, pp. 56–57, entry 10957)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 6, pp. 93–94); *al-Iṣābah* (vol. 8, pp. 56–57, entry 10957)"
 ---
 
 # Tumāḍir bint al-Aṣbagh (تماضر بنت الأصبغ) ﵂
-*The Noblewoman of Banū Kalb — Matriarch of the Jurists of Madīnah*
+*The daughter of the chief of Kalb at Dūmat al-Jandal, wife of ʿAbd al-Raḥmān b. ʿAwf*
 
-## 1. Lineage & Royal Heritage
-- **Genealogy**: Tumāḍir bint [[al-Aṣbagh b. ʿAmr al-Kalbī]] b. Thaʿlabah b. Ḥiṣn b. Ḍamḍam b. ʿAdī b. Janāb al-Kalbiyyah (*al-Iṣābah*, 1:346; 8:56).
-- **Royal Line**: She was the daughter of the king and paramount chieftain of **[[Banū Kalb]]** at **[[Dūmat al-Jandal]]** in northern Arabia (*Subul al-Hudā*, 6:94; *al-Iṣābah*, 8:56).
+Tumāḍir bint al-Aṣbagh al-Kalbiyyah ﵂ was the daughter of the chief of [[Banū Kalb]] at [[Dūmat al-Jandal]]. [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ married her at the command of the Prophet ﷺ,[^i1.346][^s6.94] and she was the mother of [[Abū Salamah b. ʿAbd al-Raḥmān]].[^i8.56]
 
-## 2. Prophetic Directive & Matrimony (Shaʿbān 6 AH)
-- When the Prophet ﷺ dispatched **[[ʿAbd al-Raḥmān b. ʿAwf]]** ﵁ to Dūmat al-Jandal on **[[Sariyyat Dūmat al-Jandal]]**, he specifically instructed him:
-  > «إِنِ اسْتَجَابُوا لَكَ فَتَزَوَّجِ ابْنَةَ مَلِكِهِمْ»
-  > *"If they respond to you, marry the daughter of their king [or chieftain]"* (*al-Iṣābah*, 8:56; *Subul al-Hudā*, 6:94).
-- Following King al-Aṣbagh's acceptance of Islam on the third day, ʿAbd al-Raḥmān contracted marriage with Tumāḍir and escorted her to **[[al-Madīnah al-Munawwarah]]**, making her the first Kalbite woman to enter the Prophetic capital (*Subul al-Hudā*, 6:95; *al-Iṣābah*, 8:56).
+## Lineage
 
-## 3. Offspring & Juridical Precedent in Inheritance
-- **Mother of Abū Salamah**: In Madīnah, Tumāḍir gave birth to **[[Abū Salamah b. ʿAbd al-Raḥmān]]**, who grew up to become one of the celebrated Seven Jurists of Madīnah (*Fuqahāʾ al-Madīnah al-Sabʿah*) (*Subul al-Hudā*, 6:95; *al-Iṣābah*, 8:56).
-- **Divorce during Illness & Landmark Ruling**: In his terminal illness (*marad al-mawt*), ʿAbd al-Raḥmān issued her the irrevocable third divorce (*al-ṭalāq al-thalāth*). Following his passing, Caliph **[[ʿUthmān b. ʿAffān]]** ﵁ issued a landmark legal judgment ruling that an irrevocably divorced wife inherits if the divorce was issued by the husband during mortal illness (*ṭalāq al-fārr*), awarding her a full one-fourth of the eighth of his estate (*al-Iṣābah*, 8:57).
+She was Tumāḍir bint al-Aṣbagh b. ʿAmr b. Thaʿlabah al-Kalbiyyah. It is also said that she was Tumāḍir bint Zabbān b. al-Aṣbagh.[^i8.56] Her father [[al-Aṣbagh b. ʿAmr al-Kalbī|al-Aṣbagh b. ʿAmr]] b. Thaʿlabah b. Ḥiṣn b. Ḍamḍam b. ʿAdī b. Janāb al-Kalbī al-Quḍāʿī had been a Christian.[^i1.346]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 6, pp. 94–95 (*Sariyyat ʿAbd al-Raḥmān b. ʿAwf ilā Banī Kalb*).
-2. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1, p. 346 (entry 470); vol. 8, pp. 56–57 (entry 10957).
+## Marriage
+
+In Shaʿbān of 6 AH the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on [[Sariyyat Dūmat al-Jandal|an expedition to Dūmat al-Jandal]].[^s6.93] According to one report, he told him: "If they answer you, marry the daughter of their king", or "their chief".[^i8.56] ʿAbd al-Raḥmān called the people to Islam for three days. On the third day al-Aṣbagh, their chief, accepted Islam, and many of his people with him, while those who remained as they were agreed to pay the *jizyah*. ʿAbd al-Raḥmān wrote to the Prophet ﷺ with the news, saying that he wished to marry among them, and sent the letter with Rāfiʿ b. Makīth of Juhaynah. The Prophet ﷺ wrote back that he should marry Tumāḍir. He married her, consummated the marriage and brought her back with him,[^s6.94] to [[al-Madīnah al-Munawwarah|Madīnah]].[^i8.56]
+
+She was the first woman of Kalb to be married by a man of [[Quraysh]]. Abū Salamah was the only child she bore ʿAbd al-Raḥmān.[^i8.56]
+
+## Divorce and inheritance
+
+According to one report, Tumāḍir had a difficult temper, and two pronouncements of divorce already stood against her when, during ʿAbd al-Raḥmān's illness, something passed between them. He swore that if she asked him for divorce he would grant it, and she swore that she would ask. He told her to let him know when she had menstruated and become pure again. When she sent word, a member of his family urged the messenger to tell her not to, since he would not go back on his oath. She replied that she would not go back on hers, and he divorced her. He gave her a black slave girl as a parting gift.[^i8.57]
+
+[[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ gave her a share in ʿAbd al-Raḥmān's inheritance. In one report ʿAbd al-Raḥmān had divorced her in his illness with a single pronouncement, the last that remained; in another he divorced her three times, and ʿUthmān let her inherit after her waiting period (*ʿiddah*) had ended.[^i8.57]
+
+## Later marriage
+
+After ʿAbd al-Raḥmān's death she was married to [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, who stayed with her for seven days and divorced her not long afterwards. She used to tell women that when one of them married, she should not be deceived by the seven days, after what al-Zubayr had done to her.[^i8.56]
+
+## References
+
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī, vol. 6.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar, vols. 1 and 8.
+
+[^i1.346]: *al-Iṣābah*, no. 470 (1:346).
+[^i8.56]: *al-Iṣābah*, no. 10957 (8:56), with reports from Ibn Saʿd and al-Wāqidī.
+[^i8.57]: *al-Iṣābah*, no. 10957 (8:57), from Ibn Saʿd and others.
+[^s6.93]: *Subul al-Hudā*, 6:93.
+[^s6.94]: *Subul al-Hudā*, 6:94.
