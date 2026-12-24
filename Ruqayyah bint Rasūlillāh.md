@@ -23,7 +23,7 @@ children: "ʿAbdullāh b. ʿUthmān"
 death: "2 AH, at the time of Badr (Ramaḍān; al-Nawawī: Dhū al-Ḥijjah)"
 death_place: "[[al-Madīnah al-Munawwarah|al-Madīnah]]"
 burial: "[[Jannat al-Baqīʿ|al-Baqīʿ]]"
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:138–139, no. 11187; 8:263); [[Subul al-Hudā war-Rashād]] (4:57; 11:33–35, 185; 12:55, 59); Ṣaḥīḥ al-Bukhārī, no. 3130"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:138–139, no. 11187; 8:263); [[Subul al-Hudā war-Rashād]] (4:57; 11:33–35, 184–185; 12:55, 59); Ṣaḥīḥ al-Bukhārī, no. 3130"
 ---
 
 # Ruqayyah bint Rasūlillāh (رقية بنت رسول الله) ﵂
@@ -63,7 +63,7 @@ Ruqayyah fell ill with measles in Madīnah when the Prophet ﷺ set out for Badr
 
 She died while still ʿUthmān's wife,[^s11.34] on the day [[Zayd b. Ḥārithah]] ﵁ arrived with the news of the victory, though it is also said that he arrived when she had been buried.[^i8.139] In one account the burial was still under way: ʿUthmān heard a *takbīr* and asked Usāmah what it was, and they saw Zayd on al-Jadʿāʾ, the Prophet's ﷺ she-camel, bringing word that the polytheists had been killed.[^i8.139] In another, Zayd arrived when they had just levelled the earth over her at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s4.57] Another places her death on the day the men of Badr reached Madīnah.[^s11.34]
 
-After her death [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ offered his daughter [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ to ʿUthmān, who at that time wished to marry Umm Kulthūm and so turned away from the offer.[^s11.185] He married Umm Kulthūm in the third year.[^s12.59]
+After her death [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ offered his daughter [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ to ʿUthmān, who at that time wished to marry Umm Kulthūm and so turned away from the offer.[^s11.184] He married Umm Kulthūm in the third year.[^s12.59]
 
 ## Disputed points
 
@@ -94,6 +94,6 @@ After her death [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ offered his daughter [[
 [^s11.33]: *Subul al-Hudā*, 11:33, citing Ibn Abī Khaythamah, al-Ṭabarānī and others.
 [^s11.34]: *Subul al-Hudā*, 11:34, citing al-Ṭabarānī, Ibn Abī Khaythamah, Ibn Qudāmah and others.
 [^s11.35]: *Subul al-Hudā*, 11:35, citing Ibn Abī Khaythamah, *al-ʿUyūn* and al-Dūlābī.
-[^s11.185]: *Subul al-Hudā*, 11:185, from Ibn Saʿd.
+[^s11.184]: *Subul al-Hudā*, 11:184–185, from Ibn Saʿd.
 [^s12.55]: *Subul al-Hudā*, 12:55.
 [^s12.59]: *Subul al-Hudā*, 12:59.
