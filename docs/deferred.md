@@ -497,6 +497,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.198.11 — where Ibn Kathīr's words end is unmarked; reading taken: they end at «دخل بها بمكة», the sentence on Abū Nuʿaym and the majority is the author's
 - 2026-12-24 · ledger · S11.198.12 — «عبد الله محمد بن محمد بن عقيل» looks misprinted, and whether his view sides with the majority is unclear; reading taken: name as printed, his statement given alone
 - 2026-12-24 · ledger · S11.200.04 — «قالت» in Abū Hurayrah's report names no speaker; reading taken: no one named
+- 2026-12-24 · ledger · I4.322.04 — the brother who threw dust on his head is ʿAbd b. Zamʿah here, «عبد الله بن زمعة» at *Subul* 11:199; reading taken: each as printed, a difference between the two books
+- 2026-12-24 · ledger · S12.70.01 — the year of this run of events is named on an earlier page not read; reading taken: no year given from this entry
 
 ## ʿĀʾishah bint Abī Bakr
 
