@@ -2397,6 +2397,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.47.08 — «وزاد مشربة أم إبراهيم», though it already stands in the list at I6.46.07; reading taken: "he" is al-Zubayr b. Bakkār, and the words as printed
 - 2026-12-24 · rewrite · S8.407.05 — ʿUthmān b. Waththāb's report that the gardens were only from Banū al-Naḍīr, and that the Prophet ﷺ «ففرق أموال مخيريق» on returning from Uḥud; reading taken: that he distributed Mukhayrīq's property, set against the other reports
 - 2026-12-24 · rewrite · S4.212.11 / I6.46.02 — al-Wāqidī mentions that he accepted Islam, while the reports call him a Jew and *Subul* says attachment to his religion had prevailed over him; reading taken: "He is reported to have accepted Islam", both kept
+
+## Umm ʿUnays
+- 2026-12-24 · ledger · I8.434.01, I8.434.04 — the entry's heading prints «أم عبيس», the ʿUrwah report on the same page «أم عنيس», and *Subul* 2:361 gives ʿUnays with ʿUbays as "it is said"; reading taken: each as printed
+- 2026-12-24 · ledger · I8.434.04 — the print has «وزنبرة» and «وجارية ابنا المؤمل», against «وزنيرة» and «بني المؤمل» at *al-Iṣābah* 4:147; reading taken: the entry keeps the print (Zanbarah; the two sons of al-Muʾammal)
 - 2026-12-24 · verify · I6.46.04 / S4.212.11 — *al-Iṣābah* prints «بني القطيون», *Subul* «بني ثعلبة بن الفطيون», possibly one name with a misprint; reading taken: both listed as printed
 - 2026-12-24 · verify · I6.47.08 — «مهروز», where *Subul* 8:406–407 has «مهزور» as a watercourse of these gardens; reading taken: "the further name Mahrūz", as printed
 
