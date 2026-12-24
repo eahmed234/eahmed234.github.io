@@ -2737,3 +2737,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Zunnīrah al-Rūmiyyah
 - 2026-12-24 · ledger · I8.151.02 — al-Wāqidī's version of Ḥassān's report prints «عمرو» for the man tormenting the slave-girl and Zunnīrah, where Subul 2:361 has «عمر» for the slave-girl; reading taken: "ʿAmr" as printed, with the other transmission beside it
 - 2026-12-24 · ledger · I8.151.01 — the cross-reference prints «أم عيسى», apparently Umm ʿUbays (8:434); reading taken: the cross-reference not used
+
+## al-Arqam b. Abī al-Arqam
+- 2026-12-24 · ledger · I1.196.01 — whose name «وكان اسمه عبد مناف» gives (al-Arqam's or his father's); reading taken: kept as printed, "His name", with the note that *Subul* 2:307 gives ʿAbd Manāf to Abū al-Arqam
+- 2026-12-24 · ledger · I1.197.07 — what the editors' note «في أعليها» at «يجلس فيها» refers to; reading taken: the matn "used to sit in", the variant left out
+- 2026-12-24 · ledger · I1.198.05–07 — whether it was this al-Arqam (Makhzūmī) or al-Arqam al-Zuhrī who was put over the ṣadaqah; reading taken: the report names al-Zuhrī, Shuʿbah's "a man of Banū Makhzūm" stays unnamed
+- 2026-12-24 · ledger · S11.377.04 — al-Arqam's age at death: 83 (year 53; "eighty-odd" for 55) against 85 (I1.198.01) and "eighty-odd" (B11.282.06); reading taken: each figure as printed, reported as a difference
+- 2026-12-24 · ledger · S11.377.07 — the word «نجمة من راكس» is not glossed; reading taken: left untranslated
+- 2026-12-24 · ledger · I7.008.02 — who «وليست له صحبة» refers to; reading taken: the father of al-Arqam al-Makhzūmī, ʿAbd Manāf
+- 2026-12-24 · verify · B 10:649 — a death list calls ʿAbd Allāh b. al-Arqam b. Abī al-Arqam a convert of the Conquest year, against Ibn ʿAbd al-Barr (I1.198.04), for whom ʿAbd Allāh's father is the Zuhrī; reading taken: Ibn ʿAbd al-Barr's correction only
+- 2026-12-24 · verify · B10.350.01 — who the «قال» before Abū Bakr's bringing al-Arqam is (ʿUthmān or the narrator); reading taken: "an account of the Islam of ʿUthmān", no speaker named
