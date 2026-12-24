@@ -3025,3 +3025,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Dhū al-Ḥulayfah
 - 2026-12-24 · verify · S8.451.18 — «دون الروسة عن يمين الطريق» looks like K 487's «دون الرويثة، عن يمين الطريق», said of another tree; K 484 has no such phrase; reading taken: the note gives the tree only as at the spot of the mosque (K 484)
+
+## Sūrat al-Tawbah
+- 2026-12-24 · rewrite · S5.479.02 — the three who had not tied themselves were deferred «سنة» (a year), against the fifty nights of K 4418; reading taken: the fifty nights lead, the year given as "in another report"
+- 2026-12-24 · rewrite · S5.445.03, S5.445.06 — al-Julās is «ابن سويد» and then «ابن عمرو»; reading taken: al-Julās b. Suwayd, as first printed

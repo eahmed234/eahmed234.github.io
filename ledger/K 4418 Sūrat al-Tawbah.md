@@ -1,6 +1,6 @@
 # Sūrat al-Tawbah — Ṣaḥīḥayn report (K 4418)
 
-- pages read: K 2, 2699, 2948, 3082, 3706, 4417, 4418, 4419, 4422, 4423, 4558, 6718; M 706, 1392, 1649, 2404.
+- pages read: K 2, 2699, 2948, 3082, 3706, 4417, 4418, 4419, 4422, 4423, 4558, 6718; M 706, 1392, 1649, 2404; also K 4364, 4654, 4660, 4663, 4668, 4670, 4671, 4675, 4679, 6933; M 24, 1018, 1398, 1879, 2400, 3031.
 - taḥqīq: none ledgered.
 - feeds: Sūrat al-Tawbah
 - skipped: isnāds; the parts of K 4418 that do not bear on the occasion of the verses it quotes. The whole report is ledgered in `K 2948 Ghazwat Tabūk.md`; the ids here are the same as there. The other numbers are listed in `review/Sūrat al-Tawbah.sahihayn.md`.
@@ -83,3 +83,89 @@ The three of them had been left behind from the affair of those from whom the Me
 ### K4418.67 · matn · plain
 > فبذلك قال الله: ﴿وعلى الثلاثة الذين خلفوا﴾ وليس الذي ذكر الله مما خلفنا عن الغزو، إنما هو تخليفه إيانا، وإرجاؤه أمرنا، عمن حلف له، واعتذر إليه فقبل منه
 Hence Allāh's words "and upon the three who were left behind"; what Allāh mentioned is not their staying behind from the expedition but His leaving them behind and deferring their matter, away from those who swore to him and made excuses and were accepted.
+
+## The sūrah and its verses in other reports
+
+### K4364.01 · matn · plain
+> آخر سورة نزلت كاملة براءة
+Al-Barāʾ: the last sūrah to come down complete was Barāʾah.
+
+### K4654.01 · matn · plain
+> وآخر سورة نزلت براءة
+Al-Barāʾ: the last sūrah to come down was Barāʾah.
+
+### M3031.01 · matn · plain
+> قلت لابن عباس: سورة التوبة؟ قال: آلتوبة؟ قال: بل هي الفاضحة. ما زالت تنزل: ومنهم، ومنهم، حتى ظنوا أن لا يبقى منا أحد إلا ذكر فيها
+Saʿīd b. Jubayr asked Ibn ʿAbbās about Sūrat al-Tawbah; he said it was rather al-Fāḍiḥah (the Exposer): "and of them, and of them" kept coming down until they thought none of them would remain unmentioned in it.
+
+### M1879.01 · matn · plain
+> فأنزل الله عز وجل: ﴿أجعلتم سقاية الحاج وعمارة المسجد الحرام كمن آمن بالله واليوم الآخر﴾
+Al-Nuʿmān b. Bashīr: men disputed by the pulpit whether giving the pilgrims water, tending al-Masjid al-Ḥarām or jihād was best; ʿUmar rebuked them for raising their voices and said he would ask after the Friday prayer; Allāh sent down 9:19.
+
+### M1879.02 · matn · plain
+> وقال آخر: الجهاد في سبيل الله أفضل مما قلتم. فزجرهم عمر
+One said jihād in the way of Allāh was better than what they had said; ʿUmar rebuked them.
+
+### K4660.01 · matn · plain
+> قال معاوية: ما هذه فينا، ما هذه إلا في أهل الكتاب، قال: قلت: إنها لفينا وفيهم
+Abū Dharr, in al-Shām, recited 9:34 on those who hoard gold and silver; Muʿāwiyah said it was only about the People of the Book; Abū Dharr said it was about both.
+
+### K4663.01 · matn · plain
+> كنت مع النبي صلى الله عليه وآله وسلم في الغار، فرأيت آثار المشركين، قلت: يا رسول الله، لو أن أحدهم رفع قدمه رآنا، قال: ما ظنك باثنين الله ثالثهما
+Abū Bakr: in the cave he said that if one of the polytheists raised his foot he would see them; the Prophet ﷺ said: "What do you think of two whose third is Allāh?"
+
+### K6933.01 · matn · plain
+> بينا النبي صلى الله عليه وآله وسلم يقسم، جاء عبد الله بن ذي الخويصرة التميمي فقال: اعدل يا رسول الله
+Abū Saʿīd: while the Prophet ﷺ was dividing, ʿAbdullāh b. Dhī al-Khuwayṣirah al-Tamīmī came and said: "Be just, Messenger of Allāh."
+
+### K6933.02 · matn · plain
+> قال: فنزلت فيه ﴿ومنهم من يلمزك في الصدقات﴾
+He said: and concerning him came down 9:58.
+
+### K4668.01 · matn · plain
+> لما أمرنا بالصدقة كنا نتحامل، فجاء أبو عقيل بنصف صاع، وجاء إنسان بأكثر منه، فقال المنافقون: إن الله لغني عن صدقة هذا، وما فعل هذا الآخر إلا رئاء، فنزلت: ﴿الذين يلمزون المطوعين من المؤمنين في الصدقات
+Abū Masʿūd: when they were commanded to give charity they worked as porters; Abū ʿAqīl brought half a ṣāʿ and another man more; the hypocrites said Allāh had no need of the one's charity and the other gave only for show; then 9:79 came down.
+
+### M1018.01 · matn · plain
+> فتصدق أبو عقيل بنصف صاع
+Abū ʿAqīl gave half a ṣāʿ.
+
+### K4671.01 · matn · plain
+> لما مات عبد الله بن أبي بن سلول، دعي له رسول الله صلى الله عليه وآله وسلم ليصلي عليه
+ʿUmar: when ʿAbdullāh b. Ubayy b. Salūl died, the Messenger of Allāh ﷺ was called to pray over him.
+
+### K4671.02 · matn · plain
+> إني خيرت فاخترت، لو أعلم أني إن زدت على السبعين يغفر له لزدت عليها
+(ʿUmar objected; the Prophet ﷺ said:) "I was given a choice and I chose; if I knew that by exceeding seventy he would be forgiven, I would exceed it."
+
+### K4671.03 · matn · plain
+> فلم يمكث إلا يسيرا، حتى نزلت الآيتان من براءة: ﴿ولا تصل على أحد منهم مات أبدا﴾ إلى قوله: ﴿وهم فاسقون﴾
+It was only a little while before the two verses of Barāʾah (9:84 onward) came down.
+
+### K4670.01 · matn · plain
+> جاء ابنه عبد الله بن عبد الله إلى رسول الله صلى الله عليه وآله وسلم فسأله أن يعطيه قميصه يكفن فيه أباه فأعطاه
+Ibn ʿUmar: his son ʿAbdullāh b. ʿAbdillāh asked the Messenger of Allāh ﷺ for his shirt to shroud his father in, and he gave it.
+
+### K4670.02 · matn · plain
+> إنما خيرني الله فقال: ﴿استغفر لهم أو لا تستغفر لهم إن تستغفر لهم سبعين مرة﴾ وسأزيده على السبعين
+"Allāh has only given me a choice", citing 9:80, "and I shall exceed seventy."
+
+### M2400.01 · matn · plain
+> وأنزل الله عز وجل: ولا تصل على أحد منهم مات أبدا ولا تقم على قبره
+Allāh sent down 9:84.
+
+### K4675.01 · matn · plain
+> فقال النبي صلى الله عليه وآله وسلم: لأستغفرن لك ما لم أنه عنك، فنزلت: ﴿ما كان للنبي والذين آمنوا أن يستغفروا للمشركين
+At the death of Abū Ṭālib the Prophet ﷺ said he would ask forgiveness for him so long as he was not forbidden; 9:113 came down.
+
+### M24.01 · matn · plain
+> فأنزل الله عز وجل: ﴿ما كان للنبي والذين آمنوا أن يستغفروا للمشركين
+Allāh sent down 9:113 (after the refusal of Abū Ṭālib).
+
+### M1398.01 · matn · plain
+> أي المسجدين الذي أسس على التقوى؟ قال: فأخذ كفا من حصاء فضرب به الأرض. ثم قال
+Abū Saʿīd asked which of the two mosques was the one founded on piety; the Prophet ﷺ struck the ground with a handful of pebbles and said: "It is this mosque of yours" (the mosque of Madīnah).
+
+### K4679.06 · matn · plain
+> حتى وجدت من سورة التوبة آيتين مع خزيمة الأنصاري لم أجدهما مع أحد غيره: ﴿لقد جاءكم رسول من أنفسكم
+Zayd b. Thābit, collecting the Qurʾān: he found two verses of Sūrat al-Tawbah (9:128 onward) with Khuzaymah al-Anṣārī and with no one else.
