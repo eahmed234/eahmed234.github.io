@@ -16,47 +16,72 @@ tags:
   - unverified
 surah_number: 110
 total_ayahs: 3
-period: Madanī (8 AH – 10 AH)
+period: Madīnan
 primary_events:
   - "[[Fatḥ Makkah]]"
-  - "[[ʿĀm al-Wufūd]]"
+  - "[[Ḥajjat al-Wadāʿ]]"
   - "[[Wafāt al-Nabī]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, p. 230; vol. 6, p. 254; vol. 11, p. 124; vol. 12, p. 230)"
+primary_source: "[[Subul al-Hudā war-Rashād]] 6:254–257"
 ---
 
 # Sūrat al-Naṣr (سورة النصر)
-*The Divine Help — The Herald of Ultimate Triumph, Universal Delegations, and the Prophetic Farewell*
 
-## 1. Context and Sīrah Setting
-Al-Ṣāliḥī highlights that upon the conquest of Makkah (*[[Fatḥ Makkah]]*) in 8 AH, the Prophet ﷺ entered the sacred sanctuary victorious and recited both **[[Sūrat al-Fatḥ]]** and **Sūrat al-Naṣr** (*Subul al-Hudā*, 5:230).
+*The sūrah of help and victory, also called al-Tawdīʿ, "the Farewell"*
 
-Ibn Isḥāq explains the profound historical turning point signaled by the sūrah:
-> «لَمَّا افْتَتَحَ رَسُولُ اللهِ ﷺ مَكَّةَ، وَفَرَغَ مِنْ حُنَيْنٍ وَالطَّائِفِ، وَرَجَعَ إِلَى الْجِعْرَانَةِ ثُمَّ قَدِمَ الْمَدِينَةَ ضَرَبَتْ لَهُ الْعَرَبُ بِأَكُفِّهَا، وَنَزَلَتْ: إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ»
-> *"When the Messenger of Allāh ﷺ opened Makkah, concluded Ḥunayn and al-Ṭāʾif, returned to al-Jiʿrānah, and arrived in Madīnah, the Arab tribes yielded allegiance into his hands, and there was revealed: 'When there comes the help of Allāh and the conquest...'"* (*Subul al-Hudā*, 6:254)
+Sūrat al-Naṣr is a Madīnan sūrah of the Qurʾān; "Madīnan" here means revealed after the [[al-Hijrah ilā al-Madīnah|hijrah]], even if in [[Makkah al-Mukarramah|Makkah]].[^s6.257] It reads: "When the help of Allāh and the victory come, and you see the people entering Allāh's religion in crowds, glorify your Lord with praise and seek His forgiveness; He is ever Accepting of repentance."[^s12.229] The Prophet ﷺ understood it as a farewell,[^s8.482] and Ibn ʿAbbās ﵄ explained it as the announcement of his death.[^bukh4294] It is also known as al-Tawdīʿ.[^s6.254]
 
-Before the fall of Makkah, tribes across Arabia had held back their allegiance, waiting to see whether Quraysh would prevail over the Prophet ﷺ. Once the pagan stronghold surrendered without bloodshed, tribes from across the peninsula dispatched envoys in droves, inaugurating the **[[ʿĀm al-Wufūd|Year of Delegations]]** (9 AH) as described in the sūrah: *«وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا»* (*Subul al-Hudā*, 6:254; 11:124).
+## Revelation
 
-## 2. Key Asbāb al-Nuzūl and Structural Themes
-- **110:1–2 (The Culmination of the Mission)**:
-  > «إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ ۝ وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا»
-  > *"When there comes the help of Allāh and the victory, and you see the people entering into the religion of Allāh in multitudes..."*
-  Announcing the complete triumph of monotheism in the Arabian peninsula and the end of idolatry.
-- **110:3 (The Command to Glorify and Seek Forgiveness)**:
-  > «فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًا»
-  > *"Then glorify the praises of your Lord and ask forgiveness of Him; indeed, He is ever accepting of repentance."*
+According to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, the sūrah came down to the Messenger of Allāh ﷺ at [[Minā]] in the middle of the days of *al-tashrīq*, during the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]]. He knew that it was the farewell, and he addressed the people in a sermon of commands and prohibitions.[^s12.229] He had his she-camel al-Qaṣwāʾ saddled and stood before the people at al-ʿAqabah.[^s8.482]
 
-## 3. The Sūrah as a Prophetic Obituary (*Naʿy al-Nafs*)
-Both the Prophet ﷺ and the foremost scholars of the Companions perceived in Sūrat al-Naṣr the divine notice that his earthly mission was accomplished and his lifespan drew near to its conclusion:
-- Al-Ḥasan al-Baṣrī reports that upon its descent, the Prophet ﷺ remarked: *«نُعِيَتْ إِلَيَّ نَفْسِي»* (*"My own death has been announced to me!"*) (*Subul al-Hudā*, 12:230).
-- In the consultative assembly of the Badri veterans convened by **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, ʿUmar asked the elders regarding the interpretation of Sūrat al-Naṣr. When they replied that it commanded gratitude and repentance upon victory, ʿUmar turned to **[[ʿAbdullāh b. ʿAbbās]]** ﵄, who answered:
-  > «هُوَ أَجَلُ رَسُولِ اللهِ ﷺ أَعْلَمَهُ لَهُ»
-  > *"It is the appointed lifespan of the Messenger of Allāh ﷺ, which Allāh made known to him."*
-  ʿUmar concurred: *«مَا أَعْلَمُ مِنْهَا إِلَّا مَا تَقُولُ»* (*"I know from it nothing other than what you have said!"*) (*Subul al-Hudā*, 11:124; *Ṣaḥīḥ al-Bukhārī*, no. 4970).
+On the day of the [[Fatḥ Makkah|conquest of Makkah]], according to a report of [[Abū Saʿīd al-Khudrī]] ﵁, he said "This is what my Lord promised me" and recited the sūrah.[^s5.230]
 
-Because of this intimation of farewell, the sūrah was also known among the Companions as **Sūrat al-Tawdīʿ** (The Sūrah of Farewell).
+## The victory and the crowds
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 230 (recitation on the day of Fatḥ Makkah).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 6, p. 254 (preface to the Book of Delegations).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 11, p. 124 (assembly of ʿUmar and Ibn ʿAbbās's interpretation).
-4. *[[Subul al-Hudā war-Rashād]]*, vol. 12, p. 230 (the divine notice of the Prophet's impending demise).
+The victory of the first verse is the conquest of Makkah.[^bukh4294][^musl484] The Arabs had been waiting to see how matters would turn out between the Messenger ﷺ and [[Quraysh]], who were the leaders of the people and the people of the Sanctuary, and who had set themselves to war against him. When Makkah was conquered and Quraysh submitted, the Arabs knew that they had no power to fight him, and they entered the religion of Allāh in companies, coming to him from every direction. The delegations of the Arabs made their way to him after he had conquered Makkah and finished with [[Ghazwat Tabūk|Tabūk]], and after [[Banū Thaqīf|Thaqīf]] had accepted Islam. This was in the year 9 AH, which was called the [[ʿĀm al-Wufūd|Year of Delegations]].[^s6.254] ʿAmr b. Salamah ﵁ related that the Arabs had delayed accepting Islam until the conquest, saying, "Leave him and his people; if he prevails over them, he is a truthful prophet", and that once it happened every people hastened to Islam.[^s6.254]
+
+## Glorification and forgiveness
+
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that after the sūrah was sent down to him, the Prophet ﷺ prayed no prayer without saying in it, "Glory be to You, our Lord, and with Your praise; O Allāh, forgive me."[^bukh4967] He said this often in his bowing and prostration, carrying out the command of the Qurʾān.[^bukh4968]
+
+In the time before his death he also often glorified and praised Allāh, sought His forgiveness and repented to Him. When ʿĀʾishah asked him about it, he said that his Lord had told him he would see a sign in his community, and that when he saw it he should say these words often; he had now seen it, in the conquest of Makkah and the people entering the religion in crowds.[^musl484]
+
+## The announcement of his death
+
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ used to admit [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] among the elders of [[Ghazwat Badr al-Kubrā|Badr]], and some of them asked why this youth was brought in when they had sons like him. ʿUmar one day called him in with them and asked them about the sūrah. Some said that they had been commanded to praise Allāh and seek His forgiveness when they were given help and victory; others said that they did not know, or said nothing. Ibn ʿAbbās answered that it was the term of the Messenger of Allāh ﷺ, which Allāh had made known to him: the victory was the conquest of Makkah, and that was the sign of his term. ʿUmar said, "I know of it only what you know."[^bukh4294] In another report, they answered that it meant the conquest of the cities and palaces, and Ibn ʿAbbās said that it was a term, or a likeness struck for Muḥammad ﷺ, whose own death was thereby announced to him.[^bukh4969]
+
+In a further report from Ibn ʿAbbās, the Prophet ﷺ said when the sūrah was revealed, "My own death has been announced to me, and my term has drawn near."[^s12.229] According to al-Fuḍayl b. ʿIyāḍ, he said, "O Jibrīl, my own death has been announced to me", and Jibrīl answered, "The Hereafter is better for you than the first life."[^s12.229] A report from al-Ḥasan al-Baṣrī says that on its revelation his term drew near and he was commanded to glorify and seek forgiveness often.[^s12.230] In a report from [[Umm Ḥabībah]] ﵂, he said on that occasion that he would die in that year; [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ wept, then smiled when he told her that she would be the first of his household to join him.[^s12.230]
+
+## Al-Biqāʿī's reading
+
+Burhān al-Dīn al-Biqāʿī treated the sūrah as announcing the completion of the religion, which entailed the death of the Prophet ﷺ. In his reading, the preceding sūrah had shown that the unbelievers were no longer to be feared, and this one answered whether they would be overcome by fighting, as glad tidings to the believers and a warning to the unbelievers.[^s6.254][^s6.255] The people of the second verse are the Arabs: despised among all nations before, through him they became *the* people, and the rest of the earth their followers. The "crowds" are dense groups such as whole tribes, entering one after another.[^s6.255] The command to ask forgiveness was so that his community would follow him in persisting in it, as their second safeguard; the first, his presence among them, was near to its end.[^s6.256]
+
+## Points of disagreement
+
+**The last sūrah.** Ibn ʿAbbās held that this was the last sūrah of the Qurʾān to come down as a whole.[^musl3024] According to a report from Ibn ʿUmar, the last sūrah was [[Sūrat al-Māʾidah]] and [[Sūrat al-Fatḥ|al-Fatḥ]]; another wording from him names Sūrat al-Naṣr as the last to come down as a whole. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] reconciled the reports: al-Naṣr was last in that it came down complete, unlike Barāʾah ([[Sūrat al-Tawbah]]).[^s6.257]
+
+**The wording "when".** *Al-Kashshāf* states that the sūrah came down at the Farewell Pilgrimage, which raises the question why it opens with "when" (*idhā*), a word that points to the future. Ibn Ḥajar answered that the report is weak, and that even if it were sound, the people had not yet finished coming in crowds, so part of the condition still lay ahead. Al-Ṭībī answered that *idhā* may mean *idh* (the past "when"), or that the speech of Allāh is eternal; Ibn Ḥajar found both answers open to objection.[^s6.257]
+
+**The victory.** Ibn Ḥajar held that the conquest of Makkah is meant by agreement,[^s5.65] and [[Ibn Kathīr]] that there is only one view on this. Al-Ṣāliḥī, however, notes that more than one scholar has reported a disagreement as to whether the conquest of Makkah is meant or that of the lands generally.[^s6.257]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+
+[^bukh4294]: *Ṣaḥīḥ al-Bukhārī*, no. 4294.
+[^bukh4967]: *Ṣaḥīḥ al-Bukhārī*, no. 4967.
+[^bukh4968]: *Ṣaḥīḥ al-Bukhārī*, no. 4968.
+[^bukh4969]: *Ṣaḥīḥ al-Bukhārī*, no. 4969.
+[^musl484]: *Ṣaḥīḥ Muslim*, no. 484.
+[^musl3024]: *Ṣaḥīḥ Muslim*, no. 3024.
+[^s5.65]: *Subul al-Hudā*, 5:65.
+[^s5.230]: *Subul al-Hudā*, 5:230, from al-Ṭabarānī.
+[^s6.254]: *Subul al-Hudā*, 6:254, from Ibn Isḥāq, Ibn Hishām, al-Bukhārī and al-Biqāʿī.
+[^s6.255]: *Subul al-Hudā*, 6:255, from al-Biqāʿī.
+[^s6.256]: *Subul al-Hudā*, 6:256, from al-Biqāʿī.
+[^s6.257]: *Subul al-Hudā*, 6:257.
+[^s8.482]: *Subul al-Hudā*, 8:482.
+[^s12.229]: *Subul al-Hudā*, 12:229, with reports from Aḥmad, al-Bazzār, al-Ṭabarānī and others.
+[^s12.230]: *Subul al-Hudā*, 12:230, with reports from Ibn Saʿd, Ibn Abī Ḥātim and Ibn Mardawayh.
