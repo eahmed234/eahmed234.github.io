@@ -2097,6 +2097,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Maʿadd b. ʿAdnān
 - 2026-12-24 · ledger · S1.293.07 — «قبيلة من عاد انقرضوا» is singular after «جديس … طسم», so it may describe Ṭasm alone or both; reading taken: Jadīs is not said to be of ʿĀd
+- 2026-12-24 · rewrite · S1.297.01–02 — «قال الحافظ» is not further named on the page; reading taken: the note says "al-Ḥāfiẓ" and does not identify him
 
 ## Abū Rāfiʿ
 
