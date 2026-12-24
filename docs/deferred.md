@@ -112,6 +112,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Umayyah b. Khalaf
 
 - 2026-12-01 · backlog · S4.47.10 — «وكان هو الذي يعذب بلالا بمكة حتى يترك الإسلام»: ʿAbd al-Raḥmān's own words or an aside by Ibn Isḥāq/al-Ṣāliḥī; the page does not mark where the report ends; reading taken: unattributed.
+- 2026-12-24 · fix · S 4:29 (S4.29.51) — «وكره أهل الرأي المسير … وكان ممن أبطأ بهم عن ذلك»: follows the exchange at al-Juḥfah but does not say the holding back was there; it may mean reluctance over the march from Makkah; reading taken: no place or time asserted.
 
 ## ʿUmrat al-Qaḍāʾ
 

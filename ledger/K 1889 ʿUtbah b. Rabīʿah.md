@@ -2,7 +2,7 @@
 
 - pages read: K 1889, 3965, 3969, 4744; M 2874.
 - taḥqīq: none on him.
-- feeds: ʿUtbah b. Rabīʿah
+- feeds: ʿUtbah b. Rabīʿah, Umayyah b. Khalaf
 - skipped: isnāds; K 3969 and 4744 (the same matter as K 3965 and K 3966).
 - unsettled: none.
 
