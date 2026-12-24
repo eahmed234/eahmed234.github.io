@@ -155,7 +155,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Murrah b. Kaʿb]] — *Common ancestor of the Prophet ﷺ, Abū Bakr ﵁, and Ṭalḥah ﵁*
 - [[Kaʿb b. Luʾayy]] — *Foretold "a noble prophet," 560 years before the mission*
 - [[Luʾayy b. Ghālib]] — *Wise from childhood*
-- [[Ghālib b. Fihr]] — *Father of Luʾayy and of a second Tamīm*
+- [[Ghālib b. Fihr]] — *Ancestor of the Prophet ﷺ and father of Luʾayy*
 - [[Fihr b. Mālik]] — *"Whoever descends beyond Fihr is not of Quraysh"*
 - [[Mālik b. al-Naḍr]] — *Father of the single line that continues through Fihr*
 - [[al-Naḍr b. Kinānah]] — *His true name was Qays; named for the radiance of his face*
