@@ -17,7 +17,7 @@ kunya: "Abū ʿAlī; it is said Abū ʿAbdillāh or Abū Yasār"
 nisbah: al-Muzanī
 father: Yasār b. ʿAbdillāh
 tribe: Muzaynah
-death: "At the end of Muʿāwiyah's caliphate; it is said under Yazīd; Ibn Kathīr lists him under 59 AH"
+death: "At the end of Muʿāwiyah's caliphate; it is said under Yazīd; also counted among the dead of 59 AH"
 death_place: al-Baṣrah
 battles:
   - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"
@@ -27,11 +27,11 @@ primary_source: "*al-Iṣābah*, 6:146–147 (no. 8160); *Ṣaḥīḥ al-Bukhā
 # Maʿqil b. Yasār (معقل بن يسار المزني)
 *Companion of the Pledge under the tree, who held one of its branches from the Prophet's ﷺ head*
 
-**Maʿqil b. Yasār al-Muzanī** ﵁ was a Companion who accepted Islam before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and was present at the [[Bayʿat al-Riḍwān|Pledge of al-Riḍwān]], where he held a branch of the tree away from the Prophet's ﷺ head.[^i6.146][^musl1858] A verse of [[Sūrat al-Baqarah]] came down about him and his sister,[^bukh5130] and the canal of al-Baṣrah called Nahr Maʿqil is named after him.[^i6.146]
+**Maʿqil b. Yasār al-Muzanī** ﵁ was a Companion who accepted Islam before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and was present at the [[Bayʿat al-Riḍwān|Pledge of al-Riḍwān]], where he held a branch of the tree away from the Prophet's ﷺ head.[^i6.146][^musl1858] A verse of [[Sūrat al-Baqarah]] came down about him over his sister's remarriage,[^bukh5130] and the canal of al-Baṣrah called Nahr Maʿqil is named after him.[^i6.146]
 
 ## Lineage
 
-He was Maʿqil b. Yasār b. ʿAbdillāh b. Muʿabbar b. Ḥurāq b. Ubayy b. Kaʿb b. ʿAbd Thawr b. Hudmah b. Lāṭim b. ʿUthmān b. ʿAmr al-Muzanī. Muzaynah was the mother of ʿUthmān b. ʿAmr, and his descendants were named after her. His *kunyah* was Abū ʿAlī; it is also said to have been Abū ʿAbdillāh or Abū Yasār.[^i6.146]
+He was Maʿqil b. Yasār b. ʿAbdillāh b. Muʿabbar b. Ḥurāq b. Ubayy b. Kaʿb b. ʿAbd Thawr b. Hudmah b. Lāṭim b. ʿUthmān b. ʿAmr al-Muzanī. Muzaynah was the mother of ʿUthmān b. ʿAmr, and his descendants were named after her. His *kunyah* was Abū ʿAlī; it is also said to have been Abū ʿAbdillāh or Abū Yasār.[^i6.146] Al-ʿIjlī said that no Companion other than Maʿqil was known to have had the *kunyah* Abū ʿAlī. It has been objected that Qays b. ʿĀṣim ﵁ had it, and so did Ṭalq b. ʿAlī ﵁.[^i6.147]
 
 ## The Pledge under the tree
 
@@ -43,7 +43,7 @@ Maʿqil married a sister of his to a man who later divorced her. When her waitin
 
 ## Tabūk
 
-Before [[Ghazwat Tabūk|Tabūk]], a group of poor Companions came to the Prophet ﷺ asking for mounts, and he had none to give them; they are known as the weepers. They are said to have been seven, though their names are disputed.[^s5.438] In some reports Maʿqil b. Yasār is named among them.[^s5.439]
+Before [[Ghazwat Tabūk|Tabūk]], a group of poor Companions came to the Prophet ﷺ asking for mounts, and he had none to give them; they are known as the weepers. They were seven, though their names are disputed.[^s5.438] In some reports Maʿqil b. Yasār is named among them.[^s5.439]
 
 ## Al-Baṣrah
 
@@ -59,13 +59,7 @@ He narrated from the Prophet ﷺ and from al-Nuʿmān b. Muqarrin ﵁. Those who
 
 In the illness of which he died, Maʿqil was visited by ʿUbaydullāh b. Ziyād.[^bukh7150] He told ʿUbaydullāh that he would relate to him something he had heard from the Messenger of Allāh ﷺ, and that he would not have done so had he known he had longer to live. The ḥadīth was: "There is no servant whom Allāh puts in charge of subjects and who dies, on the day he dies, deceiving them but Allāh forbids him Paradise."[^musl142] In another report it is: "There is no servant whom Allāh puts in charge of subjects and who does not guard them with sincere counsel but he will not find the scent of Paradise."[^bukh7150]
 
-He died in al-Baṣrah in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i6.146]
-
-## Disputes
-
-**Date of death.** He is said to have died at the end of Muʿāwiyah's caliphate, and also to have lived into the rule of Yazīd. Al-Bukhārī mentioned him in *al-Awsaṭ* among those who died between sixty and seventy.[^i6.147] Ibn Kathīr lists him among those who died in the year 59 AH.[^b11.344][^b11.361]
-
-**The *kunyah* Abū ʿAlī.** Al-ʿIjlī said that no Companion other than Maʿqil was known to have had the *kunyah* Abū ʿAlī. It has been objected that Qays b. ʿĀṣim ﵁ had it, and so did Ṭalq b. ʿAlī ﵁.[^i6.147]
+He died in al-Baṣrah.[^i6.146] His death is placed at the end of the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], and it is also said that he lived into the rule of Yazīd. Al-Bukhārī mentioned him in *al-Awsaṭ* among those who died between sixty and seventy.[^i6.147] He is also counted among those who died in the year 59 AH.[^b11.344][^b11.361]
 
 ## References
 
