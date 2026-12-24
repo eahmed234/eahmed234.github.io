@@ -1917,3 +1917,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · I1.426.11 — the report prints «يا بني نضلة»; note 6 gives «سلمة» from a manuscript; reading taken: Banū Salimah, with the printed form given in the footnote
 - 2026-12-23 · verify · I1.426.11 — replaces the reading above: names are written as printed unless ruled; reading taken: Banū Naḍlah in the text, the manuscript's "Salimah" in the taḥqīq footnote
 - 2026-12-23 · verify · S 5:155 — the verdict of al-Ḥāfiẓ on the woman's execution is defective in print («ثم لما مات بشر لكونها أسلمت», a verb apparently missing); reading taken: not carried in this note
+
+## Khunays b. Ḥudhāfah
+- 2026-12-23 · rewrite · S2.309 — the nasab is also printed «ابن عدي بن سعيد بن سهم» (as in the Sīrah), with al-Khushanī correcting Ibn Isḥāq's Saʿīd to Saʿd; reading taken: the *al-Iṣābah* nasab (with Saʿd), the variant not mentioned

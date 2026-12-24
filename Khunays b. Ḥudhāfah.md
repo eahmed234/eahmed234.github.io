@@ -13,38 +13,54 @@ tags:
 aliases:
   - Khunays b. Hudhafah
   - Khunais b. Hudhafah
+lineage: "Khunays b. Ḥudhāfah b. Qays b. ʿAdī b. Saʿd b. Sahm al-Qurashī al-Sahmī"
+clan: "[[Banū Sahm]]"
+siblings: "ʿAbdullāh b. Ḥudhāfah"
+spouse: "[[Ḥafṣah bint ʿUmar]]"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+death: "At Madīnah, of wounds received at Badr or at Uḥud (disputed)"
 primary_source: "*al-Iṣābah*, 2:290–291 (no. 2299)"
 ---
 
 # Khunays b. Ḥudhāfah (خنيس بن حذافة)
-*The Foremost Sahmī Veteran of Badr and First Consort of Ḥafṣah bint ʿUmar*
 
-> [!NOTE] Canonical Sourcing
-> Classical entry preserved in *al-Iṣābah fī Tamyīz al-Ṣaḥābah* by al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī]] (*al-Iṣābah*, 2:290–291, entry 2299).
+*Early Muslim of Banū Sahm, veteran of Badr and husband of Ḥafṣah before the Prophet ﷺ*
 
----
+Khunays b. Ḥudhāfah al-Sahmī ﵁ was an early Muslim who emigrated to [[Abyssinia|al-Ḥabashah]] and then to [[al-Madīnah al-Munawwarah|Madīnah]] and was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i2.290] He was the husband of [[Ḥafṣah bint ʿUmar]] ﵂, whom the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ married after him.[^i2.291]
 
-## 1. Lineage & Early Conversion
+## Lineage
 
-**Khunays b. Ḥudhāfah** b. Qays b. ʿAdī b. Saʿd b. Sahm al-Qurashī al-Sahmī (*al-Iṣābah*, 2:290).
+He was Khunays b. Ḥudhāfah b. Qays b. ʿAdī b. Saʿd b. Sahm al-Qurashī al-Sahmī, of [[Banū Sahm]], and the brother of ʿAbdullāh b. Ḥudhāfah. His name is a diminutive in form.[^i2.290]
 
-- **Brother**: He was the brother of the celebrated emissary [[ʿAbdullāh b. Ḥudhāfah al-Sahmī]] (*al-Iṣābah*, 2:290).
-- **Pioneering Islam**: He embraced Islam in Makkah in its earliest clandestine phase at Dār al-Arqam (*al-Iṣābah*, 2:290).
-- **Migrations**: He joined the migration to Abyssinia, subsequently returned to Makkah, and performed the Hijrah to Madīnah, being among the elite double-migrants (*dhū al-hijratayn*) (*al-Iṣābah*, 2:290–291).
+## Islam and emigration
 
----
+Khunays was among the early Muslims.[^i2.290] He emigrated to al-Ḥabashah,[^i2.290] and is listed among those of the second emigration there.[^s2.396][^s2.399] He is also named among the emigrants who came back to [[Makkah al-Mukarramah|Makkah]] on hearing that its people had accepted Islam.[^s2.368] He then emigrated to Madīnah,[^i2.290] taking Ḥafṣah with him.[^s11.184] The Prophet ﷺ made him the brother of al-Mundhir b. Muḥammad b. ʿUqbah b. Uḥayḥah in the [[al-Muʾākhāh|brotherhood]].[^s3.367]
 
-## 2. Marriage to Ḥafṣah bint ʿUmar
+## Death and his widow
 
-Before the major campaigns in Madīnah, Khunays was united in marriage to [[Ḥafṣah bint ʿUmar]], daughter of [[ʿUmar b. al-Khaṭṭāb]] (*al-Iṣābah*, 2:291).
+Khunays was present at Badr and died at Madīnah.[^bukh4005] When Ḥafṣah was widowed, her father [[ʿUmar b. al-Khaṭṭāb]] ﵁ offered her in marriage to [[ʿUthmān b. ʿAffān]] ﵁, who decided not to marry at that time, and to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who gave him no answer. Some nights later the Messenger of Allāh ﷺ asked for her, and ʿUmar married her to him.[^bukh4005]
 
-- Their household was among the foremost Qurayshite emigrant households settled in Madīnah (*al-Iṣābah*, 2:291).
+## Disputed points
 
----
+The wounds of which Khunays died are placed at Badr or at [[Ghazwat Uḥud|Uḥud]]. Each view has had those who preferred it, and the first is the better known.[^s11.184] On the first view the Prophet ﷺ married Ḥafṣah in Shaʿbān, thirty months after his [[al-Hijrah ilā al-Madīnah|hijrah]]; on the second, after Uḥud.[^s11.184]
 
-## 3. Campaigns, Martyrdom & Legacy
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that a wound received on the day of Uḥud caused his death.[^i2.291] The marriage is dated to year 2 of the hijrah by Abū ʿUbaydah and to year 3 by another; Ibn Ḥajar judges year 3 the stronger, on the ground that Ḥafṣah's husband was killed at Uḥud that year.[^i8.86]
 
-- **The Field of Badr**: Khunays fought with distinction at [[Ghazwat Badr al-Kubrā]], standing as the sole Badri combatant from the entire clan of Banū Sahm (*al-Iṣābah*, 2:291).
-- **Wounds of Uḥud and Demise**: He marched to [[Ghazwat Uḥud]], where he sustained grievous wounds in defense of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ. He lingered in Madīnah until he succumbed to his injuries shortly after the battle (*al-Iṣābah*, 2:291).
-- **Burial in al-Baqīʿ**: The Prophet ﷺ personally attended his funeral, prayed over him, and buried him in [[Jannat al-Baqīʿ]] alongside the foremost Muhājirūn (*al-Iṣābah*, 2:291).
-- **Prophetic Marriage to Ḥafṣah**: Following his martyrdom, when Ḥafṣah's waiting period concluded, the Prophet ﷺ wed her, elevating her as Umm al-Muʾminīn (*al-Iṣābah*, 2:291).
+In the narration of Maʿmar his name appears as Ḥubaysh; al-Ḥumaydī judged this a miscopying.[^i2.291]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh4005]: *Ṣaḥīḥ al-Bukhārī*, no. 4005.
+[^s2.368]: *Subul al-Hudā*, 2:368, from Ibn Isḥāq.
+[^s2.396]: *Subul al-Hudā*, 2:396.
+[^s2.399]: *Subul al-Hudā*, 2:399.
+[^s3.367]: *Subul al-Hudā*, 3:367.
+[^s11.184]: *Subul al-Hudā*, 11:184.
+[^i2.290]: *al-Iṣābah*, no. 2299 (2:290).
+[^i2.291]: *al-Iṣābah*, no. 2299 (2:291).
+[^i8.86]: *al-Iṣābah*, no. 11053 (8:86).
