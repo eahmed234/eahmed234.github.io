@@ -1,52 +1,44 @@
 ---
 title: al-Ḥārith b. ʿUmayr al-Azdī
-arabic: الحارث بن عمير الأزدي اللهبي
+arabic: الحارث بن عمير الأزدي
 type: person
 tags:
   - person
   - sahabi
   - azd
   - envoy
-  - martyr
   - mutah
-  - 8-ah
   - unverified
 aliases:
   - al-Ḥārith b. ʿUmayr
   - al-Harith ibn Umayr
   - al-Harith b. Umayr al-Azdi
-tribe: Azd
-clan: Banū Lahb
-death: 8 AH (629 CE)
-death_place: Muʾtah (al-Balqāʾ, southern Syria)
-death_cause: Executed by Shuraḥbīl b. ʿAmr al-Ghassānī
-primary_source: "*al-Iṣābah*, 1:682 (no. 1464); *Subul al-Hudā*, 6:144"
+nisbah: al-Azdī
+role: Envoy of the Prophet ﷺ
+death_place: Muʾtah
+primary_source: "*al-Iṣābah*, 1:682 (no. 1464); *Subul al-Hudā*, 6:144, 6:157, 11:350"
 ---
 
-# al-Ḥārith b. ʿUmayr al-Azdī (الحارث بن عمير الأزدي اللهبي)
-*The Martyred Ambassador — The Murdered Envoy of Muʾtah*
+# al-Ḥārith b. ʿUmayr al-Azdī (الحارث بن عمير الأزدي)
 
-## 1. Lineage & Identity
-His full name and lineage is **al-Ḥārith b. ʿUmayr al-Azdī al-Lahbī** (*al-Iṣābah*, 1:682). He belonged to the great southern Arab tribe of **Azd**, specifically the clan of **Banū Lahb** (*al-Lahbiyyīn*) (*al-Iṣābah*, 1:682).
+*The envoy of the Prophet ﷺ whose killing led to the expedition of Muʾtah*
 
-## 2. Diplomatic Mission to Buṣrā & Assassination
-In Jumādā al-Ūlā 8 AH, the Messenger of Allāh ﷺ selected al-Ḥārith b. ʿUmayr as his personal diplomatic envoy, entrusting him with a royal letter addressed to the Byzantine vassal ruler, the King of **Buṣrā** in southern Syria (*al-Iṣābah*, 1:682; *Subul al-Hudā*, 6:144).
+**Al-Ḥārith b. ʿUmayr al-Azdī** ﵁ was an envoy whom the Messenger of Allāh ﷺ sent with a letter, and who was killed at Muʾtah by Shuraḥbīl b. ʿAmr al-Ghassānī. No other envoy of the Prophet ﷺ was killed, and when the news reached him he sent the expedition to [[Ghazwat Muʾtah|Muʾtah]].[^i1.682] His nisbah al-Azdī is followed by al-Lihī, with a *kasrah* on the *lām* and a *sukūn* on the *hāʾ*.[^i1.682]
 
-As al-Ḥārith traversed the borders of the Balqāʾ region and reached the village of **Muʾtah**, he was halted and interrogated by the Ghassānid chieftain and Byzantine regional governor, **Shuraḥbīl b. ʿAmr al-Ghassānī** (*al-Iṣābah*, 1:682; *Subul al-Hudā*, 6:144). 
+## Mission and death
 
-When al-Ḥārith identified himself as an official courier of the Messenger of Allāh ﷺ, Shuraḥbīl flagrantly violated ancient international diplomatic immunity: he had al-Ḥārith bound tightly in fetters and struck off his neck in cold blood (*ḍuribat ʿunuquhu ṣabran*) (*al-Iṣābah*, 1:682; *Subul al-Hudā*, 6:144).
+The Prophet ﷺ sent al-Ḥārith with his letter to the king of Buṣrā.[^i1.682] In another account he was sent to the king of the Romans, or, it is said, to the lord of Buṣrā.[^s11.350] When he halted at Muʾtah, Shuraḥbīl b. ʿAmr al-Ghassānī intercepted him, bound him fast and beheaded him as a captive.[^i1.682]
 
-Al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī highlights his absolute historical singularity in early Islamic annals:
-> «وَلَمْ يُقْتَلْ لِرَسُولِ اللهِ ﷺ رَسُولٌ غَيْرُهُ»
-> *"Never was any diplomatic emissary of the Messenger of Allāh ﷺ slain other than him!"* (*al-Iṣābah*, 1:682).
+## The expedition to Muʾtah
 
-## 3. The Casus Belli for Ghazwat Muʾtah
-When news of the cold-blooded murder of his ambassador reached Madīnah, the Prophet ﷺ was profoundly grieved and enraged by the atrocity (*al-Iṣābah*, 1:682; *Subul al-Hudā*, 6:144). 
+The Prophet ﷺ sent the expedition to Muʾtah on his account.[^i1.682][^s11.350] He sent it in Jumādā al-Ūlā of 8 AH with [[Zayd b. Ḥārithah]] ﵁ in command, to be followed, if he was struck down, by [[Jaʿfar b. Abī Ṭālib]] and then [[ʿAbdullāh b. Rawāḥah]] ﵄. The Prophet ﷺ charged the army to go to the place where al-Ḥārith had been killed and to call the people there to Islam. If they did not answer, the Muslims were to seek the help of Allāh and fight them.[^s6.144] The *maghāzī* scholars do not differ that the march was in year 8, except for Khalīfah b. Khayyāṭ, who placed it in year 7.[^s6.157]
 
-The deliberate slaying of an accredited envoy was an act of war under Arabian and Near Eastern statecraft. The Prophet ﷺ immediately mobilized an expeditionary army of three thousand warriors—the largest Muslim force assembled outside the Hijaz up to that time—under the successive command of **[[Zayd b. Ḥārithah]]**, **[[Jaʿfar b. Abī Ṭālib]]**, and **[[ʿAbdullāh b. Rawāḥah]]** ﵃, dispatching them directly to the scene of the crime at **[[Ghazwat Muʾtah]]** (*Subul al-Hudā*, 6:144).
+## References
 
-Al-Ḥārith b. ʿUmayr was buried where he fell at Muʾtah (in modern-day Jordan), where his tomb was revered throughout Islamic history (*al-Iṣābah*, 1:682).
+- *al-Iṣābah*
+- *Subul al-Hudā war-Rashād*
 
-## 4. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1, p. 682 (biography no. 1464).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 6, p. 144 (*al-Bāb al-Sādis wal-Arbaʿūn fī Sariyyat Muʾtah*).
+[^i1.682]: *al-Iṣābah*, no. 1464 (1:682), the account of the mission from al-Wāqidī, from ʿAmr b. al-Ḥakam.
+[^s6.144]: *Subul al-Hudā*, 6:144.
+[^s6.157]: *Subul al-Hudā*, 6:157.
+[^s11.350]: *Subul al-Hudā*, 11:350.

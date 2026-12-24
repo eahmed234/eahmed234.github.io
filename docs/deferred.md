@@ -2082,3 +2082,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · B 10:491 — al-Ḥakam, through Shuʿbah, finds no Badrī at Ṣiffīn but Khuzaymah b. Thābit, with "it is said" for Sahl; reading taken: Sahl at Ṣiffīn as fact, on the Ṣaḥīḥayn; the report not given
 - 2026-12-23 · fix · I 3:166 (I3.166.05) — «فيقول» is active, "and he would say", and the Messenger ﷺ is the nearest one named, but the page does not repeat who speaks; reading taken: "it was said", no speaker named
 - 2026-12-23 · fix · I 3:166 (I3.166.14) — *al-Iṣābah* prints «عبد الله بن مغفل» for the takbīr report, where K 4004 has «ابن معقل»; reading taken: the narrator is not named in the note
+
+## al-Ḥārith b. ʿUmayr al-Azdī
+
+- 2026-12-24 · rewrite · I1.682.04, S11.350.02 — the second nisbah is printed «اللهي» in *al-Iṣābah* and «أحد بني المهلب» (vocalised «بفتح الميم وسكون الهاء») in *Subul*; either may be a misprint; reading taken: "al-Lihī" as printed in *al-Iṣābah*, the *Subul* affiliation left out
+- 2026-12-24 · rewrite · I1.682.02 — no page dates al-Ḥārith's death; the year 8 is that of the expedition sent afterwards; reading taken: no death date and no `8-ah` tag
