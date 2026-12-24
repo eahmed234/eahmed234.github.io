@@ -2615,3 +2615,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.280.04 — the kunyah is printed «أبو تميم», but the next sentence ties it to a son «تيم»; reading taken: Abū Tamīm, as printed
 - 2026-12-24 · ledger · S1.280.07 — whether «وكان كاهنا وأمه ليلى» is about Taym al-Adram or Ghālib; reading taken: follows Taym al-Adram as printed; Laylā is not called Ghālib's mother
 - 2026-12-24 · verify · S1.280.07 — same sentence, can be read of either man (the author's pattern of «وأمه» favours Ghālib); reading taken (replaces the line above): the note states neither the soothsaying nor the mother for either
+
+## Ibn Kathīr
+- 2026-12-24 · ledger · B18.479.02 — the print inserts «يعني: الشيخ عماد الدين المصنف …» beside «وكنت أنا الخطيب», words not the author's; reading taken: the first person is Ibn Kathīr's, as the insertion says
+- 2026-12-24 · ledger · B18.711.01 — «والمصنف الشيخ عماد الدين بن كثير» names him in the third person inside the matn; reading taken: it is Ibn Kathīr, "the author" as printed
