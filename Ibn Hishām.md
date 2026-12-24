@@ -47,7 +47,7 @@ His other books include *al-Qaṣāʾid al-Ḥimyariyyah*, on the reports of Yem
 In *al-Tījān* he relates, for example, that the house of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁, where the Prophet ﷺ lodged on arriving in Madīnah, had been built by the first Tubbaʿ.[^s3.274]
 
 ## Death
-[[Ibn Kathīr]] holds that the sound view is that Ibn Hishām died in 218 AH (833 CE).[^b14.189] According to Ibn Yūnus, he died in Egypt on 13 Rabīʿ al-Ākhir of that year.[^b14.236] [[al-Suhaylī]] put his death in 213 AH.[^b14.189][^b14.236]
+[[Ibn Kathīr]] holds that the sound view is that Ibn Hishām died in 218 AH (833 CE).[^b14.189] According to Ibn Yūnus, he died in Egypt on 13 Rabīʿ al-Ākhir of that year.[^b14.236] [[al-Suhaylī]] put his death in 213 AH.[^b14.188][^b14.189][^b14.236]
 
 ## References
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.

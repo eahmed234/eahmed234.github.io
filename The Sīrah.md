@@ -69,7 +69,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ghazwat Badr al-Mawʿid]] (4 AH; the month is disputed[^s4.339]) — the return to Badr to keep the appointment Abū Sufyān had named[^s4.337], which he did not keep[^s4.338]
 - [[Ghazwat Dūmat al-Jandal]] (Rabīʿ al-Awwal 5 AH[^i8.246]) — an expedition with a thousand Companions towards al-Shām, whose people scattered before it[^s4.342]
 - [[Ghazwat Banī al-Muṣṭaliq]] (Shaʿbān of 5 or 6 AH[^s4.355]) — the expedition also called al-Muraysīʿ, on which Ibn Ubayy spoke the words that Sūrat al-Munāfiqūn answers[^s4.344][^s4.354]
-- [[Ḥādithat al-Ifk]] — entry in preparation
+- [[Ḥādithat al-Ifk]] (5 AH, by the view preferred over 6[^s4.355]) — the slander against ʿĀʾishah ﵂ and the revelation of her innocence[^bukh4141]
 - [[Ghazwat al-Khandaq]] (5 AH, according to the majority[^s4.396]) — the Battle of the Trench, the siege of Madīnah by Quraysh, Ghaṭafān and their allies[^s4.363][^s4.364]
 - [[Ghazwat Banī Qurayẓah]] (5 AH, directly after the Trench[^s4.396]) — the march against the Jewish tribe that had broken its treaty[^s5.3], and the judgement of Saʿd b. Muʿādh ﵁[^bukh4122]
 
@@ -192,7 +192,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Sawdah bint Zamʿah]] ﵂ — wife of the Prophet ﷺ who gave her day and night to ʿĀʾishah ﵂[^bukh2593]
 - [[ʿĀʾishah bint Abī Bakr]] ﵂ — wife of the Prophet ﷺ, declared innocent of slander in the Qurʾān[^i8.232][^bukh4141]
 - [[Ḥafṣah bint ʿUmar]] ﵂ — wife of the Prophet ﷺ with whom the gathered sheets of the Qurʾān remained[^bukh4986]
-- [[Zaynab bint Khuzaymah]] ﵂ — entry in preparation
+- [[Zaynab bint Khuzaymah]] ﵂ — wife of the Prophet ﷺ called "mother of the poor", who died in his lifetime[^i8.157][^s11.206]
 - [[Zaynab bint Jaḥsh]] ﵂ — cousin and wife of the Prophet ﷺ, known for charity from her own handiwork[^i8.153][^musl2452]
 - [[Umm Salamah]] ﵂ — wife of the Prophet ﷺ, known for her counsel on the day of al-Ḥudaybiyah[^i8.406]
 - [[Juwayriyah bint al-Ḥārith]] ﵂ — wife of the Prophet ﷺ, after whose marriage her captive people were freed[^i8.73]
@@ -201,9 +201,9 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Maymūnah bint al-Ḥārith]] ﵂ — wife whom the Prophet ﷺ married at the time of ʿUmrat al-Qaḍāʾ[^bukh4258]
 
 ### His children and grandchildren
-- [[Zaynab bint Rasūlillāh]] ﵂ — entry in preparation
+- [[Zaynab bint Rasūlillāh]] ﵂ — eldest daughter of the Prophet ﷺ and wife of Abū al-ʿĀṣ b. al-Rabīʿ[^s11.29]
 - [[Ruqayyah bint Rasūlillāh]] ﵂ — daughter of the Prophet ﷺ and wife of ʿUthmān ﵁[^i8.138]
-- [[Umm Kulthūm bint Rasūlillāh]] ﵂ — entry in preparation
+- [[Umm Kulthūm bint Rasūlillāh]] ﵂ — daughter of the Prophet ﷺ who married ʿUthmān ﵁ after her sister Ruqayyah died[^i8.460]
 - [[Fāṭimah al-Zahrāʾ]] ﵂ — daughter of the Prophet ﷺ, through whom alone his line of descendants continued[^i8.263]
 - [[Ibrāhīm b. Rasūlillāh]] — entry in preparation
 - [[Māriyah al-Qibṭiyyah]] ﵂ — entry in preparation
@@ -1133,3 +1133,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s1.195n]: *Subul al-Hudā*, 1:195 n. 1 (taḥqīq).
 [^s1.111]: *Subul al-Hudā*, 1:111 n. 2 (taḥqīq), citing *al-Aʿlām* 3:313.
 [^s1.74]: *Subul al-Hudā*, 1:74, including nn. 4, 5 and 7 (taḥqīq).
+[^i8.157]: *al-Iṣābah*, no. 11236 (8:157).
+[^s11.206]: *Subul al-Hudā*, 11:206.
+[^s11.29]: *Subul al-Hudā*, 11:29.
+[^i8.460]: *al-Iṣābah*, no. 12226 (8:460).

@@ -97,7 +97,7 @@ Zaynab died in the caliphate of ʿUmar,[^s11.204] in the year 20 AH.[^i8.154] Sh
 
 ## Disputed points
 
-**Year of the marriage.** It is placed in year 3 AH, and also said to have been in year 5;[^i8.153] Maʿmar b. al-Muthannā's report gives year 3, with years 4 and 5 also mentioned.[^s11.201] Another account puts it in year 4, or, it is said, year 5.[^s12.63] Of years 3, 4 and 5, year 4 is the best-known view.[^b10.107]
+**Year of the marriage.** It is placed in year 3 AH, and also said to have been in year 5;[^i8.153] Maʿmar b. al-Muthannā's report gives year 3, with years 4 and 5 also mentioned.[^s11.201] Another account puts it in year 4, or, it is said, year 5.[^s12.62][^s12.63] Of years 3, 4 and 5, year 4 is the best-known view.[^b10.107]
 
 **The wedding guests.** Against the figure of about three hundred,[^musl1428] another report from Anas puts those who ate the *ḥays* at seventy-one, with doubt whether it was seventy-two. A report graded sound says that he filled the Muslims with bread and meat, and it is suggested as possible that one of these two meals came after the other.[^s11.202]
 

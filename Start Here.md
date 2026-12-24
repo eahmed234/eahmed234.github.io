@@ -62,6 +62,7 @@ All events, in order: **[[The Sīrah#Chronological Master Index of Events|chrono
 - [[Sawdah bint Zamʿah]] ﵂
 - [[ʿĀʾishah bint Abī Bakr]] ﵂
 - [[Ḥafṣah bint ʿUmar]] ﵂
+- [[Zaynab bint Khuzaymah]] ﵂
 - [[Zaynab bint Jaḥsh]] ﵂
 - [[Umm Salamah]] ﵂
 - [[Juwayriyah bint al-Ḥārith]] ﵂
