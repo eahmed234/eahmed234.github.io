@@ -31,7 +31,7 @@ key_landmarks:
 Minā is a place within the Ḥaram and one of the sacred stations (*mashāʿir*) of the pilgrimage.[^s8.474] There the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ called the Arab tribes to Islam in the pilgrimage seasons,[^s2.451][^s3.201] and there, in the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], he stoned, sacrificed, shaved his head and addressed the people.[^musl1305][^bukh1742]
 
 ## Location and name
-Minā belongs to the Ḥaram. Between it and [[Muzdalifah]] lies Muḥassir, which is part of neither.[^s8.474] [[Ḥirāʾ]] is on the left of one going from [[Makkah al-Mukarramah|Makkah]] to Minā.[^s2.245] According to Ibn Wahb, al-Akhshabān are the two mountains beneath al-ʿAqabah at Minā, above the mosque.[^s5.374] Minā is said to take its name from the blood that is poured there.[^musl694b]
+Minā belongs to the Ḥaram. Between it and [[Muzdalifah]] lies Muḥassir, which is part of neither.[^s8.474] [[Ḥirāʾ]] is on the left of one going from [[Makkah al-Mukarramah|Makkah]] to Minā.[^s2.245] The two mountains called al-Akhshabān are counted sometimes with Makkah and sometimes with Minā. They are identified as Abū Qubays and Quʿayqiʿān, or, it is said, rather as the red mountain overlooking there; Ibn Wahb held that they are the two mountains beneath al-ʿAqabah at Minā, above the mosque.[^s5.374] Minā is said to take its name from the blood that is poured there.[^musl694b]
 
 ## Before the Prophet's mission
 When Ibrāhīm ﵊ had proclaimed the pilgrimage, he and Ismāʿīl ﵊ came to Minā and prayed there from the noon prayer to that of dawn. After [[ʿArafāt|ʿArafah]] and Jamʿ they stoned at Jamrat al-ʿAqabah, slaughtered at the present place of sacrifice, shaved their heads and stayed the days of Minā stoning the pillars.[^s1.158][^s1.159] According to a report from Mujāhid, seventy-five prophets made the pilgrimage, each of whom circled the Kaʿbah and prayed in the mosque of Minā.[^s1.212]
@@ -56,7 +56,7 @@ On the Day of Sacrifice in [[Ḥajjat Abī Bakr al-Ṣiddīq|the pilgrimage led 
 On the day of *tarwiyah*, a Thursday, the Muslims set out for Minā in *iḥrām* for the pilgrimage. The Prophet ﷺ prayed there the noon, afternoon, sunset, night and dawn prayers, spent the night of Friday there, and left for ʿArafah after sunrise.[^musl1218][^s8.468] On the way back he gave the weak among the women and children, [[Sawdah bint Zamʿah|Sawdah]] and [[Umm Ḥabībah]] ﵄ among them, leave to go ahead from al-Muzdalifah to Minā before the crush.[^s8.472]
 
 ### The Day of Sacrifice
-Coming from al-Muzdalifah, where he had taken [[al-Faḍl b. al-ʿAbbās]] ﵁ up behind him, the Prophet ﷺ took the road that comes out at Jamrat al-ʿAqabah. He pelted it from his mount with seven pebbles, saying *Allāhu akbar* with each.[^musl1218][^s8.474] He said, "Take your rites, for I do not know whether I shall perform the pilgrimage after this one."[^musl1297] At the place of sacrifice he slaughtered sixty-three camels with his own hand, and [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ slaughtered the rest of the hundred.[^musl1218][^s8.476] He then had his head shaved, distributed the hair among the people and gave [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ that of the left side; in one narration it was given to Umm Sulaym.[^musl1305]
+Coming from al-Muzdalifah, where he had taken [[al-Faḍl b. al-ʿAbbās]] ﵁ up behind him, the Prophet ﷺ took the road that comes out at Jamrat al-ʿAqabah. He pelted it from his mount with seven pebbles, saying *Allāhu akbar* with each.[^musl1218][^s8.474] He said, "Take your rites, for I do not know whether I shall perform the pilgrimage after this one."[^musl1297] At the place of sacrifice he slaughtered sixty-three camels with his own hand, and [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ slaughtered the rest of the hundred.[^musl1218][^s8.476] He then had his head shaved and distributed the hair among the people. In one narration he gave [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ that of the left side, in another it was given to Umm Sulaym, and in another Abū Ṭalḥah received that of the right side.[^musl1305]
 
 He addressed the people, telling the [[al-Muhājirūn|Muhājirūn]] to camp to the right of the *qiblah*, the Anṣār to the left and the rest around them, and he taught them their rites; he was heard in their camps.[^s8.475] Standing between the *jamarāt*, he called the day "the day of the greater pilgrimage". He declared their blood, property and honour as inviolable as that day, that month and that land, called on Allāh to bear witness and bade the people farewell.[^bukh1742] He stood at Minā for people to question him. Those who had shaved before slaughtering, or slaughtered before pelting, were told to do what remained, "and there is no harm"; he gave that answer about everything done early or late.[^musl1306]
 
@@ -68,7 +68,7 @@ On the following days, when the sun had passed the meridian, he walked to the *j
 In the middle of these days he addressed the people again from his she-camel.[^s8.482] [[Sūrat al-Naṣr]] was revealed to him at Minā at that time, and he knew that this was the farewell.[^s8.482][^s12.229] In the year 10 AH men of [[Wafd Tujīb|the delegation of Tujīb]] also met him at Minā.[^s6.285]
 
 ### Departure
-On the Day of Sacrifice, while at Minā, he said that they would camp the next day at Khayf Banī Kinānah, where Quraysh and Kinānah [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|had sworn together upon unbelief]], meaning al-Muḥaṣṣab.[^bukh1590][^musl1314] On leaving Minā they stopped at al-Muḥaṣṣab.[^s8.484]
+On the Day of Sacrifice, while at Minā, he said that they would camp the next day at Khayf Banī Kinānah, where Quraysh and Kinānah [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|had sworn together upon unbelief]], meaning al-Muḥaṣṣab.[^bukh1590][^musl1314] He did not hurry away after two days but completed the stoning of all three days of *tashrīq*, then set out on Tuesday after the noon prayer for al-Muḥaṣṣab.[^s8.483]
 
 ## Rulings and merits
 - **Shortened prayer.** The Prophet ﷺ prayed two units (*rakʿahs*) at Minā, in the Farewell Pilgrimage too, when the people were more numerous and secure than ever.[^bukh1656][^musl696] Abū Bakr, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and, early in his caliphate, [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵃ did the same; ʿUthmān later prayed four.[^bukh1655][^musl694]
@@ -78,10 +78,11 @@ On the Day of Sacrifice, while at Minā, he said that they would camp the next d
 - **Days of eating and drinking.** He sent [[Kaʿb b. Mālik]] and Aws b. al-Ḥadathān ﵄ in the days of *tashrīq* to call out that none but a believer would enter Paradise and that the days of Minā are days of eating and drinking.[^musl1142] [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] ﵁ was seen going round Minā on a camel, announcing that the Prophet ﷺ forbade fasting on them.[^i1.409]
 
 ## Disputed points
-- **The ʿAqabah of the pledges.** Al-Muḥibb al-Ṭabarī thought it apparently the ʿAqabah after which the Jamrah is named; near it, on the left of the road from Makkah to Minā, is a ravine with a mosque that the Makkans knew as the Mosque of the Pledge, and the word may mean that rise. Another authority stated firmly that it is the ʿAqabah of the Jamrah.[^s3.195]
+- **The ʿAqabah of the first meeting.** Al-Muḥibb al-Ṭabarī thought it apparently the ʿAqabah after which the Jamrah is named; near it, on the left of the road from Makkah to Minā, is a ravine with a mosque that the Makkans knew as the Mosque of the Pledge, and the word may mean that rise. Another authority stated firmly that it is the ʿAqabah of the Jamrah.[^s3.195]
 - **The splitting of the moon.** Another report from Ibn Masʿūd says that it split at Makkah.[^bukh3869]
+- **The address on the camps.** [[Ibn Kathīr]] did not know whether the address in which the Prophet ﷺ assigned the camps came before he went to the House or after his return; it is also stated firmly that it came before.[^s8.475]
 - **The herald of the Farewell Pilgrimage.** The man sent to call out at Minā that these are days of eating, drinking and remembrance of Allāh was [[ʿAbdullāh b. Ḥudhāfah]]; it is also said that he was Kaʿb b. Mālik.[^s8.478]
-- **The noon prayer on the Day of Sacrifice.** Jābir reports that the Prophet ﷺ prayed it at Makkah;[^musl1218] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], that he returned and prayed it at Minā.[^s8.480] [[Ibn Kathīr]] allowed that he may have prayed at Makkah and then led his Companions again at Minā.[^s8.480]
+- **The noon prayer on the Day of Sacrifice.** Jābir reports that the Prophet ﷺ prayed it at Makkah, and so did [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂;[^musl1218][^s8.480] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] reports that he returned and prayed it at Minā. Ibn Ḥazm and others preferred the first report, Ibn al-Qayyim the second. Ibn Kathīr allowed that he may have prayed at Makkah and then led his Companions again at Minā.[^s8.480]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
@@ -135,6 +136,5 @@ On the Day of Sacrifice, while at Minā, he said that they would camp the next d
 [^s8.481]: *Subul al-Hudā*, 8:481.
 [^s8.482]: *Subul al-Hudā*, 8:482.
 [^s8.483]: *Subul al-Hudā*, 8:483.
-[^s8.484]: *Subul al-Hudā*, 8:484.
 [^s11.251]: *Subul al-Hudā*, 11:251.
 [^s12.229]: *Subul al-Hudā*, 12:229.
