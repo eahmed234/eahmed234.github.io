@@ -13,6 +13,11 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
 ```
 
+## Lubaybah
+
+- 2026-12-24 · rewrite · S2.361.03 — the print reads «لم أعدك إلا سآمة», perhaps a misprint; reading taken: as the ledger, he stopped only out of weariness.
+- 2026-12-24 · verify · I8.76.01–04 — entry 11016 (Jāriyah bint ʿAmr) does not name Lubaybah, though it matches her torment, her purchase and the clan in Ḥassān's report; reading taken: reported beside Ḥassān's form, without saying the two are one woman.
+
 The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were moved here on 2026-12-01.
 
 ## Maʾsāt Biʾr Maʿūnah
