@@ -450,6 +450,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Saʿd b. Abī Waqqāṣ
 
+- 2026-12-24 · verify · K3925.01 — the report names «سعد» with no nasab; reading taken: emigration stated from B11.284.01, and the arrival before the Prophet ﷺ given of "a Saʿd, with no further name"
+
 - 2026-12-15 · rewrite · I 3:62 — «وقيل ست. وقيل سبع. وقيل ثمان. والثاني أشهر» gives no tens and names no year; reading taken: tens understood from 51, and "the second" is 56
 - 2026-12-15 · ledger · I3.63.11 — «شريك … أخو بني عامر بن سعد … أن أباه» has no clear referent; reading taken: omitted from the note
 - 2026-12-15 · ledger · I3.63.03 — the speaker of «فقال: قطع الله يديك» is unnamed; reading taken: omitted from the note
