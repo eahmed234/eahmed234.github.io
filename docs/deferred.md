@@ -2668,3 +2668,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · B18.711.01 — «والمصنف الشيخ عماد الدين بن كثير» names him in the third person inside the matn; reading taken: it is Ibn Kathīr, "the author" as printed
 - 2026-12-24 · verify · B18.699.01 — «وختمت أنا وهو» names no object; reading taken: the note says they completed the Qurʾān, the setting being the Qurʾān school
 - 2026-12-24 · verify · S1.382.03 — «الحافظ في شرح الدرر», who rejects Ibn Kathīr's view on Ḥalīmah, is not named further on the page; reading taken: the rejection is reported with its ground and no speaker named (the Ḥalīmah note says Ibn Ḥajar)
+
+## Khuzaymah b. Mudrikah
+- 2026-12-24 · ledger · S1.287.12 — «وله من الذكور أربعة» is followed by five names, and «المكنى» lacks its complement; reading taken: the names as printed (the note to give no count), «المكنى» left as "al-mukannā"
+- 2026-12-24 · ledger · S1.286.08 — Kinānah's mother is given as ʿAwānah or Hind (1:286), against al-Balādhurī's Barrah bint Murr for Khuzaymah's sons (1:287); reading taken: each reported where the page puts it, not reconciled
+- 2026-12-24 · ledger · S1.291.01 — «خزيمة» in Ibn ʿAbbās's list of those who died upon Islam has no nasab; reading taken: as printed, not identified (S1.287.15 says it of Khuzaymah by the section's own placing)
+- 2026-12-24 · fix · S 1:287 (S1.287.12) — «أسد المكنى» may mean the Asad by whom Khuzaymah had his kunyah («به» not printed) rather than a byname; reading taken: the note says "Asad" alone, with no byname and no count of sons
