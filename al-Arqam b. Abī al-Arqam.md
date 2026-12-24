@@ -34,11 +34,11 @@ al-Arqam b. Abī al-Arqam ﵁ was one of the first Muslims. His house by [[al-�
 
 ## Name and family
 
-He was al-Arqam b. Abī al-Arqam, of [[Banū Makhzūm]]; his father's name was ʿAbd Manāf b. Asad b. ʿAbd Allāh b. ʿUmar b. Makhzūm.[^s11.377] Asad's kunyah was Abū Jundub.[^s2.307] Al-Arqam's own kunyah was Abū ʿAbd Allāh.[^i1.196] His mother was Tumāḍir bint Ḥidhyam al-Sahmiyyah; it is also said that she was a daughter of ʿAbd al-Ḥārith al-Khuzāʿiyyah.[^i1.197] He had a son, ʿUthmān, who transmitted from him, and a grandson, ʿAbd Allāh b. ʿUthmān.[^i1.197]
+He was al-Arqam b. Abī al-Arqam, of [[Banū Makhzūm]]; his father's name was ʿAbd Manāf b. Asad b. ʿAbd Allāh b. ʿUmar b. Makhzūm, and Asad's kunyah was Abū Jundub.[^s2.307] Al-Arqam's own kunyah was Abū ʿAbd Allāh.[^i1.196] His mother was Tumāḍir bint Ḥidhyam al-Sahmiyyah; it is also said that she was a daughter of ʿAbd al-Ḥārith al-Khuzāʿiyyah.[^i1.197] He had a son, ʿUthmān, who transmitted from him, and a grandson, ʿAbd Allāh b. ʿUthmān.[^i1.197]
 
 ## Islam and the house by al-Ṣafā
 
-Al-Arqam was among the first and foremost in Islam, and [[al-Bukhārī]] affirmed his Companionship.[^i1.197] It is said that he accepted Islam after ten others,[^i1.197] and also that he was the seventh of seven.[^b11.282] In an account of the Islam of [[ʿUthmān b. ʿAffān]] ﵁, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought al-Arqam the following day, together with [[ʿUthmān b. Maẓʿūn]], [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿAbd al-Raḥmān b. ʿAwf]] and Abū Salamah b. ʿAbd al-Asad ﵃, and they accepted Islam, joining those gathered with the Prophet ﷺ, thirty-eight men.[^b10.350]
+Al-Arqam was among the first and foremost in Islam, and [[al-Bukhārī]] affirmed his Companionship.[^i1.197] It is said that he accepted Islam after ten others,[^i1.197] and also that he was the seventh of seven.[^b11.282] In an account of the Islam of [[ʿUthmān b. ʿAffān]] ﵁, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought al-Arqam the following day, together with [[ʿUthmān b. Maẓʿūn]], [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿAbd al-Raḥmān b. ʿAwf]] and Abū Salamah b. ʿAbd al-Asad ﵃, and they accepted Islam and were among those gathered with the Prophet ﷺ, thirty-eight men in all.[^b10.350]
 
 The Prophet ﷺ entered al-Arqam's house and worshipped Allāh there in secret from his people, and a group entered with him.[^s2.319] He stayed in the house by al-Ṣafā until the Muslim men numbered forty, the last of them to accept Islam being [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁; when they had reached forty they went out.[^i1.197m]
 
@@ -48,7 +48,7 @@ Al-Arqam made the house an endowment, and his grandsons later sold it to Abū Ja
 
 Al-Arqam emigrated.[^s11.377] In the [[al-Muʾākhāh|brotherhood]] he was paired with Ṭalḥah b. Zayd al-Anṣārī.[^s3.366] He was present at Badr, Uḥud and all the other campaigns, and the Prophet ﷺ granted him a house in [[al-Madīnah al-Munawwarah|Madīnah]].[^i1.198]
 
-He also served as a scribe of the Prophet ﷺ.[^s11.377] He wrote the document for ʿAbd Yaghūth b. Waʿlah al-Ḥārithī, which confirmed to him the land and palms he held when he accepted Islam, so long as he performed the prayer and gave the zakāh. He also wrote one granting ʿĀṣim b. al-Ḥārith al-Ḥārithī *najmah* of Rākis, in which no one was to dispute his right, and one for al-Ajabb, a man of [[Banū Sulaym]], granting him Fālis.[^s11.377]
+He also served as a scribe of the Prophet ﷺ.[^s11.377] He wrote the document for ʿAbd Yaghūth b. Waʿlah al-Ḥārithī, which confirmed to him the land and palms he held when he accepted Islam, so long as he performed the prayer, gave the zakāh and gave the fifth of the spoils of raiding. He also wrote one granting ʿĀṣim b. al-Ḥārith al-Ḥārithī *najmah* of Rākis, in which no one was to dispute his right, and one for al-Ajabb, a man of [[Banū Sulaym]], granting him Fālis.[^s11.377]
 
 ## His ḥadīth
 
