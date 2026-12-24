@@ -15,31 +15,49 @@ tags:
   - sahaba
   - hadith
   - unverified
-author: "[[Ibn Ḥajar al-ʿAsqalānī|al-Ḥāfiẓ Shihāb al-Dīn Aḥmad b. ʿAlī b. Ḥajar al-ʿAsqalānī]] (d. 852 AH / 1449 CE)"
+author: "[[Ibn Ḥajar al-ʿAsqalānī|Aḥmad b. ʿAlī b. Ḥajar al-ʿAsqalānī]] (d. 852 AH)"
 volumes: 8 volumes
 edition: "Dār al-Kutub al-ʿIlmiyyah (Beirut, 1415 AH / 1995 CE), edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd & ʿAlī Muʿawwaḍ"
-digital_text: "isabah.jsonl (12,419 numbered biographical entries across 8 volumes, conforming to Dār al-Kutub al-ʿIlmiyyah print pagination)"
 ---
 
 # al-Iṣābah fī Tamyīz al-Ṣaḥābah (الإصابة في تمييز الصحابة)
-*The Definitive Biographical Encyclopedia of the Companions of the Prophet ﷺ*
 
-> [!NOTE] Canonical Reference of this Wiki
-> Alongside *[[Subul al-Hudā war-Rashād]]*, *al-Iṣābah* serves as the co-equal canonical foundation for every Companion biography and prosopographical node across this knowledge graph. All biographical details—lineage, kinships, conversions, campaign participations, and deaths—are verified directly against its eight volumes and biographical entries.
+*Ibn Ḥajar's register of the Companions of the Prophet ﷺ*
 
-## 1. Author & Scholarly Stature
-Authored by the preeminent *Amīr al-Muʾminīn fī al-Ḥadīth*, **[[Ibn Ḥajar al-ʿAsqalānī]]** (d. 852 AH in Cairo). He spent over four decades researching, refining, and cross-referencing early registers—including the works of Ibn Saʿd, al-Bukhārī, Ibn ʿAbd al-Barr (*al-Istīʿāb*), Ibn al-Athīr (*Usd al-Ghābah*), and Ibn Qāniʿ—to produce the most comprehensive and critical biographical encyclopedia of the Ṣaḥābah in Islamic history.
+**Al-Iṣābah fī Tamyīz al-Ṣaḥābah** is a book by [[Ibn Ḥajar al-ʿAsqalānī]] that sets out who was a Companion of the Prophet ﷺ and who was not.[^i1.153][^i1.154] He worked on it for nearly forty years, from 809 to 847 AH.[^i1.123] It is one of the five books from which every entry of this wiki is written, and the main one for a Companion's name, lineage and dates.
 
-## 2. Structure & Classification System
-Ibn Ḥajar organized the encyclopedia alphabetically across eight volumes, dividing each letter into four rigorous analytical categories (*aqṣām*):
-- **Qism I**: Those whose companionship is established through sound prophetic reports, eyewitness accounts, or reliable historical consensus.
-- **Qism II**: Those born during the lifetime of the Prophet ﷺ who were children or infants when he passed away, including those brought to him for blessing (*taḥnīk*).
-- **Qism III**: The *Mukhaḍramūn*—those who lived during the Jāhiliyyah and embraced Islam during the Prophet's lifetime, but did not have the honor of meeting him ﷺ in person.
-- **Qism IV**: Those mistakenly included among the Companions by earlier authors due to scribal corruptions, lineage confusions, or weak transmissions, which Ibn Ḥajar systematically rectifies.
+## Why it was written
 
-## 3. Integral Role in the Knowledge Graph
-In *[[Subul al-Hudā war-Rashād]]*, Imām al-Ṣāliḥī constantly relies upon *al-Iṣābah* to adjudicate differences in lists of veterans (such as the roster of **[[Ahl Badr]]**), to identify combatants in single duels, and to corroborate transmission chains.
+Ibn Ḥajar counted telling the Companions apart from those who came after them among the greatest branches of the knowledge of ḥadīth.[^i1.153] The first he knew to have written a book on it was [[al-Bukhārī]].[^i1.153] Ibn ʿAbd al-Barr called his own book *al-Istīʿāb* because he thought it took in all that was in the books before him, yet he missed a great deal. Ibn al-Athīr's *Usd al-Ghābah* gathered many of the earlier works, but it followed them in mixing in people who were not Companions, and it left many of their errors unremarked.[^i1.154]
+
+Searching further, Ibn Ḥajar found many names that were in none of these. Even so, he wrote, all of them together did not reach a tenth of the Companions, going by the saying of Abū Zurʿah al-Rāzī that more than a hundred thousand men and women had seen the Prophet ﷺ and heard from him by the time he died.[^i1.154] Their names are hidden because most of them were Bedouin, and most attended the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^i1.155]
+
+## Who counts as a Companion
+
+The soundest definition he came upon is that a Companion is one who met the Prophet ﷺ believing in him and died upon Islam. It takes in those whose company with him was long or short, those who narrated from him and those who did not, those who fought beside him and those who did not, and those who could not see him because of something such as blindness. It leaves out anyone who met him as an unbeliever and accepted Islam later without meeting him again.[^i1.158]
+
+## The four sections
+
+The book is arranged by letter, and each letter is divided into four sections.[^i1.155]
+
+The first is for those whose companionship is reported, by themselves or by others, whether the chain is sound, good or weak, or who are mentioned in a way that shows it. Ibn Ḥajar marks the difference in each entry, so a place in this section does not by itself mean that the report is sound. The second is for children born to Companions in the Prophet's ﷺ lifetime who had not reached the age of discernment when he died. They are added because it is most likely that he saw them.[^i1.155]
+
+The third is for those who lived in both the Jāhiliyyah and Islam and of whom no report says that they met the Prophet ﷺ or saw him, whether or not they accepted Islam in his lifetime. By agreement of the scholars of ḥadīth they are not Companions.[^i1.156] The fourth is for those whom earlier books listed by mistake, with the mistake explained, and only where it is clear. Ibn Ḥajar knew of no one who had done this before him.[^i1.156][^i1.157]
+
+## Its unfinished state
+
+Ibn Ḥajar wrote the book in draft three times and kept adding to it.[^i1.123][^i1.124] It was not completed in its final form: the chapter he planned on unnamed persons is missing from the printed editions, though the text refers forward to it.[^i1.124] Some places were left blank.[^i1.125]
 
 ## References
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993.
-2. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995.
+
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^i1.123]: *al-Iṣābah*, 1:123, editors' introduction (taḥqīq).
+[^i1.124]: *al-Iṣābah*, 1:124, editors' introduction (taḥqīq).
+[^i1.125]: *al-Iṣābah*, 1:125, editors' introduction (taḥqīq).
+[^i1.153]: *al-Iṣābah*, 1:153, the author's introduction.
+[^i1.154]: *al-Iṣābah*, 1:154, the author's introduction.
+[^i1.155]: *al-Iṣābah*, 1:155, the author's introduction.
+[^i1.156]: *al-Iṣābah*, 1:156, the author's introduction.
+[^i1.157]: *al-Iṣābah*, 1:157, the author's introduction.
+[^i1.158]: *al-Iṣābah*, 1:158, the author's introduction.
