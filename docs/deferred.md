@@ -2348,6 +2348,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I1.418.08–09 — it is unmarked where Abū ʿAlī al-Ṭūsī's words end; reading taken: only the name and byname (I1.418.07) are given as al-Ṭūsī's
 - 2026-12-24 · ledger · B11.611.04 — the death is listed under the year 62 (al-Bidāyah), against 63 (I1.418.10, from Ibn Saʿd) and «62 or 63» (S4.9.03, taḥqīq); reading taken: both years reported, no year tag chosen between them
 - 2026-12-24 · verify · S11.253.12 — «فجاء بريدة وإنسان آخر» (the Prophet ﷺ leaning on them in his last illness) gives no nasab; reading taken: not used in the note
+## al-Ṣāliḥī
+- 2026-12-24 · ledger · S1.3.02 — the line giving his name and honorifics is by someone who calls him «شيخنا», not named; reading taken: an opening line by another, no writer named
+- 2026-12-24 · ledger · S1.61.01 — it is not said who left out the remaining chapter headings («وأسقطت ذكر بقية الأبواب لكثرتها»); reading taken: as printed, no one named
+- 2026-12-24 · ledger · S1.3.02 — the old note cites the editors' introduction (Muqaddimah pp. 38–40) for his nisbah al-Ṣāliḥī, laqab, life, works and death in 942; 1:1–2 are not in the source file and 1:3–5 give none of these; reading taken: the ledger holds only what 1:3–67 print
 
 ## Mālik b. Sinān
 - 2026-12-24 · verify · S 4:245 — tanbīh 12 prints «شرب أبي سعيد الخدري دم النبي», giving to Abū Saʿīd what S 4:200 and I 5:538 give to his father Mālik; reading taken: the note says Mālik
@@ -2760,3 +2764,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Suhaylī
 - 2026-12-24 · ledger · B16.574.03 — «أنه أملى عليه نسبه»: the pronouns do not say who dictated the lineage to whom; reading taken: Ibn Khallikān related from Ibn Diḥyah "that he dictated his lineage to him", no names put to the pronouns
+## al-Ṣāliḥī
+- 2026-12-24 · rewrite · S 1:3–5 — the death year 942 AH, the laqab Shams al-Dīn and al-Shaʿrānī's account come from the editors' introduction, which is not in the source files (1:1–2 missing), and no page read gives them; reading taken: all left out of the note (the hub and «Subul al-Hudā war-Rashād» still give them)
