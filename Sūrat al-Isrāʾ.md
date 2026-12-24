@@ -68,7 +68,7 @@ It is also reported that the Prophet ﷺ had letters headed "In the name of All�
 
 Of verse 57, on those who are called upon and themselves seek nearness to their Lord, Ibn Masʿūd ﵁ said that some people used to worship some of the jinn; the jinn accepted Islam while these people held to their religion.[^bukh4714] In another report they were a group of Arabs, who did not know that the jinn had become Muslims.[^musl3030]
 
-Of the dawn recitation in verse 78, the Prophet ﷺ said that the angels of the night and of the day meet at the dawn prayer.[^bukh4717] The "praised station" of verse 79 is, as [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ explained it, the day when the intercession ends with the Prophet ﷺ.[^bukh4718]
+The Prophet ﷺ said that the angels of the night and of the day meet at the dawn prayer, and [[Abū Hurayrah]] ﵁ connected this with the dawn recitation in verse 78.[^bukh4717] The "praised station" of verse 79 is, as [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ explained it, the day when the intercession ends with the Prophet ﷺ.[^bukh4718]
 
 ## Tabūk (17:76–80)
 
