@@ -36,7 +36,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:38
 # ʿUthmān b. Maẓʿūn (عثمان بن مظعون)
 *Early Muslim and the first of the Muhājirūn to die in al-Madīnah*
 
-ʿUthmān b. Maẓʿūn ﵁, Abū al-Sāʾib, was one of the early Muslims. He emigrated to [[Abyssinia|al-Ḥabashah]], was present at [[Ghazwat Badr al-Kubrā|Badr]], and was the first of the [[al-Muhājirūn|Muhājirūn]] to die in [[al-Madīnah al-Munawwarah|al-Madīnah]].[^bukh1243][^i4.381][^i4.382]
+ʿUthmān b. Maẓʿūn ﵁, Abū al-Sāʾib, was one of the early Muslims. He emigrated to [[Abyssinia|al-Ḥabashah]], was present at [[Ghazwat Badr al-Kubrā|Badr]], and was the first of the [[al-Muhājirūn|Muhājirūn]] to die in [[al-Madīnah al-Munawwarah|al-Madīnah]].[^bukh1243][^i4.381][^i4.382] He wished to take up celibacy, and the Prophet ﷺ forbade him.[^bukh5073][^musl1402]
 
 ## Lineage and family
 
@@ -54,7 +54,7 @@ The returning Muslims met severe harm from their clans. ʿUthmān saw what the c
 
 ʿUthmān then sat in a gathering of Quraysh where Labīd b. Rabīʿah, not yet a Muslim, was reciting poetry. When Labīd said that everything other than Allāh is vain, ʿUthmān agreed; when he went on to say that every delight must pass away, ʿUthmān told him that he had lied, for the delight of Paradise does not pass away. A quarrel followed, and a man of the gathering struck ʿUthmān's eye and turned it green. Al-Walīd remarked that his eye need not have suffered this had he stayed under his protection. ʿUthmān answered that his sound eye was in need of what had befallen the other, for the sake of Allāh, and that he was under the protection of One mightier and more powerful. He declined al-Walīd's offer to take him back.[^s2.367][^i4.381]
 
-He is also named among the emigrants of the second emigration to al-Ḥabashah.[^s2.403] A report of [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] with a *ḥasan* chain names him among the some eighty men whom the Prophet ﷺ sent to the Najāshī.[^s2.402]
+He is also named among the emigrants of the second emigration to al-Ḥabashah.[^s2.396][^s2.403] A report of [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] with a *ḥasan* chain names him among the some eighty men whom the Prophet ﷺ sent to the Najāshī.[^s2.402]
 
 ## Al-Madīnah
 
@@ -64,13 +64,13 @@ According to a report of al-Ḥasan, ʿUthmān was a fastidious man. While the m
 
 ## Refusal of celibacy
 
-ʿUthmān wished to give up marriage for worship (*tabattul*), and the Prophet ﷺ forbade him. [[Saʿd b. Abī Waqqāṣ]] ﵁ said that had he permitted it, "we would have had ourselves castrated."[^bukh5073][^musl1402] In another report ʿUthmān said that being without a wife on the military expeditions was hard for him and asked leave to be castrated; the Prophet ﷺ refused and told him to keep to fasting.[^i4.382]
+ʿUthmān wished to take up celibacy (*tabattul*), and the Prophet ﷺ forbade him. [[Saʿd b. Abī Waqqāṣ]] ﵁ said that had he permitted it, "we would have had ourselves castrated."[^bukh5073][^musl1402] In another report ʿUthmān said that being without a wife on the military expeditions was hard for him and asked leave to be castrated; the Prophet ﷺ refused and told him to keep to fasting.[^i4.382]
 
 ## Death
 
-ʿUthmān fell ill in the house of Umm al-ʿAlāʾ, and they nursed him until he died. After he had been washed and shrouded in his garments the Prophet ﷺ came in. Umm al-ʿAlāʾ said, "Allāh's mercy be on you, Abū al-Sāʾib; my testimony about you is that Allāh has honoured you." The Prophet ﷺ asked her how she knew that Allāh had honoured him, and said: "As for him, the certainty has come to him, and by Allāh I hope good for him; by Allāh I do not know, though I am the Messenger of Allāh, what will be done with me." She said that she would never again vouch for anyone.[^bukh1243] In another wording he said "what will be done with him". She later saw in her sleep a flowing spring belonging to ʿUthmān and told the Prophet ﷺ, who said that it was his deeds,[^bukh2687] flowing for him.[^bukh7018]
+ʿUthmān fell ill in the house of Umm al-ʿAlāʾ, and they nursed him until he died.[^bukh2687] After he had been washed and shrouded in his garments the Prophet ﷺ came in. Umm al-ʿAlāʾ said, "Allāh's mercy be on you, Abū al-Sāʾib; my testimony about you is that Allāh has honoured you." The Prophet ﷺ asked her how she knew that Allāh had honoured him, and said: "As for him, the certainty has come to him, and by Allāh I hope good for him; by Allāh I do not know, though I am the Messenger of Allāh, what will be done with me." She said that she would never again vouch for anyone.[^bukh1243] In another wording he said "what will be done with him". She later saw in her sleep a flowing spring belonging to ʿUthmān and told the Prophet ﷺ, who said that it was his deeds,[^bukh2687] flowing for him.[^bukh7018]
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that the Prophet ﷺ kissed ʿUthmān after his death, weeping, his eyes shedding tears.[^i4.382] He died in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]], after being present at Badr. He was the first of the Muhājirūn to die in al-Madīnah and the first of them to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i4.382] Who was the first of all to be buried there is disputed: the Anṣār say [[Asʿad b. Zurārah]] ﵁, and the Muhājirūn say ʿUthmān.[^i1.209] [[Khārijah b. Zayd]] recalled that when he was a youth in the time of [[ʿUthmān b. ʿAffān]] ﵁, the best leaper among them was the one who could clear the grave of ʿUthmān b. Maẓʿūn.[^bukh1360]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that the Prophet ﷺ kissed ʿUthmān after his death, weeping, his eyes shedding tears.[^i4.382] He died in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]], after being present at Badr. He was the first of the Muhājirūn to die in al-Madīnah and the first of them to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i4.382] Who was the first of all to be buried there is disputed: the Anṣār say [[Asʿad b. Zurārah]] ﵁, and the Muhājirūn say ʿUthmān.[^i1.209] Khārijah b. Zayd recalled that when he was a youth in the time of [[ʿUthmān b. ʿAffān]] ﵁, the best leaper among them was the one who could clear the grave of ʿUthmān b. Maẓʿūn.[^bukh1360]
 
 A woman mourned him in verse, calling on her eye to weep without ceasing over his loss. When Ibrāhīm, the son of the Prophet ﷺ, died, he said: "Join our righteous predecessor, ʿUthmān b. Maẓʿūn."[^i4.382] A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] has him say similar words at the death of his daughter [[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂. Al-Wāqidī considers this a mistake, since it is established that Ruqayyah died at the time of Badr; the report may concern another daughter, or the Prophet ﷺ may have visited her grave after returning from Badr.[^i8.138]
 
@@ -92,6 +92,7 @@ A woman mourned him in verse, calling on her eye to weep without ceasing over hi
 [^s2.364]: *Subul al-Hudā*, 2:364.
 [^s2.367]: *Subul al-Hudā*, 2:367.
 [^s2.368]: *Subul al-Hudā*, 2:368.
+[^s2.396]: *Subul al-Hudā*, 2:396.
 [^s2.402]: *Subul al-Hudā*, 2:402, from Aḥmad, cited from *Fatḥ al-Bārī*.
 [^s2.403]: *Subul al-Hudā*, 2:403.
 [^s3.336]: *Subul al-Hudā*, 3:336, from al-Bayhaqī, from al-Ḥasan.
