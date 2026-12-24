@@ -40,7 +40,7 @@ The tribe descends from Saʿd b. Bakr b. Hawāzin.[^s1.378] Hawāzin was the son
 
 Ḥalīmah described their land as the most barren she knew, yet her flock came back from grazing full of milk while the flocks of her people returned hungry.[^s1.387] The Prophet ﷺ had as a foster-brother her son ʿAbdullāh b. al-Ḥārith, and as a foster-sister al-Shaymāʾ, who helped her mother look after him.[^s1.380] It was while he was among Banū Saʿd that [[Shaqq al-Ṣadr|his chest was opened]]; in the account of Anas, the boys ran to his wet-nurse saying that he had been killed.[^s2.59][^musl161] Ḥalīmah then returned him to his mother.[^s1.390] His age at that return is given as four, five or six years.[^s1.391]
 
-It is reported that the Prophet ﷺ said: "My Lord taught me manners and taught me well, and I was brought up among Banū Saʿd."[^s2.93] The chain of this report is very weak.[^s2.93n]
+It is reported that the Prophet ﷺ said: "My Lord taught me manners and taught me well, and I was brought up among Banū Saʿd."[^s2.93] The chain of this report is very weak, though its meaning is sound.[^s2.93n]
 
 ## The raid on Fadak
 
@@ -66,7 +66,7 @@ The year of his coming is disputed: [[al-Wāqidī]] and others place it in the y
 
 [^bukh63]: *Ṣaḥīḥ al-Bukhārī*, no. 63.
 [^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
-[^s1.377]: *Subul al-Hudā*, 1:377.
+[^s1.377]: *Subul al-Hudā*, 1:377, from Ibn Saʿd.
 [^s1.378]: *Subul al-Hudā*, 1:378.
 [^s1.380]: *Subul al-Hudā*, 1:380.
 [^s1.386]: *Subul al-Hudā*, 1:386.
@@ -78,7 +78,7 @@ The year of his coming is disputed: [[al-Wāqidī]] and others place it in the y
 [^s2.93]: *Subul al-Hudā*, 2:93.
 [^s2.93n]: *Subul al-Hudā*, 2:93 n. 1 (taḥqīq).
 [^s5.310]: *Subul al-Hudā*, 5:310.
-[^s5.333]: *Subul al-Hudā*, 5:333.
+[^s5.333]: *Subul al-Hudā*, 5:333, from al-Wāqidī.
 [^s5.375]: *Subul al-Hudā*, 5:375.
 [^s5.390]: *Subul al-Hudā*, 5:390.
 [^s5.392]: *Subul al-Hudā*, 5:392.
