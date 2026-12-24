@@ -33,7 +33,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 375–397)"
 
 ## Lineage and family
 
-[[Ibn Isḥāq]] gives her lineage as Ḥalīmah bint Abī Dhuʾayb ʿAbdullāh b. Sijnah b. Rizām b. Nāṣirah b. Fuṣayyah b. Saʿd b. Bakr b. [[Banū Hawāzin|Hawāzin]].[^s1.378] Her kunyah was Umm Kabshah.[^s1.378] She was of high standing among Banū Saʿd, one of the noble women of her people.[^s1.394]
+[[Ibn Isḥāq]] gives her lineage as Ḥalīmah bint Abī Dhuʾayb b. ʿAbdullāh b. Sijnah b. Rizām b. Nāṣirah b. Fuṣayyah b. Saʿd b. Bakr b. [[Banū Hawāzin|Hawāzin]].[^s1.378] Her kunyah was Umm Kabshah.[^s1.378] She was of high standing among Banū Saʿd, one of the noble women of her people.[^s1.394]
 
 Her husband, the Prophet's ﷺ father through nursing, was al-Ḥārith b. ʿAbd al-ʿUzzā,[^s1.378] whose kunyah was Abū ʿAbdillāh.[^s1.384] Her son ʿAbdullāh b. al-Ḥārith was the one who shared her milk with the Prophet ﷺ; according to another report his name was Ḍamrah. Her daughter al-Shaymāʾ used to look after the child along with her mother. Her name is given as Khidhāmah, Judāmah or Ḥudhāfah, the last being held correct by al-Khushanī.[^s1.380] Ḥafṣ b. al-Ḥārith and Umayyah bint al-Ḥārith are also named among his brothers and sisters through nursing.[^s1.380] Ḥafṣ was Ḥalīmah's son, and a report of his from his mother has come down.[^i2.85]
 
@@ -53,7 +53,7 @@ When Ḥalīmah put him in her lap her breasts gave him what milk Allāh willed;
 
 Some Jews who passed by, when she asked them about the child, urged one another to kill him, and asked whether he was an orphan. She answered, "No, this is his father and I am his mother," and they said that had he been an orphan they would have killed him.[^s1.387] At the market of ʿUkāẓ a soothsayer cried, "Kill this boy, for he will have dominion!" and she slipped away with him.[^s1.387]
 
-When he reached two years he was weaned; he grew as no other boys did, and was as though four years old.[^s1.387][^s1.388] They brought him to his mother on a visit, though they were most eager to take him back. On the way, at the valley of al-Surar, some Abyssinians saw the seal of prophethood between his shoulders and a redness in his eyes and declared him a prophet. They asked Āminah to leave him with them for the year, fearing for him the pestilence of Makkah, and pressed her until she agreed.[^s1.388] Passing Dhū al-Majāz on the way back, she had again to slip away with him when a diviner called on the Arabs to kill him.[^s1.388]
+When he reached two years he was weaned; he grew as no other boys did, and was as though four years old.[^s1.387][^s1.388] They brought him to his mother on a visit, though they were most eager to take him back. On the way, at the valley of al-Surar, some Abyssinians saw the seal of prophethood between his shoulders and a redness in his eyes and declared him a prophet. When they reached his mother, Ḥalīmah and those with her asked Āminah to leave him with them for the year, fearing for him the pestilence of Makkah, and pressed her until she agreed.[^s1.388] Passing Dhū al-Majāz on the way back, she had again to slip away with him when a diviner called on the Arabs to kill him.[^s1.388]
 
 ## The splitting of his chest
 
