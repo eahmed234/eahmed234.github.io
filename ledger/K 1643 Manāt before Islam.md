@@ -2,7 +2,7 @@
 
 - pages read: K 1643, K 4861 and M 1277 in full.
 - taḥqīq: M 1277, editor's notes on «إساف ونائلة».
-- feeds: Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt
+- feeds: Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt, al-Marwah
 - skipped: the rest of the reports on the saʿy between al-Ṣafā and al-Marwah that does not concern Manāt.
 - unsettled: none.
 
@@ -51,3 +51,11 @@ Manāt was an idol that ʿAmr b. Luḥayy had set up on the side of the sea at a
 ### M1277.04 · taḥqīq · khilāf
 > وكانت الأزد وغسان تهل له بالحج. وقال ابن الكلبي: مناة صخرة لهذيل بقديد
 Al-Azd and Ghassān used to enter iḥrām for it for the ḥajj; Ibn al-Kalbī said: Manāt was a rock belonging to Hudhayl at Qudayd.
+
+### M1277.05 · taḥqīq · gloss
+> هما علمان للجبلين بمكة
+(Editor, on «al-Ṣafā and al-Marwah are among the rites of Allāh»:) they are the proper names of the two mountains in Makkah.
+
+### M1277.06 · taḥqīq · gloss
+> والمرو الحجارة البيض، الواحدة مروة. وسمي، بالواحد، الجبل المعروف بمكة
+*Marw* is white stones, one of which is a *marwah*; the well-known mountain in Makkah was named with the singular.
