@@ -3025,3 +3025,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Dhū al-Ḥulayfah
 - 2026-12-24 · verify · S8.451.18 — «دون الروسة عن يمين الطريق» looks like K 487's «دون الرويثة، عن يمين الطريق», said of another tree; K 484 has no such phrase; reading taken: the note gives the tree only as at the spot of the mosque (K 484)
+
+## Sūrat al-Fatḥ
+- 2026-12-24 · ledger · M1786.03 — the print has «آية», singular, for a passage the same report gives as al-Fatḥ 1–5; reading taken: the entry keeps "a verse", as printed
