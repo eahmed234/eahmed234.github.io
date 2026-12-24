@@ -13,51 +13,46 @@ tags:
   - unverified
 kunya: Abū Zuhrah
 parents: "[[Murrah b. Kaʿb]]"
-children: "[[Quṣayy b. Kilāb]], Zuhrah (al-Mughīrah)"
+mother: "Hind, or Nuʿm, bint Surayr b. Thaʿlabah; in another account Daʿd bint Shurayd of Kindah"
 spouse: "Fāṭimah bint Saʿd b. Sayl"
-mother: "Hind, or Naʿm, bint Surayr b. Thaʿlabah"
-relation: "Grandfather of the Prophet ﷺ through his mother, [[Āminah bint Wahb]], via his son Zuhrah"
+children:
+  - "[[Quṣayy b. Kilāb]]"
+  - Zuhrah (al-Mughīrah)
+relation: "Forefather of the Prophet ﷺ through Quṣayy, and through Zuhrah on the side of his mother [[Āminah bint Wahb]]"
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 276–277)"
 ---
 
 # Kilāb b. Murrah (كلاب بن مرة)
-*Ḥakīm b. Murrah — Grandfather of the Prophet ﷺ Through Both His Sons*
+*Forefather of the Prophet ﷺ, father of Quṣayy and Zuhrah*
 
-## 1. Name
-His true given name was **Ḥakīm**, also read **al-Ḥakīm**, or **al-Muhadhdhab**, or **ʿUrwah** — the
-book records these on the authority of al-Jawwānī. *Kilāb* itself is a title: al-Suhaylī derives it
-either from *al-mukālabah*, ferocity in contest (as in *kālabtu al-ʿaduww*, "I fought the enemy
-fiercely"), or from *kilāb*, "dogs," as an emphatic name for abundance, the way men were also named
-*Sibāʿ* ("beasts of prey") or *Anmār* ("panthers"). A second account holds he was devoted to hunting
-with hounds and kept a great many, so that when he passed by with them people said, *"this is the
-pack of the son of Murrah"* — and the title stayed. Ibn Diḥyah records the pre-Islamic custom of
-naming sons with harsh names (*Kilāb*, *Dhiʾb* — "wolf") and slaves with pleasant ones (*Marzūq*,
-*Rabāḥ*) — Abū al-Duqaysh explained it as choosing fearsome names for sons because a son is a weapon
-prepared against one's enemies (*Subul al-Hudā*, 1:276).
+Kilāb b. Murrah b. Kaʿb b. Luʾayy was a forefather of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ on both sides. The Prophet's ﷺ paternal line runs through Kilāb's son [[Quṣayy b. Kilāb|Quṣayy]], and the line of his mother, [[Āminah bint Wahb]], through Kilāb's son Zuhrah.[^s1.239] His *kunyah* was Abū Zuhrah, and he was the first to place adorned swords at the Kaʿbah.[^s1.277]
 
-## 2. Kunyah, Mother, and Marriage
-His kunyah was **Abū Zuhrah**. His mother was **Hind**, also given as **Naʿm**, **bint Surayr b.
-Thaʿlabah**. He married **Fāṭimah bint Saʿd b. Sayl**, whose own father was **the first to ornament
-swords with silver and gold** — Saʿd b. Sayl gave two such ornamented swords as part of his daughter's
-dowry, and Kilāb **placed them in the treasury of the Kaʿbah** (*Subul al-Hudā*, 1:277).
+## Name
+His name was Ḥakīm; it is also given as al-Ḥakīm, al-Muhadhdhab or ʿUrwah.[^s1.276] Al-Muḥibb b. al-Hāʾim judged the first of these names correct, and a verse of one of the Arabs runs: "Ḥakīm b. Murrah became lord of mankind by giving bounty freely and withholding harm."[^s1.277]
 
-## 3. Two Sons, One the Prophet's ﷺ Direct Ancestor, the Other His Maternal Great-Ancestor
-Kilāb had **two sons: [[Quṣayy b. Kilāb|Quṣayy]] and Zuhrah**. Al-Ṣāliḥī states plainly:
+There are two explanations of the name *Kilāb*. [[al-Suhaylī|Al-Suhaylī]] derives it either from *mukālabah*, fierce contention with an enemy, or from *kilāb*, the plural of *kalb* (dog), used to signify abundance, as men were also named Sibāʿ (beasts of prey) and Anmār (leopards). According to the other explanation, he was devoted to hunting with dogs and kept a great many, so that when he passed people with them it was said, "These are the dogs of Ibn Murrah", and the nickname stayed with him.[^s1.276]
 
-> «وَهُوَ جَدُّ النَّبِيِّ ﷺ كَمَا تَقَدَّمَ مِنْ قِبَلِ أُمِّهِ»
-> *"And he [Kilāb] is the grandfather of the Prophet ﷺ, as stated previously, through his mother."*
-> (*Subul al-Hudā*, 1:277)
+On the custom of giving such names, a Bedouin, Abū al-Duqaysh, was asked why the Arabs gave their sons the worst names, such as Kilāb and Dhiʾb (wolf), and their slaves the best. He answered: "We name our sons for our enemies and our slaves for ourselves." It is also said that the purpose was to ward off evil from the sons.[^s1.276]
 
-**[[Ibn Ḥajar al-ʿAsqalānī]]** is cited on Zuhrah's own given name: *"the well-known position among
-the genealogists is that Zuhrah is a man's name; Ibn Qutaybah stood alone in claiming it was a
-woman's name, and this is refuted by the leading imām of genealogy, Hishām b. al-Kalbī, [who says]
-Zuhrah's own name was **al-Mughīrah**."* Al-Suhaylī adds that what Ibn Qutaybah said is *"denounced and
-unknown"* (*Subul al-Hudā*, 1:277). Zuhrah is the ancestor of **[[Banū Zuhrah]]** and, through them,
-of the Prophet's ﷺ mother **[[Āminah bint Wahb]]** — so Kilāb stands as the Prophet's ﷺ ancestor
-through his father twice over, in a sense: once directly through Quṣayy, and once as the
-great-ancestor of his own mother through Zuhrah.
+## Family
+His father was [[Murrah b. Kaʿb]]. Murrah's other sons were Tamīm, of whose clan were [[Abū Bakr al-Ṣiddīq]] and [[Ṭalḥah b. ʿUbaydillāh]] ﵄, and Yaqaẓah, the ancestor of [[Banū Makhzūm]].[^s1.278]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 276 (name, kunyah as related to the dog-name accounts).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 277 (mother, marriage, the swords, his two sons, and
-   Ibn Ḥajar on Zuhrah's true name).
+Kilāb's mother was Hind, or by another report Nuʿm, bint Surayr b. Thaʿlabah; al-Balādhurī held Hind to be the better established.[^s1.277] In another account his mother was Daʿd bint Shurayd b. Thaʿlabah of Kindah, though it is also said that Daʿd was his grandmother, the mother of Hind.[^s6.403]
+
+He married Fāṭimah bint Saʿd b. Sayl, who bore him Zuhrah and Quṣayy.[^s1.273] Zuhrah was a man, according to the well-known view of the genealogists. Ibn Qutaybah alone claimed that it was a woman's name. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this on the statement of the genealogist Hishām b. al-Kalbī that Zuhrah's name was al-Mughīrah, and al-Suhaylī also dismisses Ibn Qutaybah's claim.[^s1.277]
+
+## The swords at the Kaʿbah
+Kilāb was the first to place adorned swords at the Kaʿbah. Fāṭimah's father, Saʿd b. Sayl, gave him two such swords along with her, and Kilāb put them in the treasury of the Kaʿbah.[^s1.277] It is said that Saʿd was the first to adorn swords with silver and gold.[^s1.273]
+
+## Death
+Kilāb died while Quṣayy was still small. Fāṭimah then married Rabīʿah b. Ḥarām, who took her away with the young Quṣayy. When Quṣayy was later taunted as a stranger among Rabīʿah's family, his mother told him: "You are the son of Kilāb b. Murrah, and your people are at [[Makkah al-Mukarramah|Makkah]], by the Sacred House." He then returned there.[^s1.273]
+
+## References
+- *[[Subul al-Hudā war-Rashād]]*, al-Ṣāliḥī.
+
+[^s1.239]: *Subul al-Hudā*, 1:239.
+[^s1.273]: *Subul al-Hudā*, 1:273, largely from al-Rushāṭī.
+[^s1.276]: *Subul al-Hudā*, 1:276, citing al-Suhaylī, al-Jawwānī and others.
+[^s1.277]: *Subul al-Hudā*, 1:277.
+[^s1.278]: *Subul al-Hudā*, 1:278.
+[^s6.403]: *Subul al-Hudā*, 6:403.
