@@ -49,7 +49,7 @@ The Prophet ﷺ consulted his Companions about going on beyond Tabūk towards Da
 
 When the Prophet ﷺ resolved to march from Tabūk, the army had run very short of food.[^s5.463] The people asked leave to slaughter their water-camels and he gave it, but ʿUmar said that this would leave them few mounts, and asked him instead to call for what was left of their provisions and pray for blessing on it. He agreed. Men brought a handful of maize, a handful of dates or a piece of bread until a little had gathered on a leather mat; he prayed for blessing, and they filled every vessel in the army, ate their fill and had food left over. He then said, "I bear witness that there is no god but Allāh and that I am the Messenger of Allāh; no servant who meets Allāh with these two, not doubting, will be veiled from Paradise."[^musl27]
 
-The length of the stay is disputed. [[Jābir b. ʿAbdillāh]] ﵄ reported that the Prophet ﷺ stayed twenty nights, shortening the prayer, and [[al-Wāqidī]], Ibn Ḥazm and others followed this. [[Mūsā b. ʿUqbah|Ibn ʿUqbah]] and [[Ibn Isḥāq]] gave it as some nights over ten.[^s5.463][^s5.464]
+The length of the stay is disputed. [[Jābir b. ʿAbdillāh]] ﵄ reported that the Prophet ﷺ stayed twenty nights, shortening the prayer, and [[al-Wāqidī]], Ibn Ḥazm and others followed this. [[Mūsā b. ʿUqbah|Ibn ʿUqbah]] and [[Ibn Isḥāq]] gave it as some nights over ten.[^s5.463][^s5.464] The Prophet ﷺ returned from Tabūk without any fighting.[^s5.462]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
