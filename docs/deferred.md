@@ -2512,3 +2512,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Khawwāt b. Jubayr
 - 2026-12-24 · verify · S4.62.01, S4.99.01 — Khawwāt's injury is placed at al-Rawḥāʾ (4:62), while he is sent back from al-Ṣafrāʾ (4:99; al-Iṣābah 2:291); reading taken: both, the fracture at al-Rawḥāʾ as "another account"
+## Ḥalīmah al-Saʿdiyyah
+- 2026-12-24 · ledger · S1.386.09 — Ḥalīmah says «زوجي أبو ذؤيب», while Abū Dhuʾayb is elsewhere her father and her husband is Abū ʿAbdillāh al-Ḥārith; reading taken: recorded as printed, not to be used for the husband's name
+- 2026-12-24 · ledger · S1.378.07 — «اسم أبيه الذي أرضعه الحارث بن عبد العزى»; reading taken: the name of the Prophet's ﷺ father through nursing
+- 2026-12-24 · ledger · S1.388.01 — two years at weaning (1:387), then «وكأنه أبن أربع سنين» at the visit to his mother; reading taken: both reported as printed, no age given for the visit as settled
+- 2026-12-24 · verify · S5.406.03; S1.383.12 — 5:406 prints «عمر بن السائب», 1:383 «عمرو بن السائب»; reading taken: "ʿAmr", with the 1:383 citation and its "sound chain"
+- 2026-12-24 · verify · S1.391.09–10; S1.383.06–08 — al-Umawī counts only two visits (after the marriage; Ḥunayn), Ibn al-Jawzī a visit after the marriage and one after the prophethood; reading taken: both reported, al-Umawī's as "it is also said"
+- 2026-12-24 · fix · S 1:378 (S1.378.02) — «حليمة بنت أبي ذؤيب …، ابن عبد الله بن سجنة»: «ابن» after the kunyah can be read as Abū Dhuʾayb's father or as his own name (*al-Iṣābah* 8:87 names him ʿAbdullāh); reading taken: as printed, "Abī Dhuʾayb b. ʿAbdullāh"
+- 2026-12-24 · fix · S 1:385 — ledger has no entry for «حتى أعرفك حديثك اليوم», the end of the Prophet's ﷺ words begun in S1.384.08; reading taken: "until he made him recognise what he was saying that day"
