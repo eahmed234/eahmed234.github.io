@@ -2723,3 +2723,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Nizār b. Maʿadd
 - 2026-12-24 · ledger · S1.293.01 — Maʿadd married «معانة بنت جوشن» in al-Shām, and 1:292 names Nizār's mother Muʿānah bint Jawsham (or Jawshan), but the page does not say they are one; reading taken: not identified.
 - 2026-12-24 · verify · S1.294.02 — whether «وكلهم انتقلوا إلى اليمن إلا نزارا. وقيل في عددهم غير ذلك» still belongs to ʿAbd al-Malik b. Ḥabīb or is al-Ṣāliḥī's own; reading taken: stated as fact with no speaker named.
+## Muslim
+- 2026-12-24 · ledger · B14.552.04 — the print runs «وصالح بن محمد جزرة…» on directly after the words of al-Tirmidhī's ḥadīth; reading taken: the names continue the list of those who narrated from Muslim
+- 2026-12-24 · ledger · B14.555.07 — unmarked whether «هذا ولم يترك البخاري…» is still al-Khaṭīb's account or Ibn Kathīr's own; reading taken: no speaker named
+- 2026-12-24 · ledger · M404.02–.03 — the turns of the exchange are compressed («فقال: وعندي صحيح. فقال: لم لم تضعه ههنا») and «ما أجمعوا عليه» names no one; reading taken: Muslim calls the addition sound, is asked why he did not put it here, and answers; those who agreed are not named
+- 2026-12-24 · verify · S1.69.01 — the matn prints «محمد بن عمر العدني», the editors' note 4 gives Muḥammad b. Yaḥyā b. Abī ʿUmar; reading taken: as printed, "Muḥammad b. ʿUmar al-ʿAdanī"
