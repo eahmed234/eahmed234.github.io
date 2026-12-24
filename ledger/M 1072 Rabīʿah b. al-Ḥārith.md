@@ -67,3 +67,7 @@ In another narration, from ʿAbd al-Muṭṭalib b. Rabīʿah: his father Rabī�
 ### M1072.15 · matn · plain
 > إن هذه الصدقات إنما هي أوساخ الناس. إنها لاتحل لمحمد ولا لآل محمد
 (In this narration:) "These *ṣadaqāt* are only the dirt of people; they are not lawful for Muḥammad nor for the family of Muḥammad."
+
+### M1072.16 · matn · plain
+> فسكت طويلا حتى أردنا أن نكلمه
+(After one of the two had spoken) he was silent for a long while, until we wanted to speak to him.
