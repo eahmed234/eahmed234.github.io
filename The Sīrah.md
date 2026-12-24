@@ -428,7 +428,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Abū ʿĀmir al-Ashʿarī]] ﵁ — *Paternal uncle of Abū Mūsā, commander of the expedition to Awṭās, and martyr for whom the Prophet prayed*
 - [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — *Naqīb of al-ʿAqabah, Badri veteran, and prominent commander of the Anṣār*
 - [[Farwah b. ʿAmr al-Judhāmī]] ﵁ — *Roman governor of Maʿān who accepted Islam and was crucified by the Byzantines for his faith*
-- [[Furāt b. Ḥayyān]] ﵁ — *Expert desert scout and tracker of Banū Bakr who embraced Islam and was granted an estate in Bahrain*
+- [[Furāt b. Ḥayyān]] ﵁ — *Guide of the Quraysh caravan taken at al-Qaradah, who became Muslim and was entrusted by the Prophet ﷺ to his faith*
 
 ### Polytheist & Hypocrite Antagonists
 - [[Abū Jahl (ʿAmr b. Hishām)]] ☠ — *The Pharaoh of this Ummah (Slain at Badr)*

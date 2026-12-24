@@ -1902,3 +1902,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S3.367.14 — «التاريخ المذكور [هو] للأخوة الثانية وهو ابتداء الأخوة» is terse (which brotherhood is "the second"); reading taken: the note keeps "the second brotherhood, which was its beginning"
 - 2026-12-23 · verify · S3.368.01 — whether «وليس باللازم…» is still al-Ḥāfiẓ's answer or al-Ṣāliḥī's comment; reading taken: the sentence is stated with no speaker
 - 2026-12-23 · verify · B10.425.01 — al-Bidāyah has Abū al-Dardāʾ urging retribution after ʿUthmān's killing, while I 4:622 calls soundest that he died in ʿUthmān's caliphate; reading taken: the note says his being alive then is disputed, giving the soundest view (changed at fix)
+
+## Furāt b. Ḥayyān
+- 2026-12-23 · rewrite · S6.32.17 — the exchange before Abū Bakr's «فأسلم» has an unclear verb («تقصير») and unnamed speakers; reading taken: the exchange is left out, only Abū Bakr telling him to become Muslim
+- 2026-12-23 · rewrite · S6.32.18 / I5.273.15 — his Islam is told after al-Qaradah (year 3) and, in another report, on the day of al-Khandaq; reading taken: both reports given, not reconciled
+- 2026-12-23 · rewrite · I5.273.02 / I5.273.11 — land in al-Baḥrayn (giver not named in the clause) and land in al-Yamāmah; reading taken: both given, the Baḥrayn grant with no giver named
+- 2026-12-23 · verify · I5.273.12–13 — the speaker of «لضرس أحدهم» and of «فبلغنا ذلك، فما آمنا» is not named; reading taken: "he said" as printed, and the second quoted as the report's own words
