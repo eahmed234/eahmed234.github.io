@@ -2780,3 +2780,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.295.09 — the first objection about ʿAkk is compressed («أن عدنان والد عك بفتح العين وهو ابن عبد الله بن الأزد»); reading taken: the ʿAdnān who is father of ʿAkk is the son of ʿAbdullāh b. al-Azd, held by the scholars of ʿAkk per Ibn al-Muʿallā
 - 2026-12-24 · ledger · S1.296.03 — «ابن مسعود في تواريخهم» looks like a misprint (al-Masʿūdī?); reading taken: as printed; a note should not name him
 - 2026-12-24 · rewrite · S1.296.04–05 — what al-ʿIrāqī graded sound («وصححه»), and what Ibn Isḥāq's view is (not restated on 1:296); reading taken: al-ʿIrāqī as approving the preceding preference, no figure given for Ibn Isḥāq
+
+## ʿĀmir b. Fuhayrah
+- 2026-12-24 · ledger · K4093.01 — «أخو عائشة لأمها» is nominative, and the former owner is printed ʿAbdullāh b. al-Ṭufayl b. Sakhbarah (al-Ṭufayl b. ʿAbdullāh, I3.482.09; al-Ṭufayl b. al-Ḥārith, B8.343.02); reading taken: the owner as al-Bukhārī has him, the others as other reports
+- 2026-12-24 · ledger · B8.343.05 — brotherhood with Aws b. Muʿādh, against al-Ḥārith b. al-Ṣimmah (S3.367.08); reading taken: both reported
