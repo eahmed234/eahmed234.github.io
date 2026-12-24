@@ -2383,6 +2383,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I8.348.02 — al-Shumūs bint ʿAmr b. Ḥarām b. Thaʿlabah is not called ʿAbdullāh's sister on the page; reading taken: not mentioned
 - 2026-12-24 · verify · S4.214.01, S4.226.01–07 — three accounts of who set out to carry the body (Hind; Jābir sent by his sisters; Jābir's paternal aunt); reading taken: all three reported, not reconciled, no one identified with another
 
+## al-Bukhārī
+- 2026-12-24 · ledger · B14.530.10 — the print has «عبد الله بن عبد الرحمن الدرامي», probably a misprint of the nisbah; reading taken: the name without the nisbah
+- 2026-12-24 · ledger · B14.531.02–.03 — the print does not mark where the words of ʿUbayd al-ʿIjlī end; reading taken: the lines on Muslim, al-Dhuhlī and his piety kept within them
+- 2026-12-24 · ledger · B14.533.12 — «سوار بيض مستطيلة» at the grave is unclear; reading taken: "long white columns", nothing said of what they were
+
 ## Abū Sufyān b. al-Ḥārith
 
 - 2026-12-24 · ledger · I7.151.03 — the print has «والمغيرة أخوه»; the editors' footnote gives «أبوه» from one manuscript; reading taken: "al-Mughīrah was his brother", as printed
