@@ -2071,6 +2071,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · I6.491.01 — «وبالأول جزم مسلم» may mean the heading name (Wahb b. ʿAbdillāh) or the first alternative (ʿAbdullāh b. Wahb); reading taken: Muslim's assertion is left out
 - 2026-12-23 · verify · S 4:121 — the line above S4.121.01, «وهب بن محصن هو ابن عبد الله», may identify Wahb b. Miḥṣan with Wahb b. ʿAbdillāh; reading taken: not used, the two left unjoined
 
+## Waḥshī b. Ḥarb
+- 2026-12-24 · ledger · I6.470.11 — the print names a transmitter «عبد الله بن عدي بن الخيار», while al-Bukhārī no. 4072 has «عبيد الله»; reading taken: kept as printed, «ʿAbdullāh»
+
 ## Abū Rāfiʿ
 
 - 2026-12-23 · ledger · I7.113.09 — «أنه أسلم لما بشر العباس» does not name who «أسلم», and can be read as al-ʿAbbās receiving or being given the news; it sits against «وكان إسلامه قبل بدر»; reading taken: rendered "he accepted Islam when al-ʿAbbās was given the good news", not to be built on
