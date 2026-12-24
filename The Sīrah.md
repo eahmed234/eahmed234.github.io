@@ -300,7 +300,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Sawād b. Ghaziyyah]] ﵁ — *Badri warrior who embraced and kissed the Prophet's abdomen*
 - [[ʿUbādah b. al-Ṣāmit]] ﵁ — *Naqīb of al-ʿAqabah, Badri veteran, one of those who collected the Qurʾān, and First Judge of Palestine*
 - [[Muḥammad b. Maslamah]] ﵁ — *fought at Badr; killed Kaʿb b. al-Ashraf with his companions; held aloof from the fitnah*
-- [[al-Mundhir b. Qudāmah]] ﵁ — *Badri veteran and officer of custody over Banū Qaynuqāʿ*
+- [[al-Mundhir b. Qudāmah]] ﵁ — *present at Badr; over the captives of Banū Qaynuqāʿ*
 - [[ʿAbdullāh b. Salām]] ﵁ — *Paramount scholar of Scripture, former rabbi, and promised inheritor of Paradise*
 - [[Abū Dujānah]] ﵁ — *Simāk b. Kharashah; bearer of the red bandana and the Prophet's sword at Uḥud*
 - [[al-Ḥārith b. al-Ṣimmah]] ﵁ — *Badri veteran, steadfast defender at Uḥud, and martyr of Biʾr Maʿūnah*

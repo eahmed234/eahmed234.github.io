@@ -4,7 +4,7 @@ arabic: المنذر بن قدامة
 aliases:
   - al-Mundhir ibn Qudamah
   - al-Mundhir b. Arfajah
-  - al-Sulamī
+  - al-Mundhir b. ʿArfajah
 type: person
 tags:
   - person
@@ -13,39 +13,41 @@ tags:
   - awsi
   - badri
   - unverified
-clan: "Banū Ghanm b. al-Silm ([[al-Aws]])"
+name: al-Mundhir b. Qudāmah b. ʿArfajah
+nisbah: al-Anṣārī al-Awsī al-Salamī
 father: Qudāmah b. ʿArfajah
-role: "Badri veteran and officer appointed over the binding and custody of [[Banū Qaynuqāʿ]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 119, 180); *al-Iṣābah* (vol. 6, pp. 172, 302, entries 8243, 8648)"
+clan: "Banū Ghanm b. al-Silm ([[al-Aws]])"
+role: "Over the captives of [[Banū Qaynuqāʿ]]"
+battles:
+  - "[[Ghazwat Badr al-Kubrā]]"
+primary_source: "*al-Iṣābah* (6:172, no. 8243; 6:302, no. 8648); [[Subul al-Hudā war-Rashād]] (4:119, 4:180)"
 ---
 
 # al-Mundhir b. Qudāmah (المنذر بن قدامة) ﵁
-*Badri Veteran of the Aws — Officer of Custody over Banū Qaynuqāʿ*
+*Anṣārī of al-Aws, present at Badr*
 
-## 1. Lineage, Clan Affiliation & Nomenclature
-Al-Mundhir b. Qudāmah belongs to the noble Anṣārī stock of [[al-Aws]]:
-- **Full Ancestral Chain**: Al-Mundhir b. Qudāmah b. ʿArfajah b. Kaʿb b. al-Naḥḥāṭ b. Kaʿb b. Ḥārithah b. Ghanm b. al-Silm b. Mālik b. al-Aws al-Anṣārī al-Awsī al-Sulamī (*al-Iṣābah*, 6:172, entry 8243).
-- **Tribal Branch**: Belonged to the Banū Ghanm b. al-Silm branch of the Aws, commonly attributed with the nisbah *al-Sulamī* (not to be confused with the northern Adnānī Banū Sulaym) (*al-Iṣābah*, 6:172, 302).
-- **Critical Scholarly Disambiguation**: In *al-Iṣābah* (6:302, entry 8648), al-Ḥāfiẓ Ibn Ḥajar addresses a biographical duplication found in earlier works. Abū ʿUmar Ibn ʿAbd al-Barr in *al-Istīʿāb* listed two separate entries: one under *al-Mundhir b. Qudāmah* and another under *al-Mundhir b. ʿArfajah*. Ibn Ḥajar establishes with genealogical precision that they are one and the same person (*shakhṣ wāḥid*); the name *Qudāmah* was accidentally dropped between *al-Mundhir* and his grandfather *ʿArfajah* in certain manuscript transmissions of Mūsā b. ʿUqbah's register of Badri veterans (*al-Iṣābah*, 6:302).
+Al-Mundhir b. Qudāmah al-Anṣārī al-Awsī ﵁ was a Companion who was present at [[Ghazwat Badr al-Kubrā|Badr]] and was placed over the captives of [[Banū Qaynuqāʿ]].[^i6.172]
 
-## 2. Early Islam and the Battle of Badr (2 AH)
-Al-Mundhir b. Qudāmah embraced Islam among the early converts of the Aws in Yathrib. When the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ mobilized the believers for **[[Ghazwat Badr al-Kubrā]]** in Ramaḍān 2 AH, al-Mundhir marched in the ranks of the Muslim warriors (*Subul al-Hudā*, 4:119).
+## Name and lineage
 
-His presence among the celebrated warriors of Badr is unanimously corroborated by the premier authorities of the maghāzī tradition:
-- Recorded in the canonical register of Badri veterans by Imām al-Ṣāliḥī (*Subul al-Hudā*, 4:119).
-- Explicitly documented by [[Ibn Isḥāq]], [[Mūsā b. ʿUqbah]], Ibn al-Kalbī, and al-Wāqidī (*al-Iṣābah*, 6:172).
+He was al-Mundhir b. Qudāmah b. ʿArfajah b. Kaʿb b. al-Naḥḥāṭ b. Kaʿb b. Ḥārithah b. Ghanm b. Mālik b. [[al-Aws]].[^i6.172] He belonged to the Banū Ghanm b. al-Silm b. Mālik b. al-Aws.[^i6.302] His *nisbah* al-Salamī is read with a *fatḥah* on both the *sīn* and the *lām*.[^s4.180]
 
-## 3. High Command at Ghazwat Banī Qaynuqāʿ (2 AH)
-In Shawwāl 2 AH, only weeks following the triumph at Badr, the Jewish clan of **[[Banū Qaynuqāʿ]]** broke the constitutional pact of **[[Dustūr al-Madīnah]]** by publicly humiliating a Muslim woman in their marketplace and killing a Muslim defender (*Subul al-Hudā*, 4:179). The Prophet ﷺ besieged their fortified quarters for fifteen consecutive nights until they surrendered unconditionally to his judgment (*Subul al-Hudā*, 4:180).
+## Badr and Banū Qaynuqāʿ
 
-Upon their surrender, the Prophet ﷺ ordered their combatants disarmed and placed in bonds. Demonstrating immense trust in al-Mundhir's martial discipline and administrative firmness, the Messenger of Allāh ﷺ designated him to supervise the binding and direct custody over the prisoners (*Subul al-Hudā*, 4:180; *al-Iṣābah*, 6:172):
-> «وَأَمَرَ بِهِمْ فَكُتِّفُوا، وَاسْتَعْمَلَ عَلَى كِتَافِهِمُ الْمُنْذِرَ بْنَ قُدَامَةَ السُّلَمِيَّ»
-> *"And he ordered that they be bound in cords, appointing over their binding and custody al-Mundhir b. Qudāmah al-Sulamī."* (*Subul al-Hudā*, 4:180).
+[[Ibn Isḥāq]], [[Mūsā b. ʿUqbah]], Ibn al-Kalbī and others named him among those present at Badr.[^i6.172]
 
-Al-Mundhir maintained strict military guard over the captives until their final expulsion toward Adhriʿāt in Syria was executed following the political intercession of ʿAbdullāh b. Ubayy b. Salūl (*Subul al-Hudā*, 4:180).
+In the [[Ghazwat Banī Qaynuqāʿ|campaign against Banū Qaynuqāʿ]], in Shawwāl 2 AH,[^s4.179] the tribe submitted to the judgement of the Messenger of Allāh ﷺ after a siege of fifteen nights. He ordered that they be bound, and appointed al-Mundhir over their binding.[^s4.180] [[al-Wāqidī]] likewise mentioned that al-Mundhir was over their captives.[^i6.172]
 
----
+## The entry under al-Mundhir b. ʿArfajah
+
+Abū ʿUmar entered a man of Badr named al-Mundhir b. ʿArfajah separately, after al-Mundhir b. Qudāmah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges that Abū ʿUmar overlooked that the two are one person, al-Mundhir b. Qudāmah b. ʿArfajah: "Qudāmah" had dropped out between al-Mundhir and ʿArfajah in some copies, so the shortened name was taken for that of another man.[^i6.302]
 
 ## References
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993, vol. 4, pp. 119, 180.
-2. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995, vol. 6, p. 172 (entry 8243), p. 302 (entry 8648).
+
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah* (Beirut, 1415/1995).
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād* (Beirut, 1414/1993).
+
+[^i6.172]: *al-Iṣābah*, no. 8243 (6:172).
+[^i6.302]: *al-Iṣābah*, no. 8648 (6:302).
+[^s4.179]: *Subul al-Hudā*, 4:179.
+[^s4.180]: *Subul al-Hudā*, 4:180.

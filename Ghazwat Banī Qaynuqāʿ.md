@@ -57,7 +57,7 @@ Allāh revealed: «وإما تخافن من قوم خيانة فانبذ إلي�
 
 [[Ḥamzah b. ʿAbd al-Muṭṭalib]] ﵁ carried the Prophet's ﷺ banner, which was white that day. [[Ibn Saʿd]] said that the *rāyāt* (banners) were not in use that day. The Prophet ﷺ appointed [[Abū Lubābah b. ʿAbd al-Mundhir]] ﵁ his deputy over Madīnah.[^s4.180]
 
-Banū Qaynuqāʿ took refuge in their fortress and he besieged them with the severest siege. They remained so for fifteen nights, until Allāh cast terror into their hearts, and they submitted to the judgement of the Messenger of Allāh ﷺ on terms that their property was his and that the women and the offspring were theirs. He ordered that they be bound, and appointed [[al-Mundhir b. Qudāmah]] al-Sulamī ﵁ over their binding.[^s4.180]
+Banū Qaynuqāʿ took refuge in their fortress and he besieged them with the severest siege. They remained so for fifteen nights, until Allāh cast terror into their hearts, and they submitted to the judgement of the Messenger of Allāh ﷺ on terms that their property was his and that the women and the offspring were theirs. He ordered that they be bound, and appointed [[al-Mundhir b. Qudāmah]] al-Salamī ﵁ over their binding.[^s4.180]
 
 ## The intercession
 
