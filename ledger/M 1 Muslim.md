@@ -47,6 +47,19 @@ Muslim addresses one who, he says, had mentioned that he intended to search (for
 > أتبعنا أخبارا يقع في أسانيدها بعض من ليس بالموصوف بالحفظ والإتقان.
 (Muslim:) (when the reports of that class have been covered) we follow them with reports in whose chains are some who are not described as having the same memory and mastery.
 
+### M1.10 · matn · plain
+> وما كان منها في الثواب والعقاب، والترغيب والترهيب، وغير ذلك من صنوف الأشياء.
+(The reports the addressee sought also included) those on reward and punishment, on encouraging and warning, and other kinds of things.
+
+### M1.11 · matn · plain
+> أو إسناد
+(Muslim: without repetition, except for a ḥadīth with an added meaning) or a chain
+- note: continued in M1.12; a footnote mark stands between.
+
+### M1.12 · matn · plain
+> يقع إلى جنب إسناد، لعلة تكون هناك.
+(or a chain) that falls beside another chain, for some reason there is in it.
+
 ## His remark on what he put in the book (no. 404)
 
 ### M404.01 · matn · via

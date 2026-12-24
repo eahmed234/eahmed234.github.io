@@ -33,19 +33,19 @@ Those who narrated from him include al-Tirmidhī, who has one ḥadīth from him
 
 ## The *Ṣaḥīḥ*
 
-Muslim said that he compiled *al-Musnad al-Ṣaḥīḥ* out of three hundred thousand ḥadīths that he had heard.[^b14.552] In its introduction he addresses someone who had intended to search out the reports from the Messenger of Allāh ﷺ on the norms and rulings of the religion, and who had asked him to set them out in a compilation without much repetition.[^musl1] He held that to retain and master a little of this matter is easier than to deal with much of it, and that for ordinary people aiming at the little that is sound is better than adding to what is defective.[^musl1]
+Muslim said that he compiled *al-Musnad al-Ṣaḥīḥ* out of three hundred thousand ḥadīths that he had heard.[^b14.552] In its introduction he addresses someone who had intended to search out the reports from the Messenger of Allāh ﷺ on the norms and rulings of the religion, on reward and punishment, encouragement and warning and other matters, and who had asked him to set them out in a compilation without much repetition.[^musl1] He held that to retain and master a little of this matter is easier than to deal with much of it, and that for ordinary people aiming at the little that is sound is better than adding to what is defective.[^musl1]
 
-His plan was to divide the reports transmitted with chains from the Prophet ﷺ into three divisions and three classes of narrators, without repetition except where a repeated ḥadīth carried an added meaning.[^musl1] In the first division he aimed to put forward the reports freest of faults, whose transmitters were sound in ḥadīth and had mastered what they transmitted; after them came reports whose chains include some who were not described as having the same memory and mastery.[^musl1]
+His plan was to divide the reports transmitted with chains from the Prophet ﷺ into three divisions and three classes of narrators, without repetition except where a repeated ḥadīth carried an added meaning, or where a second chain had to be set beside another for a particular reason.[^musl1] In the first division he aimed to put forward the reports freest of faults, whose transmitters were sound in ḥadīth and had mastered what they transmitted; after these were to come reports whose chains include some who were not described as having the same memory and mastery.[^musl1]
 
-He did not claim to have gathered every sound report. Asked by [[Abū Bakr al-Ṣiddīq|Abū Bakr]], the son of Abū al-Naḍr's sister, why he had not included a ḥadīth of [[Abū Hurayrah]] ﵁ that he considered sound, he answered: "I did not put here everything that is sound in my view; I put here only what they agreed upon."[^musl404]
+He did not claim to have gathered every sound report. Asked by Abū Bakr, the son of Abū al-Naḍr's sister, why he had not included the ḥadīth of [[Abū Hurayrah]] ﵁ with the words "And when he recites, be silent", which he considered sound, he answered: "I did not put here everything that is sound in my view; I put here only what they agreed upon."[^musl404]
 
-Muslim also wrote *al-Kunā*, a work on *kunyahs*.[^i1.673]
+Muslim also wrote *al-Kunā*, a work on *kunyahs*. In it he held that [[al-Ḥārith b. al-Ṣimmah]] ﵁ was Abū Juhaym; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged this an error, the correct view being that Abū Juhaym was al-Ḥārith's son.[^i1.673]
 
 ## Muslim and al-Bukhārī
 
 Muslim followed al-Bukhārī's path, studied his learning and took him as his model. When al-Bukhārī came to Naysābūr towards the end of his life, Muslim kept close to him and visited him constantly.[^b14.554] Al-Dāraquṭnī said that had it not been for al-Bukhārī, Muslim "would neither have gone nor come".[^b14.554]
 
-Muslim once came to al-Bukhārī, kissed him between the eyes and said: "Let me kiss your feet, teacher of teachers, master of the ḥadīth scholars and physician of ḥadīth in its defects." He then asked him about the defect in a ḥadīth of Abū Hurayrah ﵁ on the expiation of a sitting (*kaffārat al-majlis*).[^b14.554] Al-Bukhārī called it a fine ḥadīth, the only one he knew on the subject, but defective: it was also narrated as the saying of ʿAwn b. ʿAbdillāh, which was more likely, since [[Mūsā b. ʿUqbah]] was not known to have heard from Suhayl.[^b14.555] [[Ibn Kathīr]] later devoted a separate fascicle to the ḥadīth.[^b14.555]
+Muslim once came to al-Bukhārī, kissed him between the eyes and said: "Let me kiss your feet, teacher of teachers, master of the ḥadīth scholars and physician of ḥadīth in its defects." He then asked him about the defect in a ḥadīth of Abū Hurayrah ﵁ on the expiation of a sitting (*kaffārat al-majlis*).[^b14.554] Al-Bukhārī called it a fine ḥadīth, the only one he knew on the subject, but defective: it was also narrated as the saying of ʿAwn b. ʿAbdillāh, which was more likely, since [[Mūsā b. ʿUqbah]] was not known to have heard from Suhayl.[^b14.555] [[Ibn Kathīr]] devoted a separate fascicle to the ḥadīth.[^b14.555]
 
 ## The affair of al-Dhuhlī
 
@@ -53,15 +53,15 @@ Muslim used to defend al-Bukhārī. A dispute arose at Naysābūr between al-Buk
 
 ## Standing
 
-Abū Zurʿah and Abū Ḥātim put Muslim before the shaykhs of their age in knowledge of sound ḥadīth.[^b14.552] Isḥāq b. Rāhawayh, hearing him mentioned, exclaimed in a non-Arabic tongue words meaning "What a man this was!", and Isḥāq b. Manṣūr told him: "We shall not lack good so long as Allāh keeps you for the Muslims."[^b14.553] Many other scholars of ḥadīth and others praised him.[^b14.553] Muḥammad b. Yaʿqūb al-Akhram said that little of what is established in ḥadīth escapes al-Bukhārī and Muslim.[^b14.553] The two are called "the two Shaykhs", and a ḥadīth that both narrated is termed "agreed upon".[^s1.4]
+Abū Zurʿah and Abū Ḥātim put Muslim before the shaykhs of their age in knowledge of sound ḥadīth.[^b14.552] Isḥāq b. Rāhawayh, hearing him mentioned, exclaimed in a non-Arabic tongue words meaning "What a man this was!", and Isḥāq b. Manṣūr told him: "We shall not lack good so long as Allāh keeps you for the Muslims."[^b14.553] A number of scholars of ḥadīth and others praised him.[^b14.553] Muḥammad b. Yaʿqūb al-Akhram said that little of what is established in ḥadīth escapes al-Bukhārī and Muslim.[^b14.553] [[al-Ṣāliḥī]] uses "the two Shaykhs" for al-Bukhārī and Muslim, and "agreed upon" for what the two narrated.[^s1.4]
 
 He is graded trustworthy, a ḥāfiẓ, an imām, an author and learned in *fiqh*.[^s1.69n]
 
 ## Comparison of the two *Ṣaḥīḥ*s
 
-The scholars of the Maghrib, and Abū ʿAlī al-Naysābūrī among those of the east, preferred Muslim's *Ṣaḥīḥ* to al-Bukhārī's.[^b14.551] Abū ʿAlī said that there was nothing under the face of the sky sounder than Muslim's book in the science of ḥadīth.[^b14.553]
+Most scholars rank Muslim's *Ṣaḥīḥ* next after al-Bukhārī's, but the scholars of the Maghrib, and Abū ʿAlī al-Naysābūrī among those of the east, preferred Muslim's *Ṣaḥīḥ* to al-Bukhārī's.[^b14.551] Abū ʿAlī said that there was nothing under the face of the sky sounder than Muslim's book in the science of ḥadīth.[^b14.553]
 
-Ibn Kathīr rejected this preference. Muslim's book has few suspended reports (*taʿlīqāt*) and gives each ḥadīth complete in one place instead of dividing it among chapters, but in Ibn Kathīr's judgement this does not equal the strength of al-Bukhārī's chains. Nor does it equal al-Bukhārī's condition that a narrator not only be a contemporary of his teacher but also have heard from him at least in general; Muslim did not require the second part of this condition.[^b14.551]
+Ibn Kathīr answered that if they preferred it because it has only a few suspended reports (*taʿlīqāt*) and gives each ḥadīth complete in one place instead of dividing it among chapters, that does not equal the strength of al-Bukhārī's chains. Nor does it equal al-Bukhārī's condition that a narrator not only be a contemporary of his teacher but also have heard from him at least in general; Muslim did not require the second part of this condition.[^b14.551]
 
 Asked repeatedly which of the two was more learned, Ibn ʿUqdah answered that both were learned.[^b14.553] He then added that al-Bukhārī might err about the narrators of al-Shām, since he worked from their books and could take one man, named once by his *kunyah* and once by his name, to be two; Muslim seldom fell into error, because he wrote down the reports with connected chains (*musnad*) and not the *maqṭūʿ* and *mursal* ones.[^b14.554]
 
@@ -84,7 +84,7 @@ He died on a Sunday evening and was buried at Naysābūr on the Monday, with fiv
 [^b14.553]: *al-Bidāyah wa-l-Nihāyah*, 14:553, in part from al-Khaṭīb al-Baghdādī.
 [^b14.554]: *al-Bidāyah wa-l-Nihāyah*, 14:554, from al-Khaṭīb al-Baghdādī.
 [^b14.555]: *al-Bidāyah wa-l-Nihāyah*, 14:555, in part from al-Khaṭīb al-Baghdādī.
-[^b14.556]: *al-Bidāyah wa-l-Nihāyah*, 14:556.
+[^b14.556]: *al-Bidāyah wa-l-Nihāyah*, 14:556, in part from al-Khaṭīb al-Baghdādī.
 [^musl1]: *Ṣaḥīḥ Muslim*, no. 1 (introduction).
 [^musl404]: *Ṣaḥīḥ Muslim*, no. 404.
 [^musl404e]: *Ṣaḥīḥ Muslim*, no. 404, editor's note (taḥqīq).
