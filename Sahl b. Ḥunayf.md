@@ -110,7 +110,7 @@ The deputy over Madīnah in 37 AH was Tammām b. ʿAbbās; it is also said that 
 [^musl1785]: *Ṣaḥīḥ Muslim*, no. 1785; also *Ṣaḥīḥ al-Bukhārī*, no. 4189.
 [^i1.326]: *al-Iṣābah*, no. 414 (1:326).
 [^i3.165]: *al-Iṣābah*, no. 3540 (3:165).
-[^i3.166]: *al-Iṣābah*, no. 3540 (3:166), with reports from al-Wāqidī, al-Madāʾinī and ʿAbdullāh b. Mughaffal.
+[^i3.166]: *al-Iṣābah*, no. 3540 (3:166), with reports from al-Wāqidī and al-Madāʾinī.
 [^i4.372]: *al-Iṣābah*, no. 5451 (4:372).
 [^i5.10]: *al-Iṣābah*, no. 6191 (5:10–11), from Ibn Mandah.
 [^i5.30]: *al-Iṣābah*, no. 6230 (5:30), from Ibn Mandah.

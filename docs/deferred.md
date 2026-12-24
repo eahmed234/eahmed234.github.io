@@ -1930,3 +1930,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S12.167.03 — the washing story is one composite account from several chains; reading taken: speakers named only where the page names them
 - 2026-12-23 · verify · S12.168.06 — «يصب الماء عليه من حلقه», apparently for «من خلفه»; reading taken: "from behind"
 - 2026-12-23 · verify · B 10:491 — al-Ḥakam, through Shuʿbah, finds no Badrī at Ṣiffīn but Khuzaymah b. Thābit, with "it is said" for Sahl; reading taken: Sahl at Ṣiffīn as fact, on the Ṣaḥīḥayn; the report not given
+- 2026-12-23 · fix · I 3:166 (I3.166.05) — «فيقول» is active, "and he would say", and the Messenger ﷺ is the nearest one named, but the page does not repeat who speaks; reading taken: "it was said", no speaker named
+- 2026-12-23 · fix · I 3:166 (I3.166.14) — *al-Iṣābah* prints «عبد الله بن مغفل» for the takbīr report, where K 4004 has «ابن معقل»; reading taken: the narrator is not named in the note
