@@ -2429,3 +2429,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Ubayy b. Khalaf
 - 2026-12-24 · ledger · S4.208.09 — «وقد رأى رسول الله ﷺ وهو يقول: أين محمد؟» can be read with either Ubayy or the Prophet ﷺ as the one who saw; reading taken: Ubayy says «أين محمد», and the sighting is left as the print has it
+- 2026-12-24 · rewrite · S11.207.09 — «فولدت له أبا أبي» may be a name or a misprint; reading taken: she "bore him a child", no name given
+- 2026-12-24 · rewrite · S2.427.05 — the surety Ubayy took is printed «ابنة عبد الله»; reading taken: Ubayy required a surety, and no one is named as giving it
