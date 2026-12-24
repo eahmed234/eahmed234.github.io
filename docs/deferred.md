@@ -2997,3 +2997,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S10.256.01 — «والحاكم، وصححه ابن مردويه» can be read as al-Ḥākim grading the report sound or as the grading belonging to Ibn Mardawayh; reading taken: the note states no grading
 - 2026-12-24 · verify · I8.460.01 — Abū ʿUmar names ʿUtbah as husband of Umm Kulthūm, against *Subul* 11:33 and 11:36 (ʿUtaybah); reading taken: both are given, the second as Abū ʿUmar's
 - 2026-12-24 · fix · S 11:33 — ledger has no entry for al-Dūlābī's view that ʿUthmān married Ruqayyah in the Jāhiliyyah, against others' that it was after his Islam; reading taken: the note gives both
+## Banū Khuzāʿah
+- 2026-12-24 · verify · K3520.41 / S6.212.41 — the Ṣaḥīḥ makes ʿAmr b. Luḥayy b. Qamaʿah b. Khindif the father of Khuzāʿah, the gloss at *Subul* 6:212 calls them a clan of al-Azd; reading taken: the Ṣaḥīḥ leads, the second is given as "also described"
+- 2026-12-24 · verify · K112.41 / S5.256.42 — the man Khuzāʿah killed is of Banū Layth in the Ṣaḥīḥayn and of Hudhayl in *Subul*, and it is unclear whether this is one killing or two; reading taken: the Ṣaḥīḥayn account first, *Subul*'s as "another report", no identification made
