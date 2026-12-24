@@ -2330,3 +2330,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.157.14 — «رسول النعمان إلى امرئ القيس» looks wrong for a Persian campaign; reading taken: as printed, to be checked against the report in al-Bukhārī
 - 2026-12-24 · rewrite · I6.157.03 — «أبو بكر» testifying, where *al-Bidāyah* 11:249 has Abū Bakrah; reading taken: the witnesses as *al-Bidāyah* names them
 - 2026-12-24 · rewrite · S6.226.09 — the print leaves unclear who took the axe; reading taken: a blow with an axe, after which al-Mughīrah fell
+- 2026-12-24 · verify · S6.227.01 — «أسعد اللَّه المغيرة قد قتلتم الرّبّة» looks like a misprint (perhaps a curse on al-Mughīrah and "al-Rabbah has killed him"); reading taken: a shout, not quoted, and their saying that the idol would defend itself

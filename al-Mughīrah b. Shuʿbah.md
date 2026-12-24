@@ -15,7 +15,6 @@ tags:
   - unverified
 kunya: "Abū ʿĪsā or Abū Muḥammad; also Abū ʿAbdillāh"
 tribe: Thaqīf
-relation: "ʿUrwah b. Masʿūd was his father's paternal uncle"
 role: "Companion; scribe; governor of al-Baṣrah and al-Kūfah"
 battles:
   - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"
@@ -32,7 +31,7 @@ primary_source: "*al-Iṣābah*, no. 8197 (6:156–158)"
 
 *The Companion of Thaqīf known as Mughīrat al-Raʾy*
 
-Al-Mughīrah b. Shuʿbah al-Thaqafī ﵁ was a Companion of the Prophet ﷺ, counted among the shrewd men of the Arabs.[^i6.156] He stood guard over the Prophet ﷺ with a sword at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]],[^bukh2731] was sent with [[Abū Sufyān b. Ḥarb]] ﵁ to demolish the idol of [[Banū Thaqīf|Thaqīf]] at [[al-Ṭāʾif]],[^s6.226] and later governed al-Baṣrah and al-Kūfah.[^i6.157]
+Al-Mughīrah b. Shuʿbah al-Thaqafī ﵁ was a Companion of the Prophet ﷺ, counted among the shrewd men of the Arabs.[^i6.156] He stood over the Prophet ﷺ with a sword at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]],[^bukh2731] was sent with [[Abū Sufyān b. Ḥarb]] ﵁ to demolish the idol of [[Banū Thaqīf|Thaqīf]] at [[al-Ṭāʾif]],[^s6.226] and later governed al-Baṣrah and al-Kūfah.[^i6.157]
 
 ## Name and description
 
@@ -54,11 +53,11 @@ He was present at al-Ḥudaybiyah and at the [[Bayʿat al-Riḍwān|Pledge of al
 
 ### Dhāt al-Salāsil
 
-On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] al-Mughīrah told [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ that the Messenger of Allāh ﷺ had made him commander over them, and that [[ʿAmr b. al-ʿĀṣ]] had no command over them alongside him.[^i3.477]
+On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] al-Mughīrah told [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ that the Messenger of Allāh ﷺ had made him commander over them, and that with [[ʿAmr b. al-ʿĀṣ]] he, Abū ʿUbaydah, had no authority.[^i3.477]
 
 ### Tabūk
 
-He took part with the Prophet ﷺ in the [[Ghazwat Tabūk|campaign of Tabūk]]. Before the dawn prayer the Prophet ﷺ went out to relieve himself, and al-Mughīrah carried a vessel of water and poured it for his ablution. When they returned, the people had put [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ forward to lead them, and the Prophet ﷺ prayed the second *rakʿah* behind him and then completed his prayer.[^musl274] Al-Mughīrah also related that on a journey he bent to take off the Prophet's ﷺ leather socks, and was told to leave them, since he had put them on in a state of purity; the Prophet ﷺ then wiped over them.[^bukh206]
+He took part with the Prophet ﷺ in the [[Ghazwat Tabūk|campaign of Tabūk]]. Before the dawn prayer the Prophet ﷺ went out to relieve himself, and al-Mughīrah carried a vessel of water and poured it for his ablution. When they returned, the people had put [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ forward to lead them, and the Prophet ﷺ prayed the last *rakʿah* behind him and then completed his prayer.[^musl274] Al-Mughīrah also related that on a journey he bent to take off the Prophet's ﷺ leather socks, and was told to leave them, since he had put them on in a state of purity; the Prophet ﷺ then wiped over them.[^bukh206]
 
 ### Scribe and questioner
 
@@ -70,23 +69,23 @@ When he came to Najrān he was asked how the Qurʾān could say "O sister of Hā
 
 When al-Mughīrah found the delegation of [[Wafd Thaqīf|Thaqīf]] approaching [[al-Madīnah al-Munawwarah|Madīnah]], he ran to give the Prophet ﷺ the good news. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ met him and adjured him to let him be the one to bring it.[^s6.296] Thaqīf asked to be excused from demolishing their idol with their own hands, and the Prophet ﷺ said that he would send Abū Sufyān and al-Mughīrah to demolish it.[^s6.226]
 
-Near al-Ṭāʾif Abū Sufyān stayed behind at his property, and al-Mughīrah went in with some ten men. He told his companions that he would make them laugh at Thaqīf. He stood with a pickaxe while his kinsmen, the Banū Muʿattib, stood armed to shield him, for fear that he would be struck down as ʿUrwah had been.[^s6.226] After a blow with an axe he fell as if senseless, kicking with his legs, and the people of al-Ṭāʾif cried out that the idol had killed him.[^s6.226][^s6.227] He then leapt up, rebuked them, broke down the door and, with the men, levelled the building stone by stone. He dug up its foundation, and its ornaments, coverings, perfume, gold and silver were taken and brought to the Prophet ﷺ.[^s6.227]
+Near al-Ṭāʾif Abū Sufyān stayed behind at his property, and al-Mughīrah went in with ten-odd men. He told his companions that he would make them laugh at Thaqīf. He stood with a pickaxe while his kinsmen, the Banū Muʿattib, stood armed to shield him, for fear that he would be struck down as ʿUrwah had been.[^s6.226] After a blow with an axe he fell down senseless, kicking with his legs. The people of al-Ṭāʾif raised a single shout and rejoiced to see him fallen, saying that the idol would indeed defend itself.[^s6.226][^s6.227] He then leapt up, rebuked them, broke down the door and, with the men, levelled the building stone by stone. He dug up its foundation, and its ornaments, coverings, perfume, gold and silver were taken and brought to the Prophet ﷺ.[^s6.227]
 
 ### The Prophet's ﷺ death and burial
 
-When the Prophet ﷺ died and had been covered with a cloth, al-Mughīrah came with [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to [[ʿĀʾishah bt. Abī Bakr|ʿĀʾishah]] ﵂, who admitted them and drew a screen.[^s12.298] At the burial he dropped his ring into the grave so that he would be allowed down to retrieve it, wishing to be the last of the people to have touched the Messenger of Allāh ﷺ.[^s12.338][^s12.339]
+When the Prophet ﷺ died and had been covered with a cloth, al-Mughīrah came with [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to [[ʿĀʾishah bt. Abī Bakr|ʿĀʾishah]] ﵂, who admitted them and drew a screen.[^s12.298] At the burial he threw his ring into the grave, and in one account was told to go in and take it.[^s12.338] He used to say that he had done so in order to touch the Messenger of Allāh ﷺ and be the last of the people in contact with him.[^s12.339]
 
 ## After the Prophet ﷺ
 
 ### Campaigns
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent him to the people of al-Nujayr,[^i6.157] and to al-Baḥrayn.[^b11.221] He was present at al-Yamāmah and at the conquests of al-Shām and al-ʿIrāq.[^i6.156] His eye was injured at al-Yarmūk.[^i6.157] He then came from al-Shām with reinforcements sent by [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ to [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁.[^b9.630] When the armies faced each other at al-Qādisiyyah, Rustam asked Saʿd for an intelligent man, and Saʿd sent al-Mughīrah.[^b9.621] In the campaign against the Persians under al-Nuʿmān b. Muqarrin, when Kisrā's governor came out with forty thousand, al-Mughīrah spoke for the Muslims. He told him that their Prophet ﷺ had commanded them to fight until the Persians worshipped Allāh alone or paid the *jizyah*.[^bukh3159]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent him to the people of al-Nujayr,[^i6.157] and to al-Baḥrayn.[^b11.221] He was present at al-Yamāmah and at the conquests of al-Shām and al-ʿIrāq.[^i6.156] His eye was injured at al-Yarmūk.[^i6.157] He then came from al-Shām with reinforcements sent by [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ to [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁.[^b9.630] When the armies faced each other at [[Ghazwat al-Qādisiyyah|al-Qādisiyyah]], Rustam asked Saʿd for an intelligent man, and Saʿd sent al-Mughīrah.[^b9.621] In the campaign against the Persians under al-Nuʿmān b. Muqarrin, when Kisrā's governor came out with forty thousand, al-Mughīrah spoke for the Muslims. He told him that their Prophet ﷺ had commanded them to fight until the Persians worshipped Allāh alone or paid the *jizyah*.[^bukh3159]
 
 ### Governorships under ʿUmar and ʿUthmān
 
 After the death of [[ʿUtbah b. Ghazwān]] ﵁, ʿUmar appointed him over al-Baṣrah.[^b9.641] There he conquered Maysān, Hamadhān and other lands,[^i6.157] and he was the first to set up its register (*dīwān*). He was also the first to be greeted with the title of commander.[^i6.157] [[Abū Bakrah al-Thaqafī|Abū Bakrah]], his brother Ziyād, Shibl b. Maʿbad and Nāfiʿ b. al-Ḥārith testified against him for unlawful intercourse. Ziyād faltered in his testimony, and ʿUmar flogged the other three.[^b11.249] The charge was not established, and ʿUmar removed him from al-Baṣrah and appointed him over al-Kūfah.[^b11.221] [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ kept him there for a time and then dismissed him.[^i6.157]
 
-ʿUmar also appointed him over al-Baḥrayn, but its people disliked him and he was dismissed. Fearing his return, they gathered a hundred thousand, and their *dihqān* (local headman) told ʿUmar that al-Mughīrah had embezzled it and left it with him. Al-Mughīrah answered that it had been two hundred thousand, pleading the number of his dependants. The *dihqān* then swore that nothing had been left with him, and al-Mughīrah explained that he had wished to disgrace him for his lie.[^i6.158]
+ʿUmar also appointed him over al-Baḥrayn, but its people disliked him and he was dismissed. Fearing his return, they gathered a hundred thousand, and the *dihqān* brought it to ʿUmar, saying that al-Mughīrah had embezzled it and left it with him. Al-Mughīrah answered that the man had lied, for it had been two hundred thousand, pleading the number of his dependants. The *dihqān* then swore that nothing had been left with him, and al-Mughīrah explained that he had wished to disgrace him for his lie.[^i6.158]
 
 Al-Mughīrah related that he was the first to give a bribe in Islam: he gave a turban to Yarfaʾ, ʿUmar's doorkeeper, who then let him sit inside the door, so that people thought he had a special standing with ʿUmar.[^i6.157] When he once announced himself to ʿUmar as Abū ʿĪsā, ʿUmar asked whether ʿĪsā had had a father. Some Companions testified that the Prophet ﷺ had called him by that *kunyah*, but ʿUmar gave him the *kunyah* Abū ʿAbdillāh.[^i6.157] When ʿUmar consulted about a woman who had been made to miscarry, al-Mughīrah stated that the Prophet ﷺ had ruled for it a male or female slave, and [[Muḥammad b. Maslamah]] ﵁ testified that he had witnessed the ruling.[^bukh6905]
 

@@ -60,6 +60,10 @@ Al-Mughīrah b. Shuʿbah reported that he took part with the Messenger of Allāh
 > حتى نجد الناس قد قدموا عبد الرحمن بن عوف فصلى لهم. فأدرك رسول الله صلى الله عليه وآله وسلم إحدى الركعتين. فصلى مع الناس الركعة الآخرة
 (Al-Mughīrah:) we found that the people had put ʿAbd al-Raḥmān b. ʿAwf forward and he led them; the Messenger of Allāh ﷺ caught one of the two *rakʿah*s, praying the last *rakʿah* with the people.
 
+### M274.05 · matn · plain
+> فلما سلم عبد الرحمن بن عوف قام رسول الله صلى الله عليه وآله وسلم يتم صلاته
+(Al-Mughīrah:) when ʿAbd al-Raḥmān b. ʿAwf gave the closing salām, the Messenger of Allāh ﷺ stood to complete his prayer.
+
 ### M2135.01 · matn · plain
 > لما قدمت نجران سألوني. فقالوا: إنكم تقرؤن: يا أخت هارون. وموسى قبل عيسى بكذا وكذا
 Al-Mughīrah: "When I came to Najrān they questioned me: 'You recite "O sister of Hārūn", yet Mūsā was so long before ʿĪsā.'"
