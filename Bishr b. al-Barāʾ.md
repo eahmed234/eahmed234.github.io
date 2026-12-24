@@ -4,6 +4,15 @@ arabic: بشر بن البراء بن معرور
 aliases:
   - Bishr ibn al-Bara
 type: person
+nisbah: al-Anṣārī al-Khazrajī
+father: "[[al-Barāʾ b. Maʿrūr]]"
+mother: Khulaysah bint Qays (also given as Khulaydah)
+clan: "[[Banū Salimah]]"
+role: Chief of his people, named by the Prophet ﷺ
+battles:
+  - "[[Ghazwat Badr al-Kubrā]]"
+  - "[[Ghazwat Uḥud]]"
+death: After Khaybar, from the poisoned sheep
 tags:
   - person
   - sahabi
@@ -13,34 +22,56 @@ tags:
   - martyr
   - khaybar
   - unverified
-lineage: "Anṣārī of [[al-Khazraj]], [[Banū Salimah]]"
-role: "Badri veteran, designated chieftain of Banū Salimah, martyr of the poisoned sheep at Khaybar"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, p. 215; vol. 4, pp. 93, 205; vol. 5, pp. 134–135); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 1, pp. 426–427, entry 654)"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:426–427, no. 654); [[Subul al-Hudā war-Rashād]] (3:213–215; 4:93, 204–205; 5:134–135, 145, 155)"
 ---
 
-# Bishr b. al-Barāʾ (بشر بن البراء بن معرور)
-*The Steadfast Anṣārī Veteran of Badr and Chieftain-Martyr of Khaybar*
+# Bishr b. al-Barāʾ (بشر بن البراء بن معرور) ﵁
+*Anṣārī veteran of al-ʿAqabah and Badr, who died of the poisoned sheep of Khaybar*
 
-## 1. Lineage & Early Islam
-Bishr b. al-Barāʾ b. Maʿrūr b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanam b. Kaʿb b. Salimah al-Anṣārī al-Khazrajī al-Sulamī belonged to the prominent Banū Salimah clan of **[[al-Khazraj]]** (*al-Iṣābah*, 1:426–427; *Subul al-Hudā*, 3:215; 4:93). His father, **[[al-Barāʾ b. Maʿrūr]]** ﵁, was one of the twelve *nuqabāʾ* chosen at the Second Pledge of al-ʿAqabah and the very first to orient toward the Kaʿbah in prayer before the divine injunction was revealed (*Subul al-Hudā*, 3:215).
+Bishr b. al-Barāʾ ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who witnessed al-ʿAqabah and Badr. The Prophet ﷺ named him chief of his people, and he died from a mouthful of poisoned sheep that he ate with the Prophet ﷺ after [[Ghazwat Khaybar|Khaybar]].[^i1.415][^i1.426][^i1.427]
 
-Bishr embraced Islam early and stood alongside his father at **[[Bayʿat al-ʿAqabah al-Thāniyah]]** (*al-Iṣābah*, 1:426; *Subul al-Hudā*, 3:215).
+## Lineage and family
+His father was [[al-Barāʾ b. Maʿrūr]] ﵁ b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanm b. Kaʿb b. Salimah, of al-Khazraj,[^i1.415] one of the *naqībs* (the leaders named at al-ʿAqabah), who died before the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^i1.426] His mother was Khulaysah bint Qays b. Thābit al-Ashjaʿiyyah, of Banū Duhmān, who gave the pledge and transmitted ḥadīth.[^i8.106] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that his mother was Khulaydah.[^i8.364] Al-Barāʾ also had a daughter, Umm Bishr.[^i8.364]
 
-## 2. Prophetic Designation of Chieftaincy
-In a celebrated narration transmitted through al-Zuhrī, the Messenger of Allāh ﷺ asked Banū Salimah: *"Who is your chief, O Banū Salimah?"* They said: *"Al-Jadd b. Qays, though we consider him a miser."* The Prophet ﷺ declared:
-> «وَأَيُّ دَاءٍ أَدْوَأُ مِنَ الْبُخْلِ؟! بَلْ سَيِّدُكُمُ الْأَبْيَضُ الْجَعْدُ بِشْرُ بْنُ الْبَرَاءِ بْنِ مَعْرُورٍ»
-> *"What illness is more severe than miserliness?! Rather, your chief is the fair, curly-haired Bishr b. al-Barāʾ b. Maʿrūr!"* (*al-Iṣābah*, 1:427).
+## Al-ʿAqabah and the campaigns
+Bishr was among those who gave the pledge at the [[Bayʿat al-ʿAqabah al-Thāniyah|last pledge of al-ʿAqabah]],[^s3.213][^s3.215] which he witnessed with his father. He fought at [[Ghazwat Badr al-Kubrā|Badr]] and in what came after it.[^i1.426][^s4.93]
 
-## 3. Key Sīrah Milestones
-- **[[Ghazwat Badr al-Kubrā]] (2 AH)**: Fought valiantly in the ranks of Ahl Badr among the Anṣār (*al-Iṣābah*, 1:426; *Subul al-Hudā*, 4:93).
-- **[[Ghazwat Uḥud]] (3 AH)**: Stood firm alongside the Messenger of Allāh ﷺ in the vortex of battle. When divine slumber (*nuʿās*) descended to reassure the believers, his sword dropped from his grasp without his noticing until he recovered it (*Subul al-Hudā*, 4:205).
-- **[[Bayʿat al-Riḍwān]] & [[Ghazwat Khaybar]] (6–7 AH)**: Swore the covenant under the tree at al-Ḥudaybiyah and marched to Khaybar (*Subul al-Hudā*, 5:134).
+At [[Ghazwat Uḥud|Uḥud]], when drowsiness came over the Muslims, Abū al-Yasar Kaʿb b. ʿAmr saw Bishr's sword fall from his hand without his being aware of it, until he took it up again, by then notched.[^s4.204][^s4.205]
 
-## 4. Martyrdom by Poison at Khaybar (7 AH)
-Following the surrender of the Jewish citadels of Khaybar, Zaynab bint al-Ḥārith (the wife of Sallām b. Mishkam) presented a roasted sheep saturated with lethal venom to the Prophet ﷺ, concentrating the toxin in the shoulder (*Subul al-Hudā*, 5:134). The Prophet ﷺ sat down to eat accompanied by Bishr b. al-Barāʾ (*Subul al-Hudā*, 5:134–135).
+## Chief of his people
+The Prophet ﷺ asked [[Banū Salimah]] who their chief was.[^i1.426][^i1.426n] They named Jadd b. Qays. He asked on what grounds they made him chief, and they answered that he was the richest of them, though they suspected him of miserliness. The Prophet ﷺ said: «وأيّ داء أدوأ من البخل؟ ليس ذا سيّدكم» ("And what disease is worse than miserliness? That one is not your chief"). They asked who their chief was, and he said: "Bishr b. al-Barāʾ b. Maʿrūr."[^i1.426][^i1.427] In another wording he said: «بل سيّدكم الأبيض الجعد بشر بن البراء» ("Rather, your chief is the fair, curly-haired Bishr b. al-Barāʾ").[^i1.427]
 
-Before the Prophet ﷺ received divine warning that the meat was poisoned and spat out his bite, Bishr had already swallowed a single morsel (*uklah*). Bishr soon turned cyanotic, collapsed, and attained martyrdom (*Subul al-Hudā*, 5:134–135; *al-Iṣābah*, 1:426). The Prophet ﷺ subsequently had the woman executed for his murder in retribution (*qiṣāṣ*) (*Subul al-Hudā*, 5:135).
+## The poisoned sheep
+When [[Khaybar]] was conquered, a poisoned sheep was presented to the Prophet ﷺ.[^bukh3169] A Jewish woman brought it, and he ate of it.[^bukh2617][^musl2190] She was Zaynab bint al-Ḥārith, the wife of Sallām b. Mishkam, who had asked which part of a sheep he liked best and put much of the poison in the foreleg. The Prophet ﷺ went in to [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ with Bishr, and the roasted sheep was brought to him. He took the shoulder (in one wording, the foreleg) and chewed a bite of it, while Bishr took a bone and bit from it.[^s5.134]
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, p. 215; vol. 4, pp. 93, 205; vol. 5, pp. 134–135.
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 1, pp. 426–427, entry 654.
+Bishr swallowed his mouthful. According to [[Ibn Isḥāq]] the Prophet ﷺ spat his out, while according to Ibn Shihāb al-Zuhrī he swallowed it. He told those present to put down what was in their hands, for the shoulder of the sheep was telling him that his death was announced in it. Bishr said that he had noticed this in the mouthful he ate, and that he had not spat it out only because he did not wish to spoil the Prophet's ﷺ food; once the Prophet ﷺ had swallowed, he would not prefer himself to him, and he had hoped that the Prophet ﷺ had not swallowed it. Bishr had not risen from his place before his colour turned like a *ṭaylasān*, and his pain lasted until he could not move unless he was moved.[^s5.134] He died of what he had eaten,[^s5.135] and is listed among the Muslims martyred at Khaybar.[^s5.144][^s5.145]
+
+## Disputed points
+- **The fate of the woman:** asked whether she should be killed, the Prophet ﷺ said no.[^bukh2617] It is also reported that he pardoned her and did not punish her, although Bishr died, and, from Abū Salamah from Jābir, that when Bishr died he ordered her to be killed.[^s5.135] In [[al-Wāqidī]]'s account he handed her to Bishr's next of kin, who killed her, and al-Wāqidī held this the more established. Al-Zuhrī related that she became Muslim and was left. Al-Bayhaqī suggested that the Prophet ﷺ left her at first and had her killed once Bishr died, and [[al-Suhaylī]] explained that he did not avenge himself but killed her in retaliation for Bishr.[^s5.155]
+- **The chain of the report on his chieftainship:** it is transmitted from al-Zuhrī both with its chain to [[Kaʿb b. Mālik]] and as *mursal* (without the Companion), and has supporting reports from Jābir, [[Abū Hurayrah]] and, with a weak chain, [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]].[^i1.426][^i1.427]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- *Subul al-Hudā war-Rashād*.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+
+[^bukh2617]: *Ṣaḥīḥ al-Bukhārī*, no. 2617.
+[^bukh3169]: *Ṣaḥīḥ al-Bukhārī*, no. 3169.
+[^musl2190]: *Ṣaḥīḥ Muslim*, no. 2190.
+[^i1.415]: *al-Iṣābah*, no. 622 (1:415).
+[^i1.426]: *al-Iṣābah*, no. 654 (1:426).
+[^i1.426n]: *al-Iṣābah*, 1:426 n. 6 (taḥqīq): a manuscript reads "Salimah" where the text has "Banū Naḍlah".
+[^i1.427]: *al-Iṣābah*, no. 654 (1:427).
+[^i8.106]: *al-Iṣābah*, no. 11106 (8:106–107), from Ibn Saʿd.
+[^i8.364]: *al-Iṣābah*, 8:364.
+[^s3.213]: *Subul al-Hudā*, 3:213.
+[^s3.215]: *Subul al-Hudā*, 3:215.
+[^s4.204]: *Subul al-Hudā*, 4:204.
+[^s4.93]: *Subul al-Hudā*, 4:93.
+[^s4.205]: *Subul al-Hudā*, 4:205, from al-Wāqidī.
+[^s5.134]: *Subul al-Hudā*, 5:134.
+[^s5.135]: *Subul al-Hudā*, 5:135.
+[^s5.144]: *Subul al-Hudā*, 5:144.
+[^s5.145]: *Subul al-Hudā*, 5:145.
+[^s5.155]: *Subul al-Hudā*, 5:155.
