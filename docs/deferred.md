@@ -464,6 +464,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · rewrite · I3.476.11/13 — the speaker of «وهو الذي قال لعمر: أنفر من قدر الله» and its occasion are open; reading taken: no speaker named
 - 2026-12-15 · rewrite · I3.475.06 — «وأمه أميمة…» may be part of al-Wāqidī's claim; reading taken: plain statement
 - 2026-12-15 · fix · I 3:478 — «ولا أشد حياء للعاقبة» may be a misprint; reading taken: as printed, "more modest regarding the outcome"
+- 2026-12-24 · ledger · S11.322.20 — «عيينة ابن الحارث» among those who accepted Islam with him, where ʿUbaydah b. al-Ḥārith is named elsewhere; reading taken: as printed, a note names him only from I3.475.03
+- 2026-12-24 · ledger · S11.323.11 — the sense of «لا تأمن على أحد بعدي» is unclear; reading taken: rendered literally, best left out of the note
+- 2026-12-24 · ledger · S11.323.12 — «الضحاك بن مزاحم» among those who went down into his grave; reading taken: as printed
 
 ## Sawdah bint Zamʿah
 - 2026-12-15 · ledger · I8.196.06 — «فتزوجها» is singular after Sawdah and ʿĀʾishah are both named; reading taken: "he married her", referent not stated
