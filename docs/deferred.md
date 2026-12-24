@@ -2576,3 +2576,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · M 1775, editor's note (taḥqīq) — the editor says the white and grey mule are one, that no other mule of the Prophet ﷺ is known and that it is the one called Duldul, against *Subul* 5:349, which holds Duldul to be al-Muqawqis's gift and the mule of Ḥunayn Farwah's; reading taken: the note gives *Subul* and the matn of Muslim, then the editor's view as something also said, cited as taḥqīq
 - 2026-12-24 · fix · M 1775, editor's note (taḥqīq) — ledger has no entry for «لا يعرف له صلى الله عليه وآله وسلم بغلة سواها، وهي التي يقال لها: دلدل»; reading taken: "no mule of his is known besides this white one, and … it is the one called Duldul"
 - 2026-12-24 · fix · S 11:229 — ledger has no entry for «ويحتمل أنه أراد بعدم الزواج الدخول»; reading taken: the denial may mean only that the marriage was not consummated, otherwise the many routes stand against it
+
+## ʿAbdullāh b. Jaḥsh
+- 2026-12-24 · ledger · S2.310.02 — the name after Yaʿmar is printed «ضبيرة» (with a gloss allowing ṣād); reading taken: Ḍabīrah, as printed
+- 2026-12-24 · ledger · I4.32.02 — al-Ṭabarānī's report from Jundab is printed «بعث … جحش على سرية», probably for Ibn Jaḥsh; reading taken: not used in the note
