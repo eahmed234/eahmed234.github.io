@@ -13,7 +13,7 @@ tags:
   - ansari
   - badri
   - unverified
-clan: "Disputed: Banū ʿAwf b. ʿAmr b. ʿAwf of al-Aws; also given as al-Khazrajī, of Banū Sālim b. ʿAwf"
+clan: "Disputed: Banū ʿAwf b. ʿAmr b. ʿAwf of al-Aws; also given as al-Khazrajī, as of Banū Sālim b. ʿAwf, and as of Banū Nabhān b. ʿAwf"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
   - "[[Ghazwat Uḥud|Uḥud]]"
@@ -31,7 +31,7 @@ His father's name is also given as al-Dukhshun, with a *nūn*, and in a diminuti
 
 ## Badr
 
-All agree that he was present at Badr, where he captured Suhayl b. ʿAmr.[^i5.534] Mālik composed verses on the capture, in which he said: "I captured Suhayl, and I will not seek for him any captive from all the nations."[^i5.534][^s4.70]
+All agree that he was present at Badr, where he captured Suhayl b. ʿAmr.[^i5.534] Mālik composed verses on the capture, in which he said: "I captured Suhayl, and I will not seek for him any captive from all the nations."[^i5.534] The line is also worded "I captured Suhayl, and sought no other in his place from all the nations."[^s4.70]
 
 ## Uḥud
 
