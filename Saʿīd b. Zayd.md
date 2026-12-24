@@ -22,7 +22,7 @@ mother: Fāṭimah bint Baʿjah b. Mulayḥ al-Khuzāʿiyyah
 lineage: Saʿīd b. Zayd b. ʿAmr b. Nufayl b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbdillāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb b. Luʾayy
 spouse: Fāṭimah bint al-Khaṭṭāb
 death: "50 or 51 AH; 52 is also reported"
-death_place: "al-ʿAqīq; al-Kūfah according to al-Haytham b. ʿAdī and Ibn Kathīr's narrative"
+death_place: "al-ʿAqīq; also reported: al-Kūfah (al-Haytham b. ʿAdī), and Madīnah, which Ibn Kathīr judges sounder than al-Kūfah"
 burial: "Madīnah, after being carried from al-ʿAqīq"
 role: One of the ten to whom Paradise was attested
 battles: "Uḥud and the campaigns after it, including al-Ḥudaybiyah and Tabūk; al-Yarmūk; Damascus (absent from the fighting at Badr, but given a share)"
@@ -33,7 +33,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 3, pp. 87–
 
 *One of the ten to whom Paradise was attested*
 
-Saʿīd b. Zayd ﵁, Abū al-Aʿwar al-ʿAdawī of [[Quraysh]], was one of the ten to whom Paradise was attested.[^i3.87][^bidayah11.247] He accepted Islam early, before [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, and was of the first [[al-Muhājirūn|Muhājirūn]]. He was ʿUmar's cousin and the husband of his sister, and his supplication was answered.[^s11.317]
+Saʿīd b. Zayd ﵁, Abū al-Aʿwar al-ʿAdawī of [[Quraysh]], was one of the ten to whom Paradise was attested.[^i3.87][^bidayah11.247] He accepted Islam early, before [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, and was of the first [[al-Muhājirūn|Muhājirūn]].[^i3.87][^s11.317] He was ʿUmar's cousin and the husband of his sister, and his supplication was answered.[^s11.317]
 
 ## Lineage and family
 
@@ -45,7 +45,7 @@ His wife was Fāṭimah bint al-Khaṭṭāb, ʿUmar's sister,[^s2.308] and his 
 
 He became Muslim before the Messenger of Allāh ﷺ entered [[Dār al-Arqam]].[^i3.87] His wife also accepted Islam early and was the cause of ʿUmar's Islam,[^s11.317] and Saʿīd too is described as a cause of it.[^s11.239] ʿUmar's Islam took place with Saʿīd, in his house.[^i3.87]
 
-Before his own conversion ʿUmar bound him for being a Muslim. Saʿīd later said: "By Allāh, I have seen myself when ʿUmar had me bound on account of Islam, before ʿUmar accepted Islam."[^bukh3862] In another report he speaks of being bound together with ʿUmar's sister.[^bukh3867] When ʿUmar was told that his cousin and brother-in-law Saʿīd and his sister [[Fāṭimah al-Zahrāʾ|Fāṭimah]] had become Muslims and followed Muḥammad,[^s2.371] he laid violent hands on Saʿīd. His sister rose to hold him back from her husband, and ʿUmar struck her and wounded her head.[^s2.372]
+Before ʿUmar became Muslim, he bound Saʿīd for being a Muslim. Saʿīd later said: "By Allāh, I have seen myself when ʿUmar had me bound on account of Islam, before ʿUmar accepted Islam."[^bukh3862] In another report he speaks of being bound together with ʿUmar's sister.[^bukh3867] When ʿUmar was told that his cousin and brother-in-law Saʿīd and his sister Fāṭimah had become Muslims and followed Muḥammad,[^s2.371] he laid violent hands on Saʿīd. His sister rose to hold him back from her husband, and ʿUmar struck her and wounded her head.[^s2.372]
 
 ## Emigration and campaigns
 
@@ -53,7 +53,7 @@ He emigrated[^i3.87] with his wife.[^bidayah11.247] The Prophet ﷺ paired him i
 
 Saʿīd is counted among the people of [[Ghazwat Badr al-Kubrā|Badr]],[^bukh3990] though he did not attend it. Ten nights before leaving [[al-Madīnah al-Munawwarah|Madīnah]], the Messenger of Allāh ﷺ sent him and [[Ṭalḥah b. ʿUbaydillāh]] ﵁ towards the road to al-Shām to seek news of the caravan of Quraysh. They reached al-Khawār, where Kathīr b. Mālik al-Juhanī gave them protection and concealed them until the caravan had passed. Kathīr then escorted them to Dhū al-Marwah, and when they arrived to report, they found that the Prophet ﷺ had already set out.[^s4.19] He nevertheless assigned them their shares of the spoils and their rewards.[^s4.62]
 
-He was present at [[Ghazwat Uḥud|Uḥud]] and the campaigns after it,[^i3.87] and missed none but Badr.[^s11.317] In the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ said that all the riders had been forgiven except the man on a red camel. The man, of Banū Ḍamrah and thought to be a Companion, was found with Saʿīd, who told him: "Woe to you! Go to the Messenger of Allāh ﷺ so that he may ask forgiveness for you."[^s5.39] Saʿīd had one of the horses in the army at [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]].[^s4.337] At [[Ghazwat Tabūk|Tabūk]] it was he who gave [[Hilāl b. Umayyah]] the good news that his repentance had been accepted.[^s5.477] He was also among the leading Muhājirūn who answered the call to the [[Sariyyat Usāmah b. Zayd|campaign of Usāmah b. Zayd]].[^s6.248]
+He was present at [[Ghazwat Uḥud|Uḥud]] and the campaigns after it,[^i3.87] and missed none but Badr.[^s11.317] In the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ said that all the riders had been forgiven except the man on a red camel. The man, of Banū Ḍamrah and thought to be a Companion, was found with Saʿīd, who told him: "Woe to you! Go to the Messenger of Allāh ﷺ so that he may ask forgiveness for you."[^s5.39] Saʿīd had one of the horses in the army at [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]].[^s4.337] [[Hilāl b. Umayyah]] had stayed behind from [[Ghazwat Tabūk|Tabūk]],[^s5.441] and it was Saʿīd who gave him the good news that his repentance had been accepted.[^s5.477] He was also among the leading Muhājirūn who answered the call to the [[Sariyyat Usāmah b. Zayd|campaign of Usāmah b. Zayd]].[^s6.248]
 
 ## Arwā and the answered supplication
 
@@ -65,7 +65,7 @@ In a further report, a flood then ran in al-ʿAqīq such as had never been seen 
 
 ## Merits
 
-Saʿīd narrated that the Messenger of Allāh ﷺ said "Ten are in Paradise" and named him among them; al-Tirmidhī graded the report *ḥasan ṣaḥīḥ*.[^s11.239][^s11.240] In another report he narrated the Prophet's ﷺ words on who is in Paradise in the great mosque of al-Kūfah while al-Mughīrah sat there, and when a man adjured him to say who the unnamed "follower of the believers" at the end of his list was, he answered that it was himself.[^s11.240] He also related that the Prophet ﷺ was on [[Ḥirāʾ]] when it moved, and that he struck it with his foot.[^s9.506]
+Saʿīd narrated that the Messenger of Allāh ﷺ said "Ten are in Paradise" and named him among them; al-Tirmidhī graded the report *ḥasan ṣaḥīḥ*.[^s11.239][^s11.240] In another report he narrated the Prophet's ﷺ words on who is in Paradise in the great mosque of al-Kūfah while al-Mughīrah sat there, and when a man adjured him to say who the unnamed "follower of the believers" at the end of his list was, he answered that it was himself.[^s11.240] He also related that the Prophet ﷺ was on [[Ḥirāʾ]] when it moved, and that he struck it with his foot and told it to be still, for none were upon it but a prophet, a *ṣiddīq* or a martyr; with him were Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, al-Zubayr, Saʿd, ʿAbd al-Raḥmān b. ʿAwf and Saʿīd himself.[^s9.506]
 
 He was among the excellent ones of the Companions.[^i3.87] Saʿīd b. Ḥabīb said that [[Abū Bakr al-Ṣiddīq|Abū Bakr]], ʿUmar, [[ʿUthmān b. ʿAffān|ʿUthmān]], [[ʿAlī b. Abī Ṭālib|ʿAlī]], Saʿd, Saʿīd, Ṭalḥah, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵃ held one station with the Prophet ﷺ: they were in front of him in fighting and behind him in prayer.[^i3.87][^i3.88]
 
@@ -77,7 +77,7 @@ During ʿUmar's caliphate [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] found him one
 
 He fought at al-Yarmūk and took part in the conquest of Damascus.[^i3.87] At al-Yarmūk [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] put him in his place in the centre of the army,[^bidayah9.554] and Abū ʿUbaydah later left him in charge of Damascus when he went to besiege [[Bayt al-Maqdis]].[^bidayah9.655]
 
-In the mosque of al-Kūfah he spoke of what had been done to ʿUthmān,[^bukh3862] saying that if anyone were to collapse because of it, he would be right to do so.[^bukh3867] Also in al-Kūfah, when [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] had appointed [[al-Mughīrah b. Shuʿbah]] over it and preachers spoke ill of ʿAlī, Saʿīd rose in anger, condemned the order to curse a man of the people of Paradise, and testified that the nine were in Paradise, naming himself when asked who the tenth was.[^bidayah11.90][^bidayah11.91]
+In the mosque of al-Kūfah he spoke of what had been done to ʿUthmān,[^bukh3862] saying that if anyone were to collapse because of it, he would be right to do so.[^bukh3867] Also in al-Kūfah, when [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] had appointed [[al-Mughīrah b. Shuʿbah]] over it and preachers spoke ill of ʿAlī, Saʿīd rose in anger, denounced the man who was ordering the cursing of one of the people of Paradise, and testified that the nine were in Paradise, naming himself when asked who the tenth was.[^bidayah11.90][^bidayah11.91]
 
 ## Death
 
@@ -91,9 +91,11 @@ He was tall, *ādam* and hairy, and lived some seventy-odd years.[^i3.88] When h
 
 **Office.** Ibn Kathīr states that he held no governorship after the Prophet ﷺ,[^bidayah11.247] although he also reports that Abū ʿUbaydah left him in charge of Damascus.[^bidayah9.655]
 
-**Year of death.** Al-Wāqidī gives the year 50; it is also said 51, and a third view is printed as "the year two".[^i3.88] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] elsewhere gives the possibilities as 50, 51 or 52.[^i8.407]
+**Year of death.** Al-Wāqidī gives the year 50; it is also said 51, and a third view is printed as "the year two".[^i3.88] The alternatives are also given as 50, 51 or 52.[^i8.407]
 
-**Place of death.** Al-Wāqidī says that he died at al-ʿAqīq and was carried to Madīnah.[^i3.88] Al-Haytham b. ʿAdī claimed that he died in al-Kūfah, aged seventy-three, and that al-Mughīrah b. Shuʿbah prayed over him.[^i3.88] Ibn Kathīr writes that he remained so until he died in al-Kūfah, notes the view that it was in Madīnah, and judges that the sounder.[^bidayah11.247]
+**Place of death.** Al-Wāqidī says that he died at al-ʿAqīq and was carried to Madīnah.[^i3.88] Al-Haytham b. ʿAdī claimed that he died in al-Kūfah, aged seventy-three, and that al-Mughīrah b. Shuʿbah prayed over him.[^i3.88] Ibn Kathīr first puts his death in al-Kūfah, then reports the view that it was in Madīnah and judges that the sounder.[^bidayah11.247]
+
+**Command against the ʿUraniyyīn.** The chapter on the expedition to the ʿUraniyyīn is headed as that of [[Kurz b. Jābir al-Fihrī|Kurz b. Jābir]] or Saʿīd b. Zayd.[^s6.115] [[Ibn Isḥāq]] and most name Kurz as its commander; Mūsā b. ʿUqbah names Saʿīd, where others have [[Saʿd b. Zayd al-Ashhalī]].[^s6.117]
 
 ## References
 
@@ -118,7 +120,10 @@ He was tall, *ādam* and hairy, and lived some seventy-odd years.[^i3.88] When h
 [^s4.62]: *Subul al-Hudā*, 4:62.
 [^s4.337]: *Subul al-Hudā*, 4:337.
 [^s5.39]: *Subul al-Hudā*, 5:39, from Abū Saʿīd.
+[^s5.441]: *Subul al-Hudā*, 5:441, from Ibn Isḥāq and Muḥammad b. ʿUmar.
 [^s5.477]: *Subul al-Hudā*, 5:477.
+[^s6.115]: *Subul al-Hudā*, 6:115.
+[^s6.117]: *Subul al-Hudā*, 6:117.
 [^s6.248]: *Subul al-Hudā*, 6:248.
 [^s9.506]: *Subul al-Hudā*, 9:506, from Abū Nuʿaym.
 [^s11.239]: *Subul al-Hudā*, 11:239.

@@ -467,6 +467,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.317.05 — «أروى بنت أويس» (*Subul*, *Ṣaḥīḥ Muslim* no. 1610) against «بنت أنيس» (*al-Iṣābah* 3:87); reading taken: each as printed, the note to follow the Ṣaḥīḥ
 - 2026-12-24 · rewrite · S3.365.06, S4.337.20, S5.477.07, S6.248.15 — these pages name «سعيد بن زيد» in passing; reading taken: this Companion
 - 2026-12-24 · rewrite · S6.115.01, S6.117 — Saʿīd b. Zayd as commander against the ʿUraniyyīn, where others have Saʿd b. Zayd al-Ashhalī; reading taken: not included in the note
+- 2026-12-24 · verify · S6.115.01, S6.117.15–16 — supersedes the line above: the note now reports it as a disagreement; reading taken: the chapter heading, Kurz (Ibn Isḥāq and most), Mūsā b. ʿUqbah's «سعيد» and others' Saʿd b. Zayd al-Ashhalī, as printed
 - 2026-12-24 · ledger · M1610.04 — the print has «سعد بن يزيد» in a report that is of Saʿīd; reading taken: rendered Saʿīd, print noted
 
 ## Abū ʿUbaydah b. al-Jarrāḥ
