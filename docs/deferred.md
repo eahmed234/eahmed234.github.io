@@ -2378,3 +2378,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.92.12 — *al-Iṣābah* 6:92 prints «أغروا النساء يلزمن الحجال» (likely a misprint) and «بالسماء» for «بالسماع», and gives his birth in the year of the hijrah as a second "ḥadīth"; reading taken: the first left in Arabic, untranslated, the rest as printed
 - 2026-12-24 · ledger · I6.92.15 — «وهذا قول ابن حبان، وابن البرقي»: unclear how much of the preceding statement it covers; reading taken: the statement just before it, without narrowing further
 - 2026-12-24 · ledger · I6.93.01 — «بعث إلى حنظلة … فقال شيخ»: the opening of Abū Qabīl's report is unclear; reading taken: Ḥanẓalah sent for Abū Qabīl, the old man left unnamed
+- 2026-12-24 · ledger · B10.511.01 — *al-Bidāyah* 10:511 adds Ibn al-Kalbī's details to a report from several narrators without marking where they end; reading taken: Maslamah's command of the people of Palestine at Ṣiffīn, no speaker named
+- 2026-12-24 · ledger · B11.406.01 — «إن ابن عمك هذا لمخضد»: the word is not glossed on the page; reading taken: left in Arabic
