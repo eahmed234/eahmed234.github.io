@@ -56,7 +56,7 @@ On "the second of two" when they were in the cave (9:40), Abū Bakr ﵁ related 
 
 The Prophet ﷺ called the people to fight the Romans at a time of hardship, intense heat and drought, when the fruit had ripened. Allāh rebuked those who stayed behind without excuse, in verses that include "what is the matter with you that when it is said to you 'Go out in the cause of Allāh' you cling heavily to the earth?" (9:38) and "Go out, light and heavy" (9:41).[^s5.434]
 
-[[Banū Salimah]]'s al-Jadd b. Qays asked to be excused, saying that he feared he would not be able to hold back from the women of Banū al-Aṣfar. The Prophet ﷺ turned away from him and permitted him, and 9:49 was revealed: "And among them is he who says: 'Permit me and do not put me to trial.'" Al-Jadd also told others of his clan not to go out in the heat, and 9:81 was revealed about them: "Say: The fire of Hell is hotter."[^s5.437]
+[[Banū Salimah]]'s al-Jadd b. Qays asked to be excused, saying that he feared he would not be able to hold back from the women of Banū al-Aṣfar. The Prophet ﷺ turned away from him and permitted him, and 9:49 was revealed: "And among them is he who says: 'Permit me and do not put me to trial.'" Al-Jadd and other hypocrites also held the Muslims back from going out; al-Jadd told others of his clan not to go out in the heat, and 9:81 was revealed about these hypocrites: "Say: The fire of Hell is hotter."[^s5.437]
 
 ### Those with excuses and the weepers
 
@@ -106,7 +106,7 @@ When [[Abū Ṭālib]] was dying and refused to say that there is no god but All
 
 ### The last two verses
 
-When [[Zayd b. Thābit]] ﵁ collected the Qurʾān under Abū Bakr, he found the two verses at the end of the sūrah, beginning "There has come to you a messenger from among yourselves" (9:128), with Khuzaymah al-Anṣārī ﵁ and no one else.[^bukh4679]
+When [[Zayd b. Thābit]] ﵁ collected the Qurʾān under Abū Bakr, he found the two verses at the end of the sūrah, beginning "There has come to you a messenger from among yourselves" (9:128), with Khuzaymah al-Anṣārī ﵁ and no one else; other narrations name Abū Khuzaymah, or "Khuzaymah or Abū Khuzaymah".[^bukh4679]
 
 ## Differences of report and opinion
 
