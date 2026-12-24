@@ -56,13 +56,13 @@ When the polytheists attacked [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ for calli
 
 After [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ had accepted Islam and the Companions were growing in number, ʿUtbah proposed in the gathering of Quraysh that he go to the Prophet ﷺ and offer him things, some of which he might accept.[^s2.335] In another report, which al-Ḥākim graded sound, Quraysh looked for the man most learned in sorcery, soothsaying and poetry to speak to him, and chose ʿUtbah.[^s2.335]
 
-ʿUtbah sat down with him, addressed him as his nephew, and acknowledged his high lineage. He charged him with splitting his people and faulting their gods and forefathers.[^s2.335] He then offered him wealth until he was the richest of them, chieftainship, or kingship; and if what came to him was a spirit he could not drive away, treatment at their expense. The Prophet ﷺ heard him out, then recited to him the opening of Sūrat Fuṣṣilat. When he reached the warning of a thunderbolt like that of ʿĀd and Thamūd (41:13), ʿUtbah put his hand over the Prophet's mouth and begged him by their kinship to stop.[^s2.336]
+ʿUtbah sat down with him, addressed him as his nephew, and acknowledged his high lineage. He charged him with splitting his people and faulting their gods and declaring their forefathers unbelievers.[^s2.335] He then offered him wealth until he was the richest of them, chieftainship, or kingship; and if what came to him was a spirit he could not drive away, treatment at their expense. The Prophet ﷺ heard him out, then recited to him the opening of Sūrat Fuṣṣilat. When he reached the warning of a thunderbolt like that of ʿĀd and Thamūd (41:13), ʿUtbah put his hand over the Prophet's mouth and begged him by their kinship to stop.[^s2.336]
 
 ʿUtbah then kept away from his companions, and [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] said that he had gone over to Muḥammad out of need. Angered, ʿUtbah swore never to speak to Muḥammad again.[^s2.336][^s2.337] He told Quraysh that what he had heard was not poetry, sorcery or soothsaying, and that he had feared the punishment would descend on them, since Muḥammad did not lie when he said a thing. He urged them to leave the man alone: if the other Arabs struck him down they would be rid of him, and if he prevailed, his might would be theirs. They answered that he had bewitched him, and ʿUtbah told them to do as they pleased.[^s2.337]
 
 ### The garden at al-Ṭāʾif
 
-When the Prophet ﷺ was driven out of [[al-Ṭāʾif]] with his feet bleeding, he took shade in a garden where ʿUtbah and Shaybah were; he disliked their being there, knowing their enmity to Allāh and His Messenger.[^s2.438][^s2.439] Seeing his state, the two were moved by kinship and sent him grapes with their servant ʿAddās, a Christian from Nineveh. ʿAddās kissed the Prophet's ﷺ head, hands and feet, and his masters warned him not to let the man turn him from his religion.[^s2.439] ʿAddās was also the servant whom [[Khadījah bint Khuwaylid|Khadījah]] ﵂ went to ask about Jibrīl.[^s2.235][^s2.236]
+When the Prophet ﷺ was driven out of [[al-Ṭāʾif]] with his feet bleeding, he took shade in a garden where ʿUtbah and Shaybah were; he disliked their being there, knowing their enmity to Allāh and His Messenger.[^s2.438][^s2.439] Seeing his state, the two were moved by kinship and sent him grapes with their servant ʿAddās, a Christian from Nineveh. ʿAddās kissed the Prophet's ﷺ head, hands and feet, and his masters warned him not to let the man turn him from his religion. Later, when the two were about to set out for Badr and ordered him to go with them, he asked whether it was the man he had seen in their garden that they meant to fight, and swore that the mountains would not stand before him. They answered that the man had bewitched him with his tongue.[^s2.439] ʿAddās was also the servant whom [[Khadījah bint Khuwaylid|Khadījah]] ﵂ went to ask about Jibrīl.[^s2.235][^s2.236]
 
 ## Badr
 
@@ -76,7 +76,7 @@ When two captured water-carriers named ʿUtbah and other nobles as being with th
 
 ### His counsel
 
-Ḥakīm b. Ḥizām came to ʿUtbah as the elder and chief of Quraysh and asked him to lead the people back, taking on himself the matter of his slain ally ʿAmr b. al-Ḥaḍramī. ʿUtbah agreed to pay the blood-money and for the property taken, and sent Ḥakīm to Abū Jahl, the one man he feared would divide the people. He then told Quraysh that they would gain nothing by fighting Muḥammad and his Companions, for if they won, each would have to look at a man who had killed one of his kin. They should go home and leave him to the rest of the Arabs. "Bind it on my head today," he said (that is, lay the shame on me), "and say: ʿUtbah has turned coward."[^s4.32]
+Ḥakīm b. Ḥizām came to ʿUtbah as the elder and chief of Quraysh and asked him to lead the people back, taking on himself the matter of his slain ally ʿAmr b. al-Ḥaḍramī. ʿUtbah agreed to pay the blood-money and for the property taken, and sent Ḥakīm to Abū Jahl, the one man he feared would divide the people. He then told Quraysh that they would gain nothing by fighting Muḥammad and his Companions, for if they won, each would have to look at a man who had killed one of his kin. They should go home and leave him to the rest of the Arabs. "Bind it on my head today," he said (that is, lay the shame on me), "and say: ʿUtbah has turned coward."[^s4.32][^s4.141]
 
 Abū Jahl answered that ʿUtbah's lung had swelled, a phrase for cowardice, and that he was afraid for his son, who was among the Muslims. He then stirred up ʿĀmir b. al-Ḥaḍramī, who raised the cry for ʿAmr. War flared and ʿUtbah's counsel came to nothing.[^s4.32][^s4.142] ʿUtbah retorted that Abū Jahl, whom he called "the one who dyes his backside yellow", would learn whose lung had swelled. He looked for a helmet, but none in the army would fit his large head, so he wound a cloak round it.[^s4.33] He was also among those polytheists who, seeing how few the Muslims were, said that their religion had deluded them.[^s4.33]
 
@@ -84,7 +84,7 @@ Abū Jahl answered that ʿUtbah's lung had swelled, a phrase for cowardice, and 
 
 ʿUtbah came out between his brother Shaybah and his son [[al-Walīd b. ʿUtbah|al-Walīd]] and called for single combat. Three of the [[al-Anṣār|Anṣār]] came forward, but the challengers asked for their equals from their own people, and the Prophet ﷺ sent out [[ʿUbaydah b. al-Ḥārith|ʿUbaydah]], Ḥamzah and [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵃. ʿUbaydah, the eldest, faced ʿUtbah; each disabled the other with a blow, and Ḥamzah and ʿAlī then finished ʿUtbah off.[^s4.35] Badr was fought on 17 Ramaḍān[^s4.79] in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i5.56]
 
-[[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ swore that the verse "These are two adversaries who disputed concerning their Lord" (al-Ḥajj 22:19) came down about the six who fought: Ḥamzah, ʿAlī and ʿUbaydah on one side, ʿUtbah, Shaybah and al-Walīd on the other.[^bukh3966] Qays b. ʿUbād said the same.[^bukh3965] Abū Jahl told the people not to be troubled by the killing of ʿUtbah and Shaybah, for they had been hasty.[^s4.43]
+[[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ swore that the verse "These are two adversaries who disputed concerning their Lord" (al-Ḥajj 22:19) came down about the six who fought: Ḥamzah, ʿAlī and ʿUbaydah on one side, ʿUtbah, Shaybah and al-Walīd on the other.[^s4.36][^bukh3966] Qays b. ʿUbād said the same.[^bukh3965] Abū Jahl told the people not to be troubled by the killing of ʿUtbah and Shaybah, for they had been hasty.[^s4.43]
 
 ### The well
 
@@ -102,7 +102,7 @@ His children included:
 - Abū Ḥudhayfah ﵁, one of the earliest Muslims, who made both emigrations;[^i7.74]
 - Abū Hāshim, Abū Ḥudhayfah's half-brother through their father and [[Muṣʿab b. ʿUmayr]]'s through their mother, Khunās bint Mālik;[^i7.346]
 - [[Hind bint ʿUtbah|Hind]], mother of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]];[^i8.346]
-- [[Fāṭimah al-Zahrāʾ|Fāṭimah]], who married ʿAqīl b. Abī Ṭālib;[^i8.275]
+- Fāṭimah, who married ʿAqīl b. Abī Ṭālib;[^i8.275]
 - Umm Abān;[^i8.354]
 - Umm Kulthūm, who married [[ʿAbd al-Raḥmān b. ʿAwf]] and bore him Sālim the elder;[^i8.462]
 - Fāriʿah, sister of Hind, who married Ḥabīb b. ʿAmr al-Dawsī;[^i8.261]
@@ -110,7 +110,7 @@ His children included:
 
 ## Disputed points
 
-**Who killed him.** ʿUbaydah fought ʿUtbah, and Ḥamzah and ʿAlī finished him off.[^s4.35] It is also said of Ḥamzah that he killed Shaybah and shared in the killing of ʿUtbah, or the reverse.[^i2.106]
+**Who killed him.** ʿUbaydah fought ʿUtbah, and Ḥamzah and ʿAlī finished him off.[^s4.35] Ḥamzah either killed Shaybah and shared in the killing of ʿUtbah, or the reverse.[^i2.106] In Ibn Isḥāq's report it was Ḥamzah who killed ʿUtbah and ʿAlī who killed al-Walīd, while Shaybah struck ʿUbaydah.[^i4.353]
 
 **His gibe at Abū Jahl.** The phrase "you who dye your backside yellow" is explained as an imputation of indecency, as a taunt at a pampered man untried by hardship, or as a charge of cowardice; in *al-Imlāʾ* it is said that the Arabs use it of a coward without meaning a charge of effeminacy.[^s4.131] Al-Suhaylī supposed that Abū Jahl had used perfume, or meant to, once the caravan was safe, and that this prompted ʿUtbah's words.[^s4.131][^s4.143] Al-Ṣāliḥī rejects this as contrary to the apparent meaning of the words, and because [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] used the same phrase of Abū Jahl.[^s4.131][^s4.143]
 
@@ -151,6 +151,7 @@ His children included:
 [^s4.32]: *Subul al-Hudā*, 4:32.
 [^s4.33]: *Subul al-Hudā*, 4:33.
 [^s4.35]: *Subul al-Hudā*, 4:35.
+[^s4.36]: *Subul al-Hudā*, 4:36.
 [^s4.43]: *Subul al-Hudā*, 4:43.
 [^s4.55]: *Subul al-Hudā*, 4:55.
 [^s4.56]: *Subul al-Hudā*, 4:56, from Ibn Isḥāq.
@@ -159,11 +160,13 @@ His children included:
 [^s4.75]: *Subul al-Hudā*, 4:75.
 [^s4.79]: *Subul al-Hudā*, 4:79.
 [^s4.131]: *Subul al-Hudā*, 4:131.
+[^s4.141]: *Subul al-Hudā*, 4:141.
 [^s4.142]: *Subul al-Hudā*, 4:142.
 [^s4.143]: *Subul al-Hudā*, 4:143.
 [^s5.74]: *Subul al-Hudā*, 5:74, from al-Wāqidī.
 [^i1.208]: *al-Iṣābah*, 1:208, from al-Wāqidī.
 [^i2.106]: *al-Iṣābah*, 2:106.
+[^i4.353]: *al-Iṣābah*, 4:353.
 [^i5.56]: *al-Iṣābah*, 5:56.
 [^i7.74]: *al-Iṣābah*, no. 9760 (7:74).
 [^i7.346]: *al-Iṣābah*, 7:346.
