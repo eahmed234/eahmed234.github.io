@@ -34,7 +34,7 @@ Anas: "My family told me to go to the Prophet ﷺ and ask him for those they had
 
 ### M1771.01 · matn · plain
 > كان يجعل للنبي صلى الله عليه وآله وسلم النخلات من أرضه. حتى فتحت عليه قريظة والنضير، فجعل، بعد ذلك، يرد عليه ما كان أعطاه.
-Anas: (a man) would assign to the Prophet ﷺ palm trees from his land, until Qurayẓah and al-Naḍīr were conquered for him; after that he began to return to him what he had given him.
+Anas: (a man) would assign to the Prophet ﷺ palm trees from his land, until Qurayẓah and al-Naḍīr were conquered for him; after that the Prophet ﷺ began to return to the man what he had given him.
 
 ### M1365.01 · matn · plain
 > فقال: يا نبي الله! أعطيت دحية، صفية بنت حيي، سيد قريظة والنضر؟ ما تصلح إلا لك.

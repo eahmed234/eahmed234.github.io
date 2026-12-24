@@ -63,7 +63,7 @@ He sent [[Muḥammad b. Maslamah]] ﵁ to order them out of his land within ten 
 
 ### Their property
 
-Their property was *fayʾ*, won without the Muslims spurring horses or camels, and it belonged to the Prophet ﷺ in particular. He spent from it on his family's maintenance for the year and put the rest into arms and mounts in the way of Allāh.[^bukh2904][^musl1757] He divided it among the [[al-Muhājirūn|Muhājirūn]] and gave none of the Anṣār anything from it except two needy men, [[Sahl b. Ḥunayf]] and [[Abū Dujānah]] ﵄.[^s4.325] A man would assign palm trees to the Prophet ﷺ until Qurayẓah and al-Naḍīr were conquered; after that he began returning to him what he had given.[^bukh4120][^musl1771]
+Their property was *fayʾ*, won without the Muslims spurring horses or camels, and it belonged to the Prophet ﷺ in particular. He spent from it on his family's maintenance for the year and put the rest into arms and mounts in the way of Allāh.[^bukh2904][^musl1757] He divided it among the [[al-Muhājirūn|Muhājirūn]] and gave none of the Anṣār anything from it except two needy men, [[Sahl b. Ḥunayf]] and [[Abū Dujānah]] ﵄.[^s4.325] A man would assign palm trees to the Prophet ﷺ until Qurayẓah and al-Naḍīr were conquered; after that the Prophet ﷺ began returning to the man what he had given.[^bukh4120][^musl1771]
 
 ## After the expulsion
 
