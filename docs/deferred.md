@@ -2363,3 +2363,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S6.227.01 — «أسعد اللَّه المغيرة قد قتلتم الرّبّة» looks like a misprint (perhaps a curse on al-Mughīrah and "al-Rabbah has killed him"); reading taken: a shout, not quoted, and their saying that the idol would defend itself
 - 2026-12-24 · fix · I3.477.06 — «ليس لك معه أمر» can mean that Abū ʿUbaydah had no authority alongside ʿAmr, or that he had nothing to do with ʿAmr's command; reading taken: the words quoted literally
 - 2026-12-24 · fix · S 12:338 n. 5 — ledger has no entry for the editors' grading of the report through Mujālid on this page; reading taken: the footnote definition cites it as taḥqīq
+
+## ʿAbdullāh b. ʿAmr b. Ḥarām
+- 2026-12-24 · ledger · I4.163.04 — the print has «عبد الرحمن بن عمرو بن حرام» where the same Abū Yaʿlā report at I 3:56 has «عبد الله»; reading taken: the name as printed, flagged as a likely misprint
+- 2026-12-24 · ledger · I8.348.01 — Hind bint ʿAmr, Jābir's paternal aunt, is printed «بن حزام», apparently for «حرام»; reading taken: Ḥizām as printed, and ʿAbdullāh not named as her brother by the page
+- 2026-12-24 · ledger · K1351.04 — «كيوم وضعته هنية، غير أذنه» is compressed; reading taken: as on the day he was laid, except for a little, apart from his ear
+- 2026-12-24 · ledger · S4.250.01 — *Subul* prints «فاطمة بنت عمرة» and «مجزعا» where Muslim 2471 has «عمرو» and «مجدعا»; reading taken: notes follow the Ṣaḥīḥayn wording
+- 2026-12-24 · rewrite · K1352, I4.163.01–03 — Jābir moved his father to a grave of his own after six months, while Mālik's report has him and ʿAmr b. al-Jamūḥ in one grave when the torrent exposed it; reading taken: both reported, not reconciled
+- 2026-12-24 · rewrite · I8.348.02 — al-Shumūs bint ʿAmr b. Ḥarām b. Thaʿlabah is not called ʿAbdullāh's sister on the page; reading taken: not mentioned
+- 2026-12-24 · verify · S4.214.01, S4.226.01–07 — three accounts of who set out to carry the body (Hind; Jābir sent by his sisters; Jābir's paternal aunt); reading taken: all three reported, not reconciled, no one identified with another
