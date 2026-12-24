@@ -37,7 +37,7 @@ Umm al-Faḍl told the Prophet ﷺ that she had dreamed that one of his limbs wa
 
 [[ʿAbdullāh b. Jaʿfar]] ﵁ recalled that he, Qutham and ʿUbaydullāh b. al-ʿAbbās were playing when the Prophet ﷺ passed by on his mount. He said, "Lift this one up to me," and seated ʿAbdullāh in front of him, then said the same of Qutham and seated him behind. ʿUbaydullāh was dearer to al-ʿAbbās than Qutham, but the Prophet ﷺ did not hold back out of shyness before his uncle from carrying Qutham and leaving ʿUbaydullāh.[^i5.321][^s11.119]
 
-A list of the Prophet's ﷺ household who stood by him on the day of [[Ghazwat Ḥunayn|Ḥunayn]] includes Qutham. An objection has been raised to the list: all the historians, so far as the objector knew, counted one of those in it as still small when the Prophet ﷺ died, so how could he have been at [[Ḥunayn]]?[^s5.329]
+A list of the Prophet's ﷺ household who stood by him on the day of [[Ghazwat Ḥunayn|Ḥunayn]] includes Qutham. An objection has been raised to his inclusion: all the historians, so far as the objector knew, counted him as still small when the Prophet ﷺ died, so how could he have been at [[Ḥunayn]]?[^s5.329]
 
 Ibn al-Sakan and others held that it is not sound that Qutham heard ḥadīth from the Prophet ﷺ,[^i5.320] and Abū Bakr al-Bardījī mentions a statement that he was not a Companion. Zuhayr b. Muʿāwiyah mentions a narration of his from Abū Isḥāq al-Sabīʿī.[^i5.321]
 
@@ -57,7 +57,7 @@ When ʿAlī became caliph he removed Khālid b. al-ʿĀṣ b. Hishām from Makka
 
 In the days of Muʿāwiyah, Qutham went to Khurāsān and Samarqand with Saʿīd b. ʿUthmān b. ʿAffān.[^i5.321][^s11.120] On one campaign Saʿīd offered to assign him a hundred shares, and he answered that one share for himself and two for his horse were enough, the same as other Muslims received.[^s11.120] He was present at the conquest of Samarqand.[^b11.303] He died there,[^s11.120] and it is said that he was martyred there;[^s11.120] ʿAbdullāh b. Jaʿfar and Ibn Ḥibbān stated that he was martyred.[^i5.321] It is also said that he was among those killed when Saʿīd fought the Turks near Samarqand in 56 AH.[^b11.305] He left no descendants.[^s11.120]
 
-A saying related of him is that the generous man is the one who gives when he is asked.[^s11.120]
+A saying related of him is that the generous man is the one who gives a gift when he is asked, and who regards the person who came to him with the request as having done him a favour.[^s11.120]
 
 ## References
 
