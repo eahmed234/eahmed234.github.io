@@ -14,72 +14,72 @@ tags:
   - mustadafun
   - habashah
   - unverified
-clan: "Banū Sahm (Quraysh)"
-lineage: "Hishām b. al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Sahm al-Qurashī al-Sahmī"
-kinship: "Full/Paternal brother of [[ʿAmr b. al-ʿĀṣ]]"
-death: "Martyred at Ajnādayn (or al-Yarmūk) in the Levant"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 226–227); *al-Iṣābah*, 6:423–424 (no. 8986)"
+kunya: "Abū Muṭīʿ"
+clan: "[[Banū Sahm]] (Quraysh)"
+lineage: "Hishām b. al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Sahm al-Sahmī"
+mother: "Umm Ḥarmalah bint Hishām b. al-Mughīrah"
+brother: "[[ʿAmr b. al-ʿĀṣ]]"
+death: "Killed at Ajnādayn, or, in another view, at al-Yarmūk"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]], 6:423–424 (no. 8986)"
 ---
 
 # Hishām b. al-ʿĀṣ (هشام بن العاص السهمي)
-*The Believing Son of al-ʿĀṣ, Heroic Martyr of Ajnādayn, and Deliveree of Prophetic Rescue*
+*The brother of ʿAmr held back in Makkah from the Hijrah*
 
-## 1. Lineage & Kinsfolk
+**Hishām b. al-ʿĀṣ al-Sahmī** ﵁, brother of [[ʿAmr b. al-ʿĀṣ]] ﵁, was an early Muslim who emigrated to [[Abyssinia|al-Ḥabashah]].[^i6.423] His people in [[Makkah al-Mukarramah|Makkah]] prevented him from emigrating to [[al-Madīnah al-Munawwarah|Madīnah]],[^s3.226] and he did not arrive there until after [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Khandaq]].[^s2.369] He was killed fighting the Rūm in the time after the Prophet ﷺ.[^i6.424]
 
-**Hishām b. al-ʿĀṣ** b. Wāʾil b. Hāshim b. Suʿayd b. Sahm al-Qurashī al-Sahmī (kunya: *Abū Muṭīʿ*, previously *Abū al-ʿĀṣ* before the Prophet ﷺ renamed him) was an illustrious early Companion from Banū Sahm (*al-Iṣābah*, 6:423).
-- **Father**: al-ʿĀṣ b. Wāʾil al-Sahmī, prominent chieftain and adversary of Islam.
-- **Mother**: Umm Ḥarmalah bint Hishām b. al-Mughīrah al-Makhzūmiyyah (*al-Iṣābah*, 6:423).
-- **Brother**: The renowned statesman and general **[[ʿAmr b. al-ʿĀṣ]]** ﵁ (*al-Iṣābah*, 6:423).
+## Lineage and family
 
-Regarding the two brothers, the Messenger of Allāh ﷺ bore witness to their sincere faith, declaring:
-> «ابْنَا الْعَاصِ مُؤْمِنَانِ: هِشَامٌ، وَعَمْرٌو!»
-> *"The two sons of al-ʿĀṣ are believers: Hishām and ʿAmr!"* (*al-Iṣābah*, 6:423).
+He was Hishām b. al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Sahm, of [[Banū Sahm]].[^i6.423][^i4.537] His mother was Umm Ḥarmalah bint Hishām b. al-Mughīrah. He had the kunyah Abū al-ʿĀṣ, and the Prophet ﷺ gave him the kunyah Abū Muṭīʿ.[^i6.423]
 
----
+## Islam and emigration to al-Ḥabashah
 
-## 2. Early Conversion & Abyssinia
+He accepted Islam early and emigrated to al-Ḥabashah.[^i6.423] He is listed among those of the second emigration there.[^s2.407] He was among those who came back to Makkah from al-Ḥabashah.[^s2.369]
 
-Hishām was an early convert in Makkah who preceded his brother ʿAmr into Islam by many years (*al-Iṣābah*, 6:423). Enduring intense opposition from his father and clan, he joined the migration to Abyssinia (*al-Iṣābah*, 6:423).
+## Held back in Makkah
 
-He later returned to Makkah to participate in the general migration to Madīnah (*Subul al-Hudā*, 3:226).
+When the Muslims were emigrating to Madīnah, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, [[ʿAyyāsh b. Abī Rabīʿah|ʿAyyāsh]] ﵁ and Hishām arranged to meet at al-Tanāḍub, above [[Sarif]], agreeing that if one of them had not arrived by morning, he had been held back and the others should go on. ʿUmar and ʿAyyāsh arrived, but Hishām's people had found him out and stopped him. He was put to trial over his religion and succumbed.[^s3.226]
 
----
+ʿUmar and those with him used to say that Allāh would accept no repentance from people who had known Him and then returned to unbelief because of a trial, and those who had succumbed said the same of themselves. After the Prophet ﷺ came to Madīnah, Allāh sent down the verses that begin "O My servants who have transgressed against themselves, do not despair of the mercy of Allāh" (al-Zumar 39:53–55). ʿUmar wrote them on a sheet and sent it to Hishām. Hishām read it at [[Dhū Ṭuwā]] without understanding it until he asked Allāh to make him understand; it then came to his heart that the verses had been sent down about them and about what they had been saying of themselves.[^s3.226]
 
-## 3. Imprisonment at the Hijrah & Revelation of Sūrat al-Zumar
+[[Ibn Isḥāq]]'s account continues that Hishām then mounted his camel and joined the Prophet ﷺ.[^s3.226] [[Ibn Hishām]] relates, from one whom he trusted, that the Prophet ﷺ asked in Madīnah who would bring him ʿAyyāsh and Hishām, and [[al-Walīd b. al-Walīd]] ﵁ undertook it.[^s3.226] The two were held in a house without a roof. Al-Walīd climbed in to them at evening, cut their fetters with his sword against a flint, and brought them to the Prophet ﷺ.[^s3.227] Hishām reached Madīnah only after Badr, Uḥud and al-Khandaq.[^s2.369]
 
-When the Hijrah to Madīnah began, Hishām made a mutual pact with **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ and **[[ʿAyyāsh b. Abī Rabīʿah]]** ﵁ to meet at al-Tanāḍub above Sarif (*Subul al-Hudā*, 3:226). 
+## Al-Ḥudaybiyah and the expedition before the Conquest
 
-However, his people discovered his intent, seized him, and threw him into heavy fetters in Makkah (*Subul al-Hudā*, 3:226). Under excruciating torture and trial (*fitnah*), he succumbed under duress (*Subul al-Hudā*, 3:226). The Companions in Madīnah initially believed that Allāh would never accept the repentance of those who broke under torture after having known the truth (*Subul al-Hudā*, 3:226).
+At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he was one of ten Muslims who had gone into Makkah with the Prophet's ﷺ permission, under the protection of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, or, it is said, secretly. They were found out and seized, and [[Quraysh]] later sent them back with ʿUthmān.[^s5.48]
 
-Allāh decisively revoked their despair, revealing the majestic proclamation of divine mercy in Sūrat al-Zumar:
-> ﴿قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ﴾
-> *"Say: 'O My servants who have transgressed against themselves! Do not despair of the mercy of Allāh. Indeed, Allāh forgives all sins. Indeed, He is the Forgiving, the Merciful.'"* (Qurʾān 39:53; *Subul al-Hudā*, 3:226).
+The Prophet ﷺ sent him on an expedition (*sariyyah*) in Ramaḍān before the [[Fatḥ Makkah|Conquest of Makkah]].[^i6.423]
 
-ʿUmar b. al-Khaṭṭāb personally wrote down the verses on parchment and dispatched them secretly to Hishām in Makkah (*Subul al-Hudā*, 3:226). Hishām read them repeatedly in the valley of Dhū Ṭuwā until Allāh opened his heart to understand that they were revealed specifically to comfort him and his oppressed brethren (*Subul al-Hudā*, 3:226).
+## Merits
 
----
+The Prophet ﷺ said: "The two sons of al-ʿĀṣ are believers: Hishām and ʿAmr."[^i6.423]
 
-## 4. Rescue by al-Walīd b. al-Walīd
+## After the Prophet ﷺ
 
-While imprisoned in an unroofed dwelling alongside ʿAyyāsh b. Abī Rabīʿah, the Prophet ﷺ in Madīnah called for volunteers to liberate them (*Subul al-Hudā*, 3:226). **[[al-Walīd b. al-Walīd]]** ﵁ infiltrated Makkah, severed their iron bonds over a flint stone with his sword, and brought Hishām and ʿAyyāsh safely to Madīnah on his camel (*Subul al-Hudā*, 3:226–227).
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent him to the king of the Rūm, and he was one of the horsemen.[^b9.612] An account of being sent with a man of Quraysh to call Hiraql to Islam is given from a Hishām b. al-ʿĀṣ al-Umawī; in a similar story told elsewhere the envoy is Hishām b. al-ʿĀṣ al-Sahmī.[^i6.424]
 
-Following his arrival in Madīnah, the Prophet ﷺ dispatched Hishām on military expeditions, including a reconnaissance company prior to Fatḥ Makkah (*al-Iṣābah*, 6:423).
+## Death
 
----
+At Ajnādayn, Hishām, a righteous man, saw some of the Muslims drawing back. He threw the *mighfar* (mail covering) from his face and advanced into the front of the enemy, shouting: "Company of Muslims, to me, to me! I am Hishām b. al-ʿĀṣ! Is it from Paradise that you flee?" He fought until he was killed.[^i6.424] When the Rūm were routed, they reached a place that only one person at a time could cross and fought over it; Hishām fought there until he was killed, and his body fell across the gap and blocked it. The Muslims, reaching it, shrank from treading on him. ʿAmr told them that Allāh had granted him martyrdom and raised up his spirit, and that this was only a body. He rode over it and the people followed until it was cut to pieces; ʿAmr afterwards gathered the remains and buried them.[^i6.424]
 
-## 5. Heroic Martyrdom at Ajnādayn
+## Disputes
 
-Hishām took part in the Syrian campaigns with unquenchable yearning for martyrdom. His brother ʿAmr b. al-ʿĀṣ later testified:
-> *"Hishām and I were present together at the front; both of us beseeched Allāh for martyrdom. When morning came, I was deprived of it, while Hishām was granted it!"* (*al-Iṣābah*, 6:423).
+**Where he was killed.** [[Mūsā b. ʿUqbah]], ʿUrwah, Ibn Isḥāq, Abū ʿUbayd, Muṣʿab, al-Zubayr and others count him among those martyred at Ajnādayn.[^i6.424] ʿAmr, however, is reported to have said that he and Hishām were both present at al-Yarmūk asking Allāh for martyrdom, and that by morning it had been denied to him and granted to Hishām.[^i6.423] [[Ibn Saʿd]] also held that he was killed at al-Yarmūk.[^b9.672] [[Ibn Kathīr]] considers Ajnādayn the more correct.[^b9.612] Ibn Isḥāq dates the battle of Ajnādayn to Saturday, three nights before the end of Jumādā al-Ūlā 13 AH, as does [[al-Wāqidī]].[^b9.603]
 
-At the **Battle of Ajnādayn**, noticing hesitation in a sector of the Muslim line, Hishām cast off his helmet, charged headlong into the center of the Byzantine ranks, and cried:
-> «يَا مَعْشَرَ الْمُسْلِمِينَ، إِلَيَّ، إِلَيَّ! أَنَا هِشَامُ بْنُ الْعَاصِ! أَمِنَ الْجَنَّةِ تَفِرُّونَ؟!»
-> *"O assembly of Muslims! Unto me, unto me! I am Hishām b. al-ʿĀṣ! Is it from Paradise that you flee?!"* (*al-Iṣābah*, 6:424).
+## References
 
-He fought valiantly until he was martyred. As the routed Roman soldiers attempted to hold a narrow pass, Hishām's body fell across the breach, plugging the gap with his frame (*al-Iṣābah*, 6:424).
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
 
----
-
-## 6. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 226–227 (*Hijrat Hishām wa-sabab nuzūl al-Zumar*).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 6, pp. 423–424 (biography no. 8986).
+[^i6.423]: *al-Iṣābah*, no. 8986 (6:423).
+[^i6.424]: *al-Iṣābah*, nos. 8986 and 8986 م (6:424).
+[^i4.537]: *al-Iṣābah*, no. 5897 (4:537).
+[^s2.369]: *Subul al-Hudā*, 2:369.
+[^s2.407]: *Subul al-Hudā*, 2:407.
+[^s3.226]: *Subul al-Hudā*, 3:226, from Ibn Isḥāq and Ibn Hishām.
+[^s3.227]: *Subul al-Hudā*, 3:227.
+[^s5.48]: *Subul al-Hudā*, 5:48.
+[^b9.603]: *al-Bidāyah wa-l-Nihāyah*, 9:601–603.
+[^b9.612]: *al-Bidāyah wa-l-Nihāyah*, 9:612.
+[^b9.672]: *al-Bidāyah wa-l-Nihāyah*, 9:672.

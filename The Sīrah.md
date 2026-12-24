@@ -258,7 +258,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Wāqid b. ʿAbdillāh]] ﵁ — *Ally of Banū ʿAdī, first combatant to slay an enemy in Islam (at Nakhlah), and Badri veteran*
 - [[Abū Marthad al-Ghanawī]] ﵁ — *Kannāz b. al-Ḥuṣayn; ally of Ḥamzah, present at Badr*
 - [[Marthad b. Abī Marthad al-Ghanawī]] ﵁ — *Fought at Badr, and was martyred in the expedition of al-Rajīʿ*
-- [[Hishām b. al-ʿĀṣ]] ﵁ — *Brother of ʿAmr b. al-ʿĀṣ, persecuted early convert, captive in Makkah, and martyr of Yarmūk*
+- [[Hishām b. al-ʿĀṣ]] ﵁ — *Brother of ʿAmr b. al-ʿĀṣ, persecuted early convert, captive in Makkah, and martyr of Ajnādayn or al-Yarmūk*
 - [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ — *Maternal brother of Abū Jahl, early emigrant, captive of Makkah, and subject of the prophetic qunūt*
 - [[Salāmah b. Hishām]] ﵁ — *Early Muslim of Banū Makhzūm, held in Makkah and named in the Prophet's ﷺ prayer for deliverance*
 - [[al-Walīd b. al-Walīd]] ﵁ — *Brother of Khālid b. al-Walīd, captive of Badr who embraced Islam and rescued fellow believers*
