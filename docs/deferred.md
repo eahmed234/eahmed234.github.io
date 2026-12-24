@@ -2297,6 +2297,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · B11.276.03 — «توفي حكيم في هذه السنة» does not name the year, which is given in the neighbouring obituary (11:273) as fifty-four; reading taken: the year 54
 - 2026-12-24 · fix · I2.98.02 — settled, replacing the verify line on two birth dates: «وذلك قبل مولد النبي ﷺ بخمس سنين» dates the incident of ʿAbd al-Muṭṭalib, not Ḥakīm's birth; reading taken: the note says so, and the infobox gives only thirteen years before the Elephant
 - 2026-12-24 · verify · B8.509.01 / B11.274.05 — the robe of Dhū Yazan: 8:509–510 has it refused as a gift and then bought, 11:274 says only that Ḥakīm gave it and the Prophet ﷺ wore it; reading taken: the detailed report of 8:509–510
+- 2026-12-24 · rewrite · B11.275.03 — al-Bidāyah has al-Zubayr owing Ḥakīm a hundred thousand at his death, while in K 3129 «مائة ألف» is the figure ʿAbdullāh gave Ḥakīm for al-Zubayr's debt; reading taken: the note says only that Ḥakīm was one of the richest of people
+- 2026-12-24 · rewrite · B11.275.02 / S5.216.04 — al-Bidāyah has Ḥakīm accept Islam on the morning after Abū Sufyān, Subul 5:216 has him testify during the night audience; reading taken: both, the former as "another account"
 
 ## Khallād b. Suwayd
 
