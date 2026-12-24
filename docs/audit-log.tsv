@@ -461,3 +461,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 05:21	Badr	1	55	0	0	-	-	-	clean
 2026-12-24 05:20	Jannat al-Baqīʿ	1	75	1	0	1	0	0	fixed, re-audit
 2026-12-24 05:22	Jannat al-Baqīʿ	2	62	0	1	0	0	1	passed, fixed
+2026-12-24 05:22	Banū Sulaym	1	84	2	2	3	1	0	fixed, re-audit
+2026-12-24 05:23	Banū Sulaym	2	95	0	0	-	-	-	passed

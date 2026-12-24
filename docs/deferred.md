@@ -2897,3 +2897,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Jannat al-Baqīʿ
 - 2026-12-24 · fix · S 12:52 / S12.52.02 — whether «فكان أول من مات من المسلمين ودفن بالبقيع» is Ibn al-Jawzī's statement or the author's own narrative; reading taken: Ibn al-Jawzī is given only the second-year date, and Asʿad "is also called" the first, with no speaker named
+## Banū Sulaym
+- 2026-12-24 · rewrite · S5.375.11 — Sulaym's ancestry is printed «منصور بن عكرمة بن حفصة بن قيس», where «حفصة» looks like a misprint; reading taken: the lineage stops at ʿIkrimah, "of Qays"
+- 2026-12-24 · rewrite · S4.178.04 — the chapter of Buḥrān prints «نجران» for the place reached; reading taken: "the place", no second name
+- 2026-12-24 · rewrite · S 6:58 — the clan is printed «غصية»; reading taken: ʿUṣayyah, as the Ṣaḥīḥayn have it
+- 2026-12-24 · rewrite · S6.346.07 — «وشعارنا مقدما» may name the watchword or ask that it be in front; reading taken: the watchword *muqaddam*
+- 2026-12-24 · verify · K4280.44 — al-Bukhārī has Khālid ordered to enter Makkah from Kadāʾ, the upper part; *Subul* 5:227 has him ordered to enter from al-Līṭ, the lower; reading taken: both, the Ṣaḥīḥ first, the other as another account
+- 2026-12-24 · fix · K 4280 — ledger has no entry for the order of the tribes passing before Abū Sufyān (Ghifār, Juhaynah, Saʿd b. Hudhaym, then Sulaym); reading taken: the order as printed, *Subul* 5:219's "Sulaym first" as another account
