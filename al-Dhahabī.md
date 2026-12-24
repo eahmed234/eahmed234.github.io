@@ -35,7 +35,7 @@ In Ṣafar 703 AH he became preacher of Kafr Baṭnā and settled there.[^b18.33
 In Dhū al-Qaʿdah 741 AH he and al-Mizzī appeared in the case of ʿUthmān al-Dūkālī. They pressed it strongly and testified, on the ground of its being widely known, to the man's *zandaqah* (heresy).[^b18.423]
 
 ## Works
-In *al-Tajrīd* he drew out the names in Ibn al-Athīr's *Usd al-Ghābah*, a book on the Companions, with additions, and marked those entered by mistake and those whose Companionship is not sound. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged that he had not covered them all, or come near to it. Ibn Ḥajar read in al-Dhahabī's own hand, on the back of the book, that the Companions numbered perhaps 8,000.[^i1.154]
+In *al-Tajrīd* he drew out the names in Ibn al-Athīr's *Usd al-Ghābah*, a book on the Companions, with additions, and marked those entered by mistake and those whose Companionship is not sound. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged that he had not covered them all, or come near to it. Ibn Ḥajar read in al-Dhahabī's own hand, on the back of the book, that the Companions numbered perhaps 8,000 in all, and that if they were not more than that they were not fewer.[^i1.154]
 
 His other works include:
 - *Tārīkh al-Islām*, a history;[^s1.336]
@@ -54,12 +54,12 @@ He agreed with al-Ḥākim's grading of some reports[^i1.235] and not of others.
 On the life of the Prophet ﷺ, he held it sound that his father died while his mother was still carrying him.[^s1.331] He questioned al-Ḥākim's statement that the reports of his [[Mawlid al-Nabī|birth]] already circumcised are *mutawātir* (mass-transmitted), saying that he did not even know them to be sound. He called the report that Jibrīl circumcised him *munkar* (rejected), and said that his grandfather circumcised him according to the custom of the Arabs.[^s1.347] He stated firmly that Baḥīrā did not live to the time of the mission,[^s2.145] called it certain that [[Ghazwat al-Khandaq|al-Khandaq]] was in the year 5,[^s4.396] and called sound the view that the Prophet ﷺ died at the age of sixty-three.[^s12.308]
 
 ## Disputed judgements
-Al-Dhahabī listed Ghawrath b. al-Ḥārith, who held a sword over the Prophet ﷺ, among the Companions. Ibn Ḥajar objected that no route of the report in the *Ṣaḥīḥ* says that Ghawrath accepted Islam, suggested that al-Dhahabī had combined it with a similar story told of [[Duʿthūr b. al-Ḥārith]], and held that the matter remains open. Al-Ṣāliḥī replied that Ibn Mākūlā had reported Ghawrath's Islam from [[al-Bukhārī]] before al-Dhahabī, and that al-Dhahabī had not ascribed it to the *Ṣaḥīḥ*.[^s5.183]
+Al-Dhahabī listed Ghawrath b. al-Ḥārith, who held a sword over the Prophet ﷺ, among the Companions. Ibn Ḥajar objected that no route of the report in the *Ṣaḥīḥ* says that Ghawrath accepted Islam, and cited a report from Musaddad in *al-Musnad al-Kabīr* which states plainly that he did not. Ibn Ḥajar also suggested that al-Dhahabī had combined Ghawrath's story with a similar one told of [[Duʿthūr b. al-Ḥārith]], and held that the matter remains open. Al-Ṣāliḥī replied that Ibn Mākūlā had reported Ghawrath's Islam from [[al-Bukhārī]] before al-Dhahabī did; that al-Dhahabī affirmed it in *Mushtabih al-Nisbah*, and Ibn Ḥajar let this stand in *al-Tabṣirah* without objection; and that al-Dhahabī had not ascribed it to the *Ṣaḥīḥ*.[^s5.183]
 
 On the age of [[Salmān al-Fārisī]] ﵁, al-Dhahabī first found that all the reports put it above 250 years, then concluded that it did not exceed eighty. Ibn Ḥajar remarked that he had not given his basis.[^i3.119]
 
 ## Death
-Al-Dhahabī died at the turbah of Umm al-Ṣāliḥ on the night of Monday 3 Dhū al-Qaʿdah[^b18.500] 748 AH.[^s1.74] The funeral prayer was said over him on Monday at the noon prayer in the congregational mosque of Damascus, and he was buried at Bāb al-Ṣaghīr. Ibn Kathīr wrote that with him the shaykhs and *ḥuffāẓ* of ḥadīth were brought to a close. On 16 Dhū al-Qaʿdah Ibn Kathīr attended the turbah of Umm al-Ṣāliḥ in his place, at a well-attended lesson.[^b18.500]
+Al-Dhahabī died at the turbah of Umm al-Ṣāliḥ on the night of Monday 3 Dhū al-Qaʿdah[^b18.500] 748 AH.[^s1.74] The funeral prayer was said over him on Monday at the noon prayer in the congregational mosque of Damascus, and he was buried at Bāb al-Ṣaghīr. Ibn Kathīr wrote that with him the shaykhs and *ḥuffāẓ* of ḥadīth were brought to a close. On 16 Dhū al-Qaʿdah a well-attended lesson was given at the turbah of Umm al-Ṣāliḥ by Ibn Kathīr, in al-Dhahabī's place.[^b18.500]
 
 ## References
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
