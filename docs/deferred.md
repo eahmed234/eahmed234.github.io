@@ -2943,3 +2943,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S8.252.01 — the sentence after Makḥūl's opinion («على أن الخطاب خطاب مواجهة…») is unclear in the print; reading taken: only the opinion and the verse it rests on are stated
 - 2026-12-24 · rewrite · S 3:320, 7:14 — al-Nisāʾ 97 and 113 are quoted as proofs of the merit of Madīnah and of the Prophet's ﷺ knowledge, not as occasions; reading taken: left out of the note
 - 2026-12-24 · verify · S8.252.02 — «على أنها مشروعة بعده» could mean after him (the Prophet ﷺ) or after al-Khandaq, named in the line before; reading taken: "remained prescribed after the Prophet ﷺ", as the contrast with Makḥūl's view indicates
+
+## Muzdalifah
+- 2026-12-24 · verify · S1.159.12 — «وقفا على أرجلهما حتى انتهيا إلى محسر» looks like a misprint for a verb of moving; reading taken: Ibrāhīm and Ismāʿīl "went on to Muḥassir"
+- 2026-12-24 · verify · K 1672, M 1280, S 8:472 — the Ṣaḥīḥayn have camels made to kneel between the two prayers and not unloaded until after ʿIshāʾ; *Subul* has the saddles put down before ʿIshāʾ; reading taken: the Ṣaḥīḥayn wording, with *Subul* as "another account"
