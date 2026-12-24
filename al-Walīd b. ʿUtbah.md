@@ -45,7 +45,7 @@ At [[Badr]], ʿUtbah came out between his brother Shaybah and his son al-Walīd,
 
 [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ swore that the verse "These two adversaries have disputed about their Lord" (al-Ḥajj 22:19) came down about the six who duelled that day, al-Walīd among them.[^bukh3969][^musl3033]
 
-[[ʿAbdullāh b. Masʿūd]] ﵁ said that he saw those whom the Prophet ﷺ had named in his prayer lying slain at the well of Badr.[^bukh240] They were dragged to the well, and the Messenger of Allāh ﷺ said: "And the people of the well have been followed by a curse."[^bukh520]
+[[ʿAbdullāh b. Masʿūd]] ﵁ said that he saw those whom the Prophet ﷺ had named in his prayer lying slain in the well of Badr.[^bukh240] In another report he saw them slain on the day of Badr; they were then dragged to the well, and the Messenger of Allāh ﷺ said: "And the people of the well have been followed by a curse."[^bukh520]
 
 ## References
 
