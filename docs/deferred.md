@@ -2785,3 +2785,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S1.276.05 / S1.271.06 — the *rifādah* is given by Quṣayy to ʿAbd al-ʿUzzā, yet Hāshim takes it over as what had been ʿAbd Manāf's; reading taken: both reported under Disputes, not reconciled
 - 2026-12-24 · verify · S1.276.04 / S1.271.06 — no page presents the two *rifādah* statements as a disagreement; reading taken: the Disputes section is removed, each statement stands where it belongs (Standing, Children), not reconciled
 - 2026-12-24 · fix · S 1:271, 1:276 — the two *rifādah* statements differ and no page read says whether it passed later; reading taken: the Children sentence on Hāshim notes that Quṣayy's division gives the *rifādah* to ʿAbd al-ʿUzzā, neither preferred
+
+## ʿAbdullāh b. ʿAbd al-Muṭṭalib
+- 2026-12-24 · ledger · S1.331.08 — «أنه قول الأكثرين»: "it" may be the view that the Prophet ﷺ was in the cradle when his father died, or only the figure of nine months; reading taken: "that it is the view of the majority", referent not named
+- 2026-12-24 · ledger · S1.331.11 — «وعماته. وإخوته وأخواته»: whose aunts are meant is not clear; reading taken: "his paternal aunts, his brothers and his sisters", as printed
+- 2026-12-24 · ledger · S1.332.05 — the gharīb spells «التابعة» where the narrative (1:331) prints «دار النابغة»; reading taken: the narrative's Dār al-Nābighah, the gharīb's spelling recorded
+- 2026-12-24 · rewrite · S1.331.08 — al-Dūlābī's "view of the majority" and al-Ṣāliḥī's correction of it; reading taken: left out of the note, the referent being unclear
+- 2026-12-24 · rewrite · S 1:246 / 11:87 — his mother's grandfather is printed «عائذ» (1:246) and «عابد» (11:87); reading taken: ʿĀʾidh
+- 2026-12-24 · rewrite · S1.247.04 — «قال الشيخ … في مسالك الحنفا»: the Shaykh is not named on these pages; reading taken: "the author of Masālik al-Ḥunafā"
+- 2026-12-24 · rewrite · S 1:250ff — only the first approach of the *tanbīh* on the parents was read (to 1:250); reading taken: the note reports that approach alone
+- 2026-12-24 · verify · S 1:254ff — the verify pass read on to 1:253 (the testing of the people of the interval); reading taken: the note reports the first approach with that testing, and not the further approaches
+- 2026-12-24 · verify · S1.249.02 — the *tatimmah* on Abū Ṭālib's punishment may be the Shaykh's words or al-Ṣāliḥī's; reading taken: "It is also argued", no speaker named
+- 2026-12-24 · verify · S1.253.02 — whether «ولا شك أن الظن بهما» is al-Ṣāliḥī's own or continues a quotation is not clear; reading taken: "It is also said", no speaker named
