@@ -47,7 +47,7 @@ After he accepted Islam he was brought the food and the milch camel as before, b
 
 ### "One whose blood counts"
 
-His words *dhā damin* mean, on the view held to be sound, a man whose killing satisfies vengeance. Some narrated them as *dhā dhimmin*, a man with protection and inviolability among his people; al-Qāḍī held the first reading sounder, since it would not have been lawful to kill a man who had protection.[^s6.75] Another explanation is that he meant a man who has shed blood for which he is wanted, so that there would be no blame in killing him.[^musl1764b]
+On the sound view his words are *dhā damin*, with an unpointed *dāl*, meaning a man whose killing satisfies vengeance. Some narrated them as *dhā dhimmin*, a man with protection and inviolability among his people; al-Qāḍī held the first reading sounder, since it would not have been lawful to kill a man who had protection.[^s6.75] Another explanation is that he meant a man who has shed blood for which he is wanted, so that there would be no blame in killing him.[^musl1764b]
 
 ## In Makkah and the withholding of wheat
 
