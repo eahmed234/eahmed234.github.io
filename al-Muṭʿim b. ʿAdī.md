@@ -29,7 +29,7 @@ His son Jubayr b. Muṭʿim came to the Prophet ﷺ about the ransom of the capt
 When [[Abū Ṭālib]] would not abandon the Prophet ﷺ, Quraysh brought him ʿUmārah b. al-Walīd to take as a son, asking him to hand over his nephew in exchange so that they might kill him. Abū Ṭālib refused. Al-Muṭʿim told him that his people had dealt fairly with him and that he did not seem willing to accept anything from them. Abū Ṭālib answered that they had not been fair, and that al-Muṭʿim had resolved to forsake him and to back them against him. He then spoke verses hinting at al-Muṭʿim and including those of Banū ʿAbd Manāf who had forsaken him or were hostile to him.[^s2.327]
 
 ## Annulling the document
-While Banū Hāshim and Banū al-Muṭṭalib were [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|besieged in the Shiʿb]], Hishām b. ʿAmr, having won over Zuhayr b. Abī Umayyah, went to al-Muṭʿim. He asked whether al-Muṭʿim was content for two clans of Banū ʿAbd Manāf to perish while he looked on in agreement with Quraysh, and warned that if they let Quraysh do this, they would find them quick to do it to them. Al-Muṭʿim replied that he was only one man. Told that Hishām would be the second and Zuhayr was the third, he asked for a fourth, and Hishām went on to Abū al-Bakhtarī b. Hishām and Zamʿah b. al-Aswad.[^s2.413] The men met by night at Khaṭm al-Ḥajūn, in the upper part of Makkah, and pledged to see the document annulled.[^s2.414]
+While Banū Hāshim and Banū al-Muṭṭalib were [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|besieged in the Shiʿb]], Hishām b. ʿAmr, having won over Zuhayr b. Abī Umayyah, went to al-Muṭʿim. He asked whether al-Muṭʿim was content for two clans of Banū ʿAbd Manāf to perish while he looked on in agreement with Quraysh, and warned that if they let Quraysh do this, they would find them quick to do it to them. Al-Muṭʿim replied that he was only one man. Told that Hishām would be the second and Zuhayr was the third, he asked for a fourth, and Hishām went on to Abū al-Bakhtarī b. Hishām and Zamʿah b. al-Aswad.[^s2.413] In another report it was Suhayl b. Bayḍāʾ al-Fihrī who went round to these men, and a line of Abū Ṭālib's poem supports this.[^s2.414] The men met by night at Khaṭm al-Ḥajūn, in the upper part of Makkah, and pledged to see the document annulled.[^s2.414]
 
 The next morning Zuhayr spoke against the document before the people, and [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] objected. Zamʿah and Abū al-Bakhtarī supported Zuhayr, and al-Muṭʿim declared that they spoke the truth and that before Allāh they disowned the document and what was written in it. He went to tear it and found that woodworm had eaten all of it except the words "In Your name, O Allāh".[^s2.414]
 
@@ -55,7 +55,7 @@ The Prophet ﷺ said this because of the earlier service al-Muṭʿim had done h
 [^bukh4024]: *Ṣaḥīḥ al-Bukhārī*, no. 4024.
 [^s2.327]: *Subul al-Hudā*, 2:327, from Ibn Isḥāq.
 [^s2.413]: *Subul al-Hudā*, 2:413.
-[^s2.414]: *Subul al-Hudā*, 2:414.
+[^s2.414]: *Subul al-Hudā*, 2:414; the report naming Suhayl b. Bayḍāʾ is from al-Zubayr b. Abī Bakr.
 [^s2.440]: *Subul al-Hudā*, 2:440, from al-Umawī and Ibn Hishām.
 [^s2.441]: *Subul al-Hudā*, 2:441.
 [^s3.93]: *Subul al-Hudā*, 3:93.
