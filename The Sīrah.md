@@ -388,7 +388,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 ### Heroes & Martyrs of Muʾtah
 - [[Thābit b. Aqram]] ﵁ — *Ally of the Anṣār, at Badr, who took up the banner at Muʾtah, which passed to Khālid b. al-Walīd*
 - [[al-Ḥārith b. ʿUmayr al-Azdī]] ﵁ — *The sole murdered diplomatic envoy of the Prophet ﷺ whose assassination provoked Muʾtah*
-- [[Quṭbah b. Qatādah al-ʿUdhrī]] ﵁ — *Commander of the Right Flank at Muʾtah and slayer of the Byzantine auxiliary general Mālik b. Zāfilah*
+- [[Quṭbah b. Qatādah al-ʿUdhrī]] ﵁ — *Commander of the right wing at Muʾtah, who killed Mālik b. Rāfilah, commander of the Christian Arabs*
 
 ### Companions of Banū al-Muṣṭaliq
 - [[Zayd b. Arqam]] ﵁ — *The faithful youth whose truthful hearing of the hypocrites was vindicated by Sūrat al-Munāfiqūn*
