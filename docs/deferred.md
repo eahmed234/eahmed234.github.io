@@ -1860,3 +1860,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I7.290.01 — the second variant spelling of the name («بالمهملة أوله. ثم تحتانية ثانية») cannot be made out; reading taken: an undotted first letter and a second yāʾ, not written out as a name
 - 2026-12-23 · ledger · I7.290.08 — the print has «ومعشرا» as a brother, perhaps a misprint; reading taken: "Maʿshar", as printed
 - 2026-12-23 · ledger · I7.290.11 — the print has «ووالده سالم», "and his father Sālim"; reading taken: Sālim b. ʿAbdillāh listed as a narrator, no relationship stated
+- 2026-12-23 · ledger · S5.8.14, S5.9.04, S5.9.05 — the length of time tied differs (six, nearly twenty, ten-odd, twenty-five nights); reading taken: all kept, *al-Bidāyah*'s preference for nearly twenty given as its verdict
+- 2026-12-23 · ledger · S5.9.08 — «قال السهيلي» is left with nothing clearly his; reading taken: nothing attributed to al-Suhaylī
+- 2026-12-23 · ledger · I8.301.03 — who speaks the last words of the exchange with his brother is unclear; reading taken: no speaker named for them
+- 2026-12-23 · ledger · I8.301.04 — the second verse is al-Tawbah 106 here, 102 at *Subul* 5:9; reading taken: each as its page gives it
