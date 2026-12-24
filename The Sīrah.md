@@ -358,7 +358,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Bishr b. al-Barāʾ]] ﵁ — *Veteran of Badr and martyr of Khaybar*
 - [[al-Ṭufayl b. ʿAmr al-Dawsī]] ﵁ — *Dhū al-Nūr, who called Daws to Islam and was sent to destroy the idol Dhū al-Kaffayn*
 - [[Abū Hurayrah]] ﵁ — *Preserver of Hadith who joined the Prophet ﷺ at Khaybar*
-- [[al-Aṣbagh b. ʿAmr al-Kalbī]] ﵁ — *Paramount king of Banū Kalb at Dūmat al-Jandal who embraced Islam*
+- [[al-Aṣbagh b. ʿAmr al-Kalbī]] — *Chief of Banū Kalb at Dūmat al-Jandal who accepted Islam*
 - [[Tumāḍir bint al-Aṣbagh]] ﵂ — *Princess of Banū Kalb, wife of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁*
 - [[Abū Salamah b. ʿAbd al-Raḥmān]] — *Son of ʿAbd al-Raḥmān and Tumāḍir; a senior Successor and judge of Madīnah*
 

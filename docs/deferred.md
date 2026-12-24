@@ -2128,3 +2128,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Aṣbagh b. ʿAmr al-Kalbī
 
 - 2026-12-24 · ledger · I1.346.10 — the print has «ابنه الأصبغ» (read as «ابنة») and gives no speaker for «أن تزوج»; reading taken: the words are quoted after the letter with no speaker named
+- 2026-12-24 · rewrite · I1.156.01, I8.56.02 — the entry is in *al-Iṣābah*'s third section (no report that he met or saw the Prophet ﷺ), while the old note and hub treated him as a Companion; reading taken: `sahabi` tag and ﵁ removed from the note and its hub line
