@@ -75,6 +75,10 @@ Quraysh sent to the Prophet ﷺ, adjuring him by Allāh and by kinship to send (
 The Prophet ﷺ sent to them, and Allāh revealed: "It is He who held back their hands from you and your hands from them in the valley of Makkah after He had given you the upper hand over them."
 - note: M 1808 gives another occasion for this verse (M1808.01); it does not name Abū Baṣīr. *Subul* 5:80 says of the link with his story that there is room for objection (S5.80.11) and names the well-known occasion (S5.80.01).
 
+### K2731.17 · matn · plain
+> وكانت حميتهم أنهم لم يقروا أنه نبي الله، ولم يقروا ب بسم الله الرحمن الرحيم، وحالوا بينهم وبين البيت
+Their zealotry was that they would not acknowledge that he was the Prophet of Allāh, would not acknowledge "In the name of Allāh, the All-Merciful, the Most Merciful", and came between them and the House.
+
 ## Another occasion of the verse (*Ṣaḥīḥ Muslim* no. 1808)
 
 ### M1808.01 · matn · plain

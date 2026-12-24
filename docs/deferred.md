@@ -3028,3 +3028,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Sūrat al-Fatḥ
 - 2026-12-24 · ledger · M1786.03 — the print has «آية», singular, for a passage the same report gives as al-Fatḥ 1–5; reading taken: the entry keeps "a verse", as printed
+- 2026-12-24 · verify · S5.195.16 — it is not clear whose gloss «يعني خيبر» on the "near victory" of al-Fatḥ 27 is; reading taken: the note gives it as the view of "others", naming no speaker

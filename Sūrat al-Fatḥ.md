@@ -55,7 +55,7 @@ The eighteenth verse says that Allāh was pleased with the believers when they p
 
 ## Khaybar and later conquests (48:19–22)
 
-Allāh had promised Khaybar to the Prophet ﷺ while he was at al-Ḥudaybiyah,[^s5.115] in the words *"Allāh has promised you abundant spoils that you will take, and has hastened this one for you"* (48:20). "This one" is Khaybar.[^s5.153] The abundant spoils promised are those of the conquests to be opened to the Muslims until the Day of Resurrection. The holding back of people's hands in the same verse is explained as the protection of their families, whom the Jews intended to harm while the men were away; it is also said that it means the hands of the people of Makkah, held back by the settlement.[^s5.67] The spoils they were not yet able to take (48:21) are explained as Persia and Byzantium, and verse 22 means that had the unbelievers fought at al-Ḥudaybiyah instead of making peace, they would have been routed.[^s5.68]
+Allāh had promised Khaybar to the Prophet ﷺ while he was at al-Ḥudaybiyah,[^s5.115] in the words *"Allāh has promised you abundant spoils that you will take, and has hastened this one for you"* (48:20). "This one" is Khaybar.[^s5.153] The many spoils of verse 19 are those taken from the Jews of Khaybar, a place of lands and wealth, which the Prophet ﷺ divided among the believers. The abundant spoils promised are those of the conquests to be opened to the Muslims until the Day of Resurrection. The holding back of people's hands in the same verse is explained as the protection of their families, whom the Jews intended to harm while the men were away; it is also said that it means the hands of the people of Makkah, held back by the settlement.[^s5.67] The spoils they were not yet able to take (48:21) are explained as Persia and Byzantium, and verse 22 means that had the unbelievers fought at al-Ḥudaybiyah instead of making peace, they would have been routed.[^s5.68]
 
 ## The holding back of hands (48:24)
 
@@ -65,7 +65,7 @@ Another report connects verses 24–26 with [[Abū Baṣīr (ʿUtbah b. Usayd)|A
 
 ## The barring and the zeal of the Ignorance (48:25–26)
 
-The sacrificial animals were held back from reaching the sacred territory, where they are customarily slaughtered. There were in Makkah believing men and women whom the Muslims did not know to be believers, and whom they would have killed along with the unbelievers had they been permitted to conquer it. The "zealotry of the Ignorance" was the barring of the Prophet ﷺ and his Companions from the Sacred Mosque; Allāh sent down His calm on His Messenger and the believers, and they made the settlement. "The word of piety" is "There is no god but Allāh, Muḥammad is the Messenger of Allāh".[^s5.68]
+The sacrificial animals were held back from reaching the sacred territory, where they are customarily slaughtered. There were in Makkah believing men and women whom the Muslims did not know to be believers, and whom they would have killed along with the unbelievers had they been permitted to conquer it; but for them that permission would have been given, and it was not given at that time. The "zealotry of the Ignorance" was the barring of the Prophet ﷺ and his Companions from the Sacred Mosque; Allāh sent down His calm on His Messenger and the believers, and they made the settlement. "The word of piety" is "There is no god but Allāh, Muḥammad is the Messenger of Allāh".[^s5.68] The zealotry of Quraysh was also that they would not acknowledge that he was the Prophet of Allāh, nor acknowledge "In the name of Allāh, the All-Merciful, the Most Merciful", and that they came between the Muslims and the House.[^bukh2731]
 
 A different occasion for verse 26 is reported from al-Ajlaḥ: after [[Ḥamzah b. ʿAbd al-Muṭṭalib]] ﵁ struck [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] for harming the Prophet ﷺ and declared his Islam, Allāh sent down this verse, and al-Ajlaḥ said that Ḥamzah was meant.[^s2.332]
 
@@ -77,7 +77,7 @@ The Prophet ﷺ had seen in a dream that he and his Companions would enter Makka
 
 [[al-Barāʾ b. ʿĀzib|Al-Barāʾ b. ʿĀzib]] ﵁ said, "You count the victory as the conquest of Makkah, and the conquest of Makkah was a victory; but we count the victory as the Pledge of Riḍwān on the day of al-Ḥudaybiyah."[^bukh4150]
 
-[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the disagreement is an old one and that the answer differs from verse to verse. The "clear victory" of verse 1 is al-Ḥudaybiyah, the beginning of the victory, through the safety and end of war that followed the truce. The "near victory" of verse 18 is, on the sound view, Khaybar, whose lands were divided among the people of al-Ḥudaybiyah. The "near victory" of verse 27 is al-Ḥudaybiyah, and the victory of [[Sūrat al-Naṣr]] is by agreement the conquest of Makkah.[^s5.64][^s5.65] Others explain the "near victory" of verse 27 as Khaybar.[^s5.69][^s5.195]
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the disagreement is an old one and that the answer differs from verse to verse. The "clear victory" of verse 1 is al-Ḥudaybiyah, the beginning of the victory, through the safety and end of war that followed the truce. The "near victory" of verse 18 is, on the sound view, Khaybar, which was divided among the people of al-Ḥudaybiyah. The "near victory" of verse 27 is al-Ḥudaybiyah, and the victory of [[Sūrat al-Naṣr]] is by agreement the conquest of Makkah.[^s5.64][^s5.65] Others explain the "near victory" of verse 27 as Khaybar.[^s5.69][^s5.195]
 
 ## Recitation
 
@@ -102,7 +102,7 @@ The Prophet ﷺ had seen in a dream that he and his Companions would enter Makka
 [^musl1808]: *Ṣaḥīḥ Muslim*, no. 1808.
 [^s2.258]: *Subul al-Hudā*, 2:258, from Ibn Kathīr, citing the two Ṣaḥīḥs.
 [^s2.332]: *Subul al-Hudā*, 2:332, from Ibn Abī Ḥātim, from al-Ajlaḥ.
-[^s5.33]: *Subul al-Hudā*, 5:33, from Mujāhid and others.
+[^s5.33]: *Subul al-Hudā*, 5:33; the vision from Mujāhid and others, the setting out from al-Miswar, Marwān and others.
 [^s5.54]: *Subul al-Hudā*, 5:54, from Aḥmad, al-Nasāʾī and al-Ḥākim.
 [^s5.55]: *Subul al-Hudā*, 5:55, from Aḥmad, ʿAbd b. Ḥumayd and Muslim.
 [^s5.58]: *Subul al-Hudā*, 5:58–59, from al-Bayhaqī, from ʿUrwah.
