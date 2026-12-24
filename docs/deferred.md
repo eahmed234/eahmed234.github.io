@@ -1697,6 +1697,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S 11:88 — after "three" children of al-Zubayr, a later list prints «ضباعة وأم هانئ، وأم الزبير، وصفية» as his "two" daughters; reading taken: the son and two daughters of 11:140, the other names left out
 - 2026-12-23 · verify · S 11:88 — the Prophet's ﷺ words to ʿAbd Allāh are printed «ابن عمتي وحبي», or «ابن أبي وحبي», against «ابن عمي وحبي» / «ابن أمي» at 11:140; reading taken: as at 11:140
 
+## ʿAbdullāh b. Jaʿfar
+- 2026-12-23 · rewrite · S4.108.01 — a list of Badr men gives him a share for his absence in al-Ḥabashah, apparently meaning his father; reading taken: left out of the note
+- 2026-12-23 · rewrite · I4.39.01 — Yazīd's gift is printed «ألفي درهم», possibly a slip for a larger sum; reading taken: the report is left out
+- 2026-12-23 · rewrite · B12.302.02–03 — the report of a marriage to al-Ḥajjāj is garbled in print; reading taken: left out of the note
+
 ## al-Ḥubāb b. al-Mundhir
 - 2026-12-23 · ledger · I2.9.03 — the kunyah is printed «أبا عمر», Abū ʿUmar (the unrewritten note has Abū ʿAmr); reading taken: Abū ʿUmar, as printed
 - 2026-12-23 · verify · S4.24.01 — Ibn Saʿd's bearers of the Muhājirūn and al-Aws banners at Badr are contested on the same page (Abū al-Fatḥ: ʿAlī held that of the Muhājirūn; Saʿd b. Muʿādh was on guard); reading taken: only al-Ḥubāb's banner of al-Khazraj is given
@@ -1979,3 +1984,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.139.19 — who gives the explanation of «إنه أواه» is not said, and «قال لرجل» may be "to" or "of" a man; reading taken: no speaker named, "said of a man"
 - 2026-12-23 · ledger · I4.140.02 — the hijrah report has his father strip him, while I4.139.05 has him an orphan in his uncle's care; reading taken: each as printed
 - 2026-12-23 · rewrite · S5.459.07 — the *Subul* heading speaks of the Prophet's ﷺ «صلاته» over him, but the reports under it describe only the burial and supplication; reading taken: no funeral prayer is stated
+## ʿAbdullāh b. Jaʿfar
+
+- 2026-12-23 · ledger · I4.37.09 — «انتهى» closes Yaʿqūb b. Sufyān's words on Ṣiffīn, but no opening of the quotation is marked; reading taken: given as Yaʿqūb b. Sufyān's
+- 2026-12-23 · ledger · I4.38.02 — al-Madāʾinī's date is called an error "too", with no earlier verdict printed; reading taken: the verdict applies to al-Madāʾinī's date only
+- 2026-12-23 · ledger · I4.38.04 — the bracketed «سنة سبع وثمانين» reads «مات سنة ثمانين» in one manuscript; reading taken: the printed text, with the variant as taḥqīq (I4.38.05)
+- 2026-12-23 · ledger · I4.39.01 — «ألفي درهم» from Yazīd may be a slip for a larger sum; reading taken: two thousand dirhams, as printed
+- 2026-12-23 · ledger · S11.113.02 — the "ten" most generous Arabs come to eleven names as printed; reading taken: the names as printed, with the count given as the page's saying
+- 2026-12-23 · ledger · S11.113.04 — it is not marked whether «قلت: ليس في هؤلاء … أجود» is Abū ʿUmar's or al-Ṣāliḥī's; reading taken: no speaker named
+- 2026-12-23 · ledger · S11.113.09 — «العيلة تكافئين عليها» does not construe and may be a misprint; reading taken: only "I am their guardian in this world and the Hereafter" is used
+- 2026-12-23 · ledger · M2427.02 — the words «فحملنا وتركك» after «نعم» name no speaker in the print; reading taken: the matn as printed, with the editor's note (M2427.03) that Ibn Jaʿfar said them, cited as taḥqīq
+- 2026-12-23 · ledger · K3082.01 — al-Bukhārī has Ibn al-Zubayr ask Ibn Jaʿfar who was carried, Muslim (M2427.01) has Ibn Jaʿfar ask Ibn al-Zubayr, so who was left differs; reading taken: al-Bukhārī's wording leads, Muslim's as another report
+- 2026-12-23 · ledger · B12.302.02 — «زوج الحجاج بنت رسول الله» cannot be right as printed; reading taken: no claim about whose daughter she was
+- 2026-12-23 · verify · S2.116.01 / S11.113.07 — the words «أشبه خلقي وخلقي» are reported of ʿAwn (al-Nasāʾī, 2:116) and of ʿAbdullāh (11:113; I 4:37); reading taken: ʿAbdullāh's report in the narrative, ʿAwn's as another report
+- 2026-12-23 · fix · I 4:38 — «وهو غلط أيضا» on al-Madāʾinī's date may imply that al-Wāqidī's date before it is also an error, but no verdict on it is printed and the same page says al-Wāqidī's age can be correct with the date of 87; reading taken: the note calls only al-Madāʾinī's statement an error (note unchanged)
