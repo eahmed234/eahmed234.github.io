@@ -476,6 +476,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Saʿd b. Abī Waqqāṣ
 
+- 2026-12-24 · fix · B 11:300 (B11.300.02) — «وفي إسناد هذا ضعف» most likely judges only the second wording of the exchange with Muʿāwiyah, but could cover the whole report; reading taken: applied to the second wording, which the note does not use
 - 2026-12-24 · fix · I 3:64 (I3.64.05) — «استعاذ لها سعد» reads oddly after the shot and may be a misprint for «استقاد لها»; reading taken: the saying omitted from the note
 
 - 2026-12-24 · verify · K3925.01 — the report names «سعد» with no nasab; reading taken: emigration stated from B11.284.01, and the arrival before the Prophet ﷺ given of "a Saʿd, with no further name"
