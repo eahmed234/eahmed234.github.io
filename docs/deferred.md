@@ -1764,3 +1764,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.106.01 — his wife, the mother of Bishr, is printed «خليسة» in her entry (8:106) and «خليدة» at 8:364; reading taken: each as printed (Khulaysah at 8:106, Khulaydah at 8:364); a note gives Khulaydah only with the 8:364 citation and can note both
 - 2026-12-23 · ledger · S12.053.01 — the sentence on al-Barāʾ's death has no verb; reading taken: he died before the Prophet's ﷺ arrival
 - 2026-12-23 · ledger · S12.160.01 — a report has the Prophet ﷺ visiting al-Barāʾ in illness, against the reports that al-Barāʾ died before he arrived; the editors give al-Haythamī's verdict that a narrator is weak; reading taken: the note leaves the report out or gives it only as al-Ṭabarānī's, with that verdict
+
+## Ḥusīl b. Jābir (al-Yamān)
+- 2026-12-23 · rewrite · I2.66.01, S4.211.01 — the pages give the diminutive (Ḥusayl, per S 4:211) and a form without it (Ḥisl, I 2:60), but the file name reads "Ḥusīl"; reading taken: the body writes Ḥusayl and Ḥisl, the file name and its links are left unchanged
