@@ -2515,3 +2515,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S2.137.06 — the sense of «ولاذ بإصبعه الغلام» in the rain report is unclear; reading taken: the boy "pointed or clung with his finger", no more
 - 2026-12-24 · ledger · I8.269.02 — no page read states that Fāṭimah bint Asad was Abū Ṭālib's wife; reading taken: she is given as the mother of ʿAlī and his brothers, and the Prophet's ﷺ words on her kindness after Abū Ṭālib
 - 2026-12-24 · ledger · I8.424.01 — «أولاد طالب بن أبي طالب» looks like a slip for «أولاد أبي طالب»; reading taken: the print
+- 2026-12-24 · rewrite · S11.116.01 / I8.423.01 — *Subul* gives Abū Ṭālib two daughters, *al-Iṣābah* also has Umm Ṭālib; reading taken: two named, Umm Ṭālib "also recorded", no verdict
