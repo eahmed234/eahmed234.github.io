@@ -2344,3 +2344,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.384.01 — who sent the Prophet ﷺ the call to peace with the return of Banū al-Naḍīr («فإنهم قد أرسلوا إلي») is not named in the sentence; reading taken: he "had received a call", no sender named
 - 2026-12-24 · verify · S 4:312 — the gloss naming Nuʿaym in Āl ʿImrān 173 stands in a passage of the Ḥamrāʾ al-Asad chapter that also speaks of the appointment at Badr the next year, so which occasion the verse belongs to is not clear; reading taken: the note names no occasion
 - 2026-12-24 · fix · S 4:383–384 — ledger has no entry for Nuʿaym's report to the Prophet ﷺ of the messages between Quraysh and Qurayẓah, which precedes «فإنهم قد أرسلوا إلي»; reading taken: the note now gives that report and then quotes "They have sent to me" without naming the sender (supersedes the "had received a call" reading above)
+
+## Abū Sufyān b. al-Ḥārith
+
+- 2026-12-24 · ledger · I7.151.03 — the print has «والمغيرة أخوه»; the editors' footnote gives «أبوه» from one manuscript; reading taken: "al-Mughīrah was his brother", as printed
+- 2026-12-24 · ledger · I7.153.10 — «فصلى عليه» names no subject; reading taken: ʿUmar, named just before, prayed over him
