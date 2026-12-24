@@ -19,7 +19,7 @@ primary_source: "*Subul al-Hudā*, 2:391"
 # Sūrat Maryam (سورة مريم)
 *The sūrah whose opening Jaʿfar recited to al-Najāshī*
 
-**Sūrat Maryam** is a sūrah of the Qurʾān, also called by its opening letters, *Kāf Hā Yā ʿAyn Ṣād*. Its opening was recited before [[al-Najāshī (Aṣḥamah)|al-Najāshī]] by [[Jaʿfar b. Abī Ṭālib]] ﵁ during the [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]] ([[Abyssinia]]).[^s2.389][^s2.391] [[ʿAbdullāh b. Masʿūd]] ﵁ counted it, with Banī Isrāʾīl (al-Isrāʾ), al-Kahf, Ṭā-Hā and al-Anbiyāʾ, among the earliest revelations that he had learnt.[^bukh4739]
+**Sūrat Maryam** is a sūrah of the Qurʾān, also called by its opening letters, *Kāf Hā Yā ʿAyn Ṣād*. Its opening was recited before [[al-Najāshī (Aṣḥamah)|al-Najāshī]] by [[Jaʿfar b. Abī Ṭālib]] ﵁ during the [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]] ([[Abyssinia]]).[^s2.389][^s2.391] [[ʿAbdullāh b. Masʿūd]] ﵁ counted it, with Banī Isrāʾīl (al-Isrāʾ), al-Kahf, Ṭā-Hā and al-Anbiyāʾ, among the first of the noble sūrahs and among what he had learnt long before.[^bukh4739]
 
 ## Recitation before al-Najāshī
 
@@ -39,7 +39,7 @@ The Prophet ﷺ said that death will be brought in the form of a black-and-white
 
 ### "We descend only by the command of your Lord" (19:64)
 
-According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the Prophet ﷺ asked Jibrīl ﵊ what kept him from visiting more often, and the verse "We descend only by the command of your Lord" came down.[^bukh4731] In [[Ibn Isḥāq]]'s account, the revelation had been delayed after Quraysh put questions to the Prophet ﷺ, to his grief. Jibrīl then brought Sūrat al-Kahf, and when the Prophet ﷺ told him that he had been held back until he thought ill, Jibrīl answered with these words.[^s2.346]
+According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the Prophet ﷺ asked Jibrīl ﵊ what kept him from visiting more often, and the verse "We descend only by the command of your Lord" came down.[^bukh4731] In [[Ibn Isḥāq]]'s account, the revelation had been delayed after Quraysh put questions to the Prophet ﷺ, to his grief. Jibrīl then brought Sūrat al-Kahf. Ibn Isḥāq was told that when the Prophet ﷺ said to him that he had been held back until he thought ill, Jibrīl answered with these words.[^s2.346]
 
 ### Coming to the Fire (19:71–72)
 
@@ -53,6 +53,8 @@ Before the army set out for [[Ghazwat Muʾtah|Muʾtah]], [[ʿAbdullāh b. Rawā�
 
 ## Other recitations
 
+While the Prophet ﷺ was emigrating to Madīnah, [[Buraydah b. al-Ḥuṣayb]] ﵁ met him at Kurāʿ al-Ghamīm with eighty of his family, and they accepted Islam. The Prophet ﷺ led them in the ʿIshāʾ prayer and that night taught Buraydah the opening part of Sūrat Maryam.[^b11.611]
+
 [[Qatādah b. al-Nuʿmān]] ﵁ is reported to have been the first to bring a sūrah of the Qurʾān to [[al-Madīnah al-Munawwarah|Madīnah]], namely Sūrat Maryam.[^i5.318] While the Prophet ﷺ was at [[Ghazwat Khaybar|Khaybar]], [[Abū Hurayrah]] ﵁ arrived in Madīnah and prayed the dawn prayer behind Sibāʿ b. ʿUrfuṭah, who recited Sūrat Maryam in the first *rakʿah*.[^s5.136]
 
 ## References
@@ -61,7 +63,9 @@ Before the army set out for [[Ghazwat Muʾtah|Muʾtah]], [[ʿAbdullāh b. Rawā�
 - *Ṣaḥīḥ Muslim*.
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, Beirut 1414/1993.
 - Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Beirut 1415/1995.
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*, ed. al-Turkī.
 
+[^b11.611]: *al-Bidāyah*, 11:611.
 [^s2.346]: *Subul al-Hudā*, 2:346, from Ibn Isḥāq.
 [^s2.389]: *Subul al-Hudā*, 2:389, from Ibn Saʿd.
 [^s2.390]: *Subul al-Hudā*, 2:389–390.
