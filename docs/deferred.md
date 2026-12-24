@@ -2550,3 +2550,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.271.12 — which age «وهذا أثبت» prefers; reading taken: twenty-five, the figure it follows
 - 2026-12-24 · ledger · S1.271.13 — where al-Balādhurī's words end; reading taken: the order of the brothers' deaths is his
 - 2026-12-24 · rewrite · S1.270.18 — whose description «صفته» Qayṣar had found in the Injīl; reading taken: "a description", no one named
+
+## Yāsir b. ʿĀmir
+
+- 2026-12-24 · ledger · I6.500.12 — the doubled «وزاد» and which report the addition belongs to; reading taken: an addition in the report of Ibn al-Kalbī from Abū Ṣāliḥ from Ibn ʿAbbās
+- 2026-12-24 · ledger · I6.500.14 — whether «ورمى عبد الله» is active or passive; reading taken: "was shot at (or thrown), and fell", no doer named
