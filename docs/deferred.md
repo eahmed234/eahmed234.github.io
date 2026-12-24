@@ -2915,3 +2915,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿArafāt
 - 2026-12-24 · rewrite · S8.470.22 — who «ووهماه» and «وقال» are, on when Umm al-Faḍl's milk was drunk; reading taken: one account places it earlier, corrected to the time of the standing, no speaker named
+
+## Banū Taym
+- 2026-12-24 · rewrite · S1.278.02, S1.420.02 — the clan is printed «تميم» (b. Murrah) on both pages, where other pages give the line through Taym b. Murrah; reading taken: both pages used for Banū Taym, with the printed form given in the footnotes
