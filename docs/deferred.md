@@ -2824,3 +2824,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿĀmir b. Fuhayrah
 - 2026-12-24 · ledger · K4093.01 — «أخو عائشة لأمها» is nominative, and the former owner is printed ʿAbdullāh b. al-Ṭufayl b. Sakhbarah (al-Ṭufayl b. ʿAbdullāh, I3.482.09; al-Ṭufayl b. al-Ḥārith, B8.343.02); reading taken: the owner as al-Bukhārī has him, the others as other reports
 - 2026-12-24 · ledger · B8.343.05 — brotherhood with Aws b. Muʿādh, against al-Ḥārith b. al-Ṣimmah (S3.367.08); reading taken: both reported
+
+## al-Masjid al-Ḥarām
+- 2026-12-24 · ledger · M1333.04 — «زمن زيد بن معاوية» as printed; reading taken: the name kept as printed, and a note need not name him
