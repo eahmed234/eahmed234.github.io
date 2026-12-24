@@ -41,7 +41,7 @@ Al-Wāḥidī was also among those who transmitted, by routes from [[ʿAbdullāh
 
 ## Explanations in tafsīr
 
-In *al-Wasīṭ* he held that "the Lord of this city", in the verse "I have only been commanded to worship the Lord of this city", refers to [[Makkah al-Mukarramah|Makkah]], as did Ibn Barrajān in his *tafsīr*.[^s1.195] He explained the meaning of the names [[Bayt al-Maqdis]] and al-Bayt al-Muqaddas as "the purified".[^s3.107]
+In *al-Wasīṭ* he held that "this city" (*al-baldah*), in the verse "I have only been commanded to worship the Lord of this city", is [[Makkah al-Mukarramah|Makkah]], as did Ibn Barrajān in his *tafsīr*.[^s1.195] He explained the meaning of the names [[Bayt al-Maqdis]] and al-Bayt al-Muqaddas as "the purified".[^s3.107] He also quoted Abū ʿAlī al-Maqdisī, for whom *Bayt al-Maqdis*, if taken as a place, means the house of the place of purity, and al-Zajjāj, who took *al-Bayt al-Muqaddas* to mean the purified place and *Bayt al-Maqdis* the place in which one is purified of sins.[^s3.107]
 
 On the *qaws* of the phrase *qāba qawsayn*, he stated that the majority understand it as the bow used for shooting, while it is also said to mean the cubit, because things are measured by it.[^s3.42]
 
