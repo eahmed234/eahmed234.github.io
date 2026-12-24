@@ -2,7 +2,7 @@
 
 - pages read: K 369 (1:82–83), 1622 (2:153–154), 3177 (4:102), 4363 (5:167), 4655 (6:64), 4656 (6:64–65), 4657 (6:65); M 1347 (2:982).
 - taḥqīq: M 1347 has an editor's note on the meaning of the two prohibitions; not ledgered.
-- feeds: Ḥajjat Abī Bakr al-Ṣiddīq, Abū Hurayrah
+- feeds: Ḥajjat Abī Bakr al-Ṣiddīq, Abū Hurayrah, Sūrat al-Tawbah
 - skipped: isnāds; the chapter headings and verses printed after the reports.
 - unsettled: none.
 - note: these reports were found by their wording (`--find-report`); they are not among the numbers in the editors' notes (K 3, 2979, 3967).
