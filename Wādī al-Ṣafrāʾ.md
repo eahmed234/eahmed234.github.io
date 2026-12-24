@@ -17,7 +17,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:25, 4:62–63)"
 # Wādī al-Ṣafrāʾ (وادي الصفراء)
 *A village between two mountains on the road to Badr*
 
-Al-Ṣafrāʾ is a village between two mountains.[^s4.25] The Prophet ﷺ passed near it on the way to [[Ghazwat Badr al-Kubrā|Badr]] and came back through its defile with the captives and spoil,[^s4.25][^s4.62] in Ramaḍān of the second year.[^i5.56] [[ʿUbaydah b. al-Ḥārith]] ﵁ died there of his wound.[^s4.63]
+Al-Ṣafrāʾ is a village between two mountains.[^s4.25] The Prophet ﷺ passed near it on the way to [[Ghazwat Badr al-Kubrā|Badr]],[^s4.25] a battle fought in Ramaḍān of the second year,[^i5.56] and came back through its defile with the captives and spoil.[^s4.62] [[ʿUbaydah b. al-Ḥārith]] ﵁ died there of his wound.[^s4.63]
 
 ## Location
 
@@ -44,7 +44,7 @@ The Qurʾān speaks of what Allāh gave His Messenger as *fayʾ* from the people
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
 
-[^i2.291]: *al-Iṣābah*, no. 2299 (2:291), from Mūsā b. ʿUqbah, Ibn Isḥāq and others.
+[^i2.291]: *al-Iṣābah*, no. 2303 (2:291), from Mūsā b. ʿUqbah, Ibn Isḥāq and others.
 [^i4.353]: *al-Iṣābah*, no. 5391 (4:353), from Ibn Isḥāq.
 [^i5.56]: *al-Iṣābah*, no. 6291 (5:56).
 [^s4.25]: *Subul al-Hudā*, 4:25.
