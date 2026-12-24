@@ -2,7 +2,7 @@
 
 - pages read: K 1589, 1590, 3058, 3882, 4284, 4285, 7479; M 1314 (with its editor's note).
 - taḥqīq: the editor's note on M 1314.
-- feeds: al-Ḥiṣār fī Shiʿb Abī Ṭālib
+- feeds: al-Ḥiṣār fī Shiʿb Abī Ṭālib, Banū al-Muṭṭalib
 - skipped: isnāds; the chapter headings printed after K 1590 and M 1314.
 - unsettled: M1314.02 («بني هشام» in the print); K3882.01 (the occasion: Ḥunayn, against the Ḥajj in K1590.01).
 

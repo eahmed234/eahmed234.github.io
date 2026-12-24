@@ -3096,3 +3096,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.75.02 — the print gives the Muhājirūn among the martyrs no number; reading taken: only the eight Anṣār are counted
 - 2026-12-24 · rewrite · K4024.01, B10.669.03 — Saʿīd b. al-Musayyib says the strife of ʿUthmān's killing left none of the men of Badr, while Sahl b. Ḥunayf, one of them, died later under ʿAlī; reading taken: both reports given as they stand, unreconciled
 - 2026-12-24 · verify · M 2195 — the report of Ḥāṭib's slave is printed under (2195), among the ruqyah reports' number, in the copy used; the number looks like a misprint; reading taken: cited as printed
+## Banū al-Muṭṭalib
+- 2026-12-24 · rewrite · S4.114.61 — the Badr roll prints Misṭaḥ's ancestor as «عبد المطلب», where *al-Iṣābah* 6:74 and *Subul* 6:13 have «المطلب»; reading taken: al-Muṭṭalib
