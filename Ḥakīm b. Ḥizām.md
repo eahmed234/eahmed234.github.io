@@ -66,7 +66,7 @@ He later related that on that day he saw a striped cloth fall from the sky and c
 ## The Conquest of Makkah
 It is reported that on the night he drew near [[Makkah al-Mukarramah|Makkah]], the Prophet ﷺ named Ḥakīm as one of four men of Quraysh whom he held too good for polytheism and for whom he desired Islam, the others being ʿAttāb b. Asīd, Jubayr b. Muṭʿim and [[Suhayl b. ʿAmr]].[^s5.219]
 
-When word of the Prophet's ﷺ advance reached Quraysh, [[Abū Sufyān b. Ḥarb|Abū Sufyān]], Ḥakīm and [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] went out seeking news.[^bukh4280] Scouts of the Muslims seized them,[^s5.215] and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ gave them protection and brought them to the Prophet ﷺ, where Ḥakīm and Budayl testified that there is no god but Allāh and that he is His Messenger.[^s5.216]
+When word of the Prophet's ﷺ advance reached Quraysh, [[Abū Sufyān b. Ḥarb|Abū Sufyān]], Ḥakīm and [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] went out seeking news. Men of the Prophet's ﷺ guard seized them and brought them to him.[^bukh4280] Reports differ on whether Ḥakīm and Budayl went on to him with [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁. In the ḥadīth of Ibn ʿAbbās, and in Ibn Isḥāq and al-Wāqidī, the two turned back, and only Abū Sufyān rode behind al-ʿAbbās. Mūsā b. ʿUqbah, and al-Wāqidī in another place, say that they did not turn back and that al-ʿAbbās brought them all to the Prophet ﷺ.[^s5.216] By this account al-ʿAbbās had met them and given them protection,[^s5.215] and when the Prophet ﷺ called them to Islam, Ḥakīm and Budayl testified that there is no god but Allāh and that he is His Messenger.[^s5.216]
 
 Abū Sufyān and Ḥakīm asked whether Quraysh would be safe if they kept apart and held back their hands, and the Prophet ﷺ said that they would.[^s5.218] He declared, "Whoever enters the house of Ḥakīm b. Ḥizām is safe."[^i2.98][^s5.218] Ḥakīm's house was in the lower part of Makkah.[^s5.218]
 
@@ -128,12 +128,12 @@ He sold Dār al-Nadwah to Muʿāwiyah for a hundred thousand dirhams.[^i2.98] In
 [^s4.33]: *Subul al-Hudā*, 4:33, from al-Wāqidī and others.
 [^s4.40]: *Subul al-Hudā*, 4:40, from al-Bayhaqī.
 [^s5.215]: *Subul al-Hudā*, 5:215, from Mūsā b. ʿUqbah.
-[^s5.216]: *Subul al-Hudā*, 5:216, from Mūsā b. ʿUqbah and al-Wāqidī.
+[^s5.216]: *Subul al-Hudā*, 5:216.
 [^s5.218]: *Subul al-Hudā*, 5:218, from Mūsā b. ʿUqbah.
 [^s5.219]: *Subul al-Hudā*, 5:219, from Ibn ʿAsākir, from ʿAṭāʾ.
 [^s5.317]: *Subul al-Hudā*, 5:317, from Mūsā b. ʿUqbah.
 [^s5.397]: *Subul al-Hudā*, 5:397, citing al-Bukhārī, Muslim and others, in al-Wāqidī's wording.
-[^s10.209]: *Subul al-Hudā*, 10:209, from Ibn Saʿd and others.
+[^s10.209]: *Subul al-Hudā*, 10:209, from Ibn Saʿd.
 [^s11.283]: *Subul al-Hudā*, 11:283.
 [^b8.510]: *al-Bidāyah wa-l-Nihāyah*, 8:509–510, from al-Ṭabarānī.
 [^b10.325]: *al-Bidāyah wa-l-Nihāyah*, 10:325, from al-Wāqidī and Sayf b. ʿUmar.
