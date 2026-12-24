@@ -467,6 +467,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.322.20 — «عيينة ابن الحارث» among those who accepted Islam with him, where ʿUbaydah b. al-Ḥārith is named elsewhere; reading taken: as printed, a note names him only from I3.475.03
 - 2026-12-24 · ledger · S11.323.11 — the sense of «لا تأمن على أحد بعدي» is unclear; reading taken: rendered literally, best left out of the note
 - 2026-12-24 · ledger · S11.323.12 — «الضحاك بن مزاحم» among those who went down into his grave; reading taken: as printed
+- 2026-12-24 · fix · I 3:478 (I3.478.05) — the sermon «ما منكم أحد يفضلني بتقى إلا وددت أني في سلامة» gives no coherent sense and its last words look corrupt; reading taken: the sermon is left out of the note
+- 2026-12-24 · fix · M 2528 / S 3:365 — Muslim as served pairs him with «طلحة», *Subul* with «أبي طلحة»; «أبي» may have dropped out; reading taken: the note keeps Ṭalḥah from Muslim and Abū Ṭalḥah from al-Ṣāliḥī
 
 ## Sawdah bint Zamʿah
 - 2026-12-15 · ledger · I8.196.06 — «فتزوجها» is singular after Sawdah and ʿĀʾishah are both named; reading taken: "he married her", referent not stated
