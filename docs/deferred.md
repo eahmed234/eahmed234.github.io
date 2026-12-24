@@ -2269,3 +2269,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.374.08 — al-Marzubānī's ʿUthmān b. Bishr, who charged ʿAmr b. Maʿdīkarib, may be this man or his uncle (Ibn Ḥajar does not know); reading taken: kept as the doubt, not to be told as his deed
 - 2026-12-24 · ledger · B9.668.01 — Ibn Jarīr gives al-Ṭāʾif to Yaʿlā b. Umayyah and al-Baḥrayn to ʿUthmān in year 15, al-Wāqidī gives al-Ṭāʾif to ʿUthmān in year 16 (B10.031.01); reading taken: each stated for its own year, neither preferred
 - 2026-12-24 · rewrite · B11.218.02 — al-Bidāyah has him commander and imam of al-Ṭāʾif until his death, al-Iṣābah has him settle and die in al-Baṣrah; reading taken: al-Iṣābah in the narrative, the other as another account under disputed points
+
+## ʿAbdullāh b. Salām
+- 2026-12-24 · ledger · I4.102.02 — the print has «حليف القوافل»; reading taken: "al-Qawāfil", as printed
+- 2026-12-24 · ledger · I4.102.06 — «روى عن ابنه: يوسف، ومحمد» reads as "he narrated from his son" but is followed by two names and a list of narrators; reading taken: his sons Yūsuf and Muḥammad narrated from him
+- 2026-12-24 · ledger · I4.104.01 — «فإن تركته لا نراه أبدا»; reading taken: "we will never see it", as printed
+- 2026-12-24 · ledger · S3.379.11–12 — the line with the aunt's words on hearing the takbīr is printed twice, the first time before «كبرت»; reading taken: both entered as printed, a note tells it once
+- 2026-12-24 · ledger · S3.379.13 — «أي عمة وهو، الله أخو موسى» as printed; reading taken: an oath, "he is, by Allāh, the brother of Mūsā"
+- 2026-12-24 · ledger · M2383.01 — Saʿd's report on ʿAbdullāh b. Salām is printed as «١٤٧ - (٢٣٨٣)», the number that otherwise holds reports on Abū Bakr; reading taken: entered under 2383, as printed
+- 2026-12-24 · ledger · K3812.02 — «لا أدري، قال مالك الآية، أو في الحديث»; reading taken: it is not known whether the words on the verse are Mālik's or part of the ḥadīth
+- 2026-12-24 · ledger · K3813.11, M2484.11 — the print does not say who states that the man is ʿAbdullāh b. Salām; reading taken: no speaker named
+- 2026-12-24 · ledger · K3813.07 — «فقيل له: ارقه» in a first-person account (Muslim: «فقيل لي»); reading taken: "he was told", as printed
+- 2026-12-24 · rewrite · S3.379.02 with I4.102.02 — *Subul* prints «حليف القواقل», *al-Iṣābah* «القوافل»; reading taken: the note says "al-Qawāqil" and its footnote gives the other print
