@@ -2,7 +2,7 @@
 
 - pages read: K 4372; M 1764 (both narrations).
 - taḥqīq: M 1764 editor's notes read; one ledgered (M1764.03).
-- feeds: Sariyyat al-Quraṭāʾ
+- feeds: Sariyyat al-Quraṭāʾ, Thumāmah b. Uthāl
 - skipped: isnāds.
 - unsettled: K4372.04 («نجل» as printed, against «نخل» in Muslim).
 

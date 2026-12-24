@@ -6,64 +6,88 @@ tags:
   - person
   - sahabi
   - 6-ah
-  - amir
   - madinan_era
   - unverified
 kunya: "Abū Umāmah"
-tribal_affiliation: "Banū Ḥanīfah (Bakr b. Wāʾil)"
-role: "Chieftain of Banū Ḥanīfah, Hero of the Yamāmah Blockade & Steadfast Anti-Apostasy Leader"
-death: "12 AH / 633 CE (Martyred in Bahrain during Ḥurūb al-Riddah)"
-primary_source: "*al-Iṣābah*, 1:525–526 (no. 963); *Subul al-Hudā*, 6:71–72"
+nisbah: "al-Ḥanafī al-Yamāmī"
+tribe: "[[Banū Ḥanīfah]]"
+role: "Chief of the people of al-Yamāmah"
+death: "Killed by men of Banū Qays b. Thaʿlabah after the campaign against the apostates of al-Baḥrayn"
+primary_source: "*al-Iṣābah*, 1:525–526 (no. 963); *Ṣaḥīḥ al-Bukhārī*, no. 4372; *Subul al-Hudā*, 6:71–72"
 ---
 
 # Thumāmah b. Uthāl (ثمامة بن أثال)
-*Abū Umāmah al-Ḥanafī — Chieftain of al-Yamāmah, the first pilgrim to chant the Talbiyah in Makkah, imposer of the wheat embargo, and stalwart against the apostasy of Musaylimah*
 
-## 1. Lineage & Chieftaincy in al-Yamāmah
+*Chief of al-Yamāmah who withheld its wheat from Quraysh*
 
-**Thumāmah b. Uthāl b. al-Nuʿmān b. Maslamah b. ʿUtbah b. Thaʿlabah b. Yarbūʿ b. Thaʿlabah b. al-Duʾil b. Ḥanīfah al-Ḥanafī al-Yamāmī**, known by his kunya **Abū Umāmah**, was the paramount hereditary chieftain of the powerful Banū Ḥanīfah in al-Yamāmah (*al-Iṣābah*, 1:525). 
+Thumāmah b. Uthāl ﵁ was a man of [[Banū Ḥanīfah]] and chief of the people of al-Yamāmah.[^musl1764] Horsemen of the Prophet ﷺ brought him captive and tied him in the mosque; he accepted Islam after being released, and he swore that no grain of wheat would reach the Makkans from al-Yamāmah without the Prophet's ﷺ leave.[^bukh4372] When the people of al-Yamāmah apostatised, he held firm to Islam.[^i1.526]
 
-Before his conversion, Thumāmah was a formidable adversary of the emerging Muslim state (*Subul al-Hudā*, 6:71). Musaylimah al-Kadhdhāb had previously dispatched him toward the Prophet ﷺ, and Thumāmah sought an opportunity to assassinate the Prophet ﷺ, prompting the Messenger of Allāh ﷺ to supplicate that Allāh grant him power over him (*Subul al-Hudā*, 6:71; *al-Iṣābah*, 1:526).
+## Name and lineage
 
-## 2. Capture & Miraculous Transformation in Madīnah
+He was Thumāmah b. Uthāl b. al-Nuʿmān b. Maslamah b. ʿUtbah b. Thaʿlabah b. Yarbūʿ b. Thaʿlabah b. al-Duʾil b. Ḥanīfah al-Ḥanafī al-Yamāmī, and his *kunyah* was Abū Umāmah.[^i1.525]
 
-In al-Muḥarram 6 AH, a Muslim cavalry detachment operating in Najd under [[Muḥammad b. Maslamah]] ﵁ apprehended Thumāmah while he was traveling toward the Ḥijāz intending ʿUmrah, unaware of his status (*Subul al-Hudā*, 6:71). They brought him to Madīnah and secured him to one of the central pillars of [[al-Masjid al-Nabawī|the Prophetic Mosque]] (*Subul al-Hudā*, 6:71; *al-Iṣābah*, 1:525).
+## Capture
 
-When the Prophet ﷺ observed him bound, he ordered his Companions to treat his captivity with nobility and commanded that food and milk from his own milch-camel (*liqḥah*) be brought to him daily (*Subul al-Hudā*, 6:71). Over three days, the Prophet ﷺ approached him, offering him Islam or ransom, to which Thumāmah famously replied:
-> «عندي خير يا محمد، إن تقتل تقتل ذا دم، وإن تنعم تنعم على شاكر، وإن ترد الفداء فسل منه ما شئت»
-> *"I have good expectation, O Muḥammad. If you kill, you kill one possessing blood revenge; if you show bounty, you bestow it on one who is grateful; and if you seek ransom, demand whatever you wish!"* (*Subul al-Hudā*, 6:72; *al-Iṣābah*, 1:525).
+Before his capture Thumāmah had confronted the Prophet ﷺ and wanted to kill him, and the Prophet ﷺ prayed to his Lord to give him power over him.[^i1.526] In another version he had come to the Prophet ﷺ as the envoy of Musaylimah and wanted to assassinate him.[^s6.71]
 
-On the third day, the Prophet ﷺ commanded his immediate, unconditional release (*Subul al-Hudā*, 6:72). Deeply moved by this prophetic magnanimity, Thumāmah retired to a grove of date palms near the mosque, washed himself, returned, and openly proclaimed:
-> «أشهد أن لا إله إلا الله، وأشهد أن محمداً عبده ورسوله... واللَّه ما كان على الأرض وجه أبغض إليّ من وجهك فقد أصبح وجهك أحبّ الوجوه كلها إليّ»
-> *"I bear witness that there is no god but Allāh, and that Muḥammad is His servant and Messenger... By Allāh, there was no face on earth more hated to me than your face, but this day your face has become the most beloved of all faces to me!"* (*Subul al-Hudā*, 6:72; *al-Iṣābah*, 1:525).
+The Prophet ﷺ sent horsemen towards Najd, and they brought back Thumāmah and tied him to one of the pillars of [[al-Masjid al-Nabawī|the mosque]].[^bukh4372] His captors did not know who he was until they brought him to the Prophet ﷺ, who told them whom they had taken and ordered them to treat him well in captivity.[^s6.71] The expedition was that of [[Muḥammad b. Maslamah]] ﵁ to [[Sariyyat al-Quraṭāʾ|al-Quraṭāʾ]], in al-Muḥarram of 6 AH.[^s6.71]
 
-## 3. The Public Talbiyah in Makkah & The Economic Embargo
+The Prophet ﷺ went back to his household, had what food they had gathered and sent to him, and ordered that his milch camel be taken to him morning and evening, but this did not suffice Thumāmah.[^s6.71][^s6.72]
 
-After his conversion, Thumāmah proceeded to Makkah to perform ʿUmrah with the blessing of the Prophet ﷺ (*Subul al-Hudā*, 6:72). Entering the sanctuary, he raised his voice with the Talbiyah—becoming the first person to openly recite the Islamic pilgrim chant in polytheist Makkah (*Subul al-Hudā*, 6:72).
+## Acceptance of Islam
 
-When Quraysh surrounded him in fury, threatening his life, an elder restrained them, reminding them that Makkah was entirely dependent upon the fertile plains of al-Yamāmah for its grain (*Subul al-Hudā*, 6:72). Thumāmah swore an oath:
-> «والّذي نفسي بيده لا تأتيكم حبّة من اليمامة حتّى يأذن فيها رسول اللَّه صلى الله عليه وآله وسلم»
-> *"By Him in Whose Hand is my soul, not a single grain of wheat from al-Yamāmah shall reach you until the Messenger of Allāh ﷺ grants permission!"* (*al-Iṣābah*, 1:526; *Subul al-Hudā*, 6:72).
+The Prophet ﷺ came out to him and asked, "What do you have, Thumāmah?" He answered, "I have good, Muḥammad. If you kill me, you kill one whose blood counts; if you show favour, you show favour to one who is grateful; and if you want wealth, ask of it what you wish." The question was put to him again the next day and the day after, and he answered in the same way. The Prophet ﷺ then said, "Release Thumāmah."[^bukh4372] In one wording the Prophet ﷺ urged him to accept Islam.[^s6.72]
 
-Thumāmah returned to al-Yamāmah and enforced an uncompromising total embargo. The blockade brought Quraysh to severe starvation, forcing them to consume *al-ʿilhiz* (blood clotted with hair), until Abū Sufyān beseeched the Prophet ﷺ by the ties of womb and mercy to intervene (*Subul al-Hudā*, 6:72; *al-Iṣābah*, 1:526). The Prophet ﷺ dispatched a letter to Thumāmah instructing him to permit the caravans of provision to pass, which he promptly obeyed (*Subul al-Hudā*, 6:72; *al-Iṣābah*, 1:526), fulfilling the context of Qurʾān 23:76:
-> ﴿وَلَقَدْ أَخَذْنَاهُم بِالْعَذَابِ فَمَا اسْتَكَانُوا لِرَبِّهِمْ وَمَا يَتَضَرَّعُونَ﴾
-> *«And We had already seized them with agony, but they did not submit to their Lord, nor did they humble themselves»* (*al-Iṣābah*, 1:526; *Subul al-Hudā*, 6:72).
+Thumāmah went to some date palms near the mosque,[^musl1764] washed, entered the mosque and testified that there is no god but Allāh and that Muḥammad is the Messenger of Allāh. He told the Prophet ﷺ that no face, religion or town on earth had been more hateful to him than the Prophet's, and that each had now become the dearest to him. He added that the horsemen had seized him while he was intending the ʿumrah. The Prophet ﷺ gave him glad tidings and ordered him to perform it.[^bukh4372]
 
-## 4. Steadfastness during the Riddah Wars & Martyrdom
+After he accepted Islam he was brought the food and the milch camel as before, but he took only a little of its milk, and the Muslims wondered at this. The Prophet ﷺ asked what they wondered at in a man who had eaten at the start of the day with an unbeliever's gut and at its end with a Muslim's, for the unbeliever eats with seven intestines and the Muslim with one.[^s6.72]
 
-When the false prophet Musaylimah al-Kadhdhāb declared apostasy and swept al-Yamāmah into rebellion following the Prophet's ﷺ passing, Thumāmah b. Uthāl stood immovably upon orthodoxy (*al-Iṣābah*, 1:526). He openly preached against Musaylimah, admonishing Banū Ḥanīfah and reciting poetry in defense of the truth:
-> أهمّ بترك القول ثمّ يردّني ... إلى القول إنعام النّبيّ محمّد
-> شكرت له فكّي من الغلّ بعد ما ... رأيت خيالا من حسام مهنّد
-> *"I resolve to hold my speech, but I am brought back to speak by the bounty of the Prophet Muḥammad;*
-> *I rendered thanks to him for releasing my shackles, after I had glimpsed the shadow of an Indian blade."* (*al-Iṣābah*, 1:526).
+## In Makkah and the withholding of wheat
 
-Rallying those of his tribe who remained true to Islam, Thumāmah evacuated al-Yamāmah and joined the campaign of **al-ʿAlāʾ b. al-Ḥaḍramī** against the apostates of Bahrain (*al-Iṣābah*, 1:526). He fought with extraordinary courage until the victory was won (*al-Iṣābah*, 1:526).
+When he came to [[Makkah al-Mukarramah|Makkah]], someone told him that he had left his religion. He replied that he had not, but had accepted Islam with Muḥammad, the Messenger of Allāh ﷺ, and swore that not a grain of wheat would come to them from al-Yamāmah until the Prophet ﷺ permitted it.[^bukh4372] Al-Yamāmah was the farmland that supplied the people of Makkah.[^i1.526]
 
-Following the triumph in Bahrain (12 AH), Thumāmah purchased a decorative cloak (*ḥullah*) that had belonged to the slain apostate chieftain al-Ḥuṭam (*al-Iṣābah*, 1:526). While wearing it, he was encountered by men of Banū Qays b. Thaʿlabah who mistakenly assumed that he was the killer and despoiler of their clansman; they attacked and martyred him (*al-Iṣābah*, 1:526).
+It is reported that on this ʿumrah he pronounced the *talbiyah* at *baṭn* Makkah and was the first to enter Makkah pronouncing it. [[Quraysh]] seized him for his boldness and were about to behead him when one of them told them to leave him, since they needed al-Yamāmah for their food, and they let him go. A Ḥanafī poet later boasted, "Of us is the one who pronounced the *talbiyah* openly in Makkah."[^s6.72]
 
----
+Thumāmah went to al-Yamāmah and stopped anything being carried from it to Makkah, until Quraysh were reduced to eating *ʿilhiz*,[^s6.72] a famine food of blood mixed with camel hair and roasted.[^s6.76] [[Abū Sufyān b. Ḥarb|Abū Sufyān]] came to the Prophet ﷺ; in one report he asked whether the Prophet ﷺ did not claim to have been sent as a mercy to the worlds, and said that he had killed the fathers with the sword and the sons with hunger. In another report Quraysh wrote to him that he enjoined the keeping of kinship ties, yet had cut theirs. The Prophet ﷺ then wrote to Thumāmah to let the supplies go through to them. Allāh sent down: "We have already seized them with punishment, but they did not humble themselves to their Lord, nor do they entreat" ([[Sūrat al-Muʾminūn|al-Muʾminūn]] 23:76).[^s6.72] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades as good (*ḥasan*) the chain of a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that gives his Islam, the withholding of provisions from Quraysh and the coming down of this verse.[^i1.526]
+
+## Musaylimah and the apostasy
+
+The Prophet ﷺ sent Salīṭ b. ʿAmr to Hawdhah and Thumāmah b. Uthāl.[^s11.357] It is also related that he sent [[Furāt b. Ḥayyān]] ﵁ to Thumāmah concerning the killing of Musaylimah and fighting him.[^s11.369]
+
+When the people of al-Yamāmah apostatised, Thumāmah held firm to Islam.[^i1.526] Wathīmah mentioned a fine stand of his during the apostasy and quoted verses in which he condemned Banū Ḥanīfah,[^i1.526] among them:
+
+> I am minded to leave off speaking, but then the favour of the Prophet Muḥammad brings me back to speech.
+> I thanked him for freeing me from the shackle, after I had seen the phantom of a sharp sword of Indian steel.[^i1.526]
+
+When Sajāḥ marched on al-Yamāmah, Musaylimah was occupied with fighting Thumāmah, whom [[ʿIkrimah b. Abī Jahl]] ﵁ had aided with the Muslim troops; they were camped in part of that country, awaiting the arrival of [[Khālid b. al-Walīd]] ﵁.[^b9.458]
+
+## Death
+
+Thumāmah and those of his people who obeyed him set out and joined al-ʿAlāʾ al-Ḥaḍramī, and he fought alongside him against the apostates of al-Baḥrayn. After the victory Thumāmah bought a suit of clothes (*ḥullah*) that had belonged to the apostates' chief. Some men of Banū Qays b. Thaʿlabah saw it on him, thought that he had killed the man and stripped him, and killed Thumāmah.[^i1.526]
+
+## Differences in the reports
+
+In the report of [[Abū Hurayrah]], Thumāmah was brought in by the horsemen sent towards Najd.[^bukh4372] Al-Bayhaqī relates from [[Ibn Isḥāq]] that he entered [[al-Madīnah al-Munawwarah|Madīnah]] while still a polytheist, intending the ʿumrah, lost his way in it and was seized.[^s6.71]
+
+His words "one whose blood counts" (*dhā damin*) mean, on the view held to be sound, a man whose killing satisfies vengeance. Some narrated them as *dhā dhimmin*, a man with protection and inviolability among his people; al-Qāḍī held the first reading sounder, since it would not have been lawful to kill a man who had protection.[^s6.75] Another explanation is that he meant a man who has shed blood for which he is wanted, so that there would be no blame in killing him.[^musl1764b]
 
 ## References
 
-1. Ibn Ḥajar al-ʿAsqalānī, Aḥmad b. ʿAlī. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 8 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1415/1995. Vol. 1, pp. 525–526 (no. 963).
-2. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil ʿAbd al-Mawjūd and ʿAlī Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 6, pp. 71–74.
+- al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*.
+- Muslim, *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*.
+
+[^bukh4372]: *Ṣaḥīḥ al-Bukhārī*, no. 4372.
+[^musl1764]: *Ṣaḥīḥ Muslim*, no. 1764.
+[^musl1764b]: *Ṣaḥīḥ Muslim*, no. 1764, editor's note (taḥqīq).
+[^i1.525]: *al-Iṣābah*, no. 963 (1:525).
+[^i1.526]: *al-Iṣābah*, no. 963 (1:526), from Ibn Isḥāq, Ibn Mandah and Wathīmah; the capture and release also in al-Bukhārī.
+[^s6.71]: *Subul al-Hudā*, 6:71.
+[^s6.72]: *Subul al-Hudā*, 6:72.
+[^s6.75]: *Subul al-Hudā*, 6:75.
+[^s6.76]: *Subul al-Hudā*, 6:76.
+[^s11.357]: *Subul al-Hudā*, 11:357.
+[^s11.369]: *Subul al-Hudā*, 11:369.
+[^b9.458]: *al-Bidāyah wa-l-Nihāyah*, 9:458.
