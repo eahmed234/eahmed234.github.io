@@ -2886,3 +2886,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S12.353.03 — al-Nawawī's «معناه الأفضلية في شد الرحال إلى مسجد غير هذه الثلاثة», reported from the majority, reads as if a word is missing; reading taken: left out of the note
 ## Sūrat al-Baqarah
 - 2026-12-24 · rewrite · S3.144.04 — al-Ṭībī's «والسورة والمعراج كان بمكة» may mean a sūrah other than al-Baqarah; reading taken: left out; the note does not call the sūrah Makkan or Madinan in prose and gives ʿĀʾishah's report (K4993) instead
+- 2026-12-24 · verify · S3.380.02 — the subject of «ثم قرأ» after «قال عدو اليهود من الملائكة» can be read as the Prophet ﷺ or as ʿAbdullāh b. Salām; reading taken: "2:97 was then recited", no reciter named
+- 2026-12-24 · verify · S8.465.03–04 — Ibn Masʿūd's words at the cleft in al-Ṣafā stand in the chapter on the Farewell Pilgrimage, but the page does not clearly date them to it; reading taken: the note gives no occasion

@@ -52,6 +52,10 @@ Kaʿb b. ʿUjrah: I was carried to the Prophet ﷺ with lice scattering over my 
 > صم ثلاثة أيام، أو أطعم ستة مساكين لكل مسكين نصف صاع من طعام، واحلق رأسك، فنزلت في خاصة، وهي لكم عامة
 (He ﷺ:) "Fast three days, or feed six poor persons, half a *ṣāʿ* of food to each, and shave your head." (Kaʿb:) So it came down about me in particular, and it is for you all.
 
+### K4517.03 · matn · plain
+> ما كنت أرى أن الجهد قد بلغ بك هذا، أما تجد شاة، قلت: لا
+(He ﷺ:) "I did not think hardship had reached you to this degree. Can you not find a sheep?" I said: "No."
+
 ### K4520.01 · matn · plain
 > كانت قريش ومن دان دينها يقفون بالمزدلفة، وكانوا يسمون الحمس، وكان سائر العرب يقفون بعرفات
 ʿĀʾishah: Quraysh and those who followed their religion used to stand at al-Muzdalifah and were called the Ḥums, while the rest of the Arabs stood at ʿArafāt.
