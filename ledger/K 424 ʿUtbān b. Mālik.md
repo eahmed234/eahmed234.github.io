@@ -64,6 +64,14 @@ Maḥmūd told it to people among whom was Abū Ayyūb, on the expedition in whi
 > ثم سألته عن ذلك الحديث، فحدثنيه كما حدثنيه أول مرة
 "I asked him about that ḥadīth, and he told it to me as he had the first time."
 
+### K1186.04 · matn · plain
+> فإن الله قد حرم على النار من قال لا إله إلا الله، يبتغي بذلك وجه الله
+(The Messenger of Allāh ﷺ, in ʿUtbān's report:) "Allāh has forbidden to the Fire whoever says 'There is no god but Allāh', seeking thereby the face of Allāh."
+
+### K1186.05 · matn · plain
+> والله ما أظن رسول الله صلى الله عليه وآله وسلم قال ما قلت
+(Abū Ayyūb to Maḥmūd:) "By Allāh, I do not think the Messenger of Allāh ﷺ ever said what you have said."
+
 ### M33.01 · matn · plain
 > حدثني محمود بن الربيع، عن عتبان بن مالك
 (Anas b. Mālik:) Maḥmūd b. al-Rabīʿ narrated to me from ʿUtbān b. Mālik.
