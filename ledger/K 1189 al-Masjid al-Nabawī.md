@@ -2,7 +2,7 @@
 
 - pages read: K 454 (1:98), 917 (2:9), 2095 (3:61–62); M 544 (1:386–387); K 1189–1190 (2:60), 1195–1196 (2:61), 1197 (2:61–62); M 1390 (2:1010–1011), 1391 (2:1011), 1394 (2:1012–1013), 1395 (2:1013–1014), 1396 (2:1014), 1397 (2:1014–1015), 1398 (2:1015–1016).
 - taḥqīq: the Muslim editor's notes on 1390, 1391, 1394, 1396, 1397, 1398 are entered where they bear on the mosque; the grammar note on 1397 and word glosses are not.
-- feeds: al-Masjid al-Nabawī
+- feeds: al-Masjid al-Nabawī, Bayt al-Maqdis
 - skipped: chains of transmitters; repeat chains; M 1390 second narration (the same words, printed «ما بيم»); K 1197's three other prohibitions. The building reports (K 428, M 524) are in `S 3.335 Bināʾ al-Masjid al-Nabawī`.
 - unsettled: none
 
