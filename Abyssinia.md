@@ -50,15 +50,15 @@ After [[Ghazwat Badr al-Kubrā|Badr]] Quraysh sent ʿAmr again, with ʿAbdullāh
 
 ## Life in Abyssinia
 
-[[ʿAbdullāh b. Jaʿfar]], son of Jaʿfar and [[Asmāʾ bint ʿUmays]], was born there, the first child born to the Muslims in the land.[^s11.106] [[Umm Ḥabībah]] ﵂ had gone there in the second hijrah with her husband ʿUbaydullāh b. Jaḥsh, who became a Christian and died there.[^s11.193] According to one report the Prophet ﷺ married her while she was in al-Ḥabashah, the Najāshī giving her to him in marriage with a dower of four thousand dirhams.[^s11.194] Ibn Ḥazm claimed a consensus on this; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the claim is refuted by what is reported from Qatādah, that [[ʿUthmān b. ʿAffān|ʿUthmān]] gave the wedding feast, and allows that ʿUthmān may have renewed the contract after she came to [[al-Madīnah al-Munawwarah|Madīnah]].[^i8.141]
+[[ʿAbdullāh b. Jaʿfar]], son of Jaʿfar and [[Asmāʾ bint ʿUmays]], was born there, the first child born to the Muslims in the land.[^s11.106] [[Umm Ḥabībah]] ﵂ had gone there in the second hijrah with her husband ʿUbaydullāh b. Jaḥsh, who became a Christian and died there.[^s11.193] The majority hold that the Prophet ﷺ married her while she was in al-Ḥabashah, others that he did so in [[al-Madīnah al-Munawwarah|Madīnah]] after her return.[^musl2501b] By the former account the Najāshī married her to him and gave her, on his behalf, a dower of four hundred dinars; the dower is also said to have been two hundred dinars or four thousand dirhams.[^s11.193][^s11.194] Ibn Ḥazm claimed a consensus that the marriage took place in al-Ḥabashah; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is refuted by the report from Qatādah that the Prophet ﷺ married her only after she came to Madīnah, and that [[ʿUthmān b. ʿAffān|ʿUthmān]] gave a wedding feast.[^i8.141]
 
 The Prophet ﷺ sent ʿAmr b. Umayyah al-Ḍamrī to the Najāshī with two letters, one calling him to Islam and the other asking him to marry Umm Ḥabībah to him. The Najāshī accepted Islam, and when told to send the Companions who were with him, he fitted them out in two ships.[^s11.365]
 
 ## The return
 
-When the emigrants heard of the Prophet's ﷺ hijrah to Madīnah, thirty-three men and eight women of them returned.[^s2.394] Others, Jaʿfar among them, remained. Abū Mūsā and men of his people, sailing from al-Yaman, were carried by their ship to al-Ḥabashah, where they stayed with Jaʿfar until they all came to the Prophet ﷺ after he had conquered [[Ghazwat Khaybar|Khaybar]].[^bukh3876][^musl2502]
+When the emigrants heard of the Prophet's ﷺ hijrah to Madīnah, thirty-three men and eight women of them returned.[^s2.394] Others remained: Jaʿfar stayed until he came to the Prophet ﷺ at [[Ghazwat Khaybar|Khaybar]].[^s11.106] Abū Mūsā and men of his people, sailing from al-Yaman, were carried by their ship to al-Ḥabashah, where they stayed with Jaʿfar until they all came to the Prophet ﷺ when he had conquered [[Khaybar]].[^bukh3876][^musl2502]
 
-When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ later told Asmāʾ bint ʿUmays that he and those with him had preceded her in the [[al-Hijrah ilā al-Madīnah|hijrah]] and so had a better right to the Messenger of Allāh ﷺ, the Prophet ﷺ said: "He has no better right to me than you. He and his companions have one hijrah, and you, people of the ship, have two."[^bukh4231][^musl2503]
+When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ later told Asmāʾ bint ʿUmays that he and those with him had preceded her in the [[al-Hijrah ilā al-Madīnah|hijrah]] and so had a better right to the Messenger of Allāh ﷺ, she told the Prophet ﷺ, who said: "He has no better right to me than you. He and his companions have one hijrah, and you, people of the ship, have two."[^bukh4231][^musl2503]
 
 ## The death of the Najāshī
 
@@ -82,6 +82,7 @@ Umm Ḥabībah and [[Umm Salamah]] ﵂ told the Prophet ﷺ of a church with ima
 [^bukh3877]: *Ṣaḥīḥ al-Bukhārī*, no. 3877.
 [^bukh4231]: *Ṣaḥīḥ al-Bukhārī*, no. 4231.
 [^musl528]: *Ṣaḥīḥ Muslim*, no. 528.
+[^musl2501b]: *Ṣaḥīḥ Muslim*, no. 2501, editor's note (taḥqīq).
 [^musl2502]: *Ṣaḥīḥ Muslim*, no. 2502.
 [^musl2503]: *Ṣaḥīḥ Muslim*, no. 2503.
 [^s1.214]: *Subul al-Hudā*, 1:214.
