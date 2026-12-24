@@ -37,7 +37,7 @@ primary_source: "*al-Iṣābah*, no. 4418 (3:475–478); *Subul al-Hudā*, 11:32
 
 *Amīn hādhihi al-Ummah — the trustworthy one of this community*
 
-Abū ʿUbaydah ʿĀmir b. ʿAbdillāh b. al-Jarrāḥ al-Fihrī ﵁[^i3.475] was the Companion whom the Prophet ﷺ named the trustworthy one (*amīn*) of this community.[^bukh3744] He was one of the ten who were first to Islam, emigrated both emigrations, was present at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it,[^i3.475] commanded expeditions for the Prophet ﷺ,[^bukh4361] later commanded in al-Shām,[^bukh5729][^b9.570] and died there in the plague of ʿAmwās.[^i3.478]
+Abū ʿUbaydah ʿĀmir b. ʿAbdillāh b. al-Jarrāḥ al-Fihrī ﵁[^i3.475] was the Companion whom the Prophet ﷺ named the trustworthy one (*amīn*) of this community.[^bukh3744] He was one of the ten who were first to Islam, emigrated both emigrations, was present at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it,[^i3.475] commanded expeditions for the Prophet ﷺ,[^bukh4361][^s6.81] later commanded in al-Shām,[^bukh5729][^b9.570] and died there in the plague of ʿAmwās.[^i3.478]
 
 ## Name, lineage and appearance
 
@@ -67,11 +67,11 @@ At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when [[ʿUmar b. al-Khaṭṭā
 
 ### Dhāt al-Salāsil
 
-[[ʿAmr b. al-ʿĀṣ]] ﵁, commanding the [[Sariyyat Dhāt al-Salāsil|expedition of Dhāt al-Salāsil]] at the edge of al-Shām, asked for reinforcement. The Prophet ﷺ gave Abū ʿUbaydah a banner and sent him with two hundred men, among them leading [[al-Muhājirūn|Muhājirūn]] such as Abū Bakr and ʿUmar ﵄, and a number of the [[al-Anṣār|Anṣār]], ordering him to join ʿAmr and telling the two not to differ.[^s6.167] When they arrived, the question of command arose: ʿAmr held that they had come only to reinforce him, while the Muhājirūn held that Abū ʿUbaydah commanded them.[^i3.477] Abū ʿUbaydah, a gentle and easy-going man to whom worldly matters weighed little, told ʿAmr that the last charge the Prophet ﷺ had given him was that they should obey one another, and said: "By Allāh, if you disobey me, I will surely obey you." He deferred to ʿAmr, who led the people in prayer.[^s6.167] When [[al-Mughīrah b. Shuʿbah]] ﵁ told him that he had been appointed over them and that ʿAmr had no authority over him, he answered that the Prophet ﷺ had ordered them to obey one another, and that he would obey the Prophet ﷺ even if ʿAmr did not.[^i3.477][^s6.168] When the Prophet ﷺ was told of this, he said: "May Allāh have mercy on Abū ʿUbaydah b. al-Jarrāḥ."[^s6.171]
+[[ʿAmr b. al-ʿĀṣ]] ﵁, commanding the [[Sariyyat Dhāt al-Salāsil|expedition of Dhāt al-Salāsil]] at the edge of al-Shām, asked for reinforcement.[^i3.477] The Prophet ﷺ gave Abū ʿUbaydah a banner and sent him with two hundred men, among them leading [[al-Muhājirūn|Muhājirūn]] such as Abū Bakr and ʿUmar ﵄, and a number of the [[al-Anṣār|Anṣār]], ordering him to join ʿAmr and telling the two not to differ.[^s6.167] When they arrived, the question of command arose: ʿAmr held that they had come only to reinforce him, while the Muhājirūn held that Abū ʿUbaydah commanded them.[^i3.477] Abū ʿUbaydah, a gentle and easy-going man to whom worldly matters weighed little, told ʿAmr that the last charge the Prophet ﷺ had given him was that they should obey one another, and said: "By Allāh, if you disobey me, I will surely obey you." He deferred to ʿAmr, who led the people in prayer.[^s6.167] When [[al-Mughīrah b. Shuʿbah]] ﵁ told him that he had been appointed over them and that ʿAmr had no authority over him, he answered that the Prophet ﷺ had ordered them to obey one another, and that he would obey the Prophet ﷺ even if ʿAmr did not.[^i3.477][^s6.168] When the Prophet ﷺ was told of this, he said: "May Allāh have mercy on Abū ʿUbaydah b. al-Jarrāḥ."[^s6.171]
 
 ### Sayf al-Baḥr
 
-The Prophet ﷺ put him in command of three hundred riders sent toward the coast to watch for a caravan of [[Quraysh]].[^bukh4361] Their only provision from the Prophet ﷺ was a bag of dates, which Abū ʿUbaydah shared out until each man received a single date.[^musl1935] When the sea cast up a huge fish called *al-ʿanbar*, he at first called it carrion, then said: "No; rather, we are the envoys of the Messenger of Allāh ﷺ, and in the way of Allāh, and you are in dire need, so eat."[^musl1935] They ate from it for half a month, and he had one of its bones set up so that a rider passed beneath it.[^bukh4361] During the hunger one man repeatedly slaughtered three camels until Abū ʿUbaydah forbade him;[^bukh4361] this was [[Qays b. Saʿd b. ʿUbādah|Qays b. Saʿd]] ﵁, whom [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] had urged Abū ʿUbaydah to restrain.[^s6.177]
+The Prophet ﷺ put him in command of three hundred riders sent toward the coast to watch for a caravan of [[Quraysh]].[^bukh4361] Their only provision from the Prophet ﷺ was a bag of dates, which Abū ʿUbaydah shared out until each man received a single date.[^musl1935] When the sea cast up a huge fish called *al-ʿanbar*, he at first called it carrion, then said: "No; rather, we are the envoys of the Messenger of Allāh ﷺ, and in the way of Allāh, and you are in dire need, so eat."[^musl1935] They ate from it for half a month, and he had one of its ribs set up so that a rider passed beneath it;[^bukh4361] other reports give the time they ate from it as a month, or as eighteen nights.[^musl1935] During the hunger one man repeatedly slaughtered three camels until Abū ʿUbaydah forbade him;[^bukh4361] this was [[Qays b. Saʿd b. ʿUbādah|Qays b. Saʿd]] ﵁, whom [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] had urged Abū ʿUbaydah to restrain.[^s6.177]
 
 ### Envoy and collector
 
@@ -91,23 +91,23 @@ He related ḥadīth from the Prophet ﷺ, and al-ʿIrbāḍ b. Sāriyah, Abū U
 
 When a grave was to be dug for the Prophet ﷺ, [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ sent for Abū ʿUbaydah, who used to dig trench graves for the people of [[Makkah al-Mukarramah|Makkah]], and for [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]], who was the one found.[^s12.334]
 
-At the [[Saqīfat Banī Sāʿidah|Saqīfah of Banū Sāʿidah]], where he went with Abū Bakr and ʿUmar ﵄, Abū Bakr proposed that the people pledge allegiance to ʿUmar or to Abū ʿUbaydah.[^bukh3668] ʿUmar and Abū ʿUbaydah replied that no one should be above Abū Bakr, the Prophet's ﷺ companion in the cave, whom he had ordered to lead the prayer.[^s12.313] It is also reported that when people offered Abū ʿUbaydah their allegiance as the trustworthy one of this community, he asked how they could come to him while al-Ṣiddīq was among them.[^s12.317]
+At the [[Saqīfat Banī Sāʿidah|Saqīfah of Banū Sāʿidah]], where he went with Abū Bakr and ʿUmar ﵄, Abū Bakr proposed that the people pledge allegiance to ʿUmar or to Abū ʿUbaydah.[^bukh3668] ʿUmar and Abū ʿUbaydah replied that no one should be above Abū Bakr, the Prophet's ﷺ companion in the cave, whom he had ordered to lead the prayer.[^s12.313] In a report whose chain is broken, ʿUmar asked Abū ʿUbaydah to stretch out his hand so that he might pledge allegiance to him, having heard the Prophet ﷺ call him the trustworthy one of this community; Abū ʿUbaydah answered that he would not go ahead of a man whom the Messenger of Allāh ﷺ had ordered to lead them in prayer, and who led them until he died.[^s11.254] It is also reported that when people offered Abū ʿUbaydah their allegiance as the trustworthy one of this community, he asked how they could come to him while al-Ṣiddīq was among them.[^s12.317]
 
 ### In al-Shām
 
 He went to al-Shām with the armies, following [[Yazīd b. Abī Sufyān]] and [[Shuraḥbīl b. Ḥasanah]] ﵄ as their reinforcement,[^b9.543] and was one of the four commanders of its quarters.[^b9.553] At al-Yarmūk [[Khālid b. al-Walīd]] ﵁ placed him in the centre, and he exhorted the Muslims: "Servants of Allāh, help Allāh and He will help you and make your feet firm."[^b9.553][^b9.554] After the battle ʿUmar ﵁ transferred the command of al-Shām from Khālid to him, and he was the first to be called *amīr al-umarāʾ*.[^b9.570] In a report whose chain is broken, Khālid said at this: "The trustworthy one of this community has been sent over you," and Abū ʿUbaydah answered that he had heard the Prophet ﷺ call Khālid one of the swords of Allāh.[^i2.217][^i2.217t]
 
-At the siege of Damascus he took position at the Greater al-Jābiyah Gate.[^b9.578] When some of the people of al-Shām judged him incapable in those days and preferred Khālid, [[Muʿādh b. Jabal]] ﵁ was angered and said that he was among the best of those who walk the earth.[^i3.477] He left Yazīd in charge of Damascus.[^b9.588] He appointed [[ʿUbādah b. al-Ṣāmit]] ﵁ over Ḥimṣ and later replaced him.[^i3.507] When the Byzantines surrounded him at Ḥimṣ, he came out to fight them on Khālid's advice and was given victory.[^b10.36]
+At the siege of Damascus he took position at the Greater al-Jābiyah Gate.[^b9.578] When some of the people of al-Shām judged him incapable in those days and preferred Khālid, [[Muʿādh b. Jabal]] ﵁ was angered and said that he was among the best of those who walk the earth.[^i3.477] He left Yazīd in charge of Damascus[^b9.588] and Shuraḥbīl in charge of al-Urdunn.[^b9.590] He appointed [[ʿUbādah b. al-Ṣāmit]] ﵁ over Ḥimṣ and later replaced him.[^i3.507] When the Byzantines surrounded him at Ḥimṣ, he came out to fight them on Khālid's advice and was given victory.[^b10.36] The conquest of most of al-Shām was at his hand.[^i3.476]
 
-As governor he said in a sermon: "By Allāh, there is none of you who excels me in godwariness but I would wish to be in safety."[^i3.478] He used to go about the army saying: "Many a one who whitens his clothes has soiled his religion," and urging them to wipe out old evil deeds with new good ones.[^i3.478] When ʿUmar came to al-Shām he asked for "my brother Abū ʿUbaydah", dismounted and embraced him on meeting him,[^s11.324] and found nothing in his dwelling but his sword, his shield and his saddle. When ʿUmar asked why he had not taken some goods for himself, he replied that this was enough to bring him to the midday rest.[^i3.478][^s11.324] ʿUmar once sent him four hundred dīnārs, and he distributed them all.[^s11.322][^s11.323] ʿUmar also said that his wish would be a house filled with men like Abū ʿUbaydah.[^s11.324]
+As governor he said in a sermon: "By Allāh, there is none of you who excels me in godwariness but I would wish to be in safety."[^i3.478] In a *mursal* report, he used to go about the army saying: "Many a one who whitens his clothes has soiled his religion," and urging them to wipe out old evil deeds with new good ones.[^i3.478] When ʿUmar came to al-Shām he asked for "my brother Abū ʿUbaydah", dismounted and embraced him on meeting him,[^s11.324] and found nothing in his dwelling but his sword, his shield and his saddle. When ʿUmar asked why he had not taken some goods for himself, he replied that this was enough to bring him to the midday rest.[^i3.478][^s11.324] ʿUmar once sent him four hundred dīnārs, and he distributed them all.[^s11.322][^s11.323] ʿUmar also said that his wish would be a house filled with men like Abū ʿUbaydah.[^s11.324]
 
 ## The plague and his death
 
-ʿUmar ﵁ was at Sargh, on his way to al-Shām, when Abū ʿUbaydah and the other commanders met him with news of the plague. When ʿUmar decided to turn back, Abū ʿUbaydah asked: "Is it fleeing from the decree of Allāh?" ʿUmar answered: "Had it been another than you who said it, Abū ʿUbaydah! Yes, we flee from the decree of Allāh to the decree of Allāh."[^bukh5729] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] takes this reply to show Abū ʿUbaydah's high standing with ʿUmar.[^i3.476]
+ʿUmar ﵁ was at Sargh, on his way to al-Shām, when Abū ʿUbaydah and the other commanders met him with news of the plague. When ʿUmar decided to turn back, Abū ʿUbaydah asked: "Is it fleeing from the decree of Allāh?" ʿUmar answered: "Had it been another than you who said it, Abū ʿUbaydah! Yes, we flee from the decree of Allāh to the decree of Allāh."[^bukh5729] The reply has been counted a sign of Abū ʿUbaydah's high standing with ʿUmar.[^i3.476]
 
 ʿUmar later wrote summoning him, meaning to get him out of the plague; he replied that he was among an army of Muslims and would not leave them until Allāh decided concerning him and them. ʿUmar then told him to move the people from their damp, low land to healthy high ground.[^b10.42] He addressed the people, calling the affliction a mercy to them, the supplication of their Prophet ﷺ and the death of the righteous before them, and asked Allāh for his own share of it. He was struck and died, having appointed Muʿādh over the people.[^b10.43] Muʿādh said of him that he had never seen anyone with less rancour, purer of heart, further from treachery, more modest regarding the outcome or more sincere to the common people, and asked them to pray for mercy on him.[^i3.478]
 
-He died in 18 AH, though some date it to 17, a view Ibn Ḥajar considers anomalous.[^i3.478] His grave is in the Ghawr of Baysān, by a village called ʿAmtā. Muʿādh led the funeral prayer, and he went down into the grave with [[ʿAmr b. al-ʿĀṣ]] and al-Ḍaḥḥāk b. Muzāḥim.[^s11.323]
+He died in 18 AH, though some date it to 17, a view [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers anomalous.[^i3.478] Muʿādh led the funeral prayer over him, and went down into his grave with [[ʿAmr b. al-ʿĀṣ]] and al-Ḍaḥḥāk b. Muzāḥim.[^s11.323]
 
 ## Disputes
 
@@ -117,7 +117,7 @@ He died in 18 AH, though some date it to 17, a view Ibn Ḥajar considers anomal
 
 **Damascus.** The well-known account is that Khālid took the city by force; others held that it was Abū ʿUbaydah who did so, or, it is said, Yazīd, and that Khālid made terms with its people.[^b9.580]
 
-**Age and burial.** Ibn Mandah, following al-Wāqidī and al-Fallās, holds that he lived fifty-eight years; Ibn Isḥāq says forty-one.[^i3.478] According to one report, he set out to pray at [[Bayt al-Maqdis]], died on the way and was buried, as he had asked, where he died, at Fiḥl in the land of al-Urdunn. It is also said that his grave is at Baysān.[^i3.478]
+**Age and burial.** Ibn Mandah, following al-Wāqidī and al-Fallās, holds that he lived fifty-eight years; Ibn Isḥāq says forty-one.[^i3.478] His grave is placed in the Ghawr of Baysān, by a village called ʿAmtā.[^s11.323] According to one report, he set out to pray at [[Bayt al-Maqdis]], died on the way and was buried, as he had asked, where he died, at Fiḥl in the land of al-Urdunn. It is also said that his grave is at Baysān.[^i3.478]
 
 ## References
 
@@ -158,7 +158,8 @@ He died in 18 AH, though some date it to 17, a view Ibn Ḥajar considers anomal
 [^s11.322]: *Subul al-Hudā*, 11:322; the report of the dīnārs is from al-Ṭabarānī, with reliable narrators except Mālik, whose narrators are to be checked.
 [^s11.323]: *Subul al-Hudā*, 11:323.
 [^s11.324]: *Subul al-Hudā*, 11:324.
-[^s12.313]: *Subul al-Hudā*, 12:313.
+[^s11.254]: *Subul al-Hudā*, 11:254, from Aḥmad, through Abū al-Bakhtarī, who did not live to meet ʿUmar.
+[^s12.313]: *Subul al-Hudā*, 12:313, from Ibn ʿUqbah.
 [^s12.317]: *Subul al-Hudā*, 12:317, from al-Balādhurī.
 [^s12.334]: *Subul al-Hudā*, 12:334, from Abū Yaʿlā and Ibn Mājah.
 [^i1.455]: *al-Iṣābah*, 1:455.
@@ -178,6 +179,7 @@ He died in 18 AH, though some date it to 17, a view Ibn Ḥajar considers anomal
 [^b9.578]: *al-Bidāyah wa-l-Nihāyah*, 9:578.
 [^b9.580]: *al-Bidāyah wa-l-Nihāyah*, 9:580.
 [^b9.588]: *al-Bidāyah wa-l-Nihāyah*, 9:588.
+[^b9.590]: *al-Bidāyah wa-l-Nihāyah*, 9:590.
 [^b10.36]: *al-Bidāyah wa-l-Nihāyah*, 10:36.
 [^b10.42]: *al-Bidāyah wa-l-Nihāyah*, 10:42, from Ibn Isḥāq.
 [^b10.43]: *al-Bidāyah wa-l-Nihāyah*, 10:43, from Ibn Isḥāq.
