@@ -2128,3 +2128,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I3.265.09–I3.266.02 — the settling in Banū Zurayq and the deaths of Sufyān may belong to the «ويقال» report; reading taken: told as "in the same account" after the report
 - 2026-12-24 · verify · I3.266.02 — same point; reading taken now: the settling in Banū Zurayq is told as part of "the account of Sufyān"
 - 2026-12-24 · verify · B9.543.93 — whether «ويقال» opening the passage on where the commanders encamped also covers Shuraḥbīl in al-Urdunn; reading taken: "it is said"
+- 2026-12-24 · fix · I3.266.09 — whether «ويقال» before the same-day plague clause also covers the age of sixty-seven; reading taken: "He is said to have been sixty-seven"

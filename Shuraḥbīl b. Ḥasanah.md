@@ -61,13 +61,13 @@ Abū Bakr sent Shuraḥbīl out in the conquests of al-Shām[^i3.266] as one of 
 
 On the march to Damascus he was over the foot soldiers, and in the siege he and ʿAmr took up position at the remaining gates of the city.[^b9.578] At [[Ghazwat al-Yarmūk|al-Yarmūk]] he was with ʿAmr on the right wing; another account places [[Muʿādh b. Jabal]] ﵁ over the right wing.[^b9.552] He commanded in the battle of Fiḥl, where he passed neither night nor morning except in battle order. Abū ʿUbaydah then left him in charge of al-Urdunn, and he marched with ʿAmr and besieged Baysān, killed many of those who came out to fight him, and made a treaty with its people on the terms given to Damascus.[^b9.590]
 
-He conquered all of al-Urdunn by force except Ṭabariyyah (Tiberias), whose people made a treaty with him.[^b9.588] Abū ʿUbayd al-Qāsim b. Sallām held that the cities of al-Shām, though not their lands, were taken by treaty, at the hands of Yazīd, Shuraḥbīl and Abū ʿUbaydah.[^b9.588] Ibn Zabr, too, names Shuraḥbīl in connection with the conquest of Ṭabariyyah.[^i3.266] In another account it was Abū al-Aʿwar al-Sulamī who made such a treaty with its people.[^b9.590] Shuraḥbīl also served beside ʿAmr at Ajnādayn,[^b9.653] and came with him to al-Jābiyah, where they found ʿUmar.[^b9.659]
+He conquered all of al-Urdunn by force except Ṭabariyyah (Tiberias), whose people made a treaty with him.[^b9.588] Abū ʿUbayd al-Qāsim b. Sallām held that the cities of al-Shām, though not their lands, were taken by treaty, at the hands of Yazīd, Shuraḥbīl and Abū ʿUbaydah.[^b9.588] Ibn Zabr held that Shuraḥbīl was the one who conquered Ṭabariyyah.[^i3.266] In another account it was Abū al-Aʿwar al-Sulamī who made such a treaty with its people.[^b9.590] Shuraḥbīl also served beside ʿAmr at Ajnādayn,[^b9.653] and came with him to al-Jābiyah, where they found ʿUmar.[^b9.659]
 
 ʿUmar appointed him over one of the quarters of al-Shām.[^i3.266] He is also described as the commander of Palestine.[^b10.77] When news of the deaths of Abū ʿUbaydah and Yazīd reached ʿUmar, he placed Shuraḥbīl over the army of al-Urdunn and its land tax.[^b10.43]
 
 ## Death
 
-Shuraḥbīl died in the plague of ʿAmwās,[^i3.266] in 18 AH.[^b9.164] He was struck on the same day as Abū ʿUbaydah and Abū Mālik al-Ashʿarī.[^b10.77] He was sixty-seven.[^i3.266] Ibn Yūnus held, however, that the Prophet ﷺ sent Shuraḥbīl to Egypt and that he died there.[^i3.266]
+Shuraḥbīl died in the plague of ʿAmwās,[^i3.266] in 18 AH.[^b9.164] He was struck on the same day as Abū ʿUbaydah and Abū Mālik al-Ashʿarī.[^b10.77] He is said to have been sixty-seven.[^i3.266] Ibn Yūnus held, however, that the Prophet ﷺ sent Shuraḥbīl to Egypt and that he died there.[^i3.266]
 
 His dispute with ʿAmr b. al-ʿĀṣ over the plague is well known.[^i3.266] ʿAmr called the disease a filth from which the people should withdraw. Shuraḥbīl answered that he had accepted Islam and prayed when ʿAmr was more astray than his family's camel, and that the plague was a trial sent by Allāh, so they should bear it with patience.[^b9.165]
 
