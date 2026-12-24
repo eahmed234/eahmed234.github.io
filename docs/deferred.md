@@ -2030,5 +2030,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S11.361.07–14 — the Abū Rāfiʿ narrating ʿUmar's army against the Romans is not identified; reading taken: left out
 - 2026-12-23 · verify · S11.406.01 — the page does not say that this Rāfiʿ (Abū al-Bahī) is the second Abū Rāfiʿ of I 7:113–114; reading taken: reported side by side as "likewise reported", not identified
 - 2026-12-23 · verify · S11.98.12 — the sentence lacks the word for what the good news about al-ʿAbbās was; reading taken: not cited for the news of his Islam
-- 2026-12-23 · fix · I 7:113 — «والمحفوظ أنه أسلم لما بشر العباس» may be a slip for the freeing, against «وكان إسلامه قبل بدر»; reading taken: "the preserved account instead concerns the good news given to al-ʿAbbās" of Khaybar, without saying what Abū Rāfiʿ then did or received
+- 2026-12-23 · fix · I 7:113 — «والمحفوظ أنه أسلم لما بشر العباس» may be a slip for the freeing, against «وكان إسلامه قبل بدر»; reading taken: "the preserved account is instead of an acceptance of Islam when al-ʿAbbās was given the good news" of Khaybar, without saying whose
 - 2026-12-23 · fix · S 5:194 — «فأمر أبا رافع بالرحيل» may mean he was to set out or to have the departure announced, and he is then left behind; reading taken: "gave Abū Rāfiʿ the order for departure"
