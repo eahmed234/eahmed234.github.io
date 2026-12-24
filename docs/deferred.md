@@ -1697,6 +1697,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S 11:88 — after "three" children of al-Zubayr, a later list prints «ضباعة وأم هانئ، وأم الزبير، وصفية» as his "two" daughters; reading taken: the son and two daughters of 11:140, the other names left out
 - 2026-12-23 · verify · S 11:88 — the Prophet's ﷺ words to ʿAbd Allāh are printed «ابن عمتي وحبي», or «ابن أبي وحبي», against «ابن عمي وحبي» / «ابن أمي» at 11:140; reading taken: as at 11:140
 
+## ʿAbdullāh b. Jaʿfar
+- 2026-12-23 · rewrite · S4.108.01 — a list of Badr men gives him a share for his absence in al-Ḥabashah, apparently meaning his father; reading taken: left out of the note
+- 2026-12-23 · rewrite · I4.39.01 — Yazīd's gift is printed «ألفي درهم», possibly a slip for a larger sum; reading taken: the report is left out
+- 2026-12-23 · rewrite · B12.302.02–03 — the report of a marriage to al-Ḥajjāj is garbled in print; reading taken: left out of the note
+
 ## al-Ḥubāb b. al-Mundhir
 - 2026-12-23 · ledger · I2.9.03 — the kunyah is printed «أبا عمر», Abū ʿUmar (the unrewritten note has Abū ʿAmr); reading taken: Abū ʿUmar, as printed
 - 2026-12-23 · verify · S4.24.01 — Ibn Saʿd's bearers of the Muhājirūn and al-Aws banners at Badr are contested on the same page (Abū al-Fatḥ: ʿAlī held that of the Muhājirūn; Saʿd b. Muʿādh was on guard); reading taken: only al-Ḥubāb's banner of al-Khazraj is given
