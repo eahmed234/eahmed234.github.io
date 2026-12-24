@@ -1908,3 +1908,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S6.32.18 / I5.273.15 — his Islam is told after al-Qaradah (year 3) and, in another report, on the day of al-Khandaq; reading taken: both reports given, not reconciled
 - 2026-12-23 · rewrite · I5.273.02 / I5.273.11 — land in al-Baḥrayn (giver not named in the clause) and land in al-Yamāmah; reading taken: both given, the Baḥrayn grant with no giver named
 - 2026-12-23 · verify · I5.273.12–13 — the speaker of «لضرس أحدهم» and of «فبلغنا ذلك، فما آمنا» is not named; reading taken: "he said" as printed, and the second quoted as the report's own words
+
+## Khārijah b. Zayd
+- 2026-12-23 · ledger · I2.190.03 — who «قال: قتل يوم أحد» is, after several authorities; reading taken: "he said", no speaker named
+- 2026-12-23 · ledger · I2.190.06 — which report al-Baghawī's chain to Ibn Isḥāq carries (apparently the brotherhood); reading taken: "it", not identified
+- 2026-12-23 · ledger · I2.190.07 — whether «وهو والد زيد بن خارجة» is inside the report from Ibn Isḥāq; reading taken: stated with no speaker named
+- 2026-12-23 · ledger · I8.80.04 — «أمهما هزيلة» has no second person named; reading taken: it concerns Ḥabībah's mother, never Khārijah's
