@@ -46,7 +46,7 @@ In the morning he told the Prophet ﷺ not to enter Madīnah without a banner. H
 
 ## Campaigns
 
-Buraydah went on sixteen campaigns with the Messenger of Allāh ﷺ.[^bukh4473][^musl1814] He also related that the Prophet ﷺ went on nineteen campaigns and fought in eight of them.[^musl1814] He was not at [[Ghazwat Badr al-Kubrā|Badr]].[^s11.377]
+Buraydah went on sixteen campaigns with the Messenger of Allāh ﷺ.[^bukh4473][^musl1814] He also related that the Prophet ﷺ went on nineteen campaigns and fought in eight of them.[^musl1814] He accepted Islam before [[Ghazwat Badr al-Kubrā|Badr]] but was not present at it.[^s11.377]
 
 Before [[Ghazwat Banī al-Muṣṭaliq]], when news came that the tribe was mustering, the Prophet ﷺ sent Buraydah to find out.[^s4.344] Having asked and received permission to say what he needed to, he told them that he was one of their own, had heard of their mustering against "this man", and would march with his people and those who obeyed him. He then returned and reported on them.[^s4.344] After the fighting the Prophet ﷺ had the prisoners bound and put Buraydah in charge of them.[^s4.346]
 
@@ -54,19 +54,21 @@ He was among the twenty horsemen sent after the raiders in the [[Sariyyat al-ʿU
 
 On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], the Prophet ﷺ wished to avoid the horsemen of [[Khālid b. al-Walīd]] and asked who knew the pass of Dhāt al-Ḥanẓal. Buraydah said that he did and was told to lead.[^s5.38] He took the Muslims by a rugged, stony road among ravines, but after a short distance it was as though he had never known it, although he swore that he used to travel it many times in a week. Ḥamzah b. ʿAmr al-Aslamī then dismounted to lead them.[^s5.38] Buraydah was present at al-Ḥudaybiyah and gave the [[Bayʿat al-Riḍwān|Pledge of al-Riḍwān]] under the tree.[^s11.377]
 
-At [[Ghazwat Khaybar|Khaybar]], when the hungry men of Aslam resolved to send Asmāʾ b. Ḥārithah to tell the Prophet ﷺ of their plight, Buraydah remarked that he had never seen the like of this among all the Arabs.[^s5.121]
+At [[Ghazwat Khaybar|Khaybar]], when the hungry men of Aslam resolved to send Asmāʾ b. Ḥārithah to tell the Prophet ﷺ of their plight, Buraydah remarked that he had never seen the like of this among all the Arabs.[^s5.121] When the Prophet ﷺ announced that he would give the banner the next day to a man through whom Allāh would grant victory, there was, Buraydah related, none who held a rank with him but hoped to be that man, and he himself stretched up and raised his head for it.[^s5.124]
 
 At the conquest of Makkah, Aslam passed by four hundred strong with two banners, one carried by Buraydah and the other by Nājiyah b. al-Aʿjam.[^s5.219]
 
-He once told those with him on a campaign, on a cloudy day, to pray the ʿAṣr prayer early, for the Prophet ﷺ had said, "Whoever leaves the ʿAṣr prayer, his work has come to nothing."[^bukh553]
+He once told Abū al-Malīḥ and others with him on a campaign, on a cloudy day, to pray the ʿAṣr prayer early, for the Prophet ﷺ had said, "Whoever leaves the ʿAṣr prayer, his work has come to nothing."[^bukh553]
 
 ## Service under the Prophet ﷺ
 
 The Prophet ﷺ employed Buraydah as a scribe.[^s11.377]
 
-When the Prophet ﷺ sent [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ to Khālid to take the fifth (*khums*) of the spoils, Buraydah hated ʿAlī. Seeing that ʿAlī had bathed, he pointed this out to Khālid, and on reaching the Prophet ﷺ he mentioned it to him. The Prophet ﷺ asked, "Buraydah, do you hate ʿAlī?" When he said that he did, the Prophet ﷺ told him, "Do not hate him, for his share in the fifth is more than that."[^bukh4350] On [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman|ʿAlī's expedition to al-Yaman]], ʿAlī put Buraydah in charge of the spoils.[^s6.238]
+When the Prophet ﷺ sent [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ to Khālid to take the fifth (*khums*) of the spoils, Buraydah hated ʿAlī. Seeing that ʿAlī had bathed, he pointed this out to Khālid, and on reaching the Prophet ﷺ he mentioned it to him. The Prophet ﷺ asked, "Buraydah, do you hate ʿAlī?" When he said that he did, the Prophet ﷺ told him, "Do not hate him, for his share in the fifth is more than that."[^bukh4350] In another report the Prophet ﷺ said, "Do not speak against ʿAlī, for he is of me and I am of him, and he is your *walī* after me," and Buraydah said that no one among the people was then dearer to him than ʿAlī.[^s6.236] Abū Dharr al-Harawī holds that Buraydah hated ʿAlī only because he saw him take from the spoils and thought that he had misappropriated them, and loved him on learning that he had taken less than his due. This has been judged a good interpretation, but one made unlikely by the opening of the report as Aḥmad relates it, so that the hatred may have had another cause, which then passed.[^s6.236]
 
-When [[Sariyyat Usāmah b. Zayd|Usāmah b. Zayd's force]] was preparing to set out, [[Usāmah b. Zayd|Usāmah]] ﵁ handed Buraydah the banner that the Prophet ﷺ had tied for him.[^s6.248] On the day the Prophet ﷺ died, Buraydah came into Madīnah with the banner still tied and planted it at his door.[^s6.249] When allegiance had been given to Abū Bakr, he ordered Buraydah to take the banner to Usāmah's house and not to untie it until Usāmah had campaigned against the enemy, and Buraydah went out with it.[^s6.249] When the force returned, Buraydah carried the banner before Usāmah as far as the door of the mosque.[^s6.250]
+On [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman|ʿAlī's expedition to al-Yaman]], ʿAlī put Buraydah in charge of the spoils.[^s6.238]
+
+When [[Sariyyat Usāmah b. Zayd|Usāmah b. Zayd's force]] was preparing to set out, [[Usāmah b. Zayd|Usāmah]] ﵁ handed Buraydah the banner that the Prophet ﷺ had tied for him.[^s6.248] On the day the Prophet ﷺ died, Buraydah came into Madīnah with the banner still tied and planted it at the Prophet's ﷺ door.[^s6.249] When allegiance had been given to Abū Bakr, he ordered Buraydah to take the banner to Usāmah's house and not to untie it until Usāmah had campaigned against the enemy, and Buraydah went out with it.[^s6.249] When the force returned, Buraydah carried the banner before Usāmah as far as the door of the mosque.[^s6.250]
 
 ## Later life and death
 
@@ -101,8 +103,10 @@ The reports about Buraydah are many and his merits well known.[^i1.418] He lived
 [^s4.346]: *Subul al-Hudā*, 4:346.
 [^s5.38]: *Subul al-Hudā*, 5:38.
 [^s5.121]: *Subul al-Hudā*, 5:121, from Ibn Isḥāq and al-Wāqidī.
+[^s5.124]: *Subul al-Hudā*, 5:124.
 [^s5.219]: *Subul al-Hudā*, 5:219, from al-Wāqidī.
 [^s6.116]: *Subul al-Hudā*, 6:116, from al-Wāqidī.
+[^s6.236]: *Subul al-Hudā*, 6:236.
 [^s6.238]: *Subul al-Hudā*, 6:238, from al-Wāqidī and Ibn Saʿd.
 [^s6.248]: *Subul al-Hudā*, 6:248.
 [^s6.249]: *Subul al-Hudā*, 6:249.

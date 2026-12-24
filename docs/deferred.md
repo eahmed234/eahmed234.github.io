@@ -2269,3 +2269,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I1.418.05 — it is unmarked whether «وسكن البصرة لما فتحت» falls under the preceding «قيل»; reading taken: stated plainly, as the author's
 - 2026-12-24 · ledger · I1.418.08–09 — it is unmarked where Abū ʿAlī al-Ṭūsī's words end; reading taken: only the name and byname (I1.418.07) are given as al-Ṭūsī's
 - 2026-12-24 · ledger · B11.611.04 — the death is listed under the year 62 (al-Bidāyah), against 63 (I1.418.10, from Ibn Saʿd) and «62 or 63» (S4.9.03, taḥqīq); reading taken: both years reported, no year tag chosen between them
+- 2026-12-24 · verify · S11.253.12 — «فجاء بريدة وإنسان آخر» (the Prophet ﷺ leaning on them in his last illness) gives no nasab; reading taken: not used in the note

@@ -423,7 +423,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Thumāmah b. Uthāl]] ﵁ — *Chieftain of Yamāmah who declared the wheat embargo against polytheist Makkah and resisted Musaylimah*
 - [[ʿAdī b. Ḥātim al-Ṭāʾī]] ﵁ — *Chieftain of Ṭayyiʾ, son of the generous Ḥātim, and steadfast pillar against Riddah*
 - [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ — *Wise young delegate of Thaqīf, appointed governor of al-Ṭāʾif, who anchored his tribe upon Islam*
-- [[Buraydah b. al-Ḥuṣayb]] ﵁ — *Chieftain of Aslam who embraced Islam during the Hijrah at Ghukm and hoisted his turban as a standard*
+- [[Buraydah b. al-Ḥuṣayb]] ﵁ — *The Aslamī who met the Prophet ﷺ on the road of the Hijrah and raised his turban as a banner*
 - [[Abū Barzah al-Aslamī]] ﵁ — *Badri veteran, slayer of the blasphemer Ibn Khaṭal at the Conquest, and ascetic companion*
 - [[Abū ʿĀmir al-Ashʿarī]] ﵁ — *Paternal uncle of Abū Mūsā, commander of the expedition to Awṭās, and martyr for whom the Prophet prayed*
 - [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — *Companion of al-ʿAqabah and Badr who estimated the date harvest of Madīnah*
