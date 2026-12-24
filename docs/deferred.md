@@ -2801,6 +2801,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S1.247.04 — «قال الشيخ … في مسالك الحنفا»: the Shaykh is not named on these pages; reading taken: "the author of Masālik al-Ḥunafā"
 - 2026-12-24 · rewrite · S 1:250ff — only the first approach of the *tanbīh* on the parents was read (to 1:250); reading taken: the note reports that approach alone
 - 2026-12-24 · verify · S 1:254ff — the verify pass read on to 1:253 (the testing of the people of the interval); reading taken: the note reports the first approach with that testing, and not the further approaches
+
+## Banū Asad
+- 2026-12-24 · rewrite · S4.364.41 — the leader of Banū Asad at al-Khandaq is printed «طلحة بن خويلد», elsewhere «طليحة» (6:34, 6:266); reading taken: Ṭulayḥah
 - 2026-12-24 · verify · S1.249.02 — the *tatimmah* on Abū Ṭālib's punishment may be the Shaykh's words or al-Ṣāliḥī's; reading taken: "It is also argued", no speaker named
 - 2026-12-24 · verify · S1.253.02 — whether «ولا شك أن الظن بهما» is al-Ṣāliḥī's own or continues a quotation is not clear; reading taken: "It is also said", no speaker named
 ## ʿAbd al-Muṭṭalib

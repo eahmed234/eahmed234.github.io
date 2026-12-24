@@ -11,80 +11,112 @@ tags:
   - najd
   - bedouin
   - 4-ah
-  - 5-ah
+  - 6-ah
   - 9-ah
   - unverified
-territory: "Najd (around the waters of Qaṭan and al-Ghamr)"
-lineage: "Asad b. Khuzaymah b. Mudrikah b. Ilyās b. Muḍar (brother branch to Kinānah)"
-role_in_sirah: "Bedouin tribe of Najd that mobilized against Madīnah at Qaṭan (4 AH), joined the confederates at the Trench (5 AH), were raided at al-Ghamr (6 AH), and entered Islam via their delegation in 9 AH"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 364; vol. 6, pp. 34–35, 77–78, 142, 266–269)"
+territory: "Najd; their waters included Dhū Qaṭan and Ghamr Marzūq"
+lineage: "Asad b. Khuzaymah"
+allies:
+  - "[[Ghaṭafān]]"
+chieftains:
+  - Ṭulayḥah b. Khuwaylid
+notable_members:
+  - "[[ʿUkkāshah b. Miḥṣan]]"
+  - "[[Abū Sinān b. Miḥṣan]]"
+  - "[[Sinān b. Abī Sinān al-Asadī]]"
+  - "[[ʿAbdullāh b. Jaḥsh]]"
+  - "[[Zaynab bint Jaḥsh]]"
+  - "[[Muḥraz b. Naḍlah]]"
+primary_event:
+  - Expedition of Abū Salamah to Qaṭan
+  - "[[Ghazwat al-Khandaq]]"
+  - Expedition of ʿUkkāshah b. Miḥṣan to Ghamr Marzūq
+  - Delegation of Banū Asad
+primary_source: "[[Subul al-Hudā war-Rashād]] (4:364; 6:34–35, 77–78, 266–269)"
 ---
 
 # Banū Asad (بنو أسد)
-*The Bedouin Confederation of Najd and Descendants of Asad b. Khuzaymah*
+*The tribe of Asad b. Khuzaymah in Najd*
 
-## 1. Lineage & Territory
+**Banū Asad b. Khuzaymah** were an Arab tribe with waters in Najd.[^s6.34][^s6.35] Led by Ṭulayḥah b. Khuwaylid, they marched with the confederates against [[al-Madīnah al-Munawwarah|Madīnah]] in [[Ghazwat al-Khandaq|the campaign of al-Khandaq]].[^s4.364] Ten of their men came to the Prophet ﷺ as a delegation in the year 9 AH,[^s6.266] and after his death the tribe rallied to Ṭulayḥah, who claimed prophethood.[^b9.437] They are to be distinguished from Banū Asad b. ʿAbd al-ʿUzzā b. Quṣayy, a clan of [[Quraysh]].[^s2.170]
 
-**Banū Asad** (specifically *Banū Asad b. Khuzaymah*) are a prominent Muḍarī Arab tribe descending from **Asad b. Khuzaymah** b. Mudrikah b. Ilyās b. Muḍar (*Subul al-Hudā*, 6:266). Through Khuzaymah, their lineage converges directly with that of Kinānah (and thus [[Quraysh]]), making them one of the closest northern Bedouin kin to the Prophet ﷺ.
+## Lands and allies
 
-Their historical pastures and ancestral territory lay in northern and central Najd, clustered around strategic watering stations such as **Qaṭan** (a mountain and water source between Najd and Madīnah; *Subul al-Hudā*, 6:34–35) and **al-Ghamr** (also known as *Ghamr Marzūq*, a water belonging to Banū Asad; *Subul al-Hudā*, 6:77).
+Their waters included Dhū Qaṭan[^s6.34] and Ghamr Marzūq,[^s6.77] and the mountain Dhū ʿAlaq lay in their lands.[^s2.331] Qaṭan is a mountain or a water in Najd.[^s6.35]
 
----
+The Prophet ﷺ said that the tribes of Juhaynah, Muzaynah, Aslam and Ghifār were better than [[Banū Tamīm]], Banū Asad, Banū ʿAbdullāh b. Ghaṭafān and Banū ʿĀmir b. Ṣaʿṣaʿah.[^bukh3515] In another report Asad and [[Ghaṭafān]] are called "the two allies".[^musl2521]
 
-## 2. Military Confrontations with Madīnah
+## Expedition of Abū Salamah to Qaṭan
 
-### Expedition of Abū Salamah to Qaṭan (4 AH)
-In the opening of the month of Muḥarram, at the head of thirty-five months from the Hijrah, intelligence reached Madīnah that **Ṭulayḥah b. Khuwaylid** and his brother Salamah b. Khuwaylid had mobilized among their people and adherents to raid Madīnah (*Subul al-Hudā*, 6:34). A man named Qays b. al-Ḥārith b. ʿUmayr had warned them against this course, stating:
-> «يَا قَوْمِ، وَاللَّهِ مَا هَذَا بِرَأْيٍ، مَا لَنَا قِبَلَهُمْ وَتْرٌ، وَمَا هُمْ نُهْبَةً لِمُنْتَهِبٍ...»
-> *"O my people, by Allāh this is not wise counsel! We hold no blood-feud against them, nor are they easy spoil for a raider..."* (*Subul al-Hudā*, 6:34).
-The Prophet ﷺ immediately dispatched **[[Abū Salamah]]** ﵁ at the head of one hundred and fifty men from the Muhājirūn and Anṣār. The expedition marched swiftly, took alternative routes, and surprised the gathering at Qaṭan, capturing their livestock and dispersing their force (*Subul al-Hudā*, 6:34–35).
+At the beginning of Muḥarram, thirty-five months after the [[al-Hijrah ilā al-Madīnah|Hijrah]], a man of Ṭayyiʾ brought news to Madīnah that Ṭulayḥah and his brother Salamah, sons of Khuwaylid, were calling their people and followers to war on the Prophet ﷺ. Qays b. al-Ḥārith b. ʿUmayr tried to dissuade them: they had no blood-claim against the Muslims, their land was far from Yathrib, and they had no host like that of Quraysh. They did not listen to him.[^s6.34]
 
-### The Confederate Coalition at the Trench (5 AH)
-During **[[Ghazwat al-Khandaq]]**, Banū Asad b. Khuzaymah answered the summons of the Makkan polytheists and Jewish leaders of Banū al-Naḍīr. They marched out to besiege Madīnah as an independent contingent of the confederacy (*al-Aḥzāb*), commanded by **Ṭulayḥah b. Khuwaylid al-Asadī** (*Subul al-Hudā*, 4:364).
+The Prophet ﷺ gave Abū Salamah ﵁ a banner and a hundred and fifty men, and ordered him to raid the land of Banū Asad before their forces gathered against him. Travelling night and day off the usual road, he outran the news and reached Dhū Qaṭan, where their host was assembled. The Muslims seized grazing herds and three slave herdsmen; those who escaped warned the others and made Abū Salamah's force out to be large, and the host scattered. Abū Salamah sent parties after the camels and sheep, and they returned safely with their booty, having met no one.[^s6.34]
 
-### Expedition of ʿUkkāshah b. Miḥṣan to al-Ghamr (6 AH)
-In Rabīʿ al-Awwal of the year six, the Prophet ﷺ dispatched **[[ʿUkkāshah b. Miḥṣan]]** ﵁ (himself of Banū Asad, but an early Muhājir) in command of forty men to **al-Ghamr**, the water of Banū Asad (*Subul al-Hudā*, 6:77). Among his company were [[Thābit b. Aqram]] ﵁, Shujāʿ b. Wahb ﵁, and Yazīd b. Ruqaysh ﵁. When the tribe learned of the advancing Muslim force, they fled into the high country, leaving behind their camp. Shujāʿ b. Wahb scouted the tracks, and the expedition seized two hundred camels which they drove back to Madīnah without bloodshed (*Subul al-Hudā*, 6:77).
+## At al-Khandaq
 
----
+Banū Asad b. Khuzaymah marched out with the confederates under Ṭulayḥah b. Khuwaylid al-Asadī, who accepted Islam afterwards. The men of Quraysh, [[Banū Sulaym|Sulaym]], Asad and Ghaṭafān who came to the trench are said to have numbered ten thousand.[^s4.364]
 
-## 3. The Delegation of Banū Asad (*Wafd Banī Asad*, 9 AH)
+## Expedition to Ghamr Marzūq
 
-At the beginning of the year nine, a delegation of ten men from Banū Asad b. Khuzaymah arrived in Madīnah to announce their submission to Islam (*Subul al-Hudā*, 6:266). The delegation included:
-- Ḥaḍramī b. ʿĀmir
-- Ḍirār b. al-Azwar
-- Wābiṣah b. Maʿbad
-- Qatādah b. al-Qāʾif
-- Salamah b. Ḥubaysh
-- Ṭulayḥah b. Khuwaylid
-- Naqqādah b. ʿAbdillāh b. Khalaf
+In Rabīʿ al-Awwal of the year 6 the Prophet ﷺ sent [[ʿUkkāshah b. Miḥṣan]] ﵁, himself of Asad, with forty men to Ghamr Marzūq. The people learned of their approach and fled to the upper parts of their land, and the Muslims found the settlement deserted. A captured lookout, promised his life, led them to grazing camels. The Bedouin there fled, ʿUkkāshah forbade pursuit, and the expedition brought two hundred camels to Madīnah without fighting.[^s6.77]
 
-The delegation approached the Prophet ﷺ while he was seated in the Mosque with his Companions. After bearing witness to the *Tawḥīd* and Prophethood, their spokesman Ḥaḍramī b. ʿĀmir remarked:
-> «أَتَيْنَاكَ نَتَدَرَّعُ اللَّيْلَ الْبَهِيمَ فِي سَنَةٍ شَهْبَاءَ، وَلَمْ تَبْعَثْ إِلَيْنَا بَعْثًا!»
-> *"We came to you donning the pitch-black night as our armour during a drought-stricken year, without you having dispatched an expedition against us!"* (*Subul al-Hudā*, 6:266).
+## The delegation
 
-They sought to remind the Prophet ﷺ of their unsolicited surrender, prompting the divine rebuke revealed in Sūrat al-Ḥujurāt:
-> ﴿يَمُنُّونَ عَلَيْكَ أَنْ أَسْلَمُوا ۖ قُل لَّا تَمُنُّوا عَلَيَّ إِسْلَامَكُم ۖ بَلِ اللَّهُ يَمُنُّ عَلَيْكُمْ أَنْ هَدَاكُمْ لِلْإِيمَانِ إِن كُنتُمْ صَادِقِينَ﴾
-> *"They regard it as a favour upon you that they have submitted. Say: 'Do not consider your Islam a favour to me. Nay, Allāh has conferred a favour upon you that He has guided you to faith, if you should be truthful!'"* (Qurʾān 49:17; *Subul al-Hudā*, 6:266).
+At the beginning of the year 9 ten men of Banū Asad b. Khuzaymah came to the Prophet ﷺ. Among them were Ḥaḍramī b. ʿĀmir, Ḍirār b. al-Azwar, Wābiṣah b. Maʿbad, Qatādah b. al-Qāʾif, Salamah b. Ḥubaysh, Ṭulayḥah b. Khuwaylid and Naqādah b. ʿAbdillāh b. Khalaf. They greeted him in the mosque, where he sat with his Companions, and their spokesman declared that they had borne witness that there is no god but Allāh and that Muḥammad is His servant and messenger. Ḥaḍramī said: "We came to you wearing the pitch-dark night as armour, in a year of drought, and you had not sent any expedition to us." Then there was revealed about them: "They count it a favour to you that they have accepted Islam" (al-Ḥujurāt 17).[^s6.266] In another report they said that they had accepted Islam without fighting him as other Arabs had, and the verse was then revealed.[^s6.266]
 
-During their stay, they questioned the Prophet ﷺ regarding customary divination (*al-khiyāfah*), geomancy/sand-casting (*al-khaṭṭ*), and augury (*al-ʿiyāfah*), which the Prophet ﷺ clarified and regulated (*Subul al-Hudā*, 6:266–267). Naqqādah b. ʿAbdillāh gifted a milking camel to the Prophet ﷺ, who drank of its milk, shared it with Naqqādah, and supplicated: *«Allāhumma bārik fīhā min nāqatin wa-fīman manaḥahā wa-fīman jāʾa bihā»* (*Subul al-Hudā*, 6:267).
+With them were people of Banū al-Zinyah, that is, Banū Mālik b. Thaʿlabah b. Dūdān b. Asad. The Prophet ﷺ told them that they were Banū al-Rishdah.[^s6.266] The delegates asked him about taking omens from birds, soothsaying and casting pebbles, and he forbade all of these. They also asked about one practice that remained, and line-drawing (*al-khaṭṭ*) was named: one of the prophets had known it, and whoever matched his knowledge knew.[^s6.266]
 
----
+The Prophet ﷺ also asked Naqādah for a she-camel good for milking and riding. Naqādah obtained one from a cousin of his, Sinān b. Ẓufayr. The Prophet ﷺ drank of her milk and gave his Companions to drink, and he prayed for blessing on the camel, on whoever had given her and, at Naqādah's request, on whoever had brought her.[^s6.266][^s6.267]
 
-## 4. Notable Companions from Banū Asad
+## Ṭulayḥah and the apostasy
 
-Despite their tribe's delayed collective Islam, several elite early Companions (*al-Sābiqūn al-Awwalūn*) hailed from Banū Asad b. Khuzaymah, having entered the faith in Makkah as allies (*ḥulafāʾ*) of Banū Umayyah and Banū ʿAbd Shams:
-- **[[ʿAbdullāh b. Jaḥsh]]** ﵁ — Leader of the expedition to Nakhlah (*Amīr al-Muʾminīn* in the field) and martyr of Uḥud.
-- **[[Zaynab bint Jaḥsh]]** ﵂ — Mother of the Believers (*Umm al-Muʾminīn*).
-- **[[ʿUkkāshah b. Miḥṣan]]** ﵁ — Badri hero whose sword broke at Badr and was replaced by a miraculous wooden branch; promised entry into Paradise without reckoning.
-- **[[Abū Sinān b. Miḥṣan]]** ﵁ — Elder brother of ʿUkkāshah, Badri veteran who died during the siege of Banū Qurayẓah.
-- **Sinān b. Abī Sinān** ﵁ — Said by al-Wāqidī to have been the first to pledge at [[Bayʿat al-Riḍwān]]; other reports name Abū Sinān.
-- **Shujāʿ b. Wahb al-Asadī** ﵁ — Early Muhājir, commander of the expedition to the Hawāzin at al-Sīy, and the Prophet's envoy to al-Ḥārith b. Abī Shamir al-Ghassānī (*Subul al-Hudā*, 6:142).
+[[Sinān b. Abī Sinān al-Asadī|Sinān b. Abī Sinān]] ﵁, who is reported to have been over Banū Mālik, is said to have been the first to write to the Prophet ﷺ with the news of Ṭulayḥah.[^i3.156][^i3.157] According to Sayf b. ʿUmar, the Prophet ﷺ, even in his final illness, fought al-Aswad, Musaylimah, Ṭulayḥah and their followers by means of envoys. Ḍirār b. al-Azwar was sent by him to al-Aswad and Ṭulayḥah.[^s11.360]
 
----
+When the Prophet ﷺ died, Banū Asad, Ṭayyiʾ and many others rallied round Ṭulayḥah, who claimed prophethood.[^b9.437] Ṭulayḥah and his brother Salamah killed ʿUkkāshah and [[Thābit b. Aqram]] ﵄, whom [[Khālid b. al-Walīd]] ﵁ had sent ahead as scouts,[^b9.501] in the year 11 or, it is said, 12.[^b9.491] Khālid met Ṭulayḥah's side at Buzākhah and defeated them, and Ṭulayḥah fled to al-Shām.[^i3.440] He later returned to Islam[^i4.440] and was present with the Muslims at al-Qādisiyyah and Nihāwand.[^i3.440]
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, p. 364 (*Ghazwat al-Khandaq*).
-2. *Subul al-Hudā*, vol. 6, pp. 34–35 (*Sariyyat Abī Salamah ilā Qaṭan*).
-3. *Subul al-Hudā*, vol. 6, pp. 77–78 (*Sariyyat ʿUkkāshah ilā al-Ghamr*).
-4. *Subul al-Hudā*, vol. 6, p. 142 (*Sariyyat Shujāʿ b. Wahb al-Asadī*).
-5. *Subul al-Hudā*, vol. 6, pp. 266–269 (*Wafd Banī Asad b. Khuzaymah*).
+## Companions of Banū Asad
+
+- [[ʿUkkāshah b. Miḥṣan]] ﵁, an ally of Banū ʿAbd Shams, was among the first Muslims and was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i4.440] The Prophet ﷺ told him that he was one of the seventy thousand who will enter the Garden without reckoning.[^bukh5752]
+- His brother [[Abū Sinān b. Miḥṣan|Abū Sinān]] ﵁ was also present at Badr.[^i7.163] Sinān b. Abī Sinān, Abū Sinān's son, was there too.[^i3.156]
+- [[ʿAbdullāh b. Jaḥsh]] ﵁, an early emigrant, led the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]] and was killed at [[Ghazwat Uḥud|Uḥud]].[^i4.31][^i4.32]
+- His sister [[Zaynab bint Jaḥsh]] ﵂ was a wife of the Prophet ﷺ and a Mother of the Believers.[^i8.153]
+- Shujāʿ b. Wahb, the scout of the expedition to Ghamr Marzūq,[^s6.77] was of Banū Asad b. Khuzaymah.[^s6.77t]
+- [[Muḥraz b. Naḍlah]] ﵁ was killed in the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^s5.104]
+
+## Differences in the reports
+
+Salamah b. Khuwaylid, according to [[al-Ṣāliḥī]], did not accept Islam.[^s6.35] In the report of Muḥammad b. Kaʿb, however, he apostatised together with Ṭulayḥah after the delegation.[^i3.440]
+
+## References
+
+- al-Bukhārī, *Ṣaḥīḥ al-Bukhārī*.
+- Muslim, *Ṣaḥīḥ Muslim*.
+- al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād|Subul al-Hudā]]*.
+- Ibn Ḥajar, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]]*.
+- Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*.
+
+[^bukh3515]: *Ṣaḥīḥ al-Bukhārī*, no. 3515.
+[^bukh5752]: *Ṣaḥīḥ al-Bukhārī*, no. 5752.
+[^musl2521]: *Ṣaḥīḥ Muslim*, no. 2521.
+[^s2.170]: *Subul al-Hudā*, 2:170.
+[^s2.331]: *Subul al-Hudā*, 2:331.
+[^s4.364]: *Subul al-Hudā*, 4:364.
+[^s5.104]: *Subul al-Hudā*, 5:104.
+[^s6.34]: *Subul al-Hudā*, 6:34.
+[^s6.35]: *Subul al-Hudā*, 6:35.
+[^s6.77]: *Subul al-Hudā*, 6:77.
+[^s6.77t]: *Subul al-Hudā*, 6:77 n. 3 (taḥqīq).
+[^s6.266]: *Subul al-Hudā*, 6:266, from Ibn Saʿd and others.
+[^s6.267]: *Subul al-Hudā*, 6:267.
+[^s11.360]: *Subul al-Hudā*, 11:360.
+[^i3.156]: *al-Iṣābah*, no. 3513 (3:156).
+[^i3.157]: *al-Iṣābah*, no. 3513 (3:157).
+[^i3.440]: *al-Iṣābah*, no. 4309 (3:440); the account of the apostasy from Muḥammad b. Kaʿb.
+[^i4.31]: *al-Iṣābah*, no. 4601 (4:31).
+[^i4.32]: *al-Iṣābah*, no. 4601 (4:32).
+[^i4.440]: *al-Iṣābah*, no. 5648 (4:440).
+[^i7.163]: *al-Iṣābah*, no. 10062 (7:163).
+[^i8.153]: *al-Iṣābah*, no. 11227 (8:153).
+[^b9.437]: *al-Bidāyah wa-l-Nihāyah*, 9:437.
+[^b9.491]: *al-Bidāyah wa-l-Nihāyah*, 9:491.
+[^b9.501]: *al-Bidāyah wa-l-Nihāyah*, 9:501.
