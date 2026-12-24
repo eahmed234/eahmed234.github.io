@@ -1,10 +1,8 @@
 ---
 title: Abyssinia
-arabic: بلاد الحبشة
+arabic: الحبشة
 aliases:
   - al-Ḥabashah
-  - Kingdom of Aksum
-  - Ethiopia
 type: place
 tags:
   - place
@@ -12,26 +10,98 @@ tags:
   - sanctuary
   - makkan_era
   - unverified
-location_coords: "Horn of Africa across the Red Sea; Kingdom of Aksum"
-primary_event: "[[al-Hijrah ilā al-Ḥabashah]] (5th & 7th Year of Nubūwah)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 382–402)"
+location: "Across the sea from Arabia, facing al-Yaman"
+primary_event: "[[al-Hijrah ilā al-Ḥabashah]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 363–395)"
 ---
 
-# Abyssinia (بلاد الحبشة)
-*The Realm of Righteous Sanctuary Across the Red Sea*
+# Abyssinia (الحبشة)
+*The land of the first hijrah in Islam*
 
-## 1. Topography & Prophetic Description
-Abyssinia (*Bilād al-Ḥabashah*, corresponding to the ancient Christian Empire of Aksum in the Horn of Africa) was the chosen land of refuge across the Red Sea for the persecuted early Muslim community in Makkah (*Subul al-Hudā*, 2:382).
+Abyssinia (al-Ḥabashah) was the land to which Muslims emigrated in the first hijrah in Islam.[^s2.363] Its king, [[al-Najāshī (Aṣḥamah)|al-Najāshī]], protected them,[^i1.347] and the Prophet ﷺ led the funeral prayer for him when he died.[^bukh1245]
 
-When persecution intensified in the fifth year of Nubūwah, the Prophet ﷺ directed his companions to migrate there, praising its sovereign ruler **[[al-Najāshī (Aṣḥamah)]]** ﵁:
-> «لَوْ خَرَجْتُمْ إِلَى أَرْضِ الْحَبَشَةِ، فَإِنَّ بِهَا مَلِكًا لَا يُظْلَمُ عِنْدَهُ أَحَدٌ، وَهِيَ أَرْضُ صِدْقٍ، حَتَّى يَجْعَلَ اللَّهُ لَكُمْ فَرَجًا مِمَّا أَنْتُمْ فِيهِ!»
-> *"If you were to depart to the land of Abyssinia, for truly in it is a king in whose presence no one is wronged, and it is a land of truthfulness, until Allāh grants you relief from what you are suffering!"* (*Subul al-Hudā*, 2:382).
+## Location
 
-## 2. Key Sīrah Milestones
-- **The First & Second Migrations**: The first cohort of twelve men and four women (including **[[ʿUthmān b. ʿAffān]]** and **[[Ruqayyah bint Rasūlillāh]]**) sailed from the port of Shuʿaybah in Rajab of the 5th year of Nubūwah (*Subul al-Hudā*, 2:382). The second larger cohort, comprising eighty-three men and nineteen women led by **[[Jaʿfar b. Abī Ṭālib]]** ﵁, followed shortly thereafter (*Subul al-Hudā*, 2:385).
-- **The Royal Audience at Aksum**: At the imperial court, Jaʿfar recited Sūrat Maryam before the Negus and his bishops. Al-Najāshī wept, rejected Makkan bribes, and granted the believers sovereign protection (*Subul al-Hudā*, 2:388–390).
-- **Return to Khaybar (7 AH)**: The remaining emigrants dwelled securely in Abyssinia until 7 AH, when the Negus outfitted two ships carrying Jaʿfar and the companions to rejoin the Prophet ﷺ at **[[Ghazwat Khaybar]]** (*Subul al-Hudā*, 5:135).
+The first emigrants sailed to al-Ḥabashah from al-Shuʿaybiyyah, a place on the sea coast on the road to al-Yaman.[^s2.364][^s2.369] The homeland of [[Abū Mūsā al-Ashʿarī|Abū Mūsā]]'s people in al-Yaman faces al-Ḥabashah from the east.[^s2.402] The Nile is mentioned in the land: an army that rose against the Najāshī met him across its breadth.[^s2.392]
 
-## 3. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 382–402 (*Hijrat al-Ḥabashah al-Ūlā wa-al-Thāniyah wa-Qiṣṣat al-Najāshī*).
-2. *Subul al-Hudā*, vol. 5, p. 135 (*Qudūm Jaʿfar min al-Ḥabashah*).
+## Before the mission
+
+[[Hāshim b. ʿAbd Manāf|Hāshim]] was the first to institute the two journeys of Quraysh, the winter journey to al-Ḥabashah and the summer journey to al-Shām.[^s1.268] His brother ʿAbd Shams went to the Najāshī in al-Ḥabashah and obtained for them the like of the safe passage that Hāshim had secured towards al-Shām.[^s1.269]
+
+## The first hijrah
+
+When the Prophet ﷺ saw the trial his Companions were in and could not protect them, he said to them: "If you were to go out to the land of al-Ḥabashah, for in it is a king with whom no one is wronged, and it is a land of truthfulness, until Allāh makes for you relief from what you are in."[^s2.363] They went in Rajab of the fifth year from [[Mabʿath al-Nabī|the mission]]. The first to emigrate was [[ʿUthmān b. ʿAffān]] ﵁ with his wife [[Ruqayyah bint Rasūlillāh]] ﵂.[^s2.363] Two merchant ships carried the emigrants for half a dinar, and the men of [[Quraysh]] who pursued them overtook none. In al-Ḥabashah they were secure in their religion and worshipped Allāh unharmed.[^s2.364]
+
+Later news reached them that the people of [[Makkah al-Mukarramah|Makkah]] had become Muslim, and they set out to return. Near Makkah riders of Kinānah told them that Quraysh were again at odds with the Prophet ﷺ, and none of them entered it except under protection or in concealment, apart from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], who stayed a little and went back to al-Ḥabashah.[^s2.365][^s2.366] They arrived in Shawwāl of the same year.[^s2.366]
+
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ also set out towards al-Ḥabashah when the Muslims were afflicted. At Bark al-Ghimād the chief of al-Qārah met him, took him under his protection and brought him back.[^s2.410]
+
+## The second hijrah
+
+The returnees met severe harm from their people, and the Prophet ﷺ permitted them to go to al-Ḥabashah a second time.[^s2.389] Eighty-three men went; [[Ibn Saʿd]] counts with them eleven women of Quraysh and seven other women, and some give higher figures.[^s2.389]
+
+Quraysh sent [[ʿAmr b. al-ʿĀṣ]] and ʿUmārah b. al-Walīd with gifts for the Najāshī and his patricians to have the Muslims handed over. The king refused to surrender people who had sought his neighbourhood until he had heard them.[^s2.389][^s2.390] [[Jaʿfar b. Abī Ṭālib]] ﵁ spoke for the Muslims and recited to him the opening of [[Sūrat Maryam]], at which the king and his bishops wept.[^s2.390][^s2.391] The next day, asked what they said about ʿĪsā, Jaʿfar answered that he was the servant of Allāh, His messenger, His spirit and His word, which He cast to Maryam. The Najāshī agreed, bore witness that the one from whom they had come was the Messenger of Allāh, told the Muslims that they were safe in his land,[^s2.391] and had the envoys' gifts returned to them.[^s2.392]
+
+Some of the Abyssinians then rose against the Najāshī, saying that he had left their religion, and he satisfied them.[^s2.392] Later a man of the Abyssinians disputed his kingdom. [[al-Zubayr b. al-ʿAwwām]] ﵁ swam the Nile on an inflated waterskin to watch the battle and brought the Muslims the news that the Najāshī had won.[^s2.392]
+
+After [[Ghazwat Badr al-Kubrā|Badr]] Quraysh sent ʿAmr again, with ʿAbdullāh b. Abī Rabīʿah, and the Najāshī sent them back disappointed.[^s4.73] [[Ibn Isḥāq]] names ʿAbdullāh as ʿAmr's companion on the first embassy too; it is said that the sound view is that the companion then was ʿUmārah.[^s2.395]
+
+## Life in Abyssinia
+
+[[ʿAbdullāh b. Jaʿfar]], son of Jaʿfar and [[Asmāʾ bint ʿUmays]], was born there, the first child born to the Muslims in the land.[^s11.106] [[Umm Ḥabībah]] ﵂ had gone there in the second hijrah with her husband ʿUbaydullāh b. Jaḥsh, who became a Christian and died there.[^s11.193] According to one report the Prophet ﷺ married her while she was in al-Ḥabashah, the Najāshī giving her to him in marriage with a dower of four thousand dirhams.[^s11.194] Ibn Ḥazm claimed a consensus on this; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the claim is refuted by what is reported from Qatādah, that [[ʿUthmān b. ʿAffān|ʿUthmān]] gave the wedding feast, and allows that ʿUthmān may have renewed the contract after she came to [[al-Madīnah al-Munawwarah|Madīnah]].[^i8.141]
+
+The Prophet ﷺ sent ʿAmr b. Umayyah al-Ḍamrī to the Najāshī with two letters, one calling him to Islam and the other asking him to marry Umm Ḥabībah to him. The Najāshī accepted Islam, and when told to send the Companions who were with him, he fitted them out in two ships.[^s11.365]
+
+## The return
+
+When the emigrants heard of the Prophet's ﷺ hijrah to Madīnah, thirty-three men and eight women of them returned.[^s2.394] Others, Jaʿfar among them, remained. Abū Mūsā and men of his people, sailing from al-Yaman, were carried by their ship to al-Ḥabashah, where they stayed with Jaʿfar until they all came to the Prophet ﷺ after he had conquered [[Ghazwat Khaybar|Khaybar]].[^bukh3876][^musl2502]
+
+When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ later told Asmāʾ bint ʿUmays that he and those with him had preceded her in the [[al-Hijrah ilā al-Madīnah|hijrah]] and so had a better right to the Messenger of Allāh ﷺ, the Prophet ﷺ said: "He has no better right to me than you. He and his companions have one hijrah, and you, people of the ship, have two."[^bukh4231][^musl2503]
+
+## The death of the Najāshī
+
+The Prophet ﷺ announced the Najāshī's death on the day he died, went out to the place of prayer, drew up the people in rows and said four *takbīrs*.[^bukh1245] He said: "A righteous man has died today, so rise and pray over your brother Aṣḥamah."[^bukh3877] Al-Ṭabarī and others date the death to Rajab of 9 AH; another view places it before the [[Fatḥ Makkah|Conquest]].[^i1.348]
+
+## Other reports
+
+Umm Ḥabībah and [[Umm Salamah]] ﵂ told the Prophet ﷺ of a church with images that they had seen in al-Ḥabashah. He said that when a righteous man died among those people, they built a place of worship over his grave and made those images in it, and that they were the worst of creation in the sight of Allāh on the Day of Resurrection.[^bukh427][^musl528] He also foretold that Dhū al-Suwayqatayn of al-Ḥabashah would destroy the Kaʿbah.[^bukh1591]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- *[[Subul al-Hudā war-Rashād]]*, al-Ṣāliḥī, vols. 1, 2, 4 and 11.
+- *al-Iṣābah*, Ibn Ḥajar, vols. 1 and 8.
+
+[^bukh427]: *Ṣaḥīḥ al-Bukhārī*, no. 427.
+[^bukh1245]: *Ṣaḥīḥ al-Bukhārī*, no. 1245.
+[^bukh1591]: *Ṣaḥīḥ al-Bukhārī*, no. 1591.
+[^bukh3876]: *Ṣaḥīḥ al-Bukhārī*, no. 3876.
+[^bukh3877]: *Ṣaḥīḥ al-Bukhārī*, no. 3877.
+[^bukh4231]: *Ṣaḥīḥ al-Bukhārī*, no. 4231.
+[^musl528]: *Ṣaḥīḥ Muslim*, no. 528.
+[^musl2502]: *Ṣaḥīḥ Muslim*, no. 2502.
+[^musl2503]: *Ṣaḥīḥ Muslim*, no. 2503.
+[^s1.268]: *Subul al-Hudā*, 1:268.
+[^s1.269]: *Subul al-Hudā*, 1:269, from al-Rushāṭī in part.
+[^s2.363]: *Subul al-Hudā*, 2:363; the Prophet's ﷺ words are from Ibn Isḥāq.
+[^s2.364]: *Subul al-Hudā*, 2:364.
+[^s2.365]: *Subul al-Hudā*, 2:365, from Ibn Isḥāq.
+[^s2.366]: *Subul al-Hudā*, 2:366.
+[^s2.369]: *Subul al-Hudā*, 2:369.
+[^s2.389]: *Subul al-Hudā*, 2:389.
+[^s2.390]: *Subul al-Hudā*, 2:390.
+[^s2.391]: *Subul al-Hudā*, 2:391.
+[^s2.392]: *Subul al-Hudā*, 2:392.
+[^s2.394]: *Subul al-Hudā*, 2:394.
+[^s2.395]: *Subul al-Hudā*, 2:395.
+[^s2.402]: *Subul al-Hudā*, 2:402, from Ibn Ḥajar.
+[^s2.410]: *Subul al-Hudā*, 2:410.
+[^s4.73]: *Subul al-Hudā*, 4:73.
+[^s11.106]: *Subul al-Hudā*, 11:106.
+[^s11.193]: *Subul al-Hudā*, 11:193.
+[^s11.194]: *Subul al-Hudā*, 11:194.
+[^s11.365]: *Subul al-Hudā*, 11:365, from Ibn Saʿd.
+[^i1.347]: *al-Iṣābah*, no. 473 (1:347).
+[^i1.348]: *al-Iṣābah*, no. 473 (1:348).
+[^i8.141]: *al-Iṣābah*, 8:141.

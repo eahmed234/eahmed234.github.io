@@ -2830,3 +2830,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I2.56.10 — who added "120 years" is unclear (Ibn al-Barqī or Ibn Hishām); reading taken: both named as possible, no speaker to be named in the note
 - 2026-12-24 · rewrite · S5.104.06 / I3.52.07 — the *Dīwān* ties the "al-Miqdād's horsemen" line to ʿUyaynah's raid and *Subul* to the verses on Dhū Qarad; reading taken: the two are told as one episode
 - 2026-12-24 · verify · B10.421.03 — al-Wāqidī's "none of the Anṣār held back without pledging" sits beside his own list of seven who did not, which names Anṣārīs (Zayd b. Thābit, Muḥammad b. Maslamah); reading taken: the sentence is reported as al-Wāqidī's, with "as far as is known"
+
+## Abyssinia
+- 2026-12-24 · rewrite · S2.389.09 — «عمارة بن الوليد» is unvowelled; the two ledgers of the page and the notes differ (ʿUmārah / ʿAmmārah, the latter in al-Hijrah ilā al-Ḥabashah); reading taken: ʿUmārah
+- 2026-12-24 · rewrite · S2.364.05 / S2.369.12 — the port is printed «الشعيبية» in the text and «الشعيبة» in the gharīb; reading taken: al-Shuʿaybiyyah, as in the narrative

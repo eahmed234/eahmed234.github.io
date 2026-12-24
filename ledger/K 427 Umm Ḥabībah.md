@@ -2,7 +2,7 @@
 
 - pages read: K 427, 1280, 5101; M 528 (opening, from the search result), 728, 1292, 1449, 1486, 2501, 2663.
 - taḥqīq: one entry from the editor's note on M 2501.
-- feeds: Umm Ḥabībah, Makkah al-Mukarramah
+- feeds: Umm Ḥabībah, Makkah al-Mukarramah, Abyssinia
 - skipped: isnāds; the other wordings of M 728, 1486 and 2663; the parts of M 1486 about other women.
 - unsettled: K1280.01 (word of her father's death «من الشأم»).
 
