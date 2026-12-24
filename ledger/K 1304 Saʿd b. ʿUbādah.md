@@ -2,7 +2,7 @@
 
 - pages read: K 1304, 2756, 2761, 4141, 4280, 6846; M 1498, 1779.
 - taḥqīq: none entered.
-- feeds: Saʿd b. ʿUbādah
+- feeds: Saʿd b. ʿUbādah, Saʿd b. Muʿādh
 - skipped: chains; the parts of the long reports that are about others.
 - unsettled: none.
 
