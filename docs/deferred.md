@@ -2002,3 +2002,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. Rawāḥah
 - 2026-12-23 · ledger · I4.73.05 — the Jew's name is printed «أسير بن رفرام» (a variant «ورام» is noted by the editors); reading taken: written Usayr b. Rifrām as printed
 - 2026-12-23 · ledger · I4.74.02 — the reply «قلت: نعم، فقمعني بها» is as printed and may be missing words; reading taken: rendered as printed, "I said, 'Yes', and he struck me down with it"
+- 2026-12-23 · ledger · K1155.01 — the page does not make plain whether «إن أخا لكم لا يقول الرفث» is the Prophet's ﷺ word or Abū Hurayrah's; reading taken: reported as Abū Hurayrah's telling, the speaker of the sentence left open
