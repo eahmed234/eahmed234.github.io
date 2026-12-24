@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 453, 3212, 3213, 3531, 4123–4124, 4141, 4142, 4146, 4755–4757, 6150–6153.
 - taḥqīq: none.
-- feeds: Ḥassān b. Thābit
+- feeds: Ḥassān b. Thābit, Ḥādithat al-Ifk
 - skipped: chains; no. 6151 (about Ibn Rawāḥah) and no. 4142 (not about him); nos. 4123, 4756, 6152 and 6153 repeat entered wordings; no. 4032 is already in `ledger/K 2874 Abū Sufyān b. al-Ḥārith.md`.
 - unsettled: none.
 
