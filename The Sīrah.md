@@ -487,7 +487,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Khazraj]] — *The greater Anṣār tribe; majority of the ʿAqabah pledges*
 - [[al-Aws]] — *The second Anṣār tribe; allies of Qurayẓah before Islam*
 - [[Banū al-Najjār]] — *Khazrajī clan; the Prophet's ﷺ maternal kin and hosts of the Hijrah*
-- [[Banū Salimah]] — *Khazrajī clan of the western quarter*
+- [[Banū Salimah]] — *Khazrajī clan of the Anṣār*
 - [[Banū ʿAbd al-Ashhal]] — *Paramount Awsī clan of [[Saʿd b. Muʿādh]], who all embraced Islam in a single day*
 - [[Banū Sāʿidah]] — *Khazrajī clan of [[Saʿd b. ʿUbādah]] and site of the historic Saqīfah*
 
