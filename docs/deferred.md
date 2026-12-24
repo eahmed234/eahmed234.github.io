@@ -386,6 +386,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I4.485.10 — «وكان أحبهما إلى الله عمر بن الخطاب» is not marked as the report's or the author's; reading taken: stated with no speaker named
 - 2026-12-15 · ledger · I4.486.13–14 — the subject of «خرج» and of «امتنع» is not named in the print; reading taken: as printed, no subject added
 - 2026-12-15 · verify · S6.41.11 (6:41) — «حين بلغه خبره» has no named antecedent; the nearest is ʿĀṣim b. Thābit (just discussed); reading taken: "the news of ʿĀṣim b. Thābit, of the party at al-Rajīʿ"
+- 2026-12-24 · ledger · S11.263.03–04 (11:263) — his mother's father: Hāshim (called correct) or Hishām, with an unclosed parenthesis; reading taken: both sides, verdict credited to al-Zubayr b. Bakkār as printed
+- 2026-12-24 · ledger · S11.264.07 (11:264) — «خرجنا إلى مكة» and the city of «أسواقها» are unclear; reading taken: as printed, no city named
+- 2026-12-24 · ledger · S11.268.02 (11:268) — the words to ʿUmar and the report of the angels run together with no occasion; reading taken: as printed, no occasion given
+- 2026-12-24 · ledger · S11.270.02 (11:270) — the list of agreements runs into the headings of later sections; reading taken: the list ends at al-Tawbah 84
+- 2026-12-24 · ledger · S11.272.07–S11.273.01 (11:272–273) — the text of the endowment document is garbled in places; reading taken: only its plain terms
+- 2026-12-24 · ledger · S11.274.03 (11:274) — «وروى عنه عنها»; reading taken: reported from ʿĀʾishah
+- 2026-12-24 · ledger · S11.275.11–13 (11:275) — stabbed with four nights left of Dhū al-Ḥijjah, yet "died with four left" is also reported as *qīla*; reading taken: both as printed
+- 2026-12-24 · ledger · S11.275.18–24 (11:275) — the list of conquests has garbled names («وزنيم», «باب النون», «النعمان بن ميمون»), al-Ahwāz twice and doubtful years; reading taken: as printed; a note should not take conquest dates from it
 
 ## ʿUthmān b. ʿAffān
 - 2026-12-15 · verify · I4.377.09 — the sentence on the two marriages and the nickname runs on from Ibn Isḥāq's quotation with no mark of where his words end; reading taken: stated as fact, footnote says it continues the quotation
