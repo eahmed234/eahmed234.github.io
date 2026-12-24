@@ -38,33 +38,35 @@ The tribe's ancestor is named as Kalb b. Wabarah b. Thaʿlabah b. Ḥulwān b. �
 
 The idols of the people of Nūḥ ﵇ later came to be among the Arabs, and Wadd belonged to Kalb at Dūmat al-Jandal.[^bukh4920]
 
-[[Zayd b. Ḥārithah]] ﵁ was carried off as a boy by horsemen of Banū al-Qayn and came into the Prophet's ﷺ household. Some people of Kalb who made the pilgrimage recognised him and took word to his father, who came to [[Makkah al-Mukarramah|Makkah]] with his brother to ransom him. Zayd was given the choice.[^i2.495] A man of Kalb also bought [[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁ and sold him in Makkah.[^i3.364]
+[[Zayd b. Ḥārithah]] ﵁, whose lineage goes back to Kalb b. Wabarah,[^i1.202] was carried off as a youth by horsemen of Banū al-Qayn and came into the Prophet's ﷺ household. Some people of Kalb who made the pilgrimage saw him, and he and they recognised one another. They took word to his father, who came to [[Makkah al-Mukarramah|Makkah]] with his brother to ransom him.[^i2.495] Given the choice, Zayd chose to stay with the Prophet ﷺ.[^i2.496]
+
+It is related that a man of Kalb also bought [[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁ and sold him in Makkah; it is also said that Ṣuhayb instead fled from the Romans and came to Makkah.[^i3.364]
 
 ## Dealings with the Prophet ﷺ
 
-The Prophet ﷺ used to offer himself to the tribes of the Arabs at the pilgrimage seasons.[^s2.451] Kalb were among those he approached, as were Kindah, Banū ʿĀmir b. Ṣaʿṣaʿah and [[Banū Ḥanīfah]].[^s2.452]
+The Prophet ﷺ used to offer himself to the tribes of the Arabs at the seasonal gatherings.[^s2.451] Kalb were among those he approached, as were Kindah, Banū ʿĀmir b. Ṣaʿṣaʿah and [[Banū Ḥanīfah]].[^s2.452]
 
 ### The expedition to Dūmat al-Jandal
 
-In Shaʿbān of the year 6 the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on an [[Sariyyat Dūmat al-Jandal|expedition to Dūmat al-Jandal]].[^s6.93] ʿAbd al-Raḥmān called its people to Islam for three days, though at first they had refused to give anything but the sword. On the third day their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], a Christian, accepted Islam with many of his people, and those who remained as they were paid the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]].[^s6.94]
+In Shaʿbān of the year 6 the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on an [[Sariyyat Dūmat al-Jandal|expedition to Dūmat al-Jandal]].[^s6.93] ʿAbd al-Raḥmān called its people to Islam for three days, though at first they had refused to give anything but the sword. On the third day their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], a Christian, accepted Islam with many of his people, and those who remained as they were paid the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]].[^s6.94] She became the mother of his son Abū Salamah.[^s6.94]
 
 ### Delegations
 
 ʿAbd ʿAmr b. Jabalah al-Kalbī came to the Prophet ﷺ with a man of Banū ʿĀmir, and both accepted Islam when he offered it to them. The Prophet ﷺ told them that all good was for whoever sheltered and helped him, believed in him and strove with him, and all woe for whoever called him a liar and fought him. ʿAbd ʿAmr then recited verses in which he renounced the idols.[^s6.401]
 
-Ḥiṣn and Ḥārithah, sons of Qaṭan, also came to him and accepted Islam, and he wrote them a document.[^i1.706] In another report he sent with Ḥārithah a document addressed to the people of Dūmat al-Jandal and the neighbouring groups of Kalb, which set dues of a tenth and half a tenth.[^i1.706] Qaṭan b. Ḥārithah, of Banū ʿUlaym b. Janāb of Kalb, likewise came with his people and accepted Islam, and it is related that the Prophet ﷺ wrote him a document. [[Ibn Saʿd]] names this man Ḥārithah b. Qaṭan.[^i5.341]
+Ḥiṣn and Ḥārithah, sons of Qaṭan, also came to him and accepted Islam, and he wrote them a document.[^i1.706] In another report he sent with Ḥārithah a document addressed to the people of Dūmat al-Jandal and the neighbouring groups of Kalb, which set dues of a tenth and half a tenth.[^i1.706] Qaṭan b. Ḥārithah, of Banū ʿUlaym b. Janāb of Kalb, likewise came with his people and accepted Islam, and it is related that the Prophet ﷺ wrote him a document. He is also named as Ḥārithah b. Qaṭan.[^i5.341]
 
 ## Notable members
 
-- Diḥyah b. Khalīfah al-Kalbī ﵁ was first present at [[Ghazwat al-Khandaq|al-Khandaq]], or, it is said, at [[Ghazwat Uḥud|Uḥud]].[^i2.321] Jibrīl ﵇ used to come to the Prophet ﷺ in his form. He carried the Prophet's ﷺ message to Caesar.[^i2.322]
-- The lineage of [[Usāmah b. Zayd]] b. Ḥārithah ﵄ runs back to Kalb b. Wabarah.[^i1.202]
-- Tumāḍir bint al-Aṣbagh became the mother of Abū Salamah, son of ʿAbd al-Raḥmān b. ʿAwf.[^s6.94]
+Diḥyah b. Khalīfah al-Kalbī ﵁ was a well-known Companion whose first campaign was [[Ghazwat al-Khandaq|al-Khandaq]], or, it is said, [[Ghazwat Uḥud|Uḥud]].[^i2.321] Jibrīl ﵇ used to come to the Prophet ﷺ in Diḥyah's form. Diḥyah carried the Prophet's ﷺ message to Caesar.[^i2.322]
+
+The lineage of [[Usāmah b. Zayd]] b. Ḥārithah ﵄ likewise runs back to Kalb b. Wabarah.[^i1.202]
 
 ## At the Prophet's ﷺ death and after
 
 Imruʾ al-Qays b. al-Aṣbagh al-Kalbī was the leader of his people, and the Prophet ﷺ appointed him over Kalb.[^i1.262] He was still the Prophet's ﷺ governor over those of Kalb among Quḍāʿah when the Prophet ﷺ died, and he did not apostatise.[^i1.262]
 
-In the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, when [[Khālid b. al-Walīd]] ﵁ took Dūmat al-Jandal, he had the captives beheaded but spared those of Kalb.[^b9.531]
+In the days of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ Dūmat al-Jandal was besieged.[^b9.529] When its people heard that [[Khālid b. al-Walīd]] ﵁ was marching on them, they called on their confederates, Kalb among them, who came to them.[^b9.530] After defeating them Khālid ordered the captives beheaded, but not those of Kalb, to whom ʿĀṣim b. ʿAmr, al-Aqraʿ b. Ḥābis and [[Banū Tamīm]] had given protection.[^b9.531]
 
 ## References
 
@@ -87,7 +89,10 @@ In the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, when [[Khālid b. 
 [^i1.706]: *al-Iṣābah*, 1:706, from Hishām b. al-Kalbī, through Ibn Shāhīn and Ibn Saʿd.
 [^i2.321]: *al-Iṣābah*, 2:321.
 [^i2.322]: *al-Iṣābah*, 2:322; the report on Jibrīl from al-Nasāʾī, with a sound chain.
-[^i2.495]: *al-Iṣābah*, 2:495.
-[^i3.364]: *al-Iṣābah*, 3:364.
-[^i5.341]: *al-Iṣābah*, 5:341, from al-Marzubānī and Abū ʿUmar.
+[^i2.495]: *al-Iṣābah*, 2:495, from Hishām b. al-Kalbī.
+[^i2.496]: *al-Iṣābah*, 2:496.
+[^i3.364]: *al-Iṣābah*, 3:364, the first account from Ibn Saʿd.
+[^i5.341]: *al-Iṣābah*, 5:341, from al-Marzubānī and Abū ʿUmar; the second name from Ibn Saʿd.
+[^b9.529]: *al-Bidāyah wa-l-Nihāyah*, 9:529.
+[^b9.530]: *al-Bidāyah wa-l-Nihāyah*, 9:530.
 [^b9.531]: *al-Bidāyah wa-l-Nihāyah*, 9:531.
