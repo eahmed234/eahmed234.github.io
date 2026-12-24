@@ -1932,3 +1932,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I8.359.14 — the text names Sufyān b. ʿUyaynah, the editors' footnote Sufyān b. ʿUqbah; reading taken: as each prints it, the matn entry saying ʿUyaynah
 - 2026-12-23 · ledger · I8.361.04 — the chain «عن ابن أم أيمن، عن أيمن، قالت» looks disordered; reading taken: the chain left unrendered, only the report and the verdict on its chain
 - 2026-12-23 · rewrite · S11.412.01 — her grandfather's father is printed «حصين», against «حصن» at *al-Iṣābah* 8:358; reading taken: Ḥiṣn, from her own entry
+- 2026-12-23 · verify · S11.412.03 — unclear whether al-Ḥāfiẓ's words run on to her death early in ʿUthmān's caliphate and the two women being distinct; reading taken: stated without naming him
