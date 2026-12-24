@@ -2997,3 +2997,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · K4747.05, K4745.01, M1495.01 — three reports tie the coming down of 24:6–9 to Hilāl, to ʿUwaymir and to an unnamed man of the Anṣār; reading taken: all three given, none preferred
 - 2026-12-24 · rewrite · coverage — no page read states whether the sūrah is Makkan or Madinan; reading taken: the note says neither, and the old `madani` tag and `period` are removed
 - 2026-12-24 · rewrite · B11.252.04 — al-Bidāyah ties 24:12 to Abū Ayyūb and his wife, in a volume cited only for events after the Prophet's ﷺ death; reading taken: left out
+- 2026-12-24 · verify · S4.371.01 — the page does not show clearly whether Ibn Isḥāq's words run on to the sentence on 24:63–64; reading taken: the note cites 4:371 without naming him
