@@ -30,6 +30,7 @@ children:
   - "[[al-Ḥusayn b. ʿAlī]]"
   - Muḥassin
   - Zaynab al-Kubrā
+  - "[[Umm Kulthūm bint ʿAlī|Umm Kulthūm]]"
   - Muḥammad b. al-Ḥanafiyyah
 relation: Paternal cousin and son-in-law
 battles:
