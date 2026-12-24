@@ -35,13 +35,13 @@ His works include *al-Basīṭ*, *al-Wasīṭ*, *al-Wajīz*, *Asbāb al-Nuzūl*,
 
 ## Reports
 
-*Asbāb al-Nuzūl* contains a report that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ accompanied [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ on his journey to al-Shām. They halted at a place with a lote tree, and the Prophet ﷺ sat in its shade while Abū Bakr went to ask a monk about religion.[^s2.161] The monk asked him who the man in the shade of the tree was, and on hearing that it was Muḥammad b. ʿAbdullāh b. ʿAbd al-Muṭṭalib said: "By Allāh, this is a prophet." He added that no one had sat in its shade after ʿĪsā b. Maryam ﵊ but Muḥammad.[^s2.162]
+*Asbāb al-Nuzūl* contains a report that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ accompanied [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ on his journey to al-Shām. They halted at a place with a lote tree, and the Prophet ﷺ sat in its shade while Abū Bakr went to ask about religion.[^s2.161] A monk asked him who the man in the shade of the tree was, and on hearing that it was Muḥammad b. ʿAbdullāh b. ʿAbd al-Muṭṭalib said: "By Allāh, this is a prophet." He added that no one had sat in its shade after ʿĪsā b. Maryam ﵊ but Muḥammad.[^s2.162]
 
-Al-Wāḥidī was also among those who transmitted, by routes from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the account that al-Walīd heard the Prophet ﷺ recite Sūrat Ghāfir in the mosque when it was revealed, and then went to the gathering of [[Banū Makhzūm]].[^s2.354]
+Al-Wāḥidī was also among those who transmitted, by routes from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the account that al-Walīd b. al-Mughīrah heard the Prophet ﷺ recite Sūrat Ghāfir in the mosque when it was revealed, and then went to the gathering of [[Banū Makhzūm]].[^s2.354]
 
 ## Explanations in tafsīr
 
-In *al-Wasīṭ* he held that "the Lord of this city", in the verse "I have only been commanded to worship the Lord of this city", refers to [[Makkah al-Mukarramah|Makkah]], as did Ibn Barrajān in his *tafsīr*.[^s1.195] He explained the meaning of the name [[Bayt al-Maqdis]] as "the purified".[^s3.107]
+In *al-Wasīṭ* he held that "the Lord of this city", in the verse "I have only been commanded to worship the Lord of this city", refers to [[Makkah al-Mukarramah|Makkah]], as did Ibn Barrajān in his *tafsīr*.[^s1.195] He explained the meaning of the names [[Bayt al-Maqdis]] and al-Bayt al-Muqaddas as "the purified".[^s3.107]
 
 On the *qaws* of the phrase *qāba qawsayn*, he stated that the majority understand it as the bow used for shooting, while it is also said to mean the cubit, because things are measured by it.[^s3.42]
 
