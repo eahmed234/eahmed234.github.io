@@ -1,12 +1,24 @@
 # Buraydah b. al-Ḥuṣayb — Ṣaḥīḥayn (K 553, K 4473, M 1814)
 
-- pages read: K 553, K 4473, M 1814.
+- pages read: K 553, K 4350, K 4473, M 1814.
 - taḥqīq: none.
 - feeds: Buraydah b. al-Ḥuṣayb
 - skipped: the isnāds.
 - unsettled: none.
 
 ## Ṣaḥīḥayn
+
+### K4350.01 · matn · plain
+> بعث النبي صلى الله عليه وآله وسلم عليا إلى خالد ليقبض الخمس، وكنت أبغض عليا
+(Buraydah:) The Prophet ﷺ sent ʿAlī to Khālid to take the fifth (*khums*), and I used to hate ʿAlī.
+
+### K4350.02 · matn · plain
+> وقد اغتسل، فقلت لخالد: ألا ترى إلى هذا، فلما قدمنا على النبي صلى الله عليه وآله وسلم ذكرت ذلك له
+(Buraydah:) he (ʿAlī) had bathed, and I said to Khālid, "Do you not see this man?" When we came to the Prophet ﷺ I mentioned it to him.
+
+### K4350.03 · matn · plain
+> يا بريدة أتبغض عليا، فقلت: نعم، قال: لا تبغضه، فإن له في الخمس أكثر من ذلك
+He said, "Buraydah, do you hate ʿAlī?" I said, "Yes." He said, "Do not hate him, for his share in the fifth is more than that."
 
 ### K553.01 · matn · plain
 > كنا مع بريدة في غزوة في يوم ذي غيم، فقال: بكروا بصلاة العصر
