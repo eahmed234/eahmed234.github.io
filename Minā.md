@@ -81,7 +81,7 @@ On the Day of Sacrifice, while at Minā, he said that they would camp the next d
 - **The ʿAqabah of the first meeting.** Al-Muḥibb al-Ṭabarī thought it apparently the ʿAqabah after which the Jamrah is named; near it, on the left of the road from Makkah to Minā, is a ravine with a mosque that the Makkans knew as the Mosque of the Pledge, and the word may mean that rise. Another authority stated firmly that it is the ʿAqabah of the Jamrah.[^s3.195]
 - **The splitting of the moon.** Another report from Ibn Masʿūd says that it split at Makkah.[^bukh3869]
 - **The address on the camps.** [[Ibn Kathīr]] did not know whether the address in which the Prophet ﷺ assigned the camps came before he went to the House or after his return; it is also stated firmly that it came before.[^s8.475]
-- **The herald of the Farewell Pilgrimage.** The man sent to call out at Minā that these are days of eating, drinking and remembrance of Allāh was [[ʿAbdullāh b. Ḥudhāfah]]; it is also said that he was Kaʿb b. Mālik.[^s8.478]
+- **Who was sent to call out.** [[ʿAbdullāh b. Ḥudhāfah]] was sent to call out among the people at Minā that these are days of eating, drinking and remembrance of Allāh; it is also said that the one sent was Kaʿb b. Mālik.[^s8.478]
 - **The noon prayer on the Day of Sacrifice.** Jābir reports that the Prophet ﷺ prayed it at Makkah, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said the same;[^musl1218][^s8.480] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] reports that he returned and prayed it at Minā. Ibn Ḥazm and others preferred the first report, Ibn al-Qayyim the second. Ibn Kathīr allowed that he may have prayed at Makkah and then led his Companions again at Minā.[^s8.480]
 
 ## References
