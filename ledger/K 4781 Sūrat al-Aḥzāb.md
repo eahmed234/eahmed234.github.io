@@ -78,6 +78,10 @@ Zayd b. Thābit: when we copied the sheets into the codices I missed a verse of 
 > فإني أريد الله ورسوله والدار الآخرة
 She answered: "I want Allāh, His Messenger and the home of the Hereafter."
 
+### K4785.03 · matn · plain
+> وقد علم أن أبوي لم يكونا يأمراني بفراقه
+(Same; ʿĀʾishah:) he knew that her parents would not have told her to leave him.
+
 ### K4786.01 · matn · plain
 > ثم فعل أزواج النبي صلى الله عليه وآله وسلم مثل ما فعلت
 Then the Prophet's ﷺ wives did as she had done.
@@ -89,6 +93,10 @@ Al-Zuhrī from ʿUrwah from ʿĀʾishah: when twenty-nine nights had passed the 
 ### M1475.02 · matn · via
 > إنك أقسمت أن لا تدخل علينا شهرا
 (Same.) She said: "You swore that you would not come in to us for a month."
+
+### M1475.03 · matn · via
+> إن الشهر تسع وعشرون
+(Same.) He answered: "The month is twenty-nine."
 
 ## Verse 33
 
@@ -188,6 +196,10 @@ Anas: when the Messenger of Allāh ﷺ married Zaynab bint Jaḥsh he invited th
 > أما السلام عليك فقد عرفناه، فكيف الصلاة؟ قال: قولوا: اللهم صل على محمد وعلى آل محمد
 Kaʿb b. ʿUjrah: it was said, "We know how to greet you with peace; how do we invoke blessing?" He said: "Say: O Allāh, bless Muḥammad and the family of Muḥammad…"
 - note: al-Bukhārī sets the report under 33:56.
+
+### K4797.02 · matn · plain
+> اللهم بارك على محمد وعلى آل محمد، كما باركت على آل إبراهيم
+(Same.) "O Allāh, bestow *barakah* on Muḥammad and the family of Muḥammad, as You bestowed it on the family of Ibrāhīm."
 
 ### K4799.01 · matn · plain
 > إن موسى كان رجلا حييا، وذلك قوله تعالى: ﴿يا أيها الذين آمنوا لا تكونوا كالذين آذوا موسى

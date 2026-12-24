@@ -22,29 +22,29 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 373–387)"
 # Sūrat al-Aḥzāb (سورة الأحزاب)
 *The sūrah of the confederates: al-Khandaq, Banū Qurayẓah and the Prophet's ﷺ household*
 
-Sūrat al-Aḥzāb is a sūrah of the Qurʾān whose verses speak of the confederates of [[Ghazwat al-Khandaq|al-Khandaq]] and of those of the People of the Book who backed them.[^s4.386][^s5.3] It is also said to have come down about [[Banū Qurayẓah]].[^s3.384] Other verses are tied to the ending of adoption, to the Prophet's ﷺ marriage to [[Zaynab bint Jaḥsh]] ﵂, to his wives and household, and to the screen (*ḥijāb*).[^bukh4782][^bukh4787][^bukh4785][^bukh4791]
+Sūrat al-Aḥzāb is a sūrah of the Qurʾān whose verses speak of the confederates of [[Ghazwat al-Khandaq|al-Khandaq]] and of those of the People of the Book who backed them.[^s4.386][^s5.3] The sūrah came down about [[Banū Qurayẓah]].[^s3.384] Other verses are tied to the ending of adoption, to the Prophet's ﷺ marriage to [[Zaynab bint Jaḥsh]] ﵂, to his wives and household, and to the screen (*ḥijāb*).[^bukh4782][^bukh4787][^bukh4785][^bukh4791]
 
 ## Adoption and guardianship
 
-The Prophet ﷺ said that there was no believer to whom he was not the closest of people in this world and the next, and told his hearers to read, if they wished, "The Prophet is closer to the believers than their own selves" (33:6). A believer's wealth went to his agnates, but whoever left a debt or dependants should be brought to him, for he was their guardian.[^bukh4781]
+The Prophet ﷺ said that there was no believer to whom he was not the closest of people in this world and the next, and told his hearers to read, if they wished, "The Prophet is closer to the believers than their own selves" (33:6). A believer's wealth went to his agnates, but if he left a debt or dependants, "let him come to me, for I am his guardian."[^bukh4781]
 
 [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that they used to call [[Zayd b. Ḥārithah]] ﵁, the Prophet's ﷺ freedman, only Zayd b. Muḥammad, until "Call them by their fathers" (33:5) came down.[^bukh4782] In the Jāhiliyyah an adopted son was called after the man who adopted him and inherited from him. Abū Ḥudhayfah had adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] in this way, as the Prophet ﷺ had adopted Zayd; when the verse came down such sons were returned to their fathers.[^bukh5088] [[al-Miqdād b. ʿAmr]] ﵁ was likewise called by his father's name from then on, though he remained known as Ibn al-Aswad.[^i6.160]
 
 ## The Trench
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that the words "When they came upon you from above and from below, and when the eyes swerved" (33:10) referred to the day of al-Khandaq.[^bukh4103][^musl3020] When the news reached the Muslims that Banū Qurayẓah had broken their pact, fear grew, and they feared for their children and women.[^s4.374]
+Verses 9–25 of the sūrah came down about this campaign.[^s4.391] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that the words "When they came upon you from above and from below, and when the eyes swerved" (33:10) referred to the day of al-Khandaq.[^bukh4103][^musl3020] When the news reached the Muslims that Banū Qurayẓah had broken their pact, fear grew, and they feared for their children and women.[^s4.374]
 
 Hypocrisy then showed itself. Muʿattib b. Qushayr said that Muḥammad ﷺ used to promise them the treasures of Kisrā and Qayṣar, while now none of them could safely go out to relieve himself; this is the speech of "Allāh and His Messenger promised us nothing but delusion" (33:12). Others told the "people of Yathrib" to go back.[^s4.374][^s4.375] Some of the Banū Ḥārithah sent Aws b. Qayẓī to say that their houses were exposed and to ask leave to return to them. The Prophet ﷺ gave it, but [[Saʿd b. Muʿādh]] ﵁ asked him not to, and he sent them back.[^s4.375] [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ recalled that on a dark and windy night of the siege the hypocrites asked leave one after another, saying "our houses are exposed" when they were not (33:13), and each who asked was given it.[^s4.387]
 
 As for the believers, Allāh had told them in [[Sūrat al-Baqarah]] (2:214) that they would be tried. When the trial struck them as they held out against the confederates, they said, "This is what Allāh and His Messenger promised us" (33:22).[^s4.373]
 
-The confederates were driven off by a wind that tore down their tents, overturned their pots, buried their baggage and cut their tent pegs, and Allāh sent down "When hosts came to you, and We sent against them a wind and hosts you did not see" (33:9).[^s4.386] The wind was the east wind, and the unseen hosts were the angels, who did not fight that day.[^s4.387] The verse "and Allāh turned back those who disbelieved in their rage" (33:25) is also applied to their withdrawal.[^s4.387]
+The confederates were driven off by a wind that tore down their tents, overturned their pots and cut their tent pegs, and Allāh sent down "When hosts came to you, and We sent against them a wind and hosts you did not see" (33:9).[^s4.386] The wind was the east wind, and the unseen hosts were the angels, who did not fight that day.[^s4.387] The verse "and Allāh turned back those who disbelieved in their rage" (33:25) is also applied to their withdrawal.[^s4.387]
 
 ## Those who were true to their covenant
 
 [[Anas b. al-Naḍr]] ﵁ had missed [[Ghazwat Badr al-Kubrā|Badr]]. He fought at [[Ghazwat Uḥud|Uḥud]] until he was killed, and more than eighty blows, thrusts and arrow wounds were found on him. His nephew [[Anas b. Mālik]] ﵁ said that they used to think that "Among the believers are men who were true to what they covenanted with Allāh" (33:23) came down about him and his companions.[^musl1903][^bukh4783] The Prophet ﷺ also recited the verse over [[Muṣʿab b. ʿUmayr]] ﵁ as he lay slain at Uḥud.[^s4.226]
 
-[[Zayd b. Thābit]] ﵁ said that when the sheets were copied into the codices he missed a verse of this sūrah that he used to hear the Messenger of Allāh ﷺ recite. He found it only with Khuzaymah al-Anṣārī ﵁, whose testimony the Prophet ﷺ had made equal to that of two men. It was this verse, and it was added to its sūrah in the codex.[^bukh4784][^bukh4049]
+[[Zayd b. Thābit]] ﵁ said that when the sheets were copied into the codices he missed a verse of this sūrah that he used to hear the Messenger of Allāh ﷺ recite. He found it only with Khuzaymah al-Anṣārī ﵁, whose testimony the Prophet ﷺ had made equal to that of two men. The verse was the one on the men who were true to their covenant (33:23), and it was added to its sūrah in the codex.[^bukh4784][^bukh4049]
 
 ## Banū Qurayẓah
 
@@ -52,7 +52,7 @@ The verses that follow the withdrawal of the confederates (33:26–27) tell how 
 
 ## The choice given to his wives
 
-When Allāh commanded the Prophet ﷺ to give his wives the choice (33:28–29), he began with ʿĀʾishah ﵂ and told her that she need not hasten until she had consulted her parents, knowing, as she said, that they would not tell her to leave him. She answered that she wanted Allāh, His Messenger and the home of the Hereafter, and his other wives ﵅ then did as she had done.[^bukh4785][^bukh4786] In another report this was when he came in to her after twenty-nine nights, though she reminded him that he had sworn not to come in to them for a month.[^musl1475]
+When Allāh commanded the Prophet ﷺ to give his wives the choice (33:28–29), he began with ʿĀʾishah ﵂ and told her that she need not hasten until she had consulted her parents, knowing, as she said, that they would not tell her to leave him. She answered that she wanted Allāh, His Messenger and the home of the Hereafter, and his other wives ﵅ then did as she had done.[^bukh4785][^bukh4786] In another report this was when he came in to her after twenty-nine nights, and when she reminded him that he had sworn not to come in to them for a month, he answered that the month was twenty-nine days.[^musl1475]
 
 ## The people of the house
 
@@ -68,7 +68,7 @@ When her waiting period ended, the Prophet ﷺ sent Zayd to propose to her on hi
 
 ## Wives who offered themselves
 
-ʿĀʾishah ﵂ used to be jealous of the women who offered themselves to the Messenger of Allāh ﷺ. When "You may put off whom you will of them and take to yourself whom you will" (33:51) came down, she said that her Lord only hastened to fulfil his wish.[^bukh4788][^musl1464] After the verse he still used to ask leave of the wife whose day it was.[^bukh4789]
+ʿĀʾishah ﵂ used to be jealous of the women who offered themselves to the Messenger of Allāh ﷺ. When "You may put off whom you will of them and take to yourself whom you will" (33:51) came down, she told him, "I see that your Lord only hastens to fulfil your wish."[^bukh4788][^musl1464] After the verse he still used to ask leave of the wife whose day it was.[^bukh4789]
 
 ## The screen
 
@@ -122,6 +122,7 @@ He also said that Mūsā ﵊ was a modest man, and that this is the sense of "Yo
 [^s4.375]: *Subul al-Hudā*, 4:375.
 [^s4.386]: *Subul al-Hudā*, 4:386, from Ibn Saʿd from Saʿīd b. Jubayr.
 [^s4.387]: *Subul al-Hudā*, 4:387, from Mujāhid, al-Balādhurī and Ḥudhayfah.
+[^s4.391]: *Subul al-Hudā*, 4:391–392.
 [^s5.3]: *Subul al-Hudā*, 5:3.
 [^s11.12]: *Subul al-Hudā*, 11:12, from Muslim, al-Tirmidhī, Aḥmad and others.
 [^s12.10]: *Subul al-Hudā*, 12:10.
