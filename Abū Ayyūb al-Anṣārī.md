@@ -12,40 +12,129 @@ tags:
   - badri
   - ansari
   - khazraji
-  - 1-ah
   - unverified
-death: "~50 AH (Constantinople, buried beneath the city walls)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, p. 275; vol. 9, p. 482); [[al-Iṣābah]] (2:199–201, entry 2168)"
+kunya: Abū Ayyūb
+name: Khālid b. Zayd
+lineage: Khālid b. Zayd b. Kulayb b. Thaʿlabah b. ʿAbd ʿAwf b. Ghanm b. Mālik b. al-Najjār
+tribe: al-Khazraj
+mother: Hind bint Saʿīd b. ʿAmr
+spouse: Umm Ayyūb
+children: ʿUmārah
+death_hijri: "50, 51 or 52 AH; 55 AH is also reported"
+death_place: "The land of the Romans, on the expedition of Constantinople"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:199–201, no. 2168); [[Subul al-Hudā war-Rashād]] (3:273–275)"
 ---
 
 # Abū Ayyūb al-Anṣārī (أبو أيوب الأنصاري) ﵁
-*Khālid b. Zayd al-Najjārī al-Khazrajī — Host of the Messenger of Allāh ﷺ and The Steadfast Warrior Buried at Constantinople*
+*The Anṣārī in whose house the Messenger of Allāh ﷺ lodged on coming to Madīnah*
 
-## 1. Lineage, Clan Associations & Brotherhood
-He is Khālid b. Zayd b. Kulayb b. Thaʿlabah b. ʿAbd ʿAwf b. Ghanam b. Mālik b. al-Najjār al-Anṣārī al-Khazrajī al-Najjārī (famously known by his kunya: Abū Ayyūb) (*al-Iṣābah*, 2:199–200). His mother was **Hind bint Saʿīd b. ʿAmr**, from the clan of Banū al-Ḥārith b. al-Khazraj (*al-Iṣābah*, 2:200). Through Banū al-Najjār, Abū Ayyūb belonged to the maternal clan of the Prophet's grandfather **[[ʿAbd al-Muṭṭalib]]**.
+Abū Ayyūb al-Anṣārī al-Khazrajī ﵁ was the Companion with whom [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ stayed on arriving in [[al-Madīnah al-Munawwarah|Madīnah]], until his mosque and houses were built. He was present at al-ʿAqabah, at Badr and in what followed, campaigned continually after the Prophet's ﷺ death, and died on an expedition against Constantinople.[^i2.200][^i2.201][^b11.251]
 
-Abū Ayyūb was among the early converts of Yathrib, participating in [[Bayʿat al-ʿAqabah al-Thāniyah]], fighting at **[[Ghazwat Badr al-Kubrā]]**, **[[Ghazwat Uḥud]]**, and witnessing all subsequent expeditions (*al-Iṣābah*, 2:200). Following the Hijrah, the Messenger of Allāh ﷺ established fraternal brotherhood (**[[al-Muʾākhāh]]**) between Abū Ayyūb and **[[Muṣʿab b. ʿUmayr]]** ﵁ (*al-Iṣābah*, 2:200).
+## Name and family
 
-## 2. Hosting the Messenger of Allāh ﷺ in Madīnah
-When the Prophet ﷺ entered Madīnah at the conclusion of **[[al-Hijrah ilā al-Madīnah]]**, every clan of the Anṣār stepped forward grasping the halter of his camel al-Qaṣwāʾ, begging him to lodge with them (*Subul al-Hudā*, 3:275). The Prophet ﷺ bade them to let her walk freely, for she was guided by divine command. She knelt at the site of the future Prophet's Mosque before the door of Abū Ayyūb al-Anṣārī (*Subul al-Hudā*, 3:275; *al-Iṣābah*, 2:200). Abū Ayyūb eagerly carried the Prophet's saddle-bags into his house, securing the highest honor in Madīnah (*al-Iṣābah*, 2:200).
+He was Khālid b. Zayd b. Kulayb b. Thaʿlabah b. ʿAbd ʿAwf b. Ghanm b. Mālik b. al-Najjār, known both by his name and by his *kunyah*.[^i2.199][^i2.200] His mother was Hind bint Saʿīd b. ʿAmr, of Banū al-Ḥārith b. al-Khazraj.[^i2.200] His wife was Umm Ayyūb.[^i2.200]
 
-The Prophet ﷺ resided in Abū Ayyūb’s two-story residence while **[[Bināʾ al-Masjid al-Nabawī]]** and the adjoining apartments for his wives were constructed (*Subul al-Hudā*, 3:275). Several notable events marked this stay:
-- **The Broken Water Vessel**: The Prophet ﷺ initially chose to stay on the ground floor for the convenience of his visitors. One night, a water vessel shattered on the upper floor where Abū Ayyūb and his wife Umm Ayyūb slept. Having only a single velvet cloak (*qaṭīfah*) for warmth, they spent the night wiping the spilled water with their cloak, terrified lest a single drop leak through the ceiling onto the Messenger of Allāh ﷺ (*al-Iṣābah*, 2:200). Overcome with emotion, Abū Ayyūb begged the Prophet ﷺ until he agreed to move to the upper level (*al-Iṣābah*, 2:200).
-- **Seeking Barakah in Food**: Abū Ayyūb and Umm Ayyūb prepared meals for the Prophet ﷺ daily. When the dish returned, Abū Ayyūb would inspect it and place his fingers specifically where he saw the impressions of the Prophet's ﷺ fingers to partake of his blessings (*al-Iṣābah*, 2:200). When a dish containing onions was once returned untouched, Abū Ayyūb asked in alarm; the Prophet ﷺ reassured him: *“I converse with that which you do not converse with [the Angel Jibrīl], but as for you, eat!”* (*al-Iṣābah*, 2:200).
-- **Miraculous Increase of Food**: Al-Ṣāliḥī records the miraculous multiplication of food in Abū Ayyūb's house, where a modest meal prepared for two sufficed scores of Companions (*Subul al-Hudā*, 9:482).
+His daughter ʿUmārah is named among the women who gave the pledge to the Prophet ﷺ.[^i8.242] Ṣafwān b. Aws b. Jābir, of Banū Muʿāwiyah b. Mālik b. al-Najjār, married her, and she bore him Khālid b. Ṣafwān.[^i8.243]
 
-## 3. Lifelong Jihād & Political Role
-- **Unbroken Campaigning**: Muḥammad b. Sīrīn recorded that Abū Ayyūb fought at Badr and never once stayed behind from any military campaign undertaken by the Muslims, being engaged in one expedition after another (*al-Iṣābah*, 2:200). He refrained only during a single year when a youth was placed in command, a decision he later regretted deeply, saying: *“What does it matter to me who is appointed over me?”* (*al-Iṣābah*, 2:200).
-- **Governorship of Madīnah**: When the Caliph **[[ʿAlī b. Abī Ṭālib]]** ﵁ departed Madīnah for Iraq, he appointed Abū Ayyūb as his deputy governor over Madīnah (*al-Iṣābah*, 2:200). Abū Ayyūb later joined ʿAlī in Iraq and stood by his side against the Khawārij at Nahrawān (*al-Iṣābah*, 2:200).
+## Islam and brotherhood
 
-## 4. Final Campaign & Burial at Constantinople
-In his extreme old age, Abū Ayyūb joined the naval and land expedition dispatched against Constantinople (in year 50 AH, with reports also citing fifty-one or fifty-two AH) (*al-Iṣābah*, 2:200–201). When he fell fatally ill during the siege, the army commander Yazīd b. Muʿāwiyah visited him and inquired after his final wish (*al-Iṣābah*, 2:200). Abū Ayyūb replied:
-> «حَاجَتِي إِذَا أَنَا مِتُّ فَارْكَبْ بِي مَا وَجَدْتَ مَسَاغًا فِي أَرْضِ الْعَدُوِّ، فَإِذَا لَمْ تَجِدْ فَادْفِنِّي ثُمَّ ارْجِعْ!»
-> *"My request is that when I die, carry me upon a mount as far as you can advance into enemy territory; and when you can go no further, bury me there, then return!"* (*al-Iṣābah*, 2:200–201).
+He was one of the early Muslims and was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]], at [[Ghazwat Badr al-Kubrā|Badr]] and at what came after it, in all the battles.[^i2.200][^b11.251] The Prophet ﷺ [[al-Muʾākhāh|made brothers]] of him and [[Muṣʿab b. ʿUmayr]] ﵁.[^i2.200][^s3.365] In another report, one that does not name the Companion who saw the events (*mursal*), his brother was [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁.[^i3.431]
 
-The Muslim army rode forward bearing his body under the cover of night until they reached the base of the fortified walls of Constantinople, where they buried him (*al-Iṣābah*, 2:201).
+## The Prophet ﷺ in his house
 
-## 5. Classical References
-1. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 2, pp. 199–201 (entry no. 2168).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 3, p. 275 (*Nuzūl al-Nabī ﷺ fī Dār Abī Ayyūb*).
-3. *Subul al-Hudā*, vol. 9, p. 482 (*Takthīr Ṭaʿām Abī Ayyūb*).
+When the Prophet ﷺ [[al-Hijrah ilā al-Madīnah|came to Madīnah]], his camel knelt at the door of what became his mosque. Abū Ayyūb came, and the Prophet ﷺ asked which of the houses of his kin was nearest. Abū Ayyūb answered that his was, and that the Prophet's ﷺ saddle had already been set down in it. The Prophet ﷺ told him to prepare a resting place.[^s3.273] When another man then asked him to stay with him, he said, "A man is with his saddle wherever it is", which became a proverb. [[Zayd b. Ḥārithah]] ﵁ lodged there with him.[^s3.273] In another report, the [[al-Anṣār|Anṣār]] drew lots over who would shelter the Prophet ﷺ, and Abū Ayyūb won.[^i2.200]
+
+The house is said to have been built by the first Tubbaʿ, who had four hundred learned men with him, for the Prophet whose coming they expected. It passed from owner to owner until it reached Abū Ayyūb, a descendant of one of those scholars.[^s3.274] It is also said that a letter of Tubbaʿ declaring his faith, with verses, was in Abū Ayyūb's keeping until he handed it to the Prophet ﷺ, though this report is graded strange (*gharīb*).[^s3.274]
+
+The Prophet ﷺ at first stayed on the lower floor and Abū Ayyūb on the upper. One night Abū Ayyūb woke and said, "We are walking above the head of the Messenger of Allāh ﷺ!", and they moved aside and spent the night at one side. The Prophet ﷺ said that the lower floor was more convenient, but Abū Ayyūb said that he would not go up on a roof that the Prophet ﷺ was under, and so they exchanged floors.[^musl2053] The Prophet ﷺ had explained that the lower floor suited him and those who called on him.[^s3.275] In another report, water was spilled in the upper room, and Abū Ayyūb and Umm Ayyūb mopped it up with a velvet cloth of theirs, fearing that it would reach the Messenger of Allāh ﷺ; Abū Ayyūb then went down, anxious, and asked him to move upstairs.[^i2.200]
+
+The Prophet ﷺ would eat from the food brought to him and send the rest to Abū Ayyūb, who would ask where his fingers had been and eat from that place. One day the food came back untouched because it contained garlic. Alarmed, Abū Ayyūb went up and asked whether it was forbidden. The Prophet ﷺ said, "No, but I dislike it because of its smell", and Abū Ayyūb said, "Then I dislike what you dislike."[^musl2053] In another report the dish had onions in it, and the Prophet ﷺ said that he disliked to eat them because of the angel, but that they should eat.[^i2.200]
+
+Abū Ayyūb related that he once made food enough for the Prophet ﷺ and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ alone. The Prophet ﷺ had him call in the Anṣār in successive groups, and a hundred and eighty of them ate from it.[^s9.482]
+
+The Prophet ﷺ stayed with him until [[Bināʾ al-Masjid al-Nabawī|the mosque]] and his dwellings had been built.[^i2.200] When [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ married [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, the Prophet ﷺ, who was then lodging with Abū Ayyūb, told him to look for a dwelling.[^i8.264]
+
+## In Madīnah with the Prophet ﷺ
+
+According to Ibn Zabālah and Yaḥyā, the two orphans who owned the site of the mosque were in Abū Ayyūb's guardianship,[^s3.343] and he offered to satisfy them for it.[^s3.344] It is possible that he, Asʿad and Ibn ʿAfrāʾ each gave the orphans something.[^s3.344]
+
+The Prophet ﷺ also lodged al-Sayyid and al-ʿĀqib of [[Wafd Najrān|Najrān]] in Abū Ayyūb's house when they returned to him and accepted Islam.[^i3.196]
+
+Abū Ayyūb is counted among the Prophet's ﷺ scribes. A letter from the Prophet ﷺ to Banū ʿUdhrah b. Ḥimyar, calling them to Islam, was written by Khālid b. Zayd.[^s11.381]
+
+It is narrated that he once removed something from the beard of the Messenger of Allāh ﷺ, who said to him, "May no harm befall you, O Abū Ayyūb."[^i2.200]
+
+When Umm Ayyūb asked him whether he had heard what people were saying about [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, he asked her, "Would you have done that, Umm Ayyūb?" She said, "No, by Allāh." He said, "By Allāh, she is better than you." Allāh then sent down: "Why, when you heard it, did the believing men and women not think well of their own people" ([[Sūrat al-Nūr|al-Nūr]] 24:12).[^b11.252]
+
+## After the Prophet ﷺ
+
+### Campaigns
+
+He was present at the conquests and campaigned continually.[^i2.200] In 23 AH he was with [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] on the summer campaign that reached ʿAmmūriyyah.[^b10.199] After Badr he stayed away from no expedition of the Muslims unless he was on another, except for one year, when a young man was put in command of the army. He regretted it afterwards and said, "What harm is it to me who is put in command over me?"[^i2.200] One narration names the young man as ʿAbd al-Malik b. Marwān.[^i2.201]
+
+### Under ʿAlī
+
+When ʿAlī ﵁ left for Iraq, he made Abū Ayyūb his deputy over Madīnah. Abū Ayyūb later joined him and was with him at the fighting against the Khawārij.[^i2.200] Before that [[Waqʿat al-Nahrawān|battle]] he rebuked the Khawārij, without effect.[^b10.586] ʿAlī put him over his horsemen and ordered him to raise a banner of safe conduct and tell them that whoever came to it was safe.[^b10.587] It has also been said that he was one of the few men of Badr present at [[Waqʿat Ṣiffīn|Ṣiffīn]] on ʿAlī's side.[^b10.491]
+
+In 40 AH, when Muʿāwiyah's army under Busr b. Abī Arṭāh reached Madīnah, Abū Ayyūb was ʿAlī's governor there; he fled and joined ʿAlī at al-Kūfah.[^b10.682]
+
+He came to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ at al-Baṣrah while Ibn ʿAbbās was its governor. Ibn ʿAbbās gave up his house to him, and on his departure gave him everything in it, with many presents, forty thousand and forty slaves, to honour him for having lodged the Messenger of Allāh ﷺ.[^b11.252]
+
+### At the Prophet's ﷺ grave
+
+In a report with a good (*ḥasan*) chain, Marwān found a man with his face on the grave, and it was Abū Ayyūb. He said that he had come to the Prophet ﷺ, not to the chambers, and that he had heard him say, "Do not weep over the religion when its own people are in charge of it, but weep over it when those not fit for it are in charge of it."[^s12.398]
+
+## Death and burial
+
+On his last expedition, commanded by Yazīd b. Muʿāwiyah in the land of the Romans, he heard Maḥmūd relate from [[ʿUtbān b. Mālik]] ﵁ that the Prophet ﷺ had said that Allāh had forbidden the Fire to whoever says "There is no god but Allāh", seeking thereby the face of Allāh. Abū Ayyūb rejected this, saying that he did not think the Messenger of Allāh ﷺ had ever said it.[^bukh1186]
+
+He fell ill, and Yazīd visited him and asked his wish. He said, "When I die, ride with me as far as you find a way into the enemy's land; and when you find none, bury me and return." This was done.[^i2.200][^i2.201] He also asked that his greeting be given to the people and that they be told he had heard the Messenger of Allāh ﷺ say, "Whoever dies associating nothing with Allāh, Allāh will place him in Paradise."[^b11.252] Yazīd prayed over him.[^b11.252]
+
+He was buried by Constantinople, and the Romans would pray for rain by his grave in times of drought.[^b11.253][^b11.254] It is said that he lies in the city wall, with a shrine and a mosque over his grave that they venerate.[^b11.254]
+
+## The year of his death
+
+He is said to have died in 50, 51 or 52 AH, the last being the more frequent view.[^i2.201] Al-Wāqidī also gives 52.[^b11.253] Abū Zurʿah al-Dimashqī gave 55; [[Ibn Kathīr]] judges 52 better established.[^b11.254] A report from Saʿīd b. ʿAbd al-ʿAzīz places Muʿāwiyah's dispatch of Yazīd to Constantinople, with a group of Companions, in 55.[^i2.201]
+
+## The length of the Prophet's ﷺ stay
+
+The Prophet ﷺ is reported to have stayed in Abū Ayyūb's house for seven months,[^s3.275] and also for one month.[^b11.251]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh1186]: *Ṣaḥīḥ al-Bukhārī*, no. 1186.
+[^musl2053]: *Ṣaḥīḥ Muslim*, no. 2053.
+[^s3.273]: *Subul al-Hudā*, 3:273; the proverb from al-Ṭabarānī, from ʿAbdullāh b. al-Zubayr.
+[^s3.274]: *Subul al-Hudā*, 3:274, from Ibn Isḥāq and Ibn Hishām.
+[^s3.275]: *Subul al-Hudā*, 3:275; the length of the stay from Zayd b. Thābit, in *Akhbār al-Madīnah*.
+[^s3.343]: *Subul al-Hudā*, 3:343.
+[^s3.344]: *Subul al-Hudā*, 3:344.
+[^s3.365]: *Subul al-Hudā*, 3:365, from Sunayd.
+[^s9.482]: *Subul al-Hudā*, 9:482, from Jaʿfar al-Firyābī, al-Bayhaqī and Abū Nuʿaym.
+[^s11.381]: *Subul al-Hudā*, 11:381, from Ibn Diḥyah and Ibn Saʿd.
+[^s12.398]: *Subul al-Hudā*, 12:398, from Aḥmad and Yaḥyā b. al-Ḥasan.
+[^i2.199]: *al-Iṣābah*, no. 2168 (2:199).
+[^i2.200]: *al-Iṣābah*, no. 2168 (2:200).
+[^i2.201]: *al-Iṣābah*, no. 2168 (2:201).
+[^i3.196]: *al-Iṣābah*, 3:196.
+[^i3.431]: *al-Iṣābah*, 3:431.
+[^i8.242]: *al-Iṣābah*, no. 11494 (8:242), from Ibn Ḥabīb.
+[^i8.243]: *al-Iṣābah*, no. 11494 (8:243), from Ibn Saʿd.
+[^i8.264]: *al-Iṣābah*, 8:264, from Ibn Saʿd, from al-Wāqidī.
+[^b10.199]: *al-Bidāyah*, 10:199, from Ibn Jarīr.
+[^b10.491]: *al-Bidāyah*, 10:491, from Ibn Taymiyyah.
+[^b10.586]: *al-Bidāyah*, 10:586.
+[^b10.587]: *al-Bidāyah*, 10:587.
+[^b10.682]: *al-Bidāyah*, 10:682, from Ibn Jarīr.
+[^b11.251]: *al-Bidāyah*, 11:251.
+[^b11.252]: *al-Bidāyah*, 11:252; the last request from Aḥmad.
+[^b11.253]: *al-Bidāyah*, 11:253, from al-Wāqidī.
+[^b11.254]: *al-Bidāyah*, 11:254.
