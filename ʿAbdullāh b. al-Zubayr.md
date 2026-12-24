@@ -64,7 +64,7 @@ He was with his father at al-Yarmūk, aged ten. Al-Zubayr mounted him on a horse
 
 ʿUthmān ordered him, with [[Zayd b. Thābit]], Saʿīd b. al-ʿĀṣ and ʿAbd al-Raḥmān b. al-Ḥārith b. Hishām, to copy into codices the sheets that [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ had sent.[^bukh4987] When ʿUthmān was besieged he was among the sons of the Companions who defended him, and was commander of the house.[^b10.286] He received more than ten wounds that day.[^b12.196]
 
-At al-Jamal he was with ʿĀʾishah, in command of the foot soldiers. He was carried from among the slain with forty-odd wounds, and ʿĀʾishah gave ten thousand to the one who brought her the good news that he had not died. He then kept apart from the wars of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, and later pledged allegiance to Muʿāwiyah.[^i4.82]
+At al-Jamal he was with ʿĀʾishah, in command of the foot soldiers. He was carried from among the slain with forty-odd wounds, and ʿĀʾishah gave ten thousand to the one who brought her the good news that he had not died.[^i4.82] The wounds he received that day are also given as nineteen.[^b12.196] He then kept apart from the wars of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, and later pledged allegiance to Muʿāwiyah.[^i4.82]
 
 ## Caliphate
 
@@ -104,11 +104,11 @@ His children included ʿĀmir, ʿAbbād,[^i4.78] Ḥamzah and Khubayb;[^b12.179]
 
 ## Disputed points
 
-**Year of birth.** Al-Zubayr b. Bakkār reports that he was born in the year of the hijrah, and holds it established that the birth was at Qubāʾ. Al-Wāqidī and those who followed him placed it in Shawwāl of 2 AH, but [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges the first view sounder.[^i4.79] Ibn Ḥajar argues that Asmāʾ must have conceived before al-Zubayr left for al-Shām, and that she emigrated some months after the Prophet ﷺ, so that if her arrival in Shawwāl is correctly reported, the birth falls in year 1.[^i4.79] A report that Abū Bakr carried the newborn about in a cloth was rejected by [[al-Wāqidī]] as a clear error, since Makkah was then hostile territory. Ibn Ḥajar allows that the report may mean that Abū Bakr carried him from one place to another; otherwise, he holds, the objection is well founded.[^i4.80]
+**Year of birth.** Al-Zubayr b. Bakkār reports that he was born in the year of the hijrah, and holds it established that the birth was at Qubāʾ. Al-Wāqidī and those who followed him placed it in Shawwāl of 2 AH, but [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges the first view sounder.[^i4.79] Ibn Ḥajar argues that Asmāʾ must have conceived before al-Zubayr left for al-Shām, and that she emigrated some months after the Prophet ﷺ, so that if her arrival in Shawwāl is correctly reported, the birth falls in year 1.[^i4.79] A report that Abū Bakr made a circuit with the newborn wrapped in a cloth was rejected by [[al-Wāqidī]] as a clear error, since Makkah was then hostile territory. Ibn Ḥajar allows that the report may only mean that Abū Bakr went about with him from one place to another; otherwise, he holds, the objection is well founded.[^i4.80]
 
 **Time of the pledge.** The pledge was given to him after the death of Yazīd.[^i4.79] It is also reported that he was given the pledge in Yazīd's days.[^b12.187]
 
-**Date of death.** Jumādā al-Ūlā 73 AH is, in Ibn Ḥajar's judgement, the well-preserved date and the view of the majority. A report from Mālik has "at the head of sixty-two", which Ibn Ḥajar takes to mean after the end of that year;[^i4.82] one manuscript reads "seventy" in place of "sixty".[^i4.82n]
+**Date of death.** Jumādā al-Ūlā 73 AH is, in Ibn Ḥajar's judgement, the well-preserved date and the view of the majority. A report from Mālik has "at the head of sixty-two", and Ibn Ḥajar suggests that this means after the end of that year;[^i4.82] one manuscript reads "seventy" in place of "sixty".[^i4.82n]
 
 **The new Kaʿbah.** The reports differ on how much of the Ḥijr the Prophet ﷺ wished to restore, giving five, six or nearly seven cubits.[^musl1333][^s1.165] On the height, one account has Ibn al-Zubayr add ten cubits to the eighteen he found,[^musl1333] and another has him add nine, making twenty-seven.[^s1.167]
 
