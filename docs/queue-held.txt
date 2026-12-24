@@ -1,2 +1,1 @@
 # note	date	reason — delete a line to let the queue try that note again
-Saʿd b. Abī Waqqāṣ	2026-12-24 16:54	1 major after the re-audit: GAP · MAJOR · From al-Ḥudaybiyah to the Farewell Pilgrimage (al-Khandaq, which comes before this section) (review/Saʿd b. Abī Waqqāṣ.blind.md, .blind.1.md, .fixes.md)

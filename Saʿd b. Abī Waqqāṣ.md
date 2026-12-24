@@ -34,6 +34,7 @@ battles:
   - "[[Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār]]"
   - "[[Ghazwat Badr al-Kubrā]]"
   - "[[Ghazwat Uḥud]]"
+  - "[[Ghazwat al-Khandaq]]"
   - "[[Ṣulḥ al-Ḥudaybiyah]]"
   - "[[Ghazwat al-Ṭāʾif]]"
 tags:
@@ -85,7 +86,9 @@ At [[Ghazwat Uḥud|Uḥud]] the Prophet ﷺ emptied out his quiver for him and 
 
 He also told of a man of the polytheists who had inflicted heavy harm on the Muslims. The Prophet ﷺ told him to shoot, and Saʿd drew an arrow that had no head and struck the man in the side; he fell with his nakedness uncovered, and the Messenger of Allāh ﷺ laughed until his back teeth showed.[^musl2412] The laughter is explained as joy at the killing of an enemy, not at the man's being uncovered.[^musl2412b] According to [[al-Wāqidī]] the man was Ḥabbān b. al-ʿAriqah, who had shot an arrow that struck the hem of [[Umm Ayman]] ﵂ as she came to give drink to the wounded, and laughed at her; the Prophet ﷺ handed Saʿd an arrow, which struck Ḥabbān in the throat.[^i3.64]
 
-## From al-Ḥudaybiyah to the Farewell Pilgrimage
+## From al-Khandaq to the Farewell Pilgrimage
+At [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ used to go out himself to guard a breach in the trench, returning to ʿĀʾishah ﵂ to be warmed when the cold hurt him. One night he wished that a righteous man would guard it, and then heard the sound of weapons. It was Saʿd, and the Prophet ﷺ told him to guard the breach, and slept.[^s4.375]
+
 Saʿd was one of the witnesses to the [[Ṣulḥ al-Ḥudaybiyah|treaty of al-Ḥudaybiyah]].[^s5.56] His brother ʿUtbah had charged him to take the son of Zamʿah's slave-woman, claiming him as his own son. At the [[Fatḥ Makkah|Conquest of Makkah]] Saʿd took the boy to the Messenger of Allāh ﷺ, and ʿAbd b. Zamʿah came too; the Prophet ﷺ said that the boy was ʿAbd's brother, because he had been born on his father's bed.[^bukh4303]
 
 At the division of the spoils of [[Ghazwat Ḥunayn|Ḥunayn]] someone asked the Prophet ﷺ why he had given ʿUyaynah b. Ḥiṣn and al-Aqraʿ b. Ḥābis a hundred and left out Juʿayl b. Surāqah; al-Wāqidī names the speaker as Saʿd.[^s5.401] At [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] Saʿd shot a man with an arrow in the throat, and he fell dead from the fortress, which pleased the Messenger of Allāh ﷺ.[^s5.386]
@@ -120,7 +123,7 @@ When dying, ʿUmar named ʿAlī, ʿUthmān, al-Zubayr, Ṭalḥah, Saʿd and [[�
 
 When ʿUthmān was killed, he withdrew from the *fitnah* (the civil strife) and kept to his house,[^i3.63] and did not fight in any of its wars.[^s11.315] He was one of seven who held back from pledging allegiance to ʿAlī in Madīnah.[^b10.421] His nephew Hāshim b. ʿUtbah told him that a hundred thousand swords saw him as the most entitled to the command; he answered that he wanted from them one sword which did nothing when he struck a believer with it and cut when he struck an unbeliever.[^i3.63] When his son ʿUmar came to him among his camels and asked whether he was content to stay there while people disputed the rule, Saʿd struck him on the chest, told him to be silent, and said that he had heard the Messenger of Allāh ﷺ say: "Allāh loves the servant who is God-fearing, rich and hidden."[^musl2965] He was present at [[Dūmat al-Jandal]] on the day of the two arbiters.[^b11.284]
 
-[[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ asked him what kept him from reviling Abū al-Turāb (ʿAlī). Saʿd answered that he would not, because of three things the Prophet ﷺ had said of him, any one of which would be dearer to Saʿd than red camels: "You are to me as Hārūn was to Mūsā, except that there is no prophet after me"; his giving ʿAlī the banner on the day of [[Ghazwat Khaybar|Khaybar]] as a man who loves Allāh and His Messenger and is loved by them; and his calling ʿAlī, [[Fāṭimah al-Zahrāʾ|Fāṭimah]], Ḥasan and Ḥusayn "my family".[^musl2404] Asked by Muʿāwiyah why he had not fought on his side, he said that he would not fight a man to whom the Messenger of Allāh ﷺ had said the words about Hārūn and Mūsā.[^b11.300]
+[[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ commanded Saʿd and said: "What has kept you from reviling Abū al-Turāb (ʿAlī)?" Saʿd answered that he would not, because of three things the Prophet ﷺ had said of him, any one of which would be dearer to Saʿd than red camels: "You are to me as Hārūn was to Mūsā, except that there is no prophet after me"; his giving ʿAlī the banner on the day of [[Ghazwat Khaybar|Khaybar]] as a man who loves Allāh and His Messenger and is loved by them; and his calling ʿAlī, [[Fāṭimah al-Zahrāʾ|Fāṭimah]], Ḥasan and Ḥusayn "my family".[^musl2404] Asked by Muʿāwiyah why he had not fought on his side, he said that he would not fight a man to whom the Messenger of Allāh ﷺ had said the words about Hārūn and Mūsā.[^b11.300]
 
 ## Reports and character
 Saʿd reported much from the Prophet ﷺ. Among those who reported from him were, of the Companions, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]], [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] and Jābir b. Samurah, and of the senior Followers Saʿīd b. al-Musayyab, Qays b. Abī Ḥāzim and others.[^i3.62] Two hundred and seventy ḥadīths are narrated from him, of which [[al-Bukhārī]] and [[Muslim]] agree on fifteen, al-Bukhārī alone has five and Muslim alone eighteen.[^s11.315] He told his son Muṣʿab: "My son, if you seek something, seek it with contentment, for wealth does not enrich one who has no contentment."[^s11.316] He is described as short, stout, thick-fingered, flat-nosed and hairy, and as dyeing with black.[^b11.302][^b11.303] [[al-Arqam b. Abī al-Arqam]] ﵁ left instructions that Saʿd should pray over him.[^i1.197]
@@ -155,6 +158,7 @@ The year 55 for his death is held by most and is judged the sound view; he had t
 [^s3.363]: *Subul al-Hudā*, 3:363.
 [^s3.365]: *Subul al-Hudā*, 3:365, from the ḥadīth of al-Zubayr and from Sunayd.
 [^s4.15]: *Subul al-Hudā*, 4:15.
+[^s4.375]: *Subul al-Hudā*, 4:375, from al-Wāqidī, from ʿĀʾishah.
 [^s5.56]: *Subul al-Hudā*, 5:56.
 [^s5.386]: *Subul al-Hudā*, 5:386.
 [^s5.401]: *Subul al-Hudā*, 5:401, from Ibn Isḥāq.
