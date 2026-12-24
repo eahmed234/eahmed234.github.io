@@ -64,6 +64,20 @@ each stage in a short section with its link:
 7. What it led to next, where the chapter says so.
 8. Disputes of date and number, after the story and not inside it.
 
+## topic
+
+One side of the Prophet ﷺ that the books treat in a run of chapters: his appearance, his character. Its source
+is **every** chapter on the pages named in `primary_source`, so its ledger is finished (`DONE`) only when the
+last of those pages has been read; pages left out of the list belong to another note.
+
+1. In the lead: what the reports agree on, in a few sentences a reader can picture.
+2. One section for each feature or quality, joining the chapters that belong together, not one per chapter.
+3. The Ṣaḥīḥayn's reports first, with the Companion who gave the description.
+4. Where descriptions differ, how the books reconcile them.
+5. Signs and marvels reported of him, each with the verdict on it beside it, a weak one called weak.
+6. A variant wording only where it changes the picture: a reader wants a page of about 2,000 to 3,000 words,
+   not every chain.
+
 ## group
 
 1. Who they are and where they lived; lineage.

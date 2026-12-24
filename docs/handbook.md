@@ -266,6 +266,7 @@ The heading `Chronological Master Index` is read by `site_nav.py` and linked fro
 | `group` | 39 | Lineage (*nasab*), territory, alliances (*ḥilf*), role in the Sīrah, members |
 | `place` | 36 | Topography, events at the place, linked to its `primary_event` |
 | `text` | 20 | Qurʾān sūrahs: overview, then an *asbāb al-nuzūl* table (āyah / Arabic / occasion / persons) |
+| `topic` | 2 | One side of the Prophet ﷺ (`Ṣifat al-Nabī`, `Khuluq al-Nabī`), from a run of chapters: a section per feature or quality |
 | `source` | 2 | `Subul al-Hudā war-Rashād.md`, `al-Iṣābah fī Tamyīz al-Ṣaḥābah.md` |
 | `index` | 1 | `The Sīrah.md` |
 

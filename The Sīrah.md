@@ -145,6 +145,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 
 ### The Prophet ﷺ
 - [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ — the Messenger of Allāh, to whom revelation came when he was forty; he stayed thirteen years in Makkah and ten in Madīnah[^bukh3851]
+- [[Ṣifat al-Nabī]] — entry in preparation
+- [[Khuluq al-Nabī]] — entry in preparation
 
 ### His forefathers, to ʿAdnān
 - [[Hāshim b. ʿAbd Manāf]] — great-grandfather of the Prophet ﷺ, first to break bread into broth for his people[^s1.239][^s1.268]
