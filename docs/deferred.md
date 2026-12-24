@@ -2509,3 +2509,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I8.250.01 — Asʿad's wife is headed «عميرة بنت سهيل» at 8:250 and «عميرة بنت سهل» at 8:78; reading taken: "ʿUmayrah bint Sahl", footnoted to 8:78
 - 2026-12-24 · verify · S 3:343 — whether «قال الحافظ والسيد: وهو الوجه» judges only the reading «أسعد» in the Ṣaḥīḥ or also the guardianship against Ibn Isḥāq's Muʿādh b. ʿAfrāʾ; reading taken: no verdict stated in the note
 - 2026-12-24 · fix · S12.52.02 — supersedes the rewrite line on this entry; reading taken: the note now reports, after the first year, that Ibn al-Jawzī places the death in the second
+
+## Khawwāt b. Jubayr
+- 2026-12-24 · verify · S4.62.01, S4.99.01 — Khawwāt's injury is placed at al-Rawḥāʾ (4:62), while he is sent back from al-Ṣafrāʾ (4:99; al-Iṣābah 2:291); reading taken: both, the fracture at al-Rawḥāʾ as "another account"
