@@ -2512,3 +2512,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Khawwāt b. Jubayr
 - 2026-12-24 · verify · S4.62.01, S4.99.01 — Khawwāt's injury is placed at al-Rawḥāʾ (4:62), while he is sent back from al-Ṣafrāʾ (4:99; al-Iṣābah 2:291); reading taken: both, the fracture at al-Rawḥāʾ as "another account"
+
+## Hāshim b. ʿAbd Manāf
+- 2026-12-24 · ledger · S1.262.01 — three lineages of Salmā's father (Muṣʿab, al-Zuhrī, Ibn Isḥāq); reading taken: all three, as printed
+- 2026-12-24 · ledger · S1.269.09 — whether al-Balādhurī's «والأول أثبت» is all that is his; reading taken: only that verdict is attributed to him
+- 2026-12-24 · ledger · S1.271.02 — whether «وأمهم عاتكة» includes Hāshim; reading taken: "their mother", of the siblings listed
+- 2026-12-24 · ledger · S1.271.12 — which age «وهذا أثبت» prefers; reading taken: twenty-five, the figure it follows
+- 2026-12-24 · ledger · S1.271.13 — where al-Balādhurī's words end; reading taken: the order of the brothers' deaths is his
