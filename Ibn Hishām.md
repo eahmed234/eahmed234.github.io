@@ -13,45 +13,55 @@ tags:
   - sirah
   - source
   - unverified
-kunya: "Abū Muḥammad; Jamāl al-Dīn"
+kunya: "Abū Muḥammad"
 nisbah: "al-Ḥimyarī al-Maʿāfirī"
 birth: "Born and raised in al-Baṣrah"
-death: "Died in Egypt"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, p. 145 n. 1, taḥqīq)"
+death: "218 AH (833 CE); 213 AH according to al-Suhaylī"
+death_place: "Egypt"
+role: "Transmitter and reviser of Ibn Isḥāq's Sīrah; authority in language and grammar"
+primary_source: "al-Bidāyah wa-l-Nihāyah, 14:235–236"
 ---
 
 # Ibn Hishām (عبد الملك بن هشام بن أيوب)
-*ʿAbd al-Malik b. Hishām — Narrator of the Sīrah from Ibn Isḥāq*
+*Transmitter and reviser of the Sīrah of Ibn Isḥāq*
 
-> [!NOTE] Sourcing
-> The identification below is from the critical apparatus of *[[Subul al-Hudā war-Rashād]]* at
-> **1:145 n. 1 (taḥqīq)**.
+**Abū Muḥammad ʿAbd al-Malik b. Hishām b. Ayyūb al-Ḥimyarī al-Maʿāfirī**,[^b14.235] also called Jamāl al-Dīn, was a historian learned in genealogies, the Arabic language and the reports of the Arabs.[^s1.145] He is known for the *Sīrah* that bears his name, *Sīrat Ibn Hishām*, which he transmitted from Ziyād b. ʿAbdillāh al-Bakkāʾī from its author, [[Ibn Isḥāq]].[^b14.236] He was an *imām* in language and grammar.[^b14.236]
 
-## 1. Identity
-**ʿAbd al-Malik b. Hishām b. Ayyūb al-Ḥimyarī al-Maʿāfirī, Abū Muḥammad, Jamāl al-Dīn** — described
-as a **historian** (*muʾarrikh*), *"learned in genealogies, in the language, and in the reports of the
-Arabs."*
+## Life
+He was born and grew up in al-Baṣrah[^s1.145] and later lived in Egypt. When al-Shāfiʿī came there, the two met and recited to each other much of the poetry of the Arabs.[^b14.236]
 
-He was **born and raised in al-Baṣrah**, and **died in Egypt**.
+## The *Sīrah*
+The book is ascribed to Ibn Hishām because he revised Ibn Isḥāq's work, adding to it and taking from it, setting parts of it right and supplying things that had been missed.[^b14.236] Its full title is *al-Sīrah al-Nabawiyyah*, and it is the best known of his books.[^s1.145]
 
-## 2. His Works
-The apparatus names:
-- ***al-Sīrah al-Nabawiyyah***, known as *Sīrat Ibn Hishām* — **which he narrated from
-  [[Ibn Isḥāq]]** (*rawāhu ʿan Ibn Isḥāq*).
-- ***al-Qaṣāʾid al-Ḥimyariyyah***, on the reports of Yemen and its kings in the Jāhiliyyah.
-- ***al-Tījān fī Mulūk Ḥimyar***, which he narrated from Asad b. Mūsā, from Ibn Sinān.
+His additions include reports taken from people he trusted. One concerns the killing of [[Abū ʿĀmir al-Ashʿarī]] ﵁ at [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|Awṭās]], which is not in al-Bakkāʾī's transmission of Ibn Isḥāq.[^s6.208] He also weighs the authenticity of poetry, noting for instance that most of those who knew poetry denied that certain verses were al-Zibriqān b. Badr's.[^s6.289] He explains words as well, such as *humazah*, one who reviles a man openly, and *lumazah*, one who finds fault with people secretly.[^s2.465]
 
-## 3. Use in This Vault
-His *Sīrah* appears in the reference lists of the fuller entries — **[[Ghazwat Badr al-Kubrā]]** and
-**[[Sariyyat Dūmat al-Jandal]]**. He is also cited in the matn on pre-Islamic Makkan authority:
-*"Ibn Hishām said: he prevailed over Makkah and the whole affair of Quraysh, and Quḍāʿah aided him"*
-(*Subul al-Hudā*, 1:125).
+On some points he differs from Ibn Isḥāq. For the expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]], Ibn Isḥāq named [[Abū Dharr al-Ghifārī]] ﵁ as the Prophet's ﷺ deputy over [[al-Madīnah al-Munawwarah|Madīnah]], while Ibn Hishām, like Muḥammad b. ʿUmar and [[Ibn Saʿd]], named [[ʿUthmān b. ʿAffān]] ﵁.[^s5.175]
 
-> [!NOTE] What the Book Does Not Say
-> The apparatus gives no death year, and says nothing about his editorial method or about what he
-> omitted from Ibn Isḥāq's original. Those matters are left unstated here rather than supplied from
-> elsewhere.
+The scholar Abū Dharr Muṣʿab b. Muḥammad al-Khushanī dictated a commentary on the *Sīrah* of Ibn Hishām.[^s1.4]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 145 n. 1 (taḥqīq).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 125 (cited in the matn).
+## Other works
+His other books include:[^s1.145]
+
+- *al-Qaṣāʾid al-Ḥimyariyyah*, on the reports of Yemen and its kings in the Jāhiliyyah;
+- *al-Tījān fī Mulūk Ḥimyar*, which he narrated from Asad b. Mūsā, from Ibn Sinān, from Wahb b. Munabbih;
+- *Sharḥ mā waqaʿa fī ashʿār al-siyar min al-gharīb*, an explanation of the rare words in the poems of the *sīrah* works.
+
+In *al-Tījān* he relates, for example, that the house of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁, where the Prophet ﷺ lodged on arriving in Madīnah, had been built by the first Tubbaʿ.[^s3.274]
+
+## Death
+[[Ibn Kathīr]] holds that the sound view is that Ibn Hishām died in 218 AH (833 CE).[^b14.189] According to Ibn Yūnus, he died in Egypt on 13 Rabīʿ al-Ākhir of that year.[^b14.236] [[al-Suhaylī]] put his death in 213 AH.[^b14.189][^b14.236]
+
+## References
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr.
+
+[^s1.4]: *Subul al-Hudā*, 1:4.
+[^s1.145]: *Subul al-Hudā*, 1:145 n. 1 (taḥqīq).
+[^s2.465]: *Subul al-Hudā*, 2:465.
+[^s3.274]: *Subul al-Hudā*, 3:274, also from Ibn Isḥāq in *al-Mubtadaʾ*.
+[^s5.175]: *Subul al-Hudā*, 5:175.
+[^s6.208]: *Subul al-Hudā*, 6:208.
+[^s6.289]: *Subul al-Hudā*, 6:289.
+[^b14.189]: *al-Bidāyah wa-l-Nihāyah*, 14:189–190.
+[^b14.235]: *al-Bidāyah wa-l-Nihāyah*, 14:235.
+[^b14.236]: *al-Bidāyah wa-l-Nihāyah*, 14:236.
