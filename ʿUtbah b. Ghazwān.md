@@ -1,11 +1,9 @@
 ---
 title: ʿUtbah b. Ghazwān
-arabic: عتبة بن غزوان المازني
+arabic: عتبة بن غزوان
 aliases:
   - Utbah ibn Ghazwan
-  - Abū ʿAbdillāh
   - ʿUtbah b. Ghazwān al-Māzinī
-  - Founder of Basra
 type: person
 tags:
   - person
@@ -16,62 +14,92 @@ tags:
   - conqueror
   - basra
   - unverified
-birth: ~40 BH (583 CE)
-death: 17 AH (638 CE, Maʿdin Banī Sulaym on the pilgrimage route, aged 57)
-kunya: Abū ʿAbdillāh
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 307, 368, 403; vol. 6, pp. 13, 16–17); [[al-Iṣābah]] (vol. 4, pp. 363–364, no. 5427)"
+nisbah: al-Māzinī
+confederacy: Banū ʿAbd Shams or Banū Nawfal
+children:
+  - Ghazwān
+death_hijri: "Disputed: 14, 15, 16, 17 or 20 AH, or before 17"
+death_place: "On the road: at Maʿdin Banī Sulaym or at Baṭn Nakhlah"
+role: Governor of al-Baṣrah
+battles:
+  - "[[Ghazwat Badr al-Kubrā]]"
+  - The campaigns after Badr
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:363–364, no. 5427)"
 ---
 
-# ʿUtbah b. Ghazwān (عتبة بن غزوان المازني) ﵁
-*Abū ʿAbdillāh al-Māzinī — The Seventh Convert in Islam, Badri Veteran, Founder and Governor of Basra*
+# ʿUtbah b. Ghazwān (عتبة بن غزوان) ﵁
 
-> [!NOTE] Scholarly Provenance & Primary Sources
-> Anchored strictly in *Subul al-Hudā war-Rashād* (vol. 2, pp. 307, 368, 403; vol. 6, pp. 13, 16–17) and *al-Iṣābah fī Tamyīz al-Ṣaḥābah* by al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī (vol. 4, pp. 363–364, no. 5427).
+*Early Muslim, veteran of Badr, and the first to lay out al-Baṣrah*
 
----
+ʿUtbah b. Ghazwān b. Jābir b. Wahb al-Māzinī ﵁ was one of the earliest Muslims, an emigrant to [[Abyssinia|al-Ḥabashah]] and [[al-Madīnah al-Munawwarah|Madīnah]] who fought at Badr.[^i4.363][^i4.364] Under [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ he was the first to lay out al-Baṣrah, and he governed it.[^b9.641][^musl2967] He was an ally (*ḥalīf*) of Banū ʿAbd Shams, or of Banū Nawfal.[^i4.363] He was tall and handsome.[^i4.364]
 
-## 1. Lineage & Confederacies
+## Islam and emigration
 
-He is **ʿUtbah b. Ghazwān b. Jābir b. Wahb al-Māzinī** (from Banū Māzin b. Manṣūr of Qays ʿAylān), kunya **Abū ʿAbdillāh** (*al-Iṣābah*, 4:363; *Subul al-Hudā*, 2:307). 
+ʿUtbah was among the first foremost Muslims (*al-sābiqūn al-awwalūn*).[^i4.364] He spoke of himself as the seventh of seven with the Messenger of Allāh ﷺ, at a time when they had no food but the leaves of trees, until the corners of their mouths became sore.[^musl2967] Another enumeration of the early converts counts him eleventh.[^s2.307]
 
-In Makkah, his house was confederate (*ḥalīf*) to **Banū ʿAbd Shams** (or Banū Nawfal) of **[[Quraysh]]** (*al-Iṣābah*, 4:363). Physically, he was noted for being tall and exceptionally handsome (*ṭawīlan jamīlan*) (*al-Iṣābah*, 4:364).
+He emigrated to al-Ḥabashah.[^i4.364] He is named among those who came back from there,[^s2.368] and also in the register of the second emigration.[^s2.403] He then emigrated to Madīnah, with [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵁ as his travelling companion.[^i4.364] In the [[al-Muʾākhāh|brotherhood]], the pairing was between him and Muʿādh b. Māʿiṣ (it is also said Nāʿiṣ).[^s3.366]
 
----
+## With the Prophet ﷺ
 
-## 2. Early Conversion & The Seventh Man in Islam
+On the [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|expedition of ʿUbaydah b. al-Ḥārith to Baṭn Rābigh]], ʿUtbah and al-Miqdād fled from the unbelievers to the Muslims.[^s6.13]
 
-ʿUtbah embraced Islam at the very dawn of Prophethood in Makkah, being the seventh or eleventh man to accept the faith (*Subul al-Hudā*, 2:307; *al-Iṣābah*, 4:364). 
+He was one of the eight [[al-Muhājirūn|Muhājirūn]] sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Baṭn Nakhlah]].[^s6.16] At Buḥrān, above al-Furʿ, he and [[Saʿd b. Abī Waqqāṣ]] ﵁ lost the camel on which they took turns riding.[^s6.17] The Messenger of Allāh ﷺ later refused to accept ransom for two captives until the two of them arrived, fearing for their safety.[^s6.19]
 
-Imām Muslim recorded from his own sermon in Basra:
-> «لَقَدْ رَأَيْتُنِي سَابِعَ سَبْعَةٍ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ، مَا لَنَا طَعَامٌ إِلَّا وَرَقُ الشَّجَرِ، حَتَّى قَرِحَتْ أَشْدَاقُنَا!»
-> *"I indeed saw myself as the seventh of seven with the Messenger of Allāh ﷺ, having no food except tree leaves, until the sides of our mouths developed sores!"* (*Ṣaḥīḥ Muslim*; *al-Iṣābah*, 4:364).
+He was present at [[Ghazwat Badr al-Kubrā|Badr]] and the campaigns that followed it.[^i4.364]
 
-He participated in both migrations to Abyssinia (**[[al-Hijrah ilā al-Ḥabashah]]**) (*Subul al-Hudā*, 2:368, 403; *al-Iṣābah*, 4:364).
+According to a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the verse "Do not drive away those who call upon their Lord morning and evening" ([[Sūrat al-Anʿām|al-Anʿām]]: 52) came down about ʿUtbah's *mawlā* Saʿd, about Saʿd the *mawlā* of [[Ḥāṭib b. Abī Baltaʿah|Ḥāṭib]], and about Ḥāṭib and ʿUtbah.[^i3.78]
 
----
+## Al-Baṣrah
 
-## 3. The Hijrah & Early Expeditions
+ʿUmar appointed him to a command in the conquests, and he laid out al-Baṣrah and made further conquests.[^i4.364] According to al-Madāʾinī, ʿUmar sent him there in the year 14 AH to settle it with the Muslims who were with him and to cut off the supplies of the Persians in al-Madāʾin and its districts. According to Sayf, al-Baṣrah became a garrison city only in Rabīʿ of the year 16, and [[Saʿd b. Abī Waqqāṣ|Saʿd]] sent ʿUtbah there from al-Madāʾin on ʿUmar's order.[^b9.639] It is also reported that he set out with three hundred and some ten men, was joined by Bedouins until he had five hundred, and settled there in Rabīʿ al-Awwal of the year 14, when the place was called the land of al-Hind. The lord of al-Furāt then rode against him with four thousand horsemen; ʿUtbah's men killed the Persians to the last man and captured their commander.[^b9.639] ʿUmar's letter to him on sending him out included the instruction to call people to Allāh, accepting from those who answered and requiring the *jizyah* of those who refused.[^b9.640] ʿUtbah conquered al-Ubullah in Rajab or Shaʿbān of the year 14.[^b9.641]
 
-Having returned to Makkah from Abyssinia, ʿUtbah was initially prevented from emigrating freely to Madīnah. 
+When al-ʿAlāʾ b. al-Ḥaḍramī's army was cut off in Fāris, ʿUmar ordered ʿUtbah to send help.[^b10.55] He called out the Muslims, and a force of twelve thousand under Abū Sabrah b. Abī Ruhm rescued those who were stranded and returned to him at al-Baṣrah.[^b10.56]
 
-During the expedition of **[[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh]]** in Shawwāl one AH, ʿUtbah and **[[al-Miqdād b. ʿAmr]]** ﵁ marched out within the ranks of the Quraysh polytheists as a subterfuge; as soon as the Muslim detachment engaged the polytheists, the two dramatically defected across the lines to join the Muslims and returned to Madīnah (*al-Iṣābah*, 4:364; *Subul al-Hudā*, 6:13).
+His *mawlā* Suwayd was with him during his governorship.[^i3.223]
 
-In Rajab two AH, ʿUtbah was assigned to **[[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah]]**, alternating on a camel with **[[Saʿd b. Abī Waqqāṣ]]** ﵁ (*Subul al-Hudā*, 6:16–17). When their camel strayed at Buḥrān, both spent two days searching for it and missed the engagement, returning safely to Madīnah (*Subul al-Hudā*, 6:17; *al-Iṣābah*, 4:364).
+### His sermon
 
-He witnessed **[[Ghazwat Badr al-Kubrā]]**, **[[Ghazwat Uḥud]]**, and all subsequent campaigns alongside the Messenger of Allāh ﷺ (*al-Iṣābah*, 4:364).
+As governor of al-Baṣrah, ʿUtbah addressed the people.[^musl2967] He warned them that the world had announced its end and that they were moving to an abode that would not pass away, so they should move with the best of what they had. He said it had been mentioned to them that a stone thrown from the brink of Jahannam falls for seventy years without reaching the bottom, yet it would be filled; and that the distance between two leaves of the gates of Paradise is a journey of forty years, yet a day would come when it would be crowded. He recalled the hunger of the early days, and how he had split a cloak with Saʿd b. Mālik so that each wore half.[^musl2967] Saʿd b. Mālik is Saʿd b. Abī Waqqāṣ.[^musl2967b] Now, he said, each of them had become governor of a garrison city, and he sought refuge with Allāh from being great in his own eyes and small with Allāh. Every prophethood, he said, had changed by stages until it ended in kingship, and they would come to know and try the governors after his generation.[^musl2967]
 
----
+## Narration
 
-## 4. Foundation of Basra, Asceticism & Demise
+He narrated from the Prophet ﷺ, and his ḥadīth is in *Ṣaḥīḥ Muslim* and the *Sunan* collections.[^i4.364] His son Ghazwān also transmitted from him the Prophet's ﷺ words, "Whoever lies about me deliberately, let him take his seat in the Fire".[^i4.364]
 
-During the Caliphate of **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, Caliph ʿUmar dispatched ʿUtbah b. Ghazwān to the southern Iraqi front. ʿUtbah conquered the region of al-Ubullah and surveyed and laid out the garrison metropolis of **Basra** (*ikhtaṭṭa al-Baṣrah*), building its first mosque of reeds and establishing the Muslim administration (*al-Iṣābah*, 4:364).
+## Death
 
-Despite governing a rich province, ʿUtbah preserved the ascetic rigor of the early Makkan period. Fearing the allure of worldly power, he traveled to Madīnah to petition Caliph ʿUmar to relieve him of the governorship (*yastaʿfīhi min al-imārah*); ʿUmar refused and ordered him to return to his post (*al-Iṣābah*, 4:364). 
+ʿUtbah came to ʿUmar asking to be relieved of the governorship, but ʿUmar refused.[^i4.364] In one account, this was at the pilgrimage, after ʿUtbah had obtained leave to make the ḥajj and had left Abū Sabrah in charge of al-Baṣrah; ʿUmar adjured him to return to his post.[^b10.56][^b10.57] ʿUtbah prayed to Allāh and died on the road.[^i4.364][^b10.57] In the report about Suwayd, his prayer was, "O Allāh, do not return me to it", and Suwayd went back to inform ʿUmar of his death.[^i3.223] ʿUmar grieved for him, praised him well, and appointed [[al-Mughīrah b. Shuʿbah]] ﵁ over al-Baṣrah after him.[^b10.57]
 
-On his return journey, ʿUtbah supplicated Allāh not to return him to worldly governance. He passed away on the road at **Maʿdin Banī Sulaym** in the year seventeen AH (or twenty AH) at the age of fifty-seven (*al-Iṣābah*, 4:364).
+## Disputed points
 
----
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades the chain of Ghazwān's report from his father as containing ʿAbd al-Raḥmān b. ʿAmr b. Naḍlah, an abandoned (*matrūk*) narrator.[^i4.364]
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 307, 368, 403; vol. 6, pp. 13, 16–17.
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 363–364, no. 5427 (*ʿUtbah b. Ghazwān*).
+The year of his death is given as 14 AH, and also as 15, 17 or 20.[^b9.642] Other reports give 16,[^i3.223] or 17, with 20 or an earlier date also mentioned.[^i4.364] As for the place, it is given as Maʿdin Banī Sulaym[^i4.364] and as Baṭn Nakhlah, on his way back from the ḥajj.[^b10.57] He is said to have lived fifty-seven years;[^i4.364] another account says that he had passed fifty, and it is said that he reached sixty.[^b9.642]
+
+## References
+
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^musl2967]: *Ṣaḥīḥ Muslim*, no. 2967.
+[^musl2967b]: *Ṣaḥīḥ Muslim*, no. 2967, editor's note (taḥqīq).
+[^s2.307]: *Subul al-Hudā*, 2:307.
+[^s2.368]: *Subul al-Hudā*, 2:368.
+[^s2.403]: *Subul al-Hudā*, 2:403.
+[^s3.366]: *Subul al-Hudā*, 3:366.
+[^s6.13]: *Subul al-Hudā*, 6:13.
+[^s6.16]: *Subul al-Hudā*, 6:16, from Ibn Isḥāq and Abū ʿUmar.
+[^s6.17]: *Subul al-Hudā*, 6:17.
+[^s6.19]: *Subul al-Hudā*, 6:19.
+[^i3.78]: *al-Iṣābah*, no. 3241 (3:78), from the *Tafsīr* of ʿAbd al-Ghanī b. Saʿīd al-Thaqafī.
+[^i3.223]: *al-Iṣābah*, no. 3739 (3:223).
+[^i4.363]: *al-Iṣābah*, no. 5427 (4:363).
+[^i4.364]: *al-Iṣābah*, no. 5427 (4:364).
+[^b9.639]: *al-Bidāyah wa-l-Nihāyah*, 9:639, from al-Madāʾinī (through Ibn Jarīr), Sayf and al-Shaʿbī.
+[^b9.640]: *al-Bidāyah wa-l-Nihāyah*, 9:640, from al-Madāʾinī.
+[^b9.641]: *al-Bidāyah wa-l-Nihāyah*, 9:641.
+[^b9.642]: *al-Bidāyah wa-l-Nihāyah*, 9:642.
+[^b10.55]: *al-Bidāyah wa-l-Nihāyah*, 10:55.
+[^b10.56]: *al-Bidāyah wa-l-Nihāyah*, 10:56.
+[^b10.57]: *al-Bidāyah wa-l-Nihāyah*, 10:57.
