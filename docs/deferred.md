@@ -2858,3 +2858,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abyssinia
 - 2026-12-24 · rewrite · S2.389.09 — «عمارة بن الوليد» is unvowelled; the two ledgers of the page and the notes differ (ʿUmārah / ʿAmmārah, the latter in al-Hijrah ilā al-Ḥabashah); reading taken: ʿUmārah
 - 2026-12-24 · rewrite · S2.364.05 / S2.369.12 — the port is printed «الشعيبية» in the text and «الشعيبة» in the gharīb; reading taken: al-Shuʿaybiyyah, as in the narrative
+
+## al-Masjid al-Ḥarām
+- 2026-12-24 · ledger · M1333.04 — «زمن زيد بن معاوية» as printed; reading taken: the name kept as printed, and a note need not name him
+- 2026-12-24 · fix · S 2:319 — the narrator is printed «سليمان بن خيثمة», and may be a reversal of the name; reading taken: the footnote gives it as printed, Sulaymān b. Khaythamah
