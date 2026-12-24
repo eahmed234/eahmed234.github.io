@@ -1,6 +1,6 @@
 # Asmāʾ bint Abī Bakr — reports in the Ṣaḥīḥayn
 
-- pages read: K 1434, 1796, 2620, 2979, 3828, 3905, 3907, 5224, 5388, 5469; M 1003, 1236, 2146, 2182
+- pages read: K 1434, 1679, 1796, 2620, 2979, 3828, 3905, 3907, 5224, 5388, 5469; M 1003, 1236, 1291, 2146, 2182
 - taḥqīq: editor's note on M 1003.
 - feeds: Asmāʾ bint Abī Bakr
 - skipped: the rest of K 3905 (ledgered elsewhere); the birth of ʿAbdullāh in K 5469 and M 2146 where already ledgered (K3909, M2146.01); repeated wordings.
@@ -103,6 +103,10 @@ Asmāʾ: they set out in *iḥrām*; the Messenger of Allāh ﷺ told those with
 ### K1796.01 · matn · plain
 > صلى الله على محمد، لقد نزلنا معه ها هنا ونحن يومئذ خفاف، قليل ظهرنا قليلة أزوادنا، فاعتمرت أنا وأختي عائشة والزبير وفلان وفلان
 Asmāʾ, whenever she passed al-Ḥajūn: "May Allāh bless Muḥammad; we halted with him here when we were lightly laden, with few mounts and little provision; I made ʿumrah, and my sister ʿĀʾishah, al-Zubayr and so-and-so."
+
+### K1679.01 · matn · plain
+> قالت: فارتحلوا، فارتحلنا ومضينا، حتى رمت الجمرة، ثم رجعت فصلت الصبح في منزلها، فقلت لها: يا هنتاه، ما أرانا إلا قد غلسنا، قالت: يا بني، إن رسول الله صلى الله عليه وآله وسلم أذن للظعن
+(Her freedman ʿAbdullāh:) on the night of Jamʿ at al-Muzdalifah she prayed until the moon had set, then set out, threw at the *jamrah* and returned to pray the dawn prayer in her lodging; when he said they had come in the dark, she said: "My son, the Messenger of Allāh ﷺ gave leave to the women."
 
 ## Zayd b. ʿAmr
 
