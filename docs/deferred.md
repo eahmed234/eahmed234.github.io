@@ -2705,3 +2705,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.280.04 — «وأمهم ماوية» does not say whom "their" covers; reading taken: apparently Kaʿb, ʿĀmir and Sāmah, no wider.
 - 2026-12-24 · ledger · S1.280.08 — the pronouns of «كان جشم عبدا للؤي حضنه فغلب عليه» are not explicit; reading taken: Jusham was Luʾayy's slave, al-Ḥārith's descendants are called Jusham, and the name came from that slave's fostering.
 - 2026-12-24 · rewrite · S1.280.04 — whom «وأمهم ماوية» covers is not stated; reading taken: Māwiyah is named only as Kaʿb's mother (1:278).
+## Murrah b. Kaʿb
+- 2026-12-24 · ledger · S1.278.02 — «وتميم، رهط أبي بكر الصديق، وطلحة» is probably a misprint for «تيم» (other pages give their line through Taym b. Murrah); reading taken: the name as printed, Tamīm
+- 2026-12-24 · ledger · S1.278.04 — «وأمهما البارقة» is dual after three sons are named; reading taken: "the mother of two of them", neither pair identified
+- 2026-12-24 · ledger · S1.277.20 — Kilāb's mother is Hind (or Nuʿm) bint Surayr at 1:277, but Daʿd bint Shurayd, or Daʿd as Hind's mother, at 6:403; reading taken: both reported
