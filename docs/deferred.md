@@ -2904,3 +2904,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S6.346.07 — «وشعارنا مقدما» may name the watchword or ask that it be in front; reading taken: the watchword *muqaddam*
 - 2026-12-24 · verify · K4280.44 — al-Bukhārī has Khālid ordered to enter Makkah from Kadāʾ, the upper part; *Subul* 5:227 has him ordered to enter from al-Līṭ, the lower; reading taken: both, the Ṣaḥīḥ first, the other as another account
 - 2026-12-24 · fix · K 4280 — ledger has no entry for the order of the tribes passing before Abū Sufyān (Ghifār, Juhaynah, Saʿd b. Hudhaym, then Sulaym); reading taken: the order as printed, *Subul* 5:219's "Sulaym first" as another account
+## Sūrat al-Baqarah
+- 2026-12-24 · rewrite · S3.144.04 — al-Ṭībī's «والسورة والمعراج كان بمكة» may mean a sūrah other than al-Baqarah; reading taken: left out; the note does not call the sūrah Makkan or Madinan in prose and gives ʿĀʾishah's report (K4993) instead
+- 2026-12-24 · verify · S3.380.02 — the subject of «ثم قرأ» after «قال عدو اليهود من الملائكة» can be read as the Prophet ﷺ or as ʿAbdullāh b. Salām; reading taken: "2:97 was then recited", no reciter named
+- 2026-12-24 · verify · S8.465.03–04 — Ibn Masʿūd's words at the cleft in al-Ṣafā stand in the chapter on the Farewell Pilgrimage, but the page does not clearly date them to it; reading taken: the note gives no occasion
+- 2026-12-24 · fix · S 3:377 — the report of the Jews seeking victory through the Prophet ﷺ uses the wording of al-Baqarah 89 but the page names no verse and does not say it came down about them; reading taken: the report is given without a verse number
