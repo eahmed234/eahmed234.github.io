@@ -2137,3 +2137,16 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · I1.346.10 — the print has «ابنه الأصبغ» (read as «ابنة») and gives no speaker for «أن تزوج»; reading taken: the words are quoted after the letter with no speaker named
 - 2026-12-24 · rewrite · I1.156.01, I8.56.02 — the entry is in *al-Iṣābah*'s third section (no report that he met or saw the Prophet ﷺ), while the old note and hub treated him as a Companion; reading taken: `sahabi` tag and ﵁ removed from the note and its hub line
+
+## Shuraḥbīl b. Ḥasanah
+
+- 2026-12-24 · ledger · I3.265.04 — «وأبو عبد الله بن المطاع» looks like a slip for «وأبوه عبد الله»; reading taken: print kept; descent from al-Muṭāʿ upwards only, father's name not stated
+- 2026-12-24 · ledger · I3.266.01 — unclear whether his early Islam and the emigrations continue the «ويقال» report; reading taken: separate plain entry, with a note
+- 2026-12-24 · ledger · I3.266.06 — «ابناه» is followed by three names; reading taken: the three narrated from him, without saying which are his sons
+- 2026-12-24 · ledger · I3.266.12 — «الذي افتتح طبرية» is a broken sentence; reading taken: said of Shuraḥbīl, attributed to Ibn Zabr
+- 2026-12-24 · ledger · S11.385.02 — *Subul* prints «عبد الله بن المطاع بن عبيد الله» and «لنبي زهرة»; reading taken: the entry keeps «ʿUbaydillāh» and reads "Banū Zuhrah"
+- 2026-12-24 · ledger · B10.077.02 — al-Bidāyah gives «المطاع بن قطن», against the longer line at *al-Iṣābah* 3:265; reading taken: each as printed
+- 2026-12-24 · rewrite · I3.265.09–I3.266.02 — the settling in Banū Zurayq and the deaths of Sufyān may belong to the «ويقال» report; reading taken: told as "in the same account" after the report
+- 2026-12-24 · verify · I3.266.02 — same point; reading taken now: the settling in Banū Zurayq is told as part of "the account of Sufyān"
+- 2026-12-24 · verify · B9.543.93 — whether «ويقال» opening the passage on where the commanders encamped also covers Shuraḥbīl in al-Urdunn; reading taken: "it is said"
+- 2026-12-24 · fix · I3.266.09 — whether «ويقال» before the same-day plague clause also covers the age of sixty-seven; reading taken: "He is said to have been sixty-seven"
