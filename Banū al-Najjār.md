@@ -25,7 +25,7 @@ notable_members:
   - "[[Ḥassān b. Thābit]]"
   - "[[Muʿawwidh b. ʿAfrāʾ]]"
   - "[[Nusaybah bint Kaʿb]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (1:262–263, 530; 2:120–121; 3:272–276)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:262–263, 530; 2:120–121; 3:273–276)"
 ---
 
 # Banū al-Najjār (بنو النجار)
@@ -49,7 +49,7 @@ When the Prophet ﷺ was six, his mother [[Āminah bint Wahb]] took him to visit
 
 ## The pledges of al-ʿAqabah
 
-In one report from [[Ibn Isḥāq]], two of the six men of al-Khazraj at the [[Bayʿat al-ʿAqabah al-Ūlā|first meeting of al-ʿAqabah]] were of Banū al-Najjār: Abū Umāmah [[Asʿad b. Zurārah]] ﵁ and ʿAwf b. al-Ḥārith, Ibn ʿAfrāʾ.[^s3.194] At the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge]] he was the *naqīb* of Banū al-Najjār.[^s3.204] Abū Ayyūb was also present at al-ʿAqabah,[^i2.200] as was [[Ubayy b. Kaʿb]] ﵁ at the second.[^i1.181]
+In one report from [[Ibn Isḥāq]], two of the six men of al-Khazraj at the [[Bayʿat al-ʿAqabah al-Ūlā|first meeting of al-ʿAqabah]] were of Banū al-Najjār: Abū Umāmah [[Asʿad b. Zurārah]] ﵁ and ʿAwf b. al-Ḥārith, Ibn ʿAfrāʾ.[^s3.194] At the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge]] Asʿad was the *naqīb* of Banū al-Najjār.[^s3.204] Abū Ayyūb was also present at al-ʿAqabah,[^i2.200] as was [[Ubayy b. Kaʿb]] ﵁ at the second.[^i1.181]
 
 ## The arrival of the Prophet ﷺ
 
@@ -57,7 +57,7 @@ The Prophet ﷺ first stayed fourteen nights in the upper part of Madīnah among
 
 In another report he said that he would alight with the maternal uncles of ʿAbd al-Muṭṭalib, to honour them by it. As he passed Banū ʿAdī b. al-Najjār, Abū Salīṭ and Ṣirmah b. Abī Anas asked him to stop with them as his maternal uncles. He told them to let his mount go, for it was under command. Their leading men rose to him in their quarter, and the animal went on and knelt at the door of what became his mosque.[^s3.273] When he had alighted with Abū Ayyūb, girls of the clan came out beating tambourines and singing, "We are girls of Banū al-Najjār; how good a neighbour is Muḥammad", and he told them that he loved them.[^s3.274]
 
-[[Zayd b. Thābit]] ﵁ related that among Banū Mālik b. al-Najjār not a night passed without three or four of them taking food in turns to the door of the Messenger of Allāh ﷺ.[^s3.275] Abū Qays Ṣirmah b. Abī Anas of Banū ʿAdī b. al-Najjār celebrated in verse the Islam that Allāh had given them and the Prophet's ﷺ coming to stay among them.[^s3.276]
+[[Zayd b. Thābit]] ﵁ related that among Banū Mālik b. al-Najjār not a night passed without three or four of them taking food in turns to the door of the Messenger of Allāh ﷺ, until he moved from the house of Abū Ayyūb, where he had stayed seven months.[^s3.275] Abū Qays Ṣirmah b. Abī Anas of Banū ʿAdī b. al-Najjār celebrated in verse the Islam that Allāh had given them and the Prophet's ﷺ coming to stay among them.[^s3.276]
 
 ## The site of the mosque
 
