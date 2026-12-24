@@ -2198,3 +2198,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I5.535.10 — «المبذر» among the children (perhaps a misprint; al-Bukhārī names a son al-Mundhir); reading taken: both kept, al-Mubadhdhir as printed
 - 2026-12-24 · rewrite · K5637 — whether the woman in the fort of Banū Sāʿidah is the Jawniyyah of K5255; reading taken: told on Sahl's authority, neither identified with it nor called another occasion
 - 2026-12-24 · rewrite · S11.226.01 — the man sent is printed «أبا أسد»; reading taken: only Qatādah's report naming Abū Usayd is used
+
+## Abū Saʿīd al-Khudrī
+
+- 2026-12-24 · ledger · I3.66.02 — a closing bracket after «أحداث الصحابة» with no opening one in view (the editors: missing from ms J); reading taken: the words are cited as matn
+- 2026-12-24 · ledger · I3.66.09 — Hind's report from her uncle breaks off at the foreleg of a sheep and is not finished in the entry; reading taken: only the visit and the food set before the Prophet ﷺ
+- 2026-12-24 · fix · M 1116 — ledger has no entry for the other narrations' dates («لثمان عشرة خلت», «في ثنتي عشرة», «لسبع عشر أو تسع عشرة»); reading taken: the note gives sixteen, with the others in parentheses

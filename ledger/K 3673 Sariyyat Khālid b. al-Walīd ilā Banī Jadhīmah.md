@@ -2,7 +2,7 @@
 
 - pages read: K 3673 (5:8), K 4339 (5:160–161), K 7189 (9:73–74), M 2541 (4:1967–1968), each report in full.
 - taḥqīq: M 2541 has one editor's note (a gloss of «نصيف»), not ledgered.
-- feeds: Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah, Khālid b. al-Walīd, ʿAbd al-Raḥmān b. ʿAwf, ʿAbdullāh b. ʿUmar
+- feeds: Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah, Khālid b. al-Walīd, ʿAbd al-Raḥmān b. ʿAwf, ʿAbdullāh b. ʿUmar, Abū Saʿīd al-Khudrī
 - skipped: isnāds (except the narrating Companion); the chapter heading printed after K 4339.
 - unsettled: none in these reports. (K3673.01 — *Subul* 6:203 gives the account of the quarrel as al-Bukhārī's; the quarrel is in M 2541, not in K 3673 as printed.)
 
