@@ -2264,3 +2264,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I7.146.03 — «فأحرز أموالهما» has a singular verb with a dual object; reading taken: "their property was secured", no subject named
 - 2026-12-24 · ledger · I7.146.05 — «سيل مهرور» is likely a misprint; reading taken: the name is kept as printed, Mahrūr
 - 2026-12-24 · ledger · I7.146.07 — the page does not mark whether the reason for the error is al-Rushāṭī's or Ibn Ḥajar's; reading taken: stated with no speaker named
+
+## Buraydah b. al-Ḥuṣayb
+- 2026-12-24 · ledger · I1.418.05 — it is unmarked whether «وسكن البصرة لما فتحت» falls under the preceding «قيل»; reading taken: stated plainly, as the author's
+- 2026-12-24 · ledger · I1.418.08–09 — it is unmarked where Abū ʿAlī al-Ṭūsī's words end; reading taken: only the name and byname (I1.418.07) are given as al-Ṭūsī's
