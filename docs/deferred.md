@@ -2582,3 +2582,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.269.02 — no page read states that Fāṭimah bint Asad was Abū Ṭālib's wife; reading taken: she is given as the mother of ʿAlī and his brothers, and the Prophet's ﷺ words on her kindness after Abū Ṭālib
 - 2026-12-24 · ledger · I8.424.01 — «أولاد طالب بن أبي طالب» looks like a slip for «أولاد أبي طالب»; reading taken: the print
 - 2026-12-24 · rewrite · S11.116.01 / I8.423.01 — *Subul* gives Abū Ṭālib two daughters, *al-Iṣābah* also has Umm Ṭālib; reading taken: two named, Umm Ṭālib "also recorded", no verdict
+## Yāsir b. ʿĀmir
+
+- 2026-12-24 · ledger · I6.500.12 — the doubled «وزاد» and which report the addition belongs to; reading taken: an addition in the report of Ibn al-Kalbī from Abū Ṣāliḥ from Ibn ʿAbbās
+- 2026-12-24 · ledger · I6.500.14 — whether «ورمى عبد الله» is active or passive; reading taken: "was shot at (or thrown), and fell", no doer named
+- 2026-12-24 · rewrite · I4.473.02 — the nasab has a garbled link («بأمّ») and a bracketed part missing from one manuscript; reading taken: the nasab is given as far as ʿAwf, then "of ʿAns"
+- 2026-12-24 · verify · I6.500, S 2:360 — whether the frontmatter tags `shahid`/`martyr` may stand for Yāsir: the pages say he died under the torment and call only Sumayyah a martyr; reading taken: both tags removed

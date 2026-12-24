@@ -3,56 +3,52 @@ title: Yāsir b. ʿĀmir
 arabic: ياسر بن عامر العنسي
 aliases:
   - Yāsir
-  - Abū ʿAmmār
 type: person
 tags:
   - person
   - sahabi
-  - shahid
-  - martyr
   - makkan_era
   - persecution
   - unverified
-kunya: Abū ʿAmmār
-death: "Died under torture, Makkah, before the Hijrah"
+nisbah: al-ʿAnsī
+confederacy: "Confederate of [[Banū Makhzūm]]"
+death: "Under torture, in Makkah"
 spouse: "[[Sumayyah bint Khayyāṭ|Sumayyah]] ﵂"
-children: "[[ʿAmmār b. Yāsir]] ﵁, ʿAbdullāh b. Yāsir"
-relation: "An ally (ḥalīf) of Banū Makhzūm, from Yemen"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, p. 360); [[al-Iṣābah]] (vol. 6, p. 500, no. 9230)"
+children:
+  - "[[ʿAmmār b. Yāsir]] ﵁"
+  - ʿAbdullāh b. Yāsir ﵁
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (6:500, no. 9230); [[Subul al-Hudā war-Rashād]] (2:360)"
 ---
 
 # Yāsir b. ʿĀmir (ياسر بن عامر العنسي)
-*Abū ʿAmmār — Tortured to Death in Makkah for Refusing to Renounce Islam*
+*The father of ʿAmmār, who died under torture in Makkah*
 
-## 1. Origin
-Al-Iṣābah gives his fuller identity: **Yāsir al-ʿAnasī**, an ally (*ḥalīf*) of **Āl Makhzūm**, who came
-to Makkah from Yemen and allied himself with **Abū Ḥudhayfah b. al-Mughīrah**. Abū Ḥudhayfah married
-him to a slave-woman of his named **[[Sumayyah bint Khayyāṭ|Sumayyah]]**, who bore him
-**[[ʿAmmār b. Yāsir|ʿAmmār]]** — after which Abū Ḥudhayfah freed him. *"Yāsir and his son ʿAmmār were
-among those who were first to Islam"* (*al-Iṣābah*, 6:500, no. 9230).
+Yāsir b. ʿĀmir al-ʿAnsī, the father of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, was one of the early Muslims. He was tortured in [[Makkah al-Mukarramah|Makkah]] with his family and died under the torment.[^i6.500][^s2.360]
 
-## 2. Among the First Believers
-Al-Balādhurī, via Mujāhid, names those who first openly professed Islam: *"the Messenger of Allāh ﷺ,
-Abū Bakr, Bilāl, Khabbāb, Ṣuhayb, ʿAmmār, and Sumayyah."* Of these, the Prophet ﷺ was shielded by his
-uncle and Abū Bakr ﵁ by his tribe — *"but the rest were clothed in iron and roasted in the sun until
-they reached the limit of endurance"* (*Subul al-Hudā*, 2:360).
+## Lineage and family
 
-## 3. Tortured Alongside His Household
-Al-Ṣāliḥī places Yāsir directly among *"the weak believers"* Quraysh set upon: *"among them
-[[ʿAmmār b. Yāsir|ʿAmmār]] b. Yāsir, and his father, and his mother Sumayyah, and his brother
-ʿAbdullāh"* (*Subul al-Hudā*, 2:360). Al-Iṣābah preserves the scene directly, on the authority of
-ʿAbdullāh b. Jaʿfar:
+He was Yāsir b. ʿĀmir b. Mālik b. Kinānah b. Qays b. al-Ḥuṣayn b. al-Wadhīm b. Thaʿlabah b. ʿAwf, of ʿAns.[^i4.473] His *nisbah*, al-ʿAnsī, is spelled with a *nūn*.[^i6.500]
 
-> «مَرَّ رَسُولُ اللَّهِ ﷺ بِيَاسِرٍ وَعَمَّارٍ وَأُمِّ عَمَّارٍ وَهُمْ يُؤْذَوْنَ فِي اللَّهِ تَعَالَىٰ، فَقَالَ لَهُمْ: صَبْرًا يَا آلَ يَاسِرٍ، صَبْرًا يَا آلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّةُ»
-> *"The Messenger of Allāh ﷺ passed by Yāsir, ʿAmmār, and Umm ʿAmmār while they were being tormented
-> for Allāh's sake, and said to them: **'Patience, O family of Yāsir! Patience, O family of Yāsir!
-> Your appointed meeting is Paradise.'**"* (*al-Iṣābah*, 6:500, no. 9230)
+He was a confederate (*ḥalīf*) of the family of [[Banū Makhzūm|Makhzūm]]. He came from Yemen and made a confederacy with Abū Ḥudhayfah b. al-Mughīrah. Abū Ḥudhayfah married him to a slave woman of his named [[Sumayyah bint Khayyāṭ|Sumayyah]] ﵂. She bore him ʿAmmār, whom Abū Ḥudhayfah freed.[^i6.500] Yāsir had another son, ʿAbdullāh.[^s2.360]
 
-## 4. His Death
-Al-Iṣābah records the family's fates together, in an addition via Ibn ʿAbbās ﵄: *"[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] stabbed Sumayyah in her groin, and she died; **Yāsir died under the torture
-itself**; and ʿAbdullāh was thrown down and fell"* (*al-Iṣābah*, 6:500, no. 9230).
+## Islam
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, p. 360 (among the tortured; among the first seven).
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 6, p. 500, no. 9230 (his origin, the ḥadīth of *ṣabran
-   yā āl Yāsir*, and the family's deaths).
+Yāsir, Sumayyah and ʿAmmār were among those who were early in accepting Islam.[^i6.500][^i8.190] Yāsir and ʿAmmār are counted among the first forerunners.[^i4.473]
+
+## Persecution
+
+Yāsir, Sumayyah, ʿAmmār and ʿAmmār's brother ʿAbdullāh were tortured for the sake of Allāh.[^s2.360] The Messenger of Allāh ﷺ used to pass ʿAmmār and his parents as they were being tortured at al-Abṭaḥ, on the burning ground of Makkah.[^i8.190] He said to them: "Patience, family of Yāsir! Patience, family of Yāsir! Your appointed place is Paradise."[^i6.500] The saying is also transmitted from [[Jābir b. ʿAbdillāh|Jābir]] ﵁, and from [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ by a broken chain.[^i6.500]
+
+## Death
+
+Yāsir died under the torment.[^i6.500][^s2.360] Sumayyah was stabbed by [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] and died,[^s2.360][^i6.500] the first woman martyr in Islam.[^i8.190] ʿAbdullāh was shot at or thrown, and fell.[^s2.360][^i6.500]
+
+## References
+
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar al-ʿAsqalānī.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+
+[^i4.473]: *al-Iṣābah*, no. 5720 (4:473), in the entry of his son ʿAmmār.
+[^i6.500]: *al-Iṣābah*, no. 9230 (6:500). The Prophet's ﷺ words are from Abū Aḥmad al-Ḥākim, from ʿAbdullāh b. Jaʿfar; the deaths are in an addition to the report of Ibn al-Kalbī from Ibn ʿAbbās.
+[^i8.190]: *al-Iṣābah*, no. 11342 (8:190), the entry of Sumayyah; the passing at al-Abṭaḥ is from Ibn Isḥāq.
+[^s2.360]: *Subul al-Hudā*, 2:360, the account of the torture and deaths from al-Balādhurī, from Umm Hāniʾ.
