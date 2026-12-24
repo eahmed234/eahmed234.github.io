@@ -24,13 +24,13 @@ primary_source: "*Subul al-Hudā*, 3:198–200, 3:283–285, 5:9–12"
 # al-Aws (الأوس)
 *One of the two tribes of the Anṣār*
 
-Al-Aws were, with [[al-Khazraj]], one of the two clans of the [[al-Anṣār|Anṣār]] of [[al-Madīnah al-Munawwarah|Madīnah]].[^s3.184] They were allies of the Jewish tribe [[Banū Qurayẓah]].[^s3.284][^s5.12] Their chief [[Saʿd b. Muʿādh]] ﵁ accepted Islam before the [[al-Hijrah ilā al-Madīnah|hijrah]] of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s3.199] and later gave the judgement on Qurayẓah.[^s5.11]
+Al-Aws were, with [[al-Khazraj]], one of the two clans of the [[al-Anṣār|Anṣār]].[^s3.184] They were allies of [[Banū Qurayẓah]].[^s5.10][^s5.12] Their chief [[Saʿd b. Muʿādh]] ﵁ accepted Islam before the [[al-Hijrah ilā al-Madīnah|hijrah]] of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s3.198][^s3.199] and later gave the judgement on Qurayẓah.[^s5.11]
 
 ## Lineage and settlement
 
-The tribe descends from al-Aws b. Ḥārithah.[^s3.199] Thaʿlabah, a son of ʿAmr Muzayqiyāʾ, one of the lords of Yemen, is called the father of al-Aws and al-Khazraj,[^s3.283] and their mother was Qaylah.[^s3.399]
+The tribe descends from al-Aws b. Ḥārithah.[^s3.199] The elder of the lords of Yemen was ʿAmr Muzayqiyāʾ, and his son Thaʿlabah is called the father of al-Aws and al-Khazraj,[^s3.283] whose mother was Qaylah.[^s3.399]
 
-When the people left Yemen, al-Aws and al-Khazraj went to Yathrib, where they spread through its upper and lower parts, some living among the Children of Israel in their villages and some apart. They made a pact of protection and alliance with the Jews and lived by it for a long time, until Qurayẓah and [[Banū al-Naḍīr|al-Naḍīr]], fearing to be overcome, broke it.[^s3.284] After a king from al-Shām, Abū Jubaylah, had killed the nobles of the Children of Israel, al-Aws and al-Khazraj became the mightiest of the people of the town.[^s3.284][^s3.285] In the pre-Islamic age the idol Manāt at al-Mushallal belonged to al-Aws, al-Khazraj and Ghassān.[^s6.199]
+When the people left Yemen, al-Aws and al-Khazraj went to [[al-Madīnah al-Munawwarah|Yathrib]], where they spread through its upper and lower parts, some living among the Children of Israel in their villages and some apart. They made a pact of protection and alliance with the Jews and lived by it for a long time, until Qurayẓah and [[Banū al-Naḍīr|al-Naḍīr]], fearing to be overcome, broke it.[^s3.284] After a king from al-Shām, Abū Jubaylah, had killed the nobles of the Children of Israel, al-Aws and al-Khazraj became the mightiest of the people of the town.[^s3.284][^s3.285] In the pre-Islamic age the idol Manāt at al-Mushallal belonged to al-Aws, al-Khazraj and Ghassān.[^s6.199]
 
 Buʿāth, a place near Madīnah, saw battles between al-Aws and al-Khazraj in the pre-Islamic age. The chief of al-Aws on the day of Buʿāth was Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]].[^i1.234] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ: their leading men were divided and their chiefs killed and wounded when he came, towards their entering Islam.[^bukh3777]
 
@@ -48,19 +48,19 @@ The [[Dustūr al-Madīnah|document]] that the Prophet ﷺ drew up in Madīnah na
 
 Shās b. Qays, an aged man bitter against the Muslims, was angered to see men of al-Aws and al-Khazraj sitting together in friendship. At his bidding a young Jew who was with him recalled the day of Buʿāth among them until both sides called for arms. The Prophet ﷺ came out with the [[al-Muhājirūn|Muhājirūn]] and rebuked them for the call of the pre-Islamic age; they saw that it was a goading of Satan and a plot of their enemy, threw down their weapons, wept and embraced.[^s3.398] Verses of [[Sūrat Āl ʿImrān|Āl ʿImrān]] came down about the affair.[^s3.399]
 
-In the service of the Prophet ﷺ the two clans vied with each other. After al-Aws killed Kaʿb b. al-Ashraf for his enmity to him, before Uḥud, al-Khazraj asked leave to kill [[Abū Rāfiʿ]] Sallām b. Abī al-Ḥuqayq.[^s6.102] In [[Ḥādithat al-Ifk|the affair of the slander]] the two clans rose against each other until they were about to fight, while the Prophet ﷺ stood on the pulpit.[^bukh4141]
+In the service of the Prophet ﷺ the two clans vied with each other. Al-Aws had killed Kaʿb b. al-Ashraf before Uḥud for his enmity to him; after the Trench and the affair of Qurayẓah, al-Khazraj asked leave to kill [[Abū Rāfiʿ]] Sallām b. Abī al-Ḥuqayq.[^s6.102] In [[Ḥādithat al-Ifk|the affair of the slander]] the two clans rose against each other until they were about to fight, while the Prophet ﷺ stood on the pulpit.[^bukh4141]
 
 ## Badr and Uḥud
 
 According to [[Ibn Saʿd]], the banner of al-Aws at Badr was with Saʿd b. Muʿādh.[^s4.24] Ninety-four men of al-Aws are listed among those present, against 195 of al-Khazraj. Al-Aws were fewer because their dwellings were in the upper part of Madīnah and the call to march came suddenly.[^s4.91]
 
-Before the march to Uḥud, Saʿd b. Muʿādh and Usayd told the people that they had pressed the Prophet ﷺ against his wish and should leave the decision to him.[^s4.186] He gave the banner of al-Aws to Usayd.[^s4.186] Banū Ḥārithah, a clan of al-Aws,[^s3.398] nearly lost heart, as did [[Banū Salimah]].[^s4.189] At the opening of the battle Abū ʿĀmir, who had gone over to [[Makkah al-Mukarramah|Makkah]] with men of his people, called out to al-Aws; they cursed him as a *fāsiq* (wicked man), the name the Prophet ﷺ had given him.[^s4.191] [[ʿAbdullāh b. Jubayr]] ﵁ commanded the fifty foot-soldiers whom the Prophet ﷺ ordered not to leave their place.[^bukh3039]
+Before the march to Uḥud, Saʿd b. Muʿādh and Usayd told the people that they had pressed the Prophet ﷺ against his wish and should leave the decision to him.[^s4.186] He gave the banner of al-Aws to Usayd.[^s4.186] Banū Ḥārithah, a clan of al-Aws,[^s3.398] nearly lost heart, as did [[Banū Salimah]].[^s4.189] At the opening of the battle Abū ʿĀmir, who had gone over to [[Makkah al-Mukarramah|Makkah]] with men of his people, called out to al-Aws; they cursed him as a *fāsiq* (wicked man), the name the Prophet ﷺ had given him.[^s4.191] [[ʿAbdullāh b. Jubayr]] ﵁, of al-Aws,[^s3.218] commanded the fifty foot-soldiers whom the Prophet ﷺ ordered not to leave their place.[^bukh3039]
 
 ## Banū Qurayẓah
 
 During the siege of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] the besieged asked for [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ to advise them. He indicated by a gesture to his throat that surrender meant slaughter, saw that he had betrayed Allāh and His Messenger, and tied himself in the mosque until his repentance was accepted.[^s5.8][^s5.9]
 
-When Qurayẓah surrendered, al-Aws pressed the Prophet ﷺ to grant them their allies, as he had granted [[Banū Qaynuqāʿ]] to [[ʿAbdullāh b. Ubayy b. Salūl|Ibn Ubayy]]. He asked whether they would be content for a man of their own to judge, and gave the judgement to Saʿd b. Muʿādh.[^s5.10] Saʿd judged that the grown men be killed, the women and children taken captive and the property divided, and the Prophet ﷺ said that he had judged by the judgement of Allāh.[^s5.11] [[Saʿd b. ʿUbādah]] and [[al-Ḥubāb b. al-Mundhir]] ﵄ told the Prophet ﷺ that al-Aws disliked the killing because of the alliance. Saʿd b. Muʿādh answered that no one of al-Aws in whom there was good disliked it. Usayd asked that the prisoners be distributed among all the quarters of al-Aws, and they were put to death there.[^s5.12]
+When Qurayẓah surrendered, al-Aws pressed the Prophet ﷺ to grant them their allies, as he had granted [[Banū Qaynuqāʿ]] to [[ʿAbdullāh b. Ubayy b. Salūl|Ibn Ubayy]]. He asked whether they would be content for a man of their own to judge, and gave the judgement to Saʿd b. Muʿādh; in another account he told them to choose whom they wished of his Companions, and they chose Saʿd.[^s5.10] Saʿd judged that the fighting men be killed, the women and children taken captive and their property divided,[^bukh4122] and the Prophet ﷺ said that he had judged by the judgement of Allāh, or, it may be, "of the King".[^bukh4121] [[Saʿd b. ʿUbādah]] and [[al-Ḥubāb b. al-Mundhir]] ﵄ told the Prophet ﷺ that al-Aws disliked the killing because of the alliance. Saʿd b. Muʿādh answered that no one of al-Aws in whom there was good disliked it. Usayd asked that the prisoners be distributed among all the quarters of al-Aws, and they were put to death there.[^s5.12]
 
 Saʿd had been wounded at the Trench, and after the judgement his wound burst open and he died.[^bukh4122] The Prophet ﷺ said that the Throne of the Most Merciful shook at his death.[^bukh3803]
 
@@ -74,16 +74,17 @@ None of al-Aws and al-Khazraj remained outside Islam at the end of the Prophet's
 
 [[Anas b. Mālik|Anas]] ﵁ related that al-Aws and al-Khazraj once vied in boasting. Al-Aws named four of their own: [[Ḥanẓalah b. Abī ʿĀmir]], washed by the angels; Saʿd b. Muʿādh, for whom the Throne shook; [[ʿĀṣim b. Thābit]], protected by hornets; and Khuzaymah b. Thābit, whose testimony was accepted as that of two men ﵃.[^s3.184][^s3.185]
 
-Others of the tribe who have notes here include [[Khubayb b. ʿAdī]], [[Sahl b. Ḥunayf]], [[Qatādah b. al-Nuʿmān]], [[Khawwāt b. Jubayr]] and [[al-Barāʾ b. ʿĀzib]] ﵃.[^i2.225][^i3.165][^i5.317][^i2.291][^i1.411]
+Others of the tribe who have notes here include [[Khubayb b. ʿAdī]], [[Sahl b. Ḥunayf]], [[Qatādah b. al-Nuʿmān]], [[Khawwāt b. Jubayr]], [[al-Barāʾ b. ʿĀzib]] and [[Muḥammad b. Maslamah]] ﵃.[^i2.225][^i3.165][^i5.317][^i2.291][^i1.411][^i6.28]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*.
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vols. 3, 4, 5, 6.
-- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vols. 1, 2, 3, 5.
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vols. 1, 2, 3, 5, 6.
 
 [^bukh3039]: *Ṣaḥīḥ al-Bukhārī*, no. 3039.
 [^bukh3777]: *Ṣaḥīḥ al-Bukhārī*, no. 3777.
 [^bukh3803]: *Ṣaḥīḥ al-Bukhārī*, no. 3803.
+[^bukh4121]: *Ṣaḥīḥ al-Bukhārī*, no. 4121.
 [^bukh4122]: *Ṣaḥīḥ al-Bukhārī*, no. 4122.
 [^bukh4141]: *Ṣaḥīḥ al-Bukhārī*, no. 4141.
 [^s3.184]: *Subul al-Hudā*, 3:184.
@@ -93,6 +94,7 @@ Others of the tribe who have notes here include [[Khubayb b. ʿAdī]], [[Sahl b.
 [^s3.199]: *Subul al-Hudā*, 3:199, from Ibn Isḥāq.
 [^s3.200]: *Subul al-Hudā*, 3:200.
 [^s3.204]: *Subul al-Hudā*, 3:204.
+[^s3.218]: *Subul al-Hudā*, 3:218.
 [^s3.283]: *Subul al-Hudā*, 3:283, from al-Zubayr b. Bakkār.
 [^s3.284]: *Subul al-Hudā*, 3:284, from al-Zubayr b. Bakkār.
 [^s3.285]: *Subul al-Hudā*, 3:285, from al-Zubayr b. Bakkār.
@@ -121,3 +123,4 @@ Others of the tribe who have notes here include [[Khubayb b. ʿAdī]], [[Sahl b.
 [^i2.291]: *al-Iṣābah*, 2:291.
 [^i3.165]: *al-Iṣābah*, 3:165.
 [^i5.317]: *al-Iṣābah*, 5:317.
+[^i6.28]: *al-Iṣābah*, 6:28.

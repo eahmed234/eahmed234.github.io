@@ -3124,3 +3124,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Aws
 - 2026-12-24 · rewrite · S3.200.81, S3.200.82 — Abū Qays b. al-Aslat held Aws Allāh back until after al-Khandaq, but al-Umawī has him accept Islam when the Prophet ﷺ came; reading taken: both reported
 - 2026-12-24 · rewrite · S3.199.81, S3.283.02 — the tribe is "al-Aws b. Ḥārithah" while Thaʿlabah is called "the father of al-Aws and al-Khazraj"; reading taken: both as printed, the link between Thaʿlabah and Ḥārithah not stated
+- 2026-12-24 · verify · S4.186.21 — *Subul* 4:186 prints «سعيد بن معاذ» beside Usayd b. Ḥuḍayr; reading taken: Saʿd b. Muʿādh
