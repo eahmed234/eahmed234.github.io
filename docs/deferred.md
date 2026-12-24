@@ -2353,3 +2353,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.501.17 — Ibn Ḥajar's correction of Ibn Mandah prints «أصيرم بن عبد الأشهل» again; reading taken: as printed, the mistake not to be described beyond "miswriting"
 - 2026-12-24 · rewrite · S4.212.02 — al-Ḥākim's wording in *Subul* has «رئي» where *al-Iṣābah* 4:501 has «ربا»; reading taken: the note gives the usury from *al-Iṣābah* and leaves «رئي» out
 - 2026-12-24 · rewrite · S4.212.08 — *Subul* has «فقال لأخيه: سله» where *al-Iṣābah* 4:501 has «فقال لأخيه سلمة»; reading taken: Saʿd had the question put to him, no brother named
+
+## al-Mughīrah b. Shuʿbah
+- 2026-12-24 · ledger · I6.156.07 — «ومولاه. وزاد» looks like a slip for «ومولاه ورّاد»; reading taken: his freedman narrated from him, not named
+- 2026-12-24 · ledger · I6.156.08 — «حسن بن حبة», his father's cousin, looks doubtful; reading taken: the name as printed
+- 2026-12-24 · ledger · I6.157.14 — «رسول النعمان إلى امرئ القيس» looks wrong for a Persian campaign; reading taken: as printed, to be checked against the report in al-Bukhārī
+- 2026-12-24 · rewrite · I6.157.03 — «أبو بكر» testifying, where *al-Bidāyah* 11:249 has Abū Bakrah; reading taken: the witnesses as *al-Bidāyah* names them
+- 2026-12-24 · rewrite · S6.226.09 — the print leaves unclear who took the axe; reading taken: a blow with an axe, after which al-Mughīrah fell
+- 2026-12-24 · verify · S6.227.01 — «أسعد اللَّه المغيرة قد قتلتم الرّبّة» looks like a misprint (perhaps a curse on al-Mughīrah and "al-Rabbah has killed him"); reading taken: a shout, not quoted, and their saying that the idol would defend itself
+- 2026-12-24 · fix · I3.477.06 — «ليس لك معه أمر» can mean that Abū ʿUbaydah had no authority alongside ʿAmr, or that he had nothing to do with ʿAmr's command; reading taken: the words quoted literally
+- 2026-12-24 · fix · S 12:338 n. 5 — ledger has no entry for the editors' grading of the report through Mujālid on this page; reading taken: the footnote definition cites it as taḥqīq
