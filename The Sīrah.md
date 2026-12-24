@@ -161,7 +161,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Naḍr b. Kinānah]] — *His true name was Qays; named for the radiance of his face*
 - [[Kinānah b. Khuzaymah]] — *Foretold a Prophet named Aḥmad would arise from Makkah*
 - [[Khuzaymah b. Mudrikah]]
-- [[Mudrikah b. Ilyās]] — *"The one who caught the rabbit"*
+- [[Mudrikah b. Ilyās]] — *"Son of Ilyās b. Muḍar, in the Prophet's ﷺ lineage"*
 - [[Ilyās b. Muḍar]] — *father of Mudrikah in the Prophet's ﷺ lineage*
 - [[Muḍar b. Nizār]] — *Muḍar al-Ḥamrāʾ; died upon the religion of Ibrāhīm ﵊*
 - [[Nizār b. Maʿadd]] — *Named, on one account, for the light of prophethood at his birth*
