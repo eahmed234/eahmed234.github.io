@@ -1928,3 +1928,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · B10.474.01 — Ibn Kathīr lists Sahl among those present at al-Jamal, but at 10:669 says Sahl missed it as ʿAlī's deputy over Madīnah; reading taken: both reported as they stand
 - 2026-12-23 · ledger · B10.678.01 — the expulsion from Fāris stands under year 39, after the year 38 given for Sahl's death (cf. B10.668.01); reading taken: the event stated without a year
 - 2026-12-23 · ledger · S12.167.03 — the washing story is one composite account from several chains; reading taken: speakers named only where the page names them
+- 2026-12-23 · verify · S12.168.06 — «يصب الماء عليه من حلقه», apparently for «من خلفه»; reading taken: "from behind"
+- 2026-12-23 · verify · B 10:491 — al-Ḥakam, through Shuʿbah, finds no Badrī at Ṣiffīn but Khuzaymah b. Thābit, with "it is said" for Sahl; reading taken: Sahl at Ṣiffīn as fact, on the Ṣaḥīḥayn; the report not given
