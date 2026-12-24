@@ -2,7 +2,7 @@
 
 - pages read: K 463, 4121, 4122 (5:112–113), 4141 (the part on the two clans); M 1768, 1769, 2208, with the editors' notes.
 - taḥqīq: none ledgered.
-- feeds: Saʿd b. Muʿādh, al-Masjid al-Nabawī
+- feeds: Saʿd b. Muʿādh, al-Masjid al-Nabawī, Banū Ghifār
 - skipped: isnāds; the poem in M 1769; K 4121 and M 1768 (the same report as K3804.01–04); K 4141 apart from Saʿd b. Muʿādh's part (the sequel is K4141.41–43).
 - unsettled: none.
 
