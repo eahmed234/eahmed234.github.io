@@ -2595,3 +2595,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · ledger · S1.274.13 — «فودوا خمسمائة وعشرين دية وثلاثين جريحا»: who paid, and how the wounded are counted; reading taken: blood-wit was paid for five hundred and twenty, and thirty wounded, with no payer named
 - 2026-12-24 · ledger · S1.276.07 — «بنو قصي الثلاثة» after four sons are named; reading taken: "the three Banū Quṣayy became lords", without saying which three
+
+## ʿAbdullāh b. Jaḥsh
+- 2026-12-24 · ledger · S2.310.02 — the name after Yaʿmar is printed «ضبيرة» (with a gloss allowing ṣād); reading taken: Ḍabīrah, as printed
+- 2026-12-24 · ledger · I4.32.02 — al-Ṭabarānī's report from Jundab is printed «بعث … جحش على سرية», probably for Ibn Jaḥsh; reading taken: not used in the note
