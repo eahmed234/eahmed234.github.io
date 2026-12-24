@@ -3062,3 +3062,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Ḥudaybiyah
 - 2026-12-24 · rewrite · S5.67.04 — the page says the tree was a *sidrah* "as Muslim narrated from Jābir", while M 1856 from Jābir has *samurah*; reading taken: *samurah* from Muslim, "it is also said" a lote tree, citing no narrator for it
 - 2026-12-24 · fix · S 5:69 — ledger has no entry for «قال أحمد بن يحيى … لا يجوز فيها غيره» (only the single *yāʾ* is allowed); reading taken: the note says some, Aḥmad b. Yaḥyā among them, allow only the single
+
+## Sūrat al-Ikhlāṣ
+- 2026-12-24 · ledger · S3.396.10 — what «وتعريفه بصمديته بخلاف أحديته» refers to (apparently the article on *al-Ṣamad*); reading taken: rendered literally, no reason supplied
+- 2026-12-24 · ledger · S3.397.05 — «الوالدية» is printed where the argument suggests "being born"; reading taken: kept as printed
+- 2026-12-24 · rewrite · S3.397.23 — «براءة المعبود عن كل ما يليق به» is printed where the sense calls for "does not befit"; reading taken: the note says only that the sūrah declares the freedom of the One worshipped
