@@ -2344,3 +2344,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.384.01 — who sent the Prophet ﷺ the call to peace with the return of Banū al-Naḍīr («فإنهم قد أرسلوا إلي») is not named in the sentence; reading taken: he "had received a call", no sender named
 - 2026-12-24 · verify · S 4:312 — the gloss naming Nuʿaym in Āl ʿImrān 173 stands in a passage of the Ḥamrāʾ al-Asad chapter that also speaks of the appointment at Badr the next year, so which occasion the verse belongs to is not clear; reading taken: the note names no occasion
 - 2026-12-24 · fix · S 4:383–384 — ledger has no entry for Nuʿaym's report to the Prophet ﷺ of the messages between Quraysh and Qurayẓah, which precedes «فإنهم قد أرسلوا إلي»; reading taken: the note now gives that report and then quotes "They have sent to me" without naming the sender (supersedes the "had received a call" reading above)
+
+## al-Uṣayrim (ʿAmr b. Thābit)
+- 2026-12-24 · ledger · I4.500.01 — the heading prints «وقيش», the quotation of Ibn Mandah (I4.501.17) and S3.199.01 print «وقش»; reading taken: "Waqīsh" as printed in the heading
+- 2026-12-24 · ledger · I4.501.08 — «سبب مناضلته عن الإسلام» may be a misprint; reading taken: "the reason for his fighting in defence of Islam"
+- 2026-12-24 · ledger · I4.501.10 — «أي بنو عمي» as printed; reading taken: he asked where his cousins were
+- 2026-12-24 · ledger · I4.501.13 — «فجاءه سعد بن معاذ فقال لأخيه سلمة» is defective and «أخيه» has no clear referent; reading taken: Saʿd came to him, the question was asked and answered; Salamah's relationship not to be stated
+- 2026-12-24 · ledger · I4.501.17 — Ibn Ḥajar's correction of Ibn Mandah prints «أصيرم بن عبد الأشهل» again; reading taken: as printed, the mistake not to be described beyond "miswriting"
+- 2026-12-24 · rewrite · S4.212.02 — al-Ḥākim's wording in *Subul* has «رئي» where *al-Iṣābah* 4:501 has «ربا»; reading taken: the note gives the usury from *al-Iṣābah* and leaves «رئي» out
+- 2026-12-24 · rewrite · S4.212.08 — *Subul* has «فقال لأخيه: سله» where *al-Iṣābah* 4:501 has «فقال لأخيه سلمة»; reading taken: Saʿd had the question put to him, no brother named
