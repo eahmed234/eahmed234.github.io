@@ -48,7 +48,7 @@ He was among the first forerunners in Islam[^i4.440] and among the leading Compa
 
 ### Nakhlah
 
-He was one of the eight [[al-Muhājirūn|Muhājirūn]] sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]].[^s6.16] When the men of a [[Quraysh]] caravan took fright at the Muslims camped near them, ʿUkkāshah shaved his head (it is said that it was [[Wāqid b. ʿAbdillāh]] who did so) and showed himself to reassure them.[^s6.17]
+He was among the [[al-Muhājirūn|Muhājirūn]] sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]].[^s6.16] When the men of a [[Quraysh]] caravan took fright at the Muslims camped near them, ʿUkkāshah shaved his head (it is said that it was [[Wāqid b. ʿAbdillāh]] who did so) and showed himself to reassure them.[^s6.17]
 
 ### Badr and the sword al-ʿAwn
 
@@ -77,7 +77,7 @@ Umm Qays also related that the Prophet ﷺ took her by the hand to [[Jannat al-B
 ## Disputed points
 
 - **Place of death.** One passage of [[Ibn Kathīr]] says that ʿUkkāshah was killed on the day of al-Yamāmah, but goes on to say that Ṭulayḥah al-Asadī killed him.[^b9.158]
-- **The party to Nakhlah.** Ibn ʿĀʾidh does not name ʿUkkāshah among its members.[^s6.17]
+- **The party to Nakhlah.** [[Ibn Isḥāq]] and Abū ʿUmar count eight Muhājirūn, ʿUkkāshah among them, while [[Ibn Saʿd]] makes the party twelve; Ibn ʿĀʾidh does not name ʿUkkāshah among its members.[^s6.16][^s6.17]
 - **Command at Ghamr Marzūq.** The Prophet ﷺ is reported to have sent ʿUkkāshah with the forty men, but Ibn ʿĀʾidh says that Thābit b. Aqram was the commander.[^s6.77]
 - **ʿUkkāshah al-Ghanmī.** Ibn al-Sakan distinguished from Ibn Miḥṣan an ʿUkkāshah al-Ghanmī, who is reported to have shielded the Prophet ﷺ at the cost of his nose, lips, eyebrows and ears. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] remarks that Ibn Miḥṣan could also be called al-Ghanmī, being of Banū Ghanm b. Dūdān, but that responsibility for the distinction rests with Ibn al-Sakan.[^i4.441]
 
