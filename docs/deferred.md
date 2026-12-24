@@ -3286,3 +3286,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S11.31.01 — the print does not mark whether the washing of Zaynab's body is still within al-Ṭabarānī's *mursal* report or the author's own narrative; reading taken: the footnote attaches it to the *mursal* report
 - 2026-12-24 · verify · I3.113.02 — «أبو عبيدة» has no nasab and was linked to Abū ʿUbaydah b. al-Jarrāḥ; reading taken: name as printed, unlinked
 - 2026-12-24 · fix · S11.198.11 — «وجزم به الجمهور» may refer to the contract with ʿĀʾishah coming first or only to the consummation with Sawdah in Makkah; reading taken: the majority is cited only for the consummation in Makkah
+
+## Zaynab bint Rasūlillāh
+
+- 2026-12-24 · rewrite · S11.29.06 — the print has «أتوا العاص بن الربيع», apparently Abū al-ʿĀṣ; reading taken: "her husband"
+- 2026-12-24 · rewrite · I8.151.21 — the print has «قيل البعثة», read as «قبل البعثة»; reading taken: born some time before the mission
+- 2026-12-24 · rewrite · S11.32.07 — the print has «أمية بنت أبي العاص» where the context is Umāmah; reading taken: Umāmah
