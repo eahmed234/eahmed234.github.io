@@ -17,9 +17,9 @@ primary_source: "*Subul al-Hudā*, 10:297–298"
 ---
 
 # Sūrat al-Anʿām (سورة الأنعام)
-*The sūrah sent down in Makkah at night, all at once*
+*The sūrah reported to have come down in Makkah at night, all at once*
 
-**Sūrat al-Anʿām** is a sūrah of the Qurʾān that came down in [[Makkah]], at night and all at once, with seventy thousand angels around it glorifying Allāh.[^s10.298] Occasions are reported for several of its verses, among them the polytheists' demand that the Prophet ﷺ drive away some of his Companions.[^musl2413]
+**Sūrat al-Anʿām** is a sūrah of the Qurʾān. It is reported that it came down in [[Makkah]], at night and all at once, with seventy thousand angels around it glorifying Allāh.[^s10.298] Occasions are reported for several of its verses, among them the polytheists' demand that the Prophet ﷺ drive away some of his Companions.[^musl2413]
 
 ## Revelation
 
@@ -35,13 +35,13 @@ Similar reports are narrated from [[Anas b. Mālik|Anas]], Abū Juḥayfah, Ibn 
 ### "Do not drive away those who call upon their Lord" (verse 52)
 [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁ said that "Do not drive away those who call upon their Lord morning and evening" came down about him. The Prophet ﷺ had six men with him, among them Saʿd, Ibn Masʿūd, a man of [[Banū Hudhayl|Hudhayl]], [[Bilāl b. Rabāḥ|Bilāl]] and two whom Saʿd did not name. The polytheists said to the Prophet ﷺ: "Drive these away, so that they are not bold towards us." There came into his mind what Allāh willed, and Allāh sent down the verse.[^musl2413]
 
-Other reports name further people among those meant. [[Abū Fukayhah]] ﵁ is one.[^i6.536] [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, Sālim the *mawlā* of Abū Ḥudhayfah and Ṣubayḥ the *mawlā* of Usayd are named in a report from ʿIkrimah.[^i3.327] Reports from Ibn ʿAbbās name Saʿd b. Khawlī, through a narrator counted among the weak,[^i3.46] Saʿd the *mawlā* of [[ʿUtbah b. Ghazwān]],[^i3.78] and Mahjaʿ the *mawlā* of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]].[^i6.182][^i6.183]
+Other reports name further people among those meant. [[Abū Fukayhah]] ﵁ is one.[^i6.536] [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, Sālim the *mawlā* of Abū Ḥudhayfah and Ṣubayḥ the *mawlā* of Usayd are named in a report from ʿIkrimah.[^i3.327] Reports from Ibn ʿAbbās name Saʿd b. Khawlī[^i3.46] and Saʿd the *mawlā* of [[ʿUtbah b. Ghazwān]],[^i3.78] both through ʿAbd al-Ghanī b. Saʿīd al-Thaqafī, a narrator counted among the weak,[^i3.46] and Mahjaʿ the *mawlā* of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]].[^i6.182][^i6.183]
 
 ### Faith unmixed with wrong (verse 82)
 When "and have not mixed their faith with wrong" came down, the Companions asked which of them had not done wrong, and there came down "Associating others with Allāh is a great wrong."[^bukh4629] In another report the question weighed heavily on them, and the Prophet ﷺ answered that it was not as they supposed, but as Luqmān said to his son in those words.[^musl124]
 
 ### "Allāh has sent down nothing to any human" (verse 91)
-A Jew, Mālik b. al-Ṣayf, came with a group and disputed with the Prophet ﷺ, who adjured him by the One who sent down the Tawrāh to Mūsā whether he did not find in it that Allāh hates the fat rabbi. Mālik was himself a fat rabbi, and said in anger that Allāh had sent down nothing to any human. His companions asked, "Not even to Mūsā?", he repeated his words, and the verse came down.[^s3.401] It is also reported that the one who said Allāh had sent down nothing to Muḥammad was Finḥāṣ the Jew; al-Suddī, who reports this, says the well-known view is that the verse came down about Mālik.[^s3.400]
+A Jew, Mālik b. al-Ḍayf, came with a group and disputed with the Prophet ﷺ, who adjured him by the One who sent down the Tawrāh to Mūsā whether he did not find in it that Allāh hates the fat rabbi. Mālik was himself a fat rabbi, and said in anger that Allāh had sent down nothing to any human. His companions asked, "Not even to Mūsā?", he repeated his words, and the verse came down.[^s3.401] It is also reported that the one who said Allāh had sent down nothing to Muḥammad was Finḥāṣ the Jew; al-Suddī, who reports this, says the well-known view is that the verse came down about Mālik.[^s3.400]
 
 ### Reviling the idols (verse 108)
 It is reported that Abū Jahl b. Hishām told the Prophet ﷺ to leave off reviling their gods, or they would revile the god he worshipped. Allāh then sent down "Do not revile those whom they call upon besides Allāh, lest they revile Allāh", and it is said that the Prophet ﷺ stopped reviling their gods and set about calling them to Allāh.[^s2.470]
@@ -50,7 +50,7 @@ It is reported that Abū Jahl b. Hishām told the Prophet ﷺ to leave off revil
 The Jews came to the Prophet ﷺ and asked: "Do we eat what we have killed and not eat what Allāh has killed?" Allāh then sent down "Do not eat of that over which Allāh's name has not been mentioned".[^s9.308]
 
 ### The idol of Khawlān (verse 136)
-The tribe of Khawlān had an idol called ʿAmm Anas, to which they gave a share of their livestock and crops, divided between it and Allāh as they claimed; "And they assign to Allāh a share of the crops and cattle He created" came down about this.[^s2.178] When the delegation of Khawlān described the practice to the Prophet ﷺ, he told them that Allāh had sent this down to him.[^s6.332]
+Al-Adīm, a clan of Khawlān, had an idol called ʿAmm Anas, to which they gave a share of their livestock and crops, divided between it and Allāh as they claimed; "And they assign to Allāh a share of the crops and cattle He created" came down about this.[^s2.178] When the delegation of Khawlān described the practice to the Prophet ﷺ, he told them that Allāh had sent this down to him.[^s6.332]
 
 ## Verses explained by the Prophet ﷺ
 

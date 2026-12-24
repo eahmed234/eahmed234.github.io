@@ -32,6 +32,10 @@ In another report: we were six with the Prophet ﷺ, and the polytheists said to
 > ليس هو كما تظنون. إنما هو كما قال لقمان لابنه
 The Messenger of Allāh ﷺ said: "It is not as you suppose; it is as Luqmān said to his son" — "associating is a great wrong" (Luqmān 13).
 
+### M124.02 · matn · plain
+> شق ذلك على أصحاب رسول الله صلى الله عليه وآله وسلم
+(When al-Anʿām 82 came down) it weighed heavily on the Companions of the Messenger of Allāh ﷺ.
+
 ### K4628.01 · matn · plain
 > لما نزلت هذه الآية: ﴿قل هو القادر على أن يبعث عليكم عذابا من فوقكم﴾ قال رسول الله صلى الله عليه وآله وسلم: أعوذ بوجهك، قال: ﴿أو من تحت أرجلكم﴾ قال: أعوذ بوجهك
 Jābir: when "Say: He is able to send upon you a punishment from above you" (al-Anʿām 65) came down, the Messenger of Allāh ﷺ said: "I seek refuge in Your Face"; at "or from beneath your feet" he said: "I seek refuge in Your Face."
