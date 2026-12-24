@@ -2025,3 +2025,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-23 · ledger · I7.113.09 — «أنه أسلم لما بشر العباس» does not name who «أسلم», and can be read as al-ʿAbbās receiving or being given the news; it sits against «وكان إسلامه قبل بدر»; reading taken: rendered "he accepted Islam when al-ʿAbbās was given the good news", not to be built on
 - 2026-12-23 · ledger · I7.114.06, I7.114.18 — the print has «والد عبد الله بن أبي رافع» where the same passage has «والد عبيد الله»; reading taken: kept as printed
+- 2026-12-23 · rewrite · I7.114.06–07 — which son was ʿAlī's secretary (ʿAbdullāh or ʿUbaydullāh as printed), and «فأعتقه» after al-ʿAbbās against the gift to the Prophet ﷺ; reading taken: "a son of his", "had belonged to al-ʿAbbās"
+- 2026-12-23 · rewrite · S6.239.03–09 — the Abū Rāfiʿ whom ʿAlī left over the fifth on the Yaman expedition is not identified on the page; reading taken: left out of the note
+- 2026-12-23 · rewrite · S11.361.07–14 — the Abū Rāfiʿ narrating ʿUmar's army against the Romans is not identified; reading taken: left out
