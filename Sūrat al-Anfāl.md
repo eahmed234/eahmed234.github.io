@@ -72,7 +72,7 @@ Some of the captives, among them [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbb
 - **8:24**: Abū Saʿīd b. al-Muʿallā ﵁ was praying when the Prophet ﷺ called him, and came only after finishing. The Prophet ﷺ asked him, "Did Allāh not say: answer Allāh and the Messenger when he calls you?"[^bukh4647]
 - **8:27**, "do not betray Allāh and the Messenger": it came down about [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁, who had indicated to [[Banū Qurayẓah]] by a sign that submitting to the Prophet's ﷺ judgment meant slaughter.[^s5.8]
 - **8:33–34**: Abū Jahl asked Allāh to rain stones on them or bring a painful punishment if this was the truth, and there came down: "Allāh would not punish them while you were among them", with the verse after it.[^bukh4648][^musl2796]
-- **8:36**, on those who spend their wealth to turn people from the way of Allāh: it came down when Quraysh set aside the profit of [[Abū Sufyān b. Ḥarb|Abū Sufyān's]] caravan for the march that led to [[Ghazwat Uḥud|Uḥud]].[^s4.182]
+- **8:36**, on those who spend their wealth to turn people from the way of Allāh: it is said that it came down when Quraysh set aside the profit of [[Abū Sufyān b. Ḥarb|Abū Sufyān's]] caravan for the march that led to [[Ghazwat Uḥud|Uḥud]].[^s4.182]
 - **8:58**, on throwing back the treaty of a people from whom treachery is feared: it came down about [[Banū Qaynuqāʿ]], after they had broken their covenant, and the Prophet ﷺ then [[Ghazwat Banī Qaynuqāʿ|marched against them]].[^s4.179]
 
 ## Explanations of particular verses
@@ -87,7 +87,7 @@ When 8:65 laid on the Muslims that one of them should not flee from ten, it was 
 
 The Prophet ﷺ had [[al-Muʾākhāh|paired the Emigrants with the Anṣār]] as brothers, and the paired inherited from one another to the exclusion of their relatives who were living in Makkah. Verses 8:72–74 confirmed this bond. After Badr, 8:75, "those related by blood are nearer to one another in the Book of Allāh", abrogated it in the matter of inheritance.[^s3.364]
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ used to say that a believer does not inherit from an unbeliever, and Ibn Shihāb said that they used to interpret the verse on those who believed, emigrated and strove, and those who sheltered and helped them, being allies of one another (8:72).[^bukh1588]
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ used to say that a believer does not inherit from an unbeliever, and Ibn Shihāb said that they used to interpret accordingly the verse on those who believed, emigrated and strove, and those who sheltered and helped them, being allies of one another (8:72).[^bukh1588]
 
 ## References
 

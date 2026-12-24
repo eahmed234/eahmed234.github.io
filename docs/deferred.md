@@ -2909,3 +2909,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.59.03 — the print numbers the verse of the fifth «الأنفال ٤٥»; the words are those of 8:41; reading taken: 8:41
 - 2026-12-24 · verify · S4.29.01 — Satan's whisper ends «وأنتم تصلون مخبتين», perhaps a misprint for «مجنبين»; reading taken: the clause is left out
 - 2026-12-24 · verify · S4.71.02 / S4.18.02 — what al-ʿAbbās received in return is forty slaves (4:71) or twenty (4:18); reading taken: both, as two accounts
+- 2026-12-24 · fix · S4.182.01 — al-Balādhurī's «ويقال: بل مشى أبو سفيان…» may govern only who approached whom or the whole passage with the coming down of 8:36; reading taken: "it is said"
