@@ -47,11 +47,11 @@ He had a fine voice and used to chant *rajaz* verses for the Messenger of Allāh
 
 ## After the Prophet's ﷺ death
 
+Anas told of an encounter with an enemy in which the Muslims turned in flight while [[Khālid b. al-Walīd]] ﵁ and al-Barāʾ stood firm. Khālid told al-Barāʾ to rise, the two mounted, and Khālid addressed the Muslims: "There is nothing but Paradise, and there is no way to al-Madīnah." He then charged with them and routed the polytheists.[^b10.132]
+
 ### al-Yamāmah
 
-On the day of al-Yamāmah [[Khālid b. al-Walīd]] ﵁ said to him, "Rise, Barāʾ." He mounted his horse, praised Allāh and said: "People of [[al-Madīnah al-Munawwarah|al-Madīnah]], there is no Madīnah for you today; there is only Allāh alone and Paradise." He charged, the people charged with him, and the people of al-Yamāmah were routed.[^i1.413][^i1.414]
-
-Anas also told of an encounter in which the Muslims turned in flight while Khālid and al-Barāʾ stood firm. Khālid told al-Barāʾ to rise, the two mounted, and Khālid addressed the Muslims: "There is nothing but Paradise, and there is no way to al-Madīnah." He then charged with them and routed the polytheists.[^b10.132]
+On the day of al-Yamāmah Khālid said to al-Barāʾ, "Rise, Barāʾ." He mounted his horse, praised Allāh and said: "People of [[al-Madīnah al-Munawwarah|al-Madīnah]], there is no Madīnah for you today; there is only Allāh alone and Paradise." He charged, the people charged with him, and the people of al-Yamāmah were routed.[^i1.413][^i1.414]
 
 The Muslims drove their enemy into a walled garden in which was Musaylimah.[^i1.413] al-Barāʾ said, "Company of Muslims, throw me to them."[^i1.413] He was raised on leather shields lifted with spears and thrown over the wall,[^b9.469] and he fought them alone until he opened the gate. The Muslims entered, and Allāh killed Musaylimah.[^i1.413][^b9.333] In one report he killed ten or more before he opened the gate.[^b9.333] al-Barāʾ had eighty-odd wounds from arrows and blows. He was carried to his quarters to be treated, and Khālid stayed with him for a month.[^i1.413]
 
