@@ -2198,3 +2198,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I5.535.10 — «المبذر» among the children (perhaps a misprint; al-Bukhārī names a son al-Mundhir); reading taken: both kept, al-Mubadhdhir as printed
 - 2026-12-24 · rewrite · K5637 — whether the woman in the fort of Banū Sāʿidah is the Jawniyyah of K5255; reading taken: told on Sahl's authority, neither identified with it nor called another occasion
 - 2026-12-24 · rewrite · S11.226.01 — the man sent is printed «أبا أسد»; reading taken: only Qatādah's report naming Abū Usayd is used
+
+## Farwah b. ʿAmr al-Bayāḍī
+- 2026-12-24 · ledger · I5.279.02 — the subject of «أخرجه عن إبراهيم بن أبي يحيى» is not named; reading taken: "He recorded it", no one named
+- 2026-12-24 · ledger · I5.279.09 — «ابن سيرين وابن وضاح», possibly a misprint in one of the names; reading taken: both as printed
