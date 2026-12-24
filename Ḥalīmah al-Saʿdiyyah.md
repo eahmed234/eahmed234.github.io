@@ -3,8 +3,9 @@ title: Ḥalīmah al-Saʿdiyyah
 arabic: حليمة السعدية
 aliases:
   - Ḥalīmah bint Abī Dhuʾayb
+  - Ḥalīmah bint al-Ḥārith
   - al-Saʿdiyyah
-  - Umm ʿAbdillāh (from her son)
+  - Umm Kabshah
 type: person
 tags:
   - person
@@ -13,123 +14,108 @@ tags:
   - pre_prophethood
   - makkan_era
   - unverified
-kunya: Umm ʿAbdillāh
-spouse: "al-Ḥārith b. ʿAbd al-ʿUzzā, of Banū Saʿd b. Bakr"
-children: "ʿAbdullāh b. al-Ḥārith, Ḥafṣ b. al-Ḥārith, Umayyah bint al-Ḥārith, al-Shaymāʾ bint al-Ḥārith"
-relation: "Wet-nurse of the Prophet ﷺ for the greater part of his infancy"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 375–393)"
+kunya: Umm Kabshah
+father: Abū Dhuʾayb
+tribe: "[[Banū Saʿd|Banū Saʿd b. Bakr]]"
+spouse: al-Ḥārith b. ʿAbd al-ʿUzzā
+children:
+  - ʿAbdullāh b. al-Ḥārith
+  - al-Shaymāʾ
+relation: Wet-nurse of the Prophet ﷺ
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 375–397)"
 ---
 
 # Ḥalīmah al-Saʿdiyyah (حليمة السعدية)
-*The Wet-Nurse Whose Poverty Turned to Abundance the Moment She Took Him*
+*Wet-nurse of the Prophet ﷺ among Banū Saʿd*
 
-## 1. Her People, and Ten Who Nursed Him
-Al-Ṣāliḥī opens the chapter on his ﷺ wet-nurses by naming **ten women** said to have nursed him:
-first his own mother **[[Āminah bint Wahb]]** for seven days; then **Thuwaybah**, freedwoman of
-**[[Abū Lahab]]**, on the milk of her own son Masrūḥ (she had also nursed **[[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]]** ﵁ before him and **Abū Salamah b. ʿAbd al-Asad** after him); and then Ḥalīmah,
-of **Banū Saʿd b. Bakr** (*Subul al-Hudā*, 1:375).
+Ḥalīmah bint Abī Dhuʾayb al-Saʿdiyyah ﵂ was the wet-nurse of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ.[^i8.87] A woman of [[Banū Saʿd|Banū Saʿd b. Bakr]], she took him as an orphan infant when the other women of her party had declined him, and brought him up among her people, where her household and flocks saw blessing.[^s1.386][^s1.387]
 
-## 2. Arrival in Poverty
-Ḥalīmah came to Makkah with the other wet-nurses of her tribe seeking infants to nurse, in a year of
-severe drought. She describes it herself:
+## Lineage and family
 
-> «قَدِمْتُ عَلَىٰ أَتَانٍ لِي قَمْرَاءَ قَدْ أَزَمَتْ بِالرَّكْبِ حَتَّىٰ شَقَّ ذَٰلِكَ عَلَيْهِمْ ضَعْفًا وَعَجَفًا، وَمَعِي صَبِيٌّ لَنَا، وَشَارِفٌ لَنَا وَاللَّهِ مَا تَبِضُّ بِقَطْرَةٍ، وَمَا نَنَامُ لَيْلَنَا أَجْمَعَ مِنْ صَبِيِّنَا ذَاكَ، لَا يَجِدُ فِي شَارِفِنَا مَا يَكْفِيهِ وَلَا فِي ثَدْيَيَّ مَا يُغْنِيهِ»
-> *"I came upon a pale she-donkey of mine so slow it held back the whole caravan, weak and emaciated,
-> with an infant of our own, and an aged she-camel that gave not a drop, by Allāh; and we did not
-> sleep a single night entire, for that infant of ours found neither enough in our she-camel nor
-> enough in my own breasts."* (*Subul al-Hudā*, 1:386)
+[[Ibn Isḥāq]] gives her lineage as Ḥalīmah bint Abī Dhuʾayb ʿAbdullāh b. Sijnah b. Rizām b. Nāṣirah b. Fuṣayyah b. Saʿd b. Bakr b. [[Banū Hawāzin|Hawāzin]].[^s1.378] Her kunyah was Umm Kabshah.[^s1.378] She was of high standing among Banū Saʿd, one of the noble women of her people.[^s1.394]
 
-Each nurse in the party was given an orphaned child — most were reluctant, expecting no reward from a
-fatherless boy's family, and only Ḥalīmah remained without one, so she took **[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ**, saying she could not bear to return empty-handed while her companions all had infants.
-As she carried him back to her mount, her husband, **al-Ḥārith b. ʿAbd al-ʿUzzā**, said: *"Take note,
-O Ḥalīmah — I think you have taken a blessed soul."*
+Her husband, the Prophet's ﷺ father through nursing, was al-Ḥārith b. ʿAbd al-ʿUzzā,[^s1.378] whose kunyah was Abū ʿAbdillāh.[^s1.384] Her son ʿAbdullāh b. al-Ḥārith was the one who shared her milk with the Prophet ﷺ; according to another report his name was Ḍamrah. Her daughter al-Shaymāʾ used to look after the child along with her mother. Her name is given as Khidhāmah, Judāmah or Ḥudhāfah, the last being held correct by al-Khushanī.[^s1.380] Ḥafṣ b. al-Ḥārith and Umayyah bint al-Ḥārith are also named among his brothers and sisters through nursing.[^s1.380]
 
-## 3. Immediate Abundance
-The moment she put him to her breast, milk flowed abundantly enough for both him and her own son. Her
-husband went that night to their old she-camel — which had given nothing — and found her **udder
-full**; they milked her and drank until satisfied and slept that whole night in comfort, the first in
-a long while (*Subul al-Hudā*, 1:386–387). On the return journey her weak she-donkey outpaced the
-whole caravan, so that her companions asked in astonishment, *"O daughter of Abū Dhuʾayb, is that the
-same donkey you set out with?"* — and she affirmed it, adding, *"By Allāh, it has some affair to
-it."*
+[[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ is counted as his brother through nursing by way of Ḥalīmah, and also by way of another woman of Banū Saʿd.[^s1.379] That woman, Ḥamzah's own nurse, suckled the Prophet ﷺ while he was with Ḥalīmah.[^s1.377] Ḥalīmah also nursed the Prophet's ﷺ cousin [[Abū Sufyān b. al-Ḥārith]] ﵁.[^i7.151]
 
-Arriving in the land of Banū Saʿd, her flock returned each evening full of milk when the whole land
-lay in drought, so that other herdsmen told their own shepherds to graze wherever Ḥalīmah's flock
-grazed (*Subul al-Hudā*, 1:387).
+## Taking the child
 
-## 4. An Attempted Killing at ʿUkāẓ and Dhū al-Majāz
-Passing through the market of **ʿUkāẓ**, a soothsayer saw the child and cried: *"O people of ʿUkāẓ,
-kill this boy, for he shall have dominion!"* — Ḥalīmah slipped away with him and he was saved
-(*Subul al-Hudā*, 1:387). A similar episode occurred at **Dhū al-Majāz**, where a diviner who examined
-children brought to him saw the mark between his shoulders and the redness in his eyes and cried out
-for the Arabs to kill him, *"for the people of his religion will kill you and shatter your idols"* —
-again Ḥalīmah escaped with him. Al-Ṣāliḥī records that the man who had incited the crowd against him
-went mad and died a disbeliever not long after (*Subul al-Hudā*, 1:388).
+The Prophet ﷺ was nursed by his mother [[Āminah bint Wahb]] for seven days, and then by Thuwaybah, the freedwoman of [[Abū Lahab]], for some days until Ḥalīmah arrived.[^s1.375] It may be that Ḥalīmah and the women of her people sought nurslings out of need, because of the hardship and drought that had struck them.[^s1.394]
 
-## 5. Foster-Siblings
-Through Ḥalīmah's household and Thuwaybah's, the Prophet ﷺ had several foster-siblings
-(*al-Bāb al-Thānī fī ikhwatihi ﷺ min al-riḍāʿah*):
+Ḥalīmah told how she came to [[Makkah al-Mukarramah|Makkah]] on a whitish she-donkey so weak and lean that it held back the party. With her were her child and an old she-camel that did not yield a drop of milk. The child kept them awake at night, for neither the camel nor her own breasts had enough for him. Every woman of the party was offered the Messenger of Allāh ﷺ and refused him on learning that he was an orphan, since they hoped for bounty from a child's father. When each of her companions had found a nursling and she had none, she told her husband that she disliked returning without one, and went to take the orphan.[^s1.386] It is also reported that Āminah told her she had been bidden for three nights to have her son nursed among Banū Saʿd, in the family of Abū Dhuʾayb, and described what she had seen while carrying him and at his birth.[^s1.386]
 
-- **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** ﵁ — nursed by both Thuwaybah and Ḥalīmah. Asked by
-  **[[ʿAlī b. Abī Ṭālib]]** ﵁ whether he would marry Ḥamzah's ﵁ daughter, the Prophet ﷺ answered:
-  *"She is my foster-niece."*
-- **Abū Salamah ʿAbdullāh b. ʿAbd al-Asad** — nursed by Thuwaybah, confirmed in the Prophet's ﷺ own
-  words in *Ṣaḥīḥ al-Bukhārī* when declining to marry Abū Salamah's daughter: *"she is my foster-niece
-  — Thuwaybah nursed me and Abū Salamah."*
-- **ʿAbdullāh b. al-Ḥārith** — Ḥalīmah's own son, who shared drinking with him as a child.
-- **Ḥafṣ b. al-Ḥārith** and **Umayyah bint al-Ḥārith**, her other children.
-- **al-Shaymāʾ bint al-Ḥārith** (her given name recorded variously as Khudhāmah, Judhāmah, or
-  Hudhāfah) — who helped nurse and carry him alongside her mother, and later composed verses of
-  affection for him, calling him *"the best of mankind, more beautiful than the face of the moon."*
+When Ḥalīmah put him in her lap her breasts filled with milk; he drank his fill, then his brother did, and both slept. Her husband found the old camel's udder full, and the two of them drank and passed the best of nights.[^s1.386][^s1.387] "Know, Ḥalīmah," he said, "by Allāh, I see that you have taken a blessed soul."[^s1.387] On the way home her she-donkey so outstripped the others that her companions asked whether it was the same animal she had set out on.[^s1.387]
 
-(*Subul al-Hudā*, 1:379–381)
+## Among Banū Saʿd
 
-## 6. Return to Makkah, and the Extended Stay
-At about two years — some reports say four — Ḥalīmah's household brought him to visit his mother,
-reluctant to give him up given the blessing he had brought them. On the way, they fell in with a party
-of Abyssinians who studied the seal of prophethood between his shoulders and the redness of his eyes
-and declared: *"By Allāh, he is a prophet!"* Reaching Āminah, Ḥalīmah begged to keep him longer,
-citing fear of Makkah's ill air for him, and Āminah agreed (*Subul al-Hudā*, 1:388).
+Ḥalīmah knew no land more barren than that of Banū Saʿd, yet her flock came back from grazing full and rich in milk. Her people told their herdsmen to graze where her flock did, but their animals still came back hungry and dry. Love of the child was cast into people's hearts, and the sick would place his hand on the place that hurt and soon recover by Allāh's leave.[^s1.387] He would drink from one breast and refuse the other.[^s1.391] Among the verses with which she dandled him was a prayer that her Lord, having given him, would preserve him and raise him high.[^s1.391]
 
-## 7. The Splitting of His Chest
-It was during this extended stay, while he was out with other boys, that the event of
-**[[Shaqq al-Ṣadr]]** occurred — the opening of his chest by the angels and the removal of what is
-described as *"the portion of Shayṭān"* from his heart. Alarmed, Ḥalīmah and her husband resolved to
-return him to his mother without delay, fearing something had befallen him
-(*Subul al-Hudā*, 1:389–390).
+Some Jews who passed by, when she asked them about the child, urged one another to kill him, and asked whether he was an orphan. She answered that her husband was his father and she his mother, and they said that had he been an orphan they would have killed him.[^s1.387] At the market of ʿUkāẓ a soothsayer cried, "Kill this boy, for he will have dominion!" and she slipped away with him.[^s1.387]
 
-## 8. Lost, and Found by ʿAbd al-Muṭṭalib's Prayer
-On this return, Ḥalīmah lost track of him briefly amid the crowds approaching his family's quarter in
-Makkah. She went to **[[ʿAbd al-Muṭṭalib]]**, telling him she had brought Muḥammad that night but lost
-him at the edge of the city and did not know where he was. ʿAbd al-Muṭṭalib stood at the Kaʿbah calling
-upon Allāh to return him, reciting:
+When he reached two years he was weaned; he grew as no other boys did, and was as though four years old.[^s1.387][^s1.388] They brought him to his mother on a visit, though they were most eager to take him back. On the way, at the valley of al-Surar, some Abyssinians saw the seal of prophethood between his shoulders and a redness in his eyes and declared him a prophet. Ḥalīmah and her husband asked Āminah to leave him with them for the year, fearing for him the pestilence of Makkah, and pressed her until she agreed.[^s1.388] Passing Dhū al-Majāz on the way back, she had again to slip away with him when a diviner called on the Arabs to kill him.[^s1.388]
 
-> «لَا هُمَّ رُدَّ رَاكِبِي مُحَمَّدَا … اُرْدُدْهُ لِي ثُمَّ اتَّخِذْ عِنْدِي يَدَا»
-> *"O Allāh, return my rider Muḥammad to me — return him to me, and thereby place a favour with me."*
+## The splitting of his chest
 
-A voice was heard from the sky telling the people not to be alarmed, for *"Muḥammad has a Lord who
-will never forsake him nor let him be lost,"* and directing them to the valley of Tihāmah, by a tree,
-where he was found safe. ʿAbd al-Muṭṭalib rewarded Ḥalīmah generously and sent her home
-(*Subul al-Hudā*, 1:390–391).
+Two or three months later his foster-brother came running to say that a man had seized Muḥammad, carried him to a mountain-top and split open his chest. Ḥalīmah and her husband hurried out and found him sitting there, his colour changed, gazing at the sky. He told them of those who had come to him, opened him without causing him pain and washed his inward parts with snow (see [[Shaqq al-Ṣadr]]).[^s1.388][^s1.389]
 
-## 9. Her Islam and Later Visits
-**Ibn Kathīr** held that Ḥalīmah likely did not live to see the Prophet's ﷺ mission. **Ibn Ḥajar
-al-ʿAsqalānī**, in *Sharḥ al-Durar*, disputes this on the strength of narrations from
-**ʿAbdullāh b. Jaʿfar** ﵄, who reported directly from her, and from testimony that she came to the
-Prophet ﷺ after his marriage to **[[Khadījah bint Khuwaylid]]** ﵂ complaining of drought, whereupon
-Khadījah ﵂ gave her forty sheep and a camel — and again after the conquest of **Ḥunayn**, where the
-Prophet ﷺ spread out his own cloak for her to sit upon (*Subul al-Hudā*, 1:382–384). She is counted
-among the female Companions who narrated from him, listed by Abū Bakr Aḥmad b. Abī Khaythamah under
-the letter *ḥāʾ*: *"Ḥalīmah bint Abī Dhuʾayb."*
+People urged her to take him to a soothsayer, and she did so over her own objection. When the man, having heard the boy's account, called for him to be killed, she snatched the child from him. Her husband then thought that they should return him to his mother.[^s1.389]
 
-Her husband **al-Ḥārith**'s own conversion is reported to have come only **after the Prophet's ﷺ
-death**, though he is said to have declared, on embracing Islam, that had his foster-son taken him by
-the hand and shown him the way himself, he would not have let go until he entered Paradise
-(*Subul al-Hudā*, 1:385).
+## Return to Makkah
 
-## 10. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 375 (the ten wet-nurses).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 379–381 (foster-siblings).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 382–385 (her Islam and later visits; her husband).
-4. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 386–391 (the full nursing narrative, the market
-   incidents, the return, and being lost and found).
+It is said that as Ḥalīmah was bringing him to Makkah she lost him among the people in the upper part of the town. [[ʿAbd al-Muṭṭalib]] stood at the Kaʿbah praying for his return and heard a voice from the sky saying that Muḥammad had a Lord who would not let him be lost. He rode out, followed by Waraqah b. Nawfal, found the child standing under a tree, and brought him back, then slaughtered camels and fed the people of Makkah.[^s1.390]
+
+Āminah asked why they had brought him back when they had been so eager for him, and would not let the matter rest until they told her. She answered that Satan had no way to him.[^s1.390] ʿAbd al-Muṭṭalib then equipped Ḥalīmah handsomely and sent her home.[^s1.391]
+
+## Later visits and Islam
+
+Ḥalīmah came to the Prophet ﷺ after he had married [[Khadījah bint Khuwaylid]] ﵂ and complained of drought. He spoke to Khadījah, who gave her forty sheep and a camel;[^s1.383] in another account she gave twenty head of sheep and some young camels.[^s1.391] Ḥalīmah then came to him after the start of his prophethood, accepted Islam and gave the pledge, and her husband accepted Islam.[^s1.383]
+
+Abū al-Ṭufayl, then a boy, saw the Prophet ﷺ dividing meat at al-Jiʿrānah when a bedouin woman approached. He spread his cloak for her and she sat on it, and Abū al-Ṭufayl was told that she was the mother who had nursed him.[^i8.88][^s5.406] A woman who had nursed him once asked leave to come in; when she entered he said, "My mother, my mother!" and spread his cloak for her.[^s1.382] According to a report that reached ʿAmr b. al-Sāʾib, transmitted with a sound chain, his father through nursing came to him one day, then his mother, then his brother; he spread part of his garment for each parent and seated the brother before him.[^s1.383]
+
+Al-Shaymāʾ too came to him and said that she was his sister through nursing, giving as proof a bite he had given her on the back while she carried him. He recognised the mark, seated her on his cloak and offered her the choice of staying with him, honoured, or returning to her people with provision. She chose to return.[^s1.380]
+
+As for al-Ḥārith, he came to the Prophet ﷺ at Makkah, where [[Quraysh]] asked him whether he had heard what this son of his said about people being raised after death. The Prophet ﷺ told him that he did say so, and that when that day came he would take his father by the hand. Al-Ḥārith afterwards accepted Islam and was a good Muslim, and would say that if his son took him by the hand, he would not let go of him until he had brought him into Paradise, if Allāh willed.[^s1.384][^s1.385]
+
+After the Prophet's ﷺ death, Ḥalīmah is reported to have come to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and then to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, each of whom spread his cloak for her and met her need.[^s1.383]
+
+## Narration
+
+[[ʿAbdullāh b. Jaʿfar]] ﵄ narrated from her, including the story of her nursing the Prophet ﷺ.[^i8.87] Ibn Abī Khaythamah listed her among the women who narrated from the Prophet ﷺ.[^s1.383]
+
+## Points of difference
+
+**Her father's name and lineage.** Her father Abū Dhuʾayb is named ʿAbdullāh b. al-Ḥārith b. Shijnah, with the lineage continuing to Rizām, Nāḍirah and Saʿd b. Bakr.[^i8.87] Ibn al-Kalbī named him al-Ḥārith b. ʿAbdullāh b. Sijnah, which al-Balādhurī held to be the established view.[^s1.378] Ibn Mandah called her Ḥalīmah bint al-Ḥārith, after her grandfather.[^i8.88]
+
+**Whether she lived to see his prophethood.** [[Ibn Kathīr]] held that she apparently did not. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejected this, since ʿAbdullāh b. Jaʿfar, born well after the start of the mission, reported "Ḥalīmah told me", and she came to the Prophet ﷺ at al-Jiʿrānah. Against the wording "I was told about Ḥalīmah" found in some versions, it has been answered that ʿAbdullāh may have heard part of the story from her and part from others. Ibn Ḥajar judged the evidence that he met her plentiful, with good chains.[^s1.382] Al-Mundhirī likewise stated that she accepted Islam, came to the Prophet ﷺ and narrated from him.[^s1.383] Mughulṭāy wrote a tract on her faith.[^s1.382]
+
+**The woman at al-Jiʿrānah.** Al-Dimyāṭī claimed that the visitor was the Prophet's ﷺ sister. Ibn Ḥajar answered that the many chains agree that it was his mother, and it is also argued that no one is found calling a sister "mother".[^s1.383] Al-Dhahabī's suggestion that she may have been Thuwaybah is rejected because Thuwaybah died in 7 AH.[^s1.382]
+
+**When al-Ḥārith accepted Islam.** Against the reports above, Ibn Isḥāq said it had reached him that al-Ḥārith accepted Islam only after the Prophet's ﷺ death.[^s1.385]
+
+**The child's age at his return.** [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] is reported to have said that he returned to his mother at five years old, others at four, and al-Umawī at six, saying that Ḥalīmah brought him every year to visit his grandfather.[^s1.391]
+
+## References
+
+- *al-Iṣābah*, Ibn Ḥajar.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+
+[^i7.151]: *al-Iṣābah*, no. 10028 (7:151).
+[^i8.87]: *al-Iṣābah*, no. 11056 (8:87), partly from Abū ʿUmar; her report through ʿAbdullāh b. Jaʿfar was recorded by Abū Yaʿlā and Ibn Ḥibbān.
+[^i8.88]: *al-Iṣābah*, no. 11056 (8:88), from Abū Dāwūd, Abū Yaʿlā and others.
+[^s1.375]: *Subul al-Hudā*, 1:375.
+[^s1.377]: *Subul al-Hudā*, 1:377, from Ibn Saʿd.
+[^s1.378]: *Subul al-Hudā*, 1:378, from Ibn Isḥāq, Ibn al-Kalbī, al-Balādhurī and al-Nawawī.
+[^s1.379]: *Subul al-Hudā*, 1:379.
+[^s1.380]: *Subul al-Hudā*, 1:380, from Ibn Isḥāq, al-Bayhaqī, Abū ʿUmar and others.
+[^s1.382]: *Subul al-Hudā*, 1:382, from Ibn Kathīr, Ibn Ḥajar, Ibn Saʿd and Mughulṭāy.
+[^s1.383]: *Subul al-Hudā*, 1:383, from Ibn al-Jawzī, Abū Dāwūd, Ibn Saʿd, Ibn Abī Khaythamah, al-Mundhirī and others.
+[^s1.384]: *Subul al-Hudā*, 1:384, from Ibn Isḥāq.
+[^s1.385]: *Subul al-Hudā*, 1:385, from Ibn Isḥāq.
+[^s1.386]: *Subul al-Hudā*, 1:386, a narrative composed from several reports, among them those of ʿAbdullāh b. Jaʿfar from Ḥalīmah and of Ibn ʿAbbās; the latter's chain includes a criticised narrator, though most of it has strong corroboration.
+[^s1.387]: *Subul al-Hudā*, 1:387, from the same narrative, Ibn Saʿd, al-Zuhrī and Abū Nuʿaym.
+[^s1.388]: *Subul al-Hudā*, 1:388, from Abū Nuʿaym, Ibn Saʿd and others.
+[^s1.389]: *Subul al-Hudā*, 1:389.
+[^s1.390]: *Subul al-Hudā*, 1:390, from Ibn Isḥāq, Ibn Saʿd and Ibn al-Jawzī.
+[^s1.391]: *Subul al-Hudā*, 1:391, from Ibn al-Muʿallā, Ibn Sabʿ, al-Wāqidī, al-Umawī and others.
+[^s1.394]: *Subul al-Hudā*, 1:394, from al-Suhaylī.
+[^s5.406]: *Subul al-Hudā*, 5:406, from Abū Dāwūd, Abū Yaʿlā and al-Bayhaqī.
