@@ -2480,3 +2480,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S11.119.02 — Qutham is called foster-brother of al-Ḥusayn, while the report of Umm al-Faḍl names al-Ḥasan; reading taken: al-Ḥasan nursed with him, "also called the foster-brother of al-Ḥusayn"
 - 2026-12-24 · rewrite · B11.303.01 — his death stands in a list of the dead before the year 56, B11.305.01 places the Samarqand campaign in 56; reading taken: 56 AH for the campaign, "it is said" he died in it, no death year in frontmatter
 - 2026-12-24 · fix · S 11:120 — ledger has no entry for the second half of the saying on generosity (S11.120.06 stops at «عطية»), and «فكان على يد عظيمة» is unclear as printed; reading taken: the note adds that the generous man regards the asker as having done him a favour, and leaves out the unclear words
+
+## Anas b. al-Naḍr
+- 2026-12-24 · rewrite · I8.133.03 — *al-Iṣābah* 8:133 quotes «منهم أنس بن النضر» within a report it gives from al-Bukhārī; the words are not in al-Bukhārī 2703 or 4611; reading taken: "one citation of the report adds", cited to *al-Iṣābah* only
+- 2026-12-24 · rewrite · M1675.01, I8.134.01 — Muslim 1675 has the sister of al-Rubayyiʿ (Umm Ḥārithah) wounding a person, against al-Bukhārī 2703; reading taken: both reported, with Ibn Ḥajar's verdict
