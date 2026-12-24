@@ -1,6 +1,6 @@
 # al-Masjid al-Ḥarām — Ṣaḥīḥayn reports
 
-- pages read: K 398, 504, 505, 1189, 1190, 1585, 1597, 1600, 1605, 1610, 1611, 1791, 3425, 3570, 4188, 4255, 4289 (K 1:88–5:149); M 1230, 1268, 1270, 1329, 1333, 1394, 1397
+- pages read: K 398, 504, 505, 1189, 1190, 1585, 1597, 1600, 1605, 1610, 1611, 1791, 3425, 3570, 4188, 4255, 4289 (K 1:88–5:149); M 1230, 1268, 1270, 1329, 1333, 1394, 1397; coverage pass: K 399, 520, 1582, 1622, 1834, 3830, 3856, 3886, 4287; M 2797
 - taḥqīq: the editors' notes of M 1329, 1333, 1394 (glosses and a khilāf that bear on the mosque or the House)
 - feeds: al-Masjid al-Ḥarām
 - skipped: isnāds; repeated wordings within a number that add nothing
@@ -206,3 +206,57 @@ Aslam saw ʿUmar kiss the Stone and say: had I not seen the Messenger of Allāh 
 ### M1270.01 · matn · plain
 > رأيت الأصلع (يعني عمر بن الخطاب) يقبل الحجر
 ʿAbdullāh b. Sarjis saw ʿUmar kissing the Stone.
+
+## Events at the mosque (coverage pass)
+
+### K1582.01 · matn · plain
+> لما بنيت الكعبة، ذهب النبي صلى الله عليه وآله وسلم وعباس ينقلان الحجارة
+Jābir: when the Kaʿbah was built, the Prophet and ʿAbbās went carrying stones.
+
+### K520.01 · matn · plain
+> بينما رسول الله صلى الله عليه وآله وسلم قائم يصلي عند الكعبة وجمع قريش في مجالسهم
+ʿAbdullāh (b. Masʿūd): the Messenger of Allāh was standing praying at the Kaʿbah while Quraysh were in their gatherings.
+
+### K520.02 · matn · plain
+> فلما سجد رسول الله صلى الله عليه وآله وسلم، وضعه بين كتفيه
+When he prostrated, the most wretched of them put it (a camel's entrails) between his shoulders.
+
+### K520.03 · matn · plain
+> فانطلق منطلق إلى فاطمة عليها السلام وهي جويرية، فأقبلت تسعى، وثبت النبي صلى الله عليه وآله وسلم ساجدا، حتى ألقته عنه
+Someone went to Fāṭimah, then a young girl; she came running and threw it off him, while he stayed prostrate.
+
+### K3856.01 · matn · plain
+> بينا النبي صلى الله عليه وآله وسلم يصلي في حجر الكعبة، إذ أقبل عقبة بن أبي معيط، فوضع ثوبه في عنقه، فخنقه خنقا شديدا، فأقبل أبو بكر حتى أخذ بمنكبه، ودفعه عن النبي صلى الله عليه وآله وسلم
+ʿAbdullāh b. ʿAmr b. al-ʿĀṣ, on the worst thing the polytheists did: while the Prophet was praying in the Ḥijr of the Kaʿbah, ʿUqbah b. Abī Muʿayṭ put his garment round his neck and throttled him hard, until Abū Bakr seized his shoulder and pushed him off.
+
+### K3886.01 · matn · plain
+> لما كذبني قريش، قمت في الحجر، فجلا الله لي بيت المقدس، فطفقت أخبرهم عن آياته وأنا أنظر إليه
+When Quraysh called me a liar, I stood in the Ḥijr, and Allāh showed Bayt al-Maqdis to me, and I told them of its signs while looking at it.
+
+### K399.01 · matn · plain
+> كان رسول الله صلى الله عليه وآله وسلم صلى نحو بيت المقدس ستة عشر أو سبعة عشر شهرا، وكان رسول الله صلى الله عليه وآله وسلم يحب أن يوجه إلى الكعبة
+Al-Barāʾ: the Messenger of Allāh prayed toward Bayt al-Maqdis sixteen or seventeen months, and loved to be turned to the Kaʿbah; then 2:144 came down and he turned to the Kaʿbah.
+
+### K4287.01 · matn · plain
+> دخل النبي صلى الله عليه وآله وسلم مكة يوم الفتح، وحول البيت ستون وثلاثمائة نصب، فجعل يطعنها بعود في يده
+ʿAbdullāh: the Prophet entered Makkah on the day of the conquest with three hundred and sixty idols around the House, and began striking them with a stick in his hand, saying "The truth has come and falsehood has vanished".
+
+### K1834.01 · matn · plain
+> فإن هذا بلد حرم الله يوم خلق السماوات والأرض، وهو حرام بحرمة الله إلى يوم القيامة
+The Prophet on the day of the conquest of Makkah: this town Allāh made sacred the day He created the heavens and the earth, and it is sacred by Allāh's sanctity until the Day of Resurrection.
+
+### K1622.01 · matn · plain
+> ألا، لا يحج بعد العام مشرك، ولا يطوف بالبيت عريان
+Abū Hurayrah: in the pilgrimage before the Farewell Pilgrimage, over which the Messenger of Allāh had appointed Abū Bakr, he was sent to proclaim on the Day of Sacrifice: no polytheist shall make pilgrimage after this year, and none shall circle the House naked.
+
+### K3830.01 · matn · plain
+> لم يكن على عهد النبي صلى الله عليه وآله وسلم حول البيت حائط، كانوا يصلون حول البيت، حتى كان عمر، فبنى حوله حائطا
+ʿAmr b. Dīnār and ʿUbaydullāh b. Abī Yazīd: in the time of the Prophet there was no wall around the House; people prayed around the House, until ʿUmar built a wall around it.
+
+### K3830.02 · matn · plain
+> جدره قصير. فبناه ابن الزبير
+ʿUbaydullāh: its wall was low; then Ibn al-Zubayr built it.
+
+### M2797.01 · matn · plain
+> قال فأتى رسول الله صلى الله عليه وآله وسلم وهو يصلي. زعم ليطأ على رقبته
+Abū Hurayrah: Abū Jahl, having sworn by al-Lāt and al-ʿUzzā to tread on his neck if he saw him prostrate, came to him as he prayed, but drew back, saying there was between them a trench of fire.
