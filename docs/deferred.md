@@ -1914,3 +1914,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.190.06 — which report al-Baghawī's chain to Ibn Isḥāq carries (apparently the brotherhood); reading taken: "it", not identified
 - 2026-12-23 · ledger · I2.190.07 — whether «وهو والد زيد بن خارجة» is inside the report from Ibn Isḥāq; reading taken: stated with no speaker named
 - 2026-12-23 · ledger · I8.80.04 — «أمهما هزيلة» has no second person named; reading taken: it concerns Ḥabībah's mother, never Khārijah's
+- 2026-12-23 · ledger · S3.266.01 — whose words the two views on Abū Bakr's host are (the passage closes a quotation); reading taken: Khubayb b. Isāf, "it is said" Khārijah, no speaker named
+- 2026-12-23 · ledger · S4.207.05 — «إن رسول الله قد قتل» is printed without «كان»; reading taken: conditional, "If the Messenger of Allāh ﷺ has been killed"
+- 2026-12-23 · ledger · I3.044.02 — «وكان أبوه أو أخوه سعد بن خارجة أصيبا» (or, with a dual verb); reading taken: as printed, "his father or his brother Saʿd"
