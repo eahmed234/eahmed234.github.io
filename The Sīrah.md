@@ -532,7 +532,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Jannat al-Baqīʿ]] — *Baqīʿ al-Gharqad; the Sacred Cemetery of the Companions and Household*
 - [[Biʾr Rūmah]] — *The Fresh Water Well of Madīnah purchased and endowed for the Muslims by ʿUthmān ﵁*
 - [[Dhū al-Ḥulayfah]] — *The Mīqāt of the People of Madīnah and starting station of the Farewell Pilgrimage*
-- [[al-Rawḥāʾ]] — *The Blessed Waystation of Seventy Prophets*
+- [[al-Rawḥāʾ]] — *A village on the road between Makkah and Madīnah*
 - [[al-Juḥfah]] — *Historic Mīqāt of the north & site of the Zuhrah withdrawal*
 - [[al-Jurf]] — *Northern military encampment and staging ground of Madīnah*
 - [[Badr]] — *The Valley of the Wells & Yawm al-Furqān*
