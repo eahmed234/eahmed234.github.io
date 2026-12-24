@@ -3019,3 +3019,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Khuzāʿah
 - 2026-12-24 · verify · K3520.41 / S6.212.41 — the Ṣaḥīḥ makes ʿAmr b. Luḥayy b. Qamaʿah b. Khindif the father of Khuzāʿah, the gloss at *Subul* 6:212 calls them a clan of al-Azd; reading taken: the Ṣaḥīḥ leads, the second is given as "also described"
 - 2026-12-24 · verify · K112.41 / S5.256.42 — the man Khuzāʿah killed is of Banū Layth in the Ṣaḥīḥayn and of Hudhayl in *Subul*, and it is unclear whether this is one killing or two; reading taken: the Ṣaḥīḥayn account first, *Subul*'s as "another report", no identification made
+
+## Banū ʿAbd al-Ashhal
+- 2026-12-24 · ledger · M1392.02 — the matn prints «بني عبد الحارث بن الخزرج», which the editor's note (M1392.04) gives from al-Qāḍī as the transmitters' error for «بني الحارث»; reading taken: the entry keeps the print and M1392.04 records the correction

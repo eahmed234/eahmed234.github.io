@@ -13,42 +13,98 @@ tags:
   - awsi
   - medina
   - unverified
-lineage: "A leading clan of [[al-Aws]], descended from ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj b. ʿAmr (al-Nābīt) b. Mālik b. al-Aws"
+lineage: "A clan of [[al-Aws]], descendants of ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj b. al-Nabīt b. Mālik b. al-Aws"
 chieftains:
   - "[[Saʿd b. Muʿādh]] ﵁"
   - "[[Usayd b. Ḥuḍayr]] ﵁"
-primary_source: "*Subul al-Hudā*, 3:198–199, 5:469"
+allies:
+  - "[[Ḥusīl b. Jābir (al-Yamān)|al-Yamān]]"
+  - "[[Muḥammad b. Maslamah]]"
+notable_members:
+  - "[[ʿAbbād b. Bishr]] ﵁"
+  - "[[Saʿd b. Zayd al-Ashhalī]] ﵁"
+  - "[[al-Uṣayrim (ʿAmr b. Thābit)]] ﵁"
+primary_source: "*Subul al-Hudā*, 3:198–199; *Ṣaḥīḥ al-Bukhārī*, no. 3789"
 ---
 
 # Banū ʿAbd al-Ashhal (بنو عبد الأشهل)
-*The Aristocratic Chieftains of al-Aws and the First Entire Clan of Madīnah to Embrace Islam*
+*A clan of the Anṣār, of al-Aws*
 
-## 1. Lineage & Aristocratic Primacy
-**Banū ʿAbd al-Ashhal** were the aristocratic leaders of the Aws tribe of Yathrib. Their genealogical lineage ascends to ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj b. ʿAmr (al-Nābīt) b. Mālik b. **[[al-Aws]]** (*Subul al-Hudā*, 3:198).
+**Banū ʿAbd al-Ashhal** were a clan of [[al-Aws]] among the [[al-Anṣār|Anṣār]] of [[al-Madīnah al-Munawwarah|Madīnah]],[^i3.70][^i2.39] the clan of [[Saʿd b. Muʿādh]] ﵁ and [[Usayd b. Ḥuḍayr]] ﵁.[^s3.198] All of them but one man accepted Islam in a single day,[^s3.199] and the Prophet ﷺ named them among the best houses of the Anṣār.[^bukh3789]
 
-In the Prophetic assessment of tribal virtue, Banū ʿAbd al-Ashhal held an extraordinarily exalted rank. Upon returning from Tabūk, when viewing Madīnah from the heights, the Messenger of Allāh ﷺ declared:
-> «خَيْرُ دُورِ الْأَنْصَارِ بَنُو النَّجَّارِ، ثُمَّ دَارُ بَنِي عَبْدِ الْأَشْهَلِ، ثُمَّ دَارُ بَنِي سَاعِدَةَ...»
-> *"The best of the homes of the Anṣār are Banū al-Najjār, then the home of Banū ʿAbd al-Ashhal, then the home of Banū Sāʿidah..."* (*Subul al-Hudā*, 5:469).
+## Lineage and quarter
 
-## 2. The Conversion of the Entire Clan
-The entry of Banū ʿAbd al-Ashhal into Islam represents one of the most decisive turning points in early Sīrah history (*Subul al-Hudā*, 3:198–199).
+The clan descended from ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj b. al-Nabīt b. Mālik b. al-Aws.[^i3.70] Jusham's brother was Ḥārithah b. al-Ḥārith.[^i3.496] Each clan of the Anṣār lived in its own quarter, known as its *dār* ("house").[^musl2511]
 
-When the emissary **[[Muṣʿab b. ʿUmayr]]** ﵁ and **[[Asʿad b. Zurārah]]** ﵁ sat preaching in an orchard of Banū Ẓafar, the two chieftains of Banū ʿAbd al-Ashhal—**[[Saʿd b. Muʿādh]]** ﵁ and **[[Usayd b. Ḥuḍayr]]** ﵁—were still polytheists (*Subul al-Hudā*, 3:198).
+## Chiefs and members
 
-First, Usayd took his lance to confront them. Upon listening to the recitation of the Qurʾān, his heart opened instantly to the faith; he bathed, purified his garments, bore the testimony of truth, and performed prayer (*Subul al-Hudā*, 3:198–199). He then guided Saʿd b. Muʿādh to them. When Saʿd sat, listened to the divine verses, and witnessed the celestial light of the message, he embraced Islam on the spot (*Subul al-Hudā*, 3:199).
+At the time of their conversion the two chiefs of the clan were Saʿd b. Muʿādh and Usayd b. Ḥuḍayr.[^s3.198] Saʿd, the chief of al-Aws, was present at [[Ghazwat Badr al-Kubrā|Badr]], was struck by an arrow at [[Ghazwat al-Khandaq|al-Khandaq]], gave judgement on [[Banū Qurayẓah]] and died of his wound in the year 5 AH.[^i3.70] Usayd was one of the *naqībs* (leaders) on the night of al-ʿAqabah, the one for Banū ʿAbd al-Ashhal.[^s3.204]
 
-Saʿd returned immediately to the assembly of Banū ʿAbd al-Ashhal and addressed them:
-> «يَا بَنِي عَبْدِ الْأَشْهَلِ، كَيْفَ تَعْلَمُونَ أَمْرِي فِيكُمْ؟ قَالُوا: سَيِّدُنَا وَأَفْضَلُنَا رَأْيًا وَأَيْمَنُنَا نَقِيبَةً. قَالَ: فَإِنَّ كَلَامَ رِجَالِكُمْ وَنِسَائِكُمْ عَلَيَّ حَرَامٌ حَتَّى تُؤْمِنُوا بِاللَّهِ وَرَسُولِهِ!»
-> *"O Banū ʿAbd al-Ashhal! How do you know my standing among you? They said: 'Our leader, the best of us in judgment, and the most auspicious in leadership.' He declared: 'Then the speech of your men and your women is unlawful to me until you believe in Allāh and His Messenger!'"* (*Subul al-Hudā*, 3:199).
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that three of the Anṣār, all of Banū ʿAbd al-Ashhal, were unsurpassed in merit: Saʿd b. Muʿādh, Usayd b. Ḥuḍayr and [[ʿAbbād b. Bishr]] ﵃.[^i3.496] ʿAbbād was present at Badr, was among those who killed [[Kaʿb b. al-Ashraf]] and was martyred at al-Yamāmah.[^i3.496]
 
-By that very evening, not a single man or woman remained in the entire settlement of Banū ʿAbd al-Ashhal except that they had accepted Islam—with the single exception of **[[al-Uṣayrim (ʿAmr b. Thābit)]]** ﵁, whose conversion was delayed until the Day of Uḥud, where he fought, was martyred, and entered Paradise without having performed a single prostration (*Subul al-Hudā*, 3:199).
+[[Saʿd b. Zayd al-Ashhalī]] ﵁ was also present at Badr.[^i3.51] The Prophet ﷺ sent him to Najd with captives of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], in exchange for whom he bought horses and weapons,[^s5.16] and in the year 8 AH, at the [[Fatḥ Makkah|Conquest of Makkah]], sent him with twenty horsemen to demolish the idol Manāt at al-Mushallal.[^s6.199]
 
-## 3. Notable Companions of Banū ʿAbd al-Ashhal
-- **[[Saʿd b. Muʿādh]]** ﵁ — Paramount chieftain of al-Aws whose death caused the Divine Throne of the All-Merciful to shake.
-- **[[Usayd b. Ḥuḍayr]]** ﵁ — Master of Qurʾānic recitation whose nocturnal recitation drew down angels from the celestial realm.
-- **[[al-Uṣayrim (ʿAmr b. Thābit)]]** ﵁ — The martyr who entered Paradise without a single prayer.
-- **[[Saʿd b. Zayd al-Ashhalī]]** ﵁ — Knight and commander of the expedition that demolished the pagan idol Manāt.
+## Allies
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 3, pp. 198–199.
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 469.
+[[Ḥusīl b. Jābir (al-Yamān)|al-Yamān]], the father of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]], had shed blood and fled to Madīnah, where he made an alliance with Banū ʿAbd al-Ashhal.[^i2.39] [[Muḥammad b. Maslamah]] al-Ḥārithī was also their ally (*ḥalīf*).[^i6.28]
+
+## Acceptance of Islam
+
+After the [[Bayʿat al-ʿAqabah al-Ūlā|pledge of the twelve at al-ʿAqabah]], the Prophet ﷺ sent [[Muṣʿab b. ʿUmayr]] ﵁ to Madīnah with them.[^s3.197] [[Asʿad b. Zurārah]] ﵁ took Muṣʿab towards the quarters of Banū ʿAbd al-Ashhal and Banū Ẓafar, and they sat in a garden of Banū Ẓafar with men who had accepted Islam. Saʿd and Usayd were still polytheists, and Saʿd sent Usayd to drive the two visitors away.[^s3.198] Usayd came with his spear, but agreed to sit and listen; after hearing Muṣʿab and the Qurʾān he washed, purified his garments, testified to the truth and prayed.[^s3.198][^s3.199] He then sent Saʿd to them, and Saʿd too heard them and accepted Islam.[^s3.199]
+
+Saʿd told his clan that the speech of their men and women was forbidden to him until they believed in Allāh and His Messenger. By evening every man and woman in the quarter of Banū ʿAbd al-Ashhal was Muslim, except al-Uṣayrim ʿAmr b. Thābit, who held back until the day of [[Ghazwat Uḥud|Uḥud]].[^s3.199]
+
+## The pledge of the seventy and the qiblah
+
+At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of the seventy at al-ʿAqabah]],[^s3.201] Banū ʿAbd al-Ashhal held that the first to give his hand to the Prophet ﷺ was Abū al-Haytham b. al-Tayyihān. [[Banū al-Najjār]] claimed this for Asʿad b. Zurārah, while [[Kaʿb b. Mālik]] ﵁ named [[al-Barāʾ b. Maʿrūr]].[^s3.206]
+
+[[Rāfiʿ b. Khadīj]] ﵁ was praying among Banū ʿAbd al-Ashhal when a man came with the news that the Prophet ﷺ had been commanded to face the Kaʿbah, and their imām turned them towards it ([[Taḥwīl al-Qiblah|the change of the qiblah]]).[^s3.371]
+
+## Uḥud and after
+
+While the Prophet ﷺ and his Companions were at Uḥud, al-Uṣayrim accepted Islam, took up his arms, joined the fighting and was badly wounded. Men of the clan searching for their dead found him, and he told them that he had come out of desire for Islam. He died soon afterwards in their hands. When he was mentioned to the Prophet ﷺ, he said that he was one of the people of Paradise.[^s4.212] Abū Hurayrah ﵁ used to speak of him as the man who entered Paradise without ever having prayed.[^i4.501]
+
+After the dead had been buried, most of the Muslims around the Prophet ﷺ were wounded, above all [[Banū Salimah]] and Banū ʿAbd al-Ashhal.[^s4.227] Returning from Uḥud, he came upon Banū ʿAbd al-Ashhal weeping over their slain. His eyes filled with tears and he said: "But [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] has no women to weep for him."[^s4.228] Two men of the clan, ʿAbdullāh b. Sahl and Rāfiʿ b. Sahl, both badly wounded at Uḥud, nevertheless set out after him to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] without a mount, ʿAbdullāh at times carrying Rāfiʿ on his back, and the Prophet ﷺ prayed for good for them. It is also said that the two men were Anas and Muʾnis, sons of Faḍālah, of Banū Ẓafar, though nothing rules out that this happened to both pairs.[^s4.310]
+
+When the alarm was raised for [[Ghazwat Dhī Qarad|Dhū Qarad]], a horse of Maḥmūd b. Maslamah was circling the palm trunk to which it was tied in a garden. Women of Banū ʿAbd al-Ashhal urged Muḥriz b. Naḍlah, called Qumayr, to ride it and join the Prophet ﷺ. He did so and was killed, and the horse returned to its tether among the clan.[^s5.98]
+
+## Among the best houses of the Anṣār
+
+According to [[Abū Usayd al-Sāʿidī]] ﵁, the Prophet ﷺ said: "The best of the houses of the Anṣār are Banū al-Najjār, then Banū ʿAbd al-Ashhal, then Banū al-Ḥārith b. al-Khazraj, then [[Banū Sāʿidah]]; and in all the houses of the Anṣār there is good."[^bukh3789] Abū Ḥumayd reports these words, with the same order, as spoken when the army came in sight of Madīnah on its return from [[Ghazwat Tabūk|Tabūk]].[^musl1392] In the report of [[Abū Hurayrah]] ﵁, however, the Prophet ﷺ named Banū ʿAbd al-Ashhal first, before Banū al-Najjār.[^musl2512]
+
+## After the Prophet ﷺ
+
+When the Prophet ﷺ died, Usayd b. Ḥuḍayr, among Banū ʿAbd al-Ashhal, joined those who rallied to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^s12.311]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+
+[^s3.197]: *Subul al-Hudā*, 3:197, from Ibn Isḥāq.
+[^s3.198]: *Subul al-Hudā*, 3:198, from Ibn Isḥāq.
+[^s3.199]: *Subul al-Hudā*, 3:199, from Ibn Isḥāq.
+[^s3.201]: *Subul al-Hudā*, 3:201, from Jābir b. ʿAbdullāh.
+[^s3.204]: *Subul al-Hudā*, 3:204.
+[^s3.206]: *Subul al-Hudā*, 3:206, from Ibn Isḥāq and from the ḥadīth of Kaʿb b. Mālik.
+[^s3.371]: *Subul al-Hudā*, 3:371.
+[^s4.212]: *Subul al-Hudā*, 4:212, from Ibn Isḥāq, Abū Dāwūd and al-Ḥākim.
+[^s4.227]: *Subul al-Hudā*, 4:227, from Rifāʿah b. Rāfiʿ.
+[^s4.228]: *Subul al-Hudā*, 4:228.
+[^s4.310]: *Subul al-Hudā*, 4:310, from Ibn Isḥāq and al-Wāqidī.
+[^s5.16]: *Subul al-Hudā*, 5:16, from Ibn Isḥāq and others.
+[^s5.98]: *Subul al-Hudā*, 5:98.
+[^s6.199]: *Subul al-Hudā*, 6:199.
+[^s12.311]: *Subul al-Hudā*, 12:311.
+[^bukh3789]: *Ṣaḥīḥ al-Bukhārī*, no. 3789.
+[^musl1392]: *Ṣaḥīḥ Muslim*, no. 1392.
+[^musl2511]: *Ṣaḥīḥ Muslim*, no. 2511, editor's note (taḥqīq).
+[^musl2512]: *Ṣaḥīḥ Muslim*, no. 2512.
+[^i2.39]: *al-Iṣābah*, 2:39.
+[^i3.51]: *al-Iṣābah*, no. 3165 (3:51), from Mūsā b. ʿUqbah, Ibn Isḥāq and others.
+[^i3.70]: *al-Iṣābah*, no. 3212 (3:70).
+[^i3.496]: *al-Iṣābah*, 3:496.
+[^i4.501]: *al-Iṣābah*, 4:501.
+[^i6.28]: *al-Iṣābah*, 6:28.
