@@ -492,6 +492,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I8.196.13 — «وصحح عن عائشة» names no authenticator; reading taken: "it has been authenticated", no one named
 - 2026-12-15 · rewrite · I8.196.12 — no ledger entry gives the Ṣaḥīḥayn text of the Muzdalifah report; reading taken: the note gives the request and the leave, and omits ʿĀʾishah's closing wish
 - 2026-12-15 · fix · I8.197.04 — «إذا متنا صلى لنا عثمان بن مظعون» has no interrogative particle or question mark, though an unmarked question is possible; reading taken: as printed, a statement, "said to him that"
+- 2026-12-24 · ledger · S11.198.05 — the list of al-Sakrān's brothers is garbled («أخي سهيل بن عامر بن لؤي، وشمر وسهل»); reading taken: kept as printed, Suhayl's nasab left broken
+- 2026-12-24 · ledger · S11.198.09 — the year of the marriage is «العاشرة أو (الثامنة)», copy ج «الثانية»; reading taken: "the tenth or the eighth", the variant as taḥqīq
+- 2026-12-24 · ledger · S11.198.11 — where Ibn Kathīr's words end is unmarked; reading taken: they end at «دخل بها بمكة», the sentence on Abū Nuʿaym and the majority is the author's
+- 2026-12-24 · ledger · S11.198.12 — «عبد الله محمد بن محمد بن عقيل» looks misprinted, and whether his view sides with the majority is unclear; reading taken: name as printed, his statement given alone
+- 2026-12-24 · ledger · S11.200.04 — «قالت» in Abū Hurayrah's report names no speaker; reading taken: no one named
 
 ## ʿĀʾishah bint Abī Bakr
 
