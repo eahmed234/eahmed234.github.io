@@ -2202,3 +2202,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Farwah b. ʿAmr al-Bayāḍī
 - 2026-12-24 · ledger · I5.279.02 — the subject of «أخرجه عن إبراهيم بن أبي يحيى» is not named; reading taken: "He recorded it", no one named
 - 2026-12-24 · ledger · I5.279.09 — «ابن سيرين وابن وضاح», possibly a misprint in one of the names; reading taken: both as printed
+- 2026-12-24 · rewrite · S 6:262 — the Azd delegation stayed with «فروة بن عمرو», no nisbah, so it is not certain that this is al-Bayāḍī; reading taken: left out of the note

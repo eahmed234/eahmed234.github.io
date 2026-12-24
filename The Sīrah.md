@@ -426,7 +426,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Buraydah b. al-Ḥuṣayb]] ﵁ — *Chieftain of Aslam who embraced Islam during the Hijrah at Ghukm and hoisted his turban as a standard*
 - [[Abū Barzah al-Aslamī]] ﵁ — *Badri veteran, slayer of the blasphemer Ibn Khaṭal at the Conquest, and ascetic companion*
 - [[Abū ʿĀmir al-Ashʿarī]] ﵁ — *Paternal uncle of Abū Mūsā, commander of the expedition to Awṭās, and martyr for whom the Prophet prayed*
-- [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — *Naqīb of al-ʿAqabah, Badri veteran, and prominent commander of the Anṣār*
+- [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — *Companion of al-ʿAqabah and Badr who estimated the date harvest of Madīnah*
 - [[Farwah b. ʿAmr al-Judhāmī]] ﵁ — *Roman governor of Maʿān who accepted Islam and was crucified by the Byzantines for his faith*
 - [[Furāt b. Ḥayyān]] ﵁ — *Guide of the Quraysh caravan taken at al-Qaradah, who became Muslim and was entrusted by the Prophet ﷺ to his faith*
 
