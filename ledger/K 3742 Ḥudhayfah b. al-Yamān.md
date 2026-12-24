@@ -2,7 +2,7 @@
 
 - pages read: K 5:25 (nos. 3742, 3743); K 5:39–40 (no. 3824).
 - taḥqīq: none used.
-- feeds: Ḥudhayfah b. al-Yamān
+- feeds: Ḥudhayfah b. al-Yamān, Abū al-Dardāʾ
 - skipped: isnāds; in nos. 3742 and 3743 what concerns Ibn Masʿūd, ʿAmmār and the reading of *Sūrat al-Layl*, not about this subject.
 - unsettled: none.
 
