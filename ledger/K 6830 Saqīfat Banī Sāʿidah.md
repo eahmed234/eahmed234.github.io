@@ -2,7 +2,7 @@
 
 - pages read: K 3667, 3668, 4240, 4241, 6830, 7219; M 1759 — each report as printed.
 - taḥqīq: none entered (the notes under M 1759 are word-glosses and al-Qāḍī ʿIyāḍ on the Prophet's ﷺ ṣadaqāt).
-- feeds: Saqīfat Banī Sāʿidah, al-Ḥubāb b. al-Mundhir
+- feeds: Saqīfat Banī Sāʿidah, al-Ḥubāb b. al-Mundhir, al-Masjid al-Nabawī
 - skipped: isnāds; in K 6830 ʿUmar's words on stoning, lineage and praise of the Prophet ﷺ, and the chapter heading and verse printed after the report; in K 4240 and M 1759 the detail of the inheritance and the ṣadaqāt not bearing on the pledge (M 1759, third narration).
 - unsettled: (1) K4240.04, M1759.01 — ʿAlī had not pledged during the months of Fāṭimah's life; *Subul* 12:316 reports his pledge when Abū Bakr first ascended the minbar. (2) K6830.22 — «قتل الله سعد بن عبادة»: statement or imprecation.
 

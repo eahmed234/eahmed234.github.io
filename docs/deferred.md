@@ -2841,3 +2841,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.261.51 — Fāriʿah's father is printed «عتبة بن عبد شمس», without «ربيعة», though the entry calls her Hind's sister; reading taken: the nasab as printed, with the sisterhood
 - 2026-12-24 · fix · S 4:131 (S4.131.52) — «ولا تريد به التأنيب» is printed "reproach"; it may be a slip for «التأنيث» (effeminacy); reading taken: only that the Arabs say it of a cowardly man, the second clause left out
 - 2026-12-24 · fix · S 2:190 — ledger has no entry for «إني أجد في كتبي نبيا يبعث من حرتنا هذه … فلما دارست أهل العلم إذا هو من بني عبد مناف» (only summarised before S2.190.53); reading taken: the note follows the page
+
+## al-Masjid al-Nabawī
+- 2026-12-24 · rewrite · S12.349.04 — who says the literal reading of the Rawḍah is the strongest is not marked; reading taken: "it has also been judged the strongest", no speaker named

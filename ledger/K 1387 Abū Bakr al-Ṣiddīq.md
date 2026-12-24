@@ -2,7 +2,7 @@
 
 - pages read: K 1387, 3655, 3661, 3857, 4640 and M 1028, 2381, 2382, 2383, 2384, 2385, 2386, 2387, 2388 in full (K 3 read; not about this subject).
 - taḥqīq: editor's notes of M 2381, 2382.
-- feeds: Abū Bakr al-Ṣiddīq, ʿAmmār b. Yāsir, Abū al-Dardāʾ
+- feeds: Abū Bakr al-Ṣiddīq, ʿAmmār b. Yāsir, Abū al-Dardāʾ, al-Masjid al-Nabawī
 - skipped: isnāds and repeated narrations; in M 1028 the report on a woman spending from her husband's house, and in M 2383 the report on ʿAbdullāh b. Salām; the editor's linguistic notes.
 - unsettled: none.
 
