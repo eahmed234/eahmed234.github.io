@@ -41,7 +41,7 @@ Khaybar was known for its many dates and for its frequent fever.[^s5.152] Ibn ʿ
 
 When the Prophet ﷺ expelled [[Banū al-Naḍīr]], they went to Khaybar, where there were already Jews of numbers and hardiness. From there Ḥuyayy b. Akhṭab, Kinānah b. Abī al-Ḥuqayq and others went to [[Makkah al-Mukarramah|Makkah]] to call [[Quraysh]] to war on him, which led to [[Ghazwat al-Khandaq|al-Khandaq]].[^s4.363]
 
-In Shaʿbān of the year 6 AH [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak|ʿAlī's expedition to Fadak]] was sent after word came that a force of [[Banū Saʿd|Banū Saʿd b. Bakr]] there meant to reinforce the Jews of Khaybar.[^s6.97] ʿAbdullāh b. ʿAtīk led an expedition against Abū Rāfiʿ b. Abī al-Ḥuqayq at Khaybar, or, as is established in the *Ṣaḥīḥ*, at a fort of his in the land of the Ḥijāz.[^s6.102] After [[Abū Rāfiʿ]] was killed, the Jews made Usayr, or Yusayr, b. Rizām their leader, and he set about gathering [[Ghaṭafān]] and others for war on the Prophet ﷺ. In Shawwāl of the year 6 AH [[ʿAbdullāh b. Rawāḥah]] led an expedition to him at Khaybar.[^s6.111] Al-Bayhaqī placed this expedition after the conquest of Khaybar; [[al-Ṣāliḥī]] holds that it more apparently came before.[^s6.112]
+In Shaʿbān of the year 6 AH [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak|ʿAlī's expedition to Fadak]] was sent after word came that a force of [[Banū Saʿd|Banū Saʿd b. Bakr]] there meant to reinforce the Jews of Khaybar.[^s6.97] ʿAbdullāh b. ʿAtīk led an expedition against Abū Rāfiʿ b. Abī al-Ḥuqayq at Khaybar, or, as is established in the *Ṣaḥīḥ*, at a fort of his in the land of the Ḥijāz.[^s6.102] After Abū Rāfiʿ was killed, the Jews made Usayr, or Yusayr, b. Rizām their leader, and he set about gathering [[Ghaṭafān]] and others for war on the Prophet ﷺ. In Shawwāl of the year 6 AH [[ʿAbdullāh b. Rawāḥah]] led an expedition to him at Khaybar.[^s6.111] Al-Bayhaqī placed this expedition after the conquest of Khaybar; [[al-Ṣāliḥī]] holds that it more apparently came before.[^s6.112]
 
 ## The conquest
 
@@ -53,7 +53,7 @@ The last forts to be taken were al-Waṭīḥ and al-Salālim. After a siege of 
 
 ## Events and rulings at Khaybar
 
-At Khaybar the eating of domestic donkeys was forbidden, and the pots in which the meat was cooking were overturned.[^bukh2991] The Prophet ﷺ also forbade the sale of spoils before their division, intercourse with pregnant women until they had given birth, and the eating of any beast of prey with fangs.[^s5.130]
+ʿAlī ﵁ related that on the day of Khaybar the Prophet ﷺ forbade temporary marriage (*mutʿah*) with women and the eating of domestic donkeys.[^bukh4216] The pots in which the donkey meat was cooking were overturned.[^bukh2991] The Prophet ﷺ also forbade the sale of spoils before their division, intercourse with pregnant women until they had given birth, saying "Do not water another's crop", and the eating of any beast of prey with fangs.[^s5.130]
 
 [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah bt. Ḥuyayy]] ﵂ was among the captives; the Prophet ﷺ freed her and married her.[^musl1365] After the conquest a poisoned sheep was presented to him.[^bukh3169] It was sent by Zaynab bint al-Ḥārith, the wife of Sallām b. Mishkam,[^s5.134] and [[Bishr b. al-Barāʾ]] ﵁ died of what he ate of it.[^s5.135] In his final illness the Prophet ﷺ said that he still felt the pain of the food he had eaten at Khaybar.[^s12.303]
 
@@ -89,6 +89,7 @@ Whether Khaybar was taken by force or by treaty is also disputed. Anas said that
 [^bukh3169]: *Ṣaḥīḥ al-Bukhārī*, no. 3169.
 [^bukh4195]: *Ṣaḥīḥ al-Bukhārī*, no. 4195.
 [^bukh4210]: *Ṣaḥīḥ al-Bukhārī*, no. 4210.
+[^bukh4216]: *Ṣaḥīḥ al-Bukhārī*, no. 4216.
 [^bukh4230]: *Ṣaḥīḥ al-Bukhārī*, no. 4230.
 [^bukh4234]: *Ṣaḥīḥ al-Bukhārī*, no. 4234.
 [^bukh4243]: *Ṣaḥīḥ al-Bukhārī*, no. 4243.

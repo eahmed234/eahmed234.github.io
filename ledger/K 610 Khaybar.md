@@ -1,6 +1,6 @@
 # Khaybar — reports in the two Ṣaḥīḥs
 
-- pages read: *Ṣaḥīḥ al-Bukhārī* nos. 610, 2730, 2889, 2893, 2991, 3153, 3169, 4195, 4196, 4205, 4209, 4210, 4223, 4226, 4230, 4234, 4238, 4249, 5777, 6331, 6363, 6707; *Ṣaḥīḥ Muslim* nos. 115, 680, 1365, 1771, 1772, 1802, 2502.
+- pages read: *Ṣaḥīḥ al-Bukhārī* nos. 610, 2730, 2889, 2893, 2991, 3153, 3169, 4195, 4196, 4205, 4209, 4210, 4216, 4223, 4226, 4230, 4234, 4238, 4249, 5777, 6331, 6363, 6707; *Ṣaḥīḥ Muslim* nos. 115, 680, 1365, 1771, 1772, 1802, 2502.
 - taḥqīq: not ledgered.
 - feeds: Khaybar
 - skipped: chains; the verse of poetry; the parts of each report not about Khaybar; the reports listed in review/Khaybar.sahihayn.md as not about this subject.
@@ -141,6 +141,10 @@ A man asked: "Or shall we pour it out and wash them?" He said: "Or that."
 ### K2991.03 · matn · plain
 > إن الله ورسوله ينهيانكم عن لحوم الحمر فأكفئت القدور بما فيها
 The Prophet's ﷺ crier called: "Allāh and His Messenger forbid you the flesh of donkeys," and the pots were overturned with what was in them.
+
+### K4216.01 · matn · plain
+> نهى عن متعة النساء يوم خيبر، وعن أكل الحمر الإنسية
+ʿAlī ﵁: the Messenger of Allāh ﷺ forbade temporary marriage (*mutʿah*) with women on the day of Khaybar, and the eating of domestic donkeys.
 
 ### K4223.01 · matn · plain
 > أنه قال يوم خيبر وقد نصبوا القدور: أكفئوا القدور
