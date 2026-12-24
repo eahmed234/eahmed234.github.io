@@ -1321,6 +1321,9 @@ merge_note() {   # merge_note <note> <dir> <branch> — bring a finished note in
   fi
   for f in "$dir/review/$n".*; do [ ! -f "$f" ] || cp -p "$f" review/; done
   for f in "$dir/review/logs/$n".*; do [ ! -f "$f" ] || cp -p "$f" "$LOGS/"; done
+  for f in rewritten.txt verified.txt restyled.txt; do   # so that a held note, tried again, goes on at its audit
+    if grep -qxF -- "$n" "$dir/review/$f" 2> /dev/null && ! grep -qxF -- "$n" "review/$f" 2> /dev/null; then printf '%s\n' "$n" >> "review/$f"; fi
+  done
   if git worktree remove "$dir" 2> /dev/null; then git branch -q -d "$3"; rm -f "$dir.txt" "$dir.out" "$dir.rc"; else echo "    (could not remove its checkout, which holds files of its own: $dir)"; fi
 }
 say_new() {   # say_new <slot> — print what the slot's run has reported since the last look

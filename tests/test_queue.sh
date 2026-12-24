@@ -243,6 +243,26 @@ H
   [ "$(git branch --list 'queue/*' | wc -l)" -eq 1 ] || fail "its branch is gone" || return
   [ -z "$(git status --porcelain)" ] || fail "the vault was left mid-merge"
 }
+test_held_note_resumes_at_the_audit() {   # side by side: its second run must not rewrite it
+  setup
+  hook << 'H'
+n="$(cat "$QUEUE_WORKER.txt")"
+case "$1" in
+  rewrite-note) echo rewritten >> "$n.md" ;;
+  verify-note) echo "Supported: 1" > "review/$n.verify.md" ;;
+  audit-note) m=1; [ ! -f "$HOOK/mended" ] || m=0
+    printf 'TALLY claims=3 major=%s minor=0\nPAGES READ: x\n' $m > "review/$n.blind.md"; [ $m = 0 ] || echo '### 1. GAP · MAJOR · x' >> "review/$n.blind.md" ;;
+  fix-note) echo "A fix $(date +%N)." >> "$n.md"; printf 'FIXES applied=1 rejected=0 deferred=0\n1. APPLIED x\n' > "review/$n.fixes.md" ;;
+  check-fix) printf 'CHECK problems=0 repaired=0\n' > "review/$n.check.md" ;;
+esac
+echo '{"type":"result","subtype":"success","is_error":false}'; exit 10
+H
+  side() { OUT="$(PATH="$TMP/bin:$PATH" JOBS=2 QUEUE_POLL=0.2 QUIET=1 timeout 60 bash ./rewrite-queue.sh 2>&1)"; RC=$?; }
+  side; grep -q '^N	' docs/queue-held.txt || fail "not held" || return
+  sed -i.bak '/^N	/d' docs/queue-held.txt; rm -f docs/queue-held.txt.bak; git commit -qam retry; touch "$HOOK/mended"
+  side; done_n || fail "not done the second time" || return
+  [ "$(calls rewrite-note)" -eq 1 ] && [ "$(calls verify-note)" -eq 1 ] || fail "it was rewritten again"
+}
 
 one() {   # one <test> — run it and report, in a subshell of its own
   WHY=""; OUT=""
