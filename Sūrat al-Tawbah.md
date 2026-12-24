@@ -94,7 +94,7 @@ The mosque "founded on piety" (9:108) is discussed [[#Differences of report and 
 
 ### Those who confessed their sins
 
-Ibn ʿAbbās ﵄ related that ten men stayed behind from Tabūk, among them [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]]. On the Prophet's ﷺ return seven of them tied themselves to the pillars of the mosque until he should release them, and he swore not to do so until Allāh did. Then 9:102, "and others who confessed their sins", was revealed, and he released them. They brought their wealth to be given as charity, and after 9:103, "Take from their wealth a charity", he accepted it and asked forgiveness for them.[^s5.478][^s5.479]
+Ibn ʿAbbās ﵄ related that ten men stayed behind from Tabūk, among them [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]]. On the Prophet's ﷺ return seven of them tied themselves to the pillars of the mosque until he should release them, and he swore not to do so until Allāh did. Then 9:102, "and others who confessed their sins", was revealed, and he released them.[^s5.478] In Saʿīd b. al-Musayyab's report, they then brought their wealth to be given as charity, and after 9:103, "Take from their wealth a charity", was revealed, the Prophet ﷺ accepted it and asked forgiveness for them.[^s5.478][^s5.479]
 
 ### The three who were left behind
 
