@@ -452,6 +452,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿĀʾishah bint Abī Bakr
 
 - 2026-12-24 · verify · S11.167.08 — the report is placed in the *Musnad* of Asmāʾ bint Yazīd but printed as from Asmāʾ bint ʿUmays; reading taken: the note names Asmāʾ bint ʿUmays, as printed
+- 2026-12-24 · fix · M 1817 — ledger has no entry for the man's third approach at al-Baydāʾ; reading taken: the note says he professed belief and was told to go on
 - 2026-12-24 · ledger · K4142.11 — «كان علي مسلما في شأنها» is unvowelled; reading taken: ʿAlī had kept clear of it in her case
 - 2026-12-24 · ledger · B11.337.01 — al-Bidāyah puts the consummation in year 2 after Badr, against Shawwāl of year 1 in *al-Iṣābah* (year 2 there as «it is said»); reading taken: recorded as al-Bidāyah prints it
 - 2026-12-15 · ledger · I8.232.10 — «حتى أسألها منهم فاستلبثها» looks misprinted; reading taken: "until I ask for her from them", the last word left as *istalbathahā*

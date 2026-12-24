@@ -57,7 +57,7 @@ She had already been mentioned for Jubayr, the son of [[al-Muṭʿim b. ʿAdī]]
 
 ## Emigration and wedding
 
-[[al-Hijrah ilā al-Madīnah|The emigrants]] travelled by difficult paths, and on the way ʿĀʾishah's camel bolted violently with her until, hearing someone tell her to let go of the rein, she did so and it began to turn round.[^s11.165] In [[al-Madīnah al-Munawwarah|Madīnah]] the family stayed among Banū al-Ḥārith b. al-Khazraj. She fell ill with fever and her hair fell out, then grew back to a short lock. One day, while she was on a swing with her friends, her mother called her and handed her over to some women of the [[al-Anṣār|Anṣār]], who wished her good fortune and got her ready. In the forenoon the Messenger of Allāh ﷺ came, and they handed her to him; she was nine years old.[^bukh3894] It was in Shawwāl, the month in which he had also married her.[^s11.168] No camel or sheep was slaughtered for the wedding; there was only a bowl of food from [[Saʿd b. ʿUbādah]].[^s11.166]
+ʿĀʾishah related that when she and those with her [[al-Hijrah ilā al-Madīnah|came as emigrants]] they travelled by difficult paths, and that on the way her camel bolted violently with her until, hearing someone tell her to let go of the rein, she did so and it began to turn round.[^s11.165] In [[al-Madīnah al-Munawwarah|Madīnah]] the family stayed among Banū al-Ḥārith b. al-Khazraj. She fell ill with fever and her hair fell out, then grew back to a short lock. One day, while she was on a swing with her friends, her mother called her and handed her over to some women of the [[al-Anṣār|Anṣār]], who wished her good fortune and got her ready. In the forenoon the Messenger of Allāh ﷺ came, and they handed her to him; she was nine years old.[^bukh3894] It was in Shawwāl, the month in which he had also married her.[^s11.168] No camel or sheep was slaughtered for the wedding; there was only a bowl of food from [[Saʿd b. ʿUbādah]].[^s11.166]
 
 [[Asmāʾ bint ʿUmays]] said that she got ʿĀʾishah ready and took her in, and that there was no hospitality but a bowl of milk. The Prophet ﷺ drank and passed it to ʿĀʾishah, who took it shyly. When the other women said they did not want any, he told them not to join hunger with lying.[^s11.167][^s11.168]
 
@@ -67,17 +67,19 @@ She had already been mentioned for Jubayr, the son of [[al-Muṭʿim b. ʿAdī]]
 
 He told her that he knew when she was pleased with him, for she then swore "by the Lord of Muḥammad", and when she was angry, "by the Lord of Ibrāhīm". She answered that she forsook nothing but his name.[^musl2439] Once Abū Bakr heard her raising her voice to the Prophet ﷺ and seized her; the Prophet ﷺ came between them and then set about winning her over.[^s11.173]
 
-When he travelled he drew lots among his wives.[^bukh4141] Once the lot fell to her and [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂, and at night he would ride along with ʿĀʾishah, talking with her. Ḥafṣah proposed that the two exchange camels for the night. ʿĀʾishah missed the Prophet's ﷺ company and, in her jealousy, wished that a scorpion or snake would sting her.[^musl2445] On another journey her light baggage was on a swift camel and the heavy baggage of [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ on a slow one, so he had the loads exchanged. ʿĀʾishah objected and questioned his justice, and Abū Bakr slapped her; the Prophet ﷺ restrained him, saying that a jealous woman cannot tell the bottom of a valley from its top.[^s11.182]
+The Prophet ﷺ used to drink honey at the house of Zaynab bint Jaḥsh and stay with her. ʿĀʾishah related that she and Ḥafṣah agreed that whichever of them he came to would tell him that she found the smell of *maghāfīr* on him. When this was said to him, he replied that he had only been drinking honey at Zaynab's, that he had sworn not to take it again, and that no one should be told.[^bukh4912] ʿUmar named ʿĀʾishah and Ḥafṣah as the two women who backed one another against the Prophet ﷺ,[^bukh4914] though in one chain of the report he names Ḥafṣah and Umm Salamah.[^musl1479]
+
+When the Prophet ﷺ travelled he drew lots among his wives.[^bukh4141] Once the lot fell to her and [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂, and at night he would ride along with ʿĀʾishah, talking with her. Ḥafṣah proposed that the two exchange camels for the night. ʿĀʾishah missed the Prophet's ﷺ company and, in her jealousy, wished that a scorpion or snake would sting her.[^musl2445] On another journey her light baggage was on a swift camel and the heavy baggage of [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ on a slow one, so he had the loads exchanged. ʿĀʾishah objected and questioned his justice, and Abū Bakr slapped her; the Prophet ﷺ restrained him, saying that a jealous woman cannot tell the bottom of a valley from its top.[^s11.182]
 
 [[Sawdah bint Zamʿah|Sawdah]] ﵂, when she grew old, gave her day to ʿĀʾishah.[^s11.170] When the Prophet ﷺ was commanded to give his wives their choice (in [[Sūrat al-Aḥzāb]] 28), he began with ʿĀʾishah and asked her not to hasten until she had consulted her parents. She said that there was nothing to consult them about: she chose Allāh and His Messenger.[^s11.175] He also ordered her to seek *ruqyah* against the evil eye.[^s11.170]
 
 ## Campaigns
 
-On the road to [[Ghazwat Badr al-Kubrā|Badr]], as she related, a man caught up with the Prophet ﷺ and was turned back, the Prophet ﷺ saying that he would not seek help from a polytheist.[^musl1817] She spoke of "we" being at al-Shajarah; it is possible that she was among those seeing the army off, or that she meant the Muslims.[^musl1817b] On the day of [[Ghazwat Uḥud|Uḥud]] she and Umm Sulaym, their garments tucked up, carried water-skins and poured water into the people's mouths.[^bukh3811] During [[Ghazwat al-Khandaq|al-Khandaq]] she was in the fort of Banū Ḥārithah with the mother of [[Saʿd b. Muʿādh]].[^i3.71] Before the [[Fatḥ Makkah|conquest of Makkah]] the Prophet ﷺ told her to prepare their provisions and keep the matter hidden.[^s5.209]
+On the road to [[Ghazwat Badr al-Kubrā|Badr]], as she related, a man caught up with the Prophet ﷺ and was turned back, the Prophet ﷺ saying that he would not seek help from a polytheist; when the man later caught up again and said that he believed in Allāh and His Messenger, the Prophet ﷺ told him to go on.[^musl1817] She spoke of "we" being at al-Shajarah; it is possible that she was among those seeing the army off, or that she meant the Muslims.[^musl1817b] On the day of [[Ghazwat Uḥud|Uḥud]] she and Umm Sulaym, their garments tucked up, carried water-skins and poured water into the people's mouths.[^bukh3811] During [[Ghazwat al-Khandaq|al-Khandaq]] she was in the fort of Banū Ḥārithah with the mother of [[Saʿd b. Muʿādh]].[^i3.71] Before the [[Fatḥ Makkah|conquest of Makkah]] the Prophet ﷺ told her to prepare their provisions and keep the matter hidden.[^s5.209]
 
 ## The verse of tayammum
 
-On one journey a necklace that ʿĀʾishah had borrowed from [[Asmāʾ bint Abī Bakr|her sister Asmāʾ]] was lost.[^bukh3773][^b11.343] It broke at al-Baydāʾ or Dhāt al-Jaysh, and the Prophet ﷺ and the people stayed to search for it where there was no water. In the morning Allāh sent down the verse of *tayammum*, and [[Usayd b. Ḥuḍayr]] said, "This is not the first of your blessings, family of Abū Bakr."[^bukh4607] In another report Usayd told her that nothing had ever befallen her but Allāh made for her a way out of it and a blessing for the Muslims.[^bukh3773] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] placed the loss at al-Abwāʾ.[^s11.169]
+On one journey a necklace that ʿĀʾishah had borrowed from [[Asmāʾ bint Abī Bakr|her sister Asmāʾ]] was lost.[^bukh3773] It broke at al-Baydāʾ or Dhāt al-Jaysh, and the Prophet ﷺ and the people stayed to search for it where there was no water. In the morning Allāh sent down the verse of *tayammum*, and [[Usayd b. Ḥuḍayr]] said, "This is not the first of your blessings, family of Abū Bakr."[^bukh4607] In another report Usayd told her that nothing had ever befallen her but Allāh made for her a way out of it and a blessing for the Muslims.[^bukh3773] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] placed the loss at al-Abwāʾ.[^s11.169]
 
 ## The slander
 
@@ -173,9 +175,12 @@ She had charged ʿAbdullāh b. al-Zubayr not to bury her with the Prophet ﷺ in
 [^bukh4145]: *Ṣaḥīḥ al-Bukhārī*, no. 4145.
 [^bukh4146]: *Ṣaḥīḥ al-Bukhārī*, no. 4146.
 [^bukh4607]: *Ṣaḥīḥ al-Bukhārī*, no. 4607.
+[^bukh4912]: *Ṣaḥīḥ al-Bukhārī*, no. 4912.
+[^bukh4914]: *Ṣaḥīḥ al-Bukhārī*, no. 4914.
 [^bukh6130]: *Ṣaḥīḥ al-Bukhārī*, no. 6130.
 [^bukh7100]: *Ṣaḥīḥ al-Bukhārī*, no. 7100.
 [^bukh7327]: *Ṣaḥīḥ al-Bukhārī*, no. 7327.
+[^musl1479]: *Ṣaḥīḥ Muslim*, no. 1479.
 [^musl1817]: *Ṣaḥīḥ Muslim*, no. 1817.
 [^musl1817b]: *Ṣaḥīḥ Muslim*, no. 1817, editor's note (taḥqīq).
 [^musl2438]: *Ṣaḥīḥ Muslim*, no. 2438.
