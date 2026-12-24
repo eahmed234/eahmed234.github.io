@@ -2389,3 +2389,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.79.02 — the print has Farwah governor over «عمان من البلقاء», where I 5:295 and S 6:391 give Maʿān as his dwelling; reading taken: each as printed
 - 2026-12-24 · ledger · S11.419.01 — the giver of the mule Fiḍḍah is printed «عمرو بن عمرو الجذامي», where 11:421 has Farwah b. ʿAmr; reading taken: Farwah named only from 11:421
 - 2026-12-24 · rewrite · S 6:262 — the Azd delegation lodged with a «فروة بن عمرو», with no nisbah, and the page does not say he is this man; reading taken: not used in the note
+
+## Mukhayrīq
+
+- 2026-12-24 · ledger · I6.46.04 — it is unclear where the words of al-Wāqidī and al-Balādhurī end («ويقال من بني القطيون، كان عالما»; also I6.46.05–07); reading taken: the Qiṭyawn view kept as "it is said", the rest stated with no speaker named
+- 2026-12-24 · ledger · I6.47.01 — the print has «وشهدا أحدا فقتل بها», a dual before a singular; reading taken: Mukhayrīq was present at Uḥud and was killed there
+- 2026-12-24 · ledger · I6.47.08 — «وزاد مشربة أم إبراهيم», though it already stands in the list at I6.46.07; reading taken: "he" is al-Zubayr b. Bakkār, and the words as printed
+- 2026-12-24 · rewrite · S8.407.05 — ʿUthmān b. Waththāb's report that the gardens were only from Banū al-Naḍīr, and that the Prophet ﷺ «ففرق أموال مخيريق» on returning from Uḥud; reading taken: that he distributed Mukhayrīq's property, set against the other reports
+- 2026-12-24 · rewrite · S4.212.11 / I6.46.02 — al-Wāqidī mentions that he accepted Islam, while the reports call him a Jew and *Subul* says attachment to his religion had prevailed over him; reading taken: "He is reported to have accepted Islam", both kept
+- 2026-12-24 · verify · I6.46.04 / S4.212.11 — *al-Iṣābah* prints «بني القطيون», *Subul* «بني ثعلبة بن الفطيون», possibly one name with a misprint; reading taken: both listed as printed
+- 2026-12-24 · verify · I6.47.08 — «مهروز», where *Subul* 8:406–407 has «مهزور» as a watercourse of these gardens; reading taken: "the further name Mahrūz", as printed
