@@ -2236,3 +2236,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I3.044.03 / B9.057.02 — the man addressed is «عبد الله بن خولة» in *al-Iṣābah* and «عبد الله بن رواحة» in *al-Bidāyah*; reading taken: both versions reported
 - 2026-12-24 · ledger · I8.80.02 — «أمهما» does not name the second child of Huzaylah in the sentence; reading taken: Ibn Saʿd cited only for Ḥabībah's being Khārijah's daughter
 - 2026-12-24 · verify · S12.435.02 — «رواية زيد» does not say which Zayd (Zayd b. Ḥārithah or Zayd b. Khārijah) Aḥmad and ʿAlī b. al-Madīnī preferred; reading taken: "the narration of Zayd", unspecified. Superseded 2026-12-24 · fix: read as Zayd b. Khārijah, the narration set against Khārijah b. Zayd in the same sentence
+
+## al-Walīd b. al-Walīd
+
+- 2026-12-24 · rewrite · I6.484.05–07 — the words around his reply to his brothers («فقال: أجبت. فقال:») are unclear; reading taken: only the reply itself is given, with no question put to him
+- 2026-12-24 · rewrite · I6.485.08 — the close of the saying about Khālid is garbled; reading taken: only "If Khālid came to us we would honour him"
+- 2026-12-24 · rewrite · I6.486.06 — the force of «إن كدتم تتخذون الوليد حنانا» is not explained; reading taken: quoted in Arabic, untranslated
+- 2026-12-24 · rewrite · I1.425.09 — verses speak of Makhzūm seeking from Khuzāʿah the blood (and blood money) of al-Walīd b. al-Walīd b. al-Mughīrah, which does not fit the accounts of his death in his own entry; reading taken: left out of the note
+- 2026-12-24 · rewrite · M675 — the prayer was left off and it was said «وما تراهم قد قدموا», which the editor's gloss explains as "they have died"; reading taken: the report's words, "Do you not see that they have arrived?", without the gloss

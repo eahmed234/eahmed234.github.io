@@ -261,7 +261,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Hishām b. al-ʿĀṣ]] ﵁ — *Brother of ʿAmr b. al-ʿĀṣ, persecuted early convert, captive in Makkah, and martyr of Ajnādayn or al-Yarmūk*
 - [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ — *Maternal brother of Abū Jahl, early emigrant, captive of Makkah, and subject of the prophetic qunūt*
 - [[Salāmah b. Hishām]] ﵁ — *Early Muslim of Banū Makhzūm, held in Makkah and named in the Prophet's ﷺ prayer for deliverance*
-- [[al-Walīd b. al-Walīd]] ﵁ — *Brother of Khālid b. al-Walīd, captive of Badr who embraced Islam and rescued fellow believers*
+- [[al-Walīd b. al-Walīd]] ﵁ — *Brother of Khālid b. al-Walīd, captive of Badr who embraced Islam, for whose deliverance the Prophet ﷺ prayed*
 - [[Shuraḥbīl b. Ḥasanah]] ﵁ — *Emigrant to al-Ḥabashah, scribe of the Prophet ﷺ and one of the commanders in al-Shām*
 - [[Shuqrān]] ﵁ — *Ṣāliḥ b. ʿAdī; loyal freedman of the Prophet ﷺ, custodian of Badr spoils, and attendant who laid the shroud in the prophetic grave*
 - [[Abū Rāfiʿ]] ﵁ — *Freedman of the Prophet ﷺ who had charge of his baggage*
