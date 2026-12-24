@@ -30,7 +30,7 @@ He was Ghālib b. Fihr b. Mālik b. al-Naḍr b. Kinānah b. Khuzaymah b. Mudrik
 The name *Ghālib* is an active participle from *al-ghalab*, "overcoming". His kunyah was Abū Tamīm.[^s1.280]
 
 ## Children
-Ghālib had two children and no others: Luʾayy, and Taym, from whom he took his kunyah. Taym was known as Taym al-Adram because one side of his jaw was smaller than the other. He is one of the two Tayms of [[Quraysh]], the other being Taym b. Murrah. Taym al-Adram was a soothsayer (*kāhin*), and his mother was Laylā bint al-Ḥārith b. Tamīm b. Hudhayl b. Mudrikah.[^s1.280]
+Ghālib had two children and no others: Luʾayy, and Taym, from whom he took his kunyah. Taym was known as Taym al-Adram because one side of his jaw was smaller than the other. He is one of the two Tayms of [[Quraysh]], the other being Taym b. Murrah.[^s1.280]
 
 Luʾayy's mother was ʿĀtikah bint Yakhlud b. al-Naḍr b. Kinānah. It is also said that she was Salmā bint al-Ḥārith b. Tamīm b. Hudhayl b. Mudrikah.[^s1.280]
 

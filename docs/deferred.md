@@ -2595,3 +2595,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghālib b. Fihr
 - 2026-12-24 · ledger · S1.280.04 — the kunyah is printed «أبو تميم», but the next sentence ties it to a son «تيم»; reading taken: Abū Tamīm, as printed
 - 2026-12-24 · ledger · S1.280.07 — whether «وكان كاهنا وأمه ليلى» is about Taym al-Adram or Ghālib; reading taken: follows Taym al-Adram as printed; Laylā is not called Ghālib's mother
+- 2026-12-24 · verify · S1.280.07 — same sentence, can be read of either man (the author's pattern of «وأمه» favours Ghālib); reading taken (replaces the line above): the note states neither the soothsaying nor the mother for either
