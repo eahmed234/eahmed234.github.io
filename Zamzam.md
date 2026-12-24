@@ -63,6 +63,8 @@ Before the [[Fatḥ Makkah|Conquest of Makkah]], while in [[al-Madīnah al-Munaw
 
 In the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ came to Banū ʿAbd al-Muṭṭalib as they were giving drink at Zamzam and said: "Draw, Banū ʿAbd al-Muṭṭalib; were it not that the people would overcome you in your giving of drink, I would draw with you." They handed him a bucket and he drank from it.[^musl1218]
 
+Al-ʿAbbās b. ʿAbd al-Muṭṭalib ﵁ asked the Prophet ﷺ for leave to spend the nights of [[Minā]] in Makkah because of his watering of the pilgrims, and the Prophet ﷺ gave him leave.[^bukh1634] The Prophet ﷺ came to the watering place and asked for a drink, then came to Zamzam as they were giving drink and working at it, and said: "Work on, for you are engaged in a good deed."[^bukh1635]
+
 ## Merits and rulings
 
 The Prophet ﷺ called the water blessed and a food that nourishes;[^musl2473] another report adds "and a cure for sickness".[^s1.181] He is also reported to have said: "The water of Zamzam is for whatever it is drunk for."[^s1.181] In another report it is the best water on the face of the earth, holding food and a cure for sickness; Ibn Ḥibbān graded it *ṣaḥīḥ*.[^s1.181][^s1.182] When the Prophet ﷺ wished to honour a man with a gift, he gave him Zamzam water to drink, in a report whose chain al-Dimyāṭī graded sound.[^s1.182]
@@ -99,6 +101,8 @@ The names given to Zamzam include Hazmat Jibrīl (the pressing of Jibrīl), Suqy
 [^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
 [^musl2473]: *Ṣaḥīḥ Muslim*, no. 2473.
+[^bukh1634]: *Ṣaḥīḥ al-Bukhārī*, no. 1634.
+[^bukh1635]: *Ṣaḥīḥ al-Bukhārī*, no. 1635.
 [^bukh1637]: *Ṣaḥīḥ al-Bukhārī*, no. 1637.
 [^bukh3364]: *Ṣaḥīḥ al-Bukhārī*, no. 3364, from Ibn ʿAbbās.
 [^musl2027]: *Ṣaḥīḥ Muslim*, no. 2027.

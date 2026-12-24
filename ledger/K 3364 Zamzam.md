@@ -52,6 +52,22 @@ Ibn ʿAbbās: the Prophet ﷺ said: "May Allāh have mercy on Ismāʿīl's mothe
 > ثم جاء بعد ذلك وإسماعيل يبري نبلا له تحت دوحة قريبا من زمزم
 (Ibn ʿAbbās: Ibrāhīm stayed away as long as Allāh willed;) then he came after that, while Ismāʿīl was trimming arrows of his under a large tree near Zamzam.
 
+### K1634.01 · matn · plain
+> استأذن العباس بن عبد المطلب رضي الله عنه رسول الله صلى الله عليه وآله وسلم أن يبيت بمكة
+Ibn ʿUmar: al-ʿAbbās b. ʿAbd al-Muṭṭalib ﵁ asked the Messenger of Allāh ﷺ for leave to spend the night in Makkah.
+
+### K1634.02 · matn · plain
+> ليالي منى، من أجل سقايته فأذن له
+(Ibn ʿUmar:) on the nights of Minā, because of his watering (of the pilgrims), and he gave him leave.
+
+### K1635.01 · matn · plain
+> أن رسول الله صلى الله عليه وآله وسلم جاء إلى السقاية فاستسقى
+Ibn ʿAbbās: the Messenger of Allāh ﷺ came to the watering place and asked for a drink.
+
+### K1635.02 · matn · plain
+> ثم أتى زمزم، وهم يسقون ويعملون فيها، فقال: اعملوا، فإنكم على عمل صالح
+(Ibn ʿAbbās:) then he came to Zamzam, while they were giving drink and working at it, and said: "Work on, for you are engaged in a good deed."
+
 ### K1637.01 · matn · plain
 > سقيت رسول الله صلى الله عليه وآله وسلم من زمزم، فشرب وهو قائم
 Ibn ʿAbbās: I gave the Messenger of Allāh ﷺ Zamzam water to drink, and he drank standing.
