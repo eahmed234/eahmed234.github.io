@@ -33,7 +33,7 @@ Banū ʿAbd al-Dār belonged to al-Aḥlāf, with [[Banū Makhzūm|Makhzūm]], [
 
 In the [[Tajdīd al-Kaʿbah|rebuilding of the Kaʿbah]] the side of the Ḥijr, which is al-Ḥaṭīm, fell to them together with Banū Asad b. ʿAbd al-ʿUzzā and [[Banū ʿAdī]].[^s2.170] In the quarrel that arose during the rebuilding, they brought a bowl full of blood, pledged themselves to death with Banū ʿAdī and dipped their hands in it. They were therefore called *laʿaqat al-dam*, "the Blood-Lickers".[^s2.171]
 
-[[al-Nahdiyyah]] ﵂ and her daughter belonged to a woman of the clan, who tormented them.[^s2.361] The document of the [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|boycott against Banū Hāshim]] was written, according to [[Ibn Isḥāq]], by Manṣūr b. ʿIkrimah al-ʿAbdarī; others name al-Naḍr b. al-Ḥārith, Baghīḍ b. ʿĀmir or Hishām b. ʿAmr al-ʿĀmirī.[^s2.377] Manṣūr's hand withered and became useless to him.[^s10.60]
+[[al-Nahdiyyah]] ﵂ and her daughter belonged to a woman of the clan, who tormented them.[^s2.361] The document of the [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|boycott against Banū Hāshim]] was written, according to [[Ibn Isḥāq]], by Manṣūr b. ʿIkrimah al-ʿAbdarī; others name al-Naḍr b. al-Ḥārith, Baghīḍ b. ʿĀmir or Hishām b. ʿAmr al-ʿĀmirī.[^s2.377][^s10.60] Manṣūr's hand is reported to have withered until it was useless to him;[^s10.60] a paralysed hand is also reported of Baghīḍ.[^s2.377]
 
 ## Early Muslims
 
