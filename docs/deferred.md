@@ -2235,3 +2235,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. Judʿān
 - 2026-12-24 · ledger · S4.167.01 — «التيمي» in a Badr verse is glossed as ʿAbdullāh b. Judʿān, and the verse was not read against that; reading taken: the entry gives the gloss as printed, and a note need not use it
 - 2026-12-24 · ledger · S11.234.01, B8.224.01 — Ḍubāʿah's grandfather is printed «فرط» in *Subul* and «قرط» in *al-Bidāyah*; reading taken: each entry keeps its print
+- 2026-12-24 · verify · I4.34.01 — the entry is headed by a name taken from a report through a weak narrator, and Ibn Ḥajar sets the Qurashī apart from it; reading taken: the note gives the report's man as a separate namesake, without calling him a Companion
