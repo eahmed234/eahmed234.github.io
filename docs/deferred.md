@@ -2213,3 +2213,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Yāmīn b. ʿUmayr
 - 2026-12-24 · ledger · I6.502.02 — the second man who secured his property is printed «أبي سعيد بن عمرو بن وهب», while *Subul* 4:323 has «أبو سعد بن وهب»; reading taken: the entry keeps the print (Abū Saʿīd b. ʿAmr b. Wahb)
+- 2026-12-24 · rewrite · S4.323.15, I6.502.02 — the two printings of the second man's name; reading taken: the note writes «Abū Saʿd b. Wahb» (as *Subul* and the linked note) and gives the *al-Iṣābah* printing in the footnote

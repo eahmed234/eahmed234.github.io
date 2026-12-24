@@ -336,7 +336,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Uṣayrim (ʿAmr b. Thābit)]] ﵁ — *The Ashhali hero who entered Paradise without praying a single prayer*
 - [[Ḥusīl b. Jābir (al-Yamān)]] ﵁ — *Father of Ḥudhayfah b. al-Yamān; aged martyr slain mistakenly at Uḥud*
 - [[Mukhayrīq]] ﵁ — *Rabbi of Madīnah who accepted Islam at Uḥud and endowed the Prophet's seven orchards*
-- [[Yāmīn b. ʿUmayr]] ﵁ — *Israeli Companion of Banū al-Naḍīr who preserved his estates and aided Tabūk*
+- [[Yāmīn b. ʿUmayr]] ﵁ — *Companion of Banū al-Naḍīr who secured his property by accepting Islam*
 - [[Abū Saʿd b. Wahb]] ﵁ — *Companion of Banū al-Naḍīr who embraced Islam during the siege and narrated on water rights*
 - [[Khallād b. Suwayd]] ﵁ — *Badri veteran and martyr of Banū Qurayẓah who was granted the reward of two martyrs*
 - [[Abū Sinān b. Miḥṣan]] ﵁ — *Brother of ʿUkkāshah b. Miḥṣan, present at Badr, who died during the siege of Banū Qurayẓah*
