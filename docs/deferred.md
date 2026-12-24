@@ -2954,3 +2954,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Ṣafā
 - 2026-12-24 · verify · S2.231.04 — «فقلت: فإن شئت نبيا ملكا…» is printed in the first person beside third-person «فقال», so who puts the choice is unclear; reading taken: the note says the choice was offered, naming no speaker
+
+## Muzdalifah
+- 2026-12-24 · verify · S1.159.12 — «وقفا على أرجلهما حتى انتهيا إلى محسر» looks like a misprint for a verb of moving; reading taken: Ibrāhīm and Ismāʿīl "went on to Muḥassir"
+- 2026-12-24 · verify · K 1672, M 1280, S 8:472 — the Ṣaḥīḥayn have camels made to kneel between the two prayers and not unloaded until after ʿIshāʾ; *Subul* has the saddles put down before ʿIshāʾ; reading taken: the Ṣaḥīḥayn wording, with *Subul* as "another account"

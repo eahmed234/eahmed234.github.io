@@ -2,7 +2,7 @@
 
 - pages read: K 1434, 1679, 1796, 2620, 2979, 3828, 3905, 3907, 5224, 5388, 5469, 5978; M 1003, 1236, 1291, 2146, 2182
 - taḥqīq: editor's note on M 1003.
-- feeds: Asmāʾ bint Abī Bakr
+- feeds: Asmāʾ bint Abī Bakr, Muzdalifah
 - skipped: the rest of K 3905 (ledgered elsewhere); the birth of ʿAbdullāh in K 5469 and M 2146 where already ledgered (K3909, M2146.01); repeated wordings.
 - unsettled: none.
 
