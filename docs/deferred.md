@@ -2312,3 +2312,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Mālik b. Sinān
 - 2026-12-24 · verify · S 4:245 — tanbīh 12 prints «شرب أبي سعيد الخدري دم النبي», giving to Abū Saʿīd what S 4:200 and I 5:538 give to his father Mālik; reading taken: the note says Mālik
+
+## Umm Maʿbad
+- 2026-12-24 · ledger · I8.475.03, I8.476.01 — her brother is printed «خنيس بن خالد», against «حبيش بن خالد» at I 2:24; reading taken: the entries keep «Khunays» as printed, and the note should name the brother as at I 2:24
+- 2026-12-24 · ledger · I8.476.02 — «عامر بن عامر بن فهيرة»; reading taken: ʿĀmir b. Fuhayrah
+- 2026-12-24 · ledger · I8.476.03 — she gave food and drink «بفناء الكعبة», in an account of a tent on the road from Makkah; reading taken: entry says the Kaʿbah as printed, the note should not use the place
+- 2026-12-24 · ledger · I8.477.08 — «أنها أتت أم معبد بنت الأشعر … مع سراقة بن جعشم»: who came and whose episode is unclear; reading taken: not to be used for any event of her life
