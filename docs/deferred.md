@@ -2484,3 +2484,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I1.316.02 — his father's nasab is «عبيد بن زيد بن عمرو» (Ibn Saʿd, Ibn Mandah) and «عبيد بن عمرو» at I1.317.03 (al-Balādhurī); reading taken: each as printed, with its source
 - 2026-12-24 · ledger · I1.317.12 — Ibn Ḥajar approves distinguishing Ayman al-Ḥabashī from Ayman b. Umm Ayman, after calling them one on Abū ʿUmar's authority, so it is unclear which man the theft ḥadīth and the report of the youths belong to; reading taken: neither report is assigned beyond what each entry says
 - 2026-12-24 · ledger · I2.131.05 — «فرآه عمر» where *al-Bukhārī* no. 3737 has Ibn ʿUmar; reading taken: kept as printed, the report to be taken from al-Bukhārī
+- 2026-12-24 · rewrite · I8.359.07 / B8.257.05 — Ibn Saʿd has Ayman martyred at Khaybar, the majority (Ibn Isḥāq and others) at Ḥunayn; reading taken: Ḥunayn as the majority view, Khaybar noted, no year tag
+- 2026-12-24 · rewrite · B 8:257 — whether the theft ḥadīth is from this Ayman (which would have him outlive the Prophet ﷺ); reading taken: both sides reported
