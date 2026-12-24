@@ -2619,3 +2619,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ibn Kathīr
 - 2026-12-24 · ledger · B18.479.02 — the print inserts «يعني: الشيخ عماد الدين المصنف …» beside «وكنت أنا الخطيب», words not the author's; reading taken: the first person is Ibn Kathīr's, as the insertion says
 - 2026-12-24 · ledger · B18.711.01 — «والمصنف الشيخ عماد الدين بن كثير» names him in the third person inside the matn; reading taken: it is Ibn Kathīr, "the author" as printed
+- 2026-12-24 · verify · B18.699.01 — «وختمت أنا وهو» names no object; reading taken: the note says they completed the Qurʾān, the setting being the Qurʾān school
+- 2026-12-24 · verify · S1.382.03 — «الحافظ في شرح الدرر», who rejects Ibn Kathīr's view on Ḥalīmah, is not named further on the page; reading taken: the rejection is reported with its ground and no speaker named (the Ḥalīmah note says Ibn Ḥajar)
