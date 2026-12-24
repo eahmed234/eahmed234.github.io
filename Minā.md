@@ -46,10 +46,10 @@ For ten years the Prophet ﷺ followed the people to their camps, at Mijannah an
 [[ʿAbdullāh b. Masʿūd]] ﵁ said that the moon split while they were with the Prophet ﷺ at Minā, and that he said, "Bear witness."[^bukh3869] He also related that they were with him in a cave at Minā when *al-Mursalāt* was revealed to him. As he recited it a snake sprang out at them; he told them to kill it, but it got away.[^bukh1830]
 
 ### The pledges of al-ʿAqabah
-In a pilgrimage season the Prophet ﷺ met at al-ʿAqabah a group of [[al-Khazraj]], who accepted Islam.[^s3.194] The following year twelve men of the [[al-Anṣār|Anṣār]] gave him [[Bayʿat al-ʿAqabah al-Ūlā|the First Pledge of al-ʿAqabah]].[^s3.197] Later seventy-three men and two women left their camps after a third of the night had passed and met him in the ravine at al-ʿAqabah for [[Bayʿat al-ʿAqabah al-Thāniyah|the Second Pledge]], in the middle of the days of *tashrīq*.[^s3.202][^s3.203] [[al-ʿAbbās b. ʿUbādah b. Naḍlah]] ﵁ offered to fall upon the people of Minā with their swords the next day. The Prophet ﷺ answered that they had not been commanded to do that and sent them back to their camps.[^s3.206] When the people left Minā, [[Quraysh]] learned what had happened and set out after the Anṣār.[^s3.207]
+In a pilgrimage season the Prophet ﷺ met at al-ʿAqabah a group of [[al-Khazraj]], who accepted Islam.[^s3.194] The following year twelve men of the [[al-Anṣār|Anṣār]] [[Bayʿat al-ʿAqabah al-Ūlā|pledged themselves to him]].[^s3.197] Later seventy-three men and two women left their camps after a third of the night had passed and met him in the ravine at al-ʿAqabah to [[Bayʿat al-ʿAqabah al-Thāniyah|give him their pledge]], in the middle of the days of *tashrīq*.[^s3.202][^s3.203] [[al-ʿAbbās b. ʿUbādah b. Naḍlah]] ﵁ offered to fall upon the people of Minā with their swords the next day. The Prophet ﷺ answered that they had not been commanded to do that and sent them back to their camps.[^s3.206] When the people left Minā, [[Quraysh]] learned what had happened and set out after the Anṣār.[^s3.207]
 
 ## Abū Bakr's pilgrimage
-On the Day of Sacrifice in [[Ḥajjat Abī Bakr al-Ṣiddīq|the pilgrimage led by Abū Bakr]], it was announced at Minā that no polytheist was to perform the pilgrimage after that year and that no naked person was to circle the House.[^bukh3177]
+On the Day of Sacrifice in [[Ḥajjat Abī Bakr al-Ṣiddīq|the pilgrimage led by Abū Bakr]], it was announced at Minā that no polytheist was to perform the pilgrimage after that year and that no naked person was to circle the House.[^bukh3177] The Prophet ﷺ then sent ʿAlī ﵁ after the announcers whom Abū Bakr had sent out, and ordered him to proclaim Barāʾah, and on the Day of Sacrifice ʿAlī announced the same with them among the people of Minā.[^bukh369]
 
 ## The Farewell Pilgrimage
 ### Arrival
@@ -68,7 +68,7 @@ On the following days, when the sun had passed the meridian, he walked to the *j
 In the middle of these days he addressed the people again from his she-camel.[^s8.482] [[Sūrat al-Naṣr]] was revealed to him at Minā at that time, and he knew that this was the farewell.[^s8.482][^s12.229] In the year 10 AH men of [[Wafd Tujīb|the delegation of Tujīb]] also met him at Minā.[^s6.285]
 
 ### Departure
-On the Day of Sacrifice, while at Minā, he said that they would camp the next day at Khayf Banī Kinānah, where Quraysh and Kinānah [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|had sworn together upon unbelief]], meaning al-Muḥaṣṣab.[^bukh1590][^musl1314] He did not hurry away after two days but completed the stoning of all three days of *tashrīq*, then set out on Tuesday after the noon prayer for al-Muḥaṣṣab.[^s8.483]
+On the Day of Sacrifice, while at Minā, he said that they would camp the next day at Khayf Banī Kinānah, where Quraysh and Kinānah [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|had sworn together upon unbelief]], meaning al-Muḥaṣṣab.[^bukh1590][^musl1314] He did not hurry away after two days but completed the stoning of all three days of *tashrīq*, then set out on Tuesday after midday for al-Muḥaṣṣab.[^s8.483]
 
 ## Rulings and merits
 - **Shortened prayer.** The Prophet ﷺ prayed two units (*rakʿahs*) at Minā, in the Farewell Pilgrimage too, when the people were more numerous and secure than ever.[^bukh1656][^musl696] Abū Bakr, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and, early in his caliphate, [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵃ did the same; ʿUthmān later prayed four.[^bukh1655][^musl694]
@@ -82,7 +82,7 @@ On the Day of Sacrifice, while at Minā, he said that they would camp the next d
 - **The splitting of the moon.** Another report from Ibn Masʿūd says that it split at Makkah.[^bukh3869]
 - **The address on the camps.** [[Ibn Kathīr]] did not know whether the address in which the Prophet ﷺ assigned the camps came before he went to the House or after his return; it is also stated firmly that it came before.[^s8.475]
 - **The herald of the Farewell Pilgrimage.** The man sent to call out at Minā that these are days of eating, drinking and remembrance of Allāh was [[ʿAbdullāh b. Ḥudhāfah]]; it is also said that he was Kaʿb b. Mālik.[^s8.478]
-- **The noon prayer on the Day of Sacrifice.** Jābir reports that the Prophet ﷺ prayed it at Makkah, and so did [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂;[^musl1218][^s8.480] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] reports that he returned and prayed it at Minā. Ibn Ḥazm and others preferred the first report, Ibn al-Qayyim the second. Ibn Kathīr allowed that he may have prayed at Makkah and then led his Companions again at Minā.[^s8.480]
+- **The noon prayer on the Day of Sacrifice.** Jābir reports that the Prophet ﷺ prayed it at Makkah, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said the same;[^musl1218][^s8.480] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] reports that he returned and prayed it at Minā. Ibn Ḥazm and others preferred the first report, Ibn al-Qayyim the second. Ibn Kathīr allowed that he may have prayed at Makkah and then led his Companions again at Minā.[^s8.480]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
@@ -90,6 +90,7 @@ On the Day of Sacrifice, while at Minā, he said that they would camp the next d
 - *Subul al-Hudā war-Rashād*
 - *al-Iṣābah*
 
+[^bukh369]: *Ṣaḥīḥ al-Bukhārī*, no. 369.
 [^bukh1590]: *Ṣaḥīḥ al-Bukhārī*, no. 1590.
 [^bukh1655]: *Ṣaḥīḥ al-Bukhārī*, no. 1655.
 [^bukh1656]: *Ṣaḥīḥ al-Bukhārī*, no. 1656.

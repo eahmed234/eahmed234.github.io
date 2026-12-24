@@ -2828,3 +2828,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S8.481.01 — «ونهى أن يبيت أحد بليالي منى» as printed forbids spending the nights of Minā, apparently a word is missing ("away from Minā"); reading taken: the sentence is left out; al-ʿAbbās's and the herdsmen's leave are given
 - 2026-12-24 · rewrite · K1657 — Ibn Masʿūd's two rakʿahs does not itself name Minā (only the chapter does); reading taken: not used in the note
 - 2026-12-24 · verify · S5.374.02 — «ويقال بل الجبل المشرق الأحمر هنا لك» is unclear as printed; reading taken: "it is said, rather as the red mountain overlooking there"
+- 2026-12-24 · fix · S 3:197, 3:201 — *Subul* numbers the pledge of the twelve the second and that of the seventy the third, against the vault's note titles "First" and "Second"; reading taken: Minā names neither by number
