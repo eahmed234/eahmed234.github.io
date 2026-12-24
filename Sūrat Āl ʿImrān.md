@@ -30,11 +30,15 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 
 ## The clear and the ambiguous verses
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that the Messenger of Allāh ﷺ recited the verse on the clear and the ambiguous verses of the Book (3:7) and said: "When you see those who follow what is ambiguous in it, they are the ones Allāh named, so beware of them."[^bukh4547][^musl2665] According to one account, some Jews, who had tried to reckon the span of the Muslim community from the letters that open sūrahs, claimed that these verses came down about them. [[Ibn Isḥāq]] also reported, from a scholar he trusted, that they came down about the people of Najrān.[^s3.391]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that the Messenger of Allāh ﷺ recited the verse on the clear and the ambiguous verses of the Book (3:7) and said: "When you see those who follow what is ambiguous in it, they are the ones Allāh named, so beware of them."[^bukh4547][^musl2665] It is also claimed that this passage came down about some Jews who had tried to reckon the span of the Muslim community from the letters that open sūrahs. [[Ibn Isḥāq]] reported as well, from a scholar he trusted, that it came down about the people of Najrān.[^s3.391]
 
 ## Banū Qaynuqāʿ
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that the verses beginning "Say to those who disbelieve: You will be overcome and gathered to Hell" (3:12–13) came down only about [[Banū Qaynuqāʿ]]. The second of them speaks of a sign in two groups that met, the first being the Companions who fought at Badr.[^s4.179] The events are told under [[Ghazwat Banī Qaynuqāʿ]].
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that the verses beginning "Say to those who disbelieve: You will be overcome and gathered to Hell" (3:12–13) came down only about [[Banū Qaynuqāʿ]]. The second of them speaks of a sign in two groups that met, the one fighting in the way of Allāh being the Companions who fought at Badr.[^s4.179] The events are told under [[Ghazwat Banī Qaynuqāʿ]].
+
+## The Aws and the Khazraj
+
+Shās b. Qays, an aged man bitter against the Muslims, saw men of [[al-Aws]] and [[al-Khazraj]] sitting together and sent a young Jew who was with him to remind them of the day of Buʿāth. They quarrelled and called for arms, until the Prophet ﷺ came out to them with the [[al-Muhājirūn|Muhājirūn]]; they then saw that it was a goading of Satan, threw down their weapons, wept and embraced one another. Allāh sent down the verses addressed to the People of the Book (3:98–99), and, about Aws b. Qayẓī, Jabbār b. Ṣakhr and those of their people who had joined in the quarrel, the verses that follow (3:100–101).[^s3.398][^s3.399]
 
 ## The delegation of Najrān
 
@@ -58,17 +62,17 @@ The sūrah recalls that Allāh helped the believers at Badr when they were weak 
 
 ### Before and during the fighting
 
-[[Jābir b. ʿAbdillāh|Jābir]] ﵁ said that "When two parties among you were about to lose heart, and Allāh was their ally" (3:122) came down about their two clans, [[Banū Salimah]] and Banū Ḥārithah, and that he would not wish it had not come down, because of the words "and Allāh was their ally".[^bukh4558][^musl2505] When [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] and those with him turned back, Allāh sent down that He would not leave the believers until He had distinguished the bad from the good (3:179), and they are also the ones meant by the verse on the hypocrites who were told to come and fight or defend (3:167).[^s4.188]
+[[Jābir b. ʿAbdillāh|Jābir]] ﵁ said that "When two parties among you were about to lose heart, and Allāh was their ally" (3:122) came down about their two clans, [[Banū Salimah]] and Banū Ḥārithah, and that he would not wish it had not come down, because of the words "and Allāh was their ally".[^bukh4558][^musl2505] According to [[ʿUrwah b. al-Zubayr|ʿUrwah]] and [[Mūsā b. ʿUqbah]], this was when [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] turned back: the two clans were about to fight each other, and Allāh made them firm. Of the withdrawal of Ibn Ubayy and those with him Allāh also sent down that He would not leave the believers until He had distinguished the bad from the good (3:179), and they are the ones meant by the verse on the hypocrites who were told to come and fight or defend (3:167).[^s4.188]
 
-Ibn Jurayj said that after the Muslims had driven the polytheists from the mountain, Allāh sent down "Do not weaken and do not grieve, for you are the higher if you are believers" (3:139).[^s4.211] The first part of the day went to the Muslims, as in the verse on Allāh fulfilling His promise to them while they were routing the enemy, until they lost heart, quarrelled and disobeyed (3:152).[^s4.196] Ibn Masʿūd ﵁ said he could have sworn that none of them wanted this world until Allāh sent down "Among you is one who wants this world and among you one who wants the hereafter."[^s4.203] ʿUrwah explained that Allāh had promised to reinforce them with five thousand angels if they were patient and God-fearing, and lifted the reinforcement when the archers left their post.[^s4.206]
+Ibn Jurayj said that Allāh sent down "Do not weaken and do not grieve, for you are the higher if you are believers" (3:139).[^s4.211] The first part of the day went to the Muslims, as in the verse on Allāh fulfilling His promise to them while they were routing the enemy, until they lost heart, quarrelled and disobeyed (3:152).[^s4.196] Ibn Masʿūd ﵁ said he could have sworn that none of them wanted this world until Allāh sent down "Among you is one who wants this world and among you one who wants the hereafter."[^s4.203] ʿUrwah explained that Allāh had promised to reinforce them with five thousand angels if they were patient and God-fearing, and had done so, but lifted the reinforcement when they disobeyed, left their ranks and the archers abandoned their post.[^s4.206]
 
-The Prophet ﷺ had put [[ʿAbdullāh b. Jubayr]] over the foot soldiers. When they came back routed, only twelve men remained with him; this is the Messenger calling them from behind (3:153).[^bukh4561] [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ told of the drowsiness that came over them in their ranks, so that his sword kept falling from his hand.[^bukh4562] [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ said that while drowsy he heard Muʿattib b. Qushayr say, "If we had any say in the matter we would not have been killed here," and that Allāh sent down 3:154 about this.[^s4.205]
+The Prophet ﷺ had put [[ʿAbdullāh b. Jubayr]] over the foot soldiers. When they came back routed, only twelve men remained with the Prophet ﷺ; this is what is meant by the Messenger calling them from behind (3:153).[^bukh4561] [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ told of the drowsiness that came over them in their ranks, so that his sword kept falling from his hand.[^bukh4562] [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ said that while drowsy he heard Muʿattib b. Qushayr say, "If we had any say in the matter we would not have been killed here," and that Allāh sent down 3:154 about this.[^s4.205]
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, reading the sūrah from the pulpit, said that it was about Uḥud, and on reaching "Those of you who turned back on the day the two hosts met" (3:155) recounted that they had been routed and that he had fled up the mountain.[^s4.206] The verse on the misfortune that struck the Muslims, though they had inflicted twice as much (3:165), was said to the people of Uḥud.[^s4.75]
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, reading the sūrah from the pulpit, said that it was about Uḥud, and on reaching "Those of you who turned back on the day the two hosts met" (3:155) recounted that they had been routed and that he had fled up the mountain.[^s4.206] According to [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], the verse came down about a small group who went on in the rout to near Madīnah and did not return until the fighting was over.[^s4.249] The verse on the misfortune that struck the Muslims, though they had inflicted twice as much (3:165), was said to the people of Uḥud.[^s4.75]
 
 ### The rumour of the Prophet's death
 
-It was cried out at Uḥud that Muḥammad ﷺ had been killed.[^s4.196] [[Muṣʿab b. ʿUmayr]] ﵁, carrying the banner, lost his right hand and then his left, saying as he held on, "Muḥammad is only a messenger; messengers have passed away before him" (3:144), until he was killed. Muḥammad b. Shuraḥbīl remarked that the verse had not yet been revealed that day and came down afterwards.[^s4.219] On the day the Prophet ﷺ died, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ recited it to the people. Ibn ʿAbbās ﵄ said it was as though they had not known that Allāh had sent it down until he recited it.[^bukh4454]
+It was cried out at Uḥud that Muḥammad ﷺ had been killed.[^s4.196] [[Muṣʿab b. ʿUmayr]] ﵁, carrying the banner, lost his right hand and then his left, saying as he held on, "Muḥammad is only a messenger; messengers have passed away before him" (3:144), until he was killed. Muḥammad b. Shuraḥbīl remarked that the verse had not yet been revealed that day and came down afterwards.[^s4.219] When the Prophet ﷺ died, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ recited it to the people. Ibn ʿAbbās ﵄ said it was as though they had not known that Allāh had sent it down until he recited it.[^bukh4454]
 
 ### "Not for you is anything of the matter"
 
@@ -78,11 +82,11 @@ It was cried out at Uḥud that Muḥammad ﷺ had been killed.[^s4.196] [[Muṣ
 
 According to a report with a missing link (*mursal*), a woman of the [[al-Anṣār|Anṣār]], told that her kinsmen had been killed but that the Prophet ﷺ was alive, said that she did not mind, for Allāh takes martyrs from among His servants, and "and takes martyrs from among you" (3:140) came down in accordance with her words.[^s4.228]
 
-Asked about "Do not think of those killed in the way of Allāh as dead" (3:169), Ibn Masʿūd said that they had asked about it and been told that the martyrs' spirits are inside green birds that roam in the Garden wherever they wish.[^musl1887] Ibn ʿAbbās reported from the Prophet ﷺ that those struck down at Uḥud wished that their brothers knew what Allāh had done for them, and the verse came down.[^s4.251] In another report, Allāh sent it down after Jābir's father asked that those he had left behind be told of his state.[^s4.251]
+Asked about "Do not think of those killed in the way of Allāh as dead" (3:169), Ibn Masʿūd said that they had asked about it and been told that the martyrs' spirits are inside green birds that roam in the Garden wherever they wish.[^musl1887] Ibn ʿAbbās reported from the Prophet ﷺ that those struck down at Uḥud wished that their brothers knew what Allāh had done for them, and Allāh sent down this verse and those after it.[^s4.251] In another report, it came down after Jābir's father asked that those he had left behind be told of his state.[^s4.251]
 
 ## Ḥamrāʾ al-Asad
 
-When the polytheists had withdrawn from Uḥud, the Prophet ﷺ feared that they would return and asked who would go after them. Seventy men answered, among them Abū Bakr and al-Zubayr ﵄. ʿĀʾishah ﵂ told ʿUrwah that they were among those meant by "those who answered Allāh and the Messenger after the wound had struck them" (3:172).[^bukh4077] The verses that follow (3:173–175) praise those who, told that the people had gathered against them, only grew in faith and said, "Allāh is sufficient for us, and excellent is the Disposer of affairs"; the one who brought them that warning is identified as [[Nuʿaym b. Masʿūd]] al-Ashjaʿī.[^s4.312] Ibn ʿAbbās said that these words were said by Ibrāhīm ﵇ when he was thrown into the fire, and by Muḥammad ﷺ when he was told that the people had gathered against him.[^bukh4563] The expedition is told under [[Ghazwat Ḥamrāʾ al-Asad]].
+When the polytheists had withdrawn from Uḥud, the Prophet ﷺ feared that they would return and asked who would go after them. Seventy men answered, among them Abū Bakr and al-Zubayr ﵄. ʿĀʾishah ﵂ told ʿUrwah that these two, his forefathers, were among those meant by "those who answered Allāh and the Messenger after the wound had struck them" (3:172).[^bukh4077] The verses that follow (3:173–175) praise those who, told that the people had gathered against them, only grew in faith and said, "Allāh is sufficient for us, and excellent is the Disposer of affairs"; the one who brought them that warning is identified as [[Nuʿaym b. Masʿūd]] al-Ashjaʿī.[^s4.312] Ibn ʿAbbās said that these words were said by Ibrāhīm ﵇ when he was thrown into the fire, and by Muḥammad ﷺ when he was told that the people had gathered against him.[^bukh4563] The expedition is told under [[Ghazwat Ḥamrāʾ al-Asad]].
 
 ## Other occasions
 
@@ -90,13 +94,13 @@ When the polytheists had withdrawn from Uḥud, the Prophet ﷺ feared that they
 
 Two occasions are given for "Do not think that those who rejoice in what they have done, and love to be praised for what they have not done" (3:188). [[Abū Saʿīd al-Khudrī|Abū Saʿīd]] ﵁ said that it came down about hypocrites who stayed behind from campaigns, then made excuses on the Prophet's ﷺ return.[^bukh4567][^musl2777] Ibn ʿAbbās tied it to Jews who, asked about something by the Prophet ﷺ, concealed it, told him something else and expected praise for their answer.[^bukh4568]
 
-When the Prophet ﷺ told his Companions to pray over [[al-Najāshī (Aṣḥamah)|al-Najāshī]], some asked whether they were to pray over a foreign unbeliever, and Allāh sent down "And among the People of the Book are those who believe in Allāh" (3:199).[^i1.348]
+When the Prophet ﷺ told his Companions to pray over [[al-Najāshī (Aṣḥamah)|al-Najāshī]], some asked whether they were to pray over an unbeliever from [[Abyssinia|al-Ḥabashah]], and Allāh sent down "And among the People of the Book are those who believe in Allāh" (3:199).[^i1.348]
 
 ## Disputes
 
-**The angels of 3:124–125.** Ibn ʿAbbās, al-Ḥasan, Qatādah, al-Shaʿbī, al-Rabīʿ b. Anas and others held that the promise of angels was made on the day of Badr. [[al-Bukhārī]] followed this and Ibn Jarīr chose it, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] calls it the view of most.[^s4.82] A small group held that it was made at Uḥud, on condition of steadfastness, and that the Muslims were not reinforced because they fled.[^s4.83]
+**The angels of 3:124–125.** Ibn ʿAbbās, al-Ḥasan, Qatādah, al-Shaʿbī, al-Rabīʿ b. Anas and others held that the promise of angels was made on the day of Badr. [[al-Bukhārī]] followed this and Ibn Jarīr chose it, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] calls it the view of most[^s4.82] and the one to be relied upon.[^s4.83] A small group held that it was made at Uḥud, on condition of God-fearing and steadfastness, and that the Muslims were not reinforced because they fled.[^s4.83]
 
-**The occasion of 3:128.** Besides the report of Anas above, [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the Prophet ﷺ, raising his head from bowing in the dawn prayer, would curse certain men, until the verse came down.[^bukh4559] Sālim b. ʿAbdillāh named them as [[Ṣafwān b. Umayyah]], [[Suhayl b. ʿAmr]] and [[al-Ḥārith b. Hishām]].[^bukh4070] [[Abū Hurayrah]] ﵁ said that he cursed certain Arab tribes in the dawn prayer until it was revealed.[^bukh4560] In one report it came down about a man of [[Quraysh]] who insulted him and later became a good Muslim.[^s4.246] Ibn Ḥajar holds that the reports of Anas and Ibn ʿUmar belong to one battle and the verse may have come down about both. The tribes of Riʿl and Dhakwān were cursed after Uḥud, so Abū Hurayrah's report, if sound, would mean a later revelation; he judges it correct that the verse concerns those cursed on account of Uḥud.[^s4.246]
+**The occasion of 3:128.** Besides the report of Anas above, [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the Prophet ﷺ, raising his head from bowing in the dawn prayer, would curse certain men, until the verse came down.[^bukh4559] Sālim b. ʿAbdillāh named them as [[Ṣafwān b. Umayyah]], [[Suhayl b. ʿAmr]] and [[al-Ḥārith b. Hishām]].[^bukh4070] [[Abū Hurayrah]] ﵁ said that he cursed certain Arab tribes in the dawn prayer until it was revealed;[^bukh4560] one wording names Liḥyān, Riʿl, Dhakwān and ʿUṣayyah.[^s4.246] In another report it came down about a man of [[Quraysh]] who insulted him and later became a good Muslim. Ibn Ḥajar holds that the reports of Anas and Ibn ʿUmar belong to one battle and the verse may have come down about both. Riʿl and Dhakwān were cursed after Uḥud, so Abū Hurayrah's report, if sound, would mean a later revelation; he judges it correct that the verse concerns those cursed on account of Uḥud.[^s4.246]
 
 **The occasion of 3:172–175.** Mujāhid and others held that the passage came down about the Prophet's ﷺ going out to [[Ghazwat Badr al-Mawʿid|the appointment at Badr]]. Others held that it came down when he went out to [[Ḥamrāʾ al-Asad]]; al-Bukhārī's arrangement implies this, and Ibn Jarīr preferred it.[^s4.313]
 
@@ -113,6 +117,8 @@ When the Prophet ﷺ told his Companions to pray over [[al-Najāshī (Aṣḥama
 [^musl2665]: *Ṣaḥīḥ Muslim*, no. 2665.
 [^s3.391]: *Subul al-Hudā*, 3:391.
 [^s4.179]: *Subul al-Hudā*, 4:179, from Ibn Isḥāq.
+[^s3.398]: *Subul al-Hudā*, 3:398, from Ibn Isḥāq and others.
+[^s3.399]: *Subul al-Hudā*, 3:399.
 [^s6.417]: *Subul al-Hudā*, 6:417.
 [^s6.418]: *Subul al-Hudā*, 6:418.
 [^musl2404]: *Ṣaḥīḥ Muslim*, no. 2404.
@@ -132,6 +138,7 @@ When the Prophet ﷺ told his Companions to pray over [[al-Najāshī (Aṣḥama
 [^bukh4561]: *Ṣaḥīḥ al-Bukhārī*, no. 4561.
 [^bukh4562]: *Ṣaḥīḥ al-Bukhārī*, no. 4562.
 [^s4.205]: *Subul al-Hudā*, 4:205.
+[^s4.249]: *Subul al-Hudā*, 4:249.
 [^s4.75]: *Subul al-Hudā*, 4:75.
 [^s4.219]: *Subul al-Hudā*, 4:219.
 [^bukh4454]: *Ṣaḥīḥ al-Bukhārī*, no. 4454.
