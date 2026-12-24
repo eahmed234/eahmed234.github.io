@@ -2389,3 +2389,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I6.79.02 — the print has Farwah governor over «عمان من البلقاء», where I 5:295 and S 6:391 give Maʿān as his dwelling; reading taken: each as printed
 - 2026-12-24 · ledger · S11.419.01 — the giver of the mule Fiḍḍah is printed «عمرو بن عمرو الجذامي», where 11:421 has Farwah b. ʿAmr; reading taken: Farwah named only from 11:421
 - 2026-12-24 · rewrite · S 6:262 — the Azd delegation lodged with a «فروة بن عمرو», with no nisbah, and the page does not say he is this man; reading taken: not used in the note
+
+## Murārah b. al-Rabīʿ
+- 2026-12-24 · verify · S5.477.10 — «قال: وكان الذي بشر…» stands among additions the page gives from Muḥammad b. ʿUmar, and it does not say whether this sentence is Kaʿb's or one of them; reading taken: the note gives both names for the bearer of the news and names no speaker
