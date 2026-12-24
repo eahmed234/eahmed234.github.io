@@ -2333,3 +2333,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S3.245.14 — «في أسفاره وطف», apparently for «أشفاره» (glossed 3:261); reading taken: "his lashes long"
 - 2026-12-24 · rewrite · S3.246.13 — «بسند حسنه والحافظ ابن كثير» does not clearly say who graded the chain; reading taken: "graded as having a good chain", no one named
 - 2026-12-24 · verify · S3.244.12 — «وإذا القوم مرملون مسنتون» can mean her people or the travellers (I8.476.04 «وكان القوم مرملين»); reading taken: "the people were out of provisions and stricken by drought", not identified
+
+## al-Uṣayrim (ʿAmr b. Thābit)
+- 2026-12-24 · ledger · I4.500.01 — the heading prints «وقيش», the quotation of Ibn Mandah (I4.501.17) and S3.199.01 print «وقش»; reading taken: "Waqīsh" as printed in the heading
+- 2026-12-24 · ledger · I4.501.08 — «سبب مناضلته عن الإسلام» may be a misprint; reading taken: "the reason for his fighting in defence of Islam"
+- 2026-12-24 · ledger · I4.501.10 — «أي بنو عمي» as printed; reading taken: he asked where his cousins were
+- 2026-12-24 · ledger · I4.501.13 — «فجاءه سعد بن معاذ فقال لأخيه سلمة» is defective and «أخيه» has no clear referent; reading taken: Saʿd came to him, the question was asked and answered; Salamah's relationship not to be stated
+- 2026-12-24 · ledger · I4.501.17 — Ibn Ḥajar's correction of Ibn Mandah prints «أصيرم بن عبد الأشهل» again; reading taken: as printed, the mistake not to be described beyond "miswriting"
