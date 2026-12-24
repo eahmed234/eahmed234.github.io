@@ -1599,6 +1599,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S4.35.03 — «وضرب شيبة رجل عبيدة» after Shaybah is said to be already killed and ʿUbaydah to be facing ʿUtbah; reading taken: the note says his leg was cut off without naming who struck, and gives both accounts under Disputes
 - 2026-12-23 · rewrite · S11.205.01 — «تحب عبد الله بن جحش» for «تحت»; reading taken: al-Zuhrī names ʿAbdullāh b. Jaḥsh as the earlier husband
 - 2026-12-23 · ledger · I5.56.01 — ʿAwn's nasab prints «بن عبد المطلب», 2:130 and 4:352 «بن المطلب»; reading taken: ʿUbaydah is b. al-Ḥārith b. al-Muṭṭalib
+
+## Mālik b. al-Naḍr
+- 2026-12-24 · rewrite · S1.284.03 — «عرابة» is not vowelled; reading taken: "ʿArābah"
+- 2026-12-24 · rewrite · S1.284.06 — «وأمه برة» may refer to al-Ṣalt or to al-Naḍr; reading taken: left out of the note, only the mother of S1.284.03 given
+- 2026-12-24 · rewrite · S1.280.01 — «وكان رئيس أهل مكة» does not clearly say who headed the people of Makkah; reading taken: left out
+- 2026-12-24 · rewrite · S1.280 — whether Mālik counts as of Quraysh turns on the dispute over who Quraysh was; reading taken: the old `quraysh` tag removed, the dispute left to the notes on Fihr and al-Naḍr
 - 2026-12-23 · fix · I 3:475 — «وأنكر الواقدي ذلك، وزعم أن أباه مات قبل الإسلام»: the ground given concerns Abū ʿUbaydah's father, so a clause may be missing and what «ذلك» refers to is not certain; reading taken: unchanged, al-Wāqidī rejected the report of the conversion in one hour
 - 2026-12-23 · fix · S3.363.07 — «وبين عبيدة وسالم مولى أبي حذيفة» gives no nasab, after «عبيدة بن الحارث» has already been paired with Bilāl; it may be a misprint or another man; reading taken: only the pairing with Bilāl is given
 
@@ -2520,3 +2526,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S1.391.09–10; S1.383.06–08 — al-Umawī counts only two visits (after the marriage; Ḥunayn), Ibn al-Jawzī a visit after the marriage and one after the prophethood; reading taken: both reported, al-Umawī's as "it is also said"
 - 2026-12-24 · fix · S 1:378 (S1.378.02) — «حليمة بنت أبي ذؤيب …، ابن عبد الله بن سجنة»: «ابن» after the kunyah can be read as Abū Dhuʾayb's father or as his own name (*al-Iṣābah* 8:87 names him ʿAbdullāh); reading taken: as printed, "Abī Dhuʾayb b. ʿAbdullāh"
 - 2026-12-24 · fix · S 1:385 — ledger has no entry for «حتى أعرفك حديثك اليوم», the end of the Prophet's ﷺ words begun in S1.384.08; reading taken: "until he made him recognise what he was saying that day"
+
+## Mālik b. al-Naḍr
+- 2026-12-24 · ledger · S1.284.06 — in «والصلت وأمه برة بنت مر» the «أمه» may be al-Ṣalt's or al-Naḍr's mother; reading taken: not read as naming Mālik's mother
+- 2026-12-24 · ledger · S1.280.01 — «وكان رئيس أهل مكة» after Jandalah's nasab does not say which man is meant; reading taken: "he", unnamed
+- 2026-12-24 · ledger · S1.284.03 — «عرابة» is not vowelled; reading taken: ʿArābah
+- 2026-12-24 · verify · I8.409.01, I1.412 — `Anas b. Mālik.md` (father, body) and `al-Barāʾ b. Mālik.md` link [[Mālik b. al-Naḍr]] for the father of Anas, a namesake of the Prophet's ﷺ ancestor; reading taken: this note says nothing of him; those two notes not edited, their links still to be removed
+- 2026-12-24 · fix · S1.284.05 — the sense of «واختبر قبيح أفعالها» within the saying is not certain; reading taken: the saying quoted as printed, only its closing advice given in English
