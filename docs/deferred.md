@@ -2001,3 +2001,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿUtbah b. Ghazwān
 - 2026-12-23 · ledger · I4.364.07 — «فرجع في الطريق بمعدن بني سليم» has no verb of dying; the death stands in the bracketed «ودعا الله فمات» after the age (missing from manuscript أ); reading taken: on his way back, at Maʿdin Banī Sulaym, he supplicated Allāh and died, the year 17 (also said: 20, or earlier)
+- 2026-12-23 · ledger · B9.641.02 — «وأسلم قديما بعد سنة» looks like a misprint (perhaps a number is meant) and the nasab prints «وهيب» against *al-Iṣābah*'s «وهب»; reading taken: the entry keeps both as printed; a note should say only that he accepted Islam early and give «وهب»
+- 2026-12-23 · ledger · I3.78.01 — «وفي حاطب وعتبة» gives no father's name for ʿUtbah; reading taken: ʿUtbah b. Ghazwān, the master named in the entry heading, with the report attributed to Ibn ʿAbbās via ʿAbd al-Ghanī b. Saʿīd al-Thaqafī
+- 2026-12-23 · ledger · B9.642.01, B10.057.02, I3.223.02, I4.364.07 — the year of death (14, 15, 16, 17, 20, or before 17) and the place (Maʿdin Banī Sulaym; Baṭn Nakhlah; "on the road") differ; reading taken: all kept as a dispute
