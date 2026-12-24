@@ -1,5 +1,8 @@
 # Deferred points
 
+## Kaʿb b. al-Ashraf
+- 2026-12-24 · rewrite · S6.25.22 — Kaʿb is given the kunyah Abū Nāʾilah (Ibn ʿUqbah), which the chapter otherwise gives Silkān b. Salāmah; reading taken: stated as Ibn ʿUqbah's, without comment
+
 ## Banū Kalb
 - 2026-12-24 · rewrite · S2.178.41 — the lineage of Kalb b. Wabarah is printed inside a garbled sentence on Yaghūth; reading taken: the lineage is given as printed, nothing said of Yaghūth
 - 2026-12-24 · rewrite · S2.452.01 — «ولم يكن أحد من العرب أقبح ردا عليه منهم» may mean Banū Ḥanīfah alone; reading taken: nothing said of how Kalb answered
@@ -3310,3 +3313,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S11.36.03 — «أسلمت أخواتها حين أسلمت وبايعت معهن» is oddly worded; reading taken: as printed, "her sisters accepted Islam when she did"
 - 2026-12-24 · verify · I 8:461 — Ibn Ḥajar's «فكأنه الفراق وقع قبل ذلك» after his comment on the early marriage is unclear; reading taken: the note leaves it out
 - 2026-12-24 · fix · S 11:16 — ledger has no entry for «وقال الزبير بن بكار وغيره رقية… والأول أصح» (Ruqayyah as eldest daughter); reading taken: the note reports it, with the majority's view judged sounder
+## Kaʿb b. al-Ashraf
+- 2026-12-24 · ledger · S6.25.22 — the page gives Kaʿb the kunyah Abū Nāʾilah (from Ibn ʿUqbah), which the same chapter gives to Silkān b. Salāmah; reading taken: kept as printed, attributed to Ibn ʿUqbah
+- 2026-12-24 · ledger · S6.26.31 — the bracketed passage on the Prophet's ﷺ silence is garbled («فإن قلت (بهذا)»); reading taken: only the silence and the possibility of a later leave
+- 2026-12-24 · ledger · S6.28.23 — the print has «فأسمه» where al-Bukhārī 4037 has «فأشمه»; reading taken: "smell it", with the print noted
+- 2026-12-24 · ledger · S6.30.21 — whether the citation of al-Khurāsānī for Muḥammad b. Maslamah being Kaʿb's sister's son is al-Ḥāfiẓ's or al-Ṣāliḥī's is not marked; reading taken: the report is al-Khurāsānī's, no one else named
+- 2026-12-24 · ledger · S6.30.24 — al-Ḥāfiẓ counts five from a list that with Abū Nāʾilah and Muḥammad b. Maslamah is differently composed; reading taken: the verdict as printed, attributed to al-Ḥāfiẓ
+- 2026-12-24 · ledger · M1801.33 — al-Bukhārī 4037 makes Abū Nāʾilah Kaʿb's brother by suckling; Muslim prints «محمد بن مسلمة ورضيعه وأبو نائلة», and the editor's note quotes a correction making Abū Nāʾilah Muḥammad b. Maslamah's foster-brother, as the *sīrah* writers say (M1801.45); reading taken: each as printed, with the correction cited as the editor's note
+- 2026-12-24 · ledger · S11.439.21 — the gloss that al-Ṭāghūt (al-Nisāʾ 64) is Kaʿb stands in or after a quoted passage and its speaker is not marked; reading taken: the gloss, no speaker named
+- 2026-12-24 · ledger · S12.30.21 — where the quoted argument on the ground of Kaʿb's killing begins is not marked; reading taken: the argument, no speaker named
+- 2026-12-24 · verify · S6.29.35 — after al-Bukhārī's wording, «قال: وهذا له عندي وجه» may be al-Qāḍī ʿIyāḍ or his teacher; reading taken: "It is added that", no speaker named
