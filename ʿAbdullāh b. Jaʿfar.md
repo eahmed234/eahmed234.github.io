@@ -5,7 +5,7 @@ type: person
 kunya:
   - Abū Jaʿfar
   - Abū Muḥammad
-  - Abū Hāshim
+  - Abū Hāshim (reported)
 epithet:
   - Baḥr al-Jūd
   - Quṭb al-Sakhāʾ
@@ -34,7 +34,7 @@ primary_source: "*al-Iṣābah*, 4:35–39 (no. 4609); *Subul al-Hudā*, 11:112�
 # ʿAbdullāh b. Jaʿfar (عبد الله بن جعفر)
 *Son of Jaʿfar, born in al-Ḥabashah, called the Sea of Generosity*
 
-ʿAbdullāh b. Jaʿfar ﵁, the son of [[Jaʿfar b. Abī Ṭālib]], was a Companion famed for his generosity and called *Baḥr al-Jūd* (the Sea of Generosity).[^s11.113] He was born in [[Abyssinia|al-Ḥabashah]] to emigrant parents, came to [[al-Madīnah al-Munawwarah|Madīnah]], and retained reports from [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ.[^s11.112][^i4.36]
+ʿAbdullāh b. Jaʿfar ﵁, the son of [[Jaʿfar b. Abī Ṭālib]], was a Companion famed for his generosity and called *Baḥr al-Jūd* (the Sea of Generosity).[^s11.113][^i4.37] He was born in [[Abyssinia|al-Ḥabashah]] to emigrant parents, came to [[al-Madīnah al-Munawwarah|Madīnah]], and retained reports from [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ.[^s11.112][^i4.36]
 
 ## Lineage and family
 
@@ -46,13 +46,13 @@ He was born in al-Ḥabashah after his parents emigrated there, and was the firs
 
 ## With the Prophet ﷺ
 
-ʿAbdullāh and [[ʿAbdullāh b. al-Zubayr]] ﵄ gave the pledge to the Prophet ﷺ when they were seven years old. He smiled when he saw them, held out his hand and accepted their pledge.[^s11.112] He was ten years old when the Prophet ﷺ died.[^i4.37c]
+ʿAbdullāh and [[ʿAbdullāh b. al-Zubayr]] ﵄ gave the pledge to the Prophet ﷺ when they were seven years old. He smiled when he saw them, held out his hand and accepted their pledge.[^s11.112] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds it correct that Ibn al-Zubayr was born in the year of the hijrah.[^i4.38c] ʿAbdullāh was ten years old when the Prophet ﷺ died.[^i4.37c]
 
 ### After Muʾtah
 
-Jaʿfar was killed in the [[Ghazwat Muʾtah|expedition of Muʾtah]], which the Prophet ﷺ had sent under [[Zayd b. Ḥārithah]] ﵁.[^i4.37] When news of the death came, the Prophet ﷺ said: "Make food for the family of Jaʿfar, for something has come to them that occupies them."[^s11.110] He called for a barber, who shaved the children's heads, and said that Muḥammad resembled [[Abū Ṭālib]] and that ʿAbdullāh resembled him in form and character. He then took ʿAbdullāh by the hand and said three times: "O Allāh, take Jaʿfar's place among his family, and bless ʿAbdullāh in the dealing of his right hand." When Asmāʾ came, speaking of their loss, he said that he was their guardian in this world and the Hereafter.[^s11.113][^i4.37]
+Jaʿfar was killed in the [[Ghazwat Muʾtah|expedition of Muʾtah]], which the Prophet ﷺ had sent under [[Zayd b. Ḥārithah]] ﵁.[^i4.37] When news of the death came, the Prophet ﷺ said: "Make food for the family of Jaʿfar, for something has come to them that occupies them."[^s11.110] He called for a barber, who shaved the children's heads, and said that Muḥammad resembled [[Abū Ṭālib]] and that ʿAbdullāh resembled him in form and character. He then took ʿAbdullāh by the hand and said three times: "O Allāh, take Jaʿfar's place among his family, and bless ʿAbdullāh in the dealing of his right hand." When Asmāʾ came, speaking of their loss, he said that he was their guardian in this world and the Hereafter.[^s11.113][^i4.37] In another report from ʿAbdullāh, the words about likeness in form and character concern his brother ʿAwn.[^s2.116]
 
-He also stroked ʿAbdullāh's head, praying, "O Allāh, take Jaʿfar's place among his children."[^i4.36b][^s11.112] He told him: "Happy are you, ʿAbdullāh b. Jaʿfar: your father flies with the angels in heaven."[^s11.109] He also passed ʿAbdullāh among the boys and prayed for blessing on him in his selling.[^s11.112b][^i4.37b]
+He also stroked ʿAbdullāh's head, praying, "O Allāh, take Jaʿfar's place among his children."[^i4.36b][^s11.112] He told him: "Happy are you, ʿAbdullāh b. Jaʿfar: your father flies with the angels in heaven."[^s11.109] Once he passed by ʿAbdullāh as he was selling with the boys (in another report, playing with them) and prayed for blessing on him in his selling or his dealing.[^i4.37b][^s11.112b]
 
 ### Riding with the Prophet ﷺ
 
@@ -70,7 +70,7 @@ He narrated from the Prophet ﷺ, from his parents, from his uncle [[ʿAlī b. A
 
 ## Generosity and character
 
-He was generous, refined, forbearing, chaste and open-handed.[^s11.113] It is said that no one in Islam was more open-handed than he, and he was counted among the ten most generous Arabs of Islam.[^s11.113] He was also called *Quṭb al-Sakhāʾ* (the Pivot of Generosity).[^i4.37c] When reproached for his giving, he said that Allāh had accustomed him to a habit and he had accustomed the people to one, and he feared that if he cut it off, it would be cut off from him.[^s11.113]
+He was generous, refined, forbearing, chaste and open-handed.[^s11.113] It is said that no one in Islam was more open-handed than he, and he was counted among the ten most generous Arabs of Islam.[^s11.113] It has been judged that none of those ten was more generous than he, and that no Muslim reached his degree in generosity.[^s11.113] He was also called *Quṭb al-Sakhāʾ* (the Pivot of Generosity).[^i4.37c] When reproached for his giving, he said that Allāh had accustomed him to a habit and he had accustomed the people to one, and he feared that if he cut it off, it would be cut off from him.[^s11.113]
 
 A *dihqān* (landowner) of al-Sawād asked him to speak to ʿAlī about a need, and ʿAlī fulfilled it. The man then sent him forty thousand, which he returned, saying: «إنا لا نبيع معروفا» ("We do not sell a kindness").[^i4.38] When a merchant could not sell the sugar he had brought to Madīnah, ʿAbdullāh had his steward buy it and let the people help themselves. Yazīd b. Muʿāwiyah once sent him a great sum as a gift; he distributed it among the people of Madīnah and took none of it into his house.[^i4.38b] He offered [[ʿAbdullāh b. ʿUmar]] ﵁ ten thousand dirhams or a thousand dinars for Nāfiʿ.[^i4.158]
 
@@ -82,7 +82,7 @@ He said of Abū Bakr ﵁: "Abū Bakr was our ruler, and was the best of successo
 
 Under ʿUthmān, when al-Walīd b. ʿUqbah was convicted of drinking wine, ʿAlī told ʿAbdullāh to flog him. He did so while ʿAlī counted, until ʿAlī stopped him at forty.[^musl1707][^musl1707b]
 
-He said that whenever ʿAlī refused him something, he had only to ask by the right of Jaʿfar and ʿAlī would give it.[^s11.108] He was one of ʿAlī's commanders at Ṣiffīn.[^i4.37d] He attended ʿAlī's burial by night,[^b11.22] and it has been said that he cut off the hands and feet of Ibn Muljam, ʿAlī's killer.[^b11.23] [[al-Ḥasan b. ʿAlī|Al-Ḥasan]] ﵁ told him of his decision to settle in Madīnah and leave the rule to [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], as the strife had gone on long.[^i2.65] He was a friend of Muʿāwiyah and used to visit him every year.[^b12.301]
+He said that whenever ʿAlī refused him something, he had only to ask by the right of Jaʿfar and ʿAlī would give it.[^s11.108] He was one of ʿAlī's commanders at [[Waqʿat Ṣiffīn|Ṣiffīn]].[^i4.37d] He washed ʿAlī's body with al-Ḥasan and al-Ḥusayn,[^s11.307] attended his burial by night,[^b11.22] and it has been said that he cut off the hands and feet of Ibn Muljam, ʿAlī's killer.[^b11.23] [[al-Ḥasan b. ʿAlī|Al-Ḥasan]] ﵁ told him of his decision to settle in Madīnah and leave the rule to [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], as the strife had gone on long.[^i2.65] He was a friend of Muʿāwiyah and used to visit him every year.[^b12.301]
 
 He warned [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵁ against the people of al-Kūfah.[^b11.504] According to one report, when al-Ḥusayn left [[Makkah al-Mukarramah|Makkah]], ʿAbdullāh sent his sons ʿAwn and Muḥammad with a letter asking him to turn back. He also obtained a safe-conduct for him from ʿAmr b. Saʿīd, the governor of Makkah, but al-Ḥusayn refused to return.[^b11.511][^b11.512] ʿAwn and Muḥammad were killed with al-Ḥusayn.[^b11.551] According to another report, two boys of ʿAbdullāh, or of a son of his, then sought refuge with a man of Ṭayyiʾ, who beheaded them.[^b11.519]
 
@@ -117,6 +117,7 @@ Against the well-known date of 80,[^i4.37e] [[al-Wāqidī]] gave the year 90, at
 [^musl2427b]: *Ṣaḥīḥ Muslim*, no. 2427, editor's note (taḥqīq).
 [^musl2428]: *Ṣaḥīḥ Muslim*, no. 2428.
 [^musl2429]: *Ṣaḥīḥ Muslim*, no. 2429.
+[^s2.116]: *Subul al-Hudā*, 2:116, from al-Nasāʾī.
 [^s11.51]: *Subul al-Hudā*, 11:51.
 [^s11.108]: *Subul al-Hudā*, 11:108, from Abū ʿUmar.
 [^s11.109]: *Subul al-Hudā*, 11:109, from al-Ṭabarānī with a *ḥasan* chain.
@@ -125,6 +126,7 @@ Against the well-known date of 80,[^i4.37e] [[al-Wāqidī]] gave the year 90, at
 [^s11.112b]: *Subul al-Hudā*, 11:112, from Abū Yaʿlā and al-Ṭabarānī, with the narrators of the *Ṣaḥīḥ*.
 [^s11.113]: *Subul al-Hudā*, 11:113.
 [^s11.119]: *Subul al-Hudā*, 11:119, from Aḥmad, Abū ʿUmar and Ibn ʿAsākir.
+[^s11.307]: *Subul al-Hudā*, 11:307.
 [^i2.65]: *al-Iṣābah*, 2:65.
 [^i4.35]: *al-Iṣābah*, no. 4609 (4:35).
 [^i4.36]: *al-Iṣābah*, no. 4609 (4:36).

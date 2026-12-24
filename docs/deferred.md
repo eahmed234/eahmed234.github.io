@@ -1988,3 +1988,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · M2427.02 — the words «فحملنا وتركك» after «نعم» name no speaker in the print; reading taken: the matn as printed, with the editor's note (M2427.03) that Ibn Jaʿfar said them, cited as taḥqīq
 - 2026-12-23 · ledger · K3082.01 — al-Bukhārī has Ibn al-Zubayr ask Ibn Jaʿfar who was carried, Muslim (M2427.01) has Ibn Jaʿfar ask Ibn al-Zubayr, so who was left differs; reading taken: al-Bukhārī's wording leads, Muslim's as another report
 - 2026-12-23 · ledger · B12.302.02 — «زوج الحجاج بنت رسول الله» cannot be right as printed; reading taken: no claim about whose daughter she was
+- 2026-12-23 · verify · S2.116.01 / S11.113.07 — the words «أشبه خلقي وخلقي» are reported of ʿAwn (al-Nasāʾī, 2:116) and of ʿAbdullāh (11:113; I 4:37); reading taken: ʿAbdullāh's report in the narrative, ʿAwn's as another report

@@ -178,7 +178,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Rabīʿah b. al-Ḥārith]] ﵁ — *First Cousin of the Prophet ﷺ whose son's blood-money was the first remitted at the Farewell Pilgrimage*
 - [[al-Faḍl b. al-ʿAbbās]] ﵁ — *Radīf Rasūlillāh ﷺ, eldest son of al-ʿAbbās, steadfast warrior of Ḥunayn, and attendant of the final washing*
 - [[Qutham b. al-ʿAbbās]] ﵁ — *Paternal cousin who resembled the Prophet ﷺ and last person to leave the prophetic grave*
-- [[ʿAbdullāh b. Jaʿfar]] ﵁ — *Firstborn of Abyssinia, Baḥr al-Jūd, and beloved nephew of the Prophet ﷺ*
+- [[ʿAbdullāh b. Jaʿfar]] ﵁ — *First child born to the Muslims in al-Ḥabashah, called Baḥr al-Jūd*
 - [[Abū Sufyān b. al-Ḥārith]] ﵁ — *Paternal cousin and foster brother, who embraced Islam prior to the Conquest and guarded the Prophet at Ḥunayn*
 - [[al-Shifāʾ bint ʿAwf]] ﵂ — *Midwife at the Mawlid; mother of [[ʿAbd al-Raḥmān b. ʿAwf]]*
 - [[Ḥalīmah al-Saʿdiyyah]] ﵂ — *Wet-nurse whose poverty turned to abundance the moment she took him*
