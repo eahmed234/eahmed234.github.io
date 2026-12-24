@@ -2126,3 +2126,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.385.02 — *Subul* prints «عبد الله بن المطاع بن عبيد الله» and «لنبي زهرة»; reading taken: the entry keeps «ʿUbaydillāh» and reads "Banū Zuhrah"
 - 2026-12-24 · ledger · B10.077.02 — al-Bidāyah gives «المطاع بن قطن», against the longer line at *al-Iṣābah* 3:265; reading taken: each as printed
 - 2026-12-24 · rewrite · I3.265.09–I3.266.02 — the settling in Banū Zurayq and the deaths of Sufyān may belong to the «ويقال» report; reading taken: told as "in the same account" after the report
+- 2026-12-24 · verify · I3.266.02 — same point; reading taken now: the settling in Banū Zurayq is told as part of "the account of Sufyān"
+- 2026-12-24 · verify · B9.543.93 — whether «ويقال» opening the passage on where the commanders encamped also covers Shuraḥbīl in al-Urdunn; reading taken: "it is said"
