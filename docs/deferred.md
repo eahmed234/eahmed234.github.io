@@ -487,6 +487,16 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · rewrite · I3.88.07 — «وقيل سنة اثنتين» is printed with no tens; reading taken: given as printed, "the year two", not read as 52
 - 2026-12-15 · rewrite · I3.88.02 — the feminine pronoun in «أخرجها البخاري ومسلم» is unresolved; reading taken: the Ṣaḥīḥayn clause is left out of the note
 - 2026-12-15 · rewrite · I3.87.10–11 — where ʿUrwah and Ibn Isḥāq's report ends is unclear; reading taken: only the Badr share is attributed to them
+- 2026-12-24 · ledger · K3862.03 — the sentence is printed ending at «لكان», and «أحدا» is unvowelled; reading taken: "if anyone were to collapse …, it would be so", as K3867.02 reads "anyone"
+- 2026-12-24 · ledger · S11.317.03 — «وذكره البخاري في مشهدها» is obscurely printed; reading taken: "al-Bukhārī mentioned him in (the matter of) its witnessing", no more
+- 2026-12-24 · ledger · S11.317.05 — «أروى بنت أويس» (*Subul*, *Ṣaḥīḥ Muslim* no. 1610) against «بنت أنيس» (*al-Iṣābah* 3:87); reading taken: each as printed, the note to follow the Ṣaḥīḥ
+- 2026-12-24 · rewrite · S3.365.06, S4.337.20, S5.477.07, S6.248.15 — these pages name «سعيد بن زيد» in passing; reading taken: this Companion
+- 2026-12-24 · rewrite · S6.115.01, S6.117 — Saʿīd b. Zayd as commander against the ʿUraniyyīn, where others have Saʿd b. Zayd al-Ashhalī; reading taken: not included in the note
+- 2026-12-24 · verify · S6.115.01, S6.117.15–16 — supersedes the line above: the note now reports it as a disagreement; reading taken: the chapter heading, Kurz (Ibn Isḥāq and most), Mūsā b. ʿUqbah's «سعيد» and others' Saʿd b. Zayd al-Ashhalī, as printed
+- 2026-12-24 · fix · K3862.03, K3867.02 — unvowelled «أحدا» can be read "anyone" or "Uḥud" (the mountain); reading taken: "it would justify a collapse", without saying who or what collapses
+- 2026-12-24 · fix · S11.240.02–03 — «تابع المؤمنين» looks like it may be a misprint for «تاسع المؤمنين»; reading taken: the phrase is not quoted, "the last, unnamed, entry in the list"
+- 2026-12-24 · fix · I3.87.16 — «سعيد بن حبيب» may be a misprint for «سعيد بن جبير»; reading taken: "Saʿīd b. Ḥabīb", as printed
+- 2026-12-24 · ledger · M1610.04 — the print has «سعد بن يزيد» in a report that is of Saʿīd; reading taken: rendered Saʿīd, print noted
 
 ## Abū ʿUbaydah b. al-Jarrāḥ
 
