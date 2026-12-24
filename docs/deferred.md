@@ -2480,3 +2480,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S11.119.02 — Qutham is called foster-brother of al-Ḥusayn, while the report of Umm al-Faḍl names al-Ḥasan; reading taken: al-Ḥasan nursed with him, "also called the foster-brother of al-Ḥusayn"
 - 2026-12-24 · rewrite · B11.303.01 — his death stands in a list of the dead before the year 56, B11.305.01 places the Samarqand campaign in 56; reading taken: 56 AH for the campaign, "it is said" he died in it, no death year in frontmatter
 - 2026-12-24 · fix · S 11:120 — ledger has no entry for the second half of the saying on generosity (S11.120.06 stops at «عطية»), and «فكان على يد عظيمة» is unclear as printed; reading taken: the note adds that the generous man regards the asker as having done him a favour, and leaves out the unclear words
+## Ayman b. ʿUbayd
+- 2026-12-24 · ledger · I1.316.02 — his father's nasab is «عبيد بن زيد بن عمرو» (Ibn Saʿd, Ibn Mandah) and «عبيد بن عمرو» at I1.317.03 (al-Balādhurī); reading taken: each as printed, with its source
+- 2026-12-24 · ledger · I1.317.12 — Ibn Ḥajar approves distinguishing Ayman al-Ḥabashī from Ayman b. Umm Ayman, after calling them one on Abū ʿUmar's authority, so it is unclear which man the theft ḥadīth and the report of the youths belong to; reading taken: neither report is assigned beyond what each entry says
+- 2026-12-24 · ledger · I2.131.05 — «فرآه عمر» where *al-Bukhārī* no. 3737 has Ibn ʿUmar; reading taken: kept as printed, the report to be taken from al-Bukhārī
