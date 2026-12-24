@@ -345,7 +345,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Ḥanẓalah b. Abī ʿĀmir]] ﵁ — *Ghasīl al-Malāʾikah (Washed by the Angels)*
 - [[ʿAmr b. al-Jamūḥ]] ﵁ — *Chieftain of Banū Salimah who trod Paradise with his lame foot*
 - [[ʿAbdullāh b. ʿAmr b. Ḥarām]] ﵁ — *Naqīb of al-ʿAqabah and first martyr of Uḥud*
-- [[Waḥshī b. Ḥarb]] ﵁ — *Slayer of Ḥamzah who later converted and slew Musaylimah*
+- [[Waḥshī b. Ḥarb]] ﵁ — *Slayer of Ḥamzah who later accepted Islam and shared in killing Musaylimah*
 - [[Surāqah b. Mālik b. Juʿshum]] ﵁ — *Pursuer of the Hijrah who became a Companion*
 - [[Maʿbad b. Abī Maʿbad al-Khuzāʿī]] — *Khuzāʿī chieftain who turned back Quraysh at al-Rawḥāʾ*
 - [[Nuʿaym b. Masʿūd]] ﵁ — *Strategist who dissolved the confederacy at the Trench*
