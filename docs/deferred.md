@@ -10,6 +10,7 @@
 - 2026-12-24 · rewrite · I4.468.15, S11.307.02 — killed on the night of 17 Ramaḍān 40, and «توفي … ليلة الأحد السابع والعشرين» (or 29th, 19th); reading taken: both given in the disputes section, not reconciled
 - 2026-12-24 · rewrite · S11.288.06–07 — several sons are said to have died at «الطائف», evidently a slip; reading taken: no place of death given for them
 - 2026-12-24 · rewrite · K 357, S 5:231 — the man or two men Umm Hāniʾ protected; reading taken: one man, "two men, in another report"
+- 2026-12-24 · verify · S 4:24 — «وكان سنه إذ ذاك عشرين سنة» (ʿAlī at Badr) does not fit birth ten years before the mission (I 4:464); reading taken: the note gives no age at Badr
 
 Points that a ledger, rewrite, verify or fix session could not settle from the page, and that did not need
 the owner: whichever way they were answered, the note would not be wrong, only possibly less complete. The
