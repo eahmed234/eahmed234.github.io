@@ -2422,6 +2422,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I8.348.02 — al-Shumūs bint ʿAmr b. Ḥarām b. Thaʿlabah is not called ʿAbdullāh's sister on the page; reading taken: not mentioned
 - 2026-12-24 · verify · S4.214.01, S4.226.01–07 — three accounts of who set out to carry the body (Hind; Jābir sent by his sisters; Jābir's paternal aunt); reading taken: all three reported, not reconciled, no one identified with another
 
+## Banū al-Naḍīr
+- 2026-12-24 · rewrite · S4.327.09 — the gloss on «لأول الحشر» says ʿUmar expelled them *to* Khaybar; reading taken: left out of the note
+- 2026-12-24 · rewrite · S3.384.04 — the list prints «سلام بن الربيع بن أبي الحقيق» for Abū Rāfiʿ; reading taken: the name as printed there, not identified with the Sallām b. Abī al-Ḥuqayq of 4:324
+- 2026-12-24 · rewrite · S4.174.05, S11.212.03 — two men are each called chief of al-Naḍīr (Sallām b. Mishkam, Ḥuyayy); reading taken: both reported
+
 ## al-Bukhārī
 - 2026-12-24 · ledger · B14.530.10 — the print has «عبد الله بن عبد الرحمن الدرامي», probably a misprint of the nisbah; reading taken: the name without the nisbah
 - 2026-12-24 · ledger · B14.531.02–.03 — the print does not mark where the words of ʿUbayd al-ʿIjlī end; reading taken: the lines on Muslim, al-Dhuhlī and his piety kept within them
