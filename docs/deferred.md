@@ -2218,3 +2218,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S8.460.01 — whose side she sat at on the Farewell Pilgrimage is unclear across 8:459–460; reading taken: she was sitting "with" the Prophet ﷺ, Abū Bakr and ʿĀʾishah
 - 2026-12-24 · verify · B12.212.03 — her washing her son and burying him in Madīnah is reported with *qīla* on a page that first has al-Ḥajjāj bury him in the cemetery of the Jews; reading taken: "It is said"
 - 2026-12-24 · fix · I 8:14 (I8.014.06) — Abū Nuʿaym's «وعاشت إلى أوائل سنة أربع وعشرين» would, if a misprint for seventy-four, put her death in a later year than B 12:224's 73; the print (24) cannot be reported as a rival; reading taken: the note keeps 73
+
+## al-Faḍl b. al-ʿAbbās
+- 2026-12-24 · ledger · I5.288.07 — the author's «والأول هو المعتمد» does not say which view is "the first"; the first listed (plague of ʿAmawās) does not fit al-Bukhārī's "in Abū Bakr's caliphate", which he says it follows; reading taken: the relied-upon view is that he died in Abū Bakr's caliphate, without naming the place
