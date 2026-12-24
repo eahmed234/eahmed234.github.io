@@ -3180,3 +3180,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Muḥammad b. ʻAbdullah
 - 2026-12-24 · ledger · S11.143.02 — the chapter gives the wives with whom he consummated marriage as eleven, but the same page quotes reports it calls very weak or abandoned with other numbers; reading taken: eleven, as the author states
+
+## Khadījah bint Khuwaylid
+- 2026-12-24 · rewrite · S11.161.13 — the question to Abū Dāwūd names Khadījah and Fāṭimah but the answer compares Khadījah with ʿĀʾishah; reading taken: the comparison with ʿĀʾishah, then his words on Fāṭimah
+- 2026-12-24 · rewrite · S11.159.11–13 — the print says "Hind b. Hind" after naming Hind b. Abī Hālah; reading taken: his life in the Prophet's ﷺ house, death at al-Jamal or in the plague are left out
+- 2026-12-24 · rewrite · S11.162.15 — «الخضري» (the ledger writes al-Khayḍarī); reading taken: not named in the note
+- 2026-12-24 · rewrite · S2.165.11 — Ibn Isḥāq's date of the marriage gives "year twenty-six" with no era stated; reading taken: the interval and Ṣafar only, the year left out
