@@ -522,7 +522,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Marwah]] — *The White Quartz Crest and terminus of the ritual Saʿy*
 - [[Ḥirāʾ]] — *Jabal al-Nūr; the Peak of Solitude and Dawn of Prophetic Revelation*
 - [[Jabal Abū Qubays]] — *The Ancient Mountain of Makkah, repository of the Black Stone during the Deluge*
-- [[Dār al-Arqam]] — *The Cradle of the Secret Daʿwah at the foot of al-Ṣafā*
+- [[Dār al-Arqam]] — *The house by al-Ṣafā where the Prophet ﷺ worshipped in secret*
 - [[Dhū Ṭuwā]] — *The Historic Valley Gateway where the Prophet ﷺ encamped before entering Makkah*
 - [[Muzdalifah]] — *al-Mashʿar al-Ḥarām; station of the combined prayers and Abrahamic dawn standing*
 - [[Minā]] — *The Valley of Tents, Pelting of the Jimār, and Days of Tashrīq*
