@@ -21,7 +21,7 @@ key_landmarks:
   - "Al-Waṭīḥ"
   - "Al-Salālim"
 primary_event: "[[Ghazwat Khaybar]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 115–156)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 115–174)"
 ---
 
 # Khaybar (خيبر)
@@ -61,7 +61,7 @@ The last forts to be taken were al-Waṭīḥ and al-Salālim. After a siege of 
 
 ## The land after the conquest
 
-No gold or silver was taken at Khaybar; the spoil was cattle, camels, goods and orchards.[^bukh4234] Khaybar was divided among those who had been at [[al-Ḥudaybiyah]], whether or not they were present at Khaybar; the only absentee was [[Jābir b. ʿAbdillāh]] ﵁.[^s5.142] Al-Shiqq and al-Naṭāh went into the shares of the Muslims, while al-Katībah made up the fifth and the share of the Prophet ﷺ, with the shares of his kin, the orphans and the poor, and the provision of his wives.[^s5.141] [^s5.142] Another report has it that he divided Khaybar into two halves, one for the calls upon him and his own needs, and one among the Muslims.[^s5.142] [[Zayd b. Thābit]] ﵁ counted the people for the division.[^s5.143]
+No gold or silver was taken at Khaybar; the spoil was cattle, camels, goods and orchards.[^bukh4234] Khaybar was divided among those who had been at [[al-Ḥudaybiyah]], whether or not they were present at Khaybar; the only absentee was [[Jābir b. ʿAbdillāh]] ﵁.[^s5.142] Abū Mūsā ﵁ related that the people of his ship, with Jaʿfar and his companions, were also given shares, although they had been absent from the conquest.[^s5.135] Al-Shiqq and al-Naṭāh went into the shares of the Muslims, while al-Katībah made up the fifth and the share of the Prophet ﷺ, with the shares of his kin, the orphans and the poor, and the provision of his wives.[^s5.141] [^s5.142] Another report has it that he divided Khaybar into two halves, one for the calls upon him and his own needs, and one among the Muslims.[^s5.142] [[Zayd b. Thābit]] ﵁ counted the people for the division.[^s5.143]
 
 The Jews asked to be left on the land to work it. The Prophet ﷺ and his Companions had neither servants nor leisure to tend it, and he agreed, on condition that they have half of every crop and of the palms, and said: "We leave you in place as long as Allāh leaves you."[^s5.132] [^s5.133] [^bukh2730] [[ʿAbdullāh b. Rawāḥah]] ﵁ came each year to estimate the crop and hold them to the half. When they tried to bribe him, he refused, and said that his dislike of them would not make him unjust to them.[^s5.133] The Prophet ﷺ also appointed a man of Banū ʿAdī of the [[al-Anṣār|Anṣār]] over Khaybar.[^bukh7350] After the return to Madīnah, the [[al-Muhājirūn|Muhājirūn]] gave back to the Anṣār the gifts of produce they had received from them.[^musl1771]
 

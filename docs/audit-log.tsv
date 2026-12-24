@@ -509,3 +509,4 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 07:43	Bayt al-Maqdis	1	112	0	0	-	-	-	clean
 2026-12-24 07:50	Sūrat al-Isrāʾ	1	75	0	1	1	0	0	fixed
 2026-12-24 08:02	Khaybar	1	105	2	2	4	0	0	fixed, re-audit
+2026-12-24 08:04	Khaybar	2	82	0	2	2	0	0	passed, fixed
