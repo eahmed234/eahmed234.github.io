@@ -2770,3 +2770,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿUtbah b. Rabīʿah
 - 2026-12-24 · ledger · S4.31.52 — «فقال: هو عتبة»: the print does not name who answered the Prophet ﷺ; reading taken: "The answer was", no speaker named
 - 2026-12-24 · ledger · S4.68.51 — «ورهط أبي الوليد» in al-Aswad b. al-Muṭṭalib's verse: the page does not say who Abū al-Walīd is; reading taken: the kunyah as printed, no identification
+- 2026-12-24 · ledger · K3967.01, K1371.01, K4026.01 — none of these reports names ʿUtbah; reading taken: each says only what it says, with a note that it names no one
