@@ -2935,3 +2935,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Tamīm
 - 2026-12-24 · verify · I 1:252 — al-Aqraʿ's nisbah is printed «الدرامي»; reading taken: the note gives Mujāshiʿ only
 - 2026-12-24 · verify · S6.212.13 — the chapter heading does not say who «كانوا» are; reading taken: those ʿUyaynah went against were between al-Suqyā and the land of Banū Tamīm
+
+## al-Ṭāʾif
+- 2026-12-24 · verify · S5.388.05 — which of the three counts Ibn Ḥazm's «وهو الصحيح بلا شك» judges; reading taken: the last, ten-odd nights, as the ledger has it
