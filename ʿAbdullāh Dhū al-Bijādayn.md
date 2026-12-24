@@ -38,7 +38,7 @@ He was ʿAbdullāh b. ʿAbd Nuhm b. ʿAfīf b. Suḥaym b. ʿAdī b. Thaʿlabah 
 
 ## Acceptance of Islam
 
-His father died while he was small and left him no inheritance.[^s5.459] He grew up an orphan in the care of his paternal uncle, who was good to him.[^i4.139] The uncle was wealthy and supported him until he was well off, with camels, sheep and slaves of his own. After the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]], ʿAbdullāh longed to accept Islam but could not because of his uncle, and so the years and all the battles went by. When the Prophet ﷺ was returning to Madīnah from the [[Fatḥ Makkah|conquest of Makkah]], ʿAbdullāh told his uncle that he had waited for him to become a Muslim, saw that he did not want Muḥammad, and now asked leave to accept Islam himself. His uncle swore that if he followed Muḥammad he would take back everything he had given him, down to his two garments. ʿAbdullāh answered that he was following Muḥammad and leaving the worship of stone and idol, and told him to take what he held. The uncle took it all, even stripping him of his waist-wrapper.[^s5.459]
+His father died while he was small and left him no inheritance.[^s5.459] He grew up an orphan in the care of his paternal uncle, who was good to him.[^i4.139] The uncle was wealthy and supported him until he was well off, with camels, sheep and slaves of his own. After the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]], ʿAbdullāh longed to accept Islam but could not because of his uncle, and so the years and all the battles went by. When the Prophet ﷺ was returning to Madīnah from the [[Fatḥ Makkah|conquest of Makkah]], ʿAbdullāh told his uncle that he had waited for him to become a Muslim, saw that he did not want Muḥammad, and now asked leave to accept Islam himself. His uncle swore that if he followed Muḥammad he would take back everything he had given him, down to his two garments. ʿAbdullāh answered that he was following Muḥammad, becoming a Muslim and leaving the worship of stone and idol, and told him to take what he held. The uncle took it all, even stripping him of his waist-wrapper.[^s5.459]
 
 He went to his mother, who cut a *bijād* of hers in two; he wrapped one half round his waist and put the other over his upper body. He then came to Madīnah, lay down in the mosque and prayed the dawn prayer with the Prophet ﷺ. The Prophet ﷺ used to look over the people when he finished that prayer. Not recognising him, he asked who he was, and when ʿAbdullāh gave his lineage he said, "You are ʿAbdullāh Dhū al-Bijādayn," and told him to stay near him.[^s5.459] In another wording he told him to keep to his door, and ʿAbdullāh did so.[^i4.139]
 
@@ -58,13 +58,15 @@ It is reported that the Prophet ﷺ went down into the graves of only five peopl
 
 ## Differing accounts
 
-A report of ʿAbd al-ʿAzīz b. ʿImrān places ʿAbdullāh's break with his family at the [[al-Hijrah ilā al-Madīnah|hijrah]], and makes it his father, not his uncle, who stripped him.[^i4.139][^i4.140] When the Prophet ﷺ was emigrating and the road became rough for him, Dhū al-Bijādayn saw him and asked his father to let him guide him. His father refused, took his clothes and left him naked. He covered himself with a *bijād* of hair, caught up with the Prophet ﷺ, took the rein of his she-camel and recited verses in the *rajaz* metre:[^i4.140]
+In another report, it was when word reached his uncle that he had accepted Islam that the uncle took back everything he had given him.[^i4.139]
+
+A report of ʿAbd al-ʿAzīz b. ʿImrān places ʿAbdullāh's break with his family at the [[al-Hijrah ilā al-Madīnah|hijrah]], and makes it his father, not his uncle, who stripped him.[^i4.139][^i4.140] When the Prophet ﷺ was emigrating and the road became rough for him, Dhū al-Bijādayn saw him and asked his father to let him guide him. His father refused, took his clothes and left him naked. He covered himself with a *bijād* of hair, caught up with them, took the rein of his she-camel and recited verses in the *rajaz* metre:[^i4.140]
 
 > This is Abū al-Qāsim, so go straight;
 > wind along the mountain tracks and press on,
 > as *al-Jawzāʾ* winds among the stars.[^i4.140]
 
-[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged the narrators of the full account of the orphaned ʿAbdullāh and his uncle, as al-Baghawī transmits it from [[Ibn Isḥāq]]'s route, to be trustworthy, but noted a break in its chain.[^i4.139]
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged the narrators of [[Ibn Isḥāq]]'s report, which runs from ʿAbdullāh's orphanhood to his burial and which al-Baghawī transmits in full, to be trustworthy, but noted a break in its chain.[^i4.139]
 
 ## References
 
