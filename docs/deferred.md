@@ -2323,3 +2323,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I3.284.07 — the print has «في رجال أهل المريسيع», apparently for «رحال» (compare S4.346.11); reading taken: what was found in their camp
 - 2026-12-24 · ledger · I3.284.08 — it is unmarked whether «وكان فيمن حضر غسل رسول الله … ودفنه» is still Ibn Saʿd's report; reading taken: stated plainly, attributed to no one
 - 2026-12-24 · ledger · I3.284.13 — «ورواه ابن السكن» follows the qaṭīfah report but quotes who went down into the grave; reading taken: Ibn al-Sakan's chain is cited only for what he quotes
+
+## Umm Maʿbad
+- 2026-12-24 · ledger · I8.475.03, I8.476.01 — her brother is printed «خنيس بن خالد», against «حبيش بن خالد» at I 2:24; reading taken: the entries keep «Khunays» as printed, and the note should name the brother as at I 2:24
+- 2026-12-24 · ledger · I8.476.02 — «عامر بن عامر بن فهيرة»; reading taken: ʿĀmir b. Fuhayrah
+- 2026-12-24 · ledger · I8.476.03 — she gave food and drink «بفناء الكعبة», in an account of a tent on the road from Makkah; reading taken: entry says the Kaʿbah as printed, the note should not use the place
+- 2026-12-24 · ledger · I8.477.08 — «أنها أتت أم معبد بنت الأشعر … مع سراقة بن جعشم»: who came and whose episode is unclear; reading taken: not to be used for any event of her life
+- 2026-12-24 · rewrite · S3.245.16 — «مفند» is unvowelled and not glossed (found fault with, or finding fault); reading taken: "neither frowning nor finding fault"
+- 2026-12-24 · rewrite · S3.245.14 — «في أسفاره وطف», apparently for «أشفاره» (glossed 3:261); reading taken: "his lashes long"
+- 2026-12-24 · rewrite · S3.246.13 — «بسند حسنه والحافظ ابن كثير» does not clearly say who graded the chain; reading taken: "graded as having a good chain", no one named
+- 2026-12-24 · verify · S3.244.12 — «وإذا القوم مرملون مسنتون» can mean her people or the travellers (I8.476.04 «وكان القوم مرملين»); reading taken: "the people were out of provisions and stricken by drought", not identified
