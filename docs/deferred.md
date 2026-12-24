@@ -2241,3 +2241,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.102.02 — the print has «حليف القوافل»; reading taken: "al-Qawāfil", as printed
 - 2026-12-24 · ledger · I4.102.06 — «روى عن ابنه: يوسف، ومحمد» reads as "he narrated from his son" but is followed by two names and a list of narrators; reading taken: his sons Yūsuf and Muḥammad narrated from him
 - 2026-12-24 · ledger · I4.104.01 — «فإن تركته لا نراه أبدا»; reading taken: "we will never see it", as printed
+- 2026-12-24 · ledger · S3.379.11–12 — the line with the aunt's words on hearing the takbīr is printed twice, the first time before «كبرت»; reading taken: both entered as printed, a note tells it once
+- 2026-12-24 · ledger · S3.379.13 — «أي عمة وهو، الله أخو موسى» as printed; reading taken: an oath, "he is, by Allāh, the brother of Mūsā"
