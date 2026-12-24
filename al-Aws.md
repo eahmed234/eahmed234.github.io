@@ -24,7 +24,7 @@ primary_source: "*Subul al-Hudā*, 3:198–200, 3:283–285, 5:9–12"
 # al-Aws (الأوس)
 *One of the two tribes of the Anṣār*
 
-Al-Aws were, with [[al-Khazraj]], one of the two clans of the [[al-Anṣār|Anṣār]].[^s3.184] They were allies of [[Banū Qurayẓah]].[^s5.10][^s5.12] Their chief [[Saʿd b. Muʿādh]] ﵁ accepted Islam before the [[al-Hijrah ilā al-Madīnah|hijrah]] of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s3.198][^s3.199] and later gave the judgement on Qurayẓah.[^s5.11]
+Al-Aws were, with [[al-Khazraj]], one of the two clans of the [[al-Anṣār|Anṣār]].[^s3.184] They were allies of [[Banū Qurayẓah]].[^s5.10][^s5.12] Their chief [[Saʿd b. Muʿādh]] ﵁[^i3.70] accepted Islam before the [[al-Hijrah ilā al-Madīnah|hijrah]] of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s3.198][^s3.199] and later gave the judgement on Qurayẓah.[^s5.11]
 
 ## Lineage and settlement
 
@@ -60,7 +60,7 @@ Before the march to Uḥud, Saʿd b. Muʿādh and Usayd told the people that the
 
 During the siege of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] the besieged asked for [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ to advise them. He indicated by a gesture to his throat that surrender meant slaughter, saw that he had betrayed Allāh and His Messenger, and tied himself in the mosque until his repentance was accepted.[^s5.8][^s5.9]
 
-When Qurayẓah surrendered, al-Aws pressed the Prophet ﷺ to grant them their allies, as he had granted [[Banū Qaynuqāʿ]] to [[ʿAbdullāh b. Ubayy b. Salūl|Ibn Ubayy]]. He asked whether they would be content for a man of their own to judge, and gave the judgement to Saʿd b. Muʿādh; in another account he told them to choose whom they wished of his Companions, and they chose Saʿd.[^s5.10] Saʿd judged that the fighting men be killed, the women and children taken captive and their property divided,[^bukh4122] and the Prophet ﷺ said that he had judged by the judgement of Allāh, or, it may be, "of the King".[^bukh4121] [[Saʿd b. ʿUbādah]] and [[al-Ḥubāb b. al-Mundhir]] ﵄ told the Prophet ﷺ that al-Aws disliked the killing because of the alliance. Saʿd b. Muʿādh answered that no one of al-Aws in whom there was good disliked it. Usayd asked that the prisoners be distributed among all the quarters of al-Aws, and they were put to death there.[^s5.12]
+When Qurayẓah surrendered, al-Aws pressed the Prophet ﷺ to grant them their allies, as he had granted [[Banū Qaynuqāʿ]] to [[ʿAbdullāh b. Ubayy b. Salūl|Ibn Ubayy]]. He asked whether they would be content for a man of their own to judge, and gave the judgement to Saʿd b. Muʿādh; in another account he told them to choose whom they wished of his Companions, and they chose Saʿd.[^s5.10] Saʿd judged that the fighting men be killed, the women and children taken captive and their property divided,[^bukh4122] and the Prophet ﷺ said that he had judged by the judgement of Allāh, or, it may be, "of the King".[^bukh4121] Men of Qurayẓah were brought out in groups and beheaded at trenches dug in the market.[^s5.12] [[Saʿd b. ʿUbādah]] and [[al-Ḥubāb b. al-Mundhir]] ﵄ told the Prophet ﷺ that al-Aws disliked the killing because of the alliance. Saʿd b. Muʿādh answered that no one of al-Aws in whom there was good disliked it. Usayd asked that the prisoners be distributed among all the quarters of al-Aws, and they were put to death there.[^s5.12]
 
 Saʿd had been wounded at the Trench, and after the judgement his wound burst open and he died.[^bukh4122] The Prophet ﷺ said that the Throne of the Most Merciful shook at his death.[^bukh3803]
 
@@ -95,9 +95,9 @@ Others of the tribe who have notes here include [[Khubayb b. ʿAdī]], [[Sahl b.
 [^s3.200]: *Subul al-Hudā*, 3:200.
 [^s3.204]: *Subul al-Hudā*, 3:204.
 [^s3.218]: *Subul al-Hudā*, 3:218.
-[^s3.283]: *Subul al-Hudā*, 3:283, from al-Zubayr b. Bakkār.
-[^s3.284]: *Subul al-Hudā*, 3:284, from al-Zubayr b. Bakkār.
-[^s3.285]: *Subul al-Hudā*, 3:285, from al-Zubayr b. Bakkār.
+[^s3.283]: *Subul al-Hudā*, 3:283.
+[^s3.284]: *Subul al-Hudā*, 3:284.
+[^s3.285]: *Subul al-Hudā*, 3:285.
 [^s3.382]: *Subul al-Hudā*, 3:382, editors' note (taḥqīq).
 [^s3.383]: *Subul al-Hudā*, 3:383, editors' note (taḥqīq).
 [^s3.398]: *Subul al-Hudā*, 3:398, from Ibn Isḥāq and others.
@@ -121,6 +121,7 @@ Others of the tribe who have notes here include [[Khubayb b. ʿAdī]], [[Sahl b.
 [^i1.411]: *al-Iṣābah*, 1:411.
 [^i2.225]: *al-Iṣābah*, 2:225.
 [^i2.291]: *al-Iṣābah*, 2:291.
+[^i3.70]: *al-Iṣābah*, 3:70.
 [^i3.165]: *al-Iṣābah*, 3:165.
 [^i5.317]: *al-Iṣābah*, 5:317.
 [^i6.28]: *al-Iṣābah*, 6:28.
