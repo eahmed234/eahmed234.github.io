@@ -2714,3 +2714,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.277.20 — Kilāb's mother is Hind (or Nuʿm) bint Surayr at 1:277, but Daʿd bint Shurayd, or Daʿd as Hind's mother, at 6:403; reading taken: both reported
 ## Muʿādh b. ʿAmr b. al-Jamūḥ
 - 2026-12-24 · fix · S 4:86–87 — the possibility that another mother was also called ʿAfrāʾ reads «أم معوذ» on 4:86 and «أم معاذ» on 4:87; reading taken: that possibility left out, only the one about a brother of Muʿawwidh called Muʿādh added
+## Zunnīrah al-Rūmiyyah
+- 2026-12-24 · ledger · I8.151.02 — al-Wāqidī's version of Ḥassān's report prints «عمرو» for the man tormenting the slave-girl and Zunnīrah, where Subul 2:361 has «عمر» for the slave-girl; reading taken: "ʿAmr" as printed, with the other transmission beside it
+- 2026-12-24 · ledger · I8.151.01 — the cross-reference prints «أم عيسى», apparently Umm ʿUbays (8:434); reading taken: the cross-reference not used
