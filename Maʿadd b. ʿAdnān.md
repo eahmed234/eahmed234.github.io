@@ -45,9 +45,9 @@ In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, Allāh sent two a
 
 ## Sons and descendants
 
-The sons of Maʿadd are a matter of disagreement. ʿAbd al-Malik b. Ḥabīb counted seventeen, of whom nine died without offspring. The eight who left offspring were Quḍāʿah, the firstborn, whose name was ʿAmr and who was called Quḍāʿah when he drew far away from his people; Nizār; Iyād the elder; Ḥaydān; ʿUbayd, known as al-Rammāḥ; Jutayd; [[Banū Sulaym|Sulaym]]; and Qanaṣ. All of them moved to al-Yaman except Nizār, though other numbers of sons are also given.[^s1.294]
+The sons of Maʿadd are a matter of disagreement. ʿAbd al-Malik b. Ḥabīb counted seventeen, of whom nine died without offspring. The eight who left offspring were Quḍāʿah, the firstborn, whose name was ʿAmr and who was called Quḍāʿah when he drew far away from his people; Nizār; Iyād the elder; Ḥaydān; ʿUbayd, known as al-Rammāḥ; Jutayd; Sulaym; and Qanaṣ. All of them moved to al-Yaman except Nizār. Other numbers of sons are also given.[^s1.294]
 
-Nizār's mother was Muʿānah (or Maʿānah) bint Jawsham. It is also said that she was ʿAnnah bint Jawshan, and other names are given, but it is agreed that she was of Jurhum.[^s1.292]
+Nizār's mother was Muʿānah bint Jawsham. It is also said that she was ʿAnnah bint Jawshan, and other names are given, but it is agreed that she was of Jurhum.[^s1.292]
 
 The mother of [[Ilyās b. Muḍar]] is said by some to have been a descendant of Maʿadd, either al-Rabāb bint Ḥaydah b. Maʿadd or al-Ḥanfāʾ bint Iyād b. Maʿadd; it is also said that she was of Jurhum.[^s1.289] In the address attributed to [[Abū Ṭālib]] at the Prophet's ﷺ marriage to [[Khadījah bint Khuwaylid|Khadījah]] ﵂, he praised Allāh for making his family of the stock of Maʿadd and Muḍar.[^s2.165]
 
@@ -57,25 +57,21 @@ Abū Umāmah al-Bāhilī ﵁ is reported to have heard the Prophet ﷺ say that 
 
 Makḥūl gave a related account in which al-Ḍaḥḥāk b. Maʿadd raided the Children of Israel with forty men of the Banū Maʿadd, who wore woollen tunics and bridled their horses with ropes of palm fibre. They killed, took captives and were victorious. The Children of Israel asked Mūsā to pray against them, and Allāh forbade him, saying that they were His servants and that among them was a prophet whom He loved, whose nation He also loved. Allāh would forgive that nation when they sought His forgiveness and answer them when they called upon Him. Mūsā asked to be made one of them, and was told that he had come earlier and they would come later.[^s1.294][^s1.295]
 
-## Disputes
+Al-Ḥasan b. Farqad, a narrator of Abū Umāmah's report, was graded weak by al-Haythamī.[^s1.294t]
 
-### The Prophet's ﷺ lineage
+## Maʿadd in the Prophet's ﷺ lineage
 
-According to a report of [[Ibn Saʿd]], when the Prophet ﷺ gave his lineage he did not go beyond Maʿadd b. ʿAdnān b. Udad, and then said, "The genealogists have lied."[^s1.295] It was answered that its narrators Hishām and his father are abandoned (*matrūk*), and al-Suhaylī held it soundest that these are the words of [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]].[^s1.296]
+The number of forefathers between ʿAdnān and Ismāʿīl is disputed, and some held that it is not known. Among their evidence is a report that when the Prophet ﷺ gave his lineage he did not go beyond Maʿadd b. ʿAdnān b. Udad; he would then stop and say, "The genealogists have lied."[^s1.295] It was answered that its narrators Hishām and his father are abandoned (*matrūk*), and al-Suhaylī held it soundest that these are the words of [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]].[^s1.296]
 
-In another report, [[Umm Salamah]] ﵂ heard the Prophet ﷺ say: "Maʿadd b. ʿAdnān b. Udad b. Zand b. al-Yarā b. Aʿrāq al-Tharā". She explained that Aʿrāq al-Tharā is Ismāʿīl, Zand is Hamaysaʿ and Yarā is Nabt. Al-Ḥākim graded it sound and [[al-Dhahabī]] agreed. Al-Haythamī noted that its chain in al-Ṭabarānī includes ʿAbd al-ʿAzīz b. ʿImrān, whom [[al-Bukhārī]] and others graded weak, though Ibn Ḥibbān counted him trustworthy.[^s1.296]
+In another report, [[Umm Salamah]] ﵂ heard the Prophet ﷺ say: "Maʿadd b. ʿAdnān b. Udad b. Zand b. al-Yarā b. Aʿrāq al-Tharā". She explained that Aʿrāq al-Tharā is Ismāʿīl, Zand is Hamaysaʿ and Yarā is Nabt. Al-Ḥākim graded it sound and [[al-Dhahabī]] agreed. Al-Haythamī noted that its chain in al-Ṭabarānī includes ʿAbd al-ʿAzīz b. ʿImrān, whom [[al-Bukhārī]] and others graded weak, though Ibn Ḥibbān counted him trustworthy.[^s1.296] Al-Suhaylī held Umm Salamah's report to be the soundest thing narrated on this subject.[^s1.297]
 
-### His era
+## His era
 
 Al-Ḥāfiẓ preferred the view that Maʿadd lived in the time of Mūsā ﵊ and not in that of ʿĪsā ﵊, because there are about twenty forefathers between the Prophet ﷺ and ʿAdnān while some six hundred years separate the Prophet ﷺ from ʿĪsā, so that, given the long lives of those men, it is very unlikely that Maʿadd was of ʿĪsā's time. He added that if Maʿadd did live in the time of ʿĪsā, there must have been many generations between him and Ismāʿīl, and if in the time of Mūsā, few.[^s1.297]
 
-### His religion
+## His religion
 
 In a report from Ibn ʿAbbās ﵄ with a good chain, Maʿadd, like ʿAdnān, died upon Islam, on the religion of Ibrāhīm.[^s1.291]
-
-### The report of the raid
-
-Al-Haythamī graded al-Ḥasan b. Farqad, a narrator in the chain of Abū Umāmah's report, as weak.[^s1.294t]
 
 ## References
 
