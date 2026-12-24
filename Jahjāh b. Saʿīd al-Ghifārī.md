@@ -13,45 +13,54 @@ aliases:
   - Jahjāh b. Saʿīd
   - Jahjah ibn Said
   - Jahjah al-Ghifari
-tribe: Banū Ghifār
+tribe: "[[Banū Ghifār]]"
 battles:
   - "[[Ghazwat Banī al-Muṣṭaliq]]"
   - "[[Ṣulḥ al-Ḥudaybiyah]]"
-primary_source: "*al-Iṣābah*, 1:621–622 (no. 1248); *Subul al-Hudā*, 4:348–349"
+death: "Less than a year after [[ʿUthmān b. ʿAffān|ʿUthmān]]"
+primary_source: "*al-Iṣābah*, no. 1248 (1:621–622); *Subul al-Hudā*, 4:348"
 ---
 
 # Jahjāh b. Saʿīd al-Ghifārī (جهجاه بن سعيد الغفاري)
-*Veteran of the Tree — The Muhājir at the Well of al-Muraysīʿ*
+*The Muhājir in the quarrel at al-Muraysīʿ*
 
-## 1. Lineage & Identity
-His name is **Jahjāh b. Saʿīd al-Ghifārī**, though some early authorities record his patronymic as **Ibn Qays** or **Ibn Masʿūd** (*al-Iṣābah*, 1:621). He belonged to the northern desert tribe of **[[Banū Ghifār]]**, the clan of [[Abū Dharr al-Ghifārī]] ﵁ (*al-Iṣābah*, 1:621).
+Jahjāh b. Saʿīd al-Ghifārī ﵁, of [[Banū Ghifār]], was a Companion known for a quarrel with a man of the [[al-Anṣār|Anṣār]] during the [[Ghazwat Banī al-Muṣṭaliq|campaign against Banū al-Muṣṭaliq]], after which [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] spoke against the [[al-Muhājirūn|Muhājirūn]].[^i1.621b][^bukh4905][^s4.348] His father's name is also given as Qays or Masʿūd.[^i1.621] He was present at the [[Bayʿat al-Riḍwān|pledge of al-Riḍwān]] at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^i1.621]
 
-He embraced Islam in Madīnah and attained the exalted rank of witnessing **[[Bayʿat al-Riḍwān]]** beneath the tree at al-Ḥudaybiyah in 6 AH (*al-Iṣābah*, 1:621).
+## Acceptance of Islam
 
-## 2. Key Sīrah Milestones
+Jahjāh came with a group of his people who wished to embrace Islam. They attended the sunset prayer with the Messenger of Allāh ﷺ, who on finishing it told each man present to take the hand of the one sitting beside him. Before becoming Muslim, it is reported, Jahjāh drank the milk of seven ewes, and after becoming Muslim he could not finish the milk of one. The ḥadīth is *gharīb*, narrated by Mūsā b. ʿUbaydah alone from ʿUbayd al-Agharr,[^i1.622] and Mūsā is graded weak.[^i1.622t]
 
-### The Incident at the Well of al-Muraysīʿ (5/6 AH)
-During **[[Ghazwat Banī al-Muṣṭaliq]]** at the watering hole of al-Muraysīʿ, Jahjāh was serving as an employee and retainer (*ajīr*) to **[[ʿUmar b. al-Khaṭṭāb]]** ﵁, entrusted with leading and tending ʿUmar's warhorse (*al-Iṣābah*, 1:622; *Subul al-Hudā*, 4:348).
+## The quarrel at al-Muraysīʿ
 
-When the animals were crowded at the edge of the well to drink, Jahjāh's mount collided with the mount of **Sinān b. Wabar al-Juhanī**, a confederate ally of the Anṣārī clan of Banū Sālim b. ʿAwf (*al-Khazraj*) (*Subul al-Hudā*, 4:348). A scuffle broke out between the two men, and Jahjāh struck Sinān (*kasaʿahu*) (*al-Iṣābah*, 1:621; *Subul al-Hudā*, 4:348).
+Jahjāh took part in the campaign of al-Muraysīʿ as a hired man of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i1.622] When the fighting was over, the Muslims were at the water there, which was so scant that a bucket came up only half full. Jahjāh and Sinān b. Wabar al-Juhanī let down their buckets, which became entangled. The two quarrelled, and Jahjāh struck Sinān so that blood flowed. Sinān called out "O Anṣār!" and Jahjāh "O Muhājirūn!" (in one wording, "O [[Quraysh]]!"). Men of both sides came with drawn weapons, and a great strife almost broke out.[^s4.348]
 
-Sinān shouted the ancient pre-Islamic tribal battle cry:
-> «يَا لَلْأَنْصَارِ!»
-> *"O company of the Anṣār!"* (*Subul al-Hudā*, 4:348).
+The Messenger of Allāh ﷺ heard this and said: "What is this call of the Jāhiliyyah?" On being told that a man of the Muhājirūn had struck a man of the Anṣār, he said: «دعوها فإنها منتنة» ("Leave it, for it is foul").[^bukh4905] One report of Jābir describes the Muhājir as a playful man,[^bukh3518] and another calls the two who fought youths. In it the Prophet ﷺ, on learning that it was only that two youths had fought and one had struck the other on the rear, said that there was then no harm, and that a man should help his brother whether he did wrong or was wronged: by stopping him if he did wrong, and by helping him if he was wronged.[^musl2584] Some of the Muhājirūn then spoke to [[ʿUbādah b. al-Ṣāmit]] and some of the Anṣār to Sinān, and Sinān gave up his claim.[^s4.348]
 
-Jahjāh countered by shouting:
-> «يَا لَلْمُهَاجِرِينَ!»
-> *"O company of the Muhājirūn!"* (*Subul al-Hudā*, 4:348).
+When Ibn Ubayy heard of the affair he said: "By Allāh, if we return to [[al-Madīnah al-Munawwarah|Madīnah]], the mightier will surely drive out of it the weaker." ʿUmar asked leave to strike off his head, but the Prophet ﷺ refused, so that people would not say that Muḥammad killed his companions.[^bukh4905] [[Sūrat al-Munāfiqūn]] came down about Ibn Ubayy.[^s4.354]
 
-Weapons were drawn, and men from both sides rushed forward. When the commotion reached the Messenger of Allāh ﷺ, he hurried to the well and quelled the brewing sedition with divine indignation:
-> «أَبِدَعْوَى الْجَاهِلِيَّةِ وَأَنَا بَيْنَ أَظْهُرِكُمْ؟! دَعُوهَا فَإِنَّهَا مُنْتِنَةٌ!»
-> *"Is it with the battle-cries of the Jāhiliyyah while I am yet among you?! Cast it aside, for it is foul and putrid!"* (*Subul al-Hudā*, 4:348).
+## Later life and death
 
-The Muslims instantly laid down their arms, embraced, and reconciled on the spot (*Subul al-Hudā*, 4:348). However, the incident was seized upon by the chief of hypocrites, [[ʿAbdullāh b. Ubayy b. Salūl]], who uttered the treasonous remarks that directly provoked the revelation of **Sūrat al-Munāfiqūn** (*Subul al-Hudā*, 4:348).
+Jahjāh lived into the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁. He came up to ʿUthmān while the caliph was on the pulpit, took his staff and broke it over his knee, and the people shouted at him. A year had not passed before he died of an affliction which one report places in his hand, as a canker, and another in his knee.[^i1.622] His death came less than a year after that of ʿUthmān.[^i1.622b]
 
-### Witness to Bayʿat al-Riḍwān
-Jahjāh accompanied the Prophet ﷺ to **[[Ṣulḥ al-Ḥudaybiyah]]** in Dhū al-Qaʿdah 6 AH, swearing fealty beneath the tree to become one of the revered **Ahl al-Shajarah** upon whom Allāh bestowed His permanent pleasure (*al-Iṣābah*, 1:621).
+## Disputed points
 
-## 3. References
-1. Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 1, pp. 621–622 (biography no. 1248).
-2. al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vol. 4, pp. 348–349 (*Dhikr mā ẓahara min Ibn Ubayy fī Hādhihi al-Ghazwah*).
+The reports of Jābir name neither man. The Muhājir is identified as Jahjāh, and the man of the Anṣār as Sinān.[^i1.621b] In [[Mūsā b. ʿUqbah]]'s account of the campaign, however, the voices raised are those of Jahjāh and a man called Juʿāl, said to be of Banū Thaʿlabah.[^i1.588]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah*
+
+[^i1.588]: *al-Iṣābah*, 1:588 (in the entry of Juʿāl), from Mūsā b. ʿUqbah.
+[^i1.621]: *al-Iṣābah*, no. 1248 (1:621).
+[^i1.621b]: *al-Iṣābah*, no. 1248 (1:621), from Ibn ʿAbd al-Barr.
+[^i1.622]: *al-Iṣābah*, no. 1248 (1:622); the conversion from Ibn Abī Shaybah, the campaign from al-Wāqidī, the staff from al-Bāwardī and Ibn al-Sakan.
+[^i1.622t]: *al-Iṣābah*, 1:622, editors' note (taḥqīq), from al-Haythamī.
+[^i1.622b]: *al-Iṣābah*, no. 1248 (1:622), from Ibn al-Sakan.
+[^s4.348]: *Subul al-Hudā*, 4:348.
+[^s4.354]: *Subul al-Hudā*, 4:354, from al-Wāqidī.
+[^bukh4905]: *Ṣaḥīḥ al-Bukhārī*, no. 4905.
+[^bukh3518]: *Ṣaḥīḥ al-Bukhārī*, no. 3518.
+[^musl2584]: *Ṣaḥīḥ Muslim*, no. 2584.
