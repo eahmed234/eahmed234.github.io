@@ -129,7 +129,7 @@ The wives of the Prophet ﷺ were on ḥajj when [[ʿUthmān b. ʿAffān|ʿUthm�
 
 ## Death
 
-When she fell ill, Ibn ʿAbbās came to her and said that she was going to true predecessors, to the Messenger of Allāh ﷺ and to Abū Bakr.[^bukh3771] She told him that she wished she had been a thing forgotten.[^s11.170] She died on the night of Tuesday, 17 Ramaḍān, 58 AH.[^s11.182] Her age was sixty-seven.[^b11.343] Umm Salamah said that day, "Today has died the person most beloved to the Messenger of Allāh ﷺ."[^s11.170]
+When she fell ill, Ibn ʿAbbās came to her and said that she was going to true predecessors, to the Messenger of Allāh ﷺ and to Abū Bakr.[^bukh3771] She told him that she wished she had been a thing forgotten.[^s11.170] According to most, and it is the sound view, she died on the night of Tuesday, 17 Ramaḍān, 58 AH.[^s11.182] Her age was sixty-seven.[^b11.343] Umm Salamah said that day, "Today has died the person most beloved to the Messenger of Allāh ﷺ."[^s11.170]
 
 She had charged ʿAbdullāh b. al-Zubayr not to bury her with the Prophet ﷺ in the house but with her fellow wives, for she disliked being held up as pure.[^bukh7327][^bukh1391] She had directed that she be buried by night in [[Jannat al-Baqīʿ|al-Baqīʿ]], and [[Abū Hurayrah]] led the prayer over her after the *witr*.[^b11.343] He was then deputising in Madīnah for Marwān, who had gone on ḥajj.[^s11.182] Her nephews ʿAbdullāh and ʿUrwah b. al-Zubayr, al-Qāsim and ʿAbdullāh b. Muḥammad, and ʿAbdullāh b. ʿAbd al-Raḥmān went down into the grave.[^b11.343]
 
@@ -195,7 +195,7 @@ She had charged ʿAbdullāh b. al-Zubayr not to bury her with the Prophet ﷺ in
 [^s5.209]: *Subul al-Hudā*, 5:209, from Ibn ʿUqbah, Ibn Isḥāq and al-Wāqidī.
 [^s11.164]: *Subul al-Hudā*, 11:164, from Ibn al-Jawzī, Ibn Ḥibbān and Ibn Abī Khaythamah.
 [^s11.165]: *Subul al-Hudā*, 11:165, from al-Ṭabarānī (with a good chain for the journey), al-Tirmidhī and others.
-[^s11.166]: *Subul al-Hudā*, 11:166, from al-Ṭabarānī, Aḥmad and al-Bayhaqī, with a good chain.
+[^s11.166]: *Subul al-Hudā*, 11:166, from al-Ṭabarānī (with trustworthy narrators), and from Aḥmad and al-Bayhaqī (with a good chain, part of the report explicitly connected to ʿĀʾishah and most of it *mursal*).
 [^s11.167]: *Subul al-Hudā*, 11:167, from Aḥmad.
 [^s11.168]: *Subul al-Hudā*, 11:168, from Muslim, Ibn Ḥibbān and others.
 [^s11.169]: *Subul al-Hudā*, 11:169, from al-Tirmidhī, who graded ʿAmmār's words sound, and others.
