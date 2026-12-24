@@ -1,6 +1,6 @@
 # Quraysh — Ṣaḥīḥayn
 
-- pages read: al-Bukhārī nos. 1589, 2699, 3058, 3147, 4280, 4284; Muslim no. 1230. Each in full.
+- pages read: al-Bukhārī nos. 1589, 2699, 3058, 3147, 3495, 3500, 3501, 4280, 4284; Muslim nos. 1230, 1818, 1820. Each in full.
 - taḥqīq: none used.
 - feeds: Quraysh
 - skipped: isnāds; in no. 2699 the dispute over Ḥamzah's daughter; in no. 3147 the parts of the Prophet's ﷺ speech and the closing words that concern only the Anṣār; in no. 4280 Nāfiʿ b. Jubayr's question about the banner; in Muslim no. 1230 the rites of Ibn ʿUmar's own pilgrimage.
@@ -88,3 +88,23 @@ Some people of the Anṣār said: "May Allāh forgive the Messenger of Allāh �
 ### K3147.03 · matn · plain
 > إني أعطي رجالا حديث عهدهم بكفر
 The Prophet ﷺ said to the Anṣār: "I give to men who have only lately left unbelief."
+
+### K3495.01 · matn · plain
+> الناس تبع لقريش في هذا الشأن مسلمهم تبع لمسلمهم وكافرهم تبع لكافرهم
+Abū Hurayrah: the Prophet ﷺ said: "People follow Quraysh in this matter: their Muslims follow their Muslims, and their unbelievers follow their unbelievers."
+
+### K3500.01 · matn · plain
+> إن هذا الأمر في قريش لا يعاديهم أحد إلا كبه الله على وجهه ما أقاموا الدين
+Muʿāwiyah: he heard the Messenger of Allāh ﷺ say: "This matter is in Quraysh; no one opposes them but Allāh throws him down on his face, as long as they uphold the religion."
+
+### K3501.01 · matn · plain
+> لا يزال هذا الأمر في قريش ما بقي منهم اثنان
+Ibn ʿUmar: the Prophet ﷺ said: "This matter will remain in Quraysh as long as two of them remain."
+
+### M1818.01 · matn · plain
+> الناس تبع لقريش في هذا الشأن. مسلمهم تبع لمسلمهم. وكافرهم تبع لكافرهم
+Abū Hurayrah: the Messenger of Allāh ﷺ said: "People follow Quraysh in this matter: their Muslims follow their Muslims, and their unbelievers follow their unbelievers."
+
+### M1820.01 · matn · plain
+> لا يزال هذا الأمر في قريش، ما بقي من الناس اثنان
+ʿAbdullāh: the Messenger of Allāh ﷺ said: "This matter will remain in Quraysh as long as two of the people remain."
