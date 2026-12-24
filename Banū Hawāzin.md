@@ -56,9 +56,9 @@ Among Jusham was Durayd b. al-Ṣimmah, a blind old man valued for his knowledge
 
 ## The Battle of Ḥunayn
 
-The [[Ghazwat Ḥunayn|campaign of Ḥunayn]], also called the campaign of Hawāzin, took place in Shawwāl of year 8.[^s5.310][^s5.341] The Prophet ﷺ had ten thousand men and the *ṭulaqāʾ* (those freed at the conquest) with him.[^bukh4333] [[Ṣafwān b. Umayyah]], still a polytheist, said that day that he would rather have a man of Quraysh as his master than a man of Hawāzin.[^i3.350]
+The [[Ghazwat Ḥunayn|campaign of Ḥunayn]], also called the campaign of Hawāzin, took place in Shawwāl of year 8.[^s5.310][^s5.341] The Prophet ﷺ had ten thousand men and the *ṭulaqāʾ* (those freed at the conquest) with him.[^bukh4333] [[Ṣafwān b. Umayyah]], who had not yet accepted Islam, said that day that he would rather have a man of Quraysh as his master than a man of Hawāzin.[^i3.350]
 
-Hawāzin were archers. When the Muslims charged they gave way; the Muslims fell upon the spoils and were met with arrows.[^bukh4317] Many turned back, but the Prophet ﷺ did not flee. He rode his white mule, [[Abū Sufyān b. al-Ḥārith|Abū Sufyān]] ﵁ holding its rein, and said: "I am the Prophet, it is no lie."[^bukh4317] He had [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ call the [[al-Anṣār|Anṣār]] and the other Companions back, threw pebbles at the faces of the enemy, and they were routed; their wealth, women and children fell to the Muslims.[^s5.322][^s5.323]
+Hawāzin were archers. When the Muslims charged they gave way; the Muslims fell upon the spoils and were met with arrows.[^bukh4317] The Muslims turned back,[^bukh4333] but the Prophet ﷺ did not flee. He rode his white mule, [[Abū Sufyān b. al-Ḥārith|Abū Sufyān]] ﵁ holding its rein, and said: "I am the Prophet, it is no lie."[^bukh4317] He had [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ call the [[al-Anṣār|Anṣār]] and the other Companions back, threw pebbles at the faces of the enemy, and they were routed; their wealth, women and children fell to the Muslims.[^s5.322][^s5.323]
 
 ## Pursuit, Awṭās and al-Ṭāʾif
 
@@ -68,21 +68,23 @@ Among those captured was al-Shaymāʾ, who told the Prophet ﷺ that she was his
 
 ## The delegation and the return of the captives
 
-The captives, six thousand women and children, were held at al-Jiʿrānah with uncounted camels and sheep, and the Prophet ﷺ delayed over them in the hope that a delegation would come.[^s5.390] He waited some ten nights or more after returning from al-Ṭāʾif.[^bukh4318] Fourteen men of Hawāzin then came as Muslims, headed by Zuhayr b. Ṣurad. Zuhayr pleaded that among the captives in the enclosures were the Prophet's ﷺ paternal and maternal aunts through nursing and the women who had looked after him.[^s5.390]
+The captives, six thousand women and children, were held at al-Jiʿrānah with uncounted camels and sheep, and the Prophet ﷺ delayed over them in the hope that a delegation would come. By another count there were twenty-four thousand camels and four thousand *ūqiyyah* of silver, while the sheep were beyond counting, or more than forty thousand.[^s5.390] He waited some ten nights or more after returning from al-Ṭāʾif.[^bukh4318] Fourteen men of Hawāzin then came as Muslims, headed by Zuhayr b. Ṣurad. Zuhayr pleaded that among the captives in the enclosures were the Prophet's ﷺ paternal and maternal aunts and the women who had looked after him,[^s5.390] and told him that he was the best of those ever taken into care.[^s5.391]
 
-The Prophet ﷺ asked them to choose between their captives and their property, and they chose their captives.[^bukh4318] He gave up to them what belonged to him and to Banū ʿAbd al-Muṭṭalib.[^s5.393] He then told the Muslims that their brothers had come repentant, and that any who would not give up their share freely would be repaid from the first spoils Allāh granted. The people agreed, and confirmed it through their *ʿurafāʾ* (spokesmen).[^bukh4318] According to another account, al-Aqraʿ b. Ḥābis and ʿUyaynah b. Ḥiṣn at first refused for their tribes, as did al-ʿAbbās b. Mirdās, whose tribe, Sulaym, overruled him; the Prophet ﷺ promised six camels for each captive to whoever held to his right, and the women and children were returned.[^s5.393]
+The Prophet ﷺ asked them to choose between their captives and their property, and they chose their captives.[^bukh4318] He gave up to them what belonged to him and to Banū ʿAbd al-Muṭṭalib.[^s5.393] He then told the Muslims that their brothers had come repentant, and that any who would not give up their share freely would be repaid from the first spoils Allāh granted. The people agreed, and confirmed it through their *ʿurafāʾ* (spokesmen).[^bukh4318] According to another account, the [[al-Muhājirūn|Muhājirūn]] and the Anṣār gave up their share, but al-Aqraʿ b. Ḥābis and ʿUyaynah b. Ḥiṣn refused for themselves and their tribes, as did al-ʿAbbās b. Mirdās, whose tribe, Sulaym, overruled him. The Prophet ﷺ promised six camels for each captive to whoever held to his right, and the Muslims returned the women and children, all but ʿUyaynah, who had taken an old woman and refused to give her back.[^s5.393]
 
 From the property of Hawāzin he gave men of Quraysh a hundred camels each.[^bukh3147] When some of the Anṣār objected, he told them that he gave to men only lately out of unbelief, to win their hearts, and asked whether they were not content that others went home with wealth while they went home with the Messenger of Allāh ﷺ.[^bukh3147][^bukh4331]
 
 ## Mālik b. ʿAwf and afterwards
 
-The Prophet ﷺ told the delegation that if Mālik came to him as a Muslim he would return his family and property and give him a hundred camels.[^s5.405] Mālik slipped out of al-Ṭāʾif by night and reached him at al-Jiʿrānah, or at Makkah, and became a good Muslim.[^s5.405] The Prophet ﷺ put him over those of his people who had accepted Islam, and with them he raided Thaqīf.[^s5.406] In the year of his death the Prophet ﷺ appointed [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] ﵁ over the *ṣadaqah* (alms) of Hawāzin.[^i4.443]
+The Prophet ﷺ told the delegation that if Mālik came to him as a Muslim he would return his family and property and give him a hundred camels.[^s5.405] Mālik slipped out of al-Ṭāʾif by night and reached him at al-Jiʿrānah, or at Makkah. The Prophet ﷺ gave him back his family and property with the hundred camels, and he became a good Muslim.[^s5.405] The Prophet ﷺ put him over those of his people who had accepted Islam, and with them he raided Thaqīf.[^s5.406] The Prophet ﷺ, in the year of his death, appointed [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] ﵁ over the *ṣadaqah* (alms) of Hawāzin.[^i4.443]
 
 ## Disputed points
 
-The number of the polytheists at Ḥunayn is disputed. More than one authority put it at four thousand, while [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] and others held that they were double the Muslims or more, which would make twenty-four thousand.[^s5.341]
+The number of the polytheists at Ḥunayn, where the Muslims were twelve thousand, is disputed. More than one authority put it at four thousand, while [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] and others held that they were double the Muslims or more, which would make twenty-four thousand.[^s5.341]
 
 Some writers on the *maghāzī* took Awṭās to be the valley of Ḥunayn. Ibn Ḥajar held the stronger view to be that they are different valleys, since [[Ibn Isḥāq]] has a party of the defeated Hawāzin going from Ḥunayn to Awṭās.[^s6.207]
+
+Mālik is said to have taken refuge in al-Ṭāʾif after the defeat. By another account, [[al-Zubayr b. al-ʿAwwām]] ﵁ drove him down from a mountain pass and he fled to a stronghold at Bulayyah, though it is also said that he entered the fort of Thaqīf.[^s5.334]
 
 Durayd's age at Ḥunayn is given as a hundred and sixty, and it is also said a hundred and twenty.[^s5.310]
 
@@ -116,6 +118,7 @@ Durayd's age at Ḥunayn is given as a hundred and sixty, and it is also said a 
 [^s5.351]: *Subul al-Hudā*, 5:351.
 [^s5.375]: *Subul al-Hudā*, 5:375.
 [^s5.390]: *Subul al-Hudā*, 5:390.
+[^s5.391]: *Subul al-Hudā*, 5:391.
 [^s5.393]: *Subul al-Hudā*, 5:393.
 [^s5.405]: *Subul al-Hudā*, 5:405.
 [^s5.406]: *Subul al-Hudā*, 5:406.
