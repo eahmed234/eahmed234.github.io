@@ -3333,3 +3333,18 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · M2771.01 — *Muslim* 2771 names neither the *umm walad* nor the man; reading taken: told under the accusation section as a report that names neither, not merged with ʿAlī's report in *Subul* 11:219
 - 2026-12-24 · verify · S11.219.17 — «قال قتادة» stands inside ʿAlī's report and its end is not marked; reading taken: the footnote says the detail is in Qatādah's words
 - 2026-12-24 · fix · I 8:311 (I8.311.06), S 11:219 — *al-Iṣābah* prints «سرية أم إبراهيم», apparently a misprint for «مشربة» (*Subul*); reading taken: only Mashrabat Umm Ibrāhīm is given
+## Ibrāhīm b. Rasūlillāh
+- 2026-12-24 · ledger · I1.319.04 — al-Khaṭṭābī's «ولكن هي أولى» does not spell out what «هي» is; reading taken: "it is the more deserving", with the referent left to a note (the report that he prayed)
+- 2026-12-24 · ledger · I1.320.07 — the print has «ولكني لا نبيّ بعده», apparently for «ولكن»; reading taken: "but there is no prophet after him"
+- 2026-12-24 · ledger · S11.21.16 — al-Zubayr's «وسماه يومئذ هكذا قال الزبير: سماه يوم سابعه» is awkward (the tanbīh, S11.27.02, calls him «ابن الزبير»); reading taken: al-Zubayr said he named him on his seventh day
+- 2026-12-24 · ledger · S11.22.06 — a word seems to have dropped before «بالصبي» in the Abū Sayf report; reading taken: nothing supplied, only that the Prophet ﷺ drew the child to himself
+- 2026-12-24 · ledger · S11.22.11 — «سبعة عشر شهرا أو ثمانية أيام», perhaps for «وثمانية أيام»; reading taken: as printed
+- 2026-12-24 · ledger · S11.23.07 — the speaker of «رأيتك تبكي» is not named; reading taken: "he said"
+- 2026-12-24 · ledger · S11.24.04 — «ولما دفن قبل علي قبره وأعلى بصلاته» is garbled; reading taken: only that his was the first grave to be sprinkled
+- 2026-12-24 · ledger · S11.24.07 — the washer is «الفضيل بن عباس», and «الفضل» in the same report; reading taken: as printed in each place
+- 2026-12-24 · ledger · S11.24.09 — the date of death follows Sīrīn's report with no break; reading taken: a separate statement, attributed to no one
+- 2026-12-24 · ledger · S11.27.08 — the extent of al-Khaṭṭābī's words and the referent of «هي» are unclear; reading taken: as I1.319.04, no referent named
+- 2026-12-24 · ledger · S11.28.02 — the sentence of the «فرقة أخرى» breaks off; reading taken: no conflict in that he ordered the prayer, the rest left open
+- 2026-12-24 · ledger · S11.28.12 — the gloss prints «القين … هو الجراد», evidently a misprint; reading taken: gloss not to be used
+- 2026-12-24 · rewrite · S11.27.09 — Ibn ʿAbd al-Barr's consensus is on praying over children «إذا استشهدوا», an odd qualifier (perhaps «استهلوا»); reading taken: "agree on praying over children", neither qualifier stated
+- 2026-12-24 · verify · S11.28.03 — «والمثبت أولى» follows the broken sentence of the third party and may be its words or al-Ṣāliḥī's; reading taken: "it is also argued", no speaker named
