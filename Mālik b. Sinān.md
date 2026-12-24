@@ -10,38 +10,58 @@ tags:
   - sahabi
   - ansari
   - khazraj
+  - 3-ah
   - uhud
   - martyr
   - unverified
-burial: "Uḥud (Madīnah)"
-death_hijri: 3 AH
-clan: Banū Khudrah (al-Khazraj)
+nisbah: al-Anṣārī al-Khudrī
+tribe: al-Khazraj
+clan: Khudrah
 father: Sinān b. ʿUbayd
 children:
-  - Saʿd b. Mālik (Abū Saʿīd al-Khudrī)
-role: "Martyr of Uḥud who sucked the poisoned blood from the cheek of the Prophet ﷺ"
-primary_source: "*al-Iṣābah* (vol. 5, p. 538, entry 7651); [[Subul al-Hudā war-Rashād]] (vol. 4, pp. 186, 200)"
+  - "[[Abū Saʿīd al-Khudrī]] (Saʿd b. Mālik)"
+death_hijri: 3 AH
+death_place: "[[Ghazwat Uḥud|Uḥud]]"
+role: "Father of Abū Saʿīd al-Khudrī; drew the blood from the Prophet's ﷺ wounded face at Uḥud"
+battles:
+  - "[[Ghazwat Uḥud]]"
+primary_source: "*al-Iṣābah*, no. 7651 (5:538–539); *Subul al-Hudā*, 4:185–200"
 ---
 
-# Mālik b. Sinān (مالك بن سنان) ﵁
-*Father of Abū Saʿīd al-Khudrī — The Companion Who Drank the Blessed Blood of the Prophet ﷺ and Martyr of Uḥud*
+# Mālik b. Sinān (مالك بن سنان)
+*Father of Abū Saʿīd al-Khudrī and martyr of Uḥud*
 
-## 1. Lineage, Clan & Household
-- **Ancestry**: Mālik b. Sinān b. ʿUbayd b. Thaʿlabah b. al-Abjar (whose name was Khudrah) b. ʿAwf b. al-Ḥārith b. al-Khazraj al-Anṣārī al-Khazrajī al-Khudrī (*al-Iṣābah*, 5:538, no. 7651).
-- **Clan**: Banū Khudrah, a prominent clan of the Khazraj.
-- **Progeny**: Father of the illustrious junior Companion and prolific hadith narrator **Saʿd b. Mālik** (universally renowned by his kunyah, **[[Abū Saʿīd al-Khudrī]]** ﵁) (*al-Iṣābah*, 5:538).
+**Mālik b. Sinān** al-Anṣārī al-Khudrī ﵁ was a Companion of the Prophet ﷺ and the father of [[Abū Saʿīd al-Khudrī]] ﵁. At [[Ghazwat Uḥud|Uḥud]] he sucked the blood from the wounded face of the Prophet ﷺ, and he was martyred in that battle.[^i5.538]
 
-## 2. Ghazwat Uḥud & The Prophetic Wounding (3 AH)
-- Mālik b. Sinān marched with the Muslim army to **[[Ghazwat Uḥud]]** alongside his young son Saʿd (whom the Prophet ﷺ turned back due to his tender age of thirteen) (*Subul al-Hudā*, 4:186).
-- When the enemy assault pierced the defensive lines and Ibn Qamīʾah hurled a missile that broke the lower helmet ring of the Prophet ﷺ, driving two iron links into the Prophet's ﷺ cheek, blood flowed profusely over the Prophet's face and beard (*Subul al-Hudā*, 4:200).
-- Seeing the bleeding face of the Messenger of Allāh ﷺ, Mālik b. Sinān stepped forward, placed his lips directly over the wound on the cheek of the Prophet ﷺ, and sucked the blood until the wound cleared.
-- The Prophet ﷺ said to him: *«Spit it out!»* but Mālik replied: *«No, by Allāh, I shall never spit it out!»* and he swallowed it (*Subul al-Hudā*, 4:200; *al-Iṣābah*, 5:538).
-- The Messenger of Allāh ﷺ then said: *«Whoever wishes to look upon a man whose blood has mingled with my blood, let him look upon Mālik b. Sinān»* (and in another narration: *«Whoever touched my blood, the Fire shall not touch him»*) (*al-Iṣābah*, 5:538; *Subul al-Hudā*, 4:200).
+## Lineage and family
 
-## 3. Martyrdom at Uḥud
-- Returning immediately to the fray, Mālik fought fiercely in front of the Messenger of Allāh ﷺ against the polytheist onslaught until he was struck down and attained martyrdom on the slopes of Mount Uḥud (*al-Iṣābah*, 5:538).
-- He was interred among the seventy noble martyrs of Uḥud (*Subul al-Hudā*, 4:200).
+His lineage was Mālik b. Sinān b. ʿUbayd b. Thaʿlabah b. al-Abjar, who is Khudrah, b. ʿAwf b. al-Ḥārith b. al-Khazraj.[^i3.65] His son Saʿd b. Mālik is well known by the *kunyah* Abū Saʿīd.[^i3.65]
 
-## 4. References
-1. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 5, p. 538 (entry 7651).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 186, 200 (*Ghazwat Uḥud*).
+## Uḥud
+
+Before Uḥud, in the year 3,[^s4.182] the Prophet ﷺ put to his Companions the course of staying in [[al-Madīnah al-Munawwarah|Madīnah]] and placing the women and children in its strongholds.[^s4.185] Mālik was among those who urged going out to fight.[^s4.186]
+
+In the battle the face of the Prophet ﷺ was wounded. Mālik came to him, sucked the blood from his face and swallowed it, and the Prophet ﷺ said: "Whoever would look at one whose blood has mingled with my blood, let him look at Mālik b. Sinān."[^i5.538][^i5.539] In another report the blood flowed as from a water-skin when the two rings were pulled out of the Prophet's ﷺ face, and Mālik took it into his mouth, spitting out some and swallowing some. The Prophet ﷺ asked him, "Are you drinking the blood?" He answered, "Yes, Messenger of Allāh," and the Prophet ﷺ said: "Whoever's blood has touched my blood, the Fire will not reach him."[^s4.200]
+
+Mālik was killed as a martyr at Uḥud.[^i5.538]
+
+## After his death
+
+Abū Saʿīd, who had been judged too young at Uḥud,[^i3.65] related that his father's death left the family without property. He went to the Prophet ﷺ to ask for help, and on seeing him the Prophet ﷺ said: "Whoever seeks to do without, Allāh will enrich him; and whoever seeks to abstain, Allāh will make him abstinent." Abū Saʿīd then went back.[^i3.66]
+
+A shrine of Mālik in Madīnah, outside [[Jannat al-Baqīʿ|al-Baqīʿ]], is among the places named for visitors to the city.[^s12.401]
+
+## References
+
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *Subul al-Hudā war-Rashād*
+
+[^i3.65]: *al-Iṣābah*, no. 3204 (3:65).
+[^i3.66]: *al-Iṣābah*, no. 3204 (3:66), from Aḥmad and others.
+[^i5.538]: *al-Iṣābah*, no. 7651 (5:538), from Ibn Abī ʿĀṣim and al-Baghawī; Ibn al-Sakan has it by another route.
+[^i5.539]: *al-Iṣābah*, no. 7651 (5:539), from Saʿīd b. Manṣūr, to the same effect.
+[^s4.182]: *Subul al-Hudā*, 4:182.
+[^s4.185]: *Subul al-Hudā*, 4:185.
+[^s4.186]: *Subul al-Hudā*, 4:186.
+[^s4.200]: *Subul al-Hudā*, 4:200, from Muḥammad b. ʿUmar, from Abū Saʿīd.
+[^s12.401]: *Subul al-Hudā*, 12:401.
