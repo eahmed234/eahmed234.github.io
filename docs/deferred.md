@@ -3080,3 +3080,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.246.82 — unclear whether «والصواب أنها نزلت في شأن الذين دعا عليهم» is still al-Ḥāfiẓ's or the author's; reading taken: it is given as al-Ḥāfiẓ's (Ibn Ḥajar's) judgement
 - 2026-12-24 · verify · S 3:391 — «فيزعمون أن هذه الآيات نزلت فيهم» does not say who claims it; reading taken: "It is also claimed that this passage came down about" those Jews, no claimant named
 - 2026-12-24 · verify · S4.211.81 — the page does not say whether Ibn Jurayj's «وأنزل الله» (3:139) follows on the report before it (the Muslims' ascent of the mountain); reading taken: the saying alone, with no timing
+
+## Quraysh
+- 2026-12-24 · fix · S 5:242 — ledger has no entry for the answer of Quraysh at the door of the Kaʿbah («نبي كريم، وأخ كريم، وابن أخ كريم»); reading taken: the note gives "a noble Prophet, a noble brother and the son of a noble brother"

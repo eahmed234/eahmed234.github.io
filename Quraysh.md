@@ -33,6 +33,8 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 272–283; vol. 5, 
 
 **Quraysh** were the tribe of [[Makkah al-Mukarramah|Makkah]] to which the Prophet ﷺ belonged. He said that Allāh chose Kinānah from the children of Ismāʿīl, Quraysh from Kinānah, [[Banū Hāshim]] from Quraysh, and him from Banū Hāshim.[^musl2276] They were the leaders and guides of the people, and the people of the House and the sanctuary.[^s6.254] They led the opposition to the Prophet ﷺ and made war on him until the [[Fatḥ Makkah|Conquest of Makkah]], after which they submitted and accepted Islam.[^s6.254][^s5.242]
 
+The Prophet ﷺ said, "People follow Quraysh in this matter: their Muslims follow their Muslims, and their unbelievers follow their unbelievers."[^bukh3495][^musl1818] He also said, "This matter will remain in Quraysh as long as two of them remain"[^bukh3501] (in another report, "two of the people"),[^musl1820] and, "This matter is in Quraysh; no one opposes them but Allāh throws him down on his face, as long as they uphold the religion."[^bukh3500]
+
 ## Lineage
 
 Quraysh are traced to [[Fihr b. Mālik]] b. al-Naḍr or to [[al-Naḍr b. Kinānah]] himself (see [[#Disputes|Disputes]]).[^s1.280][^s1.281] The line runs from Fihr b. Mālik b. al-Naḍr b. [[Kinānah b. Khuzaymah|Kinānah]] b. Khuzaymah b. Mudrikah b. Ilyās b. Muḍar b. Nizār b. Maʿadd b. ʿAdnān.[^bukh3850] The Prophet ﷺ said, "We are the sons of al-Naḍr b. Kinānah."[^s1.281]
@@ -75,7 +77,7 @@ In year 6[^s5.70] the Prophet ﷺ set out for *ʿumrah*, and Quraysh refused to 
 
 ## The Conquest and Islam
 
-The Prophet ﷺ marched on Makkah in Ramaḍān of year 8 with ten thousand men; the number is also given as twelve thousand.[^s5.200][^s5.266] Standing at the door of the Kaʿbah, he asked Quraysh, "What do you say? What do you think?" They answered that they thought well of him, as a noble brother and the son of a noble brother. He replied in the words of Yūsuf, "No blame upon you today" (Yūsuf 12:92), and said, «اذهبوا فأنتم الطّلقاء», "Go, for you are free." They entered Islam.[^s5.242] In the same address he told them that Allāh had removed from them the pride of the Jāhiliyyah and its boasting of ancestors.[^s5.242] He then took the pledge of the people, men and women.[^s5.247]
+The Prophet ﷺ marched on Makkah in Ramaḍān of year 8 with ten thousand men; the number is also given as twelve thousand.[^s5.200][^s5.266] Standing at the door of the Kaʿbah, he asked Quraysh, "What do you say? What do you think?" They answered that they thought well of him, as a noble Prophet, a noble brother and the son of a noble brother. He replied in the words of Yūsuf, "No blame upon you today" (Yūsuf 12:92), and said, «اذهبوا فأنتم الطّلقاء», "Go, for you are free." They entered Islam.[^s5.242] In the same address he told them that Allāh had removed from them the pride of the Jāhiliyyah and its boasting of ancestors.[^s5.242] He then took the pledge of the people, men and women.[^s5.247]
 
 At [[Ghazwat Ḥunayn|Ḥunayn]] those set free at the Conquest marched with him.[^bukh4333] Afterwards he began giving men of Quraysh a hundred camels from the spoils, explaining to the [[al-Anṣār|Anṣār]] that he was giving to men who had only lately left unbelief.[^bukh3147] The Arabs had been waiting to see how matters ended between him and Quraysh. When Makkah was conquered and Quraysh submitted, they knew that they could not make war on him, and they entered Islam in companies.[^s6.254]
 
@@ -102,6 +104,9 @@ After the Prophet's ﷺ death Abū Bakr told the Anṣār at the [[Saqīfah Ban�
 [^bukh2731]: *Ṣaḥīḥ al-Bukhārī*, no. 2731.
 [^bukh3058]: *Ṣaḥīḥ al-Bukhārī*, no. 3058.
 [^bukh3147]: *Ṣaḥīḥ al-Bukhārī*, no. 3147.
+[^bukh3495]: *Ṣaḥīḥ al-Bukhārī*, no. 3495.
+[^bukh3500]: *Ṣaḥīḥ al-Bukhārī*, no. 3500.
+[^bukh3501]: *Ṣaḥīḥ al-Bukhārī*, no. 3501.
 [^bukh3850]: *Ṣaḥīḥ al-Bukhārī*, the chapter heading printed after no. 3850.
 [^bukh3906]: *Ṣaḥīḥ al-Bukhārī*, no. 3906.
 [^bukh4333]: *Ṣaḥīḥ al-Bukhārī*, no. 4333.
@@ -109,6 +114,8 @@ After the Prophet's ﷺ death Abū Bakr told the Anṣār at the [[Saqīfah Ban�
 [^bukh4987]: *Ṣaḥīḥ al-Bukhārī*, no. 4987.
 [^bukh6830]: *Ṣaḥīḥ al-Bukhārī*, no. 6830.
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
+[^musl1818]: *Ṣaḥīḥ Muslim*, no. 1818.
+[^musl1820]: *Ṣaḥīḥ Muslim*, no. 1820.
 [^musl2276]: *Ṣaḥīḥ Muslim*, no. 2276.
 [^s1.197]: *Subul al-Hudā*, 1:197.
 [^s1.268]: *Subul al-Hudā*, 1:268.
