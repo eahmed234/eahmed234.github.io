@@ -30,23 +30,27 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 310–393)"
 
 ## Lineage and lands
 
-Their ancestor was Hawāzin b. Manṣūr b. ʿIkrimah b. Khaṣafah b. Qays ʿAylān b. Ilyās b. Muḍar. [[Banū Thaqīf|Thaqīf]] also descend from him, through Munabbih b. Bakr b. Hawāzin, and the Jusham are the line of Muʿāwiyah b. Bakr b. Hawāzin.[^s5.351] The Naṣr descend from Naṣr b. Muʿāwiyah b. Bakr b. Hawāzin.[^i5.550] [[Banū Sulaym]] were their kin, Sulaym and Hawāzin both being of Manṣūr, of Qays.[^s5.375] The valley of Awṭās, near [[Ḥunayn]], lay in their lands.[^s6.207]
+Their ancestor was Hawāzin b. Manṣūr b. ʿIkrimah b. Khaṣafah b. Qays ʿAylān b. Ilyās b. Muḍar. [[Banū Thaqīf|Thaqīf]] also descend from him, through Munabbih b. Bakr b. Hawāzin, and the Jusham are a large clan of the line of Muʿāwiyah b. Bakr b. Hawāzin.[^s5.351] The lineage of [[Mālik b. ʿAwf al-Naṣrī]] runs back through Naṣr b. Muʿāwiyah b. Bakr b. Hawāzin.[^i5.550] [[Banū Sulaym]] were their kin, Sulaym and Hawāzin both being of Manṣūr, of Qays.[^s5.375] The valley of Awṭās, near [[Ḥunayn]], lay in their lands.[^s6.207]
 
 ## The War of al-Fijār
 
-Before the mission, the [[Ḥarb al-Fijār|War of al-Fijār]] broke out between [[Quraysh]], with their allies of Kinānah, and Qays ʿAylān. When al-Barrāḍ b. Qays killed ʿUrwah al-Raḥḥāl in the sacred month, Quraysh left ʿUkāẓ; Hawāzin learned of the killing, overtook them and fought them until Quraysh had entered the Ḥaram at nightfall.[^s2.152] Several days of fighting followed. The Prophet ﷺ was present on some of them with his uncles. The war ended when [[ʿUtbah b. Rabīʿah]] offered Hawāzin blood-money for their slain, with hostages as surety; Banū ʿĀmir b. Ṣaʿṣaʿah then forwent the blood and released the hostages.[^s2.152]
+Before the mission, the [[Ḥarb al-Fijār|War of al-Fijār]] broke out between [[Quraysh]], with those of Kinānah who were with them, and Qays ʿAylān. When al-Barrāḍ b. Qays killed ʿUrwah al-Raḥḥāl in the sacred month, Quraysh left ʿUkāẓ; Hawāzin learned of the killing, overtook them and fought them until Quraysh had entered the Ḥaram at nightfall.[^s2.152] Several days of fighting followed. The Prophet ﷺ was present on some of them with his uncles. At the end [[ʿUtbah b. Rabīʿah]] offered Hawāzin peace, with blood-money for their slain and hostages as surety. They agreed; Banū ʿĀmir b. Ṣaʿṣaʿah then forwent the blood and released the hostages, and the war was over.[^s2.152]
 
 ## Fosterage of the Prophet ﷺ
 
-[[Ḥalīmah al-Saʿdiyyah|Ḥalīmah bint Abī Dhuʾayb]] ﵂, a woman of Saʿd b. Bakr b. Hawāzin, nursed the Prophet ﷺ.[^s1.378] Her husband was al-Ḥārith b. ʿAbd al-ʿUzzā. Their daughter al-Shaymāʾ, whose given name is reported in several forms, looked after him with her mother while he was among them.[^s1.380] Ḥalīmah described the blessing that came with him: her flock came back full and rich in milk although she knew no land more barren than that of Banū Saʿd.[^s1.387] It was while he was with them that his [[Shaqq al-Ṣadr|breast was opened]], after which she returned him to his mother.[^s1.389]
+[[Ḥalīmah al-Saʿdiyyah|Ḥalīmah bint Abī Dhuʾayb]] ﵂, a woman of Saʿd b. Bakr b. Hawāzin, nursed the Prophet ﷺ.[^s1.378] Her husband was al-Ḥārith b. ʿAbd al-ʿUzzā. Their daughter al-Shaymāʾ, whose given name is reported in several forms, looked after him with her mother while he was among them.[^s1.380] Ḥalīmah described the blessing that came with him: her flock came back full and rich in milk although she knew no land more barren than that of Banū Saʿd.[^s1.387] It was while he was with them that his [[Shaqq al-Ṣadr|breast was opened]],[^s1.389] after which she returned him to his mother.[^s1.390]
+
+## The call to the tribes
+
+When the Prophet ﷺ offered himself to the Arab tribes, Banū Naṣr b. Hawāzin were among those he approached.[^s2.453]
 
 ## Raids before the conquest
 
-In Shaʿbān of year 6 [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ led a hundred men [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak|against a clan of Saʿd b. Bakr at Fadak]], after word that they had gathered to reinforce the Jews of [[Khaybar]]. The men fled, and ʿAlī drove off five hundred camels and two thousand sheep.[^s6.97] In Shaʿbān of year 7 [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ was sent with thirty men against the ʿAjuz ("rear part") of Hawāzin at Turbah, a valley two days from [[Makkah al-Mukarramah|Makkah]]; they fled before he arrived.[^s6.130] In Rabīʿ al-Awwal of year 8 Shujāʿ b. Wahb ﵁ fell upon a gathering of Hawāzin at al-Siyy with twenty-four men and took many camels and sheep to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.142]
+In Shaʿbān of year 6 [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ led a hundred men [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak|against a clan of Saʿd b. Bakr at Fadak]], after word that they had gathered to reinforce the Jews of [[Khaybar]]. Their herdsmen fled, ʿAlī found no one at their camp, and he drove off five hundred camels and two thousand sheep.[^s6.97] In Shaʿbān of year 7 [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ was sent with thirty men against the ʿAjuz ("rear part") of Hawāzin at Turbah, a valley two days from [[Makkah al-Mukarramah|Makkah]]; they fled before he arrived.[^s6.130] In Rabīʿ al-Awwal of year 8 Shujāʿ b. Wahb ﵁ fell upon a gathering of Hawāzin at al-Siyy with twenty-four men and took many camels and sheep to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.142]
 
 ## The gathering against the Prophet ﷺ
 
-When Makkah was conquered, the nobles of Hawāzin and Thaqīf feared that the Prophet ﷺ would now turn on them, and resolved to attack him first.[^s5.310] [[Mālik b. ʿAwf al-Naṣrī]], then thirty years old, gathered them. With him came all of Thaqīf, Naṣr and Jusham, Saʿd b. Bakr and a few of Banū Hilāl, but the Kaʿb and Kilāb of Hawāzin stayed away.[^s5.310]
+When Makkah was conquered, the nobles of Hawāzin and Thaqīf feared that the Prophet ﷺ would now turn on them, and resolved to attack him first. By another report, Hawāzin had spent a year gathering forces, their chiefs going about among the Arabs. Mālik b. ʿAwf, then thirty years old, gathered them. With him came all of Thaqīf, Naṣr and Jusham, Saʿd b. Bakr and a few of Banū Hilāl, but the Kaʿb and Kilāb of Hawāzin stayed away.[^s5.310]
 
 Among Jusham was Durayd b. al-Ṣimmah, a blind old man valued for his knowledge of war.[^s5.310] Mālik marched out with the people's women, children and property so that each man would fight for his own. Durayd objected that nothing turns back a routed man, and that defeat would disgrace them in their families and wealth. Mālik refused to send these back and threatened to fall on his sword unless Hawāzin obeyed him, and they sided with him.[^s5.311] On Durayd's further advice he placed an ambush.[^s5.312] His men were drawn up by night in the valley of Ḥunayn, with its paths and narrow places, and told to charge as one.[^s5.316]
 
@@ -97,7 +101,9 @@ Durayd's age at Ḥunayn is given as a hundred and sixty, and it is also said a 
 [^s1.380]: *Subul al-Hudā*, 1:380.
 [^s1.387]: *Subul al-Hudā*, 1:387.
 [^s1.389]: *Subul al-Hudā*, 1:389.
+[^s1.390]: *Subul al-Hudā*, 1:390.
 [^s2.152]: *Subul al-Hudā*, 2:152.
+[^s2.453]: *Subul al-Hudā*, 2:453, from al-Wāqidī.
 [^s5.310]: *Subul al-Hudā*, 5:310.
 [^s5.311]: *Subul al-Hudā*, 5:311.
 [^s5.312]: *Subul al-Hudā*, 5:312.

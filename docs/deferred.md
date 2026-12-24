@@ -2854,3 +2854,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · K1657 — Ibn Masʿūd's two rakʿahs does not itself name Minā (only the chapter does); reading taken: not used in the note
 - 2026-12-24 · verify · S5.374.02 — «ويقال بل الجبل المشرق الأحمر هنا لك» is unclear as printed; reading taken: "it is said, rather as the red mountain overlooking there"
 - 2026-12-24 · fix · S 3:197, 3:201 — *Subul* numbers the pledge of the twelve the second and that of the seventy the third, against the vault's note titles "First" and "Second"; reading taken: Minā names neither by number
+
+## Banū Hawāzin
+- 2026-12-24 · verify · S 5:351 — the print has «جشم … أبو قبيلة كبيرة، وهو معاوية بن بكر بن هوازن», which makes Jusham and Muʿāwiyah one man (a word may be missing); reading taken: Banū Hawāzin says only that the Jusham are of the line of Muʿāwiyah
