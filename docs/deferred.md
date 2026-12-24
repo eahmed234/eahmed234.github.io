@@ -17,6 +17,7 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - 2026-12-24 · verify · S6.276.05 — what al-Ashʿath's «يقولها» ("say it") refers to is not stated (the denial of descent from al-Naḍr, or the claim to Ākil al-Murār); reading taken: "any man he heard say it", with no referent.
 - 2026-12-24 · verify · S1.284.11 — «وأمه برة» may refer to al-Ṣalt or to al-Naḍr; reading taken: al-Naḍr's mother is Barrah bint Murr as al-Jāḥiẓ states (1:285).
 - 2026-12-24 · verify · S1.287.02 — al-Balādhurī makes Barrah bint Murr mother of Khuzaymah's sons, Kinānah among them, against al-Jāḥiẓ; reading taken: reported as al-Balādhurī's statement, not reconciled.
+- 2026-12-24 · fix · S1.281.06 — «أي لا نترك النسب إلى الآباء…» may gloss the ḥadīth's words or state why it proves the view that Quraysh are al-Naḍr's descendants; reading taken: the sentence on the point of the proof is left out, and the gloss stands only with the ḥadīth's words (6:403).
 
 ## Maʿbad b. Abī Maʿbad al-Khuzāʿī
 - 2026-12-24 · rewrite · S4.310.18 — the print has «عمرو بن الجوزي» for the author of *al-Talqīḥ*; reading taken: the note writes "Ibn al-Jawzī" and gives no first name.
