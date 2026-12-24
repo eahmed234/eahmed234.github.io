@@ -2870,3 +2870,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Saʿd
 - 2026-12-24 · rewrite · S5.375.01 — Hawāzin's ancestry is printed «منصور بن عكرمة بن حفصة بن قيس», where «حفصة» looks like a misprint; reading taken: the lineage stops at ʿIkrimah, "of Qays"
 - 2026-12-24 · rewrite · S5.333.07 — «فأخذته الخيل فضموه إلى الشيماء» does not say plainly how al-Shaymāʾ was taken; reading taken: the horsemen seized Bujād, and al-Shaymāʾ with him
+## Banū Sulaym
+- 2026-12-24 · rewrite · S5.375.11 — Sulaym's ancestry is printed «منصور بن عكرمة بن حفصة بن قيس», where «حفصة» looks like a misprint; reading taken: the lineage stops at ʿIkrimah, "of Qays"
+- 2026-12-24 · rewrite · S4.178.04 — the chapter of Buḥrān prints «نجران» for the place reached; reading taken: "the place", no second name
+- 2026-12-24 · rewrite · S 6:58 — the clan is printed «غصية»; reading taken: ʿUṣayyah, as the Ṣaḥīḥayn have it
+- 2026-12-24 · rewrite · S6.346.07 — «وشعارنا مقدما» may name the watchword or ask that it be in front; reading taken: the watchword *muqaddam*

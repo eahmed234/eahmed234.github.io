@@ -10,70 +10,108 @@ tags:
   - group
   - tribe
   - qays
-  - hejaz
   - unverified
-lineage: "Sulaym b. Manṣūr b. ʿIkrimah b. Khaṣafah b. Qays ʿAylān"
-territory: "The volcanic lava plains (Ḥarrat Banī Sulaym) between Makkah and Madīnah"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 178, 273; vol. 5, p. 219; vol. 6, p. 346)"
+lineage: "Sulaym b. Manṣūr b. ʿIkrimah, of Qays"
+territory: "Their land held Biʾr Maʿūnah, between Makkah and Madīnah"
+prominent_members:
+  - al-ʿAbbās b. Mirdās
+  - Rāshid b. ʿAbd Rabbih
+  - Qays b. Nusaybah
+  - Qudad b. ʿAmmār
+primary_event:
+  - "[[Maʾsāt Biʾr Maʿūnah]]"
+  - "[[Ghazwat al-Khandaq]]"
+  - "[[Fatḥ Makkah]]"
+  - "[[Ghazwat Ḥunayn]]"
+primary_source: "[[Subul al-Hudā war-Rashād]] (6:346–347)"
 ---
 
 # Banū Sulaym (بنو سليم)
-*The Chivalric Qaysī Tribe of the Lava Fields, Vanguard of the Conquest of Makkah, and Bearers of the Red Banners*
+*A tribe of Qays that fought the Prophet ﷺ and later marched with him into Makkah*
 
-> [!NOTE] Primary Sourcing & Tribal Provenance
-> Sourced directly from *Subul al-Hudā war-Rashād*, vol. 4, p. 178 (*Ghazwat al-Furūʿ min Buḥrān*); vol. 4, p. 273 (*Ghazwat al-Khandaq: Dhikr Qabāʾil al-Aḥzāb*); vol. 5, p. 219 (*Fatḥ Makkah: Murūr al-Katāʾib bi-Abī Sufyān*); vol. 6, p. 346 (*Wufūd Banī Sulaym*); and *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 3, p. 512 (entry 4496).
+Banū Sulaym b. Manṣūr were an Arab tribe of Qays. Expeditions went out against them from [[al-Madīnah al-Munawwarah|Madīnah]], clans of theirs killed the Companions sent to Biʾr Maʿūnah, and they joined [[Quraysh]] at the Trench. In the year of [[Fatḥ Makkah|the Conquest]] they came to the Prophet ﷺ, accepted Islam, and were with him at the Conquest of Makkah and at [[Ḥunayn]].[^s4.178][^s6.58][^s4.364][^s5.227][^s6.346]
 
----
+## Lineage and land
 
-## 1. Lineage & Territory
-Banū Sulaym are a powerful northern Arabian Adnanite tribe belonging to the great confederation of Qays ʿAylān (*Subul al-Hudā*, 4:178; 6:346). Their lineage traces to:
-**Sulaym b. Manṣūr b. ʿIkrimah b. Khaṣafah b. Qays ʿAylān b. Muḍar b. Nizār b. Maʿadd b. ʿAdnān** (*Subul al-Hudā*, 4:178).
+Sulaym and [[Banū Hawāzin|Hawāzin]] were both of Qays, both being sons of Manṣūr b. ʿIkrimah.[^s5.375] Biʾr Maʿūnah, between [[Makkah al-Mukarramah|Makkah]] and Madīnah, was in their land.[^musl677b] A report has the Prophet ﷺ say: "A mine will appear in the land of Banū Sulaym."[^s10.125]
 
-They inhabited the volcanic tracts known as **Ḥarrat Banī Sulaym**, stretching between Makkah and Madīnah, and controlled major mining areas and caravan routes in the Hijaz (*Subul al-Hudā*, 4:178).
+## Early expeditions
 
----
+Word reached the Prophet ﷺ of a gathering of Sulaym and [[Ghaṭafān]] at al-Kudr. He set out, found no one in their encampments, and came back with camels, in [[Ghazwat Banī Sulaym|the expedition of Banī Sulaym]].[^s4.172]
 
-## 2. Early Encounters: Buḥrān & The Trench
-In the early Madīnan era, elements of Banū Sulaym gathered forces in hostility to the nascent Muslim state:
-- **Ghazwat al-Furūʿ min Buḥrān (3 AH)**: The Messenger of Allāh ﷺ received intelligence that a large force of Banū Sulaym b. Manṣūr had assembled at Buḥrān in the region of al-Furūʿ; he set out with three hundred of his Companions, causing the tribesmen to disperse (*Subul al-Hudā*, 4:178).
-- **Ghazwat al-Khandaq (5 AH)**: During the Campaign of the Confederates, Banū Sulaym joined the coalition marshaled by Quraysh, contributing a detachment of seven hundred warriors under Sufyān b. ʿAbd Shams (*Subul al-Hudā*, 4:273).
+On another occasion he heard that a large body of Sulaym had gathered at Buḥrān, in the region of al-Furuʿ, and went out with three hundred of his Companions, leaving [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] over Madīnah. A night before reaching the place he met a man of Sulaym who told him that they had scattered. He found no one there, stayed for some days (ten according to [[al-Wāqidī]]; the months of Rabīʿ al-Ākhir and Jumādā al-Ūlā according to [[Ibn Isḥāq]]) and returned without any fighting.[^s4.178]
 
----
+## Biʾr Maʿūnah
 
-## 3. Delegation and Universal Conversion (8 AH)
-Before the Conquest of Makkah, a prominent elder of the tribe named Qays b. Nusaybah came to Madīnah, heard the Prophetic discourse, and embraced Islam (*Subul al-Hudā*, 6:346). He returned to his people proclaiming:
-> *"I have heard the speech of the Byzantines, the murmur of the Persians, the poetry of the Arabs, the divination of soothsayers, and the discourse of the kings of Ḥimyar; nothing resembles the speech of Muḥammad! Obey me and take your share of him!"* (*Subul al-Hudā*, 6:346).
+In Ṣafar of the year 4 a party of the [[al-Anṣār|Anṣār]] known as the Qurrāʾ (the Qurʾān reciters) was killed at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^s6.57] According to one account, Banū ʿĀmir refused to march against the party, because it was under protection, and ʿĀmir b. al-Ṭufayl called on clans of Sulaym: ʿUṣayyah, Riʿl, Dhakwān and Zuʿb. They marched out with him as their head.[^s6.58] In the report of Anas, Riʿl, Dhakwān, ʿUṣayyah and Banū Liḥyān had asked the Prophet ﷺ for help against an enemy; he sent them seventy of the Anṣār, and at Biʾr Maʿūnah they betrayed and killed them. The Prophet ﷺ then supplicated against these clans in the dawn prayer for a month.[^bukh4090] He said that ʿUṣayyah had disobeyed Allāh and His Messenger,[^musl677] and said so also from the pulpit.[^bukh3513]
 
-Another leader of the clan of al-Sharīd, Qudad b. ʿAmmār, came to Madīnah, pledged allegiance, and vowed to bring one thousand horsemen of his tribe to the Prophet ﷺ (*Subul al-Hudā*, 6:346). When Qudad fell fatally ill on the march, he committed the leadership to three chiefs: al-ʿAbbās b. Mirdās, Jabbār b. al-Ḥakam (al-Farrār al-Sharīdī), and al-Akhnas b. Yazīd, bidding them to fulfill his oath to the Prophet ﷺ (*Subul al-Hudā*, 6:346).
+## The Trench
 
-Another chieftain, Rāshid b. ʿAbd Rabbihi (formerly named Ghāwī b. ʿAbd al-ʿUzzā), served as the custodian of their tribal idol. Upon seeing foxes urinating upon the idol's head, he recited:
-> «أَرَبٌّ يَبُولُ الثَّعْلَبَانُ بِرَأْسِهِ ... لَقَدْ ذَلَّ مَنْ بَالَتْ عَلَيْهِ الثَّعَالِبُ»
-> *"Is this a lord upon whose head two foxes urinate? Humiliated indeed is he upon whom foxes urinate!"* (*Subul al-Hudā*, 6:346).
+Before the [[Ghazwat al-Khandaq|campaign of the Trench]] a party of Jews went to Sulaym, who promised to march with them when Quraysh did. Seven hundred of them joined Quraysh at Marr al-Ẓahrān under Sufyān b. ʿAbd Shams, the father of Abū al-Aʿwar al-Sulamī.[^s4.364]
 
-He smashed the idol, journeyed to the Prophet ﷺ, accepted Islam, and was renamed **Rāshid b. ʿAbd Rabbihi**. The Prophet ﷺ praised him: *"The best of Arab villages is Khaybar, and the best of Banū Sulaym is Rāshid"* (*Subul al-Hudā*, 6:346).
+## Expeditions in the years 6 and 7
 
----
+In Rabīʿ al-Ākhir of the year 6 [[Zayd b. Ḥārithah]] led a party against them to al-Jamūm, a district at Baṭn Nakhlah four *barīd* (post-stages) from Madīnah. A woman of Muzaynah named Ḥalīmah guided the party to one of their encampments, where it took camels, sheep and captives, among them her husband. The Prophet ﷺ gave her and her husband their freedom.[^s6.82]
 
-## 4. The Vanguard of Fatḥ Makkah & Ḥunayn
-In Ramaḍān 8 AH, Banū Sulaym rendezvoused with the Muslim army at Qudayd, numbering one thousand (or nine hundred) mounted warriors (*Subul al-Hudā*, 5:219; 6:346). They requested of the Prophet ﷺ:
-> «اجْعَلْنَا فِي مُقَدَّمَتِكَ وَاجْعَلْ لِوَاءَنَا أَحْمَرَ وَشِعَارَنَا مُقَدَّمًا»
-> *"Place us in your vanguard, make our banner red, and let our battle-cry be in the front!"* (*Subul al-Hudā*, 6:346).
+In Dhū al-Ḥijjah of the year 7 he sent Ibn Abī al-ʿAwjāʾ al-Sulamī against them with fifty men. Warned in advance, they gathered in large numbers. When he called them to Islam they refused, and most of his party were killed in the fighting. He himself, wounded, made his way back to the Prophet ﷺ.[^s6.136]
 
-The Prophet ﷺ granted their request. When the army marched past Abū Sufyān at Marr al-Ẓahrān before the entry into Makkah (**[[Fatḥ Makkah]]**), the first battalion to advance was the vanguard led by **[[Khālid b. al-Walīd]]** ﵁ consisting of one thousand men of Banū Sulaym carrying two banners and a standard (*Subul al-Hudā*, 5:219). Their banners were borne by:
-- **al-ʿAbbās b. Mirdās al-Sulamī**
-- **Khufāf b. Nudbah al-Sulamī**
-- **al-Ḥajjāj b. ʿIlāṭ al-Sulamī** (*Subul al-Hudā*, 5:219).
+## Acceptance of Islam
 
-When they marched past shouting three Takbīrs, Abū Sufyān gasped in awe: *"Who are these?"* Al-ʿAbbās replied: *"This is Khālid b. al-Walīd with Banū Sulaym!"* Abū Sufyān exclaimed: *"What have I to do with Banū Sulaym!"* (*Subul al-Hudā*, 5:219).
+Qays b. Nusaybah of Sulaym came to the Prophet ﷺ, listened to him, questioned him and accepted Islam. Returning to his people, he told them that he had heard the speech of the Romans and the Persians, the poetry of the Arabs, the sayings of soothsayers and the talk of the chiefs of Ḥimyar, and that the speech of Muḥammad resembled none of them; "so obey me and take your share of him."[^s6.346]
 
-They subsequently fought with immense distinction at **[[Ghazwat Ḥunayn]]** and **[[Ghazwat al-Ṭāʾif]]** (*Subul al-Hudā*, 6:346).
+Rāshid b. ʿAbd Rabbih was the custodian of an idol for Sulaym. One day he saw two foxes urinating on it, and he fell upon it and broke it. He then came to the Prophet ﷺ, who changed his name from Ghāwī b. ʿAbd al-ʿUzzā to Rāshid b. ʿAbd Rabbih. He accepted Islam. The Prophet ﷺ gave him Ruhāṭ, with a spring called ʿAyn al-Rasūl, gave him command over his people, and said: "The best of the Arab villages is [[Khaybar]], and the best of Banū Sulaym is Rāshid."[^s6.346] Ruhāṭ was a village three miles from Makkah.[^s6.347]
 
----
+Another man of the tribe, Qudad b. ʿAmmār, came to Madīnah, accepted Islam and pledged to bring the Prophet ﷺ a thousand of his people on horseback. He set out with nine hundred, leaving a hundred behind, but died on the way. Before dying he divided the command among al-ʿAbbās b. Mirdās, Jabbār b. al-Ḥakam and al-Akhnas b. Yazīd, three hundred men each, and charged them to fulfil his pledge.[^s6.346] When they arrived, the Prophet ﷺ asked after him and then after the rest of the thousand. They answered that a hundred had stayed in the camp for fear of a war between them and [[Banū Kinānah|Kinānah]]. He told them to send for these, saying that nothing they disliked would come to them that year, and the hundred joined him at al-Haddah under al-Munqaʿ b. Mālik.[^s6.347]
 
-## 5. References
-1. Imām Shams al-Dīn Muḥammad b. Yūsuf al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād]]*:
-   - vol. 4, p. 178 (*Ghazwat al-Furūʿ min Buḥrān*).
-   - vol. 4, p. 273 (*Ghazwat al-Khandaq: Dhikr Qabāʾil al-Aḥzāb*).
-   - vol. 5, p. 219 (*Fatḥ Makkah: Murūr al-Katāʾib bi-Abī Sufyān*).
-   - vol. 6, p. 346 (*al-Bāb al-Rābiʿ wal-Khamsūn fī Wufūd Banī Sulaym*).
-2. al-Ḥāfiẓ Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 3, p. 512 (entry no. 4496, *al-ʿAbbās b. Mirdās*).
+## The Conquest of Makkah
+
+In the year of the Conquest Sulaym went out to meet the Prophet ﷺ at Qudayd. Among them were al-ʿAbbās b. Mirdās, Anas b. ʿAbbās and Rāshid b. ʿAbd Rabbih. They accepted Islam and asked him to place them in his vanguard, to make their banner red and their watchword *muqaddam* ("in front"), and he did so.[^s6.346]
+
+[[Khālid b. al-Walīd]] ﵁, with Sulaym, was the first the Prophet ﷺ sent forward when the tribes passed in review before [[Abū Sufyān b. Ḥarb|Abū Sufyān]]. They had two banners, carried by al-ʿAbbās b. Mirdās and Khufāf b. Nudbah, and a standard carried by al-Ḥajjāj b. ʿIlāṭ. When Abū Sufyān was told who they were, he said: "What have I to do with Banū Sulaym!"[^s5.219][^bukh4280] For the entry into Makkah they were in the right wing under Khālid, which was ordered to enter from al-Līṭ, the lower part of the town.[^s5.227]
+
+The custodians of [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|al-ʿUzzā]] were Banū Shaybān, a branch of Sulaym allied to [[Banū Hāshim]].[^s6.196] Sulaym also went with Khālid on his [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah|expedition to Banū Jadhīmah]]. When he ordered the captives killed, Sulaym killed those they held, while the [[al-Muhājirūn|Muhājirūn]] and the Anṣār released theirs.[^s6.200] The Prophet ﷺ declared to Allāh that he was clear of what Khālid had done, and sent [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ to pay the blood money.[^s6.201]
+
+## Ḥunayn and al-Ṭāʾif
+
+At [[Ghazwat Ḥunayn|Ḥunayn]] the Prophet ﷺ sent Khālid forward with Sulaym and the people of Makkah.[^s5.317] When the enemy charged out of the defiles of the valley at dawn, the leading horsemen, those of Sulaym, gave way; the Makkans and then the rest of the people followed them in flight.[^s5.318]
+
+Later, when the captives taken at Ḥunayn were to be returned, al-ʿAbbās b. Mirdās refused on behalf of himself and Sulaym. Sulaym answered that whatever was theirs belonged to the Messenger of Allāh ﷺ, and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] said: "You have weakened me."[^s5.393]
+
+Sulaym were also with the Prophet ﷺ at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^s6.346]
+
+## Numbers and meeting place at the Conquest
+
+One report gives Sulaym as seven hundred when they met the Prophet ﷺ at Qudayd, and it is also said that they were a thousand.[^s6.346] [[Ibn Saʿd]] said that al-ʿAbbās b. Mirdās met him with seven hundred of his people at al-Mushallal.[^i3.513] For the review before Abū Sufyān they are given as a thousand or, it is said, nine hundred.[^s5.219]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh3513]: *Ṣaḥīḥ al-Bukhārī*, no. 3513.
+[^bukh4090]: *Ṣaḥīḥ al-Bukhārī*, no. 4090.
+[^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280.
+[^musl677]: *Ṣaḥīḥ Muslim*, no. 677.
+[^musl677b]: *Ṣaḥīḥ Muslim*, no. 677, editor's note (taḥqīq).
+[^s4.172]: *Subul al-Hudā*, 4:172.
+[^s4.178]: *Subul al-Hudā*, 4:178.
+[^s4.364]: *Subul al-Hudā*, 4:364.
+[^s5.219]: *Subul al-Hudā*, 5:219, from al-Wāqidī.
+[^s5.227]: *Subul al-Hudā*, 5:227.
+[^s5.317]: *Subul al-Hudā*, 5:317.
+[^s5.318]: *Subul al-Hudā*, 5:318.
+[^s5.375]: *Subul al-Hudā*, 5:375.
+[^s5.393]: *Subul al-Hudā*, 5:393, from Ibn Isḥāq.
+[^s6.57]: *Subul al-Hudā*, 6:57.
+[^s6.58]: *Subul al-Hudā*, 6:58.
+[^s6.82]: *Subul al-Hudā*, 6:82, from al-Wāqidī.
+[^s6.136]: *Subul al-Hudā*, 6:136.
+[^s6.196]: *Subul al-Hudā*, 6:196, from Ibn Isḥāq and Ibn Saʿd.
+[^s6.200]: *Subul al-Hudā*, 6:200, from Ibn Saʿd.
+[^s6.201]: *Subul al-Hudā*, 6:201; also in al-Bukhārī.
+[^s6.346]: *Subul al-Hudā*, 6:346.
+[^s6.347]: *Subul al-Hudā*, 6:347.
+[^s10.125]: *Subul al-Hudā*, 10:125, from Abū Yaʿlā.
+[^i3.513]: *al-Iṣābah*, no. 4529 (3:513).

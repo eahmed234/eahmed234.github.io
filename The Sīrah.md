@@ -500,7 +500,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Banū Kinānah]] — *The grand parent tribe of Quraysh along the Tihāmah littoral*
 - [[Banū Asad]] — *Muḍarite confederates of Najd who joined the Confederate Siege at Khandaq*
 - [[Banū Hudhayl]] — *Archers and poets of the mountains around Makkah, perpetrators of al-Rajīʿ*
-- [[Banū Sulaym]] — *Warrior tribe of the volcanic harrahs who fielded 1,000 warriors at Fatḥ Makkah*
+- [[Banū Sulaym]] — *Tribe of Qays that fought the Prophet ﷺ and later marched with him at the Conquest of Makkah and Ḥunayn*
 - [[Banū Hawāzin]] — *The vast Qaysite confederation of the uplands defeated at Ḥunayn*
 - [[Banū Thaqīf]] — *The formidable fortress-dwellers and masters of al-Ṭāʾif*
 - [[Banū Saʿd]] — *Saʿd b. Bakr of Hawāzin; the people among whom the Prophet ﷺ was nursed*
