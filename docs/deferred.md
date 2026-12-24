@@ -2430,3 +2430,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Mālik b. al-Dukhshum
 - 2026-12-24 · rewrite · I5.534.03 / S4.70.41 — the clan is printed «بني [غانم] عوف بن عمرو بن عوف» (no «بن»; blank in one manuscript) and at *Subul* 4:70 «[بني نبهان] بن عوف»; reading taken: the line of ʿAwf b. ʿAmr b. ʿAwf, "Ghānim" left out, Banū Nabhān given as printed
 - 2026-12-24 · rewrite · I5.534.14 — the page does not mark whether the remark that the two hypocrisy stories differ is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "This is held to be a different occasion", no speaker
+
+## Tumāḍir bint al-Aṣbagh
+- 2026-12-24 · rewrite · I8.57.01 — «وكانت على تطليقتين»: the page does not spell out whether two pronouncements had already been made; reading taken: two pronouncements of divorce already stood against her
