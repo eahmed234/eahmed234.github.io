@@ -12,6 +12,14 @@
 > لما توفي عبد الله، جاء ابنه عبد الله بن عبد الله إلى رسول الله صلى الله عليه وآله وسلم فسأله أن يعطيه قميصه يكفن فيه أباه فأعطاه، ثم سأله أن يصلي عليه
 Ibn ʿUmar: when ʿAbdullāh (b. Ubayy) died, his son ʿAbdullāh b. ʿAbdillāh came to the Messenger of Allāh ﷺ and asked him to give him his shirt to shroud his father in, and he gave it to him; then he asked him to pray over him.
 
+### K4670.02 · matn · plain
+> فقام رسول الله صلى الله عليه وآله وسلم ليصلي، فقام عمر فأخذ بثوب رسول الله صلى الله عليه وآله وسلم فقال: يا رسول الله، تصلي عليه، وقد نهاك ربك أن تصلي عليه؟ فقال رسول الله صلى الله عليه وآله وسلم: إنما خيرني الله
+The Messenger of Allāh ﷺ rose to pray; ʿUmar took hold of his garment and said: "O Messenger of Allāh, will you pray over him, when your Lord has forbidden you to pray over him?" He said: "Allāh has only given me the choice."
+
+### K4670.03 · matn · plain
+> فصلى عليه رسول الله صلى الله عليه وآله وسلم فأنزل الله: ﴿ولا تصل على أحد منهم مات أبدا ولا تقم على قبره﴾
+The Messenger of Allāh ﷺ prayed over him, and Allāh sent down: "And never pray over any of them who dies, nor stand at his grave" (9:84).
+
 ### K1269.02 · matn · plain
 > فأعطاه النبي صلى الله عليه وآله وسلم قميصه فقال: آذني أصلي عليه. فآذنه
 The Prophet ﷺ gave him his shirt and said: "Let me know, and I will pray over him"; and he let him know.

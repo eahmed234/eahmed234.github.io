@@ -2,8 +2,8 @@
 title: ʿAbdullāh b. ʿAbdillāh b. Ubayy
 arabic: عبد الله بن عبد الله بن أبي
 aliases:
-  - ʿAbdullāh b. Ubayy al-Anṣārī
-  - al-Ḥubāb (former name)
+  - Abdullah b. Abdullah b. Ubayy
+  - al-Ḥubāb
 type: person
 tags:
   - person
@@ -11,42 +11,75 @@ tags:
   - ansari
   - khazraji
   - badri
+  - uhud
+  - yamamah
   - martyr
   - unverified
-lineage: "Anṣārī of [[al-Khazraj]], Banū ʿAwf b. al-Khazraj"
-role: "Pious Badri warrior, scribe of the Prophet ﷺ, and steadfast exemplar of faith over kin"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 109, 350, 357; vol. 11, p. 386; vol. 12, p. 73); [[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (vol. 4, pp. 133–134, entry 4802)"
+name: "ʿAbdullāh, formerly al-Ḥubāb"
+father: "[[ʿAbdullāh b. Ubayy b. Salūl]]"
+lineage: "ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. al-Khazraj"
+tribe: "[[al-Khazraj]] (Anṣār)"
+role: "Scribe of the Prophet ﷺ"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]] (disputed by Ibn Ḥibbān)"
+  - "[[Ghazwat Uḥud|Uḥud]]"
+death: "Martyred at al-Yamāmah, in the year 12"
+primary_source: "*al-Iṣābah*, no. 4802 (4:133–134), no. 10996 (8:70); *Subul al-Hudā*, 4:109, 337, 348, 350, 352, 357; 11:386; 12:208; *Ṣaḥīḥ al-Bukhārī*, nos. 1269, 4670, 4905; *al-Bidāyah wa-l-Nihāyah*, 9:500"
 ---
 
 # ʿAbdullāh b. ʿAbdillāh b. Ubayy (عبد الله بن عبد الله بن أبي) ﵁
-*The Sincere Believer of al-Khazraj — Scribe of Revelation and Hero of al-Yamāmah*
+*The son of the head of the hypocrites, who asked leave to kill his own father*
 
-## 1. Lineage, Name & Scribe of Revelation
-- **Genealogy**: ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. al-Khazraj al-Anṣārī al-Khazrajī (*al-Iṣābah*, 4:133; *Subul al-Hudā*, 11:386).
-- **Paternal Contrast & Mother's Clan**: He was the righteous son of **[[ʿAbdullāh b. Ubayy b. Salūl]]**, the head of the hypocrites in Madīnah. Ibn Ḥajar records that Salūl was a woman of the tribe of Khuzāʿah (*al-Iṣābah*, 4:133).
-- **Name Change**: His original pre-Islamic name was **al-Ḥubāb**, after which his father held the agnomen Abū al-Ḥubāb. The Prophet ﷺ changed his name to **ʿAbdullāh** (*al-Iṣābah*, 4:133; *Subul al-Hudā*, 4:350).
-- **Scribe of the Prophet ﷺ**: Ibn ʿAbd al-Barr and al-Ṣāliḥī explicitly count him among the distinguished Companions who served as scribes (*kuttāb*) for the Messenger of Allāh ﷺ (*Subul al-Hudā*, 11:386; *al-Iṣābah*, 4:134).
+ʿAbdullāh b. ʿAbdillāh b. Ubayy was an Anṣārī Companion of al-Khazraj and the son of [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the hypocrites.[^i4.133] He is known for offering to kill his father himself after words of his father's against the Prophet ﷺ had been reported.[^s4.350] He was present at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and the other battles,[^i4.133] and was martyred at al-Yamāmah.[^i4.134]
 
-## 2. Military Campaigns & Sīrah Milestones
-- **[[Ghazwat Badr al-Kubrā]] (2 AH)**: Included in the canonical rolls of the Badriyyūn from the Anṣār, as affirmed by Ibn Shihāb al-Zuhrī, ʿUrwah b. al-Zubayr, and recorded by al-Ṣāliḥī among the veterans of Badr (*Subul al-Hudā*, 4:109; *al-Iṣābah*, 4:133).
-- **[[Ghazwat Uḥud]] (3 AH) & Subsequent Battles**: Participated at Uḥud and witnessed all major campaigns (*al-Iṣābah*, 4:133; *Subul al-Hudā*, 11:386). 
-- **Hadith of the Front Tooth**: Al-Baghawī and Ibn Ḥajar record that his front tooth (*thaniyyah*) was knocked out, whereupon the Prophet ﷺ instructed him regarding it (*al-Iṣābah*, 4:134).
-- **Stance at [[Ghazwat Banī al-Muṣṭaliq]] (5 AH)**:
-  - Following the campaign at al-Muraysīʿ, when his father uttered the seditious remark: *«لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ»* ("If we return to Madīnah, the more honorable will surely expel therefrom the more base!"), ʿAbdullāh immediately came before the Prophet ﷺ (*Subul al-Hudā*, 4:350).
-  - Hearing that ʿUmar b. al-Khaṭṭāb had proposed executing the hypocrite chieftain, ʿAbdullāh declared:
-    > «يَا رَسُولَ اللَّهِ، إِنْ كُنْتَ تُرِيدُ أَنْ تَقْتُلَ أَبِي فِيمَا بَلَغَكَ عَنْهُ فَمُرْنِي بِهِ، فَوَاللَّهِ لَأَحْمِلَنَّ إِلَيْكَ رَأْسَهُ قَبْلَ أَنْ تَقُومَ مِنْ مَجْلِسِكَ هَذَا، وَاللَّهِ لَقَدْ عَلِمَتِ الْخَزْرَجُ مَا كَانَ فِيهَا رَجُلٌ أَبَرَّ بِوَالِدَيْهِ مِنِّي ... وَإِنِّي لَأَخْشَى يَا رَسُولَ اللَّهِ أَنْ تَأْمُرَ بِهِ غَيْرِي فَيَقْتُلَهُ، فَلَا تَدَعُنِي نَفْسِي أَنْظُرُ إِلَى قَاتِلِ أَبِي يَمْشِي فِي النَّاسِ، فَأَقْتُلَهُ فَأَدْخُلَ النَّارَ. وَعَفْوُكَ أَفْضَلُ، وَمَنُّكَ أَعْظَمُ»
-    > *"O Messenger of Allāh! If you intend to execute my father for what has reached you of him, command me to do so, and by Allāh I will bring you his head before you rise from this council of yours! By Allāh, al-Khazraj well know that there has never been a man among them more dutiful to his parents than I ... but I fear, O Messenger of Allāh, that you might command someone else who will slay him, and my soul would not permit me to see my father's killer walking among the people, so that I might strike him down and enter the Fire. Yet your pardon is superior and your benevolence is greater!"* (*Subul al-Hudā*, 4:350).
-  - The Prophet ﷺ comforted him and commanded kindness towards his father:
-    > «يَا عَبْدَ اللَّهِ مَا أَرَدْتُ قَتْلَهُ وَلَا أَمَرْتُ بِهِ، وَلَنُحْسِنَنَّ لَهُ صُحْبَتَهُ مَا كَانَ بَيْنَ أَظْهُرِنَا»
-    > *"O ʿAbdullāh! I have not intended his execution nor ordered it, and we will surely treat him with good companionship as long as he remains in our midst."* (*Subul al-Hudā*, 4:350; *al-Iṣābah*, 4:133).
-  - Al-Ṣāliḥī highlights ʿAbdullāh's petition as a supreme sign of Prophetic guidance, showing how pristine faith eradicated pre-Islamic tribal zealotry (*ḥamiyyah*) from the hearts of the Anṣār (*Subul al-Hudā*, 4:357).
-- **Filial Shrouding at his Father's Death (9 AH)**:
-  - When the hypocrite chieftain died in Dhū al-Qaʿdah 9 AH, ʿAbdullāh approached the Prophet ﷺ and requested his tunic (*qamīṣ*) to shroud his father's body, and asked him to perform the funeral prayer over him, which the Prophet ﷺ granted out of magnanimity before the subsequent divine prohibition (*Subul al-Hudā*, 12:73; *al-Iṣābah*, 4:133).
+## Name and family
+He was ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. [[al-Khazraj]] al-Anṣārī al-Khazrajī. His father is known as Ibn Ubayy b. Salūl, Salūl being a woman of [[Banū Khuzāʿah|Khuzāʿah]]. His name had been al-Ḥubāb, from which his father took the kunyah Abū al-Ḥubāb, and the Prophet ﷺ named him ʿAbdullāh.[^i4.133] His sister Jamīlah married [[Ḥanẓalah b. Abī ʿĀmir]], who was killed at Uḥud.[^i8.70]
 
-## 3. Martyrdom at the Battle of al-Yamāmah (12 AH)
-- ʿAbdullāh stood firm during the Caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁ in the Wars of Apostasy (*Qitāl al-Riddah*).
-- He fought valiantly against the forces of the false prophet Musaylimah and attained martyrdom on the battlefield of **[[al-Yamāmah]]** in 12 AH (*Subul al-Hudā*, 11:386; *al-Iṣābah*, 4:134).
+## Badr and Uḥud
+Ibn Shihāb, ʿUrwah and others name him among those present at Badr; Ibn Ḥibbān says he was not there.[^i4.133] His front tooth was knocked out on the day of Uḥud, and the Messenger of Allāh ﷺ ordered him to have a tooth of gold made.[^s12.208]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 109, 350, 357; vol. 11, p. 386; vol. 12, p. 73.
-2. Ibn Ḥajar al-ʿAsqalānī, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 133–134 (entry 4802).
+## Deputy and scribe
+When the Prophet ﷺ set out for [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]], he left ʿAbdullāh over [[al-Madīnah al-Munawwarah|Madīnah]] according to [[Ibn Isḥāq]]; Muḥammad b. ʿUmar says the deputy was [[ʿAbdullāh b. Rawāḥah]].[^s4.337] ʿAbdullāh is also counted among those who wrote for the Prophet ﷺ.[^s11.386]
+
+## His father at al-Muraysīʿ
+While the Muslims were at the water of [[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]], a man of the [[al-Muhājirūn|Muhājirūn]] and a man of the [[al-Anṣār|Anṣār]] quarrelled.[^s4.348] Ibn Ubayy said: "By Allāh, if we return to Madīnah the mightier will surely expel from it the meaner." [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked to strike off his head, and the Prophet ﷺ refused, saying: "Let people not say that Muḥammad kills his companions."[^bukh4905]
+
+ʿAbdullāh heard what ʿUmar had said and came to the Prophet ﷺ. He said that if the Prophet ﷺ wished to have his father killed, he should give the order to him, and he would bring him his father's head before the Prophet ﷺ rose from where he sat. Al-Khazraj knew, he said, that no man among them was more dutiful to his parents, and for a long time his father had taken food and drink only from his hand. He feared that another would be ordered to do it, that he would not be able to bear seeing his father's killer walking among the people, and that he would kill him and so enter the Fire; yet the Prophet's ﷺ pardon was better. The Prophet ﷺ answered: "I have not intended to kill him, nor ordered it, and we shall surely keep him good company as long as he is among us." ʿAbdullāh then said that the people of the town had agreed to crown his father before Allāh brought the Prophet ﷺ, and that there were people around his father who reminded him of matters over which Allāh had prevailed.[^s4.350]
+
+When the Prophet ﷺ reached Wādī al-ʿAqīq, ʿAbdullāh went ahead and watched the riders until his father came by. He made his father's camel kneel, set his foot on its foreleg and declared that his father would not enter until the Messenger of Allāh ﷺ gave him leave, so that he would know which was the mightier and which the meaner. Passers-by asked him how he could do this to his father. When the Prophet ﷺ came by, Ibn Ubayy was saying that he was meaner than children and women. The Prophet ﷺ told ʿAbdullāh to let his father go, and he did.[^s4.352]
+
+In [[al-Ṣāliḥī]]'s judgement, ʿAbdullāh's request is a shining proof among the signs of prophethood: the Arabs were the fiercest of people in tribal zeal, yet faith reached such a degree in them that a man would wish to kill his own father to draw near to Allāh and His Messenger.[^s4.357]
+
+## His father's death
+When Ibn Ubayy died, ʿAbdullāh came to the Messenger of Allāh ﷺ and asked for his shirt to shroud his father in, and asked him to pray over him and seek forgiveness for him. The Prophet ﷺ gave him the shirt[^bukh1269] and rose to pray. ʿUmar took hold of his garment and objected, and the Prophet ﷺ replied that Allāh had given him the choice. He prayed over him, and Allāh then sent down: "And never pray over any of them who dies, nor stand at his grave" ([[Sūrat al-Tawbah]] 9:84).[^bukh4670]
+
+## Death
+ʿAbdullāh was martyred at al-Yamāmah, in the fighting of the apostasy, in the year 12.[^i4.134] In [[Ibn Kathīr]]'s judgement, he was one of the chiefs of the Companions and their men of merit.[^b9.500]
+
+## Disputed points
+**The request to kill his father.** In one report, introduced with "it is said", he asked leave to kill his father and the Prophet ﷺ answered: "Rather, keep him good company."[^i4.133] In the version narrated by al-Ṭabarānī through ʿUrwah, the answer was: "Do not kill your father."[^i4.133b]
+
+**The gold replacement.** In a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, his front tooth was knocked out and the Prophet ﷺ ordered him to take a "nose" (*anf*) of gold, as the text is printed. Another route says that it was his nose that was struck, without mentioning ʿĀʾishah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers Ibn Mandah mistaken in saying that his nose was struck.[^i4.134]
+
+## References
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar
+- *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr
+
+[^i4.133]: *al-Iṣābah*, no. 4802 (4:133).
+[^i4.133b]: *al-Iṣābah*, no. 4802 (4:133), from al-Ṭabarānī.
+[^i4.134]: *al-Iṣābah*, no. 4802 (4:134).
+[^i8.70]: *al-Iṣābah*, no. 10996 (8:70), from Ibn Saʿd.
+[^s4.109]: *Subul al-Hudā*, 4:109.
+[^s4.337]: *Subul al-Hudā*, 4:337.
+[^s4.348]: *Subul al-Hudā*, 4:348.
+[^s4.350]: *Subul al-Hudā*, 4:350.
+[^s4.352]: *Subul al-Hudā*, 4:352.
+[^s4.357]: *Subul al-Hudā*, 4:357.
+[^s11.386]: *Subul al-Hudā*, 11:386.
+[^s12.208]: *Subul al-Hudā*, 12:208, from Abū Nuʿaym.
+[^bukh1269]: *Ṣaḥīḥ al-Bukhārī*, no. 1269.
+[^bukh4670]: *Ṣaḥīḥ al-Bukhārī*, no. 4670.
+[^bukh4905]: *Ṣaḥīḥ al-Bukhārī*, no. 4905.
+[^b9.500]: *al-Bidāyah wa-l-Nihāyah*, 9:500.
