@@ -1777,3 +1777,31 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Thumāmah b. Uthāl
 - 2026-12-23 · verify · I3.471.02–06 — al-Wāqidī places the capture after al-ʿAlāʾ's mission of Rajab 9, against al-Muḥarram 6 (*Subul* 6:71); reading taken: both given, neither preferred, year tag `6-ah` removed
 - 2026-12-23 · verify · I3.471.04 — «لا تصل إليه أبدا» does not say whom al-ʿAlāʾ will never reach; reading taken: quoted as "You will never reach him"
+
+## ʿAbdullāh b. ʿAbbās
+
+- 2026-12-23 · ledger · I4.125.02 — the chain prints «يسر بن سعيد»; reading taken: as printed (Yusr b. Saʿīd)
+- 2026-12-23 · ledger · I4.125.03 — the chain prints «زكريا بن عامر- هو الشعبي»; reading taken: a note names only al-Shaʿbī
+- 2026-12-23 · ledger · I4.126.04 — ʿAlī's saying prints «إلى الغيث» (rain), where the sense suggests another word; reading taken: rendered as printed
+- 2026-12-23 · ledger · I4.127.11 — «في العضل» may stand for «المعضل»; reading taken: left as al-ʿaḍl, a note does not explain it
+- 2026-12-23 · rewrite · S11.121.09 — Abū ʿUmar judges "the first" age sound without saying which; reading taken: verdict not reported
+- 2026-12-23 · rewrite · I4.131.03 — "they agreed" on the year 68 against other years listed on the same page; reading taken: 68 given as the majority's sound view
+- 2026-12-23 · rewrite · S11.133.01 — «علي البحار» may be a misprint; reading taken: the note writes ʿAlī without the epithet
+- 2026-12-23 · ledger · I4.130.04 — the speaker of «مات رباني هذه الأمة» is not named in the text (manuscript A: Ibn al-Ḥanafiyyah); reading taken: no speaker named
+- 2026-12-23 · ledger · I4.130.05 — the print has «نصلي عليه ابن الحنفية»; reading taken: Ibn al-Ḥanafiyyah prayed over him
+- 2026-12-23 · ledger · I4.131.03 — «واتفقوا» on death at al-Ṭāʾif in 68, on the same page as views of 65 and 67; reading taken: 68 is given as the sound view of the majority, with the other years, and no agreement on the year is claimed
+- 2026-12-23 · ledger · S11.121.07 — reports of his age at the Prophet's ﷺ death differ (ten, thirteen, fifteen), and «ختن» is printed; reading taken: all kept, «ختن» as circumcised
+- 2026-12-23 · ledger · S11.121.09 — «وصحح أبو عمر الأول» does not say which is "the first"; reading taken: left unspecified
+- 2026-12-23 · ledger · S11.122.02 — the print has «تخالفت» (likely «تحالفت»); reading taken: a note does not use the clause
+- 2026-12-23 · ledger · S11.124.13 — «وكان يتجه نجدا غربا» is unintelligible; reading taken: not used
+- 2026-12-23 · ledger · S11.126.11 — the third objection prints «مجير نفسه» and the answers break off (S11.127.01); reading taken: only what is legible, and no number of those who returned
+- 2026-12-23 · verify · S11.127.01 — «فإن مقاتلهم لخلع الطاعة» is broken and can be read two ways; reading taken: the answer concerned a casting off of obedience, without saying who fought whom
+- 2026-12-23 · verify · S11.126.16 — that some Khawārij turned back is stated only in the section heading, not in the report as printed; reading taken: stated, with no number
+- 2026-12-23 · ledger · S11.127.02 — the section heading and report print «يغزي», «أقوى» for «يقرئ», «أقرئ»; reading taken: taught recitation, as al-Bukhārī (K6830.01)
+- 2026-12-23 · ledger · S11.129.07 — the chain prints «عن أبي هريرة … عن أبي بريدة», and the report «أماضي»; reading taken: a note names no narrator, "take a case to him"
+- 2026-12-23 · ledger · S11.131.05 — «بداوية», and in S11.131.06 «الحوخة», «القتيبة», are garbled; reading taken: forelock for the first, the others not used
+- 2026-12-23 · ledger · K4665.05 — the closing words («برز يمشي القدمية … لوى ذنبه») are glossed only by the names meant; reading taken: rendered literally, a note does not interpret them
+- 2026-12-23 · ledger · B12.112.01 — «وأمهم زرعة بنت مسرح» may or may not cover al-ʿAbbās and ʿAlī; reading taken: Zurʿah is named as mother only of Muḥammad, al-Faḍl, ʿAbdullāh and Lubābah
+- 2026-12-23 · verify · K977.01 — «لولا مكاني من الصغر ما شهدته» can be read two ways; reading taken: the note says only that he attended the festival prayer while still young
+- 2026-12-23 · fix · S 11:121 (S11.121.09) — Abū ʿUmar's «الأول» is thirteen or ten, but not al-Muḥibb al-Ṭabarī's fifteen; reading taken: the note says Abū ʿUmar judged another of these ages sound
+- 2026-12-23 · fix · B 12:110 — ledger has no entry for «وكان عمره يوم مات ثنتين وسبعين سنة … والأول أصح»; reading taken: the note gives 71 as judged strongest (I 4:131) and 72 as judged sounder (B 12:110)
