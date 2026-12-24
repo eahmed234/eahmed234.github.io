@@ -350,3 +350,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 01:50	Shuqrān	1	48	0	1	1	0	0	fixed
 2026-12-24 01:52	Umm Maʿbad	1	85	0	0	-	-	-	clean
 2026-12-24 01:53	al-Akhnas b. Sharīq	1	78	0	0	-	-	-	clean
+2026-12-24 01:52	Nuʿaym b. Masʿūd	1	62	1	1	2	0	0	fixed, re-audit
+2026-12-24 01:54	Nuʿaym b. Masʿūd	2	72	0	1	1	0	0	passed, fixed

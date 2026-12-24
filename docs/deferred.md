@@ -2337,3 +2337,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Akhnas b. Sharīq
 - 2026-12-24 · ledger · I1.192.01 — the lineage prints «عبد العزى», where the editors' note at *Subul* 6:42 has «عبد العزيز»; reading taken: ʿAbd al-ʿUzzā, as in the *al-Iṣābah* matn
 - 2026-12-24 · ledger · I1.192.06 — how much of the preceding account «ذكره أبو موسى عن ابن شاهين» covers is not marked; reading taken: the byname, Islam and death stated with no speaker named
+
+## Nuʿaym b. Masʿūd
+
+- 2026-12-24 · ledger · I6.363.05 — the print has «روى عنه والداه: سلمة، وزينب» ("his two parents"), apparently for «ولداه»; reading taken: Salamah and Zaynab narrated from him; Salamah is his son by the chain on the same page, Zaynab's relation is not stated
+- 2026-12-24 · rewrite · S4.384.01 — who sent the Prophet ﷺ the call to peace with the return of Banū al-Naḍīr («فإنهم قد أرسلوا إلي») is not named in the sentence; reading taken: he "had received a call", no sender named
+- 2026-12-24 · verify · S 4:312 — the gloss naming Nuʿaym in Āl ʿImrān 173 stands in a passage of the Ḥamrāʾ al-Asad chapter that also speaks of the appointment at Badr the next year, so which occasion the verse belongs to is not clear; reading taken: the note names no occasion
+- 2026-12-24 · fix · S 4:383–384 — ledger has no entry for Nuʿaym's report to the Prophet ﷺ of the messages between Quraysh and Qurayẓah, which precedes «فإنهم قد أرسلوا إلي»; reading taken: the note now gives that report and then quotes "They have sent to me" without naming the sender (supersedes the "had received a call" reading above)
