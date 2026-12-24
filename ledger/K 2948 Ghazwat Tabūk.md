@@ -2,7 +2,7 @@
 
 - pages read: K 2948, 3706, 4417, 4418, 4419, 4422, 4423; M 706, 1392, 1649 (the second report, no. 8 in the book), 2404.
 - taḥqīq: Muslim's editor's notes ledgered only where they bear on the subject (the gloss of the spring and of Wādī al-Qurā).
-- feeds: Ghazwat Tabūk, Ṭalḥah b. ʿUbaydillāh, ʿAbdullāh b. ʿUmar, Kaʿb b. Mālik, Abū Mūsā al-Ashʿarī
+- feeds: Ghazwat Tabūk, Ṭalḥah b. ʿUbaydillāh, ʿAbdullāh b. ʿUmar, Kaʿb b. Mālik, Abū Mūsā al-Ashʿarī, Hilāl b. Umayyah
 - skipped: isnāds; K 2, K 3082 and K 6718 (not about this subject); M 1649 reports that do not name the Army of Hardship; the part of M 1392 about the Anṣār's houses; the part of M 2404 not about Tabūk (Muʿāwiyah's question, Khaybar, the verse of mubāhalah); Muslim's editor's long note on «أنت مني بمنزلة هارون» (Shīʿī and Muʿtazilī positions).
 - unsettled: none.
 

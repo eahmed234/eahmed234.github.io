@@ -2281,3 +2281,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · K3813.11, M2484.11 — the print does not say who states that the man is ʿAbdullāh b. Salām; reading taken: no speaker named
 - 2026-12-24 · ledger · K3813.07 — «فقيل له: ارقه» in a first-person account (Muslim: «فقيل لي»); reading taken: "he was told", as printed
 - 2026-12-24 · rewrite · S3.379.02 with I4.102.02 — *Subul* prints «حليف القواقل», *al-Iṣābah* «القوافل»; reading taken: the note says "al-Qawāqil" and its footnote gives the other print
+
+## Hilāl b. Umayyah
+- 2026-12-24 · rewrite · I8.118.01 — the entry of Khawlah bint ʿĀṣim makes her the wife accused in the liʿān but prints the husband as «بلال بن أمية», and S5.476.13 names a Khawlah bint ʿĀṣim as his wife at Tabūk; reading taken: she is named only as his wife at Tabūk, the liʿān wife left unnamed
