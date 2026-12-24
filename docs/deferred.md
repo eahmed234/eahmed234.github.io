@@ -1683,6 +1683,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.465.08–09, 11 — the Dūlābī report reads as abridged (a sentence of ʿAlī's without its main clause, «فأخذا شأنها»); reading taken: rendered literally, no motive supplied
 - 2026-12-24 · ledger · I8.466.02–03 — the subject of «وأخرج» and «وساق» is not named (Ibn Saʿd is the last named), and the two differ on who led the funeral prayer; reading taken: passive, both reports kept
 - 2026-12-24 · ledger · I8.464.01 — the entry stands under «القسم الرابع», though it says she was born in the Prophet's ﷺ time; reading taken: nothing said of the section
+- 2026-12-24 · ledger · B8.267.01, B8.270.01, B8.272.01 — the client she narrated from is called Ṭahmān or Dhakwān, Kaysān, and Hurmuz, and one report names her or Fāṭimah bint ʿAlī; reading taken: each report as printed, the doubt kept
+- 2026-12-24 · ledger · B11.126.01 — no narrator for her words on the dawn prayer is shown on the pages read; reading taken: stated as on the page, no one named
 - 2026-12-23 · verify · S11.41.07 — al-Dūlābī's report from Asmāʾ bint ʿUmays on Fāṭimah's outfit at her marriage to ʿAlī has the same conflict with her stay in al-Ḥabashah; reading taken: the note leaves it out
 
 ## Khubayb b. ʿAdī
