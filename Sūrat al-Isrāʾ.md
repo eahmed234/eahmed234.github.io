@@ -30,15 +30,15 @@ Sūrat al-Isrāʾ, also called Sūrat Banī Isrāʾīl and Sūrat Subḥān,[^bu
 
 ## Among the sūrahs
 
-[[ʿAbdullāh b. Masʿūd]] ﵁ counted Banī Isrāʾīl, al-Kahf and Maryam "among the first noble ones" and of his old possessions,[^bukh4708] that is, among what he had memorised long ago.[^s3.4] It is linked with the sūrah before it, al-Naḥl, in more than one way. Al-Rāzī and al-Nasafī noted that al-Naḥl ends by commanding the Prophet ﷺ to call to the way of his Lord and to be patient, and al-Suyūṭī that where al-Naḥl ends with the Sabbath, this sūrah explains the law of the people of the Sabbath.[^s3.4]
+[[ʿAbdullāh b. Masʿūd]] ﵁ counted Banī Isrāʾīl, al-Kahf and Maryam "among the first noble ones" and of his old possessions,[^bukh4708] that is, among what he had memorised long ago.[^s3.4] It is linked with the sūrah before it, al-Naḥl, in more than one way. Al-Rāzī and al-Nasafī noted that al-Naḥl mentions al-Khalīl ﵊ and commands the following of his religion, while this sūrah mentions those who truly followed it, and that al-Naḥl ends by commanding the Prophet ﷺ to call to the way of his Lord and to be patient, endurance being among the things that lead to adornment, such as what is mentioned at the opening of this sūrah. Abū Ḥayyān explained that the schemes he was to bear included calling him a liar, and that Allāh followed this with his honour and high rank. Al-Suyūṭī saw a further link: where al-Naḥl ends with the Sabbath, this sūrah explains the law of the people of the Sabbath.[^s3.4]
 
-Ibn ʿAbbās is reported to have said that the whole of the Torah is in fifteen verses of Banī Isrāʾīl.[^s3.4][^s3.5] The sūrah mentions the disobedience and corruption of the Children of Israel and the destruction of their mosque, then the attempt to unsettle the Prophet ﷺ and expel him from [[al-Madīnah al-Munawwarah|al-Madīnah]], and the question put to him about the spirit.[^s3.5]
+Ibn ʿAbbās is reported to have said that the whole of the Torah is in fifteen verses of Banī Isrāʾīl.[^s3.4][^s3.5] The sūrah mentions the disobedience and corruption of the Children of Israel and the destruction of their mosque, then their provoking of the Prophet ﷺ and their wish to expel him from [[al-Madīnah al-Munawwarah|al-Madīnah]], and their asking him about the spirit.[^s3.5]
 
 ## The night journey (17:1)
 
 The first verse reads «سبحان الذي أسرى بعبده ليلا من المسجد الحرام إلى المسجد الأقصى», "Glorified is He who took His servant by night from al-Masjid al-Ḥarām to al-Masjid al-Aqṣā".[^s3.4] It is said to have come down because the Prophet ﷺ was called a liar when he spoke of [[al-Isrāʾ wal-Miʿrāj|the night journey]].[^s3.4] He related: "When [[Quraysh]] called me a liar, I stood in the Ḥijr, and Allāh showed me Bayt al-Maqdis, and I began telling them of its signs while looking at it."[^bukh4710]
 
-The Muslims are agreed that the "servant" is Muḥammad ﷺ.[^s3.10] Al-Rāzī drew from the word that the journey was made with his body, since "servant" denotes body and spirit together.[^s3.12] It is agreed that al-Masjid al-Aqṣā is the mosque of Bayt al-Maqdis, called "the farthest" for its distance from al-Masjid al-Ḥarām.[^s3.17] When [[Ṭalḥah b. ʿUbaydillāh]] ﵁ asked the meaning of *subḥān Allāh*, the word with which the sūrah opens, the Prophet ﷺ is reported to have said: "The exalting of Allāh above every evil."[^s3.6]
+The Muslims are agreed that the "servant" is Muḥammad ﷺ.[^s3.10] Al-Rāzī drew from the word that the journey was made with his body, since "servant" denotes body and spirit together.[^s3.12] It is agreed that al-Masjid al-Aqṣā is the mosque of Bayt al-Maqdis; it was called "the farthest" for its distance from al-Masjid al-Ḥarām, or, according to al-Zamakhsharī, because there was no mosque beyond it.[^s3.17] When [[Ṭalḥah b. ʿUbaydillāh]] ﵁ asked the meaning of *subḥān Allāh*, the word with which the sūrah opens, the Prophet ﷺ is reported to have said: "The exalting of Allāh above every evil."[^s3.6]
 
 ## The vision and the cursed tree (17:60)
 
@@ -48,7 +48,7 @@ When the Prophet ﷺ told of his journey, he was accused of sorcery, and the ver
 
 Leading men of Quraysh gathered behind the Kaʿbah and sent for the Prophet ﷺ. They offered him wealth, rank and kingship, and when he refused they asked him for rivers, for gardens and treasures, and for the sky to fall on them in pieces.[^s2.338][^s2.339][^s2.340] ʿAbdullāh b. Abī Umayyah, the son of his paternal aunt, swore that he would not believe in him until he took a ladder to the sky and came back with a written sheet and four angels to testify for him; he accepted Islam later.[^s2.340] Verses 90 to 93 came down about what he had said, from "We will not believe you until you make a spring gush forth for us from the earth".[^s2.342]
 
-The people of Makkah also asked that [[al-Ṣafā]] be turned to gold and the mountains moved away so that they could farm. Jibrīl offered this on the condition that whoever disbelieved afterwards would be punished as no one else had been, or else that the Prophet ﷺ bear with them; he chose to bear with them, and Allāh sent down: "Nothing prevented Us from sending the signs except that the earlier peoples denied them" (17:59).[^s2.343][^s2.344] A report from [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ places a similar demand, that the rock beneath him be made gold, at the time of his first public warning on Abū Qubays.[^s2.343]
+The people of Makkah also asked that [[al-Ṣafā]] be turned to gold and the mountains moved away so that they could farm. Jibrīl offered this on the condition that whoever disbelieved afterwards would be punished as no one else had been, or else, if the Prophet ﷺ wished, that the door of repentance and mercy be opened to them; he chose the door of mercy. In another report the choice was to be patient with them, and he chose patience. Allāh then sent down: "Nothing prevented Us from sending the signs except that the earlier peoples denied them" (17:59).[^s2.343][^s2.344] A report from [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ places a similar demand, that the rock beneath him be made gold, at the time when, commanded to warn his closest kin, he called out from Abū Qubays.[^s2.343] Two of the narrators of this report are graded weak by most critics.[^s2.343n]
 
 ## The question about the spirit (17:85)
 
@@ -60,7 +60,7 @@ The two accounts may be reconciled by supposing that the verse came down twice; 
 
 ## Recitation in prayer (17:110)
 
-Ibn ʿAbbās ﵄ said that the verse "Do not be loud in your prayer, nor quiet in it" came down while the Prophet ﷺ was in hiding in [[Makkah al-Mukarramah|Makkah]]. When he led his Companions in prayer he raised his voice with the Qurʾān, and the polytheists, hearing it, reviled the Qurʾān, the One who sent it down and the one who brought it. He was told not to recite so loudly that they would hear and revile it, nor so quietly that his Companions could not hear, but to take a way between.[^bukh4722][^musl446] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that it came down about supplication.[^bukh4723][^musl447]
+Ibn ʿAbbās ﵄ said that the verse "Do not be loud in your prayer, nor quiet in it" came down while the Prophet ﷺ was in hiding in [[Makkah al-Mukarramah|Makkah]]. When he led his Companions in prayer he raised his voice with the Qurʾān, and the polytheists, hearing it, reviled the Qurʾān, the One who sent it down and the one who brought it. He was told not to recite so loudly that they would hear and revile it, nor so quietly that his Companions could not hear, but to take a way between.[^bukh4722][^musl446] In a fuller wording, the polytheists also scattered from him, and whoever wished to hear some of his recitation had to listen by stealth for fear of them; a middle voice would let both his Companions and such listeners benefit.[^s2.351] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that it came down about supplication.[^bukh4723][^musl447]
 
 It is also reported that the Prophet ﷺ had letters headed "In the name of Allāh" until the words of this verse, "Call upon Allāh or call upon al-Raḥmān", came down, and then wrote "In the name of Allāh, al-Raḥmān, al-Raḥīm".[^s11.364]
 
@@ -76,7 +76,7 @@ It is reported that Jews told the Prophet ﷺ to go to al-Shām, the land of the
 
 ## The conquest of Makkah (17:81)
 
-When the Prophet ﷺ entered Makkah on the day of [[Fatḥ Makkah|the Conquest]] there were three hundred and sixty idols around the House. He struck them with a stick, reciting: "Truth has come and falsehood has vanished."[^bukh4287][^musl1781]
+When the Prophet ﷺ entered Makkah on the day of [[Fatḥ Makkah|the Conquest]] there were three hundred and sixty idols around the House. He jabbed at them with a stick, reciting: "Truth has come and falsehood has vanished."[^bukh4287][^musl1781]
 
 ## References
 
@@ -105,10 +105,12 @@ When the Prophet ﷺ entered Makkah on the day of [[Fatḥ Makkah|the Conquest]]
 [^s2.340]: *Subul al-Hudā*, 2:340.
 [^s2.342]: *Subul al-Hudā*, 2:342, from Ibn Isḥāq.
 [^s2.343]: *Subul al-Hudā*, 2:343, from Abū Yaʿlā and Abū Nuʿaym (al-Zubayr) and from Aḥmad, al-Nasāʾī and al-Ḥākim (Ibn ʿAbbās).
+[^s2.343n]: *Subul al-Hudā*, 2:343 n. 2 (taḥqīq), quoting al-Haythamī.
 [^s2.344]: *Subul al-Hudā*, 2:344.
 [^s2.345]: *Subul al-Hudā*, 2:345.
 [^s2.346]: *Subul al-Hudā*, 2:346.
 [^s2.350]: *Subul al-Hudā*, 2:350.
+[^s2.351]: *Subul al-Hudā*, 2:351, from Saʿīd b. Manṣūr, Aḥmad, al-Bukhārī, Muslim, Ibn Isḥāq and Ibn Jarīr.
 [^s3.4]: *Subul al-Hudā*, 3:4, from Abū Ḥayyān, al-Suyūṭī and others.
 [^s3.5]: *Subul al-Hudā*, 3:5.
 [^s3.6]: *Subul al-Hudā*, 3:6, from al-Ḥākim.
