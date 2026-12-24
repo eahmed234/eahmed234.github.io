@@ -1980,3 +1980,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.113.02 — the "ten" most generous Arabs come to eleven names as printed; reading taken: the names as printed, with the count given as the page's saying
 - 2026-12-23 · ledger · S11.113.04 — it is not marked whether «قلت: ليس في هؤلاء … أجود» is Abū ʿUmar's or al-Ṣāliḥī's; reading taken: no speaker named
 - 2026-12-23 · ledger · S11.113.09 — «العيلة تكافئين عليها» does not construe and may be a misprint; reading taken: only "I am their guardian in this world and the Hereafter" is used
+- 2026-12-23 · ledger · M2427.02 — the words «فحملنا وتركك» after «نعم» name no speaker in the print; reading taken: the matn as printed, with the editor's note (M2427.03) that Ibn Jaʿfar said them, cited as taḥqīq
