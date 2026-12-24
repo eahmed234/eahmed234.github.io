@@ -33,7 +33,7 @@ Mālik had no child other than Fihr.[^s1.284] Fihr's mother was Jandalah bint ʿ
 
 ## Sayings
 
-Among his wise sayings is: «رب صورة تخالف المخبرة، قد غرت بجمالها، واختبر قبيح أفعالها فاحذر الصور، واطلب الخبر». It warns that many an outward form is at odds with what is found on trial and has deceived by its beauty, and it closes with the advice to beware of forms and to seek knowledge of what lies within.[^s1.284]
+Among his wise sayings is: «رب صورة تخالف المخبرة، قد غرت بجمالها، واختبر قبيح أفعالها فاحذر الصور، واطلب الخبر». It closes with the advice to beware of forms and to seek knowledge of what lies within.[^s1.284]
 
 ## References
 

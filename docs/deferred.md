@@ -2503,3 +2503,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.280.01 — «وكان رئيس أهل مكة» after Jandalah's nasab does not say which man is meant; reading taken: "he", unnamed
 - 2026-12-24 · ledger · S1.284.03 — «عرابة» is not vowelled; reading taken: ʿArābah
 - 2026-12-24 · verify · I8.409.01, I1.412 — `Anas b. Mālik.md` (father, body) and `al-Barāʾ b. Mālik.md` link [[Mālik b. al-Naḍr]] for the father of Anas, a namesake of the Prophet's ﷺ ancestor; reading taken: this note says nothing of him; those two notes not edited, their links still to be removed
+- 2026-12-24 · fix · S1.284.05 — the sense of «واختبر قبيح أفعالها» within the saying is not certain; reading taken: the saying quoted as printed, only its closing advice given in English
