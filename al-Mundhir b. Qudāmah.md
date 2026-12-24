@@ -34,9 +34,9 @@ He was al-Mundhir b. Qudāmah b. ʿArfajah b. Kaʿb b. al-Naḥḥāṭ b. Kaʿb
 
 ## Badr and Banū Qaynuqāʿ
 
-[[Ibn Isḥāq]], [[Mūsā b. ʿUqbah]], Ibn al-Kalbī and others named him among those present at Badr.[^i6.172]
+He was among those present at Badr.[^i6.172][^s4.119]
 
-In the [[Ghazwat Banī Qaynuqāʿ|campaign against Banū Qaynuqāʿ]], in Shawwāl 2 AH,[^s4.179] the tribe submitted to the judgement of the Messenger of Allāh ﷺ after a siege of fifteen nights. He ordered that they be bound, and appointed al-Mundhir over their binding.[^s4.180] [[al-Wāqidī]] likewise mentioned that al-Mundhir was over their captives.[^i6.172]
+In the [[Ghazwat Banī Qaynuqāʿ|campaign against Banū Qaynuqāʿ]], in Shawwāl 2 AH,[^s4.179] the tribe submitted to the judgement of the Messenger of Allāh ﷺ after a siege of fifteen nights. He ordered that they be bound, and appointed al-Mundhir over their binding.[^s4.180] Al-Mundhir was over their captives.[^i6.172]
 
 ## The entry under al-Mundhir b. ʿArfajah
 
@@ -47,7 +47,8 @@ Abū ʿUmar entered a man of Badr named al-Mundhir b. ʿArfajah separately, afte
 - Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah* (Beirut, 1415/1995).
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād* (Beirut, 1414/1993).
 
-[^i6.172]: *al-Iṣābah*, no. 8243 (6:172).
+[^i6.172]: *al-Iṣābah*, no. 8243 (6:172); his presence at Badr from Ibn Isḥāq, Mūsā b. ʿUqbah, Ibn al-Kalbī and others, his charge of the captives from al-Wāqidī.
 [^i6.302]: *al-Iṣābah*, no. 8648 (6:302).
+[^s4.119]: *Subul al-Hudā*, 4:119.
 [^s4.179]: *Subul al-Hudā*, 4:179.
 [^s4.180]: *Subul al-Hudā*, 4:180.
