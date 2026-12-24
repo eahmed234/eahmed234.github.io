@@ -2087,3 +2087,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-24 · rewrite · I1.682.04, S11.350.02 — the second nisbah is printed «اللهي» in *al-Iṣābah* and «أحد بني المهلب» (vocalised «بفتح الميم وسكون الهاء») in *Subul*; either may be a misprint; reading taken: "al-Lihī" as printed in *al-Iṣābah*, the *Subul* affiliation left out
 - 2026-12-24 · rewrite · I1.682.02 — no page dates al-Ḥārith's death; the year 8 is that of the expedition sent afterwards; reading taken: no death date and no `8-ah` tag
+
+## Hishām b. al-ʿĀṣ
+
+- 2026-12-24 · ledger · I6.423.13 — «وكذا قال ابن سعد، وابن أبي حاتم، وأبو زرعة» does not say what they agreed on (al-Yarmūk, or the story); reading taken: "so too said", nothing more specified
+- 2026-12-24 · ledger · I6.423.10 — the report through ʿAmr b. Shuʿayb from his grandfather does not name the narrator or "my brother"; reading taken: neither is named
+- 2026-12-24 · ledger · I6.424.07 — whether al-Umawī of no. 8986 م is this man (ʿAdī b. Kaʿb's entry has "al-Sahmī" in a like story) is not settled; reading taken: both statements recorded, no identification
