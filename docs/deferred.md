@@ -2951,6 +2951,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S8.252.01 — the sentence after Makḥūl's opinion («على أن الخطاب خطاب مواجهة…») is unclear in the print; reading taken: only the opinion and the verse it rests on are stated
 - 2026-12-24 · rewrite · S 3:320, 7:14 — al-Nisāʾ 97 and 113 are quoted as proofs of the merit of Madīnah and of the Prophet's ﷺ knowledge, not as occasions; reading taken: left out of the note
 - 2026-12-24 · verify · S8.252.02 — «على أنها مشروعة بعده» could mean after him (the Prophet ﷺ) or after al-Khandaq, named in the line before; reading taken: "remained prescribed after the Prophet ﷺ", as the contrast with Makḥūl's view indicates
+- 2026-12-24 · fix · S 3:179, 8:252, 5:38 — 3:179 puts the coming down of «آية الخوف» in year 2 (in a passage on the shortening, so it may mean 4:101 and not 4:102); 8:252 has a report from Jābir through Ibn Lahīʿah that the prayer of fear was in year 7; neither is set against the al-Ḥudaybiyah account of 4:102; reading taken: note unchanged, the account of that day as on 5:38, claiming no first time and no year
 
 ## Banū ʿAbd al-Dār
 - 2026-12-24 · verify · S4.194.52 / B11.602.62 — *Subul* has Ḥamzah kill ʿUthmān b. Abī Ṭalḥah at Uḥud; *al-Bidāyah* counts Shaybah's father among those ʿAlī killed; reading taken: Ḥamzah, with "another report counts ʿUthmān among those killed by ʿAlī"
