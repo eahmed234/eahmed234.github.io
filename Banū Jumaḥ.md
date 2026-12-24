@@ -30,13 +30,13 @@ Banū Jumaḥ were a clan of [[Quraysh]].[^s2.438][^s11.369] Among them were [[U
 
 ## Lineage and place in Quraysh
 
-The clan's men traced their descent to Jumaḥ; ʿUthmān, for example, was the son of Maẓʿūn b. Ḥabīb b. Wahb b. Ḥudhāfah b. Jumaḥ.[^i4.381] Together with [[Banū ʿAbd al-Dār|ʿAbd al-Dār]], [[Banū Makhzūm|Makhzūm]] and [[Banū Sahm|Sahm]], Jumaḥ belonged to the group of clans called al-Aḥlāf. When a trader of Zubayd appealed to al-Aḥlāf against al-ʿĀṣ b. Wāʾil, who had withheld his due, they refused to help him and drove him off.[^s2.154] When Quraysh [[Tajdīd al-Kaʿbah|rebuilt the Kaʿbah]], its back fell to Jumaḥ and Sahm.[^s2.170]
+The clan's men traced their descent to Jumaḥ b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy; ʿUthmān, for example, was the son of Maẓʿūn b. Ḥabīb b. Wahb b. Ḥudhāfah b. Jumaḥ.[^s2.307][^i4.381] Together with [[Banū ʿAbd al-Dār|ʿAbd al-Dār]], [[Banū Makhzūm|Makhzūm]] and [[Banū Sahm|Sahm]], Jumaḥ belonged to the group of clans called al-Aḥlāf. When a trader of Zubayd appealed to al-Aḥlāf against al-ʿĀṣ b. Wāʾil, who had withheld his due, they refused to help him and rebuked him.[^s2.154] When Quraysh [[Tajdīd al-Kaʿbah|rebuilt the Kaʿbah]], its back fell to Jumaḥ and Sahm.[^s2.170]
 
 ## Persecution of the early Muslims
 
-Bilāl was born among some of Banū Jumaḥ.[^i1.456] Umayyah b. Khalaf would take him out in the midday heat, throw him on his back in the valley of Makkah and have a great rock put on his chest.[^s2.357] Waraqah b. Nawfal would turn to Umayyah and the men of Jumaḥ who were doing this and swear that if they killed Bilāl he would make of him a place of mercy (*ḥanān*). [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, whose house was among Banū Jumaḥ, passed while they were torturing him.[^s2.358] He reproached Umayyah, and Bilāl passed to Abū Bakr, who freed him.[^s2.358]
+Bilāl was born among some of Banū Jumaḥ.[^i1.456] Umayyah b. Khalaf would take him out in the midday heat, throw him on his back in the valley of Makkah and have a great rock put on his chest.[^s2.357] Waraqah b. Nawfal would turn to Umayyah and the men of Jumaḥ who were doing this and swear that if they killed Bilāl he would make of him a place of mercy (*ḥanān*). [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, whose house was among Banū Jumaḥ, passed while they were torturing him. He reproached Umayyah, gave him a slave of his own in exchange for Bilāl, and freed Bilāl.[^s2.358]
 
-[[Abū Fukayhah]] ﵁, a slave of Ṣafwān b. Umayyah, accepted Islam when Bilāl did. Umayyah tied a rope to his leg and had him dragged on the burning ground, and when he began strangling him, Ubayy urged him to add to the torment.[^s2.360]
+[[Abū Fukayhah]] ﵁, a slave of Ṣafwān b. Umayyah, accepted Islam when Bilāl did. Umayyah tied a rope to his leg, had him dragged and then thrown on the burning ground, and when he began strangling him, Ubayy urged him to add to the torment. Abū Bakr later bought Abū Fukayhah and freed him.[^s2.360]
 
 When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ accepted Islam, he asked who among Quraysh was the greatest carrier of talk, was told that it was Jamīl b. Maʿmar al-Jumaḥī, and went to tell him.[^s2.374]
 
@@ -51,25 +51,27 @@ The men of Jumaḥ listed among the emigrants of the [[al-Hijrah ilā al-Ḥabas
 - Sufyān b. Maʿmar b. Ḥabīb and his sons Jābir, Junādah and Khālid;[^s2.397][^s2.399][^s2.400]
 - ʿUthmān b. Rabīʿah and his son Nubayh.[^s2.403][^s2.406]
 
-ʿUthmān b. Maẓʿūn, his brothers and his son al-Sāʾib were present at [[Ghazwat Badr al-Kubrā|Badr]].[^s11.186] ʿUthmān was the first of the [[al-Muhājirūn|Muhājirūn]] to die in [[al-Madīnah al-Munawwarah|al-Madīnah]] and the first of them to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i4.382] The Prophet ﷺ later sent Qudāmah to al-Mundhir b. Sāwā.[^s11.369] Through Zaynab bint Maẓʿūn the clan was the maternal kin of [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ and [[ʿAbdullāh b. ʿUmar]] ﵄.[^i4.155][^s11.184]
+ʿUthmān b. Maẓʿūn, his brothers and his son al-Sāʾib were present at [[Ghazwat Badr al-Kubrā|Badr]].[^s11.186] ʿUthmān was the first of the [[al-Muhājirūn|Muhājirūn]] to die in [[al-Madīnah al-Munawwarah|al-Madīnah]] and the first of them to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i4.382] The Prophet ﷺ later sent Qudāmah to al-Mundhir b. Sāwā.[^s11.369] The clan was the maternal kin of [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂, whose mother was Zaynab bint Maẓʿūn,[^s11.184] and of [[ʿAbdullāh b. ʿUmar]] ﵄: Qudāmah was the maternal uncle of both.[^s11.369]
 
 ## War with the Prophet ﷺ
 
-Umayyah was reluctant to march to Badr, but went, and was killed there.[^bukh3950][^s4.46] [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, his friend from Makkah, tried to protect him, but Bilāl saw him and called a band of the [[al-Anṣār|Anṣār]] against him.[^bukh2301] Ubayy was taken captive at Badr and ransomed; he had sworn to kill the Prophet ﷺ, who wounded him with a spear at [[Ghazwat Uḥud|Uḥud]], and he died of the wound.[^s4.208]
+Umayyah was reluctant to march to Badr, but went, and was killed there.[^bukh3950][^s4.46] [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ had a written agreement with Umayyah that each would guard the other's people, Umayyah in Makkah and he in al-Madīnah. At Badr he tried to protect Umayyah, but Bilāl saw him and called a band of the [[al-Anṣār|Anṣār]], who killed him.[^bukh2301]
 
-Among the Jumaḥī prisoners of Badr was Wahb b. ʿUmayr b. Wahb.[^s4.72] His father ʿUmayr agreed with Ṣafwān to kill the Prophet ﷺ: Ṣafwān undertook to pay his debt and support his dependants, and gave him a mount and a poisoned sword.[^i4.603][^s4.72] ʿUmayr instead accepted Islam, and Ṣafwān swore never to speak to him or benefit him.[^i4.604]
+Ubayy was taken captive at Badr. When he was ransomed he swore to kill the Prophet ﷺ; it is also said that he used to say this to him at Makkah before the [[al-Hijrah ilā al-Madīnah|Hijrah]]. The Prophet ﷺ wounded him with a spear at [[Ghazwat Uḥud|Uḥud]], and he died of the wound on the way back.[^s4.208]
 
-Ṣafwān was among those who urged [[Abū Sufyān b. Ḥarb|Abū Sufyān]] to spend the wealth of the caravan on war against the Prophet ﷺ.[^s4.182] At Uḥud he commanded the foot soldiers of the polytheists, though it is also said that [[ʿAmr b. al-ʿĀṣ]] did.[^s4.191]
+Among the Jumaḥī prisoners of Badr was Wahb b. ʿUmayr b. Wahb.[^s4.72] His father ʿUmayr agreed with Ṣafwān to kill the Prophet ﷺ: Ṣafwān undertook to pay his debt and support his dependants, equipped him for the journey, and had ʿUmayr's sword polished and poisoned.[^i4.603][^s4.72] ʿUmayr instead accepted Islam, and Ṣafwān swore never to speak to him or benefit him. ʿUmayr returned to Makkah and called its people to Islam, and many accepted it through him.[^i4.604]
 
-Another man of the clan, Abū ʿAzzah al-Jumaḥī, had been shown favour at Badr. He was seized again on the expedition of [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] and asked to be excused. The Prophet ﷺ refused to let him boast in Makkah that he had deceived Muḥammad twice, and had [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ behead him.[^s4.312]
+Ṣafwān was among those who urged [[Abū Sufyān b. Ḥarb|Abū Sufyān]] to spend the wealth of the caravan on war against the Prophet ﷺ, though it is also said that it was Abū Sufyān who went to them.[^s4.182] At Uḥud Ṣafwān commanded the foot soldiers of the polytheists, though it is also said that [[ʿAmr b. al-ʿĀṣ]] did.[^s4.191] In the battle he finished off the wounded [[Khārijah b. Zayd]] ﵁.[^s4.207]
 
-After [[Sariyyat al-Rajīʿ|al-Rajīʿ]], Ṣafwān bought the captive Zayd b. al-Dathinnah to kill him in retaliation for his father, and held him with some people of Banū Jumaḥ, or, it is said, with his slave Nisṭās.[^s6.42]
+Another man of the clan, Abū ʿAzzah al-Jumaḥī, was released as a favour after Badr on condition that he would back no one against the Prophet ﷺ.[^s4.72] Yet Quraysh sent him among those who called the Arabs out to war before Uḥud.[^s4.182] He was seized again on the expedition of [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] and asked to be excused. The Prophet ﷺ refused to let him boast in Makkah that he had deceived Muḥammad twice, and had [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ behead him.[^s4.311][^s4.312]
+
+After [[Sariyyat al-Rajīʿ|al-Rajīʿ]], Ṣafwān bought the captive Zayd b. al-Dathinnah to kill him in retaliation for his father, and held him with some people of Banū Jumaḥ, or, it is said, with his slave Nisṭās. When the sacred months had passed, he sent Zayd with Nisṭās to al-Tanʿīm, where Nisṭās killed him.[^s6.42]
 
 ## The Conquest of Makkah and after
 
-At the [[Fatḥ Makkah|Conquest of Makkah]] Ṣafwān was among those at al-Khandamah, where [[Khālid b. al-Walīd]] was barred from entering and shot at.[^s5.228] Bilāl's call to prayer from the roof of the Kaʿbah drew from al-Ḥakam b. Abī al-ʿĀṣ the complaint that it was a grave matter for the slave of Banū Jumaḥ to shout there.[^s5.249]
+At the [[Fatḥ Makkah|Conquest of Makkah]] Ṣafwān was among those at al-Khandamah who barred [[Khālid b. al-Walīd]]'s way and shot at him; Khālid fought them.[^s5.228] Bilāl's call to prayer from the roof of the Kaʿbah drew from al-Ḥakam b. Abī al-ʿĀṣ the complaint that it was a grave matter for the slave of Banū Jumaḥ to shout there.[^s5.249]
 
-Ṣafwān fled towards Juddah to sail to Yemen. ʿUmayr b. Wahb, calling him the chief of his people, asked the Prophet ﷺ to grant him safety, and brought him back.[^s5.253][^s5.254] Still a polytheist, Ṣafwān lent the Prophet ﷺ coats of mail and weapons for [[Ghazwat Ḥunayn|Ḥunayn]] as a guaranteed loan.[^s5.312] After the battle the Prophet ﷺ gave him a ravine full of camels and sheep, and Ṣafwān accepted Islam on the spot.[^s5.254] He remained in Makkah until he died there early in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^b11.151]
+Ṣafwān fled towards Juddah to sail to Yemen. ʿUmayr b. Wahb, calling him the chief of his people, asked the Prophet ﷺ to grant him safety, and brought him back.[^s5.253][^s5.254] The Prophet ﷺ allowed him four months in which to move freely.[^s5.254] Still a polytheist, Ṣafwān lent the Prophet ﷺ coats of mail and weapons for [[Ghazwat Ḥunayn|Ḥunayn]] as a guaranteed loan.[^s5.312] After the battle the Prophet ﷺ gave him a ravine full of camels and sheep, and Ṣafwān accepted Islam on the spot.[^s5.254] He remained in Makkah until he died there early in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^b11.151]
 
 ## References
 
@@ -102,6 +104,7 @@ At the [[Fatḥ Makkah|Conquest of Makkah]] Ṣafwān was among those at al-Khan
 [^s4.191]: *Subul al-Hudā*, 4:191.
 [^s4.207]: *Subul al-Hudā*, 4:207.
 [^s4.208]: *Subul al-Hudā*, 4:208.
+[^s4.311]: *Subul al-Hudā*, 4:311.
 [^s4.312]: *Subul al-Hudā*, 4:312.
 [^s5.228]: *Subul al-Hudā*, 5:228.
 [^s5.249]: *Subul al-Hudā*, 5:249.
@@ -114,7 +117,6 @@ At the [[Fatḥ Makkah|Conquest of Makkah]] Ṣafwān was among those at al-Khan
 [^s11.369]: *Subul al-Hudā*, 11:369.
 [^i1.456]: *al-Iṣābah*, 1:456, from Ibn Isḥāq.
 [^i3.349]: *al-Iṣābah*, 3:349.
-[^i4.155]: *al-Iṣābah*, 4:155.
 [^i4.381]: *al-Iṣābah*, 4:381.
 [^i4.382]: *al-Iṣābah*, 4:382.
 [^i4.603]: *al-Iṣābah*, 4:603, from Mūsā b. ʿUqbah.
