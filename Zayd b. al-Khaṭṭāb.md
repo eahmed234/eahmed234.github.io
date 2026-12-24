@@ -56,7 +56,7 @@ Before his death Zayd killed al-Rajjāl b. ʿUnfuwah, a man who had accepted Isl
 
 ## Narration
 
-One ḥadīth of his is in the *Ṣaḥīḥ*, on the forbidding of killing snakes that live in houses, narrated from him by Ibn ʿUmar together with Abū Lubābah.[^i2.500] In the narrations of the two *Ṣaḥīḥ*s, the one who saw Ibn ʿUmar hunting such a snake and stopped him is given in some as Abū Lubābah or Zayd b. al-Khaṭṭāb, and in others as both Abū Lubābah and Zayd.[^bukh3299][^musl2233]
+One ḥadīth of his is in the *Ṣaḥīḥ*, on the forbidding of killing snakes that live in houses, narrated from him by Ibn ʿUmar together with Abū Lubābah.[^i2.500] In the narrations of the two *Ṣaḥīḥ*s, the one who saw Ibn ʿUmar hunting such a snake and stopped him is given in some as Abū Lubābah alone, in others as Abū Lubābah or Zayd b. al-Khaṭṭāb, and in others as both Abū Lubābah and Zayd.[^bukh3298][^bukh3299][^musl2233]
 
 ## Disputed points
 
@@ -72,6 +72,7 @@ One ḥadīth of his is in the *Ṣaḥīḥ*, on the forbidding of killing snak
 - Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
 - Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*.
 
+[^bukh3298]: *Ṣaḥīḥ al-Bukhārī*, no. 3298.
 [^bukh3299]: *Ṣaḥīḥ al-Bukhārī*, no. 3299.
 [^musl2233]: *Ṣaḥīḥ Muslim*, no. 2233.
 [^s3.366]: *Subul al-Hudā*, 3:366.
