@@ -38,11 +38,11 @@ His name was ʿAmr and his *kunyah* Abū Ilyās. Muḍar was a byname, given bec
 
 ## His father's testament
 
-As death approached, Nizār gave his testament to his sons Muḍar, Rabīʿah, Iyād and Anmār. He assigned a red leather tent and the wealth resembling it to Muḍar,[^s1.289] a black tent and what resembled it to Rabīʿah, a grizzled maidservant and what resembled her to Iyād, and a purse and the sitting-place to Anmār. There is also a report that the bequest included a donkey. If the division was unclear to them and they differed over it, they were to go to al-Afʿā al-Jurhumī at Najrān.[^s1.290]
+As death approached, Nizār gave his testament to his sons Muḍar, Rabīʿah, Iyād and Anmār. He assigned a red leather tent and the wealth resembling it to Muḍar, a black tent and what resembled it to Rabīʿah, a grizzled maidservant and what resembled her to Iyād, and a purse and the sitting-place to Anmār.[^s1.289][^s1.290] There is also a report that the bequest included a donkey. If the division was unclear to them and they differed over it, they were to go to al-Afʿā al-Jurhumī at Najrān.[^s1.290]
 
 After Nizār's death the brothers did differ, and they set out for al-Afʿā. On the way Muḍar saw grazed pasture and said that the camel which had grazed it was one-eyed. Rabīʿah added that it was lopsided, Iyād that its tail was docked, and Anmār that it was a runaway. They soon met a man looking for his camel, who found that their description matched it. They swore that they had not seen it, but he went with them to Najrān and brought his case before al-Afʿā. Muḍar explained that the camel had grazed one side and left the other, so he knew it was one-eyed; his brothers explained their own inferences from its tracks, its droppings and the way it grazed. Al-Afʿā told the man that they did not have his camel and that he should look for it elsewhere.[^s1.290]
 
-Al-Afʿā welcomed the brothers and sent them food and drink. Muḍar remarked that he had seen no better wine, except that it had grown on a grave. Rabīʿah said the same of the meat, except that it had been reared on a dog's milk, and Iyād said of their host that he was not the son of the man he was ascribed to. Al-Afʿā questioned his mother, his steward and his shepherd, and found all three remarks to be true.[^s1.290] Muḍar said he had known about the wine because it brought on him a severe thirst.[^s1.291]
+Al-Afʿā welcomed the brothers and sent them food and drink. Muḍar remarked that he had seen no better wine, except that it had grown on a grave. Rabīʿah said the same of the meat, except that it had been reared on a dog's milk, and Iyād said of their host that he was not the son of the man he was ascribed to. Al-Afʿā questioned his mother, his steward and his shepherd, and what they told him bore out the remarks about his birth, the wine and the meat.[^s1.290] Muḍar said he had known about the wine because a severe thirst had come over him.[^s1.291]
 
 The brothers then told al-Afʿā of their father's testament. He ruled that whatever wealth resembled the red tent was Muḍar's. The dinars and camels therefore went to him, and he was named Muḍar al-Ḥamrāʾ. Rabīʿah received the black horses, Iyād the piebald livestock, and Anmār the dirhams and the land.[^s1.291]
 
@@ -52,7 +52,7 @@ Muḍar was the first to chant to camels (*ḥidāʾ*). As a young man he fell f
 
 ## Faith
 
-The Prophet ﷺ is reported to have said, "Do not revile Rabīʿah and Muḍar, for they were both believers." Another report, narrated by Ibn Ḥabīb with a good chain from Saʿīd b. al-Musayyab as *mursal* (without naming a Companion), has him say: "Do not revile Muḍar, for he was on the religion of Ibrāhīm" ﵊. Similar *mursal* reports come from al-Ḥasan, also with a good chain, and from ʿUbaydullāh b. Khālid. Ibn Ḥabīb also narrated with a good chain from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ that Muḍar, like his forefathers ʿAdnān and Maʿadd, died upon Islam, on the religion of Ibrāhīm ﵊.[^s1.291]
+The Prophet ﷺ is reported to have said, "Do not revile Rabīʿah and Muḍar, for they were both believers." Another report, narrated by Ibn Ḥabīb with a good chain from Saʿīd b. al-Musayyab as *mursal*, has him say: "Do not revile Muḍar, for he was on the religion of Ibrāhīm" ﵊. Similar *mursal* reports come from al-Ḥasan, also with a good chain, and from ʿUbaydullāh b. Khālid. Ibn Ḥabīb also narrated with a good chain from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ that Udad the father of ʿAdnān, ʿAdnān, Maʿadd, Rabīʿah, Muḍar and others died upon Islam, on the religion of Ibrāhīm ﵊.[^s1.291]
 
 ## Sayings
 
@@ -60,7 +60,9 @@ Among the wise sayings handed down from Muḍar are "Whoever sows evil reaps reg
 
 ## Descendants
 
-His children were Ilyās and al-Nās. Al-Wazīr al-Maghribī held that al-Nās (with a doubled *sīn*) is ʿAylān. According to al-Balādhurī, al-Nās was brought up by a servant of Muḍar called ʿAylān and came to be named after him, so that his son was known as Qays b. ʿAylān b. Muḍar; the mother of Ilyās and al-Nās was al-Rabāb. Al-Jawwānī reported a disagreement over Qays: some scholars said that ʿAylān only brought him up and was not his father, hence the form "Qays ʿAylān". Al-Jawwānī judged the first view, that Qays was the son of ʿAylān, the sounder.[^s1.292]
+His children were Ilyās and al-Nās. It is said that the mother of Ilyās was of the descendants of Maʿadd b. ʿAdnān, and on that view that she was al-Rabāb bint Ḥaydah b. Maʿadd; it is also said that she was al-Ḥanfāʾ bint Iyād b. Maʿadd, or a woman of Jurhum.[^s1.289]
+
+Al-Wazīr al-Maghribī held that al-Nās (with a doubled *sīn*) is ʿAylān. According to al-Balādhurī, al-Nās was brought up by a servant of Muḍar called ʿAylān and came to be named after him, so that his son was known as Qays b. ʿAylān b. Muḍar; the mother of Ilyās and al-Nās was al-Rabāb. Al-Jawwānī reported a disagreement over Qays: some scholars said that ʿAylān only brought him up and was not his father, hence the form "Qays ʿAylān". Al-Jawwānī judged the first view, that Qays was the son of ʿAylān, the sounder.[^s1.292]
 
 In one of the views on who [[Quraysh]] are, they comprise all the descendants of Muḍar. This was the view of Misʿar b. Kidām and is also narrated from [[Ḥudhayfah b. al-Yamān]] ﵁.[^s1.282]
 
@@ -73,7 +75,7 @@ In one of the views on who [[Quraysh]] are, they comprise all the descendants of
 [^bukh3492]: *Ṣaḥīḥ al-Bukhārī*, no. 3492.
 [^s1.239]: *Subul al-Hudā*, 1:239.
 [^s1.282]: *Subul al-Hudā*, 1:282.
-[^s1.289]: *Subul al-Hudā*, 1:289, the testament from Ibn Jarīr, al-Māwardī, al-Zubayr and al-Balādhurī, from Ibn ʿAbbās; the explanation of "the Red" from al-Suhaylī.
+[^s1.289]: *Subul al-Hudā*, 1:289, the testament from Ibn Jarīr, al-Māwardī, al-Zubayr and al-Balādhurī, from Ibn ʿAbbās; the explanation of "the Red" from al-Suhaylī; on the mother of Ilyās, from al-Ṭabarī, al-Zubayr and Ibn Hishām.
 [^s1.290]: *Subul al-Hudā*, 1:290.
 [^s1.291]: *Subul al-Hudā*, 1:291, the camel song from al-Balādhurī, from Muḥammad b. al-Sāʾib.
 [^s1.292]: *Subul al-Hudā*, 1:292.
