@@ -561,7 +561,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - **[[Muslim]]** — *Ṣaḥīḥ Muslim; Kitāb al-Jihād wal-Siyar (d. 261 AH)*
 - **[[Ibn Saʿd]]** — *al-Ṭabaqāt al-Kubrā; the biographical register (d. 230 AH)*
 - **[[Ibn Kathīr]]** — *al-Bidāyah wan-Nihāyah & the Tafsīr (d. 774 AH)*
-- **[[Mūsā b. ʿUqbah]]** — *The earliest and most highly graded Maghāzī (d. 141 AH)*
+- **[[Mūsā b. ʿUqbah]]** — *Author of the Maghāzī that Mālik judged the soundest (d. 141 AH)*
 - **[[Ibn Isḥāq]]** — *Author of the* Maghāzī *(d. 151 AH)*
 - **[[Ibn Hishām]]** — *His recension: Sīrat Ibn Hishām (d. 218 AH)*
 - **[[al-Wāqidī]]** — *Kitāb al-Maghāzī; the campaign detail (d. 207 AH)*
