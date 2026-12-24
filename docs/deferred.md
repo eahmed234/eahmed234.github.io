@@ -2918,3 +2918,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū Sahm
 - 2026-12-24 · rewrite · S2.461.01 / S2.397.06 — the page does not say that al-Ḥārith b. Qays the mocker is the father of the emigrants «ابن الحارث بن قيس»; reading taken: the two are told apart, neither identified with the other
+
+## Banū Taym
+- 2026-12-24 · rewrite · S1.278.02, S1.420.02 — the clan is printed «تميم» (b. Murrah) on both pages, where other pages give the line through Taym b. Murrah; reading taken: both pages used for Banū Taym, with the printed form given in the footnotes
+- 2026-12-24 · fix · S 2:319 (S2.319.01) — the transmitter is printed «أبو الحسن سليمان بن خيثمة الأطرابلسي», perhaps with the two names inverted; reading taken: as printed, Abū al-Ḥasan Sulaymān b. Khaythamah al-Aṭrābulusī
