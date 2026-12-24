@@ -3098,3 +3098,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · M 2195 — the report of Ḥāṭib's slave is printed under (2195), among the ruqyah reports' number, in the copy used; the number looks like a misprint; reading taken: cited as printed
 ## Banū al-Muṭṭalib
 - 2026-12-24 · rewrite · S4.114.61 — the Badr roll prints Misṭaḥ's ancestor as «عبد المطلب», where *al-Iṣābah* 6:74 and *Subul* 6:13 have «المطلب»; reading taken: al-Muṭṭalib
+- 2026-12-24 · verify · S4.106.61, I3.360.01 — no cited page calls al-Ṭufayl ʿUbaydah's brother or al-Ṣalt Qays's; only the matching nasab; reading taken: each named by nasab, "brother" not said
