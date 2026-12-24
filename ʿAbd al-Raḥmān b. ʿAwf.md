@@ -106,7 +106,7 @@ For [[Ghazwat Tabūk|Tabūk]] he carried two hundred ūqiyyahs to the Prophet �
 
 ### Other events
 
-The Prophet ﷺ allowed him and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ to wear a silk shirt because of an itch they had.[^bukh2919] He accompanied the Prophet ﷺ on a visit to [[Saʿd b. ʿUbādah]] ﵁ in his illness.[^bukh1304] He gave legal opinions in the Prophet's ﷺ lifetime.[^i4.291] [[Shuqrān]] ﵁ had been his Abyssinian slave, whom he gave to the Prophet ﷺ;[^s11.408] it is also said that the Prophet ﷺ bought Shuqrān from him.[^i3.284] When the delegation of [[Wafd Najrān|Najrān]] could get no answer from the Prophet ﷺ, they sought out ʿUthmān and ʿAbd al-Raḥmān, whom they knew, and the two consulted [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ on their behalf.[^s6.416][^s6.417] In the pilgrimage led by Abū Bakr he drove sacrificial animals.[^s12.73]
+The Prophet ﷺ allowed him and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ to wear a silk shirt because of an itch they had.[^bukh2919] He accompanied the Prophet ﷺ on a visit to [[Saʿd b. ʿUbādah]] ﵁ in his illness.[^bukh1304] He gave legal opinions in the Prophet's ﷺ lifetime.[^i4.291] [[Shuqrān]] ﵁, an Abyssinian, is said to have been his slave, whom he gave to the Prophet ﷺ[^s11.408] or whom the Prophet ﷺ bought from him.[^i3.284] It is also said that the Prophet ﷺ inherited Shuqrān from the Prophet's own father, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held to refute both the gift and the purchase.[^i3.284] When the delegation of [[Wafd Najrān|Najrān]] could get no answer from the Prophet ﷺ, they sought out ʿUthmān and ʿAbd al-Raḥmān, whom they knew, and the two consulted [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ on their behalf.[^s6.416][^s6.417] In the pilgrimage led by Abū Bakr he drove sacrificial animals.[^s12.73]
 
 ## Wealth and generosity
 
@@ -164,7 +164,7 @@ He bequeathed four hundred dīnārs to each surviving veteran of Badr, a hundred
 
 **His mother's name.** It was Ṣafiyyah, or, it is said, al-Ṣafāʾ (Ibn Mandah) or al-Shifāʾ, daughter of ʿAwf b. ʿAbd ʿAwf (Abū ʿUmar).[^i4.290] She is also called al-Shifāʾ bint ʿAmr b. ʿAwf,[^s1.344] and Ibn Abī ʿĀṣim called her al-ʿAnqāʾ.[^i8.203]
 
-**His original name.** It was ʿAbd al-Kaʿbah or, it is said, ʿAbd ʿAmr; Ibn Mandah was definite about the second.[^i4.291]
+**His original name.** It was ʿAbd al-Kaʿbah or, it is said, ʿAbd ʿAmr; Ibn Mandah was definite about the second.[^i4.291] In ʿAbd al-Raḥmān's own account, the name he had borne before Islam was ʿAbd ʿAmr.[^bukh2301][^s4.47]
 
 **Tumāḍir's grandfather.** Her father is called al-Aṣbagh b. ʿAmr,[^s6.94] and also al-Aṣbagh b. Thaʿlabah.[^i4.291]
 
