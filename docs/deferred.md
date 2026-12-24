@@ -2323,3 +2323,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I3.284.07 — the print has «في رجال أهل المريسيع», apparently for «رحال» (compare S4.346.11); reading taken: what was found in their camp
 - 2026-12-24 · ledger · I3.284.08 — it is unmarked whether «وكان فيمن حضر غسل رسول الله … ودفنه» is still Ibn Saʿd's report; reading taken: stated plainly, attributed to no one
 - 2026-12-24 · ledger · I3.284.13 — «ورواه ابن السكن» follows the qaṭīfah report but quotes who went down into the grave; reading taken: Ibn al-Sakan's chain is cited only for what he quotes
+
+## al-Mughīrah b. Shuʿbah
+- 2026-12-24 · ledger · I6.156.07 — «ومولاه. وزاد» looks like a slip for «ومولاه ورّاد»; reading taken: his freedman narrated from him, not named
+- 2026-12-24 · ledger · I6.156.08 — «حسن بن حبة», his father's cousin, looks doubtful; reading taken: the name as printed
+- 2026-12-24 · ledger · I6.157.14 — «رسول النعمان إلى امرئ القيس» looks wrong for a Persian campaign; reading taken: as printed, to be checked against the report in al-Bukhārī
