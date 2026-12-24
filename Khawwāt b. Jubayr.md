@@ -31,7 +31,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:29
 
 *The Anṣārī who was sent back injured on the way to Badr and still given his share*
 
-Khawwāt b. Jubayr b. al-Nuʿmān b. Umayyah b. Imriʾ al-Qays b. Thaʿlabah b. ʿAmr b. ʿAwf b. Mālik b. al-Aws al-Anṣārī, Abū ʿAbdillāh and also Abū Ṣāliḥ, was a Companion of [[al-Aws]].[^i2.291] He was the brother of [[ʿAbdullāh b. Jubayr]] ﵁, who commanded the archers at [[Ghazwat Uḥud|Uḥud]] and was martyred there.[^i4.31] Khawwāt is counted among those of [[Ghazwat Badr al-Kubrā|Badr]], though an injury sent him back before the battle, and he was present at Uḥud and the battles after it.[^i2.291]
+Khawwāt b. Jubayr b. al-Nuʿmān b. Umayyah b. Imriʾ al-Qays b. Thaʿlabah b. ʿAmr b. ʿAwf b. Mālik b. al-Aws al-Anṣārī, Abū ʿAbdillāh and also Abū Ṣāliḥ, was a Companion from [[al-Aws]].[^i2.291] He was the brother of [[ʿAbdullāh b. Jubayr]] ﵁, who commanded the archers at [[Ghazwat Uḥud|Uḥud]] and was martyred there.[^i4.31] Khawwāt is counted among those of [[Ghazwat Badr al-Kubrā|Badr]], though an injury sent him back before the battle, and he was present at Uḥud and the battles after it.[^i2.291]
 
 ## Badr, Uḥud and the Trench
 

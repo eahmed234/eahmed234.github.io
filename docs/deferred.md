@@ -2484,3 +2484,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Anas b. al-Naḍr
 - 2026-12-24 · rewrite · I8.133.03 — *al-Iṣābah* 8:133 quotes «منهم أنس بن النضر» within a report it gives from al-Bukhārī; the words are not in al-Bukhārī 2703 or 4611; reading taken: "one citation of the report adds", cited to *al-Iṣābah* only
 - 2026-12-24 · rewrite · M1675.01, I8.134.01 — Muslim 1675 has the sister of al-Rubayyiʿ (Umm Ḥārithah) wounding a person, against al-Bukhārī 2703; reading taken: both reported, with Ibn Ḥajar's verdict
+
+## Khawwāt b. Jubayr
+- 2026-12-24 · verify · S4.62.01, S4.99.01 — Khawwāt's injury is placed at al-Rawḥāʾ (4:62), while he is sent back from al-Ṣafrāʾ (4:99; al-Iṣābah 2:291); reading taken: both, the fracture at al-Rawḥāʾ as "another account"
