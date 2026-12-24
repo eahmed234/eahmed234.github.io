@@ -3084,3 +3084,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Aḥzāb
 - 2026-12-24 · verify · S4.386.01 — «ودفنت الرجال» ("buried the men") may be a misprint for «الرحال» (the baggage); reading taken: the clause is left out of the note
 - 2026-12-24 · fix · S 11:14 — Zayd b. Arqam (from Muslim) counts the Prophet's ﷺ wives, and those barred from ṣadaqah, among the people of his house; the words answer a ḥadīth on the household, not 33:33, and the note's ledgers have no entry for it; reading taken: the section on the people of the house is unchanged
+
+## Sūrat al-Ḥashr
+- 2026-12-24 · rewrite · S4.327.09 — «آخره أن أجلاهم عمر في خلافته إلى خيبر» reads oddly (an expulsion by ʿUmar *to* Khaybar); reading taken: as printed
+- 2026-12-24 · rewrite · S 4:327–329 — no page read states outright that the sūrah is Madīnan; reading taken: the note does not call it Madīnan or Makkan, and the old `period` value and `madani` tag are dropped
