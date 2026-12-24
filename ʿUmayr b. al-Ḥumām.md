@@ -15,7 +15,7 @@ battles:
 lineage: "b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Salimah, al-Anṣārī al-Salamī"
 clan: "[[Banū Salimah]]"
 death: "Killed at Badr"
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:593–594, no. 6045); [[Ṣaḥīḥ Muslim]] (no. 1901); [[Subul al-Hudā war-Rashād]] (4:45, 75)"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:593–594, no. 6045); [[Ṣaḥīḥ Muslim]] (no. 1901); [[Subul al-Hudā war-Rashād]] (3:366; 4:45, 75)"
 ---
 
 # ʿUmayr b. al-Ḥumām (عمير بن الحمام)
@@ -44,7 +44,7 @@ Khālid b. al-Aʿlam killed him.[^i4.594] He is counted among the Muslims martyr
 
 ## Points of difference
 
-[[Mūsā b. ʿUqbah]] states that ʿUmayr was the first of the Muslims to be killed, while [[Ibn Saʿd]] names Mihjaʿ, the *mawlā* of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^s4.45] He is likewise described as the first to be killed in the way of Allāh in the war.[^i4.594]
+[[Mūsā b. ʿUqbah|Ibn ʿUqbah]] states that ʿUmayr was the first of the Muslims to be killed, while [[Ibn Saʿd]] names Mihjaʿ, the *mawlā* of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^s4.45] He is likewise described as the first to be killed in the way of Allāh in the war.[^i4.594]
 
 A report of [[Jābir b. ʿAbdillāh|Jābir]] ﵁ tells of a man who asked the Prophet ﷺ where he would be if he were killed, was told "In the Garden", threw down the dates in his hand and fought until he was killed. ʿAbd al-Ghanī b. Saʿīd identified the man as ʿUmayr. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers this an error: it is agreed that ʿUmayr was martyred at Badr, so he could not have lived until the day of [[Ghazwat Uḥud|Uḥud]].[^i4.594]
 
@@ -56,7 +56,7 @@ A report of [[Jābir b. ʿAbdillāh|Jābir]] ﵁ tells of a man who asked the Pr
 
 [^musl1901]: *Ṣaḥīḥ Muslim*, no. 1901.
 [^musl1901b]: *Ṣaḥīḥ Muslim*, no. 1901, editor's note (taḥqīq).
-[^i4.593]: *al-Iṣābah*, no. 6045 (4:593), from Mūsā b. ʿUqbah, Ibn Isḥāq and others.
+[^i4.593]: *al-Iṣābah*, no. 6045 (4:593); his presence at Badr from Mūsā b. ʿUqbah and others, the Prophet's ﷺ words on those killed that day from Ibn Isḥāq.
 [^i4.594]: *al-Iṣābah*, no. 6045 (4:594); the name of his killer from Thābit al-Bunānī, in Saʿīd b. Yaʿqūb's *al-Ṣaḥābah*.
 [^s3.366]: *Subul al-Hudā*, 3:366.
 [^s4.45]: *Subul al-Hudā*, 4:45, from Ibn Isḥāq and others.
