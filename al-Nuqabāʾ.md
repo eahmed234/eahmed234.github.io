@@ -70,7 +70,7 @@ After the Prophet's ﷺ death, Usayd died in the year 20, or 21 according to al-
 
 The third *naqīb* of al-Aws is disputed. [[Ibn Hishām]] said that the people of knowledge count Abū al-Haytham b. al-Tayyihān ﵁ among the twelve and do not count Rifāʿah; Kaʿb b. Mālik likewise names Abū al-Haytham, and not Rifāʿah, in his verses on the *nuqabāʾ*.[^s3.204][^s3.205]
 
-[[Ibn Isḥāq]] and others give Rifāʿah as the name of Abū Lubābah, who is said to have been one of the *nuqabāʾ*; it is also said that Rifāʿah was a brother of his.[^i7.289][^i7.290]
+The name of Abū Lubābah is disputed: [[Mūsā b. ʿUqbah]] and ʿUrwah give it as Bashīr, [[Ibn Isḥāq]] and others as Rifāʿah, and other forms are also reported.[^i7.289][^i7.290] Abū Lubābah is said to have been one of the *nuqabāʾ*; it is also said that Rifāʿah was a brother of his.[^i7.289][^i7.290]
 
 ## References
 
