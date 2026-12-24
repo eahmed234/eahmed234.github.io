@@ -2,7 +2,7 @@
 
 - pages read: K 2671, 4747, 5307; M 1496.
 - taḥqīq: the Muslim editor's glosses on the description of the child; not ledgered.
-- feeds: Hilāl b. Umayyah
+- feeds: Hilāl b. Umayyah, Sūrat al-Nūr
 - skipped: isnāds.
 - unsettled: K4747 and M1496 describe the shanks of the child differently; both given.
 

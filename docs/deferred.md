@@ -3009,3 +3009,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.183.71 — the page prints «السبحة», 4:191 «السبخة» (salt ground); reading taken: "al-Sabḥah", as printed on 4:183
 - 2026-12-24 · verify · S4.189.41, K4072 — supersedes the reading on the first line above: a note may not narrate what its sources lack, and the hub line asserted the identity; reading taken: the sentence on the accounts not naming the hill is removed, the ʿAynayn section states only what the pages say of ʿAynayn, and the hub line no longer says "Mount ʿAynayn" (the piped link in `Jabal Uḥud.md` is left as navigation to that section)
 - 2026-12-24 · fix · S4.183.71, K4072.61 — supersedes the two ʿAynayn lines above: with no page identifying ʿAynayn with the archers' hill, a ʿAynayn section in this note implies it; reading taken: the section is removed, and the piped link "ʿAynayn" in `Jabal Uḥud.md` now needs removing by that note's own audit
+## Sūrat al-Nūr
+- 2026-12-24 · ledger · S9.219.01 — «من طريق علي عن ابن عباس» may be a misprint in the chain; reading taken: "Al-Bukhārī narrated from Ibn ʿAbbās", as printed, no chain needed in a note
+- 2026-12-24 · ledger · S9.219.01 — the woman's alleged partner is printed «سمحاء», al-Bukhārī (K2671.01) has «سحماء»; reading taken: the entry keeps the print (Samḥāʾ); a note follows al-Bukhārī's Saḥmāʾ
+- 2026-12-24 · rewrite · K4747.05, K4745.01, M1495.01 — three reports tie the coming down of 24:6–9 to Hilāl, to ʿUwaymir and to an unnamed man of the Anṣār; reading taken: all three given, none preferred
+- 2026-12-24 · rewrite · coverage — no page read states whether the sūrah is Makkan or Madinan; reading taken: the note says neither, and the old `madani` tag and `period` are removed
+- 2026-12-24 · rewrite · B11.252.04 — al-Bidāyah ties 24:12 to Abū Ayyūb and his wife, in a volume cited only for events after the Prophet's ﷺ death; reading taken: left out
+- 2026-12-24 · verify · S4.371.01 — the page does not show clearly whether Ibn Isḥāq's words run on to the sentence on 24:63–64; reading taken: the note cites 4:371 without naming him
