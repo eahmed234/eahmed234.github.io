@@ -2292,3 +2292,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · B11.276.03 — «توفي حكيم في هذه السنة» does not name the year, which is given in the neighbouring obituary (11:273) as fifty-four; reading taken: the year 54
 - 2026-12-24 · fix · I2.98.02 — settled, replacing the verify line on two birth dates: «وذلك قبل مولد النبي ﷺ بخمس سنين» dates the incident of ʿAbd al-Muṭṭalib, not Ḥakīm's birth; reading taken: the note says so, and the infobox gives only thirteen years before the Elephant
 - 2026-12-24 · verify · B8.509.01 / B11.274.05 — the robe of Dhū Yazan: 8:509–510 has it refused as a gift and then bought, 11:274 says only that Ḥakīm gave it and the Prophet ﷺ wore it; reading taken: the detailed report of 8:509–510
+
+## Khallād b. Suwayd
+
+- 2026-12-24 · ledger · I2.286.04 — «واختلف في اسم أبيه» after al-ʿAskarī's two forms of the name: unclear who differed; reading taken: there was a difference over his father's name, no one named
+- 2026-12-24 · ledger · I2.286.07 — whether the millstone account is still what Ibn Isḥāq, Mūsā b. ʿUqbah and others mentioned; reading taken: stated without attributing the millstone to them
+- 2026-12-24 · verify · I1.322.05 — the preserved chain prints «عن خلاد بن السائب، عن خلاد بن سويد، عن زيد بن خالد», with a man killed at Qurayẓah as a link after his grandson; reading taken: the note gives the verdict and Zayd b. Khālid without naming the links between
+- 2026-12-24 · fix · S 5:13–14 — ledger has no entry for «فأحب أن تقتل» (the husband wished her to be put to death; S5.13.02 stops at «تسبى»); reading taken: the note states it, footnoted to 5:13–14
