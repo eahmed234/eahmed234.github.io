@@ -2204,3 +2204,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I3.66.02 — a closing bracket after «أحداث الصحابة» with no opening one in view (the editors: missing from ms J); reading taken: the words are cited as matn
 - 2026-12-24 · ledger · I3.66.09 — Hind's report from her uncle breaks off at the foreleg of a sheep and is not finished in the entry; reading taken: only the visit and the food set before the Prophet ﷺ
 - 2026-12-24 · fix · M 1116 — ledger has no entry for the other narrations' dates («لثمان عشرة خلت», «في ثنتي عشرة», «لسبع عشر أو تسع عشرة»); reading taken: the note gives sixteen, with the others in parentheses
+
+## Farwah b. ʿAmr al-Bayāḍī
+- 2026-12-24 · ledger · I5.279.02 — the subject of «أخرجه عن إبراهيم بن أبي يحيى» is not named; reading taken: "He recorded it", no one named
+- 2026-12-24 · ledger · I5.279.09 — «ابن سيرين وابن وضاح», possibly a misprint in one of the names; reading taken: both as printed
+- 2026-12-24 · rewrite · S 6:262 — the Azd delegation stayed with «فروة بن عمرو», no nisbah, so it is not certain that this is al-Bayāḍī; reading taken: left out of the note
+- 2026-12-24 · verify · S 5:143 — the subject of «وقسم ذلك بين أصحابه» after «فباعها فروة» can be read as the Prophet ﷺ or Farwah; reading taken: "that was divided among the Prophet's ﷺ Companions", no one named
