@@ -2020,3 +2020,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I2.200.08 — «وروى عن سعيد بن المسيب» names no narrator; reading taken: passive, "it is narrated"
 - 2026-12-23 · ledger · B11.251.02 — *al-Bidāyah* 11:251 has the Prophet ﷺ staying «شهرا» (a month) with Abū Ayyūb, *Subul* 3:275 seven months; reading taken: each as printed, *Subul* to lead
 - 2026-12-23 · ledger · S3.274.03 — «كان عبد أبي أيوب» looks like a misprint for «عند»; reading taken: "was with Abū Ayyūb", kept as "it is said" and *gharīb*
+
+## Abū Rāfiʿ
+
+- 2026-12-23 · ledger · I7.113.09 — «أنه أسلم لما بشر العباس» does not name who «أسلم», and can be read as al-ʿAbbās receiving or being given the news; it sits against «وكان إسلامه قبل بدر»; reading taken: rendered "he accepted Islam when al-ʿAbbās was given the good news", not to be built on
+- 2026-12-23 · ledger · I7.114.06, I7.114.18 — the print has «والد عبد الله بن أبي رافع» where the same passage has «والد عبيد الله»; reading taken: kept as printed
