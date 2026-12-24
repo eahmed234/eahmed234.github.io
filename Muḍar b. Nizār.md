@@ -10,68 +10,70 @@ tags:
   - nasab
   - pre_islamic
   - unverified
-parents: "[[Nizār b. Maʿadd]]"
-children: "[[Ilyās b. Muḍar]], Qays ʿAylān"
-siblings: "Rabīʿah, Iyād, Anmār"
-prophetic_praise: "«لَا تَسُبُّوا رَبِيعَةَ وَمُضَرَ فَإِنَّهُمَا كَانَا مُؤْمِنَيْنِ» and «لَا تَسُبُّوا مُضَرَ فَإِنَّهُ كَانَ عَلَى مِلَّةِ إِبْرَاهِيمَ»"
+name: ʿAmr
+kunya: Abū Ilyās
+epithet: al-Ḥamrāʾ
+lineage: Muḍar b. Nizār b. Maʿadd b. ʿAdnān
+father: "[[Nizār b. Maʿadd]]"
+mother: Sawdah bint ʿAkk b. ʿAdnān
+siblings:
+  - Rabīʿah
+  - Iyād
+  - Anmār
+children:
+  - "[[Ilyās b. Muḍar]]"
+  - al-Nās
+relation: Ancestor
 primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 1, pp. 289–292)"
 ---
 
 # Muḍar b. Nizār (مضر بن نزار)
-*Muḍar al-Ḥamrāʾ — Praised by the Prophet ﷺ as Having Died Upon the Religion of Ibrāhīm ﵊*
+*Muḍar al-Ḥamrāʾ, forefather of the Prophet ﷺ*
 
-## 1. The Testament of Nizār and the Four Brothers
-Nizār left an inheritance to be divided among his four sons — **Muḍar**, Rabīʿah, Iyād, and Anmār —
-and instructed them, if they disputed the division, to bring their case to **al-Afʿā al-Jurhumī** at
-Najrān (*Subul al-Hudā*, 1:290).
+Muḍar b. [[Nizār b. Maʿadd|Nizār]] b. [[Maʿadd b. ʿAdnān|Maʿadd]] b. [[ʿAdnān]] was an ancestor of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, whose line runs to him through [[Ilyās b. Muḍar|Ilyās]].[^s1.239] When the Prophet's ﷺ stepdaughter Zaynab bint Abī Salamah was asked whether he was of Muḍar, she answered, "Of whom else would he be but of Muḍar?", and placed him among the descendants of [[al-Naḍr b. Kinānah]].[^bukh3491][^bukh3492]
 
-## 2. The Tracking of the Lost Camel
-On their way to Najrān, the four brothers passed grazed pasture and each deduced a detail about a
-camel none of them had seen: Muḍar said it was **one-eyed**; Rabīʿah, that it was **lame in one leg**;
-Iyād, that it was **tailless**; Anmār, that it was a **stray**. A traveller soon met them searching for
-his lost camel, and each detail proved true. Suspecting them of theft, he pursued them to Najrān,
-where al-Afʿā al-Jurhumī heard the case. Muḍar explained: *"I saw that it grazed on one side and left
-the other, so I knew it was one-eyed"* (*Subul al-Hudā*, 1:290–291). The judge accepted their
-deductions and directed the traveller to search elsewhere.
+## Name and family
 
-## 3. The Judgment on the Inheritance
-Al-Afʿā then settled the brothers' own dispute over Nizār's estate:
+His name was ʿAmr and his *kunyah* Abū Ilyās. Muḍar was a byname, given because his good looks and beauty affected the heart of whoever saw him. According to al-Qutabī, the name comes from *al-maḍīrah*, something made from milk, or from a kind of milk (*al-laban al-māḍir*), and he was so named for his whiteness. His mother was Sawdah bint ʿAkk b. ʿAdnān. He was also called Muḍar al-Ḥamrāʾ ("the Red"), it is said because the Arabs call what is white "red".[^s1.289]
 
-> *"Whatever resembles the **red tent** of wealth is for **Muḍar**"* — so the gold coins and camels
-> went to him, and **Muḍar was named "the Red" (al-Ḥamrāʾ)** for it.
-> *"Whatever resembles the black tent, of mount and wealth, is for Rabīʿah"* — the dark horses went to
-> him, and Rabīʿah was named for the horse.
-> *"Whatever resembles the grizzled maidservant, of piebald livestock, is for Iyād."*
-> Anmār was awarded the silver coin and the land. (*Subul al-Hudā*, 1:291)
+## His father's testament
 
-Each brother, asked afterward how he had known his portion, explained his reasoning: Muḍar knew wine
-by his own great thirst; Rabīʿah knew meat because a dog's fat rises to the top unlike a sheep's; Iyād
-knew of a lineage not his true father's because the man had laid out food and not sat to share it —
-implying a base origin (*Subul al-Hudā*, 1:291).
+As death approached, Nizār gave his testament to his sons Muḍar, Rabīʿah, Iyād and Anmār. He assigned a red leather tent and the wealth resembling it to Muḍar,[^s1.289] a black tent and what resembled it to Rabīʿah, a grizzled maidservant and what resembled her to Iyād, and a purse and the sitting-place to Anmār. There is also a report that the bequest included a donkey. If the division was unclear to them and they differed over it, they were to go to al-Afʿā al-Jurhumī at Najrān.[^s1.290]
 
-## 4. First to Call the Camels
-Al-Balādhurī, from Muḥammad b. al-Sāʾib, reports that **Muḍar was the first to chant *ḥidāʾ* (the
-camel-driving song)**: as a young man he fell from his camel and broke his hand, crying *"yā yadāh,
-yā yadāh!"* — and the camels, hearing his cry, came to him from their grazing. When he had recovered
-and rode again, he sang, and he had one of the finest voices among men (*Subul al-Hudā*, 1:291).
+After Nizār's death the brothers did differ, and they set out for al-Afʿā. On the way Muḍar saw grazed pasture and said that the camel which had grazed it was one-eyed. Rabīʿah added that it was lopsided, Iyād that its tail was docked, and Anmār that it was a runaway. They soon met a man looking for his camel, who found that their description matched it. They swore that they had not seen it, but he went with them to Najrān and brought his case before al-Afʿā. Muḍar explained that the camel had grazed one side and left the other, so he knew it was one-eyed; his brothers explained their own inferences from its tracks, its droppings and the way it grazed. Al-Afʿā told the man that they did not have his camel and that he should look for it elsewhere.[^s1.290]
 
-## 5. Prophetic Praise
-Al-Suhaylī transmits the ḥadīth:
+Al-Afʿā welcomed the brothers and sent them food and drink. Muḍar remarked that he had seen no better wine, except that it had grown on a grave. Rabīʿah said the same of the meat, except that it had been reared on a dog's milk, and Iyād said of their host that he was not the son of the man he was ascribed to. Al-Afʿā questioned his mother, his steward and his shepherd, and found all three remarks to be true.[^s1.290] Muḍar said he had known about the wine because it brought on him a severe thirst.[^s1.291]
 
-> «لَا تَسُبُّوا رَبِيعَةَ وَمُضَرَ فَإِنَّهُمَا كَانَا مُؤْمِنَيْنِ»
-> *"Do not curse Rabīʿah and Muḍar, for the two of them were believers."* (*Subul al-Hudā*, 1:291)
+The brothers then told al-Afʿā of their father's testament. He ruled that whatever wealth resembled the red tent was Muḍar's. The dinars and camels therefore went to him, and he was named Muḍar al-Ḥamrāʾ. Rabīʿah received the black horses, Iyād the piebald livestock, and Anmār the dirhams and the land.[^s1.291]
 
-And Ibn Ḥibbān transmits, from **Saʿīd b. al-Musayyab**, that the Prophet ﷺ said:
+## The camel song
 
-> «لَا تَسُبُّوا مُضَرَ فَإِنَّهُ كَانَ عَلَى مِلَّةِ إِبْرَاهِيمَ»
-> *"Do not curse Muḍar, for he was upon the religion (millah) of Ibrāhīm."* (*Subul al-Hudā*, 1:291)
+Muḍar was the first to chant to camels (*ḥidāʾ*). As a young man he fell from his camel and broke his arm, and at his cry of "*Yā yadāh, yā yadāh!*" ("O my arm!") the camels came to him from the pasture. When he had recovered and was riding again he chanted to them, and he had one of the finest of voices. It is also said that it was a *mawlā* of his whose arm was broken, that the camels gathered at the man's cry, and that the camel song began from this.[^s1.291]
 
-## 6. His Son
-The book names among his children **[[Ilyās b. Muḍar|Ilyās]]** and **Qays ʿAylān**, the latter said
-either to be Muḍar's own son or the fosterling of a man named ʿAylān who raised Muḍar's son Qays
-(*Subul al-Hudā*, 1:292).
+## Faith
 
-## 7. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, pp. 290–291 (the tracking legend and the judgment).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 291 (prophetic praise; first to chant ḥidāʾ).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 292 (his son Qays ʿAylān).
+The Prophet ﷺ is reported to have said, "Do not revile Rabīʿah and Muḍar, for they were both believers." Another report, narrated by Ibn Ḥabīb with a good chain from Saʿīd b. al-Musayyab as *mursal* (without naming a Companion), has him say: "Do not revile Muḍar, for he was on the religion of Ibrāhīm" ﵊. Similar *mursal* reports come from al-Ḥasan, also with a good chain, and from ʿUbaydullāh b. Khālid. Ibn Ḥabīb also narrated with a good chain from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ that Muḍar, like his forefathers ʿAdnān and Maʿadd, died upon Islam, on the religion of Ibrāhīm ﵊.[^s1.291]
+
+## Sayings
+
+Among the wise sayings handed down from Muḍar are "Whoever sows evil reaps regret" and "The best good is the soonest". He also urged people to make themselves bear what they disliked in whatever set them right and to turn away from their desires in whatever corrupted them, since between soundness and corruption there was only the patience of a *fuwāq*, the time between two milkings.[^s1.291]
+
+## Descendants
+
+His children were Ilyās and al-Nās. Al-Wazīr al-Maghribī held that al-Nās (with a doubled *sīn*) is ʿAylān. According to al-Balādhurī, al-Nās was brought up by a servant of Muḍar called ʿAylān and came to be named after him, so that his son was known as Qays b. ʿAylān b. Muḍar; the mother of Ilyās and al-Nās was al-Rabāb. Al-Jawwānī reported a disagreement over Qays: some scholars said that ʿAylān only brought him up and was not his father, hence the form "Qays ʿAylān". Al-Jawwānī judged the first view, that Qays was the son of ʿAylān, the sounder.[^s1.292]
+
+In one of the views on who [[Quraysh]] are, they comprise all the descendants of Muḍar. This was the view of Misʿar b. Kidām and is also narrated from [[Ḥudhayfah b. al-Yamān]] ﵁.[^s1.282]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+
+[^bukh3491]: *Ṣaḥīḥ al-Bukhārī*, no. 3491.
+[^bukh3492]: *Ṣaḥīḥ al-Bukhārī*, no. 3492.
+[^s1.239]: *Subul al-Hudā*, 1:239.
+[^s1.282]: *Subul al-Hudā*, 1:282.
+[^s1.289]: *Subul al-Hudā*, 1:289, the testament from Ibn Jarīr, al-Māwardī, al-Zubayr and al-Balādhurī, from Ibn ʿAbbās; the explanation of "the Red" from al-Suhaylī.
+[^s1.290]: *Subul al-Hudā*, 1:290.
+[^s1.291]: *Subul al-Hudā*, 1:291, the camel song from al-Balādhurī, from Muḥammad b. al-Sāʾib.
+[^s1.292]: *Subul al-Hudā*, 1:292.
