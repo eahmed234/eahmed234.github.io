@@ -1,6 +1,6 @@
-# Tabūk — Ṣaḥīḥayn reports (K 4418; M 706, 1392)
+# Tabūk — Ṣaḥīḥayn reports (K 4418; M 27, 706, 1392)
 
-- pages read: K 2, 2699, 2948, 3082, 3706, 4417, 4418, 4419, 4422, 4423, 4558, 6718; M 706, 1392, 1649, 2404.
+- pages read: K 2, 2699, 2948, 3082, 3706, 4417, 4418, 4419, 4422, 4423, 4558, 6718; M 27, 706, 1392, 1649, 2404.
 - taḥqīq: Muslim's editor's notes ledgered only where they gloss the spring of Tabūk and what he foretold of it.
 - feeds: Tabūk
 - skipped: isnāds; reports and parts of reports about the expedition, the road or those who stayed behind that tell nothing of Tabūk itself. Entry ids are the same as in `K 2948 Ghazwat Tabūk.md` where the snippet is the same.
@@ -19,6 +19,24 @@ A man of Banū Salimah said: O Messenger of Allāh, his two cloaks and his looki
 ### K4418.18 · matn · plain
 > فقال معاذ بن جبل: بئس ما قلت، والله يا رسول الله، ما علمنا عليه إلا خيرا، فسكت رسول الله صلى الله عليه وآله وسلم
 Muʿādh b. Jabal said: Evil is what you said; by Allāh, O Messenger of Allāh, we knew nothing of him but good; and the Messenger of Allāh ﷺ was silent.
+
+## Ṣaḥīḥ Muslim 27
+
+### M27.01 · matn · plain
+> لما كان غزوة تبوك، أصاب الناس مجاعة. قالوا: يا رسول الله! لو أذنت لنا فنحرنا نواضحنا فأكلنا وادهنا. فقال رسول الله صلى الله عليه وآله وسلم "افعلوا"
+Abū Hurayrah or Abū Saʿīd (al-Aʿmash was unsure) said: during the expedition of Tabūk hunger struck the people; they said: O Messenger of Allāh, if you would permit us we would slaughter our water-camels and eat and anoint ourselves; the Messenger of Allāh ﷺ said: "Do it."
+
+### M27.02 · matn · plain
+> فجاء عمر، فقال: يا رسول الله! إن فعلت قل الظهر. ولكن ادعهم بفضل أزوادهم. وادع الله لهم عليها بالبركة. لعل الله أن يجعل في ذلك. فقال رسول الله صلى الله عليه وآله وسلم "نعم"
+ʿUmar came and said: O Messenger of Allāh, if you do, the mounts will be few; rather call for what is left of their provisions and ask Allāh to bless them for them; perhaps Allāh will put (blessing) in that. The Messenger of Allāh ﷺ said: "Yes."
+
+### M27.03 · matn · plain
+> فجعل الرجل يجيء بكف ذرة. قال ويجيء الآخر بكف تمر. قال ويجيء الآخر بكسرة. حتى اجتمع على النطع من ذلك شيء يسير. قال فدعا رسول الله صلى الله عليه وآله وسلم بالبركة. ثم قال "خذوا في أوعيتكم"
+A man came with a handful of maize, another with a handful of dates, another with a piece of bread, until a little of that had gathered on the leather mat; the Messenger of Allāh ﷺ asked for blessing, then said: "Take into your vessels."
+
+### M27.04 · matn · plain
+> حتى ما تركوا في العسكر وعاء إلا ملأوه. قال فأكلوا حتى شبعوا. وفضلت فضلة. فقال رسول الله صلى الله عليه وآله وسلم: "أشهد أن لا إله إلا الله، وأني رسول الله. لا يلقى الله بهما عبد، غير شاك، فيحجب عن الجنة"
+They left no vessel in the army without filling it, ate until they were full, and there was a surplus; the Messenger of Allāh ﷺ said: "I bear witness that there is no god but Allāh and that I am the Messenger of Allāh; no servant meets Allāh with these two, not doubting, and is then veiled from Paradise."
 
 ## Ṣaḥīḥ Muslim 706
 

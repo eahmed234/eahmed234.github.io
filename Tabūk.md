@@ -45,9 +45,11 @@ Heraclius was at Ḥimṣ when the Prophet ﷺ reached Tabūk.[^s5.457] The Prop
 [[Khālid b. al-Walīd]] ﵁ was sent with horsemen to Ukaydir at [[Dūmat al-Jandal]].[^s5.460][^s6.220] Yuḥannah b. Ruʾbah, the ruler of Aylah, a town on the sea coast, feared that the Prophet ﷺ would send to him as he had sent to Ukaydir. He came to him with the people of Jarbā, Adhruḥ and Maqnā and made him a gift of a mule.[^s5.460][^s5.494] The Prophet ﷺ gave the people of Aylah a writ of safety for their ships and travellers on land and sea, and set on them a *jizyah* of three hundred dinars a year. Adhruḥ and Jarbā were to pay a hundred dinars every Rajab, and Maqnā a quarter of its fruit and spun yarn.[^s5.461] In another report the envoy of Ibn al-ʿAlmāʾ, the lord of Aylah, brought a letter and a white mule, and the Prophet ﷺ wrote to him and sent him a cloak.[^musl1392]
 
 ## Departure
-The Prophet ﷺ consulted his Companions about going on beyond Tabūk towards Damascus. ʿUmar pointed out that the Romans had large forces, that there were no Muslims there, and that the Prophet's ﷺ approach had already alarmed them, and suggested returning that year.[^s5.461][^s5.462] As the army prepared to leave, it ran very short of food. The Prophet ﷺ had what remained of the provisions gathered and prayed for blessing on it, and the people filled their vessels and ate their fill.[^s5.463]
+The Prophet ﷺ consulted his Companions about going on beyond Tabūk towards Damascus. ʿUmar told him to march if he had been commanded to, and he answered that had he been commanded he would not have consulted them. ʿUmar then pointed out that the Romans had large forces, that there were no Muslims there, and that the army had drawn near them and the Prophet's ﷺ approach had alarmed them, and suggested returning that year to see, or until Allāh brought about some matter.[^s5.461][^s5.462]
 
-The length of the stay is disputed. [[Jābir b. ʿAbdillāh]] ﵄ reported that the Prophet ﷺ stayed twenty nights, shortening the prayer, and [[al-Wāqidī]] and Ibn Ḥazm followed this. Ibn ʿUqbah and [[Ibn Isḥāq]] gave it as between ten and twenty nights.[^s5.463][^s5.464]
+When the Prophet ﷺ resolved to march from Tabūk, the army had run very short of food.[^s5.463] The people asked leave to slaughter their water-camels and he gave it, but ʿUmar said that this would leave them few mounts, and asked him instead to call for what was left of their provisions and pray for blessing on it. He agreed. Men brought a handful of maize, a handful of dates or a piece of bread until a little had gathered on a leather mat; he prayed for blessing, and they filled every vessel in the army, ate their fill and had food left over. He then said, "I bear witness that there is no god but Allāh and that I am the Messenger of Allāh; no servant who meets Allāh with these two, not doubting, will be veiled from Paradise."[^musl27]
+
+The length of the stay is disputed. [[Jābir b. ʿAbdillāh]] ﵄ reported that the Prophet ﷺ stayed twenty nights, shortening the prayer, and [[al-Wāqidī]], Ibn Ḥazm and others followed this. [[Mūsā b. ʿUqbah|Ibn ʿUqbah]] and [[Ibn Isḥāq]] gave it as some nights over ten.[^s5.463][^s5.464]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
@@ -55,6 +57,7 @@ The length of the stay is disputed. [[Jābir b. ʿAbdillāh]] ﵄ reported that 
 - *Subul al-Hudā war-Rashād*
 
 [^bukh4418]: *Ṣaḥīḥ al-Bukhārī*, no. 4418.
+[^musl27]: *Ṣaḥīḥ Muslim*, no. 27, from Abū Hurayrah or Abū Saʿīd (the doubt is al-Aʿmash's).
 [^musl706]: *Ṣaḥīḥ Muslim*, no. 706.
 [^musl1392]: *Ṣaḥīḥ Muslim*, no. 1392.
 [^s5.451]: *Subul al-Hudā*, 5:451, from Ibn Isḥāq and the shaykhs of al-Wāqidī.
@@ -66,9 +69,9 @@ The length of the stay is disputed. [[Jābir b. ʿAbdillāh]] ﵄ reported that 
 [^s5.458]: *Subul al-Hudā*, 5:458.
 [^s5.459]: *Subul al-Hudā*, 5:459.
 [^s5.460]: *Subul al-Hudā*, 5:460.
-[^s5.461]: *Subul al-Hudā*, 5:461.
+[^s5.461]: *Subul al-Hudā*, 5:461; the consultation from al-Wāqidī.
 [^s5.462]: *Subul al-Hudā*, 5:462.
-[^s5.463]: *Subul al-Hudā*, 5:463.
+[^s5.463]: *Subul al-Hudā*, 5:463; Jābir's report from Ibn Saʿd.
 [^s5.464]: *Subul al-Hudā*, 5:464.
 [^s5.479]: *Subul al-Hudā*, 5:479; the account of the name from Ibn Qutaybah, the remark on the ḥadīths from Ibn Ḥajar.
 [^s5.494]: *Subul al-Hudā*, 5:494.
