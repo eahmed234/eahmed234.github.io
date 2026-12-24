@@ -2496,3 +2496,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I2.119.06 — *al-Iṣābah* 2:119 prints «عبد الله بن أبي ابن سلول» as asking leave with Ḥanẓalah to kill his father (his son is probably meant); reading taken: the note reports only Ḥanẓalah's request, naming no second man
 - 2026-12-24 · rewrite · S4.213.07 — *Subul* 4:213 prints the wife as «جميلة بنت أبي ابن سلول», *al-Iṣābah* 4:58 and 8:70 as bint ʿAbdillāh b. Ubayy; reading taken: bint ʿAbdillāh, with the other form under disputed points
 - 2026-12-24 · rewrite · S4.221 — Abū Sufyān's «وحنظلة بحنظلة» does not say who is meant; reading taken: left out of the note
+
+## ʿAyyāsh b. Abī Rabīʿah
+- 2026-12-24 · rewrite · S11.369.04 / I8.012.02 — the print gives the kunyah Umm al-Julās to his mother (11:369) and to his wife (8:12); reading taken: given for the wife only, not the mother.

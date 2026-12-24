@@ -4,7 +4,6 @@ arabic: عياش بن أبي ربيعة
 aliases:
   - Ayyash ibn Abi Rabi'ah
   - Ayyash b. Abi Rabi'ah
-  - ʿAmr b. al-Mughīrah
 type: person
 tags:
   - person
@@ -14,67 +13,85 @@ tags:
   - mustadafun
   - habashah
   - unverified
+kunya: "Abū ʿAbd al-Raḥmān, or Abū ʿAbdillāh"
 clan: "[[Banū Makhzūm]] (Quraysh)"
-lineage: "ʿAyyāsh (ʿAmr) b. Abī Rabīʿah (ʿAmr) Dhū al-Rumḥayn b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī"
-kinship: "Uterine brother and cousin of Abū Jahl, cousin of Khālid b. al-Walīd and Umm Salamah"
-death: "15 AH (Martyred at al-Yarmūk or in the Levant during the Caliphate of ʿUmar)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 226–227; vol. 4, p. 246; vol. 10, pp. 198, 219); *al-Iṣābah*, 4:623–624 (no. 6138)"
+lineage: "ʿAyyāsh b. Abī Rabīʿah (ʿAmr) b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm al-Qurashī al-Makhzūmī"
+mother: "Asmāʾ bint Mukharribah"
+spouse: "Asmāʾ bint Salāmah"
+children: "ʿAbdullāh, Umm al-Ḥārith"
+siblings: "[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] (maternal brother), ʿAbdullāh b. Abī Rabīʿah (full brother)"
+death: "Disputed: 15 AH in al-Shām; or martyred at al-Yamāmah or at al-Yarmūk"
+primary_source: "*al-Iṣābah*, 4:623–624 (no. 6138); *Subul al-Hudā*, 3:226–227"
 ---
 
 # ʿAyyāsh b. Abī Rabīʿah (عياش بن أبي ربيعة)
-*The Twice-Emigrant Muhājir, Captive of Makkah, and Deliveree of Prophetic Qunūt*
+*The Companion for whose deliverance from Makkah the Prophet ﷺ prayed*
 
-## 1. Lineage & Kinsfolk
+ʿAyyāsh b. Abī Rabīʿah al-Makhzūmī ﵁ was one of the first forerunners in Islam (*al-sābiqūn al-awwalūn*) and made both hijrahs.[^i4.624] After [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] lured him from [[al-Madīnah al-Munawwarah|Madīnah]] back to [[Makkah al-Mukarramah|Makkah]], where he was held, the Prophet ﷺ prayed for him by name.[^i4.624][^bukh804]
 
-**ʿAyyāsh b. Abī Rabīʿah** (given name: *ʿAmr*) was the son of Abū Rabīʿah ʿAmr (known as *Dhū al-Rumḥayn* — "The One with Two Spears") b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī (*al-Iṣābah*, 4:623).
-- **Maternal Link**: His mother was Asmāʾ bint Mukharribah; she was also the mother of **[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]** and **[[al-Ḥārith b. Hishām]]**, making them his uterine brothers (*ikhwah li-umm*) as well as paternal first cousins (*Subul al-Hudā*, 3:226; *al-Iṣābah*, 4:623).
-- **Cousins**: First cousin of **[[Khālid b. al-Walīd]]** ﵁ and **[[Umm Salamah]]** ﵂.
-- **Wife**: Asmāʾ bint Salamah (or Salāmah) b. Mukharribah, who bore him his son ʿAbdullāh in Abyssinia (*al-Iṣābah*, 8:12).
+## Lineage and family
 
----
+His father, Abū Rabīʿah, was named ʿAmr and nicknamed Dhū al-Rumḥayn; he was the son of al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm, of [[Quraysh]]. ʿAyyāsh was a paternal cousin of [[Khālid b. al-Walīd]] ﵁.[^i4.623] His kunyah was Abū ʿAbd al-Raḥmān, or, it is said, Abū ʿAbdillāh.[^s11.369] His mother was Asmāʾ bint Mukharribah, who was also the mother of Abū Jahl b. Hishām, and ʿAbdullāh b. Abī Rabīʿah was his full brother.[^s11.369]
 
-## 2. Early Islam & The Migrations
+His wife was Asmāʾ bint Salāmah (or Salamah) b. Mukharribah, of Banū Dārim of Tamīm, whose paternal aunt was Asmāʾ bint Mukharribah.[^i8.11][^i8.12] She emigrated with him to [[Abyssinia|al-Ḥabashah]], where she gave birth to their son ʿAbdullāh, and later emigrated to Madīnah. Her kunyah was Umm al-Julās.[^i8.12] A daughter of his, Umm al-Ḥārith, is also named.[^i1.409]
 
-ʿAyyāsh was among the earliest converts (*al-Sābiqūn al-Awwalūn*) in Makkah (*al-Iṣābah*, 4:624). He performed the migration to Abyssinia with his wife, and subsequently returned to Makkah to prepare for the Hijrah to Madīnah (*al-Iṣābah*, 4:624; 8:12).
+## Islam and emigration
 
-When the general migration to Madīnah commenced, ʿAyyāsh formed a pact with **[[ʿUmar b. al-Khaṭṭāb]]** ﵁ and **[[Hishām b. al-ʿĀṣ]]** ﵁ to meet at al-Tanāḍub above Sarif (*Subul al-Hudā*, 3:226). While Hishām was captured by his family, ʿAyyāsh reached the rendezvous and traveled safely with ʿUmar to Qubāʾ in Madīnah (*Subul al-Hudā*, 3:226).
+He embraced Islam early, before the Prophet ﷺ entered [[Dār al-Arqam|the house of al-Arqam]], and emigrated to al-Ḥabashah with his wife.[^s11.369]
 
----
+When the Companions were emigrating to Madīnah, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arranged to meet ʿAyyāsh and [[Hishām b. al-ʿĀṣ]] ﵁ at al-Tanāḍub, above Sarif; whoever had not appeared by morning was to be taken as held back. ʿUmar and ʿAyyāsh were there in the morning, but Hishām's people had prevented him from leaving.[^s3.226]
 
-## 3. The Entrapment & Torment in Makkah
+## Return to Makkah
 
-Shortly after his arrival in Madīnah, his uterine brothers Abū Jahl and al-Ḥārith b. Hishām traveled north to lure him back (*Subul al-Hudā*, 3:226). They emotionalized his filial duty, claiming falsely:
-> *"Your mother has taken an oath that no comb shall touch her hair, nor will she shelter from the sun, until she looks upon your face!"* (*Subul al-Hudā*, 3:226).
+Abū Jahl and [[al-Ḥārith b. Hishām]], his cousins and maternal brothers, followed him to Madīnah while the Prophet ﷺ was still in Makkah. They told him that his mother had vowed that no comb would touch her head, and that she would not take shade from the sun, until she saw him, and he was moved. ʿUmar warned him that they meant only to turn him from his religion, and that his mother would comb her hair if lice troubled her and seek shade if the heat of Makkah grew hard on her. ʿAyyāsh replied that he would fulfil his mother's oath and collect property he had there. ʿUmar offered him half of his own wealth to stay; when ʿAyyāsh still refused, ʿUmar gave him a swift, docile she-camel and told him to stay on her back and escape on her if anything made him suspicious.[^s3.226]
 
-ʿUmar b. al-Khaṭṭāb urgently warned him against deceit:
-> *"By Allāh, O ʿAyyāsh! They intend nothing except to seduce you from your religion! By Allāh, if lice trouble your mother, she will comb her hair; and if the heat of Makkah scorches her, she will seek shade!"* (*Subul al-Hudā*, 3:226).
-ʿUmar even offered him half of his own immense fortune to remain. Nevertheless, ʿAyyāsh resolved to fulfill his mother's oath and retrieve his property (*Subul al-Hudā*, 3:226). ʿUmar then gave him his swift, noble she-camel, advising him to stay upon her back and flee if he suspected foul play.
+On the road Abū Jahl complained of his own camel and asked to ride behind him on the she-camel. When they made the camels kneel and were on the ground, the two fell upon ʿAyyāsh, bound him and put him to trial, and he gave way. They brought him into Makkah in bonds by daylight and said, "People of Makkah, do with your foolish ones as we have done with this foolish one of ours."[^s3.226]
 
-On the return journey, Abū Jahl feigned that his own mount had grown fatigued and asked to ride behind ʿAyyāsh. As soon as they brought the camels to kneel, Abū Jahl and al-Ḥārith overpowered him, bound him in tight cords, and brought him into Makkah in broad daylight, crying:
-> «يَا أَهْلَ مَكَّةَ، هَكَذَا فَافْعَلُوا بِسُفَهَائِكُمْ كَمَا فَعَلْنَا بِسَفِيهِنَا هَذَا!»
-> *"O people of Makkah! Do thus with your fools, even as we have done with this fool of ours!"* (*Subul al-Hudā*, 3:226).
-They locked him in an unroofed dwelling, starving and tormenting him (*Subul al-Hudā*, 3:226–227).
+ʿUmar said that the Muslims used to say that Allāh would accept no repentance from those who had given way under trial and returned to unbelief, and that such people said the same of themselves. After the Prophet ﷺ came to Madīnah, Allāh sent down concerning them the verses of Sūrat al-Zumar beginning "Say: O My servants who have transgressed against themselves, do not despair of the mercy of Allāh" (39:53–55). ʿUmar wrote them out and sent them to Hishām b. al-ʿĀṣ.[^s3.226]
 
----
+## Captivity and deliverance
 
-## 4. The Prophetic Supplication and Extraction
+The Prophet ﷺ prayed for men by name: "O Allāh, save al-Walīd b. al-Walīd, Salamah b. Hishām, ʿAyyāsh b. Abī Rabīʿah and the oppressed among the believers."[^bukh804] He said the prayer for them aloud.[^bukh4560] It was part of his *qunūt*.[^i4.624]
 
-In Madīnah, the Prophet ﷺ continuously invoked Allāh's aid for ʿAyyāsh during the dawn prayers in *Qunūt al-Nāzilah*:
-> «اللَّهُمَّ أَنْجِ عَيَّاشَ بْنَ أَبِي رَبِيعَةَ، وَالْوَلِيدَ بْنَ الْوَلِيدِ، وَسَلَمَةَ بْنَ هِشَامٍ، وَالْمُسْتَضْعَفِينَ مِنَ الْمُؤْمِنِينَ...»
-> *"O Allāh! Rescue ʿAyyāsh b. Abī Rabīʿah, and al-Walīd b. al-Walīd, and Salāmah b. Hishām, and the oppressed among the believers!"* (*Subul al-Hudā*, 4:246; 10:219; *al-Iṣābah*, 4:624).
+In Madīnah the Prophet ﷺ asked, "Who will bring me ʿAyyāsh b. Abī Rabīʿah and Hishām b. al-ʿĀṣ?", and [[al-Walīd b. al-Walīd]] ﵁ undertook to do it.[^s3.226] Al-Walīd entered Makkah in secret and followed a woman who was taking food to the two prisoners until he learned where they were held, in a house without a roof. In the evening he climbed in, set a flint under their fetters and cut them with his sword, which was therefore called *Dhū al-Marwah* (the one of the flint). He carried them on his camel and brought them to the Prophet ﷺ.[^s3.227]
 
-When the Prophet ﷺ asked who would rescue ʿAyyāsh and Hishām, **[[al-Walīd b. al-Walīd]]** ﵁ slipped into Makkah, tracked down their cell, cut their iron fetters with his sword *Dhū al-Marwah*, and delivered both safely to Madīnah on his camel (*Subul al-Hudā*, 3:226–227).
+According to another report, al-Walīd was himself a prisoner in Makkah, and, finding his captors off their guard, went out on foot with ʿAyyāsh and [[Salāmah b. Hishām|Salamah b. Hishām]] ﵄, all of them fearing pursuit.[^i6.486] In a further report the three fled from the polytheists, and the Prophet ﷺ, learning that they had got out, prayed for them when he raised his head from the bowing.[^i3.130][^i3.131]
 
----
+## Later life
 
-## 5. Later Life & Martyrdom
+At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he was among the Muslims who had entered Makkah with the Prophet's ﷺ permission, under the protection of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ or, it is said, in secret. They were found out and seized, and Quraysh later released them together with ʿUthmān when the two sides exchanged those they held.[^s5.48]
 
-Following his liberation, ʿAyyāsh resided in Madīnah and narrated traditions from the Prophet ﷺ, including the sanctity of Makkah and the portents of the Final Hour (*Subul al-Hudā*, 1:204; 10:198; *al-Iṣābah*, 4:624). 
+The Prophet ﷺ sent him to Yemen.[^s11.369] When the Prophet ﷺ, during his last illness, ordered that [[Sariyyat Usāmah b. Zayd|the expedition]] of [[Usāmah b. Zayd]] ﵁ be sent out, ʿAyyāsh was the most outspoken of the [[al-Muhājirūn|Muhājirūn]] who objected, saying, "Is this boy put in command over the Muhājirūn?" There was much talk; ʿUmar answered some of those who spoke and informed the Prophet ﷺ, who became very angry.[^s6.248]
 
-Upon the opening of the Syrian conquests, ʿAyyāsh marched with the Muslim forces. Classical historians record that he achieved martyrdom during the Caliphate of [[ʿUmar b. al-Khaṭṭāb]], dying at the **Battle of al-Yarmūk** (or al-Yamāmah), with Ibn Qāniʿ and al-Qarrāb noting his passing in the Levant in fifteen AH (*al-Iṣābah*, 4:624).
+## Narrations
 
----
+ʿAyyāsh narrated that the Prophet ﷺ said that this community would remain in good as long as it venerated the sanctity of Makkah as it ought, and would perish when it neglected that.[^s1.204] His son ʿAbdullāh transmitted from him, from the Prophet ﷺ, on the veneration of Makkah.[^i4.624] [[Anas b. Mālik]] and ʿAbd al-Raḥmān b. Sābiṭ also transmitted from him, while ʿUmar b. ʿAbd al-ʿAzīz and Nāfiʿ transmitted from him with a break in the chain.[^i4.624]
 
-## 6. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 204; vol. 3, pp. 226–227 (*Hijrat ʿUmar wa-ʿAyyāsh*); vol. 4, p. 246 (*al-Qunūt*); vol. 10, pp. 198, 219.
-2. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 4, pp. 623–624 (biography no. 6138); vol. 8, p. 12 (biography no. 10802).
+## Death and disputed points
+
+Ibn Qāniʿ, al-Qarrāb and others held that he died in al-Shām in the year 15, during the caliphate of ʿUmar. It is also said that he was martyred at al-Yamāmah, or at al-Yarmūk.[^i4.624]
+
+Al-ʿAskarī mentioned that he was present at [[Ghazwat Badr al-Kubrā|Badr]], which has been judged a mistake.[^i4.624]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^bukh804]: *Ṣaḥīḥ al-Bukhārī*, no. 804.
+[^bukh4560]: *Ṣaḥīḥ al-Bukhārī*, no. 4560.
+[^i1.409]: *al-Iṣābah*, 1:409, from Abū Nuʿaym.
+[^i3.130]: *al-Iṣābah*, 3:130, from ʿAbd al-Razzāq.
+[^i3.131]: *al-Iṣābah*, 3:131, from ʿAbd al-Razzāq.
+[^i4.623]: *al-Iṣābah*, no. 6138 (4:623).
+[^i4.624]: *al-Iṣābah*, no. 6138 (4:624).
+[^i6.486]: *al-Iṣābah*, 6:486, from al-Ṭabarānī.
+[^i8.11]: *al-Iṣābah*, no. 10801 (8:11).
+[^i8.12]: *al-Iṣābah*, no. 10801 (8:12), from Abū ʿUmar.
+[^s1.204]: *Subul al-Hudā*, 1:204, from Ibn Mājah.
+[^s3.226]: *Subul al-Hudā*, 3:226, from Ibn Isḥāq and Ibn Hishām.
+[^s3.227]: *Subul al-Hudā*, 3:227, from Ibn Hishām.
+[^s5.48]: *Subul al-Hudā*, 5:48.
+[^s6.248]: *Subul al-Hudā*, 6:248.
+[^s11.369]: *Subul al-Hudā*, 11:369.
