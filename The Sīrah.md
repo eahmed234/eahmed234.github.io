@@ -518,7 +518,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Makkah al-Mukarramah]] — *The Mother of Cities & The Sacred Sanctuary*
 - [[al-Masjid al-Ḥarām]] — *The Inviolable Sanctuary, the Mother Mosque, and Universal Qiblah*
 - [[Zamzam]] — *The Primordial Well of the Sanctuary, drink of Ismāʿīl, and legacy of ʿAbd al-Muṭṭalib*
-- [[al-Ṣafā]] — *The Sacred Granite Crest, Mount of the Public Call, and beginning of al-Saʿy*
+- [[al-Ṣafā]] — *The hill where the Prophet ﷺ called the clans of Quraysh, and where the going to al-Marwah begins*
 - [[al-Marwah]] — *The White Quartz Crest and terminus of the ritual Saʿy*
 - [[Ḥirāʾ]] — *Jabal al-Nūr; the Peak of Solitude and Dawn of Prophetic Revelation*
 - [[Jabal Abū Qubays]] — *The Ancient Mountain of Makkah, repository of the Black Stone during the Deluge*
