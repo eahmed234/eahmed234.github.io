@@ -12,32 +12,71 @@ tags:
   - awsi
   - badri
   - unverified
-clan: "Banū ʿAbd al-Ashhal (al-Aws)"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 91; vol. 5, pp. 26, 394–395); [[al-Iṣābah]] (vol. 3, pp. 51–52, no. 3165)"
+clan: "[[Banū ʿAbd al-Ashhal]]"
+battles:
+  - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Dhī Qarad|Dhū Qarad]]"
+  - "[[Fatḥ Makkah|Conquest of Makkah]]"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:51–52, no. 3165)"
 ---
 
 # Saʿd b. Zayd al-Ashhalī (سعد بن زيد الأشهلي)
-*Badri Veteran of al-Aws, Commander of the Cavalry at Dhī Qarad, and Smasher of the Idol Manāt*
+*Badrī of the Anṣār who demolished Manāt*
 
-## 1. Lineage and Early Islam
-His full genealogy is recorded by Ibn Ḥajar as:
-**Saʿd b. Zayd b. Mālik b. ʿUbayd b. Kaʿb b. ʿAbd al-Ashhal al-Anṣārī al-Awsī al-Ashhalī** (*al-Iṣābah*, 3:51, no. 3165).
+Saʿd b. Zayd al-Ashhalī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i3.51] The Prophet ﷺ put him in command of the horsemen at [[Ghazwat Dhī Qarad|Dhū Qarad]][^s5.97] and, when [[Fatḥ Makkah|Makkah was conquered]], sent him to demolish the idol Manāt.[^s6.199]
 
-He belonged to the noble chieftain house of Banū ʿAbd al-Ashhal of **[[al-Aws]]**. According to al-Wāqidī, he was present at the **[[Bayʿat al-ʿAqabah al-Thāniyah|Second Pledge of al-ʿAqabah]]**, and he witnessed **[[Ghazwat Badr al-Kubrā|Badr]]** according to Mūsā b. ʿUqbah, Ibn Isḥāq, and the consensus of the maghāzī scholars (*al-Iṣābah*, 3:51–52; *Subul al-Hudā*, 4:91). He subsequently fought at **[[Ghazwat Uḥud|Uḥud]]**, the Battle of the Trench, and all subsequent expeditions.
+## Lineage
 
-## 2. Mission to Najd with the Captives of Banū Qurayẓah (5 AH)
-Following the surrender of **[[Banū Qurayẓah]]**, the Prophet ﷺ dispatched Saʿd b. Zayd al-Ashhalī to the plateau of Najd with a contingent of captives. He was instructed to barter them among the Bedouin tribes in exchange for thoroughbred cavalry horses (*khayl*) and weapons (*silāḥ*) to fortify the defense forces of Madīnah (*Subul al-Hudā*, 5:26; *al-Iṣābah*, 3:52).
+He was Saʿd b. Zayd b. Mālik b. ʿAbd b. Kaʿb b. ʿAbd al-Ashhal al-Anṣārī al-Ashhalī,[^i3.51] of [[al-Aws]].[^s4.102]
 
-## 3. Cavalry Commander at Ghazwat Dhī Qarad (6 AH)
-During **[[Ghazwat Dhī Qarad]]** (the Expedition of the Forest), when ʿUyaynah b. Ḥiṣn al-Fazārī raided the milch-camels of the Prophet ﷺ outside Madīnah, Saʿd b. Zayd al-Ashhalī was the foremost equestrian commander (*al-raʾīs yawmaʾidhin*) who led the Anṣārī horsemen in fierce pursuit alongside **[[al-Miqdād b. ʿAmr]]** ﵁ and **[[Salamah b. al-Akwaʿ]]** ﵁ (*al-Iṣābah*, 3:52).
+## Early Islam and Badr
 
-## 4. Demolition of the Idol Manāt at al-Mushallal (8 AH)
-In Ramaḍān 8 AH, following the Conquest of Makkah, the Messenger of Allāh ﷺ commissioned Saʿd b. Zayd al-Ashhalī at the head of a mounted detachment of twenty horsemen on a special expedition (**[[Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt]]**) (*Subul al-Hudā*, 5:394–395).
+He was present at al-ʿAqabah, according to [[al-Wāqidī]].[^i3.52] He was paired in brotherhood with ʿAmr b. Surāqah.[^s3.366] [[Mūsā b. ʿUqbah]], [[Ibn Isḥāq]] and others name him among those who were present at Badr.[^i3.51]
 
-Their objective was to obliterate **Manāt**, the ancient pagan idol situated by the seashore at al-Mushallal near Qudayd, which had long been venerated by the tribes of Aws, Khazraj, and Ghassān. Upon reaching the sanctuary, Saʿd advanced upon the shrine; the pagan custodian warned him of the goddess's wrath, whereupon a disheveled, naked sorceress emerged cursing him. Saʿd struck her down with his sword, demolished the stone idol to rubble, broke open its treasury, and returned to Madīnah having eradicated one of the greatest idols of Arabia (*Subul al-Hudā*, 5:394–395; *al-Iṣābah*, 3:52).
+## The march to Uḥud
 
-## 5. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, p. 91 (Badr combatants list).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 5, p. 26 (mission to Najd with the Qurayẓah captives).
-3. *[[Subul al-Hudā war-Rashād]]*, vol. 5, pp. 394–395 (expedition to demolish Manāt at al-Mushallal).
-4. *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, vol. 3, pp. 51–52, no. 3165 (comprehensive biographical entry).
+On the march to [[Ghazwat Uḥud|Uḥud]], Mirbaʿ b. Qayẓī, a blind hypocrite, threw dust and would not let the Prophet ﷺ enter his garden. The Prophet ﷺ forbade the people to kill him, but Saʿd had already rushed at him before the prohibition, struck him with his bow and wounded his head. Some of Banū Ḥārithah, Mirbaʿ's people, who held views like his, were angry on his behalf; [[Usayd b. Ḥuḍayr]] ﵁ made for them until the Prophet ﷺ signalled to him to hold back.[^s4.188]
+
+## Banū Qurayẓah
+
+The Prophet ﷺ sent him with captives of [[Banū Qurayẓah]] to Najd, and with them he bought horses and weapons.[^i3.52][^s5.16] According to al-Wāqidī, the Prophet ﷺ sent a group of the captives to al-Shām with [[Saʿd b. ʿUbādah]] ﵁, to be sold for weapons and horses.[^s5.16]
+
+## Dhū Qarad
+
+When ʿUyaynah b. Ḥiṣn raided the grazing herds of [[al-Madīnah al-Munawwarah|Madīnah]],[^i3.52] the Prophet ﷺ put Saʿd in command of the horsemen who had gathered to him and told him: "Go out after the raiders, until I join you with the people."[^s5.97] The standard of the Prophet ﷺ, al-ʿUqāb, was carried by Saʿd b. Zayd.[^s5.101]
+
+[[Ḥassān b. Thābit]] ﵁ composed verse that spoke of "the horsemen of al-Miqdād".[^i3.52] Saʿd was angry and swore never to speak to him, saying that Ḥassān had taken his horsemen and given them to [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵁. Ḥassān apologised: he had not meant that, but al-Miqdād's name suited the rhyme. He then composed further verses to satisfy Saʿd.[^s5.104]
+
+## Al-Ḥudaybiyah
+
+On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], the Prophet ﷺ sent [[ʿAbbād b. Bishr]] ﵁ ahead with a vanguard of twenty horsemen; it is also said that he made Saʿd b. Zayd al-Ashhalī their commander.[^s5.34]
+
+## The demolition of Manāt
+
+Manāt stood at al-Mushallal and belonged to al-Aws, [[al-Khazraj]] and Ghassān. When six nights remained of Ramaḍān in 8 AH, during the Conquest, the Prophet ﷺ sent Saʿd to demolish it. He set out with twenty horsemen. The idol's custodian asked what he wanted, and on hearing that he had come to demolish Manāt, answered, "That is your affair." As Saʿd walked towards the idol, a naked black woman with dishevelled hair came out to him, crying woe and beating her breast, and the custodian called on Manāt to show some of her anger. Saʿd struck the woman and killed her. He advanced to the idol with his companions, and they demolished it. He found nothing in its treasury and returned to the Prophet ﷺ.[^s6.199] The expedition has its own note, [[Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt]].
+
+## Disputes and namesakes
+
+**Command at Dhū Qarad.** Al-Wāqidī and [[Ibn Saʿd]] report that the Prophet ﷺ tied a banner on al-Miqdād's lance, but hold it established that he gave command of the party to Saʿd b. Zayd, and that people ascribed it to al-Miqdād because of Ḥassān's verse.[^s5.97]
+
+**The expedition against the ʿUraniyyīn.** Ibn Isḥāq and most authorities name [[Kurz b. Jābir al-Fihrī|Kurz b. Jābir]] as commander of the [[Sariyyat al-ʿUraniyyīn|expedition against the ʿUraniyyīn]]. Mūsā b. ʿUqbah gives the commander's name as Saʿīd, with an added letter *yāʾ*, whereas others give it as Saʿd b. Zayd al-Ashhalī. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] suggests that Saʿd may have been the head of the Anṣār and Kurz the commander of the whole party.[^s6.117]
+
+**Namesakes.** Abū ʿAmr al-ʿAskarī and Abū Nuʿaym held that he was the Saʿd b. Zayd who reported giving the Prophet ﷺ a sword as a present. Ibn Ḥajar rejects this as an error: that narrator is a different man, Saʿd b. Zayd b. Saʿd al-Ashhalī.[^i3.51][^i3.52] Al-Baghawī also distinguished him from another Saʿd b. Zayd al-Anṣārī.[^i3.52]
+
+## References
+
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
+
+[^i3.51]: *al-Iṣābah*, no. 3165 (3:51); the entry on his namesake is no. 3163.
+[^i3.52]: *al-Iṣābah*, nos. 3165–3166 (3:52), including matter from al-Wāqidī and from the *Dīwān* of Ḥassān.
+[^s3.366]: *Subul al-Hudā*, 3:366.
+[^s4.102]: *Subul al-Hudā*, 4:102.
+[^s4.188]: *Subul al-Hudā*, 4:188.
+[^s5.16]: *Subul al-Hudā*, 5:16, from Ibn Isḥāq and others, and from al-Wāqidī.
+[^s5.34]: *Subul al-Hudā*, 5:34.
+[^s5.97]: *Subul al-Hudā*, 5:97, from Ibn Isḥāq, al-Wāqidī and Ibn Saʿd.
+[^s5.101]: *Subul al-Hudā*, 5:101.
+[^s5.104]: *Subul al-Hudā*, 5:104.
+[^s6.117]: *Subul al-Hudā*, 6:117.
+[^s6.199]: *Subul al-Hudā*, 6:199.
