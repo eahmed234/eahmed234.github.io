@@ -336,3 +336,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 01:18	ʿAbdullāh b. Judʿān	1	62	0	0	-	-	-	clean
 2026-12-24 01:19	ʿUmayr b. al-Ḥumām	1	36	0	0	-	-	-	clean
 2026-12-24 01:25	Abū Saʿd b. Wahb	1	24	0	0	-	-	-	clean
+2026-12-24 01:24	ʿUthmān b. Abī al-ʿĀṣ	1	68	1	0	1	0	0	fixed, re-audit
+2026-12-24 01:25	ʿUthmān b. Abī al-ʿĀṣ	2	92	0	0	-	-	-	passed

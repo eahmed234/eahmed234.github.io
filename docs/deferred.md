@@ -2264,3 +2264,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I7.146.03 — «فأحرز أموالهما» has a singular verb with a dual object; reading taken: "their property was secured", no subject named
 - 2026-12-24 · ledger · I7.146.05 — «سيل مهرور» is likely a misprint; reading taken: the name is kept as printed, Mahrūr
 - 2026-12-24 · ledger · I7.146.07 — the page does not mark whether the reason for the error is al-Rushāṭī's or Ibn Ḥajar's; reading taken: stated with no speaker named
+
+## ʿUthmān b. Abī al-ʿĀṣ
+- 2026-12-24 · ledger · I4.374.08 — al-Marzubānī's ʿUthmān b. Bishr, who charged ʿAmr b. Maʿdīkarib, may be this man or his uncle (Ibn Ḥajar does not know); reading taken: kept as the doubt, not to be told as his deed
+- 2026-12-24 · ledger · B9.668.01 — Ibn Jarīr gives al-Ṭāʾif to Yaʿlā b. Umayyah and al-Baḥrayn to ʿUthmān in year 15, al-Wāqidī gives al-Ṭāʾif to ʿUthmān in year 16 (B10.031.01); reading taken: each stated for its own year, neither preferred
+- 2026-12-24 · rewrite · B11.218.02 — al-Bidāyah has him commander and imam of al-Ṭāʾif until his death, al-Iṣābah has him settle and die in al-Baṣrah; reading taken: al-Iṣābah in the narrative, the other as another account under disputed points

@@ -1,7 +1,7 @@
 # Wafd Thaqīf — *Ṣaḥīḥ Muslim* nos. 2231, 2203, 468
 
 - pages read: M 2231, 2203, 468
-- feeds: Wafd Thaqīf
+- feeds: Wafd Thaqīf, ʿUthmān b. Abī al-ʿĀṣ
 - skipped: isnāds.
 
 ## Ṣaḥīḥayn
