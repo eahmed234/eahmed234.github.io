@@ -60,7 +60,7 @@ The youths went to the Prophet ﷺ after the noon prayer, while he was staying t
 The Prophet ﷺ is reported to have said: "What a good man Rabīʿah is, if only he would shorten some of his hair and raise some of his garment."[^s11.139] He granted Rabīʿah a hundred *wasqs* from [[Ghazwat Khaybar|Khaybar]] every year as provision.[^i2.385][^s11.139]
 
 ## Death
-Rabīʿah died in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, before his brothers Nawfal and Abū Sufyān.[^i2.385] He died in the year 23;[^s11.139] it is said that this was in [[al-Madīnah al-Munawwarah|Madīnah]].[^i2.385]
+Rabīʿah died in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, before his brothers Nawfal and Abū Sufyān.[^i2.385] He died in the year 23;[^s11.139] it is said that he died in that year in [[al-Madīnah al-Munawwarah|Madīnah]].[^i2.385]
 
 ## Differences in the reports
 The annulment of his son's blood is also placed in the sermon at the Kaʿbah on the day of the [[Fatḥ Makkah|conquest of Makkah]], in the words "the first blood I lay down is the blood of Rabīʿah b. al-Ḥārith".[^s5.242] Al-Suhaylī, Ibn Ḥazm and al-Balādhurī explain this as the blood of his son, who was being nursed among Banū Saʿd b. Layth and was killed by [[Banū Hudhayl|Hudhayl]] in the Jāhiliyyah, and they hold that the Prophet ﷺ annulled it at the conquest of Makkah.[^s5.293] Another account has the son being nursed among Banū Hudhayl.[^s11.139]
