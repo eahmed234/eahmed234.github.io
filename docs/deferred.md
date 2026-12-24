@@ -1864,3 +1864,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I4.621.02 — the chain prints «عمرو بن الفلاس», possibly a slip for another form of al-Fallās's name; reading taken: ʿAmr b. al-Fallās, as printed
 - 2026-12-23 · ledger · I4.621.04, I4.622.08 — the narrator from Saʿīd b. ʿAbd al-ʿAzīz is printed «أبو شهر», possibly a slip for another kunyah; reading taken: as printed, a note need not name the narrator
 - 2026-12-23 · ledger · I4.622.02 — whether «هو حكيم أمتي» was also said on the day of Uḥud; reading taken: a second saying of the same report, no occasion given
+- 2026-12-23 · verify · S3.367.14 — «التاريخ المذكور [هو] للأخوة الثانية وهو ابتداء الأخوة» is terse (which brotherhood is "the second"); reading taken: the note keeps "the second brotherhood, which was its beginning"
+- 2026-12-23 · verify · S3.368.01 — whether «وليس باللازم…» is still al-Ḥāfiẓ's answer or al-Ṣāliḥī's comment; reading taken: the sentence is stated with no speaker
+- 2026-12-23 · verify · B10.425.01 — al-Bidāyah has Abū al-Dardāʾ urging retribution after ʿUthmān's killing, while I 4:622 calls soundest that he died in ʿUthmān's caliphate; reading taken: both stated where they stand, without comparison

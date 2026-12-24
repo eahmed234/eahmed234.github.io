@@ -23,7 +23,7 @@ children:
 role: "Judge of Damascus"
 battles:
   - "[[Ghazwat Uḥud]]"
-death: "32 AH, or after Ṣiffīn (disputed)"
+death: "In ʿUthmān's caliphate (the soundest view), in 32 AH by one account; or after Ṣiffīn (disputed)"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:621–622, no. 6132); Ṣaḥīḥ al-Bukhārī"
 ---
 
@@ -31,7 +31,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:62
 
 *ʿUwaymir al-Anṣārī al-Khazrajī ﵁, brother in Islam of Salmān al-Fārisī and judge of Damascus*
 
-Abū al-Dardāʾ ﵁ was a Companion of the [[al-Anṣār|Anṣār]] whom the Prophet ﷺ paired in brotherhood with [[Salmān al-Fārisī|Salmān]] ﵁.[^i4.621][^bukh1968] The Prophet ﷺ called him "the sage of my community",[^i4.622] and he was later judge of Damascus.[^i4.622] He is well known both by his *kunyah*, Abū al-Dardāʾ, and by his name, ʿUwaymir.[^i4.621]
+Abū al-Dardāʾ ﵁ was a Companion of the [[al-Anṣār|Anṣār]] whom the Prophet ﷺ paired in brotherhood with [[Salmān al-Fārisī|Salmān]] ﵁.[^i4.621][^bukh1968] The Prophet ﷺ called him "the sage of my community".[^i4.622] He is named among those who collected the Qurʾān in the Prophet's ﷺ time,[^bukh5004][^s11.330] and he was later judge of Damascus.[^i4.622] He is well known both by his *kunyah*, Abū al-Dardāʾ, and by his name, ʿUwaymir.[^i4.621]
 
 ## Name and lineage
 
@@ -47,7 +47,7 @@ He had been a merchant before the Prophet's ﷺ mission. He said that when he tr
 
 ## Brotherhood with Salmān
 
-The Prophet ﷺ made Salmān and Abū al-Dardāʾ brothers.[^bukh1968] Salmān visited him and found Umm al-Dardāʾ in shabby clothes; she told him that his brother Abū al-Dardāʾ had no need of this world. Abū al-Dardāʾ made food for his guest and told him to eat, saying that he himself was fasting, but Salmān would not eat until his host did. At night Salmān twice told him to sleep when he rose to pray, and at the end of the night the two prayed together. Salmān then said to him: "Your Lord has a right over you, your self has a right over you, and your family has a right over you, so give each one who has a right his due." Abū al-Dardāʾ told the Prophet ﷺ of this, and he said: "Salmān has spoken the truth."[^bukh1968] In another report the Prophet ﷺ told Abū al-Dardāʾ: "Salmān has more understanding than you."[^i3.119]
+The Prophet ﷺ made Salmān and Abū al-Dardāʾ brothers.[^bukh1968] Salmān visited him and found Umm al-Dardāʾ in shabby clothes; she told him that his brother Abū al-Dardāʾ had no need of this world. Abū al-Dardāʾ made food for his guest and told him to eat, saying that he himself was fasting, but Salmān would not eat until his host did, so Abū al-Dardāʾ ate. At night Salmān twice told him to sleep when he rose to pray, and at the end of the night the two prayed together. Salmān then said to him: "Your Lord has a right over you, your self has a right over you, and your family has a right over you, so give each one who has a right his due." Abū al-Dardāʾ told the Prophet ﷺ of this, and he said: "Salmān has spoken the truth."[^bukh1968] In another report the Prophet ﷺ told Abū al-Dardāʾ: "Salmān has more understanding than you."[^i3.119]
 
 ## Qurʾān and learning
 
@@ -65,11 +65,11 @@ After the killing of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, Abū al-Dardāʾ w
 
 ## Disputed points
 
-**The brotherhood.** Al-Wāqidī denied that Salmān was paired with Abū al-Dardāʾ, on the ground that Salmān became Muslim only after Uḥud and that his first campaign was [[Ghazwat al-Khandaq|al-Khandaq]].[^s3.365][^s3.366] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered that the date given for the pairing was that of the beginning of the brotherhood, which the Prophet ﷺ went on renewing as people entered Islam and came to [[al-Madīnah al-Munawwarah|Madīnah]],[^s3.367] so that it need not all have taken place at once.[^s3.368]
+**The brotherhood.** [[al-Wāqidī|Al-Wāqidī]] denied that Salmān was paired with Abū al-Dardāʾ, on the ground that Salmān became Muslim only after Uḥud and that his first campaign was [[Ghazwat al-Khandaq|al-Khandaq]].[^s3.366][^s3.367] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered that the date mentioned for the brotherhood is that of the second brotherhood, which was its beginning, and that the Prophet ﷺ went on renewing it as people entered Islam and came to [[al-Madīnah al-Munawwarah|Madīnah]].[^s3.367] The pairings need not all have been made at one time.[^s3.368]
 
 **The collectors of the Qurʾān.** In another report Anas named the four as [[Ubayy b. Kaʿb]], Muʿādh b. Jabal, Zayd b. Thābit and Abū Zayd, without Abū al-Dardāʾ.[^bukh5003]
 
-**His death.** Saʿīd b. ʿAbd al-ʿAzīz said that Abū al-Dardāʾ and Kaʿb al-Aḥbār died when two years remained of ʿUthmān's caliphate, and [[al-Wāqidī]] and others that he died in the year 32. Ibn ʿAbd al-Barr held that he died after Ṣiffīn. The soundest view among the scholars of ḥadīth is that he died in ʿUthmān's caliphate.[^i4.622] This does not agree with the report that places him with Muʿāwiyah after ʿUthmān was killed.[^b10.425]
+**His death.** Saʿīd b. ʿAbd al-ʿAzīz said that Abū al-Dardāʾ and Kaʿb al-Aḥbār died when two years remained of ʿUthmān's caliphate, and al-Wāqidī and others that he died in the year 32. Ibn ʿAbd al-Barr held that he died after Ṣiffīn. The soundest view among the scholars of ḥadīth is that he died in ʿUthmān's caliphate.[^i4.622]
 
 ## References
 
@@ -88,7 +88,6 @@ After the killing of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, Abū al-Dardāʾ w
 [^i4.200]: *al-Iṣābah*, 4:200, from al-Bukhārī's *Tārīkh*, with a sound chain.
 [^i4.621]: *al-Iṣābah*, no. 6132 (4:621).
 [^i4.622]: *al-Iṣābah*, no. 6132 (4:622).
-[^s3.365]: *Subul al-Hudā*, 3:365.
 [^s3.366]: *Subul al-Hudā*, 3:366.
 [^s3.367]: *Subul al-Hudā*, 3:367.
 [^s3.368]: *Subul al-Hudā*, 3:368.
