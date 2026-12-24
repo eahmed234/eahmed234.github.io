@@ -2714,3 +2714,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.277.20 — Kilāb's mother is Hind (or Nuʿm) bint Surayr at 1:277, but Daʿd bint Shurayd, or Daʿd as Hind's mother, at 6:403; reading taken: both reported
 ## Muʿādh b. ʿAmr b. al-Jamūḥ
 - 2026-12-24 · fix · S 4:86–87 — the possibility that another mother was also called ʿAfrāʾ reads «أم معوذ» on 4:86 and «أم معاذ» on 4:87; reading taken: that possibility left out, only the one about a brother of Muʿawwidh called Muʿādh added
+
+## Muḍar b. Nizār
+- 2026-12-24 · ledger · S1.289.02 — «يضير قلب من رآه» looks like a misprint for a verb of the root m-ḍ-r; reading taken: the print, "affect (yaḍīr, lit. harm) the heart", the sense not pressed
+- 2026-12-24 · ledger · S1.290.02 — whom al-Balādhurī's «أوصى له بحمار» means (Anmār precedes); reading taken: "him", unnamed
+- 2026-12-24 · ledger · S1.289.08 — where the report from Ibn ʿAbbās ends; reading taken: the testament-and-judgment story to S1.291.08 is the one report
+- 2026-12-24 · ledger · S1.292.05 — which view al-Jawwānī's «والأول أصح» means; reading taken: "the first is sounder", read as Qays son of ʿAylān
