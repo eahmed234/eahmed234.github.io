@@ -2399,3 +2399,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.212.11 / I6.46.02 — al-Wāqidī mentions that he accepted Islam, while the reports call him a Jew and *Subul* says attachment to his religion had prevailed over him; reading taken: "He is reported to have accepted Islam", both kept
 - 2026-12-24 · verify · I6.46.04 / S4.212.11 — *al-Iṣābah* prints «بني القطيون», *Subul* «بني ثعلبة بن الفطيون», possibly one name with a misprint; reading taken: both listed as printed
 - 2026-12-24 · verify · I6.47.08 — «مهروز», where *Subul* 8:406–407 has «مهزور» as a watercourse of these gardens; reading taken: "the further name Mahrūz", as printed
+
+## Abū Ṭalḥah al-Anṣārī
+
+- 2026-12-24 · ledger · I2.502.11 — «وفي رواية ابن سعد خير من ألف رجل» stands after the marriage report, with nothing there it can complete; reading taken: the words recorded as they stand, not attached to the report of his voice unless another page does so
+- 2026-12-24 · ledger · I2.503.01 — «وهذا قد يخالف قول من قال: إنه شهد العقبة» has no clear referent; reading taken: "this may conflict", the referent not named
+- 2026-12-24 · ledger · I2.502.08 — the print has «ما مثلك برد», evidently «يرد»; reading taken: "a man like you is not turned away"
+- 2026-12-24 · ledger · I2.502.05 — the verse has «في سلاحي صيد» at 2:502 and «في جرابي صيد» at 7:194; reading taken: each entry as printed
+- 2026-12-24 · ledger · M2144.09 — the print has «فقال: ثم تصنعت له», with no speech after «فقال:»; reading taken: the entry gives the narrative (he ate and drank, then she beautified herself) and nothing for «فقال»
+- 2026-12-24 · rewrite · M 2528 — Muslim has «وبين طلحة», which *Subul* 3:365 takes as Abū Ṭalḥah; reading taken: the note says he was paired with Abū ʿUbaydah, the footnote records that Muslim's wording is "Ṭalḥah", and the dispute with Ibn Isḥāq's pairing is given
+- 2026-12-24 · rewrite · K 1342 — «يقارف» is glossed only by a narrator's opinion, and the daughter is not named; reading taken: the word left in Arabic with Fulayḥ's gloss in the footnote, the daughter unnamed
+- 2026-12-24 · verify · K 3085 — the report of the stumbling camel places it on a return from ʿUsfān and names no campaign; reading taken: told under "In Madīnah" as printed, not under Khaybar
+- 2026-12-24 · verify · I2.503.02 — the page says «العقبة» without saying which pledge; reading taken: the note says "al-ʿAqabah", its existing link to the second pledge left in place
+- 2026-12-24 · verify · M 1305 — in Abū Kurayb's wording the left side is done as the right («فصنع به مثل ذلك») before it is handed to Abū Ṭalḥah; reading taken: the note gives the version in which he received the whole left side and does not set this wording out separately
+- 2026-12-24 · fix · I 2:503 (I2.503.01) — «وهذا قد يخالف قول من قال: إنه شهد العقبة» does not show what «وهذا» refers to; reading taken: the note says Ibn Ḥajar raises a possible conflict with the view that he was at al-ʿAqabah, without naming what conflicts
