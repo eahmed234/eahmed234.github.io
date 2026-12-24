@@ -52,6 +52,10 @@ In the same report: I heard him chanting the words of Ibn Rawāḥah as he carri
 > تعدون أنتم الفتح فتح مكة، وقد كان فتح مكة فتحا، ونحن نعد الفتح بيعة الرضوان يوم الحديبية، كنا مع النبي صلى الله عليه وآله وسلم أربع عشرة مائة
 Al-Barāʾ said: you reckon the victory to be the conquest of Makkah, and the conquest of Makkah was a victory; but we reckon the victory to be the Pledge of al-Riḍwān on the day of al-Ḥudaybiyah. We were fourteen hundred with the Prophet ﷺ.
 
+### K4150.02 · matn · plain
+> والحديبية بئر، فنزحناها فلم نترك فيها قطرة، فبلغ ذلك النبي صلى الله عليه وآله وسلم فأتاها، فجلس على شفيرها، ثم دعا بإناء من ماء فتوضأ، ثم مضمض ودعا ثم صبه فيها، فتركناها غير بعيد، ثم إنها أصدرتنا ما شئنا نحن وركابنا.
+In the same report: al-Ḥudaybiyah was a well; we drew it out until we had not left a drop in it. That reached the Prophet ﷺ, and he came to it, sat on its edge, called for a vessel of water, made ablution, rinsed his mouth, supplicated and poured it into it; we left it a short while, and then it supplied us and our mounts with as much as we wished.
+
 ### K4170.01 · matn · plain
 > فقلت: طوبى لك، صحبت النبي صلى الله عليه وآله وسلم وبايعته تحت الشجرة، فقال: يا ابن أخي، إنك لا تدري ما أحدثنا بعده.
 Al-Musayyab said to him: "Blessed are you! You were a Companion of the Prophet ﷺ and pledged to him under the tree." He said: "Son of my brother, you do not know what we did after him."
