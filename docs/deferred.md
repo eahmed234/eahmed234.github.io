@@ -2231,3 +2231,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Yāmīn b. ʿUmayr
 - 2026-12-24 · ledger · I6.502.02 — the second man who secured his property is printed «أبي سعيد بن عمرو بن وهب», while *Subul* 4:323 has «أبو سعد بن وهب»; reading taken: the entry keeps the print (Abū Saʿīd b. ʿAmr b. Wahb)
 - 2026-12-24 · rewrite · S4.323.15, I6.502.02 — the two printings of the second man's name; reading taken: the note writes «Abū Saʿd b. Wahb» (as *Subul* and the linked note) and gives the *al-Iṣābah* printing in the footnote
+
+## Zayd b. Khārijah
+- 2026-12-24 · rewrite · I3.044.03 / B9.057.02 — the man addressed is «عبد الله بن خولة» in *al-Iṣābah* and «عبد الله بن رواحة» in *al-Bidāyah*; reading taken: both versions reported
+- 2026-12-24 · ledger · I8.80.02 — «أمهما» does not name the second child of Huzaylah in the sentence; reading taken: Ibn Saʿd cited only for Ḥabībah's being Khārijah's daughter
+- 2026-12-24 · verify · S12.435.02 — «رواية زيد» does not say which Zayd (Zayd b. Ḥārithah or Zayd b. Khārijah) Aḥmad and ʿAlī b. al-Madīnī preferred; reading taken: "the narration of Zayd", unspecified. Superseded 2026-12-24 · fix: read as Zayd b. Khārijah, the narration set against Khārijah b. Zayd in the same sentence
