@@ -400,6 +400,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · ledger · I4.468.06 — quotation marks of the print close after «ففتح الله عليه», placing the narrative inside the Prophet's words; reading taken: only «ادعوا لي عليا» as his saying
 - 2026-12-15 · fix · S 4:309 (S4.309.11) — ledger has no entry for «ويقال: دفعه إلى أبي بكر الصديق»; reading taken: note adds "it is said that he gave it to Abū Bakr al-Ṣiddīq"
 - 2026-12-15 · fix · S 12:324 — ledger has no entry for Ibn ʿAbbās's «وكان العباس، والفضل وقثم يقلبونه مع علي وكان أسامة بن زيد، وصالح مولاه يصبان الماء، وجعل علي يغسله»; reading taken: note gives it beside ʿIkrimah's report
+- 2026-12-24 · ledger · S11.288.02 — «حيث رمى بها رسول الله» (Ṭalḥah's withered hand) is unclear as printed; reading taken: withered since the day of Uḥud, no more
+- 2026-12-24 · ledger · S11.288.06–07 — several of ʿAlī's sons are said to have died «بالطائف», which looks like a slip; reading taken: no place of death from this passage
+- 2026-12-24 · ledger · S11.288.08 — «وحمانة» among the daughters may be a misprint; reading taken: name not used
+- 2026-12-24 · ledger · S11.289.03 — «فإذا ثبت لنا الشيء…» may or may not continue Ibn ʿAbbās; reading taken: no speaker named
+- 2026-12-24 · ledger · S11.292.00 — «نفد» in ʿUmar's report is unclear (perhaps «ونفر»); reading taken: word not rendered
+- 2026-12-24 · ledger · S11.303.03 — «لا يسألني» (on Ibn al-Sawdāʾ) looks corrupt; reading taken: only that ʿAlī sent him to al-Madāʾin
+- 2026-12-24 · ledger · S11.305.04 — «صبيحة قدر لسبع عشرة من رمضان» looks misprinted; reading taken: night of Friday, seventeenth of Ramaḍān
+- 2026-12-24 · ledger · S11.306.00 — «ليلة عشرة من رمضان» may have lost a word; reading taken: no date from this entry
 
 ## Ṭalḥah b. ʿUbaydillāh
 
