@@ -2091,3 +2091,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Walīd b. ʿUtbah
 - 2026-12-24 · ledger · I8.278.32 — «أبو حذيفة بن عقبة» looks like a slip for «بن عتبة»; reading taken: kept as printed in the snippet, a note calls him Abū Ḥudhayfah and gives no nasab from this page
 - 2026-12-24 · rewrite · K5088, I8.278.32 — whether Sālim's wife was Hind or Fāṭimah bint al-Walīd, or the two are one woman, is not settled on these pages; reading taken: the note gives both names and does not identify them
+
+## Masʿūd b. Sinān al-Sulamī
+
+- 2026-12-24 · ledger · I6.79.07 — Ibn al-Athīr distinguishes «الأول» from the man killed at al-Yamāmah, and «الأول» is not named; reading taken: "the first", as printed, with no identification in the entry
