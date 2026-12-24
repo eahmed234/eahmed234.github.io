@@ -41,7 +41,7 @@ In listing those who made the second emigration to [[Abyssinia|al-Ḥabashah]], 
 
 ## His judgements
 
-Of a report narrated by Abū Nuʿaym about the Prophet's ﷺ birth, he wrote that its chain was extremely weak and that he mentioned it only to draw attention to it, because it was well known in the books on the birth.[^s1.329]
+Of a report narrated by Abū Nuʿaym of what Āminah was told while she was carrying the Prophet ﷺ, he wrote that its chain was extremely weak and that he mentioned it only to draw attention to it, because it was well known in the books on the Prophet's ﷺ birth.[^s1.328][^s1.329]
 
 Some old copies of Ibn Ḥajar's *Fatḥ al-Bārī*, followed by al-Suyūṭī and al-Qasṭallānī, state that Aḥmad related from al-Shaʿbī that the pause in revelation lasted three years, and that Ibn Isḥāq was certain of it. He called this a mistake without doubt, the ascription to Ibn Isḥāq being worse, and remarked that Ibn Ḥajar seemed to have followed another writer without consulting Aḥmad's work.[^s1.4][^s2.273]
 
@@ -54,6 +54,7 @@ He raised four objections to Ibn Ḥajar's discussion of a story connected with 
 [^s1.3]: *Subul al-Hudā*, 1:3.
 [^s1.4]: *Subul al-Hudā*, 1:4.
 [^s1.5]: *Subul al-Hudā*, 1:5.
+[^s1.328]: *Subul al-Hudā*, 1:328.
 [^s1.329]: *Subul al-Hudā*, 1:329.
 [^s2.273]: *Subul al-Hudā*, 2:273.
 [^s2.389]: *Subul al-Hudā*, 2:389.
