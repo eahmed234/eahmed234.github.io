@@ -39,7 +39,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:72–75, no. 46
 
 ## Lineage and family
 
-He was ʿAbdullāh b. Rawāḥah b. Thaʿlabah b. Imriʾ al-Qays b. ʿAmr b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. [[al-Khazraj]] b. al-Ḥārith b. al-Khazraj, al-Anṣārī al-Khazrajī. His kunyah was Abū Muḥammad; it is also said to have been Abū Rawāḥah, or Abū ʿAmr. His mother, Kabshah bint Wāqid b. ʿAmr b. al-Iṭnābah, was also of al-Khazraj. He left no descendants.[^i4.72]
+He was ʿAbdullāh b. Rawāḥah b. Thaʿlabah b. Imriʾ al-Qays b. ʿAmr b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj b. al-Ḥārith b. [[al-Khazraj]], al-Anṣārī al-Khazrajī. His kunyah was Abū Muḥammad; it is also said to have been Abū Rawāḥah, or Abū ʿAmr. His mother, Kabshah bint Wāqid b. ʿAmr b. al-Iṭnābah, was also of al-Khazraj. He left no descendants.[^i4.72]
 
 His sister ʿAmrah bint Rawāḥah was the wife of [[Bashīr b. Saʿd]] and asked Bashīr to single out her son with a gift over his brothers, which the Prophet ﷺ rejected.[^i8.244] [[Zayd b. Arqam]] was an orphan in Ibn Rawāḥah's care.[^s6.147]
 
