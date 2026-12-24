@@ -424,7 +424,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[ʿAdī b. Ḥātim al-Ṭāʾī]] ﵁ — *Chieftain of Ṭayyiʾ, son of the generous Ḥātim, and steadfast pillar against Riddah*
 - [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ — *Youngest of Thaqīf's delegates, governor of al-Ṭāʾif, who held his people back from apostasy*
 - [[Buraydah b. al-Ḥuṣayb]] ﵁ — *The Aslamī who met the Prophet ﷺ on the road of the Hijrah and raised his turban as a banner*
-- [[Abū Barzah al-Aslamī]] ﵁ — *Badri veteran, slayer of the blasphemer Ibn Khaṭal at the Conquest, and ascetic companion*
+- [[Abū Barzah al-Aslamī]] ﵁ — *Companion of early Islam, reported to have killed Ibn Khaṭal at the Conquest, later settled in al-Baṣrah*
 - [[Abū ʿĀmir al-Ashʿarī]] ﵁ — *Paternal uncle of Abū Mūsā, commander of the expedition to Awṭās, and martyr for whom the Prophet prayed*
 - [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — *Companion of al-ʿAqabah and Badr who estimated the date harvest of Madīnah*
 - [[Farwah b. ʿAmr al-Judhāmī]] ﵁ — *Roman governor of Maʿān who accepted Islam and was crucified by the Byzantines for his faith*

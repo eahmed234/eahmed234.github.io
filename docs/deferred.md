@@ -2621,3 +2621,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.280.03 — «وكان رئيس أهل مكة» after the mother's nasab: who was head of the people of Makkah is not clear; reading taken: no one is named for it
 - 2026-12-24 · ledger · S1.280.04, S1.283.14 — the two lists of sons differ («ريص»/«ريث», «محارب»/«محارث», Qays only in the first); reading taken: both lists recorded as printed
 - 2026-12-24 · ledger · S1.280.21 — «وأمه ليلى بنت الحارث» closes the section on Ghālib just after a clause about his son Taym al-Adram: whose mother is meant is not clear; reading taken: she is not named as Fihr's wife
+
+## Abū Barzah al-Aslamī
+- 2026-12-24 · ledger · I6.341.02 — whose name «اسمه عبد الله» means in Ibn Ḥajar's remark; reading taken: "perhaps his name was ʿAbdullāh, and he was called ʿUbayd", referent not supplied
+- 2026-12-24 · ledger · I6.341.04 — «أسلم بن أنصى» looks like a misprint; reading taken: kept as "Anṣā", lineage not to be extended past Aslam
+- 2026-12-24 · ledger · I6.341.11 — «قتلت ابن حطل» against «هلال بن خطل» on the same page; reading taken: kept as printed, "Ibn Ḥaṭal"
+- 2026-12-24 · ledger · I6.341.13 — «وابنه ابنه منية بنت عبيد بن أبي برزة», apparently «ابنة ابنه»; reading taken: only her name as printed, no relation stated
+- 2026-12-24 · ledger · I6.341.14 — whose father «وأبوه» means; reading taken: "and his father", not identified
+- 2026-12-24 · ledger · I6.342.08 — which view «بالأول» al-Ḥākim Abū Aḥmad affirmed; reading taken: "the first", not identified
+- 2026-12-24 · ledger · I7.33.02 — «عن أصله», possibly «عن أهله»; reading taken: not used as a source for al-Wāqidī's report
+- 2026-12-24 · ledger · I7.33.03 — which name «بالتصغير» applies to; reading taken: "in the diminutive", no form supplied
+- 2026-12-24 · fix · I6.341.02 — «اسمه عبد الله» apparently means the father's name, but the pronoun is not explicit; reading taken: "perhaps ʿAbdullāh was the name, and ʿUbayd what its bearer was called"
+- 2026-12-24 · fix · M 2472 — ledger has no entry for «فطلب في القتلى» or «ثم قتلوه»; reading taken: Julaybīb searched for among the slain, found beside seven he had killed before being killed
