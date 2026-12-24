@@ -2052,3 +2052,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S11.98.12 — the sentence lacks the word for what the good news about al-ʿAbbās was; reading taken: not cited for the news of his Islam
 - 2026-12-23 · fix · I 7:113 — «والمحفوظ أنه أسلم لما بشر العباس» may be a slip for the freeing, against «وكان إسلامه قبل بدر»; reading taken: "the preserved account is instead of an acceptance of Islam when al-ʿAbbās was given the good news" of Khaybar, without saying whose
 - 2026-12-23 · fix · S 5:194 — «فأمر أبا رافع بالرحيل» may mean he was to set out or to have the departure announced, and he is then left behind; reading taken: "gave Abū Rāfiʿ the order for departure"
+
+## Saʿd b. al-Rabīʿ
+- 2026-12-23 · rewrite · S3.204.09 — «نقيب» is singular after the pair Saʿd b. al-Rabīʿ / ʿAbdullāh b. Rawāḥah, so the page does not say which was naqīb of Banū al-Ḥārith; reading taken: the note names no clan for his office
+- 2026-12-23 · rewrite · I 3:49, S 4:222 — Umm Saʿd as a woman sitting on Abū Bakr's garment, and a little daughter on his chest, may be one story or two; reading taken: told as two reports, the little girl unnamed
