@@ -2303,3 +2303,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Muʿawwidh b. ʿAfrāʾ
 - 2026-12-24 · rewrite · S4.75.61 — the martyr list's sentence on ʿAwf and Muʿawwidh is garbled («سنهما أربع عشرة سنة من المهاجرين») and may have lost words; reading taken: they are listed among the martyrs, no age given
 - 2026-12-24 · rewrite · I8.132.61 — al-Rubayyiʿ's lineage is printed «بنت معوذ بن عفراء بن حزام بن جندب», unlike her father's lineage elsewhere; reading taken: that lineage is not given
+- 2026-12-24 · verify · I 8:240 — Ibn al-Kalbī has Muʿādh and Muʿawwidh killed and their mother come to the Prophet ﷺ, with words that are unclear as printed («هذا سر بني عوف»); Ibn al-Athīr disputes that Muʿādh was killed at Badr; reading taken: the report is left out, Muʿawwidh's death at Badr rests on other pages
