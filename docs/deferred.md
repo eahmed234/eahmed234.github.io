@@ -2591,3 +2591,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Nahdiyyah
 - 2026-12-24 · rewrite · I 8:438 (no. 12174) — whether Umm ʿAfīf al-Nahdiyyah, who reported the women's pledge, is this woman; no page identifies them; reading taken: not mentioned, alias removed
+
+## Fihr b. Mālik
+- 2026-12-24 · ledger · S1.280.09 — «وقيس. وهو قريش»: the pronoun follows the name of the son Qays, but the argument that follows (and 1:283) is about Fihr; reading taken: Fihr
+- 2026-12-24 · ledger · S1.280.03 — «وكان رئيس أهل مكة» after the mother's nasab: who was head of the people of Makkah is not clear; reading taken: no one is named for it
+- 2026-12-24 · ledger · S1.280.04, S1.283.14 — the two lists of sons differ («ريص»/«ريث», «محارب»/«محارث», Qays only in the first); reading taken: both lists recorded as printed
