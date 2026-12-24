@@ -25,7 +25,7 @@ Sūrat al-Masad is the sūrah that begins "May the hands of Abū Lahab perish". 
 
 ## Occasion
 
-When the verse "And warn your closest kin" was sent down, the Prophet ﷺ went out, climbed al-Ṣafā and cried "Yā ṣabāḥāh!" Those who heard asked who it was and gathered to him. He asked whether they would believe him if he told them that horsemen were coming out from the foot of the mountain, and they said that they had never found him to lie. He said, "Then I am a warner to you ahead of a severe punishment." Abū Lahab said, "May you perish! Did you gather us only for this?" and stood up, and the sūrah was sent down.[^bukh4971] In another report he said, "May you perish for the rest of the day!"[^s2.324] On that day al-Aʿmash recited the first verse with the words "and he has perished" (*wa-qad tabb*).[^bukh4971] The Prophet ﷺ gave this warning openly,[^s2.322] as part of his [[al-Daʿwah al-Sirriyyah wal-Jahriyyah|public call]].
+When the verse "And warn your closest kin" was sent down, the Prophet ﷺ went out, climbed al-Ṣafā and cried "Yā ṣabāḥāh!" Those who heard asked who it was and gathered to him. He asked whether they would believe him if he told them that horsemen were coming out from the foot of the mountain, and they said that they had never found him to lie. He said, "Then I am a warner to you ahead of a severe punishment." Abū Lahab said, "May you perish! Did you gather us only for this?" and stood up, and the sūrah was sent down.[^bukh4971] In another report he said, "May you perish for the rest of the day!"[^s2.324] When al-Aʿmash related the account of the gathering at al-Ṣafā, he recited the first verse with the words "and he has perished" (*wa-qad tabb*).[^bukh4971] The Prophet ﷺ gave this warning openly,[^s2.322] as part of his [[al-Daʿwah al-Sirriyyah wal-Jahriyyah|public call]].
 
 ## The verses
 
@@ -59,7 +59,7 @@ In another wording, Abū Bakr answered that his companion was not a poet and had
 
 ## The Prophet's daughters
 
-Two daughters of the Prophet ﷺ, [[Ruqayyah bint Rasūlillāh|Ruqayyah]] and Umm Kulthūm, had been married to sons of Abū Lahab: Ruqayyah to ʿUtbah and Umm Kulthūm to ʿUtaybah. When the sūrah came down, Abū Lahab told his sons that he would have nothing to do with them unless they divorced the daughters of Muḥammad. The Prophet ﷺ asked ʿUtbah to divorce Ruqayyah, and she asked for it too; his mother, "the carrier of firewood", also told him to divorce her, saying that she had changed her religion. The sons left their wives without having consummated the marriages, and Ruqayyah then married [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ in [[Makkah al-Mukarramah|Makkah]].[^s11.33] After Ruqayyah's death, ʿUthmān married Umm Kulthūm in Rabīʿ al-Awwal of the year 3 AH.[^s11.36]
+Two daughters of the Prophet ﷺ, [[Ruqayyah bint Rasūlillāh|Ruqayyah]] and Umm Kulthūm, had been married to sons of Abū Lahab: Ruqayyah to ʿUtbah and Umm Kulthūm to ʿUtaybah. When the sūrah came down, Abū Lahab told his sons that he would have nothing to do with them unless they divorced the daughters of Muḥammad. The Prophet ﷺ asked ʿUtbah to divorce Ruqayyah, and she asked for it too; his mother, "the carrier of firewood", also told him to divorce her, saying that she had changed her religion. The sons left their wives without having consummated the marriages, and Ruqayyah then married [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ in [[Makkah al-Mukarramah|Makkah]].[^s11.33] Al-Dūlābī held that ʿUthmān married her in the Jāhiliyyah; others, that it was after he accepted Islam.[^s11.33] After Ruqayyah's death, ʿUthmān married Umm Kulthūm in Rabīʿ al-Awwal of the year 3 AH.[^s11.36]
 
 According to Abū ʿUmar, it was ʿUtbah who had married Umm Kulthūm, and Abū Lahab ordered him to leave her, the marriage still unconsummated, after the Prophet ﷺ was sent.[^i8.460]
 
@@ -77,6 +77,6 @@ According to Abū ʿUmar, it was ʿUtbah who had married Umm Kulthūm, and Abū 
 [^s2.463]: *Subul al-Hudā*, 2:463.
 [^s2.464]: *Subul al-Hudā*, 2:464.
 [^s10.256]: *Subul al-Hudā*, 10:256, from Asmāʾ bint Abī Bakr, Ibn ʿAbbās and Abū Bakr.
-[^s11.33]: *Subul al-Hudā*, 11:33, from Qatādah and Muṣʿab b. al-Zubayr.
+[^s11.33]: *Subul al-Hudā*, 11:33; the account of the divorces from Qatādah and Muṣʿab b. al-Zubayr.
 [^s11.36]: *Subul al-Hudā*, 11:36.
 [^i8.460]: *al-Iṣābah*, no. 12226 (8:460).

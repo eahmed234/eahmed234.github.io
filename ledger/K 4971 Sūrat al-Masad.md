@@ -27,7 +27,7 @@ Abū Lahab said, "May you perish! Did you gather us only for this?" Then he stoo
 
 ### K4971.05 · matn · plain
 > فنزلت: ﴿تبت يدا أبي لهب وتب﴾ ⦗١٨٠⦘ (وقد تب)». هكذا قرأها الأعمش يومئذ
-Then "May the hands of Abū Lahab perish, and may he perish" was sent down ("and he has perished"); al-Aʿmash recited it thus that day.
+Then "May the hands of Abū Lahab perish, and may he perish" was sent down ("and he has perished"); al-Aʿmash recited it thus that day (when he related the report, not the day of the warning).
 
 ### K4972.01 · matn · plain
 > عن ابن عباس : «أن النبي صلى الله عليه وآله وسلم خرج إلى البطحاء، فصعد إلى الجبل فنادى: يا صباحاه، فاجتمعت إليه قريش
