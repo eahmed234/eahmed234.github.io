@@ -6,6 +6,11 @@
 - 2026-12-24 · rewrite · S6.401.02, I4.314.01 — the companion is «عاصم … من بني رقاش» (Subul) or «عصام … من بني رواس» (al-Iṣābah); reading taken: "a man of Banū ʿĀmir", unnamed
 - 2026-12-24 · rewrite · I1.706.03 — the letter's dues («على الحارثة العشر وعلى العامرة نصف العشر») are obscure; reading taken: "dues of a tenth and half a tenth"
 
+## ʿAlī b. Abī Ṭālib
+- 2026-12-24 · rewrite · I4.468.15, S11.307.02 — killed on the night of 17 Ramaḍān 40, and «توفي … ليلة الأحد السابع والعشرين» (or 29th, 19th); reading taken: both given in the disputes section, not reconciled
+- 2026-12-24 · rewrite · S11.288.06–07 — several sons are said to have died at «الطائف», evidently a slip; reading taken: no place of death given for them
+- 2026-12-24 · rewrite · K 357, S 5:231 — the man or two men Umm Hāniʾ protected; reading taken: one man, "two men, in another report"
+
 Points that a ledger, rewrite, verify or fix session could not settle from the page, and that did not need
 the owner: whichever way they were answered, the note would not be wrong, only possibly less complete. The
 note follows the cautious reading stated on each line (says less, keeps the qualifier, writes the name as
