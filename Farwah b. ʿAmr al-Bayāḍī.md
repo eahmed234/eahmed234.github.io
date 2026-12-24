@@ -17,6 +17,7 @@ clan: Banū Bayāḍah
 role: Companion; estimator of the date harvest of Madīnah
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Khaybar|Khaybar]]"
 primary_source: "*al-Iṣābah*, no. 6993 (5:278–279); *Subul al-Hudā*, 3:273, 367; 5:143; 6:312"
 ---
 
@@ -31,9 +32,9 @@ He was Farwah b. ʿAmr b. Wadqah b. ʿUbayd b. Ghānim b. Bayāḍah al-Anṣār
 
 ## Life with the Prophet ﷺ
 
-He was among those present at al-ʿAqabah and at Badr.[^i5.278] On the Prophet's ﷺ arrival after [[al-Hijrah ilā al-Madīnah|the Hijrah]], Farwah and Ziyād b. Labīd, of Banū Bayāḍah, came into his way and invited him to stay, offering support, honour, wealth, numbers and strength. The Prophet ﷺ answered: "Let her go her way, for she is under command."[^s3.273] In [[al-Muʾākhāh|the brotherhood]], the Prophet ﷺ paired him with ʿAbdullāh b. Makhramah al-ʿĀmirī.[^i5.278][^s3.367]
+He was among those present at al-ʿAqabah and at Badr.[^i5.278] On the Prophet's ﷺ arrival after [[al-Hijrah ilā al-Madīnah|the Hijrah]], Farwah and Ziyād b. Labīd, of Banū Bayāḍah, came into his way and invited him to stay, offering support, honour, wealth, numbers and strength. The Prophet ﷺ answered, of his she-camel: "Let her go her way, for she is under command."[^s3.273] In [[al-Muʾākhāh|the brotherhood]], the Prophet ﷺ paired him with ʿAbdullāh b. Makhramah al-ʿĀmirī.[^i5.278][^s3.367]
 
-At Khaybar the Prophet ﷺ ordered the spoils to be gathered and appointed Farwah over them. They were divided into five parts, and the Prophet ﷺ ordered four of the fifths to be sold to whoever wished; Farwah sold them, and the Prophet ﷺ divided that among his Companions.[^s5.143]
+At Khaybar the Prophet ﷺ ordered the spoils to be gathered and appointed Farwah over them. They were divided into five parts, and the Prophet ﷺ ordered four of the fifths to be sold to whoever wished; Farwah sold them, and that was divided among the Prophet's ﷺ Companions.[^s5.143]
 
 The Prophet ﷺ used to send him to estimate (*kharṣ*) the fruit of the people of Madīnah.[^i5.278] On entering a garden he would count the clusters of dates in it and multiply them one by another according to what he saw in them, and he would not err.[^i5.279]
 
