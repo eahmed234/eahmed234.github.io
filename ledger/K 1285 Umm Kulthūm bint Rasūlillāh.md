@@ -16,6 +16,10 @@
 > هل فيكم من أحد لم يقارف الليلة؟. فقال أبو طلحة: أنا، قال: فانزل في قبرها. فنزل في قبرها فقبرها
 "Is there among you anyone who has not *qārafa* tonight?" Abū Ṭalḥah said, "I." He said, "Then go down into her grave." So he went down into her grave and buried her.
 
+### K1342.02 · matn · via
+> قال فليح: أراه يعني الذنب
+Fulayḥ (a transmitter) said: I think it means sin.
+
 ## The silk
 
 ### K5842.01 · matn · plain
