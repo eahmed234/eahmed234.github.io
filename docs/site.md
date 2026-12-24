@@ -24,7 +24,10 @@ sections, `###` subsections and the first wikilink of each bullet, in hub order 
 regrouping the hub reorders the sidebar. Every typed note gets an infobox built from its frontmatter
 (fields per `type` are listed in `FIELDS` in `site_nav.py`; a key not listed there is simply not shown) with
 role tags (`badri`, `ansari`, `ghazwah`, …) as chips linking to tag pages. Event notes listed under the hub's
-*Chronological Master Index* get previous/next links in that order. Like the notice, all of this exists only
+*Chronological Master Index* get previous/next links in that order. A note named under `english` in
+`site_search.json` ("The Battle of Badr") shows that name under its title, in the browser tab, in the sidebar
+and on the previous/next cards; it is a plain rendering of the title, never a claim, and **a new event, sūrah
+or place note should get one** (a name for a note that does not exist fails the build). Like the notice, all of this exists only
 in the built HTML.
 Anything that must not be published goes in `ignorePatterns` in `quartz.config.yaml` (`sources`,
 `review`, `audit.py`, the agent docs, …) — except notes, which go in `docs/unpublished.txt` (below).
@@ -90,8 +93,9 @@ line naming no note fails the build. How it works:
   one was built anyway.
 - **Links** — a link to an unpublished note on any published page (hub, notes, start page) is turned into
   its plain text (`<span class="nw-unpublished" title="Not yet published">`), the way the sidebar already
-  shows a hub entry that has no page. So the hub still lists the titles, without links. (Other unresolved
-  wikilinks in a note's body are left as Quartz renders them: links to pages that do not exist.)
+  shows a hub entry that has no page. So the hub still lists the titles, without links. A link to a subject
+  that has no note yet gets the same treatment (`title="No entry yet"`): the vault keeps those wikilinks on
+  purpose, and the text becomes a link by itself on the first build after the note is written.
 - **Sidebar and before/after** — `site_nav.py` leaves unpublished entries out of the Contents sidebar (a
   sub-section left empty disappears) and out of the chronology, so before/after cards skip to the nearest
   published event; infobox values naming one are plain text already.

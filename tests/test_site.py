@@ -11,6 +11,7 @@ import xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import site_arabic    # noqa: E402
 import site_feed      # noqa: E402
+import site_nav       # noqa: E402
 import site_publish   # noqa: E402
 import site_search    # noqa: E402
 
@@ -75,6 +76,43 @@ class Feed(unittest.TestCase):
         self.assertEqual(kept, 2)
         self.assertEqual(re.findall(r"<title>(.*?)</title>", out), ["n", "badr", "u%E1%B8%A5ud"])
         self.assertIn("The 2 most recently changed notes", out)
+
+
+class PlainTextLinks(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.TemporaryDirectory()
+        for name in ("badr.html", os.path.join("tags", "index.html")):
+            path = os.path.join(self.dir.name, name)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            open(path, "w").close()
+        self.built = site_nav.page_exists(self.dir.name)
+
+    def tearDown(self):
+        self.dir.cleanup()
+
+    def link(self, slug, text="x"):
+        return f'<a href="./{slug}" class="internal" data-slug="{slug}">{text}</a>'
+
+    def test_three_kinds(self):
+        page = self.link("badr#place") + self.link("karbala", "Karbalāʾ") + self.link("jibril", "<em>Jibrīl</em>") + self.link("tags")
+        out, unpublished, missing = site_nav.unlink_unpublished(page, {"karbala"}, self.built)
+        self.assertEqual((unpublished, missing), (1, 1))
+        self.assertEqual(out, self.link("badr#place") + '<span class="nw-unpublished" title="Not yet published">Karbalāʾ</span>'
+                         '<span class="nw-unpublished" title="No entry yet"><em>Jibrīl</em></span>' + self.link("tags"))
+
+    def test_links_outside_the_site_stay(self):
+        page = '<a href="https://example.org/" class="external">x</a><a href="#ref" data-slug="">y</a>'
+        self.assertEqual(site_nav.unlink_unpublished(page, set(), self.built), (page, 0, 0))
+
+
+class EnglishNames(unittest.TestCase):
+    def test_every_name_belongs_to_a_note(self):
+        notes, _ = site_nav.load_notes()
+        self.assertGreater(len(site_nav.load_english(notes)), 100)
+
+    def test_unknown_note_stops_the_build(self):
+        with self.assertRaises(SystemExit):
+            site_nav.load_english({"Badr": {}})
 
 
 class SharedNameMeta(unittest.TestCase):

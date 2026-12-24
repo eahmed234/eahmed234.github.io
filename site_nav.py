@@ -15,11 +15,13 @@ Adds three things to the generated HTML in public/, without touching the notes:
 3. Before / after cards on every event in the hub's chronological index, in hub order.
    Notes listed in docs/unpublished.txt are not built (build.sh adds them to Quartz's ignorePatterns
    through ignore_unpublished()); here they are left out of the sidebar and the before / after cards,
-   and every link to one on a published page becomes plain text, so no page points at a missing page.
+   and every link to one on a published page becomes plain text, as does every link to a subject that has
+   no note yet, so no page points at a missing page.
    Every note's page also ends with an "Edit this page" link to the note in GitHub's web editor, on the
    drafts branch (EDIT_URL), so a fix made there does not deploy until drafts is pushed to main.
 4. The page header, rebuilt to the design in docs/design: breadcrumb (hub › section), title with its
-   Arabic name beside it, the epithet line and the notice, in that order. The note's own `# Title (Arabic)`
+   Arabic name beside it, its plain English name ("english" in site_search.json; also in the sidebar and
+   on the before / after cards), the epithet line and the notice, in that order. The note's own `# Title (Arabic)`
    heading and epithet line are moved up into it. The infobox is placed after the lead paragraph.
 
 Usage: python3 site_nav.py [public_dir]      (default: public)
@@ -90,19 +92,47 @@ def ignore_unpublished(config_path):
 UNPUB_LINK = re.compile(r'<a\b[^>]*\bdata-slug="([^"#]+)(?:#[^"]*)?"[^>]*>(.*?)</a>', re.S)
 
 
-def unlink_unpublished(page, slugs):
-    """A link to an unpublished note becomes its text, like an entry with no page in the sidebar."""
-    if not slugs:
-        return page, 0
-    n = 0
+def unlink_unpublished(page, slugs, built=None):
+    """A link to an unpublished note becomes its text, like an entry with no page in the sidebar; so does a
+    link to a subject with no note yet (the vault keeps those on purpose), when `built(slug)` says there is
+    no page or redirect at that address. Returns the page and the number of each kind."""
+    n = {"unpublished": 0, "missing": 0}
 
     def sub(m):
-        nonlocal n
-        if m.group(1) not in slugs:
+        slug = m.group(1)
+        if slug in slugs:
+            kind, tip = "unpublished", "Not yet published"
+        elif slug and built and not built(slug):
+            kind, tip = "missing", "No entry yet"
+        else:
             return m.group(0)
-        n += 1
-        return f'<span class="nw-unpublished" title="Not yet published">{m.group(2)}</span>'
-    return UNPUB_LINK.sub(sub, page), n
+        n[kind] += 1
+        return f'<span class="nw-unpublished" title="{tip}">{m.group(2)}</span>'
+    return UNPUB_LINK.sub(sub, page), n["unpublished"], n["missing"]
+
+
+def page_exists(public):
+    """slug -> whether the built site has a page, a redirect or a file at that address (remembered)."""
+    seen = {}
+
+    def built(slug):
+        if slug not in seen:
+            at = os.path.join(public, *slug.split("/"))
+            seen[slug] = os.path.exists(at + ".html") or os.path.exists(os.path.join(at, "index.html")) or os.path.isfile(at)
+        return seen[slug]
+    return built
+
+
+def load_english(notes, path=os.path.join(HERE, "site_search.json")):
+    """{note title: plain English name} from "english" in site_search.json. A name for a note that does not
+    exist fails the build, as a renamed note would otherwise lose its English name unnoticed."""
+    with open(path, encoding="utf-8") as f:
+        names = json.load(f).get("english", {})
+    missing = [n for n in names if n not in notes]
+    if missing:
+        sys.exit(f'site_search.json, "english": no such note: {", ".join(missing)}')
+    return names
+
 
 # ── infobox fields: (frontmatter keys, label) in display order, per note type ───────────────────────
 FIELDS = {
@@ -167,6 +197,11 @@ class Linker:
             index = json.load(f)
         self.slug_of_file = {v.get("filePath"): k for k, v in index.items() if v.get("filePath")}
         self.notes, self.aliases = load_notes()
+        self.english = load_english(self.notes)
+
+    def english_of(self, target):
+        """The plain English name of the note a link or hub entry points to, or ''."""
+        return self.english.get(self.aliases.get(target.strip()) or target.strip(), "")
 
     def slug(self, target):
         base = self.aliases.get(target.strip())
@@ -239,6 +274,11 @@ NEIGHBOURS = 3           # entries shown either side of the current page in the 
 TRIM_OVER = 2 * NEIGHBOURS + 2
 
 
+def english_html(linker, target, cls):
+    name = linker.english_of(target)
+    return f'<span class="{cls}">{html.escape(name)}</span>' if name else ""
+
+
 def _list_html(entries, linker, current_slug, depth):
     """<ul> for one run of hub entries. In the section holding the current page a long list is trimmed
     to the page and its neighbours; the rest carry `sn-far` and a button reveals them."""
@@ -247,7 +287,7 @@ def _list_html(entries, linker, current_slug, depth):
     trim = here is not None and len(entries) > TRIM_OVER
     items = []
     for i, ((target, label), slug) in enumerate(zip(entries, slugs)):
-        lab = _emph(html.escape(label))
+        lab = _emph(html.escape(label)) + english_html(linker, target, "sn-en")
         classes = []
         if trim and abs(i - here) > NEIGHBOURS:
             classes.append("sn-far")
@@ -353,7 +393,8 @@ def sequence_html(chrono, idx, linker, depth):
         label = "← Before" if before else "After →"
         cls = "sn-prev" if before else "sn-next"
         return (f'<a class="{cls}" href="{linker.href(slug, depth)}">'
-                f'<span class="sn-seq-label">{label}</span>{html.escape(chrono[i])}</a>')
+                f'<span class="sn-seq-label">{label}</span>{html.escape(chrono[i])}'
+                f'{english_html(linker, chrono[i], "sn-en")}</a>')
     return (f'<nav class="sn-seq" {MARK} aria-label="Chronology">{card(idx - 1, True)}{card(idx + 1, False)}</nav>')
 
 
@@ -379,8 +420,8 @@ def section_of(slug, sections, linker):
     return None
 
 
-def restructure(page, slug, sections, linker, depth):
-    """Rebuild the page header: breadcrumb (hub › section), title + Arabic, epithet, notice."""
+def restructure(page, slug, sections, linker, depth, english=""):
+    """Rebuild the page header: breadcrumb (hub › section), title + Arabic, English name, epithet, notice."""
     m_article = page.find(ARTICLE_ANCHOR)
     mt = TITLE_RE.search(page)
     if m_article < 0 or not mt:
@@ -420,7 +461,10 @@ def restructure(page, slug, sections, linker, depth):
     page = CRUMBS_RE.sub(crumb_html, page, count=1) if CRUMBS_RE.search(page) else page.replace(mt.group(1), crumb_html + mt.group(1), 1)
     # epithet and notice directly after the title
     mt = TITLE_RE.search(page)
-    page = page[:mt.end()] + epithet + notice + page[mt.end():]
+    named = f'<p class="nw-english">{html.escape(english)}</p>' if english else ""
+    page = page[:mt.end()] + named + epithet + notice + page[mt.end():]
+    if english:                                     # the browser tab and search engines
+        page = re.sub(r"(<title>.*?)( \| [^|<]*</title>)", lambda m: f"{m.group(1)} ({html.escape(english)}){m.group(2)}", page, count=1)
     # the note's own heading is gone: drop its entry from "On this page"
     if h1_id:
         page = re.sub(r'<li class="depth-0"><a href="#' + re.escape(h1_id) + r'".*?</li>', "", page, count=1, flags=re.S)
@@ -437,7 +481,8 @@ def main(public):
     sections, chrono = parse_hub(linker, unpublished)
     file_of_slug = {v: k for k, v in linker.slug_of_file.items()}
     chrono_slugs = [linker.slug(t) for t in chrono]
-    stats = {"sidebar": 0, "infobox": 0, "sequence": 0, "edit": 0, "unlinked": 0}
+    stats = {"sidebar": 0, "infobox": 0, "sequence": 0, "edit": 0, "unlinked": 0, "missing": 0}
+    exists = page_exists(public)
     for root, _, files in os.walk(public):
         for name in files:
             if not name.endswith(".html"):
@@ -450,9 +495,10 @@ def main(public):
             if MARK in page or CENTER not in page:
                 continue
             slug = rel[:-5].replace(os.sep, "/")
-            # 0. links to unpublished notes become plain text
-            page, n = unlink_unpublished(page, unpub_slugs)
+            # 0. links to unpublished notes, and to subjects with no note yet, become plain text
+            page, n, k = unlink_unpublished(page, unpub_slugs, exists)
             stats["unlinked"] += n
+            stats["missing"] += k
             # 1. sidebar: at the end of the left column, just before the centre column
             if LEFT_OPEN.search(page):
                 i = page.index(CENTER)
@@ -463,7 +509,7 @@ def main(public):
             src = file_of_slug.get(slug)
             note = linker.notes.get(src[:-3]) if src else None
             if note and ARTICLE_ANCHOR in page and slug not in PLAIN_PAGES:
-                page = restructure(page, slug, sections, linker, depth)
+                page = restructure(page, slug, sections, linker, depth, linker.english_of(src[:-3]))
             if note and ARTICLE_ANCHOR in page and src[:-3] != HUB:
                 # 2. infobox: before the lead paragraph (a phone moves it after, see custom.scss)
                 box = infobox_html(note, linker, depth)
@@ -490,7 +536,7 @@ def main(public):
                 f.write(page)
     print(f"Navigation: sidebar on {stats['sidebar']} pages, infobox on {stats['infobox']}, "
           f"chronology links on {stats['sequence']}, edit links on {stats['edit']}; "
-          f"{stats['unlinked']} links to {len(unpublished)} unpublished notes made plain text.")
+          f"{stats['unlinked']} links to {len(unpublished)} unpublished notes and {stats['missing']} to subjects with no entry made plain text.")
     if not stats["sidebar"]:
         print("Warning: no sidebar was added — has the Quartz markup changed?")
 

@@ -163,6 +163,7 @@ article h2 a[role="anchor"], article h3 a[role="anchor"] { color: var(--gray); }
   .nw-arabic { font-size: 30px; line-height: 1.4; font-weight: 400; letter-spacing: 0; color: var(--gray); }
 }
 @media (max-width: 800px) { .article-title { font-size: 32px; .nw-arabic { font-size: 24px; } } }
+.nw-english { margin: 0; font-family: var(--serif); font-size: 1.25em; line-height: 1.35; color: var(--darkgray); }
 .nw-epithet { margin: 0; font-style: italic; color: var(--gray); font-size: 1em; line-height: 1.5; }
 .nw-epithet em { font-style: italic; }
 .page-header { margin-bottom: 24px; }
@@ -238,9 +239,10 @@ section.footnotes {
   li { margin: 0; }
   li a, li.sn-missing, .sn-showall {
     display: block; box-sizing: border-box; min-height: 32px; padding: 5px 10px; border: 1px solid transparent;
-    border-radius: 6px; color: var(--gray); text-decoration: none; background: none; font: inherit;
+    border-radius: 6px; color: var(--gray); text-decoration: none; background: none; font: inherit; line-height: 1.35;
   }
   li.sn-missing { color: var(--gray); }
+  .sn-en { display: block; font-size: 12px; line-height: 1.35; font-weight: 400; color: var(--gray); }
   li a:hover, .sn-showall:hover { color: var(--tertiary); text-decoration: underline; }
   li a.sn-active, a.sn-hub.sn-active {
     background: var(--light); border-color: var(--lightgray); color: var(--dark); font-weight: 600;
@@ -287,6 +289,7 @@ noscript .sn-far { display: list-item; }
   a:hover { border-color: var(--secondary); text-decoration: none; }
   .sn-next { text-align: right; }
   .sn-seq-label { display: block; font-size: 12px; color: var(--gray); }
+  .sn-en { display: block; font-size: 13px; color: var(--gray); }
 }
 
 /* ───────────────────────── Right column and backlinks ───────────────────────── */
@@ -341,7 +344,7 @@ footer { font-family: var(--sans); font-size: 13px; color: var(--gray); a { colo
 /* ───────────────────────── Start page (Start Here.md → index.html) ───────────────────────── */
 /* Short lists become rows of large tap targets; the page's own title, breadcrumb and backlinks are hidden. */
 body[data-slug="start-here"] {
-  .article-title, .nw-crumbs, .breadcrumb-container, .backlinks, .nw-epithet { display: none; }
+  .article-title, .nw-crumbs, .breadcrumb-container, .backlinks, .nw-epithet, .nw-english { display: none; }
   article h1 { font-size: 40px; line-height: 1.15; margin: 0.5rem 0; }
   article ul {
     list-style: none; padding: 0; margin: 0.6rem 0 1.4rem; display: grid;
