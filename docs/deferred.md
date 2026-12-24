@@ -3142,3 +3142,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.313.02 — «قاله لطلحة الزبير» seems to lack an «و»; reading taken: said to Ṭalḥah [and] al-Zubayr, marked as the print's wording
 - 2026-12-24 · ledger · S11.313.04 — the two Shaykhs' Banū Qurayẓah report prints «إرم» before «فداك أبي وأمي»; reading taken: as printed, a note taking the wording of the Ṣaḥīḥayn themselves
 - 2026-12-24 · ledger · S11.314.02–.03 — unclear whose «وهذا هو الصحيح» is and how «وما في البخاري … وفيه نظر» joins it; reading taken: the total of 59,800,000 is "also reckoned", no verdict on al-Bukhārī's figure
+- 2026-12-24 · ledger · K3129.05 — «وله يومئذ تسعة بنين وتسع بنات» does not mark whether al-Zubayr or ʿAbdullāh is meant; reading taken: "he", left open
+- 2026-12-24 · ledger · K3129.02–.03 — the wording of the bequest of a third («وأوصى بالثلث، وثلثه لبنيه») is compressed; reading taken: a third bequeathed, a third of that third for ʿAbdullāh's children
