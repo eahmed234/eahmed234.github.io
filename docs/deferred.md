@@ -2384,3 +2384,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · M2489.01 — the print has «ائذن لي في سفيان» (the second wording says «ولم يذكر أبا سفيان»); reading taken: "(Abū) Sufyān", identified by the editor's note as b. al-Ḥārith (taḥqīq)
 - 2026-12-24 · ledger · S6.247.01 — the narrator is printed «عمرو بن عمرة», in a chapter headed ʿAmr b. Murrah al-Juhanī; reading taken: the narrator's name as printed
 - 2026-12-24 · rewrite · S11.135.08, S5.213.01 — where he met the Prophet ﷺ (al-Abwāʾ; between al-Suqyā and al-ʿArj; Naqb al-ʿUqāb) and whether with Jaʿfar or ʿAbd Allāh b. Abī Umayyah; reading taken: all given in the narrative, none preferred
+
+## Farwah b. ʿAmr al-Judhāmī
+- 2026-12-24 · ledger · I6.79.02 — the print has Farwah governor over «عمان من البلقاء», where I 5:295 and S 6:391 give Maʿān as his dwelling; reading taken: each as printed
+- 2026-12-24 · ledger · S11.419.01 — the giver of the mule Fiḍḍah is printed «عمرو بن عمرو الجذامي», where 11:421 has Farwah b. ʿAmr; reading taken: Farwah named only from 11:421
+- 2026-12-24 · rewrite · S 6:262 — the Azd delegation lodged with a «فروة بن عمرو», with no nisbah, and the page does not say he is this man; reading taken: not used in the note
