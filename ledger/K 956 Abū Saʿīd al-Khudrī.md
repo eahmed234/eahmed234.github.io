@@ -1,7 +1,7 @@
 # Abū Saʿīd al-Khudrī — reports in the Ṣaḥīḥayn (coverage pass)
 
 - pages read: K 956, 1469, 1864, 3997; M 565, 1064, 1116, 1120, 1374 (only the parts bearing on him)
-- feeds: Abū Saʿīd al-Khudrī
+- feeds: Abū Saʿīd al-Khudrī, Qatādah b. al-Nuʿmān
 - skipped: the rest of each report where it does not bear on him.
 - unsettled: none.
 
