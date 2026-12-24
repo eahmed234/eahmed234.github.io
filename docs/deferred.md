@@ -3033,3 +3033,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū Hudhayl
 - 2026-12-24 · rewrite · S6.40.01 / S 6:36 — 6:40 places Banū Liḥyān's plot for al-Rajīʿ (Ṣafar, year three) after the killing of Sufyān, while 6:36 dates the setting out against Sufyān to Muḥarram at the head of thirty-five months; reading taken: the note gives no date for the expedition against Sufyān and states the sequence only as one account of the cause
+
+## Jabal Salʿ
+- 2026-12-24 · rewrite · S4.371.61 — «المسجد الأعلى الذي بأصل الجبل- جبل الأحزاب»: the page does not say outright that Jabal al-Aḥzāb is Salʿ; reading taken: the tent was by the upper mosque "at the foot of the mountain, Jabal al-Aḥzāb", with no claim that this is another name of Salʿ (no alias added)

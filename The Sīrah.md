@@ -541,7 +541,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Jabal Uḥud]] — *The Mountain of Love and Martyrdom*
 - [[Jabal al-Rumāh]] — *The Archers' Hill at Uḥud*
 - [[Ḥamrāʾ al-Asad]] — *Plain of the Five Hundred Fires & pursuit of deterrence*
-- [[Jabal Salʿ]] — *Mount Salʿ; the basaltic bastion of the Trench*
+- [[Jabal Salʿ]] — *Mount Salʿ, in Madīnah, at the Muslims' backs at the Trench*
 - [[al-Ḥudaybiyah]] — *The Boundary Plain of the Sacred Covenant*
 - [[Ḥunayn]] — *The Historic Valley of Ambush and Ultimate Victory near Dhū al-Majāz*
 - [[al-Ṭāʾif]] — *The town of Thaqīf, rich in vines and date palms*
