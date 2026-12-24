@@ -13,6 +13,11 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
 ```
 
+## al-Naḍr b. Kinānah
+- 2026-12-24 · verify · S6.276.05 — what al-Ashʿath's «يقولها» ("say it") refers to is not stated (the denial of descent from al-Naḍr, or the claim to Ākil al-Murār); reading taken: "any man he heard say it", with no referent.
+- 2026-12-24 · verify · S1.284.11 — «وأمه برة» may refer to al-Ṣalt or to al-Naḍr; reading taken: al-Naḍr's mother is Barrah bint Murr as al-Jāḥiẓ states (1:285).
+- 2026-12-24 · verify · S1.287.02 — al-Balādhurī makes Barrah bint Murr mother of Khuzaymah's sons, Kinānah among them, against al-Jāḥiẓ; reading taken: reported as al-Balādhurī's statement, not reconciled.
+
 ## Maʿbad b. Abī Maʿbad al-Khuzāʿī
 - 2026-12-24 · rewrite · S4.310.18 — the print has «عمرو بن الجوزي» for the author of *al-Talqīḥ*; reading taken: the note writes "Ibn al-Jawzī" and gives no first name.
 - 2026-12-24 · rewrite · I6.135.01, I6.136.15 — Ibn Ḥajar counts Abū ʿUmar's Maʿbad al-Khuzāʿī one with Maʿbad b. Abī Maʿbad, yet other than the son of Umm Maʿbad who has entry 8124 under that name; reading taken: both statements are given, and the note's subject is the man of Ḥamrāʾ al-Asad.
