@@ -36,6 +36,18 @@ Al-Azraq b. Qays: we were at al-Ahwāz fighting the Ḥarūriyyah, and a man was
 > ما عنفني أحد منذ فارقت رسول الله صلى الله عليه وآله وسلم
 Abū Barzah said: no one has rebuked me since I parted from the Messenger of Allāh ﷺ.
 
+### K6127.02 · matn · plain
+> وفينا رجل له رأي فأقبل يقول: انظروا إلى هذا الشيخ ترك صلاته من أجل فرس
+(al-Azraq b. Qays, at al-Ahwāz:) among us was a man with an opinion of his own, who began saying: "Look at this old man, he left his prayer for the sake of a horse."
+
+### K7112.05 · matn · plain
+> فأنشأ أبي يستطعمه الحديث فقال: يا أبا برزة، ألا ترى ما وقع فيه الناس؟
+(Abū al-Minhāl:) my father began to draw him into talk and said: "Abū Barzah, do you not see what the people have fallen into?"
+
+### M461.02 · matn · plain
+> كان رسول الله صلى الله عليه وآله وسلم يقرأ في الفجر ما بين الستين إلى المائة آية
+Abū Barzah: the Messenger of Allāh ﷺ used to recite between sixty and a hundred verses at dawn.
+
 ### K7112.01 · matn · plain
 > لما كان ابن زياد ومروان بالشأم، ووثب ابن الزبير بمكة، ووثب القراء بالبصرة، فانطلقت مع أبي إلى أبي برزة الأسلمي حتى دخلنا عليه في داره
 Abū al-Minhāl: when Ibn Ziyād and Marwān were in al-Shām, Ibn al-Zubayr had risen in Makkah and the Qurrāʾ had risen in al-Baṣrah, he went with his father to Abū Barzah al-Aslamī in his house.
