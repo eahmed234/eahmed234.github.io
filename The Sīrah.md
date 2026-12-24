@@ -408,7 +408,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 
 ### Companions of the Early Expeditions
 - [[Duʿthūr b. al-Ḥārith]] ﵁ — *Chieftain of Ghaṭafān who drew his sword over the Prophet at Dhū Amr, struck by Jibrīl ﵊, and embraced Islam*
-- [[Masʿūd b. Sinān al-Sulamī]] ﵁ — *Badri veteran and ally of Banū Kaʿb*
+- [[Masʿūd b. Sinān al-Sulamī]] ﵁ — *Ally of the Banū Salimah and banner-bearer on ʿAlī's expedition to Yemen*
 - [[Umm Maʿbad]] ﵂ — *ʿĀtikah bint Khālid; hostess of the Hijrah waystation at Qudayd and witness of the miraculous milking of the barren ewe*
 
 ### Later Converts, Statesmen & Chieftains
