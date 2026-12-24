@@ -453,6 +453,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-15 · rewrite · I 3:62 — «وقيل ست. وقيل سبع. وقيل ثمان. والثاني أشهر» gives no tens and names no year; reading taken: tens understood from 51, and "the second" is 56
 - 2026-12-15 · ledger · I3.63.11 — «شريك … أخو بني عامر بن سعد … أن أباه» has no clear referent; reading taken: omitted from the note
 - 2026-12-15 · ledger · I3.63.03 — the speaker of «فقال: قطع الله يديك» is unnamed; reading taken: omitted from the note
+- 2026-12-24 · ledger · B11.283.02 — age at Islam: seventeen (*al-Bidāyah*, reported) against nineteen (S11.315.05); reading taken: both kept, *Subul* leading
 - 2026-12-24 · ledger · M1748.12 — the print references «ووصينا الإنسان بوالديه حسنا. وإن جاهداك…» to Luqmān 15, though the opening words may not be that verse's; reading taken: the verse given by its words as quoted, with no sūrah number
 - 2026-12-15 · fix · I 3:64 — «كما تجمع الذرة» may be the ant (*dharrah*) or a grain (*dhurah*), the print being unvocalised; reading taken: "as the ant gathers", the verb being active and feminine
 - 2026-12-15 · rewrite · S 8:485 — the subject of «أتى … يعوده» and of «خلف … رجلا» is unnamed; reading taken: "a man was left over Saʿd with the words…", no speaker named
