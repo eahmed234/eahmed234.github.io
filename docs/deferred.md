@@ -2988,4 +2988,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S3.374.08 — «وهذا لا ينبغي إلا بتوقيف» after Abū al-ʿĀliyah's view can be read as a rejection of it or a qualification; reading taken: "though such a thing would be done only at Allāh's direction"
 
 ## al-Lāt
-- 2026-12-24 · verify · S2.364.11 — the Prophet's ﷺ recitation of «أفرأيتم اللات والعزى» in Sūrat al-Najm opens a passage not covered by the note's ledger entries read here; reading taken: the note does not mention the recitation
+- 2026-12-24 · fix · S 2:364 — the recitation of al-Najm 19–20 sits inside the report of the gharānīq, weighed at 2:365 and rejected in the editor's note at Muslim no. 576; reading taken: the verse and its recitation only, nothing of the report
+- 2026-12-24 · fix · S 6:226 — «فإن قدر على هدمها فهو محق»: "he" who is able may be the Prophet ﷺ or al-Mughīrah; reading taken: "he", as printed, without naming al-Mughīrah

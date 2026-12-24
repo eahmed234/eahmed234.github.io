@@ -24,7 +24,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 **al-Lāt** was an idol of [[Banū Thaqīf|Thaqīf]] at [[al-Ṭāʾif]].[^musl1647b] Thaqīf, who also called it al-Rabbah, venerated its house there somewhat as the Kaʿbah is venerated.[^s1.217][^s6.226] It is also called al-Ṭāghiyah ("the idol").[^s6.227] After their [[Wafd Thaqīf|delegation]] accepted Islam, the Prophet ﷺ sent [[Abū Sufyān b. Ḥarb]] and [[al-Mughīrah b. Shuʿbah]] ﵄ to demolish it.[^s6.226]
 
 ## Name and place
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ explained that al-Lāt was a man who used to mix *sawīq* for the pilgrims.[^bukh4859] It is also said that the idol stood at Nakhlah and was worshipped by [[Quraysh]].[^musl1647b] ʿAmr b. Luḥayy had told Quraysh and Kinānah that the Lord passed the winter at al-Ṭāʾif with al-Lāt and the summer with [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|al-ʿUzzā]].[^s6.196]
+The Qurʾān names al-Lāt, with al-ʿUzzā and Manāt, in Sūrat al-Najm (53:19–20), which the Prophet ﷺ recited one day.[^s2.364] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ explained that al-Lāt was a man who used to mix *sawīq* for the pilgrims.[^bukh4859] It is also said that the idol stood at Nakhlah and was worshipped by [[Quraysh]].[^musl1647b] ʿAmr b. Luḥayy had told Quraysh and Kinānah that the Lord passed the winter at al-Ṭāʾif with al-Lāt and the summer with [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|al-ʿUzzā]].[^s6.196]
 
 When Abrahah passed al-Ṭāʾif on his march against [[Makkah al-Mukarramah|Makkah]], men of Thaqīf told him that their house, al-Lāt, was not the one he wanted, and sent Abū Righāl with him to show him the road to the House at Makkah.[^s1.217]
 
@@ -38,7 +38,7 @@ At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when ʿUrwah said that the Prop
 ## The delegation of Thaqīf
 The delegation of Thaqīf came to the Prophet ﷺ in Ramaḍān, on his return from [[Ghazwat Tabūk|Tabūk]].[^s6.296] They asked him to leave al-Lāt standing for three years.[^s6.296] He refused, and they came down to a month, but he would not leave it for any stated time. As they made out, they wished to be safe from their foolish ones, women and children, and did not want to alarm their people by demolishing it before Islam had entered them.[^s6.297] They also asked to be excused from breaking their idols with their own hands, and he granted this.[^s6.297]
 
-After accepting Islam, ʿAbd Yālīl b. ʿAmr and ʿAmr b. Umayyah asked what should be done with al-Rabbah, and the Prophet ﷺ said: «اهدموها» ("Demolish it"). They replied that if al-Rabbah knew they were hastening to demolish it, it would kill their families. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said that it was only a stone that did not know who worshipped it, and ʿAbd Yālīl answered, "We did not come to you, ʿUmar." When they insisted that they would never demolish it, the Prophet ﷺ said that he would send Abū Sufyān and al-Mughīrah to do so.[^s6.226] An old man of Thaqīf, in whose heart polytheism remained, said that this would be the test: if al-Mughīrah could demolish it, the Prophet ﷺ was in the right, and if it resisted, there was still doubt. [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ told him that he was deluded.[^s6.226]
+After accepting Islam, ʿAbd Yālīl b. ʿAmr and ʿAmr b. Umayyah asked what should be done with al-Rabbah, and the Prophet ﷺ said: «اهدموها» ("Demolish it"). They replied that if al-Rabbah knew they were hastening to demolish it, it would kill their families. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said that it was only a stone that did not know who worshipped it, and ʿAbd Yālīl answered, "We did not come to you, ʿUmar." When they insisted that they would never demolish it, the Prophet ﷺ said that he would send Abū Sufyān and al-Mughīrah to do so.[^s6.226] An old man of Thaqīf, in whose heart polytheism remained, said that this would be the test of the matter between them and the Prophet ﷺ: if he could demolish it, he was in the right, and if it resisted, there was still doubt. [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ told him that he was deluded.[^s6.226]
 
 On returning home, the delegates first told Thaqīf that the Prophet ﷺ demanded hard things, among them the demolition of al-Lāt, and told them to prepare to fight. After two or three days Thaqīf were seized with fear and told them to go back and give him what he asked. The delegates then disclosed that they had already made terms, and Thaqīf accepted Islam.[^s6.299]
 
@@ -72,12 +72,13 @@ The Prophet ﷺ said that whoever swears "By al-Lāt and al-ʿUzzā" should say 
 [^s2.159]: *Subul al-Hudā*, 2:159.
 [^s2.300]: *Subul al-Hudā*, 2:300.
 [^s2.357]: *Subul al-Hudā*, 2:357.
+[^s2.364]: *Subul al-Hudā*, 2:364.
 [^s5.44]: *Subul al-Hudā*, 5:44.
 [^s5.252]: *Subul al-Hudā*, 5:252.
 [^s6.196]: *Subul al-Hudā*, 6:196.
 [^s6.226]: *Subul al-Hudā*, 6:226, from al-Bayhaqī, Muḥammad b. ʿUmar and Ibn Isḥāq.
 [^s6.227]: *Subul al-Hudā*, 6:227.
-[^s6.296]: *Subul al-Hudā*, 6:296, from Ibn Isḥāq and others.
+[^s6.296]: *Subul al-Hudā*, 6:296, from Ibn Isḥāq, as quoted in *Zād al-Maʿād*.
 [^s6.297]: *Subul al-Hudā*, 6:297.
 [^s6.298]: *Subul al-Hudā*, 6:298.
 [^s6.299]: *Subul al-Hudā*, 6:299.
