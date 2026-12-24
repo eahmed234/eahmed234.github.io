@@ -1912,3 +1912,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Duʿthūr b. al-Ḥārith
 
 - 2026-12-23 · ledger · I2.324.02 — the text prints «أبو سعيد النقاش»; editors' footnote 2 (garbled) seems to give «أبو سعد»; reading taken: Abū Saʿīd al-Naqqāsh, as in the text
+
+## Bishr b. al-Barāʾ
+- 2026-12-23 · rewrite · I1.426.11 — the report prints «يا بني نضلة»; note 6 gives «سلمة» from a manuscript; reading taken: Banū Salimah, with the printed form given in the footnote
+- 2026-12-23 · verify · I1.426.11 — replaces the reading above: names are written as printed unless ruled; reading taken: Banū Naḍlah in the text, the manuscript's "Salimah" in the taḥqīq footnote
+- 2026-12-23 · verify · S 5:155 — the verdict of al-Ḥāfiẓ on the woman's execution is defective in print («ثم لما مات بشر لكونها أسلمت», a verb apparently missing); reading taken: not carried in this note
