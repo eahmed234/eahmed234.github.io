@@ -9,55 +9,80 @@ type: group
 tags:
   - group
   - tribe
-  - yemen
   - azd
   - unverified
-lineage: "A major noble tribe of [[al-Azd]], descended from Daws b. ʿUdmān b. ʿAbdillāh b. Zahrān b. Kaʿb b. al-Ḥārith b. Kaʿb b. ʿAbdillāh b. Mālik b. Naṣr b. al-Azd"
-territory: "The mountainous highlands of the Sarat facing Tihamah in southern Arabia"
+lineage: "Daws b. ʿAdnān b. ʿAbdillāh b. Zahrān b. Kaʿb, of al-Azd"
 notable_members:
-  - "[[al-Ṭufayl b. ʿAmr al-Dawsī]] ﵁ (Dhū al-Nūr)"
+  - "[[al-Ṭufayl b. ʿAmr al-Dawsī]] ﵁"
   - "[[Abū Hurayrah]] ﵁"
-primary_source: "*Subul al-Hudā*, 2:417–418, 6:336–337"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, no. 2937; *Subul al-Hudā*, 2:417–418, 6:210, 6:336–337"
 ---
 
 # Daws (دوس)
-*The High-Mountain Fortress Tribe of al-Azd, the Mission of Dhū al-Nūr, and the Vanguard of Khaybar*
+*The people of al-Ṭufayl b. ʿAmr and Abū Hurayrah*
 
-## 1. Lineage & Highland Bastion
-**Daws** are an illustrious branch of the Azdite tribal confederation (**[[al-Azd]]**) of southern Arabia (*Subul al-Hudā*, 2:417, 6:336).
+**Daws** were a people of al-Azd. [[al-Ṭufayl b. ʿAmr al-Dawsī|al-Ṭufayl b. ʿAmr]] ﵁ called them to Islam, and when he reported that they refused, the Prophet ﷺ prayed for their guidance. Households of Daws later joined him at [[Ghazwat Khaybar|Khaybar]].[^bukh2937][^s2.418][^i7.349]
 
-Their mountainous domain in the Sarāt range formed a formidable highland bastion, renowned for martial resilience, proud independence, and skilled horsemanship (*Subul al-Hudā*, 2:417).
+## Lineage and land
 
-## 2. Key Sīrah Milestones
+Their forefather's line is given as Daws b. ʿAdnān b. ʿAbdillāh b. Zahrān b. Kaʿb.[^i7.348] Qadūm was a mountain pass in the land of Daws,[^s5.168] and Ḍān is said to be their mountain.[^s5.168] In the Jāhiliyyah they worshipped an idol, Dhū al-Khalaṣah, at Tabālah,[^musl2906] a place in al-Yaman.[^musl2906b] ʿAmr b. Ḥumamah al-Dawsī is reported to have ruled over Daws for three hundred years.[^i3.424] A wooden idol called Dhū al-Kaffayn had belonged to him.[^s6.210]
 
-### The Conversion of al-Ṭufayl b. ʿAmr (Dhū al-Nūr)
-During the Makkan period, the chieftain and nobleman of Daws, **[[al-Ṭufayl b. ʿAmr al-Dawsī]]** ﵁, arrived in Makkah (*Subul al-Hudā*, 2:417). 
+## Their people
 
-The Quraysh surrounded him with intense propaganda, warning him that the Prophet's words were like sorcery separating father from son and husband from wife. Fearing influence, al-Ṭufayl stuffed his ears with raw cotton (*kursuf*) upon entering the Sacred Mosque (*Subul al-Hudā*, 2:417). 
+[[al-Ṭufayl b. ʿAmr al-Dawsī|al-Ṭufayl]], called Dhū al-Nūr, was a man of standing among them, a poet and of good sense.[^i3.422][^s2.417] [[Abū Hurayrah]] ﵁ was a Dawsī and an ally (*ḥalīf*) of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁,[^i7.349] and was of good standing among Daws.[^i7.349] Muʿayqīb b. Fāṭimah al-Dawsī was among the second emigrants to [[Abyssinia]].[^s2.406]
 
-However, upon seeing the Messenger of Allāh ﷺ praying at the Kaʿbah, he resolved to listen with discernment. Hearing the divine speech, he recognized its unmatched truth, followed the Prophet ﷺ to his home, and embraced Islam (*Subul al-Hudā*, 2:417). 
+Jundub b. ʿAmr b. Ḥumamah al-Dawsī used to say in the Jāhiliyyah that creation had a Creator, though he did not know who He was. When he heard of the Prophet ﷺ he set out with seventy-five men of his people, and they accepted Islam.[^i3.424]
 
-Requesting a sign to assist his preaching among his tribe, a divine radiance shone between his eyes, which was transferred to the tip of his whip like a suspended lantern, earning him the title *Dhū al-Nūr* (Possessor of the Light) (*Subul al-Hudā*, 2:417, 6:337).
+## Al-Ṭufayl's mission
 
-### Prophetic Compassion: «اللَّهُمَّ اهْدِ دَوْسًا»
-When al-Ṭufayl returned to his highlands, his father and wife accepted Islam, but the broader tribe resisted stubbornly (*Subul al-Hudā*, 2:418). 
+Al-Ṭufayl came to [[Makkah al-Mukarramah|Makkah]] while the Prophet ﷺ was there, heard the Qurʾān despite the warnings of [[Quraysh]], and accepted Islam. He asked for a sign to help him with his people, and a light appeared between his eyes and then moved to the tip of his whip.[^s2.417] His father and his wife accepted Islam at his call, but his mother did not, and Daws were slow to answer.[^s2.418] According to one report, only Abū Hurayrah answered him.[^i3.424]
 
-Returning to Makkah, al-Ṭufayl pleaded with the Prophet ﷺ to invoke divine punishment against Daws. Instead of cursing them, the Messenger of Allāh ﷺ raised his hands to the heavens in compassionate intercession:
-> «اللَّهُمَّ اهْدِ دَوْسًا وَائْتِ بِهِمْ، ارْجِعْ إِلَى قَوْمِكَ وَارْفُقْ بِهِمْ!»
-> *"O Allāh, guide Daws and bring them! Return to your people and treat them with gentleness!"* (*Subul al-Hudā*, 2:418).
+Al-Ṭufayl and his companions came to the Prophet ﷺ and said that Daws had disobeyed and refused, and asked him to invoke Allāh against them. People said that Daws were destroyed, but he said: "O Allāh, guide Daws and bring them."[^bukh2937] He told al-Ṭufayl to go back to his people and be gentle with them.[^s2.418] It is also reported that al-Ṭufayl said he had not wanted this, and the Prophet ﷺ answered that among them were many like him.[^i3.424]
 
-### The Migration to Khaybar (7 AH)
-Al-Ṭufayl continued patient daʿwah throughout the years of the Hijrah, Badr, Uḥud, and the Trench (*Subul al-Hudā*, 2:418).
+Al-Ṭufayl also offered the Prophet ﷺ a strong fortress and protection, a fortress that Daws had held in the Jāhiliyyah. The Prophet ﷺ declined it because of what Allāh had kept in store for the [[al-Anṣār|Anṣār]].[^musl116]
 
-In the year of **[[Ghazwat Khaybar]]** (7 AH), the prayer of the Prophet ﷺ bore historic fruit: al-Ṭufayl led an entire migration of seventy or eighty households of Daws into Madīnah and caught up with the Prophet ﷺ at the fortresses of Khaybar (*Subul al-Hudā*, 2:418). 
+[[Kaʿb b. Mālik]] ﵁ is reported to have spoken two verses that were the cause of Daws accepting Islam. When they reached Daws, they told one another to seek safety so that what had befallen [[Banū Thaqīf|Thaqīf]] would not befall them.[^i5.457]
 
-Among this migrating party was the foremost preserver of Prophetic Hadīth, **[[Abū Hurayrah]]** ﵁ (*Subul al-Hudā*, 2:418). The Prophet ﷺ allotted them equal shares from the spoils of Khaybar alongside the participating army (*Subul al-Hudā*, 2:418).
+## Coming to the Prophet ﷺ
 
-### Demolition of Dhū al-Kaffayn & Service in the Caliphate
-Following **[[Fatḥ Makkah]]**, the Prophet ﷺ dispatched al-Ṭufayl b. ʿAmr with a detachment to demolish the pagan wooden idol of Daws, *Dhū al-Kaffayn*, eradicating polytheism from their homeland (*Subul al-Hudā*, 6:210).
+When the Prophet ﷺ emigrated to [[al-Madīnah al-Munawwarah|Madīnah]], al-Ṭufayl emigrated to him together with a man of his people. Madīnah did not agree with them; the man fell ill and, unable to bear it, cut his finger joints and bled to death. Al-Ṭufayl later saw him in a dream, in a good state but with his hands covered. The man said that he had been forgiven for his emigration to the Prophet ﷺ, but had been told that what he himself had spoiled would not be set right. When al-Ṭufayl related this, the Prophet ﷺ said: "O Allāh, forgive his hands too."[^musl116]
 
-During the Caliphate of **[[Abū Bakr al-Ṣiddīq]]** ﵁, the warriors of Daws marched under the grand banner of Islam in **[[Ḥurūb al-Riddah]]**, where al-Ṭufayl achieved martyrdom at al-Yamāmah (*Subul al-Hudā*, 6:337).
+In another report al-Ṭufayl stayed in his people's land, calling them, until [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Khandaq]] had passed. He then came while the Prophet ﷺ was at [[Khaybar]]. Seventy or eighty households of Daws alighted at Madīnah, then joined the Prophet ﷺ at Khaybar, and he gave them a share with the Muslims.[^s2.418]
 
-## 3. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 2, pp. 417–418.
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 6, pp. 210, 336–337.
+In a report with a weak chain, four hundred of Daws came to the Prophet ﷺ, and he welcomed them as the people fairest of face, sweetest of mouth and greatest in trustworthiness.[^s6.336] He also once said that he had a mind to accept no gift except from a man of Quraysh, the Anṣār, Thaqīf or Daws.[^s5.104]
+
+## Dhū al-Kaffayn and al-Ṭāʾif
+
+In Shawwāl of the year 8, when the Prophet ﷺ wished to march to [[al-Ṭāʾif]], he sent al-Ṭufayl to destroy Dhū al-Kaffayn, ordering him to seek reinforcement from his people and to meet him there. Al-Ṭufayl burned the idol. Four hundred of his people hurried down with him and reached the Prophet ﷺ at al-Ṭāʾif four days after his arrival.[^s6.210] The Prophet ﷺ asked al-Azd who would carry their banner, and al-Ṭufayl named al-Nuʿmān b. al-Rāziyah, who had carried it in the Jāhiliyyah. The Prophet ﷺ approved.[^s6.210]
+
+## Afterwards
+
+In the [[Ḥurūb al-Riddah|fighting against the apostates]], al-Ṭufayl marched with the Muslims to al-Yamāmah and was killed there.[^s6.337] Other reports place his death at al-Yarmūk or at Ajnādīn.[^i3.424]
+
+The Prophet ﷺ said that the Hour would not come until the buttocks of the women of Daws shook around Dhū al-Khalaṣah.[^bukh7116]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+
+[^bukh2937]: *Ṣaḥīḥ al-Bukhārī*, no. 2937.
+[^bukh7116]: *Ṣaḥīḥ al-Bukhārī*, no. 7116.
+[^musl116]: *Ṣaḥīḥ Muslim*, no. 116.
+[^musl2906]: *Ṣaḥīḥ Muslim*, no. 2906.
+[^musl2906b]: *Ṣaḥīḥ Muslim*, no. 2906, editor's note (taḥqīq).
+[^s2.406]: *Subul al-Hudā*, 2:406.
+[^s2.417]: *Subul al-Hudā*, 2:417, from Ibn Saʿd, al-Bayhaqī and others.
+[^s2.418]: *Subul al-Hudā*, 2:418.
+[^s5.104]: *Subul al-Hudā*, 5:104.
+[^s5.168]: *Subul al-Hudā*, 5:168.
+[^s6.210]: *Subul al-Hudā*, 6:210, from Ibn Saʿd.
+[^s6.336]: *Subul al-Hudā*, 6:336, from al-Ṭabarānī.
+[^s6.337]: *Subul al-Hudā*, 6:337, from Ibn Isḥāq.
+[^i3.422]: *al-Iṣābah*, no. 4273 (3:422).
+[^i3.424]: *al-Iṣābah*, no. 4273 (3:424).
+[^i5.457]: *al-Iṣābah*, 5:457, from Ibn Sīrīn.
+[^i7.348]: *al-Iṣābah*, no. 10680 (7:348).
+[^i7.349]: *al-Iṣābah*, no. 10680 (7:349).
