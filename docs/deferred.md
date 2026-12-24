@@ -2426,3 +2426,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Murārah b. al-Rabīʿ
 - 2026-12-24 · verify · S5.477.10 — «قال: وكان الذي بشر…» stands among additions the page gives from Muḥammad b. ʿUmar, and it does not say whether this sentence is Kaʿb's or one of them; reading taken: the note gives both names for the bearer of the news and names no speaker
+
+## Mālik b. al-Dukhshum
+- 2026-12-24 · rewrite · I5.534.03 / S4.70.41 — the clan is printed «بني [غانم] عوف بن عمرو بن عوف» (no «بن»; blank in one manuscript) and at *Subul* 4:70 «[بني نبهان] بن عوف»; reading taken: the line of ʿAwf b. ʿAmr b. ʿAwf, "Ghānim" left out, Banū Nabhān given as printed
+- 2026-12-24 · rewrite · I5.534.14 — the page does not mark whether the remark that the two hypocrisy stories differ is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "This is held to be a different occasion", no speaker
