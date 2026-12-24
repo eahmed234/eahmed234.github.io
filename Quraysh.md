@@ -55,7 +55,7 @@ With those of Kinānah they fought Qays ʿAylān in [[Ḥarb al-Fijār]].[^s2.15
 
 ## Opposition to the Prophet ﷺ
 
-When the verse "And warn your nearest kin" (al-Shuʿarāʾ 26:214) was revealed, the Prophet ﷺ went up [[al-Ṣafā]] and called the clans of Quraysh until they gathered.[^bukh4770] Quraysh complained to [[Abū Ṭālib]] that his nephew had harmed them.[^i7.197] Some of the Muslims [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]], and Quraysh pursued them as far as the sea without overtaking any of them.[^s2.364]
+When the verse "And warn your nearest kin" (al-Shuʿarāʾ 26:214) was revealed, the Prophet ﷺ went up [[al-Ṣafā]] and called the clans of Quraysh until they gathered.[^bukh4770] Quraysh complained to [[Abū Ṭālib]] that his nephew had harmed them.[^i7.197] Each clan turned on the Muslims within it to turn them from their religion, imprisoning those they held to be weak and tormenting them with beating, hunger, thirst and the burning ground of Makkah.[^s2.357] Some of the Muslims [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]], and Quraysh pursued them as far as the sea without overtaking any of them.[^s2.364]
 
 Quraysh then bound themselves by a written document neither to intermarry nor to trade with Banū Hāshim and [[Banū al-Muṭṭalib]] until they handed over the Prophet ﷺ to be killed.[^s2.377] [[Banū Kinānah|Kinānah]] made a pact with them against Banū Hāshim.[^bukh3058] The [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|confinement in the ravine]] lasted three years,[^s2.379] until a group of Quraysh rose to annul the document.[^s2.413] After Abū Ṭālib died, they did to the Prophet ﷺ what they had not done in his lifetime.[^s2.438]
 
@@ -123,6 +123,7 @@ After the Prophet's ﷺ death Abū Bakr told the Anṣār at the [[Saqīfah Ban�
 [^s2.152]: *Subul al-Hudā*, 2:152.
 [^s2.154]: *Subul al-Hudā*, 2:154.
 [^s2.171]: *Subul al-Hudā*, 2:171.
+[^s2.357]: *Subul al-Hudā*, 2:357.
 [^s2.364]: *Subul al-Hudā*, 2:364.
 [^s2.377]: *Subul al-Hudā*, 2:377.
 [^s2.379]: *Subul al-Hudā*, 2:379.
