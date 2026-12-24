@@ -2340,3 +2340,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.501.10 — «أي بنو عمي» as printed; reading taken: he asked where his cousins were
 - 2026-12-24 · ledger · I4.501.13 — «فجاءه سعد بن معاذ فقال لأخيه سلمة» is defective and «أخيه» has no clear referent; reading taken: Saʿd came to him, the question was asked and answered; Salamah's relationship not to be stated
 - 2026-12-24 · ledger · I4.501.17 — Ibn Ḥajar's correction of Ibn Mandah prints «أصيرم بن عبد الأشهل» again; reading taken: as printed, the mistake not to be described beyond "miswriting"
+- 2026-12-24 · rewrite · S4.212.02 — al-Ḥākim's wording in *Subul* has «رئي» where *al-Iṣābah* 4:501 has «ربا»; reading taken: the note gives the usury from *al-Iṣābah* and leaves «رئي» out
+- 2026-12-24 · rewrite · S4.212.08 — *Subul* has «فقال لأخيه: سله» where *al-Iṣābah* 4:501 has «فقال لأخيه سلمة»; reading taken: Saʿd had the question put to him, no brother named
