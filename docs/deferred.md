@@ -2308,3 +2308,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Nuʿaym b. Masʿūd
 
 - 2026-12-24 · ledger · I6.363.05 — the print has «روى عنه والداه: سلمة، وزينب» ("his two parents"), apparently for «ولداه»; reading taken: Salamah and Zaynab narrated from him; Salamah is his son by the chain on the same page, Zaynab's relation is not stated
+- 2026-12-24 · rewrite · S4.384.01 — who sent the Prophet ﷺ the call to peace with the return of Banū al-Naḍīr («فإنهم قد أرسلوا إلي») is not named in the sentence; reading taken: he "had received a call", no sender named
