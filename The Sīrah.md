@@ -539,7 +539,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-ʿArīsh]] — *The Prophetic command booth at Badr*
 - [[Wādī al-Ṣafrāʾ]] — *The return road; burial place of ʿUbaydah b. al-Ḥārith ﵁*
 - [[Jabal Uḥud]] — *The Mountain of Love and Martyrdom*
-- [[Jabal al-Rumāh]] — *Mount ʿAynayn; the Archers' Hill at Uḥud*
+- [[Jabal al-Rumāh]] — *The Archers' Hill at Uḥud*
 - [[Ḥamrāʾ al-Asad]] — *Plain of the Five Hundred Fires & pursuit of deterrence*
 - [[Jabal Salʿ]] — *Mount Salʿ; the basaltic bastion of the Trench*
 - [[al-Ḥudaybiyah]] — *The Boundary Plain of the Sacred Covenant*
