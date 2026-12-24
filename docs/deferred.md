@@ -2426,3 +2426,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Murārah b. al-Rabīʿ
 - 2026-12-24 · verify · S5.477.10 — «قال: وكان الذي بشر…» stands among additions the page gives from Muḥammad b. ʿUmar, and it does not say whether this sentence is Kaʿb's or one of them; reading taken: the note gives both names for the bearer of the news and names no speaker
+
+## Ubayy b. Khalaf
+- 2026-12-24 · ledger · S4.208.09 — «وقد رأى رسول الله ﷺ وهو يقول: أين محمد؟» can be read with either Ubayy or the Prophet ﷺ as the one who saw; reading taken: Ubayy says «أين محمد», and the sighting is left as the print has it
