@@ -2759,3 +2759,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I 1:128–129 — these pages are the editors' modern introduction, but `ledger/I 1.123b Ibn Ḥajar al-ʿAsqalānī.md` marks them (I1.128.06–I1.129.04 and possibly others) as matn; reading taken: this note cites Ibn Ḥajar's own preface at 1:154; the Ibn Ḥajar ledger and note are unchanged and need a tier check
 ## ʿAbd Manāf b. Quṣayy
 - 2026-12-24 · ledger · S1.272.13 — the *kunyah* is printed «أبو شمس», though he had a son ʿAbd Shams (perhaps «أبو عبد شمس»); reading taken: Abū Shams, as printed
+- 2026-12-24 · rewrite · S1.276.05 / S1.271.06 — the *rifādah* is given by Quṣayy to ʿAbd al-ʿUzzā, yet Hāshim takes it over as what had been ʿAbd Manāf's; reading taken: both reported under Disputes, not reconciled
