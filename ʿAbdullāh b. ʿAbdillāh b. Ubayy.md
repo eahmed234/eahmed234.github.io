@@ -30,13 +30,15 @@ primary_source: "*al-Iṣābah*, no. 4802 (4:133–134), no. 10996 (8:70); *Subu
 # ʿAbdullāh b. ʿAbdillāh b. Ubayy (عبد الله بن عبد الله بن أبي) ﵁
 *The son of the head of the hypocrites, who asked leave to kill his own father*
 
-ʿAbdullāh b. ʿAbdillāh b. Ubayy was an Anṣārī Companion of al-Khazraj and the son of [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the hypocrites.[^i4.133] He is known for offering to kill his father himself after words of his father's against the Prophet ﷺ had been reported.[^s4.350] He was present at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and the other battles,[^i4.133] and was martyred at al-Yamāmah.[^i4.134]
+ʿAbdullāh b. ʿAbdillāh b. Ubayy was an Anṣārī Companion of al-Khazraj and the son of [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the hypocrites.[^i4.133] He is known for offering to kill his father himself after words of his father's against the Prophet ﷺ had been reported.[^s4.350] He was present at [[Ghazwat Badr al-Kubrā|Badr]] (though Ibn Ḥibbān held that he was not), [[Ghazwat Uḥud|Uḥud]] and the other battles,[^i4.133] and was martyred at al-Yamāmah.[^i4.134]
 
 ## Name and family
-He was ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. [[al-Khazraj]] al-Anṣārī al-Khazrajī. His father is known as Ibn Ubayy b. Salūl, Salūl being a woman of [[Banū Khuzāʿah|Khuzāʿah]]. His name had been al-Ḥubāb, from which his father took the kunyah Abū al-Ḥubāb, and the Prophet ﷺ named him ʿAbdullāh.[^i4.133] His sister Jamīlah married [[Ḥanẓalah b. Abī ʿĀmir]], who was killed at Uḥud.[^i8.70]
+He was ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. [[al-Khazraj]] al-Anṣārī al-Khazrajī. His father is known as Ibn Ubayy b. Salūl, Salūl being a woman of [[Banū Khuzāʿah|Khuzāʿah]]. His name had been al-Ḥubāb, from which his father took the kunyah Abū al-Ḥubāb, and the Prophet ﷺ named him ʿAbdullāh.[^i4.133] His full sister Jamīlah married [[Ḥanẓalah b. Abī ʿĀmir]], who was killed at Uḥud.[^i8.70]
 
 ## Badr and Uḥud
-Ibn Shihāb, ʿUrwah and others name him among those present at Badr; Ibn Ḥibbān says he was not there.[^i4.133] His front tooth was knocked out on the day of Uḥud, and the Messenger of Allāh ﷺ ordered him to have a tooth of gold made.[^s12.208]
+He is listed among those present at Badr.[^s4.109] Ibn Shihāb, ʿUrwah and others name him among them, while Ibn Ḥibbān says he was not there.[^i4.133]
+
+His front tooth was knocked out on the day of Uḥud, and the Messenger of Allāh ﷺ ordered him to have a tooth of gold made.[^s12.208] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ narrated from him that his front tooth was knocked out and that the Prophet ﷺ ordered him to take a nose (*anf*) of gold.[^i4.133][^i4.134] Another route says that it was his nose that was struck, without mentioning ʿĀʾishah; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges Ibn Mandah mistaken in saying that his nose was struck.[^i4.134]
 
 ## Deputy and scribe
 When the Prophet ﷺ set out for [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]], he left ʿAbdullāh over [[al-Madīnah al-Munawwarah|Madīnah]] according to [[Ibn Isḥāq]]; Muḥammad b. ʿUmar says the deputy was [[ʿAbdullāh b. Rawāḥah]].[^s4.337] ʿAbdullāh is also counted among those who wrote for the Prophet ﷺ.[^s11.386]
@@ -45,6 +47,8 @@ When the Prophet ﷺ set out for [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]], he
 While the Muslims were at the water of [[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]], a man of the [[al-Muhājirūn|Muhājirūn]] and a man of the [[al-Anṣār|Anṣār]] quarrelled.[^s4.348] Ibn Ubayy said: "By Allāh, if we return to Madīnah the mightier will surely expel from it the meaner." [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked to strike off his head, and the Prophet ﷺ refused, saying: "Let people not say that Muḥammad kills his companions."[^bukh4905]
 
 ʿAbdullāh heard what ʿUmar had said and came to the Prophet ﷺ. He said that if the Prophet ﷺ wished to have his father killed, he should give the order to him, and he would bring him his father's head before the Prophet ﷺ rose from where he sat. Al-Khazraj knew, he said, that no man among them was more dutiful to his parents, and for a long time his father had taken food and drink only from his hand. He feared that another would be ordered to do it, that he would not be able to bear seeing his father's killer walking among the people, and that he would kill him and so enter the Fire; yet the Prophet's ﷺ pardon was better. The Prophet ﷺ answered: "I have not intended to kill him, nor ordered it, and we shall surely keep him good company as long as he is among us." ʿAbdullāh then said that the people of the town had agreed to crown his father before Allāh brought the Prophet ﷺ, and that there were people around his father who reminded him of matters over which Allāh had prevailed.[^s4.350]
+
+It is also said that he asked leave to kill his father and the Prophet ﷺ answered: "Rather, keep him good company."[^i4.133] In the version narrated by al-Ṭabarānī through ʿUrwah, the answer was: "Do not kill your father."[^i4.133b]
 
 When the Prophet ﷺ reached Wādī al-ʿAqīq, ʿAbdullāh went ahead and watched the riders until his father came by. He made his father's camel kneel, set his foot on its foreleg and declared that his father would not enter until the Messenger of Allāh ﷺ gave him leave, so that he would know which was the mightier and which the meaner. Passers-by asked him how he could do this to his father. When the Prophet ﷺ came by, Ibn Ubayy was saying that he was meaner than children and women. The Prophet ﷺ told ʿAbdullāh to let his father go, and he did.[^s4.352]
 
@@ -55,11 +59,6 @@ When Ibn Ubayy died, ʿAbdullāh came to the Messenger of Allāh ﷺ and asked f
 
 ## Death
 ʿAbdullāh was martyred at al-Yamāmah, in the fighting of the apostasy, in the year 12.[^i4.134] In [[Ibn Kathīr]]'s judgement, he was one of the chiefs of the Companions and their men of merit.[^b9.500]
-
-## Disputed points
-**The request to kill his father.** In one report, introduced with "it is said", he asked leave to kill his father and the Prophet ﷺ answered: "Rather, keep him good company."[^i4.133] In the version narrated by al-Ṭabarānī through ʿUrwah, the answer was: "Do not kill your father."[^i4.133b]
-
-**The gold replacement.** In a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, his front tooth was knocked out and the Prophet ﷺ ordered him to take a "nose" (*anf*) of gold, as the text is printed. Another route says that it was his nose that was struck, without mentioning ʿĀʾishah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers Ibn Mandah mistaken in saying that his nose was struck.[^i4.134]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
