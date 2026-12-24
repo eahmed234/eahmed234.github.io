@@ -27,7 +27,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, no. 2937; *Subul al-Hudā*, 2:417�
 
 Their forefather's line is given as Daws b. ʿAdnān b. ʿAbdillāh b. Zahrān b. Kaʿb.[^i7.348] They are also described as a tribe of al-Yaman.[^musl2906b] Qadūm was a mountain pass in the land of Daws.[^s5.168] Ḍān has been explained as their mountain, and also as a mountain summit, mostly a place where sheep graze.[^s5.168]
 
-In the Jāhiliyyah they worshipped an idol, Dhū al-Khalaṣah, at Tabālah,[^musl2906] a place in al-Yaman.[^musl2906b] Al-Sharā is also named as an idol of theirs.[^i7.349] ʿAmr b. Ḥumamah al-Dawsī is reported to have ruled over Daws for three hundred years.[^i3.424] A wooden idol called Dhū al-Kaffayn had belonged to him.[^s6.210]
+In the Jāhiliyyah they worshipped an idol, Dhū al-Khalaṣah, at Tabālah,[^musl2906] a place in al-Yaman.[^musl2906b] Al-Sharā is also named as an idol of theirs.[^i7.349] ʿAmr b. Ḥumamah al-Dawsī is reported to have been *ḥākim* (ruler or judge) over Daws for three hundred years.[^i3.424] A wooden idol called Dhū al-Kaffayn had belonged to him.[^s6.210]
 
 ## Their people
 

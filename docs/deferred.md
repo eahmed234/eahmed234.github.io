@@ -2167,6 +2167,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Daws
 - 2026-12-24 · rewrite · I7.348.01 — the Dawsī lineage is printed «دوس بن عدنان بن عبد الله»; reading taken: "ʿAdnān", as printed
 - 2026-12-24 · rewrite · M116 / S 2:418 — al-Ṭufayl emigrated when the Prophet ﷺ did (Muslim) against his staying with Daws until after al-Khandaq (Subul); reading taken: Muslim's first, the other as "another report", neither reconciled
+- 2026-12-24 · fix · I 3:424 (I3.424.11) — «حاكما على دوس» can mean ruler or judge; reading taken: "*ḥākim* (ruler or judge) over Daws"
 
 ## ʿUkkāshah b. Miḥṣan
 - 2026-12-24 · ledger · I4.440.09 — the Umm Qays report prints «قال» (masculine) after her name; reading taken: the words are hers
