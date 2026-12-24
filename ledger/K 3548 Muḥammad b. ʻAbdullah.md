@@ -1,7 +1,7 @@
 # Ledger — Ṣaḥīḥayn: the Prophet's ﷺ arrival in Madīnah, the end of al-Khandaq, his appearance and character (coverage pass)
 
 - source: *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
-- pages read: K 3548, 3549, 3560, 3906, 4110, 4121, 4122, 4450; M 746, 2328, 2337, 2340 (the reports named, whole)
+- pages read: K 3548, 3549, 3560, 3906, 4110, 4121, 4122, 4141, 4450, 4464, 5900; M 746, 2328, 2337, 2340, 2353 (the reports named, whole)
 - taḥqīq: none entered
 - feeds: Muḥammad b. ʻAbdullah
 - skipped: isnāds; in K 3906 the story of Surāqah (ledgered elsewhere) and the verse; in M 746 what concerns night prayer and witr
@@ -73,3 +73,59 @@ Abū al-Ṭufayl: he was fair, with a comely face.
 ### K3560.02 · matn · via
 > وما انتقم رسول الله صلى الله عليه وآله وسلم لنفسه إلا أن تنتهك حرمة الله فينتقم لله بها
 ʿĀʾishah: the Messenger of Allāh ﷺ did not take revenge for himself; but when what Allāh had made inviolable was violated, he took retribution for it for Allāh's sake.
+
+### K4141.01 · matn · via
+> دنونا من المدينة قافلين، آذن ليلة بالرحيل
+ʿĀʾishah: (when he had finished that campaign and turned back) we drew near Madīnah, returning, and one night he gave the call to set out.
+
+### K4141.02 · matn · via
+> فإذا عقد لي من جزع ظفار قد انقطع، فرجعت فالتمست عقدي فحبسني ابتغاؤه
+ʿĀʾishah: a necklace of mine had broken; I went back and looked for it, and the search held me back (and the army left without her).
+
+### K4141.03 · matn · via
+> وكان صفوان بن المعطل السلمي ثم الذكواني من وراء الجيش، فأصبح عند منزلي
+ʿĀʾishah: Ṣafwān b. al-Muʿaṭṭal al-Sulamī, then al-Dhakwānī, was behind the army, and in the morning he came to where she was.
+
+### K4141.04 · matn · via
+> فانطلق يقود بي الراحلة حتى أتينا الجيش
+ʿĀʾishah: he went leading the mount with me on it until we came to the army.
+
+### K4141.05 · matn · via
+> وكان الذي تولى كبر الإفك عبد الله بن أبي ابن سلول
+The one who took the greater part in the slander was ʿAbdullāh b. Ubayy b. Salūl.
+
+### K4141.06 · matn · via
+> وقد لبث شهرا لا يوحى إليه في شأني بشيء
+ʿĀʾishah: he remained a month with nothing revealed to him about her.
+
+### K4141.07 · matn · via
+> والله ما علمت على أهلي إلا خيرا
+The Prophet ﷺ, on the pulpit: "By Allāh, I know nothing but good of my family."
+
+### K4141.08 · matn · via
+> يا عائشة، أما الله فقد برأك
+The first thing he said when the revelation lifted: "ʿĀʾishah, as for Allāh, He has declared you innocent."
+
+### K4141.09 · matn · via
+> وأنزل الله تعالى: ﴿إن الذين جاؤوا بالإفك﴾ العشر الآيات
+Allāh sent down "Those who brought the lie", the ten verses, (in her innocence).
+
+### K4464.01 · matn · khilāf
+> لبث بمكة عشر سنين ينزل عليه القرآن، وبالمدينة عشرا
+ʿĀʾishah and Ibn ʿAbbās: the Prophet ﷺ stayed in Makkah ten years with the Qurʾān being sent down to him, and in Madīnah ten.
+
+### K5900.01 · matn · khilāf
+> فأقام بمكة عشر سنين وبالمدينة عشر سنين، وتوفاه الله على رأس ستين سنة
+Anas: he stayed ten years in Makkah and ten in Madīnah, and Allāh took him at the age of sixty.
+
+### K3548.02 · matn · khilāf
+> بعثه الله على رأس أربعين سنة فأقام بمكة عشر سنين وبالمدينة عشر سنين
+Anas: Allāh sent him at the age of forty; he stayed ten years in Makkah and ten in Madīnah.
+
+### M2353.01 · matn · khilāf
+> أمسك أربعين. بعث لها خمس عشرة بمكة
+Ibn ʿAbbās: count forty at which he was sent, and fifteen in Makkah.
+
+### M2353.02 · matn · khilāf
+> توفي وهو ابن خمس وستين
+Ibn ʿAbbās: he died at sixty-five.

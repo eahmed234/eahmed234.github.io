@@ -23,7 +23,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 370–375)"
 # Taḥwīl al-Qiblah (تحويل القبلة)
 *The turning of the prayer from Bayt al-Maqdis to the Kaʿbah*
 
-Taḥwīl al-Qiblah is the turning of the qiblah of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ from [[Bayt al-Maqdis]] to the Kaʿbah. It came while he was leading the Ẓuhr prayer in a mosque among [[Banū Salimah]], and the mosque was named Masjid al-Qiblatayn for it.[^s3.370] The qiblah was the first thing abrogated of the Qurʾān.[^s3.370]
+Taḥwīl al-Qiblah is the turning of the qiblah of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ from [[Bayt al-Maqdis]] to the Kaʿbah. Most hold that it came in the Ẓuhr prayer, which he was leading in a mosque among [[Banū Salimah]]; the mosque was named Masjid al-Qiblatayn for it.[^s3.370][^s3.373] In a report of [[al-Barāʾ b. ʿĀzib]], the first prayer he prayed toward the House was ʿAṣr.[^bukh40][^s3.373] The two are reconciled by taking Ẓuhr as the first such prayer among Banū Salimah and ʿAṣr as the first in his own mosque.[^s3.373] The qiblah was the first thing abrogated of the Qurʾān.[^s3.370]
 
 ## Before the turning
 
@@ -84,5 +84,6 @@ Ten Muslims died before the prayer was made obligatory and before the turning of
 [^s3.373]: *Subul al-Hudā*, 3:373 (the second to fifth *tanbīhāt*); the reconciliation, the dating of the arrival and of the turning, and the verdicts on chains are al-Ḥāfiẓ's.
 [^s3.374]: *Subul al-Hudā*, 3:374 (the fifth to seventh *tanbīhāt*), with the editors' note on Aḥmad's report, 3:374 n. 1 (taḥqīq): Aḥmad, *al-Musnad*, 1:325; al-Haythamī, *al-Majmaʿ*, 2:15, adds al-Ṭabarānī (*al-Kabīr*) and al-Bazzār and says its men are the men of the Ṣaḥīḥ.
 [^s3.375]: *Subul al-Hudā*, 3:375, with the editors' note on Suwayd b. al-Ṣāmit, 3:375 n. 1 (taḥqīq): Ibn Shāhīn mentioned him and said his Islam was doubted, and Abū ʿUmar said he too doubts it.
+[^bukh40]: *Ṣaḥīḥ al-Bukhārī*, no. 40, from al-Barāʾ b. ʿĀzib.
 [^bukh399]: *Ṣaḥīḥ al-Bukhārī*, no. 399, from al-Barāʾ b. ʿĀzib; the man who passed the Anṣār is unnamed in this report.
 [^bukh4486]: *Ṣaḥīḥ al-Bukhārī*, no. 4486, from al-Barāʾ; the man who passed the people of the mosque is unnamed in this report.

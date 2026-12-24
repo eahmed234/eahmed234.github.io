@@ -81,6 +81,8 @@ The first campaign he fought in person was [[Ghazwat al-Abwāʾ]], in Ṣafar of
 
 In the expedition of [[Ghazwat al-Khandaq|al-Khandaq]], also called that of the Confederates, Quraysh, [[Banū Sulaym|Sulaym]], Asad and [[Ghaṭafān]] came to the Trench ten thousand strong.[^s4.363][^s4.364] When the Confederates had been driven away, he said, "Now we campaign against them and they do not campaign against us."[^bukh4110] On his return from the Trench, Jibrīl ﵊ told him to go out against [[Banū Qurayẓah]]. They surrendered, and he referred the judgement on them to [[Saʿd b. Muʿādh]] ﵁, who ruled that their fighting men be killed, their women and children taken captive and their property divided.[^bukh4121][^bukh4122] The Prophet ﷺ marched against Banū al-Muṣṭaliq in Shaʿbān of 5 or 6 ([[Ghazwat Banī al-Muṣṭaliq]]).[^s4.344][^s4.355]
 
+The slander (al-Ifk) took place during this expedition.[^s4.357] As the army was returning and nearing Madīnah, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ went back to look for a lost necklace and was left behind. Ṣafwān b. al-Muʿaṭṭal ﵁, who was behind the army, found her and led her mount until they reached it. The people of the slander then spoke against her, and the one who took the greater part in it was [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]]. For a month the Prophet ﷺ received no revelation about her. He said from the pulpit, "By Allāh, I know nothing but good of my family." Allāh then sent down ten verses in her innocence, beginning "Those who brought the lie" ([[Sūrat al-Nūr|al-Nūr]] 24:11), and he told her, "ʿĀʾishah, Allāh has declared you innocent."[^bukh4141]
+
 ### From al-Ḥudaybiyah to Muʾtah
 
 In Dhū al-Qaʿdah of the year 6, according to the majority, he set out for *ʿumrah*, not to fight. At [[al-Ḥudaybiyah]], when word came that his envoy [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ had been killed, the Companions gave him the pledge beneath the tree ([[Bayʿat al-Riḍwān]]).[^s5.46][^s5.48][^s5.70] A settlement with Quraysh followed ([[Ṣulḥ al-Ḥudaybiyah]]). When they objected to his being named the Messenger of Allāh in the document, he erased the words with his own hand and said, "Write: Muḥammad b. ʿAbdullāh."[^s5.54]
@@ -123,6 +125,8 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 
 ## Disputed points
 
+**Years in Makkah and age.** Reports from [[Anas b. Mālik|Anas]], and from ʿĀʾishah and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], give ten years in Makkah after revelation began,[^bukh3548][^bukh4464] and another from Ibn ʿAbbās gives fifteen.[^musl2353] His age at death is also reported as sixty[^bukh5900] and as sixty-five.[^musl2353] The sound view is that he stayed thirteen years and died at sixty-three. The scholars are agreed that sixty-three is the soundest of the reports, and they interpret the others accordingly: sixty gives the decades and leaves out the odd years.[^s12.308]
+
 **Number of sons.** Besides al-Qāsim and Ibrāhīm, the majority count a third, ʿAbdullāh; this is judged the soundest view.[^s11.16]
 
 **Day and hour of death.** There is no disagreement that he died on a Monday in Rabīʿ al-Awwal. Most put it on the twelfth; Ibn ʿUqbah, al-Layth and al-Khwārazmī on the first of the month; and Abū Mikhnaf and al-Kalbī on the second, which [[al-Suhaylī]] preferred, finding the twelfth irreconcilable with the standing at [[ʿArafāt|ʿArafah]] having been on a Friday in the Farewell Pilgrimage. [[Ibn Kathīr]] answered that the twelfth can be upheld only if the new moon of Dhū al-Ḥijjah was sighted in Madīnah a night later than in Makkah. Ibn ʿUqbah places the death when the sun had passed its zenith, while most are said to place it in the late forenoon.[^s12.305][^s12.306]
@@ -153,6 +157,7 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^bukh4110]: *Ṣaḥīḥ al-Bukhārī*, no. 4110.
 [^bukh4121]: *Ṣaḥīḥ al-Bukhārī*, no. 4121.
 [^bukh4122]: *Ṣaḥīḥ al-Bukhārī*, no. 4122.
+[^bukh4141]: *Ṣaḥīḥ al-Bukhārī*, no. 4141.
 [^bukh4251]: *Ṣaḥīḥ al-Bukhārī*, no. 4251.
 [^s1.338]: *Subul al-Hudā*, 1:338.
 [^s3.67]: *Subul al-Hudā*, 3:67.
@@ -168,7 +173,9 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^bukh4262]: *Ṣaḥīḥ al-Bukhārī*, no. 4262.
 [^bukh4287]: *Ṣaḥīḥ al-Bukhārī*, no. 4287.
 [^bukh4450]: *Ṣaḥīḥ al-Bukhārī*, no. 4450.
+[^bukh4464]: *Ṣaḥīḥ al-Bukhārī*, no. 4464.
 [^bukh4971]: *Ṣaḥīḥ al-Bukhārī*, no. 4971.
+[^bukh5900]: *Ṣaḥīḥ al-Bukhārī*, no. 5900, from Anas.
 [^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
 [^musl746]: *Ṣaḥīḥ Muslim*, no. 746.
 [^musl1211b]: *Ṣaḥīḥ Muslim*, no. 1211, editor's note (taḥqīq).
@@ -179,6 +186,7 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^musl2340]: *Ṣaḥīḥ Muslim*, no. 2340.
 [^musl2343]: *Ṣaḥīḥ Muslim*, no. 2343.
 [^musl2349]: *Ṣaḥīḥ Muslim*, no. 2349.
+[^musl2353]: *Ṣaḥīḥ Muslim*, no. 2353.
 [^s1.214]: *Subul al-Hudā*, 1:214.
 [^s1.239]: *Subul al-Hudā*, 1:239.
 [^s1.331]: *Subul al-Hudā*, 1:331.
@@ -244,6 +252,7 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^s4.324]: *Subul al-Hudā*, 4:324.
 [^s4.344]: *Subul al-Hudā*, 4:344.
 [^s4.355]: *Subul al-Hudā*, 4:355.
+[^s4.357]: *Subul al-Hudā*, 4:357.
 [^s4.363]: *Subul al-Hudā*, 4:363.
 [^s4.364]: *Subul al-Hudā*, 4:364.
 [^s4.396]: *Subul al-Hudā*, 4:396.
@@ -284,6 +293,7 @@ His character was the Qurʾān.[^musl746] He never struck anything with his hand
 [^s12.244]: *Subul al-Hudā*, 12:244.
 [^s12.305]: *Subul al-Hudā*, 12:305.
 [^s12.306]: *Subul al-Hudā*, 12:306.
+[^s12.308]: *Subul al-Hudā*, 12:308; the agreement of the scholars from al-Ḥākim and al-Nawawī.
 [^s12.321]: *Subul al-Hudā*, 12:321.
 [^s12.329]: *Subul al-Hudā*, 12:329.
 [^s12.334]: *Subul al-Hudā*, 12:334.
