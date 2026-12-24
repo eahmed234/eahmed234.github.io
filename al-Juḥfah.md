@@ -27,7 +27,7 @@ When fever and malaria afflicted the Muhājirūn upon arriving in Madīnah, the 
 ## 2. The Turning of Banū Zuhrah at Badr (2 AH)
 During **[[Ghazwat Badr al-Kubrā]]**, the Makkan army halted at al-Juḥfah when a rider arrived from **[[Abū Sufyān b. Ḥarb]]** informing them that the caravan had safely slipped past the Muslims along the Red Sea coast and urging Quraysh to return to Makkah (*Subul al-Hudā*, 4:28–29).
 
-While **[[Abū Jahl (ʿAmr b. Hishām)]]** ☠ obstinately refused, insisting on marching to Badr, chieftain al-Akhnas b. Sharīq convinced the entire contingent of **[[Banū Zuhrah]]** (approximately three hundred men) to withdraw from al-Juḥfah, sparing their clan from annihilation (*Subul al-Hudā*, 4:29).
+While **[[Abū Jahl (ʿAmr b. Hishām)]]** ☠ obstinately refused, insisting on marching to Badr, chieftain al-Akhnas b. Sharīq convinced the entire contingent of **[[Banū Zuhrah]]** (about a hundred men or, it is said, three hundred) to withdraw from al-Juḥfah, sparing their clan from annihilation (*Subul al-Hudā*, 4:29).
 
 ## 3. References
 1. *[[Subul al-Hudā war-Rashād]]*, vol. 1, p. 211.

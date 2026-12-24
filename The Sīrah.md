@@ -439,7 +439,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Abū Lahab]] ☠ — *Paternal uncle condemned by name in Sūrat al-Masad*
 - [[ʿAbdullāh b. Ubayy b. Salūl]] ☠ — *Chief of the Hypocrites in Madīnah*
 - [[al-Walīd b. ʿUtbah]] ☠ — *Champion of Quraysh slain by ʿAlī in the opening duel at Badr*
-- [[al-Akhnas b. Sharīq]] — *Chieftain of Banū Zuhrah who averted 300 men from fighting at Badr*
+- [[al-Akhnas b. Sharīq]] — *Confederate of Banū Zuhrah who turned them back before Badr*
 - [[al-Muṭʿim b. ʿAdī]] — *Annulled the boycott document and granted the Prophet ﷺ protection after Riḥlat al-Ṭāʾif, yet died before Badr still a polytheist*
 
 ---
