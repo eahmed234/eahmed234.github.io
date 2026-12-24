@@ -52,7 +52,7 @@ As Abū Ṭālib lay dying, Abū Jahl and ʿAbdullāh b. Abī Umayyah b. al-Mugh
 
 ## Early Muslims of the clan
 
-[[al-Arqam b. Abī al-Arqam]] ﵁, one of the first Muslims, was of Makhzūm.[^i1.196] The Prophet ﷺ stayed in his house by [[al-Ṣafā]] until the Muslim men numbered forty.[^i1.197]
+[[al-Arqam b. Abī al-Arqam]] ﵁ was of Makhzūm.[^i1.196] He was one of the first Muslims, and the Prophet ﷺ stayed in his house by [[al-Ṣafā]] until the Muslim men numbered forty.[^i1.197]
 
 [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ was an ally of the clan.[^i4.473] His father [[Yāsir b. ʿĀmir|Yāsir]] was also their ally, and Abū Ḥudhayfah married Yāsir to his slave [[Sumayyah bint Khayyāṭ|Sumayyah]], who bore ʿAmmār.[^i6.500] The Prophet ﷺ passed by the three while they were being tormented and said: "Patience, family of Yāsir! Your appointed place is Paradise." According to one report, Abū Jahl stabbed Sumayyah and she died, and Yāsir died under torture.[^i6.500]
 
@@ -64,9 +64,13 @@ Others were also kept from emigrating. [[Salāmah b. Hishām|Salamah b. Hishām]
 
 On the march to Badr, Abū Jahl slaughtered ten camels for the army on the first day out of Makkah.[^s4.22] When word came that the caravan was safe, he swore that they would not turn back until they had reached Badr.[^s4.29] Al-Aswad b. ʿAbd al-Asad al-Makhzūmī vowed to drink from the Muslims' cistern or destroy it, and [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ went out against him and killed him.[^s4.34] Abū Jahl was struck down in the battle by the two sons of ʿAfrāʾ.[^bukh3962] [[al-Walīd b. al-Walīd]] was taken captive while fighting with the polytheists. His brothers ransomed him, and he then accepted Islam and was imprisoned by his maternal uncles.[^i6.484] He later escaped and joined the Prophet ﷺ during [[ʿUmrat al-Qaḍāʾ|ʿUmrat al-Qaḍiyyah]].[^i6.485]
 
+## Uḥud
+
+At Uḥud the polytheists placed Khālid b. al-Walīd over the right of their horse and ʿIkrimah b. Abī Jahl over the left.[^s4.191]
+
 ## The Conquest and after
 
-[[Khālid b. al-Walīd]], was one of the nobles of Quraysh before Islam and had charge of the horse in those days.[^i2.215] He came to the Prophet ﷺ in Madīnah as a Muslim before the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.236] ʿAbdullāh b. Abī Umayyah met the Prophet ﷺ while he was on his way to the Conquest.[^s5.213] At the Conquest two men of Banū Makhzūm took refuge with Umm Hāniʾ, and the Prophet ﷺ upheld her protection; al-Ḥārith b. Hishām relates that he and ʿAbdullāh b. Abī Rabīʿah had entered her house.[^s5.231][^s5.249] [[ʿIkrimah b. Abī Jahl]] ﵁, who like his father had been among the fiercest opponents, accepted Islam in the year of the Conquest.[^i4.443] His wife [[Umm Ḥakīm bint al-Ḥārith]] ﵂, also of Makhzūm, became Muslim on the day of the Conquest and obtained safety for him.[^i8.379][^i8.380]
+[[Khālid b. al-Walīd]] was one of the nobles of Quraysh before Islam and had charge of the horse in those days.[^i2.215] He came to the Prophet ﷺ in Madīnah as a Muslim before the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.236] ʿAbdullāh b. Abī Umayyah met the Prophet ﷺ while he was on his way to the Conquest.[^s5.213] At the Conquest two men of Banū Makhzūm took refuge with Umm Hāniʾ, and the Prophet ﷺ upheld her protection; al-Ḥārith b. Hishām relates that he and ʿAbdullāh b. Abī Rabīʿah had entered her house.[^s5.231][^s5.249] [[ʿIkrimah b. Abī Jahl]] ﵁, who like his father had been among the fiercest opponents, accepted Islam in the year of the Conquest.[^i4.443] His wife [[Umm Ḥakīm bint al-Ḥārith]] ﵂, also of Makhzūm, became Muslim on the day of the Conquest and obtained safety for him.[^i8.379][^i8.380]
 
 During the Conquest campaign a woman of Banū Makhzūm stole.[^musl1688] Quraysh were troubled by her case and had [[Usāmah b. Zayd]] ﵁ speak for her. The Prophet ﷺ rebuked the attempt to intercede against a penalty of Allāh and said: "Had [[Fāṭimah al-Zahrāʾ|Fāṭimah]] the daughter of Muḥammad stolen, I would have cut off her hand."[^bukh3475] Her hand was cut off, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that her repentance was good afterwards and that she married.[^musl1688] Another report says that she used to borrow goods and deny it.[^musl1688] The editors explain that the penalty was for theft and that the borrowing is mentioned only to identify her.[^musl1688b]
 
@@ -103,6 +107,7 @@ A ḥadīth narrated by al-Bayhaqī mentions the pact of al-Muṭayyabīn, and o
 [^s4.22]: *Subul al-Hudā*, 4:22.
 [^s4.29]: *Subul al-Hudā*, 4:29.
 [^s4.34]: *Subul al-Hudā*, 4:34.
+[^s4.191]: *Subul al-Hudā*, 4:191.
 [^s5.213]: *Subul al-Hudā*, 5:213.
 [^s5.231]: *Subul al-Hudā*, 5:231.
 [^s5.236]: *Subul al-Hudā*, 5:236.
@@ -113,7 +118,7 @@ A ḥadīth narrated by al-Bayhaqī mentions the pact of al-Muṭayyabīn, and o
 [^s5.397]: *Subul al-Hudā*, 5:397.
 [^s10.257]: *Subul al-Hudā*, 10:257.
 [^i1.196]: *al-Iṣābah*, no. 73 (1:196).
-[^i1.197]: *al-Iṣābah*, 1:197, from Ibn Mandah.
+[^i1.197]: *al-Iṣābah*, 1:197; the report of his house from Ibn Mandah.
 [^i1.699]: *al-Iṣābah*, 1:699.
 [^i2.215]: *al-Iṣābah*, 2:215.
 [^i3.130]: *al-Iṣābah*, no. 3415 (3:130).
