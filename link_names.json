@@ -193,6 +193,11 @@
   "Yāsir b. ʿĀmir"
  ],
  "skip": {
+  "Abū Usayd al-Sāʿidī": [
+   "al-Zubayr",
+   "Ḥamzah",
+   "Abū Salamah"
+  ],
   "Umm Kulthūm bint ʿAlī": [
    "Ṭalḥah"
   ],

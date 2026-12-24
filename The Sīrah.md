@@ -273,7 +273,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Saʿd b. Muʿādh]] ﵁ — *Chieftain of the Aws (Whose death shook the Throne)*
 - [[Usayd b. Ḥuḍayr]] ﵁ — *Chieftain of the Aws & Reciter of Celestial Lights*
 - [[Saʿd b. ʿUbādah]] ﵁ — *Sayyid al-Khazraj; standard-bearer of the Anṣār*
-- [[Abū Usayd al-Sāʿidī]] ﵁ — *Mālik b. Rabīʿah; Badri archer, standard-bearer of Banū Sāʿidah, and last surviving Badri*
+- [[Abū Usayd al-Sāʿidī]] ﵁ — *Mālik b. Rabīʿah of Banū Sāʿidah; at Badr, standard-bearer of his clan at the Conquest, and the last of those at Badr to die*
 - [[al-Barāʾ b. Maʿrūr]] ﵁ — *Chieftain of Banū Salimah & First to Face the Kaʿbah*
 - [[Saʿd b. al-Rabīʿ]] ﵁ — *Naqīb of Khazraj & Altruist of the Muʾākhāh*
 - [[Asʿad b. Zurārah]] ﵁ — *Abū Umāmah, Naqīb of the Banū al-Najjār*
