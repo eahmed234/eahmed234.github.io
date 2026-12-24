@@ -2167,3 +2167,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I3.266.02 — same point; reading taken now: the settling in Banū Zurayq is told as part of "the account of Sufyān"
 - 2026-12-24 · verify · B9.543.93 — whether «ويقال» opening the passage on where the commanders encamped also covers Shuraḥbīl in al-Urdunn; reading taken: "it is said"
 - 2026-12-24 · fix · I3.266.09 — whether «ويقال» before the same-day plague clause also covers the age of sixty-seven; reading taken: "He is said to have been sixty-seven"
+
+## Abū Saʿīd al-Khudrī
+
+- 2026-12-24 · ledger · I3.66.02 — a closing bracket after «أحداث الصحابة» with no opening one in view (the editors: missing from ms J); reading taken: the words are cited as matn
+- 2026-12-24 · ledger · I3.66.09 — Hind's report from her uncle breaks off at the foreleg of a sheep and is not finished in the entry; reading taken: only the visit and the food set before the Prophet ﷺ
