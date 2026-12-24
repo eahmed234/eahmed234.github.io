@@ -1791,3 +1791,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.69.02–03 — unclear whether «أخ لي» and the quarrel describe al-Ḥasan or someone he describes; reading taken: the description is al-Ḥasan's of an unnamed brother
 - 2026-12-23 · ledger · S11.70.01 — lacuna after «قال أبو عمر: هو»; reading taken: the report of the dream as Abū ʿUmar's
 - 2026-12-23 · ledger · S11.70.08 — to which sons «قتلوا مع الحسين» applies is unclear; reading taken: no son said to be killed except by the named «قيل» views
+- 2026-12-23 · ledger · I2.64.03 — the speaker of «فنظر إليهم أمثال الجبال» and those looked at are not named at that point; reading taken: al-Ḥasan's words, no one else named
+- 2026-12-23 · ledger · I2.61.05 — «وابناه عبد الله، والباقر» among his transmitters is unclear; reading taken: rendered as printed, not for use as a list of his sons
