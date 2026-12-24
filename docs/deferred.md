@@ -2540,3 +2540,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I2.222.08 — «قال: وعاش ثلاثا وستين سنة» may be Ibn al-Khabbāb's or al-Ṭabarī's; reading taken: no speaker named
 - 2026-12-24 · rewrite · S2.359.10 — it is unsaid whose verdict «وهو الثبت» is (al-Wāqidī's or al-Ṣāliḥī's); reading taken: "judged the established view", no judge named
 - 2026-12-24 · rewrite · S2.358.19 — whether the speech impediment that gave the name al-Aratt was Khabbāb's or his father's; reading taken: left out
+- 2026-12-24 · verify · S2.359.03 / B10.648.01 — al-Shaʿbī's version of ʿUmar's words names ʿAmmār in *Subul* and Bilāl in *al-Bidāyah*; reading taken: "Bilāl, or, in one version, ʿAmmār", al-Shaʿbī not named
+- 2026-12-24 · verify · I2.222.02 / I2.221.12 — Ibn Ḥibbān has ʿAlī pray over Khabbāb, while Zayd b. Wahb's report has ʿAlī pass by his grave on returning from Ṣiffīn; reading taken: both given, not reconciled
