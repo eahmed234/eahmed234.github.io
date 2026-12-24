@@ -325,7 +325,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Muhājirūn]] — *The Emigrants of Makkah*
 - [[al-Anṣār]] — *The Helpers of Madīnah; al-Aws and al-Khazraj*
 - [[Ahl Badr]] — *al-Badriyyūn; the 313 of Yawm al-Furqān*
-- [[Ahl al-Ṣuffah]] — *The Devoted Scholars of the Mosque Portico*
+- [[Ahl al-Ṣuffah]] — *The poor who lodged in the shaded place of the Prophet's ﷺ mosque*
 - [[al-Nuqabāʾ]] — *The Twelve Chief Guarantors chosen at the Second Pledge of al-ʿAqabah*
 
 ### Further Companions of Badr & Uḥud
