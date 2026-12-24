@@ -41,7 +41,7 @@ When [[Quṣayy b. Kilāb|Quṣayy]] took charge of the House and of the affairs
 
 Twenty years before the Prophet's ﷺ mission, a man of Zubayd was refused payment for his goods by al-ʿĀṣ b. Wāʾil al-Sahmī. [[al-Zubayr b. ʿAbd al-Muṭṭalib]] took up the matter, and [[Banū Hāshim|Hāshim]], [[Banū Zuhrah|Zuhrah]] and Taym gathered in the house of [[ʿAbdullāh b. Judʿān]], who made food for them. They swore to be one hand with the wronged against the wrongdoer until his due was given to him, and then took the man's goods back from al-ʿĀṣ.[^s2.154] The Prophet ﷺ later said that he had witnessed a pact in that house for which he would not like to have red camels, and that if he were called to it in Islam he would respond.[^s2.154]
 
-Ibn Judʿān was himself of Banū Taym, a well-known man of Quraysh who died before Islam. His grandfather was ʿAmr b. Kaʿb b. Saʿd b. Taym, at whom his line meets that of Abū Bakr.[^i4.34] [[Ṣuhayb b. Sinān|Ṣuhayb al-Rūmī]] ﵁, one of the early Muslims, was his *mawlā* (freedman).[^s2.312]
+Ibn Judʿān was himself of Banū Taym, a well-known man of Quraysh who died before Islam. His grandfather was ʿAmr b. Kaʿb b. Saʿd b. Taym, at whom his line meets that of Abū Bakr.[^i4.34] [[Ṣuhayb b. Sinān|Ṣuhayb al-Rūmī]] ﵁, one of the early Muslims, was his *mawlā*.[^s2.312]
 
 ## Members of the clan
 
@@ -49,15 +49,15 @@ Ibn Judʿān was himself of Banū Taym, a well-known man of Quraysh who died bef
 
 His father, [[Abū Quḥāfah]] ﵁, became Muslim when the Prophet ﷺ entered the mosque at [[Fatḥ Makkah|the conquest of Makkah]].[^s5.233] Abū Bakr's daughters [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and [[Asmāʾ bint Abī Bakr|Asmāʾ]] ﵂ narrated from him,[^i4.145] and the Prophet ﷺ married ʿĀʾishah.[^i8.232]
 
-[[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁ b. ʿUthmān b. ʿAmr b. Kaʿb b. Saʿd b. Taym was one of the ten, one of the eight who were first to Islam and one of the five who became Muslim at the hand of Abū Bakr. At [[Ghazwat Uḥud|Uḥud]] he shielded the Prophet ﷺ with his own body and warded off arrows from him with his hand until a finger was paralysed.[^i3.430]
+[[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah b. ʿUbaydillāh]] b. ʿUthmān b. ʿAmr b. Kaʿb b. Saʿd b. Taym ﵁ was one of the ten, one of the eight who were first to Islam and one of the five who became Muslim at the hand of Abū Bakr. At [[Ghazwat Uḥud|Uḥud]] he shielded the Prophet ﷺ with his own body and warded off arrows from him with his hand until a finger was paralysed.[^i3.430]
 
-[[Umm ʿUnays]] ﵂, a slave-girl of Banū Taym, became Muslim at the beginning of Islam and was tortured by the polytheists until Abū Bakr bought her and freed her.[^i8.434]
+[[Umm ʿUnays]] ﵂, a slave-girl of Banū Taym, became Muslim at the beginning of Islam and was tortured by the polytheists until Abū Bakr bought her and freed her. She is also said to have been a slave-woman of [[Banū Zuhrah]], tormented by al-Aswad b. ʿAbd Yaghūth.[^i8.434]
 
 ## The clan and the first Muslims
 
 When Abū Bakr and Ṭalḥah became Muslim, Nawfal b. Khuwaylid seized them and tied them together with one rope, and Banū Taym did not protect them. The two were therefore called *al-qarīnayn*, "the two tied together".[^s2.305]
 
-The clan did come to Abū Bakr's aid when he addressed the people in the Sacred Mosque, calling them to Allāh and His Messenger, and the polytheists attacked him; [[ʿUtbah b. Rabīʿah]] beat him about the face with his sandals. Banū Taym drove the attackers off and carried him home in a garment, not doubting that he would die, and then returned to the mosque and swore to kill ʿUtbah if he did. When Abū Bakr spoke at the end of the day and asked what had become of the Messenger of Allāh ﷺ, they reproached him.[^s2.319]
+Banū Taym came to Abū Bakr's aid when he addressed the people in the Sacred Mosque, calling them to Allāh and His Messenger, and the polytheists attacked him; [[ʿUtbah b. Rabīʿah]] beat him about the face with his sandals. Banū Taym drove the attackers off and carried him home in a garment, not doubting that he would die, and then returned to the mosque and swore to kill ʿUtbah if he did. When Abū Bakr spoke at the end of the day and asked what had become of the Messenger of Allāh ﷺ, they reproached him.[^s2.319]
 
 ## References
 
@@ -78,4 +78,4 @@ The clan did come to Abū Bakr's aid when he addressed the people in the Sacred 
 [^i4.144]: *al-Iṣābah*, no. 4835 (4:144).
 [^i4.145]: *al-Iṣābah*, no. 4835 (4:145).
 [^i8.232]: *al-Iṣābah*, no. 11461 (8:232), from the *Ṣaḥīḥ*.
-[^i8.434]: *al-Iṣābah*, 8:434, from al-Zubayr b. Bakkār.
+[^i8.434]: *al-Iṣābah*, no. 12163 (8:434); the first account from al-Zubayr b. Bakkār, the second from al-Balādhurī.
