@@ -2,7 +2,7 @@
 
 - pages read: K 1343, 1344, 2645, 3965, 3966, 3969, 4003, 4045, 4072, 5100; M 1446, 1447, 1979.
 - taḥqīq: the editors' notes in M 1979 are not entered.
-- feeds: Ḥamzah b. ʿAbd al-Muṭṭalib
+- feeds: Ḥamzah b. ʿAbd al-Muṭṭalib, Waḥshī b. Ḥarb
 - skipped: chains; repeated routes; the parts of the reports not about Ḥamzah or the slain of Uḥud.
 - unsettled: none.
 
