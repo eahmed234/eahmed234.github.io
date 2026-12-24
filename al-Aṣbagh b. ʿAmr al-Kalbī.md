@@ -14,7 +14,7 @@ lineage: "al-Aṣbagh b. ʿAmr b. Thaʿlabah b. Ḥiṣn b. Ḍamḍam b. ʿAdī
 nisbah: al-Kalbī al-Quḍāʿī
 tribe: "[[Banū Kalb]]"
 children:
-  - "[[Tumāḍir bint al-Aṣbagh]]"
+  - "[[Tumāḍir bint al-Aṣbagh]] (also said to be his granddaughter, bint Zabbān b. al-Aṣbagh)"
 role: Chief of Banū Kalb at Dūmat al-Jandal
 primary_source: "*al-Iṣābah* 1:346–347 (no. 470); *Subul al-Hudā* 6:93–94"
 ---
@@ -36,10 +36,10 @@ According to one report, the Prophet ﷺ had told ʿAbd al-Raḥmān when sendin
 Tumāḍir became the mother of [[Abū Salamah b. ʿAbd al-Raḥmān]].[^s6.94] She is said to have been the first woman of Kalb whom a man of [[Quraysh]] married, and Abū Salamah was her only child by ʿAbd al-Raḥmān.[^i8.56] According to another view she was not al-Aṣbagh's daughter but his granddaughter, Tumāḍir bint Zabbān b. al-Aṣbagh.[^i8.56]
 
 ## Companion status
-Al-Aṣbagh's biography belongs to the third section of its letter in *al-Iṣābah*.[^i8.56] That section is for people who lived both in the Jāhiliyyah and in Islam and of whom no report says that they met or saw the Prophet ﷺ, whether or not they accepted Islam in his lifetime; by the agreement of the scholars of ḥadīth they are not his Companions.[^i1.156]
+Al-Aṣbagh is placed among those who lived both in the Jāhiliyyah and in Islam and of whom no report says that they met or saw the Prophet ﷺ, whether or not they accepted Islam in his lifetime.[^i8.56][^i1.156] By the agreement of the scholars of ḥadīth, these are not his Companions.[^i1.156]
 
 ## The report of the expedition
-Al-Dāraquṭnī transmitted the account of al-Aṣbagh's acceptance of Islam from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] in *al-Afrād*, by way of Muḥammad b. al-Ḥasan, the companion of Abū Ḥanīfah, from Saʿīd b. Muslim b. Bānik. He said that Muḥammad b. al-Ḥasan alone transmitted it from Saʿīd. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this unrestricted statement, since [[al-Wāqidī]] also transmitted it from Saʿīd.[^i1.347]
+Al-Dāraquṭnī transmitted the account of al-Aṣbagh's acceptance of Islam from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] in *al-Afrād*, by way of Muḥammad b. al-Ḥasan, the companion of Abū Ḥanīfah, from Saʿīd b. Muslim b. Bānik. He said that Muḥammad b. al-Ḥasan alone transmitted it from Saʿīd, and that only Abū Sulaymān transmitted it from Muḥammad. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this unrestricted statement, since [[al-Wāqidī]] also transmitted it from Saʿīd.[^i1.347]
 
 ## References
 - Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 1:156, 1:346–347, 8:56.
