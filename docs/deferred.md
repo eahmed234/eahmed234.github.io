@@ -13,6 +13,12 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
 ```
 
+## ʿAbd al-Muṭṭalib
+- 2026-12-24 · verify · S2.135.13 — al-Wāqidī's «وليس ذلك بثبت» may refer to the last age listed (120) or more widely; reading taken: said of 120 only.
+- 2026-12-24 · verify · S1.268.13 — who says «والظاهر» (that Ibn Ḥajar's placing is only because of the mission); reading taken: stated as "apparently", with no speaker named.
+- 2026-12-24 · verify · S11.87.12 — «والعوام» stands among Hālah's children but is not among the sons listed at 11:82; reading taken: al-ʿAwwām is left out.
+- 2026-12-24 · verify · S11.87.13, S11.87.14 — Qutham is given as a son of both Nutaylah and Ṣafiyyah bint Jundab; reading taken: listed under both, with a remark that he appears twice.
+
 ## al-Naḍr b. Kinānah
 - 2026-12-24 · verify · S6.276.05 — what al-Ashʿath's «يقولها» ("say it") refers to is not stated (the denial of descent from al-Naḍr, or the claim to Ākil al-Murār); reading taken: "any man he heard say it", with no referent.
 - 2026-12-24 · verify · S1.284.11 — «وأمه برة» may refer to al-Ṣalt or to al-Naḍr; reading taken: al-Naḍr's mother is Barrah bint Murr as al-Jāḥiẓ states (1:285).
@@ -2797,3 +2803,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S 1:254ff — the verify pass read on to 1:253 (the testing of the people of the interval); reading taken: the note reports the first approach with that testing, and not the further approaches
 - 2026-12-24 · verify · S1.249.02 — the *tatimmah* on Abū Ṭālib's punishment may be the Shaykh's words or al-Ṣāliḥī's; reading taken: "It is also argued", no speaker named
 - 2026-12-24 · verify · S1.253.02 — whether «ولا شك أن الظن بهما» is al-Ṣāliḥī's own or continues a quotation is not clear; reading taken: "It is also said", no speaker named
+## ʿAbd al-Muṭṭalib
+- 2026-12-24 · ledger · S1.268.13 — whether «والظاهر أن إيراده له في القسم الرابع» is al-Ṣāliḥī's own remark; reading taken: the author's, as printed
+- 2026-12-24 · ledger · S2.131.09 — the gharīb gives «أبي صيفي بن هاشم بن عبد المطلب بن هاشم», against «أبي صيفي ابن هاشم» in the report; reading taken: Ruqayqah bint Abī Ṣayfī b. Hāshim
+- 2026-12-24 · rewrite · S11.87.12 — the sons of Hālah are printed «وصفية والعوام لأم»; al-ʿAwwām is not otherwise a son of ʿAbd al-Muṭṭalib (al-Muqawwam's kunyah, 11:84); reading taken: the note names Ḥamzah, al-Muqawwam, Ḥajl and Ṣafiyyah only
+- 2026-12-24 · rewrite · S11.87.13–14 — Qutham is listed among both Nutaylah's and Ṣafiyyah bint Jundab's children; reading taken: the note gives both and says so
