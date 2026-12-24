@@ -1894,3 +1894,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · verify · S11.110.02 — the report of the man of Banū Murrah at Muʾtah is printed as from ʿAbdullāh b. al-Zubayr, «أبي الذي أرضعني»; reading taken: as printed
 - 2026-12-23 · verify · B12.205.01 — «بنت الحسن» does not say which al-Ḥasan; reading taken: "a daughter of al-Ḥasan", unlinked
 - 2026-12-23 · fix · B 12:196 — ledger has no entry for «وجرح يومئذ تسع عشرة جراحة» (his wounds at al-Jamal, against forty-odd at I 4:82; B 12:197 also gives forty-odd as «قيل»); reading taken: both figures given
+
+## Duʿthūr b. al-Ḥārith
+
+- 2026-12-23 · ledger · I2.324.02 — the text prints «أبو سعيد النقاش»; editors' footnote 2 (garbled) seems to give «أبو سعد»; reading taken: Abū Saʿīd al-Naqqāsh, as in the text
