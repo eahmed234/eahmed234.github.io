@@ -1767,3 +1767,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Ḥusīl b. Jābir (al-Yamān)
 - 2026-12-23 · rewrite · I2.66.01, S4.211.01 — the pages give the diminutive (Ḥusayl, per S 4:211) and a form without it (Ḥisl, I 2:60), but the file name reads "Ḥusīl"; reading taken: the body writes Ḥusayl and Ḥisl, the file name and its links are left unchanged
+- 2026-12-23 · verify · I8.131.01 — al-Rabāb's passage stands under the heading «الرباب بنت حارثة بن سنان» and gives «بنت كعب» as al-Wāqidī's; reading taken: the note names her bint Kaʿb as al-Wāqidī's naming and does not give the heading's form

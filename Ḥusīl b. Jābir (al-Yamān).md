@@ -40,11 +40,11 @@ primary_source: "*al-Iṣābah* 2:66 (no. 1725); *Subul al-Hudā* 4:211"
 
 ## Name and lineage
 
-He was Ḥusayl, also given without the diminutive, b. Jābir b. Rabīʿah b. Farwah b. al-Ḥārith b. Māzin b. Qaṭīʿah b. ʿAbs.[^i2.66] He had shed blood and fled to [[al-Madīnah al-Munawwarah|Madīnah]], where he made an alliance with [[Banū ʿAbd al-Ashhal]]. His people named him al-Yamān because he had allied himself with the Yamānīs.[^i2.39]
+He was Ḥusayl, also called Ḥisl, without the diminutive, b. Jābir b. Rabīʿah b. Farwah b. al-Ḥārith b. Māzin b. Qaṭīʿah b. ʿAbs.[^i2.66][^i2.60] He had shed blood and fled to [[al-Madīnah al-Munawwarah|Madīnah]], where he made an alliance with [[Banū ʿAbd al-Ashhal]]. His people named him al-Yamān because he had allied himself with the Yamānīs.[^i2.39] It is also said that al-Yamān was the byname not of Ḥudhayfah's father but of Ḥudhayfah's grandfather.[^i6.542]
 
 ## Family and Islam
 
-In Madīnah he married Ḥudhayfah's mother, and a child was born to him there.[^i2.39] She was al-Rabāb bint Kaʿb, of ʿAbd al-Ashhal, and she bore him Ḥudhayfah, Saʿd, Ṣafwān, Mudlij and Laylā.[^i8.131] Two sisters of Ḥudhayfah, [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and Khawlah, are also recorded as daughters of al-Yamān.[^i8.121][^i8.279] Al-Yamān and Ḥudhayfah both accepted Islam.[^i2.39]
+In Madīnah he married Ḥudhayfah's mother, and a child was born to him there.[^i2.39] Al-Wāqidī names her al-Rabāb bint Kaʿb, of ʿAbd al-Ashhal, and [[Ibn Saʿd]] says that she bore al-Yamān Ḥudhayfah, Saʿd, Ṣafwān, Mudlij and Laylā.[^i8.131] Two sisters of Ḥudhayfah, Fāṭimah and Khawlah, are also recorded as daughters of al-Yamān.[^i8.121][^i8.279] Al-Yamān and Ḥudhayfah both accepted Islam.[^i2.39]
 
 ## Badr
 
@@ -52,19 +52,11 @@ Al-Yamān and Ḥudhayfah set out, but the unbelievers of [[Quraysh]] seized the
 
 ## Uḥud
 
-When the Prophet ﷺ went out to Uḥud, al-Yamān and Thābit b. Waqsh, both very old men, were sent up into the strongholds with the women and children.[^i1.514] One said to the other, "What are we waiting for? We are bound to die today or tomorrow," and they went to join the Muslims in the hope of martyrdom.[^i1.514] Taking their swords, they entered among the people from the side of the polytheists, without the Muslims knowing of them. Thābit was killed by the polytheists.[^s4.211]
+When the Prophet ﷺ went out to Uḥud, al-Yamān and Thābit b. Waqsh, both very old men, were sent up into the strongholds with the women and children. One said to the other, "What are we waiting for? We are bound to die today or tomorrow," and they went to join the Muslims in the hope of martyrdom.[^i1.514] Taking their swords, they entered among the people from the side of the polytheists, without the Muslims knowing of them. Thābit was killed by the polytheists.[^s4.211]
 
-The polytheists had been routed when [[Iblīs]] cried, "Servants of Allāh, your rear!" The front ranks turned back and fought with those behind them. Ḥudhayfah saw his father and called out, "Servants of Allāh, my father, my father!" But they did not hold back until they had killed him. Ḥudhayfah said, "May Allāh forgive you."[^bukh4065] The Muslims said that they had not recognised him, and they spoke the truth.[^s4.211] ʿUrwah said, "By Allāh, a remainder of good stayed in Ḥudhayfah until he met Allāh."[^bukh4065] Ḥudhayfah's brother Ṣafwān was also present at Uḥud with him and their father.[^i3.359]
+The polytheists had been routed when [[Iblīs]] cried, "Servants of Allāh, your rear!" The front ranks turned back and fought with those behind them. Ḥudhayfah saw his father and called out, "Servants of Allāh, my father, my father!" But they did not hold back until they had killed him. Ḥudhayfah said, "May Allāh forgive you."[^bukh4065] The Muslims said that they had not recognised him, and they spoke the truth. It is said that the man who killed him was ʿUqbah b. Masʿūd.[^s4.211] ʿUrwah said, "By Allāh, a remainder of good stayed in Ḥudhayfah until he met Allāh."[^bukh4065] Ḥudhayfah's brother Ṣafwān was also present at Uḥud with him and their father.[^i3.359]
 
-The Messenger of Allāh ﷺ wished to pay the blood-money, but Ḥudhayfah gave it as charity to the Muslims, which raised him further in the Prophet's ﷺ regard.[^s4.211]
-
-## Differences in the reports
-
-His name also appears as Ḥisl.[^i2.60] It is also said that al-Yamān was the byname not of Ḥudhayfah's father but of Ḥudhayfah's grandfather.[^i6.542]
-
-It is said that the man who killed him was ʿUqbah b. Masʿūd.[^s4.211]
-
-On the blood-money, a report from ʿIkrimah, whose narrators are trustworthy though it is *mursal* (its chain stops short of a Companion), says that the Messenger of Allāh ﷺ paid it. A report from al-Zuhrī likewise says that he paid it from himself.[^i2.66]
+The Messenger of Allāh ﷺ wished to pay the blood-money, but Ḥudhayfah gave it as charity to the Muslims, which raised him further in the Prophet's ﷺ regard.[^s4.211] In a report from ʿIkrimah, whose narrators are trustworthy though it is *mursal*, the Messenger of Allāh ﷺ paid the blood-money; a report from al-Zuhrī likewise says that he paid it from himself.[^i2.66]
 
 ## References
 
