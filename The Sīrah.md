@@ -153,7 +153,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[Quṣayy b. Kilāb]] — *Mujammiʿ; gathered Quraysh to Makkah and took charge of the Kaʿbah*
 - [[Kilāb b. Murrah]] — *Ḥakīm b. Murrah; the Prophet's ﷺ ancestor twice over*
 - [[Murrah b. Kaʿb]] — *Common ancestor of the Prophet ﷺ, Abū Bakr ﵁, and Ṭalḥah ﵁*
-- [[Kaʿb b. Luʾayy]] — *Foretold "a noble prophet," 560 years before the mission*
+- [[Kaʿb b. Luʾayy]] — *Forefather of the Prophet ﷺ, by whose death the Arabs dated events*
 - [[Luʾayy b. Ghālib]] — *Wise from childhood*
 - [[Ghālib b. Fihr]] — *Ancestor of the Prophet ﷺ and father of Luʾayy*
 - [[Fihr b. Mālik]] — *"Whoever descends beyond Fihr is not of Quraysh"*

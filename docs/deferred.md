@@ -2656,3 +2656,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S4.11.09 — «ورواها عن جمع» may be a slip for «عنه جمع»; reading taken: no statement of whom he took it from or who took it from him rests on it
 - 2026-12-24 · ledger · I6.555.02 — «جد محمد بن يسار صاحب المغازي» omits «إسحاق»; reading taken: the ledger renders it as printed; Yasār is the grandfather of Muḥammad b. Isḥāq b. Yasār, author of the Maghāzī
 - 2026-12-24 · verify · I5.319.01 — the page prints «عاصم بن قتادة» for the man Ibn Isḥāq took the account from; reading taken: "ʿĀṣim b. Qatādah", as printed
+
+## Kaʿb b. Luʾayy
+- 2026-12-24 · ledger · S1.278.13 — «أحد من الجمع», apparently «أخذ من الجمع»; reading taken: the name is taken from *al-jamʿ* (gathering)
+- 2026-12-24 · ledger · S1.279.10 — whether «رواه أبو نعيم وغيره» covers Abū Salamah's whole report or only the interval of 560 years; reading taken: attached to the interval sentence only
+- 2026-12-24 · ledger · S12.45.03 — whether al-Ḥāfiẓ's words still run at «فيحتاج من قال…»; reading taken: no speaker named
+- 2026-12-24 · verify · S12.45.04 — whose objection to Ibn Ḥazm «وفيه نظر» is; reading taken: "This has been questioned", no speaker named
