@@ -547,3 +547,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-24 08:30	Dhū Ṭuwā	1	55	0	0	-	-	-	clean
 2026-12-24 08:32	Sūrat Āl ʿImrān	1	105	0	0	-	-	-	clean
 2026-12-24 14:03	Wāqid b. ʿAbdillāh	1	42	0	0	-	-	-	clean
+2026-12-24 08:41	Sūrat al-Aḥzāb	1	82	1	0	1	0	0	fixed, re-audit
+2026-12-24 08:44	Sūrat al-Aḥzāb	2	75	0	4	3	0	1	passed, fixed

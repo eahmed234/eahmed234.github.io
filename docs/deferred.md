@@ -3080,3 +3080,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S4.246.82 — unclear whether «والصواب أنها نزلت في شأن الذين دعا عليهم» is still al-Ḥāfiẓ's or the author's; reading taken: it is given as al-Ḥāfiẓ's (Ibn Ḥajar's) judgement
 - 2026-12-24 · verify · S 3:391 — «فيزعمون أن هذه الآيات نزلت فيهم» does not say who claims it; reading taken: "It is also claimed that this passage came down about" those Jews, no claimant named
 - 2026-12-24 · verify · S4.211.81 — the page does not say whether Ibn Jurayj's «وأنزل الله» (3:139) follows on the report before it (the Muslims' ascent of the mountain); reading taken: the saying alone, with no timing
+
+## Sūrat al-Aḥzāb
+- 2026-12-24 · verify · S4.386.01 — «ودفنت الرجال» ("buried the men") may be a misprint for «الرحال» (the baggage); reading taken: the clause is left out of the note
+- 2026-12-24 · fix · S 11:14 — Zayd b. Arqam (from Muslim) counts the Prophet's ﷺ wives, and those barred from ṣadaqah, among the people of his house; the words answer a ḥadīth on the household, not 33:33, and the note's ledgers have no entry for it; reading taken: the section on the people of the house is unchanged
