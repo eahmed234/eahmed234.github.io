@@ -3126,3 +3126,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S3.199.81, S3.283.02 — the tribe is "al-Aws b. Ḥārithah" while Thaʿlabah is called "the father of al-Aws and al-Khazraj"; reading taken: both as printed, the link between Thaʿlabah and Ḥārithah not stated
 - 2026-12-24 · verify · S4.186.21 — *Subul* 4:186 prints «سعيد بن معاذ» beside Usayd b. Ḥuḍayr; reading taken: Saʿd b. Muʿādh
 - 2026-12-24 · fix · S 3:282–285 — al-Zubayr b. Bakkār's report opens on 3:282, but «قال المفسرون» follows within it and it is not clear that the later quoted paragraphs are still his; reading taken: the footnotes for 3:283–285 name no narrator
+
+## al-Khazraj
+- 2026-12-24 · rewrite · S 3:195, S3.283.02 — the tribe is "al-Khazraj b. Ḥārithah" while Thaʿlabah is called "the father of al-Aws and al-Khazraj"; reading taken: both as printed, the link between Thaʿlabah and Ḥārithah not stated
