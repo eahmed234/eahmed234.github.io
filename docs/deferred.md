@@ -2440,3 +2440,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Tumāḍir bint al-Aṣbagh
 - 2026-12-24 · rewrite · I8.57.01 — «وكانت على تطليقتين»: the page does not spell out whether two pronouncements had already been made; reading taken: two pronouncements of divorce already stood against her
+
+## ʿAmr b. al-Jamūḥ
+- 2026-12-24 · rewrite · B8.327.01 — the Prophet's ﷺ praise «نعم الرجل عمرو بن الجموح» is found in *al-Bidāyah* 8:326–327, past 8:79 but not an event after his death; reading taken: left out of the note
+- 2026-12-24 · ledger · S4.214.14 — *Subul* prints «قتادة بن الحارث بن ربعي» for the narrator of Aḥmad's report, where *al-Iṣābah* 4:508 has Abū Qatādah; reading taken: the note names Abū Qatādah only with the *al-Iṣābah* citation
