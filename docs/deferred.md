@@ -3355,3 +3355,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S2.16.08 — «كأنه حبل الرمال», while the gharīb (2:19) explains «حبك»; reading taken: the ripples of the sands, the print noted
 - 2026-12-24 · ledger · S2.18.01 — «فوق الجمعة» is a misprint for «الجمة»; reading taken: jummah
 - 2026-12-24 · ledger · S2.23.10 — «أبحر العينين», with no gloss; reading taken: the word left as "abḥar", no meaning given
+- 2026-12-24 · ledger · S2.31.02 — ʿUmayrah's father is printed «سمعود», «مسعود» in the editors' note; reading taken: ʿUmayrah bint Masʿūd, the print noted
+- 2026-12-24 · ledger · S2.32.04 — «أفل الثنيتين», evidently «أفلج»; reading taken: a gap between the two front teeth
+- 2026-12-24 · ledger · S2.34.12 — «وقال. أيضا» names no speaker before «كثير شعر الرأس واللحية»; reading taken: no speaker named
+- 2026-12-24 · ledger · S2.47.02 — «التنوخي رسول الله هرقل»; reading taken: al-Tanūkhī, the messenger of Heraclius
+- 2026-12-24 · ledger · S2.47.08 — «عباد بن عمر» here, «عباد بن عمرو» at 2:48; reading taken: each as printed
+- 2026-12-24 · ledger · S2.50.06 — referent of «وصححه في الغرر» not plain; reading taken: the view al-Ḥāfiẓ prefers, to be said cautiously
