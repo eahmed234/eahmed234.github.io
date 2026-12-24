@@ -2318,3 +2318,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.476.02 — «عامر بن عامر بن فهيرة»; reading taken: ʿĀmir b. Fuhayrah
 - 2026-12-24 · ledger · I8.476.03 — she gave food and drink «بفناء الكعبة», in an account of a tent on the road from Makkah; reading taken: entry says the Kaʿbah as printed, the note should not use the place
 - 2026-12-24 · ledger · I8.477.08 — «أنها أتت أم معبد بنت الأشعر … مع سراقة بن جعشم»: who came and whose episode is unclear; reading taken: not to be used for any event of her life
+- 2026-12-24 · rewrite · S3.245.16 — «مفند» is unvowelled and not glossed (found fault with, or finding fault); reading taken: "neither frowning nor finding fault"
+- 2026-12-24 · rewrite · S3.245.14 — «في أسفاره وطف», apparently for «أشفاره» (glossed 3:261); reading taken: "his lashes long"
+- 2026-12-24 · rewrite · S3.246.13 — «بسند حسنه والحافظ ابن كثير» does not clearly say who graded the chain; reading taken: "graded as having a good chain", no one named
