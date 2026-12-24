@@ -2231,3 +2231,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Yāmīn b. ʿUmayr
 - 2026-12-24 · ledger · I6.502.02 — the second man who secured his property is printed «أبي سعيد بن عمرو بن وهب», while *Subul* 4:323 has «أبو سعد بن وهب»; reading taken: the entry keeps the print (Abū Saʿīd b. ʿAmr b. Wahb)
 - 2026-12-24 · rewrite · S4.323.15, I6.502.02 — the two printings of the second man's name; reading taken: the note writes «Abū Saʿd b. Wahb» (as *Subul* and the linked note) and gives the *al-Iṣābah* printing in the footnote
+
+## ʿAbdullāh b. Judʿān
+- 2026-12-24 · ledger · S4.167.01 — «التيمي» in a Badr verse is glossed as ʿAbdullāh b. Judʿān, and the verse was not read against that; reading taken: the entry gives the gloss as printed, and a note need not use it
+- 2026-12-24 · ledger · S11.234.01, B8.224.01 — Ḍubāʿah's grandfather is printed «فرط» in *Subul* and «قرط» in *al-Bidāyah*; reading taken: each entry keeps its print
