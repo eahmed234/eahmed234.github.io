@@ -36,6 +36,18 @@ Ibn ʿAbbās on al-Nisāʾ 19: when a man died his heirs had the best right to h
 > كان المهاجرون لما قدموا المدينة يرث المهاجر الأنصاري دون ذوي رحمه، للأخوة التي آخى النبي صلى الله عليه وآله وسلم بينهم، فلما نزلت: ﴿ولكل جعلنا موالي﴾ نسخت
 Ibn ʿAbbās: when the emigrants came to Madīnah, an emigrant would inherit from an Anṣārī to the exclusion of his kin, because of the brotherhood the Prophet ﷺ made between them; when al-Nisāʾ 33 came down it was abrogated.
 
+### K4578.02 · matn · plain
+> وجعل للأبوين لكل واحد منهما السدس والثلث، وجعل للمرأة الثمن والربع، وللزوج الشطر والربع
+(Ibn ʿAbbās:) He gave each parent the sixth and the third, the wife the eighth and the quarter, and the husband the half and the quarter.
+
+### M3018.01 · matn · plain
+> قال عروة: قالت عائشة: ثم إن الناس استفتوا رسول الله صلى الله عليه وآله وسلم بعد هذه الآية، فيهن. فأنزل الله عز وجل: ﴿ويستفتونك في النساء، قل الله يفتيكم فيهن
+ʿĀʾishah: then the people asked the Messenger of Allāh ﷺ for a ruling about them after this verse, and Allāh sent down al-Nisāʾ 127.
+
+### M3021.01 · matn · plain
+> قالت: أنزلت في المرأة تكون عند الرجل. فتطول صحبتها. فيريد طلاقها. فتقول: لا تطلقني، وأمسكني، وأنت في حل مني. فنزلت هذه الآية
+ʿĀʾishah on al-Nisāʾ 128: it came down about a woman long with a man, who wishes to divorce her; she says, "Do not divorce me; keep me, and you are free as regards me."
+
 ## Marriage and punishment
 
 ### M1690.01 · matn · plain
@@ -51,6 +63,22 @@ Editor's note: the words are a reference to al-Nisāʾ 15, "confine them in the 
 ### K4584.01 · matn · plain
 > نزلت في عبد الله بن حذافة بن قيس بن عدي، إذ بعثه النبي صلى الله عليه وآله وسلم في سرية
 Ibn ʿAbbās: al-Nisāʾ 59 came down about ʿAbdullāh b. Ḥudhāfah b. Qays b. ʿAdī, when the Prophet ﷺ sent him on a raiding party.
+
+### M1834.01 · matn · plain
+> في عبد الله بن حذافة بن قيس بن عدي السهمي. بعثه النبي صلى الله عليه وآله وسلم في سرية
+(Ibn ʿAbbās: al-Nisāʾ 59 came down) about ʿAbdullāh b. Ḥudhāfah b. Qays b. ʿAdī al-Sahmī, when the Prophet ﷺ sent him on a raiding party.
+
+### M1479.06 · matn · plain
+> فقمت على باب المسجد. فناديت بأعلى صوتي: لم يطلق رسول الله صلى الله عليه وآله وسلم نساءه
+ʿUmar (when the Prophet ﷺ had withdrawn from his wives and people said he had divorced them): I stood at the door of the mosque and called out at the top of my voice, "The Messenger of Allāh ﷺ has not divorced his wives."
+
+### M1479.07 · matn · plain
+> ونزلت هذه الآية: ﴿وإذا جاءهم أمر من الأمن أو الخوف أذاعوا به ولو ردوه إلى الرسول وإلى أولي الأمر منهم لعلمه الذين يستنبطونه منهم﴾ [٤ /النساء/٨٣] فكنت أنا استنبطت ذلك الأمر
+(ʿUmar:) and this verse came down, al-Nisāʾ 83; so it was I who drew out that matter.
+
+### M1617.02 · matn · plain
+> ما راجعت رسول الله صلى الله عليه وآله وسلم في شيء ما راجعته في الكلالة
+ʿUmar: I did not go back to the Messenger of Allāh ﷺ about anything as I went back to him about *kalālah*.
 
 ### K4585.01 · matn · plain
 > خاصم الزبير رجلا من الأنصار في شريج من الحرة، فقال النبي صلى الله عليه وآله وسلم: اسق يا زبير، ثم أرسل الماء إلى جارك

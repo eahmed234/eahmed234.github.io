@@ -31,7 +31,7 @@ primary_source: "[[Ṣaḥīḥ al-Bukhārī]]"
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that property used to go to the children and a bequest to the parents, until Allāh abrogated of this what He willed, giving a male the share of two females and fixing the shares of parents and spouses.[^bukh4578] [[Jābir b. ʿAbdillāh|Jābir]] ﵁ was lying unconscious among [[Banū Salimah]] when the Prophet ﷺ and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ visited him. The Prophet ﷺ performed ablution and sprinkled him with the water, and he came round and asked what he should do with his property. In one report the answer was «﴿يوصيكم الله في أولادكم﴾» (4:11);[^bukh4577] in another it was the verse on *kalālah* (4:176).[^musl1616]
 
-The emigrants who came to [[al-Madīnah al-Munawwarah|Madīnah]] used to inherit from the [[al-Anṣār|Anṣār]] in place of their relatives, through the brotherhood the Prophet ﷺ had made between them, until 4:33 abrogated this.[^bukh4580] Muqātil stated that the verse making men responsible for women (4:34) came down about Saʿd b. al-Rabīʿ.[^i3.50]
+When the emigrants came to [[al-Madīnah al-Munawwarah|Madīnah]], an emigrant used to inherit from one of the [[al-Anṣār|Anṣār]] to the exclusion of the latter's own kin, through the brotherhood the Prophet ﷺ had made between them, until 4:33 abrogated this.[^bukh4580] Muqātil stated that the verse making men responsible for women (4:34) came down about Saʿd b. al-Rabīʿ.[^i3.50]
 
 ## Marriage
 
@@ -43,7 +43,7 @@ On the day of [[Ghazwat Ḥunayn|Ḥunayn]] the Prophet ﷺ sent an army to Aw�
 
 ## The key of the Kaʿbah
 
-At the [[Fatḥ Makkah|Conquest of Makkah]], [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ asked the Prophet ﷺ to give his family the custody of the Kaʿbah (*ḥijābah*) together with the supplying of water to pilgrims (*siqāyah*), and «﴿إن الله يأمركم أن تؤدوا الأمانات إلى أهلها﴾» (4:58) came down.[^s5.244] In another report it was [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] who asked.[^s5.245] The verse is said to have come down concerning [[ʿUthmān b. Ṭalḥah]] ﵁. The Prophet ﷺ came out of the Kaʿbah reciting it, called ʿUthmān, gave him the key and said: «خذوها يا بني أبي طلحة بأمانة الله» ("Take it, Banū Abī Ṭalḥah, with the trust of Allāh"), adding that only a wrongdoer would wrest it from them. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said that he had not heard him recite the verse before then.[^s5.245]
+At the [[Fatḥ Makkah|Conquest of Makkah]], [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ asked the Prophet ﷺ to give his family the custody of the Kaʿbah (*ḥijābah*) together with the supplying of water to pilgrims (*siqāyah*), and «﴿إن الله يأمركم أن تؤدوا الأمانات إلى أهلها﴾» (4:58) came down.[^s5.244] In another report it was [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] who asked; revelation came down upon the Prophet ﷺ, and he called for ʿUthmān.[^s5.245] The verse is said to have come down concerning [[ʿUthmān b. Ṭalḥah]] ﵁. The Prophet ﷺ came out of the Kaʿbah reciting it, called ʿUthmān, gave him the key and said: «خذوها يا بني أبي طلحة بأمانة الله» ("Take it, Banū Abī Ṭalḥah, with the trust of Allāh"), adding that only a wrongdoer would wrest it from them. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said that he had not heard him recite the verse before then.[^s5.245]
 
 A report in al-Thaʿlabī's *Tafsīr*, without a chain, has ʿUthmān accept Islam only on that day, after receiving the key. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects it: ʿUthmān had already become Muslim and emigrated.[^i4.373]
 
@@ -53,19 +53,21 @@ The command to obey Allāh, the Messenger and those in authority (4:59) came dow
 
 [[al-Zubayr b. al-ʿAwwām|Al-Zubayr]] ﵁ and a man of the Anṣār disputed over a water channel of the Ḥarrah. The Prophet ﷺ told al-Zubayr to water and then let the water pass to his neighbour. The man asked whether this was because al-Zubayr was the son of the Prophet's aunt. The colour of the Prophet's ﷺ face changed, and he told al-Zubayr to water and then hold the water back until it reached the wall. Al-Zubayr said he thought that 4:65, which denies faith to those who do not accept the Prophet's ﷺ judgement in their disputes, came down about this.[^bukh4585][^musl2357]
 
-In the illness in which he died, the Prophet ﷺ was heard by ʿĀʾishah ﵂, his voice very hoarse, reciting «﴿مع الذين أنعم الله عليهم من النبيين والصديقين والشهداء والصالحين﴾» (4:69), and she knew that he had been given the choice between this world and the next.[^bukh4586]
+ʿĀʾishah ﵂ had heard the Prophet ﷺ say that no prophet falls ill without being given the choice between this world and the next. In the illness in which he died, his voice very hoarse, she heard him reciting «﴿مع الذين أنعم الله عليهم من النبيين والصديقين والشهداء والصالحين﴾» (4:69), and knew that he had been given the choice.[^bukh4586]
+
+When the Prophet ﷺ withdrew from his wives, people said that he had divorced them. ʿUmar ﵁ learned from him that he had not, and called out at the door of the mosque that the Messenger of Allāh ﷺ had not divorced his wives. The verse on those who spread abroad any matter of safety or fear that reaches them (4:83) came down, and ʿUmar said that it was he who had drawn out the truth of that matter.[^musl1479]
 
 ## Uḥud
 
-When the Prophet ﷺ went out to [[Ghazwat Uḥud|Uḥud]], some of those with him turned back. His companions split into two parties over them, one saying they should be killed and the other that they should not, and «﴿فما لكم في المنافقين فئتين﴾» (4:88) came down.[^bukh4589][^musl2776] He said of Madīnah: «إنها طيبة تنفي الخبث، كما تنفي النار خبث الفضة» ("It is Ṭaybah; it expels impurity as fire expels the dross of silver").[^bukh4589]
+When the Prophet ﷺ went out to [[Ghazwat Uḥud|Uḥud]], some of those with him turned back. His companions split into two parties over them, one saying they should be killed and the other that they should not, and «﴿فما لكم في المنافقين فئتين﴾» (4:88) came down.[^bukh4589][^musl2776] He also said: «إنها طيبة تنفي الخبث، كما تنفي النار خبث الفضة» ("It is Ṭaybah; it expels impurity as fire expels the dross of silver").[^bukh4589] Ṭaybah was his name for Madīnah.[^s3.320]
 
 ## Those who stayed behind and those held in Makkah
 
 [[Zayd b. Thābit]] ﵁ was writing to the Prophet's ﷺ dictation the verse that those who stay at home are not equal to those who strive (4:95) when [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁, who was blind, said that he would fight if he could. Revelation then came upon the Prophet ﷺ, whose thigh was resting on Zayd's and grew so heavy that Zayd feared it would crush his own, and the words «﴿غير أولي الضرر﴾», excepting those with an impairment, came down.[^bukh4592] Ibn ʿAbbās explained the verse as comparing those who stayed away from [[Ghazwat Badr al-Kubrā|Badr]] with those who went out to it.[^bukh4595]
 
-Some Muslims were with the polytheists, swelling their ranks against the Prophet ﷺ, and were killed by arrows or blows; 4:97, on those whom the angels take while they wrong themselves, came down about them.[^bukh4596] [[Ibn Isḥāq]] named young men of this kind who were killed at Badr: al-Ḥārith b. Zamʿah, Abū Qays b. al-Fākih, Abū Qays b. al-Walīd, ʿAlī b. Umayyah and al-ʿĀṣ b. Munabbih. They had become Muslims while the Prophet ﷺ was in [[Makkah al-Mukarramah|Makkah]]. After his emigration their fathers and clans held them back and pressed them until they gave way, and they marched with their people to Badr.[^s4.77] Ibn ʿAbbās said that he and his mother were among the oppressed whom Allāh excused in the following verse (4:98).[^bukh4588]
+Some Muslims were with the polytheists, swelling their ranks against the Prophet ﷺ, and were killed by arrows or blows; 4:97, on those whom the angels take while they wrong themselves, came down about them.[^bukh4596] According to what was mentioned to [[Ibn Isḥāq]], the verse came down about young men who were killed at Badr: al-Ḥārith b. Zamʿah, Abū Qays b. al-Fākih, Abū Qays b. al-Walīd, ʿAlī b. Umayyah and al-ʿĀṣ b. Munabbih. They had become Muslims while the Prophet ﷺ was in [[Makkah al-Mukarramah|Makkah]]. After his emigration their fathers and clans held them back and pressed them until they gave way, and they marched with their people to Badr.[^s4.77] Ibn ʿAbbās said that he and his mother were among the oppressed whom Allāh excused in the following verse (4:98).[^bukh4588]
 
-Khālid b. Ḥizām emigrated to [[Abyssinia|al-Ḥabashah]] and died of a snakebite on the way. ʿUrwah is reported to have said that the verse on one who leaves his house as an emigrant and is overtaken by death (4:100) came down about him.[^s2.398]
+According to a report from ʿUrwah, Khālid b. Ḥizām emigrated towards [[Abyssinia|al-Ḥabashah]], was bitten by a snake and died on the way, and the verse on one who leaves his house as an emigrant and is overtaken by death (4:100) came down about him.[^s2.398]
 
 ## Killing a believer
 
@@ -80,15 +82,15 @@ Verse 4:94 orders those who go out in the way of Allāh to verify, and not to te
 
 ## Prayer in travel, danger and cold
 
-It is stated by al-Ḥāfiẓ that the four-unit prayer was shortened for travellers when 4:101 came down, after it had been made obligatory in full.[^s3.179]
+In [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s reconciliation of the reports, the prayers other than that of sunset were first made obligatory as two units on the night of the Isrāʾ, and after the [[al-Hijrah ilā al-Madīnah|hijrah]] all but the dawn prayer were increased; once the four units were established, they were lightened for travellers when 4:101 came down. The shortening is put in Rabīʿ al-Awwal of the second year; it is also said to have been in Rabīʿ al-Awwal of the first year, or forty days after the hijrah.[^s3.179]
 
-On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Khālid b. al-Walīd]] drew up his horsemen facing the Muslims. After the noon prayer he remarked that they could have been struck while off their guard, but that another prayer was coming. Jibrīl then came down, between the noon and afternoon prayers, with 4:102, and the Prophet ﷺ prayed the prayer of fear.[^s5.38] Ibn ʿAbbās said that the words excusing the sick from bearing arms applied to [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, who was wounded.[^bukh4599] Makḥūl, Abū Yūsuf, al-Ḥasan al-Luʾluʾī, Muḥammad b. al-Ḥasan and some Shāfiʿī scholars held that this prayer was particular to the Prophet ﷺ, relying on the words «And when you are among them».[^s8.252]
+On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Khālid b. al-Walīd]] drew up his horsemen between the Prophet ﷺ and the direction of prayer. After the noon prayer he remarked that the Muslims could have been struck while off their guard, but that another prayer was coming. Jibrīl then came down, between the noon and afternoon prayers, with 4:102, and the Prophet ﷺ prayed the prayer of fear.[^s5.38] Ibn ʿAbbās said that the words excusing the sick from bearing arms applied to [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, who was wounded.[^bukh4599] The majority, among them Mālik, al-Shāfiʿī and Abū Ḥanīfah, held that this prayer remained prescribed after the Prophet ﷺ, while Makḥūl, Abū Yūsuf, al-Ḥasan al-Luʾluʾī, Muḥammad b. al-Ḥasan and some Shāfiʿī scholars held that it was particular to him, relying on the words «And when you are among them».[^s8.252]
 
-On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]], [[ʿAmr b. al-ʿĀṣ]] ﵁ led the prayer after *tayammum* (purification without water) on a night so cold that he feared washing would kill him. When the Prophet ﷺ asked about it, he cited Allāh's words «Do not kill yourselves; Allāh has been merciful to you» (4:29). The Prophet ﷺ laughed, and is not reported to have said anything to him.[^s6.170]
+As the army of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] was returning, [[ʿAmr b. al-ʿĀṣ]] ﵁ had a wet dream on a bitterly cold night and feared that washing would kill him. He performed ablution, washed his private parts, performed *tayammum* and led the prayer. When the Prophet ﷺ asked about his prayer, he cited Allāh's words «Do not kill yourselves; Allāh has been merciful to you» (4:29). The Prophet ﷺ laughed, and is not reported to have said anything to him.[^s6.170]
 
 ## The last verse
 
-[[al-Barāʾ b. ʿĀzib|Al-Barāʾ]] ﵁ said that the last verse to come down was «﴿يستفتونك﴾», the verse on *kalālah* at the end of the sūrah (4:176), and the last sūrah Barāʾah.[^bukh4605][^musl1618] ʿUmar ﵁ said that he asked the Prophet ﷺ about nothing as often as about *kalālah*, until the Prophet ﷺ asked him whether the "summer verse" at the end of al-Nisāʾ did not suffice him.[^musl1617]
+[[al-Barāʾ b. ʿĀzib|Al-Barāʾ]] ﵁ said that the last verse to come down was «﴿يستفتونك﴾», the verse on *kalālah* at the end of the sūrah (4:176), and the last sūrah Barāʾah.[^bukh4605][^musl1618] ʿUmar ﵁ said that he went back to the Prophet ﷺ about nothing as he did about *kalālah*, until the Prophet ﷺ asked him whether the "summer verse" at the end of al-Nisāʾ did not suffice him.[^musl1617]
 
 ## References
 
@@ -117,6 +119,7 @@ On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]], [[ʿAmr b
 [^bukh4605]: *Ṣaḥīḥ al-Bukhārī*, no. 4605.
 [^bukh4993]: *Ṣaḥīḥ al-Bukhārī*, no. 4993.
 [^musl1456]: *Ṣaḥīḥ Muslim*, no. 1456.
+[^musl1479]: *Ṣaḥīḥ Muslim*, no. 1479.
 [^musl1616]: *Ṣaḥīḥ Muslim*, no. 1616.
 [^musl1617]: *Ṣaḥīḥ Muslim*, no. 1617.
 [^musl1618]: *Ṣaḥīḥ Muslim*, no. 1618.
@@ -132,6 +135,7 @@ On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]], [[ʿAmr b
 [^musl3025]: *Ṣaḥīḥ Muslim*, no. 3025.
 [^s2.398]: *Subul al-Hudā*, 2:398, from al-Balādhurī and Ibn Mandah.
 [^s3.179]: *Subul al-Hudā*, 3:179.
+[^s3.320]: *Subul al-Hudā*, 3:320.
 [^s4.77]: *Subul al-Hudā*, 4:77.
 [^s5.38]: *Subul al-Hudā*, 5:38.
 [^s5.244]: *Subul al-Hudā*, 5:244, from Ibn ʿĀʾidh and al-Azraqī.
