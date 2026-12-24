@@ -9,7 +9,6 @@ type: group
 tags:
   - group
   - sahaba
-  - ascetics
   - madinan_era
   - unverified
 territory: "A shaded place at the north end of the Prophet's ﷺ mosque in Madīnah"
@@ -31,21 +30,21 @@ Ahl al-Ṣuffah, the people of the Ṣuffah, were poor Muslims who lodged in a s
 
 ## The Ṣuffah
 
-The Ṣuffah was a shaded place at the end of [[al-Masjid al-Nabawī|the Prophet's mosque]], on its north side. In it lived strangers to the town who had no family and no other place to take shelter.[^s6.120] The poor of the [[al-Muhājirūn|Muhājirūn]] took shelter there,[^musl803n] and they spent the night in it.[^musl677n] A man who came to the Prophet ﷺ and had no sponsor (*ʿarīf*) in Madīnah lodged with them.[^s7.95] Men of ʿUkl and ʿUraynah who came to him and asked for shelter and food were also in the Ṣuffah;[^s6.115][^bukh6804] their case belongs to [[Sariyyat al-ʿUraniyyīn]].
+The Ṣuffah was a shaded place at the end of [[al-Masjid al-Nabawī|the Prophet's mosque]], on its north side. In it lived strangers who had no family and no other place to take shelter.[^s6.120] The poor of the [[al-Muhājirūn|Muhājirūn]] took shelter there,[^musl803n] and they spent the night in it.[^musl677n] A man who came to the Prophet ﷺ and had no sponsor (*ʿarīf*) in Madīnah lodged with them.[^s7.95] Men of ʿUkl and ʿUraynah who came to him and asked for shelter and food were also in the Ṣuffah;[^s6.115][^bukh6804] their case belongs to [[Sariyyat al-ʿUraniyyīn]].
 
 ## Poverty
 
 [[Abū Hurayrah]] ﵁ said: "I saw seventy of the people of the Ṣuffah, not one of whom had an upper garment." Each had either a waist-wrap or a cloak tied at the neck, reaching halfway down the shanks or to the ankles, and held it together with his hand for fear that his nakedness be seen.[^bukh442]
 
-Abū Hurayrah also told of pressing his body to the ground and binding a stone on his stomach from hunger.[^bukh6452] Once, after three days without food, he made for the Ṣuffah and kept falling, so that children said he had gone mad. There he came upon a bowl of *tharīd* (broken bread soaked in broth) to which the Prophet ﷺ had called the people of the Ṣuffah.[^s9.488]
+Abū Hurayrah also told of pressing his liver to the ground and binding a stone on his stomach from hunger.[^bukh6452] Once, after three days without food, he made for the Ṣuffah and kept falling, so that children said he had gone mad. There he came upon the Prophet ﷺ with a bowl of *tharīd* (broken bread soaked in broth), to which he had called the people of the Ṣuffah. When they rose, the Prophet ﷺ gathered the little that was left at its sides into a morsel, and Abū Hurayrah ate from it until he was full.[^s9.488]
 
 ## Their upkeep
 
 When alms came to the Prophet ﷺ he sent them to the people of the Ṣuffah and took none himself; when a gift came to him he sent for them, partook of it and shared it with them.[^bukh6452] He said: "Whoever has food for two, let him take a third." [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ took three of them home, and the Prophet ﷺ took ten.[^bukh602] In the evenings one man would take one of them, another two and another a group, while [[Saʿd b. ʿUbādah]] ﵁ would take eighty.[^i3.56] The reciters later killed at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]] used to gather wood, sell it and buy food for the people of the Ṣuffah and the poor.[^musl677][^s6.58]
 
-The Prophet ﷺ had two *mudd*s of dates issued every day for each two men. When one of them complained that the dates had burnt their bellies and that their coarse garments were in tatters, he recalled that he and his companion had once spent more than ten days with nothing to eat but *barīr*, and said: "By Him besides Whom there is no god, if I found bread and meat for you I would feed it to you."[^s7.95] On another occasion, when he had found no food with any of his wives for a guest and had asked [[Allāh]] for His bounty and mercy, a roasted sheep and loaves were given to him, and the people of the Ṣuffah ate until they were full.[^s7.94]
+The Prophet ﷺ had two *mudd*s of dates issued every day for each two men. When one of them complained that the dates had burnt their bellies and that their coarse garments were in tatters, he recalled that he and his companion had once spent more than ten days with nothing to eat but *barīr*, and said: "By Him besides Whom there is no god, if I found bread and meat for you I would feed it to you."[^s7.95] On another occasion, when he had found no food with any of his wives for a guest and had asked Allāh for His bounty and mercy, a roasted sheep and loaves were given to him, and the people of the Ṣuffah ate until they were full.[^s7.94]
 
-Food was also multiplied for them. Finding milk in a bowl, the Prophet ﷺ sent Abū Hurayrah to call them,[^bukh6246] and they drank from it in turn until all had had their fill.[^bukh6452] When they sent Wāthilah b. al-Asqaʿ to him to complain of hunger, there was only a little bread and some milk; he made it into something like *tharīd*, and three groups of ten ate from it until they were full, with some left over.[^s9.486]
+Once, finding milk in a bowl, the Prophet ﷺ sent Abū Hurayrah to call them,[^bukh6246] and they drank from it in turn until all had had their fill.[^bukh6452] When they sent Wāthilah b. al-Asqaʿ to him to complain of hunger, there was only a little bread and some milk; he made it into something like *tharīd*, and three groups of ten ate from it until they were full, with some left over.[^s9.486]
 
 [[ʿAlī b. Abī Ṭālib|ʿAlī]] and [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵄ once asked the Prophet ﷺ for a servant from among captives who had been brought to him. He refused, saying that he would not give to them and leave the people of the Ṣuffah with their bellies folded from hunger while he had nothing to spend on them; he would sell the captives and spend the price on them.[^s11.48]
 
@@ -55,12 +54,12 @@ The Prophet ﷺ once came out while ʿUqbah b. ʿĀmir and others were in the �
 
 ## Those named among them
 
-[[Abū Hurayrah]] ﵁, who came to Madīnah as an emigrant after accepting Islam between [[al-Ḥudaybiyah]] and [[Khaybar]], lived in the Ṣuffah.[^i7.354] Others counted among its people are:
+[[Abū Hurayrah]] ﵁, whose Islam was between [[al-Ḥudaybiyah]] and [[Khaybar]] and who came to Madīnah as an emigrant, lived in the Ṣuffah.[^i7.354] Others counted among its people are:
 
 - Wāthilah b. al-Asqaʿ[^s7.196]
 - Sālim b. ʿUbayd[^s11.253]
 - Asmāʾ b. Ḥārithah al-Aslamī, one of those who served the Prophet ﷺ[^s11.414]
-- ʿIrbāḍ b. Sāriyah al-Sulamī, who later settled at Ḥimṣ[^s1.77]
+- ʿIrbāḍ b. Sāriyah al-Sulamī, who settled at Ḥimṣ[^s1.77]
 - Thābit b. al-Ḍaḥḥāk al-Anṣārī, according to Abū Zurʿah al-Rāzī[^s7.379]
 - ʿAbd al-Raḥmān, of the delegation of Banū al-Bakkāʾ, formerly ʿAbd ʿAmr al-Aṣamm, whom the Prophet ﷺ renamed[^s6.280]
 
@@ -96,4 +95,4 @@ The Prophet ﷺ once came out while ʿUqbah b. ʿĀmir and others were in the �
 [^s11.253]: *Subul al-Hudā*, 11:253, from Aḥmad, with trustworthy transmitters.
 [^s11.414]: *Subul al-Hudā*, 11:414.
 [^i3.56]: *al-Iṣābah*, no. 3180 (3:56), from Ibn Abī al-Dunyā through Ibn Sīrīn.
-[^i7.354]: *al-Iṣābah*, no. 10680 (7:354).
+[^i7.354]: *al-Iṣābah*, no. 10680 (7:354), from Abū Nuʿaym.
