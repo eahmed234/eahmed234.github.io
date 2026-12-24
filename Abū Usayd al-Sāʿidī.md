@@ -45,15 +45,15 @@ He was Mālik b. Rabīʿah b. al-Badan b. ʿĀmir b. ʿAwf b. Ḥārithah b. ʿA
 
 ## Campaigns
 
-At Badr, when the Muslims and [[Quraysh]] had drawn up in ranks against each other, the Prophet ﷺ told them: "When they come near you, shoot them, and save your arrows."[^bukh3984] At Uḥud the Prophet ﷺ said that he had seen the angels washing [[Ḥanẓalah b. Abī ʿĀmir|Ḥanẓalah]] ﵁, who had been killed. Abū Usayd related: "We went to him, and his head was dripping water."[^s4.213]
+At Badr, when the Muslims and [[Quraysh]] had drawn up in ranks against each other,[^bukh2900] the Prophet ﷺ told them: "When they come near you, shoot them, and save your arrows."[^bukh3984] At Uḥud the Prophet ﷺ said that he had seen the angels washing [[Ḥanẓalah b. Abī ʿĀmir|Ḥanẓalah]] ﵁, who had been killed. Abū Usayd related: "We went to him, and his head was dripping water."[^s4.213]
 
-In the campaign against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] the Prophet ﷺ raced horses and camels. Abū Usayd rode his horse al-Ẓarib, which won among the horses, while [[Bilāl b. Rabāḥ|Bilāl]] ﵁ rode the camel.[^s4.353] On the day of the Conquest Abū Usayd had the banner of Banū Sāʿidah with him.[^i5.535]
+In the campaign against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] the Prophet ﷺ raced horses and camels. Abū Usayd rode the Prophet's ﷺ horse al-Ẓarib, which won among the horses, while [[Bilāl b. Rabāḥ|Bilāl]] ﵁ rode the she-camel.[^s4.353][^s4.354] On the day of the Conquest Abū Usayd had the banner of Banū Sāʿidah with him.[^i5.535]
 
 ## In the Prophet's ﷺ service
 
-Abū Usayd went out with the Prophet ﷺ to a garden called al-Shawṭ, where al-Jawniyyah had been brought and lodged in a house among palm trees. When the Prophet ﷺ went in to her, she sought refuge in Allāh from him. He came out and said: "Abū Usayd, clothe her with two *rāziqī* garments and return her to her family."[^bukh5255] Another report, from Abū Usayd and the father of Sahl b. Saʿd, names the woman the Prophet ﷺ married on this occasion Umaymah bint Sharāḥīl.[^bukh5256]
+Abū Usayd went out with the Prophet ﷺ to a garden called al-Shawṭ, where al-Jawniyyah had been brought and lodged in a house among palm trees. When the Prophet ﷺ went in to her, she sought refuge in Allāh from him. He came out and said: "Abū Usayd, clothe her with two *rāziqī* garments and return her to her family."[^bukh5255] Another report, from Abū Usayd and Sahl b. Saʿd, names the woman the Prophet ﷺ married on this occasion Umaymah bint Sharāḥīl.[^bukh5256]
 
-On another occasion a woman of the Arabs was mentioned to the Prophet ﷺ, and he ordered Abū Usayd to send for her. She came and stayed in the fort of Banū Sāʿidah, and when the Prophet ﷺ visited her she sought refuge from him, not knowing who he was.[^bukh5637] According to Qatādah, the Prophet ﷺ also sent Abū Usayd to ask for the hand of a woman of Banū Kilāb whom he had not seen. Abū Usayd married her to him, equipped her and brought her to him; when she was led to him he saw a whiteness on her and divorced her.[^s11.226]
+Sahl b. Saʿd also related that a woman of the Arabs was mentioned to the Prophet ﷺ, and he ordered Abū Usayd to send for her. She came and stayed in the fort of Banū Sāʿidah, and when the Prophet ﷺ visited her she sought refuge from him, not knowing who he was.[^bukh5637] According to Qatādah, the Prophet ﷺ also sent Abū Usayd to ask for the hand of a woman of Banū Kilāb whom he had not seen. Abū Usayd married her to him, equipped her and brought her to him; when she was led to him he saw a whiteness on her and divorced her.[^s11.226]
 
 ## Family
 
@@ -71,9 +71,7 @@ He also narrated how the Prophet ﷺ gathered [[al-ʿAbbās b. ʿAbd al-Muṭṭ
 
 ## Old age and death
 
-Al-Wāqidī describes him as short, with much hair, white of head and beard, and says that his sight had gone. He places Abū Usayd's death in 60 AH; his age at death is also given as seventy-five or as eighty.[^i5.536]
-
-## Disputes
+He was short, with much hair, white of head and beard, and his sight had gone. [[al-Wāqidī|Al-Wāqidī]] put his death in 60 AH; it is said that he was seventy-five, and it is said eighty.[^i5.536]
 
 It is also said that he died in 40 AH, and that he died in 30 AH, in the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁. Abū ʿUmar called this a very wide disagreement.[^i5.536]
 
@@ -85,7 +83,7 @@ It is also said that he died in 40 AH, and that he died in 30 AH, in the calipha
 - Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*.
 
 [^i5.535]: *al-Iṣābah*, no. 7644 (5:535).
-[^i5.536]: *al-Iṣābah*, no. 7644 (5:536).
+[^i5.536]: *al-Iṣābah*, no. 7644 (5:536); the description of him is from al-Wāqidī.
 [^bukh2900]: *Ṣaḥīḥ al-Bukhārī*, no. 2900.
 [^bukh3789]: *Ṣaḥīḥ al-Bukhārī*, no. 3789.
 [^bukh3807]: *Ṣaḥīḥ al-Bukhārī*, no. 3807.
@@ -100,5 +98,6 @@ It is also said that he died in 40 AH, and that he died in 30 AH, in the calipha
 [^s4.213]: *Subul al-Hudā*, 4:213.
 [^s4.225]: *Subul al-Hudā*, 4:225, from Ibn Abī Shaybah and al-Ṭabarānī, with trustworthy narrators.
 [^s4.353]: *Subul al-Hudā*, 4:353, from al-Wāqidī.
+[^s4.354]: *Subul al-Hudā*, 4:354.
 [^s11.226]: *Subul al-Hudā*, 11:226.
 [^s11.445]: *Subul al-Hudā*, 11:445, from al-Bayhaqī.
