@@ -1,6 +1,6 @@
 # Abū Saʿīd al-Khudrī — reports in the Ṣaḥīḥayn (coverage pass)
 
-- pages read: K 956, 1469, 1864, 3997; M 565, 1064, 1116, 1120, 1374 (only the parts bearing on him)
+- pages read: K 956, 1469, 1864, 3997, 5013, 5014; M 565, 1064, 1116, 1120, 1374 (only the parts bearing on him)
 - feeds: Abū Saʿīd al-Khudrī, Qatādah b. al-Nuʿmān
 - skipped: the rest of each report where it does not bear on him.
 - unsettled: none.
@@ -14,6 +14,14 @@ Qazaʿah: I heard Abū Saʿīd, who had gone on twelve campaigns with the Prophe
 ### K3997.01 · matn · plain
 > أَنَّ أَبَا سَعِيدِ بْنَ مَالِكٍ الْخُدْرِيَّ رضي الله عنه قَدِمَ مِنْ سَفَرٍ … فَانْطَلَقَ إِلَى أَخِيهِ لِأُمِّهِ، وَكَانَ بَدْرِيًّا، قَتَادَةَ بْنِ النُّعْمَانِ
 Abū Saʿīd b. Mālik al-Khudrī ﵁ came back from a journey … and went to his half-brother through his mother, who had been at Badr, Qatādah b. al-Nuʿmān (to ask about the sacrificial meat).
+
+### K5014.01 · matn · plain
+> أَخْبَرَنِي أَخِي قَتَادَةُ بْنُ النُّعْمَانِ : «أَنَّ رَجُلًا قَامَ فِي زَمَنِ النَّبِيِّ صلى الله عليه وآله وسلم، يَقْرَأُ مِنَ السَّحَرِ: ﴿قُلْ هُوَ اللهُ أَحَدٌ﴾. لَا يَزِيدُ عَلَيْهَا، فَلَمَّا أَصْبَحْنَا أَتَى رَجُلٌ النَّبِيَّ صلى الله عليه وآله وسلم»، نَحْوَهُ.
+Abū Saʿīd: my brother Qatādah b. al-Nuʿmān told me that a man stood in the time of the Prophet ﷺ reciting, in the last part of the night, "Say: He is Allāh, One", adding nothing to it; and when we rose in the morning a man came to the Prophet ﷺ — and the like (of the report before).
+
+### K5013.01 · matn · plain
+> وَكَأَنَّ الرَّجُلَ يَتَقَالُّهَا، فَقَالَ رَسُولُ اللهِ صلى الله عليه وآله وسلم: وَالَّذِي نَفْسِي بِيَدِهِ، إِنَّهَا لَتَعْدِلُ ثُلُثَ الْقُرْآنِ
+(Abū Saʿīd, of the man who came:) it was as though he thought it little, and the Messenger of Allāh ﷺ said: "By Him in Whose hand is my soul, it equals a third of the Qurʾān."
 
 ### K1469.01 · matn · plain
 > أن ناسا من الأنصار، سألوا رسول الله صلى الله عليه وآله وسلم فأعطاهم … ومن يستعفف يعفه الله، ومن يستغن يغنه الله، ومن يتصبر يصبره الله

@@ -41,11 +41,13 @@ He is reported to have been the first to enter [[al-Madīnah al-Munawwarah|al-Ma
 
 ## Campaigns
 
-He was present at Badr,[^i5.318] and was with the Prophet ﷺ on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^i5.319] He was also among the men of the Anṣār in the army that was to march under [[Usāmah b. Zayd]] ﵄ in the [[Sariyyat Usāmah b. Zayd|expedition]] the Prophet ﷺ ordered in Ṣafar of the year 11.[^s6.248]
+He was present at Badr,[^bukh3997][^i5.318] and was with the Prophet ﷺ on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^i5.319] He was also among the men of the Anṣār in the army that was to march under [[Usāmah b. Zayd]] ﵄ in the [[Sariyyat Usāmah b. Zayd|expedition]] the Prophet ﷺ ordered in Ṣafar of the year 11.[^s6.248]
 
 ## The restored eye
 
 Qatādah's eye was struck so that the eyeball flowed down onto his cheek. In one report, which places this at Badr, those present wanted to cut it off but first consulted the Prophet ﷺ, who forbade it. He called for Qatādah, set his palm on the eyeball and pressed it back, and afterwards it could not be told which eye had been injured.[^i5.318] Other reports place the injury at [[Ghazwat Uḥud|Uḥud]], where the Prophet ﷺ returned the eye, and it became the sounder of the two.[^i5.318][^b9.397]
+
+The day of the injury is disputed. Some routes from his grandson ʿĀṣim b. ʿUmar b. Qatādah place it at Badr, and others at Uḥud, as does a route from Abū Saʿīd.[^i5.318] [[Ibn Isḥāq]] and others also place it at Uḥud.[^b9.397] Al-Dāraquṭnī further reported that both his eyes were struck and that the Prophet ﷺ returned both, but the well-known account is that of a single eye.[^b9.398]
 
 ## The night of the lightning
 
@@ -53,17 +55,13 @@ One stormy night, as the Prophet ﷺ came out for the ʿIshāʾ prayer, a flash 
 
 ## Narration
 
-He narrated ḥadīths from the Prophet ﷺ, and his brother Abū Saʿīd, his son ʿUmar b. Qatādah, Maḥmūd b. Labīd and others narrated from him.[^i5.318] One report from him has the Prophet ﷺ say that when Allāh loves a servant, He shields him from this world as one keeps water from a sick person of one's household.[^s12.130]
+He narrated ḥadīths from the Prophet ﷺ, and his brother Abū Saʿīd, his son ʿUmar b. Qatādah, Maḥmūd b. Labīd and others narrated from him.[^i5.318] Abū Saʿīd related from him that in the time of the Prophet ﷺ a man stood in the last part of the night reciting *Qul huwa Allāhu aḥad* and adding nothing to it, and that in the morning a man came to the Prophet ﷺ about it.[^bukh5014] In Abū Saʿīd's like report, the man who came seemed to think it little, and the Prophet ﷺ swore that it equals a third of the Qurʾān.[^bukh5013] Another report from Qatādah has the Prophet ﷺ say that when Allāh loves a servant, He shields him from this world as one of you keeps water from his sick one.[^s12.130]
 
 When Abū Saʿīd returned from a journey and was offered meat from the ʿĪd al-Aḍḥā sacrifice, he would not eat it until he had asked about it. He went to Qatādah, who told him that after he had left, a new ruling had abrogated the prohibition on eating sacrificial meat after three days.[^bukh3997]
 
 ## Later life and death
 
 He commanded the vanguard of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ when ʿUmar came to al-Shām.[^b10.200] He died in ʿUmar's caliphate at the age of sixty-five. ʿUmar prayed over him and went down into his grave.[^i5.319] His death is placed in the year 23 according to the well-known view; it is also said that he died the year before.[^b10.200]
-
-## Disputed points
-
-The day his eye was injured is disputed. It is reported from his grandson ʿĀṣim b. ʿUmar b. Qatādah that it was at Badr, while other routes, including one from Abū Saʿīd, place it at Uḥud.[^i5.318] [[Ibn Isḥāq]] and others also place it at Uḥud.[^b9.397] Al-Dāraquṭnī further reported that both his eyes were struck and that the Prophet ﷺ returned both; [[Ibn Kathīr]] holds that the well-known account is that of a single eye.[^b9.398]
 
 ## References
 
@@ -78,6 +76,8 @@ The day his eye was injured is disputed. It is reported from his grandson ʿĀ�
 [^s6.248]: *Subul al-Hudā*, 6:248.
 [^s12.130]: *Subul al-Hudā*, 12:130, from Abū Nuʿaym.
 [^bukh3997]: *Ṣaḥīḥ al-Bukhārī*, no. 3997.
+[^bukh5013]: *Ṣaḥīḥ al-Bukhārī*, no. 5013.
+[^bukh5014]: *Ṣaḥīḥ al-Bukhārī*, no. 5014.
 [^b9.397]: *al-Bidāyah*, 9:397.
 [^b9.398]: *al-Bidāyah*, 9:398.
 [^b10.200]: *al-Bidāyah*, 10:199–200.

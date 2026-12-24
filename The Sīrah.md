@@ -312,7 +312,7 @@ The agreed chain al-Ṣāliḥī gives from the Prophet ﷺ to ʿAdnān, each an
 - [[al-Barāʾ b. Mālik]] ﵁ — *Fearless champion whose oath Allāh answered, hero who vaulted into the Garden of Death at al-Yamāmah*
 - [[al-Mundhir b. ʿAmr]] ﵁ — *Aʿnaqa li-Yamūta; Naqīb of Banū Sāʿidah, Badri veteran, and commander of the seventy reciters at Biʾr Maʿūnah*
 - [[Bashīr b. Saʿd]] ﵁ — *Badri veteran, named as the first of the Anṣār to pledge allegiance at Saqīfat Banī Sāʿidah, and father of al-Nuʿmān b. Bashīr*
-- [[Qatādah b. al-Nuʿmān]] ﵁ — *Badri veteran whose gouged eye was miraculously restored by the hand of the Prophet ﷺ at Uḥud*
+- [[Qatādah b. al-Nuʿmān]] ﵁ — *The Companion of Badr whose eye the Prophet ﷺ restored*
 - [[Saʿd b. Zayd al-Ashhalī]] ﵁ — *Badrī of the Anṣār, commander of the horsemen at Dhū Qarad and of the expedition to demolish the idol Manāt*
 - [[Aws b. Khawlī]] ﵁ — *Anṣārī veteran of Badr who was admitted to the washing and the grave of the Prophet ﷺ*
 - [[Khawwāt b. Jubayr]] ﵁ — *Badri veteran, knight of the Prophet ﷺ, and veteran of all major campaigns*
