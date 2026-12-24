@@ -14,6 +14,7 @@ tags:
   - unverified
 clan: "[[Banū Makhzūm]] (Quraysh)"
 lineage: "al-Walīd b. al-Walīd b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī"
+mother: "Āminah or ʿĀtikah bint Ḥarmalah"
 siblings:
   - "[[Khālid b. al-Walīd]]"
   - "Hishām b. al-Walīd (full brother)"
@@ -36,7 +37,7 @@ He was present at Badr with the polytheists and was taken captive, and his broth
 
 ## Imprisonment and the Prophet's prayer
 
-His maternal uncles imprisoned him for his Islam.[^i6.484] The Prophet ﷺ, raising his head from the bowing, would pray for men by name: "O Allāh, save al-Walīd b. al-Walīd, [[Salamah b. Hishām]], [[ʿAyyāsh b. Abī Rabīʿah]] and the oppressed among the believers."[^bukh804] He said it aloud.[^bukh4560] The prayer is reported in the dawn prayer[^musl675] and also in the *ʿishāʾ* prayer.[^bukh4598] [[Abū Hurayrah]] ﵁ later saw that the Prophet ﷺ had left off praying for them, and was told: "Do you not see that they have arrived?"[^musl675]
+His maternal uncles imprisoned him for his Islam.[^i6.484] The Prophet ﷺ, raising his head from the bowing, would pray for men by name: "O Allāh, save al-Walīd b. al-Walīd, [[Salāmah b. Hishām|Salamah b. Hishām]], [[ʿAyyāsh b. Abī Rabīʿah]] and the oppressed among the believers."[^bukh804] He said it aloud.[^bukh4560] The prayer is reported in the dawn prayer[^musl675] and also in the *ʿishāʾ* prayer.[^bukh4598] In one report he made this prayer in the *qunūt* for a month.[^musl675] [[Abū Hurayrah]] ﵁ later saw that the Prophet ﷺ had left off praying for them, and was told: "Do you not see that they have arrived?"[^musl675]
 
 ## Escape and emigration
 
@@ -52,7 +53,7 @@ According to another report, the Prophet ﷺ asked in [[al-Madīnah al-Munawwara
 
 ## The letter to Khālid
 
-It is said that when the Prophet ﷺ made the ʿUmrah, Khālid left Makkah so as not to see the Muslims enter it, and that the Prophet ﷺ told al-Walīd, "If Khālid came to us we would honour him." Al-Walīd wrote this to his brother, and it was the cause of Khālid's emigration.[^i6.485]
+It is said that when the Prophet ﷺ made the ʿUmrah, Khālid left Makkah so as not to see the Muslims enter it, that the Prophet ﷺ told al-Walīd, "If Khālid came to us we would honour him", and that al-Walīd wrote this to his brother, which was the cause of Khālid's emigration.[^i6.485]
 
 ## His dread in sleep
 
@@ -65,10 +66,6 @@ It is said that he died at Biʾr Abī ʿUtbah before entering Madīnah.[^i6.485]
 Umm Salamah mourned him in verses that begin:[^i6.485]
 
 > "O eye, weep for al-Walīd b. al-Walīd b. al-Mughīrah. He was rain in the years of drought, and a shining mercy among us."
-
-## Differing reports
-
-The accounts of his escape differ. In one he fled with ʿAyyāsh and Salamah.[^i6.486] In another he went from Madīnah to free ʿAyyāsh and Hishām b. al-ʿĀṣī.[^s3.226] On his death, the saying that he died before entering Madīnah[^i6.485] stands against the report that he reached the Prophet ﷺ and was shrouded in his shirt.[^i6.486]
 
 A report that Umm Salamah asked the Prophet ﷺ how she should weep for al-Walīd, and that he told her to say these verses, is judged false by [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], who suggests that the narrator turned it about.[^i6.486]
 
