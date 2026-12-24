@@ -46,19 +46,19 @@ Usayd b. Ḥuḍayr ﵁ was a chief of [[Banū ʿAbd al-Ashhal]] of [[al-Aws]] w
 
 ## Name and family
 
-He was Usayd b. al-Ḥuḍayr b. Simāk b. ʿAtīk b. Imriʾ al-Qays b. Zayd b. ʿAbd al-Ashhal, of the [[al-Anṣār|Anṣār]], and was known by the kunyahs Abū Yaḥyā and Abū ʿAtīk. His father Ḥuḍayr was the horseman of al-Aws and their chief on the day of Buʿāth,[^i1.234] one of the battles fought between al-Aws and [[al-Khazraj]] before Islam at a place near [[al-Madīnah al-Munawwarah|Madīnah]].[^i1.234n] Usayd was a cousin of [[Saʿd b. Muʿādh]] ﵁.[^bukh4141] His son Yaḥyā is named in the report of his recitation.[^bukh5018] [[Ibn Saʿd]] described him as a man of rank, *kāmil* ("complete").[^i1.234]
+He was Usayd b. al-Ḥuḍayr b. Simāk b. ʿAtīk b. Imriʾ al-Qays b. Zayd b. ʿAbd al-Ashhal, of the [[al-Anṣār|Anṣār]], and was known by the kunyahs Abū Yaḥyā and Abū ʿAtīk. His father Ḥuḍayr was the horseman of al-Aws and their chief on the day of Buʿāth,[^i1.234] one of the battles fought between al-Aws and [[al-Khazraj]] before Islam at a place near [[al-Madīnah al-Munawwarah|Madīnah]].[^i1.234n] Usayd was a cousin of [[Saʿd b. Muʿādh]] ﵁.[^bukh4141] He had a son named Yaḥyā.[^bukh5018] [[Ibn Saʿd]] described him as a man of rank, *kāmil* ("complete").[^i1.234]
 
 ## Acceptance of Islam
 
 When [[Asʿad b. Zurārah]] ﵁ brought Muṣʿab to a walled garden of Banū Ẓafar, Usayd and Saʿd b. Muʿādh were the two chiefs of their people, and both were still polytheists. Saʿd, whose maternal cousin Asʿad was, sent Usayd to drive the two men off. Usayd took his spear, stood over them reviling them and told them to leave if they valued their lives. Muṣʿab asked him to sit and listen, accepting what pleased him and being spared what he disliked, and Usayd agreed that this was fair.[^s3.198] He planted his spear and sat, and Muṣʿab spoke to him of Islam and recited the Qurʾān. It is related that the two recognised Islam in his face before he spoke of it. He asked how one entered this religion, washed and purified his garments as they told him, pronounced the testimony of truth and prayed two *rakʿahs*.[^s3.198][^s3.199]
 
-He then told them that Saʿd was a man whom none of his people would hang back from following. Going back, he told Saʿd that he had seen no harm in the two men, and that Banū Ḥārithah had gone out to kill Asʿad. Saʿd went in anger, found the two at ease, and understood that Usayd had only wanted him to hear them. He too accepted Islam,[^s3.199] after Usayd.[^i1.234]
+He then told them that if Saʿd followed them, none of his people would hang back. Going back, he told Saʿd that he had seen no harm in the two men, and that he had been told that Banū Ḥārithah had gone out to kill Asʿad. Saʿd went in anger, found the two at ease, and understood that Usayd had only wanted him to hear them. He too accepted Islam,[^s3.199] after Usayd.[^i1.234]
 
 ## Al-ʿAqabah and Madīnah
 
 Usayd was one of the early Muslims.[^i1.234] At the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge of al-ʿAqabah]] he was the *naqīb* of Banū ʿAbd al-Ashhal.[^s3.204] The Prophet ﷺ made him the brother of [[Zayd b. Ḥārithah]] ﵁;[^i1.234] another report pairs him with [[Ḥamzah b. ʿAbd al-Muṭṭalib]] ﵁.[^s3.364][^s3.365] During the [[Bināʾ al-Masjid al-Nabawī|building of the mosque]] he met the Prophet ﷺ carrying a stone and asked to take it; the Prophet ﷺ told him to go and carry another, for Usayd was not more in need of Allāh than he was.[^s3.337]
 
-He and [[ʿAbbād b. Bishr]] ﵁ once came to report what the Jews were saying about the Prophet's ﷺ ruling on menstruating women, and asked whether they should not then have intercourse with them. The Prophet's ﷺ face changed, so that those present thought he was angry with them; but he sent after them some milk that had been given to him, and they knew that he was not.[^musl302]
+He and [[ʿAbbād b. Bishr]] ﵁ once came to report what the Jews were saying about the Prophet's ﷺ ruling on menstruating women, and asked whether they should not then have intercourse with them. The Prophet's ﷺ face changed, so that those present thought he was angry with them; but as they left, a gift of milk was on its way to him; he sent after them and gave them some to drink, and they knew that he was not.[^musl302]
 
 ## Campaigns
 
@@ -70,7 +70,7 @@ Before the march to [[Ghazwat Uḥud|Uḥud]], he and Saʿd b. Muʿādh told the
 
 ### Banī al-Naḍīr and Banī al-Muṣṭaliq
 
-When [[Ghazwat Banī al-Naḍīr|Banī al-Naḍīr]] were expelled, Usayd owed [[Abū Rāfiʿ]] Sallām b. Abī al-Ḥuqayq 120 dinars, due in a year. Abū Rāfiʿ settled for his capital of 80 dinars and cancelled the rest.[^s4.324]
+When [[Ghazwat Banī al-Naḍīr|Banī al-Naḍīr]] were expelled, Usayd owed Abū Rāfiʿ Sallām b. Abī al-Ḥuqayq 120 dinars, due in a year. Abū Rāfiʿ settled for his capital of 80 dinars and cancelled the rest.[^s4.324]
 
 On the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], the Prophet ﷺ set out at an unusual hour after hearing what [[ʿAbdullāh b. Ubayy b. Salūl|Ibn Ubayy]] had said. The first to meet him was [[Saʿd b. ʿUbādah]] ﵁; it is also said to have been Usayd, which [[Ibn Isḥāq]] affirms. This man said that the Prophet ﷺ was the mightier and could expel Ibn Ubayy if he wished, but asked him to be gentle, since Ibn Ubayy's people had been preparing to crown him when the Prophet ﷺ came, and he believed he had been robbed of a kingdom.[^s4.349][^s4.350] Later, when Zayd b. al-Luṣayt, a hypocrite, gloated over the loss of the Prophet's ﷺ she-camel, Usayd told him that, if only he knew it would please the Messenger of Allāh ﷺ, he would run him through with his spear.[^s4.351][^s4.352]
 
@@ -82,13 +82,13 @@ At the siege of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] he went ahead of t
 
 ### Al-Ḥudaybiyah and Khaybar
 
-At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ advised that, having come for *ʿumrah* and not to fight, they should go on and fight whoever barred them from the House, and Usayd agreed.[^s5.37] When the treaty was being written, he and Saʿd b. ʿUbādah took [[ʿAlī b. Abī Ṭālib|ʿAlī's]] ﵁ hand and would not let him write anything but "Muḥammad the Messenger of Allāh", or else the sword would be between them and the other side.[^s5.54]
+On the journey to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when the Prophet ﷺ asked the Muslims for counsel, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ advised that, having come for *ʿumrah* and not to fight, they should go on and fight whoever barred them from the House, and Usayd agreed.[^s5.37] When the treaty was being written, he and Saʿd b. ʿUbādah took [[ʿAlī b. Abī Ṭālib|ʿAlī's]] ﵁ hand and would not let him write anything but "Muḥammad the Messenger of Allāh", or else the sword would be between them and the other side.[^s5.54]
 
 After [[Ghazwat Khaybar|Khaybar]], Usayd was among those who said that the deeds of ʿĀmir b. al-Akwaʿ, killed by his own sword, had been nullified. The Prophet ﷺ said that whoever said so was wrong, and that ʿĀmir had two rewards.[^musl1802]
 
 ### The Conquest, Ḥunayn and Tabūk
 
-At the [[Fatḥ Makkah|Conquest of Makkah]] the Prophet ﷺ appeared on his she-camel al-Qaṣwāʾ between Abū Bakr and Usayd, talking with them.[^s5.220][^s5.221] At [[Ghazwat Ḥunayn|Ḥunayn]] he was among the Anṣār who stood firm with the Prophet ﷺ,[^s5.330] and he called out "O al-Aws!" three times until they came back from every side. When the Prophet ﷺ forbade the killing of children, Usayd asked whether they were not merely the children of polytheists. The Prophet ﷺ answered: "Are not the best of you the children of polytheists?"[^s5.331] After the [[Ghazwat al-Ṭāʾif|siege of al-Ṭāʾif]], Ibrāhīm b. Jābir, one of the freed slaves, was placed in his charge to be taught the Qurʾān.[^s5.385]
+At the [[Fatḥ Makkah|Conquest of Makkah]] the Prophet ﷺ appeared on his she-camel al-Qaṣwāʾ between Abū Bakr and Usayd, talking with them.[^s5.220][^s5.221] At [[Ghazwat Ḥunayn|Ḥunayn]] he was among the Anṣār who stood firm with the Prophet ﷺ,[^s5.330] and he called out "O al-Aws!" three times until they came back from every side. When the Prophet ﷺ forbade the killing of children, Usayd asked whether they were not merely the children of polytheists. The Prophet ﷺ answered: "Are not the best of you the children of polytheists?"[^s5.331] At [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], Ibrāhīm b. Jābir, one of the slaves of the town whom the Prophet ﷺ freed, was placed in his charge to be taught the Qurʾān.[^s5.385]
 
 On the march to [[Ghazwat Tabūk|Tabūk]] the Prophet ﷺ gave him the standard of al-Aws.[^s5.443] When the army complained of thirst on the way back, the Prophet ﷺ sent him out on a hot day to find water. He found a woman of Balī with a water-skin and brought the water, over which the Prophet ﷺ prayed for blessing.[^s5.465] After the hypocrites' plot at the mountain pass, Usayd proposed that each clan be ordered to kill its man who had intended it, or that the Prophet ﷺ name them so that he could bring their heads. The Prophet ﷺ refused, disliking that people should say that Muḥammad had fought with a people and, once victorious through them, turned on them and killed them.[^s5.467]
 
@@ -106,7 +106,7 @@ One night, as Usayd was reciting [[Sūrat al-Baqarah]] with his horse tethered b
 
 Two men left the Prophet ﷺ on a dark night with a light before them, which divided when they parted.[^bukh3805] They are named as Usayd and a man of the Anṣār, or as Usayd and ʿAbbād b. Bishr.[^bukh3805] In another wording, the staff of one of them gave light, and when they parted the staff of each did.[^i3.496]
 
-The Prophet ﷺ said: "What an excellent man is Usayd b. Ḥuḍayr."[^i1.235] The report has been graded *ṣaḥīḥ* on the condition of Muslim.[^i1.235n] ʿĀʾishah said that three of the Anṣār, all of Banū ʿAbd al-Ashhal, were unsurpassed in merit: Saʿd b. Muʿādh, Usayd b. Ḥuḍayr and ʿAbbād b. Bishr;[^i1.235] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades this *ṣaḥīḥ*.[^i3.496] She also counted him among the most excellent of people. He used to speak of what he would be if he were always as he was in three states: when he heard or recited the Qurʾān, when he heard the address of the Messenger of Allāh ﷺ, and when he attended a funeral.[^i1.235]
+The Prophet ﷺ said: "What an excellent man is Usayd b. Ḥuḍayr."[^i1.235] The report has been graded *ṣaḥīḥ* on the condition of Muslim.[^i1.235n] ʿĀʾishah said that three of the Anṣār, all of Banū ʿAbd al-Ashhal, were unsurpassed in merit: Saʿd b. Muʿādh, Usayd b. Ḥuḍayr and ʿAbbād b. Bishr;[^i1.235] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] grades this *ṣaḥīḥ*.[^i3.496] She also counted him among the most excellent of people. He used to say "If I were as I am in three states", and these were when he heard or recited the Qurʾān, when he heard the address of the Messenger of Allāh ﷺ, and when he attended a funeral.[^i1.235]
 
 Usayd has ḥadīths in the two *Ṣaḥīḥs* and elsewhere.[^i1.234] In one, a man of the Anṣār asked to be appointed to office as another had been, and the Prophet ﷺ said: "After me you will meet with preference of others over you; be patient until you meet me at the Basin."[^bukh3792][^bukh7057][^musl1845] Those who narrated from him include ʿĀʾishah[^i8.234] and [[Kaʿb b. Mālik]] ﵁.[^i5.457]
 
