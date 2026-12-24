@@ -13,6 +13,12 @@ One `## <note name>` section per note (`## General` for points that recur); one 
 - <YYYY-MM-DD> · <step> · <page or ledger entry> — <the point>; reading taken: <what the note says>
 ```
 
+## ʿAbd al-Muṭṭalib
+- 2026-12-24 · verify · S2.135.13 — al-Wāqidī's «وليس ذلك بثبت» may refer to the last age listed (120) or more widely; reading taken: said of 120 only.
+- 2026-12-24 · verify · S1.268.13 — who says «والظاهر» (that Ibn Ḥajar's placing is only because of the mission); reading taken: stated as "apparently", with no speaker named.
+- 2026-12-24 · verify · S11.87.12 — «والعوام» stands among Hālah's children but is not among the sons listed at 11:82; reading taken: al-ʿAwwām is left out.
+- 2026-12-24 · verify · S11.87.13, S11.87.14 — Qutham is given as a son of both Nutaylah and Ṣafiyyah bint Jundab; reading taken: listed under both, with a remark that he appears twice.
+
 ## al-Naḍr b. Kinānah
 - 2026-12-24 · verify · S6.276.05 — what al-Ashʿath's «يقولها» ("say it") refers to is not stated (the denial of descent from al-Naḍr, or the claim to Ākil al-Murār); reading taken: "any man he heard say it", with no referent.
 - 2026-12-24 · verify · S1.284.11 — «وأمه برة» may refer to al-Ṣalt or to al-Naḍr; reading taken: al-Naḍr's mother is Barrah bint Murr as al-Jāḥiẓ states (1:285).
