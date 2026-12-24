@@ -10,31 +10,61 @@ tags:
   - badr
   - combatant_enemy
   - unverified
-lineage: "Quraysh, Banū ʿAbd Shams; son of [[ʿUtbah b. Rabīʿah]] ☠ and brother of Hind bint ʿUtbah"
-role: "Formidable polytheist champion slain by [[ʿAlī b. Abī Ṭālib]] ﵁ in the opening duel of Badr"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 35–37; vol. 11, p. 293)"
+lineage: "al-Walīd b. ʿUtbah b. Rabīʿah b. ʿAbd Shams, of Quraysh"
+father: "[[ʿUtbah b. Rabīʿah]]"
+children:
+  - Fāṭimah
+  - Hind
+role: "Polytheist of Quraysh killed by [[ʿAlī b. Abī Ṭālib]] ﵁ in single combat at Badr"
+battles:
+  - "[[Ghazwat Badr al-Kubrā]] (with the polytheists)"
+death: "Killed at Badr as an unbeliever"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 35–36)"
 ---
 
 # al-Walīd b. ʿUtbah (الوليد بن عتبة)
-*The Champion of Banū ʿAbd Shams — Fallen Combatant of the Opening Duel at Badr*
+*Son of ʿUtbah b. Rabīʿah, killed in the duel at Badr*
 
-## 1. Lineage & Position in Quraysh
-Al-Walīd b. ʿUtbah b. Rabīʿah b. ʿAbd Shams al-Qurashī was the eldest son of the aristocratic chieftain **[[ʿUtbah b. Rabīʿah]]** ☠, nephew of Shaybah b. Rabīʿah, and brother of Hind bint ʿUtbah (wife of Abū Sufyān) (*Subul al-Hudā*, 4:35). He was renowned among the youth of Quraysh for his physical prowess, audacity, and arrogant defiance against Islam.
+Al-Walīd b. ʿUtbah b. Rabīʿah b. ʿAbd Shams[^i8.277] was a man of [[Quraysh]][^bukh3966] who fought against the Muslims at [[Ghazwat Badr al-Kubrā|Badr]], where he came out for single combat beside his father [[ʿUtbah b. Rabīʿah|ʿUtbah]] and was killed by [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^s4.35] He died an unbeliever.[^i8.278]
 
-## 2. The Fatal Duel at Badr (the seventeenth of Ramaḍān 2 AH)
-At the dawn of **[[Ghazwat Badr al-Kubrā]]**, al-Walīd stepped forward between the battle lines together with his father ʿUtbah and uncle Shaybah, challenging the Muslims to single combat (*Subul al-Hudā*, 4:35).
+## Family
 
-When three young Anṣārī brothers stepped forth, ʿUtbah refused them, demanding noble peers from Quraysh. The Messenger of Allāh ﷺ then summoned:
-> «قُمْ يَا عُبَيْدَةُ بْنَ الْحَارِثِ، وَقُمْ يَا حَمْزَةُ، وَقُمْ يَا عَلِيُّ»
-> *"Rise, O ʿUbaydah b. al-Ḥārith! Rise, O Ḥamzah! Rise, O ʿAlī!"* (*Subul al-Hudā*, 4:36).
+His father was ʿUtbah b. Rabīʿah and his father's brother was Shaybah b. Rabīʿah.[^s4.35] Abū Ḥudhayfah b. ʿUtbah, who was present at Badr, was his brother,[^bukh5088] and Fāṭimah bint ʿUtbah was his sister.[^i8.278]
 
-Al-Walīd b. ʿUtbah was engaged by the youngest of the three champions, **[[ʿAlī b. Abī Ṭālib]]** ﵁. In a ferocious, swift exchange of blades, ʿAlī struck al-Walīd down instantly, slaying him on the spot (*Subul al-Hudā*, 4:36). ʿAlī and **[[Ḥamzah b. ʿAbd al-Muṭṭalib]]** then turned upon ʿUtbah and Shaybah, eliminating all three Makkan champions before the general battle commenced (*Subul al-Hudā*, 4:36; 11:293).
+Abū Ḥudhayfah adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] and married him to al-Walīd's daughter Hind.[^bukh5088] Another account names the daughter whom Abū Ḥudhayfah married to Sālim as Fāṭimah bint al-Walīd, one of the excellent emigrant women.[^i8.278]
 
-This duel was the direct occasion of revelation for the Qurʾānic verse: ﴿هَٰذَانِ خَصْمَانِ اخْتَصَمُوا فِي رَبِّهِمْ﴾ (*"These are two adversaries who disputed regarding their Lord..."*) (Sūrat al-Ḥajj 22:19; *Subul al-Hudā*, 4:36).
+## In Makkah
 
-## 3. Demise & Burial
-His corpse was dragged alongside those of his father and uncle and cast into the dry pit of **al-Qalīb** at **[[Badr]]** (*Subul al-Hudā*, 4:101). His death ignited intense vengeance within his sister Hind bint ʿUtbah, motivating her mobilization of Quraysh for **[[Ghazwat Uḥud]]**.
+While the Prophet ﷺ was prostrating at the House, the offal of a camel was put on his back. After [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ had removed it, he prayed against Quraysh three times and then named al-Walīd among those he prayed against, together with [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], ʿUtbah, Shaybah, [[Umayyah b. Khalaf]] and ʿUqbah b. Abī Muʿayṭ.[^bukh240] Some versions of this report name "al-Walīd b. ʿUqbah" instead.[^musl1794][^s2.437] Abū Isḥāq, one of its narrators, judged that name an error,[^musl1794] and the scholars agreed that the correct form is al-Walīd b. ʿUtbah.[^musl1794b]
 
-## 4. References
-1. *[[Subul al-Hudā war-Rashād]]*, vol. 4, pp. 35–37 (*al-Mubārazah yawm Badr*).
-2. *[[Subul al-Hudā war-Rashād]]*, vol. 11, p. 293.
+Three nights before Ḍamḍam reached Quraysh with the summons to protect their caravan, ʿĀtikah bint ʿAbd al-Muṭṭalib had a dream. Her brother [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]], although she had asked him to keep it secret, met al-Walīd b. ʿUtbah and told him of it. The talk then spread through [[Makkah al-Mukarramah|Makkah]] until Quraysh were speaking of it in their gatherings.[^s4.19][^s4.20]
+
+## The duel at Badr
+
+At [[Badr]], ʿUtbah came out between his brother Shaybah and his son al-Walīd, and once clear of the line they called for single combat. Three of the [[al-Anṣār|Anṣār]] came out to them: ʿAwf and Muʿādh, the sons of al-Ḥārith, and [[ʿAbdullāh b. Rawāḥah]]. The challengers called for their equals from their own people, and the Prophet ﷺ told [[ʿUbaydah b. al-Ḥārith]], [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] and ʿAlī to rise. ʿUbaydah duelled ʿUtbah, Ḥamzah duelled Shaybah and ʿAlī duelled al-Walīd. ʿAlī killed al-Walīd without giving him any time.[^s4.35]
+
+[[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ swore that the verse "These two adversaries have disputed about their Lord" (al-Ḥajj 22:19) came down about the six who duelled that day, al-Walīd among them.[^bukh3969][^musl3033]
+
+[[ʿAbdullāh b. Masʿūd]] ﵁ said that he saw those whom the Prophet ﷺ had named in his prayer lying slain at the well of Badr.[^bukh240] They were dragged to the well, and the Messenger of Allāh ﷺ said: "And the people of the well have been followed by a curse."[^bukh520]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah*
+
+[^bukh240]: *Ṣaḥīḥ al-Bukhārī*, no. 240.
+[^bukh520]: *Ṣaḥīḥ al-Bukhārī*, no. 520.
+[^bukh3966]: *Ṣaḥīḥ al-Bukhārī*, no. 3966.
+[^bukh3969]: *Ṣaḥīḥ al-Bukhārī*, no. 3969.
+[^bukh5088]: *Ṣaḥīḥ al-Bukhārī*, no. 5088.
+[^musl1794]: *Ṣaḥīḥ Muslim*, no. 1794.
+[^musl1794b]: *Ṣaḥīḥ Muslim*, no. 1794, editor's note (taḥqīq).
+[^musl3033]: *Ṣaḥīḥ Muslim*, no. 3033.
+[^s2.437]: *Subul al-Hudā*, 2:437.
+[^s4.19]: *Subul al-Hudā*, 4:19, from Ibn Isḥāq, Mūsā b. ʿUqbah and others.
+[^s4.20]: *Subul al-Hudā*, 4:20.
+[^s4.35]: *Subul al-Hudā*, 4:35.
+[^i8.277]: *al-Iṣābah*, no. 11613 (8:277).
+[^i8.278]: *al-Iṣābah*, no. 11613 (8:278).
