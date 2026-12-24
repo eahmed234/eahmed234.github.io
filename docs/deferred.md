@@ -2523,3 +2523,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ibn Saʿd
 - 2026-12-24 · ledger · S1.083.06 — «(د)» in the list of those who narrated from Ibn Saʿd is a siglum the page does not expand; reading taken: recorded as «(د)», no name given
 - 2026-12-24 · ledger · B14.208.02 — «وأبو مسلم مستملي يزيد بن هارون ويحيى بن معين» may make Abū Muslim the *mustamlī* of both, or list Yaḥyā b. Maʿīn as another of those summoned; reading taken: Yaḥyā b. Maʿīn as another of the group
+- 2026-12-24 · verify · M 1775, editor's note (taḥqīq) — the editor says the white and grey mule are one, that no other mule of the Prophet ﷺ is known and that it is the one called Duldul, against *Subul* 5:349, which holds Duldul to be al-Muqawqis's gift and the mule of Ḥunayn Farwah's; reading taken: the note follows *Subul* and the matn of Muslim, and does not cite the editor's note
