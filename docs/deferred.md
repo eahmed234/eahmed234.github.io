@@ -4485,3 +4485,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I8.117.09 — the speaker of the clause on her widowhood is unclear; reading taken: the widowhood is stated without naming Ibn al-Kalbī, and his repeat of the offering report is left out of the body
 - 2026-12-25 · verify · I8.102.01, I8.196.05, S11.165.08 — the pages do not say how Ibn Saʿd's two exchanges fit with ʿĀʾishah's account; reading taken: given as separate reports, no order stated
 - 2026-12-25 · fix · I 8:116, M 2708 — *al-Iṣābah* prints «بشر بن سعيد», Muslim «بسر بن سعيد» (Busr); no ruling covers it; reading taken: Bishr, as printed on the cited page
+
+## al-Muqawqis
+- 2026-12-25 · ledger · I6.295.02, I6.295.03 — the vowels of «قرقب / قرقوب» are not printed; reading taken: Qarqab and Qarqūb
+- 2026-12-25 · ledger · I6.296.04 — «ولهما أمثال هذا» does not name the two; reading taken: "the two of them", no names in the text
+- 2026-12-25 · ledger · I6.297.04 — «ثم دعا رجلا عاقلا ثم لم يدع» reads as though words are missing; reading taken: rendered as printed
+- 2026-12-25 · ledger · I6.297.08 — speaker of «قال: وكانت البغلة والحمار» not named; reading taken: "he said", no speaker named
+- 2026-12-25 · rewrite · I8.311.02, S11.349.04, S11.408.53 — the eunuch Maʾbūr is Māriyah's brother in one report and (as «مايور») said to be her cousin in another; reading taken: one man, both relationships given as reports
+- 2026-12-25 · rewrite · S11.349.03 — «وأختها سيرين وقيسرى» leaves unclear who Qaysarā is; reading taken: not mentioned
