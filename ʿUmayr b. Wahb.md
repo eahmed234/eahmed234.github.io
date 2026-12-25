@@ -14,6 +14,7 @@ death: Lived into the caliphate of ʿUmar
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]] (with Quraysh)"
   - "[[Ghazwat Uḥud|Uḥud]] (in a report with a broken chain)"
+  - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"
   - "[[Fatḥ Makkah]]"
   - "[[Ghazwat Tabūk|Tabūk]]"
 tags:
@@ -22,7 +23,7 @@ tags:
   - quraysh
   - badr
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:603–605, no. 6073); [[Subul al-Hudā war-Rashād]] (4:31–34, 72; 5:253–254)"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:603–605, no. 6073); [[Subul al-Hudā war-Rashād]] (4:21, 31–34, 72; 5:48, 253–254, 395–400, 444)"
 ---
 
 # ʿUmayr b. Wahb (عمير بن وهب الجمحي)
@@ -43,7 +44,7 @@ At Badr, Quraysh sent him to estimate the number of Muḥammad's companions. He 
 
 ## The pact with Ṣafwān
 
-His son Wahb b. ʿUmayr was taken captive at Badr.[^s4.72] When the polytheists had returned to [[Makkah al-Mukarramah|Makkah]], ʿUmayr sat with Ṣafwān in the Ḥijr, and Ṣafwān cursed life after the men slain at Badr. ʿUmayr agreed, and said that but for a debt he could not pay and dependants for whom he would leave nothing, he would go to Muḥammad ﷺ and kill him, his captive son giving him a pretext. Ṣafwān undertook to pay the debt and to maintain the dependants like his own. He gave ʿUmayr a mount, equipped him and had his sword burnished and poisoned.[^i4.603]
+His son Wahb b. ʿUmayr was taken captive at Badr.[^s4.72] When the polytheists had returned to [[Makkah al-Mukarramah|Makkah]], ʿUmayr sat with Ṣafwān in the Ḥijr, and Ṣafwān cursed life after the men slain at Badr. ʿUmayr agreed, and said that but for a debt he could not pay and dependants for whom he would leave nothing, he would go to Muḥammad ﷺ and kill him, his captive son giving him a pretext. Ṣafwān undertook to pay the debt and to maintain the dependants like his own. He gave ʿUmayr a mount, equipped him and had his sword burnished and poisoned, and ʿUmayr asked him to keep the matter secret for some days.[^i4.603]
 
 ## Acceptance of Islam
 
@@ -53,15 +54,15 @@ The Prophet ﷺ told his Companions to teach their brother the Qurʾān, and rel
 
 ## Later campaigns
 
-It is reported, with a broken chain, that he emigrated, was in time for [[Ghazwat Uḥud|Uḥud]] and was present at it and at what came after, including the Conquest.[^i4.605] At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he was among a group of Muslims who had entered Makkah with the Prophet's ﷺ permission, under [[ʿUthmān b. ʿAffān|ʿUthmān's]] protection or, it is said, secretly; they were found out and seized.[^s5.48]
+It is reported, with a broken chain, that he emigrated, was in time for [[Ghazwat Uḥud|Uḥud]] and was present at it and at what came after, including the Conquest.[^i4.605] At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he was among a group of Muslims who had entered Makkah with the Prophet's ﷺ permission, under [[ʿUthmān b. ʿAffān|ʿUthmān's]] protection or, it is said, secretly; they were found out and seized. The Prophet ﷺ refused to release the men of Quraysh whom the Muslims held until Quraysh released his companions, and Quraysh sent back ʿUthmān and the ten with him.[^s5.48]
 
-At the Conquest Ṣafwān fled. ʿUmayr told the Prophet ﷺ that the chief of his people had gone to cast himself into the sea and asked safety for him, and the Prophet ﷺ said: "He is safe."[^s5.253] ʿUmayr overtook Ṣafwān as he was about to sail. Ṣafwān at first feared that he had come to kill him, and would not return without a sign he recognised. ʿUmayr went back to the Prophet ﷺ for one, and Ṣafwān returned with him.[^s5.253][^s5.254]
+At the Conquest Ṣafwān fled. ʿUmayr told the Prophet ﷺ that the chief of his people had gone to cast himself into the sea and asked safety for him, and the Prophet ﷺ said: "He is safe."[^s5.253] ʿUmayr overtook Ṣafwān as he was about to sail. Ṣafwān at first feared that he had come to kill him, and would not return without a sign he recognised. ʿUmayr went back to the Prophet ﷺ for one, and was given the turban, a cloak of *ḥibarah* cloth, that the Prophet ﷺ had worn on entering Makkah; Ṣafwān then returned with him.[^s5.253][^s5.254] Ṣafwān later accepted Islam.[^i4.605]
 
-The Prophet ﷺ gave ʿUmayr fifty from the spoils of [[Ghazwat Ḥunayn|Ḥunayn]], in the list of those whose hearts were to be won over.[^s5.396][^s5.400] On the road to [[Ghazwat Tabūk|Tabūk]] he fell in with Abū Khaythamah, who had stayed behind and was following the army, and they travelled together. As they drew near, Abū Khaythamah, saying that he had done wrong, asked ʿUmayr to stay back until he was alone with the Prophet ﷺ, and ʿUmayr did so.[^s5.444][^i4.605]
+The Prophet ﷺ gave ʿUmayr fifty camels from the spoils of [[Ghazwat Ḥunayn|Ḥunayn]], in the list of [[al-Muʾallafah Qulūbuhum|those whose hearts were to be won over]].[^s5.395][^s5.396][^s5.400] On the road to [[Ghazwat Tabūk|Tabūk]] he fell in with Abū Khaythamah, who had stayed behind and was following the army, and they travelled together. As they drew near, Abū Khaythamah, saying that he had done wrong, asked ʿUmayr to stay back until he was alone with the Prophet ﷺ, and ʿUmayr did so.[^s5.444][^i4.605]
 
 ## After the Prophet ﷺ
 
-ʿUmayr lived into the caliphate of ʿUmar.[^i4.605] It is reported that ʿUmar once asked him whether he was the one who had estimated their numbers on the day of Badr. He said that he was, and that he had also incited the people against one another, but that Allāh had since brought Islam, and the *shirk* they had been in was graver than that; ʿUmar agreed.[^i4.605] In the conquest of Egypt he was among those with [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, who was sent after [[ʿAmr b. al-ʿĀṣ]].[^b10.90]
+ʿUmayr lived into the caliphate of ʿUmar.[^i4.605] It is reported that ʿUmar asked him whether he was the one who had estimated their numbers on the day of Badr. He said that he was, and that he had also incited the people against one another, but that Allāh had since brought Islam, and the *shirk* they had been in was graver than that; ʿUmar agreed.[^i4.605] In the conquest of Egypt he was among those with [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, who was sent after [[ʿAmr b. al-ʿĀṣ]].[^b10.90]
 
 ## References
 
@@ -71,7 +72,7 @@ The Prophet ﷺ gave ʿUmayr fifty from the spoils of [[Ghazwat Ḥunayn|Ḥunay
 
 [^i3.350]: *al-Iṣābah*, no. 4093 (3:350).
 [^i4.603]: *al-Iṣābah*, no. 6073 (4:603), from Mūsā b. ʿUqbah, from Ibn Shihāb.
-[^i4.604]: *al-Iṣābah*, no. 6073 (4:604), from Mūsā b. ʿUqbah, from Ibn Shihāb; also from ʿUrwah and from Muḥammad b. Jaʿfar b. al-Zubayr, both *mursal*.
+[^i4.604]: *al-Iṣābah*, no. 6073 (4:604), from Mūsā b. ʿUqbah, from Ibn Shihāb; also from ʿUrwah and from Muḥammad b. Jaʿfar b. al-Zubayr, both *mursal*. It also came by a connected route from Anas or another, which Ibn Mandah called *gharīb* (4:605).
 [^i4.605]: *al-Iṣābah*, no. 6073 (4:605); the emigration report is from Ibn Shāhīn, and the exchange with ʿUmar from al-Wāqidī.
 [^s4.21]: *Subul al-Hudā*, 4:21.
 [^s4.31]: *Subul al-Hudā*, 4:31.
@@ -81,6 +82,7 @@ The Prophet ﷺ gave ʿUmayr fifty from the spoils of [[Ghazwat Ḥunayn|Ḥunay
 [^s5.48]: *Subul al-Hudā*, 5:48.
 [^s5.253]: *Subul al-Hudā*, 5:253.
 [^s5.254]: *Subul al-Hudā*, 5:254.
+[^s5.395]: *Subul al-Hudā*, 5:395.
 [^s5.396]: *Subul al-Hudā*, 5:396.
 [^s5.400]: *Subul al-Hudā*, 5:400.
 [^s5.444]: *Subul al-Hudā*, 5:444.
