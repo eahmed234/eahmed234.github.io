@@ -70,7 +70,7 @@ In the morning and evening he affirmed that he was upon the natural way of Islā
 
 He divided dreams into three: the good dream, which is glad tidings from Allāh; a grieving dream from Satan; and what a man tells himself. One who sees what he dislikes should rise and pray and not tell people.[^musl2263] In one narration, the glad-tidings dream should be put before a sincere person of judgement, who should interpret it well.[^s7.259] A dream, he said, hangs on the leg of a bird until it is told, and falls once told, so it should be told only to someone knowledgeable, sincere or intelligent.[^s7.260] In another report, dreams have names by which they should be interpreted, and a dream goes to its first interpreter.[^s7.260] He counted among the gravest fabrications a false claim to have seen something in a dream.[^s7.260]
 
-The dream of the believer, or the good dream of a righteous man, is one of forty-six parts of prophethood.[^bukh6983][^bukh6987] Other reports give forty-five parts, adding that as time draws near a Muslim's dream will hardly be false and that the most truthful in speech are the truest in dreams,[^musl2263] or seventy parts.[^musl2265]
+The dream of the believer, or the good dream of a righteous man, is one of forty-six parts of prophethood.[^bukh6983][^bukh6987] Other reports give forty-five parts, adding that as time draws near a Muslim's dream will hardly be false and that the truest dreams are those of the most truthful in speech,[^musl2263] or seventy parts.[^musl2265]
 
 "Nothing remains of prophethood except the glad tidings," he said, and when asked what these were: "The good dream."[^bukh6990] He also said this during his final illness, drawing back the curtain with his head bound while the people stood in rows behind Abū Bakr: what remained was the good dream that a Muslim sees or that is seen for him.[^musl479] It is also narrated that whoever sees him in a dream will not enter the Fire.[^s7.266]
 
@@ -78,7 +78,7 @@ The dream of the believer, or the good dream of a righteous man, is one of forty
 
 After the dawn prayer he would turn to his Companions and ask: "Did any of you see a dream last night?"[^musl2275] He liked good dreams and asked about them.[^s7.266]
 
-[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, then a young unmarried man who slept in the mosque, wished for a dream that the Prophet ﷺ would interpret. He saw two angels take him to the Fire, walled like a well, with people in it whom he recognised; another angel told him he had nothing to fear, for he was a righteous man. Ḥafṣah related it to the Prophet ﷺ, who said: "ʿAbdullāh is a righteous man, if only he prayed much in the night." According to al-Zuhrī, Ibn ʿUmar prayed much at night afterwards.[^bukh7030][^bukh7031]
+[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, then a young unmarried man who slept in the mosque, wished for a dream that the Prophet ﷺ would interpret. He saw two angels take him away, and another angel who met them told him he had nothing to fear, for he was a righteous man. They took him to the Fire, walled like a well, with people in it some of whom he recognised. Ḥafṣah related it to the Prophet ﷺ, who said: "ʿAbdullāh is a righteous man, if only he prayed much in the night." Ibn ʿUmar prayed much at night afterwards.[^bukh7030][^bukh7031]
 
 Khuzaymah b. Thābit ﵁ dreamed that he was prostrating on the Prophet's ﷺ forehead. The Prophet ﷺ told him to make his dream true, and he did so.[^s7.261] [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ|ʿAbdullāh b. ʿAmr]] ﵄ dreamed that he was licking honey from one finger and ghee from another, and the Prophet ﷺ told him that if he lived he would read both the Tawrāh and the Furqān, which he did.[^s7.261] In a *mursal* report with trustworthy narrators, a man said he had dreamed that his head was cut off and that he was looking at it. The Prophet ﷺ laughed and asked with which eye he had been looking. The Prophet ﷺ died a short while later, and the cutting off of the head was interpreted as his death, and the man's looking as following his Sunnah.[^s7.266]
 
@@ -92,9 +92,9 @@ A longer account comes from Ibn Zaml al-Juhanī, whose name was ʿAbdullāh, tho
 
 ### The dream of the two comers
 
-Samurah b. Jundab ﵁ narrated that one morning the Prophet ﷺ told of two who had roused him in the night and taken him with them. He saw a man whose head was repeatedly smashed with a rock, another whose face was torn with an iron hook, naked men and women in something like an oven with flames beneath them, and a man swimming in a river who was fed stones. He passed a hideous man tending a fire, a very tall man in a garden surrounded by children, and a city of gold and silver bricks whose people were half beautiful and half ugly. He was shown the Garden of ʿAdn and his own dwelling, which he would enter later.[^bukh7047]
+Samurah b. Jundab ﵁ narrated that one morning the Prophet ﷺ told of two who had roused him in the night and taken him with them. He saw a man whose head was repeatedly smashed with a rock, another whose face was torn with an iron hook, naked men and women in something like an oven with flames beneath them, and a man swimming in a river who was fed stones. He passed a hideous man tending a fire, a very tall man in a garden surrounded by children, and a city of gold and silver bricks whose people were half beautiful and half ugly until they plunged into a river and came out with the ugliness gone. He was shown the Garden of ʿAdn and his own dwelling, which he would enter later.[^bukh7047]
 
-His guides explained that the first was one who took up the Qurʾān and then cast it off, and slept through the prescribed prayer; the second a man whose lies reached the horizons; those in the oven fornicators; and the swimmer a consumer of usury. The man at the fire was Mālik, keeper of Jahannam, and the tall man Ibrāhīm ﵇. The children were all those who died upon the natural way (*fiṭrah*), including the children of the polytheists. The half-ugly people had mixed good deeds with bad, and Allāh pardoned them.[^bukh7047] In a further wording, they washed in a river and came out wholly beautiful, and the two comers named themselves as [[Jibrīl]] and Mīkāʾīl ﵉.[^s7.267]
+His guides explained that the first was one who took up the Qurʾān and then cast it off, and slept through the prescribed prayer; the second a man whose lies reached the horizons; those in the oven fornicators; and the swimmer a consumer of usury. The man at the fire was Mālik, keeper of Jahannam, and the tall man Ibrāhīm ﵇. The children were all those who died upon the natural way (*fiṭrah*); when some Muslims asked about the children of the polytheists, the Prophet ﷺ answered: "And the children of the polytheists." The half-ugly people had mixed good deeds with bad, and Allāh pardoned them.[^bukh7047] In a further wording, the two comers named themselves as [[Jibrīl]] and Mīkāʾīl ﵉.[^s7.267]
 
 ### Other dreams
 
@@ -102,7 +102,7 @@ In a report with the narrators of the Ṣaḥīḥ, [[Jibrīl]] ﵇ led him up a
 
 In another dream he entered Paradise and heard [[Bilāl b. Rabāḥ|Bilāl]] ﵁ moving ahead of him. Its highest people were the poor of the [[al-Muhājirūn|Muhājirūn]] and the children of the Muslims, and the fewest were the rich, held at the gate for their reckoning, and women, distracted by gold and silk. He was weighed against his whole community and outweighed it, as did Abū Bakr and ʿUmar after him. [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ was slow to arrive, held back by the reckoning of his great wealth.[^s7.264] He also told of being given keys and scales, in which he, Abū Bakr, ʿUmar and ʿUthmān each in turn outweighed the community.[^s7.264]
 
-He dreamed of drawing water while black and dust-white sheep came to him. Abū Bakr drew a bucket or two with some weakness, and Allāh forgives him; then ʿUmar took over, the bucket grew great, and he gave all their fill. The Prophet ﷺ interpreted the black sheep as the Arabs and the others as non-Arabs.[^s7.264] In a report with trustworthy narrators, he saw himself in a strong coat of mail and saw cattle being slaughtered, and interpreted the mail as [[al-Madīnah al-Munawwarah|Madīnah]].[^s7.264] He also saw a ram mounted behind him and the hilt of his sword broken, and took it to mean that he would kill the leader of the enemy squadron.[^s7.265] In another report with trustworthy narrators, he saw the sons of al-Ḥakam leaping on his pulpit; he was angered and was not seen to laugh again before he died.[^s7.265]
+He dreamed of drawing water while black and dust-white sheep came to him. Abū Bakr drew a bucket or two with some weakness, and Allāh forgives him; then ʿUmar took over, the bucket grew great, and he gave all their fill. The Prophet ﷺ interpreted the black sheep as the Arabs and the dust-white ones as non-Arabs.[^s7.264] One narrator in this report's chain, ʿAlī b. Zayd, was judged trustworthy but of poor memory.[^s7.264t] In a report with trustworthy narrators, he saw himself in a strong coat of mail and saw cattle being slaughtered, and interpreted the mail as [[al-Madīnah al-Munawwarah|Madīnah]].[^s7.264] He also saw a ram mounted behind him and the hilt of his sword broken, and took it to mean that he would kill the leader of the squadron.[^s7.265] In another report with trustworthy narrators, he saw the sons of al-Ḥakam leaping on his pulpit; in the morning he seemed angry, and he was not seen to laugh again before he died.[^s7.265]
 
 ## References
 
@@ -128,7 +128,7 @@ He dreamed of drawing water while black and dust-white sheep came to him. Abū B
 [^bukh6987]: *Ṣaḥīḥ al-Bukhārī*, no. 6987.
 [^bukh6990]: *Ṣaḥīḥ al-Bukhārī*, no. 6990.
 [^bukh7030]: *Ṣaḥīḥ al-Bukhārī*, no. 7030.
-[^bukh7031]: *Ṣaḥīḥ al-Bukhārī*, no. 7031.
+[^bukh7031]: *Ṣaḥīḥ al-Bukhārī*, no. 7031; the closing statement is al-Zuhrī's.
 [^bukh7044]: *Ṣaḥīḥ al-Bukhārī*, no. 7044.
 [^bukh7047]: *Ṣaḥīḥ al-Bukhārī*, no. 7047.
 [^musl479]: *Ṣaḥīḥ Muslim*, no. 479.
@@ -158,6 +158,7 @@ He dreamed of drawing water while black and dust-white sheep came to him. Abū B
 [^s7.261]: *Subul al-Hudā*, 7:261.
 [^s7.262]: *Subul al-Hudā*, 7:262.
 [^s7.264]: *Subul al-Hudā*, 7:264.
+[^s7.264t]: *Subul al-Hudā*, 7:264, editors' note citing al-Haythamī (taḥqīq).
 [^s7.265]: *Subul al-Hudā*, 7:265.
 [^s7.266]: *Subul al-Hudā*, 7:266.
 [^s7.267]: *Subul al-Hudā*, 7:267.

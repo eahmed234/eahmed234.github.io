@@ -265,6 +265,10 @@ One morning he said: "Two comers came to me last night; they roused me and said 
 > فانتهينا إلى مدينة مبنية بلبن ذهب ولبن فضة، فأتينا باب المدينة فاستفتحنا ففتح لنا فدخلناها، فتلقانا فيها رجال شطر من خلقهم كأحسن ما أنت راء، وشطر كأقبح ما أنت راء
 "We reached a city built of bricks of gold and bricks of silver; we came to its gate and asked to have it opened, it was opened for us and we entered, and there men met us, half of their form the most beautiful you could see and half the most ugly."
 
+### K7047.18 · matn · plain
+> قال: قالا لهم: اذهبوا فقعوا في ذلك النهر، قال: وإذا نهر معترض يجري كأن ماءه المحض في البياض، فذهبوا فوقعوا فيه، ثم رجعوا إلينا قد ذهب ذلك السوء عنهم، فصاروا في أحسن صورة
+(The two said to them: "Go and plunge into that river"); there was a river flowing across, its water like pure milk in whiteness; they went and plunged into it, then returned to us, that ugliness gone from them, in the most beautiful form.
+
 ### K7047.10 · matn · plain
 > قالا لي: هذه جنة عدن وهذاك منزلك، قال: فسما بصري صعدا، فإذا قصر مثل الربابة البيضاء
 "They said to me: this is the Garden of ʿAdn, and that is your dwelling. I raised my eyes high, and there was a palace like a white cloud."
