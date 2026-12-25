@@ -76,7 +76,7 @@ The necklace is called ʿĀʾishah's in some wordings and Asmāʾ's in others; t
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
 
 [^bukh334]: *Ṣaḥīḥ al-Bukhārī*, no. 334.
-[^bukh336]: *Ṣaḥīḥ al-Bukhārī*, no. 336; also *Ṣaḥīḥ Muslim*, no. 367.
+[^bukh336]: *Ṣaḥīḥ al-Bukhārī*, no. 336.
 [^bukh3672]: *Ṣaḥīḥ al-Bukhārī*, no. 3672.
 [^bukh3773]: *Ṣaḥīḥ al-Bukhārī*, no. 3773.
 [^bukh4583]: *Ṣaḥīḥ al-Bukhārī*, no. 4583.
