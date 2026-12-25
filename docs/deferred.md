@@ -4530,3 +4530,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Juhaynah
 - 2026-12-25 · rewrite · S6.316.01, S5.220.82 — Abū Rawʿah is the cousin who came with ʿAbd al-ʿUzzā, and Abū Rawʿah Maʿbad b. Khālid carried a banner at the Conquest; neither page says they are one man; reading taken: both named as printed, not identified
+- 2026-12-25 · verify · S6.316.91 — the gharīb on 6:316 glosses Banū al-Rabʿah as «حي من الأزد», against the report's lineage b. Qays b. Juhaynah; reading taken: the lineage, with the gloss noted beside it

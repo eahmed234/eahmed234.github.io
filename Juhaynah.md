@@ -33,7 +33,7 @@ Juhaynah were a tribe of Quḍāʿah.[^s6.37] The Prophet ﷺ named them, with [
 
 ## Lineage and lands
 
-Among their subdivisions were Banū al-Rabʿah b. Zaydān b. Qays b. Juhaynah.[^s6.316] Another was al-Ḥuraqāt, named after al-Ḥuraqah, whose name was Juhaysh b. ʿĀmir b. Thaʿlabah b. Mawdaʿah. He is said by Ibn al-Kalbī to have been so called after a battle with Murrah b. ʿAwf in which many were burned with arrows.[^s6.194]
+Among their subdivisions were Banū al-Rabʿah b. Zaydān b. Qays b. Juhaynah, though Banū al-Rabʿah are also glossed as a clan of al-Azd.[^s6.316] Another was al-Ḥuraqāt, named after al-Ḥuraqah, whose name was Juhaysh b. ʿĀmir b. Thaʿlabah b. Mawdaʿah. It is said that he was so called after a battle with Murrah b. ʿAwf in which many were burned with arrows.[^s6.194]
 
 Their country included Buwāṭ, a mountain on the side of Raḍwā at Yanbuʿ, four *burud* from [[al-Madīnah al-Munawwarah|Madīnah]];[^s4.15] al-ʿĪṣ, on the sea shore;[^s6.11] and Dhū al-Marwah, next to the shore between [[Makkah al-Mukarramah|Makkah]] and Madīnah.[^s5.94] The route of the caravans of Quraysh passed through their land.[^s5.62] Two of their mountains were al-Ashʿar and al-Ajrad.[^s6.316]
 
@@ -49,7 +49,7 @@ When ʿAmr b. Murrah heard of the Prophet ﷺ, he broke his idol, went to Madīn
 
 ## In the Prophet's ﷺ time
 
-[[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr|Ḥamzah's expedition]] reached the shore at al-ʿĪṣ to intercept a caravan of Quraysh led by [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]. [[Majdī b. ʿAmr al-Juhanī]], an ally of both sides, came between them, and they parted without fighting. A group of his people later came to the Prophet ﷺ, and he clothed them.[^s6.11] The Prophet ﷺ was seeking Majdī on the campaign of [[Ghazwat Buwāṭ|Buwāṭ]].[^musl3009]
+[[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr|Ḥamzah's expedition]] reached the shore at al-ʿĪṣ to intercept a caravan of Quraysh with which was [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]. [[Majdī b. ʿAmr al-Juhanī]], an ally of both sides, came between them, and they parted without fighting. A group of his people later came to the Prophet ﷺ, and he clothed them.[^s6.11] The Prophet ﷺ was seeking Majdī on the campaign of [[Ghazwat Buwāṭ|Buwāṭ]].[^musl3009]
 
 Before [[Ghazwat Badr al-Kubrā|Badr]], Kathīr b. Mālik al-Juhanī sheltered [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] and [[Saʿīd b. Zayd]] ﵄, whom the Prophet ﷺ had sent for news of the Quraysh caravan, and concealed them until it had passed.[^s4.19] Near al-Ṣafrāʾ the Prophet ﷺ sent Basbas b. ʿAmr al-Juhanī, an ally of [[Banū Sāʿidah]], with ʿAdī b. Abī al-Zaghbāʾ to Badr to seek news of [[Abū Sufyān b. Ḥarb|Abū Sufyān]].[^s4.25]
 
@@ -59,7 +59,7 @@ At al-Muraysīʿ, during the expedition against [[Ghazwat Banī al-Muṣṭaliq|
 
 On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ called on the bedouin of Banū Bakr, Muzaynah and Juhaynah to march with him, but they busied themselves with their property.[^s5.34] After the truce, [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁ and his companions stayed on the shore, between al-ʿĪṣ and Dhū al-Marwah in the land of Juhaynah.[^s5.62] People of Ghifār, Aslam, Juhaynah and others gathered to [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁ until they were three hundred fighting men.[^s5.63]
 
-The [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|expedition of al-Khabaṭ]] under [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ was sent to the land of Juhaynah.[^musl1935] According to [[al-Wāqidī]] and [[Ibn Saʿd]], its object was a clan of the tribe at al-Qabaliyyah, near the sea.[^s6.176] During the march [[Qays b. Saʿd b. ʿUbādah|Qays b. Saʿd]] ﵁ bought camels for the hungry troops from a man of Juhaynah, a friend of his father, on a promise to pay in dates at Madīnah.[^s6.177]
+The [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|expedition of al-Khabaṭ]] under [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ was sent to watch for a caravan of Quraysh, and to the land of Juhaynah.[^musl1935] [[al-Wāqidī]] and [[Ibn Saʿd]] give its object as a clan of the tribe at al-Qabaliyyah, near the sea.[^s6.176] The two accounts have been reconciled: the force was both meeting the caravan and making for the clan.[^s6.179] During the march [[Qays b. Saʿd b. ʿUbādah|Qays b. Saʿd]] ﵁ bought camels for the hungry troops from a man of Juhaynah, a friend of his father, on a promise to pay in dates at Madīnah.[^s6.177]
 
 The Prophet ﷺ sent a force against al-Ḥuraqah of Juhaynah, which routed them in the morning.[^bukh6872] There [[Usāmah b. Zayd]] ﵄ killed a man who had said "There is no god but Allāh", and the Prophet ﷺ rebuked him for it.[^bukh4269] Whether Usāmah commanded that [[Sariyyat al-Ḥuraqāt|expedition]], and which expedition it was, are disputed.[^s6.193]
 
@@ -69,11 +69,11 @@ At the Conquest Juhaynah were in the right wing under [[Khālid b. al-Walīd]] �
 
 ## Notable members
 
-ʿAmr b. Murrah ﵁ traced his line through Ghaṭafān b. Qays to Juhaynah. He was an old man in the Prophet's ﷺ time and attended his campaigns. He was the first to attach Quḍāʿah to Yaman, in a verse that names Quḍāʿah as the son of Mālik b. Ḥimyar.[^i4.563]
+The line of ʿAmr b. Murrah ﵁ runs through Ghaṭafān b. Qays to Juhaynah. He was an old man in the Prophet's ﷺ time and attended his campaigns. He was the first to attach Quḍāʿah to Yaman, in a verse that names Quḍāʿah as the son of Mālik b. Ḥimyar.[^i4.563]
 
 Rāfiʿ b. Makīth ﵁ attended the [[Bayʿat al-Riḍwān|pledge of al-Riḍwān]], and the Prophet ﷺ put him in charge of the *ṣadaqāt* (alms) of his people.[^i2.370] He brought the good news of [[Sariyyat Ḥismā|Zayd b. Ḥārithah's expedition to Ḥismā]],[^s6.89] carried [[ʿAbd al-Raḥmān b. ʿAwf]]'s letter to the Prophet ﷺ from [[Sariyyat Dūmat al-Jandal|Dūmat al-Jandal]],[^s6.94] and was sent by [[ʿAmr b. al-ʿĀṣ]] from [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] to ask for reinforcements.[^s6.167]
 
-ʿAbdullāh b. Unays al-Juhanī ﵁ was a Juhanī in alliance with the Anṣār. He was one of the five who went out [[Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ|to kill Abū Rāfiʿ]].[^s6.102][^s6.105]
+ʿAbdullāh b. Unays al-Juhanī ﵁ was a Juhanī in alliance with the Anṣār. He was among those who went out [[Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ|to kill Abū Rāfiʿ]].[^s6.102][^s6.105]
 
 A woman of Juhaynah asked the Prophet ﷺ whether she might perform the Ḥajj that her mother had vowed and not performed, and he told her to do so.[^bukh1852] Another, pregnant from fornication, came asking for the prescribed punishment. After she had given birth she was stoned, and the Prophet ﷺ prayed over her and said that her repentance would suffice seventy of the people of Madīnah were it divided among them.[^musl1696]
 
@@ -98,7 +98,7 @@ When [[Usāmah b. Zayd|Usāmah]] led [[Sariyyat Usāmah b. Zayd|his army]] out a
 [^s6.316]: *Subul al-Hudā*, 6:316; the delegations from Ibn Saʿd, the praise from al-Ṭabarānī.
 [^s5.220]: *Subul al-Hudā*, 5:220; from Muḥammad b. ʿUmar.
 [^s6.102]: *Subul al-Hudā*, 6:102.
-[^s6.194]: *Subul al-Hudā*, 6:194.
+[^s6.194]: *Subul al-Hudā*, 6:194; the naming from Ibn al-Kalbī.
 [^s4.15]: *Subul al-Hudā*, 4:15.
 [^s6.11]: *Subul al-Hudā*, 6:11.
 [^s5.94]: *Subul al-Hudā*, 5:94.
@@ -114,7 +114,8 @@ When [[Usāmah b. Zayd|Usāmah]] led [[Sariyyat Usāmah b. Zayd|his army]] out a
 [^s5.63]: *Subul al-Hudā*, 5:63; from al-Bayhaqī, from Ibn Shihāb.
 [^musl1935]: *Ṣaḥīḥ Muslim*, no. 1935.
 [^s6.176]: *Subul al-Hudā*, 6:176.
-[^s6.177]: *Subul al-Hudā*, 6:177.
+[^s6.177]: *Subul al-Hudā*, 6:177; from al-Wāqidī and *al-Ghaylāniyyāt*.
+[^s6.179]: *Subul al-Hudā*, 6:179; from *Fatḥ al-Bārī*.
 [^bukh6872]: *Ṣaḥīḥ al-Bukhārī*, no. 6872.
 [^bukh4269]: *Ṣaḥīḥ al-Bukhārī*, no. 4269.
 [^s6.193]: *Subul al-Hudā*, 6:193.

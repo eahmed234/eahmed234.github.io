@@ -23,6 +23,10 @@ A woman of Juhaynah came to the Prophet ﷺ and said: "My mother vowed to perfor
 > أن امرأة من جهينة أتت نبي الله صلى الله عليه وآله وسلم، وهي حبلى من الزنى
 A woman of Juhaynah came to the Prophet of Allāh ﷺ, pregnant from fornication (and asked for the *ḥadd*).
 
+### M1696.91 · matn · plain
+> فقال (أحسن إليها. فإذا وضعت فائتني بها) ففعل. فأمر بها نبي الله صلى الله عليه وآله وسلم
+(He told her guardian:) "Treat her well, and when she has delivered bring her to me." He did so, and the Prophet of Allāh ﷺ gave the order concerning her.
+
 ### M1696.02 · matn · plain
 > فقال (لقد تابت توبة لو قسمت بين سبعين من أهل المدينة لوسعتهم
 (After she had been stoned and he had prayed over her) he said: "She repented with a repentance that, were it divided among seventy of the people of Madīnah, would suffice them."
