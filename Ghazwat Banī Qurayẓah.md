@@ -15,7 +15,7 @@ tags:
   - unverified
 date_hijri: "5 AH; set out with seven nights left of Dhū al-Qaʿdah (al-Wāqidī); returned on a Thursday, the 9th — or the 5th — of Dhū al-Ḥijjah"
 duration: "Reports differ: ten-odd nights (Ibn ʿUqbah), fifteen nights (Ibn Saʿd), or twenty-five nights"
-location: "The forts of [[Banū Qurayẓah]], at Biʾr Unā below the lava field of Banū Qurayẓah, outside [[al-Madīnah al-Munawwarah]]"
+location: "The forts of [[Banū Qurayẓah]], outside [[al-Madīnah al-Munawwarah]]; the Prophet ﷺ halted near them at Biʾr Unā, below the lava field of Banū Qurayẓah"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
   - "[[ʿAlī b. Abī Ṭālib]] ﵁ (banner)"
@@ -91,7 +91,7 @@ The second was to kill their own women and children and go out with drawn swords
 
 ## Those who left the forts
 
-Three men now told Qurayẓah that they knew he was the Messenger of Allāh, for their own scholars had described him. They were Thaʿlabah and Asīd, the sons of Saʿyah, and Asad b. ʿUbayd ﵃, men of Hadl, who were cousins of the tribe but not of it.[^s5.7][^s5.23] "Fear Allāh and follow him," they said.[^i1.206] Their people refused. The three came down that night, the last before the surrender, and became Muslims, and their lives, families and property were safe.[^s5.7]
+Three men now told Qurayẓah that they knew he was the Messenger of Allāh, for their own scholars had described him. They were Thaʿlabah and Asīd, the sons of Saʿyah, and Asad b. ʿUbayd ﵃, men of Hadl, who were cousins of the tribe but not of it.[^s5.7][^s5.23] "Fear Allāh and follow him," they said.[^i1.206] Their people refused. In one account the three came down that night, the last before the surrender, and became Muslims, and their lives, families and property were safe.[^s5.7]
 
 ʿAmr b. Suʿdā had refused any part in breaking the treaty. He now told his people to offer the *jizyah*, though he did not know whether it would be accepted, and they answered that they would rather be killed. He declared himself quit of them and walked out that night past the guard. "O Allāh," said [[Muḥammad b. Maslamah]] ﵁, who commanded it, "do not deny me the pardoning of the slips of the noble," and he let him go.[^s5.7] ʿAmr spent the night in [[al-Masjid al-Nabawī|the Prophet's mosque]], and in the morning went no one knows where. "That is a man," said the Prophet ﷺ, "whom Allāh saved by his loyalty."[^s5.8]
 
@@ -139,7 +139,7 @@ In another report Saʿd said that every male on whom the razor had passed should
 
 ## The execution
 
-The Prophet ﷺ went back on a Thursday early in Dhū al-Ḥijjah, and the prisoners were brought into Madīnah.[^s5.11][^s5.12] The men were held in the house of [[Usāmah b. Zayd]] ﵁ and the women and children in that of Ramlah bint al-Ḥārith ﵂. He ordered loads of dates to be scattered for them.[^s5.12]
+The Prophet ﷺ went back on a Thursday early in Dhū al-Ḥijjah, and the prisoners were brought into Madīnah.[^s5.11][^s5.12] The men were held in the house of [[Usāmah b. Zayd]] ﵁ and the women and children in that of Ramlah bint al-Ḥārith ﵂; it is also said that all of them were held in Ramlah's house. He ordered loads of dates to be scattered for them.[^s5.12]
 
 In the morning he had trenches dug in the market of Madīnah, between the house of Abū al-Jahm al-ʿAdawī and Aḥjār al-Zayt. He sat there with his leading companions, and the men of Qurayẓah were brought out in groups and beheaded at the trenches. ʿAlī and [[al-Zubayr b. al-ʿAwwām]] ﵁ had charge of it.[^s5.12]
 
@@ -153,7 +153,7 @@ Nabbāsh b. Qays struggled with the man who was bringing him, who struck him and
 
 When Kaʿb was brought, the Prophet ﷺ asked him whether Ibn Jawwās had not told them to follow him. "Yes, by the Torah, Abū al-Qāsim," said Kaʿb. "If the Jews would not taunt me with fear of the sword, I would follow you. But I hold to the religion of the Jews." He was beheaded.[^s5.13]
 
-The young were inspected. Whoever had reached puberty, or had grown the hair of puberty, was put to death, and whoever had not was left.[^i5.426] "I was one of those on whom Saʿd gave judgement," said ʿAṭiyyah al-Quraẓī ﵁. "They were in doubt about me, and left me."[^i4.422] It was found that the hair had not grown on him.[^s5.13] A grown man, Rifāʿah b. Simwāl ﵁, took refuge with Salmā bint Qays ﵂, a maternal aunt of the Prophet ﷺ, and she asked for him. "He says that he will pray, and eat the meat of camels," she said. He was given to her, and afterwards became a Muslim.[^s5.13]
+The young were inspected. Whoever had reached puberty, or had grown the hair of puberty, was put to death, and whoever had not was left.[^i5.426] "I was one of those on whom Saʿd gave judgement," said ʿAṭiyyah al-Quraẓī ﵁. "They were in doubt about me, and left me."[^i4.422] It was found that the hair had not grown on him.[^s5.13] A grown man, Rifāʿah b. Simwāl ﵁, took refuge with Salmā bint Qays ﵂, called one of the maternal aunts of the Prophet ﷺ in the sense that she was of the maternal aunts of his grandfather [[ʿAbd al-Muṭṭalib]],[^s5.13][^s5.27] and she asked for him. "He says that he will pray, and eat the meat of camels," she said. He was given to her, and afterwards became a Muslim.[^s5.13]
 
 One woman was put to death: Bunānah, of Banū al-Naḍīr, whose husband was a man of Qurayẓah.[^s5.13][^s5.27] In the siege he had told her to let a millstone down on the Muslims, saying that Muḥammad would not kill women; but he did not want her taken captive, and wished her to be killed. She dropped it on men who were sitting in the shade of the fort, and it crushed the head of [[Khallād b. Suwayd]] ﵁. On the day of the execution she was with ʿĀʾishah, laughing without restraint, when her name was called. "My husband has killed me," she said. She was put to death for Khallād. "I shall not forget how cheerful she was, and how much she laughed," ʿĀʾishah used to say, "when she knew that she would be killed."[^s5.13][^s5.14]
 
@@ -167,9 +167,9 @@ He asked only that his wife and children be freed and have their property back, 
 
 ## Rayḥānah
 
-Rayḥānah bint Zayd ﵂, a woman of Banū al-Naḍīr married among Qurayẓah, was one of the captives, and the Prophet ﷺ chose her for himself. She refused Islam and held to Judaism, and he was grieved and left her apart. He spoke of it to Ibn Saʿyah, who went and urged her not to follow her people. Later the Prophet ﷺ heard footsteps. "Those are the sandals of Ibn Saʿyah," he said, "bringing me the good news that Rayḥānah has become a Muslim," and so it was.[^s5.15]
+Rayḥānah bint Zayd ﵂, a woman of Banū al-Naḍīr (some say of Qurayẓah) who was married among Qurayẓah,[^s11.220] was one of the captives, and the Prophet ﷺ chose her for himself. She refused Islam and held to Judaism, and he was grieved and left her apart. He spoke of it to Ibn Saʿyah, who went and urged her not to follow her people. Later the Prophet ﷺ heard footsteps. "Those are the sandals of Ibn Saʿyah," he said, "bringing me the good news that Rayḥānah has become a Muslim," and so it was.[^s5.15]
 
-In one account he freed her and married her.[^s11.220] In another he offered her this, and she said, "Leave me in your possession, for it is lighter for me and for you," and he did so.[^i8.146] Many hold firmly to this. She died after he came back from the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s11.220]
+In one account he freed her and married her.[^s11.220] In another he offered her this, and she said, "Leave me in your possession, for it is lighter for me and for you," and he did so.[^i8.146] Many hold firmly to this. She died before the Prophet ﷺ; it is said that this was when he came back from the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^i8.146][^s11.220]
 
 ## Spoils and captives
 
@@ -185,7 +185,7 @@ People used to set aside date palms for the Prophet ﷺ, and after the conquest 
 
 Khallād b. Suwayd and Mundhir b. Muḥammad ﵁ were killed on the Muslim side.[^s5.16] Of Khallād the Prophet ﷺ said that he had the reward of two martyrs.[^i2.286]
 
-On the night before the surrender Saʿd had prayed that he might not die until his eye was gladdened concerning Banū Qurayẓah.[^s5.11] Now his wound had dried and was close to healing,[^musl1769] and he prayed again. "O Allāh, You know that there is no one I would rather fight for Your sake than a people who called Your Messenger ﷺ a liar and drove him out," he said. "If anything is left of the war with Quraysh, keep me alive for it, so that I may fight them for Your sake. If You have ended the war, open this wound and make my death in it." It burst open from the top of his chest. In the mosque was a tent of [[Banū Ghifār]], and the first its people knew of it was the blood flowing towards them. It was from Saʿd's wound, and he died of it.[^bukh4122] The Prophet ﷺ said:
+On the night before the surrender Saʿd had prayed that he might not die until his eye was gladdened concerning Banū Qurayẓah.[^s5.11] Now his wound had dried and was close to healing,[^musl1769] and he prayed again. "O Allāh, You know that there is no one I would rather fight for Your sake than a people who called Your Messenger ﷺ a liar and drove him out," he said. "I think that You have ended the war between us and them. If anything is left of the war with Quraysh, keep me alive for it, so that I may fight them for Your sake. If You have ended the war, open this wound and make my death in it." It burst open from the top of his chest. In the mosque was a tent of [[Banū Ghifār]], and the first its people knew of it was the blood flowing towards them. It was from Saʿd's wound, and he died of it.[^bukh4122] The Prophet ﷺ said:
 
 > «اهتز عرش الرحمن لموت سعد بن معاذ»
 > *"The Throne of the All-Merciful shook at the death of Saʿd b. Muʿādh."*[^bukh3803]
@@ -277,6 +277,6 @@ On the day of Qurayẓah the Prophet ﷺ said to [[Ḥassān b. Thābit]] ﵁:
 [^s5.19]: *Subul al-Hudā*, 5:19.
 [^s5.20]: *Subul al-Hudā*, 5:20.
 [^s5.23]: *Subul al-Hudā*, 5:23, where Hadl is spelled out; 5:7 prints «هذيل».
-[^s5.27]: *Subul al-Hudā*, 5:27, which gives Bunānah, or Thubātah in other careful copies, and al-Zabīr with that vowel; 5:13 prints «نباتة».
+[^s5.27]: *Subul al-Hudā*, 5:27, which gives Bunānah, or Thubātah in other careful copies, and al-Zabīr with fatḥah on the zāy; 5:13 prints «نباتة».
 [^s5.479]: *Subul al-Hudā*, 5:479.
 [^s11.220]: *Subul al-Hudā*, 11:220.
