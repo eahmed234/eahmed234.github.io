@@ -4538,3 +4538,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Banū ʿAmr b. ʿAwf
 - 2026-12-25 · rewrite · S5.472.05 — the «وقال بعضهم» statement that men of Banū ʿAmr b. ʿAwf, with Abū ʿĀmir among them, does not say plainly what they did; reading taken: "it is also said that men of the clan were concerned in it", Abū ʿĀmir one of them
+
+## Banū Ḥārithah
+- 2026-12-25 · rewrite · I1.411.01, I3.495.01, I6.28.02 — the lineages print «حارثة بن الحارث بن عمرو», «حارثة بن الحارث بن الخزرج» and (Muḥammad b. Maslamah) «حارثة بن الخزرج بن عمرو»; reading taken: the clan is Ḥārithah b. al-Ḥārith, Muḥammad's line "goes back to Ḥārithah", no fuller nasab given for the clan
+- 2026-12-25 · verify · S4.188.101 — «حتى سلك في ماء مربع» (the "water" of Mirbaʿ, though the same page has «حائطي»); reading taken: the way "reached Mirbaʿ", neither water nor property named
+- 2026-12-25 · verify · S 7:230 — after the report that the ring fell into the well of al-Qurayṣah and was drawn out, «ثم روى عقبة سقوط الخاتم في بئر أريس» (the ring's fall into Arīs, narrated next or instead); reading taken: "In one report", Arīs not mentioned
