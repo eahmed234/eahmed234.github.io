@@ -3744,3 +3744,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S9.190.03 — the page's denial of *īlāʾ* from him ﷺ was not checked against the Ṣaḥīḥayn (no *īlāʾ* report is in the ledgers); reading taken: the note says nothing of *īlāʾ*
 - 2026-12-24 · ledger · S9.221.13 — «لم يرد أهلها البنيان», the negative is unclear; reading taken: the clause on the owners' wish left out of any note
 - 2026-12-24 · verify · S9.218.09 — «فقال الآخر: لا أبالي وتورع الآخر عن اليمين» does not say clearly who says and who refrains; reading taken: "one of them refrained from the oath"
+
+## al-Adhān
+- 2026-12-24 · ledger · S3.352.01 — the adhān of ʿAbdullāh b. Zayd's dream is printed with the opening takbīr twice, while S3.357.04 speaks of four at the beginning; reading taken: the wording as printed
+- 2026-12-24 · ledger · S3.357.06 — the supplication «اللهم رب هذه الدعوة التامة» is joined to a warning against adding a letter, apparently with text lost; reading taken: not to be used as a ḥadīth
+- 2026-12-24 · ledger · S3.361.10 — «وهذا أصح كما حكاه الداودي» may be «أصح مما حكاه»; reading taken: Ibn Isḥāq's eight days reported through al-Dāwūdī, with no verdict
+- 2026-12-24 · ledger · S8.86.02 — the print has «قال الحافظ وسعيد بن منصور» with a singular «سننه»; reading taken: the report is Ibn Abī Mulaykah's, with the print's wording noted
+- 2026-12-24 · ledger · S8.86.06 — a word seems to have dropped after «بسند» before al-Nawawī's remark on the chain; reading taken: only that he declared it sound in *al-Khulāṣah*
+- 2026-12-24 · ledger · S8.86.07 — «وأقام أو أقام» (Yaʿlā b. Murrah); reading taken: the narrator's doubt kept as printed
+- 2026-12-24 · ledger · S8.90.08 — the two Shaykhs' reports of Usāmah and Ibn ʿUmar (S8.91.01) break off in the print before the point of the heading; reading taken: not to be completed from the print
+- 2026-12-24 · rewrite · S3.357.09 — the year the adhān was instituted: «والراجح» first year, «وقيل» second; reading taken: both reported, no year tag
+- 2026-12-24 · fix · S 3:361 (S3.361.10) — the reach of «وهذا أصح» before the Ibn Isḥāq report is unclear as printed; reading taken: the report stands as "reported", with no verdict
+- 2026-12-24 · fix · S 3:353 (S3.353.06) — «فأحرقته»: the pronoun may be the man or the house; reading taken: the spark "burned him, or the house"
+- 2026-12-24 · verify · S3.358.03 — it is unclear whether «وكان اللفظ الذي ينادي به بلال» is still al-Ḥāfiẓ's words or the author's; reading taken: not attributed to Ibn Ḥajar, given as Saʿīd b. al-Musayyab's *mursal* report
+- 2026-12-24 · verify · S3.360.09 — the judgement that al-Suhaylī's reconciliation is strained may be al-Ḥāfiẓ's or the author's (the quotation is not closed in the print); reading taken: "has been judged strained", no judge named
