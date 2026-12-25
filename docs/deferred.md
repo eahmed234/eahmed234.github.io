@@ -4326,3 +4326,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.85.08 — «وخالف ذلك في المستدرك» does not say what *al-Mustadrak* has; reading taken: only that he went against it there
 - 2026-12-25 · ledger · S4.98.01 — «أخو عبد الله بن زيد، رأى الأذان» does not say which of the two saw the adhān; reading taken: Ḥurayth is his brother, and "saw the adhān" is not said of Ḥurayth
 - 2026-12-25 · ledger · S9.91.01, S9.92.01 — the report names only «عبد الله», and «فأعطى صاحبه من شعره» does not name the giver; reading taken: as printed, the link with I4.85.05 noted
+- 2026-12-25 · rewrite · I4.85.03, I4.85.04 — what followed his charity to his parents is read two ways; reading taken: the note says only that al-Nasāʾī has a ḥadīth about that charity
+- 2026-12-25 · rewrite · S9.91.01–S9.92.01 — the report names only «عبد الله»; reading taken: not used in the note, which gives the *al-Iṣābah* account only
+- 2026-12-25 · rewrite · I4.85.05 — whose hair he was given; reading taken: the Prophet's ﷺ
