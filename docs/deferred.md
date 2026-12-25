@@ -4007,3 +4007,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S5.475.08–09 — which two of the three are «الأول» and «الثاني» is not stated; reading taken: the two reasons are given without names
 - 2026-12-25 · rewrite · S5.478.10, S5.479.02 — Ibn ʿAbbās's report of three deferred for a year does not name them and stands against the fifty nights of Kaʿb's ḥadīth; reading taken: both reported under Disputes
 - 2026-12-25 · rewrite · S5.476.08 — «وهلاك بذلك» as printed, probably the messenger to Hilāl too; reading taken: the messenger is named for Kaʿb and Murārah only
+- 2026-12-25 · verify · S5.477.08 — who says «فما ظننت أنه يرفع رأسه» (of Hilāl) is not clear; reading taken: "it was not thought", no speaker named
