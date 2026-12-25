@@ -97,6 +97,13 @@ last of those pages has been read; pages left out of the list belong to another 
 3. Their alliances, and their dealings with the Prophet ﷺ in order: war, treaty, delegation, Islam.
 4. How their part in the Sīrah ended.
 
+For Companions grouped by an office or an occasion (the scribes, the envoys, the governors, the first Muslims, the three
+left behind from Tabūk): in the lead, what joins them and how many the books name; then the members, each with what the
+books say of him **in this role** and the link to his note, not his biography; how the Prophet ﷺ chose, instructed or
+judged them; the events and verses they belong to; where the books differ over who counts. A roster may be a list or a
+table. For the wives, the children and the household: the order and number, the disputes over them, and what was
+common to all; what belongs to one of them is in that one's note.
+
 ## place
 
 1. Where it is, as the books place it.
