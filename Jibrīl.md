@@ -55,7 +55,7 @@ Jibrīl showed the Prophet ﷺ the ablution and led him in prayer, and the Proph
 
 ### Makkah
 
-After [[al-Daʿwah al-Sirriyyah wal-Jahriyyah|the first public call]] met with [[Abū Lahab]]'s rebuff, Jibrīl came down, told the Prophet ﷺ to carry out what Allāh had commanded and encouraged him.[^s2.322] Of a threat from [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] the Prophet ﷺ said that had he come near, Jibrīl would have seized him.[^s10.256] With a sound chain from ʿIkrimah it is reported that Jibrīl bent the back of the mocker al-Aswad b. ʿAbd Yaghūth until his chest was bowed.[^s2.460] When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ accepted Islām, Jibrīl is reported to have said that the people of heaven rejoiced.[^s2.375]
+After [[al-Daʿwah al-Sirriyyah wal-Jahriyyah|the first public call]] met with [[Abū Lahab]]'s rebuff, Jibrīl came down, told the Prophet ﷺ to carry out what Allāh had commanded and encouraged him.[^s2.322] Of a threat from [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] the Prophet ﷺ said that had he come near, Jibrīl would have seized him.[^s10.255][^s10.256] With a sound chain from ʿIkrimah it is reported that Jibrīl bent the back of the mocker al-Aswad b. ʿAbd Yaghūth until his chest was bowed.[^s2.460] When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ accepted Islām, Jibrīl is reported to have said that the people of heaven rejoiced.[^s2.375]
 
 Once, when the Prophet ﷺ had gone off grieved, he saw Jibrīl in a cloud at Qarn al-Thaʿālib. Jibrīl told him that Allāh had heard what his people said to him and had sent him the Angel of the Mountains to command as he wished.[^bukh3231] (See [[Riḥlat al-Ṭāʾif]].)
 
@@ -75,7 +75,7 @@ In the campaign of [[Ghazwat Dhī Amr|Dhī Amr]], [[Duʿthūr b. al-Ḥārith|Du
 
 When the Prophet ﷺ returned from [[Ghazwat al-Khandaq|al-Khandaq]], laid down his arms and washed, Jibrīl came to him and told him to march on [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]].[^bukh4122] On the road to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he brought down the verse of the prayer of fear (4:102).[^s5.38] When he brought down [[Sūrat al-Fatḥ]] he congratulated the Prophet ﷺ, and the people then congratulated him.[^s5.59] On the day of [[Ghazwat Ḥunayn|Ḥunayn]] he told him that he had been taught the words that Mūsā was taught on the day the sea was split.[^s5.327] It is said that Jibrīl also called Ḥārithah b. al-Nuʿmān ﵁ one of the hundred who stood firm that day.[^s5.329] At [[Ghazwat Tabūk|Tabūk]], in a report from Anas, Jibrīl told him of the death at [[al-Madīnah al-Munawwarah|Madīnah]] of Muʿāwiyah b. Muʿāwiyah al-Muzanī and cleared the mountains so that he could pray over him.[^s5.456] The report is strong on the sum of its routes, in the verdict of al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]].[^s5.457]
 
-The Prophet ﷺ told [[Ḥassān b. Thābit|Ḥassān]] ﵁ to satirise the polytheists, "and Jibrīl is with you".[^bukh3213] He reported that Jibrīl had told him that [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ had been granted martyrdom and had two wings with which he flies in Paradise.[^s11.108] When [[Saʿd b. Muʿādh]] ﵁ died, Jibrīl asked who the righteous servant was for whom the gates of heaven had opened and the Throne had moved.[^s12.64] When [[Ibrāhīm b. Rasūlillāh|Ibrāhīm]] was born, Jibrīl greeted the Prophet ﷺ as "Abū Ibrāhīm".[^s11.21]
+The Prophet ﷺ told [[Ḥassān b. Thābit|Ḥassān]] ﵁ to satirise the polytheists, "for Jibrīl is with you".[^bukh4124] He reported that Jibrīl had told him that [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ had been granted martyrdom and had two wings with which he flies in Paradise.[^s11.108] When [[Saʿd b. Muʿādh]] ﵁ died, Jibrīl asked who the righteous servant was for whom the gates of heaven had opened and the Throne had moved.[^s12.64] When [[Ibrāhīm b. Rasūlillāh|Ibrāhīm]] was born, Jibrīl greeted the Prophet ﷺ as "Abū Ibrāhīm".[^s11.21]
 
 ### His part in the Prophet's household
 
@@ -121,7 +121,7 @@ The Qurʾān names him in three places: twice in [[Sūrat al-Baqarah]] (2:97–9
 [^bukh2]: *Ṣaḥīḥ al-Bukhārī*, no. 2.
 [^bukh50]: *Ṣaḥīḥ al-Bukhārī*, no. 50.
 [^bukh349]: *Ṣaḥīḥ al-Bukhārī*, no. 349.
-[^bukh3213]: *Ṣaḥīḥ al-Bukhārī*, no. 3213.
+[^bukh4124]: *Ṣaḥīḥ al-Bukhārī*, no. 4124.
 [^bukh3231]: *Ṣaḥīḥ al-Bukhārī*, no. 3231.
 [^bukh3235]: *Ṣaḥīḥ al-Bukhārī*, no. 3235.
 [^bukh3329]: *Ṣaḥīḥ al-Bukhārī*, no. 3329.
@@ -193,6 +193,7 @@ The Qurʾān names him in three places: twice in [[Sūrat al-Baqarah]] (2:97–9
 [^s6.60]: *Subul al-Hudā*, 6:60.
 [^s8.451]: *Subul al-Hudā*, 8:451.
 [^s8.458]: *Subul al-Hudā*, 8:458.
+[^s10.255]: *Subul al-Hudā*, 10:255.
 [^s10.256]: *Subul al-Hudā*, 10:256.
 [^s11.21]: *Subul al-Hudā*, 11:21.
 [^s11.108]: *Subul al-Hudā*, 11:108.
