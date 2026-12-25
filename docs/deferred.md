@@ -4429,3 +4429,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S5.48.02 — an «ʿAbdullāh b. Abī Umayyah», no nasab, among Muslims who had entered Makkah at al-Ḥudaybiyah, before the subject's Islam; reading taken: not identified with him, left out
 - 2026-12-25 · rewrite · S2.340 — the print has «عبد الله بن أبي أميمة»; reading taken: the subject (lineage and mother match)
 - 2026-12-25 · rewrite · I8.163.04 — which ʿAbdullāh was the father of ʿAbdullāh b. ʿAbdillāh (Umm Salamah's nephew) if she had two brothers so named; reading taken: called her nephew, not the subject's son
+- 2026-12-25 · verify · S5.389.02 — «رمي في الحصن»: shot "at" or "in" the fortress, the page does not say from where; reading taken: "shot at the fortress"
