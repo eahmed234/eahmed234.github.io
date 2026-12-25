@@ -37,7 +37,7 @@ His brother was also present at Badr. Ibn Isḥāq and [[al-Wāqidī]] are repor
 
 In the account of [[Mūsā b. ʿUqbah]], from al-Zuhrī from ʿUrwah, eight of the Anṣār were at the first meeting at [[Bayʿat al-ʿAqabah al-Ūlā|al-ʿAqabah]], Abū al-Haytham among them.[^s3.195] As Mālik b. al-Tayyihān he is also named among the twelve of the pledge made before war was enjoined.[^s3.197]
 
-At the [[Bayʿat al-ʿAqabah al-Thāniyah|later pledge]], while [[al-Barāʾ b. Maʿrūr]] was speaking, Abū al-Haytham cut in: "O Messenger of Allāh, there are ropes between us and the men, and we are going to cut them" (meaning the Jews), "so might it be that, if we do that, and then Allāh gives you the upper hand, you will return to your people and leave us?" The Prophet ﷺ smiled and answered that his covenant was their covenant and his sanctity their sanctity: "I am of you and you are of me; I fight whom you fight and make peace with whom you make peace."[^s3.204]
+At the [[Bayʿat al-ʿAqabah al-Thāniyah|later pledge]], while [[al-Barāʾ b. Maʿrūr]] was speaking, Abū al-Haytham cut in: "O Messenger of Allāh, there are ropes between us and the men, and we are going to cut them" (meaning the Jews), "so might it be that, if we do that, and then Allāh gives you the upper hand, you will return to your people and leave us?" The Prophet ﷺ smiled and said: "Rather, the blood the blood, and the demolition the demolition" (meaning: my covenant is your covenant and my sanctity your sanctity). "I am of you and you are of me; I fight whom you fight and make peace with whom you make peace."[^s3.204]
 
 Banū ʿAbd al-Ashhal said that Abū al-Haytham was the first to strike the Prophet's ﷺ hand in pledge, while [[Banū al-Najjār]] claimed this for [[Asʿad b. Zurārah|Abū Umāmah Asʿad b. Zurārah]]; in the report of [[Kaʿb b. Mālik]] the first was al-Barāʾ b. Maʿrūr.[^s3.206] He is also reported to have been the first to give the pledge.[^i7.365]
 
@@ -45,7 +45,7 @@ He is named with [[Usayd b. Ḥuḍayr]] as *naqīb* of Banū ʿAbd al-Ashhal.[^
 
 ## In Madīnah
 
-The Prophet ﷺ made him the brother of [[ʿUthmān b. Maẓʿūn]] ﵁.[^i7.365] In a list of the pairs of [[al-Muʾākhāh|the fraternity]], ʿUthmān's brother is al-ʿAbbās b. ʿUbādah b. Naḍlah, and Sunayd has Abū al-Haytham in [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]]'s place.[^s3.366] He was present at all the battles.[^i7.365]
+The Prophet ﷺ made him the brother of [[ʿUthmān b. Maẓʿūn]] ﵁.[^i7.365] In a list of the pairs of [[al-Muʾākhāh|the fraternity]], ʿUthmān's brother is al-ʿAbbās b. ʿUbādah b. Naḍlah, and Sunayd has Abū al-Haytham in al-ʿAbbās's place.[^s3.366] He was present at all the battles.[^i7.365]
 
 He had a well called Jāsim, at Rātij, from which the Prophet ﷺ drank.[^s7.225] Al-Haytham b. Naṣr al-Aslamī, who served the Prophet ﷺ, used to bring him its good water.[^s7.221]
 
