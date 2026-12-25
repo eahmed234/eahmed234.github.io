@@ -3969,3 +3969,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sariyyat Abī Salamah ilā Qaṭan
 - 2026-12-25 · rewrite · S6.34.04 — «إن دارنا لعبيدة من يثرب» looks misprinted; reading taken: their land was far from Yathrib
 - 2026-12-25 · rewrite · S6.34.06 — «فتفرون بأنفسكم» may be a misprint for «فتغررون»; reading taken: they would be exposing themselves
+- 2026-12-25 · verify · S6.34.20 — Masʿūd b. ʿUrwah is reported killed, though the narrative says the parties returned safe and met no one; reading taken: the death is given as the report of Abū ʿUmar and Abū ʿUbaydah
+- 2026-12-25 · verify · S11.187.15 — Abū ʿUmar's year 3 for Abū Salamah's death cannot stand with an expedition in al-Muḥarram of year 4; reading taken: year 4 as *Subul* states, Abū ʿUmar's year reported beside it, `4-ah` kept
