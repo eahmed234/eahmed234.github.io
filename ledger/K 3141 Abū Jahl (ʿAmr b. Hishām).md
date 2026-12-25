@@ -2,7 +2,7 @@
 
 - pages read: Ṣaḥīḥ al-Bukhārī no. 3141 (4:91-92)
 - taḥqīq: none
-- feeds: Abū Jahl (ʿAmr b. Hishām)
+- feeds: Abū Jahl (ʿAmr b. Hishām), Muʿādh b. ʿAfrāʾ
 - skipped: the isnād, except for the narrator
 - unsettled: whether the sentence awarding the spoils (K3141.11) is part of the Prophet's ﷺ words or the narrator's
 
