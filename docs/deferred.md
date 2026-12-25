@@ -3417,3 +3417,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.105.05 — «عبد الله بن عتيق» with Abū Hurayrah; reading taken: name as printed
 - 2026-12-24 · ledger · S7.107.01 — «ابتهر … أي عسى», a likely misprint; reading taken: not to be used
 - 2026-12-24 · ledger · S7.110.01 — no collector named after «وروى»; reading taken: passive, none named
+- 2026-12-24 · ledger · S7.111.03 — the text prints «حبشي», the *gharīb* (7:118) «جبشي»; reading taken: Ḥubshī, as in the text
+- 2026-12-24 · ledger · S7.112.04 — «فقالت: أمها» is awkward (her mother as speaker?); reading taken: as printed
+- 2026-12-24 · ledger · S7.113.02 — whose shoulder and words in Ziyād b. Sabrah's report («قومك»); reading taken: as printed, Ziyād addressed
+- 2026-12-24 · ledger · S7.114.02 — «فأتني أزيهر أزيهر» garbled; reading taken: left unrendered, no name given to the man
+- 2026-12-24 · ledger · S7.114.05 — «غالب», perhaps «غال»; reading taken: left unrendered
+- 2026-12-24 · ledger · S7.117.05 — «أبي ابن ليلى» and unglossed «زبيبته»; reading taken: both as printed
+- 2026-12-24 · ledger · S7.117.06 — «إنما أن بشر», evidently «أنا»; reading taken: "I am only a human being"
+- 2026-12-24 · ledger · S7.119.02 — how «أم حس» is to be read; reading taken: only the gloss on *ḥiss*
+- 2026-12-24 · ledger · S7.123.09 — Anas's report breaks off at «فقيل»; reading taken: not to be used beyond that
+- 2026-12-24 · ledger · S7.124.03 — a gap in the chain after «عن»; reading taken: Ibn Masʿūd and an unnamed other
