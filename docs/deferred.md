@@ -4190,3 +4190,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S7.394.06 — the saying of «ابن الخطاب» is garbled; reading taken: not for use
 - 2026-12-25 · ledger · S7.397.11 — «غير منجد», probably «غير متجه»; reading taken: the claim that he rode Lizāz at Badr does not hold
 - 2026-12-25 · ledger · S7.400.07 — the report on Mandūb is missing after its chain; reading taken: only the name and who narrated
+- 2026-12-25 · ledger · S7.403.09 — «القدسي» and «رأيت أسنانها» look misprinted; reading taken: name kept as printed, the clause on the teeth left out
+- 2026-12-25 · ledger · S7.404.01 — «فروة بن نعامة»; reading taken: as printed
+- 2026-12-25 · ledger · S7.404.02 — «ابن أبي حميد الساعدي», elsewhere Abū Ḥumayd; reading taken: as printed
+- 2026-12-25 · ledger · S7.406.07 — referent of «وهو عفير المتقدم» unclear; reading taken: no referent supplied
+- 2026-12-25 · ledger · S7.407.01 — «روى ابن مسعود عن معاوية», probably Ibn Saʿd; reading taken: no collector named in the English
+- 2026-12-25 · ledger · S7.407.02 — sentence on the forty-five camels is disordered; reading taken: as printed, not for use without care
+- 2026-12-25 · ledger · S7.407.06 — «العيرنون» evidently «العرنيون»; reading taken: the ʿUraniyyūn
+- 2026-12-25 · ledger · S7.409.07 — «ما أجاء به»; reading taken: "what he had come with"
+- 2026-12-25 · ledger · S7.409.08 — «سهريا … سهرة بن حيدان» look misprinted; reading taken: as printed
+- 2026-12-25 · ledger · S7.412.05 — ten milch animals stated, nine listed; reading taken: both as printed
+- 2026-12-25 · ledger · S7.414.09 — which ḥadīths «أسانيد هذه الأحاديث ضعيفة» covers; reading taken: said without widening, placed after the two white-rooster reports
+- 2026-12-25 · ledger · S11.419.11 — «عمرو بن عمرو الجذامي» where 11:421 has Farwah b. ʿAmr; reading taken: as printed
+- 2026-12-25 · ledger · S11.420.03 — «صاحب بلغة», evidently «بغلة»; reading taken: the mule
+- 2026-12-25 · ledger · S11.420.07 — which donkey was grey and died at the Farewell Pilgrimage; reading taken: left open
