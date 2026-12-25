@@ -32,9 +32,9 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:69
 
 ## Name and family
 
-He was ʿAbdullāh b. Abī Rabīʿah b. al-Mughīrah b. ʿAbdullāh b. ʿUmar b. Makhzūm. His father's name was ʿAmr, or, it is said, Ḥudhayfah, and he was nicknamed Dhū al-Rumḥayn. ʿAbdullāh's kunyah was Abū ʿAbd al-Raḥmān. He had been called Bujayr, and the Prophet ﷺ changed his name.[^i4.69] Ibn al-Zibaʿrā praised his generosity in verse, calling him "Bujayr son of Dhū al-Rumḥayn".[^i4.70]
+He was ʿAbdullāh b. Abī Rabīʿah b. al-Mughīrah b. ʿAbdullāh b. ʿUmar b. Makhzūm. His father's name was ʿAmr, or, it is said, Ḥudhayfah, and he was nicknamed Dhū al-Rumḥayn. ʿAbdullāh's kunyah was Abū ʿAbd al-Raḥmān. He had been called Bujayr, and the Prophet ﷺ changed his name.[^i4.69] [[ʿAbdullāh b. al-Zibaʿrā|Ibn al-Zibaʿrā]] praised his generosity in verse, calling him "Bujayr son of Dhū al-Rumḥayn".[^i4.70]
 
-His mother was Asmāʾ bint Makhramah,[^i4.69] whose name also appears as Asmāʾ bint Mukharribah b. Jandal, of the line of Nahshal b. Dārim.[^s11.369] [[ʿAyyāsh b. Abī Rabīʿah|ʿAyyāsh]] ﵁ was his full brother,[^i4.69][^s11.369] and [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] was his brother through his mother.[^i4.70] He was the father of the well-known poet ʿUmar b. ʿAbdullāh b. Abī Rabīʿah.[^i4.69]
+His mother was Asmāʾ bint Makhramah,[^i4.69] whose name also appears as Asmāʾ bint Mukharribah b. Jandal b. Ubayr b. Nahshal b. Dārim, known as Umm al-Julās.[^s11.369] [[ʿAyyāsh b. Abī Rabīʿah|ʿAyyāsh]] ﵁ was his full brother,[^i4.69][^s11.369] and [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] was his brother through his mother.[^i4.70] He was the father of the well-known poet ʿUmar b. ʿAbdullāh b. Abī Rabīʿah.[^i4.69]
 
 ## Envoy and opponent
 
@@ -44,9 +44,9 @@ Also after Badr, he went with [[ʿIkrimah b. Abī Jahl]], [[al-Ḥārith b. Hish
 
 ## Islam
 
-It is said that [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ warned the men of the consultation (*ahl al-shūrā*) not to differ, or [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] would come upon them from al-Shām and ʿAbdullāh b. Abī Rabīʿah from al-Yaman, and would not see any merit in their precedence; and that this affair was not fit for the *ṭulaqāʾ* (those set free at the Conquest) or their sons. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] infers from this that ʿAbdullāh was one of those who accepted Islam at the Conquest, and holds that this is also stated explicitly.[^i4.70]
+It is said that [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ warned the men of the consultation (*ahl al-shūrā*) not to differ, or [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] would come upon them from al-Shām and ʿAbdullāh b. Abī Rabīʿah from al-Yaman, and would not see any merit in their precedence; and that this affair was not fit for the *ṭulaqāʾ* (those set free) or their sons. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] infers from this that ʿAbdullāh was one of those who accepted Islam at the Conquest, and holds that this is also stated explicitly.[^i4.70]
 
-Al-Ḥārith b. Hishām related that when the Prophet ﷺ entered Makkah, he and ʿAbdullāh went into the house of [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]] ﵂, and the Prophet ﷺ upheld the protection she gave. They stayed two days and then returned to their homes, where no one troubled them, though they feared ʿUmar.[^s5.249] It is also said that ʿAbdullāh was the one to whom Umm Hāniʾ gave protection.[^i4.70]
+Al-Ḥārith b. Hishām related that when the Prophet ﷺ entered Makkah, he and ʿAbdullāh went into the house of [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]] ﵂, and the Prophet ﷺ upheld the protection she gave. They stayed two days and then returned to their homes, where no one troubled them, though they feared ʿUmar.[^s5.249] It is said that ʿAbdullāh was the one to whom Umm Hāniʾ gave protection.[^i4.70]
 
 ## The loan
 
@@ -62,7 +62,7 @@ He remained governor until he came to support [[ʿUthmān b. ʿAffān|ʿUthmān]
 
 ## Disputed points
 
-**His companion on the mission to al-Ḥabashah.** [[Ibn Isḥāq]] names ʿAbdullāh as ʿAmr's companion on the earlier journey to al-Najāshī. Others hold that the sound view is that ʿAmr's companion then was ʿUmārah, and that ʿAbdullāh went with him after Badr.[^s2.395]
+**His companion on the mission to al-Najāshī.** [[Ibn Isḥāq]] names ʿAbdullāh as ʿAmr's companion on the earlier journey to al-Najāshī. Others hold that the sound view is that ʿAmr's companion then was ʿUmārah, and that ʿAbdullāh went with him after Badr.[^s2.395]
 
 **The report of the loan.** It comes through Ismāʿīl b. Ibrāhīm, from his father, from his grandfather ʿAbdullāh. Al-Bukhārī did not know whether this Ibrāhīm had heard from his father. Abū Ḥātim judged the report *mursal* (broken) between the two, but Ibn Ḥajar questions so decisive a judgement.[^i4.70]
 
