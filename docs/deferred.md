@@ -1,5 +1,21 @@
 # Deferred points
 
+## Silāḥ al-Nabī
+- 2026-12-25 · ledger · S7.362.05 — «من السيوف» said of a bow; reading taken: listed as the fourth bow, "others left it out"
+- 2026-12-25 · ledger · S7.363.01 — «قبضة قوس» under the ornament of the swords; reading taken: bow, as printed
+- 2026-12-25 · ledger · S7.363.02, S7.363.04 — «نصل» of silver may be «نعل» (chape); reading taken: blade, as printed
+- 2026-12-25 · ledger · S7.363.03 — «بريدة القصري» looks misprinted; reading taken: kept as printed
+- 2026-12-25 · ledger · S7.363.07 — «لأبي [قثم]» "meaning his father"; reading taken: Abū [Qutham], as printed
+- 2026-12-25 · ledger · S7.363.09 — «للقاضي ابن منبه» looks misprinted; reading taken: no personal name given to that owner
+- 2026-12-25 · ledger · S7.364.13 — «فوهبها خالد» and how al-Ṣamṣāmah reached the Prophet ﷺ; reading taken: ʿAmr gave it to Khālid, nothing further
+- 2026-12-25 · ledger · S7.364.14 — al-Laḥīf counted as a sword with no description; reading taken: the name only
+- 2026-12-25 · ledger · S7.364.16 — «القيعة», probably «القبيعة»; reading taken: as printed
+- 2026-12-25 · ledger · S7.367.01 — «فصلى عليه» after throwing the whip, perhaps «إليه»; reading taken: "upon it", as printed
+- 2026-12-25 · ledger · S7.370.09 — «ابن داود», probably Abū Dāwūd; reading taken: narrator of the collection not named
+- 2026-12-25 · ledger · S7.372.02 — «يقول: هاهنا أمرك» may be a question; reading taken: a statement
+- 2026-12-25 · ledger · S7.372.13 — «ليس أرى», probably «ليتني أرى»; reading taken: left unrendered
+- 2026-12-25 · ledger · S7.373.05 — «أراهم»/«رأيتهم», probably «رايتهم»; reading taken: left unrendered
+
 ## Nuzūl Āyat al-Tayammum
 - 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag
 - 2026-12-25 · rewrite · alias "The Lost Necklace" — no cited page gives it as a name of the verse or episode; reading taken: alias removed
