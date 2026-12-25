@@ -3657,3 +3657,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.293.03 — «فصلى ما رأى أن عليه ركعتين» is unclear; reading taken: clause not rendered
 - 2026-12-24 · ledger · S8.296.11 — the person shifts in «فناداني ارجع: فرجع»; reading taken: as printed
 - 2026-12-24 · ledger · S8.299.09 — «ساكعا» may be a misprint, though the author glosses it; reading taken: as printed
+- 2026-12-24 · verify · S8.274.06 — the report is «عن شعبة … رضي الله تعالى عنه», a Companion's formula on a name that may be a misprint; reading taken: no narrator named
+- 2026-12-24 · verify · S8.279.02, S8.284.04 — «ليل التمام» / «ليلة التمام» is not glossed on the page (longest night, full-moon night or the whole night); reading taken: "the night of *al-tamām*"
