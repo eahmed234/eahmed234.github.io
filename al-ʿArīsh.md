@@ -39,7 +39,7 @@ He came out of the shelter in armour and urged the people to fight.[^s4.44] He a
 
 ## After the rout
 
-When the enemy had been routed, the Messenger of Allāh ﷺ returned to the shelter girded with his sword. A group of the [[al-Anṣār|Anṣār]] guarded him for fear that the enemy would return,[^s4.48] and Saʿd b. Muʿādh stood at its door, also girded with his sword.[^s4.49] As the Muslims took captives, the Prophet ﷺ saw in Saʿd's face that he disliked what they were doing, and remarked on it. Saʿd agreed: this was the first blow that Allāh had struck the people of *shirk*, and great slaughter was dearer to him than sparing men.[^s4.53]
+When the enemy had been routed, the Messenger of Allāh ﷺ returned to the shelter girded with his sword. A group of the [[al-Anṣār|Anṣār]] guarded him[^s4.48] for fear that the enemy would return, and Saʿd b. Muʿādh stood at its door, also girded with his sword.[^s4.49] As the Muslims took captives, the Prophet ﷺ saw in Saʿd's face that he disliked what they were doing, and remarked on it. Saʿd agreed: this was the first blow that Allāh had struck the people of *shirk*, and great slaughter was dearer to him than sparing men.[^s4.53]
 
 ## References
 
