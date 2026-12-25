@@ -15,6 +15,10 @@
 - 2026-12-25 · ledger · S7.372.02 — «يقول: هاهنا أمرك» may be a question; reading taken: a statement
 - 2026-12-25 · ledger · S7.372.13 — «ليس أرى», probably «ليتني أرى»; reading taken: left unrendered
 - 2026-12-25 · ledger · S7.373.05 — «أراهم»/«رأيتهم», probably «رايتهم»; reading taken: left unrendered
+- 2026-12-25 · rewrite · S7.364.13 — who gave al-Ṣamṣāmah to Khālid; reading taken: "was given to Khālid", no giver named
+- 2026-12-25 · rewrite · S7.372.10 — «عون بن مالك» in the Tabūk report, «عوف» at S7.366.11; reading taken: ʿAwn, as printed
+- 2026-12-25 · rewrite · S7.372.12 — «فأشار إلى عمران» is garbled; reading taken: only that the father of Ṣafwān put his head into the tent, no signal mentioned
+- 2026-12-25 · rewrite · S7.373.05 — the garbled wording of Muʿāwiyah's letter; reading taken: a people the enemy would not overcome, "in connection with" a man of Bakr b. Wāʾil
 
 ## Nuzūl Āyat al-Tayammum
 - 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag
