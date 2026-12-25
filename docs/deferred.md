@@ -2403,6 +2403,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I4.639.07 — the man ʿUyaynah gave allegiance to in the apostasy is printed «طلحة», perhaps Ṭulayḥah; reading taken: Ṭalḥah, as printed, unlinked
 - 2026-12-24 · verify · S7.25.01 — a «روي» report names the man of "bad son of his clan" as «مخرق بن نوفل» (perhaps Makhramah b. Nawfal); reading taken: given in Arabic as printed, as a reported identification, unlinked
 - 2026-12-24 · verify · S6.212 — whether «إحدى عشرة امرأة وثلاثين صبيا» leaves the eleven men standing; reading taken: the second figure given without "besides"
+- 2026-12-24 · fix · I 4:639 (I4.639.04) — the print does not mark whether «ولم يصح له رواية» is still Ibn al-Sakan's speech; reading taken: given as Ibn al-Sakan's judgement
 - 2026-12-24 · fix · I 8:14 (I8.014.06) — Abū Nuʿaym's «وعاشت إلى أوائل سنة أربع وعشرين» would, if a misprint for seventy-four, put her death in a later year than B 12:224's 73; the print (24) cannot be reported as a rival; reading taken: the note keeps 73
 
 ## Rabīʿah b. al-Ḥārith

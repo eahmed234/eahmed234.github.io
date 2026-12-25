@@ -76,6 +76,8 @@ In Muḥarram of year 9, after [[Banū Tamīm]] had resisted the collection of *
 
 ʿĀʾishah ﵂ related that a man asked to come in and the Prophet ﷺ said, "What a bad son of his clan!", yet spoke gently to him when he entered. He explained that the worst people in rank before Allāh on the Day of Resurrection are those whom others leave alone for fear of their coarseness.[^s7.25] Ibn Baṭṭāl, al-Qāḍī ʿIyāḍ, al-Qurṭubī and al-Nawawī held that the man was ʿUyaynah. In al-Qāḍī's view, ʿUyaynah had either not yet accepted Islam or was not sincere in it, so the remark was not backbiting.[^s7.25][^s7.26] It is also reported that the man was «مخرق بن نوفل».[^s7.25]
 
+In a report of [[Khabbāb b. al-Aratt]] ﵁, ʿUyaynah and al-Aqraʿ b. Ḥābis found the Prophet ﷺ sitting with Ṣuhayb, Bilāl, ʿAmmār, Khabbāb and other weak believers, scorned them, and asked him to send them away whenever the two of them came; he agreed, and had called for a sheet and for ʿAlī ﵁ to write this down when [[Jibrīl]] ﵊ brought down {Do not drive away those who call upon their Lord morning and evening, seeking His face} (al-Anʿām 52).[^b8.517] In the same report, {and do not obey him whose heart We have made heedless of Our remembrance} (al-Kahf 28) refers to ʿUyaynah and al-Aqraʿ.[^b8.518] In a report of Saʿd, the verse of al-Anʿām came down about six people, himself among them, when Quraysh asked for them to be driven away.[^b8.518]
+
 ## After the Prophet ﷺ
 
 In the time of Abū Bakr ﵁ he apostatised, inclined to Ṭalḥah and gave him allegiance, and then returned to Islam.[^i4.639] He fought during his apostasy, and after returning took part in some of the conquests in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^s7.26]
@@ -90,11 +92,11 @@ He once boasted to [[ʿAbdullāh b. Masʿūd]] ﵁ that he was the son of proud 
 
 ## Narration
 
-No narration from him is sound.[^i4.639] Ibn al-Sakan reported from him a ḥadīth that Mūsā ﵊ hired himself out in return for his chastity and his food;[^i4.639] the chain of Ibn Mājah's narration of it has been judged weak.[^i4.639n]
+In Ibn al-Sakan's judgement, no narration from him is sound.[^i4.639] Ibn al-Sakan reported from him a ḥadīth that Mūsā ﵊ hired himself out in return for his chastity and his food;[^i4.639] the chain of Ibn Mājah's narration of it has been judged weak.[^i4.639n]
 
 ## Disputed points
 
-On the raid on the milch camels, a report of Salamah in Muslim names ʿUyaynah's son ʿAbd al-Raḥmān as the raider, while his report in al-Ṭabarānī names ʿUyaynah, as does Ibn ʿUqbah, who calls him ʿUyaynah b. Badr.[^s5.107] As for Ḥabīb, Ibn Isḥāq says that [[Abū Qatādah al-Anṣārī|Abū Qatādah]] killed him, and al-Wāqidī and Ibn Saʿd that it was [[al-Miqdād b. ʿAmr]].[^s5.99]
+On the raid on the milch camels, a report of Salamah in Muslim names ʿUyaynah's son ʿAbd al-Raḥmān as the raider, while his report in al-Ṭabarānī names ʿUyaynah, as does Ibn ʿUqbah, who calls him ʿUyaynah b. Badr.[^s5.107] The reports have been judged not to conflict, since ʿUyaynah and his son were both leaders among the raiders and both were present.[^s5.107] As for Ḥabīb, Ibn Isḥāq says that [[Abū Qatādah al-Anṣārī|Abū Qatādah]] killed him, and al-Wāqidī and Ibn Saʿd that it was [[al-Miqdād b. ʿAmr]].[^s5.99]
 
 Al-Shāfiʿī states in *al-Umm* that ʿUmar had ʿUyaynah killed for apostasy. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] found this in no other author and remarked that, if it were sound, ʿUyaynah should not be counted among the Companions; he thought it possible that ʿUmar ordered him killed, that ʿUyaynah hastened back to Islam and was spared, and that he lived into the caliphate of ʿUthmān.[^i4.641]
 
@@ -140,3 +142,5 @@ Al-Shāfiʿī states in *al-Umm* that ʿUmar had ʿUyaynah killed for apostasy. 
 [^bukh4642]: *Ṣaḥīḥ al-Bukhārī*, no. 4642.
 [^bukh7286]: *Ṣaḥīḥ al-Bukhārī*, no. 7286.
 [^b10.398]: *al-Bidāyah wa-l-Nihāyah*, 10:398.
+[^b8.517]: *al-Bidāyah wa-l-Nihāyah*, 8:517, from Ibn Mājah.
+[^b8.518]: *al-Bidāyah wa-l-Nihāyah*, 8:518, from Ibn Mājah.
