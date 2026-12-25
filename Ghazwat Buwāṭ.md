@@ -34,6 +34,8 @@ Ghazwat Buwāṭ was an expedition led in person by the Messenger of Allāh ﷺ 
 
 The Prophet ﷺ went out with two hundred of the Muhājirūn, intercepting a caravan of Quraysh. In the caravan were [[Umayyah b. Khalaf]], a hundred men of Quraysh and two thousand five hundred camels.[^s4.15] His white banner was carried by [[Saʿd b. Abī Waqqāṣ]] ﵁.[^s4.15]
 
+On this expedition of Baṭn Buwāṭ the Prophet ﷺ was seeking al-Majdī b. ʿAmr al-Juhanī. Five, six or seven of the men with him took turns on a single camel.[^musl3009]
+
 He reached Buwāṭ, met no fighting, and returned to Madīnah.[^s4.15][^s4.14]
 
 ## The place
@@ -50,7 +52,9 @@ Al-Ṣāliḥī adds a point from *al-Rawḍ*. Ibn Hishām mentions al-Sāʾib b
 
 ## References
 
-1. *Subul al-Hudā wa-l-Rashād fī Sīrat Khayr al-ʿIbād*, al-Ṣāliḥī al-Shāmī. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993. Vol. 4, pp. 14–15.
+1. *Ṣaḥīḥ Muslim*, Muslim b. al-Ḥajjāj (ed. Muḥammad Fuʾād ʿAbd al-Bāqī). No. 3009.
+2. *Subul al-Hudā wa-l-Rashād fī Sīrat Khayr al-ʿIbād*, al-Ṣāliḥī al-Shāmī. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993. Vol. 4, pp. 14–15.
 
+[^musl3009]: *Ṣaḥīḥ Muslim*, no. 3009.
 [^s4.14]: *Subul al-Hudā*, 4:14, where «لم يلق كيدا» is glossed «أي حربا».
 [^s4.15]: *Subul al-Hudā*, 4:15.
