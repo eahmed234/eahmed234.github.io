@@ -44,9 +44,9 @@ His daughter Ṣafiyyah bint Shaybah ﵂ was a Companion.[^i3.299] His son Muṣ
 
 ## The key of the Kaʿbah
 
-On entering [[Makkah al-Mukarramah|Makkah]] at [[Fatḥ Makkah|the Conquest]], the Prophet ﷺ called Shaybah for the key of the Kaʿbah. He delayed, and the Prophet ﷺ told [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to go with him; then he brought it.[^s5.237]
+At [[Fatḥ Makkah|the Conquest]] the Prophet ﷺ, having finished his circuit of the Kaʿbah, sent Bilāl to [[ʿUthmān b. Ṭalḥah]] ﵁ for its key; ʿUthmān got it from his mother and took it to the Prophet ﷺ.[^s5.237] In another report, when the Prophet ﷺ entered [[Makkah al-Mukarramah|Makkah]] it was Shaybah whom he called for the key. Shaybah delayed, and the Prophet ﷺ told [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to go with him; then he brought it.[^s5.237]
 
-According to one report, the Prophet ﷺ called Shaybah, gave him the key and said: "Take this; you are Allāh's trustee over His House."[^i3.299] Muṣʿab al-Zubayrī related that he gave it to Shaybah and [[ʿUthmān b. Ṭalḥah]] ﵁ together, saying: "Take it, sons of Abū Ṭalḥah, for ever and as an inheritance of old; none will take it from you but a wrongdoer."[^i3.299] Al-Wāqidī held that the Prophet ﷺ gave it to ʿUthmān, who held the custodianship until he died; Shaybah then held it, and it continued among his descendants.[^i3.299] It was still among his sons and house in [[Ibn Kathīr]]'s day.[^b11.603]
+According to one report, the Prophet ﷺ called Shaybah, gave him the key and said: "Take this; you are Allāh's trustee over His House."[^i3.299] Muṣʿab al-Zubayrī related that he gave it to Shaybah and ʿUthmān b. Ṭalḥah together, saying: "Take it, sons of Abū Ṭalḥah, for ever and as an inheritance of old; none will take it from you but a wrongdoer."[^i3.299] Al-Wāqidī held that the Prophet ﷺ gave it to ʿUthmān, who held the custodianship until he died; Shaybah then held it, and it continued among his descendants.[^i3.299] It was still among his sons and house in [[Ibn Kathīr]]'s day.[^b11.603]
 
 ## Ḥunayn
 
@@ -95,7 +95,7 @@ He died in the year 59.[^i3.300] He had lived into the caliphate of Yazīd b. Mu
 [^i3.299]: *al-Iṣābah*, no. 3964 (3:299), with reports from Ibn al-Sakan, Ibn Saʿd and others; Ibn Saʿd's report of the key is through an unnamed man of Madīnah.
 [^i3.300]: *al-Iṣābah*, no. 3964 (3:300), with reports from ʿUrwah, Yaʿqūb b. Sufyān, Khalīfah and Ibn Saʿd.
 [^s1.167]: *Subul al-Hudā*, 1:167.
-[^s5.237]: *Subul al-Hudā*, 5:237, from Ibn Abī Shaybah with a good chain.
+[^s5.237]: *Subul al-Hudā*, 5:237; the report of the call to Shaybah is from Ibn Abī Shaybah with a good chain.
 [^s5.320]: *Subul al-Hudā*, 5:320, from Ibn Saʿd, al-Ṭabarānī, al-Bayhaqī and others.
 [^s5.321]: *Subul al-Hudā*, 5:321.
 [^s5.324]: *Subul al-Hudā*, 5:324, from al-Baghawī, al-Bayhaqī and others.
