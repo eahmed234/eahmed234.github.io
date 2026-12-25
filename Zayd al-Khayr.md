@@ -41,7 +41,7 @@ The [[ʿĀm al-Wufūd|delegation]] of Ṭayyiʾ numbered fifteen men, among them
 
 The Prophet ﷺ said of him: "No man of the Arabs has been spoken of to me but that I found him less than what had been said of him, except Zayd al-Khayl, for not all that is in him had been conveyed."[^s6.358] In another wording he said to Zayd: "No one was described to me in the Jāhiliyyah whom I then saw in Islam but I found him less than the description, except you."[^i2.514] He named him Zayd al-Khayr, granted him Fayd and some lands, and wrote him a document for the grant.[^s6.358] Fayd is the name of a place.[^s6.360]
 
-According to a report graded as rejected (*munkar*), from [[ʿAbdullāh b. Masʿūd]], Zayd arrived as a rider who had travelled to ask about two matters: the sign of Allāh in one for whom He wills good and in one for whom He does not. When he gave his name as Zayd al-Khayl, the Prophet ﷺ said, "Rather, you are Zayd al-Khayr." He then asked Zayd how he was that morning, and Zayd answered that he loved good, its people and those who did it, was certain of its reward when he did it, and longed for any of it that escaped him. The Prophet ﷺ told him that this was Allāh's sign in one for whom He wills good.[^s6.359][^s6.359b]
+According to a report graded as rejected (*munkar*), from [[ʿAbdullāh b. Masʿūd]], Zayd arrived as a rider who had travelled to ask about two matters: the sign of Allāh in one whom He wills and His sign in one whom He does not. When he gave his name as Zayd al-Khayl, the Prophet ﷺ said, "Rather, you are Zayd al-Khayr." He then asked Zayd how he was that morning, and Zayd answered that he loved good, its people and those who did it, was certain of its reward when he did it, and longed for any of it that escaped him. The Prophet ﷺ told him that this was Allāh's sign in one whom He wills and His sign in one whom He does not.[^s6.359][^s6.359b]
 
 ## The gold from Yemen
 
@@ -59,7 +59,7 @@ His son Ḥurayth is named among the messengers of the Prophet ﷺ, sent to Yu�
 
 [[Ibn Isḥāq]], [[al-Wāqidī]] and [[Ibn Saʿd]] held that Zayd died in the lifetime of the Prophet ﷺ.[^s6.359] Abū ʿUmar gave two views: that he died on his way back from the Prophet ﷺ and, as it is said, that he died in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i2.514] Wathīmah quoted verses of Zayd's on the Riddah, which he sent to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged that this, if established, shows that Zayd died after the Prophet ﷺ.[^i2.515]
 
-Ibn Ḥajar also ascribed to Ibn al-Jawzī's *al-Talqīḥ* the listing of Zayd among those given from the spoils of [[Ghazwat Ḥunayn|Ḥunayn]] to win their hearts; [[al-Ṣāliḥī]] did not find him in two copies of that work.[^s5.397]
+Ibn Ḥajar ascribed to Ibn al-Jawzī's *al-Talqīḥ* the listing of Zayd among those given from the spoils of [[Ghazwat Ḥunayn|Ḥunayn]] to win their hearts; [[al-Ṣāliḥī]] did not find him in two copies of that work.[^s5.397]
 
 No ḥadīth is narrated from him.[^i2.513]
 
