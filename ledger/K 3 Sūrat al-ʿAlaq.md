@@ -79,3 +79,17 @@ Then Allāh sent down — "we do not know whether this is in Abū Hurayrah's ḥ
 ### M2797.07 · matn · via
 > وزاد ابن عبد الأعلى: فليدع ناديه. يعني قومه.
 Ibn ʿAbd al-Aʿlā added: "So let him call his council" means his people.
+
+## Added at verification (M 160, M 578)
+
+### M160.03 · matn · via
+> كان أول ما بدئ به رسول الله صلى الله عليه وآله وسلم من الوحي الرؤيا الصادقة في النوم.
+ʿĀʾishah: the first of the revelation with which the Messenger of Allāh ﷺ was begun was the true dream in sleep.
+
+### M160.04 · taḥqīq · plain
+> [٩٦/العلق/ الآية-١ - ٥]
+The edition's bracketed reference: sūrah 96, al-ʿAlaq, verses 1–5.
+
+### M578.01 · matn · via
+> سجدنا مع النبي صلى الله عليه وآله وسلم في: إذا السماء انشقت. واقرأ باسم ربك.
+Abū Hurayrah: we prostrated with the Prophet ﷺ in "When the sky splits open" and "Recite in the name of your Lord".
