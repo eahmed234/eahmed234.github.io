@@ -1,5 +1,9 @@
 # Deferred points
 
+## al-Naḍr b. al-Ḥārith
+- 2026-12-24 · ledger · I6.338.71 — entry 8732 (a Muslim of the Conquest) may be al-Nuḍayr printed as al-Naḍr, or another brother; reading taken: a namesake, with both sides of Ibn al-Athīr's objection
+- 2026-12-24 · ledger · S10.258.06 — «أسود» is unvocalised; reading taken: lions
+
 ## Kaʿb b. al-Ashraf
 - 2026-12-24 · rewrite · S6.25.22 — Kaʿb is given the kunyah Abū Nāʾilah (Ibn ʿUqbah), which the chapter otherwise gives Silkān b. Salāmah; reading taken: stated as Ibn ʿUqbah's, without comment
 
