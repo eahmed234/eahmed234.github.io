@@ -16,14 +16,14 @@ surah_number: 96
 period: "The first five verses at [[Ḥirāʾ]], held by most to be the first of the Qurʾān to come down (others: al-Muddaththir or al-Fātiḥah); the rest some time later"
 primary_events:
   - "[[Mabʿath al-Nabī]]"
-primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3, 4922, 4953, 4958; *Ṣaḥīḥ Muslim*, nos. 160, 578, 2797; *Subul al-Hudā*, 2:240–274, 3:190, 10:255–256"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3, 4922, 4953, 4958; *Ṣaḥīḥ Muslim*, nos. 160, 578, 2797; *Subul al-Hudā*, 2:240–274, 3:189–190, 10:255–256"
 ---
 
 # Sūrat al-ʿAlaq (سورة العلق)
 
 *The sūrah of "Recite", whose first five verses came down in the cave of Ḥirāʾ*
 
-**Sūrat al-ʿAlaq**, also called Sūrat *Iqraʾ* ("Recite"), is the ninety-sixth sūrah of the Qurʾān.[^musl160b] Its first five verses came down to the Messenger of Allāh [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in the cave of [[Ḥirāʾ]], and the rest of the sūrah came down some time later.[^bukh3][^musl160][^s2.240] The later verses are connected with [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]'s attempt to stop him praying.[^musl2797]
+**Sūrat al-ʿAlaq**, also called Sūrat *Iqraʾ* ("Recite"),[^s2.240] is the ninety-sixth sūrah of the Qurʾān.[^musl160b] Its first five verses came down to the Messenger of Allāh [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in the cave of [[Ḥirāʾ]], and the rest of the sūrah came down some time later.[^bukh3][^musl160][^s2.240] The later verses are connected with [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]'s attempt to stop him praying.[^musl2797]
 
 ## The first five verses
 
@@ -42,7 +42,7 @@ The five verses gather the aims of the Qurʾān in brief, namely the oneness of 
 
 Abū Jahl asked whether Muḥammad ﷺ put his face to the dust in prayer among them. Told that he did, he swore by [[al-Lāt]] and al-ʿUzzā that if he saw it he would tread on his neck or rub his face in the dirt. He came upon the Messenger of Allāh ﷺ while he was praying, meaning to do so, but was suddenly seen turning back on his heels and shielding himself with his hands. "Between me and him," he said, "is a trench of fire, and terror, and wings." The Messenger of Allāh ﷺ said, "Had he come near me, the angels would have snatched him away limb by limb."[^musl2797] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ related in brief that Abū Jahl threatened to tread on his neck if he saw him praying at the Kaʿbah, and that the Prophet ﷺ said that had he done it, the angels would have seized him.[^bukh4958]
 
-Allāh then sent down the passage that begins "No! Man indeed transgresses" and runs to the end of the sūrah (96:6–19). In the report from [[Abū Hurayrah]] ﵁ it is left uncertain whether this statement about the revelation is part of his ḥadīth or something that had reached the transmitter.[^musl2797][^s10.255] The passage speaks of the one who forbids a servant when he prays, and in the report the one who denies and turns away is identified as Abū Jahl. It warns that if he does not stop he will be dragged by the forelock: let him call his council, that is, his people, and Allāh will call the guards of Hell.[^musl2797]
+Allāh then sent down the passage that begins "No! Man indeed transgresses" and runs to the end of the sūrah (96:6–19).[^musl2797][^s10.255] In the report from [[Abū Hurayrah]] ﵁ it is left uncertain whether this statement about the revelation is part of his ḥadīth or something that had reached the transmitter.[^musl2797] The passage speaks of the one who forbids a servant when he prays, and in the report the one who denies and turns away is identified as Abū Jahl. It warns that if he does not stop he will be dragged by the forelock: let him call his council, that is, his people, and Allāh will call the guards of Hell.[^musl2797]
 
 In another report from Ibn ʿAbbās, Abū Jahl passed the Prophet ﷺ as he prayed and said, "Did I not forbid you to pray, Muḥammad?", boasting that no one had a larger council than his. The Prophet ﷺ rebuked him, and [[Jibrīl]] ﵊ said, "Let him call his council; We will call the guards of Hell." Had he called his council, the guards of the punishment would have seized him.[^s10.256]
 
@@ -52,7 +52,7 @@ When the Prophet ﷺ told Khadījah what had happened in the cave, the first wor
 
 [[Abū Hurayrah]] ﵁ said that they prostrated with the Prophet ﷺ in *Idhā al-samāʾu inshaqqat* ("When the sky splits open") and in *Iqraʾ bi-smi rabbik* ("Recite in the name of your Lord").[^musl578]
 
-Rāfiʿ, who came to [[Makkah al-Mukarramah|Makkah]] with his cousin [[Muʿādh b. ʿAfrāʾ]] ﵁ and accepted Islām there, said that the Messenger of Allāh ﷺ taught them [[Sūrat Yūsuf]] and Sūrat al-ʿAlaq before they returned to [[al-Madīnah al-Munawwarah|al-Madīnah]].[^s3.190]
+Rāfiʿ, who came to [[Makkah al-Mukarramah|Makkah]] with his cousin [[Muʿādh b. ʿAfrāʾ]] ﵁ and accepted Islām there, said that the Messenger of Allāh ﷺ taught them [[Sūrat Yūsuf]] and Sūrat al-ʿAlaq before they returned to [[al-Madīnah al-Munawwarah|al-Madīnah]].[^s3.189][^s3.190]
 
 ## Whether it was the first revelation
 
@@ -81,6 +81,7 @@ Most of the leading scholars hold that the opening of this sūrah was the first 
 [^s2.249]: *Subul al-Hudā*, 2:249.
 [^s2.273]: *Subul al-Hudā*, 2:273.
 [^s2.274]: *Subul al-Hudā*, 2:274.
-[^s3.190]: *Subul al-Hudā*, 3:190; related by Abū Zurʿah al-Rāzī with a good chain, and by al-Ḥākim, who held it sound.
+[^s3.189]: *Subul al-Hudā*, 3:189; related by Abū Zurʿah al-Rāzī with a good chain, and by al-Ḥākim, who held it sound.
+[^s3.190]: *Subul al-Hudā*, 3:190.
 [^s10.255]: *Subul al-Hudā*, 10:255; related by Aḥmad and al-Nasāʾī.
 [^s10.256]: *Subul al-Hudā*, 10:256; related by Aḥmad and al-Tirmidhī.
