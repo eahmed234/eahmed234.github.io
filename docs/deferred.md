@@ -4179,3 +4179,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S11.398.53 — «ذكوان بن عبد قيس أبو أيوب» runs two names together for the guard at Ṣafiyyah; reading taken: that occasion left out
 - 2026-12-25 · rewrite · S11.413.51 — Salmā is printed «مولاة أبي رافع», against *al-Iṣābah* 8:187 which calls her his wife; reading taken: wife, after al-Iṣābah
 - 2026-12-25 · fix · S 11:398 — ʿĀʾishah's report of the wakeful night is given under «سعد بن أبي وقاص: بوادي القرى», while al-Bukhārī no. 2885 sets it at the coming to Madīnah; reading taken: al-Bukhārī's setting, with Wādī al-Qurā given as another placing of the guard that night
+
+## Dawābb al-Nabī
+- 2026-12-25 · ledger · S7.383.06 — printed «إن عوتبت»; reading taken: "I was reproached" (as «إني»)
+- 2026-12-25 · ledger · S7.383.07 — printed «نام فرسه»; reading taken: only that he wiped its face with his sleeve
+- 2026-12-25 · ledger · S7.385.07 — «فرسا جروش من جرش» is irregular; reading taken: a horse of Jurash
+- 2026-12-25 · ledger · S7.390.06 — no Companion named for the report on the plunder-seeking horse; reading taken: left unnamed
+- 2026-12-25 · ledger · S7.390.07 — the remark on the meaning of "horses" is run onto a garbled opening; reading taken: no speaker named
+- 2026-12-25 · ledger · S7.392.05 — «يغز عليها» and an unnamed «قال»; reading taken: speaker unnamed, a note should not use the clause on the horse without care
+- 2026-12-25 · ledger · S7.394.06 — the saying of «ابن الخطاب» is garbled; reading taken: not for use
+- 2026-12-25 · ledger · S7.397.11 — «غير منجد», probably «غير متجه»; reading taken: the claim that he rode Lizāz at Badr does not hold
+- 2026-12-25 · ledger · S7.400.07 — the report on Mandūb is missing after its chain; reading taken: only the name and who narrated
