@@ -4110,3 +4110,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.362.12 — «شانين» is unexplained; reading taken: left untranslated
 - 2026-12-25 · ledger · K4091.05 — the print's «وهو رجل أعرج» would make Ḥarām lame, against the rest of the report; reading taken: a lame man went with him, Ḥarām not called lame
 - 2026-12-25 · rewrite · K4091 / S6.363.11 — al-Bukhārī tells of ʿĀmir's death within its report of the seventy riders, while the delegation is dated both after and before the Conquest; reading taken: the note reports each as printed and does not reconcile them
+
+## al-Mustaḍʿafūn
+- 2026-12-25 · rewrite · M675.05, M675.07 — «قدموا» reads "they have come", the editor glosses it "they had died"; reading taken: matn translated as it stands, the gloss reported as taḥqīq
+- 2026-12-25 · rewrite · S2.359.10 — whose verdict «وهو الثبت» is, is not said; reading taken: "this is called the established view", no speaker
+- 2026-12-25 · rewrite · S2.361.04 — «حسان» is not further named, and the slave-girl's clan is printed two ways; reading taken: "Ḥassān", unlinked, and each report with its own clan name
