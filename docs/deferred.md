@@ -3557,3 +3557,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.174.07 — the chain to al-Bukhārī's report of the shoulder is printed «عن عمرو بن أمية أن أباه أخبره»; reading taken: no narrator named from this entry
 - 2026-12-24 · ledger · S7.177.05 — the message to the leper of Thaqīf may be cut short in the print; reading taken: cite Muslim itself
 - 2026-12-24 · ledger · S7.164.08, S7.167.04 — «عبد الله بن بشر» here, «بسر» elsewhere in the chapter; reading taken: as printed in each entry
+- 2026-12-24 · ledger · S7.187.05 — the shoulder report is printed «عمر بن أمية», probably ʿAmr b. Umayyah; reading taken: as printed
+- 2026-12-24 · ledger · S7.187.06 — «ضبيعة بنت الزبير», possibly Ḍubāʿah; reading taken: as printed (Ḍubayʿah)
+- 2026-12-24 · ledger · S7.188.05 — in Jābir's report the turns between Jābir and his father are not clearly marked; reading taken: Jābir repeats the Prophet's ﷺ question to his father, who then speaks
+- 2026-12-24 · ledger · S7.188.07 — Abū Rāfiʿ's report has «ثم صلى» with no word of the Prophet ﷺ eating; reading taken: as printed
+- 2026-12-24 · ledger · S7.190.03 — the chicken report is given from «أبي بكر», just after the same from Abū Mūsā; reading taken: as printed, to be checked in the Ṣaḥīḥayn pass
+- 2026-12-24 · ledger · S7.191.01 — Khuzaymah's report of the rabbit breaks off at «إن لها دما»; reading taken: "It has blood", nothing added
+- 2026-12-24 · ledger · S7.193.09 — the gloss headed «الشواء» defines «الحصباء»; reading taken: a gloss of pebbles only
+- 2026-12-24 · ledger · S7.197.04 — «إني صنعت هذه» read as «أنى»; reading taken: "Where was this made?"
+- 2026-12-24 · ledger · S7.197.08 — «فغدا على رسول الله … وأبو بكر»; reading taken: both came to ʿItbān in the morning
+- 2026-12-24 · ledger · S7.199.10 — «وعليها الحجاب» does not say whose apartment; reading taken: no name given
+- 2026-12-24 · ledger · S7.201.07 — the ḥadīths of Muʿādh and Jābir on harīsah break off with no collector or verdict; reading taken: no verdict on them
