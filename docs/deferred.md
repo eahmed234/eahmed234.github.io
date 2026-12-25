@@ -4343,3 +4343,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Muʿādh b. ʿAfrāʾ
 - 2026-12-25 · ledger · I6.110.07 — the isnād remark reads «على علي بن نصر», a name the entry does not otherwise have (possibly a misprint); reading taken: as printed
 - 2026-12-25 · ledger · I6.111.01 — «فقلت: سمعت رسول الله» gives the report of the prohibition to the man of Quraysh, and words seem to have dropped out; reading taken: as printed, the speaker not settled
+## ʿImrān b. Ḥuṣayn
+- 2026-12-25 · ledger · I4.585.13 — «وكان تسلم عليه» does not name who greeted him; reading taken: "he used to be greeted", no greeter named
+- 2026-12-25 · ledger · I4.585.15 — «ما قدم البصرة والسرو خير لهم من عمران» looks defective at «والسرو»; reading taken: no one better for them than ʿImrān had come to Basra
+- 2026-12-25 · ledger · I4.585.10 — «وأخرج الحديث ابن أبي أسامة», where manuscript أ has «الحارث» (taḥqīq); reading taken: Ibn Abī Usāmah, no forename added
