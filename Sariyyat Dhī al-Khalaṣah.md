@@ -18,7 +18,7 @@ tags:
   - yemen
   - idol
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (6:244–245, 312); Ṣaḥīḥ al-Bukhārī, nos. 3020, 3076, 3823, 4355, 4357, 6333, 7116; Ṣaḥīḥ Muslim, nos. 2475, 2476, 2906"
+primary_source: "[[Subul al-Hudā war-Rashād]] (6:244–245, 312); Ṣaḥīḥ al-Bukhārī, nos. 3020, 3823, 4355, 4357, 6333, 7116; Ṣaḥīḥ Muslim, nos. 2475, 2476, 2906"
 ---
 
 # Sariyyat Dhī al-Khalaṣah (سرية ذي الخلصة)
@@ -29,7 +29,7 @@ Sariyyat Dhī al-Khalaṣah was the expedition of [[Jarīr b. ʿAbdillāh al-Baj
 
 ## The house
 
-In the Jāhiliyyah the house was called Dhū al-Khalaṣah and the Yemeni Kaʿbah.[^bukh4355] Some reports add the name "the Syrian Kaʿbah",[^bukh4355][^musl2476] while in another the narrator is unsure whether it was called the Yemeni or the Syrian Kaʿbah.[^bukh3823] The editor of Muslim explains that Dhū al-Khalaṣah was called the Yemeni Kaʿbah and the Kaʿbah in [[Makkah al-Mukarramah|Makkah]] the Syrian, to tell the two apart.[^musl2476b] It contained an idol named al-Khalaṣah.[^s6.244] One report calls Dhū al-Khalaṣah itself an idol that was worshipped.[^bukh6333]
+In the Jāhiliyyah the house was called Dhū al-Khalaṣah and the Yemeni Kaʿbah.[^bukh4355] Some reports add the name "the Syrian Kaʿbah",[^bukh4355][^musl2476] while another has that it was called the Yemeni Kaʿbah "or" the Syrian Kaʿbah.[^bukh3823] The editor of Muslim explains that Dhū al-Khalaṣah was called the Yemeni Kaʿbah and the Kaʿbah in [[Makkah al-Mukarramah|Makkah]] the Syrian, to tell the two apart.[^musl2476b] It contained an idol named al-Khalaṣah.[^s6.244] One report calls Dhū al-Khalaṣah itself an idol that was worshipped.[^bukh6333]
 
 ## The expedition
 
@@ -43,7 +43,7 @@ When Jarīr came to Yemen, there was a man there who sought decisions by divinin
 
 Jarīr then sent a man of Aḥmas, whose kunyah was Abū Arṭāh, to give the Prophet ﷺ the good news.[^bukh4357] His name was Ḥuṣayn b. Rabīʿah.[^musl2476] He said: "By the One who sent you with the truth, I did not come to you until we had left it like a mangy camel."[^s6.244] In another report the wording is "a hollow camel, or a mangy one".[^bukh3020] The comparison is explained as meaning that the house had turned black from burning, like a camel smeared with tar for its mange.[^musl2476b]
 
-The Prophet ﷺ invoked blessing on the horses of Aḥmas and its men five times.[^bukh4357][^musl2476] Jarīr also reported that when they came to him and told him, he prayed for them and for Aḥmas.[^bukh3823]
+The Prophet ﷺ invoked blessing on the horses of Aḥmas and its men five times.[^bukh4357][^musl2476] Jarīr also reported that when they came to him and told him, he prayed for them and for Aḥmas.[^bukh3823] In another report Jarīr himself came to the Prophet ﷺ and said that he had not come until he had left it like the mangy camel, and the Prophet ﷺ prayed for Aḥmas and its horses.[^bukh6333]
 
 ## The idol of Daws
 
@@ -51,7 +51,7 @@ The name Dhū al-Khalaṣah is also given to the idol that [[Daws]] worshipped i
 
 ## Date
 
-[[al-Wāqidī]] held that Jarīr came in Ramaḍān of the year 10, was sent to Dhū al-Khalaṣah after that, and attended the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] with the Prophet ﷺ the same year. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] objects that Jarīr must have accepted Islam before the year 10, since he reported that the Prophet ﷺ told them of the death of [[al-Najāshī (Aṣḥamah)|al-Najāshī]], who died before that year.[^s6.312]
+[[al-Wāqidī]] held that Jarīr came in Ramaḍān of the year 10, was sent to Dhū al-Khalaṣah after that, and attended the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] with the Prophet ﷺ the same year. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] finds room to object to this: Jarīr reported that the Prophet ﷺ told them of the death of [[al-Najāshī (Aṣḥamah)|al-Najāshī]], which indicates that Jarīr accepted Islam before the year 10, since al-Najāshī died before that year.[^s6.312]
 
 Abū ʿUmar held that Jarīr accepted Islam forty days before the death of the Prophet ﷺ. Ibn Ḥajar considers this an error, because the two *Ṣaḥīḥ*s report that the Prophet ﷺ spoke to Jarīr during the Farewell Pilgrimage.[^s6.312]
 
