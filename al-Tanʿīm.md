@@ -49,7 +49,7 @@ According to one report, the Prophet ﷺ sent [[al-Miqdād b. ʿAmr|al-Miqdād]]
 
 On the day of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], eighty armed men of Makkah came down upon the Prophet ﷺ from the mountain of al-Tanʿīm, meaning to take him and his Companions unawares. He captured them and spared their lives, and Allāh sent down the verse of [[Sūrat al-Fatḥ]] "It is He who held back their hands from you" (48:24).[^musl1808][^s5.55]
 
-The Prophet ﷺ married [[Maymūnah bint al-Ḥārith]] ﵂ at the time of the [[ʿUmrat al-Qaḍāʾ]], and the reports differ on whether he was then in *iḥrām*. One reconciliation holds that he contracted the marriage in *iḥrām* and consummated it after he had left the *iḥrām* of his *ʿumrah* at al-Tanʿīm.[^i8.322]
+The Prophet ﷺ married [[Maymūnah bint al-Ḥārith]] ﵂ at the time of the [[ʿUmrat al-Qaḍāʾ]], and the reports differ on whether he was then in *iḥrām*. One reconciliation holds that he contracted the marriage in *iḥrām* and consummated it after he had left the *iḥrām* of his *ʿumrah*, at al-Tanʿīm, when he was *ḥalāl* in the *ḥill*.[^i8.322]
 
 ## The Farewell Ḥajj
 
