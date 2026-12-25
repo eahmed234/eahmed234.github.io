@@ -3098,6 +3098,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S1.159.12 — «وقفا على أرجلهما حتى انتهيا إلى محسر» looks like a misprint for a verb of moving; reading taken: Ibrāhīm and Ismāʿīl "went on to Muḥassir"
 - 2026-12-24 · verify · K 1672, M 1280, S 8:472 — the Ṣaḥīḥayn have camels made to kneel between the two prayers and not unloaded until after ʿIshāʾ; *Subul* has the saddles put down before ʿIshāʾ; reading taken: the Ṣaḥīḥayn wording, with *Subul* as "another account"
 
+## ʿUrwah b. Masʿūd al-Thaqafī
+- 2026-12-24 · ledger · I4.406.06 — the two towns are printed «مكة والمدينة», though the names that follow are of men of Makkah and al-Ṭāʾif; reading taken: entered as printed
+- 2026-12-24 · ledger · I4.406.09 — Mujāhid's names («عمير بن عروة بن مسعود», «بدل حبيب» with no Ḥabīb before it) look disturbed; reading taken: as printed
+- 2026-12-24 · ledger · I4.407.04 — «موسى بن عتيبة», and it is unclear how the chain «وأبو الأسود، عن عروة» divides; reading taken: the name and order as printed
+- 2026-12-24 · ledger · I7.306.03 / B11.545.01 — *al-Iṣābah* has Laylā bint Abī Murrah married to al-Ḥasan b. ʿAlī; *al-Bidāyah* names Laylā bint Abī Murrah as mother of ʿAlī the elder, son of al-Ḥusayn; reading taken: each as printed
+- 2026-12-24 · rewrite · I4.406.06, I4.406.09 — the disturbed wording of the two-towns reports; reading taken: the note does not name the two towns from I4.406.06 and leaves out the Ibn ʿAbd Yālīl variant
+- 2026-12-24 · rewrite · S6.296.03–10, I4.407.04 — one report has ʿUrwah follow the Prophet ﷺ on leaving al-Ṭāʾif, months before a delegation dated Ramaḍān 9; another has him come after Abū Bakr's ḥajj of 9; reading taken: both given, not reconciled, no year tag
+
 ## Banū Jumaḥ
 - 2026-12-24 · rewrite · S 1:420, S 2:307 — no page read gives Jumaḥ's ancestry above Jumaḥ, or names the clan among Quraysh al-Biṭāḥ except through «بنو كعب بن لؤي»; reading taken: the note gives neither, and the old `lineage` and `territory` values are dropped
 ## Sūrat al-Māʾidah
