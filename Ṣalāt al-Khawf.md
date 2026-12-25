@@ -53,7 +53,7 @@ Jābir related a prayer with the enemy between the Muslims and the qiblah, in wh
 
 In other reports the men prayed only one rakʿah. At Dhū Qarad, according to a report from Ibn ʿAbbās through Abū Bakr b. Abī al-Jahm, each of two rows prayed a single rakʿah behind him and made up nothing further.[^s8.248] Ibn ʿAbbās also said that Allāh laid down the prayer, on the tongue of the Prophet ﷺ, as four rakʿahs at home, two on a journey and one in fear.[^s8.249] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ is reported to have said that he prayed it with the Prophet ﷺ as two rakʿahs, except for the sunset prayer, which remained three.[^s8.251]
 
-Some of the chains through which the prayer's forms are reported are defective. The chain from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] is broken; al-Shāfiʿī criticised the chain of Ibn ʿAbbās's report through Abū Bakr b. al-Jahm,[^s8.251] the one about Dhū Qarad;[^s8.248] al-Bukhārī graded weak the chain from [[Zayd b. Thābit]]; that from ʿAlī is weak because it comes through al-Ḥārith, and that from [[Khawwāt b. Jubayr]] because it comes through [[al-Wāqidī]].[^s8.251]
+Some of the chains through which the prayer's forms are reported are defective. The chain from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] is broken; al-Shāfiʿī criticised the chain of Ibn ʿAbbās's report through Abū Bakr b. al-Jahm,[^s8.251] the one about Dhū Qarad;[^s8.248] al-Bukhārī graded weak the chain from [[Zayd b. Thābit]]; that of the report from ʿAlī in which the Prophet ﷺ led each group in one rakʿah is weak because it comes through al-Ḥārith, and that from [[Khawwāt b. Jubayr]] because it comes through [[al-Wāqidī]].[^s8.251]
 
 ## When the danger was greater
 
@@ -108,7 +108,7 @@ Companions are reported to have led it later. In Ṭabaristān, Saʿīd b. al-ʿ
 [^s8.246]: *Subul al-Hudā*, 8:246, from Aḥmad, Abū Dāwūd and al-Nasāʾī.
 [^s8.247]: *Subul al-Hudā*, 8:247, from al-Nasāʾī and Ibn Ḥibbān.
 [^s8.248]: *Subul al-Hudā*, 8:248, from al-Nasāʾī, Ibn Ḥibbān and al-Ṭabarānī.
-[^s8.249]: *Subul al-Hudā*, 8:249, from Muslim, Abū Dāwūd and others.
+[^s8.249]: *Subul al-Hudā*, 8:249; Ibn ʿAbbās's report from Muslim, Abū Dāwūd and others, Abū Hurayrah's from Abū Dāwūd and Ibn Ḥibbān.
 [^s8.250]: *Subul al-Hudā*, 8:250, from al-Nasāʾī.
 [^s8.251]: *Subul al-Hudā*, 8:251.
 [^s8.252]: *Subul al-Hudā*, 8:252.
