@@ -3801,3 +3801,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S3.348.04 — «حتى بنى لعائشة … في شوال سنة اثنتين» may mean building her house or consummating the marriage; reading taken: "until ʿĀʾishah's" (house)
 - 2026-12-25 · verify · S9.59.07 — «ثم راجعها رحمة بعمر» may be Jibrīl's words or the narrator's; reading taken: Jibrīl brought Allāh's command, and he took Ḥafṣah back out of mercy for ʿUmar
 - 2026-12-25 · verify · S9.384.10 — «ممن يعرف حقيقة إسلامه، ويكون من المنافقين» seems to lack a negation; reading taken: Ibn al-Aʿrābī rejected the first explanation and connected the saying with the hypocrites
+- 2026-12-25 · fix · S9.384.10 — the same defective sentence, raised by the blind audit; reading taken: Ibn al-Aʿrābī rejected the first explanation and took the saying to concern whether the praiser's Islam was genuine, mentioning the hypocrites
