@@ -32,6 +32,19 @@ Sahl said: "So they exchanged the oaths of *liʿān*, while I was with the peopl
 > عن سهل رضي الله عنه: «أنه سئل عن جرح النبي صلى الله عليه وآله وسلم يوم أحد
 Sahl was asked about the wound of the Prophet ﷺ on the day of Uḥud (and described how it was treated).
 
+### K2911.02 · matn · plain
+> جرح وجه النبي صلى الله عليه وآله وسلم وكسرت رباعيته وهشمت البيضة على رأسه
+Sahl: the face of the Prophet ﷺ was wounded, his front tooth (*rabāʿiyah*) was broken and the helmet was crushed on his head.
+
+### K2911.03 · matn · plain
+> فلما رأت أن الدم لا يزيد إلا كثرة أخذت حصيرا فأحرقته حتى صار رمادا ثم ألزقته فاستمسك الدم
+(Sahl, of Fāṭimah:) When she saw that the blood only increased, she took a mat and burned it until it became ash, then stuck it on, and the blood stopped.
+
+### K3703.05 · matn · plain
+> فاستطعمت الحديث سهلا، وقلت: يا أبا عباس
+(Abū Ḥāzim:) I asked Sahl for the report and said: "Abū ʿAbbās…"
+- note: the kunyah by which Sahl is addressed.
+
 ### K5248.01 · matn · plain
 > اختلف الناس بأي شيء دووي رسول الله صلى الله عليه وآله وسلم يوم أحد، فسألوا سهل بن سعد الساعدي وكان من آخر من بقي من أصحاب النبي صلى الله عليه وآله وسلم بالمدينة
 People differed over what the Messenger of Allāh ﷺ was treated with on the day of Uḥud, so they asked Sahl b. Saʿd al-Sāʿidī, who was one of the last of the Companions of the Prophet ﷺ remaining in Madīnah.
