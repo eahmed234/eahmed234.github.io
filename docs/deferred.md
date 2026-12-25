@@ -5,6 +5,7 @@
 - 2026-12-25 · rewrite · S11.330.05 — the print has «جارية بن مجمع», and 11:332 has Mujammiʿ b. Jāriyah; reading taken: each name as printed, not identified
 - 2026-12-25 · verify · S11.330.06, S11.332.09 — «سعيد بن عبيد» called "the reciter" may be a misprint for Saʿd b. ʿUbayd; reading taken: Saʿīd, as printed
 - 2026-12-25 · verify · S11.332.07 — the print gives Muʿādh b. Jabal the kunyah Abū Ḥalīmah, which may mean another Muʿādh is meant; reading taken: Muʿādh, as printed, without the kunyah
+- 2026-12-25 · fix · K 5005 — ledger has no entry for the closing verse (﴿ما ننسخ من آية أو ننسأها…﴾), and the report does not mark who cites it; reading taken: the verse is given as following, with no speaker named
 
 ## Nuzūl Āyat al-Tayammum
 - 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag
