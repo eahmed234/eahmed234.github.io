@@ -22,7 +22,7 @@ primary_source: "Ṣaḥīḥ al-Bukhārī, nos. 4, 3238, 4922, 4924, 4925, 4954
 
 *The sūrah whose opening, with its command to arise and warn, came down after the pause in revelation*
 
-Sūrat al-Muddaththir is the seventy-fourth sūrah of the Qurʾān. It opens by addressing the Prophet ﷺ as *al-muddaththir*, one wrapped in a *dithār*, that is, in clothes; the name comes from the state he was in when the words came down.[^s1.509] Its first verses were sent down after a pause in revelation that followed the coming of [[Jibrīl]] ﵊ at [[Ḥirāʾ]],[^s2.271][^bukh4] before prayer had been made obligatory.[^bukh4925] Later verses came down about [[al-Walīd b. al-Mughīrah]][^s2.355] and about a taunt of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]].[^s2.350]
+Sūrat al-Muddaththir is the seventy-fourth sūrah of the Qurʾān. It opens by addressing the Prophet ﷺ as *al-muddaththir*, one wrapped in a *dithār*, that is, in clothes; the name comes from the state he was in when the words came down.[^s1.509] Its first verses were sent down after a pause in revelation that followed the coming of [[Jibrīl]] ﵊ at [[Ḥirāʾ]],[^s2.271][^bukh4] before prayer had been made obligatory.[^bukh4925] Other verses came down about [[al-Walīd b. al-Mughīrah]][^s2.355] and about a taunt of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]].[^s2.350]
 
 ## The revelation of the opening verses
 
@@ -38,15 +38,17 @@ Abū al-Qāsim b. al-Ward explained that the address "O you who are wrapped up" 
 
 The first verses contain the substance of the message. The address to the Prophet ﷺ by the state he was in puts him at ease and shows the greatness of his rank.[^s2.274] The command "arise and warn" means that he should frighten people with the Fire if they did not believe;[^s2.271] "arise" is taken either literally, as rising from where he lay, or figuratively, as taking a stand of resolve. Warning alone is mentioned, though he was also sent to bring glad tidings, because this was the beginning of Islam; when some had obeyed, the verse naming him a witness, a bearer of glad tidings and a warner was sent down.[^s2.275]
 
-"Your Lord magnify" is a command to glorify Him above the associating of the polytheists,[^s2.271] and it may also be understood of the *takbīr* of prayer. "Your garments purify" has been taken of the cleanness of body and garments,[^s2.275] or as a command to shorten them, unlike the Arabs who trailed their garments in pride and so risked soiling them.[^s2.271] The "uncleanness" to be shunned is the idols,[^bukh4925] which the people of the [[Jāhiliyyah]] used to worship.[^bukh4954]
+"Your Lord magnify" is a command to glorify Him above the associating of the polytheists,[^s2.271] and it may also be understood of the *takbīr* of prayer. "Your garments purify" has been taken of the cleanness of body and garments,[^s2.275] or as a command to shorten them, unlike the Arabs who trailed their garments in pride and so risked soiling them.[^s2.271] The "uncleanness" to be shunned is the idols,[^bukh4925] which the people of the [[Jāhiliyyah]] used to worship.[^bukh4954] The fifth verse has also been explained as the abandoning of what is contrary to the oneness of Allāh and of what leads to punishment.[^s2.275]
 
 ## Al-Walīd b. al-Mughīrah
 
-As the season of pilgrimage came, al-Walīd b. al-Mughīrah urged [[Quraysh]] to agree on one thing to say about the Prophet ﷺ to the arriving Arabs. He rejected their proposals that he be called a soothsayer, a madman, a poet or a sorcerer,[^s2.354] but then advised that the nearest of these was to call him a sorcerer whose sorcery parted a man from his son, brother, wife and clan. They sat on the roads and warned the pilgrims against him. Allāh sent down about al-Walīd the verses beginning "Leave Me with him whom I created alone" (74:11–29). They speak of the ample wealth and the sons he had been given, of how he reflected, frowned and turned away in pride, saying that this was nothing but sorcery handed down and the speech of a mortal, and of his punishment in Saqar.[^s2.355]
+When Sūrat Ghāfir was revealed, the Prophet ﷺ recited it in the mosque, and al-Walīd b. al-Mughīrah heard it. He told the gathering of [[Banū Makhzūm]] that he had just heard from Muḥammad speech that was neither the speech of men nor of jinn, that it had sweetness and grace, and that it rose above and was not risen above. [[Quraysh]] said that al-Walīd had changed his religion and that all of them would follow. Abū Jahl went to him and pressed him to say something about it that would show his people that he disliked it, and al-Walīd asked to be left to think.[^s2.354]
+
+When the season of pilgrimage had come, al-Walīd urged Quraysh to agree on one thing to say about the Prophet ﷺ to the arriving Arabs. He rejected their proposals that he be called a soothsayer, a madman, a poet or a sorcerer.[^s2.354] Asked what they should say, he praised the Prophet's speech again and said that he would know anything of the kind they had proposed to be false, but that the nearest was to call him a sorcerer whose sorcery parted a man from his son, brother, wife and clan. They sat on the roads and warned the pilgrims against him. Allāh sent down about al-Walīd the verses beginning "Leave Me with him whom I created alone" (74:11–29). They speak of the ample wealth and the sons he had been given, of how he reflected, frowned and turned away in pride, saying that this was nothing but sorcery handed down and the speech of a mortal, and of his punishment in Saqar.[^s2.355]
 
 ## The nineteen keepers of the Fire
 
-Abū Jahl one day said in mockery that Muḥammad claimed that the soldiers of Allāh who would punish them and hold them in the Fire were nineteen, while Quraysh were the most numerous of people: could not every hundred of them deal with one? Allāh then sent down "We have made none but angels wardens of the Fire" (74:31).[^s2.350]
+Abū Jahl one day mocked the Prophet ﷺ before Quraysh: Muḥammad, he said, claimed that the soldiers of Allāh who would punish them and hold them in the Fire were nineteen, while they were the most numerous of people; could not every hundred of them deal with one? Allāh then sent down "We have made none but angels wardens of the Fire" (74:31).[^s2.350]
 
 ## Disputed points
 
@@ -56,7 +58,7 @@ Yaḥyā b. Abī Kathīr asked [[Abū Salamah b. ʿAbd al-Raḥmān]] which part
 
 Most of the imāms hold that the first passage sent down was the opening of [[Sūrat al-ʿAlaq]].[^s2.240] Al-Nawawī held this to be the correct view and dismissed the view that al-Muddaththir came first.[^s2.241] Al-Kirmānī held that Jābir reached his answer by his own reasoning rather than from what he narrated, and that the sound account is that of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^s2.274]
 
-Al-Ḥāfiẓ [[Ibn Ḥajar]] explained that al-Muddaththir was first in a particular sense: first after the pause, or first with the command to warn. The report of al-Zuhrī mentions the pause and "the angel who had come to me at Ḥirāʾ", which shows that al-Muddaththir came after *Iqraʾ*.[^s2.273][^s2.274] The report of Yaḥyā lacks these two phrases. Either the coming of Jibrīl with *Iqraʾ* dropped out of it, or the Prophet ﷺ made another month's retreat at Ḥirāʾ during the pause and Jibrīl returned to him when it ended.[^s2.274] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] also suggested that the first coming, with *Iqraʾ*, may have been in Ramaḍān and the second, with al-Muddaththir and the warning, in Rabīʿ al-Awwal.[^s2.239]
+Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] explained that al-Muddaththir was first in a particular sense: first after the pause, or first with the command to warn. The report of al-Zuhrī mentions the pause and "the angel who had come to me at Ḥirāʾ", which shows that al-Muddaththir came after *Iqraʾ*.[^s2.273][^s2.274] The report of Yaḥyā lacks these two phrases. Either the coming of Jibrīl with *Iqraʾ* dropped out of it, or the Prophet ﷺ made another month's retreat at Ḥirāʾ during the pause and Jibrīl returned to him when it ended.[^s2.274] It is also possible that the first coming, with *Iqraʾ*, was in Ramaḍān and the second, with al-Muddaththir and the warning, in Rabīʿ al-Awwal.[^s2.239]
 
 ### Al-Muddaththir and al-Muzzammil
 
@@ -76,7 +78,7 @@ Al-Ḥāfiẓ [[Ibn Ḥajar]] explained that al-Muddaththir was first in a parti
 [^bukh4954]: *Ṣaḥīḥ al-Bukhārī*, no. 4954.
 [^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
 [^s1.509]: *Subul al-Hudā*, 1:509.
-[^s2.239]: *Subul al-Hudā*, 2:239.
+[^s2.239]: *Subul al-Hudā*, 2:239, from Ibn Ḥajar.
 [^s2.240]: *Subul al-Hudā*, 2:240.
 [^s2.241]: *Subul al-Hudā*, 2:241.
 [^s2.271]: *Subul al-Hudā*, 2:271.
