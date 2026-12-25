@@ -3794,3 +3794,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S9.384.09 — the first explanation of «مكافئ» is disordered; reading taken: praise accepted in return for a kindness
 - 2026-12-25 · ledger · S9.384.12 — «بخير من رجل»; reading taken: "Well, (as) a man who …"
 - 2026-12-25 · ledger · S9.385.08 — «إني لا أسمع لله شأنا»; reading taken: the child's words are not to be rendered in a note
+- 2026-12-25 · ledger · M1474.05 — Muslim's two reports differ on which wife gave the honey (Zaynab; Ḥafṣah) and which wives agreed together; reading taken: both reported as they stand
