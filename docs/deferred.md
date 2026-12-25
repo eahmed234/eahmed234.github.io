@@ -3361,3 +3361,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S2.47.02 — «التنوخي رسول الله هرقل»; reading taken: al-Tanūkhī, the messenger of Heraclius
 - 2026-12-24 · ledger · S2.47.08 — «عباد بن عمر» here, «عباد بن عمرو» at 2:48; reading taken: each as printed
 - 2026-12-24 · ledger · S2.50.06 — referent of «وصححه في الغرر» not plain; reading taken: the view al-Ḥāfiẓ prefers, to be said cautiously
+- 2026-12-24 · ledger · S2.56.04 — «يعني أن يظنه غير خارج», evidently «بطنه»; reading taken: the belly does not stick out
+- 2026-12-24 · ledger · S2.56.07 — the gharīb prints «الثلجة», the report «ثجلة»; reading taken: the gloss "big of belly" belongs to the report's word
+- 2026-12-24 · ledger · S2.56.09 — the gharīb prints «الصقلة», the report «صعلة»; reading taken: each as printed
+- 2026-12-24 · ledger · S2.80.04 — headword «خصمان» against «خمصان»; reading taken: khumṣān
+- 2026-12-24 · ledger · S2.80.06 — gharīb «مسيح القدمين» against «فسيح القدمين» in Hind's report (2:78); reading taken: each as printed, the gloss "smooth" belonging to masīḥ
+- 2026-12-24 · ledger · S2.81.04 — «الكفين» listed among the large joints, perhaps «الكتفين»; reading taken: a note is not to name that joint
+- 2026-12-24 · ledger · S2.86.01 — «السرى», glossed as small stinging pustules; reading taken: a skin eruption, the word as printed
+- 2026-12-24 · ledger · S2.90.02 — «فالتفت إلي رجل إلى جنبي فقلت»; reading taken: Abū Hurayrah turned to the man, a note is better not to say who turned
