@@ -20,7 +20,7 @@ tribe: al-Khazraj
 mother: Hind bint Saʿīd b. ʿAmr
 spouse: Umm Ayyūb
 children: ʿUmārah
-death_hijri: "50, 51 or 52 AH; 55 AH is also reported"
+death_hijri: "50, 51, 52 or 53 AH; 55 AH is also reported"
 death_place: "The land of the Romans, on the expedition of Constantinople"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
@@ -96,7 +96,7 @@ Abū Ayyūb fell ill, and Yazīd visited him and asked his wish. He said, "When 
 
 He was buried by Constantinople, and the Romans would pray for rain by his grave in times of drought.[^b11.253][^b11.254] It is said that he lies in the city wall, with a shrine and a mosque over his grave that they venerate.[^b11.254]
 
-He is said to have died in 50, 51 or 52 AH, the last being the more frequent view.[^i2.201] Al-Wāqidī also gives 52.[^b11.253] Abū Zurʿah al-Dimashqī gave 55; [[Ibn Kathīr]] judges 52 better established.[^b11.254] A report from Saʿīd b. ʿAbd al-ʿAzīz places Muʿāwiyah's dispatch of Yazīd to Constantinople, with a group of Companions, in 55.[^i2.201]
+He is said to have died in 50, 51 or 52 AH, the last being the more frequent view.[^i2.201] Al-Wāqidī also gives 52.[^b11.253] It is also said that he died in 53.[^b11.252] Abū Zurʿah al-Dimashqī gave 55; [[Ibn Kathīr]] judges 52 better established.[^b11.254] A report from Saʿīd b. ʿAbd al-ʿAzīz places Muʿāwiyah's dispatch of Yazīd to Constantinople, with a group of Companions, in 55.[^i2.201]
 
 ## References
 
