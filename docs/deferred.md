@@ -3648,3 +3648,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.279.07 — al-Anʿām stands twice in the list of surahs; reading taken: as printed, with Shuʿbah's doubt
 - 2026-12-24 · ledger · S8.284.01 — «عنه» follows a report of Ibn Masʿūd, but the Companion is not certain; reading taken: no Companion named
 - 2026-12-24 · ledger · S8.285.01 — the closing «أمثال الجبال» has no referent; reading taken: not to be used
+- 2026-12-24 · ledger · S8.291.02 — «فتوسدت عيبة أو فسطاطه» reads oddly; reading taken: as printed, the detail not to be used
+- 2026-12-24 · ledger · S8.291.06 — «وبينها وبينهما» does not say between which places the thirteen miles lie; reading taken: places not named
+- 2026-12-24 · ledger · S8.291.12 — who said «يا بني بت عندنا» is unclear; reading taken: no speaker named
+- 2026-12-24 · ledger · S8.292.03 — «في زاوية» has no clear sense; reading taken: not to be used
+- 2026-12-24 · ledger · S8.292.05 — «طلى شن» is evidently «إلى»; reading taken: "to a waterskin"
+- 2026-12-24 · ledger · S8.292.11 — the question and answer «الشجب … السبايا» give no sense; reading taken: not to be used
+- 2026-12-24 · ledger · S8.293.03 — «فصلى ما رأى أن عليه ركعتين» is unclear; reading taken: clause not rendered
+- 2026-12-24 · ledger · S8.296.11 — the person shifts in «فناداني ارجع: فرجع»; reading taken: as printed
+- 2026-12-24 · ledger · S8.299.09 — «ساكعا» may be a misprint, though the author glosses it; reading taken: as printed
