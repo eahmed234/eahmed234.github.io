@@ -34,7 +34,7 @@ Rifāʿah b. Zayd al-Judhāmī had come back to his people from the Messenger of
 
 ## The raid
 
-The Messenger of Allāh ﷺ sent Zayd with five hundred men, and sent Diḥyah back with him. Zayd marched by night and hid by day, with a guide from Banū ʿUdhrah. Several clans, among them all of [[Ghaṭafān]], Wāʾil, and those of Salāmān and Saʿd b. Hudhaym, had gathered when Rifāʿah brought them the Prophet's ﷺ letter, and had camped at Ḥarrat al-Rajlāʾ (a *ḥarrah* is a tract of black stones); Rifāʿah, at Kurāʿ Rabbah, did not know of it.[^s6.88][^s6.90]
+The Messenger of Allāh ﷺ sent Zayd with five hundred men, and sent Diḥyah back with him. Zayd marched by night and hid by day, with a guide from Banū ʿUdhrah. Several clans, among them all of Ghaṭafān, Wāʾil, and those of Salāmān and Saʿd b. Hudhaym, had gathered when Rifāʿah brought them the Prophet's ﷺ letter, and had camped at Ḥarrat al-Rajlāʾ (a *ḥarrah* is a tract of black stones); Rifāʿah, at Kurāʿ Rabbah, did not know of it.[^s6.88][^s6.90]
 
 At dawn the guide brought Zayd's force down upon al-Hunayd, his son and the people of their settlement. They killed a number of them, al-Hunayd and his son included, and took a thousand camels, five thousand sheep, and a hundred women and children as captives.[^s6.88]
 
