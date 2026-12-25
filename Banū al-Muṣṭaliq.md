@@ -29,7 +29,7 @@ Banū al-Muṣṭaliq were a branch of [[Banū Khuzāʿah|Khuzāʿah]]. Al-Muṣ
 
 ## Lands and ties
 
-They lived in the direction of al-Furʿ.[^s4.344] Al-Muraysīʿ, a water belonging to Khuzāʿah, lay a day's journey from al-Furʿ.[^s4.355] Banū al-Muṣṭaliq are counted among the Aḥābīsh, together with Banū al-Hūn b. Khuzaymah, Banū al-Ḥārith and Banū ʿAbd Manāt b. Kinānah.[^s5.81][^s5.82] The Aḥābīsh were allies of [[Quraysh]]. They gathered at Dhanabat Ḥubshī, Ḥubshī being a mountain below [[Makkah al-Mukarramah|Makkah]], and swore to be one hand against others as long as night was still, day shone and Ḥubshī stood in its place; so they were named after the mountain. It is also said that Ḥubshī is a valley at Makkah, and that the name Aḥābīsh came from their gathering together.[^s4.257]
+They lived in the direction of al-Furʿ.[^s4.344] Al-Muraysīʿ, a water belonging to Khuzāʿah, lay a day's journey from al-Furʿ.[^s4.355] Banū al-Muṣṭaliq are counted among the Aḥābīsh. The others are given as Banū al-Hūn b. Khuzaymah, Banū al-Ḥārith and Banū ʿAbd Manāt b. Kinānah,[^s5.81][^s5.82] or as Banū al-Hūn b. Khuzaymah and Banū al-Ḥārith b. ʿAbd Manāf.[^s4.257] The Aḥābīsh were allies of [[Quraysh]]. They gathered at Dhanabat Ḥubshī, Ḥubshī being a mountain below [[Makkah al-Mukarramah|Makkah]], and swore to be one hand against others as long as night was still, day shone and Ḥubshī stood in its place; so they were named after the mountain. It is also said that Ḥubshī is a valley at Makkah, and that the name Aḥābīsh came from their gathering together.[^s4.257]
 
 ## War with the Prophet ﷺ
 
@@ -53,7 +53,7 @@ The Messenger of Allāh ﷺ later sent al-Walīd b. ʿUqbah to Banū al-Muṣṭ
 
 ## Dispute over the date
 
-[[Ibn Isḥāq]], Khalīfah b. Khayyāṭ and al-Ṭabarī place the campaign in Shaʿbān of year six, and Qatādah and ʿUrwah in Shaʿbān of year five. A citation from [[Mūsā b. ʿUqbah]] in [[al-Bukhārī]] gives year four, which Ibn Ḥajar considers a slip of the pen for year five, the year found in Mūsā's *Maghāzī*. Al-Ḥākim judged year five more likely than Ibn Isḥāq's date. Ibn Ḥajar concluded that the campaign took place in year five, before the [[Ghazwat al-Khandaq|Trench]].[^s4.355]
+[[Ibn Isḥāq]], Khalīfah b. Khayyāṭ and al-Ṭabarī place the campaign in Shaʿbān of year six, and Qatādah and ʿUrwah in Shaʿbān of year five. A citation from [[Mūsā b. ʿUqbah]] in [[al-Bukhārī]] gives year four, which in Ibn Ḥajar's view seems to be a slip of the pen for year five, the year found in Mūsā's *Maghāzī*. Al-Ḥākim judged year five more likely than Ibn Isḥāq's date. Ibn Ḥajar concluded that the campaign took place in year five, before the [[Ghazwat al-Khandaq|Trench]].[^s4.355]
 
 ## References
 

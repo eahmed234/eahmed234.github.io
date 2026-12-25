@@ -4527,3 +4527,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū al-Muṣṭaliq
 - 2026-12-25 · rewrite · S4.344.02, S11.210.03 — the two pages give the nasab of al-Ḥārith b. Abī Ḍirār differently (b. Ḥabīb b. Mālik b. Jadhīmah; b. al-Ḥārith b. al-Muṣṭaliq); reading taken: the note gives no nasab beyond «al-Ḥārith b. Abī Ḍirār»
 - 2026-12-25 · verify · S4.257.21, S5.82.01 — the two lists of the Aḥābīsh differ («بنو الحارث بن عبد مناف» against «بنو الحرث وبنو عبد مناة ابن كنانة»), and 4:257 glosses Banū al-Muṣṭaliq as «سعد بن عمرو» where 4:355 gives the name as Jadhīmah b. Saʿd b. ʿAmr; reading taken: the list of 5:82, and the name of 4:355
+- 2026-12-25 · fix · S 4:257, 5:81–82 — whether «وبنو الحرث وبنو عبد مناة» on 5:82 is a misprint for one group, as 4:257 has it, cannot be told from the pages; reading taken: the note now gives both lists (replacing the list reading in the line above)
