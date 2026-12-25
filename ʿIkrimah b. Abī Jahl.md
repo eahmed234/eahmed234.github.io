@@ -53,7 +53,7 @@ At [[Ghazwat Badr al-Kubrā|Badr]], after [[Muʿādh b. ʿAmr b. al-Jamūḥ]] �
 
 At [[Ghazwat al-Khandaq|al-Khandaq]] he was among the chiefs who went out together to fight the Muslims.[^s4.377] He crossed the trench with Nawfal b. ʿAbdillāh, Ḍirār b. al-Khaṭṭāb, Hubayrah b. Abī Wahb and ʿAmr b. ʿAbd Wudd,[^s4.377] and he threw down his spear that day as he fled, leaving ʿAmr.[^s4.379] On the night of the Sabbath he was sent with men of Quraysh and [[Ghaṭafān]] to [[Banū Qurayẓah]].[^s4.385]
 
-At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he and al-Ḥakam b. al-ʿĀṣ declared that they needed no news of the Prophet ﷺ, who would not enter [[Makkah al-Mukarramah|Makkah]] that year while one of them remained.[^s5.43] The Prophet ﷺ sent [[Khirāsh b. Umayyah]] ﵁ to Quraysh on one of his own camels; ʿIkrimah hamstrung it, and they meant to kill Khirāsh, but the Aḥābīsh protected him.[^s5.46] During the [[ʿUmrat al-Qaḍāʾ]], when [[Bilāl b. Rabāḥ|Bilāl]] ﵁ gave the dawn call to prayer from the roof of the Kaʿbah, ʿIkrimah said that Allāh had honoured Abū al-Ḥakam (his father) in that he did not hear this slave.[^s5.193]
+At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he and al-Ḥakam b. al-ʿĀṣ declared that they needed no news of the Prophet ﷺ, who would not enter [[Makkah al-Mukarramah|Makkah]] that year while a man of Quraysh remained.[^s5.43] The Prophet ﷺ sent [[Khirāsh b. Umayyah]] ﵁ to Quraysh on one of his own camels; ʿIkrimah hamstrung it, and they meant to kill Khirāsh, but the Aḥābīsh protected him.[^s5.46] During the [[ʿUmrat al-Qaḍāʾ]], when [[Bilāl b. Rabāḥ|Bilāl]] ﵁ gave the dawn call to prayer from the roof of the Kaʿbah, ʿIkrimah said that Allāh had honoured Abū al-Ḥakam (his father) in that he did not hear this slave.[^s5.193]
 
 ## The Conquest and his flight
 
