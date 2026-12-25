@@ -33,7 +33,7 @@ Labīd b. al-Aʿṣam, a man of Banū Zurayq, bewitched [[Muḥammad b. ʻAbdull
 
 Labīd is described as one of the Jews of Banū Zurayq,[^musl2189] and also as a man of Banū Zurayq, an ally of Jews, who was a [[al-Munāfiqūn|hypocrite]].[^bukh5765] The two descriptions have been reconciled: "Jew" refers to what he was in reality, and "hypocrite" to his outward state. Abū al-Faraj held that this shows he had accepted Islam out of hypocrisy.[^s3.413]
 
-According to a *mursal* report of ʿUmar b. al-Ḥakam, the Messenger of Allāh ﷺ had returned from [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] in Dhū al-Ḥijjah, and al-Muḥarram of the year 7 had begun, when the chiefs of the Jews who remained in [[al-Madīnah al-Munawwarah|Madīnah]], among those who professed Islam as hypocrites, came to Labīd. He was an ally among Banū Zurayq and a sorcerer, known to the Jews as the most knowledgeable of them in sorcery and poisons. They told him that he was the most skilled of them, that they had worked sorcery on Muḥammad and achieved nothing, and that he could see his effect on them: his opposition to their religion, and those of them he had killed and expelled. They set him a fee of three dinars for a sorcery that would harm him.[^s3.410]
+According to a *mursal* report of ʿUmar b. al-Ḥakam, the Messenger of Allāh ﷺ had returned from [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] in Dhū al-Ḥijjah, and al-Muḥarram of the year 7 had begun, when the chiefs of the Jews who remained in [[al-Madīnah al-Munawwarah|Madīnah]], among those who professed Islam as hypocrites, came to Labīd. He was an ally among Banū Zurayq and a sorcerer, known to the Jews as the most knowledgeable of them in sorcery and poisons. They told him that he was the most skilled of them in sorcery, that they had worked sorcery on Muḥammad and achieved nothing, and that he could see his effect on them: his opposition to their religion, and those of them he had killed and expelled. They set him a fee of three dinars for a sorcery that would harm him.[^s3.410]
 
 In another report, it was Labīd's sisters, the daughters of Aʿṣam, who worked the sorcery, being more skilled in it than he and more wicked, while Labīd took it and put it under the stone of the well. When they had tied the knots, the Prophet ﷺ at once found that his sight was not as he knew it. One of the sisters went in secretly to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, learned what he had found wrong with his sight, and took the news back to her sisters and Labīd. One of them said: "If he is a prophet he will be informed; and if he is otherwise, this sorcery will bewilder him until his reason goes."[^s3.410]
 
@@ -43,7 +43,7 @@ It seemed to the Prophet ﷺ that he was doing a thing when he was not doing it.
 
 Then one day or one night, while he was with ʿĀʾishah, he called on Allāh again and again.[^bukh5763][^musl2189] He told her that Allāh had answered him about that in which his cure lay. Two men had come to him, one sitting at his head and the other at his feet. One asked the other what ailed the man, and was told that he was bewitched; asked who had done it, he answered: "Labīd b. al-Aʿṣam."[^bukh3268] The sorcery was in a comb, combed-out hair and the spathe of a male palm's spadix,[^bukh5763] placed under a stone[^bukh5765] in the well of Dharwān,[^bukh5763] also called Dhū Arwān.[^musl2189] It was a well in Madīnah, in the garden of Banū Zurayq.[^musl2189b]
 
-According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the two were [[Jibrīl]] and Mīkāʾīl ﵊. In his report Mīkāʾīl says, "Jibrīl, your companion is ailing", and Jibrīl agrees.[^s3.411] The remedy given there was to drain the well, turn over the rock, take out what was beneath it, in which was a likeness of eleven knots, and burn it; he would then recover, by the permission of Allāh.[^s3.411]
+According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the two were [[Jibrīl]] and Mīkāʾīl ﵊. In his report Mīkāʾīl says, "Jibrīl, your companion is ailing", and Jibrīl agrees.[^s3.411] The remedy given there was to drain the well, turn over the rock, take the *kudyah*, in which was a likeness of eleven knots, and burn it; he would then recover, by the permission of Allāh.[^s3.411] The same report calls the well that of Maymūn and places the *kudyah* under a rock in the water.[^s3.411] A *kudyah* is a thick, hard piece on which the pickaxe has no effect.[^s3.411n]
 
 ## At the well
 
@@ -67,7 +67,7 @@ Al-Nawawī drew from the repeated supplication that calling on Allāh, and repea
 
 **Whether it was taken out.** In one narration the Prophet ﷺ came to the well and took it out,[^bukh5765] while in another he answers "No" when ʿĀʾishah asks whether he had done so.[^bukh5766] Her question in the other wording, "Will you not use a *nushrah*?", may also be understood as asking about taking out. On that reading, what was meant is the contents of the spathe and not the spathe itself.[^s3.415] In Muslim she asks whether he will not burn it, or, in another report, asks him to take it out.[^musl2189]
 
-**Who sat at his head.** Al-Dimyāṭī said that the one at his head was Jibrīl.[^s3.411] One wording has the one at his head as the speaker who opens the exchange, and Ibn Ḥajar thought this the more correct.[^s3.411]
+**Who sat at his head.** Al-Dimyāṭī said that the one at his head was Jibrīl.[^s3.411] One wording has the one at his head as the speaker who opens the exchange, and Ibn Ḥajar held that this seems the more correct.[^s3.411]
 
 ## The reality of sorcery
 
@@ -75,7 +75,7 @@ Al-Nawawī drew from the repeated supplication that calling on Allāh, and repea
 
 Al-Māzarī also rejected the denial of sorcery's reality, since transmitted texts affirm it.[^s3.412] Some innovators rejected this ḥadīth on the ground that it lowers the rank of prophethood and undermines confidence in the Law. Al-Māzarī answered that decisive proofs establish the Prophet's ﷺ truthfulness and his protection from error in conveying the message. Al-Qāḍī ʿIyāḍ said that the reports make clear that the sorcery had power only over his body and outward limbs, not over his heart, reason or belief.[^musl2189b]
 
-Al-Nawawī said that practising sorcery is a major sin by consensus, and that it is unbelief if it involves a word or act of unbelief, such as worship of devils or stars. Teaching and learning it are forbidden; one who engages in what entails unbelief is asked to repent and is not put to death, and otherwise is given a discretionary punishment.[^s3.412] Mālik held instead that the sorcerer is an unbeliever who is put to death without being asked to repent, a view also held by Aḥmad and a group of the Companions and Successors, and to which [[al-Bukhārī]] inclined.[^s3.412][^s3.413]
+Al-Nawawī said that practising sorcery is forbidden and is a major sin by consensus, that the Prophet ﷺ counted it among the seven destroying sins, and that it is unbelief if it involves a word or act of unbelief, such as worship of devils or stars. Teaching and learning it are forbidden; one who engages in what entails unbelief is asked to repent and is not put to death, and otherwise is given a discretionary punishment.[^s3.412] Mālik held instead that the sorcerer is an unbeliever who is put to death without being asked to repent, a view also held by Aḥmad and a group of the Companions and Successors, and to which [[al-Bukhārī]] inclined.[^s3.412][^s3.413]
 
 Ibn Ḥajar reported that some scholars allowed learning sorcery in order to tell what in it is unbelief, or to remove it from someone afflicted. In the first case mere knowledge, with sound belief, is not forbidden, since it differs from practising it. The second is not lawful if it can be done only through some kind of unbelief or wickedness, and is otherwise allowed.[^s3.413]
 
@@ -87,6 +87,7 @@ Ibn Ḥajar reported that some scholars allowed learning sorcery in order to tel
 
 [^s3.410]: *Subul al-Hudā*, 3:410, the report of ʿUmar b. al-Ḥakam and that of ʿAbd al-Raḥmān b. Kaʿb b. Mālik from Ibn Saʿd; that of Yaḥyā b. Yaʿmar from ʿAbd al-Razzāq.
 [^s3.411]: *Subul al-Hudā*, 3:411.
+[^s3.411n]: *Subul al-Hudā*, 3:411 n. 2 (taḥqīq).
 [^s3.412]: *Subul al-Hudā*, 3:412.
 [^s3.413]: *Subul al-Hudā*, 3:413.
 [^s3.414]: *Subul al-Hudā*, 3:414, from Ibn Saʿd.
