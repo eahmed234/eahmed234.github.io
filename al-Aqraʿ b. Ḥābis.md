@@ -54,7 +54,7 @@ Al-Aqraʿ said to the Prophet ﷺ that those who had pledged allegiance to him f
 
 Once al-Aqraʿ was sitting with the Prophet ﷺ when he kissed [[al-Ḥasan b. ʿAlī|al-Ḥasan b. ʿAlī]] ﵄. Al-Aqraʿ remarked that he had ten children and had never kissed any of them, and the Prophet ﷺ looked at him and said, "Whoever shows no mercy is shown none."[^bukh5997][^musl2318]
 
-He and ʿUyaynah came in while the Prophet ﷺ was being cupped and asked what it was; he told them that it was cupping, the best treatment they had.[^s12.146] The two also asked him for something, and he told [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] to write it for them, sealed it and had it given to them. Al-Aqraʿ then asked whether he was to carry a sheet without knowing what was in it, like the sheet of al-Mutalammis; in another version it was ʿUyaynah who said this.[^s11.391] Al-Aqraʿ was one of the witnesses to the document the Prophet ﷺ gave the [[Wafd Najrān|people of Najrān]].[^s6.420]
+He and ʿUyaynah came in while the Prophet ﷺ was being cupped, and one of the two asked what it was; the Prophet ﷺ said that it was cupping, the best treatment they had.[^s12.146] The two also asked him for something, and he told [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] to write it for them, sealed it and had it given to them. Al-Aqraʿ then asked whether he was to carry a sheet without knowing what was in it, like the sheet of al-Mutalammis; in another version it was ʿUyaynah who said this.[^s11.391] Al-Aqraʿ was one of the witnesses to the document the Prophet ﷺ gave the [[Wafd Najrān|people of Najrān]].[^s6.420]
 
 ## After the Prophet's death
 
