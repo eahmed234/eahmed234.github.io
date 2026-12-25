@@ -4428,3 +4428,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.51.08, I4.52.01 — the report on sacrificial meat and «أمر ابن حذافة», with no object, followed by an empty «قلت:»; reading taken: as printed, no order supplied, and Ibn ʿAsākir's verdict (I4.51.10) kept beside it
 - 2026-12-25 · ledger · I4.52.04 — «بعث عبد الله بن حذافة» gives no errand; reading taken: none supplied
 - 2026-12-25 · ledger · I4.52.11 — the bracketed words on the captive thrown into the pot are missing from one manuscript; reading taken: cited as matn
+
+## Khawlah bint Ḥakīm
+- 2026-12-25 · ledger · I8.116.06 — «بشر بن سعيد», while Muslim 2708 has «بسر بن سعيد»; reading taken: Bishr as printed
+- 2026-12-25 · ledger · I8.116.10 — «كنت خولة» for «كانت»; reading taken: "was"
+- 2026-12-25 · ledger · I8.117.07 — ʿĀʾishah's answer on fasting and night prayer does not make clear who fasts and prays; reading taken: rendered as printed; a note says only that she was as one with no husband and that he was reproved
+- 2026-12-25 · ledger · I8.117.09 — whether «وكان عثمان بن مظعون مات عنها» is still Ibn al-Kalbī's; reading taken: kept with his sentence, noted as unclear
+- 2026-12-25 · ledger · M2708.02 — the second narration prints «حليم» for «حكيم»; reading taken: the same woman, print kept in the snippet
