@@ -3991,3 +3991,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S11.338.09 — the account of Bādhān breaks off at «فبعث باذان.» and 11:339 opens the next chapter; reading taken: the note does not tell the story
 - 2026-12-25 · ledger · S11.342.21 — «وشهد … عمله بالمدينة» (whether he named Khālid at Muʾtah or on seeing his deed from Madīnah); reading taken: named at the campaign of Muʾtah
 - 2026-12-25 · verify · S6.193.03 — whose conclusion «ولعل المصير إلى ما في البخاري» is, inside a long quotation; reading taken: "it has also been judged … perhaps the preferable", no speaker named
+## Sariyyat Ḥismā
+- 2026-12-25 · ledger · S6.88.22 — the wording of Zayd's order to the army, and who spent the evening in their gathering place, are unclear; reading taken: he had it called out that they go down back the way they came; the last clause is left out of the note
+- 2026-12-25 · rewrite · S6.88.11, S6.89.25 — the heading gives Jumādā al-Ākhirah of year six, while *Zād al-Maʿād* puts the expedition after al-Ḥudaybiyah; reading taken: both reported, no year tag
+- 2026-12-25 · fix · S 6:88 — «غطفان» is listed among the clans that had gathered when Rifāʿah brought the letter; the page does not say it is the Ghaṭafān of the vault's note; reading taken: the name stands unlinked
+- 2026-12-25 · fix · S 6:88, 6:90 — the narrative prints «عوص», the chapter's gloss spells «عوض» with ḍād; reading taken: ʿAwṣ, as in the narrative
