@@ -11,7 +11,7 @@ tags:
   - sabab_al_nuzul
   - makki
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (2:345–350; 5:179–180); Ṣaḥīḥ al-Bukhārī, nos. 3614, 4725, 4728, 4729, 5011; Ṣaḥīḥ Muslim, nos. 795, 809"
+primary_source: "[[Subul al-Hudā war-Rashād]] (2:345–350; 5:179–180); Ṣaḥīḥ al-Bukhārī, nos. 3614, 4725, 4728, 4729, 5011; Ṣaḥīḥ Muslim, nos. 795, 809; al-Bidāyah wa-l-Nihāyah (8:257, 517–518)"
 ---
 
 # Sūrat al-Kahf (سورة الكهف)
@@ -38,13 +38,17 @@ The sūrah also forbids saying "I shall do that tomorrow" without adding "if All
 
 ### Dhū al-Qarnayn
 
-The travelling man is Dhū al-Qarnayn. His name is disputed: al-Ṣaʿb, al-Mundhir and others have been given. So is his prophethood. One group held firmly that he was a prophet, and this is reported from ʿAbdullāh b. ʿAmr b. al-ʿĀṣī. In a ḥadīth from [[Abū Hurayrah]] ﵁, the Messenger of Allāh ﷺ said: "I do not know whether Dhū al-Qarnayn was a prophet or not." [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said, in a report whose chain the *ḥuffāẓ* graded sound, that he was neither a prophet nor a king but a righteous servant who loved Allāh and was loved by Him.[^s2.348] Most hold that he was one of the righteous kings. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that the man of the Qurʾān is earlier than the Greek Alexander and not the same person.[^s2.349]
+The travelling man is Dhū al-Qarnayn. His name is disputed: al-Ṣaʿb, al-Mundhir and others have been given, and al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged al-Ṣaʿb the weightiest. His prophethood is disputed too. One group held firmly that he was a prophet; this is reported from ʿAbdullāh b. ʿAmr b. al-ʿĀṣī, and Ibn Ḥajar held that the apparent sense of the Qurʾān supports it. In a ḥadīth from [[Abū Hurayrah]] ﵁, the Messenger of Allāh ﷺ said: "I do not know whether Dhū al-Qarnayn was a prophet or not." [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said, in a report whose chain the *ḥuffāẓ* graded sound, that he was neither a prophet nor a king but a righteous servant who loved Allāh and was loved by Him.[^s2.348] Most hold that he was one of the righteous kings. Ibn Ḥajar concluded that the man of the Qurʾān is earlier than the Greek Alexander and not the same person.[^s2.349]
 
 ### The spirit
 
-On the spirit that gives life to the body, the answer was that it is of the Lord's command (17:85): knowledge of it belongs to Him.[^s2.350] Ibn Isḥāq's account indicates that this verse is Makkan, while the two Ṣaḥīḥs report that the Jews asked the Prophet ﷺ about the spirit in Madīnah and that the verse came down then. Ibn Ḥajar held that the two can be reconciled if it came down more than once, and that otherwise what is in the *Ṣaḥīḥ* is sounder.[^s2.350]
+On the spirit that gives life to the body, the answer was that it is of the Lord's command (17:85): knowledge of it belongs to Him.[^s2.350] Ibn Isḥāq's account indicates that this verse is Makkan, as does a report of al-Tirmidhī from Ibn ʿAbbās whose narrators are those of Muslim. The two Ṣaḥīḥs, however, report that the Jews asked the Prophet ﷺ about the spirit in Madīnah and that the verse came down then. Ibn Ḥajar held that the two can be reconciled if it came down more than once, and that otherwise what is in the *Ṣaḥīḥ* is sounder.[^s2.350]
 
 When the answers came, Quraysh recognised their truth, but envy stood in the way, and one of them told the others not to listen to the Qurʾān but to talk noisily over it (41:26).[^s2.350]
+
+## The poor companions
+
+In a report from [[Khabbāb b. al-Aratt|Khabbāb]] ﵁, [[al-Aqraʿ b. Ḥābis]] and [[ʿUyaynah b. Ḥiṣn]] found the Messenger of Allāh ﷺ sitting with Khabbāb and other weak believers, scorned them, and asked that they be made to leave when the two came to him. Al-Anʿām 52, which forbids driving away those who call upon their Lord, then came down. The Prophet ﷺ used to sit with them and rise when he wished to, leaving them, and Allāh sent down the command to keep himself patient with them (18:28). Its words about obeying one whose heart had been made heedless meant ʿUyaynah and al-Aqraʿ.[^b8.517][^b8.518]
 
 ## Mūsā and al-Khaḍir
 
@@ -54,7 +58,11 @@ Ibn ʿAbbās, rejecting a claim by Nawf al-Bikālī that the Mūsā who met al-K
 
 Muṣʿab asked his father Saʿd whether "the greatest losers in their deeds" (18:103) were the Ḥarūriyyah. He answered that they were the Jews, who denied Muḥammad ﷺ, and the Christians, who disbelieved in Paradise and said that there is no food or drink in it. The Ḥarūriyyah, he said, were those who break Allāh's covenant after confirming it, and he used to call them transgressors.[^bukh4728]
 
-The Messenger of Allāh ﷺ said that a great, fat man would come on the Day of Resurrection who would not weigh with Allāh as much as a gnat's wing, and he cited the words "We shall assign them no weight on the Day of Resurrection" (18:105).[^bukh4729]
+The Messenger of Allāh ﷺ said that a great, fat man would come on the Day of Resurrection who would not weigh with Allāh as much as a gnat's wing. With this come the words: "Recite: 'We shall assign them no weight on the Day of Resurrection'" (18:105).[^bukh4729]
+
+## The last verse
+
+It is said that the closing verse, on doing righteous work and associating no one in the worship of one's Lord (18:110), came down about [[Ayman b. ʿUbayd]] al-Ḥabashī ﵁ and his companions.[^b8.257]
 
 ## Recitation
 
@@ -69,6 +77,7 @@ At [[Ghazwat Dhāt al-Riqāʿ]], [[ʿAbbād b. Bishr]] ﵁ was keeping watch at 
 - *Ṣaḥīḥ al-Bukhārī*.
 - *Ṣaḥīḥ Muslim*.
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr.
 
 [^s2.345]: *Subul al-Hudā*, 2:345, from Ibn Isḥāq.
 [^s2.346]: *Subul al-Hudā*, 2:346, from Ibn Isḥāq.
@@ -85,3 +94,6 @@ At [[Ghazwat Dhāt al-Riqāʿ]], [[ʿAbbād b. Bishr]] ﵁ was keeping watch at 
 [^bukh5011]: *Ṣaḥīḥ al-Bukhārī*, no. 5011.
 [^musl795]: *Ṣaḥīḥ Muslim*, no. 795.
 [^musl809]: *Ṣaḥīḥ Muslim*, no. 809.
+[^b8.257]: *al-Bidāyah wa-l-Nihāyah*, 8:257.
+[^b8.517]: *al-Bidāyah wa-l-Nihāyah*, 8:517, from Ibn Mājah.
+[^b8.518]: *al-Bidāyah wa-l-Nihāyah*, 8:518, from Ibn Mājah.

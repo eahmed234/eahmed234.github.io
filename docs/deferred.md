@@ -4496,3 +4496,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥamnah bint Jaḥsh
 - 2026-12-25 · rewrite · S3.225.02 — «وهاجر جميع بني جحش بنسائهم» does not name Ḥamnah; reading taken: her emigration is not stated and the old `muhajir` tag is dropped
 - 2026-12-25 · ledger · I8.89.05 — whether «وهي والدة محمد بن طلحة» is still Ibn Saʿd's is not marked; reading taken: only the Khaybar allotment is attributed to him
+## Sūrat al-Kahf
+- 2026-12-25 · verify · K4729.01 — «وقال: اقرؤوا» does not make clear who says "Recite" (the Prophet ﷺ or the narrator); reading taken: "With this come the words", no speaker named
