@@ -4572,5 +4572,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S12.274.06 — «عبد الله بن أنيس» (no nisbah) is said to have wasted away and died of grief at the Prophet's ﷺ death, against his death in year 54; reading taken: not identified with al-Juhanī, left out
 - 2026-12-25 · rewrite · S5.337.01 — «عبد الله بن أنيس» (no nisbah) bears witness for Abū Qatādah at Ḥunayn; reading taken: not identified, left out
 - 2026-12-25 · rewrite · S7.367.09 — al-Ṭabarānī's report of «عبد الله بن أنيس» and the Prophet's ﷺ staff, no nisbah and unclear who hands it to whom; reading taken: left out
-- 2026-12-25 · verify · B 11:248 — says al-Juhanī did not witness Badr, witnessed what came after, and broke the idols with Muʿādh; these are prophetic-era facts and *al-Bidāyah* is for what follows the Prophet's ﷺ death; reading taken: only the death dates used
+- 2026-12-25 · fix · B 11:248 — a notice after 8:79 that also states prophetic-era facts about al-Juhanī; reading taken: death dates and absence from Badr used, the breaking of idols with Muʿādh left out
+- 2026-12-25 · fix · I 4:13 (no. 4566) — «السلمي» is unvowelled; reading taken: al-Salamī, as vowelled at *Subul* 5:474
 - 2026-12-25 · verify · B 8:325 — brotherhood between al-Arqam and «عبد الله بن أنيس», no nisbah, and a prophetic-era fact from *al-Bidāyah*; reading taken: left out

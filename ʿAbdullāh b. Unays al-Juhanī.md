@@ -33,7 +33,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:13
 
 *The Companion sent alone against the chief who was gathering men at ʿUranah*
 
-ʿAbdullāh b. Unays al-Juhanī ﵁, Abū Yaḥyā al-Madanī, was a Companion and an ally of [[Banū Salimah]] of the [[al-Anṣār|Anṣār]].[^i4.13] He attended the pledge of al-ʿAqabah and what came after it, and the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent him alone against an enemy chief at ʿUranah, whom he killed.[^i4.14][^s6.36]
+ʿAbdullāh b. Unays al-Juhanī ﵁, Abū Yaḥyā al-Madanī, was a Companion and an ally of [[Banū Salimah]] of the [[al-Anṣār|Anṣār]].[^i4.13] He attended the pledge of al-ʿAqabah, and the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent him alone against an enemy chief at ʿUranah, whom he killed.[^i4.14][^s6.36]
 
 ## Name and lineage
 
@@ -41,7 +41,7 @@ He was of the descendants of al-Burak b. Wabarah of Quḍāʿah. His grandfather
 
 ## Islam
 
-He was one of those who broke the idols of Banū Salimah.[^i4.14] He attended al-ʿAqabah,[^i4.14] and also [[Ghazwat Uḥud|Uḥud]].[^s5.144t] He is said to have prayed towards both qiblahs.[^i4.14]
+He was one of those who broke the idols of Banū Salimah.[^i4.14] He attended al-ʿAqabah.[^i4.14] He was not at Badr, but attended what came after it.[^b11.248] He was at [[Ghazwat Uḥud|Uḥud]].[^s5.144t] He is said to have prayed towards both qiblahs.[^i4.14]
 
 ## Expeditions
 
@@ -81,9 +81,9 @@ Several reports name an ʿAbdullāh b. Unays, and it is disputed which of them c
 
 **The expedition against Sufyān.** Muḥibb al-Dīn al-Ṭabarī was unsure which ʿAbdullāh b. Unays killed Sufyān. Al-Ṣāliḥī rejects the doubt: it was al-Juhanī, who is better known than the five Companions who share his name and his father's.[^s6.37]
 
-**The remark about Kaʿb.** At [[Ghazwat Tabūk|Tabūk]], when the Prophet ﷺ asked after [[Kaʿb b. Mālik]], a man of Banū Salimah said that his two cloaks and his looking at his own sides had kept him back.[^bukh4418] Al-Wāqidī named the speaker as ʿAbdullāh b. Unays. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concludes that the man of Banū Salimah in the *Ṣaḥīḥ* is al-Juhanī.[^i4.13] Al-Wāqidī is also reported as saying that he was ʿAbdullāh b. Unays al-Salamī, not al-Juhanī.[^s5.474]
+**The remark about Kaʿb.** At [[Ghazwat Tabūk|Tabūk]], when the Prophet ﷺ asked after [[Kaʿb b. Mālik]], a man of Banū Salimah said that his two cloaks and his looking at his own sides had kept him back.[^bukh4418] Al-Wāqidī named the speaker as ʿAbdullāh b. Unays al-Salamī, not al-Juhanī.[^s5.474] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] likewise concludes that the man of Banū Salimah in the *Ṣaḥīḥ* is al-Salamī.[^i4.13]
 
-**Laylat al-Qadr.** One narrator of the report calls him ʿAbdullāh b. Unays al-Sulamī. Ibn Ḥajar thinks this an error for al-Juhanī, through whom the ḥadīth is known.[^i4.13]
+**Laylat al-Qadr.** One narrator of the report calls him ʿAbdullāh b. Unays al-Salamī. Ibn Ḥajar thinks this an error and that he is al-Juhanī, through whom the ḥadīth is known.[^i4.13]
 
 **The stoning.** A man who had confessed four times to adultery ran from his stoning, and ʿAbdullāh b. Unays met him, threw a camel's shank-bone at him and killed him.[^s9.203] Ibn Mandah's book identifies the man from whose stoning Māʿiz died as ʿAbdullāh b. Unays al-Aslamī. Abū Mūsā allowed that this was al-Juhanī, which Ibn Ḥajar does not find far-fetched.[^i4.13]
 
@@ -105,7 +105,7 @@ Several reports name an ʿAbdullāh b. Unays, and it is disputed which of them c
 [^s5.144]: *Subul al-Hudā*, 5:144, from Muḥammad b. ʿUmar.
 [^s5.144t]: *Subul al-Hudā*, 5:144 n. 3 (taḥqīq).
 [^s5.474]: *Subul al-Hudā*, 5:474.
-[^s6.36]: *Subul al-Hudā*, 6:36; Abū Dāwūd's narration has a *ḥasan* chain.
+[^s6.36]: *Subul al-Hudā*, 6:36; a combined account in the wording of Muḥammad b. ʿUmar. Abū Dāwūd's narration has a *ḥasan* chain.
 [^s6.37]: *Subul al-Hudā*, 6:37.
 [^s6.102]: *Subul al-Hudā*, 6:102.
 [^s6.104]: *Subul al-Hudā*, 6:104, from Ibn ʿUqbah, Ibn Isḥāq, al-Wāqidī, Ibn Saʿd and others.
