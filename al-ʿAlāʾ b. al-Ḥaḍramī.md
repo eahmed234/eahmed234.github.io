@@ -4,9 +4,11 @@ arabic: العلاء بن الحضرمي
 aliases:
   - "al-Ala ibn al-Hadrami"
 type: person
-father: "ʿAbdullāh al-Ḥaḍramī"
+father: "al-Ḥaḍramī (ʿAbdullāh or ʿAbbād)"
 siblings:
   - "ʿAmr b. al-Ḥaḍramī"
+  - "ʿĀmir b. al-Ḥaḍramī"
+  - "Shurayḥ b. al-Ḥaḍramī"
   - "al-Ṣaʿbah bint al-Ḥaḍramī"
 confederacy: "Ally of Banū Umayyah"
 role: "Governor of al-Baḥrayn"
@@ -28,9 +30,9 @@ Al-ʿAlāʾ b. al-Ḥaḍramī ﵁ was a Companion whom the Prophet ﷺ appointe
 
 ## Name and family
 
-His father, ʿAbdullāh al-Ḥaḍramī, had settled in [[Makkah al-Mukarramah|Makkah]] and made an alliance with Ḥarb b. Umayyah, the father of [[Abū Sufyān b. Ḥarb|Abū Sufyān]].[^i4.445] Al-ʿAlāʾ was accordingly counted among the allies of Banū Umayyah.[^b8.350]
+His father, ʿAbdullāh al-Ḥaḍramī, had settled in [[Makkah al-Mukarramah|Makkah]] and made an alliance with Ḥarb b. Umayyah, the father of [[Abū Sufyān b. Ḥarb|Abū Sufyān]].[^i4.445] Al-ʿAlāʾ was one of the allies of Banū Umayyah.[^b8.350]
 
-He had ten brothers.[^b8.350] One of them, ʿAmr b. al-Ḥaḍramī, was the first of the polytheists to be killed, and his property was the first from which the Muslims took a fifth; it was on his account that the battle of [[Ghazwat Badr al-Kubrā|Badr]] took place.[^i4.445] His sister al-Ṣaʿbah bint al-Ḥaḍramī was the mother of [[Ṭalḥah b. ʿUbaydillāh]] ﵁.[^i3.430]
+He had ten brothers.[^b8.350] One of them, ʿAmr b. al-Ḥaḍramī, was the first of the polytheists to be killed, and his property was the first from which the Muslims took a fifth; it was on his account that the battle of [[Ghazwat Badr al-Kubrā|Badr]] took place.[^i4.445] The Muslims killed him in the expedition of [[ʿAbdullāh b. Jaḥsh]] ﵁. Another brother, ʿĀmir, on the day of Badr, as the two sides stood in ranks, uncovered himself on [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]'s order and cried "Alas, ʿAmr!", and the fighting flared up. Shurayḥ, also a brother, was one of the best of the Companions.[^b8.350] His sister al-Ṣaʿbah bint al-Ḥaḍramī was the mother of [[Ṭalḥah b. ʿUbaydillāh]] ﵁.[^i3.430]
 
 ## Mission to al-Baḥrayn
 
@@ -42,7 +44,7 @@ The Prophet ﷺ had made peace with the people of al-Baḥrayn and appointed al-
 
 [[Abū Hurayrah]] ﵁ was sent with al-ʿAlāʾ to Hajar,[^s11.367] and the Prophet ﷺ charged al-ʿAlāʾ to treat him well.[^s11.364][^i7.358] When al-ʿAlāʾ asked him what he would like, Abū Hurayrah asked to give the [[al-Adhān|call to prayer]] for him, and that al-ʿAlāʾ should not get ahead of him in saying *āmīn*.[^i7.358]
 
-From al-Baḥrayn al-ʿAlāʾ wrote to the Prophet ﷺ about an orchard shared between brothers, one of whom had accepted Islam. He was ordered to take the tithe from the Muslim and the land-tax (*kharāj*) from the other.[^b8.352] He also sent al-ʿAlāʾ b. Jāriyah to the Prophet ﷺ with the *ṣadaqah* of ʿAbd al-Qays and the *jizyah*.[^i5657]
+From al-Baḥrayn al-ʿAlāʾ wrote to the Prophet ﷺ about an orchard shared between brothers, one of whom had accepted Islam. He was ordered to take the tithe from the Muslim and the land-tax (*kharāj*) from the one who had not accepted Islam.[^b8.352] Al-ʿAlāʾ also sent al-ʿAlāʾ b. Jāriyah to the Prophet ﷺ with the *ṣadaqah* of ʿAbd al-Qays and the *jizyah*.[^i5657]
 
 ## Other services
 
@@ -50,31 +52,31 @@ The Prophet ﷺ also sent al-ʿAlāʾ to the people of ʿUmān, after they had a
 
 ## Narration
 
-He narrated from the Prophet ﷺ, and among the Companions al-Sāʾib b. Yazīd and Abū Hurayrah narrated from him.[^i4.445] Three ḥadīths are counted to him from the Prophet ﷺ.[^b8.351] One of them, transmitted by al-Sāʾib, is that an emigrant (*muhājir*) may stay three days in Makkah after returning from [[Minā]].[^bukh3933][^musl1352] The editor of *Ṣaḥīḥ Muslim* explains that those who had emigrated from Makkah before the Conquest were forbidden to settle there again, and were then permitted to stay three days after completing a pilgrimage or other business.[^musl1352b]
+He narrated from the Prophet ﷺ, and among the Companions al-Sāʾib b. Yazīd and Abū Hurayrah narrated from him.[^i4.445] Three ḥadīths are counted to him from the Prophet ﷺ.[^b8.351] One of them, transmitted by al-Sāʾib, is that an emigrant (*muhājir*) may stay three days in Makkah after returning from [[Minā]].[^bukh3933][^musl1352] The editor of *Ṣaḥīḥ Muslim* explains that those who had emigrated from Makkah before the Conquest were forbidden to settle there again, and were then permitted to stay three days after completing a pilgrimage or other business.[^musl1352b] Another, related by a son of al-ʿAlāʾ, is that his father wrote to the Prophet ﷺ and began the letter with his own name.[^b8.352]
 
 ## Under Abū Bakr
 
 When the Prophet ﷺ died, wealth came to Abū Bakr from al-ʿAlāʾ, and Abū Bakr called for anyone who was owed a debt or had been given a promise by the Prophet ﷺ. [[Jābir b. ʿAbdillāh]] ﵁ came forward and received three times five hundred.[^bukh2683][^musl2314]
 
-During the apostasy in al-Baḥrayn, Abū Bakr sent al-ʿAlāʾ there, and [[Thumāmah b. Uthāl]] ﵁ came to him as he drew near.[^b9.476] One night on this campaign the camels bolted with the army's provisions, tents and drink, leaving the men with nothing but their clothes.[^b9.477] After the dawn prayer al-ʿAlāʾ continued in supplication, and Allāh created a great pool of pure water beside them.[^b9.477] Learning that the apostates were drunk, he attacked them at once and killed great numbers of them.[^b9.478] He then pursued those who had fled to Dārīn, taking his army across an inlet that was a day and a night's voyage for ships; they walked as on soft sand, and the water did not cover the camels' feet or reach the horses' knees.[^b9.478][^b9.479] He wrote to Abū Bakr of this, and Abū Bakr sent him his thanks.[^b9.479]
+During the apostasy in al-Baḥrayn, Abū Bakr sent al-ʿAlāʾ there.[^b9.476] As he drew near, [[Thumāmah b. Uthāl]] ﵁ came to him with a great host.[^b9.476][^b9.477] One night on this campaign the camels bolted with the army's provisions, tents and drink, leaving the men with nothing but their clothes. After the dawn prayer al-ʿAlāʾ continued in supplication, and Allāh created a great pool of pure water beside them; before the day was far advanced the camels came back from every side with their loads.[^b9.477] Learning that the apostates were drunk, al-ʿAlāʾ attacked them at once and killed great numbers of them.[^b9.478] He then pursued those who had fled to Dārīn, taking his army across an inlet that was a day and a night's voyage for ships; they walked as on soft sand, and the water did not cover the camels' feet or reach the horses' knees. He fought the enemy on the other shore, overcame them and took their spoils, and crossed back, all in one day.[^b9.478][^b9.479] He wrote to Abū Bakr of this, and Abū Bakr sent him his thanks.[^b9.479]
 
 ## Under ʿUmar
 
 ʿUmar removed al-ʿAlāʾ from al-Baḥrayn, gave it to Qudāmah b. Maẓʿūn, and later restored al-ʿAlāʾ to it.[^b10.054] Al-Wāqidī places him over al-Yamāmah and al-Baḥrayn in the year 16.[^b10.031]
 
-Al-ʿAlāʾ then carried an army by sea to Fāris without ʿUmar's permission.[^b10.054] ʿUmar wrote to [[ʿUtbah b. Ghazwān]] ﵁ that al-ʿAlāʾ had disobeyed him and left his men cut off, and ordered him to bring them in before they were destroyed.[^b10.055] In his anger ʿUmar removed al-ʿAlāʾ and ordered him to join [[Saʿd b. Abī Waqqāṣ]] ﵁ with those who were with him, placed under Saʿd's authority.[^b10.055]
+Al-ʿAlāʾ vied with [[Saʿd b. Abī Waqqāṣ]] ﵁ and wished to do in Fāris something like what Saʿd had done there. He carried an army by sea to Fāris without ʿUmar's permission.[^b10.054] The army inflicted a great slaughter on the Persians, but its ships then sank and it found no way back by sea.[^b10.055] ʿUmar wrote to [[ʿUtbah b. Ghazwān]] ﵁ that al-ʿAlāʾ had disobeyed him and left his men cut off, and ordered him to bring them in before they were destroyed. In his anger ʿUmar removed al-ʿAlāʾ and ordered him to join Saʿd with those who were with him, placed under Saʿd's authority.[^b10.055]
 
 ## Merits
 
 It used to be said that his supplication was answered and that he waded into the sea by words he spoke, something well known in the books of the conquests.[^i4.445] In [[Ibn Kathīr]]'s judgement he was one of the leading Companions, of the scholars and worshippers whose supplication was answered.[^b9.477] Several wonders (*karāmāt*) are narrated of him: that his army marched on the surface of the sea, that rain fell in answer to his prayer when they needed water, and that no trace of him was found after his burial, as he had asked of Allāh.[^b8.351]
 
-In a report from [[Anas b. Mālik]] ﵁, ʿUmar put al-ʿAlāʾ in command of an army. When thirst overcame the men and their mounts on a Friday, he prayed two *rakʿahs* and raised his hand to the sky, and rain poured down before he had lowered it. He then called on Allāh at an inlet and told the army to cross in His name, and the water did not wet the hooves of their mounts.[^b9.052]
+In a report from [[Anas b. Mālik]] ﵁, ʿUmar put al-ʿAlāʾ in command of an army. When thirst overcame the men and their mounts on a Friday, he prayed two *rakʿahs* and raised his hand to the sky, and rain poured down before he had lowered it. The enemy had crossed an inlet to an island. He called on Allāh at the inlet and told the army to cross in His name, and the water did not wet the hooves of their mounts; they fell upon the enemy unawares, killing and taking captives.[^b9.052]
 
 ## Death
 
 He died in the year 14, or, it is also said, in the year 21.[^i4.445][^b10.149] According to one account, ʿUmar removed him from al-Baḥrayn and appointed him over al-Baṣrah, and he died on the way there in the year 21.[^b8.351] According to another, ʿUmar put Abū Hurayrah in his place and appointed him over al-Kūfah, and he died before reaching it, on his return from the *ḥajj*.[^b10.149]
 
-In the report from Anas, he died a short while after the crossing, and his companions washed and buried him. A man then told them that the ground there cast out its dead. When they dug down to move him, the grave niche was empty and filled with a gleaming light as far as the eye could see, so they put the earth back and left.[^b9.053]
+In the report from Anas, he died a short while after the crossing, and his companions washed and buried him.[^b9.052][^b9.053] A man then told them that the ground there cast out its dead. When they dug down to move him, the grave niche was empty and filled with a gleaming light as far as the eye could see, so they put the earth back and left.[^b9.053]
 
 ## Disputed points
 
