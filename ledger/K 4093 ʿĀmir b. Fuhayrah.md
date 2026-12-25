@@ -1,7 +1,7 @@
 # ʿĀmir b. Fuhayrah — *Ṣaḥīḥ al-Bukhārī* nos. 4093 and 3905 (coverage pass)
 
 - pages read: K 4093, 3905, 2263, 5807 in full.
-- feeds: ʿĀmir b. Fuhayrah
+- feeds: ʿĀmir b. Fuhayrah, ʿAmr b. Umayyah al-Ḍamrī
 - skipped: isnāds; in 3905 and 4093 what does not bear on ʿĀmir; the sentences of 3905 already ledgered (K3905.01–09 in the K 678 ledger); 2263 and 5807 repeat 3905 on him.
 - unsettled: K4093.01 — whom «أخو عائشة لأمها» describes, and the owner's name against al-Iṣābah (I3.482.09).
 
