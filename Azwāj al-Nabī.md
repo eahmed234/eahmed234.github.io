@@ -83,15 +83,17 @@ He divorced Ḥafṣah and then took her back. A report with a weak chain has hi
 
 The wives are as mothers to the believers in the greatness of their sanctity and in the lasting prohibition of marrying them, but not in being looked at or being alone with men. Their daughters are not called sisters of the believers, nor their brothers and sisters uncles and aunts of the believers.[^s11.146] It is said that they are mothers of the men only, since ʿĀʾishah told a woman who called her "mother": "I am only the mother of your men."[^s11.146]
 
-ʿUmar asked the Prophet ﷺ to have the Mothers of the Believers screened, and the verse of the *ḥijāb* was sent down.[^bukh4790] When he took Ṣafiyyah, the Muslims said that if he veiled her she was one of the Mothers of the Believers, and if not, one whom his right hand possessed.[^bukh4213] Umm Salamah, ʿĀʾishah and Ḥafṣah are counted among the Qurʾān reciters of the Companions,[^s11.332] and al-Zuhrī rated ʿĀʾishah's knowledge above that of all the other Mothers of the Believers and all women.[^i8.233] The other wives would not let anyone come in to them on the strength of a suckling like that of [[Sālim Mawlā Abī Ḥudhayfah|Sālim]], which they considered a dispensation for him alone.[^musl1454]
+ʿUmar asked the Prophet ﷺ to have the Mothers of the Believers screened, and the verse of the *ḥijāb* was sent down.[^bukh4790] When he took Ṣafiyyah, the Muslims said that if he veiled her she was one of the Mothers of the Believers, and if not, one whom his right hand possessed.[^bukh4213] Umm Salamah, ʿĀʾishah and Ḥafṣah are counted among the Qurʾān reciters of the Companions,[^s11.332] and al-Zuhrī said that if ʿĀʾishah's knowledge were set against the knowledge of all the Mothers of the Believers and of all women put together, hers would be the greater.[^i8.233] The other wives would not let anyone come in to them on the strength of a suckling like that of [[Sālim Mawlā Abī Ḥudhayfah|Sālim]], which they considered a dispensation for him alone.[^musl1454]
 
 On their relative merit, al-Subkī held that after Khadījah, [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and ʿĀʾishah the other wives, though the best women of the community after those three, are close to one another in merit, that Allāh alone knows the truth of it, and that Ḥafṣah very likely comes after ʿĀʾishah.[^s11.162]
 
 ## Their houses
 
-Their houses were of mud brick, with apartments of palm branches plastered with mud.[^s3.348] Al-Ḥasan al-Baṣrī used to enter them as a youth in the caliphate of ʿUthmān and could touch their roofs.[^s3.349] They were demolished by ʿUmar b. ʿAbd al-ʿAzīz at the command of al-Walīd b. ʿAbd al-Malik.[^s3.348]
+Their houses are described in more than one way. In one account they were of mud brick, with apartments of palm branches plastered with mud;[^s3.348] in another some were of plastered palm branches and others of stones laid one upon another;[^s3.348] in another four were of mud brick with apartments of palm branches, and five of plastered palm branches without apartments.[^s3.349] Al-Ḥasan al-Baṣrī used to enter them as a youth in the caliphate of ʿUthmān and could touch their roofs.[^s3.349] They were demolished by ʿUmar b. ʿAbd al-ʿAzīz at the command of al-Walīd b. ʿAbd al-Malik.[^s3.348]
 
 ## After his death
+
+From the produce of [[Khaybar]] the Prophet ﷺ used to give his wives a hundred *wasq*s each year, eighty of dates and twenty of barley. When ʿUmar divided Khaybar he let them choose between land and water and the *wasq*s, and ʿĀʾishah and Ḥafṣah were among those who chose the land and water.[^bukh2328][^musl1551] When the Prophet ﷺ died his wives meant to send ʿUthmān to Abū Bakr to ask for their inheritance, but ʿĀʾishah asked them whether the Messenger of Allāh ﷺ had not said: "We are not inherited from; what we leave is charity."[^bukh6730]
 
 The first of the wives to die after him was Zaynab bint Jaḥsh.[^s11.145][^s11.191] In his caliphate [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ allotted each of them twelve thousand, but gave Juwayriyah and Ṣafiyyah six thousand each because they had been taken captive.[^b8.210] In another report he gave ʿĀʾishah two thousand more than the other wives, saying that she was the beloved of the Messenger of Allāh ﷺ.[^i8.234] In the last ḥajj he made he gave them leave to go, and sent [[ʿUthmān b. ʿAffān]] and ʿAbd al-Raḥmān with them.[^bukh1860] [[ʿAbd al-Raḥmān b. ʿAwf]] bequeathed them a garden that was sold for four hundred thousand.[^s11.319] When [[Saʿd b. Abī Waqqāṣ]] died they asked for his bier to be brought through the mosque so that they could pray over him.[^musl973]
 
@@ -103,7 +105,7 @@ Besides the eleven, there were women whom he married without consummating the ma
 
 **Their number.** Eleven are the well-known wives with whom he consummated marriage, about whom no two differed.[^s11.145] A report through Sayf b. ʿUmar, who is very weak, has him marry fifteen women, consummate with thirteen, have eleven together and leave nine.[^s11.143] Anas is reported to have given both eleven and nine.[^bukh268] The nine at his death are named as ʿĀʾishah, Ḥafṣah, Sawdah, Zaynab, Umm Salamah, Umm Ḥabībah, Maymūnah, Juwayriyah and Ṣafiyyah.[^musl1462e] There is disagreement whether Rayḥānah counts among the wives who died in his lifetime.[^s11.145]
 
-**Their order.** Three of the orders given are these; others differ again.[^s11.145][^s11.146]
+**Their order.** Three of the orders given are these; others differ again.[^s11.145][^s11.146] A different order is also reported from Ibn ʿAqīl, with Umm Ḥabībah fourth and Maymūnah before Juwayriyah.[^s11.145]
 
 | | Qatādah[^s11.145] | Abū ʿUbaydah Maʿmar b. al-Muthannā[^s11.145] | Ibn ʿAqīl and Ibn Isḥāq[^s11.146] |
 | --- | --- | --- | --- |
@@ -135,7 +137,10 @@ Besides the eleven, there were women whom he married without consummating the ma
 
 [^bukh268]: *Ṣaḥīḥ al-Bukhārī*, no. 268.
 [^bukh1860]: *Ṣaḥīḥ al-Bukhārī*, no. 1860.
+[^bukh2328]: *Ṣaḥīḥ al-Bukhārī*, no. 2328.
 [^bukh2688]: *Ṣaḥīḥ al-Bukhārī*, no. 2688.
+[^bukh6730]: *Ṣaḥīḥ al-Bukhārī*, no. 6730.
+[^musl1551]: *Ṣaḥīḥ Muslim*, no. 1551.
 [^bukh4213]: *Ṣaḥīḥ al-Bukhārī*, no. 4213.
 [^bukh4790]: *Ṣaḥīḥ al-Bukhārī*, no. 4790.
 [^bukh5168]: *Ṣaḥīḥ al-Bukhārī*, no. 5168.

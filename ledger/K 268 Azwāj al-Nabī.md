@@ -1,6 +1,6 @@
 # Azwāj al-Nabī — the Ṣaḥīḥayn (ṢAḤĪḤAYN pass)
 
-- pages read: al-Bukhārī nos. 268, 2688, 4213, 5068, 5168, 5169, 5172, 5191, 5212, 5217; Muslim nos. 1365, 1426, 1428, 1460, 1462, 1463, 1474, 2770 (only what bears on the wives). Nos. 268, 5068 and 5191 are the note's own earlier citations.
+- pages read: al-Bukhārī nos. 268, 2688, 4213, 5068, 5168, 5169, 5172, 5191, 5212, 5217; Muslim nos. 1365, 1426, 1428, 1460, 1462, 1463, 1474, 2770 (only what bears on the wives); in the fix pass al-Bukhārī nos. 2328, 6730 and Muslim no. 1551. Nos. 268, 5068 and 5191 are the note's own earlier citations.
 - taḥqīq: editors' notes on Muslim nos. 1462 and 1474 (entered); the rest are word glosses.
 - feeds: Azwāj al-Nabī
 - skipped: isnāds; in nos. 1365, 2770 and 5191 the parts that do not concern the wives.
@@ -200,3 +200,25 @@ Abū Bakr passed by while that was going on, heard their voices and said, "Come 
 ### M2770.03 · matn · plain
 > وهي التي كانت تساميني من أزواج النبي صلى الله عليه وآله وسلم. فعصمها الله بالورع
 (ʿĀʾishah) She was the one among the wives of the Prophet ﷺ who used to vie with me, and Allāh protected her through scrupulousness.
+
+## After his death: provision and inheritance (added in the fix pass)
+
+### K2328.01 · matn · plain
+> فكان يعطي أزواجه مائة وسق، ثمانون وسق تمر وعشرون وسق شعير
+(Ibn ʿUmar, on the produce of Khaybar) He used to give his wives a hundred wasqs, eighty of dates and twenty of barley.
+
+### K2328.02 · matn · plain
+> فقسم عمر خيبر، فخير أزواج النبي صلى الله عليه وآله وسلم أن يقطع لهن من الماء والأرض، أو يمضي لهن، فمنهن من اختار الأرض ومنهن من اختار الوسق
+ʿUmar divided Khaybar and let the wives of the Prophet ﷺ choose between being assigned water and land and having the former arrangement continued; some chose land and some the wasqs.
+
+### M1551.01 · matn · plain
+> فكان يعطي أزواجه كل سنة مائة وسق: ثمانين وسقا من تمر، وعشرين وسقا من شعير
+He used to give his wives each year a hundred wasqs: eighty of dates and twenty of barley.
+
+### M1551.02 · matn · plain
+> فكانت عائشة وحفصة ممن اختارتا الأرض والماء
+ʿĀʾishah and Ḥafṣah were among those who chose the land and the water.
+
+### K6730.01 · matn · plain
+> أن أزواج النبي صلى الله عليه وآله وسلم حين توفي رسول الله صلى الله عليه وآله وسلم، أردن أن يبعثن عثمان إلى أبي بكر يسألنه ميراثهن، فقالت عائشة: أليس قال رسول الله صلى الله عليه وآله وسلم: لا نورث، ما تركنا صدقة
+(ʿĀʾishah) When the Messenger of Allāh ﷺ died, the wives of the Prophet ﷺ meant to send ʿUthmān to Abū Bakr to ask him for their inheritance; ʿĀʾishah said: Did not the Messenger of Allāh ﷺ say, "We are not inherited from; what we leave is charity"?
