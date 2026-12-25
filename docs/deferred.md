@@ -4637,3 +4637,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · I 8:322–323 — «وبنى بها بعد أن أحل من عمرته بالتنعيم وهو حلال في الحل»: «بالتنعيم» may go with the consummation (the likelier reading, given what follows) or with leaving iḥrām; reading taken: the note keeps the order of the Arabic, sets «at al-Tanʿīm» off by commas and adds that he was ḥalāl in the ḥill
 ## ʿUsfān
 - 2026-12-25 · rewrite · K3085 — Anas's report has the return «من عسفان» with Ṣafiyyah, who was taken at Khaybar; reading taken: the note gives the report as printed, adding only that she was taken at Khaybar
+## Zayd al-Khayr
+- 2026-12-25 · rewrite · S 11:350 — «وشهد قتال الردة» after naming Ḥurayth, his father and his brother Muknif: unclear which of them was present; reading taken: the Riddah fighting is left out
+- 2026-12-25 · rewrite · I2.514.14 — «طريق سنين مولى بني هاشم» and «ترجمة بشير» unclear; reading taken: neither named in the note
