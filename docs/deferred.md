@@ -4517,3 +4517,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Muddaththir
 - 2026-12-25 · rewrite · S 2:239, 2:271 — no page read states in so many words that the sūrah is Makkan; reading taken: period and `makki` tag kept, from its revelation after the pause following Ḥirāʾ
 - 2026-12-25 · rewrite · S2.239.07 — «ويمكن أن يكون المجيء…» follows «قال الحافظ» without marking where the quotation ends; reading taken: given as Ibn Ḥajar's suggestion
+
+## al-Jiʿrānah
+- 2026-12-25 · verify · S5.339.07–08 — «وقال البلاذري:» is followed only by Budayl's name, with no statement of what he says of him; reading taken: al-Balādhurī is not cited
+- 2026-12-25 · verify · S5.407.03 — printed «عروة بن عقبة», apparently a slip; reading taken: the report that ʿAttāb and Muʿādh were left in Makkah before Hawāzin is given with no speaker named

@@ -13,7 +13,7 @@ tags:
   - hunayn
   - umrah
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (5:389–407; 8:445–449); Ṣaḥīḥ al-Bukhārī, nos. 1536, 3138, 4148, 4328; Ṣaḥīḥ Muslim, nos. 1063, 1180, 1253"
+primary_source: "[[Subul al-Hudā war-Rashād]] (5:338–407; 8:445–449); Ṣaḥīḥ al-Bukhārī, nos. 1536, 3138, 4148, 4328; Ṣaḥīḥ Muslim, nos. 1063, 1180, 1253, 2313"
 ---
 
 # al-Jiʿrānah (الجعرانة)
@@ -28,7 +28,7 @@ The name is pronounced with a *kasrah* on the *jīm* and a silent *ʿayn*; most 
 
 ## The captives and spoils of Ḥunayn
 
-When the booty of [[Ḥunayn]] had been gathered, the Prophet ﷺ ordered that it be sent down to al-Jiʿrānah,[^s5.338] and that the captives and property be held there until he came.[^s5.339] He had given this charge to [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] ﵁.[^i1.409] The captives of [[Banū Hawāzin|Hawāzin]] numbered six thousand, with twenty-four thousand camels, sheep beyond counting (more than forty thousand by one figure) and four thousand *ūqiyyahs* of silver.[^s5.390]
+When the booty of [[Ḥunayn]] had been gathered, the Prophet ﷺ ordered that it be sent down to al-Jiʿrānah,[^s5.338] and that the captives and property be held there until he came.[^s5.339] Accounts differ on who had charge of them. [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] ﵁ related that the Prophet ﷺ gave him this order, and that he carried it out.[^i1.409] In other reports [[Masʿūd b. ʿAmr al-Ghifārī]] was put over the spoils, or [[Abū Sufyān b. Ḥarb]] over the captives.[^s5.339] The captives of [[Banū Hawāzin|Hawāzin]] numbered six thousand, with twenty-four thousand camels, sheep beyond counting (more than forty thousand by one figure) and four thousand *ūqiyyahs* of silver.[^s5.390]
 
 He did not divide them at once but marched on [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], leaving the captives at al-Jiʿrānah.[^s5.382] His foster-sister al-Shaymāʾ bint al-Ḥārith, brought to him as a captive, accepted Islam and chose to return to her people. He sent her back to al-Jiʿrānah, and there he later gave her cattle and sheep.[^s5.333]
 
@@ -36,15 +36,17 @@ He did not divide them at once but marched on [[Ghazwat al-Ṭāʾif|al-Ṭāʾi
 
 From al-Ṭāʾif the Prophet ﷺ went by Daḥnā, Qarn al-Manāzil and Nakhlah to al-Jiʿrānah.[^s5.389] On the way the edge of Abū Ruhm's sandal struck and hurt his shin, and he tapped Abū Ruhm's foot with his whip. At al-Jiʿrānah he sent for him and gave him sheep in compensation for the blow.[^s7.70] He arrived on the eve of Thursday, the fifth of Dhū al-Qaʿdah, and stayed thirteen nights.[^s5.406]
 
-The [[ʿĀm al-Wufūd|delegation]] of Hawāzin, fourteen men led by Zuhayr b. Ṣurad who had accepted Islam, reached him there.[^s5.390] He had delayed over the captives for some ten nights or more in expectation of them.[^s5.393] He gave up to them what belonged to him and to the sons of [[ʿAbd al-Muṭṭalib]], and the Muslims returned their women and children; only [[ʿUyaynah b. Ḥiṣn]] held back.[^s5.392][^s5.393]
+The [[ʿĀm al-Wufūd|delegation]] of Hawāzin reached him there: fourteen men who had accepted Islam, led by Zuhayr b. Ṣurad.[^s5.390] He had delayed over the captives for some ten nights or more in expectation of them.[^s5.393] He gave up to them what belonged to him and to the sons of [[ʿAbd al-Muṭṭalib]], and the Muslims returned their women and children; only [[ʿUyaynah b. Ḥiṣn]] held back.[^s5.392][^s5.393]
 
 ## The division of the spoils
 
-The Prophet ﷺ began with the goods and gave first to [[al-Muʾallafah Qulūbuhum|those whose hearts were to be won]].[^s5.396] [[Abū Sufyān b. Ḥarb|Abū Sufyān]] received a hundred camels and forty *ūqiyyahs* of silver, and [[Ṣafwān b. Umayyah]] and others a hundred camels each.[^s5.398] As he was giving to the people from silver held in the garment of [[Bilāl b. Rabāḥ|Bilāl]] ﵁, a man said, "Muḥammad, be just!"[^musl1063] He answered, "You are wretched if I am not just."[^bukh3138] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to kill the man, but the Prophet ﷺ said, "Allāh forbid that people should say I kill my companions," and said that this man and his companions recited the Qurʾān without its passing their throats.[^musl1063] In another report the man who demanded justice was a Tamīmī called Dhū al-Khuwayṣirah.[^s5.404]
+The Prophet ﷺ began with the goods and gave first to [[al-Muʾallafah Qulūbuhum|those whose hearts were to be won]].[^s5.396] Abū Sufyān received a hundred camels and forty *ūqiyyahs* of silver.[^s5.398] [[Ṣafwān b. Umayyah]] was given a hundred head of livestock, then a hundred, then a hundred.[^musl2313]
+
+As the Prophet ﷺ was giving to the people from silver held in the garment of [[Bilāl b. Rabāḥ|Bilāl]] ﵁, a man said, "Muḥammad, be just!" He answered, "Woe to you! Who will be just if I am not?" [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to kill the man, but the Prophet ﷺ said, "Allāh forbid that people should say I kill my companions," and said that this man and his companions recited the Qurʾān without its passing their throats.[^musl1063] In another report his answer was, "I would be wretched if I were not just."[^bukh3138] In a further report the man who demanded justice was a Tamīmī called Dhū al-Khuwayṣirah.[^s5.404]
 
 The [[al-Anṣār|Anṣār]] ﵃, who received none of these gifts, were aggrieved. The Prophet ﷺ had them gathered in an enclosure and asked whether they were not content that others should go home with sheep and camels while they went home with the Messenger of Allāh ﷺ. They wept and said that they were content with Allāh and His Messenger as their portion.[^s5.402][^s5.403] The division is treated in [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah]].
 
-A bedouin came to him at al-Jiʿrānah, where Abū Mūsā and Bilāl were with him, and asked him to fulfil what he had promised. He replied, "Receive good tidings," and the man answered that he had heard that too often. The Prophet ﷺ then offered the good tidings to Abū Mūsā and Bilāl ﵄, who accepted them. He washed his hands and face in a cup of water and had them drink from it and pour it over themselves, and [[Umm Salamah]] ﵂ asked them from behind the curtain to leave some for her.[^bukh4328]
+A bedouin came to him at al-Jiʿrānah, where Abū Mūsā and Bilāl were with him, and asked him to fulfil what he had promised. He replied, "Receive good tidings," and the man answered that he had heard that too often. The Prophet ﷺ then offered the good tidings to Abū Mūsā and Bilāl ﵄, who accepted them. He washed his hands and face in a cup of water and spat a little of it back into the cup, then told them to drink from it and pour it over their faces and upper chests. [[Umm Salamah]] ﵂ called from behind the curtain that they should leave some for their mother, and they did.[^bukh4328]
 
 ## Others who came to him there
 
@@ -58,9 +60,9 @@ While the Prophet ﷺ was at al-Jiʿrānah, a man wearing a perfumed woollen clo
 
 ## The *ʿumrah* of al-Jiʿrānah
 
-The *ʿumrah* of al-Jiʿrānah was one of the four that the Prophet ﷺ performed.[^bukh4148] He set out on the eve of Wednesday, twelve nights before the end of Dhū al-Qaʿdah.[^s5.406] He left al-Jiʿrānah by night, entered Makkah, completed the *ʿumrah* and returned the same night, so that morning found him there as though he had never left. The next day, after noon, he set out by way of Sarif, and for this reason the *ʿumrah* was unknown to many people.[^s8.446] He entered *iḥrām* at the farther mosque below the valley, performed the *ṭawāf* and *saʿy* on foot and shaved his head.[^s5.406]
+The *ʿumrah* of al-Jiʿrānah was one of the four that the Prophet ﷺ performed.[^bukh4148] He had the remaining captives held at Majannah, near Marr al-Ẓahrān. When he wished to return to al-Madīnah, he set out by night on the eve of Wednesday, twelve nights before the end of Dhū al-Qaʿdah, entered *iḥrām* at the farther mosque below the valley, entered Makkah, performed the *ṭawāf* and *saʿy* on foot, shaved his head and returned to al-Jiʿrānah the same night.[^s5.406] Morning found him there as though he had passed the night in the place. After noon the next day he set out by way of Sarif, and for this reason the *ʿumrah* was unknown to many people.[^s8.446]
 
-He left [[ʿAttāb b. Asīd]] ﵁ in charge of Makkah, with [[Muʿādh b. Jabal]] ﵁ to teach the people the Qurʾān.[^s5.406] On Thursday he set off for al-Madīnah by the valley of al-Jiʿrānah to Sarif and then the road to Marr al-Ẓahrān.[^s5.407]
+He left [[ʿAttāb b. Asīd]] ﵁ in charge of Makkah, with [[Muʿādh b. Jabal]] ﵁ to teach the people the Qurʾān; some reports add Abū Mūsā to Muʿādh.[^s5.406] It is also reported that he had left ʿAttāb and Muʿādh in Makkah before going out against Hawāzin, and left them there again on returning to al-Madīnah.[^s5.407] On Thursday he set off for al-Madīnah by the valley of al-Jiʿrānah to Sarif and then the road to Marr al-Ẓahrān.[^s5.407]
 
 ## Disputes
 
@@ -82,6 +84,7 @@ The *ʿumrah* is dated to Dhū al-Qaʿdah in the report of Anas.[^bukh4148] A re
 [^musl1180]: *Ṣaḥīḥ Muslim*, no. 1180.
 [^musl1180b]: *Ṣaḥīḥ Muslim*, no. 1180, editor's note (taḥqīq).
 [^musl1253]: *Ṣaḥīḥ Muslim*, no. 1253.
+[^musl2313]: *Ṣaḥīḥ Muslim*, no. 2313, from Ibn Shihāb.
 [^s1.201]: *Subul al-Hudā*, 1:201, from al-Nawawī.
 [^s1.382]: *Subul al-Hudā*, 1:382.
 [^s2.262]: *Subul al-Hudā*, 2:262.
@@ -90,7 +93,7 @@ The *ʿumrah* is dated to Dhū al-Qaʿdah in the report of Anas.[^bukh4148] A re
 [^s5.322]: *Subul al-Hudā*, 5:322.
 [^s5.333]: *Subul al-Hudā*, 5:333.
 [^s5.338]: *Subul al-Hudā*, 5:338.
-[^s5.339]: *Subul al-Hudā*, 5:339.
+[^s5.339]: *Subul al-Hudā*, 5:339, from al-Ṭabarānī, Ibn Isḥāq and ʿAbd al-Razzāq (from Saʿīd b. al-Musayyab).
 [^s5.360]: *Subul al-Hudā*, 5:360.
 [^s5.382]: *Subul al-Hudā*, 5:382.
 [^s5.389]: *Subul al-Hudā*, 5:389.
@@ -103,7 +106,7 @@ The *ʿumrah* is dated to Dhū al-Qaʿdah in the report of Anas.[^bukh4148] A re
 [^s5.403]: *Subul al-Hudā*, 5:403.
 [^s5.404]: *Subul al-Hudā*, 5:404, from Ibn Isḥāq, Aḥmad, al-Bukhārī and Muslim.
 [^s5.405]: *Subul al-Hudā*, 5:405.
-[^s5.406]: *Subul al-Hudā*, 5:406, from al-Wāqidī and Ibn Saʿd.
+[^s5.406]: *Subul al-Hudā*, 5:406, from al-Wāqidī and Ibn Saʿd; al-Ḥākim also adds Abū Mūsā.
 [^s5.407]: *Subul al-Hudā*, 5:407, from al-Wāqidī and Ibn Saʿd.
 [^s6.211]: *Subul al-Hudā*, 6:211, from Ibn Isḥāq.
 [^s7.70]: *Subul al-Hudā*, 7:70, from al-Wāqidī.
