@@ -133,6 +133,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · backlog · S5.191.10 — Ibn ʿAbbās: «قدم … مكة صبيحة الرابع من ذي الحجة», though the chapter opens (5:189) with the crescent of Dhū al-Qaʿdah; misprint? (the note's own return "in Dhū al-Ḥijjah", 5:195, is consistent with the print); reading taken: the date as printed, given to Ibn ʿAbbās.
 - 2026-12-01 · backlog · S5.195.14 — «وكان عدة المسلمين … ألفين»: Ibn Isḥāq's words or al-Ṣāliḥī's; reading taken: stated unattributed after Ibn Isḥāq's sentence.
 - 2026-12-01 · backlog · S5.195.16 — «يعني خيبر»: whose gloss (Ibn Hishām's, Abū ʿUbaydah's or al-Ṣāliḥī's); reading taken: "glossed there as Khaybar".
+- 2026-12-25 · fix · S 5:191 — Ibn ʿAbbās's «صبيحة الرابع من ذي الحجة» sits against an ʿumrah made in Dhū al-Qaʿdah (5:189, K 4251); reading taken (replacing the S5.191.10 one above): "on the morning of the fourth", no month named.
 
 ## Bināʾ al-Masjid al-Nabawī
 

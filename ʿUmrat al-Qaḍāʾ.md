@@ -20,15 +20,17 @@ commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ"
 deputy_in_medina: "Abū Ruhm al-Ghifārī according to Muḥammad b. ʿUmar and Ibn Saʿd; ʿUwayf b. al-Aḍbaṭ according to Ibn Hishām; Abū Dharr according to al-Balādhurī"
 strength_muslim: "Two thousand, apart from women and boys"
-primary_source: "*Subul al-Hudā*, 5:189–199; *Ṣaḥīḥ al-Bukhārī*, nos. 4251, 4255, 4256; *Ṣaḥīḥ Muslim*, nos. 1266, 1783"
+primary_source: "*Subul al-Hudā*, 5:189–199; *Ṣaḥīḥ al-Bukhārī*, nos. 4251, 4252, 4255, 4256; *Ṣaḥīḥ Muslim*, nos. 1266, 1783"
 ---
 
 # ʿUmrat al-Qaḍāʾ (عمرة القضاء)
 *The ʿumrah the Prophet ﷺ made in Dhū al-Qaʿdah of the year 7, the month in which the idolaters had barred him from the House*[^bukh4251][^s5.189]
 
-ʿUmrat al-Qaḍāʾ is the ʿumrah the Messenger of Allāh ﷺ made in Dhū al-Qaʿdah of the year 7, the month in which the idolaters had barred him from the House.[^bukh4251][^s5.189] The Muslims entered [[Makkah al-Mukarramah|Makkah]] on the terms of the settlement made with its people: a stay of three days, with no weapons carried in except the sword in its scabbard.[^s5.189][^bukh4251] It has four names, *al-qaḍāʾ*, *al-qaḍiyyah*, *al-qiṣāṣ* and *al-ṣulḥ*.[^s5.196]
+ʿUmrat al-Qaḍāʾ is the ʿumrah the Messenger of Allāh ﷺ made in Dhū al-Qaʿdah of the year 7, the month in which the idolaters had barred him from the House.[^bukh4251][^s5.189] The Muslims entered [[Makkah al-Mukarramah|Makkah]] on the terms of the settlement made with its people: a stay of three days, with no weapons carried in except the sword in its scabbard.[^bukh4251] It has four names, *al-qaḍāʾ*, *al-qaḍiyyah*, *al-qiṣāṣ* and *al-ṣulḥ*.[^s5.196]
 
 ## The summons
+
+The Prophet ﷺ had set out to make ʿumrah, but the disbelievers of Quraysh came between him and the House; he slaughtered his *hady* and shaved his head at [[al-Ḥudaybiyah]], and agreed with them that he would make ʿumrah the following year.[^bukh4252]
 
 The Messenger of Allāh ﷺ ordered his Companions to make ready for the ʿumrah, and that none who had been present at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] stay behind. None who had been present did so, except men who had been martyred at [[Ghazwat Khaybar|Khaybar]] and men who had died.[^s5.189] Some of the Arabs living near [[al-Madīnah al-Munawwarah|Madīnah]] said they had no provisions and no one to feed them. He ordered the Muslims to spend in the way of Allāh, to give charity and not to hold back their hands lest they perish, and when they asked with what they were to give charity when one of them found nothing, he answered: «With whatever there is, even half a date.»[^s5.189]
 
@@ -48,13 +50,13 @@ The Prophet ﷺ sent [[Jaʿfar b. Abī Ṭālib]] ahead of him to Maymūnah bint
 
 The Prophet ﷺ entered *iḥrām* at the door of the mosque, because he took the road of al-Farʿ; otherwise he would have begun the *talbiyah* at al-Baydāʾ.[^s5.190][^s5.198] He travelled making the *talbiyah*, with the Muslims doing the same, until he reached Marr al-Ẓahrān.[^s5.190]
 
-He sent the weapons ahead to Baṭn Yaʾjaj, a valley near Makkah, when he saw the markers of the Ḥaram.[^s5.190][^s5.198] Quraysh sent Mikraz b. Ḥafṣ with a party, who met him at Baṭn Yaʾjaj, the *hady* and weapons having caught up. They said: "Muḥammad, we have not known you, small or great, for treachery — you enter the Ḥaram upon your people with weapons, when you stipulated to them that you enter only with the traveller's weapons, swords in their scabbards!" He answered: «I shall not enter upon them with weapons.» Mikraz replied: "That is what you are known by, righteousness and fidelity," and went back quickly to Makkah to tell Quraysh that Muḥammad would not enter with weapons and held to the condition he had made.[^s5.190][^s5.191]
+He sent the weapons ahead to Baṭn Yaʾjaj, a valley near Makkah, where the markers of the Ḥaram were in sight.[^s5.190][^s5.198] Quraysh sent Mikraz b. Ḥafṣ with a party, who met him at Baṭn Yaʾjaj, the *hady* and weapons having caught up. They said: "Muḥammad, we have not known you, small or great, for treachery — you enter the Ḥaram upon your people with weapons, when you stipulated to them that you enter only with the traveller's weapons, swords in their scabbards!" He answered: «I shall not enter upon them with weapons.» Mikraz replied: "That is what you are known by, righteousness and fidelity," and went back quickly to Makkah to tell Quraysh that Muḥammad would not enter with weapons and held to the condition he had made.[^s5.190][^s5.191]
 
 At Marr al-Ẓahrān word reached the Companions that Quraysh were saying they could not rouse themselves for weakness. They proposed to slaughter some of their mounts, eat the meat and drink the broth, so as to be rested tomorrow when they entered. The Prophet ﷺ told them not to, but to gather their provisions to him; they spread leather mats and ate until they left off, and each filled his bag.[^s5.191]
 
 ## Entering Makkah
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] says the Prophet ﷺ came to Makkah on the morning of the fourth of "Dhū al-Ḥijjah", as the page prints it.[^s5.191] When Mikraz brought Quraysh the news, some of the nobles of the idolaters could not bear to look at him, from rage, spite and envy.[^s5.191]
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] says the Prophet ﷺ came to Makkah on the morning of the fourth.[^s5.191] When Mikraz brought Quraysh the news, some of the nobles of the idolaters could not bear to look at him, from rage, spite and envy.[^s5.191]
 
 He ordered the *hady* ahead of him until it was halted at [[Dhū Ṭuwā]], and entered on his mount al-Qaṣwāʾ, his Companions around him with swords slung on their shoulders, making the *talbiyah*. At Dhū Ṭuwā he halted on his mount, with the Muslims around him, and then entered by the pass that brings one out over al-Ḥajūn.[^s5.191][^s5.199]
 
@@ -84,7 +86,7 @@ At noon on the fourth day, [[Suhayl b. ʿAmr]] and Ḥuwayṭib b. ʿAbd al-ʿUz
 
 He had not lodged in a house: a leather tent was pitched for him at al-Abṭaḥ, and he was there until he left, never entering under the roof of any of its houses.[^s5.194][^s5.198] Saʿd ﵁ grew angry at the harshness of their speech and told Suhayl: "You lie, may you have no mother! It is not your land nor your father's land. By Allāh, he will not leave it except willingly and content." The Messenger of Allāh ﷺ smiled and said: «Saʿd, do not hurt a people who have visited us in our camp», and the two men fell silent towards Saʿd.[^s5.194]
 
-When the term had passed, they came to ʿAlī ﵁ and said, "Tell your companion to leave us, for the term has passed."[^bukh4251][^s5.194] ʿAlī told him, and the Prophet ﷺ ordered [[Abū Rāfiʿ]] ﵁ to set out, saying: «Let none of the Muslims spend the evening in it.» He rode until he alighted at Sarif, and left Abū Rāfiʿ behind to bring his wife [[Maymūnah bint al-Ḥārith]] ﵂ when evening came; Abū Rāfiʿ stayed until evening and then went out with her and those with her, and she met hardship from the fools of Makkah. The account of his marriage to her is given in her biography.[^s5.194][^s5.199] In Muslim's version, on the third day they said to ʿAlī: "This is the last day of your companion's term; tell him to leave" — and he said «Yes» and left; the commentary printed with it notes that this exchange belongs to the year after the treaty, that of this ʿumrah.[^musl1783b]
+When the term had passed, they came to ʿAlī ﵁ and said, "Tell your companion to leave us, for the term has passed."[^bukh4251][^s5.194] ʿAlī told him, and the Prophet ﷺ ordered [[Abū Rāfiʿ]] ﵁ to set out, saying: «Let none of the Muslims spend the evening in it.» He rode until he alighted at Sarif, and left Abū Rāfiʿ behind to bring his wife [[Maymūnah bint al-Ḥārith]] ﵂ when evening came; Abū Rāfiʿ stayed until evening and then went out with her and those with her, and she met hardship from the fools of Makkah. The account of his marriage to her is given in her biography.[^s5.194] In Muslim's version, on the third day they said to ʿAlī: "This is the last day of your companion's term; tell him to leave" — ʿAlī told him of it, and the Prophet ﷺ said «Yes» and left;[^musl1783] the commentary printed with it notes that this exchange belongs to the year after the treaty, that of this ʿumrah.[^musl1783b]
 
 ## The daughter of Ḥamzah
 
@@ -100,7 +102,7 @@ The Prophet ﷺ went back in Dhū al-Ḥijjah.[^s5.195b] The number of the Musli
 
 ## Names and disputes
 
-**The names.** It is called ʿUmrat al-Qiṣāṣ; [[al-Suhaylī]] says this name suits it best because of "The sacred month for the sacred month, and for sacred things there is retribution," a verse ʿAbd b. Ḥumayd reports from Mujāhid with a sound chain, and Sulaymān al-Taymī asserted it, as having been revealed concerning it.[^s5.195][^s5.196]
+**The names.** It is called ʿUmrat al-Qiṣāṣ; [[al-Suhaylī]] says this name suits it best because of the verse "The sacred month for the sacred month, and for sacred things there is retribution". ʿAbd b. Ḥumayd reports this from Mujāhid with a sound chain, and Sulaymān al-Taymī asserted it; the verse was revealed concerning this ʿumrah.[^s5.195][^s5.196]
 
 The ʿumrah is called ʿUmrat al-Qaḍāʾ, and there is disagreement as to why. Al-Suhaylī says that the Prophet ﷺ made a settlement (*qāḍā*) with Quraysh over it; the ʿumrah in which he had been barred was not invalidated by the barring but was complete and accepted, so that when they shaved their hair outside the Ḥaram the wind carried it into the Ḥaram, and it is counted among the ʿumrahs of the Prophet ﷺ. Al-Qāḍī ʿIyāḍ adds that *qaḍāʾ* means the decisive settlement on which the treaty was concluded, hence also ʿUmrat al-Qaḍiyyah.[^s5.196]
 
@@ -119,7 +121,7 @@ Others said it was a making-up for the first ʿumrah, with Ḥudaybiyah counted 
 ## References
 
 1. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*, al-Ṣāliḥī al-Shāmī. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993. Vol. 5, pp. 189–199.
-2. *Ṣaḥīḥ al-Bukhārī*, al-Sulṭāniyyah edition, nos. 4251, 4255, 4256.
+2. *Ṣaḥīḥ al-Bukhārī*, al-Sulṭāniyyah edition, nos. 4251, 4252, 4255, 4256.
 3. *Ṣaḥīḥ Muslim*, ed. Muḥammad Fuʾād ʿAbd al-Bāqī, nos. 1266, 1783.
 
 [^s5.189]: *Subul al-Hudā*, 5:189.
@@ -142,6 +144,7 @@ Others said it was a making-up for the first ʿumrah, with Ḥudaybiyah counted 
 [^s5.198]: *Subul al-Hudā*, 5:198.
 [^s5.199]: *Subul al-Hudā*, 5:199.
 [^bukh4251]: *Ṣaḥīḥ al-Bukhārī*, no. 4251.
+[^bukh4252]: *Ṣaḥīḥ al-Bukhārī*, no. 4252.
 [^bukh4255]: *Ṣaḥīḥ al-Bukhārī*, no. 4255.
 [^bukh4256]: *Ṣaḥīḥ al-Bukhārī*, no. 4256.
 [^musl1266]: *Ṣaḥīḥ Muslim*, no. 1266.
