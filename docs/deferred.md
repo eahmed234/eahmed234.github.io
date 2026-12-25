@@ -3593,4 +3593,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.246.07 — «والغد بعد الغد» probably lacks a «و»; reading taken: as printed
 - 2026-12-24 · ledger · S7.246.12 — «غيبات الرجال» looks corrupt; reading taken: as printed
 - 2026-12-24 · ledger · S7.247.05 — the report of Anas on barley sawīq breaks off (blank in the originals); reading taken: nothing beyond «كنت أسقي»
-- 2026-12-24 · ledger · S7.247.10 — no collector is named after «روى»; reading taken: "It is reported"
+- 2026-12-24 · ledger · S7.247.10 — no collector is named after «روى»; reading taken: "It is reported"- 2026-12-24 · verify · S7.208.04 — «يكسر حر هذا برد هذا» is printed unvocalised and does not settle which breaks which; reading taken: the note says the one offset the other, heat against coolness
