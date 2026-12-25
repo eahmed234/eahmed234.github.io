@@ -12,14 +12,14 @@ tags:
   - taif
   - unverified
 death: "Disputed: killed at Badr, or, it is said, returned and died"
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:385–386, no. 5484); [[Subul al-Hudā war-Rashād]] (2:235–236, 2:439)"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:385–386, no. 5484); [[Subul al-Hudā war-Rashād]] (2:235–236, 2:438–439, 3:99)"
 ---
 
 # ʿAddās (عداس)
 
 *The Christian from Nīnawā who met the Prophet ﷺ at al-Ṭāʾif*
 
-ʿAddās ﵁ was a Christian from the people of Nīnawā, a village of al-Mawṣil, and the *mawlā* (freedman or client) of Shaybah b. Rabīʿah. He is known for his meeting with [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ at [[al-Ṭāʾif]], where he brought him grapes and then bent over him, kissing him.[^i4.385][^i4.386] Other reports call him a slave of [[ʿUtbah b. Rabīʿah]], Shaybah's brother, or the servant of both sons of Rabīʿah.[^s2.235][^s2.439]
+ʿAddās ﵁ was a Christian from the people of Nīnawā, a village of al-Mawṣil, and the *mawlā* (freedman or client) of Shaybah b. Rabīʿah. He is known for his meeting with [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ at [[al-Ṭāʾif]], where he brought him grapes and then bent over him, kissing him.[^i4.385][^i4.386] Other reports call him a slave of [[ʿUtbah b. Rabīʿah]], Shaybah's brother, or the servant of both sons of Rabīʿah.[^s2.235][^s2.438][^s2.439]
 
 ## Khadījah's question about Jibrīl
 
@@ -29,9 +29,9 @@ In another account, Khadījah first went to a monk, who told her that Jibrīl wa
 
 ## The meeting at al-Ṭāʾif
 
-ʿUtbah and Shaybah were at al-Ṭāʾif and saw how its people answered the Prophet ﷺ when he called them to Islām.[^i4.385] Their sense of kinship was stirred by what he had met with. They called ʿAddās and told him to put a bunch of grapes on a tray, take it to the man and tell him to eat.[^s2.439] When the Prophet ﷺ put his hand to the grapes he said, "In the name of Allāh". ʿAddās was astonished and said that the people of that land did not say these words.[^i4.386][^s2.439]
+ʿUtbah and Shaybah were at al-Ṭāʾif and saw how its people answered the Prophet ﷺ when he called them to Islām.[^i4.385] The Prophet ﷺ got away from them with his feet running with blood and took shade under a vine in a garden where the two sons of Rabīʿah were.[^s2.438] Their sense of kinship was stirred by what he had met with. They called ʿAddās and told him to put a bunch of grapes on a tray, take it to the man and tell him to eat.[^s2.439] When the Prophet ﷺ put his hand to the grapes he said, "In the name of Allāh". ʿAddās was astonished and said that the people of that land did not say these words.[^i4.386][^s2.439]
 
-The Prophet ﷺ asked him what his country and religion were, and he answered that he was a Christian from the people of Nīnawā. The Prophet ﷺ said, "From the town of the righteous man Yūnus b. Mattā." ʿAddās replied that when he left Nīnawā there were not ten people in it who knew of Yūnus, and asked how an unlettered man among an unlettered people knew of him. The Prophet ﷺ said, "That is my brother; he was a prophet and I am a prophet." ʿAddās bent over him, kissing his head, hands and feet.[^s2.439] He said to him, "I bear witness that you are the servant of Allāh and His Messenger."[^i4.386]
+The Prophet ﷺ asked him what his country and religion were, and he answered that he was a Christian from the people of Nīnawā. The Prophet ﷺ said, "From the town of the righteous man Yūnus b. Mattā." ʿAddās replied that when he left Nīnawā there were not ten people in it who knew of Yūnus, and asked how an unlettered man among an unlettered people knew of him. The Prophet ﷺ said, "That is my brother; he was a prophet and I am a prophet." ʿAddās bent over him, kissing his head, hands and feet.[^s2.439] In another report, the Prophet ﷺ told him that he was the Messenger of Allāh, and ʿAddās recognised his description and bent over him, kissing him.[^i4.386] He said to him, "I bear witness that you are the servant of Allāh and His Messenger."[^i4.386]
 
 One of the two brothers remarked to the other that the man had spoiled his servant against him. When ʿAddās returned, they asked why he had kissed the man's head, hands and feet. He answered that there was no one on earth better than this man, who had told him something that only a prophet knows. They said, "Woe to you, ʿAddās, do not let him turn you from your religion, for your religion is better than his."[^s2.439]
 
@@ -54,5 +54,6 @@ According to one report from [[al-Wāqidī]], ʿAddās told the two brothers whi
 [^i4.386]: *al-Iṣābah*, no. 5484 (4:386), from Ibn Isḥāq, Sulaymān al-Taymī, Mūsā b. ʿUqbah and al-Wāqidī.
 [^s2.235]: *Subul al-Hudā*, 2:235.
 [^s2.236]: *Subul al-Hudā*, 2:236.
+[^s2.438]: *Subul al-Hudā*, 2:438, from Ibn ʿUqbah.
 [^s2.439]: *Subul al-Hudā*, 2:439.
 [^s3.99]: *Subul al-Hudā*, 3:99, from al-Suhaylī.
