@@ -31,7 +31,7 @@ Near al-Ṣafrāʾ the Prophet ﷺ sent Basbas b. ʿAmr al-Juhanī and ʿAdī b.
 
 ## The return from Badr
 
-When the Prophet ﷺ came out of the defile of al-Ṣafrāʾ on his way back to [[al-Madīnah al-Munawwarah|Madīnah]], he halted at a dune called Sayr, between the defile and al-Nāziyah, and there divided the spoil. It is also said that, rather, [[Khabbāb b. al-Aratt]] ﵁ was put in charge of it.[^s4.62]
+When the Prophet ﷺ came out of the defile of al-Ṣafrāʾ on his way back to [[al-Madīnah al-Munawwarah|Madīnah]], he halted at a dune called Sayar, between the defile and al-Nāziyah, and there divided the spoil. It is also said that, rather, [[Khabbāb b. al-Aratt]] ﵁ was put in charge of it.[^s4.62]
 
 ʿUbaydah, whose leg had been wounded in the battle, died at al-Ṣafrāʾ.[^s4.63][^i4.353] Hind bint Uthāthah lamented him in verses that name the place.[^s4.63] It was also there, at al-Uthayl, that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ put the captive [[al-Naḍr b. al-Ḥārith]] to death.[^s4.63] It was from al-Uthayl that the Prophet ﷺ sent [[Zayd b. Ḥārithah]] and [[ʿAbdullāh b. Rawāḥah]] ﵄ ahead with the news.[^s4.57]
 
