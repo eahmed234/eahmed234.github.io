@@ -49,3 +49,65 @@ Ibn Jarīr from al-Suddī, on the verse: they are Banū Salimah and Banū Ḥār
 ### S4.365.71 · matn · via
 > خط الخندق من أجم الشيخين طرف بني حارثة حتى بلغ المذاد
 Al-Ṭabarānī, with a chain "not bad", from ʿAmr b. ʿAwf: (the Prophet ﷺ) marked out the trench from the fort of al-Shaykhayn, at the edge of Banū Ḥārithah, as far as al-Madhād.
+
+## Added at verification
+
+### I3.496.101 · matn · plain
+> فإن بني عبد الأشهل من ولد جشم بن الحارث بن الخزرج أخوه حارثة بن الحارث
+Banū ʿAbd al-Ashhal descend from Jusham b. al-Ḥārith b. al-Khazraj, whose brother was Ḥārithah b. al-Ḥārith.
+
+### K1869.101 · matn · plain
+> حرم ما بين لابتي المدينة على لساني
+(The Prophet ﷺ said:) what lies between the two lava tracts of Madīnah has been made sacred by my tongue.
+
+### S3.398.101 · matn · via
+> كان شأس بن قيس شيخا قد عسا، عظيم الكفر
+(Ibn Isḥāq and others:) Shās b. Qays was an old man, far gone in age, great in unbelief.
+
+### S3.398.102 · matn · via
+> فأمر فتى شابا من يهود كان معه
+He (Shās) ordered a young man of the Jews who was with him (to recall the day of Buʿāth to the gathering).
+
+### S4.188.101 · matn · plain
+> حتى سلك في ماء مربع- بكسر الميم وفتح الموحدة- ابن قيظي
+(The way led) until he passed into the water of Mirbaʿ b. Qayẓī.
+
+### S4.188.102 · matn · plain
+> إن كنت رسول الله صلى الله عليه وآله وسلم فإني لا أحل لك أن تدخل حائطي
+(Mirbaʿ, throwing dust in their faces:) "If you are the Messenger of Allāh, I do not permit you to enter my garden."
+
+### S4.367.101 · matn · qīla
+> وسائر نسائه في أطم بني حارثة، وكان حصينا، ويقال: كن في النسر أطم في بني زريق، ويقال: كان بعضهن في فارع
+The rest of his wives were in the fort of Banū Ḥārithah, which was strong; it is also said they were in al-Nasr, a fort among Banū Zurayq, and it is said some of them were in Fāriʿ.
+
+### S4.375.101 · matn · via
+> فقال: يا رسول الله: لا تأذن لهم، إنا والله ما أصابنا وإياهم شدة قط إلا صنعوا هكذا
+(Muḥammad b. ʿUmar:) Saʿd b. Muʿādh said: "Messenger of Allāh, do not give them leave; no hardship has ever befallen us and them but they did this."
+
+### S4.375.102 · matn · plain
+> فردهم رسول الله صلى الله عليه وآله وسلم.
+The Messenger of Allāh ﷺ sent them back.
+
+### S5.138.101 · matn · plain
+> بعث محيصة بن مسعود الحارثي إلى فدك يدعوهم إلى الإسلام
+(As he approached Khaybar) he sent Muḥayyiṣah b. Masʿūd al-Ḥārithī to Fadak to call them to Islam.
+
+### S7.230.101 · matn · via
+> توضأ رسول الله صلى الله عليه وآله وسلم من بئر في القريصة، بئر بني حارثة أي شرب منها وبصق فيها
+(Ibn Zabālah:) the Messenger of Allāh ﷺ performed ablution from a well in al-Qurayṣah, the well of Banū Ḥārithah, that is, he drank from it and spat into it.
+
+### S10.155.101 · matn · via
+> جاء تأويل هذه الآية على رأس ستين سنة
+(Al-Bayhaqī from Ibn ʿAbbās:) the meaning of this verse (33:14) came at the head of sixty years.
+
+### S10.155.102 · matn · via
+> يعني إدخال بني حارثة أهل الشام على المدينة
+(Same:) meaning Banū Ḥārithah's letting the people of al-Shām into Madīnah.
+
+### I6.28.101 · matn · plain
+> بن حارثة بن الخزرج بن عمرو بن مالك الأوسي الأنصاري الأوسي الحارثي، أبو عبد الرحمن المدني، حليف بني عبد الأشهل
+(Muḥammad b. Maslamah's lineage goes back to) Ḥārithah b. al-Khazraj b. ʿAmr b. Mālik; al-Awsī al-Anṣārī al-Ḥārithī, an ally of Banū ʿAbd al-Ashhal.
+
+### I1.411.101 · matn · plain
+> بن مجدعة بن حارثة بن الحارث بن عمرو بن مالك بن الأوس الأنصاري
+(Al-Barāʾ b. ʿĀzib's lineage goes back to) Ḥārithah b. al-Ḥārith b. ʿAmr b. Mālik b. al-Aws.
