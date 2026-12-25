@@ -4226,3 +4226,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I3.358.08 — «وكان ذلك سنة ثمان وخمسين» follows al-Qudāmī's story and verses; reading taken: it dates the episode of the Roman, not stated as the year of death
 ## Umm Kulthūm bint ʿUqbah
 - 2026-12-25 · ledger · I2.496.91 — Ibn al-Kalbī's report has Zayd divorce her, while Ibn Isḥāq (I8.463.51) has al-Zubayr marry her after Zayd was killed; reading taken: both given, as a dispute
+## Zayd b. ʿAmr b. Nufayl
+- 2026-12-25 · ledger · S2.181.01 — the nasab is printed «عبد العزى [ابن عبد الله] بن قرط بن رباح بن رزاح», against «عبد العزى بن رياح بن عبد الله بن قرط بن رزاح» at 11:317 and «رياح» in the gharīb at 2:185; reading taken: each as printed
+- 2026-12-25 · ledger · I2.507.01 — unclear whose entry is said to come in the fourth section and whom «وابن عم عمر» describes; reading taken: as printed, without deciding
+- 2026-12-25 · ledger · I2.508.03 — «على راحته», where Subul 2:182 has «راحلته»; reading taken: as printed in each
+- 2026-12-25 · ledger · I2.508.07 — «ما لي أرى قومك سبقوك» is unclear and may be a misprint; reading taken: left unquoted
+- 2026-12-25 · ledger · I2.508.09 — the question to the Prophet ﷺ is printed «أنه سأل»; reading taken: Saʿīd b. Zayd and ʿUmar asked
+- 2026-12-25 · ledger · I2.509.02 — «مبقعة» for the place of death, where Subul 2:183, 2:185 has «ميفعة»; reading taken: each as printed
+- 2026-12-25 · ledger · I2.509.07 — «سعيد بن مزيد», evidently Saʿīd b. Zayd; reading taken: the son, Saʿīd
+- 2026-12-25 · ledger · S2.182.05 — Subul prints «ثم قال لزيد» in al-Bukhārī's report; reading taken: al-Bukhārī no. 3826, the words are Zayd's
+- 2026-12-25 · ledger · K3826.01 — no. 3826 has the food bag brought to the Prophet ﷺ, no. 5499 has him present it to Zayd; reading taken: both wordings kept, each with its number
