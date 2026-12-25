@@ -4053,3 +4053,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Islām Ḥamzah b. ʿAbd al-Muṭṭalib
 - 2026-12-25 · fix · S 2:333, S2.333.08 — «ما أظلته المساء» as printed (the evening), apparently «السماء» (the sky); reading taken: neither word rendered, the note says Ḥamzah would not for any possession remain on his former religion
+
+## Sariyyat Abān b. Saʿīd ilā Najd
+- 2026-12-25 · ledger · S6.128.12 — «ورجح … الذهلي الرواية السابقة ويريد وقوع التصريح فيها» does not construe (probably «ويؤيده»); reading taken: al-Dhuhlī preferred the earlier report, and the explicit "O Abān, sit down" is mentioned without saying who adduces it
