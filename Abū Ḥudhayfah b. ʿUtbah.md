@@ -14,7 +14,7 @@ spouse:
   - Thubaytah bint Yaʿār (in one statement)
 children:
   - Muḥammad b. Abī Ḥudhayfah
-death: Killed on the day of al-Yamāmah, aged fifty-six, or fifty-three or fifty-four
+death: Killed on the day of al-Yamāmah (AH 11 or 12), aged fifty-six, or fifty-three or fifty-four
 death_place: al-Yamāmah
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]] and the campaigns after it"
@@ -76,6 +76,8 @@ Abū Ḥudhayfah took Hind and Fāṭimah to give their pledge to the Prophet �
 
 He died a martyr on the day of al-Yamāmah, aged fifty-six,[^i7.74] or, in another statement, fifty-three or fifty-four.[^b9.502] ʿAbbād b. Bishr, his brother by the Prophet's ﷺ pairing, was also killed that day,[^b9.502] and so was Sālim.[^i8.278] It is reported that Sālim, who carried the banner of the Muhājirūn, lost both hands and held the banner in his arms until he was struck down. He asked what Abū Ḥudhayfah had done, and on being told that he had been killed, asked to be laid beside him.[^i3.13]
 
+The battle of al-Yamāmah is dated to AH 11 by Khalīfah b. Khayyāṭ, Ibn Jarīr and many of the early authorities, Ibn Qāniʿ placing it at the end of that year, and to AH 12 by al-Wāqidī and others. The two dates have been reconciled by holding that it began in 11 and ended in 12.[^b9.472]
+
 Abū Ḥudhayfah had commended his son Muḥammad to [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, who took charge of the boy, brought him up in his house and treated him with great kindness.[^b10.484]
 
 ## References
@@ -110,5 +112,6 @@ Abū Ḥudhayfah had commended his son Muḥammad to [[ʿUthmān b. ʿAffān|ʿU
 [^s4.56]: *Subul al-Hudā*, 4:56.
 [^s4.57]: *Subul al-Hudā*, 4:57.
 [^s6.16]: *Subul al-Hudā*, 6:16, from Ibn Isḥāq and Abū ʿUmar.
+[^b9.472]: *al-Bidāyah wa-l-Nihāyah*, 9:472.
 [^b9.502]: *al-Bidāyah wa-l-Nihāyah*, 9:502.
 [^b10.484]: *al-Bidāyah wa-l-Nihāyah*, 10:484.
