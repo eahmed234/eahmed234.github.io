@@ -3597,4 +3597,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.215.05 — «وقال علي: ألا نقتلها», possibly a slip for «وقيل»; reading taken: no speaker to be named
 - 2026-12-24 · ledger · S9.216.03 — «روى الإمام مالك عنه» and in .07 «قال: سمعت», speakers unclear; reading taken: neither named beyond the page
 - 2026-12-24 · ledger · S9.219.06 — «وإلا قسمته», evidently «قسمه» (his oath); reading taken: "or else his oath", the print noted
+- 2026-12-24 · rewrite · S9.190.03 — the page's denial of *īlāʾ* from him ﷺ was not checked against the Ṣaḥīḥayn (no *īlāʾ* report is in the ledgers); reading taken: the note says nothing of *īlāʾ*
 - 2026-12-24 · ledger · S9.221.13 — «لم يرد أهلها البنيان», the negative is unclear; reading taken: the clause on the owners' wish left out of any note
