@@ -21,6 +21,8 @@
 - 2026-12-25 · rewrite · S3.411.08 — the print has «فقال الذين عند رأسي», and what that speaker says is not on the page; reading taken: the one at his head opens the exchange, as Ibn Ḥajar's preferred wording
 - 2026-12-25 · rewrite · S3.413.12 — the print does not mark where al-Suhaylī's words end; reading taken: the verdict on the connected report of a year is given in the passive, with no speaker
 - 2026-12-25 · rewrite · S 3:415 — «الجمع المتقدم ذكره» does not say which reconciliation is meant; reading taken: only that on that reading the contents, not the spathe, are meant
+## Sariyyat Abān b. Saʿīd ilā Najd
+- 2026-12-25 · rewrite · S6.128.12 — «ويريد» does not construe (perhaps «ويؤيده»), so whose remark follows al-Dhuhlī's preference is unclear; reading taken: only that al-Dhuhlī preferred the report with «يا أبان اجلس»
 
 ## Kaʿb b. al-Ashraf
 - 2026-12-24 · rewrite · S6.25.22 — Kaʿb is given the kunyah Abū Nāʾilah (Ibn ʿUqbah), which the chapter otherwise gives Silkān b. Salāmah; reading taken: stated as Ibn ʿUqbah's, without comment
@@ -4094,3 +4096,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.245.02 — the gloss on «كأنها جمل أجرب» reads «أبي معبد», which gives no sense; reading taken: the two words left unrendered and not to be used
 - 2026-12-25 · rewrite · S6.312.03–05 — al-Wāqidī dates Jarīr's coming to Ramaḍān 10 and the expedition after it; al-Ḥāfiẓ objects to that account on the date of Jarīr's Islam; reading taken: no year tag or date in the frontmatter, the date given as al-Wāqidī's with the objection
 - 2026-12-25 · rewrite · K7116, M2906 — whether the idol of Daws at Tabālah is the house of Khathʿam and Bajīlah is not said; reading taken: told in its own section as the same name, with no identification or distinction
+## Sariyyat Abān b. Saʿīd ilā Najd
+- 2026-12-25 · ledger · S6.128.12 — «ورجح … الذهلي الرواية السابقة ويريد وقوع التصريح فيها» does not construe (probably «ويؤيده»); reading taken: al-Dhuhlī preferred the earlier report, and the explicit "O Abān, sit down" is mentioned without saying who adduces it
