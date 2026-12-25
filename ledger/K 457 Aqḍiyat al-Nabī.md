@@ -244,6 +244,10 @@ Jābir: the Prophet ﷺ judged for pre-emption in all property not yet divided.
 > قضى رسول الله صلى الله عليه وآله وسلم بالشفعة في كل ما لم يقسم
 Jābir: the Messenger of Allāh ﷺ judged for pre-emption in whatever had not been divided.
 
+### K2257.02 · matn · plain
+> فإذا وقعت الحدود، وصرفت الطرق، فلا شفعة
+"Once the boundaries are set and the ways laid out, there is no pre-emption."
+
 ### K2370.01 · matn · plain
 > لا حمى إلا لله ولرسوله
 Al-Ṣaʿb b. Jaththāmah: the Messenger of Allāh ﷺ said: "There is no reserved pasture except for Allāh and His Messenger."
@@ -276,6 +280,10 @@ Saʿd b. Abī Waqqāṣ, when the Prophet ﷺ visited him in his illness at Makk
 ### K2742.02 · matn · plain
 > إنك أن تدع ورثتك أغنياء خير من أن تدعهم عالة يتكففون الناس في أيديهم
 "That you leave your heirs well off is better than leaving them poor, begging from people."
+
+### K2742.03 · matn · plain
+> ولم يكن له يومئذ إلا ابنة
+(Of Saʿd) At that time he had only a daughter.
 
 ### K6733.01 · matn · plain
 > إن لي مالا كثيرا وليس يرثني إلا ابنتي، أفأتصدق بثلثي مالي؟ قال: لا
