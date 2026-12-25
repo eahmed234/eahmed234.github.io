@@ -4202,6 +4202,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿAttāb b. Asīd
 - 2026-12-25 · ledger · I4.356.04 — «إلى أن مات يوم مات» does not name whose death each verb means; reading taken: "until he died, on the day he died", nothing added
+- 2026-12-25 · fix · I4.356.04 — the blind audit reads the second «مات» as Abū Bakr, though the print names neither; this replaces the reading above; reading taken: "until his death, which came on the day Abū Bakr died", attributed to al-Wāqidī and others
 - 2026-12-25 · ledger · I4.356.07 — unclear whether his age when appointed is still what al-Wāqidī and others said; reading taken: stated as the page's own, outside «قالوا»
 - 2026-12-25 · ledger · I4.356.10 — unclear whether the appointment after al-Ṭāʾif is quoted from ʿUmar b. Shabbah's book; reading taken: no source named for it
 - 2026-12-25 · ledger · I4.357.01 — «ومقتضاه» has no clear referent; reading taken: "its implication is that ʿAttāb lived after Abū Bakr", the "it" not identified

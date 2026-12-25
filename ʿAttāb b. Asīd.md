@@ -60,7 +60,7 @@ When the Messenger of Allāh ﷺ died, most of the people of Makkah thought of t
 
 ## His death
 
-The time of his death is not settled. According to [[al-Wāqidī]] and others, Abū Bakr confirmed him over Makkah "until he died, on the day he died".[^i4.356] Ibn Ḥajar infers that ʿAttāb outlived Abū Bakr. In support he notes that al-Ṭabarī mentions him among the governors of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ in every year of his caliphate up to the year 22, and names Nāfiʿ b. ʿAbd al-Ḥārith as ʿUmar's governor over Makkah in the year 23; this suggests that ʿAttāb died at the end of ʿUmar's caliphate.[^i4.357]
+The time of his death is not settled. According to [[al-Wāqidī]] and others, Abū Bakr confirmed him over Makkah, and he remained so until his death, which came on the day Abū Bakr died.[^i4.356] Ibn Ḥajar infers that ʿAttāb outlived Abū Bakr. In support he notes that al-Ṭabarī mentions him among the governors of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ in every year of his caliphate up to the year 22, and names Nāfiʿ b. ʿAbd al-Ḥārith as ʿUmar's governor over Makkah in the year 23; this suggests that ʿAttāb died at the end of ʿUmar's caliphate.[^i4.357]
 
 ## References
 
