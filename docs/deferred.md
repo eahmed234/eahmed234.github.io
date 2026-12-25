@@ -4527,3 +4527,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Kawthar
 - 2026-12-25 · ledger · S10.477.07 — al-Suhaylī's example of particularisation and its conclusion are garbled in the print («إن يزيدا هو الفاسق … فدل أن الحصر من يزعم غير ذلك»); reading taken: the example is not rendered, only that «هو» gives particularisation
 - 2026-12-25 · rewrite · M 400, S 10:476–477, 11:19 — no page read calls the sūrah Makkan or Madinan (Anas was present, "in the mosque" in one narration; the other occasions concern al-ʿĀṣ and al-Qāsim in Makkah); reading taken: neither is stated and no `period` is given
+
+## Muzaynah
+- 2026-12-25 · rewrite · S6.247.83 — the report's narrator is printed «عمرو بن عمرة», the chapter heading has ʿAmr b. Murrah; reading taken: no narrator named
+- 2026-12-25 · rewrite · S6.412.02 — the sentence on whose brother "he" was follows the banner given to Khuzāʿī; reading taken: not used in the note
+- 2026-12-25 · rewrite · S6.411.12, S6.411.16, S6.411.18 — three accounts of the delegation (400 of Muzaynah and Juhaynah; 400 of Muzaynah in Rajab of year 5; Khuzāʿī with ten); reading taken: each told as its own account
