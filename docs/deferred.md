@@ -4358,3 +4358,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I3.256.01 — the nasab has «كبير» where the editors' note at *Subul* 6:77 (S6.77.33) prints «كثير»; reading taken: Kabīr, as printed in *al-Iṣābah*
 - 2026-12-25 · ledger · I3.256.07 — the sense of «وكذا قال الواقدي: عن شمر، عن الزهري» is unclear; reading taken: al-Wāqidī said the like of the report that he was sent to Jabalah, the chain left as printed
 - 2026-12-25 · rewrite · I3.256.07 — al-Wāqidī is also listed for al-Ḥārith (S11.358.12); reading taken: the note names only Ibn Mandah for «نحوه» and leaves al-Wāqidī on the al-Ḥārith side
+- 2026-12-25 · verify · S11.359.12 — «باد ملكه» can be read as a prayer or as a statement ("his kingship has perished"); reading taken: "May his kingship perish", as in the ledger and Kutub al-Nabī
