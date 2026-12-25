@@ -3491,3 +3491,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Umm al-Faḍl
 - 2026-12-24 · ledger · I8.450.06 — Asmāʾ and Salmā, daughters of ʿUmays, are called her sisters «من أبيهما», while I8.450.10 calls Asmāʾ her full sister; reading taken: the note calls them sisters without saying on which side
 - 2026-12-24 · ledger · S11.83.31 — Tammām is a son of al-ʿAbbās by a Greek woman, while I8.450.04 calls him Umm al-Faḍl's son; reading taken: both reported as a dispute, and the frontmatter's children list him with the other parentage beside him
+
+## Abū Ḥudhayfah b. ʿUtbah
+- 2026-12-24 · verify · I3.11.03 — «وبهذا جزم ابن سعد» may affirm only the name Thubaytah or also that she was Abū Ḥudhayfah's wife; reading taken: "one statement" names her and makes her his wife, Ibn Saʿd not named
+- 2026-12-24 · rewrite · I7.74.05 — the print has «يكنى سالما» where al-Bukhārī 5088 has «تبنى سالما»; reading taken: the adoption from al-Bukhārī, no kunyah or by-name from this clause
+- 2026-12-24 · rewrite · S4.49.53 — how far «فيما ذكر ابن إسحاق» governs the sequel about Abū Ḥudhayfah; reading taken: footnote credits Ibn Isḥāq with the Prophet's ﷺ words only
