@@ -19,6 +19,9 @@
 - 2026-12-25 · rewrite · S7.372.10 — «عون بن مالك» in the Tabūk report, «عوف» at S7.366.11; reading taken: ʿAwn, as printed
 - 2026-12-25 · rewrite · S7.372.12 — «فأشار إلى عمران» is garbled; reading taken: only that the father of Ṣafwān put his head into the tent, no signal mentioned
 - 2026-12-25 · rewrite · S7.373.05 — the garbled wording of Muʿāwiyah's letter; reading taken: a people the enemy would not overcome, "in connection with" a man of Bakr b. Wāʾil
+- 2026-12-25 · verify · S7.366.10 — «عبد الله» walking with him is not identified on the page; reading taken: "ʿAbdullāh", not linked to Ibn Masʿūd
+- 2026-12-25 · verify · S7.366.13 — «رأى في يده خاتما»: whose hand is not clear; reading taken: "on his hand", "the wearer" threw it away
+- 2026-12-25 · verify · S7.371.09 — «تغرب بها», probably «تفر»; reading taken: "flee with it"
 
 ## Nuzūl Āyat al-Tayammum
 - 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag
