@@ -4430,3 +4430,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S2.340 — the print has «عبد الله بن أبي أميمة»; reading taken: the subject (lineage and mother match)
 - 2026-12-25 · rewrite · I8.163.04 — which ʿAbdullāh was the father of ʿAbdullāh b. ʿAbdillāh (Umm Salamah's nephew) if she had two brothers so named; reading taken: called her nephew, not the subject's son
 - 2026-12-25 · verify · S5.389.02 — «رمي في الحصن»: shot "at" or "in" the fortress, the page does not say from where; reading taken: "shot at the fortress"
+- 2026-12-25 · fix · I4.11.06, I4.12.12 — replaces the rewrite line on al-Khaṭīb's preference: 4:11 «مشى الخطيب على ذلك» and 4:12 «ورجحه الخطيب» are in some tension; reading taken: his preference for the denial is stated as 4:12 prints it, beside his record of those who mentioned a second brother
