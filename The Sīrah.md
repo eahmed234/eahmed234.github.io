@@ -413,7 +413,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Nusaybah bint Kaʿb]] ﵂ — Anṣārī woman who fought in defence of the Prophet ﷺ at Uḥud[^i8.442]
 - [[Thābit b. Qays]] ﵁ — orator of the Anṣār, given glad tidings of Paradise[^musl119]
 - [[Ḥassān b. Thābit]] ﵁ — poet of the Messenger of Allāh ﷺ[^i2.55], who defended him against the polytheists[^bukh3531]
-- [[Kaʿb b. Zuhayr]] ﵁ — entry in preparation
+- [[Kaʿb b. Zuhayr]] ﵁ — the poet of Muzaynah who, after his blood was declared forfeit, accepted Islam and recited "Bānat Suʿād" to the Prophet ﷺ
 - [[Abū Ṭalḥah al-Anṣārī]] ﵁ — Anṣārī archer who shielded the Prophet ﷺ at Uḥud[^bukh3811]
 - [[Abū Saʿīd al-Khudrī]] ﵁ — Anṣārī who reported much from the Prophet ﷺ[^i3.65], counted the most learned of the younger Companions[^i3.66]
 - [[al-Barāʾ b. Mālik]] ﵁ — brother of Anas ﵁, named by the Prophet ﷺ among those whose oath Allāh would fulfil[^i1.414]

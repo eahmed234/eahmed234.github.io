@@ -2698,6 +2698,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.419.01 — the giver of the mule Fiḍḍah is printed «عمرو بن عمرو الجذامي», where 11:421 has Farwah b. ʿAmr; reading taken: Farwah named only from 11:421
 - 2026-12-24 · rewrite · S 6:262 — the Azd delegation lodged with a «فروة بن عمرو», with no nisbah, and the page does not say he is this man; reading taken: not used in the note
 
+## Kaʿb b. Zuhayr
+- 2026-12-25 · rewrite · I5.443.18 — «فعرفت رسول الله … بالصفة» may be "by the description" or "at al-Ṣuffah"; reading taken: he recognised the Prophet ﷺ, neither given
+- 2026-12-25 · rewrite · I5.444.09 — the print has «ابن خطل» and then «خطل»; reading taken: Ibn Khaṭal
+- 2026-12-25 · rewrite · I5.445.09 — the matn of Ibn Durayd's version does not name the boy; reading taken: a son of Zuhayr's, with the manuscript reading naming Kaʿb cited as taḥqīq
+
 ## Mukhayrīq
 
 - 2026-12-24 · ledger · I6.46.04 — it is unclear where the words of al-Wāqidī and al-Balādhurī end («ويقال من بني القطيون، كان عالما»; also I6.46.05–07); reading taken: the Qiṭyawn view kept as "it is said", the rest stated with no speaker named
@@ -4433,3 +4438,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · M1846.01 — the first wording does not name who said «اسمعوا وأطيعوا» after al-Ashʿath pulled Salamah (the second has the Messenger of Allāh ﷺ); reading taken: the entry stops at the pull, and the answer is given from the second wording (M1846.02)
 - 2026-12-25 · verify · I1.240.03 — the print has «استبقني لحريك», apparently a slip for «لحربك»; reading taken: "for your war"
 - 2026-12-25 · fix · B 10:425 — ledger has no entry for the sentence closing the list as ʿUthmān's governors at his death (noted only in the English of B10.424.01); reading taken: the note says al-Ashʿath was ʿUthmān's governor over Azerbaijan when ʿUthmān died
+## Kaʿb b. Zuhayr
+- 2026-12-25 · ledger · I5.443.18 — «بالصفة» is either "by the description" or "at al-Ṣuffah"; reading taken: "I recognised the Messenger of Allāh ﷺ by the description"
+- 2026-12-25 · ledger · I5.444.09 — the print has «ابن خطل» and then «خطل»; reading taken: Ibn Khaṭal in both places
+- 2026-12-25 · ledger · I5.445.09 — the matn does not name the boy in Ibn Durayd's version (manuscript A has «وكان كعب»); reading taken: the boy is left unnamed
