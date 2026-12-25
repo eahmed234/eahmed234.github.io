@@ -3717,3 +3717,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.261.03 — «إن الروح لا تلقى الروح», probably «لتلقى»; reading taken: the sentence left untranslated
 - 2026-12-24 · ledger · S7.264.07 — «بينا أن أنزع»; reading taken: «بينا أنا», "while I was drawing"
 - 2026-12-24 · ledger · S7.266.01, S7.266.07 — «قدنا لك» unexplained and «فرجع عثمان» probably «فرجح»; reading taken: left in Arabic
+- 2026-12-25 · rewrite · S7.255.01, S7.253.03, S7.266.07 — which verse of the *Musabbiḥāt* Yaḥyā named, and the outcome of ʿUmar's weighing against ʿUthmān; reading taken: only Ibn Kathīr's verse is given, and no outcome of that weighing
