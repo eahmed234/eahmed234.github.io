@@ -4140,3 +4140,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Marāḍiʿ al-Nabī
 - 2026-12-25 · rewrite · I8.205.02 — «وحذيفة» stands beside «وحذافة هي الشيماء» in Ibn Isḥāq's list of the brothers and sisters; reading taken: both as printed (Ḥudhayfah, Ḥudhāfah)
+- 2026-12-25 · verify · S1.383.12, S5.406.03 — the reporter is printed «عمرو بن السائب» (1:383) and «عمر بن السائب» (5:406); reading taken: ʿAmr b. al-Sāʾib, cited to 1:383

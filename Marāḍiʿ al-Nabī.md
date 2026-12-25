@@ -20,14 +20,14 @@ tags:
   - makkan_era
   - household
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (1:375–397; 5:333, 406); al-Iṣābah (8:60, 205–206); Ṣaḥīḥ al-Bukhārī, nos. 2645, 5100, 5101; Ṣaḥīḥ Muslim, nos. 1446, 1447, 1449"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:375–397; 2:120–121; 5:333, 390–392, 406); al-Iṣābah (2:105; 7:151; 8:60, 205–206); Ṣaḥīḥ al-Bukhārī, nos. 2645, 5100, 5101; Ṣaḥīḥ Muslim, nos. 1446, 1447, 1449"
 ---
 
 # Marāḍiʿ al-Nabī (مراضع النبي ﷺ وإخوته من الرضاعة)
 
 *The women who suckled the Prophet ﷺ, and his kin by suckling*
 
-The wet-nurses (*marāḍiʿ*) of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ are the women who suckled him as an infant. Ten women are said to have done so, though some of these attributions are rejected.[^s1.375][^s1.377][^s1.378] The best known are his mother, Thuwaybah and [[Ḥalīmah al-Saʿdiyyah]] ﵂.[^s1.375][^s1.378] Through them he had brothers and sisters by suckling, and he held that what is unlawful through lineage is unlawful through suckling.[^bukh2645]
+The wet-nurses (*marāḍiʿ*) of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ are the women who suckled him as an infant. Ten women are said to have done so, though some of these attributions are rejected.[^s1.375][^s1.377][^s1.378] Among them are his mother, Thuwaybah and [[Ḥalīmah al-Saʿdiyyah]].[^s1.375][^s1.378] Through them he had brothers and sisters by suckling, and he held that what is unlawful through lineage is unlawful through suckling.[^bukh2645]
 
 ## The wet-nurses
 
@@ -35,17 +35,17 @@ His mother, [[Āminah bint Wahb]], suckled him for seven days.[^s1.375]
 
 Thuwaybah was a freedwoman of [[Abū Lahab]].[^bukh5101] She suckled the Prophet ﷺ, with the milk of her son Masrūḥ, for some days until Ḥalīmah arrived. She had suckled [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ before him, and she suckled [[Abū Salamah b. ʿAbd al-Asad|Abū Salamah]] ﵁ after him.[^s1.375]
 
-Ḥalīmah was the daughter of Abū Dhuʾayb, of Saʿd b. Bakr b. Hawāzin.[^s1.378] She came to [[Makkah al-Mukarramah|Makkah]] looking for a child to nurse. The women with her passed over the Prophet ﷺ because he was an orphan and they hoped for bounty from a child's father; she took him when she found no other. She told of blessing that followed: milk for the children and a full udder on their old she-camel,[^s1.386] and, in the land of [[Banū Saʿd]], flocks that came home full while those of her people returned hungry.[^s1.387] He stayed with her beyond his weaning, and she later returned him to his mother.[^s1.388][^s1.390]
+Ḥalīmah was the daughter of Abū Dhuʾayb, of Saʿd b. Bakr b. Hawāzin.[^s1.378] She came to [[Makkah al-Mukarramah|Makkah]] looking for a child to nurse. The women with her passed over the Prophet ﷺ because he was an orphan and they hoped for bounty from a child's father; she took him when she found no other. She told of blessing that followed: milk for the children and a full udder on their old she-camel,[^s1.386] and, in the land of [[Banū Saʿd]], flocks that came home full while those of her people returned hungry.[^s1.387] He stayed with her beyond his weaning, and after the [[Shaqq al-Ṣadr|splitting of his chest]] she returned him to his mother.[^s1.388][^s1.390] His age when he went back to her is given as four, five or six.[^s1.391]
 
 Another woman of Banū Saʿd, who was nursing Ḥamzah, also suckled the Prophet ﷺ while he was with Ḥalīmah.[^s1.377]
 
 Abū ʿUmar relates that he was carried past three women of [[Banū Sulaym]], who put him to the breast, and he suckled from them.[^s1.378]
 
-[[Umm Ayman]] Barakah ﵂ has been named among his wet-nurses, but the well-known view is that she was one of those who cared for him, not one of those who suckled him.[^s1.378] She was with him when his mother took him to [[al-Madīnah al-Munawwarah|Madīnah]] at the age of six, and she brought him back to Makkah after Āminah died at al-Abwāʾ.[^s2.120][^s2.121]
+[[Umm Ayman]] Barakah ﵂ has been named among his wet-nurses, but the well-known view is that she was one of those who cared for him, not one of those who suckled him.[^s1.378] She was with him when his mother took him to [[al-Madīnah al-Munawwarah|Madīnah]], and she brought him back to Makkah after Āminah died at al-Abwāʾ.[^s2.120][^s2.121]
 
 ### Why children were put out to nurse
 
-Women are said to have considered it a disgrace to nurse their own children. Another explanation is that a boy brought up away from home would be nobler and more eloquent.[^s1.391] Al-Suhaylī says that most Arabs did not praise taking payment for nursing, though some saw no harm in it; Ḥalīmah was of high standing among her people, and it may be that drought drove her and the other women to seek nurslings.[^s1.394]
+Women are said to have considered it a disgrace to nurse their own children. Another explanation is that a boy brought up away from home would be nobler and more eloquent. Yet another, that the Arabs did so to leave women free for their husbands, does not apply to him, since his father had died while he was still in the womb.[^s1.391] Al-Suhaylī says that most Arabs did not praise taking payment for nursing, though some saw no harm in it; Ḥalīmah was of high standing among her people, and it may be that drought drove her and the other women to seek nurslings.[^s1.394]
 
 ## Brothers and sisters by suckling
 
@@ -91,7 +91,7 @@ He recognised the sign, spread his cloak for her and gave her the choice of stay
 
 ### The plea of Hawāzin
 
-The [[ʿĀm al-Wufūd|delegation]] of [[Banū Hawāzin|Hawāzin]] that came to al-Jiʿrānah included Abū Burqān, the Prophet's ﷺ uncle by suckling. Their speaker, Zuhayr b. Ṣurad, pleaded that among the captives were the Prophet's ﷺ aunts and the women who had nursed and looked after him.[^s5.390] He answered, "What was mine and [[ʿAbd al-Muṭṭalib|the sons of ʿAbd al-Muṭṭalib]]'s is yours."[^s5.392]
+The delegation of [[Banū Hawāzin|Hawāzin]] that came to al-Jiʿrānah included Abū Burqān, the Prophet's ﷺ uncle by suckling. Their speaker, Zuhayr b. Ṣurad, pleaded that among the captives were the Prophet's ﷺ paternal and maternal aunts and the women who had looked after him as a child.[^s5.390] Zuhayr also recited verses asking his favour for the women who had suckled him, and the Prophet ﷺ answered, "What was mine and [[ʿAbd al-Muṭṭalib|the sons of ʿAbd al-Muṭṭalib]]'s is yours."[^s5.392]
 
 ## Disputes
 
@@ -103,7 +103,8 @@ The [[ʿĀm al-Wufūd|delegation]] of [[Banū Hawāzin|Hawāzin]] that came to a
 
 **The other brother of Ḥamzah.** Al-Suhaylī names [[ʿAbdullāh b. Jaḥsh]] ﵁ as the one suckled along with Ḥamzah. This has been rejected as a slip: it was Abū Salamah.[^s1.380]
 
-**Who came to him.** Al-Dimyāṭī held that the woman who came at [[Ḥunayn]] was his sister. Ibn Ḥajar answers that the chains of the reports agree that it was his mother.[^s1.383] [[al-Dhahabī|Al-Dhahabī]]'s suggestion that she may have been Thuwaybah is rejected, since Thuwaybah died in the year 7.[^s1.382] Whether Ḥalīmah lived to accept Islam is discussed in [[Ḥalīmah al-Saʿdiyyah|her note]].
+**Who came to him.** Al-Dimyāṭī held that the woman who came at [[Ḥunayn]] was his sister. Ibn Ḥajar answers that the chains of the reports agree that it was his mother.[^s1.383] [[al-Dhahabī|Al-Dhahabī]]'s suggestion that she may have been Thuwaybah is rejected, since Thuwaybah died in the year 7.[^s1.382] 
+**Whether Ḥalīmah accepted Islam.** [[Ibn Kathīr]] thought it apparent that she did not live until the Prophet's ﷺ mission. Ibn Ḥajar does not concede this,[^s1.382] and others state that she came to him and accepted Islam.[^s1.383] The evidence is set out in [[Ḥalīmah al-Saʿdiyyah|her note]].
 
 ## References
 
