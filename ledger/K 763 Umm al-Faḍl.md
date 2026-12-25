@@ -1,10 +1,17 @@
 # Umm al-Faḍl — reports of the Ṣaḥīḥayn
 
-- pages read: K 763, 1658, 1661, 1988, 4429, 5604, 5618, 5636; M 462, 1123, 1451.
+- pages read: K 763, 1357, 1658, 1661, 1988, 4429, 4587, 5604, 5618, 5636; M 462, 1123, 1451.
 - taḥqīq: none entered.
 - feeds: Umm al-Faḍl
-- skipped: isnāds; K 1658, 1661, 1988, 5604, 5636 repeat what K5618.01 and M1123.01 give.
+- skipped: isnāds; K 1658, 1661, 1988, 5604, 5636 repeat what K5618.01 and M1123.01 give; K 4587 repeats K1357.01.
 - unsettled: none.
+
+## Among the weak and oppressed
+
+### K1357.01 · matn · plain
+> كُنْتُ أَنَا وَأُمِّي مِنَ الْمُسْتَضْعَفِينَ، أَنَا مِنَ الْوِلْدَانِ، وَأُمِّي مِنَ النِّسَاءِ
+Ibn ʿAbbās: "I and my mother were among those counted weak and oppressed: I among the children, and my mother among the women."
+- note: the ḥadīth does not name his mother (see I4.122.02).
 
 ## The last recitation at al-Maghrib
 

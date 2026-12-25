@@ -34,7 +34,7 @@ siblings:
   - "[[Asmāʾ bint ʿUmays]]"
   - Salmā bint ʿUmays
 death: In the caliphate of ʿUthmān
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:449–451, no. 12204; 8:299); Ṣaḥīḥ al-Bukhārī, nos. 763, 1661, 4429; Ṣaḥīḥ Muslim, nos. 462, 1123, 1451"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:449–451, no. 12204; 8:299); Ṣaḥīḥ al-Bukhārī, nos. 763, 1357, 1661, 4429; Ṣaḥīḥ Muslim, nos. 462, 1123, 1451"
 ---
 
 # Umm al-Faḍl (أم الفضل لبابة بنت الحارث)
@@ -51,7 +51,7 @@ The Prophet ﷺ said, "The sisters are believing women: Maymūnah, Umm al-Faḍl
 
 ## Islam and Makkah
 
-It is said that she accepted Islam before the [[al-Hijrah ilā al-Madīnah|Hijrah]], and also that it was after it.[^i8.450] [[Ibn Saʿd]] calls her the first woman to believe after [[Khadījah bint Khuwaylid|Khadījah]] ﵂.[^i8.450] [[Abū Rāfiʿ]] ﵁, who was then al-ʿAbbās's servant, related that Islam had entered the household, and that al-ʿAbbās and Umm al-Faḍl had accepted it.[^s4.66]
+It is said that she accepted Islam before the [[al-Hijrah ilā al-Madīnah|Hijrah]], and also that it was after it.[^i8.450] [[Ibn Saʿd]] calls her the first woman to believe after [[Khadījah bint Khuwaylid|Khadījah]] ﵂.[^i8.450] [[Abū Rāfiʿ]] ﵁, who was then al-ʿAbbās's servant, related that Islam had entered the household, and that al-ʿAbbās and Umm al-Faḍl had accepted it.[^s4.66] Her son ʿAbdullāh said that he and his mother were among those counted weak and oppressed, he among the children and she among the women.[^bukh1357]
 
 When news of [[Ghazwat Badr al-Kubrā|Badr]] reached [[Makkah al-Mukarramah|Makkah]], Abū Rāfiʿ was shaping cups in the chamber of [[Zamzam]] with Umm al-Faḍl sitting beside him, and the news gladdened them. [[Abū Lahab]] came and heard an account of white men on piebald horses whom nothing could withstand. When Abū Rāfiʿ said that these were the angels, Abū Lahab struck him in the face, threw him to the ground and knelt on him, beating him. Umm al-Faḍl took one of the poles of the chamber and struck Abū Lahab, splitting his head badly, and said, "You thought him weak because his master was away." He went off humiliated.[^s4.67]
 
@@ -87,7 +87,7 @@ The child she nursed is [[al-Ḥasan b. ʿAlī|al-Ḥasan]] in the report of Qā
 
 Tammām is named as her son among those who narrated from her,[^i8.450] but also as one of the children of al-ʿAbbās by a Greek woman.[^s11.83]
 
-A report of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ mentions two women with the Prophet ﷺ in the earliest days of Islam. They are identified as [[Khadījah bint Khuwaylid|Khadījah]] ﵂ and either [[Umm Ayman]] or Sumayyah. One of [[al-Ṣāliḥī]]'s teachers, following al-Dimyāṭī, took one of them to be Umm al-Faḍl. Al-Ṣāliḥī finds this unclear: although she was early in Islam, she is not mentioned among the foremost.[^s2.306]
+A report of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ mentions two women with the Prophet ﷺ in the earliest days of Islam. They are identified as [[Khadījah bint Khuwaylid|Khadījah]] ﵂ and either [[Umm Ayman]] or Sumayyah. One of [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s teachers, following al-Dimyāṭī, took one of them to be Umm al-Faḍl. Ibn Ḥajar finds this unclear: although she was early in Islam, she is not mentioned among the foremost.[^s2.306]
 
 ## References
 
@@ -97,12 +97,13 @@ A report of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ mentions two women with the Prop
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
 
 [^bukh763]: *Ṣaḥīḥ al-Bukhārī*, no. 763.
+[^bukh1357]: *Ṣaḥīḥ al-Bukhārī*, no. 1357.
 [^bukh1661]: *Ṣaḥīḥ al-Bukhārī*, no. 1661.
 [^bukh4429]: *Ṣaḥīḥ al-Bukhārī*, no. 4429.
 [^musl462]: *Ṣaḥīḥ Muslim*, no. 462.
 [^musl1123]: *Ṣaḥīḥ Muslim*, no. 1123.
 [^musl1451]: *Ṣaḥīḥ Muslim*, no. 1451.
-[^s2.306]: *Subul al-Hudā*, 2:306.
+[^s2.306]: *Subul al-Hudā*, 2:306, from al-Ḥāfiẓ Ibn Ḥajar.
 [^s4.66]: *Subul al-Hudā*, 4:66, from Ibn Isḥāq.
 [^s4.67]: *Subul al-Hudā*, 4:67.
 [^s4.69]: *Subul al-Hudā*, 4:69, from Abū Dāwūd.
