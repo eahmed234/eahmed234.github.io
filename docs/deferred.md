@@ -3429,3 +3429,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.123.09 — Anas's report breaks off at «فقيل»; reading taken: not to be used beyond that
 - 2026-12-24 · ledger · S7.124.03 — a gap in the chain after «عن»; reading taken: Ibn Masʿūd and an unnamed other
 - 2026-12-24 · rewrite · S7.19.07, S7.22.14 — the Jewish scholar is printed «سعية» and «سعنة»; reading taken: the note writes Zayd b. Saʿnah, the form the page at 7:22 reports al-Dhahabī calling sounder
+- 2026-12-24 · fix · S 7:72, I 6:205 — S 7:72 prints «عن مطرف بن الشخير قال: رأيت», but al-Iṣābah calls Muṭarrif b. ʿAbdullāh b. al-Shikhkhīr a Successor, so the print may have dropped «عن أبيه»; reading taken: the report is through Muṭarrif, no eyewitness named
