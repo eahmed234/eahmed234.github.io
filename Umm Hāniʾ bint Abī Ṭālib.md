@@ -36,7 +36,7 @@ Umm Hāniʾ bint Abī Ṭālib ﵂ was the daughter of the [[Muḥammad b. ʻAbd
 
 ## Name and family
 
-She was the daughter of [[Abū Ṭālib]] b. ʿAbd al-Muṭṭalib b. Hāshim, of the [[Banū Hāshim]], and is better known by her *kunyah* than by her name.[^i8.257] Her name is most widely given as Fākhitah; it is also said to have been Fāṭimah or Hind.[^i8.485] Abū Ṭālib's other daughter was Jumānah.[^s11.116]
+She was the daughter of [[Abū Ṭālib]] b. [[ʿAbd al-Muṭṭalib]] b. Hāshim, of the [[Banū Hāshim]], and is better known by her *kunyah* than by her name.[^i8.257] Her name is most widely given as Fākhitah; it is also said to have been Fāṭimah or Hind.[^i8.485] Abū Ṭālib's other daughter was Jumānah.[^s11.116]
 
 ## Marriage and children
 
@@ -64,7 +64,7 @@ According to her own report, the Prophet ﷺ spent the night of the [[al-Isrāʾ
 
 In the year of the Conquest Umm Hāniʾ went to the Prophet ﷺ, who was in the upper part of Makkah,[^musl336] and found him washing while his daughter [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ screened him. She greeted him, and he asked who it was. When she gave her name he said: "Welcome to Umm Hāniʾ." After washing he prayed eight *rakʿahs*, wrapped in a single garment. She then told him that her mother's son, ʿAlī, said he would kill a man to whom she had given protection, a son of Hubayrah. The Prophet ﷺ replied: "We have given protection to the one you have protected, Umm Hāniʾ." It was the time of *ḍuḥā*, the forenoon.[^bukh3171][^bukh357]
 
-In another report, two men of the [[Banū Makhzūm]] fled to her and she gave them protection.[^s5.231] [[al-Ḥārith b. Hishām]] related that he and ʿAbdullāh b. Abī Rabīʿah entered her house when the Prophet ﷺ came into Makkah, and that the Prophet ﷺ upheld her protection.[^s5.249]
+In another report, two men of the [[Banū Makhzūm]] fled to her and she gave them protection. When ʿAlī said that he would kill them, she went to the Prophet ﷺ and told him that they were kinsmen of her husband; he answered: "We have given protection to those you have protected."[^s5.231] [[al-Ḥārith b. Hishām]] related that he and ʿAbdullāh b. Abī Rabīʿah entered her house when the Prophet ﷺ came into Makkah, and that the Prophet ﷺ upheld her protection.[^s5.249]
 
 Ibn Abī Laylā said that no one but Umm Hāniʾ reported having seen the Prophet ﷺ pray the *ḍuḥā*. In this account he washed in her house on the day of the Conquest and prayed eight *rakʿahs*; she never saw him pray a lighter prayer, though he completed the bowing and prostration.[^bukh1103]
 
@@ -78,7 +78,7 @@ She described the Prophet ﷺ as having his hair in four plaits when he came,[^s
 
 - The Prophet ﷺ passed [[ʿAmmār b. Yāsir|ʿAmmār]] and his family while they were being tormented and said: "Patience, family of Yāsir, for your appointed place is Paradise."[^s2.360]
 - [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ freed [[Bilāl b. Rabāḥ|Bilāl]] and six others with him, among them [[Umm ʿUnays|Umm ʿUbays]].[^i8.434]
-- When Abū Bakr freed Zinnīrah she lost her sight, and Quraysh said that [[al-Lāt]] and al-ʿUzzā had taken it. She denied it, and Allāh restored her sight.[^i8.151]
+- When Abū Bakr freed [[Zunnīrah al-Rūmiyyah|Zinnīrah]] she lost her sight, and Quraysh said that [[al-Lāt]] and al-ʿUzzā had taken it. She denied it, and Allāh restored her sight.[^i8.151]
 - The Prophet ﷺ told Abū Bakr that Allāh had named him al-Ṣiddīq.[^s11.254]
 
 ## Death
@@ -114,6 +114,6 @@ She outlived ʿAlī.[^i8.486c]
 [^i8.434]: *al-Iṣābah*, 8:434, from Muḥammad b. ʿUthmān b. Abī Shaybah.
 [^i8.485]: *al-Iṣābah*, no. 12289 (8:485).
 [^i8.485b]: *al-Iṣābah*, 8:485, from Ibn Saʿd with a sound chain from al-Shaʿbī; Ibn Ḥajar notes that the report is *mursal*.
-[^i8.486]: *al-Iṣābah*, 8:486.
+[^i8.486]: *al-Iṣābah*, 8:486; Hubayrah's flight and verse from Abū ʿUmar.
 [^i8.486b]: *al-Iṣābah*, 8:486, from al-Suddī, from Abū Ṣāliḥ.
 [^i8.486c]: *al-Iṣābah*, 8:486, from al-Tirmidhī and others.
