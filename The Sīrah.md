@@ -149,7 +149,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Khuluq al-Nabī]] — his character, which ʿĀʾishah ﵂ said was the Qurʾān[^musl746]
 
 ### The angels
-- [[Jibrīl]] ﵊ — entry in preparation
+- [[Jibrīl]] ﵊ — the angel who brought the revelation
 
 ### His forefathers, to ʿAdnān
 - [[Hāshim b. ʿAbd Manāf]] — great-grandfather of the Prophet ﷺ, first to break bread into broth for his people[^s1.239][^s1.268]
