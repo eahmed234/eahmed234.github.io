@@ -45,7 +45,7 @@ Abū ʿUmar relates that he was carried past three women of [[Banū Sulaym]], wh
 
 ### Why children were put out to nurse
 
-Women are said to have considered it a disgrace to nurse their own children. Another explanation is that a boy brought up away from home would be nobler and more eloquent. Yet another, that the Arabs did so to leave women free for their husbands, does not apply to him, since his father had died while he was still in the womb.[^s1.391] Al-Suhaylī says that most Arabs did not praise taking payment for nursing, though some saw no harm in it; Ḥalīmah was of high standing among her people, and it may be that drought drove her and the other women to seek nurslings.[^s1.394]
+Women are said to have considered it a disgrace to nurse their own children. Another explanation is that a boy brought up away from home would be nobler and more eloquent. Yet another, that the Arabs did so to leave women free for their husbands, does not apply to him, since on the sound view his father had died while he was still in the womb.[^s1.391] Al-Suhaylī says that most Arabs did not praise taking payment for nursing, though some saw no harm in it; Ḥalīmah was of high standing among her people, and it may be that drought drove her and the other women to seek nurslings.[^s1.394]
 
 ## Brothers and sisters by suckling
 
@@ -103,7 +103,8 @@ The delegation of [[Banū Hawāzin|Hawāzin]] that came to al-Jiʿrānah include
 
 **The other brother of Ḥamzah.** Al-Suhaylī names [[ʿAbdullāh b. Jaḥsh]] ﵁ as the one suckled along with Ḥamzah. This has been rejected as a slip: it was Abū Salamah.[^s1.380]
 
-**Who came to him.** Al-Dimyāṭī held that the woman who came at [[Ḥunayn]] was his sister. Ibn Ḥajar answers that the chains of the reports agree that it was his mother.[^s1.383] [[al-Dhahabī|Al-Dhahabī]]'s suggestion that she may have been Thuwaybah is rejected, since Thuwaybah died in the year 7.[^s1.382] 
+**Who came to him.** Al-Dimyāṭī held that the woman who came at [[Ḥunayn]] was his sister. Ibn Ḥajar answers that the chains of the reports agree that it was his mother.[^s1.383] [[al-Dhahabī|Al-Dhahabī]]'s suggestion that she may have been Thuwaybah is rejected, since Thuwaybah died in the year 7.[^s1.382]
+
 **Whether Ḥalīmah accepted Islam.** [[Ibn Kathīr]] thought it apparent that she did not live until the Prophet's ﷺ mission. Ibn Ḥajar does not concede this,[^s1.382] and others state that she came to him and accepted Islam.[^s1.383] The evidence is set out in [[Ḥalīmah al-Saʿdiyyah|her note]].
 
 ## References
