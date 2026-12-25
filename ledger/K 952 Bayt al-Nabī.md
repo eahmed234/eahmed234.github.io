@@ -1,12 +1,16 @@
 # Bayt al-Nabī — Ṣaḥīḥayn
 
-- pages read: the reports listed by number for this note: K 952, 987, 2688, 4213, 5168, 5169, 5172, 5212, 5217, 5952, 5954; M 1365, 1426, 1428, 1460, 1462, 1463, 1474, 2443, 2770. The other numbers are listed in `review/Bayt al-Nabī.sahihayn.md`.
+- pages read: the reports listed by number for this note: K 676, 952, 987, 2688, 4213, 5168, 5169, 5172, 5212, 5217, 5952, 5954; M 1365, 1426, 1428, 1460, 1462, 1463, 1474, 2443, 2770. The other numbers are listed in `review/Bayt al-Nabī.sahihayn.md`.
 - taḥqīq: M 1462 (the editor's note naming the nine wives). Other editor's notes not ledgered.
 - feeds: Bayt al-Nabī
 - skipped: isnāds and repeated routes; in M 1365 the account of the battle of Khaybar; in M 2770 the story of the slander itself (another subject), only what it shows of his household is taken; in M 1428 the Qurʾān text of the ḥijāb verse.
 - unsettled: M1474 (the two reports differ on which wife gave him the honey and which wives agreed together).
 
 ## Ṣaḥīḥayn
+
+### K676.01 · matn · via
+> سألت عائشة: ما كان النبي صلى الله عليه وآله وسلم يصنع في بيته؟ قالت: كان يكون في مهنة أهله، تعني خدمة أهله، فإذا حضرت الصلاة خرج إلى الصلاة
+Al-Aswad asked ʿĀʾishah what the Prophet ﷺ used to do in his house; she said he would be in the service of his family (meaning serving them), and when the prayer came he went out to the prayer.
 
 ### K952.01 · matn · via
 > عن عائشة رضي الله عنها قالت: «دخل أبو بكر وعندي جاريتان من جواري الأنصار، تغنيان بما تقاولت الأنصار يوم بعاث، قالت: وليستا بمغنيتين

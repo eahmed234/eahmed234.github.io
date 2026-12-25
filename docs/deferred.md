@@ -3798,3 +3798,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S9.61.08 — the print is defective at «اعتزلهن»; reading taken: ʿUmar's asking whether he had divorced his wives, and the answer, are not narrated; only the month apart is stated
 - 2026-12-25 · rewrite · S9.69.02, S9.70.12 — the broken dish: the food is Umm Salamah's in one report and Ṣafiyyah's in another; reading taken: both named, not reconciled
 - 2026-12-25 · rewrite · S7.355.05–06 — textual remarks on the chair's legs (*khiltu* or *khulb*); reading taken: only "took to be of iron"
+- 2026-12-25 · verify · S3.348.04 — «حتى بنى لعائشة … في شوال سنة اثنتين» may mean building her house or consummating the marriage; reading taken: "until ʿĀʾishah's" (house)
