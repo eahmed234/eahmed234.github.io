@@ -37,7 +37,7 @@ In the [[Tajdīd al-Kaʿbah|rebuilding of the Kaʿbah]] the side of the Ḥijr, 
 
 ## Early Muslims
 
-[[Muṣʿab b. ʿUmayr]] b. Hāshim b. ʿAbd Manāf b. ʿAbd al-Dār ﵁ was among the first to accept Islam. He hid it for fear of his mother and his people, but [[ʿUthmān b. Ṭalḥah]] learned of it and told his family, who held him bound until he escaped with those who emigrated to [[Abyssinia|al-Ḥabashah]].[^i6.98] Before the [[al-Hijrah ilā al-Madīnah|Hijrah]] the Prophet ﷺ sent him to [[al-Madīnah al-Munawwarah|Madīnah]] to teach its people the Qurʾān and Islam.[^s3.197] His brother Abū al-Rūm b. ʿUmayr, Suwaybiṭ b. Ḥarmalah, Jahm b. Qays and Firās b. al-Naḍr b. al-Ḥārith are listed among the emigrants to [[al-Hijrah al-Thāniyah ilā al-Ḥabashah|al-Ḥabashah]].[^s2.397][^s2.400][^s2.405][^s2.407] [[Abū Fukayhah]] ﵁, an early convert, was a *mawlā* of [[Ṣafwān b. Umayyah]], or, it is said, of Banū ʿAbd al-Dār.[^i7.268]
+[[Muṣʿab b. ʿUmayr]] b. Hāshim b. ʿAbd Manāf b. ʿAbd al-Dār ﵁ was among the first to accept Islam. He hid it for fear of his mother and his people, but [[ʿUthmān b. Ṭalḥah]] learned of it and told his family, who held him bound until he escaped with those who emigrated to [[Abyssinia|al-Ḥabashah]].[^i6.98] Before the [[al-Hijrah ilā al-Madīnah|Hijrah]] the Prophet ﷺ sent him to [[al-Madīnah al-Munawwarah|Madīnah]] to teach its people the Qurʾān and Islam.[^s3.197] His brother Abū al-Rūm b. ʿUmayr, Suwaybiṭ b. Ḥarmalah, Jahm b. Qays and Firās b. al-Naḍr b. al-Ḥārith are listed among the emigrants to [[al-Hijrah ilā al-Ḥabashah|al-Ḥabashah]].[^s2.397][^s2.400][^s2.405][^s2.407] [[Abū Fukayhah]] ﵁, an early convert, was a *mawlā* of [[Ṣafwān b. Umayyah]], or, it is said, of Banū ʿAbd al-Dār.[^i7.268]
 
 ## Badr and Uḥud
 

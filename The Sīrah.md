@@ -148,6 +148,9 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ṣifat al-Nabī]] — his appearance: of medium height, broad between the shoulders, his face like the moon[^bukh3551][^bukh3552]
 - [[Khuluq al-Nabī]] — his character, which ʿĀʾishah ﵂ said was the Qurʾān[^musl746]
 
+### The angels
+- [[Jibrīl]] ﵊ — entry in preparation
+
 ### His forefathers, to ʿAdnān
 - [[Hāshim b. ʿAbd Manāf]] — great-grandfather of the Prophet ﷺ, first to break bread into broth for his people[^s1.239][^s1.268]
 - [[ʿAbd Manāf b. Quṣayy]] — forefather of the Prophet ﷺ who became a chief in his father's lifetime[^s1.272]
@@ -188,6 +191,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Sufyān b. al-Ḥārith]] ﵁ — cousin of the Prophet ﷺ, once his satirist, who stood firm at Ḥunayn[^s11.135]
 - [[al-Shifāʾ bint ʿAwf]] ﵂ — midwife at the Prophet's ﷺ birth and mother of ʿAbd al-Raḥmān b. ʿAwf ﵁[^s1.341]
 - [[Ḥalīmah al-Saʿdiyyah]] ﵂ — woman of Banū Saʿd b. Bakr who nursed the Prophet ﷺ[^i8.87][^s1.386]
+- [[Umm al-Faḍl]] ﵂ — entry in preparation
+- [[Umm Hāniʾ bint Abī Ṭālib]] ﵂ — entry in preparation
 
 ### The Mothers of the Believers
 - [[Khadījah bint Khuwaylid]] ﵂ — first wife of the Prophet ﷺ and the first to believe in him[^i8.99][^s11.145]
@@ -239,6 +244,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ahl Badr]] — Companions present with the Prophet ﷺ at the battle of Badr[^bukh3956]
 - [[Ahl al-Ṣuffah]] — poor Muslims[^bukh602] who lodged in a shaded place in the Prophet's ﷺ mosque[^s6.120]
 - [[al-Nuqabāʾ]] — twelve men of the Anṣār chosen at al-ʿAqabah to be over their people[^s3.204]
+- [[al-Munāfiqūn]] — entry in preparation
 
 ### The Muhājirūn and the early Muslims of Makkah
 - [[Muṣʿab b. ʿUmayr]] ﵁ — early Muslim sent to teach Madīnah the Qurʾān, killed at Uḥud with the banner[^s3.197][^i6.98]
@@ -285,6 +291,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Jandal b. Suhayl]] ﵁ — Companion who escaped to the Muslims in fetters during the al-Ḥudaybiyah treaty[^i7.58]
 - [[ʿAbdullāh b. Suhayl]] ﵁ — son of Suhayl b. ʿAmr who went over to the Muslims at Badr[^i4.107]
 - [[ʿAbdullāh b. al-Zubayr]] ﵁ — first child born to the Muhājirūn after the hijrah[^i4.79], later caliph[^i4.78]
+- [[Khālid b. Saʿīd]] ﵁ — entry in preparation
+- [[Abū Ḥudhayfah b. ʿUtbah]] ﵁ — entry in preparation
 
 ### The Anṣār and their allies
 - [[Saʿd b. Muʿādh]] ﵁ — chief of al-Aws, at whose death the Throne shook[^bukh3803]
@@ -378,6 +386,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ṣafwān b. Umayyah]] ﵁ — man of Quraysh[^i3.349] who lent the Prophet ﷺ arms for Ḥunayn while still a polytheist[^s5.312]
 - [[Ḥakīm b. Ḥizām]] ﵁ — chief of Quraysh, nephew of Khadījah ﵂[^i2.97], born inside the Kaʿbah[^musl1532]
 - [[ʿAbdullāh b. al-Zibaʿrā]] ﵁ — poet of Quraysh, harsh against the Muslims, who accepted Islam at the Conquest[^i4.76]
+- [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ]] ﵁ — entry in preparation
+- [[Jubayr b. Muṭʿim]] ﵁ — entry in preparation
 
 ### Of the Jews of Madīnah
 - [[ʿAbdullāh b. Salām]] ﵁ — scholar of the People of the Book who became Muslim in Madīnah[^s3.379]
@@ -424,6 +434,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū ʿĀmir al-Ashʿarī]] ﵁ — uncle of Abū Mūsā ﵁[^i7.210] who commanded the army sent to Awṭās[^bukh4323]
 - [[Farwah b. ʿAmr al-Judhāmī]] ﵁ — governor for the Romans who was killed after they learned of his Islam[^i5.295]
 - [[Furāt b. Ḥayyān]] ﵁ — guide hired by Quraysh for the caravan intercepted at al-Qaradah[^s6.32], later a Muslim[^i5.273]
+- [[ʿUrwah b. Masʿūd al-Thaqafī]] ﵁ — entry in preparation
+- [[ʿUyaynah b. Ḥiṣn]] — entry in preparation
 
 ### A Successor
 - [[Abū Salamah b. ʿAbd al-Raḥmān]] — senior Successor[^i8.235] who was appointed judge of Madīnah in 49 AH[^b11.180]
@@ -437,6 +449,9 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Walīd b. ʿUtbah]] — man of Quraysh[^bukh3966] killed by ʿAlī ﵁ in single combat at Badr[^s4.35]
 - [[ʿAbdullāh b. Ubayy b. Salūl]] — a chief of al-Khazraj who became the head of the hypocrites in Madīnah[^s3.418]
 - [[Iblīs]] — "the enemy of Allāh"[^musl542], who appeared to Quraysh as an old man of Najd[^s3.231]
+- [[al-Walīd b. al-Mughīrah]] — entry in preparation
+- [[al-Naḍr b. al-Ḥārith]] — entry in preparation
+- [[Musaylimah al-Kadhdhāb]] — entry in preparation
 
 ### Others of his time in Makkah
 - [[ʿAbdullāh b. Judʿān]] — generous man[^i4.34] of Quraysh in whose house Ḥilf al-Fuḍūl was concluded[^s2.154]
@@ -537,6 +552,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Jabal al-Rumāh]] — hill that was the post of the archers at the battle of Uḥud[^s4.190][^s4.195]
 - [[Ḥamrāʾ al-Asad]] — place eight miles from al-Madīnah[^s4.313] where the Prophet ﷺ camped after Uḥud[^s4.310]
 - [[Dhū al-Ḥulayfah]] — place the Prophet ﷺ fixed for the people of Madīnah to enter *iḥrām*[^bukh1524]
+- [[Qubāʾ]] — entry in preparation
 
 ### Elsewhere
 - [[al-Rawḥāʾ]] — village[^s4.136] on the road the Prophet ﷺ took to Badr[^s4.25]
@@ -553,6 +569,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abyssinia]] — al-Ḥabashah, land to which Muslims made the first hijrah in Islam[^s2.363]
 - [[Bayt al-Maqdis]] — Jerusalem, where the Prophet ﷺ led the prophets in prayer on the Night Journey[^s3.84]
 - [[al-Lāt]] — idol of Thaqīf[^s6.296] at al-Ṭāʾif, demolished on the Prophet's ﷺ orders[^s6.226]
+- [[Fadak]] — entry in preparation
 
 ## Books and their authors
 

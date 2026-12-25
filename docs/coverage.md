@@ -37,6 +37,12 @@ naming the major ones, not only the minor ones.
 
 For a person about whom the books have a few lines, the note is those few lines; most of this list does not apply.
 
+For an angel (Jibrīl ﵊): who he is and his names; how he brought the revelation, and the forms he was seen in; the
+Prophet's ﷺ two sights of him in his own form; his part in each event of the Sīrah, in order, one or two sentences
+and the link; the ḥadīth in which he asked about Islām, *īmān* and *iḥsān*; the Companions who saw or were greeted by
+him; the verses that name him. For an opponent: what he said and did against the Prophet ﷺ, the verses said to concern
+him, and his end.
+
 ## prophet
 
 The note on the Prophet ﷺ is the summary of his life and the way in to every other note: a reader who reads

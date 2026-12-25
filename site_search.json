@@ -137,7 +137,8 @@
     "Jabal Uḥud": "Mount Uḥud",
     "Jabal al-Rumāh": "The Hill of the Archers",
     "al-ʿArīsh": "The Shelter at Badr",
-    "Bayt al-Maqdis": "Jerusalem"
+    "Bayt al-Maqdis": "Jerusalem",
+    "al-Munāfiqūn": "The Hypocrites of Madīnah"
   },
   "extra": {
     "Muḥammad b. ʻAbdullah": ["Muhammad", "Prophet Muhammad", "Mohammed", "Mohammad", "Muhammad ibn Abdullah", "The Prophet", "Messenger of Allah", "Rasulullah"],
@@ -226,6 +227,7 @@
   },
   "ambiguous": [
     "al-Fāḍiḥah",
+    "The Hypocrites",
     "Abu Nadlah",
     "Abū Bishr",
     "Abū Khālid",
