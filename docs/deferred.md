@@ -3535,3 +3535,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S10.67.02 — the narration prints «عيينة بن حصين», the heading «حصن»; reading taken: ʿUyaynah b. Ḥiṣn
 - 2026-12-24 · ledger · S10.67.05 — «لو حدث به حدث لتمسن العرب عز ومنعة» reads awkwardly and names no one for «به»; reading taken: "if something were to befall him, might and strength would surely come to the Arabs", the person left unnamed
 - 2026-12-24 · rewrite · I4.639.07 — ʿUyaynah is said to have inclined to «طلحة» and given allegiance, with nothing further to identify the man; reading taken: "Ṭalḥah" as printed, unlinked, the print noted in the footnote
+
+## al-Munāfiqūn
+- 2026-12-24 · rewrite · S10.262, S5.467, S5.472 — the lists of the men of the pass and of the builders of Masjid al-Ḍirār differ and include names otherwise borne by Companions; reading taken: the number twelve, no list of plotters, and only two builders named
+- 2026-12-24 · verify · S3.417, S5.445, S5.467, S10.262 — al-Julās's words are placed differently (3:416–417 and 5:445, where the name is also printed al-Julās b. ʿAmr), and he is named among the men of the pass although 3:417 reports that he repented; reading taken: the note keeps the repentance, names him among those who went to Tabūk, and does not name him among the plotters (superseded by the second audit: the note now gives both the repentance and his being named among the plotters)
+- 2026-12-24 · fix · S 3:416, S 5:445 — ledger has no entry for «وكان ممن تخلف عن رسول الله … في غزوة تبوك» (al-Julās, from Ibn Isḥāq), against 5:445 where he marches; reading taken: the note gives both

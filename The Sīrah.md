@@ -244,7 +244,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ahl Badr]] — Companions present with the Prophet ﷺ at the battle of Badr[^bukh3956]
 - [[Ahl al-Ṣuffah]] — poor Muslims[^bukh602] who lodged in a shaded place in the Prophet's ﷺ mosque[^s6.120]
 - [[al-Nuqabāʾ]] — twelve men of the Anṣār chosen at al-ʿAqabah to be over their people[^s3.204]
-- [[al-Munāfiqūn]] — entry in preparation
+- [[al-Munāfiqūn]] — the hypocrites of Madīnah, who made a show of Islam and concealed unbelief[^s3.416]
 
 ### The Muhājirūn and the early Muslims of Makkah
 - [[Muṣʿab b. ʿUmayr]] ﵁ — early Muslim sent to teach Madīnah the Qurʾān, killed at Uḥud with the banner[^s3.197][^i6.98]
@@ -1058,6 +1058,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s4.208]: *Subul al-Hudā*, 4:208.
 [^s2.452]: *Subul al-Hudā*, 2:452.
 [^bukh3966]: *Ṣaḥīḥ al-Bukhārī*, no. 3966.
+[^s3.416]: *Subul al-Hudā*, 3:416.
 [^s3.418]: *Subul al-Hudā*, 3:418.
 [^musl542]: *Ṣaḥīḥ Muslim*, no. 542.
 [^s3.231]: *Subul al-Hudā*, 3:231.
