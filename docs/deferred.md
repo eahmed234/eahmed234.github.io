@@ -3487,3 +3487,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S11.339.01 / B9.429.01 — appointment over Ṣanʿāʾ after Shahr was killed, against his return to Madīnah when al-Aswad took Ṣanʿāʾ; reading taken: both reported, the first as "also reported"
 - 2026-12-24 · verify · I7.114.08 — Ibn ʿAbd al-Barr's «هذه القصة لا تثبت» may cover the whole Abū Rāfiʿ story or only the lashing by ʿAmr b. Saʿīd; reading taken: the note says he judged "this story" not established, after the first account
 - 2026-12-24 · fix · B 8:322, 9:653 — the dates of Marj al-Ṣuffar (14) and Ajnādayn (12) are given on 8:322 for Abān's death, and 9:653 narrates a fighting at Ajnādayn in a later year's events; reading taken: the note gives 13 or 14 for Marj al-Ṣuffar and says Ajnādayn "is dated" to 12
+
+## ʿUyaynah b. Ḥiṣn
+- 2026-12-24 · ledger · I4.639.01 — the nasab prints «عدي فزارة», with no «بن» before Fazārah; reading taken: kept as printed, with the gap marked
