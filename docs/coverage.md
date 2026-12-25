@@ -83,6 +83,12 @@ last of those pages has been read; pages left out of the list belong to another 
 5. Signs and marvels reported of him, each with the verdict on it beside it, a weak one called weak.
 6. A variant wording only where it changes the picture: a reader wants a page of about 2,000 to 3,000 words,
    not every chain.
+7. For something he did day by day (his prayer, fasting, food, clothing, sleep, home, travel, judgements): what he
+   did, what he said about it, and the Companion who saw it, so that the reader can picture an ordinary day. It is an
+   account of him, not a book of rulings: the jurists' differences stay out, except where two practices are both
+   reported of him, which is said in a sentence.
+8. For his miracles: the ones in the Ṣaḥīḥayn first and at most length; of the rest, those the page calls sound or
+   good, then a few well-known ones with the verdict beside each. What has its own entry gets a sentence and the link.
 
 ## group
 

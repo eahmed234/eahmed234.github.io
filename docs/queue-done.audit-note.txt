@@ -7,7 +7,6 @@ Ghazwat Dhī Amr
 Ghazwat Safawān
 Ghazwat al-Abwāʾ
 Ghazwat al-ʿUshayrah
-Ghazwat Ḥamrāʾ al-Asad
 Kurz b. Jābir al-Fihrī
 Maʾsāt Biʾr Maʿūnah
 Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār
@@ -50,15 +49,12 @@ Khadījah bint Khuwaylid
 Ḥafṣah bint ʿUmar
 Zaynab bint Jaḥsh
 Umm Salamah
-Juwayriyah bint al-Ḥārith
 Umm Ḥabībah
 Ṣafiyyah bint Ḥuyayy
 Maymūnah bint al-Ḥārith
-al-Madīnah al-Munawwarah
 Ghazwat Muʾtah
 Makkah al-Mukarramah
 Ghazwat al-Ṭāʾif
-Kutub al-Nabī ﷺ ilā al-Mulūk
 Ghazwat Dhī Qarad
 Wafd Najrān
 Ghazwat Banī al-Muṣṭaliq
@@ -89,7 +85,6 @@ Sariyyat Sayf al-Baḥr (al-Khabaṭ)
 Sariyyat Dhāt al-Salāsil
 Shaqq al-Ṣadr
 Ḥajjat Abī Bakr al-Ṣiddīq
-Ḥarb al-Fijār
 Ḥilf al-Fuḍūl
 Wafd Tujīb
 Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās
@@ -110,12 +105,10 @@ Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak
 Riḥlat al-Shām al-Thāniyah
 Riḥlat al-Shām al-Ūlā
 Bayʿat al-ʿAqabah al-Ūlā
-Riḥlat al-Ṭāʾif
 Tajdīd al-Kaʿbah
 al-Ḥiṣār fī Shiʿb Abī Ṭālib
 ʿĀm al-Fīl
 ʿĀm al-Ḥuzn
-ʿAbdullāh b. Masʿūd
 Budayl b. Warqāʾ al-Khuzāʿī
 Muṣʿab b. ʿUmayr
 Khālid b. al-Walīd
@@ -136,12 +129,10 @@ Abū Sufyān b. Ḥarb
 Abū Baṣīr (ʿUtbah b. Asīd)
 Sinān b. Abī Sinān al-Asadī
 Suhayl b. ʿAmr
-Ḥāṭib b. Abī Baltaʿah
 Abū Jahl (ʿAmr b. Hishām)
 Fāṭimah al-Zahrāʾ
 Thābit b. Qays
 ʿAbdullāh b. ʿUmar
-ʿIkrimah b. Abī Jahl
 Abū Quḥāfah
 al-Ḥārith b. Hishām
 Bashīr b. Saʿd
@@ -177,7 +168,6 @@ al-Ḥusayn b. ʿAlī
 ʿUbādah b. al-Ṣāmit
 ʿUthmān b. Ṭalḥah
 Kaʿb b. Mālik
-Muḥraz b. Naḍlah
 Nusaybah bint Kaʿb
 ʿAdī b. Ḥātim al-Ṭāʾī
 ʿĀṣim b. Thābit
@@ -226,9 +216,6 @@ al-Mundhir b. Qudāmah
 ʿAbdullāh Dhū al-Bijādayn
 ʿAbdullāh b. Jaʿfar
 ʿUtbah b. Ghazwān
-ʿAbdullāh b. Rawāḥah
-Abū Ayyūb al-Anṣārī
-Abū Sinān b. Miḥṣan
 Abū Rāfiʿ
 Abū Mūsā al-Ashʿarī
 Mālik b. ʿAwf al-Naṣrī
@@ -261,7 +248,6 @@ Asmāʾ bint Abī Bakr
 Rabīʿah b. al-Ḥārith
 Yāmīn b. ʿUmayr
 Zayd b. Khārijah
-al-Walīd b. al-Walīd
 al-Faḍl b. al-ʿAbbās
 ʿAbdullāh b. Judʿān
 ʿUmayr b. al-Ḥumām
@@ -299,10 +285,8 @@ Qatādah b. al-Nuʿmān
 ʿAbdullāh b. ʿAbdillāh b. Ubayy
 al-Barāʾ b. ʿĀzib
 Sawād b. Ghaziyyah
-Qutham b. al-ʿAbbās
 Anas b. al-Naḍr
 Ḥanẓalah b. Abī ʿĀmir
-al-Bukhārī
 Ayman b. ʿUbayd
 Asʿad b. Zurārah
 Khawwāt b. Jubayr
@@ -317,7 +301,6 @@ Ibn Saʿd
 Abū Ṭālib
 Yāsir b. ʿĀmir
 al-Nahdiyyah
-Quṣayy b. Kilāb
 ʿAbdullāh b. Jaḥsh
 al-Naḍr b. Kinānah
 Ghālib b. Fihr
@@ -327,7 +310,6 @@ Ibn Hishām
 Iblīs
 Ilyās b. Muḍar
 Ibn Isḥāq
-Kaʿb b. Luʾayy
 Ibn Kathīr
 Khuzaymah b. Mudrikah
 Kilāb b. Murrah
@@ -363,9 +345,7 @@ Banū Thaqīf
 ʿUtbah b. Rabīʿah
 Ghaṭafān
 Minā
-Abyssinia
 al-Masjid al-Ḥarām
-Banū al-Naḍīr
 Banū Saʿd
 Banū Hawāzin
 Banū Asad
@@ -379,7 +359,6 @@ Banū Sulaym
 al-Rawḥāʾ
 Banū Ḥanīfah
 ʿArafāt
-Sūrat Maryam
 Banū Sahm
 Banū Taym
 al-Juḥfah
@@ -398,7 +377,6 @@ Tabūk
 Banū Makhzūm
 Ḥunayn
 Jabal Uḥud
-al-Marwah
 Banū Jumaḥ
 Sūrat al-Māʾidah
 Daws
@@ -431,7 +409,6 @@ Sūrat al-Tawbah
 al-Ḥudaybiyah
 Sūrat al-Ikhlāṣ
 Sūrat al-Mumtaḥanah
-Dhū Ṭuwā
 Sūrat Āl ʿImrān
 Wāqid b. ʿAbdillāh
 Sūrat al-Aḥzāb
@@ -444,10 +421,8 @@ Banū Kalb
 Quraysh
 Banū Zuhrah
 Banū al-Muṭṭalib
-al-ʿArīsh
 Wādī al-Ṣafrāʾ
 Banū al-Najjār
-al-Aws
 al-Khazraj
 al-Muhājirūn
 al-Anṣār
