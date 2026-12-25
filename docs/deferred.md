@@ -3555,3 +3555,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.430.08 — «وفي لفظ: حتى راوحوا من بينهما قدر ما بين العصر إلى الليل» is unclear; reading taken: left out of the note
 - 2026-12-24 · ledger · S9.432.04 — «لفظ السويد» / «السويداء» is unclear; reading taken: left out of the note
 - 2026-12-24 · verify · S9.431.04 — al-Bayhaqī's «لكن اختلف عن كلّ منهم في هذه اللّفظة، ولم يختلف على شعبة» does not agree with itself (Shuʿbah is one of the three); reading taken: the word is not reported uniformly from Qatādah's pupils, with no difference in what came from Shuʿbah
+
+## Ṣalāt al-Nabī
+- 2026-12-24 · ledger · S8.104.06 — «فإني سمعت رسول اللهﷺ في كتاب الله» in al-Miqdām's question looks defective; reading taken: the gap is left as «…», no speaker of the verse named
+- 2026-12-24 · ledger · S8.105.03 — whose «قال» comments on Abū Dāwūd's mouse report (the author of *al-Nihāyah* or al-ʿIrāqī); reading taken: "he said", unnamed
+- 2026-12-24 · ledger · S8.106.02 — «قال سعيد» in ʿĀʾishah's report does not say which Saʿīd; reading taken: "Saʿīd", unidentified
+- 2026-12-24 · ledger · S8.115.06 — the opening supplication marks additions of «جابر», who is not among the narrators listed (ʿAlī, Muḥammad b. Maslamah, Abū Rāfiʿ); reading taken: as printed
+- 2026-12-24 · ledger · S8.118.04 — «كان يجهر في المكتوبات» from ʿAlī and ʿAmmār names no subject; reading taken: "he used to", unnamed
