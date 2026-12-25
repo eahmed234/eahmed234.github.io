@@ -4410,3 +4410,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I3.167.10 — «وقيل ستا وتسعين» may be an age or a year; reading taken: an age (ninety-six), after «عاش»
 - 2026-12-25 · ledger · I3.65.05 — «وسمى أبو نعيم أباه سعدا، والمعروف أن اسمه مالك»: it is not plain whose father is meant; reading taken: rendered as printed, without naming the referent
 - 2026-12-25 · rewrite · I7.59.07 — the print has «سهل بن سعد» for the speaker at Ṣiffīn on the day of Abū Jandal, where the old Abū Jandal reading names Sahl b. Ḥunayf; reading taken: the report is left out of this note
+
+## Ḥuwayṭib b. ʿAbd al-ʿUzzā
+- 2026-12-25 · ledger · I2.124.08 — the chain has «عن المسعودي، عن عمر», which looks like a misprint; reading taken: kept as printed, and a note should not name this link
+- 2026-12-25 · ledger · I2.125.06 — «فقتلها» after Abū Dharr's instruction looks like a misprint; reading taken: not rendered, so the note does not say from it that he repeated the greeting in those words
