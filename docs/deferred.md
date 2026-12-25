@@ -76,6 +76,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Dhī Amr
 
 - 2026-12-01 · backlog · S4.176.06 — «فأصابوا بالمدينة رجلا منهم بذي القصة»: «بالمدينة» does not fit Dhū al-Qiṣṣah (misprint?); reading taken: «بالمدينة» not rendered, the man placed at Dhū al-Qiṣṣah, as the page has it.
+- 2026-12-25 · fix · S4.172.39, .41, .42 — the run-together print gives Ibn Saʿd's day as both the 12th and Thursday the 18th of Rabīʿ al-Awwal, and «وقال ابن إسحاق: في شهر المحرم سنة ثلاث» does not name the expedition; reading taken: no day given, Muḥarram 3 AH given as Ibn Isḥāq's date for this expedition.
 
 ## Dustūr al-Madīnah
 
