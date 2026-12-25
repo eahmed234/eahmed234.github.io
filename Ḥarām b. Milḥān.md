@@ -9,6 +9,7 @@ nisbah: al-Anṣārī
 father: "Milḥān"
 siblings:
   - "[[Umm Sulaym bint Milḥān]]"
+  - "[[Umm Ḥarām bint Milḥān]]"
   - "Sulaym b. Milḥān"
 death_hijri: 4
 tags:
@@ -29,7 +30,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:42
 
 ## Lineage and family
 
-He was Ḥarām b. Milḥān b. Khālid b. Zayd b. Ḥarām b. Jundab al-Anṣārī.[^i2.42][^i8.408] Milḥān's name was Mālik.[^s6.62] Ḥarām's sister was [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂, the mother of Anas.[^i8.409] He had a brother, Sulaym b. Milḥān, who is also listed among those martyred at Biʾr Maʿūnah.[^s6.61][^s6.62]
+He was Ḥarām b. Milḥān b. Khālid b. Zayd b. Ḥarām b. Jundab al-Anṣārī.[^i2.42][^i8.408] Milḥān's name was Mālik.[^s6.62] Ḥarām's sisters were [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂, the mother of Anas,[^i8.409] and [[Umm Ḥarām bint Milḥān|Umm Ḥarām]] ﵂.[^i8.375] He had a brother, Sulaym b. Milḥān, who is also listed among those martyred at Biʾr Maʿūnah.[^s6.61][^s6.62]
 
 ## Among the Reciters
 
@@ -43,9 +44,9 @@ The rest of the party were then killed, except for the lame man, who was on a mo
 
 ## After his death
 
-[[Jibrīl]] ﵊ informed the Prophet ﷺ that the men had met their Lord, and that He was pleased with them and had made them pleased. A Qurʾānic passage conveying this from them to their people was recited and was later abrogated.[^bukh2801] The Prophet ﷺ grieved over the seventy as he did over no other expedition, and for a month he supplicated against their killers.[^musl677]
+[[Jibrīl]] ﵊ informed the Prophet ﷺ that the men had met their Lord, and that He was pleased with them and had made them pleased. A Qurʾānic passage conveying this from them to their people was recited and was later abrogated.[^bukh2801] The Prophet ﷺ grieved over the seventy as he did over no other expedition, and for a month he supplicated against their killers;[^musl677] in another report it was for forty mornings.[^bukh2801]
 
-In a report of Anas, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] later asked him about dealing with the killer of Ḥarām. When Anas spoke against the man, Abū Ṭalḥah told him to hold back, for the man had become Muslim.[^s6.61]
+In a report of Anas, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] later raised with him the matter of Ḥarām's killer. When Anas spoke against the man, Abū Ṭalḥah told him to hold back, for the man had become Muslim.[^s6.61]
 
 ## Differing accounts
 
@@ -70,5 +71,6 @@ The authorities on the *maghāzī* agreed that Ḥarām was martyred on the day 
 [^s6.61]: *Subul al-Hudā*, 6:61.
 [^s6.62]: *Subul al-Hudā*, 6:62.
 [^i2.42]: *al-Iṣābah*, no. 1659 (2:42).
+[^i8.375]: *al-Iṣābah*, no. 11971 (8:375).
 [^i8.408]: *al-Iṣābah*, no. 12077 (8:408).
 [^i8.409]: *al-Iṣābah*, no. 12077 (8:409).

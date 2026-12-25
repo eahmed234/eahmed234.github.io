@@ -4326,3 +4326,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Umm Rūmān
 - 2026-12-25 · rewrite · I8.392.04, I8.392.06 — Abū ʿUmar is printed with year 6 and then, «فيما زعموا», year 4 or 5; reading taken: year 6 as his date, 4 or 5 as a claim he reports
 - 2026-12-25 · verify · S11.165.02 — «قول أمي يا عربسة»: the word looks like a fault of the print; reading taken: "her mother's cry", the word neither quoted nor translated
+## Ḥarām b. Milḥān
+- 2026-12-25 · verify · K 2844 — «إني أرحمها قتل أخوها معي» (of Umm Sulaym) does not say which brother, and S 6:62 lists two killed at Biʾr Maʿūnah; reading taken: the saying is not used in Ḥarām's note
+- 2026-12-25 · verify · K2801.01 — the print has people of Banū Sulaym sent to Banū ʿĀmir, against M677.03 (men of the Anṣār); reading taken: the Anṣār, as in Muslim, the other left out
+- 2026-12-25 · verify · K4091.05 — the print reads «وهو رجل أعرج» of Ḥarām, apparently a misplaced wāw; reading taken: the lame man is one of Ḥarām's companions
