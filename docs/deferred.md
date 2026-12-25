@@ -4067,3 +4067,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S12.60.04 — it is unclear where al-Ḥāfiẓ's words end and whose shaykh doubted that the episode was at al-Muraysīʿ; reading taken: "one scholar", not identified
 - 2026-12-25 · verify · S12.61.02 — it is unclear whose inference from Abū Hurayrah's report this is; reading taken: stated without naming anyone
 - 2026-12-25 · verify · S11.169.12 — the reference «[النساء/ ٤٣]» is bracketed in the print and the quoted words also stand in al-Māʾidah 5:6; reading taken: al-Nisāʾ 4:43, as printed
+## Sariyyat al-Ḥuraqāt
+- 2026-12-25 · rewrite · S6.192.20 — the sense of «تقول بعدي يا أسامة» is not explained; reading taken: only the covenant is given
+- 2026-12-25 · rewrite · S6.192.22 — «ابن أبي حاتم رضي الله تعالى عنهما»: a Companion's name seems to have dropped; reading taken: the order to pay blood-money "is reported", no narrator named there
+- 2026-12-25 · rewrite · S6.193.03 (S 4.057) — whose judgement «ولعل المصير إلى ما في البخاري» is; reading taken: "it is also said", no speaker named
+- 2026-12-25 · verify · S6.194.12 — «فأحرقوهم بالسهام»: the pronouns leave open which side burned which; reading taken: "a battle with Murrah … in which many were burned with arrows"
