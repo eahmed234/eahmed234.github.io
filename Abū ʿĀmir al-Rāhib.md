@@ -58,7 +58,9 @@ Abū ʿĀmir also went to Makkah in a company with [[Ḥuyayy b. Akhṭab]], Kin
 
 ## The Mosque of Harm
 
-Banū ʿAmr b. ʿAwf built a mosque and asked the Prophet ﷺ to come and pray in it, and some people of Banū Ghanm b. ʿAwf resolved to build one as well. Before he left for al-Shām, Abū ʿĀmir told them to build their mosque and gather in it what force and arms they could, for he was going to Caesar, king of the Romans, and would bring a Roman army to drive out Muḥammad ﷺ and his Companions. He had left Madīnah at war with Allāh and His Messenger ﷺ, and they watched for his arrival.[^s5.470] The Qurʾānic words about "those who took a mosque of harm" are explained as referring to people of the [[al-Anṣār|Anṣār]] who built a mosque and whom Abū ʿĀmir told to build it.[^s5.471]
+Banū ʿAmr b. ʿAwf built a mosque and asked the Prophet ﷺ to come and pray in it, and some people of Banū Ghanm b. ʿAwf resolved to build one as well. Before he left for al-Shām, Abū ʿĀmir told them to build their mosque and gather in it what force and arms they could, for he was going to Caesar, king of the Romans, and would bring a Roman army to drive out Muḥammad ﷺ and his Companions. He had left Madīnah at war with Allāh and His Messenger ﷺ, and they watched for his arrival.[^s5.470]
+
+As the Prophet ﷺ was setting out for [[Ghazwat Tabūk|Tabūk]], some of the builders came and asked him to pray in their mosque. He answered that he was about to travel, and would pray there for them on his return, if Allāh willed. On the way back, when he halted at Dhū Awān, an hour from Madīnah, Allāh sent down the verse about "those who took a mosque of harm" (Qurʾān 9:107).[^s5.471] The Qurʾānic words about "those who took a mosque of harm" are explained as referring to people of the [[al-Anṣār|Anṣār]] who built a mosque and whom Abū ʿĀmir told to build it.[^s5.471]
 
 The builders were twelve men.[^s5.472] The Prophet ﷺ sent [[Mālik b. al-Dukhshum]], [[Maʿn b. ʿAdī]] and his brother [[ʿĀṣim b. ʿAdī|ʿĀṣim]] ﵃ to pull the mosque down and burn it.[^s5.472]
 
@@ -85,7 +87,7 @@ Besides Ḥanẓalah, two daughters of Abū ʿĀmir are recorded as women who ga
 [^s4.320]: *Subul al-Hudā*, 4:320.
 [^s4.363]: *Subul al-Hudā*, 4:363.
 [^s5.470]: *Subul al-Hudā*, 5:470, from Ibn Isḥāq and others.
-[^s5.471]: *Subul al-Hudā*, 5:471, from al-Bayhaqī (from Ibn ʿUmar), Ibn Abī Shaybah and Ibn Hishām (from ʿUrwah).
+[^s5.471]: *Subul al-Hudā*, 5:471, from Ibn Isḥāq and others, al-Bayhaqī (from Ibn ʿUmar), Ibn Abī Shaybah and Ibn Hishām (from ʿUrwah).
 [^s5.472]: *Subul al-Hudā*, 5:472.
 [^i8.83]: *al-Iṣābah*, no. 11037 (8:83), from Ibn Saʿd.
 [^i8.204]: *al-Iṣābah*, no. 11384 (8:204); the pledge from Ibn Ḥabīb.
