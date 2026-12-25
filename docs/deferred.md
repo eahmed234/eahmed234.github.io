@@ -3391,3 +3391,18 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.68.03 — «لتقصن … تبعة الغير»; reading taken: retaliate or take blood-money
 - 2026-12-24 · ledger · S7.68.10 — the wording about the palm-stick is garbled; reading taken: only that a palm-stick was in his hand
 - 2026-12-24 · ledger · S7.69.08 — «فدعا برسول الله أن يقتص»; reading taken: Abū Dharr asked that retaliation be taken
+- 2026-12-24 · ledger · S7.72.03 — «يعني ليلته», the night is not named; reading taken: "his night", no occasion given
+- 2026-12-24 · ledger · S7.72.11 — «ما يبيض عرق» is unclear; reading taken: not rendered
+- 2026-12-24 · ledger · S7.73.03 — «وسنده أبو الوليد جيد» is garbled; reading taken: the chain is good
+- 2026-12-24 · ledger · S7.73.10 — the Ibrāhīm report breaks off after the verse; reading taken: no weeping stated
+- 2026-12-24 · ledger · S7.76.04 — «إنك إن نلت مني» may be a misprint; reading taken: "if you get free of me", after the parallel clause
+- 2026-12-24 · ledger · S7.76.05 — «عليهما» is truncated; reading taken: not rendered
+- 2026-12-24 · ledger · S7.78.01 — who «هو عبد» is; reading taken: the Prophet ﷺ of himself, flagged as not stated
+- 2026-12-24 · ledger · S7.81.03 — of whom «هؤلاء أهل بيتي» is said; reading taken: the Prophet's ﷺ own family
+- 2026-12-24 · ledger · S7.83.06 — the gloss on «حلوة» belongs to another phrase; reading taken: not to be used
+- 2026-12-24 · ledger · S7.88.03 — «لعبد الله بن عمر: ما كان قال لربه» is garbled; reading taken: as printed
+- 2026-12-24 · ledger · S7.88.05 — who distributed in «فقسمها قبل أن يموت»; reading taken: passive, no one named
+- 2026-12-24 · ledger · S7.88.11 — «صرة المدينة»; reading taken: the *ḥarrah*, noted as a misprint
+- 2026-12-24 · ledger · S7.89.04 — «ولا زمنا» is unclear; reading taken: "we had not moved"
+- 2026-12-24 · ledger · S7.89.06 — «الحافظ بن عبد الله البجلي» may be garbled; reading taken: name as printed
+- 2026-12-24 · ledger · S7.90.01 — «أبي عامر عبد الله»; reading taken: name as printed
