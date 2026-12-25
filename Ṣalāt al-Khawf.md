@@ -21,7 +21,7 @@ The Prayer of Fear (*ṣalāt al-khawf*) is the manner in which [[Muḥammad b. 
 
 ## Its beginning
 
-On the day of [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ had not prayed the afternoon prayer when the sun was nearly setting; he made ablution and prayed it after sunset, followed by the sunset prayer.[^bukh945] It is said that the Prayer of Fear had not been prescribed before al-Khandaq, since he delayed the prayer that day until the danger had passed.[^s8.252] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that it had not yet been prescribed at al-Khandaq.[^s5.182] In a report from [[Jābir b. ʿAbdillāh|Jābir]] ﵁, he went on six campaigns before the Prayer of Fear, which was in the seventh year.[^s8.252]
+On the day of [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ had not prayed the afternoon prayer when the sun was nearly setting; he made ablution and prayed it after sunset, followed by the sunset prayer.[^bukh945] It is said that the Prayer of Fear had not been prescribed before al-Khandaq, since he delayed the prayer that day until the danger had passed.[^s8.252] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that it had not yet been prescribed at al-Khandaq.[^s5.182] In a report from [[Jābir b. ʿAbdillāh|Jābir]] ﵁, the Prophet ﷺ went on six campaigns before the Prayer of Fear, which was in the seventh year.[^s8.252]
 
 The Qurʾān speaks of it in [[Sūrat al-Nisāʾ]] (4:102). On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Khālid b. al-Walīd]], then at the head of the enemy horse, saw the Muslims at the noon prayer and remarked that they could have been attacked while off guard, but that another prayer was coming which was dearer to them than their own selves and sons. [[Jibrīl]] came down with the verse between the noon and afternoon prayers, and the Prophet ﷺ prayed the afternoon prayer as the Prayer of Fear.[^s5.38] Abū ʿAyyāsh al-Zuraqī places this at ʿUsfān: the Prophet ﷺ divided the men into two parties, one praying with him and one guarding him, and each had two rakʿahs with him.[^s8.250]
 
@@ -51,9 +51,9 @@ Jābir related a prayer with the enemy between the Muslims and the qiblah, in wh
 
 ### Other reports
 
-In other reports the men prayed only one rakʿah. At Dhū Qarad, according to Ibn ʿAbbās, each of two rows prayed a single rakʿah behind him and made up nothing further.[^s8.248] Ibn ʿAbbās also said that Allāh laid down the prayer, on the tongue of the Prophet ﷺ, as four rakʿahs at home, two on a journey and one in fear.[^s8.249] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ is reported to have said that he prayed it with the Prophet ﷺ as two rakʿahs, except for the sunset prayer, which remained three.[^s8.251]
+In other reports the men prayed only one rakʿah. At Dhū Qarad, according to a report from Ibn ʿAbbās through Abū Bakr b. Abī al-Jahm, each of two rows prayed a single rakʿah behind him and made up nothing further.[^s8.248] Ibn ʿAbbās also said that Allāh laid down the prayer, on the tongue of the Prophet ﷺ, as four rakʿahs at home, two on a journey and one in fear.[^s8.249] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ is reported to have said that he prayed it with the Prophet ﷺ as two rakʿahs, except for the sunset prayer, which remained three.[^s8.251]
 
-Some of the chains through which the prayer's forms are reported are defective. The chain from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] is broken; al-Shāfiʿī criticised one chain from Ibn ʿAbbās, that through Abū Bakr b. al-Jahm; al-Bukhārī graded weak the chain from [[Zayd b. Thābit]]; that from ʿAlī is weak because it comes through al-Ḥārith, and that from [[Khawwāt b. Jubayr]] because it comes through [[al-Wāqidī]].[^s8.251]
+Some of the chains through which the prayer's forms are reported are defective. The chain from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] is broken; al-Shāfiʿī criticised the chain of Ibn ʿAbbās's report through Abū Bakr b. al-Jahm,[^s8.251] the one about Dhū Qarad;[^s8.248] al-Bukhārī graded weak the chain from [[Zayd b. Thābit]]; that from ʿAlī is weak because it comes through al-Ḥārith, and that from [[Khawwāt b. Jubayr]] because it comes through [[al-Wāqidī]].[^s8.251]
 
 ## When the danger was greater
 
