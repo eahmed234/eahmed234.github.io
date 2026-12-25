@@ -62,7 +62,7 @@ Khawlah narrated from the Prophet ﷺ. [[Saʿd b. Abī Waqqāṣ]] ﵁, Saʿīd 
 
 A report has ʿUmar call the woman whose words Allāh heard from above seven heavens "Khawlah bint Ḥakīm, wife of [[ʿUbādah b. al-Ṣāmit]]". Abū ʿUmar judges this an error, in the names of the woman's father and husband.[^i8.116]
 
-Al-Ṭabarānī distinguishes her from Khawlah bint Ḥakīm al-Anṣāriyyah, under whose name he gives the report of a woman asking the Prophet ﷺ about one who sees in her sleep what a man sees.[^i8.117]
+Al-Ṭabarānī distinguishes her from Khawlah bint Ḥakīm al-Anṣāriyyah, under whose name he gives a report in which she herself asks the Prophet ﷺ about a woman who sees in her sleep what a man sees.[^i8.117]
 
 ## References
 
