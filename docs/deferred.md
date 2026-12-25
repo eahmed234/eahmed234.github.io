@@ -4053,3 +4053,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Islām Ḥamzah b. ʿAbd al-Muṭṭalib
 - 2026-12-25 · fix · S 2:333, S2.333.08 — «ما أظلته المساء» as printed (the evening), apparently «السماء» (the sky); reading taken: neither word rendered, the note says Ḥamzah would not for any possession remain on his former religion
+
+## Islām al-Jinn
+- 2026-12-25 · ledger · M450.09 — the request for provision (and what follows) stands within Ibn Masʿūd's report in one route and is set apart as al-Shaʿbī's own words in another; reading taken: both recorded as the page has them
+- 2026-12-25 · rewrite · S2.446.02 — Ismāʿīl b. Abī Ziyād counts nine jinn but only eight names are printed; reading taken: nine, "among them" the eight
+- 2026-12-25 · verify · S2.449.08 — whether the closing judgement «وهو المعتمد» is still Ibn Ḥajar's or al-Ṣāliḥī's own («وتقدم»); reading taken: the verdict is kept as a verdict, no speaker named
