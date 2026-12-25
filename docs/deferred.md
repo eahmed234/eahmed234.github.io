@@ -4347,3 +4347,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.585.13 — «وكان تسلم عليه» does not name who greeted him; reading taken: "he used to be greeted", no greeter named
 - 2026-12-25 · ledger · I4.585.15 — «ما قدم البصرة والسرو خير لهم من عمران» looks defective at «والسرو»; reading taken: no one better for them than ʿImrān had come to Basra
 - 2026-12-25 · ledger · I4.585.10 — «وأخرج الحديث ابن أبي أسامة», where manuscript أ has «الحارث» (taḥqīq); reading taken: Ibn Abī Usāmah, no forename added
+- 2026-12-25 · ledger · I2.76.07 — «مات مشركا» does not make clear who died a polytheist (al-Ṭabarānī holds that Ḥuṣayn accepted Islam); reading taken: rendered "he died a polytheist", no one named
+- 2026-12-25 · ledger · I2.77.02 — «وقد كان أبوك حصين خيرا» does not construe at «حصين»; reading taken: "your father was good"
