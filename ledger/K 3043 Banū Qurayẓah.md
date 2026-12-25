@@ -2,7 +2,7 @@
 
 - pages read: K 3043, 4121; M 1769 (all four printed narrations and the editors' notes). The other numbers of the chapter's editors' notes are listed in `review/Banū Qurayẓah.sahihayn.md`.
 - taḥqīq: M 1769, the editors' notes on the poet's verses (M1769.10, M1769.11); their word glosses are not entered.
-- feeds: Banū Qurayẓah
+- feeds: Banū Qurayẓah, Ḥuyayy b. Akhṭab
 - skipped: isnāds; in M 1769, Saʿd's supplication over his wound (no. 67), and the verses after the first line (no. 68).
 - unsettled: none.
 

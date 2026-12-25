@@ -3780,3 +3780,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S8.279.02, S8.284.04 — «ليل التمام» / «ليلة التمام» is not glossed on the page (longest night, full-moon night or the whole night); reading taken: "the night of *al-tamām*"
 - 2026-12-25 · verify · M763.05, S8.288.12 — the Muslim page as printed has «ركعتين» five times before the *witr*, *Subul* 8:288 quoting Muslim has it six times; reading taken: five, as on the Muslim page
 - 2026-12-25 · fix · M 763, S 8:288 — the same five/six difference in the pairs of rakʿahs, on the audit's finding; reading taken: no number of pairs given ("pairs of rakʿahs one after another, then the *witr*"), replacing the "five" above
+
+## Ḥuyayy b. Akhṭab
+- 2026-12-25 · rewrite · S3.383.03 — «فعصاه أخوه وكان مطاعا فيهم» names neither the brother nor who was obeyed; reading taken: the brother is Ḥuyayy, "they followed the brother"
+- 2026-12-25 · rewrite · S11.212.03 — «سبط لؤي بن يعقوب», apparently for Levi; reading taken: only the descent from Hārūn is given

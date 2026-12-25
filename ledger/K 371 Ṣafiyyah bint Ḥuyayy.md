@@ -2,7 +2,7 @@
 
 - pages read: K 371, 947, 2035, 2038, 2228, 2235, 2581, 2893, 3085, 4200, 4201, 4211-4213, 4401, 5085, 5159, 5425, 1757, 1762; M 1365, 1465, 2175
 - taḥqīq: M 1465 editor's note on Ṣafiyyah's name
-- feeds: Ṣafiyyah bint Ḥuyayy, Sawdah bint Zamʿah
+- feeds: Ṣafiyyah bint Ḥuyayy, Sawdah bint Zamʿah, Ḥuyayy b. Akhṭab
 - skipped: isnāds; matter on other subjects in the same reports; reports that only repeat an entry below (K 947, 2228, 2893, 4200, 4201, 4211, 5159, 1757, 1762; M 2175). The menstruation in the Farewell Pilgrimage is also at M1211.51 and M1211.54 in `ledger/K 171 Ḥajjat al-Wadāʿ.md`.
 - unsettled: M1465.01 (ʿAṭāʾ's naming of Ṣafiyyah, which the editor's note calls a slip)
 
