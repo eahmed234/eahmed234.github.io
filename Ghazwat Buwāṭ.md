@@ -24,7 +24,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, p. 15)"
 # Ghazwat Buwāṭ (غزوة بواط)
 *The expedition in which the Prophet ﷺ went out with two hundred Muhājirūn to intercept a caravan of Quraysh and reached Buwāṭ*[^s4.15]
 
-Ghazwat Buwāṭ was an expedition led in person by the Messenger of Allāh ﷺ at the head of thirteen months from his [[al-Hijrah ilā al-Madīnah|hijrah]]. He set out with two hundred of the [[al-Muhājirūn|Muhājirūn]] to intercept a caravan of [[Quraysh]], reached the mountain of Buwāṭ, met no fighting, and returned to [[al-Madīnah al-Munawwarah|Madīnah]].[^s4.15][^s4.14]
+Ghazwat Buwāṭ was an expedition led in person by the Messenger of Allāh ﷺ in Rabīʿ al-Awwal, at the head of thirteen months from his [[al-Hijrah ilā al-Madīnah|hijrah]], or, according to Abū ʿUmar and Ibn Ḥazm, in Rabīʿ al-Ākhir. He set out with two hundred of the [[al-Muhājirūn|Muhājirūn]] to intercept a caravan of [[Quraysh]], reached the mountain of Buwāṭ, met no fighting, and returned to [[al-Madīnah al-Munawwarah|Madīnah]].[^s4.15][^s4.14]
 
 ## Date
 
@@ -33,6 +33,8 @@ Ghazwat Buwāṭ was an expedition led in person by the Messenger of Allāh ﷺ 
 ## The expedition
 
 The Prophet ﷺ went out with two hundred of the Muhājirūn, intercepting a caravan of Quraysh. In the caravan were [[Umayyah b. Khalaf]], a hundred men of Quraysh and two thousand five hundred camels.[^s4.15] His white banner was carried by [[Saʿd b. Abī Waqqāṣ]] ﵁.[^s4.15]
+
+On this expedition of Baṭn Buwāṭ the Prophet ﷺ was seeking al-Majdī b. ʿAmr al-Juhanī. Five, six or seven of the men with him took turns on a single camel.[^musl3009]
 
 He reached Buwāṭ, met no fighting, and returned to Madīnah.[^s4.15][^s4.14]
 
@@ -50,7 +52,9 @@ Al-Ṣāliḥī adds a point from *al-Rawḍ*. Ibn Hishām mentions al-Sāʾib b
 
 ## References
 
-1. *Subul al-Hudā wa-l-Rashād fī Sīrat Khayr al-ʿIbād*, al-Ṣāliḥī al-Shāmī. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993. Vol. 4, pp. 14–15.
+1. *Ṣaḥīḥ Muslim*, Muslim b. al-Ḥajjāj (ed. Muḥammad Fuʾād ʿAbd al-Bāqī). No. 3009.
+2. *Subul al-Hudā wa-l-Rashād fī Sīrat Khayr al-ʿIbād*, al-Ṣāliḥī al-Shāmī. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993. Vol. 4, pp. 14–15.
 
+[^musl3009]: *Ṣaḥīḥ Muslim*, no. 3009.
 [^s4.14]: *Subul al-Hudā*, 4:14, where «لم يلق كيدا» is glossed «أي حربا».
 [^s4.15]: *Subul al-Hudā*, 4:15.
