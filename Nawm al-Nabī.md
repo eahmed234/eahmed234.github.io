@@ -38,7 +38,9 @@ When he went to bed he slept on his right side,[^bukh6315] and placed his right 
 
 He was also seen lying on his back in the mosque with one leg placed over the other.[^bukh5969][^musl2100] Once he passed a man lying on his face in the mosque, struck him with his foot and said: "Get up! A sleep of Hell."[^s7.250]
 
-Once, on the way back from [[Ghazwat Khaybar|Khaybar]], he and his Companions slept past the dawn prayer.[^musl680] They had travelled by night, and some asked him to halt. "I fear that you will sleep through the prayer," he said, and [[Bilāl b. Rabāḥ|Bilāl]] ﵁ undertook to wake them. But Bilāl leaned his back against his mount, and his eyes overcame him.[^bukh595] The Prophet ﷺ was the first to wake, when the sun was already on them.[^musl680] "Allāh took your spirits when He willed," he said, "and returned them to you when He willed."[^bukh595] He performed ablution and led them in the prayer, and said that whoever forgets a prayer should pray it when he remembers it.[^musl680]
+Once, on the way back from [[Ghazwat Khaybar|Khaybar]], he and his Companions slept past the dawn prayer.[^musl680] He had travelled by night, halted when drowsiness overtook him and told [[Bilāl b. Rabāḥ|Bilāl]] ﵁ to keep watch for them through the night, but Bilāl leaned against his mount and his eyes overcame him.[^musl680] The Prophet ﷺ was the first to wake, when the sun was already on them.[^musl680] He performed ablution and led them in the prayer, and said that whoever forgets a prayer should pray it when he remembers it.[^musl680]
+
+Abū Qatādah ﵁ told of a night journey with the Prophet ﷺ on which some asked him to halt. "I fear that you will sleep through the prayer," he said, and Bilāl undertook to wake them, but his eyes overcame him. On waking, the Prophet ﷺ said: "Allāh took your spirits when He willed, and returned them to you when He willed."[^bukh595]
 
 ## What he recited and said on going to bed
 
