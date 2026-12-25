@@ -4520,4 +4520,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Wādī al-Qurā
 - 2026-12-25 · verify · S11.341.07 — «والأول أصح» may refer to the place of Usāmah's death or to his age; reading taken: both places reported, neither preferred
-- 2026-12-25 · verify · I6.472.03 — the Prophet's ﷺ reply «دعوا أسد الهومات وواديه وعوض الفزاري سواه» on the palm-stalk is obscure; reading taken: the grant and Ward's taking the stalk are reported, the reply is left out
+- 2026-12-25 · fix · I 6:472 — ledger has no entry for the Prophet's ﷺ reply «دعوا أسد الهومات وواديه وعوض الفزاري سواه», and «أسد الهومات» is obscure; reading taken: "leave \"the lion of al-Hūmāt\" and his valley, and give the Fazārī something else in its place", the phrase not identified
