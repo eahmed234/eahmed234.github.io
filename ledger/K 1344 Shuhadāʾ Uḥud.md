@@ -6,6 +6,12 @@
 - skipped: chains; the chapter heading printed after al-Bukhārī 4085; the editor's notes on 2296 about the Basin, the keys, Aylah and al-Juḥfah. al-Bukhārī 1343, 4042 and 4078 are in `ledger/K 1343 Jabal Uḥud.md`.
 - unsettled: M1887.02 (who answers is not named in the print).
 
+## Ṣaḥīḥayn: the Anṣār among them
+
+### K4078.91 · matn · via
+> ما نعلم حيا من أحياء العرب، أكثر شهيدا، أعز يوم القيامة من الأنصار
+Qatādah: we know of no tribe of the Arabs with more martyrs, mightier on the Day of Resurrection, than the Anṣār.
+
 ## Ṣaḥīḥayn: the burial
 
 ### K4079.01 · matn · plain
