@@ -4513,3 +4513,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S 2:271–276, K 4950, M 1797 — no page read calls the sūrah Makkan or Madinan; reading taken: neither is stated, and the `makki` tag is removed
 - 2026-12-25 · fix · S 2:264 — «هذا النوع» may mean only the fifth kind (without a veil) or God's speaking without an intermediary generally; reading taken: the fifth kind, with its condition (the view that he saw his Lord on the night of the Isrāʾ) stated
 - 2026-12-25 · fix · S 2:276 (S2.276.02) — the verdict on the dog report may be al-Ṣāliḥī's or al-Ḥāfiẓ Ibn Ḥajar's, continuing from 2:275; reading taken: no speaker named
+
+## Sūrat al-Jumuʿah
+- 2026-12-25 · rewrite · M 863, M 2546, S 8:227–228 — no page read calls the sūrah as a whole Makkan or Madinan (M 863 places only the caravan of 62:11 at al-Madīnah); reading taken: neither is stated, and the `madani` tag is removed
