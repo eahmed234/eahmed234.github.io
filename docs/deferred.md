@@ -3666,6 +3666,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S9.521.03 — «وقال المزني», followed by «وبالغ رفيقه ابن تيمية»: possibly a misprint for al-Mizzī; reading taken: "al-Muzanī", as printed
 - 2026-12-24 · verify · S9.521.05 — «الحيضري» (9:521) beside «القطب الحضرمي» (9:520): possibly one man under two spellings; reading taken: "al-Ḥayḍarī" for the lizard verdict, as printed
 - 2026-12-24 · fix · S9.521.03 — «وقال المزني» beside «رفيقه ابن تيمية» points to a misprint for al-Mizzī, which the page does not settle; reading taken: the note names no speaker for "unsound in both chain and text" (supersedes the verify line on S9.521.03)
+- 2026-12-25 · fix · S 1:109 — ledger has no entry in this note's ledgers for Salmān's oath as printed there («لوزنت لهم منها أربعين أوقية من ذهب فأديتها», against «لو وزنت» at 9:504); reading taken: he weighed out and paid the forty ūqiyah, cited to 1:109
 
 ## Ṣalāt al-Nabī
 - 2026-12-24 · ledger · S8.104.06 — «فإني سمعت رسول اللهﷺ في كتاب الله» in al-Miqdām's question looks defective; reading taken: the gap is left as «…», no speaker of the verse named
