@@ -46,7 +46,11 @@ At the minbar ʿUmar found a group around it, some of them weeping.
 
 ### K2468.10 · matn · plain
 > فقلت لغلام له أسود: استأذن لعمر، فدخل فكلم النبي صلى الله عليه وآله وسلم، ثم خرج فقال: ذكرتك له فصمت … فلما وليت منصرفا فإذا الغلام يدعوني، قال: أذن لك رسول الله صلى الله عليه وآله وسلم
-ʿUmar asked a black servant of the Prophet to seek leave for him; the servant came out saying: I mentioned you to him and he was silent. This happened again, and on the third asking leave was given.
+ʿUmar asked a black servant of the Prophet to seek leave for him; the servant came out saying: I mentioned you to him and he was silent. This happened a second and a third time; as ʿUmar turned to go, the servant called him and said leave had been given.
+
+### K2468.21 · matn · plain
+> إني كنت وجار لي من الأنصار في بني أمية بن زيد، وهي من عوالي المدينة، وكنا نتناوب النزول على النبي صلى الله عليه وآله وسلم، فينزل يوما وأنزل يوما
+ʿUmar and a neighbour of his among the Anṣār, in the upper districts of Madīnah, took turns going down to the Prophet ﷺ, one one day and the other the next.
 
 ### K2468.11 · matn · plain
 > فإذا هو مضطجع على رمال حصير، ليس بينه وبينه فراش، قد أثر الرمال بجنبه، متكيء على وسادة من أدم، حشوها ليف
@@ -118,7 +122,7 @@ They were fearing a king of the kings of Ghassān, who, they were told, meant to
 
 ### K4913.03 · matn · plain
 > فإذا رسول الله صلى الله عليه وآله وسلم في مشربة له، يرقى عليها بعجلة، وغلام لرسول الله صلى الله عليه وآله وسلم أسود على رأس الدرجة
-The Messenger of Allāh ﷺ was in an upper room of his, reached by a stair of palm trunk, with a black servant of his at the head of the steps.
+The Messenger of Allāh ﷺ was in an upper room of his, reached by a stair, with a black servant of his at the head of the steps.
 
 ### K4913.04 · matn · plain
 > إن كسرى وقيصر فيما هما فيه، وأنت رسول الله، فقال: أما ترضى أن تكون لهم الدنيا ولنا الآخرة
@@ -179,6 +183,10 @@ The editor's note, quoting al-Qāḍī: the sound view on why the verse came dow
 ### M1474.05 · taḥqīq · verdict
 > ثم قال القاضي بعد هذا: الصواب أن شرب العسل كان عند زينب
 The editor's note: al-Qāḍī then said that the correct view is that the drinking of the honey was with Zaynab.
+
+### M1474.06 · taḥqīq · khilāf
+> قال القاضي: اختلف في سبب نزولها. فقالت عائشة: في قصة العسل. وعن زيد بن أسلم؛ أنها نزلت في تحريم مارية، جاريته، وحلفه أن لا يطأها
+The editor's note, quoting al-Qāḍī: there is disagreement over why it came down; ʿĀʾishah said it was about the honey, and it is reported from Zayd b. Aslam that it came down about the forbidding of Māriyah, his slave-woman, and his oath not to lie with her.
 
 ### M1475.01 · matn · via
 > قال معمر: فأخبرني أيوب؛ أن عائشة قالت: لا تخبر نساءك أني اخترتك
@@ -276,6 +284,22 @@ The same route adds that ʿUmar came to the apartments and there was weeping in 
 ### M1479.16 · taḥqīq · verdict
 > وليس هو من الإيلاء المعروف في اصطلاح الفقهاء، ولا له حكمه
 The editor's note: this oath is not the *īlāʾ* known in the usage of the jurists, and does not have its ruling.
+
+### M1479.17 · matn · plain
+> وهو جذع يرقى عليه رسول الله صلى الله عليه وآله وسلم وينحدر
+It was a trunk on which the Messenger of Allāh ﷺ went up to the room and came down.
+
+### M1479.18 · matn · plain
+> فنظر رباح إلى الغرفة. ثم نظر إلي فلم يقل شيئا
+ʿUmar asked Rabāḥ to seek leave for him; Rabāḥ looked at the room, then at him, and said nothing.
+
+### M1479.19 · matn · plain
+> ثم نزل نبي الله صلى الله عليه وآله وسلم ونزلت
+Then the Prophet of Allāh ﷺ came down, and ʿUmar came down.
+
+### M1479.20 · matn · plain
+> يا رسول الله! إنما كنت في الغرفة تسعة وعشرين. قال "إن الشهر يكون تسعا وعشرين"
+ʿUmar said: Messenger of Allāh, you have been in the room only twenty-nine (days). He said: "A month may be twenty-nine."
 
 ### M1083.01 · matn · plain
 > أن النبي صلى الله عليه وآله وسلم أقسم أن لا يدخل على أزواجه شهرا
