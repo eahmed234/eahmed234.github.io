@@ -29,7 +29,7 @@ Quṣayy took charge of the Kaʿbah and Makkah, gathered his people there and wa
 
 When Quṣayy divided his honours among his sons, he gave [[ʿAbd Manāf b. Quṣayy|ʿAbd Manāf]] the *siqāyah* (giving the pilgrims drink) and the *nadwah* (council).[^s1.276]
 
-A report of Wahb b. Munabbih places the graves of the prophets Hūd, Ṣāliḥ and Shuʿayb ﵊ west of the Kaʿbah, between Dār al-Nadwah and Dār Banī Hāshim.[^s1.210]
+A report of Wahb b. Munabbih places the graves of the prophets Hūd, Ṣāliḥ and Shuʿayb ﵊ west of the Kaʿbah, between Dār al-Nadwah and Dār Banī Hāshim. Another report, *mursal* from the Prophet ﷺ, places the graves of Nūḥ, Hūd, Ṣāliḥ and Shuʿayb ﵊ between [[Zamzam]] and the Ḥijr.[^s1.210]
 
 ## Hāshim's collection for the pilgrims
 
@@ -37,14 +37,14 @@ A report of Wahb b. Munabbih places the graves of the prophets Hūd, Ṣāliḥ 
 
 ## The council against the Prophet ﷺ
 
-When Quraysh saw that the Prophet ﷺ had gained followers in another land, and that his Companions were emigrating to them, they feared that he would leave and make war on them. They gathered in Dār al-Nadwah, without whose meeting they decided no matter, to consult on what to do about him. The day was called *yawm al-zaḥmah*, the day of crowding. [[Iblīs]] stood at the door in the guise of an old man in a coarse cloak, said that he was from Najd and had come to offer counsel, and was let in.[^s3.231]
+When Quraysh saw that the Prophet ﷺ had gained followers in another land, and that his Companions were emigrating to them, they were wary of his leaving, knowing that he had resolved to make war on them. They gathered in Dār al-Nadwah, without whose meeting they decided no matter, to consult on what to do about him. The day was called *yawm al-zaḥmah*, the day of crowding. [[Iblīs]] stood at the door in the guise of an old man in a coarse cloak, said that he was from Najd and had come to offer counsel, and was let in.[^s3.231]
 
 Among the nobles present were:[^s3.231]
 
 - of Banū ʿAbd Shams, [[ʿUtbah b. Rabīʿah]], Shaybah b. Rabīʿah and [[Abū Sufyān b. Ḥarb]];
 - of Banū Nawfal, Ṭuʿaymah b. ʿAdī, [[Jubayr b. Muṭʿim]] and al-Ḥārith b. ʿĀmir;
 - of [[Banū ʿAbd al-Dār]], [[al-Naḍr b. al-Ḥārith]];
-- of [[Banū Asad]], Abū al-Bakhtarī b. Hishām, Zamʿah b. al-Aswad and Ḥakīm b. Ḥizām;
+- of Banū Asad b. ʿAbd al-ʿUzzā, Abū al-Bakhtarī b. Hishām, Zamʿah b. al-Aswad and Ḥakīm b. Ḥizām;
 - of [[Banū Makhzūm]], [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]];
 - of [[Banū Sahm]], Nubayh and Munabbih, the sons of al-Ḥajjāj;
 - of [[Banū Jumaḥ]], [[Umayyah b. Khalaf]].
@@ -55,7 +55,7 @@ Abū al-Bakhtarī proposed putting the Prophet ﷺ in irons behind a closed door
 
 ## After Badr
 
-When [[Abū Sufyān b. Ḥarb|Abū Sufyān]] brought the caravan of Quraysh back to Makkah after [[Ghazwat Badr al-Kubrā|Badr]], he halted it at Dār al-Nadwah, as was their custom, and left it undistributed. Men who had lost kin at Badr then asked him and the owners of the goods to spend this wealth on war against the Prophet ﷺ, and he agreed.[^s4.182]
+When [[Abū Sufyān b. Ḥarb|Abū Sufyān]] brought the caravan of Quraysh back to Makkah after [[Ghazwat Badr al-Kubrā|Badr]], he halted it at Dār al-Nadwah, as was their custom, and left it undistributed. Men who had lost kin at Badr then asked him and the owners of the goods to spend this wealth on war against the Prophet ﷺ, and he agreed. It is also said that it was rather Abū Sufyān who went to these men. This was part of what led to [[Ghazwat Uḥud|Uḥud]].[^s4.182]
 
 ## The pact made in the house
 
