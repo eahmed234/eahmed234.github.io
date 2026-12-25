@@ -48,7 +48,7 @@ In another report the Prophet ﷺ said, "Leave Ṣafwān b. al-Muʿaṭṭal alo
 
 He slept so heavily that the sun would sometimes rise without waking him, and the Prophet ﷺ told him to pray when he woke.[^b11.465] At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] a boy of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ lost the camel that carried the baggage of the Prophet ﷺ and of Abū Bakr. Ṣafwān, who was at the rear of the people, brought the camel with the baggage on it to the door of the Prophet's ﷺ lodging, and Abū Bakr said to him, "May Allāh repay the trust on your behalf."[^s8.459][^s8.460]
 
-He asked the Prophet ﷺ whether there were hours of the night or day in which prayer was disliked, and was told that there were.[^i3.357h] In a report with a weak chain he said that on a journey he watched the Prophet ﷺ pray at night.[^s8.288] He is also among those who narrated that the Prophet ﷺ prayed eleven *rakʿahs*.[^s8.287] He also transmitted a report about one of the jinn who had died, the last of the seven who had come to the Prophet ﷺ.[^s2.447]
+He asked the Prophet ﷺ whether there were hours of the night or day in which prayer was disliked, and was told that there were.[^i3.357h] In a report with a weak chain he said that on a journey he watched the Prophet ﷺ pray at night.[^s8.288] He is also among those who narrated that the Prophet ﷺ prayed eleven *rakʿahs*.[^s8.287] He also transmitted a report about one of the jinn who had died, the last of the seven who had come to the Prophet ﷺ.[^s2.446]
 
 ## His wife
 
@@ -83,7 +83,7 @@ As to the place of his martyrdom, it is said that it was Armenia, it is said al-
 [^i3.358]: *al-Iṣābah*, no. 4109 (3:358).
 [^i3.358w]: *al-Iṣābah*, no. 4109 (3:357–358); the wife's report is from Abū Dāwūd.
 [^i8.198]: *al-Iṣābah*, no. 11366 (8:198).
-[^s2.447]: *Subul al-Hudā*, 2:447, from ʿAbdullāh b. Aḥmad, al-Ṭabarānī and al-Ḥākim.
+[^s2.446]: *Subul al-Hudā*, 2:446–447, from ʿAbdullāh b. Aḥmad, al-Ṭabarānī and al-Ḥākim.
 [^s8.287]: *Subul al-Hudā*, 8:287.
 [^s8.288]: *Subul al-Hudā*, 8:288, from ʿAbdullāh b. Aḥmad and al-Ṭabarānī.
 [^s8.459]: *Subul al-Hudā*, 8:459.
