@@ -3467,3 +3467,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Subul al-Hudā war-Rashād
 - 2026-12-24 · fix · S 3:4, 9:3 — ledger has no entry for the two chapter headings behind the corrected contents sentences; reading taken: the note cites 3:3 and 3:4 for the Night Journey and Ascension, and says the ninth volume begins with transactions
+
+## Khālid b. Saʿīd
+- 2026-12-24 · ledger · I2.202.01 — the heading of no. 2172 prints «خالد بن سعد», the entry's text «خالد بن سعيد»; reading taken: Khālid b. Saʿīd
+- 2026-12-24 · ledger · I2.203.14 — his wife is «أمية بنت خالد بن أسعد» here, «أمية بنت خلف» at S 2:409; reading taken: each ledger keeps its print
