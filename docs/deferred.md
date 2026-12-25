@@ -3639,3 +3639,24 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S9.521.03 — «وقال المزني», followed by «وبالغ رفيقه ابن تيمية»: possibly a misprint for al-Mizzī; reading taken: "al-Muzanī", as printed
 - 2026-12-24 · verify · S9.521.05 — «الحيضري» (9:521) beside «القطب الحضرمي» (9:520): possibly one man under two spellings; reading taken: "al-Ḥayḍarī" for the lizard verdict, as printed
 - 2026-12-24 · fix · S9.521.03 — «وقال المزني» beside «رفيقه ابن تيمية» points to a misprint for al-Mizzī, which the page does not settle; reading taken: the note names no speaker for "unsound in both chain and text" (supersedes the verify line on S9.521.03)
+
+## Ṣalāt al-Nabī
+- 2026-12-24 · ledger · S8.104.06 — «فإني سمعت رسول اللهﷺ في كتاب الله» in al-Miqdām's question looks defective; reading taken: the gap is left as «…», no speaker of the verse named
+- 2026-12-24 · ledger · S8.105.03 — whose «قال» comments on Abū Dāwūd's mouse report (the author of *al-Nihāyah* or al-ʿIrāqī); reading taken: "he said", unnamed
+- 2026-12-24 · ledger · S8.106.02 — «قال سعيد» in ʿĀʾishah's report does not say which Saʿīd; reading taken: "Saʿīd", unidentified
+- 2026-12-24 · ledger · S8.115.06 — the opening supplication marks additions of «جابر», who is not among the narrators listed (ʿAlī, Muḥammad b. Maslamah, Abū Rāfiʿ); reading taken: as printed
+- 2026-12-24 · ledger · S8.118.04 — «كان يجهر في المكتوبات» from ʿAlī and ʿAmmār names no subject; reading taken: "he used to", unnamed
+- 2026-12-24 · ledger · S8.123.07 — the al-Rūm report runs two chains together («عبد الملك بن عمير», then «عبد الله بن عمير»); reading taken: only Shabīb Abū Rawḥ and "a man of the Companions" named
+- 2026-12-24 · ledger · S8.130.08 — Ibn Abī Shaybah's "last prayer" report names no narrator; reading taken: unnamed
+- 2026-12-24 · ledger · S8.133.03 — the headings jump from "eighth" to "tenth" (editors: so in all manuscripts); reading taken: as printed
+- 2026-12-24 · ledger · S8.141.08 — the question to Anas about qunūt before or after bowing has no answer in the print; reading taken: the question only, no answer supplied
+- 2026-12-24 · ledger · S8.143.05 — the editors' footnote on «أحمر بن جزي» describes Aḥmar mawlā Umm Salamah, perhaps another man; reading taken: "Aḥmar b. Juzayy", the identification not used
+- 2026-12-24 · ledger · S8.152.08 — the print has «الله إنا نسألك» where «اللهم» is expected; reading taken: "O Allāh"
+- 2026-12-24 · ledger · S8.154.08 — the closing quotation mark of ʿAlī's saying falls after the grading of Abū Shaybah; reading taken: the grading is not ʿAlī's words
+- 2026-12-24 · ledger · S8.156.10 — a *tanbīh* headed «التاسع» stands where the seventh is expected; reading taken: "headed ninth"
+- 2026-12-24 · ledger · S8.157.06 — the gloss on «حذو منكبيه» ends «قربهما هنيهة», apparently defective; reading taken: "near them" only
+- 2026-12-24 · ledger · S8.159.04 — «عنه أيضا» follows Abū Mālik al-Ashʿarī, though another Companion may be meant (also S8.159.05); reading taken: "from him", no name
+- 2026-12-24 · ledger · S8.161.04 — the report of ʿAmr b. Umayyah al-Ḍamrī has no text; reading taken: no content claimed
+- 2026-12-24 · ledger · S8.162.01 — the gloss on «أهضبوا» runs into «اقتادوا», and the report itself glosses it «تكلموا»; reading taken: the report's gloss
+- 2026-12-24 · ledger · M452.01 — Muslim no. 452 has «الأخريين من العصر» on half the standing where the sense calls for the last two of ẓuhr; reading taken: kept as printed (a note should not give a figure for the last two of ẓuhr from this wording; M452.03 gives one)
+- 2026-12-24 · verify · M486.01 — «وهو في المسجد» may mean in prostration or at his place of prayer; reading taken: neither is said, only that her hand fell on the soles of his upright feet
