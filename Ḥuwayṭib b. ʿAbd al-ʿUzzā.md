@@ -35,7 +35,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:12
 
 Ḥuwayṭib related that in the Jāhiliyyah he was sitting with others in the courtyard of the Kaʿbah when a woman came to the House seeking refuge from her husband; the man stretched out his hand to her and it withered, and Ḥuwayṭib saw him in Islam with his hand still paralysed.[^s1.206] Another route also makes it a husband pulling his wife. In a further version a woman pulled her slave woman, who had sought refuge from her at the House, and it was the mistress whose hand withered and remained paralysed when Islam came.[^i2.125]
 
-After [[Ghazwat Badr al-Kubrā|Badr]] he was among the men of Quraysh, with [[Ṣafwān b. Umayyah]] and [[ʿIkrimah b. Abī Jahl]], who went to [[Abū Sufyān b. Ḥarb|Abū Sufyān]] and the owners of the caravan he had brought back and asked them to give its wealth for war on the Prophet ﷺ. It is also said that it was Abū Sufyān who went to them.[^s4.182] He was also among the men of Quraysh who went with the caravan that [[Zayd b. Ḥārithah]] intercepted at al-Qaradah.[^s6.32] At the killing of [[Khubayb b. ʿAdī]] ﵁ he put his finger in his ear and ran away, for fear of hearing Khubayb's supplication against them.[^s6.44]
+He was present at Badr with the polytheists, and saw the angels that day between heaven and earth.[^b11.276] After [[Ghazwat Badr al-Kubrā|Badr]] he was among the men of Quraysh, with [[Ṣafwān b. Umayyah]] and [[ʿIkrimah b. Abī Jahl]], who went to [[Abū Sufyān b. Ḥarb|Abū Sufyān]] and the owners of the caravan he had brought back and asked them to give its wealth for war on the Prophet ﷺ. It is also said that it was Abū Sufyān who went to them.[^s4.182] He was also among the men of Quraysh who went with the caravan that [[Zayd b. Ḥārithah]] intercepted at al-Qaradah.[^s6.32] At the killing of [[Khubayb b. ʿAdī]] ﵁ he put his finger in his ear and ran away, for fear of hearing Khubayb's supplication against them.[^s6.44]
 
 ## Al-Ḥudaybiyah
 
@@ -95,3 +95,4 @@ He died in al-Madīnah at the end of Muʿāwiyah's rule. It is also said that he
 [^s11.380]: *Subul al-Hudā*, 11:380.
 [^b10.47]: *al-Bidāyah*, 10:47, from al-Wāqidī.
 [^b10.325]: *al-Bidāyah*, 10:325, from al-Wāqidī and Sayf b. ʿUmar.
+[^b11.276]: *al-Bidāyah*, 11:276.
