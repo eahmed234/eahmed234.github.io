@@ -4329,3 +4329,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I4.85.03, I4.85.04 — what followed his charity to his parents is read two ways; reading taken: the note says only that al-Nasāʾī has a ḥadīth about that charity
 - 2026-12-25 · rewrite · S9.91.01–S9.92.01 — the report names only «عبد الله»; reading taken: not used in the note, which gives the *al-Iṣābah* account only
 - 2026-12-25 · rewrite · I4.85.05 — whose hair he was given; reading taken: the Prophet's ﷺ
+- 2026-12-25 · verify · S 11:387 — the chapter on the scribe «عبد الله بن زيد» (the document for Ḥadas of Lakhm) gives no lineage; reading taken: not used in the note, which gives only the Jurash document of B 8:346
