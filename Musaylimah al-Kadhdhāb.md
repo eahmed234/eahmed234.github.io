@@ -9,7 +9,7 @@ aliases:
 type: person
 tribe: "[[Banū Ḥanīfah]]"
 nisbah: al-Ḥanafī al-Yamāmī
-spouse: Sajāḥ
+spouse: Sajāḥ (it is said)
 death_hijri: "11 or 12 AH"
 death_place: al-Yamāmah
 tags:
@@ -17,7 +17,7 @@ tags:
   - antagonist
   - yamamah
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (2:342; 6:326–327; 11:358); Ṣaḥīḥ al-Bukhārī, nos. 3620, 3621, 4072, 4373, 4377; Ṣaḥīḥ Muslim, nos. 2273, 2274; al-Bidāyah wa-l-Nihāyah (9:458–472, 506–508)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (2:342; 6:326–327; 11:358); Ṣaḥīḥ al-Bukhārī, nos. 3620, 3621, 4072, 4373, 4377; Ṣaḥīḥ Muslim, nos. 2273, 2274; al-Iṣābah (2:18); al-Bidāyah wa-l-Nihāyah (9:458–472, 506–508)"
 ---
 
 # Musaylimah al-Kadhdhāb (مسيلمة الكذاب)
@@ -28,11 +28,11 @@ Musaylimah b. Ḥabīb al-Ḥanafī al-Yamāmī, called al-Kadhdhāb ("the Liar"
 
 ## The name al-Raḥmān
 
-According to Saʿīd b. al-Musayyab, in a report transmitted by Wathīmah b. Mūsā, Musaylimah called himself al-Raḥmān in the Jāhiliyyah, before the birth of ʿAbdullāh, the Prophet's ﷺ father, and was one of the long-lived.[^s2.342] [[Ibn Isḥāq]] reports, as it had reached him, that the Prophet's ﷺ opponents said they had heard that a man in al-Yamāmah called al-Raḥmān was teaching him, and that they would never believe in that man; they meant Musaylimah, and a verse of the Qurʾān came down concerning their words.[^s2.342] Abū Rajāʾ al-ʿUṭāridī said that when he and his people heard of the Prophet's ﷺ coming forward, they "fled to the Fire, to Musaylimah the Liar".[^bukh4377]
+According to Saʿīd b. al-Musayyab, in a report transmitted by Wathīmah b. Mūsā, Musaylimah called himself al-Raḥmān in the Jāhiliyyah, before the birth of ʿAbdullāh, the Prophet's ﷺ father, and was one of the long-lived.[^s2.342] [[Ibn Isḥāq]] reports, as it had reached him, that the Prophet's ﷺ opponents said that a man in al-Yamāmah called al-Raḥmān was teaching him, and that they would never believe in that man; they meant Musaylimah, and a verse of the Qurʾān came down concerning their words.[^s2.342] Abū Rajāʾ al-ʿUṭāridī said that when he and his people heard of the Prophet's ﷺ coming forward, they "fled to the Fire, to Musaylimah the Liar".[^bukh4377]
 
 ## The delegation of Banū Ḥanīfah
 
-Musaylimah came to [[al-Madīnah al-Munawwarah|Madīnah]] in the time of the Prophet ﷺ with many of his people, saying, "If Muḥammad gives me the affair after him, I will follow him."[^musl2273] He came with the [[Wafd Banī Ḥanīfah|delegation of Banū Ḥanīfah]], which lodged in the house of a woman of [[Banū al-Najjār]].[^s6.326] The Prophet ﷺ came to him with [[Thābit b. Qays]] b. Shammās ﵁, holding a piece of palm branch, and stood over him among his companions. He said: "If you asked me for this piece, I would not give it to you. You will not go beyond Allāh's command concerning you, and if you turn your back, Allāh will surely destroy you. I think you are the one about whom I was shown what I saw. This is Thābit, who will answer you for me." Then he left him.[^bukh3620]
+Musaylimah came to [[al-Madīnah al-Munawwarah|Madīnah]] in the time of the Prophet ﷺ with many of his people, saying, "If Muḥammad gives me the affair after him, I will follow him."[^musl2273] He came with the [[Wafd Banī Ḥanīfah|delegation of Banū Ḥanīfah]], which lodged in the house of a woman of [[Banū al-Najjār]].[^s6.326] The Prophet ﷺ came to him with [[Thābit b. Qays]] b. Shammās ﵁, holding a piece of palm branch, and stood over him among his companions. He said: "If you asked me for this piece, I would not give it to you. You will not go beyond Allāh's command concerning you, and if you turn your back, Allāh will surely destroy you. I think you are the one about whom I was shown what I saw. This is Thābit, who will answer you for me." Then he left him.[^bukh4373]
 
 What the Prophet ﷺ had been shown was told by [[Abū Hurayrah]] ﵁. While asleep, the Prophet ﷺ saw two bracelets of gold on his hands, which troubled him; it was revealed to him in the dream to blow on them, and they flew away. He interpreted them as two liars who would come out after him: al-ʿAnsī, and Musaylimah, the man of al-Yamāmah.[^bukh3621]
 
@@ -50,7 +50,7 @@ The Prophet ﷺ fought Musaylimah, al-Aswad and Ṭulayḥah by means of messeng
 
 ## After the Prophet's death
 
-When the Prophet ﷺ died, Musaylimah claimed that the affair was now his alone, and his people obeyed him.[^b9.508] The woman claimant Sajāḥ marched on al-Yamāmah to take it from him. Musaylimah, then occupied fighting Thumāmah, feared for his land.[^b9.458] He sought a safe-conduct from her, offering half the land, and came to her with forty of his people. They met in a tent, he proposed marriage, and she accepted.[^b9.459][^b9.460] She stayed with him three days.[^b9.460] As her dower he lifted from her people the dawn prayer and the last night prayer; according to another report, all the prayers. She went back to her own land with half the revenue of his land when she heard that Khālid was near.[^b9.461]
+When the Prophet ﷺ died, Musaylimah claimed that the affair was now his alone, and his people obeyed him.[^b9.508] The woman claimant Sajāḥ marched on al-Yamāmah to take it from him. Musaylimah, then occupied fighting Thumāmah, feared for his land.[^b9.458] He sought a safe-conduct from her, offering half the land, and came to her with forty of his people. They met in a tent.[^b9.459] It is said that he then proposed marriage and she accepted, that she stayed with him three days, and that as her dower he lifted from her people the dawn prayer and the last night prayer or, in another report, all the prayers.[^b9.460][^b9.461] She went back to her own land with half the revenue of his land when she heard that Khālid was near.[^b9.461]
 
 ## The battle of al-Yamāmah
 
@@ -62,7 +62,7 @@ The Muslims drove Banū Ḥanīfah into the walled garden called the Garden of D
 
 [[Waḥshī b. Ḥarb]] ﵁, who had killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ at Uḥud, set out hoping to kill Musaylimah and so make up for it. He saw him standing in a breach of a wall, like an ash-coloured camel, his hair dishevelled, and threw his javelin into his chest so that it came out between his shoulders. A man of the Anṣār then leapt on him and struck him on the head with his sword. A girl on a rooftop cried out, "Alas for the Commander of the Believers! The black slave has killed him."[^bukh4072] Waḥshī said that Allāh knew best which of the two of them had killed him.[^s4.217]
 
-[[Nusaybah bint Kaʿb]] ﵂ also fought that day, and her hand was cut off as she made for Musaylimah to kill him. She said that she then saw him slain, with her son ʿAbdullāh b. Zayd wiping his sword on his clothes, who told her that he had killed him.[^s4.202]
+[[Nusaybah bint Kaʿb]] ﵂ also fought that day, and her hand was cut off as she made for Musaylimah to kill him. She said that she then saw him slain, with her son ʿAbdullāh b. Zayd wiping his sword on his clothes, who told her that he had killed him.[^s4.202] Musaylimah had seized ʿAbdullāh's brother Ḥabīb b. Zayd and killed him, and on the day of al-Yamāmah ʿAbdullāh went out with his mother, who had vowed not to wash until Musaylimah was killed.[^i2.18]
 
 ## Disputed points
 
@@ -79,11 +79,13 @@ The Muslims drove Banū Ḥanīfah into the walled garden called the Garden of D
 - *Ṣaḥīḥ al-Bukhārī*
 - *Ṣaḥīḥ Muslim*
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah*
 - Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*
 
-[^bukh3620]: *Ṣaḥīḥ al-Bukhārī*, no. 3620.
 [^bukh3621]: *Ṣaḥīḥ al-Bukhārī*, no. 3621.
 [^bukh4072]: *Ṣaḥīḥ al-Bukhārī*, no. 4072.
+[^bukh4373]: *Ṣaḥīḥ al-Bukhārī*, no. 4373.
+[^i2.18]: *al-Iṣābah*, no. 1589 (2:18).
 [^bukh4377]: *Ṣaḥīḥ al-Bukhārī*, no. 4377.
 [^musl2273]: *Ṣaḥīḥ Muslim*, no. 2273.
 [^s2.342]: *Subul al-Hudā*, 2:342.

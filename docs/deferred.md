@@ -1059,6 +1059,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · verify · S11.358.04 — «قال: وبعث به مع السائب بن العوام» does not say which letter «به» is; reading taken: the Prophet's ﷺ reply, the letter mentioned just before
 - 2026-12-22 · verify · S11.358.01 — 11:358 has the Prophet ﷺ write first and Musaylimah answer, while 6:326 gives Musaylimah's letter and the reply; reading taken: both told, the second as "another account", not reconciled
 - 2026-12-24 · verify · S6.326.12 — 6:326 does not mark where the old man of Banū Ḥanīfah's account ends and Ibn Isḥāq's narrative resumes (apostasy, rhymed prose, the lifted prayer); reading taken: the whole passage stands under the old man's account
+- 2026-12-24 · fix · S 2:342 — «في قولهم فيما قد بلغنا» can be Ibn Isḥāq's hedge or the opening of the opponents' words; reading taken: Ibn Isḥāq's "as it had reached him" only, the opponents not said to have "heard"
+- 2026-12-24 · fix · B 9:459–461 — the page does not mark where the account opening «ويقال» ends; reading taken: the proposal, the three days and the dower stand under "it is said", Sajāḥ's return is told plainly
 
 ## Wafd al-Ashʿariyyīn
 
