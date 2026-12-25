@@ -45,7 +45,7 @@ At the age of fifteen he witnessed a couple exchange the oaths of *liʿān* (mut
 
 Sahl gave the pledge to the Prophet ﷺ together with [[Abū Dharr al-Ghifārī|Abū Dharr]], [[ʿUbādah b. al-Ṣāmit]], [[Muḥammad b. Maslamah]], [[Abū Saʿīd al-Khudrī]] ﵃ and a sixth man, that no one's blame would hold them back in the cause of Allāh. The sixth asked to be released, and the Prophet ﷺ released him.[^i3.66]
 
-He used to eat his pre-dawn meal with his family and then hurry to catch the prostration of the prayer with the Messenger of Allāh ﷺ.[^s8.417] Once, as the Prophet ﷺ sat in his portico by the mosque, he asked Sahl for a drink, and Sahl brought him a small skin.[^s7.240] Sahl also said that he had given the Messenger of Allāh ﷺ water to drink from the well of Buḍāʿah.[^s7.225]
+He used to eat his pre-dawn meal with his family and then hurry to catch the prostration of the prayer with the Messenger of Allāh ﷺ.[^s8.417] Once, as the Prophet ﷺ sat in his portico by the mosque, he asked Sahl for a drink, and Sahl brought him a small skin.[^s7.239] Sahl also said that he had given the Messenger of Allāh ﷺ water to drink from the well of Buḍāʿah.[^s7.225]
 
 ## Narration
 
@@ -93,7 +93,7 @@ Ibn Abī Dāwūd claimed that he died in Alexandria.[^i3.167] It is related from
 [^musl2409]: *Ṣaḥīḥ Muslim*, no. 2409.
 [^s4.210]: *Subul al-Hudā*, 4:210, from al-Bukhārī, Muslim, al-Bayhaqī and al-Ṭabarānī.
 [^s7.225]: *Subul al-Hudā*, 7:225, from Aḥmad, Abū Yaʿlā and al-Ṭabarānī, with trustworthy narrators.
-[^s7.240]: *Subul al-Hudā*, 7:240, from Thābit b. Qāsim.
+[^s7.239]: *Subul al-Hudā*, 7:239–240, from Thābit b. Qāsim.
 [^s7.398]: *Subul al-Hudā*, 7:398, from al-Ṭabarānī.
 [^s8.417]: *Subul al-Hudā*, 8:417, from al-Bukhārī.
 [^i1.547]: *al-Iṣābah*, 1:546–547.
