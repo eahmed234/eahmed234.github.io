@@ -3639,3 +3639,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S9.521.03 — «وقال المزني», followed by «وبالغ رفيقه ابن تيمية»: possibly a misprint for al-Mizzī; reading taken: "al-Muzanī", as printed
 - 2026-12-24 · verify · S9.521.05 — «الحيضري» (9:521) beside «القطب الحضرمي» (9:520): possibly one man under two spellings; reading taken: "al-Ḥayḍarī" for the lizard verdict, as printed
 - 2026-12-24 · fix · S9.521.03 — «وقال المزني» beside «رفيقه ابن تيمية» points to a misprint for al-Mizzī, which the page does not settle; reading taken: the note names no speaker for "unsound in both chain and text" (supersedes the verify line on S9.521.03)
+
+## Qiyām al-Nabī
+
+- 2026-12-24 · ledger · S8.275.03 — «بتيه» and (S8.275.04) «أن شاء» look like misprints for «بيته», «إن شاء»; reading taken: "his house", "if He wills"
+- 2026-12-24 · ledger · S8.276.07 — the matn names al-Ḥajjāj b. Ghaziyyah and al-Ḥajjāj b. ʿAmr al-Māzinī as if two, the editors give one man; reading taken: both names as printed
+- 2026-12-24 · ledger · S8.279.06 — «ابن مالك» may be a slip for another compiler; reading taken: as printed
+- 2026-12-24 · ledger · S8.279.07 — al-Anʿām stands twice in the list of surahs; reading taken: as printed, with Shuʿbah's doubt
+- 2026-12-24 · ledger · S8.284.01 — «عنه» follows a report of Ibn Masʿūd, but the Companion is not certain; reading taken: no Companion named
+- 2026-12-24 · ledger · S8.285.01 — the closing «أمثال الجبال» has no referent; reading taken: not to be used
