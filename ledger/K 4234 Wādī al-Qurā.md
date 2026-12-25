@@ -74,3 +74,21 @@ The people were alarmed, and a man brought a strap or two straps and said: "O Me
 ### M115.06 · matn · plain
 > شراك من نار أو شراكان من نار
 The Messenger of Allāh ﷺ said: "A strap of fire, or two straps of fire."
+
+## Tabūk (al-Bukhārī no. 1481) and the editor's note at Muslim no. 1392
+
+### K1481.01 · matn · plain
+> غزونا مع النبي صلى الله عليه وآله وسلم غزوة تبوك، فلما جاء وادي القرى، إذا امرأة في حديقة لها، فقال النبي صلى الله عليه وآله وسلم لأصحابه: اخرصوا وخرص رسول الله صلى الله عليه وآله وسلم عشرة أوسق، فقال لها: أحصي ما يخرج منها.
+Abū Ḥumayd al-Sāʿidī said: we went on the expedition of Tabūk with the Prophet ﷺ; when he came to Wādī al-Qurā there was a woman in a garden of hers. The Prophet ﷺ told his companions to estimate it, and he estimated ten *awsuq*, and told her: "Keep count of what comes out of it."
+
+### K1481.02 · matn · plain
+> فلما أتى وادي القرى قال للمرأة: كم جاء حديقتك. قالت: عشرة أوسق، خرص رسول الله صلى الله عليه وآله وسلم. فقال النبي صلى الله عليه وآله وسلم: إني متعجل إلى المدينة، فمن أراد منكم أن يتعجل معي فليتعجل.
+When he came to Wādī al-Qurā (on the way back) he asked the woman what her garden had yielded; she said ten *awsuq*, the estimate of the Messenger of Allāh ﷺ. He said: "I am hastening to al-Madīnah; whoever of you wishes to hasten with me, let him."
+
+### M1392.10 · taḥqīq · gloss
+> سمي وادي القرى لأن الوادي من أوله إلى آخره قرى منظومة.
+Editor's note (from *Muʿjam al-Buldān*): it was called Wādī al-Qurā because the valley from its beginning to its end was a string of villages.
+
+### M1392.11 · taḥqīq · plain
+> فتحها النبي صلى الله عليه وآله وسلم بعد فراغه من فتح خيبر سنة سبع.
+Editor's note (from *Muʿjam al-Buldān*): the Prophet ﷺ conquered it after he had finished conquering Khaybar, in the year seven.
