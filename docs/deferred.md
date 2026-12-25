@@ -4190,3 +4190,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Misṭaḥ b. Uthāthah
 - 2026-12-25 · rewrite · I6.74.13 (6:74) — after saying his mother accepted Islam, the page prints «وأسلم أبوها قديما» (her father, Abū Ruhm, accepted Islam early), possibly a slip; reading taken: only the mother's Islam is stated
 - 2026-12-25 · verify · I 8:472–473 (no. 12253) — the page's passage on «رائطة بنت صخر» can be read as naming Umm Misṭaḥ or her mother, and it prints Abū Ruhm (Anīs) as «ابن عبد المطلب» where K 4141 has «ابن المطلب»; reading taken: her name given only as "Salmā, or Rayṭah" (it is said), her father as K 4141, no name for her mother or father added
+
+## Diḥyah b. Khalīfah al-Kalbī
+- 2026-12-25 · ledger · I2.321.02 (2:321) — the lineage prints «الخزرج» but spells its letters as al-Khazj; reading taken: al-Khazj, as spelled out
+- 2026-12-25 · rewrite · S11.352.04 (11:352) — Khalīfah's "year five, during the truce" although the truce of al-Ḥudaybiyah is year six (11:344); reading taken: given as Khalīfah's, as printed
+- 2026-12-25 · rewrite · S6.88 (6:88–89) — the raid that followed Diḥyah's return from Caesar is dated Jumādā al-Ākhirah of year six, while the meeting at Ḥimṣ is put at the end of year six or in year seven; reading taken: both dates given, with the view that the raid was after al-Ḥudaybiyah

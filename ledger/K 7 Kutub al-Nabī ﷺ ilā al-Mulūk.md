@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 7, 64, 65, 4424, 7162; Muslim nos. 1773, 1774, 2092 with the editor's notes to 1773, 1774 and 2092.
 - taḥqīq: editor's notes to M 1773 and M 1774.
-- feeds: Kutub al-Nabī ﷺ ilā al-Mulūk, Bayt al-Maqdis, Sūrat Āl ʿImrān, Hiraql, Rusul al-Nabī
+- feeds: Kutub al-Nabī ﷺ ilā al-Mulūk, Bayt al-Maqdis, Sūrat Āl ʿImrān, Hiraql, Rusul al-Nabī, Diḥyah b. Khalīfah al-Kalbī
 - skipped: isnāds; the chapter headings and other matter printed after K 7, 65 and 7162; editor's notes that only vocalise, explain single words with no bearing on the letters, or draw rulings.
 - unsettled: none.
 

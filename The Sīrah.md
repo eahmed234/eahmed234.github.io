@@ -504,7 +504,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Ṭufayl b. ʿAmr al-Dawsī]] ﵁ — man of Daws who accepted Islam in Makkah from the Prophet ﷺ[^s2.417]
 - [[Abū Hurayrah]] ﵁ — Companion of Daws who has the most ḥadīth of all the Companions[^i7.352]
 - [[al-Aṣbagh b. ʿAmr al-Kalbī]] — Christian chief of Banū Kalb who accepted Islam at Dūmat al-Jandal[^i1.346]
-- [[Diḥyah b. Khalīfah al-Kalbī]] ﵁ — entry in preparation
+- [[Diḥyah b. Khalīfah al-Kalbī]] ﵁ — carried the Prophet's ﷺ letter to Caesar[^bukh2940]
 - [[Tumāḍir bint al-Aṣbagh]] ﵂ — woman of Banū Kalb whom ʿAbd al-Raḥmān b. ʿAwf ﵁ married at the Prophet's ﷺ command[^s6.94]
 - [[Salamah b. al-Akwaʿ]] ﵁ — Companion who pursued on foot the raiders of the Prophet's ﷺ milch camels[^musl1807]
 - [[Khirāsh b. Umayyah]] ﵁ — envoy to Quraysh at al-Ḥudaybiyah[^s5.46] who shaved the Prophet's ﷺ head[^i2.231]
@@ -793,6 +793,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s4.364]: *Subul al-Hudā*, 4:364.
 [^s5.3]: *Subul al-Hudā*, 5:3.
 [^bukh4122]: *Ṣaḥīḥ al-Bukhārī*, no. 4122.
+[^bukh2940]: *Ṣaḥīḥ al-Bukhārī*, no. 2940.
 [^s6.71]: *Subul al-Hudā*, 6:71.
 [^s5.31]: *Subul al-Hudā*, 5:31.
 [^s5.30]: *Subul al-Hudā*, 5:30.
