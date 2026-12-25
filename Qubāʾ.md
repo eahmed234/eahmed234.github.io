@@ -69,7 +69,7 @@ The people of Qubāʾ were praying the dawn prayer when someone came to them wit
 
 When the Prophet ﷺ set out for [[Ghazwat Badr al-Kubrā|Badr]], he left [[ʿĀṣim b. ʿAdī]] ﵁ in charge of the people of Qubāʾ and al-ʿĀliyah.[^s4.62] Before [[Ghazwat Uḥud|Uḥud]], the letter of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ warning of [[Quraysh]]'s army reached him at Qubāʾ, and [[Ubayy b. Kaʿb]] ﵁ read it to him.[^s4.182] At the opening of the affair of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] he prayed in the mosque of Qubāʾ on a Saturday with a group of Muhājirūn and Anṣār before going to them.[^s4.318] [[Salmān al-Fārisī]] ﵁ gathered something and brought it to him as charity while he was at Qubāʾ with his Companions; he held back his own hand and told them to eat.[^s10.249] In the affair of the [[Sariyyat al-ʿUraniyyīn|ʿUraniyyīn]], Yasār, the Prophet's ﷺ freedman, whom they had killed, was brought to Qubāʾ.[^s6.115][^s6.116]
 
-The hypocrites built [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]] in imitation of the mosque of Qubāʾ, and gathered in it to find fault with the Prophet ﷺ and mock him.[^s5.471]
+The [[al-Munāfiqūn|hypocrites]] built [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]] in imitation of the mosque of Qubāʾ, and gathered in it to find fault with the Prophet ﷺ and mock him.[^s5.471]
 
 [[ʿAbdullāh b. al-Zubayr]] ﵁ was born at Qubāʾ to [[Asmāʾ bint Abī Bakr|Asmāʾ]] ﵂, who had emigrated while carrying him.[^bukh3909] [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ lived at Qubāʾ before moving to al-Madīnah.[^musl2233] The well of al-Ghars at Qubāʾ belonged to Saʿd b. Khaythamah; the Prophet ﷺ used to drink from it, and water from it was used to wash his body [[Wafāt al-Nabī|at his death]].[^s12.323][^s12.325]
 
@@ -89,7 +89,7 @@ Which mosque the Qurʾān means by the one founded on piety from the first day i
 
 ## The well of Qubāʾ
 
-[[Anas b. Mālik]] ﵁ came to the people at Qubāʾ and asked about a well there. When it was shown to him, he said that a man watering from it with his donkey used to drain it, until the Prophet ﷺ came. The Prophet ﷺ had a bucket drawn, performed ablution from it or spat into it, and had the water returned to the well, and it was not drained afterwards.[^s9.457] In another report he poured what was left of his ablution water into it.[^s9.457]
+[[Anas b. Mālik]] ﵁ came to the people at Qubāʾ and asked about a well there. When it was shown to him, he said that a man watering from it with his donkey used to drain it, until the Prophet ﷺ came. The Prophet ﷺ had a bucket drawn, performed ablution from it or spat into it, and had the water [[Muʿjizāt al-Nabī|returned to the well]], and it was not drained afterwards.[^s9.457] In another report he poured what was left of his ablution water into it.[^s9.457]
 
 ## References
 

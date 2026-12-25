@@ -52,12 +52,12 @@ After [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when [[al-Akhnas b. Sharīq]
 
 The Prophet ﷺ sent him to Saʿd Hudhaym. Ubayy relates that, when he was sent to collect the *ṣadaqah*, a man who owed only a young she-camel (*bint makhāḍ*) offered him a large, fat one instead. Ubayy refused to take what he had not been ordered to take, and the man went with him to the Prophet ﷺ. The Prophet ﷺ said that the young she-camel was what he owed, but that a voluntary gift of something better would be rewarded by Allāh and accepted; he took the animal and prayed for blessing for the man.[^s11.347]
 
-Ubayy related that the Prophet ﷺ used to pray towards a palm trunk. When the mosque was pulled down, Ubayy took the trunk and kept it until it decayed.[^s12.69]
+Ubayy related that the Prophet ﷺ used to pray towards [[Muʿjizāt al-Nabī|a palm trunk]]. When the mosque was pulled down, Ubayy took the trunk and kept it until it decayed.[^s12.69]
 
 ## Scribe of the Prophet ﷺ
 Ubayy was the first to write for the Prophet ﷺ on his arrival in [[al-Madīnah al-Munawwarah|Madīnah]], and the first to write down the revelation before him there. He and [[Zayd b. Thābit]] ﵁ used to write the revelation, the Prophet's ﷺ letters to people and his grants of land.[^s11.375] He was also the first to close a document with the words "And so-and-so son of so-and-so wrote it."[^i1.181]
 
-Among the documents he wrote were the instructions given to [[ʿAbdullāh b. Jaḥsh]] ﵁ for the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]],[^s6.16] a letter for Junādah al-Azdī and his people, a letter to al-Mundhir b. Sāwā about the *jizyah* of his land, and one to al-ʿAlāʾ b. al-Ḥaḍramī about collecting it,[^s11.376] and the letter for the delegation of Bāriq.[^s6.277]
+Among the documents he wrote were the instructions given to [[ʿAbdullāh b. Jaḥsh]] ﵁ for the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]],[^s6.16] a letter for Junādah al-Azdī and his people, a letter to al-Mundhir b. Sāwā about the *jizyah* of his land, and one to al-ʿAlāʾ b. al-Ḥaḍramī about collecting it,[^s11.376] and the letter for the [[ʿĀm al-Wufūd|delegation]] of Bāriq.[^s6.277]
 
 ## The Qurʾān
 The Prophet ﷺ said to him, "Allāh has commanded me to recite to you *Lam yakuni lladhīna kafarū*" (Sūrat al-Bayyinah). Ubayy asked, "And did He name me?" The Prophet ﷺ said, "Yes," and Ubayy wept.[^bukh3809][^musl799] In another report the Prophet ﷺ said that he had been commanded to present the Qurʾān to him. Ubayy replied that he had believed in Allāh, had accepted Islam at the Prophet's ﷺ hands and had learned from him. When the Prophet ﷺ repeated his words, Ubayy asked whether he had been mentioned there, and was told, "Yes, by your name and your lineage, in the highest assembly."[^s8.506]

@@ -30,7 +30,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 # Ghaṭafān (غطفان)
 *An Arab tribe of Najd that fought the Prophet ﷺ at the Trench*
 
-**Ghaṭafān** were an Arab tribe descended from Ghaṭafān b. Saʿd b. Qays ʿAylān.[^s5.183] They formed part of the confederate army at [[Ghazwat al-Khandaq|the Trench]] and were allies of the Jews of [[Banū al-Naḍīr]] and [[Khaybar]].[^s4.364][^s4.320][^s5.117] Delegations of their branches Fazārah and Murrah came to him in the year 9.[^s6.394][^s6.410]
+**Ghaṭafān** were an Arab tribe descended from Ghaṭafān b. Saʿd b. Qays ʿAylān.[^s5.183] They formed part of the confederate army at [[Ghazwat al-Khandaq|the Trench]] and were allies of the Jews of [[Banū al-Naḍīr]] and [[Khaybar]].[^s4.364][^s4.320][^s5.117] [[ʿĀm al-Wufūd|Delegations]] of their branches Fazārah and Murrah came to him in the year 9.[^s6.394][^s6.410]
 
 ## Lineage and lands
 

@@ -67,7 +67,7 @@ Saʿd b. Abī Waqqāṣ related that on the day of Uḥud ʿAbdullāh invited hi
 
 Saʿd said that ʿAbdullāh's prayer was better than his own, for at the end of the day he saw his nose and ear hanging by a thread.[^i4.32]
 
-His sword broke that day, and the Prophet ﷺ gave him a palm stalk, which became a sword in his hand and was known as al-ʿUrjūn. The sword survived until it was sold to Bughā al-Turkī for two hundred dinars.[^i4.32]
+His sword broke that day, and the Prophet ﷺ gave him a palm stalk, which [[Muʿjizāt al-Nabī|became a sword in his hand]] and was known as al-ʿUrjūn. The sword survived until it was sold to Bughā al-Turkī for two hundred dinars.[^i4.32]
 
 ʿAbdullāh was killed by Abū al-Ḥakam b. [[al-Akhnas b. Sharīq]]. He was forty-odd years old and was buried in one grave with Ḥamzah,[^i4.33] his maternal uncle. The Messenger of Allāh ﷺ took charge of what he left and bought property at [[Khaybar]] for his son.[^s4.219]
 

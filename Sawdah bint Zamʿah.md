@@ -68,7 +68,7 @@ She would sometimes make the Prophet ﷺ laugh. She once told him that she had p
 
 ## Giving her day to ʿĀʾishah
 
-The Prophet ﷺ allotted each of his wives her day and night, but Sawdah gave hers to ʿĀʾishah,[^bukh2593] doing so when she had grown old, so that ʿĀʾishah was allotted two days, her own and Sawdah's.[^musl1463][^bukh5212]
+The Prophet ﷺ [[Bayt al-Nabī|allotted each of his wives]] her day and night, but Sawdah gave hers to ʿĀʾishah,[^bukh2593] doing so when she had grown old, so that ʿĀʾishah was allotted two days, her own and Sawdah's.[^musl1463][^bukh5212]
 
 According to other reports, Sawdah had grown old and the Prophet ﷺ intended to divorce her. She said, "Do not divorce me," adding that she had given her day to ʿĀʾishah, that she did not want what women want, and that she wished to be gathered among his wives; and he kept her until he died.[^s11.199] In a report with a *ḥasan* chain she feared divorce and asked him to keep her and give her day to ʿĀʾishah; he did so, and the verse came down that there is no blame on the two if they make terms of peace between themselves, and that peace is better ([[Sūrat al-Nisāʾ]] 128).[^i8.196] In reports with incomplete (*mursal*) chains he had sent her word of her divorce, or told her to begin her waiting period; she sat waiting for him on his way and adjured him to take her back, giving her day and night to ʿĀʾishah.[^i8.196] It is also reported that she told him, "I have no eagerness for husbands, but I love that Allāh should raise me on the Day of Resurrection as a wife of yours."[^i8.196]
 

@@ -113,14 +113,17 @@ def proposals(note, text, titles, cfg):
             target = hon[name]
         if target:
             found.append((s, e, target))
-    out = []
-    for s, e, target in sorted(found):
+    out, last = [], 0
+    for s, e, target in sorted(found, key=lambda f: (f[0], -f[1])):
         # In a table row the | of [[note|name]] would start a new cell: full titles only.
         if text[s:e] != target and text[text.rfind("\n", 0, s) + 1:s].startswith("|"):
             continue
-        if target not in have:
+        # "the people of Badr" (→ Ahl Badr) holds "Badr" (→ the battle): the wider phrase wins here, and the
+        # battle is linked at its next mention.
+        if target not in have and s >= last:
             have.add(target)
             out.append((s, e, target))
+            last = e
     return out
 
 

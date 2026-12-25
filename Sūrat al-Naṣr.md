@@ -42,7 +42,7 @@ The victory of the first verse is the conquest of Makkah.[^bukh4294][^musl484] T
 
 ## Glorification and forgiveness
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that after the sūrah was sent down to him, the Prophet ﷺ prayed no prayer without saying in it, "Glory be to You, our Lord, and with Your praise; O Allāh, forgive me."[^bukh4967] He said this often in his bowing and prostration, carrying out the command of the Qurʾān.[^bukh4968]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that after the sūrah was sent down to him, the Prophet ﷺ [[Ṣalāt al-Nabī|prayed no prayer]] without saying in it, "Glory be to You, our Lord, and with Your praise; O Allāh, forgive me."[^bukh4967] He said this often in his bowing and prostration, carrying out the command of the Qurʾān.[^bukh4968]
 
 In the time before his death he also often glorified and praised Allāh, sought His forgiveness and repented to Him. When ʿĀʾishah asked him about it, he said that his Lord had told him he would see a sign in his community, and that when he saw it he would say these words often; he had now seen it, in the conquest of Makkah and the people entering the religion in crowds.[^musl484]
 

@@ -26,7 +26,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:49
 # ʿAbdullāh b. Umm Maktūm (عبد الله بن أم مكتوم) ﵁
 *The blind muʾadhdhin of the Prophet ﷺ*
 
-ʿAbdullāh, or ʿAmr, b. Umm Maktūm was a blind Companion of [[Quraysh]] who gave the call to prayer for the Messenger of Allāh ﷺ and was repeatedly left as his deputy over [[al-Madīnah al-Munawwarah|Madīnah]].[^musl381][^i4.495] He was among the first Emigrants, and the opening of Sūrat ʿAbasa came down about him.[^i4.495][^s2.423]
+ʿAbdullāh, or ʿAmr, b. Umm Maktūm was a blind Companion of [[Quraysh]] who gave the [[al-Adhān|call to prayer]] for the Messenger of Allāh ﷺ and was repeatedly left as his deputy over [[al-Madīnah al-Munawwarah|Madīnah]].[^musl381][^i4.495] He was among the first Emigrants, and the opening of Sūrat ʿAbasa came down about him.[^i4.495][^s2.423]
 
 ## Name and lineage
 His name is given as ʿAbdullāh or ʿAmr, the latter more often. The people of Madīnah called him ʿAbdullāh and the people of Iraq ʿAmr. It is also said that he was called al-Ḥuṣayn and that the Prophet ﷺ named him ʿAbdullāh.[^i4.494] His father is named as Qays b. Zāʾidah b. al-Aṣamm, al-Aṣamm being Jundub b. Hadm b. Rawāḥah b. Ḥumayr b. Muʿayṣ b. ʿĀmir b. Luʾayy, of [[Banū ʿĀmir b. Luʾayy]] of Quraysh.[^i4.494][^i4.495]

@@ -19,7 +19,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 6, p. 284)"
 # Wafd Bahrāʾ (وفد بهراء)
 *The delegation of Bahrāʾ from the Yemen, and the bowl of ḥays*
 
-A delegation of thirteen men of Bahrāʾ came from the Yemen to the Messenger of Allāh ﷺ and lodged at the door of [[al-Miqdād b. ʿAmr]] ﵁.[^s6.284] Food that the household of al-Miqdād set before them, and the remainder of it that the Prophet ﷺ ate from and sent back, lasted as long as they stayed; hearing why, they bore witness that he is the Messenger of Allāh and became Muslims.[^s6.284]
+A [[ʿĀm al-Wufūd|delegation]] of thirteen men of Bahrāʾ came from the Yemen to the Messenger of Allāh ﷺ and lodged at the door of [[al-Miqdād b. ʿAmr]] ﵁.[^s6.284] Food that the household of al-Miqdād set before them, and the remainder of it that the Prophet ﷺ ate from and sent back, lasted as long as they stayed; hearing why, they bore witness that he is the Messenger of Allāh and became Muslims.[^s6.284]
 
 ## Arrival at the house of al-Miqdād
 The men came leading their mounts until they reached the door of al-Miqdād b. ʿAmr, whose household lived among Banū Ḥudaylah. Al-Miqdād came out, welcomed them, lodged them and set before them a large bowl (*jafnah*) of *ḥays*, a mixture of dried curd with dates and clarified butter. [[Ḍubāʿah bint al-Zubayr]] ﵂, who tells the story, says that the household had prepared it to sit down to it themselves before the guests alighted; al-Miqdād carried it to them, being generous with food.[^s6.284]

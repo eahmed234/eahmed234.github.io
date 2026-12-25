@@ -66,7 +66,7 @@ The Prophet ﷺ announced the Najāshī's death on the day he died, went out to 
 
 ## Other reports
 
-Umm Ḥabībah and [[Umm Salamah]] ﵂ told the Prophet ﷺ of a church with images that they had seen in al-Ḥabashah. He said that when a righteous man died among those people, they built a place of worship over his grave and made those images in it, and that they were the worst of creation in the sight of Allāh on the Day of Resurrection.[^bukh427][^musl528] He also foretold that Dhū al-Suwayqatayn of al-Ḥabashah would destroy the Kaʿbah.[^bukh1591]
+Umm Ḥabībah and [[Umm Salamah]] ﵂ told the Prophet ﷺ of a church with images that they had seen in al-Ḥabashah. He said that when a righteous man died among those people, they built a place of worship over his grave and made those images in it, and that they were the worst of creation in the sight of Allāh on the Day of Resurrection.[^bukh427][^musl528] He also [[Muʿjizāt al-Nabī|foretold]] that Dhū al-Suwayqatayn of al-Ḥabashah would destroy the Kaʿbah.[^bukh1591]
 
 ## References
 

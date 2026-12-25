@@ -24,7 +24,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (3:370–409)"
 
 *The sūrah of the Cow*
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Sūrat al-Baqarah and al-Nisāʾ did not come down except while she was with the Prophet ﷺ.[^bukh4993] An opening portion of al-Baqarah came down in connection with matters that passed between the Messenger of Allāh ﷺ and the Jews and hypocrites.[^s3.376]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Sūrat al-Baqarah and al-Nisāʾ did not come down except while she was with the Prophet ﷺ.[^bukh4993] An opening portion of al-Baqarah came down in connection with matters that passed between the Messenger of Allāh ﷺ and the Jews and [[al-Munāfiqūn|hypocrites]].[^s3.376]
 
 ## The opening verses and the Jews
 
@@ -50,7 +50,7 @@ The Messenger of Allāh ﷺ prayed toward [[Bayt al-Maqdis]] for sixteen or seve
 
 ## Fasting
 
-[[Salamah b. al-Akwaʿ]] ﵁ said that when the verse allowing those who could bear the fast to ransom it by feeding a poor person came down (2:184), whoever wished broke the fast and paid the ransom, until the following verse abrogated it.[^bukh4507] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, who read the verb of the verse as «يطوقونه», held that it was not abrogated and applies to the very old man and woman who cannot fast, who feed a poor person for each day.[^bukh4505]
+[[Salamah b. al-Akwaʿ]] ﵁ said that when the verse allowing those who could bear the fast to ransom it by feeding a poor person came down (2:184), whoever wished broke the [[Ṣawm al-Nabī|fast]] and paid the ransom, until the following verse abrogated it.[^bukh4507] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, who read the verb of the verse as «يطوقونه», held that it was not abrogated and applies to the very old man and woman who cannot fast, who feed a poor person for each day.[^bukh4505]
 
 When the fast of Ramaḍān came down, people did not approach their wives the whole month, and some men deceived themselves; then came down «Allāh knew that you were deceiving yourselves, so He turned to you and pardoned you» (2:187).[^bukh4508] [[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]] ﵁ asked whether «the white thread» and «the black thread» were two threads, and the Prophet ﷺ answered that they were the blackness of night and the whiteness of day.[^bukh4510]
 
@@ -90,7 +90,7 @@ The sister of [[Maʿqil b. Yasār]] ﵁ was divorced, and her husband sought her
 
 ## Prayer
 
-[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the Messenger of Allāh ﷺ used to pray on his mount, facing wherever it faced, as he came from [[Makkah al-Mukarramah|Makkah]] to Madīnah, and that «Wherever you turn, there is the Face of Allāh» (2:115) came down about this. These were voluntary prayers; he did not pray the obligatory prayers on his mount.[^musl700]
+[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that the Messenger of Allāh ﷺ used to pray on his mount, facing wherever it faced, as he came from [[Makkah al-Mukarramah|Makkah]] to Madīnah, and that «Wherever you turn, there is the Face of Allāh» (2:115) came down about this. These were [[Safar al-Nabī|voluntary prayers]]; he did not pray the obligatory prayers on his mount.[^musl700]
 
 [[Zayd b. Arqam]] ﵁ said that people used to speak to one another during the prayer until «Guard the prayers and the middle prayer, and stand before Allāh devoutly» (2:238) came down, and they were commanded to be silent.[^bukh4534] On the day of [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ said that the enemy had kept them from the middle prayer until the sun set.[^bukh4533]
 

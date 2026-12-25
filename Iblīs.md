@@ -57,7 +57,7 @@ On the day of [[Ghazwat Uḥud|Uḥud]], when the polytheists had been defeated,
 
 When the Prophet ﷺ [[Fatḥ Makkah|conquered Makkah]], Iblīs let out a cry and his offspring gathered to him. He told them to despair of turning the community of Muḥammad back to *shirk* after that day, but to spread wailing and poetry in Makkah.[^s5.232]
 
-Of a delegation from [[Wafd Najrān|Najrān]], the Prophet ﷺ said that the first time they came to him Iblīs was with them.[^s6.417]
+Of a [[ʿĀm al-Wufūd|delegation]] from [[Wafd Najrān|Najrān]], the Prophet ﷺ said that the first time they came to him Iblīs was with them.[^s6.417]
 
 ## The Prophet's protection
 

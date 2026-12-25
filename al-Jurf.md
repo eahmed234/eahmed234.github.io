@@ -39,7 +39,7 @@ In Shaʿbān of 6 AH the seven hundred men of [[ʿAbd al-Raḥmān b. ʿAwf]] �
 
 On the return from [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ reached al-Jurf by night, and there he forbade a man to come in upon his family by night.[^s5.150]
 
-When the Prophet ﷺ left [[ʿAlī b. Abī Ṭālib]] ﵁ in charge of his family during the expedition to [[Ghazwat Tabūk|Tabūk]], the hypocrites spread talk that he had left him behind as a burden. ʿAlī took his weapons, caught up with him while he was encamped at al-Jurf, and told him what they had said. The Prophet ﷺ answered that they had lied and sent him back, saying: "Are you not pleased to be to me as Hārūn was to Mūsā, except that there is no prophet after me?"[^s5.441]
+When the Prophet ﷺ left [[ʿAlī b. Abī Ṭālib]] ﵁ in charge of his family during the expedition to [[Ghazwat Tabūk|Tabūk]], the [[al-Munāfiqūn|hypocrites]] spread talk that he had left him behind as a burden. ʿAlī took his weapons, caught up with him while he was encamped at al-Jurf, and told him what they had said. The Prophet ﷺ answered that they had lied and sent him back, saying: "Are you not pleased to be to me as Hārūn was to Mūsā, except that there is no prophet after me?"[^s5.441]
 
 ### The army of Usāmah
 

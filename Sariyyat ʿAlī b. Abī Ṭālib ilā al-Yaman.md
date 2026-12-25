@@ -45,7 +45,7 @@ In a fuller account, Khālid had written asking for someone to take the fifth of
 
 ### Setting out
 
-The Prophet ﷺ sent ʿAlī to Yemen in Ramaḍān.[^s6.238] He ordered him to camp at Qanāh, one of the valleys of [[al-Madīnah al-Munawwarah|Madīnah]], until his companions had all assembled.[^s6.238][^s6.239] He tied a banner for him, took his turban, wound it doubled and square, set it at the head of the spear and handed it to him, and with his own hand put on ʿAlī a turban of three windings, leaving a cubit of it hanging in front and a span behind. He told him: "Go forward and do not turn around."[^s6.238]
+The Prophet ﷺ sent ʿAlī to Yemen in Ramaḍān.[^s6.238] He ordered him to camp at Qanāh, one of the valleys of [[al-Madīnah al-Munawwarah|Madīnah]], until his companions had all assembled.[^s6.238][^s6.239] He tied a banner for him, took his [[Libās al-Nabī|turban]], wound it doubled and square, set it at the head of the spear and handed it to him, and with his own hand put on ʿAlī a turban of three windings, leaving a cubit of it hanging in front and a span behind. He told him: "Go forward and do not turn around."[^s6.238]
 
 ʿAlī asked what he should do. The Prophet ﷺ told him not to fight the people when he reached their land until they fought him, and to call them to testify that there is no god but Allāh and that Muḥammad is the Messenger of Allāh. If they agreed he was to command them to pray, and if they responded, to pay the *zakāh*; if they did that, he was to seek nothing else from them. "By Allāh," he said, "that Allāh should guide one man through you is better for you than all that the sun has risen or set upon."[^s6.238]
 
@@ -79,7 +79,7 @@ From Yemen ʿAlī sent the Prophet ﷺ a piece of gold in tanned hide, not yet s
 
 ## The judgement of the well
 
-It is also reported that some people in Yemen dug a well, into which a lion fell. As they looked at it, a man fell in and caught hold of another, and he of another, until four were in the well, and the lion killed them. A man killed the lion with a spear, and they brought the case to ʿAlī. He awarded a quarter of the blood-money for the lowest, because three had perished above him; a third for the second, because two had perished above him; a half for the third, because one had perished above him; and the whole for the uppermost. He told them that if they accepted, this was the judgement between them; if not, they had no claim until they came to the Messenger of Allāh ﷺ. When they came to him and told him what ʿAlī had ruled, he said: "It is as he judged."[^s6.239]
+It is also reported that some people in Yemen dug a well, into which a lion fell. As they looked at it, a man fell in and caught hold of another, and he of another, until four were in the well, and the lion killed them. A man killed the lion with a spear, and they brought the case to ʿAlī. He awarded a quarter of the blood-money for the lowest, because three had perished above him; a third for the second, because two had perished above him; a half for the third, because one had perished above him; and the whole for the uppermost. He told them that if they accepted, this was the [[Aqḍiyat al-Nabī|judgement]] between them; if not, they had no claim until they came to the Messenger of Allāh ﷺ. When they came to him and told him what ʿAlī had ruled, he said: "It is as he judged."[^s6.239]
 
 ## Disputes
 

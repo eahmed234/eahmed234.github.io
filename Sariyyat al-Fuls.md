@@ -45,7 +45,7 @@ In another account, Ḥātim's daughter was held in an enclosure at the door of 
 
 ## Who led the raid
 
-Against the account of ʿAlī's command, [[Ibn Saʿd]] states, where he treats the delegations, that the man who made the raid and took Ḥātim's daughter captive was [[Khālid b. al-Walīd]] ﵁.[^s6.218]
+Against the account of ʿAlī's command, [[Ibn Saʿd]] states, where he treats the [[ʿĀm al-Wufūd|delegations]], that the man who made the raid and took Ḥātim's daughter captive was [[Khālid b. al-Walīd]] ﵁.[^s6.218]
 
 ## References
 

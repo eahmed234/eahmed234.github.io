@@ -52,7 +52,7 @@ At [[Ghazwat al-Khandaq|al-Khandaq]], ʿAmr b. ʿAbd Wudd al-ʿĀmirī, one of t
 
 ## Al-Ḥudaybiyah
 
-[[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] ﵁ warned the Prophet ﷺ that he had left [[Kaʿb b. Luʾayy]] and ʿĀmir b. Luʾayy encamped at the plentiful waters of [[al-Ḥudaybiyah]], ready to fight him and bar him from the House.[^bukh2731] He named these two because all the Quraysh then in Makkah traced their descent to them.[^s5.73]
+[[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] ﵁ warned the Prophet ﷺ that he had left Kaʿb b. Luʾayy and ʿĀmir b. Luʾayy encamped at the plentiful waters of [[al-Ḥudaybiyah]], ready to fight him and bar him from the House.[^bukh2731] He named these two because all the Quraysh then in Makkah traced their descent to them.[^s5.73]
 
 Quraysh sent Suhayl, with Ḥuwayṭib b. ʿAbd al-ʿUzzā ﵁, a fellow clansman,[^s5.397] and Mikraz b. Ḥafṣ, to make the settlement, on condition that the Prophet ﷺ not enter Makkah that year.[^s5.52] Suhayl objected to "al-Raḥmān" at the head of the document and had "In Your name, O Allāh" written instead, and he had "Muḥammad b. ʿAbdullāh" written in place of the title of Messenger of Allāh. He also stipulated that any man of Quraysh who came to the Prophet ﷺ be sent back, even if he followed his religion.[^bukh2731]
 

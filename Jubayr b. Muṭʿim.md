@@ -61,13 +61,13 @@ Jubayr accepted Islam between [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and t
 
 At [[Ghazwat Ḥunayn|Ḥunayn]], while the fighting was going on and before the rout, Jubayr saw something like a black cloak come down from the sky until it fell among the people. When he looked, it was black ants spread about, filling the valley. He had no doubt that they were the angels, and nothing followed but the rout of the enemy.[^s5.327]
 
-Jubayr was travelling with the Prophet ﷺ on the return from [[Ḥunayn]] when the Bedouin pressed him with requests until they forced him against a *samurah* tree, which snatched away his cloak.[^bukh3148] The Prophet ﷺ said: "Give me my cloak. If I had as many camels and cattle as there are of these thorn trees, I would share them among you, and you would not find me a miser, a liar or a coward."[^bukh2821]
+Jubayr was travelling with the Prophet ﷺ on the return from [[Ḥunayn]] when the Bedouin pressed him with requests until they forced him against a *samurah* tree, which snatched away his cloak.[^bukh3148] The Prophet ﷺ said: "Give me my cloak. If I had as many camels and cattle as there are of these thorn trees, I would share them among you, and you would not find me [[Khuluq al-Nabī|a miser, a liar or a coward]]."[^bukh2821]
 
 Jubayr and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ went to the Prophet ﷺ and said that he had given to [[Banū al-Muṭṭalib]] and left them out, though both stood in the same relation to him. The Prophet ﷺ answered: "[[Banū Hāshim]] and Banū al-Muṭṭalib are but one thing." Jubayr said that the Prophet ﷺ gave no share to Banū ʿAbd Shams or Banū Nawfal.[^bukh3140]
 
 ## Narrations
 
-Among the Companions, Sulaymān b. Ṣurad and ʿAbd al-Raḥmān b. Azhar narrated from him.[^i1.571] Jubayr related that a woman asked the Prophet ﷺ for something and was told to come back. She asked what she should do if she did not find him, and he said: "If you do not find me, go to Abū Bakr."[^musl2386] He also reported that the Prophet ﷺ said: "There is no *ḥilf* (pact of alliance) in Islam; and whatever *ḥilf* there was in the Jāhiliyyah, Islam has only strengthened it."[^musl2530] Jubayr also described the Prophet ﷺ: the hair of his head was abundant and wavy,[^s2.15] his beard was full[^s2.34] and his voice was beautiful.[^s2.91]
+Among the Companions, Sulaymān b. Ṣurad and ʿAbd al-Raḥmān b. Azhar narrated from him.[^i1.571] Jubayr related that a woman asked the Prophet ﷺ for something and was told to come back. She asked what she should do if she did not find him, and he said: "If you do not find me, go to Abū Bakr."[^musl2386] He also reported that the Prophet ﷺ said: "There is no *ḥilf* (pact of alliance) in Islam; and whatever *ḥilf* there was in the Jāhiliyyah, Islam has only strengthened it."[^musl2530] Jubayr also [[Ṣifat al-Nabī|described the Prophet]] ﷺ: the hair of his head was abundant and wavy,[^s2.15] his beard was full[^s2.34] and his voice was beautiful.[^s2.91]
 
 ## Genealogy
 

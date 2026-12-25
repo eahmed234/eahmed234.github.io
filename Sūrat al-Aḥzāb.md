@@ -22,7 +22,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 373–392)"
 # Sūrat al-Aḥzāb (سورة الأحزاب)
 *The sūrah of the confederates: al-Khandaq, Banū Qurayẓah and the Prophet's ﷺ household*
 
-Sūrat al-Aḥzāb is a sūrah of the Qurʾān whose verses speak of the confederates of [[Ghazwat al-Khandaq|al-Khandaq]] and of those of the People of the Book who backed them.[^s4.386][^s5.3] The sūrah came down about [[Banū Qurayẓah]].[^s3.384] Other verses are tied to the ending of adoption, to the Prophet's ﷺ marriage to [[Zaynab bint Jaḥsh]] ﵂, to his wives and household, and to the screen (*ḥijāb*).[^bukh4782][^bukh4787][^bukh4785][^bukh4791]
+Sūrat al-Aḥzāb is a sūrah of the Qurʾān whose verses speak of the confederates of [[Ghazwat al-Khandaq|al-Khandaq]] and of those of the People of the Book who backed them.[^s4.386][^s5.3] The sūrah came down about [[Banū Qurayẓah]].[^s3.384] Other verses are tied to the ending of adoption, to the Prophet's ﷺ marriage to [[Zaynab bint Jaḥsh]] ﵂, to [[Bayt al-Nabī|his wives and household]], and to the screen (*ḥijāb*).[^bukh4782][^bukh4787][^bukh4785][^bukh4791]
 
 ## Adoption and guardianship
 
@@ -34,7 +34,7 @@ The Prophet ﷺ said that there was no believer to whom he was not the closest o
 
 Verses 9–25 of the sūrah came down about this campaign.[^s4.391] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that the words "When they came upon you from above and from below, and when the eyes swerved" (33:10) referred to the day of al-Khandaq.[^bukh4103][^musl3020] When the news reached the Muslims that Banū Qurayẓah had broken their pact, fear grew, and they feared for their children and women.[^s4.374]
 
-Hypocrisy then showed itself. Muʿattib b. Qushayr said that Muḥammad ﷺ used to promise them the treasures of Kisrā and Qayṣar, while now none of them could safely go out to relieve himself; this is the speech of "Allāh and His Messenger promised us nothing but delusion" (33:12). Others told the "people of Yathrib" to go back.[^s4.374][^s4.375] Some of the Banū Ḥārithah sent Aws b. Qayẓī to say that their houses were exposed and to ask leave to return to them. The Prophet ﷺ gave it, but [[Saʿd b. Muʿādh]] ﵁ asked him not to, and he sent them back.[^s4.375] [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ recalled that on a dark and windy night of the siege the hypocrites asked leave one after another, saying "our houses are exposed" when they were not (33:13), and each who asked was given it.[^s4.387]
+Hypocrisy then showed itself. Muʿattib b. Qushayr said that Muḥammad ﷺ used to promise them the treasures of Kisrā and Qayṣar, while now none of them could safely go out to relieve himself; this is the speech of "Allāh and His Messenger promised us nothing but delusion" (33:12). Others told the "people of Yathrib" to go back.[^s4.374][^s4.375] Some of the Banū Ḥārithah sent Aws b. Qayẓī to say that their houses were exposed and to ask leave to return to them. The Prophet ﷺ gave it, but [[Saʿd b. Muʿādh]] ﵁ asked him not to, and he sent them back.[^s4.375] [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ recalled that on a dark and windy night of the siege the [[al-Munāfiqūn|hypocrites]] asked leave one after another, saying "our houses are exposed" when they were not (33:13), and each who asked was given it.[^s4.387]
 
 As for the believers, Allāh had told them in [[Sūrat al-Baqarah]] (2:214) that they would be tried. When the trial struck them as they held out against the confederates, they said, "This is what Allāh and His Messenger promised us" (33:22).[^s4.373]
 

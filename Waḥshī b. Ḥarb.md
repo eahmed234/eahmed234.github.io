@@ -28,7 +28,7 @@ primary_source: "al-Iṣābah, no. 9129 (6:470)"
 # Waḥshī b. Ḥarb (وحشي بن حرب)
 *al-Ḥabashī, who killed Ḥamzah ﵁ at Uḥud*
 
-Waḥshī b. Ḥarb al-Ḥabashī (the Abyssinian) was the man who killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ on the day of [[Ghazwat Uḥud|Uḥud]]. He later accepted Islam and shared in the killing of Musaylimah.[^i6.470]
+Waḥshī b. Ḥarb al-Ḥabashī (the Abyssinian) was the man who killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ on the day of [[Ghazwat Uḥud|Uḥud]]. He later accepted Islam and shared in the killing of [[Musaylimah al-Kadhdhāb|Musaylimah]].[^i6.470]
 
 ## Name and status
 

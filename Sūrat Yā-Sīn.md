@@ -46,7 +46,7 @@ The Prophet ﷺ said, "[[Banū Salimah]], will you not count your footsteps?" Mu
 
 ## The man of Yā-Sīn
 
-ʿUrwah b. Masʿūd ﵁ was shot dead while calling his people to Islam. It is said that the Prophet ﷺ likened him among his people to the man of Yā-Sīn among his people.[^s6.296] (See [[Wafd Thaqīf]].)
+[[ʿUrwah b. Masʿūd al-Thaqafī|ʿUrwah b. Masʿūd]] ﵁ was shot dead while calling his people to Islam. It is said that the Prophet ﷺ likened him among his people to the man of Yā-Sīn among his people.[^s6.296] (See [[Wafd Thaqīf]].)
 
 ## References
 

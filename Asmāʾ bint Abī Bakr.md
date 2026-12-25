@@ -78,7 +78,7 @@ On the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], at al-ʿArj, she was sitting
 
 ## Narration
 
-Asmāʾ narrated a number of ḥadīths from the Prophet ﷺ, found in the two *Ṣaḥīḥ*s and the *Sunan* collections. Those who narrated from her include her sons ʿAbdullāh and ʿUrwah, her grandchildren, among them Fāṭimah bint al-Mundhir, her freedman ʿAbdullāh b. Kaysān, [[ʿAbdullāh b. ʿAbbās]], Ṣafiyyah bint Shaybah and Ibn Abī Mulaykah.[^i8.013] She is among the Companions from whom an account of [[al-Isrāʾ wal-Miʿrāj|the Night Journey]] is reported.[^s3.78] She also related how, when the Prophet ﷺ halted at [[Dhū Ṭuwā]] in the year of the Conquest, Abū Quḥāfah, who had lost his sight, had one of his youngest daughters lead him up Abū Qubays.[^i4.375]
+Asmāʾ narrated a number of ḥadīths from the Prophet ﷺ, found in the two *Ṣaḥīḥ*s and the *Sunan* collections. Those who narrated from her include her sons ʿAbdullāh and ʿUrwah, her grandchildren, among them Fāṭimah bint al-Mundhir, her freedman ʿAbdullāh b. Kaysān, [[ʿAbdullāh b. ʿAbbās]], Ṣafiyyah bint Shaybah and Ibn Abī Mulaykah.[^i8.013] She is among the Companions from whom an account of [[al-Isrāʾ wal-Miʿrāj|the Night Journey]] is reported.[^s3.78] She also related how, when the Prophet ﷺ halted at [[Dhū Ṭuwā]] in the year of the Conquest, Abū Quḥāfah, who had lost his sight, had one of his youngest daughters lead him up [[Jabal Abū Qubays|Abū Qubays]].[^i4.375]
 
 ## Later life and death
 

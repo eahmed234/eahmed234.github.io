@@ -40,7 +40,7 @@ The Muhājirūn told the Prophet ﷺ that they had never seen a people among who
 
 ### The pairs
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] names these pairs: Ḥamzah b. ʿAbd al-Muṭṭalib with Zayd b. Ḥārithah, Abū Bakr with Khārijah b. Zayd b. al-Ḥārith, ʿUmar with ʿItbān b. Mālik, al-Zubayr with Salamah b. Salāmah b. Waqsh, Ṭalḥah with [[Kaʿb b. Mālik]], and ʿAbd al-Raḥmān b. ʿAwf with [[Saʿd b. al-Rabīʿ]]. To the rest of his Companions the Prophet ﷺ said: "Pair off as brothers; and this is my brother", meaning ʿAlī.[^s3.363] Further pairs are reported from other authorities, some of them disputed (see below):
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] names these pairs: Ḥamzah b. ʿAbd al-Muṭṭalib with Zayd b. Ḥārithah, Abū Bakr with Khārijah b. Zayd b. al-Ḥārith, ʿUmar with [[ʿUtbān b. Mālik|ʿItbān b. Mālik]], al-Zubayr with Salamah b. Salāmah b. Waqsh, Ṭalḥah with [[Kaʿb b. Mālik]], and ʿAbd al-Raḥmān b. ʿAwf with [[Saʿd b. al-Rabīʿ]]. To the rest of his Companions the Prophet ﷺ said: "Pair off as brothers; and this is my brother", meaning ʿAlī.[^s3.363] Further pairs are reported from other authorities, some of them disputed (see below):
 
 | Muhājir | Paired with | Source |
 | :--- | :--- | :--- |

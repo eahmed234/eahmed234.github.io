@@ -24,7 +24,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:25
 
 *Of Banū Tamīm, among those whose hearts were to be won over*
 
-Al-Aqraʿ b. Ḥābis b. ʿIqāl b. Muḥammad b. Sufyān al-Tamīmī al-Mujāshiʿī was a Companion of the Prophet ﷺ, of [[Banū Tamīm]], who came with the delegation of his tribe.[^i1.252][^s6.287] He was among those whose hearts were to be won over (*al-muʾallafah qulūbuhum*), and his Islam became good.[^i1.252] He was present at the [[Fatḥ Makkah|conquest of Makkah]], at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i1.252] From the spoils of [[Ḥunayn]] the Prophet ﷺ gave him a hundred camels.[^bukh3150]
+Al-Aqraʿ b. Ḥābis b. ʿIqāl b. Muḥammad b. Sufyān al-Tamīmī al-Mujāshiʿī was a Companion of the Prophet ﷺ, of [[Banū Tamīm]], who came with the [[ʿĀm al-Wufūd|delegation]] of his tribe.[^i1.252][^s6.287] He was among those whose hearts were to be won over (*al-muʾallafah qulūbuhum*), and his Islam became good.[^i1.252] He was present at the [[Fatḥ Makkah|conquest of Makkah]], at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i1.252] From the spoils of [[Ḥunayn]] the Prophet ﷺ gave him a hundred camels.[^bukh3150]
 
 ## Name and standing before Islam
 
@@ -52,7 +52,7 @@ When [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ sent a piece of unrefined gold from 
 
 Al-Aqraʿ said to the Prophet ﷺ that those who had pledged allegiance to him from Aslam, [[Banū Ghifār|Ghifār]] and Muzaynah were only robbers of the pilgrims, and the narrator adds Juhaynah with some doubt. The Prophet ﷺ asked whether, if those tribes were better than Banū Tamīm, Banū ʿĀmir, Asad and [[Ghaṭafān]], the latter would have lost. Al-Aqraʿ said yes, and the Prophet ﷺ swore that the former were indeed better than they.[^bukh3516][^musl2522]
 
-Once al-Aqraʿ was sitting with the Prophet ﷺ when he kissed [[al-Ḥasan b. ʿAlī|al-Ḥasan b. ʿAlī]] ﵄. Al-Aqraʿ remarked that he had ten children and had never kissed any of them, and the Prophet ﷺ looked at him and said, "Whoever shows no mercy is shown none."[^bukh5997][^musl2318]
+Once al-Aqraʿ was sitting with the Prophet ﷺ when he kissed [[al-Ḥasan b. ʿAlī|al-Ḥasan b. ʿAlī]] ﵄. Al-Aqraʿ remarked that he had ten children and had never kissed any of them, and the Prophet ﷺ looked at him and said, "Whoever [[Khuluq al-Nabī|shows no mercy]] is shown none."[^bukh5997][^musl2318]
 
 He and ʿUyaynah came in while the Prophet ﷺ was being cupped, and one of the two asked what it was; the Prophet ﷺ said that it was cupping, the best treatment they had.[^s12.146] The two also asked him for something, and he told [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ to write it for them, sealed it and had it given to them. Al-Aqraʿ then asked whether he was to carry a sheet without knowing what was in it, like the sheet of al-Mutalammis; in another version it was ʿUyaynah who said this.[^s11.391] Al-Aqraʿ was one of the witnesses to the document the Prophet ﷺ gave the [[Wafd Najrān|people of Najrān]].[^s6.420]
 

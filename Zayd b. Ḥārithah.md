@@ -97,7 +97,7 @@ Zayd came to the Prophet ﷺ with a complaint, and the Prophet ﷺ told him, "Fe
 
 At [[Sariyyat al-Qaradah|al-Qaradah]], in Jumādā al-Ākhirah 3 AH, he led a hundred riders who took a caravan, while its leading men escaped.[^s6.32] Against [[Banū Sulaym]] at al-Jamūm, in Rabīʿ al-Ākhir 6 AH, he returned with camels, sheep and captives.[^s6.82]
 
-At al-ʿĪṣ, with a hundred and seventy riders, he took a caravan with much silver belonging to [[Ṣafwān b. Umayyah]], and prisoners, among them Abū al-ʿĀṣ b. al-Rabīʿ. Al-Zuhrī, followed by Ibn ʿUqbah, held that the caravan was taken not by this force but by [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁, Abū Jandal and their companions on the sea coast.[^s6.83]
+At al-ʿĪṣ, with a hundred and seventy riders, he took a caravan with much silver belonging to [[Ṣafwān b. Umayyah]], and prisoners, among them Abū al-ʿĀṣ b. al-Rabīʿ. Al-Zuhrī, followed by Ibn ʿUqbah, held that the caravan was taken not by this force but by [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁, [[Abū Jandal b. Suhayl|Abū Jandal]] and their companions on the sea coast.[^s6.83]
 
 At al-Ṭaraf, in Jumādā al-Ākhirah 6 AH, he went with fifteen men against Banū Thaʿlabah and returned after four nights with twenty camels, having met no fighting.[^s6.87][^s4.14]
 

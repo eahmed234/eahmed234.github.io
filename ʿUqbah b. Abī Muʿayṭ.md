@@ -67,7 +67,7 @@ When men of Quraysh were reluctant to march to Badr, [[Abū Jahl (ʿAmr b. Hish�
 
 The Messenger of Allāh ﷺ set out for Madīnah with the captives, ʿUqbah among them,[^s4.62] and on reaching ʿIrq al-Ẓubyah he ordered him killed. ʿUqbah asked: "Muḥammad, who is there for the children?" He answered: "The Fire." ʿUqbah asked whether he alone of Quraysh was to be killed as a bound captive, and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said: "An arrow has twanged that is not one of them."[^s4.64] He was thus put to death in the manner of which the Prophet ﷺ had warned him.[^s4.64]
 
-His killing has been explained as no exception to ʿĀʾishah's ﵂ saying that the Prophet ﷺ did not take revenge for himself: he was among those who harmed him and also violated the sanctities of Allāh.[^s7.15]
+His killing has been explained as no exception to ʿĀʾishah's ﵂ saying that the Prophet ﷺ did not [[Khuluq al-Nabī|take revenge for himself]]: he was among those who harmed him and also violated the sanctities of Allāh.[^s7.15]
 
 ## Differences in the reports
 

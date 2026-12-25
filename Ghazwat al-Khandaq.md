@@ -81,7 +81,7 @@ Boys dug too. When the fighting drew near those not of age were sent to the fort
 
 ## The rock and the feast
 
-The diggers struck a white rock that broke their picks.[^s4.367] "I am coming down," said the Prophet ﷺ, and he stood up with a stone tied to his stomach; for three days they had tasted no food. He took the pick and struck, and it turned to loose sand.[^bukh4101]
+The diggers struck a white rock that broke their picks.[^s4.367] "I am coming down," said the Prophet ﷺ, and he stood up with [[Khuluq al-Nabī|a stone tied to his stomach]]; for three days they had tasted no food. He took the pick and struck, and it turned to loose sand.[^bukh4101]
 
 In other reports he struck three times, and a third of the rock broke off at each blow, with a flash that lit up Madīnah between its lava fields. At the first he said that he had been given the keys of Yemen, and could see the gates of Ṣanʿāʾ. At the second it was the keys of Syria and its red palaces, and at the third those of Persia, the palaces of al-Ḥīrah and the cities of Chosroes. "All this I have seen," Salmān used to say. The hypocrites scoffed, and of them it was revealed: *"And when the hypocrites and those in whose hearts is sickness said: Allāh and His Messenger promised us nothing but delusion"* (al-Aḥzāb 33:12).[^s4.368]
 

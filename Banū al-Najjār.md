@@ -75,7 +75,7 @@ In the covenant that the Prophet ﷺ wrote between the [[al-Muhājirūn|Muhājir
 
 The Prophet ﷺ said: "The best of the houses of the Anṣār are Banū al-Najjār, then [[Banū ʿAbd al-Ashhal]], then Banū al-Ḥārith b. al-Khazraj, then [[Banū Sāʿidah]]; and in all the houses of the Anṣār there is good."[^bukh3789] On the way back from [[Ghazwat Tabūk|Tabūk]], on seeing Uḥud, he named Banū al-Najjār as the best of the households of the Anṣār.[^s5.469] On the day of Tabūk the banner of Banū al-Najjār was at first with ʿUmārah b. Ḥazm; the Prophet ﷺ took it from him and gave it to [[Zayd b. Thābit]] ﵁, saying that the Qurʾān was given precedence.[^i2.490]
 
-The delegation of [[Wafd Banī Ḥanīfah|Banū Ḥanīfah]] was lodged in the house of a woman of the clan, Ramlah bint al-Ḥadath, whose house was among [[Banū Qurayẓah]].[^s6.326][^s6.328]
+The [[ʿĀm al-Wufūd|delegation]] of [[Wafd Banī Ḥanīfah|Banū Ḥanīfah]] was lodged in the house of a woman of the clan, Ramlah bint al-Ḥadath, whose house was among [[Banū Qurayẓah]].[^s6.326][^s6.328]
 
 ## Members
 

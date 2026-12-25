@@ -66,7 +66,7 @@ When he later gave men of [[Quraysh]] a hundred camels each from the spoils of H
 
 ## Their standing
 
-The Prophet ﷺ said that only a believer loves the Anṣār and only a hypocrite hates them; whoever loves them, Allāh loves him, and whoever hates them, Allāh hates him.[^bukh3783] Love of them is a sign of faith.[^bukh3784] Seeing women and children of theirs coming, he told them that they were among the dearest of people to him,[^bukh3785][^musl2508] and he prayed for forgiveness for the Anṣār, their sons and their sons' sons.[^musl2506] Of the man of the Anṣār and his wife who went hungry to feed the Prophet's ﷺ guest, the verse came down, "they prefer others over themselves even though they are in need" ([[Sūrat al-Ḥashr|al-Ḥashr]] 59:9).[^bukh3798]
+The Prophet ﷺ said that only a believer loves the Anṣār and only a [[al-Munāfiqūn|hypocrite]] hates them; whoever loves them, Allāh loves him, and whoever hates them, Allāh hates him.[^bukh3783] Love of them is a sign of faith.[^bukh3784] Seeing women and children of theirs coming, he told them that they were among the dearest of people to him,[^bukh3785][^musl2508] and he prayed for forgiveness for the Anṣār, their sons and their sons' sons.[^musl2506] Of the man of the Anṣār and his wife who went hungry to feed the Prophet's ﷺ guest, the verse came down, "they prefer others over themselves even though they are in need" ([[Sūrat al-Ḥashr|al-Ḥashr]] 59:9).[^bukh3798]
 
 The Prophet ﷺ named as the best of the clans of the Anṣār Banū al-Najjār, then [[Banū ʿAbd al-Ashhal]], then Banū al-Ḥārith, then [[Banū Sāʿidah]], and said that there was good in all of them.[^bukh3789]
 

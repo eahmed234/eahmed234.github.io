@@ -50,7 +50,7 @@ It is reported that Abū Jahl b. Hishām told the Prophet ﷺ to leave off revil
 The Jews came to the Prophet ﷺ and asked: "Do we eat what we have killed and not eat what Allāh has killed?" Allāh then sent down "Do not eat of that over which Allāh's name has not been mentioned".[^s9.308]
 
 ### The idol of Khawlān (verse 136)
-Al-Adīm, a clan of Khawlān, had an idol called ʿAmm Anas, to which they gave a share of their livestock and crops, divided between it and Allāh as they claimed; "And they assign to Allāh a share of the crops and cattle He created" came down about this.[^s2.178] When the delegation of Khawlān described the practice to the Prophet ﷺ, he told them that Allāh had sent this down to him.[^s6.332]
+Al-Adīm, a clan of Khawlān, had an idol called ʿAmm Anas, to which they gave a share of their livestock and crops, divided between it and Allāh as they claimed; "And they assign to Allāh a share of the crops and cattle He created" came down about this.[^s2.178] When the [[ʿĀm al-Wufūd|delegation]] of Khawlān described the practice to the Prophet ﷺ, he told them that Allāh had sent this down to him.[^s6.332]
 
 ## Verses explained by the Prophet ﷺ
 

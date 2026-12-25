@@ -68,7 +68,7 @@ In Rajab of 9 AH, as the Prophet ﷺ was returning from [[Ghazwat Tabūk|Tabūk]
 
 ## Narration
 
-He has ḥadīths, and his children Jaʿfar, ʿAbdullāh and al-Faḍl, among others, narrated from him.[^i4.496] Jaʿfar related from him that he saw the Prophet ﷺ wipe over his leather socks.[^bukh204] He also related that he saw the Prophet ﷺ cutting from a shoulder of mutton and eating; when called to the prayer, the Prophet put down the knife and prayed without performing ablution.[^bukh208][^musl355]
+He has ḥadīths, and his children Jaʿfar, ʿAbdullāh and al-Faḍl, among others, narrated from him.[^i4.496] Jaʿfar related from him that he saw the Prophet ﷺ wipe over his leather socks.[^bukh204] He also related that he saw the Prophet ﷺ cutting from a [[Ṭaʿām al-Nabī|shoulder of mutton]] and eating; when called to the prayer, the Prophet put down the knife and prayed without performing ablution.[^bukh208][^musl355]
 
 ## Death
 

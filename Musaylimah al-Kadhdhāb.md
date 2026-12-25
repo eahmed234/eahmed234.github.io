@@ -38,7 +38,7 @@ What the Prophet ﷺ had been shown was told by [[Abū Hurayrah]] ﵁. While asl
 
 ## Claim to prophethood
 
-In the account that an old man of Banū Ḥanīfah gave Ibn Isḥāq, the delegation had left Musaylimah guarding its baggage, and the Prophet ﷺ, told of this, said: "He is not the worst of you in position." On returning to al-Yamāmah, Musaylimah apostatised, claimed to be a prophet and said that he had been made a partner with the Prophet ﷺ in the affair, pointing to those words as proof. He composed rhymed prose in imitation of the Qurʾān, lifted the prayer from his followers and made wine and fornication lawful to them, while still testifying that the Messenger of Allāh ﷺ was a prophet; and Banū Ḥanīfah agreed with him in this.[^s6.326] He also laid down that once a son was born to a man, women were forbidden to him unless that son died.[^b9.459]
+In the account that an old man of Banū Ḥanīfah gave Ibn Isḥāq, the [[ʿĀm al-Wufūd|delegation]] had left Musaylimah guarding its baggage, and the Prophet ﷺ, told of this, said: "He is not the worst of you in position." On returning to al-Yamāmah, Musaylimah apostatised, claimed to be a prophet and said that he had been made a partner with the Prophet ﷺ in the affair, pointing to those words as proof. He composed rhymed prose in imitation of the Qurʾān, lifted the prayer from his followers and made wine and fornication lawful to them, while still testifying that the Messenger of Allāh ﷺ was a prophet; and Banū Ḥanīfah agreed with him in this.[^s6.326] He also laid down that once a son was born to a man, women were forbidden to him unless that son died.[^b9.459]
 
 ## Letters and envoys
 

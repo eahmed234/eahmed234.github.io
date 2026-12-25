@@ -74,7 +74,7 @@ On the same day the Prophet ﷺ asked her whether she had any food. She had only
 
 Umm Hāniʾ related ḥadīths from the Prophet ﷺ that are found in the Six Books and elsewhere. Those who narrated from her include her son Jaʿdah, his son Yaḥyā, her grandson Hārūn, her *mawlās* Abū Murrah and Abū Ṣāliḥ, her cousin [[ʿAbdullāh b. ʿAbbās]] ﵄, ʿAbd al-Raḥmān b. Abī Laylā, Mujāhid and ʿUrwah.[^i8.486]
 
-She described the Prophet ﷺ as having his hair in four plaits when he came,[^s2.16] and said that she used to hear his recitation in the depth of the night while she was on her bower.[^s2.91] Among the other reports from her:
+She [[Ṣifat al-Nabī|described the Prophet]] ﷺ as having his hair in four plaits when he came,[^s2.16] and said that she used to hear his recitation in the depth of the night while she was on her bower.[^s2.91] Among the other reports from her:
 
 - The Prophet ﷺ passed [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ and his family while they were being tormented and said: "Patience, family of Yāsir, for your appointed place is Paradise."[^s2.360]
 - [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ freed [[Bilāl b. Rabāḥ|Bilāl]] ﵁ and six others with him, among them [[Umm ʿUnays|Umm ʿUbays]] ﵂.[^i8.434]

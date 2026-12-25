@@ -65,7 +65,7 @@ Thumāmah went to al-Yamāmah and stopped anything being carried from it to Makk
 
 ## Differences in the reports
 
-**The capture.** The report of [[Abū Hurayrah]] ﵁ has horsemen sent towards Najd bring Thumāmah in,[^bukh4372][^musl1764] and al-Balādhurī and al-Ḥākim state that he was taken on this expedition, in al-Muḥarram of 6 AH.[^s6.71] According to [[Ibn Isḥāq]], as al-Bayhaqī transmits from him, Thumāmah had earlier come to the Prophet ﷺ as the envoy of Musaylimah, meaning to assassinate him, and the Prophet ﷺ prayed to be given power over him; he later entered Madīnah as a polytheist making the ʿumrah, lost his way there and was seized.[^s6.71]
+**The capture.** The report of [[Abū Hurayrah]] ﵁ has horsemen sent towards Najd bring Thumāmah in,[^bukh4372][^musl1764] and al-Balādhurī and al-Ḥākim state that he was taken on this expedition, in al-Muḥarram of 6 AH.[^s6.71] According to [[Ibn Isḥāq]], as al-Bayhaqī transmits from him, Thumāmah had earlier come to the Prophet ﷺ as the envoy of [[Musaylimah al-Kadhdhāb|Musaylimah]], meaning to assassinate him, and the Prophet ﷺ prayed to be given power over him; he later entered Madīnah as a polytheist making the ʿumrah, lost his way there and was seized.[^s6.71]
 
 **His words.** The sound reading of his answer is *dhā damin*, one whose killing would give satisfaction and whose killer would have his revenge. Some narrate *dhā dhimmin*, one who enjoys protection among his people; al-Qāḍī ʿIyāḍ judged the first sounder, since it would not have been lawful to kill a man under protection.[^s6.75] The answer has also been explained as meaning one from whom blood is due, so that no blame falls on whoever kills him.[^musl1764b]
 

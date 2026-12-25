@@ -28,7 +28,7 @@ primary_source: "*al-Iṣābah*, no. 5457 (4:373–374); *Subul al-Hudā*, 6:296
 # ʿUthmān b. Abī al-ʿĀṣ (عثمان بن أبي العاص)
 *The youngest of Thaqīf's delegates, governor of al-Ṭāʾif, who held his people back from apostasy*
 
-ʿUthmān b. Abī al-ʿĀṣ b. Bishr b. ʿAbd Duhmān b. ʿAbdullāh b. Hammām al-Thaqafī ﵁, Abū ʿAbdullāh, was a Companion who accepted Islam in the delegation of [[Banū Thaqīf|Thaqīf]]. The Prophet ﷺ made him governor of [[al-Ṭāʾif]], and after the Prophet's death he held Thaqīf back from apostasy. He later settled in al-Baṣrah and died there.[^i4.373][^i4.374]
+ʿUthmān b. Abī al-ʿĀṣ b. Bishr b. ʿAbd Duhmān b. ʿAbdullāh b. Hammām al-Thaqafī ﵁, Abū ʿAbdullāh, was a Companion who accepted Islam in the [[ʿĀm al-Wufūd|delegation]] of [[Banū Thaqīf|Thaqīf]]. The Prophet ﷺ made him governor of [[al-Ṭāʾif]], and after the Prophet's death he held Thaqīf back from apostasy. He later settled in al-Baṣrah and died there.[^i4.373][^i4.374]
 
 ## Family
 
@@ -46,7 +46,7 @@ When an old man of Thaqīf, in whom some polytheism remained, said that the fate
 
 ## What the Prophet ﷺ taught him
 
-The Prophet ﷺ told him to lead his people in prayer. ʿUthmān said that he found something within himself. The Prophet ﷺ had him come near and sit before him, put his palm on his chest and then between his shoulders, and told him again to lead his people. He added that whoever leads a people in prayer should make it light, for among them are the old, the sick, the weak and those with a need, while one who prays alone may pray as he likes.[^musl468] ʿUthmān said that the last instruction the Messenger of Allāh ﷺ gave him was to make the prayer light when he led a people.[^musl468]
+The Prophet ﷺ told him to lead his people in prayer. ʿUthmān said that he found something within himself. The Prophet ﷺ had him come near and sit before him, put his palm on his chest and then between his shoulders, and told him again to lead his people. He added that whoever [[Ṣalāt al-Nabī|leads a people in prayer]] should make it light, for among them are the old, the sick, the weak and those with a need, while one who prays alone may pray as he likes.[^musl468] ʿUthmān said that the last instruction the Messenger of Allāh ﷺ gave him was to make the prayer light when he led a people.[^musl468]
 
 He complained that Satan came between him and his prayer and recitation, confusing him. The Prophet ﷺ said: "That is a devil called Khanzab. When you sense him, seek refuge in Allāh from him and spit to your left three times." ʿUthmān did so, and Allāh took it away from him.[^musl2203] In another report he said that the Qurʾān kept slipping from him; the Prophet ﷺ put his hand on his chest and said, "Satan, leave the chest of ʿUthmān," and after that he forgot nothing that he wished to memorise.[^s6.299]
 

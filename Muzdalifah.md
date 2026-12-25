@@ -25,7 +25,7 @@ key_landmarks:
 # Muzdalifah (مزدلفة)
 *Also called Jamʿ*
 
-**Muzdalifah**, also called Jamʿ, is a station of the pilgrimage between [[ʿArafāt|ʿArafah]] and [[Minā]], inside the Ḥaram.[^s1.163][^s8.474] There, in the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], the Prophet ﷺ joined the sunset and night prayers, spent the night, and stood in supplication at al-Mashʿar al-Ḥarām after the dawn prayer before moving on to Minā.[^musl1218]
+**Muzdalifah**, also called Jamʿ, is a station of the pilgrimage between [[ʿArafāt|ʿArafah]] and [[Minā]], inside the Ḥaram.[^s1.163][^s8.474] There, in the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], the Prophet ﷺ [[Safar al-Nabī|joined the sunset and night prayers]], spent the night, and stood in supplication at al-Mashʿar al-Ḥarām after the dawn prayer before moving on to Minā.[^musl1218]
 
 ## Place and names
 

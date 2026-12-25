@@ -74,7 +74,7 @@ He did not cease making the *talbiyah* until he touched the corner with his staf
 
 ## The House and the saʿy
 
-When he finished his ṭawāf he entered the House and stayed in it until [[Bilāl b. Rabāḥ]] ﵁, whom he had ordered to do so, gave the dawn call to prayer from the roof of the Kaʿbah.[^s5.193c] [[ʿIkrimah b. Abī Jahl]] said that Allāh had honoured Abū al-Ḥakam in that he did not hear "this slave" say what he said; [[Ṣafwān b. Umayyah]] thanked Allāh for taking his father before he saw it; Khālid b. Asīd said the same of his own father, "when Bilāl, son of Umm Bilāl, stands braying above the Kaʿbah"; and [[Suhayl b. ʿAmr]] and the men with him covered their faces. ʿIkrimah, Ṣafwān, Khālid and Suhayl each became a Muslim afterwards.[^s5.193]
+When he finished his ṭawāf he entered the House and stayed in it until [[Bilāl b. Rabāḥ]] ﵁, whom he had ordered to do so, gave the dawn [[al-Adhān|call to prayer]] from the roof of the Kaʿbah.[^s5.193c] [[ʿIkrimah b. Abī Jahl]] said that Allāh had honoured Abū al-Ḥakam in that he did not hear "this slave" say what he said; [[Ṣafwān b. Umayyah]] thanked Allāh for taking his father before he saw it; Khālid b. Asīd said the same of his own father, "when Bilāl, son of Umm Bilāl, stands braying above the Kaʿbah"; and [[Suhayl b. ʿAmr]] and the men with him covered their faces. ʿIkrimah, Ṣafwān, Khālid and Suhayl each became a Muslim afterwards.[^s5.193]
 
 This is disputed. Ibn Abī Awfā, asked whether the Messenger of Allāh ﷺ entered the Kaʿbah in the *qaḍiyyah*, said: "No." And a report of Muḥammad b. ʿUmar from Dāwūd b. al-Ḥuṣayn says that he did not enter it: he sent to them and they refused, saying it was not in his stipulation.[^s5.193]
 

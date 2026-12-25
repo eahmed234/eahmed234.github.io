@@ -71,7 +71,7 @@ He left five camels, a flock of sheep and [[Umm Ayman]] ﵂, and the Prophet ﷺ
 
 ## The birth
 
-[[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ reported that the Prophet ﷺ was asked about fasting on Monday, and said:
+[[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ reported that the Prophet ﷺ was asked about [[Ṣawm al-Nabī|fasting]] on Monday, and said:
 
 > «ذاك يوم ولدت فيه. ويوم بعثت (أو أنزل علي فيه)»
 > *"That is a day on which I was born, and a day on which I was sent (or: on which it was sent down to me)."*[^musl1162]

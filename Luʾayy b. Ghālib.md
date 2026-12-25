@@ -52,7 +52,7 @@ At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Budayl b. Warqāʾ al-Khuzā�
 
 A verse on the burning of the palms of [[Banū al-Naḍīr]] speaks of "the chiefs of Banū Luʾayy",[^bukh4032] that is, of Quraysh.[^s4.331] In the *Ṣaḥīḥ* of [[al-Bukhārī]] the verse is by [[Ḥassān b. Thābit]] ﵁;[^bukh4032] Abū ʿAmr al-Shaybānī attributed it to [[Abū Sufyān b. al-Ḥārith]], but the attribution in the *Ṣaḥīḥ* has been judged the sounder.[^s4.331]
 
-When the delegation of Banū Murrah came to the Prophet ﷺ in 9 AH, after his return from [[Ghazwat Tabūk|Tabūk]], they told him that they were his people and clan, being of the sons of Luʾayy b. Ghālib.[^s6.410]
+When the [[ʿĀm al-Wufūd|delegation]] of Banū Murrah came to the Prophet ﷺ in 9 AH, after his return from [[Ghazwat Tabūk|Tabūk]], they told him that they were his people and clan, being of the sons of Luʾayy b. Ghālib.[^s6.410]
 
 ## His well and his saying
 Before [[Quṣayy b. Kilāb|Quṣayy]], the sources of Quraysh's drinking water included a well that Luʾayy had dug outside Makkah.[^s1.275]

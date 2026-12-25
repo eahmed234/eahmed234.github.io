@@ -57,7 +57,7 @@ On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] al-Mughīr
 
 ### Tabūk
 
-He took part with the Prophet ﷺ in the [[Ghazwat Tabūk|campaign of Tabūk]]. Before the dawn prayer the Prophet ﷺ went out to relieve himself, and al-Mughīrah carried a vessel of water and poured it for his ablution. When they returned, the people had put [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ forward to lead them, and the Prophet ﷺ prayed the last *rakʿah* behind him and then completed his prayer.[^musl274] Al-Mughīrah also related that on a journey he bent to take off the Prophet's ﷺ leather socks, and was told to leave them, since he had put them on in a state of purity; the Prophet ﷺ then wiped over them.[^bukh206]
+He took part with the Prophet ﷺ in the [[Ghazwat Tabūk|campaign of Tabūk]]. Before the dawn prayer the Prophet ﷺ went out to relieve himself, and al-Mughīrah carried a vessel of water and poured it for his ablution. When they returned, the people had put [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ forward to lead them, and the Prophet ﷺ prayed the last *rakʿah* behind him and then completed his prayer.[^musl274] Al-Mughīrah also related that [[Safar al-Nabī|on a journey]] he bent to take off the Prophet's ﷺ [[Libās al-Nabī|leather socks]], and was told to leave them, since he had put them on in a state of purity; the Prophet ﷺ then wiped over them.[^bukh206]
 
 ### Scribe and questioner
 
@@ -67,7 +67,7 @@ When he came to Najrān he was asked how the Qurʾān could say "O sister of Hā
 
 ### The demolition of al-Lāt
 
-When al-Mughīrah found the delegation of [[Wafd Thaqīf|Thaqīf]] approaching [[al-Madīnah al-Munawwarah|Madīnah]], he ran to give the Prophet ﷺ the good news. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ met him and adjured him to let him be the one to bring it.[^s6.296] Thaqīf asked to be excused from demolishing their idol with their own hands, and the Prophet ﷺ said that he would send Abū Sufyān and al-Mughīrah to demolish it.[^s6.226]
+When al-Mughīrah found the [[ʿĀm al-Wufūd|delegation]] of [[Wafd Thaqīf|Thaqīf]] approaching [[al-Madīnah al-Munawwarah|Madīnah]], he ran to give the Prophet ﷺ the good news. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ met him and adjured him to let him be the one to bring it.[^s6.296] Thaqīf asked to be excused from demolishing their idol with their own hands, and the Prophet ﷺ said that he would send Abū Sufyān and al-Mughīrah to demolish it.[^s6.226]
 
 Near al-Ṭāʾif Abū Sufyān stayed behind at his property, and al-Mughīrah went in with ten-odd men. He told his companions that he would make them laugh at Thaqīf. He stood with a pickaxe while his kinsmen, the Banū Muʿattib, stood armed to shield him, for fear that he would be struck down as ʿUrwah had been.[^s6.226] After a blow with an axe he fell down senseless, kicking with his legs. The people of al-Ṭāʾif raised a single shout and rejoiced to see him fallen, saying that the idol would indeed defend itself.[^s6.226][^s6.227] He then leapt up, rebuked them, broke down the door and, with the men, levelled the building stone by stone. He dug up its foundation, and its ornaments, coverings, perfume, gold and silver were taken and brought to the Prophet ﷺ.[^s6.227]
 

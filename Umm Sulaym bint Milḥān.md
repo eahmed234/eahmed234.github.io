@@ -18,7 +18,7 @@ kunya: "Umm Sulaym"
 nisbah: "al-Anṣāriyyah"
 father: "Milḥān b. Khālid"
 spouses:
-  - "[[Mālik b. al-Naḍr]]"
+  - "Mālik b. al-Naḍr"
   - "[[Abū Ṭalḥah al-Anṣārī]]"
 children:
   - "[[Anas b. Mālik]]"
@@ -46,7 +46,7 @@ Her full name is given as Umm Sulaym bint Milḥān b. Khālid b. Zayd b. Ḥar�
 
 ## Islam and marriages
 
-In the Jāhiliyyah she married [[Mālik b. al-Naḍr]] and bore him Anas. She accepted Islam among the first of the Anṣār to do so. Mālik was angered, went to al-Shām and died there.[^i8.409] She used to say that she would not marry until Anas was grown, sat in gatherings and could say: "May Allāh reward my mother well; she took good care of me."[^i8.409]
+In the Jāhiliyyah she married Mālik b. al-Naḍr and bore him Anas. She accepted Islam among the first of the Anṣār to do so. Mālik was angered, went to al-Shām and died there.[^i8.409] She used to say that she would not marry until Anas was grown, sat in gatherings and could say: "May Allāh reward my mother well; she took good care of me."[^i8.409]
 
 Abū Ṭalḥah proposed to her before he had accepted Islam. She told him that a man like him was not turned away, but that he was an unbeliever and she a Muslim, and so he was not lawful for her.[^i2.502] She asked whether he did not know that the god he worshipped had grown out of the earth, and whether he was not ashamed to worship a tree, and said that if he accepted Islam she wanted no other dower. He took time to consider, then returned and pronounced the testimony of faith, and she said: "Anas, give Abū Ṭalḥah in marriage."[^i8.409] In another report he told her that Anas had now sat in gatherings and spoken, and he married her.[^i8.409]
 
@@ -54,13 +54,13 @@ Abū Ṭalḥah proposed to her before he had accepted Islam. She told him that 
 
 When the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]] she said to him: "Messenger of Allāh, this is Anas, to serve you." Anas was then ten years old, and he served the Prophet ﷺ from that time until the Prophet's death.[^i8.410] She asked him to pray for her son, and he said: "O Allāh, make his wealth and his children many, and bless him in what You have given him."[^bukh6334][^musl2480] Once, when Anas came home late from an errand for the Prophet ﷺ and said that it was a secret, she told him not to tell anyone the secret of the Messenger of Allāh ﷺ.[^musl2482] She had also given the Prophet ﷺ some date palms, which he gave to [[Umm Ayman]] ﵂.[^bukh2630]
 
-The Prophet ﷺ did not enter any house in Madīnah other than his wives' except hers. Asked about this, he said: "I have compassion for her; her brother was killed with me."[^bukh2844][^musl2455] In another report he said that her brother and her father had been killed with him.[^i8.409] When he visited her she would offer him something she had made for him.[^i8.409] He used to take his midday rest at her home on a leather mat that she spread for him. He sweated much, and she would gather his sweat into flasks and mix it with her perfume. When he woke and asked what she was doing, she said: "This is your sweat; we put it in our perfume, and it is the sweetest of perfume."[^musl2331][^musl2332] In another narration she said that they hoped for its blessing for their children, and he said: "You are right."[^musl2331] She also gathered his hair; Anas asked at his death that some of the perfume made from these be put in his burial spices.[^bukh6281] When the Prophet ﷺ drank standing from a waterskin hanging in her house, she cut off its mouth and kept it,[^s7.233] in hope of its blessing or so that the place his mouth had touched should not be put to common use.[^s7.235] He prayed in her house, with Anas and an orphan behind him and Umm Sulaym behind them.[^bukh727][^bukh871] He also lodged [[Māriyah al-Qibṭiyyah]] ﵂ with Umm Sulaym, and put Islam before Māriyah, who accepted it.[^s11.21]
+The Prophet ﷺ did not enter any house in Madīnah other than his wives' except hers. Asked about this, he said: "I have compassion for her; her brother was killed with me."[^bukh2844][^musl2455] In another report he said that her brother and her father had been killed with him.[^i8.409] When he visited her she would offer him something she had made for him.[^i8.409] He used to take his midday rest at her home on a leather mat that she spread for him. He sweated much, and she would gather [[Ṣifat al-Nabī|his sweat]] into flasks and mix it with her perfume. When he woke and asked what she was doing, she said: "This is your sweat; we put it in our perfume, and it is the sweetest of perfume."[^musl2331][^musl2332] In another narration she said that they hoped for its blessing for their children, and he said: "You are right."[^musl2331] She also gathered his hair; Anas asked at his death that some of the perfume made from these be put in his burial spices.[^bukh6281] When the Prophet ﷺ [[Ṭaʿām al-Nabī|drank standing]] from a waterskin hanging in her house, she cut off its mouth and kept it,[^s7.233] in hope of its blessing or so that the place his mouth had touched should not be put to common use.[^s7.235] He prayed in her house, with Anas and an orphan behind him and Umm Sulaym behind them.[^bukh727][^bukh871] He also lodged [[Māriyah al-Qibṭiyyah]] ﵂ with Umm Sulaym, and put Islam before Māriyah, who accepted it.[^s11.21]
 
 At [[Minā]], during the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], the hair shaved from the left side of his head was given, in one narration, to Umm Sulaym; in others it was given to Abū Ṭalḥah.[^musl1305][^s8.478] [[al-Ṣāliḥī]] sees no conflict, since she was his wife.[^s8.478]
 
 ## Sons by Abū Ṭalḥah
 
-One son of hers by Abū Ṭalḥah had the kunyah Abū ʿUmayr. The Prophet ﷺ used to joke with him, and on finding him sad at the death of the little bird he played with, said: "Abū ʿUmayr, what did the little *nughayr* do?"[^s7.116]
+One son of hers by Abū Ṭalḥah had the kunyah Abū ʿUmayr. The Prophet ﷺ used to [[Khuluq al-Nabī|joke with him]], and on finding him sad at the death of the little bird he played with, said: "Abū ʿUmayr, what did the little *nughayr* do?"[^s7.116]
 
 A son of theirs fell ill and died while Abū Ṭalḥah was out. She told her family not to tell him before she did.[^musl2144] When he asked after the boy, she said that he was calmer than he had been. She gave him supper and beautified herself for him, and he lay with her.[^bukh5470][^musl2144] Then she asked him whether people who had lent something to a household could be refused when they asked for it back. He said they could not, and she said: "Then seek your reward with Allāh for your son." Abū Ṭalḥah was angry and went to the Prophet ﷺ, who said: "May Allāh bless you both in what passed of your night."[^musl2144]
 
@@ -76,7 +76,7 @@ At [[Ghazwat Ḥunayn|Ḥunayn]] she was among the women of the Anṣār who sto
 
 ## Food and its blessing
 
-Abū Ṭalḥah once told her that the Prophet's ﷺ voice sounded weak to him and that he recognised hunger in it. She wrapped some barley loaves and sent Anas with them. The Prophet ﷺ came with those who were with him, and when Abū Ṭalḥah said that they had nothing to feed them, she answered: "Allāh and His Messenger know best." The bread was crumbled, she squeezed a skin of clarified butter over it, the Prophet ﷺ said over it what Allāh willed, and seventy or eighty men ate their fill, ten at a time.[^bukh3578][^musl2040]
+Abū Ṭalḥah once told her that the Prophet's ﷺ voice sounded weak to him and that he recognised hunger in it. She wrapped some barley loaves and sent Anas with them. The Prophet ﷺ came with those who were with him, and when Abū Ṭalḥah said that they had nothing to feed them, she answered: "Allāh and His Messenger know best." The bread was crumbled, she squeezed a skin of clarified butter over it, the Prophet ﷺ said over it what Allāh willed, and [[Muʿjizāt al-Nabī|seventy or eighty men ate their fill]], ten at a time.[^bukh3578][^musl2040]
 
 She once sent him a skin of clarified butter with a servant girl. It was emptied and returned, and she found it full and dripping. The Prophet ﷺ said: "Umm Sulaym, do you wonder that Allāh should feed you as you fed His Prophet? Eat, and give others to eat."[^s9.467] When he married [[Zaynab bint Jaḥsh]] ﵂, Umm Sulaym made *ḥays* from dates and clarified butter[^s9.481] and sent it to him as a gift in a stone vessel. He had Anas invite people to it, prayed over the food, and they ate until they were full.[^musl1428]
 

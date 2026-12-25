@@ -104,7 +104,7 @@ Further names are added by [[Ibn Saʿd]] (al-Ḍaḥḥāk b. ʿAbd ʿAmr b. Mas
 
 **The place.** Biʾr Maʿūnah is in the lands of Hudhayl between Makkah and ʿUsfān;[^s6.66] the editor of Muslim says it is in the land of Banū Sulaym, between Makkah and Madīnah.[^musl677b]
 
-**The qunūt.** In one report of Anas in Muslim, asked whether the qunūt was before or after the bowing, he answered "Before the bowing", and when told that people claim it was after the bowing said that the Prophet ﷺ performed it only for a month, supplicating against those who had killed the Qurrāʾ; other reports have it after the bowing.[^musl677]
+**The qunūt.** In one report of Anas in Muslim, asked whether the [[Ṣalāt al-Nabī|qunūt]] was before or after the bowing, he answered "Before the bowing", and when told that people claim it was after the bowing said that the Prophet ﷺ performed it only for a month, supplicating against those who had killed the Qurrāʾ; other reports have it after the bowing.[^musl677]
 
 **The supplication.** The Ṣaḥīḥ says thirty mornings against Riʿl, Liḥyān and ʿUṣayyah; another report says forty mornings, and another a month.[^bukh4091][^musl677][^s6.61] Al-Dimyāṭī, followed by *al-ʿUyūn*, says this gives the impression that Banū Liḥyān were among those who struck the Qurrāʾ, which is not so: Riʿl, Dhakwān, ʿUṣayyah and those of Sulaym with them did so, while Banū Liḥyān struck the expedition of al-Rajīʿ. The news of both came to the Prophet ﷺ at one time, so he made one supplication against those who struck the Companions in the two places.[^s6.65] Muḥammad b. ʿUmar says the news of Biʾr Maʿūnah and of the people of [[Sariyyat al-Rajīʿ|al-Rajīʿ]] came in one night.[^s6.65]
 

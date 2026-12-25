@@ -51,15 +51,15 @@ His lineage is given as Abū Lubābah b. ʿAbd al-Mundhir b. Zanbar b. Zayd b. U
 
 On the way to Badr, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] reported, the Muslims rode three to a camel, and Abū Lubābah and [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ shared one with the Prophet ﷺ. When the Prophet's turn to walk came they asked him to ride while they walked in his place, and he answered, "You are no stronger at walking than I am, and I have no less need of the reward than you." This was before Abū Lubābah was sent back, after which [[Zayd b. Ḥārithah|Zayd]] ﵁ took his place. Ibn ʿUqbah, Ibn Isḥāq and others instead name [[Marthad b. Abī Marthad al-Ghanawī|Marthad b. Abī Marthad]] ﵁ and ʿAlī as the Prophet's ﷺ two partners.[^s4.24]
 
-The Prophet ﷺ sent him back from [[al-Rawḥāʾ]], made him deputy over Madīnah, and assigned him his share of the spoils and his reward.[^s4.124] It is said that al-Ḥārith b. Ḥāṭib was sent back with him and also received a share and a reward with the people of Badr. Mūsā b. ʿUqbah likewise counted Abū Lubābah among the men of Badr,[^i7.290] and he is called "al-Badrī" in the Ṣaḥīḥayn.[^bukh4017][^musl2233] One account has the Prophet ﷺ first leaving [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ as deputy and then appointing Abū Lubābah when he sent him back from the road.[^i4.495]
+The Prophet ﷺ sent him back from [[al-Rawḥāʾ]], made him deputy over Madīnah, and assigned him his share of the spoils and his reward.[^s4.124] It is said that al-Ḥārith b. Ḥāṭib was sent back with him and also received a share and a reward with the [[Ahl Badr|people of Badr]]. Mūsā b. ʿUqbah likewise counted Abū Lubābah among the men of Badr,[^i7.290] and he is called "al-Badrī" in the Ṣaḥīḥayn.[^bukh4017][^musl2233] One account has the Prophet ﷺ first leaving [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ as deputy and then appointing Abū Lubābah when he sent him back from the road.[^i4.495]
 
-When [[Zayd b. Ḥārithah|Zayd]] ﵁ reached Madīnah with the news of the victory, a hypocrite told Abū Lubābah that the Muslims had scattered for good, that Muḥammad ﷺ and their leading men had been killed, and that Zayd was too terrified to know what he was saying. Abū Lubābah answered, "Allāh will show your words to be false."[^s4.57]
+When [[Zayd b. Ḥārithah|Zayd]] ﵁ reached Madīnah with the news of the victory, a [[al-Munāfiqūn|hypocrite]] told Abū Lubābah that the Muslims had scattered for good, that Muḥammad ﷺ and their leading men had been killed, and that Zayd was too terrified to know what he was saying. Abū Lubābah answered, "Allāh will show your words to be false."[^s4.57]
 
 The Prophet ﷺ also appointed him deputy over Madīnah for the campaign against [[Ghazwat Banī Qaynuqāʿ|Banū Qaynuqāʿ]].[^s4.180] For the campaign of [[Ghazwat al-Suwayq|al-Sawīq]] the deputy is given as Bashīr b. ʿAbd al-Mundhir,[^s4.174] though another list names Ibn Umm Maktūm.[^i4.495]
 
 ## al-Khandaq
 
-During the [[Ghazwat al-Khandaq|siege of the Trench]], Ḥuyayy asked [[Quraysh]] to send their pack animals to carry fodder. Twenty camels were sent, and were loaded with barley, dates and straw and taken towards Quraysh. The convoy ran into twenty men of Banū ʿAmr b. ʿAwf, Abū Lubābah among them, who had gone out to bury one of their dead. After a fight Quraysh gave up the convoy. The Muslims took it to the Prophet ﷺ, and the people of the Trench ate from it.[^s4.382]
+During the [[Ghazwat al-Khandaq|siege of the Trench]], [[Ḥuyayy b. Akhṭab|Ḥuyayy]] asked [[Quraysh]] to send their pack animals to carry fodder. Twenty camels were sent, and were loaded with barley, dates and straw and taken towards Quraysh. The convoy ran into twenty men of Banū ʿAmr b. ʿAwf, Abū Lubābah among them, who had gone out to bury one of their dead. After a fight Quraysh gave up the convoy. The Muslims took it to the Prophet ﷺ, and the people of the Trench ate from it.[^s4.382]
 
 ## Banū Qurayẓah and the Pillar of Repentance
 
@@ -79,7 +79,7 @@ Abū Lubābah told the Prophet ﷺ that as part of his repentance he would leave
 
 On the day of the [[Fatḥ Makkah|Conquest of Makkah]] he carried the banner of Banū ʿAmr b. ʿAwf.[^i7.290]
 
-In the year 9, after the Prophet ﷺ returned from [[Ghazwat Tabūk|Tabūk]], the delegation of Banū Fazārah complained to him of drought, and he mounted the *minbar* and prayed for rain. Abū Lubābah rose and said that the dates were in the drying floor. He repeated it, and the Prophet ﷺ said, "O Allāh, give us rain until Abū Lubābah stands unclothed, stopping the drain-hole of his drying floor with his waist-wrapper." A cloud like a shield rose from behind [[Jabal Salʿ|Salʿ]], spread and rained, and Abū Lubābah stood stopping the drain-hole with his waist-wrapper so that the dates would not go out through it.[^s6.394]
+In the year 9, after the Prophet ﷺ returned from [[Ghazwat Tabūk|Tabūk]], the [[ʿĀm al-Wufūd|delegation]] of Banū Fazārah complained to him of drought, and he mounted the *minbar* and prayed for rain. Abū Lubābah rose and said that the dates were in the drying floor. He repeated it, and the Prophet ﷺ said, "O Allāh, give us rain until Abū Lubābah stands unclothed, stopping the drain-hole of his drying floor with his waist-wrapper." A cloud like a shield rose from behind [[Jabal Salʿ|Salʿ]], spread and rained, and Abū Lubābah stood stopping the drain-hole with his waist-wrapper so that the dates would not go out through it.[^s6.394]
 
 ## Family
 

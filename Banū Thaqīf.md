@@ -36,7 +36,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:438–442; 5:310–389; 6:296
 
 *The people of al-Ṭāʾif and of the idol al-Lāt*
 
-Banū Thaqīf were a tribe of [[al-Ṭāʾif]]. They rejected the Prophet ﷺ when he sought their help after the death of [[Abū Ṭālib]], fought him at [[Ghazwat Ḥunayn|Ḥunayn]] and withstood his siege of their town, and accepted Islam through a delegation that came to him in Ramaḍān after the expedition of [[Ghazwat Tabūk|Tabūk]].[^s2.438][^s5.310][^s5.382][^s6.296]
+Banū Thaqīf were a tribe of [[al-Ṭāʾif]]. They rejected the Prophet ﷺ when he sought their help after the death of [[Abū Ṭālib]], fought him at [[Ghazwat Ḥunayn|Ḥunayn]] and withstood his siege of their town, and accepted Islam through a [[ʿĀm al-Wufūd|delegation]] that came to him in Ramaḍān after the expedition of [[Ghazwat Tabūk|Tabūk]].[^s2.438][^s5.310][^s5.382][^s6.296]
 
 ## Lineage and home
 

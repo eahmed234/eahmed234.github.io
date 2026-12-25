@@ -42,7 +42,7 @@ The Prophet ﷺ made a brotherhood between him and [[Ṣuhayb b. Sinān]] ﵁, a
 
 ## Badr
 
-He suffered a fracture at [[al-Rawḥāʾ]], and the Prophet ﷺ sent him back and assigned him his share and his reward.[^s4.96] He was one of eight men who did not attend the fighting but were given their shares and rewards.[^s4.62] [[Mūsā b. ʿUqbah]], [[Ibn Isḥāq]] and others count him among the people of Badr.[^i1.673]
+He suffered a fracture at [[al-Rawḥāʾ]], and the Prophet ﷺ sent him back and assigned him his share and his reward.[^s4.96] He was one of eight men who did not attend the fighting but were given their shares and rewards.[^s4.62] [[Mūsā b. ʿUqbah]], [[Ibn Isḥāq]] and others count him among the [[Ahl Badr|people of Badr]].[^i1.673]
 
 Lines of verse of his run:
 

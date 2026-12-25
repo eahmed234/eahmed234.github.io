@@ -15,7 +15,7 @@ tags:
   - unverified
 kunya: Abū Ḥamzah
 lineage: "Anas b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār"
-father: "[[Mālik b. al-Naḍr]]"
+father: "Mālik b. al-Naḍr"
 mother: Umm Sulaym bint Milḥān
 role: Servant of the Messenger of Allāh ﷺ
 battles:
@@ -32,11 +32,11 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:27
 # Anas b. Mālik (أنس بن مالك) ﵁
 *Abū Ḥamzah, servant of the Messenger of Allāh ﷺ*
 
-Anas b. Mālik ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who served the Messenger of Allāh ﷺ for ten years and is one of those who narrated much from him.[^i1.276][^s11.414] The Prophet ﷺ prayed for him to be given abundant wealth and children.[^musl2480] He later settled in al-Baṣrah, where he was the last of the Companions to die.[^i1.276][^b12.456]
+Anas b. Mālik ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who served the Messenger of Allāh ﷺ for ten years and is one of those who narrated much from him.[^i1.276][^s11.414] The Prophet ﷺ [[Muʿjizāt al-Nabī|prayed for him]] to be given abundant wealth and children.[^musl2480] He later settled in al-Baṣrah, where he was the last of the Companions to die.[^i1.276][^b12.456]
 
 ## Lineage and family
 
-He was Anas b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār, Abū Ḥamzah al-Anṣārī al-Khazrajī.[^i1.275][^i1.276] He was also called Abū Thumāmah al-Anṣārī al-Najjārī.[^b12.446] His mother, Umm Sulaym bint Milḥān, married [[Mālik b. al-Naḍr]] in the Jāhiliyyah and bore him Anas. She was among the first of the Anṣār to accept Islam; Mālik was angered, left for al-Shām and died there, and she later married [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁.[^i8.409] She used to say that she would not marry until Anas was grown, sat in gatherings and said: "May Allāh reward my mother well on my behalf; she took good care of me."[^i8.409]
+He was Anas b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār, Abū Ḥamzah al-Anṣārī al-Khazrajī.[^i1.275][^i1.276] He was also called Abū Thumāmah al-Anṣārī al-Najjārī.[^b12.446] His mother, Umm Sulaym bint Milḥān, married Mālik b. al-Naḍr in the Jāhiliyyah and bore him Anas. She was among the first of the Anṣār to accept Islam; Mālik was angered, left for al-Shām and died there, and she later married [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁.[^i8.409] She used to say that she would not marry until Anas was grown, sat in gatherings and said: "May Allāh reward my mother well on my behalf; she took good care of me."[^i8.409]
 
 [[Anas b. al-Naḍr]] ﵁ was his paternal uncle.[^bukh2805] Umm Ḥarām was his maternal aunt,[^musl2481] and Ḥarām and Sulaym, the sons of Milḥān, were his maternal uncles.[^s6.62] [[al-Barāʾ b. Mālik]] ﵁ was his brother, through their father according to Abū Ḥātim, and through both parents according to [[Ibn Saʿd]] (see [[#Differences in the reports]]).[^i1.412]
 
@@ -44,7 +44,7 @@ He was Anas b. Mālik b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b
 
 Anas was ten years old when the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]]. Umm Sulaym brought him and said: "This is Anas, a boy who will serve you," and the Prophet ﷺ accepted him.[^i1.276] In another report she had wrapped him in her head-veil, half as a lower garment and half as an upper one, and said: "Messenger of Allāh! This is Unays, my son. I have brought him to you to serve you, so pray to Allāh for him."[^musl2481] In another it was Abū Ṭalḥah who took him by the hand to the Prophet ﷺ and said that Anas was a clever boy, so let him serve him.[^bukh2768][^musl2309]
 
-He served the Prophet ﷺ for the whole of his stay in Madīnah, ten years;[^s11.414] one report gives nine.[^musl2309] Anas said that in ten years of service the Prophet ﷺ never said "uff" to him, nor asked him why he had done a thing or why he had not.[^bukh6038] The Prophet ﷺ gave him the kunyah Abū Ḥamzah on account of a herb that he used to gather,[^i1.276][^b12.447] and once joked with him, calling him "O you with the two ears!"[^i1.276]
+He served the Prophet ﷺ for the whole of his stay in Madīnah, ten years;[^s11.414] one report gives nine.[^musl2309] Anas said that in ten years of service the Prophet ﷺ [[Khuluq al-Nabī|never said "uff" to him]], nor asked him why he had done a thing or why he had not.[^bukh6038] The Prophet ﷺ gave him the kunyah Abū Ḥamzah on account of a herb that he used to gather,[^i1.276][^b12.447] and once joked with him, calling him "O you with the two ears!"[^i1.276]
 
 The Prophet ﷺ once came upon him playing with other boys, greeted them and sent him on an errand, which made him late returning to his mother. When she asked what the errand was, he said it was a secret, and she told him to tell no one the secret of the Messenger of Allāh ﷺ. Anas never disclosed it, even to Umm Sulaym, and told Thābit that had he told anyone, he would have told him.[^musl2482]
 

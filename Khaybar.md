@@ -45,7 +45,7 @@ In Shaʿbān of the year 6 AH [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak|ʿAl
 
 ## The conquest
 
-Allāh had promised Khaybar to the Prophet ﷺ while he was at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], and [[Sūrat al-Fatḥ]], revealed between Makkah and Madīnah, speaks of it in the words "and has hastened this one for you".[^s5.115] He reached it by night and did not attack until morning, when he heard no call to prayer. The people came out with their baskets and spades, and he said that Khaybar was ruined.[^bukh610]
+Allāh had promised Khaybar to the Prophet ﷺ while he was at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], and [[Sūrat al-Fatḥ]], revealed between Makkah and Madīnah, speaks of it in the words "and has hastened this one for you".[^s5.115] He reached it by night and did not attack until morning, when he heard no [[al-Adhān|call to prayer]]. The people came out with their baskets and spades, and he said that Khaybar was ruined.[^bukh610]
 
 He began with al-Naṭāh, where the first fort he besieged was that of Nāʿim.[^s5.120] The fort of al-Ṣaʿb b. Muʿādh, the richest in Khaybar in food and livestock, followed.[^s5.121] The last of al-Naṭāh was Qillat al-Zubayr, on a peak, which later fell to the share of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁.[^s5.122] [^s5.123] In al-Shiqq the fort of Ubayy was attacked first, and later the fort of al-Nizāl was besieged.[^s5.123] The survivors withdrew to the forts of al-Katībah, the greatest of which was al-Qamūṣ; he is reported to have besieged it for about twenty nights.[^s5.124] During the campaign the Prophet ﷺ said that he would give the banner to a man at whose hands Allāh would grant victory, and gave it to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^bukh4210]
 

@@ -36,7 +36,7 @@ In another report, from [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, Furāt was broug
 ## With the Prophet ﷺ
 Furāt emigrated to the Prophet ﷺ.[^i5.273e] [[Ibn Saʿd]] placed him in the class of the people of al-Khandaq.[^i5.273k] He reported that the Prophet ﷺ said: «إن منكم رجالا نكلهم إلى إيمانهم، منهم فرات بن حيان» ("Among you are men whom we entrust to their faith; among them is Furāt b. Ḥayyān").[^i5.273f] He gained understanding in the religion, and the Prophet ﷺ granted him land in al-Yamāmah that yielded four thousand two hundred.[^i5.273g] He was also granted land in al-Baḥrayn.[^i5.273h]
 
-It is reported that the Messenger of Allāh ﷺ sent him to [[Thumāmah b. Uthāl]] concerning the killing of Musaylimah and the fight against him.[^s11.369]
+It is reported that the Messenger of Allāh ﷺ sent him to [[Thumāmah b. Uthāl]] concerning the killing of [[Musaylimah al-Kadhdhāb|Musaylimah]] and the fight against him.[^s11.369]
 
 According to one report, when Furāt, [[Abū Hurayrah]] ﵁ and al-Rajjāl b. ʿUnfuwah left the Prophet's ﷺ presence, he said: "The molar of one of them in the Fire is greater than Uḥud, and with him is a treacherous nape." The report continues: "That reached us, and we did not feel safe until al-Rajjāl did what he did." When al-Rajjāl was killed, Abū Hurayrah and Furāt fell prostrate in thanks to Allāh.[^i5.273i] Al-Rajjāl had apostatised and been seduced by Musaylimah, and was killed with him as an unbeliever.[^i5.273j]
 

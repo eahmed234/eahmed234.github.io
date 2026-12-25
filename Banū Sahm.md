@@ -35,7 +35,7 @@ Banū Sahm were a clan of [[Quraysh]], descended from Sahm b. ʿAmr b. Huṣay�
 
 Banū Sahm belonged to al-Aḥlāf, with [[Banū ʿAbd al-Dār|ʿAbd al-Dār]], [[Banū Makhzūm|Makhzūm]] and [[Banū Jumaḥ|Jumaḥ]].[^s2.154] In the Jāhiliyyah they were also allies of the people of [[ʿUmar b. al-Khaṭṭāb]] ﵁,[^bukh3864] [[Banū ʿAdī]].[^s2.374] When Quraysh [[Tajdīd al-Kaʿbah|rebuilt the Kaʿbah]], the back of the building fell to Jumaḥ and Sahm.[^s2.170]
 
-Al-ʿĀṣ b. Wāʾil, a man of standing and honour in [[Makkah al-Mukarramah|Makkah]], bought merchandise from a man of Zubayd and withheld his due. The trader appealed to al-Aḥlāf, Sahm among them, but they refused to help him against al-ʿĀṣ, rebuked him and drove him off. He then cried out from Abū Qubays, and Hāshim, Zuhrah and Taym made the pact of [[Ḥilf al-Fuḍūl]], went to al-ʿĀṣ, took the goods from him and returned them to their owner.[^s2.154]
+Al-ʿĀṣ b. Wāʾil, a man of standing and honour in [[Makkah al-Mukarramah|Makkah]], bought merchandise from a man of Zubayd and withheld his due. The trader appealed to al-Aḥlāf, Sahm among them, but they refused to help him against al-ʿĀṣ, rebuked him and drove him off. He then cried out from [[Jabal Abū Qubays|Abū Qubays]], and Hāshim, Zuhrah and Taym made the pact of [[Ḥilf al-Fuḍūl]], went to al-ʿĀṣ, took the goods from him and returned them to their owner.[^s2.154]
 
 ## The call to Islam
 

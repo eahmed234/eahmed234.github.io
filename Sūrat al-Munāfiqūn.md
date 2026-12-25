@@ -21,7 +21,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 4900–4906; *Ṣaḥīḥ Mu
 
 *The sūrah that came down about ʿAbdullāh b. Ubayy and bore out the report of Zayd b. Arqam*
 
-Sūrat al-Munāfiqūn ("The Hypocrites") is the sūrah of the Qurʾān that came down about [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the hypocrites, who had said on the campaign of [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]]: "If we return to [[al-Madīnah al-Munawwarah|Madīnah]], the mightier will surely drive the meaner out of it." The whole sūrah came down concerning that saying.[^s3.418] With it Allāh confirmed what [[Zayd b. Arqam]] ﵁ had reported, after Ibn Ubayy had sworn that he had said no such thing.[^bukh4900]
+Sūrat al-Munāfiqūn ("The Hypocrites") is the sūrah of the Qurʾān that came down about [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the [[al-Munāfiqūn|hypocrites]], who had said on the campaign of [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]]: "If we return to [[al-Madīnah al-Munawwarah|Madīnah]], the mightier will surely drive the meaner out of it." The whole sūrah came down concerning that saying.[^s3.418] With it Allāh confirmed what [[Zayd b. Arqam]] ﵁ had reported, after Ibn Ubayy had sworn that he had said no such thing.[^bukh4900]
 
 ## Occasion of revelation
 

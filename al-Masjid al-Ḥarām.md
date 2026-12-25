@@ -97,7 +97,7 @@ The House burnt when the people of al-Shām attacked Makkah in the time of Yazī
 
 **The forty years.** Ibn al-Jawzī noted a difficulty in the forty years: Ibrāhīm built the Kaʿbah and Sulaymān built Bayt al-Maqdis, with more than a thousand years between them.[^s1.143] His answer was that the ḥadīth refers to the first founding of each mosque, which was not by these two.[^s1.144] Ibn Ḥibbān instead took the report at its apparent sense.[^s1.144] Ḍiyāʾ al-Dīn al-Maqdisī answered him much as Ibn al-Jawzī had answered the difficulty,[^s1.144] and Ibn Ḥajar favoured Ibn al-Jawzī's explanation.[^s1.145]
 
-**Where the night journey began.** Besides the report that places the Prophet ﷺ at the House, others say that he was in his own house, in the house of Umm Hāniʾ, or in the Shiʿb of [[Abū Ṭālib]]. Ibn Ḥajar reconciled them: he was in Umm Hāniʾ's house, by the Shiʿb, and was taken from there to the mosque and then mounted on al-Burāq at its door.[^s3.64]
+**Where the night journey began.** Besides the report that places the Prophet ﷺ at the House, others say that he was in his own house, in the house of [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]], or in the Shiʿb of [[Abū Ṭālib]]. Ibn Ḥajar reconciled them: he was in Umm Hāniʾ's house, by the Shiʿb, and was taken from there to the mosque and then mounted on al-Burāq at its door.[^s3.64]
 
 ## References
 

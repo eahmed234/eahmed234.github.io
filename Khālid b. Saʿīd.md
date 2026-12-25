@@ -62,9 +62,9 @@ There he acted for [[Umm Ḥabībah]] ﵂ in her marriage to the Prophet ﷺ. Wh
 
 Khālid and ʿAmr came to the Prophet ﷺ from al-Ḥabashah with [[Jaʿfar b. Abī Ṭālib]] ﵁.[^i2.203] They reached him at [[Ghazwat Khaybar|Khaybar]] after he had conquered it, and he gave them a share after consulting the Muslims.[^b8.330] Khālid was present at the [[ʿUmrat al-Qaḍāʾ|ʿUmrat al-Qaḍiyyah]] and what came after it.[^i2.203]
 
-He kept close to the Messenger of Allāh ﷺ.[^s11.382] Once he was waiting at the Prophet's ﷺ door for leave to enter, while Abū Bakr sat inside and the wife of Rifāʿah al-Quraẓī was making her complaint. He called out to Abū Bakr to stop her from saying such things openly before the Messenger of Allāh ﷺ.[^bukh2639] [^bukh5792]
+He kept close to the Messenger of Allāh ﷺ.[^s11.382] Once he was waiting at the Prophet's ﷺ door for leave to enter, while Abū Bakr sat inside and the wife of Rifāʿah al-Quraẓī was making her [[Aqḍiyat al-Nabī|complaint]]. He called out to Abū Bakr to stop her from saying such things openly before the Messenger of Allāh ﷺ.[^bukh2639] [^bukh5792]
 
-His daughter Umm Khālid related that she came to the Prophet ﷺ with her father, wearing a yellow shirt, and he said "*Sanah, sanah*", which means "good" in the language of al-Ḥabashah. She began to play with the seal of prophethood, and when her father rebuked her the Prophet ﷺ said: "Let her be."[^bukh3071]
+His daughter Umm Khālid related that she came to the Prophet ﷺ with her father, wearing a yellow shirt, and he said "*Sanah, sanah*", which means "good" in the language of al-Ḥabashah. She began to play with the [[Ṣifat al-Nabī|seal of prophethood]], and when her father rebuked her the Prophet ﷺ said: "Let her be."[^bukh3071]
 
 Abū Rāfiʿ had been a slave of Khālid's father. Khālid's brothers freed their shares in him, and Khālid gave his own share to the Prophet ﷺ, who freed him. Ibn ʿAbd al-Barr judged this story not established by transmission and much confused.[^i7.114] In another report Khālid at first kept his share, being angry with Abū Rāfiʿ, who had wished to marry an *umm walad* of Abū Uḥayḥah and had disobeyed Khālid when forbidden. He refused the Prophet's ﷺ request to free, give away or sell it, but later regretted this and gave it to him.[^i7.114]
 
@@ -82,7 +82,7 @@ It is also reported that it was Khālid who gave [[Juwayriyah bint al-Ḥārith|
 
 The Prophet ﷺ sent [[ʿAlī b. Abī Ṭālib]] ﵁ and Khālid to Yemen, saying that when they were together ʿAlī was the commander, and when they separated each of them was a commander.[^s6.246] [^s6.386] They were together when ʿAmr b. Maʿdīkarib came to them with a group of his people, boasting that he had never named himself to anyone without frightening him. Each of the two hastened to face him, asking the other to leave ʿAmr to him, and ʿAmr turned away.[^s6.386]
 
-In another report, the Prophet ﷺ sent Khālid to Yemen with the order that if he passed a settlement and heard no call to prayer, he should take its people captive. Khālid passed Banū Zubayd, heard no call and took them captive. When ʿAmr b. Maʿdīkarib interceded for them, he made them over to him. ʿAmr gave him his sword, al-Ṣamṣāmah, and praised him in verse.[^s6.246]
+In another report, the Prophet ﷺ sent Khālid to Yemen with the order that if he passed a settlement and heard no [[al-Adhān|call to prayer]], he should take its people captive. Khālid passed Banū Zubayd, heard no call and took them captive. When ʿAmr b. Maʿdīkarib interceded for them, he made them over to him. ʿAmr gave him his sword, al-Ṣamṣāmah, and praised him in verse.[^s6.246]
 
 The Prophet ﷺ put Farwah b. Musayk over Murād, Zabīd and all of Madhḥij, and sent Khālid with him to take charge of the *ṣadaqah*.[^s6.393] ʿAmr b. Maʿdīkarib praised him in a poem on his being sent to them as its collector.[^i2.203] In the year in which the Prophet ﷺ died, Zabīd affirmed to him that they believed in Muḥammad ﷺ and left him free to take the *ṣadaqāt* of their wealth, and he agreed to their sending a party to the Prophet ﷺ.[^s6.342]
 

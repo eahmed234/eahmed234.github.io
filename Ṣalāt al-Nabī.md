@@ -29,7 +29,7 @@ Before the prayer he levelled the rows. He would stroke the men's shoulders, tel
 
 Between his place of prayer and the wall there was room for a sheep to pass.[^bukh496] He would pray toward something set before him as a screen (*sutrah*). On the day of ʿĪd, and on journeys, a short spear was planted in front of him;[^bukh494] he would also set his riding camel crosswise, or stand the saddle upright, and pray toward it.[^bukh507] There are also reports that he prayed by the gate of [[Banū Sahm]] and in open ground with nothing before him,[^s8.110] and that a donkey passed before the worshippers, after which he said: "Nothing cuts off the prayer."[^s8.110]
 
-At night ʿĀʾishah would sleep lying between him and the *qiblah* (the direction of prayer). When he prostrated he nudged her and she drew in her feet, and when he stood she stretched them out; the houses had no lamps then.[^musl512] On a journey he prayed voluntary prayers on his mount, facing whichever way it took him, after first facing the *qiblah* for the *takbīr*.[^s8.111]
+At night ʿĀʾishah would sleep lying between him and the *qiblah* (the direction of prayer). When he prostrated he nudged her and she drew in her feet, and when he stood she stretched them out; the houses had no lamps then.[^musl512] [[Safar al-Nabī|On a journey]] he prayed voluntary prayers on his mount, facing whichever way it took him, after first facing the *qiblah* for the *takbīr*.[^s8.111]
 
 ## Opening the prayer
 
@@ -83,7 +83,7 @@ Abū Wāqid al-Laythī said that his prayer was the lightest when he led people 
 
 After the Companions known as the Reciters were killed at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], he made *qunūt*, a supplication in the prayer, for thirty mornings against Riʿl, Dhakwān, Liḥyān and ʿUṣayyah.[^musl677] Asked whether he made it in the dawn prayer, Anas said that he did, after bowing, for a short while.[^bukh1001] Another time Anas was asked whether it came before or after bowing, and answered that it came before; told that some held the Prophet ﷺ had made it after bowing, he said that he had done so only for a month.[^musl677] In a further report of Anas, he made it for a month and then left it.[^musl677]
 
-He is also reported to have made it at dawn and *maghrib*.[^musl678] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] heard him, after rising from bowing in the last *rakʿah* of dawn, call down a curse on particular men, naming them, and the verse "You have no part in the matter" was then revealed.[^bukh4559] He taught al-Ḥasan ﵁ words for the *qunūt* of *witr*, the night prayer, beginning "O Allāh, guide me among those You have guided".[^s8.140]
+He is also reported to have made it at dawn and *maghrib*.[^musl678] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] heard him, after rising from bowing in the last *rakʿah* of dawn, call down a curse on particular men, naming them, and the verse "You have no part in the matter" was then revealed.[^bukh4559] He taught al-Ḥasan ﵁ words for the *qunūt* of *witr*, the [[Qiyām al-Nabī|night prayer]], beginning "O Allāh, guide me among those You have guided".[^s8.140]
 
 ## After the prayer
 

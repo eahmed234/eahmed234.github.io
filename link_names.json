@@ -50,7 +50,28 @@
   "Quṣayy": "Quṣayy b. Kilāb",
   "Dār al-Arqam": "Dār al-Arqam",
   "ʿĀm al-Fīl": "ʿĀm al-Fīl",
-  "ʿArafah": "ʿArafāt"
+  "ʿArafah": "ʿArafāt",
+  "Musaylimah": "Musaylimah al-Kadhdhāb",
+  "Musaylimah the Liar": "Musaylimah al-Kadhdhāb",
+  "Musaylimah b. Ḥabīb": "Musaylimah al-Kadhdhāb",
+  "Heraclius": "Hiraql",
+  "Umm Sulaym": "Umm Sulaym bint Milḥān",
+  "Abū Qubays": "Jabal Abū Qubays",
+  "Umm Hāniʾ": "Umm Hāniʾ bint Abī Ṭālib",
+  "ʿUrwah b. Masʿūd": "ʿUrwah b. Masʿūd al-Thaqafī",
+  "Ḥuyayy": "Ḥuyayy b. Akhṭab",
+  "al-Miqdād": "al-Miqdād b. ʿAmr",
+  "al-Uṣayrim": "al-Uṣayrim (ʿAmr b. Thābit)",
+  "Abū Jandal": "Abū Jandal b. Suhayl",
+  "Farwah b. Nufāthah": "Farwah b. ʿAmr al-Judhāmī",
+  "ʿItbān b. Mālik": "ʿUtbān b. Mālik",
+  "Waḥshī": "Waḥshī b. Ḥarb",
+  "Zinnīrah": "Zunnīrah al-Rūmiyyah",
+  "Banū Saʿd b. Bakr": "Banū Saʿd",
+  "Banū ʿAdī b. Kaʿb": "Banū ʿAdī",
+  "Ibn al-Zubayr": "ʿAbdullāh b. al-Zubayr",
+  "People of the Ṣuffah": "Ahl al-Ṣuffah",
+  "Ṣuffah": "Ahl al-Ṣuffah"
  },
  "honorific": {
   "ʿUmar": "ʿUmar b. al-Khaṭṭāb",
@@ -75,7 +96,19 @@
   "Ṣuhayb": "Ṣuhayb b. Sinān",
   "ʿAmmār": "ʿAmmār b. Yāsir",
   "Salmān": "Salmān al-Fārisī",
-  "Khubayb": "Khubayb b. ʿAdī"
+  "Khubayb": "Khubayb b. ʿAdī",
+  "Abū Saʿīd": "Abū Saʿīd al-Khudrī",
+  "Muʿāwiyah": "Muʿāwiyah b. Abī Sufyān",
+  "al-Mughīrah": "al-Mughīrah b. Shuʿbah",
+  "Ḥudhayfah": "Ḥudhayfah b. al-Yamān",
+  "Ubayy": "Ubayy b. Kaʿb",
+  "Buraydah": "Buraydah b. al-Ḥuṣayb",
+  "Muṣʿab": "Muṣʿab b. ʿUmayr",
+  "ʿIkrimah": "ʿIkrimah b. Abī Jahl",
+  "Suhayl": "Suhayl b. ʿAmr",
+  "al-Faḍl": "al-Faḍl b. al-ʿAbbās",
+  "Khabbāb": "Khabbāb b. al-Aratt",
+  "ʿUbādah": "ʿUbādah b. al-Ṣāmit"
  },
  "patterns": [
   [
@@ -185,6 +218,70 @@
   [
    "months after (al-Ṭāʾif)(?![\\wʿʾ-])",
    "Ghazwat al-Ṭāʾif"
+  ],
+  [
+   "(?<![\\wʿʾʻ’-])([Aa]dhān|[Cc]all to prayer|muʾadhdhins?)(?![\\wʿʾʻ’]|-\\w)",
+   "al-Adhān"
+  ],
+  [
+   "(?<![\\wʿʾʻ’-])([Hh]ypocrites?)(?![\\wʿʾʻ’]|-\\w)",
+   "al-Munāfiqūn"
+  ],
+  [
+   "((?:[Pp]eople|[Mm]en|[Mm]an) of Badr)(?![\\wʿʾʻ’]|-\\w)",
+   "Ahl Badr"
+  ],
+  [
+   "[Dd]elegations? (?:of|from) ((?:Banū )?Kindah)(?![\\wʿʾʻ’]|-\\w)",
+   "Wafd Kindah"
+  ],
+  [
+   "[Dd]elegations? (?:of|from) ((?:Banū )?Thaqīf)(?![\\wʿʾʻ’]|-\\w)",
+   "Wafd Thaqīf"
+  ],
+  [
+   "[Dd]elegations? (?:of|from) ((?:Banū )?Tamīm)(?![\\wʿʾʻ’]|-\\w)",
+   "Wafd Banī Tamīm"
+  ],
+  [
+   "[Dd]elegations? (?:of|from) ((?:Banū )?Ḥanīfah)(?![\\wʿʾʻ’]|-\\w)",
+   "Wafd Banī Ḥanīfah"
+  ],
+  [
+   "[Dd]elegations? (?:of|from) (Najrān)(?![\\wʿʾʻ’]|-\\w)",
+   "Wafd Najrān"
+  ],
+  [
+   "[Dd]elegations? (?:of|from) (Bahrāʾ)(?![\\wʿʾʻ’]|-\\w)",
+   "Wafd Bahrāʾ"
+  ],
+  [
+   "[Dd]elegations? (?:of|from) (Tujīb)(?![\\wʿʾʻ’]|-\\w)",
+   "Wafd Tujīb"
+  ],
+  [
+   "[Dd]elegations? (?:of|from) (the Ashʿarīs)(?![\\wʿʾʻ’]|-\\w)",
+   "Wafd al-Ashʿariyyīn"
+  ],
+  [
+   "(?<![\\wʿʾʻ’-])([Dd]elegations?)(?![\\wʿʾʻ’]|-\\w)",
+   "ʿĀm al-Wufūd"
+  ],
+  [
+   "([Mm]oon (?:was )?split|[Ss]plitting of the moon)(?![\\wʿʾʻ’]|-\\w)",
+   "Inshiqāq al-Qamar"
+  ],
+  [
+   "([Ss]eal of [Pp]rophethood)(?![\\wʿʾʻ’]|-\\w)",
+   "Ṣifat al-Nabī"
+  ],
+  [
+   "((?:[Ss]igns?|[Mm]iracles?) of prophethood|[Ww]ater \\w+ from between his fingers)",
+   "Muʿjizāt al-Nabī"
+  ],
+  [
+   "([Nn]ight [Jj]ourney)(?![\\wʿʾʻ’]|-\\w)",
+   "al-Isrāʾ wal-Miʿrāj"
   ]
  ],
  "never": [
@@ -212,7 +309,8 @@
    "Fāṭimah"
   ],
   "al-Walīd b. al-Mughīrah": [
-   "Fāṭimah"
+   "Fāṭimah",
+   "delegations"
   ],
   "al-Khazraj": [
    "Abū Rāfiʿ"
@@ -280,7 +378,8 @@
    "Fāṭimah"
   ],
   "Anas b. Mālik": [
-   "Sulaym"
+   "Sulaym",
+   "Mālik b. al-Naḍr"
   ],
   "Hind bint ʿUtbah": [
    "Fāṭimah",
@@ -290,7 +389,8 @@
    "Fāṭimah"
   ],
   "ʿAbdullāh b. ʿUmar": [
-   "Abū ʿUbaydah"
+   "Abū ʿUbaydah",
+   "with delegations"
   ],
   "Tajdīd al-Kaʿbah": [
    "Banū Asad"
@@ -317,7 +417,8 @@
    "Abū ʿUbaydah"
   ],
   "Ghazwat Banī al-Muṣṭaliq": [
-   "Aws"
+   "Aws",
+   "A delegation"
   ],
   "Umm Salamah": [
    "Abū ʿUbaydah"
@@ -379,7 +480,8 @@
    "Abū Rāfiʿ"
   ],
   "Juwayriyah bint al-Ḥārith": [
-   "Abū ʿUbaydah"
+   "Abū ʿUbaydah",
+   "A delegation"
   ],
   "Umm Ḥabībah": [
    "Abū ʿUbaydah"
@@ -406,7 +508,8 @@
    "Umm Ḥabībah"
   ],
   "ʿAbdullāh b. al-Zubayr": [
-   "al-Ḥasan"
+   "al-Ḥasan",
+   "Banū Asad"
   ],
   "ʿUtbah b. Ghazwān": [
    "Khabbāb"
@@ -509,10 +612,12 @@
    "Abū ʿUbaydah"
   ],
   "Zaynab bint Rasūlillāh": [
-   "Zaynab"
+   "Zaynab",
+   "Ibn al-Zubayr"
   ],
   "Abū Ḥudhayfah b. ʿUtbah": [
-   "Fāṭimah"
+   "Fāṭimah",
+   "hypocrite"
   ],
   "al-Adhān": [
    "Abū Ṣāliḥ"
@@ -522,6 +627,52 @@
   ],
   "Kutub al-Nabī ﷺ ilā al-Mulūk": [
    "Ṣafwān b. Umayyah"
+  ],
+  "Umm Sulaym bint Milḥān": [
+   "Mālik b. al-Naḍr"
+  ],
+  "al-Barāʾ b. Mālik": [
+   "Mālik b. al-Naḍr"
+  ],
+  "al-Daʿwah al-Sirriyyah wal-Jahriyyah": [
+   "delegation of nobles"
+  ],
+  "Qays b. Saʿd b. ʿUbādah": [
+   "in a delegation of the Anṣār",
+   "delegation"
+  ],
+  "ʿAdī b. Ḥātim al-Ṭāʾī": [
+   "in a delegation"
+  ],
+  "Marthad b. Abī Marthad al-Ghanawī": [
+   "your delegation"
+  ],
+  "Abū Qatādah al-Anṣārī": [
+   "such a night journey"
+  ],
+  "Khuluq al-Nabī": [
+   "every sign of prophethood"
+  ],
+  "ʿAbdullāh b. ʿAbbās": [
+   "Heraclius"
+  ],
+  "ʿUthmān b. ʿAffān": [
+   "hypocrites"
+  ],
+  "Asmāʾ bint Abī Bakr": [
+   "hypocrite"
+  ],
+  "Sūrat al-Munāfiqūn": [
+   "(\"The Hypocrites\")"
+  ],
+  "al-Ḥusayn b. ʿAlī": [
+   "al-Walīd b. ʿUtbah b. Abī Sufyān"
+  ],
+  "Budayl b. Warqāʾ al-Khuzāʿī": [
+   "he had left Kaʿb b. Luʾayy"
+  ],
+  "Banū ʿĀmir b. Luʾayy": [
+   "he had left Kaʿb b. Luʾayy"
   ]
  }
 }

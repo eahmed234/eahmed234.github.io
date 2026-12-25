@@ -33,7 +33,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 4:473
 # ʿAmmār b. Yāsir (عمار بن ياسر) ﵁
 *Abū al-Yaqẓān, al-Ṭayyib al-Muṭayyab*
 
-ʿAmmār b. Yāsir ﵁, Abū al-Yaqẓān al-ʿAnsī, was an ally of [[Banū Makhzūm]] and one of the first forerunners in Islam. He was tortured in [[Makkah al-Mukarramah|Makkah]] for his faith, emigrated to [[al-Madīnah al-Munawwarah|Madīnah]] and was present at all the Prophet's ﷺ campaigns. The Prophet ﷺ foretold that the transgressing party would kill him, and he was killed at Ṣiffīn fighting on the side of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i4.473][^i4.474][^i8.190]
+ʿAmmār b. Yāsir ﵁, Abū al-Yaqẓān al-ʿAnsī, was an ally of [[Banū Makhzūm]] and one of the first forerunners in Islam. He was tortured in [[Makkah al-Mukarramah|Makkah]] for his faith, emigrated to [[al-Madīnah al-Munawwarah|Madīnah]] and was present at all the Prophet's ﷺ campaigns. The Prophet ﷺ [[Muʿjizāt al-Nabī|foretold]] that the transgressing party would kill him, and he was killed at Ṣiffīn fighting on the side of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i4.473][^i4.474][^i8.190]
 
 ## Name and family
 
@@ -41,7 +41,7 @@ He was ʿAmmār b. Yāsir b. ʿĀmir b. Mālik b. Kinānah b. Qays b. al-Ḥuṣ
 
 ## Islam and persecution in Makkah
 
-ʿAmmār, his father and his mother were among the earliest in Islam.[^i8.190] He and [[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁ accepted Islam while the Prophet ﷺ was in [[Dār al-Arqam]].[^i3.364] ʿAmmār said: «رأيت رسول الله صلى الله عليه وآله وسلم وما معه إلا خمسة أعبد وامرأتان، وأبو بكر» ("I saw the Messenger of Allāh ﷺ when there were with him only five slaves, two women and Abū Bakr").[^bukh3857] In a report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ he is one of the first seven to make their Islam public, with the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, Sumayyah, Ṣuhayb, [[Bilāl b. Rabāḥ|Bilāl]] ﵁ and al-Miqdād.[^s2.307]
+ʿAmmār, his father and his mother were among the earliest in Islam.[^i8.190] He and [[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁ accepted Islam while the Prophet ﷺ was in [[Dār al-Arqam]].[^i3.364] ʿAmmār said: «رأيت رسول الله صلى الله عليه وآله وسلم وما معه إلا خمسة أعبد وامرأتان، وأبو بكر» ("I saw the Messenger of Allāh ﷺ when there were with him only five slaves, two women and Abū Bakr").[^bukh3857] In a report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ he is one of the first seven to make their Islam public, with the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, Sumayyah, Ṣuhayb, [[Bilāl b. Rabāḥ|Bilāl]] ﵁ and [[al-Miqdād b. ʿAmr|al-Miqdād]].[^s2.307]
 
 The family were tortured for the sake of Allāh on the burning ground of Makkah. The Prophet ﷺ used to pass by them and say: "Patience, family of Yāsir! Your appointed place is Paradise."[^i8.190][^i4.473] Those without protection were put in iron armour and scorched in the sun.[^s2.360] ʿAmmār was tortured until he did not know what he was saying.[^i3.365][^s2.360] A man who saw marks on his back was told by him that this was how [[Quraysh]] had tortured him.[^s2.360] It is also reported that the polytheists burned him with fire, and that the Prophet ﷺ passed his hand over his head, saying: "O fire, be coolness and safety for ʿAmmār as you were for Ibrāhīm."[^s10.244]
 
@@ -71,7 +71,7 @@ On the way back from [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]], he and [[ʿA
 
 At [[Ghazwat al-Khandaq|the digging of the trench]], the Prophet ﷺ wiped his head and said: "Hardship for the son of Sumayyah! A transgressing party will kill you."[^musl2915]
 
-On the [[Ghazwat Tabūk|Tabūk]] expedition the Prophet ﷺ sent him to question a group of hypocrites about what they had said; they then came to the Prophet ﷺ with excuses.[^s5.445] When some hypocrites plotted to throw the Prophet ﷺ from a mountain pass, he ordered ʿAmmār to lead his she-camel by the halter and Ḥudhayfah to drive her from behind.[^s5.466]
+On the [[Ghazwat Tabūk|Tabūk]] expedition the Prophet ﷺ sent him to question a group of [[al-Munāfiqūn|hypocrites]] about what they had said; they then came to the Prophet ﷺ with excuses.[^s5.445] When some hypocrites plotted to throw the Prophet ﷺ from a mountain pass, he ordered ʿAmmār to lead his she-camel by the halter and Ḥudhayfah to drive her from behind.[^s5.466]
 
 ## Merits
 

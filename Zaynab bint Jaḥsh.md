@@ -59,7 +59,7 @@ According to one report with a *mursal* chain, a swoon came over the Prophet ﷺ
 
 ### The wedding feast and the veil
 
-The Prophet ﷺ married her in Madīnah and invited the people to eat after the day had advanced.[^musl1428] [[Anas b. Mālik|Anas]] ﵁ said that he gave no wedding feast for any of his wives such as he gave for Zaynab: he slaughtered a sheep and fed the people bread and meat until they left it.[^musl1428] Anas's mother, Umm Sulaym, also sent a gift of *ḥays* in a stone vessel. The Prophet ﷺ had Anas invite people, who ate in circles of ten; they numbered about three hundred.[^musl1428]
+The Prophet ﷺ married her in Madīnah and [[Bayt al-Nabī|invited the people to eat]] after the day had advanced.[^musl1428] [[Anas b. Mālik|Anas]] ﵁ said that he gave no wedding feast for any of his wives such as he gave for Zaynab: he slaughtered a sheep and fed the people bread and meat until they left it.[^musl1428] Anas's mother, [[Umm Sulaym bint Milḥān|Umm Sulaym]], also sent a gift of *ḥays* in a stone vessel. The Prophet ﷺ had Anas invite people, who ate in circles of ten; they numbered about three hundred.[^musl1428]
 
 After the meal some guests sat talking. The Prophet ﷺ made as if to rise, and then rose, but three men remained seated. When they had at last gone and Anas told him, he went in; Anas tried to follow, but he let down the curtain between them, and Allāh revealed, "O you who believe, do not enter the houses of the Prophet" (33:53).[^bukh4791]
 

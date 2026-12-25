@@ -27,7 +27,7 @@ primary_source: "*Subul al-Hudā*, 2:438–443, 5:382–409, 6:296–302"
 
 *The town of Thaqīf, rich in vines and date palms*
 
-Al-Ṭāʾif is a town rich in vines and date palms, three stages east of [[Makkah al-Mukarramah|Makkah]].[^s5.408] It was the town of [[Banū Thaqīf|Thaqīf]]. The Prophet ﷺ went there to seek their help after the death of [[Abū Ṭālib]] and was driven out,[^s2.438] besieged it in 8 AH without taking it,[^s5.382][^bukh4325] and received the delegation of Thaqīf, who accepted Islam, after [[Ghazwat Tabūk|Tabūk]].[^s6.296]
+Al-Ṭāʾif is a town rich in vines and date palms, three stages east of [[Makkah al-Mukarramah|Makkah]].[^s5.408] It was the town of [[Banū Thaqīf|Thaqīf]]. The Prophet ﷺ went there to seek their help after the death of [[Abū Ṭālib]] and was driven out,[^s2.438] besieged it in 8 AH without taking it,[^s5.382][^bukh4325] and received the [[ʿĀm al-Wufūd|delegation]] of Thaqīf, who accepted Islam, after [[Ghazwat Tabūk|Tabūk]].[^s6.296]
 
 ## The town
 
@@ -51,7 +51,7 @@ How long the siege lasted is disputed, the reports ranging from ten-odd nights t
 
 ## Islam and the end of al-Lāt
 
-ʿUrwah b. Masʿūd ﵁ accepted Islam and returned to call his people to it, and they shot him dead. Months later Thaqīf, seeing that they could not fight the Arabs around them, sent a [[Wafd Thaqīf|delegation]] to [[al-Madīnah al-Munawwarah|Madīnah]], which arrived in Ramaḍān after Tabūk.[^s6.296] They asked to keep al-Lāt for three years, and then for shorter terms, but the Prophet ﷺ refused and said that he would send [[Abū Sufyān b. Ḥarb]] and [[al-Mughīrah b. Shuʿbah]] ﵄ to demolish it.[^s6.296][^s6.297]
+[[ʿUrwah b. Masʿūd al-Thaqafī|ʿUrwah b. Masʿūd]] ﵁ accepted Islam and returned to call his people to it, and they shot him dead. Months later Thaqīf, seeing that they could not fight the Arabs around them, sent a [[Wafd Thaqīf|delegation]] to [[al-Madīnah al-Munawwarah|Madīnah]], which arrived in Ramaḍān after Tabūk.[^s6.296] They asked to keep al-Lāt for three years, and then for shorter terms, but the Prophet ﷺ refused and said that he would send [[Abū Sufyān b. Ḥarb]] and [[al-Mughīrah b. Shuʿbah]] ﵄ to demolish it.[^s6.296][^s6.297]
 
 When the delegates came home, Thaqīf at first rejected the demolition and meant to fight, but after two or three days they gave way and accepted Islam. The whole town came out to watch, not believing that the idol could be destroyed.[^s6.299] Al-Mughīrah took an axe to it while his clan, the Banū Muʿattib, stood guard for fear that he would be struck down as ʿUrwah had been.[^s6.226] He struck and fell, and the people cried out that the idol had killed him; he then sprang up, broke the door, and with his companions demolished the building stone by stone to the ground.[^s6.299] Its gold, silver and other wealth were taken,[^s6.227] and the debts of ʿUrwah and his brother al-Aswad were paid out of it.[^s6.298] The Prophet ﷺ ordered [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ to build the mosque of al-Ṭāʾif where the idol had stood.[^s6.299] At the place to which the Prophet ﷺ had moved up during the siege, Thaqīf built a mosque after they accepted Islam.[^s5.383]
 

@@ -63,7 +63,7 @@ A delegation of her people also came and ransomed children and women, and took t
 
 Juwayriyah is among the wives with whom the Prophet ﷺ is agreed to have consummated marriage.[^s11.145] He placed her behind the veil and apportioned her a turn.[^b8.210] [^s11.227] According to a *mursal* report of Mujāhid, she once told him that his other wives boasted over her, saying that he had not married her. He answered, "Did I not make your dower great? Did I not free forty of your people?"[^s11.211]
 
-He came in to her on a Friday while she was fasting and asked whether she had fasted the day before. She said no; he asked whether she intended to fast the next day, and when she again said no, he told her to break her fast.[^bukh1986] He once came in to her and asked, "Is there any food?" She said that there was only a bone of a sheep which her freedwoman had been given as charity. He told her to bring it near, "for it has reached its place."[^musl1073]
+He came in to her on a Friday while she was [[Ṣawm al-Nabī|fasting]] and asked whether she had fasted the day before. She said no; he asked whether she intended to fast the next day, and when she again said no, he told her to break her fast.[^bukh1986] He once came in to her and asked, "Is there any food?" She said that there was only a bone of a sheep which her freedwoman had been given as charity. He told her to bring it near, "for it has reached its place."[^musl1073]
 
 ## Remembrance of Allāh
 

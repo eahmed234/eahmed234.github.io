@@ -37,7 +37,7 @@ The expedition against [[Banū Qaynuqāʿ]] took place on a Saturday in the midd
 
 ## Background
 
-After the [[al-Hijrah ilā al-Madīnah|hijrah]] the unbelievers stood toward the Prophet ﷺ in three divisions: those with whom he made a truce, that they would neither fight him nor side with his enemy against him, who were the three groups of the Jews — Qurayẓah, al-Naḍīr and Banū Qaynuqāʿ; those who fought him and set enmity against him, who were [[Quraysh]]; and those who left him alone and waited to see where his affair would lead, as did groups of the Arabs. Among the last, some inwardly loved his prevailing, like [[Banū Khuzāʿah]], and the reverse was true of Banū Bakr; others were with him outwardly and with his enemy, and these were the hypocrites.[^s4.179]
+After the [[al-Hijrah ilā al-Madīnah|hijrah]] the unbelievers stood toward the Prophet ﷺ in three divisions: those with whom he made a truce, that they would neither fight him nor side with his enemy against him, who were the three groups of the Jews — Qurayẓah, al-Naḍīr and Banū Qaynuqāʿ; those who fought him and set enmity against him, who were [[Quraysh]]; and those who left him alone and waited to see where his affair would lead, as did groups of the Arabs. Among the last, some inwardly loved his prevailing, like [[Banū Khuzāʿah]], and the reverse was true of Banū Bakr; others were with him outwardly and with his enemy, and these were the [[al-Munāfiqūn|hypocrites]].[^s4.179]
 
 When he came to Madīnah as an emigrant all the Jews made a truce with him. He wrote a document between himself and them, attached each people to their allies, set a security between them, and laid conditions on them, among them that they would not back an enemy against him.[^s4.179]
 

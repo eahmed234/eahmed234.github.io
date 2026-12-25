@@ -26,7 +26,7 @@ primary_source: "*Subul al-Hudā*, 6:287–291"
 
 *The tribe whose delegation vied with the Muslims in speeches and verse*
 
-Banū Tamīm were an Arab tribe. In year 9 AH [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ sent an expedition against them, and a number of their chiefs then came to him on account of the captives. The delegation accepted Islam.[^s6.212][^s6.287][^s6.290]
+Banū Tamīm were an Arab tribe. In year 9 AH [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ sent an expedition against them, and a number of their chiefs then came to him on account of the captives. The [[ʿĀm al-Wufūd|delegation]] accepted Islam.[^s6.212][^s6.287][^s6.290]
 
 ## Chief men
 

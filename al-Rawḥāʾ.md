@@ -30,7 +30,7 @@ The Prophet ﷺ swore by Him in whose hand was his soul that the son of Maryam w
 
 Prophets of the past are also reported to have passed it. Mūsā crossed al-Rawḥāʾ on pilgrimage, riding a red camel and wearing two short white cloaks.[^s1.211] Seventy prophets passed by it as pilgrims, dressed in wool, their camels reined with palm fibre.[^s1.211]
 
-The Prophet ﷺ said that when Satan hears the call to prayer, he goes off until he is at al-Rawḥāʾ.[^musl388]
+The Prophet ﷺ said that when Satan hears the [[al-Adhān|call to prayer]], he goes off until he is at al-Rawḥāʾ.[^musl388]
 
 [[ʿAbdullāh b. ʿUmar]] ﵄ reported that the Prophet ﷺ prayed where the small mosque stood, short of the mosque at Sharaf al-Rawḥāʾ. The small mosque was on the right edge of the road to Makkah, about a stone's throw from the larger one.[^bukh485] Sālim b. ʿAbdullāh sought out the places on the road where his father had prayed, having seen the Prophet ﷺ pray in them. As far as [[Mūsā b. ʿUqbah]] knew, Sālim agreed with Nāfiʿ on all of these places; the two differed only over a mosque at Sharaf al-Rawḥāʾ.[^bukh483] Ibn ʿUmar also used to pray facing the *ʿirq* at the Munṣaraf (turning) of al-Rawḥāʾ.[^bukh486]
 

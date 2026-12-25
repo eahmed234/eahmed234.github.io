@@ -44,7 +44,7 @@ Salāmah was among those who made the second [[al-Hijrah ilā al-Ḥabashah|emig
 
 When the Prophet ﷺ raised his head from the bowing, he would pray for men by name: "O Allāh, save [[al-Walīd b. al-Walīd]], Salamah b. Hishām, [[ʿAyyāsh b. Abī Rabīʿah]] and the oppressed among the believers."[^bukh804] When he wished to pray for or against someone, he made *qunūt* after the bowing; in it he would sometimes say this prayer for these men, and he said it aloud.[^bukh4560] One report places it in the night prayer (*ʿishāʾ*),[^bukh4598] another in the dawn prayer.[^musl675] In one report he made *qunūt* for a month. [[Abū Hurayrah]] ﵁ noticed that he had afterwards stopped praying for these men, and was answered: "Do you not see that they have arrived?"[^musl675]
 
-In another account, ʿAyyāsh, Salāmah and al-Walīd fled from the polytheists, and the Prophet ﷺ, learning that they had got out, prayed for them on raising his head from the bowing.[^i3.131a] When Salāmah escaped from [[Quraysh]], his mother Ḍubāʿah spoke verses in *rajaz* metre, calling on the Lord of the Kaʿbah to make him prevail over every enemy.[^i3.131b]
+In another account, ʿAyyāsh, Salāmah and al-Walīd fled from the polytheists, and the Prophet ﷺ, learning that they had got out, prayed for them on [[Ṣalāt al-Nabī|raising his head from the bowing]].[^i3.131a] When Salāmah escaped from [[Quraysh]], his mother Ḍubāʿah spoke verses in *rajaz* metre, calling on the Lord of the Kaʿbah to make him prevail over every enemy.[^i3.131b]
 
 ## Muʾtah
 

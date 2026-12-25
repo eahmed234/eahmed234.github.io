@@ -62,7 +62,7 @@ In another report ʿAbdullāh was playing with [[Qutham b. al-ʿAbbās]] ﵁ and
 
 ʿAbdullāh and Ibn al-Zubayr later recalled going, with [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], to meet the Prophet ﷺ. Ibn al-Zubayr asked Ibn Jaʿfar whether he remembered it, and he answered: "Yes, and he carried us and left you."[^bukh3082] In another report it is Ibn Jaʿfar who puts the question to Ibn al-Zubayr, and the closing words are still understood as Ibn Jaʿfar's.[^musl2427][^musl2427b]
 
-ʿAbdullāh also reported seeing the Prophet ﷺ eat fresh dates with cucumber.[^bukh5440]
+ʿAbdullāh also reported seeing the Prophet ﷺ eat fresh [[Ṭaʿām al-Nabī|dates with cucumber]].[^bukh5440]
 
 ## Narration
 

@@ -23,7 +23,7 @@ primary_source: "*Subul al-Hudā*, 6:326–328"
 # Banū Ḥanīfah (بنو حنيفة)
 *The people of al-Yamāmah from whom came Thumāmah b. Uthāl and Musaylimah the Liar*
 
-Banū Ḥanīfah were descendants of Ḥanīfah b. Lujaym b. Ṣaʿb, of the line of Bakr b. Wāʾil.[^s6.328] Their country was al-Yamāmah,[^s6.326] a large land with villages, forts and palms.[^s6.74] Thumāmah b. Uthāl, chief of its people, was one of them and accepted Islam after being taken captive.[^musl1764][^s6.72] So was Musaylimah, who claimed to be a prophet after their delegation came to the Prophet ﷺ.[^s6.326]
+Banū Ḥanīfah were descendants of Ḥanīfah b. Lujaym b. Ṣaʿb, of the line of Bakr b. Wāʾil.[^s6.328] Their country was al-Yamāmah,[^s6.326] a large land with villages, forts and palms.[^s6.74] Thumāmah b. Uthāl, chief of its people, was one of them and accepted Islam after being taken captive.[^musl1764][^s6.72] So was [[Musaylimah al-Kadhdhāb|Musaylimah]], who claimed to be a prophet after their [[ʿĀm al-Wufūd|delegation]] came to the Prophet ﷺ.[^s6.326]
 
 ## Before the Hijrah
 
@@ -49,7 +49,7 @@ In [[Ibn Isḥāq]]'s account, Musaylimah was brought to the Prophet ﷺ, screen
 
 Back in al-Yamāmah, Musaylimah apostatised and claimed to be a prophet and a partner with Muḥammad ﷺ in the affair. He composed rhymed prose in imitation of the Qurʾān, lifted the prayer from his followers and made wine and fornication lawful to them, while still testifying that the Messenger of Allāh ﷺ was a prophet. Banū Ḥanīfah agreed with him on this.[^s6.326]
 
-Musaylimah wrote to the Prophet ﷺ claiming half of the affair. The Prophet ﷺ replied, addressing him as the Liar, that the earth is Allāh's and He gives it to whom He wills of His servants; the exchange is dated to the end of 10 AH.[^s6.326] In [[Ibn Saʿd]]'s account the Prophet ﷺ wrote first, calling Musaylimah to Islam through [[ʿAmr b. Umayyah al-Ḍamrī]], and Musaylimah answered that he was a prophet like him and asked him to divide the land with him.[^s11.358] When two messengers of Musaylimah brought his letter and professed what he professed, the Prophet ﷺ told them that he would have struck their necks were it not that messengers are not killed.[^s6.327] The Prophet ﷺ had also dreamed of two gold bracelets on his hands, which flew away when he blew on them. He interpreted them as two liars who would come out after him, al-ʿAnsī and Musaylimah, the man of al-Yamāmah.[^bukh3621]
+Musaylimah wrote to the Prophet ﷺ claiming half of the affair. The Prophet ﷺ replied, addressing him as the Liar, that the earth is Allāh's and He gives it to whom He wills of His servants; the exchange is dated to the end of 10 AH.[^s6.326] In [[Ibn Saʿd]]'s account the Prophet ﷺ wrote first, calling Musaylimah to Islam through [[ʿAmr b. Umayyah al-Ḍamrī]], and Musaylimah answered that he was a prophet like him and asked him to divide the land with him.[^s11.358] When two messengers of Musaylimah brought his letter and professed what he professed, the Prophet ﷺ told them that he would have struck their necks were it not that messengers are not killed.[^s6.327] The Prophet ﷺ had also [[Nawm al-Nabī|dreamed]] of two gold bracelets on his hands, which flew away when he blew on them. He interpreted them as two liars who would come out after him, al-ʿAnsī and Musaylimah, the man of al-Yamāmah.[^bukh3621]
 
 ## The battle of al-Yamāmah
 

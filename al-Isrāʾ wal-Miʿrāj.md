@@ -86,7 +86,7 @@ There he saw Jibrīl with six hundred wings, one of which filled the horizon.[^s
 ## The Garden and the Fire
 He was taken into the Garden, where the domes were of pearl and the soil was musk.[^musl163] He came to a river whose banks were domes of hollowed pearl. "What is this, Jibrīl?" he asked. "This is al-Kawthar, which your Lord has given you."[^bukh4964][^bukh6581]
 
-In other reports, on the door of the Garden was written: "Charity is repaid ten times over, and a loan eighteen." A girl who met him there said that she was for [[Zayd b. Ḥārithah]] ﵁. He heard a faint sound and was told that it was [[Bilāl b. Rabāḥ|Bilāl]] ﵁ the muʾadhdhin. When Abū Bakr ﵁ said that the birds there were delicate, he answered: "Those who eat them are more delicate than they, and I hope that you will eat of them."[^s3.90][^s3.91]
+In other reports, on the door of the Garden was written: "Charity is repaid ten times over, and a loan eighteen." A girl who met him there said that she was for [[Zayd b. Ḥārithah]] ﵁. He heard a faint sound and was told that it was [[Bilāl b. Rabāḥ|Bilāl]] ﵁ the [[al-Adhān|muʾadhdhin]]. When Abū Bakr ﵁ said that the birds there were delicate, he answered: "Those who eat them are more delicate than they, and I hope that you will eat of them."[^s3.90][^s3.91]
 
 The Fire was shown to him, and in it those who eat people's flesh, eating carrion, and the man who hamstrung the she-camel.[^s3.91] Mālik, its keeper, was a frowning man who had not laughed since he was created.[^s3.91][^s3.93] That night he saw the Dajjāl also.[^bukh3239]
 

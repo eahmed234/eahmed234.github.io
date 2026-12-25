@@ -32,7 +32,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (6:17
 # al-Mundhir b. ʿAmr (المنذر بن عمرو)
 *Naqīb at al-ʿAqabah, man of Badr and commander of the Qurrāʾ at Biʾr Maʿūnah*
 
-Al-Mundhir b. ʿAmr al-Sāʿidī ﵁ was a Companion of the [[al-Anṣār|Anṣār]], one of the *naqībs* (leaders) at the pledge of al-ʿAqabah and a man of Badr.[^i6.171] The Prophet ﷺ gave him command of the Qurrāʾ (Qurʾān reciters) sent to Biʾr Maʿūnah, where he was killed.[^s6.58][^i6.171]
+Al-Mundhir b. ʿAmr al-Sāʿidī ﵁ was a Companion of the [[al-Anṣār|Anṣār]], one of the *naqībs* (leaders) at the pledge of al-ʿAqabah and a [[Ahl Badr|man of Badr]].[^i6.171] The Prophet ﷺ gave him command of the Qurrāʾ (Qurʾān reciters) sent to Biʾr Maʿūnah, where he was killed.[^s6.58][^i6.171]
 
 ## Name and lineage
 

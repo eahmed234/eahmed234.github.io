@@ -93,7 +93,7 @@ When the verse "And the poets, the misguided follow them" ([[al-Shuʿarāʾ]] 26
 
 ## Merits and worship
 
-On a journey with the Prophet ﷺ, on a day so hot that a man would put his hand on his head, none of the party was fasting except the Prophet ﷺ and Ibn Rawāḥah;[^bukh1945] in Muslim's report this was in Ramaḍān.[^musl1122]
+On a journey with the Prophet ﷺ, on a day so hot that a man would put his hand on his head, none of the party was [[Ṣawm al-Nabī|fasting]] except the Prophet ﷺ and Ibn Rawāḥah;[^bukh1945] in Muslim's report this was in Ramaḍān.[^musl1122]
 
 The Prophet ﷺ said: "What an excellent man is ʿAbdullāh b. Rawāḥah." When Ibn Rawāḥah met one of his companions he would say, "Come, let us believe in our Lord for an hour", and the Prophet ﷺ said: "May Allāh have mercy on Ibn Rawāḥah: he loves the gatherings in which the angels take pride."[^i4.73]
 
@@ -115,7 +115,7 @@ At the farewell Ibn Rawāḥah wept, not out of love of the world but because of
 
 At Maʿān the Muslims, having heard of the enemy's great numbers, spent two nights considering whether to write to the Prophet ﷺ. Ibn Rawāḥah heartened them: what they disliked was the very thing they had set out seeking, martyrdom; they fought not with numbers or strength but with this religion, and before them lay one of two good things, victory or martyrdom. The people said he had spoken the truth.[^s6.148] When Jaʿfar was killed he took the banner and advanced on horseback, hesitating somewhat and urging himself in verse to dismount.[^s6.149] A cousin brought him a piece of meat on the bone to give him strength; he took one bite, heard the crush of the fighting, threw it away, took his sword and fought until he was killed. The banner fell, the two sides became mingled and some of the people fled. [[Thābit b. Aqram]] then took the banner, and it passed to [[Khālid b. al-Walīd]].[^s6.150]
 
-The Prophet ﷺ announced the deaths of Zayd, Jaʿfar and Ibn Rawāḥah to the people before news of them arrived, his eyes shedding tears.[^bukh4262] It is reported that after announcing Zayd's death he fell silent until the faces of the Anṣār changed, and then announced Ibn Rawāḥah's.[^s6.154] In another report he said he had seen the three on couches of gold in a dream, and that Ibn Rawāḥah's couch was turned aside from the other two because he had hesitated before going on.[^s6.153] It is reported that Zayd, Jaʿfar and Ibn Rawāḥah were buried in one grave.[^s6.150]
+The Prophet ﷺ announced the deaths of Zayd, Jaʿfar and Ibn Rawāḥah to the people before news of them arrived, his eyes shedding tears.[^bukh4262] It is reported that after announcing Zayd's death he fell silent until the faces of the Anṣār changed, and then announced Ibn Rawāḥah's.[^s6.154] In another report he said he had seen the three on couches of gold [[Nawm al-Nabī|in a dream]], and that Ibn Rawāḥah's couch was turned aside from the other two because he had hesitated before going on.[^s6.153] It is reported that Zayd, Jaʿfar and Ibn Rawāḥah were buried in one grave.[^s6.150]
 
 ## Disputed points
 

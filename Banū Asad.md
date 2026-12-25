@@ -38,7 +38,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:364; 6:34–35, 77–78, 266�
 # Banū Asad (بنو أسد)
 *The tribe of Asad b. Khuzaymah in Najd*
 
-**Banū Asad b. Khuzaymah** were an Arab tribe with waters in Najd.[^s6.34][^s6.35] Led by Ṭulayḥah b. Khuwaylid, they marched with the confederates against [[al-Madīnah al-Munawwarah|Madīnah]] in [[Ghazwat al-Khandaq|the campaign of al-Khandaq]].[^s4.364] Ten of their men came to the Prophet ﷺ as a delegation in the year 9 AH,[^s6.266] and after his death the tribe rallied to Ṭulayḥah, who claimed prophethood.[^b9.437] They are to be distinguished from Banū Asad b. ʿAbd al-ʿUzzā b. Quṣayy, a clan of [[Quraysh]].[^s2.170]
+**Banū Asad b. Khuzaymah** were an Arab tribe with waters in Najd.[^s6.34][^s6.35] Led by Ṭulayḥah b. Khuwaylid, they marched with the confederates against [[al-Madīnah al-Munawwarah|Madīnah]] in [[Ghazwat al-Khandaq|the campaign of al-Khandaq]].[^s4.364] Ten of their men came to the Prophet ﷺ as a [[ʿĀm al-Wufūd|delegation]] in the year 9 AH,[^s6.266] and after his death the tribe rallied to Ṭulayḥah, who claimed prophethood.[^b9.437] They are to be distinguished from Banū Asad b. ʿAbd al-ʿUzzā b. Quṣayy, a clan of [[Quraysh]].[^s2.170]
 
 ## Lands and allies
 
@@ -70,7 +70,7 @@ The Prophet ﷺ also asked Naqādah for a she-camel good for milking and riding.
 
 ## Ṭulayḥah and the apostasy
 
-[[Sinān b. Abī Sinān al-Asadī|Sinān b. Abī Sinān]] ﵁, who is reported to have been over Banū Mālik, is said to have been the first to write to the Prophet ﷺ with the news of Ṭulayḥah.[^i3.156][^i3.157] The Prophet ﷺ, even in his final illness, fought al-Aswad, Musaylimah, Ṭulayḥah and their followers by means of envoys. He sent Ḍirār b. al-Azwar to ʿAwf al-Zurqānī of Banū al-Ṣaydāʾ, Sinān al-Asadī al-Ghanmī and Quḍāʿī al-Dīlamī.[^s11.360]
+[[Sinān b. Abī Sinān al-Asadī|Sinān b. Abī Sinān]] ﵁, who is reported to have been over Banū Mālik, is said to have been the first to write to the Prophet ﷺ with the news of Ṭulayḥah.[^i3.156][^i3.157] The Prophet ﷺ, even in his final illness, fought al-Aswad, [[Musaylimah al-Kadhdhāb|Musaylimah]], Ṭulayḥah and their followers by means of envoys. He sent Ḍirār b. al-Azwar to ʿAwf al-Zurqānī of Banū al-Ṣaydāʾ, Sinān al-Asadī al-Ghanmī and Quḍāʿī al-Dīlamī.[^s11.360]
 
 When the Prophet ﷺ died, Banū Asad, Ṭayyiʾ and many others rallied round Ṭulayḥah, who claimed prophethood.[^b9.437] In [[Ḥurūb al-Riddah|the fighting against the apostates]] Ṭulayḥah and his brother Salamah killed ʿUkkāshah and [[Thābit b. Aqram]] ﵄, whom [[Khālid b. al-Walīd]] ﵁ had sent ahead as scouts,[^b9.501] in the year 11 or, it is said, 12.[^b9.491] Khālid met Ṭulayḥah's side at Buzākhah and defeated them, and Ṭulayḥah fled to al-Shām.[^i3.440] He later returned to Islam[^i4.440] and was present with the Muslims at al-Qādisiyyah and Nihāwand.[^i3.440]
 

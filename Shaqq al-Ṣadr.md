@@ -55,7 +55,7 @@ In the report of the birds he was then weighed against ten of his community, the
 
 His chest was opened four times, the first being in childhood among Banū Saʿd.[^s2.59]
 
-- **At ten years of age.** [[Ubayy b. Kaʿb]] ﵁ related, through a chain of reliable narrators, that [[Abū Hurayrah]] ﵁ asked the Prophet ﷺ about the first sign of prophethood that came to him. He told of two men who, when he was ten, laid him down and split his chest, as it seemed to him without blood or pain, removed rancour and envy and put compassion and mercy into his heart.[^s2.60][^s2.61]
+- **At ten years of age.** [[Ubayy b. Kaʿb]] ﵁ related, through a chain of reliable narrators, that [[Abū Hurayrah]] ﵁ asked the Prophet ﷺ about the first [[Muʿjizāt al-Nabī|sign of prophethood]] that came to him. He told of two men who, when he was ten, laid him down and split his chest, as it seemed to him without blood or pain, removed rancour and envy and put compassion and mercy into his heart.[^s2.60][^s2.61]
 - **At the start of his mission.** In a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, Jibrīl laid him on his back, took out his heart, removed from it what Allāh willed, washed it in a basin of Zamzam water, returned it and sealed his back.[^s2.61][^s2.62]
 - **On the night of the Isrāʾ.** The Prophet ﷺ said that a gold basin filled with wisdom and faith was brought, that he was split from the throat to the lower belly, and that his belly was washed with Zamzam water and filled with wisdom and faith.[^bukh3207] In the report of [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁, the roof of his house in Makkah was opened and Jibrīl descended, opened his chest and washed it before taking him up to the heaven.[^bukh349]
 

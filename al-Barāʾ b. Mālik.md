@@ -29,11 +29,11 @@ primary_source: "*al-Iṣābah*, no. 620 (1:412–414)"
 # al-Barāʾ b. Mālik (البراء بن مالك الأنصاري)
 *Camel-chanter of the Prophet ﷺ, who threw himself into the garden at al-Yamāmah and was martyred at Tustar*
 
-al-Barāʾ b. Mālik al-Anṣārī ﵁, the brother of [[Anas b. Mālik]] ﵁, chanted to the camels for the Prophet ﷺ.[^i1.412] The Prophet ﷺ named him among those whose oath Allāh would fulfil. He fought in the walled garden where Musaylimah had taken refuge on the day of al-Yamāmah, and was martyred at Tustar.[^i1.413][^i1.414]
+al-Barāʾ b. Mālik al-Anṣārī ﵁, the brother of [[Anas b. Mālik]] ﵁, chanted to the camels for the Prophet ﷺ.[^i1.412] The Prophet ﷺ named him among those whose oath Allāh would fulfil. He fought in the walled garden where [[Musaylimah al-Kadhdhāb|Musaylimah]] had taken refuge on the day of al-Yamāmah, and was martyred at Tustar.[^i1.413][^i1.414]
 
 ## Lineage and family
 
-His father was [[Mālik b. al-Naḍr]],[^i1.412] and the line of his brother Anas runs al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār, of the [[al-Anṣār|Anṣār]] and [[al-Khazraj]].[^i1.275][^i1.276] He was the elder of the two brothers.[^b9.333] Whether they shared a mother is disputed.[^i1.412]
+His father was Mālik b. al-Naḍr,[^i1.412] and the line of his brother Anas runs al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār, of the [[al-Anṣār|Anṣār]] and [[al-Khazraj]].[^i1.275][^i1.276] He was the elder of the two brothers.[^b9.333] Whether they shared a mother is disputed.[^i1.412]
 
 ## With the Prophet ﷺ
 
@@ -77,7 +77,7 @@ His brother Anas narrated from him.[^i1.413]
 
 ## Disputed points
 
-**His mother.** Abū Ḥātim held that al-Barāʾ was Anas's brother through their father. [[Ibn Saʿd]] held that he was his full brother, their mother being Umm Sulaym. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] questions this: al-Barāʾ's brother through his mother was Sharīk b. Saḥmāʾ, whose mother was Saḥmāʾ, whereas Anas's mother was without disagreement Umm Sulaym.[^i1.412]
+**His mother.** Abū Ḥātim held that al-Barāʾ was Anas's brother through their father. [[Ibn Saʿd]] held that he was his full brother, their mother being [[Umm Sulaym bint Milḥān|Umm Sulaym]]. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] questions this: al-Barāʾ's brother through his mother was Sharīk b. Saḥmāʾ, whose mother was Saḥmāʾ, whereas Anas's mother was without disagreement Umm Sulaym.[^i1.412]
 
 **The year of his death.** He was martyred on the day of the fortress of Tustar in the caliphate of ʿUmar ﵁, in the year 20; it is also said before that, and in the year 23.[^i1.413] Sayf b. ʿUmar's account places the taking of Tustar by force in the year 17.[^b10.34][^b10.57] Sayf also mentioned that al-Hurmuzān was the one who killed him.[^i1.413]
 

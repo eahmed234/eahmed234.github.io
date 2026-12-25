@@ -48,7 +48,7 @@ The Prophet ﷺ put two of the slain together in one cloth and laid first in the
 
 The Prophet ﷺ said more than once that Uḥud loves us and we love it.[^s4.243] He said it on coming within sight of al-Madīnah on the return from [[Ghazwat Tabūk|Tabūk]]: "This is Ṭābah, and this is Uḥud, a mountain that loves us and we love it."[^bukh4422][^musl1392] [[Anas b. Mālik|Anas]] ﵁ reports the same words said when Uḥud came into his view.[^musl1365]
 
-The Prophet ﷺ once climbed Uḥud with [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵃, and it shook with them. He said, "Be still, Uḥud, for on you are a prophet, a *ṣiddīq* (man of truth) and two martyrs."[^bukh3675] In another report he struck it with his foot as he said this.[^bukh3686]
+The Prophet ﷺ once climbed Uḥud with [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵃, and [[Muʿjizāt al-Nabī|it shook with them]]. He said, "Be still, Uḥud, for on you are a prophet, a *ṣiddīq* (man of truth) and two martyrs."[^bukh3675] In another report he struck it with his foot as he said this.[^bukh3686]
 
 According to a report with a weak chain, Uḥud is one of the pillars of Paradise. Another report places it at one of the gates of Paradise and tells those who pass it to eat of its trees, even its thorn trees; another places it on one of the *turaʿ* of Paradise.[^s4.243]
 

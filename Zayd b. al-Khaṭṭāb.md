@@ -48,7 +48,7 @@ He was present at Badr[^s4.101] and the other battles.[^i2.500] On the day of [[
 
 The banner of the Muslims was with Zayd at al-Yamāmah in 12 AH.[^i2.500] In another account it was the banner of the [[al-Muhājirūn|Muhājirūn]]: he kept advancing with it until he was killed and it fell, and [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁ took it up.[^b9.495]
 
-Before his death Zayd killed al-Rajjāl b. ʿUnfuwah, a man who had accepted Islam and read [[Sūrat al-Baqarah]], then apostatised and testified that Musaylimah was a messenger.[^b9.495][^b9.507] [[Waḥshī b. Ḥarb|Waḥshī]] related that as he made for Musaylimah, a man of the [[al-Anṣār|Anṣār]] made for him from the other side.[^s4.217] It is said that this man, who struck Musaylimah with his sword, was Zayd, though the better-known identification is ʿAbdullāh b. Zayd b. ʿĀṣim.[^s4.218] Zayd's companion in brotherhood, Maʿn b. ʿAdī, was also killed at al-Yamāmah.[^b9.495]
+Before his death Zayd killed al-Rajjāl b. ʿUnfuwah, a man who had accepted Islam and read [[Sūrat al-Baqarah]], then apostatised and testified that [[Musaylimah al-Kadhdhāb|Musaylimah]] was a messenger.[^b9.495][^b9.507] [[Waḥshī b. Ḥarb|Waḥshī]] related that as he made for Musaylimah, a man of the [[al-Anṣār|Anṣār]] made for him from the other side.[^s4.217] It is said that this man, who struck Musaylimah with his sword, was Zayd, though the better-known identification is ʿAbdullāh b. Zayd b. ʿĀṣim.[^s4.218] Zayd's companion in brotherhood, Maʿn b. ʿAdī, was also killed at al-Yamāmah.[^b9.495]
 
 ## ʿUmar's grief
 

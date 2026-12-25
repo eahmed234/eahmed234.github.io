@@ -53,7 +53,7 @@ On the night he went with the jinn and recited the Qurʾān to them, his Compani
 
 ## The mountain moves
 
-The Messenger of Allāh ﷺ was on Ḥirāʾ with [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]], [[ʿUthmān b. ʿAffān|ʿUthmān]], [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵃ when the rock moved. He said, "Be still, for there is none on you but a prophet, or a truthful one (*ṣiddīq*), or a martyr." Another report has "Be still, Ḥirāʾ" and adds [[Saʿd b. Abī Waqqāṣ]] ﵁ to those present.[^musl2417] In the report of [[Saʿīd b. Zayd]] ﵁ the Prophet ﷺ struck the mountain with his foot, and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ and Saʿīd himself were also there.[^s9.506] A similar event is reported of [[Jabal Uḥud|Uḥud]].[^s9.506]
+The Messenger of Allāh ﷺ was on Ḥirāʾ with [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]], [[ʿUthmān b. ʿAffān|ʿUthmān]], [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵃ when [[Muʿjizāt al-Nabī|the rock moved]]. He said, "Be still, for there is none on you but a prophet, or a truthful one (*ṣiddīq*), or a martyr." Another report has "Be still, Ḥirāʾ" and adds [[Saʿd b. Abī Waqqāṣ]] ﵁ to those present.[^musl2417] In the report of [[Saʿīd b. Zayd]] ﵁ the Prophet ﷺ struck the mountain with his foot, and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ and Saʿīd himself were also there.[^s9.506] A similar event is reported of [[Jabal Uḥud|Uḥud]].[^s9.506]
 
 ## In reports of the Kaʿbah
 

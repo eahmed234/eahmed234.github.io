@@ -52,7 +52,7 @@ Quraysh sent men out to rouse the tribes, and Abū Sufyān gathered nearly three
 
 The Prophet's uncle [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ sent word of the army by a man of Ghifār; the letter was read to the Prophet ﷺ at Qubāʾ by [[Ubayy b. Kaʿb]] ﵁, who was told to keep it secret.[^s4.182] Scouts confirmed that the Makkans had camped outside Madīnah and turned their animals loose in the crops, and the leaders of [[al-Aws]] and [[al-Khazraj]] spent the night armed at the mosque door.[^s4.183][^s4.184b]
 
-The Prophet ﷺ had seen a dream: that he was wearing a strong coat of mail, which he took to be Madīnah; that the edge of his sword was notched, which stood for what befell the believers at Uḥud, or, in another report, for the killing of a man of his family; and that cattle were being slaughtered, which he took to mean that some of his Companions would fall.[^s4.184]
+The Prophet ﷺ had seen [[Nawm al-Nabī|a dream]]: that he was wearing a strong coat of mail, which he took to be Madīnah; that the edge of his sword was notched, which stood for what befell the believers at Uḥud, or, in another report, for the killing of a man of his family; and that cattle were being slaughtered, which he took to mean that some of his Companions would fall.[^s4.184]
 
 The Prophet ﷺ proposed staying in Madīnah and fighting in its streets if the enemy came in. This was the view of the senior [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]], and of [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]]. But a group of Muslims, most of them young men who had missed Badr, pressed to go out and meet the enemy, supported by Ḥamzah, [[Saʿd b. ʿUbādah]] ﵁ and others.[^s4.185]
 

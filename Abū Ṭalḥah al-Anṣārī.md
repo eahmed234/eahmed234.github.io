@@ -45,7 +45,7 @@ He was the husband of [[Umm Sulaym bint Milḥān]] ﵂.[^i2.502][^s5.330] When 
 
 ʿUrwah and [[Mūsā b. ʿUqbah]] state firmly that he was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]], though Ibn Ḥajar raises a possible conflict with this view.[^i2.503] The Prophet ﷺ made him the brother of [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁.[^s3.365][^musl2528] Abū Ṭalḥah took Anas by the hand to the Prophet ﷺ and offered him as a servant, saying that he was a clever boy.[^bukh2768]
 
-Once, when there was an alarm in [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ borrowed from him a horse called al-Mandūb and rode it.[^bukh2627] When a daughter of the Prophet ﷺ was buried, the Prophet ﷺ, sitting by the grave with tears in his eyes, asked whether there was anyone present who had not «يقارف» that night. Abū Ṭalḥah said that he had not, and at the Prophet's ﷺ bidding went down into the grave and buried her.[^bukh1342]
+Once, when there was an alarm in [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ [[Khuluq al-Nabī|borrowed from him a horse]] called al-Mandūb and rode it.[^bukh2627] When a daughter of the Prophet ﷺ was buried, the Prophet ﷺ, sitting by the grave with tears in his eyes, asked whether there was anyone present who had not «يقارف» that night. Abū Ṭalḥah said that he had not, and at the Prophet's ﷺ bidding went down into the grave and buried her.[^bukh1342]
 
 On a return from ʿUsfān, the Prophet's ﷺ camel stumbled and he fell together with [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂. Abū Ṭalḥah rushed to him, saying "May Allāh make me your ransom!" The Prophet ﷺ told him to see to the woman.[^bukh3085]
 

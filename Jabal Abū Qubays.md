@@ -18,7 +18,7 @@ primary_source: "*Subul al-Hudā*, 2:154; 3:262–263; 9:430–432"
 # Jabal Abū Qubays (جبل أبي قبيس)
 *A mountain of Makkah, once called al-Amīn*
 
-**Abū Qubays** is a well-known mountain in [[Makkah al-Mukarramah|Makkah]].[^s3.262] It and Quʿayqiʿān are the two mountains of Makkah known as *al-Akhshabān*.[^s2.174][^s5.374] Quraysh climbed it in a time of drought to pray for rain,[^s2.131] a wronged merchant cried out his complaint from it,[^s2.154] and it is named in reports of the splitting of the moon.[^s9.430]
+**Abū Qubays** is a well-known mountain in [[Makkah al-Mukarramah|Makkah]].[^s3.262] It and Quʿayqiʿān are the two mountains of Makkah known as *al-Akhshabān*.[^s2.174][^s5.374] Quraysh climbed it in a time of drought to pray for rain,[^s2.131] a wronged merchant cried out his complaint from it,[^s2.154] and it is named in reports of the [[Inshiqāq al-Qamar|splitting of the moon]].[^s9.430]
 
 ## Name
 

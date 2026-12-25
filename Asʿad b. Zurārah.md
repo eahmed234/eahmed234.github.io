@@ -66,7 +66,7 @@ Al-Nawwār bint Mālik, the mother of [[Zayd b. Thābit]] ﵁, reported that bef
 
 ## Death
 
-Asʿad was seized by *al-shawkah*, a redness that spreads over the face.[^s12.207] The Prophet ﷺ visited him[^i1.209] and had the side of his neck cauterised, but he lived only a little longer.[^s12.207] The Prophet ﷺ also said that Abū Umāmah's death would be an ill one for the Jews and the hypocrites, who would say that a true prophet's companion would not die, whereas he could do nothing against Allāh for himself or for his companion.[^s12.52]
+Asʿad was seized by *al-shawkah*, a redness that spreads over the face.[^s12.207] The Prophet ﷺ visited him[^i1.209] and had the side of his neck cauterised, but he lived only a little longer.[^s12.207] The Prophet ﷺ also said that Abū Umāmah's death would be an ill one for the Jews and the [[al-Munāfiqūn|hypocrites]], who would say that a true prophet's companion would not die, whereas he could do nothing against Allāh for himself or for his companion.[^s12.52]
 
 He died in the year of the Prophet's ﷺ arrival, before the mosque was finished, of *al-dhubḥah* and *al-shahqah*,[^s12.53] and before [[Ghazwat Badr al-Kubrā|Badr]].[^i1.209] Al-Wāqidī places his death at the head of nine months from the Hijrah,[^i1.208] Ibn Isḥāq in Shawwāl,[^i1.209] and Ibn al-Athīr in Shawwāl, seven months after the arrival.[^s12.52] Ibn al-Jawzī, however, places it in the second year.[^s12.52]
 

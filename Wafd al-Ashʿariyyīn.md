@@ -19,7 +19,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, no. 4230; *Subul al-Hudā*, 5:135�
 
 *The coming of the Ashʿarīs from Yemen, the people of the ship*
 
-The delegation of the Ashʿarīs (*Wafd al-Ashʿariyyīn*) was the coming to the Prophet ﷺ of [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ and men of his people from Yemen. When news of the Prophet's ﷺ going forth reached them, they set out by ship as emigrants to him. The ship cast them to [[Abyssinia|al-Ḥabashah]], where they stayed with [[Jaʿfar b. Abī Ṭālib]] ﵁, and they reached the Prophet ﷺ with Jaʿfar when he conquered [[Ghazwat Khaybar|Khaybar]]. He gave them a share of its spoils.[^bukh4230][^musl2502][^s5.135][^s6.273]
+The [[ʿĀm al-Wufūd|delegation]] of the Ashʿarīs (*Wafd al-Ashʿariyyīn*) was the coming to the Prophet ﷺ of [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ and men of his people from Yemen. When news of the Prophet's ﷺ going forth reached them, they set out by ship as emigrants to him. The ship cast them to [[Abyssinia|al-Ḥabashah]], where they stayed with [[Jaʿfar b. Abī Ṭālib]] ﵁, and they reached the Prophet ﷺ with Jaʿfar when he conquered [[Ghazwat Khaybar|Khaybar]]. He gave them a share of its spoils.[^bukh4230][^musl2502][^s5.135][^s6.273]
 
 ## The voyage from Yemen
 

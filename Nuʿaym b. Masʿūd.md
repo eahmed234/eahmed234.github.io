@@ -60,7 +60,7 @@ In the words "those to whom the people said" of [[Sūrat Āl ʿImrān]] 173, "th
 
 ## Envoy and narrator
 
-Nuʿaym was the Prophet's ﷺ envoy to Ibn Dhī al-Liḥyah and Ibn Mushaymiṣah al-Jubayrī.[^s11.373] He narrated from the Prophet ﷺ. In one report, he heard him tell the two messengers of Musaylimah: "Were it not that messengers are not killed, I would have struck your necks."[^i6.363]
+Nuʿaym was the Prophet's ﷺ envoy to Ibn Dhī al-Liḥyah and Ibn Mushaymiṣah al-Jubayrī.[^s11.373] He narrated from the Prophet ﷺ. In one report, he heard him tell the two messengers of [[Musaylimah al-Kadhdhāb|Musaylimah]]: "Were it not that messengers are not killed, I would have struck your necks."[^i6.363]
 
 ## Death
 

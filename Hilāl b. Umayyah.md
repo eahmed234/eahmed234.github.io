@@ -24,7 +24,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (6:428, no. 8998);
 # Hilāl b. Umayyah (هلال بن أمية) ﵁
 *Man of Badr, and one of the three whose repentance was accepted*
 
-Hilāl b. Umayyah ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at Badr and was one of the three whose repentance was accepted after they stayed behind from [[Ghazwat Tabūk|Tabūk]].[^i6.428][^bukh4418] He is also known for accusing his wife before the Prophet ﷺ, a case settled by *liʿān*, the exchange of sworn oaths between husband and wife.[^bukh4747][^musl1496]
+Hilāl b. Umayyah ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at Badr and was one of the three whose repentance was accepted after they stayed behind from [[Ghazwat Tabūk|Tabūk]].[^i6.428][^bukh4418] He is also known for accusing his wife before the Prophet ﷺ, a case [[Aqḍiyat al-Nabī|settled]] by *liʿān*, the exchange of sworn oaths between husband and wife.[^bukh4747][^musl1496]
 
 ## Lineage
 

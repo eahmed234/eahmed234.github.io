@@ -52,7 +52,7 @@ At the time of their conversion the two chiefs of the clan were Saʿd b. Muʿād
 
 After the [[Bayʿat al-ʿAqabah al-Ūlā|pledge of the twelve at al-ʿAqabah]], the Prophet ﷺ sent [[Muṣʿab b. ʿUmayr]] ﵁ to Madīnah with them.[^s3.197] [[Asʿad b. Zurārah]] ﵁ took Muṣʿab towards the quarters of Banū ʿAbd al-Ashhal and Banū Ẓafar, and they sat in a garden of Banū Ẓafar with men who had accepted Islam. Saʿd and Usayd were still polytheists, and Saʿd sent Usayd to drive the two visitors away.[^s3.198] Usayd came with his spear, but agreed to sit and listen; after hearing Muṣʿab and the Qurʾān he washed, purified his garments, testified to the truth and prayed.[^s3.198][^s3.199] He then sent Saʿd to them, and Saʿd too heard them and accepted Islam.[^s3.199]
 
-Saʿd told his clan that the speech of their men and women was forbidden to him until they believed in Allāh and His Messenger. By evening every man and woman in the quarter of Banū ʿAbd al-Ashhal was Muslim, except al-Uṣayrim ʿAmr b. Thābit, who held back until the day of [[Ghazwat Uḥud|Uḥud]].[^s3.199]
+Saʿd told his clan that the speech of their men and women was forbidden to him until they believed in Allāh and His Messenger. By evening every man and woman in the quarter of Banū ʿAbd al-Ashhal was Muslim, except [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim]] ʿAmr b. Thābit, who held back until the day of [[Ghazwat Uḥud|Uḥud]].[^s3.199]
 
 ## The pledge of the seventy and the qiblah
 

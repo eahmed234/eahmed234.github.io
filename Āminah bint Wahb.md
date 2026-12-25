@@ -44,7 +44,7 @@ Her full lineage was Āminah bint Wahb b. ʿAbd Manāf b. Zuhrah b. Kilāb b. Mu
 
 ## Her son's nursing
 
-Āminah told [[Ḥalīmah al-Saʿdiyyah]] ﵂ that for three nights she had been told to have her son nursed among Banū Saʿd b. Bakr, then in the family of Abū Dhuʾayb, and she told her what she had seen during the pregnancy and the birth.[^s1.386] When Ḥalīmah and her husband later brought the boy back, although they had been eager to keep him, Āminah would not let them go until they told her [[Shaqq al-Ṣadr|what had happened to him]]. She asked whether they had feared the devil for him, swore that the devil had no way against him, and said that her son would have a great affair.[^s1.390]
+Āminah told [[Ḥalīmah al-Saʿdiyyah]] ﵂ that for three nights she had been told to have her son nursed among [[Banū Saʿd|Banū Saʿd b. Bakr]], then in the family of Abū Dhuʾayb, and she told her what she had seen during the pregnancy and the birth.[^s1.386] When Ḥalīmah and her husband later brought the boy back, although they had been eager to keep him, Āminah would not let them go until they told her [[Shaqq al-Ṣadr|what had happened to him]]. She asked whether they had feared the devil for him, swore that the devil had no way against him, and said that her son would have a great affair.[^s1.390]
 
 ## The journey to Madīnah and her death
 
@@ -56,7 +56,7 @@ During the stay some Jews came to look at the boy, and Umm Ayman heard one of th
 
 ## The Prophet's ﷺ visit to her grave
 
-The Prophet ﷺ visited his mother's grave, and wept and moved those around him to weep. He said: "I asked my Lord's leave to seek forgiveness for my mother and He did not give me leave; and I asked His leave to visit her grave and He gave me leave." He then told people to visit graves, because they remind one of death.[^musl976] In another report, from Buraydah ﵁, he visited the grave with two thousand men in armour, and more weeping was never seen than on that day; al-Ḥākim graded it sound.[^s2.126]
+The Prophet ﷺ visited his mother's grave, and wept and moved those around him to weep. He said: "I asked my Lord's leave to seek forgiveness for my mother and He did not give me leave; and I asked His leave to visit her grave and He gave me leave." He then told people to visit graves, because they remind one of death.[^musl976] In another report, from [[Buraydah b. al-Ḥuṣayb|Buraydah]] ﵁, he visited the grave with two thousand men in armour, and more weeping was never seen than on that day; al-Ḥākim graded it sound.[^s2.126]
 
 ## Disputed points
 

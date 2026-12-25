@@ -75,7 +75,7 @@ He breathed three times while drinking,[^bukh5631] saying, "It quenches better, 
 
 ## Drinks
 
-Milk is named by Ibn ʿAbbās as the drink dearest to him,[^s7.244] while ʿĀʾishah named the sweet, cold drink.[^s7.247] After drinking milk he rinsed his mouth and said, "It has fat."[^s7.244] On the day of [[ʿArafāt|ʿArafah]], when people disputed whether he was fasting, [[Umm al-Faḍl]] ﵂ sent him a cup of milk, and he drank it on his camel.[^s7.244] People mixed milk with cold water because it was warm from milking and the land was hot.[^s7.247]
+Milk is named by Ibn ʿAbbās as the drink dearest to him,[^s7.244] while ʿĀʾishah named the sweet, cold drink.[^s7.247] After drinking milk he rinsed his mouth and said, "It has fat."[^s7.244] On the day of [[ʿArafāt|ʿArafah]], when people disputed whether he was [[Ṣawm al-Nabī|fasting]], [[Umm al-Faḍl]] ﵂ sent him a cup of milk, and he drank it on his camel.[^s7.244] People mixed milk with cold water because it was warm from milking and the land was hot.[^s7.247]
 
 *Nabīdh*, made by steeping dates or raisins in water,[^s7.246] was made for him in a skin or a stone basin.[^s7.245] ʿĀʾishah said that it was made in the morning and drunk in the evening, and made in the evening and drunk in the morning.[^musl2005] Ibn ʿAbbās reported that raisins steeped overnight were drunk that day and afterwards; at the end of the third he drank it or gave it to others to drink, and what remained in the morning was poured away.[^s7.246]
 

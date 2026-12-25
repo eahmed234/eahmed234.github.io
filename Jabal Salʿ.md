@@ -43,7 +43,7 @@ After [[Ghazwat Tabūk|Tabūk]], on the morning of the fiftieth night, [[Kaʿb b
 ## The prayer for rain
 A man came into the mosque while the Prophet ﷺ was giving the Friday sermon and asked him to pray for rain. [[Anas b. Mālik]] ﵁ related that there was not a cloud in the sky, and that no house or dwelling stood between them and Salʿ. After the Prophet ﷺ prayed, a cloud like a shield rose from behind the mountain, spread across the middle of the sky and rained.[^bukh1013][^musl897]
 
-In an account of the delegation of [[Banū Fazārah]] in the year 9, after Tabūk, a cloud rose from behind Salʿ when the Prophet ﷺ prayed for rain, and [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ stood stripped, stopping the drain of his date-drying floor with his waist-wrapper so that the dates would not come out.[^s6.394]
+In an account of the [[ʿĀm al-Wufūd|delegation]] of [[Banū Fazārah]] in the year 9, after Tabūk, a cloud rose from behind Salʿ when the Prophet ﷺ prayed for rain, and [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ stood stripped, stopping the drain of his date-drying floor with his waist-wrapper so that the dates would not come out.[^s6.394]
 
 ## Other reports
 A slave girl of Kaʿb b. Mālik's family was grazing their sheep at Salʿ when she saw one of them dying, and slaughtered it with a broken stone. The Prophet ﷺ, when asked, said that it should be eaten.[^bukh2304] In another report she was grazing the sheep on the small mountain (*al-jubayl*) in the market, which is at Salʿ.[^bukh5502]

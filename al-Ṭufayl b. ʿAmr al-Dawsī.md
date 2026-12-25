@@ -36,7 +36,7 @@ primary_source: "*al-Iṣābah*, 3:422–424 (no. 4273); *Subul al-Hudā*, 2:417
 
 ## Lineage and family
 
-He was al-Ṭufayl b. ʿAmr b. Ṭarīf b. al-ʿĀṣ b. Thaʿlabah b. Sulaym b. Fahm b. Ghanm b. Daws al-Dawsī. It is also said that he was the son of ʿAbd ʿAmr b. ʿAbdillāh b. Mālik b. ʿAmr b. Fahm, and according to another account he was al-Ṭufayl b. ʿAmr b. Ḥumamah.[^i3.422] His sons included ʿAmr[^i4.536] and Dhābil,[^i2.335] from whom the report of the delegation of Khufāf b. Naḍlah is narrated.[^s6.329]
+He was al-Ṭufayl b. ʿAmr b. Ṭarīf b. al-ʿĀṣ b. Thaʿlabah b. Sulaym b. Fahm b. Ghanm b. Daws al-Dawsī. It is also said that he was the son of ʿAbd ʿAmr b. ʿAbdillāh b. Mālik b. ʿAmr b. Fahm, and according to another account he was al-Ṭufayl b. ʿAmr b. Ḥumamah.[^i3.422] His sons included ʿAmr[^i4.536] and Dhābil,[^i2.335] from whom the report of the [[ʿĀm al-Wufūd|delegation]] of Khufāf b. Naḍlah is narrated.[^s6.329]
 
 ## Acceptance of Islam
 
@@ -52,7 +52,7 @@ He told the Prophet ﷺ that he was obeyed among his people, and asked him to pr
 
 His father, a very old man, came to him, and al-Ṭufayl told him to keep away, for he had become a Muslim. His father replied that his son's religion was his own; he washed, purified his clothes and accepted Islam.[^s2.417][^s6.337] His wife did the same, but his mother did not accept Islam.[^s2.418] When he called Daws, according to one report [[Abū Hurayrah]] ﵁ alone answered him.[^i3.424]
 
-Al-Ṭufayl came to the Prophet ﷺ with his companions and said that Daws had disobeyed and refused, and asked him to invoke Allāh against them. It was said, "Daws are destroyed," but he said: «اللهم اهد دوسا وأت بهم» ("O Allāh, guide Daws and bring them").[^bukh2937][^bukh4392][^bukh6397][^musl2524] In another report Daws were slow to answer, al-Ṭufayl complained that fornication had defeated his efforts with them, and the Prophet ﷺ, after praying for them, told him to go back to his people and be gentle with them.[^s2.418] In one account, when the Prophet ﷺ prayed for them, al-Ṭufayl said that this was not what he had wanted, and the Prophet ﷺ answered that there were many like him among them.[^i3.424]
+Al-Ṭufayl came to the Prophet ﷺ with his companions and said that Daws had disobeyed and refused, and asked him to invoke Allāh against them. It was said, "Daws are destroyed," but he said: «اللهم اهد دوسا وأت بهم» ("O Allāh, [[Khuluq al-Nabī|guide Daws]] and bring them").[^bukh2937][^bukh4392][^bukh6397][^musl2524] In another report Daws were slow to answer, al-Ṭufayl complained that fornication had defeated his efforts with them, and the Prophet ﷺ, after praying for them, told him to go back to his people and be gentle with them.[^s2.418] In one account, when the Prophet ﷺ prayed for them, al-Ṭufayl said that this was not what he had wanted, and the Prophet ﷺ answered that there were many like him among them.[^i3.424]
 
 He also offered the Prophet ﷺ a strong fortress and protection, a stronghold that Daws had held in the Jāhiliyyah. The Prophet ﷺ declined, because of what Allāh had kept in store for the [[al-Anṣār|Anṣār]].[^musl116]
 

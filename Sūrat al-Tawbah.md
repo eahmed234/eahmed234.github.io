@@ -56,7 +56,7 @@ On "the second of two" when they were in the cave (9:40), Abū Bakr ﵁ related 
 
 The Prophet ﷺ called the people to fight the Romans at a time of hardship, intense heat and drought, when the fruit had ripened. Allāh rebuked those who stayed behind without excuse, in verses that include "what is the matter with you that when it is said to you 'Go out in the cause of Allāh' you cling heavily to the earth?" (9:38) and "Go out, light and heavy" (9:41).[^s5.434]
 
-[[Banū Salimah]]'s al-Jadd b. Qays asked to be excused, saying that he feared he would not be able to hold back from the women of Banū al-Aṣfar. The Prophet ﷺ turned away from him and permitted him, and 9:49 was revealed: "And among them is he who says: 'Permit me and do not put me to trial.'" Al-Jadd and other hypocrites also held the Muslims back from going out; al-Jadd told others of his clan not to go out in the heat, and 9:81 was revealed about these hypocrites: "Say: The fire of Hell is hotter."[^s5.437]
+[[Banū Salimah]]'s al-Jadd b. Qays asked to be excused, saying that he feared he would not be able to hold back from the women of Banū al-Aṣfar. The Prophet ﷺ turned away from him and permitted him, and 9:49 was revealed: "And among them is he who says: 'Permit me and do not put me to trial.'" Al-Jadd and other [[al-Munāfiqūn|hypocrites]] also held the Muslims back from going out; al-Jadd told others of his clan not to go out in the heat, and 9:81 was revealed about these hypocrites: "Say: The fire of Hell is hotter."[^s5.437]
 
 ### Those with excuses and the weepers
 

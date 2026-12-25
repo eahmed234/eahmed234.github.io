@@ -64,9 +64,9 @@ He and [[ʿAbbād b. Bishr]] ﵁ once came to report what the Jews were saying a
 
 ### Badr and Uḥud
 
-It is disputed whether he was at [[Ghazwat Badr al-Kubrā|Badr]]. Ibn al-Sakan said that he was present at Badr and al-ʿAqabah; others rejected counting him among the people of Badr.[^i1.234]
+It is disputed whether he was at [[Ghazwat Badr al-Kubrā|Badr]]. Ibn al-Sakan said that he was present at Badr and al-ʿAqabah; others rejected counting him among the [[Ahl Badr|people of Badr]].[^i1.234]
 
-Before the march to [[Ghazwat Uḥud|Uḥud]], he and Saʿd b. Muʿādh told the people that they had pressed the Messenger of Allāh ﷺ against his wish, and that they should give the matter back to him and do as he commanded.[^s4.186] The Prophet ﷺ gave him the banner of al-Aws.[^s4.186] On the march some of Banū Ḥārithah grew angry on behalf of a blind hypocrite who had been struck, and Usayd made for them until the Prophet ﷺ signalled to him to hold back.[^s4.188] He was among those who stood firm that day, and received seven wounds.[^i1.234] When the call came to march to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], he had nine wounds and wanted to treat them, but answered "We hear and obey" and did not stop for them.[^s4.308]
+Before the march to [[Ghazwat Uḥud|Uḥud]], he and Saʿd b. Muʿādh told the people that they had pressed the Messenger of Allāh ﷺ against his wish, and that they should give the matter back to him and do as he commanded.[^s4.186] The Prophet ﷺ gave him the banner of al-Aws.[^s4.186] On the march some of Banū Ḥārithah grew angry on behalf of a blind [[al-Munāfiqūn|hypocrite]] who had been struck, and Usayd made for them until the Prophet ﷺ signalled to him to hold back.[^s4.188] He was among those who stood firm that day, and received seven wounds.[^i1.234] When the call came to march to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], he had nine wounds and wanted to treat them, but answered "We hear and obey" and did not stop for them.[^s4.308]
 
 ### Banī al-Naḍīr and Banī al-Muṣṭaliq
 

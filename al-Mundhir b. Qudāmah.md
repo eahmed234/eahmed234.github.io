@@ -40,7 +40,7 @@ In the [[Ghazwat Banī Qaynuqāʿ|campaign against Banū Qaynuqāʿ]], in Shaww�
 
 ## The entry under al-Mundhir b. ʿArfajah
 
-Abū ʿUmar entered a man of Badr named al-Mundhir b. ʿArfajah separately, after al-Mundhir b. Qudāmah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges that Abū ʿUmar overlooked that the two are one person, al-Mundhir b. Qudāmah b. ʿArfajah: "Qudāmah" had dropped out between al-Mundhir and ʿArfajah in some copies, so the shortened name was taken for that of another man.[^i6.302]
+Abū ʿUmar entered a [[Ahl Badr|man of Badr]] named al-Mundhir b. ʿArfajah separately, after al-Mundhir b. Qudāmah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges that Abū ʿUmar overlooked that the two are one person, al-Mundhir b. Qudāmah b. ʿArfajah: "Qudāmah" had dropped out between al-Mundhir and ʿArfajah in some copies, so the shortened name was taken for that of another man.[^i6.302]
 
 ## References
 

@@ -88,7 +88,7 @@ He was among those who stood firm with the Prophet ﷺ on the day of [[Ghazwat U
 
 ### Dūmat al-Jandal
 
-In Shaʿbān of 6 AH the Prophet ﷺ gave him command of [[Sariyyat Dūmat al-Jandal|an expedition to Dūmat al-Jandal]].[^s6.93] The Prophet ﷺ undid his turban with his own hand, wound a black one on him with its end hanging between his shoulders, and had Bilāl ﵁ hand him the banner. He set out with seven hundred men and called the people to Islam for three days. On the third their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], who had been a Christian, accepted Islam with many of his people, and others of them stayed on paying the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]] ﵂ and brought her back with him. She was the mother of his son [[Abū Salamah b. ʿAbd al-Raḥmān|Abū Salamah]].[^s6.94]
+In Shaʿbān of 6 AH the Prophet ﷺ gave him command of [[Sariyyat Dūmat al-Jandal|an expedition to Dūmat al-Jandal]].[^s6.93] The Prophet ﷺ undid his [[Libās al-Nabī|turban]] with his own hand, wound a black one on him with its end hanging between his shoulders, and had Bilāl ﵁ hand him the banner. He set out with seven hundred men and called the people to Islam for three days. On the third their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], who had been a Christian, accepted Islam with many of his people, and others of them stayed on paying the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]] ﵂ and brought her back with him. She was the mother of his son [[Abū Salamah b. ʿAbd al-Raḥmān|Abū Salamah]].[^s6.94]
 
 ### Al-Ḥudaybiyah and Khaybar
 
@@ -98,7 +98,7 @@ At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he was one of the witnesses to t
 
 When [[Khālid b. al-Walīd]] ﵁ came to the Prophet ﷺ after what he had done to [[Sariyyat Khālid b. al-Walīd ilā Banī Jadhīmah|Banū Jadhīmah]], ʿAbd al-Raḥmān faulted him, saying that he had acted in the way of the Jāhiliyyah within Islam and killed them for his uncle al-Fākih. ʿUmar supported ʿAbd al-Raḥmān. Khālid answered that he had killed them to avenge ʿAbd al-Raḥmān's father. ʿAbd al-Raḥmān denied it: he had killed his father's killer himself, as ʿUthmān then confirmed. He asked Khālid whether, even had he not done so, Khālid would kill a Muslim people for his father, a man of the Jāhiliyyah.[^s6.202]
 
-There was a quarrel between the two, in which Khālid reviled him, and the Prophet ﷺ said: "Do not revile any of my Companions, for if one of you spent the like of Uḥud in gold, it would not attain a *mudd* of one of them, nor half of it."[^musl2541] In another report, ʿAbd al-Raḥmān complained of Khālid, and the Prophet ﷺ told Khālid not to hurt a man of the people of Badr.[^s11.342]
+There was a quarrel between the two, in which Khālid reviled him, and the Prophet ﷺ said: "Do not revile any of my Companions, for if one of you spent the like of Uḥud in gold, it would not attain a *mudd* of one of them, nor half of it."[^musl2541] In another report, ʿAbd al-Raḥmān complained of Khālid, and the Prophet ﷺ told Khālid not to hurt a man of the [[Ahl Badr|people of Badr]].[^s11.342]
 
 ### Tabūk
 
@@ -106,7 +106,7 @@ For [[Ghazwat Tabūk|Tabūk]] he carried two hundred ūqiyyahs to the Prophet �
 
 ### Other events
 
-The Prophet ﷺ allowed him and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ to wear a silk shirt because of an itch they had.[^bukh2919] He accompanied the Prophet ﷺ on a visit to [[Saʿd b. ʿUbādah]] ﵁ in his illness.[^bukh1304] He gave legal opinions in the Prophet's ﷺ lifetime.[^i4.291] [[Shuqrān]] ﵁, an Abyssinian, is said to have been his slave, whom he gave to the Prophet ﷺ[^s11.408] or whom the Prophet ﷺ bought from him.[^i3.284] It is also said that the Prophet ﷺ inherited Shuqrān from the Prophet's own father, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held to refute both the gift and the purchase.[^i3.284] When the delegation of [[Wafd Najrān|Najrān]] could get no answer from the Prophet ﷺ, they sought out ʿUthmān and ʿAbd al-Raḥmān, whom they knew, and the two consulted [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ on their behalf.[^s6.416][^s6.417] In the pilgrimage led by Abū Bakr he drove sacrificial animals.[^s12.73]
+The Prophet ﷺ allowed him and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ to wear a silk shirt because of an itch they had.[^bukh2919] He accompanied the Prophet ﷺ on a visit to [[Saʿd b. ʿUbādah]] ﵁ in his illness.[^bukh1304] He gave legal opinions in the Prophet's ﷺ lifetime.[^i4.291] [[Shuqrān]] ﵁, an Abyssinian, is said to have been his slave, whom he gave to the Prophet ﷺ[^s11.408] or whom the Prophet ﷺ bought from him.[^i3.284] It is also said that the Prophet ﷺ inherited Shuqrān from the Prophet's own father, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held to refute both the gift and the purchase.[^i3.284] When the [[ʿĀm al-Wufūd|delegation]] of [[Wafd Najrān|Najrān]] could get no answer from the Prophet ﷺ, they sought out ʿUthmān and ʿAbd al-Raḥmān, whom they knew, and the two consulted [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ on their behalf.[^s6.416][^s6.417] In the pilgrimage led by Abū Bakr he drove sacrificial animals.[^s12.73]
 
 ## Wealth and generosity
 

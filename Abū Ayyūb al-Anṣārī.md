@@ -50,7 +50,7 @@ The house is said to have been built by the first Tubbaʿ, who had four hundred 
 
 The Prophet ﷺ at first stayed on the lower floor and Abū Ayyūb on the upper. One night Abū Ayyūb woke and said, "We are walking above the head of the Messenger of Allāh ﷺ!", and they moved aside and spent the night at one side. The Prophet ﷺ said that the lower floor was more convenient, but Abū Ayyūb said that he would not go up on a roof that the Prophet ﷺ was under, and so they exchanged floors.[^musl2053] In another wording the Prophet ﷺ said that it was more convenient for him and for those who called on him that he be on the lower floor.[^s3.275] In another report, water was spilled in the upper room, and Abū Ayyūb and Umm Ayyūb mopped it up with a velvet cloth of theirs, fearing that it would reach the Messenger of Allāh ﷺ; Abū Ayyūb then went down to him, anxious, and at his asking the Prophet ﷺ moved to the upper room.[^i2.200]
 
-The Prophet ﷺ would eat from the food brought to him and send the rest to Abū Ayyūb, who would ask where his fingers had been and follow the place of his fingers. One day the food came back untouched because it contained garlic. Alarmed, Abū Ayyūb went up and asked whether it was forbidden. The Prophet ﷺ said, "No, but I dislike it because of its smell", and Abū Ayyūb said, "Then I dislike what you dislike."[^musl2053] In another report the dish had onions in it, and the Prophet ﷺ said that he disliked to eat them because of the angel, but that they should eat.[^i2.200]
+The Prophet ﷺ would eat from [[Ṭaʿām al-Nabī|the food brought to him]] and send the rest to Abū Ayyūb, who would ask where his fingers had been and follow the place of his fingers. One day the food came back untouched because it contained garlic. Alarmed, Abū Ayyūb went up and asked whether it was forbidden. The Prophet ﷺ said, "No, but I dislike it because of its smell", and Abū Ayyūb said, "Then I dislike what you dislike."[^musl2053] In another report the dish had onions in it, and the Prophet ﷺ said that he disliked to eat them because of the angel, but that they should eat.[^i2.200]
 
 Abū Ayyūb related that he once made food enough for the Prophet ﷺ and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ alone. The Prophet ﷺ had him call in the Anṣār in successive groups, and a hundred and eighty of them ate from it.[^s9.482]
 
@@ -78,7 +78,7 @@ He was present at the conquests and campaigned continually.[^i2.200] In 23 AH he
 
 When ʿAlī ﵁ left for Iraq, he made Abū Ayyūb his deputy over Madīnah. Abū Ayyūb later joined him and was with him at the fighting against the Khawārij.[^i2.200] Before that [[Waqʿat al-Nahrawān|battle]] he rebuked the Khawārij, without effect.[^b10.586] ʿAlī put him over his horsemen and ordered him to raise a banner of safe conduct and tell them that whoever came to it was safe.[^b10.587]
 
-Whether he was at [[Waqʿat Ṣiffīn|Ṣiffīn]] is disputed. It has been said that he was one of the men of Badr present there, while Shuʿbah, after going over the question with al-Ḥakam, found no man of Badr there other than Khuzaymah b. Thābit.[^b10.491]
+Whether he was at [[Waqʿat Ṣiffīn|Ṣiffīn]] is disputed. It has been said that he was one of the [[Ahl Badr|men of Badr]] present there, while Shuʿbah, after going over the question with al-Ḥakam, found no man of Badr there other than Khuzaymah b. Thābit.[^b10.491]
 
 In 40 AH, when Muʿāwiyah's army under Busr b. Abī Arṭāh reached Madīnah, Abū Ayyūb was ʿAlī's governor there; he fled and joined ʿAlī at al-Kūfah.[^b10.682]
 

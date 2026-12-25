@@ -41,7 +41,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:44
 
 *Wife of al-ʿAbbās and mother of his sons, sister of Maymūnah*
 
-Umm al-Faḍl Lubābah bint al-Ḥārith al-Hilāliyyah ﵂, known as Lubābah al-Kubrā, was the wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] ﵁, the Prophet's ﷺ uncle,[^i8.449][^s11.99] the mother of [[ʿAbdullāh b. ʿAbbās]] ﵄,[^i4.122] and the full sister of [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂, Mother of the Believers.[^i8.450] She was early in Islam,[^s2.306] and the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ used to visit her.[^i8.450] In Makkah she struck Abū Lahab as he was beating Abū Rāfiʿ,[^s4.67] and on the day of ʿArafah she sent the Prophet ﷺ a cup of milk, by which people knew that he was not fasting.[^i8.450][^i8.451]
+Umm al-Faḍl Lubābah bint al-Ḥārith al-Hilāliyyah ﵂, known as Lubābah al-Kubrā, was the wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] ﵁, the Prophet's ﷺ uncle,[^i8.449][^s11.99] the mother of [[ʿAbdullāh b. ʿAbbās]] ﵄,[^i4.122] and the full sister of [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂, Mother of the Believers.[^i8.450] She was early in Islam,[^s2.306] and the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ used to visit her.[^i8.450] In Makkah she struck Abū Lahab as he was beating Abū Rāfiʿ,[^s4.67] and on the day of ʿArafah she sent the Prophet ﷺ a cup of milk, by which people knew that he was not [[Ṣawm al-Nabī|fasting]].[^i8.450][^i8.451]
 
 ## Lineage and sisters
 
@@ -71,7 +71,7 @@ She narrated that a bedouin came to the Prophet ﷺ while he was in her house to
 
 On the day of [[ʿArafāt|ʿArafah]] people in her presence disagreed over whether the Prophet ﷺ was fasting. She sent him a cup of milk as he stood on his camel, and he drank it,[^bukh1661][^musl1123] so they knew that he was not fasting.[^i8.451] This was at the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s8.470]
 
-When she heard her son ʿAbdullāh reciting *Sūrat al-Mursalāt*, she told him that he had reminded her by it that this was the last she had heard the Messenger of Allāh ﷺ recite in the sunset prayer (al-Maghrib).[^bukh763][^musl462] She also related that he did not lead them in prayer after it until Allāh took him.[^bukh4429] In another report he came out to them during his illness, in his house, with his head bound and wrapped in a single garment, and led them in that prayer.[^s12.260]
+When she heard her son ʿAbdullāh reciting *Sūrat al-Mursalāt*, she told him that he had reminded her by it that this was the last she had heard the Messenger of Allāh ﷺ recite in the [[Ṣalāt al-Nabī|sunset prayer]] (al-Maghrib).[^bukh763][^musl462] She also related that he did not lead them in prayer after it until Allāh took him.[^bukh4429] In another report he came out to them during his illness, in his house, with his head bound and wrapped in a single garment, and led them in that prayer.[^s12.260]
 
 ## Children
 

@@ -69,7 +69,7 @@ After [[Sariyyat al-Rajīʿ|al-Rajīʿ]], Ṣafwān bought the captive Zayd b. a
 
 ## The Conquest of Makkah and after
 
-At the [[Fatḥ Makkah|Conquest of Makkah]] Ṣafwān was among those at al-Khandamah who barred [[Khālid b. al-Walīd]]'s way and shot at him; Khālid fought them.[^s5.228] Bilāl's call to prayer from the roof of the Kaʿbah drew from al-Ḥakam b. Abī al-ʿĀṣ the complaint that it was a grave matter for the slave of Banū Jumaḥ to shout there.[^s5.249]
+At the [[Fatḥ Makkah|Conquest of Makkah]] Ṣafwān was among those at al-Khandamah who barred [[Khālid b. al-Walīd]]'s way and shot at him; Khālid fought them.[^s5.228] Bilāl's [[al-Adhān|call to prayer]] from the roof of the Kaʿbah drew from al-Ḥakam b. Abī al-ʿĀṣ the complaint that it was a grave matter for the slave of Banū Jumaḥ to shout there.[^s5.249]
 
 Ṣafwān fled towards Juddah to sail to Yemen. ʿUmayr b. Wahb, calling him the chief of his people, asked the Prophet ﷺ to grant him safety, and brought him back.[^s5.253][^s5.254] The Prophet ﷺ allowed him four months in which to move freely.[^s5.254] Still a polytheist, Ṣafwān lent the Prophet ﷺ coats of mail and weapons for [[Ghazwat Ḥunayn|Ḥunayn]] as a guaranteed loan.[^s5.312] After the battle the Prophet ﷺ gave him a ravine full of camels and sheep, and Ṣafwān accepted Islam on the spot.[^s5.254] He remained in Makkah until he died there early in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^b11.151]
 

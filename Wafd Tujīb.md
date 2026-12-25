@@ -15,7 +15,7 @@ primary_source: "*Subul al-Hudā*, 6:285–286; 10:202"
 # Wafd Tujīb (وفد تجيب)
 *The delegation of Tujīb, of al-Sakūn, to the Prophet ﷺ*
 
-The delegation of Tujīb, who are of al-Sakūn, a clan of Yemen, was a party of thirteen men who came to the Messenger of Allāh ﷺ bringing the *ṣadaqāt* (alms due) that Allāh had made obligatory on their wealth.[^s6.285][^s6.286] They came in the year 9 AH.[^s10.202] They stayed some days, asking him about the Qurʾān and the *sunan*, and left with gifts. A youth among them asked him to pray for his forgiveness and for wealth of the heart, and the prayer was answered.[^s6.285][^s10.202] When people of Yemen later turned back from Islam, he reminded his people of Allāh and Islam, and none of them turned back.[^s6.285]
+The [[ʿĀm al-Wufūd|delegation]] of Tujīb, who are of al-Sakūn, a clan of Yemen, was a party of thirteen men who came to the Messenger of Allāh ﷺ bringing the *ṣadaqāt* (alms due) that Allāh had made obligatory on their wealth.[^s6.285][^s6.286] They came in the year 9 AH.[^s10.202] They stayed some days, asking him about the Qurʾān and the *sunan*, and left with gifts. A youth among them asked him to pray for his forgiveness and for wealth of the heart, and the prayer was answered.[^s6.285][^s10.202] When people of Yemen later turned back from Islam, he reminded his people of Allāh and Islam, and none of them turned back.[^s6.285]
 
 ## Arrival
 

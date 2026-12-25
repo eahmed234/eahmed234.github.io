@@ -75,7 +75,7 @@ Usāmah drew up his men and launched the raid, spreading them against the enemy 
 
 That evening Usāmah ordered the army to set off. He marched hard and reached Wādī al-Qurā in nine nights, sent a messenger to Madīnah with news of their safety, and then covered the rest of the way at a moderate pace in six. Not one of the Muslims had been struck. Abū Bakr went out with the Muhājirūn and the people of Madīnah to meet them, rejoicing at their safety. Usāmah entered on Sabḥah behind the banner carried by Buraydah, prayed two *rakʿah*s in the mosque and went home.[^s6.250]
 
-Word of what he had done reached Heraclius at Ḥimṣ, and he stationed a guard force at al-Balqāʾ. It remained there until the armies came to Syria in the caliphate of Abū Bakr and ʿUmar ﵄.[^s6.250]
+Word of what he had done reached [[Hiraql|Heraclius]] at Ḥimṣ, and he stationed a guard force at al-Balqāʾ. It remained there until the armies came to Syria in the caliphate of Abū Bakr and ʿUmar ﵄.[^s6.250]
 
 ## Whether Abū Bakr was in the army
 

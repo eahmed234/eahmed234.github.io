@@ -39,7 +39,7 @@ He was Maʿn b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḍubayʿah b. Ḥārithah b
 
 Maʿn was among those who gave the pledge on the night of the third ʿAqabah.[^s3.213][^s3.220] The Prophet ﷺ made him and [[Zayd b. al-Khaṭṭāb]] ﵁ brothers.[^s3.366]
 
-He was one of the men of Badr,[^bukh4021] and was also present at [[Ghazwat Uḥud|Uḥud]],[^i6.151] at [[Ghazwat al-Khandaq|al-Khandaq]][^b9.501] and at the rest of the campaigns.[^b9.502]
+He was one of the [[Ahl Badr|men of Badr]],[^bukh4021] and was also present at [[Ghazwat Uḥud|Uḥud]],[^i6.151] at [[Ghazwat al-Khandaq|al-Khandaq]][^b9.501] and at the rest of the campaigns.[^b9.502]
 
 During al-Khandaq, [[Abū Sufyān b. Ḥarb|Abū Sufyān]] told [[Ḥuyayy b. Akhṭab]] that their fodder had run out, and Ḥuyayy sent word to [[Quraysh]] to send their pack animals for more. They sent twenty camels, loaded them with barley, dates and straw, and set out back with them. The convoy came upon twenty men of Banū ʿAmr b. ʿAwf who had gone out to bury one of their dead, among them Maʿn, [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ and ʿUwaym b. Sāʿidah. They attacked it, took it from the men of Quraysh and, after burying their dead, brought it to the Prophet ﷺ, and the people of the trench ate from it.[^s4.382]
 

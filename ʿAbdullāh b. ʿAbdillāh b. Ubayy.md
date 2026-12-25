@@ -30,7 +30,7 @@ primary_source: "*al-Iṣābah*, no. 4802 (4:133–134), no. 10996 (8:70); *Subu
 # ʿAbdullāh b. ʿAbdillāh b. Ubayy (عبد الله بن عبد الله بن أبي) ﵁
 *The son of the head of the hypocrites, who asked leave to kill his own father*
 
-ʿAbdullāh b. ʿAbdillāh b. Ubayy was an Anṣārī Companion of al-Khazraj and the son of [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the hypocrites.[^i4.133] He is known for offering to kill his father himself after words of his father's against the Prophet ﷺ had been reported.[^s4.350] He was present at [[Ghazwat Badr al-Kubrā|Badr]] (though Ibn Ḥibbān held that he was not), [[Ghazwat Uḥud|Uḥud]] and the other battles,[^i4.133] and was martyred at al-Yamāmah.[^i4.134]
+ʿAbdullāh b. ʿAbdillāh b. Ubayy was an Anṣārī Companion of al-Khazraj and the son of [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the [[al-Munāfiqūn|hypocrites]].[^i4.133] He is known for offering to kill his father himself after words of his father's against the Prophet ﷺ had been reported.[^s4.350] He was present at [[Ghazwat Badr al-Kubrā|Badr]] (though Ibn Ḥibbān held that he was not), [[Ghazwat Uḥud|Uḥud]] and the other battles,[^i4.133] and was martyred at al-Yamāmah.[^i4.134]
 
 ## Name and family
 He was ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. [[al-Khazraj]] al-Anṣārī al-Khazrajī. His father is known as Ibn Ubayy b. Salūl, Salūl being a woman of [[Banū Khuzāʿah|Khuzāʿah]]. His name had been al-Ḥubāb, from which his father took the kunyah Abū al-Ḥubāb, and the Prophet ﷺ named him ʿAbdullāh.[^i4.133] His full sister Jamīlah married [[Ḥanẓalah b. Abī ʿĀmir]] ﵁, who was killed at Uḥud.[^i8.70]
@@ -52,7 +52,7 @@ It is also said that he asked leave to kill his father and the Prophet ﷺ answe
 
 When the Prophet ﷺ reached Wādī al-ʿAqīq, ʿAbdullāh went ahead and watched the riders until his father came by. He made his father's camel kneel, set his foot on its foreleg and declared that his father would not enter until the Messenger of Allāh ﷺ gave him leave, so that he would know which was the mightier and which the meaner. Passers-by asked him how he could do this to his father. When the Prophet ﷺ came by, Ibn Ubayy was saying that he was meaner than children and women. The Prophet ﷺ told ʿAbdullāh to let his father go, and he did.[^s4.352]
 
-In [[al-Ṣāliḥī]]'s judgement, ʿAbdullāh's request is a shining proof among the signs of prophethood: the Arabs were the fiercest of people in tribal zeal, yet faith reached such a degree in them that a man would wish to kill his own father to draw near to Allāh and His Messenger.[^s4.357]
+In [[al-Ṣāliḥī]]'s judgement, ʿAbdullāh's request is a shining proof among the [[Muʿjizāt al-Nabī|signs of prophethood]]: the Arabs were the fiercest of people in tribal zeal, yet faith reached such a degree in them that a man would wish to kill his own father to draw near to Allāh and His Messenger.[^s4.357]
 
 ## His father's death
 When Ibn Ubayy died, ʿAbdullāh came to the Messenger of Allāh ﷺ and asked for his shirt to shroud his father in, and asked him to pray over him and seek forgiveness for him. The Prophet ﷺ gave him the shirt[^bukh1269] and rose to pray. ʿUmar took hold of his garment and objected, and the Prophet ﷺ replied that Allāh had given him the choice. He prayed over him, and Allāh then sent down: "And never pray over any of them who dies, nor stand at his grave" ([[Sūrat al-Tawbah]] 9:84).[^bukh4670]

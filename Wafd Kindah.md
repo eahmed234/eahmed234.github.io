@@ -17,7 +17,7 @@ primary_source: "*Subul al-Hudā*, 6:402–403, 6:276; *al-Iṣābah*, no. 205 (
 # Wafd Kindah (وفد كندة)
 *The delegation of Kindah to the Prophet ﷺ, with al-Ashʿath b. Qays among them*
 
-The delegation of Kindah came to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in 10 AH.[^i1.239] Al-Ashʿath b. Qays, one of the kings of Kindah, came among its riders.[^i1.239] They entered the [[al-Masjid al-Nabawī|Prophet's mosque]] in garments bordered with silk, which they tore off when he questioned them, and he rejected their claim of a shared descent from Ākil al-Murār.[^s6.402]
+The [[ʿĀm al-Wufūd|delegation]] of Kindah came to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in 10 AH.[^i1.239] Al-Ashʿath b. Qays, one of the kings of Kindah, came among its riders.[^i1.239] They entered the [[al-Masjid al-Nabawī|Prophet's mosque]] in garments bordered with silk, which they tore off when he questioned them, and he rejected their claim of a shared descent from Ākil al-Murār.[^s6.402]
 
 ## The arrival
 

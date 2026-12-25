@@ -124,7 +124,7 @@ At the end he asked: "You will be questioned about me. What will you say?" They 
 
 ### The standing
 
-The adhān was called, and he prayed Ẓuhr and then ʿAṣr, with an iqāmah for each and nothing between them. He rode to the standing-place, turned al-Qaṣwāʾ's belly towards the rocks at the foot of the mountain, faced the qiblah, and stayed there until the disc of the sun had gone.[^musl1218][^s8.471] "I have stood here," he said, "and all of ʿArafah is a standing-place."[^musl1218] He prayed with his hands raised to his chest, like a poor man asking for food, and told them that the best supplication is that of the day of ʿArafah. Part of what he said is preserved: "O Allāh, You hear my words and see where I stand; You know what I hide and what I show … I ask You as the destitute ask."[^s8.471] Some people doubted whether he was fasting, so [[Umm al-Faḍl]] ﵂ sent him a cup of milk, and he drank it as he sat on his camel.[^bukh1661][^musl1123]
+The [[al-Adhān|adhān]] was called, and he prayed Ẓuhr and then ʿAṣr, with an iqāmah for each and nothing between them. He rode to the standing-place, turned al-Qaṣwāʾ's belly towards the rocks at the foot of the mountain, faced the qiblah, and stayed there until the disc of the sun had gone.[^musl1218][^s8.471] "I have stood here," he said, "and all of ʿArafah is a standing-place."[^musl1218] He prayed with his hands raised to his chest, like a poor man asking for food, and told them that the best supplication is that of the day of ʿArafah. Part of what he said is preserved: "O Allāh, You hear my words and see where I stand; You know what I hide and what I show … I ask You as the destitute ask."[^s8.471] Some people doubted whether he was [[Ṣawm al-Nabī|fasting]], so [[Umm al-Faḍl]] ﵂ sent him a cup of milk, and he drank it as he sat on his camel.[^bukh1661][^musl1123]
 
 It was there that this verse came down (5:3):[^bukh45]
 
@@ -182,7 +182,7 @@ He repeated it several times, raised his head and said: "O Allāh, have I convey
 
 ### The ṭawāf al-ifāḍah
 
-The same day he rode down to Makkah for the *ṭawāf al-ifāḍah*.[^musl1218] In this pilgrimage he went round the House on his camel, touching the Stone with a crooked staff, so that the people crowding him could see him and put their questions; Ibn al-Qayyim argued that this was neither the arrival nor the farewell *ṭawāf*.[^musl1273][^s8.480] To the sons of [[ʿAbd al-Muṭṭalib]], who were drawing water at [[Zamzam]], he said: "Draw. If I did not fear that the people would overwhelm you at it, I would draw with you." They passed him a bucket and he drank, standing.[^musl1218][^bukh1637] ʿIkrimah swore that he was on a camel that day.[^bukh1637] With the *ṭawāf al-ifāḍah* he was wholly free of *iḥrām*.[^bukh1691]
+The same day he rode down to Makkah for the *ṭawāf al-ifāḍah*.[^musl1218] In this pilgrimage he went round the House on his camel, touching the Stone with a crooked staff, so that the people crowding him could see him and put their questions; Ibn al-Qayyim argued that this was neither the arrival nor the farewell *ṭawāf*.[^musl1273][^s8.480] To the sons of [[ʿAbd al-Muṭṭalib]], who were drawing water at [[Zamzam]], he said: "Draw. If I did not fear that the people would overwhelm you at it, I would draw with you." They passed him a bucket and he [[Ṭaʿām al-Nabī|drank, standing]].[^musl1218][^bukh1637] ʿIkrimah swore that he was on a camel that day.[^bukh1637] With the *ṭawāf al-ifāḍah* he was wholly free of *iḥrām*.[^bukh1691]
 
 ## The days of Minā
 

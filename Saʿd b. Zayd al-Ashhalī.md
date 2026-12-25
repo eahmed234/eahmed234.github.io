@@ -35,7 +35,7 @@ He was present at al-ʿAqabah, according to [[al-Wāqidī]].[^i3.52] He was pair
 
 ## The march to Uḥud
 
-On the march to [[Ghazwat Uḥud|Uḥud]], Mirbaʿ b. Qayẓī, a blind hypocrite, threw dust and would not let the Prophet ﷺ enter his garden. The Prophet ﷺ forbade the people to kill him, but Saʿd had already rushed at him before the prohibition, struck him with his bow and wounded his head. Some of Banū Ḥārithah, Mirbaʿ's people, who held views like his, were angry on his behalf; [[Usayd b. Ḥuḍayr]] ﵁ made for them until the Prophet ﷺ signalled to him to hold back.[^s4.188]
+On the march to [[Ghazwat Uḥud|Uḥud]], Mirbaʿ b. Qayẓī, a blind [[al-Munāfiqūn|hypocrite]], threw dust and would not let the Prophet ﷺ enter his garden. The Prophet ﷺ forbade the people to kill him, but Saʿd had already rushed at him before the prohibition, struck him with his bow and wounded his head. Some of Banū Ḥārithah, Mirbaʿ's people, who held views like his, were angry on his behalf; [[Usayd b. Ḥuḍayr]] ﵁ made for them until the Prophet ﷺ signalled to him to hold back.[^s4.188]
 
 ## Banū Qurayẓah
 

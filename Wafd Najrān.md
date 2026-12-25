@@ -33,7 +33,7 @@ primary_source: "*Subul al-Hudā*, 6:415–422"
 
 *The delegation of the Christians of Najrān, who declined mutual imprecation and made peace*
 
-The delegation of Najrān was a company of Christians who came to [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in [[al-Madīnah al-Munawwarah|Madīnah]] after he had written to the people of Najrān, calling them to Islam, failing that to the *jizyah* (tribute), and failing that giving them notice of war.[^s6.415][^s6.416] They disputed with him about ʿĪsā ﵊, and he called them, by the command of Allāh, to *mubāhalah* (mutual imprecation).[^s6.417][^s6.419] They declined, made peace on payment of tribute, and received from him a written guarantee and a trustworthy man, [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁.[^s6.420][^bukh4380]
+The [[ʿĀm al-Wufūd|delegation]] of Najrān was a company of Christians who came to [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in [[al-Madīnah al-Munawwarah|Madīnah]] after he had written to the people of Najrān, calling them to Islam, failing that to the *jizyah* (tribute), and failing that giving them notice of war.[^s6.415][^s6.416] They disputed with him about ʿĪsā ﵊, and he called them, by the command of Allāh, to *mubāhalah* (mutual imprecation).[^s6.417][^s6.419] They declined, made peace on payment of tribute, and received from him a written guarantee and a trustworthy man, [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁.[^s6.420][^bukh4380]
 
 ## The letter and the consultation
 

@@ -24,7 +24,7 @@ primary_source: "*Subul al-Hudā*, 6:287–291"
 
 *The delegation of Banū Tamīm and its contest of oratory and poetry*
 
-The delegation of [[Banū Tamīm]] was a party of the tribe's chiefs who came to [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in [[al-Madīnah al-Munawwarah|Madīnah]] on account of members of the tribe whom [[ʿUyaynah b. Ḥiṣn]] al-Fazārī had taken captive. They called to him from behind his chambers and vied with the Muslims in speeches and verse, and at the end they accepted Islam and were given gifts.[^s6.287][^s6.290]
+The [[ʿĀm al-Wufūd|delegation]] of [[Banū Tamīm]] was a party of the tribe's chiefs who came to [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in [[al-Madīnah al-Munawwarah|Madīnah]] on account of members of the tribe whom [[ʿUyaynah b. Ḥiṣn]] al-Fazārī had taken captive. They called to him from behind his chambers and vied with the Muslims in speeches and verse, and at the end they accepted Islam and were given gifts.[^s6.287][^s6.290]
 
 ## Cause
 

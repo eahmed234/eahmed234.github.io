@@ -57,7 +57,7 @@ His guides were Ḥusayl b. Khārijah and ʿAbdullāh b. Nuʿaym al-Ashjaʿī. H
 
 The people of Khaybar had not believed that he would attack them. Every day they had gone out in ranks, ten thousand fighters, saying, "Muḥammad raid us? Impossible!" On the night he halted in their courtyard they did not stir, and no cock of theirs crowed until the sun rose.[^s5.118]
 
-He never attacked a people by night. He waited for the morning, and if he heard the adhān he held back.[^bukh610][^bukh4197] At Khaybar there was no adhān. He prayed Ṣubḥ while it was still dark and rode through its lanes, with Anas behind Abū Ṭalḥah, so close that his knee touched the Prophet's ﷺ thigh.[^bukh371] The people came out with their spades, and when they saw him they cried, "Muḥammad, by Allāh! Muḥammad and the army!" He said:
+He never attacked a people by night. He waited for the morning, and if he heard the [[al-Adhān|adhān]] he held back.[^bukh610][^bukh4197] At Khaybar there was no adhān. He prayed Ṣubḥ while it was still dark and rode through its lanes, with Anas behind Abū Ṭalḥah, so close that his knee touched the Prophet's ﷺ thigh.[^bukh371] The people came out with their spades, and when they saw him they cried, "Muḥammad, by Allāh! Muḥammad and the army!" He said:
 
 > «الله أكبر، خربت خيبر، إنا إذا نزلنا بساحة قوم فساء صباح المنذرين»
 > *"Allāh is greatest! Khaybar is ruined. When we alight in the courtyard of a people, evil is the morning of those who were warned."*[^bukh4198]
@@ -91,7 +91,7 @@ The survivors fled to the forts of al-Katībah, the greatest of which was al-Qam
 
 The people spent the night debating which of them would be given it, and in the morning every one of them came hoping for it.[^bukh4210] "I never loved command except on that day," ʿUmar said.[^musl2405]
 
-ʿAlī had stayed behind with inflamed eyes. Then he said, "Am I to stay behind from the Prophet ﷺ?" and went out and caught up with him.[^bukh4209] "Where is ʿAlī b. Abī Ṭālib?" the Prophet ﷺ now asked, and [[Salamah b. al-Akwaʿ]] ﵁ led him in.[^bukh4210][^musl1807] The Prophet ﷺ spat in his eyes and prayed for him, and he was healed as though he had never had any pain. "Messenger of Allāh," ʿAlī asked, "shall I fight them until they are like us?" He told him to go at his ease until he alighted in their courtyard, then to call them to Islam and tell them what they owed of Allāh's right in it, and said:
+ʿAlī had stayed behind with inflamed eyes. Then he said, "Am I to stay behind from the Prophet ﷺ?" and went out and caught up with him.[^bukh4209] "Where is ʿAlī b. Abī Ṭālib?" the Prophet ﷺ now asked, and [[Salamah b. al-Akwaʿ]] ﵁ led him in.[^bukh4210][^musl1807] The Prophet ﷺ [[Muʿjizāt al-Nabī|spat in his eyes]] and prayed for him, and he was healed as though he had never had any pain. "Messenger of Allāh," ʿAlī asked, "shall I fight them until they are like us?" He told him to go at his ease until he alighted in their courtyard, then to call them to Islam and tell them what they owed of Allāh's right in it, and said:
 
 > «فوالله لأن يهدي الله بك رجلا واحدا، خير لك من أن يكون لك حمر النعم»
 > *"By Allāh, that Allāh guide one man through you is better for you than to have red camels."*[^bukh4210]
@@ -135,7 +135,7 @@ That day he also forbade *mutʿah*, temporary marriage; ʿAlī told this to [[ʿ
 
 ## Ṣafiyyah
 
-Among the captives was Ṣafiyyah, the daughter of Ḥuyayy, a new bride whose husband had been killed.[^bukh4211] Diḥyah ﵁ had taken her, but a man said that the mistress of Qurayẓah and al-Naḍīr was fit for no one but the Prophet ﷺ. He told Diḥyah to take another captive, freed her and married her, and her freedom was her dower.[^bukh371] He stayed three nights with her on the road home. There was no bread or meat at the wedding feast, only dates, dried curd and butter on leather mats. When he drew a veil over her, the Muslims knew that she was one of the Mothers of the Believers.[^bukh4213]
+Among the captives was Ṣafiyyah, the daughter of Ḥuyayy, a new bride whose husband had been killed.[^bukh4211] Diḥyah ﵁ had taken her, but a man said that the mistress of Qurayẓah and al-Naḍīr was fit for no one but the Prophet ﷺ. He told Diḥyah to take another captive, freed her and married her, and her freedom was her dower.[^bukh371] He stayed three nights with her on the road home. There was no bread or meat at the [[Bayt al-Nabī|wedding feast]], only dates, dried curd and butter on leather mats. When he drew a veil over her, the Muslims knew that she was one of the Mothers of the Believers.[^bukh4213]
 
 ## The poisoned sheep
 
@@ -159,7 +159,7 @@ Banū Fazārah had come to help the people of Khaybar, and refused the share of 
 
 "We took no gold or silver as spoil at Khaybar," Abū Hurayrah said, "but cattle, camels, goods and orchards."[^bukh4234] [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ had charge of the spoils, and [[Zayd b. Thābit]] ﵁ made the division with Jabbār b. Ṣakhr ﵁ of [[Banū Salimah]].[^s5.142][^s5.143]
 
-Al-Naṭāh and al-Shiqq went to the Muslims. Al-Katībah was the fifth: the share of Allāh and His Prophet ﷺ, of his kin, the orphans and the poor, and the upkeep of his wives.[^s5.141][^s5.142] Khaybar was divided among the people of al-Ḥudaybiyah, present or absent, and only [[Jābir b. ʿAbdillāh]] ﵁ had been absent. There were eighteen shares, five in al-Naṭāh and thirteen in al-Shiqq, each for a hundred men under a head, such as ʿAlī and al-Zubayr. That made 1,800 portions for 1,400 men and 200 horses.[^s5.142][^s5.143] A horse had two portions and a man one, so a man with a horse had three.[^bukh4228] In another report he divided only half of Khaybar, and set aside the rest for delegations and the needs of the people.[^s5.142]
+Al-Naṭāh and al-Shiqq went to the Muslims. Al-Katībah was the fifth: the share of Allāh and His Prophet ﷺ, of his kin, the orphans and the poor, and the upkeep of his wives.[^s5.141][^s5.142] Khaybar was divided among the people of al-Ḥudaybiyah, present or absent, and only [[Jābir b. ʿAbdillāh]] ﵁ had been absent. There were eighteen shares, five in al-Naṭāh and thirteen in al-Shiqq, each for a hundred men under a head, such as ʿAlī and al-Zubayr. That made 1,800 portions for 1,400 men and 200 horses.[^s5.142][^s5.143] A horse had two portions and a man one, so a man with a horse had three.[^bukh4228] In another report he divided only half of Khaybar, and set aside the rest for [[ʿĀm al-Wufūd|delegations]] and the needs of the people.[^s5.142]
 
 From the fifth he gave to [[Banū al-Muṭṭalib]]. [[ʿUthmān b. ʿAffān]] and [[Jubayr b. Muṭʿim]] ﵄ asked why he had left them out, who stood in the same relation to him. "[[Banū Hāshim]] and Banū al-Muṭṭalib are one thing," he said, and he gave nothing to Banū ʿAbd Shams and Banū Nawfal.[^bukh4229] The women who had come out received a gift from the spoils, but no share.[^s5.144] ʿAbdullāh b. Mughaffal ﵁ leapt to seize a bag of fat that someone threw during the siege, turned, saw the Prophet ﷺ and was ashamed;[^bukh4214] the Prophet ﷺ smiled and had it left to him.[^s5.143] "Now we shall eat our fill of dates," said ʿĀʾishah when Khaybar was taken.[^bukh4242]
 

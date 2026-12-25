@@ -26,7 +26,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 5, pp. 310–393)"
 # Banū Hawāzin (بنو هوازن)
 *A great tribe of Qays ʿAylān, among whom the Prophet ﷺ was nursed and against whom he fought at Ḥunayn*
 
-**Banū Hawāzin** were a great Arab tribe of several clans, descended from Qays ʿAylān of Muḍar.[^s5.351] The Prophet ﷺ was nursed among one of them, [[Banū Saʿd|Banū Saʿd b. Bakr]].[^s1.378] After the [[Fatḥ Makkah|conquest of Makkah]] they gathered against him[^s5.310] and were defeated at [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.323] Their delegation then came to him as Muslims and recovered their captives.[^bukh4318]
+**Banū Hawāzin** were a great Arab tribe of several clans, descended from Qays ʿAylān of Muḍar.[^s5.351] The Prophet ﷺ was nursed among one of them, [[Banū Saʿd|Banū Saʿd b. Bakr]].[^s1.378] After the [[Fatḥ Makkah|conquest of Makkah]] they gathered against him[^s5.310] and were defeated at [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.323] Their [[ʿĀm al-Wufūd|delegation]] then came to him as Muslims and recovered their captives.[^bukh4318]
 
 ## Lineage and lands
 

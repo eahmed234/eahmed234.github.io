@@ -77,7 +77,7 @@ The Prophet ﷺ put him in command of three hundred riders sent toward the coast
 
 ### Envoy and collector
 
-When the people of Najrān asked for a trustworthy man, the Prophet ﷺ promised to send one "truly trustworthy"; his Companions looked out eagerly for the appointment, and he sent Abū ʿUbaydah.[^musl2420] When the people of Yemen asked for a man to teach them the Sunnah and Islam, he took Abū ʿUbaydah by the hand and said: "This is the trustworthy one of this community."[^musl2419] He also sent him to al-Baḥrayn to bring its *jizyah*, and the Anṣār, hearing of his return with the money, attended the dawn prayer with the Prophet ﷺ.[^bukh3158] Abū ʿUbaydah witnessed the letters written for the delegations of Aslam[^s6.270] and Bāriq.[^s6.277]
+When the people of Najrān asked for a trustworthy man, the Prophet ﷺ promised to send one "truly trustworthy"; his Companions looked out eagerly for the appointment, and he sent Abū ʿUbaydah.[^musl2420] When the people of Yemen asked for a man to teach them the Sunnah and Islam, he took Abū ʿUbaydah by the hand and said: "This is the trustworthy one of this community."[^musl2419] He also sent him to al-Baḥrayn to bring its *jizyah*, and the Anṣār, hearing of his return with the money, attended the dawn prayer with the Prophet ﷺ.[^bukh3158] Abū ʿUbaydah witnessed the letters written for the [[ʿĀm al-Wufūd|delegations]] of Aslam[^s6.270] and Bāriq.[^s6.277]
 
 When wine was forbidden, [[Anas b. Mālik|Anas]] ﵁ was serving a date drink to him, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] and [[Ubayy b. Kaʿb]] ﵃.[^bukh5582]
 

@@ -46,7 +46,7 @@ The Prophet ﷺ made brotherhood between him and [[ʿUmar b. al-Khaṭṭāb]] �
 
 In the morning, when the day had risen high, the Prophet ﷺ came with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. He did not sit down on entering until he had asked where ʿUtbān wished him to pray. ʿUtbān pointed to a side of the house; the Prophet ﷺ said the *takbīr*, they stood in rows behind him, and he prayed two *rakʿahs*.[^bukh425] ʿUtbān also reported that the Prophet ﷺ prayed the voluntary mid-morning prayer (*ḍuḥā*) in his house.[^s8.303]
 
-They kept him for a dish of *khazīrah* they had prepared, and a number of men of the quarter gathered in the house. One asked where [[Mālik b. al-Dukhshum|Mālik b. al-Dukhshun]] was, and some answered that he was a hypocrite who did not love Allāh and His Messenger. The Prophet ﷺ said: "Do not say that. Do you not see that he has said 'There is no god but Allāh', seeking by it the face of Allāh?" The answer came that Allāh and His Messenger knew best, but that they saw his attention and goodwill going to the hypocrites. The Prophet ﷺ said: "Allāh has forbidden to the Fire whoever says 'There is no god but Allāh', seeking by it the face of Allāh."[^bukh425]
+They kept him for a dish of *khazīrah* they had prepared, and a number of men of the quarter gathered in the house. One asked where [[Mālik b. al-Dukhshum|Mālik b. al-Dukhshun]] was, and some answered that he was a [[al-Munāfiqūn|hypocrite]] who did not love Allāh and His Messenger. The Prophet ﷺ said: "Do not say that. Do you not see that he has said 'There is no god but Allāh', seeking by it the face of Allāh?" The answer came that Allāh and His Messenger knew best, but that they saw his attention and goodwill going to the hypocrites. The Prophet ﷺ said: "Allāh has forbidden to the Fire whoever says 'There is no god but Allāh', seeking by it the face of Allāh."[^bukh425]
 
 ## His narration
 
@@ -60,7 +60,7 @@ He died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, hav
 
 ## Disputed points
 
-Most authorities count him among the people of Badr, but [[Ibn Isḥāq]] did not name him among them.[^i4.359] Maḥmūd b. al-Rabīʿ described him as one of the Anṣār who were present at Badr,[^bukh425][^musl33] and he is in the list of those who attended it.[^s4.110]
+Most authorities count him among the [[Ahl Badr|people of Badr]], but [[Ibn Isḥāq]] did not name him among them.[^i4.359] Maḥmūd b. al-Rabīʿ described him as one of the Anṣār who were present at Badr,[^bukh425][^musl33] and he is in the list of those who attended it.[^s4.110]
 
 ## References
 

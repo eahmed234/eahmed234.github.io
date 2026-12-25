@@ -33,7 +33,7 @@ Abū Salamah went in to [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ together 
 
 He had a dispute with some people over land and mentioned it to ʿĀʾishah.[^bukh3195] She told him: "Abū Salamah, keep clear of the land," for the Prophet ﷺ had said that whoever wrongfully takes so much as a span of land will have it hung round his neck from seven earths.[^bukh2453]
 
-He used to see dreams that made him ill, until he heard [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ say that he too had suffered in this way until he heard the Prophet ﷺ on the matter.[^bukh7044] In another report the dreams made him shake with fever, though he was not wrapped up, until he met Abū Qatādah.[^musl2261]
+He used to see [[Nawm al-Nabī|dreams that made him ill]], until he heard [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ say that he too had suffered in this way until he heard the Prophet ﷺ on the matter.[^bukh7044] In another report the dreams made him shake with fever, though he was not wrapped up, until he met Abū Qatādah.[^musl2261]
 
 When [[Abū Hurayrah]] ﵁ was in great pain, Abū Salamah visited him, held him and said, "O Allāh, cure Abū Hurayrah." Abū Hurayrah answered, "O Allāh, do not send it back."[^i7.361]
 

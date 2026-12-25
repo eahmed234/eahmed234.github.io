@@ -68,7 +68,7 @@ Among the verses he spoke were these:[^bukh4086]
 
 The polytheists gave spears to forty boys whose fathers had been killed at Badr, and they stabbed him lightly. He writhed and turned so that his face was towards the Kaʿbah, praised Allāh for it, and was then killed.[^s6.44] In the report of [[al-Bukhārī]], ʿUqbah b. al-Ḥārith rose and killed him.[^bukh4086] According to another account, when he had been killed they turned his face away from the qiblah and found it facing the qiblah again, until after repeated attempts they gave up.[^i2.227]
 
-When the expedition was lost, some of the hypocrites said that its men had neither stayed with their families nor delivered their master's message. Ibn Isḥāq holds that [[Sūrat al-Baqarah]] 2:204–206 was revealed about this; others hold that the verses came down about [[al-Akhnas b. Sharīq]].[^s6.46]
+When the expedition was lost, some of the [[al-Munāfiqūn|hypocrites]] said that its men had neither stayed with their families nor delivered their master's message. Ibn Isḥāq holds that [[Sūrat al-Baqarah]] 2:204–206 was revealed about this; others hold that the verses came down about [[al-Akhnas b. Sharīq]].[^s6.46]
 
 ## His body
 

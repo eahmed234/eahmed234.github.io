@@ -117,7 +117,7 @@ At [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ sent him with the banner; he foug
 
 At [[Ghazwat Ḥunayn|Ḥunayn]] he is named among the Muhājirūn who stood firm with the Prophet ﷺ.[^s5.329] After the battle a man who held the spoils of an enemy killed by [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ asked that Abū Qatādah be given something else in satisfaction. Abū Bakr objected that the Prophet ﷺ would not take the spoils from a lion of Allāh who fought for Allāh and His Messenger and give them to the man.[^bukh4321][^musl1751]
 
-It reached [[Ibn Isḥāq]] that during the siege of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] the Prophet ﷺ told Abū Bakr of a dream in which a cock pecked at a bowl of butter given to him and spilled what was in it. Abū Bakr said that he did not think the Prophet ﷺ would get what he wanted from its people this time, and the Prophet ﷺ said that he did not think so either.[^s5.387]
+It reached [[Ibn Isḥāq]] that during the siege of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] the Prophet ﷺ told Abū Bakr of [[Nawm al-Nabī|a dream]] in which a cock pecked at a bowl of butter given to him and spilled what was in it. Abū Bakr said that he did not think the Prophet ﷺ would get what he wanted from its people this time, and the Prophet ﷺ said that he did not think so either.[^s5.387]
 
 For [[Ghazwat Tabūk|Tabūk]] he was the first to bring a contribution, all his wealth of four thousand dirhams,[^s5.435] and the Prophet ﷺ gave him his greatest banner.[^s5.443]
 

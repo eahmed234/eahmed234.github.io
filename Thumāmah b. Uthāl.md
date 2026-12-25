@@ -31,7 +31,7 @@ Before his capture Thumāmah had confronted the Prophet ﷺ and wanted to kill h
 
 The Prophet ﷺ sent horsemen towards Najd, and they brought back Thumāmah and tied him to one of the pillars of [[al-Masjid al-Nabawī|the mosque]].[^bukh4372] His captors did not know who he was until they brought him to the Prophet ﷺ, who told them whom they had taken and ordered them to treat him well in captivity.[^s6.71] The expedition was that of [[Muḥammad b. Maslamah]] ﵁ to [[Sariyyat al-Quraṭāʾ|al-Quraṭāʾ]], in al-Muḥarram of 6 AH.[^s6.71]
 
-In another version Thumāmah had earlier come to the Prophet ﷺ as the envoy of Musaylimah and wanted to assassinate him, and the Prophet ﷺ prayed to be given power over him. He then entered [[al-Madīnah al-Munawwarah|Madīnah]] while still a polytheist, intending the ʿumrah, lost his way in it and was seized.[^s6.71]
+In another version Thumāmah had earlier come to the Prophet ﷺ as the envoy of [[Musaylimah al-Kadhdhāb|Musaylimah]] and wanted to assassinate him, and the Prophet ﷺ prayed to be given power over him. He then entered [[al-Madīnah al-Munawwarah|Madīnah]] while still a polytheist, intending the ʿumrah, lost his way in it and was seized.[^s6.71]
 
 Another account gives a later date and a different occasion. In Rajab of 9 AH the Prophet ﷺ sent al-ʿAlāʾ b. al-Ḥaḍramī to al-Mundhir b. Sāwā, who accepted Islam. On his way back al-ʿAlāʾ passed through al-Yamāmah, where Thumāmah asked him, "Are you the messenger of Muḥammad?" When he said yes, Thumāmah told him, "You will never reach him." Thumāmah's uncle ʿĀmir asked him what he had against the man. The Prophet ﷺ said, "O Allāh, guide ʿĀmir and give me power over Thumāmah," and ʿĀmir accepted Islam and Thumāmah was taken captive.[^i3.471]
 

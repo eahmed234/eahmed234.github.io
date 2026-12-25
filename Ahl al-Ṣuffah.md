@@ -44,7 +44,7 @@ When alms came to the Prophet ﷺ he sent them to the people of the Ṣuffah and
 
 The Prophet ﷺ had two *mudd*s of dates issued every day for each two men. When one of them complained that the dates had burnt their bellies and that their coarse garments were in tatters, he recalled that he and his companion had once spent more than ten days with nothing to eat but *barīr*, and said: "By Him besides Whom there is no god, if I found bread and meat for you I would feed it to you."[^s7.95] On another occasion, when he had found no food with any of his wives for a guest and had asked Allāh for His bounty and mercy, a roasted sheep and loaves were given to him, and the people of the Ṣuffah ate until they were full.[^s7.94]
 
-Once, finding milk in a bowl, the Prophet ﷺ sent Abū Hurayrah to call them,[^bukh6246] and they drank from it in turn until all had had their fill.[^bukh6452] When they sent Wāthilah b. al-Asqaʿ to him to complain of hunger, there was only a little bread and some milk; he made it into something like *tharīd*, and three groups of ten ate from it until they were full, with some left over.[^s9.486]
+Once, finding milk in a bowl, the Prophet ﷺ sent Abū Hurayrah to call them,[^bukh6246] and they [[Muʿjizāt al-Nabī|drank from it in turn]] until all had had their fill.[^bukh6452] When they sent Wāthilah b. al-Asqaʿ to him to complain of hunger, there was only a little bread and some milk; he made it into something like *tharīd*, and three groups of ten ate from it until they were full, with some left over.[^s9.486]
 
 [[ʿAlī b. Abī Ṭālib|ʿAlī]] and [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵄ once asked the Prophet ﷺ for a servant from among captives who had been brought to him. He refused, saying that he would not give to them and leave the people of the Ṣuffah with their bellies folded from hunger while he had nothing to spend on them; he would sell the captives and spend the price on them.[^s11.48]
 
@@ -61,7 +61,7 @@ The Prophet ﷺ once came out while ʿUqbah b. ʿĀmir and others were in the �
 - Asmāʾ b. Ḥārithah al-Aslamī, one of those who served the Prophet ﷺ[^s11.414]
 - ʿIrbāḍ b. Sāriyah al-Sulamī, who settled at Ḥimṣ[^s1.77]
 - Thābit b. al-Ḍaḥḥāk al-Anṣārī, according to Abū Zurʿah al-Rāzī[^s7.379]
-- ʿAbd al-Raḥmān, of the delegation of Banū al-Bakkāʾ, formerly ʿAbd ʿAmr al-Aṣamm, whom the Prophet ﷺ renamed[^s6.280]
+- ʿAbd al-Raḥmān, of the [[ʿĀm al-Wufūd|delegation]] of Banū al-Bakkāʾ, formerly ʿAbd ʿAmr al-Aṣamm, whom the Prophet ﷺ renamed[^s6.280]
 
 ## References
 

@@ -64,7 +64,7 @@ The Prophet ﷺ supposed that what held ʿAdī back was only the lowly state he 
 
 ʿAdī was with the Prophet ﷺ when one man came to complain of want and another of highway robbery. The Prophet ﷺ asked whether he had seen al-Ḥīrah, and ʿAdī said that he had only been told of it. The Prophet ﷺ said that if ʿAdī lived long, he would see a woman in her litter travel from al-Ḥīrah and go round the Kaʿbah, fearing none but Allāh; that the treasures of Kisrā b. Hurmuz would be opened; and that a man would take out a handful of gold or silver and find no one to accept it.[^bukh3595] In another report, he said that it would be only a little while before the caravan went out to [[Makkah al-Mukarramah|Makkah]] without a guard.[^bukh1413]
 
-ʿAdī said that he saw the woman travel from al-Ḥīrah to the Kaʿbah, and that he was among those who opened the treasures of Kisrā. He told his listeners that if they lived long they would see what the Prophet ﷺ had said about the man with the handful.[^bukh3595] In another report the Prophet ﷺ spoke of al-Ḥīrah and the treasures of Kisrā at ʿAdī's first visit to him.[^i4.389]
+ʿAdī said that he saw the woman travel from al-Ḥīrah to the Kaʿbah, and that he was among those who opened the treasures of Kisrā. He told his listeners that if they lived long they would see [[Muʿjizāt al-Nabī|what the Prophet ﷺ had said]] about the man with the handful.[^bukh3595] In another report the Prophet ﷺ spoke of al-Ḥīrah and the treasures of Kisrā at ʿAdī's first visit to him.[^i4.389]
 
 ## The white thread and the black
 

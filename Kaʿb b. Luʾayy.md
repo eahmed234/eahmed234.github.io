@@ -30,7 +30,7 @@ Kaʿb b. [[Luʾayy b. Ghālib|Luʾayy]] b. [[Ghālib b. Fihr|Ghālib]] b. [[Fihr
 
 There are differing views on what the name Kaʿb was taken from. One is that it comes from the *kaʿb* that is a piece of solid clarified butter in a skin or other vessel, as a piece of dried curd is also called; al-Zajjājī and [[al-Suhaylī]] are among those who related this.[^s1.278]
 
-A second derives it from the *kaʿb*, the ankle bone that stands out above the joint of the foot, and on this view it is said that he was given the name for his height and eminence over his people. Al-Zajjājī, al-Suhaylī and others preferred the ankle bone, for its firmness, as in the saying that a man stood as firm as the *kaʿb*. Al-Suhaylī adduced the report that Ibn al-Zubayr ﵄ was praying at the Kaʿbah on the day he was killed, the catapult stones passing by his ear, and did not turn, as though he were a firmly set *kaʿb*.[^s1.278]
+A second derives it from the *kaʿb*, the ankle bone that stands out above the joint of the foot, and on this view it is said that he was given the name for his height and eminence over his people. Al-Zajjājī, al-Suhaylī and others preferred the ankle bone, for its firmness, as in the saying that a man stood as firm as the *kaʿb*. Al-Suhaylī adduced the report that [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]] ﵄ was praying at the Kaʿbah on the day he was killed, the catapult stones passing by his ear, and did not turn, as though he were a firmly set *kaʿb*.[^s1.278]
 
 A third view, mentioned by Ibn Durayd, derives it from the knot of a spear shaft, and the book *al-Zahr* considers this perhaps the most likely. In support of this derivation is the saying of some that he was so named for his height over his people and his honour among them.[^s1.278]
 

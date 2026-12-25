@@ -58,7 +58,7 @@ In the account of that day, Muḥallim then sat before him weeping, declared his
 
 ## Disputes about Muḥallim
 
-It is said that Muḥallim b. Jaththāmah was the killer of ʿĀmir, and Ibn al-Sakan was certain of this. It is also said that Muḥallim was not the killer, and that he settled at Ḥimṣ and died there in the days of Ibn al-Zubayr, while another view holds that he is the one who died in the Prophet's ﷺ lifetime and was cast out by the earth.[^i5.584] By another account he died at Ḥimṣ in the days of Ibn al-Zubayr and the earth cast him out.[^s10.222]
+It is said that Muḥallim b. Jaththāmah was the killer of ʿĀmir, and Ibn al-Sakan was certain of this. It is also said that Muḥallim was not the killer, and that he settled at Ḥimṣ and died there in the days of [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]], while another view holds that he is the one who died in the Prophet's ﷺ lifetime and was cast out by the earth.[^i5.584] By another account he died at Ḥimṣ in the days of Ibn al-Zubayr and the earth cast him out.[^s10.222]
 
 ## References
 

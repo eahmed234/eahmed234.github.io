@@ -52,9 +52,9 @@ In another report he promised a hundred camels with their saddles, then a second
 
 ## Those who asked to stay
 
-The Prophet ﷺ told al-Jadd b. Qays, a man of means, to make ready. "Give me leave," said al-Jadd, "and do not put me to temptation." He feared, he said, that he could not keep away from the women of Banū al-Aṣfar, the Romans. "We give you leave," said the Prophet ﷺ. His son ʿAbdullāh ﵁, a man of Badr, told him that this was hypocrisy, and al-Jadd struck him in the face with his sandal. Then came the verse: "Among them is he who says, 'Give me leave, and do not put me to temptation.' Surely it is into temptation that they have fallen" (9:49).[^s5.437][^s5.484]
+The Prophet ﷺ told al-Jadd b. Qays, a man of means, to make ready. "Give me leave," said al-Jadd, "and do not put me to temptation." He feared, he said, that he could not keep away from the women of Banū al-Aṣfar, the Romans. "We give you leave," said the Prophet ﷺ. His son ʿAbdullāh ﵁, a [[Ahl Badr|man of Badr]], told him that this was hypocrisy, and al-Jadd struck him in the face with his sandal. Then came the verse: "Among them is he who says, 'Give me leave, and do not put me to temptation.' Surely it is into temptation that they have fallen" (9:49).[^s5.437][^s5.484]
 
-He and others told people not to march in the heat, and the answer came down: "Say: the fire of Hell is hotter still" (9:81). When hypocrites met at the house of Suwaylim the Jew to keep people from going, the Prophet ﷺ sent [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁ to burn it over them.[^s5.437] More than eighty hypocrites with nothing wrong with them were given leave to stay. Bedouin came with excuses too, and Allāh did not excuse them.[^s5.438]
+He and others told people not to march in the heat, and the answer came down: "Say: the fire of Hell is hotter still" (9:81). When [[al-Munāfiqūn|hypocrites]] met at the house of Suwaylim the Jew to keep people from going, the Prophet ﷺ sent [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁ to burn it over them.[^s5.437] More than eighty hypocrites with nothing wrong with them were given leave to stay. Bedouin came with excuses too, and Allāh did not excuse them.[^s5.438]
 
 ## Those who wept
 
@@ -97,7 +97,7 @@ The Prophet ﷺ sent [[ʿAmmār b. Yāsir]] ﵁ to ask them what they had said. 
 
 In Wādī al-Qurā they passed a woman's garden, and the Prophet ﷺ estimated its crop at ten *wasq* and told her to keep count. On the way home he asked her what it had yielded. "Ten *wasq*," she said.[^bukh1481][^musl1392]
 
-At al-Ḥijr, the land of Thamūd, the people drew water from the wells and kneaded dough with it. The Prophet ﷺ told them to pour out the water and feed the dough to the camels, and to draw from the well to which the she-camel used to come.[^bukh3379][^musl2981] "Do not enter the dwellings of those who wronged themselves, lest what befell them befall you, unless you are weeping," he said. He covered his head and hurried on until he had crossed the valley.[^bukh4419]
+At al-Ḥijr, the land of Thamūd, the people drew water from the wells and kneaded dough with it. The Prophet ﷺ told them to pour out the water and feed the dough to the camels, and to draw from the well to which the she-camel used to come.[^bukh3379][^musl2981] "Do not enter the dwellings of those who wronged themselves, lest what befell them befall you, unless you are weeping," he said. He [[Libās al-Nabī|covered his head]] and hurried on until he had crossed the valley.[^bukh4419]
 
 ## Thirst, and the lost camel
 
@@ -111,11 +111,11 @@ Before one dawn the Prophet ﷺ went aside, and [[al-Mughīrah b. Shuʿbah]] ﵁
 
 ## The spring of Tabūk
 
-"Tomorrow, if Allāh wills, you will come to the spring of Tabūk," he told them. "Whoever comes to it, let him not touch its water until I come." Two men got there first and touched it, and he rebuked them. The spring was like a sandal-strap, oozing a little water. The people scooped it up in their hands, a little at a time, until some had gathered in a vessel. He washed his face and hands in it and poured it back, and the spring ran with abundant water, until everyone had drawn from it. "Muʿādh," he said to [[Muʿādh b. Jabal]] ﵁, "if your life is long, you will soon see this place filled with gardens."[^musl706]
+"Tomorrow, if Allāh wills, you will come to the spring of Tabūk," he told them. "Whoever comes to it, let him not touch its water until I come." Two men got there first and touched it, and he rebuked them. The spring was like a sandal-strap, oozing a little water. The people scooped it up in their hands, a little at a time, until some had gathered in a vessel. He washed his face and hands in it and poured it back, and the spring [[Muʿjizāt al-Nabī|ran with abundant water]], until everyone had drawn from it. "Muʿādh," he said to [[Muʿādh b. Jabal]] ﵁, "if your life is long, you will soon see this place filled with gardens."[^musl706]
 
 ## Twenty nights at Tabūk
 
-He stayed for twenty nights, shortening the prayer.[^s5.463] On the expedition he joined the noon prayer to the afternoon prayer and the sunset prayer to the night prayer, wishing not to burden his community.[^musl706] [[ʿAbbād b. Bishr]] ﵁ commanded the guard.[^s5.453]
+He stayed for twenty nights, [[Safar al-Nabī|shortening the prayer]].[^s5.463] On the expedition he joined the noon prayer to the afternoon prayer and the sunset prayer to the night prayer, wishing not to burden his community.[^musl706] [[ʿAbbād b. Bishr]] ﵁ commanded the guard.[^s5.453]
 
 One night he warned them of a violent wind: no one was to stand up in it, and all were to hobble their camels. A man stood up, and it threw him down in the two mountains of Ṭayyiʾ.[^bukh1481][^musl1392]
 

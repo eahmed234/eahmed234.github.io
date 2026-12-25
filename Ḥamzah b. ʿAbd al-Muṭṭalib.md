@@ -88,7 +88,7 @@ After Badr, ʿAlī found that his two old she-camels, one from his share of the 
 
 Sibāʿ b. ʿAbd al-ʿUzzā[^s4.216] came out calling for a duel. Ḥamzah went out to him, asked whether he defied Allāh and His Messenger ﷺ, and killed him. Waḥshī lay in wait under a rock, and when Ḥamzah came near he threw his javelin into his lower belly, so that it came out between his hips.[^bukh4072] In another report Ḥamzah stumbled, the coat of mail came away from his belly, and Waḥshī threw the javelin then.[^s4.216] Waḥshī waited until he had died, took back his javelin and returned to the camp, having killed him only to be freed.[^s4.217] This was in the middle of Shawwāl, 3 AH. He was under sixty,[^i2.106] fifty-nine years old.[^s11.92]
 
-When Waḥshī later came to the Prophet ﷺ with the envoys from [[al-Ṭāʾif]], the Prophet asked whether he had killed Ḥamzah and then whether he could keep his face away from him. After the Prophet's death Waḥshī went out against Musaylimah, hoping by killing him to make up for Ḥamzah.[^bukh4072]
+When Waḥshī later came to the Prophet ﷺ with the envoys from [[al-Ṭāʾif]], the Prophet asked whether he had killed Ḥamzah and then whether he could keep his face away from him. After the Prophet's death Waḥshī went out against [[Musaylimah al-Kadhdhāb|Musaylimah]], hoping by killing him to make up for Ḥamzah.[^bukh4072]
 
 ### Mutilation and the Prophet's grief
 

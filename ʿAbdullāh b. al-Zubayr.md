@@ -38,7 +38,7 @@ primary_source: "*al-Iṣābah*, no. 4700 (4:78–82)"
 
 ## Name and lineage
 
-He was ʿAbdullāh b. al-Zubayr b. al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā, of the [[Banū Asad]] of [[Quraysh]]. His kunyah was Abū Bakr, and later he was also called Abū Khubayb after his son.[^i4.78] His father was [[al-Zubayr b. al-ʿAwwām]] ﵁ and his mother [[Asmāʾ bint Abī Bakr]] ﵂, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was his maternal aunt.[^i4.78]
+He was ʿAbdullāh b. al-Zubayr b. al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā, of the [[Banū Asad b. ʿAbd al-ʿUzzā|Banū Asad]] of [[Quraysh]]. His kunyah was Abū Bakr, and later he was also called Abū Khubayb after his son.[^i4.78] His father was [[al-Zubayr b. al-ʿAwwām]] ﵁ and his mother [[Asmāʾ bint Abī Bakr]] ﵂, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was his maternal aunt.[^i4.78]
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ described him as chaste in Islam and a reciter of the Qurʾān, whose father was the *ḥawārī* of the Messenger of Allāh ﷺ, whose mother was the daughter of al-Ṣiddīq, whose grandmother was [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂, the Prophet's ﷺ paternal aunt, and whose father's paternal aunt was [[Khadījah bint Khuwaylid]] ﵂. His father told him that of all people he was the most like Abū Bakr.[^i4.81]
 

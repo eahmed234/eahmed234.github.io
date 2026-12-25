@@ -21,7 +21,7 @@ primary_source: "*Subul al-Hudā*, 1:181–192"
 # Zamzam (زمزم)
 *The well by the Kaʿbah, given to Ismāʿīl and dug again by ʿAbd al-Muṭṭalib*
 
-Zamzam is a well in [[al-Masjid al-Ḥarām]] at [[Makkah al-Mukarramah|Makkah]], by the Kaʿbah.[^s1.188][^s1.189] It was the water given to Ismāʿīl ﵊.[^s1.187] It was later filled in and its place forgotten until [[ʿAbd al-Muṭṭalib]] dug it again.[^s1.187][^s1.188] The Prophet ﷺ drank from it;[^musl1218] Ibn ʿAbbās gave him its water and he drank it standing,[^bukh1637][^musl2027] though ʿIkrimah swore that he was on a camel that day.[^bukh1637] He said of the water: "It is blessed; it is food that nourishes."[^musl2473]
+Zamzam is a well in [[al-Masjid al-Ḥarām]] at [[Makkah al-Mukarramah|Makkah]], by the Kaʿbah.[^s1.188][^s1.189] It was the water given to Ismāʿīl ﵊.[^s1.187] It was later filled in and its place forgotten until [[ʿAbd al-Muṭṭalib]] dug it again.[^s1.187][^s1.188] The Prophet ﷺ [[Ṭaʿām al-Nabī|drank from it]];[^musl1218] Ibn ʿAbbās gave him its water and he drank it standing,[^bukh1637][^musl2027] though ʿIkrimah swore that he was on a camel that day.[^bukh1637] He said of the water: "It is blessed; it is food that nourishes."[^musl2473]
 
 ## Ismāʿīl and Hājar
 
@@ -69,7 +69,7 @@ Al-ʿAbbās b. ʿAbd al-Muṭṭalib ﵁ asked the Prophet ﷺ for leave to spen
 
 The Prophet ﷺ called the water blessed and a food that nourishes;[^musl2473] another report adds "and a cure for sickness".[^s1.181] He is also reported to have said, "The water of Zamzam is for whatever it is drunk for,"[^s1.181] a ḥadīth that some of the masters grade sound, some *ḥasan* and some weak, the first view being relied upon (see below).[^s1.182t] In another report it is the best water on the face of the earth, holding food and a cure for sickness; Ibn Ḥibbān graded it *ṣaḥīḥ*.[^s1.181][^s1.182] When the Prophet ﷺ wished to honour a man with a gift, he gave him Zamzam water to drink, in a report whose chain al-Dimyāṭī graded sound.[^s1.182]
 
-A further report makes not drinking one's fill of it a sign of the hypocrites: "The sign between us and the hypocrites is that they do not drink their fill of Zamzam." Its chains taken together are graded *ḥasan*.[^s1.191]
+A further report makes not drinking one's fill of it a sign of the [[al-Munāfiqūn|hypocrites]]: "The sign between us and the hypocrites is that they do not drink their fill of Zamzam." Its chains taken together are graded *ḥasan*.[^s1.191]
 
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ carried the water in flasks, and said that the Prophet ﷺ had carried it in vessels and skins, pouring it on the sick and giving it to them to drink; al-Tirmidhī graded the report *ḥasan*.[^s1.183] The four imāms agree that it may be carried away, and the Shāfiʿīs and Mālikīs recommend doing so.[^s1.183] The saying that its merit changes when it is carried elsewhere has been judged to have no basis.[^s1.183]
 

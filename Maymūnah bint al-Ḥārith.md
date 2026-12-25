@@ -70,11 +70,11 @@ Al-Zuhrī and Qatādah held that Maymūnah was the woman who offered herself to 
 
 ## In the Prophet's ﷺ household
 
-Ibn ʿAbbās once spent the night in her house while it was her turn with the Prophet ﷺ. When the Prophet ﷺ rose to pray, Ibn ʿAbbās stood at his left, and he moved him to his right.[^bukh117] On another occasion Khālid b. al-Walīd went with the Prophet ﷺ to her house, where there was a roasted spiny-tailed lizard (*ḍabb*) that her sister Ḥufaydah had brought from Najd. The Prophet ﷺ said that it was not unlawful but that he disliked it, as it was not found in his people's land, and Khālid ate it.[^bukh5391]
+Ibn ʿAbbās once spent the night in her house while it was her turn with the Prophet ﷺ. When the Prophet ﷺ [[Qiyām al-Nabī|rose to pray]], Ibn ʿAbbās stood at his left, and he moved him to his right.[^bukh117] On another occasion Khālid b. al-Walīd went with the Prophet ﷺ to her house, where there was a roasted [[Ṭaʿām al-Nabī|spiny-tailed lizard]] (*ḍabb*) that her sister Ḥufaydah had brought from Najd. The Prophet ﷺ said that it was not unlawful but that he disliked it, as it was not found in his people's land, and Khālid ate it.[^bukh5391]
 
-She once freed a slave girl without asking his leave. When she told him on her day, he said that her reward would have been greater had she given the girl to her maternal uncles.[^bukh2592][^musl999] On the day of [[ʿArafāt|ʿArafah]], when people were unsure whether he was fasting, she sent him a vessel of milk, and he drank from it while they watched.[^bukh1989]
+She once freed a slave girl without asking his leave. When she told him on her day, he said that her reward would have been greater had she given the girl to her maternal uncles.[^bukh2592][^musl999] On the day of [[ʿArafāt|ʿArafah]], when people were unsure whether he was [[Ṣawm al-Nabī|fasting]], she sent him a vessel of milk, and he drank from it while they watched.[^bukh1989]
 
-Ziyād b. ʿAbdillāh b. Mālik came to Madīnah as a young man in a delegation and went to her house. The Prophet ﷺ was angry when he came in and saw him, and turned back; when she explained that he was her sister's son, he came in.[^s6.425] This report makes her sister ʿAzzah his mother,[^s6.425] whereas ʿAzzah is also named as his wife.[^s11.207]
+Ziyād b. ʿAbdillāh b. Mālik came to Madīnah as a young man in a [[ʿĀm al-Wufūd|delegation]] and went to her house. The Prophet ﷺ was angry when he came in and saw him, and turned back; when she explained that he was her sister's son, he came in.[^s6.425] This report makes her sister ʿAzzah his mother,[^s6.425] whereas ʿAzzah is also named as his wife.[^s11.207]
 
 On the day of the [[Fatḥ Makkah|Conquest of Makkah]], she and [[Umm Salamah]] ﵂ were with the Prophet ﷺ when he came to his tent.[^s5.230] The two also went out with him to [[Ghazwat Ḥunayn|Ḥunayn]], where a tent was pitched for them.[^s5.314]
 

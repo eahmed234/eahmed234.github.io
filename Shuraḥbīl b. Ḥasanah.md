@@ -53,7 +53,7 @@ He narrated from the Prophet ﷺ and from [[ʿUbādah b. al-Ṣāmit]] ﵁. Thos
 
 ## Against Musaylimah
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent Shuraḥbīl after [[ʿIkrimah b. Abī Jahl]] ﵁ against Musaylimah the liar, and then on to Banū Quḍāʿah.[^b9.447] ʿIkrimah hastened to engage Musaylimah before Shuraḥbīl arrived, wishing to win the victory alone, and suffered a blow.[^b9.481] The two commanders could not withstand [[Banū Ḥanīfah]]. When [[Khālid b. al-Walīd|Khālid]] ﵁ later advanced against them, he put Shuraḥbīl over his vanguard.[^b9.465][^b9.466]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent Shuraḥbīl after [[ʿIkrimah b. Abī Jahl]] ﵁ against [[Musaylimah al-Kadhdhāb|Musaylimah]] the liar, and then on to Banū Quḍāʿah.[^b9.447] ʿIkrimah hastened to engage Musaylimah before Shuraḥbīl arrived, wishing to win the victory alone, and suffered a blow.[^b9.481] The two commanders could not withstand [[Banū Ḥanīfah]]. When [[Khālid b. al-Walīd|Khālid]] ﵁ later advanced against them, he put Shuraḥbīl over his vanguard.[^b9.465][^b9.466]
 
 ## Conquest of al-Shām
 
