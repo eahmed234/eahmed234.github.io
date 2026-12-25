@@ -4505,3 +4505,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S8.123.07 — two chains are run together in print; reading taken: "in Aḥmad, in one version from a man of the Companions"
 ## Sūrat al-Kahf
 - 2026-12-25 · verify · K4729.01 — «وقال: اقرؤوا» does not make clear who says "Recite" (the Prophet ﷺ or the narrator); reading taken: "With this come the words", no speaker named
+
+## Sūrat al-ʿAlaq
+- 2026-12-25 · verify · S10.256.02 (S 10.255 Sūrat al-ʿAlaq) — whose is the oath «فو الله لو دعا ناديه» after Jibrīl's words; reading taken: stated without naming a speaker
