@@ -4532,3 +4532,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S6.247.83 — the report's narrator is printed «عمرو بن عمرة», the chapter heading has ʿAmr b. Murrah; reading taken: no narrator named
 - 2026-12-25 · rewrite · S6.412.02 — the sentence on whose brother "he" was follows the banner given to Khuzāʿī; reading taken: not used in the note
 - 2026-12-25 · rewrite · S6.411.12, S6.411.16, S6.411.18 — three accounts of the delegation (400 of Muzaynah and Juhaynah; 400 of Muzaynah in Rajab of year 5; Khuzāʿī with ten); reading taken: each told as its own account
+- 2026-12-25 · fix · S 7:295 — «معاوية بن مرة» printed, where the page and *al-Iṣābah* 6:146 elsewhere have Qurrah; no ruling; reading taken: "Muʿāwiyah b. Murrah", as printed
+- 2026-12-25 · fix · S 11:410 — ledger has no entry for Abū Muwayhibah's place in the list of the Prophet's ﷺ *mawālī* (S11.410.54 gives only his birth among Muzaynah); reading taken: "listed among the freedmen of the Prophet ﷺ"

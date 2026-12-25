@@ -63,7 +63,7 @@ A thousand of Muzaynah were with the Prophet ﷺ at [[Ghazwat Ḥunayn|Ḥunayn]
 
 ## Tabūk and after
 
-In the time of [[Ghazwat Tabūk|Tabūk]], ʿAbdullāh b. Mughaffal of Muzaynah said that he was one of those of whom the Qurʾān speaks as having come to the Prophet ﷺ to be given mounts (al-Tawbah 9:92).[^s5.439] Some name ʿAbdullāh b. ʿAmr of Muzaynah among them in place of Ibn Mughaffal.[^s5.439] Some say that these "weepers" were the seven sons of Muqarrin, of Muzaynah.[^s5.439]
+ʿAbdullāh b. Mughaffal of Muzaynah said that he was one of the "weepers" of [[Ghazwat Tabūk|Tabūk]], those of whom the Qurʾān speaks as having come to the Prophet ﷺ to be given mounts (al-Tawbah 9:92).[^s5.439] Some name ʿAbdullāh b. ʿAmr of Muzaynah among them in place of Ibn Mughaffal.[^s5.439] Some say that these "weepers" were the seven sons of Muqarrin, of Muzaynah.[^s5.439]
 
 [[ʿAbdullāh Dhū al-Bijādayn]] of Muzaynah, who had lost his father as a child,[^s5.459] died at [[Tabūk]]. The Prophet ﷺ himself was in the grave as he was buried, and prayed, "O Allāh, I have come to the evening pleased with him, so be pleased with him."[^s5.460]
 
@@ -71,7 +71,7 @@ Forty men of Muzaynah were with Khālid b. al-Walīd on his expedition to Ukaydi
 
 ## Other members
 
-[[Maʿqil b. Yasār]] of Muzaynah accepted Islam before al-Ḥudaybiyah and was present at [[Bayʿat al-Riḍwān]].[^i6.146] The well-known poet [[Kaʿb b. Zuhayr]] was also of the tribe.[^i5.443] Abū Muwayhibah, a servant of the Prophet ﷺ, was born among Muzaynah.[^s11.410] The well of [[Biʾr Rūmah|Rūmah]] belonged to a man of Muzaynah who sold its water, until [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ bought it and gave it in charity.[^s7.227]
+[[Maʿqil b. Yasār]] of Muzaynah accepted Islam before al-Ḥudaybiyah and was present at [[Bayʿat al-Riḍwān]].[^i6.146] The well-known poet [[Kaʿb b. Zuhayr]] was also of the tribe.[^i5.443] Abū Muwayhibah, listed among the freedmen of the Prophet ﷺ, was born among Muzaynah.[^s11.410] The well of [[Biʾr Rūmah|Rūmah]] belonged to a man of Muzaynah who sold its water, until [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ bought it and gave it in charity.[^s7.227] The chains of the reports of this all include [[al-Wāqidī]]. In another report, ʿUthmān, when besieged, said that he had dug Rūmah.[^s7.227]
 
 ## References
 
@@ -103,7 +103,7 @@ Forty men of Muzaynah were with Khālid b. al-Walīd on his expedition to Ukaydi
 [^s6.247]: *Subul al-Hudā*, 6:247.
 [^s6.411]: *Subul al-Hudā*, 6:411, from Aḥmad, al-Ṭabarānī and others, and from Ibn Saʿd.
 [^s6.412]: *Subul al-Hudā*, 6:412, from Ibn Saʿd.
-[^s7.227]: *Subul al-Hudā*, 7:227, from Ibn Saʿd.
+[^s7.227]: *Subul al-Hudā*, 7:227, from Ibn Saʿd and al-Bukhārī.
 [^s7.295]: *Subul al-Hudā*, 7:295.
 [^s11.410]: *Subul al-Hudā*, 11:410.
 [^i5.443]: *al-Iṣābah*, no. 7426 (5:443).
