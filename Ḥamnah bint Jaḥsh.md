@@ -22,7 +22,7 @@ tags:
   - sahabiyyah
   - female
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:88–89, no. 11060); Ṣaḥīḥ al-Bukhārī, nos. 4141, 4750; Ṣaḥīḥ Muslim, no. 2770"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:88–89, no. 11060); Ṣaḥīḥ al-Bukhārī, nos. 4141, 4750, 4757; Ṣaḥīḥ Muslim, no. 2770"
 ---
 
 # Ḥamnah bint Jaḥsh (حمنة بنت جحش)
@@ -51,7 +51,7 @@ As the Muslims were returning to [[al-Madīnah al-Munawwarah|Madīnah]] after bu
 
 When the slander against ʿĀʾishah spread, the Prophet ﷺ asked Zaynab about her, and Zaynab said that she knew nothing but good. ʿĀʾishah recalled that Zaynab was the one among his wives who rivalled her, and that Allāh protected Zaynab through her piety; but her sister Ḥamnah took to contending on her behalf, and perished along with those of the people of the slander who perished.[^bukh4750][^musl2770]
 
-According to ʿUrwah, the only people of the slander who were named were [[Ḥassān b. Thābit]], [[Misṭaḥ b. Uthāthah]] and Ḥamnah, among others of whom he had no knowledge.[^bukh4141] In one report those who spoke of it were Misṭaḥ, Ḥamnah and Ḥassān, while the [[al-Munāfiqūn|hypocrite]] [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] was the one who drew the talk out and gathered it, and it was he who took the greater part of it, he and Ḥamnah.[^musl2770][^bukh4757]
+According to ʿUrwah, apart from [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]], the only people of the slander who were named were [[Ḥassān b. Thābit]], [[Misṭaḥ b. Uthāthah]] and Ḥamnah, among others of whom he had no knowledge.[^bukh4141] In one report those who spoke of it were Misṭaḥ, Ḥamnah and Ḥassān, while the [[al-Munāfiqūn|hypocrite]] Ibn Ubayy was the one who drew the talk out and gathered it, and it was he who took the greater part of it, he and Ḥamnah.[^musl2770][^bukh4757]
 
 ## Istiḥāḍah
 
@@ -59,8 +59,7 @@ According to ʿUrwah, the only people of the slander who were named were [[Ḥas
 
 ## Khaybar and after
 
-The Messenger of Allāh ﷺ allotted her thirty *wasq*s (a measure of produce) from [[Ghazwat Khaybar|Khaybar]].[^i8.89] When her sister Zaynab died, Ḥamnah gave away in charity on her behalf the shroud that Zaynab had prepared for herself.[^i8.155] The date of Ḥamnah's own death is not recorded.
-
+The Messenger of Allāh ﷺ allotted her thirty *wasq*s (a measure of produce) from [[Ghazwat Khaybar|Khaybar]].[^i8.89] When her sister Zaynab died, Ḥamnah gave away in charity on her behalf the shroud that Zaynab had prepared for herself.[^i8.155]
 ## Her name
 
 Yūnus b. Mughīth claimed that each of the daughters of Jaḥsh was named Zaynab, and that Ḥamnah was a byname.[^i8.155]

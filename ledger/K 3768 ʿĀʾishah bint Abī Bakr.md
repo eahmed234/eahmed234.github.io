@@ -158,7 +158,7 @@ The one who took the greater part of the slander was ʿAbdullāh b. Ubayy b. Sal
 
 ### K4141.60 · matn · via
 > وقال عروة أيضا: لم يسم من أهل الإفك أيضا إلا حسان بن ثابت، ومسطح بن أثاثة، وحمنة بنت جحش، في ناس آخرين لا علم لي بهم
-ʿUrwah said: of the people of the slander only Ḥassān b. Thābit, Misṭaḥ b. Uthāthah and Ḥamnah bint Jaḥsh were named, among others of whom he had no knowledge.
+ʿUrwah also said: of the people of the slander none else was named but Ḥassān b. Thābit, Misṭaḥ b. Uthāthah and Ḥamnah bint Jaḥsh, among other people of whom he had no knowledge.
 
 ### K4141.61 · matn · via
 > كانت عائشة تكره أن يسب عندها حسان، وتقول: إنه الذي قال: فإن أبي ووالده وعرضي
