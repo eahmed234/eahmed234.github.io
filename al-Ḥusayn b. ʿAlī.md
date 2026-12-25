@@ -73,7 +73,7 @@ The Prophet ﷺ said: "al-Ḥasan and al-Ḥusayn are the two masters of the you
 
 ### Likeness to the Prophet ﷺ
 
-[[Anas b. Mālik]] ﵁, seeing al-Ḥusayn's head, said that he had been the one of them who most resembled the Messenger of Allāh ﷺ.[^bukh3748] ʿAlī ﵁ said that al-Ḥasan resembled the Prophet ﷺ most from the chest to the head, and al-Ḥusayn in what was below that.[^s11.60]
+[[Anas b. Mālik]] ﵁, seeing al-Ḥusayn's head, said that he had been the one of them who most [[Ṣifat al-Nabī#Those who resembled him|resembled]] the Messenger of Allāh ﷺ.[^bukh3748] ʿAlī ﵁ said that al-Ḥasan resembled the Prophet ﷺ most from the chest to the head, and al-Ḥusayn in what was below that.[^s11.60]
 
 ## The foretelling of his death
 

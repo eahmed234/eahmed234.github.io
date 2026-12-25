@@ -29,7 +29,7 @@ Qutham b. al-ʿAbbās b. ʿAbd al-Muṭṭalib b. Hāshim was a cousin of the Pr
 
 ## Family
 
-His father was [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, the uncle of the Prophet ﷺ, and his mother was Umm al-Faḍl; [[ʿAbdullāh b. ʿAbbās|ʿAbdullāh]] ﵁ was among his brothers.[^i5.320][^s12.324] When he was small, al-ʿAbbās would hold him to his chest and recite verses calling him the likeness of a noble man.[^s11.119] Ibn al-Sakan and others said that he resembled the Prophet ﷺ,[^i5.320] and he is also described as the person who resembled him most.[^b11.303]
+His father was [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, the uncle of the Prophet ﷺ, and his mother was Umm al-Faḍl; [[ʿAbdullāh b. ʿAbbās|ʿAbdullāh]] ﵁ was among his brothers.[^i5.320][^s12.324] When he was small, al-ʿAbbās would hold him to his chest and recite verses calling him the likeness of a noble man.[^s11.119] Ibn al-Sakan and others said that he [[Ṣifat al-Nabī#Those who resembled him|resembled]] the Prophet ﷺ,[^i5.320] and he is also described as the person who resembled him most.[^b11.303]
 
 Umm al-Faḍl told the Prophet ﷺ that she had dreamed that one of his limbs was in her house. He told her that she had seen something good: [[Fāṭimah al-Zahrāʾ|Fāṭimah]] would give birth to a boy, whom she would nurse with the milk of her son Qutham. [[al-Ḥasan b. ʿAlī|Al-Ḥasan]] ﵁ was then born, and she nursed him.[^i5.320][^s11.119] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] infers from this that al-Ḥasan was younger than Qutham, and concludes that Qutham was more than eight years old at the end of the Prophet's ﷺ life.[^i5.320][^i5.321] He is also called the foster-brother of [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵁.[^s11.119]
 

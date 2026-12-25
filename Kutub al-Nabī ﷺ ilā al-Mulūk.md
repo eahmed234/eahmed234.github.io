@@ -68,7 +68,7 @@ In another report a bishop whom Heraclius consulted declared that he believed in
 
 ### The messenger from Tabūk
 
-The Prophet ﷺ sent Diḥyah to Heraclius again from [[Ghazwat Tabūk|Tabūk]].[^s11.352] When the letter came, Heraclius shut himself in with the priests and patricians of the Romans and proposed that they follow the Prophet ﷺ; when they refused, he said that he had only spoken to learn their firmness. He then sent a man of Tanūkh to the Prophet ﷺ with a letter. It asked where the Fire was, if the Garden to which he was called was as wide as the heavens and the earth; the Prophet ﷺ answered, "Where is the night when the day comes?" He showed the Tanūkhī the seal of prophethood on his back. He told him that Kisrā had torn his letter and that the Negus had burnt his, but that Heraclius had kept it.[^s11.355]
+The Prophet ﷺ sent Diḥyah to Heraclius again from [[Ghazwat Tabūk|Tabūk]].[^s11.352] When the letter came, Heraclius shut himself in with the priests and patricians of the Romans and proposed that they follow the Prophet ﷺ; when they refused, he said that he had only spoken to learn their firmness. He then sent a man of Tanūkh to the Prophet ﷺ with a letter. It asked where the Fire was, if the Garden to which he was called was as wide as the heavens and the earth; the Prophet ﷺ answered, "Where is the night when the day comes?" He showed the Tanūkhī the [[Ṣifat al-Nabī#The Seal of Prophethood|seal of prophethood]] on his back. He told him that Kisrā had torn his letter and that the Negus had burnt his, but that Heraclius had kept it.[^s11.355]
 
 ## To Kisrā
 

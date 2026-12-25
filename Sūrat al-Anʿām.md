@@ -25,7 +25,7 @@ primary_source: "*Subul al-Hudā*, 10:297–298"
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that the sūrah came down in [[Makkah al-Mukarramah|Makkah]] at night, all at once, with seventy thousand angels around it raising their voices in glorification.[^s10.298] According to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, the Prophet ﷺ said: "Sūrat al-Anʿām was sent down to me all at once", and seventy thousand angels escorted it, resounding with glorification and praise.[^s10.297] Jābir narrated that when it was sent down the Prophet ﷺ glorified Allāh and said: "Angels that filled the horizon have escorted this sūrah", a report al-Ḥākim graded sound.[^s10.297]
 
-Similar reports are narrated from [[Anas b. Mālik|Anas]], Abū Juḥayfah, Ibn al-Munkadir, Shahr b. Ḥawshab, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], Asmāʾ bint Yazīd and [[ʿAlī b. Abī Ṭālib|ʿAlī]].[^s10.298] Al-Nawawī did not come upon these ḥadīths and so denied that the sūrah came down all at once; al-Ḥāfiẓ answered him in his *Amālī*.[^s10.298]
+Similar reports are narrated from [[Anas b. Mālik|Anas]], Abū Juḥayfah, Ibn al-Munkadir, Shahr b. Ḥawshab, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], Asmāʾ bint Yazīd and [[ʿAlī b. Abī Ṭālib|ʿAlī]].[^s10.298] Al-Nawawī did not come upon these ḥadīths and so denied that the sūrah came down all at once; al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered him in his *Amālī*.[^s10.298]
 
 ## Occasions of verses
 

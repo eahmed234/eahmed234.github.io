@@ -56,7 +56,7 @@ Much the same account of making for Abū Jahl is also reported from Muʿādh b. 
 
 **The spoils.** According to the editor of *Ṣaḥīḥ Muslim*, the blow that in law earned the spoils, one that left Abū Jahl unable to defend himself, was Muʿādh b. ʿAmr's alone; "Both of you killed him" was said to content the other, who had a share in the killing.[^musl1752b]
 
-**The severed arm.** Al-Qāḍī relates an addition of Ibn Wahb, given after Muʿādh's account: he came carrying his arm, and the Messenger of Allāh ﷺ spat on it and it stuck.[^s4.50] The report of Ibn Wahb as given in *al-Shifāʾ* tells this of Muʿawwidh b. ʿAfrāʾ, whose hand Abū Jahl cut off.[^s4.51]
+**The severed arm.** Al-Qāḍī ʿIyāḍ relates an addition of Ibn Wahb, given after Muʿādh's account: he came carrying his arm, and the Messenger of Allāh ﷺ spat on it and it stuck.[^s4.50] The report of Ibn Wahb as given in *al-Shifāʾ* tells this of Muʿawwidh b. ʿAfrāʾ, whose hand Abū Jahl cut off.[^s4.51]
 
 ## References
 

@@ -47,7 +47,7 @@ Her clan, the Banū Ghanm b. Dūdān, were Muslims who emigrated to [[al-Madīna
 
 ### Zayd b. Ḥārithah and the divorce
 
-Before the Prophet ﷺ married her, Zaynab was the wife of Zayd, who was then called "son of Muḥammad".[^i8.153] Zayd came to the Prophet ﷺ with a complaint, and the Prophet told him, "Fear Allāh and keep your wife." Concerning Zaynab and Zayd came down the words "and you concealed within yourself what Allāh was to disclose, and you feared the people" ([[Sūrat al-Aḥzāb|al-Aḥzāb]] 33:37).[^bukh7420] According to ʿAlī b. Ḥusayn, Allāh had informed His Prophet that Zaynab would be one of his wives, and this is what he concealed when Zayd complained of her; al-Qāḍī judges this, as the exegetes report it, the soundest account of the matter.[^s12.10] Al-Zuhrī is reported to have said likewise that Jibrīl came down to tell him that Allāh was marrying him to her.[^s12.11]
+Before the Prophet ﷺ married her, Zaynab was the wife of Zayd, who was then called "son of Muḥammad".[^i8.153] Zayd came to the Prophet ﷺ with a complaint, and the Prophet told him, "Fear Allāh and keep your wife." Concerning Zaynab and Zayd came down the words "and you concealed within yourself what Allāh was to disclose, and you feared the people" ([[Sūrat al-Aḥzāb|al-Aḥzāb]] 33:37).[^bukh7420] According to ʿAlī b. Ḥusayn, Allāh had informed His Prophet that Zaynab would be one of his wives, and this is what he concealed when Zayd complained of her; al-Qāḍī ʿIyāḍ judges this, as the exegetes report it, the soundest account of the matter.[^s12.10] Al-Zuhrī is reported to have said likewise that Jibrīl came down to tell him that Allāh was marrying him to her.[^s12.11]
 
 ### Marriage to the Prophet ﷺ
 

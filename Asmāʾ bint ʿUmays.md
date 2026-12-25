@@ -72,7 +72,7 @@ She gave birth to Muḥammad b. Abī Bakr at [[Dhū al-Ḥulayfah]] during the [
 
 ## The death of the Prophet ﷺ and after
 
-A report has it that when people doubted whether the Prophet ﷺ had died, Asmāʾ placed her hand between his shoulders and said that the seal of prophethood had been lifted.[^s12.266] The report comes through [[al-Wāqidī]] and is rejected (see below).
+A report has it that when people doubted whether the Prophet ﷺ had died, Asmāʾ placed her hand between his shoulders and said that the [[Ṣifat al-Nabī#The Seal of Prophethood|seal of prophethood]] had been lifted.[^s12.266] The report comes through [[al-Wāqidī]] and is rejected (see below).
 
 [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ charged her with washing her body after death, and Asmāʾ washed her, together with ʿAlī and Salmā Umm Rāfiʿ; it is said that [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ did too.[^b9.489] In one report Fāṭimah disliked the way a cloth laid over a dead woman showed her shape. Asmāʾ showed her something she had seen in al-Ḥabashah, a cloth spread over fresh palm stalks, which Fāṭimah admired and asked to be used for her.[^s11.49][^s11.50]
 

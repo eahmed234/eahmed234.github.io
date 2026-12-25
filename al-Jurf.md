@@ -29,7 +29,7 @@ Al-Jurf is a place three miles from [[al-Madīnah al-Munawwarah|Madīnah]] in th
 
 ## Location and name
 
-Al-Jurf lies three miles from Madīnah on the side of al-Shām;[^s5.173] it is also described as a *farsakh* from the city.[^s12.241] The name is read al-Juruf, with *ḍammah* on the *jīm* and the *rāʾ*, according to al-Ḥāzimī, Abū ʿUbayd al-Bakrī and al-Qāḍī, while Yāqūt, followed by al-Majd al-Lughawī, gives al-Jurf, with no vowel on the *rāʾ*.[^s6.159] There are other places of the name near [[Makkah al-Mukarramah|Makkah]], in al-Yaman and in al-Yamāmah.[^s5.31] The land of al-Rughābah adjoins al-Jurf.[^s6.122] It was at al-Rughābah that the horsemen bringing back the captives of the [[Sariyyat al-ʿUraniyyīn|expedition against the ʿUraniyyīn]] found the Prophet ﷺ.[^s6.116]
+Al-Jurf lies three miles from Madīnah on the side of al-Shām;[^s5.173] it is also described as a *farsakh* from the city.[^s12.241] The name is read al-Juruf, with *ḍammah* on the *jīm* and the *rāʾ*, according to al-Ḥāzimī, Abū ʿUbayd al-Bakrī and al-Qāḍī ʿIyāḍ, while Yāqūt, followed by al-Majd al-Lughawī, gives al-Jurf, with no vowel on the *rāʾ*.[^s6.159] There are other places of the name near [[Makkah al-Mukarramah|Makkah]], in al-Yaman and in al-Yamāmah.[^s5.31] The land of al-Rughābah adjoins al-Jurf.[^s6.122] It was at al-Rughābah that the horsemen bringing back the captives of the [[Sariyyat al-ʿUraniyyīn|expedition against the ʿUraniyyīn]] found the Prophet ﷺ.[^s6.116]
 
 ## In the Prophet's ﷺ lifetime
 

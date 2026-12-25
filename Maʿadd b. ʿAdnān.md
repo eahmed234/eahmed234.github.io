@@ -67,7 +67,7 @@ In another report, [[Umm Salamah]] ﵂ heard the Prophet ﷺ say: "Maʿadd b. ʿ
 
 ## His era
 
-Al-Ḥāfiẓ preferred the view that Maʿadd lived in the time of Mūsā ﵊ and not in that of ʿĪsā ﵊, because there are about twenty forefathers between the Prophet ﷺ and ʿAdnān while some six hundred years separate the Prophet ﷺ from ʿĪsā, so that, given the long lives of those men, it is very unlikely that Maʿadd was of ʿĪsā's time. He added that if Maʿadd did live in the time of ʿĪsā, there must have been many generations between him and Ismāʿīl, and if in the time of Mūsā, few.[^s1.297]
+Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] preferred the view that Maʿadd lived in the time of Mūsā ﵊ and not in that of ʿĪsā ﵊, because there are about twenty forefathers between the Prophet ﷺ and ʿAdnān while some six hundred years separate the Prophet ﷺ from ʿĪsā, so that, given the long lives of those men, it is very unlikely that Maʿadd was of ʿĪsā's time. He added that if Maʿadd did live in the time of ʿĪsā, there must have been many generations between him and Ismāʿīl, and if in the time of Mūsā, few.[^s1.297]
 
 ## His religion
 

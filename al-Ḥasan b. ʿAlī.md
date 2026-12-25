@@ -54,7 +54,7 @@ He said of al-Ḥasan and al-Ḥusayn, "They are my two sweet basils of this wor
 
 ### Likeness to the Prophet ﷺ
 
-[[Anas b. Mālik|Anas]] ﵁ said that no one resembled the Prophet ﷺ more than al-Ḥasan,[^bukh3752] and Abū Juḥayfah ﵁ also noted the resemblance.[^bukh3543][^musl2343] ʿAlī ﵁ said that al-Ḥasan was most like him from the chest to the head, and al-Ḥusayn in what was below that.[^s11.60] Some nights after the Prophet's ﷺ death, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ saw al-Ḥasan playing with other boys, lifted him onto his shoulder and said, "By my father! One who resembles the Prophet, not one who resembles ʿAlī", while ʿAlī laughed.[^bukh3750][^s11.59]
+[[Anas b. Mālik|Anas]] ﵁ said that no one [[Ṣifat al-Nabī#Those who resembled him|resembled]] the Prophet ﷺ more than al-Ḥasan,[^bukh3752] and Abū Juḥayfah ﵁ also noted the resemblance.[^bukh3543][^musl2343] ʿAlī ﵁ said that al-Ḥasan was most like him from the chest to the head, and al-Ḥusayn in what was below that.[^s11.60] Some nights after the Prophet's ﷺ death, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ saw al-Ḥasan playing with other boys, lifted him onto his shoulder and said, "By my father! One who resembles the Prophet, not one who resembles ʿAlī", while ʿAlī laughed.[^bukh3750][^s11.59]
 
 ## Under the first caliphs and his father
 

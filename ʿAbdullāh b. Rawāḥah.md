@@ -120,7 +120,7 @@ The Prophet ﷺ announced the deaths of Zayd, Jaʿfar and Ibn Rawāḥah to the 
 ## Disputed points
 
 - **The expedition to Usayr:** al-Bayhaqī, followed in *Zād al-Maʿād*, placed it after the conquest of Khaybar, a view also favoured in *al-Nūr*; [[al-Ṣāliḥī]] considers it more apparent that it was before, since Usayr gathered Ghaṭafān with the Jews' agreement, which they could not have done after the conquest.[^s6.112]
-- **The verses at ʿUmrat al-Qaḍāʾ:** al-Tirmidhī held it sounder that the story concerns Kaʿb b. Mālik, since Ibn Rawāḥah was killed at Muʾtah and, in al-Tirmidhī's view, the ʿUmrah came after that; al-Ḥāfiẓ calls this a gross oversight and a rejected error.[^s5.197]
+- **The verses at ʿUmrat al-Qaḍāʾ:** al-Tirmidhī held it sounder that the story concerns Kaʿb b. Mālik, since Ibn Rawāḥah was killed at Muʾtah and, in al-Tirmidhī's view, the ʿUmrah came after that; al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] calls this a gross oversight and a rejected error.[^s5.197]
 - **The lines on the Qurʾān's interpretation:** [[Ibn Hishām]] ascribed the lines about fighting over the interpretation of the revelation to [[ʿAmmār b. Yāsir]], on another day.[^s5.196] Al-Ḥāfiẓ held that, if the report is established, nothing bars their being Ibn Rawāḥah's, but that the wording "today we strike you" appears to be ʿAmmār's, since there was no fighting at this ʿUmrah.[^s5.197]
 - **[[Ghazwat Badr al-Mawʿid]]:** [[Ibn Isḥāq]] says the Prophet ﷺ left [[ʿAbdullāh b. ʿAbdillāh b. Ubayy]] in charge of Madīnah; [[al-Wāqidī]] says it was Ibn Rawāḥah.[^s4.337]
 

@@ -145,8 +145,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 
 ### The Prophet ﷺ
 - [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ — the Messenger of Allāh, to whom revelation came when he was forty; he stayed thirteen years in Makkah and ten in Madīnah[^bukh3851]
-- [[Ṣifat al-Nabī]] — entry in preparation
-- [[Khuluq al-Nabī]] — entry in preparation
+- [[Ṣifat al-Nabī]] — his appearance: of medium height, broad between the shoulders, his face like the moon[^bukh3551][^bukh3552]
+- [[Khuluq al-Nabī]] — his character, which ʿĀʾishah ﵂ said was the Qurʾān[^musl746]
 
 ### His forefathers, to ʿAdnān
 - [[Hāshim b. ʿAbd Manāf]] — great-grandfather of the Prophet ﷺ, first to break bread into broth for his people[^s1.239][^s1.268]
@@ -645,6 +645,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s6.40]: *Subul al-Hudā*, 6:40.
 [^s6.57]: *Subul al-Hudā*, 6:57.
 [^musl677]: *Ṣaḥīḥ Muslim*, no. 677.
+[^musl746]: *Ṣaḥīḥ Muslim*, no. 746.
 [^s4.330]: *Subul al-Hudā*, 4:330.
 [^s4.323]: *Subul al-Hudā*, 4:323.
 [^s4.324]: *Subul al-Hudā*, 4:324.
@@ -923,6 +924,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^musl119]: *Ṣaḥīḥ Muslim*, no. 119.
 [^i2.55]: *al-Iṣābah*, no. 1709 (2:55).
 [^bukh3531]: *Ṣaḥīḥ al-Bukhārī*, no. 3531.
+[^bukh3551]: *Ṣaḥīḥ al-Bukhārī*, no. 3551.
+[^bukh3552]: *Ṣaḥīḥ al-Bukhārī*, no. 3552.
 [^bukh3811]: *Ṣaḥīḥ al-Bukhārī*, no. 3811.
 [^i3.65]: *al-Iṣābah*, no. 3204 (3:65).
 [^i3.66]: *al-Iṣābah*, no. 3204 (3:66).

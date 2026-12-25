@@ -43,7 +43,7 @@ Al-Ashʿath used to say afterwards that any man brought to him who denied that a
 
 ## Al-Naḍr and the name of Quraysh
 
-Who counts as Quraysh is disputed. According to al-Zuhrī, Quraysh is [[Fihr b. Mālik|Fihr]], al-Naḍr's descendant, a view that al-Bayhaqī and al-Ḥāfiẓ attributed to most scholars.[^s1.280] Al-Zuhrī said that the genealogists of the Arabs whom he met held that whoever went back beyond Fihr was not of Quraysh. Al-Shaʿbī, Hishām b. Muḥammad al-Kalbī, Muṣʿab al-Zubayrī and many others said the same, and al-Dimyāṭī, al-ʿIrāqī and others judged it sound.[^s1.280] Ṣalāḥ al-Dīn al-ʿAlāʾī stated that most genealogists hold it.[^s1.281]
+Who counts as Quraysh is disputed. According to al-Zuhrī, Quraysh is [[Fihr b. Mālik|Fihr]], al-Naḍr's descendant, a view that al-Bayhaqī and al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] attributed to most scholars.[^s1.280] Al-Zuhrī said that the genealogists of the Arabs whom he met held that whoever went back beyond Fihr was not of Quraysh. Al-Shaʿbī, Hishām b. Muḥammad al-Kalbī, Muṣʿab al-Zubayrī and many others said the same, and al-Dimyāṭī, al-ʿIrāqī and others judged it sound.[^s1.280] Ṣalāḥ al-Dīn al-ʿAlāʾī stated that most genealogists hold it.[^s1.281]
 
 Another view is that Quraysh are the descendants of al-Naḍr. It was held by [[Ibn Isḥāq]], Abū ʿUbaydah Maʿmar b. al-Muthannā, Abū ʿUbayd al-Qāsim b. Sallām, al-Shāfiʿī and others. Al-ʿAlāʾī also called this the sound view, held by the exacting scholars, and took as its proof the report of al-Ashʿath, which Ibn Mājah related and whose narrators al-ʿAlāʾī declared trustworthy.[^s1.281]
 

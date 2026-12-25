@@ -26,7 +26,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:47
 # Umm Maʿbad (أم معبد الخزاعية)
 *The woman at whose tent the Prophet ﷺ stopped on his way to al-Madīnah, and who described him to her husband*
 
-Umm Maʿbad al-Khuzāʿiyyah, ʿĀtikah bint Khālid, was the woman with whom the Prophet ﷺ stopped during his [[al-Hijrah ilā al-Madīnah|emigration to al-Madīnah]]; she is known by her kunyah.[^i8.475] At her tent a ewe gave abundant milk after he stroked its udder, and she afterwards described him to her husband.[^s3.245]
+Umm Maʿbad al-Khuzāʿiyyah, ʿĀtikah bint Khālid, was the woman with whom the Prophet ﷺ stopped during his [[al-Hijrah ilā al-Madīnah|emigration to al-Madīnah]]; she is known by her kunyah.[^i8.475] At her tent a ewe gave abundant milk after he stroked its udder, and she afterwards [[Ṣifat al-Nabī|described him]] to her husband.[^s3.245]
 
 ## Name and family
 

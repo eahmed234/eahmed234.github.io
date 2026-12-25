@@ -88,7 +88,7 @@ When the Prophet ﷺ went out to al-Khandaq, he placed his womenfolk in Fāriʿ,
 
 ### The verses on al-Buwayrah
 
-The well-known ascription gives the verses on the burning to Ḥassān and the answer to Abū Sufyān b. al-Ḥārith.[^s4.331] Abū ʿAmr al-Shaybānī reversed it, giving the first verses to Abū Sufyān and the answer to Ḥassān. Al-Ḥāfiẓ judged that the account in the Ṣaḥīḥ appears sounder, holding that Ḥassān said the verses to rebuke Quraysh for forsaking [[Banū al-Naḍīr]]. Ibn Isḥāq said that Ḥassān spoke them at the campaign against [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], mentioning Banū al-Naḍīr only in passing.[^s4.331]
+The well-known ascription gives the verses on the burning to Ḥassān and the answer to Abū Sufyān b. al-Ḥārith.[^s4.331] Abū ʿAmr al-Shaybānī reversed it, giving the first verses to Abū Sufyān and the answer to Ḥassān. Al-Ḥāfiẓ Ibn Ḥajar judged that the account in the Ṣaḥīḥ appears sounder, holding that Ḥassān said the verses to rebuke Quraysh for forsaking [[Banū al-Naḍīr]]. Ibn Isḥāq said that Ḥassān spoke them at the campaign against [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], mentioning Banū al-Naḍīr only in passing.[^s4.331]
 
 ### Age and death
 

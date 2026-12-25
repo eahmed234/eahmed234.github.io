@@ -32,7 +32,7 @@ The [[al-Anṣār|Anṣār]] held that [[Asʿad b. Zurārah]] ﵁ was the first 
 
 ## In the Prophet's lifetime
 
-[[Salmān al-Fārisī]] ﵁ came to the Prophet ﷺ while he was following a bier in Baqīʿ al-Gharqad; there he saw the seal of prophethood, kissed it and wept.[^s10.249]
+[[Salmān al-Fārisī]] ﵁ came to the Prophet ﷺ while he was following a bier in Baqīʿ al-Gharqad; there he saw the [[Ṣifat al-Nabī#The Seal of Prophethood|seal of prophethood]], kissed it and wept.[^s10.249]
 
 [[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, the Prophet's ﷺ daughter, was buried at al-Baqīʿ in the days of Badr. [[Zayd b. Ḥārithah]] ﵁ arrived with the news of the victory as the earth was being levelled over her.[^s4.57]
 

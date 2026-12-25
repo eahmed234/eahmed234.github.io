@@ -80,7 +80,7 @@ Ibn Isḥāq said that Abū ʿĀmir was the son of Abū Mūsā's paternal uncle,
 
 ### The valley of Awṭās
 
-al-Qāḍī placed Awṭās near [[Ḥunayn]], a view that some authorities on the *Sīrah* shared. Ibn Ḥajar held the preponderant view to be that the valley of Awṭās is not that of Ḥunayn, since Ibn Isḥāq has the battle in the valley of Ḥunayn and a party of the defeated going to Awṭās. Abū ʿUbayd al-Bakrī said that Hawāzin and [[Banū Thaqīf|Thaqīf]] encamped at Awṭās and then met in battle at Ḥunayn.[^s6.207]
+al-Qāḍī ʿIyāḍ placed Awṭās near [[Ḥunayn]], a view that some authorities on the *Sīrah* shared. Ibn Ḥajar held the preponderant view to be that the valley of Awṭās is not that of Ḥunayn, since Ibn Isḥāq has the battle in the valley of Ḥunayn and a party of the defeated going to Awṭās. Abū ʿUbayd al-Bakrī said that Hawāzin and [[Banū Thaqīf|Thaqīf]] encamped at Awṭās and then met in battle at Ḥunayn.[^s6.207]
 
 ### The Prophet's bedstead
 

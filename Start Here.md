@@ -21,6 +21,8 @@ Use **Search** at the top of the page with any spelling ("Abu Bakr", "Aisha", "B
 ## The Prophet ﷺ
 
 - [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ
+- [[Ṣifat al-Nabī|His appearance]]
+- [[Khuluq al-Nabī|His character]]
 
 ## His life in sixteen events
 

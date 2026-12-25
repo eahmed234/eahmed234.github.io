@@ -95,7 +95,7 @@ It is reported that the Prophet ﷺ said that Abū Jahl was being punished until
 ## Differences in the reports
 **Who killed him.** In one report the two boys are Muʿādh b. ʿAfrāʾ and Muʿādh b. ʿAmr,[^bukh3141] while another account names Muʿādh b. ʿAmr and Muʿawwidh b. ʿAfrāʾ.[^s4.50] In a report from Qatādah, the Prophet ﷺ said that the two sons of ʿAfrāʾ killed him, the angels killed him and Ibn Masʿūd finished him off.[^s4.52]
 
-**The wounded arm.** Al-Qāḍī reported from Ibn Wahb that Muʿādh came carrying his arm, and that the Prophet ﷺ spat on it and it stuck.[^s4.50] *Al-Shifāʾ* reports from Ibn Wahb that it was Abū Jahl who cut off the hand of Muʿawwidh b. ʿAfrāʾ, and that the Prophet ﷺ restored it.[^s4.51]
+**The wounded arm.** Al-Qāḍī ʿIyāḍ reported from Ibn Wahb that Muʿādh came carrying his arm, and that the Prophet ﷺ spat on it and it stuck.[^s4.50] *Al-Shifāʾ* reports from Ibn Wahb that it was Abū Jahl who cut off the hand of Muʿawwidh b. ʿAfrāʾ, and that the Prophet ﷺ restored it.[^s4.51]
 
 **His state when Ibn Masʿūd came.** The report that the two struck him until he *barada* is explained as meaning that he died, that he slackened, or that he was at the point of death. Al-Qāḍī preferred the other reading, *baraka* ("fell"), since Abū Jahl spoke to Ibn Masʿūd.[^s4.151]
 

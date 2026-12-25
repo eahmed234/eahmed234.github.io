@@ -117,11 +117,11 @@ Six children are agreed upon: two sons, al-Qāsim and [[Ibrāhīm b. Rasūlillā
 
 ## Appearance
 
-He was the most handsome of people in face and the best of them in form, neither conspicuously tall nor short,[^bukh3549] of medium height and broad between the shoulders.[^musl2337] He was neither stark white nor dark brown, and his hair was neither tightly curled nor lank.[^bukh3548] He was fair, with a comely face,[^musl2340] and his hair had begun to turn grey.[^bukh3544] [[al-Ḥasan b. ʿAlī]] ﵄ resembled him.[^musl2343]
+He was the most handsome of people in face and the best of them in form, neither conspicuously tall nor short,[^bukh3549] of medium height and broad between the shoulders.[^musl2337] He was neither stark white nor dark brown, and his hair was neither tightly curled nor lank.[^bukh3548] He was fair, with a comely face,[^musl2340] and his hair had begun to turn grey.[^bukh3544] [[al-Ḥasan b. ʿAlī]] ﵄ resembled him (see [[Ṣifat al-Nabī]]).[^musl2343]
 
 ## Character
 
-His character was the Qurʾān.[^musl746] He never struck anything with his hand, neither a woman nor a servant, except when striving in the way of Allāh.[^musl2328] Given a choice between two matters, he took the easier so long as it was not a sin, and if it was a sin he was the furthest of people from it. He did not take revenge for himself; but when what Allāh had made inviolable was violated, he took retribution for Allāh's sake.[^bukh3560]
+His character was the Qurʾān (see [[Khuluq al-Nabī]]).[^musl746] He never struck anything with his hand, neither a woman nor a servant, except when striving in the way of Allāh.[^musl2328] Given a choice between two matters, he took the easier so long as it was not a sin, and if it was a sin he was the furthest of people from it. He did not take revenge for himself; but when what Allāh had made inviolable was violated, he took retribution for Allāh's sake.[^bukh3560]
 
 ## Disputed points
 
