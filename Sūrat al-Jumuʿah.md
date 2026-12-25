@@ -17,11 +17,11 @@ primary_source: "Ṣaḥīḥ al-Bukhārī, nos. 936, 2058, 2064, 4897–4899; �
 
 *The sūrah of the verse on the caravan that drew the people away from the Prophet ﷺ*
 
-Sūrat al-Jumuʿah is a sūrah of the Qurʾān. Its verse "And when they saw trade or diversion, they broke away to it and left you standing" (62:11) came down after a caravan arrived on a Friday and all but twelve men left the Prophet ﷺ for it,[^bukh4899][^musl863] at [[al-Madīnah al-Munawwarah|al-Madīnah]].[^musl863] The Prophet ﷺ used to recite the sūrah in the Friday prayer.[^musl879]
+Sūrat al-Jumuʿah is a sūrah of the Qurʾān. Its verse "And when they saw trade or diversion, they broke away to it and left you standing" (62:11) came down after a caravan arrived at [[al-Madīnah al-Munawwarah|al-Madīnah]] on a Friday and all but twelve men left the Prophet ﷺ for it.[^bukh4899][^musl863] The Prophet ﷺ used to recite the sūrah in the Friday prayer.[^musl879]
 
 ## "Others of them"
 
-[[Abū Hurayrah]] ﵁ related that they were sitting with the Prophet ﷺ when Sūrat al-Jumuʿah was sent down to him, with the words "and others of them who have not yet joined them" (62:3). Abū Hurayrah asked, "Who are they, Messenger of Allāh?", and received no answer until he had asked three times. [[Salmān al-Fārisī|Salmān al-Fārisī]] ﵁ was among them. The Messenger of Allāh ﷺ put his hand on him and said: "Were faith at the Pleiades, men — or a man — of these would reach it."[^bukh4897] Another chain has "men of these would reach it".[^bukh4898]
+[[Abū Hurayrah]] ﵁ related that they were sitting with the Prophet ﷺ when Sūrat al-Jumuʿah was sent down to him, with the words "and others of them who have not yet joined them" (62:3). Abū Hurayrah asked, "Who are they, Messenger of Allāh?", and received no answer until he had asked three times. [[Salmān al-Fārisī]] ﵁ was among those present. The Messenger of Allāh ﷺ put his hand on him and said: "Were faith at the Pleiades, men — or a man — of these would reach it."[^bukh4897] Another chain has "men of these would reach it".[^bukh4898]
 
 In another report it was a man who asked, and the Prophet ﷺ did not answer him until he had asked once, twice or three times.[^musl2546] A further report from Abū Hurayrah, which does not mention the sūrah, reads: "Were the religion at the Pleiades, a man of Persia — or he said, of the sons of Persia — would go for it until he took hold of it."[^musl2546]
 
@@ -37,11 +37,11 @@ The verse also figures in a question about [[Sūrat al-Naṣr]]: how it can open
 
 ## Recitation
 
-The Prophet ﷺ used to recite Sūrat al-Jumuʿah and [[Sūrat al-Munāfiqūn|al-Munāfiqūn]] in the Friday prayer.[^musl879] Abū Hurayrah recited the two in the prayer, al-Jumuʿah first, and when told that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ used to recite them in al-Kūfah, he said that he had heard the Messenger of Allāh ﷺ recite them on Friday.[^musl877] In another report the Prophet ﷺ recited al-Jumuʿah, urging on the believers, and in the second *rakʿah* [[al-Munāfiqūn]], rebuking the hypocrites.[^s8.228]
+The Prophet ﷺ used to recite Sūrat al-Jumuʿah and [[Sūrat al-Munāfiqūn|al-Munāfiqūn]] in the Friday prayer.[^musl879] Abū Hurayrah recited the two in the prayer, al-Jumuʿah first, and when told that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ used to recite them in al-Kūfah, he said that he had heard the Messenger of Allāh ﷺ recite them on Friday.[^musl877] In another report the Prophet ﷺ recited al-Jumuʿah, urging on the believers, and in the second *rakʿah* al-Munāfiqūn, rebuking; one wording has "frightening the [[al-Munāfiqūn|hypocrites]] with it".[^s8.228]
 
-Al-Ḍaḥḥāk b. Qays wrote to al-Nuʿmān b. Bashīr to ask what the Messenger of Allāh ﷺ recited on Friday besides Sūrat al-Jumuʿah, and al-Nuʿmān answered that he used to recite "Has there come to you" (al-Ghāshiyah).[^musl878] According to a *mursal* report (one with a gap in its chain above the Successor) from Ṭāwūs, he recited al-Jumuʿah and al-Ṭalāq in the Friday prayer.[^s8.227] He is also reported to have recited al-Jumuʿah and al-Munāfiqūn in the night prayer on the eve of Friday.[^s8.208]
+Al-Ḍaḥḥāk b. Qays wrote to al-Nuʿmān b. Bashīr to ask what the Messenger of Allāh ﷺ recited on Friday besides Sūrat al-Jumuʿah, and al-Nuʿmān answered that he used to recite "Has there come to you" (al-Ghāshiyah).[^musl878] According to a *mursal* report from Ṭāwūs, he recited al-Jumuʿah and al-Ṭalāq in the Friday prayer.[^s8.227] He is also reported to have recited al-Jumuʿah and al-Munāfiqūn in the night prayer on the eve of Friday.[^s8.208]
 
-Some of the people of knowledge count al-Jumuʿah among the six *Musabbiḥāt*, with al-Ḥadīd, al-Ḥashr, al-Ḥawāriyyūn, al-Taghābun and al-Aʿlā.[^s7.254]
+Some of the people of knowledge count al-Jumuʿah among the six *Musabbiḥāt*, with al-Ḥadīd, [[Sūrat al-Ḥashr|al-Ḥashr]], al-Ḥawāriyyūn, al-Taghābun and al-Aʿlā.[^s7.254]
 
 ## References
 
@@ -66,4 +66,4 @@ Some of the people of knowledge count al-Jumuʿah among the six *Musabbiḥāt*,
 [^s7.254]: *Subul al-Hudā*, 7:254, from al-Nasāʾī, from Muʿāwiyah b. Ṣāliḥ.
 [^s8.208]: *Subul al-Hudā*, 8:208, from Ibn Ḥibbān and al-Bayhaqī, from Jābir b. Samurah.
 [^s8.227]: *Subul al-Hudā*, 8:227, from ʿAbd al-Razzāq and Saʿīd b. Manṣūr.
-[^s8.228]: *Subul al-Hudā*, 8:228; the chain of al-Ṭabarānī's report from Abū Hurayrah is graded *ḥasan*.
+[^s8.228]: *Subul al-Hudā*, 8:228; the wording is Ibn Mardawayh's, from Abū Hurayrah and Jābir. Al-Ṭabarānī's report from Abū Hurayrah has a *ḥasan* chain.
