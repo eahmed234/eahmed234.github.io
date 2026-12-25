@@ -3549,3 +3549,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Qubāʾ
 - 2026-12-24 · rewrite · S3.268.14 — who reports that the Prophet ﷺ built the mosque and set its qiblah («روى» with no clear subject); reading taken: "is reported to have", no transmitter named in the text
 - 2026-12-24 · verify · S3.267.26 — «روى الحافظ والسيد- يعني لعامة المسلمين أو للنبي» is printed with no object for «روى»; reading taken: the words explain in what sense ʿAmmār was "the first to build a mosque", no speaker named
+
+## Ṭaʿām al-Nabī
+- 2026-12-24 · ledger · S7.165.09 — Muslim's report of Anas is printed «يأكل متكئا», against the *tanbīh* (7:180) giving *muqʿin*/*muḥtafiz* for it; reading taken: entry keeps the print and says not to cite it for reclining
+- 2026-12-24 · ledger · S7.167.05 — «فإذا أكثر الناس حتى رسول الله» looks like a misprint for a verb of kneeling; reading taken: the kneeling is not rendered from this entry
+- 2026-12-24 · ledger · S7.172.04 — the report is printed «وأبو داود وابن عمر … قال», with no mention of the Prophet ﷺ; reading taken: as printed, to be checked against Muslim in the Ṣaḥīḥayn pass
+- 2026-12-24 · ledger · S7.174.07 — the chain to al-Bukhārī's report of the shoulder is printed «عن عمرو بن أمية أن أباه أخبره»; reading taken: no narrator named from this entry
+- 2026-12-24 · ledger · S7.177.05 — the message to the leper of Thaqīf may be cut short in the print; reading taken: cite Muslim itself
+- 2026-12-24 · ledger · S7.164.08, S7.167.04 — «عبد الله بن بشر» here, «بسر» elsewhere in the chapter; reading taken: as printed in each entry
