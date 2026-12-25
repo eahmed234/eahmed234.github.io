@@ -14,6 +14,8 @@ mother: Umm Ḥabīb bint Saʿīd; it is said Umm Jamīl bint Saʿīd
 children:
   - Muḥammad b. Jubayr
   - Nāfiʿ b. Jubayr
+battles:
+  - "[[Ghazwat Ḥunayn|Ḥunayn]]"
 death_hijri: "57, 58 or 59"
 tags:
   - person
@@ -35,11 +37,11 @@ He was Jubayr b. [[al-Muṭʿim b. ʿAdī|Muṭʿim b. ʿAdī]] b. Nawfal b. ʿA
 
 ## In Makkah
 
-Jubayr once lost a camel and went looking for it on the day of [[ʿArafāt|ʿArafah]], where he saw the Prophet ﷺ standing.[^bukh1664] He wondered what the Prophet ﷺ was doing there, since he was one of the Ḥums, as Quraysh were counted.[^musl1220] In another report this was in the Jāhiliyyah: the Prophet ﷺ stood on a camel at ʿArafāt, apart from his people, until he moved off with the others, by a guidance from Allāh.[^s2.149]
+Jubayr once lost a camel and went looking for it on the day of [[ʿArafāt|ʿArafah]], where he saw the Prophet ﷺ standing.[^bukh1664] He wondered what the Prophet ﷺ was doing there, since he was one of the Ḥums, as Quraysh were counted.[^musl1220] In another report, he saw the Prophet ﷺ in the Jāhiliyyah standing on a camel of his at ʿArafāt, apart from his people, until he moved off with them, by a guidance from Allāh.[^s2.149]
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ used to be spoken of as intended for Jubayr before she married the Prophet ﷺ.[^i8.232] Al-Muṭʿim had asked [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ for her for his son. When Abū Bakr came to him, al-Muṭʿim's wife voiced the fear that the marriage would lead the boy away from his religion into Abū Bakr's, and al-Muṭʿim agreed with her. Abū Bakr then considered himself free of his promise, and ʿĀʾishah was married to the Prophet ﷺ.[^s11.166]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ used to be mentioned for Jubayr and named for him.[^i8.232] Al-Muṭʿim had asked [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ for her for his son. When Abū Bakr came to him, al-Muṭʿim's wife voiced the fear that the marriage would lead the boy away from his religion into Abū Bakr's, and al-Muṭʿim told Abū Bakr that she said what he had heard. Abū Bakr then considered himself free of his promise, and ʿĀʾishah was married to the Prophet ﷺ.[^s11.166]
 
-Jubayr was among the nobles of Quraysh who gathered in Dār al-Nadwah to decide what to do about the Prophet ﷺ; he accepted Islam later.[^s3.231] After the second pledge of al-ʿAqabah, Quraysh seized [[Saʿd b. ʿUbādah]] ﵁ and beat him. Saʿd used to protect Jubayr's trade in his own country, and he called out the names of Jubayr and al-Ḥārith b. Ḥarb b. Umayyah. The two confirmed his claim and freed him.[^s3.206][^s3.207]
+Jubayr was among the nobles of Quraysh who gathered in Dār al-Nadwah to decide what to do about the Prophet ﷺ; he accepted Islam later.[^s3.231] After the second pledge of al-ʿAqabah,[^s3.206] Quraysh seized [[Saʿd b. ʿUbādah]] ﵁ and beat him. Saʿd used to protect Jubayr's trade in his own country, and he called out the names of Jubayr and al-Ḥārith b. Ḥarb b. Umayyah. The two confirmed his claim and freed him.[^s3.207]
 
 ## Badr and al-Ṭūr
 
@@ -49,7 +51,7 @@ The Prophet ﷺ said of the captives: "Had al-Muṭʿim b. ʿAdī been alive and
 
 ## Uḥud
 
-Ḥamzah ﵁ had killed Jubayr's uncle Ṭuʿaymah b. ʿAdī at Badr. Jubayr told his slave [[Waḥshī b. Ḥarb|Waḥshī]] that he would be free if he killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] in return for his uncle.[^bukh4072] Waḥshī was an Abyssinian who threw the javelin in the Abyssinian way, and Jubayr made this offer when Quraysh marched to [[Ghazwat Uḥud|Uḥud]]. Both later became Muslims.[^s4.183][^s4.216]
+Ḥamzah ﵁ had killed Jubayr's uncle Ṭuʿaymah b. ʿAdī at Badr. Jubayr told his slave [[Waḥshī b. Ḥarb|Waḥshī]] that he would be free if he killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] in return for his uncle.[^bukh4072] Waḥshī was an Abyssinian who threw the javelin in the Abyssinian way, and Jubayr made this offer when Quraysh marched to [[Ghazwat Uḥud|Uḥud]]. Both later became Muslims.[^s4.183][^s4.216] At Uḥud Waḥshī killed Ḥamzah with his javelin.[^bukh4072]
 
 ## His Islam
 
@@ -57,13 +59,15 @@ Jubayr accepted Islam between [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and t
 
 ## With the Prophet ﷺ
 
-Jubayr was travelling with the Prophet ﷺ on the return from [[Ghazwat Ḥunayn|Ḥunayn]] when the Bedouin pressed him with requests until they forced him against a *samurah* tree, which snatched away his cloak.[^bukh3148] The Prophet ﷺ said: "Give me my cloak. If I had as many camels and cattle as there are of these thorn trees, I would share them among you, and you would not find me a miser, a liar or a coward."[^bukh2821]
+At [[Ghazwat Ḥunayn|Ḥunayn]], while the fighting was going on and before the rout, Jubayr saw something like a black cloak come down from the sky until it fell among the people. When he looked, it was black ants spread about, filling the valley. He had no doubt that they were the angels, and nothing followed but the rout of the enemy.[^s5.327]
 
-He and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ went to the Prophet ﷺ and said that he had given to [[Banū al-Muṭṭalib]] and left them out, though both stood in the same relation to him. The Prophet ﷺ answered: "[[Banū Hāshim]] and Banū al-Muṭṭalib are but one thing." Jubayr said that the Prophet ﷺ gave no share to Banū ʿAbd Shams or Banū Nawfal.[^bukh3140]
+Jubayr was travelling with the Prophet ﷺ on the return from [[Ḥunayn]] when the Bedouin pressed him with requests until they forced him against a *samurah* tree, which snatched away his cloak.[^bukh3148] The Prophet ﷺ said: "Give me my cloak. If I had as many camels and cattle as there are of these thorn trees, I would share them among you, and you would not find me a miser, a liar or a coward."[^bukh2821]
+
+Jubayr and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ went to the Prophet ﷺ and said that he had given to [[Banū al-Muṭṭalib]] and left them out, though both stood in the same relation to him. The Prophet ﷺ answered: "[[Banū Hāshim]] and Banū al-Muṭṭalib are but one thing." Jubayr said that the Prophet ﷺ gave no share to Banū ʿAbd Shams or Banū Nawfal.[^bukh3140]
 
 ## Narrations
 
-Among the Companions, Sulaymān b. Ṣurad and ʿAbd al-Raḥmān b. Azhar narrated from him.[^i1.571] Jubayr related that a woman asked the Prophet ﷺ for something and was told to come back. She asked what she should do if she did not find him, and he said: "If you do not find me, go to Abū Bakr."[^musl2386] He also reported that the Prophet ﷺ said: "There is no *ḥilf* (pact of alliance) in Islam; and whatever *ḥilf* there was in the Jāhiliyyah, Islam has only strengthened it."[^musl2530] In his descriptions of the Prophet ﷺ, the hair of his head was abundant and wavy,[^s2.15] his beard was full[^s2.34] and his voice was beautiful.[^s2.91]
+Among the Companions, Sulaymān b. Ṣurad and ʿAbd al-Raḥmān b. Azhar narrated from him.[^i1.571] Jubayr related that a woman asked the Prophet ﷺ for something and was told to come back. She asked what she should do if she did not find him, and he said: "If you do not find me, go to Abū Bakr."[^musl2386] He also reported that the Prophet ﷺ said: "There is no *ḥilf* (pact of alliance) in Islam; and whatever *ḥilf* there was in the Jāhiliyyah, Islam has only strengthened it."[^musl2530] Jubayr also described the Prophet ﷺ: the hair of his head was abundant and wavy,[^s2.15] his beard was full[^s2.34] and his voice was beautiful.[^s2.91]
 
 ## Genealogy
 
@@ -71,9 +75,9 @@ Jubayr was the most learned man of Quraysh in the genealogy of Quraysh and of th
 
 ## After the Prophet ﷺ
 
-In the year 21,[^b10.111] the people of al-Kūfah complained of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, and ʿUmar replaced him with Jubayr, ordering him to tell no one. [[al-Mughīrah b. Shuʿbah|Al-Mughīrah b. Shuʿbah]] sent his wife to offer Jubayr's wife provisions for a journey. When she accepted, al-Mughīrah went to ʿUmar and wished him blessing on the man he had put in charge of al-Kūfah. ʿUmar then removed Jubayr and appointed al-Mughīrah.[^b10.127]
+In the year 21,[^b10.111] the people of al-Kūfah complained of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, who asked ʿUmar to relieve him. ʿUmar removed him and appointed Jubayr, ordering him to tell no one. [[al-Mughīrah b. Shuʿbah|Al-Mughīrah b. Shuʿbah]] sent his wife to offer Jubayr's wife provisions for a journey. When she accepted, al-Mughīrah went to ʿUmar and wished him blessing on the man he had put in charge of al-Kūfah. ʿUmar then removed Jubayr and appointed al-Mughīrah.[^b10.127]
 
-Jubayr was among the few Companions who carried out the body of ʿUthmān.[^b10.325] He prayed over him, and ʿUthmān was buried by night in [[Jannat al-Baqīʿ|al-Baqīʿ]]. It is also said that the prayer was led by Ḥakīm b. Ḥizām or al-Miswar b. Makhramah, or that no prayer was said over him.[^s11.283]
+Jubayr was among the few Companions who carried out the body of ʿUthmān.[^b10.325] He prayed over him, and ʿUthmān was buried by night in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.283] It is also said that the prayer was led by [[al-Zubayr b. al-ʿAwwām]], Ḥakīm b. Ḥizām, Marwān b. al-Ḥakam or al-Miswar b. Makhramah,[^b10.325] or that no prayer was said over him.[^s11.283]
 
 ## Death
 
@@ -106,6 +110,7 @@ Jubayr died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], in 
 [^s4.183]: *Subul al-Hudā*, 4:183.
 [^s4.216]: *Subul al-Hudā*, 4:216, from Ibn Isḥāq, al-Ṭayālisī, al-Bukhārī and others.
 [^s5.219]: *Subul al-Hudā*, 5:219, from Ibn ʿAsākir, from ʿAṭāʾ, who thought that he traced it to Ibn ʿAbbās.
+[^s5.327]: *Subul al-Hudā*, 5:327, from Ibn Isḥāq, Ibn al-Mundhir, Ibn Mardawayh, Abū Nuʿaym and al-Bayhaqī.
 [^bukh3148]: *Ṣaḥīḥ al-Bukhārī*, no. 3148.
 [^bukh2821]: *Ṣaḥīḥ al-Bukhārī*, no. 2821.
 [^bukh3140]: *Ṣaḥīḥ al-Bukhārī*, no. 3140.
@@ -116,5 +121,5 @@ Jubayr died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], in 
 [^s2.91]: *Subul al-Hudā*, 2:91, from Abū al-Ḥasan b. al-Ḍaḥḥāk.
 [^b10.111]: *al-Bidāyah wa-l-Nihāyah*, 10:111.
 [^b10.127]: *al-Bidāyah wa-l-Nihāyah*, 10:127.
-[^b10.325]: *al-Bidāyah wa-l-Nihāyah*, 10:325, compiled from al-Wāqidī and Sayf b. ʿUmar.
+[^b10.325]: *al-Bidāyah wa-l-Nihāyah*, 10:325; the list of those who carried the body is compiled from al-Wāqidī and Sayf b. ʿUmar.
 [^s11.283]: *Subul al-Hudā*, 11:283.
