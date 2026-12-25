@@ -1,2 +1,3 @@
 # note	date	reason — delete a line to let the queue try that note again
 Muʿjizāt al-Nabī	2026-12-24 23:40	1 major after the re-audit: GAP · MAJOR · Answered supplication (review/Muʿjizāt al-Nabī.blind.md, .blind.1.md, .fixes.md)
+Nawm al-Nabī	2026-12-25 00:17	1 major after the re-audit: GAP · MAJOR · How he slept (review/Nawm al-Nabī.blind.md, .blind.1.md, .fixes.md)

@@ -3803,3 +3803,20 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S8.437.13 — which view «الأول» means; reading taken: the note says Ibn Ḥajar judged the last proposal forced and the first explanation correct
 - 2026-12-25 · fix · S 8:422 n. 2 — ledger has no entry for al-Būṣīrī's judgement that the chain of Faḍālah's report is broken (S8.422.01 of the Ibn Isḥāq ledger stops at the *ʿanʿanah*); reading taken: the note says the chain is judged broken, citing the note on the page
 - 2026-12-25 · rewrite · S 4:327 — prints that ʿUmar expelled Banū al-Naḍīr "to Khaybar" (إلى خيبر), against K 2338 (from Khaybar to Taymāʾ and Arīḥāʾ); reading taken: both notes say only that he expelled them
+
+## Nawm al-Nabī
+- 2026-12-24 · ledger · S7.253.03 — «فزادها الآية التي في آخر الحشر» is unclear; reading taken: left in Arabic, no verse identified from it
+- 2026-12-24 · ledger · S7.255.01 — «يحيى بن كثير» for Yaḥyā b. Abī Kathīr, and the verse named differs from 7:253's end of al-Ḥashr; reading taken: each as printed
+- 2026-12-24 · ledger · S7.254.05, S7.254.06 — «عبد الله بن عمر», possibly ʿAbdullāh b. ʿAmr; reading taken: as printed
+- 2026-12-24 · ledger · S7.256.04 — «القوي» after each formula is unexplained; reading taken: left in Arabic
+- 2026-12-24 · ledger · S7.258.02 — «وروى أيضا عبد الله بن أبي أوفى», «عن» apparently dropped; reading taken: from ʿAbdullāh b. Abī Awfā
+- 2026-12-24 · ledger · S7.258.06 — «بهذه القراءة أو في هذه العيشة» looks misprinted; reading taken: left in Arabic
+- 2026-12-24 · ledger · S7.260.04 — «يقول على ما لم أقل»; reading taken: «عليّ», "of me"
+- 2026-12-24 · ledger · S7.261.03 — «إن الروح لا تلقى الروح», probably «لتلقى»; reading taken: the sentence left untranslated
+- 2026-12-24 · ledger · S7.264.07 — «بينا أن أنزع»; reading taken: «بينا أنا», "while I was drawing"
+- 2026-12-24 · ledger · S7.266.01, S7.266.07 — «قدنا لك» unexplained and «فرجع عثمان» probably «فرجح»; reading taken: left in Arabic
+- 2026-12-25 · rewrite · S7.255.01, S7.253.03, S7.266.07 — which verse of the *Musabbiḥāt* Yaḥyā named, and the outcome of ʿUmar's weighing against ʿUthmān; reading taken: only Ibn Kathīr's verse is given, and no outcome of that weighing
+- 2026-12-25 · verify · S7.258.01 — «شر الكبر» is unvocalised (old age or pride); reading taken: old age
+- 2026-12-25 · verify · S7.258.07 — «ما عملت فيه من سيئة» can be read as the speaker or as Allāh's creation acting; reading taken: what he did in the night that had come
+- 2026-12-25 · fix · *Subul* 7:257, 7:258 — «فجاءة الخير» in a prayer for refuge looks odd (sudden good), though printed on both pages; reading taken: "sudden good and sudden evil", as printed
+- 2026-12-25 · fix · *Subul* 7:253, 7:255 (S7.253.03, S7.255.01) — Yaḥyā b. Abī Kathīr is given as pointing to the end of al-Ḥashr on 7:253 (wording unclear) and as agreeing with Ibn Kathīr on 7:255; reading taken: only Ibn Kathīr's verse, attributed to him alone
