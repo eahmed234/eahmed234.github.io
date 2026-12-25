@@ -1,6 +1,6 @@
 # Abū Ḥudhayfah b. ʿUtbah — the Ṣaḥīḥayn: Sālim and Sahlah (K 4000, 5088; M 1453)
 
-- pages read: K 4000, K 5088, M 1453.
+- pages read: K 4000, K 5088, M 1453, M 1454.
 - taḥqīq: M 1453, editor's notes.
 - feeds: Abū Ḥudhayfah b. ʿUtbah
 - skipped: the chains; the narrators' remarks in M 1453 no. 28 on relating the report.
@@ -20,6 +20,10 @@
 > فجاءت سهلة بنت سهيل بن عمرو القرشي ثم العامري وهي امرأة أبي حذيفة النبي صلى الله عليه وآله وسلم، فقالت: يا رسول الله، إنا كنا نرى سالما ولدا، وقد أنزل الله فيه ما قد علمت
 Sahlah bint Suhayl b. ʿAmr al-Qurashī then al-ʿĀmirī, the wife of Abū Ḥudhayfah, came to the Prophet ﷺ and said: "Messenger of Allāh, we used to regard Sālim as a son, and Allāh has sent down about it what you know."
 
+### K5088.54 · matn · plain
+> وكان من تبنى رجلا في الجاهلية دعاه الناس إليه وورث من ميراثه
+In the Jāhiliyyah, one who adopted a man had people call him after him, and he inherited from his estate.
+
 ### M1453.51 · matn · plain
 > إن سالما قد بلغ ما يبلغ الرجال. وعقل ماعقلوا. وإنه يدخل علينا وإن أظن أن في نفس أبي حذيفة من ذلك شيئا.
 (Sahlah:) "Sālim has reached what men reach and understands what they understand; he comes in to us, and I think there is something in Abū Ḥudhayfah's heart about that."
@@ -31,6 +35,14 @@ Sahlah bint Suhayl b. ʿAmr al-Qurashī then al-ʿĀmirī, the wife of Abū Ḥu
 ### M1453.53 · matn · plain
 > قالت: وكيف أرضع؟ وهو رجل كبير. فتبسم رسول الله صلى الله عليه وآله وسلم
 She said: "How can I suckle him, when he is a grown man?" The Messenger of Allāh ﷺ smiled.
+
+### M1454.51 · matn · via
+> أن أمها أم سلمة زوج النبي صلى الله عليه وآله وسلم كانت تقول: أبى سائر أزواج النبي صلى الله عليه وآله وسلم أن يدخلن عليهن أحدا بتلك الرضاعة. وقلن لعائشة
+(Zaynab bint Abī Salamah:) her mother Umm Salamah, the wife of the Prophet ﷺ, used to say: the other wives of the Prophet ﷺ refused to admit anyone to them by that suckling, and said to ʿĀʾishah:
+
+### M1454.52 · matn · via
+> مانرى هذا إلا رخصة أرخصها رسول الله صلى الله عليه وآله وسلم لسالم خاصة
+"We consider this nothing but a dispensation that the Messenger of Allāh ﷺ granted to Sālim in particular."
 
 ### M1453.54 · taḥqīq · khilāf
 > فقالت عائشة وداود: تثبت حرمة الرضاع برضاع البالغ، كما تثبت برضاع الطفل، لهذا الحديث وقال سائر العلماء من الصحابة والتابعين وعلماء الأمصار إلى الأن: لا يثبت إلا بإرضاع من له دون سنتين، إلا أبا حنيفة فقال: سنتين ونصف.
