@@ -3562,3 +3562,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S6.123.15–.18 — not clear where Ibn Isḥāq's words end; reading taken: only .15 is attributed to him, the rest stand as the chapter's narrative
 - 2026-12-24 · ledger · S6.124.14 — the subject of «فلما حاذى الخشبة» is unnamed and «وخرجا» is dual; reading taken: "he", no name added in the entry
 - 2026-12-24 · ledger · S6.124.18 — «وأحمد بن عمرو», likely «وأحمد عن عمرو»; reading taken: kept as printed
+
+## Aqḍiyat al-Nabī
+
+- 2026-12-24 · ledger · S9.166.02 — «وروى البخاري عنه» follows Buraydah's report (the footnote cites Abū Bakrah); reading taken: "from him", narrator not to be named
+- 2026-12-24 · ledger · S9.168.05 — «أجعل بيني وبينك عمرا» reads ʿAmr, ʿUmar may be meant; reading taken: ʿAmr as printed
+- 2026-12-24 · ledger · S9.168.09 — «إسماعيل بن عباس», perhaps «ابن عياش»; reading taken: ʿAbbās as printed
+- 2026-12-24 · ledger · S9.172.05 — «الحوائج», likely «الجوائح»; reading taken: blight losses
+- 2026-12-24 · ledger · S9.175.09 — «فهو يخبر النظر» is garbled; reading taken: "has the choice"
+- 2026-12-24 · ledger · S9.178.08 — «الأهل», likely «الأعلى»; reading taken: left as *al-ahl*
+- 2026-12-24 · ledger · S9.179.10 — «زمن الإسفار», perhaps «الإثغار»; reading taken: left untranslated as *isfār*
+- 2026-12-24 · ledger · S9.180.01 — «لحق الطالب», likely «الجالب»; reading taken: left as *al-ṭālib*
+- 2026-12-24 · ledger · S9.180.04 — «لأحد», read as «لا حد»; reading taken: "no limit"
