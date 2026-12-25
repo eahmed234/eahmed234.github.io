@@ -105,4 +105,4 @@ He lived into the caliphate of Muʿāwiyah and died in Madīnah.[^i4.496] Abū N
 [^bukh208]: *Ṣaḥīḥ al-Bukhārī*, no. 208.
 [^bukh4093]: *Ṣaḥīḥ al-Bukhārī*, no. 4093.
 [^musl355]: *Ṣaḥīḥ Muslim*, no. 355.
-[^b11.215]: *al-Bidāyah wa-l-Nihāyah*, 11:215–216.
+[^b11.215]: *al-Bidāyah wa-l-Nihāyah*, 11:213–216.
