@@ -4144,3 +4144,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S5.439.03 — «ابن عمر» beside al-Quraẓī may be Muḥammad b. ʿUmar (al-Wāqidī); reading taken: "Ibn ʿUmar" as printed, not linked
 - 2026-12-25 · fix · S 5:439 (S5.439.03) — «القرظي وابن عمر»: «ابن عمر» is probably Muḥammad b. ʿUmar (cf. «رواية يونس وابن عمر» on the same page), but the page does not say so; reading taken (replaces the line above): al-Quraẓī is "among those who name" Salamah b. Ṣakhr, and the second name is left out
 - 2026-12-25 · fix · S 5:439 (S5.439.14) — the print has «عبلة بن زيد» in the story of the charity, against «علبة» at 5:438 and 5:485; no ruling covers it; reading taken: the note keeps ʿUlbah b. Zayd
+
+## Ṣafwān b. al-Muʿaṭṭal
+- 2026-12-25 · rewrite · I3.357.04 — the print has «كفن صفوان حلة», n. 3 records «كسا» in one manuscript; reading taken: Saʿd gave him a garment, with the variant stated in the footnote
+- 2026-12-25 · rewrite · I3.358.01 — the print has «ومال إلى تضعيف الحديث أبو سعيد»; reading taken: al-Bukhārī inclined to regard the report of Abū Saʿīd as weak
+- 2026-12-25 · rewrite · I3.358.08 — «وكان ذلك سنة ثمان وخمسين» follows al-Qudāmī's story and verses; reading taken: it dates the episode of the Roman, not stated as the year of death

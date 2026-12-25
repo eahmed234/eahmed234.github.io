@@ -537,7 +537,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Ashʿath b. Qays]] ﵁ — entry in preparation
 - [[Jarīr b. ʿAbdillāh al-Bajalī]] ﵁ — entry in preparation
 - [[al-ʿAbbās b. Mirdās]] ﵁ — entry in preparation
-- [[Ṣafwān b. al-Muʿaṭṭal]] ﵁ — entry in preparation
+- [[Ṣafwān b. al-Muʿaṭṭal]] ﵁ — the Companion whom the slanderers accused with ʿĀʾishah ﵂ and whom Allāh declared innocent
 - [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ — brave Companion whom the Prophet ﷺ sent as his envoy to al-Najāshī[^i4.496]
 - [[Sibāʿ b. ʿUrfuṭah al-Ghifārī]] ﵁ — entry in preparation
 - [[ʿAbdullāh b. Ḥudhāfah al-Sahmī]] ﵁ — entry in preparation
