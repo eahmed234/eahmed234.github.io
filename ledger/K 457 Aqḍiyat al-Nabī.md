@@ -2,7 +2,7 @@
 
 - pages read: the reports of al-Bukhārī and Muslim whose numbers the editors' notes on *Subul al-Hudā* 9:165–222 give, each printed whole; the numbers not ledgered are listed with the reason in `review/Aqḍiyat al-Nabī.sahihayn.md`.
 - taḥqīq: none ledgered (Muslim's editor's notes are not entries).
-- feeds: Aqḍiyat al-Nabī
+- feeds: Aqḍiyat al-Nabī, Banū Fazārah
 - skipped: isnāds; variant chains and wordings that add nothing to the case or ruling.
 - unsettled: none.
 

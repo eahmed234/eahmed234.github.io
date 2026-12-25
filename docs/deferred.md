@@ -4565,3 +4565,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S6.316.91 — the gharīb on 6:316 glosses Banū al-Rabʿah as «حي من الأزد», against the report's lineage b. Qays b. Juhaynah; reading taken: the lineage, with the gloss noted beside it
 - 2026-12-25 · fix · K 4280, S 5:227 — ledger has no entry for al-Bukhārī's report (from ʿUrwah) that Khālid was ordered to enter Makkah from its upper part, at Kadāʾ, against al-Līṭ, the lower part, in Subul; reading taken: both reported, al-Bukhārī first
 - 2026-12-25 · fix · S 5:267 — ledger has no entry for the verdict that al-Bukhārī 4280's upper entrance for Khālid contradicts the sound reports; reading taken: both reports given, then the verdict in al-Ṣāliḥī's name
+
+## Banū Fazārah
+- 2026-12-25 · rewrite · I4.639.07 — the print has ʿUyaynah inclining to «طلحة» in the apostasy; reading taken: the apostasy and return are stated, the man he followed is not named
+- 2026-12-25 · rewrite · S6.394.43 — the matn prints «رملة بنت الحديث», the gharīb on 6:395 «رملة بنت الحارث»; reading taken: "the house of Ramlah"
+- 2026-12-25 · rewrite · S6.99.11, S5.99.16, I4.197.03 — Masʿadah b. Ḥakamah, Masʿadah al-Fazārī (killed at Dhū Qarad) and the Masʿadah said to have been killed on Zayd's raid are not identified with one another on these pages; reading taken: no identification, and Ibn Isḥāq's report of the father's death is left out

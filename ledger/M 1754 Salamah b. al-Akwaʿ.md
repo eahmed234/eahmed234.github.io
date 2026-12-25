@@ -2,7 +2,7 @@
 
 - pages read: nos. 1754, 1777, 1802, 1807, 1815, 1862 in full.
 - taḥqīq: the editors' note on no. 1807 about «عمي» (below, M1807.20); other editors' notes are word glosses, not taken.
-- feeds: Ṭalḥah b. ʿUbaydillāh, Salamah b. al-Akwaʿ, Dawābb al-Nabī
+- feeds: Ṭalḥah b. ʿUbaydillāh, Salamah b. al-Akwaʿ, Dawābb al-Nabī, Banū Fazārah
 - skipped: the poetry, the description of Khaybar's food ban and other matter not about Salamah; the parts of no. 1807 that tell Dhū Qarad's fighting, already ledgered at *Subul* 5:95–99.
 - unsettled: M1802.01 and M1807.19 — ʿĀmir is "my brother" in one report and "my uncle" in another.
 

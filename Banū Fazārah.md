@@ -5,14 +5,122 @@ aliases:
   - "Banu Fazara"
   - "Fazārah"
 type: group
+lineage: "[[Ghaṭafān]]"
+chieftains:
+  - "[[ʿUyaynah b. Ḥiṣn]]"
+primary_event:
+  - "[[Ghazwat al-Khandaq]]"
+  - "[[Ghazwat Dhī Qarad]]"
+  - "[[Sariyyat Wādī al-Qurā]]"
+  - "[[Ghazwat Khaybar]]"
 tags:
   - group
   - tribe
   - ghatafan
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (4:343, 364; 5:137, 169; 6:92, 99–100, 131, 394); Ṣaḥīḥ al-Bukhārī, nos. 3041; Ṣaḥīḥ Muslim, nos. 1755"
+primary_source: "[[Subul al-Hudā war-Rashād]] (4:364; 5:137–138; 6:92, 99–100, 394–395); Ṣaḥīḥ al-Bukhārī, no. 3041; Ṣaḥīḥ Muslim, no. 1755"
 ---
 
 # Banū Fazārah (بنو فزارة)
 
-*Entry in preparation*
+*A tribe of Ghaṭafān*
+
+Fazārah was a tribe of [[Ghaṭafān]].[^s5.107] Under [[ʿUyaynah b. Ḥiṣn]] they marched out with the confederates in the war of the Trench.[^s4.364] In the year 9 their [[ʿĀm al-Wufūd|delegation]] came to the Prophet ﷺ professing Islam.[^s6.394]
+
+## Lineage and lands
+
+The lineage of their chief is given as ʿUyaynah b. Ḥiṣn b. Ḥudhayfah b. Badr b. ʿAmr b. Juwayyah[^i4.638] b. Lawdhān b. Thaʿlabah b. ʿAdī [b.] Fazārah.[^i4.639] Banū Badr were among Banū Fazārah.[^s6.99]
+
+Janaf, a water between [[Khaybar]] and [[Fadak]], was one of their waters,[^s5.169] and Taghlamīn was a place among them.[^s4.343] When ʿUyaynah's country was stricken by drought, the Prophet ﷺ, returning from [[Ghazwat Dūmat al-Jandal|Dūmat al-Jandal]], made a truce with him that he might graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] The Prophet ﷺ also wrote for some of Banū Fazārah a document on a palm stalk concerning a grant in [[Wādī al-Qurā]].[^i6.472]
+
+## Chiefs
+
+ʿUyaynah's kunyah was Abū Mālik.[^i4.639] He took up the leadership after his father Ḥiṣn.[^i4.640] The Prophet ﷺ called him "the obeyed fool", meaning obeyed among his people; the report is *mursal* with trustworthy narrators.[^i4.639] He accepted Islam before [[Fatḥ Makkah|the Conquest of Makkah]] and was present at it, at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i4.639] He was one of those whose hearts were being won over,[^i4.639] and after Ḥunayn the Prophet ﷺ gave him a hundred camels.[^s5.400] Others of the tribe named in the delegation of the year 9 were Khārijah b. Ḥiṣn and ʿUyaynah's nephew al-Ḥurr b. Qays b. Ḥiṣn.[^s6.394][^s6.395]
+
+## Before the Hijrah
+
+Banū Fazārah were among the tribes to whom the Prophet ﷺ offered himself, calling them to Islam and seeking their protection.[^s2.453]
+
+## The Trench
+
+When Jewish leaders called Ghaṭafān to war on the Prophet ﷺ, they promised them the dates of Khaybar for a year if they helped. Banū Fazārah came out in full, a thousand men led by ʿUyaynah.[^s4.364] During [[Ghazwat al-Khandaq|the siege]] the Prophet ﷺ offered ʿUyaynah and al-Ḥārith b. ʿAwf, the leaders of Ghaṭafān, a third of the dates of [[al-Madīnah al-Munawwarah|Madīnah]] if they would withdraw with their men.[^s4.376] [[Saʿd b. Muʿādh]] ﵁ said that they would give them nothing but the sword, the Prophet ﷺ agreed, and Saʿd wiped out the writing of the agreement.[^s4.377]
+
+## The raid on the milch camels
+
+Ghaṭafān and Fazārah seized the milch camels of the Prophet ﷺ. [[Salamah b. al-Akwaʿ]] ﵁ raised the alarm, pursued them and recovered the camels.[^bukh3041] In Muslim's report the raider was ʿAbd al-Raḥmān al-Fazārī, who drove off the camels and killed their herdsman.[^musl1807] The raid, led among the horsemen of Ghaṭafān by ʿUyaynah, was the cause of the expedition of [[Ghazwat Dhī Qarad|Dhū Qarad]].[^s5.95] In one report [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ killed Masʿadah al-Fazārī in single combat during the pursuit.[^s5.100]
+
+## Expeditions at Wādī al-Qurā
+
+[[Zayd b. Ḥārithah]] ﵁ set out on a trading journey to al-Shām, and short of Wādī al-Qurā many men of Fazārah, of Banū Badr, beat him and his companions, leaving them for dead, and took their goods. Zayd vowed to raid them, and when he had recovered the Prophet ﷺ sent him against them,[^s6.99] in Ramaḍān of the year 6.[^s6.99] He surrounded their settlement in the morning. The two sons of Masʿadah b. Ḥakamah b. Mālik b. Badr were killed and ʿAbdullāh b. Masʿadah was taken captive, as were a daughter of Mālik b. Ḥudhayfah b. Badr and her mother Umm Qirfah, a very old woman of a house of standing among her people. Zayd ordered Umm Qirfah to be killed for reviling the Prophet ﷺ, and she was killed harshly.[^s6.99] The Prophet ﷺ gave ʿAbdullāh b. Masʿadah to his daughter [[Fāṭimah]] ﵂, who freed him and brought him up.[^i4.196][^i4.197]
+
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ also led a raid on Fazārah, appointed by the Prophet ﷺ. He attacked them at their water, and Salamah brought in a group of captives, among them a woman of Fazārah and her daughter, one of the most beautiful of the Arabs, whom Abū Bakr awarded to him. In Madīnah the Prophet ﷺ asked Salamah for her and sent her to [[Makkah al-Mukarramah|Makkah]], ransoming with her Muslims held captive there.[^musl1755]
+
+## Khaybar
+
+Banū Fazārah were among those who came to help the people of [[Ghazwat Khaybar|Khaybar]]. The Prophet ﷺ sent asking them not to help and to leave, promising them a portion of Khaybar, but they refused. After the conquest those of them who had been there asked for what he had promised. He offered them Dhū al-Ruqaybah, a mountain of Khaybar; they threatened to fight him, and when he named Janaf as the meeting place they fled.[^s5.137]
+
+In another account ʿUyaynah and his men had hastened back to their families, and ʿUyaynah then led them back again. Halting short of Khaybar, he dreamt that he was given Dhū al-Ruqaybah. Arriving to find Khaybar conquered, he asked for a part of the spoil on the ground that he had withdrawn from fighting the Prophet ﷺ. The Prophet ﷺ answered that it was a cry he had heard that had sent him back to his family, and granted him the mountain he had seen in his dream, and ʿUyaynah went away.[^s5.138]
+
+## Ḥunayn
+
+When the captives of [[Banū Hawāzin|Hawāzin]] were to be returned after [[Ghazwat Ḥunayn|Ḥunayn]], ʿUyaynah refused for himself and Banū Fazārah.[^s5.392][^s5.393]
+
+## The delegation
+
+When the Prophet ﷺ returned from [[Tabūk]] in the year 9, a delegation of Banū Fazārah of ten and some men came to him on lean mounts, professing Islam. Among them were Khārijah b. Ḥiṣn and al-Ḥurr b. Qays, the youngest of them. They lodged in the house of Ramlah. Asked about their land, one of them said that it was stricken by drought, their herds had perished and their families were hungry, and asked him to pray for rain.[^s6.394] The Prophet ﷺ mounted the *minbar* and prayed. [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ said that the dates were in the drying floor, and when he kept repeating it the Prophet ﷺ prayed for rain until Abū Lubābah should stand unclothed, stopping its drain with his waist-wrapper. A cloud rose from behind [[Jabal Salʿ|Salʿ]] and it rained, and Abū Lubābah did so.[^s6.394] Then that man or another complained that the herds were perishing and the roads cut,[^s6.394] and after the Prophet ﷺ prayed again the cloud drew back from Madīnah.[^s6.395]
+
+## Other reports
+
+A man of Banū Fazārah came to the Prophet ﷺ saying that his wife had borne a black boy.[^musl1500] Another came with a woman he had married for a pair of sandals; she said she was content, and the Prophet ﷺ left the matter between them.[^s9.49] The first horse the Prophet ﷺ owned, which he named al-Sakb, was bought in Madīnah from a man of Banū Fazārah for ten *ūqiyahs*.[^s7.396] When Ziyād b. Sabrah took it amiss that the Prophet ﷺ joked with people of Ashjaʿ and [[Juhaynah]], he said that they were better than Banū Fazārah and Banū Badr.[^s7.113]
+
+## After the Prophet ﷺ
+
+The rest of Umm Qirfah's sons were killed with [[Ṭulayḥah b. Khuwaylid|Ṭulayḥah]] in the apostasy.[^s6.99] ʿUyaynah too apostatised in the time of Abū Bakr, and later returned to Islam.[^i4.639]
+
+## Disputed points
+
+The expedition on which Abū Bakr commanded is also said to have been led by Zayd b. Ḥārithah.[^s6.92] [[Ibn Isḥāq]], [[al-Wāqidī]], [[Ibn Saʿd]] and Ibn ʿĀʾidh name Zayd as commander of the expedition in which Umm Qirfah was taken.[^s6.100] There are also two accounts of the captured daughter. In one the Prophet ﷺ sent her to Makkah to ransom Muslims;[^musl1755] in the other he gave her to his maternal uncle Ḥazn b. Abī Wahb, to whom she bore ʿAbd al-Raḥmān. Al-Ṣāliḥī remarks that he had seen no one clear up the difference.[^s6.100]
+
+A report with a worthless chain that the men of ʿUkl and ʿUraynah who were punished for killing a herdsman belonged to Banū Fazārah is a mistake.[^s6.117]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+
+[^s2.453]: *Subul al-Hudā*, 2:453, from al-Wāqidī.
+[^s4.342]: *Subul al-Hudā*, 4:342.
+[^s4.343]: *Subul al-Hudā*, 4:343.
+[^s4.364]: *Subul al-Hudā*, 4:364.
+[^s4.376]: *Subul al-Hudā*, 4:376.
+[^s4.377]: *Subul al-Hudā*, 4:377.
+[^s5.95]: *Subul al-Hudā*, 5:95.
+[^s5.100]: *Subul al-Hudā*, 5:100; from al-Bayhaqī.
+[^s5.107]: *Subul al-Hudā*, 5:107.
+[^s5.137]: *Subul al-Hudā*, 5:137; al-Bayhaqī from Mūsā b. ʿUqbah from al-Zuhrī.
+[^s5.138]: *Subul al-Hudā*, 5:138; al-Bayhaqī from al-Wāqidī.
+[^s5.169]: *Subul al-Hudā*, 5:169.
+[^s5.392]: *Subul al-Hudā*, 5:392.
+[^s5.393]: *Subul al-Hudā*, 5:393.
+[^s5.400]: *Subul al-Hudā*, 5:400.
+[^s6.92]: *Subul al-Hudā*, 6:92.
+[^s6.99]: *Subul al-Hudā*, 6:99.
+[^s6.100]: *Subul al-Hudā*, 6:100.
+[^s6.117]: *Subul al-Hudā*, 6:117.
+[^s6.394]: *Subul al-Hudā*, 6:394; from Ibn Saʿd and al-Bayhaqī.
+[^s6.395]: *Subul al-Hudā*, 6:395.
+[^s7.113]: *Subul al-Hudā*, 7:113; from al-Bazzār and others.
+[^s7.396]: *Subul al-Hudā*, 7:396; from Ibn Saʿd.
+[^s9.49]: *Subul al-Hudā*, 9:49; from Aḥmad, al-Tirmidhī and al-Bayhaqī.
+[^i4.196]: *al-Iṣābah*, 4:196.
+[^i4.197]: *al-Iṣābah*, 4:197.
+[^i4.638]: *al-Iṣābah*, no. 6166 (4:638).
+[^i4.639]: *al-Iṣābah*, no. 6166 (4:639).
+[^i4.640]: *al-Iṣābah*, no. 6166 (4:640).
+[^i6.472]: *al-Iṣābah*, 6:472; from Ibn al-Kalbī.
+[^bukh3041]: *Ṣaḥīḥ al-Bukhārī*, no. 3041.
+[^musl1500]: *Ṣaḥīḥ Muslim*, no. 1500.
+[^musl1755]: *Ṣaḥīḥ Muslim*, no. 1755.
+[^musl1807]: *Ṣaḥīḥ Muslim*, no. 1807.
