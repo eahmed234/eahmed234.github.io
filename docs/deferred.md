@@ -141,6 +141,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · fix · S3.336.01 — the print closes a quotation after «ترغيبا لهم في العمل» with no opening mark, so whether the purpose is the Ṣaḥīḥ's or al-Ṣāliḥī's is unmarked; reading taken: the purpose cited to 3:336 with no attribution either way.
 - 2026-12-01 · fix · K447 — ledger has no entry for the editor's note (taḥqīq) on «[تقتله الفئة الباغية]»; the note cites it as no. 447, editor's note (taḥqīq), from the remark at K447.02.
 - 2026-12-01 · fix · S3.349.14 — ledger has no gloss entry for «العرعر» = «شجر السرو» (3:350); a `- note:` added to S3.349.14 and the note renders *ʿarʿar* (cypress), citing 3:350.
+- 2026-12-25 · fix · S3.336.05 — «فقرب اللبن وما يحتاجون إليه»: the unvowelled verb may be read "he brought near" or "were brought near"; reading taken: "the bricks were brought near", no one named as bringing them.
 
 ## al-Muʾākhāh
 
