@@ -4,6 +4,7 @@
 - 2026-12-24 · ledger · I6.338.71 — entry 8732 (a Muslim of the Conquest) may be al-Nuḍayr printed as al-Naḍr, or another brother; reading taken: a namesake, with both sides of Ibn al-Athīr's objection
 - 2026-12-24 · ledger · S10.258.06 — «أسود» is unvocalised; reading taken: lions
 - 2026-12-24 · verify · I6.339.71 — the print reads «للنضير … وقال النضر», so whom Ibn al-Athīr objected to listing may be misprinted; reading taken: al-Nuḍayr, as printed
+- 2026-12-24 · fix · I 6:339 — «للنضير» looks like a misprint for al-Naḍr, and no ruling covers it (replaces the reading in the verify line above); reading taken: Ibn al-Athīr objected to an entry for "such a man", neither name given as the one listed
 - 2026-12-24 · verify · I6.339.74, I6.343.72 — a hundred camels is reported for al-Naḍr (al-Jiʿrānah) and for al-Nuḍayr (Ḥunayn); reading taken: both reported, not reconciled
 - 2026-12-24 · verify · S 2:377 — whether the Prophet's ﷺ curse and the withered fingers apply to al-Naḍr or to the writer named first; reading taken: left out
 
