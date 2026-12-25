@@ -38,6 +38,8 @@ When he went to bed he slept on his right side,[^bukh6315] and placed his right 
 
 He was also seen lying on his back in the mosque with one leg placed over the other.[^bukh5969][^musl2100] Once he passed a man lying on his face in the mosque, struck him with his foot and said: "Get up! A sleep of Hell."[^s7.250]
 
+Once, on the way back from [[Ghazwat Khaybar|Khaybar]], he and his Companions slept past the dawn prayer.[^musl680] They had travelled by night, and some asked him to halt. "I fear that you will sleep through the prayer," he said, and [[Bilāl b. Rabāḥ|Bilāl]] ﵁ undertook to wake them. But Bilāl leaned his back against his mount, and his eyes overcame him.[^bukh595] The Prophet ﷺ was the first to wake, when the sun was already on them.[^musl680] "Allāh took your spirits when He willed," he said, "and returned them to you when He willed."[^bukh595] He performed ablution and led them in the prayer, and said that whoever forgets a prayer should pray it when he remembers it.[^musl680]
+
 ## What he recited and said on going to bed
 
 ʿĀʾishah said that every night in bed he joined his palms, blew into them and recited [[Sūrat al-Ikhlāṣ|*Qul huwa Allāhu aḥad*]], *Qul aʿūdhu bi-rabbi al-falaq* and *Qul aʿūdhu bi-rabbi al-nās*. He then wiped as much of his body as he could, starting with his head, face and front, and did this three times.[^bukh5017]
@@ -116,6 +118,7 @@ He dreamed of drawing water while black and dust-white sheep came to him. Abū B
 [^bukh138]: *Ṣaḥīḥ al-Bukhārī*, no. 138.
 [^bukh288]: *Ṣaḥīḥ al-Bukhārī*, no. 288.
 [^bukh568]: *Ṣaḥīḥ al-Bukhārī*, no. 568.
+[^bukh595]: *Ṣaḥīḥ al-Bukhārī*, no. 595.
 [^bukh1141]: *Ṣaḥīḥ al-Bukhārī*, no. 1141.
 [^bukh1146]: *Ṣaḥīḥ al-Bukhārī*, no. 1146.
 [^bukh1147]: *Ṣaḥīḥ al-Bukhārī*, no. 1147.
@@ -137,6 +140,7 @@ He dreamed of drawing water while black and dust-white sheep came to him. Abū B
 [^bukh7044]: *Ṣaḥīḥ al-Bukhārī*, no. 7044.
 [^bukh7047]: *Ṣaḥīḥ al-Bukhārī*, no. 7047.
 [^musl479]: *Ṣaḥīḥ Muslim*, no. 479.
+[^musl680]: *Ṣaḥīḥ Muslim*, no. 680.
 [^musl2100]: *Ṣaḥīḥ Muslim*, no. 2100.
 [^musl2261]: *Ṣaḥīḥ Muslim*, no. 2261.
 [^musl2262]: *Ṣaḥīḥ Muslim*, no. 2262.

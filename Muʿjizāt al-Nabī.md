@@ -105,6 +105,14 @@ On the day of [[Ghazwat Khaybar|Khaybar]] ʿAlī was suffering from his eyes. Th
 
 Anas related that in a year of drought a Bedouin rose while the Prophet ﷺ was preaching on a Friday and asked him to supplicate. He raised his hands when not a wisp of cloud was to be seen, and before he lowered them clouds had gathered like mountains. It rained until the following Friday, when he was told that buildings were falling and property was drowning. He said: "O Allāh, around us and not upon us", and wherever he pointed the clouds parted.[^bukh933]
 
+## What he foretold
+
+[[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]] ﵁ was with the Prophet ﷺ when one man complained to him of poverty and another of robbery on the roads. "If your life is long, ʿAdī," he said, "you will see a woman travel in her litter from al-Ḥīrah until she circles the Kaʿbah, fearing no one but Allāh." If his life was long the treasures of Kisrā b. Hurmuz would be opened, and he would see a man go out with his hand full of gold or silver, looking for someone to accept it, and find no one. "I have seen the woman travel from al-Ḥīrah until she circled the Kaʿbah, fearing none but Allāh," said ʿAdī, "and I was among those who opened the treasures of Kisrā b. Hurmuz. If your lives are long, you will see what the Prophet, Abū al-Qāsim ﷺ, said."[^bukh3595]
+
+He said that when Kisrā perished there would be no Kisrā after him, and when Qayṣar perished no Qayṣar after him: "By Him in whose hand is Muḥammad's soul, their treasures will be spent in the way of Allāh."[^bukh3618] He woke laughing in the house of Umm Ḥarām bint Milḥān ﵂. People of his nation had been shown to him, he told her, riding this sea in the way of Allāh like kings on their thrones. She asked him to pray that she might be one of them, and he prayed for her. He slept and woke laughing again, at others who were shown to him. "You are of the first," he said. She went to sea in the time of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, and died of a fall from her mount when she came ashore.[^bukh2788]
+
+He took [[al-Ḥasan b. ʿAlī|al-Ḥasan]] ﵁ up on the pulpit one day and said: "This son of mine is a master, and it may be that Allāh will reconcile by him two parties of the Muslims."[^bukh3629] When [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ was carrying two bricks at a time for the mosque, he wiped the dust from his head and said that the transgressing party would kill him.[^bukh2812]
+
 ## References
 
 - *Ṣaḥīḥ al-Bukhārī*
@@ -119,12 +127,17 @@ Anas related that in a year of drought a Bedouin rose while the Prophet ﷺ was 
 [^bukh2097]: *Ṣaḥīḥ al-Bukhārī*, no. 2097.
 [^bukh2718]: *Ṣaḥīḥ al-Bukhārī*, no. 2718.
 [^bukh2781]: *Ṣaḥīḥ al-Bukhārī*, no. 2781.
+[^bukh2788]: *Ṣaḥīḥ al-Bukhārī*, no. 2788.
+[^bukh2812]: *Ṣaḥīḥ al-Bukhārī*, no. 2812.
 [^bukh2967]: *Ṣaḥīḥ al-Bukhārī*, no. 2967.
 [^bukh3572]: *Ṣaḥīḥ al-Bukhārī*, no. 3572.
 [^bukh3576]: *Ṣaḥīḥ al-Bukhārī*, no. 3576.
 [^bukh3577]: *Ṣaḥīḥ al-Bukhārī*, no. 3577.
 [^bukh3584]: *Ṣaḥīḥ al-Bukhārī*, no. 3584.
 [^bukh3585]: *Ṣaḥīḥ al-Bukhārī*, no. 3585.
+[^bukh3595]: *Ṣaḥīḥ al-Bukhārī*, no. 3595.
+[^bukh3618]: *Ṣaḥīḥ al-Bukhārī*, no. 3618.
+[^bukh3629]: *Ṣaḥīḥ al-Bukhārī*, no. 3629.
 [^bukh3636]: *Ṣaḥīḥ al-Bukhārī*, no. 3636.
 [^bukh3686]: *Ṣaḥīḥ al-Bukhārī*, no. 3686.
 [^bukh4053]: *Ṣaḥīḥ al-Bukhārī*, no. 4053.
