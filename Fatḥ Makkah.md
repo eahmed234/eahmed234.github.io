@@ -165,7 +165,7 @@ Quraysh had gathered a rabble of followers. They would send these forward, they 
 
 Ṣafwān, ʿIkrimah and [[Suhayl b. ʿAmr]] collected a band at al-Khandamah, a mountain in Makkah, who swore that Muḥammad would never enter by force.[^s5.227][^s5.228][^s5.287] They barred Khālid's way, drew their weapons and shot arrows at him, and he fought them. Twenty-four men of Quraysh and four of [[Banū Hudhayl|Hudhayl]] were killed, or in Ibn Isḥāq's count about twelve or thirteen in all;[^s5.228] in another report Khālid killed seventy.[^s5.229] The survivors of the band fled. One of them, Jimāsh b. Qays, had promised his wife a captive to serve her, and now ran home and told her to shut the door. Had she seen al-Khandamah, he told her in verse, when Ṣafwān fled and ʿIkrimah fled, she would not have spoken one word of blame.[^s5.228][^s5.229] Two of Khālid's horsemen were killed, [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. al-Ashʿar]] and [[Kurz b. Jābir al-Fihrī]] ﵄.[^bukh4280]
 
-"The mass of Quraysh is destroyed," Abū Sufyān told the Prophet ﷺ. "There are no Quraysh after today." The Prophet ﷺ repeated the promise of safety,[^musl1780] and people crowded into the houses and threw their weapons into the streets.[^s5.228] He had seen the flash of swords from Adhākhir. "Did I not forbid fighting?" he asked. Khālid had been attacked, he was told, and would not have fought otherwise. "Allāh's decree is best," he said.[^s5.229] He told Khālid to stop the pursuit, and all the Muslims to lay down their arms, except Khuzāʿah against Banū Bakr until the afternoon prayer. This was the hour that was made lawful for him, and for no one before him.[^s5.233][^s5.234]
+"The mass of Quraysh is destroyed," Abū Sufyān told the Prophet ﷺ. "There are no Quraysh after today." The Prophet ﷺ repeated the promise of safety.[^musl1780] Abū Sufyān and Ḥakīm b. Ḥizām were shouting to Quraysh that whoever entered his own house or laid down his weapon was safe, and people crowded into the houses, shut themselves in and threw their weapons into the streets.[^s5.228] The Prophet ﷺ had seen the flash of swords from Adhākhir. "Did I not forbid fighting?" he asked. Khālid had been attacked, he was told, and would not have fought otherwise. "Allāh's decree is best," he said.[^s5.229] He told Khālid to stop the pursuit, and all the Muslims to lay down their arms, except Khuzāʿah against Banū Bakr until the afternoon prayer. This was the hour that was made lawful for him, and for no one before him.[^s5.233][^s5.234]
 
 ## The camp at al-Ḥajūn
 
@@ -276,7 +276,7 @@ The Prophet ﷺ stayed in Makkah nineteen days, praying two *rakʿahs*.[^bukh429
 
 ## Date, numbers and disputed points
 
-**The date.** All agree that it was in Ramaḍān.[^s5.265] [[Abū Saʿīd al-Khudrī]] ﵁ said, in a report with a sound chain, that they left Madīnah on the second,[^s5.265][^s5.266] and al-Zuhrī that they reached Makkah on the morning of the thirteenth.[^musl1113] [[al-Wāqidī|Al-Wāqidī]] and Ibn Isḥāq put the departure on the tenth, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thought weaker, though it too has a sound chain from Ibn ʿAbbās.[^s5.266] Other reports put the entry on the twelfth, or from the sixteenth to the twentieth.[^s5.266] The "eight and a half years" after the arrival in Madīnah of one report[^bukh4276] is in Ibn Ḥajar's view a slip for seven and a half.[^s5.266]
+**The date.** All agree that it was in Ramaḍān.[^s5.265] [[Abū Saʿīd al-Khudrī]] ﵁ said, in a report with a sound chain, that they left Madīnah on the second,[^s5.265][^s5.266] and al-Zuhrī that they reached Makkah on the morning of the thirteenth.[^musl1113] [[al-Wāqidī|Al-Wāqidī]] and Ibn Isḥāq put the departure on the tenth, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thought weaker, though it too has a sound chain from Ibn ʿAbbās.[^s5.266] Other reports put the entry on the twelfth, or from the sixteenth to the twentieth.[^s5.266] The "eight and a half years" after the arrival in Madīnah of one report[^bukh4276] is in Ibn Ḥajar's view a slip for seven and a half, though it can also be explained as a reckoning of years from al-Muḥarram, in which the first months of a new year are loosely counted as a year.[^s5.266]
 
 **The numbers.** Beside the ten thousand some reports give twelve. The two are reconciled: ten thousand left Madīnah, and two thousand joined them.[^s5.266]
 
@@ -319,7 +319,7 @@ The Prophet ﷺ stayed in Makkah nineteen days, praying two *rakʿahs*.[^bukh429
 [^s5.220]: *Subul al-Hudā*, 5:220; from Muḥammad b. ʿUmar.
 [^s5.221]: *Subul al-Hudā*, 5:221.
 [^s5.222]: *Subul al-Hudā*, 5:222.
-[^s5.223]: *Subul al-Hudā*, 5:223; Abū Sufyān's return to Makkah from ʿUrwah, related by al-Ṭabarānī.
+[^s5.223]: *Subul al-Hudā*, 5:223.
 [^s5.224]: *Subul al-Hudā*, 5:224.
 [^s5.225]: *Subul al-Hudā*, 5:225.
 [^s5.226]: *Subul al-Hudā*, 5:226; the bowed head from Anas, related by al-Ḥākim with a good, strong chain; the beard from Abū Hurayrah, related by Muḥammad b. ʿUmar.
