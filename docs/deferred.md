@@ -1237,6 +1237,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-23 · rewrite · S2.438.02 — «سنة عشر» does not say from what the year ten is counted; reading taken: "Shawwāl of the year ten", no era named, no year tag
 - 2026-12-23 · verify · S2.441.03 — «فجلس معه حتى قضى» does not name who sat with whom (Abū Sufyān or al-Muṭʿim); reading taken: the sentence is left out, only that they went with the Prophet ﷺ when he went to his house
+- 2026-12-25 · fix · S 2:444 — the print has «ابن شيبة», probably for Ibn Abī Shaybah, and no ruling covers it; reading taken: the name is left out of footnote [^s2.444], which keeps al-Ḥākim, al-Wāqidī, Abū Nuʿaym "and others"
 
 ## Tajdīd al-Kaʿbah
 - 2026-12-23 · ledger · S2.169.07 — «لرجل من تجار الروم اسمه باقوم» could be read as naming the owner or another man; reading taken: the Rūmī merchant is Bāqūm, as «الرومي باقوم» follows
