@@ -3427,3 +3427,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.119.02 — how «أم حس» is to be read; reading taken: only the gloss on *ḥiss*
 - 2026-12-24 · ledger · S7.123.09 — Anas's report breaks off at «فقيل»; reading taken: not to be used beyond that
 - 2026-12-24 · ledger · S7.124.03 — a gap in the chain after «عن»; reading taken: Ibn Masʿūd and an unnamed other
+- 2026-12-24 · rewrite · S7.19.07, S7.22.14 — the Jewish scholar is printed «سعية» and «سعنة»; reading taken: the note writes Zayd b. Saʿnah, the form the page at 7:22 reports al-Dhahabī calling sounder
