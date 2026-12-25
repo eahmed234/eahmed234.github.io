@@ -2,7 +2,7 @@
 
 - pages read: the reports of al-Bukhārī and Muslim under the numbers given by the editors' notes of *Subul al-Hudā* 8:100–173 (`review/Ṣalāt al-Nabī.sahihayn.md` gives one line per number).
 - taḥqīq: a few of the editors' notes printed with Muslim's reports, where they bear on the reading.
-- feeds: Ṣalāt al-Nabī, Umm Sulaym bint Milḥān, Sahl b. Saʿd al-Sāʿidī, ʿImrān b. Ḥuṣayn, Sūrat al-Jumuʿah
+- feeds: Ṣalāt al-Nabī, Umm Sulaym bint Milḥān, Sahl b. Saʿd al-Sāʿidī, ʿImrān b. Ḥuṣayn, Sūrat al-Jumuʿah, Banū Liḥyān
 - skipped: chains; the parts of a report that are not about the Prophet's ﷺ prayer.
 - unsettled: M452.01 (the print has «الأخريين من العصر» where the sense calls for the ẓuhr).
 
