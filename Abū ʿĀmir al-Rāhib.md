@@ -52,7 +52,7 @@ Abū ʿĀmir went out to Makkah with fifty men of the hypocrites and urged Quray
 
 He was the first to start the fighting. He came forward with fifty of his people who had gone with him to Makkah (it is also said fifteen), and with the Aḥābīsh and the slaves of the Makkans. He called out: "O company of al-Aws, I am Abū ʿĀmir." They answered: "May Allāh give you no joy, you transgressor (*fāsiq*)!" This was the name the Prophet ﷺ had given him. On hearing their answer he said, "Evil has befallen my people since I left them," then fought them fiercely and pelted them with stones.[^s4.191]
 
-He had also made holes for the Muslims to fall into unawares. The Prophet ﷺ fell on his side into one of them[^s4.199] when the stones of Quraysh struck his forehead.[^s3.129] Abū ʿĀmir's son Ḥanẓalah was killed in the battle. When the polytheists left, Ḥanẓalah was the only one of the Muslim dead they had not mutilated: they had left him alone for his father, who was with them.[^s4.221]
+He had also made holes for the Muslims to fall into unawares. The Prophet ﷺ fell on his side into one of them.[^s3.129][^s4.199] Abū ʿĀmir's son Ḥanẓalah was killed in the battle. When the polytheists left, Ḥanẓalah was the only one of the Muslim dead they had not mutilated: they had left him alone for his father, who was with them.[^s4.221]
 
 Abū ʿĀmir also went to Makkah in a company with [[Ḥuyayy b. Akhṭab]], Kinānah b. Abī al-Ḥuqayq, Hawdhah b. Qays al-Wāʾilī and others, to call Quraysh and their followers to war on the Prophet ﷺ before [[Ghazwat al-Khandaq|al-Khandaq]].[^s4.363]
 
