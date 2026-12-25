@@ -4433,3 +4433,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · M1846.01 — the first wording does not name who said «اسمعوا وأطيعوا» after al-Ashʿath pulled Salamah (the second has the Messenger of Allāh ﷺ); reading taken: the entry stops at the pull, and the answer is given from the second wording (M1846.02)
 - 2026-12-25 · verify · I1.240.03 — the print has «استبقني لحريك», apparently a slip for «لحربك»; reading taken: "for your war"
 - 2026-12-25 · fix · B 10:425 — ledger has no entry for the sentence closing the list as ʿUthmān's governors at his death (noted only in the English of B10.424.01); reading taken: the note says al-Ashʿath was ʿUthmān's governor over Azerbaijan when ʿUthmān died
+
+## al-Muqawqis
+- 2026-12-25 · ledger · I6.295.02, I6.295.03 — the vowels of «قرقب / قرقوب» are not printed; reading taken: Qarqab and Qarqūb
+- 2026-12-25 · ledger · I6.296.04 — «ولهما أمثال هذا» does not name the two; reading taken: "the two of them", no names in the text
+- 2026-12-25 · ledger · I6.297.04 — «ثم دعا رجلا عاقلا ثم لم يدع» reads as though words are missing; reading taken: rendered as printed
+- 2026-12-25 · ledger · I6.297.08 — speaker of «قال: وكانت البغلة والحمار» not named; reading taken: "he said", no speaker named
