@@ -3959,3 +3959,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S 11:380 — chapter ten is headed «الحصين بن عمير», the text has «الحصين بن نمير»; reading taken: "al-Ḥuṣayn b. Numayr"
 - 2026-12-25 · rewrite · S 11:375 — the four caliphs are not named on the page; reading taken: "the four caliphs" without names (ʿAlī appears from K 2698)
 - 2026-12-25 · fix · S 11:389 — ledger has no entry for the second view of where Ibn Khaṭal was killed («وقيل: بين المقام وزمزم»); reading taken: the note gives the coverings of the Kaʿbah, then "it is also said" between the Maqām and Zamzam
+
+## Sariyyat ʿAbdillāh b. Unays
+- 2026-12-25 · rewrite · S6.36.13 / S6.40.71 / S6.39.71 — setting out dated to Muḥarram at thirty-five months (by the count, year 4), but the killing is reported as preceding al-Rajīʿ (Ṣafar, year 3); reading taken: both stated, no year tag
