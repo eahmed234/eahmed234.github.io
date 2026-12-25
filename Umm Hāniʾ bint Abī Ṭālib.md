@@ -44,7 +44,7 @@ The Prophet ﷺ asked Abū Ṭālib for her in marriage, and so did Hubayrah b. 
 
 She bore him ʿAmr, after whom he took his *kunyah*, Hubayrah and other children.[^i8.486] Jaʿdah was also her son.[^i8.486]
 
-When [[Makkah al-Mukarramah|Makkah]] was conquered Hubayrah fled to Najrān, where he composed verse excusing his flight, and more verse about her when he heard that she had accepted Islam.[^i8.486] He died a polytheist.[^s11.116]
+When [[Makkah al-Mukarramah|Makkah]] was conquered Hubayrah fled to Najrān. He composed verse about it in which he excused his flight, and when he heard that she had accepted Islam he composed verse about her.[^i8.486] He died a polytheist.[^s11.116]
 
 ## The Prophet's ﷺ proposal
 
@@ -113,7 +113,7 @@ She outlived ʿAlī.[^i8.486c]
 [^i8.257]: *al-Iṣābah*, no. 11572 (8:256–257).
 [^i8.434]: *al-Iṣābah*, 8:434, from Muḥammad b. ʿUthmān b. Abī Shaybah.
 [^i8.485]: *al-Iṣābah*, no. 12289 (8:485).
-[^i8.485b]: *al-Iṣābah*, 8:485, from Ibn Saʿd with a sound chain from al-Shaʿbī; Ibn Ḥajar notes that the report is *mursal*.
+[^i8.485b]: *al-Iṣābah*, 8:485–486, from Ibn Saʿd with a sound chain from al-Shaʿbī; Ibn Ḥajar notes that the report is *mursal*.
 [^i8.486]: *al-Iṣābah*, 8:486; Hubayrah's flight and verse from Abū ʿUmar.
 [^i8.486b]: *al-Iṣābah*, 8:486, from al-Suddī, from Abū Ṣāliḥ.
 [^i8.486c]: *al-Iṣābah*, 8:486, from al-Tirmidhī and others.
