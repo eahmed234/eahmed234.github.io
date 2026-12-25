@@ -3470,3 +3470,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿAbdullāh b. ʿAmr b. al-ʿĀṣ
 - 2026-12-24 · ledger · I4.166.02 — «عمرو بن العاص» is listed among his transmitters, where manuscript أ has «أوس» (I4.166.03); reading taken: as printed in the ledger, to be left out of the note
+- 2026-12-24 · rewrite · B11.156.02, B11.176.02 — al-Wāqidī gives two years as governor of Egypt from 43, but the removal is placed in 47; reading taken: both stated, not reconciled
