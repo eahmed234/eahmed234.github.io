@@ -3965,3 +3965,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S3.192.09 — the print does not show whether the sentence on the slain chiefs continues Abū al-Faraj al-Umawī or is the author's own; reading taken: stated with no speaker named
 - 2026-12-25 · rewrite · B10.101.01 — *al-Bidāyah* 10:101 puts Buʿāth six years before the hijrah, against five on *Subul* 3:192; reading taken: the six-year date is left out (a pre-hijrah date is not cited from *al-Bidāyah*)
 - 2026-12-25 · verify · S3.193.02 — «وصوب ابن الأثير الأول … وصوب غيره الثالث» names the readings only by their order; reading taken: counted in the page's list, so "the first" is the majority's «جرحوا» and "the third" Ibn Abī Ṣufrah's
+
+## Rusul al-Nabī
+- 2026-12-25 · rewrite · S11.352.04 — Khalīfah's date for Diḥyah's sending, "year five" in the truce, though the truce of al-Ḥudaybiyah is year six (S11.344.03); reading taken: "year five", as printed, reported as his
+- 2026-12-25 · rewrite · S11.371.10–11 — the chapter is headed Mālik b. ʿAbdillāh, and the matter under it names Mālik b. Murārah; reading taken: listed as Mālik b. ʿAbdillāh, not identified with Ibn Murārah
+- 2026-12-25 · rewrite · S11.359.16, S11.374.08 — Ṣudayy b. ʿAjlān heads both the chapter to Jabalah (no text) and the one to Bāhilah; reading taken: both named, no statement that they are one man or two
+- 2026-12-25 · verify · S11.360.01 — the page names Ṣafwān b. Umayyah among men sent to by al-Ṣalṣal, with chiefs "of Banū ʿĀmir", without saying which Ṣafwān; reading taken: named, not linked to the Qurashī Ṣafwān b. Umayyah
+- 2026-12-25 · fix · S11.362.12 — «وأسلموا» may be the last of Bādhān's instructions or a report that the Asāwirah accepted Islam; reading taken: the note says only that he told them to follow this man
+- 2026-12-25 · fix · S11.371.10–11 — replaces the rewrite line above: listing Mālik b. ʿAbdillāh beside Mālik b. Murārah may count one man twice; reading taken: Mālik b. ʿAbdillāh is no longer listed among the envoys in Rusul al-Nabī
