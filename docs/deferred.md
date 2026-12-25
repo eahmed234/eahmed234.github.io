@@ -4098,3 +4098,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · K7116, M2906 — whether the idol of Daws at Tabālah is the house of Khathʿam and Bajīlah is not said; reading taken: told in its own section as the same name, with no identification or distinction
 ## Sariyyat Abān b. Saʿīd ilā Najd
 - 2026-12-25 · ledger · S6.128.12 — «ورجح … الذهلي الرواية السابقة ويريد وقوع التصريح فيها» does not construe (probably «ويؤيده»); reading taken: al-Dhuhlī preferred the earlier report, and the explicit "O Abān, sit down" is mentioned without saying who adduces it
+
+## al-Mustahziʾūn
+- 2026-12-25 · ledger · K4917.01 — *Subul* 2:467 quotes al-Bukhārī and others with words about *zanīm* that no. 4917 does not print; reading taken: only the words printed at no. 4917, naming no one
