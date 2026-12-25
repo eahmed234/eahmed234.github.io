@@ -4317,3 +4317,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Saʿd b. Khaythamah
 - 2026-12-25 · rewrite · I3.47.01 — the print has «سعد بن خيثمة وابنه سعد», while the report goes on as Saʿd and his father; reading taken: the lots were between Saʿd and his father
 - 2026-12-25 · rewrite · I3.46.06 — the house is called «بيت الغراب» (S 3:266 speaks of العزاب); reading taken: the house's name is left out
+## Umm Rūmān
+- 2026-12-25 · rewrite · I8.392.04, I8.392.06 — Abū ʿUmar is printed with year 6 and then, «فيما زعموا», year 4 or 5; reading taken: year 6 as his date, 4 or 5 as a claim he reports
+- 2026-12-25 · verify · S11.165.02 — «قول أمي يا عربسة»: the word looks like a fault of the print; reading taken: "her mother's cry", the word neither quoted nor translated
