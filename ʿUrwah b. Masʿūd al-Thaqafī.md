@@ -17,6 +17,7 @@ children:
   - Abū Murrah
   - Abū al-Mulayḥ
   - Umm Saʿīd
+  - ʿĀṣim
 death: Shot dead by his own people for calling them to Islam
 tags:
   - person
@@ -28,7 +29,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:40
 
 # ʿUrwah b. Masʿūd al-Thaqafī (عروة بن مسعود الثقفي)
 
-*The chief of Thaqīf who was killed calling his people to Islam*
+*A great man of Thaqīf who was killed calling his people to Islam*
 
 ʿUrwah b. Masʿūd al-Thaqafī ﵁ was one of the great men of [[Banū Thaqīf|Thaqīf]].[^i4.406] He went as an envoy of [[Quraysh]] to the Prophet ﷺ at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]],[^bukh2731] later accepted Islam, and was killed by his own people when he called them to it.[^s6.296] The Prophet ﷺ said that of those he had seen, ʿUrwah was the nearest in likeness to ʿĪsā ﵇.[^musl167]
 
@@ -36,7 +37,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:40
 
 He was ʿUrwah b. Masʿūd b. Muʿattib b. Mālik b. Kaʿb b. ʿAmr b. Saʿd b. ʿAwf b. Thaqīf, and the paternal uncle of the father of [[al-Mughīrah b. Shuʿbah]]. His mother was Subayʿah bint ʿAbd Shams b. ʿAbd Manāf, sister of Āminah.[^i4.406] His kunyah was Abū Yaʿfūr.[^s2.191] Al-Aswad was his full brother,[^s6.298] and Qārib b. al-Aswad his brother's son.[^s6.302]
 
-His son Dāwūd was born to a sister of [[Umm Ḥabībah]], wife of the Prophet ﷺ, and Dāwūd married Umm Ḥabībah's daughter.[^i2.330] His other sons included Abū al-Mulayḥ and Abū Murrah. Abū Murrah was born in the time of the Prophet ﷺ, and he and his father are counted as Companions.[^i7.306] ʿUrwah's daughter Umm Saʿīd married [[ʿAlī b. Abī Ṭālib]] and bore him Umm al-Ḥasan and Ramlah the elder.[^b11.26] Abū Murrah's daughter Laylā, whose mother was Maymūnah bint Abī Sufyān, married [[al-Ḥasan b. ʿAlī]].[^i7.306] Laylā bint Abī Murrah was also the mother of ʿAlī the elder, son of [[al-Ḥusayn b. ʿAlī]].[^b11.545]
+His son Dāwūd was born to a sister of [[Umm Ḥabībah]], wife of the Prophet ﷺ, and Dāwūd married Umm Ḥabībah's daughter.[^i2.330] His other sons included Abū al-Mulayḥ and Abū Murrah. Abū Murrah was born in the time of the Prophet ﷺ, and he and his father are counted as Companions.[^i7.306] ʿUrwah's daughter Umm Saʿīd married [[ʿAlī b. Abī Ṭālib]] and bore him Umm al-Ḥasan and Ramlah the elder.[^b11.26] Abū Murrah's daughter Laylā, whose mother was Maymūnah bint Abī Sufyān, married [[al-Ḥasan b. ʿAlī]].[^i7.306] The mother of ʿAlī the elder, son of [[al-Ḥusayn b. ʿAlī]], was Laylā bint Abī Murrah b. ʿUrwah.[^b11.545] Another of ʿUrwah's sons, ʿĀṣim, was the father of Yaʿqūb b. ʿĀṣim, a transmitter of ḥadīth.[^musl2940]
 
 ## Before Islam
 
@@ -48,7 +49,7 @@ When [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] brought Quraysh the
 
 The Prophet ﷺ told him much what he had told Budayl. ʿUrwah warned him against wiping out his own people and said that he saw around him a mixed crowd likely to flee and leave him. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ answered with a coarse insult to [[al-Lāt]]: would they flee from him and leave him? ʿUrwah replied that but for a favour of Abū Bakr's that he had not repaid, he would have answered him.[^bukh2731] The favour was help with a blood-price, ten camels.[^s5.44]
 
-As he spoke, ʿUrwah kept taking hold of the Prophet's ﷺ beard, and each time al-Mughīrah, standing guard with a sword and a helmet, struck his hand with the bottom of the scabbard and told him to take it away. On learning who it was, ʿUrwah reproached al-Mughīrah for an act of treachery that he was still striving to deal with.[^bukh2731] In another account al-Mughīrah said that a polytheist should not touch the beard, and the Prophet ﷺ smiled as he told ʿUrwah that this was his nephew.[^s5.44]
+As he spoke, ʿUrwah kept taking hold of the Prophet's ﷺ beard, and each time al-Mughīrah, standing guard with a sword and a helmet, struck his hand with the bottom of the scabbard and told him to take it away. On learning who it was, ʿUrwah reproached al-Mughīrah for an act of treachery that he was still striving to deal with. Before accepting Islam, al-Mughīrah had killed people whose company he kept and taken their property.[^bukh2731] He had killed thirteen men of Thaqīf, and ʿUrwah paid their blood-money.[^b11.220] In another account al-Mughīrah said that a polytheist should not touch the beard, and the Prophet ﷺ smiled as he told ʿUrwah that this was his brother's son.[^s5.44]
 
 ʿUrwah watched the Companions closely and went back to Quraysh. He had been an envoy to Qayṣar, Kisrā and the Najāshī, he told them, and had never seen a king so revered by his companions as Muḥammad ﷺ was by his. When he spat, one of them caught it and rubbed it on his face and skin; they hastened to carry out his commands, all but fought over the water of his ablution, lowered their voices before him and did not stare at him. He again urged them to accept the offer.[^bukh2731] When they decided to turn the Muslims back for that year, ʿUrwah left for [[al-Ṭāʾif]] with his followers.[^s5.45]
 
@@ -84,7 +85,7 @@ It is said that ʿUrwah is the man meant in the words "upon a great man of the t
 
 ʿUrwah was one of the chiefs among the Companions.[^s3.168] Ibn ʿAbd al-Barr recorded that he attended al-Ḥudaybiyah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] agrees, with the reservation that saying a Companion attended an expedition normally implies that he did so as a Muslim.[^i4.407]
 
-Two reports are transmitted from him. One, from his grandson Dāwūd b. ʿĀṣim, says that when the Prophet ﷺ took the pledge of the women, water was set beside him and their hands touched it;[^i4.407] its chain is broken and also weak.[^i4.408] In the other, the Prophet ﷺ said to prompt the dying with *lā ilāha illā Allāh*, for it demolishes sins; its chain too is weak.[^i4.408]
+Two reports are transmitted from him. One, from his grandson Dāwūd b. ʿĀṣim, says that when the Prophet ﷺ took the pledge of the women, water was set beside him and their hands touched it;[^i4.407] its chain is broken and also weak.[^i4.408] In the other, the Prophet ﷺ said to prompt the dying with *lā ilāha illā Allāh*, for it demolishes sins; its chain too is weak, and in al-ʿUqaylī's citation of it the name "al-Thaqafī" was not found.[^i4.408]
 
 ## References
 
@@ -114,4 +115,5 @@ Two reports are transmitted from him. One, from his grandson Dāwūd b. ʿĀṣi
 [^i4.408]: *al-Iṣābah*, no. 5542 (4:408).
 [^i7.306]: *al-Iṣābah*, no. 10526 (7:306), from Abū ʿUmar and al-Wāqidī.
 [^b11.26]: *al-Bidāyah wa-l-Nihāyah*, 11:26.
+[^b11.220]: *al-Bidāyah wa-l-Nihāyah*, 11:220.
 [^b11.545]: *al-Bidāyah wa-l-Nihāyah*, 11:545.
