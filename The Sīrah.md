@@ -229,7 +229,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ṣafiyyah bint ʿAbd al-Muṭṭalib]] ﵂ — paternal aunt of the Prophet ﷺ and mother of al-Zubayr ﵁[^i8.213]
 - [[Jaʿfar b. Abī Ṭālib]] ﵁ — cousin of the Prophet ﷺ, emigrant to al-Ḥabashah, killed at Muʾtah[^i1.592][^i1.593]
 - [[Fāṭimah bint Asad]] ﵂ — entry in preparation
-- [[ʿAqīl b. Abī Ṭālib]] ﵁ — entry in preparation
+- [[ʿAqīl b. Abī Ṭālib]] ﵁ — brother of ʿAlī and Jaʿfar, learned in the lineages of Quraysh[^i4.438]
 - [[ʿAbdullāh b. Jaʿfar]] ﵁ — son of Jaʿfar born in al-Ḥabashah, known for his generosity[^s11.113][^s11.112]
 - [[ʿAbdullāh b. ʿAbbās]] ﵄ — son of the Prophet's ﷺ paternal uncle, called Interpreter of the Qurʾān[^s11.121]
 - [[al-Faḍl b. al-ʿAbbās]] ﵁ — cousin of the Prophet ﷺ who rode behind him at the Farewell Pilgrimage[^bukh1544]
@@ -902,6 +902,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i7.196]: *al-Iṣābah*, no. 10175 (7:196).
 [^i2.106]: *al-Iṣābah*, no. 1831 (2:106).
 [^i3.511]: *al-Iṣābah*, no. 4525 (3:511).
+[^i4.438]: *al-Iṣābah*, no. 5644 (4:438).
 [^i8.213]: *al-Iṣābah*, no. 11411 (8:213).
 [^i1.592]: *al-Iṣābah*, no. 1169 (1:592).
 [^i1.593]: *al-Iṣābah*, no. 1169 (1:593).

@@ -4260,3 +4260,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · B8.351.02, B10.149.02 — the post ʿUmar moved him to is «البصرة» on one page, «الكوفة» on the other; reading taken: each as printed
 - 2026-12-25 · ledger · B9.053.01 — «رمي في جنازته» is an unclear expression; reading taken: the passage is al-ʿAlāʾ's death and burial, as he is named on the page as the man buried
 - 2026-12-25 · fix · B 9:51 — ledger has no entry for al-Bayhaqī's remark that the report of Anas through Ibn ʿAwn is *mursal* (broken between Ibn ʿAwn and Anas); reading taken: the note calls it a report with a broken chain
+
+## ʿAqīl b. Abī Ṭālib
+- 2026-12-25 · verify · I4.439.15 — «ولعقيل حديث كامل» before «أخرج له النسائي وابن ماجة حديثا»: the sense of «كامل» is unclear; reading taken: "He narrated ḥadīth", «كامل» not rendered
+- 2026-12-25 · verify · I8.275.62 — «فوعداها، فلما حضر وجداهما مصطلحين» (possibly a slip); reading taken: only that Ibn ʿAbbās and Muʿāwiyah, sent with her, found the couple reconciled
