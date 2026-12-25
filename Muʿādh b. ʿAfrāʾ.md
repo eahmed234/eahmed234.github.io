@@ -13,7 +13,7 @@ tags:
   - badri
   - unverified
 father: "al-Ḥārith b. Rifāʿah"
-mother: "ʿAfrāʾ bint ʿUbayd"
+mother: "ʿAfrāʾ bint ʿUbayd (also said bint Thaʿlabah)"
 lineage: "Muʿādh b. al-Ḥārith b. Rifāʿah b. al-Ḥārith b. Sawād b. Mālik b. Ghanm b. Mālik b. al-Najjār"
 tribe: "[[al-Khazraj]]"
 clan: "[[Banū al-Najjār]]"
@@ -34,7 +34,7 @@ Muʿādh b. al-Ḥārith ﵁, known after his mother as Ibn ʿAfrāʾ, was a Com
 
 ## Lineage and family
 
-He was Muʿādh b. al-Ḥārith b. Rifāʿah b. al-Ḥārith b. Sawād b. Mālik b. Ghanm b. Mālik b. al-Najjār al-Anṣārī al-Khazrajī; it is also said that the second al-Ḥārith is left out of the lineage.[^i6.110] His mother, ʿAfrāʾ bint ʿUbayd b. Thaʿlabah of [[Banū al-Najjār]], was among the women who gave the pledge. She bore al-Ḥārith three sons, Muʿādh, [[Muʿawwidh b. ʿAfrāʾ|Muʿawwidh]] and ʿAwf, each of whom was called Ibn ʿAfrāʾ. She later married al-Bukayr b. Yā Layl al-Laythī and bore him Iyās, ʿĀqil, Khālid and ʿĀmir, and all seven of her sons were present at Badr.[^i8.240]
+He was Muʿādh b. al-Ḥārith b. Rifāʿah b. al-Ḥārith b. Sawād b. Mālik b. Ghanm b. Mālik b. al-Najjār al-Anṣārī al-Khazrajī; it is also said that the second al-Ḥārith is left out of the lineage.[^i6.110] His mother, ʿAfrāʾ of [[Banū al-Najjār]], named as bint ʿUbayd b. Thaʿlabah or, it is also said, bint Thaʿlabah b. ʿUbayd, was among the women who gave the pledge. She bore al-Ḥārith three sons, Muʿādh, [[Muʿawwidh b. ʿAfrāʾ|Muʿawwidh]] and ʿAwf, each of whom was called Ibn ʿAfrāʾ. She later married al-Bukayr b. Yā Layl al-Laythī and bore him Iyās, ʿĀqil, Khālid and ʿĀmir, and all seven of her sons were present at Badr.[^i8.240]
 
 ## Islam and the pledges
 
@@ -44,17 +44,17 @@ He was present at [[Bayʿat al-ʿAqabah al-Ūlā|the first pledge of al-ʿAqabah
 
 ## In al-Madīnah
 
-The drying-floor on which [[Bināʾ al-Masjid al-Nabawī|the Prophet's ﷺ mosque was built]] belonged to two orphan boys who, according to [[Ibn Isḥāq]], were in Muʿādh's care.[^s12.47] Muʿādh is also reported to have satisfied the two, as did [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]]; it may be that each of those reported to have done so gave them something.[^s12.48]
+The drying-floor on which [[Bināʾ al-Masjid al-Nabawī|the Prophet's ﷺ mosque was built]] belonged to two orphan boys who, according to [[Ibn Isḥāq]], were in Muʿādh's care; most transmitters of the Ṣaḥīḥ put them in the care of [[Asʿad b. Zurārah]], and it is also reported that they were in that of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]].[^s12.47] Muʿādh is also reported to have satisfied the two, as did Abū Ayyūb; it may be that Asʿad, Abū Ayyūb and Muʿādh each gave them something.[^s12.48]
 
 ## Badr
 
 [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ related that as he stood in the line at Badr he found himself between two youths of the Anṣār. Each asked him about Abū Jahl, one saying that he had been told that Abū Jahl reviled the Messenger of Allāh ﷺ. When ʿAbd al-Raḥmān pointed him out, they rushed at him with their swords and struck him until they killed him. Each then told the Prophet ﷺ that he had killed him. The Prophet ﷺ asked whether they had wiped their swords, looked at both blades and said, "Both of you killed him." His spoils went to [[Muʿādh b. ʿAmr b. al-Jamūḥ]] ﵁. The two were Muʿādh b. ʿAfrāʾ and Muʿādh b. ʿAmr.[^bukh3141][^musl1752]
 
-Muʿādh b. ʿAfrāʾ is also reported to have said that he heard people saying that Abū Jahl, who was in something like a thicket, could not be reached; he made this his business, made for him, and attacked him when he had the chance.[^i6.113]
+Muʿādh b. ʿAfrāʾ is also reported to have said that he heard the people, who were in something like a thicket with Abū Jahl among them, saying that Abū al-Ḥakam could not be got at; he made this his business, made for him, and attacked him when he had the chance.[^i6.113]
 
 ## His reports
 
-He has a report from the Prophet ﷺ in the *Sunan* of al-Nasāʾī and other works, over whose chain there is disagreement. It concerns prayer after the dawn and afternoon prayers: a man of [[Quraysh]] saw Muʿādh make the circuits of the House after one of these prayers without praying, and the report mentions the Prophet's ﷺ forbidding prayer after the dawn prayer. Ibn Ḥajar judges its chain in al-Baghawī's version sound. Al-Baghawī also has from him a ḥadīth of the Prophet ﷺ beginning "I saw my Lord".[^i6.110][^i6.111]
+He has a report from the Prophet ﷺ in the *Sunan* of al-Nasāʾī and other works, over whose chain there is disagreement. It concerns prayer after the dawn and afternoon prayers: a man of [[Quraysh]] saw Muʿādh make the circuits of the House after one of these prayers without praying, and the report mentions the Prophet's ﷺ forbidding prayer after the dawn prayer. Ibn Ḥajar judges its chain in al-Baghawī's version sound. Another ḥadīth that he is reported to have related from the Prophet ﷺ begins "I saw my Lord".[^i6.110][^i6.111]
 
 ## Differences in the reports
 
@@ -76,7 +76,7 @@ He has a report from the Prophet ﷺ in the *Sunan* of al-Nasāʾī and other wo
 [^bukh3988]: *Ṣaḥīḥ al-Bukhārī*, no. 3988.
 [^musl1752]: *Ṣaḥīḥ Muslim*, no. 1752.
 [^i6.110]: *al-Iṣābah*, no. 8057 (6:110).
-[^i6.111]: *al-Iṣābah*, no. 8057 (6:111).
+[^i6.111]: *al-Iṣābah*, no. 8057 (6:111); the second ḥadīth is from al-Baghawī.
 [^i6.113]: *al-Iṣābah*, no. 8069 (6:113), his account from Ibn Isḥāq.
 [^i8.240]: *al-Iṣābah*, no. 11485 (8:240).
 [^s3.189]: *Subul al-Hudā*, 3:189, from Abū Zurʿah al-Rāzī and al-Ḥākim.
