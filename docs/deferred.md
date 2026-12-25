@@ -3950,3 +3950,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S11.352.04 — Khalīfah's date for Diḥyah's sending, "year five" in the truce, though the truce of al-Ḥudaybiyah is year six (S11.344.03); reading taken: "year five", as printed, reported as his
 - 2026-12-25 · rewrite · S11.371.10–11 — the chapter is headed Mālik b. ʿAbdillāh, and the matter under it names Mālik b. Murārah; reading taken: listed as Mālik b. ʿAbdillāh, not identified with Ibn Murārah
 - 2026-12-25 · rewrite · S11.359.16, S11.374.08 — Ṣudayy b. ʿAjlān heads both the chapter to Jabalah (no text) and the one to Bāhilah; reading taken: both named, no statement that they are one man or two
+- 2026-12-25 · verify · S11.360.01 — the page names Ṣafwān b. Umayyah among men sent to by al-Ṣalṣal, with chiefs "of Banū ʿĀmir", without saying which Ṣafwān; reading taken: named, not linked to the Qurashī Ṣafwān b. Umayyah

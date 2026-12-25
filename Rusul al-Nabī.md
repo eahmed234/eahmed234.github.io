@@ -18,7 +18,7 @@ tags:
   - madinan_era
   - diplomacy
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (6:5–6, 229; 11:344–376); Ṣaḥīḥ al-Bukhārī, nos. 7, 4344, 4424; Ṣaḥīḥ Muslim, no. 1774"
+primary_source: "[[Subul al-Hudā war-Rashād]] (6:5–6, 229; 11:344–376); Ṣaḥīḥ al-Bukhārī, nos. 7, 4344, 4359, 4424; Ṣaḥīḥ Muslim, no. 1774"
 ---
 
 # Rusul al-Nabī (رسل النبي ﷺ)
@@ -61,9 +61,9 @@ Shujāʿ b. Wahb ﵁ was sent to al-Ḥārith b. Abī Shamir al-Ghassānī, king
 
 ## To al-Baḥrayn, ʿUmān and al-Yamāmah
 
-Al-ʿAlāʾ b. al-Ḥaḍramī ﵁ was sent to al-Mundhir b. Sāwā, king of al-Baḥrayn, who accepted Islam. The Prophet ﷺ confirmed al-Mundhir in his office and set the *jizyah* on those who remained Jews or Magians.[^s11.364] [[Abū Hurayrah]] ﵁ went with al-ʿAlāʾ, and the Prophet ﷺ charged that he be treated well.[^s11.364] Qudāmah b. Maẓʿūn ﵁ was also sent to al-Mundhir, and the Prophet ﷺ wrote to him to hand the *jizyah* of his land to Qudāmah and Abū Hurayrah.[^s11.370][^s11.376]
+Al-ʿAlāʾ b. al-Ḥaḍramī ﵁ was sent to al-Mundhir b. Sāwā, king of al-Baḥrayn, before the Prophet's ﷺ return from al-Jiʿrānah, or, it is said, before the Conquest. Al-Mundhir accepted Islam, and the Prophet ﷺ wrote to him that he would not remove him from his office as long as he acted rightly, and that those who remained Jews or Magians owed the *jizyah*.[^s11.364] [[Abū Hurayrah]] ﵁ went with al-ʿAlāʾ, and the Prophet ﷺ charged that he be treated well.[^s11.364] Qudāmah b. Maẓʿūn ﵁ was also sent to al-Mundhir, and the Prophet ﷺ wrote to al-Mundhir to hand the *jizyah* of his land to Qudāmah and Abū Hurayrah.[^s11.370][^s11.376]
 
-[[ʿAmr b. al-ʿĀṣ]] ﵁ was sent to the two kings of ʿUmān, Jayfar and ʿAbd, sons of al-Julandā. Both accepted Islam and left him to deal with the *ṣadaqah* and to judge among them, and he was still there when the Prophet ﷺ died.[^s11.365]
+[[ʿAmr b. al-ʿĀṣ]] ﵁ was sent to the two kings of ʿUmān, Jayfar and ʿAbd, sons of al-Julandā, of al-Azd; of the two, Jayfar was the king. Both accepted Islam and left him to deal with the *ṣadaqah* and to judge among them, and he was still there when the Prophet ﷺ died.[^s11.365]
 
 Salīṭ b. ʿAmr ﵁ was sent to Hawdhah b. ʿAlī al-Ḥanafī and [[Thumāmah b. Uthāl]].[^s11.357] Hawdhah honoured him and replied that he would follow if given a share in the command. The Prophet ﷺ said that he would not give him so much as an unripe date from the land.[^s11.357][^s11.358]
 
@@ -71,18 +71,18 @@ Salīṭ b. ʿAmr ﵁ was sent to Hawdhah b. ʿAlī al-Ḥanafī and [[Thumāmah
 
 ## To Yemen
 
-The Prophet ﷺ sent [[Abū Mūsā al-Ashʿarī]] and [[Muʿādh b. Jabal]] ﵄ to Yemen and told them: "Make things easy and do not make them hard; give good tidings and do not drive people away; and be compliant with one another." When Abū Mūsā asked about the drinks of barley and honey made there, he said, "Every intoxicant is forbidden."[^bukh4344] Each had his own district, Muʿādh the upper and Abū Mūsā the lower.[^s6.229] The Prophet ﷺ walked beside Muʿādh's mount as he gave him counsel on his departure, and told him that he might not meet him again after that year.[^s6.5][^s6.6] Most of the people of Yemen accepted Islam without fighting, and [[ʿAlī b. Abī Ṭālib]] ﵁ was sent to them afterwards.[^s11.370]
+The Prophet ﷺ sent [[Abū Mūsā al-Ashʿarī]] and [[Muʿādh b. Jabal]] ﵄ to Yemen and told them: "Make things easy and do not make them hard; give good tidings and do not drive people away; and be compliant with one another." When Abū Mūsā asked about the drinks of barley and honey in his land, the Prophet ﷺ said, "Every intoxicant is forbidden."[^bukh4344] Each had his own district, Muʿādh the upper and Abū Mūsā the lower.[^s6.229] The Prophet ﷺ walked beside Muʿādh's mount as he gave him counsel on his departure, and told him that he might not meet him again after that year.[^s6.5][^s6.6] Most of the people of Yemen accepted Islam willingly, without fighting, and [[ʿAlī b. Abī Ṭālib]] ﵁ was sent to them afterwards.[^s11.370]
 
-Mālik b. Murārah ﵁ went with Muʿādh. The Prophet ﷺ wrote to chiefs of Yemen to hand the *ṣadaqah* and *jizyah* to the two and to treat them well, and Mālik was also the envoy who brought news of their Islam to him.[^s11.371] Another chapter names Mālik b. ʿUqbah, or ʿUqbah b. Mālik, with Muʿādh.[^s11.372] ʿAmr b. Ḥazm ﵁ was sent in year ten over Najrān, to instruct Balḥārith b. Kaʿb and take their *ṣadaqah*, with a document of obligations, *sunnah*s, alms and blood-money.[^s11.367] Khālid had been sent to them before and they had accepted Islam.[^s11.351][^s11.367]
+Mālik b. Murārah ﵁ went with Muʿādh. The Prophet ﷺ wrote to a number of the people of Yemen to hand the *ṣadaqah* and *jizyah* to the two and to treat them well, and Mālik was also the envoy who brought news of their Islam to him.[^s11.371] Mālik b. ʿUqbah, or ʿUqbah b. Mālik, is also named as sent with Muʿādh.[^s11.372] ʿAmr b. Ḥazm ﵁ was sent in year ten over Najrān, to instruct Balḥārith b. Kaʿb and take their *ṣadaqah*, with a document of obligations, *sunnah*s, alms and blood-money.[^s11.367] Khālid had been sent to them before and they had accepted Islam.[^s11.351][^s11.367]
 
-Al-Muhājir b. Abī Umayyah ﵁, full brother of [[Umm Salamah]] ﵂, was sent to al-Ḥārith b. ʿAbd Kulāl al-Ḥimyarī and recited to him the opening of *al-Bayyinah*. Al-Ḥārith said he would look into the matter, and later came with his people as Muslims.[^s11.372] Jarīr b. ʿAbdillāh al-Bajalī ﵁ was sent to Dhū al-Kalāʿ and Dhū ʿAmr, who both accepted Islam, and he was with them when the Prophet ﷺ died.[^s11.347] The brothers ʿAbdullāh and ʿAbd al-Raḥmān b. Budayl ﵄ were his envoys to Yemen.[^s11.363] He also sent ʿUqbah b. ʿAmr ﵁ to Ṣanʿāʾ,[^s11.368] [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ to Yemen,[^s11.369] Mālik b. ʿAbdillāh to Yemen,[^s11.371] and al-Walīd b. Baḥr al-Jurhumī ﵁ to the chiefs (*qayl*s) of Ḥaḍramawt.[^s11.374]
+Al-Muhājir b. Abī Umayyah ﵁, full brother of [[Umm Salamah]] ﵂, was sent to al-Ḥārith b. ʿAbd Kulāl al-Ḥimyarī and recited to him the opening of *al-Bayyinah*. Al-Ḥārith said he would look into the matter, and later came with his people as Muslims.[^s11.372] Jarīr b. ʿAbdillāh al-Bajalī ﵁ met Dhū al-Kalāʿ and Dhū ʿAmr, two men of Yemen, and told them about the Messenger of Allāh ﷺ. They set out with him, learned on the way that the Prophet ﷺ had died, and returned to Yemen.[^bukh4359] In another report the Prophet ﷺ sent Jarīr to the two to call them to Islam; both accepted it, and he was with them when the Prophet ﷺ died.[^s11.347] The brothers ʿAbdullāh and ʿAbd al-Raḥmān b. Budayl ﵄ were his envoys to Yemen.[^s11.363] He also sent ʿUqbah b. ʿAmr ﵁ to Ṣanʿāʾ,[^s11.368] [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ to Yemen,[^s11.369] Mālik b. ʿAbdillāh to Yemen,[^s11.371] and al-Walīd b. Baḥr al-Jurhumī ﵁ to the chiefs (*qayl*s) of Ḥaḍramawt.[^s11.374]
 
 ## Against the claimants to prophethood
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] said that the Prophet ﷺ fought al-Aswad, Musaylimah, Ṭulayḥah and their followers by means of envoys, and that his illness did not divert him from this.[^s11.360]
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] said that the Prophet ﷺ fought al-Aswad, Musaylimah, Ṭulayḥah and their followers by means of envoys, and that his illness did not divert him from the command of Allāh.[^s11.360]
 
 - Wabr, or Wabarah, b. Yuḥannas ﵁ was sent to Dādhawayh, Fayrūz al-Daylamī and Jushaysh al-Daylamī in Yemen so that they should kill al-Aswad al-ʿAnsī, in the illness of which the Prophet ﷺ died.[^s11.374]
-- Ḍirār b. al-Azwar ﵁ was sent regarding al-Aswad and Ṭulayḥah, and to men of Banū al-Ṣaydāʾ and others.[^s11.360]
+- Ḍirār b. al-Azwar ﵁ was sent regarding al-Aswad and Ṭulayḥah, and also to Banū al-Ṣaydāʾ and some of Banū al-Duʾil.[^s11.360]
 - Ziyād b. Ḥanẓalah ﵁ was sent to Qays b. ʿĀṣim and al-Zibriqān b. Badr, that they should help one another against Musaylimah, Ṭulayḥah and al-Aswad.[^s11.357]
 - It is related that [[Furāt b. Ḥayyān]] ﵁ was sent to Thumāmah b. Uthāl about fighting and killing Musaylimah.[^s11.369]
 
@@ -93,11 +93,11 @@ Al-Muhājir b. Abī Umayyah ﵁, full brother of [[Umm Salamah]] ﵂, was sent t
 - Rifāʿah b. Zayd ﵁ was given a letter to his people, of Judhām, and they accepted Islam.[^s11.357]
 - ʿAbdullāh b. ʿAwsajah ﵁ took a letter to Simʿān b. ʿAmr, who patched his bucket with it and later accepted Islam.[^s11.364]
 - [[Nuʿaym b. Masʿūd]] ﵁ was sent to Ibn Dhī al-Liḥyah and Ibn Mushaymiṣah al-Jubayrī.[^s11.373]
-- Al-Ṣalṣal b. Shuraḥbīl ﵁ was sent to [[Ṣafwān b. Umayyah]], Sabrah al-ʿAnbarī, Wakīʿ, ʿAmr b. al-Maḥjūb al-ʿĀmirī and ʿAmr b. al-Khafājī.[^s11.360]
+- Al-Ṣalṣal b. Shuraḥbīl ﵁ was sent to Ṣafwān b. Umayyah, Sabrah al-ʿAnbarī, Wakīʿ, ʿAmr b. al-Maḥjūb al-ʿĀmirī and ʿAmr b. al-Khafājī.[^s11.360]
 - Ẓabyān b. Marthad was sent to Bakr b. Wāʾil.[^s11.361]
 - Numayr b. Kharashah was given the document of protection written for [[Banū Thaqīf|Thaqīf]].[^s11.373]
 - Abū Umāmah Ṣudayy b. ʿAjlān ﵁ was sent to his own people, Bāhilah. He reached them hungry and forbade them to eat blood. As he slept a drink was brought to him, and when he showed them that he was filled, they all accepted Islam.[^s11.374]
-- Qays b. Namaṭ al-Arḥabī ﵁, who accepted Islam on a pilgrimage before the Anṣār made their pact with the Prophet ﷺ, carried a letter from the Prophet ﷺ to Abū Zayd of his people, who accepted Islam with some of Arḥab.[^s11.370]
+- Qays b. Namaṭ, or, it is said, Qays b. Mālik b. Namaṭ, al-Arḥabī ﵁, who accepted Islam on a pilgrimage before the Anṣār made their pact with the Prophet ﷺ, carried a letter from the Prophet ﷺ to Abū Zayd of his people, who accepted Islam with some of Arḥab.[^s11.370]
 
 ## Differences in the reports
 
@@ -119,6 +119,7 @@ Al-Muhājir b. Abī Umayyah ﵁, full brother of [[Umm Salamah]] ﵂, was sent t
 
 [^bukh7]: *Ṣaḥīḥ al-Bukhārī*, no. 7.
 [^bukh4344]: *Ṣaḥīḥ al-Bukhārī*, no. 4344.
+[^bukh4359]: *Ṣaḥīḥ al-Bukhārī*, no. 4359.
 [^bukh4424]: *Ṣaḥīḥ al-Bukhārī*, no. 4424.
 [^musl1774]: *Ṣaḥīḥ Muslim*, no. 1774.
 [^s6.5]: *Subul al-Hudā*, 6:5.
