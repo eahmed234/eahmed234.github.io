@@ -65,11 +65,11 @@ He gave no wedding feast for any wife like the one for Zaynab bint Jaḥsh, for 
 
 ## Life in his household
 
-He used to go round his wives in one hour of the night and day, when they were eleven, and Anas said that they used to say he had been given the strength of thirty. In another narration from Anas they were nine.[^bukh268] When he had nine, he did not come back to the first until the ninth night, and they would gather each night in the house of the one to whom he was coming.[^musl1462] After the *ʿaṣr* prayer he would go in to his wives and draw near to them.[^s9.66]
+He used to go round his wives in one hour of the night and day, when they were eleven, and Anas said that they used to say he had been given the strength of thirty. In another narration from Anas they were nine.[^bukh268] When he had nine, he did not come back to the first until the ninth night, and they would gather each night in the house of the one to whom he was coming.[^musl1462] After the *ʿaṣr* prayer he would go in to his wives and draw near to one of them, or, in another wording, to them.[^s9.66] ʿĀʾishah said that there was seldom a day on which he did not go round to all of them, coming close to each woman without intercourse, until he reached the one whose day it was and spent the night with her.[^s9.65]
 
 He allotted each her day and night, and when he meant to travel he drew lots among them.[^bukh2688] ʿĀʾishah said that he did not prefer some of them over others in the division of his time,[^s9.65] and that he would say: "O Allāh, this is my division in what I control, so do not blame me for what You control and I do not", meaning the heart.[^s9.65] When he married Umm Salamah he stayed with her three nights and told her that if he gave her seven he would give his other wives seven.[^musl1460] Sawdah, when she grew old, gave her day to ʿĀʾishah.[^musl1463] In his last illness he kept asking where he would be the next day, wanting ʿĀʾishah's day; his wives gave him leave to stay where he wished, and he remained in her house until he died.[^bukh5217]
 
-At home he served himself, milking his ewe, sewing his garment and mending his sandal.[^s11.148] He said: "The best of you is the best to his family, and I am the best of you to my family."[^s11.148] ʿĀʾishah described him, when alone with his wives, as the most generous and best-natured of people, who laughed and smiled much.[^s9.69] There was also jealousy among them. Once, while he was in ʿĀʾishah's house, Umm Salamah sent him a dish of food and ʿĀʾishah broke it. He gathered up the pieces and the food, saying "Your mother was jealous", and sent ʿĀʾishah's dish to Umm Salamah in its place.[^s9.69] When Zaynab bint Jaḥsh refused to lend Ṣafiyyah a camel, calling her "that Jewess", he was angry and stayed away from Zaynab for some months.[^s9.62] In his illness he told his wives that their affair was among what concerned him after him, and that none but the patient would bear with them.[^s11.150]
+At home he served himself, milking his ewe, sewing his garment and mending his sandal.[^s11.148] He said: "The best of you is the best to his family, and I am the best of you to my family."[^s11.148] ʿĀʾishah described him, when alone with his wives, as the most generous and best-natured of people, who laughed and smiled much.[^s9.69] There was also jealousy among them. Once, while he was in ʿĀʾishah's house, Umm Salamah sent him a dish of food and ʿĀʾishah broke it. He gathered up the pieces and the food, saying "Your mother was jealous", and sent ʿĀʾishah's dish to Umm Salamah in its place.[^s9.69] When Zaynab bint Jaḥsh refused to give Ṣafiyyah a camel, calling her "that Jewess", he was angry and stayed away from Zaynab for some months.[^s9.62] In his illness he told his wives that their affair was among what concerned him after him, and that none but the patient would bear with them.[^s11.150]
 
 ## Withdrawal and the verse of the choice
 
@@ -165,14 +165,14 @@ Besides the eleven, there were women whom he married without consummating the ma
 [^s9.65]: *Subul al-Hudā*, 9:65, from Aḥmad, Abū Dāwūd, al-Nasāʾī and Ibn Mājah.
 [^s9.66]: *Subul al-Hudā*, 9:66, from al-Bukhārī and Muslim.
 [^s9.68]: *Subul al-Hudā*, 9:68, from *Zād al-Maʿād*.
-[^s9.69]: *Subul al-Hudā*, 9:69, from al-Bukhārī, Muslim and others.
+[^s9.69]: *Subul al-Hudā*, 9:69; the dish from al-Bukhārī, Muslim and others, ʿĀʾishah's description from Ibn Abī Usāmah, al-Kharāʾiṭī, Ibn ʿAsākir and others.
 [^s11.16]: *Subul al-Hudā*, 11:16.
 [^s11.143]: *Subul al-Hudā*, 11:143.
 [^s11.144]: *Subul al-Hudā*, 11:144.
 [^s11.145]: *Subul al-Hudā*, 11:145.
 [^s11.146]: *Subul al-Hudā*, 11:146.
 [^s11.147]: *Subul al-Hudā*, 11:147, from al-Bukhārī and Muslim.
-[^s11.148]: *Subul al-Hudā*, 11:148, from Aḥmad, al-Bukhārī, Muslim and others.
+[^s11.148]: *Subul al-Hudā*, 11:148; his work at home from Aḥmad, al-Bukhārī, Muslim and others, the saying from Abū al-Ḥasan b. al-Ḍaḥḥāk from Ibn ʿAbbās.
 [^s11.150]: *Subul al-Hudā*, 11:150, from al-Tirmidhī, who graded it *ḥasan ṣaḥīḥ*.
 [^s11.154]: *Subul al-Hudā*, 11:154, from Muslim.
 [^s11.162]: *Subul al-Hudā*, 11:162.
