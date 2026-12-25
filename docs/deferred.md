@@ -3949,3 +3949,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S2.456.05 — «فدعانا فاستجبنا له» (we answered him) is followed by the people refusing; possibly a slip for «فما استجبنا»; reading taken: the note says he came to them and does not say they answered
 - 2026-12-25 · verify · S2.453.12 — «هانئ وابن قبيصة» (2:453) is Hāniʾ b. Qabīṣah on 2:454, and «عزر الناس» is unclear; reading taken: the note has Hāniʾ b. Qabīṣah and omits the phrase
 - 2026-12-25 · verify · S2.454.11 — «أتستحبون الله تعالى وتقدسونه» is likely «أتسبحون»; reading taken: the note says only "sanctify Him"
+## Umarāʾ al-Nabī
+- 2026-12-25 · ledger · S11.338.09 — the account of Bādhān breaks off at «فبعث باذان.» and 11:339 opens the next chapter; reading taken: the note does not tell the story
+- 2026-12-25 · ledger · S11.342.21 — «وشهد … عمله بالمدينة» (whether he named Khālid at Muʾtah or on seeing his deed from Madīnah); reading taken: named at the campaign of Muʾtah
