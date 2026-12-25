@@ -100,3 +100,37 @@ Anas: there was fighting among them with palm stalks, hands and sandals; "it has
 ### S5.242.42 · matn · plain
 > ثم تلا هذه الآية: يا أيها الناس إنا خلقناكم من ذكر وأنثى وجعلناكم شعوبا وقبائل لتعارفوا
 Then he recited this verse: "O mankind, We created you from a male and a female, and made you peoples and tribes so that you might know one another" (49:13).
+
+## Added at verification
+
+### S11.436.31 · matn · plain
+> وقال تعالى: يا أيها الذين آمنوا لا تقدموا بين يدي الله ورسوله واتقوا الله إن الله سميع عليم، يا أيها الذين آمنوا لا ترفعوا أصواتكم فوق صوت النبي
+(*Subul*, quoting the sūrah:) "O you who believe, do not put yourselves forward before Allāh and His Messenger, and fear Allāh; Allāh is hearing, knowing. O you who believe, do not raise your voices above the voice of the Prophet" (49:1–2; the quotation runs on to 49:3).
+
+### K4367.31 · matn · plain
+> قال أبو بكر: ما أردت إلا خلافي، قال عمر: ما أردت خلافك
+Abū Bakr said: "You only wanted to oppose me." ʿUmar said: "I did not want to oppose you."
+
+### K4846.31 · matn · plain
+> فأتى الرجل النبي صلى الله عليه وآله وسلم فأخبره أنه قال كذا وكذا، فقال موسى: فرجع إليه المرة الآخرة ببشارة عظيمة
+(The man who had gone to Thābit is not named.) The man came to the Prophet ﷺ and told him that Thābit had said such and such; Mūsā said: he went back to him the second time with great glad tidings.
+
+### I1.253.31 · matn · via
+> أنه نادى النبي صلى الله عليه وآله وسلم من وراء الحجرات: يا محمد، فلم يجبه، فقال: يا محمد، والله إن حمدي لزين، وإن ذمي لشين. فقال رسول الله صلى الله عليه وآله وسلم: «ذلكم الله»
+(From al-Aqraʿ:) that he called the Prophet ﷺ from behind the chambers, "O Muḥammad", and he did not answer him; he said: "O Muḥammad, by Allāh, my praise is an adornment and my blame a disgrace." The Messenger of Allāh ﷺ said: "That is Allāh."
+
+### I6.482.35 · matn · via
+> وقد ذكر الزبير وغيره من أهل العلم بالسير أن أم كلثوم بنت عقبة لما خرجت إلى النبي صلى الله عليه وآله وسلم مهاجرة في الهدنة سنة سبع خرج أخواها الوليد وعمارة ليرداها، فمن يكون صبيا يوم الفتح كيف يكون ممن خرج ليرد أخته قبل الفتح.
+Al-Zubayr and others learned in the *siyar* mentioned that when Umm Kulthūm bt. ʿUqbah went out to the Prophet ﷺ as an emigrant during the truce, in the year seven, her brothers al-Walīd and ʿUmārah went out to bring her back; so how could one who was a boy on the day of the conquest be among those who went out to bring back his sister before the conquest?
+
+### K2691.31 · matn · plain
+> فانطلق المسلمون يمشون معه
+The Muslims set off walking with him.
+
+### K2691.32 · matn · plain
+> فغضب لعبد الله رجل من قومه، فشتما، فغضب لكل واحد منهما أصحابه
+A man of ʿAbdullāh's people grew angry on his behalf, the two reviled each other, and the companions of each of them grew angry on his behalf.
+
+### M119.33 · taḥqīq · plain
+> [٤٩/ الحجرات/ آية ٢]
+The editor's bracketed reference: sūrah 49, al-Ḥujurāt, verse 2.
