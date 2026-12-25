@@ -477,7 +477,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿAbdullāh b. Judʿān]] — generous man[^i4.34] of Quraysh in whose house Ḥilf al-Fuḍūl was concluded[^s2.154]
 - [[al-Muṭʿim b. ʿAdī]] — man of Quraysh who gave the Prophet ﷺ protection to re-enter Makkah[^s2.440]
 - [[al-Akhnas b. Sharīq]] — confederate of Banū Zuhrah who led them back before the battle of Badr[^i1.192]
-- [[Waraqah b. Nawfal]] — entry in preparation
+- [[Waraqah b. Nawfal]] — Khadījah's cousin, a Christian who recognised what came to the Prophet ﷺ as the *nāmūs* sent to Mūsā[^bukh3]
 
 ## Sūrahs of the Qurʾān
 
@@ -1205,3 +1205,4 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^bukh3932]: *Ṣaḥīḥ al-Bukhārī*, no. 3932.
 [^i2.202]: *al-Iṣābah*, no. 2172 (2:202).
 [^s11.382]: *Subul al-Hudā*, 11:382.
+[^bukh3]: *Ṣaḥīḥ al-Bukhārī*, no. 3.

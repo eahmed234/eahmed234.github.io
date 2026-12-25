@@ -3829,3 +3829,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Waraqah b. Nawfal
 - 2026-12-25 · ledger · I6.475.07 — *al-Iṣābah* 6:475 prints «قبل أن يدعو بحيرا رسول اللَّه», where «بحيرا» does not fit the sentence; reading taken: a stray word, read as "before the Messenger of Allāh ﷺ called the people to Islam"
 - 2026-12-25 · ledger · I6.476.09 — the editors' footnote (from *al-Nihāyah*) has Waraqah die shortly before the mission, against the reports in the matn; reading taken: recorded as taḥqīq with its own objection, not to be stated as his date of death
+- 2026-12-25 · rewrite · S2.233–236 — the accounts differ on who took the Prophet ﷺ to Waraqah and how often they met (Khadījah with him; Abū Bakr sent with him; Khadījah alone, then a meeting at the Kaʿbah); reading taken: the two Ṣaḥīḥs lead, the others given as other accounts without reconciling them
