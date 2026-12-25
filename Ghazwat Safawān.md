@@ -42,11 +42,12 @@ Kurz was one of the chiefs of the polytheists before he became Muslim. He became
 
 ## Disputes
 
-[[Ibn Saʿd]], Zirr b. Ḥubaysh and others mention this expedition before al-ʿUshayrah, while Ibn Isḥāq mentions it after it.[^s4.16]
+[[Ibn Saʿd]], Zirr b. Ḥubaysh and others mention this expedition before al-ʿUshayrah, while Ibn Isḥāq mentions it after it.[^s4.16] For al-ʿUshayrah, Ibn Saʿd gives Jumādā al-Ākhirah, at the head of sixteen months from the hijrah, while Ibn Isḥāq, Ibn Ḥazm and others give Jumādā al-Ūlā.[^s4.17]
 
 ## References
 
-1. *Subul al-Hudā wa-l-Rashād fī Sīrat Khayr al-ʿIbād*, al-Ṣāliḥī al-Shāmī. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993. Vol. 4, pp. 14, 16.
+1. *Subul al-Hudā wa-l-Rashād fī Sīrat Khayr al-ʿIbād*, al-Ṣāliḥī al-Shāmī. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993. Vol. 4, pp. 14, 16–17.
 
 [^s4.14]: *Subul al-Hudā*, 4:14, where «لم يلق كيدا» is glossed «أي حربا».
 [^s4.16]: *Subul al-Hudā*, 4:16.
+[^s4.17]: *Subul al-Hudā*, 4:17.
