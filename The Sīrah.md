@@ -451,7 +451,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Iblīs]] — "the enemy of Allāh"[^musl542], who appeared to Quraysh as an old man of Najd[^s3.231]
 - [[al-Walīd b. al-Mughīrah]] — entry in preparation
 - [[al-Naḍr b. al-Ḥārith]] — entry in preparation
-- [[Musaylimah al-Kadhdhāb]] — entry in preparation
+- [[Musaylimah al-Kadhdhāb]] — the claimant to prophethood of al-Yamāmah, killed in the fighting after the Prophet's ﷺ death
 
 ### Others of his time in Makkah
 - [[ʿAbdullāh b. Judʿān]] — generous man[^i4.34] of Quraysh in whose house Ḥilf al-Fuḍūl was concluded[^s2.154]
