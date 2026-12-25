@@ -4369,3 +4369,16 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Khuzaymah b. Thābit
 - 2026-12-25 · ledger · I2.240.04 — the print has «عبد الرزاق بن معمر», which looks like a fault; reading taken: kept as printed, from al-Zuhrī that Khuzaymah was martyred at Ṣiffīn
 - 2026-12-25 · fix · S 7:397 (S7.397.20) — «سواء بن الحارث أو المحارب بن خصفة» looks garbled: it can be an alternative to the man's name or to his tribe; reading taken: the note gives Banū Murrah and Sawāʾ b. al-Ḥārith and leaves out al-Muḥārib b. Khaṣafah
+
+## ʿAbdullāh b. Zayd b. ʿAbd Rabbih
+- 2026-12-25 · ledger · I4.84.01, I4.84.08 — the heading has «عبد الله بن زيد: بن ثعلبة بن عبد الله» without «عبد ربه»; note 4 gives «ابن عبد ربه» in MS A but its marker is missing from the matn; reading taken: the lineage as printed, "ʿAbd Rabbih" entered as the variant of MS A (taḥqīq)
+- 2026-12-25 · ledger · I4.84.02 — the lineage has «ثعلبة» twice and Abū ʿUmar is said to have added it; reading taken: which one is not said
+- 2026-12-25 · ledger · I4.85.03, I4.85.04 — matn «ثم توضّأ», MS A «ثم توفي»; reading taken: both entered, neither preferred
+- 2026-12-25 · ledger · I4.85.05 — «فأعطاه من شعره» does not name the giver again; reading taken: "he gave him some of his hair"
+- 2026-12-25 · ledger · I4.85.08 — «وخالف ذلك في المستدرك» does not say what *al-Mustadrak* has; reading taken: only that he went against it there
+- 2026-12-25 · ledger · S4.98.01 — «أخو عبد الله بن زيد، رأى الأذان» does not say which of the two saw the adhān; reading taken: Ḥurayth is his brother, and "saw the adhān" is not said of Ḥurayth
+- 2026-12-25 · ledger · S9.91.01, S9.92.01 — the report names only «عبد الله», and «فأعطى صاحبه من شعره» does not name the giver; reading taken: as printed, the link with I4.85.05 noted
+- 2026-12-25 · rewrite · I4.85.03, I4.85.04 — what followed his charity to his parents is read two ways; reading taken: the note says only that al-Nasāʾī has a ḥadīth about that charity
+- 2026-12-25 · rewrite · S9.91.01–S9.92.01 — the report names only «عبد الله»; reading taken: not used in the note, which gives the *al-Iṣābah* account only
+- 2026-12-25 · rewrite · I4.85.05 — whose hair he was given; reading taken: the Prophet's ﷺ
+- 2026-12-25 · verify · S 11:387 — the chapter on the scribe «عبد الله بن زيد» (the document for Ḥadas of Lakhm) gives no lineage; reading taken: not used in the note, which gives only the Jurash document of B 8:346
