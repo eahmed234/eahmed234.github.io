@@ -84,7 +84,7 @@ She once sent him a skin of clarified butter with a servant girl. It was emptied
 
 She asked the Prophet ﷺ whether a woman must wash after an erotic dream, saying that Allāh is not shy of the truth; he answered that she must if she sees the fluid.[^bukh130] In another report [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] was with him when she came.[^musl310] Umm ʿAṭiyyah said that of the women who had pledged not to wail only five kept the pledge, and named Umm Sulaym first.[^bukh1306] The people of Madīnah, asking about a woman who menstruated after performing the circuit, consulted her among others, and she related what had happened with Ṣafiyyah.[^bukh1758]
 
-She narrated a number of ḥadīths from the Prophet ﷺ. Those who narrated from her include Anas, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Zayd b. Thābit]] and [[Abū Salamah b. ʿAbd al-Raḥmān]].[^i8.410]
+She narrated a number of ḥadīths from the Prophet ﷺ. Those who narrated from her include Anas, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Zayd b. Thābit]] ﵁ and [[Abū Salamah b. ʿAbd al-Raḥmān]].[^i8.410]
 
 ## Merits
 

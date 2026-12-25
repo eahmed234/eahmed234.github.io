@@ -39,11 +39,11 @@ On a night journey [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ had a littl
 
 ʿImrān b. Ḥuṣayn ﵁ related that on another journey the people complained of thirst, and the Prophet ﷺ sent for a woman travelling with two water-bags on a camel. He poured from them into a vessel, rinsed his mouth into the water and returned it to the bags. Everyone who wished drank and filled his vessels, and when they had finished the bags seemed fuller than before. The Companions collected food for her, and she and her people later accepted Islam.[^s9.461]
 
-On the expedition of [[Ghazwat Tabūk|Tabūk]] the spring was only oozing a little water. The Prophet ﷺ washed his face and hands with what was scooped from it and returned the water to the spring, which then flowed abundantly. He told [[Muʿādh b. Jabal|Muʿādh]] that if he lived long he would see the place filled with gardens.[^s9.456] Anas also related that a well at [[Qubāʾ]] that one man with a donkey could drain was never drained again after the Prophet ﷺ returned to it water from his ablution or his mouth.[^s9.457]
+On the expedition of [[Ghazwat Tabūk|Tabūk]] the spring was only oozing a little water. The Prophet ﷺ washed his face and hands with what was scooped from it and returned the water to the spring, which then flowed abundantly. He told [[Muʿādh b. Jabal|Muʿādh]] ﵁ that if he lived long he would see the place filled with gardens.[^s9.456] Anas also related that a well at [[Qubāʾ]] that one man with a donkey could drain was never drained again after the Prophet ﷺ returned to it water from his ablution or his mouth.[^s9.457]
 
 ## Food multiplied
 
-Anas related that [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] heard weakness in the Prophet's ﷺ voice and recognised hunger in it, and that [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂ brought out some loaves of barley and sent Anas with them to the Prophet ﷺ, who was sitting in the mosque with the people. He told those with him to rise, and came to the house. He had the bread crumbled, Umm Sulaym squeezed a skin of hers over it to season it, and he said over it what Allāh willed him to say. Then he had the men let in ten at a time until all of them, seventy or eighty, had eaten their fill.[^musl2040]
+Anas related that [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ heard weakness in the Prophet's ﷺ voice and recognised hunger in it, and that [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂ brought out some loaves of barley and sent Anas with them to the Prophet ﷺ, who was sitting in the mosque with the people. He told those with him to rise, and came to the house. He had the bread crumbled, Umm Sulaym squeezed a skin of hers over it to season it, and he said over it what Allāh willed him to say. Then he had the men let in ten at a time until all of them, seventy or eighty, had eaten their fill.[^musl2040]
 
 At [[Ghazwat al-Khandaq|the digging of the trench]] Jābir saw that the Prophet ﷺ was very hungry. His household had a *ṣāʿ* (a measure) of barley and a young she-goat, and he invited him privately with a man or two. The Prophet ﷺ instead called all the people of the trench, blessed the dough and the pot, and served them until a thousand had eaten, while the pot was still boiling and the dough still being baked.[^s9.479] Other figures are nine hundred, eight hundred and three hundred; Ibn Ḥajar preferred the thousand, the story being one and the higher figure carrying added knowledge.[^s9.479]
 
@@ -63,7 +63,7 @@ Food is also reported to have come to him from heaven. Samurah b. Jundab ﵁ rel
 
 Jābir related that the Prophet ﷺ used to stand by a palm trunk when he preached on Fridays. When a pulpit was made and he sat on it, the trunk cried out until it almost split; those present heard from it a sound like that of pregnant she-camels. He came down, put his hand on it and drew it to himself, and it moaned like a child being calmed until it was still.[^bukh918][^bukh2095][^bukh3584][^bukh3585] It had wept over the remembrance it used to hear.[^bukh3584]
 
-The story was also narrated by [[Ubayy b. Kaʿb]], Anas, Buraydah, [[Abū Saʿīd al-Khudrī]], ʿĀʾishah, [[Umm Salamah]] and others. In some versions the Prophet ﷺ offered to plant the trunk again where it had been or to plant it in Paradise, and it chose the next world; he also said that had he not embraced it, it would have moaned until the Day of Resurrection.[^s9.494] It is reported of al-Shāfiʿī that the moaning of the trunk was greater than the raising of the dead.[^s9.494]
+The story was also narrated by [[Ubayy b. Kaʿb]] ﵁, Anas, Buraydah, [[Abū Saʿīd al-Khudrī]] ﵁, ʿĀʾishah, [[Umm Salamah]] ﵂ and others. In some versions the Prophet ﷺ offered to plant the trunk again where it had been or to plant it in Paradise, and it chose the next world; he also said that had he not embraced it, it would have moaned until the Day of Resurrection.[^s9.494] It is reported of al-Shāfiʿī that the moaning of the trunk was greater than the raising of the dead.[^s9.494]
 
 ## Trees and plants
 
@@ -83,7 +83,7 @@ At the trench a great rock resisted the pickaxes. The Prophet ﷺ came down, sai
 
 When he entered [[Fatḥ Makkah|Makkah at its conquest]] there were three hundred and sixty idols around the House. He pointed at them one after another, reciting "The truth has come and falsehood has vanished" (al-Isrāʾ 81), and each fell without being touched.[^s9.507]
 
-According to a report from [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁, pebbles glorified Allāh in the Prophet's ﷺ palm with a hum like that of bees, and then in the hands of Abū Bakr, ʿUmar and ʿUthmān.[^s9.503] It is also related that when he prayed for his uncle [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] and his sons, the threshold of the door and the walls of the house said "Amen"; a shorter version of this report has no suspect narrator in its chain.[^s9.505]
+According to a report from [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁, pebbles glorified Allāh in the Prophet's ﷺ palm with a hum like that of bees, and then in the hands of Abū Bakr, ʿUmar and ʿUthmān.[^s9.503] It is also related that when he prayed for his uncle [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ and his sons, the threshold of the door and the walls of the house said "Amen"; a shorter version of this report has no suspect narrator in its chain.[^s9.505]
 
 ## Animals
 

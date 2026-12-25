@@ -77,7 +77,7 @@ When he wished to give one of his daughters in marriage, he sat by her curtain a
 
 [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ divorced his wife while she was menstruating. The Prophet ﷺ was angry and ordered him to take her back and keep her until she had become pure, menstruated and become pure again; if he then saw fit to divorce her, he was to do so while she was pure, before touching her.[^bukh4908]
 
-The wife of [[Thābit b. Qays]] came to him and said that she found no fault in Thābit's character or religion, but hated unbelief in Islam. He asked whether she would give back her husband's garden, and when she agreed he told Thābit to accept it and divorce her once.[^bukh5273] The wife of Rifāʿah al-Quraẓī, divorced by him for the third time, had married ʿAbd al-Raḥmān b. al-Zabīr and wished to return to Rifāʿah. The Prophet ﷺ told her she could not until the second marriage had been consummated.[^bukh2639][^musl1433]
+The wife of [[Thābit b. Qays]] ﵁ came to him and said that she found no fault in Thābit's character or religion, but hated unbelief in Islam. He asked whether she would give back her husband's garden, and when she agreed he told Thābit to accept it and divorce her once.[^bukh5273] The wife of Rifāʿah al-Quraẓī, divorced by him for the third time, had married ʿAbd al-Raḥmān b. al-Zabīr and wished to return to Rifāʿah. The Prophet ﷺ told her she could not until the second marriage had been consummated.[^bukh2639][^musl1433]
 
 Barīrah's husband was a slave named Mughīth. When she was freed the Prophet ﷺ gave her the choice, and she chose herself.[^s9.188][^s9.189] He suggested that she take her husband back. She asked, "Is it a command?" He said, "No, I am only interceding," and she answered that she had no need of him.[^s9.189]
 
@@ -127,7 +127,7 @@ He set the blood-money for injuries: a hundred camels for a nose cut off, fifty 
 
 ## Disputed and uncertain points
 
-- **The Jewish woman who poisoned him.** Brought before him, she said that she meant to kill him. In [[al-Bukhārī]]'s report, when it was asked whether she should be killed, he said no. In a report from Abū Salamah he had her killed, and [[Bishr b. al-Barāʾ]], who had eaten of the sheep, died.[^s9.215]
+- **The Jewish woman who poisoned him.** Brought before him, she said that she meant to kill him. In [[al-Bukhārī]]'s report, when it was asked whether she should be killed, he said no. In a report from Abū Salamah he had her killed, and [[Bishr b. al-Barāʾ]] ﵁, who had eaten of the sheep, died.[^s9.215]
 - **The thief who stole a fifth time.** In a report from Jābir the Prophet ﷺ ordered a thief killed on the fifth offence. It has been said that this report is not sound, and likewise the other reports on killing a thief.[^s9.206]
 - **The value of the shield.** A thief's hand was cut off for a shield worth three dirhams;[^bukh6798][^musl1686] another report gives five.[^s9.205]
 - **The punishment for wine.** Ibn ʿAbbās is reported as saying that the Prophet ﷺ gave no ruling of a fixed *ḥadd* for wine.[^s9.210] In other reports he struck a drinker forty times with two sandals,[^s9.208] or had one flogged about forty times with a palm branch.[^s9.209]

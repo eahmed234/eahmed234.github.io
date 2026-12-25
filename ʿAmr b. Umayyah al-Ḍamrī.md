@@ -28,7 +28,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:49
 
 *The Companion whom the Prophet ﷺ sent as his envoy to al-Najāshī*
 
-ʿAmr b. Umayyah al-Ḍamrī ﵁ was a well-known Companion whom [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ used to send on his affairs, among them missions to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] and to [[Makkah al-Mukarramah|Makkah]].[^i4.496][^s11.365] He was brave, and one of the foremost men of the Arabs.[^i4.496][^s11.365]
+ʿAmr b. Umayyah al-Ḍamrī ﵁ was a well-known Companion whom [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ used to send on his affairs, among them missions to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] ﵁ and to [[Makkah al-Mukarramah|Makkah]].[^i4.496][^s11.365] He was brave, and one of the foremost men of the Arabs.[^i4.496][^s11.365]
 
 ## Lineage and Islam
 
