@@ -3679,3 +3679,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.441.03 — the names «أبو بكر أحمد بن عمر وأبو عاصم» may be faulty, and «فصب عليه» names no one who poured; reading taken: names as printed, no one named
 - 2026-12-24 · ledger · S8.441.04 — a word seems missing before «ونام»; reading taken: none supplied
 - 2026-12-24 · ledger · M1156.01 — «إن صام معلوما سوى رمضان» has no word for "month"; reading taken: "no set one", the question naming a month
+- 2026-12-25 · rewrite · S8.412.04, S8.415.07 — unclear print; reading taken: the note leaves both reports out
+- 2026-12-25 · rewrite · S8.437.13 — which view «الأول» means; reading taken: the note says Ibn Ḥajar judged the last proposal forced and the first explanation correct
