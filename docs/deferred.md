@@ -4625,3 +4625,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Zayd b. al-Dathinah
 - 2026-12-25 · rewrite · I2.500.03 — *al-Iṣābah* has him captured in the expedition of Biʾr Maʿūnah, though the same entry goes on to Ibn Isḥāq's report that *Subul* and al-Bukhārī tell as al-Rajīʿ; reading taken: al-Rajīʿ in the narrative, the other noted under differences
 - 2026-12-25 · verify · S6.41.21 — the page puts the expedition in Ṣafar (6:39) but has the two brought into Makkah in Dhū al-Qaʿdah, without comment, and it is open whether that sentence is still Muḥammad b. ʿUmar's; reading taken: the month stated as printed, no speaker named, no death year given
+
+## ʿAbdullāh b. Saʿd b. Abī Sarḥ
+- 2026-12-25 · ledger · I4.94.05 — «أمها» (her mother) is printed where manuscript أ has «اسمها» (her name); reading taken: as printed, her mother was Muhābah bt. Jābir
+- 2026-12-25 · ledger · I4.95.06 — «من حديث عفان» where manuscript أ has «عثمان بن عفان»; reading taken: ʿAffān, as printed
+- 2026-12-25 · ledger · I4.95.09 — the page does not mark where Ibn Yūnus's words end; reading taken: the death at ʿAsqalān in 36 is stated with no speaker named, beside the other views
+- 2026-12-25 · ledger · I4.95.13 — «وحرفه» after "one ḥadīth" is unclear; reading taken: not rendered
+- 2026-12-25 · ledger · I4.96.01 — the conquest of Ifrīqiyah is dated «سنة ثمان», which does not fit the surrounding dates; reading taken: as printed in the ledger, and the note should not use this year
