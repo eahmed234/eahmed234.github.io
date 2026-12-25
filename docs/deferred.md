@@ -4395,3 +4395,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · K2894.04 — the report has ʿUbādah marry her after the dream (so also K2877.05, M1912.11), while K2788.01 has her already his wife at it; reading taken: each entry keeps its report's wording; a note states the marriage and no order of the two
 - 2026-12-25 · verify · B11.309.22, B10.228.21 — Ibn Kathīr says the scholars mention no year but 27, while he himself reports Ibn Jarīr, after al-Wāqidī, putting the conquest of Cyprus, in which she died, under 28; reading taken: both years kept, the verdict given as his
 - 2026-12-25 · fix · I 8:376 / I8.376.09 — after «فلعل», «وهي أختها» may be a second possibility or a plain statement; reading taken: nickname and sisterhood both given as tentative («or»), with the writers of reports who state it firmly
+
+## al-Ashʿath b. Qays
+- 2026-12-25 · ledger · M1846.01 — the first wording does not name who said «اسمعوا وأطيعوا» after al-Ashʿath pulled Salamah (the second has the Messenger of Allāh ﷺ); reading taken: the entry stops at the pull, and the answer is given from the second wording (M1846.02)
