@@ -34,7 +34,7 @@ The expedition to Qaṭan was led by [[Abū Salamah b. ʿAbd al-Asad|Abū Salama
 
 A man of Ṭayyiʾ, al-Walīd b. Zuhayr b. Ṭarīf, came to Madīnah to visit his brother's daughter Zaynab, the wife of Ṭulayb b. ʿUmayr b. Wahb. He reported that he had left Ṭulayḥah and Salamah going about among their people and those who obeyed them, calling them to war against the Messenger of Allāh ﷺ.[^s6.34]
 
-Qays b. al-Ḥārith b. ʿUmayr tried to stop them. He told his people that this was no sound judgement, since they had no blood-claim against the Muslims, who were not plunder for the taking. Their own land was far from Yathrib, and they had no host like that of [[Quraysh]], who had long gone among the Arabs seeking help, had a blood-claim to pursue, and had then marched with three thousand fighters besides their followers. The most that his people could field was three hundred men, if they reached that number; they would be exposing themselves and leaving their land, and he feared that the defeat would be theirs. They disobeyed him.[^s6.34]
+Qays b. al-Ḥārith b. ʿUmayr tried to stop them. He told his people that this was no sound judgement, since they had no blood-claim against the Muslims, who were not plunder for the taking. Their own land was far from Yathrib, and they had no host like that of [[Quraysh]], who had long gone among the Arabs seeking help, had a blood-claim to pursue, and had then marched with three thousand fighters besides their followers. The most that his people could field was three hundred men, if they reached that number; they would be leaving their land, and he feared that the defeat would be theirs. They disobeyed him.[^s6.34]
 
 ## The expedition
 
@@ -46,7 +46,7 @@ Abū Salamah came to the water, found the host gone and encamped there. He divid
 
 ## Return and division of the spoils
 
-Abū Salamah set out back to Madīnah with all that had been taken, and the man of Ṭayyiʾ returned with him. After one night's march he divided the spoils. He set aside a slave as the *ṣafī*, the share chosen for the Messenger of Allāh ﷺ, set aside the fifth, and gave the guide from the spoil what satisfied him. He divided the rest among his men, each receiving seven camels. Abū ʿUmar and [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] report that Masʿūd b. ʿUrwah was killed in this expedition.[^s6.34]
+Abū Salamah set out back to Madīnah with all that had been taken, and the man of Ṭayyiʾ returned with him. After one night's march he divided the spoils. He set aside a slave as the *ṣafī*, the share chosen for the Messenger of Allāh ﷺ, set aside the fifth, and gave the guide from the spoil what satisfied him. He divided the rest among his men, each receiving seven camels. Abū ʿUmar and Abū ʿUbaydah report that Masʿūd b. ʿUrwah was killed in this expedition.[^s6.34]
 
 ## Afterwards
 
