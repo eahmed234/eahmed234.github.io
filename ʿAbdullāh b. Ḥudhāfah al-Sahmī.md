@@ -25,14 +25,14 @@ tags:
   - quraysh
   - envoy
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:50–53, no. 4641); [[Subul al-Hudā war-Rashād]] (2:401, 5:48, 6:203, 6:216, 8:478, 11:338, 11:361–362); Ṣaḥīḥ al-Bukhārī, nos. 93, 540, 4340, 4424, 4584, 7145; Ṣaḥīḥ Muslim, nos. 1834, 1840, 2359"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:50–53, no. 4641); [[Subul al-Hudā war-Rashād]] (2:396, 2:401, 5:48, 6:203, 6:216, 8:478, 11:338, 11:361–362); Ṣaḥīḥ al-Bukhārī, nos. 93, 540, 4340, 4424, 4584, 7145; Ṣaḥīḥ Muslim, nos. 1834, 1840, 2359"
 ---
 
 # ʿAbdullāh b. Ḥudhāfah al-Sahmī (عبد الله بن حذافة السهمي)
 
 *The Companion who carried the Prophet's ﷺ letter to Kisrā*
 
-ʿAbdullāh b. Ḥudhāfah al-Sahmī ﵁ was a Companion from [[Quraysh]] and an early Muslim.[^i4.50][^s11.361] The Prophet ﷺ sent him with his letter to Kisrā, the ruler of Persia.[^bukh4424][^s11.361] He is also known for asking the Prophet ﷺ who his father was,[^bukh540] and for holding to Islam as a captive of the Romans in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i4.52]
+ʿAbdullāh b. Ḥudhāfah al-Sahmī ﵁ was a Companion from [[Quraysh]] and an early Muslim.[^i4.50][^s11.361] The Prophet ﷺ sent him with his letter to Kisrā, the ruler of Persia.[^bukh4424][^s11.362] He is also known for asking the Prophet ﷺ who his father was,[^bukh540] and for holding to Islam as a captive of the Romans in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i4.52]
 
 ## Lineage and family
 
@@ -40,7 +40,7 @@ He was ʿAbdullāh b. Ḥudhāfah b. Qays b. ʿAdī b. Saʿd b. Sahm al-Qurashī
 
 ## Early Islam
 
-He accepted Islam early and was one of the first [[al-Muhājirūn|Muhājirūn]].[^s11.361] He is counted among the first forerunners (*al-sābiqīn al-awwalīn*).[^i4.51] He [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]],[^s11.361] and is listed among those of the second emigration.[^s2.401]
+He accepted Islam early and was one of the first [[al-Muhājirūn|Muhājirūn]].[^s11.361] He is counted among the first forerunners (*al-sābiqīn al-awwalīn*).[^i4.51] He [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]],[^s11.361] and is listed among those of the second emigration.[^s2.396][^s2.401]
 
 At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he was one of ten Muslims who had entered [[Makkah al-Mukarramah|Makkah]] with the Prophet's ﷺ permission. They had entered under the protection of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, or, it is said, in secret, and they were found out and seized. Quraysh later sent them back with ʿUthmān.[^s5.48]
 
@@ -104,6 +104,7 @@ He was present at the conquest of Egypt.[^i4.51] He died in Egypt during the cal
 [^musl1834]: *Ṣaḥīḥ Muslim*, no. 1834.
 [^musl1840]: *Ṣaḥīḥ Muslim*, no. 1840.
 [^musl2359]: *Ṣaḥīḥ Muslim*, no. 2359.
+[^s2.396]: *Subul al-Hudā*, 2:396.
 [^s2.401]: *Subul al-Hudā*, 2:401.
 [^s5.48]: *Subul al-Hudā*, 5:48.
 [^s6.203]: *Subul al-Hudā*, 6:203, from Ibn Isḥāq.
