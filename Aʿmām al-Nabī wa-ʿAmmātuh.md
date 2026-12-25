@@ -26,7 +26,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (11:82–87)"
 
 *The sons and daughters of ʿAbd al-Muṭṭalib, paternal uncles and aunts of the Messenger of Allāh ﷺ*
 
-The paternal uncles (*aʿmām*) and aunts (*ʿammāt*) of the Prophet ﷺ were the children of [[ʿAbd al-Muṭṭalib]], the brothers and sisters of the Prophet's ﷺ father [[ʿAbdullāh b. ʿAbd al-Muṭṭalib|ʿAbdullāh]]. Of the uncles only four lived to see Islam: [[Abū Ṭālib]], [[Abū Lahab]], [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁. Of the aunts, [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ accepted Islam without question.[^s11.87]
+The paternal uncles (*aʿmām*) and aunts (*ʿammāt*) of the Prophet ﷺ were the children of [[ʿAbd al-Muṭṭalib]], the brothers and sisters of the Prophet's ﷺ father [[ʿAbdullāh b. ʿAbd al-Muṭṭalib|ʿAbdullāh]].[^s11.82] Of the uncles only four lived to see Islam: [[Abū Ṭālib]], [[Abū Lahab]], [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁. Of the aunts, [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ accepted Islam without question.[^s11.87]
 
 ## Number and mothers
 
@@ -49,7 +49,9 @@ Only four of the sons left descendants: al-Ḥārith, al-ʿAbbās, Abū Ṭālib
 
 ### Ḥamzah
 
-Ḥamzah ﵁, whose *kunyah* was Abū Yaʿlā, or, as it is also said, Abū ʿUmārah, was four years older than the Prophet ﷺ.[^s11.82][^s11.83] He was also his brother by suckling:[^musl1446] [[Marāḍiʿ al-Nabī|Thuwaybah]], the freedwoman of Abū Lahab, suckled Ḥamzah and later the Prophet ﷺ.[^s11.83] At [[Ghazwat Badr al-Kubrā|Badr]] he killed Shaybah b. Rabīʿah in single combat.[^s4.35] He was martyred at [[Ghazwat Uḥud|Uḥud]], aged fifty-four,[^s11.83] killed by the javelin of [[Waḥshī b. Ḥarb|Waḥshī]].[^s4.217] The Prophet ﷺ wept when the news reached him.[^s4.222]
+Ḥamzah ﵁, whose *kunyah* was Abū Yaʿlā, or, as it is also said, Abū ʿUmārah,[^s11.82] was born two years before the Prophet ﷺ, or, it is said, four.[^i2.105] He was also his brother by suckling:[^musl1446] [[Marāḍiʿ al-Nabī|Thuwaybah]], the freedwoman of Abū Lahab, suckled Ḥamzah and later the Prophet ﷺ.[^s11.83] He accepted Islam early, in the second year of the mission; Ibn al-Jawzī placed it in the sixth, after the Prophet ﷺ had entered the house of al-Arqam. Islam was strengthened by him, and [[Quraysh]] held back some of their abuse of the Prophet ﷺ for fear of him.[^s11.90]
+
+At [[Ghazwat Badr al-Kubrā|Badr]] he killed Shaybah b. Rabīʿah in single combat.[^s4.35] He was martyred at [[Ghazwat Uḥud|Uḥud]] by the javelin of [[Waḥshī b. Ḥarb|Waḥshī]].[^s4.217] His age was then fifty-four,[^s11.83] or, as is also stated, fifty-nine.[^s11.92] The Prophet ﷺ wept when the news reached him.[^s4.222]
 
 ### Al-ʿAbbās
 
@@ -57,16 +59,18 @@ Al-ʿAbbās ﵁ attended the pledge of al-ʿAqabah with the Prophet ﷺ to secur
 
 ### Abū Ṭālib
 
-Abū Ṭālib, a full brother of ʿAbdullāh, took charge of the Prophet ﷺ after his grandfather and supported him well. He acknowledged his prophethood but refused to profess it for fear of disgrace. He died in the middle of Shawwāl in the tenth year, aged over eighty. His children were Ṭālib, [[ʿAqīl b. Abī Ṭālib|ʿAqīl]], [[Jaʿfar b. Abī Ṭālib|Jaʿfar]], [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]] and Jumānah.[^s11.84]
+Abū Ṭālib, a full brother of ʿAbdullāh,[^s11.83] took charge of the Prophet ﷺ after his grandfather and supported him well. He acknowledged his prophethood but refused to profess it for fear of disgrace. He died in the middle of Shawwāl in the tenth year, aged over eighty, or, as it is also said, older still. His children were Ṭālib, [[ʿAqīl b. Abī Ṭālib|ʿAqīl]], [[Jaʿfar b. Abī Ṭālib|Jaʿfar]], [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]] and Jumānah.[^s11.84]
+
+When death came to him the Prophet ﷺ asked him to say "There is no god but Allāh". He refused, the last thing he said being that he was upon the religion of ʿAbd al-Muṭṭalib.[^bukh1360] Al-ʿAbbās asked the Prophet ﷺ what he had availed his uncle, who used to guard him and be angry on his behalf. He answered: "He is in a shallow of the Fire; were it not for me he would be in the lowest depth of the Fire."[^bukh3883]
 
 ### Abū Lahab
 
-Abū Lahab's name was ʿAbd al-ʿUzzā.[^s11.84] He stayed away from Badr because of the dream of his sister ʿĀtikah.[^s4.21] His sons ʿUtbah and Muʿattib accepted Islam on the day of the Conquest and stood firm at [[Ḥunayn]]; ʿUtaybah died an unbeliever.[^s11.84]
+Abū Lahab's name was ʿAbd al-ʿUzzā.[^s11.84] When the Prophet ﷺ climbed [[al-Ṣafā]] and warned Quraysh of a severe punishment, Abū Lahab said, "May you perish! Did you gather us only for this?", and [[Sūrat al-Masad]] came down.[^bukh4971] He stayed away from Badr because of the dream of his sister ʿĀtikah.[^s4.21] After the news of the defeat reached Makkah he did not live seven nights: Allāh struck him with a sore called *al-ʿadasah*, which killed him.[^s4.67] His sons ʿUtbah and Muʿattib accepted Islam on the day of the Conquest and stood firm at [[Ghazwat Ḥunayn|Ḥunayn]]; ʿUtaybah died an unbeliever.[^s11.84]
 
 ### The other uncles
 
 - **Al-Ḥārith**, ʿAbd al-Muṭṭalib's eldest son, from whom he took his *kunyah*, was with his father at the digging of [[Zamzam]]. He died in his father's lifetime, before Islam.[^s11.82] Among his sons were [[Abū Sufyān b. al-Ḥārith|Abū Sufyān]] ﵁[^s11.135] and [[Rabīʿah b. al-Ḥārith|Rabīʿah]].[^s11.139]
-- **[[al-Zubayr b. ʿAbd al-Muṭṭalib|Al-Zubayr]]** who was older than ʿAbdullāh and Abū Ṭālib, was one of the arbiters of [[Quraysh]], a poet, and chief of [[Banū Hāshim]] and [[Banū al-Muṭṭalib]] in the [[Ḥarb al-Fijār|War of al-Fijār]]. He did not live to see Islam.[^s11.82]
+- **[[al-Zubayr b. ʿAbd al-Muṭṭalib|Al-Zubayr]]**, who was older than ʿAbdullāh and Abū Ṭālib, was one of the arbiters of Quraysh, a poet, and chief of [[Banū Hāshim]] and [[Banū al-Muṭṭalib]] in the [[Ḥarb al-Fijār|War of al-Fijār]]. He did not live to see Islam.[^s11.82]
 - **Qutham** died young, without descendants, before Islam. He is said by Ibn al-Kalbī to have been a full brother of al-ʿAbbās.[^s11.82]
 - **ʿAbd al-Kaʿbah**, a full brother of ʿAbdullāh, died young without descendants and did not live to see Islam.[^s11.84]
 - **Ḥajl** was named al-Mughīrah, or, as it is also said, Muṣʿab.[^s11.84]
@@ -77,13 +81,13 @@ Abū Lahab's name was ʿAbd al-ʿUzzā.[^s11.84] He stayed away from Badr becaus
 
 ### Ṣafiyyah
 
-[[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ was a full sister of Ḥamzah. Before Islam she was married to al-Ḥārith b. Ḥarb b. Umayyah and then to al-ʿAwwām b. Khuwaylid, to whom she bore [[al-Zubayr b. al-ʿAwwām|al-Zubayr]], al-Sāʾib and ʿAbd al-Kaʿbah. She accepted Islam, emigrated with her son al-Zubayr and narrated from the Prophet ﷺ. At [[Ghazwat al-Khandaq|al-Khandaq]] she killed a Jew, and the Prophet ﷺ allotted her a share. She died in the caliphate of ʿUmar, in the year 20, aged seventy-three, and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.86] After Uḥud she came to see Ḥamzah, though the Prophet ﷺ had not wished her to; she looked at him, prayed for him and asked forgiveness for him.[^s4.224]
+Ṣafiyyah ﵂ was a full sister of Ḥamzah. Before Islam she was married to al-Ḥārith b. Ḥarb b. Umayyah and then to al-ʿAwwām b. Khuwaylid, to whom she bore [[al-Zubayr b. al-ʿAwwām|al-Zubayr]], al-Sāʾib and ʿAbd al-Kaʿbah. She accepted Islam, emigrated with her son al-Zubayr and narrated from the Prophet ﷺ. At [[Ghazwat al-Khandaq|al-Khandaq]] she killed a Jew, and the Prophet ﷺ allotted her a share. She died in the caliphate of ʿUmar, in the year 20, aged seventy-three, and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.86] After Uḥud she came to see Ḥamzah, though the Prophet ﷺ had not wished her to; she looked at him, prayed for him and asked forgiveness for him.[^s4.224]
 
 ### ʿĀtikah
 
 ʿĀtikah, a full sister of ʿAbdullāh, was married to Abū Umayyah b. al-Mughīrah al-Makhzūmī and bore him ʿAbdullāh and Zuhayr, half-brothers of [[Umm Salamah]] ﵂ through their father.[^s11.85] Three nights before Ḍamḍam reached Quraysh with his summons before Badr, she saw a dream that troubled her, and she told it to her brother al-ʿAbbās.[^s4.19]
 
-Her son ʿAbdullāh ﵁ had been a fierce enemy of the Prophet ﷺ. In the year of the Conquest he met him on the road, and the Prophet ﷺ turned away from him until Umm Salamah interceded. He was present at the Conquest, Ḥunayn and [[al-Ṭāʾif]], and was killed by an arrow on the day of al-Ṭāʾif.[^s11.85]
+Her son ʿAbdullāh ﵁ had been a fierce enemy of the Prophet ﷺ before he accepted Islam. In the year of the Conquest he met him on the road, and the Prophet ﷺ turned away from him until Umm Salamah interceded. He was present at the Conquest, [[Ḥunayn]] and [[al-Ṭāʾif]], and was killed by an arrow on the day of al-Ṭāʾif.[^s11.85]
 
 ### Umaymah
 
@@ -99,13 +103,13 @@ Barrah was married to Abū Ruhm b. ʿAbd al-ʿUzzā al-ʿĀmirī and after him t
 
 ### Arwā
 
-Arwā bore Ṭulayb to ʿUmayr b. Quṣayy and was later married to Kaladah b. ʿAbd Manāf b. ʿAbd al-Dār.[^s11.86] Ṭulayb ﵁ accepted Islam in the house of al-Arqam and then urged her to follow. She pronounced the testimony of faith and afterwards supported the Prophet ﷺ with her words and urged others to aid him.[^s11.87] Ṭulayb emigrated to al-Ḥabashah and to Madīnah, was present at Badr and died a martyr without descendants at Ajnādayn, or, as it is said, at al-Yarmūk.[^s11.87]
+Arwā bore Ṭulayb to ʿUmayr b. Quṣayy and was later married to Kaladah b. ʿAbd Manāf b. ʿAbd al-Dār.[^s11.86] Ṭulayb ﵁ accepted Islam in the house of al-Arqam and then urged her to follow. She pronounced the testimony of faith and afterwards supported the Prophet ﷺ with her words and urged others to aid him. Ṭulayb emigrated to al-Ḥabashah and to Madīnah, was present at Badr and died a martyr without descendants at Ajnādayn, or, as it is said, at al-Yarmūk.[^s11.87]
 
 ## Which of the aunts accepted Islam
 
 Ṣafiyyah's Islam is not in question.[^s11.87] [[Ibn Isḥāq]] held that she was the only one of the aunts to accept Islam. This was countered with the story of Arwā: al-ʿUqaylī counted her among the Companions, Ibn Saʿd states that she accepted Islam and emigrated, and some judged her Islam sound. She mourned the Prophet ﷺ in verse.[^s11.86]
 
-ʿĀtikah's Islam is also disputed. Most hold that she did not accept it. Ibn Fatḥūn argued that she did from verses in which she praises the Prophet ﷺ and describes him as a prophet, and Ibn Saʿd states that she accepted Islam in [[Makkah al-Mukarramah|Makkah]] and emigrated to Madīnah.[^s11.85]
+ʿĀtikah's Islam is also disputed. Most hold that she did not accept it. Ibn Fatḥūn argued that she did from verses in which she praises the Prophet ﷺ and describes him as a prophet, al-Dāraquṭnī noted that she has verse affirming him, and Ibn Saʿd states that she accepted Islam in [[Makkah al-Mukarramah|Makkah]] and emigrated to Madīnah.[^s11.85] Al-ʿUqaylī also held that she accepted Islam and counted her among the Companions.[^s11.87]
 
 The Islam of Umaymah, and of ʿĀtikah's son Zuhayr, is likewise disputed, and Ibn Isḥāq denied it. Ibn Saʿd alone mentions Umaymah's, saying that the Prophet ﷺ granted her forty *wasqs* (a measure) from [[Khaybar]].[^s11.85]
 
@@ -114,21 +118,29 @@ The Islam of Umaymah, and of ʿĀtikah's son Zuhayr, is likewise disputed, and I
 - *Ṣaḥīḥ al-Bukhārī*
 - *Ṣaḥīḥ Muslim*
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
+- Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah* (Beirut, 1415/1995).
 
+[^bukh1360]: *Ṣaḥīḥ al-Bukhārī*, no. 1360.
+[^bukh3883]: *Ṣaḥīḥ al-Bukhārī*, no. 3883.
 [^bukh4018]: *Ṣaḥīḥ al-Bukhārī*, no. 4018.
+[^bukh4971]: *Ṣaḥīḥ al-Bukhārī*, no. 4971.
 [^musl1446]: *Ṣaḥīḥ Muslim*, no. 1446.
+[^i2.105]: *al-Iṣābah*, no. 1831 (2:105).
 [^s4.19]: *Subul al-Hudā*, 4:19.
 [^s4.21]: *Subul al-Hudā*, 4:21.
 [^s4.35]: *Subul al-Hudā*, 4:35.
-[^s4.217]: *Subul al-Hudā*, 4:217.
+[^s4.67]: *Subul al-Hudā*, 4:67, from Ibn Isḥāq.
 [^s4.69]: *Subul al-Hudā*, 4:69, from Ibn Isḥāq.
+[^s4.217]: *Subul al-Hudā*, 4:217.
 [^s4.222]: *Subul al-Hudā*, 4:222.
 [^s4.224]: *Subul al-Hudā*, 4:224.
-[^s11.135]: *Subul al-Hudā*, 11:135.
-[^s11.139]: *Subul al-Hudā*, 11:139.
 [^s11.82]: *Subul al-Hudā*, 11:82.
 [^s11.83]: *Subul al-Hudā*, 11:83.
 [^s11.84]: *Subul al-Hudā*, 11:84.
 [^s11.85]: *Subul al-Hudā*, 11:85.
 [^s11.86]: *Subul al-Hudā*, 11:86.
 [^s11.87]: *Subul al-Hudā*, 11:87.
+[^s11.90]: *Subul al-Hudā*, 11:90.
+[^s11.92]: *Subul al-Hudā*, 11:92.
+[^s11.135]: *Subul al-Hudā*, 11:135.
+[^s11.139]: *Subul al-Hudā*, 11:139.
