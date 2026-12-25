@@ -43,7 +43,7 @@ He said, "I believe in what you have brought; I am the messenger of my people be
 
 It is said that Ḍimām came in the year 5, as [[al-Wāqidī]] and others mention, and it is said that he came in the year 9.[^s6.355] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] regards al-Wāqidī's date as open to question and considers the year 9, which [[Ibn Hishām]] reports from Abū ʿUbaydah, more likely.[^i3.396]
 
-The report of Ibn ʿAbbās indicates that Ḍimām returned to his people before [[Fatḥ Makkah|the Conquest]], since [[Khālid b. al-Walīd]] ﵁ destroyed al-ʿUzzā in the days of the Conquest.[^s6.355] The author of *al-Hady* observes that the mention of the pilgrimage would place the visit after it was made obligatory, but considers this unlikely and the phrase apparently an insertion by one of the narrators.[^s6.355]
+In the view of the author of *al-Bidāyah*, the report of Ibn ʿAbbās indicates that Ḍimām returned to his people before [[Fatḥ Makkah|the Conquest]], since [[Khālid b. al-Walīd]] ﵁ destroyed al-ʿUzzā in the days of the Conquest.[^s6.355] The author of *al-Hady* observes that the mention of the pilgrimage would place the visit after it was made obligatory, but considers this unlikely and the phrase apparently an insertion by one of the narrators.[^s6.355]
 
 ### Identity
 
