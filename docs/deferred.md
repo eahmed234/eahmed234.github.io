@@ -3951,3 +3951,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S2.454.11 — «أتستحبون الله تعالى وتقدسونه» is likely «أتسبحون»; reading taken: the note says only "sanctify Him"
 ## Islām ʿUmar b. al-Khaṭṭāb
 - 2026-12-25 · rewrite · S2.371.07 — the print calls ʿUmar's brother-in-law Saʿīd b. Zayd b. «عمر», elsewhere b. ʿAmr; reading taken: "Saʿīd b. Zayd", no grandfather given
+
+## al-Idhn bi-al-Qitāl
+- 2026-12-25 · ledger · S4.5.14 — the print has «وعن ابن مالك الأشجعي، عن أبيه» among the narrators of "I have been commanded to fight the people", perhaps «أبي مالك»; reading taken: "Ibn Mālik al-Ashjaʿī", as printed
