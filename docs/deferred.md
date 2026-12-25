@@ -4205,3 +4205,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.445.01 — «وكان اسمه عبد الله بن عماد» follows the heading naming al-ʿAlāʾ; reading taken: the name is al-Ḥaḍramī's (the father), as the next sentence calls the father ʿAbdullāh al-Ḥaḍramī
 - 2026-12-25 · ledger · B8.351.02, B10.149.02 — the post ʿUmar moved him to is «البصرة» on one page, «الكوفة» on the other; reading taken: each as printed
 - 2026-12-25 · ledger · B9.053.01 — «رمي في جنازته» is an unclear expression; reading taken: the passage is al-ʿAlāʾ's death and burial, as he is named on the page as the man buried
+- 2026-12-25 · fix · B 9:51 — ledger has no entry for al-Bayhaqī's remark that the report of Anas through Ibn ʿAwn is *mursal* (broken between Ibn ʿAwn and Anas); reading taken: the note calls it a report with a broken chain

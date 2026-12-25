@@ -52,7 +52,7 @@ The Prophet ﷺ also sent al-ʿAlāʾ to the people of ʿUmān, after they had a
 
 ## Narration
 
-He narrated from the Prophet ﷺ, and among the Companions al-Sāʾib b. Yazīd and Abū Hurayrah narrated from him.[^i4.445] Three ḥadīths are counted to him from the Prophet ﷺ.[^b8.351] One of them, transmitted by al-Sāʾib, is that an emigrant (*muhājir*) may stay three days in Makkah after returning from [[Minā]].[^bukh3933][^musl1352] The editor of *Ṣaḥīḥ Muslim* explains that those who had emigrated from Makkah before the Conquest were forbidden to settle there again, and were then permitted to stay three days after completing a pilgrimage or other business.[^musl1352b] Another, related by a son of al-ʿAlāʾ, is that his father wrote to the Prophet ﷺ and began the letter with his own name.[^b8.352]
+He narrated from the Prophet ﷺ, and among the Companions al-Sāʾib b. Yazīd and Abū Hurayrah narrated from him.[^i4.445] Three ḥadīths are counted to him from the Prophet ﷺ.[^b8.351] One of them, transmitted by al-Sāʾib, is that an emigrant (*muhājir*) may stay three days in Makkah after completing the rites of the pilgrimage.[^bukh3933][^musl1352] The editor of *Ṣaḥīḥ Muslim* explains that those who had emigrated from Makkah before the Conquest were forbidden to settle there again, and were then permitted to stay three days after completing a pilgrimage or other business.[^musl1352b] Another, related by a son of al-ʿAlāʾ, is that his father wrote to the Prophet ﷺ and began the letter with his own name.[^b8.352]
 
 ## Under Abū Bakr
 
@@ -70,7 +70,7 @@ Al-ʿAlāʾ vied with [[Saʿd b. Abī Waqqāṣ]] ﵁ and wished to do in Fāris
 
 It used to be said that his supplication was answered and that he waded into the sea by words he spoke, something well known in the books of the conquests.[^i4.445] In [[Ibn Kathīr]]'s judgement he was one of the leading Companions, of the scholars and worshippers whose supplication was answered.[^b9.477] Several wonders (*karāmāt*) are narrated of him: that his army marched on the surface of the sea, that rain fell in answer to his prayer when they needed water, and that no trace of him was found after his burial, as he had asked of Allāh.[^b8.351]
 
-In a report from [[Anas b. Mālik]] ﵁, ʿUmar put al-ʿAlāʾ in command of an army. When thirst overcame the men and their mounts on a Friday, he prayed two *rakʿahs* and raised his hand to the sky, and rain poured down before he had lowered it. The enemy had crossed an inlet to an island. He called on Allāh at the inlet and told the army to cross in His name, and the water did not wet the hooves of their mounts; they fell upon the enemy unawares, killing and taking captives.[^b9.052]
+In a report with a broken chain from [[Anas b. Mālik]] ﵁, ʿUmar put al-ʿAlāʾ in command of an army. When thirst overcame the men and their mounts on a Friday, he prayed two *rakʿahs* and raised his hand to the sky, and rain poured down before he had lowered it. The enemy had crossed an inlet to an island. He called on Allāh at the inlet and told the army to cross in His name, and the water did not wet the hooves of their mounts; they fell upon the enemy unawares, killing and taking captives.[^b9.052]
 
 ## Death
 
@@ -114,8 +114,8 @@ It has been said that al-ʿAlāʾ b. Sabuʿ, a man counted as a Companion, is th
 [^b8.350]: *al-Bidāyah*, 8:350.
 [^b8.351]: *al-Bidāyah*, 8:351, partly from al-Bayhaqī and others.
 [^b8.352]: *al-Bidāyah*, 8:352, from Aḥmad and Ibn Mājah.
-[^b9.052]: *al-Bidāyah*, 9:52, from Ibn Abī al-Dunyā and al-Bayhaqī.
-[^b9.053]: *al-Bidāyah*, 9:53, from Ibn Abī al-Dunyā and al-Bayhaqī.
+[^b9.052]: *al-Bidāyah*, 9:52, from al-Bayhaqī.
+[^b9.053]: *al-Bidāyah*, 9:53, from al-Bayhaqī.
 [^b9.475]: *al-Bidāyah*, 9:475.
 [^b9.476]: *al-Bidāyah*, 9:476.
 [^b9.477]: *al-Bidāyah*, 9:477.
