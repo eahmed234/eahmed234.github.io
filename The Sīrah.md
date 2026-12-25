@@ -387,7 +387,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ḥakīm b. Ḥizām]] ﵁ — chief of Quraysh, nephew of Khadījah ﵂[^i2.97], born inside the Kaʿbah[^musl1532]
 - [[ʿAbdullāh b. al-Zibaʿrā]] ﵁ — poet of Quraysh, harsh against the Muslims, who accepted Islam at the Conquest[^i4.76]
 - [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ]] ﵁ — entry in preparation
-- [[Jubayr b. Muṭʿim]] ﵁ — entry in preparation
+- [[Jubayr b. Muṭʿim]] ﵁ — genealogist of Quraysh who heard al-Ṭūr when he came about the captives of Badr
 
 ### Of the Jews of Madīnah
 - [[ʿAbdullāh b. Salām]] ﵁ — scholar of the People of the Book who became Muslim in Madīnah[^s3.379]

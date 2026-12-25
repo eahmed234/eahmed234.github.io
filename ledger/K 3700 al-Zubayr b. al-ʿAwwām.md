@@ -2,7 +2,7 @@
 
 - pages read: K 3700 (5:15–18), 3906 (5:60–61), 4280 (5:146–147); M 1780
 - taḥqīq: none ledgered
-- feeds: al-Zubayr b. al-ʿAwwām
+- feeds: al-Zubayr b. al-ʿAwwām, Jubayr b. Muṭʿim
 - skipped: chains; the rest of each report, which is not about him
 - unsettled: none
 

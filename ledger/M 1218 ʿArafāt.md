@@ -2,7 +2,7 @@
 
 - pages read: M 1218 (Jābir's report, with its further chains and the editor's notes printed after it). Also read and not entered: M 1297 and K 3, 1739, 1742, 4403 (with 4402), 6043, 6166, 6785, 6868, 7077, 7079 (see `review/ʿArafāt.sahihayn.md`).
 - taḥqīq: Muslim's printed commentary is entered where it says where a place is or who stood there (M1218.73, .74, .76, .77, .78); each is tier `taḥqīq`.
-- feeds: ʿArafāt
+- feeds: ʿArafāt, Jubayr b. Muṭʿim
 - skipped: chains of narrators; the parts of M 1218 before the Day of Tarwiyah and after the arrival at al-Muzdalifah; the editor's lexical notes.
 - unsettled: none. The print has «دماؤكم وأموالم» and «بالممعروف»; the English follows the sense and the snippet keeps the print.
 - note: ids shared with `K 171 Ḥajjat al-Wadāʿ.md` carry the same snippets; .76–.78 are new here.
