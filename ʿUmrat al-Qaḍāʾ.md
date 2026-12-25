@@ -26,7 +26,7 @@ primary_source: "*Subul al-Hudā*, 5:189–199; *Ṣaḥīḥ al-Bukhārī*, nos
 # ʿUmrat al-Qaḍāʾ (عمرة القضاء)
 *The ʿumrah the Prophet ﷺ made in Dhū al-Qaʿdah of the year 7, the month in which the idolaters had barred him from the House*[^bukh4251][^s5.189]
 
-ʿUmrat al-Qaḍāʾ is the ʿumrah the Messenger of Allāh ﷺ made in Dhū al-Qaʿdah of the year 7, the month in which the idolaters had barred him from the House.[^bukh4251][^s5.189] The Muslims entered [[Makkah al-Mukarramah|Makkah]] on the terms of the settlement made with its people: a stay of three days, with no weapons carried in except the sword in its scabbard.[^s5.189][^bukh4251] It has four names, *al-qaḍāʾ*, *al-qaḍiyyah*, *al-qiṣāṣ* and *al-ṣulḥ*.[^s5.196]
+ʿUmrat al-Qaḍāʾ is the ʿumrah the Messenger of Allāh ﷺ made in Dhū al-Qaʿdah of the year 7, the month in which the idolaters had barred him from the House.[^bukh4251][^s5.189] The Muslims entered [[Makkah al-Mukarramah|Makkah]] on the terms of the settlement made with its people: a stay of three days, with no weapons carried in except the sword in its scabbard.[^bukh4251] It has four names, *al-qaḍāʾ*, *al-qaḍiyyah*, *al-qiṣāṣ* and *al-ṣulḥ*.[^s5.196]
 
 ## The summons
 
@@ -56,7 +56,7 @@ At Marr al-Ẓahrān word reached the Companions that Quraysh were saying they c
 
 ## Entering Makkah
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] says the Prophet ﷺ came to Makkah on the morning of the fourth of "Dhū al-Ḥijjah", as the page prints it.[^s5.191] When Mikraz brought Quraysh the news, some of the nobles of the idolaters could not bear to look at him, from rage, spite and envy.[^s5.191]
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] says the Prophet ﷺ came to Makkah on the morning of the fourth.[^s5.191] When Mikraz brought Quraysh the news, some of the nobles of the idolaters could not bear to look at him, from rage, spite and envy.[^s5.191]
 
 He ordered the *hady* ahead of him until it was halted at [[Dhū Ṭuwā]], and entered on his mount al-Qaṣwāʾ, his Companions around him with swords slung on their shoulders, making the *talbiyah*. At Dhū Ṭuwā he halted on his mount, with the Muslims around him, and then entered by the pass that brings one out over al-Ḥajūn.[^s5.191][^s5.199]
 
@@ -86,7 +86,7 @@ At noon on the fourth day, [[Suhayl b. ʿAmr]] and Ḥuwayṭib b. ʿAbd al-ʿUz
 
 He had not lodged in a house: a leather tent was pitched for him at al-Abṭaḥ, and he was there until he left, never entering under the roof of any of its houses.[^s5.194][^s5.198] Saʿd ﵁ grew angry at the harshness of their speech and told Suhayl: "You lie, may you have no mother! It is not your land nor your father's land. By Allāh, he will not leave it except willingly and content." The Messenger of Allāh ﷺ smiled and said: «Saʿd, do not hurt a people who have visited us in our camp», and the two men fell silent towards Saʿd.[^s5.194]
 
-When the term had passed, they came to ʿAlī ﵁ and said, "Tell your companion to leave us, for the term has passed."[^bukh4251][^s5.194] ʿAlī told him, and the Prophet ﷺ ordered [[Abū Rāfiʿ]] ﵁ to set out, saying: «Let none of the Muslims spend the evening in it.» He rode until he alighted at Sarif, and left Abū Rāfiʿ behind to bring his wife [[Maymūnah bint al-Ḥārith]] ﵂ when evening came; Abū Rāfiʿ stayed until evening and then went out with her and those with her, and she met hardship from the fools of Makkah. The account of his marriage to her is given in her biography.[^s5.194][^s5.199] In Muslim's version, on the third day they said to ʿAlī: "This is the last day of your companion's term; tell him to leave" — ʿAlī told him of it, and the Prophet ﷺ said «Yes» and left;[^musl1783] the commentary printed with it notes that this exchange belongs to the year after the treaty, that of this ʿumrah.[^musl1783b]
+When the term had passed, they came to ʿAlī ﵁ and said, "Tell your companion to leave us, for the term has passed."[^bukh4251][^s5.194] ʿAlī told him, and the Prophet ﷺ ordered [[Abū Rāfiʿ]] ﵁ to set out, saying: «Let none of the Muslims spend the evening in it.» He rode until he alighted at Sarif, and left Abū Rāfiʿ behind to bring his wife [[Maymūnah bint al-Ḥārith]] ﵂ when evening came; Abū Rāfiʿ stayed until evening and then went out with her and those with her, and she met hardship from the fools of Makkah. The account of his marriage to her is given in her biography.[^s5.194] In Muslim's version, on the third day they said to ʿAlī: "This is the last day of your companion's term; tell him to leave" — ʿAlī told him of it, and the Prophet ﷺ said «Yes» and left;[^musl1783] the commentary printed with it notes that this exchange belongs to the year after the treaty, that of this ʿumrah.[^musl1783b]
 
 ## The daughter of Ḥamzah
 
