@@ -71,7 +71,7 @@ He ordered that they be expelled from Madīnah, and they went out after three. �
 
 ## The spoils
 
-The Messenger of Allāh ﷺ took three bows from their weapons — al-Katūm, which was broken at Uḥud, al-Rawḥāʾ and al-Bayḍāʾ — and two coats of mail, one called al-Ṣughdiyyah and another of *fiḍḍah*, three spears, and three swords: a Qalʿī sword, one called Battār, and another that is not named. Much weaponry and goldsmith's equipment was found in their dwellings. He took his *ṣafī* and the *khumus* and divided the four-fifths among his Companions; it was the first *khumus* after Badr. The one who took their property into his hand was Muḥammad b. Maslamah.[^s4.180]
+The Messenger of Allāh ﷺ took three bows from their weapons — al-Katūm, which was broken at Uḥud, al-Rawḥāʾ and al-Bayḍāʾ — and two coats of mail (one called al-Ṣughdiyyah, the other *fiḍḍah*), three spears, and three swords: a Qalʿī sword, one called Battār, and another that is not named. Much weaponry and goldsmith's equipment was found in their dwellings. He took his *ṣafī* and the *khumus* and divided the four-fifths among his Companions; it was the first *khumus* after Badr. The one who took their property into his hand was Muḥammad b. Maslamah.[^s4.180]
 
 ## The revelation about Ibn Ubayy and ʿUbādah
 

@@ -182,6 +182,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · backlog · S4.181.13 — «ولم يوافق على ذلك» after al-Ḥākim's statement: subject not named (al-Ṣāliḥī or the authority he quotes); reading taken: "this was not agreed to", no subject.
 - 2026-12-01 · backlog · S4.180.41 — «فخرجوا بعد ثلاث»: days or nights not stated; reading taken: "after three", as printed.
 - 2026-12-01 · backlog · S4.180.50 — «وأخرى فضة»: whether «فضة» names the second coat of mail or describes it; reading taken: "another of *fiḍḍah*", untranslated.
+- 2026-12-25 · fix · S4.180.50 — «وأخرى فضة» again (blind audit): "Fiḍḍah" as the coat's name, or "silver"; reading taken: "and another, *fiḍḍah*", which decides neither (replaces "another of *fiḍḍah*").
 
 ## Taḥwīl al-Qiblah
 
