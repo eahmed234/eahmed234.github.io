@@ -394,6 +394,10 @@ Abū Hurayrah: the Messenger of Allāh ﷺ did not give his family their fill of
 > لقد رأيت نبيكم صلى الله عليه وآله وسلم وما يجد من الدقل، ما يملأ به بطنه.
 al-Nuʿmān b. Bashīr: I saw your Prophet ﷺ when he did not find even poor dates enough to fill his belly.
 
+### M2978.01 · matn · via
+> لقد رأيت رسول الله صلى الله عليه وآله وسلم يظل اليوم يلتوي، ما يجد دقلا يملأ به بطنه.
+(al-Nuʿmān b. Bashīr) ʿUmar, speaking of the worldly goods people had gained, said: I saw the Messenger of Allāh ﷺ spend the day writhing, not finding even poor dates to fill his belly.
+
 ### K6458.01 · matn · plain
 > كان يأتي علينا الشهر ما نوقد فيه نارا، إنما هو التمر والماء إلا أن نؤتى باللحيم.
 ʿĀʾishah: a month would pass over us in which we lit no fire; it was only dates and water, unless we were brought a little meat.
