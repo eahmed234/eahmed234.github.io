@@ -29,7 +29,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:211–252; 8:387); Ṣaḥī�
 
 *The Muslims killed at the battle of Uḥud*
 
-The Shuhadāʾ Uḥud (martyrs of Uḥud) are the Muslims killed at [[Ghazwat Uḥud|the battle of Uḥud]], which the majority date to Shawwāl of the third year of the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^s4.242] Al-Barāʾ b. ʿĀzib puts the number killed at seventy, after the archers left the post the Prophet ﷺ had given them.[^bukh4043] [[Anas b. Mālik]] says that seventy of [[al-Anṣār|the Anṣār]] were killed that day, and Qatādah knew of no tribe of the Arabs with more martyrs than the Anṣār.[^bukh4078] The Prophet ﷺ declared himself a witness over them and had them buried where they fell, unwashed and in their blood.[^bukh1343][^s4.226]
+The Shuhadāʾ Uḥud (martyrs of Uḥud) are the Muslims killed at [[Ghazwat Uḥud|the battle of Uḥud]], which the majority date to Shawwāl of the third year of the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^s4.242] Al-Barāʾ b. ʿĀzib puts the number killed at seventy, after the archers left the post the Prophet ﷺ had given them.[^bukh4043] [[Anas b. Mālik]] says that seventy of [[al-Anṣār|the Anṣār]] were killed that day, and Qatādah knew of no tribe of the Arabs with more martyrs than the Anṣār.[^bukh4078] A report from [[Ubayy b. Kaʿb]] gives sixty-four of the Anṣār and six of the [[al-Muhājirūn|Muhājirūn]], Ḥamzah among them, as struck down that day.[^s4.223] The Prophet ﷺ declared himself a witness over them and had them buried where they fell, unwashed and in their blood.[^bukh1343][^s4.226]
 
 ## Those named among them
 
@@ -41,7 +41,7 @@ The Shuhadāʾ Uḥud (martyrs of Uḥud) are the Muslims killed at [[Ghazwat U�
 
 [[ʿAbdullāh b. ʿAmr b. Ḥarām]] ﵁, father of [[Jābir b. ʿAbdillāh|Jābir]], was according to his son the first of the Muslims to be killed.[^bukh1351][^s4.215] [[ʿAmr b. al-Jamūḥ]] ﵁, one of the chiefs of the Anṣār, was killed with his nephew; the Prophet ﷺ said that he saw him walking in Paradise with his leg sound.[^i4.506][^i4.508] [[Ḥanẓalah b. Abī ʿĀmir]] ﵁ was struck down after getting the better of [[Abū Sufyān b. Ḥarb|Abū Sufyān]]. The Prophet ﷺ said that the angels were washing him, and his wife explained that he had gone out in a state of major ritual impurity on hearing the call to arms.[^i2.119]
 
-Others named are [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim]],[^i4.500] [[Mālik b. Sinān]], father of [[Abū Saʿīd al-Khudrī]],[^i5.538] and [[Khārijah b. Zayd]] with his son Saʿd ﵄.[^i3.44] [[Ḥusayl b. Jābir (al-Yamān)|Al-Yamān]] ﵁, father of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]], an old man, was killed by the swords of Muslims who did not recognise him; the Prophet ﷺ wished to pay his blood-money, and Ḥudhayfah gave it in charity to the Muslims.[^s4.211] [[Mukhayrīq]], of [[Banū al-Naḍīr]] (it is also said of [[Banū Qaynuqāʿ]]), who left his properties to the Prophet ﷺ, is said by [[al-Wāqidī]] to have accepted Islam and been martyred at Uḥud.[^i6.46]
+Others named are [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim]],[^i4.500] [[Mālik b. Sinān]], father of [[Abū Saʿīd al-Khudrī]],[^i5.538] and [[Khārijah b. Zayd]] with his son Saʿd ﵄.[^i2.498][^i3.44] [[Ḥusayl b. Jābir (al-Yamān)|Al-Yamān]] ﵁, father of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]], an old man, was killed by the swords of Muslims who did not recognise him; the Prophet ﷺ wished to pay his blood-money, and Ḥudhayfah gave it in charity to the Muslims.[^s4.211] [[Mukhayrīq]], of [[Banū al-Naḍīr]] (it is also said of [[Banū Qaynuqāʿ]], or of Banū al-Qiṭyawn), who left his properties to the Prophet ﷺ, is said by [[al-Wāqidī]] to have accepted Islam and been martyred at Uḥud.[^i6.46]
 
 ## Burial
 
@@ -57,7 +57,7 @@ On the way back to Madīnah the Prophet ﷺ broke to [[Ḥamnah bint Jaḥsh]] t
 
 ## Their standing with Allāh
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] reports that when they were struck down, Allāh placed their spirits inside green birds; they wished their brothers knew what He had done for them, and the verse "Do not think of those killed in the way of Allāh as dead" (3:169) came down.[^s4.251] The Prophet ﷺ told Jābir that Allāh had given his father life and spoken to him face to face; the father asked to be returned to fight again, was told that it was decreed that the dead do not return, and asked that word be taken to those he had left behind, whereupon the same verse came down.[^s4.251] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], asked about this verse, related an answer concerning all those killed in the way of Allāh: their souls are in green birds roaming Paradise, and they wish only to be returned to their bodies to be killed in His way again.[^musl1887]
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] reports from the Prophet ﷺ that when they were struck down, Allāh placed their spirits inside green birds; they wished their brothers knew what He had done for them, and the verse "Do not think of those killed in the way of Allāh as dead" (3:169) came down.[^s4.251] The Prophet ﷺ told Jābir that Allāh had given his father life and spoken to him face to face; the father asked to be returned to fight again, was told that it was decreed that the dead do not return, and asked that word be taken to those he had left behind, whereupon the same verse came down.[^s4.251] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], asked about this verse, said that they had asked the Prophet ﷺ about it, and that his answer concerned all those killed in the way of Allāh: their souls are in green birds roaming Paradise, and they wish only to be returned to their bodies to be killed in His way again.[^musl1887][^s4.252]
 
 ## The Prophet's ﷺ prayer over them
 
@@ -98,6 +98,7 @@ The angels washed Ḥamzah and Ḥanẓalah, and the scholars differed whether a
 [^i2.119]: *al-Iṣābah*, 2:119, from Ibn Isḥāq and al-Sarrāj.
 [^i4.500]: *al-Iṣābah*, 4:500.
 [^i5.538]: *al-Iṣābah*, 5:538.
+[^i2.498]: *al-Iṣābah*, no. 2901 (2:498).
 [^i3.44]: *al-Iṣābah*, 3:44.
 [^s4.211]: *Subul al-Hudā*, 4:211.
 [^i6.46]: *al-Iṣābah*, no. 7867 (6:46).
@@ -114,5 +115,5 @@ The angels washed Ḥamzah and Ḥanẓalah, and the scholars differed whether a
 [^bukh4085]: *Ṣaḥīḥ al-Bukhārī*, no. 4085.
 [^s4.248]: *Subul al-Hudā*, 4:248.
 [^musl2296b]: *Ṣaḥīḥ Muslim*, no. 2296, editor's note (taḥqīq).
-[^s4.252]: *Subul al-Hudā*, 4:252, from Abū Hurayrah in ʿUmar b. Shabbah.
+[^s4.252]: *Subul al-Hudā*, 4:252; the visits to the graves from Abū Hurayrah in ʿUmar b. Shabbah.
 [^s4.244]: *Subul al-Hudā*, 4:244.
