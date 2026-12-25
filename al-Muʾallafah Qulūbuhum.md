@@ -26,6 +26,8 @@ The Prophet ﷺ delayed dividing the captives of [[Banū Hawāzin|Hawāzin]] whi
 
 [[Abū Sufyān b. Ḥarb]], [[Ṣafwān b. Umayyah]], [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] received a hundred camels each. ʿAbbās b. Mirdās was given less, and complained in verse, asking why his booty was set between ʿUyaynah and al-Aqraʿ; the Prophet ﷺ then made his share up to a hundred. In another report ʿAlqamah b. ʿUlāthah also received a hundred.[^musl1060] ʿAbbās is also reported to have been given four camels, which displeased him.[^s5.398] When the Prophet ﷺ heard his verses he said, "Cut off his tongue from me", meaning that he should be silenced with a gift of sheep.[^s5.399]
 
+The Prophet ﷺ also divided gold still in its soil, which [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ sent from al-Yaman, among four men: al-Aqraʿ, ʿUyaynah, ʿAlqamah b. ʿUlāthah and Zayd al-Khayr al-Ṭāʾī. When Quraysh were angry that he gave to the chiefs of Najd and left them, he said that he had done so to win their hearts. In another version the four are ʿUyaynah, al-Aqraʿ, Zayd al-Khayl and either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^musl1064]
+
 ## Why they were given
 
 The Prophet ﷺ said that he gave to [[Quraysh]] to win their hearts, because they had only recently left the Jāhiliyyah.[^bukh3146] When a Companion asked why [[ʿUyaynah b. Ḥiṣn|ʿUyaynah]] and al-Aqraʿ had been given a hundred and Juʿayl b. Surāqah nothing, he answered that Juʿayl was better than an earthful of men like them, but that he had sought to win their hearts so that they might accept Islam, and had entrusted Juʿayl to his Islam. The questioner is named as [[Saʿd b. Abī Waqqāṣ]].[^s5.401] He also said that he gave to one man while another was dearer to him, for fear that the first be thrown into the Fire on his face.[^bukh1478]
@@ -56,7 +58,7 @@ The following are listed among them, with the gift where it is recorded.[^s5.396
 | Ḥarmalah b. Hawdhah | |
 | [[Ḥakīm b. Ḥizām]] | a hundred, then another hundred |
 | Ḥakīm b. Ṭulayq b. Sufyān | |
-| Ḥuwayṭib b. ʿAbd al-ʿUzzā | a hundred |
+| [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]] | a hundred |
 | Khālid b. Asīd b. Abī al-ʿĪṣ | |
 | Khālid b. Qays al-Sahmī | |
 | Khālid b. Hawdhah | |
@@ -85,7 +87,7 @@ The following are listed among them, with the gift where it is recorded.[^s5.396
 | ʿAmr b. Baʿkak, Abū al-Sanābil | |
 | ʿAmr b. Mirdās, brother of al-ʿAbbās | |
 | ʿUmayr b. Wadaqah | |
-| ʿUmayr b. Wahb al-Jumaḥī | fifty |
+| [[ʿUmayr b. Wahb]] al-Jumaḥī | fifty |
 | al-ʿAlāʾ b. Jāriyah al-Thaqafī | fifty; according to [[Ibn Isḥāq]], a hundred |
 | [[ʿUyaynah b. Ḥiṣn]] al-Fazārī | a hundred |
 | Qays b. ʿAdī al-Sahmī | a hundred |
@@ -126,6 +128,7 @@ Anas's words on the Anṣār's complaint are tied in some reports to the propert
 [^bukh3146]: *Ṣaḥīḥ al-Bukhārī*, no. 3146.
 [^bukh4331]: *Ṣaḥīḥ al-Bukhārī*, no. 4331.
 [^bukh4332]: *Ṣaḥīḥ al-Bukhārī*, no. 4332.
+[^musl1064]: *Ṣaḥīḥ Muslim*, no. 1064.
 [^musl1059]: *Ṣaḥīḥ Muslim*, no. 1059, editor's note (taḥqīq).
 [^musl1060]: *Ṣaḥīḥ Muslim*, no. 1060.
 [^musl2313]: *Ṣaḥīḥ Muslim*, no. 2313.

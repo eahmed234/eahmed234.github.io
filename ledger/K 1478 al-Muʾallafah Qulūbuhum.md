@@ -1,6 +1,6 @@
 # al-Muʾallafah Qulūbuhum — Ṣaḥīḥ al-Bukhārī nos. 1478, 3145, 3146, 3147, 3778, 4331–4334; Ṣaḥīḥ Muslim no. 1060
 
-- pages read: K 1478, 3145, 3146, 3147, 3778, 4331, 4332, 4333, 4334; M 1060 (with the editor's notes). The other numbers of the Ṣaḥīḥayn pass were read and are listed in `review/al-Muʾallafah Qulūbuhum.sahihayn.md`.
+- pages read: K 1478, 3145, 3146, 3147, 3778, 4331, 4332, 4333, 4334; M 1060 (with the editor's notes); added after the blind audit: M 1064. The other numbers of the Ṣaḥīḥayn pass were read and are listed in `review/al-Muʾallafah Qulūbuhum.sahihayn.md`.
 - taḥqīq: M 1060 (one editor's note).
 - feeds: al-Muʾallafah Qulūbuhum
 - skipped: isnāds; in 1478 the glosses on Qurʾānic words that follow the report; in M 1060 two further lines of the poem. In 3147 and 4331–4334 the exchange with the Anṣār is kept as far as it bears on the gifts and those who received them.
@@ -80,6 +80,22 @@ Anas, on the day of Ḥunayn: he gave to the *ṭulaqāʾ* and the Muhājirūn a
 Anas: the Prophet ﷺ said to some of the Anṣār: "Quraysh have only recently left the Jāhiliyyah and suffered calamity, and I wished to make amends to them and win their hearts."
 
 ## The gifts (Muslim)
+
+### M1064.61 · matn · plain
+> فقسمها رسول الله صلى الله عليه وآله وسلم بين أربعة نفر: الأقرع بن حابس الحنظلي، وعيينة بن بدر الفزاري، وعلقمة بن علاثة العاشمري، ثم أحد بني كلاب، وزيد الخير الطائي
+Abū Saʿīd: the Messenger of Allāh ﷺ divided it (gold still in its soil that ʿAlī sent from al-Yaman) among four: al-Aqraʿ b. Ḥābis, ʿUyaynah b. Badr, ʿAlqamah b. ʿUlāthah and Zayd al-Khayr al-Ṭāʾī.
+
+### M1064.62 · matn · plain
+> فغضبت قريش. فقالوا: أتعطي صناديد نجد وتدعنا؟
+Quraysh were angry and said: "Do you give to the chiefs of Najd and leave us?"
+
+### M1064.63 · matn · plain
+> إني إنما فعلت ذلك لأتألفهم
+He said: "I have only done that to win their hearts."
+
+### M1064.64 · matn · khilāf
+> والرابع إما علقمة بن علاثة وإما عامر بن الطفيل
+(In another version:) the fourth is either ʿAlqamah b. ʿUlāthah or ʿĀmir b. al-Ṭufayl.
 
 ### M1060.01 · matn · plain
 > أعطى رسول الله صلى الله عليه وآله وسلم أبا سفيان بن حرب، وصفوان بن أمية، وعيينة بن حصن، والأقرع بن حابس، كل إنسان منهم، مائة من الإبل. وأعطى عباس بن مرداس دون ذلك
