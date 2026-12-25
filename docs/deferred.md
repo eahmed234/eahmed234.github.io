@@ -4420,3 +4420,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-ʿAbbās b. Mirdās
 - 2026-12-25 · verify · I3.513.48 — «أبو عبيدة» beside al-Khansāʾ is not identified on the page; reading taken: "Abū ʿUbaydah" as printed, not linked to Abū ʿUbaydah b. al-Jarrāḥ
 - 2026-12-25 · verify · S2.215.04, S6.346.06 — the Ḍamār account has him come to the Prophet ﷺ and accept Islam some time after al-Aḥzāb, *Subul* 6:346 has Sulaym, him among them, accept it on meeting the Prophet at Qudayd; reading taken: both given, neither preferred
+
+## ʿAbdullāh b. Abī Umayyah
+- 2026-12-25 · ledger · I4.11.11, I4.12.01 — the meeting with the Prophet ﷺ is at the edge of Makkah (Muṣʿab) or between al-Suqyā and al-ʿArj (al-Zubayr); reading taken: both, each as printed
+- 2026-12-25 · ledger · I4.11.13, I4.12.04 — the page does not mark where the reports of Ibn Isḥāq and al-Zubayr end; reading taken: the sentences that follow are kept inside each report
+- 2026-12-25 · ledger · I4.12.07 — «وهو غلط» may be Ibn al-Athīr's or Ibn Ḥajar's; reading taken: no speaker to be named for it
