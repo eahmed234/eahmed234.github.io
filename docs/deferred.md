@@ -3758,3 +3758,25 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · fix · S 3:353 (S3.353.06) — «فأحرقته»: the pronoun may be the man or the house; reading taken: the spark "burned him, or the house"
 - 2026-12-24 · verify · S3.358.03 — it is unclear whether «وكان اللفظ الذي ينادي به بلال» is still al-Ḥāfiẓ's words or the author's; reading taken: not attributed to Ibn Ḥajar, given as Saʿīd b. al-Musayyab's *mursal* report
 - 2026-12-24 · verify · S3.360.09 — the judgement that al-Suhaylī's reconciliation is strained may be al-Ḥāfiẓ's or the author's (the quotation is not closed in the print); reading taken: "has been judged strained", no judge named
+
+## Qiyām al-Nabī
+
+- 2026-12-24 · ledger · S8.275.03 — «بتيه» and (S8.275.04) «أن شاء» look like misprints for «بيته», «إن شاء»; reading taken: "his house", "if He wills"
+- 2026-12-24 · ledger · S8.276.07 — the matn names al-Ḥajjāj b. Ghaziyyah and al-Ḥajjāj b. ʿAmr al-Māzinī as if two, the editors give one man; reading taken: both names as printed
+- 2026-12-24 · ledger · S8.279.06 — «ابن مالك» may be a slip for another compiler; reading taken: as printed
+- 2026-12-24 · ledger · S8.279.07 — al-Anʿām stands twice in the list of surahs; reading taken: as printed, with Shuʿbah's doubt
+- 2026-12-24 · ledger · S8.284.01 — «عنه» follows a report of Ibn Masʿūd, but the Companion is not certain; reading taken: no Companion named
+- 2026-12-24 · ledger · S8.285.01 — the closing «أمثال الجبال» has no referent; reading taken: not to be used
+- 2026-12-24 · ledger · S8.291.02 — «فتوسدت عيبة أو فسطاطه» reads oddly; reading taken: as printed, the detail not to be used
+- 2026-12-24 · ledger · S8.291.06 — «وبينها وبينهما» does not say between which places the thirteen miles lie; reading taken: places not named
+- 2026-12-24 · ledger · S8.291.12 — who said «يا بني بت عندنا» is unclear; reading taken: no speaker named
+- 2026-12-24 · ledger · S8.292.03 — «في زاوية» has no clear sense; reading taken: not to be used
+- 2026-12-24 · ledger · S8.292.05 — «طلى شن» is evidently «إلى»; reading taken: "to a waterskin"
+- 2026-12-24 · ledger · S8.292.11 — the question and answer «الشجب … السبايا» give no sense; reading taken: not to be used
+- 2026-12-24 · ledger · S8.293.03 — «فصلى ما رأى أن عليه ركعتين» is unclear; reading taken: clause not rendered
+- 2026-12-24 · ledger · S8.296.11 — the person shifts in «فناداني ارجع: فرجع»; reading taken: as printed
+- 2026-12-24 · ledger · S8.299.09 — «ساكعا» may be a misprint, though the author glosses it; reading taken: as printed
+- 2026-12-24 · verify · S8.274.06 — the report is «عن شعبة … رضي الله تعالى عنه», a Companion's formula on a name that may be a misprint; reading taken: no narrator named
+- 2026-12-24 · verify · S8.279.02, S8.284.04 — «ليل التمام» / «ليلة التمام» is not glossed on the page (longest night, full-moon night or the whole night); reading taken: "the night of *al-tamām*"
+- 2026-12-25 · verify · M763.05, S8.288.12 — the Muslim page as printed has «ركعتين» five times before the *witr*, *Subul* 8:288 quoting Muslim has it six times; reading taken: five, as on the Muslim page
+- 2026-12-25 · fix · M 763, S 8:288 — the same five/six difference in the pairs of rakʿahs, on the audit's finding; reading taken: no number of pairs given ("pairs of rakʿahs one after another, then the *witr*"), replacing the "five" above
