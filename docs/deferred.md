@@ -366,6 +366,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-09 · verify · S8.470.12 — «وندفع من المزدلفة حتى تطلع الشمس» against S8.470.11 and S8.473.11 (Muzdalifah before sunrise); reading taken: the note gives only the ʿArafah half
 - 2026-12-09 · verify · S8.481.01–02 — «ونهى أن يبيت أحد بليالي منى» beside «رخص للرعاة أن يبيتوا عند منى» (apparent contradiction as printed); reading taken: only the herdsmen's permission, no place for the prohibition
 - 2026-12-09 · verify · S8.468.05–10 — where the Ibn Saʿd quotation ends; reading taken: only the sermon at Makkah attributed to him, the Thursday departure unattributed
+- 2026-12-25 · fix · K 1637 — ledger has no entry for ʿIkrimah's oath that the Prophet ﷺ was on a camel that day; reading taken: the note reports the oath, cited to Bukhārī 1637
 - 2026-12-09 · verify · S8.475.08 — the Minā address assigning places is not tied to the Day-of-Sacrifice address (Ibn Kathīr does not know when, S8.475.11); reading taken: an address at Minā, no "in this address"
 
 ## Wafāt al-Nabī
