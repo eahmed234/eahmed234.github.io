@@ -105,7 +105,7 @@ The jinn are variously said to have been seven or nine, of Naṣībīn or of Nī
 [^s2.441]: *Subul al-Hudā*, 2:441.
 [^s2.442]: *Subul al-Hudā*, 2:442.
 [^s2.443]: *Subul al-Hudā*, 2:443, from Ibn Isḥāq, Ibn Saʿd, al-Wāqidī, Abū Nuʿaym and others.
-[^s2.444]: *Subul al-Hudā*, 2:444, from Ibn Abī Shaybah, al-Ḥākim, al-Wāqidī, Abū Nuʿaym and others.
+[^s2.444]: *Subul al-Hudā*, 2:444, from al-Ḥākim, al-Wāqidī, Abū Nuʿaym and others.
 [^s2.448]: *Subul al-Hudā*, 2:448, from the two *Ṣaḥīḥ*s.
 [^s2.449]: *Subul al-Hudā*, 2:449.
 [^s2.451]: *Subul al-Hudā*, 2:451, from Ibn Isḥāq.
