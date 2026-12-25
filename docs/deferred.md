@@ -3784,3 +3784,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S9.62.07 — «استبرأ صفية بحفصة» (perhaps «بحيضة»); reading taken: istibrāʾ, the means not stated
 - 2026-12-25 · ledger · S9.62.12 — «ما أمره الله تعالى منه»; reading taken: the clause about what Allāh freed him from is not to be used
 - 2026-12-25 · ledger · S9.64.10 — «زيادة مفسرة للمعنى» (the sense suggests «مفسدة»); reading taken: "an addition", neither word used
+- 2026-12-25 · ledger · S9.66.05 — chain printed «… أبي عمر بن أبي سلمة عن عمر»; reading taken: no narrator named
+- 2026-12-25 · ledger · S9.66.06 — «تزوج البكر أقام عندها ثلاثا», against the next report; reading taken: as printed, not to be used
+- 2026-12-25 · ledger · S9.66.08 — «وإن شئت ثلاثة ثم ردت»; reading taken: the unclear clause left as "…"; wording to come from Muslim
+- 2026-12-25 · ledger · S9.67.09 — «وما يدخل على النبي»; reading taken: "the Prophet does not come in to me"
+- 2026-12-25 · ledger · S9.68.05 — «ولا يكون القسم لسبع منهن»; reading taken: the division was for eight, not seven
+- 2026-12-25 · ledger · S9.69.03 — «ورمت الصحفة بقهر» (the gharīb suggests «بفهر»); reading taken: the dish fell and split, no stone asserted
+- 2026-12-25 · ledger · S9.381.08 — «وكانت الخاصة غير العامة» (perhaps «تخبر»); reading taken: the close ones informed the generality
+- 2026-12-25 · ledger · S9.384.09 — the first explanation of «مكافئ» is disordered; reading taken: praise accepted in return for a kindness
+- 2026-12-25 · ledger · S9.384.12 — «بخير من رجل»; reading taken: "Well, (as) a man who …"
+- 2026-12-25 · ledger · S9.385.08 — «إني لا أسمع لله شأنا»; reading taken: the child's words are not to be rendered in a note
