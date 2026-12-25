@@ -3557,3 +3557,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.456.01 — Muslim's report of the spring of Tabūk is ascribed to Jābir; reading taken: as printed, to be settled from Muslim itself
 - 2026-12-24 · ledger · S9.459.02 — «أبو نعيم البزار»; reading taken: "Abū Nuʿaym (and) al-Bazzār"
 - 2026-12-24 · ledger · S9.459.08 — a sentence of the Ḥudaybiyah report is printed inside the gharīb; reading taken: part of the report
+- 2026-12-24 · ledger · S9.466.04 — «نضلة بن عمر والغفاري»; reading taken: Naḍlah b. ʿAmr al-Ghifārī (a misplaced space)
+- 2026-12-24 · ledger · S9.472.06 — «دلين بن سعيد»; reading taken: "Dulayn", as printed
+- 2026-12-24 · ledger · S9.473.07, S9.473.08 — the sentence about ʿUmar is garbled («فقال ابن عمر بن الخطاب»); reading taken: as far as the context carries, a note should not quote the exchange
+- 2026-12-24 · ledger · S9.476.01 — «علبة زيد»; reading taken: ʿUlbah b. Zayd
+- 2026-12-24 · ledger · S9.476.11 — «أن النبي ﷺ أجزره شاة»: who gave the ewe; reading taken: as printed, the Prophet ﷺ; a note should not say who gave it
+- 2026-12-24 · ledger · S9.481.05 — «يا حمزة» addressed to Anas; reading taken: the person asked is Anas
+- 2026-12-24 · ledger · S9.484.01 — «أبي الحسين» (al-Ghifārī and al-ʿAbdī); reading taken: as printed
+- 2026-12-24 · ledger · S9.486.03 — «قيل لأنس» in Abū Hurayrah's report; reading taken: as printed
