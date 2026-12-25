@@ -3467,3 +3467,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Subul al-Hudā war-Rashād
 - 2026-12-24 · fix · S 3:4, 9:3 — ledger has no entry for the two chapter headings behind the corrected contents sentences; reading taken: the note cites 3:3 and 3:4 for the Night Journey and Ascension, and says the ninth volume begins with transactions
+
+## Jibrīl
+- 2026-12-24 · verify · S5.329.08–10 — whether «يقال» in Muḥammad b. ʿUmar's account of Ḥārithah at Ḥunayn runs on to his passing Jibrīl; reading taken: the note keeps "It is said" on both sentences about it
