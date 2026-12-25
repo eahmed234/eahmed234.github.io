@@ -3705,3 +3705,42 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.246.12 — «غيبات الرجال» looks corrupt; reading taken: as printed
 - 2026-12-24 · ledger · S7.247.05 — the report of Anas on barley sawīq breaks off (blank in the originals); reading taken: nothing beyond «كنت أسقي»
 - 2026-12-24 · ledger · S7.247.10 — no collector is named after «روى»; reading taken: "It is reported"- 2026-12-24 · verify · S7.208.04 — «يكسر حر هذا برد هذا» is printed unvocalised and does not settle which breaks which; reading taken: the note says the one offset the other, heat against coolness
+
+## Aqḍiyat al-Nabī
+
+- 2026-12-24 · fix · S 9:219 n. 3 (taḥqīq) — ledger has no entry for the editors' remark that the chain of the camel report has an abandoned narrator; reading taken: the note states it, cited as taḥqīq
+- 2026-12-24 · ledger · S9.166.02 — «وروى البخاري عنه» follows Buraydah's report (the footnote cites Abū Bakrah); reading taken: "from him", narrator not to be named
+- 2026-12-24 · ledger · S9.168.05 — «أجعل بيني وبينك عمرا» reads ʿAmr, ʿUmar may be meant; reading taken: ʿAmr as printed
+- 2026-12-24 · ledger · S9.168.09 — «إسماعيل بن عباس», perhaps «ابن عياش»; reading taken: ʿAbbās as printed
+- 2026-12-24 · ledger · S9.172.05 — «الحوائج», likely «الجوائح»; reading taken: blight losses
+- 2026-12-24 · ledger · S9.175.09 — «فهو يخبر النظر» is garbled; reading taken: "has the choice"
+- 2026-12-24 · ledger · S9.178.08 — «الأهل», likely «الأعلى»; reading taken: left as *al-ahl*
+- 2026-12-24 · ledger · S9.179.10 — «زمن الإسفار», perhaps «الإثغار»; reading taken: left untranslated as *isfār*
+- 2026-12-24 · ledger · S9.180.01 — «لحق الطالب», likely «الجالب»; reading taken: left as *al-ṭālib*
+- 2026-12-24 · ledger · S9.180.04 — «لأحد», read as «لا حد»; reading taken: "no limit"
+- 2026-12-24 · ledger · S9.184.02 — «نكاح دلية», likely a misprint; reading taken: left untranslated as *dulyah*
+- 2026-12-24 · ledger · S9.184.08 — «وروى الإمام أحمد وعائشة», probably «عن عائشة»; reading taken: "Aḥmad's narration with ʿĀʾishah"
+- 2026-12-24 · ledger · S9.186.05 — «البخاري عن ابن عباس والدارقطني», order disturbed; reading taken: al-Bukhārī from Ibn ʿAbbās, and al-Dāraquṭnī
+- 2026-12-24 · ledger · S9.187.01 — «عن ابن عباس عن ابن عمر», perhaps «عن عمر»; reading taken: Ibn ʿUmar as printed
+- 2026-12-24 · ledger · S9.187.04 — «قال عقبة», speaker unclear; reading taken: "ʿUqbah said", as printed, not identified
+- 2026-12-24 · ledger · S9.189.02 — «وروى عنه», referent unclear; reading taken: "from him", narrator not to be named
+- 2026-12-24 · ledger · S9.190.03 — the page says *īlāʾ* does not occur from him ﷺ; reading taken: as printed; check the Ṣaḥīḥayn's reports of his *īlāʾ* before the note repeats it
+- 2026-12-24 · ledger · S9.196.11 — the heading of section 3 seems to run two headings together; reading taken: rendered as printed
+- 2026-12-24 · ledger · S9.197.04 — «ماغرا», evidently Māʿiz; reading taken: Māʿiz, the print noted
+- 2026-12-24 · ledger · S9.199.07 — «محمد بن عبد الرحمن بن توبان», perhaps «ثوبان»; reading taken: Tawbān as printed
+- 2026-12-24 · ledger · S9.202.05 — «فقال علي: وأقيموا الحدود» after the report's own words; reading taken: ʿAlī said it
+- 2026-12-24 · ledger · S9.202.07 — al-Nuʿmān's case does not say who was made lawful, and names no collector; reading taken: "her", unidentified
+- 2026-12-24 · ledger · S9.206.11 — «قالوا» who judge the ḥadīth of killing the thief unsound are not named; reading taken: "they have said"
+- 2026-12-24 · ledger · S9.209.02 — the words on the fourth drinking follow «قال» without naming the Prophet ﷺ; reading taken: not ascribed to him from this entry
+- 2026-12-24 · ledger · S9.210.01 — «لم يفت في الخمر حدا», perhaps «لم يقت»; reading taken: gave no ruling of a fixed *ḥadd*
+- 2026-12-24 · ledger · S9.211.07 — «عن أبي بكر», perhaps Abū Bakrah; reading taken: Abū Bakr as printed
+- 2026-12-24 · ledger · S9.211.09 — «ابن شريح خويلد بن عمرو», with no collector named; reading taken: as printed, no collector
+- 2026-12-24 · ledger · S9.212.01 — «الخبل الجراج», evidently «الجراح»; reading taken: a wound
+- 2026-12-24 · ledger · S9.213.08 — «ابن فحاض», apparently «ابن مخاض»; reading taken: male *ibn makhāḍ*, the print noted
+- 2026-12-24 · ledger · S9.215.04 — «روى البخاري عنه», antecedent unclear; reading taken: narrator not to be named
+- 2026-12-24 · ledger · S9.215.05 — «وقال علي: ألا نقتلها», possibly a slip for «وقيل»; reading taken: no speaker to be named
+- 2026-12-24 · ledger · S9.216.03 — «روى الإمام مالك عنه» and in .07 «قال: سمعت», speakers unclear; reading taken: neither named beyond the page
+- 2026-12-24 · ledger · S9.219.06 — «وإلا قسمته», evidently «قسمه» (his oath); reading taken: "or else his oath", the print noted
+- 2026-12-24 · rewrite · S9.190.03 — the page's denial of *īlāʾ* from him ﷺ was not checked against the Ṣaḥīḥayn (no *īlāʾ* report is in the ledgers); reading taken: the note says nothing of *īlāʾ*
+- 2026-12-24 · ledger · S9.221.13 — «لم يرد أهلها البنيان», the negative is unclear; reading taken: the clause on the owners' wish left out of any note
+- 2026-12-24 · verify · S9.218.09 — «فقال الآخر: لا أبالي وتورع الآخر عن اليمين» does not say clearly who says and who refrains; reading taken: "one of them refrained from the oath"
