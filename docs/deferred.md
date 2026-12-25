@@ -4497,3 +4497,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥamnah bint Jaḥsh
 - 2026-12-25 · rewrite · S3.225.02 — «وهاجر جميع بني جحش بنسائهم» does not name Ḥamnah; reading taken: her emigration is not stated and the old `muhajir` tag is dropped
 - 2026-12-25 · ledger · I8.89.05 — whether «وهي والدة محمد بن طلحة» is still Ibn Saʿd's is not marked; reading taken: only the Khaybar allotment is attributed to him
+
+## Sūrat al-Rūm
+- 2026-12-25 · rewrite · S2.427.05 — the print has «فكفله ابنة عبد الله», the next sentences speak of ʿAbdullāh b. Abī Bakr; reading taken: "ʿAbdullāh stood surety for him", no further name at that point
+- 2026-12-25 · rewrite · S2.427.02 — who says «أنا حبك» is not stated; reading taken: "a wager followed", no proposer named
+- 2026-12-25 · verify · S 2:426 — the pages place the opening's coming down while the news had reached the Prophet ﷺ at Makkah, but do not call the whole sūrah Makkan; reading taken: the body and `period` speak only of the opening, the `makki` tag is kept
+- 2026-12-25 · verify · S8.123.07 — two chains are run together in print; reading taken: "in Aḥmad, in one version from a man of the Companions"
