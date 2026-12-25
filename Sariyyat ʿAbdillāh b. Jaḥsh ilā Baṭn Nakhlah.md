@@ -53,7 +53,7 @@ The Muslims took the caravan. ʿAbdullāh b. Jaḥsh set aside a fifth of the bo
 
 Quraysh said that Muḥammad and his companions had made the sacred month lawful, shed blood in it, taken property in it and taken men captive in it. The Jews, taking an omen from the event against the Messenger of Allāh ﷺ, said of ʿAmr b. al-Ḥaḍramī, killed by Wāqid b. ʿAbdillāh: "ʿAmr — the war has flourished; al-Ḥaḍramī — the war has come; Wāqid — the war has been ignited." Allāh made that against them, not for them.[^s6.18]
 
-When the people talked much about it, Allāh sent down: "They ask you about the sacred month, fighting in it. Say: fighting in it is a great thing, but turning away from the path of Allāh, disbelief in Him and the Sacred Mosque, and expelling its people from it are greater with Allāh; and *fitnah* is greater than killing" ([[Sūrat al-Baqarah]] 2:217). That is: if they had killed in the sacred month, their enemies had turned them away from the path of Allāh, together with disbelief in Him, and from the Sacred Mosque, and had expelled them from it when they were its people, which is greater with Allāh than the killing of those they had killed; and they used to put the Muslim to trial in his religion until they turned him back to disbelief after his faith, which is greater than killing.[^s6.18] When the Qurʾān came down about this and Allāh relieved the Muslims of their apprehension, the Messenger of Allāh ﷺ took the booty, or its fifth, and the two captives.[^s6.18]
+When the people talked much about it, Allāh sent down: "They ask you about the sacred month, fighting in it. Say: fighting in it is a great thing, but turning away from the path of Allāh — with disbelief in Him — and from the Sacred Mosque, and expelling its people from it, are greater with Allāh; and *fitnah* is greater than killing" ([[Sūrat al-Baqarah]] 2:217). That is: if they had killed in the sacred month, their enemies had turned them away from the path of Allāh, together with disbelief in Him, and from the Sacred Mosque, and had expelled them from it when they were its people, which is greater with Allāh than the killing of those they had killed; and they used to put the Muslim to trial in his religion until they turned him back to disbelief after his faith, which is greater than killing.[^s6.18] When the Qurʾān came down about this and Allāh relieved the Muslims of their apprehension, the Messenger of Allāh ﷺ took the booty, or its fifth, and the two captives.[^s6.18]
 
 ## The captives and the verse of hope
 
@@ -74,7 +74,7 @@ Some say they brought the booty in full, rather than setting aside a fifth.[^s6.
 1. *Subul al-Hudā war-Rashād*, vol. 6, pp. 16–20 (chapter 8).
 2. *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, vol. 2, p. 95 (no. 1793); vol. 4, pp. 31–32 (no. 4601); vol. 6, p. 465 (no. 9117).
 
-[^s6.16]: *Subul al-Hudā*, 6:16; the roster from Ibn Isḥāq and Abū ʿUmar; the first commander from a report of Saʿd b. Abī Waqqāṣ (in the preceding chapter, on a different expedition).
+[^s6.16]: *Subul al-Hudā*, 6:16; the roster from Ibn Isḥāq and Abū ʿUmar; the first commander from a report of Saʿd b. Abī Waqqāṣ (in the preceding chapter).
 [^s6.17]: *Subul al-Hudā*, 6:17; the banner report from al-Ṭabarānī, with a good chain, from Zirr b. Ḥubaysh.
 [^s6.18]: *Subul al-Hudā*, 6:18; the fifth from al-Ṭabarānī, with a good chain, from Zirr; the explanation of the verse (“That is…”) is the author's own.
 [^s6.19]: *Subul al-Hudā*, 6:19; the name Commander of the Believers from Ibn Saʿd and al-Quṭb; the verdict on the first commander from Abū Nuʿaym.
