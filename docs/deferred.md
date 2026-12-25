@@ -3487,3 +3487,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S11.339.01 / B9.429.01 — appointment over Ṣanʿāʾ after Shahr was killed, against his return to Madīnah when al-Aswad took Ṣanʿāʾ; reading taken: both reported, the first as "also reported"
 - 2026-12-24 · verify · I7.114.08 — Ibn ʿAbd al-Barr's «هذه القصة لا تثبت» may cover the whole Abū Rāfiʿ story or only the lashing by ʿAmr b. Saʿīd; reading taken: the note says he judged "this story" not established, after the first account
 - 2026-12-24 · fix · B 8:322, 9:653 — the dates of Marj al-Ṣuffar (14) and Ajnādayn (12) are given on 8:322 for Abān's death, and 9:653 narrates a fighting at Ajnādayn in a later year's events; reading taken: the note gives 13 or 14 for Marj al-Ṣuffar and says Ajnādayn "is dated" to 12
+
+## Umm al-Faḍl
+- 2026-12-24 · ledger · I8.450.06 — Asmāʾ and Salmā, daughters of ʿUmays, are called her sisters «من أبيهما», while I8.450.10 calls Asmāʾ her full sister; reading taken: the note calls them sisters without saying on which side
+- 2026-12-24 · ledger · S11.83.31 — Tammām is a son of al-ʿAbbās by a Greek woman, while I8.450.04 calls him Umm al-Faḍl's son; reading taken: both reported as a dispute, and the frontmatter's children list him with the other parentage beside him
