@@ -18,7 +18,7 @@ Anas b. Mālik, describing the Prophet ﷺ: he was of medium stature among peopl
 
 ### K3547.03 · matn · via
 > وليس في رأسه ولحيته عشرون شعرة بيضاء قال ربيعة فرأيت شعرا من شعره فإذا هو أحمر فسألت فقيل احمر من الطيب
-(Anas:) There were not twenty white hairs on his head and beard. Rabīʿah said: "I saw one of his hairs and it was red; I asked, and it was said: it turned red from perfume."
+(Anas:) There were not twenty white hairs on his head and beard. Rabīʿah said: "I saw some of his hair and it was red; I asked, and it was said: it turned red from perfume."
 
 ### K3548.01 · matn · via
 > كان رسول الله صلى الله عليه وآله وسلم ليس بالطويل البائن ولا بالقصير ولا بالأبيض الأمهق وليس بالآدم
