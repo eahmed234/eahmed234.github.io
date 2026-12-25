@@ -3660,3 +3660,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.162.01 — the gloss on «أهضبوا» runs into «اقتادوا», and the report itself glosses it «تكلموا»; reading taken: the report's gloss
 - 2026-12-24 · ledger · M452.01 — Muslim no. 452 has «الأخريين من العصر» on half the standing where the sense calls for the last two of ẓuhr; reading taken: kept as printed (a note should not give a figure for the last two of ẓuhr from this wording; M452.03 gives one)
 - 2026-12-24 · verify · M486.01 — «وهو في المسجد» may mean in prostration or at his place of prayer; reading taken: neither is said, only that her hand fell on the soles of his upright feet
+
+## Ṣawm al-Nabī
+- 2026-12-24 · ledger · S8.411.03 — «لما تحت وترضى» looks like a slip for «تحب»; reading taken: "what You love", and a note should not quote the word
+- 2026-12-24 · ledger · S8.412.04 — «ما صمنا … أكثر مما صمنا» can be read as a negation or a relative, with opposite senses; reading taken: no statement of which month length was more frequent
+- 2026-12-24 · ledger · S8.415.07 — «ثلاث ثمرات» may be «تمرات»; reading taken: "three fruits", as printed
+- 2026-12-24 · ledger · S8.415.08 — the sequence of «وجئته بقدح» is unclear; reading taken: as printed
+- 2026-12-24 · ledger · S8.417.01 — it is unclear which narrator says «دخلت»; reading taken: neither speaker named
+- 2026-12-24 · ledger · S8.418.06 — the words «بلال رده» are unclear; reading taken: left out of the English
+- 2026-12-24 · ledger · S8.423.06 — the print has «عن عمر» where the takhrīj gives Ibn ʿUmar; reading taken: ʿUmar is not named
+- 2026-12-24 · ledger · S8.428.04 — the words before the ʿAbd al-Razzāq chain («وقال:») have no clear speaker; reading taken: no speaker named
