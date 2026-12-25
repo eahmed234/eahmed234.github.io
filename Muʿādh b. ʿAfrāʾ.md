@@ -58,7 +58,7 @@ He has a report from the Prophet ﷺ in the *Sunan* of al-Nasāʾī and other wo
 
 ## Differences in the reports
 
-**The first meeting.** In Jarīr b. Ḥāzim's report from Ibn Isḥāq, Muʿādh takes the place of ʿUqbah b. ʿĀmir among the first group of Anṣār to meet the Prophet ﷺ. [[Mūsā b. ʿUqbah]], from al-Zuhrī from ʿUrwah, says that they were eight and names Muʿādh among them.[^s3.195]
+**The first meeting.** In Jarīr b. Abī Ḥāzim's report from Ibn Isḥāq, Muʿādh takes the place of ʿUqbah b. ʿĀmir among the first group of Anṣār to meet the Prophet ﷺ. [[Mūsā b. ʿUqbah]], from al-Zuhrī from ʿUrwah, says that they were eight and names Muʿādh among them.[^s3.195]
 
 **Who struck Abū Jahl.** Other reports in the Ṣaḥīḥ name the two who struck him as the two sons of ʿAfrāʾ,[^bukh3963][^bukh3988] and these are identified as Muʿādh and Muʿawwidh. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges this sounder than Muʿādh b. ʿAfrāʾ's own account above, and also holds that that account and the similar one of Muʿādh b. ʿAmr can be reconciled, since each of them struck him.[^i6.113] Ibn Isḥāq has Muʿawwidh as the son of ʿAfrāʾ where the Ṣaḥīḥ has Muʿādh; Ibn Ḥajar allows that Muʿādh b. ʿAfrāʾ also attacked Abū Jahl, so that all the statements agree.[^s4.87]
 
