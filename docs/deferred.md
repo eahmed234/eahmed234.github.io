@@ -3752,3 +3752,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S7.382.03 — no 39th name; the list has «بريرة», the verse «بريدة»; reading taken: Barīrah, as in the list
 - 2026-12-25 · ledger · S7.421.04 — «فيرجئ الضيف», evidently «الضعيف»; reading taken: the weak
 - 2026-12-25 · ledger · S7.423.03 — «اللهم منايانا بها حتى تخرجنا منها» is elliptical; reading taken: a plea not to die in Makkah, as the following sentence says
+- 2026-12-25 · ledger · S8.236.09 — «يريد التي رواها» has no clear referent; reading taken: left out of the English
+- 2026-12-25 · ledger · S8.237.04 — the print names both Yaʿlā b. Murrah and Yaʿlā b. Umayyah; reading taken: both as printed
+- 2026-12-25 · ledger · S8.238.01 — «واستغربه» is singular after Aḥmad and Abū Dāwūd; reading taken: no scholar named for the verdict (the English keeps the print's order)
+- 2026-12-25 · ledger · S8.239.09 — «عنه» after a report of Yaʿlā; reading taken: "from him", no name
+- 2026-12-25 · ledger · S8.241.04, S8.241.05 — the end of the second tanbīh is garbled (no report follows al-Ṭabarānī's chain; «وقال الحافظ في التقريب: عن شقران»); reading taken: as printed, nothing joined or supplied
