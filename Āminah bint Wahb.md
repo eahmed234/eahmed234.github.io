@@ -40,11 +40,11 @@ Her full lineage was Āminah bint Wahb b. ʿAbd Manāf b. Zuhrah b. Kilāb b. Mu
 
 Āminah said that she found no hardship in the pregnancy until she gave birth,[^s1.329] and that while carrying him she saw in her sleep a light go out of her that lit the palaces of Buṣrā in al-Shām.[^s1.390] According to one report, she was commanded during the pregnancy to name him Aḥmad.[^s1.329]
 
-[[Umm Ayman]] ﵂ cared for the child after Āminah gave birth to him, his father having died.[^musl1771] The mother of [[ʿUthmān b. Abī al-ʿĀṣ]] said that she was present on the night of the birth.[^s1.341] When she had given birth, Āminah sent word to ʿAbd al-Muṭṭalib to come and see the boy, and he came.[^s1.360]
+[[Umm Ayman]] ﵂ cared for the child after Āminah gave birth to him, his father having died.[^musl1771] The mother of [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ said that she was present on the night of the birth.[^s1.341] When she had given birth, Āminah sent word to ʿAbd al-Muṭṭalib to come and see the boy, and he came.[^s1.360]
 
 ## Her son's nursing
 
-Āminah told [[Ḥalīmah al-Saʿdiyyah]] that for three nights she had been told to have her son nursed among Banū Saʿd b. Bakr, then in the family of Abū Dhuʾayb, and she told her what she had seen during the pregnancy and the birth.[^s1.386] When Ḥalīmah and her husband later brought the boy back, although they had been eager to keep him, Āminah would not let them go until they told her [[Shaqq al-Ṣadr|what had happened to him]]. She asked whether they had feared the devil for him, swore that the devil had no way against him, and said that her son would have a great affair.[^s1.390]
+Āminah told [[Ḥalīmah al-Saʿdiyyah]] ﵂ that for three nights she had been told to have her son nursed among Banū Saʿd b. Bakr, then in the family of Abū Dhuʾayb, and she told her what she had seen during the pregnancy and the birth.[^s1.386] When Ḥalīmah and her husband later brought the boy back, although they had been eager to keep him, Āminah would not let them go until they told her [[Shaqq al-Ṣadr|what had happened to him]]. She asked whether they had feared the devil for him, swore that the devil had no way against him, and said that her son would have a great affair.[^s1.390]
 
 ## The journey to Madīnah and her death
 

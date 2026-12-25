@@ -76,7 +76,7 @@ After the [[Fatḥ Makkah|conquest of Makkah]] the Prophet ﷺ was asked to give
 
 The kinsmen to whom the Qurʾān assigns a share of the *fayʾ* (property gained without fighting) are explained as the Prophet's ﷺ kin of Banū Hāshim and Banū al-Muṭṭalib.[^s4.328] When [[Jubayr b. Muṭʿim]] and [[ʿUthmān b. ʿAffān]] ﵁ asked why the Prophet ﷺ had given to Banū al-Muṭṭalib and left them out, although their kinship to him was the same, he answered that Banū al-Muṭṭalib and Banū Hāshim were one.[^bukh3140]
 
-Charity (*ṣadaqah*) was not lawful to the Prophet's family. When [[al-Faḍl b. al-ʿAbbās]] and ʿAbd al-Muṭṭalib b. Rabīʿah asked to be put in charge of collecting it, so as to earn from it, the Prophet ﷺ said that it was not fitting for the family of Muḥammad, being the impurities of people. He arranged their marriages and had their dowers paid from the *khums*, the fifth of the spoils.[^musl1072] [[Zayd b. Arqam]] ﵁ explained that the Prophet's household to whom charity was forbidden after him were the families of ʿAlī, ʿAqīl, Jaʿfar and al-ʿAbbās.[^musl2408]
+Charity (*ṣadaqah*) was not lawful to the Prophet's family. When [[al-Faḍl b. al-ʿAbbās]] ﵁ and ʿAbd al-Muṭṭalib b. Rabīʿah asked to be put in charge of collecting it, so as to earn from it, the Prophet ﷺ said that it was not fitting for the family of Muḥammad, being the impurities of people. He arranged their marriages and had their dowers paid from the *khums*, the fifth of the spoils.[^musl1072] [[Zayd b. Arqam]] ﵁ explained that the Prophet's household to whom charity was forbidden after him were the families of ʿAlī, ʿAqīl, Jaʿfar and al-ʿAbbās.[^musl2408]
 
 [[ʿAbdullāh b. Jaʿfar]] ﵄ was the last of the members of Banū Hāshim who had seen the Prophet ﷺ to die.[^b12.300]
 

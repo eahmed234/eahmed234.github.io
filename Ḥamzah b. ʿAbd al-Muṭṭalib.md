@@ -115,7 +115,7 @@ On his return the Prophet ﷺ heard the [[Banū ʿAbd al-Ashhal]] weeping over t
 
 ## The grave under Muʿāwiyah
 
-[[Jābir b. ʿAbdillāh|Jābir]] ﵁ related that when [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] dug a spring, people were called to their slain of Uḥud and found them fresh, their bodies pliant. According to an addition to the report, a spade struck Ḥamzah's foot and blood spurted from it.[^i2.106][^i2.107]
+[[Jābir b. ʿAbdillāh|Jābir]] ﵁ related that when [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ dug a spring, people were called to their slain of Uḥud and found them fresh, their bodies pliant. According to an addition to the report, a spade struck Ḥamzah's foot and blood spurted from it.[^i2.106][^i2.107]
 
 ## Merits
 
@@ -140,7 +140,7 @@ His daughter, best known as Umāmah, was born to Salmā bint ʿUmays and was in 
 
 **His Islam.** It is placed in the second year of the mission.[^i2.105] Ibn al-Jawzī placed it in the sixth, after the Prophet ﷺ had entered the house of al-Arqam. Ibn ʿAsākir narrated that it was the day [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ was beaten, three days before ʿUmar's Islam.[^s11.90] In another account of its occasion, it was one of two women walking behind him as he came back from hunting who told him what Abū Jahl had done; he went into the mosque, struck Abū Jahl on the head with his bow and said, «ديني دين محمد» ("My religion is the religion of Muḥammad").[^s2.332]
 
-**Brotherhood.** Another report pairs him not with Zayd but with [[Usayd b. Ḥuḍayr]].[^s3.364][^s3.365]
+**Brotherhood.** Another report pairs him not with Zayd but with [[Usayd b. Ḥuḍayr]] ﵁.[^s3.364][^s3.365]
 
 **Sayf al-Baḥr.** Against the month of Ramaḍān, al-Madāʾinī placed the expedition in Rabīʿ al-Awwal of 2 AH, and Abū ʿUmar after Rabīʿ al-Ākhir.[^s6.11]
 

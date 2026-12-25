@@ -30,7 +30,7 @@ The Anṣār ("Helpers") were the two peoples of [[al-Madīnah al-Munawwarah|Mad
 
 Al-Aws and al-Khazraj were the sons of Ḥārithah.[^s3.195] Their forefather Thaʿlabah was a son of ʿAmr Muzayqiyāʾ b. ʿĀmir Māʾ al-Samāʾ, the elder of the lords of Yemen.[^s3.283] When the people left Yemen, al-Aws, al-Khazraj and Banū Kaʿb b. ʿAmr set out for Yathrib. There al-Aws and al-Khazraj made an alliance with the Jews and lived by it for a long time, until [[Banū Qurayẓah|Qurayẓah]] and [[Banū al-Naḍīr|al-Naḍīr]], fearing they would be overcome, broke it.[^s3.284] A king from al-Shām, Abū Jubaylah, then killed the nobles of the Children of Israel, and al-Aws and al-Khazraj became the mightiest of the people of the town.[^s3.284][^s3.285]
 
-The day of Buʿāth, on which al-Aws were led by Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]],[^i1.234] left their leading body divided and their chiefs killed and wounded. [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ, towards their entering Islam.[^bukh3777]
+The day of Buʿāth, on which al-Aws were led by Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]] ﵁,[^i1.234] left their leading body divided and their chiefs killed and wounded. [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ, towards their entering Islam.[^bukh3777]
 
 ## Islam and the pledges at al-ʿAqabah
 

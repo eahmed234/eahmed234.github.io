@@ -32,7 +32,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (7:74
 
 *An early Muslim of Quraysh who fought at Badr and died a martyr at al-Yamāmah*
 
-Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf al-Qurashī al-ʿAbshamī ﵁ was among the first forerunners to Islam. He made both emigrations and prayed toward both qiblahs.[^i7.74] He was present at [[Ghazwat Badr al-Kubrā|Badr]] with the Prophet ﷺ and had adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]], who is known as his *mawlā*.[^bukh5088][^i3.11] He was killed on the day of al-Yamāmah.[^i7.74]
+Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf al-Qurashī al-ʿAbshamī ﵁ was among the first forerunners to Islam. He made both emigrations and prayed toward both qiblahs.[^i7.74] He was present at [[Ghazwat Badr al-Kubrā|Badr]] with the Prophet ﷺ and had adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁, who is known as his *mawlā*.[^bukh5088][^i3.11] He was killed on the day of al-Yamāmah.[^i7.74]
 
 ## Name and family
 
@@ -52,7 +52,7 @@ The Prophet ﷺ made brotherhood between him and [[ʿAbbād b. Bishr]] ﵁.[^s3.
 
 He was one of the eight men of the [[al-Muhājirūn|Muhājirūn]] sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]].[^s6.16]
 
-On the day of Badr the Prophet ﷺ told some of his Companions that men of [[Banū Hāshim]] and others had been brought out against their will, and that whoever met [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] was not to kill him. Abū Ḥudhayfah said: "Are we to kill our fathers, our brothers and our kin, and leave al-ʿAbbās? By Allāh, if I meet him I will strike him with the sword." When this reached the Prophet ﷺ, he said to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁: "Abū Ḥafṣ, is the face of the uncle of the Messenger of Allāh to be struck with the sword?" ʿUmar asked leave to strike off Abū Ḥudhayfah's head, saying that he had turned hypocrite. Abū Ḥudhayfah used to say afterwards that he did not feel safe from the word he had spoken that day, and would go on fearing it unless martyrdom expiated it for him.[^s4.49]
+On the day of Badr the Prophet ﷺ told some of his Companions that men of [[Banū Hāshim]] and others had been brought out against their will, and that whoever met [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ was not to kill him. Abū Ḥudhayfah said: "Are we to kill our fathers, our brothers and our kin, and leave al-ʿAbbās? By Allāh, if I meet him I will strike him with the sword." When this reached the Prophet ﷺ, he said to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁: "Abū Ḥafṣ, is the face of the uncle of the Messenger of Allāh to be struck with the sword?" ʿUmar asked leave to strike off Abū Ḥudhayfah's head, saying that he had turned hypocrite. Abū Ḥudhayfah used to say afterwards that he did not feel safe from the word he had spoken that day, and would go on fearing it unless martyrdom expiated it for him.[^s4.49]
 
 His father was dragged to the pit into which the Prophet ﷺ had ordered the dead to be thrown. According to what reached [[Ibn Isḥāq]], the Prophet ﷺ saw that Abū Ḥudhayfah was grieved and changed, and asked whether something had entered his heart on account of his father.[^s4.56] He answered that he had no doubt about his father or where he had fallen, but that he had known in him judgment, forbearance and merit, and had hoped that these would guide him to Islam. When he saw what befell him and remembered the unbelief in which he had died, it grieved him. The Prophet ﷺ prayed for good for him and spoke well to him.[^s4.56][^s4.57]
 
@@ -60,7 +60,7 @@ He was also present at the campaigns that followed Badr.[^b9.502]
 
 ## Sālim and Sahlah
 
-Abū Ḥudhayfah adopted Sālim, the *mawlā* of a woman of the [[al-Anṣār|Anṣār]], as the Prophet ﷺ had adopted [[Zayd b. Ḥārithah|Zayd]], and married him to his niece Hind bint al-Walīd b. ʿUtbah. In the Jāhiliyyah an adopted son was called after the man who adopted him and inherited from him, until Allāh revealed «ادْعُوهُمْ لآبَائِهِمْ» ("Call them by their fathers", [[Sūrat al-Aḥzāb|al-Aḥzāb]] 33:5).[^bukh5088] In another account the niece he married to Sālim was Fāṭimah bint al-Walīd.[^i3.12][^i8.278]
+Abū Ḥudhayfah adopted Sālim, the *mawlā* of a woman of the [[al-Anṣār|Anṣār]], as the Prophet ﷺ had adopted [[Zayd b. Ḥārithah|Zayd]] ﵁, and married him to his niece Hind bint al-Walīd b. ʿUtbah. In the Jāhiliyyah an adopted son was called after the man who adopted him and inherited from him, until Allāh revealed «ادْعُوهُمْ لآبَائِهِمْ» ("Call them by their fathers", [[Sūrat al-Aḥzāb|al-Aḥzāb]] 33:5).[^bukh5088] In another account the niece he married to Sālim was Fāṭimah bint al-Walīd.[^i3.12][^i8.278]
 
 The woman of the Anṣār who was Sālim's patroness is variously named. One statement names her Laylā or Thubaytah bint Yaʿār and makes her the wife of Abū Ḥudhayfah.[^i3.11]
 

@@ -22,7 +22,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (7:146, no. 10010)
 # Abū Saʿd b. Wahb (أبو سعد بن وهب) ﵁
 *Companion from Banū al-Naḍīr*
 
-Abū Saʿd b. Wahb al-Naḍrī was a Companion from [[Banū al-Naḍīr]], the brothers of [[Banū Qurayẓah]].[^i7.146] He and [[Yāmīn b. ʿUmayr]] were the only two men of Banū al-Naḍīr to accept Islam, and so their property was secured.[^i7.146][^s4.323]
+Abū Saʿd b. Wahb al-Naḍrī was a Companion from [[Banū al-Naḍīr]], the brothers of [[Banū Qurayẓah]].[^i7.146] He and [[Yāmīn b. ʿUmayr]] ﵁ were the only two men of Banū al-Naḍīr to accept Islam, and so their property was secured.[^i7.146][^s4.323]
 
 ## Acceptance of Islam
 During the [[Ghazwat Banī al-Naḍīr|siege of Banū al-Naḍīr]], [[Ḥuyayy b. Akhṭab|Ḥuyayy]] refused for a day or two to accept the terms of departure. Seeing this, one of the two men said to the other: "By Allāh, you know that he is the Messenger of Allāh ﷺ, so what are we waiting for, to become Muslims and be secure in our blood and our wealth?" They came down by night and accepted Islam, securing their wealth and their lives.[^s4.323]

@@ -49,7 +49,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]], no. 
 
 He was ʿAbdullāh b. Masʿūd b. Ghāfil b. Ḥabīb b. Shamkh b. Fār b. Makhzūm b. Ṣāhilah b. Kāhil b. al-Ḥārith b. Taym b. Saʿd b. Hudhayl al-Hudhalī.[^i4.198][^i4.199] He was an ally (*ḥalīf*) of [[Banū Zuhrah]], with whose ʿAbd al-Ḥārith b. Zuhrah his father had made an alliance. His mother, Umm ʿAbd Allāh bint ʿAbd Wadd b. Suwāʾah, became a Muslim and was a Companion.[^i4.199] His brother ʿUtbah b. Masʿūd was among the emigrants to [[Abyssinia|al-Ḥabashah]].[^s2.403]
 
-His wife Zaynab al-Thaqafiyyah and his sons ʿAbd al-Raḥmān and Abū ʿUbaydah narrated from him.[^i4.199] Zaynab used to spend on him and on orphans in her care. When she asked the Prophet ﷺ through [[Bilāl b. Rabāḥ|Bilāl]] whether this counted as charity, he said: "Yes; she has two rewards: the reward of kinship and the reward of charity."[^bukh1466]
+His wife Zaynab al-Thaqafiyyah and his sons ʿAbd al-Raḥmān and Abū ʿUbaydah narrated from him.[^i4.199] Zaynab used to spend on him and on orphans in her care. When she asked the Prophet ﷺ through [[Bilāl b. Rabāḥ|Bilāl]] ﵁ whether this counted as charity, he said: "Yes; she has two rewards: the reward of kinship and the reward of charity."[^bukh1466]
 
 He was slight, very short, very dark and thin, with slender shins and a belly. He had a fine voice, was clean in dress and pleasant of scent, and was a man of sound judgment and much knowledge.[^s11.400]
 
@@ -63,7 +63,7 @@ He was the first after the Prophet ﷺ to recite the Qurʾān aloud in [[Makkah 
 
 He made both emigrations.[^i4.199] He was among about eighty men whom the Prophet ﷺ sent to the Najāshī,[^s2.402] and he hastened back to Makkah from al-Ḥabashah.[^s2.394]
 
-The Prophet ﷺ made him the brother of [[al-Zubayr b. al-ʿAwwām]], and after the [[al-Hijrah ilā al-Madīnah|Hijrah]] the brother of [[Saʿd b. Muʿādh]].[^i4.199] Other reports [[al-Muʾākhāh|pair him]] with [[Anas b. Mālik|Anas]],[^i4.199b] or with [[Sahl b. Ḥunayf]].[^s3.365]
+The Prophet ﷺ made him the brother of [[al-Zubayr b. al-ʿAwwām]] ﵁, and after the [[al-Hijrah ilā al-Madīnah|Hijrah]] the brother of [[Saʿd b. Muʿādh]] ﵁.[^i4.199] Other reports [[al-Muʾākhāh|pair him]] with [[Anas b. Mālik|Anas]] ﵁,[^i4.199b] or with [[Sahl b. Ḥunayf]] ﵁.[^s3.365]
 
 ## With the Prophet ﷺ
 
@@ -83,7 +83,7 @@ According to one report, only four men remained with the Prophet ﷺ on the day 
 
 At [[Ghazwat Ḥunayn|Ḥunayn]] the people turned away, and he stood firm with the Prophet ﷺ; he put the number who stayed at eighty of the [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]].[^s5.329] In another report only four remained, and Ibn Masʿūd was on the Prophet's ﷺ left.[^s5.329] He also reported that the Prophet ﷺ asked him for a handful of earth, and he handed it to him.[^s5.350]
 
-He was on the [[Ghazwat Tabūk|Tabūk]] expedition. When the Prophet ﷺ buried [[ʿAbdullāh Dhū al-Bijādayn]] and prayed that Allāh be pleased with him, Ibn Masʿūd wished that he had been the man in the grave.[^s5.460]
+He was on the [[Ghazwat Tabūk|Tabūk]] expedition. When the Prophet ﷺ buried [[ʿAbdullāh Dhū al-Bijādayn]] ﵁ and prayed that Allāh be pleased with him, Ibn Masʿūd wished that he had been the man in the grave.[^s5.460]
 
 ## The Qurʾān
 
@@ -103,7 +103,7 @@ While he was gathering an *arāk* tooth-stick, the wind swayed him, and the Comp
 
 ## Transmission
 
-He narrated much from the Prophet ﷺ, and also from [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and Saʿd b. Muʿādh. Those who narrated from him included, among the Companions, Abū Mūsā, [[Abū Rāfiʿ]], Abū Saʿīd, Jābir and Anas, and, among the Successors, ʿAlqamah, Masrūq, Abū Wāʾil and Shurayḥ the judge, as well as his nephew ʿAbdullāh b. ʿUtbah.[^i4.199]
+He narrated much from the Prophet ﷺ, and also from [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and Saʿd b. Muʿādh. Those who narrated from him included, among the Companions, Abū Mūsā, [[Abū Rāfiʿ]] ﵁, Abū Saʿīd, Jābir and Anas, and, among the Successors, ʿAlqamah, Masrūq, Abū Wāʾil and Shurayḥ the judge, as well as his nephew ʿAbdullāh b. ʿUtbah.[^i4.199]
 
 ## After the Prophet ﷺ
 

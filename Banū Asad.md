@@ -76,7 +76,7 @@ When the Prophet ﷺ died, Banū Asad, Ṭayyiʾ and many others rallied round �
 
 On Salamah b. Khuwaylid the reports differ: by one statement he did not accept Islam,[^s6.35] while in the report of Muḥammad b. Kaʿb he apostatised with Ṭulayḥah after the delegation.[^i3.440]
 
-The delegation of Buzākhah, made up of Asad and Ghaṭafān, came to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] asking for peace. He gave them the choice between a war that would drive them out and a humiliating settlement, under which their arms and horses would be taken from them.[^b9.455]
+The delegation of Buzākhah, made up of Asad and Ghaṭafān, came to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ asking for peace. He gave them the choice between a war that would drive them out and a humiliating settlement, under which their arms and horses would be taken from them.[^b9.455]
 
 ## Companions of Banū Asad
 

@@ -41,7 +41,7 @@ The two parties shot at one another. They drew no sword and did not draw up in r
 
 ## Al-Miqdād and ʿUtbah
 
-Two men fled from the unbelievers to the Muslims: [[al-Miqdād b. ʿAmr]] al-Bahrānī, an ally of [[Banū Zuhrah]], and [[ʿUtbah b. Ghazwān]] al-Māzinī, an ally of Banū Nawfal b. ʿAbd Manāf. They were Muslims, but had gone out with the polytheists in order to get through.[^s6.13]
+Two men fled from the unbelievers to the Muslims: [[al-Miqdād b. ʿAmr]] al-Bahrānī ﵁, an ally of [[Banū Zuhrah]], and [[ʿUtbah b. Ghazwān]] al-Māzinī ﵁, an ally of Banū Nawfal b. ʿAbd Manāf. They were Muslims, but had gone out with the polytheists in order to get through.[^s6.13]
 
 ## Disputes
 

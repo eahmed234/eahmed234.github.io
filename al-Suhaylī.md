@@ -54,9 +54,9 @@ On the Prophet's ﷺ death, he said there is no disagreement that it was on a Mo
 
 Al-Suhaylī said that some ḥadīths with chains give the length of the pause in the revelation as two and a half years. Mughulṭāy, in *al-Zahr*, objected that other reports make it a matter of days, and suggested that three days was perhaps the likeliest.[^s1.4][^s2.272] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged that what al-Suhaylī relied on is not established.[^s2.272]
 
-He named [[ʿAbdullāh b. Jaḥsh]] as the one who, with [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, was a brother of the Prophet ﷺ by suckling. *Al-Zahr* objected that the one the historians and the authors of the *Ṣaḥīḥ* works name is Abū Salamah, and al-Ṣāliḥī agreed, calling al-Suhaylī's statement apparently a slip of the pen.[^s1.380]
+He named [[ʿAbdullāh b. Jaḥsh]] ﵁ as the one who, with [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, was a brother of the Prophet ﷺ by suckling. *Al-Zahr* objected that the one the historians and the authors of the *Ṣaḥīḥ* works name is Abū Salamah, and al-Ṣāliḥī agreed, calling al-Suhaylī's statement apparently a slip of the pen.[^s1.380]
 
-He also said that only two of the Jewish rabbis became Muslim, [[ʿAbdullāh b. Salām]] and ʿAbdullāh b. Ṣūrī, which has been called a strange statement. Ibn Ḥajar replied that he had seen no sound route for Ibn Ṣūrī's acceptance of Islam, and that al-Suhaylī elsewhere ascribes it to the *Tafsīr* of al-Naqqāsh.[^s3.384]
+He also said that only two of the Jewish rabbis became Muslim, [[ʿAbdullāh b. Salām]] ﵁ and ʿAbdullāh b. Ṣūrī, which has been called a strange statement. Ibn Ḥajar replied that he had seen no sound route for Ibn Ṣūrī's acceptance of Islam, and that al-Suhaylī elsewhere ascribes it to the *Tafsīr* of al-Naqqāsh.[^s3.384]
 
 His view that the *Maghāzī* of al-Zuhrī was the first work composed in Islam has been rejected; the first to write on the *maghāzī* was ʿUrwah b. al-Zubayr.[^s4.11]
 

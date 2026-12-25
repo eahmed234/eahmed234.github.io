@@ -76,9 +76,9 @@ Umm Hāniʾ related ḥadīths from the Prophet ﷺ that are found in the Six Bo
 
 She described the Prophet ﷺ as having his hair in four plaits when he came,[^s2.16] and said that she used to hear his recitation in the depth of the night while she was on her bower.[^s2.91] Among the other reports from her:
 
-- The Prophet ﷺ passed [[ʿAmmār b. Yāsir|ʿAmmār]] and his family while they were being tormented and said: "Patience, family of Yāsir, for your appointed place is Paradise."[^s2.360]
-- [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ freed [[Bilāl b. Rabāḥ|Bilāl]] and six others with him, among them [[Umm ʿUnays|Umm ʿUbays]].[^i8.434]
-- When Abū Bakr freed [[Zunnīrah al-Rūmiyyah|Zinnīrah]] she lost her sight, and Quraysh said that [[al-Lāt]] and al-ʿUzzā had taken it. She denied it, and Allāh restored her sight.[^i8.151]
+- The Prophet ﷺ passed [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ and his family while they were being tormented and said: "Patience, family of Yāsir, for your appointed place is Paradise."[^s2.360]
+- [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ freed [[Bilāl b. Rabāḥ|Bilāl]] ﵁ and six others with him, among them [[Umm ʿUnays|Umm ʿUbays]] ﵂.[^i8.434]
+- When Abū Bakr freed [[Zunnīrah al-Rūmiyyah|Zinnīrah]] ﵂ she lost her sight, and Quraysh said that [[al-Lāt]] and al-ʿUzzā had taken it. She denied it, and Allāh restored her sight.[^i8.151]
 - The Prophet ﷺ told Abū Bakr that Allāh had named him al-Ṣiddīq.[^s11.254]
 
 ## Death

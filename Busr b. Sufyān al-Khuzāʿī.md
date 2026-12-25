@@ -39,11 +39,11 @@ Busr accepted Islam in the year 6 AH.[^i1.424] He came to the Prophet ﷺ as a M
 
 ## Al-Ḥudaybiyah
 
-On the way to Makkah the Prophet ﷺ sent Busr as his scout and put [[ʿAbbād b. Bishr]] ahead with a vanguard of twenty horsemen; it is also said that [[Saʿd b. Zayd al-Ashhalī]] was made their commander.[^s5.34] Busr came back from Makkah with the news and met the Prophet ﷺ at Ghadīr al-Ashṭāṭ, beyond ʿUsfān.[^s5.37] He reported that [[Quraysh]] had heard of the march and come out with their milch camels, wearing leopard skins; they had halted at [[Dhū Ṭuwā]], pledging to Allāh that the Prophet ﷺ would never enter Makkah against them, and [[Khālid b. al-Walīd]] had gone ahead with their horsemen to Kurāʿ al-Ghamīm.[^s5.37] In another report Busr met him at ʿUsfān.[^i1.425]
+On the way to Makkah the Prophet ﷺ sent Busr as his scout and put [[ʿAbbād b. Bishr]] ﵁ ahead with a vanguard of twenty horsemen; it is also said that [[Saʿd b. Zayd al-Ashhalī]] ﵁ was made their commander.[^s5.34] Busr came back from Makkah with the news and met the Prophet ﷺ at Ghadīr al-Ashṭāṭ, beyond ʿUsfān.[^s5.37] He reported that [[Quraysh]] had heard of the march and come out with their milch camels, wearing leopard skins; they had halted at [[Dhū Ṭuwā]], pledging to Allāh that the Prophet ﷺ would never enter Makkah against them, and [[Khālid b. al-Walīd]] had gone ahead with their horsemen to Kurāʿ al-Ghamīm.[^s5.37] In another report Busr met him at ʿUsfān.[^i1.425]
 
 In [[al-Bukhārī]]'s account the scout is a man of Khuzāʿah, not named, who came to the Prophet ﷺ at Ghadīr al-Ashṭāṭ and told him that Quraysh had gathered forces and the Aḥābīsh against him, to fight him and bar him from the House.[^bukh4178] The scout was Busr.[^s5.83]
 
-At [[al-Ḥudaybiyah]] Busr and [[ʿAmr b. Sālim al-Khuzāʿī|ʿAmr b. Sālim]], both of Khuzāʿah, made the Prophet ﷺ a gift of sheep and a camel for slaughter.[^s5.42]
+At [[al-Ḥudaybiyah]] Busr and [[ʿAmr b. Sālim al-Khuzāʿī|ʿAmr b. Sālim]] ﵁, both of Khuzāʿah, made the Prophet ﷺ a gift of sheep and a camel for slaughter.[^s5.42]
 
 ## The Conquest of Makkah
 
@@ -55,7 +55,7 @@ Before the expedition of [[ʿUyaynah b. Ḥiṣn]] against [[Banū Tamīm]] in M
 
 ## The blood-money of al-Walīd
 
-When the family of [[Banū Makhzūm|Makhzūm]] sought from Khuzāʿah the blood of [[al-Walīd b. al-Walīd]] b. al-Mughīrah, [[ʿAbdullāh b. al-Zibaʿrā]] addressed verses to Busr. Busr took his son by the hand and said: "Company of Quraysh, this son of mine is a pledge with you for the blood-money." Khālid b. al-Walīd took the boy, fed him, clothed him in a robe, perfumed him and told him to go to his father. Busr then carried the blood-money of al-Walīd to them.[^i1.425]
+When the family of [[Banū Makhzūm|Makhzūm]] sought from Khuzāʿah the blood of [[al-Walīd b. al-Walīd]] b. al-Mughīrah ﵁, [[ʿAbdullāh b. al-Zibaʿrā]] addressed verses to Busr. Busr took his son by the hand and said: "Company of Quraysh, this son of mine is a pledge with you for the blood-money." Khālid b. al-Walīd took the boy, fed him, clothed him in a robe, perfumed him and told him to go to his father. Busr then carried the blood-money of al-Walīd to them.[^i1.425]
 
 ## References
 

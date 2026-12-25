@@ -75,7 +75,7 @@ According to a report that had reached ʿAbd al-Raḥmān b. Abī Ṣaʿṣaʿah
 
 The Prophet ﷺ found Jābir downcast over his father's death and the debt and dependants he had left.[^i4.162] He gave him the good news that Allāh had never spoken to anyone except from behind a veil, but had given his father life and spoken to him face to face. Allāh told him to wish for what he would be given, and ʿAbdullāh asked to be given life so that he might fight for His sake a second time. Allāh answered that He had already decreed that the dead do not return. ʿAbdullāh then asked that word be conveyed to those he had left behind, and Qurʾān 3:169, "Do not think of those killed in the way of Allāh as dead", came down.[^s4.251] In a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, ʿAbdullāh said that he had not worshipped Allāh as He should be worshipped, and wished to return to the world to be killed once more before His Prophet.[^s4.251] In other reports Qurʾān 3:169 came down about Ḥamzah and the others killed at Uḥud, who wished that their brothers might learn how Allāh had honoured them.[^s4.251]
 
-The Prophet ﷺ also prayed that Allāh reward the Anṣār well, especially ʿAbdullāh b. ʿAmr b. Ḥarām and [[Saʿd b. ʿUbādah]].[^i3.56] In another wording the prayer singles out the family of ʿAmr b. Ḥarām.[^i4.163]
+The Prophet ﷺ also prayed that Allāh reward the Anṣār well, especially ʿAbdullāh b. ʿAmr b. Ḥarām and [[Saʿd b. ʿUbādah]] ﵁.[^i3.56] In another wording the prayer singles out the family of ʿAmr b. Ḥarām.[^i4.163]
 
 ## References
 

@@ -48,7 +48,7 @@ The Prophet ﷺ used to offer himself to the tribes of the Arabs at the seasonal
 
 ### The expedition to Dūmat al-Jandal
 
-In Shaʿbān of the year 6 the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on an [[Sariyyat Dūmat al-Jandal|expedition to Dūmat al-Jandal]].[^s6.93] ʿAbd al-Raḥmān called its people to Islam for three days, though at first they had refused to give anything but the sword. On the third day their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], a Christian, accepted Islam with many of his people, and those who remained as they were paid the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]].[^s6.94] She became the mother of his son Abū Salamah.[^s6.94]
+In Shaʿbān of the year 6 the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on an [[Sariyyat Dūmat al-Jandal|expedition to Dūmat al-Jandal]].[^s6.93] ʿAbd al-Raḥmān called its people to Islam for three days, though at first they had refused to give anything but the sword. On the third day their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], a Christian, accepted Islam with many of his people, and those who remained as they were paid the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]] ﵂.[^s6.94] She became the mother of his son Abū Salamah.[^s6.94]
 
 ### Delegations
 

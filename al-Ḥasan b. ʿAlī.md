@@ -40,7 +40,7 @@ He was al-Ḥasan b. ʿAlī b. Abī Ṭālib b. ʿAbd al-Muṭṭalib b. Hāshim
 
 ʿAlī named him Ḥarb ("war"), but the Prophet ﷺ said, "No, he is Ḥasan."[^s11.55] He named him on the seventh day and gave him the kunyah Abū Muḥammad.[^s11.56] The Prophet ﷺ offered the *ʿaqīqah* (the birth sacrifice) for al-Ḥasan and [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵄, a ram each, or two rams each in another report, and circumcised them at seven days. In one report he told Fāṭimah, who wished to offer it herself, not to do so but to shave the child's head and give the weight of the hair in silver as charity; this is explained as his having taken the sacrifice upon himself on her behalf.[^s11.55]
 
-[[Umm al-Faḍl]], the wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, nursed him together with her son Qutham.[^s11.64] It is narrated that before the birth she told the Prophet ﷺ of seeing one of his limbs in her house, and he said that Fāṭimah would bear a boy whom she would nurse.[^s11.64]
+[[Umm al-Faḍl]] ﵂, the wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, nursed him together with her son Qutham.[^s11.64] It is narrated that before the birth she told the Prophet ﷺ of seeing one of his limbs in her house, and he said that Fāṭimah would bear a boy whom she would nurse.[^s11.64]
 
 ## The Prophet's ﷺ love for him
 
@@ -88,7 +88,7 @@ His father once asked him how far faith was from certainty. He answered, "Four f
 
 He was forbearing, ascetic, intelligent, eloquent, dignified and generous, and hated civil strife and bloodshed; he was among the most handsome and modest of people, fasted most of his time, and let his deeds go ahead of his words.[^s11.68] He walked from Madīnah to [[Makkah al-Mukarramah|Makkah]] for twenty pilgrimages, or fifteen in another report, with fine camels led beside him. He divided his wealth with Allāh three times and gave up all of it twice.[^s11.68] He sometimes gave a single person a hundred thousand, and never said "no" to one who asked.[^s11.68] Having seen a black slave boy sharing his loaf with a dog, he bought the boy and the garden where he was, freed him and gave him the garden.[^s11.68] When a man found al-Ḥusayn in *iʿtikāf* (seclusion in the mosque) and turned to al-Ḥasan for help, al-Ḥasan met his need, saying that doing so was dearer to him than a month of *iʿtikāf*.[^s11.69]
 
-Among his sayings was "Be in this world with your body and in the hereafter with your heart."[^s11.69] It is said that, told that [[Abū Dharr al-Ghifārī|Abū Dharr]] preferred poverty to wealth and illness to health, he replied that whoever relies on the goodness of Allāh's choice wishes for no state other than the one Allāh has chosen for him.[^s11.69] Ibn al-Zubayr said that women had not borne the like of al-Ḥasan.[^s11.69]
+Among his sayings was "Be in this world with your body and in the hereafter with your heart."[^s11.69] It is said that, told that [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ preferred poverty to wealth and illness to health, he replied that whoever relies on the goodness of Allāh's choice wishes for no state other than the one Allāh has chosen for him.[^s11.69] Ibn al-Zubayr said that women had not borne the like of al-Ḥasan.[^s11.69]
 
 ## Marriages and children
 

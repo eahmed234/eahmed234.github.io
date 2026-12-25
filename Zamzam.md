@@ -57,7 +57,7 @@ Jibrīl came to the Prophet ﷺ as a boy at play, [[Shaqq al-Ṣadr|opened his b
 
 [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁, on coming to Makkah in search of the Prophet ﷺ, was beaten and then washed off the blood at Zamzam. He stayed thirty, counting nights and days together, with no food but its water, and grew fat on it.[^musl2473] Another report gives fifteen.[^musl2473][^i7.107] When he told this to the Prophet ﷺ, the Prophet ﷺ said that the water was blessed, a food that nourishes.[^musl2473]
 
-[[Abū Rāfiʿ]] was making cups in the chamber of Zamzam, with [[Umm al-Faḍl]] sitting by him and the news of [[Ghazwat Badr al-Kubrā|Badr]] already gladdening them, when [[Abū Lahab]] came and sat down there. [[Abū Sufyān b. al-Ḥārith]] arrived, and at Abū Lahab's asking told him how Quraysh had fared in the battle.[^s4.67]
+[[Abū Rāfiʿ]] ﵁ was making cups in the chamber of Zamzam, with [[Umm al-Faḍl]] ﵂ sitting by him and the news of [[Ghazwat Badr al-Kubrā|Badr]] already gladdening them, when [[Abū Lahab]] came and sat down there. [[Abū Sufyān b. al-Ḥārith]] arrived, and at Abū Lahab's asking told him how Quraysh had fared in the battle.[^s4.67]
 
 Before the [[Fatḥ Makkah|Conquest of Makkah]], while in [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ wrote to [[Suhayl b. ʿAmr]] to send him Zamzam water without delay, and Suhayl sent him two water-skins. The report is graded *ḥasan* by its supporting reports.[^s1.183]
 

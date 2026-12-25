@@ -46,7 +46,7 @@ His wife was Khayrah, whose name is also given with an undotted *ḥāʾ*.[^i8.1
 The wife from whom Kaʿb was ordered to keep away is named as ʿAmrah bint Ḥumayr b. Ṣakhr b. Umayyah al-Anṣāriyyah, or as Khayrah.[^s5.476]
 
 ## Islam and al-ʿAqabah
-Kaʿb accepted Islam early.[^b11.220] He set out for the pilgrimage with the polytheists of his people, already praying, in company with their chief [[al-Barāʾ b. Maʿrūr]] ﵁. On the way al-Barāʾ decided to pray towards the Kaʿbah, while Kaʿb and the others went on praying towards al-Shām.[^s3.201][^s3.202] In Makkah al-Barāʾ asked Kaʿb to take him to the Messenger of Allāh ﷺ, whom they had never seen. They found him sitting in the mosque with his uncle [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]], who named the two men to him. The Prophet ﷺ asked of Kaʿb, "The poet?", and al-ʿAbbās said yes; Kaʿb did not forget it.[^s3.202]
+Kaʿb accepted Islam early.[^b11.220] He set out for the pilgrimage with the polytheists of his people, already praying, in company with their chief [[al-Barāʾ b. Maʿrūr]] ﵁. On the way al-Barāʾ decided to pray towards the Kaʿbah, while Kaʿb and the others went on praying towards al-Shām.[^s3.201][^s3.202] In Makkah al-Barāʾ asked Kaʿb to take him to the Messenger of Allāh ﷺ, whom they had never seen. They found him sitting in the mosque with his uncle [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, who named the two men to him. The Prophet ﷺ asked of Kaʿb, "The poet?", and al-ʿAbbās said yes; Kaʿb did not forget it.[^s3.202]
 
 Kaʿb was present on the night of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]] and gave the pledge. He said later that he would not have exchanged it for being present at Badr.[^i5.457][^bukh4418] In his account, al-Barāʾ was the first to strike the hand of the Messenger of Allāh ﷺ in pledge.[^s3.206] He also composed verses naming the *nuqabāʾ* (the leaders chosen that night).[^s3.205] He related that the first to lead the Muslims in the Friday prayer before the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]] was [[Asʿad b. Zurārah]] ﵁.[^s3.334]
 
@@ -81,7 +81,7 @@ After the dawn prayer on the morning of the fiftieth night, as he sat on the roo
 Kaʿb offered to give up his wealth as charity; the Prophet ﷺ told him to keep some of it, and he kept his share at [[Ghazwat Khaybar|Khaybar]]. He also undertook to speak only the truth as long as he lived. Allāh revealed the verses of [[Sūrat al-Tawbah]] (9:117–119) from «لقد تاب الله على النبي والمهاجرين» to «وكونوا مع الصادقين», which speak of the three who were left behind. Kaʿb explained that this did not mean their staying behind from the expedition, but the deferring of their case, apart from those who had sworn and been accepted.[^bukh4418]
 
 ## Later life and death
-Those who narrated from him include his sons ʿAbdullāh, ʿAbd al-Raḥmān, ʿUbaydullāh, Maʿbad and Muḥammad, his grandson ʿAbd al-Raḥmān b. ʿAbdillāh, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Jābir b. ʿAbdillāh|Jābir]] ﵄ and Abū Umāmah al-Bāhilī. He narrated from the Prophet ﷺ and from [[Usayd b. Ḥuḍayr]].[^i5.457n] He lost his sight in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]],[^i5.457b] and one of his sons used to lead him.[^bukh4418]
+Those who narrated from him include his sons ʿAbdullāh, ʿAbd al-Raḥmān, ʿUbaydullāh, Maʿbad and Muḥammad, his grandson ʿAbd al-Raḥmān b. ʿAbdillāh, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Jābir b. ʿAbdillāh|Jābir]] ﵄ and Abū Umāmah al-Bāhilī. He narrated from the Prophet ﷺ and from [[Usayd b. Ḥuḍayr]] ﵁.[^i5.457n] He lost his sight in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁,[^i5.457b] and one of his sons used to lead him.[^bukh4418]
 
 He composed an elegy for [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^i5.457e] In a report with a weak and broken chain, he went with Ḥassān and al-Nuʿmān b. Bashīr to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and debated with him about ʿUthmān, reciting verses of mourning for him; they then went to Muʿāwiyah, who treated them with honour.[^i5.458] Some people claim that he was among a group of the Anṣār who did not pledge allegiance to ʿAlī; al-Wāqidī states, on the contrary, that as far as is known none of the Anṣār held back without pledging.[^b10.421] No report of him in the war between ʿAlī and Muʿāwiyah has been found.[^i5.457e]
 
@@ -90,7 +90,7 @@ Al-Wāqidī places his death in the year 50, and al-Haytham b. ʿAdī in 51.[^b1
 ## Disputed points
 Ibn al-Kalbī held that Kaʿb was present at Badr and died before the year 40. [[Ibn Kathīr]] rejects both statements as errors and prefers [[al-Wāqidī]], as the more knowledgeable, on the date of death.[^b11.220]
 
-On the brotherhood, Abū al-Faraj names [[Ubayy b. Kaʿb]] in place of Kaʿb b. Mālik as the one paired with Ṭalḥah.[^s3.365]
+On the brotherhood, Abū al-Faraj names [[Ubayy b. Kaʿb]] ﵁ in place of Kaʿb b. Mālik as the one paired with Ṭalḥah.[^s3.365]
 
 On Kaʿb's poetry, it is also said in *Zād al-Maʿād* that Ḥassān was the hardest of the three on the unbelievers and that Kaʿb reproached them with polytheism and unbelief.[^s11.396]
 

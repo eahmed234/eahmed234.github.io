@@ -33,7 +33,7 @@ Iblīs is reported to have cried out four times: when he was cursed, when he was
 
 ## In Makkah
 
-When Quraysh rebuilt the Kaʿbah and the Prophet ﷺ set the [[Tajdīd al-Kaʿbah|corner stone]] in place, a man of Najd offered him a stone to wedge it. [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|Al-ʿAbbās]] refused him and handed the Prophet ﷺ a stone himself, and the man angrily reproached Quraysh for putting the youngest and least wealthy among them at their head. It is said that he was Iblīs.[^s2.172]
+When Quraysh rebuilt the Kaʿbah and the Prophet ﷺ set the [[Tajdīd al-Kaʿbah|corner stone]] in place, a man of Najd offered him a stone to wedge it. [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|Al-ʿAbbās]] ﵁ refused him and handed the Prophet ﷺ a stone himself, and the man angrily reproached Quraysh for putting the youngest and least wealthy among them at their head. It is said that he was Iblīs.[^s2.172]
 
 When the Prophet ﷺ was sent, according to one report, Iblīs came plotting against him, and Jibrīl pushed him with his shoulder and flung him into the valley of al-Urdunn.[^s10.263] In another, the Prophet ﷺ was prostrating in [[Makkah al-Mukarramah|Makkah]] when Iblīs came to tread on his neck, and one blast from Jibrīl carried him off to al-Urdunn.[^s10.263] On the [[al-Isrāʾ wal-Miʿrāj|night journey]] something called to the Prophet ﷺ from off the road, and Jibrīl told him to go on: it was Iblīs, who wanted him to incline to him.[^s3.83]
 

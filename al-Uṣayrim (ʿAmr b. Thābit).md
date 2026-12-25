@@ -33,7 +33,7 @@ primary_source: "*al-Iṣābah*, 4:500–502 (no. 5801); *Subul al-Hudā*, 4:212
 
 ## Name and family
 
-He was ʿAmr b. Thābit b. Waqīsh (or, it is said, Uqaysh) b. Zughbah b. Zaʿūrāʾ b. ʿAbd al-Ashhal al-Anṣārī.[^i4.500] His grandfather's name is also given as Waqsh.[^s4.212] He is sometimes ascribed to his grandfather as ʿAmr b. Uqaysh, and was nicknamed Uṣayrim.[^i4.500] His mother was the daughter of [[Ḥusayl b. Jābir (al-Yamān)|al-Yamān]] and sister of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁.[^i4.500]
+He was ʿAmr b. Thābit b. Waqīsh (or, it is said, Uqaysh) b. Zughbah b. Zaʿūrāʾ b. ʿAbd al-Ashhal al-Anṣārī.[^i4.500] His grandfather's name is also given as Waqsh.[^s4.212] He is sometimes ascribed to his grandfather as ʿAmr b. Uqaysh, and was nicknamed Uṣayrim.[^i4.500] His mother was the daughter of [[Ḥusayl b. Jābir (al-Yamān)|al-Yamān]] ﵁ and sister of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁.[^i4.500]
 
 ## Holding back from Islam
 

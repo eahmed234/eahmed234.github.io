@@ -43,7 +43,7 @@ Marthad used to carry captives. The report of this goes on to the revelation of 
 
 ## Badr
 
-The Muslims had seventy camels on the way to Badr and rode them by turns. The accounts differ over who shared the camel of the Messenger of Allāh ﷺ. One names [[ʿAlī b. Abī Ṭālib|ʿAlī]] and [[Zayd b. Ḥārithah]] ﵄, with Marthad mentioned as an alternative report. Ibn ʿUqbah, [[Ibn Isḥāq]], [[al-Dhahabī]] and Ibn al-Qayyim name Marthad and ʿAlī, and place Zayd with Ḥamzah. [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] names [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] and ʿAlī; this has been explained as the arrangement before Abū Lubābah was sent back from [[al-Rawḥāʾ]], after which the Prophet's ﷺ partners were ʿAlī and Zayd.[^s4.24]
+The Muslims had seventy camels on the way to Badr and rode them by turns. The accounts differ over who shared the camel of the Messenger of Allāh ﷺ. One names [[ʿAlī b. Abī Ṭālib|ʿAlī]] and [[Zayd b. Ḥārithah]] ﵄, with Marthad mentioned as an alternative report. Ibn ʿUqbah, [[Ibn Isḥāq]], [[al-Dhahabī]] and Ibn al-Qayyim name Marthad and ʿAlī, and place Zayd with Ḥamzah. [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ names [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ and ʿAlī; this has been explained as the arrangement before Abū Lubābah was sent back from [[al-Rawḥāʾ]], after which the Prophet's ﷺ partners were ʿAlī and Zayd.[^s4.24]
 
 According to a report from Yazīd b. Rūmān, the Muslims had three horses that day, one of them Marthad's, called al-Sayl, a name also given to the horse of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁.[^s4.25]
 
@@ -53,7 +53,7 @@ Marthad is also listed among those who guarded the Prophet ﷺ.[^s11.399]
 
 The reason for the expedition is disputed. In one account it was a party sent out as scouts.[^bukh4086] In another, men of ʿAḍal and al-Qārah came professing Islam and asked for Companions to teach them the Qurʾān and instruct them in the religion, and the Prophet ﷺ sent a party with them.[^s6.40] Marthad is named among its members.[^s6.39] On the road between ʿUsfān and [[Makkah al-Mukarramah|Makkah]] the party was set upon by men of [[Banū Hudhayl|Hudhayl]].[^s6.40] Marthad was martyred in this expedition, in Ṣafar of 3 AH.[^i6.56]
 
-Who commanded the party is disputed. According to one account the Prophet ﷺ put Marthad in command; according to another, [[ʿĀṣim b. Thābit]] ﵁.[^s6.40] The report of [[Abū Hurayrah]] names ʿĀṣim,[^bukh4086] and [[al-Ṣāliḥī]] judges this the sound view.[^s6.40]
+Who commanded the party is disputed. According to one account the Prophet ﷺ put Marthad in command; according to another, [[ʿĀṣim b. Thābit]] ﵁.[^s6.40] The report of [[Abū Hurayrah]] ﵁ names ʿĀṣim,[^bukh4086] and [[al-Ṣāliḥī]] judges this the sound view.[^s6.40]
 
 ## Ḥadīth
 

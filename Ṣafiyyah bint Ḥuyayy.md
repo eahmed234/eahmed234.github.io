@@ -66,7 +66,7 @@ The Prophet ﷺ veiled her and gave her a turn among his wives.[^s11.213] ʿĀʾ
 
 On a pilgrimage her camel sank down and she wept; the Prophet ﷺ wiped her tears, then rebuked her when she would not stop, and halted the people.[^s11.215][^s11.216] Fearing that he was displeased with her, Ṣafiyyah gave her own day to ʿĀʾishah on condition that ʿĀʾishah reconcile him to her. He asked [[Zaynab bint Jaḥsh]] ﵂, who had mounts to spare, to lend Ṣafiyyah a camel, and Zaynab refused to lend one to "your Jewess". He was angered and stayed away from Zaynab for the rest of the journey and through al-Muḥarram and Ṣafar, returning to her in Rabīʿ al-Awwal.[^s11.216]
 
-She once visited him during his retreat (*iʿtikāf*) in the mosque in the last ten days of Ramaḍān, and he rose to see her back. Two men of the Anṣār passed, and he told them that the woman was Ṣafiyyah. This weighed on them, and he said that Satan reaches in man as far as the blood does, and that he feared Satan would cast something into their hearts.[^bukh2035] Her room was in the house of [[Usāmah b. Zayd|Usāmah]].[^bukh2038]
+She once visited him during his retreat (*iʿtikāf*) in the mosque in the last ten days of Ramaḍān, and he rose to see her back. Two men of the Anṣār passed, and he told them that the woman was Ṣafiyyah. This weighed on them, and he said that Satan reaches in man as far as the blood does, and that he feared Satan would cast something into their hearts.[^bukh2035] Her room was in the house of [[Usāmah b. Zayd|Usāmah]] ﵁.[^bukh2038]
 
 In the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] she began to menstruate, and the Prophet ﷺ asked whether she would hold them back. Told that she had already performed the *ifāḍah* circuit of the House, he said that she could depart.[^bukh4401]
 
@@ -86,7 +86,7 @@ During the siege of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ she set out on a mul
 
 ## Death
 
-She died in Ramaḍān of the year 50, or, according to another view, in the year 52,[^s11.217] in the time of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]]. She is reported to have left a hundred thousand dirhams in the value of land and goods, and to have bequeathed a third to her sister's son, who was a Jew.[^s11.217]
+She died in Ramaḍān of the year 50, or, according to another view, in the year 52,[^s11.217] in the time of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]]. She is reported to have left a hundred thousand dirhams in the value of land and goods, and to have bequeathed a third to her sister's son, who was a Jew.[^s11.217]
 
 ## Differences in the reports
 

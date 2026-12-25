@@ -42,7 +42,7 @@ Al-Ḥārith gathered whom he could of his own people and of the Arabs, and they
 
 ## The march
 
-The deputy left over [[al-Madīnah al-Munawwarah|Madīnah]] is given as [[Zayd b. Ḥārithah]] ﵁; [[Ibn Hishām]] names [[Abū Dharr al-Ghifārī]] ﵁, and it is also said to have been [[Numaylah b. ʿAbdillāh al-Laythī|Numaylah b. ʿAbdillāh]] al-Laythī. The Muslims had thirty horses, ten of them with the [[al-Muhājirūn|Muhājirūn]], among these the Prophet's ﷺ two horses, Lizāz and al-Ẓarib. Many of the hypocrites came out, more than had ever joined an expedition, wanting no part in *jihād* but only worldly gain, and because the journey was short.[^s4.344] Of his wives, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and [[Umm Salamah]] ﵂ were with him.[^s4.345]
+The deputy left over [[al-Madīnah al-Munawwarah|Madīnah]] is given as [[Zayd b. Ḥārithah]] ﵁; [[Ibn Hishām]] names [[Abū Dharr al-Ghifārī]] ﵁, and it is also said to have been [[Numaylah b. ʿAbdillāh al-Laythī|Numaylah b. ʿAbdillāh]] al-Laythī ﵁. The Muslims had thirty horses, ten of them with the [[al-Muhājirūn|Muhājirūn]], among these the Prophet's ﷺ two horses, Lizāz and al-Ẓarib. Many of the hypocrites came out, more than had ever joined an expedition, wanting no part in *jihād* but only worldly gain, and because the journey was short.[^s4.344] Of his wives, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and [[Umm Salamah]] ﵂ were with him.[^s4.345]
 
 He went by way of al-Khalāʾiq. There a man of ʿAbd al-Qays came to him to accept Islam and fight at his side, and asked which deed Allāh loves most; the answer was prayer at the start of its time. He also caught a spy of the polytheists, who would tell nothing.[^s4.344] He was offered Islam and refused, and on the Prophet's ﷺ order [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ beheaded him.[^s4.345]
 
@@ -74,7 +74,7 @@ According to another report, her father al-Ḥārith came with camels to ransom 
 
 ## The quarrel at the water
 
-When the fighting was over, Sinān b. Wabar al-Juhanī and [[Jahjāh b. Saʿīd al-Ghifārī|Jahjāh b. Masʿūd al-Ghifārī]], a hired man of ʿUmar, let down their buckets at al-Muraysīʿ, where water was scant. The buckets became tangled, they quarrelled, and Jahjāh struck Sinān and drew blood. Sinān called on the Anṣār and Jahjāh on the Muhājirūn, and men of both sides came with drawn weapons until a great strife was close.[^s4.348] The Prophet ﷺ came out and said, "What is this call of the *Jāhiliyyah*?" and, "Leave it, for it is foul." He told a man to help his brother whether wrongdoer or wronged, restraining him if he does wrong and helping him if he is wronged.[^s4.348][^bukh4905][^musl2584] Sinān was spoken to and gave up his claim.[^s4.348] Jahjāh's father is said to be Masʿūd, or Saʿīd.[^s4.356]
+When the fighting was over, Sinān b. Wabar al-Juhanī and [[Jahjāh b. Saʿīd al-Ghifārī|Jahjāh b. Masʿūd al-Ghifārī]] ﵁, a hired man of ʿUmar, let down their buckets at al-Muraysīʿ, where water was scant. The buckets became tangled, they quarrelled, and Jahjāh struck Sinān and drew blood. Sinān called on the Anṣār and Jahjāh on the Muhājirūn, and men of both sides came with drawn weapons until a great strife was close.[^s4.348] The Prophet ﷺ came out and said, "What is this call of the *Jāhiliyyah*?" and, "Leave it, for it is foul." He told a man to help his brother whether wrongdoer or wronged, restraining him if he does wrong and helping him if he is wronged.[^s4.348][^bukh4905][^musl2584] Sinān was spoken to and gave up his claim.[^s4.348] Jahjāh's father is said to be Masʿūd, or Saʿīd.[^s4.356]
 
 ## Ibn Ubayy and Sūrat al-Munāfiqūn
 

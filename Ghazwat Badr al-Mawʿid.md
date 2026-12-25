@@ -44,7 +44,7 @@ Nuʿaym came to Madīnah and spread alarm about the multitude of Abū Sufyān's 
 
 ## The march to Badr
 
-The Messenger of Allāh ﷺ went out with fifteen hundred, among whom were a number of horses: those of the Prophet ﷺ, Abū Bakr, ʿUmar, [[Abū Qatādah al-Anṣārī|Abū Qatādah]], [[Saʿīd b. Zayd]], [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]], [[al-Ḥubāb b. al-Mundhir]], [[al-Zubayr b. al-ʿAwwām]] and [[ʿAbbād b. Bishr]]. [[ʿAlī b. Abī Ṭālib]] ﵁ carried the banner. The deputy over Madīnah is reported differently (see below).[^s4.337][^s4.338]
+The Messenger of Allāh ﷺ went out with fifteen hundred, among whom were a number of horses: those of the Prophet ﷺ, Abū Bakr, ʿUmar, [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁, [[Saʿīd b. Zayd]] ﵁, [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]] ﵁, [[al-Ḥubāb b. al-Mundhir]] ﵁, [[al-Zubayr b. al-ʿAwwām]] ﵁ and [[ʿAbbād b. Bishr]] ﵁. [[ʿAlī b. Abī Ṭālib]] ﵁ carried the banner. The deputy over Madīnah is reported differently (see below).[^s4.337][^s4.338]
 
 The Muslims took trade goods with them to Badr and made a great profit; [[ʿUthmān b. ʿAffān]] ﵁ said: "I made a dinar of profit for each dinar." They reached Badr on the night of the new moon of Dhū al-Qaʿdah; the market stood on the morning of the new moon, and they stayed eight days while it stood. The Messenger of Allāh ﷺ stayed at Badr waiting for Abū Sufyān for his appointment.[^s4.338]
 
@@ -58,7 +58,7 @@ After the season had ended, [[Maʿbad b. Abī Maʿbad al-Khuzāʿī]] went quick
 
 ## Disputed points
 
-**The deputy.** [[Ibn Isḥāq]] says the Prophet ﷺ left ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Salūl over Madīnah; Muḥammad b. ʿUmar says [[ʿAbdullāh b. Rawāḥah]].[^s4.337]
+**The deputy.** [[Ibn Isḥāq]] says the Prophet ﷺ left ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Salūl over Madīnah; Muḥammad b. ʿUmar says [[ʿAbdullāh b. Rawāḥah]] ﵁.[^s4.337]
 
 **The date.** Al-Wāqidī says the Messenger of Allāh ﷺ went out at the beginning of Dhū al-Qaʿdah. [[Ibn Kathīr]], quoted in *Subul al-Hudā*, takes this to mean the year four and holds that Ibn Isḥāq's view is correct, that it was in Shaʿbān of that year. [[Mūsā b. ʿUqbah]] agrees on Shaʿbān but says year three; Ibn Kathīr calls this an error, since the appointment was made at Uḥud, and Uḥud was in Shawwāl of year three.[^s4.339]
 

@@ -96,7 +96,7 @@ In Ibn al-Sakan's judgement, no narration from him is sound.[^i4.639] Ibn al-Sak
 
 ## Disputed points
 
-On the raid on the milch camels, a report of Salamah in Muslim names ʿUyaynah's son ʿAbd al-Raḥmān as the raider, while his report in al-Ṭabarānī names ʿUyaynah, as does Ibn ʿUqbah, who calls him ʿUyaynah b. Badr.[^s5.107] The reports have been judged not to conflict, since ʿUyaynah and his son were both leaders among the raiders and both were present.[^s5.107] As for Ḥabīb, Ibn Isḥāq says that [[Abū Qatādah al-Anṣārī|Abū Qatādah]] killed him, and al-Wāqidī and Ibn Saʿd that it was [[al-Miqdād b. ʿAmr]].[^s5.99]
+On the raid on the milch camels, a report of Salamah in Muslim names ʿUyaynah's son ʿAbd al-Raḥmān as the raider, while his report in al-Ṭabarānī names ʿUyaynah, as does Ibn ʿUqbah, who calls him ʿUyaynah b. Badr.[^s5.107] The reports have been judged not to conflict, since ʿUyaynah and his son were both leaders among the raiders and both were present.[^s5.107] As for Ḥabīb, Ibn Isḥāq says that [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ killed him, and al-Wāqidī and Ibn Saʿd that it was [[al-Miqdād b. ʿAmr]] ﵁.[^s5.99]
 
 Al-Shāfiʿī states in *al-Umm* that ʿUmar had ʿUyaynah killed for apostasy. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] found this in no other author and remarked that, if it were sound, ʿUyaynah should not be counted among the Companions; he thought it possible that ʿUmar ordered him killed, that ʿUyaynah hastened back to Islam and was spared, and that he lived into the caliphate of ʿUthmān.[^i4.641]
 

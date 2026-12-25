@@ -79,7 +79,7 @@ Word of what he had done reached Heraclius at Ḥimṣ, and he stationed a guard
 
 ## Whether Abū Bakr was in the army
 
-[[al-Wāqidī]] and [[Ibn Saʿd]] state that Abū Bakr ﵁ was among those the Prophet ﷺ ordered out with Usāmah, and others follow them.[^s6.250] A report of [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] likewise says that the Prophet ﷺ sent a force with Abū Bakr in it under Usāmah's command, and that people had criticised Usāmah, for his youth.[^s6.251]
+[[al-Wāqidī]] and [[Ibn Saʿd]] state that Abū Bakr ﵁ was among those the Prophet ﷺ ordered out with Usāmah, and others follow them.[^s6.250] A report of [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ likewise says that the Prophet ﷺ sent a force with Abū Bakr in it under Usāmah's command, and that people had criticised Usāmah, for his youth.[^s6.251]
 
 Ibn Taymiyyah denied it: none of the people of knowledge, he said, had transmitted that the Prophet ﷺ sent Abū Bakr or ʿUthmān in Usāmah's army, and he could not have ordered Abū Bakr on campaign while ordering him to lead the people in prayer during his illness.[^s6.250] Al-Ṣāliḥī rejects both arguments: al-Wāqidī and Ibn Saʿd, authorities on the campaigns, did transmit it; and the army was intended before the illness began, and when it grew severe the Prophet ﷺ excepted Abū Bakr and ordered him to lead the prayer.[^s6.251]
 

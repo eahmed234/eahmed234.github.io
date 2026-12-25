@@ -30,7 +30,7 @@ primary_source: "*al-Iṣābah* (2:24, no. 1612); *Ṣaḥīḥ al-Bukhārī*, n
 # Ḥubaysh b. Khālid al-Khuzāʿī (حبيش بن خالد الخزاعي) ﵁
 *Ibn al-Ashʿar, brother of Umm Maʿbad*
 
-**Ḥubaysh b. Khālid al-Khuzāʿī**, also called Ibn al-Ashʿar, was a Companion, the brother of [[Umm Maʿbad]],[^i2.24] and one of those who narrated the story of the Prophet's ﷺ stop at her tent during the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^s3.244] He was killed on the day of the [[Fatḥ Makkah|Conquest of Makkah]].[^i2.24]
+**Ḥubaysh b. Khālid al-Khuzāʿī**, also called Ibn al-Ashʿar, was a Companion, the brother of [[Umm Maʿbad]] ﵂,[^i2.24] and one of those who narrated the story of the Prophet's ﷺ stop at her tent during the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^s3.244] He was killed on the day of the [[Fatḥ Makkah|Conquest of Makkah]].[^i2.24]
 
 ## Name and family
 
@@ -40,11 +40,11 @@ His sister Umm Maʿbad was ʿĀtikah bint Khālid.[^i2.24][^s3.247] His son Hish
 
 ## The story of Umm Maʿbad
 
-When the Prophet ﷺ left [[Makkah al-Mukarramah|Makkah]] for [[al-Madīnah al-Munawwarah|al-Madīnah]] with [[Abū Bakr al-Ṣiddīq|Abū Bakr]], Abū Bakr's freedman [[ʿĀmir b. Fuhayrah]] and their guide ʿAbdullāh b. al-Urayqiṭ, they passed by the tent of Umm Maʿbad. Ḥubaysh is among those from whom the story is narrated, and al-Ḥākim graded the report sound.[^s3.244] The story was transmitted from him at length through his son Hishām and grandson Ḥarām.[^i2.24]
+When the Prophet ﷺ left [[Makkah al-Mukarramah|Makkah]] for [[al-Madīnah al-Munawwarah|al-Madīnah]] with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, Abū Bakr's freedman [[ʿĀmir b. Fuhayrah]] ﵁ and their guide ʿAbdullāh b. al-Urayqiṭ, they passed by the tent of Umm Maʿbad. Ḥubaysh is among those from whom the story is narrated, and al-Ḥākim graded the report sound.[^s3.244] The story was transmitted from him at length through his son Hishām and grandson Ḥarām.[^i2.24]
 
 ## The Conquest of Makkah and death
 
-Ḥubaysh was present at the Conquest with the Messenger of Allāh ﷺ.[^i2.24] The Prophet ﷺ ordered [[Khālid b. al-Walīd]] to enter Makkah from its upper part, at Kadāʾ, and two men of Khālid's horse were killed that day: Ḥubaysh b. al-Ashʿar and [[Kurz b. Jābir al-Fihrī]].[^bukh4280] The two had strayed from the army and taken another road.[^i5.435] In another account they were two of the men of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, and were the only Muslims killed.[^s5.229]
+Ḥubaysh was present at the Conquest with the Messenger of Allāh ﷺ.[^i2.24] The Prophet ﷺ ordered [[Khālid b. al-Walīd]] to enter Makkah from its upper part, at Kadāʾ, and two men of Khālid's horse were killed that day: Ḥubaysh b. al-Ashʿar and [[Kurz b. Jābir al-Fihrī]] ﵁.[^bukh4280] The two had strayed from the army and taken another road.[^i5.435] In another account they were two of the men of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, and were the only Muslims killed.[^s5.229]
 
 ## References
 

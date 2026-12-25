@@ -40,7 +40,7 @@ The delegation of ʿAbd al-Qays told him that the polytheists of Muḍar lay bet
 
 When a group of [[Banū Tamīm]] came ([[Wafd Banī Tamīm]]), he said to them: "Accept the glad tidings, Banū Tamīm." They replied that he had given them glad tidings, so he should give them something, and the effect of this was seen in his face. A group from Yemen then came and accepted the glad tidings that Banū Tamīm had not.[^bukh4365] Of the people of Yemen he said that they had the tenderest hearts, and that faith is Yemeni and wisdom is Yemeni.[^bukh4388]
 
-Musaylimah the Liar came with many of his people ([[Wafd Banī Ḥanīfah]]), saying that he would follow Muḥammad if he named him to come after him. The Prophet ﷺ went to him with [[Thābit b. Qays]], a piece of palm branch in his hand, and said: "If you asked me for this piece, I would not give it to you."[^bukh4373]
+Musaylimah the Liar came with many of his people ([[Wafd Banī Ḥanīfah]]), saying that he would follow Muḥammad if he named him to come after him. The Prophet ﷺ went to him with [[Thābit b. Qays]] ﵁, a piece of palm branch in his hand, and said: "If you asked me for this piece, I would not give it to you."[^bukh4373]
 
 Al-ʿĀqib and al-Sayyid, the two leaders of Najrān, came wanting an exchange of curses with him, but one warned the other against it: if he was a prophet and they did so, neither they nor their descendants would prosper. They agreed to give what he had asked of them and requested a trustworthy man, and he sent [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁, whom he called the trustworthy one of this community ([[Wafd Najrān]]).[^bukh4380][^bukh4381]
 

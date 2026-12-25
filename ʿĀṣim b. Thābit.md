@@ -32,7 +32,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 3989, 4086; *al-Iṣābah*, n
 
 ## Lineage and family
 
-He was ʿĀṣim b. Thābit b. Abī al-Aqlaḥ; Abū al-Aqlaḥ was Qays b. ʿIṣmah b. al-Nuʿmān b. Mālik b. Umayyah b. Ṣubayʿah b. Zayd b. Mālik b. ʿAmr b. ʿAwf, of the [[al-Anṣār|Anṣār]].[^i3.460] His brother ʿĀmir b. Thābit was also at Badr.[^s4.107] ʿĀṣim was the grandfather of ʿĀṣim b. [[ʿUmar b. al-Khaṭṭāb|ʿUmar b. al-Khaṭṭāb]], through the latter's mother.[^bukh4086][^i3.460] He was one of the first and foremost of the Anṣār,[^i3.460] and the Prophet ﷺ paired him in brotherhood with [[ʿAbdullāh b. Jaḥsh]].[^s3.366]
+He was ʿĀṣim b. Thābit b. Abī al-Aqlaḥ; Abū al-Aqlaḥ was Qays b. ʿIṣmah b. al-Nuʿmān b. Mālik b. Umayyah b. Ṣubayʿah b. Zayd b. Mālik b. ʿAmr b. ʿAwf, of the [[al-Anṣār|Anṣār]].[^i3.460] His brother ʿĀmir b. Thābit was also at Badr.[^s4.107] ʿĀṣim was the grandfather of ʿĀṣim b. [[ʿUmar b. al-Khaṭṭāb|ʿUmar b. al-Khaṭṭāb]], through the latter's mother.[^bukh4086][^i3.460] He was one of the first and foremost of the Anṣār,[^i3.460] and the Prophet ﷺ paired him in brotherhood with [[ʿAbdullāh b. Jaḥsh]] ﵁.[^s3.366]
 
 ## How to fight
 
@@ -62,15 +62,15 @@ Hudhayl wanted to take ʿĀṣim's head and sell it to Sulāfah.[^s6.41] Some of
 
 ## After his death
 
-The Prophet ﷺ grieved intensely for ʿĀṣim, Khubayb and their companions who were killed at al-Rajīʿ; he later led the [[Ghazwat Banī Liḥyān|expedition against Banū Liḥyān]], and at Baṭn Ghurān, where his companions had been struck down, he asked Allāh's mercy on them and prayed for them.[^s5.30] [[Ḥassān b. Thābit|Ḥassān]] composed verses on Khubayb and ʿĀṣim in which he denounced Hudhayl and Liḥyān.[^i3.461] When some hypocrites said of the men lost at al-Rajīʿ that they had neither stayed with their families nor delivered their master's message, verses of [[Sūrat al-Baqarah]] (2:204–206) were revealed, according to [[Ibn Isḥāq]]; others say they were revealed about [[al-Akhnas b. Sharīq]].[^s6.46] In a boast between al-Aws and [[al-Khazraj]], al-Aws counted among their own "the one whom the hornets protected, ʿĀṣim b. Thābit".[^s3.184]
+The Prophet ﷺ grieved intensely for ʿĀṣim, Khubayb and their companions who were killed at al-Rajīʿ; he later led the [[Ghazwat Banī Liḥyān|expedition against Banū Liḥyān]], and at Baṭn Ghurān, where his companions had been struck down, he asked Allāh's mercy on them and prayed for them.[^s5.30] [[Ḥassān b. Thābit|Ḥassān]] ﵁ composed verses on Khubayb and ʿĀṣim in which he denounced Hudhayl and Liḥyān.[^i3.461] When some hypocrites said of the men lost at al-Rajīʿ that they had neither stayed with their families nor delivered their master's message, verses of [[Sūrat al-Baqarah]] (2:204–206) were revealed, according to [[Ibn Isḥāq]]; others say they were revealed about [[al-Akhnas b. Sharīq]].[^s6.46] In a boast between al-Aws and [[al-Khazraj]], al-Aws counted among their own "the one whom the hornets protected, ʿĀṣim b. Thābit".[^s3.184]
 
 ## Disputed points
 
-**The command at al-Rajīʿ.** One report makes [[Marthad b. Abī Marthad al-Ghanawī|Marthad b. Abī Marthad]] the commander and gives ʿĀṣim as an alternative. Al-Ṣāliḥī judges ʿĀṣim correct, since [[al-Bukhārī]] relates it from [[Abū Hurayrah]].[^s6.40]
+**The command at al-Rajīʿ.** One report makes [[Marthad b. Abī Marthad al-Ghanawī|Marthad b. Abī Marthad]] ﵁ the commander and gives ʿĀṣim as an alternative. Al-Ṣāliḥī judges ʿĀṣim correct, since [[al-Bukhārī]] relates it from [[Abū Hurayrah]] ﵁.[^s6.40]
 
-**The killer of ʿUqbah b. Abī Muʿayṭ.** Ibn Isḥāq names ʿĀṣim and [[Ibn Hishām]] names [[ʿAlī b. Abī Ṭālib]].[^s4.64] A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] by way of al-Kalbī names ʿĀṣim's father, Thābit; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the known view is that it was ʿĀṣim.[^i1.533] Ibn Ḥajar also suggests that ʿUqbah may have been the great man of Quraysh for whose death they sought ʿĀṣim's body.[^s6.41]
+**The killer of ʿUqbah b. Abī Muʿayṭ.** Ibn Isḥāq names ʿĀṣim and [[Ibn Hishām]] names [[ʿAlī b. Abī Ṭālib]] ﵁.[^s4.64] A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] by way of al-Kalbī names ʿĀṣim's father, Thābit; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the known view is that it was ʿĀṣim.[^i1.533] Ibn Ḥajar also suggests that ʿUqbah may have been the great man of Quraysh for whose death they sought ʿĀṣim's body.[^s6.41]
 
-**The sons of Sulāfah.** In one account ʿĀṣim killed Musāfiʿ and al-Ḥārith, and al-Julās was killed by [[Ṭalḥah b. ʿUbaydillāh]].[^s4.194] In the account of Ibn Isḥāq and others, the two sons of Sulāfah whom ʿĀṣim killed were Musāfiʿ and al-Julās.[^s6.41]
+**The sons of Sulāfah.** In one account ʿĀṣim killed Musāfiʿ and al-Ḥārith, and al-Julās was killed by [[Ṭalḥah b. ʿUbaydillāh]] ﵁.[^s4.194] In the account of Ibn Isḥāq and others, the two sons of Sulāfah whom ʿĀṣim killed were Musāfiʿ and al-Julās.[^s6.41]
 
 ## References
 

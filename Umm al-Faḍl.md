@@ -75,7 +75,7 @@ When she heard her son ʿAbdullāh reciting *Sūrat al-Mursalāt*, she told him 
 
 ## Children
 
-Her eldest son was [[al-Faḍl b. al-ʿAbbās|al-Faḍl]] ﵁, from whom she and al-ʿAbbās took their kunyahs.[^i5.287] Al-ʿAbbās's children al-Faḍl, ʿAbdullāh, ʿUbaydullāh, [[Qutham b. al-ʿAbbās|Qutham]], Maʿbad and Umm Ḥabīb had one mother. It was said that no sons of one mother had graves as far apart as hers: al-Faḍl died in Syria at al-Yarmūk, ʿAbdullāh at [[al-Ṭāʾif]], ʿUbaydullāh at [[al-Madīnah al-Munawwarah|Madīnah]], Qutham at Samarqand and Maʿbad in Ifrīqiyah.[^s11.83]
+Her eldest son was [[al-Faḍl b. al-ʿAbbās|al-Faḍl]] ﵁, from whom she and al-ʿAbbās took their kunyahs.[^i5.287] Al-ʿAbbās's children al-Faḍl, ʿAbdullāh, ʿUbaydullāh, [[Qutham b. al-ʿAbbās|Qutham]] ﵁, Maʿbad and Umm Ḥabīb had one mother. It was said that no sons of one mother had graves as far apart as hers: al-Faḍl died in Syria at al-Yarmūk, ʿAbdullāh at [[al-Ṭāʾif]], ʿUbaydullāh at [[al-Madīnah al-Munawwarah|Madīnah]], Qutham at Samarqand and Maʿbad in Ifrīqiyah.[^s11.83]
 
 ## Narration and death
 
@@ -87,7 +87,7 @@ The child she nursed is [[al-Ḥasan b. ʿAlī|al-Ḥasan]] in the report of Qā
 
 Tammām is named as her son among those who narrated from her,[^i8.450] but also as one of the children of al-ʿAbbās by a Greek woman.[^s11.83]
 
-A report of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ mentions two women with the Prophet ﷺ in the earliest days of Islam. They are identified as [[Khadījah bint Khuwaylid|Khadījah]] ﵂ and either [[Umm Ayman]] or Sumayyah. One of [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s teachers, following al-Dimyāṭī, took one of them to be Umm al-Faḍl. Ibn Ḥajar finds this unclear: although she was early in Islam, she is not mentioned among the foremost.[^s2.306]
+A report of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ mentions two women with the Prophet ﷺ in the earliest days of Islam. They are identified as [[Khadījah bint Khuwaylid|Khadījah]] ﵂ and either [[Umm Ayman]] ﵂ or Sumayyah. One of [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s teachers, following al-Dimyāṭī, took one of them to be Umm al-Faḍl. Ibn Ḥajar finds this unclear: although she was early in Islam, she is not mentioned among the foremost.[^s2.306]
 
 ## References
 

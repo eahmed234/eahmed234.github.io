@@ -85,7 +85,7 @@ She narrated ḥadīth from the Prophet ﷺ. Among those who narrated from her w
 
 ## After the Prophet ﷺ
 
-Neither Zaynab nor [[Sawdah bint Zamʿah|Sawdah]] performed the pilgrimage after the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], because of what the Prophet ﷺ had told his wives about staying at home afterwards; both swore that no riding beast would move them after him.[^b10.108]
+Neither Zaynab nor [[Sawdah bint Zamʿah|Sawdah]] ﵂ performed the pilgrimage after the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], because of what the Prophet ﷺ had told his wives about staying at home afterwards; both swore that no riding beast would move them after him.[^b10.108]
 
 When ʿUmar sent Zaynab her stipend, she said that others of her sisters were better able to share it out, and on being told that it was all hers, screened herself from it. She had it poured out and covered, and had Barzah bint Rāfiʿ take it by the handful to families among her kin and orphans. When Barzah said that they too had a share in it, Zaynab gave her what was left under the garment, eighty-five dirhams. She then prayed that no stipend from ʿUmar should reach her after that year, and she died.[^s11.204] In another report the stipend was twelve thousand, which she took for one year only, calling such money a trial and dividing it among her kin and the needy. ʿUmar then sent her a thousand dirhams to keep, and she gave that away too.[^i8.155]
 

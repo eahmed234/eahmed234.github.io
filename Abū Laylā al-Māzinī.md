@@ -35,7 +35,7 @@ primary_source: "*al-Iṣābah*, 4:297–298 (no. 5205)"
 
 ## Lineage and family
 
-He was ʿAbd al-Raḥmān b. Kaʿb b. ʿAmr b. ʿAwf b. Mabdhūl b. ʿAmr al-Anṣārī al-Māzinī.[^i4.297] His sister was [[Nusaybah bint Kaʿb]] (Umm ʿUmārah) ﵂, of Banū Māzin b. al-Najjār.[^i8.441] His brother ʿAbdullāh b. Kaʿb[^i4.298] was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i8.441]
+He was ʿAbd al-Raḥmān b. Kaʿb b. ʿAmr b. ʿAwf b. Mabdhūl b. ʿAmr al-Anṣārī al-Māzinī.[^i4.297] His sister was [[Nusaybah bint Kaʿb]] ﵂ (Umm ʿUmārah) ﵂, of Banū Māzin b. al-Najjār.[^i8.441] His brother ʿAbdullāh b. Kaʿb[^i4.298] was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i8.441]
 
 ## The palms of Banū al-Naḍīr
 
@@ -45,7 +45,7 @@ During the [[Ghazwat Banī al-Naḍīr|campaign against Banū al-Naḍīr]], the
 
 Abū Laylā was one of the weepers (*al-bakkāʾūn*),[^i4.298] poor men who came to the Prophet ﷺ asking for mounts for the expedition of Tabūk. He told them that he had nothing to carry them on, and they turned back with their eyes overflowing with tears. They were seven; their names are disputed, but Abū Laylā's is among those agreed upon.[^s5.438] Concerning the weepers came down the words «تولوا وأعينهم تفيض من الدمع حزنا», "they turned back, their eyes overflowing with tears in grief" ([[Sūrat al-Tawbah]] 9:92).[^i4.298]
 
-As they left, [[Yāmīn b. ʿUmayr|Yāmīn b. ʿAmr]] al-Naḍrī met Abū Laylā and ʿAbdullāh b. Mughaffal, both weeping, and asked them why. They said that the Messenger of Allāh ﷺ had nothing to carry them on, that they had nothing to sustain them on the march, and that they hated to miss a campaign with him. He gave them a camel of his used for carrying water, and two *ṣāʿ*s of dates each.[^s5.439]
+As they left, [[Yāmīn b. ʿUmayr|Yāmīn b. ʿAmr]] al-Naḍrī ﵁ met Abū Laylā and ʿAbdullāh b. Mughaffal, both weeping, and asked them why. They said that the Messenger of Allāh ﷺ had nothing to carry them on, that they had nothing to sustain them on the march, and that they hated to miss a campaign with him. He gave them a camel of his used for carrying water, and two *ṣāʿ*s of dates each.[^s5.439]
 
 ## Campaigns
 

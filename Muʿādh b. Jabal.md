@@ -43,7 +43,7 @@ He was fair and bright of face, with gleaming front teeth and dark-rimmed eyes, 
 
 ## Islam
 
-Muʿādh accepted Islam and was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]]. After they had accepted Islam, he and other young men of Banū Salimah, [[Muʿādh b. ʿAmr b. al-Jamūḥ|Muʿādh b. ʿAmr]] among them, used to go by night to the idol of [[ʿAmr b. al-Jamūḥ]], carry it off and throw it into one of the pits of the clan.[^s3.222]
+Muʿādh accepted Islam and was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]]. After they had accepted Islam, he and other young men of Banū Salimah, [[Muʿādh b. ʿAmr b. al-Jamūḥ|Muʿādh b. ʿAmr]] among them, used to go by night to the idol of [[ʿAmr b. al-Jamūḥ]] ﵁, carry it off and throw it into one of the pits of the clan.[^s3.222]
 
 ## Life with the Prophet ﷺ
 
@@ -75,19 +75,19 @@ When al-Aswad al-ʿAnsī took Ṣanʿāʾ, Muʿādh fled, and went with Abū Mū
 
 ## Qurʾān, knowledge and merits
 
-The Prophet ﷺ said: "Seek the recitation of the Qurʾān from four": [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], [[Sālim Mawlā Abī Ḥudhayfah]], [[Ubayy b. Kaʿb|Ubayy]] and Muʿādh.[^bukh3806][^musl2464] Anas said that four collected the Qurʾān in the Prophet's ﷺ time, all of the Anṣār: Ubayy, Muʿādh, Abū Zayd and [[Zayd b. Thābit]].[^bukh3810] Another report counts six of the Anṣār, Muʿādh among them.[^s11.330]
+The Prophet ﷺ said: "Seek the recitation of the Qurʾān from four": [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], [[Sālim Mawlā Abī Ḥudhayfah]] ﵁, [[Ubayy b. Kaʿb|Ubayy]] ﵁ and Muʿādh.[^bukh3806][^musl2464] Anas said that four collected the Qurʾān in the Prophet's ﷺ time, all of the Anṣār: Ubayy, Muʿādh, Abū Zayd and [[Zayd b. Thābit]] ﵁.[^bukh3810] Another report counts six of the Anṣār, Muʿādh among them.[^s11.330]
 
 He was one of those who gave legal opinions in the Prophet's ﷺ lifetime.[^s11.328] The Prophet ﷺ is reported to have said that the most knowledgeable of them in the lawful and the forbidden was Muʿādh, and, in a *mursal* report, that Muʿādh would come on the Day of Resurrection ahead of the people by a *ratwah*.[^i6.109] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] once recited, "Muʿādh was an *ummah*, devoutly obedient to Allāh", and, when told that he had forgotten the verse, said that he had not, for they used to liken Muʿādh to Ibrāhīm ﵊. In a story told by elders to Abū Sufyān, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said: "Women are unable to give birth to the like of Muʿādh; were it not for Muʿādh, ʿUmar would have perished."[^i6.108]
 
-He narrated ḥadīths from the Prophet ﷺ. Among those who narrated from him were ʿUmar, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], [[Abū Qatādah al-Anṣārī|Abū Qatādah]] and ʿAbd al-Raḥmān b. Samurah, as well as senior Followers.[^i6.108]
+He narrated ḥadīths from the Prophet ﷺ. Among those who narrated from him were ʿUmar, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ and ʿAbd al-Raḥmān b. Samurah, as well as senior Followers.[^i6.108]
 
 ## After the Prophet ﷺ
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ confirmed him in teaching the people of al-Yaman,[^b10.81] and Muʿādh came back from there in Abū Bakr's caliphate.[^i6.109] He then went to al-Shām and remained there until his death.[^b10.81] According to one account he commanded the right wing of the Muslim army against the Romans; another places [[ʿAmr b. al-ʿĀṣ]] there, with [[Shuraḥbīl b. Ḥasanah]].[^b9.553] When he heard, during the siege of Damascus, that some had judged [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] incapable and preferred [[Khālid b. al-Walīd]], he was angry and said that Abū ʿUbaydah was among the best of those who walked on the earth.[^i3.477]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ confirmed him in teaching the people of al-Yaman,[^b10.81] and Muʿādh came back from there in Abū Bakr's caliphate.[^i6.109] He then went to al-Shām and remained there until his death.[^b10.81] According to one account he commanded the right wing of the Muslim army against the Romans; another places [[ʿAmr b. al-ʿĀṣ]] there, with [[Shuraḥbīl b. Ḥasanah]] ﵁.[^b9.553] When he heard, during the siege of Damascus, that some had judged [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ incapable and preferred [[Khālid b. al-Walīd]], he was angry and said that Abū ʿUbaydah was among the best of those who walked on the earth.[^i3.477]
 
 ## Death
 
-When Abū ʿUbaydah was stricken by the plague he appointed Muʿādh to succeed him, and Muʿādh was then stricken too.[^b10.81] He appointed [[Yazīd b. Abī Sufyān]] to succeed him, and ʿUmar confirmed the appointment.[^i6.517] This was the plague of ʿAmwās.[^b9.164]
+When Abū ʿUbaydah was stricken by the plague he appointed Muʿādh to succeed him, and Muʿādh was then stricken too.[^b10.81] He appointed [[Yazīd b. Abī Sufyān]] ﵁ to succeed him, and ʿUmar confirmed the appointment.[^i6.517] This was the plague of ʿAmwās.[^b9.164]
 
 According to one report, when [[ʿAmr b. al-ʿĀṣ]] urged the people to withdraw from the plague, calling it a filth, Muʿādh stood and said that it was a mercy to them and the supplication of their Prophet ﷺ, from whom he had heard that through it Allāh would grant martyrdom to them and their children.[^b9.165] He prayed that he and his family be given the fullest share of it. He was then struck in the index finger, and looked at it saying, "O Allāh, bless it"; his son was struck after him.[^b9.166] His son ʿAbd al-Raḥmān, a man of merit, was with him at al-Yarmūk and died in the same plague.[^i5.38]
 

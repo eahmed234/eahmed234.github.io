@@ -59,7 +59,7 @@ Manāt stood at al-Mushallal and belonged to al-Aws, [[al-Khazraj]] and Ghassān
 
 **Command at Dhū Qarad.** Al-Wāqidī and [[Ibn Saʿd]] report that the Prophet ﷺ tied a banner on al-Miqdād's lance, but hold it established that he gave command of the party to Saʿd b. Zayd, and that people ascribed it to al-Miqdād because of Ḥassān's verse.[^s5.97]
 
-**The expedition against the ʿUraniyyīn.** Ibn Isḥāq and most authorities name [[Kurz b. Jābir al-Fihrī|Kurz b. Jābir]] as commander of the [[Sariyyat al-ʿUraniyyīn|expedition against the ʿUraniyyīn]]. Mūsā b. ʿUqbah gives the commander's name as Saʿīd, with an added letter *yāʾ*, whereas others give it as Saʿd b. Zayd al-Ashhalī. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] suggests that Saʿd may have been the head of the Anṣār and Kurz the commander of the whole party.[^s6.117]
+**The expedition against the ʿUraniyyīn.** Ibn Isḥāq and most authorities name [[Kurz b. Jābir al-Fihrī|Kurz b. Jābir]] ﵁ as commander of the [[Sariyyat al-ʿUraniyyīn|expedition against the ʿUraniyyīn]]. Mūsā b. ʿUqbah gives the commander's name as Saʿīd, with an added letter *yāʾ*, whereas others give it as Saʿd b. Zayd al-Ashhalī. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] suggests that Saʿd may have been the head of the Anṣār and Kurz the commander of the whole party.[^s6.117]
 
 **Namesakes.** Abū ʿAmr al-ʿAskarī and Abū Nuʿaym held that he was the Saʿd b. Zayd who reported giving the Prophet ﷺ a sword as a present. Ibn Ḥajar rejects this as an error: that narrator is a different man, Saʿd b. Zayd b. Saʿd al-Ashhalī.[^i3.51][^i3.52] Al-Baghawī also distinguished him from another Saʿd b. Zayd al-Anṣārī.[^i3.52]
 

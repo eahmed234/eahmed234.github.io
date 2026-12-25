@@ -39,7 +39,7 @@ Abū Lahab, whose name was ʿAbd al-ʿUzzā b. [[ʿAbd al-Muṭṭalib]], was a 
 
 ## Name and family
 
-Four of the Prophet's ﷺ paternal uncles lived to see Islam: [[Abū Ṭālib]], Abū Lahab, [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]], of whom the last two accepted it.[^s2.432] Abū Lahab is also called Abū ʿUtbah.[^s2.377][^s2.435]
+Four of the Prophet's ﷺ paternal uncles lived to see Islam: [[Abū Ṭālib]], Abū Lahab, [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, of whom the last two accepted it.[^s2.432] Abū Lahab is also called Abū ʿUtbah.[^s2.377][^s2.435]
 
 Thuwaybah, a slave woman whom Abū Lahab had freed, suckled the Prophet ﷺ,[^bukh5101] for a few days before Ḥalīmah took him.[^s11.83] She also suckled Ḥamzah.[^i2.105] After Abū Lahab's death one of his family was shown him in a very bad state. Asked what he had met, he answered that he had met nothing since leaving them, except that he had been given drink "in this" for freeing Thuwaybah.[^bukh5101]
 
@@ -51,7 +51,7 @@ When the verse "Warn your closest kin" came down, the Prophet ﷺ climbed [[al-�
 
 Other reports describe gatherings of the Prophet's ﷺ kin alone. In one, his aunts advised him to call them but to leave out ʿAbd al-ʿUzzā, who would not answer him. Abū Lahab nevertheless hurried to him, expecting him to give up what they disliked, and told him to say what he wished but to leave off the prayer. He warned that their people had no strength against all the Arabs; that if the Prophet ﷺ persisted, his own family were the most fitting to seize and confine him, as that would be easier for them than an attack on him by the clans of Quraysh with the Arabs reinforcing them; and that he had never seen anyone bring his kin anything worse. The Prophet ﷺ fell silent and did not speak in that gathering.[^s2.322]
 
-When the Prophet ﷺ spoke to them of his message, Abū Ṭālib promised to defend him, while Abū Lahab urged Banū ʿAbd al-Muṭṭalib to restrain him before others did. [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] asked him whether it became him to forsake his brother's son, since the learned had long told of a prophet to come from the stock of ʿAbd al-Muṭṭalib. He dismissed this as falsehood and the talk of women, and asked what strength they would have if Quraysh and the Arabs rose against them.[^s2.323]
+When the Prophet ﷺ spoke to them of his message, Abū Ṭālib promised to defend him, while Abū Lahab urged Banū ʿAbd al-Muṭṭalib to restrain him before others did. [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ asked him whether it became him to forsake his brother's son, since the learned had long told of a prophet to come from the stock of ʿAbd al-Muṭṭalib. He dismissed this as falsehood and the talk of women, and asked what strength they would have if Quraysh and the Arabs rose against them.[^s2.323]
 
 [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ related that he prepared a meal for Banū ʿAbd al-Muṭṭalib, about forty men, among them Abū Ṭālib, Ḥamzah, al-ʿAbbās and Abū Lahab. When the Prophet ﷺ wanted to speak, Abū Lahab spoke first, saying, "How thoroughly your companion has bewitched you!" They dispersed before the Prophet ﷺ could address them.[^s2.324]
 
@@ -73,7 +73,7 @@ At the pilgrimage seasons, as the Prophet ﷺ offered himself to the tribes for 
 
 When Quraysh were preparing to march out, anyone who stayed behind sent a man in his place, but Abū Lahab refused to go or to send anyone. What kept him back was a dream of ʿĀtikah, for he used to say that her dream was as good as something taken by the hand. It is also said that he sent al-ʿĀṣ b. Hishām in his place, hiring him for four thousand dirhams that al-ʿĀṣ owed him and could not pay.[^s4.21] None of the nobles of Quraysh stayed behind except him.[^s4.22]
 
-[[Abū Rāfiʿ]] ﵁, then a servant of al-ʿAbbās, related that the news of the defeat humbled Abū Lahab, while the Muslims of al-ʿAbbās's household found strength in it. He sat by the chamber of [[Zamzam]] where Abū Rāfiʿ was shaping cups, and asked [[Abū Sufyān b. al-Ḥārith]], who had just arrived, how the people had fared. Abū Sufyān said that they had turned their backs to the enemy, and that they had met white men on piebald horses between sky and earth. Abū Rāfiʿ said, "Those, by Allāh, were the angels." Abū Lahab struck him hard in the face, threw him to the ground and knelt on him, beating him. [[Umm al-Faḍl]] struck Abū Lahab with one of the poles of the chamber, wounding him badly in the head, and said, "You thought him weak because his master was away." He went off humiliated.[^s4.67]
+[[Abū Rāfiʿ]] ﵁, then a servant of al-ʿAbbās, related that the news of the defeat humbled Abū Lahab, while the Muslims of al-ʿAbbās's household found strength in it. He sat by the chamber of [[Zamzam]] where Abū Rāfiʿ was shaping cups, and asked [[Abū Sufyān b. al-Ḥārith]], who had just arrived, how the people had fared. Abū Sufyān said that they had turned their backs to the enemy, and that they had met white men on piebald horses between sky and earth. Abū Rāfiʿ said, "Those, by Allāh, were the angels." Abū Lahab struck him hard in the face, threw him to the ground and knelt on him, beating him. [[Umm al-Faḍl]] ﵂ struck Abū Lahab with one of the poles of the chamber, wounding him badly in the head, and said, "You thought him weak because his master was away." He went off humiliated.[^s4.67]
 
 ## Death
 
@@ -83,7 +83,7 @@ Ibn al-Jazarī relates that Abū Lahab was seen after his death in a dream and s
 
 ## His children
 
-[[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, daughter of the Prophet ﷺ, was married to ʿUtbah, and her sister [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] to ʿUtaybah. Abū Lahab ordered his sons to divorce them; ʿUtbah parted from Ruqayyah before consummating the marriage, and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ married her.[^s11.33][^i8.138]
+[[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, daughter of the Prophet ﷺ, was married to ʿUtbah, and her sister [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] ﵂ to ʿUtaybah. Abū Lahab ordered his sons to divorce them; ʿUtbah parted from Ruqayyah before consummating the marriage, and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ married her.[^s11.33][^i8.138]
 
 ʿUtbah and Muʿattib accepted Islam on the day of the [[Fatḥ Makkah|Conquest]]. They had fled, and al-ʿAbbās brought them to the Prophet ﷺ, who said that he had asked his Lord for these two sons of his uncle and had been granted them.[^s5.250][^s11.140] They stood firm with him at [[Ghazwat Ḥunayn|Ḥunayn]], where Muʿattib lost an eye, and were present at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]]. They remained in Makkah and did not come to [[al-Madīnah al-Munawwarah|Madīnah]].[^s11.84][^s11.140]
 

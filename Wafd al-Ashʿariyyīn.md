@@ -23,7 +23,7 @@ The delegation of the Ashʿarīs (*Wafd al-Ashʿariyyīn*) was the coming to the
 
 ## The voyage from Yemen
 
-Abū Mūsā set out with two elder brothers, Abū Burdah and Abū Ruhm. The men of his people numbered some (*biḍʿ*), or fifty-three, or fifty-two, the report being unsure which was said. Their ship cast them to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] in al-Ḥabashah, where they found Jaʿfar and his companions. Jaʿfar told them that the Messenger of Allāh ﷺ had sent his party there and ordered them to stay, and asked the newcomers to stay with them. They did so until they all arrived together.[^bukh4230][^musl2502][^s5.135]
+Abū Mūsā set out with two elder brothers, Abū Burdah and Abū Ruhm. The men of his people numbered some (*biḍʿ*), or fifty-three, or fifty-two, the report being unsure which was said. Their ship cast them to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] ﵁ in al-Ḥabashah, where they found Jaʿfar and his companions. Jaʿfar told them that the Messenger of Allāh ﷺ had sent his party there and ordered them to stay, and asked the newcomers to stay with them. They did so until they all arrived together.[^bukh4230][^musl2502][^s5.135]
 
 ## Arrival at Khaybar
 

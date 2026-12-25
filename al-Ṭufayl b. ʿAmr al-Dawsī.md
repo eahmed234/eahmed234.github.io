@@ -50,7 +50,7 @@ He told the Prophet ﷺ that he was obeyed among his people, and asked him to pr
 
 ## Calling Daws
 
-His father, a very old man, came to him, and al-Ṭufayl told him to keep away, for he had become a Muslim. His father replied that his son's religion was his own; he washed, purified his clothes and accepted Islam.[^s2.417][^s6.337] His wife did the same, but his mother did not accept Islam.[^s2.418] When he called Daws, according to one report [[Abū Hurayrah]] alone answered him.[^i3.424]
+His father, a very old man, came to him, and al-Ṭufayl told him to keep away, for he had become a Muslim. His father replied that his son's religion was his own; he washed, purified his clothes and accepted Islam.[^s2.417][^s6.337] His wife did the same, but his mother did not accept Islam.[^s2.418] When he called Daws, according to one report [[Abū Hurayrah]] ﵁ alone answered him.[^i3.424]
 
 Al-Ṭufayl came to the Prophet ﷺ with his companions and said that Daws had disobeyed and refused, and asked him to invoke Allāh against them. It was said, "Daws are destroyed," but he said: «اللهم اهد دوسا وأت بهم» ("O Allāh, guide Daws and bring them").[^bukh2937][^bukh4392][^bukh6397][^musl2524] In another report Daws were slow to answer, al-Ṭufayl complained that fornication had defeated his efforts with them, and the Prophet ﷺ, after praying for them, told him to go back to his people and be gentle with them.[^s2.418] In one account, when the Prophet ﷺ prayed for them, al-Ṭufayl said that this was not what he had wanted, and the Prophet ﷺ answered that there were many like him among them.[^i3.424]
 
@@ -66,7 +66,7 @@ In another report al-Ṭufayl stayed in his people's land, calling them to Islam
 
 In Shawwāl of 8 AH, when the Prophet ﷺ intended to march to [[al-Ṭāʾif]], he sent al-Ṭufayl to destroy Dhū al-Kaffayn, a wooden idol that had belonged to ʿAmr b. Ḥumamah al-Dawsī. He ordered him to seek reinforcement from his people and to meet him at al-Ṭāʾif. Al-Ṭufayl went quickly, destroyed the idol and set it alight, saying: «يا ذا الكفين لست من عبادكا» ("O Dhū al-Kaffayn, I am not one of your worshippers"), adding "our birth is older than yours" and that he had stuffed fire into its heart.[^s6.210]
 
-Four hundred of his people came down with him in haste and reached the Prophet ﷺ at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] four days after his arrival.[^s6.210] It is said that al-Ṭufayl brought a catapult and testudos (covered siege devices used to approach and breach walls), though others name Yazīd b. Zamʿah or [[Khālid b. Saʿīd]].[^s5.385][^s6.210] When the people of al-Azd were asked who would carry their banner, al-Ṭufayl named al-Nuʿmān b. al-Rāziyah al-Lahbī, who used to carry it in the Jāhiliyyah, and the answer was approved.[^s6.210]
+Four hundred of his people came down with him in haste and reached the Prophet ﷺ at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] four days after his arrival.[^s6.210] It is said that al-Ṭufayl brought a catapult and testudos (covered siege devices used to approach and breach walls), though others name Yazīd b. Zamʿah or [[Khālid b. Saʿīd]] ﵁.[^s5.385][^s6.210] When the people of al-Azd were asked who would carry their banner, al-Ṭufayl named al-Nuʿmān b. al-Rāziyah al-Lahbī, who used to carry it in the Jāhiliyyah, and the answer was approved.[^s6.210]
 
 ## Later life and death
 

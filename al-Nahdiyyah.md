@@ -28,7 +28,7 @@ Abū Bakr asked their price, and when she had named it he said, "I have taken th
 
 ## Among those freed by Abū Bakr
 
-Al-Nahdiyyah and her daughter are counted among seven people, all tormented for Allāh, whom Abū Bakr freed. The others were [[Bilāl b. Rabāḥ|Bilāl]], [[ʿĀmir b. Fuhayrah]], [[Zunnīrah al-Rūmiyyah|Zunnīrah]], [[Lubaybah|the slave-girl of Banū al-Muʾammal]] and [[Umm ʿUnays|Umm ʿUbays]].[^i4.147][^i8.434]
+Al-Nahdiyyah and her daughter are counted among seven people, all tormented for Allāh, whom Abū Bakr freed. The others were [[Bilāl b. Rabāḥ|Bilāl]] ﵁, [[ʿĀmir b. Fuhayrah]] ﵁, [[Zunnīrah al-Rūmiyyah|Zunnīrah]] ﵂, [[Lubaybah|the slave-girl of Banū al-Muʾammal]] and [[Umm ʿUnays|Umm ʿUbays]] ﵂.[^i4.147][^i8.434]
 
 ## References
 

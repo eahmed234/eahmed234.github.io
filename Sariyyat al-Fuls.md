@@ -21,7 +21,7 @@ primary_source: "*Subul al-Hudā*, 6:218–219"
 # Sariyyat al-Fuls (سرية علي بن أبي طالب إلى الفلس)
 *The expedition of ʿAlī b. Abī Ṭālib to demolish al-Fuls, an idol of Ṭayyiʾ*
 
-Sariyyat al-Fuls was an expedition that the Prophet ﷺ sent under [[ʿAlī b. Abī Ṭālib]] ﵁ in Rabīʿ al-Ākhir 9 AH to demolish al-Fuls, an idol of the tribe of Ṭayyiʾ.[^s6.218] ʿAlī's force raided the settlement of the family of Ḥātim at dawn, destroyed the idol, and took captives and livestock.[^s6.218] Among the captives was Saffānah, the sister of [[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]]; the Prophet ﷺ released her, and ʿAdī later came to him on her advice.[^s6.218]
+Sariyyat al-Fuls was an expedition that the Prophet ﷺ sent under [[ʿAlī b. Abī Ṭālib]] ﵁ in Rabīʿ al-Ākhir 9 AH to demolish al-Fuls, an idol of the tribe of Ṭayyiʾ.[^s6.218] ʿAlī's force raided the settlement of the family of Ḥātim at dawn, destroyed the idol, and took captives and livestock.[^s6.218] Among the captives was Saffānah, the sister of [[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]] ﵁; the Prophet ﷺ released her, and ʿAdī later came to him on her advice.[^s6.218]
 
 ## The force
 

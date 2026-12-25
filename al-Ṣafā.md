@@ -28,7 +28,7 @@ primary_source: "[[Ṣaḥīḥ al-Bukhārī]]; [[Ṣaḥīḥ Muslim]]; [[Subul
 Al-Ṣafā is a hill in [[Makkah al-Mukarramah|Makkah]] which, with [[al-Marwah]], is named in the Qurʾān among the rites of Allāh.[^bukh1643][^s1.149][^s1.150] On it the Prophet ﷺ stood to warn his kin,[^bukh4770] and from it he began the going between the two hills in his pilgrimage.[^musl1218]
 
 ## Location
-The gate of [[al-Masjid al-Ḥarām]] nearest to al-Ṣafā was that of [[Banū Makhzūm]], called the Gate of al-Ṣafā.[^musl1218b] Between al-Ṣafā and al-Marwah lies the bed of a valley.[^musl1218] The house of [[al-Arqam b. Abī al-Arqam]] stood by al-Ṣafā.[^s2.320]
+The gate of [[al-Masjid al-Ḥarām]] nearest to al-Ṣafā was that of [[Banū Makhzūm]], called the Gate of al-Ṣafā.[^musl1218b] Between al-Ṣafā and al-Marwah lies the bed of a valley.[^musl1218] The house of [[al-Arqam b. Abī al-Arqam]] ﵁ stood by al-Ṣafā.[^s2.320]
 
 ## Hājar and Ibrāhīm
 Ibrāhīm ﵊ left Hājar and her infant son Ismāʿīl by the House with a bag of dates and a skin of water, in a Makkah that had neither people nor water. When the water ran out and the child thirsted,[^s1.149] she found that al-Ṣafā was the nearest mountain to her and stood on it, the valley then being deep. She came down, crossed the valley to al-Marwah and stood there looking for anyone, and did this seven times. The Prophet ﷺ said: "For that reason people run between the two." That was the first going between al-Ṣafā and al-Marwah. The angel then dug at the site of [[Zamzam]] until the water appeared.[^s1.150]
@@ -43,10 +43,10 @@ When Ibrāhīm had proclaimed the pilgrimage, [[Jibrīl]] ﵊ took him and showe
 ### The call to Quraysh
 When the verse "And warn your closest kin" (al-Shuʿarāʾ 26:214) was sent down, the Prophet ﷺ climbed al-Ṣafā[^bukh4770] to its highest rock and cried "*Yā ṣabāḥāh*!",[^s2.323] calling to the clans of [[Quraysh]], "O Banū Fihr! O [[Banū ʿAdī]]!", until they gathered. A man who could not come sent a messenger to see what it was, and [[Abū Lahab]] came with Quraysh. The Prophet ﷺ asked whether they would believe him if he told them that horsemen in the valley meant to raid them. They answered that they had never found him anything but truthful, and he said: "Then I am a warner to you ahead of a severe punishment." Abū Lahab said: "May you perish for the rest of the day! Is it for this that you gathered us?" [[Sūrat al-Masad]] was then sent down.[^bukh4770] In another report the horsemen were coming out from the foot of the mountain.[^bukh4971]
 
-In the report of ʿĀʾishah he stood on al-Ṣafā and addressed [[Fāṭimah al-Zahrāʾ|Fāṭimah]], [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] and the sons of [[ʿAbd al-Muṭṭalib]], telling them that he could do nothing for them against Allāh, but that they could ask him for what they wished of his property.[^musl205]
+In the report of ʿĀʾishah he stood on al-Ṣafā and addressed [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ and the sons of [[ʿAbd al-Muṭṭalib]], telling them that he could do nothing for them against Allāh, but that they could ask him for what they wished of his property.[^musl205]
 
 ### Abū Jahl and Ḥamzah
-[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] passed by the Prophet ﷺ at al-Ṣafā, hurt him and reviled him, and the Prophet ﷺ did not answer him. A freedwoman of [[ʿAbdullāh b. Judʿān]] heard it and told [[Ḥamzah b. ʿAbd al-Muṭṭalib]] as he returned from hunting.[^s2.332] Ḥamzah struck Abū Jahl with his bow, splitting his head, and declared that he followed the Prophet's religion, and he held fast to his Islam.[^s2.333]
+[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] passed by the Prophet ﷺ at al-Ṣafā, hurt him and reviled him, and the Prophet ﷺ did not answer him. A freedwoman of [[ʿAbdullāh b. Judʿān]] heard it and told [[Ḥamzah b. ʿAbd al-Muṭṭalib]] ﵁ as he returned from hunting.[^s2.332] Ḥamzah struck Abū Jahl with his bow, splitting his head, and declared that he followed the Prophet's religion, and he held fast to his Islam.[^s2.333]
 
 ### The request for gold
 The people of Makkah asked the Prophet ﷺ to turn al-Ṣafā into gold for them and to move the mountains away so that they could farm. Jibrīl brought him word from his Lord that if he wished al-Ṣafā would become gold, but whoever of them disbelieved afterwards would be punished as no one else in all the worlds;[^s2.343] or, if he wished, the door of repentance and mercy would be opened to them. He chose the door of mercy.[^s2.344]
@@ -55,7 +55,7 @@ The people of Makkah asked the Prophet ﷺ to turn al-Ṣafā into gold for them
 In a report with a good (*ḥasan*) chain, the Prophet ﷺ was on al-Ṣafā with Jibrīl one day and told him that his family had not had so much as a mouthful of flour or a handful of *sawīq* (parched-grain meal) that evening. Isrāfīl then came down and offered him the keys of the treasuries of the earth. Offered the choice of being a prophet and king or a prophet and servant, and motioned by Jibrīl to be humble, the Prophet ﷺ answered three times: "Rather, a prophet and servant."[^s2.231]
 
 ### The house by al-Ṣafā
-The Prophet ﷺ stayed in the house of al-Arqam by al-Ṣafā until the Muslim men numbered forty, the last of them [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, and they then went out.[^i1.197] It is reported that when ʿUmar set out to accept Islam, [[Khabbāb b. al-Aratt|Khabbāb]] told him that the Prophet ﷺ was in his house by al-Ṣafā with a group of his Companions.[^s2.373]
+The Prophet ﷺ stayed in the house of al-Arqam by al-Ṣafā until the Muslim men numbered forty, the last of them [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, and they then went out.[^i1.197] It is reported that when ʿUmar set out to accept Islam, [[Khabbāb b. al-Aratt|Khabbāb]] ﵁ told him that the Prophet ﷺ was in his house by al-Ṣafā with a group of his Companions.[^s2.373]
 
 ## ʿUmrah and the Conquest
 In [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ went between al-Ṣafā and al-Marwah on his mount.[^s5.193] ʿAbdullāh b. Abī Awfā related that when the Prophet ﷺ performed *ʿumrah* and went between the two, his Companions screened him from the people of Makkah, so that no one would strike him.[^bukh4188]

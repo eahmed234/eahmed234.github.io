@@ -46,7 +46,7 @@ The expedition of Ḥamzah to Sayf al-Baḥr is dated to Ramaḍān, seven month
 
 In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Companions, Abū Marthad was paired with [[ʿUbādah b. al-Ṣāmit]] ﵁.[^s3.367]
 
-[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ related that the Messenger of Allāh ﷺ sent him with Abū Marthad and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄, all of them on horseback, to Rawḍat Khākh. There they were to find a woman of the idolaters carrying a letter from [[Ḥāṭib b. Abī Baltaʿah]] to the idolaters. They overtook her, obtained the letter and brought her to the Prophet ﷺ.[^bukh3983] In another report the third rider is [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]] ﵁ in place of Abū Marthad.[^bukh3007] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] allows that all three may have been with ʿAlī, each narrator mentioning one whom the other did not, and then says that it appears that each of the two had another with him, accompanying him.[^s5.266]
+[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ related that the Messenger of Allāh ﷺ sent him with Abū Marthad and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄, all of them on horseback, to Rawḍat Khākh. There they were to find a woman of the idolaters carrying a letter from [[Ḥāṭib b. Abī Baltaʿah]] ﵁ to the idolaters. They overtook her, obtained the letter and brought her to the Prophet ﷺ.[^bukh3983] In another report the third rider is [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]] ﵁ in place of Abū Marthad.[^bukh3007] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] allows that all three may have been with ʿAlī, each narrator mentioning one whom the other did not, and then says that it appears that each of the two had another with him, accompanying him.[^s5.266]
 
 ## His report from the Prophet ﷺ
 

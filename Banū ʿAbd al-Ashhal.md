@@ -46,7 +46,7 @@ At the time of their conversion the two chiefs of the clan were Saʿd b. Muʿād
 
 ## Allies
 
-[[Ḥusayl b. Jābir (al-Yamān)|al-Yamān]], the father of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]], had shed blood and fled to Madīnah, where he made an alliance with Banū ʿAbd al-Ashhal.[^i2.39] [[Muḥammad b. Maslamah]] al-Ḥārithī was also their ally (*ḥalīf*).[^i6.28]
+[[Ḥusayl b. Jābir (al-Yamān)|al-Yamān]] ﵁, the father of [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁, had shed blood and fled to Madīnah, where he made an alliance with Banū ʿAbd al-Ashhal.[^i2.39] [[Muḥammad b. Maslamah]] al-Ḥārithī ﵁ was also their ally (*ḥalīf*).[^i6.28]
 
 ## Acceptance of Islam
 
@@ -56,7 +56,7 @@ Saʿd told his clan that the speech of their men and women was forbidden to him 
 
 ## The pledge of the seventy and the qiblah
 
-At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of the seventy at al-ʿAqabah]],[^s3.201] Banū ʿAbd al-Ashhal held that the first to give his hand to the Prophet ﷺ was Abū al-Haytham b. al-Tayyihān. [[Banū al-Najjār]] claimed this for Asʿad b. Zurārah, while [[Kaʿb b. Mālik]] ﵁ named [[al-Barāʾ b. Maʿrūr]].[^s3.206]
+At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of the seventy at al-ʿAqabah]],[^s3.201] Banū ʿAbd al-Ashhal held that the first to give his hand to the Prophet ﷺ was Abū al-Haytham b. al-Tayyihān. [[Banū al-Najjār]] claimed this for Asʿad b. Zurārah, while [[Kaʿb b. Mālik]] ﵁ named [[al-Barāʾ b. Maʿrūr]] ﵁.[^s3.206]
 
 [[Rāfiʿ b. Khadīj]] ﵁ was praying among Banū ʿAbd al-Ashhal when a man came with the news that the Prophet ﷺ had been commanded to face the Kaʿbah, and their imām turned them towards it ([[Taḥwīl al-Qiblah|the change of the qiblah]]).[^s3.371]
 

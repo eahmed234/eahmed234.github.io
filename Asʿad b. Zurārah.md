@@ -92,7 +92,7 @@ His full sister al-Furayʿah married Qays b. Fahd,[^i8.259] and another sister, 
 - **Meetings at al-ʿAqabah.** He attended the two ʿAqabahs; Ibn Isḥāq counts three, all of which he attended.[^i1.208]
 - **His clan as *naqīb*.** Ibn Mandah's statement that he was *naqīb* of [[Banū Sāʿidah]] is an error.[^i1.208]
 - **First Friday prayer.** A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that Muṣʿab was the first to hold it has in its chain a narrator accused of forgery.[^s3.334]
-- **The orphans' guardian.** Ibn Isḥāq places the two boys in the care of Muʿādh b. ʿAfrāʾ, and Ibn Zabālah and Yaḥyā in that of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]]. The accounts may be reconciled if they shared the guardianship, or if it passed from Asʿad to the others in turn.[^s3.343]
+- **The orphans' guardian.** Ibn Isḥāq places the two boys in the care of Muʿādh b. ʿAfrāʾ, and Ibn Zabālah and Yaḥyā in that of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁. The accounts may be reconciled if they shared the guardianship, or if it passed from Asʿad to the others in turn.[^s3.343]
 - **A report to ʿUmar.** One narration has Asʿad b. Zurārah telling [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ of a letter of the Prophet ﷺ. Ibn Ḥajar questions it: the name is perhaps a miscopying of Saʿd b. Zurārah, or else another Asʿad is meant.[^i1.209]
 
 ## References

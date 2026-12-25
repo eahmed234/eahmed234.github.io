@@ -33,7 +33,7 @@ primary_source: "*al-Iṣābah*, no. 4802 (4:133–134), no. 10996 (8:70); *Subu
 ʿAbdullāh b. ʿAbdillāh b. Ubayy was an Anṣārī Companion of al-Khazraj and the son of [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the hypocrites.[^i4.133] He is known for offering to kill his father himself after words of his father's against the Prophet ﷺ had been reported.[^s4.350] He was present at [[Ghazwat Badr al-Kubrā|Badr]] (though Ibn Ḥibbān held that he was not), [[Ghazwat Uḥud|Uḥud]] and the other battles,[^i4.133] and was martyred at al-Yamāmah.[^i4.134]
 
 ## Name and family
-He was ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. [[al-Khazraj]] al-Anṣārī al-Khazrajī. His father is known as Ibn Ubayy b. Salūl, Salūl being a woman of [[Banū Khuzāʿah|Khuzāʿah]]. His name had been al-Ḥubāb, from which his father took the kunyah Abū al-Ḥubāb, and the Prophet ﷺ named him ʿAbdullāh.[^i4.133] His full sister Jamīlah married [[Ḥanẓalah b. Abī ʿĀmir]], who was killed at Uḥud.[^i8.70]
+He was ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. [[al-Khazraj]] al-Anṣārī al-Khazrajī. His father is known as Ibn Ubayy b. Salūl, Salūl being a woman of [[Banū Khuzāʿah|Khuzāʿah]]. His name had been al-Ḥubāb, from which his father took the kunyah Abū al-Ḥubāb, and the Prophet ﷺ named him ʿAbdullāh.[^i4.133] His full sister Jamīlah married [[Ḥanẓalah b. Abī ʿĀmir]] ﵁, who was killed at Uḥud.[^i8.70]
 
 ## Badr and Uḥud
 He is listed among those present at Badr.[^s4.109] Ibn Shihāb, ʿUrwah and others name him among them, while Ibn Ḥibbān says he was not there.[^i4.133]
@@ -41,7 +41,7 @@ He is listed among those present at Badr.[^s4.109] Ibn Shihāb, ʿUrwah and othe
 His front tooth was knocked out on the day of Uḥud, and the Messenger of Allāh ﷺ ordered him to have a tooth of gold made.[^s12.208] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ narrated from him that his front tooth was knocked out and that the Prophet ﷺ ordered him to take a nose (*anf*) of gold.[^i4.133][^i4.134] Another route says that it was his nose that was struck, without mentioning ʿĀʾishah; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges Ibn Mandah mistaken in saying that his nose was struck.[^i4.134]
 
 ## Deputy and scribe
-When the Prophet ﷺ set out for [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]], he left ʿAbdullāh over [[al-Madīnah al-Munawwarah|Madīnah]] according to [[Ibn Isḥāq]]; Muḥammad b. ʿUmar says the deputy was [[ʿAbdullāh b. Rawāḥah]].[^s4.337] ʿAbdullāh is also counted among those who wrote for the Prophet ﷺ.[^s11.386]
+When the Prophet ﷺ set out for [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]], he left ʿAbdullāh over [[al-Madīnah al-Munawwarah|Madīnah]] according to [[Ibn Isḥāq]]; Muḥammad b. ʿUmar says the deputy was [[ʿAbdullāh b. Rawāḥah]] ﵁.[^s4.337] ʿAbdullāh is also counted among those who wrote for the Prophet ﷺ.[^s11.386]
 
 ## His father at al-Muraysīʿ
 While the Muslims were at the water of [[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]], a man of the [[al-Muhājirūn|Muhājirūn]] and a man of the [[al-Anṣār|Anṣār]] quarrelled.[^s4.348] Ibn Ubayy said: "By Allāh, if we return to Madīnah the mightier will surely expel from it the meaner." [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked to strike off his head, and the Prophet ﷺ refused, saying: "Let people not say that Muḥammad kills his companions."[^bukh4905]

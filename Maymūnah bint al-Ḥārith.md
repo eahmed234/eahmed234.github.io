@@ -35,28 +35,28 @@ Maymūnah bint al-Ḥārith al-Hilāliyyah ﵂ was a wife of the [[Muḥammad b.
 
 She was Maymūnah bint al-Ḥārith b. Ḥazn b. Bujayr b. al-Huzam b. Ruʾaybah b. ʿAbdillāh b. Hilāl b. ʿĀmir b. Ṣaʿṣaʿah.[^i8.299][^i8.322] Her name had been Barrah, and the Prophet ﷺ named her Maymūnah.[^i8.322][^s11.207]
 
-Her mother was Hind bint ʿAwf b. Zuhayr b. al-Ḥārith Ḥamāṭah b. Jurash.[^s11.207] It used to be said that her mother, Hind, was the most honoured old woman on earth;[^s11.207] one manuscript has instead that she was the most honoured in her sons-in-law.[^s11.207t] Hind's sons-in-law included the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]], [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]], [[Jaʿfar b. Abī Ṭālib|Jaʿfar]], [[ʿAlī b. Abī Ṭālib|ʿAlī]] and Shaddād b. al-Hād.[^s11.207]
+Her mother was Hind bint ʿAwf b. Zuhayr b. al-Ḥārith Ḥamāṭah b. Jurash.[^s11.207] It used to be said that her mother, Hind, was the most honoured old woman on earth;[^s11.207] one manuscript has instead that she was the most honoured in her sons-in-law.[^s11.207t] Hind's sons-in-law included the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁, [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and Shaddād b. al-Hād.[^s11.207]
 
 Her sisters included:[^s11.207]
 
-- [[Umm al-Faḍl]] Lubābah al-Kubrā, wife of al-ʿAbbās;
+- [[Umm al-Faḍl]] ﵂ Lubābah al-Kubrā, wife of al-ʿAbbās;
 - Lubābah al-Ṣughrā, wife of [[al-Walīd b. al-Mughīrah]] and mother of Khālid b. al-Walīd;
 - ʿIṣmah, wife of [[Ubayy b. Khalaf]];
 - ʿAzzah, who is named as the wife of Ziyād b. ʿAbdillāh b. Mālik al-Hilālī.
 
 These are counted as sisters by both her father and her mother.[^s11.207] The two Lubābahs are also given mothers of their own: Khawlah bint ʿAwf al-Qurashiyyah for the elder and Fākhitah bint ʿĀmir al-Thaqafiyyah for the younger.[^i8.299]
 
-Her sisters by her mother were [[Asmāʾ bint ʿUmays]], who married Jaʿfar, then Abū Bakr, then ʿAlī; Salmah bint ʿUmays, who married Ḥamzah and then Shaddād; and Sulāfah bint ʿUmays, wife of ʿAbdullāh b. Kaʿb b. Munabbih al-Khathʿamī.[^s11.207] [[Zaynab bint Khuzaymah]], another wife of the Prophet ﷺ, was also her sister by her mother.[^s11.217]
+Her sisters by her mother were [[Asmāʾ bint ʿUmays]] ﵂, who married Jaʿfar, then Abū Bakr, then ʿAlī; Salmah bint ʿUmays, who married Ḥamzah and then Shaddād; and Sulāfah bint ʿUmays, wife of ʿAbdullāh b. Kaʿb b. Munabbih al-Khathʿamī.[^s11.207] [[Zaynab bint Khuzaymah]] ﵂, another wife of the Prophet ﷺ, was also her sister by her mother.[^s11.217]
 
 Before the Prophet ﷺ she was married to Abū Ruhm b. ʿAbd al-ʿUzzā, of [[Banū ʿĀmir b. Luʾayy]]. Other reports name instead his son Sakhbarah, or Ḥuwayṭib b. ʿAbd al-ʿUzzā, or Farwah, his brother.[^i8.322] In Qatādah's report her earlier husband was Farwah b. ʿAbd al-ʿUzzā b. Asad b. Ghanm b. Dūdān.[^s11.207][^s11.208]
 
 ## Marriage to the Prophet ﷺ
 
-The Prophet ﷺ married her during ʿUmrat al-Qaḍāʾ,[^bukh4258] in Dhū al-Qaʿdah of 7 AH.[^i8.322] Other reports place the marriage in Shawwāl of that year,[^i8.323] in 5 AH,[^s11.209] or in 8 AH; the report giving 8 AH has the Prophet ﷺ set out for the ʿumrah after [[Ghazwat Khaybar|Khaybar]] in 7 AH.[^s11.208] In Qatādah's order of the Prophet's ﷺ marriages, [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] and Zaynab bint Khuzaymah come after her.[^s11.145]
+The Prophet ﷺ married her during ʿUmrat al-Qaḍāʾ,[^bukh4258] in Dhū al-Qaʿdah of 7 AH.[^i8.322] Other reports place the marriage in Shawwāl of that year,[^i8.323] in 5 AH,[^s11.209] or in 8 AH; the report giving 8 AH has the Prophet ﷺ set out for the ʿumrah after [[Ghazwat Khaybar|Khaybar]] in 7 AH.[^s11.208] In Qatādah's order of the Prophet's ﷺ marriages, [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ and Zaynab bint Khuzaymah come after her.[^s11.145]
 
-The accounts of the proposal differ. In one, the Prophet ﷺ sent Jaʿfar ahead to ask for her hand, from Yaʾjaj on the way to [[Makkah al-Mukarramah|Makkah]]. She entrusted her affair to al-ʿAbbās, who married her to him.[^i8.322][^s11.208] Another has her refer the matter to her sister Umm al-Faḍl, who referred it to al-ʿAbbās; in it the Prophet ﷺ, then at Makkah, sent three men to propose.[^s11.208] It is also said that al-ʿAbbās described her to him as a woman left without a husband by Abū Ruhm, and he married her.[^i8.322] In other reports he sent [[Abū Rāfiʿ]] and another man before leaving [[al-Madīnah al-Munawwarah|Madīnah]],[^i8.323] or sent [[Aws b. Khawlī]] and Abū Rāfiʿ to al-ʿAbbās. The two lost their camels, waited at Baṭn Rābigh until the Prophet ﷺ arrived, and went on with him to Makkah, where she placed her affair in his hands and al-ʿAbbās married her to him.[^i8.323]
+The accounts of the proposal differ. In one, the Prophet ﷺ sent Jaʿfar ahead to ask for her hand, from Yaʾjaj on the way to [[Makkah al-Mukarramah|Makkah]]. She entrusted her affair to al-ʿAbbās, who married her to him.[^i8.322][^s11.208] Another has her refer the matter to her sister Umm al-Faḍl, who referred it to al-ʿAbbās; in it the Prophet ﷺ, then at Makkah, sent three men to propose.[^s11.208] It is also said that al-ʿAbbās described her to him as a woman left without a husband by Abū Ruhm, and he married her.[^i8.322] In other reports he sent [[Abū Rāfiʿ]] ﵁ and another man before leaving [[al-Madīnah al-Munawwarah|Madīnah]],[^i8.323] or sent [[Aws b. Khawlī]] ﵁ and Abū Rāfiʿ to al-ʿAbbās. The two lost their camels, waited at Baṭn Rābigh until the Prophet ﷺ arrived, and went on with him to Makkah, where she placed her affair in his hands and al-ʿAbbās married her to him.[^i8.323]
 
-On the third day in Makkah, Ḥuwayṭib b. ʿAbd al-ʿUzzā, who had not yet accepted Islam, came with some men of [[Quraysh]] and told the Prophet ﷺ that his term was over. The Prophet ﷺ offered to hold the wedding feast among them, but they refused and told him to leave.[^s11.208] In another report it was at noon on the fourth day that [[Suhayl b. ʿAmr]] and Ḥuwayṭib came to him.[^s5.194] The Prophet ﷺ left Abū Rāfiʿ behind to bring Maymūnah in the evening, and she met hardship from the foolish people of Makkah as they set out.[^s5.194] The marriage was consummated at Sarif,[^s11.208] a place near Makkah, said to be six, seven, nine or twelve miles from it.[^s11.209] Maymūnah and [[Anas b. Mālik|Anas]] are also reported to have said that he married her at Sarif itself; the narrators of Anas's report are those of the *Ṣaḥīḥ*.[^s11.208][^s11.209]
+On the third day in Makkah, Ḥuwayṭib b. ʿAbd al-ʿUzzā, who had not yet accepted Islam, came with some men of [[Quraysh]] and told the Prophet ﷺ that his term was over. The Prophet ﷺ offered to hold the wedding feast among them, but they refused and told him to leave.[^s11.208] In another report it was at noon on the fourth day that [[Suhayl b. ʿAmr]] and Ḥuwayṭib came to him.[^s5.194] The Prophet ﷺ left Abū Rāfiʿ behind to bring Maymūnah in the evening, and she met hardship from the foolish people of Makkah as they set out.[^s5.194] The marriage was consummated at Sarif,[^s11.208] a place near Makkah, said to be six, seven, nine or twelve miles from it.[^s11.209] Maymūnah and [[Anas b. Mālik|Anas]] ﵁ are also reported to have said that he married her at Sarif itself; the narrators of Anas's report are those of the *Ṣaḥīḥ*.[^s11.208][^s11.209]
 
 ### The question of iḥrām
 
@@ -76,9 +76,9 @@ She once freed a slave girl without asking his leave. When she told him on her d
 
 Ziyād b. ʿAbdillāh b. Mālik came to Madīnah as a young man in a delegation and went to her house. The Prophet ﷺ was angry when he came in and saw him, and turned back; when she explained that he was her sister's son, he came in.[^s6.425] This report makes her sister ʿAzzah his mother,[^s6.425] whereas ʿAzzah is also named as his wife.[^s11.207]
 
-On the day of the [[Fatḥ Makkah|Conquest of Makkah]], she and [[Umm Salamah]] were with the Prophet ﷺ when he came to his tent.[^s5.230] The two also went out with him to [[Ghazwat Ḥunayn|Ḥunayn]], where a tent was pitched for them.[^s5.314]
+On the day of the [[Fatḥ Makkah|Conquest of Makkah]], she and [[Umm Salamah]] ﵂ were with the Prophet ﷺ when he came to his tent.[^s5.230] The two also went out with him to [[Ghazwat Ḥunayn|Ḥunayn]], where a tent was pitched for them.[^s5.314]
 
-His [[Wafāt al-Nabī|final illness]] first came upon him in her house, and he asked his wives' leave to be nursed in the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^musl418] Ibn Ḥajar considers this the relied-upon account; according to another, a headache began in ʿĀʾishah's house and grew severe in Maymūnah's, and it is also said that this was in the house of [[Zaynab bint Jaḥsh]] or of Rayḥānah.[^s12.235] She was one of the nine wives he left at his death.[^s11.145]
+His [[Wafāt al-Nabī|final illness]] first came upon him in her house, and he asked his wives' leave to be nursed in the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^musl418] Ibn Ḥajar considers this the relied-upon account; according to another, a headache began in ʿĀʾishah's house and grew severe in Maymūnah's, and it is also said that this was in the house of [[Zaynab bint Jaḥsh]] ﵂ or of Rayḥānah.[^s12.235] She was one of the nine wives he left at his death.[^s11.145]
 
 ## Merits
 

@@ -19,7 +19,7 @@ primary_source: "*Subul al-Hudā*, 2:391"
 # Sūrat Maryam (سورة مريم)
 *The sūrah whose opening Jaʿfar recited to al-Najāshī*
 
-**Sūrat Maryam** is a sūrah of the Qurʾān, also called by its opening letters, *Kāf Hā Yā ʿAyn Ṣād*. Its opening was recited before [[al-Najāshī (Aṣḥamah)|al-Najāshī]] by [[Jaʿfar b. Abī Ṭālib]] ﵁ during the [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]] ([[Abyssinia]]).[^s2.389][^s2.391] [[ʿAbdullāh b. Masʿūd]] ﵁ counted it, with Banī Isrāʾīl (al-Isrāʾ), al-Kahf, Ṭā-Hā and al-Anbiyāʾ, among the first of the noble sūrahs and among what he had learnt long before.[^bukh4739]
+**Sūrat Maryam** is a sūrah of the Qurʾān, also called by its opening letters, *Kāf Hā Yā ʿAyn Ṣād*. Its opening was recited before [[al-Najāshī (Aṣḥamah)|al-Najāshī]] ﵁ by [[Jaʿfar b. Abī Ṭālib]] ﵁ during the [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]] ([[Abyssinia]]).[^s2.389][^s2.391] [[ʿAbdullāh b. Masʿūd]] ﵁ counted it, with Banī Isrāʾīl (al-Isrāʾ), al-Kahf, Ṭā-Hā and al-Anbiyāʾ, among the first of the noble sūrahs and among what he had learnt long before.[^bukh4739]
 
 ## Recitation before al-Najāshī
 

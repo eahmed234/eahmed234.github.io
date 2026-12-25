@@ -50,13 +50,13 @@ primary_source: "*al-Iṣābah*, no. 12182 (8:441–442)"
 
 ## Name and family
 
-She was Nusaybah bint Kaʿb b. ʿAmr b. ʿAwf b. Mabdhūl b. ʿAmr b. Ghanm, of Banū Māzin b. al-Najjār, al-Anṣāriyyah al-Najjāriyyah.[^i8.441] Her name is commonly read Nusaybah, in the diminutive; it is also read Nasībah.[^s4.201][^s5.330] She was the sister of ʿAbdullāh b. Kaʿb, who was present at [[Ghazwat Badr al-Kubrā|Badr]], and of [[Abū Laylā al-Māzinī|Abū Laylā ʿAbd al-Raḥmān b. Kaʿb]], one of the weepers (*al-bakkāʾīn*).[^i8.441]
+She was Nusaybah bint Kaʿb b. ʿAmr b. ʿAwf b. Mabdhūl b. ʿAmr b. Ghanm, of Banū Māzin b. al-Najjār, al-Anṣāriyyah al-Najjāriyyah.[^i8.441] Her name is commonly read Nusaybah, in the diminutive; it is also read Nasībah.[^s4.201][^s5.330] She was the sister of ʿAbdullāh b. Kaʿb, who was present at [[Ghazwat Badr al-Kubrā|Badr]], and of [[Abū Laylā al-Māzinī|Abū Laylā ʿAbd al-Raḥmān b. Kaʿb]] ﵁, one of the weepers (*al-bakkāʾīn*).[^i8.441]
 
 By Zayd b. ʿĀṣim she was the mother of ʿAbdullāh and Ḥabīb. After him Ghaziyyah b. ʿAmr married her, and she bore him Tamīm and Khawlah.[^i8.441]
 
 ## The pledge of al-ʿAqabah
 
-She was one of the two women who attended the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge of al-ʿAqabah]] with the seventy-three men; the other was Asmāʾ bint ʿAmr, Umm Manīʿ.[^s3.203] According to her own account, the men clapped their hands on the hand of the Messenger of Allāh ﷺ in pledge that night while [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] held his hand. When she and another woman remained, her husband Ghaziyyah called out, "O Messenger of Allāh, these are two women who have attended with us, to pledge to you." He answered, "I have accepted their pledge on what I accepted yours; I do not shake hands with women."[^i8.442]
+She was one of the two women who attended the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge of al-ʿAqabah]] with the seventy-three men; the other was Asmāʾ bint ʿAmr, Umm Manīʿ.[^s3.203] According to her own account, the men clapped their hands on the hand of the Messenger of Allāh ﷺ in pledge that night while [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ held his hand. When she and another woman remained, her husband Ghaziyyah called out, "O Messenger of Allāh, these are two women who have attended with us, to pledge to you." He answered, "I have accepted their pledge on what I accepted yours; I do not shake hands with women."[^i8.442]
 
 ## Uḥud
 
@@ -64,7 +64,7 @@ Umm ʿUmārah was at Uḥud with her husband and her two sons. She went out at t
 
 The Prophet ﷺ said that the stand of Nusaybah bint Kaʿb that day was better than that of certain others, whom he referred to as "so-and-so and so-and-so". To her son ʿAbdullāh b. Zayd he said, "May Allāh bless you as a household; your mother's stand is better than that of so-and-so and so-and-so," and said the same of the stand of her husband Ghaziyyah.[^s4.201][^s4.202] She asked him, "Pray to Allāh that we may be your companions in Paradise," and he said, "O Allāh, make them my companions in Paradise." She said, "I do not care what befalls me of the affairs of this world."[^s4.202]
 
-[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ later reported that he had heard the Messenger of Allāh ﷺ say, "I did not turn right or left on the day of Uḥud without seeing her fighting in my defence."[^i8.442] When woollen wraps were brought to ʿUmar, among them a fine, wide one, someone suggested sending it to Ṣafiyyah bint Abī ʿUbayd, the wife of [[ʿAbdullāh b. ʿUmar]]. ʿUmar had it sent to Umm ʿUmārah, as having more right to it, and cited these words.[^s4.202]
+[[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ later reported that he had heard the Messenger of Allāh ﷺ say, "I did not turn right or left on the day of Uḥud without seeing her fighting in my defence."[^i8.442] When woollen wraps were brought to ʿUmar, among them a fine, wide one, someone suggested sending it to Ṣafiyyah bint Abī ʿUbayd, the wife of [[ʿAbdullāh b. ʿUmar]] ﵄. ʿUmar had it sent to Umm ʿUmārah, as having more right to it, and cited these words.[^s4.202]
 
 ## Al-Ḥudaybiyah and the later campaigns
 
@@ -82,7 +82,7 @@ She narrated ḥadīths from the Prophet ﷺ, and those who narrated from her in
 
 ## The verse on men and women
 
-An Umm ʿUmārah al-Anṣāriyyah came to the Prophet ﷺ and said, "I see that everything is only for the men! I do not see women mentioned in anything." Then came down the verse beginning "The Muslim men and the Muslim women, the believing men and the believing women" ([[Sūrat al-Aḥzāb]] 33:35).[^i8.442b] Ibn Mandah gave the woman of this report an entry of her own, apart from Nusaybah. Abū ʿUmar held that she is Nusaybah.[^i8.442b] Al-Tirmidhī graded the report *ḥasan gharīb*; his statement that it is known only by this route is given with reservation.[^i8.442b] Another narration from ʿIkrimah, from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], speaks only of "a woman of the Anṣār", and seems to be anomalous (*shādhdh*); similar reports come from [[Umm Salamah]].[^i8.443]
+An Umm ʿUmārah al-Anṣāriyyah came to the Prophet ﷺ and said, "I see that everything is only for the men! I do not see women mentioned in anything." Then came down the verse beginning "The Muslim men and the Muslim women, the believing men and the believing women" ([[Sūrat al-Aḥzāb]] 33:35).[^i8.442b] Ibn Mandah gave the woman of this report an entry of her own, apart from Nusaybah. Abū ʿUmar held that she is Nusaybah.[^i8.442b] Al-Tirmidhī graded the report *ḥasan gharīb*; his statement that it is known only by this route is given with reservation.[^i8.442b] Another narration from ʿIkrimah, from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], speaks only of "a woman of the Anṣār", and seems to be anomalous (*shādhdh*); similar reports come from [[Umm Salamah]] ﵂.[^i8.443]
 
 ## References
 

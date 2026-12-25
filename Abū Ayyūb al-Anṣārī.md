@@ -58,7 +58,7 @@ The Prophet ﷺ stayed with him until [[Bināʾ al-Masjid al-Nabawī|the mosque]
 
 ## In Madīnah with the Prophet ﷺ
 
-Who was guardian of the two orphans who owned the site of the mosque is disputed: Muʿādh b. ʿAfrāʾ and [[Asʿad b. Zurārah]] are named, and Ibn Zabālah and Yaḥyā said that it was Abū Ayyūb.[^s3.343] He offered to satisfy the orphans for the site.[^s3.344] It is possible that he, Asʿad and Ibn ʿAfrāʾ each gave them something.[^s3.344]
+Who was guardian of the two orphans who owned the site of the mosque is disputed: Muʿādh b. ʿAfrāʾ and [[Asʿad b. Zurārah]] ﵁ are named, and Ibn Zabālah and Yaḥyā said that it was Abū Ayyūb.[^s3.343] He offered to satisfy the orphans for the site.[^s3.344] It is possible that he, Asʿad and Ibn ʿAfrāʾ each gave them something.[^s3.344]
 
 The Prophet ﷺ also lodged al-Sayyid and al-ʿĀqib of [[Wafd Najrān|Najrān]] in Abū Ayyūb's house when they returned to him and accepted Islam.[^i3.196]
 
@@ -72,7 +72,7 @@ When Umm Ayyūb asked him whether he had heard what people were saying about [[�
 
 ### Campaigns
 
-He was present at the conquests and campaigned continually.[^i2.200] In 23 AH he was with [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] on the summer campaign that reached ʿAmmūriyyah.[^b10.199] After Badr he stayed away from no expedition of the Muslims unless he was on another, except for one year, when a young man was put in command of the army. He regretted it afterwards and said, "What harm is it to me who is put in command over me?"[^i2.200] One narration names the young man as ʿAbd al-Malik b. Marwān.[^i2.201]
+He was present at the conquests and campaigned continually.[^i2.200] In 23 AH he was with [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ on the summer campaign that reached ʿAmmūriyyah.[^b10.199] After Badr he stayed away from no expedition of the Muslims unless he was on another, except for one year, when a young man was put in command of the army. He regretted it afterwards and said, "What harm is it to me who is put in command over me?"[^i2.200] One narration names the young man as ʿAbd al-Malik b. Marwān.[^i2.201]
 
 ### Under ʿAlī
 

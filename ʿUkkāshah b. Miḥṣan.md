@@ -48,7 +48,7 @@ He was among the first forerunners in Islam[^i4.440] and among the leading Compa
 
 ### Nakhlah
 
-He was among the [[al-Muhājirūn|Muhājirūn]] sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]].[^s6.16] When the men of a [[Quraysh]] caravan took fright at the Muslims camped near them, ʿUkkāshah shaved his head (it is said that it was [[Wāqid b. ʿAbdillāh]] who did so) and showed himself to reassure them.[^s6.17]
+He was among the [[al-Muhājirūn|Muhājirūn]] sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]].[^s6.16] When the men of a [[Quraysh]] caravan took fright at the Muslims camped near them, ʿUkkāshah shaved his head (it is said that it was [[Wāqid b. ʿAbdillāh]] ﵁ who did so) and showed himself to reassure them.[^s6.17]
 
 ### Badr and the sword al-ʿAwn
 

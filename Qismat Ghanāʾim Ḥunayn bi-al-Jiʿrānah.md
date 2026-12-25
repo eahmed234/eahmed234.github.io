@@ -47,13 +47,13 @@ The Muslims returned the women and children, and none held back except ʿUyaynah
 
 After the captives had been returned, the Prophet ﷺ mounted his camel, and the people followed him, asking him to divide their *fayʾ* among them, until they forced him against a tree that pulled off his cloak.[^s5.395] Holding a hair from his camel's hump, he said that nothing of their spoils was his, not even that hair, except the fifth, and that the fifth was returned to them; they were to hand in even thread and needle and take nothing unlawfully.[^s5.395] [[Jubayr b. Muṭʿim]] places a scene like that of the cloak on the way back from [[Ḥunayn]]: the Prophet ﷺ asked for his cloak and said that if he had camels as many as the thorn trees around them he would divide them all, and they would not find him miserly, a liar or a coward.[^bukh2821]
 
-He began with the goods, and gave first to those whose hearts were to be won.[^s5.396] [[Abū Sufyān b. Ḥarb]] received a hundred camels and forty *ūqiyyah* of silver,[^s5.398] as did his son [[Yazīd b. Abī Sufyān|Yazīd]].[^s5.400] [[Ṣafwān b. Umayyah]], ʿUyaynah and al-Aqraʿ received a hundred camels each, as did ʿAlqamah b. ʿUlāthah.[^musl1060] [[Ḥakīm b. Ḥizām]] was given a hundred, asked for another hundred and received it.[^s5.397] Others given a hundred included [[al-Ḥārith b. Hishām]],[^s5.396] Ḥuwayṭib b. ʿAbd al-ʿUzzā[^s5.397] and [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]].[^s5.400] The recipients numbered fifty-odd men; some were given fifty.[^s5.396][^s5.401]
+He began with the goods, and gave first to those whose hearts were to be won.[^s5.396] [[Abū Sufyān b. Ḥarb]] received a hundred camels and forty *ūqiyyah* of silver,[^s5.398] as did his son [[Yazīd b. Abī Sufyān|Yazīd]] ﵁.[^s5.400] [[Ṣafwān b. Umayyah]], ʿUyaynah and al-Aqraʿ received a hundred camels each, as did ʿAlqamah b. ʿUlāthah.[^musl1060] [[Ḥakīm b. Ḥizām]] was given a hundred, asked for another hundred and received it.[^s5.397] Others given a hundred included [[al-Ḥārith b. Hishām]],[^s5.396] Ḥuwayṭib b. ʿAbd al-ʿUzzā[^s5.397] and [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]].[^s5.400] The recipients numbered fifty-odd men; some were given fifty.[^s5.396][^s5.401]
 
 Ṣafwān was given a hundred animals, then a hundred, then a hundred. He said that the Prophet ﷺ had been the most hateful of people to him, and went on giving to him until he was the dearest.[^musl2313]
 
 al-ʿAbbās b. Mirdās was at first given less than a hundred, and protested in verse that his booty was being set between ʿUyaynah and al-Aqraʿ. The Prophet ﷺ then made it up to a hundred.[^musl1060]
 
-Afterwards [[Zayd b. Thābit]] was ordered to bring the people and the spoils, and the rest was divided: each man received four camels or forty sheep, and a horseman twelve camels or a hundred and twenty sheep. A man with more than one horse received no share for the others.[^s5.401]
+Afterwards [[Zayd b. Thābit]] ﵁ was ordered to bring the people and the spoils, and the rest was divided: each man received four camels or forty sheep, and a horseman twelve camels or a hundred and twenty sheep. A man with more than one horse received no share for the others.[^s5.401]
 
 Mālik b. ʿAwf, the leader of Hawāzin, had taken refuge in al-Ṭāʾif. The Prophet ﷺ sent word through the delegation that if he came as a Muslim his family and property would be returned and he would be given a hundred camels. Mālik slipped out of the fortress by night and joined him at al-Jiʿrānah, or at Makkah; he received what had been promised and became a good Muslim.[^s5.405] The Prophet ﷺ put him over those of his people who had accepted Islam, and with them he raided [[Banū Thaqīf|Thaqīf]].[^s5.406]
 
@@ -61,7 +61,7 @@ At al-Jiʿrānah a Bedouin woman came to the Prophet ﷺ, and he spread his cloa
 
 ## Complaints about the division
 
-A man said that justice had not been done in this division and that Allāh's face had not been sought by it. [[ʿAbdullāh b. Masʿūd]] reported this to the Prophet ﷺ, who asked who would be just if Allāh and His Messenger were not, and said that Mūsā ﵊ had been harmed with more than this and had been patient.[^bukh3150][^musl1062] The man was one of the Anṣār; [[al-Wāqidī]] names him as Muʿattib b. Qushayr.[^s5.404]
+A man said that justice had not been done in this division and that Allāh's face had not been sought by it. [[ʿAbdullāh b. Masʿūd]] ﵁ reported this to the Prophet ﷺ, who asked who would be just if Allāh and His Messenger were not, and said that Mūsā ﵊ had been harmed with more than this and had been patient.[^bukh3150][^musl1062] The man was one of the Anṣār; [[al-Wāqidī]] names him as Muʿattib b. Qushayr.[^s5.404]
 
 Another man, Dhū al-Khuwayṣirah of Tamīm, stood over him as he was dividing and told him to be just. The Prophet ﷺ answered: "Woe to you! If justice is not with me, with whom is it?" [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to kill the man, but the Prophet ﷺ refused, lest people say that he killed his companions. He foretold that the man would have followers who would pass out of the religion as an arrow passes through its quarry.[^s5.404][^s5.405] [[Abū Saʿīd al-Khudrī]] ﵁ testified that [[ʿAlī b. Abī Ṭālib]] ﵁ fought them and that he was with him.[^s5.405]
 
@@ -83,11 +83,11 @@ The Prophet ﷺ reached al-Jiʿrānah on the eve of Thursday, 5 Dhū al-Qaʿdah,
 
 On the eve of Wednesday, with twelve nights of Dhū al-Qaʿdah left, he entered *iḥrām* for an ʿumrah from the farther mosque below the valley. He went into Makkah, performed *ṭawāf* and *saʿy* on foot, shaved, and was back at al-Jiʿrānah the same night.[^s5.406] It was one of the four ʿumrahs of his life.[^musl1253]
 
-He left ʿAttāb b. Asīd, then twenty-odd years old, in charge of Makkah, with [[Muʿādh b. Jabal]] to teach the people the Qurʾān and the religion; al-Wāqidī and al-Ḥākim add Abū Mūsā al-Ashʿarī.[^s5.406][^s5.407] It is reported that he allowed ʿAttāb a dirham a day.[^s5.407] On Thursday he set out for Madīnah by way of Sarif and Marr al-Ẓahrān.[^s5.407] Abū ʿAmr al-Madanī asserts that he reached Madīnah on Friday with three days of the month left, after an absence of two months and sixteen days.[^s5.407]
+He left ʿAttāb b. Asīd, then twenty-odd years old, in charge of Makkah, with [[Muʿādh b. Jabal]] ﵁ to teach the people the Qurʾān and the religion; al-Wāqidī and al-Ḥākim add Abū Mūsā al-Ashʿarī.[^s5.406][^s5.407] It is reported that he allowed ʿAttāb a dirham a day.[^s5.407] On Thursday he set out for Madīnah by way of Sarif and Marr al-Ẓahrān.[^s5.407] Abū ʿAmr al-Madanī asserts that he reached Madīnah on Friday with three days of the month left, after an absence of two months and sixteen days.[^s5.407]
 
 ## Disputes
 
-In one report from [[Anas b. Mālik|Anas]] the Anṣār's complaint and the division among Quraysh are dated to the day of the [[Fatḥ Makkah|conquest of Makkah]],[^bukh3778] while others tie them to the spoils of Hawāzin and the day of Ḥunayn.[^bukh3147][^bukh4333]
+In one report from [[Anas b. Mālik|Anas]] ﵁ the Anṣār's complaint and the division among Quraysh are dated to the day of the [[Fatḥ Makkah|conquest of Makkah]],[^bukh3778] while others tie them to the spoils of Hawāzin and the day of Ḥunayn.[^bukh3147][^bukh4333]
 
 Ibn Abī al-Zinād holds that Ḥakīm took only the first hundred camels and left the rest.[^s5.397]
 

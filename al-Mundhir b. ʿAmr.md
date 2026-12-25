@@ -60,7 +60,7 @@ According to [[al-Wāqidī]], al-Mundhir remained, and the attackers offered him
 
 Two Muslims who had been with the grazing animals then found their companions slain. One of them said that he would not hang back from a place where al-Mundhir had been killed.[^s6.59] The two are given as ʿAmr b. Umayyah al-Ḍamrī and [[al-Ḥārith b. al-Ṣimmah]] ﵁, though Ibn Isḥāq has al-Mundhir b. Muḥammad b. ʿUqbah in al-Ḥārith's place.[^s6.58] In the account that has al-Ḥārith there, he was taken prisoner in the fight that followed and asked to be taken to where al-Mundhir and Ḥarām had fallen.[^s6.59]
 
-The Prophet ﷺ prayed for thirty mornings against those who had killed the men of Biʾr Maʿūnah.[^musl677][^bukh4091] [[Anas b. Mālik]] said that he had not seen him grieve over any expedition as he grieved over the seventy.[^musl677]
+The Prophet ﷺ prayed for thirty mornings against those who had killed the men of Biʾr Maʿūnah.[^musl677][^bukh4091] [[Anas b. Mālik]] ﵁ said that he had not seen him grieve over any expedition as he grieved over the seventy.[^musl677]
 
 ## Narration of ḥadīth
 

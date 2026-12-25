@@ -72,7 +72,7 @@ Jaʿfar related that he and ʿUbayd Allāh b. ʿAdī b. al-Khiyār, on reaching 
 
 ## Who else struck Musaylimah
 
-The man of the Anṣār is not named in Waḥshī's account. According to al-Wāqidī he was ʿAbdullāh b. Zayd b. ʿĀṣim al-Māzinī, and Isḥāq b. Rāhawayh and al-Ḥākim were definite on this. It is also said that he was ʿAdī b. Sahl (so Sayf), [[Abū Dujānah]] or [[Zayd b. al-Khaṭṭāb]]; al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges the view that he was ʿAbdullāh b. Zayd the best known.[^s4.218] That it was Abū Dujānah who came down on him with the sword is also stated without reservation.[^b9.498] Wathīmah's claim that the man who struck Musaylimah was Shann b. ʿAbdillāh is judged strange by al-Ṣāliḥī, and a report from Abū ʿUmar that the killer was al-Julās b. Bashīr b. al-Aṣamm stranger still.[^s4.218]
+The man of the Anṣār is not named in Waḥshī's account. According to al-Wāqidī he was ʿAbdullāh b. Zayd b. ʿĀṣim al-Māzinī, and Isḥāq b. Rāhawayh and al-Ḥākim were definite on this. It is also said that he was ʿAdī b. Sahl (so Sayf), [[Abū Dujānah]] ﵁ or [[Zayd b. al-Khaṭṭāb]] ﵁; al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges the view that he was ʿAbdullāh b. Zayd the best known.[^s4.218] That it was Abū Dujānah who came down on him with the sword is also stated without reservation.[^b9.498] Wathīmah's claim that the man who struck Musaylimah was Shann b. ʿAbdillāh is judged strange by al-Ṣāliḥī, and a report from Abū ʿUmar that the killer was al-Julās b. Bashīr b. al-Aṣamm stranger still.[^s4.218]
 
 ## References
 

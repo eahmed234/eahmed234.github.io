@@ -35,7 +35,7 @@ All agree that he was present at Badr, where he captured Suhayl b. ʿAmr.[^i5.53
 
 ## Uḥud
 
-At [[Ghazwat Uḥud|Uḥud]] he passed by [[Khārijah b. Zayd]], who sat with thirteen mortal wounds, and asked him, "Do you not know that Muḥammad has been killed?" Khārijah answered, "If the Messenger of Allāh ﷺ has been killed, then Allāh is Living and does not die. The Messenger of Allāh ﷺ has conveyed the message of his Lord, so fight for your religion!"[^s4.207]
+At [[Ghazwat Uḥud|Uḥud]] he passed by [[Khārijah b. Zayd]] ﵁, who sat with thirteen mortal wounds, and asked him, "Do you not know that Muḥammad has been killed?" Khārijah answered, "If the Messenger of Allāh ﷺ has been killed, then Allāh is Living and does not die. The Messenger of Allāh ﷺ has conveyed the message of his Lord, so fight for your religion!"[^s4.207]
 
 ## The charge of hypocrisy
 
@@ -47,7 +47,7 @@ Mālik is also identified as the man about whom someone spoke privately to the P
 
 ## Masjid al-Ḍirār
 
-On the way back from [[Ghazwat Tabūk|Tabūk]], Allāh sent down the verse about the mosque built to do harm (9:107).[^s5.471] The Prophet ﷺ called Mālik, [[Maʿn b. ʿAdī]] and Maʿn's brother [[ʿĀṣim b. ʿAdī|ʿĀṣim]] and told them to go to the mosque "whose people are wrongdoers" and to demolish and burn it. They hurried to Banū Sālim b. ʿAwf, where Mālik asked the other two to wait for him. He went in to his family, took palm fronds and set them alight. They then ran to the mosque, reaching it between the *maghrib* and *ʿishāʾ* prayers, and burned it and levelled it with the ground.[^s5.472] Al-Baghawī adds ʿĀmir b. al-Sakan and [[Waḥshī b. Ḥarb|Waḥshī]] to those sent, and [[al-Dhahabī]] adds Suwayd b. ʿAbbās al-Anṣārī.[^s5.472]
+On the way back from [[Ghazwat Tabūk|Tabūk]], Allāh sent down the verse about the mosque built to do harm (9:107).[^s5.471] The Prophet ﷺ called Mālik, [[Maʿn b. ʿAdī]] ﵁ and Maʿn's brother [[ʿĀṣim b. ʿAdī|ʿĀṣim]] ﵁ and told them to go to the mosque "whose people are wrongdoers" and to demolish and burn it. They hurried to Banū Sālim b. ʿAwf, where Mālik asked the other two to wait for him. He went in to his family, took palm fronds and set them alight. They then ran to the mosque, reaching it between the *maghrib* and *ʿishāʾ* prayers, and burned it and levelled it with the ground.[^s5.472] Al-Baghawī adds ʿĀmir b. al-Sakan and [[Waḥshī b. Ḥarb|Waḥshī]] to those sent, and [[al-Dhahabī]] adds Suwayd b. ʿAbbās al-Anṣārī.[^s5.472]
 
 ## References
 

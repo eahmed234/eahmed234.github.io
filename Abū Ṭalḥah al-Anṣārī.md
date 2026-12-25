@@ -83,7 +83,7 @@ She was with the Prophet ﷺ on a journey when, near Madīnah, labour pains seiz
 
 When the Prophet ﷺ had his head shaved at [[Minā]] in the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], Abū Ṭalḥah was the first to take of his hair.[^bukh171][^musl1305][^s8.478] The reports differ on how it was shared. In one, the Prophet ﷺ distributed the hair of the right side among his Companions, a hair or two each, and gave Abū Ṭalḥah all of the left side.[^i2.503][^musl1305] In another, he gave Abū Ṭalḥah the hair of the right side, then that of the left, and told him to divide it among the people. In yet another, the hair of the left side was given to Umm Sulaym.[^musl1305]
 
-At the Prophet's [[Wafāt al-Nabī|death]], [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] sent for him and for Abū ʿUbaydah, to dig the grave. It was Abū Ṭalḥah who used to dig graves for the people of Madīnah, making a niche in the side (*laḥd*). He was found and Abū ʿUbaydah was not, and so a *laḥd* was dug for the Prophet ﷺ.[^s12.334]
+At the Prophet's [[Wafāt al-Nabī|death]], [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ sent for him and for Abū ʿUbaydah, to dig the grave. It was Abū Ṭalḥah who used to dig graves for the people of Madīnah, making a niche in the side (*laḥd*). He was found and Abū ʿUbaydah was not, and so a *laḥd* was dug for the Prophet ﷺ.[^s12.334]
 
 ## Later life and death
 

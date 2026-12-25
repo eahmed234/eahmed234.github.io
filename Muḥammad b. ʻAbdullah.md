@@ -37,7 +37,7 @@ His father, [[ʿAbdullāh b. ʿAbd al-Muṭṭalib]], died while Āminah was sti
 
 He was born in Makkah; this is the sound view and that of the majority.[^s1.338] The birth was on a Monday, in Rabīʿ al-Awwal according to the majority.[^s1.333][^s1.334] On the sound view, held by most scholars, it was [[ʿĀm al-Fīl|the Year of the Elephant]].[^s1.214] The signs reported of the birth are told in [[Mawlid al-Nabī]].
 
-His mother nursed him for seven days. Thuwaybah, a freedwoman of [[Abū Lahab]], then nursed him for some days until [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] arrived; Thuwaybah had nursed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] before him.[^s1.375] While he was a small child in Ḥalīmah's care among [[Banū Saʿd]], [[Jibrīl]] ﵊ opened his chest, removed a clot that he called Shayṭān's portion, and washed the heart ([[Shaqq al-Ṣadr]]). Ḥalīmah then took him back to his mother.[^s1.388][^musl161][^s1.390]
+His mother nursed him for seven days. Thuwaybah, a freedwoman of [[Abū Lahab]], then nursed him for some days until [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] ﵂ arrived; Thuwaybah had nursed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ before him.[^s1.375] While he was a small child in Ḥalīmah's care among [[Banū Saʿd]], [[Jibrīl]] ﵊ opened his chest, removed a clot that he called Shayṭān's portion, and washed the heart ([[Shaqq al-Ṣadr]]). Ḥalīmah then took him back to his mother.[^s1.388][^musl161][^s1.390]
 
 Āminah had taken him to visit his maternal relatives of Banū ʿAdī b. al-Najjār, and she died while returning with him to Makkah. She died at al-Abwāʾ, between Makkah and Madīnah; a report that she died in Makkah is rejected as an error. Ibn Isḥāq and Ibn Saʿd put his age then at six, and other ages, from four to twelve, are also reported.[^s2.120] His grandfather ʿAbd al-Muṭṭalib took him into his care and felt for him a tenderness he had not felt for his own children.[^s2.129] When ʿAbd al-Muṭṭalib died, the boy wept behind his bier; he was then eight, though other ages are also reported. ʿAbd al-Muṭṭalib had entrusted him to [[Abū Ṭālib]], full brother of ʿAbdullāh, who loved him as he did not love his own children.[^s2.135]
 
@@ -71,7 +71,7 @@ His mosque was built on a ground for drying dates that belonged to two orphans, 
 
 ### From al-Abwāʾ to Badr
 
-The first campaign he fought in person was [[Ghazwat al-Abwāʾ]], in Ṣafar of the year 2; it met no fighting and ended in a truce with Banū Ḍamrah.[^s4.14] Early expeditions under his Companions included that of Ḥamzah to [[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr|Sayf al-Baḥr]], that of [[ʿUbaydah b. al-Ḥārith]] to [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|Baṭn Rābigh]], where the first arrow in Islam was shot, and that of [[ʿAbdullāh b. Jaḥsh]] to [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|Baṭn Nakhlah]].[^s6.11][^s6.13][^s6.16] He also led the expeditions of [[Ghazwat Buwāṭ|Buwāṭ]], [[Ghazwat al-ʿUshayrah|al-ʿUshayrah]] and [[Ghazwat Safawān|Safawān]].[^s4.15][^s4.16][^s4.17]
+The first campaign he fought in person was [[Ghazwat al-Abwāʾ]], in Ṣafar of the year 2; it met no fighting and ended in a truce with Banū Ḍamrah.[^s4.14] Early expeditions under his Companions included that of Ḥamzah to [[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr|Sayf al-Baḥr]], that of [[ʿUbaydah b. al-Ḥārith]] ﵁ to [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|Baṭn Rābigh]], where the first arrow in Islam was shot, and that of [[ʿAbdullāh b. Jaḥsh]] to [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|Baṭn Nakhlah]].[^s6.11][^s6.13][^s6.16] He also led the expeditions of [[Ghazwat Buwāṭ|Buwāṭ]], [[Ghazwat al-ʿUshayrah|al-ʿUshayrah]] and [[Ghazwat Safawān|Safawān]].[^s4.15][^s4.16][^s4.17]
 
 [[Ghazwat Badr al-Kubrā|Badr]] was fought on 17 Ramaḍān of the year 2.[^s4.79][^i4.156] The Muslims took seventy of the polytheists captive and killed seventy.[^bukh3986] Afterwards [[Banū Qaynuqāʿ]] broke the covenant; he besieged them and they were expelled from Madīnah ([[Ghazwat Banī Qaynuqāʿ]]).[^s4.179][^s4.180]
 
@@ -113,7 +113,7 @@ He consummated marriage with eleven women; other numbers are reported through ve
 
 Khadījah was the first he married, and he took no other wife until she died. She and Zaynab bint Khuzaymah died while married to him, and about Rayḥānah there is disagreement. He left nine wives at his death.[^s11.145]
 
-Six children are agreed upon: two sons, al-Qāsim and [[Ibrāhīm b. Rasūlillāh|Ibrāhīm]], and four daughters, [[Zaynab bint Rasūlillāh|Zaynab]], [[Ruqayyah bint Rasūlillāh|Ruqayyah]], [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] and [[Fāṭimah al-Zahrāʾ|Fāṭimah]]. All the daughters reached Islam and emigrated with him.[^s11.16] His kunyah was taken from the name of al-Qāsim.[^s11.17] All the children were from Khadījah except Ibrāhīm, whose mother was [[Māriyah al-Qibṭiyyah|Māriyah]] the Copt.[^s11.16] Ibrāhīm was born in Dhū al-Ḥijjah of the year 8 and died in the year 10.[^s11.21][^s11.22]
+Six children are agreed upon: two sons, al-Qāsim and [[Ibrāhīm b. Rasūlillāh|Ibrāhīm]], and four daughters, [[Zaynab bint Rasūlillāh|Zaynab]] ﵂, [[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] ﵂ and [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂. All the daughters reached Islam and emigrated with him.[^s11.16] His kunyah was taken from the name of al-Qāsim.[^s11.17] All the children were from Khadījah except Ibrāhīm, whose mother was [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂ the Copt.[^s11.16] Ibrāhīm was born in Dhū al-Ḥijjah of the year 8 and died in the year 10.[^s11.21][^s11.22]
 
 ## Appearance
 
@@ -125,7 +125,7 @@ His character was the Qurʾān (see [[Khuluq al-Nabī]]).[^musl746] He never str
 
 ## Disputed points
 
-**Years in Makkah and age.** Reports from [[Anas b. Mālik|Anas]], and from ʿĀʾishah and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], give ten years in Makkah after revelation began,[^bukh3548][^bukh4464] and another from Ibn ʿAbbās gives fifteen.[^musl2353] His age at death is also reported as sixty[^bukh5900] and as sixty-five.[^musl2353] The sound view is that he stayed thirteen years and died at sixty-three. The scholars are agreed that sixty-three is the soundest of the reports, and they interpret the others accordingly: sixty gives the decades and leaves out the odd years.[^s12.308]
+**Years in Makkah and age.** Reports from [[Anas b. Mālik|Anas]] ﵁, and from ʿĀʾishah and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], give ten years in Makkah after revelation began,[^bukh3548][^bukh4464] and another from Ibn ʿAbbās gives fifteen.[^musl2353] His age at death is also reported as sixty[^bukh5900] and as sixty-five.[^musl2353] The sound view is that he stayed thirteen years and died at sixty-three. The scholars are agreed that sixty-three is the soundest of the reports, and they interpret the others accordingly: sixty gives the decades and leaves out the odd years.[^s12.308]
 
 **Number of sons.** Besides al-Qāsim and Ibrāhīm, the majority count a third, ʿAbdullāh; this is judged the soundest view.[^s11.16]
 

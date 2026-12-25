@@ -51,13 +51,13 @@ The Prophet ﷺ made Salmān and Abū al-Dardāʾ brothers.[^bukh1968] Salmān v
 
 ## Qurʾān and learning
 
-[[Anas b. Mālik|Anas]] ﵁ said that when the Prophet ﷺ died only four had collected the Qurʾān: Abū al-Dardāʾ, [[Muʿādh b. Jabal]], [[Zayd b. Thābit]] and Abū Zayd.[^bukh5004] He is also one of six men of the Anṣār named as having collected it in the Prophet's ﷺ time,[^s11.330] and one of seven Companions famous for their recitation.[^s11.333]
+[[Anas b. Mālik|Anas]] ﵁ said that when the Prophet ﷺ died only four had collected the Qurʾān: Abū al-Dardāʾ, [[Muʿādh b. Jabal]] ﵁, [[Zayd b. Thābit]] ﵁ and Abū Zayd.[^bukh5004] He is also one of six men of the Anṣār named as having collected it in the Prophet's ﷺ time,[^s11.330] and one of seven Companions famous for their recitation.[^s11.333]
 
-Abū al-Dardāʾ narrated from the Prophet ﷺ and from Zayd b. Thābit, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]], Abū Umāmah and Faḍālah b. ʿUbayd. Those who narrated from him include his son Bilāl, his wife Umm al-Dardāʾ, Abū Idrīs al-Khawlānī, Suwayd b. Ghafalah, Jubayr b. Nufayr, Zayd b. Wahb and ʿAlqamah b. Qays.[^i4.622] Among his reports is that he was sitting with the Prophet ﷺ when [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ came to him after a quarrel.[^bukh3661]
+Abū al-Dardāʾ narrated from the Prophet ﷺ and from Zayd b. Thābit, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, Abū Umāmah and Faḍālah b. ʿUbayd. Those who narrated from him include his son Bilāl, his wife Umm al-Dardāʾ, Abū Idrīs al-Khawlānī, Suwayd b. Ghafalah, Jubayr b. Nufayr, Zayd b. Wahb and ʿAlqamah b. Qays.[^i4.622] Among his reports is that he was sitting with the Prophet ﷺ when [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ came to him after a quarrel.[^bukh3661]
 
 ## In al-Shām
 
-[[Yazīd b. Abī Sufyān]] wrote to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ that the people of al-Shām needed men to teach them the Qurʾān and give them understanding of the religion, and ʿUmar sent [[Muʿādh b. Jabal|Muʿādh]], [[ʿUbādah b. al-Ṣāmit|ʿUbādah]] and Abū al-Dardāʾ.[^i3.507] [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ appointed him judge of Damascus in ʿUmar's caliphate.[^i4.622]
+[[Yazīd b. Abī Sufyān]] ﵁ wrote to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ that the people of al-Shām needed men to teach them the Qurʾān and give them understanding of the religion, and ʿUmar sent [[Muʿādh b. Jabal|Muʿādh]], [[ʿUbādah b. al-Ṣāmit|ʿUbādah]] ﵁ and Abū al-Dardāʾ.[^i3.507] [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ appointed him judge of Damascus in ʿUmar's caliphate.[^i4.622]
 
 When ʿAlqamah came to al-Shām from al-Kūfah, Abū al-Dardāʾ asked him whether the people of al-Kūfah did not have among them the keeper of the secret that no one else knew, meaning [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]], and the one whom Allāh had protected from Satan by the tongue of His Prophet ﷺ, meaning [[ʿAmmār b. Yāsir|ʿAmmār]] ﵄.[^bukh3743] When news of the death of [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ reached him, he said: "He has left none like him after him."[^i4.200] Of Muʿāwiyah he said that he had seen no one after the Messenger of Allāh ﷺ whose prayer was more like his than that of "this commander of yours".[^s11.390]
 
@@ -67,7 +67,7 @@ Abū al-Dardāʾ is also named among the Companions with Muʿāwiyah who, after 
 
 **The brotherhood.** [[al-Wāqidī|Al-Wāqidī]] denied that Salmān was paired with Abū al-Dardāʾ, on the ground that Salmān became Muslim only after Uḥud and that his first campaign was [[Ghazwat al-Khandaq|al-Khandaq]].[^s3.366][^s3.367] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered that the date mentioned for the brotherhood is that of the second brotherhood, which was its beginning, and that the Prophet ﷺ went on renewing it as people entered Islam and came to [[al-Madīnah al-Munawwarah|Madīnah]].[^s3.367] The pairings need not all have been made at one time.[^s3.368]
 
-**The collectors of the Qurʾān.** In another report Anas named the four as [[Ubayy b. Kaʿb]], Muʿādh b. Jabal, Zayd b. Thābit and Abū Zayd, without Abū al-Dardāʾ.[^bukh5003]
+**The collectors of the Qurʾān.** In another report Anas named the four as [[Ubayy b. Kaʿb]] ﵁, Muʿādh b. Jabal, Zayd b. Thābit and Abū Zayd, without Abū al-Dardāʾ.[^bukh5003]
 
 **His death.** Saʿīd b. ʿAbd al-ʿAzīz said that Abū al-Dardāʾ and Kaʿb al-Aḥbār died when two years remained of ʿUthmān's caliphate, and al-Wāqidī and others that he died in the year 32. Ibn ʿAbd al-Barr held that he died after Ṣiffīn. The soundest view among the scholars of ḥadīth is that he died in ʿUthmān's caliphate.[^i4.622]
 

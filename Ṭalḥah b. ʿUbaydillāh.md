@@ -66,7 +66,7 @@ tags:
 
 He was Ṭalḥah b. ʿUbaydillāh b. ʿUthmān b. ʿAmr b. Kaʿb b. Saʿd b. Taym b. Murrah b. Kaʿb b. Luʾayy b. Ghālib al-Qurashī al-Taymī, and his kunyah was Abū Muḥammad.[^i3.430] His line meets that of the Prophet ﷺ at [[Murrah b. Kaʿb|Murrah]].[^s11.308] His mother, al-Ṣaʿbah bint al-Ḥaḍramī, was a woman of the people of Yemen and the sister of al-ʿAlāʾ b. al-Ḥaḍramī, al-Ḥaḍramī's name being ʿAbdullāh b. ʿAbbād b. Rabīʿah.[^i3.430] She accepted Islam,[^s11.308][^i8.9] as did his brothers ʿUthmān and ʿAbd al-Raḥmān.[^s11.308] His paternal uncle ʿAmr b. ʿUthmān is listed among those of the second emigration to [[Abyssinia|al-Ḥabashah]].[^s2.397][^s2.404] Ṭalḥah was of the same age as [[Saʿd b. Abī Waqqāṣ|Saʿd]], [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] and [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵃.[^i3.62]
 
-His children included Muḥammad al-Sajjād and ʿImrān, by Ḥamnah bint Jaḥsh; Mūsā, Yaʿqūb and Isḥāq, by Ibān bint ʿUtbah b. Rabīʿah; Zakariyyā, Yūsuf and ʿĀʾishah, by Umm Kulthūm bint al-Ṣiddīq; ʿĪsā and Yaḥyā, by Suʿdā bint ʿAwf b. Khārijah; and also Umm Isḥāq, al-Ṣaʿbah, Maryam and Ṣāliḥ. He also had a number of freedmen (*mawālī*).[^s11.308] He married Ḥamnah bint Jaḥsh after [[Muṣʿab b. ʿUmayr]].[^i8.163] It is said that he married four women who were each sisters of wives of the Prophet ﷺ: Umm Kulthūm bint Abī Bakr, sister of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; Ḥamnah, sister of [[Zaynab bint Jaḥsh|Zaynab]] ﵂; al-Fāriʿah bint Abī Sufyān, sister of [[Umm Ḥabībah]] ﵂; and Ruqayyah bint Abī Umayyah, sister of [[Umm Salamah]] ﵂.[^i3.432]
+His children included Muḥammad al-Sajjād and ʿImrān, by Ḥamnah bint Jaḥsh; Mūsā, Yaʿqūb and Isḥāq, by Ibān bint ʿUtbah b. Rabīʿah; Zakariyyā, Yūsuf and ʿĀʾishah, by Umm Kulthūm bint al-Ṣiddīq; ʿĪsā and Yaḥyā, by Suʿdā bint ʿAwf b. Khārijah; and also Umm Isḥāq, al-Ṣaʿbah, Maryam and Ṣāliḥ. He also had a number of freedmen (*mawālī*).[^s11.308] He married Ḥamnah bint Jaḥsh after [[Muṣʿab b. ʿUmayr]] ﵁.[^i8.163] It is said that he married four women who were each sisters of wives of the Prophet ﷺ: Umm Kulthūm bint Abī Bakr, sister of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; Ḥamnah, sister of [[Zaynab bint Jaḥsh|Zaynab]] ﵂; al-Fāriʿah bint Abī Sufyān, sister of [[Umm Ḥabībah]] ﵂; and Ruqayyah bint Abī Umayyah, sister of [[Umm Salamah]] ﵂.[^i3.432]
 
 His son Mūsā described him as white tending to red, of middle height but nearer to short, broad of chest, wide between the shoulders and large of foot; when he turned, he turned all together.[^i3.430] According to [[al-Wāqidī]] he was brown, of handsome face and fine nose, with thick hair that was neither tightly curled nor lank; he walked briskly and did not dye his grey hair.[^i3.431]
 
@@ -78,9 +78,9 @@ Nawfal b. Khuwaylid, who was called "the lion of [[Quraysh]]", seized Abū Bakr 
 
 ## Emigration and brotherhood
 
-On the [[al-Hijrah ilā al-Madīnah|emigration]], Ṭalḥah and [[Ṣuhayb b. Sinān]] lodged with [[Khubayb b. Isāf]] at al-Sunḥ; it is also said that Ṭalḥah lodged instead with [[Asʿad b. Zurārah]].[^s3.227] When the Prophet ﷺ and his Companions arrived at [[al-Madīnah al-Munawwarah|Madīnah]], they were wearing white garments in which al-Zubayr or Ṭalḥah had clothed them.[^s3.266][^s3.269]
+On the [[al-Hijrah ilā al-Madīnah|emigration]], Ṭalḥah and [[Ṣuhayb b. Sinān]] ﵁ lodged with [[Khubayb b. Isāf]] at al-Sunḥ; it is also said that Ṭalḥah lodged instead with [[Asʿad b. Zurārah]] ﵁.[^s3.227] When the Prophet ﷺ and his Companions arrived at [[al-Madīnah al-Munawwarah|Madīnah]], they were wearing white garments in which al-Zubayr or Ṭalḥah had clothed them.[^s3.266][^s3.269]
 
-Before the hijrah, at Makkah, the Prophet ﷺ [[al-Muʾākhāh|made him a brother]] of al-Zubayr, and on coming to Madīnah, when he paired the [[al-Muhājirūn|Muhājirūn]] with the [[al-Anṣār|Anṣār]], he paired him with [[Abū Ayyūb al-Anṣārī]].[^i3.431] Other reports name a different partner (see below).
+Before the hijrah, at Makkah, the Prophet ﷺ [[al-Muʾākhāh|made him a brother]] of al-Zubayr, and on coming to Madīnah, when he paired the [[al-Muhājirūn|Muhājirūn]] with the [[al-Anṣār|Anṣār]], he paired him with [[Abū Ayyūb al-Anṣārī]] ﵁.[^i3.431] Other reports name a different partner (see below).
 
 As an emigrant, [[Salamah b. al-Akwaʿ]] was an attendant of Ṭalḥah, watering and currying his horse and eating of his food.[^musl1807]
 
@@ -102,7 +102,7 @@ When the Muslims recognised the Prophet ﷺ, Ṭalḥah was among those who went
 
 On the expedition of [[Ghazwat Dhī Qarad|Dhū Qarad]] the Prophet ﷺ passed a salty water called Bīsān and said that it was Nuʿmān and that it was good, thus renaming it; Allāh changed the water, and Ṭalḥah bought it and gave it in charity. The Prophet ﷺ said to him: "You, O Ṭalḥah, are nothing but *fayyāḍ*", and he was called Ṭalḥah al-Fayyāḍ.[^i3.430][^s5.103] Salamah b. al-Akwaʿ had gone out with Ṭalḥah's horse to graze it when the Prophet's ﷺ herd was raided, and he told the Prophet's ﷺ servant Rabāḥ to ride it to Ṭalḥah and have the Prophet ﷺ informed.[^s5.95]
 
-When the Prophet ﷺ urged spending and the provision of mounts for [[Ghazwat Tabūk|Tabūk]], Ṭalḥah was among those who gave.[^s5.434][^s5.435] Hearing that some of the [[al-Munāfiqūn|hypocrites]] were meeting in the house of Suwaylim the Jew to discourage people from the campaign, the Prophet ﷺ sent Ṭalḥah with a group of Companions to burn the house over them, and he did so.[^s5.437] After the campaign, when [[Kaʿb b. Mālik]]'s repentance had been accepted and Kaʿb entered the mosque, Ṭalḥah rose and hurried to shake his hand and congratulate him. Kaʿb said that no other man of the Muhājirūn rose to him, and that he never forgot it of Ṭalḥah.[^bukh4418]
+When the Prophet ﷺ urged spending and the provision of mounts for [[Ghazwat Tabūk|Tabūk]], Ṭalḥah was among those who gave.[^s5.434][^s5.435] Hearing that some of the [[al-Munāfiqūn|hypocrites]] were meeting in the house of Suwaylim the Jew to discourage people from the campaign, the Prophet ﷺ sent Ṭalḥah with a group of Companions to burn the house over them, and he did so.[^s5.437] After the campaign, when [[Kaʿb b. Mālik]]'s ﵁ repentance had been accepted and Kaʿb entered the mosque, Ṭalḥah rose and hurried to shake his hand and congratulate him. Kaʿb said that no other man of the Muhājirūn rose to him, and that he never forgot it of Ṭalḥah.[^bukh4418]
 
 At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] Ṭalḥah was among those who had brought sacrificial animals and so did not leave *iḥrām* when the others did.[^s8.466]
 
@@ -124,7 +124,7 @@ He was also named Ṭalḥat al-Ṭalaḥāt, though he is not the man so called
 
 ## After the Prophet ﷺ
 
-The dying ʿUmar named him with ʿAlī, ʿUthmān, al-Zubayr, Saʿd and [[ʿAbd al-Raḥmān b. ʿAwf]] as the men with most right to the caliphate, those with whom the Prophet ﷺ had been pleased at his death. In the consultation that followed, Ṭalḥah gave his say to ʿUthmān.[^bukh3700]
+The dying ʿUmar named him with ʿAlī, ʿUthmān, al-Zubayr, Saʿd and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ as the men with most right to the caliphate, those with whom the Prophet ﷺ had been pleased at his death. In the consultation that followed, Ṭalḥah gave his say to ʿUthmān.[^bukh3700]
 
 He held aloof from ʿUthmān when the affair against him arose, and some people accused him of bias against him.[^b10.476] Afterwards Ṭalḥah, al-Zubayr and ʿĀʾishah rose to seek the blood of ʿUthmān, which led to the battle of the Camel,[^i4.465] and they went to al-Baṣrah.[^bukh7100] On the day of the battle ʿAlī met him and admonished him, and he drew back and stood in one of the ranks, where an arrow struck his knee.[^b10.476]
 
@@ -136,7 +136,7 @@ He was buried at Qanṭarat al-Qurrah. Thirty years after his death, following a
 
 ## Disputed points
 
-**His partner in brotherhood.** For the brotherhood made at Madīnah, a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] pairs him with Kaʿb b. Mālik,[^s3.363] for whom Abū al-Faraj gives [[Ubayy b. Kaʿb]].[^s3.365] Some explained Ṭalḥah's rising to greet Kaʿb by a brotherhood between the two, but the authorities on the campaigns make al-Zubayr Ṭalḥah's brother among the Muhājirūn.[^s5.481] For the earlier brotherhood among the Muhājirūn, before the hijrah, another report pairs him not with al-Zubayr but with Saʿd b. Abī Zayd b. ʿAmr b. Nufayl.[^s3.363]
+**His partner in brotherhood.** For the brotherhood made at Madīnah, a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] pairs him with Kaʿb b. Mālik,[^s3.363] for whom Abū al-Faraj gives [[Ubayy b. Kaʿb]] ﵁.[^s3.365] Some explained Ṭalḥah's rising to greet Kaʿb by a brotherhood between the two, but the authorities on the campaigns make al-Zubayr Ṭalḥah's brother among the Muhājirūn.[^s5.481] For the earlier brotherhood among the Muhājirūn, before the hijrah, another report pairs him not with al-Zubayr but with Saʿd b. Abī Zayd b. ʿAmr b. Nufayl.[^s3.363]
 
 **When he was named.** Besides the account placing the name al-Fayyāḍ at Dhū Qarad,[^i3.430] a report from his descendants quotes Ṭalḥah as saying that the Prophet ﷺ named him Ṭalḥat al-Khayr on the day of Uḥud, al-Fayyāḍ on the day of al-ʿUsrah and al-Jūd on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^b10.477]
 

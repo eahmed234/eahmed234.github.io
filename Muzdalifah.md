@@ -45,7 +45,7 @@ Among Arabs who had turned to idols, some practices from the time of Ibrāhīm �
 
 ## The Farewell Pilgrimage
 
-Quraysh had no doubt that the Prophet ﷺ would stop at al-Mashʿar al-Ḥarām, as they had done in the Jāhiliyyah, but he passed it and went on to ʿArafāt.[^musl1218] After sunset he left ʿArafah with [[Usāmah b. Zayd]] riding behind him, urging the people to be calm, and took the road of al-Maʾzimayn.[^s8.472] On the way he dismounted at a mountain path, urinated and made a light ablution; when Usāmah reminded him of the prayer, he answered, "The prayer is ahead of you."[^bukh1672]
+Quraysh had no doubt that the Prophet ﷺ would stop at al-Mashʿar al-Ḥarām, as they had done in the Jāhiliyyah, but he passed it and went on to ʿArafāt.[^musl1218] After sunset he left ʿArafah with [[Usāmah b. Zayd]] ﵁ riding behind him, urging the people to be calm, and took the road of al-Maʾzimayn.[^s8.472] On the way he dismounted at a mountain path, urinated and made a light ablution; when Usāmah reminded him of the prayer, he answered, "The prayer is ahead of you."[^bukh1672]
 
 At Muzdalifah he alighted near the fire on Quzaḥ.[^s8.472] He made a full ablution and prayed Maghrib; then each man made his camel kneel at his halting-place, and he prayed the *ʿIshāʾ* (night prayer), with no prayer between the two.[^bukh1672] The people did not unload until he had prayed ʿIshāʾ;[^musl1280] in another account the saddles were put down before it.[^s8.472] He then lay down until dawn broke and prayed the dawn prayer when the morning was clear to him.[^musl1218]
 

@@ -41,7 +41,7 @@ He fell upon their herds and herdsmen and took some of the livestock, and the pe
 
 In Shaʿbān of the year 6 the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on an [[Sariyyat Dūmat al-Jandal|expedition to the town]].[^s6.93] His seven hundred men were encamped at [[al-Jurf]], and the Prophet ﷺ had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ hand him the banner.[^s6.94]
 
-On arriving he called the people to Islam for three days, though they had at first refused to give anything but the sword. On the third day their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], a Christian, accepted Islam with many of his people, and others stayed on payment of the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]], who became the mother of his son Abū Salamah.[^s6.94] [[Ibn Isḥāq]] also mentions an expedition to Dūmat al-Jandal under [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁.[^s6.94]
+On arriving he called the people to Islam for three days, though they had at first refused to give anything but the sword. On the third day their chief, [[al-Aṣbagh b. ʿAmr al-Kalbī]], a Christian, accepted Islam with many of his people, and others stayed on payment of the *jizyah*. At the Prophet's ﷺ instruction ʿAbd al-Raḥmān married al-Aṣbagh's daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]] ﵂, who became the mother of his son Abū Salamah.[^s6.94] [[Ibn Isḥāq]] also mentions an expedition to Dūmat al-Jandal under [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁.[^s6.94]
 
 ## Khālid b. al-Walīd and Ukaydir
 

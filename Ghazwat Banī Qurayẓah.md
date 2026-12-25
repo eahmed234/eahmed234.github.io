@@ -49,13 +49,13 @@ The Muslims came back from the trench exhausted by the siege and laid down their
 
 ʿĀʾishah's report in [[al-Bukhārī]] is shorter: Jibrīl came to the Prophet ﷺ shaking the dust from his head, said that he himself had not laid down his arms, and pointed to Banū Qurayẓah.[^bukh4122]
 
-A crier called out, *"O horsemen of Allāh, mount!"*, and [[Bilāl b. Rabāḥ|Bilāl]] announced that whoever heard and obeyed should not pray ʿAṣr except at Banū Qurayẓah.[^s5.4]
+A crier called out, *"O horsemen of Allāh, mount!"*, and [[Bilāl b. Rabāḥ|Bilāl]] ﵁ announced that whoever heard and obeyed should not pray ʿAṣr except at Banū Qurayẓah.[^s5.4]
 
 ## The ʿAṣr prayer on the road
 
 The time of the prayer came while some of the Companions were still on the way. Some said they would not pray until they reached Banū Qurayẓah, since they were under the Prophet's firm command, and prayed ʿAṣr there after sunset. Others prayed, saying he had not meant them to miss the prayer. When this was told to the Prophet ﷺ, he blamed neither group.[^s5.4]
 
-In the report of [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] in al-Bukhārī the prayer named is ʿAṣr; in the same report in Muslim, through the same chain, it is Ẓuhr. [[Kaʿb b. Mālik]], ʿĀʾishah and the writers on the campaigns give ʿAṣr.[^s5.18][^s5.19] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] suggests ways of reconciling the two:
+In the report of [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] in al-Bukhārī the prayer named is ʿAṣr; in the same report in Muslim, through the same chain, it is Ẓuhr. [[Kaʿb b. Mālik]] ﵁, ʿĀʾishah and the writers on the campaigns give ʿAṣr.[^s5.18][^s5.19] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] suggests ways of reconciling the two:
 
 - some had already prayed Ẓuhr and some had not;
 - the Companions set out in groups, the first told Ẓuhr and the later ones ʿAṣr;
@@ -67,7 +67,7 @@ The episode shows that one who does his utmost to reach a judgement is not blame
 
 ## The march
 
-[[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] was left in charge of Madīnah.[^s5.5] According to [[al-Wāqidī]] the Prophet ﷺ set out with seven nights of Dhū al-Qaʿdah remaining, in mail, helmet and shield, spear in hand, riding his horse al-Laḥīf. There were thirty-six horses, and [[Ibn Saʿd]] gives the army as three thousand.[^s5.5] Other reports, of al-Ṭabarānī from [[Abū Rāfiʿ]] and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], have him riding a bare-backed donkey called Yaʿfūr when he reached Banū Qurayẓah.[^s5.5]
+[[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] was left in charge of Madīnah.[^s5.5] According to [[al-Wāqidī]] the Prophet ﷺ set out with seven nights of Dhū al-Qaʿdah remaining, in mail, helmet and shield, spear in hand, riding his horse al-Laḥīf. There were thirty-six horses, and [[Ibn Saʿd]] gives the army as three thousand.[^s5.5] Other reports, of al-Ṭabarānī from [[Abū Rāfiʿ]] ﵁ and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], have him riding a bare-backed donkey called Yaʿfūr when he reached Banū Qurayẓah.[^s5.5]
 
 On the way he passed a group of [[Banū al-Najjār]] at al-Ṣawrayn, among them Ḥārithah b. al-Nuʿmān, drawn up in arms. He asked whether anyone had passed them, and they said Diḥyah al-Kalbī had ridden by on a mule and told them to take up their weapons, for the Prophet ﷺ would soon be on them. *"That was Jibrīl,"* he said, *"sent to Banū Qurayẓah to shake their forts and cast terror into their hearts."*[^s5.5]
 
@@ -97,7 +97,7 @@ As the siege tightened, Qurayẓah asked on the eve of the Sabbath for Abū Lub�
 
 *"By Allāh,"* he said later, *"my feet had not moved from where they stood before I knew I had betrayed Allāh and His Messenger."* He went down weeping, left by another way so as not to face the Prophet ﷺ, went to the mosque in Madīnah and tied himself to the pillar that came to be called the Pillar of Repentance. He swore not to move until he died or Allāh forgave him, and never to set foot in the land of Banū Qurayẓah again. When the Prophet ﷺ heard, he said: *"Had he come to me I would have asked forgiveness for him; since he has gone, leave him until Allāh decides what He will."*[^s5.8] About him was revealed: *"O you who believe, do not betray Allāh and the Messenger, nor knowingly betray your trusts"* (al-Anfāl 8:27).[^s5.8]
 
-He stayed tied, in great heat, without food or drink, until he could barely hear. He remembered a dream he had seen during the siege, of being stuck in stinking mud and then washing clean in a running river, which [[Abū Bakr al-Ṣiddīq|Abū Bakr]] had interpreted as a trouble that would be lifted.[^s5.8] How long he stayed is reported differently:[^s5.8][^s5.9]
+He stayed tied, in great heat, without food or drink, until he could barely hear. He remembered a dream he had seen during the siege, of being stuck in stinking mud and then washing clean in a running river, which [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ had interpreted as a trouble that would be lifted.[^s5.8] How long he stayed is reported differently:[^s5.8][^s5.9]
 
 - **Six nights:** [[Ibn Hishām]], adding that his wife untied him at each prayer;
 - **Close to twenty nights:** Ibn ʿUqbah, introduced with "they claim", which [[Ibn Kathīr]] judges the most likely;
@@ -131,7 +131,7 @@ The night before the surrender Saʿd had prayed that if war with Quraysh remaine
 
 ## The execution
 
-The Prophet ﷺ left on a Thursday, the 9th of Dhū al-Ḥijjah according to al-Wāqidī, Ibn Saʿd and al-Dimyāṭī, or the 5th, and the prisoners were brought into Madīnah. The men were held in the house of [[Usāmah b. Zayd]] and the women and children in the house of Ramlah bint al-Ḥārith, or all of them there by another account. He ordered loads of dates scattered for them.[^s5.11][^s5.12] The next morning trenches were dug in the market of Madīnah, between the house of Abū al-Jahm al-ʿAdawī and Aḥjār al-Zayt. The Prophet ﷺ sat with his senior Companions, and the men of Qurayẓah were brought out in groups and beheaded at the trenches; ʿAlī and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] carried it out.[^s5.12]
+The Prophet ﷺ left on a Thursday, the 9th of Dhū al-Ḥijjah according to al-Wāqidī, Ibn Saʿd and al-Dimyāṭī, or the 5th, and the prisoners were brought into Madīnah. The men were held in the house of [[Usāmah b. Zayd]] ﵁ and the women and children in the house of Ramlah bint al-Ḥārith, or all of them there by another account. He ordered loads of dates scattered for them.[^s5.11][^s5.12] The next morning trenches were dug in the market of Madīnah, between the house of Abū al-Jahm al-ʿAdawī and Aḥjār al-Zayt. The Prophet ﷺ sat with his senior Companions, and the men of Qurayẓah were brought out in groups and beheaded at the trenches; ʿAlī and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ carried it out.[^s5.12]
 
 As they were led out, they asked Kaʿb b. Asad what he thought was being done with them. He answered: *"Do you never understand? Don't you see that the summoner does not stop, and whoever of you goes does not come back? By Allāh, it is the sword."* They said this was no time for reproach, and Ḥuyayy told them to stop blaming one another and be patient under the sword.[^s5.12]
 
@@ -155,7 +155,7 @@ Rayḥānah bint Zayd b. ʿAmr b. Khunāfah, a woman of Banū al-Naḍīr marrie
 
 The goods were sold, the captives sold, and the palm groves divided into shares. Each horse received two shares and its rider one, and each foot-soldier one; the Prophet ﷺ led three horses but took a share for only one. The Muslims were three thousand, and the shares came to 3,072.[^s5.15] Shares were also given for Khallād b. Suwayd, killed beneath the fort, and for [[Abū Sinān b. Miḥṣan]] ﵁, who had fought with the Muslims and died during the siege.[^s5.15]
 
-The captives numbered a thousand women and children. The Prophet ﷺ took out the fifth before the sale, by lot. From it he freed, gave away and kept servants as he wished, and he put it in the charge of Maḥmiyah b. Jazʾ al-Zubaydī.[^s5.15][^s5.16] Women who had been present at the fighting were given gifts but no share: [[Ṣafiyyah bint ʿAbd al-Muṭṭalib]], [[Nusaybah bint Kaʿb|Umm ʿUmārah]], Umm Salīṭ, Umm al-ʿAlāʾ al-Anṣāriyyah, al-Sumayrāʾ bint Qays and Saʿd b. Muʿādh's mother.[^s5.16]
+The captives numbered a thousand women and children. The Prophet ﷺ took out the fifth before the sale, by lot. From it he freed, gave away and kept servants as he wished, and he put it in the charge of Maḥmiyah b. Jazʾ al-Zubaydī.[^s5.15][^s5.16] Women who had been present at the fighting were given gifts but no share: [[Ṣafiyyah bint ʿAbd al-Muṭṭalib]] ﵂, [[Nusaybah bint Kaʿb|Umm ʿUmārah]] ﵂, Umm Salīṭ, Umm al-ʿAlāʾ al-Anṣāriyyah, al-Sumayrāʾ bint Qays and Saʿd b. Muʿādh's mother.[^s5.16]
 
 Some captives were sent to be sold for weapons and horses: to Syria with Saʿd b. ʿUbādah, according to al-Wāqidī, or to Najd with [[Saʿd b. Zayd al-Ashhalī]], according to Ibn Isḥāq. [[ʿUthmān b. ʿAffān]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵄ bought a group between them.[^s5.16] The Prophet ﷺ forbade separating a mother from her child, in division or in sale, until the child reached maturity.[^s5.16]
 

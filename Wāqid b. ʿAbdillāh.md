@@ -34,11 +34,11 @@ He was Wāqid b. ʿAbdillāh b. ʿAbd Manāf b. ʿArīn b. Thaʿlabah b. Yarbū�
 
 ## Islam and brotherhood
 
-Wāqid accepted Islam before [[Dār al-Arqam]], and the Messenger of Allāh ﷺ made him and [[Bishr b. al-Barāʾ]] b. Maʿrūr brothers.[^b10.206]
+Wāqid accepted Islam before [[Dār al-Arqam]], and the Messenger of Allāh ﷺ made him and [[Bishr b. al-Barāʾ]] b. Maʿrūr ﵁ brothers.[^b10.206]
 
 ## The expedition to Nakhlah
 
-Wāqid was one of the [[al-Muhājirūn|Muhājirūn]] whom the Messenger of Allāh ﷺ sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]], in Rajab of the second year.[^s6.16] There they came upon a caravan of [[Quraysh]].[^s6.17] In one report Wāqid, his head shaved, showed himself to the people of the caravan, and on seeing him they said, "ʿUmmār; there is nothing to fear from him."[^i6.465] In another it was [[ʿUkkāshah b. Miḥṣan]] who shaved his head, though it is also said that it was Wāqid.[^s6.17]
+Wāqid was one of the [[al-Muhājirūn|Muhājirūn]] whom the Messenger of Allāh ﷺ sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]], in Rajab of the second year.[^s6.16] There they came upon a caravan of [[Quraysh]].[^s6.17] In one report Wāqid, his head shaved, showed himself to the people of the caravan, and on seeing him they said, "ʿUmmār; there is nothing to fear from him."[^i6.465] In another it was [[ʿUkkāshah b. Miḥṣan]] ﵁ who shaved his head, though it is also said that it was Wāqid.[^s6.17]
 
 The Muslims took counsel and agreed to fight them, and Wāqid shot ʿAmr b. al-Ḥaḍramī with an arrow and killed him.[^s6.17][^i6.465] Then came down the verse "They ask you about the sacred month" ([[Sūrat al-Baqarah]] 2:217).[^i6.465]
 

@@ -32,7 +32,7 @@ primary_source: "*al-Iṣābah*, no. 10062 (7:163); *Subul al-Hudā*, 4:121, 5:1
 
 ## Name and family
 
-His name is given as Wahb b. Miḥṣan.[^s4.121] He was also the brother of Umm Qays.[^i7.162] His son [[Sinān b. Abī Sinān al-Asadī|Sinān]] was also present at Badr.[^i3.156]
+His name is given as Wahb b. Miḥṣan.[^s4.121] He was also the brother of Umm Qays.[^i7.162] His son [[Sinān b. Abī Sinān al-Asadī|Sinān]] ﵁ was also present at Badr.[^i3.156]
 
 ## Badr and death
 

@@ -93,9 +93,9 @@ The delegation of [[Wafd Banī Ḥanīfah|Banū Ḥanīfah]] was lodged in the h
 
 The lineage of Salmā's father is given in three ways: Muṣʿab names him ʿAmr b. Zayd b. Labīd b. Khidāsh b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār; al-Zuhrī, ʿAmr b. Zayd b. ʿAdī b. al-Najjār; and Ibn Isḥāq, Zayd b. ʿAmr b. Asad b. Ḥarām b. Khidāsh b. Jundab b. ʿAdī b. al-Najjār.[^s1.262]
 
-Banū al-Najjār held that Asʿad b. Zurārah was the first to strike the Prophet's ﷺ hand in pledge at al-ʿAqabah, while Banū ʿAbd al-Ashhal held that it was Abū al-Haytham b. al-Tayyihān; in the ḥadīth of [[Kaʿb b. Mālik]] it was [[al-Barāʾ b. Maʿrūr]].[^s3.206] Ibn Mandah's statement that Asʿad was *naqīb* over Banū Sāʿidah is judged an error by [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]].[^i1.208]
+Banū al-Najjār held that Asʿad b. Zurārah was the first to strike the Prophet's ﷺ hand in pledge at al-ʿAqabah, while Banū ʿAbd al-Ashhal held that it was Abū al-Haytham b. al-Tayyihān; in the ḥadīth of [[Kaʿb b. Mālik]] it was [[al-Barāʾ b. Maʿrūr]] ﵁.[^s3.206] Ibn Mandah's statement that Asʿad was *naqīb* over Banū Sāʿidah is judged an error by [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]].[^i1.208]
 
-In the ḥadīth of Abū Usayd, Banū al-Najjār come first among the houses of the Anṣār.[^bukh3789] In that of [[Abū Hurayrah]], Banū ʿAbd al-Ashhal are named first and Banū al-Najjār after them.[^musl2512]
+In the ḥadīth of Abū Usayd, Banū al-Najjār come first among the houses of the Anṣār.[^bukh3789] In that of [[Abū Hurayrah]] ﵁, Banū ʿAbd al-Ashhal are named first and Banū al-Najjār after them.[^musl2512]
 
 ## References
 

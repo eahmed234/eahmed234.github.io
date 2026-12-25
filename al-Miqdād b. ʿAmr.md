@@ -57,13 +57,13 @@ Al-Miqdād related that he and two companions came so worn by hunger that their 
 
 He asked the Prophet ﷺ whether, if he met an unbeliever in a fight who cut off one of his hands and then, sheltering behind a tree, declared his submission to Allāh, he might kill him. The Prophet ﷺ forbade it, saying: "If you kill him, he is in your position before you killed him, and you are in his position before he spoke the words he spoke."[^bukh4019][^musl95] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who was too shy to ask the Prophet ﷺ about *madhy* because he was married to his daughter, had al-Miqdād put the question for him.[^musl303]
 
-The Prophet ﷺ sent ʿAlī, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄ and al-Miqdād to Rawḍat Khākh to take a letter from a woman travelling there. They rode out, and when she denied having it they threatened to strip her, whereupon she drew it out of her braided hair. It was from [[Ḥāṭib b. Abī Baltaʿah]] to some of the polytheists of Makkah, informing them of some of the Prophet's ﷺ affairs.[^bukh3007][^musl2494]
+The Prophet ﷺ sent ʿAlī, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄ and al-Miqdād to Rawḍat Khākh to take a letter from a woman travelling there. They rode out, and when she denied having it they threatened to strip her, whereupon she drew it out of her braided hair. It was from [[Ḥāṭib b. Abī Baltaʿah]] ﵁ to some of the polytheists of Makkah, informing them of some of the Prophet's ﷺ affairs.[^bukh3007][^musl2494]
 
 When a man praised [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, al-Miqdād knelt and threw pebbles in his face, citing the Prophet's ﷺ command to throw dust in the faces of those who heap praise.[^musl3002]
 
 ## Marriage
 
-Al-Miqdād and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ were sitting together when ʿAbd al-Raḥmān asked why he did not marry. Al-Miqdād answered, "Marry me to your daughter," at which ʿAbd al-Raḥmān grew angry and spoke harshly to him. Al-Miqdād complained of this to the Prophet ﷺ, who said, "I will marry you," and married him to [[Ḍubāʿah bint al-Zubayr]] b. ʿAbd al-Muṭṭalib, the daughter of his paternal uncle.[^i6.160-thabit] The Prophet ﷺ once visited Ḍubāʿah while she was al-Miqdād's wife and in pain, and told her to perform the ḥajj and make her release from it conditional on being prevented.[^bukh5089] His daughter Karīmah transmitted from him.[^i6.160-karimah]
+Al-Miqdād and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ were sitting together when ʿAbd al-Raḥmān asked why he did not marry. Al-Miqdād answered, "Marry me to your daughter," at which ʿAbd al-Raḥmān grew angry and spoke harshly to him. Al-Miqdād complained of this to the Prophet ﷺ, who said, "I will marry you," and married him to [[Ḍubāʿah bint al-Zubayr]] b. ʿAbd al-Muṭṭalib ﵂, the daughter of his paternal uncle.[^i6.160-thabit] The Prophet ﷺ once visited Ḍubāʿah while she was al-Miqdād's wife and in pain, and told her to perform the ḥajj and make her release from it conditional on being prevented.[^bukh5089] His daughter Karīmah transmitted from him.[^i6.160-karimah]
 
 ## Campaigns
 
@@ -77,7 +77,7 @@ He also carried the white banner of [[Sariyyat Saʿd b. Abī Waqqāṣ ilā al-K
 
 On the day of [[Ghazwat Badr al-Kubrā|Badr]], al-Miqdād told the Prophet ﷺ that they would not say to him what the Children of Israel had said to Mūsā ﵊, "Go, you and your Lord, and fight; we are sitting here", but, "Go on, and we are with you"; and the Prophet ﷺ seemed relieved.[^bukh4609] In another report he came to the Prophet ﷺ while he was praying against the polytheists and said that they would fight on his right and left, in front of him and behind him. The Prophet's ﷺ face shone, and the words pleased him. [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] said that he would rather have been the one who took that stand than have anything that could be weighed against it.[^bukh3952] In a further account, the Prophet ﷺ was consulting his Companions, and al-Miqdād rose after [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and ʿUmar ﵄ and told him to go on to what Allāh had commanded. He added that were the Prophet ﷺ to lead them as far as Bark al-Ghimād, they would fight beside him until he reached it, and the Prophet ﷺ spoke well to him and prayed for him.[^s4.26]
 
-At the battle al-Miqdād rode a mare named Sabḥah;[^i6.160-karimah] according to another view it was called Baʿrajah.[^s4.24] He is also reported to have been the first to fight on horseback in the way of Allāh.[^i6.160-zirr] Ibn Ḥajar holds that it is not established that anyone but al-Miqdād was on horseback at Badr.[^i6.160] Another account gives the Muslims two horses, al-Miqdād's and al-Zubayr's, and Ibn Saʿd reports a third, that of [[Marthad b. Abī Marthad al-Ghanawī|Marthad b. Abī Marthad]].[^s4.24][^s4.25]
+At the battle al-Miqdād rode a mare named Sabḥah;[^i6.160-karimah] according to another view it was called Baʿrajah.[^s4.24] He is also reported to have been the first to fight on horseback in the way of Allāh.[^i6.160-zirr] Ibn Ḥajar holds that it is not established that anyone but al-Miqdād was on horseback at Badr.[^i6.160] Another account gives the Muslims two horses, al-Miqdād's and al-Zubayr's, and Ibn Saʿd reports a third, that of [[Marthad b. Abī Marthad al-Ghanawī|Marthad b. Abī Marthad]] ﵁.[^s4.24][^s4.25]
 
 ### Uḥud and after
 
@@ -85,7 +85,7 @@ Of [[Ghazwat Uḥud|Uḥud]] al-Miqdād related that the Prophet ﷺ did not giv
 
 ### Dhī Qarad
 
-When the alarm was raised over the raid on the Prophet's ﷺ herd, al-Miqdād was the first horseman to reach him.[^s5.96] He used to say that his mare Sabḥah had been restless that night.[^s5.97] The Prophet ﷺ is reported to have tied a banner for him on his lance and told him to go ahead until the horsemen joined him. Al-Wāqidī and Ibn Saʿd hold it established, however, that command of the party was given to Saʿd b. Zayd, and that people ascribed it to al-Miqdād because of Ḥassān's words «غداة فوارس المقداد» ("the morning of the horsemen of al-Miqdād").[^s5.97] [[Salamah b. al-Akwaʿ]] ﵁ saw the horsemen coming through the trees, first al-Akhram al-Asadī, then [[Abū Qatādah al-Anṣārī|Abū Qatādah]], then al-Miqdād, and the polytheists turned in flight.[^musl1807][^s5.98] Abū Qatādah killed Ḥabīb b. ʿUyaynah according to [[Ibn Isḥāq]]; [[al-Wāqidī]] and Ibn Saʿd say that al-Miqdād killed both Ḥabīb and Qirfah b. Mālik.[^s5.99]
+When the alarm was raised over the raid on the Prophet's ﷺ herd, al-Miqdād was the first horseman to reach him.[^s5.96] He used to say that his mare Sabḥah had been restless that night.[^s5.97] The Prophet ﷺ is reported to have tied a banner for him on his lance and told him to go ahead until the horsemen joined him. Al-Wāqidī and Ibn Saʿd hold it established, however, that command of the party was given to Saʿd b. Zayd, and that people ascribed it to al-Miqdād because of Ḥassān's words «غداة فوارس المقداد» ("the morning of the horsemen of al-Miqdād").[^s5.97] [[Salamah b. al-Akwaʿ]] ﵁ saw the horsemen coming through the trees, first al-Akhram al-Asadī, then [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁, then al-Miqdād, and the polytheists turned in flight.[^musl1807][^s5.98] Abū Qatādah killed Ḥabīb b. ʿUyaynah according to [[Ibn Isḥāq]]; [[al-Wāqidī]] and Ibn Saʿd say that al-Miqdād killed both Ḥabīb and Qirfah b. Mālik.[^s5.99]
 
 ### A party sent against some Arabs
 
@@ -99,7 +99,7 @@ When the [[Wafd Bahrāʾ|delegation of Bahrāʾ]], thirteen men from Yemen, reac
 
 The Prophet ﷺ said: "Allāh has commanded me to love four, and has told me that He loves them: ʿAlī, al-Miqdād, [[Abū Dharr al-Ghifārī|Abū Dharr]] and [[Salmān al-Fārisī|Salmān]]." [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges its chain *ḥasan*.[^i6.161]
 
-He related ḥadīths from the Prophet ﷺ; those who related from him include ʿAlī, Anas, ʿUbaydullāh b. ʿAdī b. al-Khiyār, Hammām b. al-Ḥārith and ʿAbd al-Raḥmān b. Abī Laylā.[^i6.161] Al-Sāʾib b. Yazīd kept company with him, with [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]], [[Saʿd b. Abī Waqqāṣ|Saʿd]] and ʿAbd al-Raḥmān b. ʿAwf, and heard none of them narrate from the Prophet ﷺ except Ṭalḥah, about Uḥud.[^bukh2824]
+He related ḥadīths from the Prophet ﷺ; those who related from him include ʿAlī, Anas, ʿUbaydullāh b. ʿAdī b. al-Khiyār, Hammām b. al-Ḥārith and ʿAbd al-Raḥmān b. Abī Laylā.[^i6.161] Al-Sāʾib b. Yazīd kept company with him, with [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁, [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁ and ʿAbd al-Raḥmān b. ʿAwf, and heard none of them narrate from the Prophet ﷺ except Ṭalḥah, about Uḥud.[^bukh2824]
 
 ## Death
 

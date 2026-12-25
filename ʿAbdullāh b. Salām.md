@@ -64,7 +64,7 @@ Some Jews came to the Prophet ﷺ about a man and a woman of theirs who had comm
 
 ### Banū al-Naḍīr
 
-In the campaign against [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] the Prophet ﷺ ordered their palms cut down and put [[Abū Laylā al-Māzinī]] and ʿAbdullāh b. Salām in charge of the cutting. Abū Laylā cut the *ʿajwah* palms and ʿAbdullāh the *lūn*. When they were spoken to about it, Abū Laylā said that cutting the *ʿajwah* galled the enemy more, and ʿAbdullāh said that he had known that Allāh would give the Prophet ﷺ their property as booty.[^s4.323]
+In the campaign against [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] the Prophet ﷺ ordered their palms cut down and put [[Abū Laylā al-Māzinī]] ﵁ and ʿAbdullāh b. Salām in charge of the cutting. Abū Laylā cut the *ʿajwah* palms and ʿAbdullāh the *lūn*. When they were spoken to about it, Abū Laylā said that cutting the *ʿajwah* galled the enemy more, and ʿAbdullāh said that he had known that Allāh would give the Prophet ﷺ their property as booty.[^s4.323]
 
 ## Merits
 
@@ -80,7 +80,7 @@ In another report Kharashah b. al-Ḥurr heard people in the mosque call him a m
 
 ### Knowledge
 
-When [[Muʿādh b. Jabal|Muʿādh]] ﵁ was dying and was asked for counsel, he told those present to seek knowledge from [[Abū al-Dardāʾ]], [[Salmān al-Fārisī|Salmān]], [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] and ʿAbdullāh b. Salām, who had been a Jew and become Muslim. He said that he had heard the Prophet ﷺ say of him that he was the tenth of ten in Paradise.[^i4.103]
+When [[Muʿādh b. Jabal|Muʿādh]] ﵁ was dying and was asked for counsel, he told those present to seek knowledge from [[Abū al-Dardāʾ]] ﵁, [[Salmān al-Fārisī|Salmān]] ﵁, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ and ʿAbdullāh b. Salām, who had been a Jew and become Muslim. He said that he had heard the Prophet ﷺ say of him that he was the tenth of ten in Paradise.[^i4.103]
 
 His sons Yūsuf and Muḥammad narrated from him, as did [[Abū Hurayrah]] ﵁, ʿAbdullāh b. Maʿqil, Kharashah b. al-Ḥurr, Qays b. ʿUbād, [[Abū Salamah b. ʿAbd al-Raḥmān]] and others.[^i4.102]
 

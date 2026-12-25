@@ -38,7 +38,7 @@ primary_source: "*al-Iṣābah*, 4:35–39 (no. 4609); *Subul al-Hudā*, 11:112�
 
 ## Lineage and family
 
-He was ʿAbdullāh b. Jaʿfar b. Abī Ṭālib b. ʿAbd al-Muṭṭalib, al-Hāshimī. He had the kunyah Abū Muḥammad;[^i4.35] Abū Jaʿfar is the better known, and he is also said to have been called Abū Hāshim.[^i4.36] His mother was [[Asmāʾ bint ʿUmays]] al-Khathʿamiyyah, the maternal half-sister of [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂.[^i4.36]
+He was ʿAbdullāh b. Jaʿfar b. Abī Ṭālib b. ʿAbd al-Muṭṭalib, al-Hāshimī. He had the kunyah Abū Muḥammad;[^i4.35] Abū Jaʿfar is the better known, and he is also said to have been called Abū Hāshim.[^i4.36] His mother was [[Asmāʾ bint ʿUmays]] al-Khathʿamiyyah ﵂, the maternal half-sister of [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂.[^i4.36]
 
 ## Birth in al-Ḥabashah
 
@@ -58,7 +58,7 @@ He also stroked ʿAbdullāh's head, praying, "O Allāh, take Jaʿfar's place amo
 
 When the Prophet ﷺ came back from a journey, he was met with the children of his household. Once ʿAbdullāh was taken to him first and was set in front of him; then one of the two sons of [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ was brought and seated behind him, and they entered Madīnah three on one mount.[^musl2428] On another day the Prophet ﷺ seated him behind him and told him something in confidence which he would not disclose to anyone.[^musl2429]
 
-In another report ʿAbdullāh was playing with [[Qutham b. al-ʿAbbās]] and ʿUbaydullāh b. al-ʿAbbās when the Prophet ﷺ passed on a riding beast. He had ʿAbdullāh lifted up in front of him and Qutham behind.[^s11.119]
+In another report ʿAbdullāh was playing with [[Qutham b. al-ʿAbbās]] ﵁ and ʿUbaydullāh b. al-ʿAbbās when the Prophet ﷺ passed on a riding beast. He had ʿAbdullāh lifted up in front of him and Qutham behind.[^s11.119]
 
 ʿAbdullāh and Ibn al-Zubayr later recalled going, with [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], to meet the Prophet ﷺ. Ibn al-Zubayr asked Ibn Jaʿfar whether he remembered it, and he answered: "Yes, and he carried us and left you."[^bukh3082] In another report it is Ibn Jaʿfar who puts the question to Ibn al-Zubayr, and the closing words are still understood as Ibn Jaʿfar's.[^musl2427][^musl2427b]
 
@@ -82,13 +82,13 @@ He said of Abū Bakr ﵁: "Abū Bakr was our ruler, and was the best of successo
 
 Under ʿUthmān, when al-Walīd b. ʿUqbah was convicted of drinking wine, ʿAlī told ʿAbdullāh to flog him. He did so while ʿAlī counted, until ʿAlī stopped him at forty.[^musl1707][^musl1707b]
 
-He said that whenever ʿAlī refused him something, he had only to ask by the right of Jaʿfar and ʿAlī would give it.[^s11.108] He was one of ʿAlī's commanders at [[Waqʿat Ṣiffīn|Ṣiffīn]].[^i4.37d] He washed ʿAlī's body with al-Ḥasan and al-Ḥusayn,[^s11.307] attended his burial by night,[^b11.22] and it has been said that he cut off the hands and feet of Ibn Muljam, ʿAlī's killer.[^b11.23] [[al-Ḥasan b. ʿAlī|Al-Ḥasan]] ﵁ told him of his decision to settle in Madīnah and leave the rule to [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], as the strife had gone on long.[^i2.65] He was a friend of Muʿāwiyah and used to visit him every year.[^b12.301]
+He said that whenever ʿAlī refused him something, he had only to ask by the right of Jaʿfar and ʿAlī would give it.[^s11.108] He was one of ʿAlī's commanders at [[Waqʿat Ṣiffīn|Ṣiffīn]].[^i4.37d] He washed ʿAlī's body with al-Ḥasan and al-Ḥusayn,[^s11.307] attended his burial by night,[^b11.22] and it has been said that he cut off the hands and feet of Ibn Muljam, ʿAlī's killer.[^b11.23] [[al-Ḥasan b. ʿAlī|Al-Ḥasan]] ﵁ told him of his decision to settle in Madīnah and leave the rule to [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, as the strife had gone on long.[^i2.65] He was a friend of Muʿāwiyah and used to visit him every year.[^b12.301]
 
 He warned [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵁ against the people of al-Kūfah.[^b11.504] According to one report, when al-Ḥusayn left [[Makkah al-Mukarramah|Makkah]], ʿAbdullāh sent his sons ʿAwn and Muḥammad with a letter asking him to turn back. He also obtained a safe-conduct for him from ʿAmr b. Saʿīd, the governor of Makkah, but al-Ḥusayn refused to return.[^b11.511][^b11.512] ʿAwn and Muḥammad were killed with al-Ḥusayn.[^b11.551] According to another report, two boys of ʿAbdullāh, or of a son of his, then sought refuge with a man of Ṭayyiʾ, who beheaded them.[^b11.519]
 
 ## Marriages and children
 
-He married Zaynab bint ʿAlī, the daughter of Fāṭimah, who died as his wife.[^b8.244] She had borne him ʿAlī, ʿAwn, Jaʿfar, ʿAbbās and Umm Kulthūm.[^s11.51] Her sister [[Umm Kulthūm bint ʿAlī]] was married after the death of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to ʿAwn b. Jaʿfar, then to his brother Muḥammad, and then to ʿAbdullāh, and she too died as his wife.[^b8.243]
+He married Zaynab bint ʿAlī, the daughter of Fāṭimah, who died as his wife.[^b8.244] She had borne him ʿAlī, ʿAwn, Jaʿfar, ʿAbbās and Umm Kulthūm.[^s11.51] Her sister [[Umm Kulthūm bint ʿAlī]] ﵂ was married after the death of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to ʿAwn b. Jaʿfar, then to his brother Muḥammad, and then to ʿAbdullāh, and she too died as his wife.[^b8.243]
 
 Through his mother he had half-brothers: Muḥammad, born to her after Abū Bakr married her, and Yaḥyā, born to her after ʿAlī married her.[^i4.37]
 

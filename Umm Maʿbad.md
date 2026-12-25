@@ -32,7 +32,7 @@ Umm Maʿbad al-Khuzāʿiyyah, ʿĀtikah bint Khālid, was the woman with whom th
 
 Her lineage is given as ʿĀtikah bint Khālid b. Khulayf b. Munqidh b. Rabīʿah b. Aṣram.[^s3.247] It is also given, through that of her brother, as ʿĀtikah bint Khālid b. Saʿd b. Munqidh b. Rabīʿah b. Aṣram b. Khunays b. Ḥarām b. Ḥubshiyyah b. Kaʿb b. ʿAmr, of [[Banū Khuzāʿah|Khuzāʿah]].[^i2.24][^i8.475]
 
-Her brother [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. Khālid]] was one of those who narrated the story of the Prophet's ﷺ halt with her,[^i2.24][^i8.475] and al-Ḥākim graded the report from him sound.[^s3.244] His name also appears as Khunays; the form Ḥubaysh has been judged the sounder.[^i8.475][^s3.244b] Her husband was Abū Maʿbad.[^s3.245]
+Her brother [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. Khālid]] ﵁ was one of those who narrated the story of the Prophet's ﷺ halt with her,[^i2.24][^i8.475] and al-Ḥākim graded the report from him sound.[^s3.244] His name also appears as Khunays; the form Ḥubaysh has been judged the sounder.[^i8.475][^s3.244b] Her husband was Abū Maʿbad.[^s3.245]
 
 ## The halt at her tent
 

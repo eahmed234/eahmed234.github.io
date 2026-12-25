@@ -36,7 +36,7 @@ When the market season at [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] was over, 
 ## Identity
 Abū ʿUmar gave Maʿbad al-Khuzāʿī, who turned Abū Sufyān back, an entry apart from Maʿbad b. Abī Maʿbad. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the two are one, since the story is one.[^i6.135]
 
-Some have claimed that he was the son of [[Umm Maʿbad]], whose tent the Prophet ﷺ passed during the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i6.136] That Maʿbad was then a young boy; the Prophet ﷺ sent him to call a ewe, milked it and gave him to drink.[^i6.133] Ibn Ḥajar considers them two different men: the son of Umm Maʿbad was too young to have become, by the time of Uḥud, three years or more later, the chief of his people to whom such a deed could be ascribed, and the story of Umm Maʿbad suggests that her husband was not of that standing.[^i6.134][^i6.136]
+Some have claimed that he was the son of [[Umm Maʿbad]] ﵂, whose tent the Prophet ﷺ passed during the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i6.136] That Maʿbad was then a young boy; the Prophet ﷺ sent him to call a ewe, milked it and gave him to drink.[^i6.133] Ibn Ḥajar considers them two different men: the son of Umm Maʿbad was too young to have become, by the time of Uḥud, three years or more later, the chief of his people to whom such a deed could be ascribed, and the story of Umm Maʿbad suggests that her husband was not of that standing.[^i6.134][^i6.136]
 
 In Ibn Ḥajar's view the man who met Abū Sufyān is also the author of the verses rhyming in *dāl* that are quoted under the name Maʿbad b. Abī Maʿbad.[^i6.136] These are *rajaz* lines about his she-camel, which Abū ʿUbayd al-Bakrī cites in connection with Ḍajnān in the campaign of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]].[^i6.133]
 

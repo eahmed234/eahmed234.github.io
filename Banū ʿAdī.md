@@ -56,7 +56,7 @@ On the night of the [[Fatḥ Makkah|Conquest of Makkah]], when ʿUmar opposed [[
 - Saʿīd b. Zayd ﵁, one of the ten to whom Paradise was attested.[^i3.87]
 - [[Ḥafṣah bint ʿUmar]] ﵂, Mother of the Believers.[^i8.85]
 - [[ʿAbdullāh b. ʿUmar]] ﵄.[^i4.155]
-- Āminah bint ʿAbd al-ʿUzzā, the mother of [[Abū Quḥāfah]]; it is also said that her name was Qaylah.[^i4.374]
+- Āminah bint ʿAbd al-ʿUzzā, the mother of [[Abū Quḥāfah]] ﵁; it is also said that her name was Qaylah.[^i4.374]
 
 The allies of the clan included [[Wāqid b. ʿAbdillāh]] al-Tamīmī ﵁, who was present at Badr,[^s4.120] and Khālid, ʿĀmir, ʿĀqil and Iyās, the sons of al-Bukayr ﵃.[^s2.312]
 

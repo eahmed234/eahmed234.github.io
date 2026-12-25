@@ -32,11 +32,11 @@ The tribe descends from al-Aws b. Ḥārithah.[^s3.199] The elder of the lords o
 
 When the people left Yemen, al-Aws and al-Khazraj went to [[al-Madīnah al-Munawwarah|Yathrib]], where they spread through its upper and lower parts, some living among the Children of Israel in their villages and some apart. They made a pact of protection and alliance with the Jews and lived by it for a long time, until Qurayẓah and [[Banū al-Naḍīr|al-Naḍīr]], fearing to be overcome, broke it.[^s3.284] After a king from al-Shām, Abū Jubaylah, had killed the nobles of the Children of Israel, al-Aws and al-Khazraj became the mightiest of the people of the town.[^s3.284][^s3.285] In the pre-Islamic age the idol Manāt at al-Mushallal belonged to al-Aws, al-Khazraj and Ghassān.[^s6.199]
 
-Buʿāth, a place near Madīnah, saw battles between al-Aws and al-Khazraj in the pre-Islamic age. The chief of al-Aws on the day of Buʿāth was Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]].[^i1.234] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ: their leading men were divided and their chiefs killed and wounded when he came, towards their entering Islam.[^bukh3777]
+Buʿāth, a place near Madīnah, saw battles between al-Aws and al-Khazraj in the pre-Islamic age. The chief of al-Aws on the day of Buʿāth was Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]] ﵁.[^i1.234] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ: their leading men were divided and their chiefs killed and wounded when he came, towards their entering Islam.[^bukh3777]
 
 ## Islam
 
-[[Muṣʿab b. ʿUmayr]] ﵁, sent to Madīnah after [[Bayʿat al-ʿAqabah al-Ūlā|the first pledge of al-ʿAqabah]], went with [[Asʿad b. Zurārah]] ﵁ to the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓafar.[^s3.197][^s3.198] Saʿd b. Muʿādh and Usayd b. Ḥuḍayr, then the two chiefs of Banū ʿAbd al-Ashhal, were still polytheists. Both accepted Islam after hearing Muṣʿab,[^s3.198][^s3.199] and by that evening every man and woman of the clan was Muslim except [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim ʿAmr b. Thābit]], who delayed until [[Ghazwat Uḥud|Uḥud]].[^s3.199]
+[[Muṣʿab b. ʿUmayr]] ﵁, sent to Madīnah after [[Bayʿat al-ʿAqabah al-Ūlā|the first pledge of al-ʿAqabah]], went with [[Asʿad b. Zurārah]] ﵁ to the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓafar.[^s3.197][^s3.198] Saʿd b. Muʿādh and Usayd b. Ḥuḍayr, then the two chiefs of Banū ʿAbd al-Ashhal, were still polytheists. Both accepted Islam after hearing Muṣʿab,[^s3.198][^s3.199] and by that evening every man and woman of the clan was Muslim except [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim ʿAmr b. Thābit]] ﵁, who delayed until [[Ghazwat Uḥud|Uḥud]].[^s3.199]
 
 Islam reached every quarter of the Anṣār except those of Banū Umayyah b. Zayd, Khaṭmah, Wāʾil and Wāqif, the clans of al-Aws called Aws Allāh.[^s3.199] Their poet and leader Abū Qays b. al-Aslat held them back from Islam. According to [[Ibn Isḥāq]] he continued so until after the hijrah, [[Ghazwat Badr al-Kubrā|Badr]], Uḥud and [[Ghazwat al-Khandaq|the Trench]]; Saʿīd b. Yaḥyā al-Umawī says that he accepted Islam, as an old man, when the Prophet ﷺ came to Madīnah.[^s3.199][^s3.200]
 
@@ -48,7 +48,7 @@ The [[Dustūr al-Madīnah|document]] that the Prophet ﷺ drew up in Madīnah na
 
 Shās b. Qays, an aged man bitter against the Muslims, was angered to see men of al-Aws and al-Khazraj sitting together in friendship. At his bidding a young Jew who was with him recalled the day of Buʿāth among them until both sides called for arms. The Prophet ﷺ came out with the [[al-Muhājirūn|Muhājirūn]] and rebuked them for the call of the pre-Islamic age; they saw that it was a goading of Satan and a plot of their enemy, threw down their weapons, wept and embraced.[^s3.398] Verses of [[Sūrat Āl ʿImrān|Āl ʿImrān]] came down about the affair.[^s3.399]
 
-In the service of the Prophet ﷺ the two clans vied with each other. Al-Aws had killed [[Kaʿb b. al-Ashraf]] before Uḥud for his enmity to him; after the Trench and the affair of Qurayẓah, al-Khazraj asked leave to kill [[Abū Rāfiʿ]] Sallām b. Abī al-Ḥuqayq.[^s6.102] In [[Ḥādithat al-Ifk|the affair of the slander]] the two clans rose against each other until they were about to fight, while the Prophet ﷺ stood on the pulpit.[^bukh4141]
+In the service of the Prophet ﷺ the two clans vied with each other. Al-Aws had killed [[Kaʿb b. al-Ashraf]] before Uḥud for his enmity to him; after the Trench and the affair of Qurayẓah, al-Khazraj asked leave to kill [[Abū Rāfiʿ]] Sallām b. Abī ﵁ al-Ḥuqayq.[^s6.102] In [[Ḥādithat al-Ifk|the affair of the slander]] the two clans rose against each other until they were about to fight, while the Prophet ﷺ stood on the pulpit.[^bukh4141]
 
 ## Badr and Uḥud
 
@@ -72,7 +72,7 @@ None of al-Aws and al-Khazraj remained outside Islam at the end of the Prophet's
 
 ## Their men
 
-[[Anas b. Mālik|Anas]] ﵁ related that al-Aws and al-Khazraj once vied in boasting. Al-Aws named four of their own: [[Ḥanẓalah b. Abī ʿĀmir]], washed by the angels; Saʿd b. Muʿādh, for whom the Throne shook; [[ʿĀṣim b. Thābit]], protected by hornets; and Khuzaymah b. Thābit, whose testimony was accepted as that of two men ﵃.[^s3.184][^s3.185]
+[[Anas b. Mālik|Anas]] ﵁ related that al-Aws and al-Khazraj once vied in boasting. Al-Aws named four of their own: [[Ḥanẓalah b. Abī ʿĀmir]] ﵁, washed by the angels; Saʿd b. Muʿādh, for whom the Throne shook; [[ʿĀṣim b. Thābit]] ﵁, protected by hornets; and Khuzaymah b. Thābit, whose testimony was accepted as that of two men ﵃.[^s3.184][^s3.185]
 
 Others of the tribe who have notes here include [[Khubayb b. ʿAdī]], [[Sahl b. Ḥunayf]], [[Qatādah b. al-Nuʿmān]], [[Khawwāt b. Jubayr]], [[al-Barāʾ b. ʿĀzib]] and [[Muḥammad b. Maslamah]] ﵃.[^i2.225][^i3.165][^i5.317][^i2.291][^i1.411][^i6.28]
 

@@ -56,7 +56,7 @@ The Prophet ﷺ made brotherhood between him and [[Abū Marthad al-Ghanawī]] �
 
 ### Banū Qaynuqāʿ
 
-Banū Qaynuqāʿ were allies of ʿUbādah, of [[ʿAbdullāh b. Ubayy b. Salūl]] and of others of their people.[^s4.179] When they made war, ʿUbādah went to the Messenger of Allāh ﷺ, declared himself free of their alliance before Allāh and His Messenger, and said that he took Allāh, His Messenger and the believers as his allies.[^s4.180][^i3.506] Verses of [[Sūrat al-Māʾidah]] were revealed concerning him and Ibn Ubayy, beginning "O you who believe, do not take the Jews and the Christians as allies" (5:51).[^s4.180] The verse "Your ally is only Allāh, His Messenger and the believers" (5:55) was about ʿUbādah's taking Allāh, His Messenger and the believers as his allies and his renunciation of Banū Qaynuqāʿ, and the passage goes on: "the party of Allāh, they are the victorious" (5:56).[^s4.180][^s4.181] He was in charge of their [[Ghazwat Banī Qaynuqāʿ|expulsion]] from [[al-Madīnah al-Munawwarah|Madīnah]]; it is also said that this was [[Muḥammad b. Maslamah]].[^s4.180]
+Banū Qaynuqāʿ were allies of ʿUbādah, of [[ʿAbdullāh b. Ubayy b. Salūl]] and of others of their people.[^s4.179] When they made war, ʿUbādah went to the Messenger of Allāh ﷺ, declared himself free of their alliance before Allāh and His Messenger, and said that he took Allāh, His Messenger and the believers as his allies.[^s4.180][^i3.506] Verses of [[Sūrat al-Māʾidah]] were revealed concerning him and Ibn Ubayy, beginning "O you who believe, do not take the Jews and the Christians as allies" (5:51).[^s4.180] The verse "Your ally is only Allāh, His Messenger and the believers" (5:55) was about ʿUbādah's taking Allāh, His Messenger and the believers as his allies and his renunciation of Banū Qaynuqāʿ, and the passage goes on: "the party of Allāh, they are the victorious" (5:56).[^s4.180][^s4.181] He was in charge of their [[Ghazwat Banī Qaynuqāʿ|expulsion]] from [[al-Madīnah al-Munawwarah|Madīnah]]; it is also said that this was [[Muḥammad b. Maslamah]] ﵁.[^s4.180]
 
 ### Later campaigns
 
@@ -66,11 +66,11 @@ He is one of the narrators of the [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|expedi
 
 ## Knowledge and transmission
 
-ʿUbādah was among those who collected the Qurʾān in the Prophet's ﷺ time.[^i3.507] He related much from him. Those who related from ʿUbādah included the Companions [[Anas b. Mālik|Anas]], [[Jābir b. ʿAbdillāh|Jābir]] and Faḍālah b. ʿUbayd, the Successors Abū Idrīs al-Khawlānī, Abū Muslim al-Khawlānī, al-Ṣunābiḥī and Jubayr b. Nufayr, and his own sons.[^i3.506] Junādah described him as having gained deep understanding of the religion of Allāh, in a report whose chain [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged sound.[^i3.507]
+ʿUbādah was among those who collected the Qurʾān in the Prophet's ﷺ time.[^i3.507] He related much from him. Those who related from ʿUbādah included the Companions [[Anas b. Mālik|Anas]] ﵁, [[Jābir b. ʿAbdillāh|Jābir]] and Faḍālah b. ʿUbayd, the Successors Abū Idrīs al-Khawlānī, Abū Muslim al-Khawlānī, al-Ṣunābiḥī and Jubayr b. Nufayr, and his own sons.[^i3.506] Junādah described him as having gained deep understanding of the religion of Allāh, in a report whose chain [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged sound.[^i3.507]
 
 ## After the Prophet ﷺ
 
-ʿUbādah witnessed the conquest of Egypt, where he commanded a quarter of the reinforcement.[^i3.506] [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ appointed him governor of Ḥimṣ and later replaced him with ʿAbdullāh b. Qurṭ. When [[Yazīd b. Abī Sufyān]] wrote to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ that the people of al-Shām needed teachers of the Qurʾān and the religion, ʿUmar sent [[Muʿādh b. Jabal|Muʿādh]], ʿUbādah and [[Abū al-Dardāʾ]] ﵃, and ʿUbādah settled in Palestine.[^i3.507] He was the first to hold its judgeship.[^i3.506]
+ʿUbādah witnessed the conquest of Egypt, where he commanded a quarter of the reinforcement.[^i3.506] [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ appointed him governor of Ḥimṣ and later replaced him with ʿAbdullāh b. Qurṭ. When [[Yazīd b. Abī Sufyān]] ﵁ wrote to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ that the people of al-Shām needed teachers of the Qurʾān and the religion, ʿUmar sent [[Muʿādh b. Jabal|Muʿādh]], ʿUbādah and [[Abū al-Dardāʾ]] ﵃, and ʿUbādah settled in Palestine.[^i3.507] He was the first to hold its judgeship.[^i3.506]
 
 In the year 23 he was among the Companions with [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ on the summer campaign that reached ʿAmmūriyyah.[^b10.199]
 

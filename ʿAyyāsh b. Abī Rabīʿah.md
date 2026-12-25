@@ -65,7 +65,7 @@ The Prophet ﷺ sent him to Yemen.[^s11.369] When the Prophet ﷺ, during his la
 
 ## Narrations
 
-ʿAyyāsh narrated that the Prophet ﷺ said that this community would remain in good as long as it venerated the sanctity of Makkah as it ought, and would perish when it neglected that.[^s1.204] The chain of this report includes Yazīd b. Abī Ziyād, who became confused late in life.[^s1.204n4] His son ʿAbdullāh transmitted from him, from the Prophet ﷺ, on the veneration of Makkah.[^i4.624] [[Anas b. Mālik]] and ʿAbd al-Raḥmān b. Sābiṭ also transmitted from him, while ʿUmar b. ʿAbd al-ʿAzīz and Nāfiʿ transmitted from him with a break in the chain.[^i4.624]
+ʿAyyāsh narrated that the Prophet ﷺ said that this community would remain in good as long as it venerated the sanctity of Makkah as it ought, and would perish when it neglected that.[^s1.204] The chain of this report includes Yazīd b. Abī Ziyād, who became confused late in life.[^s1.204n4] His son ʿAbdullāh transmitted from him, from the Prophet ﷺ, on the veneration of Makkah.[^i4.624] [[Anas b. Mālik]] ﵁ and ʿAbd al-Raḥmān b. Sābiṭ also transmitted from him, while ʿUmar b. ʿAbd al-ʿAzīz and Nāfiʿ transmitted from him with a break in the chain.[^i4.624]
 
 ## Death and disputed points
 

@@ -70,7 +70,7 @@ Those buried in al-Baqīʿ after the Prophet's ﷺ death include:
 
 ## Merits and visiting
 
-It is reported that seventy thousand will be raised from al-Baqīʿ, in the likeness of the moon, and will enter the Garden without reckoning, and that angels are charged with its graveyard: whenever it fills, they take it by its edges and empty it into the Garden.[^s3.322] In a report from Umm Qays, the Prophet ﷺ took her by the hand to al-Baqīʿ and told her of the seventy thousand. A man asked whether he was one of them and was told that he was; when another then stood up, the Prophet ﷺ said that [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] had preceded him to it.[^i4.440]
+It is reported that seventy thousand will be raised from al-Baqīʿ, in the likeness of the moon, and will enter the Garden without reckoning, and that angels are charged with its graveyard: whenever it fills, they take it by its edges and empty it into the Garden.[^s3.322] In a report from Umm Qays, the Prophet ﷺ took her by the hand to al-Baqīʿ and told her of the seventy thousand. A man asked whether he was one of them and was told that he was; when another then stood up, the Prophet ﷺ said that [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] ﵁ had preceded him to it.[^i4.440]
 
 It is said that supplication is answered at the corner of the house of ʿAqīl in al-Baqīʿ.[^s3.322] A visitor to Madīnah is recommended to go out to al-Baqīʿ every day after greeting the Prophet ﷺ, especially on Friday.[^s12.400]
 

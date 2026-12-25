@@ -40,7 +40,7 @@ Khubayb is counted among those present at [[Ghazwat Badr al-Kubrā|Badr]],[^s4.9
 
 ## The expedition of al-Rajīʿ
 
-In Ṣafar of year 3[^s6.39] the Prophet ﷺ sent a party as scouts under [[ʿĀṣim b. Thābit]] ﵁,[^bukh4086] ten men in the report of [[Abū Hurayrah]][^i2.225] and six according to [[Ibn Isḥāq]].[^s6.39] Banū Liḥyān, a clan of [[Banū Hudhayl|Hudhayl]], followed them with close to a hundred archers and surrounded them. ʿĀṣim refused to come down under an unbeliever's protection and was killed with arrows among seven men. Khubayb, Zayd b. al-Dathinah and a third man remained. They came down on a covenant and pledge, and once their captors had them in their power they bound them with their bowstrings. The third man called this the first betrayal, refused to go with them and was killed. Khubayb and Zayd were taken to Makkah and sold.[^bukh4086]
+In Ṣafar of year 3[^s6.39] the Prophet ﷺ sent a party as scouts under [[ʿĀṣim b. Thābit]] ﵁,[^bukh4086] ten men in the report of [[Abū Hurayrah]] ﵁[^i2.225] and six according to [[Ibn Isḥāq]].[^s6.39] Banū Liḥyān, a clan of [[Banū Hudhayl|Hudhayl]], followed them with close to a hundred archers and surrounded them. ʿĀṣim refused to come down under an unbeliever's protection and was killed with arrows among seven men. Khubayb, Zayd b. al-Dathinah and a third man remained. They came down on a covenant and pledge, and once their captors had them in their power they bound them with their bowstrings. The third man called this the first betrayal, refused to go with them and was killed. Khubayb and Zayd were taken to Makkah and sold.[^bukh4086]
 
 The Prophet ﷺ grieved intensely for ʿĀṣim, Khubayb and their companions, and set out against Banū Liḥyān in [[Ghazwat Banī Liḥyān]].[^s5.30]
 

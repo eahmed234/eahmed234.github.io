@@ -47,7 +47,7 @@ The Prophet ﷺ returned to Madīnah on the twentieth of Rabīʿ al-Ākhir. On t
 
 ## Date and place among the expeditions
 
-ʿAmrah bt. Masʿūd ﵂, the mother of [[Saʿd b. ʿUbādah]], died in the year 5, in the month of Rabīʿ al-Awwal, while the Prophet ﷺ was away on this expedition. When he came to Madīnah he went to her grave and prayed over her.[^i8.246]
+ʿAmrah bt. Masʿūd ﵂, the mother of [[Saʿd b. ʿUbādah]] ﵁, died in the year 5, in the month of Rabīʿ al-Awwal, while the Prophet ﷺ was away on this expedition. When he came to Madīnah he went to her grave and prayed over her.[^i8.246]
 
 In one list of the Prophet's ﷺ expeditions, this one comes after [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] and before [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], though some ḥadīth scholars order parts of that list differently.[^s4.8]
 

@@ -52,13 +52,13 @@ She related that one day, while he was in her care, she lost sight of him, and [
 
 ## Freedom and marriages
 
-The Prophet ﷺ freed her when he married Khadījah. ʿUbayd b. Zayd, of the Banū al-Ḥārith b. al-Khazraj, married her, and she bore him [[Ayman b. ʿUbayd|Ayman]].[^i8.359] Ayman, a man of the [[al-Anṣār|Anṣār]], was thus Usāmah's brother through their mother.[^bukh3736] He was a Companion and was martyred at [[Ghazwat Khaybar|Khaybar]];[^i8.359] according to another account he was killed on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.329]
+The Prophet ﷺ freed her when he married Khadījah. ʿUbayd b. Zayd, of the Banū al-Ḥārith b. al-Khazraj, married her, and she bore him [[Ayman b. ʿUbayd|Ayman]] ﵁.[^i8.359] Ayman, a man of the [[al-Anṣār|Anṣār]], was thus Usāmah's brother through their mother.[^bukh3736] He was a Companion and was martyred at [[Ghazwat Khaybar|Khaybar]];[^i8.359] according to another account he was killed on the day of [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.329]
 
 Umm Ayman used to show kindness to the Prophet ﷺ and visit him, and he said: "Whoever would be pleased to marry a woman of the people of Paradise, let him marry Umm Ayman." Zayd then married her; the report is *mursal*.[^i8.359p] Zayd had been given to the Prophet ﷺ by Khadījah, and the Prophet ﷺ freed him and married him to Umm Ayman after the prophethood began; she bore him Usāmah.[^i8.359]
 
 ## Islam and emigration
 
-She accepted Islam early.[^s11.412] [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ said that he saw the Messenger of Allāh ﷺ when there were with him only five slaves, two women and [[Abū Bakr al-Ṣiddīq|Abū Bakr]]. The two women have been identified as [[Khadījah bint Khuwaylid|Khadījah]] and either Umm Ayman or [[Sumayyah bint Khayyāṭ|Sumayyah]] ﵂; the view that the second was [[Umm al-Faḍl]] has been judged not evident.[^s2.306]
+She accepted Islam early.[^s11.412] [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ said that he saw the Messenger of Allāh ﷺ when there were with him only five slaves, two women and [[Abū Bakr al-Ṣiddīq|Abū Bakr]]. The two women have been identified as [[Khadījah bint Khuwaylid|Khadījah]] and either Umm Ayman or [[Sumayyah bint Khayyāṭ|Sumayyah]] ﵂; the view that the second was [[Umm al-Faḍl]] ﵂ has been judged not evident.[^s2.306]
 
 She emigrated to Madīnah. In one report she set out from Makkah on foot with no provisions and was fasting when evening overtook her at al-Munṣaraf, short of [[al-Rawḥāʾ]]. Overcome by thirst, she found a vessel of water let down to her from the sky on a white rope, and drank her fill. She used to say that she never felt thirst afterwards, even when she fasted on hot days and walked in the sun to bring it on.[^i8.359][^s10.245] According to another account, Zayd brought her to Madīnah with her son Usāmah.[^s3.276]
 

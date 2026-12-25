@@ -49,11 +49,11 @@ Before ʿUmar became Muslim, he bound Saʿīd for being a Muslim. Saʿīd later 
 
 ## Emigration and campaigns
 
-He emigrated[^i3.87] with his wife.[^bidayah11.247] The Prophet ﷺ paired him in brotherhood with [[Ubayy b. Kaʿb]].[^s3.365]
+He emigrated[^i3.87] with his wife.[^bidayah11.247] The Prophet ﷺ paired him in brotherhood with [[Ubayy b. Kaʿb]] ﵁.[^s3.365]
 
 Saʿīd is counted among the people of [[Ghazwat Badr al-Kubrā|Badr]],[^bukh3990] though he did not attend it. Ten nights before leaving [[al-Madīnah al-Munawwarah|Madīnah]], the Messenger of Allāh ﷺ sent him and [[Ṭalḥah b. ʿUbaydillāh]] ﵁ towards the road to al-Shām to seek news of the caravan of Quraysh. They reached al-Khawār, where Kathīr b. Mālik al-Juhanī gave them protection and concealed them until the caravan had passed. Kathīr then escorted them to Dhū al-Marwah, and when they arrived to report, they found that the Prophet ﷺ had already set out.[^s4.19] He nevertheless assigned them their shares of the spoils and their rewards.[^s4.62]
 
-He was present at [[Ghazwat Uḥud|Uḥud]] and the campaigns after it,[^i3.87] and missed none but Badr.[^s11.317] In the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ said that all the riders had been forgiven except the man on a red camel. The man, of Banū Ḍamrah and thought to be a Companion, was found with Saʿīd, who told him: "Woe to you! Go to the Messenger of Allāh ﷺ so that he may ask forgiveness for you."[^s5.39] Saʿīd had one of the horses in the army at [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]].[^s4.337] [[Hilāl b. Umayyah]] had stayed behind from [[Ghazwat Tabūk|Tabūk]],[^s5.441] and it was Saʿīd who gave him the good news that his repentance had been accepted.[^s5.477] He was also among the leading Muhājirūn who answered the call to the [[Sariyyat Usāmah b. Zayd|campaign of Usāmah b. Zayd]].[^s6.248]
+He was present at [[Ghazwat Uḥud|Uḥud]] and the campaigns after it,[^i3.87] and missed none but Badr.[^s11.317] In the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ said that all the riders had been forgiven except the man on a red camel. The man, of Banū Ḍamrah and thought to be a Companion, was found with Saʿīd, who told him: "Woe to you! Go to the Messenger of Allāh ﷺ so that he may ask forgiveness for you."[^s5.39] Saʿīd had one of the horses in the army at [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]].[^s4.337] [[Hilāl b. Umayyah]] ﵁ had stayed behind from [[Ghazwat Tabūk|Tabūk]],[^s5.441] and it was Saʿīd who gave him the good news that his repentance had been accepted.[^s5.477] He was also among the leading Muhājirūn who answered the call to the [[Sariyyat Usāmah b. Zayd|campaign of Usāmah b. Zayd]].[^s6.248]
 
 ## Arwā and the answered supplication
 
@@ -69,15 +69,15 @@ Saʿīd narrated that the Messenger of Allāh ﷺ said "Ten are in Paradise" and
 
 He was among the excellent ones of the Companions.[^i3.87] Saʿīd b. Ḥabīb said that [[Abū Bakr al-Ṣiddīq|Abū Bakr]], ʿUmar, [[ʿUthmān b. ʿAffān|ʿUthmān]], [[ʿAlī b. Abī Ṭālib|ʿAlī]], Saʿd, Saʿīd, Ṭalḥah, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵃ held one station with the Prophet ﷺ: they were in front of him in fighting and behind him in prayer.[^i3.87][^i3.88]
 
-Forty-eight ḥadīths are narrated through him, of which [[al-Bukhārī]] and [[Muslim]] agreed on one and al-Bukhārī alone has another.[^s11.317] Among those who narrated from him were the Companions [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], ʿAmr b. Ḥurayth and Abū al-Ṭufayl, and the senior Tābiʿūn Abū ʿUthmān al-Nahdī, Ibn al-Musayyib and Qays b. Abī Ḥāzim.[^i3.87]
+Forty-eight ḥadīths are narrated through him, of which [[al-Bukhārī]] and [[Muslim]] agreed on one and al-Bukhārī alone has another.[^s11.317] Among those who narrated from him were the Companions [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, ʿAmr b. Ḥurayth and Abū al-Ṭufayl, and the senior Tābiʿūn Abū ʿUthmān al-Nahdī, Ibn al-Musayyib and Qays b. Abī Ḥāzim.[^i3.87]
 
 ## After the Prophet ﷺ
 
 During ʿUmar's caliphate [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] found him one Friday sitting by the corner of the *minbar* in Madīnah.[^bukh6830] It is reported that he wept at ʿUmar's death, saying that it had made a breach in Islam that would not be closed until the Day of Resurrection,[^s11.273] and he was one of those who went down into ʿUmar's grave.[^s11.275] ʿUmar had not named him to the *shūrā*; in [[Ibn Kathīr]]'s judgement this was so that he would not be favoured and appointed because of his kinship with ʿUmar.[^bidayah11.247]
 
-He fought at al-Yarmūk and took part in the conquest of Damascus.[^i3.87] At al-Yarmūk [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] put him in his place in the centre of the army,[^bidayah9.554] and Abū ʿUbaydah later left him in charge of Damascus when he went to besiege [[Bayt al-Maqdis]].[^bidayah9.655]
+He fought at al-Yarmūk and took part in the conquest of Damascus.[^i3.87] At al-Yarmūk [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ put him in his place in the centre of the army,[^bidayah9.554] and Abū ʿUbaydah later left him in charge of Damascus when he went to besiege [[Bayt al-Maqdis]].[^bidayah9.655]
 
-In the mosque of al-Kūfah he spoke to his hearers of what they had done to ʿUthmān,[^bukh3862] saying that it would justify a collapse.[^bukh3867] Also in al-Kūfah, when [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] had appointed [[al-Mughīrah b. Shuʿbah]] over it and preachers spoke ill of ʿAlī, Saʿīd rose in anger, denounced the man who was ordering the cursing of one of the people of Paradise, and testified that the nine were in Paradise, naming himself when asked who the tenth was.[^bidayah11.90][^bidayah11.91]
+In the mosque of al-Kūfah he spoke to his hearers of what they had done to ʿUthmān,[^bukh3862] saying that it would justify a collapse.[^bukh3867] Also in al-Kūfah, when [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ had appointed [[al-Mughīrah b. Shuʿbah]] ﵁ over it and preachers spoke ill of ʿAlī, Saʿīd rose in anger, denounced the man who was ordering the cursing of one of the people of Paradise, and testified that the nine were in Paradise, naming himself when asked who the tenth was.[^bidayah11.90][^bidayah11.91]
 
 ## Death
 
@@ -95,7 +95,7 @@ He was tall, *ādam* and hairy, and lived some seventy-odd years.[^i3.88] When h
 
 **Place of death.** Al-Wāqidī says that he died at al-ʿAqīq and was carried to Madīnah.[^i3.88] Al-Haytham b. ʿAdī claimed that he died in al-Kūfah, aged seventy-three, and that al-Mughīrah b. Shuʿbah prayed over him.[^i3.88] Ibn Kathīr first puts his death in al-Kūfah, then reports the view that it was in Madīnah and judges that the sounder.[^bidayah11.247]
 
-**Command against the ʿUraniyyīn.** The chapter on the expedition to the ʿUraniyyīn is headed as that of [[Kurz b. Jābir al-Fihrī|Kurz b. Jābir]] or Saʿīd b. Zayd.[^s6.115] [[Ibn Isḥāq]] and most name Kurz as its commander; Mūsā b. ʿUqbah names Saʿīd, where others have [[Saʿd b. Zayd al-Ashhalī]].[^s6.117]
+**Command against the ʿUraniyyīn.** The chapter on the expedition to the ʿUraniyyīn is headed as that of [[Kurz b. Jābir al-Fihrī|Kurz b. Jābir]] ﵁ or Saʿīd b. Zayd.[^s6.115] [[Ibn Isḥāq]] and most name Kurz as its commander; Mūsā b. ʿUqbah names Saʿīd, where others have [[Saʿd b. Zayd al-Ashhalī]] ﵁.[^s6.117]
 
 ## References
 

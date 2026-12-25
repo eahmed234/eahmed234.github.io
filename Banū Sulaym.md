@@ -39,7 +39,7 @@ Sulaym and [[Banū Hawāzin|Hawāzin]] were both of Qays, both being sons of Man
 
 Word reached the Prophet ﷺ of a gathering of Sulaym and [[Ghaṭafān]] at al-Kudr. He set out, found no one in their encampments, and came back with camels, in [[Ghazwat Banī Sulaym|the expedition of Banī Sulaym]].[^s4.172]
 
-On another occasion he heard that a large body of Sulaym had gathered, and went out with three hundred of his Companions, leaving [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] over Madīnah, in what is called the expedition of al-Furuʿ from Buḥrān. A night before reaching the place he met a man of Sulaym who told him that they had scattered. He found no one there and stayed on; the stay is put at ten days by [[al-Wāqidī]], while [[Ibn Isḥāq]] has him remain for the months of Rabīʿ al-Ākhir and Jumādā al-Ūlā. He then returned, having met no fighting.[^s4.178][^s4.14]
+On another occasion he heard that a large body of Sulaym had gathered, and went out with three hundred of his Companions, leaving [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ over Madīnah, in what is called the expedition of al-Furuʿ from Buḥrān. A night before reaching the place he met a man of Sulaym who told him that they had scattered. He found no one there and stayed on; the stay is put at ten days by [[al-Wāqidī]], while [[Ibn Isḥāq]] has him remain for the months of Rabīʿ al-Ākhir and Jumādā al-Ūlā. He then returned, having met no fighting.[^s4.178][^s4.14]
 
 ## Biʾr Maʿūnah
 
@@ -51,7 +51,7 @@ Before the [[Ghazwat al-Khandaq|campaign of the Trench]] a party of Jews went to
 
 ## Expeditions in the years 6 and 7
 
-In Rabīʿ al-Ākhir of the year 6 [[Zayd b. Ḥārithah]] led a party against them to al-Jamūm, a district at Baṭn Nakhlah four *barīd* (post-stages) from Madīnah. The party seized a woman of Muzaynah named Ḥalīmah, who led them to one of the encampments of Sulaym, where they took camels, sheep and captives, among them her husband. The Prophet ﷺ gave her and her husband their freedom.[^s6.82]
+In Rabīʿ al-Ākhir of the year 6 [[Zayd b. Ḥārithah]] ﵁ led a party against them to al-Jamūm, a district at Baṭn Nakhlah four *barīd* (post-stages) from Madīnah. The party seized a woman of Muzaynah named Ḥalīmah, who led them to one of the encampments of Sulaym, where they took camels, sheep and captives, among them her husband. The Prophet ﷺ gave her and her husband their freedom.[^s6.82]
 
 In Dhū al-Ḥijjah of the year 7 he sent Ibn Abī al-ʿAwjāʾ al-Sulamī against them with fifty men. Warned in advance, they gathered in large numbers. When he called them to Islam they refused, and most of his party were killed in the fighting. He himself, wounded, made his way back to the Prophet ﷺ.[^s6.136]
 

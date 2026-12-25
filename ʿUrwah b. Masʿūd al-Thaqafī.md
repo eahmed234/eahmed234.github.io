@@ -35,9 +35,9 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:40
 
 ## Lineage and family
 
-He was ʿUrwah b. Masʿūd b. Muʿattib b. Mālik b. Kaʿb b. ʿAmr b. Saʿd b. ʿAwf b. Thaqīf, and the paternal uncle of the father of [[al-Mughīrah b. Shuʿbah]]. His mother was Subayʿah bint ʿAbd Shams b. ʿAbd Manāf, sister of Āminah.[^i4.406] His kunyah was Abū Yaʿfūr.[^s2.191] Al-Aswad was his full brother,[^s6.298] and Qārib b. al-Aswad his brother's son.[^s6.302]
+He was ʿUrwah b. Masʿūd b. Muʿattib b. Mālik b. Kaʿb b. ʿAmr b. Saʿd b. ʿAwf b. Thaqīf, and the paternal uncle of the father of [[al-Mughīrah b. Shuʿbah]] ﵁. His mother was Subayʿah bint ʿAbd Shams b. ʿAbd Manāf, sister of Āminah.[^i4.406] His kunyah was Abū Yaʿfūr.[^s2.191] Al-Aswad was his full brother,[^s6.298] and Qārib b. al-Aswad his brother's son.[^s6.302]
 
-His son Dāwūd was born to a sister of [[Umm Ḥabībah]], wife of the Prophet ﷺ, and Dāwūd married Umm Ḥabībah's daughter.[^i2.330] His other sons included Abū al-Mulayḥ and Abū Murrah. Abū Murrah was born in the time of the Prophet ﷺ, and he and his father are counted as Companions.[^i7.306] ʿUrwah's daughter Umm Saʿīd married [[ʿAlī b. Abī Ṭālib]] and bore him Umm al-Ḥasan and Ramlah the elder.[^b11.26] Abū Murrah's daughter Laylā, whose mother was Maymūnah bint Abī Sufyān, married [[al-Ḥasan b. ʿAlī]].[^i7.306] The mother of ʿAlī the elder, son of [[al-Ḥusayn b. ʿAlī]], was Laylā bint Abī Murrah b. ʿUrwah.[^b11.545] Another of ʿUrwah's sons, ʿĀṣim, was the father of Yaʿqūb b. ʿĀṣim, a transmitter of ḥadīth.[^musl2940]
+His son Dāwūd was born to a sister of [[Umm Ḥabībah]] ﵂, wife of the Prophet ﷺ, and Dāwūd married Umm Ḥabībah's daughter.[^i2.330] His other sons included Abū al-Mulayḥ and Abū Murrah. Abū Murrah was born in the time of the Prophet ﷺ, and he and his father are counted as Companions.[^i7.306] ʿUrwah's daughter Umm Saʿīd married [[ʿAlī b. Abī Ṭālib]] ﵁ and bore him Umm al-Ḥasan and Ramlah the elder.[^b11.26] Abū Murrah's daughter Laylā, whose mother was Maymūnah bint Abī Sufyān, married [[al-Ḥasan b. ʿAlī]].[^i7.306] The mother of ʿAlī the elder, son of [[al-Ḥusayn b. ʿAlī]], was Laylā bint Abī Murrah b. ʿUrwah.[^b11.545] Another of ʿUrwah's sons, ʿĀṣim, was the father of Yaʿqūb b. ʿĀṣim, a transmitter of ḥadīth.[^musl2940]
 
 ## Before Islam
 

@@ -46,7 +46,7 @@ Umm Ḥabībah Ramlah bint Abī Sufyān b. Ḥarb b. Umayyah b. ʿAbd Shams al-U
 
 Her name was Ramlah; it is also said that it was Hind, but Ramlah is the sounder. Her mother was Ṣafiyyah bint Abī al-ʿĀṣ b. Umayyah,[^i8.140] the paternal aunt of [[ʿUthmān b. ʿAffān]] ﵁.[^s11.193] She was born seventeen years before the Prophet's ﷺ mission.[^i8.140] As an infant she was nursed by Āminah, daughter of Qays b. ʿAbdillāh al-Asadī.[^s2.405]
 
-Her brothers included [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] and ʿUtbah.[^i8.142] One of her sisters was ʿAzzah,[^musl1449] and it is said that another, al-Fāriʿah, was married to [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁.[^i3.432]
+Her brothers included [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ and ʿUtbah.[^i8.142] One of her sisters was ʿAzzah,[^musl1449] and it is said that another, al-Fāriʿah, was married to [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁.[^i3.432]
 
 ## Islam and emigration
 

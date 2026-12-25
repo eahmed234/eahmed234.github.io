@@ -47,7 +47,7 @@ He was one of the [[al-Muhājirūn|Muhājirūn]] sent with [[ʿAbdullāh b. Ja�
 
 He was present at [[Ghazwat Badr al-Kubrā|Badr]] and the campaigns that followed it.[^i4.364] His *mawlā* Khabbāb, one of the early Muslims, was also at Badr.[^b10.88]
 
-According to a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the verse "Do not drive away those who call upon their Lord morning and evening" ([[Sūrat al-Anʿām|al-Anʿām]]: 52) came down about ʿUtbah's *mawlā* Saʿd, about Saʿd the *mawlā* of [[Ḥāṭib b. Abī Baltaʿah|Ḥāṭib]], and about Ḥāṭib and ʿUtbah.[^i3.78]
+According to a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the verse "Do not drive away those who call upon their Lord morning and evening" ([[Sūrat al-Anʿām|al-Anʿām]]: 52) came down about ʿUtbah's *mawlā* Saʿd, about Saʿd the *mawlā* of [[Ḥāṭib b. Abī Baltaʿah|Ḥāṭib]] ﵁, and about Ḥāṭib and ʿUtbah.[^i3.78]
 
 ## Al-Baṣrah
 

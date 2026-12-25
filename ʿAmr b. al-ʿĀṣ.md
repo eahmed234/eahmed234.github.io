@@ -50,7 +50,7 @@ He used to say that he remembered the night on which [[ʿUmar b. al-Khaṭṭāb
 ## Opposition to Islam
 By his own account, there had been a time when no one hated the Messenger of Allāh ﷺ more than he did, and nothing was dearer to him than to get him in his power and kill him.[^musl121] He later described seeing [[Bilāl b. Rabāḥ|Bilāl]] ﵁ tormented on scorching ground while declaring his disbelief in [[al-Lāt]] and al-ʿUzzā, and Umayyah choking him until he fainted.[^s2.357]
 
-Quraysh sent him to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] in [[Abyssinia|al-Ḥabashah]] with gifts, to have the Muslims there handed over.[^s2.389][^s4.73] He threatened to destroy them by telling the king that they held ʿĪsā ﵊ to be a slave.[^s2.391] Al-Najāshī sent the envoys back disappointed.[^s4.73]
+Quraysh sent him to [[al-Najāshī (Aṣḥamah)|al-Najāshī]] ﵁ in [[Abyssinia|al-Ḥabashah]] with gifts, to have the Muslims there handed over.[^s2.389][^s4.73] He threatened to destroy them by telling the king that they held ʿĪsā ﵊ to be a slave.[^s2.391] Al-Najāshī sent the envoys back disappointed.[^s4.73]
 
 He was in Abū Sufyān's caravan from al-Shām at the time of [[Ghazwat Badr al-Kubrā|Badr]].[^s4.18] Before [[Ghazwat Uḥud|Uḥud]], Quraysh sent him among others to call out the Arabs to war against the Prophet ﷺ, and they stirred them up and gathered them.[^s4.182] At [[Ghazwat al-Khandaq|al-Khandaq]] he was with the besieging army: [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁, sent into their camp, found him beside him.[^s4.388] When that army withdrew, ʿAmr and [[Khālid b. al-Walīd]] stayed behind as a rearguard with two hundred horsemen, for fear of pursuit.[^s4.389]
 

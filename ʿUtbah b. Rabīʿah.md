@@ -100,11 +100,11 @@ His children included:
 
 - al-Walīd, killed at Badr;[^s4.35]
 - Abū Ḥudhayfah ﵁, one of the earliest Muslims, who made both emigrations;[^i7.74]
-- Abū Hāshim, Abū Ḥudhayfah's half-brother through their father and [[Muṣʿab b. ʿUmayr]]'s through their mother, Khunās bint Mālik;[^i7.346]
-- [[Hind bint ʿUtbah|Hind]], mother of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]];[^i8.346]
+- Abū Hāshim, Abū Ḥudhayfah's half-brother through their father and [[Muṣʿab b. ʿUmayr]]'s ﵁ through their mother, Khunās bint Mālik;[^i7.346]
+- [[Hind bint ʿUtbah|Hind]], mother of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁;[^i8.346]
 - Fāṭimah, who married ʿAqīl b. Abī Ṭālib;[^i8.275]
 - Umm Abān;[^i8.354]
-- Umm Kulthūm, who married [[ʿAbd al-Raḥmān b. ʿAwf]] and bore him Sālim the elder;[^i8.462]
+- Umm Kulthūm, who married [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ and bore him Sālim the elder;[^i8.462]
 - Fāriʿah, sister of Hind, who married Ḥabīb b. ʿAmr al-Dawsī;[^i8.261]
 - ʿĀtikah, mother of Qurībah the younger.[^i8.286]
 
@@ -112,7 +112,7 @@ His children included:
 
 **Who killed him.** ʿUbaydah fought ʿUtbah, and Ḥamzah and ʿAlī finished him off.[^s4.35] Ḥamzah either killed Shaybah and shared in the killing of ʿUtbah, or the reverse.[^i2.106] In Ibn Isḥāq's report it was Ḥamzah who killed ʿUtbah and ʿAlī who killed al-Walīd, while Shaybah struck ʿUbaydah.[^i4.353]
 
-**His gibe at Abū Jahl.** The phrase "you who dye your backside yellow" is explained as an imputation of indecency, as a taunt at a pampered man untried by hardship, or as a charge of cowardice; in *al-Imlāʾ* it is said that the Arabs say this of a cowardly man.[^s4.131] Al-Suhaylī supposed that Abū Jahl had used perfume, or meant to, once the caravan was safe, and that this prompted ʿUtbah's words.[^s4.131][^s4.143] Al-Ṣāliḥī rejects this as contrary to the apparent meaning of the words, and because [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] used the same phrase of Abū Jahl.[^s4.131][^s4.143]
+**His gibe at Abū Jahl.** The phrase "you who dye your backside yellow" is explained as an imputation of indecency, as a taunt at a pampered man untried by hardship, or as a charge of cowardice; in *al-Imlāʾ* it is said that the Arabs say this of a cowardly man.[^s4.131] Al-Suhaylī supposed that Abū Jahl had used perfume, or meant to, once the caravan was safe, and that this prompted ʿUtbah's words.[^s4.131][^s4.143] Al-Ṣāliḥī rejects this as contrary to the apparent meaning of the words, and because [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ used the same phrase of Abū Jahl.[^s4.131][^s4.143]
 
 ## References
 

@@ -22,7 +22,7 @@ primary_source: "*al-Iṣābah* 1:346–347 (no. 470); *Subul al-Hudā* 6:93–9
 # al-Aṣbagh b. ʿAmr al-Kalbī (الأصبغ بن عمرو الكلبي)
 *The Christian chief of Banū Kalb who accepted Islam at Dūmat al-Jandal*
 
-Al-Aṣbagh b. ʿAmr al-Kalbī was a Christian chief of [[Banū Kalb]] at [[Dūmat al-Jandal]] who accepted Islam in the lifetime of the Prophet ﷺ at the hand of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁. ʿAbd al-Raḥmān then married his daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]].[^i1.346][^s6.94]
+Al-Aṣbagh b. ʿAmr al-Kalbī was a Christian chief of [[Banū Kalb]] at [[Dūmat al-Jandal]] who accepted Islam in the lifetime of the Prophet ﷺ at the hand of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁. ʿAbd al-Raḥmān then married his daughter [[Tumāḍir bint al-Aṣbagh|Tumāḍir]] ﵂.[^i1.346][^s6.94]
 
 ## Lineage
 He was al-Aṣbagh b. ʿAmr b. Thaʿlabah b. Ḥiṣn b. Ḍamḍam b. ʿAdī b. Janāb al-Kalbī al-Quḍāʿī.[^i1.346]
@@ -39,7 +39,7 @@ Tumāḍir became the mother of [[Abū Salamah b. ʿAbd al-Raḥmān]].[^s6.94] 
 Al-Aṣbagh is placed among those who lived both in the Jāhiliyyah and in Islam and of whom no report says that they met or saw the Prophet ﷺ, whether or not they accepted Islam in his lifetime.[^i8.56][^i1.156] By the agreement of the scholars of ḥadīth, these are not his Companions.[^i1.156]
 
 ## The report of the expedition
-Al-Dāraquṭnī transmitted the account of al-Aṣbagh's acceptance of Islam from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] in *al-Afrād*, by way of Muḥammad b. al-Ḥasan, the companion of Abū Ḥanīfah, from Saʿīd b. Muslim b. Bānik. He said that Muḥammad b. al-Ḥasan alone transmitted it from Saʿīd, and that only Abū Sulaymān transmitted it from Muḥammad. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this unrestricted statement, since [[al-Wāqidī]] also transmitted it from Saʿīd.[^i1.347]
+Al-Dāraquṭnī transmitted the account of al-Aṣbagh's acceptance of Islam from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ in *al-Afrād*, by way of Muḥammad b. al-Ḥasan, the companion of Abū Ḥanīfah, from Saʿīd b. Muslim b. Bānik. He said that Muḥammad b. al-Ḥasan alone transmitted it from Saʿīd, and that only Abū Sulaymān transmitted it from Muḥammad. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this unrestricted statement, since [[al-Wāqidī]] also transmitted it from Saʿīd.[^i1.347]
 
 ## References
 - Ibn Ḥajar al-ʿAsqalānī, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, 1:156, 1:346–347, 8:56.

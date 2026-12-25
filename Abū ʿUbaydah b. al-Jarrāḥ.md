@@ -115,7 +115,7 @@ He died in 18 AH, though some date it to 17, a view [[Ibn Ḥajar al-ʿAsqalān�
 
 **Lineage.** Some omit ʿAbdullāh between ʿĀmir and al-Jarrāḥ, as Muṣʿab al-Zubayrī does with certainty, though most include him. Uhayb is also given as Wuhayb.[^i3.475]
 
-**His brother in the *[[al-Muʾākhāh|muʾākhāh]]*.** [[Anas b. Mālik|Anas]] ﵁ reports that the Prophet ﷺ paired him with [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]].[^musl2528] Al-Wāqidī names [[Saʿd b. Muʿādh]],[^i3.476] as [[Ibn Isḥāq]] is also said to have done, while one manuscript reading has Muḥammad b. Salamah;[^i3.476t] [[Ibn Saʿd]] names [[Muḥammad b. Maslamah]].[^i6.28] He is also said to have been paired with [[Bilāl b. Rabāḥ|Bilāl]].[^i1.455] Al-Ṣāliḥī judges it sounder that his partner was [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]], unless he was also paired with Saʿd b. Muʿādh.[^s3.365]
+**His brother in the *[[al-Muʾākhāh|muʾākhāh]]*.** [[Anas b. Mālik|Anas]] ﵁ reports that the Prophet ﷺ paired him with [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁.[^musl2528] Al-Wāqidī names [[Saʿd b. Muʿādh]],[^i3.476] as [[Ibn Isḥāq]] is also said to have done, while one manuscript reading has Muḥammad b. Salamah;[^i3.476t] [[Ibn Saʿd]] names [[Muḥammad b. Maslamah]] ﵁.[^i6.28] He is also said to have been paired with [[Bilāl b. Rabāḥ|Bilāl]] ﵁.[^i1.455] Al-Ṣāliḥī judges it sounder that his partner was [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]], unless he was also paired with Saʿd b. Muʿādh.[^s3.365]
 
 **Damascus.** The well-known account is that Khālid took the city by force; others held that it was Abū ʿUbaydah who did so, or, it is said, Yazīd, and that Khālid made terms with its people.[^b9.580]
 

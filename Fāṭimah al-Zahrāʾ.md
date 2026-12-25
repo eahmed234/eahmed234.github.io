@@ -47,7 +47,7 @@ Fāṭimah al-Zahrāʾ ﵂ was the daughter of [[Muḥammad b. ʻAbdullah|Muḥa
 
 She was Fāṭimah bint Muḥammad b. ʿAbdullāh b. ʿAbd al-Muṭṭalib b. Hāshim, al-Hāshimiyyah. Her *kunyah* was Umm Abīhā and she was given the title al-Zahrāʾ.[^i8.262] Ibn Durayd derives the name Fāṭimah from *faṭm*, cutting off, as in the weaning of a child.[^s11.52] A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] says that the Prophet ﷺ said that Allāh named her so only because He cut her off and kept her from the Fire; its chain has unknown narrators and Ibn al-Jawzī counted it fabricated, a judgement that [[al-Ṣāliḥī]] rejects.[^s11.52]
 
-She narrated from her father. Her two sons, ʿAlī, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]], [[Umm Salamah]], Salmā Umm Rāfiʿ and Anas narrated from her.[^i8.262]
+She narrated from her father. Her two sons, ʿAlī, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, [[Umm Salamah]] ﵂, Salmā Umm Rāfiʿ and Anas narrated from her.[^i8.262]
 
 ## Birth
 
@@ -55,23 +55,23 @@ Her sisters were Zaynab, Ruqayyah and Umm Kulthūm, all daughters of Khadījah.[
 
 ## In Makkah and the emigration
 
-She and her three sisters all lived to see Islam.[^s11.16] The Prophet ﷺ was once praying at the House while [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] and his companions sat by, and the fetal membrane of a camel was placed between his shoulders as he prostrated. He did not raise his head until Fāṭimah came and threw it off his back.[^bukh240] She was then a young girl, and she turned on the men and reviled them.[^musl1794] Among his kin the Prophet ﷺ also addressed her and his aunt [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] by name: "Ṣafiyyah, aunt of Muḥammad, and Fāṭimah, daughter of Muḥammad, save yourselves from the Fire, for I have no power for you against Allāh".[^s2.323]
+She and her three sisters all lived to see Islam.[^s11.16] The Prophet ﷺ was once praying at the House while [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] and his companions sat by, and the fetal membrane of a camel was placed between his shoulders as he prostrated. He did not raise his head until Fāṭimah came and threw it off his back.[^bukh240] She was then a young girl, and she turned on the men and reviled them.[^musl1794] Among his kin the Prophet ﷺ also addressed her and his aunt [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ by name: "Ṣafiyyah, aunt of Muḥammad, and Fāṭimah, daughter of Muḥammad, save yourselves from the Fire, for I have no power for you against Allāh".[^s2.323]
 
-After the [[al-Hijrah ilā al-Madīnah|hijrah]] the Prophet ﷺ sent [[Zayd b. Ḥārithah]] and [[Abū Rāfiʿ]] to [[Makkah al-Mukarramah|Makkah]] with two camels and five hundred dirhams, and they brought him Fāṭimah, her sister Umm Kulthūm and his wife [[Sawdah bint Zamʿah|Sawdah]].[^s3.276]
+After the [[al-Hijrah ilā al-Madīnah|hijrah]] the Prophet ﷺ sent [[Zayd b. Ḥārithah]] ﵁ and [[Abū Rāfiʿ]] ﵁ to [[Makkah al-Mukarramah|Makkah]] with two camels and five hundred dirhams, and they brought him Fāṭimah, her sister Umm Kulthūm and his wife [[Sawdah bint Zamʿah|Sawdah]] ﵂.[^s3.276]
 
 ## Marriage to ʿAlī
 
 [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ asked for her in marriage, and the Prophet ﷺ said, "She is yours, ʿAlī"; its narrators are trustworthy, but Ḥujr b. ʿAnbas, from whom it comes, did not hear from the Prophet ﷺ.[^s11.38] In a report with trustworthy narrators, the Prophet ﷺ said that Allāh had commanded him to marry Fāṭimah to ʿAlī.[^s11.38]
 
-A longer report with weak chains relates that the Prophet ﷺ turned away from Abū Bakr and ʿUmar or said that the decree had yet to come down, and that the two then went to tell ʿAlī to ask for her. In another version it was [[Saʿd b. Muʿādh]] who urged him.[^s11.39] In another report it was some of the [[al-Anṣār|Anṣār]] who urged him, and the Prophet ﷺ answered him, "Welcome".[^s11.40] Al-Ṣāliḥī sees no contradiction between such accounts, supposing that a freedwoman of ʿAlī, Abū Bakr and ʿUmar, and the Anṣār may each have urged him without knowing of the others.[^s11.53]
+A longer report with weak chains relates that the Prophet ﷺ turned away from Abū Bakr and ʿUmar or said that the decree had yet to come down, and that the two then went to tell ʿAlī to ask for her. In another version it was [[Saʿd b. Muʿādh]] ﵁ who urged him.[^s11.39] In another report it was some of the [[al-Anṣār|Anṣār]] who urged him, and the Prophet ﷺ answered him, "Welcome".[^s11.40] Al-Ṣāliḥī sees no contradiction between such accounts, supposing that a freedwoman of ʿAlī, Abū Bakr and ʿUmar, and the Anṣār may each have urged him without knowing of the others.[^s11.53]
 
 In a report from a man who heard him, ʿAlī says that he had nothing, but remembered the Prophet's ﷺ kindness and asked for her. The Prophet ﷺ asked after the Ḥuṭamī coat of mail that he had given ʿAlī, and told him to give it to her.[^i8.263][^i8.264]
 
 The dower was that coat of mail.[^i8.263] *Ḥuṭamī* is most likely derived from Ḥuṭamah b. Muḥārib, a branch of ʿAbd al-Qays who made armour.[^s11.54] According to other reports, among them one with a weak chain, ʿAlī sold property, and the sum came to 480 dirhams, of which the Prophet ﷺ had two thirds spent on perfume and a third on clothes.[^s11.38] One account gives the sum as 400 dirhams.[^s11.52] Al-Muḥibb al-Ṭabarī reconciles the reports by suggesting that the contract was made on the coat of mail, which was then returned to ʿAlī to sell.[^s11.52]
 
-With her the Prophet ﷺ sent a fringed cloth, a leather cushion stuffed with palm fibre, two hand-mills and two waterskins.[^i8.267] Her bedding on the wedding night was a ram's skin.[^s11.42] The Prophet ﷺ was then lodging with [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] and told ʿAlī to find a dwelling. The one he found was some way off, and Ḥārithah b. al-Nuʿmān later moved out of a house of his so that ʿAlī and Fāṭimah could live in it.[^i8.264] For the wedding feast Saʿd gave a ram and a group of the Anṣār collected sorghum.[^s11.41] Jābir said that they never saw a finer wedding.[^s11.42]
+With her the Prophet ﷺ sent a fringed cloth, a leather cushion stuffed with palm fibre, two hand-mills and two waterskins.[^i8.267] Her bedding on the wedding night was a ram's skin.[^s11.42] The Prophet ﷺ was then lodging with [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁ and told ʿAlī to find a dwelling. The one he found was some way off, and Ḥārithah b. al-Nuʿmān later moved out of a house of his so that ʿAlī and Fāṭimah could live in it.[^i8.264] For the wedding feast Saʿd gave a ram and a group of the Anṣār collected sorghum.[^s11.41] Jābir said that they never saw a finer wedding.[^s11.42]
 
-The Prophet ﷺ had told ʿAlī to do nothing until he had met him. He then called for water, made *wuḍūʾ* with it, poured it over them and prayed, "O Allāh, bless them, send blessing upon them, and bless for them their offspring".[^i8.265] [[Asmāʾ bint ʿUmays]] relates that he told Fāṭimah that he had married her to the dearest of his family to him.[^s11.43]
+The Prophet ﷺ had told ʿAlī to do nothing until he had met him. He then called for water, made *wuḍūʾ* with it, poured it over them and prayed, "O Allāh, bless them, send blessing upon them, and bless for them their offspring".[^i8.265] [[Asmāʾ bint ʿUmays]] ﵂ relates that he told Fāṭimah that he had married her to the dearest of his family to him.[^s11.43]
 
 ## Household
 
@@ -81,7 +81,7 @@ The household knew hunger. ʿImrān b. Ḥuṣayn saw its yellowness on her face
 
 ʿAlī did not take another wife while she lived.[^s11.37] He once proposed to the daughter of Abū Jahl. When Fāṭimah heard of it she told her father that people were saying he did not become angry on behalf of his daughters.[^musl2449] He said from the pulpit that he did not forbid what was lawful, nor permit what was forbidden, but that the daughter of the Messenger of Allāh and the daughter of the enemy of Allāh would never be together in one place; he also said that he feared she might be put to trial in her religion. ʿAlī gave up the proposal.[^musl2449] There are also reports of a quarrel between the couple that the Prophet ﷺ settled, saying afterwards that he had reconciled the two people dearest to him, and of a harshness in ʿAlī that he gave up after she complained to her father.[^i8.268]
 
-The Prophet's ﷺ wives once sent her to him to ask for equity regarding the daughter of [[Abū Quḥāfah]], [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]. He asked, "My daughter, do you not love what I love?" When she said that she did, he told her to love ʿĀʾishah. The wives asked her to go back to him, and she swore that she would never speak to him about ʿĀʾishah again.[^musl2442]
+The Prophet's ﷺ wives once sent her to him to ask for equity regarding the daughter of [[Abū Quḥāfah]] ﵁, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]. He asked, "My daughter, do you not love what I love?" When she said that she did, he told her to love ʿĀʾishah. The wives asked her to go back to him, and she swore that she would never speak to him about ʿĀʾishah again.[^musl2442]
 
 ## Campaigns and later events
 
@@ -103,7 +103,7 @@ Among the reports of her rank, the Prophet ﷺ called her the mistress of the wo
 
 ## Children
 
-She bore al-Ḥasan, al-Ḥusayn, Muḥassin, Zaynab, Umm Kulthūm and Ruqayyah. Muḥassin was miscarried.[^s11.50][^s11.51] [[Umm Kulthūm bint ʿAlī|Umm Kulthūm]] was born before the Prophet's ﷺ death, married ʿUmar and bore a child. Zaynab married [[ʿAbdullāh b. Jaʿfar]], bore him ʿAlī, ʿAwn, Jaʿfar, ʿAbbās and Umm Kulthūm, and died as his wife.[^s11.51]
+She bore al-Ḥasan, al-Ḥusayn, Muḥassin, Zaynab, Umm Kulthūm and Ruqayyah. Muḥassin was miscarried.[^s11.50][^s11.51] [[Umm Kulthūm bint ʿAlī|Umm Kulthūm]] ﵂ was born before the Prophet's ﷺ death, married ʿUmar and bore a child. Zaynab married [[ʿAbdullāh b. Jaʿfar]], bore him ʿAlī, ʿAwn, Jaʿfar, ʿAbbās and Umm Kulthūm, and died as his wife.[^s11.51]
 
 ## The Prophet's last illness
 
@@ -121,13 +121,13 @@ Fāṭimah died in 11 AH. In one report it was on the night of Tuesday, 3 Rama�
 
 She had told Asmāʾ bint ʿUmays that she found it unseemly the way a cloth was thrown over a woman and showed her shape. Asmāʾ showed her fresh palm stalks, bent and covered with a cloth, as she had seen done in [[Abyssinia|al-Ḥabashah]], and Fāṭimah asked for the same to be done for her.[^s11.49][^s11.50] She was the first woman whose bier was screened.[^b9.490]
 
-ʿAlī buried her at night. He did not inform Abū Bakr, and he led the prayer over her.[^bukh4240] Another report says that [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] led the prayer and went down into the grave with ʿAlī and al-Faḍl b. ʿAbbās.[^i8.267]
+ʿAlī buried her at night. He did not inform Abū Bakr, and he led the prayer over her.[^bukh4240] Another report says that [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ led the prayer and went down into the grave with ʿAlī and al-Faḍl b. ʿAbbās.[^i8.267]
 
 ## Disputed points
 
 **Birth.** Al-ʿAbbās is reported to have said that she was born while the Kaʿbah was being built, when the Prophet ﷺ was thirty-five, and al-Madāʾinī states this firmly. ʿUbaydullāh b. Muḥammad al-Hāshimī places her birth in the forty-first year from the Prophet's ﷺ birth.[^i8.263] Ibn al-Jawzī and others put it five years before the mission; another view is that it was shortly before the mission, by about a year or more, and that she was some five years older than ʿĀʾishah.[^s11.37] Al-Ṣāliḥī notes that the forty-first year conflicts with the view of [[Ibn Isḥāq]] and others that all the Prophet's ﷺ children except Ibrāhīm were born before prophethood.[^s11.37]
 
-**Marriage.** The marriage is placed in early Muḥarram of 2 AH, four months after that of ʿĀʾishah;[^i8.263] in Ṣafar, with consummation in Dhū al-Ḥijjah; in Ramaḍān of 2 AH, with consummation in Dhū al-Ḥijjah; in Rajab; and after [[Ghazwat Badr al-Kubrā|Badr]].[^s11.37] ʿUmar b. ʿAlī dates the contract to Rajab of the year of the arrival in Madīnah and the consummation to the return from Badr.[^i8.264] Her age is given as fifteen,[^s11.37] eighteen[^i8.264] or twenty-one.[^s11.37] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects the claim that the marriage was after Uḥud, since ʿAlī was preparing to consummate it when [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]], who fell at Uḥud, slaughtered his two she-camels.[^i8.264][^bukh4003]
+**Marriage.** The marriage is placed in early Muḥarram of 2 AH, four months after that of ʿĀʾishah;[^i8.263] in Ṣafar, with consummation in Dhū al-Ḥijjah; in Ramaḍān of 2 AH, with consummation in Dhū al-Ḥijjah; in Rajab; and after [[Ghazwat Badr al-Kubrā|Badr]].[^s11.37] ʿUmar b. ʿAlī dates the contract to Rajab of the year of the arrival in Madīnah and the consummation to the return from Badr.[^i8.264] Her age is given as fifteen,[^s11.37] eighteen[^i8.264] or twenty-one.[^s11.37] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects the claim that the marriage was after Uḥud, since ʿAlī was preparing to consummate it when [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, who fell at Uḥud, slaughtered his two she-camels.[^i8.264][^bukh4003]
 
 **Interval after the Prophet ﷺ.** Against the six months of ʿĀʾishah's report, which [[al-Wāqidī]] also upholds, other figures are two, three and four months, ninety-five days and eight months.[^i8.266][^i8.267]
 

@@ -38,7 +38,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:46
 
 ## Lineage and family
 
-He was ʿĀṣim b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḥārithah b. Ḍubayʿah b. Ḥarām al-Balawī al-ʿAjlānī, and the brother of [[Maʿn b. ʿAdī]]. His *kunyah* was Abū ʿAmr, or, it is also said, Abū ʿAbdillāh.[^i3.463] His daughter Sahlah was the mother of [[ʿAbd al-Raḥmān b. ʿAwf]]'s sons ʿAmr, Maʿn and Zayd. His son Abū al-Qaddāḥ transmitted reports.[^i3.464]
+He was ʿĀṣim b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḥārithah b. Ḍubayʿah b. Ḥarām al-Balawī al-ʿAjlānī, and the brother of [[Maʿn b. ʿAdī]] ﵁. His *kunyah* was Abū ʿAmr, or, it is also said, Abū ʿAbdillāh.[^i3.463] His daughter Sahlah was the mother of [[ʿAbd al-Raḥmān b. ʿAwf]]'s ﵁ sons ʿAmr, Maʿn and Zayd. His son Abū al-Qaddāḥ transmitted reports.[^i3.464]
 
 ## Badr and Uḥud
 
@@ -46,7 +46,7 @@ He is agreed to be mentioned among those of Badr.[^i3.463] He was one of eight m
 
 ## Tabūk and Masjid al-Ḍirār
 
-For the expedition of [[Ghazwat Tabūk|Tabūk]],[^s5.434] ʿĀṣim gave seventy *wasqs* of dates in charity.[^s5.435] According to one account, the Prophet ﷺ called [[Mālik b. al-Dukhshum]], Maʿn b. ʿAdī and ʿĀṣim, and ordered them to demolish and burn the [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]]. In the same account they reached it between the sunset and night prayers, burned it and razed it to the ground. The account goes on to say that when the Prophet ﷺ came to Madīnah, he offered ʿĀṣim the site to take as a house. ʿĀṣim replied that he would not make a house of a mosque about which Allāh had sent down what He had sent down, and asked that it be given to [[Thābit b. Aqram]], who had no dwelling. The Prophet ﷺ gave it to Thābit.[^s5.472]
+For the expedition of [[Ghazwat Tabūk|Tabūk]],[^s5.434] ʿĀṣim gave seventy *wasqs* of dates in charity.[^s5.435] According to one account, the Prophet ﷺ called [[Mālik b. al-Dukhshum]] ﵁, Maʿn b. ʿAdī and ʿĀṣim, and ordered them to demolish and burn the [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]]. In the same account they reached it between the sunset and night prayers, burned it and razed it to the ground. The account goes on to say that when the Prophet ﷺ came to Madīnah, he offered ʿĀṣim the site to take as a house. ʿĀṣim replied that he would not make a house of a mosque about which Allāh had sent down what He had sent down, and asked that it be given to [[Thābit b. Aqram]] ﵁, who had no dwelling. The Prophet ﷺ gave it to Thābit.[^s5.472]
 
 ## The question of *liʿān*
 
@@ -56,7 +56,7 @@ In the report of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, *liʿān* was men
 
 ## Other reports
 
-When [[Thābit b. Qays]] shut himself in his house weeping because the verses of al-Ḥujurāt and the words "Allāh does not love any self-conceited boaster", newly revealed, weighed heavily on him, ʿĀṣim passed by and asked why he wept; the Prophet ﷺ was then told and sent for Thābit.[^s10.095] In Muslim's report the one the Prophet ﷺ asked about Thābit's absence was [[Saʿd b. Muʿādh]].[^musl119]
+When [[Thābit b. Qays]] ﵁ shut himself in his house weeping because the verses of al-Ḥujurāt and the words "Allāh does not love any self-conceited boaster", newly revealed, weighed heavily on him, ʿĀṣim passed by and asked why he wept; the Prophet ﷺ was then told and sent for Thābit.[^s10.095] In Muslim's report the one the Prophet ﷺ asked about Thābit's absence was [[Saʿd b. Muʿādh]] ﵁.[^musl119]
 
 ## Narration
 

@@ -67,7 +67,7 @@ Salmān was a strong man, and the [[al-Muhājirūn|Muhājirūn]] and the [[al-An
 
 A rock that the picks could not break appeared in the trench, in Salmān's way according to the report of ʿAmr b. ʿAwf, and in [[ʿUmar b. al-Khaṭṭāb|ʿUmar's]] according to Muḥammad b. ʿUmar.[^s4.367] The Prophet ﷺ took the pick from Salmān, said "In the name of Allāh", and with one blow broke a third of it; two more blows broke the rest. At each a light flashed, and he said that he had been given the keys of al-Yaman, then of al-Shām, then of Persia.[^s4.368] He described to Salmān what he had been shown, and Salmān confirmed the description and bore witness that he was the Messenger of Allāh. The Prophet ﷺ told him that these were conquests that Allāh would grant after him, among them that of al-Shām, and Salmān later said, "All of this I have seen."[^s4.368]
 
-At [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], when the Prophet ﷺ consulted his Companions, Salmān advised setting up a catapult against the fortress, as was done in the land of Persia. On the Prophet's ﷺ order he made one with his own hand and set it up against the fortress of [[al-Ṭāʾif]]; it was the first catapult used in Islam. It is also said that a catapult was brought by Yazīd b. Zamʿah, by al-Ṭufayl b. ʿAmr, or by [[Khālid b. Saʿīd]].[^s5.385]
+At [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], when the Prophet ﷺ consulted his Companions, Salmān advised setting up a catapult against the fortress, as was done in the land of Persia. On the Prophet's ﷺ order he made one with his own hand and set it up against the fortress of [[al-Ṭāʾif]]; it was the first catapult used in Islam. It is also said that a catapult was brought by Yazīd b. Zamʿah, by al-Ṭufayl b. ʿAmr, or by [[Khālid b. Saʿīd]] ﵁.[^s5.385]
 
 ## Merits
 

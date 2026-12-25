@@ -56,7 +56,7 @@ Maḥmūd later related it on the expedition in the land of the Romans, under Ya
 
 ## Death
 
-He died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], having grown old.[^i4.359]
+He died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, having grown old.[^i4.359]
 
 ## Disputed points
 

@@ -27,7 +27,7 @@ The **expedition to al-Ghamr** was a raid led by [[ʿUkkāshah b. Miḥṣan]] �
 
 ## The expedition
 
-The Prophet ﷺ sent ʿUkkāshah with forty men.[^s6.77] Among them were [[Thābit b. Aqram]] — whom one report names as the commander — Shujāʿ b. Wahb and Yazīd b. Ruqaysh; another account adds Laqīṭ b. Aʿṣam, of the tribe of Baliyy and an ally of Banū ʿAmr.[^s6.77][^laqit]
+The Prophet ﷺ sent ʿUkkāshah with forty men.[^s6.77] Among them were [[Thābit b. Aqram]] ﵁ — whom one report names as the commander — Shujāʿ b. Wahb and Yazīd b. Ruqaysh; another account adds Laqīṭ b. Aʿṣam, of the tribe of Baliyy and an ally of Banū ʿAmr.[^s6.77][^laqit]
 
 ʿUkkāshah set out quickly and pressed the pace, but the tribe was warned of the force, fled and withdrew to the high ground of its country. When the Muslims reached the water they found the camp deserted. ʿUkkāshah sent Shujāʿ b. Wahb ahead to scout for news or tracks, and Shujāʿ came back having found the tracks of livestock close by.[^s6.77]
 

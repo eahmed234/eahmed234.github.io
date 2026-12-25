@@ -35,7 +35,7 @@ Al-Walīd b. al-Mughīrah was a man of [[Banū Makhzūm]] who opposed the Prophe
 
 ## Lineage and family
 
-He was al-Walīd b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm,[^s2.170] and was addressed as Abū ʿAbd Shams.[^s2.367] His wife Lubābah al-Ṣughrā was the mother of [[Khālid b. al-Walīd]].[^s11.207] Another son was [[al-Walīd b. al-Walīd]], Khālid's brother. This al-Walīd had a full brother, Hishām; their mother was Āminah, or ʿĀtikah, bint Ḥarmalah.[^i6.484] Al-Walīd b. al-Mughīrah's daughters included Fāṭimah, the mother of [[al-Ḥārith b. Hishām]],[^i1.697] and Nājiyah, who was married to [[Ṣafwān b. Umayyah]] and accepted Islam.[^i3.350] Fākhitah bint al-Walīd was also married to Ṣafwān and accepted Islam.[^i8.380]
+He was al-Walīd b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm,[^s2.170] and was addressed as Abū ʿAbd Shams.[^s2.367] His wife Lubābah al-Ṣughrā was the mother of [[Khālid b. al-Walīd]].[^s11.207] Another son was [[al-Walīd b. al-Walīd]] ﵁, Khālid's brother. This al-Walīd had a full brother, Hishām; their mother was Āminah, or ʿĀtikah, bint Ḥarmalah.[^i6.484] Al-Walīd b. al-Mughīrah's daughters included Fāṭimah, the mother of [[al-Ḥārith b. Hishām]],[^i1.697] and Nājiyah, who was married to [[Ṣafwān b. Umayyah]] and accepted Islam.[^i3.350] Fākhitah bint al-Walīd was also married to Ṣafwān and accepted Islam.[^i8.380]
 
 When [[Abū Ṭālib]] refused to give up the Prophet ﷺ, [[Quraysh]] brought him ʿUmārah b. al-Walīd b. al-Mughīrah, whom they called the sturdiest and handsomest youth of Quraysh. They offered him as a son in exchange for the Prophet ﷺ, whom they meant to kill. Abū Ṭālib refused.[^s2.327]
 
@@ -73,7 +73,7 @@ In another account al-Walīd passed a man of Khuzāʿah who was feathering and r
 
 ## Disputed points
 
-The man of the nobles of Quraysh whom the Prophet ﷺ was calling to Islam when Sūrat ʿAbasa was revealed is identified by [[Ibn Isḥāq]] as al-Walīd. Anas and Abū Mālik say it was Umayyah b. Khalaf, while [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and Mujāhid describe a sitting with several leading men of Quraysh,[^s2.423] an account that [[al-Ṣāliḥī]] holds to reconcile the views. Abū Bakr b. al-ʿArabī rejected the identification with al-Walīd or Umayyah because they were in [[Makkah al-Mukarramah|Makkah]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] in [[al-Madīnah al-Munawwarah|Madīnah]]; al-Ṣāliḥī answers that Ibn Umm Maktūm was a Makkan and the sūrah is Makkan.[^s2.424]
+The man of the nobles of Quraysh whom the Prophet ﷺ was calling to Islam when Sūrat ʿAbasa was revealed is identified by [[Ibn Isḥāq]] as al-Walīd. Anas and Abū Mālik say it was Umayyah b. Khalaf, while [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and Mujāhid describe a sitting with several leading men of Quraysh,[^s2.423] an account that [[al-Ṣāliḥī]] holds to reconcile the views. Abū Bakr b. al-ʿArabī rejected the identification with al-Walīd or Umayyah because they were in [[Makkah al-Mukarramah|Makkah]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ in [[al-Madīnah al-Munawwarah|Madīnah]]; al-Ṣāliḥī answers that Ibn Umm Maktūm was a Makkan and the sūrah is Makkan.[^s2.424]
 
 Ibn Isḥāq holds that Qurʾān 68:10–13, on the habitual swearer, came down about [[al-Akhnas b. Sharīq]].[^s2.467] It is also said that the verses concern al-Aswad b. ʿAbd Yaghūth, or al-Walīd b. al-Mughīrah, the last view being asserted by more than one.[^s2.468]
 

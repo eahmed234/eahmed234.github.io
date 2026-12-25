@@ -32,7 +32,7 @@ Prophets of the past are also reported to have passed it. Mūsā crossed al-Raw�
 
 The Prophet ﷺ said that when Satan hears the call to prayer, he goes off until he is at al-Rawḥāʾ.[^musl388]
 
-[[ʿAbdullāh b. ʿUmar]] reported that the Prophet ﷺ prayed where the small mosque stood, short of the mosque at Sharaf al-Rawḥāʾ. The small mosque was on the right edge of the road to Makkah, about a stone's throw from the larger one.[^bukh485] Sālim b. ʿAbdullāh sought out the places on the road where his father had prayed, having seen the Prophet ﷺ pray in them. As far as [[Mūsā b. ʿUqbah]] knew, Sālim agreed with Nāfiʿ on all of these places; the two differed only over a mosque at Sharaf al-Rawḥāʾ.[^bukh483] Ibn ʿUmar also used to pray facing the *ʿirq* at the Munṣaraf (turning) of al-Rawḥāʾ.[^bukh486]
+[[ʿAbdullāh b. ʿUmar]] ﵄ reported that the Prophet ﷺ prayed where the small mosque stood, short of the mosque at Sharaf al-Rawḥāʾ. The small mosque was on the right edge of the road to Makkah, about a stone's throw from the larger one.[^bukh485] Sālim b. ʿAbdullāh sought out the places on the road where his father had prayed, having seen the Prophet ﷺ pray in them. As far as [[Mūsā b. ʿUqbah]] knew, Sālim agreed with Nāfiʿ on all of these places; the two differed only over a mosque at Sharaf al-Rawḥāʾ.[^bukh483] Ibn ʿUmar also used to pray facing the *ʿirq* at the Munṣaraf (turning) of al-Rawḥāʾ.[^bukh486]
 
 ## Before the hijrah and the emigration
 Asked for news of a caravan after [[al-Isrāʾ wal-Miʿrāj|the Night Journey]], the Prophet ﷺ said that he had come upon a caravan at al-Rawḥāʾ whose people had gone to look for a lost she-camel, and that he had drunk from a cup of water among their saddles.[^s3.94]

@@ -33,7 +33,7 @@ Qubāʾ lies in the upper part of al-Madīnah, where Banū ʿAmr b. ʿAwf had th
 
 ## Before the Prophet's ﷺ arrival
 
-The first of the [[al-Muhājirūn|Muhājirūn]] to come stayed at al-ʿUṣbah before the Prophet ﷺ arrived, and [[Sālim Mawlā Abī Ḥudhayfah|Sālim, the freedman of Abū Ḥudhayfah]], who had the most Qurʾān among them, led them in prayer.[^bukh692]
+The first of the [[al-Muhājirūn|Muhājirūn]] to come stayed at al-ʿUṣbah before the Prophet ﷺ arrived, and [[Sālim Mawlā Abī Ḥudhayfah|Sālim, the freedman of Abū Ḥudhayfah]] ﵁, who had the most Qurʾān among them, led them in prayer.[^bukh692]
 
 [[Umm Salamah]] ﵂, who had set out alone to join her husband, was escorted by [[ʿUthmān b. Ṭalḥah]], then a polytheist, until he came in sight of the village of Banū ʿAmr b. ʿAwf at Qubāʾ; he told her that her husband was there and turned back to [[Makkah al-Mukarramah|Makkah]].[^s3.224]
 

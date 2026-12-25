@@ -84,7 +84,7 @@ In the battle line that day he found himself between two young men of the Anṣ�
 
 ### Uḥud
 
-He was among those who stood firm with the Prophet ﷺ on the day of [[Ghazwat Uḥud|Uḥud]].[^s11.318] He received twenty-one wounds that day, was wounded in the leg and lost his front teeth.[^s11.318] It has also been reported that the injury to his leg left him lame.[^i4.292] In another report, the Prophet ﷺ, then in the ravine, asked [[al-Ḥārith b. al-Ṣimmah]] about him, and on hearing that he had been seen beside the mountain said: "The angels are fighting with him."[^s4.205] He is also named, in a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, among those who went out after the polytheists when the battle was over.[^s4.313]
+He was among those who stood firm with the Prophet ﷺ on the day of [[Ghazwat Uḥud|Uḥud]].[^s11.318] He received twenty-one wounds that day, was wounded in the leg and lost his front teeth.[^s11.318] It has also been reported that the injury to his leg left him lame.[^i4.292] In another report, the Prophet ﷺ, then in the ravine, asked [[al-Ḥārith b. al-Ṣimmah]] ﵁ about him, and on hearing that he had been seen beside the mountain said: "The angels are fighting with him."[^s4.205] He is also named, in a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, among those who went out after the polytheists when the battle was over.[^s4.313]
 
 ### Dūmat al-Jandal
 

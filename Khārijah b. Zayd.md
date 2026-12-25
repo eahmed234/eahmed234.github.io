@@ -54,7 +54,7 @@ Khārijah was present at Badr.[^i2.190][^s4.98] In one transmission of [[Mūsā 
 
 At Uḥud, Khārijah, ʿAbbās b. ʿUbādah and Aws b. Arqam were raising their voices. ʿAbbās took off his helmet and coat of mail and offered them to Khārijah, who replied, "No; I want what you want," and they all plunged into the enemy. ʿAbbās was saying, "What excuse have we before our Lord if the Messenger of Allāh ﷺ is struck while an eye of ours still blinks?" and Khārijah answered, "We have no excuse before our Lord, and no plea." Spears took Khārijah and he received some ten and more wounds, and [[Ṣafwān b. Umayyah]], who later accepted Islam, finished him off.[^s4.207]
 
-[[Mālik b. al-Dukhshum]] passed by Khārijah as he sat with his entrails out, with thirteen wounds, every one of them mortal, and asked, "Do you not know that Muḥammad has been killed?" Khārijah said, "If the Messenger of Allāh ﷺ has been killed, then Allāh is Living and does not die. The Messenger of Allāh ﷺ has conveyed the message of his Lord, so fight for your religion!"[^s4.207]
+[[Mālik b. al-Dukhshum]] ﵁ passed by Khārijah as he sat with his entrails out, with thirteen wounds, every one of them mortal, and asked, "Do you not know that Muḥammad has been killed?" Khārijah said, "If the Messenger of Allāh ﷺ has been killed, then Allāh is Living and does not die. The Messenger of Allāh ﷺ has conveyed the message of his Lord, so fight for your religion!"[^s4.207]
 
 ## His household after him
 

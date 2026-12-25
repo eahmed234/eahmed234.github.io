@@ -35,7 +35,7 @@ A statement of Ibn Qutaybah, that after Yāsir she married al-Azraq, a Byzantine
 ## Islam
 Sumayyah, her husband and her son were among the early Muslims, and she is counted the seventh of seven in Islam.[^i8.190] According to a report of [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁, the first seven to make their Islam public were the Messenger of Allāh ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]], ʿAmmār, his mother Sumayyah, [[Ṣuhayb b. Sinān|Ṣuhayb]], [[Bilāl b. Rabāḥ|Bilāl]] and [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵃.[^s2.307] Mujāhid's list of the seven has [[Khabbāb b. al-Aratt|Khabbāb]] ﵁ and not al-Miqdād. His report is *mursal*, with a sound chain.[^i8.190]
 
-ʿAmmār said that he saw the Messenger of Allāh ﷺ when there were with him only five slaves, two women and Abū Bakr.[^bukh3660] One of the two women was [[Khadījah bint Khuwaylid|Khadījah]] ﵂; the other was either [[Umm Ayman]] or Sumayyah.[^s2.306]
+ʿAmmār said that he saw the Messenger of Allāh ﷺ when there were with him only five slaves, two women and Abū Bakr.[^bukh3660] One of the two women was [[Khadījah bint Khuwaylid|Khadījah]] ﵂; the other was either [[Umm Ayman]] ﵂ or Sumayyah.[^s2.306]
 
 ## Persecution
 The Prophet ﷺ and Abū Bakr were protected by their people, but the others who had shown their Islam, Sumayyah and her son among them, were put in iron coats of mail and scorched in the sun.[^i8.190] Sumayyah was tortured by the family of Banū al-Mughīrah over Islam, and refused to accept anything else until they killed her. The Messenger of Allāh ﷺ used to pass ʿAmmār and his parents as they were being tortured at al-Abṭaḥ, on the burning ground of Makkah, and would say: «صبرا يا آل ياسر، موعدكم الجنة» ("Patience, family of Yāsir! Your appointed place is Paradise").[^i8.190]

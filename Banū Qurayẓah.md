@@ -37,13 +37,13 @@ The tribe included the Banū Kaʿb b. Qurayẓah and the Banū ʿAmr b. Qurayẓ
 
 ## Covenant with the Prophet ﷺ
 
-Kaʿb b. Asad made peace with the Prophet ﷺ on behalf of his people and gave him a covenant.[^s4.373] When Banū al-Naḍīr were in conflict with the Prophet ﷺ, [[ʿAbdullāh b. Ubayy b. Salūl]] asked Kaʿb to support them, and Kaʿb answered that not one man of his people would break the covenant.[^s4.320] The tribe stood aside and gave al-Naḍīr neither arms nor men.[^s4.322] According to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], al-Naḍīr and Qurayẓah waged war; the Prophet ﷺ expelled al-Naḍīr but let Qurayẓah stay and showed them favour.[^bukh4028]
+Kaʿb b. Asad made peace with the Prophet ﷺ on behalf of his people and gave him a covenant.[^s4.373] When Banū al-Naḍīr were in conflict with the Prophet ﷺ, [[ʿAbdullāh b. Ubayy b. Salūl]] asked Kaʿb to support them, and Kaʿb answered that not one man of his people would break the covenant.[^s4.320] The tribe stood aside and gave al-Naḍīr neither arms nor men.[^s4.322] According to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, al-Naḍīr and Qurayẓah waged war; the Prophet ﷺ expelled al-Naḍīr but let Qurayẓah stay and showed them favour.[^bukh4028]
 
 ## The breach at the Trench
 
 During [[Ghazwat al-Khandaq|al-Khandaq]], Ḥuyayy b. Akhṭab of al-Naḍīr came to Kaʿb, who at first shut his door on him and said that he had seen nothing from Muḥammad ﷺ but truthfulness and good faith. Ḥuyayy persisted until Kaʿb gave way, on Ḥuyayy's pledge to join him in his fort if [[Quraysh]] and [[Ghaṭafān]] withdrew without success; so Kaʿb broke his covenant. ʿAmr b. Suʿdā reminded the tribe of the covenant and urged them either to support the Prophet ﷺ or to leave him and his enemy alone, but they refused.[^s4.373]
 
-The Prophet ﷺ sent [[Saʿd b. Muʿādh]], [[Saʿd b. ʿUbādah]], [[ʿAbdullāh b. Rawāḥah]] and [[Khawwāt b. Jubayr]] to find out whether the report was true; [[al-Wāqidī]] adds [[Usayd b. Ḥuḍayr]]. They found that the covenant had been broken, and Kaʿb rejected their appeal to return to it. The news intensified the Muslims' fear, especially for their women and children.[^s4.374] [[al-Zubayr b. al-ʿAwwām|Al-Zubayr]] ﵁ went to Qurayẓah to bring the Prophet ﷺ news of them.[^bukh3720]
+The Prophet ﷺ sent [[Saʿd b. Muʿādh]], [[Saʿd b. ʿUbādah]], [[ʿAbdullāh b. Rawāḥah]] ﵁ and [[Khawwāt b. Jubayr]] ﵁ to find out whether the report was true; [[al-Wāqidī]] adds [[Usayd b. Ḥuḍayr]] ﵁. They found that the covenant had been broken, and Kaʿb rejected their appeal to return to it. The news intensified the Muslims' fear, especially for their women and children.[^s4.374] [[al-Zubayr b. al-ʿAwwām|Al-Zubayr]] ﵁ went to Qurayẓah to bring the Prophet ﷺ news of them.[^bukh3720]
 
 The alliance with the confederates then collapsed through [[Nuʿaym b. Masʿūd]] ﵁, who sowed distrust between the two sides. When [[Abū Sufyān b. Ḥarb|Abū Sufyān]] and the leaders of Ghaṭafān asked Qurayẓah to prepare to fight, they replied that they did no work on the Sabbath and would not fight without hostages.[^s4.385] Quraysh and Ghaṭafān refused to give any.[^s4.386]
 
@@ -57,7 +57,7 @@ The tribe asked for [[Abū Lubābah b. ʿAbd al-Mundhir]] ﵁ to advise them. Wh
 
 ## Surrender and judgement
 
-Worn down by the siege, Banū Qurayẓah surrendered to the Prophet's ﷺ judgement. Their men were bound under the charge of [[Muḥammad b. Maslamah]], and the women and children were placed under [[ʿAbdullāh b. Salām]].[^s5.9] Al-Aws pleaded for them as their allies,[^s5.10] and the Prophet ﷺ referred the judgement to Saʿd b. Muʿādh ﵁, who had been wounded at the Trench and lay in a tent in the mosque.[^musl1769] In another account the Prophet ﷺ told them to choose whomever they wished of his Companions, and they chose Saʿd.[^s5.10]
+Worn down by the siege, Banū Qurayẓah surrendered to the Prophet's ﷺ judgement. Their men were bound under the charge of [[Muḥammad b. Maslamah]], and the women and children were placed under [[ʿAbdullāh b. Salām]] ﵁.[^s5.9] Al-Aws pleaded for them as their allies,[^s5.10] and the Prophet ﷺ referred the judgement to Saʿd b. Muʿādh ﵁, who had been wounded at the Trench and lay in a tent in the mosque.[^musl1769] In another account the Prophet ﷺ told them to choose whomever they wished of his Companions, and they chose Saʿd.[^s5.10]
 
 Saʿd came on a donkey, and the Prophet ﷺ told the [[al-Anṣār|Anṣār]] to stand up for their chief. Saʿd judged that the fighting men be killed and the offspring taken captive, and the Prophet ﷺ said that he had judged by the judgement of Allāh, or, in the narrator's alternative wording, "of the King".[^bukh4121][^bukh3043] In another report the judgement also covered the women and the division of their property.[^musl1769] A further account adds that the homes were to go to the [[al-Muhājirūn|Muhājirūn]] and not to the Anṣār.[^s5.11]
 

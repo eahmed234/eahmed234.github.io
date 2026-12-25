@@ -26,7 +26,7 @@ primary_source: "*al-Iṣābah*, no. 9699 (7:58–59); *Ṣaḥīḥ al-Bukhār�
 # Abū Jandal b. Suhayl (أبو جندل بن سهيل)
 *The Companion who came in fetters to al-Ḥudaybiyah*
 
-Abū Jandal b. Suhayl b. ʿAmr al-Qurashī al-ʿĀmirī ﵁ was a Companion who escaped to the Muslims in his fetters while the treaty of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] was being drawn up, was returned to [[Quraysh]] under its terms, and later joined [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] on the sea coast.[^i7.58][^bukh2731]
+Abū Jandal b. Suhayl b. ʿAmr al-Qurashī al-ʿĀmirī ﵁ was a Companion who escaped to the Muslims in his fetters while the treaty of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] was being drawn up, was returned to [[Quraysh]] under its terms, and later joined [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁ on the sea coast.[^i7.58][^bukh2731]
 
 ## Name and early Islam
 

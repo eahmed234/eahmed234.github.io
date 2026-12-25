@@ -29,19 +29,19 @@ Al-Walīd b. ʿUtbah b. Rabīʿah b. ʿAbd Shams[^i8.277] was a man of [[Quraysh
 
 ## Family
 
-His father was ʿUtbah b. Rabīʿah and his father's brother was Shaybah b. Rabīʿah.[^s4.35] [[Abū Ḥudhayfah b. ʿUtbah]], who was present at Badr, was his brother,[^bukh5088] and Fāṭimah bint ʿUtbah was his sister.[^i8.278]
+His father was ʿUtbah b. Rabīʿah and his father's brother was Shaybah b. Rabīʿah.[^s4.35] [[Abū Ḥudhayfah b. ʿUtbah]] ﵁, who was present at Badr, was his brother,[^bukh5088] and Fāṭimah bint ʿUtbah was his sister.[^i8.278]
 
-Abū Ḥudhayfah adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] and married him to al-Walīd's daughter Hind.[^bukh5088] Another account names the daughter whom Abū Ḥudhayfah married to Sālim as Fāṭimah bint al-Walīd, one of the excellent emigrant women.[^i8.278]
+Abū Ḥudhayfah adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁ and married him to al-Walīd's daughter Hind.[^bukh5088] Another account names the daughter whom Abū Ḥudhayfah married to Sālim as Fāṭimah bint al-Walīd, one of the excellent emigrant women.[^i8.278]
 
 ## In Makkah
 
 While the Prophet ﷺ was prostrating at the House, the offal of a camel was put on his back. After [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ had removed it, he prayed against Quraysh three times and then named al-Walīd among those he prayed against, together with [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], ʿUtbah, Shaybah, [[Umayyah b. Khalaf]] and ʿUqbah b. Abī Muʿayṭ.[^bukh240] Some versions of this report name "al-Walīd b. ʿUqbah" instead.[^musl1794][^s2.437] Abū Isḥāq, one of its narrators, judged that name an error,[^musl1794] and the scholars agreed that the correct form is al-Walīd b. ʿUtbah.[^musl1794b]
 
-Three nights before Ḍamḍam reached Quraysh with the summons to protect their caravan, ʿĀtikah bint ʿAbd al-Muṭṭalib had a dream. Her brother [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]], although she had asked him to keep it secret, met al-Walīd b. ʿUtbah and told him of it. The talk then spread through [[Makkah al-Mukarramah|Makkah]] until Quraysh were speaking of it in their gatherings.[^s4.19][^s4.20]
+Three nights before Ḍamḍam reached Quraysh with the summons to protect their caravan, ʿĀtikah bint ʿAbd al-Muṭṭalib had a dream. Her brother [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, although she had asked him to keep it secret, met al-Walīd b. ʿUtbah and told him of it. The talk then spread through [[Makkah al-Mukarramah|Makkah]] until Quraysh were speaking of it in their gatherings.[^s4.19][^s4.20]
 
 ## The duel at Badr
 
-At [[Badr]], ʿUtbah came out between his brother Shaybah and his son al-Walīd, and once clear of the line they called for single combat. Three of the [[al-Anṣār|Anṣār]] came out to them: ʿAwf and Muʿādh, the sons of al-Ḥārith, and [[ʿAbdullāh b. Rawāḥah]]. The challengers called for their equals from their own people, and the Prophet ﷺ told [[ʿUbaydah b. al-Ḥārith]], [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] and ʿAlī to rise. ʿUbaydah duelled ʿUtbah, Ḥamzah duelled Shaybah and ʿAlī duelled al-Walīd. ʿAlī killed al-Walīd without giving him any time.[^s4.35]
+At [[Badr]], ʿUtbah came out between his brother Shaybah and his son al-Walīd, and once clear of the line they called for single combat. Three of the [[al-Anṣār|Anṣār]] came out to them: ʿAwf and Muʿādh, the sons of al-Ḥārith, and [[ʿAbdullāh b. Rawāḥah]]. The challengers called for their equals from their own people, and the Prophet ﷺ told [[ʿUbaydah b. al-Ḥārith]] ﵁, [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ and ʿAlī to rise. ʿUbaydah duelled ʿUtbah, Ḥamzah duelled Shaybah and ʿAlī duelled al-Walīd. ʿAlī killed al-Walīd without giving him any time.[^s4.35]
 
 [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ swore that the verse "These two adversaries have disputed about their Lord" (al-Ḥajj 22:19) came down about the six who duelled that day, al-Walīd among them.[^bukh3969][^musl3033]
 

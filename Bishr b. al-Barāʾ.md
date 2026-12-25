@@ -29,7 +29,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:41
 # Bishr b. al-Barāʾ (بشر بن البراء بن معرور) ﵁
 *Anṣārī veteran of al-ʿAqabah and Badr, who died of the poisoned sheep of Khaybar*
 
-Bishr b. al-Barāʾ ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who witnessed al-ʿAqabah and Badr. Reports differ on whether the Prophet ﷺ named him or [[ʿAmr b. al-Jamūḥ]] chief of his people. Bishr died from a mouthful of poisoned sheep that he ate with the Prophet ﷺ after [[Ghazwat Khaybar|Khaybar]].[^i1.415][^i1.426][^i1.427][^i4.507]
+Bishr b. al-Barāʾ ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who witnessed al-ʿAqabah and Badr. Reports differ on whether the Prophet ﷺ named him or [[ʿAmr b. al-Jamūḥ]] ﵁ chief of his people. Bishr died from a mouthful of poisoned sheep that he ate with the Prophet ﷺ after [[Ghazwat Khaybar|Khaybar]].[^i1.415][^i1.426][^i1.427][^i4.507]
 
 ## Lineage and family
 His father was [[al-Barāʾ b. Maʿrūr]] ﵁ b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanm b. Kaʿb b. Salimah, of al-Khazraj,[^i1.415] one of the *naqībs*, who died before the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^i1.426] His mother was Khulaysah bint Qays b. Thābit al-Ashjaʿiyyah, of Banū Duhmān, who gave the pledge and transmitted ḥadīth.[^i8.107] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that his mother was Khulaydah.[^i8.364] His sister was Umm Bishr bint al-Barāʾ.[^i8.364]
@@ -51,7 +51,7 @@ Bishr swallowed his mouthful. According to [[Ibn Isḥāq]] the Prophet ﷺ spat
 
 ## Disputed points
 - **The fate of the woman:** asked whether she should be killed, the Prophet ﷺ said no.[^bukh2617] It is also reported that he pardoned her and did not punish her, although Bishr died, and, from Abū Salamah from Jābir, that when Bishr died he ordered her to be killed.[^s5.135] In [[al-Wāqidī]]'s account he handed her to Bishr's next of kin, who killed her, and al-Wāqidī held this the more established. Al-Zuhrī related that she became Muslim and was left. Al-Bayhaqī suggested that the Prophet ﷺ left her at first and had her killed once Bishr died, and [[al-Suhaylī]] explained that he did not avenge himself but killed her in retaliation for Bishr.[^s5.155]
-- **The chain of the report naming Bishr chief:** it is transmitted from al-Zuhrī both with its chain to [[Kaʿb b. Mālik]] and as *mursal* (without the Companion), and has supporting reports from Jābir, [[Abū Hurayrah]] and, with a weak chain, [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]].[^i1.426][^i1.427]
+- **The chain of the report naming Bishr chief:** it is transmitted from al-Zuhrī both with its chain to [[Kaʿb b. Mālik]] ﵁ and as *mursal* (without the Companion), and has supporting reports from Jābir, [[Abū Hurayrah]] ﵁ and, with a weak chain, [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄.[^i1.426][^i1.427]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*.

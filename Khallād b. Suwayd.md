@@ -31,7 +31,7 @@ primary_source: "*al-Iṣābah*, no. 2283 (2:286); *Subul al-Hudā*, 5:13–16"
 
 ## Lineage and family
 
-He was Khallād b. Suwayd b. Thaʿlabah b. ʿAmr b. Ḥārithah b. Imriʾ al-Qays b. Mālik al-Anṣārī al-Khazrajī.[^i3.17] His son al-Sāʾib b. Khallād, known as Abū Sahlah, is also said to have been present at Badr, and governed al-Yaman for [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i2.286][^i3.17] Khallād b. al-Sāʾib was his grandson.[^i2.286] His daughter Mandūs is listed among the women who pledged allegiance to the Prophet ﷺ.[^i8.321]
+He was Khallād b. Suwayd b. Thaʿlabah b. ʿAmr b. Ḥārithah b. Imriʾ al-Qays b. Mālik al-Anṣārī al-Khazrajī.[^i3.17] His son al-Sāʾib b. Khallād, known as Abū Sahlah, is also said to have been present at Badr, and governed al-Yaman for [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^i2.286][^i3.17] Khallād b. al-Sāʾib was his grandson.[^i2.286] His daughter Mandūs is listed among the women who pledged allegiance to the Prophet ﷺ.[^i8.321]
 
 ## Al-ʿAqabah and Badr
 

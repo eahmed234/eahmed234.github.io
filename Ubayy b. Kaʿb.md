@@ -48,7 +48,7 @@ Before [[Ghazwat Uḥud|Uḥud]], a letter from [[al-ʿAbbās b. ʿAbd al-Muṭ�
 
 At [[Ghazwat al-Khandaq|al-Khandaq]] he read to the Prophet ﷺ a letter from [[Abū Sufyān b. Ḥarb|Abū Sufyān]].[^s4.390][^s4.391] On the day of al-Aḥzāb he was shot in the medial vein of the arm, and the Messenger of Allāh ﷺ cauterised him. In another report the Prophet ﷺ sent a physician to Ubayy, who cut a vein and then cauterised it.[^musl2207]
 
-After [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when [[al-Akhnas b. Sharīq]] and Azhar b. ʿAbd ʿAwf wrote asking for [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] to be returned, it was Ubayy who read their letter to the Prophet ﷺ.[^s5.61]
+After [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when [[al-Akhnas b. Sharīq]] and Azhar b. ʿAbd ʿAwf wrote asking for [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁ to be returned, it was Ubayy who read their letter to the Prophet ﷺ.[^s5.61]
 
 The Prophet ﷺ sent him to Saʿd Hudhaym. Ubayy relates that, when he was sent to collect the *ṣadaqah*, a man who owed only a young she-camel (*bint makhāḍ*) offered him a large, fat one instead. Ubayy refused to take what he had not been ordered to take, and the man went with him to the Prophet ﷺ. The Prophet ﷺ said that the young she-camel was what he owed, but that a voluntary gift of something better would be rewarded by Allāh and accepted; he took the animal and prayed for blessing for the man.[^s11.347]
 
@@ -86,7 +86,7 @@ Others held that he died in 30, in the caliphate of [[ʿUthmān b. ʿAffān|ʿUt
 
 **Lineage.** A second form of his nasab puts al-Mundhir between Kaʿb and Qays.[^s11.375]
 
-**Collectors of the Qurʾān.** Another report from Anas names [[Abū al-Dardāʾ]] among the four, and not Ubayy.[^bukh5004] Al-Shaʿbī counted six of the Anṣār, Ubayy among them.[^s11.330]
+**Collectors of the Qurʾān.** Another report from Anas names [[Abū al-Dardāʾ]] ﵁ among the four, and not Ubayy.[^bukh5004] Al-Shaʿbī counted six of the Anṣār, Ubayy among them.[^s11.330]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*

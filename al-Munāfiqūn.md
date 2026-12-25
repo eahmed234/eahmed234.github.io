@@ -67,7 +67,7 @@ On the return, a group plotted to throw the Prophet ﷺ from a mountain pass. He
 
 ### Masjid al-Ḍirār
 
-A group of hypocrites built a mosque, which Abū ʿĀmir had urged them to build and stock with arms, promising to bring a Roman army against the Prophet ﷺ. Before Tabūk they asked him to pray in it, and he put them off until his return. On the way back al-Tawbah 9:107, on those who took a mosque "for harm and disbelief", came down.[^s5.471] [[Ibn Isḥāq]] counts twelve builders, among them Muʿattib b. Qushayr and Wadīʿah b. Thābit.[^s5.472] The Prophet ﷺ sent [[Mālik b. al-Dukhshum]], [[Maʿn b. ʿAdī]] and others to demolish and burn it, and they [[Hadam Masjid al-Ḍirār|levelled it to the ground]].[^s5.472]
+A group of hypocrites built a mosque, which Abū ʿĀmir had urged them to build and stock with arms, promising to bring a Roman army against the Prophet ﷺ. Before Tabūk they asked him to pray in it, and he put them off until his return. On the way back al-Tawbah 9:107, on those who took a mosque "for harm and disbelief", came down.[^s5.471] [[Ibn Isḥāq]] counts twelve builders, among them Muʿattib b. Qushayr and Wadīʿah b. Thābit.[^s5.472] The Prophet ﷺ sent [[Mālik b. al-Dukhshum]], [[Maʿn b. ʿAdī]] ﵁ and others to demolish and burn it, and they [[Hadam Masjid al-Ḍirār|levelled it to the ground]].[^s5.472]
 
 ## Their treatment
 

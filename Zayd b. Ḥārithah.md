@@ -65,9 +65,9 @@ In Shawwāl of the year ten the Prophet ﷺ went to [[al-Ṭāʾif]]. [[Mūsā b
 
 ## Madīnah
 
-After the Hijrah the Prophet ﷺ sent Zayd and [[Abū Rāfiʿ]] to Makkah with two camels and five hundred dirhams, and they brought him his daughters [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ and [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] ﵂ and his wife [[Sawdah bint Zamʿah|Sawdah]] ﵂. Zayd also brought his own wife, [[Umm Ayman]] ﵂, with her son [[Usāmah b. Zayd|Usāmah]] ﵁.[^s3.276]
+After the Hijrah the Prophet ﷺ sent Zayd and [[Abū Rāfiʿ]] ﵁ to Makkah with two camels and five hundred dirhams, and they brought him his daughters [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ and [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] ﵂ and his wife [[Sawdah bint Zamʿah|Sawdah]] ﵂. Zayd also brought his own wife, [[Umm Ayman]] ﵂, with her son [[Usāmah b. Zayd|Usāmah]] ﵁.[^s3.276]
 
-The Prophet ﷺ left him as deputy over Madīnah on some of his journeys,[^i2.496] among them the expedition to [[Ghazwat Safawān|Safawān]].[^s4.16] For the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]] the deputy was Zayd according to [[al-Wāqidī]] and [[Abū Dharr al-Ghifārī|Abū Dharr]] according to [[Ibn Hishām]]; Numaylah b. ʿAbdillāh is also named.[^s4.344]
+The Prophet ﷺ left him as deputy over Madīnah on some of his journeys,[^i2.496] among them the expedition to [[Ghazwat Safawān|Safawān]].[^s4.16] For the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]] the deputy was Zayd according to [[al-Wāqidī]] and [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ according to [[Ibn Hishām]]; Numaylah b. ʿAbdillāh is also named.[^s4.344]
 
 ### Badr and after
 
@@ -97,7 +97,7 @@ Zayd came to the Prophet ﷺ with a complaint, and the Prophet ﷺ told him, "Fe
 
 At [[Sariyyat al-Qaradah|al-Qaradah]], in Jumādā al-Ākhirah 3 AH, he led a hundred riders who took a caravan, while its leading men escaped.[^s6.32] Against [[Banū Sulaym]] at al-Jamūm, in Rabīʿ al-Ākhir 6 AH, he returned with camels, sheep and captives.[^s6.82]
 
-At al-ʿĪṣ, with a hundred and seventy riders, he took a caravan with much silver belonging to [[Ṣafwān b. Umayyah]], and prisoners, among them Abū al-ʿĀṣ b. al-Rabīʿ. Al-Zuhrī, followed by Ibn ʿUqbah, held that the caravan was taken not by this force but by [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]], Abū Jandal and their companions on the sea coast.[^s6.83]
+At al-ʿĪṣ, with a hundred and seventy riders, he took a caravan with much silver belonging to [[Ṣafwān b. Umayyah]], and prisoners, among them Abū al-ʿĀṣ b. al-Rabīʿ. Al-Zuhrī, followed by Ibn ʿUqbah, held that the caravan was taken not by this force but by [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁, Abū Jandal and their companions on the sea coast.[^s6.83]
 
 At al-Ṭaraf, in Jumādā al-Ākhirah 6 AH, he went with fifteen men against Banū Thaʿlabah and returned after four nights with twenty camels, having met no fighting.[^s6.87][^s4.14]
 

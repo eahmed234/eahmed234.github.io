@@ -40,21 +40,21 @@ Al-Barāʾ b. ʿĀzib ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[
 
 He was al-Barāʾ b. ʿĀzib b. al-Ḥārith b. ʿAdī b. Jusham b. Majdaʿah b. Ḥārithah b. al-Ḥārith b. ʿAmr b. Mālik b. al-Aws al-Anṣārī al-Awsī. His kunyah was Abū ʿUmārah; it is also said to have been Abū ʿAmr. Ibn al-Kalbī left Majdaʿah out of the lineage, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers more correct.[^i1.411]
 
-His father ʿĀzib accepted Islam; no mention of him is heard in the accounts of the campaigns.[^i3.460] His maternal uncle was Abū Burdah b. Niyār.[^bukh955] His brother ʿUbayd b. ʿĀzib was one of the ten Companions whom [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ sent to al-Kūfah with [[ʿAmmār b. Yāsir]].[^i4.344] His son Yazīd married Umm Sahl bint Abī Ḥathmah, who bore him a son, Makhlad.[^i8.414] He also had a daughter, Ḥafṣah.[^i4.344]
+His father ʿĀzib accepted Islam; no mention of him is heard in the accounts of the campaigns.[^i3.460] His maternal uncle was Abū Burdah b. Niyār.[^bukh955] His brother ʿUbayd b. ʿĀzib was one of the ten Companions whom [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ sent to al-Kūfah with [[ʿAmmār b. Yāsir]] ﵁.[^i4.344] His son Yazīd married Umm Sahl bint Abī Ḥathmah, who bore him a son, Makhlad.[^i8.414] He also had a daughter, Ḥafṣah.[^i4.344]
 
 ## The Hijrah
 
-Al-Barāʾ said that the first of the Companions to come to them in [[al-Madīnah al-Munawwarah|al-Madīnah]] were [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]], who began teaching them to recite the Qurʾān; [[ʿAmmār b. Yāsir|ʿAmmār]] and [[Bilāl b. Rabāḥ|Bilāl]] came after them.[^bukh3924][^bukh4941] By the time the Prophet ﷺ arrived, al-Barāʾ had learned Sūrat al-Aʿlā («سبح اسم ربك الأعلى») among other sūrahs like it. He said that he never saw the people of al-Madīnah rejoice at anything as they rejoiced at the Prophet's ﷺ coming.[^bukh4941]
+Al-Barāʾ said that the first of the Companions to come to them in [[al-Madīnah al-Munawwarah|al-Madīnah]] were [[Muṣʿab b. ʿUmayr]] ﵁ and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁, who began teaching them to recite the Qurʾān; [[ʿAmmār b. Yāsir|ʿAmmār]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵁ came after them.[^bukh3924][^bukh4941] By the time the Prophet ﷺ arrived, al-Barāʾ had learned Sūrat al-Aʿlā («سبح اسم ربك الأعلى») among other sūrahs like it. He said that he never saw the people of al-Madīnah rejoice at anything as they rejoiced at the Prophet's ﷺ coming.[^bukh4941]
 
 [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ bought a saddle from ʿĀzib for thirteen dirhams and asked him to have al-Barāʾ carry it. ʿĀzib would not agree until Abū Bakr had told them how he and the Prophet ﷺ had left [[Makkah al-Mukarramah|Makkah]].[^bukh3652] Al-Barāʾ also went in with Abū Bakr to his family and found his daughter [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ lying down with a fever.[^bukh3918]
 
 ## Badr and Uḥud
 
-The Prophet ﷺ judged al-Barāʾ and [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] too young on the day of Badr and sent them back, so al-Barāʾ did not attend it.[^bukh3956][^i1.411] He was present at [[Ghazwat Uḥud|Uḥud]].[^i1.411] He and [[al-Zubayr b. al-ʿAwwām]] described seeing the anklets of [[Hind bint ʿUtbah]] and her companions as they fled with their garments tucked up.[^s4.195] Al-Barāʾ also reported that when the polytheists were routed, the archers went to take from the spoils; [[ʿAbdullāh b. Jubayr]] forbade them, but they went on and left him.[^i4.31]
+The Prophet ﷺ judged al-Barāʾ and [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ too young on the day of Badr and sent them back, so al-Barāʾ did not attend it.[^bukh3956][^i1.411] He was present at [[Ghazwat Uḥud|Uḥud]].[^i1.411] He and [[al-Zubayr b. al-ʿAwwām]] ﵁ described seeing the anklets of [[Hind bint ʿUtbah]] and her companions as they fled with their garments tucked up.[^s4.195] Al-Barāʾ also reported that when the polytheists were routed, the archers went to take from the spoils; [[ʿAbdullāh b. Jubayr]] ﵁ forbade them, but they went on and left him.[^i4.31]
 
 ## Al-Khandaq
 
-On the day of the Confederates al-Barāʾ saw the Messenger of Allāh ﷺ carrying earth from the trench until the dust hid the skin of his belly from him, and heard him chanting the words of [[ʿAbdullāh b. Rawāḥah|Ibn Rawāḥah]] as he carried it.[^bukh4106]
+On the day of the Confederates al-Barāʾ saw the Messenger of Allāh ﷺ carrying earth from the trench until the dust hid the skin of his belly from him, and heard him chanting the words of [[ʿAbdullāh b. Rawāḥah|Ibn Rawāḥah]] ﵁ as he carried it.[^bukh4106]
 
 ## Al-Ḥudaybiyah, Khaybar and Ḥunayn
 
@@ -74,13 +74,13 @@ The Prophet ﷺ taught him a supplication for going to bed: to make ablution as 
 
 ## Narration
 
-Al-Barāʾ narrated a number of ḥadīths from the Prophet ﷺ, and also from his father, Abū Bakr, ʿUmar and other senior Companions.[^i1.412] He also narrated from [[Abū Ayyūb al-Anṣārī]],[^i2.200] [[Zayd b. Ḥārithah]][^i2.498] and ʿAlī.[^i4.465] Abū Isḥāq heard ḥadīth from him.[^bukh4349] He explained that he had not heard from the Messenger of Allāh ﷺ himself everything he related from him: some of it his companions had told him, as the herding of the camels used to occupy them.[^i1.412]
+Al-Barāʾ narrated a number of ḥadīths from the Prophet ﷺ, and also from his father, Abū Bakr, ʿUmar and other senior Companions.[^i1.412] He also narrated from [[Abū Ayyūb al-Anṣārī]] ﵁,[^i2.200] [[Zayd b. Ḥārithah]] ﵁[^i2.498] and ʿAlī.[^i4.465] Abū Isḥāq heard ḥadīth from him.[^bukh4349] He explained that he had not heard from the Messenger of Allāh ﷺ himself everything he related from him: some of it his companions had told him, as the herding of the camels used to occupy them.[^i1.412]
 
 His reports include the Prophet's ﷺ prayer toward [[Bayt al-Maqdis]] for sixteen or seventeen months before the [[Taḥwīl al-Qiblah|change of the qiblah]],[^bukh399] that [[ʿAlī b. Abī Ṭālib|ʿAlī]] wrote the treaty between the Prophet ﷺ and [[Suhayl b. ʿAmr|Suhayl]],[^s5.76] and that he saw [[al-Ḥasan b. ʿAlī]] ﵁ on the Prophet's ﷺ shoulder as the Prophet said, "O Allāh, I love him, so love him."[^musl2422]
 
 ## After the Prophet ﷺ
 
-Al-Barāʾ conquered al-Rayy in the year 24, according to Abū ʿAmr al-Shaybānī; others differ. He was present at the campaign of Tustar with [[Abū Mūsā al-Ashʿarī|Abū Mūsā]], and with ʿAlī at al-Jamal, at Ṣiffīn and in the fighting against the Khawārij.[^i1.412] He also went out with ʿAbdullāh b. Yazīd al-Anṣārī and [[Zayd b. Arqam]] when ʿAbdullāh prayed for rain.[^bukh1022]
+Al-Barāʾ conquered al-Rayy in the year 24, according to Abū ʿAmr al-Shaybānī; others differ. He was present at the campaign of Tustar with [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁, and with ʿAlī at al-Jamal, at Ṣiffīn and in the fighting against the Khawārij.[^i1.412] He also went out with ʿAbdullāh b. Yazīd al-Anṣārī and [[Zayd b. Arqam]] ﵁ when ʿAbdullāh prayed for rain.[^bukh1022]
 
 When al-Musayyab called him blessed for having been a Companion of the Prophet ﷺ and having pledged to him under the tree, he answered, "Son of my brother, you do not know what we did after him."[^bukh4170]
 

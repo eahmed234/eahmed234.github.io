@@ -59,7 +59,7 @@ He narrated from the Prophet ﷺ and from al-Nuʿmān b. Muqarrin ﵁. Those who
 
 In the illness of which he died, Maʿqil was visited by ʿUbaydullāh b. Ziyād.[^bukh7150] He told ʿUbaydullāh that he would relate to him something he had heard from the Messenger of Allāh ﷺ, and that he would not have done so had he known he had longer to live. The ḥadīth was: "There is no servant whom Allāh puts in charge of subjects and who dies, on the day he dies, deceiving them but Allāh forbids him Paradise."[^musl142] In another report it is: "There is no servant whom Allāh puts in charge of subjects and who does not guard them with sincere counsel but he will not find the scent of Paradise."[^bukh7150]
 
-He died in al-Baṣrah.[^i6.146] His death is placed at the end of the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], and it is also said that he lived into the rule of Yazīd. Al-Bukhārī mentioned him in *al-Awsaṭ* among those who died between sixty and seventy.[^i6.147] He is also counted among those who died in the year 59 AH.[^b11.344][^b11.361]
+He died in al-Baṣrah.[^i6.146] His death is placed at the end of the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, and it is also said that he lived into the rule of Yazīd. Al-Bukhārī mentioned him in *al-Awsaṭ* among those who died between sixty and seventy.[^i6.147] He is also counted among those who died in the year 59 AH.[^b11.344][^b11.361]
 
 ## References
 

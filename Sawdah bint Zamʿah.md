@@ -44,7 +44,7 @@ In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, she dreamed that 
 
 ## Marriage to the Prophet ﷺ
 
-Khawlah bint Ḥakīm, the wife of [[ʿUthmān b. Maẓʿūn]], proposed to the Prophet ﷺ that he marry.[^s11.198][^i8.196] She named ʿĀʾishah as a virgin and Sawdah, who had believed in him and followed him, as a woman married before, and he told her to mention him to both.[^s11.166] Khawlah went to Sawdah and told her what good and blessing Allāh had brought her. Sawdah welcomed the proposal and asked her to take it to her father, a very old man.[^s11.198] He called Muḥammad ﷺ a noble match and, on hearing that his daughter wished it, sent for him, and gave her to him in marriage. The report of the proposal has trustworthy narrators.[^s11.199]
+Khawlah bint Ḥakīm, the wife of [[ʿUthmān b. Maẓʿūn]] ﵁, proposed to the Prophet ﷺ that he marry.[^s11.198][^i8.196] She named ʿĀʾishah as a virgin and Sawdah, who had believed in him and followed him, as a woman married before, and he told her to mention him to both.[^s11.166] Khawlah went to Sawdah and told her what good and blessing Allāh had brought her. Sawdah welcomed the proposal and asked her to take it to her father, a very old man.[^s11.198] He called Muḥammad ﷺ a noble match and, on hearing that his daughter wished it, sent for him, and gave her to him in marriage. The report of the proposal has trustworthy narrators.[^s11.199]
 
 When her brother arrived and found her married to the Prophet ﷺ, he threw dust on his head. After accepting Islam he said that he had been a fool that day.[^s11.199][^i4.322]
 
@@ -74,7 +74,7 @@ According to other reports, Sawdah had grown old and the Prophet ﷺ intended to
 
 ## The Farewell Pilgrimage
 
-On the night of [[Muzdalifah|al-Muzdalifah]] Sawdah, being heavy and slow, asked the Prophet's ﷺ leave to move off before the crush of the people, and he gave it.[^bukh1680][^musl1290] She set out before him, while ʿĀʾishah and others stayed until morning and moved off when he did.[^musl1290] She and [[Umm Ḥabībah]] were among the weak, women and children, who were allowed to go ahead to [[Minā]].[^s8.472]
+On the night of [[Muzdalifah|al-Muzdalifah]] Sawdah, being heavy and slow, asked the Prophet's ﷺ leave to move off before the crush of the people, and he gave it.[^bukh1680][^musl1290] She set out before him, while ʿĀʾishah and others stayed until morning and moved off when he did.[^musl1290] She and [[Umm Ḥabībah]] ﵂ were among the weak, women and children, who were allowed to go ahead to [[Minā]].[^s8.472]
 
 In the year of the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ told his wives, "This one, then the backs of the mats." They all made the pilgrimage afterwards except Zaynab bint Jaḥsh and Sawdah, who did not do so because of these words and used to say, "By Allāh, no riding beast shall move us after we have heard that from the Messenger of Allāh ﷺ."[^b10.108][^s11.200]
 
@@ -88,7 +88,7 @@ Ibn ʿAbbās and Yaḥyā b. ʿAbd al-Raḥmān b. Asʿad b. Zurārah narrated f
 
 ## Death
 
-The well-known view is that she died in [[al-Madīnah al-Munawwarah|Madīnah]] at the end of the caliphate of ʿUmar;[^s11.200] Ibn Abī Khaythamah held this. It is also said that she died in 54 AH, which [[al-Wāqidī]] judged the stronger view,[^i8.197] placing it in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^s11.200]
+The well-known view is that she died in [[al-Madīnah al-Munawwarah|Madīnah]] at the end of the caliphate of ʿUmar;[^s11.200] Ibn Abī Khaythamah held this. It is also said that she died in 54 AH, which [[al-Wāqidī]] judged the stronger view,[^i8.197] placing it in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^s11.200]
 
 ## Disputed points
 

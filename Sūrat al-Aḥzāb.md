@@ -28,7 +28,7 @@ Sūrat al-Aḥzāb is a sūrah of the Qurʾān whose verses speak of the confede
 
 The Prophet ﷺ said that there was no believer to whom he was not the closest of people in this world and the next, and told his hearers to read, if they wished, "The Prophet is closer to the believers than their own selves" (33:6). A believer's wealth went to his agnates, but if he left a debt or dependants, "let him come to me, for I am his guardian."[^bukh4781]
 
-[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that they used to call [[Zayd b. Ḥārithah]] ﵁, the Prophet's ﷺ freedman, only Zayd b. Muḥammad, until "Call them by their fathers" (33:5) came down.[^bukh4782] In the Jāhiliyyah an adopted son was called after the man who adopted him and inherited from him. Abū Ḥudhayfah had adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] in this way, as the Prophet ﷺ had adopted Zayd; when the verse came down such sons were returned to their fathers.[^bukh5088] [[al-Miqdād b. ʿAmr]] ﵁ was likewise called by his father's name from then on, though he remained known as Ibn al-Aswad.[^i6.160]
+[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that they used to call [[Zayd b. Ḥārithah]] ﵁, the Prophet's ﷺ freedman, only Zayd b. Muḥammad, until "Call them by their fathers" (33:5) came down.[^bukh4782] In the Jāhiliyyah an adopted son was called after the man who adopted him and inherited from him. Abū Ḥudhayfah had adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁ in this way, as the Prophet ﷺ had adopted Zayd; when the verse came down such sons were returned to their fathers.[^bukh5088] [[al-Miqdād b. ʿAmr]] ﵁ was likewise called by his father's name from then on, though he remained known as Ibn al-Aswad.[^i6.160]
 
 ## The Trench
 

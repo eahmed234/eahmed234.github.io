@@ -38,7 +38,7 @@ He was ʿUthmān b. ʿĀmir b. ʿAmr b. Kaʿb b. Saʿd b. Taym b. Murrah, of [[Q
 
 His son Abū Bakr was born to Umm al-Khayr Salmā bint Ṣakhr b. ʿĀmir, the daughter of Abū Quḥāfah's paternal uncle.[^i4.145] According to a report of Ibn Mandah from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, with Ibn Lahīʿah in its chain, Abū Quḥāfah had three children, whom he named ʿAtīq, Muʿtaq and ʿUtayq.[^i4.146]
 
-Among his daughters were Umm Farwah, whose mother was Hind bint Nufayl b. Bujayr and whom Abū Bakr married to al-Ashʿath b. Qays;[^i8.448] her full sister Quraybah, who married [[Qays b. Saʿd b. ʿUbādah]] and bore him no children;[^i8.287] and Umm ʿĀmir, also a full sister of Umm Farwah, who married ʿĀmir b. Abī Waqqāṣ and bore him a daughter.[^i8.425]
+Among his daughters were Umm Farwah, whose mother was Hind bint Nufayl b. Bujayr and whom Abū Bakr married to al-Ashʿath b. Qays;[^i8.448] her full sister Quraybah, who married [[Qays b. Saʿd b. ʿUbādah]] ﵁ and bore him no children;[^i8.287] and Umm ʿĀmir, also a full sister of Umm Farwah, who married ʿĀmir b. Abī Waqqāṣ and bore him a daughter.[^i8.425]
 
 ## In Makkah before the Conquest
 When Abū Bakr had been severely beaten for speaking out in the mosque, Abū Quḥāfah and [[Banū Taym]] kept speaking to him until he answered at the end of the day. His first question was about the Messenger of Allāh ﷺ, and they reviled and blamed him.[^s2.319] When Abū Bakr was freeing weak slaves, Abū Quḥāfah asked him why he did not instead free hardy men who would protect him and stand up for him. Abū Bakr answered that what he sought, he sought for Allāh.[^s2.362]
@@ -60,7 +60,7 @@ Abū Quḥāfah was in [[Makkah al-Mukarramah|Makkah]] when the Muslims told him
 
 ## Differences in the reports
 - **The daughter on Abū Qubays.** Al-Balādhurī names her Asmāʾ, [[al-Wāqidī]] Quraybah.[^s5.232] Al-Balādhurī also reports that one of the Muslims threw at Abū Quḥāfah and wounded his head, that the necklace of his daughter Asmāʾ was taken, and that Abū Bakr reached him and wiped the blood from his face.[^s5.233] Umm Farwah has also been mentioned as the one who lost her necklace; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thinks it was another sister, since the one in that account was the young one.[^i8.448]
-- **Who brought him.** In the reports of Asmāʾ bint Abī Bakr and [[Anas b. Mālik|Anas]], Abū Bakr brought him, in that of Anas carrying him until he set him down before the Prophet ﷺ.[^s5.233] In a report of [[Jābir b. ʿAbdillāh|Jābir]] with a chain graded good and strong, it was [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ who took him by the hand and brought him.[^s5.233]
+- **Who brought him.** In the reports of Asmāʾ bint Abī Bakr and [[Anas b. Mālik|Anas]] ﵁, Abū Bakr brought him, in that of Anas carrying him until he set him down before the Prophet ﷺ.[^s5.233] In a report of [[Jābir b. ʿAbdillāh|Jābir]] with a chain graded good and strong, it was [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ who took him by the hand and brought him.[^s5.233]
 - **The Prophet's words to Abū Bakr.** In the report of Anas he said: "Had you left the old man in his house, we would have come to him", as an honour to Abū Bakr.[^i4.375]
 - **Age and month of death.** He is said to have been ninety-seven when he died;[^i4.375] one manuscript of *al-Iṣābah* reads seventy-seven.[^i4.375m] Another account gives his age as ninety-four and places his death in Muḥarram, or, it is said, in Rajab.[^b9.644]
 

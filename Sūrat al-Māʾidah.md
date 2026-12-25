@@ -48,7 +48,7 @@ Sufyān, one of the transmitters, doubted whether the day was a Friday.[^bukh460
 
 ## The hand withheld (5:11)
 
-The verse telling the believers to remember Allāh's favour when a people resolved to stretch out their hands against them, and He withheld their hands, is tied to two events. During [[Ghazwat Dhī Amr]], [[Duʿthūr b. al-Ḥārith]] stood over the Prophet ﷺ with a drawn sword. The sword fell from his hand, he accepted Islam, and Allāh sent down the verse.[^s4.176] It is also related that it came down when the Jews of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] intended treachery against the Prophet ﷺ, and Allāh informed him, so that he rose and left.[^s4.319]
+The verse telling the believers to remember Allāh's favour when a people resolved to stretch out their hands against them, and He withheld their hands, is tied to two events. During [[Ghazwat Dhī Amr]], [[Duʿthūr b. al-Ḥārith]] ﵁ stood over the Prophet ﷺ with a drawn sword. The sword fell from his hand, he accepted Islam, and Allāh sent down the verse.[^s4.176] It is also related that it came down when the Jews of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] intended treachery against the Prophet ﷺ, and Allāh informed him, so that he rose and left.[^s4.319]
 
 ## The Christians of Najrān (5:17)
 
@@ -78,7 +78,7 @@ The time of the words "and Allāh will protect you from the people" is disputed.
 
 ## Al-Najāshī and his companions (5:82–83)
 
-Al-Zuhrī said of certain verses that he had always heard from their scholars that they came down about [[al-Najāshī (Aṣḥamah)|al-Najāshī]] and his companions. The report goes on to name verses 5:82–83, on the nearness in affection of those who say "we are Christians".[^s2.421]
+Al-Zuhrī said of certain verses that he had always heard from their scholars that they came down about [[al-Najāshī (Aṣḥamah)|al-Najāshī]] ﵁ and his companions. The report goes on to name verses 5:82–83, on the nearness in affection of those who say "we are Christians".[^s2.421]
 
 ## Oaths and lawful things (5:87–89)
 

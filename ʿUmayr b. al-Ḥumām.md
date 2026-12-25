@@ -26,7 +26,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:593–594, no. 
 
 ## Name and lineage
 
-He was ʿUmayr b. al-Ḥumām b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Salimah, al-Anṣārī al-Salamī.[^i4.593] In the brotherhood that the Prophet ﷺ made among his Companions, he was paired with [[ʿUbaydah b. al-Ḥārith]] b. al-Muṭṭalib.[^s3.366]
+He was ʿUmayr b. al-Ḥumām b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Salimah, al-Anṣārī al-Salamī.[^i4.593] In the brotherhood that the Prophet ﷺ made among his Companions, he was paired with [[ʿUbaydah b. al-Ḥārith]] b. al-Muṭṭalib ﵁.[^s3.366]
 
 ## Badr
 

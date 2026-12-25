@@ -42,13 +42,13 @@ He was Usāmah b. Zayd b. Ḥārithah b. Sharāḥīl b. ʿAbd al-ʿUzzā b. Zay
 
 A physiognomist (*qāʾif*), Mujazziz al-Mudlijī, saw Usāmah and Zayd lying under a cloak that covered their heads and left their feet showing, and said: "These feet are one from another." The Prophet ﷺ was glad and pleased at this and told [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ of it.[^bukh3731][^musl1459]
 
-Fāṭimah bint Qays ﵂, after her divorce and waiting period, told the Prophet ﷺ that [[Muʿāwiyah b. Abī Sufyān]] and Abū Jahm had proposed to her. He said that Abū Jahm never put his stick down from his shoulder and that Muʿāwiyah was poor, and told her to marry Usāmah. She disliked him, but when the Prophet ﷺ repeated it she married him, and Allāh put good in him and she was envied.[^musl1480] A son of his, Muḥammad, was once pointed out in the mosque to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, who bowed his head and said that had the Messenger of Allāh ﷺ seen him, he would have loved him.[^bukh3734]
+Fāṭimah bint Qays ﵂, after her divorce and waiting period, told the Prophet ﷺ that [[Muʿāwiyah b. Abī Sufyān]] ﵁ and Abū Jahm had proposed to her. He said that Abū Jahm never put his stick down from his shoulder and that Muʿāwiyah was poor, and told her to marry Usāmah. She disliked him, but when the Prophet ﷺ repeated it she married him, and Allāh put good in him and she was envied.[^musl1480] A son of his, Muḥammad, was once pointed out in the mosque to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, who bowed his head and said that had the Messenger of Allāh ﷺ seen him, he would have loved him.[^bukh3734]
 
 ## The Prophet's ﷺ love for him
 
 The Prophet ﷺ used to take Usāmah and [[al-Ḥasan b. ʿAlī|al-Ḥasan]] and say: «اللهم أحبهما، فإني أحبهما» ("O Allāh, love them, for I love them").[^bukh3735] ʿĀʾishah ﵂ heard him say: "Whoever loves Allāh and His Messenger, let him love Usāmah b. Zayd."[^s11.342]
 
-When [[Quraysh]] were troubled over a woman of [[Banū Makhzūm]] who had stolen, no one dared to speak to the Prophet ﷺ about her, and they said that only Usāmah, his beloved, would dare. Usāmah spoke to him. The Prophet ﷺ replied that the Children of Israel used to let a noble thief be and cut off the hand of a weak one, and that had it been [[Fāṭimah al-Zahrāʾ|Fāṭimah]], he would have cut off her hand.[^bukh3732][^bukh3733]
+When [[Quraysh]] were troubled over a woman of [[Banū Makhzūm]] who had stolen, no one dared to speak to the Prophet ﷺ about her, and they said that only Usāmah, his beloved, would dare. Usāmah spoke to him. The Prophet ﷺ replied that the Children of Israel used to let a noble thief be and cut off the hand of a weak one, and that had it been [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, he would have cut off her hand.[^bukh3732][^bukh3733]
 
 During the [[Ḥādithat al-Ifk|slander]] against ʿĀʾishah ﵂, when revelation was delayed, the Prophet ﷺ called [[ʿAlī b. Abī Ṭālib]] and Usāmah ﵄ to consult them about parting from her. Usāmah spoke of what he knew of her innocence: "Your wife — and we know nothing but good."[^bukh4141]
 
@@ -58,7 +58,7 @@ In the days of [[Ghazwat Badr al-Kubrā|Badr]] the Prophet ﷺ left [[ʿUthmān 
 
 ## Expeditions
 
-In Ṣafar of 8 AH the Prophet ﷺ sent Ghālib b. ʿAbdillāh with two hundred men, Usāmah among them, to where the companions of [[Bashīr b. Saʿd]] had been struck.[^s6.140]
+In Ṣafar of 8 AH the Prophet ﷺ sent Ghālib b. ʿAbdillāh with two hundred men, Usāmah among them, to where the companions of [[Bashīr b. Saʿd]] ﵁ had been struck.[^s6.140]
 
 Usāmah related that the Prophet ﷺ sent them to al-Ḥuraqah of Juhaynah. They attacked in the morning and routed the people. Usāmah and a man of the Anṣār overtook one of them, who said "There is no god but Allāh"; the Anṣārī held back, but Usāmah stabbed him with his spear and killed him. When the news reached the Prophet ﷺ, he asked: "O Usāmah, did you kill him after he had said 'There is no god but Allāh'?" Usāmah answered that the man had only been seeking protection, and the Prophet ﷺ kept repeating the question until Usāmah wished that he had not become a Muslim before that day.[^bukh4269][^musl96] In another report the Prophet ﷺ said: "Did you not split open his heart, so as to know whether it had said it or not?"[^musl96] Usāmah said that he would not fight anyone who testified that there is no god but Allāh.[^s6.192] According to al-Suddī, Usāmah killed the man for the sake of his camel and his small flock, and Allāh sent down concerning this the words of [[Sūrat al-Nisāʾ]]: "seeking the goods of the life of this world" [4:94].[^s6.192][^s6.193]
 
@@ -80,7 +80,7 @@ Some criticised his appointment; [[ʿAyyāsh b. Abī Rabīʿah]] ﵁, the most o
 
 Usāmah came in from his camp at [[al-Jurf]] while the Prophet ﷺ was gravely ill, bent over him and kissed him. The Prophet ﷺ did not speak, but began raising his hands to the sky and placing them on Usāmah, as though praying for him.[^s6.249][^s12.239] On Monday the Prophet ﷺ had recovered and told him to set out with the blessing of Allāh. Usāmah was about to mount when a messenger from his mother told him that the Prophet ﷺ was dying, and he came back to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.249]
 
-At the washing of the Prophet's ﷺ body, Usāmah was among those who poured the water.[^s12.323] According to al-Shaʿbī, ʿAlī, al-Faḍl and Usāmah ﵃ entered the grave; al-Shaʿbī also had it from Marḥab, or Ibn Abī Marḥab, that they brought [[ʿAbd al-Raḥmān b. ʿAwf]] into it with them.[^s12.336] Ibn ʿAbbās named five men, Usāmah not among them.[^s12.336]
+At the washing of the Prophet's ﷺ body, Usāmah was among those who poured the water.[^s12.323] According to al-Shaʿbī, ʿAlī, al-Faḍl and Usāmah ﵃ entered the grave; al-Shaʿbī also had it from Marḥab, or Ibn Abī Marḥab, that they brought [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ into it with them.[^s12.336] Ibn ʿAbbās named five men, Usāmah not among them.[^s12.336]
 
 ## After the Prophet ﷺ
 

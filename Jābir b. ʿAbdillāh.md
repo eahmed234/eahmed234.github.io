@@ -94,7 +94,7 @@ In the year of the Conquest Jābir also heard the Prophet ﷺ say in Makkah that
 
 ### Ḥunayn
 
-In an account given from Jābir and from [[Anas b. Mālik]], the Muslims went down into the valley of [[Ḥunayn]] in the dimness of dawn, where the enemy had got there ahead of them and lay ready in its paths and narrow places; squadrons of archers fell on them as one man. Jābir said that the Messenger of Allāh ﷺ drew off to the right and called the people to him: "I am the Messenger of Allāh, I am Muḥammad b. ʿAbdillāh."[^s5.318]
+In an account given from Jābir and from [[Anas b. Mālik]] ﵁, the Muslims went down into the valley of [[Ḥunayn]] in the dimness of dawn, where the enemy had got there ahead of them and lay ready in its paths and narrow places; squadrons of archers fell on them as one man. Jābir said that the Messenger of Allāh ﷺ drew off to the right and called the people to him: "I am the Messenger of Allāh, I am Muḥammad b. ʿAbdillāh."[^s5.318]
 
 ### Sayf al-Baḥr, Tabūk and the Farewell Pilgrimage
 

@@ -44,7 +44,7 @@ He was tormented for his faith[^i3.482] until he did not know what he was saying
 
 While the Prophet ﷺ and Abū Bakr were in the cave, ʿĀmir grazed a flock of milch animals near them.[^bukh3905] He brought it to them after an hour of the night had passed, so that they had fresh milk, and called to the flock in the darkness before dawn; he did this on each of the three nights.[^bukh3905] None of the herdsmen noticed him.[^bukh4093]
 
-When they set out, ʿĀmir went with them and the guide, who took them by the coast road.[^bukh3905] The two took turns with him in riding until they reached al-Madīnah;[^bukh4093] in another report he rode behind Abū Bakr.[^b8.343] On the way, when [[Surāqah b. Mālik b. Juʿshum|Surāqah b. Mālik]] ﵁ overtook them and asked for a document of safety, the Prophet ﷺ ordered ʿĀmir to write it, and he wrote it on a piece of leather.[^bukh3906] ʿĀmir was also with the party when it passed the tent of [[Umm Maʿbad]] al-Khuzāʿiyyah,[^s3.244] where the Prophet ﷺ gave him milk to drink.[^s3.247] He is counted among those who wrote for the Prophet ﷺ.[^b8.342]
+When they set out, ʿĀmir went with them and the guide, who took them by the coast road.[^bukh3905] The two took turns with him in riding until they reached al-Madīnah;[^bukh4093] in another report he rode behind Abū Bakr.[^b8.343] On the way, when [[Surāqah b. Mālik b. Juʿshum|Surāqah b. Mālik]] ﵁ overtook them and asked for a document of safety, the Prophet ﷺ ordered ʿĀmir to write it, and he wrote it on a piece of leather.[^bukh3906] ʿĀmir was also with the party when it passed the tent of [[Umm Maʿbad]] al-Khuzāʿiyyah ﵂,[^s3.244] where the Prophet ﷺ gave him milk to drink.[^s3.247] He is counted among those who wrote for the Prophet ﷺ.[^b8.342]
 
 ## In al-Madīnah
 

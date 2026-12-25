@@ -36,7 +36,7 @@ Al-Zubayr b. [[ʿAbd al-Muṭṭalib]] was a paternal uncle of the Prophet ﷺ a
 
 ## Lineage and name
 
-His mother was Fāṭimah bint ʿAmr b. ʿĀbid b. ʿImrān b. Makhzūm. She was also the mother of [[ʿAbdullāh b. ʿAbd al-Muṭṭalib|ʿAbdullāh]], the father of the Prophet ﷺ, of [[Abū Ṭālib]], and of ʿAbd al-Kaʿbah, ʿĀtikah, Barrah and al-Bayḍāʾ.[^s11.87] Al-Zubayr was older than ʿAbdullāh and Abū Ṭālib. His *kunyah* was Abū al-Ḥārith.[^s11.82] It is also given as Abū al-Ṭāhir: his sister Ṣafiyyah used to call her son [[al-Zubayr b. al-ʿAwwām]] by that *kunyah*, after her brother.[^i2.457]
+His mother was Fāṭimah bint ʿAmr b. ʿĀbid b. ʿImrān b. Makhzūm. She was also the mother of [[ʿAbdullāh b. ʿAbd al-Muṭṭalib|ʿAbdullāh]], the father of the Prophet ﷺ, of [[Abū Ṭālib]], and of ʿAbd al-Kaʿbah, ʿĀtikah, Barrah and al-Bayḍāʾ.[^s11.87] Al-Zubayr was older than ʿAbdullāh and Abū Ṭālib. His *kunyah* was Abū al-Ḥārith.[^s11.82] It is also given as Abū al-Ṭāhir: his sister Ṣafiyyah used to call her son [[al-Zubayr b. al-ʿAwwām]] ﵁ by that *kunyah*, after her brother.[^i2.457]
 
 ## Journey to Yemen with the Prophet ﷺ
 
@@ -54,7 +54,7 @@ Al-Zubayr had a son and two daughters. The son, ʿAbdullāh, whose mother was ʿ
 
 ʿAbdullāh was killed at Ajnādayn during the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. He had killed a Roman patrician in single combat and fought another, and he was found slain among Romans whom he had killed. He left no issue.[^s11.140]
 
-Of the daughters, [[Ḍubāʿah bint al-Zubayr|Ḍubāʿah]] ﵂ was married to [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]] ﵁,[^s11.140] the Prophet ﷺ having given her to him in marriage.[^i6.160] Umm al-Ḥakam was married to [[Rabīʿah b. al-Ḥārith]].[^s11.140]
+Of the daughters, [[Ḍubāʿah bint al-Zubayr|Ḍubāʿah]] ﵂ was married to [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]] ﵁,[^s11.140] the Prophet ﷺ having given her to him in marriage.[^i6.160] Umm al-Ḥakam was married to [[Rabīʿah b. al-Ḥārith]] ﵁.[^s11.140]
 
 ## Vocalisation of the name
 

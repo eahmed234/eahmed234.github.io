@@ -39,7 +39,7 @@ When Quraysh marched out for [[Ghazwat Uḥud|Uḥud]], ʿAmr came with a group 
 
 ## At al-Ḥudaybiyah
 
-When the Prophet ﷺ had settled at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] came to him with men of Khuzāʿah, ʿAmr among them.[^s5.43] ʿAmr and [[Busr b. Sufyān al-Khuzāʿī|Busr b. Sufyān]], also of Khuzāʿah, made him a gift of sheep and a camel for slaughter. ʿAmr also gave camels to his friend [[Saʿd b. ʿUbādah]] ﵁, who brought them to the Prophet ﷺ. The Prophet ﷺ asked Allāh to bless ʿAmr, had the camels slaughtered and shared among his Companions along with the sheep, and ordered clothing for the one who had brought the gift.[^s5.42]
+When the Prophet ﷺ had settled at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] came to him with men of Khuzāʿah, ʿAmr among them.[^s5.43] ʿAmr and [[Busr b. Sufyān al-Khuzāʿī|Busr b. Sufyān]] ﵁, also of Khuzāʿah, made him a gift of sheep and a camel for slaughter. ʿAmr also gave camels to his friend [[Saʿd b. ʿUbādah]] ﵁, who brought them to the Prophet ﷺ. The Prophet ﷺ asked Allāh to bless ʿAmr, had the camels slaughtered and shared among his Companions along with the sheep, and ordered clothing for the one who had brought the gift.[^s5.42]
 
 ## The attack at al-Watīr
 

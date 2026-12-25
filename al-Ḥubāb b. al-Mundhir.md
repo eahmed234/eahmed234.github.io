@@ -57,7 +57,7 @@ At [[Ghazwat Tabūk|Tabūk]] the *rāyah* of al-Khazraj was given to [[Abū Duj�
 
 ## The Saqīfah
 
-When the Prophet ﷺ died, the Anṣār gathered to Saʿd b. ʿUbādah at the Saqīfah of [[Banū Sāʿidah]] and said, "A commander from us and a commander from you." [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who had gone to them, said, "We are the commanders and you are the viziers." Al-Ḥubāb refused: "No, by Allāh, we will not: a commander from us and a commander from you." Abū Bakr repeated his answer and called on them to pledge allegiance to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] or [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], but ʿUmar ﵁ pledged allegiance to Abū Bakr, followed by the people.[^bukh3668]
+When the Prophet ﷺ died, the Anṣār gathered to Saʿd b. ʿUbādah at the Saqīfah of [[Banū Sāʿidah]] and said, "A commander from us and a commander from you." [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who had gone to them, said, "We are the commanders and you are the viziers." Al-Ḥubāb refused: "No, by Allāh, we will not: a commander from us and a commander from you." Abū Bakr repeated his answer and called on them to pledge allegiance to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] or [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁, but ʿUmar ﵁ pledged allegiance to Abū Bakr, followed by the people.[^bukh3668]
 
 Al-Ḥubāb was also the man who said that day, "I am its much-rubbed little rubbing-post and its propped little palm".[^i2.9][^b8.85] By the first he meant that people sought a cure in his counsel, as mangy camels find relief by rubbing against a post. The second is the image of a fine palm propped with stone or wood lest it fall under its load; it is also said that the propping meant honouring.[^i2.9n]
 

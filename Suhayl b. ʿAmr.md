@@ -83,7 +83,7 @@ Suhayl asked for a document to be written. He objected to "al-Raḥmān", which 
 
 While this was going on, Abū Jandal arrived hobbling in his fetters and threw himself among the Muslims.[^bukh2731] His father had bound him in iron and imprisoned him, and on seeing him struck his face with a thorn branch.[^s5.55] Suhayl declared that he would then make no settlement at all, and when the Prophet ﷺ asked him to let him have Abū Jandal, he refused. Mikraz said they had granted him.[^bukh2731] Mikraz and Ḥuwayṭib took Abū Jandal into a tent and protected him, and his father left off him.[^s5.55] ʿAbdullāh b. Suhayl was among the witnesses to the document.[^s5.56]
 
-When the camel of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], which the Prophet ﷺ had brought for sacrifice, strayed to Makkah, some there refused to give it up until Suhayl ordered them to hand it over.[^s5.57] Abū Jandal later escaped and joined [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] on the coast.[^bukh2731] When Suhayl heard that Abū Baṣīr had killed a man of Banū ʿĀmir, it weighed heavily on him.[^s5.62]
+When the camel of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], which the Prophet ﷺ had brought for sacrifice, strayed to Makkah, some there refused to give it up until Suhayl ordered them to hand it over.[^s5.57] Abū Jandal later escaped and joined [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁ on the coast.[^bukh2731] When Suhayl heard that Abū Baṣīr had killed a man of Banū ʿĀmir, it weighed heavily on him.[^s5.62]
 
 ## ʿUmrat al-Qaḍāʾ
 

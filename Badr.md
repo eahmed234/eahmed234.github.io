@@ -33,7 +33,7 @@ It is said that the place was named after a man called Badr: Badr b. Makhlah b. 
 
 ## Badr al-Ūlā
 
-[[Kurz b. Jābir al-Fihrī]] raided the grazing herds of Madīnah, and the Prophet ﷺ pursued him as far as [[Ghazwat Safawān|Safawān]], a valley on the side of Badr. He did not overtake him and returned without any fighting. This expedition is known as the first Badr.[^s4.16]
+[[Kurz b. Jābir al-Fihrī]] ﵁ raided the grazing herds of Madīnah, and the Prophet ﷺ pursued him as far as [[Ghazwat Safawān|Safawān]], a valley on the side of Badr. He did not overtake him and returned without any fighting. This expedition is known as the first Badr.[^s4.16]
 
 ## The great battle
 

@@ -52,7 +52,7 @@ Abū Bakr used to maintain Misṭaḥ, who was his relative and poor, and he now
 
 ## Those who spoke of it
 
-Those who spoke of the slander were Misṭaḥ, [[Ḥassān b. Thābit]], Ḥamnah bint Jaḥsh and the hypocrite ʿAbdullāh b. Ubayy, who drew the talk out and gathered it.[^musl2770] ʿUrwah knew the names of no others, though there was a group of them.[^bukh4141] According to ʿĀʾishah, the one who took the greater part of it was Ibn Ubayy, together with Ḥamnah.[^bukh4757] Al-Zuhrī, asked by al-Walīd b. ʿAbd al-Malik whether ʿAlī was among the slanderers, said that he was not.[^bukh4142] It is also reported from ʿĀʾishah that the Prophet ﷺ flogged those who had slandered her, Misṭaḥ among them.[^i6.74]
+Those who spoke of the slander were Misṭaḥ, [[Ḥassān b. Thābit]] ﵁, Ḥamnah bint Jaḥsh and the hypocrite ʿAbdullāh b. Ubayy, who drew the talk out and gathered it.[^musl2770] ʿUrwah knew the names of no others, though there was a group of them.[^bukh4141] According to ʿĀʾishah, the one who took the greater part of it was Ibn Ubayy, together with Ḥamnah.[^bukh4757] Al-Zuhrī, asked by al-Walīd b. ʿAbd al-Malik whether ʿAlī was among the slanderers, said that he was not.[^bukh4142] It is also reported from ʿĀʾishah that the Prophet ﷺ flogged those who had slandered her, Misṭaḥ among them.[^i6.74]
 
 Ṣafwān, on hearing what was said, declared that he had never uncovered any woman. He was later killed as a martyr in the way of Allāh.[^musl2770] He also lay in wait for Ḥassān and struck him with his sword. Ḥassān sought redress from the Prophet ﷺ, who asked him to forgo the blow. When he did, the Prophet ﷺ compensated him with a walled palm grove and a Coptic slave girl named Sīrīn, who bore him his son ʿAbd al-Raḥmān.[^i8.197][^i8.198]
 

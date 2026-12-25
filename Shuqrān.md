@@ -43,9 +43,9 @@ At [[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]] the Prophet ﷺ put him in ch
 
 ## The Prophet's ﷺ illness and burial
 
-According to one report, when the Prophet ﷺ in his final illness was taken round his wives' houses, he was carried in a cloth whose four corners were held by four of his freedmen: Abū Muwayhibah, Shuqrān, Thawbān and [[Abū Rāfiʿ]].[^s12.237]
+According to one report, when the Prophet ﷺ in his final illness was taken round his wives' houses, he was carried in a cloth whose four corners were held by four of his freedmen: Abū Muwayhibah, Shuqrān, Thawbān and [[Abū Rāfiʿ]] ﵁.[^s12.237]
 
-After the Prophet's ﷺ death Shuqrān was among those present at the washing and the burial.[^i3.284] In one report the Prophet ﷺ was washed by [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[al-Faḍl b. al-ʿAbbās|al-Faḍl]], [[Usāmah b. Zayd]] and Shuqrān, with [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]], Usāmah and Shuqrān pouring the water.[^s12.323] In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, Usāmah and Ṣāliḥ, the Prophet's ﷺ freedman, poured the water.[^s12.324]
+After the Prophet's ﷺ death Shuqrān was among those present at the washing and the burial.[^i3.284] In one report the Prophet ﷺ was washed by [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[al-Faḍl b. al-ʿAbbās|al-Faḍl]] ﵁, [[Usāmah b. Zayd]] ﵁ and Shuqrān, with [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, Usāmah and Shuqrān pouring the water.[^s12.323] In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, Usāmah and Ṣāliḥ, the Prophet's ﷺ freedman, poured the water.[^s12.324]
 
 Shuqrān went down into the grave.[^s12.334] He took a red *qaṭīfah*, a cloak with a nap, which the Prophet ﷺ used to wear, and buried it there, saying: "By Allāh, no one will ever wear it after you."[^s12.334][^s12.337] He later said: "By Allāh, I threw the *qaṭīfah* beneath the Messenger of Allāh ﷺ in the grave."[^s12.335] That a red *qaṭīfah* was placed in the grave is also in *Ṣaḥīḥ Muslim*.[^musl967] According to Abū ʿUmar, however, it was taken out before the earth was heaped over the grave.[^s12.337]
 
@@ -57,7 +57,7 @@ He lived in [[al-Madīnah al-Munawwarah|al-Madīnah]], and it is said that he ha
 
 ## Who went down into the grave
 
-Ibn ʿAbbās names five: ʿAlī, al-Faḍl, [[Qutham b. al-ʿAbbās|Qutham]], Shuqrān and [[Aws b. Khawlī]].[^s12.336] ʿAlī b. al-Ḥusayn is reported to have named the same five,[^i1.300] and also, in another narration, al-ʿAbbās, al-Faḍl, Shuqrān and Aws.[^i3.284] A report from ʿAlī ﵁ with a chain graded sound says that four interred him: ʿAlī, al-ʿAbbās, al-Faḍl and Ṣāliḥ, the Prophet's ﷺ freedman;[^s12.336] Ibn Shihāb names the same four.[^s12.337] Al-Shaʿbī names ʿAlī, al-Faḍl and Usāmah, and adds that Marḥab, or Ibn Abī Marḥab, told him that they brought ʿAbd al-Raḥmān b. ʿAwf into the grave with them.[^s12.336]
+Ibn ʿAbbās names five: ʿAlī, al-Faḍl, [[Qutham b. al-ʿAbbās|Qutham]] ﵁, Shuqrān and [[Aws b. Khawlī]] ﵁.[^s12.336] ʿAlī b. al-Ḥusayn is reported to have named the same five,[^i1.300] and also, in another narration, al-ʿAbbās, al-Faḍl, Shuqrān and Aws.[^i3.284] A report from ʿAlī ﵁ with a chain graded sound says that four interred him: ʿAlī, al-ʿAbbās, al-Faḍl and Ṣāliḥ, the Prophet's ﷺ freedman;[^s12.336] Ibn Shihāb names the same four.[^s12.337] Al-Shaʿbī names ʿAlī, al-Faḍl and Usāmah, and adds that Marḥab, or Ibn Abī Marḥab, told him that they brought ʿAbd al-Raḥmān b. ʿAwf into the grave with them.[^s12.336]
 
 ## References
 

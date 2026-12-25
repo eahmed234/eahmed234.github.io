@@ -75,13 +75,13 @@ Jubayr was the most learned man of Quraysh in the genealogy of Quraysh and of th
 
 ## After the Prophet ﷺ
 
-In the year 21,[^b10.111] the people of al-Kūfah complained of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, who asked ʿUmar to relieve him. ʿUmar removed him and appointed Jubayr, ordering him to tell no one. [[al-Mughīrah b. Shuʿbah|Al-Mughīrah b. Shuʿbah]] sent his wife to offer Jubayr's wife provisions for a journey. When she accepted, al-Mughīrah went to ʿUmar and wished him blessing on the man he had put in charge of al-Kūfah. ʿUmar then removed Jubayr and appointed al-Mughīrah.[^b10.127]
+In the year 21,[^b10.111] the people of al-Kūfah complained of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, who asked ʿUmar to relieve him. ʿUmar removed him and appointed Jubayr, ordering him to tell no one. [[al-Mughīrah b. Shuʿbah|Al-Mughīrah b. Shuʿbah]] ﵁ sent his wife to offer Jubayr's wife provisions for a journey. When she accepted, al-Mughīrah went to ʿUmar and wished him blessing on the man he had put in charge of al-Kūfah. ʿUmar then removed Jubayr and appointed al-Mughīrah.[^b10.127]
 
-Jubayr was among the few Companions who carried out the body of ʿUthmān.[^b10.325] He prayed over him, and ʿUthmān was buried by night in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.283] It is also said that the prayer was led by [[al-Zubayr b. al-ʿAwwām]], Ḥakīm b. Ḥizām, Marwān b. al-Ḥakam or al-Miswar b. Makhramah,[^b10.325] or that no prayer was said over him.[^s11.283]
+Jubayr was among the few Companions who carried out the body of ʿUthmān.[^b10.325] He prayed over him, and ʿUthmān was buried by night in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.283] It is also said that the prayer was led by [[al-Zubayr b. al-ʿAwwām]] ﵁, Ḥakīm b. Ḥizām, Marwān b. al-Ḥakam or al-Miswar b. Makhramah,[^b10.325] or that no prayer was said over him.[^s11.283]
 
 ## Death
 
-Jubayr died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], in the year 57, 58 or 59.[^i1.571]
+Jubayr died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, in the year 57, 58 or 59.[^i1.571]
 
 ## References
 

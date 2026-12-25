@@ -56,7 +56,7 @@ primary_source: "*al-Iṣābah*, no. 4835 (4:144–150); *Subul al-Hudā*, 11:25
 
 ## Name, lineage and appearance
 
-He was ʿAbdullāh b. ʿUthmān b. ʿĀmir b. ʿAmr b. Kaʿb b. Saʿd b. Taym b. Murrah b. Kaʿb b. Luʾayy, of the clan of [[Banū Taym|Taym]] in [[Quraysh]]. His father was [[Abū Quḥāfah]]. His mother, Umm al-Khayr Salmā bint Ṣakhr b. ʿĀmir, was the daughter of his father's paternal uncle.[^nasab][^i4.145]
+He was ʿAbdullāh b. ʿUthmān b. ʿĀmir b. ʿAmr b. Kaʿb b. Saʿd b. Taym b. Murrah b. Kaʿb b. Luʾayy, of the clan of [[Banū Taym|Taym]] in [[Quraysh]]. His father was [[Abū Quḥāfah]] ﵁. His mother, Umm al-Khayr Salmā bint Ṣakhr b. ʿĀmir, was the daughter of his father's paternal uncle.[^nasab][^i4.145]
 
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that the name his family gave him was ʿAbdullāh, but that the name ʿAtīq prevailed over it.[^i4.146] He was thin and fair, of good stature, stooped, with a sparse beard on his cheeks, a lean face, deep-set eyes and a prominent forehead. His waist-wrapper would not stay up on his loins,[^s11.251] and he dyed with henna and *katam*.[^i4.146]
 
@@ -64,7 +64,7 @@ He was ʿAbdullāh b. ʿUthmān b. ʿĀmir b. ʿAmr b. Kaʿb b. Saʿd b. Taym b.
 
 Abū Bakr was born two years and six months after the Year of the Elephant. ʿĀʾishah ﵂ recalled the Prophet ﷺ and her father speaking of their births in her presence, and the Prophet ﷺ was the elder.[^i4.145] He was born at [[Minā]], grew up in Makkah and left it only to trade. A man of great wealth, generous to his people, he was one of the chiefs of Quraysh, among those they consulted, and well loved by them.[^s11.251] People sought him out for his knowledge, experience and good company, and he was deeply learned in the genealogies of the Arabs.[^i4.147] Blood-money that he undertook to bear was brought to him, and when he asked Quraysh to help with it they honoured his pledge.[^i4.149]
 
-ʿĀʾishah ﵂ said that he composed no poetry, before Islam or after it, and that he and [[ʿUthmān b. ʿAffān|ʿUthmān]] had given up wine before Islam.[^s11.251]
+ʿĀʾishah ﵂ said that he composed no poetry, before Islam or after it, and that he and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ had given up wine before Islam.[^s11.251]
 
 ## In Makkah
 
@@ -72,7 +72,7 @@ Abū Bakr was born two years and six months after the Year of the Elephant. ʿĀ
 
 The Prophet ﷺ called him to worship Allāh alone and recited the Qurʾān to him, and he accepted without refusing or objecting. It reached [[Ibn Isḥāq]] that the Prophet ﷺ said that everyone he had called to Islam had shown some hesitation except Abū Bakr.[^s2.302] He declared his Islam openly and began calling those he trusted. [[ʿUthmān b. ʿAffān]], [[al-Zubayr b. al-ʿAwwām]], [[ʿAbd al-Raḥmān b. ʿAwf]], [[Saʿd b. Abī Waqqāṣ]] and [[Ṭalḥah b. ʿUbaydillāh]] ﵃ became Muslims at his hands.[^i4.147][^s2.305] Nawfal b. Khuwaylid seized Abū Bakr and Ṭalḥah and tied them with one rope, and Banū Taym did not protect them; the two were therefore called *al-qarīnayn*, "the two bound together".[^s2.305] [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ saw the Messenger of Allāh ﷺ at a time when there were with him only five slaves, two women and Abū Bakr.[^bukh3857]
 
-He had forty thousand dirhams when he became Muslim.[^i4.147] From them he freed slaves and supported the Muslims until he reached [[al-Madīnah al-Munawwarah|Madīnah]] with five thousand.[^i4.148] He freed seven people who were being tortured for Allāh: [[Bilāl b. Rabāḥ|Bilāl]], [[ʿĀmir b. Fuhayrah]], Zinnīrah, [[al-Nahdiyyah]] and her daughter, a slave-girl of Banū al-Muʾammal, and Umm ʿUbays.[^i4.147]
+He had forty thousand dirhams when he became Muslim.[^i4.147] From them he freed slaves and supported the Muslims until he reached [[al-Madīnah al-Munawwarah|Madīnah]] with five thousand.[^i4.148] He freed seven people who were being tortured for Allāh: [[Bilāl b. Rabāḥ|Bilāl]] ﵁, [[ʿĀmir b. Fuhayrah]] ﵁, Zinnīrah, [[al-Nahdiyyah]] ﵂ and her daughter, a slave-girl of Banū al-Muʾammal, and Umm ʿUbays.[^i4.147]
 
 ### Persecution
 
@@ -115,13 +115,13 @@ On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he advised going on a
 
 At [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ sent him with the banner; he fought hard and returned without a conquest.[^s5.124] At the [[Fatḥ Makkah|conquest of Makkah]] he led his white-haired father to the Prophet ﷺ, who asked why he had not left the old man at home, to be visited there. The Prophet ﷺ passed his hand over Abū Quḥāfah's chest and invited him to Islam, and he accepted.[^s5.233] In a report from Jābir with a chain graded as good and strong, it was ʿUmar who took Abū Quḥāfah by the hand and brought him to the Prophet ﷺ.[^s5.233]
 
-At [[Ghazwat Ḥunayn|Ḥunayn]] he is named among the Muhājirūn who stood firm with the Prophet ﷺ.[^s5.329] After the battle a man who held the spoils of an enemy killed by [[Abū Qatādah al-Anṣārī|Abū Qatādah]] asked that Abū Qatādah be given something else in satisfaction. Abū Bakr objected that the Prophet ﷺ would not take the spoils from a lion of Allāh who fought for Allāh and His Messenger and give them to the man.[^bukh4321][^musl1751]
+At [[Ghazwat Ḥunayn|Ḥunayn]] he is named among the Muhājirūn who stood firm with the Prophet ﷺ.[^s5.329] After the battle a man who held the spoils of an enemy killed by [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ asked that Abū Qatādah be given something else in satisfaction. Abū Bakr objected that the Prophet ﷺ would not take the spoils from a lion of Allāh who fought for Allāh and His Messenger and give them to the man.[^bukh4321][^musl1751]
 
 It reached [[Ibn Isḥāq]] that during the siege of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] the Prophet ﷺ told Abū Bakr of a dream in which a cock pecked at a bowl of butter given to him and spilled what was in it. Abū Bakr said that he did not think the Prophet ﷺ would get what he wanted from its people this time, and the Prophet ﷺ said that he did not think so either.[^s5.387]
 
 For [[Ghazwat Tabūk|Tabūk]] he was the first to bring a contribution, all his wealth of four thousand dirhams,[^s5.435] and the Prophet ﷺ gave him his greatest banner.[^s5.443]
 
-He also commanded a raid on Fazārah, on which the Prophet ﷺ put him over [[Salamah b. al-Akwaʿ]] and others; the expedition to Wādī al-Qurā against them is also ascribed to Zayd b. Ḥārithah.[^s6.92] He led an expedition against Banū Kilāb in Najd in Shaʿbān of 7 AH.[^s6.131] He and ʿUmar were among the first Muhājirūn who went under [[Abū ʿUbaydah b. al-Jarrāḥ]] to reinforce [[ʿAmr b. al-ʿĀṣ]] in the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]].[^i3.477]
+He also commanded a raid on Fazārah, on which the Prophet ﷺ put him over [[Salamah b. al-Akwaʿ]] ﵁ and others; the expedition to Wādī al-Qurā against them is also ascribed to Zayd b. Ḥārithah.[^s6.92] He led an expedition against Banū Kilāb in Najd in Shaʿbān of 7 AH.[^s6.131] He and ʿUmar were among the first Muhājirūn who went under [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ to reinforce [[ʿAmr b. al-ʿĀṣ]] in the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]].[^i3.477]
 
 ## The pilgrimage of the year nine
 
@@ -142,7 +142,7 @@ In the Prophet's ﷺ time the Companions ranked Abū Bakr best, then ʿUmar, the
 
 When Uḥud shook beneath the Prophet ﷺ, Abū Bakr, ʿUmar and ʿUthmān, he told it to be still, for on it were a prophet, a *ṣiddīq* and two martyrs.[^bukh3675] Other reports have it that Abū Bakr would be the first of the community to enter Paradise,[^s11.256] and, with a chain graded as free of harm, that all people would be called to account except him.[^s11.256b] A woman who asked the Prophet ﷺ what she should do if she came back and did not find him was told to go to Abū Bakr.[^musl2386]
 
-He was called *al-Awwāh* for his compassion and mercy.[^s11.258] He once learned that food brought by his slave had been earned by a charm performed in the Jāhiliyyah, and drank water and vomited until he had brought it up, saying that he had heard the Messenger of Allāh ﷺ say that the Fire was most fitting for a body grown from unlawful gain.[^s11.258] He was also among the most skilled at interpreting dreams.[^s5.98] He narrated from the Prophet ﷺ, and ʿUmar, ʿUthmān, ʿAlī, ʿAbd al-Raḥmān b. ʿAwf, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] and others narrated from him.[^i4.145]
+He was called *al-Awwāh* for his compassion and mercy.[^s11.258] He once learned that food brought by his slave had been earned by a charm performed in the Jāhiliyyah, and drank water and vomited until he had brought it up, saying that he had heard the Messenger of Allāh ﷺ say that the Fire was most fitting for a body grown from unlawful gain.[^s11.258] He was also among the most skilled at interpreting dreams.[^s5.98] He narrated from the Prophet ﷺ, and ʿUmar, ʿUthmān, ʿAlī, ʿAbd al-Raḥmān b. ʿAwf, [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁, [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ and others narrated from him.[^i4.145]
 
 It is reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that the verse "My Lord, enable me to give thanks for Your favour" (al-Aḥqāf 46:15) came down about him, as did the end of Sūrat al-Layl from "As for him who gives and fears" (92:5).[^s11.257]
 
@@ -176,7 +176,7 @@ When death came to Abū Bakr he made his testament to ʿUmar.[^s11.262] A client
 
 ## Family
 
-Before Islam he married Qutaylah bint ʿAbd al-ʿUzzā, who bore him ʿAbdullāh and Asmāʾ, and Umm Rūmān bint ʿĀmir, who bore him [[ʿAbd al-Raḥmān b. Abī Bakr|ʿAbd al-Raḥmān]] and ʿĀʾishah. In Islam he married [[Asmāʾ bint ʿUmays]], the widow of [[Jaʿfar b. Abī Ṭālib]], who bore him Muḥammad, and Ḥabībah bint Khārijah b. Zayd, whose daughter Umm Kulthūm was born after his death.[^s11.251] His father accepted Islam,[^i4.145] and according to one report so did both his parents, his siblings and all his children.[^s11.257]
+Before Islam he married Qutaylah bint ʿAbd al-ʿUzzā, who bore him ʿAbdullāh and Asmāʾ, and Umm Rūmān bint ʿĀmir, who bore him [[ʿAbd al-Raḥmān b. Abī Bakr|ʿAbd al-Raḥmān]] ﵁ and ʿĀʾishah. In Islam he married [[Asmāʾ bint ʿUmays]], the widow of [[Jaʿfar b. Abī Ṭālib]] ﵁, who bore him Muḥammad, and Ḥabībah bint Khārijah b. Zayd, whose daughter Umm Kulthūm was born after his death.[^s11.251] His father accepted Islam,[^i4.145] and according to one report so did both his parents, his siblings and all his children.[^s11.257]
 
 When the Prophet ﷺ asked for [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ in marriage through an intermediary, Abū Bakr asked whether she was lawful for him, being his brother's daughter. The Prophet ﷺ replied that Abū Bakr was his brother in Islam and that his daughter was lawful for him.[^i8.232] His son ʿAbdullāh was struck by an arrow at [[al-Ṭāʾif]] and remained wounded until he died in Madīnah after the Prophet ﷺ.[^s5.389]
 
@@ -192,7 +192,7 @@ He told ʿĀʾishah that since taking charge of the Muslims he had consumed none
 
 **The name ʿAtīq.** Muḥammad b. Sīrīn held that his name was ʿAtīq, while Ibn Abī Mulaykah said that his name was ʿAbdullāh and ʿAtīq a byname.[^i4.146] Al-Nawawī judges ʿAbdullāh, with ʿAtīq as a byname, the sound and well-known view.[^s11.237] ʿĀʾishah is also reported to have said that Abū Quḥāfah had three children and named them ʿAtīq, Muʿtaq and ʿUtayq, in a report with Ibn Lahīʿah in its chain.[^i4.146] Of the reasons for it, one report has the Prophet ﷺ say that whoever wished to see a man freed (*ʿatīq*) from the Fire should look at Abū Bakr.[^atiq] Others attribute it to his beauty, to his long record in good, to the nobility of his face,[^i4.146] or to there being nothing in his lineage to fault.[^i4.147] It is also said that none of his mother's children had lived, so she held him towards the House and prayed, "O Allāh, this is Your freed one from death, so grant him to me."[^i4.147]
 
-**Who was first to believe.** Ibn Isḥāq places his Islam after that of ʿAlī and [[Zayd b. Ḥārithah]]. Ibrāhīm al-Nakhaʿī said that he was the first, which [[Ibn Kathīr]] calls the well-known view of most of Ahl al-Sunnah.[^s2.302][^s2.303] The shaykhs of Yūsuf b. al-Mājishūn did not doubt it.[^i4.149] Al-Muḥibb al-Ṭabarī, following Ibn al-Ṣalāḥ, reconciles the reports: [[Khadījah bint Khuwaylid|Khadījah]] was the first of all, ʿAlī the first male, while still a boy not yet of age and concealing his Islam, and Abū Bakr the first Arab man to accept Islam and declare it.[^s2.303]
+**Who was first to believe.** Ibn Isḥāq places his Islam after that of ʿAlī and [[Zayd b. Ḥārithah]]. Ibrāhīm al-Nakhaʿī said that he was the first, which [[Ibn Kathīr]] calls the well-known view of most of Ahl al-Sunnah.[^s2.302][^s2.303] The shaykhs of Yūsuf b. al-Mājishūn did not doubt it.[^i4.149] Al-Muḥibb al-Ṭabarī, following Ibn al-Ṣalāḥ, reconciles the reports: [[Khadījah bint Khuwaylid|Khadījah]] ﵂ was the first of all, ʿAlī the first male, while still a boy not yet of age and concealing his Islam, and Abū Bakr the first Arab man to accept Islam and declare it.[^s2.303]
 
 **His age beside the Prophet's ﷺ.** A report has Abū Bakr tell the Prophet ﷺ that he was the older in years; this is judged very strange, the well-known view being the contrary.[^s11.251] He is also said to have been born two years and some months after the Prophet ﷺ.[^s11.251]
 

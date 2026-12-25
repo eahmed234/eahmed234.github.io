@@ -48,7 +48,7 @@ On arriving, ʿAbd al-Raḥmān called the people to Islam, and he continued to 
 
 ## Marriage to Tumāḍir
 
-ʿAbd al-Raḥmān wrote to the Prophet ﷺ to report this and to say that he wished to marry among them, sending the letter with Rāfiʿ b. Makīth al-Juhaynī. The Prophet ﷺ wrote back that he should marry [[Tumāḍir bint al-Aṣbagh|Tumāḍir]], the daughter of al-Aṣbagh. ʿAbd al-Raḥmān married her, consummated the marriage and brought her back with him. She was the mother of [[Abū Salamah b. ʿAbd al-Raḥmān]].[^s6.94]
+ʿAbd al-Raḥmān wrote to the Prophet ﷺ to report this and to say that he wished to marry among them, sending the letter with Rāfiʿ b. Makīth al-Juhaynī. The Prophet ﷺ wrote back that he should marry [[Tumāḍir bint al-Aṣbagh|Tumāḍir]] ﵂, the daughter of al-Aṣbagh. ʿAbd al-Raḥmān married her, consummated the marriage and brought her back with him. She was the mother of [[Abū Salamah b. ʿAbd al-Raḥmān]].[^s6.94]
 
 The Prophet ﷺ is also reported to have sent [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ on an expedition to Dūmat al-Jandal.[^s6.94c]
 

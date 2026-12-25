@@ -41,7 +41,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:72–75, no. 46
 
 He was ʿAbdullāh b. Rawāḥah b. Thaʿlabah b. Imriʾ al-Qays b. ʿAmr b. Imriʾ al-Qays b. Mālik al-Agharr b. Thaʿlabah b. Kaʿb b. al-Khazraj b. al-Ḥārith b. [[al-Khazraj]], al-Anṣārī al-Khazrajī. His kunyah was Abū Muḥammad; it is also said to have been Abū Rawāḥah, or Abū ʿAmr. His mother, Kabshah bint Wāqid b. ʿAmr b. al-Iṭnābah, was also of al-Khazraj. He left no descendants.[^i4.72]
 
-His sister ʿAmrah bint Rawāḥah was the wife of [[Bashīr b. Saʿd]] and asked Bashīr to single out her son with a gift over his brothers, which the Prophet ﷺ rejected.[^i8.244] [[Zayd b. Arqam]] was an orphan in Ibn Rawāḥah's care.[^s6.147]
+His sister ʿAmrah bint Rawāḥah was the wife of [[Bashīr b. Saʿd]] ﵁ and asked Bashīr to single out her son with a gift over his brothers, which the Prophet ﷺ rejected.[^i8.244] [[Zayd b. Arqam]] was an orphan in Ibn Rawāḥah's care.[^s6.147]
 
 Returning from [[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]], Ibn Rawāḥah left the army at al-ʿAqīq in the middle of the night and went ahead to his family. Seeing a tall person with his wife, he took it for a man and burst in with his sword drawn, then nudged his wife awake; it was her hairdresser, who was spending the night with her.[^s4.353] When he told the Prophet ﷺ what had happened, the Prophet ﷺ said: "Do not come upon women by night."[^s4.354]
 
@@ -65,7 +65,7 @@ He composed verses weeping for [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] �
 
 ### Al-Khandaq
 
-During the digging of [[Ghazwat al-Khandaq|the trench]], his sister sent her daughter with some dates to Bashīr and to her uncle Ibn Rawāḥah as they dug.[^s4.369] Al-Barāʾ saw the Prophet ﷺ carrying earth from the trench and reciting Ibn Rawāḥah's *rajaz* lines, "O Allāh, were it not for You, we would not have been guided."[^bukh4106] When word came that [[Banū Qurayẓah]] had broken their pact, the Prophet ﷺ sent [[Saʿd b. Muʿādh]] and [[Saʿd b. ʿUbādah]] to them, with Ibn Rawāḥah and [[Khawwāt b. Jubayr]].[^s4.374]
+During the digging of [[Ghazwat al-Khandaq|the trench]], his sister sent her daughter with some dates to Bashīr and to her uncle Ibn Rawāḥah as they dug.[^s4.369] Al-Barāʾ saw the Prophet ﷺ carrying earth from the trench and reciting Ibn Rawāḥah's *rajaz* lines, "O Allāh, were it not for You, we would not have been guided."[^bukh4106] When word came that [[Banū Qurayẓah]] had broken their pact, the Prophet ﷺ sent [[Saʿd b. Muʿādh]] ﵁ and [[Saʿd b. ʿUbādah]] ﵁ to them, with Ibn Rawāḥah and [[Khawwāt b. Jubayr]] ﵁.[^s4.374]
 
 ### The expedition to Usayr b. Rizām
 
@@ -89,7 +89,7 @@ Once, in the mosque, the Prophet ﷺ had him sit before him and asked how he com
 
 When the verse "And the poets, the misguided follow them" ([[al-Shuʿarāʾ]] 26:224) came down, Ibn Rawāḥah said: "Allāh knows that I am one of them." Allāh then sent down the exception of "those who believe and do righteous deeds" (26:227).[^i4.74]
 
-[[Abū Hurayrah]], in the course of telling stories of the Messenger of Allāh ﷺ, mentioned the words "A brother of yours does not speak obscenity", meaning Ibn Rawāḥah, and quoted verses of his, among them: "Among us is the Messenger of Allāh, reciting His Book when the bright dawn breaks" and "He passes the night with his side away from his bed, when the beds are heavy with the idolaters."[^bukh1155]
+[[Abū Hurayrah]] ﵁, in the course of telling stories of the Messenger of Allāh ﷺ, mentioned the words "A brother of yours does not speak obscenity", meaning Ibn Rawāḥah, and quoted verses of his, among them: "Among us is the Messenger of Allāh, reciting His Book when the bright dawn breaks" and "He passes the night with his side away from his bed, when the beds are heavy with the idolaters."[^bukh1155]
 
 ## Merits and worship
 
@@ -105,7 +105,7 @@ When he complained to the Prophet ﷺ of toothache, the Prophet ﷺ put his hand
 
 Once he lost consciousness and his sister ʿAmrah began to weep, "Alas, my mountain!", recounting his qualities. When he came round he said: "You did not say a thing but it was said to me: Are you like that?" When he died she did not weep for him.[^bukh4267][^bukh4268] In another report he fell ill and lost consciousness, the Prophet ﷺ visited him and prayed that Allāh ease his death if its time had come and heal him if not, and he felt relief. He then said that his mother had been crying "Alas, my mountain! Alas, my support!" while an angel raised an iron mace, asking whether he was so; he answered yes, and the angel struck him with it.[^i4.73][^i4.74]
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Usāmah b. Zayd]] and [[Anas b. Mālik]] narrated from him.[^i4.73]
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Usāmah b. Zayd]] ﵁ and [[Anas b. Mālik]] ﵁ narrated from him.[^i4.73]
 
 ## Muʾtah and death
 
@@ -121,7 +121,7 @@ The Prophet ﷺ announced the deaths of Zayd, Jaʿfar and Ibn Rawāḥah to the 
 
 - **The expedition to Usayr:** al-Bayhaqī, followed in *Zād al-Maʿād*, placed it after the conquest of Khaybar, a view also favoured in *al-Nūr*; [[al-Ṣāliḥī]] considers it more apparent that it was before, since Usayr gathered Ghaṭafān with the Jews' agreement, which they could not have done after the conquest.[^s6.112]
 - **The verses at ʿUmrat al-Qaḍāʾ:** al-Tirmidhī held it sounder that the story concerns Kaʿb b. Mālik, since Ibn Rawāḥah was killed at Muʾtah and, in al-Tirmidhī's view, the ʿUmrah came after that; al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] calls this a gross oversight and a rejected error.[^s5.197]
-- **The lines on the Qurʾān's interpretation:** [[Ibn Hishām]] ascribed the lines about fighting over the interpretation of the revelation to [[ʿAmmār b. Yāsir]], on another day.[^s5.196] Al-Ḥāfiẓ held that, if the report is established, nothing bars their being Ibn Rawāḥah's, but that the wording "today we strike you" appears to be ʿAmmār's, since there was no fighting at this ʿUmrah.[^s5.197]
+- **The lines on the Qurʾān's interpretation:** [[Ibn Hishām]] ascribed the lines about fighting over the interpretation of the revelation to [[ʿAmmār b. Yāsir]] ﵁, on another day.[^s5.196] Al-Ḥāfiẓ held that, if the report is established, nothing bars their being Ibn Rawāḥah's, but that the wording "today we strike you" appears to be ʿAmmār's, since there was no fighting at this ʿUmrah.[^s5.197]
 - **[[Ghazwat Badr al-Mawʿid]]:** [[Ibn Isḥāq]] says the Prophet ﷺ left [[ʿAbdullāh b. ʿAbdillāh b. Ubayy]] in charge of Madīnah; [[al-Wāqidī]] says it was Ibn Rawāḥah.[^s4.337]
 
 ## References

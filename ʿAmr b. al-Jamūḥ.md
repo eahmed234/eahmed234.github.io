@@ -62,7 +62,7 @@ The Messenger of Allāh ﷺ ordered that ʿAmr and ʿAbdullāh b. ʿAmr b. Ḥar
 
 ## Differing reports
 
-**Who was chief of Banū Salimah.** Jābir's report names ʿAmr,[^i4.507] and in one version of it the Prophet ﷺ calls him "the fair, curly-haired ʿAmr b. al-Jamūḥ".[^i4.507] A report from [[Abū Hurayrah]] to the same effect has a *gharīb* chain.[^i4.507] In a report from [[Kaʿb b. Mālik]] ﵁, followed by [[Ibn Isḥāq]], the chief whom the Prophet ﷺ named is instead [[Bishr b. al-Barāʾ]] ﵁; other narrators related that report without naming a Companion as its source.[^i1.427] A report from Jābir by way of ʿAbd al-Malik b. Jābir b. ʿAtīk, and one from Abū Hurayrah, are also cited in support of the naming of Bishr.[^i1.427]
+**Who was chief of Banū Salimah.** Jābir's report names ʿAmr,[^i4.507] and in one version of it the Prophet ﷺ calls him "the fair, curly-haired ʿAmr b. al-Jamūḥ".[^i4.507] A report from [[Abū Hurayrah]] ﵁ to the same effect has a *gharīb* chain.[^i4.507] In a report from [[Kaʿb b. Mālik]] ﵁, followed by [[Ibn Isḥāq]], the chief whom the Prophet ﷺ named is instead [[Bishr b. al-Barāʾ]] ﵁; other narrators related that report without naming a Companion as its source.[^i1.427] A report from Jābir by way of ʿAbd al-Malik b. Jābir b. ʿAtīk, and one from Abū Hurayrah, are also cited in support of the naming of Bishr.[^i1.427]
 
 **Who shared his grave.** One report says that ʿAmr, his nephew and their client were put in one grave,[^s4.214] and another that the Prophet ﷺ ordered "the two of them and their client" to be put in one grave.[^i4.508] Ibn Isḥāq's report and the one in *al-Muwaṭṭaʾ* have ʿAmr sharing a grave with ʿAbdullāh b. ʿAmr.[^s4.225][^i4.163]
 

@@ -46,7 +46,7 @@ Abū Sufyān Ṣakhr b. Ḥarb al-Umawī al-Qurashī ﵁ was at the head of the 
 
 He was Ṣakhr b. Ḥarb b. Umayyah b. ʿAbd Shams b. ʿAbd Manāf.[^i3.332] He is well known both by his name and by his kunyah, and was also called Abū Ḥanẓalah. His mother was Ṣafiyyah bint Ḥazn al-Hilāliyyah, paternal aunt of [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂, wife of the Prophet ﷺ. He was ten years older than the Prophet ﷺ, though other figures are given, according to the disagreement over the year of his death.[^i3.333]
 
-His wife [[Hind bint ʿUtbah]] went out with him to Uḥud.[^s4.183] She once told the Prophet ﷺ that Abū Sufyān was a tight-fisted man and asked whether she might take from his wealth secretly; he told her to take what sufficed her and her sons, in a fair way.[^bukh2211][^bukh3825] Among his children were [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], Umm Ḥabībah,[^i3.333] [[Yazīd b. Abī Sufyān|Yazīd]],[^i3.334] ʿAmr[^s4.70] and Ḥanẓalah.[^s4.76] Barakah bint Yasār was his freedwoman.[^s2.407]
+His wife [[Hind bint ʿUtbah]] went out with him to Uḥud.[^s4.183] She once told the Prophet ﷺ that Abū Sufyān was a tight-fisted man and asked whether she might take from his wealth secretly; he told her to take what sufficed her and her sons, in a fair way.[^bukh2211][^bukh3825] Among his children were [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, Umm Ḥabībah,[^i3.333] [[Yazīd b. Abī Sufyān|Yazīd]] ﵁,[^i3.334] ʿAmr[^s4.70] and Ḥanẓalah.[^s4.76] Barakah bint Yasār was his freedwoman.[^s2.407]
 
 ## In Makkah before the hijrah
 
@@ -86,7 +86,7 @@ When Jewish leaders came to Makkah calling Quraysh to war, Abū Sufyān welcomed
 
 ## The truce
 
-After the peace of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] killed a man of Banū ʿĀmir, and [[Suhayl b. ʿAmr]] swore not to move from the Kaʿbah until the man's blood-money was paid. Abū Sufyān called this folly and swore that it would not be paid, saying that Muḥammad ﷺ owed no blood-money and no fine.[^s5.62] When Abū Baṣīr and his companions were seizing the caravans of Quraysh, Quraysh sent Abū Sufyān to the Prophet ﷺ to beg him to send for them.[^s5.63] During the truce [[Salmān al-Fārisī|Salmān]], Ṣuhayb and [[Bilāl b. Rabāḥ|Bilāl]] ﵃ said that the swords of Allāh had not taken their due from the neck of the enemy of Allāh. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ rebuked them for speaking so to the elder and chief of Quraysh, and the Prophet ﷺ told him that if he had angered them he had angered his Lord.[^musl2504][^musl2504b]
+After the peace of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁ killed a man of Banū ʿĀmir, and [[Suhayl b. ʿAmr]] swore not to move from the Kaʿbah until the man's blood-money was paid. Abū Sufyān called this folly and swore that it would not be paid, saying that Muḥammad ﷺ owed no blood-money and no fine.[^s5.62] When Abū Baṣīr and his companions were seizing the caravans of Quraysh, Quraysh sent Abū Sufyān to the Prophet ﷺ to beg him to send for them.[^s5.63] During the truce [[Salmān al-Fārisī|Salmān]], Ṣuhayb and [[Bilāl b. Rabāḥ|Bilāl]] ﵃ said that the swords of Allāh had not taken their due from the neck of the enemy of Allāh. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ rebuked them for speaking so to the elder and chief of Quraysh, and the Prophet ﷺ told him that if he had angered them he had angered his Lord.[^musl2504][^musl2504b]
 
 ### Before Heraclius
 

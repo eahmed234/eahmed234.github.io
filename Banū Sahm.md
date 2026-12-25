@@ -68,7 +68,7 @@ The men of Banū Sahm listed among the emigrants of the [[al-Hijrah ilā al-Ḥa
 - ʿAmr b. Riʾāb and ʿUmayr b. Riʾāb[^s2.404]
 - Hishām b. al-ʿĀṣ[^s2.407]
 
-Ramlah bint Abī ʿAwf, a woman of the clan, is also listed.[^s2.408] Quraysh for their part sent ʿAmr b. al-ʿĀṣ to the [[al-Najāshī (Aṣḥamah)|Najāshī]] with gifts, to have the emigrants handed over.[^s2.389]
+Ramlah bint Abī ʿAwf, a woman of the clan, is also listed.[^s2.408] Quraysh for their part sent ʿAmr b. al-ʿĀṣ to the [[al-Najāshī (Aṣḥamah)|Najāshī]] ﵁ with gifts, to have the emigrants handed over.[^s2.389]
 
 ### The protection of ʿUmar
 

@@ -47,7 +47,7 @@ In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Comp
 
 The battle of Uḥud was in Shawwāl of the year 3, by the agreement of the majority.[^s4.242] On hearing the war-cry, Ḥanẓalah went out without bathing.[^i2.119] When the polytheists gave way, he struck the horse of [[Abū Sufyān b. Ḥarb]], who fell to the ground and cried out as Ḥanẓalah was about to kill him. Ibn Shaʿūb reached them and ran Ḥanẓalah through with a spear. Though disabled, Ḥanẓalah advanced on him with the spear in his body, and was struck a second time and killed.[^s4.213]
 
-The Prophet ﷺ said: «إني رأيت الملائكة تغسّله بين السماء والأرض بماء المزن في صحاف الفضّة» ("I saw the angels washing him between heaven and earth with water of the rain clouds in vessels of silver"). [[Abū Usayd al-Sāʿidī]] said that when they went to him, water was dripping from his head. The Prophet ﷺ told them to ask his wife about his state, and she said that he had gone out in *janābah* when he heard the call. The Prophet ﷺ said that this was why the angels had washed him.[^s4.213][^i2.119]
+The Prophet ﷺ said: «إني رأيت الملائكة تغسّله بين السماء والأرض بماء المزن في صحاف الفضّة» ("I saw the angels washing him between heaven and earth with water of the rain clouds in vessels of silver"). [[Abū Usayd al-Sāʿidī]] ﵁ said that when they went to him, water was dripping from his head. The Prophet ﷺ told them to ask his wife about his state, and she said that he had gone out in *janābah* when he heard the call. The Prophet ﷺ said that this was why the angels had washed him.[^s4.213][^i2.119]
 
 The Muslims found all their other dead mutilated, but the polytheists had left Ḥanẓalah's body alone for the sake of his father, who was with them.[^s4.221]
 

@@ -42,17 +42,17 @@ Her mother was Khawlah bint ʿAwf b. Zuhayr; Abū ʿUmar gives the name as Hind.
 
 ## Islam and emigration to al-Ḥabashah
 
-She accepted Islam and gave the pledge before the Muslims entered the house of [[al-Arqam b. Abī al-Arqam|al-Arqam]].[^i8.15w] She then emigrated to al-Ḥabashah with her husband Jaʿfar, in the second emigration.[^s11.106] There she bore him ʿAbdullāh, Muḥammad and ʿAwn.[^i8.15][^s2.409]
+She accepted Islam and gave the pledge before the Muslims entered the house of [[al-Arqam b. Abī al-Arqam|al-Arqam]] ﵁.[^i8.15w] She then emigrated to al-Ḥabashah with her husband Jaʿfar, in the second emigration.[^s11.106] There she bore him ʿAbdullāh, Muḥammad and ʿAwn.[^i8.15][^s2.409]
 
 ## Return and the two emigrations
 
-Jaʿfar and his companions stayed in al-Ḥabashah, where the Messenger of Allāh ﷺ had sent them, until they arrived together with [[Abū Mūsā al-Ashʿarī]] and the people of his ship, at the time of the conquest of [[Ghazwat Khaybar|Khaybar]]. The Prophet ﷺ gave them a share of it, though he gave none to anyone else who had been absent from the conquest.[^musl2502]
+Jaʿfar and his companions stayed in al-Ḥabashah, where the Messenger of Allāh ﷺ had sent them, until they arrived together with [[Abū Mūsā al-Ashʿarī]] ﵁ and the people of his ship, at the time of the conquest of [[Ghazwat Khaybar|Khaybar]]. The Prophet ﷺ gave them a share of it, though he gave none to anyone else who had been absent from the conquest.[^musl2502]
 
 Asmāʾ, who had arrived with them, visited [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ came in, asked who she was, and said: "We preceded you in the *hijrah*, so we have a better right to the Messenger of Allāh ﷺ than you." She grew angry and told him that he was wrong. He and his companions, she said, had been with the Messenger of Allāh ﷺ, who fed their hungry and admonished their ignorant, while the emigrants had been in the land of distant and hateful people, harmed and afraid, for the sake of Allāh and His Messenger. She swore that she would neither eat nor drink until she had told the Prophet ﷺ what ʿUmar had said, without falsehood or addition. When she did so, he said: "He has no better right to me than you. He and his companions have one *hijrah*, and you, people of the ship, have two."[^musl2503]
 
 Abū Mūsā and the people of the ship came to her in groups to ask about these words, and nothing in the world gladdened them more. Abū Mūsā would ask her to repeat them.[^musl2503] In another report she complained to the Prophet ﷺ that some men boasted over the returned emigrants and claimed that they were not among the first Emigrants, and he replied: "Rather, you have two emigrations."[^i8.16m]
 
-After [[ʿUmrat al-Qaḍāʾ]], ʿAlī, [[Zayd b. Ḥārithah|Zayd]] and Jaʿfar each claimed the daughter of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, Jaʿfar on the ground that she was his cousin and that her maternal aunt, Asmāʾ, was his wife. The Prophet ﷺ gave her to her aunt, saying: "The maternal aunt is in the place of the mother."[^s5.195]
+After [[ʿUmrat al-Qaḍāʾ]], ʿAlī, [[Zayd b. Ḥārithah|Zayd]] ﵁ and Jaʿfar each claimed the daughter of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, Jaʿfar on the ground that she was his cousin and that her maternal aunt, Asmāʾ, was his wife. The Prophet ﷺ gave her to her aunt, saying: "The maternal aunt is in the place of the mother."[^s5.195]
 
 ## Death of Jaʿfar
 

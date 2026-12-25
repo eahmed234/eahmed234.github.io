@@ -44,7 +44,7 @@ He was ʿUthmān b. Maẓʿūn b. Ḥabīb b. Wahb b. Ḥudhāfah b. Jumaḥ al-
 
 ## Islam
 
-He accepted Islam after thirteen men.[^i4.381] In one account [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought him, with [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], [[ʿAbd al-Raḥmān b. ʿAwf]], Abū Salamah b. ʿAbd al-Asad and [[al-Arqam b. Abī al-Arqam|al-Arqam]] ﵃, and they accepted Islam.[^b10.350] According to another report, he, Abū ʿUbaydah, [[ʿUbaydah b. al-Ḥārith]], ʿAbd al-Raḥmān b. ʿAwf and Abū Salamah became Muslims in a single hour, before the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
+He accepted Islam after thirteen men.[^i4.381] In one account [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought him, with [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], [[ʿAbd al-Raḥmān b. ʿAwf]], Abū Salamah b. ʿAbd al-Asad and [[al-Arqam b. Abī al-Arqam|al-Arqam]] ﵃, and they accepted Islam.[^b10.350] According to another report, he, Abū ʿUbaydah, [[ʿUbaydah b. al-Ḥārith]] ﵁, ʿAbd al-Raḥmān b. ʿAwf and Abū Salamah became Muslims in a single hour, before the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
 
 ## Al-Ḥabashah and Makkah
 
@@ -54,7 +54,7 @@ The returning Muslims met severe harm from their clans. ʿUthmān saw what the c
 
 ʿUthmān then sat in a gathering of Quraysh where Labīd b. Rabīʿah, not yet a Muslim, was reciting poetry. When Labīd said that everything other than Allāh is vain, ʿUthmān agreed; when he went on to say that every delight must pass away, ʿUthmān told him that he had lied, for the delight of Paradise does not pass away. A quarrel followed, and a man of the gathering struck ʿUthmān's eye and turned it green. Al-Walīd remarked that his eye need not have suffered this had he stayed under his protection. ʿUthmān answered that his sound eye was in need of what had befallen the other, for the sake of Allāh, and that he was under the protection of One mightier and more powerful. He declined al-Walīd's offer to take him back.[^s2.367][^i4.381]
 
-He is also named among the emigrants of the second emigration to al-Ḥabashah.[^s2.396][^s2.403] A report of [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] with a *ḥasan* chain names him among the some eighty men whom the Prophet ﷺ sent to the Najāshī.[^s2.402]
+He is also named among the emigrants of the second emigration to al-Ḥabashah.[^s2.396][^s2.403] A report of [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ with a *ḥasan* chain names him among the some eighty men whom the Prophet ﷺ sent to the Najāshī.[^s2.402]
 
 ## Al-Madīnah
 

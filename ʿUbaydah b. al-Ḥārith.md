@@ -56,7 +56,7 @@ In Shawwāl of the first year, ʿUbaydah led sixty or eighty riders of the Muhā
 
 ## Family
 
-According to one report, [[Zaynab bint Khuzaymah]], later a wife of the Prophet ﷺ, was married to ʿUbaydah's brother al-Ṭufayl and, after him, to ʿUbaydah.[^i8.157] Ibn al-Kalbī says that al-Ṭufayl divorced her before ʿUbaydah married her.[^s11.205] Others name her husband before the Prophet ﷺ differently: al-Zuhrī [[ʿAbdullāh b. Jaḥsh]], Qatādah al-Ṭufayl, and [[Ibn Isḥāq]] al-Ḥuṣayn or al-Ṭufayl b. al-Ḥārith.[^s11.205]
+According to one report, [[Zaynab bint Khuzaymah]] ﵂, later a wife of the Prophet ﷺ, was married to ʿUbaydah's brother al-Ṭufayl and, after him, to ʿUbaydah.[^i8.157] Ibn al-Kalbī says that al-Ṭufayl divorced her before ʿUbaydah married her.[^s11.205] Others name her husband before the Prophet ﷺ differently: al-Zuhrī [[ʿAbdullāh b. Jaḥsh]] ﵁, Qatādah al-Ṭufayl, and [[Ibn Isḥāq]] al-Ḥuṣayn or al-Ṭufayl b. al-Ḥārith.[^s11.205]
 
 His son al-Ḥārith was born in the time of the Prophet ﷺ and saw him; al-Balādhurī said that al-Ḥārith left no descendants.[^i2.130] Another son, ʿAwn, seems to have died young, for the line of ʿUbaydah died out.[^i5.56]
 

@@ -44,7 +44,7 @@ Back with the Messenger of Allāh ﷺ, Ḥamzah told him how Majdī had come bet
 
 ## Disputes
 
-**The first banner.** [[Ibn Isḥāq]] mentions that the first banner the Messenger of Allāh ﷺ tied was that of [[ʿUbaydah b. al-Ḥārith]]. He adds that people differed over the two banners: some said Ḥamzah's came before ʿUbaydah's, others the reverse, because the Messenger of Allāh ﷺ saw both men off together and this confused some people.[^s6.11]
+**The first banner.** [[Ibn Isḥāq]] mentions that the first banner the Messenger of Allāh ﷺ tied was that of [[ʿUbaydah b. al-Ḥārith]] ﵁. He adds that people differed over the two banners: some said Ḥamzah's came before ʿUbaydah's, others the reverse, because the Messenger of Allāh ﷺ saw both men off together and this confused some people.[^s6.11]
 
 **The date.** The month is disputed: al-Madāʾinī says Rabīʿ al-Awwal of year two, and Abū ʿUmar says after Rabīʿ al-Ākhir, against the Ramaḍān at seven months from the Hijrah given above.[^s6.11]
 

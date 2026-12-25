@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:319–320)"
 # Dār al-Arqam (دار الأرقم)
 *The house by al-Ṣafā where the Prophet ﷺ worshipped in secret*
 
-Dār al-Arqam, the house of [[al-Arqam b. Abī al-Arqam]] by [[al-Ṣafā]] in [[Makkah al-Mukarramah|Makkah]], is where the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ worshipped Allāh in secret from his people, with a group of Muslims.[^s2.319][^s2.320] It was later known as Dār al-Khayzurān.[^s2.320]
+Dār al-Arqam, the house of [[al-Arqam b. Abī al-Arqam]] ﵁ by [[al-Ṣafā]] in [[Makkah al-Mukarramah|Makkah]], is where the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ worshipped Allāh in secret from his people, with a group of Muslims.[^s2.319][^s2.320] It was later known as Dār al-Khayzurān.[^s2.320]
 
 ## The house
 
