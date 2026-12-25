@@ -41,7 +41,7 @@ When [[al-Naḍr b. al-Ḥārith]] told Quraysh that they faced a grave matter i
 
 ### A neighbour of the Prophet ﷺ
 
-ʿUqbah was one of the neighbours who harmed the Prophet ﷺ in his house.[^s2.436] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ narrated that the Prophet ﷺ said he had been between two evil neighbours, [[Abū Lahab]] and ʿUqbah, who would bring offal and throw it at his door.[^s2.463] While Quraysh held back in awe of Abū Lahab, ʿUqbah and [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] came to him and prompted him to learn from his nephew where his father [[ʿAbd al-Muṭṭalib]] had gone. On hearing that the Prophet ﷺ held him to be in the Fire, Abū Lahab declared himself his enemy for good.[^s2.436]
+ʿUqbah was one of the neighbours who harmed the Prophet ﷺ in his house.[^s2.436] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ narrated that the Prophet ﷺ said he had been between two evil neighbours, [[Abū Lahab]] and ʿUqbah, who would bring dung and throw it at his door.[^s2.463] While Quraysh held back in awe of Abū Lahab, ʿUqbah and [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] came to him and prompted him to learn from his nephew where his father [[ʿAbd al-Muṭṭalib]] had gone. On hearing that the Prophet ﷺ held him to be in the Fire, Abū Lahab declared himself his enemy for good.[^s2.436]
 
 ### The camel's offal
 
