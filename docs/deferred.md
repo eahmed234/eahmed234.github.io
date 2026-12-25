@@ -3983,3 +3983,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S6.34.20 — Masʿūd b. ʿUrwah is reported killed, though the narrative says the parties returned safe and met no one; reading taken: the death is given as the report of Abū ʿUmar and Abū ʿUbaydah
 - 2026-12-25 · verify · S11.187.15 — Abū ʿUmar's year 3 for Abū Salamah's death cannot stand with an expedition in al-Muḥarram of year 4; reading taken: year 4 as *Subul* states, Abū ʿUmar's year reported beside it, `4-ah` kept
 - 2026-12-25 · fix · S 6:34 — «فتفرون بأنفسكم» as printed reads "you would flee with your lives", against the sense "you would risk yourselves" taken earlier; reading taken: the clause is left out, the note says only that they would be leaving their land
+
+## Sariyyat Dhāt Aṭlāḥ
+- 2026-12-25 · rewrite · S6.143.05 — «يمكن النهار» is evidently «يكمن», and «فرآه صيدهم فأخذهم بعلة أصحاب» is garbled; reading taken: Kaʿb marched by night, was seen (by whom not said), and they came on horses
