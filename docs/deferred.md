@@ -4603,3 +4603,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · B 11:248 — a notice after 8:79 that also states prophetic-era facts about al-Juhanī; reading taken: death dates and absence from Badr used, the breaking of idols with Muʿādh left out
 - 2026-12-25 · fix · I 4:13 (no. 4566) — «السلمي» is unvowelled; reading taken: al-Salamī, as vowelled at *Subul* 5:474
 - 2026-12-25 · verify · B 8:325 — brotherhood between al-Arqam and «عبد الله بن أنيس», no nisbah, and a prophetic-era fact from *al-Bidāyah*; reading taken: left out
+
+## al-Ḥajar al-Aswad
+- 2026-12-25 · verify · S1.155.06 — the account of Jibrīl bringing the Stone stands in a run that opens with the ḥadīth of Abū Jahm, and the page does not mark where that ends; reading taken: "It is reported that", no transmitter named
+- 2026-12-25 · verify · S2.229.05 — «قال السهيلي في بعض السمندات» (print unclear); reading taken: "Al-Suhaylī said", the source he names left out
+- 2026-12-25 · fix · S 2:229 — «قال السهيلي في بعض السمندات»: the identification may be a report al-Suhaylī cites and not his own view; reading taken: "Al-Suhaylī mentioned that it is said", replacing the reading above
+- 2026-12-25 · fix · S 8:462 (S8.462.12) — «فقالا» names only Ibn Kathīr; the second authority is not named before it; reading taken: the three ṭawāfs and the suggestion about riding are given to Ibn Kathīr alone
