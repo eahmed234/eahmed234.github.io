@@ -4517,3 +4517,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Muddaththir
 - 2026-12-25 · rewrite · S 2:239, 2:271 — no page read states in so many words that the sūrah is Makkan; reading taken: period and `makki` tag kept, from its revelation after the pause following Ḥirāʾ
 - 2026-12-25 · rewrite · S2.239.07 — «ويمكن أن يكون المجيء…» follows «قال الحافظ» without marking where the quotation ends; reading taken: given as Ibn Ḥajar's suggestion
+
+## Banū Ḥārithah
+- 2026-12-25 · rewrite · I1.411.01, I3.495.01, I6.28.02 — the lineages print «حارثة بن الحارث بن عمرو», «حارثة بن الحارث بن الخزرج» and (Muḥammad b. Maslamah) «حارثة بن الخزرج بن عمرو»; reading taken: the clan is Ḥārithah b. al-Ḥārith, Muḥammad's line "goes back to Ḥārithah", no fuller nasab given for the clan
