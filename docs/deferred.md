@@ -4312,3 +4312,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I2.509.02 — the garbled place name «مبقعة»; reading taken: the note says "a place in al-Shām" without naming it
 - 2026-12-25 · verify · I2.507.01 — Zayd as cousin of ʿUmar; reading taken: not stated in the note
 - 2026-12-25 · fix · S 2:181, S2.181.01 — the heading's nasab with «رباح» and without «رياح» before ʿAbdillāh looks like a fault of the print (gharīb 2:185 spells «رياح»); reading taken: not given as a rival lineage, the note has the nasab of 11:317 only
+
+## Abū al-Haytham b. al-Tayyihān
+
+- 2026-12-25 · ledger · I7.365.03 — whether «واسمه مالك» names al-Tayyihān or Abū al-Haytham; reading taken: "the name is Mālik", bearer not stated
+- 2026-12-25 · ledger · I7.365.07 — whether the sentences after Ibn Isḥāq's lineage report are still his or Ibn al-Sakan's; reading taken: only the Balī lineage and alliance are given as Ibn Isḥāq's
+- 2026-12-25 · ledger · I7.365.08 — what «وكذا قال موسى بن عقبة» covers; reading taken: the referent is left open
+- 2026-12-25 · ledger · I7.366.11 — whether «وقال» is al-Dūlābī's or Ṣāliḥ b. al-Wajīh's; reading taken: no speaker named for those words
