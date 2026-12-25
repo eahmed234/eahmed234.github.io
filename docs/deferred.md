@@ -3471,3 +3471,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Khālid b. Saʿīd
 - 2026-12-24 · ledger · I2.202.01 — the heading of no. 2172 prints «خالد بن سعد», the entry's text «خالد بن سعيد»; reading taken: Khālid b. Saʿīd
 - 2026-12-24 · ledger · I2.203.14 — his wife is «أمية بنت خالد بن أسعد» here, «أمية بنت خلف» at S 2:409; reading taken: each ledger keeps its print
+- 2026-12-24 · ledger · S6.342.02 — the speech of the man of Zabīd is introduced «فقال خالد», though Khālid answers it; reading taken: the speaker is not Khālid, and the note names no speaker
