@@ -29,11 +29,11 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:94
 
 *Scribe of the revelation, later governor of Egypt and conqueror of Ifrīqiyah*
 
-ʿAbdullāh b. Saʿd b. Abī Sarḥ ﵁ was a Companion of [[Quraysh]] who wrote down the revelation for the Prophet ﷺ, apostatised, and returned to Islam in the year of the [[Fatḥ Makkah|conquest of Makkah]] after [[ʿUthmān b. ʿAffān]] ﵁ interceded for him.[^i4.94][^b10.649] Under ʿUthmān he governed Egypt and conquered Ifrīqiyah.[^i4.96][^s11.387]
+ʿAbdullāh b. Saʿd b. Abī Sarḥ ﵁ was a Companion from [[Quraysh]] who wrote down the revelation for the Prophet ﷺ, apostatised, and returned to Islam in the year of the [[Fatḥ Makkah|conquest of Makkah]] after [[ʿUthmān b. ʿAffān]] ﵁ interceded for him.[^i4.94][^b10.649] Under ʿUthmān he governed Egypt and conquered Ifrīqiyah.[^i4.96][^s11.387]
 
 ## Name and family
 
-He was ʿAbdullāh b. Saʿd b. Abī Sarḥ b. al-Ḥārith b. Ḥubayyib b. Ḥudhāfah b. Mālik b. Ḥisl b. ʿĀmir b. Luʾayy, al-Qurashī al-ʿĀmirī. Some put a Naṣr between Ḥudhāfah and Mālik, but the lineage without him is better known. His kunyah was Abū Yaḥyā. He was ʿUthmān's brother by suckling, and his mother was an Ashʿarī woman.[^i4.94] Ibn Ḥibbān said that his father was one of the unbelieving [[al-Munāfiqūn|hypocrites]], a statement [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] had not seen from anyone else.[^i4.94] His son ʿIyāḍ transmitted from [[Abū Saʿīd al-Khudrī]] ﵁ the report on *zakāt al-fiṭr*.[^bukh1506][^musl985]
+He was ʿAbdullāh b. Saʿd b. Abī Sarḥ b. al-Ḥārith b. Ḥubayyib b. Ḥudhāfah b. Mālik b. Ḥisl b. ʿĀmir b. Luʾayy, al-Qurashī al-ʿĀmirī. Some put a Naṣr between Ḥudhāfah and Mālik, but the lineage without him is better known. His kunyah was Abū Yaḥyā. He was ʿUthmān's brother by suckling, and his mother was an Ashʿarī woman.[^i4.94] Ibn Ḥibbān said that his father was one of the unbelieving hypocrites, a statement [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] had not seen from anyone else.[^i4.94] His son ʿIyāḍ transmitted from [[Abū Saʿīd al-Khudrī]] ﵁ the report on *zakāt al-fiṭr*.[^bukh1506][^musl985]
 
 He was one of the noble, generous and intelligent men of Quraysh, and the foremost horseman of [[Banū ʿĀmir b. Luʾayy]].[^s5.224]
 
@@ -51,13 +51,13 @@ On the day of the conquest of Makkah the Prophet ﷺ gave safety to all the peop
 
 ## Governor of Egypt
 
-He was present at the conquest of Egypt, where he marked out a plot and commanded the right wing under [[ʿAmr b. al-ʿĀṣ]] ﵁.[^i4.95] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ put him over some of his offices,[^s5.224] and he was over Upper Egypt in ʿUmar's time. ʿUthmān then added to him the whole of Egypt.[^i4.96] The Egyptians kept complaining of ʿAmr until ʿUthmān removed him from the command of war, left him over the prayer and put ʿAbdullāh over war and the land tax. He later gave ʿAbdullāh the whole government of Egypt: its tax, its war and its prayer.[^b10.270] ʿAbdullāh was praised in his governorship.[^i4.96]
+He was present at the conquest of Egypt, where he marked out a plot and commanded the right wing under [[ʿAmr b. al-ʿĀṣ]] ﵁.[^i4.95] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ put him over some of his offices,[^s5.224] and he was over Upper Egypt in ʿUmar's time. ʿUthmān then added to him the whole of Egypt.[^i4.96] The rebels among the Egyptians kept complaining of ʿAmr until ʿUthmān removed him from the command of war, left him over the prayer and put ʿAbdullāh over war and the land tax. He later gave ʿAbdullāh the whole government of Egypt: its tax, its war and its prayer.[^b10.270] ʿAbdullāh was praised in his governorship.[^i4.96]
 
 ## Conquests
 
-ʿAmr sent him to campaign in the Maghrib, and allowed him, at his request, to campaign against Ifrīqiyah.[^b10.223] ʿUthmān ordered him to campaign there, promising him a fifth of the fifth of the spoils as an extra share if Allāh gave him the conquest, and he conquered it, plain and mountain.[^b10.225] [[ʿAbdullāh b. ʿUmar]] ﵄, [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ]] ﵄ and [[ʿAbdullāh b. al-Zubayr]] ﵄ were in his army. The king of the Berbers, Jurjīr, came against the Muslims with a hundred and twenty thousand men, or, it is said, two hundred thousand.[^b10.226] Ibn al-Zubayr asked ʿAbdullāh for men to guard his back while he made for the king, and ʿAbdullāh equipped a band of brave men to go with him.[^b10.227] It was one of the greatest conquests, in which a horseman's share reached three thousand dīnārs.[^i4.96] In the year 33 he campaigned against Ifrīqiyah a second time, when its people broke the treaty.[^b10.258]
+In the year 25 ʿAmr sent him to campaign in the Maghrib, and allowed him, at his request, to campaign against Ifrīqiyah.[^b10.223] ʿUthmān ordered him to campaign there, promising him a fifth of the fifth of the spoils as an extra share if Allāh gave him the conquest, and he conquered it, plain and mountain.[^b10.225] [[ʿAbdullāh b. ʿUmar]] ﵄, [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ]] ﵄ and [[ʿAbdullāh b. al-Zubayr]] ﵄ were in his army. The king of the Berbers, Jurjīr, came against the Muslims with a hundred and twenty thousand men, or, it is said, two hundred thousand.[^b10.226] Ibn al-Zubayr asked ʿAbdullāh for men to guard his back while he made for the king, and ʿAbdullāh equipped a band of brave men to go with him.[^b10.227] It was one of the greatest conquests, in which a horseman's share reached three thousand dīnārs.[^i4.96] In the year 33 he campaigned against Ifrīqiyah a second time, when its people broke the treaty.[^b10.258]
 
-At the conquest of Cyprus, in the year 28, he came from the other side to join [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ there.[^b10.229] In Nubia he conquered al-Asāwid in the year 31 and made with its people a truce that lasted after him.[^i4.96] He also conquered al-Andalus.[^b10.649]
+At the conquest of Cyprus he came from the other side to join [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ there.[^b10.229] In Nubia he conquered al-Asāwid in the year 31 and made with its people a truce that lasted after him.[^i4.96] The conquest of al-Andalus is also counted among his deeds,[^b10.649] though after Ifrīqiyah had been conquered ʿUthmān sent ʿAbdullāh b. Nāfiʿ b. al-Ḥuṣayn and ʿAbdullāh b. Nāfiʿ b. ʿAbd Qays there by sea.[^b10.226]
 
 At sea he fought the Romans at Dhāt al-Ṣawārī.[^b10.649] Roused by what he had done in Ifrīqiyah and al-Andalus, they gathered to Constantine son of [[Hiraql|Heraclius]] and came against him in five hundred ships, a force the like of which had not been seen since Islam began.[^b10.237] Allāh sent down victory on the Muslims. Constantine fled, badly wounded, with what little was left of his army, and ʿAbdullāh stayed some days at Dhāt al-Ṣawārī before returning victorious.[^b10.238] During this expedition Muḥammad b. Abī Ḥudhayfah and Muḥammad b. Abī Bakr spoke against ʿUthmān, saying that his blood was lawful because he had appointed ʿAbdullāh, who had apostatised and disbelieved in the Qurʾān, and whose blood the Messenger of Allāh ﷺ had made lawful.[^b10.238]
 
@@ -67,7 +67,7 @@ In the year 34 he was among the commanders whom ʿUthmān summoned for consultat
 
 ## Death
 
-He kept apart from the *fitnah*, giving the pledge to no one, and settled at ʿAsqalān, or, it is said, at al-Ramlah.[^i4.95][^s11.387] At al-Ramlah, at the time of the dawn prayer, he said, "O Allāh, make the dawn prayer my last deed." He performed ablution and prayed, gave the salutation to his right, and as he went to give it to his left Allāh took his soul.[^i4.96b] According to another report he died while prostrating in the dawn prayer, or after it had ended.[^s5.224]
+He kept apart from the *fitnah*, giving the pledge to no one, and settled at ʿAsqalān, or, it is said, at al-Ramlah.[^i4.95][^s11.387] It is also said that he had set out from Egypt to ʿUthmān, leaving al-Sāʾib b. Hishām b. ʿUmayr as his deputy; on hearing that ʿUthmān had been killed he turned back, but Muḥammad b. Abī Ḥudhayfah had taken control of Egypt and kept him out, so he went on to ʿAsqalān, or, it is said, to al-Ramlah.[^i4.95] At al-Ramlah, at the time of the dawn prayer, he said, "O Allāh, make the dawn prayer my last deed." He performed ablution and prayed, gave the salutation to his right, and as he went to give it to his left Allāh took his soul.[^i4.96b] According to another report he died while prostrating in the dawn prayer, or after it had ended.[^s5.224]
 
 He has one ḥadīth from the Prophet ﷺ,[^i4.95b] and he is listed among the Companions who settled in Egypt.[^i4.95c]
 
@@ -77,15 +77,15 @@ He has one ḥadīth from the Prophet ﷺ,[^i4.95b] and he is listed among the C
 
 **The man who asked for a signal.** Sibṭ Ibn al-Jawzī identifies him as [[ʿAbbād b. Bishr]] ﵁; it is also said that he was ʿUmar.[^i4.95]
 
-**His appointment over Egypt.** It is placed in the year 25,[^i4.95d] the year in which al-Layth dates ʿAmr's removal. Khalīfah, [[al-Wāqidī]] and Abū Maʿshar place it in the year 27.[^i4.96][^b10.225b] Al-Layth puts the campaign against Ifrīqiyah in 27.[^i4.96]
+**His appointment over Egypt.** It is placed in the year 25,[^i4.95d] the year in which al-Layth dates ʿAmr's removal.[^i4.96] Khalīfah, [[al-Wāqidī]] and Abū Maʿshar place it in the year 27.[^i4.96][^b10.225b] Al-Layth puts the campaign against Ifrīqiyah in 27.[^i4.96]
 
 **The army of Ifrīqiyah.** It is given as ten thousand[^b10.225] and as twenty thousand.[^b10.226]
 
-**Dhāt al-Ṣawārī.** Al-Wāqidī places it in the year 31; Abū Maʿshar and al-Layth in the year 34.[^b10.237b][^i4.96]
+**Dhāt al-Ṣawārī.** Al-Wāqidī places it in the year 31; Abū Maʿshar and al-Layth in the year 34.[^b10.237b][^i4.96] The view that it was before 34 is judged the sound one.[^b10.261]
 
-**Ṣiffīn.** According to one account he kept apart from both [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and Muʿāwiyah.[^b10.650] Yet he also appears in Muʿāwiyah's council at Ṣiffīn, advising him to keep the water from the other army until night in the hope that they would return to their land.[^b10.499] It is said too that he was present at Ṣiffīn and lived until the year 57.[^i4.95]
+**Ṣiffīn.** According to one account he kept apart from both [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and Muʿāwiyah.[^b10.650] He also appears in Muʿāwiyah's council at [[Waqʿat Ṣiffīn|Ṣiffīn]], advising him to keep the water from the other army until night in the hope that they would return to their land.[^b10.499] It is said too that he was present at Ṣiffīn and lived until the year 57.[^i4.95]
 
-**Year of death.** The year 36 is given,[^i4.95] and judged the sound view; 37 and 59 are also reported.[^s11.387] He is also listed among those who died in 37.[^b10.650] ʿAbd al-ʿAzīz b. ʿImrān places his death in 59, at the end of Muʿāwiyah's reign.[^i4.96c]
+**Year of death.** The year 36 is given,[^i4.95] and judged the sound view; 37 and 59 are also reported,[^s11.387] as is 57.[^i4.95] He is also listed among those who died in 37.[^b10.650] ʿAbd al-ʿAzīz b. ʿImrān places his death in 59, at the end of Muʿāwiyah's reign.[^i4.96c]
 
 ## References
 
@@ -121,6 +121,6 @@ He has one ḥadīth from the Prophet ﷺ,[^i4.95b] and he is listed among the C
 [^b10.262]: *al-Bidāyah wa-l-Nihāyah*, 10:262.
 [^b10.270]: *al-Bidāyah wa-l-Nihāyah*, 10:270.
 [^b10.485]: *al-Bidāyah wa-l-Nihāyah*, 10:485.
-[^b10.499]: *al-Bidāyah wa-l-Nihāyah*, 10:499.
+[^b10.499]: *al-Bidāyah wa-l-Nihāyah*, 10:497–499.
 [^b10.649]: *al-Bidāyah wa-l-Nihāyah*, 10:649.
-[^b10.650]: *al-Bidāyah wa-l-Nihāyah*, 10:650.
+[^b10.650]: *al-Bidāyah wa-l-Nihāyah*, 10:647–650.

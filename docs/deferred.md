@@ -4634,3 +4634,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.96.01 — the conquest of Ifrīqiyah is dated «سنة ثمان», which does not fit the surrounding dates; reading taken: as printed in the ledger, and the note should not use this year
 - 2026-12-25 · ledger · B10.225.51 — ʿUthmān's brother «لأمه» (through their mother), where I4.94.03 has «من الرضاعة» (by suckling); reading taken: brother by suckling, with the other reported as another statement
 - 2026-12-25 · ledger · B10.650.51 — death under the year 37, beside 36, 57 and 59 in I4.95–96; reading taken: all kept as differing statements, no year tag
+- 2026-12-25 · verify · I4.94.04 — «أمة أشعرية» is printed where «أمه» (his mother) is expected; reading taken: his mother was an Ashʿarī woman
+- 2026-12-25 · verify · B10.649.52, B10.226.52 — al-Andalus is credited to ʿAbdullāh in his obituary, but 10:226 has ʿUthmān send two other commanders there; reading taken: both stated, the first as "counted among his deeds"
