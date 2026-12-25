@@ -38,7 +38,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:20
 
 *One of the first Muslims, an emigrant to al-Ḥabashah and a scribe of the Prophet ﷺ*
 
-Abū Saʿīd Khālid b. Saʿīd b. al-ʿĀṣ b. Umayyah al-Umawī ﵁ was a Companion of [[Quraysh]] and one of the first and foremost in accepting Islam.[^i2.202] [^s11.381] He emigrated to [[Abyssinia|al-Ḥabashah]],[^i2.202] wrote for the Prophet ﷺ,[^s11.382] and was put in charge of the *ṣadaqāt* of Madhḥij.[^i2.203] He was martyred at Marj al-Ṣuffar or at Ajnādayn.[^i2.204]
+Abū Saʿīd Khālid b. Saʿīd b. al-ʿĀṣ b. Umayyah al-Umawī ﵁ was a Companion from the [[Quraysh]] clan of Banū Umayyah and one of the first and foremost in accepting Islam.[^i2.202] [^s11.381] He emigrated to [[Abyssinia|al-Ḥabashah]],[^i2.202] wrote for the Prophet ﷺ,[^s11.382] and was put in charge of the *ṣadaqāt* of Madhḥij.[^i2.203] He was martyred at Marj al-Ṣuffar or at Ajnādayn.[^i2.204]
 
 ## Lineage and family
 
@@ -90,7 +90,7 @@ He is also reported to have been made governor of Ṣanʿāʾ and its districts 
 
 ## Under Abū Bakr
 
-Khālid came from Yemen to [[al-Madīnah al-Munawwarah|Madīnah]] wearing a robe of silk brocade, and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ ordered those present to tear it off him. Angered, Khālid asked ʿAlī whether the sons of ʿAbd Manāf had been overcome in the matter of command. ʿAlī answered: "Do you see it as a contest, or as a caliphate?" Khālid said that no one with a better right than them should be overcome in it, and ʿUmar sharply told him to be silent. ʿUmar reported the words to Abū Bakr, who was not moved by them.[^b9.542]
+Khālid came from Yemen to [[al-Madīnah al-Munawwarah|Madīnah]] wearing a robe of silk brocade, and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ ordered those present to tear it off him. Angered, Khālid asked ʿAlī whether the sons of ʿAbd Manāf had been overcome in the matter of command. ʿAlī answered: "Do you see it as a contest, or as a caliphate?" Khālid said that no one had a better right to this matter than they, and ʿUmar sharply told him to be silent. ʿUmar reported the words to Abū Bakr, who was not moved by them.[^b9.542]
 
 In the year 13 of the [[al-Hijrah ilā al-Madīnah|hijrah]] Abū Bakr was resolved to gather armies and send them to Syria.[^b9.541] It is said that the first banner he tied was for Khālid, and that ʿUmar turned him from the appointment by reminding him of what Khālid had said.[^b9.542] Abū Bakr removed him from Syria and put him over Taymāʾ, to stay there with the Muslims who were with him until further orders.[^b9.542] [^b9.543] It is also reported that Abū Bakr put him in command on the borderlands of Syria during the Riddah.[^i2.203] Jarīr b. ʿAbdullāh al-Bajalī was sent with him to Syria and asked his leave to go back and gather his people of Bajīlah.[^b9.524]
 
@@ -110,9 +110,9 @@ According to one account, Khālid married [[Umm Ḥakīm bint al-Ḥārith]] ﵂
 
 **Who concluded Umm Ḥabībah's marriage.** Khālid is named as the one who concluded the contract.[^b8.330] [^s11.196] It is also reported that it was [[ʿUthmān b. ʿAffān]] ﵁.[^i8.141] Al-Ṣāliḥī rejects this as incorrect, on the ground that ʿUthmān had returned from al-Ḥabashah before [[Ghazwat Badr al-Kubrā|Badr]]. It is also said that the Negus himself concluded it, having accepted Islam.[^s11.196]
 
-**Leaving Yemen.** In one account he remained with Farwah in his land until the Prophet ﷺ died.[^s6.393] According to Sayf b. ʿUmar, he returned to Madīnah when al-Aswad al-ʿAnsī took Ṣanʿāʾ and gained control of all Yemen.[^b9.429] [^b9.430]
+**Leaving Yemen.** In one account he remained with Farwah in his land until the Prophet ﷺ died.[^s6.393] In another, he returned to Madīnah when al-Aswad al-ʿAnsī took Ṣanʿāʾ and gained control of all Yemen.[^b9.429] [^b9.430]
 
-**His death.** Ibn Isḥāq, Khalīfah and al-Zubayr b. Bakkār say that he was martyred on the day of Marj al-Ṣuffar, and this is also reported from [[Mūsā b. ʿUqbah]]. Another report from Mūsā b. ʿUqbah, and Abū al-Aswad from ʿUrwah, place it on the day of Ajnādayn. The historians differ over which of the two battles came first.[^i2.204] It is also said that the one martyred at Marj al-Ṣuffar was a son of Khālid, and that Khālid himself fled to al-Ḥijāz.[^b9.544] The year of his death depends on the battle. Marj al-Ṣuffar falls among the events of the year 13,[^b9.541] [^b9.544] but is also dated to the year 14, while Ajnādayn is dated to Jumādā al-Ūlā of the year 12.[^b8.322]
+**His death.** Ibn Isḥāq, Khalīfah and al-Zubayr b. Bakkār say that he was martyred on the day of Marj al-Ṣuffar, and this is also reported from [[Mūsā b. ʿUqbah]]. Another report from Mūsā b. ʿUqbah, and Abū al-Aswad from ʿUrwah, place it on the day of Ajnādayn. The historians differ over which of the two battles came first.[^i2.204] It is also said that the one martyred at Marj al-Ṣuffar was a son of Khālid, and that Khālid himself fled to al-Ḥijāz.[^b9.544] The year of his death depends on the battle, and the battles too are dated differently. Ibn Isḥāq and al-Wāqidī date Ajnādayn to Jumādā al-Ūlā of the year 13, and Khālid is named among its dead with his brothers Abān and ʿAmr;[^b9.603] elsewhere it is placed in Jumādā al-Ūlā of the year 12.[^b8.322] Khalīfah b. Khayyāṭ dates Marj al-Ṣuffar to Jumādā al-Ūlā of the year 13, with Khālid commanding the Muslims and killed that day, though it is also said that the one killed was his brother ʿAmr, or his son. Ibn Kathīr holds the sound view to be that the battle was at the beginning of the year 14.[^b9.604]
 
 ## References
 
@@ -163,3 +163,5 @@ According to one account, Khālid married [[Umm Ḥakīm bint al-Ḥārith]] ﵂
 [^b9.543]: *al-Bidāyah wa-l-Nihāyah*, 9:543.
 [^b9.544]: *al-Bidāyah wa-l-Nihāyah*, 9:544, from Ibn Jarīr.
 [^b9.545]: *al-Bidāyah wa-l-Nihāyah*, 9:545.
+[^b9.603]: *al-Bidāyah wa-l-Nihāyah*, 9:603.
+[^b9.604]: *al-Bidāyah wa-l-Nihāyah*, 9:604.
