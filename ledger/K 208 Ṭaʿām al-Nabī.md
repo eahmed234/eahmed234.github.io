@@ -2,7 +2,7 @@
 
 - pages read: the reports listed below, each whole, from *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim* (the numbers given by the editors' notes of *Subul al-Hudā* 7:164–248).
 - taḥqīq: editors' notes in Muslim, entered only for glosses of foods and one identification.
-- feeds: Ṭaʿām al-Nabī
+- feeds: Ṭaʿām al-Nabī, Sahl b. Saʿd al-Sāʿidī
 - skipped: isnāds; parts of a report on another matter; variant wordings that add nothing; the numbers marked "not about this subject" in `review/Ṭaʿām al-Nabī.sahihayn.md`.
 - unsettled: none.
 
