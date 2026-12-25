@@ -471,7 +471,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Hishām b. ʿAmr al-ʿĀmirī]] ﵁ — entry in preparation
 - [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]] ﵁ — entry in preparation
 - [[ʿIkrimah b. Abī Jahl]] ﵁ — fierce opponent of the Prophet ﷺ who accepted Islam in the year of the Conquest[^i4.443]
-- [[ʿAttāb b. Asīd]] ﵁ — entry in preparation
+- [[ʿAttāb b. Asīd]] ﵁ — the Prophet's governor over Makkah
 - [[Umm Ḥakīm bint al-Ḥārith]] ﵂ — wife of ʿIkrimah ﵁ who obtained safety for him at the Conquest of Makkah[^i8.380]
 - [[Umm Kulthūm bint ʿUqbah]] ﵂ — entry in preparation
 - [[Abū al-ʿĀṣ b. al-Rabīʿ]] ﵁ — entry in preparation

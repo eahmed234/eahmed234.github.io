@@ -4206,3 +4206,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.356.10 — unclear whether the appointment after al-Ṭāʾif is quoted from ʿUmar b. Shabbah's book; reading taken: no source named for it
 - 2026-12-25 · ledger · I4.357.01 — «ومقتضاه» has no clear referent; reading taken: "its implication is that ʿAttāb lived after Abū Bakr", the "it" not identified
 - 2026-12-25 · ledger · I4.357.04 — the print has «رواة أبي عمر بن مهدي», perhaps for «رواية»; reading taken: "the narrators … of Abū ʿUmar b. Mahdī", as printed
+- 2026-12-25 · rewrite · I4.357.07 — the dream report has only «أنه أتى باب الجنة», with no name for who came; reading taken: "that he came to the gate of Paradise", "he" left as printed
