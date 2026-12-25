@@ -45,7 +45,7 @@ The Messenger of Allāh ﷺ was absent fifteen nights. He remained in Madīnah i
 ## Names and disputes
 Qarqarat al-Kudr is also called Qarārat al-Kudr. *Al-qarqarah* is a smooth land; *al-kudr* is a bird with a dusky tint in its colours, and the place became known by it, meaning that it is the resting-place of these birds.[^s4.173]
 
-The date is reported differently. [[Ibn Saʿd]] places the expedition in the middle of Muḥarram, at the head of twenty-three months; he also gives an expedition of Banī Sulaym on the sixth of Jumādā al-Ūlā at the head of twenty-seven months. [[Ibn Isḥāq]] is reported as saying Shawwāl of the second year and Muḥarram of the third year, without the expedition being named for either date.[^s4.172]
+The date is reported differently. [[Ibn Saʿd]] places the expedition in the middle of Muḥarram, at the head of twenty-three months; he also gives an expedition of Banī Sulaym on the sixth of Jumādā al-Ūlā at the head of twenty-seven months. [[Ibn Isḥāq]] dates the expedition of Qarqarat al-Kudr to Shawwāl of the second year.[^s4.172]
 
 The order and number of expeditions before Uḥud also differ. Ibn Isḥāq's order is: Banī Sulaym at al-Kudr, al-Suwayq, [[Ghazwat Dhī Amr|Dhū Amr]] (the expedition of Ghaṭafān), al-Furuʿ from Baḥrān, and Banī Qaynuqāʿ. Ibn Saʿd also counts five but differs in order, placing [[Ghazwat Banī Qaynuqāʿ]] first, on Saturday in the middle of Shawwāl after [[Ghazwat Badr al-Kubrā|Badr]]. Ibn Isḥāq's five are followed by Abū ʿUmar, al-Bayhaqī, [[Ibn Kathīr]], Ibn al-Qayyim and others. *Al-ʿUyūn* distinguishes this expedition from that of Qarqarat al-Kudr and counts six before [[Ghazwat Uḥud]], and *al-Mawrid* follows it.[^s4.172] See also [[Ghazwat al-Suwayq]].
 
