@@ -106,4 +106,4 @@ Passing through the valley of ʿUsfān on the [[Ḥajjat al-Wadāʿ|Farewell Pil
 [^s6.66]: *Subul al-Hudā*, 6:66.
 [^s8.250]: *Subul al-Hudā*, 8:250, from al-Nasāʾī, from Abū ʿAyyāsh al-Zuraqī.
 [^s8.461]: *Subul al-Hudā*, 8:461.
-[^i1.425]: *al-Iṣābah*, no. 644 (1:425), from Aḥmad.
+[^i1.425]: *al-Iṣābah*, no. 646 (1:425), from Aḥmad.
