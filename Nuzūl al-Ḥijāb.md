@@ -43,7 +43,7 @@ Thinking the guests had left, he came back and found them still sitting, so he w
 
 ## The verse
 
-The verse begins: "O you who believe, do not enter the houses of the Prophet unless leave is given you for a meal, without waiting for its readiness", and includes the command to speak to his wives "from behind a screen" (part of [[Sūrat al-Aḥzāb]], 33:53).[^bukh4792][^s11.201] It continues to the words "that is purer for your hearts and their hearts". The Prophet ﷺ went out and recited it to the people, and his wives were screened.[^musl1428] Anas said that he was the most knowledgeable of people about the *ḥijāb*, and that [[Ubayy b. Kaʿb]] ﵁ used to ask him about it.[^bukh6238]
+The verse begins: "O you who believe, do not enter the houses of the Prophet unless leave is given you for a meal, without waiting for its readiness", and runs on to the words "from behind a screen" (part of [[Sūrat al-Aḥzāb]], 33:53).[^bukh4792][^s11.201] In another report it continues as far as the words "that is purer for your hearts and their hearts". The Prophet ﷺ went out and recited it to the people, and his wives were screened.[^musl1428] Anas said that he was the most knowledgeable of people about the *ḥijāb*, and that [[Ubayy b. Kaʿb]] ﵁ used to ask him about it.[^bukh6238]
 
 ## Sawdah after the screen
 
