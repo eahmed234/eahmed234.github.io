@@ -4086,3 +4086,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · M1479.14 — one route names Ḥafṣah and Umm Salamah as the two women, the others ʿĀʾishah and Ḥafṣah; reading taken: entered as a difference between routes
 - 2026-12-25 · ledger · M1479.08 — the report calls al-Taḥrīm 5 «آية التخيير», while others give that name to al-Aḥzāb 28; reading taken: as printed
 - 2026-12-25 · ledger · K4912.01, M1474.01 — the honey was drunk with Zaynab in one report and with Ḥafṣah in another (al-Qāḍī prefers Zaynab, M1474.05); reading taken: both reports as printed
+## Ṣalāt al-Khawf
+- 2026-12-25 · rewrite · S8.251.04–05 — whether the gradings of the chains are al-ʿIrāqī's or al-Ṣāliḥī's is not clear; reading taken: the gradings stated, no speaker named for them
+- 2026-12-25 · verify · S8.252.01 — the clause «على أن الخطاب خطاب مواجهة، لا خطاب تخصيص» after the view of Makḥūl and others may be a reply to it, and is unclear as printed; reading taken: only the view and its appeal to the verse are stated
+- 2026-12-25 · fix · S 8:250–251 — ledger has no entry for ʿAlī's report through al-Ḥārith (one rakʿah with each group), on which the weakness is passed; whether the «ركعتين ركعتين» statement shares that chain is not said; reading taken: the weakness is stated of the one-rakʿah report only
