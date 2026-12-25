@@ -4393,3 +4393,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.312.02 — Jarīr's pledge "on the hijrah" (al-Ṭabarānī) beside "on Islam" (K58.03); reading taken: each as its report words it
 - 2026-12-25 · ledger · B10.424.01 — Qarqīsiyāʾ here against Hamadhān from ʿUthmān's time (B10.491.01, B11.245.01); reading taken: Hamadhān under ʿUthmān; the list's Qarqīsiyāʾ not given as ʿUthmān's appointment
 - 2026-12-25 · ledger · B11.245.02 — al-Wāqidī's death in 51 at al-Sarāh, with 54 and 56 as other views, against 51 or 54 (I1.583.04); reading taken: all reported with their qualifiers
+
+## General
+- 2026-12-25 · verify · B11.244.01 (ledger of Ḥārithah b. al-Nuʿmān) — its English and title give the year as 50, but 11:244 falls after the heading of year 51 (11:227); reading taken: the Jarīr note does not report a death in 50; the Ḥārithah note and ledger are not changed
