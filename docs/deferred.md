@@ -4033,3 +4033,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Salamah b. ʿAbd al-Asad
 - 2026-12-25 · verify · I4.132.01 — he is called the first to emigrate with his wife to al-Ḥabashah and then to Madīnah, while Ibn Isḥāq (I8.404–405, S 3:224) has him reach Madīnah without her; reading taken: only the priority in al-Ḥabashah (S 11:187) and in reaching Madīnah (S 3:224) is stated
 - 2026-12-25 · fix · I 3:475 (I3.475.04) — «وأنكر الواقدي ذلك» is followed by «وزعم أن أباه مات قبل الإسلام», which does not bear on the joint conversion, so what al-Wāqidī denied is unclear (text may have dropped); reading taken: "According to one report…", with no denial by al-Wāqidī attached
+## al-Thalāthah alladhīna Khullifū
+- 2026-12-25 · rewrite · S5.475.08–09 — which two of the three are «الأول» and «الثاني» is not stated; reading taken: the two reasons are given without names
+- 2026-12-25 · rewrite · S5.478.10, S5.479.02 — Ibn ʿAbbās's report of three deferred for a year does not name them and stands against the fifty nights of Kaʿb's ḥadīth; reading taken: both reported under Disputes
+- 2026-12-25 · rewrite · S5.476.08 — «وهلاك بذلك» as printed, probably the messenger to Hilāl too; reading taken: the messenger is named for Kaʿb and Murārah only
+- 2026-12-25 · verify · S5.477.08 — who says «فما ظننت أنه يرفع رأسه» (of Hilāl) is not clear; reading taken: "it was not thought", no speaker named
+- 2026-12-25 · fix · S 5:475 — «الأول» and «الثاني» follow the names of Murārah and Hilāl, which may or may not identify them; reading taken: two of the three, without naming which
+- 2026-12-25 · fix · S 5:476 — «وهلاك» read as a misprint for Hilāl (replaces the rewrite line on S5.476.08); reading taken: the messenger took the order to Murārah and Hilāl, the print given in the footnote
