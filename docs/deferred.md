@@ -4584,3 +4584,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Kaʿb b. Asad
 - 2026-12-25 · ledger · S4.374.05 — «وكان رجلا فيه حدة» does not say which man had the sharp temper (it most naturally refers to the Saʿd who was exchanging insults, not to Kaʿb); reading taken: left as "he"
 - 2026-12-25 · rewrite · S4.327.02 — Kaʿb will not follow the word of «هذا الإسرائيلي», and who is meant is not clear; reading taken: the note says only that Kaʿb held to what he had said
+
+## ʿUsfān
+- 2026-12-25 · rewrite · K3085 — Anas's report has the return «من عسفان» with Ṣafiyyah, who was taken at Khaybar; reading taken: the note gives the report as printed, adding only that she was taken at Khaybar
