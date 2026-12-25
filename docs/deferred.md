@@ -13,6 +13,9 @@
 - 2026-12-25 · verify · M1474.05 — the editors' note on Muslim prints only «القاضي», with no name; reading taken: "al-Qāḍī", not expanded to ʿIyāḍ (the glossary's expansion rests on *Subul*'s key)
 - 2026-12-25 · fix · S11.145 — ledger has no entry for the other order reported from Ibn ʿAqīl (the printed list is garbled); reading taken: the note says only that it has Umm Ḥabībah fourth and Maymūnah before Juwayriyah
 
+## Sariyyat Abān b. Saʿīd ilā Najd
+- 2026-12-25 · rewrite · S6.128.12 — «ويريد» does not construe (perhaps «ويؤيده»), so whose remark follows al-Dhuhlī's preference is unclear; reading taken: only that al-Dhuhlī preferred the report with «يا أبان اجلس»
+
 ## Kaʿb b. al-Ashraf
 - 2026-12-24 · rewrite · S6.25.22 — Kaʿb is given the kunyah Abū Nāʾilah (Ibn ʿUqbah), which the chapter otherwise gives Silkān b. Salāmah; reading taken: stated as Ibn ʿUqbah's, without comment
 
