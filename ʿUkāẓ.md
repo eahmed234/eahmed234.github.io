@@ -6,7 +6,7 @@ aliases:
   - "Sūq ʿUkāẓ"
   - "Market of ʿUkāẓ"
 type: place
-primary_source: "[[Subul al-Hudā war-Rashād]] (1:387; 2:134, 152, 186–187, 449–457; 3:201; 4:310–311; 5:44; 6:409, 430); al-Iṣābah (2:495; 8:116); Ṣaḥīḥ al-Bukhārī, nos. 773, 2731, 4519; Ṣaḥīḥ Muslim, no. 449"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:387; 2:134, 152, 186–187, 449–457; 3:201; 4:310–311; 5:44; 6:409, 430); al-Iṣābah (2:495; 4:546; 8:116); Ṣaḥīḥ al-Bukhārī, nos. 773, 2731, 4519; Ṣaḥīḥ Muslim, nos. 449, 832"
 location: "Near [[Makkah al-Mukarramah|Makkah]], beyond Qarn al-Manāzil; also described as near [[ʿArafāt]]"
 primary_events:
   - "[[Ḥarb al-Fijār]]"
@@ -39,7 +39,7 @@ In the Jāhiliyyah, horsemen of Banū al-Qayn carried off the young [[Zayd b. �
 
 The [[Ḥarb al-Fijār|War of al-Fijār]] broke out between [[Quraysh]], with those of [[Banū Kinānah|Kinānah]] who were with them, and Qays ʿAylān. Word that al-Barrāḍ had killed ʿUrwah al-Raḥḥāl reached Quraysh while they were at ʿUkāẓ in the sacred month. Two of the war's recorded days, Shamẓah and al-ʿAblāʾ, were fought near ʿUkāẓ. On the last of its days, [[Banū Hawāzin|Hawāzin]] and Kinānah came to ʿUkāẓ to meet as they had agreed the year before, and there [[ʿUtbah b. Rabīʿah]] called for peace between the two lines.[^s2.152]
 
-It is related that Quss b. Sāʿidah addressed the people at ʿUkāẓ before the mission, gave them the good news of the Prophet's ﷺ coming and urged them to follow him.[^s2.186] In a report of the delegation of Iyād, the Prophet ﷺ said that it was as though he saw Quss in the market of ʿUkāẓ on a reddish-grey camel, addressing the people.[^s2.186] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged all the chains of this report weak. Al-Bayhaqī held that the several routes, though some are weak, show that it has a basis, and [[Ibn Kathīr]] likewise that they support one another in establishing the basis of the story. Al-Shaykh al-Suyūṭī held that when the route of Khalaf b. Aʿyan is added to the best of its routes, it is without hesitation ḥasan. [[al-Ṣāliḥī|Al-Ṣāliḥī]] concluded that it is weak but not forged, against Ibn al-Jawzī and those who followed him.[^s2.187]
+It is related that Quss b. Sāʿidah addressed the people at ʿUkāẓ before the mission, gave them the good news of the Prophet's ﷺ coming and urged them to follow him.[^s2.186] In a report of the delegation of Iyād, the Prophet ﷺ said that it was as though he saw Quss in the market of ʿUkāẓ on a reddish-grey camel, addressing the people.[^s2.186] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged all the chains of this report weak. Al-Bayhaqī held that the several routes, though some are weak, show that it has a basis, and [[Ibn Kathīr]] that the routes, for all their weakness, as it were support one another in establishing the basis of the story. Al-Shaykh al-Suyūṭī held that when the route of Khalaf b. Aʿyan is added to the best of its routes, it is without hesitation ḥasan. [[al-Ṣāliḥī|Al-Ṣāliḥī]] concluded that it is weak but not forged, against Ibn al-Jawzī and those who followed him.[^s2.187]
 
 In a report through a narrator judged weak, [[Khawlah bint Thaʿlabah]] ﵂ reminded [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, during his rule as Commander of the Believers, that she had known him when he was called ʿUmayr in the market of ʿUkāẓ, frightening the boys with his stick.[^i8.116]
 
@@ -54,6 +54,8 @@ The Prophet ﷺ spent ten years following the people to their halting places, at
 At ʿUkāẓ he also asked a group of Banū ʿĀmir b. Ṣaʿṣaʿah to protect him, telling them that he would compel none of them to anything. They answered that they would not believe in him but would protect him until he had conveyed his message. Bayḥarah b. Firās al-Qushayrī then rebuked them, ordered the Prophet ﷺ to leave, and prodded his she-camel so that she threw him. Three men who came to his defence later accepted Islam and were killed as martyrs.[^s2.455]
 
 A man of the delegation of Muḥārib, which came in 10 AH, admitted to the Prophet ﷺ that at ʿUkāẓ, while he was going round the people, he had spoken to him in the ugliest words and given him the ugliest answer. He thanked Allāh for keeping him alive until he believed, and asked the Prophet ﷺ to seek forgiveness for him for having answered him back; the Prophet ﷺ told him that Islam wipes out the unbelief that came before it.[^s6.409]
+
+ʿAmr b. ʿAbasah al-Sulamī ﵁ came to the Prophet ﷺ in Makkah, while the Prophet ﷺ was still keeping hidden, and told him that he would follow him.[^musl832] In another report ʿAmr came to him while the Prophet ﷺ was staying at ʿUkāẓ, was told that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵄ were with him in this matter, and thereupon accepted Islam.[^i4.546]
 
 ## Later mentions
 
@@ -73,6 +75,7 @@ At [[Ghazwat al-Ḥudaybiyah|al-Ḥudaybiyah]], [[ʿUrwah b. Masʿūd al-Thaqaf�
 [^bukh4519]: *Ṣaḥīḥ al-Bukhārī*, no. 4519.
 [^musl449]: *Ṣaḥīḥ Muslim*, no. 449, editor's note (taḥqīq), quoting *al-Qāmūs*.
 [^musl449a]: *Ṣaḥīḥ Muslim*, no. 449.
+[^musl832]: *Ṣaḥīḥ Muslim*, no. 832.
 [^s1.387]: *Subul al-Hudā*, 1:387, from al-Zuhrī.
 [^s2.134]: *Subul al-Hudā*, 2:134; the report of the monk from Ibn al-Jawzī.
 [^s2.152]: *Subul al-Hudā*, 2:152.
@@ -89,4 +92,5 @@ At [[Ghazwat al-Ḥudaybiyah|al-Ḥudaybiyah]], [[ʿUrwah b. Masʿūd al-Thaqaf�
 [^s6.409]: *Subul al-Hudā*, 6:409, from Ibn Saʿd.
 [^s6.430]: *Subul al-Hudā*, 6:430.
 [^i2.495]: *al-Iṣābah*, no. 2897 (2:495).
+[^i4.546]: *al-Iṣābah*, no. 5918 (4:546), from al-Ṭabarānī and Abū Nuʿaym.
 [^i8.116]: *al-Iṣābah*, no. 11118 (8:116), from Khulayd b. Daʿlaj, who is weak; the report calls the woman Khawlah bint Ḥakīm, an error.
