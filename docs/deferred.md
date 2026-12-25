@@ -4110,3 +4110,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.362.12 — «شانين» is unexplained; reading taken: left untranslated
 - 2026-12-25 · ledger · K4091.05 — the print's «وهو رجل أعرج» would make Ḥarām lame, against the rest of the report; reading taken: a lame man went with him, Ḥarām not called lame
 - 2026-12-25 · rewrite · K4091 / S6.363.11 — al-Bukhārī tells of ʿĀmir's death within its report of the seventy riders, while the delegation is dated both after and before the Conquest; reading taken: the note reports each as printed and does not reconcile them
+
+## Wafd Ṭayyiʾ
+- 2026-12-25 · ledger · S6.358.15 — the print has «علقمة بن غيلان», against «علقمة بن علاثة» in the Ṣaḥīḥayn; reading taken: kept as printed in the ledger, the fourth man to be named from K4351 / K3344 / M1064
+- 2026-12-25 · ledger · S6.358.12 — the speaker of «قال» before «في زاد المعاد، وفي العيون» is unclear; reading taken: no speaker named
+- 2026-12-25 · ledger · S6.359.05 — the sense of «ولو أرادك بالأهدى» is unclear; reading taken: left open, only the first clause to be used
