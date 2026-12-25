@@ -4517,3 +4517,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Muddaththir
 - 2026-12-25 · rewrite · S 2:239, 2:271 — no page read states in so many words that the sūrah is Makkan; reading taken: period and `makki` tag kept, from its revelation after the pause following Ḥirāʾ
 - 2026-12-25 · rewrite · S2.239.07 — «ويمكن أن يكون المجيء…» follows «قال الحافظ» without marking where the quotation ends; reading taken: given as Ibn Ḥajar's suggestion
+
+## Wādī al-Qurā
+- 2026-12-25 · verify · S11.341.07 — «والأول أصح» may refer to the place of Usāmah's death or to his age; reading taken: both places reported, neither preferred
+- 2026-12-25 · verify · I6.472.03 — the Prophet's ﷺ reply «دعوا أسد الهومات وواديه وعوض الفزاري سواه» on the palm-stalk is obscure; reading taken: the grant and Ward's taking the stalk are reported, the reply is left out
