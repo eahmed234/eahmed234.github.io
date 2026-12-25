@@ -4574,3 +4574,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Kisrā
 - 2026-12-25 · verify · S11.362.01 — Subul 11:362 quotes al-Bukhārī with words naming al-Mundhir b. Sāwā as Kisrā's deputy that al-Bukhārī 4424 does not have; reading taken: the identification is cited to Subul alone
+
+## ʿĀmir b. al-Ṭufayl
+- 2026-12-25 · ledger · I3.474.04, I3.474.05 — the words of the pledge asked about «أعنة الخيل» are defective in the print (manuscripts differ or are blank), and who asks and who refuses is not certain; reading taken: the entry gives the words with a gap; a note should not state the condition
+- 2026-12-25 · ledger · S10.260.01 — the chapter heading has «زيد بن قيس» where the text has Arbad; reading taken: heading as printed, the man called Arbad
+- 2026-12-25 · ledger · S10.260.08 — «فلما أتى على رسول الله … فقال» looks faulty; reading taken: as printed, no timing drawn from it
+- 2026-12-25 · verify · S3.183.01 — the print has «با بني قيلة»; reading taken: the vocative «يا», the note says "the sons of Qaylah, meaning the Anṣār"
