@@ -4382,3 +4382,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S9.91.01–S9.92.01 — the report names only «عبد الله»; reading taken: not used in the note, which gives the *al-Iṣābah* account only
 - 2026-12-25 · rewrite · I4.85.05 — whose hair he was given; reading taken: the Prophet's ﷺ
 - 2026-12-25 · verify · S 11:387 — the chapter on the scribe «عبد الله بن زيد» (the document for Ḥadas of Lakhm) gives no lineage; reading taken: not used in the note, which gives only the Jurash document of B 8:346
+## Maḥmūd b. Maslamah
+- 2026-12-25 · ledger · I6.36.03 — Ibn al-Kalbī's report prints «رمي محمد بن مسلمة», though the sequel has the Prophet ﷺ turn to «أخيه» (likely for Maḥmūd); reading taken: the print kept, "Muḥammad", with a note
+- 2026-12-25 · ledger · I6.36.05 — «كناية» and «كنانة» printed for one man; reading taken: both kept as printed
+- 2026-12-25 · ledger · I6.36.09 — whether the sentence on the shared grave is still Ibn Saʿd's; reading taken: no speaker named
+- 2026-12-25 · verify · I6.36.03, I6.36.04 — the print's «محمد» as the one struck makes «أخيه» ambiguous; reading taken: the note names no one as struck ("the brother of the man it struck")
