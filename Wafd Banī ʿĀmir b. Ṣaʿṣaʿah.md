@@ -26,7 +26,7 @@ The [[ʿĀm al-Wufūd|delegation]] (*wafd*) of Banū ʿĀmir b. Ṣaʿṣaʿah c
 
 The three chiefs were also the devils of their people. ʿĀmir's people had urged him to accept Islam, since others had done so. He answered that he had sworn not to stop until the Arabs followed at his heel, and asked whether he was now to follow at the heel of a young man of [[Quraysh]].[^s6.361]
 
-He told Arbad that when they came to the man ʿĀmir would divert the man's face from Arbad, who was then to fall on him with the sword. In another report he argued that if Arbad killed Muḥammad ﷺ, the people would do no more than hold to the blood money, being averse to war, and that they would pay it. Arbad agreed.[^s6.361]
+ʿĀmir told Arbad that when they came to the man, he would divert the man's face from Arbad, who was then to fall on him with the sword. In another report he argued that if Arbad killed Muḥammad ﷺ, the people would do no more than hold to the blood money, being averse to war. "We shall give them the blood money," he said, and Arbad agreed.[^s6.361]
 
 ## The audience
 
