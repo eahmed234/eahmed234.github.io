@@ -70,7 +70,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ghazwat Uḥud]] (Shawwāl 3 AH; the day is disputed[^s4.242]) — the Battle of Uḥud, which turned against the Muslims when most of the archers left their post[^s4.195]
 - [[Ghazwat Ḥamrāʾ al-Asad]] (the day after the return from Uḥud[^s4.308]) — the pursuit of Abū Sufyān by those who had fought at Uḥud[^s4.308]
 - [[Sariyyat Abī Salamah ilā Qaṭan]] — entry in preparation
-- [[Sariyyat ʿAbdillāh b. Unays]] — entry in preparation
+- [[Sariyyat ʿAbdillāh b. Unays]] — ʿAbdullāh b. Unays's ﵁ mission against Sufyān b. Khālid, who was gathering men to attack the Prophet ﷺ[^s6.36]
 - [[Sariyyat al-Rajīʿ]] (dated to Ṣafar of the third year[^s6.39], but after Uḥud, where one of the party had fought[^s6.41]) — the betrayal and killing of a party of Companions by Banū Liḥyān[^s6.40]
 - [[Maʾsāt Biʾr Maʿūnah]] (Ṣafar, thirty-six months from the Hijrah[^s6.57]) — the killing of seventy men of the Anṣār sent to teach the Qurʾān[^musl677]
 - [[Ghazwat Banī al-Naḍīr]] (after Uḥud[^s4.330]) — the siege of a Jewish tribe of Madīnah and its departure from the city[^s4.323][^s4.324]
@@ -703,6 +703,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s4.195]: *Subul al-Hudā*, 4:195.
 [^s4.308]: *Subul al-Hudā*, 4:308.
 [^s6.39]: *Subul al-Hudā*, 6:39.
+[^s6.36]: *Subul al-Hudā*, 6:36.
 [^s6.41]: *Subul al-Hudā*, 6:41.
 [^s6.40]: *Subul al-Hudā*, 6:40.
 [^s6.57]: *Subul al-Hudā*, 6:57.

@@ -3973,3 +3973,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S11.360.01 — the page names Ṣafwān b. Umayyah among men sent to by al-Ṣalṣal, with chiefs "of Banū ʿĀmir", without saying which Ṣafwān; reading taken: named, not linked to the Qurashī Ṣafwān b. Umayyah
 - 2026-12-25 · fix · S11.362.12 — «وأسلموا» may be the last of Bādhān's instructions or a report that the Asāwirah accepted Islam; reading taken: the note says only that he told them to follow this man
 - 2026-12-25 · fix · S11.371.10–11 — replaces the rewrite line above: listing Mālik b. ʿAbdillāh beside Mālik b. Murārah may count one man twice; reading taken: Mālik b. ʿAbdillāh is no longer listed among the envoys in Rusul al-Nabī
+
+## Sariyyat ʿAbdillāh b. Unays
+- 2026-12-25 · rewrite · S6.36.13 / S6.40.71 / S6.39.71 — setting out dated to Muḥarram at thirty-five months (by the count, year 4), but the killing is reported as preceding al-Rajīʿ (Ṣafar, year 3); reading taken: both stated, no year tag
