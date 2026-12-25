@@ -3567,4 +3567,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.197.04 — «إني صنعت هذه» read as «أنى»; reading taken: "Where was this made?"
 - 2026-12-24 · ledger · S7.197.08 — «فغدا على رسول الله … وأبو بكر»; reading taken: both came to ʿItbān in the morning
 - 2026-12-24 · ledger · S7.199.10 — «وعليها الحجاب» does not say whose apartment; reading taken: no name given
+- 2026-12-24 · ledger · S7.204.06 — al-Bazzār's chain is printed «من طريق حسان بن سياه وفيه», a remark on Ḥassān apparently lost; reading taken: no verdict on the report
+- 2026-12-24 · ledger · S7.205.03 — «فأخذ يهديه، ثم قال: رأيته» does not name who speaks; reading taken: the narrator
+- 2026-12-24 · ledger · S7.205.04 — «علي بن الأثير» looks wrong for a narrator; reading taken: as printed
+- 2026-12-24 · ledger · S7.205.08 — the grapes report has a «very feeble» chain and al-Bayhaqī's «strong» side by side; reading taken: both gradings, as printed
+- 2026-12-24 · ledger · S7.210.07, S7.210.08 — the words after «قال فيه» on Ḥafṣ, Yūsuf and Aṣram are missing; reading taken: only «abandoned» where printed, no quotation
+- 2026-12-24 · ledger · S7.216.04 — «فيجر رجاله» after Saʿīd b. ʿUtaybah is unintelligible; reading taken: no verdict on him
+- 2026-12-24 · ledger · S7.217.01 — Muslim's onion report ends «وتجمعا»; reading taken: word left out, cite Muslim itself
+- 2026-12-24 · ledger · S7.217.03 — Abū Ayyūb's report has the Prophet ﷺ say «أستحي من الملائكة» with no question before it; reading taken: as printed, to be checked in the Ṣaḥīḥayn pass
 - 2026-12-24 · ledger · S7.201.07 — the ḥadīths of Muʿādh and Jābir on harīsah break off with no collector or verdict; reading taken: no verdict on them
