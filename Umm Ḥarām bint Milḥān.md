@@ -9,7 +9,6 @@ tags:
   - sahabiyyah
   - female
   - ansar
-  - khazraj
   - unverified
 nisbah: "al-Anṣāriyyah"
 father: "Milḥān b. Khālid"
@@ -46,17 +45,19 @@ Those who narrated from her include ʿUbādah, ʿUmayr b. al-Aswad, ʿAṭāʾ b
 
 ## The sea campaign and her death
 
-She went out with ʿUbādah on campaign the first time the Muslims sailed the sea, with Muʿāwiyah,[^bukh2799] in the company of the daughter of Qaraẓah.[^bukh2877] The campaign was that of Cyprus, in the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, and among the Companions in the army were [[Abū Dharr al-Ghifārī|Abū Dharr]] and [[Abū al-Dardāʾ]] ﵄.[^i8.376] On the return a mount was brought for her to ride. It threw her, her neck was broken and she died.[^bukh2894][^bukh2799]
+She went out with ʿUbādah on campaign the first time the Muslims sailed the sea, with Muʿāwiyah,[^bukh2799] in the company of the daughter of Qaraẓah.[^bukh2877] The campaign was that of Cyprus, in the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, and among the Companions in the army were [[Abū Dharr al-Ghifārī|Abū Dharr]] and [[Abū al-Dardāʾ]] ﵄.[^i8.376] On the return a mount was brought for her to ride. It threw her, her neck was broken and she died.[^bukh2894][^bukh2799] In one report the mount was a she-mule.[^musl1912]
 
 ## Disputed points
 
-Abū ʿUmar said that he had not come upon a sound name for her. It is said that she was al-Rumayṣāʾ or al-Ghumayṣāʾ; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this, holding that the sound view is that this describes Umm Sulaym.[^i8.375] Ibn ʿAbd al-Barr is also quoted as saying that Umm Sulaym was both al-Rumayṣāʾ and al-Ghumayṣāʾ, and Umm Ḥarām al-Rumayṣāʾ.[^musl2456b]
+Abū ʿUmar said that he had not come upon a sound name for her. It is said that she was al-Rumayṣāʾ or al-Ghumayṣāʾ; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this, holding that the sound view is that this describes Umm Sulaym.[^i8.375] Ibn ʿAbd al-Barr is quoted as saying that Umm Sulaym was both al-Rumayṣāʾ and al-Ghumayṣāʾ, and Umm Ḥarām al-Rumayṣāʾ.[^musl2456b]
 
 In some reports she was already ʿUbādah's wife when the Prophet ﷺ had the dream;[^bukh2788][^musl1912] in others ʿUbādah married her afterwards.[^bukh2877][^musl1912]
 
-According to one report of Anas, she was thrown when the returning army had alighted in al-Shām.[^bukh2799] Ibn al-Athīr says that she was buried in Cyprus,[^i8.376] and most writers of *sīrah* and reports held that she and her husband sailed to Cyprus, where she fell, died and was buried.[^musl1912b] On their reading, "in the time of Muʿāwiyah" means the time of his campaign by sea, not of his caliphate.[^musl1912b] Ibn al-Athīr dates the campaign to 27 AH,[^i8.376] and Ibn Zabr likewise places her death in Cyprus in that year.[^b9.217] Ibn Jarīr, following [[al-Wāqidī]], places the conquest of Cyprus, in which she died, in 28 AH.[^b10.228]
+According to one report of Anas, she was thrown when the returning army had alighted in al-Shām.[^bukh2799] Ibn al-Athīr says that she was buried in Cyprus,[^i8.376] and most writers of *sīrah* and reports held that she and her husband sailed to Cyprus, where she fell, died and was buried.[^musl1912b] On their reading, "in the time of Muʿāwiyah" means the time of his campaign by sea, not of his caliphate.[^musl1912b]
 
-As to the daughter of Qaraẓah, Abū ʿUmar says that Muʿāwiyah's wife Fākhitah bint Qaraẓah went with him, while a report from Ibn Lahīʿah names his wife on the campaign as Kanūd bint Qaraẓah.[^i8.376]
+Ibn al-Athīr dates the campaign to 27 AH,[^i8.376] and Ibn Zabr likewise places her death in Cyprus in that year.[^b9.217] Ibn Jarīr, following [[al-Wāqidī]], places the conquest of Cyprus in 28 AH, and she died in that campaign.[^b10.228] Ibn al-Jawzī entered her death under a much later year. [[Ibn Kathīr]] holds that the correct view, and the only one the scholars mention, is that she died in 27 AH, in the caliphate of ʿUthmān, and that her grave is in Cyprus.[^b11.309][^b11.310]
+
+As to the daughter of Qaraẓah, Abū ʿUmar says that Muʿāwiyah's wife Fākhitah bint Qaraẓah went with him, while a report from Ibn Lahīʿah names his wife on the campaign as Kanūd bint Qaraẓah. Ibn Ḥajar suggests that Fākhitah was perhaps nicknamed Kanūd; he also writes that she was her sister, Muʿāwiyah having married one after the other.[^i8.376]
 
 ## References
 
@@ -81,3 +82,5 @@ As to the daughter of Qaraẓah, Abū ʿUmar says that Muʿāwiyah's wife Fākhi
 [^i8.409]: *al-Iṣābah*, no. 12077 (8:409).
 [^b9.217]: *al-Bidāyah wa-l-Nihāyah*, 9:217.
 [^b10.228]: *al-Bidāyah wa-l-Nihāyah*, 10:228.
+[^b11.309]: *al-Bidāyah wa-l-Nihāyah*, 11:309.
+[^b11.310]: *al-Bidāyah wa-l-Nihāyah*, 11:310.

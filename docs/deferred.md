@@ -4329,3 +4329,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I8.375.08 — whether «وثبت ذلك في صحيح البخاري» is still Abū ʿUmar's speech or Ibn Ḥajar's; reading taken: no speaker named for it
 - 2026-12-25 · ledger · I8.376.09 — «وهي أختها» does not fit «كانت تلقب كنود», an "or" may be missing; reading taken: as printed, kept a hedge
 - 2026-12-25 · ledger · K2894.04 — the report has ʿUbādah marry her after the dream (so also K2877.05, M1912.11), while K2788.01 has her already his wife at it; reading taken: each entry keeps its report's wording; a note states the marriage and no order of the two
+- 2026-12-25 · verify · B11.309.22, B10.228.21 — Ibn Kathīr says the scholars mention no year but 27, while he himself reports Ibn Jarīr, after al-Wāqidī, putting the conquest of Cyprus, in which she died, under 28; reading taken: both years kept, the verdict given as his
