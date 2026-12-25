@@ -2,7 +2,7 @@
 
 - pages read: K 4349–4354 in full; M 1064 in full with the editors' notes; of M 1218 only the passage on ʿAlī's arrival.
 - taḥqīq: the editor's note on ʿĀmir b. al-Ṭufayl (M 1064).
-- feeds: Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman
+- feeds: Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman, ʿĀmir b. al-Ṭufayl
 - skipped: the man who objected to the division and the reports of the Khawārij; the episode of Fāṭimah in M 1218.
 - unsettled: none.
 
