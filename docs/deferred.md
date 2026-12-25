@@ -3549,3 +3549,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Qubāʾ
 - 2026-12-24 · rewrite · S3.268.14 — who reports that the Prophet ﷺ built the mosque and set its qiblah («روى» with no clear subject); reading taken: "is reported to have", no transmitter named in the text
 - 2026-12-24 · verify · S3.267.26 — «روى الحافظ والسيد- يعني لعامة المسلمين أو للنبي» is printed with no object for «روى»; reading taken: the words explain in what sense ʿAmmār was "the first to build a mosque", no speaker named
+## ʿAmr b. Umayyah al-Ḍamrī
+- 2026-12-24 · ledger · I4.496.06–.11 — not clear where Ibn Saʿd's words end after «قال ابن سعد»; reading taken: only .04 and .05 are attributed to him, the rest stand as the entry's own statements
+- 2026-12-24 · ledger · I4.496.10 — «رجال العرب جزأة ونجدة», perhaps for «جرأة»; reading taken: the doubtful word is left out ("one of the men of the Arabs for gallantry")
