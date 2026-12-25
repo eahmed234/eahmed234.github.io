@@ -3758,3 +3758,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · fix · S 3:353 (S3.353.06) — «فأحرقته»: the pronoun may be the man or the house; reading taken: the spark "burned him, or the house"
 - 2026-12-24 · verify · S3.358.03 — it is unclear whether «وكان اللفظ الذي ينادي به بلال» is still al-Ḥāfiẓ's words or the author's; reading taken: not attributed to Ibn Ḥajar, given as Saʿīd b. al-Musayyab's *mursal* report
 - 2026-12-24 · verify · S3.360.09 — the judgement that al-Suhaylī's reconciliation is strained may be al-Ḥāfiẓ's or the author's (the quotation is not closed in the print); reading taken: "has been judged strained", no judge named
+
+## Bayt al-Nabī
+- 2026-12-25 · ledger · S7.354.01 — the report introduced by the chain remark on Mubārak b. Faḍālah is missing from the print; reading taken: nothing taken from it
+- 2026-12-25 · ledger · S7.354.09 — «وصلّى عليه، وهو فوقه» (the bed); reading taken: the funeral prayer was said over him while he was on it
+- 2026-12-25 · ledger · S7.355.02 — «فيسقّط به … فسقطه» is unclear (perhaps «يُسعط»); reading taken: the sweat was "given to him", manner not stated
+- 2026-12-25 · ledger · S7.356.08 — «عن ابن عباس … قالت» (Muslim's report of the leather bedding); reading taken: no narrator named from this page
+- 2026-12-25 · ledger · S7.357.09 — «صفوان ابن عساكر» looks misprinted; reading taken: the name not to be used
+- 2026-12-25 · ledger · S7.358.08 — «كساء من هذه المائدة» is unclear; reading taken: a cloak got at Khaybar, the word left out
+- 2026-12-25 · ledger · S7.360.04 — «ما أنا الرقم» and «تأمرني؟» seem to lack words; reading taken: "what have I to do with embroidery?" and "(what) do you command me?"
+- 2026-12-25 · ledger · S7.361.05 — what the four rings seen with Anas belonged to is not said; reading taken: no vessel named
+- 2026-12-25 · ledger · S7.361.12 — it is unclear whether the list of vessels continues Khabbāb's report; reading taken: no speaker named
