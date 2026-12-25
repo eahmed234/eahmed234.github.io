@@ -3949,3 +3949,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Yawm Buʿāth
 - 2026-12-25 · ledger · S3.192.06 — «ثم هزم حضير فرجعوا … فمات منهزما» reads oddly for the turn to al-Aws's victory and may be misprinted; reading taken: as printed (al-Khazraj had the victory at first, Ḥuḍayr was put to flight, they came back and al-Aws won; Ḥuḍayr was wounded that day and died)
 - 2026-12-25 · ledger · S3.192.09 — the print does not show whether the sentence on the slain chiefs continues Abū al-Faraj al-Umawī or is the author's own; reading taken: stated with no speaker named
+- 2026-12-25 · rewrite · B10.101.01 — *al-Bidāyah* 10:101 puts Buʿāth six years before the hijrah, against five on *Subul* 3:192; reading taken: the six-year date is left out (a pre-hijrah date is not cited from *al-Bidāyah*)
