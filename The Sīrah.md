@@ -453,7 +453,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Umm Sulaym bint Milḥān]] ﵂ — mother of Anas ﵁ and wife of Abū Ṭalḥah ﵁, whose acceptance of Islam was her dower[^i8.409]
 - [[Khawlah bint Ḥakīm]] ﵂ — entry in preparation
 - [[Umm Ḥarām bint Milḥān]] ﵂ — entry in preparation
-- [[Ḥarām b. Milḥān]] ﵁ — entry in preparation
+- [[Ḥarām b. Milḥān]] ﵁ — maternal uncle of Anas, killed at Biʾr Maʿūnah
 
 ### Later Muslims of Quraysh
 - [[Khālid b. al-Walīd]] ﵁ — Companion whom the Prophet ﷺ called the Sword of Allāh at Muʾtah[^s11.342]
