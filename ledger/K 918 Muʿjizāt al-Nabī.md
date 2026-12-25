@@ -1,6 +1,6 @@
 # Muʿjizāt al-Nabī — the Ṣaḥīḥayn's reports
 
-- pages read: al-Bukhārī nos. 2, 3, 918, 2095, 2097, 2718, 2781, 2967, 3572, 3576, 3577, 3584, 3585, 3686, 4053, 4150, 4151, 4152, 6899; Muslim nos. 681, 715, 1632, 1856, 2040, 2279, 2280, 2977, 3012 (Ṣaḥīḥayn pass).
+- pages read: al-Bukhārī nos. 2, 3, 918, 2095, 2097, 2718, 2781, 2967, 3572, 3576, 3577, 3584, 3585, 3636, 3686, 4053, 4150, 4151, 4152, 6899; Muslim nos. 681, 715, 1632, 1856, 2040, 2279, 2280, 2977, 3012 (Ṣaḥīḥayn pass).
 - taḥqīq: Muslim no. 1856, editor's note on the well of al-Ḥudaybiyah.
 - feeds: Muʿjizāt al-Nabī
 - skipped: isnāds; the parts of the camel reports on Jābir's marriage, the price's other versions and the law of sale; in Muslim no. 681 the missed prayer; not about this subject: al-Bukhārī nos. 2, 3, 6899 and Muslim nos. 1632, 2977.
@@ -157,6 +157,14 @@ He put his hand in the vessel, and water began to gush between his fingers like 
 ### K3576.03 · matn · plain
 > لو كنا مائة ألف لكفانا كنا خمس عشرة مائة
 Jābir said: had we been a hundred thousand it would have sufficed us; we were fifteen hundred.
+
+### K3576.04 · matn · plain
+> ليس عندنا ماء نتوضأ ولا نشرب إلا ما بين يديك
+Jābir: the people said: we have no water for ablution or to drink except what is before you.
+
+### K3636.01 · matn · plain
+> انشق القمر على عهد رسول الله صلى الله عليه وآله وسلم شقتين فقال النبي صلى الله عليه وآله وسلم اشهدوا
+Ibn Masʿūd: the moon split in two in the time of the Messenger of Allāh ﷺ, and the Prophet ﷺ said: "Bear witness."
 
 ### K4152.01 · matn · plain
 > فوضع النبي صلى الله عليه وآله وسلم يده في الركوة فجعل الماء يفور من بين أصابعه كأمثال العيون
@@ -315,6 +323,14 @@ In another report: he gathered what was left and prayed for blessing over it, an
 ### M2040.09 · matn · plain
 > حتى فعل ذلك بثمانين رجلا. ثم أكل النبي صلى الله عليه وآله وسلم بعد ذلك وأهل البيت. وتركوا سؤرا
 In another report: (he did that) until he had done it with eighty men; then the Prophet ﷺ and the people of the house ate, and they left some over.
+
+### M2040.10 · matn · plain
+> ثم أرسلتني إلى رسول الله صلى الله عليه وآله وسلم. قال فذهبت به فوجدت رسول الله صلى الله عليه وآله وسلم جالسا في المسجد. ومعه الناس
+Anas: then she sent me to the Messenger of Allāh ﷺ; I took it and found him sitting in the mosque, with the people.
+
+### M2040.11 · matn · plain
+> ثم قال (ائذن لعشرة) فأذن لهم فأكلوا حتى شبعوا
+Then he said, "Let ten in"; they were let in and ate their fill.
 
 ### M2280.01 · matn · plain
 > أن أم مالك كانت تهدي للنبي صلى الله عليه وآله وسلم في عكة لها سمنا

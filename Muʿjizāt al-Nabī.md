@@ -17,7 +17,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (9:447–525); Ṣaḥīḥ al-B
 
 *The signs reported of the Prophet ﷺ in water, food, trees, stones and animals*
 
-The miracles of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ reported by his Companions include water welling from between his fingers, a little food or water sufficing large numbers of people, a palm trunk that cried out when he left it, trees that moved at his word, mountains that shook beneath him and animals that submitted to him.[^bukh3572][^musl2040][^bukh2095][^musl3012][^bukh3686][^s9.510] The reports differ widely in strength: some are in [[al-Bukhārī]] and [[Muslim]], and others have been judged weak or even forged.[^s9.492][^s9.521]
+The miracles of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ reported by his Companions include water welling from between his fingers, a little food or water sufficing large numbers of people, a palm trunk that cried out when he left it, trees that moved at his word, mountains that shook beneath him and animals that submitted to him.[^bukh3572][^musl2040][^bukh2095][^musl3012][^bukh3686][^s9.510] Among them too is the [[Inshiqāq al-Qamar|splitting of the moon]] in two in his time, at which he said: "Bear witness."[^bukh3636] The reports differ widely in strength: some are in [[al-Bukhārī]] and [[Muslim]], and others have been judged weak or even forged.[^s9.492][^s9.521]
 
 ## Water from between his fingers
 
@@ -35,25 +35,25 @@ On a night journey [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ had a littl
 
 ʿImrān b. Ḥuṣayn ﵁ related that on another journey the people complained of thirst, and the Prophet ﷺ sent for a woman travelling with two water-bags on a camel. He poured from them into a vessel, rinsed his mouth into the water and returned it to the bags. Everyone who wished drank and filled his vessels, and when they had finished the bags seemed fuller than before. The Companions collected food for her, and she and her people later accepted Islam.[^s9.461]
 
-On the expedition of [[Ghazwat Tabūk|Tabūk]] the spring was only oozing a little water. The Prophet ﷺ washed his face and hands with what was scooped from it and returned the water to the spring, which then flowed abundantly. He told Muʿādh that if he lived long he would see the place filled with gardens.[^s9.456] Anas also related that a well at [[Qubāʾ]] that one man with a donkey could drain was never drained again after the Prophet ﷺ returned to it water from his ablution or his mouth.[^s9.457]
+On the expedition of [[Ghazwat Tabūk|Tabūk]] the spring was only oozing a little water. The Prophet ﷺ washed his face and hands with what was scooped from it and returned the water to the spring, which then flowed abundantly. He told [[Muʿādh b. Jabal|Muʿādh]] that if he lived long he would see the place filled with gardens.[^s9.456] Anas also related that a well at [[Qubāʾ]] that one man with a donkey could drain was never drained again after the Prophet ﷺ returned to it water from his ablution or his mouth.[^s9.457]
 
 ## Food multiplied
 
-Anas related that [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] heard weakness in the Prophet's ﷺ voice and recognised hunger in it, and that [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂ brought out some loaves of barley. The Prophet ﷺ had the bread crumbled with a little clarified butter, said over it what Allāh willed him to say, and had the men in ten at a time until seventy or eighty had eaten their fill.[^musl2040]
+Anas related that [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] heard weakness in the Prophet's ﷺ voice and recognised hunger in it, and that [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂ brought out some loaves of barley and sent Anas with them to the Prophet ﷺ, who was sitting in the mosque with the people. He told those with him to rise, and came to the house. He had the bread crumbled, Umm Sulaym squeezed a skin of hers over it to season it, and he said over it what Allāh willed him to say. Then he had the men let in ten at a time until all of them, seventy or eighty, had eaten their fill.[^musl2040]
 
 At [[Ghazwat al-Khandaq|the digging of the trench]] Jābir saw that the Prophet ﷺ was very hungry. His household had a *ṣāʿ* (a measure) of barley and a young she-goat, and he invited him privately with a man or two. The Prophet ﷺ instead called all the people of the trench, blessed the dough and the pot, and served them until a thousand had eaten, while the pot was still boiling and the dough still being baked.[^s9.479] Other figures are nine hundred, eight hundred and three hundred; Ibn Ḥajar preferred the thousand, the story being one and the higher figure carrying added knowledge.[^s9.479]
 
 Jābir's father, killed at [[Ghazwat Uḥud|Uḥud]], left a debt. The Prophet ﷺ had Jābir heap his dates by their kinds, went round the largest heap three times, sat on it and had the creditors called. All were paid, and the heaps remained whole, as if not one date had gone.[^bukh2781][^bukh4053]
 
-[[Abū Hurayrah]] ﵁, who had been binding a stone on his belly from hunger, was told to call the [[Ahl al-Ṣuffah|people of the Ṣuffah]], the poor guests of Islam, to a single bowl of milk. He passed it from man to man until all had drunk their fill.[^bukh6452] The Prophet ﷺ then had Abū Hurayrah drink until he could find no more room, and drank what was left.[^s9.465]
+[[Abū Hurayrah]] ﵁, who had been binding a stone on his belly from hunger, was told to call the [[Ahl al-Ṣuffah|people of the Ṣuffah]], the guests of Islam, who had no family or property to turn to, to a bowl of milk. He passed it from man to man until all had drunk their fill. The Prophet ﷺ then had Abū Hurayrah drink until he could find no more room, and drank what was left.[^bukh6452]
 
-At Tabūk the army was so hungry that leave was sought to slaughter some of the mounts. On the advice of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ the Prophet ﷺ had the remaining provisions gathered on a cloth and prayed over them. Every vessel in the army was filled, and as much again remained.[^s9.484] [[ʿAbd al-Raḥmān b. Abī Bakr]] ﵄ told of a hundred and thirty men fed from a single sheep: each was given a piece of its liver or inward parts, and after all had eaten, food was left in the two bowls.[^s9.491]
+At Tabūk the army was so hungry that leave was sought to slaughter some of the mounts. On the advice of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ the Prophet ﷺ had the remaining provisions gathered on a cloth and prayed. Every vessel in the army was filled, and as much again remained.[^s9.484] [[ʿAbd al-Raḥmān b. Abī Bakr]] ﵄ told of a hundred and thirty men with the Prophet ﷺ: about a *ṣāʿ* of food that one of them had was kneaded, and a sheep was bought and prepared. Each was given a piece of its liver or inward parts, and after all had eaten, food was left in the two bowls.[^s9.491]
 
 Jābir related that Umm Mālik used to send the Prophet ﷺ butter in a skin, and that the skin went on supplying her household until she squeezed it. "Had you left it, it would have remained," he told her.[^musl2280] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ had half a *wasq* (a larger measure) of barley on a shelf when the Prophet ﷺ died, and ate from it for a long time until she measured it, after which it ran out.[^s9.470]
 
 Ibn Masʿūd said: "We used to eat with the Messenger of Allāh ﷺ and hear the food glorifying Allāh as it was being eaten."[^s9.493] In a report whose chain Ibn Ḥajar graded good, [[Usāmah b. Zayd]] ﵄ related that the Prophet ﷺ, having been handed both forelegs of a roasted sheep and asking for another, said that had Usāmah kept silent he would have gone on handing him forelegs for as long as he asked.[^s9.490]
 
-Food is also reported to have come to him from heaven. Samurah b. Jundab ﵁ related, in a report graded sound, that people ate by turns from a bowl of *tharīd* (bread in broth) until near noon, and that the Prophet ﷺ said it was not being replenished from the earth, unless from heaven.[^s9.492] A report that [[Jibrīl]] ﵇ brought him a bunch of fruit was judged rejected (*munkar*) by [[al-Dhahabī]], and one that Jibrīl brought him a sweet of Paradise was judged forged by Ibn Ḥajar.[^s9.492]
+Food is also reported to have come to him from heaven. Samurah b. Jundab ﵁ related, in a report graded sound, that people ate by turns with the Prophet ﷺ from a bowl of *tharīd* until near noon. Asked whether it was being replenished with food, the answer was: not from the earth, unless it was being replenished from heaven.[^s9.492] A report that [[Jibrīl]] ﵇ brought him a bunch of fruit was judged rejected (*munkar*) by [[al-Dhahabī]], and one that Jibrīl brought him a sweet of Paradise was judged forged by Ibn Ḥajar.[^s9.492]
 
 ## The palm trunk
 
@@ -110,6 +110,7 @@ The report of a lizard that testified to him before a Bedouin was judged weak by
 [^bukh3577]: *Ṣaḥīḥ al-Bukhārī*, no. 3577.
 [^bukh3584]: *Ṣaḥīḥ al-Bukhārī*, no. 3584.
 [^bukh3585]: *Ṣaḥīḥ al-Bukhārī*, no. 3585.
+[^bukh3636]: *Ṣaḥīḥ al-Bukhārī*, no. 3636.
 [^bukh3686]: *Ṣaḥīḥ al-Bukhārī*, no. 3686.
 [^bukh4053]: *Ṣaḥīḥ al-Bukhārī*, no. 4053.
 [^bukh4150]: *Ṣaḥīḥ al-Bukhārī*, no. 4150.
@@ -131,7 +132,6 @@ The report of a lizard that testified to him before a Bedouin was judged weak by
 [^s9.456]: *Subul al-Hudā*, 9:456, from Muslim, Mālik and Aḥmad.
 [^s9.457]: *Subul al-Hudā*, 9:457, from Ibn Saʿd and al-Bayhaqī.
 [^s9.461]: *Subul al-Hudā*, 9:461, from Aḥmad, al-Bukhārī, Muslim and others.
-[^s9.465]: *Subul al-Hudā*, 9:465, from Aḥmad, al-Bukhārī, Muslim and al-Bayhaqī.
 [^s9.470]: *Subul al-Hudā*, 9:470, from al-Bukhārī and Muslim.
 [^s9.479]: *Subul al-Hudā*, 9:479, from Aḥmad, al-Bukhārī and others.
 [^s9.484]: *Subul al-Hudā*, 9:484, from al-Bukhārī, Muslim and others.

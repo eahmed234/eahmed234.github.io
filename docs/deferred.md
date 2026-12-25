@@ -3582,3 +3582,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.521.07 — «طريق آخر ليس في السلمي»; reading taken: another route, without saying more
 - 2026-12-24 · ledger · S9.524.01 — «عصيمة» in the heading, «عصمة» in the report; reading taken: ʿIṣmah b. Mālik, as in the report
 - 2026-12-24 · ledger · S9.525.01 — «فاستلب أسود سالخ»; reading taken: a note should not say from the Ibn ʿAbbās report how the snake came out
+- 2026-12-24 · verify · S9.492.08 — «فقال له رجل … قال»: whether Samurah or the Prophet ﷺ answered; reading taken: the answer is given with no speaker named
+- 2026-12-24 · verify · S9.449.08 — «هذه القصة غير حديث جابر وكان ذلك قبل قصة البئر»: which story is meant and what «ذلك» refers to; reading taken: the remark is left out of the note
