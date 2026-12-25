@@ -30,7 +30,7 @@ tags:
   - quraysh
   - hudaybiyyah
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:462–464, no. 12231); Ṣaḥīḥ al-Bukhārī, nos. 2711, 4180; Ṣaḥīḥ Muslim, no. 2605"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:462–464, no. 12231); Ṣaḥīḥ al-Bukhārī, nos. 2711, 2713, 4180; Ṣaḥīḥ Muslim, no. 2605"
 ---
 
 # Umm Kulthūm bint ʿUqbah (أم كلثوم بنت عقبة)
@@ -41,17 +41,17 @@ Umm Kulthūm bint ʿUqbah b. Abī Muʿayṭ al-Umawiyyah ﵂ was a woman of [[Qu
 
 ## Family
 
-Her father was [[ʿUqbah b. Abī Muʿayṭ]], Abān b. Abī ʿAmr Dhakwān b. Umayyah b. ʿAbd Shams b. ʿAbd Manāf.[^i6.481] He had been harsh towards the Muslims and had harmed the Prophet ﷺ much; taken captive at [[Ghazwat Badr al-Kubrā|Badr]], he was put to death on the Prophet's ﷺ order after the battle.[^i6.481]
+Her father was [[ʿUqbah b. Abī Muʿayṭ]]; Abū Muʿayṭ was Abān b. Abī ʿAmr Dhakwān b. Umayyah b. ʿAbd Shams b. ʿAbd Manāf.[^i6.481] ʿUqbah had been harsh towards the Muslims and had harmed the Prophet ﷺ much; taken captive at [[Ghazwat Badr al-Kubrā|Badr]], he was put to death on the Prophet's ﷺ order after the battle.[^i6.481]
 
-Her mother was Arwā bint Kurayz b. Rabīʿah b. Ḥabīb b. ʿAbd Shams, who was also the mother of [[ʿUthmān b. ʿAffān]] ﵁.[^i8.463] Arwā's own mother was al-Bayḍāʾ bint ʿAbd al-Muṭṭalib.[^i2.496] Umm Kulthūm's brothers included al-Walīd and ʿUmārah, who accepted Islam on the day of [[Fatḥ Makkah|the Conquest]].[^i6.481]
+Her mother was Arwā bint Kurayz b. Rabīʿah b. Ḥabīb b. ʿAbd Shams, who was also the mother of [[ʿUthmān b. ʿAffān]] ﵁.[^i8.463] Arwā's own mother was al-Bayḍāʾ bint ʿAbd al-Muṭṭalib.[^i6.481] Umm Kulthūm's brothers included al-Walīd and ʿUmārah, who accepted Islam on the day of [[Fatḥ Makkah|the Conquest]].[^i6.481]
 
 ## Emigration
 
-Umm Kulthūm accepted Islam early and gave allegiance, and she went out to Madīnah as an emigrant on foot. Her brothers ʿUmārah and al-Walīd followed her to bring her back, but she would not return. She left [[Makkah al-Mukarramah|Makkah]] alone and travelled in the company of a man of [[Banū Khuzāʿah|Khuzāʿah]] until she arrived during the truce.[^i8.463]
+Umm Kulthūm accepted Islam early and gave allegiance, and she went out to Madīnah as an emigrant on foot. Her brothers ʿUmārah and al-Walīd followed her to bring her back, but she did not return. She left [[Makkah al-Mukarramah|Makkah]] alone and travelled in the company of a man of [[Banū Khuzāʿah|Khuzāʿah]] until she arrived during the truce.[^i8.463]
 
 Under the terms agreed with [[Suhayl b. ʿAmr]] on the day of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], any man who came to the Prophet ﷺ from the other side was to be sent back, even if he followed the Prophet's religion. Believing women then came as emigrants, and Umm Kulthūm, still a young woman, was among those who came out to him. Her family asked him to return her, and he did not, because of the verse Allāh sent down about such women ([[Sūrat al-Mumtaḥanah|al-Mumtaḥanah]] 60:10).[^bukh2711][^bukh4180]
 
-Her brothers arrived the day after she did and demanded that the Prophet ﷺ fulfil their condition. She said: "Messenger of Allāh, I am a woman, and women tend to weakness; I fear that they will turn me from my religion, and I have no endurance." Allāh then annulled the pact as regards women, sent down the verse of examination and gave a ruling that all of them accepted. The Prophet ﷺ examined her, and the women after her, as to whether anything had brought them out but love of Allāh, His Messenger and Islam, and not love of a husband or of wealth; those who affirmed this were not sent back.[^i8.463] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ reported that he used to examine the emigrant women by this verse.[^bukh2713]
+Her brothers arrived the day after she did and demanded that the Prophet ﷺ fulfil their condition. She said: "Messenger of Allāh, I am a woman, and women tend to weakness; I fear that they will turn me from my religion, and I have no endurance." Allāh then annulled the pact as regards women, sent down the verse of examination and gave a ruling that all of them accepted. The Prophet ﷺ examined her, and the women after her, as to whether anything had brought them out but love of Allāh, His Messenger and Islam, and not love of a husband or of wealth; those who affirmed this were not sent back.[^i8.463] He used to examine the emigrant women by the verse of examination.[^bukh2713]
 
 In the judgement of [[Ibn Saʿd]], she was the first to emigrate to Madīnah after the Prophet's ﷺ own emigration, and he knew of no other woman of Quraysh who had left her parents as a Muslim to emigrate to Allāh and His Messenger.[^i8.463] She is counted among the first emigrant women who gave allegiance to the Prophet ﷺ.[^musl2605]
 
@@ -65,7 +65,7 @@ Her sons Ḥumayd and Ibrāhīm narrated from her, and her ḥadīth is found in
 
 ## Death
 
-She died while married to ʿAmr b. al-ʿĀṣ,[^i8.464] after a month with him.[^i8.463] The year is not recorded.
+[[ʿAmr b. al-ʿĀṣ]] ﵁ married her after the death of ʿAbd al-Raḥmān b. ʿAwf; she stayed with him a month and died while his wife.[^i8.463][^i8.464]
 
 ## Disputes
 
@@ -83,6 +83,6 @@ She died while married to ʿAmr b. al-ʿĀṣ,[^i8.464] after a month with him.[
 [^i6.481]: *al-Iṣābah*, 6:481, in the entry of her brother al-Walīd.
 [^i2.496]: *al-Iṣābah*, 2:496, from Ibn al-Kalbī.
 [^bukh2711]: *Ṣaḥīḥ al-Bukhārī*, no. 2711.
-[^bukh2713]: *Ṣaḥīḥ al-Bukhārī*, no. 2713.
+[^bukh2713]: *Ṣaḥīḥ al-Bukhārī*, no. 2713, from ʿĀʾishah ﵂.
 [^bukh4180]: *Ṣaḥīḥ al-Bukhārī*, no. 4180.
 [^musl2605]: *Ṣaḥīḥ Muslim*, no. 2605.
