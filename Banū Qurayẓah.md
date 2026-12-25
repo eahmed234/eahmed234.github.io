@@ -33,7 +33,7 @@ Qurayẓah and al-Naḍīr were two brothers among the descendants of Hārūn �
 
 According to one account, [[al-Aws]] and [[al-Khazraj]] made an alliance with the Jews of Yathrib and lived by it for a long time, until Qurayẓah and al-Naḍīr, fearing that they would be overcome, turned hostile and broke it.[^s3.284] In the Prophet's ﷺ time Qurayẓah were allies of al-Aws.[^s5.10] It is reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that the Jews of Qurayẓah, al-Naḍīr, [[Fadak]] and [[Khaybar]] used to find the description of the Messenger of Allāh ﷺ before he was sent, and that Madīnah would be the place of his emigration.[^s1.339]
 
-The tribe included the Banū Kaʿb b. Qurayẓah and the Banū ʿAmr b. Qurayẓah.[^s5.14] Their chief men included Kaʿb b. Asad, who held the tribe's covenant, al-Zubayr b. Bāṭā and Shamwīl b. Zayd.[^s3.384]
+The tribe included the Banū Kaʿb b. Qurayẓah and the Banū ʿAmr b. Qurayẓah.[^s5.14] Their chief men included Kaʿb b. Asad, who held the tribe's covenant, al-Zabīr b. Bāṭā and Shamwīl b. Zayd.[^s3.384]
 
 ## Covenant with the Prophet ﷺ
 
@@ -67,7 +67,7 @@ The men were brought out in groups and beheaded at trenches dug in the market of
 
 The number of men killed is disputed. Ibn Isḥāq put it at 600, though he also related that it was said to be 900; a mursal report of Qatādah has 700; the highest estimates are between 800 and 900; and a report from Jābir with a sound chain gives 400 fighting men.[^s5.20]
 
-[[Thābit b. Qays]] ﵁ asked for the life of al-Zubayr b. Bāṭā, who had once done him a favour, and was granted it, together with al-Zubayr's family and property except the arms. Al-Zubayr, hearing that the leading men of his people were dead, asked to join them and was killed.[^s5.14][^s5.15] Among those spared were ʿAṭiyyah al-Quraẓī, then a boy who had not reached puberty, and Rifāʿah b. Shamwāl, who was given to Salmā bt. Qays at her request and later accepted Islam.[^s5.13] Some of the tribe joined the Prophet ﷺ, who gave them safety, and they accepted Islam.[^bukh4028]
+[[Thābit b. Qays]] ﵁ asked for the life of al-Zabīr b. Bāṭā, who had once done him a favour, and was granted it, together with al-Zubayr's family and property except the arms. Al-Zubayr, hearing that the leading men of his people were dead, asked to join them and was killed.[^s5.14][^s5.15] Among those spared were ʿAṭiyyah al-Quraẓī, then a boy who had not reached puberty, and Rifāʿah b. Shamwāl, who was given to Salmā bt. Qays at her request and later accepted Islam.[^s5.13] Some of the tribe joined the Prophet ﷺ, who gave them safety, and they accepted Islam.[^bukh4028]
 
 The captives numbered a thousand women and children. A fifth was set aside, the captives were sold and the palm groves divided into shares.[^s5.15] Some captives were sent with [[Saʿd b. Zayd al-Ashhalī]] to Najd and exchanged for horses and weapons; al-Wāqidī also reports a party sent to al-Shām with Saʿd b. ʿUbādah for the same purpose.[^s5.16] The Prophet ﷺ chose Rayḥānah bt. Zayd, a woman of al-Naḍīr married among Qurayẓah, for himself; she at first refused Islam and held to Judaism, and later accepted it.[^s5.15]
 
