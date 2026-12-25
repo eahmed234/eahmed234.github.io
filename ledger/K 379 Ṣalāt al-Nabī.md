@@ -722,7 +722,8 @@ Abū Hurayrah: the Messenger of Allāh ﷺ used to say in his prostration (the w
 
 ### M486.01 · matn · plain
 > فقدت رسول الله صلى الله عليه وآله وسلم ليلة من الفراش. فالتمسته. فوقعت يدي على بطن قدميه وهو في المسجد. وهما منصوبتان
-ʿĀʾishah: one night she missed the Messenger of Allāh ﷺ from the bed, felt for him, and her hand fell on the soles of his feet while he was in prostration (*masjid*), and they were upright.
+ʿĀʾishah: one night she missed the Messenger of Allāh ﷺ from the bed, felt for him, and her hand fell on the soles of his feet while he was in the *masjid* (his prostration, or the place where he prayed), and they were upright.
+- note: «وهو في المسجد»: the editors allow either reading.
 
 ### M486.02 · matn · plain
 > أعوذ برضاك من سخطك. وبمعافاتك من عقوبتك. وأعوذ بك منك. لا أحصي ثناء عليك. أنت كما أثنيت على نفسك

@@ -61,27 +61,29 @@ Rising, he said "Allāh hears whoever praises Him", and standing, "Our Lord, You
 
 ## Prostration
 
-He said: "I was commanded to prostrate on seven bones": the forehead (and he pointed to his nose), the two hands, the two knees and the tips of the feet, without gathering up garment or hair.[^musl490] He did not spread his forearms on the ground or draw them in, and turned the tips of his toes to the *qiblah*.[^bukh828] He held his arms so far from his sides that the whiteness of his armpits was seen,[^bukh807] and a lamb could have passed between his arms.[^musl496] The trace of water and mud was once seen on his forehead and nose from a prayer he had led.[^s8.144]
+He said: "I was commanded to prostrate on seven bones": the forehead (and he pointed to his nose), the two hands, the two knees and the tips of the feet, without gathering up garment or hair.[^musl490][^s8.142] He did not spread his forearms on the ground or draw them in, and turned the tips of his toes to the *qiblah*.[^bukh828] He held his arms so far from his sides that the whiteness of his armpits was seen,[^bukh807] and a lamb could have passed between his arms.[^musl496] The trace of water and mud was once seen on his forehead and nose from a prayer he had led.[^s8.144]
 
-In prostration he said "Glory to my Lord the Most High"[^musl772] and asked: "Forgive me all my sin, the small and the great of it, the first and the last of it, the open and the hidden of it."[^musl483] ʿĀʾishah once missed him from the bed at night; her hand fell on the soles of his upright feet as he prostrated, saying: "I seek refuge in Your good pleasure from Your anger, in Your pardon from Your punishment, and in You from You; I cannot count Your praise; You are as You have praised Yourself."[^musl486]
+His words in prostration included "Glory to my Lord the Most High"[^musl772] and "O Allāh, forgive me all my sin, the small and the great of it, the first and the last of it, the open and the hidden of it."[^musl483] ʿĀʾishah once missed him from the bed at night; her hand fell on the soles of his upright feet as he was saying: "O Allāh, I seek refuge in Your good pleasure from Your anger, in Your pardon from Your punishment, and in You from You; I cannot count Your praise; You are as You have praised Yourself."[^musl486]
 
-Once, in an afternoon prayer, he came out carrying [[al-Ḥasan b. ʿAlī|al-Ḥasan]] or al-Ḥusayn and put the boy down. One prostration was so long that people thought something had happened. He explained that "my son" had climbed on his back, and that he had disliked hurrying him.[^s8.145]
+Once he came out for one of the two later prayers of the day, *ẓuhr* or *ʿaṣr*, carrying [[al-Ḥasan b. ʿAlī|al-Ḥasan]] or [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]], and put the boy down. One prostration was so long that people thought something had happened or that revelation was coming to him. He explained that "my son" had climbed on his back, and that he had disliked hurrying him.[^s8.145]
 
 Between the two prostrations he sat upright[^musl498] and said: "Lord, forgive me; Lord, forgive me."[^s8.148]
 
 ## Sitting, the tashahhud and the taslīm
 
-When he sat he laid out his left foot and set up the right.[^musl498] Abū Ḥumayd al-Sāʿidī ﵁ described him sitting so after two *rakʿah*s, and in the last *rakʿah* putting the left foot forward and sitting on his seat.[^bukh828] He put his left hand on his left knee and his right on his right thigh, and pointed with his forefinger.[^musl579] The *tashahhud* (testimony of faith) that ʿĀʾishah taught as his was: "Greetings are for Allāh, and prayers and good things. Peace be on you, O Prophet, and the mercy of Allāh and His blessings. Peace be on us and on the righteous servants of Allāh. I testify that there is no god but Allāh, and I testify that Muḥammad is His servant and Messenger."[^s8.151]
+When he sat he laid out his left foot and set up the right.[^musl498] Abū Ḥumayd al-Sāʿidī ﵁ described him sitting so after two *rakʿah*s, and in the last *rakʿah* putting the left foot forward and sitting on his seat.[^bukh828] [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]] ﵁ described him putting his left foot between his thigh and shin and laying out the right. He put his left hand on his left knee and his right on his right thigh, and pointed with his forefinger.[^musl579] The *tashahhud* (testimony of faith) that ʿĀʾishah taught as his was: "Greetings are for Allāh, and prayers and good things. Peace be on you, O Prophet, and the mercy of Allāh and His blessings. Peace be on us and on the righteous servants of Allāh. I testify that there is no god but Allāh, and I testify that Muḥammad is His servant and Messenger."[^s8.151]
 
 He also taught, as he taught a sūrah of the Qurʾān, a supplication seeking refuge from the punishment of Hell and of the grave, from the trial of the False Messiah and from the trials of life and death.[^musl590] He gave the *taslīm* to his right and to his left, so that the whiteness of his cheek was seen.[^musl582]
 
 ## Night prayer
 
-Abū Wāqid al-Laythī said that his prayer was the lightest when he led people and the longest when he prayed by himself.[^s8.158] [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ prayed with him one night and expected him to bow after a hundred verses of al-Baqarah, but he went on through al-Nisāʾ and Āl ʿImrān, reciting unhurriedly. His bowing was about as long as his standing, and his prostration near to it.[^musl772] [[ʿAbdullāh b. Masʿūd]] ﵁ said that he stood so long one night that he thought of sitting down and leaving him.[^bukh1135]
+Abū Wāqid al-Laythī said that his prayer was the lightest when he led people and the longest when he prayed by himself.[^s8.158] [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ prayed with him one night and expected him to bow after a hundred verses of al-Baqarah, but he went on through al-Nisāʾ and Āl ʿImrān, reciting unhurriedly. His bowing was about as long as his standing, and his prostration near to it.[^musl772] [[ʿAbdullāh b. Masʿūd]] ﵁ said that he stood so long one night that he thought of sitting down and leaving him.[^bukh1135][^s8.158]
 
 ## Qunūt
 
-*Qunūt* is a supplication made standing in the prayer. After the killing of the Companions known as the Reciters at Biʾr Maʿūnah, he made *qunūt* for thirty mornings against Riʿl, Dhakwān, Liḥyān and ʿUṣayyah.[^musl677] Anas said it came after bowing,[^bukh1001] and in one report that he then left it.[^musl677] He is also reported to have made it at dawn and *maghrib*.[^musl678] When he prayed against particular men by name, the verse "You have no part in the matter" was revealed.[^bukh4559] He taught [[al-Ḥasan b. ʿAlī]] ﵁ words for the *qunūt* of *witr*, the odd-numbered night prayer, beginning "O Allāh, guide me among those You have guided".[^s8.140]
+After the Companions known as the Reciters were killed at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], he made *qunūt*, a supplication in the prayer, for thirty mornings against Riʿl, Dhakwān, Liḥyān and ʿUṣayyah.[^musl677] Asked whether he made it in the dawn prayer, Anas said that he did, after bowing, for a short while.[^bukh1001] Another time Anas was asked whether it came before or after bowing, and answered that it came before; told that some held the Prophet ﷺ had made it after bowing, he said that he had done so only for a month.[^musl677] In a further report of Anas, he made it for a month and then left it.[^musl677]
+
+He is also reported to have made it at dawn and *maghrib*.[^musl678] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] heard him, after rising from bowing in the last *rakʿah* of dawn, call down a curse on particular men, naming them, and the verse "You have no part in the matter" was then revealed.[^bukh4559] He taught al-Ḥasan ﵁ words for the *qunūt* of *witr*, the night prayer, beginning "O Allāh, guide me among those You have guided".[^s8.140]
 
 ## After the prayer
 
@@ -93,21 +95,21 @@ He would turn his face to the worshippers;[^bukh845] those behind him liked to b
 
 On the day of [[Ghazwat al-Khandaq|the Trench]] he had not prayed *ʿaṣr* when the sun was about to set; he prayed it after sunset at Buṭḥān, a valley in [[al-Madīnah al-Munawwarah|Madīnah]], and then *maghrib*.[^bukh641][^s8.162] Returning from [[Ghazwat Khaybar|Khaybar]], he and his Companions slept, and [[Bilāl b. Rabāḥ|Bilāl]], set to keep watch, slept too, until the sun struck them. He moved them on a little, performed ablution, had the *iqāmah* (the call to stand for prayer) given and led the dawn prayer, saying: "Whoever forgets the prayer, let him pray it when he remembers it."[^musl680]
 
-When a fall from a horse had grazed his right side, he led a prayer sitting and the people prayed sitting behind him. He said that the imam is appointed to be followed, and that if he prays sitting they should pray sitting.[^bukh689] Al-Ḥumaydī held that this belonged to an earlier illness, since in his last prayer he prayed sitting while the people stood behind him, and the later act is followed.[^bukh689]
+When a fall from a horse had grazed his right side, he led a prayer sitting and the people prayed sitting behind him. He said that the imam is appointed to be followed, and that if he prays sitting they should pray sitting.[^bukh689] Al-Ḥumaydī held that this belonged to an earlier illness, since the Prophet ﷺ afterwards prayed sitting with the people standing behind him and did not order them to sit, and it is the latest of his acts that is followed.[^bukh689]
 
 In his final illness [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ led the people. On the Monday he drew back the curtain of his chamber as they stood in rows, signed to them to complete their prayer, and let it fall; he died that day.[^musl419]
 
 ## Where the reports differ
 
-- **The basmalah.** Several reports say he said "In the name of Allāh, the Merciful, the Compassionate" aloud, many of them through weak narrators.[^s8.118][^s8.118t] Anas reported that he, Abū Bakr and ʿUmar said it quietly, in a chain whose narrators are declared reliable.[^s8.119]
-- **Āmīn.** In Shuʿbah's version he lowered his voice with it; [[al-Bukhārī]] judged that version mistaken.[^s8.120]
-- **Raising the hands.** A report of al-Barāʾ that he raised them only at the opening was graded unsound by Abū Dāwūd. Ibn Khuzaymah held that raising them at other points is soundly established from the Prophet ﷺ and the Companions.[^s8.155]
-- **Going down to prostrate.** Wāʾil b. Ḥujr said he put his knees down before his hands; [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] is reported to have said the reverse.[^s8.142]
-- **Length.** Al-Nawawī held that the near-equality of standing, bowing and prostration applies to some occasions, since long standing is established. Ibn al-Qayyim understood it as proportion: when he lengthened one he lengthened the others.[^s8.156]
-- **The single taslīm.** Some reports say he gave one greeting only, straight before him; their chains are criticised.[^s8.157]
-- **Qunūt at dawn.** Against the report that he left it after a month, another from Anas, with a chain called good, says he did not cease it at dawn until he died; the editors judge one of its narrators weak.[^s8.139]
-- **Supplication after the salām.** Ibn al-Qayyim denied that it was his practice to supplicate after the *salām* facing the *qiblah* or the congregation. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejected the absolute denial, citing the words to Muʿādh.[^s8.171]
-- **The intention.** Al-Subkī, [[Ibn Kathīr]] and Ibn al-Qayyim said it is not transmitted that he pronounced the intention of prayer aloud.[^s8.157]
+Several reports say he said "In the name of Allāh, the Merciful, the Compassionate" aloud, a number of them through weak narrators.[^s8.118][^s8.118t] Anas reported that he, Abū Bakr and ʿUmar said it quietly, in a chain whose narrators are declared reliable.[^s8.119] In Shuʿbah's version of the report on *Āmīn* he lowered his voice with it; [[al-Bukhārī]] judged that version mistaken.[^s8.120]
+
+A report from ʿAlī counts placing the palm below the navel among the sunnahs of prayer; its chain has a narrator declared weak.[^s8.154] A report of al-Barāʾ that he raised his hands only at the opening was graded unsound by Abū Dāwūd. Ibn Khuzaymah held that raising them at other points is soundly established from the Prophet ﷺ and the Companions.[^s8.155] A report of Wāʾil b. Ḥujr has him raising them when he prostrated as well,[^s8.155] which Ibn ʿUmar's report excludes.[^bukh735] Wāʾil also said that he put his knees down before his hands in going down to prostrate; Ibn ʿUmar is reported to have said the reverse.[^s8.142]
+
+Al-Nawawī held that the near-equality that al-Barāʾ described, of bowing, prostration, the sitting between prostrations and the standing after bowing, applies to some occasions, since long standing is established.[^s8.155] Ibn al-Qayyim understood it as proportion: when he lengthened the standing he lengthened the bowing and prostration, and when he shortened it he shortened them.[^s8.156]
+
+Some reports say he gave a single *taslīm*, straight before him; their chains are criticised.[^s8.157] Against the report that he left the *qunūt* after a month, another from Anas, with a chain called good, says he did not cease it at dawn until he died; the editors judge one of its narrators weak.[^s8.139] Ibn al-Qayyim denied that it was his practice to supplicate after the *salām* facing the *qiblah* or the congregation. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejected the absolute denial, citing the words to Muʿādh.[^s8.171] Al-Subkī, [[Ibn Kathīr]] and Ibn al-Qayyim said it is not transmitted that he pronounced the intention of prayer.[^s8.157]
+
+Umm al-Faḍl's report that the last prayer he led was *maghrib* and ʿĀʾishah's that it was *ẓuhr* are reconciled on the ground that ʿĀʾishah described a prayer in the mosque and Umm al-Faḍl one in his house.[^s8.155]
 
 ## References
 
@@ -193,15 +195,16 @@ In his final illness [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ led the people. On
 [^s8.137]: *Subul al-Hudā*, 8:137, from al-Bukhārī and Muslim.
 [^s8.139]: *Subul al-Hudā*, 8:139, from Aḥmad and al-Dāraquṭnī.
 [^s8.140]: *Subul al-Hudā*, 8:140, from Aḥmad.
-[^s8.142]: *Subul al-Hudā*, 8:142, from Abū Dāwūd, al-Tirmidhī, al-Dāraquṭnī and Ibn Khuzaymah.
+[^s8.142]: *Subul al-Hudā*, 8:142, from al-Bukhārī, Muslim, Abū Dāwūd, al-Tirmidhī, al-Dāraquṭnī and Ibn Khuzaymah.
 [^s8.144]: *Subul al-Hudā*, 8:144, from al-Nasāʾī and Abū Dāwūd.
 [^s8.145]: *Subul al-Hudā*, 8:145, from Aḥmad and al-Nasāʾī.
 [^s8.148]: *Subul al-Hudā*, 8:148, from Abū Dāwūd, al-Nasāʾī and Ibn Mājah.
 [^s8.151]: *Subul al-Hudā*, 8:151, from al-Bayhaqī and others.
+[^s8.154]: *Subul al-Hudā*, 8:154, from ʿAbdullāh b. Aḥmad.
 [^s8.155]: *Subul al-Hudā*, 8:154–155.
 [^s8.156]: *Subul al-Hudā*, 8:156; the saying "Pray as you have seen me pray" from al-Bukhārī.
 [^s8.157]: *Subul al-Hudā*, 8:156–157.
-[^s8.158]: *Subul al-Hudā*, 8:158, from Aḥmad.
+[^s8.158]: *Subul al-Hudā*, 8:158, from Aḥmad and others.
 [^s8.159]: *Subul al-Hudā*, 8:159, from Aḥmad, al-Ṭabarānī and others.
 [^s8.162]: *Subul al-Hudā*, 8:162.
 [^s8.168]: *Subul al-Hudā*, 8:168, from Aḥmad, Muslim and others.

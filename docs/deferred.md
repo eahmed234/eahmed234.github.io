@@ -3575,3 +3575,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.161.04 — the report of ʿAmr b. Umayyah al-Ḍamrī has no text; reading taken: no content claimed
 - 2026-12-24 · ledger · S8.162.01 — the gloss on «أهضبوا» runs into «اقتادوا», and the report itself glosses it «تكلموا»; reading taken: the report's gloss
 - 2026-12-24 · ledger · M452.01 — Muslim no. 452 has «الأخريين من العصر» on half the standing where the sense calls for the last two of ẓuhr; reading taken: kept as printed (a note should not give a figure for the last two of ẓuhr from this wording; M452.03 gives one)
+- 2026-12-24 · verify · M486.01 — «وهو في المسجد» may mean in prostration or at his place of prayer; reading taken: neither is said, only that her hand fell on the soles of his upright feet
