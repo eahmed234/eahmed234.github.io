@@ -4325,6 +4325,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I8.271.05 — the same print «سعد»; reading taken: the note says she is said to have borne a son ʿAbd al-Raḥmān and names no father in that sentence
 
 ## Umm Ḥarām bint Milḥān
+- 2026-12-25 · rewrite · I8.375.03, I2.42.22, I8.408.22 — her entry sends the lineage to Ḥarām's, his to Umm Sulaym's, and none prints it under her own name; reading taken: the note gives it as the lineage of her sister and brother
 - 2026-12-25 · ledger · I8.375.08 — whether «وثبت ذلك في صحيح البخاري» is still Abū ʿUmar's speech or Ibn Ḥajar's; reading taken: no speaker named for it
 - 2026-12-25 · ledger · I8.376.09 — «وهي أختها» does not fit «كانت تلقب كنود», an "or" may be missing; reading taken: as printed, kept a hedge
 - 2026-12-25 · ledger · K2894.04 — the report has ʿUbādah marry her after the dream (so also K2877.05, M1912.11), while K2788.01 has her already his wife at it; reading taken: each entry keeps its report's wording; a note states the marriage and no order of the two
