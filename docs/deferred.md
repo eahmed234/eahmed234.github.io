@@ -3611,3 +3611,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.86.07 — «وأقام أو أقام» (Yaʿlā b. Murrah); reading taken: the narrator's doubt kept as printed
 - 2026-12-24 · ledger · S8.90.08 — the two Shaykhs' reports of Usāmah and Ibn ʿUmar (S8.91.01) break off in the print before the point of the heading; reading taken: not to be completed from the print
 - 2026-12-24 · rewrite · S3.357.09 — the year the adhān was instituted: «والراجح» first year, «وقيل» second; reading taken: both reported, no year tag
+- 2026-12-24 · verify · S3.358.03 — it is unclear whether «وكان اللفظ الذي ينادي به بلال» is still al-Ḥāfiẓ's words or the author's; reading taken: not attributed to Ibn Ḥajar, given as Saʿīd b. al-Musayyab's *mursal* report
