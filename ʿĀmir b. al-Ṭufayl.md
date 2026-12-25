@@ -7,7 +7,7 @@ type: person
 name: "ʿĀmir b. al-Ṭufayl b. Mālik b. Jaʿfar b. Kilāb"
 nisbah: al-ʿĀmirī
 tribe: "Banū ʿĀmir b. Ṣaʿṣaʿah"
-death_place: "al-Raqm, in the house of a woman of Banū Salūl"
+death_place: "al-Raqm, on the back of his horse"
 tags:
   - person
   - opponent
