@@ -4020,3 +4020,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S11.9.10–11 (11:9) — the *tanbīh*'s sentence breaks off at «فمن سبه منهم» with no ruling stated before the Mālikī judge's case; reading taken: "a legal caution concerns", with the case, and no general penalty stated
 - 2026-12-25 · fix · S 11:11 — «أبي جعفر بن محمد بن علي» looks like a slip for «أبي جعفر محمد»; reading taken: the note says only "Abū Jaʿfar"
 - 2026-12-25 · fix · S 11:190 — «وفاطمة في حجرها», whose lap is unclear and «حجرها» may be a slip for «حجره»; reading taken: "with al-Ḥasan, al-Ḥusayn and Fāṭimah by him", no lap named
+## Sariyyat ʿAbdillāh b. Rawāḥah ilā Usayr b. Rizām
+- 2026-12-25 · ledger · S6.111.40 / S6.112.31 — «مؤخرة الرجل» is printed (possibly «الرحل», the saddle); reading taken: the clause is left out, only the thigh and leg are stated
+- 2026-12-25 · rewrite · S6.112.01 — the page does not say in words that Usayr died; reading taken: the note says he fell, and that his companions but one were killed
+- 2026-12-25 · verify · I4.73.05 / S 6:111–112 — *al-Iṣābah* (from Ibn Saʿd) has Ibn Rawāḥah kill Usayr, while *Subul* has Ibn Unays strike him down; reading taken: Usayr stated as killed, the *Iṣābah* report added as "in another report"

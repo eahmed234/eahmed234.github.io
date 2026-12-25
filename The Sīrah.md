@@ -91,7 +91,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Sariyyat Dūmat al-Jandal]] (Shaʿbān 6 AH[^s6.93]) — ʿAbd al-Raḥmān b. ʿAwf's ﵁ expedition, on which the chief of Dūmat al-Jandal accepted Islam[^s6.94]
 - [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak]] (Shaʿbān 6 AH[^s6.97]) — ʿAlī's ﵁ expedition to Banū Saʿd b. Bakr, who meant to reinforce the Jews of Khaybar[^s6.97]
 - [[Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ]] — entry in preparation
-- [[Sariyyat ʿAbdillāh b. Rawāḥah ilā Usayr b. Rizām]] — entry in preparation
+- [[Sariyyat ʿAbdillāh b. Rawāḥah ilā Usayr b. Rizām]] (Shawwāl 6 AH[^s6.111]) — thirty men against Usayr b. Rizām of Khaybar, who was gathering forces for war on the Prophet ﷺ[^s6.111]
 - [[Sariyyat Wādī al-Qurā]] (Ramaḍān 6 AH[^s6.99]) — Zayd b. Ḥārithah's ﵁ expedition against Banū Fazārah[^s6.99]
 - [[Sariyyat al-ʿUraniyyīn]] (6 AH; the month is disputed[^s6.117]) — the pursuit of men who had killed the Prophet's ﷺ herdsman and driven off his camels[^s6.115]
 - [[Ṣulḥ al-Ḥudaybiyah]] (Dhū al-Qaʿdah 6 AH, on the majority view[^s5.70]) — the Treaty of al-Ḥudaybiyah, a truce of ten years with Quraysh[^s5.52]
@@ -736,6 +736,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s6.99]: *Subul al-Hudā*, 6:99.
 [^s6.117]: *Subul al-Hudā*, 6:117.
 [^s6.115]: *Subul al-Hudā*, 6:115.
+[^s6.111]: *Subul al-Hudā*, 6:111.
 [^s5.70]: *Subul al-Hudā*, 5:70.
 [^s5.52]: *Subul al-Hudā*, 5:52.
 [^musl1856]: *Ṣaḥīḥ Muslim*, no. 1856.
