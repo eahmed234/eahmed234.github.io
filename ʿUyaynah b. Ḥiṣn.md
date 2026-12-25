@@ -30,7 +30,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:63
 
 *Chief of Fazārah who fought the Muslims before accepting Islam, and one of those whose hearts were won over*
 
-ʿUyaynah b. Ḥiṣn al-Fazārī was one of the leaders of [[Ghaṭafān]],[^s4.376] and of Fazārah, one of its tribes.[^s5.107] He led his people against [[al-Madīnah al-Munawwarah|Madīnah]] at [[Ghazwat al-Khandaq|al-Khandaq]], accepted Islam before the [[Fatḥ Makkah|Conquest of Makkah]], and was among *al-muʾallafah*, those whose hearts were being won over.[^s4.364][^i4.639] He apostatised in the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and later returned to Islam.[^i4.639]
+ʿUyaynah b. Ḥiṣn al-Fazārī was one of the leaders of [[Ghaṭafān]],[^s4.376] and of Fazārah, one of its tribes.[^s4.364][^s5.107] He led his people against [[al-Madīnah al-Munawwarah|Madīnah]] at [[Ghazwat al-Khandaq|al-Khandaq]], accepted Islam before the [[Fatḥ Makkah|Conquest of Makkah]], and was among *al-muʾallafah*, those whose hearts were being won over.[^s4.364][^i4.639] He apostatised in the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and later returned to Islam.[^i4.639]
 
 ## Name and family
 
