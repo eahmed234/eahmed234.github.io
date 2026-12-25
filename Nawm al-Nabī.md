@@ -4,7 +4,6 @@ arabic: نوم النبي ﷺ
 aliases:
   - "Nawm al-Nabi"
   - "The Prophet's Sleep"
-  - "The Prophet's Dreams"
 type: topic
 tags:
   - topic
@@ -17,25 +16,27 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (7:249–268); Ṣaḥīḥ al-B
 
 *The sleep of the Prophet ﷺ, what he said on lying down and rising, and his dreams*
 
-When the Prophet ﷺ went to bed he put his hand under his cheek and called on Allāh, and on waking he praised Allāh for giving life after death.[^bukh6312][^bukh6314] He slept until his breathing could be heard.[^bukh138] His revelation began with good dreams,[^bukh3] and he often asked his Companions whether any of them had dreamed.[^bukh7047]
+When the Prophet ﷺ went to bed he put his hand under his cheek and called on Allāh, and on waking he praised Allāh for giving life after death.[^bukh6312][^bukh6314] His Companions knew he was asleep by his breathing,[^s7.251] and he said that his eyes slept but his heart did not.[^bukh1147] His revelation began with good dreams,[^bukh3] and he often asked his Companions whether any of them had dreamed.[^bukh7047]
 
 ## Before sleeping
 
-ʿĀʾishah said that he did not sleep before the night prayer, nor sit up talking after it.[^s7.251] It is also reported that one night he told his wives a story, and one of them said it was like a tale of Khurāfah. He answered that Khurāfah had been a man of Banū ʿUdhrah whom the jinn captured in the Jāhiliyyah; on returning after a long time among them he told people of the wonders he had seen.[^s7.249] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said, in a report with trustworthy narrators, that the Prophet ﷺ would talk into the night with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ about the affairs of the Muslims, while ʿUmar was with him.[^s7.249]
+[[Abū Barzah al-Aslamī|Abū Barzah]] ﵁ said that he disliked sleeping before the night prayer and talking after it,[^bukh568] and ʿĀʾishah that he did not sleep before it nor sit up talking afterwards.[^s7.251] It is also reported that one night he told his wives a story, and one of them said it was like a tale of Khurāfah. He answered that Khurāfah had been a man of Banū ʿUdhrah whom the jinn captured in the Jāhiliyyah; on returning after a long time among them he told people of the wonders he had seen.[^s7.249] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said, in a report with trustworthy narrators, that the Prophet ﷺ would talk into the night at [[Abū Bakr al-Ṣiddīq|Abū Bakr]]'s ﵁ about a matter of the Muslims' affairs, and that ʿUmar was with him.[^s7.249]
 
 He would not sit in a dark house until a lamp was lit for him.[^s7.249] One report of this has in its chain Jābir al-Juʿfī, a narrator judged abandoned.[^s7.249t] In summer he went out of the house on the eve of Friday, and in winter he went in on the eve of Friday.[^s7.250]
 
-If he wished to sleep while in a state of major impurity, he washed his private part and performed the ablution as for prayer.[^bukh288] One narration adds that he performed *tayammum*, which may have been for times when water was hard to find, though other explanations have been given.[^s7.249] It is reported that he once rose in the night, relieved himself, washed his face and hands, and went back to sleep.[^s7.250]
+If he wished to sleep while in a state of major impurity, he washed his private part and performed the ablution as for prayer.[^bukh288] One narration adds that he performed *tayammum*, which may have been for times when water was hard to find, though other explanations have been given.[^s7.249] ʿĀʾishah also reported that when he wished to sleep he performed the ablution as for prayer. It is reported that he once rose in the night, relieved himself, washed his face and hands, and then slept.[^s7.250]
 
-He had a black kohl, *ithmid*, which he applied every night before sleeping, three strokes in each eye.[^s7.250]
+He had a black kohl, which he applied three times in each eye when he went to bed. In another report he applied *ithmid* every night before sleeping, three strokes in each eye.[^s7.250]
 
 ## How he slept
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that the Prophet ﷺ slept, or lay down, until he breathed audibly, and then rose and prayed. On a night Ibn ʿAbbās spent at the house of his aunt [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂, the Prophet ﷺ slept in this way until he was called to prayer, and he prayed without renewing his ablution.[^bukh138] Ibn ʿAbbās also said that they used to know he was asleep by his breathing.[^s7.251] Some people said that his eye slept while his heart did not; ʿAmr, when told of this, quoted ʿUbayd b. ʿUmayr: the dreams of the prophets are revelation.[^bukh138] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that at the end of the night, when he was with her, she never found him other than asleep.[^s7.251]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that he slept in the first part of the night and rose in its last part to pray, then returned to his bed, and sprang up when the call to prayer was given.[^bukh1146] [[Anas b. Mālik|Anas]] ﵁ said that whenever one wished to see him praying at night one saw him so, and whenever one wished to see him asleep one saw him so.[^bukh1141] At midday he would rest at the house of [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂, who spread a leather mat for him.[^bukh6281]
 
-When he went to bed he placed his right hand under his right cheek.[^s7.252] [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ said that he lay on his right hand, or, in another wording, put it under his cheek.[^s7.253] It is reported that he had his bed spread facing the *qiblah*.[^s7.253]
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that the Prophet ﷺ slept, or lay down, until he breathed audibly, and then rose and prayed. On a night Ibn ʿAbbās spent at the house of his aunt [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂, the Prophet ﷺ slept in this way until he was called to prayer, and he prayed without renewing his ablution.[^bukh138] Ibn ʿAbbās also said that they used to know he was asleep by his breathing.[^s7.251] When ʿĀʾishah asked him whether he slept before praying the *witr*, he answered: "ʿĀʾishah, my eyes sleep but my heart does not sleep."[^bukh1147] ʿAmr, when told that some people said the Prophet's ﷺ eye slept while his heart did not, quoted ʿUbayd b. ʿUmayr: the dreams of the prophets are revelation.[^bukh138] ʿĀʾishah also said that at the end of the night, when he was with her, she never found him other than asleep.[^s7.251]
 
-He was also seen lying on his back in the mosque with one leg placed over the other.[^bukh5969][^musl2100] Once he passed a man lying on his face in the mosque, nudged him with his foot and said: "Get up! A sleep of Hell."[^s7.250]
+When he went to bed he slept on his right side,[^bukh6315] and placed his right hand under his right cheek.[^s7.252] [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ said that he lay on his right hand, or, in another wording, put it under his cheek.[^s7.253] It is reported that he had his bed spread facing the *qiblah*.[^s7.253]
+
+He was also seen lying on his back in the mosque with one leg placed over the other.[^bukh5969][^musl2100] Once he passed a man lying on his face in the mosque, struck him with his foot and said: "Get up! A sleep of Hell."[^s7.250]
 
 ## What he recited and said on going to bed
 
@@ -45,16 +46,15 @@ Other reports name further recitations. He would not sleep until he had recited 
 
 [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ reported that at bedtime he said: "O Allāh, in Your name I die and I live."[^bukh6314] [[al-Barāʾ b. ʿĀzib|Al-Barāʾ]] ﵁ narrated the same in the words "in Your name I live and in Your name I die."[^musl2711] [[Anas b. Mālik|Anas]] ﵁ reported that he said: "Praise be to Allāh who has fed us, given us drink, sufficed us and sheltered us; how many there are who have none to suffice them and none to shelter them."[^musl2715]
 
+[[al-Barāʾ b. ʿĀzib|Al-Barāʾ]] also reported that, lying on his right side, he said: "O Allāh, I have submitted myself to You, turned my face to You, entrusted my affair to You and rested my back on You, in hope and fear of You. There is no refuge and no escape from You except to You. I believe in Your Book that You sent down and Your Prophet whom You sent." He said that whoever says these words and dies that night dies upon the natural way (*fiṭrah*).[^bukh6315]
+
 [[Abū Hurayrah]] ﵁ said that the Prophet ﷺ told them to say, on lying down, a supplication to the "Lord of the heavens and Lord of the earth and Lord of the mighty Throne". It seeks refuge from the evil of all that Allāh holds by the forelock, declares Him the First, the Last, the Manifest and the Hidden, and asks Him to settle debt and free from poverty.[^musl2713] In another report it is a supplication the Prophet ﷺ himself made at sleep.[^s7.253]
 
-With his right hand under his cheek he would also say: "My Lord, protect me from Your punishment on the Day You raise Your servants", which Ḥafṣah said he repeated three times. Another narration has "raise" or "gather".[^s7.253] Further supplications are reported:
+With his right hand under his cheek he would also say: "My Lord, protect me from Your punishment on the Day You raise Your servants", which Ḥafṣah said he repeated three times. Another narration has "the Day You raise", or "gather", "Your servants".[^s7.253]
 
-- "In Your name, my Lord, I have laid down my side, so forgive me my sin",[^s7.252] in a chain graded good.[^s7.252t]
-- "In the name of Allāh I have laid down my side. O Allāh, forgive me my sin, drive off my devil, release my pledge, and place me in the highest assembly."[^s7.253]
-- A plea for refuge in Allāh's noble face and perfect words from every creature He holds by the forelock.[^s7.253]
-- "O Allāh, Creator of the heavens and the earth, Knower of the unseen and the seen", with the testimony of faith and refuge from Satan and from sin.[^s7.254]
-- A report with trustworthy narrators from [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who spent a night with him and would hear him, when he had finished his prayer and settled in bed, say: "O Allāh, I seek refuge in Your pardon from Your punishment, in Your good pleasure from Your anger, and in You from You."[^s7.254]
-- According to one report, refuge from evil, and from hunger as a bedfellow.[^s7.254]
+Further supplications are reported. In a chain graded good, he would say: "In Your name, my Lord, I have laid down my side, so forgive me my sin."[^s7.252][^s7.252t] Another report has: "In the name of Allāh I have laid down my side. O Allāh, forgive me my sin, drive off my devil, release my pledge, and place me in the highest assembly." He also sought refuge in Allāh's noble face and perfect words from every creature He holds by the forelock.[^s7.253]
+
+He would also call on the "Creator of the heavens and the earth, Knower of the unseen and the seen", testify to the faith and seek refuge from Satan and from sin. The narrators of this report are those of the Ṣaḥīḥ except Ḥuyayy b. ʿAbdullāh al-Maʿāfirī, whom some declared trustworthy and others weak. [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, in a report with trustworthy narrators, spent a night at the Prophet's ﷺ and would hear him, when he had finished his prayer and settled in bed, say: "O Allāh, I seek refuge in Your pardon from Your punishment, in Your good pleasure from Your anger, and in You from You." It is also reported that he sought refuge from evil, and from hunger as a bedfellow.[^s7.254]
 
 ## On waking
 
@@ -62,7 +62,7 @@ When he woke he said: "Praise be to Allāh who has given us life after causing u
 
 ## Morning and evening
 
-In the morning and evening he affirmed that he was upon the natural way of Islām, the word of sincerity, the religion of Muḥammad ﷺ and the creed of his father Ibrāhīm ﵇; this is reported with the narrators of the Ṣaḥīḥ.[^s7.258] Also with such narrators is his saying in the morning: "O Allāh, by You we enter the morning and by You the evening, by You we live and by You we die, and to You is the return."[^s7.257] In a report with a good chain, ʿĀʾishah said that he declared in the morning that dominion and praise belong to Allāh, who has no partner.[^s7.257] Other morning and evening prayers ask for the good of the day and of this world and the next, and seek refuge from sudden evil, from the evil of old age and from the punishment of the Fire.[^s7.257][^s7.258] ʿAlī reported that in the evening he asked that the day's bad deeds be passed over and its good deeds accepted and multiplied.[^s7.258]
+In the morning and evening he affirmed that he was upon the natural way of Islām, the word of sincerity, the religion of Muḥammad ﷺ and the creed of his father Ibrāhīm ﵇; this is reported with the narrators of the Ṣaḥīḥ.[^s7.258] Also with such narrators is his saying in the morning: "O Allāh, by You we enter the morning and by You the evening, by You we live and by You we die, and to You is the return."[^s7.257] In a report with a good chain, ʿĀʾishah said that he declared in the morning that dominion and praise belong to Allāh, who has no partner.[^s7.257] Other morning and evening prayers ask for the good of the day and of this world and the next, and seek refuge from sudden good and sudden evil, from the evil of old age and from the punishment of the Fire.[^s7.257][^s7.258] ʿAlī reported that in the evening, as the night came, he asked that whatever wrong he did in it be passed over and whatever good he did in it be accepted and multiplied.[^s7.258]
 
 ## His teaching on dreams
 
@@ -113,6 +113,12 @@ He dreamed of drawing water while black and dust-white sheep came to him. Abū B
 [^bukh3]: *Ṣaḥīḥ al-Bukhārī*, no. 3.
 [^bukh138]: *Ṣaḥīḥ al-Bukhārī*, no. 138.
 [^bukh288]: *Ṣaḥīḥ al-Bukhārī*, no. 288.
+[^bukh568]: *Ṣaḥīḥ al-Bukhārī*, no. 568.
+[^bukh1141]: *Ṣaḥīḥ al-Bukhārī*, no. 1141.
+[^bukh1146]: *Ṣaḥīḥ al-Bukhārī*, no. 1146.
+[^bukh1147]: *Ṣaḥīḥ al-Bukhārī*, no. 1147.
+[^bukh6281]: *Ṣaḥīḥ al-Bukhārī*, no. 6281.
+[^bukh6315]: *Ṣaḥīḥ al-Bukhārī*, no. 6315.
 [^bukh5017]: *Ṣaḥīḥ al-Bukhārī*, no. 5017.
 [^bukh5969]: *Ṣaḥīḥ al-Bukhārī*, no. 5969.
 [^bukh6312]: *Ṣaḥīḥ al-Bukhārī*, no. 6312.

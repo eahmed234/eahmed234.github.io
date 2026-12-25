@@ -1,6 +1,6 @@
 # Nawm al-Nabī — Ṣaḥīḥayn (al-Bukhārī and Muslim)
 
-- pages read: K 3, 138, 288, 5017, 5969, 6312, 6314, 6324, 6983, 6987–6990, 7030–7031, 7044, 7047; M 479, 2100, 2261–2265, 2275, 2479, 2711, 2713, 2715
+- pages read: K 3, 138, 288, 568, 1141, 1146, 1147, 6281, 6315, 5017, 5969, 6312, 6314, 6324, 6983, 6987–6990, 7030–7031, 7044, 7047; M 479, 2100, 2261–2265, 2275, 2479, 2711, 2713, 2715
 - taḥqīq: none entered.
 - feeds: Nawm al-Nabī
 - skipped: isnāds; in K 3 everything after the opening on dreams; in K 138 the night prayer beside Ibn ʿAbbās except his sleeping; narrators' remarks that only repeat a report.
@@ -9,6 +9,34 @@
 ## Ṣaḥīḥayn
 
 ## Sleeping and lying down
+
+### K568.01 · matn · plain
+> أن رسول الله صلى الله عليه وآله وسلم «كان يكره النوم قبل العشاء، والحديث بعدها»
+Abū Barzah: the Messenger of Allāh ﷺ disliked sleeping before the night prayer and talking after it.
+
+### K1146.01 · matn · plain
+> كان ينام أوله، ويقوم آخره، فيصلي ثم يرجع إلى فراشه، فإذا أذن المؤذن وثب
+ʿĀʾishah (asked about his prayer at night): he used to sleep in its first part and rise in its last part, pray, then return to his bed; when the caller to prayer gave the call he sprang up.
+
+### K1141.01 · matn · plain
+> وكان لا تشاء أن تراه من الليل مصليا إلا رأيته، ولا نائما إلا رأيته
+Anas: you would not wish to see him praying at night but you saw him so, nor sleeping but you saw him so.
+
+### K1147.01 · matn · plain
+> أتنام قبل أن توتر؟ فقال: يا عائشة، إن عيني تنامان ولا ينام قلبي
+ʿĀʾishah asked: "Do you sleep before you pray the *witr*?" He said: "ʿĀʾishah, my eyes sleep but my heart does not sleep."
+
+### K6281.01 · matn · plain
+> أن أم سليم كانت تبسط للنبي صلى الله عليه وآله وسلم نطعا فيقيل عندها على ذلك النطع
+Anas: Umm Sulaym used to spread a leather mat for the Prophet ﷺ, and he would take the midday rest at her house on that mat.
+
+### K6315.01 · matn · plain
+> كان رسول الله صلى الله عليه وآله وسلم إذا أوى إلى فراشه نام على شقه الأيمن، ثم قال: اللهم أسلمت نفسي إليك، ووجهت وجهي إليك، وفوضت أمري إليك، وألجأت ظهري إليك، رغبة ورهبة إليك، لا ملجأ ولا منجا منك إلا إليك، آمنت بكتابك الذي أنزلت، ونبيك الذي أرسلت
+Al-Barāʾ b. ʿĀzib: when the Messenger of Allāh ﷺ went to his bed he slept on his right side, then said: "O Allāh, I have submitted myself to You, turned my face to You, entrusted my affair to You and rested my back on You, in hope and fear of You; there is no refuge and no escape from You except to You. I believe in Your Book that You sent down and Your Prophet whom You sent."
+
+### K6315.02 · matn · plain
+> من قالهن ثم مات تحت ليلته، مات على الفطرة
+(The Messenger of Allāh ﷺ said) "Whoever says them and then dies that night dies upon the natural way (*fiṭrah*)."
 
 ### K288.01 · matn · plain
 > عن عائشة قالت: «كان النبي صلى الله عليه وآله وسلم إذا أراد أن ينام وهو جنب، غسل فرجه وتوضأ للصلاة»

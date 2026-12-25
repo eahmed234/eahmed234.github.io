@@ -3718,3 +3718,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.264.07 — «بينا أن أنزع»; reading taken: «بينا أنا», "while I was drawing"
 - 2026-12-24 · ledger · S7.266.01, S7.266.07 — «قدنا لك» unexplained and «فرجع عثمان» probably «فرجح»; reading taken: left in Arabic
 - 2026-12-25 · rewrite · S7.255.01, S7.253.03, S7.266.07 — which verse of the *Musabbiḥāt* Yaḥyā named, and the outcome of ʿUmar's weighing against ʿUthmān; reading taken: only Ibn Kathīr's verse is given, and no outcome of that weighing
+- 2026-12-25 · verify · S7.258.01 — «شر الكبر» is unvocalised (old age or pride); reading taken: old age
+- 2026-12-25 · verify · S7.258.07 — «ما عملت فيه من سيئة» can be read as the speaker or as Allāh's creation acting; reading taken: what he did in the night that had come
