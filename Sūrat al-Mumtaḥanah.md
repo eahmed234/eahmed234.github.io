@@ -35,7 +35,7 @@ Allāh then sent down the sūrah, from "O you who believe, do not take My enemy 
 
 ## The emigrant women
 
-At [[al-Ḥudaybiyah]], [[Suhayl b. ʿAmr]], treating for Quraysh, stipulated that any man of theirs who came to the Prophet ﷺ, even as a Muslim, should be returned to them.[^bukh2731][^bukh2711] Believing women then came as emigrants. Among them was Umm Kulthūm bt ʿUqbah b. Abī Muʿayṭ, then a young woman, whose family asked for her return. The Prophet ﷺ did not send her back, because of what Allāh had sent down about such women: "when believing women come to you as emigrants, examine them", up to the words that they are not lawful to the unbelievers, nor the unbelievers to them.[^bukh2711]
+At [[al-Ḥudaybiyah]], [[Suhayl b. ʿAmr]], treating for Quraysh, stipulated that any man of theirs who came to the Prophet ﷺ, even as a Muslim, should be returned to them.[^bukh2731][^bukh2711] Believing women then came as emigrants. Among them was Umm Kulthūm bt [[ʿUqbah b. Abī Muʿayṭ]], then a young woman, whose family asked for her return. The Prophet ﷺ did not send her back, because of what Allāh had sent down about such women: "when believing women come to you as emigrants, examine them", up to the words that they are not lawful to the unbelievers, nor the unbelievers to them.[^bukh2711]
 
 In another report, believing women came to the Prophet ﷺ at al-Ḥudaybiyah and Allāh sent down the verse on examining them, as far as the words on the ties of unbelieving women. That day ʿUmar divorced two women who had been his wives in the time of polytheism; [[Muʿāwiyah b. Abī Sufyān]] ﵁ married one of them and [[Ṣafwān b. Umayyah]] the other.[^bukh2731]
 

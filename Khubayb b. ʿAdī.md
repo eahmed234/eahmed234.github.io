@@ -72,7 +72,7 @@ When the expedition was lost, some of the hypocrites said that its men had neith
 
 ## His body
 
-ʿAmr b. Umayyah al-Ḍamrī related that the Prophet ﷺ sent him alone as a scout to [[Quraysh]]. He climbed Khubayb's stake and untied him, and the body fell to the ground; he drew a short way off, then turned and did not see it, as though the earth had swallowed it.[^s6.45] In another wording the stake was seized and carried off, with the guards in pursuit, and thrown into a ravine at Yaʾjaj, where Allāh hid it from them. In Ibn Isḥāq's wording ʿAmr took the body down and carried it on his back, and had not walked twenty cubits when the guards became aware of him.[^s6.124]
+[[ʿAmr b. Umayyah al-Ḍamrī]] related that the Prophet ﷺ sent him alone as a scout to [[Quraysh]]. He climbed Khubayb's stake and untied him, and the body fell to the ground; he drew a short way off, then turned and did not see it, as though the earth had swallowed it.[^s6.45] In another wording the stake was seized and carried off, with the guards in pursuit, and thrown into a ravine at Yaʾjaj, where Allāh hid it from them. In Ibn Isḥāq's wording ʿAmr took the body down and carried it on his back, and had not walked twenty cubits when the guards became aware of him.[^s6.124]
 
 According to al-Ḍaḥḥāk, the Prophet ﷺ sent [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ and [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵁ to take him down. They found forty drunken men around him at al-Tanʿīm. Al-Zubayr carried him away on his horse, the body still fresh and unchanged; when the polytheists caught up with them he threw it down and the earth swallowed it. Khubayb was therefore called *Balīʿ al-Arḍ*, "the one swallowed by the earth".[^s6.45][^i2.226]
 

@@ -56,7 +56,7 @@ The Prophet ﷺ said: "The two sons of al-ʿĀṣ are believers: Hishām and ʿA
 
 ## After the Prophet ﷺ
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent him to the king of the Rūm, and he was one of the horsemen.[^b9.612] An account of being sent with a man of Quraysh to call Hiraql to Islam is given from a Hishām b. al-ʿĀṣ al-Umawī; in a similar story told elsewhere the envoy is Hishām b. al-ʿĀṣ al-Sahmī.[^i6.424]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent him to the king of the Rūm, and he was one of the horsemen.[^b9.612] An account of being sent with a man of Quraysh to call [[Hiraql]] to Islam is given from a Hishām b. al-ʿĀṣ al-Umawī; in a similar story told elsewhere the envoy is Hishām b. al-ʿĀṣ al-Sahmī.[^i6.424]
 
 ## Death
 

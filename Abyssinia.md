@@ -52,7 +52,7 @@ After [[Ghazwat Badr al-Kubrā|Badr]] Quraysh sent ʿAmr again, with ʿAbdullāh
 
 [[ʿAbdullāh b. Jaʿfar]] ﵁, son of Jaʿfar and [[Asmāʾ bint ʿUmays]] ﵂, was born there, the first child born to the Muslims in the land.[^s11.106] [[Umm Ḥabībah]] ﵂ had gone there in the second hijrah with her husband ʿUbaydullāh b. Jaḥsh, who became a Christian and died there.[^s11.193] The majority hold that the Prophet ﷺ married her while she was in al-Ḥabashah, others that he did so in [[al-Madīnah al-Munawwarah|Madīnah]] after her return.[^musl2501b] By the former account the Najāshī married her to him and gave her, on his behalf, a dower of four hundred dinars; the dower is also said to have been two hundred dinars or four thousand dirhams.[^s11.193][^s11.194] Ibn Ḥazm claimed a consensus that the marriage took place in al-Ḥabashah; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is refuted by the report from Qatādah that the Prophet ﷺ married her only after she came to Madīnah, and that [[ʿUthmān b. ʿAffān|ʿUthmān]] gave a wedding feast.[^i8.141]
 
-The Prophet ﷺ sent ʿAmr b. Umayyah al-Ḍamrī to the Najāshī with two letters, one calling him to Islam and the other asking him to marry Umm Ḥabībah to him. The Najāshī accepted Islam, and when told to send the Companions who were with him, he fitted them out in two ships.[^s11.365]
+The Prophet ﷺ sent [[ʿAmr b. Umayyah al-Ḍamrī]] to the Najāshī with two letters, one calling him to Islam and the other asking him to marry Umm Ḥabībah to him. The Najāshī accepted Islam, and when told to send the Companions who were with him, he fitted them out in two ships.[^s11.365]
 
 ## The return
 

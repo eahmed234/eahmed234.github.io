@@ -34,7 +34,7 @@ Bishr b. Sufyān al-Kaʿbī went to Banū Kaʿb and had the livestock of [[Banū
 
 ## Arrival
 
-A number of the chiefs of Banū Tamīm came on account of the captives. Those named are ʿUṭārid b. Ḥājib b. Zurārah, al-Zibriqān b. Badr, ʿAmr b. al-Ahtam, al-Ḥabḥāb b. Yazīd, Nuʿaym b. Yazīd, Qays b. al-Ḥārith, Qays b. ʿĀṣim and Riyāḥ b. al-Ḥārith, in a large delegation said to number seventy or eighty men. ʿUyaynah b. Ḥiṣn and al-Aqraʿ b. Ḥābis, who had both been with the Prophet ﷺ at the [[Fatḥ Makkah|conquest of Makkah]], at [[Ḥunayn]] and at [[al-Ṭāʾif]], came with them.[^s6.287]
+A number of the chiefs of Banū Tamīm came on account of the captives. Those named are ʿUṭārid b. Ḥājib b. Zurārah, al-Zibriqān b. Badr, ʿAmr b. al-Ahtam, al-Ḥabḥāb b. Yazīd, Nuʿaym b. Yazīd, Qays b. al-Ḥārith, Qays b. ʿĀṣim and Riyāḥ b. al-Ḥārith, in a large delegation said to number seventy or eighty men. ʿUyaynah b. Ḥiṣn and [[al-Aqraʿ b. Ḥābis]], who had both been with the Prophet ﷺ at the [[Fatḥ Makkah|conquest of Makkah]], at [[Ḥunayn]] and at [[al-Ṭāʾif]], came with them.[^s6.287]
 
 They entered the [[al-Masjid al-Nabawī|mosque]] after [[Bilāl b. Rabāḥ|Bilāl]] ﵁ had called the noon prayer, while the people were waiting for the Prophet ﷺ to come out. Finding him slow in coming, they called from behind his chambers, three times, "O Muḥammad, come out to us!" Their shouting hurt him, and he came out. They said, "Our praise is an adornment and our blame a disgrace; we are the noblest of the Arabs." He replied, "You have lied. Rather, it is the praise of Allāh, Mighty and Majestic, that is the adornment, and His blame that is the disgrace; and nobler than you is Yūsuf b. Yaʿqūb."[^s6.287]
 

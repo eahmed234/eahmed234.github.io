@@ -35,7 +35,7 @@ Abū Ḥudhayfah adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁ and marri
 
 ## In Makkah
 
-While the Prophet ﷺ was prostrating at the House, the offal of a camel was put on his back. After [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ had removed it, he prayed against Quraysh three times and then named al-Walīd among those he prayed against, together with [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], ʿUtbah, Shaybah, [[Umayyah b. Khalaf]] and ʿUqbah b. Abī Muʿayṭ.[^bukh240] Some versions of this report name "al-Walīd b. ʿUqbah" instead.[^musl1794][^s2.437] Abū Isḥāq, one of its narrators, judged that name an error,[^musl1794] and the scholars agreed that the correct form is al-Walīd b. ʿUtbah.[^musl1794b]
+While the Prophet ﷺ was prostrating at the House, the offal of a camel was put on his back. After [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ had removed it, he prayed against Quraysh three times and then named al-Walīd among those he prayed against, together with [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], ʿUtbah, Shaybah, [[Umayyah b. Khalaf]] and [[ʿUqbah b. Abī Muʿayṭ]].[^bukh240] Some versions of this report name "al-Walīd b. ʿUqbah" instead.[^musl1794][^s2.437] Abū Isḥāq, one of its narrators, judged that name an error,[^musl1794] and the scholars agreed that the correct form is al-Walīd b. ʿUtbah.[^musl1794b]
 
 Three nights before Ḍamḍam reached Quraysh with the summons to protect their caravan, ʿĀtikah bint ʿAbd al-Muṭṭalib had a dream. Her brother [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, although she had asked him to keep it secret, met al-Walīd b. ʿUtbah and told him of it. The talk then spread through [[Makkah al-Mukarramah|Makkah]] until Quraysh were speaking of it in their gatherings.[^s4.19][^s4.20]
 

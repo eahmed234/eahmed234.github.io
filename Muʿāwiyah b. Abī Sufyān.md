@@ -81,7 +81,7 @@ When he accepted Islam is disputed. According to one view he, his father and his
 
 [[Abū Sufyān b. Ḥarb|Abū Sufyān]] asked the Prophet ﷺ to make Muʿāwiyah a scribe in his service, and the Prophet ﷺ agreed.[^musl2501] While [[Zayd b. Thābit]] ﵁ wrote the revelation, Muʿāwiyah wrote for the Prophet ﷺ in matters between him and the Arabs.[^i6.121] [[ʿAbdullāh b. ʿUmar]] ﵄ said that he used to write before the Messenger of Allāh ﷺ, in a report with a *ḥasan* chain.[^s11.391] He is also described as a scribe of the revelation.[^b11.146]
 
-When [[ʿUyaynah b. Ḥiṣn]] and al-Aqraʿ b. Ḥābis asked the Prophet ﷺ for something, he told Muʿāwiyah to write it for them.[^s11.391] He also told him to write a letter for Masrūq b. Wāʾil to the chiefs of Ḥaḍramawt.[^s11.391]
+When [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] asked the Prophet ﷺ for something, he told Muʿāwiyah to write it for them.[^s11.391] He also told him to write a letter for Masrūq b. Wāʾil to the chiefs of Ḥaḍramawt.[^s11.391]
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, then a boy, was sent by the Prophet ﷺ to call Muʿāwiyah. He returned to say that he was eating, was sent again and returned with the same answer, and the Prophet ﷺ said, "May Allāh not fill his belly."[^musl2604] In another report this was said the third time, and his belly was never filled.[^s10.215]
 

@@ -38,7 +38,7 @@ After [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet [[Muḥammad b. �
 
 When the Prophet ﷺ returned from [[al-Ḥudaybiyah]] in Dhū al-Ḥijjah of year six, he sent messengers to the kings and wrote to them.[^s11.344] He stood one day on the pulpit and told his Companions that he was sending some of them to the kings of the non-Arabs, and that they should not differ over him as the Children of Israel had differed over ʿĪsā.[^s11.345][^s11.346] Allāh, he said, had told ʿĪsā to send to the kings of the earth, and ʿĪsā sent his disciples; those sent nearby were content and those sent far were unwilling. ʿĪsā complained of this, Allāh revealed to him that He would suffice him, and each disciple came to speak the language of the people he was sent to. The [[al-Muhājirūn|Muhājirūn]] answered that they would never differ with him in anything, and asked him to command and send them.[^s11.346]
 
-Six men set out on one day in al-Muḥarram of year seven, and each came to speak the language of those he was sent to. The first of them was ʿAmr b. Umayyah al-Ḍamrī, sent to the Negus. The Prophet ﷺ ordered his messengers to give sincere counsel to the servants of Allāh.[^s11.344]
+Six men set out on one day in al-Muḥarram of year seven, and each came to speak the language of those he was sent to. The first of them was [[ʿAmr b. Umayyah al-Ḍamrī]], sent to the Negus. The Prophet ﷺ ordered his messengers to give sincere counsel to the servants of Allāh.[^s11.344]
 
 ## The seal
 

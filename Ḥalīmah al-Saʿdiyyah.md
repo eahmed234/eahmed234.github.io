@@ -63,7 +63,7 @@ People urged her to take him to a soothsayer, and she did so over her own object
 
 ## Return to Makkah
 
-It is said that as Ḥalīmah was bringing him to Makkah she lost him among the people in the upper part of the town, and went to tell [[ʿAbd al-Muṭṭalib]]. In the same account he stood at the Kaʿbah praying for the child's return and heard a voice from the sky saying that Muḥammad had a Lord who would not let him be lost. He rode out, followed by Waraqah b. Nawfal, found the child standing under a tree, and brought him back, then slaughtered camels and fed the people of Makkah.[^s1.390]
+It is said that as Ḥalīmah was bringing him to Makkah she lost him among the people in the upper part of the town, and went to tell [[ʿAbd al-Muṭṭalib]]. In the same account he stood at the Kaʿbah praying for the child's return and heard a voice from the sky saying that Muḥammad had a Lord who would not let him be lost. He rode out, followed by [[Waraqah b. Nawfal]], found the child standing under a tree, and brought him back, then slaughtered camels and fed the people of Makkah.[^s1.390]
 
 Āminah asked why they had brought him back when they had been so eager for him, and would not let the matter rest until they told her. She answered that Satan had no way to him.[^s1.390] ʿAbd al-Muṭṭalib then equipped Ḥalīmah handsomely and sent her home.[^s1.391]
 

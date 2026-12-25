@@ -66,7 +66,7 @@ The lineage of [[Usāmah b. Zayd]] b. Ḥārithah ﵄ likewise runs back to Kalb
 
 Imruʾ al-Qays b. al-Aṣbagh al-Kalbī was the leader of his people, and the Prophet ﷺ appointed him over Kalb.[^i1.262] He was still the Prophet's ﷺ governor over those of Kalb among Quḍāʿah when the Prophet ﷺ died, and he did not apostatise.[^i1.262]
 
-In the days of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ Dūmat al-Jandal was besieged.[^b9.529] When its people heard that [[Khālid b. al-Walīd]] ﵁ was marching on them, they called on their confederates, Kalb among them, who came to them.[^b9.530] After defeating them Khālid ordered the captives beheaded, but not those of Kalb, to whom ʿĀṣim b. ʿAmr, al-Aqraʿ b. Ḥābis and [[Banū Tamīm]] had given protection.[^b9.531]
+In the days of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ Dūmat al-Jandal was besieged.[^b9.529] When its people heard that [[Khālid b. al-Walīd]] ﵁ was marching on them, they called on their confederates, Kalb among them, who came to them.[^b9.530] After defeating them Khālid ordered the captives beheaded, but not those of Kalb, to whom ʿĀṣim b. ʿAmr, [[al-Aqraʿ b. Ḥābis]] and [[Banū Tamīm]] had given protection.[^b9.531]
 
 ## References
 

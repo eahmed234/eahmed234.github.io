@@ -42,7 +42,7 @@ They were seventy young men of the Anṣār. In the evening they went to a teach
 
 ## The dispatch and the march
 
-The Messenger of Allāh ﷺ sent them, sent a letter with them, and appointed al-Mundhir b. ʿAmr al-Sāʿidī commander.[^s6.58] They went out with a guide of [[Banū Sulaym]] called al-Muṭṭalib al-Sulamī and, on reaching Biʾr Maʿūnah, made camp and sent out their riding animals with ʿAmr b. Umayyah al-Ḍamrī and a second man, [[al-Ḥārith b. al-Ṣimmah]] ﵁ (or, according to [[Ibn Isḥāq]], al-Mundhir b. Muḥammad b. ʿUqbah b. Uḥayḥah b. al-Julāḥ).[^s6.58] Biʾr Maʿūnah is a place in the lands of [[Banū Hudhayl|Hudhayl]], between [[Makkah al-Mukarramah|Makkah]] and ʿUsfān.[^s6.66]
+The Messenger of Allāh ﷺ sent them, sent a letter with them, and appointed al-Mundhir b. ʿAmr al-Sāʿidī commander.[^s6.58] They went out with a guide of [[Banū Sulaym]] called al-Muṭṭalib al-Sulamī and, on reaching Biʾr Maʿūnah, made camp and sent out their riding animals with [[ʿAmr b. Umayyah al-Ḍamrī]] and a second man, [[al-Ḥārith b. al-Ṣimmah]] ﵁ (or, according to [[Ibn Isḥāq]], al-Mundhir b. Muḥammad b. ʿUqbah b. Uḥayḥah b. al-Julāḥ).[^s6.58] Biʾr Maʿūnah is a place in the lands of [[Banū Hudhayl|Hudhayl]], between [[Makkah al-Mukarramah|Makkah]] and ʿUsfān.[^s6.66]
 
 ## The killing of Ḥarām b. Milḥān
 

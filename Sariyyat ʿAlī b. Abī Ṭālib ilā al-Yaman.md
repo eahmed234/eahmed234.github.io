@@ -75,7 +75,7 @@ The Prophet ﷺ ordered that ʿAlī meet him at the pilgrimage, and ʿAbdullāh 
 
 ## Gold from Yemen
 
-From Yemen ʿAlī sent the Prophet ﷺ a piece of gold in tanned hide, not yet separated from its earth. The Prophet ﷺ divided it among four men: ʿUyaynah b. Badr, al-Aqraʿ b. Ḥābis, Zayd al-Khayl, and either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^bukh4351][^musl1064] The mention of ʿĀmir has been judged a clear mistake, since he had died years before, and the man identified as ʿAlqamah b. ʿUlāthah.[^musl1064b]
+From Yemen ʿAlī sent the Prophet ﷺ a piece of gold in tanned hide, not yet separated from its earth. The Prophet ﷺ divided it among four men: ʿUyaynah b. Badr, [[al-Aqraʿ b. Ḥābis]], Zayd al-Khayl, and either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^bukh4351][^musl1064] The mention of ʿĀmir has been judged a clear mistake, since he had died years before, and the man identified as ʿAlqamah b. ʿUlāthah.[^musl1064b]
 
 ## The judgement of the well
 

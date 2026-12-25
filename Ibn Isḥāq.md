@@ -33,7 +33,7 @@ His grandfather Yasār was the *mawlā* of Qays b. Makhramah.[^i6.555] Yasār wa
 
 ## Transmission
 
-Ibn Isḥāq related reports from his father,[^i3.506] al-Zuhrī,[^i4.521] Ṣāliḥ b. Kaysān,[^i6.555] Yazīd b. Rūmān[^i2.9] and ʿĀṣim b. Qatādah,[^i5.319] among others. The judge Abū Yūsuf, the senior companion of Abū Ḥanīfah, related ḥadīth from him.[^b13.616] The *Ṣaḥīḥ* of [[al-Bukhārī]] cites his version of the report of ʿUqbah b. Abī Muʿayṭ throttling the Prophet ﷺ,[^bukh3856] his report from Jābir of the prayer of fear at [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]],[^bukh4127] and his addition, from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], that the Prophet ﷺ married [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂ during the ʿUmrah of al-Qaḍāʾ.[^bukh4259]
+Ibn Isḥāq related reports from his father,[^i3.506] al-Zuhrī,[^i4.521] Ṣāliḥ b. Kaysān,[^i6.555] Yazīd b. Rūmān[^i2.9] and ʿĀṣim b. Qatādah,[^i5.319] among others. The judge Abū Yūsuf, the senior companion of Abū Ḥanīfah, related ḥadīth from him.[^b13.616] The *Ṣaḥīḥ* of [[al-Bukhārī]] cites his version of the report of [[ʿUqbah b. Abī Muʿayṭ]] throttling the Prophet ﷺ,[^bukh3856] his report from Jābir of the prayer of fear at [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]],[^bukh4127] and his addition, from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], that the Prophet ﷺ married [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂ during the ʿUmrah of al-Qaḍāʾ.[^bukh4259]
 
 ## The *Maghāzī*
 

@@ -34,7 +34,7 @@ The clan's men traced their descent to Jumaḥ b. ʿAmr b. Huṣayṣ b. Kaʿb b
 
 ## Persecution of the early Muslims
 
-Bilāl was born among some of Banū Jumaḥ.[^i1.456] Umayyah b. Khalaf would take him out in the midday heat, throw him on his back in the valley of Makkah and have a great rock put on his chest.[^s2.357] Waraqah b. Nawfal would turn to Umayyah and the men of Jumaḥ who were doing this and swear that if they killed Bilāl he would make of him a place of mercy (*ḥanān*). [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, whose house was among Banū Jumaḥ, passed while they were torturing him. He reproached Umayyah, gave him a slave of his own in exchange for Bilāl, and freed Bilāl.[^s2.358]
+Bilāl was born among some of Banū Jumaḥ.[^i1.456] Umayyah b. Khalaf would take him out in the midday heat, throw him on his back in the valley of Makkah and have a great rock put on his chest.[^s2.357] [[Waraqah b. Nawfal]] would turn to Umayyah and the men of Jumaḥ who were doing this and swear that if they killed Bilāl he would make of him a place of mercy (*ḥanān*). [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, whose house was among Banū Jumaḥ, passed while they were torturing him. He reproached Umayyah, gave him a slave of his own in exchange for Bilāl, and freed Bilāl.[^s2.358]
 
 [[Abū Fukayhah]] ﵁, a slave of Ṣafwān b. Umayyah, accepted Islam when Bilāl did. Umayyah tied a rope to his leg, had him dragged and then thrown on the burning ground, and when he began strangling him, Ubayy urged him to add to the torment. Abū Bakr later bought Abū Fukayhah and freed him.[^s2.360]
 

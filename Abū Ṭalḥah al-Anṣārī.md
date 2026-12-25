@@ -39,7 +39,7 @@ Abū Ṭalḥah Zayd b. Sahl al-Anṣārī al-Khazrajī ﵁ was a Companion of t
 
 He was Zayd b. Sahl b. al-Aswad b. Ḥarām b. ʿAmr b. Zayd Manāt b. ʿAmr b. Mālik b. ʿAdī b. ʿAmr b. Mālik b. al-Najjār, al-Anṣārī al-Khazrajī. He is well known by his kunyah, and calling him Sahl b. Zayd is an error.[^i2.502] A line of verse is his: "I am Abū Ṭalḥah and my name is Zayd, and every day there is game in my weapon" (in another reading, "in my bag").[^i2.502][^i7.194]
 
-He was the husband of Umm Sulaym bint Milḥān ﵂.[^i2.502][^s5.330] When he proposed to her, she said that a man like him was not turned away, but that he was an unbeliever and she a Muslim, so she was not lawful for him; if he accepted Islam, that would be her dowry. He accepted Islam, and that was her dowry.[^i2.502] Her son [[Anas b. Mālik]] ﵁ was thus his stepson.[^i2.503] His own sons included ʿAbdullāh, Anas's maternal brother,[^i5.13] and Abū ʿUmayr.[^i7.246]
+He was the husband of [[Umm Sulaym bint Milḥān]] ﵂.[^i2.502][^s5.330] When he proposed to her, she said that a man like him was not turned away, but that he was an unbeliever and she a Muslim, so she was not lawful for him; if he accepted Islam, that would be her dowry. He accepted Islam, and that was her dowry.[^i2.502] Her son [[Anas b. Mālik]] ﵁ was thus his stepson.[^i2.503] His own sons included ʿAbdullāh, Anas's maternal brother,[^i5.13] and Abū ʿUmayr.[^i7.246]
 
 ## In Madīnah
 

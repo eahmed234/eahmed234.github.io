@@ -45,7 +45,7 @@ He lodged with Kulthūm b. al-Hidm, who is said to have been a polytheist at the
 
 [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ stayed in Makkah for some days to return the deposits people had left with the Prophet ﷺ, then joined him at Qubāʾ and also lodged with Kulthūm. While there, ʿAlī learned from a Muslim woman without a husband that [[Sahl b. Ḥunayf]] ﵁ used to break his people's idols at evening and bring them to her for firewood.[^s3.267]
 
-When [[ʿAbdullāh b. Salām]] ﵁ heard of the arrival, he was at the top of one of his palm trees, working.[^s3.379] [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ reported that her father Ḥuyayy b. Akhṭab and her uncle Abū Yāsir went to the Prophet ﷺ at Qubāʾ before daylight and did not return until sunset.[^s3.377]
+When [[ʿAbdullāh b. Salām]] ﵁ heard of the arrival, he was at the top of one of his palm trees, working.[^s3.379] [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ reported that her father [[Ḥuyayy b. Akhṭab]] and her uncle Abū Yāsir went to the Prophet ﷺ at Qubāʾ before daylight and did not return until sunset.[^s3.377]
 
 ## The building of the mosque
 

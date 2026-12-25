@@ -54,7 +54,7 @@ In Shawwāl of year 7 word reached the Prophet ﷺ that ʿUyaynah had arranged t
 
 He accepted Islam before the Conquest of Makkah and was present at the Conquest, at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i4.639][^s6.287] There was in him the roughness of those who live in the desert.[^i4.639]
 
-At [[Ḥunayn]], then chief of Qays, he demanded vengeance from the Prophet ﷺ for ʿĀmir b. al-Aḍbaṭ al-Ashjaʿī, killed by Muḥallim b. Jaththāmah, while al-Aqraʿ b. Ḥābis defended the killer. ʿUyaynah at first refused blood-money, but the Prophet ﷺ pressed the matter until it was accepted.[^s5.339][^s5.340]
+At [[Ḥunayn]], then chief of Qays, he demanded vengeance from the Prophet ﷺ for ʿĀmir b. al-Aḍbaṭ al-Ashjaʿī, killed by Muḥallim b. Jaththāmah, while [[al-Aqraʿ b. Ḥābis]] defended the killer. ʿUyaynah at first refused blood-money, but the Prophet ﷺ pressed the matter until it was accepted.[^s5.339][^s5.340]
 
 During the siege of [[al-Ṭāʾif]] he asked leave to speak to its people so that Allāh might guide them. Instead he urged them to hold on to their fortress and not to surrender. On his return he said that he had called them to Islam; the Prophet ﷺ told him that he had lied and repeated what he had really said, and ʿUyaynah owned it and repented.[^s10.67][^s5.386]
 

@@ -72,7 +72,7 @@ After the battle Ibn Ubayy and the hypocrites gloated over what had befallen the
 
 ## Banū al-Naḍīr
 
-During the affair of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] Ibn Ubayy sent Suwayd and Dāʿis to tell them not to leave their homes: he had two thousand of his people and other Arabs who would enter their fortress and die with them, and [[Banū Qurayẓah]] and their allies of [[Ghaṭafān]] would support them.[^s4.320] Kaʿb b. Asad of Qurayẓah refused to break the covenant, but Ibn Ubayy kept sending to Ḥuyayy b. Akhṭab, who was encouraged by his promises.[^s4.320] Sallām b. Mishkam warned Ḥuyayy that Ibn Ubayy only wanted to push him into destruction and would then sit in his house, as he had done after promising the same to Banū Qaynuqāʿ.[^s4.321] Neither Ibn Ubayy nor any of his allies came; he stayed in his house, and [[Banū al-Naḍīr]] despaired of his help.[^s4.322]
+During the affair of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] Ibn Ubayy sent Suwayd and Dāʿis to tell them not to leave their homes: he had two thousand of his people and other Arabs who would enter their fortress and die with them, and [[Banū Qurayẓah]] and their allies of [[Ghaṭafān]] would support them.[^s4.320] Kaʿb b. Asad of Qurayẓah refused to break the covenant, but Ibn Ubayy kept sending to [[Ḥuyayy b. Akhṭab]], who was encouraged by his promises.[^s4.320] Sallām b. Mishkam warned Ḥuyayy that Ibn Ubayy only wanted to push him into destruction and would then sit in his house, as he had done after promising the same to Banū Qaynuqāʿ.[^s4.321] Neither Ibn Ubayy nor any of his allies came; he stayed in his house, and [[Banū al-Naḍīr]] despaired of his help.[^s4.322]
 
 ## The campaign of Banū al-Muṣṭaliq
 

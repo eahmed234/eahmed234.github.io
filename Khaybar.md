@@ -39,7 +39,7 @@ Khaybar was known for its many dates and for its frequent fever.[^s5.152] Ibn ʿ
 
 ## Before the conquest
 
-When the Prophet ﷺ expelled [[Banū al-Naḍīr]], they went to Khaybar, where there were already Jews of numbers and hardiness. From there Ḥuyayy b. Akhṭab, Kinānah b. Abī al-Ḥuqayq and others went to [[Makkah al-Mukarramah|Makkah]] to call [[Quraysh]] to war on him, which led to [[Ghazwat al-Khandaq|al-Khandaq]].[^s4.363]
+When the Prophet ﷺ expelled [[Banū al-Naḍīr]], they went to Khaybar, where there were already Jews of numbers and hardiness. From there [[Ḥuyayy b. Akhṭab]], Kinānah b. Abī al-Ḥuqayq and others went to [[Makkah al-Mukarramah|Makkah]] to call [[Quraysh]] to war on him, which led to [[Ghazwat al-Khandaq|al-Khandaq]].[^s4.363]
 
 In Shaʿbān of the year 6 AH [[Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak|ʿAlī's expedition to Fadak]] was sent after word came that a force of [[Banū Saʿd|Banū Saʿd b. Bakr]] there meant to reinforce the Jews of Khaybar.[^s6.97] ʿAbdullāh b. ʿAtīk led an expedition against Abū Rāfiʿ b. Abī al-Ḥuqayq at Khaybar, or, as is established in the *Ṣaḥīḥ*, at a fort of his in the land of the Ḥijāz.[^s6.102] After Abū Rāfiʿ was killed, the Jews made Usayr, or Yusayr, b. Rizām their leader, and he set about gathering [[Ghaṭafān]] and others for war on the Prophet ﷺ. In Shawwāl of the year 6 AH [[ʿAbdullāh b. Rawāḥah]] led an expedition to him at Khaybar.[^s6.111] Al-Bayhaqī placed this expedition after the conquest of Khaybar; [[al-Ṣāliḥī]] holds that it more apparently came before.[^s6.112]
 

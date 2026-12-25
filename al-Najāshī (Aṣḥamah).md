@@ -51,7 +51,7 @@ The Abyssinians then rose against him, saying that he had left their religion. H
 
 ### After Badr
 
-When [[Ghazwat Badr al-Kubrā|Badr]] was won, the king sent for Jaʿfar and his companions, who found him in worn clothes, sitting on the dust. He gave them the news of the victory, which a scout of his had brought, and explained that they found in what was sent down to ʿĪsā that the servants of Allāh should show Him humility when He grants them a favour.[^s4.68] Quraysh sent ʿAmr, this time with ʿAbdullāh b. Abī Rabīʿah, to ask for the Muslims again. When the Prophet ﷺ heard of their setting out, he sent ʿAmr b. Umayyah al-Ḍamrī to the Negus to commend the Muslims to him, and the king sent the envoys of Quraysh back disappointed.[^s4.73]
+When [[Ghazwat Badr al-Kubrā|Badr]] was won, the king sent for Jaʿfar and his companions, who found him in worn clothes, sitting on the dust. He gave them the news of the victory, which a scout of his had brought, and explained that they found in what was sent down to ʿĪsā that the servants of Allāh should show Him humility when He grants them a favour.[^s4.68] Quraysh sent ʿAmr, this time with ʿAbdullāh b. Abī Rabīʿah, to ask for the Muslims again. When the Prophet ﷺ heard of their setting out, he sent [[ʿAmr b. Umayyah al-Ḍamrī]] to the Negus to commend the Muslims to him, and the king sent the envoys of Quraysh back disappointed.[^s4.73]
 
 ## Islam and correspondence with the Prophet ﷺ
 

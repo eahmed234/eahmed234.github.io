@@ -72,7 +72,7 @@ In the morning ʿAbd al-Muṭṭalib looked out with Abū Masʿūd and saw white
 
 ʿAbd al-Muṭṭalib grew in stature for not having left Makkah. Allāh sent a great flood that carried the Abyssinians' corpses into the sea. The Arabs held Quraysh in high honour, calling them the people of Allāh, for whom He had fought, and composed much poetry on the event.[^s1.222] Some of these verses are given as ʿAbd al-Muṭṭalib's, though al-Zubayr preferred that they were Mughīrah's.[^s1.222]
 
-[[Asmāʾ bint Abī Bakr]] ﵂ related that Zayd b. ʿAmr b. Nufayl and Waraqah b. Nawfal used to say that they visited al-Najāshī after Abrahah's return from Makkah. The king told them that on the night of the Prophet's ﷺ birth a head and neck had come out of the earth and announced that woe had befallen the people of the elephant and that the Makkan Prophet was born.[^s1.351]
+[[Asmāʾ bint Abī Bakr]] ﵂ related that Zayd b. ʿAmr b. Nufayl and [[Waraqah b. Nawfal]] used to say that they visited al-Najāshī after Abrahah's return from Makkah. The king told them that on the night of the Prophet's ﷺ birth a head and neck had come out of the earth and announced that woe had befallen the people of the elephant and that the Makkan Prophet was born.[^s1.351]
 
 ## An earlier attempt on the House
 

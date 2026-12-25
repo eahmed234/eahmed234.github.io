@@ -33,7 +33,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Tajdīd al-Kaʿbah]] (before the mission; five years or fifteen are given[^s2.173]) — the rebuilding of the Kaʿbah by Quraysh, for whom he set the Black Stone in its place[^s2.171]
 - [[Mabʿath al-Nabī]] (aged forty[^s2.225]) — the beginning of revelation, in the cave of Ḥirāʾ[^bukh3]
 - [[al-Daʿwah al-Sirriyyah wal-Jahriyyah]] (in secret for three years or, by another report, four[^s2.322]) — the call to Islam in Makkah, first in secret and then in public[^s2.322][^bukh4971]
-- [[Inshiqāq al-Qamar]] — entry in preparation
+- [[Inshiqāq al-Qamar]] (before the Hijrah[^s9.431]) — the splitting of the moon, shown to the people of Makkah when they asked for a sign[^bukh3868]
 - [[al-Hijrah ilā al-Ḥabashah]] (from Rajab of the fifth year of the mission[^s2.363]) — the two emigrations of Muslims to Abyssinia, for fear of being turned from their religion[^s2.363]
 - [[al-Ḥiṣār fī Shiʿb Abī Ṭālib]] (three years[^s2.379]) — the boycott and confinement of Banū Hāshim and Banū al-Muṭṭalib by Quraysh[^s2.377]
 - [[ʿĀm al-Ḥuzn]] (three years before the Hijrah, on the well-known view[^s2.428]) — the Year of Grief, in which Abū Ṭālib and Khadījah ﵂ died[^s2.428]
@@ -45,7 +45,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 
 ### 2. Madīnah, from the Hijrah to the Trench (1–5 AH)
 - [[Bināʾ al-Masjid al-Nabawī]] — the building of the Prophet's ﷺ mosque, in which he worked with his own hands[^s3.335][^s3.336]
-- [[al-Adhān]] — entry in preparation
+- [[al-Adhān]] (the first year or, it is also said, the second[^s3.357]) — the call to prayer, whose words were shown to ʿAbdullāh b. Zayd ﵁ in a dream[^s3.351]
 - [[al-Muʾākhāh]] (date disputed[^s3.367]) — the pairing of the Muhājirūn and the Anṣār as brothers[^s3.363]
 - [[Dustūr al-Madīnah]] (before the permission to fight[^s3.382]) — the document between the Muhājirūn and the Anṣār, with a covenant with the Jews[^s3.382]
 - [[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr]] (Ramaḍān, seven months from the Hijrah[^s6.11]) — Ḥamzah's ﵁ expedition to the coast against a caravan of Quraysh, which ended without fighting[^s6.11]
@@ -151,16 +151,16 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Khuluq al-Nabī]] — his character, which ʿĀʾishah ﵂ said was the Qurʾān[^musl746]
 
 ### How he lived
-- [[Ṣalāt al-Nabī]] — entry in preparation
-- [[Qiyām al-Nabī]] — entry in preparation
-- [[Ṣawm al-Nabī]] — entry in preparation
-- [[Bayt al-Nabī]] — entry in preparation
-- [[Ṭaʿām al-Nabī]] — entry in preparation
-- [[Libās al-Nabī]] — entry in preparation
-- [[Nawm al-Nabī]] — entry in preparation
-- [[Safar al-Nabī]] — entry in preparation
-- [[Aqḍiyat al-Nabī]] — entry in preparation
-- [[Muʿjizāt al-Nabī]] — entry in preparation
+- [[Ṣalāt al-Nabī]] — his prayer, from the opening *takbīr*[^bukh735] to the greeting of peace[^musl498]
+- [[Qiyām al-Nabī]] — his prayer by night, in which he stood until his feet swelled[^bukh4836]
+- [[Ṣawm al-Nabī]] — his fasting, in Ramaḍān and through much of Shaʿbān[^bukh1969], and his retreat in the mosque[^musl1172]
+- [[Bayt al-Nabī]] — his apartments beside the mosque[^s3.348] and his life at home, where he served his household[^bukh676]
+- [[Ṭaʿām al-Nabī]] — what he ate and drank, and how; he never found fault with any food[^bukh5409]
+- [[Libās al-Nabī]] — his clothing, his sandals and the silver ring engraved "Muḥammad is the Messenger of Allāh"[^s7.324]
+- [[Nawm al-Nabī]] — how he slept, his words on lying down and waking[^bukh6312], and his dreams[^bukh3]
+- [[Safar al-Nabī]] — how he set out, rode and came home; he liked to leave on a Thursday[^s7.419]
+- [[Aqḍiyat al-Nabī]] — his judgements in the cases that people brought to him[^s9.165]
+- [[Muʿjizāt al-Nabī]] — his miracles, among them the water that welled from between his fingers[^bukh3572]
 
 ### The angels
 - [[Jibrīl]] ﵊ — the angel who came to the Prophet ﷺ with the revelation in the cave of Ḥirāʾ[^s2.225]
@@ -381,7 +381,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Masʿūd b. Sinān al-Sulamī]] ﵁ — ally of Banū Salimah[^i6.79] who carried a banner on ʿAlī's ﵁ Yemen expedition[^s6.238]
 - [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — Companion whom the Prophet ﷺ sent to estimate the date harvest of Madīnah[^i5.278]
 - [[Qays b. Saʿd b. ʿUbādah]] ﵁ — Companion who was to the Prophet ﷺ as a chief of police to a commander[^bukh7155]
-- [[Umm Sulaym bint Milḥān]] ﵂ — mother of Anas and wife of Abū Ṭalḥah
+- [[Umm Sulaym bint Milḥān]] ﵂ — mother of Anas ﵁ and wife of Abū Ṭalḥah ﵁, whose acceptance of Islam was her dower[^i8.409]
 
 ### Later Muslims of Quraysh
 - [[Khālid b. al-Walīd]] ﵁ — Companion whom the Prophet ﷺ called the Sword of Allāh at Muʾtah[^s11.342]
@@ -410,7 +410,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Mukhayrīq]] ﵁ — learned man of the Jews of Banū al-Naḍīr, said to have accepted Islam, who was killed at Uḥud and bequeathed his properties to the Prophet ﷺ[^i6.46]
 - [[Yāmīn b. ʿUmayr]] ﵁ — man of Banū al-Naḍīr who accepted Islam and so kept his property[^i6.502]
 - [[Abū Saʿd b. Wahb]] ﵁ — one of two men of Banū al-Naḍīr who accepted Islam[^i7.146]
-- [[Ḥuyayy b. Akhṭab]] — entry in preparation
+- [[Ḥuyayy b. Akhṭab]] — chief of Banū al-Naḍīr[^s11.212] and father of Ṣafiyyah ﵂[^s11.213], who brought Banū Qurayẓah to break their covenant[^s4.373]
 
 ### Of other tribes and lands
 - [[Abū Dharr al-Ghifārī]] ﵁ — ascetic of Banū Ghifār[^i7.105], beaten for proclaiming his Islam openly in Makkah[^i7.106][^bukh3861]
@@ -452,9 +452,9 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Furāt b. Ḥayyān]] ﵁ — guide hired by Quraysh for the caravan intercepted at al-Qaradah[^s6.32], later a Muslim[^i5.273]
 - [[ʿUrwah b. Masʿūd al-Thaqafī]] ﵁ — great man of Thaqīf[^i4.406] who was killed by his own people for calling them to Islam[^s6.296]
 - [[ʿUyaynah b. Ḥiṣn]] — chief of Fazārah who fought the Muslims at al-Khandaq[^s4.364] and later accepted Islam[^i4.639]
-- [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ — entry in preparation
-- [[al-Aqraʿ b. Ḥābis]] ﵁ — of Banū Tamīm, among those whose hearts were to be won over
-- [[Hiraql]] — ruler of the Romans to whom the Prophet ﷺ wrote, calling him to Islam
+- [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ — brave Companion whom the Prophet ﷺ sent as his envoy to al-Najāshī[^i4.496]
+- [[al-Aqraʿ b. Ḥābis]] ﵁ — of Banū Tamīm, among those whose hearts were to be won over[^i1.252]
+- [[Hiraql]] — ruler of the Romans to whom the Prophet ﷺ wrote, calling him to Islam[^bukh2940]
 
 ### A Successor
 - [[Abū Salamah b. ʿAbd al-Raḥmān]] — senior Successor[^i8.235] who was appointed judge of Madīnah in 49 AH[^b11.180]
@@ -471,7 +471,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Walīd b. al-Mughīrah]] — man of Banū Makhzūm[^s10.257] who told Quraysh to call the Prophet ﷺ a sorcerer[^s2.355]
 - [[al-Naḍr b. al-Ḥārith]] — man of Banū ʿAbd al-Dār[^i8.285] who set tales of the Persian kings against the Qurʾān[^s2.345] and was put to death after Badr[^s4.63]
 - [[Musaylimah al-Kadhdhāb]] — claimant to prophethood of al-Yamāmah[^s6.326], killed in the fighting there after the Prophet's ﷺ death[^bukh4072]
-- [[ʿUqbah b. Abī Muʿayṭ]] — entry in preparation
+- [[ʿUqbah b. Abī Muʿayṭ]] — man of Quraysh who throttled the Prophet ﷺ as he prayed[^bukh3856] and was put to death after Badr[^i6.481]
 
 ### Others of his time in Makkah
 - [[ʿAbdullāh b. Judʿān]] — generous man[^i4.34] of Quraysh in whose house Ḥilf al-Fuḍūl was concluded[^s2.154]
@@ -1206,3 +1206,28 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i2.202]: *al-Iṣābah*, no. 2172 (2:202).
 [^s11.382]: *Subul al-Hudā*, 11:382.
 [^bukh3]: *Ṣaḥīḥ al-Bukhārī*, no. 3.
+[^s9.431]: *Subul al-Hudā*, 9:431.
+[^bukh3868]: *Ṣaḥīḥ al-Bukhārī*, no. 3868.
+[^s3.357]: *Subul al-Hudā*, 3:357.
+[^s3.351]: *Subul al-Hudā*, 3:351, from the two Shaykhs, Ibn Isḥāq, Abū Dāwūd and others.
+[^bukh735]: *Ṣaḥīḥ al-Bukhārī*, no. 735.
+[^musl498]: *Ṣaḥīḥ Muslim*, no. 498.
+[^bukh4836]: *Ṣaḥīḥ al-Bukhārī*, no. 4836.
+[^bukh1969]: *Ṣaḥīḥ al-Bukhārī*, no. 1969.
+[^musl1172]: *Ṣaḥīḥ Muslim*, no. 1172.
+[^s3.348]: *Subul al-Hudā*, 3:348.
+[^bukh676]: *Ṣaḥīḥ al-Bukhārī*, no. 676.
+[^bukh5409]: *Ṣaḥīḥ al-Bukhārī*, no. 5409.
+[^s7.324]: *Subul al-Hudā*, 7:324.
+[^bukh6312]: *Ṣaḥīḥ al-Bukhārī*, no. 6312.
+[^s7.419]: *Subul al-Hudā*, 7:419.
+[^s9.165]: *Subul al-Hudā*, 9:165.
+[^bukh3572]: *Ṣaḥīḥ al-Bukhārī*, no. 3572.
+[^s11.212]: *Subul al-Hudā*, 11:212.
+[^s11.213]: *Subul al-Hudā*, 11:213, from Qatādah.
+[^i4.496]: *al-Iṣābah*, no. 5781 (4:496).
+[^bukh3856]: *Ṣaḥīḥ al-Bukhārī*, no. 3856.
+[^i6.481]: *al-Iṣābah*, no. 9167 (6:481).
+[^i8.409]: *al-Iṣābah*, no. 12077 (8:409), from Ibn Saʿd and Aḥmad among others.
+[^i1.252]: *al-Iṣābah*, no. 231 (1:252), his coming and campaigns from Ibn Isḥāq.
+[^bukh2940]: *Ṣaḥīḥ al-Bukhārī*, no. 2940.

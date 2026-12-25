@@ -57,7 +57,7 @@ When the Prophet ﷺ spoke to them of his message, Abū Ṭālib promised to def
 
 ## Opposition in Makkah
 
-Abū Lahab used to throw filth at the Prophet's ﷺ door. Ḥamzah once saw him do it and threw some of it on his head; Abū Lahab gave up doing it himself but secretly set others to it.[^s2.463] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that the Prophet ﷺ said he had been between two evil neighbours, Abū Lahab and ʿUqbah b. Abī Muʿayṭ, who would bring offal and throw it at his door.[^s2.463] He is named among the neighbours who harmed the Prophet ﷺ in his house.[^s2.436] He also sent one of his sons with something with which to harm him.[^s2.463]
+Abū Lahab used to throw filth at the Prophet's ﷺ door. Ḥamzah once saw him do it and threw some of it on his head; Abū Lahab gave up doing it himself but secretly set others to it.[^s2.463] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that the Prophet ﷺ said he had been between two evil neighbours, Abū Lahab and [[ʿUqbah b. Abī Muʿayṭ]], who would bring offal and throw it at his door.[^s2.463] He is named among the neighbours who harmed the Prophet ﷺ in his house.[^s2.436] He also sent one of his sons with something with which to harm him.[^s2.463]
 
 His wife Umm Jamīl harmed the Prophet ﷺ much. She is "the carrier of firewood" of the sūrah, because she used to carry thorns and throw them by night on the path where the Prophet ﷺ and his Companions passed. One day, as she rested on a stone while carrying a bundle, an angel pulled her from behind by the rope on her neck and strangled her.[^s2.463][^s2.464] Mujāhid explained the phrase to mean that she went about bearing tales.[^bukh4973]
 

@@ -30,7 +30,7 @@ A ḥadīth has it that if ten of the Jews' rabbis had believed in the Prophet �
 
 ## Among the Jews of Madīnah
 
-When the [[Taḥwīl al-Qiblah|qiblah was turned]] to the Kaʿbah, Kaʿb was among a number of Jews who came to the Prophet ﷺ and asked what had turned him from his former direction of prayer. They said that if he returned to it they would follow him and believe him, meaning by this to draw him away from his religion, and Allāh sent down [[Sūrat al-Baqarah]] 2:142.[^s3.371] He was also in a group of Jews, with Ḥuyayy b. Akhṭab, who came to the Prophet ﷺ and said: "O Muḥammad, Allāh created the creation; so who created Allāh?" In answer Allāh sent down [[Sūrat al-Ikhlāṣ]].[^s3.396]
+When the [[Taḥwīl al-Qiblah|qiblah was turned]] to the Kaʿbah, Kaʿb was among a number of Jews who came to the Prophet ﷺ and asked what had turned him from his former direction of prayer. They said that if he returned to it they would follow him and believe him, meaning by this to draw him away from his religion, and Allāh sent down [[Sūrat al-Baqarah]] 2:142.[^s3.371] He was also in a group of Jews, with [[Ḥuyayy b. Akhṭab]], who came to the Prophet ﷺ and said: "O Muḥammad, Allāh created the creation; so who created Allāh?" In answer Allāh sent down [[Sūrat al-Ikhlāṣ]].[^s3.396]
 
 ## After Badr
 

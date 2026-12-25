@@ -41,7 +41,7 @@ Kaʿb b. Asad made peace with the Prophet ﷺ on behalf of his people and gave h
 
 ## The breach at the Trench
 
-During [[Ghazwat al-Khandaq|al-Khandaq]], Ḥuyayy b. Akhṭab of al-Naḍīr came to Kaʿb, who at first shut his door on him and said that he had seen nothing from Muḥammad ﷺ but truthfulness and good faith. Ḥuyayy persisted until Kaʿb gave way, on Ḥuyayy's pledge to join him in his fort if [[Quraysh]] and [[Ghaṭafān]] withdrew without success; so Kaʿb broke his covenant. ʿAmr b. Suʿdā reminded the tribe of the covenant and urged them either to support the Prophet ﷺ or to leave him and his enemy alone, but they refused.[^s4.373]
+During [[Ghazwat al-Khandaq|al-Khandaq]], [[Ḥuyayy b. Akhṭab]] of al-Naḍīr came to Kaʿb, who at first shut his door on him and said that he had seen nothing from Muḥammad ﷺ but truthfulness and good faith. Ḥuyayy persisted until Kaʿb gave way, on Ḥuyayy's pledge to join him in his fort if [[Quraysh]] and [[Ghaṭafān]] withdrew without success; so Kaʿb broke his covenant. ʿAmr b. Suʿdā reminded the tribe of the covenant and urged them either to support the Prophet ﷺ or to leave him and his enemy alone, but they refused.[^s4.373]
 
 The Prophet ﷺ sent [[Saʿd b. Muʿādh]], [[Saʿd b. ʿUbādah]], [[ʿAbdullāh b. Rawāḥah]] ﵁ and [[Khawwāt b. Jubayr]] ﵁ to find out whether the report was true; [[al-Wāqidī]] adds [[Usayd b. Ḥuḍayr]] ﵁. They found that the covenant had been broken, and Kaʿb rejected their appeal to return to it. The news intensified the Muslims' fear, especially for their women and children.[^s4.374] [[al-Zubayr b. al-ʿAwwām|Al-Zubayr]] ﵁ went to Qurayẓah to bring the Prophet ﷺ news of them.[^bukh3720]
 

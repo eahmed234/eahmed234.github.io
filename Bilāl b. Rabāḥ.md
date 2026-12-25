@@ -53,7 +53,7 @@ Bilāl was among the earliest Muslims. According to Ibn Masʿūd, the first to m
 
 He was one of the weak, and was true in his Islam and pure of heart.[^s2.357] His tormentor was [[Umayyah b. Khalaf]], who took him out in the fierce midday heat, threw him on his back in the valley bed of Makkah and had a great rock put on his chest, saying that he would stay so until he died or disbelieved in Muḥammad ﷺ and worshipped [[al-Lāt]] and al-ʿUzzā. Bilāl answered, "One, One."[^i1.456][^s2.357] Umayyah would also choke him until he fainted.[^s2.357] [[Ḥassān b. Thābit]] ﵁ saw boys pulling him on a long rope while he declared his disbelief in al-Lāt, al-ʿUzzā, Hubal, Nāʾilah and Buwānah.[^s2.357] [[ʿAmr b. al-ʿĀṣ]] passed him while he was tormented on ground so hot that meat would have cooked on it.[^s2.357] It is reported that Bilāl said they kept him thirsty a day and a night before taking him out to the burning ground.[^s2.358] When told to say what they said, he replied that his tongue would not utter it.[^s2.358] [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ said that all of them had said what the polytheists wanted except Bilāl.[^i1.456]
 
-Waraqah b. Nawfal used to pass him as he was tormented and repeat "One, One, by Allāh, Bilāl". He told Umayyah and those of Banū Jumaḥ that if they killed him he would make his grave a place where mercy is sought.[^s2.358][^s2.362]
+[[Waraqah b. Nawfal]] used to pass him as he was tormented and repeat "One, One, by Allāh, Bilāl". He told Umayyah and those of Banū Jumaḥ that if they killed him he would make his grave a place where mercy is sought.[^s2.358][^s2.362]
 
 ## Emancipation
 

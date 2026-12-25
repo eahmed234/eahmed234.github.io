@@ -39,7 +39,7 @@ Al-Naḍīr were a clan of Jews who came in among the Arabs while keeping their 
 
 ## Leading members
 
-[[Ṣafiyyah bint Ḥuyayy]] ﵂ belonged to the tribe,[^i8.210] and her father Ḥuyayy b. Akhṭab was its chief.[^s11.212] At the time of the raid of al-Suwayq, Sallām b. Mishkam was chief of al-Naḍīr and keeper of their treasure.[^s4.174] Among those of al-Naḍīr known for leadership when the Prophet ﷺ came to Madīnah were Ḥuyayy, his brother Abū Yāsir, [[Kaʿb b. al-Ashraf]] and Abū Rāfiʿ Salām b. al-Rabīʿ b. Abī al-Ḥuqayq.[^s3.384]
+[[Ṣafiyyah bint Ḥuyayy]] ﵂ belonged to the tribe,[^i8.210] and her father [[Ḥuyayy b. Akhṭab]] was its chief.[^s11.212] At the time of the raid of al-Suwayq, Sallām b. Mishkam was chief of al-Naḍīr and keeper of their treasure.[^s4.174] Among those of al-Naḍīr known for leadership when the Prophet ﷺ came to Madīnah were Ḥuyayy, his brother Abū Yāsir, [[Kaʿb b. al-Ashraf]] and Abū Rāfiʿ Salām b. al-Rabīʿ b. Abī al-Ḥuqayq.[^s3.384]
 
 Kaʿb's descent is disputed: Ibn ʿUqbah counts him as one of Banū al-Naḍīr, while [[Ibn Isḥāq]] and Abū ʿUmar count him as one of Banū Nabhān of Ṭayyiʾ whose mother was of al-Naḍīr. He was a poet who harmed the Prophet ﷺ, satirised the Companions and incited the unbelievers against them.[^s6.25] [[Muḥammad b. Maslamah]] ﵁ and those with him killed him,[^bukh4037] in an expedition dated to Rabīʿ al-Awwal of the year 3.[^s6.25]
 

@@ -51,7 +51,7 @@ except whoever does wrong and sins, who ruins only himself and his household. Th
 
 ## The Jewish leaders
 
-The Prophet ﷺ was visited by Abū Yāsir b. Akhṭab, brother of Ḥuyayy b. Akhṭab, the first of the Jews to come to him. He listened to him and, returning, told his people: «أطيعوني فإن هذا هو النبي الذي كنا ننتظره» — "Obey me, for this is the Prophet whom we were awaiting." His brother disobeyed him, and the Devil gained mastery over them, so that they obeyed the brother.[^s3.383]
+The Prophet ﷺ was visited by Abū Yāsir b. Akhṭab, brother of [[Ḥuyayy b. Akhṭab]], the first of the Jews to come to him. He listened to him and, returning, told his people: «أطيعوني فإن هذا هو النبي الذي كنا ننتظره» — "Obey me, for this is the Prophet whom we were awaiting." His brother disobeyed him, and the Devil gained mastery over them, so that they obeyed the brother.[^s3.383]
 
 Maymūn b. Yāmīn, the head of the Jews, came to the Prophet ﷺ and asked to be made an arbiter among them, since they deferred to him. The Prophet ﷺ had him go inside and sent for them; when they came he asked them to choose a man as arbiter between himself and them. They said they were content with Maymūn b. Yāmīn, but when he came out and bore witness that the Prophet ﷺ was the Messenger of Allāh, they refused to believe him.[^s3.383]
 
