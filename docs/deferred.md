@@ -3369,3 +3369,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S2.81.04 — «الكفين» listed among the large joints, perhaps «الكتفين»; reading taken: a note is not to name that joint
 - 2026-12-24 · ledger · S2.86.01 — «السرى», glossed as small stinging pustules; reading taken: a skin eruption, the word as printed
 - 2026-12-24 · ledger · S2.90.02 — «فالتفت إلي رجل إلى جنبي فقلت»; reading taken: Abū Hurayrah turned to the man, a note is better not to say who turned
+- 2026-12-24 · ledger · S2.115.10 — «من كان عبد الحسن», apparently a misprint; reading taken: the words left untranslated, a note is not to use this clause
+- 2026-12-24 · ledger · S2.115.14 — «وأم الحسن، السيدة فاطمة الزهراء أمهما»; reading taken: Fāṭimah, mother of al-Ḥasan and al-Ḥusayn, is listed among those who resembled him
+- 2026-12-24 · ledger · S2.116.05 — what «بذلك» refers to in the nickname of ʿAbdullāh b. al-Ḥārith; reading taken: "nicknamed so", no nickname supplied
+- 2026-12-24 · ledger · S2.116.09 — «السائب بن يزيد» as al-Shāfiʿī's forefather, but «السائب بن عبيد الله» in the report that follows (and «السائب بن يزيد» again in the verses); reading taken: each name as printed, the two not identified
+- 2026-12-24 · ledger · S2.117.09 — «يشبهه في الخلق ولا يشبهه في الخلق», unvocalised; reading taken: like him in character, not in form, as the author's use of the report requires
+- 2026-12-24 · ledger · S2.117.12 — «أن ينظر … لبسوا في نظمه», apparently «ينظم … ليسوا»; reading taken: "look at the names", "not in his verses"
+- 2026-12-24 · ledger · S2.118.03 — the verse has «ابن أبي طلحة عبد الله», the prose «عبيد الله بن أبي طلحة الخولاني» (S2.117.02); reading taken: the prose form in a note
+- 2026-12-24 · ledger · S2.118.01 — the verse has «علي بن علي بن نجاد», the prose «علي بن نجاد» (S2.116.13); reading taken: the prose form in a note
