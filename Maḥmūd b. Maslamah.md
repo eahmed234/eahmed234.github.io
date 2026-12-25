@@ -48,7 +48,7 @@ He and ʿĀmir b. al-Akwaʿ were buried in one grave.[^i6.36]
 
 Marḥab is also the thrower in Ibn al-Kalbī's report: he threw a stone from the fort, and the Prophet ﷺ turned to the brother of the man it struck and said: "Tomorrow your brother's killer will be killed," and it was so. Others assert that the killer was Kinānah b. al-Rabīʿ b. Abī al-Ḥuqayq.[^i6.36] Al-Ṣāliḥī suggests that Marḥab and Kinānah may have shared in the killing.[^s5.147] Kinānah was handed to Muḥammad b. Maslamah, who struck off his head for his brother Maḥmūd.[^s5.132]
 
-Ibn Saʿd says that Muḥammad killed Marḥab on the day Maḥmūd died, and that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ stood over Marḥab after Muḥammad had disabled him.[^i6.36] In a report of Jābir, Muḥammad asked to face Marḥab to avenge his brother, "killed yesterday", and killed him.[^s5.128] In *Ṣaḥīḥ Muslim* it is ʿAlī who killed Marḥab.[^musl1807] Al-Ṣāliḥī puts this before Jābir's report: its chain is sounder, and Jābir was not at Khaybar.[^s5.128]
+Ibn Saʿd says that Muḥammad killed Marḥab on the day Maḥmūd died, and that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ stood over Marḥab after Muḥammad had disabled him.[^i6.36] In a report of Jābir, Muḥammad asked to face Marḥab to avenge his brother, "killed yesterday", and killed him.[^s5.128] In *Ṣaḥīḥ Muslim* it is ʿAlī who killed Marḥab.[^musl1807] Al-Ṣāliḥī puts this before Jābir's report: its chain is sounder, and Jābir was not at Khaybar.[^s5.128] He also rejects the account that Muḥammad cut off Marḥab's legs without finishing him off, and that ʿAlī then passed by and did so, as contrary to the reports of Salamah and [[Abū Rāfiʿ]].[^s5.128]
 
 ## References
 
