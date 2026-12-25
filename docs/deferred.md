@@ -4452,3 +4452,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## General
 - 2026-12-25 · verify · B11.244.01 (ledger of Ḥārithah b. al-Nuʿmān) — its English and title give the year as 50, but 11:244 falls after the heading of year 51 (11:227); reading taken: the Jarīr note does not report a death in 50; the Ḥārithah note and ledger are not changed
+## ʿAbdullāh b. Abī Rabīʿah
+- 2026-12-25 · ledger · I4.69.04 — the print has «أسماء بمن مخرمة»; reading taken: "Asmāʾ bint Makhramah"
+- 2026-12-25 · ledger · I4.69.06 — «تفضل على الزبرقان بن بدر بمائه … فجلاه عنه» is not clear, nor who drove whom from the water or complained to ʿUmar; reading taken: rendered word for word with the pronouns left open
