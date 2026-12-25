@@ -23,13 +23,13 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:297–298; 8:58–59; 12:60�
 
 *The coming down of the concession of purification with clean earth, on a journey where ʿĀʾishah's necklace was lost*[^bukh334][^s8.58]
 
-The verse of tayammum was sent down on one of the journeys of the Prophet ﷺ, when a necklace that [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was wearing was lost and the search for it held the people where they had no water.[^bukh334] She named the place as al-Baydāʾ or Dhāt al-Jaysh.[^bukh334] Morning came with no water, Allāh sent down the verse, and they performed *tayammum*,[^bukh334] a word that in the language means making for something.[^musl367b] Which journey it was, and in what year, is disputed.[^s12.60][^s12.61]
+The verse of tayammum was sent down on one of the journeys of the Prophet ﷺ, when a necklace of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was lost and the search for it held the people where they had no water.[^bukh334] She named the place as al-Baydāʾ or Dhāt al-Jaysh.[^bukh334] Morning came with no water, Allāh sent down the verse, and they performed *tayammum*,[^bukh334] a word that in the language means making for something.[^musl367b] Which journey it was, and in what year, is disputed.[^s12.60][^s12.61]
 
 ## The lost necklace
 
 ʿĀʾishah related that they had gone out with the Messenger of Allāh ﷺ on one of his journeys, and at al-Baydāʾ or Dhāt al-Jaysh her necklace broke. He stayed to search for it, and the people stayed with him, though they were not at a water and had none with them.[^bukh334] In another report she had borrowed the necklace from her sister [[Asmāʾ bint Abī Bakr|Asmāʾ]] ﵂.[^bukh336][^s12.62] The Prophet ﷺ sent some of his Companions to look for it. The time of prayer overtook them without water, and they prayed without ablution; when they came to him they complained of it.[^bukh3773][^bukh4583] In one wording he sent one man, who found it.[^bukh336]
 
-The people went to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and said, "Do you not see what ʿĀʾishah has done? She has made the Messenger of Allāh ﷺ and the people stay, and they are not at a water." He came while the Prophet ﷺ was asleep with his head on her thigh, and said, "You have held back the Messenger of Allāh ﷺ and the people."[^bukh334] He reproached her and poked her in the side with his hand, and nothing kept her from moving but the Prophet's ﷺ resting on her thigh.[^bukh334] In another report she was struck hard with his fist and kept as still as one dead, though it hurt her.[^bukh4608]
+The people went to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and said, "Do you not see what ʿĀʾishah has done? She has made the Messenger of Allāh ﷺ and the people stay, and they are not at a water, and they have no water with them." He came while the Prophet ﷺ was asleep with his head on her thigh, and said, "You have held back the Messenger of Allāh ﷺ and the people."[^bukh334] He reproached her and poked her in the side with his hand, and nothing kept her from moving but the Prophet's ﷺ resting on her thigh.[^bukh334] In another report she was struck hard with his fist and kept as still as one dead, though it hurt her.[^bukh4608]
 
 ## The verse
 
@@ -37,7 +37,7 @@ The Prophet ﷺ slept until morning without water, and Allāh then sent down the
 
 [[ʿAmmār b. Yāsir]] ﵁ related that Allāh sent down to His Messenger ﷺ the concession of purification with clean earth. The Muslims rose with him, struck the ground with their hands, raised them without taking up any of the soil, and wiped their faces and hands.[^s8.58]
 
-ʿĀʾishah then had the camel she had been riding roused, and the necklace was found under it.[^bukh334]
+The camel ʿĀʾishah had been riding was then roused, and the necklace was found under it.[^bukh334]
 
 ## The blessing of the family of Abū Bakr
 
@@ -47,17 +47,17 @@ The Prophet ﷺ slept until morning without water, and Allāh then sent down the
 
 The report has been taken as evidence that ablution was already obligatory, and that this was why the people thought it grave to halt without water.[^s12.61] Abū ʿUmar Ibn ʿAbd al-Barr held that all the authorities on the campaigns knew that the Prophet ﷺ had never prayed without ablution since prayer was made obligatory. On this view, what was newly taught by "the verse of tayammum" was the ruling of tayammum, not that of ablution.[^s2.297][^s2.298] Al-Suhaylī held that ablution was obligatory from [[Makkah al-Mukarramah|Makkah]] but was not recited as Qurʾān until the verse of al-Māʾidah came down in [[al-Madīnah al-Munawwarah|Madīnah]].[^s2.297]
 
-Another view is that the first part of the verse had come down long before and was acted on, and that the rest, on tayammum, came down in this episode. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejected this because of a report in [[al-Bukhārī]] which shows that the whole verse came down then, and judged Ibn ʿAbd al-Barr's view the apparent one. Ibn al-Jahm held that ablution was at first only a sunnah and became obligatory with the verse of tayammum, while the majority held that it was obligatory before.[^s2.298]
+It has also been suggested as possible that the first part of the verse had come down long before and was acted on, and that the rest, on tayammum, came down in this episode. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered that a report in [[al-Bukhārī]] shows that the whole verse came down then, and judged Ibn ʿAbd al-Barr's view the apparent one. Ibn al-Jahm held that ablution was at first only a sunnah and became obligatory with the verse of tayammum, while the majority held that it was obligatory before. Ibn Ḥazm's claim that ablution was not prescribed until Madīnah has been answered.[^s2.298]
 
 ## Disputes about the journey
 
 ### The expedition and the year
 
-[[Ibn Saʿd]], Ibn Ḥibbān, Abū ʿUmar, al-Nawawī and Ibn Daqīq al-ʿĪd thought that the journey was the expedition of [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], also called al-Muraysīʿ.[^s12.60] It is likewise "said" that the verse came down in that expedition,[^s4.357] whose own year is disputed.[^s4.355] Al-Ḥāfiẓ Ibn Ḥajar reasoned that, if this is established, the necklace must have fallen twice on that journey, since the story of [[Ḥādithat al-Ifk|the slander]] differs from that of tayammum.[^s12.60] Muḥammad b. Ḥabīb held that it fell more than once, in the expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]] and in that of Banū al-Muṣṭaliq.[^s12.61]
+[[Ibn Saʿd]], Ibn Ḥibbān, Abū ʿUmar, al-Nawawī and Ibn Daqīq al-ʿĪd held that the journey seems to have been the expedition of [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], also called al-Muraysīʿ.[^s12.60] It is likewise "said" that the verse came down in that expedition,[^s4.357] whose own year is disputed.[^s4.355] Al-Ḥāfiẓ Ibn Ḥajar reasoned that, if this is established, the necklace must have fallen twice on that journey, since the story of [[Ḥādithat al-Ifk|the slander]] differs from that of tayammum.[^s12.60] Muḥammad b. Ḥabīb held that it fell more than once, in the expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]] and in that of Banū al-Muṣṭaliq.[^s12.61]
 
 Other reports point to a later date. [[Abū Hurayrah]] ﵁ is reported as saying, "When the verse of tayammum came down I did not know what to do," and he accepted Islam in the seventh year, after Banū al-Muṣṭaliq.[^s12.61] In a report of al-Ṭabarānī, ʿĀʾishah said that after the affair of the slander she went out on another expedition, where her necklace fell again and held the people back. Abū Bakr told her that on every journey she was a trial to the people; then the concession came down, and he said, "You are indeed blessed." The chain of this report has been criticised.[^s12.61]
 
-A list of events by year places the verse, the loss of the necklace and the clearing of ʿĀʾishah under the third year, beside the remark "it is said: in the fourth".[^s12.59][^s12.60]
+A list of events by year enters the verse, the clearing of ʿĀʾishah and the loss of the necklace under the third year, in a line that opens "it is said: in the fourth".[^s12.59][^s12.60]
 
 ### The place
 
@@ -67,7 +67,7 @@ Other reports say that the necklace fell on the night of [[Ghazwat al-Abwāʾ|al
 
 ### The necklace and the search
 
-The necklace is called ʿĀʾishah's in some wordings and Asmāʾ's in others; the two have been reconciled in that ʿĀʾishah was wearing and using it while Asmāʾ owned it. Al-Bukhārī appears to have inclined to there having been more than one necklace.[^s12.62] As for those sent to search, Usayd was at their head, which is why some reports name him alone. It seems that they did not find it at first, and that Usayd found it when the camel was roused after the verse had come down.[^s12.61][^s12.62]
+The necklace is called ʿĀʾishah's in some wordings and Asmāʾ's in others; the two have been reconciled in that it was in ʿĀʾishah's hand and use while Asmāʾ owned it. Al-Bukhārī inclined to there having been more than one necklace.[^s12.62] As for those sent to search, Usayd was at their head, which is why some reports name him alone, and he is taken to be the one man of the other wording. It seems that they did not find it at first, and that Usayd found it when the camel was roused after the verse had come down.[^s12.61][^s12.62]
 
 ## References
 

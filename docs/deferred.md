@@ -4057,3 +4057,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Nuzūl Āyat al-Tayammum
 - 2026-12-25 · ledger · M367.01 — the print has «يطعن بيده في حاضرتي», evidently «خاصرتي» as in K 334; reading taken: snippet and note follow M 367 only for Usayd's words, the poke is told from K 334
+- 2026-12-25 · verify · S12.60.04 — it is unclear where al-Ḥāfiẓ's words end and whose shaykh doubted that the episode was at al-Muraysīʿ; reading taken: "one scholar", not identified
+- 2026-12-25 · verify · S12.61.02 — it is unclear whose inference from Abū Hurayrah's report this is; reading taken: stated without naming anyone
+- 2026-12-25 · verify · S11.169.12 — the reference «[النساء/ ٤٣]» is bracketed in the print and the quoted words also stand in al-Māʾidah 5:6; reading taken: al-Nisāʾ 4:43, as printed
