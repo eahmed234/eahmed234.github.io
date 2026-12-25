@@ -3380,3 +3380,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · K5908.01 — the chain reads «عن أنس بن مالك أو عن رجل، عن أبي هريرة»; reading taken: the doubt kept as printed
 - 2026-12-24 · ledger · K5911.01 — «عن أنس أو جابر بن عبد الله»; reading taken: both names kept with "or"
 - 2026-12-24 · ledger · M2339.04 — Simāk explains «أشكل العين» as a long eye-slit, the editor quotes al-Qāḍī that this is a mistake and *shuklah* is redness in the white; reading taken: both recorded, the correction cited as taḥqīq
+- 2026-12-24 · rewrite · S2.115.05–06 — *Subul* prints al-Ḥasan and al-Ḥusayn in the two reports of Anas in a way that does not match K3752; reading taken: the note follows al-Bukhārī (nos. 3752, 3748) and does not give al-Ḥāfiẓ's reconciliation by date
