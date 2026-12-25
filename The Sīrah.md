@@ -293,7 +293,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ahl al-Bayt]] — entry in preparation
 - [[Awlād al-Nabī]] — the sons and daughters of the Prophet ﷺ: their number, order and the reports about them
 - [[Aʿmām al-Nabī wa-ʿAmmātuh]] — entry in preparation
-- [[Marāḍiʿ al-Nabī]] — entry in preparation
+- [[Marāḍiʿ al-Nabī]] — the women who suckled the Prophet ﷺ, and his kin by suckling
 - [[al-Anṣār]] — al-Aws and al-Khazraj of Madīnah, who sheltered and helped the Prophet ﷺ[^s3.201][^s3.203]
 - [[al-Sābiqūn al-Awwalūn]] — entry in preparation
 - [[al-Mustaḍʿafūn]] — entry in preparation
