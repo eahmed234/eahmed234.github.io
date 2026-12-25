@@ -138,7 +138,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
   - [[Wafd Bahrāʾ]] — thirteen men who lodged with al-Miqdād b. ʿAmr ﵁ and became Muslims[^s6.284]
   - [[Wafd Najrān]] — Christians who disputed about ʿĪsā ﵊[^s6.417], declined the mutual imprecation[^s6.419] and made peace on tribute[^s6.420]
   - [[Wafd Banī Ḥanīfah]] — the delegation of al-Yamāmah, among whom was Musaylimah the Liar[^s6.326]
-  - [[Wafd ʿAbd al-Qays]] — entry in preparation
+  - [[Wafd ʿAbd al-Qays]] — the envoys from al-Baḥrayn[^s6.370], who were given four commands and four prohibitions[^bukh53]
   - [[Wafd Banī ʿĀmir b. Ṣaʿṣaʿah]] — entry in preparation
   - [[Wafd Ṭayyiʾ]] — entry in preparation
   - [[Wafd Banī Saʿd b. Bakr]] — entry in preparation
@@ -863,6 +863,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s6.419]: *Subul al-Hudā*, 6:419.
 [^s6.420]: *Subul al-Hudā*, 6:420.
 [^s6.326]: *Subul al-Hudā*, 6:326.
+[^s6.370]: *Subul al-Hudā*, 6:370.
+[^bukh53]: *Ṣaḥīḥ al-Bukhārī*, no. 53.
 [^i1.239]: *al-Iṣābah*, no. 205 (1:239).
 [^s12.74]: *Subul al-Hudā*, 12:74.
 [^bukh369]: *Ṣaḥīḥ al-Bukhārī*, no. 369.

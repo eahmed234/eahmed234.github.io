@@ -4177,3 +4177,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.371.09 — the reconciliation of Ibn Saʿd's twenty with the thirteen is garbled («مجمع عليه»); reading taken: only that the rest were followers
 - 2026-12-25 · ledger · S6.371.14 — the print says jihād "was then" an individual duty, against the sense of the argument; reading taken: clause not to be used
 - 2026-12-25 · ledger · M18.07 — the print gives no reply to the remark about rats and no "said" before the words to al-Ashajj (*Subul* 6:369 has both); reading taken: only what the Muslim print says
+- 2026-12-25 · rewrite · S6.368.03, S6.372.03 — the name is printed «منقذ بن حيان» at 6:368 and «منقذ بن حبان» at 6:370–372; reading taken: Ḥibbān, with Ḥayyān where Ibn Saʿd's list is reported
