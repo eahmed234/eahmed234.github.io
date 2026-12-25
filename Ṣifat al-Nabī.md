@@ -61,25 +61,25 @@ After stoning Jamrat al-ʿAqabah and sacrificing, he had the right side of his h
 
 ## Beard, white hairs and dyeing
 
-His beard was thick.[^musl2344][^s2.34] Few of its hairs, or of those on his head, were white: Anas said that there were not twenty,[^bukh3547] and that he could have counted them had he wished.[^musl2341] The whiteness lay in the tuft below his lower lip, at the temples, and in a scattering on the head.[^musl2341][^bukh3545] Jābir b. Samurah said that it did not show when he oiled his hair and showed when he did not.[^musl2344]
+His beard was thick.[^musl2344][^s2.34] Few of its hairs, or of those on his head, were white: Anas said that there were not twenty,[^bukh3547] and that he could have counted those on his head had he wished.[^musl2341] The whiteness lay in the tuft below his lower lip, at the temples, and in a scattering on the head.[^musl2341][^bukh3545] Jābir b. Samurah said that it did not show when he oiled his hair and showed when he did not.[^musl2344]
 
-Anas said that he did not dye, not having reached the point of needing it, though [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ dyed with henna and *katam*.[^musl2341][^bukh3550] A report from Anas outside the two *Ṣaḥīḥ*s says that he coloured his beard yellow.[^s2.36] [[Umm Salamah]] ﵂ kept some of his hair, which was seen to be red; a person afflicted by the evil eye or an ailment would send a vessel to her.[^bukh5896] Rabīʿah b. Abī ʿAbd al-Raḥmān, who saw one of his hairs red, was told that perfume had reddened it.[^bukh3547]
+Anas said that he did not dye, not having reached the point of needing it, though [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ dyed with henna and *katam*.[^musl2341][^bukh3550] Another report from Anas says that he coloured his beard yellow.[^s2.36] [[Umm Salamah]] ﵂ kept some of his hair, which was seen to be red; a person afflicted by the evil eye or an ailment would send a vessel to her.[^bukh5896] Rabīʿah b. Abī ʿAbd al-Raḥmān, who saw one of his hairs red, was told that perfume had reddened it.[^bukh3547]
 
 ## The Seal of Prophethood
 
-[[al-Sāʾib b. Yazīd|Al-Sāʾib b. Yazīd]] ﵁ stood behind him and saw the seal between his shoulders, like the *zirr al-ḥajalah*.[^musl2345][^bukh3541] *Zirr al-ḥajalah* is explained as the button of the loops of a curtained bridal chamber, or as the egg of the bird called *ḥajalah*; al-Nawawī preferred the first.[^s2.53] Jābir b. Samurah described it as like a pigeon's egg, resembling his body,[^musl2344] and ʿAbdullāh b. Sarjis ﵁ as like a closed hand at the top of his left shoulder, with moles on it like warts.[^musl2346] Others described it as a cluster of hair or a raised piece of flesh.[^s2.45][^s2.46]
+[[al-Sāʾib b. Yazīd|Al-Sāʾib b. Yazīd]] ﵁ stood behind him and saw the seal between his shoulders, like the *zirr al-ḥajalah*.[^musl2345][^bukh3541] *Zirr al-ḥajalah* is explained as the button that fastens the loops of a curtained chamber, or as the egg of the bird called *ḥajalah*; al-Nawawī preferred the first. It has also been said that *ḥajalah* here is from the white marking of a horse, which [[al-Suhaylī]] thought unlikely.[^s2.53] Jābir b. Samurah described it as like a pigeon's egg, resembling his body,[^musl2344] and ʿAbdullāh b. Sarjis ﵁ as like a closed hand at the top of his left shoulder, with moles on it like warts.[^musl2346] Others described it as a cluster of hair or a raised piece of flesh.[^s2.45][^s2.46]
 
 ## Hands, arms and feet
 
 Anas said that he had touched no silk or brocade softer than the Prophet's ﷺ palm.[^bukh3561] His hands and feet were large and thick, and his palms broad.[^bukh5907][^bukh5910] His forearms were full and long,[^s2.73] and the whiteness of his armpits could be seen when he raised his hands in supplication or spread his arms in prostration.[^bukh3564][^musl895]
 
-His feet had little flesh on the heels,[^musl2339] and his shins were slender.[^s2.78] [[Surāqah b. Mālik]] ﵁, seeing his shin as he sat on his she-camel, likened it to the white pith of a palm.[^s2.78] Hind b. Abī Hālah said that the hollows of his soles were well raised and that his feet were smooth, so that water ran off them.[^s2.78] Abū Hurayrah, in a report open to interpretation, said that he trod with his whole foot.[^s2.80]
+His feet had little flesh on the heels,[^musl2339] and his shins were slender.[^s2.78] [[Surāqah b. Mālik b. Juʿshum|Surāqah b. Mālik]] ﵁, seeing his shin as he sat on his she-camel, likened it to the white pith of a palm.[^s2.78][^s2.80] Hind b. Abī Hālah said that the hollows of his soles were well raised and that water ran off his feet,[^s2.78] which is explained by their smoothness.[^s2.80] A report from Abū Hurayrah that he trod with his whole foot, and in one wording that his sole had no hollow, is open to interpretation.[^s2.80]
 
 ## Sweat and fragrance
 
-Anas said that he had never smelled ambergris, musk or anything sweeter than the Prophet's ﷺ scent.[^musl2330] His sweat was like pearls.[^musl2330] When he took his midday rest at the home of Umm Sulaym ﵂, she gathered his sweat into a flask and mixed it with perfume, telling him that it was among the sweetest of perfumes; in another narration she said that they hoped for its blessing for their children, and he said: "You are right."[^musl2331] Anas later directed that some of this perfume be put in his own embalming perfume.[^bukh6281]
+Anas said that he had never smelled ambergris, musk or anything sweeter than the Prophet's ﷺ scent.[^musl2330] His sweat was like pearls.[^musl2330] When he took his midday rest at the home of Umm Sulaym ﵂, she gathered his sweat into a flask and mixed it with perfume, telling him that it was among the sweetest of perfumes; in another narration she said that they hoped for its blessing for their children, and he said: "You are right."[^musl2331] Anas later directed that some of the perfume in which she had put the Prophet's ﷺ sweat and hair be added to his own embalming perfume.[^bukh6281]
 
-[[Abū Juḥayfah]] ﵁ placed the Prophet's ﷺ hand on his face and found it cooler than snow and sweeter than musk,[^bukh3553] and Jābir b. Samurah, whose cheek he stroked, felt a coolness or a scent as though the hand had come out of a perfumer's case.[^musl2329] [[Jābir b. ʿAbdullāh|Jābir b. ʿAbdillāh]] ﵁ said that whoever followed him along a road knew from the fragrance that he had passed that way.[^s2.87] Isḥāq b. Rāhawayh held that this was his own scent without perfume.[^s2.88] Even so, he used perfume most of the time, the scholars said, for meeting the angels, receiving revelation and sitting with the Muslims.[^s2.88]
+[[Abū Juḥayfah]] ﵁ placed the Prophet's ﷺ hand on his face and found it cooler than snow and sweeter than musk,[^bukh3553] and Jābir b. Samurah, whose cheek he stroked, felt a coolness or a scent as though the hand had come out of a perfumer's case.[^musl2329] [[Jābir b. ʿAbdullāh|Jābir b. ʿAbdillāh]] ﵁ said that whoever followed him along a road knew from the fragrance that he had passed that way.[^s2.87] Isḥāq b. Rāhawayh held that this was his own scent without perfume.[^s2.88] Even so, the scholars said, he used perfume most of the time, to make his scent sweeter still for meeting the angels, receiving revelation and sitting with the Muslims. This fragrance of his body began with the night of the [[al-Isrāʾ wal-Miʿrāj|Isrāʾ]]; Anas is reported to have said that from then on his scent was that of a bridegroom, and sweeter.[^s2.88]
 
 ## Walking
 
@@ -87,9 +87,9 @@ When he walked he leaned forward.[^musl2330] Abū Hurayrah said that he saw no o
 
 ## Sight and hearing
 
-He told his Companions that neither their bowing nor their humility was hidden from him, for he saw them behind his back,[^bukh741] and as their imam he forbade them to go ahead of him in the prayer, saying that he saw them both in front of him and behind him.[^musl426] Scholars differed over how this was: al-Qurṭubī and Ibn al-Munayyir held that the words should be taken as they stand, and al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] that it is best understood as a miracle of perception without the eye.[^s2.25][^s2.26] A claim that he had two small eyes between his shoulders is counted among the oddities.[^s2.25] It is also reported, without a grading, that he saw in the dark as in daylight.[^s2.24]
+He told his Companions that neither their bowing nor their humility was hidden from him, for he saw them behind his back,[^bukh741] and as their imam he forbade them to go ahead of him in the prayer, saying that he saw them both in front of him and behind him.[^musl426] Scholars differed over how this was: al-Qurṭubī and Ibn al-Munayyir held that the words should be taken as they stand, and al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] that it is best understood as a miracle of perception without the eye.[^s2.25][^s2.26] It is also said that the images of those behind him appeared on the wall of his *qiblah* as in a mirror. A claim that he had two small eyes between his shoulders is counted among the oddities.[^s2.25] It is also narrated from ʿĀʾishah and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that he saw by night in the dark as he saw by day.[^s2.24]
 
-He heard what those with him did not. Passing some graves on his mule, which shied, he said that had he not feared that they would cease to bury one another, he would have asked Allāh to let them hear the torment of the grave that he heard.[^musl2867] Revelation sometimes came to him like the ringing of a bell, and ʿĀʾishah saw his forehead stream with sweat on a very cold day when it left him.[^bukh2]
+He heard what those present did not, though their senses were sound. He told his Companions: "I see what you do not see and hear what you do not hear; I hear the creaking of the heaven," in which there was not a span's room without an angel prostrating or standing.[^s2.27] Passing some graves on his mule, which shied, he said that were it not that they would cease to bury one another, he would have asked Allāh to let them hear the torment of the grave that he heard.[^musl2867] Revelation sometimes came to him like the ringing of a bell, which none of the Companions heard,[^s2.27] and ʿĀʾishah saw his forehead stream with sweat on a very cold day when it left him.[^bukh2]
 
 ## Those who resembled him
 
@@ -191,13 +191,14 @@ The following are rejected:
 [^s2.24]: *Subul al-Hudā*, 2:24.
 [^s2.25]: *Subul al-Hudā*, 2:25.
 [^s2.26]: *Subul al-Hudā*, 2:26.
+[^s2.27]: *Subul al-Hudā*, 2:27; the ḥadīth of the creaking heaven from Abū Dharr and Ḥakīm b. Ḥizām.
 [^s2.29]: *Subul al-Hudā*, 2:29.
 [^s2.30]: *Subul al-Hudā*, 2:30.
 [^s2.32]: *Subul al-Hudā*, 2:32.
 [^s2.33]: *Subul al-Hudā*, 2:33.
 [^s2.34]: *Subul al-Hudā*, 2:34.
 [^s2.35]: *Subul al-Hudā*, 2:35.
-[^s2.36]: *Subul al-Hudā*, 2:36.
+[^s2.36]: *Subul al-Hudā*, 2:36, from Ibn ʿAsākir.
 [^s2.38]: *Subul al-Hudā*, 2:38.
 [^s2.39]: *Subul al-Hudā*, 2:39.
 [^s2.40]: *Subul al-Hudā*, 2:40.
