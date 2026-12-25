@@ -4123,6 +4123,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · S 5:400 — «وهو الظن» after Ibn Ḥajar's «أم اثنان؟»: which answer the author favours is not clear; reading taken: the question left open, note unchanged
 - 2026-12-25 · fix · K 6:67 — the Qurʾānic words «والمؤلفة قلوبهم» and Mujāhid's gloss «يتألفهم بالعطية» appear in al-Bukhārī's chapter heading before no. 4667, not in the ḥadīth's text, so the snippet check cannot verify them; reading taken: the note does not mention the verse
 - 2026-12-25 · fix · M 1064 — one version makes the fourth man «إما علقمة بن علاثة وإما عامر بن الطفيل»; the editor's note calls ʿĀmir a clear mistake; reading taken: ʿAlqamah named, the alternative kept as "in another version"
+- 2026-12-25 · fix · M 1064, editor's note — ledger has no entry for the verdict that naming ʿĀmir is a clear mistake (the note's own ledger has only the matn; the snippet is at M1064.01 of the K 4349 ledger); reading taken: the verdict added after the two-name version, cited as taḥqīq
 
 ## Islām Ḥamzah b. ʿAbd al-Muṭṭalib
 - 2026-12-25 · fix · S 2:333, S2.333.08 — «ما أظلته المساء» as printed (the evening), apparently «السماء» (the sky); reading taken: neither word rendered, the note says Ḥamzah would not for any possession remain on his former religion

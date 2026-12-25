@@ -22,11 +22,11 @@ primary_event: "[[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah]]"
 
 ## The gifts
 
-The Prophet ﷺ delayed dividing the captives of [[Banū Hawāzin|Hawāzin]] while he waited for their delegation.[^s5.390] At al-Jiʿrānah he began with the goods, and gave to those whose hearts were to be won before anyone else.[^s5.396][^s5.406] Some received a hundred camels or more, others fifty.[^s5.396]
+The Prophet ﷺ delayed dividing the captives of [[Banū Hawāzin|Hawāzin]] while he waited for their delegation.[^s5.390] At [[al-Jiʿrānah]] he began with the goods, and gave to those whose hearts were to be won before anyone else.[^s5.396][^s5.406] Some received a hundred camels or more, others fifty.[^s5.396]
 
 [[Abū Sufyān b. Ḥarb]], [[Ṣafwān b. Umayyah]], [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] received a hundred camels each. ʿAbbās b. Mirdās was given less, and complained in verse, asking why his booty was set between ʿUyaynah and al-Aqraʿ; the Prophet ﷺ then made his share up to a hundred. In another report ʿAlqamah b. ʿUlāthah also received a hundred.[^musl1060] ʿAbbās is also reported to have been given four camels, which displeased him.[^s5.398] When the Prophet ﷺ heard his verses he said, "Cut off his tongue from me", meaning that he should be silenced with a gift of sheep.[^s5.399]
 
-The Prophet ﷺ also divided gold still in its soil, which [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ sent from al-Yaman, among four men: al-Aqraʿ, ʿUyaynah, ʿAlqamah b. ʿUlāthah and Zayd al-Khayr al-Ṭāʾī. When Quraysh were angry that he gave to the chiefs of Najd and left them, he said that he had done so to win their hearts. In another version the four are ʿUyaynah, al-Aqraʿ, Zayd al-Khayl and either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^musl1064]
+The Prophet ﷺ also divided gold still in its soil, which [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ sent from al-Yaman, among four men: al-Aqraʿ, ʿUyaynah, ʿAlqamah b. ʿUlāthah and Zayd al-Khayr al-Ṭāʾī. When Quraysh were angry that he gave to the chiefs of Najd and left them, he said that he had done so to win their hearts. In another version the four are ʿUyaynah, al-Aqraʿ, Zayd al-Khayl and either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^musl1064] The naming of ʿĀmir has been judged a clear mistake, since he had died years before, and the fourth man identified as ʿAlqamah.[^musl1064b]
 
 ## Why they were given
 
@@ -130,6 +130,7 @@ Anas's words on the Anṣār's complaint are tied in some reports to the propert
 [^bukh4332]: *Ṣaḥīḥ al-Bukhārī*, no. 4332.
 [^bukh4666]: *Ṣaḥīḥ al-Bukhārī*, no. 4666, in the chapter heading that follows it.
 [^musl1064]: *Ṣaḥīḥ Muslim*, no. 1064.
+[^musl1064b]: *Ṣaḥīḥ Muslim*, no. 1064, editor's note (taḥqīq).
 [^musl1059]: *Ṣaḥīḥ Muslim*, no. 1059, editor's note (taḥqīq).
 [^musl1060]: *Ṣaḥīḥ Muslim*, no. 1060.
 [^musl2313]: *Ṣaḥīḥ Muslim*, no. 2313.
