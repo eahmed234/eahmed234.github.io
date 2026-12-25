@@ -2,7 +2,7 @@
 
 - pages read: K 402, 1523, 2311, 4483, 4505, 4507, 4508, 4510, 4512, 4516, 4517, 4520, 4528, 4529, 4533, 4534, 4993; M 125, 302, 700, 780, each report whole.
 - taḥqīq: none entered.
-- feeds: Sūrat al-Baqarah
+- feeds: Sūrat al-Baqarah, ʿUkāẓ
 - skipped: the verse headings printed between reports; isnāds.
 - unsettled: none.
 

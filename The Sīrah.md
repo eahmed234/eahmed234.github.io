@@ -681,7 +681,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Jabal Abū Qubays]] — mountain of Makkah that Quraysh climbed to pray for rain in drought[^s2.131]
 - [[Dār al-Arqam]] — house by al-Ṣafā[^s2.320] where the Prophet ﷺ worshipped Allāh in secret[^s2.319]
 - [[Dār al-Nadwah]] — entry in preparation
-- [[ʿUkāẓ]] — entry in preparation
+- [[ʿUkāẓ]] — the market of the Jāhiliyyah near Makkah where the Prophet ﷺ sought out the tribes
 - [[al-Baḥrayn]] — entry in preparation
 - [[Najrān]] — entry in preparation
 - [[Dhū Ṭuwā]] — valley at Makkah[^s1.211] where the Prophet ﷺ spent the night before entering[^bukh491]
