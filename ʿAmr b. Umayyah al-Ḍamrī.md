@@ -48,7 +48,7 @@ It is related that [[Abū Sufyān b. Ḥarb]] sent a Bedouin with a dagger to as
 
 The two entered Makkah by night, and the companion wished to go round the House and pray. ʿAmr objected that he was better known in Makkah than a piebald horse, but his companion insisted.[^s6.123] When they had prayed and were making for Abū Sufyān, a man recognised ʿAmr and told [[Quraysh]]; according to [[Ibn Saʿd]], this was [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁. Quraysh mustered against him, and the two fled up a mountain and spent the night in a cave. In the morning a man of Quraysh came upon them, and ʿAmr stabbed him with the dagger he had made ready for Abū Sufyān. The man died after naming ʿAmr, without pointing out where they were.[^s6.124]
 
-That night they left for Madīnah and passed the guards over Khubayb's body. ʿAmr rushed at the gibbet and carried it off, and when pursued threw it into a bank hollowed by the flood, where Allāh hid it from them.[^s6.124] In Ibn Isḥāq's wording, he took Khubayb down and carried him on his back; when the guards noticed him he let go, and on turning back he did not see Khubayb, as though the earth had swallowed him.[^s6.124] He is also reported to have said that the Prophet ﷺ sent him alone as a scout to Quraysh, and that it was then that he untied Khubayb from the wood.[^s6.45]
+That night they left for Madīnah and passed the guards over Khubayb's body. ʿAmr rushed at the gibbet and carried it off, and when pursued threw it into a bank hollowed by the flood, where Allāh hid it from them.[^s6.124] In Ibn Isḥāq's wording, he took Khubayb down and carried him on his back, and had not walked twenty cubits when the guards became aware of him. In another wording he let Khubayb fall to the ground and drew off a short way, and on turning back did not see him, as though the earth had swallowed him.[^s6.124] He is also reported to have said that the Prophet ﷺ sent him alone as a scout to Quraysh, and that it was then that he untied Khubayb from the wood.[^s6.45] In another report, it was [[al-Miqdād b. ʿAmr|al-Miqdād]] and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄ whom the Prophet ﷺ sent to take Khubayb down.[^s6.45]
 
 He sent his companion ahead to the camels and went on alone. In a cave he killed a one-eyed man of Banū al-Dīl who had declared that he would never be a Muslim. At al-Naqīʿ he met two spies whom Quraysh had sent to Madīnah; he shot one dead and brought the other bound to the Prophet ﷺ. As ʿAmr told his story the Prophet ﷺ laughed, and then prayed for good for him.[^s6.124][^s6.125]
 
@@ -58,7 +58,7 @@ He sent his companion ahead to the camels and went on alone. In a cave he killed
 
 It is reported that after [[Ghazwat Badr al-Kubrā|Badr]], when Quraysh sent two men to al-Najāshī to have the Muslims in his land handed over, the Prophet ﷺ sent ʿAmr to commend them to him; it is said that ʿAmr had not yet accepted Islam.[^s4.73]
 
-In al-Muḥarram of 7 AH he was the first of six messengers whom the Prophet ﷺ sent out on one day.[^s11.344] He took al-Najāshī two letters, one calling him to Islam and the other asking him to marry [[Umm Ḥabībah]] ﵂ to the Prophet ﷺ. Al-Najāshī was also to send back the Companions who were with him, and he fitted them out in two ships with ʿAmr.[^s11.365] [[Khālid b. Saʿīd|Khālid b. Saʿīd b. al-ʿĀṣ]] ﵁ concluded the marriage contract.[^s11.193] According to another report, ʿAmr was sent to ask for her hand, and [[Shuraḥbīl b. Ḥasanah]] ﵁ brought her to the Prophet ﷺ.[^s11.196] Ibn Isḥāq reports that the Prophet ﷺ sent him to al-Najāshī concerning [[Jaʿfar b. Abī Ṭālib]] ﵁ and his companions, with a letter.[^s11.366]
+In al-Muḥarram of 7 AH he was the first of six messengers whom the Prophet ﷺ sent out on one day.[^s11.344] He took al-Najāshī two letters, one calling him to Islam and the other asking him to marry [[Umm Ḥabībah]] ﵂ to the Prophet ﷺ. Al-Najāshī was also to send back the Companions who were with him, and he fitted them out in two ships with ʿAmr.[^s11.365] Who gave her in marriage is disputed; one statement is that [[Khālid b. Saʿīd|Khālid b. Saʿīd b. al-ʿĀṣ]] ﵁ concluded the contract.[^s11.193][^s11.196] According to another report, ʿAmr was sent to ask for her hand, and [[Shuraḥbīl b. Ḥasanah]] ﵁ brought her to the Prophet ﷺ.[^s11.196] The Prophet ﷺ sent him to al-Najāshī with a letter concerning [[Jaʿfar b. Abī Ṭālib]] ﵁ and his companions.[^s11.366]
 
 ### Other errands
 
@@ -86,7 +86,7 @@ He lived into the caliphate of Muʿāwiyah and died in Madīnah.[^i4.496] Abū N
 [^i3.333]: *al-Iṣābah*, 3:333, from Ibn Saʿd with a chain graded sound, from ʿIkrimah.
 [^s4.73]: *Subul al-Hudā*, 4:73, from Abū ʿUmar and Ibn Diḥyah.
 [^s4.318]: *Subul al-Hudā*, 4:318, from Ibn Isḥāq, Ibn Saʿd and others.
-[^s6.45]: *Subul al-Hudā*, 6:45, from Aḥmad.
+[^s6.45]: *Subul al-Hudā*, 6:45, from Aḥmad; the report of al-Miqdād and al-Zubayr from al-Ḍaḥḥāk.
 [^s6.58]: *Subul al-Hudā*, 6:58.
 [^s6.59]: *Subul al-Hudā*, 6:59.
 [^s6.63]: *Subul al-Hudā*, 6:63.
