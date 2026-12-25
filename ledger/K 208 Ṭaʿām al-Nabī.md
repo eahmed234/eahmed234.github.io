@@ -412,3 +412,15 @@ Al-Nuʿmān b. Bashīr: "Do you not have what food and drink you wish? I saw you
 ### M2977.02 · taḥqīq · gloss
 > (الدقل) التمر الردئ
 Daqal: poor-quality dates.
+
+### K5416.01 · matn · plain
+> ما شبع آل محمد صلى الله عليه وآله وسلم منذ قدم المدينة من طعام البر ثلاث ليال تباعا حتى قبض
+ʿĀʾishah: the family of Muḥammad ﷺ did not eat their fill of wheat food three nights running from when he came to Madīnah until he died.
+
+### K2567.01 · matn · plain
+> إن كنا لننظر إلى الهلال، ثم الهلال، ثلاثة أهلة في شهرين، وما أوقدت في أبيات رسول الله صلى الله عليه وآله وسلم نار
+ʿĀʾishah told ʿUrwah: "We would look at the new moon, then the new moon, three new moons in two months, and no fire had been lit in the houses of the Messenger of Allāh ﷺ."
+
+### K2567.02 · matn · plain
+> قالت الأسودان: التمر والماء، إلا أنه قد كان لرسول الله صلى الله عليه وآله وسلم جيران من الأنصار، كانت لهم منائح، وكانوا يمنحون رسول الله صلى الله عليه وآله وسلم من ألبانهم فيسقينا
+Asked what they lived on, she said: "The two black ones, dates and water, except that the Messenger of Allāh ﷺ had neighbours of the Anṣār who had milch animals, and they used to give him of their milk, and he gave it to us to drink."

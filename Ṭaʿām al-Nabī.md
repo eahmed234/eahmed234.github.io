@@ -33,7 +33,7 @@ When Khawlah bint Qays set a porridge (*khazīrah*) before him and he felt its h
 
 ## Bread and condiments
 
-His bread was mostly of barley.[^s7.182] Sahl b. Saʿd ﵁ said that the Prophet ﷺ did not see a sieve from the time Allāh sent him until He took him; the barley was ground and blown upon, and what remained was moistened and eaten.[^bukh5413] Al-Nuʿmān b. Bashīr ﵁ said that he had seen the Prophet ﷺ when he could not find even poor dates enough to fill his belly.[^musl2977] Yūsuf b. ʿAbdillāh b. Salām saw him take a piece of barley bread, put a date on it and say, "This is the condiment of this."[^s7.185] Once he asked his family for something to eat with bread, and they had only vinegar. He called for it and ate, saying, "What a good condiment vinegar is!" He divided three round loaves, one for himself, one for Jābir and the third halved between them, and Jābir loved vinegar ever after.[^musl2052] ʿĀʾishah related that, finding a piece of bread thrown down, he wiped it and ate it and told her to treat Allāh's blessings well. The editors give al-Būṣīrī's judgment that this report is weak.[^s7.184n]
+That no thin bread was baked for him is explained by the fact that people's bread was mostly of barley.[^s7.182] Sahl b. Saʿd ﵁ said that the Prophet ﷺ did not see a sieve from the time Allāh sent him until He took him; the barley was ground and blown upon, and what remained was moistened and eaten.[^bukh5413] Al-Nuʿmān b. Bashīr ﵁ said that he had seen the Prophet ﷺ when he could not find even poor dates enough to fill his belly.[^musl2977] ʿĀʾishah said that from the time he came to [[al-Madīnah al-Munawwarah|Madīnah]] until he died, the family of Muḥammad ﷺ did not eat their fill of wheat food three nights running.[^bukh5416] She told ʿUrwah that they would see three new moons in two months with no fire lit in the houses of the Messenger of Allāh ﷺ, and that they lived on dates and water; but he had neighbours among the Anṣār with milch animals, who used to give him some of their milk, and he gave it to them to drink.[^bukh2567] Yūsuf b. ʿAbdillāh b. Salām saw him take a piece of barley bread, put a date on it and say, "This is the condiment of this."[^s7.185] Once he asked his family for something to eat with bread, and they had only vinegar. He called for it and ate, saying, "What a good condiment vinegar is!" He divided three round loaves, one for himself, one for Jābir and the third halved between them, and Jābir loved vinegar ever after.[^musl2052] ʿĀʾishah related that, finding a piece of bread thrown down, he wiped it and ate it and told her to treat Allāh's blessings well. The editors give al-Būṣīrī's judgment that this report is weak.[^s7.184n]
 
 ## Meat
 
@@ -47,7 +47,7 @@ A roasted *ḍabb* (spiny-tailed lizard) was brought in the house of [[Maymūnah
 
 ## Dishes
 
-A tailor once invited him to barley bread and a broth with gourd and dried meat. Anas saw him seeking out the gourd from around the bowl, and loved gourd from that day.[^bukh5436][^bukh2092] In another report Anas put the pieces towards him and did not eat them himself.[^musl2041] Anas is also reported to have said that gourd was the food he liked most. He said of gourd that was being cut up, "We make our food go further with it."[^s7.213] When he bought meat he told his family to make much broth, and, in some versions, to look after their neighbours.[^s7.166]
+A tailor once invited him to barley bread and a broth with gourd and dried meat. Anas saw him seeking out the gourd from around the bowl, and loved gourd from that day.[^bukh5436][^bukh2092] In another report Anas put the pieces towards him and did not eat them himself.[^musl2041] Anas is also reported to have said that gourd was the food he liked most. Jābir b. Ṭāriq ﵁ found gourd being cut up beside the Prophet ﷺ, who told him, "We make our food go further with it."[^s7.213] When he bought meat he told his family to make much broth, and, in some versions, to look after their neighbours.[^s7.166]
 
 According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵁, the food dearest to him was *tharīd* of bread and *tharīd* of *ḥays* (al-Ḥākim graded the report sound).[^s7.196] *Tharīd* is bread crumbled into meat broth, and *ḥays* is dates and dried curd kneaded with clarified butter.[^s7.202] ʿĀʾishah set before him some *ḥays* that had been put aside for him, and he ate.[^s7.194] [[Saʿd b. ʿUbādah]] sent a bowl of *ṭufayshal*, which [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] saw him eat more heartily than any other dish, and Umm Ayyūb said that they used to make him *harīsah* and saw that he liked it.[^s7.194] [[ʿUtbān b. Mālik|ʿItbān b. Mālik]] kept him to eat *khazīrah*,[^s7.197] explained as a thin porridge of flour, or as a dish of flour with fat or meat,[^s7.182] and *sawīq*, a food made of barley, was all the provision brought on the way to [[Ghazwat Khaybar|Khaybar]].[^s7.200][^s7.203] At [[Ghazwat Tabūk|Tabūk]] a cheese made by Christians was brought to him; he called for a knife, named Allāh and cut it.[^s7.197] Seeing [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ leading a she-camel laden with fine flour, clarified butter and honey, he prayed for blessing on the load and had some of each cooked in a stone pot; he ate of it and said that the people of Persia called it *khabīṣ* (al-Ḥākim graded the report sound).[^s7.199] He ate clarified butter and dried curd that Umm Ḥufayd gave him.[^musl1947]
 
@@ -83,7 +83,7 @@ He drank honey at the house of [[Zaynab bint Jaḥsh]] ﵂. ʿĀʾishah and [[�
 
 ## Signs at his meals and wells
 
-[[Abū Hurayrah]] ﵁, who had been suffering hunger,[^bukh6452] was told to call the [[Ahl al-Ṣuffah|people of the Ṣuffah]] to a bowl of milk.[^bukh6246] He passed it from man to man until all had drunk their fill, and it then reached the Prophet ﷺ.[^bukh6452] Wāthilah b. al-Asqaʿ ﵁ related that a little bread and milk, which he worked until it was like *tharīd*, fed three groups of ten with some left over (al-Ḥākim graded the report sound).[^s9.486] A well at [[Qubāʾ]] that used to be drawn dry is said never to have been drawn dry again after he called for a bucket of water, either performed ablution from it or spat into it, and had it poured back.[^s7.222] The well of Ghars is said to have welled up after he returned to it water he had rinsed his mouth with; Muḥammad b. ʿUmar is in the chains of that and related reports.[^s7.229]
+[[Abū Hurayrah]] ﵁, who had been suffering hunger,[^bukh6452] was told to call the [[Ahl al-Ṣuffah|people of the Ṣuffah]] to a bowl of milk.[^bukh6246] He passed it from man to man until all had drunk their fill, and it then reached the Prophet ﷺ.[^bukh6452] Wāthilah b. al-Asqaʿ ﵁ related that a little bread and milk, which the Prophet ﷺ worked with his hand until it was like *tharīd*, fed three groups of ten with some left over (al-Ḥākim graded the report sound).[^s9.486] A well at [[Qubāʾ]] that used to be drawn dry is said never to have been drawn dry again after he called for a bucket of water, either performed ablution from it or spat into it, and had it poured back.[^s7.222] The well of Ghars is said to have welled up after he returned to it water he had rinsed his mouth with; Muḥammad b. ʿUmar is in the chains of that and related reports.[^s7.229]
 
 ## Points of difference
 
@@ -114,6 +114,7 @@ He drank honey at the house of [[Zaynab bint Jaḥsh]] ﵂. ʿĀʾishah and [[�
 [^bukh208]: *Ṣaḥīḥ al-Bukhārī*, no. 208.
 [^bukh1637]: *Ṣaḥīḥ al-Bukhārī*, no. 1637.
 [^bukh2092]: *Ṣaḥīḥ al-Bukhārī*, no. 2092.
+[^bukh2567]: *Ṣaḥīḥ al-Bukhārī*, no. 2567.
 [^bukh2571]: *Ṣaḥīḥ al-Bukhārī*, no. 2571.
 [^bukh2572]: *Ṣaḥīḥ al-Bukhārī*, no. 2572.
 [^bukh2854]: *Ṣaḥīḥ al-Bukhārī*, no. 2854.
@@ -122,6 +123,7 @@ He drank honey at the house of [[Zaynab bint Jaḥsh]] ﵂. ʿĀʾishah and [[�
 [^bukh5386]: *Ṣaḥīḥ al-Bukhārī*, no. 5386.
 [^bukh5409]: *Ṣaḥīḥ al-Bukhārī*, no. 5409.
 [^bukh5413]: *Ṣaḥīḥ al-Bukhārī*, no. 5413.
+[^bukh5416]: *Ṣaḥīḥ al-Bukhārī*, no. 5416.
 [^bukh5431]: *Ṣaḥīḥ al-Bukhārī*, no. 5431.
 [^bukh5436]: *Ṣaḥīḥ al-Bukhārī*, no. 5436.
 [^bukh5440]: *Ṣaḥīḥ al-Bukhārī*, no. 5440.
