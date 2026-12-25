@@ -2,7 +2,7 @@
 
 - pages read: K 773, K 3859, K 3860, K 4921, M 449, M 450 in full.
 - taḥqīq: editor's notes on M 449 and M 450; only the correction of «بنخل» and the two glosses on M 450 are ledgered.
-- feeds: Islām al-Jinn
+- feeds: Islām al-Jinn, ʿUkāẓ
 - skipped: isnāds; the text printed under K 4921 after the report (the headings and glosses of al-Muzzammil and al-Muddaththir); the editor's notes on the wording of M 449 (ʿUkāẓ, «اضربوا»).
 - unsettled: M450.09 (whether the request for provision belongs to Ibn Masʿūd's report or is al-Shaʿbī's word).
 
