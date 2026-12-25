@@ -3524,3 +3524,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S10.67.02 — the narration prints «عيينة بن حصين», the heading «حصن»; reading taken: ʿUyaynah b. Ḥiṣn
 - 2026-12-24 · ledger · S10.67.05 — «لو حدث به حدث لتمسن العرب عز ومنعة» reads awkwardly and names no one for «به»; reading taken: "if something were to befall him, might and strength would surely come to the Arabs", the person left unnamed
 - 2026-12-24 · rewrite · I4.639.07 — ʿUyaynah is said to have inclined to «طلحة» and given allegiance, with nothing further to identify the man; reading taken: "Ṭalḥah" as printed, unlinked, the print noted in the footnote
+## Qubāʾ
+- 2026-12-24 · rewrite · S3.268.14 — who reports that the Prophet ﷺ built the mosque and set its qiblah («روى» with no clear subject); reading taken: "is reported to have", no transmitter named in the text
