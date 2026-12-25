@@ -4428,3 +4428,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.51.08, I4.52.01 — the report on sacrificial meat and «أمر ابن حذافة», with no object, followed by an empty «قلت:»; reading taken: as printed, no order supplied, and Ibn ʿAsākir's verdict (I4.51.10) kept beside it
 - 2026-12-25 · ledger · I4.52.04 — «بعث عبد الله بن حذافة» gives no errand; reading taken: none supplied
 - 2026-12-25 · ledger · I4.52.11 — the bracketed words on the captive thrown into the pot are missing from one manuscript; reading taken: cited as matn
+
+## al-Ashʿath b. Qays
+- 2026-12-25 · ledger · M1846.01 — the first wording does not name who said «اسمعوا وأطيعوا» after al-Ashʿath pulled Salamah (the second has the Messenger of Allāh ﷺ); reading taken: the entry stops at the pull, and the answer is given from the second wording (M1846.02)
+- 2026-12-25 · verify · I1.240.03 — the print has «استبقني لحريك», apparently a slip for «لحربك»; reading taken: "for your war"
+- 2026-12-25 · fix · B 10:425 — ledger has no entry for the sentence closing the list as ʿUthmān's governors at his death (noted only in the English of B10.424.01); reading taken: the note says al-Ashʿath was ʿUthmān's governor over Azerbaijan when ʿUthmān died
