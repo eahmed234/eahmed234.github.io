@@ -2,7 +2,7 @@
 
 - pages read: K 2615–2616 (3:163); M 2071 (3:1644–1645), with its editor's notes.
 - taḥqīq: M 2071, editor's notes on Dūmah and on Ukaydir.
-- feeds: Dūmat al-Jandal
+- feeds: Dūmat al-Jandal, Sariyyat Khālid b. al-Walīd ilā Ukaydir
 - skipped: the isnāds; the other wordings of M 2071 (ʿAlī and the striped *ḥullah*), which do not name Dūmah or Ukaydir; the editor's note on the Fāṭimahs. M 2469 (Anas, naming Ukaydir of Dūmat al-Jandal) is already ledgered as M2469.01–03 in `K 3802 Saʿd b. Muʿādh.md`.
 - unsettled: none.
 
