@@ -3991,3 +3991,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S11.338.09 — the account of Bādhān breaks off at «فبعث باذان.» and 11:339 opens the next chapter; reading taken: the note does not tell the story
 - 2026-12-25 · ledger · S11.342.21 — «وشهد … عمله بالمدينة» (whether he named Khālid at Muʾtah or on seeing his deed from Madīnah); reading taken: named at the campaign of Muʾtah
 - 2026-12-25 · verify · S6.193.03 — whose conclusion «ولعل المصير إلى ما في البخاري» is, inside a long quotation; reading taken: "it has also been judged … perhaps the preferable", no speaker named
+## Abū al-ʿĀṣ b. al-Rabīʿ
+- 2026-12-25 · ledger · I7.208.13 — «الذي بدا فيه الجوار» and the subject of «فأتى به» are unclear (report of Ṣāliḥ b. Kaysān); reading taken: the note does not tell the capture from this report
+- 2026-12-25 · rewrite · I7.208.02 — which «الروايتين» Ibn Ḥajar says can be reconciled; reading taken: "the two accounts", after al-Shaʿbī's and Ibn Isḥāq's
+- 2026-12-25 · rewrite · I8.152.12 — «وكانت وفاته بعدها بقليل» does not name whose death, and Abū al-ʿĀṣ is dated to year 12, Zaynab's to year 8; reading taken: left out
+- 2026-12-25 · rewrite · S4.71.21 — whether Zaynab's money ransomed ʿAmr b. al-Rabīʿ too, or ʿAmr brought it; reading taken: ʿAmr came to ransom Abū al-ʿĀṣ (al-Iṣābah 7:208)
