@@ -45,7 +45,7 @@ He held his officers to account. He appointed Ibn al-Lutbiyyah (also given as Ib
 
 When he heard that the Persians had made the daughter of Kisrā their ruler, he said: "A people who entrust their affair to a woman will not prosper."[^bukh4425]
 
-Other reports speak of the burden of office. Command is said to begin with blame and end with regret, with punishment on the Day of Resurrection.[^s11.336] In a *mursal* report it is "a door of hardship" except for one on whom Allāh has mercy.[^s11.336] When [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ asked to be put over something he could live on, the Prophet ﷺ told him to look to himself; and to a man appointed over the *ṣadaqah* who asked him to choose for him, he said: "Sit in your house."[^s11.336]
+Other reports speak of the burden of office. In one the Prophet ﷺ said that command begins with blame and ends with regret, with punishment on the Day of Resurrection.[^s11.336] In a *mursal* report it is "a door of hardship" except for one on whom Allāh has mercy.[^s11.336] When [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ asked to be put over something he could live on, the Prophet ﷺ told him to look to himself; and to a man appointed over the *ṣadaqah* who asked him to choose for him, he said: "Sit in your house."[^s11.336]
 
 ## Leader of the pilgrimage
 
