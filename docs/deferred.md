@@ -3504,3 +3504,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · I3.11.03 — «وبهذا جزم ابن سعد» may affirm only the name Thubaytah or also that she was Abū Ḥudhayfah's wife; reading taken: "one statement" names her and makes her his wife, Ibn Saʿd not named
 - 2026-12-24 · rewrite · I7.74.05 — the print has «يكنى سالما» where al-Bukhārī 5088 has «تبنى سالما»; reading taken: the adoption from al-Bukhārī, no kunyah or by-name from this clause
 - 2026-12-24 · rewrite · S4.49.53 — how far «فيما ذكر ابن إسحاق» governs the sequel about Abū Ḥudhayfah; reading taken: footnote credits Ibn Isḥāq with the Prophet's ﷺ words only
+## Umm Hāniʾ bint Abī Ṭālib
+- 2026-12-24 · ledger · I8.485.10 — the print has «فقال لولدين بين يديها» where the words appear to be Umm Hāniʾ's; reading taken: kept as printed, with the appearance noted
+- 2026-12-24 · ledger · I8.486.03 — «إني مؤيمة», possibly a misprint; reading taken: a widow with children
+- 2026-12-24 · ledger · I8.486.07 — the sentence on her children by Hubayrah follows Abū ʿUmar's words without a new speaker; reading taken: plain, no speaker named
