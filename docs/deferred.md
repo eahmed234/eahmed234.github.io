@@ -4632,3 +4632,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.95.09 — the page does not mark where Ibn Yūnus's words end; reading taken: the death at ʿAsqalān in 36 is stated with no speaker named, beside the other views
 - 2026-12-25 · ledger · I4.95.13 — «وحرفه» after "one ḥadīth" is unclear; reading taken: not rendered
 - 2026-12-25 · ledger · I4.96.01 — the conquest of Ifrīqiyah is dated «سنة ثمان», which does not fit the surrounding dates; reading taken: as printed in the ledger, and the note should not use this year
+- 2026-12-25 · ledger · B10.225.51 — ʿUthmān's brother «لأمه» (through their mother), where I4.94.03 has «من الرضاعة» (by suckling); reading taken: brother by suckling, with the other reported as another statement
+- 2026-12-25 · ledger · B10.650.51 — death under the year 37, beside 36, 57 and 59 in I4.95–96; reading taken: all kept as differing statements, no year tag
