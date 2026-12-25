@@ -143,7 +143,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
   - [[Wafd Ṭayyiʾ]] — entry in preparation
   - [[Wafd Banī Saʿd b. Bakr]] — entry in preparation
   - [[Wafd Kindah]] (10 AH[^i1.239]) — horsemen of Kindah, among them al-Ashʿath b. Qays[^i1.239]
-  - [[Wafd Hamdān]] — entry in preparation
+  - [[Wafd Hamdān]] — the delegation that accepted Islam and received a letter from the Prophet ﷺ[^s6.427]
   - [[Wafd Ḥimyar]] (9 AH[^s6.323]) — the envoy of the kings of Ḥimyar, bringing word of their Islam[^s6.323]
 - [[Ḥajjat Abī Bakr al-Ṣiddīq]] (9 AH[^s12.74]) — the pilgrimage led by Abū Bakr ﵁, at which Sūrat Barāʾah was announced[^bukh369]
 - [[Sariyyat Dhī al-Khalaṣah]] — [[Jarīr b. ʿAbdillāh al-Bajalī|Jarīr b. ʿAbdillāh]] ﵁ breaks and burns the house called the Yemeni Kaʿbah[^bukh3020]
@@ -860,6 +860,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s6.285]: *Subul al-Hudā*, 6:285.
 [^s6.284]: *Subul al-Hudā*, 6:284.
 [^s6.417]: *Subul al-Hudā*, 6:417.
+[^s6.427]: *Subul al-Hudā*, 6:427.
 [^s6.419]: *Subul al-Hudā*, 6:419.
 [^s6.420]: *Subul al-Hudā*, 6:420.
 [^s6.326]: *Subul al-Hudā*, 6:326.
