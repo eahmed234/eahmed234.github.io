@@ -37,7 +37,7 @@ He was a poet and an orator, brave and generous, and one of the noted poets and 
 
 ## Coming to the Prophet ﷺ
 
-The [[ʿĀm al-Wufūd|delegation]] of Ṭayyiʾ numbered fifteen men, among them Wazar b. Jābir b. Sadūs and Qabīṣah b. al-Aswad b. ʿĀmir. They reached [[al-Madīnah al-Munawwarah|Madīnah]] while the Prophet ﷺ was in the mosque, tethered their mounts in its courtyard and went in to him. He put Islam to them, and they accepted it and were good Muslims. He gave each man five *ūqiyyahs* of silver, and gave Zayd twelve *ūqiyyahs* and a *nashsh*.[^s6.358]
+The delegation of Ṭayyiʾ numbered fifteen men, among them Wazar b. Jābir b. Sadūs and Qabīṣah b. al-Aswad b. ʿĀmir. They reached [[al-Madīnah al-Munawwarah|Madīnah]] while the Prophet ﷺ was in the mosque, tethered their mounts in its courtyard and went in to him. He put Islam to them, and they accepted it and were good Muslims. He gave each man five *ūqiyyahs* of silver, and gave Zayd twelve *ūqiyyahs* and a *nashsh*.[^s6.358]
 
 The Prophet ﷺ said of him: "No man of the Arabs has been spoken of to me but that I found him less than what had been said of him, except Zayd al-Khayl, for not all that is in him had been conveyed."[^s6.358] In another wording he said to Zayd: "No one was described to me in the Jāhiliyyah whom I then saw in Islam but I found him less than the description, except you."[^i2.514] He named him Zayd al-Khayr, granted him Fayd and some lands, and wrote him a document for the grant.[^s6.358] Fayd is the name of a place.[^s6.360]
 
@@ -45,7 +45,7 @@ According to a report graded as rejected (*munkar*), from [[ʿAbdullāh b. Masʿ
 
 ## The gold from Yemen
 
-[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman|sent from Yemen]] to the Prophet ﷺ a small piece of gold, not yet separated from its earth. The Prophet ﷺ divided it among four men: [[al-Aqraʿ b. Ḥābis]], [[ʿUyaynah b. Ḥiṣn|ʿUyaynah b. Badr]], Zayd and ʿAlqamah b. ʿUlāthah.[^bukh3344][^musl1064] In one report the fourth was either ʿAlqamah or [[ʿĀmir b. al-Ṭufayl]].[^bukh4351] [[Quraysh]] and the [[al-Anṣār|Anṣār]] were angry that he gave to the chiefs of Najd and left them, and he answered that he did so only [[al-Muʾallafah Qulūbuhum|to win their hearts]].[^bukh3344][^musl1064] Muslim's report names him Zayd al-Khayr, and another narration of it Zayd al-Khayl; both names are correct.[^musl1064b]
+[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman|sent from Yemen]] to the Prophet ﷺ a small piece of gold, not yet separated from its earth. The Prophet ﷺ divided it among four men: [[al-Aqraʿ b. Ḥābis]], [[ʿUyaynah b. Ḥiṣn|ʿUyaynah b. Badr]], Zayd and ʿAlqamah b. ʿUlāthah.[^bukh3344][^musl1064] In one report the fourth was either ʿAlqamah or [[ʿĀmir b. al-Ṭufayl]].[^bukh4351] Scholars have judged the mention of ʿĀmir a clear error, since he had died years before, and held that the fourth was ʿAlqamah b. ʿUlāthah, as in the other reports.[^musl1064b] [[Quraysh]] and the [[al-Anṣār|Anṣār]] were angry that the Prophet ﷺ gave to the chiefs of Najd and left them, and he answered that he did so only [[al-Muʾallafah Qulūbuhum|to win their hearts]].[^bukh3344][^musl1064] Muslim's report names him Zayd al-Khayr, and another narration of it Zayd al-Khayl; both names are correct.[^musl1064b]
 
 ## Death
 
