@@ -35,7 +35,7 @@ Anas said that he was of a radiant colour, neither stark white nor deep brown.[^
 
 Al-Barāʾ was asked whether the Prophet's ﷺ face was like a sword, and answered: "No, like the moon."[^bukh3552] [[Jābir b. Samurah]] ﵁, asked the same, said that it was like the sun and the moon, and round.[^musl2344] He also said that he looked at him and at the moon on a bright moonlit night, when the Prophet ﷺ wore a red garment, and found him the more beautiful.[^s2.5] [[Kaʿb b. Mālik]] ﵁ said that when he was glad his face lit up as though it were a piece of the moon, and that they used to know this of him;[^bukh3556] ʿĀʾishah described the lines of his face shining in joy.[^bukh3555]
 
-[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that his face was neither swollen nor short and fleshy, though there was a roundness in it;[^s2.39] Abū ʿUbayd explained that it was not completely round but had a smooth length.[^s2.39] A woman who had made the *ḥajj* with him likened him to the full moon,[^s2.6] and al-Rubayyiʿ bint Muʿawwidh ﵂ said that whoever saw him would say that the sun was rising.[^s2.6]
+[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that his face was neither swollen nor short and fleshy, though there was a roundness in it;[^s2.39] Abū ʿUbayd explained that it was not completely round but had a smoothness.[^s2.39] A woman who had made the *ḥajj* with him likened him to the full moon,[^s2.6] and al-Rubayyiʿ bint Muʿawwidh ﵂ said that whoever saw him would say that the sun was rising.[^s2.6]
 
 His brow was broad.[^s2.21] His eyebrows were arched and full, with a vein between them that swelled when he was angry.[^s2.21] His nose rose in its middle and had a light upon it; one who did not look closely would take it for a nose high and even along the bridge (*ashamm*), which it was not. His cheeks were smooth.[^s2.29]
 
@@ -57,13 +57,13 @@ His hair was wavy, neither curly nor lank.[^musl2338] Its length is given variou
 
 At first he let his forelock hang, as the People of the Book did, while the polytheists parted their hair; he liked to agree with the People of the Book where he had been given no command. Later he parted it.[^bukh3558][^musl2336] ʿĀʾishah used to make the parting for him.[^s2.16]
 
-After stoning Jamrat al-ʿAqabah and sacrificing, he had the right side of his head shaved and gave the hair to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁, then had the left shaved and said: "Share it out among the people."[^s2.16] [[Khālid b. al-Walīd]] ﵁ kept hairs from his forelock in a cap, and said that he attended no fight with it without being granted victory.[^s2.16]
+After stoning Jamrat al-ʿAqabah and sacrificing, he had the right side of his head shaved and gave the hair to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁, then had the left shaved and said: "Share it out among the people."[^s2.16] [[Khālid b. al-Walīd]] ﵁ kept in a cap hairs from the Prophet's ﷺ forelock, taken when he shaved his head after an *ʿumrah*, and said that he attended no fight with it without being granted victory.[^s2.16]
 
 ## Beard, white hairs and dyeing
 
 His beard was thick.[^musl2344][^s2.34] Few of its hairs, or of those on his head, were white: Anas said that there were not twenty,[^bukh3547] and that he could have counted those on his head had he wished.[^musl2341] The whiteness lay in the tuft below his lower lip, at the temples, and in a scattering on the head.[^musl2341][^bukh3545] Jābir b. Samurah said that it did not show when he oiled his hair and showed when he did not.[^musl2344]
 
-Anas said that he did not dye, not having reached the point of needing it, though [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ dyed with henna and *katam*.[^musl2341][^bukh3550] Another report from Anas says that he coloured his beard yellow.[^s2.36] [[Umm Salamah]] ﵂ kept some of his hair, which was seen to be red; a person afflicted by the evil eye or an ailment would send a vessel to her.[^bukh5896] Rabīʿah b. Abī ʿAbd al-Raḥmān, who saw one of his hairs red, was told that perfume had reddened it.[^bukh3547]
+Anas said that he did not dye, not having reached the point of needing it, though [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ dyed with henna and *katam*.[^musl2341][^bukh3550] Another narration has ʿUmar dyeing with henna alone.[^musl2341] Another report from Anas says that he coloured his beard yellow,[^s2.36] and [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] said that he saw the Messenger of Allāh ﷺ dye with yellow.[^bukh166] [[Umm Salamah]] ﵂ kept some of his hair, which was seen to be red; a person afflicted by the evil eye or an ailment would send a vessel to her.[^bukh5896] She brought out hair of the Prophet ﷺ that was dyed.[^bukh5897] Rabīʿah b. Abī ʿAbd al-Raḥmān, who saw one of his hairs red, was told that perfume had reddened it.[^bukh3547]
 
 ## The Seal of Prophethood
 
@@ -87,7 +87,7 @@ When he walked he leaned forward.[^musl2330] Abū Hurayrah said that he saw no o
 
 ## Sight and hearing
 
-He told his Companions that neither their bowing nor their humility was hidden from him, for he saw them behind his back,[^bukh741] and as their imam he forbade them to go ahead of him in the prayer, saying that he saw them both in front of him and behind him.[^musl426] Scholars differed over how this was: al-Qurṭubī and Ibn al-Munayyir held that the words should be taken as they stand, and al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] that it is best understood as a miracle of perception without the eye.[^s2.25][^s2.26] It is also said that the images of those behind him appeared on the wall of his *qiblah* as in a mirror. A claim that he had two small eyes between his shoulders is counted among the oddities.[^s2.25] It is also narrated from ʿĀʾishah and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that he saw by night in the dark as he saw by day.[^s2.24]
+He told his Companions that neither their bowing nor their humility was hidden from him, for he saw them behind his back,[^bukh741] and as their imam he forbade them to go ahead of him in the prayer, saying that he saw them both in front of him and behind him.[^musl426] Al-Qurṭubī and Ibn al-Munayyir held that the words should be taken as they stand.[^s2.25][^s2.26] A claim that he had two small eyes between his shoulders is counted among the oddities, and it is also said that the images of those behind him appeared on the wall of his *qiblah* as in a mirror.[^s2.25] Of such claims al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] said that they are accepted if soundly transmitted from the Lawgiver and are otherwise no matter for opinion, and that it is more fitting, in establishing that his seeing behind him was a miracle, to take it as perception without an organ.[^s2.25] It is also narrated from ʿĀʾishah and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that he saw by night in the dark as he saw by day.[^s2.24]
 
 He heard what those present did not, though their senses were sound. He told his Companions: "I see what you do not see and hear what you do not hear; I hear the creaking of the heaven," in which there was not a span's room without an angel prostrating or standing.[^s2.27] Passing some graves on his mule, which shied, he said that were it not that they would cease to bury one another, he would have asked Allāh to let them hear the torment of the grave that he heard.[^musl2867] Revelation sometimes came to him like the ringing of a bell, which none of the Companions heard,[^s2.27] and ʿĀʾishah saw his forehead stream with sweat on a very cold day when it left him.[^bukh2]
 
@@ -128,6 +128,7 @@ Other claims are rejected. No basis is found in the books of ḥadīth for the s
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*, vols. 2 and 11.
 
 [^bukh2]: *Ṣaḥīḥ al-Bukhārī*, no. 2.
+[^bukh166]: *Ṣaḥīḥ al-Bukhārī*, no. 166.
 [^bukh741]: *Ṣaḥīḥ al-Bukhārī*, no. 741.
 [^bukh769]: *Ṣaḥīḥ al-Bukhārī*, no. 769.
 [^bukh2699]: *Ṣaḥīḥ al-Bukhārī*, no. 2699.
@@ -151,6 +152,7 @@ Other claims are rejected. No basis is found in the books of ḥadīth for the s
 [^bukh3748]: *Ṣaḥīḥ al-Bukhārī*, no. 3748.
 [^bukh3752]: *Ṣaḥīḥ al-Bukhārī*, no. 3752.
 [^bukh5896]: *Ṣaḥīḥ al-Bukhārī*, no. 5896.
+[^bukh5897]: *Ṣaḥīḥ al-Bukhārī*, no. 5897.
 [^bukh5907]: *Ṣaḥīḥ al-Bukhārī*, no. 5907.
 [^bukh5910]: *Ṣaḥīḥ al-Bukhārī*, no. 5910.
 [^bukh6281]: *Ṣaḥīḥ al-Bukhārī*, no. 6281.

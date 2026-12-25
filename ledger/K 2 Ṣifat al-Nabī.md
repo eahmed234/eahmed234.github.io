@@ -104,6 +104,14 @@ Ibn ʿAbbās: the Messenger of Allāh ﷺ let his forelock hang, then parted it 
 ʿUthmān b. ʿAbd Allāh b. Mawhab: (a vessel from Umm Salamah) held some of the hair of the Prophet ﷺ; when someone was struck by the eye or some ailment he sent his basin to her. "I looked into the container and saw some red hairs."
 - note: the report opens «أرسلني أهلي إلى أم سلمة».
 
+### K5897.01 · matn · via
+> دخلت على أم سلمة فأخرجت إلينا شعرا من شعر النبي صلى الله عليه وآله وسلم مخضوبا
+ʿUthmān b. ʿAbd Allāh b. Mawhab: "I went in to Umm Salamah and she brought out to us some of the hair of the Prophet ﷺ, dyed."
+
+### K166.01 · matn · via
+> وأما الصفرة: فإني رأيت رسول الله صلى الله عليه وآله وسلم يصبغ بها
+Ibn ʿUmar: "As for the yellow, I saw the Messenger of Allāh ﷺ dyeing with it."
+
 ### K3701.01 · matn · via
 > أين علي بن أبي طالب؟ فقالوا: يشتكي عينيه يا رسول الله، قال: فأرسلوا إليه فأتوني به فلما جاء بصق في عينيه ودعا له، فبرأ حتى كأن لم يكن به وجع
 Sahl b. Saʿd: (the Prophet ﷺ asked) "Where is ʿAlī b. Abī Ṭālib?" They said: "He has a complaint of the eyes, Messenger of Allāh." He said: "Send for him and bring him to me." When he came he spat in his eyes and prayed for him, and he recovered as though he had had no pain.
