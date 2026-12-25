@@ -3821,3 +3821,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · *Subul* 7:257, 7:258 — «فجاءة الخير» in a prayer for refuge looks odd (sudden good), though printed on both pages; reading taken: "sudden good and sudden evil", as printed
 - 2026-12-25 · fix · *Subul* 7:253, 7:255 (S7.253.03, S7.255.01) — Yaḥyā b. Abī Kathīr is given as pointing to the end of al-Ḥashr on 7:253 (wording unclear) and as agreeing with Ibn Kathīr on 7:255; reading taken: only Ibn Kathīr's verse, attributed to him alone
 - 2026-12-25 · rewrite · S 2:403 — the register prints «عبد الله بن غافل الهذلي», which may be Ibn Masʿūd (b. Masʿūd b. Ghāfil) with a name dropped; reading taken: the name kept as printed, and the note says Ibn Masʿūd has no entry of his own there
+## Ḥuyayy b. Akhṭab
+- 2026-12-25 · rewrite · S3.383.03 — «فعصاه أخوه وكان مطاعا فيهم» names neither the brother nor who was obeyed; reading taken: the brother is Ḥuyayy, "they followed the brother"
+- 2026-12-25 · rewrite · S11.212.03 — «سبط لؤي بن يعقوب», apparently for Levi; reading taken: only the descent from Hārūn is given
+- 2026-12-25 · verify · S4.321.14 — «فضربه إخوته، وقالوا لحيي»: whose brothers struck the man and pledged to follow Ḥuyayy; reading taken: Sāmūk's brothers (the nearest antecedent)
