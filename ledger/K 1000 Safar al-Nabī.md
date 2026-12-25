@@ -1,6 +1,6 @@
 # Safar al-Nabī — reports of al-Bukhārī and Muslim on his journeys
 
-- pages read: al-Bukhārī nos. 1000, 1080–1083, 1089, 1111, 1112, 1546–1548, 1551, 1655, 1656, 4297, 4299; Muslim nos. 683, 690–694, 696, 700, 701, 704–706 (the numbers the editors' notes of the chapter's pages give; those not about his journeys are listed in `review/Safar al-Nabī.sahihayn.md`).
+- pages read: al-Bukhārī nos. 1000, 1080–1083, 1089, 1111, 1112, 1546–1548, 1551, 1655, 1656, 1804, 2593, 4297, 4299; Muslim nos. 683, 690–694, 696, 700, 701, 704–706, 2323 (the numbers the editors' notes of the chapter's pages give; those not about his journeys are listed in `review/Safar al-Nabī.sahihayn.md`).
 - taḥqīq: editors' notes of Muslim nos. 690, 700.
 - feeds: Safar al-Nabī
 - skipped: isnāds; repeated chains and wordings in Muslim that add nothing; in no. 705 the reports of combining at Madīnah or with no journey stated; in no. 706 the rest of the account of the spring of Tabūk after the combined prayers.
@@ -64,6 +64,14 @@ Ibn ʿUmar said: the Messenger of Allāh ﷺ prayed two rakʿahs at Minā, as di
 ### K1656.01 · matn · plain
 > صلى بنا النبي صلى الله عليه وآله وسلم ونحن أكثر ما كنا قط وآمنه بمنى ركعتين
 Ḥārithah b. Wahb al-Khuzāʿī said: the Prophet ﷺ led us at Minā in two rakʿahs, when we were more numerous than we had ever been and safest.
+
+### K1804.01 · matn · plain
+> السفر قطعة من العذاب، يمنع أحدكم طعامه وشرابه ونومه، فإذا قضى نهمته فليعجل إلى أهله
+Abū Hurayrah: the Prophet ﷺ said, "Travel is a portion of torment: it keeps one of you from his food, his drink and his sleep; so when he has finished his business, let him hurry to his family."
+
+### K2593.01 · matn · plain
+> إذا أراد سفرا أقرع بين نسائه، فأيتهن خرج سهمها خرج بها معه
+ʿĀʾishah: when the Messenger of Allāh ﷺ intended a journey, he drew lots among his wives, and took with him the one whose lot came out.
 
 ### K4297.01 · matn · plain
 > أقمنا مع النبي صلى الله عليه وآله وسلم عشرا نقصر الصلاة
@@ -164,3 +172,11 @@ Muʿādh said: we went out with the Messenger of Allāh ﷺ on the expedition of
 ### M706.02 · matn · plain
 > حتى إذا كان يوما أخر الصلاة. ثم خرج فصلى الظهر والعصر جميعا. ثم دخل ثم خرج بعد ذلك. فصلى المغرب والعشاء جميعا
 Muʿādh said: until one day he delayed the prayer, then came out and prayed Ẓuhr and ʿAṣr together, then went in, then came out after that and prayed Maghrib and ʿIshāʾ together.
+
+### M2323.01 · matn · plain
+> كان رسول الله صلى الله عليه وآله وسلم في بعض أسفاره، وغلام أسود يقال له: أنجشة، يحدو. فقال له رسول الله صلى الله عليه وآله وسلم
+Anas said: the Messenger of Allāh ﷺ was on one of his journeys, and a black youth called Anjashah was singing to the camels; the Messenger of Allāh ﷺ said to him (the words that follow).
+
+### M2323.02 · matn · plain
+> رويدا يا أنجشة! لا تكسر القوارير" يعني ضعفة النساء
+(Anas, on the same camel-singer, who had a fine voice:) "Gently, Anjashah! Do not break the glass vessels," meaning the weak ones, the women.

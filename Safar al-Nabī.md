@@ -21,7 +21,9 @@ On a journey the Prophet ﷺ liked to set out on a Thursday,[^s7.419] and asked 
 
 ## Setting out
 
-[[Kaʿb b. Mālik]] said that he set out on a Thursday for [[Ghazwat Tabūk|Tabūk]] and liked to set out on that day; in another narration from him, he did not set out on a journey, or send out an expedition, except on a Thursday.[^s7.419] [[Umm Salamah]] and [[Buraydah b. al-Ḥuṣayb]] also reported his liking for it.[^s7.419]
+[[Kaʿb b. Mālik]] said that the Prophet ﷺ set out on a Thursday for [[Ghazwat Tabūk|Tabūk]] and liked to set out on that day; in another narration from him, he did not set out on a journey, or send out an expedition, except on a Thursday.[^s7.419] [[Umm Salamah]] and [[Buraydah b. al-Ḥuṣayb]] also reported his liking for it.[^s7.419]
+
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that when he intended a journey he drew lots among his wives, and took with him the one whose lot came out.[^bukh2593] [[Abū Hurayrah]] ﵁ reported that he said, "Travel is a portion of torment: it keeps one of you from his food, his drink and his sleep; so when he has finished his business, let him hurry to his family."[^bukh1804]
 
 He saw off those who were travelling. [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ said that he used to bid them farewell, and that once, sending him on an errand, he took his hand and said, "I entrust to Allāh your religion, your trust and the last of your deeds."[^s7.426] When a man asked for counsel before travelling, he told him to fear Allāh and to say *Allāhu akbar* on every high ground, and prayed, as the man left, that what was far be folded up for him and the journey made easy.[^s7.426] To another who asked him for provision he prayed for piety, forgiveness and ease in good wherever he was.[^s7.426] When he sent [[Muʿādh b. Jabal|Muʿādh]] ﵁ to Yemen, he walked beside Muʿādh's mount giving him counsel while Muʿādh rode.[^s7.426] He also asked a traveller to remember him: when [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to perform *ʿumrah*, he said, "My brother, give us a share in your good supplication, and do not forget us."[^s7.427]
 
@@ -29,17 +31,19 @@ When he travelled, the last of his family he saw was [[Fāṭimah al-Zahrāʾ|F�
 
 ## Supplications of the road
 
-Ibn ʿUmar said that once he had settled on his camel to set out, he praised and glorified Allāh, said *Allāhu akbar* three times, and then said: "Glory be to Him who has subjected this to us, when we were not able to master it, and to our Lord we shall return." He asked for righteousness, piety and pleasing deeds on the journey, for it to be made easy and the distance folded up, and said, "O Allāh, You are the companion on the journey and the guardian of the family and property."[^s7.419] Other Companions report supplications in similar words, among them refuge from the hardship of travel, a sorrowful return and an evil sight in family and property.[^s7.420] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ reported that when he intended a journey he said, "O Allāh, by You I attack, by You I move about, and by You I travel."[^s7.420] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, riding behind him, saw him say *Allāhu akbar*, the praise and the glorification three times each once mounted, then lean back laughing and say that Allāh turns, laughing, to any rider who does as he had done.[^s7.420]
+Ibn ʿUmar said that once he had settled on his camel to set out, he praised and glorified Allāh, said *Allāhu akbar* three times, and then said: "Glory be to Him who has subjected this to us, when we were not able to master it, and to our Lord we shall return." He asked for righteousness, piety and pleasing deeds on the journey, for it to be made easy and the distance folded up, and said, "O Allāh, You are the companion on the journey and the guardian of the family and property."[^s7.419] Other reports give supplications in similar words, among them refuge from the hardship of travel, a sorrowful return and an evil sight in family and property.[^s7.420] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ reported that when he intended a journey he said, "O Allāh, by You I attack, by You I move about, and by You I travel."[^s7.420] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, riding behind him, saw him, once mounted, say *Allāhu akbar*, the praise and the glorification three times each and *lā ilāha illā Allāh* once, then lean back laughing and say that Allāh turns, laughing, to any rider who does as he had done.[^s7.420]
 
 He and his armies said *Allāhu akbar* when they climbed the passes.[^s7.419] On going up a rise he said, "O Allāh, Yours is the eminence above every eminence, and Yours is the praise in every state."[^s7.421] When night overtook him he addressed the earth, "my Lord and your Lord is Allāh", and sought refuge from its evil and from lions, serpents and scorpions.[^s7.422] In the last part of the night he praised Allāh for His favour, asked Him to be their companion and sought refuge from the Fire.[^s7.423]
 
-On sighting a town he meant to enter, he asked Allāh to bless them in it, provide them with its produce and make them and its righteous people beloved to each other.[^s7.422] As he came within sight of [[Khaybar]] he called on the Lord of the heavens, the earths, the devils and the winds, asking for the good of the town and refuge from its evil.[^s7.422]
+On sighting a town he meant to enter, he asked Allāh to bless them in it, provide them with its produce, make them beloved to its people and make the righteous of its people beloved to them.[^s7.422] As he came within sight of [[Khaybar]] he called on the Lord of the heavens, the earths, the devils and the winds, asking for the good of the town and refuge from its evil.[^s7.422]
 
 ## On the march
 
 [[Usāmah b. Zayd]] ﵄ described his pace at the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]]: a brisk one (*al-ʿanaq*), and on reaching open ground a faster one (*al-naṣṣ*), which drives the mount to its utmost.[^s7.421] [[Jābir b. ʿAbdillāh|Jābir]] ﵁ said that he would fall back on the march, urge on the weak, take such a one up behind him and pray for them.[^s7.421] [[Abū Saʿīd al-Khudrī]] ﵁ said that on one journey, when a man came turning his camel right and left, the Prophet ﷺ said, "Whoever has a mount to spare, let him give it to one who has none, and whoever has provisions to spare, let him give them to one who has none", and went on naming kinds of property until they thought none of them had a right to any surplus.[^s7.421]
 
-After the dawn prayer on a journey he would walk.[^s7.421] ʿUqbah was once leading his mount through a mountain pass and was told to ride; he hesitated out of respect, then, fearing to disobey, rode a little while the Prophet ﷺ walked.[^s7.421]
+Anas ﵁ said that on one of the Prophet's ﷺ journeys a black youth called Anjashah, who had a fine voice, was singing to the camels, and the Prophet ﷺ told him, "Gently, Anjashah! Do not break the glass vessels", meaning the women.[^musl2323]
+
+After the dawn prayer on a journey he would walk.[^s7.421] ʿUqbah was once leading the Prophet's ﷺ mount through a mountain pass and was told to ride; he hesitated out of respect, then, fearing to disobey, rode a little while the Prophet ﷺ walked.[^s7.421]
 
 ## Riding companions
 
@@ -49,7 +53,7 @@ Returning from journeys he was met by the children of his household. [[ʿAbdull�
 
 [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ rode behind him on the way into [[al-Madīnah al-Munawwarah|Madīnah]],[^s7.376] and Usāmah on the day of the [[Fatḥ Makkah|Conquest of Makkah]]; Usāmah also rode behind him on a donkey when he went to visit [[ʿUbādah b. al-Ṣāmit]], who was ill.[^s7.377] Muʿādh, riding behind him on the donkey ʿUfayr with only the back of the saddle between them, was taught that Allāh's right over His servants is that they worship Him and associate nothing with Him, and their right over Him is that He not punish them. Muʿādh asked to spread the good news, was told not to lest people rely on it, and reported it only at his death, to avoid sin.[^s7.377][^s7.378] [[al-Faḍl b. al-ʿAbbās|Al-Faḍl]] ﵁ was behind him at the Farewell Pilgrimage when a woman of Khathʿam came to him.[^s7.378] When a camel stumbled and a man behind him cursed the devil, he forbade it, saying that the devil then swells to the size of a house and boasts, but shrinks to the size of a fly at the name of Allāh.[^s7.377]
 
-He once offered [[Abū Hurayrah]] ﵁ a ride on an unsaddled donkey to [[Qubāʾ]]; Abū Hurayrah, trying to mount, caught hold of him and both fell, and after a second fall declined, so as not to throw him a third time.[^s7.378][^s7.379] Visiting [[Saʿd b. ʿUbādah]] ﵁, he had Saʿd's son ride in front of him, saying that the boy had more right to the front of his own donkey; Saʿd then gave him the donkey, and he told him to seat the boy behind.[^s7.381] A woman of [[Banū Ghifār]] rode on the bag of his saddle and found she had had her first menstruation; he gently told her to wash the bag with salted water and return to her mount, and after Khaybar gave her a share of the spoils.[^s7.382] On the return from Khaybar [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ rode behind him. It is reported that when his she-camel stumbled, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] leapt down to him and was told, "See to the woman."[^s7.381]
+He once offered [[Abū Hurayrah]] ﵁ a ride on an unsaddled donkey to [[Qubāʾ]]; Abū Hurayrah, trying to mount, caught hold of him and both fell, and after a second fall declined, so as not to throw him a third time.[^s7.378][^s7.379] Visiting [[Saʿd b. ʿUbādah]] ﵁, he had Saʿd's son ride in front of him, saying that the boy had more right to the front of his own donkey; Saʿd then gave him the donkey, and he told him to seat the boy behind.[^s7.381] A woman of [[Banū Ghifār]] rode on the bag of his saddle and found she had had her first menstruation; he told her to wash the bag with salted water and return to her mount, and when he conquered Khaybar he gave her something from the spoils.[^s7.382] It is reported that on the return from Khaybar [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ rode behind him, and that when his she-camel stumbled, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] leapt down to him and was told, "See to the woman."[^s7.381]
 
 ## Halting and sleeping
 
@@ -105,6 +109,8 @@ He welcomed others home. ʿĀʾishah said that when [[Zayd b. Ḥārithah]] ﵁ 
 [^bukh1089]: *Ṣaḥīḥ al-Bukhārī*, no. 1089.
 [^bukh1111]: *Ṣaḥīḥ al-Bukhārī*, no. 1111.
 [^bukh1656]: *Ṣaḥīḥ al-Bukhārī*, no. 1656.
+[^bukh1804]: *Ṣaḥīḥ al-Bukhārī*, no. 1804.
+[^bukh2593]: *Ṣaḥīḥ al-Bukhārī*, no. 2593.
 [^musl683]: *Ṣaḥīḥ Muslim*, no. 683.
 [^musl691]: *Ṣaḥīḥ Muslim*, no. 691.
 [^musl694]: *Ṣaḥīḥ Muslim*, no. 694.
@@ -112,6 +118,7 @@ He welcomed others home. ʿĀʾishah said that when [[Zayd b. Ḥārithah]] ﵁ 
 [^musl704]: *Ṣaḥīḥ Muslim*, no. 704.
 [^musl705]: *Ṣaḥīḥ Muslim*, no. 705.
 [^musl706]: *Ṣaḥīḥ Muslim*, no. 706.
+[^musl2323]: *Ṣaḥīḥ Muslim*, no. 2323.
 [^s7.375]: *Subul al-Hudā*, 7:375.
 [^s7.376]: *Subul al-Hudā*, 7:376.
 [^s7.377]: *Subul al-Hudā*, 7:377.
