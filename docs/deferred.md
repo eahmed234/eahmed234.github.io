@@ -4417,3 +4417,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ḥuwayṭib b. ʿAbd al-ʿUzzā
 - 2026-12-25 · ledger · I2.124.08 — the chain has «عن المسعودي، عن عمر», which looks like a misprint; reading taken: kept as printed, and a note should not name this link
 - 2026-12-25 · ledger · I2.125.06 — «فقتلها» after Abū Dharr's instruction looks like a misprint; reading taken: not rendered, so the note does not say from it that he repeated the greeting in those words
+- 2026-12-25 · verify · S11.380.38, I2.125.10 — the house he sold to Muʿāwiyah is in al-Madīnah in *Subul* and in Makkah in *al-Iṣābah*, with a different speaker of the remark about five dependants; reading taken: both reports given
