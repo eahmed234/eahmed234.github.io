@@ -54,7 +54,7 @@ When Abū Bakr and Ṭalḥah became Muslims, Nawfal b. Khuwaylid tied them with
 | [[ʿUtbah b. Ghazwān]] ﵁ | Among the next to accept Islam;[^s2.307] he was one of the first foremost ones and emigrated to [[al-Hijrah ilā al-Ḥabashah\|al-Ḥabashah]].[^i4.364] |
 | [[Ḥamzah b. ʿAbd al-Muṭṭalib]], [[Muṣʿab b. ʿUmayr]], [[ʿUbaydah b. al-Ḥārith]] ﵃, and Qudāmah and ʿAbdullāh, brothers of ʿUthmān b. Maẓʿūn | Named among the early Muslims.[^s2.307] |
 | [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ and his wife Asmāʾ bint Salāmah | Named among them;[^s2.309] ʿAyyāsh was one of the first foremost ones and made both hijrahs.[^i4.624] |
-| [[Saʿīd b. Zayd]] ﵁ and his wife Fāṭimah bint al-Khaṭṭāb ﵂, sister of ʿUmar | [[ʿUmar b. al-Khaṭṭāb\|ʿUmar]], before his own Islam, bound Saʿīd, and ʿUmar's sister, for being Muslims.[^s2.308] |
+| [[Saʿīd b. Zayd]] ﵁ and his wife [[Fāṭimah bint al-Khaṭṭāb]] ﵂, sister of ʿUmar | [[ʿUmar b. al-Khaṭṭāb\|ʿUmar]], before his own Islam, bound Saʿīd, and ʿUmar's sister, for being Muslims.[^s2.308] |
 | [[Asmāʾ bint Abī Bakr]] and [[ʿĀʾishah bint Abī Bakr\|ʿĀʾishah]] ﵄ | Named by Ibn Isḥāq; the naming of ʿĀʾishah is disputed (below).[^s2.308] |
 | [[Khabbāb b. al-Aratt]] ﵁, ʿUmayr b. Abī Waqqāṣ, [[ʿAbdullāh b. Masʿūd]] and Masʿūd b. Rabīʿah | Named among them; Khabbāb was an ally of [[Banū Zuhrah]].[^s2.308] |
 | Salīṭ b. ʿAmr, [[Khunays b. Ḥudhāfah]], ʿĀmir b. Rabīʿah, and ʿAbdullāh b. Qays b. al-Ḥārith of [[Banū Sahm]] | Named among them.[^s2.309] |

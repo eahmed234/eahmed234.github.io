@@ -27,7 +27,7 @@ Banū Ḥanīfah were descendants of Ḥanīfah b. Lujaym b. Ṣaʿb, of the lin
 
 ## Before the Hijrah
 
-Banū Ḥanīfah were among the tribes to which the Prophet ﷺ offered himself, along with Kindah, Kalb and Banū ʿĀmir b. Ṣaʿṣaʿah. None of the Arabs gave him an uglier answer than they did.[^s2.452] ʿĀmir b. Salamah al-Ḥanafī, who accepted Islam at the end of the Prophet's ﷺ life, related that the Prophet ﷺ came to them three years at ʿUkāẓ, Majannah and Dhū al-Majāz, asking for their protection so that he could convey his Lord's messages. They neither answered him nor replied well, but were rough with him, and he bore with them.[^s2.453]
+Banū Ḥanīfah were among the tribes to which the Prophet ﷺ offered himself, along with Kindah, Kalb and Banū ʿĀmir b. Ṣaʿṣaʿah. None of the Arabs gave him an uglier answer than they did.[^s2.452] ʿĀmir b. Salamah al-Ḥanafī, who accepted Islam at the end of the Prophet's ﷺ life, related that the Prophet ﷺ came to them three years at [[ʿUkāẓ]], Majannah and Dhū al-Majāz, asking for their protection so that he could convey his Lord's messages. They neither answered him nor replied well, but were rough with him, and he bore with them.[^s2.453]
 
 ## Thumāmah b. Uthāl
 
@@ -53,7 +53,7 @@ Musaylimah wrote to the Prophet ﷺ claiming half of the affair. The Prophet ﷺ
 
 ## The battle of al-Yamāmah
 
-After the Prophet's ﷺ death, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent [[Khālid b. al-Walīd]] ﵁ to fight Banū Ḥanīfah at al-Yamāmah. [[ʿIkrimah b. Abī Jahl]] ﵁ and [[Shuraḥbīl b. Ḥasanah]] ﵁, sent earlier against Musaylimah, had been unable to withstand them.[^b9.465] Musaylimah camped at ʿAqrabāʾ. One of the two commanders of his wings was al-Rajjāl b. ʿUnfuwah, who had testified that he heard the Prophet ﷺ say Musaylimah had been made his partner.[^b9.466] Thumāmah held firm to Islam during the apostasy; with those of his people who obeyed him, he joined al-ʿAlāʾ al-Ḥaḍramī and fought the apostates of al-Baḥrayn. He also spoke verses condemning Banū Ḥanīfah.[^i1.526]
+After the Prophet's ﷺ death, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent [[Khālid b. al-Walīd]] ﵁ to fight Banū Ḥanīfah at al-Yamāmah. [[ʿIkrimah b. Abī Jahl]] ﵁ and [[Shuraḥbīl b. Ḥasanah]] ﵁, sent earlier against Musaylimah, had been unable to withstand them.[^b9.465] Musaylimah camped at ʿAqrabāʾ. One of the two commanders of his wings was al-Rajjāl b. ʿUnfuwah, who had testified that he heard the Prophet ﷺ say Musaylimah had been made his partner.[^b9.466] Thumāmah held firm to Islam during the apostasy; with those of his people who obeyed him, he joined al-ʿAlāʾ al-Ḥaḍramī and fought the apostates of [[al-Baḥrayn]]. He also spoke verses condemning Banū Ḥanīfah.[^i1.526]
 
 The Muslims drove Banū Ḥanīfah into a walled garden, the Garden of Death,[^b9.469] and broke into it. There [[Waḥshī b. Ḥarb]] ﵁ struck Musaylimah with his javelin, [[Abū Dujānah]] ﵁ struck him with the sword, and he fell. The dead of the enemy in the garden and on the field were about ten thousand fighters, or, as it is also said, twenty-one thousand. The Muslims lost six hundred, or, as it is also said, five hundred.[^b9.470]
 

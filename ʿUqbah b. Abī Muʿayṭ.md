@@ -37,7 +37,7 @@ Abū Muʿayṭ, his father, was Abān b. Abī ʿAmr Dhakwān b. Umayyah b. ʿAbd
 
 ### The mission to the rabbis
 
-When [[al-Naḍr b. al-Ḥārith]] told Quraysh that they faced a grave matter in Muḥammad ﷺ, they sent him with ʿUqbah to the rabbis of the Jews of Madīnah to ask about him. The rabbis told them to question him about some youths of the first age, a man who had travelled to the easts and wests of the earth, and the spirit. The two returned to [[Makkah al-Mukarramah|Makkah]], and the questions were put to the Prophet ﷺ, who said that he would answer the next day, without saying "if Allāh wills".[^s2.345][^s2.346] Revelation was then delayed, for fifteen nights according to [[Ibn Isḥāq]] and three days according to al-Zuhrī and [[Mūsā b. ʿUqbah]], until [[Jibrīl]] ﵇ brought Sūrat al-Kahf with the answers.[^s2.346]
+When [[al-Naḍr b. al-Ḥārith]] told Quraysh that they faced a grave matter in Muḥammad ﷺ, they sent him with ʿUqbah to the rabbis of the Jews of Madīnah to ask about him. The rabbis told them to question him about some youths of the first age, a man who had travelled to the easts and wests of the earth, and the spirit. The two returned to [[Makkah al-Mukarramah|Makkah]], and the questions were put to the Prophet ﷺ, who said that he would answer the next day, without saying "if Allāh wills".[^s2.345][^s2.346] Revelation was then delayed, for fifteen nights according to [[Ibn Isḥāq]] and three days according to al-Zuhrī and [[Mūsā b. ʿUqbah]], until [[Jibrīl]] ﵇ brought [[Sūrat al-Kahf]] with the answers.[^s2.346]
 
 ### A neighbour of the Prophet ﷺ
 

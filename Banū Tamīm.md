@@ -52,7 +52,7 @@ A mounted party of Banū Tamīm that came to the Prophet ﷺ was also the occasi
 
 When a party of Banū Tamīm came to him, the Prophet ﷺ said, "Accept the glad tidings, Banū Tamīm." They answered, "You have given us glad tidings, so give to us," and that was seen in his face. A party from Yemen then came, and he offered them the glad tidings that Banū Tamīm had not accepted.[^bukh4365]
 
-He also said that the tribes of Juhaynah, Muzaynah, Aslam and Ghifār were better than Banū Tamīm, [[Banū Asad]], Banū ʿAbdullāh b. Ghaṭafān and Banū ʿĀmir b. Ṣaʿṣaʿah.[^bukh3515]
+He also said that the tribes of [[Juhaynah]], [[Muzaynah]], Aslam and Ghifār were better than Banū Tamīm, [[Banū Asad]], Banū ʿAbdullāh b. Ghaṭafān and Banū ʿĀmir b. Ṣaʿṣaʿah.[^bukh3515]
 
 [[Abū Hurayrah]] ﵁ said that he had not ceased to love Banū Tamīm after three things he had heard from the Prophet ﷺ. They were the fiercest of his community against the Dajjāl. He told [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ to free a captive woman of theirs, as she was of the children of Ismāʿīl. And when their *ṣadaqāt* arrived, he called them the *ṣadaqāt* of "a people", or "of my people";[^bukh4366] in another report, "of our people".[^musl2525] Asked about the men who, in the words of the Qurʾān, called him from behind the chambers, he said that they were the rough ones of Banū Tamīm, and that were they not among the fiercest of people in fighting the Dajjāl, he would have prayed to Allāh to destroy them.[^s6.291]
 

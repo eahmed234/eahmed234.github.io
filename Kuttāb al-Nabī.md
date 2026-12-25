@@ -44,14 +44,14 @@ Records were kept too. Al-Zubayr and Jahm b. Saʿd wrote down the property of th
 | Scribe | What is recorded of him as a scribe |
 | --- | --- |
 | Abān b. Saʿīd b. al-ʿĀṣ | Named as a scribe; he accepted Islam after al-Ḥudaybiyah, on the sound view, and died in the year 13.[^s11.375] |
-| Ubayy b. Kaʿb | Wrote for Junādah al-Azdī, and to al-Mundhir b. Sāwā and al-ʿAlāʾ b. al-Ḥaḍramī.[^s11.376] |
+| Ubayy b. Kaʿb | Wrote for Junādah al-Azdī, and to al-Mundhir b. Sāwā and [[al-ʿAlāʾ b. al-Ḥaḍramī]].[^s11.376] |
 | [[al-Arqam b. Abī al-Arqam]] | Wrote grants for ʿAbd Yaghūth b. Waʿlah, ʿĀṣim b. al-Ḥārith and al-Ajabb of [[Banū Sulaym]].[^s11.377] |
 | [[Buraydah b. al-Ḥuṣayb]] | Wrote on the Prophet's ﷺ behalf the grant of land to Mujjāʿah b. Murārah.[^s11.379] |
 | [[Thābit b. Qays]] | Wrote the document on the *ṣadaqah* for Thumālah and al-Ḥuddān.[^s11.378] |
 | Juhaym b. al-Ṣalt | Wrote the grant to Yazīd b. al-Ṭufayl al-Ḥārithī.[^s11.378] |
 | Jahm b. Saʿd | Wrote down the property of the *ṣadaqah*.[^s11.379] |
 | Ḥanẓalah b. al-Rabīʿ | Was known as "the scribe".[^s11.379] |
-| Ḥuwayṭib b. ʿAbd al-ʿUzzā | Named among the scribes by Ibn Miskawayh.[^s11.380] |
+| [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]] | Named among the scribes by Ibn Miskawayh.[^s11.380] |
 | al-Ḥuṣayn b. Numayr | Wrote debts and dealings.[^s11.380] |
 | Ḥāṭib b. ʿAmr | Named among the scribes by Ibn Miskawayh.[^s11.381] |
 | Ḥudhayfah b. al-Yamān | Wrote the estimate of the date crop.[^s11.381] |
@@ -67,15 +67,15 @@ Records were kept too. Al-Zubayr and Jahm b. Saʿd wrote down the property of th
 | [[ʿAbdullāh b. ʿAbdillāh b. Ubayy]] | Named among the scribes by Ibn ʿAbd al-Barr.[^s11.386] |
 | [[ʿAbdullāh b. Rawāḥah]] | Counted among the scribes.[^s11.386] |
 | ʿAbdullāh b. Zayd | Wrote the document for those of Ḥadas of Lakhm who accepted Islam.[^s11.387] |
-| ʿAbdullāh b. Saʿd b. Abī Sarḥ | Wrote down the revelation before his apostasy.[^s11.387] |
+| [[ʿAbdullāh b. Saʿd b. Abī Sarḥ]] | Wrote down the revelation before his apostasy.[^s11.387] |
 | ʿAbdullāh b. Asad | Counted among the scribes.[^s11.388] |
 | al-ʿAlāʾ b. al-Ḥaḍramī | Wrote and witnessed the document for Aslam of Khuzāʿah.[^s11.388] |
-| al-ʿAlāʾ b. ʿUqbah | Wrote and witnessed the grant to al-ʿAbbās b. Mirdās.[^s11.389] |
+| al-ʿAlāʾ b. ʿUqbah | Wrote and witnessed the grant to [[al-ʿAbbās b. Mirdās]].[^s11.389] |
 | ʿAbd al-ʿUzzā b. Khaṭal | Wrote for him before his apostasy.[^s11.389] |
 | [[Muḥammad b. Maslamah]] | Wrote the document for Mahrī b. al-Abyaḍ and the believers of Mahrah.[^s11.389] |
 | Muʿāwiyah b. Abī Sufyān | Wrote for [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]], and to the chiefs of Ḥaḍramawt.[^s11.391] |
 | Muʿayqīb b. Abī Fāṭimah al-Dawsī | Was in charge of the Prophet's ﷺ ring;[^s11.392] ʿUmar b. Shabbah named him in his book on the scribes.[^s11.393] |
-| al-Mughīrah b. Shuʿbah | Wrote the guarantee for the bishops of Najrān and a number of tribal documents.[^s11.393] |
+| al-Mughīrah b. Shuʿbah | Wrote the guarantee for the bishops of [[Najrān]] and a number of tribal documents.[^s11.393] |
 | A man of [[Banū al-Najjār]] | Wrote for him, then apostatised.[^s11.394] |
 
 ## Scribes who turned away

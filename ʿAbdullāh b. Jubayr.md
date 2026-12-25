@@ -38,7 +38,7 @@ He was ʿAbdullāh b. Jubayr b. al-Nuʿmān b. Umayyah b. Imriʾ al-Qays, who is
 
 He was among those present at [[Bayʿat al-ʿAqabah al-Thāniyah|the pledge of al-ʿAqabah]].[^s3.218][^i4.31] In the [[al-Muʾākhāh|brotherhood]], the Prophet ﷺ paired him with al-Ḥuṣayn b. al-Ḥārith, the brother of [[ʿUbaydah b. al-Ḥārith|ʿUbaydah]] ﵁.[^s3.366]
 
-He fought at Badr.[^i4.31] According to [[Ibn Isḥāq]], it was he who captured Abū al-ʿĀṣ b. al-Rabīʿ that day; [[al-Wāqidī]] names Khirāsh b. al-Ṣimmah as the captor.[^i7.208]
+He fought at Badr.[^i4.31] According to [[Ibn Isḥāq]], it was he who captured [[Abū al-ʿĀṣ b. al-Rabīʿ]] that day; [[al-Wāqidī]] names Khirāsh b. al-Ṣimmah as the captor.[^i7.208]
 
 ## Uḥud
 

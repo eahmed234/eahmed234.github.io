@@ -36,7 +36,7 @@ According to another report Abū Bakr stopped a hole with his feet. In another, 
 
 ## Three nights
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that the two hid in the cave for three nights. Her brother ʿAbdullāh b. Abī Bakr, a sharp and quick young man, spent the nights with them. He left before daybreak and was among Quraysh in the morning as though he had slept in Makkah, and when darkness fell he brought them news of whatever was being plotted against them.[^bukh3905] [[ʿĀmir b. Fuhayrah]], Abū Bakr's freedman, pastured a milch flock nearby and brought it to them after an hour of the night had passed, so that they had fresh milk and milk warmed with heated stones. He called the flock away in the darkness before dawn, and did this on each of the three nights.[^bukh3905] None of the other herdsmen noticed him.[^bukh4093] [[Asmāʾ bint Abī Bakr]] ﵂ used to bring them suitable food in the evening.[^s3.243]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that the two hid in the cave for three nights. Her brother [[ʿAbdullāh b. Abī Bakr]], a sharp and quick young man, spent the nights with them. He left before daybreak and was among Quraysh in the morning as though he had slept in Makkah, and when darkness fell he brought them news of whatever was being plotted against them.[^bukh3905] [[ʿĀmir b. Fuhayrah]], Abū Bakr's freedman, pastured a milch flock nearby and brought it to them after an hour of the night had passed, so that they had fresh milk and milk warmed with heated stones. He called the flock away in the darkness before dawn, and did this on each of the three nights.[^bukh3905] None of the other herdsmen noticed him.[^bukh4093] [[Asmāʾ bint Abī Bakr]] ﵂ used to bring them suitable food in the evening.[^s3.243]
 
 ## The search
 

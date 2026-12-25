@@ -71,7 +71,17 @@
   "Banū ʿAdī b. Kaʿb": "Banū ʿAdī",
   "Ibn al-Zubayr": "ʿAbdullāh b. al-Zubayr",
   "People of the Ṣuffah": "Ahl al-Ṣuffah",
-  "Ṣuffah": "Ahl al-Ṣuffah"
+  "Ṣuffah": "Ahl al-Ṣuffah",
+  "Fazārah": "Banū Fazārah",
+  "ʿAbbās b. Mirdās": "al-ʿAbbās b. Mirdās",
+  "Zayd al-Khayl": "Zayd al-Khayr",
+  "Buʿāth": "Yawm Buʿāth",
+  "al-Qaṣwāʾ": "Dawābb al-Nabī",
+  "Dhū al-Fiqār": "Silāḥ al-Nabī",
+  "al-Ḥuraqah": "Sariyyat al-Ḥuraqāt",
+  "al-Ḥuraqāt": "Sariyyat al-Ḥuraqāt",
+  "Abū ʿĀmir al-Fāsiq": "Abū ʿĀmir al-Rāhib",
+  "Labīd b. al-Aʿṣam": "Siḥr Labīd b. al-Aʿṣam"
  },
  "honorific": {
   "ʿUmar": "ʿUmar b. al-Khaṭṭāb",
@@ -111,6 +121,38 @@
   "ʿUbādah": "ʿUbādah b. al-Ṣāmit"
  },
  "patterns": [
+  [
+   "([Vv]erse of (?:the )?(?:ḥijāb|\\*ḥijāb\\*|screen|veil))(?![\\wʿʾʻ’]|-\\w)",
+   "Nuzūl al-Ḥijāb"
+  ],
+  [
+   "((?:those whose hearts were (?:to be |being )?(?:won|reconciled)(?: over)?|\\*?al-muʾallafah qulūbuhum\\*?))(?![\\wʿʾʻ’]|-\\w)",
+   "al-Muʾallafah Qulūbuhum"
+  ],
+  [
+   "one of (the Ten)(?= (?:promised|to whom|given)|[,.;])",
+   "al-ʿAsharah al-Mubashsharah"
+  ],
+  [
+   "((?:[Cc]ave|[Mm]ount(?:ain)?) (?:of|on|in) (?:Mount )?Thawr)(?![\\wʿʾʻ’]|-\\w)",
+   "Ghār Thawr"
+  ],
+  [
+   "(?<![\\wʿʾʻ’-])(Mothers of the Believers)(?![\\wʿʾʻ’]|-\\w)",
+   "Azwāj al-Nabī"
+  ],
+  [
+   "(\\*?[Tt]ayammum\\*?)(?![\\wʿʾʻ’]|-\\w)",
+   "Nuzūl Āyat al-Tayammum"
+  ],
+  [
+   "(?<![\\wʿʾʻ’-])([Pp]rayer of [Ff]ear)(?![\\wʿʾʻ’]|-\\w)",
+   "Ṣalāt al-Khawf"
+  ],
+  [
+   "(?<![\\wʿʾʻ’-])([Tt]he Black Stone|Black Stone)(?![\\wʿʾʻ’]|-\\w)",
+   "al-Ḥajar al-Aswad"
+  ],
   [
    "\\bAt (Badr)(?![\\wʿʾ-])",
    "Ghazwat Badr al-Kubrā"
@@ -477,10 +519,12 @@
   ],
   "Mawlid al-Nabī": [
    "Banū Asad",
-   "al-Najāshī"
+   "al-Najāshī",
+   "Kisrā"
   ],
   "Bayʿat al-ʿAqabah al-Thāniyah": [
-   "Abū Dharr"
+   "Abū Dharr",
+   "ʿAbdullāh b. Abī Bakr"
   ],
   "Abū Dharr al-Ghifārī": [
    "or ʿArafah",
@@ -490,7 +534,8 @@
    "Abū Qays b. al-Aslat"
   ],
   "Ghazwat Khaybar": [
-   "households of Aws"
+   "households of Aws",
+   "ʿAbdullāh b. Abī Umayyah"
   ],
   "Khaybar": [
    "Banū ʿAdī",
@@ -542,7 +587,8 @@
    "Banū Saʿd"
   ],
   "Surāqah b. Mālik b. Juʿshum": [
-   "Abū Sufyān"
+   "Abū Sufyān",
+   "Kisrā"
   ],
   "ʿAmr b. al-Jamūḥ": [
    "Sulaym"
@@ -795,6 +841,30 @@
   ],
   "ʿUkāẓ": [
    "delegation"
+  ],
+  "Saʿd b. Abī Waqqāṣ": [
+   "Kisrā"
+  ],
+  "Muʿāwiyah b. Abī Sufyān": [
+   "Kisrā"
+  ],
+  "al-Mughīrah b. Shuʿbah": [
+   "Kisrā"
+  ],
+  "Ṣuhayb b. Sinān": [
+   "Kisrā"
+  ],
+  "ʿAbdullāh b. Ubayy b. Salūl": [
+   "ʿAbdullāh b. Abī Bakr"
+  ],
+  "Abū Lubābah b. ʿAbd al-Mundhir": [
+   "ʿAbdullāh b. Abī Bakr"
+  ],
+  "Sariyyat Dhāt Aṭlāḥ": [
+   "ʿAbdullāh b. Abī Bakr"
+  ],
+  "Wafd Ḥimyar": [
+   "Fazārah"
   ]
  }
 }

@@ -54,7 +54,7 @@ Hāshim b. [[ʿAbd Manāf b. Quṣayy|ʿAbd Manāf]] b. Quṣayy b. Kilāb was t
 
 After his father's death Hāshim took charge of the *siqāyah* (supplying water) and the *rifādah* (provisioning the pilgrims), which had been ʿAbd Manāf's.[^s1.271] He was a wealthy man. On the first day of Dhū al-Ḥijjah he would stand with his back against the Kaʿbah, facing its door, and tell Quraysh that they were the neighbours of the House of Allāh and should honour its visitors, who came dishevelled and dusty from every land with their provisions spent. He told them that he was setting aside lawful wealth of his own for this, and asked that whoever contributed give only what was lawfully got, neither taken by wrong or force nor involving the severing of kinship.[^s1.270]
 
-All Banū Kaʿb b. Luʾayy exerted themselves in this, each household according to its means, and the well-off sometimes sent a hundred Heraclian *mithqāls*, which were brought to Hāshim and placed in his house, Dār al-Nadwah. He himself gave much wealth every year. He had leather troughs set up at the site of [[Zamzam]], before it was dug, and filled from the wells of Makkah for the pilgrims to drink. He began feeding them a day before the day of *tarwiyah*, and fed them at Makkah, [[Minā]], Jamʿ and [[ʿArafāt|ʿArafah]] with *tharīd* of bread and meat, bread and clarified butter, *sawīq* (parched meal) and dates, and had water carried for them until they dispersed to their lands.[^s1.270]
+All Banū Kaʿb b. Luʾayy exerted themselves in this, each household according to its means, and the well-off sometimes sent a hundred Heraclian *mithqāls*, which were brought to Hāshim and placed in his house, [[Dār al-Nadwah]]. He himself gave much wealth every year. He had leather troughs set up at the site of [[Zamzam]], before it was dug, and filled from the wells of Makkah for the pilgrims to drink. He began feeding them a day before the day of *tarwiyah*, and fed them at Makkah, [[Minā]], Jamʿ and [[ʿArafāt|ʿArafah]] with *tharīd* of bread and meat, bread and clarified butter, *sawīq* (parched meal) and dates, and had water carried for them until they dispersed to their lands.[^s1.270]
 
 ## The journeys and the *īlāf*
 
@@ -70,7 +70,7 @@ Before Islam, when the wealth of a household of Quraysh perished, its members wo
 
 ## The contest with Umayyah
 
-Umayyah b. ʿAbd Shams b. ʿAbd Manāf envied Hāshim his office and spoke against him. A wealthy man, Umayyah tried to feed Quraysh as Hāshim did but could not, and some of Quraysh gloated over his failure. Angered, he challenged Hāshim to a contest of honour, the stake being fifty black-eyed she-camels to be slaughtered at Makkah and exile for ten years. The judge was a soothsayer of [[Banū Khuzāʿah|Khuzāʿah]] who lived at ʿUsfān, the grandfather of ʿAmr b. al-Ḥumayq. Swearing by the moon, the shining star and the rain cloud, he declared that Hāshim had outstripped Umayyah in glorious deeds. Hāshim took the camels, slaughtered them and fed those present, and Umayyah went to al-Shām for ten years. This was the first enmity between Banū Hāshim and Banū Umayyah.[^s1.271] In verses on a quarrel between ʿAbd al-Muṭṭalib and Ḥarb b. Umayyah, Hāshim's grandson al-Arqam b. Naḍlah recalled that Hāshim had brought Umayyah low.[^s1.264]
+Umayyah b. ʿAbd Shams b. ʿAbd Manāf envied Hāshim his office and spoke against him. A wealthy man, Umayyah tried to feed Quraysh as Hāshim did but could not, and some of Quraysh gloated over his failure. Angered, he challenged Hāshim to a contest of honour, the stake being fifty black-eyed she-camels to be slaughtered at Makkah and exile for ten years. The judge was a soothsayer of [[Banū Khuzāʿah|Khuzāʿah]] who lived at [[ʿUsfān]], the grandfather of ʿAmr b. al-Ḥumayq. Swearing by the moon, the shining star and the rain cloud, he declared that Hāshim had outstripped Umayyah in glorious deeds. Hāshim took the camels, slaughtered them and fed those present, and Umayyah went to al-Shām for ten years. This was the first enmity between Banū Hāshim and Banū Umayyah.[^s1.271] In verses on a quarrel between ʿAbd al-Muṭṭalib and Ḥarb b. Umayyah, Hāshim's grandson al-Arqam b. Naḍlah recalled that Hāshim had brought Umayyah low.[^s1.264]
 
 ## Marriage to Salmā
 
@@ -78,7 +78,7 @@ Hāshim came to [[al-Madīnah al-Munawwarah|Madīnah]] as a trader and lodged wi
 
 ## Family
 
-His children were Naḍlah, from whom he took his kunyah; ʿAbd al-Muṭṭalib, through whom his line continued; Asad, father of Fāṭimah bint Asad, the mother of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵄; Abū Ṣayfī; al-Shifāʾ; Khaldah; Ruqayyah; and Ḥabībah.[^s1.270]
+His children were Naḍlah, from whom he took his kunyah; ʿAbd al-Muṭṭalib, through whom his line continued; Asad, father of [[Fāṭimah bint Asad]], the mother of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵄; Abū Ṣayfī; al-Shifāʾ; Khaldah; Ruqayyah; and Ḥabībah.[^s1.270]
 
 His brothers and sisters included al-Muṭṭalib, ʿAbd Shams, Tumāḍir and Qilābah, whose mother was ʿĀtikah bint Murrah of [[Banū Sulaym|Sulaym]]. Nawfal, Abū ʿAmr (ʿUbayd) and Umaymah were born of Wāfidah bint Abī ʿAdī of Banū Māzin b. Ṣaʿṣaʿah, and there was also a sister, Rayṭah. It is said that Hāshim and ʿAbd Shams were twins, Hāshim born first, with a finger of one stuck to the forehead of the other; blood flowed when it was drawn away, and it was said that there would be blood between them.[^s1.271]
 

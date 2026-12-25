@@ -65,13 +65,13 @@ Among the Jumaḥī prisoners of Badr was Wahb b. ʿUmayr b. Wahb.[^s4.72] His f
 
 Another man of the clan, Abū ʿAzzah al-Jumaḥī, was released as a favour after Badr on condition that he would back no one against the Prophet ﷺ.[^s4.72] Yet Quraysh sent him among those who called the Arabs out to war before Uḥud.[^s4.182] He was seized again on the expedition of [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] and asked to be excused. The Prophet ﷺ refused to let him boast in Makkah that he had deceived Muḥammad twice, and had [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ behead him.[^s4.311][^s4.312]
 
-After [[Sariyyat al-Rajīʿ|al-Rajīʿ]], Ṣafwān bought the captive Zayd b. al-Dathinnah to kill him in retaliation for his father, and held him with some people of Banū Jumaḥ, or, it is said, with his slave Nisṭās. When the sacred months had passed, he sent Zayd with Nisṭās to al-Tanʿīm, where Nisṭās killed him.[^s6.42]
+After [[Sariyyat al-Rajīʿ|al-Rajīʿ]], Ṣafwān bought the captive Zayd b. al-Dathinnah to kill him in retaliation for his father, and held him with some people of Banū Jumaḥ, or, it is said, with his slave Nisṭās. When the sacred months had passed, he sent Zayd with Nisṭās to [[al-Tanʿīm]], where Nisṭās killed him.[^s6.42]
 
 ## The Conquest of Makkah and after
 
 At the [[Fatḥ Makkah|Conquest of Makkah]] Ṣafwān was among those at al-Khandamah who barred [[Khālid b. al-Walīd]]'s way and shot at him; Khālid fought them.[^s5.228] Bilāl's [[al-Adhān|call to prayer]] from the roof of the Kaʿbah drew from al-Ḥakam b. Abī al-ʿĀṣ the complaint that it was a grave matter for the slave of Banū Jumaḥ to shout there.[^s5.249]
 
-Ṣafwān fled towards Juddah to sail to Yemen. ʿUmayr b. Wahb, calling him the chief of his people, asked the Prophet ﷺ to grant him safety, and brought him back.[^s5.253][^s5.254] The Prophet ﷺ allowed him four months in which to move freely.[^s5.254] Still a polytheist, Ṣafwān lent the Prophet ﷺ coats of mail and weapons for [[Ghazwat Ḥunayn|Ḥunayn]] as a guaranteed loan.[^s5.312] After the battle the Prophet ﷺ gave him a ravine full of camels and sheep, and Ṣafwān accepted Islam on the spot.[^s5.254] He remained in Makkah until he died there early in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^b11.151]
+Ṣafwān fled towards Juddah to sail to Yemen. [[ʿUmayr b. Wahb]], calling him the chief of his people, asked the Prophet ﷺ to grant him safety, and brought him back.[^s5.253][^s5.254] The Prophet ﷺ allowed him four months in which to move freely.[^s5.254] Still a polytheist, Ṣafwān lent the Prophet ﷺ coats of mail and weapons for [[Ghazwat Ḥunayn|Ḥunayn]] as a guaranteed loan.[^s5.312] After the battle the Prophet ﷺ gave him a ravine full of camels and sheep, and Ṣafwān accepted Islam on the spot.[^s5.254] He remained in Makkah until he died there early in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^b11.151]
 
 ## References
 

@@ -51,7 +51,7 @@ The Abyssinians then rose against him, saying that he had left their religion. H
 
 ### After Badr
 
-When [[Ghazwat Badr al-Kubrā|Badr]] was won, the king sent for Jaʿfar and his companions, who found him in worn clothes, sitting on the dust. He gave them the news of the victory, which a scout of his had brought, and explained that they found in what was sent down to ʿĪsā that the servants of Allāh should show Him humility when He grants them a favour.[^s4.68] Quraysh sent ʿAmr, this time with ʿAbdullāh b. Abī Rabīʿah, to ask for the Muslims again. When the Prophet ﷺ heard of their setting out, he sent [[ʿAmr b. Umayyah al-Ḍamrī]] to the Negus to commend the Muslims to him, and the king sent the envoys of Quraysh back disappointed.[^s4.73]
+When [[Ghazwat Badr al-Kubrā|Badr]] was won, the king sent for Jaʿfar and his companions, who found him in worn clothes, sitting on the dust. He gave them the news of the victory, which a scout of his had brought, and explained that they found in what was sent down to ʿĪsā that the servants of Allāh should show Him humility when He grants them a favour.[^s4.68] Quraysh sent ʿAmr, this time with [[ʿAbdullāh b. Abī Rabīʿah]], to ask for the Muslims again. When the Prophet ﷺ heard of their setting out, he sent [[ʿAmr b. Umayyah al-Ḍamrī]] to the Negus to commend the Muslims to him, and the king sent the envoys of Quraysh back disappointed.[^s4.73]
 
 ## Islam and correspondence with the Prophet ﷺ
 
@@ -81,7 +81,7 @@ al-Ṭabarī and others date his death to Rajab of 9 AH; it has also been said t
 
 ## Qurʾān
 
-al-Zuhrī reported having always heard from the scholars that the verses of al-Qaṣaṣ (28:52–55), "Those to whom We gave the Book before it", came down about the Negus and his companions. The same is related of the verses of al-Māʾidah (5:82–83), on those who say "We are Christians" as the nearest in affection to the believers, whose eyes overflow with tears when they hear what was sent down to the Messenger. It is also said that the verses of al-Qaṣaṣ came down about some twenty Christians who came to the Prophet ﷺ at [[Makkah al-Mukarramah|Makkah]], when word of him reached them from al-Ḥabashah, and believed in him; it is also said that these men were from Najrān.[^s2.421]
+al-Zuhrī reported having always heard from the scholars that the verses of al-Qaṣaṣ (28:52–55), "Those to whom We gave the Book before it", came down about the Negus and his companions. The same is related of the verses of al-Māʾidah (5:82–83), on those who say "We are Christians" as the nearest in affection to the believers, whose eyes overflow with tears when they hear what was sent down to the Messenger. It is also said that the verses of al-Qaṣaṣ came down about some twenty Christians who came to the Prophet ﷺ at [[Makkah al-Mukarramah|Makkah]], when word of him reached them from al-Ḥabashah, and believed in him; it is also said that these men were from [[Najrān]].[^s2.421]
 
 ## Disputed points
 

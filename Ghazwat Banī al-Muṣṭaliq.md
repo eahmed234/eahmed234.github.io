@@ -34,7 +34,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:344–362)"
 
 *The expedition of al-Muraysīʿ against Banū al-Muṣṭaliq*
 
-The expedition against Banū al-Muṣṭaliq, a branch of [[Banū Khuzāʿah]], is also called the expedition of al-Muraysīʿ, al-Muraysīʿ being a water of Khuzāʿah a day's journey from al-Furʿ.[^s4.344][^s4.355] Their chief, al-Ḥārith b. Abī Ḍirār, had gathered forces to fight [[Muḥammad b. ʻAbdullah|the Messenger of Allāh]] ﷺ, who marched against them in Shaʿbān of 5 or 6 AH.[^s4.344][^s4.355] Banū al-Muṣṭaliq were defeated and taken captive, and the Prophet ﷺ married al-Ḥārith's daughter [[Juwayriyah bint al-Ḥārith|Juwayriyah]] ﵂.[^s4.345][^s4.347] On this campaign [[ʿAbdullāh b. Ubayy b. Salūl]] spoke the words about which [[Sūrat al-Munāfiqūn]] came down.[^s4.348][^s4.354]
+The expedition against [[Banū al-Muṣṭaliq]], a branch of [[Banū Khuzāʿah]], is also called the expedition of al-Muraysīʿ, al-Muraysīʿ being a water of Khuzāʿah a day's journey from al-Furʿ.[^s4.344][^s4.355] Their chief, al-Ḥārith b. Abī Ḍirār, had gathered forces to fight [[Muḥammad b. ʻAbdullah|the Messenger of Allāh]] ﷺ, who marched against them in Shaʿbān of 5 or 6 AH.[^s4.344][^s4.355] Banū al-Muṣṭaliq were defeated and taken captive, and the Prophet ﷺ married al-Ḥārith's daughter [[Juwayriyah bint al-Ḥārith|Juwayriyah]] ﵂.[^s4.345][^s4.347] On this campaign [[ʿAbdullāh b. Ubayy b. Salūl]] spoke the words about which [[Sūrat al-Munāfiqūn]] came down.[^s4.348][^s4.354]
 
 ## Cause
 
@@ -96,11 +96,11 @@ As they neared Madīnah a violent wind rose, and the Prophet ﷺ said that it ha
 
 At Wādī al-ʿAqīq, ʿAbdullāh waited for his father, made his camel kneel and would not let him enter Madīnah until the Messenger of Allāh ﷺ gave leave, so that he should know which of them was the mightier and which the meaner. The Prophet ﷺ, passing as Ibn Ubayy was crying that he was meaner than children and women, told ʿAbdullāh to let his father go.[^s4.352]
 
-On this return the Prophet ﷺ ordered the pasture of al-Naqīʿ reserved for the horses and camels used on campaign, had [[Ḥāṭib b. Abī Baltaʿah]] ﵁ dig a well there, and put Bilāl b. al-Ḥārith al-Muzanī ﵁ in charge of it.[^s4.352][^s4.353] He also raced horses and camels: al-Qaṣwāʾ led the camels and al-Ẓarib the horses.[^s4.353] At al-ʿAqīq [[ʿAbdullāh b. Rawāḥah]] ﵁ went ahead by night to his family and, seeing a tall figure with his wife, drew his sword before learning that it was her hairdresser; the Prophet ﷺ then said, "Do not come upon women by night."[^s4.353][^s4.354] He entered Madīnah victorious after an absence of a month less two nights.[^s4.354]
+On this return the Prophet ﷺ ordered the pasture of al-Naqīʿ reserved for the horses and camels used on campaign, had [[Ḥāṭib b. Abī Baltaʿah]] ﵁ dig a well there, and put Bilāl b. al-Ḥārith al-Muzanī ﵁ in charge of it.[^s4.352][^s4.353] He also raced horses and camels: [[Dawābb al-Nabī|al-Qaṣwāʾ]] led the camels and al-Ẓarib the horses.[^s4.353] At al-ʿAqīq [[ʿAbdullāh b. Rawāḥah]] ﵁ went ahead by night to his family and, seeing a tall figure with his wife, drew his sword before learning that it was her hairdresser; the Prophet ﷺ then said, "Do not come upon women by night."[^s4.353][^s4.354] He entered Madīnah victorious after an absence of a month less two nights.[^s4.354]
 
 ## Other events of the campaign
 
-The affair of the [[Ḥādithat al-Ifk|Slander]] (*al-Ifk*) took place during this expedition, and it is said that the verse of *tayammum* (dry ablution) came down in it.[^s4.357]
+The affair of the [[Ḥādithat al-Ifk|Slander]] (*al-Ifk*) took place during this expedition, and it is said that the verse of *[[Nuzūl Āyat al-Tayammum|tayammum]]* (dry ablution) came down in it.[^s4.357]
 
 ## Disputes of date
 

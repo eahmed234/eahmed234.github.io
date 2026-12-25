@@ -64,7 +64,7 @@ At [[Ghazwat Uḥud|Uḥud]], when the people fell back from the Prophet ﷺ, he
 
 ## After the Prophet ﷺ
 
-When [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ became caliph, he consulted [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who advised sending Anas as he was intelligent and could write,[^i1.278] and Abū Bakr sent him to al-Baḥrayn to collect the *ṣadaqah*, writing for him a document that set out its obligation.[^bukh1454] Both caliphs employed him there and thanked him for it.[^b12.447]
+When [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ became caliph, he consulted [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who advised sending Anas as he was intelligent and could write,[^i1.278] and Abū Bakr sent him to [[al-Baḥrayn]] to collect the *ṣadaqah*, writing for him a document that set out its obligation.[^bukh1454] Both caliphs employed him there and thanked him for it.[^b12.447]
 
 He stayed in Madīnah, then took part in the conquests, then settled in al-Baṣrah,[^i1.276] where he had four houses. During the *fitnah* of Ibn al-Ashʿath, al-Ḥajjāj suspected him of having joined it and given a ruling on it, and had him sealed on the neck as "al-Ḥajjāj's freedman".[^b12.447] Anas complained to ʿAbd al-Malik, who rebuked al-Ḥajjāj in writing, and al-Ḥajjāj, alarmed, made peace with him. Anas visited al-Walīd b. ʿAbd al-Malik during his rule, while al-Walīd was building the mosque of Damascus, it is said in 92 AH.[^b12.448]
 

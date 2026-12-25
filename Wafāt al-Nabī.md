@@ -156,7 +156,7 @@ On Tuesday, when the pledge to Abū Bakr was done, they turned to preparing him 
 
 Only his family were in the room, until [[Aws b. Khawlī]] ﵁, one of the Anṣār who had fought at [[Ghazwat Badr al-Kubrā|Badr]], called to ʿAlī, "I ask you by Allāh for our share in the Messenger of Allāh ﷺ," and ʿAlī let him in. ʿAlī leaned him against his own chest and washed him. Al-ʿAbbās and his sons al-Faḍl and [[Qutham b. al-ʿAbbās|Qutham]] helped to turn him, and Usāmah and his freedman Ṣāliḥ poured the water. "My father and mother be your ransom," said ʿAlī. "How good you are, in life and in death!"[^s12.324] He was washed three times, with water from the well of al-Ghars at [[Qubāʾ]], from which he used to drink.[^s12.323]
 
-He was shrouded in three white cotton sheets of Saḥūl in Yemen, with no shirt or turban among them.[^bukh1264] A Yemeni suit of ʿAbdullāh b. Abī Bakr's had been put on him first and was taken off. ʿAbdullāh meant to keep it for his own shroud, but said, "If Allāh had been pleased with it for His Prophet, He would have shrouded him in it," and gave its price in charity.[^musl941]
+He was shrouded in three white cotton sheets of Saḥūl in Yemen, with no shirt or turban among them.[^bukh1264] A Yemeni suit of [[ʿAbdullāh b. Abī Bakr]]'s had been put on him first and was taken off. ʿAbdullāh meant to keep it for his own shroud, but said, "If Allāh had been pleased with it for His Prophet, He would have shrouded him in it," and gave its price in charity.[^musl941]
 
 ## The prayer over him
 

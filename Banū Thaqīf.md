@@ -56,7 +56,7 @@ He stayed ten days, or, it is said, a month, and spoke to all their nobles, but 
 
 ## Allies of Quraysh at al-Ḥudaybiyah
 
-When [[Quraysh]] went out to Baldaḥ to keep the Prophet ﷺ from Makkah in the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], Thaqīf rallied with them.[^s5.36] [[ʿUrwah b. Masʿūd al-Thaqafī]], who later became Muslim, went to the Prophet ﷺ on behalf of Quraysh.[^s5.43][^s5.44] On his return he told them that he had visited Kisrā, Qayṣar and the Negus and had never seen a king so honoured by his companions as Muḥammad was.[^s5.45] When Quraysh resolved to turn the Muslims back that year, ʿUrwah and his followers left for al-Ṭāʾif.[^s5.45]
+When [[Quraysh]] went out to Baldaḥ to keep the Prophet ﷺ from Makkah in the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], Thaqīf rallied with them.[^s5.36] [[ʿUrwah b. Masʿūd al-Thaqafī]], who later became Muslim, went to the Prophet ﷺ on behalf of Quraysh.[^s5.43][^s5.44] On his return he told them that he had visited [[Kisrā]], Qayṣar and the Negus and had never seen a king so honoured by his companions as Muḥammad was.[^s5.45] When Quraysh resolved to turn the Muslims back that year, ʿUrwah and his followers left for al-Ṭāʾif.[^s5.45]
 
 ## Ḥunayn
 

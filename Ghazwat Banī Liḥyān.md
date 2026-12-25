@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (5:30–32)"
 
 *The march against Banū Liḥyān in the district of ʿUsfān*
 
-Ghazwat Banī Liḥyān was an expedition of the [[Muḥammad b. ʻAbdullah|Prophet Muḥammad b. ʿAbdullāh]] ﷺ against Banū Liḥyān, a clan of [[Banū Hudhayl|Hudhayl b. Mudrikah]], in the district of ʿUsfān. He set out in grief for his companions lost at al-Rajīʿ. Banū Liḥyān fled into the mountains and none of them was caught; he went on to ʿUsfān, so that the people of [[Makkah al-Mukarramah|Makkah]] would see that he had come their way, and returned to [[al-Madīnah al-Munawwarah|Madīnah]].[^s5.30] The month and year are disputed.[^s5.31]
+Ghazwat Banī Liḥyān was an expedition of the [[Muḥammad b. ʻAbdullah|Prophet Muḥammad b. ʿAbdullāh]] ﷺ against [[Banū Liḥyān]], a clan of [[Banū Hudhayl|Hudhayl b. Mudrikah]], in the district of [[ʿUsfān]]. He set out in grief for his companions lost at al-Rajīʿ. Banū Liḥyān fled into the mountains and none of them was caught; he went on to ʿUsfān, so that the people of [[Makkah al-Mukarramah|Makkah]] would see that he had come their way, and returned to [[al-Madīnah al-Munawwarah|Madīnah]].[^s5.30] The month and year are disputed.[^s5.31]
 
 ## Cause
 

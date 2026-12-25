@@ -72,7 +72,7 @@ In the morning ʿAbd al-Muṭṭalib looked out with Abū Masʿūd and saw white
 
 ʿAbd al-Muṭṭalib grew in stature for not having left Makkah. Allāh sent a great flood that carried the Abyssinians' corpses into the sea. The Arabs held Quraysh in high honour, calling them the people of Allāh, for whom He had fought, and composed much poetry on the event.[^s1.222] Some of these verses are given as ʿAbd al-Muṭṭalib's, though al-Zubayr preferred that they were Mughīrah's.[^s1.222]
 
-[[Asmāʾ bint Abī Bakr]] ﵂ related that Zayd b. ʿAmr b. Nufayl and [[Waraqah b. Nawfal]] used to say that they visited al-Najāshī after Abrahah's return from Makkah. The king told them that on the night of the Prophet's ﷺ birth a head and neck had come out of the earth and announced that woe had befallen the people of the elephant and that the Makkan Prophet was born.[^s1.351]
+[[Asmāʾ bint Abī Bakr]] ﵂ related that [[Zayd b. ʿAmr b. Nufayl]] and [[Waraqah b. Nawfal]] used to say that they visited al-Najāshī after Abrahah's return from Makkah. The king told them that on the night of the Prophet's ﷺ birth a head and neck had come out of the earth and announced that woe had befallen the people of the elephant and that the Makkan Prophet was born.[^s1.351]
 
 ## An earlier attempt on the House
 
@@ -86,7 +86,7 @@ The people of the elephant were Christians, People of a Book, whose religion at 
 
 ## In the Prophet's ﷺ words
 
-When [[Fatḥ Makkah|Makkah was conquered]] the Prophet ﷺ stood among the people, praised Allāh and said that Allāh had held the elephant back from Makkah and had given His Messenger and the believers power over it.[^bukh2434] Earlier, at the time of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], his she-camel al-Qaṣwāʾ knelt and the people said that she had balked. He answered that she had not, nor was that her habit, but that the One who held back the elephant had held her back.[^bukh2731]
+When [[Fatḥ Makkah|Makkah was conquered]] the Prophet ﷺ stood among the people, praised Allāh and said that Allāh had held the elephant back from Makkah and had given His Messenger and the believers power over it.[^bukh2434] Earlier, at the time of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], his she-camel [[Dawābb al-Nabī|al-Qaṣwāʾ]] knelt and the people said that she had balked. He answered that she had not, nor was that her habit, but that the One who held back the elephant had held her back.[^bukh2731]
 
 ## Differences in the reports
 

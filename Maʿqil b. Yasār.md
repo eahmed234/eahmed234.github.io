@@ -31,7 +31,7 @@ primary_source: "*al-Iṣābah*, 6:146–147 (no. 8160); *Ṣaḥīḥ al-Bukhā
 
 ## Lineage
 
-He was Maʿqil b. Yasār b. ʿAbdillāh b. Muʿabbar b. Ḥurāq b. Ubayy b. Kaʿb b. ʿAbd Thawr b. Hudmah b. Lāṭim b. ʿUthmān b. ʿAmr al-Muzanī. Muzaynah was the mother of ʿUthmān b. ʿAmr, and his descendants were named after her. His *kunyah* was Abū ʿAlī; it is also said to have been Abū ʿAbdillāh or Abū Yasār.[^i6.146] Al-ʿIjlī said that no Companion other than Maʿqil was known to have had the *kunyah* Abū ʿAlī. It has been objected that Qays b. ʿĀṣim ﵁ had it, and so did Ṭalq b. ʿAlī ﵁.[^i6.147]
+He was Maʿqil b. Yasār b. ʿAbdillāh b. Muʿabbar b. Ḥurāq b. Ubayy b. Kaʿb b. ʿAbd Thawr b. Hudmah b. Lāṭim b. ʿUthmān b. ʿAmr al-Muzanī. [[Muzaynah]] was the mother of ʿUthmān b. ʿAmr, and his descendants were named after her. His *kunyah* was Abū ʿAlī; it is also said to have been Abū ʿAbdillāh or Abū Yasār.[^i6.146] Al-ʿIjlī said that no Companion other than Maʿqil was known to have had the *kunyah* Abū ʿAlī. It has been objected that Qays b. ʿĀṣim ﵁ had it, and so did Ṭalq b. ʿAlī ﵁.[^i6.147]
 
 ## The Pledge under the tree
 
@@ -53,7 +53,7 @@ Yūnus b. ʿUbayd said that no Companion of the Prophet ﷺ in al-Baṣrah was m
 
 ## Narration
 
-He narrated from the Prophet ﷺ and from al-Nuʿmān b. Muqarrin ﵁. Those who narrated from him include ʿImrān b. Ḥuṣayn ﵁, ʿAmr b. Maymūn al-Awdī, Abū ʿUthmān al-Nahdī and al-Ḥasan al-Baṣrī. His ḥadīth is in the two *Ṣaḥīḥ*s and the four *Sunan*.[^i6.147] Among what he narrated is the Prophet's ﷺ saying: "Worship in times of turmoil is like emigration to me."[^musl2948]
+He narrated from the Prophet ﷺ and from al-Nuʿmān b. Muqarrin ﵁. Those who narrated from him include [[ʿImrān b. Ḥuṣayn]] ﵁, ʿAmr b. Maymūn al-Awdī, Abū ʿUthmān al-Nahdī and al-Ḥasan al-Baṣrī. His ḥadīth is in the two *Ṣaḥīḥ*s and the four *Sunan*.[^i6.147] Among what he narrated is the Prophet's ﷺ saying: "Worship in times of turmoil is like emigration to me."[^musl2948]
 
 ## Death
 

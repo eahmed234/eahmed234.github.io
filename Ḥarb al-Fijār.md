@@ -24,7 +24,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 152–153)"
 # Ḥarb al-Fijār (حرب الفجار)
 *The war fought in the sacred month*
 
-**Ḥarb al-Fijār** was a war before the mission between [[Quraysh]], with those of [[Banū Kinānah|Kinānah]] who were with them, and Qays ʿAylān. It broke out when al-Barrāḍ b. Qays killed ʿUrwah al-Raḥḥāl in a sacred month. It was fought over several days, among them days near ʿUkāẓ and Nakhlah, and the Messenger of Allāh ﷺ was present on some of them with his uncles. It ended in a peace brought about by [[ʿUtbah b. Rabīʿah]].[^s2.152]
+**Ḥarb al-Fijār** was a war before the mission between [[Quraysh]], with those of [[Banū Kinānah|Kinānah]] who were with them, and Qays ʿAylān. It broke out when al-Barrāḍ b. Qays killed ʿUrwah al-Raḥḥāl in a sacred month. It was fought over several days, among them days near [[ʿUkāẓ]] and Nakhlah, and the Messenger of Allāh ﷺ was present on some of them with his uncles. It ended in a peace brought about by [[ʿUtbah b. Rabīʿah]].[^s2.152]
 
 ## Name
 

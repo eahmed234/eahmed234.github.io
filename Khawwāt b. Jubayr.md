@@ -47,7 +47,7 @@ Khawwāt hurried to [[al-Madīnah al-Munawwarah|Madīnah]] and kept away from th
 
 ## Narrations
 
-Khawwāt transmitted from the Prophet ﷺ the words "That of which much intoxicates, a little of it is forbidden."[^i2.292] His son Ṣāliḥ b. Khawwāt narrated the prayer of fear on the expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]]. In one chain Ṣāliḥ has it from his father; in Mālik's version he has it from an unnamed man who was present, and in another from Sahl b. Abī Ḥathmah. It has been suggested that, if the narrator of the first chain preserved it correctly, Ṣāliḥ may have heard it from two people.[^i2.292] A saying of Khawwāt's own on sleeping at the start, middle and end of the day is also transmitted, in which he calls sleep at the day's end folly.[^i2.292]
+Khawwāt transmitted from the Prophet ﷺ the words "That of which much intoxicates, a little of it is forbidden."[^i2.292] His son Ṣāliḥ b. Khawwāt narrated the [[Ṣalāt al-Khawf|prayer of fear]] on the expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]]. In one chain Ṣāliḥ has it from his father; in Mālik's version he has it from an unnamed man who was present, and in another from Sahl b. Abī Ḥathmah. It has been suggested that, if the narrator of the first chain preserved it correctly, Ṣāliḥ may have heard it from two people.[^i2.292] A saying of Khawwāt's own on sleeping at the start, middle and end of the day is also transmitted, in which he calls sleep at the day's end folly.[^i2.292]
 
 ## Under ʿUmar
 

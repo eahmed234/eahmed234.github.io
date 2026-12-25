@@ -30,7 +30,7 @@ Murrah b. [[Kaʿb b. Luʾayy|Kaʿb]] b. [[Luʾayy b. Ghālib|Luʾayy]] b. [[Ghā
 ## Family
 His kunyah was Abū Yaqaẓah. His mother was Makhshiyyah, or, as it is also said, Waḥshiyyah, daughter of Shaybān b. Muḥārib b. Fihr.[^s1.277][^s1.278] He was one of three sons of Kaʿb, the others being Huṣayṣ and ʿAdī.[^s1.279]
 
-Murrah had three children. The first was Kilāb. The second, from whose line came the clan of [[Abū Bakr al-Ṣiddīq]] ﵁ and of Ṭalḥah ﵁, one of the Ten, is named Tamīm.[^s1.278] The lineages of Abū Bakr ﵁ and Ṭalḥah ﵁, however, run through Taym b. Murrah.[^i4.144][^s11.308] The third was Yaqaẓah, from whom Murrah took his kunyah and from whom [[Banū Makhzūm]] descend. Al-Bāriqah was the mother of two of the sons.[^s1.278]
+Murrah had three children. The first was Kilāb. The second, from whose line came the clan of [[Abū Bakr al-Ṣiddīq]] ﵁ and of Ṭalḥah ﵁, one of [[al-ʿAsharah al-Mubashsharah|the Ten]], is named Tamīm.[^s1.278] The lineages of Abū Bakr ﵁ and Ṭalḥah ﵁, however, run through Taym b. Murrah.[^i4.144][^s11.308] The third was Yaqaẓah, from whom Murrah took his kunyah and from whom [[Banū Makhzūm]] descend. Al-Bāriqah was the mother of two of the sons.[^s1.278]
 
 Kilāb's mother was Hind, or as it is said Nuʿm, bint Surayr b. Thaʿlabah; al-Balādhurī considered Hind the better established.[^s1.277] She is also named as Daʿd bint Shurayd b. Thaʿlabah b. al-Ḥārith al-Kindī, of Kindah, while according to another view Daʿd was the mother of Kilāb's mother Hind.[^s6.403]
 

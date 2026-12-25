@@ -24,7 +24,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, no. 2778; *Subul al-Hudā*, 4:405,
 
 ## The Prophet ﷺ and the well
 
-The Prophet ﷺ drank from the well of Rūmah in al-ʿAqīq. He once looked at it, when it belonged to a man of Muzaynah who gave water from it for a fee, and said: "What a good charity of a Muslim this is. Who will buy it from the Muzanī and give it in charity?" He also passed by the well of the Muzanī one summer day, when its owner had a tent beside it and a jar of cold water. The man gave him the cold water to drink, and he said: "This is the sweet, pure water." These reports come through [[al-Wāqidī]].[^s7.227]
+The Prophet ﷺ drank from the well of Rūmah in al-ʿAqīq. He once looked at it, when it belonged to a man of [[Muzaynah]] who gave water from it for a fee, and said: "What a good charity of a Muslim this is. Who will buy it from the Muzanī and give it in charity?" He also passed by the well of the Muzanī one summer day, when its owner had a tent beside it and a jar of cold water. The man gave him the cold water to drink, and he said: "This is the sweet, pure water." These reports come through [[al-Wāqidī]].[^s7.227]
 
 ## The purchase by ʿUthmān
 

@@ -36,7 +36,7 @@ He was Aws b. Khawlī b. ʿAbdillāh b. al-Ḥārith b. ʿUbayd b. Mālik b. Sā
 
 ## Life with the Prophet ﷺ
 
-The Messenger of Allāh ﷺ [[al-Muʾākhāh|made him the brother]] of Shujāʿ b. Wahb. He is named among those present at Badr, and among those who went to kill Ibn Abī al-Ḥuqayq.[^i1.300]
+The Messenger of Allāh ﷺ [[al-Muʾākhāh|made him the brother]] of [[Shujāʿ b. Wahb]]. He is named among those present at Badr, and among those who went to kill Ibn Abī al-Ḥuqayq.[^i1.300]
 
 During the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], when [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] was reported to have spoken against the Prophet ﷺ, Aws urged him, if he had said it, to tell the Prophet so that he would ask forgiveness for him, and not to deny it, lest something be sent down about him that would give him the lie; if he had not said it, he should go to the Prophet, excuse himself and swear to him that he had not. Ibn Ubayy swore by Allāh that he had said nothing of the kind.[^s4.349]
 

@@ -30,7 +30,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 
 ## The clear and the ambiguous verses
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that the Messenger of Allāh ﷺ recited the verse on the clear and the ambiguous verses of the Book (3:7) and said: "When you see those who follow what is ambiguous in it, they are the ones Allāh named, so beware of them."[^bukh4547][^musl2665] It is also claimed that this passage came down about some Jews who had tried to reckon the span of the Muslim community from the letters that open sūrahs. [[Ibn Isḥāq]] reported as well, from a scholar he trusted, that it came down about the people of Najrān.[^s3.391]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that the Messenger of Allāh ﷺ recited the verse on the clear and the ambiguous verses of the Book (3:7) and said: "When you see those who follow what is ambiguous in it, they are the ones Allāh named, so beware of them."[^bukh4547][^musl2665] It is also claimed that this passage came down about some Jews who had tried to reckon the span of the Muslim community from the letters that open sūrahs. [[Ibn Isḥāq]] reported as well, from a scholar he trusted, that it came down about the people of [[Najrān]].[^s3.391]
 
 ## Banū Qaynuqāʿ
 
@@ -38,7 +38,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 
 ## The Aws and the Khazraj
 
-Shās b. Qays, an aged man bitter against the Muslims, saw men of [[al-Aws]] and [[al-Khazraj]] sitting together and sent a young Jew who was with him to remind them of the day of Buʿāth. They quarrelled and called for arms, until the Prophet ﷺ came out to them with the [[al-Muhājirūn|Muhājirūn]]; they then saw that it was a goading of Satan, threw down their weapons, wept and embraced one another. Allāh sent down the verses addressed to the People of the Book (3:98–99), and, about Aws b. Qayẓī, Jabbār b. Ṣakhr and those of their people who had joined in the quarrel, the verses that follow (3:100–101).[^s3.398][^s3.399]
+Shās b. Qays, an aged man bitter against the Muslims, saw men of [[al-Aws]] and [[al-Khazraj]] sitting together and sent a young Jew who was with him to remind them of the day of [[Yawm Buʿāth|Buʿāth]]. They quarrelled and called for arms, until the Prophet ﷺ came out to them with the [[al-Muhājirūn|Muhājirūn]]; they then saw that it was a goading of Satan, threw down their weapons, wept and embraced one another. Allāh sent down the verses addressed to the People of the Book (3:98–99), and, about Aws b. Qayẓī, Jabbār b. Ṣakhr and those of their people who had joined in the quarrel, the verses that follow (3:100–101).[^s3.398][^s3.399]
 
 ## The delegation of Najrān
 
@@ -48,7 +48,7 @@ The rabbis of the Jews and the Christians of Najrān also disputed before him wh
 
 ## Oaths and charity
 
-[[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ related that the Prophet ﷺ warned that whoever swears a binding oath to take a Muslim's property will meet Allāh angry with him, and that Allāh sent down the confirmation of this: "Those who sell the covenant of Allāh and their oaths for a small price" (3:77). al-Ashʿath b. Qays said that it was sent down about him, in a dispute over a well on the land of his cousin.[^bukh4549] According to [[ʿAbdullāh b. Abī Awfā]], it came down about a man who swore falsely in the market that he had been offered a price for his goods.[^bukh4551]
+[[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ related that the Prophet ﷺ warned that whoever swears a binding oath to take a Muslim's property will meet Allāh angry with him, and that Allāh sent down the confirmation of this: "Those who sell the covenant of Allāh and their oaths for a small price" (3:77). [[al-Ashʿath b. Qays]] said that it was sent down about him, in a dispute over a well on the land of his cousin.[^bukh4549] According to [[ʿAbdullāh b. Abī Awfā]], it came down about a man who swore falsely in the market that he had been offered a price for his goods.[^bukh4551]
 
 When "You will not attain righteousness until you spend of what you love" (3:92) was revealed, [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ gave the property he loved most, Bayruḥāʾ, as charity.[^bukh1461]
 
@@ -62,7 +62,7 @@ The sūrah recalls that Allāh helped the believers at Badr when they were weak 
 
 ### Before and during the fighting
 
-[[Jābir b. ʿAbdillāh|Jābir]] ﵁ said that "When two parties among you were about to lose heart, and Allāh was their ally" (3:122) came down about their two clans, [[Banū Salimah]] and Banū Ḥārithah, and that he would not wish it had not come down, because of the words "and Allāh was their ally".[^bukh4558][^musl2505] According to [[ʿUrwah b. al-Zubayr|ʿUrwah]] and [[Mūsā b. ʿUqbah]], this was when [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] turned back: the two clans were about to fight each other, and Allāh made them firm. Of the withdrawal of Ibn Ubayy and those with him Allāh also sent down that He would not leave the believers until He had distinguished the bad from the good (3:179), and they are the ones meant by the verse on the [[al-Munāfiqūn|hypocrites]] who were told to come and fight or defend (3:167).[^s4.188]
+[[Jābir b. ʿAbdillāh|Jābir]] ﵁ said that "When two parties among you were about to lose heart, and Allāh was their ally" (3:122) came down about their two clans, [[Banū Salimah]] and [[Banū Ḥārithah]], and that he would not wish it had not come down, because of the words "and Allāh was their ally".[^bukh4558][^musl2505] According to [[ʿUrwah b. al-Zubayr|ʿUrwah]] and [[Mūsā b. ʿUqbah]], this was when [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] turned back: the two clans were about to fight each other, and Allāh made them firm. Of the withdrawal of Ibn Ubayy and those with him Allāh also sent down that He would not leave the believers until He had distinguished the bad from the good (3:179), and they are the ones meant by the verse on the [[al-Munāfiqūn|hypocrites]] who were told to come and fight or defend (3:167).[^s4.188]
 
 Ibn Jurayj said that Allāh sent down "Do not weaken and do not grieve, for you are the higher if you are believers" (3:139).[^s4.211] The first part of the day went to the Muslims, as in the verse on Allāh fulfilling His promise to them while they were routing the enemy, until they lost heart, quarrelled and disobeyed (3:152).[^s4.196] Ibn Masʿūd ﵁ said he could have sworn that none of them wanted this world until Allāh sent down "Among you is one who wants this world and among you one who wants the hereafter."[^s4.203] ʿUrwah explained that Allāh had promised to reinforce them with five thousand angels if they were patient and God-fearing, and had done so, but lifted the reinforcement when they disobeyed, left their ranks and the archers abandoned their post.[^s4.206]
 

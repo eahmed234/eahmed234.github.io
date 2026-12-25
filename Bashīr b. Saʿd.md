@@ -55,7 +55,7 @@ He remained among the slain until evening, then dragged himself to Fadak and sta
 
 ## The sariyyah to Yumn and Jubār
 
-In Shawwāl of the same year word reached the Prophet ﷺ that [[ʿUyaynah b. Ḥiṣn]] al-Fazārī, not yet a Muslim, had arranged with a body of [[Ghaṭafān]] at al-Jināb to march with them against him. He tied a banner for Bashīr and sent him with three hundred men, with Ḥusayl b. Nuwayrah as guide. They travelled by night and hid by day until they reached Yumn and Jubār, towards al-Jināb, [[Khaybar]] and Wādī al-Qurā. They took many camels, while the herdsmen fled and warned the gathering, which dispersed to the upper parts of its land.[^s6.134]
+In Shawwāl of the same year word reached the Prophet ﷺ that [[ʿUyaynah b. Ḥiṣn]] al-Fazārī, not yet a Muslim, had arranged with a body of [[Ghaṭafān]] at al-Jināb to march with them against him. He tied a banner for Bashīr and sent him with three hundred men, with Ḥusayl b. Nuwayrah as guide. They travelled by night and hid by day until they reached Yumn and Jubār, towards al-Jināb, [[Khaybar]] and [[Wādī al-Qurā]]. They took many camels, while the herdsmen fled and warned the gathering, which dispersed to the upper parts of its land.[^s6.134]
 
 Bashīr found their camping places empty. His men killed a spy of ʿUyaynah's, then came upon ʿUyaynah's force unawares and skirmished with it until it was routed. They took two prisoners and brought them with the camels to the Prophet ﷺ. The two accepted Islam, and he let them go.[^s6.134]
 

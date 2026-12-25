@@ -38,7 +38,7 @@ They could stay until Allāh gave them relief. So they went, for fear of the *fi
 
 ## The first emigrants
 
-The first of them to leave was [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ with his wife [[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, the Prophet's ﷺ daughter. "ʿUthmān is the first to emigrate with his family after Lūṭ," said the Prophet ﷺ.[^s2.363] With them went [[ʿAbd al-Raḥmān b. ʿAwf]]; [[Abū Ḥudhayfah b. ʿUtbah]] and his wife Sahlah bint Suhayl; [[al-Zubayr b. al-ʿAwwām]]; [[Muṣʿab b. ʿUmayr]]; Abū Salamah b. ʿAbd al-Asad and his wife [[Umm Salamah]]; [[ʿUthmān b. Maẓʿūn]]; ʿĀmir b. Rabīʿah and his wife Laylā bint Abī Ḥathmah; Suhayl b. Bayḍāʾ; and Abū Sabrah b. Abī Ruhm, or as is also said Ḥāṭib b. ʿAmr ﵃. Some add Abū Sabrah's wife, Umm Kulthūm bint Suhayl ﵂.[^s2.363][^s2.364]
+The first of them to leave was [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ with his wife [[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, the Prophet's ﷺ daughter. "ʿUthmān is the first to emigrate with his family after Lūṭ," said the Prophet ﷺ.[^s2.363] With them went [[ʿAbd al-Raḥmān b. ʿAwf]]; [[Abū Ḥudhayfah b. ʿUtbah]] and his wife Sahlah bint Suhayl; [[al-Zubayr b. al-ʿAwwām]]; [[Muṣʿab b. ʿUmayr]]; [[Abū Salamah b. ʿAbd al-Asad]] and his wife [[Umm Salamah]]; [[ʿUthmān b. Maẓʿūn]]; ʿĀmir b. Rabīʿah and his wife Laylā bint Abī Ḥathmah; Suhayl b. Bayḍāʾ; and Abū Sabrah b. Abī Ruhm, or as is also said Ḥāṭib b. ʿAmr ﵃. Some add Abū Sabrah's wife, Umm Kulthūm bint Suhayl ﵂.[^s2.363][^s2.364]
 
 [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, then among the hardest on them, found Laylā on her camel and asked where she was going. "You have harmed us in our religion," she said, "so we are going into Allāh's earth, where we will not be harmed." "May Allāh go with you," he said. She told her husband how gentle he had been. "Do you hope that he will become a Muslim?" said ʿĀmir. "By Allāh, he will not, until al-Khaṭṭāb's donkey does!"[^s2.363][^s2.364]
 
@@ -123,7 +123,7 @@ That evening a thunderbolt killed the uncle. His sons were fools, and the countr
 
 ## What became of ʿUmārah
 
-The two envoys had become enemies on the voyage out, when ʿUmārah and ʿAmr's wife fell in love. ʿUmārah pushed ʿAmr into the sea, but he was pulled aboard, and hid what he felt. When the mission had failed he persuaded ʿUmārah to go to al-Najāshī's wife, so that she might speak for them, and then told the king. The king would not kill a man under his protection, but had sorceresses bewitch him, and ʿUmārah fled to the mountains and lived among the wild beasts. In the time of ʿUmar his cousin ʿAbdullāh b. Abī Rabīʿah caught him where they came to drink, covered in hair, his clothes in shreds. "Let me go," said ʿUmārah, and he died in his hands.[^s2.393]
+The two envoys had become enemies on the voyage out, when ʿUmārah and ʿAmr's wife fell in love. ʿUmārah pushed ʿAmr into the sea, but he was pulled aboard, and hid what he felt. When the mission had failed he persuaded ʿUmārah to go to al-Najāshī's wife, so that she might speak for them, and then told the king. The king would not kill a man under his protection, but had sorceresses bewitch him, and ʿUmārah fled to the mountains and lived among the wild beasts. In the time of ʿUmar his cousin [[ʿAbdullāh b. Abī Rabīʿah]] caught him where they came to drink, covered in hair, his clothes in shreds. "Let me go," said ʿUmārah, and he died in his hands.[^s2.393]
 
 ## The risings against al-Najāshī
 

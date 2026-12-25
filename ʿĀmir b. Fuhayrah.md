@@ -48,7 +48,7 @@ When they set out, ʿĀmir went with them and the guide, who took them by the co
 
 ## In al-Madīnah
 
-On arriving he lodged with Saʿd b. Khaythamah.[^b8.343] The Prophet ﷺ made him the brother of [[al-Ḥārith b. al-Ṣimmah]] ﵁;[^s3.367] according to another report his partner in brotherhood was Aws b. Muʿādh.[^b8.343]
+On arriving he lodged with [[Saʿd b. Khaythamah]].[^b8.343] The Prophet ﷺ made him the brother of [[al-Ḥārith b. al-Ṣimmah]] ﵁;[^s3.367] according to another report his partner in brotherhood was Aws b. Muʿādh.[^b8.343]
 
 Al-Madīnah was then heavily stricken with fever, and ʿĀmir, Abū Bakr and Bilāl, who were in one house, all fell ill.[^s3.297] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ visited them and asked ʿĀmir how he was. He answered in verse that he had found death before tasting it, that the coward's death comes upon him from above, and that every man strives with all his strength, like a bull guarding its hide with its horn. She remarked that ʿĀmir did not know what he was saying.[^s3.297] When she told the Prophet ﷺ what she had heard from the sick men, he prayed: "O Allāh, make al-Madīnah beloved to us as You made Makkah beloved to us."[^s3.298]
 
@@ -58,13 +58,13 @@ He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and [[Ghazwat U�
 
 In Ṣafar, thirty-six months after the hijrah, the Prophet ﷺ sent a party known as the Qurrāʾ (Qurʾān reciters) on the expedition that ended at Biʾr Maʿūnah.[^s6.57] ʿĀmir was among those killed there.[^bukh4093] His age is given as forty.[^b8.343]
 
-[[ʿAmr b. Umayyah al-Ḍamrī]] was taken prisoner. ʿĀmir b. al-Ṭufayl pointed to one of the slain and asked him who it was, and ʿAmr answered that it was ʿĀmir b. Fuhayrah. Ibn al-Ṭufayl said: "I saw him, after he was killed, raised up to the sky, until I saw the sky between him and the earth; then he was set down." News of the slain reached the Prophet ﷺ, and he announced their deaths to his Companions.[^bukh4093] In another report ʿAmr told Ibn al-Ṭufayl that ʿĀmir had been among the best of them and among the first of the Prophet's ﷺ Companions, and Ibn al-Ṭufayl told him that when the spear that struck ʿĀmir was drawn out, he was carried up into the sky until he could no longer be seen.[^s6.59]
+[[ʿAmr b. Umayyah al-Ḍamrī]] was taken prisoner. [[ʿĀmir b. al-Ṭufayl]] pointed to one of the slain and asked him who it was, and ʿAmr answered that it was ʿĀmir b. Fuhayrah. Ibn al-Ṭufayl said: "I saw him, after he was killed, raised up to the sky, until I saw the sky between him and the earth; then he was set down." News of the slain reached the Prophet ﷺ, and he announced their deaths to his Companions.[^bukh4093] In another report ʿAmr told Ibn al-Ṭufayl that ʿĀmir had been among the best of them and among the first of the Prophet's ﷺ Companions, and Ibn al-Ṭufayl told him that when the spear that struck ʿĀmir was drawn out, he was carried up into the sky until he could no longer be seen.[^s6.59]
 
 The man who stabbed him with a spear was Jabbār b. Salmā of Banū Kilāb.[^s6.59] Jabbār related that as he struck, the dying man said: "I have won, by the Lord of the Kaʿbah." Puzzled, he asked al-Ḍaḥḥāk b. Sufyān al-Kilābī what this meant and was told that he had won Paradise. Jabbār then accepted Islam, moved by what he had seen of ʿĀmir being raised high into the sky. When al-Ḍaḥḥāk wrote to the Prophet ﷺ of this, he said: "The angels have covered his body, and he has been sent down to ʿIlliyyīn."[^s6.60] ʿUrwah and ʿĀʾishah likewise related that his body was not found, and that people reported that the angels had covered it.[^s6.60]
 
 ## Disputed points
 
-**His former owner.** In [[al-Bukhārī]]'s report ʿĀmir had been a slave of ʿAbdullāh b. al-Ṭufayl b. Sakhbarah, and the wording mentions a brother of ʿĀʾishah through her mother.[^bukh4093] Another report names the owner as al-Ṭufayl b. ʿAbdullāh b. Sakhbarah,[^i3.482] and another as al-Ṭufayl b. al-Ḥārith, ʿĀʾishah's brother through her mother Umm Rūmān.[^b8.343]
+**His former owner.** In [[al-Bukhārī]]'s report ʿĀmir had been a slave of ʿAbdullāh b. al-Ṭufayl b. Sakhbarah, and the wording mentions a brother of ʿĀʾishah through her mother.[^bukh4093] Another report names the owner as al-Ṭufayl b. ʿAbdullāh b. Sakhbarah,[^i3.482] and another as al-Ṭufayl b. al-Ḥārith, ʿĀʾishah's brother through her mother [[Umm Rūmān]].[^b8.343]
 
 **Surāqah's document.** In one report the Prophet ﷺ told Abū Bakr, not ʿĀmir, to write it.[^s3.248]
 

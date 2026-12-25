@@ -58,7 +58,7 @@ At Marr al-Ẓahrān word reached the Companions that Quraysh were saying they c
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] says the Prophet ﷺ came to Makkah on the morning of the fourth.[^s5.191] When Mikraz brought Quraysh the news, some of the nobles of the idolaters could not bear to look at him, from rage, spite and envy.[^s5.191]
 
-He ordered the *hady* ahead of him until it was halted at [[Dhū Ṭuwā]], and entered on his mount al-Qaṣwāʾ, his Companions around him with swords slung on their shoulders, making the *talbiyah*. At Dhū Ṭuwā he halted on his mount, with the Muslims around him, and then entered by the pass that brings one out over al-Ḥajūn.[^s5.191][^s5.199]
+He ordered the *hady* ahead of him until it was halted at [[Dhū Ṭuwā]], and entered on his mount [[Dawābb al-Nabī|al-Qaṣwāʾ]], his Companions around him with swords slung on their shoulders, making the *talbiyah*. At Dhū Ṭuwā he halted on his mount, with the Muslims around him, and then entered by the pass that brings one out over al-Ḥajūn.[^s5.191][^s5.199]
 
 He entered Makkah in the year of the *qaḍiyyah* on his she-camel, with [[ʿAbdullāh b. Rawāḥah]] ﵁ holding her rein and saying:[^s5.191b]
 
@@ -82,7 +82,7 @@ He did the *saʿy* between [[al-Ṣafā]] and [[al-Marwah]] on his mount. At the
 
 ## Leaving Makkah
 
-At noon on the fourth day, [[Suhayl b. ʿAmr]] and Ḥuwayṭib b. ʿAbd al-ʿUzzā, both of whom became Muslim afterwards, came to him — Quraysh had charged Ḥuwayṭib with his expulsion[^s5.194b] — while he was in a gathering of the [[al-Anṣār|Anṣār]] talking with [[Saʿd b. ʿUbādah]]. They said: "Your term has ended, so leave us." He said: «What would it matter to you if you let me alone, so that I consummated my marriage among you and made food?» They said: "We have no need of your food; leave us. We adjure you by Allāh, Muḥammad, and by the covenant between us and you, to leave our land — these three have passed."[^s5.194]
+At noon on the fourth day, [[Suhayl b. ʿAmr]] and [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]], both of whom became Muslim afterwards, came to him — Quraysh had charged Ḥuwayṭib with his expulsion[^s5.194b] — while he was in a gathering of the [[al-Anṣār|Anṣār]] talking with [[Saʿd b. ʿUbādah]]. They said: "Your term has ended, so leave us." He said: «What would it matter to you if you let me alone, so that I consummated my marriage among you and made food?» They said: "We have no need of your food; leave us. We adjure you by Allāh, Muḥammad, and by the covenant between us and you, to leave our land — these three have passed."[^s5.194]
 
 He had not lodged in a house: a leather tent was pitched for him at al-Abṭaḥ, and he was there until he left, never entering under the roof of any of its houses.[^s5.194][^s5.198] Saʿd ﵁ grew angry at the harshness of their speech and told Suhayl: "You lie, may you have no mother! It is not your land nor your father's land. By Allāh, he will not leave it except willingly and content." The Messenger of Allāh ﷺ smiled and said: «Saʿd, do not hurt a people who have visited us in our camp», and the two men fell silent towards Saʿd.[^s5.194]
 

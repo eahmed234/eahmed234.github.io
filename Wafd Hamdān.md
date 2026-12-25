@@ -53,7 +53,7 @@ The reports differ on whether the envoy of Hamdān was Mālik b. Namaṭ, Nama�
 
 The author of *Zād al-Maʿād* judges the report of ʿAlī's mission, which al-Bayhaqī transmits with a sound chain, to be more authentic than the account of the delegation that includes the order to fight Thaqīf. Hamdān, he argues, were in no position to fight Thaqīf or raid their herds, since Hamdān were in Yemen and Thaqīf in [[al-Ṭāʾif]].[^s6.427]
 
-[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] places ʿAlī's mission after the return from al-Ṭāʾif and the division of the booty at al-Jiʿrānah.[^s6.236] [[Ibn Isḥāq]] and others say that ʿAlī campaigned in Yemen twice. It has been suggested that this mission was the first and the one described by [[Ibn Saʿd]] the second.[^s6.236]
+[[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] places ʿAlī's mission after the return from al-Ṭāʾif and the division of the booty at [[al-Jiʿrānah]].[^s6.236] [[Ibn Isḥāq]] and others say that ʿAlī campaigned in Yemen twice. It has been suggested that this mission was the first and the one described by [[Ibn Saʿd]] the second.[^s6.236]
 
 ## References
 

@@ -49,7 +49,7 @@ When news of the killing reached Makkah, Suhayl swore that he would not move fro
 
 ## On the coast
 
-Five men who had come with him from Makkah as Muslims left with him. He settled between al-ʿĪṣ and Dhū al-Marwah, in the land of Juhaynah, on the route of the caravans of Quraysh. He had set out with only a handful of dates, which lasted him three days, and then ate fish that the sea had cast ashore.[^s5.62]
+Five men who had come with him from Makkah as Muslims left with him. He settled between al-ʿĪṣ and Dhū al-Marwah, in the land of [[Juhaynah]], on the route of the caravans of Quraysh. He had set out with only a handful of dates, which lasted him three days, and then ate fish that the sea had cast ashore.[^s5.62]
 
 The Muslims held in Makkah heard of him and slipped away to join him; ʿUmar had written to them what the Prophet ﷺ had said of him and that he was on the coast.[^s5.62] [[Abū Jandal b. Suhayl]] ﵁ escaped and joined him,[^bukh2731] with seventy riders who had become Muslim.[^s5.62] Abū Baṣīr gave the command to Abū Jandal, since he was of Quraysh, and Abū Jandal led them in prayer.[^s5.63] Abū Baṣīr used to pray, and often said: "Praise be to Allāh, the Most High, the Greatest; whoever helps Allāh will be helped."[^i4.359]
 

@@ -31,7 +31,7 @@ The Prophet ﷺ wished to draw near to the nearest part of al-Shām, meaning the
 
 ## The march
 
-The Prophet ﷺ called the people out, left Sibāʿ b. ʿUrfuṭah al-Ghifārī as his deputy over Madīnah, and set out with a thousand of his Companions. He marched by night and lay hidden by day. His guide was a man of Banū ʿUdhrah named Madhkūr ﵁, an expert who knew the hidden paths of the desert. The Prophet ﷺ pressed on with haste, turning aside from their road.[^s4.342]
+The Prophet ﷺ called the people out, left [[Sibāʿ b. ʿUrfuṭah al-Ghifārī]] as his deputy over Madīnah, and set out with a thousand of his Companions. He marched by night and lay hidden by day. His guide was a man of Banū ʿUdhrah named Madhkūr ﵁, an expert who knew the hidden paths of the desert. The Prophet ﷺ pressed on with haste, turning aside from their road.[^s4.342]
 
 As he drew near Dūmat al-Jandal, Madhkūr told him that the people's herds were grazing close by and asked him to wait while he scouted. He went out alone, found the tracks of the camels and the sheep or goats, and came back to tell him, having learnt where they were.[^s4.342]
 
@@ -43,7 +43,7 @@ The Prophet ﷺ marched until he fell upon their livestock and herdsmen, and too
 
 ## Return
 
-The Prophet ﷺ returned to Madīnah on the twentieth of Rabīʿ al-Ākhir. On the way he made a truce with [[ʿUyaynah b. Ḥiṣn]] al-Fazārī, whose own country was stricken by drought, allowing him to graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] Taghlamīn is a place among Banū Fazārah, and al-Marāḍ a place or valley thirty-six miles from Madīnah.[^s4.343]
+The Prophet ﷺ returned to Madīnah on the twentieth of Rabīʿ al-Ākhir. On the way he made a truce with [[ʿUyaynah b. Ḥiṣn]] al-Fazārī, whose own country was stricken by drought, allowing him to graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] Taghlamīn is a place among [[Banū Fazārah]], and al-Marāḍ a place or valley thirty-six miles from Madīnah.[^s4.343]
 
 ## Date and place among the expeditions
 

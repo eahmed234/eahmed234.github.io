@@ -32,7 +32,7 @@ Sūrat al-Naṣr is, without dispute, a Madīnan sūrah of the Qurʾān; "Madīn
 
 ## Revelation
 
-According to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, the sūrah came down to the Messenger of Allāh ﷺ at [[Minā]] in the middle of the days of *al-tashrīq*, during the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]]. He knew that it was the farewell, and he addressed the people in a sermon of commands and prohibitions.[^s12.229] He had his she-camel al-Qaṣwāʾ saddled and stood before the people at al-ʿAqabah.[^s8.482]
+According to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, the sūrah came down to the Messenger of Allāh ﷺ at [[Minā]] in the middle of the days of *al-tashrīq*, during the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]]. He knew that it was the farewell, and he addressed the people in a sermon of commands and prohibitions.[^s12.229] He had his she-camel [[Dawābb al-Nabī|al-Qaṣwāʾ]] saddled and stood before the people at al-ʿAqabah.[^s8.482]
 
 On the day of the [[Fatḥ Makkah|conquest of Makkah]], according to a report of [[Abū Saʿīd al-Khudrī]] ﵁, the Prophet ﷺ said "This is what my Lord promised me" and recited the sūrah.[^s5.230]
 

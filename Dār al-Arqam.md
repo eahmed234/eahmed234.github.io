@@ -34,7 +34,7 @@ The Prophet ﷺ entered the house of al-Arqam to worship Allāh there, concealed
 
 ## Islam before and during the stay
 
-Among those who accepted Islam before the Prophet ﷺ entered the house were [[Saʿīd b. Zayd]] ﵁,[^i3.87] [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁,[^i4.290] [[ʿĀmir b. Fuhayrah]] ﵁,[^s6.61] [[ʿAyyāsh b. Abī Rabīʿah]] ﵁[^s11.369] and [[Asmāʾ bint ʿUmays]] ﵂.[^i8.15] According to one report, [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], [[ʿUthmān b. Maẓʿūn]], [[ʿUbaydah b. al-Ḥārith]], ʿAbd al-Raḥmān b. ʿAwf and Abū Salamah b. ʿAbd al-Asad ﵃ accepted Islam in one hour before the Prophet ﷺ entered it; [[al-Wāqidī]] rejected this.[^i3.475]
+Among those who accepted Islam before the Prophet ﷺ entered the house were [[Saʿīd b. Zayd]] ﵁,[^i3.87] [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁,[^i4.290] [[ʿĀmir b. Fuhayrah]] ﵁,[^s6.61] [[ʿAyyāsh b. Abī Rabīʿah]] ﵁[^s11.369] and [[Asmāʾ bint ʿUmays]] ﵂.[^i8.15] According to one report, [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], [[ʿUthmān b. Maẓʿūn]], [[ʿUbaydah b. al-Ḥārith]], ʿAbd al-Raḥmān b. ʿAwf and [[Abū Salamah b. ʿAbd al-Asad]] ﵃ accepted Islam in one hour before the Prophet ﷺ entered it; [[al-Wāqidī]] rejected this.[^i3.475]
 
 [[ʿAmmār b. Yāsir|ʿAmmār]] and [[Ṣuhayb b. Sinān|Ṣuhayb]] ﵄ accepted Islam while the Prophet ﷺ was in the house,[^i3.364] as did [[Muṣʿab b. ʿUmayr]] ﵁, who concealed his Islam for fear of his mother and his people.[^i6.98]
 

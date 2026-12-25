@@ -37,7 +37,7 @@ primary_source: "*al-Iṣābah*, no. 11411 (8:213–215)"
 # Ṣafiyyah bint ʿAbd al-Muṭṭalib (صفية بنت عبد المطلب)
 *Paternal aunt of the Messenger of Allāh ﷺ and mother of al-Zubayr*
 
-Ṣafiyyah bint ʿAbd al-Muṭṭalib b. Hāshim al-Qurashiyyah al-Hāshimiyyah ﵂ was the paternal aunt of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ and the mother of [[al-Zubayr b. al-ʿAwwām]] ﵁, one of the Ten.[^i8.213] She accepted Islam and emigrated to [[al-Madīnah al-Munawwarah|Madīnah]].[^s11.239] She is remembered for coming to see her slain brother [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ at [[Ghazwat Uḥud|Uḥud]] and for killing a Jewish intruder during [[Ghazwat al-Khandaq|al-Khandaq]].[^i8.214][^i8.215]
+Ṣafiyyah bint ʿAbd al-Muṭṭalib b. Hāshim al-Qurashiyyah al-Hāshimiyyah ﵂ was the paternal aunt of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ and the mother of [[al-Zubayr b. al-ʿAwwām]] ﵁, one of [[al-ʿAsharah al-Mubashsharah|the Ten]].[^i8.213] She accepted Islam and emigrated to [[al-Madīnah al-Munawwarah|Madīnah]].[^s11.239] She is remembered for coming to see her slain brother [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ at [[Ghazwat Uḥud|Uḥud]] and for killing a Jewish intruder during [[Ghazwat al-Khandaq|al-Khandaq]].[^i8.214][^i8.215]
 
 ## Lineage and family
 

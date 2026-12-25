@@ -44,18 +44,18 @@ After the weepers had left the Prophet ﷺ, [[Yāmīn b. ʿUmayr|Yāmīn b. ʿAm
 
 The names on which the lists agree are these:[^s5.438]
 
-- Sālim b. ʿUmayr, of Banū ʿAmr b. ʿAwf of [[al-Aws]]
+- Sālim b. ʿUmayr, of [[Banū ʿAmr b. ʿAwf]] of [[al-Aws]]
 - ʿUlbah b. Zayd
 - [[Abū Laylā al-Māzinī|Abū Laylā ʿAbd al-Raḥmān b. Kaʿb]]
 - Harimī b. ʿAbdillāh, also called Harim[^s5.485]
 
 ## Disputed names
 
-Al-ʿIrbāḍ b. Sāriyah is named by al-Quraẓī and [[Ibn Isḥāq]], followed by [[Ibn Saʿd]], [[al-Wāqidī]] and others; Ibn Ḥazm and Abū ʿUmar were firm on it, and Abū Nuʿaym related it from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]]. ʿAbdullāh b. Mughaffal al-Muzanī is named by al-Quraẓī, Ibn ʿUqbah and Ibn Isḥāq, and in the report of Ibn ʿAbbās.[^s5.438][^s5.439] Ibn Isḥāq also reported a view that puts ʿAbdullāh b. ʿAmr al-Muzanī in his place; al-Quraẓī and Ibn ʿUqbah name ʿAmr b. ʿAnamah b. ʿAdī. Al-Quraẓī is among those who name Salamah b. Ṣakhr, and his wording calls him Salmān. Al-Quraẓī alone names ʿAbd al-Raḥmān b. Zayd Abū ʿAblah of Banū Ḥārithah and Harimī b. ʿAmr of Banū Māzin.[^s5.439]
+Al-ʿIrbāḍ b. Sāriyah is named by al-Quraẓī and [[Ibn Isḥāq]], followed by [[Ibn Saʿd]], [[al-Wāqidī]] and others; Ibn Ḥazm and Abū ʿUmar were firm on it, and Abū Nuʿaym related it from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]]. ʿAbdullāh b. Mughaffal al-Muzanī is named by al-Quraẓī, Ibn ʿUqbah and Ibn Isḥāq, and in the report of Ibn ʿAbbās.[^s5.438][^s5.439] Ibn Isḥāq also reported a view that puts ʿAbdullāh b. ʿAmr al-Muzanī in his place; al-Quraẓī and Ibn ʿUqbah name ʿAmr b. ʿAnamah b. ʿAdī. Al-Quraẓī is among those who name Salamah b. Ṣakhr, and his wording calls him Salmān. Al-Quraẓī alone names ʿAbd al-Raḥmān b. Zayd Abū ʿAblah of [[Banū Ḥārithah]] and Harimī b. ʿAmr of Banū Māzin.[^s5.439]
 
 It is also said that ʿAmr b. ʿAwf was one of them, and some reports include [[Maʿqil b. Yasār]]. Al-Ḥākim adds Ḥarmī b. Mubārak, and Ibn ʿĀʾidh Mahdī b. ʿAbd al-Raḥmān; [[al-Ṣāliḥī]] found no mention of either in the books on the Companions that he had seen. Muḥammad b. Kaʿb names Sālim b. ʿAmr al-Wāqifī.[^s5.439]
 
-According to another view, reported by Ibn Saʿd, the weepers were the seven sons of Muqarrin of Muzaynah. The sons are al-Nuʿmān, Suwayd, Maʿqil, ʿAqīl, Sinān, ʿAbd al-Raḥmān and a seventh whose name is variously given as ʿAbdullāh, al-Nuʿmān or Ḍirār. Ibn Fatḥūn related a view that the sons of Muqarrin were ten, so that the seven among them would have to be specified.[^s5.439]
+According to another view, reported by Ibn Saʿd, the weepers were the seven sons of Muqarrin of [[Muzaynah]]. The sons are al-Nuʿmān, Suwayd, Maʿqil, ʿAqīl, Sinān, ʿAbd al-Raḥmān and a seventh whose name is variously given as ʿAbdullāh, al-Nuʿmān or Ḍirār. Ibn Fatḥūn related a view that the sons of Muqarrin were ten, so that the seven among them would have to be specified.[^s5.439]
 
 ## The Ashʿarīs
 

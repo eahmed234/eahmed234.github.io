@@ -28,7 +28,7 @@ Waraqah b. Nawfal b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy al-Qurashī al-Asadī 
 
 ## Religion before the revelation
 
-Waraqah came to dislike the worship of idols, sought religion in distant lands and read the books.[^i6.476] In one account, [[Quraysh]] were keeping a festival at one of their idols when four men drew apart: Waraqah, Zayd b. ʿAmr b. Nufayl, ʿUbaydullāh b. Jaḥsh and ʿUthmān b. al-Ḥuwayrith. They agreed that their people had missed the religion of their father Ibrāhīm and scattered through the lands in search of the *Ḥanīfiyyah*, his religion. Waraqah became firm in Christianity and followed the scriptures until he had acquired knowledge from the People of the Book.[^s2.181]
+Waraqah came to dislike the worship of idols, sought religion in distant lands and read the books.[^i6.476] In one account, [[Quraysh]] were keeping a festival at one of their idols when four men drew apart: Waraqah, [[Zayd b. ʿAmr b. Nufayl]], ʿUbaydullāh b. Jaḥsh and ʿUthmān b. al-Ḥuwayrith. They agreed that their people had missed the religion of their father Ibrāhīm and scattered through the lands in search of the *Ḥanīfiyyah*, his religion. Waraqah became firm in Christianity and followed the scriptures until he had acquired knowledge from the People of the Book.[^s2.181]
 
 He wrote the Hebrew script and copied from the Gospel in Hebrew, and by the time of the revelation he was a very old man who had gone blind.[^bukh3] In other reports he wrote in Arabic.[^bukh6982][^musl160] Both are held to be correct, since he had learned both languages and scripts.[^s2.250]
 

@@ -29,7 +29,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:12
 
 *A man of Quraysh who was on the polytheists' side at al-Ḥudaybiyah and accepted Islam at the Conquest*
 
-Ḥuwayṭib b. ʿAbd al-ʿUzzā b. Abī Qays b. ʿAbd Wudd b. Naṣr b. Mālik b. Ḥisl b. ʿĀmir b. Luʾayy al-Qurashī al-ʿĀmirī, Abū Muḥammad or Abū al-Aṣbagh, was a Companion from [[Quraysh]].[^i2.124] He was on the side of the polytheists at the settlement of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], accepted Islam at the [[Fatḥ Makkah|conquest of Makkah]] and was one of those whose hearts were being won over (*al-muʾallafah qulūbuhum*).[^s11.380] He is said to have lived a hundred and twenty years.[^i2.124b]
+Ḥuwayṭib b. ʿAbd al-ʿUzzā b. Abī Qays b. ʿAbd Wudd b. Naṣr b. Mālik b. Ḥisl b. ʿĀmir b. Luʾayy al-Qurashī al-ʿĀmirī, Abū Muḥammad or Abū al-Aṣbagh, was a Companion from [[Quraysh]].[^i2.124] He was on the side of the polytheists at the settlement of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], accepted Islam at the [[Fatḥ Makkah|conquest of Makkah]] and was one of [[al-Muʾallafah Qulūbuhum|those whose hearts were being won over]] (*al-muʾallafah qulūbuhum*).[^s11.380] He is said to have lived a hundred and twenty years.[^i2.124b]
 
 ## Before Islam
 

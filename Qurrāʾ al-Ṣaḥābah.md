@@ -59,7 +59,7 @@ Seven Companions were famous for reciting the Qurʾān: ʿUthmān, [[ʿAlī b. A
 
 ## The reciters of Biʾr Maʿūnah
 
-People asked the Prophet ﷺ for men to teach them the Qurʾān and the Sunnah, and he sent seventy of the Anṣār who were called *al-qurrāʾ*, among them [[Ḥarām b. Milḥān|Ḥarām]], Anas's maternal uncle. They studied by night; by day they brought water to the mosque, and gathered and sold firewood to buy food for [[Ahl al-Ṣuffah|the people of the Ṣuffah]] and the poor.[^musl677] In another account Riʿl, Dhakwān, ʿUṣayyah and Banū Liḥyān had asked for help against an enemy.[^bukh4090] The seventy were betrayed and killed [[Maʾsāt Biʾr Maʿūnah|at Biʾr Maʿūnah]], and the Prophet ﷺ supplicated for a month in the dawn prayer against the tribes concerned.[^bukh4090] Anas said that he never saw him grieve over an expedition as he grieved over them.[^musl677]
+People asked the Prophet ﷺ for men to teach them the Qurʾān and the Sunnah, and he sent seventy of the Anṣār who were called *al-qurrāʾ*, among them [[Ḥarām b. Milḥān|Ḥarām]], Anas's maternal uncle. They studied by night; by day they brought water to the mosque, and gathered and sold firewood to buy food for [[Ahl al-Ṣuffah|the people of the Ṣuffah]] and the poor.[^musl677] In another account Riʿl, Dhakwān, ʿUṣayyah and [[Banū Liḥyān]] had asked for help against an enemy.[^bukh4090] The seventy were betrayed and killed [[Maʾsāt Biʾr Maʿūnah|at Biʾr Maʿūnah]], and the Prophet ﷺ supplicated for a month in the dawn prayer against the tribes concerned.[^bukh4090] Anas said that he never saw him grieve over an expedition as he grieved over them.[^musl677]
 
 ## Al-Yamāmah and the collection of the Qurʾān
 

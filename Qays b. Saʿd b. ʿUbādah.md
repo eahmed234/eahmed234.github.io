@@ -47,7 +47,7 @@ Qays was large, handsome and so tall that when he rode a donkey his feet traced 
 
 ### The expedition to the coast
 
-Qays took part in the [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|expedition of al-Khabaṭ]]. When the army went hungry, he slaughtered camels and fed the men until he went into debt, and its commander, Abū ʿUbaydah, forbade him.[^i5.360][^bukh4361] He slaughtered three camels, then three, then three.[^bukh4361][^s6.177] In another account he bought camels from a man of Juhaynah, to be paid for in dates at Madīnah. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ objected that he was running into debt with no property of his own, but Qays slaughtered a camel on each of three days before his commander stopped him.[^s6.177]
+Qays took part in the [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|expedition of al-Khabaṭ]]. When the army went hungry, he slaughtered camels and fed the men until he went into debt, and its commander, Abū ʿUbaydah, forbade him.[^i5.360][^bukh4361] He slaughtered three camels, then three, then three.[^bukh4361][^s6.177] In another account he bought camels from a man of [[Juhaynah]], to be paid for in dates at Madīnah. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ objected that he was running into debt with no property of his own, but Qays slaughtered a camel on each of three days before his commander stopped him.[^s6.177]
 
 On his return his father, hearing that he had been forbidden on the ground that the property was not his, made over to him four gardens, the least of which yielded fifty *wasq*.[^s6.178] When the Prophet ﷺ heard what Qays had done, he said that open-handedness was of the nature of the people of that house.[^s6.178][^i5.360]
 
@@ -61,7 +61,7 @@ It is also said that [[ʿAlī b. Abī Ṭālib|ʿAlī]] was ordered to take the 
 
 ### The expedition to Ṣudāʾ
 
-When the Prophet ﷺ left al-Jiʿrānah in 8 AH, he sent Qays towards Yemen with orders to enter the land of Ṣudāʾ, an Arab tribe. Qays encamped with four hundred Muslims near Qanāh, a valley in [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.211] A man of Ṣudāʾ then came to the Prophet ﷺ, asked him to call back the army and undertook to answer for his people, and the army was called back from Qanāh. Fifteen men of the tribe later came and accepted Islam.[^s6.211]
+When the Prophet ﷺ left [[al-Jiʿrānah]] in 8 AH, he sent Qays towards Yemen with orders to enter the land of Ṣudāʾ, an Arab tribe. Qays encamped with four hundred Muslims near Qanāh, a valley in [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.211] A man of Ṣudāʾ then came to the Prophet ﷺ, asked him to call back the army and undertook to answer for his people, and the army was called back from Qanāh. Fifteen men of the tribe later came and accepted Islam.[^s6.211]
 
 ## Generosity and judgement
 

@@ -44,7 +44,7 @@ Asʿad took Muṣʿab to the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓ
 ## Differing reports
 The name "the First Pledge of al-ʿAqabah" is used here for the pledge of the twelve. Al-Ṣāliḥī gives that title to the meeting of the year before, calls the pledge of the twelve the second, and calls the larger pledge the third.[^s3.194][^s3.197][^s3.201]
 
-In Jarīr b. Ḥāzim's report from Ibn Isḥāq, Muʿādh b. ʿAfrāʾ takes the place of ʿUqbah b. ʿĀmir among the first group. [[Mūsā b. ʿUqbah]], from al-Zuhrī from ʿUrwah, says that they were eight, and names among them Muʿādh b. ʿAfrāʾ, Dhakwān, ʿUbādah, Yazīd b. Thaʿlabah, Abū al-Haytham b. al-Tayyihān and ʿUwaym b. Sāʿidah.[^s3.195]
+In Jarīr b. Ḥāzim's report from Ibn Isḥāq, [[Muʿādh b. ʿAfrāʾ]] takes the place of ʿUqbah b. ʿĀmir among the first group. [[Mūsā b. ʿUqbah]], from al-Zuhrī from ʿUrwah, says that they were eight, and names among them Muʿādh b. ʿAfrāʾ, Dhakwān, ʿUbādah, Yazīd b. Thaʿlabah, [[Abū al-Haytham b. al-Tayyihān]] and ʿUwaym b. Sāʿidah.[^s3.195]
 
 In another report of Ibn Isḥāq the Prophet ﷺ sent Muṣʿab when the Anṣār wrote asking him to send him. Mūsā b. ʿUqbah also says this, but makes the second occasion the first. Al-Bayhaqī judged Ibn Isḥāq's account the fuller.[^s3.197]
 

@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:218, 358–360, 376–381); a
 
 *The delegation of Ṭayyiʾ under Zayd al-Khayl, and the coming of ʿAdī b. Ḥātim*
 
-The [[ʿĀm al-Wufūd|delegation]] (*wafd*) of Ṭayyiʾ, fifteen men headed by their chief Zayd al-Khayl of Banū Nabhān, came to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in [[al-Madīnah al-Munawwarah|Madīnah]] and accepted Islam. He renamed their chief Zayd al-Khayr.[^s6.358] Zayd came in the year 9.[^i2.513] Another man of the tribe, [[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]] ﵁, a Christian who had fled to al-Shām from the Prophet's ﷺ horsemen, also came to him and became a Muslim.[^s6.376][^s6.377][^s6.378]
+The [[ʿĀm al-Wufūd|delegation]] (*wafd*) of Ṭayyiʾ, fifteen men headed by their chief [[Zayd al-Khayr|Zayd al-Khayl]] of Banū Nabhān, came to the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ in [[al-Madīnah al-Munawwarah|Madīnah]] and accepted Islam. He renamed their chief Zayd al-Khayr.[^s6.358] Zayd came in the year 9.[^i2.513] Another man of the tribe, [[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]] ﵁, a Christian who had fled to al-Shām from the Prophet's ﷺ horsemen, also came to him and became a Muslim.[^s6.376][^s6.377][^s6.378]
 
 ## The delegation
 
@@ -58,7 +58,7 @@ The Prophet ﷺ said that perhaps ʿAdī was held back by the want he saw among 
 
 ## Zayd al-Khayl and the gold from Yemen
 
-[[Abū Saʿīd al-Khudrī]] ﵁ related that ʿAlī sent the Prophet ﷺ a piece of gold from Yemen in a tanned hide. He divided it among four men: [[ʿUyaynah b. Ḥiṣn|ʿUyaynah b. Badr]], [[al-Aqraʿ b. Ḥābis]], Zayd al-Khayl and a fourth, either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^bukh4351] In another report the fourth is ʿAlqamah b. ʿUlāthah. [[Quraysh]] and the [[al-Anṣār|Anṣār]] were angry that he gave to the chiefs of Najd and left them, and he said that he only sought to win their hearts.[^bukh3344] In Muslim's report Zayd is called Zayd al-Khayr.[^musl1064]
+[[Abū Saʿīd al-Khudrī]] ﵁ related that ʿAlī sent the Prophet ﷺ a piece of gold from Yemen in a tanned hide. He divided it among four men: [[ʿUyaynah b. Ḥiṣn|ʿUyaynah b. Badr]], [[al-Aqraʿ b. Ḥābis]], Zayd al-Khayl and a fourth, either ʿAlqamah or [[ʿĀmir b. al-Ṭufayl]].[^bukh4351] In another report the fourth is ʿAlqamah b. ʿUlāthah. [[Quraysh]] and the [[al-Anṣār|Anṣār]] were angry that he gave to the chiefs of Najd and left them, and he said that he only sought to win their hearts.[^bukh3344] In Muslim's report Zayd is called Zayd al-Khayr.[^musl1064]
 
 ## Disputes
 

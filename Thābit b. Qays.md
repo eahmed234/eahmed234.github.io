@@ -50,7 +50,7 @@ Thābit b. Qays b. Shammās ﵁ was a Companion from [[al-Khazraj]], the orator 
 He was Thābit b. Qays b. Shammās b. Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik b. Thaʿlabah b. Kaʿb b. al-Khazraj al-Anṣārī al-Khazrajī.[^i1.511] He belonged to Banū al-Ḥārith b. al-Khazraj,[^s6.288] and his mother was Hind.[^s11.395] His kunyah was Abū Muḥammad; it is also said to have been Abū ʿAbd al-Raḥmān.[^i1.511][^s11.378]
 
 ## Life with the Prophet ﷺ
-On the day of Buʿāth, al-Zabīr b. Bāṭā had done Thābit a favour by cutting his forelock.[^s5.014]
+On the day of [[Yawm Buʿāth|Buʿāth]], al-Zabīr b. Bāṭā had done Thābit a favour by cutting his forelock.[^s5.014]
 
 When the Messenger of Allāh ﷺ [[al-Hijrah ilā al-Madīnah|arrived at Madīnah]], Thābit gave a speech and said: "We will protect you from what we protect ourselves and our children from; so what is for us?" The Prophet ﷺ answered, "Paradise," and they said, "We are content."[^i1.511] It is said that in the [[al-Muʾākhāh|pairing of brothers]] he was joined with [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁; the other account gives ʿAmmār [[Ḥudhayfah b. al-Yamān]] ﵁ as his brother.[^s3.365]
 

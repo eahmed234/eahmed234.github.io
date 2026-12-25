@@ -63,7 +63,7 @@ He related that the people of the [[Ahl al-Ṣuffah|Ṣuffah]] were poor, and th
 
 He also related that he was among a hundred and thirty men with the Prophet ﷺ when one of them was found to have about a *ṣāʿ* of food, which was kneaded. A tall polytheist with dishevelled hair came driving sheep, and the Prophet ﷺ bought one. He cut a piece of its liver for every one of the hundred and thirty. All ate their fill, food remained in the two bowls, and they loaded it on the camel.[^bukh2618]
 
-At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ ordered him to take ʿĀʾishah up behind him and bring her to al-Tanʿīm so that she could perform ʿumrah.[^bukh1784][^musl1211] He carried her there on his camel.[^musl1211]
+At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ ordered him to take ʿĀʾishah up behind him and bring her to [[al-Tanʿīm]] so that she could perform ʿumrah.[^bukh1784][^musl1211] He carried her there on his camel.[^musl1211]
 
 ## The Prophet's ﷺ final illness
 
@@ -71,7 +71,7 @@ In his [[Wafāt al-Nabī|final illness]] the Prophet ﷺ told ʿĀʾishah: "Call
 
 As the Prophet ﷺ lay resting against ʿĀʾishah's chest, ʿAbd al-Raḥmān came in with a fresh tooth-stick (*siwāk*) with which he was cleaning his teeth. The Prophet ﷺ fixed his gaze on it, and ʿĀʾishah took it, broke off its end, prepared it and gave it to him, and he cleaned his teeth with it.[^bukh4438]
 
-The Prophet ﷺ was wrapped in a Yamanī robe (*ḥullah*) belonging to ʿAbdullāh b. Abī Bakr, which was then removed from him;[^musl941] in another wording the robe was ʿAbd al-Raḥmān's.[^s12.326]
+The Prophet ﷺ was wrapped in a Yamanī robe (*ḥullah*) belonging to [[ʿAbdullāh b. Abī Bakr]], which was then removed from him;[^musl941] in another wording the robe was ʿAbd al-Raḥmān's.[^s12.326]
 
 ## After the Prophet ﷺ
 

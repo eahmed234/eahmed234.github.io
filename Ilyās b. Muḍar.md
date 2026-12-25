@@ -48,7 +48,7 @@ In another version ʿĀmir killed the hare and ʿAmr offered to cook it, while �
 
 ## Descendants
 
-Among those traced to Ilyās through Mudrikah are al-Qārah, a tribe of Banū al-Hūn b. Khuzaymah proverbial for their archery,[^s2.412] and Liḥyān b. [[Banū Hudhayl|Hudhayl]] b. Mudrikah.[^s5.31] One genealogist, al-Hamdhānī, held that Banū Liḥyān were originally a remnant of Jurhum who joined Hudhayl and were attributed to them.[^s6.50] It is said that ʿAmr b. Luḥayy, who changed the religion of Ibrāhīm ﷺ, descended from Qamaʿah.[^s1.288]
+Among those traced to Ilyās through Mudrikah are al-Qārah, a tribe of Banū al-Hūn b. Khuzaymah proverbial for their archery,[^s2.412] and Liḥyān b. [[Banū Hudhayl|Hudhayl]] b. Mudrikah.[^s5.31] One genealogist, al-Hamdhānī, held that [[Banū Liḥyān]] were originally a remnant of Jurhum who joined Hudhayl and were attributed to them.[^s6.50] It is said that ʿAmr b. Luḥayy, who changed the religion of Ibrāhīm ﷺ, descended from Qamaʿah.[^s1.288]
 
 One view of the origin of [[Quraysh]] makes them the sons of Ilyās; Abū Manṣūr ʿAbd al-Qāhir b. Ṭāhir transmitted it from al-Tamīmiyyah and judged it sound.[^s1.281]
 

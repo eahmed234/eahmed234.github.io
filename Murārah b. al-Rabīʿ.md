@@ -30,7 +30,7 @@ Murārah b. al-Rabīʿ ﵁ was a well-known Companion of the [[al-Anṣār|Anṣ
 
 ## Lineage
 
-He was Murārah b. al-Rabīʿ al-Anṣārī al-Awsī, of Banū ʿAmr b. ʿAwf. It is said that he was originally of Quḍāʿah and an ally of Banū ʿAmr b. ʿAwf.[^i6.52]
+He was Murārah b. al-Rabīʿ al-Anṣārī al-Awsī, of [[Banū ʿAmr b. ʿAwf]]. It is said that he was originally of Quḍāʿah and an ally of Banū ʿAmr b. ʿAwf.[^i6.52]
 
 ## After Tabūk
 

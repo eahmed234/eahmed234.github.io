@@ -21,7 +21,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:133, 6:140–141, 6:192–195
 
 *The expedition to al-Ḥuraqāt of Juhaynah, in which Usāmah b. Zayd killed a man who had said "There is no god but Allāh"*
 
-The expedition to al-Ḥuraqāt was a force that [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ sent against al-Ḥuraqah of Juhaynah. It came upon the people in the morning and routed them.[^bukh6872] [[Usāmah b. Zayd]] ﵄ killed one of them after the man had said "There is no god but Allāh", and the Prophet ﷺ rebuked him for it.[^bukh4269] Whether Usāmah commanded the force, and which expedition it was, are disputed; the killing is also placed in an expedition of Ghālib b. ʿAbdillāh, either in Ramaḍān of the year 7 or in Ṣafar of the year 8.[^s6.193][^s6.140]
+The expedition to al-Ḥuraqāt was a force that [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ sent against al-Ḥuraqah of [[Juhaynah]]. It came upon the people in the morning and routed them.[^bukh6872] [[Usāmah b. Zayd]] ﵄ killed one of them after the man had said "There is no god but Allāh", and the Prophet ﷺ rebuked him for it.[^bukh4269] Whether Usāmah commanded the force, and which expedition it was, are disputed; the killing is also placed in an expedition of Ghālib b. ʿAbdillāh, either in Ramaḍān of the year 7 or in Ṣafar of the year 8.[^s6.193][^s6.140]
 
 ## The people
 

@@ -31,7 +31,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 
 On the road to [[al-Ṭāʾif]], the boundary of the Ḥaram is at ʿArafāt, in the bed of Namirah, seven miles from Makkah according to the majority; al-Azraqī put it at eleven miles.[^s1.201] Namirah is said to be part of ʿArafāt, and it is also said to be only near it.[^s1.202] The valley of ʿUranah forms a barrier between ʿArafah and al-Mashʿar al-Ḥarām at [[Muzdalifah]]; it belongs to the Ḥill and is not one of the sacred stations.[^s8.474] In the middle of the land of ʿArafāt stands Jabal al-Raḥmah, and at its foot are flat rocks, the recommended place of standing.[^musl1218b]
 
-The market of Dhū al-Majāz, held before Islam, was a *farsakh* from ʿArafāt,[^s1.396] and the market of ʿUkāẓ was also near ʿArafāt.[^s5.87]
+The market of Dhū al-Majāz, held before Islam, was a *farsakh* from ʿArafāt,[^s1.396] and the market of [[ʿUkāẓ]] was also near ʿArafāt.[^s5.87]
 
 ## Ibrāhīm and the name
 
@@ -49,7 +49,7 @@ The polytheists used to move on from ʿArafāt while the sun was still on the mo
 
 The Prophet ﷺ set out from [[Minā]] after sunrise on the Day of ʿArafah, a Friday.[^s8.468][^s8.471] Among the Companions some were making the talbiyah and others saying the takbīr, and he objected to neither.[^s8.468] Quraysh had no doubt that he would stop at al-Mashʿar al-Ḥarām, as they used to do before Islam, but he passed on to ʿArafah and alighted in a tent of hair that had been pitched for him at Namirah.[^musl1218] In passing on to ʿArafāt he followed Allāh's command: "Then pour forth from where the people poured forth".[^musl1218b]
 
-When the sun had passed the meridian, he had his she-camel al-Qaṣwāʾ saddled, came to the bottom of the valley and addressed the people from his mount.[^musl1218][^s8.468] He declared their blood and property sacred, laid down the blood feuds and usury of the Jāhiliyyah, charged them to fear Allāh regarding women, and left them the Book of Allāh.[^musl1218] Rabīʿah b. Umayyah b. Khalaf, who had a loud voice, called out his words to the people.[^s8.471] At the end he told them that they would be asked about him, and asked what they would say. They bore witness that he had conveyed the message, and he pointed to the sky and then to the people, saying three times: "O Allāh, bear witness."[^musl1218]
+When the sun had passed the meridian, he had his she-camel [[Dawābb al-Nabī|al-Qaṣwāʾ]] saddled, came to the bottom of the valley and addressed the people from his mount.[^musl1218][^s8.468] He declared their blood and property sacred, laid down the blood feuds and usury of the Jāhiliyyah, charged them to fear Allāh regarding women, and left them the Book of Allāh.[^musl1218] Rabīʿah b. Umayyah b. Khalaf, who had a loud voice, called out his words to the people.[^s8.471] At the end he told them that they would be asked about him, and asked what they would say. They bore witness that he had conveyed the message, and he pointed to the sky and then to the people, saying three times: "O Allāh, bear witness."[^musl1218]
 
 The [[al-Adhān|adhān]] and iqāmah were then given and he prayed Ẓuhr, then after a second iqāmah ʿAṣr, with no prayer between them.[^musl1218]
 

@@ -41,7 +41,7 @@ Zayd b. Thābit al-Anṣārī al-Khazrajī ﵁ was a Companion of [[Banū al-Naj
 
 ## Lineage and family
 
-He was Zayd b. Thābit b. al-Ḍaḥḥāk b. Zayd b. Lawdhān b. ʿAmr b. ʿAwf b. Ghanm b. Mālik b. al-Najjār, and his *kunyah* was Abū Saʿīd; it is also said to have been Abū Thābit, among other things.[^i2.490] His mother was al-Nawwār bint Mālik b. Muʿāwiyah b. ʿAdī. His father was killed on the day of Buʿāth, five years before the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^i2.491] His sons Khārijah and Sulaymān narrated from him.[^i2.491]
+He was Zayd b. Thābit b. al-Ḍaḥḥāk b. Zayd b. Lawdhān b. ʿAmr b. ʿAwf b. Ghanm b. Mālik b. al-Najjār, and his *kunyah* was Abū Saʿīd; it is also said to have been Abū Thābit, among other things.[^i2.490] His mother was al-Nawwār bint Mālik b. Muʿāwiyah b. ʿAdī. His father was killed on the day of [[Yawm Buʿāth|Buʿāth]], five years before the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^i2.491] His sons Khārijah and Sulaymān narrated from him.[^i2.491]
 
 ## The Prophet's arrival in Madīnah
 

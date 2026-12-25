@@ -61,7 +61,7 @@ Quṣayy took charge of the Kaʿbah and Makkah and gathered his people there fro
 
 He was the first of the sons of [[Kaʿb b. Luʾayy]] to attain a kingship in which his people obeyed him. He held the *ḥijābah* (keeping of the Kaʿbah), the *siqāyah* (giving the pilgrims drink), the *rifādah* (feeding them), the *nadwah* (council) and the *liwāʾ* (war banner), and so gathered all the honour of Makkah.[^s1.275]
 
-He built Dār al-Nadwah, where Quraysh gathered for consultation. No woman was given in marriage, no man of Quraysh married and no matter was discussed except in his house, and war banners were tied only there, by Quṣayy or one of his sons.[^s1.275] It was in this house that Quraysh later met to consult on what to do about the Prophet ﷺ.[^s3.231]
+He built [[Dār al-Nadwah]], where Quraysh gathered for consultation. No woman was given in marriage, no man of Quraysh married and no matter was discussed except in his house, and war banners were tied only there, by Quṣayy or one of his sons.[^s1.275] It was in this house that Quraysh later met to consult on what to do about the Prophet ﷺ.[^s3.231]
 
 Quṣayy is counted as one of the builders of the Kaʿbah, his being the seventh building, before [[Tajdīd al-Kaʿbah|that of Quraysh]].[^s1.164] He also renewed the boundary markers of the sanctuary that Ibrāhīm ﵊ had set up.[^s1.203]
 

@@ -25,7 +25,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (11:205–206); [[al-Iṣābah f
 
 *Mother of the Believers, called Umm al-Masākīn, "mother of the poor"*
 
-Zaynab bint Khuzaymah al-Hilāliyyah ﵂ was a wife of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ and one of the Mothers of the Believers. She was called Umm al-Masākīn because she fed the poor and gave them charity.[^i8.157] She stayed only a short while in his household and died in [[al-Madīnah al-Munawwarah|Madīnah]] during his lifetime.[^s11.206]
+Zaynab bint Khuzaymah al-Hilāliyyah ﵂ was a wife of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ and one of the [[Azwāj al-Nabī|Mothers of the Believers]]. She was called Umm al-Masākīn because she fed the poor and gave them charity.[^i8.157] She stayed only a short while in his household and died in [[al-Madīnah al-Munawwarah|Madīnah]] during his lifetime.[^s11.206]
 
 ## Lineage and family
 

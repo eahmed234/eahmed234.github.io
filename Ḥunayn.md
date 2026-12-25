@@ -48,7 +48,7 @@ He had the booty gathered and forbade taking anything from it unlawfully. In a r
 
 ## After the battle
 
-A party of the defeated Hawāzin, with Mālik, took refuge in al-Ṭāʾif.[^s6.206] When the Prophet ﷺ had finished with Ḥunayn, he sent [[Abū ʿĀmir al-Ashʿarī|Abū ʿĀmir]] ﵁ with an army to Awṭās, in the [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|expedition to Awṭās]].[^bukh4323] The captives and property were sent to al-Jiʿrānah and held there.[^s5.338][^s5.339] The Messenger ﷺ went on from Ḥunayn to the [[Ghazwat al-Ṭāʾif|siege of al-Ṭāʾif]] by way of Nakhlat al-Yamāniyyah,[^s5.382] and [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|divided the spoils at al-Jiʿrānah]] on his return.[^s5.338][^s5.382][^musl1253]
+A party of the defeated Hawāzin, with Mālik, took refuge in al-Ṭāʾif.[^s6.206] When the Prophet ﷺ had finished with Ḥunayn, he sent [[Abū ʿĀmir al-Ashʿarī|Abū ʿĀmir]] ﵁ with an army to Awṭās, in the [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|expedition to Awṭās]].[^bukh4323] The captives and property were sent to [[al-Jiʿrānah]] and held there.[^s5.338][^s5.339] The Messenger ﷺ went on from Ḥunayn to the [[Ghazwat al-Ṭāʾif|siege of al-Ṭāʾif]] by way of Nakhlat al-Yamāniyyah,[^s5.382] and [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|divided the spoils at al-Jiʿrānah]] on his return.[^s5.338][^s5.382][^musl1253]
 
 ## References
 

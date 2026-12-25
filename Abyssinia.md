@@ -46,7 +46,7 @@ Quraysh sent [[ʿAmr b. al-ʿĀṣ]] and ʿUmārah b. al-Walīd with gifts for t
 
 Some of the Abyssinians then rose against the Najāshī, saying that he had left their religion, and he satisfied them.[^s2.392] A man of the Abyssinians disputed his kingdom. [[al-Zubayr b. al-ʿAwwām]] ﵁ swam the Nile on an inflated waterskin to watch the battle and brought the Muslims the news that the Najāshī had won.[^s2.392]
 
-After [[Ghazwat Badr al-Kubrā|Badr]] Quraysh sent ʿAmr again, with ʿAbdullāh b. Abī Rabīʿah, and the Najāshī sent them back disappointed.[^s4.73] [[Ibn Isḥāq]] names ʿAbdullāh as ʿAmr's companion on the first embassy too; it is said that the sound view is that the companion then was ʿUmārah.[^s2.395]
+After [[Ghazwat Badr al-Kubrā|Badr]] Quraysh sent ʿAmr again, with [[ʿAbdullāh b. Abī Rabīʿah]], and the Najāshī sent them back disappointed.[^s4.73] [[Ibn Isḥāq]] names ʿAbdullāh as ʿAmr's companion on the first embassy too; it is said that the sound view is that the companion then was ʿUmārah.[^s2.395]
 
 ## Life in Abyssinia
 

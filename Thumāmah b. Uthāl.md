@@ -33,7 +33,7 @@ The Prophet ﷺ sent horsemen towards Najd, and they brought back Thumāmah and 
 
 In another version Thumāmah had earlier come to the Prophet ﷺ as the envoy of [[Musaylimah al-Kadhdhāb|Musaylimah]] and wanted to assassinate him, and the Prophet ﷺ prayed to be given power over him. He then entered [[al-Madīnah al-Munawwarah|Madīnah]] while still a polytheist, intending the ʿumrah, lost his way in it and was seized.[^s6.71]
 
-Another account gives a later date and a different occasion. In Rajab of 9 AH the Prophet ﷺ sent al-ʿAlāʾ b. al-Ḥaḍramī to al-Mundhir b. Sāwā, who accepted Islam. On his way back al-ʿAlāʾ passed through al-Yamāmah, where Thumāmah asked him, "Are you the messenger of Muḥammad?" When he said yes, Thumāmah told him, "You will never reach him." Thumāmah's uncle ʿĀmir asked him what he had against the man. The Prophet ﷺ said, "O Allāh, guide ʿĀmir and give me power over Thumāmah," and ʿĀmir accepted Islam and Thumāmah was taken captive.[^i3.471]
+Another account gives a later date and a different occasion. In Rajab of 9 AH the Prophet ﷺ sent [[al-ʿAlāʾ b. al-Ḥaḍramī]] to al-Mundhir b. Sāwā, who accepted Islam. On his way back al-ʿAlāʾ passed through al-Yamāmah, where Thumāmah asked him, "Are you the messenger of Muḥammad?" When he said yes, Thumāmah told him, "You will never reach him." Thumāmah's uncle ʿĀmir asked him what he had against the man. The Prophet ﷺ said, "O Allāh, guide ʿĀmir and give me power over Thumāmah," and ʿĀmir accepted Islam and Thumāmah was taken captive.[^i3.471]
 
 After the capture the Prophet ﷺ went back to his household, had what food they had gathered and sent to him, and ordered that his milch camel be taken to him morning and evening, but this did not suffice Thumāmah.[^s6.71][^s6.72]
 
@@ -70,7 +70,7 @@ When Sajāḥ marched on al-Yamāmah, Musaylimah was occupied with fighting Thum
 
 ## Death
 
-Thumāmah and those of his people who obeyed him set out and joined al-ʿAlāʾ al-Ḥaḍramī, and he fought alongside him against the apostates of al-Baḥrayn. After the victory Thumāmah bought a suit of clothes (*ḥullah*) that had belonged to the apostates' chief. Some men of Banū Qays b. Thaʿlabah saw it on him, thought that he had killed the man and stripped him, and killed Thumāmah.[^i1.526]
+Thumāmah and those of his people who obeyed him set out and joined al-ʿAlāʾ al-Ḥaḍramī, and he fought alongside him against the apostates of [[al-Baḥrayn]]. After the victory Thumāmah bought a suit of clothes (*ḥullah*) that had belonged to the apostates' chief. Some men of Banū Qays b. Thaʿlabah saw it on him, thought that he had killed the man and stripped him, and killed Thumāmah.[^i1.526]
 
 ## References
 

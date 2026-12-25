@@ -67,7 +67,7 @@ He also asked for water that had stood overnight. Entering a garden of one of th
 
 ## Vessels and manner of drinking
 
-Anas had a cup of the Prophet's ﷺ which had cracked and had been bound with silver, and in which, he said, he had very often given him to drink. He is also reported to have said of a cup that he had given him every drink in it: milk, *nabīdh*, honey and water, and to have brought out a thick wooden cup of his banded with iron.[^s7.232] A glass cup is reported as a gift of al-Muqawqis; the editors grade its chain weak.[^s7.232n]
+Anas had a cup of the Prophet's ﷺ which had cracked and had been bound with silver, and in which, he said, he had very often given him to drink. He is also reported to have said of a cup that he had given him every drink in it: milk, *nabīdh*, honey and water, and to have brought out a thick wooden cup of his banded with iron.[^s7.232] A glass cup is reported as a gift of [[al-Muqawqis]]; the editors grade its chain weak.[^s7.232n]
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] gave him water of [[Zamzam]] and he drank it standing.[^bukh1637] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ also drank standing and said that he had seen the Prophet ﷺ do as he had done,[^bukh5616] while Anas related that he rebuked drinking standing.[^musl2024] In a report with a good chain ʿAlī said that he had seen him drink both standing and seated.[^s7.236]
 

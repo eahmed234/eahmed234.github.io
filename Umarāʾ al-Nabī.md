@@ -43,7 +43,7 @@ When he appointed a commander over an army or an expedition, he charged him in p
 
 He held his officers to account. He appointed Ibn al-Lutbiyyah (also given as Ibn al-Utbiyyah) over the *ṣadaqāt* (alms dues) of [[Banū Sulaym]]. On his return the man set aside part of what he had brought as a gift made to him. The Prophet ﷺ asked why he had not stayed in his father's and mother's house to see whether the gift would come to him, and warned in an address that whoever took anything of this wealth without right would come carrying it on the Day of Resurrection.[^bukh7197][^musl1832]
 
-When he heard that the Persians had made the daughter of Kisrā their ruler, he said: "A people who entrust their affair to a woman will not prosper."[^bukh4425]
+When he heard that the Persians had made the daughter of [[Kisrā]] their ruler, he said: "A people who entrust their affair to a woman will not prosper."[^bukh4425]
 
 Other reports speak of the burden of office. In one the Prophet ﷺ said that command begins with blame and ends with regret, with punishment on the Day of Resurrection.[^s11.336] In a *mursal* report it is "a door of hardship" except for one on whom Allāh has mercy.[^s11.336] When [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ asked to be put over something he could live on, the Prophet ﷺ told him to look to himself; and to a man appointed over the *ṣadaqah* who asked him to choose for him, he said: "Sit in your house."[^s11.336]
 
@@ -69,9 +69,9 @@ The Prophet ﷺ also sent Khālid b. al-Walīd ﵁ to al-Yaman and afterwards se
 
 Before leaving for Madīnah in the year of the [[Fatḥ Makkah|Conquest]], the Prophet ﷺ left [[ʿAttāb b. Asīd]] in charge of Makkah.[^s5.406] ʿAttāb was over Makkah and the holding of the Ḥajj for the Muslims in the year 8, when he was under twenty.[^s11.340] His age is also given as some years over twenty.[^s5.406]
 
-[[Abū Sufyān b. Ḥarb]] ﵁ was appointed over Najrān, [[Yazīd b. Abī Sufyān]] ﵁ over Taymāʾ, and ʿAmr b. al-ʿĀṣ ﵁ over ʿUmān.[^s11.340]
+[[Abū Sufyān b. Ḥarb]] ﵁ was appointed over [[Najrān]], [[Yazīd b. Abī Sufyān]] ﵁ over Taymāʾ, and ʿAmr b. al-ʿĀṣ ﵁ over ʿUmān.[^s11.340]
 
-The Prophet ﷺ made peace with the people of al-Baḥrayn and put [[al-ʿAlāʾ b. al-Ḥaḍramī]] ﵁ over them.[^bukh3158] Over [[Banū Thaqīf|Thaqīf]] he put [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁, because he knew of his eagerness for Islam.[^s6.298]
+The Prophet ﷺ made peace with the people of [[al-Baḥrayn]] and put [[al-ʿAlāʾ b. al-Ḥaḍramī]] ﵁ over them.[^bukh3158] Over [[Banū Thaqīf|Thaqīf]] he put [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁, because he knew of his eagerness for Islam.[^s6.298]
 
 ## Collectors of the alms dues
 
@@ -115,7 +115,7 @@ Al-Muhājir had not yet set out for his province when the Prophet ﷺ died, and 
 - **The month of that Ḥajj.** There are two views: that it fell in Dhū al-Ḥijjah, or that it fell in Dhū al-Qaʿdah because of the postponing of months.[^s11.338]
 - **The deputy at the Conquest.** It is also said that Ibn Umm Maktūm was left over Madīnah, but the view that it was Abū Ruhm is the sound one.[^s5.212]
 - **Abū Bakr in Usāmah's army.** Muḥammad b. ʿUmar [[al-Wāqidī]] and [[Ibn Saʿd]] say that he was among those ordered to go; Ibn Taymiyyah denied it, since the Prophet ﷺ had appointed him to lead the prayer during his illness.[^s6.250] Al-Ṣāliḥī answers that the army was intended before the illness began, and that when it grew severe the Prophet ﷺ excepted Abū Bakr.[^s6.251]
-- **The expedition to al-Ḥuraqāt.** The apparent meaning of al-Bukhārī's chapter title is that Usāmah commanded it, while the writers on the campaigns place his killing of a man there in an expedition under Ghālib b. ʿAbdillāh in Ramaḍān of the year 7. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that the title does not state that Usāmah was commander; if he was, [[al-Bukhārī]] is right, since he received no command until after his father was killed at Muʾtah, and if that is not established, the view of the writers on the campaigns is preferable.[^s6.193] It has also been judged that going by what al-Bukhārī has is perhaps the preferable, indeed the correct, course.[^s6.193]
+- **The expedition to [[Sariyyat al-Ḥuraqāt|al-Ḥuraqāt]].** The apparent meaning of al-Bukhārī's chapter title is that Usāmah commanded it, while the writers on the campaigns place his killing of a man there in an expedition under Ghālib b. ʿAbdillāh in Ramaḍān of the year 7. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that the title does not state that Usāmah was commander; if he was, [[al-Bukhārī]] is right, since he received no command until after his father was killed at Muʾtah, and if that is not established, the view of the writers on the campaigns is preferable.[^s6.193] It has also been judged that going by what al-Bukhārī has is perhaps the preferable, indeed the correct, course.[^s6.193]
 
 ## References
 

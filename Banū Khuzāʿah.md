@@ -35,13 +35,13 @@ Banū Khuzāʿah were a tribe of Tihāmah.[^bukh2731] They once controlled al-Ab
 
 The Prophet ﷺ named ʿAmr b. Luḥayy b. Qamaʿah b. Khindif as the father of Khuzāʿah.[^bukh3520] He said that he had seen this ʿAmr, father of the Banū Kaʿb, dragging his intestines in the Fire.[^musl2856] In another wording the man is ʿAmr b. ʿĀmir b. Luḥayy al-Khuzāʿī, the first to set animals loose as *sāʾibah*s, that is, to release them for their gods so that nothing was loaded on them.[^bukh3521] Khuzāʿah is also described as a clan of al-Azd, so named because they broke away from their people and stayed at Makkah.[^s6.212] Their name is likewise explained by their dispersal at Makkah.[^s6.274]
 
-Among their branches were the Banū Kaʿb,[^musl2856] the Banū Mulayḥ b. ʿAmr[^s2.169] and Ghubshān.[^s1.187] The Banū al-Muṣṭaliq were also a branch of Khuzāʿah, named after Jadhīmah b. Saʿd, whose nickname was al-Muṣṭaliq.[^s4.355]
+Among their branches were the Banū Kaʿb,[^musl2856] the Banū Mulayḥ b. ʿAmr[^s2.169] and Ghubshān.[^s1.187] The [[Banū al-Muṣṭaliq]] were also a branch of Khuzāʿah, named after Jadhīmah b. Saʿd, whose nickname was al-Muṣṭaliq.[^s4.355]
 
 Their country lay in Tihāmah,[^bukh2731] the lands of the Ḥijāz that descend from Najd, Makkah among them.[^s4.315] Al-Watīr, a place below Makkah, was one of their dwelling places,[^s5.201] and al-Muraysīʿ, a day's journey from al-Furʿ, was a water of theirs.[^s4.355]
 
 ## Makkah before Islam
 
-When Jurhum acted wrongfully in Makkah, Banū Bakr b. ʿAbd Manāt of [[Banū Kinānah|Kinānah]] and Ghubshān of Khuzāʿah fought them, defeated them and drove them out.[^s1.187] Khuzāʿah controlled al-Abṭaḥ, while Quraysh lived in the ravines, hills and outskirts around Makkah.[^s1.274]
+When Jurhum acted wrongfully in Makkah, [[Banū Bakr b. ʿAbd Manāt]] of [[Banū Kinānah|Kinānah]] and Ghubshān of Khuzāʿah fought them, defeated them and drove them out.[^s1.187] Khuzāʿah controlled al-Abṭaḥ, while Quraysh lived in the ravines, hills and outskirts around Makkah.[^s1.274]
 
 Ḥulayl b. Ḥubshiyyah al-Khuzāʿī had charge of the Kaʿbah and the affairs of Makkah when he married his daughter Ḥubbā to [[Quṣayy b. Kilāb|Quṣayy]]. At his death he left the guardianship to her, but she said that she could not open and close the door, and the guardianship was given to his son Abū Ghubshān, from whom Quṣayy bought it for a skin of wine and a young riding camel. Khuzāʿah objected and resolved to drive Quṣayy and Quraysh out of Makkah. With Banū Bakr they fought him fiercely, until both sides accepted the arbitration of Yaʿmar b. ʿAwf. He ruled that Quṣayy had the better right to the Kaʿbah and Makkah, annulled the blood of Khuzāʿah that Quraysh had shed, and required blood-money for those of Quraysh and Kinānah whom Khuzāʿah and Banū Bakr had struck.[^s1.274] Ḥubbā was the mother of [[ʿAbd Manāf b. Quṣayy]].[^s1.272]
 

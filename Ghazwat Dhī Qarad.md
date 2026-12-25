@@ -56,7 +56,7 @@ The Prophet ﷺ suggested that Abū ʿAyyāsh give his horse to a better horsema
 
 ### Muḥraz
 
-Muḥraz b. Naḍlah, called al-Akhram and also Qumayr, was the first to reach the raiders. He rode a horse of Maḥmūd b. Maslamah, which women of [[Banū ʿAbd al-Ashhal]] had offered him when it grew restless at the alarm.[^s5.98] A day before, he had told of a dream in which the heavens were opened to him as far as the Lote Tree of the Boundary and he was told that this was his abode; [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ interpreted it as martyrdom.[^s5.98]
+Muḥraz b. Naḍlah, called al-Akhram and also Qumayr, was the first to reach the raiders. He rode a horse of [[Maḥmūd b. Maslamah]], which women of [[Banū ʿAbd al-Ashhal]] had offered him when it grew restless at the alarm.[^s5.98] A day before, he had told of a dream in which the heavens were opened to him as far as the Lote Tree of the Boundary and he was told that this was his abode; [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ interpreted it as martyrdom.[^s5.98]
 
 Salamah saw the horsemen coming through the trees, al-Akhram first, then Abū Qatādah, then al-Miqdād, and the polytheists fled. He seized al-Akhram's reins and warned him not to let himself be cut off before the Prophet ﷺ arrived. Al-Akhram asked him, if he believed in Allāh and the Last Day, not to stand between him and martyrdom, and Salamah let him go. Al-Akhram met ʿAbd al-Raḥmān b. ʿUyaynah, whose horse stumbled; ʿAbd al-Raḥmān killed him with a spear and took his horse. Abū Qatādah then overtook ʿAbd al-Raḥmān, lost his own mount in the exchange of thrusts, killed him and took the horse.[^s5.98]
 
@@ -70,9 +70,9 @@ When the enemy saw the Prophet ﷺ and his Companions coming, they fled.[^s5.100
 
 ## The Prophet ﷺ at Dhū Qarad
 
-The Prophet ﷺ set out on Wednesday morning, helmeted in iron.[^s5.100] He appointed [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ over Madīnah and left [[Saʿd b. ʿUbādah]] ﵁ with three hundred of his people to guard it.[^s5.100] His standard, al-ʿUqāb, was carried by Saʿd b. Zayd, and the watchword was *amit, amit*. He prayed the prayer of fear that day.[^s5.101]
+The Prophet ﷺ set out on Wednesday morning, helmeted in iron.[^s5.100] He appointed [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ over Madīnah and left [[Saʿd b. ʿUbādah]] ﵁ with three hundred of his people to guard it.[^s5.100] His standard, al-ʿUqāb, was carried by Saʿd b. Zayd, and the watchword was *amit, amit*. He prayed the [[Ṣalāt al-Khawf|prayer of fear]] that day.[^s5.101]
 
-In Ibn Isḥāq's account the Muslims passed the body of Ḥabīb b. ʿUyaynah, covered in Abū Qatādah's cloak, and thought that Abū Qatādah had been killed. The Prophet ﷺ explained that the dead man had been killed by Abū Qatādah, who had left his cloak on him to show it.[^s5.100] Reinforcements also came from Banū ʿAmr b. ʿAwf, riding and on foot, and reached him at Dhū Qarad.[^s5.101] Saʿd b. ʿUbādah sent loads of dates and ten camels for slaughter.[^s5.102]
+In Ibn Isḥāq's account the Muslims passed the body of Ḥabīb b. ʿUyaynah, covered in Abū Qatādah's cloak, and thought that Abū Qatādah had been killed. The Prophet ﷺ explained that the dead man had been killed by Abū Qatādah, who had left his cloak on him to show it.[^s5.100] Reinforcements also came from [[Banū ʿAmr b. ʿAwf]], riding and on foot, and reached him at Dhū Qarad.[^s5.101] Saʿd b. ʿUbādah sent loads of dates and ten camels for slaughter.[^s5.102]
 
 The Prophet ﷺ came with the people, and Salamah told him that he had kept the raiders from the water, that they were thirsty, and that men should be sent against them at once. He replied, «يا ابن الأكوع ملكت، فأسجح» ("O son of al-Akwaʿ, you have gained the upper hand, so be lenient").[^bukh4194][^musl1806] In another report Salamah found him at that water, where Bilāl had roasted for him the hump and liver of a recovered she-camel. Salamah asked for a hundred chosen men so that he could leave none of the raiders to carry the news. The Prophet ﷺ laughed until his back teeth showed in the firelight and asked whether he would really do it. When Salamah said that he would, the Prophet ﷺ told him to be lenient, and said that the raiders were then being given their evening drink (in one wording, being entertained as guests) in the land of Ghaṭafān. A man of Ghaṭafān came and said that someone had slaughtered a camel for them, and that when they had skinned it they saw dust and fled.[^s5.102]
 
@@ -122,7 +122,7 @@ In Salamah's account Abū Qatādah killed ʿAbd al-Raḥmān b. ʿUyaynah.[^s5.9
 
 ### The camels
 
-Salamah's account is that he recovered all the camels of the Prophet ﷺ. Ibn Isḥāq, Ibn Saʿd and others held that only ten were recovered. Al-Ṣāliḥī relied on Salamah's account because its chain is sound.[^s5.107] Salamah's account also has the Prophet ﷺ riding al-ʿAḍbāʾ on the return, while in the report of ʿImrān b. Ḥuṣayn it was Abū Dharr's wife who took it from the enemy and rode it.[^s5.107]
+Salamah's account is that he recovered all the camels of the Prophet ﷺ. Ibn Isḥāq, Ibn Saʿd and others held that only ten were recovered. Al-Ṣāliḥī relied on Salamah's account because its chain is sound.[^s5.107] Salamah's account also has the Prophet ﷺ riding al-ʿAḍbāʾ on the return, while in the report of [[ʿImrān b. Ḥuṣayn]] it was Abū Dharr's wife who took it from the enemy and rode it.[^s5.107]
 
 ## References
 

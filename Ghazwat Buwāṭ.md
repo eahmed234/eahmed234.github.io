@@ -40,7 +40,7 @@ He reached Buwāṭ, met no fighting, and returned to Madīnah.[^s4.15][^s4.14]
 
 ## The place
 
-Buwāṭ is a mountain of the mountains of Juhaynah, on the side of Raḍwā, a mountain at Yanbuʿ; between it and Madīnah are four *burud*.[^s4.15]
+Buwāṭ is a mountain of the mountains of [[Juhaynah]], on the side of Raḍwā, a mountain at Yanbuʿ; between it and Madīnah are four *burud*.[^s4.15]
 
 ## Disputes
 

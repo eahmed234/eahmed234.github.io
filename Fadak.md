@@ -22,7 +22,7 @@ Fadak was a village at [[Khaybar]].[^s7.91] Its Jewish inhabitants made peace wi
 
 ## Location
 
-The distance of Fadak from [[al-Madīnah al-Munawwarah|al-Madīnah]] is differently given. Al-Majd the lexicographer and al-Qāḍī ʿIyāḍ put it at two days, and it is also said to be three. [[Ibn Saʿd]] put it at six nights, which al-Sayyid thought correct. The author of *al-Nūr* doubted this, having been told by a man of al-Madīnah that the two were two days apart.[^s6.97] A water called al-Ghamj lay between Khaybar and Fadak,[^s6.97] as did Janaf, a water of Banū Fazārah.[^s5.169]
+The distance of Fadak from [[al-Madīnah al-Munawwarah|al-Madīnah]] is differently given. Al-Majd the lexicographer and al-Qāḍī ʿIyāḍ put it at two days, and it is also said to be three. [[Ibn Saʿd]] put it at six nights, which al-Sayyid thought correct. The author of *al-Nūr* doubted this, having been told by a man of al-Madīnah that the two were two days apart.[^s6.97] A water called al-Ghamj lay between Khaybar and Fadak,[^s6.97] as did Janaf, a water of [[Banū Fazārah]].[^s5.169]
 
 ## Before the hijrah
 

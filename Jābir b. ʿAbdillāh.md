@@ -54,7 +54,7 @@ Jābir said that he was not present at [[Ghazwat Badr al-Kubrā|Badr]] or Uḥud
 
 His father was the first to be killed.[^bukh1351] Jābir kept uncovering his face and weeping; people told him to stop, but the Prophet ﷺ did not. When his aunt Fāṭimah wept, the Prophet ﷺ said: "Whether you weep or not, the angels kept shading him with their wings until you raised him."[^bukh1244] His father was buried in one grave with another man. Jābir was not content to leave him so, and after six months took him out and found him, apart from a little at his ear, as on the day he had buried him.[^bukh1351]
 
-Of the verse "When two parties among you were about to lose heart" (3:122, [[Sūrat Āl ʿImrān]]), Jābir said that it came down about [[Banū Salimah]], his own clan, and Banū Ḥārithah, and that he would not wish it had not come down, since it goes on to say that Allāh was their ally.[^bukh4051][^musl2505]
+Of the verse "When two parties among you were about to lose heart" (3:122, [[Sūrat Āl ʿImrān]]), Jābir said that it came down about [[Banū Salimah]], his own clan, and [[Banū Ḥārithah]], and that he would not wish it had not come down, since it goes on to say that Allāh was their ally.[^bukh4051][^musl2505]
 
 ### The debt and the sisters
 
@@ -76,7 +76,7 @@ While the Muslims were digging on the day of [[Ghazwat al-Khandaq|the Trench]], 
 
 ### Dhāt al-Riqāʿ and the camel
 
-Jābir related that the Prophet ﷺ led the prayer of fear on the campaign of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]].[^bukh4125] Many signs occurred on that expedition, and he narrated most of them.[^s5.175]
+Jābir related that the Prophet ﷺ led the [[Ṣalāt al-Khawf|prayer of fear]] on the campaign of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]].[^bukh4125] Many signs occurred on that expedition, and he narrated most of them.[^s5.175]
 
 On the expedition against Banū Thaʿlabah his water-camel lagged until the people had gone on. The Prophet ﷺ blew into a cup of water, sprinkled it on the animal, prodded and struck it with a stick and told him to mount. It then vied with the Prophet's ﷺ own she-camel, and Jābir held it back out of bashfulness before him.[^s5.177] In another report, of an unnamed campaign, the Prophet ﷺ bought the camel from him for an *ūqiyyah*, had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ weigh it out generously at the mosque, and then told him, "Take your camel, and its price is yours."[^bukh2097] Jābir said that on "the night of the camel" the Prophet ﷺ asked forgiveness for him twenty-five times.[^i1.546]
 
@@ -112,7 +112,7 @@ He also related that a caravan arrived one Friday while they were with the Proph
 
 ## After the Prophet ﷺ
 
-The Prophet ﷺ had promised Jābir a gift from the wealth of al-Baḥrayn, which did not arrive before his death. When it came, Abū Bakr had it proclaimed that anyone owed a promise or a debt by the Prophet ﷺ should come forward. He gave Jābir a double handful, which came to five hundred, and told him to take twice as much again.[^bukh2296] Jābir had a circle in the Prophet's ﷺ mosque where people took knowledge from him.[^i1.546] When al-Ḥajjāj came, Jābir was asked about the times of prayer.[^bukh560] He transmitted 1,540 ḥadīths.[^b12.281]
+The Prophet ﷺ had promised Jābir a gift from the wealth of [[al-Baḥrayn]], which did not arrive before his death. When it came, Abū Bakr had it proclaimed that anyone owed a promise or a debt by the Prophet ﷺ should come forward. He gave Jābir a double handful, which came to five hundred, and told him to take twice as much again.[^bukh2296] Jābir had a circle in the Prophet's ﷺ mosque where people took knowledge from him.[^i1.546] When al-Ḥajjāj came, Jābir was asked about the times of prayer.[^bukh560] He transmitted 1,540 ḥadīths.[^b12.281]
 
 ## Death
 

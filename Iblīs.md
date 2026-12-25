@@ -41,7 +41,7 @@ When those of the [[al-Anṣār|Anṣār]] who accepted Islam did so at [[Bayʿa
 
 ## The council of Quraysh
 
-When Quraysh met in Dār al-Nadwah to decide what to do about the Prophet ﷺ, Iblīs stood at the door in the guise of a venerable old man in a coarse cloak. He said he was from Najd, had heard what they were meeting about and might have counsel for them, and they let him in. He rejected the proposal to shut the Prophet ﷺ up in irons, and then the proposal to banish him. When [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] proposed that a young man from every tribe strike him together, he declared that this was the only opinion he could see.[^s3.231][^s3.232]
+When Quraysh met in [[Dār al-Nadwah]] to decide what to do about the Prophet ﷺ, Iblīs stood at the door in the guise of a venerable old man in a coarse cloak. He said he was from Najd, had heard what they were meeting about and might have counsel for them, and they let him in. He rejected the proposal to shut the Prophet ﷺ up in irons, and then the proposal to banish him. When [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] proposed that a young man from every tribe strike him together, he declared that this was the only opinion he could see.[^s3.231][^s3.232]
 
 ## Badr
 

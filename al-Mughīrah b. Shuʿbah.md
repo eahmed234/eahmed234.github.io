@@ -43,13 +43,13 @@ He was a tall, large man with reddish hair, a large head, thick forearms and bro
 
 He recounted that the first day he knew the Messenger of Allāh ﷺ, he was walking with [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] in the lanes of [[Makkah al-Mukarramah|Makkah]] when they met him, and he called Abū Jahl to Allāh.[^s2.352]
 
-In the Jāhiliyyah al-Mughīrah had kept company with some people, then killed them and took their property. When he came and accepted Islam, the Prophet ﷺ said: "As for Islam, I accept it; as for the property, I have nothing to do with it."[^bukh2731] The dead were thirteen men of Thaqīf, killed on their return from al-Muqawqis, and ʿUrwah b. Masʿūd paid their blood-money. His Islam was in the year of [[Ghazwat al-Khandaq|al-Khandaq]].[^b11.220] It preceded the *ʿumrah* of [[al-Ḥudaybiyah]].[^i6.156]
+In the Jāhiliyyah al-Mughīrah had kept company with some people, then killed them and took their property. When he came and accepted Islam, the Prophet ﷺ said: "As for Islam, I accept it; as for the property, I have nothing to do with it."[^bukh2731] The dead were thirteen men of Thaqīf, killed on their return from [[al-Muqawqis]], and ʿUrwah b. Masʿūd paid their blood-money. His Islam was in the year of [[Ghazwat al-Khandaq|al-Khandaq]].[^b11.220] It preceded the *ʿumrah* of [[al-Ḥudaybiyah]].[^i6.156]
 
 ## With the Prophet ﷺ
 
 ### Al-Ḥudaybiyah
 
-He was present at al-Ḥudaybiyah and at the [[Bayʿat al-Riḍwān|Pledge of al-Riḍwān]].[^i6.156] While ʿUrwah b. Masʿūd was negotiating for [[Quraysh]], al-Mughīrah stood at the Prophet's ﷺ head with a sword and wearing a helmet. Whenever ʿUrwah reached for the Prophet's ﷺ beard, he struck his hand with the end of the scabbard and told him to keep it back from the beard of the Messenger of Allāh ﷺ.[^bukh2731] In another account he added that it was not fitting for a polytheist to touch it. ʿUrwah asked who this was, and the Prophet ﷺ smiled and said: "This is your nephew al-Mughīrah b. Shuʿbah." ʿUrwah then reproached him for his act of treachery at ʿUkāẓ.[^s5.44]
+He was present at al-Ḥudaybiyah and at the [[Bayʿat al-Riḍwān|Pledge of al-Riḍwān]].[^i6.156] While ʿUrwah b. Masʿūd was negotiating for [[Quraysh]], al-Mughīrah stood at the Prophet's ﷺ head with a sword and wearing a helmet. Whenever ʿUrwah reached for the Prophet's ﷺ beard, he struck his hand with the end of the scabbard and told him to keep it back from the beard of the Messenger of Allāh ﷺ.[^bukh2731] In another account he added that it was not fitting for a polytheist to touch it. ʿUrwah asked who this was, and the Prophet ﷺ smiled and said: "This is your nephew al-Mughīrah b. Shuʿbah." ʿUrwah then reproached him for his act of treachery at [[ʿUkāẓ]].[^s5.44]
 
 ### Dhāt al-Salāsil
 
@@ -61,7 +61,7 @@ He took part with the Prophet ﷺ in the [[Ghazwat Tabūk|campaign of Tabūk]]. 
 
 ### Scribe and questioner
 
-Al-Mughīrah wrote for the Prophet ﷺ. Among the documents he wrote were a guarantee for the bishops of Najrān, their priests, monks and followers, a grant to Yazīd b. al-Muḥajjal al-Ḥārithī and a letter for ʿĀmir b. al-Aswad al-Ṭāʾī.[^s11.393] The document for the bishop Abū al-Ḥārith and the bishops of [[Wafd Najrān|Najrān]] promised that no bishop, monk or priest would be removed from his office, and al-Mughīrah wrote it. He was also a witness to the written terms of peace with them.[^s6.420]
+Al-Mughīrah wrote for the Prophet ﷺ. Among the documents he wrote were a guarantee for the bishops of [[Najrān]], their priests, monks and followers, a grant to Yazīd b. al-Muḥajjal al-Ḥārithī and a letter for ʿĀmir b. al-Aswad al-Ṭāʾī.[^s11.393] The document for the bishop Abū al-Ḥārith and the bishops of [[Wafd Najrān|Najrān]] promised that no bishop, monk or priest would be removed from his office, and al-Mughīrah wrote it. He was also a witness to the written terms of peace with them.[^s6.420]
 
 When he came to Najrān he was asked how the Qurʾān could say "O sister of Hārūn" when Mūsā was so long before ʿĪsā. He put the question to the Prophet ﷺ, who said that they used to name after their prophets and the righteous before them.[^musl2135] He also said that no one had asked the Prophet ﷺ about the Dajjāl more than he had. The Prophet ﷺ asked him why it troubled him and told him that it would not harm him.[^musl2152]
 
@@ -79,7 +79,7 @@ When the Prophet ﷺ died and had been covered with a cloth, al-Mughīrah came w
 
 ### Campaigns
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent him to the people of al-Nujayr,[^i6.157] and to al-Baḥrayn.[^b11.221] He was present at al-Yamāmah and at the conquests of al-Shām and al-ʿIrāq.[^i6.156] His eye was injured at al-Yarmūk.[^i6.157] He then came from al-Shām with reinforcements sent by [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ to [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁.[^b9.630] When the armies faced each other at [[Ghazwat al-Qādisiyyah|al-Qādisiyyah]], Rustam asked Saʿd for an intelligent man, and Saʿd sent al-Mughīrah.[^b9.621] In the campaign against the Persians under al-Nuʿmān b. Muqarrin, when Kisrā's governor came out with forty thousand, al-Mughīrah spoke for the Muslims. He told him that their Prophet ﷺ had commanded them to fight until the Persians worshipped Allāh alone or paid the *jizyah*.[^bukh3159]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent him to the people of al-Nujayr,[^i6.157] and to [[al-Baḥrayn]].[^b11.221] He was present at al-Yamāmah and at the conquests of al-Shām and al-ʿIrāq.[^i6.156] His eye was injured at al-Yarmūk.[^i6.157] He then came from al-Shām with reinforcements sent by [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ to [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁.[^b9.630] When the armies faced each other at [[Ghazwat al-Qādisiyyah|al-Qādisiyyah]], Rustam asked Saʿd for an intelligent man, and Saʿd sent al-Mughīrah.[^b9.621] In the campaign against the Persians under al-Nuʿmān b. Muqarrin, when Kisrā's governor came out with forty thousand, al-Mughīrah spoke for the Muslims. He told him that their Prophet ﷺ had commanded them to fight until the Persians worshipped Allāh alone or paid the *jizyah*.[^bukh3159]
 
 ### Governorships under ʿUmar and ʿUthmān
 

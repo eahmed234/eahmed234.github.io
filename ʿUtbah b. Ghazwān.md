@@ -55,7 +55,7 @@ According to a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the verse "
 
 It is also reported that he set out with three hundred and some ten men, was joined by Bedouins until he had five hundred, and settled there in Rabīʿ al-Awwal of the year 14, when the place was called the land of al-Hind. The lord of al-Furāt then rode against him with four thousand horsemen; ʿUtbah's men killed the Persians to the last man and captured their commander.[^b9.639] ʿUmar's letter to him on sending him out included the instruction to call people to Allāh, accepting from those who answered and requiring the *jizyah* of those who refused, and otherwise turning to the sword without leniency.[^b9.640] ʿUtbah conquered al-Ubullah in Rajab or Shaʿbān of the year 14.[^b9.641][^b9.642]
 
-When al-ʿAlāʾ b. al-Ḥaḍramī's army was cut off in Fāris, ʿUmar ordered ʿUtbah to send help.[^b10.55] He called out the Muslims, and a force of twelve thousand under Abū Sabrah b. Abī Ruhm rescued those who were stranded and returned to him at al-Baṣrah.[^b10.56] His *mawlā* Suwayd was with him during his governorship.[^i3.223]
+When [[al-ʿAlāʾ b. al-Ḥaḍramī]]'s army was cut off in Fāris, ʿUmar ordered ʿUtbah to send help.[^b10.55] He called out the Muslims, and a force of twelve thousand under Abū Sabrah b. Abī Ruhm rescued those who were stranded and returned to him at al-Baṣrah.[^b10.56] His *mawlā* Suwayd was with him during his governorship.[^i3.223]
 
 ### His sermon
 

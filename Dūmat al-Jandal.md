@@ -33,7 +33,7 @@ The idols of the people of Nūḥ ﵊ later came to be among the Arabs, and Wadd
 
 ## The expedition of the Prophet ﷺ
 
-The Prophet ﷺ wished to draw near to the nearest part of al-Shām, and was told that an advance there would alarm Caesar. He had also heard that a large gathering at Dūmat al-Jandal was wronging those who passed by and meant to approach Madīnah. He set out with a thousand Companions on the [[Ghazwat Dūmat al-Jandal|expedition of Dūmat al-Jandal]], leaving Sibāʿ b. ʿUrfuṭah al-Ghifārī over Madīnah, marching by night and hiding by day, with a guide from Banū ʿUdhrah named Madhkūr ﵁.[^s4.342]
+The Prophet ﷺ wished to draw near to the nearest part of al-Shām, and was told that an advance there would alarm Caesar. He had also heard that a large gathering at Dūmat al-Jandal was wronging those who passed by and meant to approach Madīnah. He set out with a thousand Companions on the [[Ghazwat Dūmat al-Jandal|expedition of Dūmat al-Jandal]], leaving [[Sibāʿ b. ʿUrfuṭah al-Ghifārī]] over Madīnah, marching by night and hiding by day, with a guide from Banū ʿUdhrah named Madhkūr ﵁.[^s4.342]
 
 He fell upon their herds and herdsmen and took some of the livestock, and the people scattered. He found no one in the town and stayed there some days, sending out raiding parties that brought back camels. [[Muḥammad b. Maslamah]] ﵁ seized one man, who accepted Islam. The Prophet ﷺ returned to Madīnah on 20 Rabīʿ al-Ākhir.[^s4.342] The expedition is listed after [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]] and before [[Ghazwat Banī al-Muṣṭaliq|Banī al-Muṣṭaliq]], though some ḥadīth scholars order parts of that list differently.[^s4.8]
 

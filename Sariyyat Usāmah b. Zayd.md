@@ -67,7 +67,7 @@ Abū Bakr went out to see Usāmah off. Usāmah rode from al-Jurf at the new moon
 
 ## The raid on Ubnā
 
-Usāmah set out quickly through quiet country, among Juhaynah and others of Quḍāʿah who had not turned back from Islam. He halted at Wādī al-Qurā and marched to Ubnā in twenty nights. His scout Ḥurayth, of Banū ʿUdhrah, went ahead to Ubnā and met him again two nights short of it, reporting that the people were off their guard and had gathered no forces, and urging the Muslims to march before they gathered.[^s6.250]
+Usāmah set out quickly through quiet country, among [[Juhaynah]] and others of Quḍāʿah who had not turned back from Islam. He halted at [[Wādī al-Qurā]] and marched to Ubnā in twenty nights. His scout Ḥurayth, of Banū ʿUdhrah, went ahead to Ubnā and met him again two nights short of it, reporting that the people were off their guard and had gathered no forces, and urging the Muslims to march before they gathered.[^s6.250]
 
 Usāmah drew up his men and launched the raid, spreading them against the enemy from every side.[^s6.250][^s6.252] He killed whoever showed himself to him and took captive those he could, burned their dwellings and tillage, so that the smoke rose in whirls, and sent the horses ranging through their open grounds. He rode his father's horse, Sabḥah, and his father's killer was killed in the raid. The army spent that day gathering the spoils. He gave two shares to the horse and one to the horseman, and took the like for himself.[^s6.250]
 

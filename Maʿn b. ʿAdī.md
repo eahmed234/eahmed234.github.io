@@ -33,7 +33,7 @@ Maʿn b. ʿAdī al-Balawī ﵁ was a confederate (*ḥalīf*) of the [[al-Anṣ�
 
 ## Lineage and family
 
-He was Maʿn b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḍubayʿah b. Ḥārithah b. Ḍubayʿah b. Ḥarām b. Juʿal b. ʿAmr b. Jusham b. Radm b. Dhubyān b. Humaym b. Dhuhl b. Hanī b. Balī al-Balawī, a confederate of Banū ʿAmr b. ʿAwf.[^s3.220] His brother was [[ʿĀṣim b. ʿAdī]] ﵁,[^i6.151] chief of Banū ʿAjlān.[^i3.463]
+He was Maʿn b. ʿAdī b. al-Jadd b. al-ʿAjlān b. Ḍubayʿah b. Ḥārithah b. Ḍubayʿah b. Ḥarām b. Juʿal b. ʿAmr b. Jusham b. Radm b. Dhubyān b. Humaym b. Dhuhl b. Hanī b. Balī al-Balawī, a confederate of [[Banū ʿAmr b. ʿAwf]].[^s3.220] His brother was [[ʿĀṣim b. ʿAdī]] ﵁,[^i6.151] chief of Banū ʿAjlān.[^i3.463]
 
 ## In the time of the Prophet ﷺ
 

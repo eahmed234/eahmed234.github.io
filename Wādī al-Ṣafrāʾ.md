@@ -37,7 +37,7 @@ When the Prophet ﷺ came out of the defile of al-Ṣafrāʾ on his way back to 
 
 ## The *fayʾ* verse
 
-The Qurʾān speaks of what Allāh gave His Messenger as *fayʾ* from the people of the towns (59:7). Al-Ṣafrāʾ, Wādī al-Qurā and Yanbuʿ are given as examples of such towns.[^s4.328]
+The Qurʾān speaks of what Allāh gave His Messenger as *fayʾ* from the people of the towns (59:7). Al-Ṣafrāʾ, [[Wādī al-Qurā]] and Yanbuʿ are given as examples of such towns.[^s4.328]
 
 ## References
 

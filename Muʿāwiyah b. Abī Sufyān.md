@@ -91,7 +91,7 @@ When Wāʾil b. Ḥujr came to him, the Prophet ﷺ told Muʿāwiyah to take him
 
 After [[Fāṭimah bint Qays]] was divorced, Muʿāwiyah and Abū Jahm both proposed to her. The Prophet ﷺ said that Muʿāwiyah was poor, with no wealth, and told her to marry [[Usāmah b. Zayd]] ﵁.[^musl1480]
 
-At [[Ghazwat Ḥunayn|Ḥunayn]], when morning came, Abū Sufyān, Muʿāwiyah, [[Ṣafwān b. Umayyah]] and [[Ḥakīm b. Ḥizām]] looked down from a hill to see which way the day would turn.[^s5.317] Muʿāwiyah is listed among those whose hearts were to be won over (*al-muʾallafah qulūbuhum*), to whom the Prophet ﷺ gave from the spoils before other people.[^s5.396][^s5.400] At [[Ghazwat Tabūk|Tabūk]], when the messenger of [[Hiraql|Heraclius]] delivered his letter, the Prophet ﷺ handed it to a man on his left, and the messenger was told that their reader was Muʿāwiyah.[^s5.458]
+At [[Ghazwat Ḥunayn|Ḥunayn]], when morning came, Abū Sufyān, Muʿāwiyah, [[Ṣafwān b. Umayyah]] and [[Ḥakīm b. Ḥizām]] looked down from a hill to see which way the day would turn.[^s5.317] Muʿāwiyah is listed among [[al-Muʾallafah Qulūbuhum|those whose hearts were to be won over]] (*al-muʾallafah qulūbuhum*), to whom the Prophet ﷺ gave from the spoils before other people.[^s5.396][^s5.400] At [[Ghazwat Tabūk|Tabūk]], when the messenger of [[Hiraql|Heraclius]] delivered his letter, the Prophet ﷺ handed it to a man on his left, and the messenger was told that their reader was Muʿāwiyah.[^s5.458]
 
 Muʿāwiyah said that he had shortened the hair of the Messenger of Allāh ﷺ with a *mishqaṣ*,[^bukh1730][^i6.120] a long, narrow arrowhead.[^i6.120t] In the [[Ḥajjat al-Wadāʿ|Farewell Ḥajj]] the Prophet ﷺ took him up behind him on the way from Minā to [[Makkah al-Mukarramah|Makkah]].[^s8.479]
 

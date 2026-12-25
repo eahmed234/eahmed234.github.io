@@ -26,7 +26,7 @@ Their forefather Kinānah was the son of [[Khuzaymah b. Mudrikah]].[^s1.287] His
 
 The Prophet ﷺ was of the sons of [[al-Naḍr b. Kinānah]].[^bukh3491] Al-Ashʿath b. Qays, coming in the [[ʿĀm al-Wufūd|delegation]] of [[Wafd Kindah|Kindah]], asked him, "Are you not of us, Messenger of Allāh?" He answered, "No; we are the sons of al-Naḍr b. Kinānah. We do not impugn our mother, nor do we disown our father."[^s1.281] Which forefather's descendants are Quraysh is disputed. That they are the descendants of [[Fihr b. Mālik]] is ascribed to most of the learned and was judged sound by al-Dimyāṭī, al-ʿIrāqī and others, while al-ʿAlāʾī judged it sound that they are those of al-Naḍr.[^s1.280][^s1.281]
 
-Among the branches of Kinānah were Banū Bakr b. ʿAbd Manāt,[^s4.22] Banū Ḍamrah b. ʿAbd Manāt,[^s4.14] and Banū Jadhīmah b. ʿĀmir b. ʿAbd Manāt.[^s6.200] The Aḥābīsh included Banū al-Ḥārith and Banū ʿAbd Manāt of Kinānah.[^s5.81][^s5.82]
+Among the branches of Kinānah were [[Banū Bakr b. ʿAbd Manāt]],[^s4.22] Banū Ḍamrah b. ʿAbd Manāt,[^s4.14] and Banū Jadhīmah b. ʿĀmir b. ʿAbd Manāt.[^s6.200] The Aḥābīsh included Banū al-Ḥārith and Banū ʿAbd Manāt of Kinānah.[^s5.81][^s5.82]
 
 ## Before the mission
 

@@ -56,7 +56,7 @@ Saʿd told his clan that the speech of their men and women was forbidden to him 
 
 ## The pledge of the seventy and the qiblah
 
-At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of the seventy at al-ʿAqabah]],[^s3.201] Banū ʿAbd al-Ashhal held that the first to give his hand to the Prophet ﷺ was Abū al-Haytham b. al-Tayyihān. [[Banū al-Najjār]] claimed this for Asʿad b. Zurārah, while [[Kaʿb b. Mālik]] ﵁ named [[al-Barāʾ b. Maʿrūr]] ﵁.[^s3.206]
+At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of the seventy at al-ʿAqabah]],[^s3.201] Banū ʿAbd al-Ashhal held that the first to give his hand to the Prophet ﷺ was [[Abū al-Haytham b. al-Tayyihān]]. [[Banū al-Najjār]] claimed this for Asʿad b. Zurārah, while [[Kaʿb b. Mālik]] ﵁ named [[al-Barāʾ b. Maʿrūr]] ﵁.[^s3.206]
 
 [[Rāfiʿ b. Khadīj]] ﵁ was praying among Banū ʿAbd al-Ashhal when a man came with the news that the Prophet ﷺ had been commanded to face the Kaʿbah, and their imām turned them towards it ([[Taḥwīl al-Qiblah|the change of the qiblah]]).[^s3.371]
 
@@ -66,7 +66,7 @@ While the Prophet ﷺ and his Companions were at Uḥud, al-Uṣayrim accepted I
 
 After the dead had been buried, most of the Muslims around the Prophet ﷺ were wounded, above all [[Banū Salimah]] and Banū ʿAbd al-Ashhal.[^s4.227] Returning from Uḥud, he came upon Banū ʿAbd al-Ashhal weeping over their slain. His eyes filled with tears and he said: "But [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] has no women to weep for him."[^s4.228] Two men of the clan, ʿAbdullāh b. Sahl and Rāfiʿ b. Sahl, both badly wounded at Uḥud, nevertheless set out after him to [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]] without a mount, ʿAbdullāh at times carrying Rāfiʿ on his back, and the Prophet ﷺ prayed for good for them. It is also said that the two men were Anas and Muʾnis, sons of Faḍālah, of Banū Ẓafar, though nothing rules out that this happened to both pairs.[^s4.310]
 
-When the alarm was raised for [[Ghazwat Dhī Qarad|Dhū Qarad]], a horse of Maḥmūd b. Maslamah was circling the palm trunk to which it was tied in a garden. Women of Banū ʿAbd al-Ashhal urged Muḥriz b. Naḍlah, called Qumayr, to ride it and join the Prophet ﷺ. He did so and was killed, and the horse returned to its tether among the clan.[^s5.98]
+When the alarm was raised for [[Ghazwat Dhī Qarad|Dhū Qarad]], a horse of [[Maḥmūd b. Maslamah]] was circling the palm trunk to which it was tied in a garden. Women of Banū ʿAbd al-Ashhal urged Muḥriz b. Naḍlah, called Qumayr, to ride it and join the Prophet ﷺ. He did so and was killed, and the horse returned to its tether among the clan.[^s5.98]
 
 ## Among the best houses of the Anṣār
 

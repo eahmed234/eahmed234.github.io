@@ -31,7 +31,7 @@ primary_source: "*al-Iṣābah*, 4:623–624 (no. 6138); *Subul al-Hudā*, 3:226
 
 ## Lineage and family
 
-His father, Abū Rabīʿah, was named ʿAmr and nicknamed Dhū al-Rumḥayn; he was the son of al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm, of [[Quraysh]]. ʿAyyāsh was a paternal cousin of [[Khālid b. al-Walīd]] ﵁.[^i4.623] His kunyah was Abū ʿAbd al-Raḥmān, or, it is said, Abū ʿAbdillāh.[^s11.369] His mother was Asmāʾ bint Mukharribah, who was also the mother of Abū Jahl b. Hishām, and ʿAbdullāh b. Abī Rabīʿah was his full brother.[^s11.369]
+His father, Abū Rabīʿah, was named ʿAmr and nicknamed Dhū al-Rumḥayn; he was the son of al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm, of [[Quraysh]]. ʿAyyāsh was a paternal cousin of [[Khālid b. al-Walīd]] ﵁.[^i4.623] His kunyah was Abū ʿAbd al-Raḥmān, or, it is said, Abū ʿAbdillāh.[^s11.369] His mother was Asmāʾ bint Mukharribah, who was also the mother of Abū Jahl b. Hishām, and [[ʿAbdullāh b. Abī Rabīʿah]] was his full brother.[^s11.369]
 
 His wife was Asmāʾ bint Salāmah (or Salamah) b. Mukharribah, of Banū Dārim of Tamīm, whose paternal aunt was Asmāʾ bint Mukharribah.[^i8.11][^i8.12] She emigrated with him to [[Abyssinia|al-Ḥabashah]], where she gave birth to their son ʿAbdullāh, and later emigrated to Madīnah. Her kunyah was Umm al-Julās.[^i8.12] A daughter of his, Umm al-Ḥārith, is also named.[^i1.409]
 

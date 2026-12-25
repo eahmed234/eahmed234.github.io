@@ -29,7 +29,7 @@ primary_source: "*al-Iṣābah* (8:85–87, no. 11053); [[Subul al-Hudā war-Ras
 
 *Mother of the Believers, daughter of ʿUmar b. al-Khaṭṭāb*
 
-Ḥafṣah bint ʿUmar ﵂ was the daughter of [[ʿUmar b. al-Khaṭṭāb]] ﵁ and a wife of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, one of the Mothers of the Believers.[^i8.85] The Prophet ﷺ divorced her and then took her back, and [[Jibrīl]] ﵊ is reported to have described her as one who fasted much and stood long in prayer.[^s11.185] After her father's death, the sheets on which the Qurʾān had been gathered remained with her.[^bukh4986]
+Ḥafṣah bint ʿUmar ﵂ was the daughter of [[ʿUmar b. al-Khaṭṭāb]] ﵁ and a wife of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, one of the [[Azwāj al-Nabī|Mothers of the Believers]].[^i8.85] The Prophet ﷺ divorced her and then took her back, and [[Jibrīl]] ﵊ is reported to have described her as one who fasted much and stood long in prayer.[^s11.185] After her father's death, the sheets on which the Qurʾān had been gathered remained with her.[^bukh4986]
 
 ## Lineage and family
 

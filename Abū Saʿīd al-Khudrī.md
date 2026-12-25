@@ -70,7 +70,7 @@ Among what he reported from the Prophet ﷺ are the words "Do not revile my Comp
 
 ## After the Prophet
 
-He made the Ḥajj with ʿUmar and saw him kiss the Black Stone because he had seen the Messenger of Allāh ﷺ kiss it.[^s1.176] He testified that he had heard the Prophet ﷺ describe a people who would pass out of Islam as an arrow passes through its target, and that ʿAlī b. Abī Ṭālib ﵁ fought them while he was with him.[^musl1064]
+He made the Ḥajj with ʿUmar and saw him kiss [[al-Ḥajar al-Aswad|the Black Stone]] because he had seen the Messenger of Allāh ﷺ kiss it.[^s1.176] He testified that he had heard the Prophet ﷺ describe a people who would pass out of Islam as an arrow passes through its target, and that ʿAlī b. Abī Ṭālib ﵁ fought them while he was with him.[^musl1064]
 
 On a day of ʿĪd he went out with Marwān, the governor of Madīnah, who meant to give the address before the prayer. Abū Saʿīd pulled at his garment, and when Marwān went ahead regardless, told him: "You have changed it, by Allāh."[^bukh956] He reported that the Prophet ﷺ said that fear of people should not keep anyone from speaking the truth when he sees or knows it, and said that this had led him to ride to [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁, speak to him at length and return.[^i3.66d] He was present when the funeral prayer was said over [[Abū Hurayrah]] ﵁.[^i7.361] When people told him how fortunate he was to have seen the Messenger of Allāh ﷺ and kept his company, he answered: "You do not know what we introduced after him."[^i3.67]
 

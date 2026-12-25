@@ -30,7 +30,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 # Ghaṭafān (غطفان)
 *An Arab tribe of Najd that fought the Prophet ﷺ at the Trench*
 
-**Ghaṭafān** were an Arab tribe descended from Ghaṭafān b. Saʿd b. Qays ʿAylān.[^s5.183] They formed part of the confederate army at [[Ghazwat al-Khandaq|the Trench]] and were allies of the Jews of [[Banū al-Naḍīr]] and [[Khaybar]].[^s4.364][^s4.320][^s5.117] [[ʿĀm al-Wufūd|Delegations]] of their branches Fazārah and Murrah came to him in the year 9.[^s6.394][^s6.410]
+**Ghaṭafān** were an Arab tribe descended from Ghaṭafān b. Saʿd b. Qays ʿAylān.[^s5.183] They formed part of the confederate army at [[Ghazwat al-Khandaq|the Trench]] and were allies of the Jews of [[Banū al-Naḍīr]] and [[Khaybar]].[^s4.364][^s4.320][^s5.117] [[ʿĀm al-Wufūd|Delegations]] of their branches [[Banū Fazārah|Fazārah]] and Murrah came to him in the year 9.[^s6.394][^s6.410]
 
 ## Lineage and lands
 
@@ -42,7 +42,7 @@ Their country lay in Najd. Nakhl, a place in Najd, was part of their land,[^s6.1
 
 Word reached the Prophet ﷺ of a gathering of [[Banū Sulaym]] and Ghaṭafān, and he went out against it, but found no one in their camps.[^s4.172] On another occasion Banū Thaʿlabah of Ghaṭafān and Banū Muḥārib assembled at Dhū Amr to strike at the outskirts of his territory. They fled to the mountain tops when he marched, and their chief [[Duʿthūr b. al-Ḥārith]] al-Ghaṭafānī ﵁[^s10.257] accepted Islam after standing over him with a drawn sword; this is [[Ghazwat Dhī Amr]], also called the expedition of Ghaṭafān.[^s4.176]
 
-Before [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], ʿĀmir b. al-Ṭufayl offered the Prophet ﷺ a choice of three things, the last being that he would raid him with the people of Ghaṭafān, "with a thousand and a thousand".[^bukh4091] At [[Ghazwat Dhāt al-Riqāʿ]] the Prophet ﷺ met a gathering of Ghaṭafān. There was no fighting, each side feared the other, and he prayed the prayer of fear.[^bukh4127]
+Before [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], [[ʿĀmir b. al-Ṭufayl]] offered the Prophet ﷺ a choice of three things, the last being that he would raid him with the people of Ghaṭafān, "with a thousand and a thousand".[^bukh4091] At [[Ghazwat Dhāt al-Riqāʿ]] the Prophet ﷺ met a gathering of Ghaṭafān. There was no fighting, each side feared the other, and he prayed the [[Ṣalāt al-Khawf|prayer of fear]].[^bukh4127]
 
 ## The Trench
 
@@ -60,7 +60,7 @@ Ashjaʿ made a truce with the Prophet ﷺ. In one account a hundred of them, hea
 
 On the way to [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ asked his guide to bring him to the town from the side of al-Shām, so that he would come between its people and both al-Shām and their allies of Ghaṭafān.[^s5.117] Banū Fazārah were among those who came to help Khaybar. The Prophet ﷺ offered them a share of Khaybar if they would leave its people, and they refused. After Khaybar was taken, those of them who had been there came to claim what he had promised. He named as theirs Dhū al-Ruqaybah, a mountain of Khaybar; they threatened to fight him, but fled when he answered that they would meet at Janafā.[^s5.137] ʿUyaynah had taken his men back to their families, and he arrived again after Khaybar had been taken. He asked for a share on the ground that he had withdrawn from the fight, and the Prophet ﷺ answered that this was a lie: it was the shouting he had heard that had made him hurry home. Al-Ḥārith b. ʿAwf told ʿUyaynah that Muḥammad would surely prevail over what lay between east and west.[^s5.138]
 
-In Shaʿbān of the year 7 [[Bashīr b. Saʿd]] ﵁ led thirty men against Banū Murrah at [[Fadak]]. The men of Murrah overtook him and struck down his companions, some of whom fled, and he fought until he fell badly wounded.[^s6.132] In Shawwāl of that year he led three hundred men against a body of Ghaṭafān at al-Jināb who had arranged with ʿUyaynah to march on the Prophet ﷺ; they dispersed, and ʿUyaynah's force was routed.[^s6.134] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, or in another view [[Zayd b. Ḥārithah]] ﵁, led a raid on Fazārah at Wādī al-Qurā.[^s6.92] In Shaʿbān of the year 8 [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ was sent to Ghaṭafān towards Najd. One report gives his party as sixteen men counting him; another speaks of fourteen men.[^s6.185]
+In Shaʿbān of the year 7 [[Bashīr b. Saʿd]] ﵁ led thirty men against Banū Murrah at [[Fadak]]. The men of Murrah overtook him and struck down his companions, some of whom fled, and he fought until he fell badly wounded.[^s6.132] In Shawwāl of that year he led three hundred men against a body of Ghaṭafān at al-Jināb who had arranged with ʿUyaynah to march on the Prophet ﷺ; they dispersed, and ʿUyaynah's force was routed.[^s6.134] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, or in another view [[Zayd b. Ḥārithah]] ﵁, led a raid on Fazārah at [[Wādī al-Qurā]].[^s6.92] In Shaʿbān of the year 8 [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ was sent to Ghaṭafān towards Najd. One report gives his party as sixteen men counting him; another speaks of fourteen men.[^s6.185]
 
 At the [[Fatḥ Makkah|conquest of Makkah]] Ashjaʿ marched with the Prophet ﷺ, three hundred men with two banners, one of them carried by Nuʿaym b. Masʿūd. Abū Sufyān remarked that they had been the fiercest of the Arabs against Muḥammad, and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ answered that Allāh had put Islam into their hearts.[^s5.219][^s5.220]
 
@@ -70,7 +70,7 @@ In the year 9, after [[Ghazwat Tabūk|Tabūk]], more than ten men of Banū Fazā
 
 ## In the Ḥadīth
 
-The Prophet ﷺ said that Juhaynah, Muzaynah, Aslam and Ghifār were better than [[Banū Tamīm]], [[Banū Asad]], Banū ʿAbdullāh b. Ghaṭafān and Banū ʿĀmir b. Ṣaʿṣaʿah.[^bukh3515] In another report he named Asad and Ghaṭafān as "the two allies" among those surpassed.[^musl2521] He also named Ashjaʿ, with Quraysh, the [[al-Anṣār|Anṣār]] and others, as allies of his who have no protector besides Allāh and His Messenger.[^musl2520]
+The Prophet ﷺ said that [[Juhaynah]], [[Muzaynah]], Aslam and Ghifār were better than [[Banū Tamīm]], [[Banū Asad]], Banū ʿAbdullāh b. Ghaṭafān and Banū ʿĀmir b. Ṣaʿṣaʿah.[^bukh3515] In another report he named Asad and Ghaṭafān as "the two allies" among those surpassed.[^musl2521] He also named Ashjaʿ, with Quraysh, the [[al-Anṣār|Anṣār]] and others, as allies of his who have no protector besides Allāh and His Messenger.[^musl2520]
 
 ## References
 

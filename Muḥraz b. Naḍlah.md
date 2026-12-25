@@ -41,7 +41,7 @@ He is named among those present at Badr.[^i5.582][^s4.116]
 
 ʿAbd al-Raḥmān al-Fazārī raided the camels of the Messenger of Allāh ﷺ.[^musl1807] Muḥraz was among the horsemen who gathered to the Prophet ﷺ, who put [[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]] ﵁ in command of them and sent them after the raiders.[^s5.97]
 
-When the alarm came, a horse of Maḥmūd b. Maslamah was prancing in a walled garden at the sound of the other horses. Women of [[Banū ʿAbd al-Ashhal]] asked Muḥraz, addressing him as Qumayr, whether he would ride it and join the Messenger of Allāh ﷺ and the Muslims. He agreed, and it soon outstripped the other horses.[^s5.98]
+When the alarm came, a horse of [[Maḥmūd b. Maslamah]] was prancing in a walled garden at the sound of the other horses. Women of [[Banū ʿAbd al-Ashhal]] asked Muḥraz, addressing him as Qumayr, whether he would ride it and join the Messenger of Allāh ﷺ and the Muslims. He agreed, and it soon outstripped the other horses.[^s5.98]
 
 It is also reported that a day before he met the enemy he told of a vision in which heaven was opened for him until he reached the seventh heaven and then the Lote Tree of the Boundary, where he was told that this was his abode. He put the vision to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who was among the most skilled in interpreting dreams and told him to rejoice at the news of martyrdom. He was killed a day later.[^s5.98b]
 

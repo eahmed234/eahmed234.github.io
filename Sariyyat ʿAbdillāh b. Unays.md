@@ -22,7 +22,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:36–38)"
 
 *The mission of ʿAbdullāh b. Unays against Sufyān b. Khālid of Hudhayl*
 
-The expedition of [[ʿAbdullāh b. Unays al-Juhanī|ʿAbdullāh b. Unays]] ﵁ was the mission on which the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent him to kill Sufyān b. Khālid b. Nubayḥ, who was gathering men to attack him. ʿAbdullāh went to him at ʿUranah, a place near [[ʿArafāt|ʿArafah]], posing as a sympathiser, killed him and brought his head to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.36][^s6.37] ʿAbdullāh was of Juhaynah and an ally of [[Banū Salimah]] of the [[al-Anṣār|Anṣār]].[^s6.36] One report has him set out from Madīnah in Muḥarram.[^s6.36w]
+The expedition of [[ʿAbdullāh b. Unays al-Juhanī|ʿAbdullāh b. Unays]] ﵁ was the mission on which the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent him to kill Sufyān b. Khālid b. Nubayḥ, who was gathering men to attack him. ʿAbdullāh went to him at ʿUranah, a place near [[ʿArafāt|ʿArafah]], posing as a sympathiser, killed him and brought his head to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.36][^s6.37] ʿAbdullāh was of [[Juhaynah]] and an ally of [[Banū Salimah]] of the [[al-Anṣār|Anṣār]].[^s6.36] One report has him set out from Madīnah in Muḥarram.[^s6.36w]
 
 ## Cause
 
@@ -44,7 +44,7 @@ He found the Messenger of Allāh ﷺ in the mosque, who greeted him, "May the fa
 
 ## Aftermath
 
-According to one account, after the killing of Sufyān, Banū Liḥyān went to the clans of ʿAḍal and al-Qārah and arranged the plot that led to the [[Sariyyat al-Rajīʿ|expedition of al-Rajīʿ]].[^s6.40]
+According to one account, after the killing of Sufyān, [[Banū Liḥyān]] went to the clans of ʿAḍal and al-Qārah and arranged the plot that led to the [[Sariyyat al-Rajīʿ|expedition of al-Rajīʿ]].[^s6.40]
 
 ## Questions of date and identity
 

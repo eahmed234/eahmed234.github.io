@@ -35,9 +35,9 @@ According to Sahl b. Saʿd, it was ʿUwaymir who asked what a man who found anot
 
 ## The exoneration of ʿĀʾishah (24:11–22)
 
-The Slander took place on the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]].[^s4.357] ʿĀʾishah ﵂ was left behind while searching for her necklace, and Ṣafwān b. al-Muʿaṭṭal, who was behind the army, found her and led her mount until they reached it. Some then spoke of her, and Allāh sent down "Those who brought the lie are a band among you", ten verses in all.[^bukh4750] Those who spoke of it included Misṭaḥ b. Uthāthah, [[Ḥassān b. Thābit]] ﵁ and the [[al-Munāfiqūn|hypocrite]] [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]].[^bukh4757]
+The Slander took place on the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]].[^s4.357] ʿĀʾishah ﵂ was left behind while searching for her necklace, and [[Ṣafwān b. al-Muʿaṭṭal]], who was behind the army, found her and led her mount until they reached it. Some then spoke of her, and Allāh sent down "Those who brought the lie are a band among you", ten verses in all.[^bukh4750] Those who spoke of it included [[Misṭaḥ b. Uthāthah]], [[Ḥassān b. Thābit]] ﵁ and the [[al-Munāfiqūn|hypocrite]] [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]].[^bukh4757]
 
-ʿĀʾishah identified "he who took the greater part of it" as Ibn Ubayy.[^bukh4749] In another report of hers it was he and Ḥamnah bint Jaḥsh.[^bukh4757] When Masrūq objected that she let Ḥassān come in to her although Allāh had sent down those words, she answered, "And what punishment is harsher than blindness?"[^bukh4756]
+ʿĀʾishah identified "he who took the greater part of it" as Ibn Ubayy.[^bukh4749] In another report of hers it was he and [[Ḥamnah bint Jaḥsh]].[^bukh4757] When Masrūq objected that she let Ḥassān come in to her although Allāh had sent down those words, she answered, "And what punishment is harsher than blindness?"[^bukh4756]
 
 [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ had been spending on Misṭaḥ, a poor relative of his, and now swore never to do so again. Allāh sent down "Let not those of you who possess bounty and means swear not to give to kinsmen, the poor and the emigrants in the way of Allāh" (24:22). Abū Bakr said that he loved that Allāh should forgive him, and restored what he had been giving.[^bukh4750]
 

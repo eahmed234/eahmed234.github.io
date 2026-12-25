@@ -26,7 +26,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:88–91)"
 
 *The expedition of Zayd b. Ḥārithah to Judhām in the land of Ḥismā*
 
-**Sariyyat Ḥismā** was an expedition of five hundred men under [[Zayd b. Ḥārithah]] ﵁ against Judhām in Ḥismā, beyond Wādī al-Qurā, dated to Jumādā al-Ākhirah of 6 AH. It was sent after men of Judhām robbed Diḥyah b. Khalīfah al-Kalbī ﵁, the Prophet's ﷺ envoy returning from [[Hiraql|Caesar]]. Zayd killed a number of them and took captives and herds; when a delegation of Judhām came to [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ sent [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ to have everything returned.[^s6.88][^s6.89] Ḥismā was a rough, barren land of the desert inhabited by Judhām,[^s6.89] with towering, smooth-sided mountains that dust scarcely ever left.[^s6.90]
+**Sariyyat Ḥismā** was an expedition of five hundred men under [[Zayd b. Ḥārithah]] ﵁ against Judhām in Ḥismā, beyond [[Wādī al-Qurā]], dated to Jumādā al-Ākhirah of 6 AH. It was sent after men of Judhām robbed [[Diḥyah b. Khalīfah al-Kalbī]] ﵁, the Prophet's ﷺ envoy returning from [[Hiraql|Caesar]]. Zayd killed a number of them and took captives and herds; when a delegation of Judhām came to [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ sent [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ to have everything returned.[^s6.88][^s6.89] Ḥismā was a rough, barren land of the desert inhabited by Judhām,[^s6.89] with towering, smooth-sided mountains that dust scarcely ever left.[^s6.90]
 
 ## Cause
 

@@ -32,7 +32,7 @@ The tribe descends from al-Aws b. Ḥārithah.[^s3.199] The elder of the lords o
 
 When the people left Yemen, al-Aws and al-Khazraj went to [[al-Madīnah al-Munawwarah|Yathrib]], where they spread through its upper and lower parts, some living among the Children of Israel in their villages and some apart. They made a pact of protection and alliance with the Jews and lived by it for a long time, until Qurayẓah and [[Banū al-Naḍīr|al-Naḍīr]], fearing to be overcome, broke it.[^s3.284] After a king from al-Shām, Abū Jubaylah, had killed the nobles of the Children of Israel, al-Aws and al-Khazraj became the mightiest of the people of the town.[^s3.284][^s3.285] In the pre-Islamic age the idol Manāt at al-Mushallal belonged to al-Aws, al-Khazraj and Ghassān.[^s6.199]
 
-Buʿāth, a place near Madīnah, saw battles between al-Aws and al-Khazraj in the pre-Islamic age. The chief of al-Aws on the day of Buʿāth was Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]] ﵁.[^i1.234] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ: their leading men were divided and their chiefs killed and wounded when he came, towards their entering Islam.[^bukh3777]
+[[Yawm Buʿāth|Buʿāth]], a place near Madīnah, saw battles between al-Aws and al-Khazraj in the pre-Islamic age. The chief of al-Aws on the day of Buʿāth was Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]] ﵁.[^i1.234] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ: their leading men were divided and their chiefs killed and wounded when he came, towards their entering Islam.[^bukh3777]
 
 ## Islam
 
@@ -40,7 +40,7 @@ Buʿāth, a place near Madīnah, saw battles between al-Aws and al-Khazraj in th
 
 Islam reached every quarter of the Anṣār except those of Banū Umayyah b. Zayd, Khaṭmah, Wāʾil and Wāqif, the clans of al-Aws called Aws Allāh.[^s3.199] Their poet and leader Abū Qays b. al-Aslat held them back from Islam. According to [[Ibn Isḥāq]] he continued so until after the hijrah, [[Ghazwat Badr al-Kubrā|Badr]], Uḥud and [[Ghazwat al-Khandaq|the Trench]]; Saʿīd b. Yaḥyā al-Umawī says that he accepted Islam, as an old man, when the Prophet ﷺ came to Madīnah.[^s3.199][^s3.200]
 
-At [[Bayʿat al-ʿAqabah al-Thāniyah|the second pledge of al-ʿAqabah]] three of the twelve [[al-Nuqabāʾ|leaders]] (*nuqabāʾ*) were of al-Aws, against nine of al-Khazraj: Usayd b. Ḥuḍayr for Banū ʿAbd al-Ashhal, and [[Abū Lubābah b. ʿAbd al-Mundhir|Rifāʿah b. ʿAbd al-Mundhir]] and Saʿd b. Khaythamah for Banū ʿAmr b. ʿAwf. [[Ibn Hishām]] noted that the people of knowledge count Abū al-Haytham b. al-Tayyihān among them in place of Rifāʿah.[^s3.204]
+At [[Bayʿat al-ʿAqabah al-Thāniyah|the second pledge of al-ʿAqabah]] three of the twelve [[al-Nuqabāʾ|leaders]] (*nuqabāʾ*) were of al-Aws, against nine of al-Khazraj: Usayd b. Ḥuḍayr for Banū ʿAbd al-Ashhal, and [[Abū Lubābah b. ʿAbd al-Mundhir|Rifāʿah b. ʿAbd al-Mundhir]] and [[Saʿd b. Khaythamah]] for [[Banū ʿAmr b. ʿAwf]]. [[Ibn Hishām]] noted that the people of knowledge count [[Abū al-Haytham b. al-Tayyihān]] among them in place of Rifāʿah.[^s3.204]
 
 The [[Dustūr al-Madīnah|document]] that the Prophet ﷺ drew up in Madīnah names Banū al-Aws as paying their blood-money among themselves as before, and counts the Jews of al-Aws, with their allies, among its parties.[^s3.382][^s3.383]
 
@@ -54,7 +54,7 @@ In the service of the Prophet ﷺ the two clans vied with each other. Al-Aws had
 
 According to [[Ibn Saʿd]], the banner of al-Aws at Badr was with Saʿd b. Muʿādh.[^s4.24] Ninety-four men of al-Aws are listed among those present, against 195 of al-Khazraj. Al-Aws were fewer because their dwellings were in the upper part of Madīnah and the call to march came suddenly.[^s4.91]
 
-Before the march to Uḥud, Saʿd b. Muʿādh and Usayd told the people that they had pressed the Prophet ﷺ against his wish and should leave the decision to him.[^s4.186] He gave the banner of al-Aws to Usayd.[^s4.186] Banū Ḥārithah, a clan of al-Aws,[^s3.398] nearly lost heart, as did [[Banū Salimah]].[^s4.189] At the opening of the battle Abū ʿĀmir, who had gone over to [[Makkah al-Mukarramah|Makkah]] with men of his people, called out to al-Aws; they cursed him as a *fāsiq* (wicked man), the name the Prophet ﷺ had given him.[^s4.191] [[ʿAbdullāh b. Jubayr]] ﵁, of al-Aws,[^s3.218] commanded the fifty foot-soldiers whom the Prophet ﷺ ordered not to leave their place.[^bukh3039]
+Before the march to Uḥud, Saʿd b. Muʿādh and Usayd told the people that they had pressed the Prophet ﷺ against his wish and should leave the decision to him.[^s4.186] He gave the banner of al-Aws to Usayd.[^s4.186] [[Banū Ḥārithah]], a clan of al-Aws,[^s3.398] nearly lost heart, as did [[Banū Salimah]].[^s4.189] At the opening of the battle Abū ʿĀmir, who had gone over to [[Makkah al-Mukarramah|Makkah]] with men of his people, called out to al-Aws; they cursed him as a *fāsiq* (wicked man), the name the Prophet ﷺ had given him.[^s4.191] [[ʿAbdullāh b. Jubayr]] ﵁, of al-Aws,[^s3.218] commanded the fifty foot-soldiers whom the Prophet ﷺ ordered not to leave their place.[^bukh3039]
 
 ## Banū Qurayẓah
 
@@ -72,7 +72,7 @@ None of al-Aws and al-Khazraj remained outside Islam at the end of the Prophet's
 
 ## Their men
 
-[[Anas b. Mālik|Anas]] ﵁ related that al-Aws and al-Khazraj once vied in boasting. Al-Aws named four of their own: [[Ḥanẓalah b. Abī ʿĀmir]] ﵁, washed by the angels; Saʿd b. Muʿādh, for whom the Throne shook; [[ʿĀṣim b. Thābit]] ﵁, protected by hornets; and Khuzaymah b. Thābit, whose testimony was accepted as that of two men ﵃.[^s3.184][^s3.185]
+[[Anas b. Mālik|Anas]] ﵁ related that al-Aws and al-Khazraj once vied in boasting. Al-Aws named four of their own: [[Ḥanẓalah b. Abī ʿĀmir]] ﵁, washed by the angels; Saʿd b. Muʿādh, for whom the Throne shook; [[ʿĀṣim b. Thābit]] ﵁, protected by hornets; and [[Khuzaymah b. Thābit]], whose testimony was accepted as that of two men ﵃.[^s3.184][^s3.185]
 
 Others of the tribe who have notes here include [[Khubayb b. ʿAdī]], [[Sahl b. Ḥunayf]], [[Qatādah b. al-Nuʿmān]], [[Khawwāt b. Jubayr]], [[al-Barāʾ b. ʿĀzib]] and [[Muḥammad b. Maslamah]] ﵃.[^i2.225][^i3.165][^i5.317][^i2.291][^i1.411][^i6.28]
 

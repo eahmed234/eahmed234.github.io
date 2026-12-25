@@ -51,7 +51,7 @@ He was Zayd b. Ḥārithah b. Sharāḥīl b. ʿAbd al-ʿUzzā b. Zayd b. Imriʾ
 
 ## Captivity and adoption
 
-Suʿdā took Zayd to visit her people, and in the Jāhiliyyah horsemen of Banū al-Qayn b. Jasr raided the dwellings of Banū Maʿn and carried him off as a youth nearing adolescence. He was offered for sale at the market of ʿUkāẓ, where [[Ḥakīm b. Ḥizām]] bought him for four hundred dirhams for his aunt [[Khadījah bint Khuwaylid|Khadījah]] ﵂. She gave him to the Messenger of Allāh ﷺ when he married her,[^i2.495] having seen his fondness for Zayd.[^i8.102]
+Suʿdā took Zayd to visit her people, and in the Jāhiliyyah horsemen of Banū al-Qayn b. Jasr raided the dwellings of Banū Maʿn and carried him off as a youth nearing adolescence. He was offered for sale at the market of [[ʿUkāẓ]], where [[Ḥakīm b. Ḥizām]] bought him for four hundred dirhams for his aunt [[Khadījah bint Khuwaylid|Khadījah]] ﵂. She gave him to the Messenger of Allāh ﷺ when he married her,[^i2.495] having seen his fondness for Zayd.[^i8.102]
 
 His father grieved for him in verse. Some pilgrims of Kalb later saw Zayd, who gave them verses to carry to his family, and they told his father where he was. Ḥārithah and his brother Kaʿb came to [[Makkah al-Mukarramah|Makkah]] with a ransom and asked the Prophet ﷺ to be generous in accepting it for their son. The Prophet ﷺ offered instead that Zayd choose: if he chose them he was theirs without ransom. Zayd said he would choose no one over the Prophet ﷺ, who was to him in the place of father and uncle. When they reproached him for choosing slavery over freedom and his family, he answered that he had seen something in this man that would not let him choose anyone over him. The Messenger of Allāh ﷺ then took him to the Ḥijr and said, "Bear witness that Zayd is my son: he inherits from me and I inherit from him." His father and uncle left content.[^i2.495][^i2.496]
 
@@ -85,7 +85,7 @@ At [[Ghazwat al-Khandaq|al-Khandaq]] Zayd carried the banner of the [[al-Muhāji
 
 ## Marriages and children
 
-The Prophet ﷺ married him to his freedwoman Umm Ayman, who bore him Usāmah, and after adopting him married him to [[Zaynab bint Jaḥsh]] ﵂, daughter of the Prophet's paternal aunt Umaymah bint [[ʿAbd al-Muṭṭalib|ʿAbd al-Muṭṭalib]]. After divorcing Zaynab he married Umm Kulthūm bint ʿUqbah, who bore him Zayd b. Zayd and Ruqayyah. He divorced her and married Durrah bint Abī Lahab, then divorced her and married Hind bint al-ʿAwwām, sister of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁.[^i2.496]
+The Prophet ﷺ married him to his freedwoman Umm Ayman, who bore him Usāmah, and after adopting him married him to [[Zaynab bint Jaḥsh]] ﵂, daughter of the Prophet's paternal aunt Umaymah bint [[ʿAbd al-Muṭṭalib|ʿAbd al-Muṭṭalib]]. After divorcing Zaynab he married [[Umm Kulthūm bint ʿUqbah]], who bore him Zayd b. Zayd and Ruqayyah. He divorced her and married Durrah bint Abī Lahab, then divorced her and married Hind bint al-ʿAwwām, sister of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁.[^i2.496]
 
 ### Zaynab bint Jaḥsh
 
@@ -97,7 +97,7 @@ Zayd came to the Prophet ﷺ with a complaint, and the Prophet ﷺ told him, "Fe
 
 At [[Sariyyat al-Qaradah|al-Qaradah]], in Jumādā al-Ākhirah 3 AH, he led a hundred riders who took a caravan, while its leading men escaped.[^s6.32] Against [[Banū Sulaym]] at al-Jamūm, in Rabīʿ al-Ākhir 6 AH, he returned with camels, sheep and captives.[^s6.82]
 
-At al-ʿĪṣ, with a hundred and seventy riders, he took a caravan with much silver belonging to [[Ṣafwān b. Umayyah]], and prisoners, among them Abū al-ʿĀṣ b. al-Rabīʿ. Al-Zuhrī, followed by Ibn ʿUqbah, held that the caravan was taken not by this force but by [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁, [[Abū Jandal b. Suhayl|Abū Jandal]] and their companions on the sea coast.[^s6.83]
+At al-ʿĪṣ, with a hundred and seventy riders, he took a caravan with much silver belonging to [[Ṣafwān b. Umayyah]], and prisoners, among them [[Abū al-ʿĀṣ b. al-Rabīʿ]]. Al-Zuhrī, followed by Ibn ʿUqbah, held that the caravan was taken not by this force but by [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁, [[Abū Jandal b. Suhayl|Abū Jandal]] and their companions on the sea coast.[^s6.83]
 
 At al-Ṭaraf, in Jumādā al-Ākhirah 6 AH, he went with fifteen men against Banū Thaʿlabah and returned after four nights with twenty camels, having met no fighting.[^s6.87][^s4.14]
 
@@ -109,7 +109,7 @@ The Prophet ﷺ also sent him towards Madyan, where he took captives from the co
 
 He led an expedition to [[Sariyyat Wādī al-Qurā|Wādī al-Qurā]] in Rajab, which met no fighting. A gathering of Madhḥij and Quḍāʿah is mentioned there; it is also said that it was of assorted people of Muḍar.[^s6.93]
 
-On a trading journey to Syria, carrying goods for a number of Companions, he was set upon near Wādī al-Qurā by men of Banū Fazārah, of Banū Badr, who beat him and his companions until they thought them dead and took what they had. He was carried wounded from among the slain. He vowed not to wash from *janābah* until he had raided Fazārah. When he had recovered, the Prophet ﷺ sent him against them, in Ramaḍān 6 AH, telling the force to hide by day and travel by night. They surrounded the settlement in the morning. Umm Qirfah was captured, and Zayd ordered her killed for reviling the Messenger of Allāh ﷺ; she was killed harshly. On his return he knocked at the Prophet's door, and the Prophet ﷺ rose to him, trailing his garment, embraced him and kissed him.[^s6.99]
+On a trading journey to Syria, carrying goods for a number of Companions, he was set upon near [[Wādī al-Qurā]] by men of [[Banū Fazārah]], of Banū Badr, who beat him and his companions until they thought them dead and took what they had. He was carried wounded from among the slain. He vowed not to wash from *janābah* until he had raided Fazārah. When he had recovered, the Prophet ﷺ sent him against them, in Ramaḍān 6 AH, telling the force to hide by day and travel by night. They surrounded the settlement in the morning. Umm Qirfah was captured, and Zayd ordered her killed for reviling the Messenger of Allāh ﷺ; she was killed harshly. On his return he knocked at the Prophet's door, and the Prophet ﷺ rose to him, trailing his garment, embraced him and kissed him.[^s6.99]
 
 The raid on Fazārah at Wādī al-Qurā is also attributed to Abū Bakr ﵁: Salamah b. al-Akwaʿ said that the Prophet ﷺ had put Abū Bakr in command of it.[^s6.92] Umm Qirfah is said to have been tied between two camels until she was split in two, on Zayd's order;[^i4.197] Ibn al-Kalbī said that it was between two horses.[^i6.472]
 

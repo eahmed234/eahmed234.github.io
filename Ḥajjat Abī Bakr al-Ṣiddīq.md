@@ -50,7 +50,7 @@ The pilgrimage is placed in Dhū al-Qaʿdah,[^s12.73] a view also mentioned by a
 
 ### The year of his appointment
 
-A report from Abū Hurayrah says that when the Messenger of Allāh ﷺ returned from [[Ghazwat Ḥunayn|Ḥunayn]] he performed the ʿumrah from al-Jiʿirrānah and then appointed Abū Bakr over that pilgrimage. Al-Muḥibb al-Ṭabarī objected that the leader of the pilgrimage in that year, the year eight, was ʿAttāb b. Asīd, and that Abū Bakr's appointment in the year nine is the more evident account.[^s12.74]
+A report from Abū Hurayrah says that when the Messenger of Allāh ﷺ returned from [[Ghazwat Ḥunayn|Ḥunayn]] he performed the ʿumrah from al-Jiʿirrānah and then appointed Abū Bakr over that pilgrimage. Al-Muḥibb al-Ṭabarī objected that the leader of the pilgrimage in that year, the year eight, was [[ʿAttāb b. Asīd]], and that Abū Bakr's appointment in the year nine is the more evident account.[^s12.74]
 
 ### Whether it discharged the obligation
 

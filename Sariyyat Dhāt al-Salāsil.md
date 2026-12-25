@@ -35,7 +35,7 @@ primary_source: "*Subul al-Hudā*, 6:167–173; *Ṣaḥīḥ al-Bukhārī*, no.
 
 ## Name and place
 
-Dhāt al-Salāsil lies beyond Wādī al-Qurā.[^s6.172] The expedition is said to take its name from a water in the land of Judhām called al-Salāsil, or al-Salsal.[^s6.167][^s6.172] According to ʿUrwah it was the land of Balī, ʿUdhrah and Banū al-Qayn.[^bukh4357]
+Dhāt al-Salāsil lies beyond [[Wādī al-Qurā]].[^s6.172] The expedition is said to take its name from a water in the land of Judhām called al-Salāsil, or al-Salsal.[^s6.167][^s6.172] According to ʿUrwah it was the land of Balī, ʿUdhrah and Banū al-Qayn.[^bukh4357]
 
 ## Cause and departure
 

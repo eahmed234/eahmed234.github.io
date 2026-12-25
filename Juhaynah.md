@@ -73,7 +73,7 @@ The line of ʿAmr b. Murrah ﵁ runs through Ghaṭafān b. Qays to Juhaynah. He
 
 Rāfiʿ b. Makīth ﵁ attended the [[Bayʿat al-Riḍwān|pledge of al-Riḍwān]], and the Prophet ﷺ put him in charge of the *ṣadaqāt* (alms) of his people.[^i2.370] He brought the good news of [[Sariyyat Ḥismā|Zayd b. Ḥārithah's expedition to Ḥismā]],[^s6.89] carried [[ʿAbd al-Raḥmān b. ʿAwf]]'s letter to the Prophet ﷺ from [[Sariyyat Dūmat al-Jandal|Dūmat al-Jandal]],[^s6.94] and was sent by [[ʿAmr b. al-ʿĀṣ]] from [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] to ask for reinforcements.[^s6.167]
 
-ʿAbdullāh b. Unays al-Juhanī ﵁ was a Juhanī in alliance with the Anṣār. He was among those who went out [[Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ|to kill Abū Rāfiʿ]].[^s6.102][^s6.105]
+[[ʿAbdullāh b. Unays al-Juhanī]] ﵁ was a Juhanī in alliance with the Anṣār. He was among those who went out [[Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ|to kill Abū Rāfiʿ]].[^s6.102][^s6.105]
 
 A woman of Juhaynah told the Prophet ﷺ that her mother had vowed to perform the Ḥajj but had died without performing it, and asked whether she might perform it on her behalf; he told her to do so.[^bukh1852] Another, pregnant from fornication, came asking for the prescribed punishment. After she had given birth she was stoned, and the Prophet ﷺ prayed over her and said that her repentance would suffice seventy of the people of Madīnah were it divided among them.[^musl1696]
 

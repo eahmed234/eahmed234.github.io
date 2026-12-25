@@ -37,7 +37,7 @@ He once had two freedmen, an Abyssinian and a Copt, who abused each other, one c
 
 ## The guards
 
-After a wakeful spell, when he came to Madīnah, the Prophet ﷺ said, "Would that a righteous man of my Companions would guard me tonight." [[Saʿd b. Abī Waqqāṣ]] ﵁ arrived under arms to guard him, and the Prophet ﷺ slept.[^bukh2885] Saʿd's guard that night is also placed at Wādī al-Qurā.[^s11.398]
+After a wakeful spell, when he came to Madīnah, the Prophet ﷺ said, "Would that a righteous man of my Companions would guard me tonight." [[Saʿd b. Abī Waqqāṣ]] ﵁ arrived under arms to guard him, and the Prophet ﷺ slept.[^bukh2885] Saʿd's guard that night is also placed at [[Wādī al-Qurā]].[^s11.398]
 
 Others who guarded him were:
 
@@ -83,7 +83,7 @@ Most of those he freed were men rather than women.[^s11.411] They include:
 - [[Shuqrān]] ﵁, an Abyssinian whose name was Ṣāliḥ b. ʿAdī, who was present at Badr, was freed after it and was among those who washed the Prophet ﷺ;[^s11.408]
 - [[Abū Bakrah al-Thaqafī]] ﵁, who came down to him from the wall of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] on a pulley (*bakrah*) and was named for it;[^s11.409]
 - Maʾbūr the Copt, given by [[al-Muqawqis]],[^s11.408] and Midʿam, given by Rifāʿah b. Zayd, of whom it is disputed whether he was freed or died a slave, and whose name is also said to have been Karkarah;[^s11.409]
-- Abū Kabshah al-Anmārī, Abū Muwayhibah, born among Muzaynah, whose name is not known, and Abū Hind the cupper, whom he bought on his return from [[al-Ḥudaybiyah]] and freed.[^s11.410]
+- Abū Kabshah al-Anmārī, Abū Muwayhibah, born among [[Muzaynah]], whose name is not known, and Abū Hind the cupper, whom he bought on his return from [[al-Ḥudaybiyah]] and freed.[^s11.410]
 
 Many others are listed, several by name alone.[^s11.405] One entry, of a certain Ḥātim, was invented by a liar.[^s11.406]
 

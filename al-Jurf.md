@@ -51,7 +51,7 @@ The Prophet ﷺ said that the Dajjāl would tread every land except Makkah and M
 
 [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ had land at al-Jurf. Once, coming from it, he was overtaken by the time of ʿaṣr at Mirbad al-Naʿam and prayed there; he then entered Madīnah while the sun was still high and did not repeat the prayer.[^bukh336]
 
-[[Usāmah b. Zayd|Usāmah]] later came down to Madīnah and died there, at al-Jurf.[^i1.203] In another account he died at Wādī al-Qurā, or, it is said, at Madīnah.[^s11.341]
+[[Usāmah b. Zayd|Usāmah]] later came down to Madīnah and died there, at al-Jurf.[^i1.203] In another account he died at [[Wādī al-Qurā]], or, it is said, at Madīnah.[^s11.341]
 
 ## References
 

@@ -81,7 +81,7 @@ After Abū Lahab's death one of his family was shown him in a very bad state. He
 
 Ibn al-Jawzī relates that Ḥalīmah came to the Prophet ﷺ after his marriage to Khadījah and complained of drought, and Khadījah gave her forty sheep and a camel.[^s1.383] Another account makes the gift twenty sheep and some young camels.[^s1.391]
 
-At al-Jiʿrānah, Abū al-Ṭufayl, then a boy, saw a Bedouin woman approach. The Prophet ﷺ spread his cloak for her to sit on, and Abū al-Ṭufayl was told that she was the mother who had suckled him.[^s5.406] According to a report that reached ʿAmr b. al-Sāʾib, transmitted with a sound chain, his father by suckling came to him one day, then his mother, then his brother; he spread part of his garment for each parent, and rose and seated the brother before him.[^s1.383]
+At [[al-Jiʿrānah]], Abū al-Ṭufayl, then a boy, saw a Bedouin woman approach. The Prophet ﷺ spread his cloak for her to sit on, and Abū al-Ṭufayl was told that she was the mother who had suckled him.[^s5.406] According to a report that reached ʿAmr b. al-Sāʾib, transmitted with a sound chain, his father by suckling came to him one day, then his mother, then his brother; he spread part of his garment for each parent, and rose and seated the brother before him.[^s1.383]
 
 ### Al-Shaymāʾ
 

@@ -57,7 +57,7 @@ He found him lying on a woven mat with no bedding, its weave marked on his side,
 
 ## The return
 
-In one report from [[Anas b. Mālik|Anas]] ﵁, the Prophet's leg had been dislocated, and he stayed twenty-nine days in the upper room.[^bukh5289] When twenty-nine nights had passed he went first to ʿĀʾishah. She reminded him that he had sworn not to come to them for a month, and that she had been counting. He said, "The month is twenty-nine," and that month was twenty-nine days long.[^bukh2468] ʿUmar too, on coming down from the upper room with the Prophet ﷺ, remarked, "Messenger of God, you were in the room only twenty-nine days," and the Prophet ﷺ answered that a month may be twenty-nine.[^musl1479] When some people remarked that it was only the twenty-ninth, he gave the same answer and showed it with his hands, three times, holding up all his fingers twice and nine the third time.[^musl1084]
+In one report from [[Anas b. Mālik|Anas]] ﵁, the Prophet's leg had been dislocated, and he stayed twenty-nine days in the upper room.[^bukh5289] When twenty-nine nights had passed he went first to ʿĀʾishah. She reminded him that he had sworn not to come to them for a month, and that she had been counting. He said, "The month is twenty-nine," and that month was twenty-nine days long.[^bukh2468] ʿUmar too, on coming down from the upper room with the Prophet ﷺ, remarked, "Messenger of Allāh, you were in the room only twenty-nine days," and the Prophet ﷺ answered that a month may be twenty-nine.[^musl1479] When some people remarked that it was only the twenty-ninth, he gave the same answer and showed it with his hands, three times, holding up all his fingers twice and nine the third time.[^musl1084]
 
 ## The choice
 

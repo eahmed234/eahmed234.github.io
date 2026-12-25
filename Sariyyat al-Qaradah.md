@@ -24,7 +24,7 @@ The expedition of [[Zayd b. Ḥārithah]] ﵁ to al-Qaradah took place at the be
 
 ## Background
 
-After the battle of [[Ghazwat Badr al-Kubrā|Badr]], [[Quraysh]] feared the road they used to take to al-Shām and took the road of Iraq instead. Merchants of Quraysh went out, among them [[Abū Sufyān b. Ḥarb]], with much silver, which was the greater part of their trade.[^s6.32] [[Ṣafwān b. Umayyah]] went out with much wealth, silver ingots and silver vessels weighing thirty thousand dirhams. Abū Zamʿah sent with him three hundred mithqāls of gold and silver ingots, and men of Quraysh sent goods with him. ʿAbd Allāh b. Abī Rabīʿah and Ḥuwayṭib b. ʿAbd al-ʿUzzā went out with him, among men of Quraysh.[^s6.32]
+After the battle of [[Ghazwat Badr al-Kubrā|Badr]], [[Quraysh]] feared the road they used to take to al-Shām and took the road of Iraq instead. Merchants of Quraysh went out, among them [[Abū Sufyān b. Ḥarb]], with much silver, which was the greater part of their trade.[^s6.32] [[Ṣafwān b. Umayyah]] went out with much wealth, silver ingots and silver vessels weighing thirty thousand dirhams. Abū Zamʿah sent with him three hundred mithqāls of gold and silver ingots, and men of Quraysh sent goods with him. ʿAbd Allāh b. Abī Rabīʿah and [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]] went out with him, among men of Quraysh.[^s6.32]
 
 They hired Furāt b. Ḥayyān, who took them by the road of Dhāt ʿIrq.[^s6.32] He is described as of Banū ʿIjl and an ally of [[Banū Sahm]].[^s6.32][^i5.272]
 

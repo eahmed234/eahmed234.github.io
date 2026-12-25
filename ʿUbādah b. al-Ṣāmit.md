@@ -40,7 +40,7 @@ primary_source: "*al-Iṣābah*, no. 4515 (3:505–507)"
 
 He was ʿUbādah b. al-Ṣāmit b. Qays b. Aṣram b. Fihr b. Qays b. Thaʿlabah b. Ghanm b. Sālim b. ʿAwf b. ʿAmr b. ʿAwf b. al-Khazraj.[^i3.505][^i3.506] His mother was Qurrat al-ʿAyn bint ʿUbādah b. Naḍlah b. al-ʿAjlān.[^i3.506] His brother Aws b. al-Ṣāmit also witnessed Badr.[^b10.400] His sons included al-Walīd, ʿAbdullāh and Dāwud.[^i3.506]
 
-His wife was Umm Ḥarām bint Milḥān ﵂.[^bukh2788][^bukh2894]
+His wife was [[Umm Ḥarām bint Milḥān]] ﵂.[^bukh2788][^bukh2894]
 
 ## Islam and the pledges of al-ʿAqabah
 

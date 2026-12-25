@@ -44,7 +44,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 4:537
 ## Name and family
 He was ʿAmr b. al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Sahm b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy al-Qurashī al-Sahmī, of the [[Banū Sahm]], with the kunyah Abū ʿAbdillāh, and also Abū Muḥammad.[^i4.537][^i4.538] His mother was al-Nābighah, of Banū ʿAnazah.[^i4.538] [[Hishām b. al-ʿĀṣ]] ﵁ was his brother, and the Prophet ﷺ is reported to have said: "The two sons of al-ʿĀṣ are believers, Hishām and ʿAmr."[^i6.423]
 
-His sons [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ|ʿAbdullāh]] and Muḥammad both transmitted from him.[^i4.539] ʿAbdullāh's mother was Rayṭah bint Munabbih b. al-Ḥajjāj al-Sahmiyyah, who is reported to have accepted Islam and pledged allegiance on the day of [[Fatḥ Makkah|the Conquest]].[^i8.148] After [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ died, ʿAmr married his widow Umm Kulthūm bint ʿUqbah, who lived with him a month and died.[^i8.462]
+His sons [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ|ʿAbdullāh]] and Muḥammad both transmitted from him.[^i4.539] ʿAbdullāh's mother was Rayṭah bint Munabbih b. al-Ḥajjāj al-Sahmiyyah, who is reported to have accepted Islam and pledged allegiance on the day of [[Fatḥ Makkah|the Conquest]].[^i8.148] After [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ died, ʿAmr married his widow [[Umm Kulthūm bint ʿUqbah]], who lived with him a month and died.[^i8.462]
 
 He used to say that he remembered the night on which [[ʿUmar b. al-Khaṭṭāb]] ﵁ was born.[^i4.538] A man who saw him on the pulpit described him as short, with intensely black eyes (*adʿaj*) and a bright face (*ablaj*).[^i4.538][^i4.538n]
 
@@ -99,7 +99,7 @@ He died in Egypt,[^s11.365] and the sound view is that this was in 43 AH.[^i4.54
 ## Disputed points
 **The date of his Islam.** Besides Ṣafar of 8 AH, it is said that he accepted Islam between [[al-Ḥudaybiyah]] and [[Khaybar]].[^i4.538] It is also said to have been in the third year,[^s12.67] or in the fifth,[^s12.63][^s12.67] where al-Samhūdī also places it.[^s3.344]
 
-**His companion on the mission to al-Ḥabashah.** One account of the emigration pairs him with ʿUmārah b. al-Walīd.[^s2.389] Another pairs him with ʿAbdullāh b. Abī Rabīʿah and dates the mission after Badr.[^s4.73]
+**His companion on the mission to al-Ḥabashah.** One account of the emigration pairs him with ʿUmārah b. al-Walīd.[^s2.389] Another pairs him with [[ʿAbdullāh b. Abī Rabīʿah]] and dates the mission after Badr.[^s4.73]
 
 **The year of his death and his age.** The sound view, affirmed by Ibn Yūnus and others, is 43 AH; a year earlier and a year later are also reported, and there are further views of six, eight or more years later.[^i4.540] The years 47, 48 and 51 are also given.[^b11.159][^b11.160] His age is given as about ninety, as ninety, as ninety-nine[^i4.540] and as about a hundred.[^s11.365] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that he outlived ʿUmar by twenty years and, from the report of his remembering ʿUmar's birth, which has a broken chain, reckons that he was apparently seven when ʿUmar was born.[^i4.540][^i4.541]
 

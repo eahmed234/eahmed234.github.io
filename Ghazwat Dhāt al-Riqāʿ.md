@@ -30,7 +30,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (5:175–188)"
 
 *The expedition of the rags, also called the expedition of Muḥārib and Banū Thaʿlabah, on which the Prayer of Fear was prayed*
 
-Ghazwat Dhāt al-Riqāʿ was an expedition of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ against clans of [[Ghaṭafān]], also called the expedition of Muḥārib and Banū Thaʿlabah.[^s5.175] It was mounted on news that they had gathered forces against the Muslims. At Nakhl the two sides drew near each other without fighting, and the Prophet ﷺ led his Companions in the Prayer of Fear.[^s5.175][^bukh4137] Its date is disputed: it is placed in the fourth year of the [[al-Hijrah ilā al-Madīnah|hijrah]], in al-Muḥarram of the fifth, and after [[Ghazwat Khaybar|Khaybar]].[^s5.180][^s5.182]
+Ghazwat Dhāt al-Riqāʿ was an expedition of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ against clans of [[Ghaṭafān]], also called the expedition of Muḥārib and Banū Thaʿlabah.[^s5.175] It was mounted on news that they had gathered forces against the Muslims. At Nakhl the two sides drew near each other without fighting, and the Prophet ﷺ led his Companions in the [[Ṣalāt al-Khawf|Prayer of Fear]].[^s5.175][^bukh4137] Its date is disputed: it is placed in the fourth year of the [[al-Hijrah ilā al-Madīnah|hijrah]], in al-Muḥarram of the fifth, and after [[Ghazwat Khaybar|Khaybar]].[^s5.180][^s5.182]
 
 ## Cause and march
 
@@ -70,7 +70,7 @@ One of the Companions caught the chick of a bird, and a parent threw itself into
 
 One of the women taken at Nakhl had a husband who was away. When he learned what had happened, he swore not to stop until he had shed blood among the Companions, and followed their tracks. The Prophet ﷺ halted on a windy night in a mountain pass and asked who would guard them. [[ʿAbbād b. Bishr]] and [[ʿAmmār b. Yāsir]] ﵄ volunteered, and sat at the mouth of the pass. They divided the night, and ʿAmmār slept first while ʿAbbād stood in prayer.[^s5.179]
 
-The husband saw ʿAbbād's figure, took him for the lookout and shot him with three arrows, each of which ʿAbbād pulled out. When the bleeding overcame him he bowed, prostrated and woke ʿAmmār, and the man, knowing he had been discovered, fled.[^s5.179] Asked why he had not woken him at the first arrow, ʿAbbād said that he had been reciting Sūrat al-Kahf and disliked cutting it off, and that had he not feared to leave unguarded the post the Prophet ﷺ had ordered him to hold, he would not have stopped even if it cost him his life. It is also said that the man shot was ʿAmmār, but al-Wāqidī held it better established that it was ʿAbbād.[^s5.180]
+The husband saw ʿAbbād's figure, took him for the lookout and shot him with three arrows, each of which ʿAbbād pulled out. When the bleeding overcame him he bowed, prostrated and woke ʿAmmār, and the man, knowing he had been discovered, fled.[^s5.179] Asked why he had not woken him at the first arrow, ʿAbbād said that he had been reciting [[Sūrat al-Kahf]] and disliked cutting it off, and that had he not feared to leave unguarded the post the Prophet ﷺ had ordered him to hold, he would not have stopped even if it cost him his life. It is also said that the man shot was ʿAmmār, but al-Wāqidī held it better established that it was ʿAbbād.[^s5.180]
 
 ## Return
 
@@ -92,7 +92,7 @@ Al-Bukhārī held that it was after Khaybar, because Abū Mūsā attended it and
 
 Against this it was objected that there were several expeditions towards Najd, so that Abū Hurayrah's report need not refer to this one; the reply is that "the expedition of Najd" without qualification means Dhāt al-Riqāʿ.[^s5.180][^s5.181] Abū al-Fatḥ saw no proof in Abū Mūsā's report, a denial Ibn Ḥajar rejected. Al-Dimyāṭī held the sound ḥadīth mistaken because the writers of *siyar* all opposed it, to which the answer is that the writers of *maghāzī* themselves disagree on the date.[^s5.182] It is also said that Abū Mūsā's expedition was a different one from that of the Prayer of Fear, since he speaks of six persons; the reply is that the six were those accompanying him, not all who were with the Prophet ﷺ.[^s5.182]
 
-Al-Ghazālī's statement that this was the last expedition was rejected as a clear error.[^s5.185] Ibn Saʿd's view that the Prayer of Fear was first prayed here depends on dating the expedition before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]; if it was after Khaybar, the first was at ʿUsfān.[^s5.185] It has also been objected that Ibn Isḥāq's naming of Abū Dharr as deputy does not fit his own early date, since, as al-Wāqidī reported, Abū Dharr came to Madīnah only after al-Khandaq.[^s5.185]
+Al-Ghazālī's statement that this was the last expedition was rejected as a clear error.[^s5.185] Ibn Saʿd's view that the Prayer of Fear was first prayed here depends on dating the expedition before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]; if it was after Khaybar, the first was at [[ʿUsfān]].[^s5.185] It has also been objected that Ibn Isḥāq's naming of Abū Dharr as deputy does not fit his own early date, since, as al-Wāqidī reported, Abū Dharr came to Madīnah only after al-Khandaq.[^s5.185]
 
 ### Muḥārib and Thaʿlabah
 

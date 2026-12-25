@@ -30,7 +30,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:63
 
 *Chief of Fazārah who fought the Muslims before accepting Islam, and one of those whose hearts were won over*
 
-ʿUyaynah b. Ḥiṣn al-Fazārī was one of the leaders of [[Ghaṭafān]],[^s4.376] and of Fazārah, one of its tribes.[^s4.364][^s5.107] He led his people against [[al-Madīnah al-Munawwarah|Madīnah]] at [[Ghazwat al-Khandaq|al-Khandaq]], accepted Islam before the [[Fatḥ Makkah|Conquest of Makkah]], and was among *al-muʾallafah*, those whose hearts were being won over.[^s4.364][^i4.639] He apostatised in the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and later returned to Islam.[^i4.639]
+ʿUyaynah b. Ḥiṣn al-Fazārī was one of the leaders of [[Ghaṭafān]],[^s4.376] and of [[Banū Fazārah|Fazārah]], one of its tribes.[^s4.364][^s5.107] He led his people against [[al-Madīnah al-Munawwarah|Madīnah]] at [[Ghazwat al-Khandaq|al-Khandaq]], accepted Islam before the [[Fatḥ Makkah|Conquest of Makkah]], and was among *al-muʾallafah*, [[al-Muʾallafah Qulūbuhum|those whose hearts were being won over]].[^s4.364][^i4.639] He apostatised in the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and later returned to Islam.[^i4.639]
 
 ## Name and family
 
@@ -60,7 +60,7 @@ During the siege of [[al-Ṭāʾif]] he asked leave to speak to its people so th
 
 ## Spoils and captives of Ḥunayn
 
-The Prophet ﷺ gave ʿUyaynah a hundred camels from the spoils, as he did al-Aqraʿ b. Ḥābis and others, and gave al-ʿAbbās b. Mirdās fewer. Al-ʿAbbās complained in verse that his booty had been divided between ʿUyaynah and al-Aqraʿ, and the Prophet ﷺ made his share up to a hundred.[^musl1060]
+The Prophet ﷺ gave ʿUyaynah a hundred camels from the spoils, as he did al-Aqraʿ b. Ḥābis and others, and gave [[al-ʿAbbās b. Mirdās]] fewer. Al-ʿAbbās complained in verse that his booty had been divided between ʿUyaynah and al-Aqraʿ, and the Prophet ﷺ made his share up to a hundred.[^musl1060]
 
 When the [[ʿĀm al-Wufūd|delegation]] of [[Banū Hawāzin|Hawāzin]] asked for their captives, ʿUyaynah refused to give up his share for himself and Fazārah.[^s5.393] All the Muslims returned the women and children except him: he held back an old woman.[^s5.393] He had chosen her as "the mother of the clan", expecting a high ransom. He refused her son's offer of a hundred camels, and the son then lowered his price until ʿUyaynah told him to take her, wishing him no blessing in her.[^s5.394] According to [[Ibn Isḥāq]] he gave her back for six camels; according to al-Shāfiʿī, for nothing.[^s5.394]
 

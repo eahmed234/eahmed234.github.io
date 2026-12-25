@@ -36,7 +36,7 @@ The two clans of the Anṣār, [[al-Aws]] and [[al-Khazraj]], vied with each oth
 
 ## The party
 
-Five men of [[Banū Salimah]] of al-Khazraj went out: ʿAbdullāh b. ʿAtīk, [[Masʿūd b. Sinān al-Sulamī|Masʿūd b. Sinān]], ʿAbdullāh b. Unays al-Juhanī, an ally of the Anṣār, [[Abū Qatādah al-Anṣārī|Abū Qatādah al-Ḥārith b. Ribʿī]], and Khuzāʿī b. Aswad. The Messenger of Allāh ﷺ put Ibn ʿAtīk in command and forbade them to kill a child or a woman.[^s6.102] Other lists differ in the names and the number.[^s6.102]
+Five men of [[Banū Salimah]] of al-Khazraj went out: ʿAbdullāh b. ʿAtīk, [[Masʿūd b. Sinān al-Sulamī|Masʿūd b. Sinān]], [[ʿAbdullāh b. Unays al-Juhanī]], an ally of the Anṣār, [[Abū Qatādah al-Anṣārī|Abū Qatādah al-Ḥārith b. Ribʿī]], and Khuzāʿī b. Aswad. The Messenger of Allāh ﷺ put Ibn ʿAtīk in command and forbade them to kill a child or a woman.[^s6.102] Other lists differ in the names and the number.[^s6.102]
 
 ## The account of al-Barāʾ b. ʿĀzib
 

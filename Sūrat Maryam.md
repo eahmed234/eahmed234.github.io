@@ -31,7 +31,7 @@ Al-Najāshī asked whether he had with him anything of what the Prophet ﷺ had 
 
 ### "O sister of Hārūn" (19:28)
 
-When [[al-Mughīrah b. Shuʿbah]] ﵁ came to Najrān, he was questioned about the words "O sister of Hārūn", on the ground that Mūsā had lived long before ʿĪsā. He put the question to the Prophet ﷺ, who said that they used to name people after their prophets and the righteous who had gone before them.[^musl2135]
+When [[al-Mughīrah b. Shuʿbah]] ﵁ came to [[Najrān]], he was questioned about the words "O sister of Hārūn", on the ground that Mūsā had lived long before ʿĪsā. He put the question to the Prophet ﷺ, who said that they used to name people after their prophets and the righteous who had gone before them.[^musl2135]
 
 ### The Day of Regret (19:39)
 
@@ -39,7 +39,7 @@ The Prophet ﷺ said that death will be brought in the form of a black-and-white
 
 ### "We descend only by the command of your Lord" (19:64)
 
-According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the Prophet ﷺ asked [[Jibrīl]] ﵊ what kept him from visiting more often, and the verse "We descend only by the command of your Lord" came down.[^bukh4731] In [[Ibn Isḥāq]]'s account, the revelation had been delayed after Quraysh put questions to the Prophet ﷺ, to his grief. Jibrīl then brought Sūrat al-Kahf. Ibn Isḥāq was told that when the Prophet ﷺ said to him that he had been held back until he thought ill, Jibrīl answered with these words.[^s2.346]
+According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the Prophet ﷺ asked [[Jibrīl]] ﵊ what kept him from visiting more often, and the verse "We descend only by the command of your Lord" came down.[^bukh4731] In [[Ibn Isḥāq]]'s account, the revelation had been delayed after Quraysh put questions to the Prophet ﷺ, to his grief. Jibrīl then brought [[Sūrat al-Kahf]]. Ibn Isḥāq was told that when the Prophet ﷺ said to him that he had been held back until he thought ill, Jibrīl answered with these words.[^s2.346]
 
 ### Coming to the Fire (19:71–72)
 

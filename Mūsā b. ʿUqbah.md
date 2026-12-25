@@ -29,7 +29,7 @@ He heard Umm Khālid bint Khālid report that she had heard the Prophet ﷺ seek
 ## The *Maghāzī*
 The first to compose a work on the *maghāzī* was ʿUrwah b. al-Zubayr, and he was followed by his two pupils, Mūsā b. ʿUqbah and Muḥammad b. Shihāb al-Zuhrī. Mālik said that the *Maghāzī* of Mūsā b. ʿUqbah is the soundest of the *maghāzī*.[^s4.11]
 
-Mūsā transmits in it from Ibn Shihāb, for instance in the account of how ʿUmayr b. Wahb sat with [[Ṣafwān b. Umayyah]] in the Ḥijr after [[Ghazwat Badr al-Kubrā|Badr]][^i4.603] and in the account of ʿĀmir b. Mālik's coming to the Prophet ﷺ before the killings at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^i6.171][^i6.172] Muḥammad b. Fulayḥ also transmitted from him.[^s4.97]
+Mūsā transmits in it from Ibn Shihāb, for instance in the account of how [[ʿUmayr b. Wahb]] sat with [[Ṣafwān b. Umayyah]] in the Ḥijr after [[Ghazwat Badr al-Kubrā|Badr]][^i4.603] and in the account of ʿĀmir b. Mālik's coming to the Prophet ﷺ before the killings at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]].[^i6.171][^i6.172] Muḥammad b. Fulayḥ also transmitted from him.[^s4.97]
 
 Among those he counted as present at Badr are [[ʿUmayr b. al-Ḥumām]][^i4.593] and [[ʿAbbād b. Bishr]] ﵄.[^i3.496] He also counted [[al-Ḥārith b. al-Ṣimmah]] and [[Khawwāt b. Jubayr]] ﵄ among them, both of whom were sent back on the way and given a share.[^i1.673][^i2.291]
 
@@ -38,7 +38,7 @@ On the rebuilding of the Kaʿbah, Mūsā states decisively that it was fifteen y
 
 Mūsā was also certain that the [[Taḥwīl al-Qiblah|turning of the qiblah]] was in Jumādā al-Ākhirah. Ibn Ḥajar holds the sound view, that of the majority, to be the middle of Rajab of the year 2, and Muḥammad b. Ḥabīb said the middle of Shaʿbān.[^s3.373]
 
-He reported from Ibn Shihāb that the Prophet ﷺ fought [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] and Banū Liḥyān in Shaʿbān of the year 5. *Ṣaḥīḥ al-Bukhārī* quotes him for the year 4; Ibn Ḥajar takes this to be apparently a slip of the pen for 5, since Mūsā's *Maghāzī* has 5. Qatādah and ʿUrwah also give Shaʿbān of the year 5, while Ibn Isḥāq gives Shaʿbān of the year 6.[^s4.355]
+He reported from Ibn Shihāb that the Prophet ﷺ fought [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] and [[Banū Liḥyān]] in Shaʿbān of the year 5. *Ṣaḥīḥ al-Bukhārī* quotes him for the year 4; Ibn Ḥajar takes this to be apparently a slip of the pen for 5, since Mūsā's *Maghāzī* has 5. Qatādah and ʿUrwah also give Shaʿbān of the year 5, while Ibn Isḥāq gives Shaʿbān of the year 6.[^s4.355]
 
 On the expedition of [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]],[^s4.337] Mūsā's date is Shaʿbān of the year 3. [[Ibn Kathīr]] calls this an error, since the appointment for it was made at [[Ghazwat Uḥud|Uḥud]], which was in Shawwāl of the year 3; he holds that it was in Shaʿbān of the year 4.[^s4.339]
 

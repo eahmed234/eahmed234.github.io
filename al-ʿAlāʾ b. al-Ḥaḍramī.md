@@ -26,7 +26,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:44
 
 *The Prophet's ﷺ envoy to al-Baḥrayn and his governor there*
 
-Al-ʿAlāʾ b. al-Ḥaḍramī ﵁ was a Companion whom the Prophet ﷺ appointed over al-Baḥrayn; [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ kept him in the post.[^i4.445]
+Al-ʿAlāʾ b. al-Ḥaḍramī ﵁ was a Companion whom the Prophet ﷺ appointed over [[al-Baḥrayn]]; [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ kept him in the post.[^i4.445]
 
 ## Name and family
 
@@ -36,7 +36,7 @@ He had ten brothers.[^b8.350] One of them, ʿAmr b. al-Ḥaḍramī, was the fir
 
 ## Mission to al-Baḥrayn
 
-The Prophet ﷺ sent al-ʿAlāʾ to al-Mundhir b. Sāwā al-ʿAbdī, king of al-Baḥrayn, with a call to Islam. This was before the Prophet's ﷺ return from al-Jiʿrānah, or, it is said, before [[Fatḥ Makkah|the Conquest]].[^s11.364] Al-Wāqidī dates the mission to Rajab of the year 9.[^i3.471]
+The Prophet ﷺ sent al-ʿAlāʾ to al-Mundhir b. Sāwā al-ʿAbdī, king of al-Baḥrayn, with a call to Islam. This was before the Prophet's ﷺ return from [[al-Jiʿrānah]], or, it is said, before [[Fatḥ Makkah|the Conquest]].[^s11.364] Al-Wāqidī dates the mission to Rajab of the year 9.[^i3.471]
 
 Al-Mundhir accepted Islam at his hands and established Islam and justice among his people.[^b9.475] He wrote to the Prophet ﷺ that he had read his letter to the people of Hajar, some of whom had embraced Islam while others disliked it, and he asked for instructions about the Magians and Jews in his land. The Prophet ﷺ answered that he would not remove him from his office as long as he acted rightly, and that those who remained Jews or Magians owed the *jizyah*. In another letter, which al-ʿAlāʾ carried, he told al-Mundhir that his messengers had praised him.[^s11.364]
 

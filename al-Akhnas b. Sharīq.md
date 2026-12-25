@@ -54,7 +54,7 @@ After [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[Abū Baṣīr (ʿUtbah b. 
 
 ## Islam and death
 
-Al-Akhnas is reported to have accepted Islam and been among those whose hearts were being reconciled (*al-muʾallafah*). He was present at [[Ghazwat Ḥunayn|Ḥunayn]] and died at the beginning of the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i1.192]
+Al-Akhnas is reported to have accepted Islam and been among [[al-Muʾallafah Qulūbuhum|those whose hearts were being reconciled]] (*al-muʾallafah*). He was present at [[Ghazwat Ḥunayn|Ḥunayn]] and died at the beginning of the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i1.192]
 
 ## Sons
 

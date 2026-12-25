@@ -31,13 +31,13 @@ Banū ʿAdī b. Kaʿb were a clan of [[Quraysh]], the clan of [[ʿUmar b. al-Kha
 
 ## Rebuilding of the Kaʿbah
 
-Before the mission of the Prophet ﷺ, Quraysh [[Tajdīd al-Kaʿbah|rebuilt the Kaʿbah]] and divided the work among their clans. The side of the Ḥijr, which is al-Ḥaṭīm, fell to [[Banū ʿAbd al-Dār]], the Banū Asad b. ʿAbd al-ʿUzzā and Banū ʿAdī.[^s2.170] When the building reached the place of the Black Stone, the clans quarrelled over who should raise it and prepared to fight. Banū ʿAbd al-Dār brought a bowl full of blood, and they and Banū ʿAdī pledged themselves to death and put their hands into it, for which they were called *laʿaqat al-dam*, the Blood-Lickers. The quarrel was settled when the Prophet ﷺ had each clan take a side of a cloth holding the stone, and then set it in place with his own hand.[^s2.171]
+Before the mission of the Prophet ﷺ, Quraysh [[Tajdīd al-Kaʿbah|rebuilt the Kaʿbah]] and divided the work among their clans. The side of the Ḥijr, which is al-Ḥaṭīm, fell to [[Banū ʿAbd al-Dār]], the Banū Asad b. ʿAbd al-ʿUzzā and Banū ʿAdī.[^s2.170] When the building reached the place of [[al-Ḥajar al-Aswad|the Black Stone]], the clans quarrelled over who should raise it and prepared to fight. Banū ʿAbd al-Dār brought a bowl full of blood, and they and Banū ʿAdī pledged themselves to death and put their hands into it, for which they were called *laʿaqat al-dam*, the Blood-Lickers. The quarrel was settled when the Prophet ﷺ had each clan take a side of a cloth holding the stone, and then set it in place with his own hand.[^s2.171]
 
 ## Before the Hijrah
 
 When the verse "And warn your nearest kindred" was revealed, the Prophet ﷺ went up on [[al-Ṣafā]] and called to the clans of Quraysh, among them "O Banū ʿAdī!"[^bukh4770]
 
-[[Saʿīd b. Zayd]] ﵁ accepted Islam before the Prophet ﷺ entered the house of al-Arqam.[^i3.87] In one account of how ʿUmar came to Islam, he set out to kill the Prophet ﷺ and was told that Saʿīd and his wife, ʿUmar's sister Fāṭimah bint al-Khaṭṭāb ﵂, had already become Muslims. He went to their house and struck them, then read the sheet they had been reciting from, went to the Prophet ﷺ and declared his belief.[^s2.371][^s2.372][^s2.373]
+[[Saʿīd b. Zayd]] ﵁ accepted Islam before the Prophet ﷺ entered the house of al-Arqam.[^i3.87] In one account of how ʿUmar came to Islam, he set out to kill the Prophet ﷺ and was told that Saʿīd and his wife, ʿUmar's sister [[Fāṭimah bint al-Khaṭṭāb]] ﵂, had already become Muslims. He went to their house and struck them, then read the sheet they had been reciting from, went to the Prophet ﷺ and declared his belief.[^s2.371][^s2.372][^s2.373]
 
 [[Banū Sahm]] had been the clan's allies in the Jāhiliyyah. When ʿUmar was in fear of his life for accepting Islam, al-ʿĀṣ b. Wāʾil of Sahm gave him protection and turned the people away.[^bukh3864] In another report, an old man of Quraysh stopped those fighting ʿUmar by asking whether they thought Banū ʿAdī b. Kaʿb would hand their man over to them; ʿUmar later named him as al-ʿĀṣ, who died a polytheist.[^s2.374]
 

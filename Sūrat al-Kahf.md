@@ -32,7 +32,7 @@ Allāh opened the sūrah with His praise and the mention of His Messenger's prop
 
 ### The People of the Cave
 
-The *kahf* is the cave in the mountain, and *al-Raqīm* (18:9) the tablet on which the youths' names and lineages were written. The sayings that they were three or five were those of the Christians of Najrān. [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that he was among the few who knew their number, and that they were seven.[^s2.347]
+The *kahf* is the cave in the mountain, and *al-Raqīm* (18:9) the tablet on which the youths' names and lineages were written. The sayings that they were three or five were those of the Christians of [[Najrān]]. [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that he was among the few who knew their number, and that they were seven.[^s2.347]
 
 The sūrah also forbids saying "I shall do that tomorrow" without adding "if Allāh wills" (18:23–24). Al-Ḥasan and others held that the exception may still be made as long as one remains in the same sitting. In a report from Ibn ʿAbbās, the verse means "if you forget to make the exception, make it when you remember", and this is particular to the Messenger of Allāh ﷺ.[^s2.347]
 

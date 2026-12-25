@@ -55,7 +55,7 @@ He emigrated to [[Abyssinia|al-Ḥabashah]] with Umm Salamah; they took part in 
 
 He emigrated to Madīnah a year before the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]].[^s3.224] When he set out with his wife and their son, her clan, Banū al-Mughīrah, took her from him, and his own clan, Banū ʿAbd al-Asad, took the boy. He went on to Madīnah without them.[^i8.404][^i8.405] Umm Salamah was held in Makkah for about a year before she was allowed to join him.[^s3.224]
 
-He is reported as the first of the Companions to arrive in Madīnah.[^s3.224] [[al-Barāʾ b. ʿĀzib|Al-Barāʾ b. ʿĀzib]] ﵁, however, said that the first to come to them were [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵄.[^bukh3924] In [[al-Muʾākhāh|the brotherhood]] the Prophet ﷺ paired him with Saʿd b. Khaythamah ﵁.[^s3.366]
+He is reported as the first of the Companions to arrive in Madīnah.[^s3.224] [[al-Barāʾ b. ʿĀzib|Al-Barāʾ b. ʿĀzib]] ﵁, however, said that the first to come to them were [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵄.[^bukh3924] In [[al-Muʾākhāh|the brotherhood]] the Prophet ﷺ paired him with [[Saʿd b. Khaythamah]] ﵁.[^s3.366]
 
 ## Campaigns
 

@@ -38,7 +38,7 @@ She was Asmāʾ bint ʿAbdillāh b. ʿUthmān al-Taymiyyah,[^i8.012] the daughte
 
 ## Islam in Makkah
 
-Asmāʾ accepted Islam early, in [[Makkah al-Mukarramah|Makkah]], after seventeen persons.[^i8.013] She once saw Zayd b. ʿAmr b. Nufayl leaning his back against the Kaʿbah and telling Quraysh that none of them but he followed the religion of Ibrāhīm ﵊.[^bukh3828]
+Asmāʾ accepted Islam early, in [[Makkah al-Mukarramah|Makkah]], after seventeen persons.[^i8.013] She once saw [[Zayd b. ʿAmr b. Nufayl]] leaning his back against the Kaʿbah and telling Quraysh that none of them but he followed the religion of Ibrāhīm ﵊.[^bukh3828]
 
 ## The hijrah
 

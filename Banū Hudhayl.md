@@ -25,12 +25,12 @@ primary_source: "*Subul al-Hudā*, 5:30–31; 6:36–51, 198"
 # Banū Hudhayl (بنو هذيل)
 *The tribe of Hudhayl b. Mudrikah of Muḍar, to which Banū Liḥyān belonged*
 
-**Banū Hudhayl** were the descendants of Hudhayl b. [[Mudrikah b. Ilyās]] b. [[Muḍar b. Nizār|Muḍar]].[^s5.31] Their idol was Suwāʿ.[^bukh4920] A clan of theirs, Banū Liḥyān, attacked the Muslim party at [[Sariyyat al-Rajīʿ|al-Rajīʿ]],[^bukh4086] and the Prophet ﷺ marched against that clan in [[Ghazwat Banī Liḥyān]].[^s5.30]
+**Banū Hudhayl** were the descendants of Hudhayl b. [[Mudrikah b. Ilyās]] b. [[Muḍar b. Nizār|Muḍar]].[^s5.31] Their idol was Suwāʿ.[^bukh4920] A clan of theirs, [[Banū Liḥyān]], attacked the Muslim party at [[Sariyyat al-Rajīʿ|al-Rajīʿ]],[^bukh4086] and the Prophet ﷺ marched against that clan in [[Ghazwat Banī Liḥyān]].[^s5.30]
 
 ## Lineage and lands
 Banū Liḥyān traced their name to Liḥyān b. Hudhayl.[^s5.31] The genealogist al-Hamdhānī held that they originated from remnants of Jurhum who entered Hudhayl and were counted among them.[^s6.50] Mudrikah, the father of Hudhayl, had the *kunyah* Abū Hudhayl, and was also called Abū Khuzaymah.[^s1.288] The mother of [[Luʾayy b. Ghālib]] was ʿĀtikah bint Yakhlud; it is also said that she was rather Salmā bint al-Ḥārith b. Tamīm b. Hudhayl.[^s1.280]
 
-Al-Rajīʿ was a water of Hudhayl,[^s6.49] and Ghurān, a valley between Amaj and ʿUsfān, was where Banū Liḥyān lived.[^s6.51] Biʾr Maʿūnah, a place between [[Makkah al-Mukarramah|Makkah]] and ʿUsfān, lay in the lands of Hudhayl.[^s6.66]
+Al-Rajīʿ was a water of Hudhayl,[^s6.49] and Ghurān, a valley between Amaj and [[ʿUsfān]], was where Banū Liḥyān lived.[^s6.51] Biʾr Maʿūnah, a place between [[Makkah al-Mukarramah|Makkah]] and ʿUsfān, lay in the lands of Hudhayl.[^s6.66]
 
 ## Before Islam
 Suwāʿ was one of the idols of the people of Nūḥ ﵊ that later came to the Arabs, and it belonged to Hudhayl.[^bukh4920] It was in the form of a woman.[^s6.198] It stood at Ruhāṭ, a large village on the sea coast three miles from Makkah, and was a place of pilgrimage.[^s6.198] According to Ibn al-Kalbī, the idol Manāt was also a rock belonging to Hudhayl, at Qudayd.[^musl1277b]
@@ -45,7 +45,7 @@ The Prophet ﷺ learned that Sufyān b. Khālid b. Nubayḥ of Hudhayl, of the L
 ## Al-Rajīʿ
 In Ṣafar of the year three came the expedition of al-Rajīʿ.[^s6.39] According to one account of its cause, Banū Liḥyān went after the killing of Sufyān to the clans of ʿAḍal and al-Qārah and offered them camels if they would ask the Prophet ﷺ for Companions to teach Islam, so that some could be killed and others sold to Quraysh.[^s6.40][^s6.50] In the account of [[Abū Hurayrah]] ﵁, the Prophet ﷺ sent a party as scouts under [[ʿĀṣim b. Thābit]] ﵁. Between ʿUsfān and Makkah, Banū Liḥyān were told of them and pursued them with about a hundred archers.[^bukh4086] Another report puts the number at about two hundred men.[^s6.40] According to Abū Maʿshar, it was a woman of Hudhayl pasturing sheep who recognised from their date-stones that the travellers came from Yathrib.[^s6.40]
 
-The pursuers surrounded the party and promised not to kill them if they came down. ʿĀṣim refused the protection of an unbeliever, and he was killed with arrows among seven men. [[Khubayb b. ʿAdī]] ﵁, Zayd b. al-Dathinah and a third man, ʿAbdullāh b. Ṭāriq, came down on a covenant. The captors bound them with their bowstrings, and the third was killed when he refused to go with them.[^bukh4086][^s6.41] Hudhayl wanted ʿĀṣim's head to sell to Sulāfah bint Saʿd, whose two sons ʿĀṣim had killed at [[Ghazwat Uḥud|Uḥud]], but a swarm of hornets or bees protected the body.[^s6.41][^s6.51]
+The pursuers surrounded the party and promised not to kill them if they came down. ʿĀṣim refused the protection of an unbeliever, and he was killed with arrows among seven men. [[Khubayb b. ʿAdī]] ﵁, [[Zayd b. al-Dathinah]] and a third man, ʿAbdullāh b. Ṭāriq, came down on a covenant. The captors bound them with their bowstrings, and the third was killed when he refused to go with them.[^bukh4086][^s6.41] Hudhayl wanted ʿĀṣim's head to sell to Sulāfah bint Saʿd, whose two sons ʿĀṣim had killed at [[Ghazwat Uḥud|Uḥud]], but a swarm of hornets or bees protected the body.[^s6.41][^s6.51]
 
 Khubayb and Zayd were taken to Makkah and sold.[^bukh4086] Their sellers were two men of Hudhayl, Zuhayr and Jāmiʿ; [[Ibn Hishām]] says they exchanged them for two captives of Hudhayl.[^s6.41] Khubayb[^bukh4086] and Zayd[^s6.42] were both afterwards killed. [[Ḥassān b. Thābit]] ﵁ said in verse that Hudhayl had been shamed by what happened to Khubayb and ʿĀṣim.[^i3.461]
 

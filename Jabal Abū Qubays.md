@@ -22,7 +22,7 @@ primary_source: "*Subul al-Hudā*, 2:154; 3:262–263; 9:430–432"
 
 ## Name
 
-The mountain was named after a smith of the tribe of Madhḥij, because he was the first to build on it. It was also called al-Amīn (the trustworthy), because the *Rukn*, the Black Stone, had been deposited in it.[^s3.263]
+The mountain was named after a smith of the tribe of Madhḥij, because he was the first to build on it. It was also called al-Amīn (the trustworthy), because the *Rukn*, [[al-Ḥajar al-Aswad|the Black Stone]], had been deposited in it.[^s3.263]
 
 *Al-Akhshabān* are spoken of sometimes as the pair of Makkah and sometimes as the pair of Minā, and they are one and the same, Abū Qubays and Quʿayqiʿān; it is also said that the second is rather the red mountain that overlooks there. Ibn Wahb identified *al-Akhshabān* with the two mountains below al-ʿAqabah at Minā, above the mosque.[^s5.374]
 
@@ -34,7 +34,7 @@ In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the Prophet ﷺ s
 
 When years of drought had followed one another upon Quraysh, Ruqayqah bint Abī Ṣayfī heard in her sleep or doze an unseen caller bidding them look out a man among them whom it described. He was to come forward with his children and grandchildren and a man of every clan; they were to wash, perfume themselves, touch the Corner, circle the House seven times and climb Abū Qubays, where the man was to pray for rain and the people to say *āmīn*. Quraysh gathered to [[ʿAbd al-Muṭṭalib]] and did so. The Prophet ﷺ, then a boy, was with him; ʿAbd al-Muṭṭalib prayed, and they had not left before the sky burst with rain.[^s2.131]
 
-The mountain also appears in reports about the Prophet's ﷺ [[Mawlid al-Nabī|birth]]. In one, Zayd b. ʿAmr b. Nufayl told the Negus that on such a night he had gone out to Abū Qubays and seen a man with two green wings descend, stand on the mountain, look over Makkah and announce that Satan was humbled, the idols were void and al-Amīn was born.[^s1.351] In another, an unseen caller on Abū Qubays and a second on al-Ḥajūn recited verses when he was born.[^s1.352]
+The mountain also appears in reports about the Prophet's ﷺ [[Mawlid al-Nabī|birth]]. In one, [[Zayd b. ʿAmr b. Nufayl]] told the Negus that on such a night he had gone out to Abū Qubays and seen a man with two green wings descend, stand on the mountain, look over Makkah and announce that Satan was humbled, the idols were void and al-Amīn was born.[^s1.351] In another, an unseen caller on Abū Qubays and a second on al-Ḥajūn recited verses when he was born.[^s1.352]
 
 A man of Zubayd sold merchandise in Makkah to al-ʿĀṣī b. Wāʾil al-Sahmī, who withheld his due, and the clans of al-Aḥlāf refused to help him. At sunrise, while [[Quraysh]] sat in their assemblies around the Kaʿbah, he climbed Abū Qubays and cried out his wrong in verse to the people of Fihr. [[al-Zubayr b. ʿAbd al-Muṭṭalib]] took up the matter, and Hāshim, Zuhrah and Taym met in the house of [[ʿAbdullāh b. Judʿān]] and made the pact known as [[Ḥilf al-Fuḍūl]]. They then took the man's goods from al-ʿĀṣī and returned them to him. The pact was made in Dhū al-Qaʿdah, twenty years before the mission.[^s2.154]
 

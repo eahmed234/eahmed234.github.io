@@ -53,7 +53,7 @@ In one report from [[Ibn Isḥāq]], two of the six men of al-Khazraj at the [[B
 
 ## The arrival of the Prophet ﷺ
 
-The Prophet ﷺ first stayed fourteen nights in the upper part of Madīnah among Banū ʿAmr b. ʿAwf. He then sent to Banū al-Najjār, who came with their swords slung on. He rode with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ behind him and the chiefs of the clan around him until he alighted in the courtyard of Abū Ayyūb.[^bukh428][^musl524]
+The Prophet ﷺ first stayed fourteen nights in the upper part of Madīnah among [[Banū ʿAmr b. ʿAwf]]. He then sent to Banū al-Najjār, who came with their swords slung on. He rode with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ behind him and the chiefs of the clan around him until he alighted in the courtyard of Abū Ayyūb.[^bukh428][^musl524]
 
 In another report he said that he would alight with the maternal uncles of ʿAbd al-Muṭṭalib, to honour them by it. As he passed Banū ʿAdī b. al-Najjār, Abū Salīṭ and Ṣirmah b. Abī Anas asked him to stop with them as his maternal uncles. He told them to let his mount go, for it was under command. Their leading men rose to him in their quarter, and the animal went on and knelt at the door of what became his mosque.[^s3.273] When he had alighted with Abū Ayyūb, girls of the clan came out beating tambourines and singing, "We are girls of Banū al-Najjār; how good a neighbour is Muḥammad", and he told them that he loved them.[^s3.274]
 
@@ -93,7 +93,7 @@ The [[ʿĀm al-Wufūd|delegation]] of [[Wafd Banī Ḥanīfah|Banū Ḥanīfah]]
 
 The lineage of Salmā's father is given in three ways: Muṣʿab names him ʿAmr b. Zayd b. Labīd b. Khidāsh b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār; al-Zuhrī, ʿAmr b. Zayd b. ʿAdī b. al-Najjār; and Ibn Isḥāq, Zayd b. ʿAmr b. Asad b. Ḥarām b. Khidāsh b. Jundab b. ʿAdī b. al-Najjār.[^s1.262]
 
-Banū al-Najjār held that Asʿad b. Zurārah was the first to strike the Prophet's ﷺ hand in pledge at al-ʿAqabah, while Banū ʿAbd al-Ashhal held that it was Abū al-Haytham b. al-Tayyihān; in the ḥadīth of [[Kaʿb b. Mālik]] it was [[al-Barāʾ b. Maʿrūr]] ﵁.[^s3.206] Ibn Mandah's statement that Asʿad was *naqīb* over Banū Sāʿidah is judged an error by [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]].[^i1.208]
+Banū al-Najjār held that Asʿad b. Zurārah was the first to strike the Prophet's ﷺ hand in pledge at al-ʿAqabah, while Banū ʿAbd al-Ashhal held that it was [[Abū al-Haytham b. al-Tayyihān]]; in the ḥadīth of [[Kaʿb b. Mālik]] it was [[al-Barāʾ b. Maʿrūr]] ﵁.[^s3.206] Ibn Mandah's statement that Asʿad was *naqīb* over Banū Sāʿidah is judged an error by [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]].[^i1.208]
 
 In the ḥadīth of Abū Usayd, Banū al-Najjār come first among the houses of the Anṣār.[^bukh3789] In that of [[Abū Hurayrah]] ﵁, Banū ʿAbd al-Ashhal are named first and Banū al-Najjār after them.[^musl2512]
 

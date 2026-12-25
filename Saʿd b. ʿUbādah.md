@@ -104,7 +104,7 @@ At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] his friend ʿAmr b. Sālim gave 
 
 ### Khaybar to the Farewell Pilgrimage
 
-At [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ gave a banner (*rāyah*) to al-Ḥubāb and another to Saʿd.[^s5.120] At Wādī al-Qurā, drawing up his Companions for battle, he gave Saʿd his *liwāʾ* (standard).[^s5.149] During the [[ʿUmrat al-Qaḍāʾ]], two men came to tell the Prophet ﷺ, as he sat talking with Saʿd, that his term had ended and that he must leave; Saʿd grew angry at the harshness of their words to him.[^s5.194]
+At [[Ghazwat Khaybar|Khaybar]] the Prophet ﷺ gave a banner (*rāyah*) to al-Ḥubāb and another to Saʿd.[^s5.120] At [[Wādī al-Qurā]], drawing up his Companions for battle, he gave Saʿd his *liwāʾ* (standard).[^s5.149] During the [[ʿUmrat al-Qaḍāʾ]], two men came to tell the Prophet ﷺ, as he sat talking with Saʿd, that his term had ended and that he must leave; Saʿd grew angry at the harshness of their words to him.[^s5.194]
 
 At the [[Fatḥ Makkah|Conquest of Makkah]] Saʿd led the squadron of the Anṣār, bearing the banner. As it passed Abū Sufyān he said: "Abū Sufyān, today is the day of slaughter; today the Kaʿbah is made lawful." Abū Sufyān repeated his words to the Prophet ﷺ, who said: "Saʿd has spoken wrongly; this is a day on which Allāh will magnify the Kaʿbah and on which the Kaʿbah will be covered."[^bukh4280] In another report he said that it was the day of mercy.[^s5.221]
 

@@ -34,7 +34,7 @@ He stated that the scholars of his circle were agreed that [[Khadījah bint Khuw
 
 ## His standing as a transmitter
 
-He is described as *matrūk* (abandoned as a narrator), and a group declared him a liar.[^s2.52] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] called him *wāhin* (feeble) in the chain of one ḥadīth, and of another said that al-Wāqidī had related it "and he is a liar".[^i1.137] A chain for a report of the prayer of fear is judged weak because it comes through him,[^s8.251] and the editors give the same reason.[^s8.251t] One report of Ibn Saʿd is described as having reliable narrators apart from al-Wāqidī.[^s12.370]
+He is described as *matrūk* (abandoned as a narrator), and a group declared him a liar.[^s2.52] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] called him *wāhin* (feeble) in the chain of one ḥadīth, and of another said that al-Wāqidī had related it "and he is a liar".[^i1.137] A chain for a report of the [[Ṣalāt al-Khawf|prayer of fear]] is judged weak because it comes through him,[^s8.251] and the editors give the same reason.[^s8.251t] One report of Ibn Saʿd is described as having reliable narrators apart from al-Wāqidī.[^s12.370]
 
 On particular points his word has been preferred. Al-Balādhurī judged his account of how those who mocked the Prophet ﷺ perished better established than the view that they all died at one time.[^s2.469] [[Ibn Kathīr]], setting his date for the death of [[Kaʿb b. Mālik]] ﵁ against Ibn al-Kalbī's, called him the more knowledgeable of the two.[^b11.220]
 

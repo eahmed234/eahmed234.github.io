@@ -44,7 +44,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:364; 6:34–35, 77–78, 266�
 
 Their waters included Dhū Qaṭan[^s6.34] and Ghamr Marzūq,[^s6.77] and the mountain Dhū ʿAlaq lay in their lands.[^s2.331] Qaṭan is a mountain or a water in Najd.[^s6.35]
 
-The Prophet ﷺ said that the tribes of Juhaynah, Muzaynah, Aslam and Ghifār were better than [[Banū Tamīm]], Banū Asad, Banū ʿAbdullāh b. Ghaṭafān and Banū ʿĀmir b. Ṣaʿṣaʿah.[^bukh3515] In another report Asad and [[Ghaṭafān]] are called "the two allies".[^musl2521]
+The Prophet ﷺ said that the tribes of [[Juhaynah]], [[Muzaynah]], Aslam and Ghifār were better than [[Banū Tamīm]], Banū Asad, Banū ʿAbdullāh b. Ghaṭafān and Banū ʿĀmir b. Ṣaʿṣaʿah.[^bukh3515] In another report Asad and [[Ghaṭafān]] are called "the two allies".[^musl2521]
 
 ## Expedition of Abū Salamah to Qaṭan
 
@@ -84,7 +84,7 @@ The delegation of Buzākhah, made up of Asad and Ghaṭafān, came to [[Abū Bak
 
 [[ʿAbdullāh b. Jaḥsh]] ﵁, one of the early Muslims, led the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Nakhlah]] and was killed at [[Ghazwat Uḥud|Uḥud]].[^i4.31][^i4.32] His sister [[Zaynab bint Jaḥsh]] ﵂ was a wife of the Prophet ﷺ and a Mother of the Believers.[^i8.153]
 
-Shujāʿ b. Wahb, the scout of the expedition to Ghamr Marzūq,[^s6.77] was of Banū Asad b. Khuzaymah.[^s6.77t] [[Muḥraz b. Naḍlah]] ﵁ was killed in the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^s5.104]
+[[Shujāʿ b. Wahb]], the scout of the expedition to Ghamr Marzūq,[^s6.77] was of Banū Asad b. Khuzaymah.[^s6.77t] [[Muḥraz b. Naḍlah]] ﵁ was killed in the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^s5.104]
 
 ## References
 

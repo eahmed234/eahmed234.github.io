@@ -29,7 +29,7 @@ His chest was broad and level with his belly.[^s2.55] A fine line of hair ran fr
 
 ## Colour
 
-Anas said that he was of a radiant colour, neither stark white nor deep brown.[^bukh3547] Abū al-Ṭufayl described him as fair with a comely face,[^musl2340] and Abū Juḥayfah as fair.[^bukh3544] In other reports he was white tinged with red.[^s2.10] ʿĀʾishah told him, when he put on a black cloak, that its blackness mingled with his whiteness and his whiteness with its blackness.[^s2.11] Muḥarrish al-Kaʿbī ﵁, who saw his back as he made *ʿumrah* from al-Jiʿrānah by night, likened it to an ingot of silver.[^s2.45]
+Anas said that he was of a radiant colour, neither stark white nor deep brown.[^bukh3547] Abū al-Ṭufayl described him as fair with a comely face,[^musl2340] and Abū Juḥayfah as fair.[^bukh3544] In other reports he was white tinged with red.[^s2.10] ʿĀʾishah told him, when he put on a black cloak, that its blackness mingled with his whiteness and his whiteness with its blackness.[^s2.11] Muḥarrish al-Kaʿbī ﵁, who saw his back as he made *ʿumrah* from [[al-Jiʿrānah]] by night, likened it to an ingot of silver.[^s2.45]
 
 ## Face
 

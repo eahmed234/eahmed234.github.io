@@ -46,7 +46,7 @@ The terms were two thousand camels, eight hundred head, four hundred coats of ma
 
 ## The spoils
 
-Khālid first set aside for the Prophet ﷺ his *ṣafī*, a chosen portion such as a slave, a sword or a coat of mail, then took out the fifth and divided the rest among his men.[^s6.221] [[Abū Saʿīd al-Khudrī]] ﵁ received a coat of mail, a helmet and ten camels, and Wāthilah b. al-Asqaʿ ﵁ six camels. ʿAbdullāh b. ʿAmr b. ʿAwf al-Māzinī, one of forty men of Muzaynah in the force, said that each of them received five camels, besides a share of the coats of mail and spears. Some received six camels and others ten only according to the value of the camels.[^s6.221] Wāthilah had reached [[Tabūk]] riding by turns with Kaʿb b. ʿUjrah ﵁, in return for his share; when he brought Kaʿb the share, Kaʿb refused it, saying that he had carried him only for Allāh's sake.[^s11.373]
+Khālid first set aside for the Prophet ﷺ his *ṣafī*, a chosen portion such as a slave, a sword or a coat of mail, then took out the fifth and divided the rest among his men.[^s6.221] [[Abū Saʿīd al-Khudrī]] ﵁ received a coat of mail, a helmet and ten camels, and Wāthilah b. al-Asqaʿ ﵁ six camels. ʿAbdullāh b. ʿAmr b. ʿAwf al-Māzinī, one of forty men of [[Muzaynah]] in the force, said that each of them received five camels, besides a share of the coats of mail and spears. Some received six camels and others ten only according to the value of the camels.[^s6.221] Wāthilah had reached [[Tabūk]] riding by turns with Kaʿb b. ʿUjrah ﵁, in return for his share; when he brought Kaʿb the share, Kaʿb refused it, saying that he had carried him only for Allāh's sake.[^s11.373]
 
 ## Before the Prophet ﷺ
 

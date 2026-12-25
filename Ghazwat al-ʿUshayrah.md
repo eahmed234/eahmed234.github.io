@@ -36,7 +36,7 @@ The sources differ on the month. [[Ibn Saʿd]] says the Prophet ﷺ set out in J
 
 ## The departure
 
-Word had come to the Prophet ﷺ that the caravan had left Makkah for Syria, and that Quraysh had gathered their wealth in it. He set out to intercept it with a hundred and fifty men, or, it is said, two hundred, of those who volunteered; he compelled no one to go. They had thirty camels, which they rode in turns. [[Ḥamzah b. ʿAbd al-Muṭṭalib]] ﵁ carried the white banner, and Abū Salamah b. ʿAbd al-Asad ﵁ was left as deputy over Madīnah.[^s4.17]
+Word had come to the Prophet ﷺ that the caravan had left Makkah for Syria, and that Quraysh had gathered their wealth in it. He set out to intercept it with a hundred and fifty men, or, it is said, two hundred, of those who volunteered; he compelled no one to go. They had thirty camels, which they rode in turns. [[Ḥamzah b. ʿAbd al-Muṭṭalib]] ﵁ carried the white banner, and [[Abū Salamah b. ʿAbd al-Asad]] ﵁ was left as deputy over Madīnah.[^s4.17]
 
 ## At al-ʿUshayrah
 

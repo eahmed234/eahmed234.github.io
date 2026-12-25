@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:361–364); Ṣaḥīḥ al-B
 
 *The delegation of Banū ʿĀmir, and the plot of ʿĀmir b. al-Ṭufayl and Arbad b. Qays*
 
-The [[ʿĀm al-Wufūd|delegation]] (*wafd*) of Banū ʿĀmir b. Ṣaʿṣaʿah came to [[Muḥammad b. ʻAbdullah|the Messenger of Allāh]] ﷺ with three chiefs among them: ʿĀmir b. al-Ṭufayl, Arbad b. Qays and Jabbār b. Sulmā. ʿĀmir intended treachery against him and arranged for Arbad to strike him with the sword, but the blow was never struck. ʿĀmir left with a threat of war and died of the plague, and Arbad was killed by a thunderbolt.[^s6.361][^s6.362]
+The [[ʿĀm al-Wufūd|delegation]] (*wafd*) of Banū ʿĀmir b. Ṣaʿṣaʿah came to [[Muḥammad b. ʻAbdullah|the Messenger of Allāh]] ﷺ with three chiefs among them: [[ʿĀmir b. al-Ṭufayl]], Arbad b. Qays and Jabbār b. Sulmā. ʿĀmir intended treachery against him and arranged for Arbad to strike him with the sword, but the blow was never struck. ʿĀmir left with a threat of war and died of the plague, and Arbad was killed by a thunderbolt.[^s6.361][^s6.362]
 
 ## The delegation and the plot
 

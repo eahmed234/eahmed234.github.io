@@ -49,7 +49,7 @@ He composed verses on the battle, mentioning the flight of Qārib b. al-Aswad an
 
 ### The spoils
 
-He was among those whose hearts were being won over (*al-muʾallafah qulūbuhum*) with gifts from the spoils.[^s5.398] The Prophet ﷺ gave Abū Sufyān b. Ḥarb, [[Ṣafwān b. Umayyah]], [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] a hundred camels each, and gave al-ʿAbbās fewer. Al-ʿAbbās then said:[^musl1060]
+He was among [[al-Muʾallafah Qulūbuhum|those whose hearts were being won over]] (*al-muʾallafah qulūbuhum*) with gifts from the spoils.[^s5.398] The Prophet ﷺ gave Abū Sufyān b. Ḥarb, [[Ṣafwān b. Umayyah]], [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] a hundred camels each, and gave al-ʿAbbās fewer. Al-ʿAbbās then said:[^musl1060]
 
 > «أتجعل نهبى ونهب العبي * د بين عيينة والأقرع؟»
 >

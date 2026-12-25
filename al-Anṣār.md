@@ -30,7 +30,7 @@ The Anṣār ("Helpers") were the two peoples of [[al-Madīnah al-Munawwarah|Mad
 
 Al-Aws and al-Khazraj were the sons of Ḥārithah.[^s3.195] Their forefather Thaʿlabah was a son of ʿAmr Muzayqiyāʾ b. ʿĀmir Māʾ al-Samāʾ, the elder of the lords of Yemen.[^s3.283] When the people left Yemen, al-Aws, al-Khazraj and Banū Kaʿb b. ʿAmr set out for Yathrib. There al-Aws and al-Khazraj made an alliance with the Jews and lived by it for a long time, until [[Banū Qurayẓah|Qurayẓah]] and [[Banū al-Naḍīr|al-Naḍīr]], fearing they would be overcome, broke it.[^s3.284] A king from al-Shām, Abū Jubaylah, then killed the nobles of the Children of Israel, and al-Aws and al-Khazraj became the mightiest of the people of the town.[^s3.284][^s3.285]
 
-The day of Buʿāth, on which al-Aws were led by Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]] ﵁,[^i1.234] left their leading body divided and their chiefs killed and wounded. [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ, towards their entering Islam.[^bukh3777]
+The day of [[Yawm Buʿāth|Buʿāth]], on which al-Aws were led by Ḥuḍayr, the father of [[Usayd b. Ḥuḍayr]] ﵁,[^i1.234] left their leading body divided and their chiefs killed and wounded. [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought that day about beforehand for His Messenger ﷺ, towards their entering Islam.[^bukh3777]
 
 ## Islam and the pledges at al-ʿAqabah
 
@@ -48,7 +48,7 @@ The Prophet ﷺ then [[al-Muʾākhāh|paired the Muhājirūn with the Anṣār a
 
 Before [[Ghazwat Badr al-Kubrā|Badr]] the Prophet ﷺ asked for counsel until the Anṣār understood that he meant them. [[Saʿd b. Muʿādh]] ﵁ then stood and said that they had believed in him and pledged to hear and obey, and that if he took them across the sea they would plunge into it with him, not one man staying behind.[^s4.26] At Badr the Muhājirūn numbered some sixty and the Anṣār some two hundred and forty.[^bukh3956]
 
-At [[Ghazwat Uḥud|Uḥud]] two of their clans, [[Banū Salimah]] and Banū Ḥārithah, nearly lost heart.[^s4.188][^s4.189] The number of the Anṣār killed there is reported differently: Anas put it at seventy and [[Ubayy b. Kaʿb]] at sixty-four, and there are higher counts.[^s4.256] Seventy men of the Anṣār, called the Readers (*al-Qurrāʾ*), who had been sent to teach the Qurʾān and the sunnah, were killed [[Maʾsāt Biʾr Maʿūnah|at Biʾr Maʿūnah]].[^musl677]
+At [[Ghazwat Uḥud|Uḥud]] two of their clans, [[Banū Salimah]] and [[Banū Ḥārithah]], nearly lost heart.[^s4.188][^s4.189] The number of the Anṣār killed there is reported differently: Anas put it at seventy and [[Ubayy b. Kaʿb]] at sixty-four, and there are higher counts.[^s4.256] Seventy men of the Anṣār, called the Readers (*al-Qurrāʾ*), who had been sent to teach the Qurʾān and the sunnah, were killed [[Maʾsāt Biʾr Maʿūnah|at Biʾr Maʿūnah]].[^musl677]
 
 During the siege of [[Ghazwat al-Khandaq|the Trench]] the Prophet ﷺ considered giving [[Ghaṭafān]] a third of the dates of Madīnah to turn back, and consulted Saʿd b. Muʿādh and [[Saʿd b. ʿUbādah]] ﵄.[^s4.376] Saʿd b. Muʿādh answered that now that Allāh had honoured them with Islam they would give Ghaṭafān nothing but the sword. The Prophet ﷺ left the matter to him, and Saʿd erased the writing.[^s4.377]
 
@@ -76,7 +76,7 @@ Saʿd b. Muʿādh was the chief of al-Aws,[^i3.70] and Saʿd b. ʿUbādah the ch
 
 ## His charge concerning them, and after his death
 
-The Prophet ﷺ told the Anṣār that after him others would be preferred over them, and that they should be patient until they met him at the Ḥawḍ.[^musl1061] When he offered to grant them lands in al-Baḥrayn, they refused unless their brothers of the Muhājirūn were granted the like.[^bukh3794]
+The Prophet ﷺ told the Anṣār that after him others would be preferred over them, and that they should be patient until they met him at the Ḥawḍ.[^musl1061] When he offered to grant them lands in [[al-Baḥrayn]], they refused unless their brothers of the Muhājirūn were granted the like.[^bukh3794]
 
 [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵄ passed a gathering of the Anṣār who were weeping as they remembered sitting with the Prophet ﷺ, and one of the two went in and told him. The Prophet ﷺ came out with his head bound, went up the minbar, which he did not mount again after that day, and said: "I commend the Anṣār to you; they are my inner circle and my trusted ones. They have fulfilled what was due from them, and what is due to them remains. Accept from the doer of good among them and pass over the wrongdoer among them."[^bukh3799] He said that people would grow many while the Anṣār grew few, until they were like salt in food.[^bukh3800] None of al-Aws and al-Khazraj remained outside Islam at the end of his life.[^i1.131]
 

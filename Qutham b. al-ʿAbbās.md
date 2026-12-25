@@ -51,7 +51,7 @@ Some people from al-ʿIrāq came to ask ʿAlī about the claim of [[al-Mughīrah
 
 ## Under ʿAlī
 
-When ʿAlī became caliph he removed Khālid b. al-ʿĀṣ b. Hishām from Makkah and put Qutham in charge of it.[^i5.321] ʿAlī put [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ over Makkah and afterwards Qutham.[^i7.274] Qutham was also ʿAlī's deputy over [[al-Madīnah al-Munawwarah|Madīnah]] when ʿAlī prepared to march against the people of al-Shām,[^b10.431] and he was his deputy in Makkah in 37 AH.[^b10.647] He led the pilgrimage as governor of Makkah.[^b10.668] In another season Yazīd b. Shajarah, sent by Muʿāwiyah to lead the pilgrimage, disputed the office with ʿAlī's man, and the two agreed on Shaybah b. ʿUthmān. Al-Wāqidī says that ʿAlī's man was ʿUbaydullāh; al-Madāʾinī says that it was Qutham.[^b10.679]
+When ʿAlī became caliph he removed Khālid b. al-ʿĀṣ b. Hishām from Makkah and put Qutham in charge of it.[^i5.321] ʿAlī put [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ over Makkah and afterwards Qutham.[^i7.274] Qutham was also ʿAlī's deputy over [[al-Madīnah al-Munawwarah|Madīnah]] when ʿAlī prepared to march against the people of al-Shām,[^b10.431] and he was his deputy in Makkah in 37 AH.[^b10.647] He led the pilgrimage as governor of Makkah.[^b10.668] In another season Yazīd b. Shajarah, sent by Muʿāwiyah to lead the pilgrimage, disputed the office with ʿAlī's man, and the two agreed on [[Shaybah b. ʿUthmān]]. Al-Wāqidī says that ʿAlī's man was ʿUbaydullāh; al-Madāʾinī says that it was Qutham.[^b10.679]
 
 ## Death
 

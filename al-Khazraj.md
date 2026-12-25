@@ -36,7 +36,7 @@ Among the clans of al-Khazraj were [[Banū al-Najjār]], [[Banū Salimah]], [[Ba
 
 ## Before the hijrah
 
-Al-Aws and al-Khazraj fought battles with each other at Buʿāth, a place near Madīnah.[^i1.234] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought the day of Buʿāth about beforehand for His Messenger ﷺ: their leading men were divided and their chiefs killed and wounded when he came, towards their entering Islam.[^bukh3777]
+Al-Aws and al-Khazraj fought battles with each other at [[Yawm Buʿāth|Buʿāth]], a place near Madīnah.[^i1.234] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that Allāh brought the day of Buʿāth about beforehand for His Messenger ﷺ: their leading men were divided and their chiefs killed and wounded when he came, towards their entering Islam.[^bukh3777]
 
 In a pilgrimage season the Prophet ﷺ met a group of al-Khazraj at al-ʿAqabah. They were allies of the Jews, who had told them that a prophet was about to be sent. He called them to Allāh and recited the Qurʾān to them, and they believed him. They spoke of the discord and bloodshed among their people, hoped that Allāh would set things right through him, and agreed to meet him the following season.[^s3.194] [[Ibn Isḥāq]], in one report, counts them as six, all of al-Khazraj.[^s3.194] [[Mūsā b. ʿUqbah]], from al-Zuhrī from ʿUrwah, says that they were eight, and names among them ʿUwaym b. Sāʿidah of al-Aws.[^s3.195] The next year twelve men of the Anṣār gave [[Bayʿat al-ʿAqabah al-Ūlā|a pledge at al-ʿAqabah]].[^s3.197]
 
@@ -54,7 +54,7 @@ Shās b. Qays, an aged man bitter against the Muslims, passed by men of al-Aws a
 
 At [[Ghazwat Badr al-Kubrā|Badr]] the banner of al-Khazraj was with [[al-Ḥubāb b. al-Mundhir]] ﵁.[^s4.24] A total of 195 men of al-Khazraj are listed among those present, against 94 of al-Aws, though the whole list holds more names than the number of those at Badr, because of disagreement over some of them.[^s4.91] Six of the eight Anṣār killed there were of al-Khazraj.[^s4.75]
 
-Before [[Ghazwat Uḥud|Uḥud]] the Prophet ﷺ gave the banner of al-Khazraj to al-Ḥubāb, or, it is said, to Saʿd b. ʿUbādah.[^s4.186] Banū Salimah, with Banū Ḥārithah of al-Aws, nearly lost heart.[^s4.189][^s3.398] When the Prophet ﷺ returned from the battle, the leading men of al-Aws and al-Khazraj spent the night at his door, fearing that the enemy would come back.[^s4.308]
+Before [[Ghazwat Uḥud|Uḥud]] the Prophet ﷺ gave the banner of al-Khazraj to al-Ḥubāb, or, it is said, to Saʿd b. ʿUbādah.[^s4.186] Banū Salimah, with [[Banū Ḥārithah]] of al-Aws, nearly lost heart.[^s4.189][^s3.398] When the Prophet ﷺ returned from the battle, the leading men of al-Aws and al-Khazraj spent the night at his door, fearing that the enemy would come back.[^s4.308]
 
 The two clans vied with each other in serving him. Al-Aws had killed [[Kaʿb b. al-Ashraf]] before Uḥud for his enmity to the Prophet ﷺ. After [[Ghazwat al-Khandaq|the Trench]] and the affair of [[Ghazwat Banī Qurayẓah|Qurayẓah]], al-Khazraj asked leave to kill Abū Rāfiʿ Sallām b. Abī al-Ḥuqayq. Five men of Banū Salimah went out to him; other reports add to them, making six or seven.[^s6.102] In [[Ḥādithat al-Ifk|the affair of the slander]], [[Saʿd b. Muʿādh]] ﵁ of al-Aws offered to carry out the Prophet's ﷺ command, Saʿd b. ʿUbādah answered him hotly, and [[Usayd b. Ḥuḍayr]] ﵁ answered Saʿd b. ʿUbādah in turn. Al-Aws and al-Khazraj then rose against each other until they were about to fight, while the Prophet ﷺ stood on the pulpit and calmed them until they fell silent.[^bukh4141]
 

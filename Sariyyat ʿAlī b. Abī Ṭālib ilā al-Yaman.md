@@ -75,7 +75,7 @@ The Prophet ﷺ ordered that ʿAlī meet him at the pilgrimage, and ʿAbdullāh 
 
 ## Gold from Yemen
 
-From Yemen ʿAlī sent the Prophet ﷺ a piece of gold in tanned hide, not yet separated from its earth. The Prophet ﷺ divided it among four men: ʿUyaynah b. Badr, [[al-Aqraʿ b. Ḥābis]], Zayd al-Khayl, and either ʿAlqamah or ʿĀmir b. al-Ṭufayl.[^bukh4351][^musl1064] The mention of ʿĀmir has been judged a clear mistake, since he had died years before, and the man identified as ʿAlqamah b. ʿUlāthah.[^musl1064b]
+From Yemen ʿAlī sent the Prophet ﷺ a piece of gold in tanned hide, not yet separated from its earth. The Prophet ﷺ divided it among four men: ʿUyaynah b. Badr, [[al-Aqraʿ b. Ḥābis]], [[Zayd al-Khayr|Zayd al-Khayl]], and either ʿAlqamah or [[ʿĀmir b. al-Ṭufayl]].[^bukh4351][^musl1064] The mention of ʿĀmir has been judged a clear mistake, since he had died years before, and the man identified as ʿAlqamah b. ʿUlāthah.[^musl1064b]
 
 ## The judgement of the well
 
@@ -83,7 +83,7 @@ It is also reported that some people in Yemen dug a well, into which a lion fell
 
 ## Disputes
 
-[[Ibn Isḥāq]] and others say that ʿAlī's campaign to Yemen took place twice. The mission to Hamdān appears to be the first, and the expedition that [[Ibn Saʿd]] mentions the second.[^s6.236] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] places the sending of ʿAlī after the return from [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] and the division of the booty at al-Jiʿrānah.[^s6.236]
+[[Ibn Isḥāq]] and others say that ʿAlī's campaign to Yemen took place twice. The mission to Hamdān appears to be the first, and the expedition that [[Ibn Saʿd]] mentions the second.[^s6.236] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] places the sending of ʿAlī after the return from [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] and the division of the booty at [[al-Jiʿrānah]].[^s6.236]
 
 Abū Dharr al-Harawī explains that Buraydah hated ʿAlī only because he saw him take from the booty and thought that he had misappropriated it, and that he loved him once told that ʿAlī had taken less than his due. Ibn Ḥajar considers this a good interpretation but unlikely in view of the opening of Aḥmad's report, and suggests that the dislike had another cause, which passed.[^s6.236] To the objection about ʿAlī's relations with the girl it is answered that she may not have been of age, ʿAlī holding, as other Companions did, that such a girl needs no waiting period (*istibrāʾ*); or that she menstruated after coming to him and then became pure; or that she was a virgin. To the objection that he allotted a share to himself it is answered that one who is a partner in what he divides may do so, like the imam and hence his deputy.[^s6.236] Of the words "Whoever's *walī* I am, ʿAlī is his *walī*", Ibn Ḥajar says that their chains strengthen one another.[^s6.237]
 

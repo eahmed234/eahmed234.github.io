@@ -34,13 +34,13 @@ primary_source: "*al-Iṣābah*, 4:352–353 (no. 5391); *Subul al-Hudā*, 4:35�
 
 ## Islam and life in Makkah
 
-He accepted Islam early and was at that time the head of Banū ʿAbd Manāf.[^i4.353] According to one report, he became Muslim in the same hour as [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿUthmān b. Maẓʿūn]], [[ʿAbd al-Raḥmān b. ʿAwf]] and Abū Salamah b. ʿAbd al-Asad ﵃, before the Prophet ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
+He accepted Islam early and was at that time the head of Banū ʿAbd Manāf.[^i4.353] According to one report, he became Muslim in the same hour as [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿUthmān b. Maẓʿūn]], [[ʿAbd al-Raḥmān b. ʿAwf]] and [[Abū Salamah b. ʿAbd al-Asad]] ﵃, before the Prophet ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
 
 He was with the Prophet ﷺ in [[Makkah al-Mukarramah|Makkah]] and then emigrated.[^i4.353] In the brotherhood made among the [[al-Muhājirūn|Muhājirūn]] before the [[al-Hijrah ilā al-Madīnah|hijrah]], the Prophet ﷺ is reported to have paired him with [[Bilāl b. Rabāḥ|Bilāl]] ﵁.[^s3.363] In the second brotherhood, made after the hijrah,[^s3.363] he was paired with [[ʿUmayr b. al-Ḥumām]] ﵁.[^s3.366]
 
 ## The expedition to Baṭn Rābigh
 
-In Shawwāl of the first year, ʿUbaydah led sixty or eighty riders of the Muhājirūn, none of them an Anṣārī, to [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|Baṭn Rābigh]].[^s6.13] Another report has the Prophet ﷺ send him with sixty men after reaching [[Ghazwat al-Abwāʾ|al-Abwāʾ]], which would place the expedition in the second year.[^s6.13] His banner was white and was carried by Misṭaḥ b. Uthāthah ﵁. He met [[Abū Sufyān b. Ḥarb]] with two hundred men, though Mikraz b. Ḥafṣ and [[ʿIkrimah b. Abī Jahl]] are also named as their commander. The two sides shot at one another without drawing swords, and [[Saʿd b. Abī Waqqāṣ]] ﵁ shot the first arrow in Islam.[^s6.13]
+In Shawwāl of the first year, ʿUbaydah led sixty or eighty riders of the Muhājirūn, none of them an Anṣārī, to [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|Baṭn Rābigh]].[^s6.13] Another report has the Prophet ﷺ send him with sixty men after reaching [[Ghazwat al-Abwāʾ|al-Abwāʾ]], which would place the expedition in the second year.[^s6.13] His banner was white and was carried by [[Misṭaḥ b. Uthāthah]] ﵁. He met [[Abū Sufyān b. Ḥarb]] with two hundred men, though Mikraz b. Ḥafṣ and [[ʿIkrimah b. Abī Jahl]] are also named as their commander. The two sides shot at one another without drawing swords, and [[Saʿd b. Abī Waqqāṣ]] ﵁ shot the first arrow in Islam.[^s6.13]
 
 ## Badr
 

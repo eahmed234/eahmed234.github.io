@@ -51,7 +51,7 @@ Marthad is also listed among those who guarded the Prophet ﷺ.[^s11.399]
 
 ## Al-Rajīʿ and death
 
-The reason for the expedition is disputed. In one account it was a party sent out as scouts.[^bukh4086] In another, men of ʿAḍal and al-Qārah came professing Islam and asked for Companions to teach them the Qurʾān and instruct them in the religion, and the Prophet ﷺ sent a party with them.[^s6.40] Marthad is named among its members.[^s6.39] On the road between ʿUsfān and [[Makkah al-Mukarramah|Makkah]] the party was set upon by men of [[Banū Hudhayl|Hudhayl]].[^s6.40] Marthad was martyred in this expedition, in Ṣafar of 3 AH.[^i6.56]
+The reason for the expedition is disputed. In one account it was a party sent out as scouts.[^bukh4086] In another, men of ʿAḍal and al-Qārah came professing Islam and asked for Companions to teach them the Qurʾān and instruct them in the religion, and the Prophet ﷺ sent a party with them.[^s6.40] Marthad is named among its members.[^s6.39] On the road between [[ʿUsfān]] and [[Makkah al-Mukarramah|Makkah]] the party was set upon by men of [[Banū Hudhayl|Hudhayl]].[^s6.40] Marthad was martyred in this expedition, in Ṣafar of 3 AH.[^i6.56]
 
 Who commanded the party is disputed. According to one account the Prophet ﷺ put Marthad in command; according to another, [[ʿĀṣim b. Thābit]] ﵁.[^s6.40] The report of [[Abū Hurayrah]] ﵁ names ʿĀṣim,[^bukh4086] and [[al-Ṣāliḥī]] judges this the sound view.[^s6.40]
 

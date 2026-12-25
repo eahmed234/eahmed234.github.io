@@ -55,7 +55,7 @@ The boast was turned against him by his own son, [[ʿAbdullāh b. ʿAbdillāh b.
 
 ## Recitation in the Friday prayer
 
-The Prophet ﷺ used to recite Sūrat al-Jumuʿah and Sūrat al-Munāfiqūn in the Friday prayer.[^musl879] [[Abū Hurayrah]] ﵁, left in charge of Madīnah by Marwān, led the Friday prayer and recited this sūrah in the last rakʿah, after al-Jumuʿah, and said that he had heard the Messenger of Allāh ﷺ recite the two on Friday.[^musl877]
+The Prophet ﷺ used to recite [[Sūrat al-Jumuʿah]] and Sūrat al-Munāfiqūn in the Friday prayer.[^musl879] [[Abū Hurayrah]] ﵁, left in charge of Madīnah by Marwān, led the Friday prayer and recited this sūrah in the last rakʿah, after al-Jumuʿah, and said that he had heard the Messenger of Allāh ﷺ recite the two on Friday.[^musl877]
 
 ## References
 

@@ -49,7 +49,7 @@ The house in the Lane of the Birth, in the Ravine of [[Banū Hāshim]], one of t
 
 ## Badr and Islam
 
-ʿAqīl went out with the unbelievers of Quraysh to [[Ghazwat Badr al-Kubrā|Badr]] under compulsion and was taken captive.[^s11.114] His uncle [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ ransomed him; al-ʿAbbās later mentioned this to the Prophet ﷺ when he asked for a share of the money brought from al-Baḥrayn.[^bukh421][^i4.438]
+ʿAqīl went out with the unbelievers of Quraysh to [[Ghazwat Badr al-Kubrā|Badr]] under compulsion and was taken captive.[^s11.114] His uncle [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ ransomed him; al-ʿAbbās later mentioned this to the Prophet ﷺ when he asked for a share of the money brought from [[al-Baḥrayn]].[^bukh421][^i4.438]
 
 His Islam was delayed until the year of the Conquest, though it is also said that he became a Muslim after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], and he emigrated at the beginning of the year 8.[^i4.438] Al-Fazārī places his coming as a Muslim before al-Ḥudaybiyah, and al-Ṭabarānī has him present at the conquest of [[Ghazwat Khaybar|Khaybar]], where the Prophet ﷺ gave him a share.[^s11.114]
 

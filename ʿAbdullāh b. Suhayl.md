@@ -27,7 +27,7 @@ battles:
 # ʿAbdullāh b. Suhayl (عبد الله بن سهيل)
 *The son of Suhayl b. ʿAmr who went over from the army of Quraysh to the Muslims at Badr*
 
-ʿAbdullāh b. Suhayl b. ʿAmr, Abū Suhayl, was a Companion who emigrated to [[Abyssinia|al-Ḥabashah]], went over from the polytheists to the Prophet ﷺ on the day of [[Ghazwat Badr al-Kubrā|Badr]], witnessed the treaty of [[al-Ḥudaybiyah]] and obtained safety for his father at the conquest of Makkah.[^i4.107][^s2.369] He was martyred at al-Yamāmah, though it is also said that he fell at Juwāthā in al-Baḥrayn.[^i4.107]
+ʿAbdullāh b. Suhayl b. ʿAmr, Abū Suhayl, was a Companion who emigrated to [[Abyssinia|al-Ḥabashah]], went over from the polytheists to the Prophet ﷺ on the day of [[Ghazwat Badr al-Kubrā|Badr]], witnessed the treaty of [[al-Ḥudaybiyah]] and obtained safety for his father at the conquest of Makkah.[^i4.107][^s2.369] He was martyred at al-Yamāmah, though it is also said that he fell at Juwāthā in [[al-Baḥrayn]].[^i4.107]
 
 ## Lineage and family
 

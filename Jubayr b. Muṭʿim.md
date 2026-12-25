@@ -41,7 +41,7 @@ Jubayr once lost a camel and went looking for it on the day of [[ʿArafāt|ʿAra
 
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ used to be mentioned for Jubayr and named for him.[^i8.232] Al-Muṭʿim had asked [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ for her for his son. When Abū Bakr came to him, al-Muṭʿim's wife voiced the fear that the marriage would lead the boy away from his religion into Abū Bakr's, and al-Muṭʿim told Abū Bakr that she said what he had heard. Abū Bakr then considered himself free of his promise, and ʿĀʾishah was married to the Prophet ﷺ.[^s11.166]
 
-Jubayr was among the nobles of Quraysh who gathered in Dār al-Nadwah to decide what to do about the Prophet ﷺ; he accepted Islam later.[^s3.231] After the pledge of al-ʿAqabah,[^s3.206] Quraysh seized [[Saʿd b. ʿUbādah]] ﵁ and beat him. Saʿd used to protect Jubayr's trade in his own country, and he called out the names of Jubayr and al-Ḥārith b. Ḥarb b. Umayyah. The two confirmed his claim and freed him.[^s3.207]
+Jubayr was among the nobles of Quraysh who gathered in [[Dār al-Nadwah]] to decide what to do about the Prophet ﷺ; he accepted Islam later.[^s3.231] After the pledge of al-ʿAqabah,[^s3.206] Quraysh seized [[Saʿd b. ʿUbādah]] ﵁ and beat him. Saʿd used to protect Jubayr's trade in his own country, and he called out the names of Jubayr and al-Ḥārith b. Ḥarb b. Umayyah. The two confirmed his claim and freed him.[^s3.207]
 
 ## Badr and al-Ṭūr
 
@@ -55,7 +55,7 @@ The Prophet ﷺ said of the captives: "Had al-Muṭʿim b. ʿAdī been alive and
 
 ## His Islam
 
-Jubayr accepted Islam between [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and the [[Fatḥ Makkah|Conquest of Makkah]]; it is said that it was at the Conquest. Al-Baghawī held that it was before the Conquest.[^i1.571] On the night he drew near [[Makkah al-Mukarramah|Makkah]] in the campaign of the Conquest, the Prophet ﷺ said that there were four men of Quraysh in Makkah whom he held above idolatry and wished to see in Islam: ʿAttāb b. Asīd, Jubayr b. Muṭʿim, [[Ḥakīm b. Ḥizām]] and [[Suhayl b. ʿAmr]].[^s5.219]
+Jubayr accepted Islam between [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and the [[Fatḥ Makkah|Conquest of Makkah]]; it is said that it was at the Conquest. Al-Baghawī held that it was before the Conquest.[^i1.571] On the night he drew near [[Makkah al-Mukarramah|Makkah]] in the campaign of the Conquest, the Prophet ﷺ said that there were four men of Quraysh in Makkah whom he held above idolatry and wished to see in Islam: [[ʿAttāb b. Asīd]], Jubayr b. Muṭʿim, [[Ḥakīm b. Ḥizām]] and [[Suhayl b. ʿAmr]].[^s5.219]
 
 ## With the Prophet ﷺ
 

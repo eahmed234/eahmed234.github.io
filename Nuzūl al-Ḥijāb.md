@@ -27,7 +27,7 @@ The verse of *ḥijāb* (the screen) was sent down in [[al-Madīnah al-Munawwara
 
 ## ʿUmar's request
 
-ʿUmar ﵁ said to the Prophet ﷺ: "Messenger of Allāh, the righteous and the wicked come in to you; if only you would order the Mothers of the Believers to be screened." Allāh then sent down the verse of *ḥijāb*.[^bukh4790] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that ʿUmar used to say to him, "Screen your wives," but he did not do so. His wives used to go out at night to al-Manāṣiʿ, an open, wide ground, to relieve themselves.[^musl2170] One night [[Sawdah bint Zamʿah]] ﵂, a tall woman, went out, and ʿUmar called to her, "We have recognised you, Sawdah," out of eagerness that the *ḥijāb* be sent down. ʿĀʾishah said that Allāh then sent down the *ḥijāb*.[^musl2170][^bukh6240]
+ʿUmar ﵁ said to the Prophet ﷺ: "Messenger of Allāh, the righteous and the wicked come in to you; if only you would order the [[Azwāj al-Nabī|Mothers of the Believers]] to be screened." Allāh then sent down the verse of *ḥijāb*.[^bukh4790] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that ʿUmar used to say to him, "Screen your wives," but he did not do so. His wives used to go out at night to al-Manāṣiʿ, an open, wide ground, to relieve themselves.[^musl2170] One night [[Sawdah bint Zamʿah]] ﵂, a tall woman, went out, and ʿUmar called to her, "We have recognised you, Sawdah," out of eagerness that the *ḥijāb* be sent down. ʿĀʾishah said that Allāh then sent down the *ḥijāb*.[^musl2170][^bukh6240]
 
 ## The wedding feast
 

@@ -86,7 +86,7 @@ In another report, the Prophet ﷺ sent Khālid to Yemen with the order that if 
 
 The Prophet ﷺ put Farwah b. Musayk over Murād, Zabīd and all of Madhḥij, and sent Khālid with him to take charge of the *ṣadaqah*.[^s6.393] ʿAmr b. Maʿdīkarib praised him in a poem on his being sent to them as its collector.[^i2.203] In the year in which the Prophet ﷺ died, Zabīd affirmed to him that they believed in Muḥammad ﷺ and left him free to take the *ṣadaqāt* of their wealth, and he agreed to their sending a party to the Prophet ﷺ.[^s6.342]
 
-He is also reported to have been made governor of Ṣanʿāʾ and its districts after Shahr b. Bādhān was killed.[^s11.339] According to another report, he governed the land between Najrān, Rimaʿ and Zabīd.[^b9.428]
+He is also reported to have been made governor of Ṣanʿāʾ and its districts after Shahr b. Bādhān was killed.[^s11.339] According to another report, he governed the land between [[Najrān]], Rimaʿ and Zabīd.[^b9.428]
 
 ## Under Abū Bakr
 

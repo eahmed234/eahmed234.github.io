@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:143)"
 
 *The expedition of Kaʿb b. ʿUmayr al-Ghifārī ﵁ to the land of al-Shām*
 
-The expedition to Dhāt Aṭlāḥ was sent by the Prophet ﷺ in Rabīʿ al-Awwal of 8 AH under Kaʿb b. ʿUmayr al-Ghifārī ﵁.[^s6.143] Its fifteen men met a large gathering, which answered their call to Islam with arrows, and they fought until they were killed; one wounded man escaped.[^s6.143] Dhāt Aṭlāḥ lies in the land of al-Shām, beyond Wādī al-Qurā.[^s6.143]
+The expedition to Dhāt Aṭlāḥ was sent by the Prophet ﷺ in Rabīʿ al-Awwal of 8 AH under Kaʿb b. ʿUmayr al-Ghifārī ﵁.[^s6.143] Its fifteen men met a large gathering, which answered their call to Islam with arrows, and they fought until they were killed; one wounded man escaped.[^s6.143] Dhāt Aṭlāḥ lies in the land of al-Shām, beyond [[Wādī al-Qurā]].[^s6.143]
 
 ## The expedition
 

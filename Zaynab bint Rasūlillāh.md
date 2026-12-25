@@ -32,7 +32,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:15
 
 *Eldest daughter of the Prophet ﷺ and wife of Abū al-ʿĀṣ b. al-Rabīʿ, to whom she gave protection in Madīnah*
 
-Zaynab ﵂ was the eldest daughter of the Prophet ﷺ.[^s11.29] She married her maternal cousin Abū al-ʿĀṣ b. al-Rabīʿ, emigrated to [[al-Madīnah al-Munawwarah|Madīnah]] while he was still a polytheist, later gave him her protection there, and was returned to him when he accepted Islam.[^s11.29][^s11.30][^s11.31] She died at the beginning of the year 8 AH.[^i8.152]
+Zaynab ﵂ was the eldest daughter of the Prophet ﷺ.[^s11.29] She married her maternal cousin [[Abū al-ʿĀṣ b. al-Rabīʿ]], emigrated to [[al-Madīnah al-Munawwarah|Madīnah]] while he was still a polytheist, later gave him her protection there, and was returned to him when he accepted Islam.[^s11.29][^s11.30][^s11.31] She died at the beginning of the year 8 AH.[^i8.152]
 
 ## Birth and lineage
 

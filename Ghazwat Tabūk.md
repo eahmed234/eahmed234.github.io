@@ -95,7 +95,7 @@ The Prophet ﷺ sent [[ʿAmmār b. Yāsir]] ﵁ to ask them what they had said. 
 
 ## Wādī al-Qurā and al-Ḥijr
 
-In Wādī al-Qurā they passed a woman's garden, and the Prophet ﷺ estimated its crop at ten *wasq* and told her to keep count. On the way home he asked her what it had yielded. "Ten *wasq*," she said.[^bukh1481][^musl1392]
+In [[Wādī al-Qurā]] they passed a woman's garden, and the Prophet ﷺ estimated its crop at ten *wasq* and told her to keep count. On the way home he asked her what it had yielded. "Ten *wasq*," she said.[^bukh1481][^musl1392]
 
 At al-Ḥijr, the land of Thamūd, the people drew water from the wells and kneaded dough with it. The Prophet ﷺ told them to pour out the water and feed the dough to the camels, and to draw from the well to which the she-camel used to come.[^bukh3379][^musl2981] "Do not enter the dwellings of those who wronged themselves, lest what befell them befall you, unless you are weeping," he said. He [[Libās al-Nabī|covered his head]] and hurried on until he had crossed the valley.[^bukh4419]
 
@@ -226,7 +226,7 @@ Besides the verses already quoted, al-Tawbah says of those who hung back that th
 
 **The deputy over Madīnah.** Al-Wāqidī held it established that it was [[Muḥammad b. Maslamah]] ﵁, who missed no other campaign. Sibāʿ b. ʿUrfuṭah and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵄ are also named. Others prefer ʿAlī, and a sound chain from [[Saʿd b. Abī Waqqāṣ]] ﵁ supports them.[^s5.442]
 
-**The Weepers.** The lists of the seven agree on Sālim b. ʿUmayr, ʿUlbah b. Zayd, Abū Laylā ʿAbd al-Raḥmān b. Kaʿb and Harimī b. ʿAbdillāh, and differ on the rest. Some name [[Maʿqil b. Yasār]], and some say that they were the seven sons of Muqarrin of Muzaynah.[^s5.438][^s5.439][^s5.485]
+**The Weepers.** The lists of the seven agree on Sālim b. ʿUmayr, ʿUlbah b. Zayd, Abū Laylā ʿAbd al-Raḥmān b. Kaʿb and Harimī b. ʿAbdillāh, and differ on the rest. Some name [[Maʿqil b. Yasār]], and some say that they were the seven sons of Muqarrin of [[Muzaynah]].[^s5.438][^s5.439][^s5.485]
 
 **The length of the stay.** Jābir said twenty nights, and al-Wāqidī and Ibn Ḥazm followed him. Ibn ʿUqbah and Ibn Isḥāq said ten and some.[^s5.463][^s5.464]
 

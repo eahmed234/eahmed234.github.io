@@ -33,7 +33,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 2483, 2983, 4360–4362, 5493
 
 ## Purpose and force
 
-The Messenger of Allāh ﷺ put Abū ʿUbaydah in command of the three hundred, [[Jābir b. ʿAbdillāh]] ﵄ among them, and sent them toward the coast.[^bukh2483] They were riders, and their object was a caravan of Quraysh.[^bukh4361] According to another account, they were sent to a clan of Juhaynah at al-Qabaliyyah, near the sea coast.[^s6.176] The force is also described as made up of [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]], with [[ʿUmar b. al-Khaṭṭāb]] ﵁ among them.[^s6.176] For provision the Prophet ﷺ gave them a leather bag of dates, having nothing else to give them.[^musl1935]
+The Messenger of Allāh ﷺ put Abū ʿUbaydah in command of the three hundred, [[Jābir b. ʿAbdillāh]] ﵄ among them, and sent them toward the coast.[^bukh2483] They were riders, and their object was a caravan of Quraysh.[^bukh4361] According to another account, they were sent to a clan of [[Juhaynah]] at al-Qabaliyyah, near the sea coast.[^s6.176] The force is also described as made up of [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]], with [[ʿUmar b. al-Khaṭṭāb]] ﵁ among them.[^s6.176] For provision the Prophet ﷺ gave them a leather bag of dates, having nothing else to give them.[^musl1935]
 
 ## Hunger
 

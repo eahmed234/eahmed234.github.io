@@ -83,7 +83,7 @@ In a report with trustworthy narrators, [[Muʿāwiyah b. Abī Sufyān|Muʿāwiya
 
 ʿAwn b. Mālik saw him in a leather tent on the campaign of Tabūk, and Abū Juḥayfah saw him in a red, square tent.[^s7.372] At al-Abṭaḥ he received Abū Juḥayfah and two men of Banū ʿĀmir in a red tent and welcomed them with the words "you are of me".[^s7.373] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ came to him in a red leather tent where he sat among about forty men. He told them that conquests would be opened to them and that they would be given victory, and that whoever lived to see it should fear Allāh, enjoin good, forbid evil and keep his ties of kinship. Whoever helps his people in what is not right, he said, is like a camel that falls into a pit and is pulled by its tail.[^s7.373]
 
-At al-Jiʿrānah, a watering place between [[al-Ṭāʾif]] and Makkah, revelation came to him while he was in a tent, and the man who reports this put his head inside.[^s7.372][^s7.373] He also once ordered a tent made of hair.[^s7.372]
+At [[al-Jiʿrānah]], a watering place between [[al-Ṭāʾif]] and Makkah, revelation came to him while he was in a tent, and the man who reports this put his head inside.[^s7.372][^s7.373] He also once ordered a tent made of hair.[^s7.372]
 
 ## Saddles
 

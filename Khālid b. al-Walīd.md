@@ -67,7 +67,7 @@ During the campaign he withheld from a man of Ḥimyar the spoils of an enemy th
 
 ### The Conquest of Makkah
 
-Khālid commanded the right wing, which included Aslam, [[Banū Sulaym|Sulaym]], Ghifār, Muzaynah and Juhaynah.[^s5.227] The Prophet ﷺ ordered him to enter from the upper part of Makkah.[^i5.435] In another account he was to enter from al-Līṭ, the lower part of the town.[^s5.227] A gathering at al-Khandamah barred his way and shot at him; he fought them, and twenty-four men of Quraysh and four of [[Banū Hudhayl|Hudhayl]] were killed. Ibn Isḥāq put the polytheists' dead at about twelve or thirteen,[^s5.228] and in another report the Prophet ﷺ sent a man to tell Khālid to stop the killing, the man told him instead to kill whom he could, and Khālid killed seventy.[^s5.229] On the Muslim side, two of his horsemen, Ḥubaysh b. al-Ashʿar and [[Kurz b. Jābir al-Fihrī]] ﵁, were killed;[^i5.435] another account counts these two among the men of al-Zubayr and says that they took a different road and were killed.[^s5.229] Seeing the flash of swords, the Prophet ﷺ asked whether he had not forbidden fighting. He was told that Khālid had been attacked and would not otherwise have fought, and he said, "The decree of Allāh is best."[^s5.229]
+Khālid commanded the right wing, which included Aslam, [[Banū Sulaym|Sulaym]], Ghifār, [[Muzaynah]] and [[Juhaynah]].[^s5.227] The Prophet ﷺ ordered him to enter from the upper part of Makkah.[^i5.435] In another account he was to enter from al-Līṭ, the lower part of the town.[^s5.227] A gathering at al-Khandamah barred his way and shot at him; he fought them, and twenty-four men of Quraysh and four of [[Banū Hudhayl|Hudhayl]] were killed. Ibn Isḥāq put the polytheists' dead at about twelve or thirteen,[^s5.228] and in another report the Prophet ﷺ sent a man to tell Khālid to stop the killing, the man told him instead to kill whom he could, and Khālid killed seventy.[^s5.229] On the Muslim side, two of his horsemen, Ḥubaysh b. al-Ashʿar and [[Kurz b. Jābir al-Fihrī]] ﵁, were killed;[^i5.435] another account counts these two among the men of al-Zubayr and says that they took a different road and were killed.[^s5.229] Seeing the flash of swords, the Prophet ﷺ asked whether he had not forbidden fighting. He was told that Khālid had been attacked and would not otherwise have fought, and he said, "The decree of Allāh is best."[^s5.229]
 
 The Prophet ﷺ sent him with thirty horsemen to [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|demolish al-ʿUzzā]] on the day of the Conquest;[^s6.196] [[Ibn Saʿd]] dates the expedition to five nights before the end of Ramaḍān in the year eight.[^s6.196]
 
@@ -83,7 +83,7 @@ On turning back from [[Ghazwat Tabūk|Tabūk]], in Rajab of the year nine, the P
 
 ### Najrān, Hamdān and other service
 
-In Rabīʿ al-Ākhir or Jumādā al-Ūlā of the year ten he was sent to Banū al-Ḥārith b. Kaʿb in Najrān. They accepted Islam, and he stayed among them teaching them the laws of Islam, the Qurʾān and the Sunnah.[^s6.232] The Prophet ﷺ also sent him to Hamdān, and afterwards sent ʿAlī ﵁.[^s6.235] He is counted among those the Prophet ﷺ employed as scribes.[^s11.382]
+In Rabīʿ al-Ākhir or Jumādā al-Ūlā of the year ten he was sent to Banū al-Ḥārith b. Kaʿb in [[Najrān]]. They accepted Islam, and he stayed among them teaching them the laws of Islam, the Qurʾān and the Sunnah.[^s6.232] The Prophet ﷺ also sent him to Hamdān, and afterwards sent ʿAlī ﵁.[^s6.235] He is counted among those the Prophet ﷺ employed as scribes.[^s11.382]
 
 ## The Prophet's ﷺ words about him
 

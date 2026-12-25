@@ -33,11 +33,11 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (8:153–155, no. 
 # Zaynab bint Jaḥsh (زينب بنت جحش) ﵂
 *Mother of the Believers, wife of the Prophet ﷺ*
 
-Zaynab bint Jaḥsh al-Asadiyyah ﵂ was a Mother of the Believers and a daughter of the paternal aunt of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, who married her after her divorce from his freedman [[Zayd b. Ḥārithah|Zayd b. Ḥārithah]] ﵁. Qurʾān came down about the marriage, and the verse of the veil was revealed on the occasion of it.[^i8.153] She was known for her charity, paid for by the work of her own hands.[^musl2452]
+Zaynab bint Jaḥsh al-Asadiyyah ﵂ was a Mother of the Believers and a daughter of the paternal aunt of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, who married her after her divorce from his freedman [[Zayd b. Ḥārithah|Zayd b. Ḥārithah]] ﵁. Qurʾān came down about the marriage, and the [[Nuzūl al-Ḥijāb|verse of the veil]] was revealed on the occasion of it.[^i8.153] She was known for her charity, paid for by the work of her own hands.[^musl2452]
 
 ## Name and family
 
-Her father was Jaḥsh b. Riʾāb b. Yaʿmar al-Asadī,[^i4.31] and her mother was Umaymah bint [[ʿAbd al-Muṭṭalib|ʿAbd al-Muṭṭalib]], the Prophet's ﷺ paternal aunt.[^s11.201] Her brothers and sisters included [[ʿAbdullāh b. Jaḥsh]] ﵁[^i8.153] and Ḥamnah bint Jaḥsh.[^bukh4141] Her name had been Barrah, and it was changed to Zaynab;[^s11.201] in one account the Prophet ﷺ gave her the new name when she came to him.[^i8.154] Her *kunyah* was Umm al-Ḥakam.[^b10.107]
+Her father was Jaḥsh b. Riʾāb b. Yaʿmar al-Asadī,[^i4.31] and her mother was Umaymah bint [[ʿAbd al-Muṭṭalib|ʿAbd al-Muṭṭalib]], the Prophet's ﷺ paternal aunt.[^s11.201] Her brothers and sisters included [[ʿAbdullāh b. Jaḥsh]] ﵁[^i8.153] and [[Ḥamnah bint Jaḥsh]].[^bukh4141] Her name had been Barrah, and it was changed to Zaynab;[^s11.201] in one account the Prophet ﷺ gave her the new name when she came to him.[^i8.154] Her *kunyah* was Umm al-Ḥakam.[^b10.107]
 
 ## Emigration
 
@@ -71,7 +71,7 @@ The Prophet's wives once sent Zaynab to him to ask for equal treatment with "the
 
 During the affair of the [[Ḥādithat al-Ifk|slander]] against ʿĀʾishah, the Prophet ﷺ asked Zaynab what she knew or had seen. She answered, "Messenger of Allāh, I guard my hearing and my sight; by Allāh, I know nothing but good." ʿĀʾishah said that Allāh had protected her through her scruple, although she was her rival; her sister Ḥamnah, however, contended on Zaynab's behalf and perished with those who perished.[^bukh4141]
 
-At [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ had ʿĀʾishah, Umm Salamah and Zaynab stay with him by turns, a few days each, while his other wives were in the stronghold of the Banū Ḥārithah; it is also said that they were in al-Nasr, a stronghold of the Banū Zurayq, and that some of them were in Fāriʿ.[^s4.367] A wife called simply Zaynab was with him together with Umm Salamah throughout the siege of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]]; he pitched a tent for each and prayed between the two.[^s5.383]
+At [[Ghazwat al-Khandaq|al-Khandaq]] the Prophet ﷺ had ʿĀʾishah, Umm Salamah and Zaynab stay with him by turns, a few days each, while his other wives were in the stronghold of the [[Banū Ḥārithah]]; it is also said that they were in al-Nasr, a stronghold of the Banū Zurayq, and that some of them were in Fāriʿ.[^s4.367] A wife called simply Zaynab was with him together with Umm Salamah throughout the siege of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]]; he pitched a tent for each and prayed between the two.[^s5.383]
 
 It is said that Zaynab once sent back the share of a slaughtered animal that ʿĀʾishah had sent her. The Prophet ﷺ told ʿĀʾishah to give her more, and she increased it three times; he then declared that he would not go in to his wives for a month.[^s12.72] On a pilgrimage, the camel of [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ knelt down, and the Prophet ﷺ asked Zaynab, who had mounts to spare, to lend her one. She replied, "Am I to lend to your Jewess?" Angered, he shunned her until Rabīʿ al-Awwal, when he went in to her. She then gave him a slave girl whom she had kept hidden from him, and he was reconciled with her.[^s11.215] That Rabīʿ al-Awwal was the month in which he died.[^s11.219]
 

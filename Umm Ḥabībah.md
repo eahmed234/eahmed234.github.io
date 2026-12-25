@@ -84,7 +84,7 @@ When news of Abū Sufyān's death reached her, she called for yellow perfume on 
 
 ## Worship and transmission
 
-She was one of the foremost of the Mothers of the Believers, devout and scrupulous in worship.[^b11.166] She heard the Prophet ﷺ say that whoever prays twelve *rakʿahs* in a day and a night has a house built for him in Paradise, and said that she had never left them since.[^musl728]
+She was one of the foremost of the [[Azwāj al-Nabī|Mothers of the Believers]], devout and scrupulous in worship.[^b11.166] She heard the Prophet ﷺ say that whoever prays twelve *rakʿahs* in a day and a night has a house built for him in Paradise, and said that she had never left them since.[^musl728]
 
 She narrated ḥadīths from the Prophet ﷺ and from [[Zaynab bint Jaḥsh]] ﵂. Those who narrated from her included her daughter Ḥabībah, her brothers Muʿāwiyah and ʿUtbah, her nephews ʿAbdullāh b. ʿUtbah and Abū Sufyān b. Saʿīd al-Thaqafī, her freedman Abū al-Jarrāḥ, Ṣafiyyah bint Shaybah, Zaynab bint Umm Salamah, ʿUrwah b. al-Zubayr and Abū Ṣāliḥ al-Sammān.[^i8.142]
 

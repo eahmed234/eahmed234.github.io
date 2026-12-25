@@ -47,8 +47,8 @@ The nine of al-Khazraj were:[^s3.204]
 The three of al-Aws were:[^s3.204]
 
 - [[Usayd b. Ḥuḍayr]] ﵁, *naqīb* of [[Banū ʿAbd al-Ashhal]]
-- [[Abū Lubābah b. ʿAbd al-Mundhir|Rifāʿah b. ʿAbd al-Mundhir]] ﵁, of Banū ʿAmr b. ʿAwf
-- Saʿd b. Khaythamah ﵁, of Banū ʿAmr b. ʿAwf
+- [[Abū Lubābah b. ʿAbd al-Mundhir|Rifāʿah b. ʿAbd al-Mundhir]] ﵁, of [[Banū ʿAmr b. ʿAwf]]
+- [[Saʿd b. Khaythamah]] ﵁, of Banū ʿAmr b. ʿAwf
 
 ## Their pledge
 
@@ -68,7 +68,7 @@ After the Prophet's ﷺ death, Usayd died in the year 20, or 21 according to al-
 
 ## Disputed points
 
-The third *naqīb* of al-Aws is disputed. [[Ibn Hishām]] said that the people of knowledge count Abū al-Haytham b. al-Tayyihān ﵁ among the twelve and do not count Rifāʿah; Kaʿb b. Mālik likewise names Abū al-Haytham, and not Rifāʿah, in his verses on the *nuqabāʾ*.[^s3.204][^s3.205]
+The third *naqīb* of al-Aws is disputed. [[Ibn Hishām]] said that the people of knowledge count [[Abū al-Haytham b. al-Tayyihān]] ﵁ among the twelve and do not count Rifāʿah; Kaʿb b. Mālik likewise names Abū al-Haytham, and not Rifāʿah, in his verses on the *nuqabāʾ*.[^s3.204][^s3.205]
 
 The name of Abū Lubābah is disputed: [[Mūsā b. ʿUqbah]] and ʿUrwah give it as Bashīr, [[Ibn Isḥāq]] and others as Rifāʿah, and other forms are also reported.[^i7.289][^i7.290] Abū Lubābah is said to have been one of the *nuqabāʾ*; it is also said that Rifāʿah was a brother of his.[^i7.289][^i7.290]
 

@@ -52,7 +52,7 @@ In another account, when al-Ghamūṣ, the fortress of Banū Abī al-Ḥuqayq, w
 
 The Prophet ﷺ did not leave Khaybar until her menstruation had ended. Six miles out he wished to consummate the marriage, but she refused, and he was displeased. He halted at al-Ṣahbāʾ, a *barīd* from Khaybar, where Umm Sulaym combed and perfumed her. When he asked her why she had refused the first time, she said that she had feared for him because the Jews were near, and this raised her further in his regard.[^i8.210] He stayed three days on the road until he consummated the marriage.[^bukh4212] The [[Bayt al-Nabī|wedding feast]] had neither bread nor meat: leather mats were spread and dates, dried curd and clarified butter put on them.[^bukh4213] [[Jābir b. ʿAbdillāh|Jābir]] ﵁ related that when people came to the Prophet's ﷺ tent hoping for a share, he told them to leave their "mother", and in the evening brought out dates and told them to eat of their mother's wedding feast.[^s11.214]
 
-The Muslims wondered whether she was to be one of the Mothers of the Believers or a slave of his, and agreed that the veil would decide it. When he set off, he made a place for her behind him and drew the veil.[^bukh4213] [[Anas b. Mālik|Anas]] ﵁ saw him sit by his camel and put out his knee for her to step on as she mounted.[^bukh2235] On the night ride from Khaybar she dozed and her head struck the back of the saddle; he touched her with his hand and told her gently to take care.[^s11.215]
+The Muslims wondered whether she was to be one of the [[Azwāj al-Nabī|Mothers of the Believers]] or a slave of his, and agreed that the veil would decide it. When he set off, he made a place for her behind him and drew the veil.[^bukh4213] [[Anas b. Mālik|Anas]] ﵁ saw him sit by his camel and put out his knee for her to step on as she mounted.[^bukh2235] On the night ride from Khaybar she dozed and her head struck the back of the saddle; he touched her with his hand and told her gently to take care.[^s11.215]
 
 According to Abū ʿUbaydah Maʿmar b. al-Muthannā, the marriage was in Shawwāl of the year 7, Khaybar having been conquered in Ramaḍān;[^s11.214] [[Ibn Isḥāq]] places the conquest in Ṣafar of that year.[^s5.152] According to one report, she said that she had not reached seventeen when she came to him as his wife.[^i8.212]
 
@@ -60,7 +60,7 @@ Near [[al-Madīnah al-Munawwarah|Madīnah]] the she-camel al-ʿAḍbāʾ stumble
 
 ## In the Prophet's ﷺ household
 
-When she arrived from Khaybar she was lodged in a house of Ḥārithah b. al-Nuʿmān. The women of the [[al-Anṣār|Anṣār]] came to see her beauty, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ came veiled. The Prophet ﷺ followed her out and asked what she had found; she answered that she had seen a Jewess, and he told her not to say that, for Ṣafiyyah had accepted Islam and her Islam was good. Ṣafiyyah arrived wearing a gold ornament in her ear, and gave of it to [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ and the women with her.[^i8.211]
+When she arrived from Khaybar she was lodged in a house of [[Ḥārithah b. al-Nuʿmān]]. The women of the [[al-Anṣār|Anṣār]] came to see her beauty, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ came veiled. The Prophet ﷺ followed her out and asked what she had found; she answered that she had seen a Jewess, and he told her not to say that, for Ṣafiyyah had accepted Islam and her Islam was good. Ṣafiyyah arrived wearing a gold ornament in her ear, and gave of it to [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ and the women with her.[^i8.211]
 
 The Prophet ﷺ veiled her and gave her a turn among his wives.[^s11.213] ʿĀʾishah described the wives as two parties, one made up of herself, [[Ḥafṣah bint ʿUmar|Ḥafṣah]], Ṣafiyyah and [[Sawdah bint Zamʿah|Sawdah]] ﵅, the other of [[Umm Salamah]] ﵂ and the rest.[^bukh2581] When she heard that ʿĀʾishah and Ḥafṣah ﵄ had said that they were better than she, being his wives and the daughters of his paternal uncle, she wept. He asked her why she had not answered: how could they be better than she, when her husband was Muḥammad, her father Hārūn and her uncle Mūsā?[^i8.211][^s11.215]
 
@@ -94,7 +94,7 @@ Her lineage is also given as b. Akhṭab b. Shaʿyah b. Thaʿlabah b. ʿĀmir b.
 
 In one version of her dream what she saw was the sun falling upon her breast, and she told it to her husband, or, in another report, to her mother.[^i8.211][^s11.215] Al-Ṣāliḥī holds that this does not conflict with the report of the moon, as it may have happened more than once: she told it to her father first and then to her husband.[^s11.215]
 
-The marriage was consummated at al-Ṣahbāʾ,[^bukh5425] at the place called Sadd al-Ṣahbāʾ,[^s11.214] or, in another report, at Sadd al-Rawḥāʾ.[^bukh2235] The fall from the camel is also placed on a return from ʿUsfān.[^bukh3085]
+The marriage was consummated at al-Ṣahbāʾ,[^bukh5425] at the place called Sadd al-Ṣahbāʾ,[^s11.214] or, in another report, at Sadd al-Rawḥāʾ.[^bukh2235] The fall from the camel is also placed on a return from [[ʿUsfān]].[^bukh3085]
 
 A report from Razīnah has Ṣafiyyah captured on the day of Qurayẓah and al-Naḍīr, professing Islam on seeing the women, and Razīnah given to her as dower; al-Haythamī judged that it contradicts what is in the *Ṣaḥīḥ*.[^s11.213]
 

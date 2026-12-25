@@ -30,7 +30,7 @@ primary_source: "*al-Iṣābah*, no. 4822 (4:139–140); *Subul al-Hudā*, 5:459
 # ʿAbdullāh Dhū al-Bijādayn (عبد الله ذو البجادين) ﵁
 *The Companion of Muzaynah whom the Prophet ﷺ buried at Tabūk*
 
-ʿAbdullāh Dhū al-Bijādayn ﵁ was a Companion of the tribe of Muzaynah whom the Prophet ﷺ named Dhū al-Bijādayn, "the man of the two *bijāds*".[^i4.139] He died during the [[Ghazwat Tabūk|expedition of Tabūk]], where the Prophet ﷺ went down into his grave and prayed for Allāh to be pleased with him.[^i4.139]
+ʿAbdullāh Dhū al-Bijādayn ﵁ was a Companion of the tribe of [[Muzaynah]] whom the Prophet ﷺ named Dhū al-Bijādayn, "the man of the two *bijāds*".[^i4.139] He died during the [[Ghazwat Tabūk|expedition of Tabūk]], where the Prophet ﷺ went down into his grave and prayed for Allāh to be pleased with him.[^i4.139]
 
 ## Name and family
 

@@ -38,7 +38,7 @@ He was Muʿādh b. al-Ḥārith b. Rifāʿah b. al-Ḥārith b. Sawād b. Mālik
 
 ## Islam and the pledges
 
-According to a report graded *ḥasan* and also declared sound, Muʿādh travelled to [[Makkah al-Mukarramah|Makkah]] with his maternal cousin Rāfiʿ, before the six men of the Anṣār went there. They met the Prophet ﷺ and asked him to put Islam to them, and said that if what he called to were false it would not be among the loftiest matters and finest morals. Muʿādh stayed with him while Rāfiʿ went to the House. Rāfiʿ returned a believer, and Muʿādh saw it in his face. The Prophet ﷺ taught them Sūrat Yūsuf and Sūrat al-ʿAlaq, and they set out back to [[al-Madīnah al-Munawwarah|al-Madīnah]].[^s3.189][^s3.190]
+According to a report graded *ḥasan* and also declared sound, Muʿādh travelled to [[Makkah al-Mukarramah|Makkah]] with his maternal cousin Rāfiʿ, before the six men of the Anṣār went there. They met the Prophet ﷺ and asked him to put Islam to them, and said that if what he called to were false it would not be among the loftiest matters and finest morals. Muʿādh stayed with him while Rāfiʿ went to the House. Rāfiʿ returned a believer, and Muʿādh saw it in his face. The Prophet ﷺ taught them Sūrat Yūsuf and [[Sūrat al-ʿAlaq]], and they set out back to [[al-Madīnah al-Munawwarah|al-Madīnah]].[^s3.189][^s3.190]
 
 He was present at [[Bayʿat al-ʿAqabah al-Ūlā|the first pledge of al-ʿAqabah]] with the six who were the first of [[al-Aws]] and al-Khazraj to meet the Prophet ﷺ,[^i6.110] and he is also named among those who gave [[Bayʿat al-ʿAqabah al-Thāniyah|the later pledge]] there.[^s3.220]
 

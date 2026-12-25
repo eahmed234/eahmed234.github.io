@@ -32,7 +32,7 @@ The words «Children of Israel, remember My favour» and «fulfil My covenant» 
 
 Before the Prophet ﷺ came, the Jews of [[al-Madīnah al-Munawwarah|Madīnah]], when they fought the Arab polytheists near them, used to call on Allāh for victory over them through him. When there came to them what they knew, they disbelieved in it out of envy of the Arabs, though they knew that he was the Messenger of Allāh.[^s3.377]
 
-Abū Yāsir b. Akhṭab passed the Prophet ﷺ while he was reciting the opening of the sūrah, «Alif Lām Mīm», and told his brother [[Ḥuyayy b. Akhṭab]], who went to the Prophet ﷺ with a group of Jews. Ḥuyayy reckoned these letters as numbers, making seventy-one years, and asked his companions whether they would enter the religion of a prophet whose community was to last no longer. After the Prophet ﷺ had named other opening letters, they said that his affair had become confused to them.[^s3.391] It is claimed that the verse of Āl ʿImrān on the clear and the ambiguous verses (3:7) came down about them. [[Ibn Isḥāq]] also reports from a source he trusted that those verses came down about the people of Najrān.[^s3.391]
+Abū Yāsir b. Akhṭab passed the Prophet ﷺ while he was reciting the opening of the sūrah, «Alif Lām Mīm», and told his brother [[Ḥuyayy b. Akhṭab]], who went to the Prophet ﷺ with a group of Jews. Ḥuyayy reckoned these letters as numbers, making seventy-one years, and asked his companions whether they would enter the religion of a prophet whose community was to last no longer. After the Prophet ﷺ had named other opening letters, they said that his affair had become confused to them.[^s3.391] It is claimed that the verse of Āl ʿImrān on the clear and the ambiguous verses (3:7) came down about them. [[Ibn Isḥāq]] also reports from a source he trusted that those verses came down about the people of [[Najrān]].[^s3.391]
 
 ## The questions about Jibrīl
 
@@ -68,7 +68,7 @@ Kaʿb b. ʿUjrah ﵁ was carried to the Prophet ﷺ with lice falling over his f
 
 The people of Yemen used to make the pilgrimage without provisions, saying that they were those who put their trust in Allāh, and when they came to Makkah they begged from the people. Then Allāh sent down «Take provision, and the best provision is piety» (2:197).[^bukh1523]
 
-ʿUkāẓ, Majannah and Dhū al-Majāz were markets in the Jāhiliyyah, and people held it sinful to trade in the pilgrimage seasons; then came down «There is no blame on you in seeking bounty from your Lord» (2:198).[^bukh4519]
+[[ʿUkāẓ]], Majannah and Dhū al-Majāz were markets in the Jāhiliyyah, and people held it sinful to trade in the pilgrimage seasons; then came down «There is no blame on you in seeking bounty from your Lord» (2:198).[^bukh4519]
 
 [[Quraysh]] and those who followed their religion, called the Ḥums, used to stand at al-Muzdalifah while the other Arabs stood at [[ʿArafāt]]. With Islam, Allāh commanded the Prophet ﷺ to go to ʿArafāt, stand there and press on from it, as in «Then press on from where the people press on» (2:199).[^bukh4520]
 

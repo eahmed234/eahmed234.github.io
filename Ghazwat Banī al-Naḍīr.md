@@ -63,7 +63,7 @@ Then he told them that they had broken the covenant, and told them of the plot a
 
 ## Ibn Ubayy's promise
 
-Two messengers, Suwayd and Dāʿis, came to them from Ibn Ubayy. "Do not leave your homes and your property," was his message. "Stay in your forts. I have two thousand of my people and of other Arabs, who will enter your fort with you and die to the last man before anyone reaches you." [[Banū Qurayẓah|Qurayẓah]] would help them, he said, and so would their allies of [[Ghaṭafān]]. But when he sent to Kaʿb b. Asad of Qurayẓah, he was told that not one man of them would break the covenant.[^s4.320]
+Two messengers, Suwayd and Dāʿis, came to them from Ibn Ubayy. "Do not leave your homes and your property," was his message. "Stay in your forts. I have two thousand of my people and of other Arabs, who will enter your fort with you and die to the last man before anyone reaches you." [[Banū Qurayẓah|Qurayẓah]] would help them, he said, and so would their allies of [[Ghaṭafān]]. But when he sent to [[Kaʿb b. Asad]] of Qurayẓah, he was told that not one man of them would break the covenant.[^s4.320]
 
 Ḥuyayy put his hope in the promise. Sallām said to him: "By Allāh, you know, and we know with you, that he is the Messenger of Allāh and that we have his description. We did not follow him, and we envied him, because prophethood had left the sons of Hārūn." He wanted them to take the safety they had been offered, and to come back for their dates at harvest.[^s4.320] If Muḥammad besieged them for a single day, he said, he would not accept these terms from them again. Ibn Ubayy had made the same promise to his allies of [[Banū Qaynuqāʿ]], and had sat in his house while they were besieged. "My soul refuses anything but enmity to Muḥammad and war with him," said Ḥuyayy. "Then, by Allāh," said Sallām, "it is our exile from our land."[^s4.321]
 
@@ -169,7 +169,7 @@ They broke the covenant and fought the Prophet ﷺ at the battle of [[Ghazwat al
 
 **Trees in war.** [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]]'s report of the palms stands in al-Bukhārī under the cutting of trees and palms, and again under the burning of houses and palms.[^bukh2326][^bukh3021] In *Ṣaḥīḥ Muslim* it is under the permissibility of cutting down and burning the trees of unbelievers.[^musl1746n]
 
-***Fayʾ*.** The Muslims endured no hardship for this property and had no right in it (59:6). The *fayʾ* of the towns, such as Wādī al-Qurā and Yanbuʿ (59:7), belonged to the Prophet ﷺ and four classes: his kin of [[Banū Hāshim]] and [[Banū al-Muṭṭalib]], the orphans, the poor and the wayfarer. Each of the four had a fifth of the fifth, and the rest was his.[^s4.328]
+***Fayʾ*.** The Muslims endured no hardship for this property and had no right in it (59:6). The *fayʾ* of the towns, such as [[Wādī al-Qurā]] and Yanbuʿ (59:7), belonged to the Prophet ﷺ and four classes: his kin of [[Banū Hāshim]] and [[Banū al-Muṭṭalib]], the orphans, the poor and the wayfarer. Each of the four had a fifth of the fifth, and the rest was his.[^s4.328]
 
 ## Date, numbers and disputed points
 

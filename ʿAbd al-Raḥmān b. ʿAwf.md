@@ -152,7 +152,7 @@ He narrated from the Prophet ﷺ and from ʿUmar. Those who narrated from him in
 
 ## Marriages and children
 
-His wives also included Umm Kulthūm bint ʿUtbah, who bore him Sālim the elder, who died before Islam.[^i8.462] Sahlah bint [[ʿĀṣim b. ʿAdī|ʿĀṣim b. ʿAdī]] was the mother of his children ʿAmr, Maʿn and Zayd.[^i3.464] He married Umm Kulthūm bint ʿUqbah after al-Zubayr had parted from her, and she bore him Ibrāhīm and Ḥumayd.[^i8.463] She is reported to have confirmed to ʿUmar that the Prophet ﷺ had said to her: "Marry the master of the Muslims, ʿAbd al-Raḥmān b. ʿAwf."[^i8.463] He had twenty-eight sons and daughters, some of whom died in his lifetime.[^s11.319]
+His wives also included Umm Kulthūm bint ʿUtbah, who bore him Sālim the elder, who died before Islam.[^i8.462] Sahlah bint [[ʿĀṣim b. ʿAdī|ʿĀṣim b. ʿAdī]] was the mother of his children ʿAmr, Maʿn and Zayd.[^i3.464] He married [[Umm Kulthūm bint ʿUqbah]] after al-Zubayr had parted from her, and she bore him Ibrāhīm and Ḥumayd.[^i8.463] She is reported to have confirmed to ʿUmar that the Prophet ﷺ had said to her: "Marry the master of the Muslims, ʿAbd al-Raḥmān b. ʿAwf."[^i8.463] He had twenty-eight sons and daughters, some of whom died in his lifetime.[^s11.319]
 
 ## Death
 

@@ -63,9 +63,9 @@ Men of the clan were also in the army of Quraysh. At [[al-Juḥfah]], on the way
 
 Rukānah b. ʿAbd Yazīd b. Hāshim b. al-Muṭṭalib met the Prophet ﷺ in one of the mountains of [[Makkah al-Mukarramah|Makkah]] and said that he would know him to be truthful if the Prophet ﷺ threw him; they wrestled, and the Prophet ﷺ threw him. He accepted Islam at the [[Fatḥ Makkah|Conquest]], or, it is said, straight after the bout. Ibn Ḥibbān questioned the chain of the report of the wrestling; al-Tirmidhī called it *gharīb*, with a chain that is not sound.[^i2.413]
 
-Qays b. Makhramah b. al-Muṭṭalib was born in the same year as the Prophet ﷺ. [[Ibn Isḥāq]] names him among those whose hearts were to be reconciled, and his Islam became good.[^i5.379] Al-Ṣalt b. Makhramah b. al-Muṭṭalib is named among those to whom the Prophet ﷺ gave provision from Khaybar.[^i3.360]
+Qays b. Makhramah b. al-Muṭṭalib was born in the same year as the Prophet ﷺ. [[Ibn Isḥāq]] names him among [[al-Muʾallafah Qulūbuhum|those whose hearts were to be reconciled]], and his Islam became good.[^i5.379] Al-Ṣalt b. Makhramah b. al-Muṭṭalib is named among those to whom the Prophet ﷺ gave provision from Khaybar.[^i3.360]
 
-Misṭaḥ b. Uthāthah was one of those who spoke in [[Ḥādithat al-Ifk|the slander]] against [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who had supported him because of their kinship and his poverty, swore to stop. When the verse came down forbidding such an oath ([[Sūrat al-Nūr|al-Nūr]] 24:22), he restored the support.[^bukh4750]
+[[Misṭaḥ b. Uthāthah]] was one of those who spoke in [[Ḥādithat al-Ifk|the slander]] against [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who had supported him because of their kinship and his poverty, swore to stop. When the verse came down forbidding such an oath ([[Sūrat al-Nūr|al-Nūr]] 24:22), he restored the support.[^bukh4750]
 
 ## References
 

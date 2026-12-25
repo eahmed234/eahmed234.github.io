@@ -47,7 +47,7 @@ He was the husband of [[Umm Sulaym bint Milḥān]] ﵂.[^i2.502][^s5.330] When 
 
 Once, when there was an alarm in [[al-Madīnah al-Munawwarah|Madīnah]], the Prophet ﷺ [[Khuluq al-Nabī|borrowed from him a horse]] called al-Mandūb and rode it.[^bukh2627] When a daughter of the Prophet ﷺ was buried, the Prophet ﷺ, sitting by the grave with tears in his eyes, asked whether there was anyone present who had not «يقارف» that night. Abū Ṭalḥah said that he had not, and at the Prophet's ﷺ bidding went down into the grave and buried her.[^bukh1342]
 
-On a return from ʿUsfān, the Prophet's ﷺ camel stumbled and he fell together with [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂. Abū Ṭalḥah rushed to him, saying "May Allāh make me your ransom!" The Prophet ﷺ told him to see to the woman.[^bukh3085]
+On a return from [[ʿUsfān]], the Prophet's ﷺ camel stumbled and he fell together with [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂. Abū Ṭalḥah rushed to him, saying "May Allāh make me your ransom!" The Prophet ﷺ told him to see to the woman.[^bukh3085]
 
 Anas was pouring *faḍīkh* for a company in Abū Ṭalḥah's house when a crier announced, at the Prophet's ﷺ command, that wine had been forbidden. Abū Ṭalḥah told Anas to go out and pour it away, and it ran in the lanes of Madīnah.[^bukh2464]
 

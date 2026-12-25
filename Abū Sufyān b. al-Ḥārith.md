@@ -51,7 +51,7 @@ He had been on close terms with the Messenger of Allāh ﷺ, but when the Prophe
 
 When Abū Sufyān arrived in [[Makkah al-Mukarramah|Makkah]] after [[Ghazwat Badr al-Kubrā|Badr]], [[Abū Lahab]] asked him how the people had fared. He answered that no sooner had they met the enemy than they turned their backs, to be killed and taken captive at will, and that they had met white men on piebald horses between sky and earth.[^s4.67]
 
-The Prophet ﷺ once sent the tribes of Juhaynah and Muzaynah against him, under the command of ʿAmr b. Murrah. They marched on him, Allāh defeated him, and many of his companions were killed.[^s6.247]
+The Prophet ﷺ once sent the tribes of [[Juhaynah]] and [[Muzaynah]] against him, under the command of ʿAmr b. Murrah. They marched on him, Allāh defeated him, and many of his companions were killed.[^s6.247]
 
 When the Prophet ﷺ burned the palms of [[Banū al-Naḍīr]], Ḥassān spoke of it in verse, and Abū Sufyān answered him, praying that the deed might last and the blaze burn in its quarters.[^bukh4032]
 
@@ -80,7 +80,7 @@ He mourned the Prophet ﷺ in a poem that calls the calamity great and grave.[^i
 ## Death
 Abū Sufyān made the Ḥajj, and the barber who shaved his head at [[Minā]] cut a wart on it. He fell ill from the wound and died after returning to [[al-Madīnah al-Munawwarah|Madīnah]], so that he was held to have died a martyr.[^i7.152][^s11.136][^b10.106] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ is said to have prayed over him.[^b10.106][^i7.153]
 
-He dug his own grave three days before he died.[^s11.136] According to another account, ʿAqīl b. Abī Ṭālib saw him going about among the graves, looking for the place for his own. ʿAqīl took him home and had a grave dug in his courtyard; Abū Sufyān sat by it for a while, died two days later, and was buried there.[^i7.153] It is related that as death came to him he said, "Do not weep for me, for I have not been stained by a sin since I accepted Islām."[^s11.136]
+He dug his own grave three days before he died.[^s11.136] According to another account, [[ʿAqīl b. Abī Ṭālib]] saw him going about among the graves, looking for the place for his own. ʿAqīl took him home and had a grave dug in his courtyard; Abū Sufyān sat by it for a while, died two days later, and was buried there.[^i7.153] It is related that as death came to him he said, "Do not weep for me, for I have not been stained by a sin since I accepted Islām."[^s11.136]
 
 ## Children
 His son ʿAbd Allāh saw the Prophet ﷺ and narrated from him. Another son, Jaʿfar, was according to his family present at Ḥunayn and remained with his father, keeping close to the Prophet ﷺ until the Prophet's death; he died in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁. A further son, Abū al-Hayyāj, is said to have been named ʿAbd Allāh, or ʿAlī. His daughter ʿĀtikah married Muʿattib b. Abī Lahab and bore him children. [[Ibn Saʿd]] also names al-Mughīrah, al-Ḥārith and Kaʿb among his children.[^s11.136]

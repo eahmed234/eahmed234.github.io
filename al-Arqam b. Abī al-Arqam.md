@@ -38,7 +38,7 @@ He was al-Arqam b. Abī al-Arqam, of [[Banū Makhzūm]]; his father's name was �
 
 ## Islam and the house by al-Ṣafā
 
-Al-Arqam was among the first and foremost in Islam, and [[al-Bukhārī]] affirmed his Companionship.[^i1.197] It is said that he accepted Islam after ten others,[^i1.197] and also that he was the seventh of seven.[^b11.282] In an account of the Islam of [[ʿUthmān b. ʿAffān]] ﵁, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought al-Arqam the following day, together with [[ʿUthmān b. Maẓʿūn]], [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿAbd al-Raḥmān b. ʿAwf]] and Abū Salamah b. ʿAbd al-Asad ﵃, and they accepted Islam and were among those gathered with the Prophet ﷺ, thirty-eight men in all.[^b10.350]
+Al-Arqam was among the first and foremost in Islam, and [[al-Bukhārī]] affirmed his Companionship.[^i1.197] It is said that he accepted Islam after ten others,[^i1.197] and also that he was the seventh of seven.[^b11.282] In an account of the Islam of [[ʿUthmān b. ʿAffān]] ﵁, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought al-Arqam the following day, together with [[ʿUthmān b. Maẓʿūn]], [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿAbd al-Raḥmān b. ʿAwf]] and [[Abū Salamah b. ʿAbd al-Asad]] ﵃, and they accepted Islam and were among those gathered with the Prophet ﷺ, thirty-eight men in all.[^b10.350]
 
 The Prophet ﷺ entered al-Arqam's house and worshipped Allāh there in secret from his people, and a group entered with him.[^s2.319] He stayed in the house by al-Ṣafā until the Muslim men numbered forty, the last of them to accept Islam being [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁; when they had reached forty they went out.[^i1.197m]
 

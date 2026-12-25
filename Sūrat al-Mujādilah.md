@@ -17,7 +17,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (9:190); Ṣaḥīḥ al-Bukhār
 
 *The sūrah of the woman who disputed with the Prophet ﷺ concerning her husband*
 
-Sūrat al-Mujādilah is a sūrah of the Qurʾān containing the words "Allāh has heard the words of her who disputes with you concerning her husband", which came down to the Prophet ﷺ.[^bukh7385] In one report the woman was Khawlah bint Thaʿlabah ﵂, who had come to him complaining of her husband.[^s9.190] Reports also give occasions for its eighth verse, on a greeting addressed to the Prophet ﷺ,[^musl2165] and for its twenty-second, on [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁.[^i3.476]
+Sūrat al-Mujādilah is a sūrah of the Qurʾān containing the words "Allāh has heard the words of her who disputes with you concerning her husband", which came down to the Prophet ﷺ.[^bukh7385] In one report the woman was [[Khawlah bint Thaʿlabah]] ﵂, who had come to him complaining of her husband.[^s9.190] Reports also give occasions for its eighth verse, on a greeting addressed to the Prophet ﷺ,[^musl2165] and for its twenty-second, on [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁.[^i3.476]
 
 ## The woman who disputed
 

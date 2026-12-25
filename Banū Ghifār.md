@@ -39,9 +39,9 @@ The Prophet ﷺ asked Abū Dharr to carry his message to his people. Unays and t
 
 ## The Prophet's ﷺ praise
 
-He also said on the pulpit, "Ghifār, may Allāh forgive them; Aslam, may Allāh keep them safe", adding that ʿUṣayyah had disobeyed Allāh and His Messenger,[^bukh3513] and said of the prayer for the two tribes that it was not he who had said it, but Allāh.[^musl2516] Khufāf b. Īmāʾ al-Ghifārī ﵁ reported it from a prayer in which the Prophet ﷺ cursed Banū Liḥyān, Riʿl, Dhakwān and ʿUṣayyah.[^musl2517]
+He also said on the pulpit, "Ghifār, may Allāh forgive them; Aslam, may Allāh keep them safe", adding that ʿUṣayyah had disobeyed Allāh and His Messenger,[^bukh3513] and said of the prayer for the two tribes that it was not he who had said it, but Allāh.[^musl2516] Khufāf b. Īmāʾ al-Ghifārī ﵁ reported it from a prayer in which the Prophet ﷺ cursed [[Banū Liḥyān]], Riʿl, Dhakwān and ʿUṣayyah.[^musl2517]
 
-The Prophet ﷺ named Ghifār with [[Quraysh]], the [[al-Anṣār|Anṣār]], Juhaynah, Muzaynah, Aslam and Ashjaʿ as his allies (*mawālī*), who have no protector but Allāh and His Messenger.[^bukh3512] Al-Aqraʿ b. Ḥābis told him that only robbers of the pilgrims from Aslam, Ghifār, Muzaynah and, in the narrator's uncertain recollection, Juhaynah had pledged allegiance to him. The Prophet ﷺ swore that these were better than [[Banū Tamīm]], Banū ʿĀmir, Asad and [[Ghaṭafān]].[^bukh3516][^musl2522] In another report he said that Aslam, Ghifār and some of Muzaynah and Juhaynah are better with Allāh, or on the Day of Resurrection, than Asad, Tamīm, [[Banū Hawāzin|Hawāzin]] and Ghaṭafān.[^bukh3523]
+The Prophet ﷺ named Ghifār with [[Quraysh]], the [[al-Anṣār|Anṣār]], [[Juhaynah]], [[Muzaynah]], Aslam and Ashjaʿ as his allies (*mawālī*), who have no protector but Allāh and His Messenger.[^bukh3512] Al-Aqraʿ b. Ḥābis told him that only robbers of the pilgrims from Aslam, Ghifār, Muzaynah and, in the narrator's uncertain recollection, Juhaynah had pledged allegiance to him. The Prophet ﷺ swore that these were better than [[Banū Tamīm]], Banū ʿĀmir, Asad and [[Ghaṭafān]].[^bukh3516][^musl2522] In another report he said that Aslam, Ghifār and some of Muzaynah and Juhaynah are better with Allāh, or on the Day of Resurrection, than Asad, Tamīm, [[Banū Hawāzin|Hawāzin]] and Ghaṭafān.[^bukh3523]
 
 ## In the Prophet's ﷺ time
 
@@ -53,7 +53,7 @@ When [[Saʿd b. Muʿādh]] ﵁, wounded at [[Ghazwat al-Khandaq|al-Khandaq]], la
 
 After the truce of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], people of Ghifār, Aslam, Juhaynah and others gathered to [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁ until they numbered three hundred fighting men.[^s5.63]
 
-When the Prophet ﷺ marched to [[Ghazwat Khaybar|Khaybar]], women of Ghifār asked to go with him to treat the wounded and help the Muslims as they could. He agreed, and after the conquest he gave them a small gift from the *fayʾ*.[^s5.144] ʿUmārah b. ʿUqbah b. Ḥārithah al-Ghifārī, struck by an arrow, is counted among those martyred at Khaybar; [[al-Ṣāliḥī]] rejects an objection to this.[^s5.146] While the Prophet ﷺ was at [[Khaybar]], Sibāʿ b. ʿUrfuṭah al-Ghifārī, also called al-Kinānī, was in charge of Madīnah on his behalf.[^i3.24]
+When the Prophet ﷺ marched to [[Ghazwat Khaybar|Khaybar]], women of Ghifār asked to go with him to treat the wounded and help the Muslims as they could. He agreed, and after the conquest he gave them a small gift from the *fayʾ*.[^s5.144] ʿUmārah b. ʿUqbah b. Ḥārithah al-Ghifārī, struck by an arrow, is counted among those martyred at Khaybar; [[al-Ṣāliḥī]] rejects an objection to this.[^s5.146] While the Prophet ﷺ was at [[Khaybar]], [[Sibāʿ b. ʿUrfuṭah al-Ghifārī]], also called al-Kinānī, was in charge of Madīnah on his behalf.[^i3.24]
 
 In Rabīʿ al-Awwal of the year 8 the Prophet ﷺ sent Kaʿb b. ʿUmayr ﵁ of Ghifār with fifteen men to Dhāt Aṭlāḥ, in the land of al-Shām. Those they found there answered the call to Islam with arrows; the Muslims fought until they were killed, and one wounded man escaped.[^s6.143]
 

@@ -54,7 +54,7 @@ At [[Ghazwat al-Khandaq|al-Khandaq]], ʿAmr b. ʿAbd Wudd al-ʿĀmirī, one of t
 
 [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] ﵁ warned the Prophet ﷺ that he had left Kaʿb b. Luʾayy and ʿĀmir b. Luʾayy encamped at the plentiful waters of [[al-Ḥudaybiyah]], ready to fight him and bar him from the House.[^bukh2731] He named these two because all the Quraysh then in Makkah traced their descent to them.[^s5.73]
 
-Quraysh sent Suhayl, with Ḥuwayṭib b. ʿAbd al-ʿUzzā ﵁, a fellow clansman,[^s5.397] and Mikraz b. Ḥafṣ, to make the settlement, on condition that the Prophet ﷺ not enter Makkah that year.[^s5.52] Suhayl objected to "al-Raḥmān" at the head of the document and had "In Your name, O Allāh" written instead, and he had "Muḥammad b. ʿAbdullāh" written in place of the title of Messenger of Allāh. He also stipulated that any man of Quraysh who came to the Prophet ﷺ be sent back, even if he followed his religion.[^bukh2731]
+Quraysh sent Suhayl, with [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]] ﵁, a fellow clansman,[^s5.397] and Mikraz b. Ḥafṣ, to make the settlement, on condition that the Prophet ﷺ not enter Makkah that year.[^s5.52] Suhayl objected to "al-Raḥmān" at the head of the document and had "In Your name, O Allāh" written instead, and he had "Muḥammad b. ʿAbdullāh" written in place of the title of Messenger of Allāh. He also stipulated that any man of Quraysh who came to the Prophet ﷺ be sent back, even if he followed his religion.[^bukh2731]
 
 Before the document was finished, Suhayl's son [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁, who had been severely tortured for his Islam, came hobbling in his fetters and threw himself among the Muslims. Suhayl demanded his return.[^bukh2731] The Prophet ﷺ told Abū Jandal to be patient, for Allāh would make a way out for him, and that the Muslims would not break faith. His brother ʿAbdullāh was among the witnesses to the settlement.[^s5.56]
 
@@ -62,9 +62,9 @@ Another man of the clan, Khunays b. Jābir, was afterwards hired to carry a lett
 
 ## The Conquest and after
 
-Suhayl was among those who gathered men to fight at the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.227] When the Prophet ﷺ prevailed, Suhayl shut himself in his house and sent to his son ʿAbdullāh to seek safety for him, which the Prophet ﷺ granted. Suhayl then went out to [[Ghazwat Ḥunayn|Ḥunayn]] still a polytheist, and accepted Islam at al-Jiʿrānah.[^s5.250] Of the spoils of [[Ḥunayn]], Suhayl and Ḥuwayṭib were each given a hundred camels;[^s5.397][^s5.398][^i3.177] Suhayl's brother Sahl is named with him among the recipients.[^s5.398]
+Suhayl was among those who gathered men to fight at the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.227] When the Prophet ﷺ prevailed, Suhayl shut himself in his house and sent to his son ʿAbdullāh to seek safety for him, which the Prophet ﷺ granted. Suhayl then went out to [[Ghazwat Ḥunayn|Ḥunayn]] still a polytheist, and accepted Islam at [[al-Jiʿrānah]].[^s5.250] Of the spoils of [[Ḥunayn]], Suhayl and Ḥuwayṭib were each given a hundred camels;[^s5.397][^s5.398][^i3.177] Suhayl's brother Sahl is named with him among the recipients.[^s5.398]
 
-ʿAbdullāh b. Saʿd b. Abī Sarḥ ﵁, the foremost horseman of Banū ʿĀmir b. Luʾayy, had accepted Islam and then apostatised. On the day of the Conquest [[ʿUthmān b. ʿAffān]] ﵁ interceded for him and his life was spared; he accepted Islam afterwards and was good in it.[^s5.224]
+[[ʿAbdullāh b. Saʿd b. Abī Sarḥ]] ﵁, the foremost horseman of Banū ʿĀmir b. Luʾayy, had accepted Islam and then apostatised. On the day of the Conquest [[ʿUthmān b. ʿAffān]] ﵁ interceded for him and his life was spared; he accepted Islam afterwards and was good in it.[^s5.224]
 
 When the Prophet ﷺ died and most of the people of Makkah thought of turning back from Islam, Suhayl stood and addressed them, and they desisted.[^b8.172]
 

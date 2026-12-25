@@ -50,7 +50,7 @@ When the polytheists attacked [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ for calli
 
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and Mujāhid said that ʿUtbah was one of the leading men of Quraysh whom the Prophet ﷺ was addressing when [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ came to him, the occasion of the opening of Sūrat ʿAbasa. Others name a single man instead: [[al-Walīd b. al-Mughīrah]] according to [[Ibn Isḥāq]], [[Umayyah b. Khalaf]] according to Anas and Abū Mālik.[^s2.423]
 
-ʿUtbah and his brother Shaybah were also among the nobles who went to [[Abū Ṭālib]] in his last illness to ask him to settle matters between them and his nephew,[^s2.428] and among those who gathered in Dār al-Nadwah to decide what to do about the Prophet ﷺ.[^s3.231]
+ʿUtbah and his brother Shaybah were also among the nobles who went to [[Abū Ṭālib]] in his last illness to ask him to settle matters between them and his nephew,[^s2.428] and among those who gathered in [[Dār al-Nadwah]] to decide what to do about the Prophet ﷺ.[^s3.231]
 
 ### His offer to the Prophet ﷺ
 
@@ -62,7 +62,7 @@ After [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ had accepted Islam and 
 
 ### The garden at al-Ṭāʾif
 
-When the Prophet ﷺ was driven out of [[al-Ṭāʾif]] with his feet bleeding, he took shade in a garden where ʿUtbah and Shaybah were; he disliked their being there, knowing their enmity to Allāh and His Messenger.[^s2.438][^s2.439] Seeing his state, the two were moved by kinship and sent him grapes with their servant ʿAddās, a Christian from Nineveh. ʿAddās kissed the Prophet's ﷺ head, hands and feet, and his masters warned him not to let the man turn him from his religion. Later, when the two were about to set out for Badr and ordered him to go with them, he asked whether it was the man he had seen in their garden that they meant to fight, and swore that the mountains would not stand before him. They answered that the man had bewitched him with his tongue.[^s2.439] ʿAddās was also the servant whom [[Khadījah bint Khuwaylid|Khadījah]] ﵂ went to ask about [[Jibrīl]].[^s2.235][^s2.236]
+When the Prophet ﷺ was driven out of [[al-Ṭāʾif]] with his feet bleeding, he took shade in a garden where ʿUtbah and Shaybah were; he disliked their being there, knowing their enmity to Allāh and His Messenger.[^s2.438][^s2.439] Seeing his state, the two were moved by kinship and sent him grapes with their servant [[ʿAddās]], a Christian from Nineveh. ʿAddās kissed the Prophet's ﷺ head, hands and feet, and his masters warned him not to let the man turn him from his religion. Later, when the two were about to set out for Badr and ordered him to go with them, he asked whether it was the man he had seen in their garden that they meant to fight, and swore that the mountains would not stand before him. They answered that the man had bewitched him with his tongue.[^s2.439] ʿAddās was also the servant whom [[Khadījah bint Khuwaylid|Khadījah]] ﵂ went to ask about [[Jibrīl]].[^s2.235][^s2.236]
 
 ## Badr
 
@@ -102,7 +102,7 @@ His children included:
 - Abū Ḥudhayfah ﵁, one of the earliest Muslims, who made both emigrations;[^i7.74]
 - Abū Hāshim, Abū Ḥudhayfah's half-brother through their father and [[Muṣʿab b. ʿUmayr]]'s ﵁ through their mother, Khunās bint Mālik;[^i7.346]
 - [[Hind bint ʿUtbah|Hind]], mother of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁;[^i8.346]
-- Fāṭimah, who married ʿAqīl b. Abī Ṭālib;[^i8.275]
+- Fāṭimah, who married [[ʿAqīl b. Abī Ṭālib]];[^i8.275]
 - Umm Abān;[^i8.354]
 - Umm Kulthūm, who married [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ and bore him Sālim the elder;[^i8.462]
 - Fāriʿah, sister of Hind, who married Ḥabīb b. ʿAmr al-Dawsī;[^i8.261]

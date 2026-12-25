@@ -77,7 +77,7 @@ Before [[Ghazwat Badr al-Mawʿid]], Abū Sufyān set aside twenty camels, to be 
 
 ## al-Ḥudaybiyah
 
-At [[al-Ḥudaybiyah]] Quraysh sent Suhayl with Ḥuwayṭib b. ʿAbd al-ʿUzzā and Mikraz, and told him to make a settlement on condition that the Prophet ﷺ not enter Makkah that year, so that the Arabs would not say he had entered by force.[^s5.48][^s5.52] When Suhayl came, the Prophet ﷺ said: «لقد سهل لكم من أمركم» ("Your affair has been made easy for you").[^bukh2731]
+At [[al-Ḥudaybiyah]] Quraysh sent Suhayl with [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]] and Mikraz, and told him to make a settlement on condition that the Prophet ﷺ not enter Makkah that year, so that the Arabs would not say he had entered by force.[^s5.48][^s5.52] When Suhayl came, the Prophet ﷺ said: «لقد سهل لكم من أمركم» ("Your affair has been made easy for you").[^bukh2731]
 
 Suhayl asked for a document to be written. He objected to "al-Raḥmān", which he said he did not know, and had "In Your name, O Allāh" written instead.[^bukh2731][^musl1784] He also refused "the Messenger of Allāh", saying that had Quraysh known him to be so they would not have barred him from the House or fought him, and had "Muḥammad b. ʿAbdillāh" written. He would not let the Muslims perform *ṭawāf* that year, lest the Arabs say Quraysh had been forced.[^bukh2731] He also required that any man of Quraysh who came to the Prophet ﷺ be returned, even if he followed his religion, and would make terms on no other condition.[^bukh2731][^bukh4180]
 
@@ -91,13 +91,13 @@ During [[ʿUmrat al-Qaḍāʾ]], Suhayl and men with him covered their faces whe
 
 ## The Conquest of Makkah and his Islam
 
-In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ said on the night he drew near Makkah that there were four of Quraysh whom he held too good for polytheism and for whom he desired Islam: ʿAttāb b. Asīd, [[Jubayr b. Muṭʿim]], [[Ḥakīm b. Ḥizām]] and Suhayl.[^s5.219] Suhayl joined Ṣafwān and [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] in calling for resistance and gathering people,[^s5.227] and was with them at al-Khandamah.[^s5.228]
+In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ said on the night he drew near Makkah that there were four of Quraysh whom he held too good for polytheism and for whom he desired Islam: [[ʿAttāb b. Asīd]], [[Jubayr b. Muṭʿim]], [[Ḥakīm b. Ḥizām]] and Suhayl.[^s5.219] Suhayl joined Ṣafwān and [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] in calling for resistance and gathering people,[^s5.227] and was with them at al-Khandamah.[^s5.228]
 
 When the Prophet ﷺ entered the city, Suhayl shut himself in his house and sent ʿAbdullāh to ask for his safety, fearing he would be killed. The Prophet ﷺ granted it: «هو آمن بأمان الله فليظهر» ("He is safe by the safety of Allāh, so let him show himself").[^s5.250] He told those around him not to stare hard at Suhayl, who had sense and honour, and one like him was not ignorant of Islam. Suhayl remarked that the Prophet ﷺ had been dutiful both when young and when grown, and he went about in safety.[^s5.250]
 
 According to another report, the Prophet ﷺ came out of the Kaʿbah, put his hands on the doorposts and asked, "What do you say?" Suhayl answered: "We say good and we think good: a noble brother, the son of a noble brother, and you have the power." The Prophet ﷺ replied with the words of Yūsuf ﵊: "No blame is on you today."[^i3.177]
 
-Suhayl went out with the Prophet ﷺ to [[Ghazwat Ḥunayn|Ḥunayn]] while still a polytheist and accepted Islam at al-Jiʿrānah.[^s5.250] Al-Naḍīr b. al-Ḥārith related that at [[Ḥunayn]] Suhayl was among a group of Quraysh, still on their religion, who meant to join in raiding Muḥammad ﷺ if the battle turned against him.[^s5.321] The Prophet ﷺ gave him a hundred camels as one of those whose hearts were to be won over (*al-muʾallafah*).[^i3.177][^s5.398]
+Suhayl went out with the Prophet ﷺ to [[Ghazwat Ḥunayn|Ḥunayn]] while still a polytheist and accepted Islam at [[al-Jiʿrānah]].[^s5.250] Al-Naḍīr b. al-Ḥārith related that at [[Ḥunayn]] Suhayl was among a group of Quraysh, still on their religion, who meant to join in raiding Muḥammad ﷺ if the battle turned against him.[^s5.321] The Prophet ﷺ gave him a hundred camels as one of [[al-Muʾallafah Qulūbuhum|those whose hearts were to be won over]] (*al-muʾallafah*).[^i3.177][^s5.398]
 
 ## With the Prophet ﷺ
 

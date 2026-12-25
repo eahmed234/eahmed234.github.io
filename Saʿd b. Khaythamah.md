@@ -35,7 +35,7 @@ Saʿd b. Khaythamah ﵁ was a Companion of the [[al-Aws|Aws]] among the [[al-An�
 
 ## The pledge of al-ʿAqabah
 
-On the night of the pledge the Prophet ﷺ asked the Anṣār to bring out to him twelve naqībs from among them, and Saʿd was the naqīb of Banū ʿAmr b. ʿAwf.[^i3.46] He shared that office for the clan with [[Abū Lubābah b. ʿAbd al-Mundhir|Rifāʿah b. ʿAbd al-Mundhir]], though the people of knowledge count [[Abū al-Haytham b. al-Tayyihān]] among the nuqabāʾ and not Rifāʿah.[^s3.204] The Prophet ﷺ told the nuqabāʾ that they were guarantors over their people, as the disciples had been for ʿĪsā b. Maryam ﵊, and that he was guarantor over his own people, meaning the Muslims.[^s3.204]
+On the night of the pledge the Prophet ﷺ asked the Anṣār to bring out to him twelve naqībs from among them, and Saʿd was the naqīb of [[Banū ʿAmr b. ʿAwf]].[^i3.46] He shared that office for the clan with [[Abū Lubābah b. ʿAbd al-Mundhir|Rifāʿah b. ʿAbd al-Mundhir]], though the people of knowledge count [[Abū al-Haytham b. al-Tayyihān]] among the nuqabāʾ and not Rifāʿah.[^s3.204] The Prophet ﷺ told the nuqabāʾ that they were guarantors over their people, as the disciples had been for ʿĪsā b. Maryam ﵊, and that he was guarantor over his own people, meaning the Muslims.[^s3.204]
 
 ## At Qubāʾ
 

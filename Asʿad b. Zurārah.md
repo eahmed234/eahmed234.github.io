@@ -56,7 +56,7 @@ He was the *naqīb* of Banū al-Najjār,[^s3.204] and none of the *nuqabāʾ* wa
 
 ## In Madīnah with Muṣʿab
 
-Muṣʿab, sent by the Prophet ﷺ to teach the people of Madīnah, lodged with Asʿad.[^s3.197] Asʿad took him toward the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓafar, and they sat in a walled garden where those who had accepted Islam gathered to them.[^s3.198] [[Saʿd b. Muʿādh]] ﵁, then still a polytheist, sent [[Usayd b. Ḥuḍayr]] ﵁ to drive them off, but Usayd accepted Islam. He then roused Saʿd by saying he had been told that Banū Ḥārithah had gone out to kill Asʿad, the son of Saʿd's maternal aunt, meaning to violate Saʿd's protection. Saʿd came, heard Muṣʿab and accepted Islam, and he and Muṣʿab returned to Asʿad's lodging and stayed there, calling people to Islam.[^s3.199]
+Muṣʿab, sent by the Prophet ﷺ to teach the people of Madīnah, lodged with Asʿad.[^s3.197] Asʿad took him toward the quarters of [[Banū ʿAbd al-Ashhal]] and Banū Ẓafar, and they sat in a walled garden where those who had accepted Islam gathered to them.[^s3.198] [[Saʿd b. Muʿādh]] ﵁, then still a polytheist, sent [[Usayd b. Ḥuḍayr]] ﵁ to drive them off, but Usayd accepted Islam. He then roused Saʿd by saying he had been told that [[Banū Ḥārithah]] had gone out to kill Asʿad, the son of Saʿd's maternal aunt, meaning to violate Saʿd's protection. Saʿd came, heard Muṣʿab and accepted Islam, and he and Muṣʿab returned to Asʿad's lodging and stayed there, calling people to Islam.[^s3.199]
 
 ## The Friday prayer and the mosque
 
@@ -88,11 +88,11 @@ His full sister al-Furayʿah married Qays b. Fahd,[^i8.259] and another sister, 
 
 ## Disputed points
 
-- **First to pledge.** Banū al-Najjār held that Asʿad was the first to strike the Prophet's ﷺ hand on the night of al-ʿAqabah, and Banū ʿAbd al-Ashhal that it was Abū al-Haytham b. al-Tayyihān; Kaʿb b. Mālik said that it was [[al-Barāʾ b. Maʿrūr]] ﵁.[^s3.206]
+- **First to pledge.** Banū al-Najjār held that Asʿad was the first to strike the Prophet's ﷺ hand on the night of al-ʿAqabah, and Banū ʿAbd al-Ashhal that it was [[Abū al-Haytham b. al-Tayyihān]]; Kaʿb b. Mālik said that it was [[al-Barāʾ b. Maʿrūr]] ﵁.[^s3.206]
 - **Meetings at al-ʿAqabah.** He attended the two ʿAqabahs; Ibn Isḥāq counts three, all of which he attended.[^i1.208]
 - **His clan as *naqīb*.** Ibn Mandah's statement that he was *naqīb* of [[Banū Sāʿidah]] is an error.[^i1.208]
 - **First Friday prayer.** A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that Muṣʿab was the first to hold it has in its chain a narrator accused of forgery.[^s3.334]
-- **The orphans' guardian.** Ibn Isḥāq places the two boys in the care of Muʿādh b. ʿAfrāʾ, and Ibn Zabālah and Yaḥyā in that of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁. The accounts may be reconciled if they shared the guardianship, or if it passed from Asʿad to the others in turn.[^s3.343]
+- **The orphans' guardian.** Ibn Isḥāq places the two boys in the care of [[Muʿādh b. ʿAfrāʾ]], and Ibn Zabālah and Yaḥyā in that of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁. The accounts may be reconciled if they shared the guardianship, or if it passed from Asʿad to the others in turn.[^s3.343]
 - **A report to ʿUmar.** One narration has Asʿad b. Zurārah telling [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ of a letter of the Prophet ﷺ. Ibn Ḥajar questions it: the name is perhaps a miscopying of Saʿd b. Zurārah, or else another Asʿad is meant.[^i1.209]
 
 ## References

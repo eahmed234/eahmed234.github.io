@@ -44,7 +44,7 @@ In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, she dreamed that 
 
 ## Marriage to the Prophet ﷺ
 
-Khawlah bint Ḥakīm, the wife of [[ʿUthmān b. Maẓʿūn]] ﵁, proposed to the Prophet ﷺ that he marry.[^s11.198][^i8.196] She named ʿĀʾishah as a virgin and Sawdah, who had believed in him and followed him, as a woman married before, and he told her to mention him to both.[^s11.166] Khawlah went to Sawdah and told her what good and blessing Allāh had brought her. Sawdah welcomed the proposal and asked her to take it to her father, a very old man.[^s11.198] He called Muḥammad ﷺ a noble match and, on hearing that his daughter wished it, sent for him, and gave her to him in marriage. The report of the proposal has trustworthy narrators.[^s11.199]
+[[Khawlah bint Ḥakīm]], the wife of [[ʿUthmān b. Maẓʿūn]] ﵁, proposed to the Prophet ﷺ that he marry.[^s11.198][^i8.196] She named ʿĀʾishah as a virgin and Sawdah, who had believed in him and followed him, as a woman married before, and he told her to mention him to both.[^s11.166] Khawlah went to Sawdah and told her what good and blessing Allāh had brought her. Sawdah welcomed the proposal and asked her to take it to her father, a very old man.[^s11.198] He called Muḥammad ﷺ a noble match and, on hearing that his daughter wished it, sent for him, and gave her to him in marriage. The report of the proposal has trustworthy narrators.[^s11.199]
 
 When her brother arrived and found her married to the Prophet ﷺ, he threw dust on his head. After accepting Islam he said that he had been a fool that day.[^s11.199][^i4.322]
 

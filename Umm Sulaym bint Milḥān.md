@@ -42,7 +42,7 @@ Umm Sulaym bint Milḥān ﵂ was a woman of the [[al-Anṣār|Anṣār]], the m
 
 ## Name and family
 
-Her full name is given as Umm Sulaym bint Milḥān b. Khālid b. Zayd b. Ḥarām b. Jundab, al-Anṣāriyyah.[^i8.408] She is known by her kunyah.[^i8.409] Her brother was Ḥarām b. Milḥān[^i8.409] and her sister Umm Ḥarām.[^musl2481][^musl2456b] Ḥarām was among seventy riders whom the Prophet ﷺ sent out, and was stabbed while delivering his message,[^bukh4091] in the [[Maʾsāt Biʾr Maʿūnah|tragedy of Biʾr Maʿūnah]].[^s6.58]
+Her full name is given as Umm Sulaym bint Milḥān b. Khālid b. Zayd b. Ḥarām b. Jundab, al-Anṣāriyyah.[^i8.408] She is known by her kunyah.[^i8.409] Her brother was [[Ḥarām b. Milḥān]][^i8.409] and her sister Umm Ḥarām.[^musl2481][^musl2456b] Ḥarām was among seventy riders whom the Prophet ﷺ sent out, and was stabbed while delivering his message,[^bukh4091] in the [[Maʾsāt Biʾr Maʿūnah|tragedy of Biʾr Maʿūnah]].[^s6.58]
 
 ## Islam and marriages
 

@@ -40,7 +40,7 @@ When Ibrāhīm ﵊ had proclaimed the pilgrimage, he and Ismāʿīl ﵊ came to 
 
 ## Before the Hijrah
 ### The call to the tribes
-For ten years the Prophet ﷺ followed the people to their camps, at Mijannah and ʿUkāẓ and in the seasons at Minā, asking who would shelter and support him so that he might convey his Lord's messages.[^s3.201] Rabīʿah b. ʿIbād, then a youth with his father at Minā, saw him stop by the Arab tribes and call them to worship Allāh alone and to protect him, while a man behind him told them not to listen.[^s2.451] To Banū ʿAbs also he came at Minā. They first answered him, but then refused, although Maysarah b. Masrūq urged them to believe him, and left.[^s2.456]
+For ten years the Prophet ﷺ followed the people to their camps, at Mijannah and [[ʿUkāẓ]] and in the seasons at Minā, asking who would shelter and support him so that he might convey his Lord's messages.[^s3.201] Rabīʿah b. ʿIbād, then a youth with his father at Minā, saw him stop by the Arab tribes and call them to worship Allāh alone and to protect him, while a man behind him told them not to listen.[^s2.451] To Banū ʿAbs also he came at Minā. They first answered him, but then refused, although Maysarah b. Masrūq urged them to believe him, and left.[^s2.456]
 
 ### The splitting of the moon and Sūrat al-Mursalāt
 [[ʿAbdullāh b. Masʿūd]] ﵁ said that the [[Inshiqāq al-Qamar|moon split]] while they were with the Prophet ﷺ at Minā, and that he said, "Bear witness."[^bukh3869] He also related that they were with him in a cave at Minā when *al-Mursalāt* was revealed to him. As he recited it a snake sprang out at them; he told them to kill it, but it got away.[^bukh1830]

@@ -23,7 +23,7 @@ primary_source: "*Subul al-Hudā*, 6:99–101; 6:92–93; *Ṣaḥīḥ Muslim*,
 
 *The expedition of Zayd b. Ḥārithah against Banū Fazārah in Ramaḍān of the year six*
 
-In Ramaḍān 6 AH the Prophet ﷺ sent [[Zayd b. Ḥārithah]] ﵁ in an expedition to Wādī al-Qurā against Banū Fazārah. People of their branch Banū Badr had earlier beaten Zayd and his companions and taken their goods. The Muslims surrounded the enemy settlement in the morning, killed and took captives, and Umm Qirfah, a woman of standing, was put to death.[^s6.99] A raid on Fazārah is also narrated with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ as its commander.[^musl1755][^s6.92]
+In Ramaḍān 6 AH the Prophet ﷺ sent [[Zayd b. Ḥārithah]] ﵁ in an expedition to [[Wādī al-Qurā]] against [[Banū Fazārah]]. People of their branch Banū Badr had earlier beaten Zayd and his companions and taken their goods. The Muslims surrounded the enemy settlement in the morning, killed and took captives, and Umm Qirfah, a woman of standing, was put to death.[^s6.99] A raid on Fazārah is also narrated with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ as its commander.[^musl1755][^s6.92]
 
 ## Another expedition to Wādī al-Qurā
 

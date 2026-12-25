@@ -32,7 +32,7 @@ The place takes its name from a well that stood there, after which the whole are
 
 ## The halt and the water
 
-As the Prophet ﷺ approached al-Ḥudaybiyah, at a pass, his she-camel al-Qaṣwāʾ knelt and would not rise. When the people said that she had balked, he answered that this was not her habit, but that He who had held back the elephant from Makkah had held her. He then halted at the far side of al-Ḥudaybiyah, by a water hole with little water.[^s5.40]
+As the Prophet ﷺ approached al-Ḥudaybiyah, at a pass, his she-camel [[Dawābb al-Nabī|al-Qaṣwāʾ]] knelt and would not rise. When the people said that she had balked, he answered that this was not her habit, but that He who had held back the elephant from Makkah had held her. He then halted at the far side of al-Ḥudaybiyah, by a water hole with little water.[^s5.40]
 
 The people drew the well of al-Ḥudaybiyah dry. The Prophet ﷺ sat on its edge, called for a vessel of water, performed ablution, rinsed his mouth, supplicated and poured the water into the well. Before long it supplied them and their mounts with as much as they wished.[^bukh4150] In another report he drew an arrow from his quiver and had it fixed in the water, which then welled up.[^s5.40] The man who went down with the arrow was Nājiyah b. al-Aʿjam; it is also said that he was Nājiyah b. Jundab,[^s5.40] and [[al-Barāʾ b. ʿĀzib|al-Barāʾ]] ﵁ is reported to have said that it was he himself.[^s5.41] On another occasion that day the people were thirsty, and [[Muʿjizāt al-Nabī|water gushed from between]] the Prophet's ﷺ fingers when he put his hand in a small vessel.[^bukh4152][^s5.42]
 
@@ -46,7 +46,7 @@ The settlement was then made with Quraysh, whose negotiator was [[Suhayl b. ʿAm
 
 ## The sacrifice and the departure
 
-The Prophet ﷺ slaughtered his camels at al-Ḥudaybiyah, where he had been held back, and had his head shaved there; some of the Muslims shaved and some shortened their hair.[^s5.57] He stayed at al-Ḥudaybiyah nineteen days, or, it is said, twenty nights.[^s5.57] On leaving he halted at Marr al-Ẓahrān and then at ʿUsfān.[^s5.58] [[Sūrat al-Fatḥ]] was revealed to him between Makkah and Madīnah,[^s5.115] and [[Anas b. Mālik|Anas]] ﵁ explained the "clear victory" with which it opens as al-Ḥudaybiyah.[^bukh4834]
+The Prophet ﷺ slaughtered his camels at al-Ḥudaybiyah, where he had been held back, and had his head shaved there; some of the Muslims shaved and some shortened their hair.[^s5.57] He stayed at al-Ḥudaybiyah nineteen days, or, it is said, twenty nights.[^s5.57] On leaving he halted at Marr al-Ẓahrān and then at [[ʿUsfān]].[^s5.58] [[Sūrat al-Fatḥ]] was revealed to him between Makkah and Madīnah,[^s5.115] and [[Anas b. Mālik|Anas]] ﵁ explained the "clear victory" with which it opens as al-Ḥudaybiyah.[^bukh4834]
 
 ## The tree
 

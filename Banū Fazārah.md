@@ -35,7 +35,7 @@ Janafā, a water between [[Khaybar]] and [[Fadak]], was one of their waters,[^s5
 
 ## Chiefs
 
-ʿUyaynah's kunyah was Abū Mālik.[^i4.639] He took up the leadership after his father Ḥiṣn.[^i4.640] The Prophet ﷺ called him "the obeyed fool", meaning obeyed among his people; the report is *mursal* with trustworthy narrators, and al-Ṭabarānī also narrates it with a connected chain from Jarīr.[^i4.639] He accepted Islam before [[Fatḥ Makkah|the Conquest of Makkah]] and was present at it, at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i4.639] He was one of those whose hearts were being won over,[^i4.639] and the Prophet ﷺ gave him a hundred camels from the spoils of [[Ḥunayn]].[^musl1060] Others of the tribe named in the delegation of the year 9 were Khārijah b. Ḥiṣn and ʿUyaynah's nephew al-Ḥurr b. Qays b. Ḥiṣn.[^s6.394][^s6.395]
+ʿUyaynah's kunyah was Abū Mālik.[^i4.639] He took up the leadership after his father Ḥiṣn.[^i4.640] The Prophet ﷺ called him "the obeyed fool", meaning obeyed among his people; the report is *mursal* with trustworthy narrators, and al-Ṭabarānī also narrates it with a connected chain from Jarīr.[^i4.639] He accepted Islam before [[Fatḥ Makkah|the Conquest of Makkah]] and was present at it, at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i4.639] He was one of [[al-Muʾallafah Qulūbuhum|those whose hearts were being won over]],[^i4.639] and the Prophet ﷺ gave him a hundred camels from the spoils of [[Ḥunayn]].[^musl1060] Others of the tribe named in the delegation of the year 9 were Khārijah b. Ḥiṣn and ʿUyaynah's nephew al-Ḥurr b. Qays b. Ḥiṣn.[^s6.394][^s6.395]
 
 ## Before the Hijrah
 

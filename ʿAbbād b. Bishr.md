@@ -52,7 +52,7 @@ The Jews would not eat with a menstruating woman or keep company with her in the
 
 In [[Ghazwat Dhāt al-Riqāʿ]] the Prophet ﷺ took a woman at the polytheists' Nakhl whose husband was away, and on his return the husband set out after the Muslims, having sworn to shed blood among the Prophet's companions. The Prophet ﷺ halted on a windy night in a mountain pass and asked who would guard them, and ʿAbbād and [[ʿAmmār b. Yāsir]] ﵁ offered themselves. They sat at the mouth of the pass and divided the night between them. ʿAmmār slept while ʿAbbād stood in prayer.[^s5.179]
 
-The husband came up, saw ʿAbbād's figure and took him for the people's lookout. He shot him with three arrows one after another, and ʿAbbād pulled each of them out. When the bleeding overcame him, he bowed and prostrated and then told ʿAmmār to sit up, for he had been wounded; the man saw that he had been discovered and fled.[^s5.179] Asked by ʿAmmār why he had not woken him at the first arrow, ʿAbbād answered that he had been reciting Sūrat al-Kahf and disliked breaking it off before finishing it. Had he not feared to leave unguarded a post that the Messenger of Allāh ﷺ had ordered him to hold, he said, he would not have left off even if it had cost him his life. It is also said that the man shot was ʿAmmār, but [[al-Wāqidī]] held it most established that it was ʿAbbād.[^s5.180]
+The husband came up, saw ʿAbbād's figure and took him for the people's lookout. He shot him with three arrows one after another, and ʿAbbād pulled each of them out. When the bleeding overcame him, he bowed and prostrated and then told ʿAmmār to sit up, for he had been wounded; the man saw that he had been discovered and fled.[^s5.179] Asked by ʿAmmār why he had not woken him at the first arrow, ʿAbbād answered that he had been reciting [[Sūrat al-Kahf]] and disliked breaking it off before finishing it. Had he not feared to leave unguarded a post that the Messenger of Allāh ﷺ had ordered him to hold, he said, he would not have left off even if it had cost him his life. It is also said that the man shot was ʿAmmār, but [[al-Wāqidī]] held it most established that it was ʿAbbād.[^s5.180]
 
 ## With the Prophet ﷺ on campaign
 
@@ -64,7 +64,7 @@ The Prophet ﷺ sent [[Muḥammad b. Maslamah]] with thirty riders, ʿAbbād amo
 
 On the way to [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] the Prophet ﷺ sent him ahead as a vanguard with twenty horsemen;[^s5.34] it is said that [[Saʿd b. Zayd al-Ashhalī]] was made their commander.[^s5.34] When [[Khālid b. al-Walīd]] drew up his horsemen between the Prophet ﷺ and the qiblah, ʿAbbād was ordered to draw up facing him.[^s5.38] He took turns with [[Aws b. Khawlī]] ﵁ and Muḥammad b. Maslamah in guarding by night.[^s5.47] During the negotiation he and Salamah b. Aslam stood over the Prophet's head, masked in iron, and he told [[Suhayl b. ʿAmr]] to lower his voice.[^s5.52]
 
-He was given a banner (*rāyah*) for the fighting at Wādī al-Qurā.[^s5.149] At [[Ghazwat Ḥunayn|Ḥunayn]] he was one of the men who guarded the Prophet ﷺ.[^s5.320] At [[Ghazwat Tabūk|Tabūk]] the Prophet ﷺ put him over his guard from the day he arrived until he left, and ʿAbbād used to go round the camp with his companions.[^s5.453]
+He was given a banner (*rāyah*) for the fighting at [[Wādī al-Qurā]].[^s5.149] At [[Ghazwat Ḥunayn|Ḥunayn]] he was one of the men who guarded the Prophet ﷺ.[^s5.320] At [[Ghazwat Tabūk|Tabūk]] the Prophet ﷺ put him over his guard from the day he arrived until he left, and ʿAbbād used to go round the camp with his companions.[^s5.453]
 
 ## Death
 
@@ -74,7 +74,7 @@ A ḥadīth is transmitted from him through [[Ibn Isḥāq]]; Ibn al-Madīnī sa
 
 ## The change of the qiblah and a namesake
 
-According to one account, ʿAbbād b. Bishr, having prayed with the Prophet ﷺ when the [[Taḥwīl al-Qiblah|qiblah was changed]], passed by some of the Anṣār at Banū Ḥārithah as they were bowing in the afternoon prayer, and testified to them that he had prayed facing the Kaʿbah, whereupon they turned round.[^s3.370] Ibn Ṭāhir al-Maqdisī held that it was also ʿAbbād b. Bishr who brought the news to the people at [[Qubāʾ]] during the dawn prayer.[^s3.371]
+According to one account, ʿAbbād b. Bishr, having prayed with the Prophet ﷺ when the [[Taḥwīl al-Qiblah|qiblah was changed]], passed by some of the Anṣār at [[Banū Ḥārithah]] as they were bowing in the afternoon prayer, and testified to them that he had prayed facing the Kaʿbah, whereupon they turned round.[^s3.370] Ibn Ṭāhir al-Maqdisī held that it was also ʿAbbād b. Bishr who brought the news to the people at [[Qubāʾ]] during the dawn prayer.[^s3.371]
 
 Another report names a man of Banū Ḥārithah, ʿAbbād b. Bishr b. Qayẓī, as the one who came with word that the Prophet ﷺ had turned to face the Sacred House. This was a different Companion, who used to lead Banū Ḥārithah in prayer.[^i3.496] Ibn Mandah's placing of him in Banū ʿAbd al-Ashhal is an error, apparently from confusing the two men, and Abū Nuʿaym also erred by making them one.[^i3.496]
 

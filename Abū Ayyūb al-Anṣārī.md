@@ -58,7 +58,7 @@ The Prophet ﷺ stayed with him until [[Bināʾ al-Masjid al-Nabawī|the mosque]
 
 ## In Madīnah with the Prophet ﷺ
 
-Who was guardian of the two orphans who owned the site of the mosque is disputed: Muʿādh b. ʿAfrāʾ and [[Asʿad b. Zurārah]] ﵁ are named, and Ibn Zabālah and Yaḥyā said that it was Abū Ayyūb.[^s3.343] He offered to satisfy the orphans for the site.[^s3.344] It is possible that he, Asʿad and Ibn ʿAfrāʾ each gave them something.[^s3.344]
+Who was guardian of the two orphans who owned the site of the mosque is disputed: [[Muʿādh b. ʿAfrāʾ]] and [[Asʿad b. Zurārah]] ﵁ are named, and Ibn Zabālah and Yaḥyā said that it was Abū Ayyūb.[^s3.343] He offered to satisfy the orphans for the site.[^s3.344] It is possible that he, Asʿad and Ibn ʿAfrāʾ each gave them something.[^s3.344]
 
 The Prophet ﷺ also lodged al-Sayyid and al-ʿĀqib of [[Wafd Najrān|Najrān]] in Abū Ayyūb's house when they returned to him and accepted Islam.[^i3.196]
 
@@ -78,7 +78,7 @@ He was present at the conquests and campaigned continually.[^i2.200] In 23 AH he
 
 When ʿAlī ﵁ left for Iraq, he made Abū Ayyūb his deputy over Madīnah. Abū Ayyūb later joined him and was with him at the fighting against the Khawārij.[^i2.200] Before that [[Waqʿat al-Nahrawān|battle]] he rebuked the Khawārij, without effect.[^b10.586] ʿAlī put him over his horsemen and ordered him to raise a banner of safe conduct and tell them that whoever came to it was safe.[^b10.587]
 
-Whether he was at [[Waqʿat Ṣiffīn|Ṣiffīn]] is disputed. It has been said that he was one of the [[Ahl Badr|men of Badr]] present there, while Shuʿbah, after going over the question with al-Ḥakam, found no man of Badr there other than Khuzaymah b. Thābit.[^b10.491]
+Whether he was at [[Waqʿat Ṣiffīn|Ṣiffīn]] is disputed. It has been said that he was one of the [[Ahl Badr|men of Badr]] present there, while Shuʿbah, after going over the question with al-Ḥakam, found no man of Badr there other than [[Khuzaymah b. Thābit]].[^b10.491]
 
 In 40 AH, when Muʿāwiyah's army under Busr b. Abī Arṭāh reached Madīnah, Abū Ayyūb was ʿAlī's governor there; he fled and joined ʿAlī at al-Kūfah.[^b10.682]
 

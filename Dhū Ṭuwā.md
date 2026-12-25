@@ -47,7 +47,7 @@ In the [[ʿUmrat al-Qaḍāʾ]], the Prophet ﷺ had the sacrificial animals sen
 
 ## The Conquest of Makkah
 
-In the [[Fatḥ Makkah|Conquest of Makkah]] the Muslims reached Dhū Ṭuwā and waited for the Messenger of Allāh ﷺ until the people had all come up. He arrived in his green battalion, riding his she-camel al-Qaṣwāʾ. He halted in the midst of the people, so humbled before Allāh at the sight of the victory and the number of the Muslims that the end of his beard touched, or nearly touched, the middle of his saddle. He then said, "O Allāh, the true life is the life of the Hereafter." The horses, which had been milling about the valley in every direction, gathered and grew still when he was among them.[^s5.226]
+In the [[Fatḥ Makkah|Conquest of Makkah]] the Muslims reached Dhū Ṭuwā and waited for the Messenger of Allāh ﷺ until the people had all come up. He arrived in his green battalion, riding his she-camel [[Dawābb al-Nabī|al-Qaṣwāʾ]]. He halted in the midst of the people, so humbled before Allāh at the sight of the victory and the number of the Muslims that the end of his beard touched, or nearly touched, the middle of his saddle. He then said, "O Allāh, the true life is the life of the Hereafter." The horses, which had been milling about the valley in every direction, gathered and grew still when he was among them.[^s5.226]
 
 While the Prophet ﷺ was halted at Dhū Ṭuwā, [[Abū Quḥāfah]] ﵁, who had lost his sight and had not yet accepted Islam, had one of his daughters take him up Mount [[Jabal Abū Qubays|Abū Qubays]] to look out.[^s5.232][^i4.375] He accepted Islam after the Prophet ﷺ entered the mosque.[^s5.233]
 

@@ -24,7 +24,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:25
 
 *Of Banū Tamīm, among those whose hearts were to be won over*
 
-Al-Aqraʿ b. Ḥābis b. ʿIqāl b. Muḥammad b. Sufyān al-Tamīmī al-Mujāshiʿī was a Companion of the Prophet ﷺ, of [[Banū Tamīm]], who came with the [[ʿĀm al-Wufūd|delegation]] of his tribe.[^i1.252][^s6.287] He was among those whose hearts were to be won over (*al-muʾallafah qulūbuhum*), and his Islam became good.[^i1.252] He was present at the [[Fatḥ Makkah|conquest of Makkah]], at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i1.252] From the spoils of [[Ḥunayn]] the Prophet ﷺ gave him a hundred camels.[^bukh3150]
+Al-Aqraʿ b. Ḥābis b. ʿIqāl b. Muḥammad b. Sufyān al-Tamīmī al-Mujāshiʿī was a Companion of the Prophet ﷺ, of [[Banū Tamīm]], who came with the [[ʿĀm al-Wufūd|delegation]] of his tribe.[^i1.252][^s6.287] He was among [[al-Muʾallafah Qulūbuhum|those whose hearts were to be won over]] (*al-muʾallafah qulūbuhum*), and his Islam became good.[^i1.252] He was present at the [[Fatḥ Makkah|conquest of Makkah]], at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i1.252] From the spoils of [[Ḥunayn]] the Prophet ﷺ gave him a hundred camels.[^bukh3150]
 
 ## Name and standing before Islam
 
@@ -36,7 +36,7 @@ Al-Aqraʿ and [[ʿUyaynah b. Ḥiṣn]] had been with the Prophet ﷺ at the con
 
 The delegates called to the Prophet ﷺ from behind his chambers to come out to them.[^s6.287] In a report with a good chain, al-Aqraʿ said that he was the one who called out, declaring that his praise was an adornment and his blame a disgrace; the Prophet ﷺ answered, "That is Allāh, Mighty and Majestic."[^s6.287][^s6.288] After the orators and poets of the two sides had spoken, with [[Thābit b. Qays]] ﵁ and [[Ḥassān b. Thābit]] ﵁ answering for the Muslims, al-Aqraʿ said that this man was one to whom success was granted: his orator was more eloquent than theirs, his poet a better poet, and their voices higher than theirs.[^s6.290] When they had finished, the people accepted Islam, and the Prophet ﷺ gave them generous gifts.[^s6.290]
 
-When the riders of Tamīm came to the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ proposed that al-Qaʿqāʿ b. Maʿbad be made their commander, and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ proposed al-Aqraʿ. Their voices rose in the dispute, and verses at the opening of Sūrat al-Ḥujurāt came down about it.[^bukh4367][^bukh4845]
+When the riders of Tamīm came to the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ proposed that al-Qaʿqāʿ b. Maʿbad be made their commander, and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ proposed al-Aqraʿ. Their voices rose in the dispute, and verses at the opening of [[Sūrat al-Ḥujurāt]] came down about it.[^bukh4367][^bukh4845]
 
 ## Ḥunayn
 
@@ -44,13 +44,13 @@ At Ḥunayn the Prophet ﷺ prayed the noon prayer and sat by a tree, and ʿUyay
 
 When the Prophet ﷺ returned the captives, al-Aqraʿ refused to give up his share for himself and Banū Tamīm.[^s5.393] The Prophet ﷺ then promised six camels for each captive, from the first spoils that Allāh would grant, to whoever held to his right, and the Muslims returned the women and children; none held back except ʿUyaynah.[^s5.393]
 
-In the [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|division of the spoils]] the Prophet ﷺ favoured certain people, and gave al-Aqraʿ a hundred camels and ʿUyaynah the same.[^bukh3150][^musl1062] When a man said that the division was not just, the Prophet ﷺ answered, "Who will be just if Allāh and His Messenger are not?" and recalled that Moses had been hurt by more than this and had borne it patiently.[^bukh3150] ʿAbbās b. Mirdās, who received less, complained in verse that his plunder had been shared between ʿUyaynah and al-Aqraʿ, and the Prophet ﷺ made up his hundred.[^musl1060]
+In the [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|division of the spoils]] the Prophet ﷺ favoured certain people, and gave al-Aqraʿ a hundred camels and ʿUyaynah the same.[^bukh3150][^musl1062] When a man said that the division was not just, the Prophet ﷺ answered, "Who will be just if Allāh and His Messenger are not?" and recalled that Moses had been hurt by more than this and had borne it patiently.[^bukh3150] [[al-ʿAbbās b. Mirdās|ʿAbbās b. Mirdās]], who received less, complained in verse that his plunder had been shared between ʿUyaynah and al-Aqraʿ, and the Prophet ﷺ made up his hundred.[^musl1060]
 
 ## With the Prophet ﷺ
 
 When [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ sent a piece of unrefined gold from Yemen, the Prophet ﷺ divided it among four men, al-Aqraʿ among them. Quraysh and the [[al-Anṣār|Anṣār]] were angered that he gave to the chiefs of Najd and left them, and he said that he did so to win those men's hearts.[^bukh3344][^musl1064]
 
-Al-Aqraʿ said to the Prophet ﷺ that those who had pledged allegiance to him from Aslam, [[Banū Ghifār|Ghifār]] and Muzaynah were only robbers of the pilgrims, and the narrator adds Juhaynah with some doubt. The Prophet ﷺ asked whether, if those tribes were better than Banū Tamīm, Banū ʿĀmir, Asad and [[Ghaṭafān]], the latter would have lost. Al-Aqraʿ said yes, and the Prophet ﷺ swore that the former were indeed better than they.[^bukh3516][^musl2522]
+Al-Aqraʿ said to the Prophet ﷺ that those who had pledged allegiance to him from Aslam, [[Banū Ghifār|Ghifār]] and [[Muzaynah]] were only robbers of the pilgrims, and the narrator adds [[Juhaynah]] with some doubt. The Prophet ﷺ asked whether, if those tribes were better than Banū Tamīm, Banū ʿĀmir, Asad and [[Ghaṭafān]], the latter would have lost. Al-Aqraʿ said yes, and the Prophet ﷺ swore that the former were indeed better than they.[^bukh3516][^musl2522]
 
 Once al-Aqraʿ was sitting with the Prophet ﷺ when he kissed [[al-Ḥasan b. ʿAlī|al-Ḥasan b. ʿAlī]] ﵄. Al-Aqraʿ remarked that he had ten children and had never kissed any of them, and the Prophet ﷺ looked at him and said, "Whoever [[Khuluq al-Nabī|shows no mercy]] is shown none."[^bukh5997][^musl2318]
 

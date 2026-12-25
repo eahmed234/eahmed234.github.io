@@ -21,7 +21,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 169–174)"
 # Tajdīd al-Kaʿbah (بنيان قريش الكعبة)
 *Quraysh's rebuilding of the Kaʿbah and the setting of the Black Stone*
 
-Before the [[Mabʿath al-Nabī|mission]], [[Quraysh]] of [[Makkah al-Mukarramah|Makkah]] pulled down the Kaʿbah, which fire and flood had damaged, and built it anew.[^s2.169][^s2.170] [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ carried stones with them.[^bukh1582][^s2.170] When the clans came to the point of fighting over who should raise the Black Stone to its place, they accepted him as judge, and he set it there with his own hand.[^s2.171]
+Before the [[Mabʿath al-Nabī|mission]], [[Quraysh]] of [[Makkah al-Mukarramah|Makkah]] pulled down the Kaʿbah, which fire and flood had damaged, and built it anew.[^s2.169][^s2.170] [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ carried stones with them.[^bukh1582][^s2.170] When the clans came to the point of fighting over who should raise [[al-Ḥajar al-Aswad|the Black Stone]] to its place, they accepted him as judge, and he set it there with his own hand.[^s2.171]
 
 ## Causes
 

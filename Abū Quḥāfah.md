@@ -38,7 +38,7 @@ He was ʿUthmān b. ʿĀmir b. ʿAmr b. Kaʿb b. Saʿd b. Taym b. Murrah, of [[Q
 
 His son Abū Bakr was born to Umm al-Khayr Salmā bint Ṣakhr b. ʿĀmir, the daughter of Abū Quḥāfah's paternal uncle.[^i4.145] According to a report of Ibn Mandah from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, with Ibn Lahīʿah in its chain, Abū Quḥāfah had three children, whom he named ʿAtīq, Muʿtaq and ʿUtayq.[^i4.146]
 
-Among his daughters were Umm Farwah, whose mother was Hind bint Nufayl b. Bujayr and whom Abū Bakr married to al-Ashʿath b. Qays;[^i8.448] her full sister Quraybah, who married [[Qays b. Saʿd b. ʿUbādah]] ﵁ and bore him no children;[^i8.287] and Umm ʿĀmir, also a full sister of Umm Farwah, who married ʿĀmir b. Abī Waqqāṣ and bore him a daughter.[^i8.425]
+Among his daughters were Umm Farwah, whose mother was Hind bint Nufayl b. Bujayr and whom Abū Bakr married to [[al-Ashʿath b. Qays]];[^i8.448] her full sister Quraybah, who married [[Qays b. Saʿd b. ʿUbādah]] ﵁ and bore him no children;[^i8.287] and Umm ʿĀmir, also a full sister of Umm Farwah, who married ʿĀmir b. Abī Waqqāṣ and bore him a daughter.[^i8.425]
 
 ## In Makkah before the Conquest
 When Abū Bakr had been severely beaten for speaking out in the mosque, Abū Quḥāfah and [[Banū Taym]] kept speaking to him until he answered at the end of the day. His first question was about the Messenger of Allāh ﷺ, and they reviled and blamed him.[^s2.319] When Abū Bakr was freeing weak slaves, Abū Quḥāfah asked him why he did not instead free hardy men who would protect him and stand up for him. Abū Bakr answered that what he sought, he sought for Allāh.[^s2.362]

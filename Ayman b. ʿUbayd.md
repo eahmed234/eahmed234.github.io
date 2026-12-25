@@ -38,7 +38,7 @@ Ayman had charge of the Prophet's ﷺ vessel for purification.[^b8.256]
 
 According to one report, Ayman and some youths with him stripped and struck one another, and the Prophet ﷺ began saying: "They were neither ashamed before Allāh nor did they cover themselves from His Messenger." Umm Ayman asked him to seek forgiveness for them, but he refused.[^i1.317]
 
-It is said that the verse "So whoever hopes to meet his Lord, let him do righteous work and not associate anyone in the worship of his Lord" (Sūrat al-Kahf, 18:110) came down about him and his companions.[^b8.257]
+It is said that the verse "So whoever hopes to meet his Lord, let him do righteous work and not associate anyone in the worship of his Lord" ([[Sūrat al-Kahf]], 18:110) came down about him and his companions.[^b8.257]
 
 ## Ḥunayn and death
 The battle of Ḥunayn against [[Banū Hawāzin|Hawāzin]] was fought in Shawwāl 8 AH.[^s5.341] Ayman and his brother Usāmah are named among those who stood firm with the Messenger of Allāh ﷺ that day.[^s5.329][^b8.256][^b8.257] The majority, among them [[Ibn Isḥāq]], count Ayman among those killed in the battle,[^b8.257] while Ibn Saʿd has him martyred at [[Ghazwat Khaybar|Khaybar]].[^i8.359]

@@ -35,7 +35,7 @@ On reaching Tabūk the Prophet ﷺ set a stone as the qiblah of a mosque there a
 
 It was at Tabūk, sitting among the people, that he asked what [[Kaʿb b. Mālik]] ﵁, who had stayed behind, had done. A man of [[Banū Salimah]] spoke against him, Muʿādh b. Jabal defended him, and the Prophet ﷺ was silent.[^bukh4418] He warned the army of a strong wind that night, telling them not to stand up in it and to hobble their camels. A man who stood up was carried off by the wind to the two mountains of Ṭayyiʾ.[^musl1392]
 
-[[ʿAbdullāh Dhū al-Bijādayn]] ﵁ of Muzaynah died after the army had stayed some days at Tabūk. The Prophet ﷺ went down into his grave, [[Bilāl b. Rabāḥ|Bilāl]] ﵁ stood by it holding a flame, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ lowered the body to him, and he prayed, "O Allāh, I have come to the evening pleased with him, so be pleased with him."[^s5.459][^s5.460]
+[[ʿAbdullāh Dhū al-Bijādayn]] ﵁ of [[Muzaynah]] died after the army had stayed some days at Tabūk. The Prophet ﷺ went down into his grave, [[Bilāl b. Rabāḥ|Bilāl]] ﵁ stood by it holding a flame, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ lowered the body to him, and he prayed, "O Allāh, I have come to the evening pleased with him, so be pleased with him."[^s5.459][^s5.460]
 
 It is also reported that he prayed at Tabūk over Muʿāwiyah b. Muʿāwiyah al-Muzanī ﵁, who had died that day in Madīnah.[^s5.456] The report is strong on the sum of its routes in the judgement of [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], and al-Ṣāliḥī rejected the view that it is fabricated.[^s5.457]
 

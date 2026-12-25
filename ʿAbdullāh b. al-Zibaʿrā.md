@@ -41,7 +41,7 @@ When Quraysh resolved on war before [[Ghazwat Uḥud|Uḥud]], they sent him wit
 
 ## Flight to Najrān and acceptance of Islam
 
-When the Messenger of Allāh ﷺ conquered [[Makkah al-Mukarramah|Makkah]], Ibn al-Zibaʿrā and Hubayrah b. Abī Wahb fled to Najrān,[^i4.76] a city in al-Yaman.[^s5.295] Ḥassān aimed some verses at him, among them: "May you never be without a man, hatred of whom has lodged you in Najrān, in a meagre, mean life."[^i4.76][^s5.251]
+When the Messenger of Allāh ﷺ conquered [[Makkah al-Mukarramah|Makkah]], Ibn al-Zibaʿrā and Hubayrah b. Abī Wahb fled to [[Najrān]],[^i4.76] a city in al-Yaman.[^s5.295] Ḥassān aimed some verses at him, among them: "May you never be without a man, hatred of whom has lodged you in Najrān, in a meagre, mean life."[^i4.76][^s5.251]
 
 When the verse reached him, he set out to the Messenger of Allāh ﷺ, who was sitting among his Companions. On seeing him the Prophet ﷺ said that this was Ibn al-Zibaʿrā, with a face in which was the light of Islam. Ibn al-Zibaʿrā greeted him and testified that there is no god but Allāh and that Muḥammad is His servant and Messenger. He said that he had been his enemy, had rallied forces against him and had gone out against him on horse, camel and foot; he had then fled to Najrān meaning never to accept Islam, until Allāh willed good for him and made Islam dear to him. He recalled the error he had been in, worshipping a stone to which sacrifices were made. The Prophet ﷺ said: "Praise be to Allāh who guided you to Islam; Islam wipes out what was before it."[^s5.251]
 

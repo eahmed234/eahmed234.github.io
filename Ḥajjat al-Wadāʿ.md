@@ -46,7 +46,7 @@ In the morning he bathed, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ per
 
 A man asked what someone in *iḥrām* may wear. He answered: no shirts, turbans, trousers, hooded cloaks or leather boots, though a man who finds no sandals may wear boots cut below the ankles; and nothing touched by saffron or the dye *wars*.[^musl1177][^s8.452] [[Asmāʾ bint ʿUmays]] ﵂ gave birth there to Abū Bakr's son Muḥammad and sent to ask what she should do. "Bathe," he told her, "bind yourself with a cloth, and enter *iḥrām*."[^musl1218]
 
-He prayed in the mosque, mounted al-Qaṣwāʾ, and when she stood up with him he raised his voice with the *talbiyah*:[^musl1218][^bukh1552][^s8.458]
+He prayed in the mosque, mounted [[Dawābb al-Nabī|al-Qaṣwāʾ]], and when she stood up with him he raised his voice with the *talbiyah*:[^musl1218][^bukh1552][^s8.458]
 
 > «لبيك اللهم لبيك، لبيك لا شريك لك لبيك، إن الحمد والنعمة لك والملك، لا شريك لك»
 >
@@ -58,9 +58,9 @@ The people called out in the forms they were used to. He rejected none of it, an
 
 At [[al-Rawḥāʾ]] they came on a wounded wild ass. He had them leave it until its owner came, and then Abū Bakr shared it out among the company. At al-Athāyah he set a man to stand over a gazelle that lay in the shade with an arrow in it, until all had passed.[^s8.459]
 
-At al-ʿArj Abū Bakr's boy came in without the camel that carried the baggage of them both, for he had lost it in the night. Abū Bakr began to beat him with a whip. The Prophet ﷺ only smiled and said: "Look at this man in *iḥrām*, and what he is doing!" The family of Fuḍālah al-Aslamī heard of the loss and brought a bowl of *ḥays*. Then Ṣafwān b. al-Muʿaṭṭal ﵁, who rode at the rear, arrived with the camel. [[Saʿd b. ʿUbādah]] ﵁ and his son [[Qays b. Saʿd b. ʿUbādah|Qays]] brought a laden one of their own, and he sent them back with a blessing.[^s8.459][^s8.460]
+At al-ʿArj Abū Bakr's boy came in without the camel that carried the baggage of them both, for he had lost it in the night. Abū Bakr began to beat him with a whip. The Prophet ﷺ only smiled and said: "Look at this man in *iḥrām*, and what he is doing!" The family of Fuḍālah al-Aslamī heard of the loss and brought a bowl of *ḥays*. Then [[Ṣafwān b. al-Muʿaṭṭal]] ﵁, who rode at the rear, arrived with the camel. [[Saʿd b. ʿUbādah]] ﵁ and his son [[Qays b. Saʿd b. ʿUbādah|Qays]] brought a laden one of their own, and he sent them back with a blessing.[^s8.459][^s8.460]
 
-At [[Ghazwat al-Abwāʾ|al-Abwāʾ]] al-Ṣaʿb b. Jaththāmah ﵁ gave him a wild ass and he returned it, saying when he saw the man's face: "We only gave it back to you because we are in *iḥrām*."[^musl1193][^s8.460] In the valley of ʿUsfān he said that Hūd and Ṣāliḥ ﵊ had passed that way on two red camels, calling the *talbiyah*.[^s8.461]
+At [[Ghazwat al-Abwāʾ|al-Abwāʾ]] al-Ṣaʿb b. Jaththāmah ﵁ gave him a wild ass and he returned it, saying when he saw the man's face: "We only gave it back to you because we are in *iḥrām*."[^musl1193][^s8.460] In the valley of [[ʿUsfān]] he said that Hūd and Ṣāliḥ ﵊ had passed that way on two red camels, calling the *talbiyah*.[^s8.461]
 
 At Sarif ʿĀʾishah's period came, and he found her weeping. "This is something Allāh has decreed for the daughters of Adam," he said. "Do what the pilgrim does, but do not go round the House until you are clean." There too he told his Companions that anyone who had no offering with him and wished to make it an ʿumrah might do so.[^musl1211][^s8.461]
 
@@ -68,7 +68,7 @@ At Sarif ʿĀʾishah's period came, and he found her weeping. "This is something
 
 He spent the night at [[Dhū Ṭuwā]], prayed the dawn prayer there and bathed.[^bukh1553][^s8.461] He entered Makkah in the forenoon of Sunday, when four nights of Dhū al-Ḥijjah had passed, by the upper pass above al-Ḥajūn.[^bukh1545][^s8.461]
 
-In [[al-Masjid al-Ḥarām]] he went straight to the House. He touched the Black Stone, and his eyes ran with tears.[^s8.462] He went round on foot, three times at a quick pace with short steps (*raml*), one shoulder bare, and four times at a walk.[^musl1218][^s8.462][^s8.464] Between the two corners he was heard to say: "Our Lord, give us good in this world and good in the Hereafter, and guard us from the punishment of the Fire." He did not push his way to the Stone, and he told [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who was a strong man, not to jostle there and hurt the weak.[^s8.463]
+In [[al-Masjid al-Ḥarām]] he went straight to the House. He touched [[al-Ḥajar al-Aswad|the Black Stone]], and his eyes ran with tears.[^s8.462] He went round on foot, three times at a quick pace with short steps (*raml*), one shoulder bare, and four times at a walk.[^musl1218][^s8.462][^s8.464] Between the two corners he was heard to say: "Our Lord, give us good in this world and good in the Hereafter, and guard us from the punishment of the Fire." He did not push his way to the Stone, and he told [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who was a strong man, not to jostle there and hurt the weak.[^s8.463]
 
 He came next to the Station of Ibrāhīm and recited «واتخذوا من مقام إبراهيم مصلى», "Take the Station of Ibrāhīm as a place of prayer" (2:125). With the Station between him and the House he prayed two rakʿahs, reciting *Qul huwa llāhu aḥad* and *Qul yā ayyuhā l-kāfirūn*. He touched the Stone again and left by the gate towards [[al-Ṣafā]].[^musl1218]
 
@@ -188,7 +188,7 @@ The same day he rode down to Makkah for the *ṭawāf al-ifāḍah*.[^musl1218] 
 
 He went back to Minā and stayed all three days of Tashrīq, not hurrying away after two.[^s8.483] Each day he waited until the sun had passed its height and walked to the stoning.[^musl1299][^s8.481] At the first *jamrah* he threw seven pebbles, saying "Allāh is greatest" with each. Then he stood on level ground facing the qiblah, his hands raised in supplication, for about as long as it takes to recite [[Sūrat al-Baqarah]]. He did the same at the middle one. At Jamrat al-ʿAqabah he threw from the bottom of the valley and did not stop.[^bukh1751][^s8.481]
 
-Al-ʿAbbās asked leave to spend those nights in Makkah, since he had to provide the pilgrims with water, and it was given.[^bukh1745] The camel-herds were excused as well.[^s8.483] ʿAbdullāh b. Ḥudhāfah al-Sahmī ﵁, or, it is said, [[Kaʿb b. Mālik]] ﵁, was sent round to call out that these were "days of eating, drinking and the remembrance of Allāh".[^s8.478]
+Al-ʿAbbās asked leave to spend those nights in Makkah, since he had to provide the pilgrims with water, and it was given.[^bukh1745] The camel-herds were excused as well.[^s8.483] [[ʿAbdullāh b. Ḥudhāfah al-Sahmī]] ﵁, or, it is said, [[Kaʿb b. Mālik]] ﵁, was sent round to call out that these were "days of eating, drinking and the remembrance of Allāh".[^s8.478]
 
 In the middle of these days [[Sūrat al-Naṣr]] was sent down to him, and he knew that it was the farewell. He addressed the people again from al-Qaṣwāʾ at al-ʿAqabah.[^s8.482] He repeated much of what he had said before, asking after each point "Have I not conveyed?", and began:[^s8.482][^s8.483]
 
@@ -202,7 +202,7 @@ In the middle of these days [[Sūrat al-Naṣr]] was sent down to him, and he kn
 
 "Tomorrow," he told them at Minā, "we shall camp at the *khayf* of [[Banū Kinānah]], where they swore together upon unbelief." This was al-Muḥaṣṣab, which is al-Abṭaḥ, where Quraysh and Kinānah had made their pact against [[Banū Hāshim]].[^musl1314][^bukh3058][^s8.483] He left Minā on the Tuesday after Ẓuhr.[^s8.483] [[Abū Rāfiʿ]] ﵁, who had charge of his baggage, had pitched his tent there unbidden.[^musl1313] Camping there is no sunnah, said ʿĀʾishah; it only made leaving easier.[^musl1311]
 
-That night she said to him: "The people are going home with an ʿumrah and a ḥajj, and I with only a ḥajj?"[^bukh1561] He told her that her *ṭawāf* was enough for both, but she would not accept it.[^musl1211] "The Messenger of Allāh ﷺ was an easy man," Jābir said, "and when she wanted a thing he went along with her in it."[^musl1213] He sent her with her brother [[ʿAbd al-Raḥmān b. Abī Bakr|ʿAbd al-Raḥmān]] ﵁ to al-Tanʿīm to enter *iḥrām* for an ʿumrah. She rode behind him, a young girl so drowsy that her face kept knocking against the back of the saddle. When they came back in the depth of the night he gave the word to leave.[^musl1211]
+That night she said to him: "The people are going home with an ʿumrah and a ḥajj, and I with only a ḥajj?"[^bukh1561] He told her that her *ṭawāf* was enough for both, but she would not accept it.[^musl1211] "The Messenger of Allāh ﷺ was an easy man," Jābir said, "and when she wanted a thing he went along with her in it."[^musl1213] He sent her with her brother [[ʿAbd al-Raḥmān b. Abī Bakr|ʿAbd al-Raḥmān]] ﵁ to [[al-Tanʿīm]] to enter *iḥrām* for an ʿumrah. She rode behind him, a young girl so drowsy that her face kept knocking against the back of the saddle. When they came back in the depth of the night he gave the word to leave.[^musl1211]
 
 He ordered that no one should go until the last thing he did was at the House, but women in their period were excused.[^musl1327][^musl1328] [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ stood downcast at the door of her tent, for hers had come. "You will hold us back!" he said. But she had made the *ṭawāf* on the Day of Sacrifice, and he told her: "Then go."[^musl1211][^bukh1561]
 

@@ -29,7 +29,7 @@ primary_source: "*al-Iṣābah*, 8:322–324 (no. 11783); *Subul al-Hudā*, 11:2
 # Maymūnah bint al-Ḥārith (ميمونة بنت الحارث)
 *Mother of the Believers and maternal aunt of Ibn ʿAbbās*
 
-Maymūnah bint al-Ḥārith al-Hilāliyyah ﵂ was a wife of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ and one of the Mothers of the Believers.[^s11.207] He married her at the time of [[ʿUmrat al-Qaḍāʾ]],[^bukh4258] and [[Ibn Saʿd]] held that she was the last woman he married, in the sense of the last with whom he consummated a marriage.[^i8.323] She was the maternal aunt of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and of [[Khālid b. al-Walīd]] ﵄.[^bukh5391]
+Maymūnah bint al-Ḥārith al-Hilāliyyah ﵂ was a wife of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ and one of the [[Azwāj al-Nabī|Mothers of the Believers]].[^s11.207] He married her at the time of [[ʿUmrat al-Qaḍāʾ]],[^bukh4258] and [[Ibn Saʿd]] held that she was the last woman he married, in the sense of the last with whom he consummated a marriage.[^i8.323] She was the maternal aunt of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and of [[Khālid b. al-Walīd]] ﵄.[^bukh5391]
 
 ## Name and family
 
@@ -48,7 +48,7 @@ These are counted as sisters by both her father and her mother.[^s11.207] The tw
 
 Her sisters by her mother were [[Asmāʾ bint ʿUmays]] ﵂, who married Jaʿfar, then Abū Bakr, then ʿAlī; Salmah bint ʿUmays, who married Ḥamzah and then Shaddād; and Sulāfah bint ʿUmays, wife of ʿAbdullāh b. Kaʿb b. Munabbih al-Khathʿamī.[^s11.207] [[Zaynab bint Khuzaymah]] ﵂, another wife of the Prophet ﷺ, was also her sister by her mother.[^s11.217]
 
-Before the Prophet ﷺ she was married to Abū Ruhm b. ʿAbd al-ʿUzzā, of [[Banū ʿĀmir b. Luʾayy]]. Other reports name instead his son Sakhbarah, or Ḥuwayṭib b. ʿAbd al-ʿUzzā, or Farwah, his brother.[^i8.322] In Qatādah's report her earlier husband was Farwah b. ʿAbd al-ʿUzzā b. Asad b. Ghanm b. Dūdān.[^s11.207][^s11.208]
+Before the Prophet ﷺ she was married to Abū Ruhm b. ʿAbd al-ʿUzzā, of [[Banū ʿĀmir b. Luʾayy]]. Other reports name instead his son Sakhbarah, or [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]], or Farwah, his brother.[^i8.322] In Qatādah's report her earlier husband was Farwah b. ʿAbd al-ʿUzzā b. Asad b. Ghanm b. Dūdān.[^s11.207][^s11.208]
 
 ## Marriage to the Prophet ﷺ
 
@@ -62,7 +62,7 @@ On the third day in Makkah, Ḥuwayṭib b. ʿAbd al-ʿUzzā, who had not yet ac
 
 Ibn ʿAbbās reported that the Prophet ﷺ married Maymūnah while he was in iḥrām[^musl1410] and consummated the marriage when he was out of it.[^bukh4258] In other reports he was out of iḥrām (*ḥalāl*) when he married her. Maymūnah herself said so,[^musl1411] as did her nephew Yazīd b. al-Aṣamm[^musl1410][^musl1411] and Abū Rāfiʿ, who said that he had been the messenger between them; al-Tirmidhī graded Abū Rāfiʿ's report *ḥasan*.[^s11.209] Ṣafiyyah bint Shaybah affirmed on oath that both were out of iḥrām, and Ibn al-Musayyab, rejecting the other view, said that the Prophet ﷺ arrived in iḥrām and married her after leaving it.[^i8.323] One transmission of Yazīd's report is, in [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s judgement, *mursal*.[^i8.322] Most scholars give Maymūnah's statement precedence over that of Ibn ʿAbbās.[^b11.250]
 
-The disagreement over the ruling spread among the jurists.[^i8.322] Some reconciled the reports by saying that he contracted the marriage in iḥrām and consummated it after leaving iḥrām, at al-Tanʿīm.[^i8.322] It is also said that the contract was made before he entered iḥrām and that news of it spread afterwards, which caused the confusion.[^i8.323] Ibn Ḥajar holds that if the report dating the marriage to Shawwāl is established, then it is correct that he was *ḥalāl*, since he entered iḥrām only in Dhū al-Qaʿdah.[^i8.323]
+The disagreement over the ruling spread among the jurists.[^i8.322] Some reconciled the reports by saying that he contracted the marriage in iḥrām and consummated it after leaving iḥrām, at [[al-Tanʿīm]].[^i8.322] It is also said that the contract was made before he entered iḥrām and that news of it spread afterwards, which caused the confusion.[^i8.323] Ibn Ḥajar holds that if the report dating the marriage to Shawwāl is established, then it is correct that he was *ḥalāl*, since he entered iḥrām only in Dhū al-Qaʿdah.[^i8.323]
 
 ### The woman who gave herself
 

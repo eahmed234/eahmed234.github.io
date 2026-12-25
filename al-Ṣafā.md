@@ -65,7 +65,7 @@ On the day of the [[Fatḥ Makkah|Conquest of Makkah]] the Prophet ﷺ told the 
 When the people gathered in Makkah to pledge themselves to Islam, the Prophet ﷺ sat for them on al-Ṣafā, according to what reached Ibn Jarīr, with ʿUmar ﵁ below him, and took their pledge to hear and obey Allāh and His Messenger as far as they were able. When the men had pledged, the women did, [[Hind bint ʿUtbah]] among them. Al-Aswad b. Khalaf ﵁, however, related that on the day of the Conquest he saw the Prophet ﷺ taking the people's pledge sitting at Qarn Masfalah.[^s5.247]
 
 ## The Farewell Pilgrimage
-In [[Ḥajjat al-Wadāʿ]] the Prophet ﷺ touched the Black Stone and went out by the gate to al-Ṣafā. As he drew near it he recited the verse of the rites and said, "I begin with what Allāh began with." He climbed al-Ṣafā until he saw the House, faced the *qiblah*, declared the oneness and greatness of Allāh, and said:[^musl1218]
+In [[Ḥajjat al-Wadāʿ]] the Prophet ﷺ touched [[al-Ḥajar al-Aswad|the Black Stone]] and went out by the gate to al-Ṣafā. As he drew near it he recited the verse of the rites and said, "I begin with what Allāh began with." He climbed al-Ṣafā until he saw the House, faced the *qiblah*, declared the oneness and greatness of Allāh, and said:[^musl1218]
 
 > "There is no god but Allāh alone, with no partner; His is the dominion and His the praise, and He is able to do all things. There is no god but Allāh alone; He fulfilled His promise, gave victory to His servant and defeated the confederates alone."[^musl1218]
 

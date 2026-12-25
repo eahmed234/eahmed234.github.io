@@ -44,7 +44,7 @@ He was ʿUthmān b. Maẓʿūn b. Ḥabīb b. Wahb b. Ḥudhāfah b. Jumaḥ al-
 
 ## Islam
 
-He accepted Islam after thirteen men.[^i4.381] In one account [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought him, with [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], [[ʿAbd al-Raḥmān b. ʿAwf]], Abū Salamah b. ʿAbd al-Asad and [[al-Arqam b. Abī al-Arqam|al-Arqam]] ﵃, and they accepted Islam.[^b10.350] According to another report, he, Abū ʿUbaydah, [[ʿUbaydah b. al-Ḥārith]] ﵁, ʿAbd al-Raḥmān b. ʿAwf and Abū Salamah became Muslims in a single hour, before the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
+He accepted Islam after thirteen men.[^i4.381] In one account [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought him, with [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], [[ʿAbd al-Raḥmān b. ʿAwf]], [[Abū Salamah b. ʿAbd al-Asad]] and [[al-Arqam b. Abī al-Arqam|al-Arqam]] ﵃, and they accepted Islam.[^b10.350] According to another report, he, Abū ʿUbaydah, [[ʿUbaydah b. al-Ḥārith]] ﵁, ʿAbd al-Raḥmān b. ʿAwf and Abū Salamah became Muslims in a single hour, before the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
 
 ## Al-Ḥabashah and Makkah
 
@@ -58,7 +58,7 @@ He is also named among the emigrants of the second emigration to al-Ḥabashah.[
 
 ## Al-Madīnah
 
-The [[al-Anṣār|Anṣār]] drew lots for lodging the Muhājirūn, and ʿUthmān fell to the household of Umm al-ʿAlāʾ.[^bukh1243][^bukh2687] In the [[al-Muʾākhāh|brotherhood]] the Prophet ﷺ paired him with al-ʿAbbās b. ʿUbādah b. Naḍlah; Sunayd names Abū al-Haytham b. al-Tayyihān instead.[^s3.366]
+The [[al-Anṣār|Anṣār]] drew lots for lodging the Muhājirūn, and ʿUthmān fell to the household of Umm al-ʿAlāʾ.[^bukh1243][^bukh2687] In the [[al-Muʾākhāh|brotherhood]] the Prophet ﷺ paired him with al-ʿAbbās b. ʿUbādah b. Naḍlah; Sunayd names [[Abū al-Haytham b. al-Tayyihān]] instead.[^s3.366]
 
 According to a report of al-Ḥasan, ʿUthmān was a fastidious man. While the mosque was being built he would carry a brick holding it away from his garment and, having set it down, shake off any dust. [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ recited a verse contrasting one who toils at building mosques with one who turns aside from the dust, and [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ took it up without knowing whom it meant. When ʿAmmār passed ʿUthmān, the latter, who had a palm branch with him, said that he knew well whom ʿAmmār was alluding to, and told him to stop or he would strike him in the face with it. The Prophet ﷺ heard and was angered on ʿAmmār's behalf.[^s3.336]
 

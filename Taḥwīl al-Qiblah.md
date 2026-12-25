@@ -39,7 +39,7 @@ The exchange of places is explained as follows. Whoever faces the Kaʿbah in Mad
 
 ## The news in the other mosques
 
-[[ʿAbbād b. Bishr]] ﵁, who had prayed with the Prophet ﷺ, went out and passed by a people of the [[al-Anṣār|Anṣār]] at Banū Ḥārithah while they were bowing in the ʿAṣr prayer. He said: "I bear witness by Allāh that I prayed with the Messenger of Allāh ﷺ toward the House." And they turned around.[^s3.370][^bukh399][^bukh4486] Rāfiʿ b. Khadīj ﵁ said that a comer came to them as they were praying among [[Banū ʿAbd al-Ashhal]] and said that the Messenger of Allāh ﷺ had been commanded to face the Kaʿbah; their imām turned them to the Kaʿbah and they turned with him.[^s3.371]
+[[ʿAbbād b. Bishr]] ﵁, who had prayed with the Prophet ﷺ, went out and passed by a people of the [[al-Anṣār|Anṣār]] at [[Banū Ḥārithah]] while they were bowing in the ʿAṣr prayer. He said: "I bear witness by Allāh that I prayed with the Messenger of Allāh ﷺ toward the House." And they turned around.[^s3.370][^bukh399][^bukh4486] Rāfiʿ b. Khadīj ﵁ said that a comer came to them as they were praying among [[Banū ʿAbd al-Ashhal]] and said that the Messenger of Allāh ﷺ had been commanded to face the Kaʿbah; their imām turned them to the Kaʿbah and they turned with him.[^s3.371]
 
 At [[Qubāʾ]], while the people were in the Ṣubḥ prayer, a comer came to them and said that Qurʾān had been revealed to the Messenger of Allāh ﷺ and that he had been commanded to face the Kaʿbah, so they should face it; their faces were toward Syria, and they turned around to the Kaʿbah.[^s3.371] Ibn Ṭāhir al-Maqdisī says that this comer too was ʿAbbād b. Bishr.[^s3.371]
 

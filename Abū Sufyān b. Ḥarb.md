@@ -40,7 +40,7 @@ primary_source: "*al-Iṣābah*, no. 4066 (3:332–335)"
 # Abū Sufyān b. Ḥarb (أبو سفيان صخر بن حرب)
 *Leader of Quraysh against the Muslims, who accepted Islam at the Conquest of Makkah*
 
-Abū Sufyān Ṣakhr b. Ḥarb al-Umawī al-Qurashī ﵁ was at the head of the polytheists on the days of [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Aḥzāb]]. He accepted Islam in the year of the [[Fatḥ Makkah|Conquest of Makkah]], was present at [[Ghazwat Ḥunayn|Ḥunayn]] and [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], and was one of those whose hearts were being reconciled (*al-muʾallafah*).[^i3.333] The Prophet ﷺ had married his daughter [[Umm Ḥabībah]] ﵂ before he became a Muslim.[^i3.333]
+Abū Sufyān Ṣakhr b. Ḥarb al-Umawī al-Qurashī ﵁ was at the head of the polytheists on the days of [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Aḥzāb]]. He accepted Islam in the year of the [[Fatḥ Makkah|Conquest of Makkah]], was present at [[Ghazwat Ḥunayn|Ḥunayn]] and [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], and was one of [[al-Muʾallafah Qulūbuhum|those whose hearts were being reconciled]] (*al-muʾallafah*).[^i3.333] The Prophet ﷺ had married his daughter [[Umm Ḥabībah]] ﵂ before he became a Muslim.[^i3.333]
 
 ## Lineage and family
 
@@ -134,7 +134,7 @@ He died in the caliphate of ʿUthmān; the year and his age are disputed.[^i3.33
 
 ## Disputed points
 
-**Appointment over Najrān.** It is said that the Prophet ﷺ appointed him over Najrān, but [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is not established. Al-Wāqidī reports that his companions deny it and say that Abū Sufyān was in Makkah when the Prophet ﷺ died.[^i3.333]
+**Appointment over Najrān.** It is said that the Prophet ﷺ appointed him over [[Najrān]], but [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is not established. Al-Wāqidī reports that his companions deny it and say that Abū Sufyān was in Makkah when the Prophet ﷺ died.[^i3.333]
 
 **His marriage offer.** The report of his offering Umm Ḥabībah is well known as difficult, since he accepted Islam only at the Conquest, in 8 AH, while the Prophet ﷺ had married her long before.[^musl2501b]
 

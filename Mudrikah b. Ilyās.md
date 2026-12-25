@@ -42,7 +42,7 @@ In the account of Abū Muḥammad ʿAbdullāh al-Baṭalyawsī, ʿĀmir came upo
 
 Mudrikah's son Khuzaymah had as his mother Salmā bint Aslam b. al-Ḥāf b. Quḍāʿah, or, it is said, Salmā bint Asad b. Rabīʿah.[^s1.287] The tribe of al-Qārah, proverbial for its archery, belonged to Banū al-Hūn b. Khuzaymah b. Mudrikah.[^s2.412]
 
-Liḥyān, after whom Banū Liḥyān are named, was a son of [[Banū Hudhayl|Hudhayl]] b. Mudrikah.[^s5.31] The genealogist al-Hamdhānī held that Banū Liḥyān were originally a remnant of Jurhum who entered Hudhayl and were attributed to them.[^s6.50]
+Liḥyān, after whom [[Banū Liḥyān]] are named, was a son of [[Banū Hudhayl|Hudhayl]] b. Mudrikah.[^s5.31] The genealogist al-Hamdhānī held that Banū Liḥyān were originally a remnant of Jurhum who entered Hudhayl and were attributed to them.[^s6.50]
 
 ## References
 

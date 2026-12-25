@@ -29,7 +29,7 @@ A company of the jinn heard [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh
 
 ## The hearing at Nakhlah
 
-The Prophet ﷺ set out with a group of his Companions for the market of ʿUkāẓ. By then the devils had been barred from the news of heaven, and meteors had been sent upon them. They returned to their people and told them of it, and were answered that nothing could have barred them but something that had happened. They were to travel the east and the west of the earth and find out what it was.[^bukh773]
+The Prophet ﷺ set out with a group of his Companions for the market of [[ʿUkāẓ]]. By then the devils had been barred from the news of heaven, and meteors had been sent upon them. They returned to their people and told them of it, and were answered that nothing could have barred them but something that had happened. They were to travel the east and the west of the earth and find out what it was.[^bukh773]
 
 Those who headed towards Tihāmah came upon the Prophet ﷺ at Nakhlah while he was leading the dawn prayer. When they heard the Qurʾān they listened to it and said, "This, by Allāh, is what has barred you from the news of heaven." Returning to their people, they said that they had heard a wondrous Qurʾān guiding to the right way, that they had believed in it, and that they would never associate anyone with their Lord. Allāh then revealed to His Prophet ﷺ "Say: It has been revealed to me" (al-Jinn 1); what was revealed to him was only the speech of the jinn.[^bukh773] A tree informed the Prophet ﷺ of the jinn on the night they listened;[^bukh3859] in one wording it was an acacia (*samurah*).[^s2.444]
 

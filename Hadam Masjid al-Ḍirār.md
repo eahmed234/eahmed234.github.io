@@ -30,7 +30,7 @@ Masjid al-Ḍirār ("the mosque of harm") was a mosque built by [[al-Munāfiqūn
 
 ## Background
 
-The site of the mosque of Qubāʾ had belonged to a woman called Liyyah, who used to tether her donkey there. Saʿd b. Khaythamah built a mosque on it, and the people of Masjid al-Ḍirār refused to pray where Liyyah's donkey had been tied, saying that they would build a mosque of their own.[^s5.471] In another account, the Banū ʿAmr b. ʿAwf built a mosque and asked the Prophet ﷺ to come and pray in it, and some of the Banū Ghanm b. ʿAwf then said that they too would build one.[^s5.470]
+The site of the mosque of Qubāʾ had belonged to a woman called Liyyah, who used to tether her donkey there. [[Saʿd b. Khaythamah]] built a mosque on it, and the people of Masjid al-Ḍirār refused to pray where Liyyah's donkey had been tied, saying that they would build a mosque of their own.[^s5.471] In another account, the [[Banū ʿAmr b. ʿAwf]] built a mosque and asked the Prophet ﷺ to come and pray in it, and some of the Banū Ghanm b. ʿAwf then said that they too would build one.[^s5.470]
 
 Abū ʿĀmir ʿAbd ʿAmr b. Ṣayfī, of [[al-Aws]], had been called al-Rāhib ("the monk") before Islam, and the Prophet ﷺ named him al-Fāsiq ("the transgressor"). He had gone to [[Makkah al-Mukarramah|Makkah]] and fought against the Muslims at [[Ghazwat Uḥud|Uḥud]].[^s4.191] Before he went to al-Shām he told the builders to put what strength and weapons they could into their mosque, for he was going to Caesar, the king of the Romans, to bring an army that would drive out Muḥammad ﷺ and his companions. They kept watching for his arrival.[^s5.470] They also expected that he would come and lead them in prayer there. He later became a Christian in al-Shām and died there.[^s12.72]
 
