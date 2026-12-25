@@ -20,130 +20,215 @@ adversaries: "[[Banū al-Naḍīr]]"
 outcome: "Banū al-Naḍīr left Madīnah with what their camels could carry, except arms; most settled at Khaybar and a group went to al-Shām. The Prophet ﷺ took their wealth and arms."
 booty: "Fifty coats of mail, fifty helmets and three hundred and forty swords"
 quranic_reference: "[[Sūrat al-Ḥashr]] (most of it)"
-primary_source: "*Subul al-Hudā*, 4:317–336"
+primary_source: "*Subul al-Hudā*, 4:317–336; *Ṣaḥīḥ al-Bukhārī*, nos. 2326, 2904, 3094, 4028–4034, 4882–4885; *Ṣaḥīḥ Muslim*, nos. 1746, 1757, 1766, 3031"
 ---
 
 # Ghazwat Banī al-Naḍīr (غزوة بني النضير)
-*The expedition against the Jewish clan of Banū al-Naḍīr, their expulsion from Madīnah, and the revelation of Sūrat al-Ḥashr*[^s4.317][^s4.324][^s4.327]
 
-The expedition against [[Banū al-Naḍīr]] ended with the departure of the clan from [[al-Madīnah al-Munawwarah|Madīnah]]. The Messenger of Allāh ﷺ besieged their fortresses, ordered their palms cut, and accepted their surrender on the terms that they leave with what their camels could carry, except arms.[^s4.323][^s4.324] He took their property and arms and divided it among the [[al-Muhājirūn|Muhājirūn]].[^s4.324][^s4.325] Most of [[Sūrat al-Ḥashr]] was revealed concerning them.[^s4.327]
+*The siege of the Jewish clan of Banū al-Naḍīr, their departure from Madīnah, and the revelation of Sūrat al-Ḥashr*[^s4.322][^s4.324][^s4.327]
 
-## Cause
+**Ghazwat Banī al-Naḍīr** was the expedition of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ against [[Banū al-Naḍīr]], a Jewish clan of [[al-Madīnah al-Munawwarah|Madīnah]] who had a covenant with him and plotted to kill him.[^bukh4027][^s4.318] He had gone to ask their help with the blood-money of two men, and as he sat against one of their houses they made ready to drop a rock on him. Warned from heaven, he left,[^s4.318] and gave them ten days to be gone from his land.[^s4.320] [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] promised them two thousand men if they stayed,[^s4.320] but no help came.[^s4.322] The Prophet ﷺ besieged them and burned and cut down their palms,[^bukh4031] and they surrendered on the terms that they leave with what their camels could carry, except their arms.[^s4.323] Most of them went to [[Khaybar]].[^s4.324] Their property, taken without a charge of horses or camels, was his alone,[^bukh2904] and he divided it among the [[al-Muhājirūn|Muhājirūn]].[^s4.325] [[Sūrat al-Ḥashr]] was revealed about them.[^bukh4882] [[Ibn Isḥāq]] places the expedition after [[Ghazwat Uḥud|Uḥud]],[^bukh4027] in the year 4.[^s4.181]
 
-The cause is disputed. One account, reported from a man of the Companions through ʿAbd al-Raḥmān b. Kaʿb b. Mālik, begins before [[Ghazwat Badr al-Kubrā|Badr]], when the unbelievers of [[Quraysh]] wrote to ʿAbdullāh b. Ubayy and those of the [[al-Aws|Aws]] and [[al-Khazraj|Khazraj]] who worshipped idols, swearing that they would fight him, or that the Aws and Khazraj must expel him, or else they would call the Arabs against them and march on them all together. When this reached Ibn Ubayy and his people they gathered to fight the Messenger of Allāh ﷺ; he met them with a group of his Companions and told them they were intending to fight their own sons and brothers, and they dispersed.[^s4.317][^s4.317n1]
+## The blood-money
 
-After Badr, Quraysh wrote to the Jews that they were the people of arms and fortresses and must fight "our companion". When the letter reached them, Banū al-Naḍīr gathered in treachery and sent word that he should come out with thirty of his Companions and meet thirty of their rabbis at a place midway, to hear him and believe if the rabbis did. He went out the next day with thirty men and thirty rabbis came out; in the open ground some of the Jews said that thirty Companions, each wishing to die before him, made it impossible to get at him, and they asked him to come with three Companions and meet three of their scholars. He went out with three, and the three Jews concealed daggers, intending to kill him by surprise. A woman of Banū al-Naḍīr who wished him well sent word to her brother, a Muslim of the [[al-Anṣār|Anṣār]], who caught up with the Messenger of Allāh ﷺ and told him privately before he reached them, and he returned to Madīnah.[^s4.317][^s4.317n1]
+On his way back from [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], where the Companions had been killed, [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ met two men of Banū ʿĀmir b. Ṣaʿṣaʿah and killed them as they slept. He did not know that the Prophet ﷺ had given them his protection.[^s4.318][^s6.63] "Evil is what you did," the Prophet ﷺ told him. "They had security from us."[^s4.318] He said that he would pay the blood-money of both.[^s6.63]
 
-The other account, given by Ibn Isḥāq, Ibn ʿUmar, Ibn Saʿd, Ibn ʿĀʾidh and most of the people of the *maghāzī*, begins with ʿAmr b. Umayyah al-Ḍamrī ﵁. Coming from [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], he met at Qanāh two men of Banū ʿĀmir b. Ṣaʿṣaʿah with whom the Prophet ﷺ had made a truce; he asked their lineage, took the midday rest with them, and when they slept he leapt on them and killed them. He told the Prophet ﷺ, who said: "Evil is what you did — they had from us security." ʿAmr replied that he had not known, had thought them still polytheists, and that their people had treated the Muslims treacherously. The Prophet ﷺ ordered the men's spoils set aside to be sent with their blood-money. Banū al-Naḍīr and Banū ʿĀmir had a contract and alliance (*ḥilf*), so on a Saturday he went, prayed in Masjid [[Qubāʾ]] with a group of the Muhājirūn and Anṣār, and came to Banū al-Naḍīr with fewer than ten Companions, to ask their help with the blood-money of the two Kilābīs.[^s4.318]
+Banū al-Naḍīr had a pact and an alliance (*ḥilf*) with Banū ʿĀmir. On a Saturday the Prophet ﷺ prayed in the mosque of [[Qubāʾ]] and came to them in their gathering place to ask for their help with the payment. Fewer than ten of his Companions were with him: [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]], [[ʿUthmān b. ʿAffān|ʿUthmān]], [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[al-Zubayr b. al-ʿAwwām|al-Zubayr]], [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]], [[Saʿd b. Muʿādh]], [[Usayd b. Ḥuḍayr]] and [[Saʿd b. ʿUbādah]] ﵃.[^s4.318]
 
 ## The plot at the wall
 
-Banū al-Naḍīr said they would do as he wished and asked him to sit and eat while they consulted; he was leaning against one of their houses. Withdrawing privately, Ḥuyayy b. Akhṭab said that Muḥammad had come with a few Companions, not ten — [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, ʿAlī, al-Zubayr, [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁, Saʿd b. Muʿādh, Usayd b. Ḥuḍayr and Saʿd b. ʿUbādah — and urged them to throw stones on him from above the house and kill him, since they would never find him more alone. ʿAmr b. Jaḥḥāsh al-Naḍrī said he would go up on the house and throw a rock on him. Sallām b. Mishkam told them to obey him this once: the Prophet ﷺ would be informed, and it would break the covenant between them. ʿAmr b. Jaḥḥāsh prepared the rock; as he appeared above with it, news came to the Messenger of Allāh ﷺ from heaven of what they intended. He rose quickly as though for some need and headed toward Madīnah, while his Companions sat talking, thinking he had gone to relieve himself.[^s4.318]
+"We will do as you wish, Abū al-Qāsim," they said. "Sit until you have been fed," and they would consult together. He sat leaning against one of their houses, and they drew apart and whispered. [[Ḥuyayy b. Akhṭab]] told them to throw stones on him from the top of the house and kill him. "You will never find him more alone than he is now," he said, and with him dead his companions would scatter. ʿAmr b. Jaḥḥāsh offered to go up and drop a rock. "Obey me this once," said Sallām b. Mishkam, "and oppose me for the rest of time. By Allāh, if you do it he will be told that we have betrayed him, and this breaks the covenant between us and him." ʿAmr made the rock ready.[^s4.318]
 
-According to ʿIkrimah, a Jew arrived from Madīnah while the Jews were in this state, asked what they wanted, and was told they wanted to kill Muḥammad and seize his Companions; he said he had left Muḥammad inside Madīnah, and they were dismayed.[^s4.318] The Companions grew impatient at his absence and, concluding that he had gone off on some matter, got up to look for him. Ḥuyayy said that Abū al-Qāsim had been hasty, and the Jews regretted what they had done.[^s4.318][^s4.319]
+As he appeared above with it, news of what they intended came to the Prophet ﷺ from heaven.[^s4.318] It was [[Jibrīl]] who warned him.[^i6.502] He got up quickly, as if he had some need, and went towards Madīnah, while his Companions sat talking and thought that he had gone to relieve himself. A Jew who came from Madīnah found the others still at their plan. "By Allāh," he told them, "I left Muḥammad inside Madīnah," and they were dismayed.[^s4.318] When the Companions had waited long, they got up to look for him. "Abū al-Qāsim was in a hurry," said Ḥuyayy. "We wanted to do what he needed and entertain him."[^s4.319]
 
-Kinānah b. Ṣuwayrāʾ then asked them whether they knew why Muḥammad had risen; they said they did not, and he said that Muḥammad had been told what they intended of treachery. He swore by the Torah that Muḥammad was the Messenger of Allāh and the last of the prophets, and that their books said [[Mawlid al-Nabī|his birth]] was in [[Makkah al-Mukarramah|Makkah]], the abode of his [[al-Hijrah ilā al-Madīnah|hijrah]] Yathrib, and his description exactly as in them. He urged two things on them: to become Muslims, securing their wealth and children and remaining in their homes; failing that, to say yes when he sent to them to leave his land, since he would not take their blood or wealth and they might sell or keep it. To the first they answered that they would not leave the Torah and the covenant of Mūsā; to the second, that they would say yes. Sallām b. Mishkam told Ḥuyayy to agree to leave, and Ḥuyayy said he would leave.[^s4.319]
+Kinānah b. Ṣuwayrāʾ told his people that Muḥammad had been informed of their treachery. "By Allāh, he is the Messenger of Allāh," he said, "and he is the last of the prophets. You were hoping that he would be of the sons of Hārūn, and Allāh has put him where He willed." Their own books gave [[Mawlid al-Nabī|his birth]] in [[Makkah al-Mukarramah|Makkah]] and his [[al-Hijrah ilā al-Madīnah|hijrah]] to Yathrib, and his description did not differ from them by a letter. He urged them to become Muslims and keep their homes, their property and their children. "We will not leave the Torah and the covenant of Mūsā," they said. Then let them at least say yes, he told them, when he sent to them to leave his land, for he would not hold their blood or their property lawful. To this they agreed, and Ḥuyayy said that he would go.[^s4.319]
 
-His Companions met a man coming out of Madīnah who had met the Prophet ﷺ at the bridge going in; they found he had sent for Muḥammad b. Maslamah. Abū Bakr said: "You got up and we did not notice." The Messenger of Allāh ﷺ replied: "The Jews intended treachery against me; Allāh informed me, so I got up." Concerning this, it is reported, Allāh revealed His words in [[Sūrat al-Māʾidah]] (5:11), "O you who believe, remember the favour of Allāh upon you when a people intended to stretch out their hands against you."[^s4.319]
+The Companions found that the Prophet ﷺ had already sent for [[Muḥammad b. Maslamah]] ﵁. "Messenger of Allāh," said Abū Bakr, "you got up and we did not notice."[^s4.319] He answered:
+
+> «همت يهود بالغدر بي، فأخبرني الله تعالى فقمت»
+> *"The Jews intended treachery against me. Allāh Most High told me of it, and I got up."*[^s4.319]
+
+Concerning this, it is reported, Allāh revealed: "O you who believe, remember Allāh's favour to you, when a people intended to stretch out their hands against you and He held back their hands from you" ([[Sūrat al-Māʾidah]] 5:11).[^s4.319]
 
 ## Muḥammad b. Maslamah's message
 
-The Prophet ﷺ told [[Muḥammad b. Maslamah]] to go to the Jews of Banū al-Naḍīr and tell them that the Messenger of Allāh ﷺ had sent him to say: leave my land. Before delivering it he adjured them by the Torah to confirm that he had come to them before Muḥammad was sent and that, when they offered to feed him or make him a Jew, he had said to feed him and never to make him a Jew; they had said that nothing kept him from their religion except that it was the Jews' religion, and described to him the one who would come, "the one who laughs often and fights", with redness in his eyes, coming from Yemen, riding the camel, wearing the *shamlah*, content with a crust and his sword on his shoulder. They answered that they had said it, but that it was not he.[^s4.319][^s4.320]
+The Prophet ﷺ sent Muḥammad b. Maslamah to tell them to leave his land. Before he gave them the message he adjured them by the Torah to confirm something they had once said to him. He had come to them before the Prophet ﷺ was sent, and they had offered to feed him or to make him a Jew. He had taken the meal and refused the religion. They had said then that he seemed to want the *ḥanīfiyyah*, and had described the man who would bring it: one who laughs much and fights much, with redness in his eyes, coming from the direction of Yemen. He would ride the camel, wear the *shamlah* and be content with a crust, his sword on his shoulder. "Yes, we said that," they answered, "but he is not the one."[^s4.319][^s4.320]
 
-He then delivered the message: they had broken the covenant the Prophet ﷺ made with them by what they intended of treachery against him. He told them what they had planned, including ʿAmr b. Jaḥḥāsh's appearing on the house to throw the rock, and they fell silent. He said: "Leave my land; I have given you ten days' respite; whoever is seen after that, his neck will be struck." They said they had not thought a man of the Aws would bring this; he said: "Hearts have changed." They stayed several days preparing, sent for their animals at Dhū al-Judur and hired camels from men of Ashjaʿ.[^s4.320]
+Then he told them that they had broken the covenant, and told them of the plot and of ʿAmr b. Jaḥḥāsh on the roof. They did not say a word.[^s4.320] He gave them the Prophet's ﷺ order:
+
+> «اخرجوا من بلدي وقد أجلتكم عشرا، فمن رئي بعد ذلك ضربت عنقه»
+> *"Leave my land. I have given you ten days, and whoever is seen after that, his neck will be struck."*[^s4.320]
+
+"We did not think that a man of the [[al-Aws|Aws]] would bring this," they said. "Hearts have changed," he answered. For some days they made ready to go. They sent for their animals at Dhū al-Jadr and hired camels from men of Ashjaʿ.[^s4.320]
 
 ## Ibn Ubayy's promise
 
-While they were preparing, two messengers of [[ʿAbdullāh b. Ubayy b. Salūl]], Suwayd and Dāʿis, came to them: they were not to leave their homes and wealth but to stay in their fortresses, for he had two thousand of his people and other Arabs who would enter with them and die to the last man before they were reached; Qurayẓah and their allies of [[Ghaṭafān]] would support them. Ibn Ubayy asked Kaʿb b. Asad of Qurayẓah to support them, and Kaʿb said that not one man of them would break the covenant.[^s4.320] Ḥuyayy, lured by Ibn Ubayy's word, decided to tell the Prophet ﷺ that they would not leave their land and wealth. Sallām b. Mishkam rebuked him: Ibn Ubayy only wanted to push him into destruction and then sit in his house, as he had done with his allies of [[Banū Qaynuqāʿ]], who fought, shut themselves in their fortresses and surrendered to Muḥammad's judgement. Ḥuyayy refused anything but fighting him.[^s4.320][^s4.321]
+Two messengers, Suwayd and Dāʿis, came to them from Ibn Ubayy. "Do not leave your homes and your property," was his message. "Stay in your forts. I have two thousand of my people and of other Arabs, who will enter your fort with you and die to the last man before anyone reaches you." [[Banū Qurayẓah|Qurayẓah]] would help them, he said, and so would their allies of [[Ghaṭafān]]. But when he sent to Kaʿb b. Asad of Qurayẓah, he was told that not one man of them would break the covenant.[^s4.320]
 
-Ḥuyayy sent his brother Judayy b. Akhṭab to tell the Messenger of Allāh ﷺ: "We shall not leave our homes and wealth; do what you will do," and to go on to Ibn Ubayy and bid him hasten the help he had promised. When Judayy told the Prophet ﷺ, sitting among his Companions, he raised the takbīr aloud, the Muslims made takbīr with him, and he said: "The Jews have made war." Judayy found Ibn Ubayy sitting in his house with some allies, and Ibn Ubayy's son ʿAbdullāh entered in his mail with his sword; seeing Ibn Ubayy in a corner of the house and his son armed, Judayy despaired of help and returned to Ḥuyayy and told him he had seen no good with Ibn Ubayy. Then came the words: "I shall send to my allies of Ghaṭafān, and they will enter with you."[^s4.321][^s4.322]
+Ḥuyayy put his hope in the promise. Sallām said to him: "By Allāh, you know, and we know with you, that he is the Messenger of Allāh and that we have his description. We did not follow him, and we envied him, because prophethood had left the sons of Hārūn." He wanted them to take the safety they had been offered, and to come back for their dates at harvest.[^s4.320] If Muḥammad besieged them for a single day, he said, he would not accept these terms from them again. Ibn Ubayy had made the same promise to his allies of [[Banū Qaynuqāʿ]], and had sat in his house while they were besieged. "My soul refuses anything but enmity to Muḥammad and war with him," said Ḥuyayy. "Then, by Allāh," said Sallām, "it is our exile from our land."[^s4.321]
+
+Sāmūk b. Abī al-Ḥuqayq, whom they thought weak in his mind, told Ḥuyayy that he was a man of ill omen and would destroy Banū al-Naḍīr. "Even this madman!" said Ḥuyayy in anger. Sāmūk's brothers beat him, and promised Ḥuyayy that they would not oppose him.[^s4.321]
+
+Ḥuyayy sent his brother Judayy to the Prophet ﷺ to say: "We will not leave our homes and our property. Do what you will." The Prophet ﷺ was sitting among his Companions. He raised the *takbīr* aloud, the Muslims took it up, and he said, "The Jews have made war." Judayy went on to Ibn Ubayy to hurry the help he had promised, and found him sitting at home with some of his allies, while the Prophet's ﷺ crier was calling the people to march. Ibn Ubayy's son [[ʿAbdullāh b. ʿAbdillāh b. Ubayy|ʿAbdullāh]] ﵁ came in, put on his mail, took his sword and ran out. "When I saw Ibn Ubayy sitting at the side of the house, and his son in arms," Judayy said, "I despaired of him and of his help."[^s4.321][^s4.322]
 
 ## The siege
 
-The Prophet ﷺ marched with his Companions to Banū al-Naḍīr, leaving [[ʿAbdullāh b. Umm Maktūm]] ﵁ as deputy over Madīnah. A dome of *gharb* wood covered with haircloth, which Saʿd b. ʿUbādah ﵁ had sent, was carried with him. He prayed ʿAṣr in the open space of Banū al-Naḍīr; when they saw him and his Companions they stood on the walls of their fortresses with arrows and stones. [[Banū Qurayẓah]] withdrew from them and did not help them with arms or men.[^s4.322]
+The Prophet ﷺ left [[ʿAbdullāh b. Umm Maktūm]] ﵁ in charge of Madīnah and marched. He prayed ʿAṣr in the open ground of Banū al-Naḍīr. They stood on the walls of their forts, and all that day they shot arrows and threw stones. Qurayẓah held aloof, and helped them with neither arms nor men.[^s4.322]
 
-After ʿIshāʾ the Prophet ﷺ returned to his house with ten Companions, in mail, on a horse, and put [[ʿAlī b. Abī Ṭālib]] over the army; it is said that it was Abū Bakr. The Muslims spent the night besieging them and making takbīr until morning, when Bilāl called the adhān. The Prophet ﷺ led the people in prayer in the open space of Banū Khaṭmah and had the dome pitched at the place of the small mosque there. A left-handed archer of the Jews called ʿAzzūk shot arrows that reached the dome, and he had it moved to Masjid al-Faḍīkh, farther from the arrows. By evening Ibn Ubayy and his allies had not come near, and Banū al-Naḍīr despaired of his help; Sallām b. Mishkam and Kinānah b. Ṣuwayrāʾ kept asking Ḥuyayy where Ibn Ubayy's help was, and he said it was a *malḥamah* (slaughter) written against them.[^s4.322]
+After ʿIshāʾ he returned to his house in mail and on horseback, with ten of his Companions, and left ʿAlī in command of the army, or, it is said, Abū Bakr. The Muslims kept up the siege through the night with *takbīr*, until [[Bilāl b. Rabāḥ|Bilāl]] ﵁ called the adhān at dawn. The Prophet ﷺ led the prayer in the open ground of Banū Khaṭmah. There Bilāl pitched for him a tent of *gharab* wood and haircloth which Saʿd b. ʿUbādah had sent. A left-handed archer of the Jews named ʿAzzūk could reach it with his arrows, and it was moved away to Masjid al-Faḍīkh.[^s4.322]
 
-As the siege continued, ʿAlī ﵁ was missing one night near ʿIshāʾ. The Prophet ﷺ told the people to leave him, for he was on some business of theirs. After a little he came with the head of ʿAzzūk, having lain in ambush for him when he went out seeking an unguarded moment against the Muslims; he had charged and killed him, and those with ʿAzzūk fled. The Messenger of Allāh ﷺ sent [[Abū Dujānah]] and [[Sahl b. Ḥunayf]] ﵄ with ten Companions, who overtook the Jews who had fled from ʿAlī and killed them, and their heads were thrown into one of the wells. Saʿd b. ʿUbādah ﵁ carried dates to the Muslims.[^s4.322][^s4.323]
+Evening came, and neither Ibn Ubayy nor any of his allies had come near them. "Where is the help of Ibn Ubayy that you claimed?" Sallām and Kinānah kept asking. "What can I do?" said Ḥuyayy. "It is a slaughter (*malḥamah*) that was written against us."[^s4.322]
 
-### The palms
+One night, close to ʿIshāʾ, ʿAlī was missing. "Leave him," the Prophet ﷺ said. "He is on some business of yours." Before long he came with the head of ʿAzzūk, whom he had ambushed as he came out to catch the Muslims off guard. The Prophet ﷺ sent [[Abū Dujānah]] and [[Sahl b. Ḥunayf]] ﵄ with him in a party of ten, and they overtook the men who had fled from ʿAlī and killed them. Saʿd b. ʿUbādah used to bring dates to the Muslims.[^s4.322][^s4.323]
 
-[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ reported that the Messenger of Allāh ﷺ burned the palms of Banū al-Naḍīr and cut them — it is al-Buwayrah — and that Allāh revealed: "What you cut of *līnah* or left standing on its roots, it was by Allāh's leave."[^bukh4031][^musl1746][^bukh3021] He appointed [[Abū Laylā al-Māzinī]] ﵁ and [[ʿAbdullāh b. Salām]] ﵁ over the cutting. Abū Laylā cut the *ʿajwah*, saying it was more burning for them, and ʿAbdullāh b. Salām cut the *lūn*, saying he knew that Allāh would give the Prophet ﷺ their wealth as booty. The *ʿajwah* was the best of their palms; when it was cut the women tore their garment-fronts, struck their cheeks and cried for woe. Sallām b. Mishkam asked Ḥuyayy whether a cluster-palm that does not bear for thirty years should be cut. Ḥuyayy sent to the Prophet ﷺ that he used to forbid corruption, so why was he cutting the palms? Some Muslims felt uneasy at this and feared it might be corruption; some said not to cut, others said to cut in order to enrage them.[^s4.323]
+## The palms
 
-## Surrender and terms
+The Prophet ﷺ burned the palms of Banū al-Naḍīr and cut them down, at al-Buwayrah.[^bukh4031][^musl1746] Over the cutting he set [[Abū Laylā al-Māzinī]] and [[ʿAbdullāh b. Salām]] ﵄. Abū Laylā cut the *ʿajwah*, the best that they had, because it hurt them more. ʿAbdullāh b. Salām cut the *lūn*, because he knew that Allāh would give the Prophet ﷺ their property as spoils. When the *ʿajwah* was cut the women tore their clothes, struck their cheeks and wailed. "It is planted and does not bear for thirty years," Sallām said to Ḥuyayy, "and it is cut down!"[^s4.323]
 
-Ḥuyayy sent to the Prophet ﷺ that they would give what he had asked and leave his land. The Prophet ﷺ replied that he would not accept it that day, but they were to leave and have what the camels carried, except the arms (*ḥalqah*). Sallām b. Mishkam told Ḥuyayy to accept before something worse was demanded — the capture of their offspring and the killing of their fighters along with the wealth — but Ḥuyayy refused for a day or two.[^s4.323]
+Ḥuyayy sent to the Prophet ﷺ: "Muḥammad, you used to forbid corruption, so why do you cut the palms?" Some of the Muslims were troubled by this, and feared that it was corruption. "Do not cut," said some, and others, "No, we will cut them, to enrage them by it."[^s4.323] And Allāh revealed:
 
-Seeing this, [[Yāmīn b. ʿUmayr]] ﵁ and [[Abū Saʿd b. Wahb]] ﵁ agreed that Muḥammad was the Messenger of Allāh ﷺ and wondered what they were waiting for; they came down in the night, became Muslims and secured their wealth and blood. Banū al-Naḍīr then came down on the terms that they have what the camels carry, except the arms.[^s4.323] Yāmīn offered a man of Qays ten dinars, or, it is said, five *wasqs* of dates, until he killed ʿAmr b. Jaḥḥāsh by stealth; the Messenger of Allāh ﷺ was pleased at his killing.[^s4.323]
+> «ما قطعتم من لينة أو تركتموها قائمة على أصولها فبإذن الله وليخزي الفاسقين»
+> *"What you cut of palms or left standing on their roots, it was by Allāh's leave, and that He might disgrace the transgressors"* (59:5).[^bukh4884][^musl1746]
 
-The length of the siege is disputed. Muḥammad b. ʿUmar, [[Ibn Saʿd]], al-Balādhurī, Abū Maʿshar and Ibn Ḥibbān say fifteen days; [[Ibn Isḥāq]] and Abū ʿUmar say six nights; Sulaymān al-Taymī says close to twenty nights; Ibn al-Kalāʿ twenty-three nights; and from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ it is twenty-five, until he expelled them.[^s4.323][^s4.324]
+A *līnah*, the word used in the verse, is a palm that is not *ʿajwah* or *barnī*,[^bukh4883] or, it is also said, any palm.[^musl1746n]
+
+[[Ḥassān b. Thābit]] ﵁ said of the fire:
+
+> «وهان على سراة بني لؤي … حريق بالبويرة مستطير»
+> *"It was a light matter to the chiefs of Banū Luʾayy, a fire spreading at al-Buwayrah."*
+
+[[Abū Sufyān b. al-Ḥārith]] answered him,[^bukh4032] before he became a Muslim:[^s4.331] "May Allāh make that deed last, and may the blaze burn in every quarter of it! You will know which of us is far from it, and you will know which of our lands is harmed."[^bukh4032]
+
+## The surrender
+
+Ḥuyayy sent word that they would give what had been asked and leave his land. "I do not accept it today," the Prophet ﷺ replied. "But leave it, and you may have what the camels carry, except the arms (*ḥalqah*)." Sallām told Ḥuyayy to accept before something worse befell them, the capture of their children and the killing of their fighters, along with the loss of the property. Ḥuyayy still refused for a day or two.[^s4.323]
+
+When [[Yāmīn b. ʿUmayr]] and [[Abū Saʿd b. Wahb]] ﵄ saw this, one of them said to the other: "By Allāh, you know that he is the Messenger of Allāh. What are we waiting for, to become Muslims and be safe in our lives and our property?" They came down by night and became Muslims,[^s4.323] and no others of Banū al-Naḍīr kept their property.[^i6.502] The rest came down on the terms that they have what the camels carried, except the arms.[^s4.323]
+
+ʿAmr b. Jaḥḥāsh was Yāmīn's cousin. "Have you not seen your cousin," the Prophet ﷺ said to Yāmīn, "and how he meant to kill me?"[^i6.502] Yāmīn paid a man of Qays ten dinars, or, it is said, five *wasq* of dates, and he killed ʿAmr by stealth. The Prophet ﷺ was pleased at his killing.[^s4.323]
 
 ## The departure
 
-[[Muḥammad b. Maslamah]] ﵁ took charge of their expulsion. They said they had debts owed by people, due at fixed terms, and the Prophet ﷺ said: "Take early payment and discount." Abū Rāfiʿ Sallām b. Abī al-Ḥuqayq had a hundred and twenty dinars owed by [[Usayd b. Ḥuḍayr]] ﵁ due in a year, and settled for his capital, eighty dinars, cancelling the rest. During the siege they had demolished their houses from their side, and the Muslims demolished and burned from theirs, until the settlement; on leaving, a man would pull down his house even to the lintel of his door.[^s4.324]
+Muḥammad b. Maslamah had charge of their expulsion. They said that people owed them debts that were not yet due. «تعجلوا وضعوا», the Prophet ﷺ said, "Take them early, and take less." Usayd b. Ḥuḍayr owed Abū Rāfiʿ Sallām b. Abī al-Ḥuqayq a hundred and twenty dinars, due in a year, and they settled for the capital, eighty dinars.[^s4.324]
 
-They went out by Balḥārith b. al-Khazraj, then al-Jubliyyah, then the bridge, passed the *muṣallā* and cut through the market of Madīnah, the women in litters wearing brocade, silk, green and red plush and ornaments of gold and silver, with tambourines, pipes and singing-girls playing behind them as a show of fortitude, while the people lined up to watch. They went in strings on six hundred camels, and the hypocrites grieved intensely at their departure. Abū Rāfiʿ Sallām b. Abī al-Ḥuqayq called out that if they had left the palms they would come to palms at [[Khaybar]]. Most of them settled at Khaybar, among them Ḥuyayy b. Akhṭab, Sallām b. Abī al-Ḥuqayq and Kinānah b. Ṣuwayrāʾ, and its people submitted to them; a group went to al-Shām.[^s4.324]
+During the siege they had pulled down their houses from their side, while the Muslims pulled down and burned from theirs. On leaving, a man would pull down his house even to the lintel of his door. They carried off their women and children, and whatever goods the camels could bear, on six hundred camels.[^s4.324] [[Kaʿb b. Mālik]] ﵁ said of them in a poem:
+
+> «فذاقوا غب أمرهم وبالا … لكل ثلاثة منهم بعير»
+> *"They tasted ruin as the end of their affair, a camel to every three of them."*[^s4.330]
+
+They made a great show of fortitude. They went out by Balḥārith b. al-Khazraj, then al-Jabaliyyah, then the bridge, passed the *muṣallā* and cut through the market of Madīnah, one string of camels behind another, while the people stood in rows. The women were in litters, wearing brocade and silk, green and red plush, and ornaments of gold and silver. Behind them singing-girls played tambourines and pipes. Ibn Abī al-Ḥuqayq held up a camel's hide and called out: "This is what we keep ready for the lowering and raising of the land. If we have left our palms, we are going to palms at Khaybar." The hypocrites grieved bitterly at their going.[^s4.324]
+
+Most of them settled at Khaybar, among them Ḥuyayy, Ibn Abī al-Ḥuqayq and Kinānah b. Ṣuwayrāʾ, and its people submitted to them. A group went to al-Shām.[^s4.324] Qurayẓah, who had also been at war with the Prophet ﷺ, he left in their place and showed favour, until they made war on him again.[^bukh4028][^musl1766]
 
 ## The property
 
-The Messenger of Allāh ﷺ took the wealth and the arms, and found fifty coats of mail, fifty helmets and three hundred and forty swords. ʿUmar asked whether he would not take a fifth of what he had got, and he said he would not make into something for the believers what Allāh had made his alone, citing al-Ḥashr 7. Banū al-Naḍīr's property was among his choice portions (*ṣafāyā*); he made it an endowment (*ḥabs*) for his contingencies and spent on his family from it. He sowed under the palms and set aside from it a year's food of barley and dates for his wives and Banū ʿAbd al-Muṭṭalib, and put what remained into horses and weapons.[^s4.324]
+The Prophet ﷺ took the property and the arms, and found fifty coats of mail, fifty helmets and three hundred and forty swords.[^s4.324] ʿUmar said of it: "The property of Banū al-Naḍīr was among what Allāh gave to His Messenger (*fayʾ*), for which the Muslims had spurred neither horses nor camels. It was for the Messenger of Allāh ﷺ alone. He used to spend from it on his family their maintenance for a year, and then put what was left into arms and mounts, in readiness for the path of Allāh."[^bukh2904][^musl1757]
 
-When the Prophet ﷺ had moved from Banū ʿAmr b. ʿAwf to Madīnah, the Muhājirūn moved too, and the Anṣār vied for them; none lodged with an Anṣārī except by lot, so the Muhājirūn were in the houses and wealth of the Anṣār.[^s4.325]
+He had asked the Prophet ﷺ whether he would not take out the fifth. The Prophet ﷺ answered that he would not treat what Allāh had made his, and not the believers', like something in which they had shares, and he cited al-Ḥashr 7. He made the property an endowment (*ḥabs*) for the needs that came upon him, and had crops sown under the palms.[^s4.324] The year's food that he kept back for his family[^bukh5357] was barley and dates, for his wives and Banū ʿAbd al-Muṭṭalib.[^s4.324] He would spend it on good causes before the year was out.[^musl1757n]
 
-On taking Banū al-Naḍīr he had [[Thābit b. Qays]] ﵁ call the Anṣār, all of them, and spoke: he praised Allāh, mentioned what the Anṣār had done for the Muhājirūn, and said that if they wished he would divide the *fayʾ* between them and the Muhājirūn, the Muhājirūn remaining in their homes and wealth, or give it to the Muhājirūn alone and they would leave the Anṣār's houses. [[Saʿd b. ʿUbādah]] and [[Saʿd b. Muʿādh]] ﵄ said that he should rather divide it among the Muhājirūn, who would remain in their houses as before; the Anṣār called out that they were content and submitted. He said: "O Allāh, have mercy on the Anṣār and the sons of the Anṣār." He divided the *fayʾ* and gave the Muhājirūn, and gave none of the Anṣār anything of it except two needy men, Sahl b. Ḥunayf and Abū Dujānah; to Saʿd b. Muʿādh he gave the sword of Ibn Abī al-Ḥuqayq, a sword of repute among them.[^s4.325]
+He granted al-Zubayr land from this property. [[Asmāʾ bint Abī Bakr]] ﵂ used to carry date-stones on her head from the land he had granted al-Zubayr, two-thirds of a farsakh away.[^bukh3151] Men had set aside palms from their land for the Prophet ﷺ, and once Qurayẓah and al-Naḍīr had been conquered he began to give them back.[^bukh4030][^musl1771]
 
-In a report given from al-Balādhurī's *Futūḥ al-Buldān*, he told the Anṣār that their brothers of the Muhājirūn had no wealth, and that they could divide this and their own wealth between all, or keep their wealth while he divided this among the Muhājirūn alone; they chose that he divide it among them and divide for them from their own wealth what he wished, and there was revealed: "…and they prefer others over themselves even though poverty be their lot" (al-Ḥashr 9).[^s4.325] Abū Bakr ﵁ said: "May Allāh reward you well, company of the Anṣār."[^s4.325]
+## The choice of the Anṣār
 
-## ʿAmr b. Saʿdā and Banū Qurayẓah
+Since the hijrah the Muhājirūn had been living in the houses of the [[al-Anṣār|Anṣār]] and on their property. The Anṣār had vied for them, and none had lodged with an Anṣārī except by lot. Now the Prophet ﷺ told [[Thābit b. Qays]] ﵁ to call his people. "The [[al-Khazraj|Khazraj]], Messenger of Allāh?" "All the Anṣār." He spoke of what they had done for the Muhājirūn and gave them a choice. He would divide the property between them and the Muhājirūn, who would stay in their houses as before, or he would give it to the Muhājirūn, who would then leave their houses. Saʿd b. ʿUbādah and Saʿd b. Muʿādh said: "Messenger of Allāh, divide it rather among the Muhājirūn, and let them stay in our houses as they were." "We are content, and we submit, Messenger of Allāh," the Anṣār called out.[^s4.325] He said:
 
-When Banū al-Naḍīr had left, ʿAmr b. Saʿdā went round their dwellings, saw ruin, and returned to Banū Qurayẓah, whom he found in the synagogue at prayer. He told them he had seen the homes of their brothers empty, their wealth left and owned by others, and that Muḥammad had struck Ibn al-Ashraf by night in his house, struck Ibn Sunaynah, and struck Banū Qaynuqāʿ and expelled them. He urged them to follow Muḥammad, whom their scholars had described, naming Ibn al-Hayyabān Abū ʿUmayr and Ibn Jawwās, who had come from [[Bayt al-Maqdis]] awaiting his coming and told them to follow him. The people fell silent.[^s4.326][^s4.327]
+> «اللهم ارحم الأنصار، وأبناء الأنصار»
+> *"O Allāh, have mercy on the Anṣār and the sons of the Anṣār."*[^s4.325]
 
-Al-Zubayr b. Bāṭā said he had read Muḥammad's description in the Torah sent down on Mūsā, and that what kept him from following was Kaʿb b. Asad, the holder of their covenant. Kaʿb said they would stay on their covenant and watch what Ḥuyayy did, and that he could not be content to follow this Israelite. ʿAmr b. Saʿdā said they would need help when Muḥammad marched on them and they hid in fortresses, until they surrendered to his judgement and he struck their necks. While they were so, the Prophet's ﷺ vanguard alighted in their courtyard, and ʿAmr said: "This is what I told you." That was because they broke the covenant of the Messenger of Allāh ﷺ and fought him at the battle of [[Ghazwat al-Khandaq|al-Khandaq]].[^s4.326][^s4.327]
+He divided it and gave to the Muhājirūn. Of the Anṣār he gave only to two men in need, Sahl b. Ḥunayf and Abū Dujānah;[^s4.325] by another count there were three.[^s4.328] To Saʿd b. Muʿādh he gave the sword of Ibn Abī al-Ḥuqayq, which was famous among them. Abū Bakr said, "May Allāh reward you well, company of the Anṣār," and quoted al-Ghanawī:[^s4.325]
+
+> «أبوا أن يملونا ولو أمنا … تلاقي الذي يلقون منا لملت»
+> *"They would not weary of us, though our own mother, had she met what they meet from us, would have wearied."*[^s4.325]
+
+In one report the Anṣār also offered him what he wished of their own property for the Muhājirūn, and there was revealed: "They prefer others over themselves, even though poverty be their lot" (59:9).[^s4.325] In [[al-Bukhārī]] and [[Muslim]] that verse came down about a man of the Anṣār who had only his children's food in the house and gave it to a guest.[^bukh4889][^musl2054]
+
+## After the Prophet ﷺ
+
+Abū Bakr took charge of what was left of the property and did with it as the Prophet ﷺ had done. ʿUmar did the same for two years, and then handed it to ʿAlī and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵄ on their pledge to do likewise. When the two came to him in a dispute over it, he reminded them of the Prophet's ﷺ words:[^bukh4033][^musl1757]
+
+> «لا نورث ما تركنا صدقة»
+> *"We are not inherited from. What we leave is charity."*
+
+He would give them no other judgement; if they could not manage it, they were to return it to him.[^bukh4033][^musl1757] It remained a charity of the Prophet ﷺ in the hands of ʿAlī and then of his descendants.[^bukh4034]
 
 ## Sūrat al-Ḥashr
 
-Most of Sūrat al-Ḥashr was revealed concerning Banū al-Naḍīr. Saʿīd b. Jubayr said to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]]: "Sūrat al-Ḥashr"; he answered that it was revealed concerning Banū al-Naḍīr, and said to call it rather Sūrat al-Naḍīr.[^bukh4882][^s4.327]
+Saʿīd b. Jubayr asked [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ about Sūrat al-Ḥashr. "It was revealed about Banū al-Naḍīr," he said,[^bukh4882][^musl3031] and in another report, "Say: Sūrat al-Naḍīr."[^bukh4029]
 
-The verse "He it is who drove out those who disbelieved of the People of the Book" refers to Banū al-Naḍīr, and "from their homes" to their dwellings in Madīnah. Their fortresses did not protect them, and Allāh's command came to them from where they did not reckon; terror was cast into their hearts, for their master [[Kaʿb b. al-Ashraf]] had been killed. They destroyed their houses to carry off the wood and other things they found good in them. Had Allāh not decreed exile for them, He would have punished them in this world with killing and captivity, as He did with Qurayẓah. The permission to cut a *līnah* (a palm) or leave it standing was a choice given to the Muslims, and the permission to cut disgraced the transgressors, the Jews, in their objection that cutting fruit trees is corruption.[^s4.327][^s4.328]
+It speaks of their being driven from their homes "at the first gathering", when they had thought that their forts would protect them (59:2). The first gathering is explained as their gathering to al-Shām, and the last as their expulsion by ʿUmar in his caliphate. Allāh cast terror into their hearts, for their master [[Kaʿb b. al-Ashraf]] had been killed, and they destroyed their houses to carry off the wood and whatever else they liked. Had He not decreed exile for them, He would have punished them in this world with killing and captivity, as He did Qurayẓah.[^s4.327][^s4.328]
 
-The *fayʾ* that Allāh returned to His Messenger from them was won without the Muslims spurring horses or camels or enduring hardship, so they had no right in it; the Prophet ﷺ was singled out for it and did with it as he willed, giving from it to the Muhājirūn and to three of the Anṣār for their poverty.[^s4.328] The verses on the *fayʾ* of the towns, such as al-Ṣafrāʾ, Wādī al-Qurā and Yanbuʿ, on the kinsmen, the orphans, the poor and the wayfarer, and on the Muhājirūn, the Anṣār who preferred them over themselves, and those who came after them, follow.[^s4.328][^s4.329]
+The verses on the *fayʾ* follow, and the praise of the Muhājirūn, of the Anṣār who took them in, and of those who came after them. Then come the hypocrites, who told their brothers of Banū al-Naḍīr, "If you are driven out, we will go out with you," and promised to help them if they were fought. Allāh bears witness that they are liars, who would do neither (59:11–12). They are likened to Satan, who tells man to disbelieve and then disowns him (59:16).[^s4.328][^s4.329]
 
-The hypocrites who told their brothers of the People of the Book — Banū al-Naḍīr — that they would go out with them if they were driven out, and help them if fought, are called liars: if the Jews are driven out they will not go out with them, and if fought they will not help them.[^s4.329]
+## The warning to Banū Qurayẓah
 
-## Disputes
+ʿAmr b. Saʿdā, a devout man who never left the synagogue, walked round the empty dwellings and went back to Qurayẓah. He blew their horn to gather them, and told them that he had seen their brothers' homes deserted and their property in the hands of others. He reminded them of Ibn al-Ashraf, Ibn Sunaynah and Banū Qaynuqāʿ. "Obey me," he said, "and come, let us follow Muḥammad. By Allāh, you know that he is a prophet." Two of their scholars, Ibn al-Hayyabān and Ibn Jawwās, had come from [[Bayt al-Maqdis]] to await him, and had told them to follow him. Al-Zabīr b. Bāṭā said that he had read his description in the Torah, but would follow him only if Kaʿb b. Asad did. Kaʿb could not bring himself to it. ʿAmr warned them that they would hide in their forts until they came down to Muḥammad's judgement and he struck their necks.[^s4.326][^s4.327]
 
-**The date.** *Al-Hadī* reports that al-Zuhrī claimed the expedition took place six months after Badr, and judges this a misapprehension and error: what is beyond doubt is that it took place after [[Ghazwat Uḥud|Uḥud]]. Al-Zuhrī transmitted it from ʿUrwah; al-Ḥākim related it and graded it sound, [[al-Dhahabī]] approved, and al-Bayhaqī related it from ʿĀʾishah, but al-Bayhaqī said that the mention of ʿĀʾishah is not preserved (*ghayr maḥfūẓ*).[^s4.330][^s4.331]
+They broke the covenant and fought the Prophet ﷺ at the battle of [[Ghazwat al-Khandaq|al-Khandaq]]. When [[Ghazwat Banī Qurayẓah|his vanguard alighted in their courtyard]], ʿAmr said, "This is what I told you."[^s4.327] After the move to Khaybar, Ḥuyayy and others had gone to Makkah and called [[Quraysh]] to war on the Prophet ﷺ, and it was they who gathered the confederates for that battle.[^s4.363]
 
-**The verses on al-Buwayrah.** Ibn ʿUmar said that [[Ḥassān b. Thābit]] ﵁ composed verses about the burning of al-Buwayrah, which [[Abū Sufyān b. al-Ḥārith]], before his Islām, answered. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] says that this ascription is the well-known one, as in the Ṣaḥīḥ. Abū al-Fatḥ transmitted from Abū ʿAmr al-Shaybānī that the verse beginning «وهان على سراة بني لؤي» was Abū Sufyān's, and its answer Ḥassān's, and held this more likely than the narration in [[al-Bukhārī]]; al-Ḥāfiẓ judges that the Ṣaḥīḥ is sounder, since Quraysh used to support the Prophet's enemies and Ḥassān rebuked them for forsaking Banū al-Naḍīr, and since the land of Banū al-Naḍīr borders that of the Anṣār, so its ruin harms them, unlike the land of Quraysh. Ibn Isḥāq says Ḥassān said it at the expedition of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], mentioning Banū al-Naḍīr in passing. To those who thought it unlikely that Abū Sufyān would pray for the burning of the land of unbelievers like himself, the answer is that religious enmity stood between the People of the Book and idol-worshippers, and that by "its quarters" he meant Madīnah, so the prayer returns on the Muslims also.[^s4.331][^s4.332]
+## Rulings
 
-**The "first gathering".** On "at the first gathering" (59:2), it is said that this is their gathering to al-Shām, and that its last is that ʿUmar, in his caliphate, expelled them to Khaybar.[^s4.327]
+**Trees in war.** [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]]'s report of the palms stands in al-Bukhārī under the cutting of trees and palms, and again under the burning of houses and palms.[^bukh2326][^bukh3021] In *Ṣaḥīḥ Muslim* it is under the permissibility of cutting down and burning the trees of unbelievers.[^musl1746n]
 
-**The number of Anṣār given from the *fayʾ*.** Two needy Anṣārīs received a share according to one passage; another passage says three.[^s4.325][^s4.328]
+***Fayʾ*.** The Muslims endured no hardship for this property and had no right in it (59:6). The *fayʾ* of the towns, such as Wādī al-Qurā and Yanbuʿ (59:7), belonged to the Prophet ﷺ and four classes: his kin of [[Banū Hāshim]] and [[Banū al-Muṭṭalib]], the orphans, the poor and the wayfarer. Each of the four had a fifth of the fifth, and the rest was his.[^s4.328]
+
+## Date, numbers and disputed points
+
+**The date.** Al-Zuhrī, from ʿUrwah, put the expedition six months after [[Ghazwat Badr al-Kubrā|Badr]], before Uḥud. Ibn Isḥāq put it after Biʾr Maʿūnah and Uḥud,[^bukh4027] in the year 4.[^s4.181] *Al-Hadī* calls al-Zuhrī's date an error, since the expedition was without doubt after Uḥud.[^s4.330] [[Ibn Kathīr]] agrees, and his proof is that wine was forbidden on the nights of this siege, while some of the martyrs of Uḥud had drunk it on the morning of that battle.[^s4.181][^s4.331] Al-Ḥākim, with [[al-Dhahabī]]'s approval, graded sound a version of the early date from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, but al-Bayhaqī held that the mention of her is not preserved (*ghayr maḥfūẓ*).[^s4.331]
+
+**The other cause.** A report with a sound chain, from an unnamed Companion, tells of a different plot. Before Badr, Quraysh threatened Ibn Ubayy and the idol-worshippers of the Aws and the Khazraj with war if they did not expel the Prophet ﷺ. They gathered to fight him, and he met them and said, "You want to fight your sons and your brothers," and they dispersed. After Badr, Quraysh wrote with threats to the Jews. Banū al-Naḍīr asked him to come out with thirty men to thirty of their rabbis, and promised to believe if the rabbis did. Then they asked that it be three and three, and the three hid daggers. A woman of al-Naḍīr sent word to her brother, a Muslim of the Anṣār, who reached the Prophet ﷺ before he came to them, and he turned back.[^s4.317] The blood-money is the cause given by Ibn Isḥāq and most of the writers on the campaigns,[^s4.318] and by al-Bukhārī in the heading of his chapter.[^bukh4027]
+
+**The length of the siege.** Ibn Isḥāq and Abū ʿUmar have six nights. Muḥammad b. ʿUmar, [[Ibn Saʿd]], al-Balādhurī, Abū Maʿshar and Ibn Ḥibbān have fifteen days, Sulaymān al-Taymī close to twenty nights and Ibn al-Kalāʿ twenty-three. From ʿĀʾishah it is twenty-five.[^s4.323][^s4.324]
+
+**The verses.** Abū ʿAmr al-Shaybānī gave the verse on al-Buwayrah to Abū Sufyān b. al-Ḥārith and the answer to Ḥassān. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the Ṣaḥīḥ is sounder. Quraysh used to promise help to the Prophet's ﷺ enemies, and Ḥassān was rebuking them for forsaking Banū al-Naḍīr.[^s4.331]
 
 ## References
 
-- *Ṣaḥīḥ al-Bukhārī*
-- *Ṣaḥīḥ Muslim*
-- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī (Beirut 1414/1993)
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī (Beirut 1414/1993).
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar (Beirut 1415/1995).
 
-[^s4.317]: *Subul al-Hudā*, 4:317; from ʿAbd al-Razzāq, ʿAbd b. Ḥumayd, Abū Dāwūd and al-Bayhaqī, with a sound isnād, from ʿAbd al-Raḥmān b. Kaʿb b. Mālik, from a man of the Companions of the Prophet ﷺ.
-[^s4.317n1]: *Subul al-Hudā*, 4:317 n. 1 (taḥqīq): reported by Abū Dāwūd 3:156 (3004), al-Bayhaqī in *al-Dalāʾil* 3:179 and ʿAbd al-Razzāq in *al-Muṣannaf* (9733).
-[^s4.318]: *Subul al-Hudā*, 4:318; the second account from Ibn Isḥāq, Ibn ʿUmar, Ibn Saʿd, Ibn ʿĀʾidh and most of the people of the *maghāzī*; the Jew's arrival from ʿAbd b. Ḥumayd, from ʿIkrimah.
-[^s4.319]: *Subul al-Hudā*, 4:319; Sūrat al-Māʾidah verse from Ibn ʿUtbah, also related by ʿAbd b. Ḥumayd from ʿIkrimah.
+[^bukh2326]: *Ṣaḥīḥ al-Bukhārī*, no. 2326, with the heading of its chapter; from Ibn ʿUmar.
+[^bukh2904]: *Ṣaḥīḥ al-Bukhārī*, no. 2904; from ʿUmar. Also no. 4885.
+[^bukh3021]: *Ṣaḥīḥ al-Bukhārī*, no. 3021, with the heading of its chapter; from Ibn ʿUmar.
+[^bukh3151]: *Ṣaḥīḥ al-Bukhārī*, no. 3151; from Asmāʾ, and the words on Banū al-Naḍīr from ʿUrwah.
+[^bukh4027]: *Ṣaḥīḥ al-Bukhārī*, heading of the chapter on Banū al-Naḍīr, printed after no. 4027.
+[^bukh4028]: *Ṣaḥīḥ al-Bukhārī*, no. 4028; from Ibn ʿUmar.
+[^bukh4029]: *Ṣaḥīḥ al-Bukhārī*, no. 4029; from Ibn ʿAbbās. Also no. 4883.
+[^bukh4030]: *Ṣaḥīḥ al-Bukhārī*, no. 4030; from Anas.
+[^bukh4031]: *Ṣaḥīḥ al-Bukhārī*, no. 4031; from Ibn ʿUmar.
+[^bukh4032]: *Ṣaḥīḥ al-Bukhārī*, no. 4032; from Ibn ʿUmar.
+[^bukh4033]: *Ṣaḥīḥ al-Bukhārī*, no. 4033; from Mālik b. Aws b. al-Ḥadathān. Also no. 3094.
+[^bukh4034]: *Ṣaḥīḥ al-Bukhārī*, no. 4034, printed within no. 4033; from ʿUrwah.
+[^bukh4882]: *Ṣaḥīḥ al-Bukhārī*, no. 4882; from Ibn ʿAbbās.
+[^bukh4883]: *Ṣaḥīḥ al-Bukhārī*, the gloss printed after no. 4883.
+[^bukh4884]: *Ṣaḥīḥ al-Bukhārī*, no. 4884; from Ibn ʿUmar.
+[^bukh4889]: *Ṣaḥīḥ al-Bukhārī*, no. 4889; from Abū Hurayrah. Also no. 3798.
+[^bukh5357]: *Ṣaḥīḥ al-Bukhārī*, no. 5357; from ʿUmar.
+[^musl1746]: *Ṣaḥīḥ Muslim*, no. 1746; from Ibn ʿUmar.
+[^musl1746n]: *Ṣaḥīḥ Muslim*, no. 1746, chapter heading and editor's note (taḥqīq).
+[^musl1757]: *Ṣaḥīḥ Muslim*, no. 1757; from ʿUmar.
+[^musl1757n]: *Ṣaḥīḥ Muslim*, no. 1757, editor's note (taḥqīq).
+[^musl1766]: *Ṣaḥīḥ Muslim*, no. 1766; from Ibn ʿUmar.
+[^musl1771]: *Ṣaḥīḥ Muslim*, no. 1771; from Anas.
+[^musl2054]: *Ṣaḥīḥ Muslim*, no. 2054; from Abū Hurayrah.
+[^musl3031]: *Ṣaḥīḥ Muslim*, no. 3031; from Ibn ʿAbbās.
+[^s4.181]: *Subul al-Hudā*, 4:181.
+[^s4.317]: *Subul al-Hudā*, 4:317; from ʿAbd al-Raḥmān b. Kaʿb b. Mālik, from a man of the Companions, related by ʿAbd al-Razzāq, ʿAbd b. Ḥumayd, Abū Dāwūd and al-Bayhaqī.
+[^s4.318]: *Subul al-Hudā*, 4:318; from Ibn Isḥāq, Ibn Saʿd, Ibn ʿĀʾidh and most of the people of the *maghāzī*; the Jew's arrival from ʿIkrimah, related by ʿAbd b. Ḥumayd.
+[^s4.319]: *Subul al-Hudā*, 4:319; the verse from Ibn ʿUtbah, and from ʿIkrimah, related by ʿAbd b. Ḥumayd.
 [^s4.320]: *Subul al-Hudā*, 4:320.
 [^s4.321]: *Subul al-Hudā*, 4:321.
 [^s4.322]: *Subul al-Hudā*, 4:322.
 [^s4.323]: *Subul al-Hudā*, 4:323.
 [^s4.324]: *Subul al-Hudā*, 4:324.
-[^s4.325]: *Subul al-Hudā*, 4:325; the second report from al-Balādhurī, *Futūḥ al-Buldān*; Abū Bakr's words also from al-Ājurrī, *Kitāb al-Sharīʿah*, from Qays b. Abī Ḥāzim.
+[^s4.325]: *Subul al-Hudā*, 4:325; the offer of the Anṣār's own property from al-Balādhurī, *Futūḥ al-Buldān*; Abū Bakr's words also from Qays b. Abī Ḥāzim, related by al-Ājurrī.
 [^s4.326]: *Subul al-Hudā*, 4:326; from Muḥammad b. ʿUmar, from Ibrāhīm b. Jaʿfar, from his father.
 [^s4.327]: *Subul al-Hudā*, 4:327.
 [^s4.328]: *Subul al-Hudā*, 4:328.
 [^s4.329]: *Subul al-Hudā*, 4:329.
 [^s4.330]: *Subul al-Hudā*, 4:330.
 [^s4.331]: *Subul al-Hudā*, 4:331.
-[^s4.332]: *Subul al-Hudā*, 4:332.
-[^bukh3021]: *Ṣaḥīḥ al-Bukhārī*, no. 3021.
-[^bukh4031]: *Ṣaḥīḥ al-Bukhārī*, no. 4031.
-[^bukh4882]: *Ṣaḥīḥ al-Bukhārī*, no. 4882.
-[^musl1746]: *Ṣaḥīḥ Muslim*, no. 1746.
+[^s4.363]: *Subul al-Hudā*, 4:363.
+[^s6.63]: *Subul al-Hudā*, 6:63.
+[^i6.502]: *al-Iṣābah*, no. 9233 (6:502); from Ibn Isḥāq.
