@@ -1,5 +1,13 @@
 # Deferred points
 
+## Ḥārithah b. al-Nuʿmān
+- 2026-12-25 · rewrite · B 11:246 — the year-50 obituary says he attended Uḥud, al-Khandaq and all the battles, and saw Jibrīl after Khaybar and on the day of Banū Qurayẓah; al-Bidāyah is cited only for what follows the Prophet's ﷺ death; reading taken: left out, only the death year (11:244) used (Banū Qurayẓah is told from *Subul* 5:5)
+- 2026-12-25 · rewrite · B 10:166, 10:168 — a Ḥārithah b. al-Nuʿmān is left in charge of Marw al-Shāhijān under al-Aḥnaf; the pages do not say he is the Anṣārī; reading taken: not identified, left out
+- 2026-12-25 · rewrite · I1.707.11, S5.329.09 — Jibrīl counts him among "the eighty" in one report and "the steadfast hundred" in another; reading taken: both reports given
+- 2026-12-25 · verify · S4.097.91 — his grandfather is «نفع» in *al-Iṣābah* 1:707 and «نقع» (with *qāf*) at *Subul* 4:97; reading taken: Nafʿ, with "also read Naqʿ"
+- 2026-12-25 · verify · S5.005.91 — he was met under arms on the way to Banū Qurayẓah, but the page does not say he went on to the siege; reading taken: the meeting is told, and the campaign is not added to `battles`
+- 2026-12-25 · fix · B 11:246 — the blind audit reports Uḥud, al-Khandaq and all the campaigns as a gap; the page says so, but *al-Bidāyah* is used only for the period after the Prophet's ﷺ death; reading taken: the note names Badr, Ḥunayn and the meeting before Banū Qurayẓah only
+
 ## Qurrāʾ al-Ṣaḥābah
 - 2026-12-25 · rewrite · S11.330.04, S11.333.03 — al-Shaʿbī's list prints Saʿd b. ʿUbādah, but 11:333 says al-Shaʿbī counted both Abū Zayd and the Saʿd said to be him (Saʿd b. ʿUbayd); reading taken: the list as printed, and that argument left out
 - 2026-12-25 · rewrite · S11.330.05 — the print has «جارية بن مجمع», and 11:332 has Mujammiʿ b. Jāriyah; reading taken: each name as printed, not identified
@@ -4353,3 +4361,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · K 2844 — «إني أرحمها قتل أخوها معي» (of Umm Sulaym) does not say which brother, and S 6:62 lists two killed at Biʾr Maʿūnah; reading taken: the saying is not used in Ḥarām's note
 - 2026-12-25 · verify · K2801.01 — the print has people of Banū Sulaym sent to Banū ʿĀmir, against M677.03 (men of the Anṣār); reading taken: the Anṣār, as in Muslim, the other left out
 - 2026-12-25 · verify · K4091.05 — the print reads «وهو رجل أعرج» of Ḥarām, apparently a misplaced wāw; reading taken: the lame man is one of Ḥarām's companions
+## Ḥārithah b. al-Nuʿmān
+- 2026-12-25 · ledger · I1.707.11 — *al-Iṣābah* has him among «الثمانين» who stood firm at Ḥunayn, *Subul* 5:329 (S5.329.09) has «المائة الصابرة»; reading taken: each kept as printed
+- 2026-12-25 · ledger · I1.707.11 — «رزقهم ورزق أولادهم على الجنة» is odd as printed; reading taken: left in Arabic in the entry, no sense asserted for «على الجنة»
+- 2026-12-25 · ledger · I1.708.01 — one route names «الحارث بن النعمان»; reading taken: as printed, with Ibn Ḥajar's «كذا قال»
