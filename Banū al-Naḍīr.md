@@ -73,7 +73,7 @@ At the [[Ghazwat Khaybar|conquest of Khaybar]], Kinānah b. al-Rabīʿ, who held
 
 ## The date
 
-Al-Zuhrī, transmitting from ʿUrwah, placed the campaign against al-Naḍīr six months after Badr, and [[al-Bukhārī]] and al-Bayhaqī give the report of it before [[Ghazwat Uḥud|Uḥud]].[^s4.181][^s4.330] Al-Ḥākim graded sound a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ to the same effect, but al-Bayhaqī held that the mention of ʿĀʾishah in it is not preserved.[^s4.331] [[Ibn Isḥāq]] placed the campaign after [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], in the year 4.[^s4.181] The author of *al-Hadī* judges al-Zuhrī's date an error and holds that the campaign was without doubt after Uḥud.[^s4.330] The length of the siege is also disputed, from six nights to twenty-five.[^s4.323][^s4.324]
+Al-Zuhrī, transmitting from ʿUrwah, placed the campaign against al-Naḍīr six months after Badr, and [[al-Bukhārī]] and al-Bayhaqī give the report of it before [[Ghazwat Uḥud|Uḥud]].[^s4.181][^s4.330][^s4.331] Al-Ḥākim graded sound a report from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ to the same effect, but al-Bayhaqī held that the mention of ʿĀʾishah in it is not preserved.[^s4.331] [[Ibn Isḥāq]] placed the campaign after [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], in the year 4.[^s4.181] The author of *al-Hadī* judges al-Zuhrī's date an error and holds that the campaign was without doubt after Uḥud.[^s4.330] The length of the siege is also disputed, from six nights to twenty-five.[^s4.323][^s4.324]
 
 ## References
 
