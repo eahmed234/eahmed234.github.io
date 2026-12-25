@@ -42,7 +42,7 @@ The Prophet ﷺ made him and Zayd b. al-Muzayyin brothers in [[al-Muʾākhāh|th
 
 ## The slander
 
-Misṭaḥ was one of those who spoke in the slander against ʿĀʾishah. ʿUrwah b. al-Zubayr said that of the people of the slander the only ones named were [[Ḥassān b. Thābit]], Misṭaḥ and [[Ḥamnah bint Jaḥsh]], among others of whom he had no knowledge.[^bukh4141]
+Misṭaḥ was one of those who spoke in the slander against ʿĀʾishah. ʿUrwah b. al-Zubayr said that of the people of the slander the only others named besides [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] were [[Ḥassān b. Thābit]], Misṭaḥ and [[Ḥamnah bint Jaḥsh]], among others of whom he had no knowledge.[^bukh4141]
 
 ʿĀʾishah learned what was being said from his mother. As the two were out together, Umm Misṭaḥ tripped on her wrap and said, "May Misṭaḥ perish!" ʿĀʾishah answered, "How bad is what you have said! Do you revile a man who was present at Badr?" Umm Misṭaḥ then told her what the people of the slander were saying, and ʿĀʾishah's illness grew worse.[^bukh4141] In another report Umm Misṭaḥ tripped three times, cursing him each time, and when ʿĀʾishah rebuked her she said, "By Allāh, I revile him only on your account."[^bukh4757]
 
