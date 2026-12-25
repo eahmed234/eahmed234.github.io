@@ -4584,3 +4584,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Kaʿb b. Asad
 - 2026-12-25 · ledger · S4.374.05 — «وكان رجلا فيه حدة» does not say which man had the sharp temper (it most naturally refers to the Saʿd who was exchanging insults, not to Kaʿb); reading taken: left as "he"
 - 2026-12-25 · rewrite · S4.327.02 — Kaʿb will not follow the word of «هذا الإسرائيلي», and who is meant is not clear; reading taken: the note says only that Kaʿb held to what he had said
+
+## al-Tanʿīm
+- 2026-12-25 · rewrite · I8.322.12 — in «وبنى بها بعد أن أحل من عمرته بالتنعيم» it is not clear whether «بالتنعيم» is where he left iḥrām or where the marriage was consummated; reading taken: the note keeps the order of the Arabic and says only that he had left the iḥrām of his ʿumrah at al-Tanʿīm
+- 2026-12-25 · rewrite · S5.91.03, M1211.65–66, S1.201.03 — the distance from Makkah is given as three miles, three or four miles, and a farsakh; reading taken: all are reported
