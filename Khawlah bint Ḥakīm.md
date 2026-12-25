@@ -44,7 +44,7 @@ Khawlah was one of the women who offered themselves to the Prophet ﷺ. ʿĀʾis
 
 ## With ʿUthmān b. Maẓʿūn
 
-ʿĀʾishah used to relate that Khawlah came in to her in a shabby state and said that ʿUthmān did not want women. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges the version of this report connected through ʿUrwah to ʿĀʾishah not established. In another report the Prophet ﷺ remarked, "How shabby Khuwaylah looks!" and ʿĀʾishah answered that she was as a woman with no husband. The ḥadīth goes on to tell of his reproving ʿUthmān.[^i8.117]
+ʿĀʾishah used to relate that Khawlah came in to her in a shabby state and said that ʿUthmān did not want women. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges that the connection of this report from al-Zuhrī through ʿUrwah to ʿĀʾishah is not established, but Aḥmad narrates it through [[Ibn Isḥāq]] from Hishām b. ʿUrwah, from his father, from ʿĀʾishah. In that version the Prophet ﷺ remarked, "How shabby Khuwaylah looks!" and ʿĀʾishah answered that she was as a woman with no husband. The ḥadīth goes on to tell of his reproving ʿUthmān.[^i8.117]
 
 ## The jewellery of al-Ṭāʾif
 
