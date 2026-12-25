@@ -17,6 +17,11 @@
 - 2026-12-25 · verify · M1474.05 — the editors' note on Muslim prints only «القاضي», with no name; reading taken: "al-Qāḍī", not expanded to ʿIyāḍ (the glossary's expansion rests on *Subul*'s key)
 - 2026-12-25 · fix · S11.145 — ledger has no entry for the other order reported from Ibn ʿAqīl (the printed list is garbled); reading taken: the note says only that it has Umm Ḥabībah fourth and Maymūnah before Juwayriyah
 
+## Siḥr Labīd b. al-Aʿṣam
+- 2026-12-25 · rewrite · S3.411.08 — the print has «فقال الذين عند رأسي», and what that speaker says is not on the page; reading taken: the one at his head opens the exchange, as Ibn Ḥajar's preferred wording
+- 2026-12-25 · rewrite · S3.413.12 — the print does not mark where al-Suhaylī's words end; reading taken: the verdict on the connected report of a year is given in the passive, with no speaker
+- 2026-12-25 · rewrite · S 3:415 — «الجمع المتقدم ذكره» does not say which reconciliation is meant; reading taken: only that on that reading the contents, not the spathe, are meant
+
 ## Kaʿb b. al-Ashraf
 - 2026-12-24 · rewrite · S6.25.22 — Kaʿb is given the kunyah Abū Nāʾilah (Ibn ʿUqbah), which the chapter otherwise gives Silkān b. Salāmah; reading taken: stated as Ibn ʿUqbah's, without comment
 
@@ -4072,3 +4077,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S6.192.22 — «ابن أبي حاتم رضي الله تعالى عنهما»: a Companion's name seems to have dropped; reading taken: the order to pay blood-money "is reported", no narrator named there
 - 2026-12-25 · rewrite · S6.193.03 (S 4.057) — whose judgement «ولعل المصير إلى ما في البخاري» is; reading taken: "it is also said", no speaker named
 - 2026-12-25 · verify · S6.194.12 — «فأحرقوهم بالسهام»: the pronouns leave open which side burned which; reading taken: "a battle with Murrah … in which many were burned with arrows"
+## Siḥr Labīd b. al-Aʿṣam
+
+- 2026-12-25 · ledger · S3.410.07 — the print has «عبد الله بن عمير», while the isnād of Muslim no. 2189 has Ibn Numayr; reading taken: kept as printed, a note need not name the transmitter
+- 2026-12-25 · ledger · S3.411.08 — «فقال الذين عند رأسي» for the one at his head; reading taken: read as «الذي», as in al-Bukhārī no. 5765
+- 2026-12-25 · ledger · S3.413.12 — the print does not show where al-Suhaylī's words end, so «وقد وجدناه موصولا بإسناد صحيح فهو المعتمد» may be theirs or another's; reading taken: the verdict is given with no speaker named
