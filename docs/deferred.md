@@ -4132,3 +4132,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S11.85.41 — ʿĀtikah is called full sister of «عبد المطلب وعبد الله»; reading taken: full sister of ʿAbdullāh only
 - 2026-12-25 · rewrite · S11.86.41 — Barrah's earlier husband is printed «الأسلم»; reading taken: "another husband", unnamed
 - 2026-12-25 · fix · S 11:82 — ledger has no entry for «ولم يذكر أبا النبي» (the count of nine leaves out the Prophet's ﷺ father); reading taken: said of the count of nine only, as the page does
+
+## al-Mustahziʾūn
+- 2026-12-25 · ledger · K4917.01 — *Subul* 2:467 quotes al-Bukhārī and others with words about *zanīm* that no. 4917 does not print; reading taken: only the words printed at no. 4917, naming no one
+- 2026-12-25 · rewrite · S10.254.03, S2.461.01 — whether al-Ḥārith b. ʿAyṭalah al-Sahmī (10:254, dies of yellow water) is al-Ḥārith b. Qays, Ibn al-ʿAnṭalah (2:461, dies after salted fish); reading taken: each given under the name as printed, not identified
+- 2026-12-25 · rewrite · S2.462.17 — al-Ḥakam "remained outside it until ʿUmar died" is as printed, though the end of the banishment may be misprinted; reading taken: as printed
