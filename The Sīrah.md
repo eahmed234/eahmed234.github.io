@@ -650,7 +650,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Banū Kalb]] — people of Quḍāʿah whose idol before Islam was Wadd, at Dūmat al-Jandal[^s2.178][^bukh4920]
 - [[Banū Khuzāʿah]] — tribe that entered the covenant of the Prophet ﷺ at al-Ḥudaybiyah[^s5.200]
 - [[Muzaynah]] — entry in preparation
-- [[Juhaynah]] — entry in preparation
+- [[Juhaynah]] — tribe of Quḍāʿah[^s6.37] that the Prophet ﷺ named among his allies[^bukh3512]
 - [[Banū al-Muṣṭaliq]] — entry in preparation
 
 ## Places
@@ -1252,6 +1252,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^bukh2937]: *Ṣaḥīḥ al-Bukhārī*, no. 2937.
 [^s2.178]: *Subul al-Hudā*, 2:178.
 [^bukh4920]: *Ṣaḥīḥ al-Bukhārī*, no. 4920.
+[^s6.37]: *Subul al-Hudā*, 6:37.
+[^bukh3512]: *Ṣaḥīḥ al-Bukhārī*, no. 3512.
 [^bukh1834]: *Ṣaḥīḥ al-Bukhārī*, no. 1834.
 [^s3.17]: *Subul al-Hudā*, 3:17.
 [^bukh3425]: *Ṣaḥīḥ al-Bukhārī*, no. 3425.

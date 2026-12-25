@@ -4527,3 +4527,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Kawthar
 - 2026-12-25 · ledger · S10.477.07 — al-Suhaylī's example of particularisation and its conclusion are garbled in the print («إن يزيدا هو الفاسق … فدل أن الحصر من يزعم غير ذلك»); reading taken: the example is not rendered, only that «هو» gives particularisation
 - 2026-12-25 · rewrite · M 400, S 10:476–477, 11:19 — no page read calls the sūrah Makkan or Madinan (Anas was present, "in the mosque" in one narration; the other occasions concern al-ʿĀṣ and al-Qāsim in Makkah); reading taken: neither is stated and no `period` is given
+
+## Juhaynah
+- 2026-12-25 · rewrite · S6.316.01, S5.220.82 — Abū Rawʿah is the cousin who came with ʿAbd al-ʿUzzā, and Abū Rawʿah Maʿbad b. Khālid carried a banner at the Conquest; neither page says they are one man; reading taken: both named as printed, not identified
