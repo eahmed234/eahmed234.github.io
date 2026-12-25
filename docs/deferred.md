@@ -4090,3 +4090,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S8.251.04–05 — whether the gradings of the chains are al-ʿIrāqī's or al-Ṣāliḥī's is not clear; reading taken: the gradings stated, no speaker named for them
 - 2026-12-25 · verify · S8.252.01 — the clause «على أن الخطاب خطاب مواجهة، لا خطاب تخصيص» after the view of Makḥūl and others may be a reply to it, and is unclear as printed; reading taken: only the view and its appeal to the verse are stated
 - 2026-12-25 · fix · S 8:250–251 — ledger has no entry for ʿAlī's report through al-Ḥārith (one rakʿah with each group), on which the weakness is passed; whether the «ركعتين ركعتين» statement shares that chain is not said; reading taken: the weakness is stated of the one-rakʿah report only
+## Awlād al-Nabī
+- 2026-12-25 · rewrite · S11.16.14 — who made the ʿaqīqah and engaged the wet-nurses (Salmā or Khadījah) is not clear; reading taken: stated in the passive, no one named
+- 2026-12-25 · rewrite · S11.16.23 — the print of al-Zubayr b. Bakkār's words («وفيما رواه عن الطبراني عنه برجال ثقات») is garbled; reading taken: his view stated, nothing said of the chain
