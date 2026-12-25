@@ -3945,3 +3945,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · M 1246 — ledger has no entry for Muʿāwiyah telling Ibn ʿAbbās that he shortened the Prophet's ﷺ hair at al-Marwah; reading taken: the note states it, cited to Muslim no. 1246
 ## Busr b. Sufyān al-Khuzāʿī, ʿAbdullāh b. al-Zibaʿrā
 - 2026-12-25 · links · I 1:425 — the page has the blood of al-Walīd b. al-Walīd b. al-Mughīrah claimed from Khuzāʿah, which may be a slip for his father al-Walīd b. al-Mughīrah; reading taken: the notes name him as the page does
+
+## Yawm Buʿāth
+- 2026-12-25 · ledger · S3.192.06 — «ثم هزم حضير فرجعوا … فمات منهزما» reads oddly for the turn to al-Aws's victory and may be misprinted; reading taken: as printed (al-Khazraj had the victory at first, Ḥuḍayr was put to flight, they came back and al-Aws won; Ḥuḍayr was wounded that day and died)
+- 2026-12-25 · ledger · S3.192.09 — the print does not show whether the sentence on the slain chiefs continues Abū al-Faraj al-Umawī or is the author's own; reading taken: stated with no speaker named
