@@ -15,7 +15,7 @@ tags:
 location: "the ravine (*shiʿb*) by al-ʿAqabah"
 participants: "Seventy men (Jābir b. ʿAbdullāh's account); seventy-three men and two women (Kaʿb b. Mālik's account)"
 appointed_leaders: "Twelve *nuqabāʾ* — nine from the Khazraj, three from the Aws"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 201–209)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 3, pp. 201–212)"
 notables:
   - "[[al-Barāʾ b. Maʿrūr]]"
   - "[[Kaʿb b. Mālik]]"
@@ -60,7 +60,7 @@ The Messenger of Allāh ﷺ then spoke: he recited the Qurʾān, called to Allā
 
 In Jābir's account, the Prophet ﷺ answered the question "On what shall we pledge to you?" with the terms of the pledge: «تبايعوني على السمع والطاعة في النشاط والكسل، وعلى النفقة في العسر واليسر، وعلى الأمر بالمعروف والنهي عن المنكر، وعلى أن تقولوا في الله، لا تأخذكم لومة لائم، وعلى أن تنصروني إذا قدمت عليكم يثرب، تمنعوني مما تمنعون منه أنفسكم وأزواجكم وأبناءكم ولكم الجنة». That is: to hear and obey, in energy and in reluctance; to spend in hardship and in ease; to enjoin the right and forbid the wrong; to speak for Allāh without fearing the blame of any blamer; and to support him when he came to them at Yathrib, protecting him as they protected themselves, their wives and their sons — and theirs was Paradise.[^s3.201]
 
-They rose to pledge, and [[Asʿad b. Zurārah]] ﵁, the youngest of the seventy except Jābir, took his hand and said: "Gently, O people of Yathrib. We have not struck the livers of the mounts towards him except knowing that he is the Messenger of Allāh, and that taking him out today means parting from all the Arabs, the killing of your best, and the swords biting you. So either you are a people who will endure that — then take him, and your reward is with Allāh — or you fear something for yourselves — then leave him, for that is a better excuse for you with Allāh." They said: "Stretch out your hand, Asʿad b. Zurārah — by Allāh, we will not leave this pledge, nor ask to be released from it." They rose to him and pledged man by man; he took his condition from them and gave them Paradise for it.[^s3.201][^s3.209]
+They rose to pledge, and [[Asʿad b. Zurārah]] ﵁, the youngest of the seventy except Jābir, took his hand and said: "Gently, O people of Yathrib. We have not struck the livers of the mounts towards him except knowing that he is the Messenger of Allāh, and that taking him out today means parting from all the Arabs, the killing of your best, and the swords biting you. So either you are a people who will endure that — then take him, and your reward is with Allāh — or you fear something for yourselves — then leave him, for that is a better excuse for you with Allāh." They answered Asʿad: "By Allāh, we will not leave this pledge, nor ask to be released from it." They rose to the Prophet ﷺ and pledged man by man; he took his condition from them and gave them Paradise for it.[^s3.201][^s3.209]
 
 When the Prophet ﷺ asked to be protected as they protected their women and sons, al-Barāʾ b. Maʿrūr took his hand and said: "Yes — by the One who sent you with the truth, we shall protect you from what we protect our *uzur* from. So take our pledge, O Messenger of Allāh, for we, by Allāh, are sons of war and people of the *ḥalqah*, having inherited it from one elder after another." (Abū Dharr said that *uzur*, plural of *izār*, here means "our women".)[^s3.203][^s3.204][^s3.209]
 
@@ -94,7 +94,7 @@ A group came to [[ʿAbdullāh b. Ubayy b. Salūl]] and said to him the like of t
 
 The people left Minā, the group investigated the news and found that it had happened, and they went out in pursuit and overtook Saʿd b. ʿUbādah at Adhākhir, and al-Mundhir b. ʿAmr, both of whom were *nuqabāʾ*. Al-Mundhir outpaced them. Saʿd they took: they bound his hands to his neck with the strap of his saddle and brought him into Makkah, beating him and pulling him by his hair, of which he had much.[^s3.207]
 
-Saʿd said that a group of Quraysh came upon him, among them a handsome, white, tall man; thinking that if any of them had good it was this man, he was slapped by him a hard slap. The man was [[Suhayl b. ʿAmr]], who became Muslim afterwards. Then, as they dragged him, another man of those with them drew near to him — Abū al-Bakhtarī b. Hishām, who died a disbeliever — and asked whether there was not between him and any of Quraysh a protection or a pact.[^s3.207]
+Saʿd said that a group of Quraysh came upon him, among them a handsome, white, tall man. He thought that if there was good in any of them it was in this man, but the man slapped him hard. This was [[Suhayl b. ʿAmr]], who became Muslim afterwards. Then, as they dragged Saʿd, another man of those with them took pity on him — Abū al-Bakhtarī b. Hishām, who died a disbeliever — and asked whether there was not a protection or a pact between him and any of Quraysh.[^s3.207][^s3.212]
 
 Saʿd said that he used to protect the trade of Jubayr b. Muṭʿim b. ʿAdī and prevent anyone who wished to wrong them in his country, and likewise for al-Ḥārith b. Ḥarb b. Umayyah. The man told him to call out their names and went to them, finding them in the mosque by the Kaʿbah, and told them that a man of the Khazraj was being beaten in al-Abṭaḥ and calling out to them. They asked who he was; he said Saʿd b. ʿUbādah. They said: "By Allāh, he speaks the truth — he used to protect our traders and prevent their being wronged in his country." The two freed Saʿd from their hands, and he went off.[^s3.207]
 
@@ -139,4 +139,5 @@ When the seventy had left the Prophet ﷺ, the persecution of the Muslims by the
 [^s3.207]: *Subul al-Hudā*, 3:207. From Ibn Isḥāq, from ʿAbdullāh b. Abī Bakr; Saʿd's account; the identifications of Suhayl and Abū al-Bakhtarī are Ibn Hishām's, with al-Ṣāliḥī's remarks on their later lives; the first poetry on the hijrah is from Ibn Isḥāq.
 [^s3.208]: *Subul al-Hudā*, 3:208. The remark on interpretation is al-Suhaylī's.
 [^s3.209]: *Subul al-Hudā*, 3:209 (glosses on *shiʿb*, *maṭiyy*, *uzurunā*, *nadharu*).
+[^s3.212]: *Subul al-Hudā*, 3:212 (gloss on *awā*).
 [^s3.224]: *Subul al-Hudā*, 3:224, from Ibn Saʿd.
