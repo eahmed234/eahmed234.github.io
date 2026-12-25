@@ -291,7 +291,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 ### Groups among the Companions
 - [[al-Muhājirūn]] — the Companions who emigrated, driven from their homes, helping Allāh and His Messenger ﷺ[^s4.329]
 - [[Ahl al-Bayt]] — entry in preparation
-- [[Awlād al-Nabī]] — entry in preparation
+- [[Awlād al-Nabī]] — the sons and daughters of the Prophet ﷺ: their number, order and the reports about them
 - [[Aʿmām al-Nabī wa-ʿAmmātuh]] — entry in preparation
 - [[Marāḍiʿ al-Nabī]] — entry in preparation
 - [[al-Anṣār]] — al-Aws and al-Khazraj of Madīnah, who sheltered and helped the Prophet ﷺ[^s3.201][^s3.203]

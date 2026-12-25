@@ -4098,3 +4098,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · K7116, M2906 — whether the idol of Daws at Tabālah is the house of Khathʿam and Bajīlah is not said; reading taken: told in its own section as the same name, with no identification or distinction
 ## Sariyyat Abān b. Saʿīd ilā Najd
 - 2026-12-25 · ledger · S6.128.12 — «ورجح … الذهلي الرواية السابقة ويريد وقوع التصريح فيها» does not construe (probably «ويؤيده»); reading taken: al-Dhuhlī preferred the earlier report, and the explicit "O Abān, sit down" is mentioned without saying who adduces it
+## Awlād al-Nabī
+- 2026-12-25 · rewrite · S11.16.14 — who made the ʿaqīqah and engaged the wet-nurses (Salmā or Khadījah) is not clear; reading taken: stated in the passive, no one named
+- 2026-12-25 · rewrite · S11.16.23 — the print of al-Zubayr b. Bakkār's words («وفيما رواه عن الطبراني عنه برجال ثقات») is garbled; reading taken: his view stated, nothing said of the chain
+- 2026-12-25 · verify · S11.16.01 — «هاجرن معه» (the daughters emigrated with him) against S3.276.01 (Fāṭimah and Umm Kulthūm brought after him); reading taken: they "emigrated", without "with him"
