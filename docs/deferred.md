@@ -1,5 +1,8 @@
 # Deferred points
 
+## al-Baḥrayn
+- 2026-12-25 · rewrite · S6.253.01 — the man who brought captives from al-Baḥrayn is printed «أبا أسد»; reading taken: the name as printed, "Abū Asad", not identified
+
 ## Ḥārithah b. al-Nuʿmān
 - 2026-12-25 · rewrite · B 11:246 — the year-50 obituary says he attended Uḥud, al-Khandaq and all the battles, and saw Jibrīl after Khaybar and on the day of Banū Qurayẓah; al-Bidāyah is cited only for what follows the Prophet's ﷺ death; reading taken: left out, only the death year (11:244) used (Banū Qurayẓah is told from *Subul* 5:5)
 - 2026-12-25 · rewrite · B 10:166, 10:168 — a Ḥārithah b. al-Nuʿmān is left in charge of Marw al-Shāhijān under al-Aḥnaf; the pages do not say he is the Anṣārī; reading taken: not identified, left out

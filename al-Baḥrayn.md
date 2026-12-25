@@ -8,9 +8,92 @@ tags:
   - place
   - region
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (6:253; 6:309; 11:362–364, 368–369); Ṣaḥīḥ al-Bukhārī, nos. 892, 2296, 3137, 3158, 3163, 3164, 4371, 4383; Ṣaḥīḥ Muslim, nos. 2314, 2961"
+key_landmarks:
+  - Hajar
+  - Juwāthā
+primary_source: "[[Subul al-Hudā war-Rashād]] (11:364); Ṣaḥīḥ al-Bukhārī, no. 3158; Ṣaḥīḥ Muslim, no. 2961"
 ---
 
 # al-Baḥrayn (البحرين)
 
-*Entry in preparation*
+*The land whose people made peace with the Prophet ﷺ and paid him jizyah*
+
+Al-Baḥrayn was a land with whose people the Messenger of Allāh ﷺ made peace. He appointed [[al-ʿAlāʾ b. al-Ḥaḍramī]] ﵁ over them, and he sent to have its *jizyah* (tribute) brought from there.[^bukh3158][^musl2961]
+
+## Land and people
+
+The tribe of ʿAbd al-Qays lived in al-Baḥrayn and on the adjoining borders of Iraq.[^s6.370] Their dwellings there included al-Khaṭṭ, al-Qaṭīf, al-Safār and al-Ẓahrān, reaching to the sands, between Hajar and the edge of al-Dahnāʾ.[^s6.372] Hajar is the name of a town in al-Baḥrayn,[^s6.374] and Juwāthā was one of its villages.[^bukh4371] A village called Qaṭar, on the outskirts of al-Baḥrayn, is thought to have given its name to the *Qaṭarī* garments.[^s5.161]
+
+## Islam in al-Baḥrayn
+
+The Messenger of Allāh ﷺ wrote to the people of al-Baḥrayn that twenty of their men should come to him.[^s6.368] The first Friday prayer held after one in the mosque of the Messenger of Allāh ﷺ was in the mosque of ʿAbd al-Qays at Juwāthā.[^bukh892] The coming of the tribe to the Prophet ﷺ is told in [[Wafd ʿAbd al-Qays]].
+
+## The letters of the Prophet ﷺ
+
+The Prophet ﷺ sent al-ʿAlāʾ to al-Mundhir b. Sāwā al-ʿAbdī, king of al-Baḥrayn, to call him to Islam, before returning from [[al-Jiʿrānah]]; it is also said that this was before [[Fatḥ Makkah|the Conquest]]. Al-Mundhir wrote back that he had accepted Islam and had read the letter to the people of Hajar, some of whom had embraced it while others disliked it, and he asked for instructions about the Magians and Jews in his land. The Prophet ﷺ answered that he would not be removed from his office as long as he acted rightly, and that whoever remained a Jew or a Magian owed the *jizyah*. To the Magians of Hajar he wrote offering Islam: if they refused, the *jizyah* would be taken from them, their women would not be married and the animals they slaughtered would not be eaten.[^s11.364]
+
+He sent [[Abū Hurayrah]] ﵁ with al-ʿAlāʾ, with a charge that he be treated well. He also wrote out for al-ʿAlāʾ what was due on camels, cattle, sheep, fruits and wealth, and al-ʿAlāʾ read this to the people and collected their *ṣadaqah*.[^s11.364] Qudāmah b. Maẓʿūn ﵁ is also named, with Abū Hurayrah, among the messengers of the Prophet ﷺ to al-Mundhir.[^s11.370]
+
+The Prophet's ﷺ letter to [[Kisrā]] went by way of al-Baḥrayn. He gave it to [[ʿAbdullāh b. Ḥudhāfah al-Sahmī|ʿAbdullāh b. Ḥudhāfah]] ﵁ with orders to hand it to the chief of al-Baḥrayn, who passed it on to Kisrā; when Kisrā had read it, he tore it up.[^bukh4424]
+
+## The wealth of al-Baḥrayn
+
+The Messenger of Allāh ﷺ sent [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ to al-Baḥrayn to bring its *jizyah*. When he returned with the wealth, the [[al-Anṣār|Anṣār]] heard of it and attended the dawn prayer with the Prophet ﷺ. He smiled when he saw them, told them to hope for what would please them, and said that it was not poverty that he feared for them, but that the world would be spread out for them as it had been for those before them, so that they would compete for it and it would destroy them as it had destroyed those others.[^bukh3158][^musl2961]
+
+Wealth from al-Baḥrayn was once brought to the Prophet ﷺ, more than had ever been brought to him, and he ordered it to be poured out in the mosque.[^s7.51] [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|Al-ʿAbbās]] ﵁ asked for a share, saying that he had ransomed both himself and ʿAqīl, and the Prophet ﷺ gave it to him in his garment.[^bukh3049] In a report missing its Companion narrator, al-ʿAlāʾ had sent this money from the land tax of al-Baḥrayn, and it was the first wealth carried to the Prophet ﷺ.[^s7.51]
+
+The Prophet ﷺ also promised [[Jābir b. ʿAbdillāh|Jābir]] ﵁ that when the wealth of al-Baḥrayn came he would give him "so much and so much and so much", but it had not come by the time he died.[^bukh2296][^musl2314]
+
+## Land grants
+
+The Prophet ﷺ called the Anṣār in order to grant them al-Baḥrayn, but they would not accept unless the like of it was granted to their brothers among the Emigrants, those of [[Quraysh]]. He told them that after him they would see others preferred over them, and bade them be patient until they met him.[^bukh3163][^bukh3794] According to one report, the offer followed his address to the Anṣār about the spoils of [[Ghazwat Ḥunayn|Ḥunayn]]: he wished to assign al-Baḥrayn to them alone, when it was the best land that had been conquered for him, and they answered that they had no need of worldly goods after him.[^s5.403]
+
+[[Furāt b. Ḥayyān]] ﵁ is also reported to have been granted land in al-Baḥrayn.[^i5.273]
+
+## Captives from al-Baḥrayn
+
+A man named in the report as Abū Asad brought captives from al-Baḥrayn to the Prophet ﷺ. Seeing one of the women weeping, the Prophet ﷺ asked what was wrong, and she said that the man had sold her son. He admitted that he had sold the boy among Banū ʿAbs, and the Prophet ﷺ told him to ride there himself and bring him back.[^s6.253]
+
+## After the Prophet ﷺ
+
+When the wealth of al-Baḥrayn reached [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ from al-ʿAlāʾ, he called on all who had been promised anything by the Prophet ﷺ, or were owed a debt by him, to come forward, and he paid Jābir.[^bukh2296][^musl2314] He sent [[Anas b. Mālik]] ﵁ to al-Baḥrayn with a document setting out the dues of *ṣadaqah*.[^bukh1454] When people of al-Baḥrayn apostatised, he sent al-ʿAlāʾ against them,[^b9.476] and [[Thumāmah b. Uthāl]] ﵁ fought the apostates alongside him.[^i1.526]
+
+Abū Bakr and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ kept al-ʿAlāʾ over al-Baḥrayn.[^i4.445] According to one report, ʿUmar removed him, gave the land to Qudāmah b. Maẓʿūn and then restored al-ʿAlāʾ to it.[^b10.054] ʿUmar also removed al-ʿAlāʾ and put Abū Hurayrah in his place.[^b10.149] He later removed both Abū Hurayrah and Qudāmah.[^s11.368][^s11.369]
+
+## References
+
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
+- *al-Bidāyah wa-l-Nihāyah*
+
+[^bukh892]: *Ṣaḥīḥ al-Bukhārī*, no. 892.
+[^bukh1454]: *Ṣaḥīḥ al-Bukhārī*, no. 1454.
+[^bukh2296]: *Ṣaḥīḥ al-Bukhārī*, no. 2296.
+[^bukh3049]: *Ṣaḥīḥ al-Bukhārī*, no. 3049.
+[^bukh3158]: *Ṣaḥīḥ al-Bukhārī*, no. 3158.
+[^bukh3163]: *Ṣaḥīḥ al-Bukhārī*, no. 3163.
+[^bukh3794]: *Ṣaḥīḥ al-Bukhārī*, no. 3794.
+[^bukh4371]: *Ṣaḥīḥ al-Bukhārī*, no. 4371.
+[^bukh4424]: *Ṣaḥīḥ al-Bukhārī*, no. 4424.
+[^musl2314]: *Ṣaḥīḥ Muslim*, no. 2314.
+[^musl2961]: *Ṣaḥīḥ Muslim*, no. 2961.
+[^s5.161]: *Subul al-Hudā*, 5:161, from al-Azharī.
+[^s5.403]: *Subul al-Hudā*, 5:402–403, from Muḥammad b. ʿUmar.
+[^s6.253]: *Subul al-Hudā*, 6:253, from ʿAbd al-Razzāq, from Jaʿfar, from Muḥammad b. ʿAlī b. al-Ḥusayn.
+[^s6.368]: *Subul al-Hudā*, 6:368, from Ibn Saʿd.
+[^s6.370]: *Subul al-Hudā*, 6:370.
+[^s6.372]: *Subul al-Hudā*, 6:372.
+[^s6.374]: *Subul al-Hudā*, 6:374.
+[^s7.51]: *Subul al-Hudā*, 7:51, from al-Bukhārī and Ibn Abī Shaybah.
+[^s11.364]: *Subul al-Hudā*, 11:364.
+[^s11.368]: *Subul al-Hudā*, 11:368.
+[^s11.369]: *Subul al-Hudā*, 11:369.
+[^s11.370]: *Subul al-Hudā*, 11:370, from Ibn Saʿd.
+[^i1.526]: *al-Iṣābah*, 1:526, from Ibn Isḥāq.
+[^i4.445]: *al-Iṣābah*, 4:445.
+[^i5.273]: *al-Iṣābah*, 5:273, from al-Baghawī.
+[^b9.476]: *al-Bidāyah wa-l-Nihāyah*, 9:476.
+[^b10.054]: *al-Bidāyah wa-l-Nihāyah*, 10:54, from Ibn Jarīr, from Sayf.
+[^b10.149]: *al-Bidāyah wa-l-Nihāyah*, 10:149.

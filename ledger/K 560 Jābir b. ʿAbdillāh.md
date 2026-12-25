@@ -2,7 +2,7 @@
 
 - pages read: K 560, 1244, 1351, 2236, 2296, 3891, 4051, 4052, 4053, 4101, 4154, 4577, 4899, 5367; M 1616, 2505.
 - taḥqīq: none taken.
-- feeds: Jābir b. ʿAbdillāh
+- feeds: Jābir b. ʿAbdillāh, al-Baḥrayn
 - skipped: chains; K 4154 (ledgered as K4154.01–02); the editors' notes to M 1616.
 - unsettled: K4053.01 (six daughters, against nine in K4052.01).
 

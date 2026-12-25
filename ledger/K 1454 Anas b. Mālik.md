@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 1454 (2:118), 1982 (3:41), 2805 (4:19), 2880 (4:33), 2893 (4:35–36).
 - taḥqīq: none.
-- feeds: Anas b. Mālik, Saʿd b. Muʿādh
+- feeds: Anas b. Mālik, Saʿd b. Muʿādh, al-Baḥrayn
 - skipped: chains of narrators; the parts of each report that do not concern Anas.
 - unsettled: none.
 

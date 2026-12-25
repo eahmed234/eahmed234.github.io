@@ -2,7 +2,7 @@
 
 - pages read: *Ṣaḥīḥ al-Bukhārī* nos. 2537, 3049, 3094, 4018; *Ṣaḥīḥ Muslim* no. 1757 with the editor's notes.
 - taḥqīq: the editor's note on the words of al-ʿAbbās in Muslim no. 1757 (M1757.03).
-- feeds: al-ʿAbbās b. ʿAbd al-Muṭṭalib
+- feeds: al-ʿAbbās b. ʿAbd al-Muṭṭalib, al-Baḥrayn
 - skipped: isnāds; the parts of the reports on the estate that do not bear on al-ʿAbbās; no. 4018 repeats no. 2537.
 - unsettled: none.
 
