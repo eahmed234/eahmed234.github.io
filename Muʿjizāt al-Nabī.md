@@ -19,9 +19,13 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (9:447–525); Ṣaḥīḥ al-B
 
 The miracles of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ reported by his Companions include water welling from between his fingers, a little food or water sufficing large numbers of people, a palm trunk that cried out when he left it, trees that moved at his word, mountains that shook beneath him and animals that submitted to him.[^bukh3572][^musl2040][^bukh2095][^musl3012][^bukh3686][^s9.510] Among them too is the [[Inshiqāq al-Qamar|splitting of the moon]] in two in his time, at which he said: "Bear witness."[^bukh3636] The reports differ widely in strength: some are in [[al-Bukhārī]] and [[Muslim]], and others have been judged weak or even forged.[^s9.492][^s9.521]
 
+## The revelation
+
+The Prophet ﷺ said that every prophet had been given signs such that people believed on them, and continued: "What I was given was a revelation that Allāh revealed to me, so I hope to have the most followers of them on the Day of Resurrection."[^bukh4981]
+
 ## Water from between his fingers
 
-[[Anas b. Mālik]] ﵁ related that the time of the afternoon prayer came while the Prophet ﷺ was at al-Zawrāʾ, a place in [[al-Madīnah al-Munawwarah|Madīnah]] near the mosque, and the people could find no water for ablution. He put his hand in a vessel, water sprang from between his fingers, and all of them made ablution. Asked their number, Anas said they were about three hundred.[^bukh3572][^musl2279][^s9.452] In another report Anas estimated them at between sixty and eighty,[^musl2279] and in one, from an outing with some of his Companions, he gave seventy or eighty.[^s9.448]
+[[Anas b. Mālik]] ﵁ related that the time of the afternoon prayer came while the Prophet ﷺ was at al-Zawrāʾ, a place in [[al-Madīnah al-Munawwarah|Madīnah]] near the mosque, and the people could find no water for ablution. He put his hand in a vessel, water sprang from between his fingers, and all of them made ablution. Asked their number, Anas said they were about three hundred.[^bukh3572][^musl2279][^s9.452] Another report of his names no place, and there he estimated them at between sixty and eighty.[^musl2279] Of a separate story, an outing with some of his Companions, Anas said that they were seventy or eighty.[^s9.448]
 
 [[Jābir b. ʿAbdillāh]] ﵄ told of the day of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when the people were thirsty and the only water was in a small leather vessel before the Prophet ﷺ. He put his hand in it, and water gushed between his fingers like springs, so that they drank and made ablution. "Had we been a hundred thousand it would have sufficed us," Jābir said; "we were fifteen hundred."[^bukh3576][^bukh4152] Jābir also saw water well from between his fingers on a journey on which not a drop could be found but a trace in an old water-skin: it filled a large bowl, and the people drank their fill.[^musl3012] [[ʿAbdullāh b. Masʿūd]] ﵁ related a similar occasion, on which the Prophet ﷺ called the people to "the blessed water".[^s9.447]
 
@@ -91,7 +95,15 @@ A wolf is reported to have spoken to a shepherd outside Madīnah and told him of
 
 A gazelle tied at a Bedouin's tent is said to have asked the Prophet ﷺ to let it go to suckle its young, returned as it had promised, and testified to his messengership when he had it freed. Some ḥadīth masters declared the report weak; others held that its many routes strengthen it. The report from Abū Saʿīd al-Khudrī, which has criticised narrators, was judged *gharīb* by Ibn Ḥajar, who would have graded it good had it been corroborated. No chain has been found for the popular statement that the gazelle greeted him with peace.[^s9.519][^s9.520]
 
-The report of a lizard that testified to him before a Bedouin was judged weak by al-Bayhaqī, false by al-Dhahabī, unsound in both chain and text by al-Muzanī and fabricated by Ibn Taymiyyah, while al-Ḥayḍarī held that it is weak but not to the degree of forgery.[^s9.520][^s9.521]
+The report of a lizard that testified to him before a Bedouin was judged weak by al-Bayhaqī, false by al-Dhahabī and fabricated by Ibn Taymiyyah, and has also been called unsound in both chain and text, while al-Ḥayḍarī held that it is weak but not to the degree of forgery.[^s9.520][^s9.521]
+
+## Healing
+
+On the day of [[Ghazwat Khaybar|Khaybar]] ʿAlī was suffering from his eyes. The Prophet ﷺ spat in them and supplicated for him, and he recovered as though he had never had any pain.[^bukh3009]
+
+## Answered supplication
+
+Anas related that in a year of drought a Bedouin rose while the Prophet ﷺ was preaching on a Friday and asked him to supplicate. He raised his hands when not a wisp of cloud was to be seen, and before he lowered them clouds had gathered like mountains. It rained until the following Friday, when he was told that buildings were falling and property was drowning. He said: "O Allāh, around us and not upon us", and wherever he pointed the clouds parted.[^bukh933]
 
 ## References
 
@@ -100,6 +112,9 @@ The report of a lizard that testified to him before a Bedouin was judged weak by
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
 
 [^bukh918]: *Ṣaḥīḥ al-Bukhārī*, no. 918.
+[^bukh933]: *Ṣaḥīḥ al-Bukhārī*, no. 933.
+[^bukh3009]: *Ṣaḥīḥ al-Bukhārī*, no. 3009.
+[^bukh4981]: *Ṣaḥīḥ al-Bukhārī*, no. 4981.
 [^bukh2095]: *Ṣaḥīḥ al-Bukhārī*, no. 2095.
 [^bukh2097]: *Ṣaḥīḥ al-Bukhārī*, no. 2097.
 [^bukh2718]: *Ṣaḥīḥ al-Bukhārī*, no. 2718.

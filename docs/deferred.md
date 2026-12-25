@@ -3586,3 +3586,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S9.449.08 — «هذه القصة غير حديث جابر وكان ذلك قبل قصة البئر»: which story is meant and what «ذلك» refers to; reading taken: the remark is left out of the note
 - 2026-12-24 · verify · S9.521.03 — «وقال المزني», followed by «وبالغ رفيقه ابن تيمية»: possibly a misprint for al-Mizzī; reading taken: "al-Muzanī", as printed
 - 2026-12-24 · verify · S9.521.05 — «الحيضري» (9:521) beside «القطب الحضرمي» (9:520): possibly one man under two spellings; reading taken: "al-Ḥayḍarī" for the lizard verdict, as printed
+- 2026-12-24 · fix · S9.521.03 — «وقال المزني» beside «رفيقه ابن تيمية» points to a misprint for al-Mizzī, which the page does not settle; reading taken: the note names no speaker for "unsound in both chain and text" (supersedes the verify line on S9.521.03)

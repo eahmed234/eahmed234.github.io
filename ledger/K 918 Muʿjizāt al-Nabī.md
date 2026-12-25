@@ -1,6 +1,6 @@
 # Muʿjizāt al-Nabī — the Ṣaḥīḥayn's reports
 
-- pages read: al-Bukhārī nos. 2, 3, 918, 2095, 2097, 2718, 2781, 2967, 3572, 3576, 3577, 3584, 3585, 3636, 3686, 4053, 4150, 4151, 4152, 6899; Muslim nos. 681, 715, 1632, 1856, 2040, 2279, 2280, 2977, 3012 (Ṣaḥīḥayn pass).
+- pages read: al-Bukhārī nos. 2, 3, 918, 2095, 2097, 2718, 2781, 2967, 3572, 3576, 3577, 3584, 3585, 3636, 3686, 4053, 4150, 4151, 4152, 6899, 933, 3009, 4981; Muslim nos. 681, 715, 1632, 1856, 2040, 2279, 2280, 2977, 3012 (Ṣaḥīḥayn pass).
 - taḥqīq: Muslim no. 1856, editor's note on the well of al-Ḥudaybiyah.
 - feeds: Muʿjizāt al-Nabī
 - skipped: isnāds; the parts of the camel reports on Jābir's marriage, the price's other versions and the law of sale; in Muslim no. 681 the missed prayer; not about this subject: al-Bukhārī nos. 2, 3, 6899 and Muslim nos. 1632, 2977.
@@ -351,3 +351,23 @@ Anas: the Prophet ﷺ went up Uḥud with Abū Bakr, ʿUmar and ʿUthmān, and i
 ### K3686.02 · matn · plain
 > فضربه برجله قال: اثبت أحد، فما عليك إلا نبي، … أو صديق، أو شهيدان
 He struck it with his foot and said: "Be firm, Uḥud: there is none upon you but a prophet, or a ṣiddīq, or two martyrs."
+
+### K4981.01 · matn · plain
+> ما من الأنبياء نبي إلا أعطي ما مثله آمن عليه البشر، وإنما كان الذي أوتيت وحيا أوحاه الله إلي، فأرجو أن أكون أكثرهم تابعا يوم القيامة
+Abū Hurayrah: the Prophet ﷺ said: "There was no prophet among the prophets but was given the like of which people believed on; what I was given was a revelation that Allāh revealed to me, so I hope to have the most followers of them on the Day of Resurrection."
+
+### K3009.01 · matn · plain
+> فقال: أين علي فقيل: يشتكي عينيه فبصق في عينيه ودعا له فبرأ كأن لم يكن به وجع
+Sahl b. Saʿd, on the day of Khaybar: he asked, "Where is ʿAlī?" and was told that his eyes were ailing; he spat in his eyes and supplicated for him, and he recovered as though he had had no pain.
+
+### K933.01 · matn · plain
+> فرفع يديه، وما نرى في السماء قزعة، فوالذي نفسي بيده، ما وضعها حتى ثار السحاب أمثال الجبال
+Anas: in a year of drought a Bedouin asked him, as he preached on a Friday, to supplicate; he raised his hands when not a wisp of cloud was seen in the sky, and had not lowered them before clouds rose like mountains.
+
+### K933.02 · matn · plain
+> فمطرنا يومنا ذلك، ومن الغد، وبعد الغد، والذي يليه حتى الجمعة الأخرى
+It rained on them that day and the following days until the next Friday.
+
+### K933.03 · matn · plain
+> فرفع يديه فقال: اللهم حوالينا ولا علينا. فما يشير بيده إلى ناحية من السحاب إلا انفرجت
+Asked again because buildings were falling and property was drowning, he raised his hands and said: "O Allāh, around us and not upon us", and whichever side of the clouds he pointed to parted.
