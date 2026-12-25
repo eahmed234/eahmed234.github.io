@@ -64,7 +64,7 @@ The Prophet ﷺ forbade reviling him. A brother of Waraqah had quarrelled with a
 
 ## Whether he was a Muslim
 
-Al-Ṭabarī, al-Baghawī, Ibn Qāniʿ, Ibn al-Sakan and others counted him among the Companions.[^i6.474] He is named with Zayd b. ʿAmr and Quss b. Sāʿidah among the *ḥunafāʾ* of the Jāhiliyyah, each of whom is judged in the ḥadīth to be a believer, with Paradise testified for him.[^s2.126]
+Al-Ṭabarī, al-Baghawī, Ibn Qāniʿ, Ibn al-Sakan and others counted him among the Companions.[^i6.474] In the judgement of al-Shaykh al-Suyūṭī, he was one of the *ḥunafāʾ* of the Jāhiliyyah, with Zayd b. ʿAmr and Quss b. Sāʿidah, each of whom is judged in the ḥadīth to be a believer and has Paradise testified for him.[^s2.126]
 
 It is said that he was the first man to accept Islam. Those who deny this hold that he lived to see the Prophet's ﷺ prophethood but not his messengership. Against this stands his testimony that the Prophet ﷺ was a prophet who had been sent, which is an explicit affirmation of the messengership. Al-Bulqīnī held that by it Waraqah was the first man to accept Islam, and al-ʿIrāqī followed him.[^s2.304]
 
@@ -72,7 +72,7 @@ It is said that he was the first man to accept Islam. Those who deny this hold t
 
 Ibn ʿAsākir knew of no one who said that Waraqah had accepted Islam.[^i6.475] A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] says that he died a Christian, but it has a weak narrator, ʿUthmān b. ʿAṭāʾ.[^i6.476][^s2.243] A view quoted in the editors' apparatus, that he followed the religion of ʿĪsā and died shortly before the Prophet's ﷺ mission, is questioned there too, since Bilāl was tortured only after he had accepted Islam.[^i6.476t]
 
-A report in which Waraqah asks the Prophet ﷺ how the one who came to him appeared, and is told that he came from the sky with wings of pearl, is transmitted through a weak narrator,[^i6.474] and Ibn ʿAsākir held that Ibn ʿAbbās, to whom it goes back, did not hear from Waraqah. Al-Ṭabarī took the man in it to be someone other than Waraqah b. Nawfal.[^i6.475]
+A report in which Waraqah asks the Prophet ﷺ how the one who came to him appeared, and is told that he came from the sky with wings of pearl, is transmitted through a weak narrator,[^i6.474][^i6.475] and Ibn ʿAsākir held that Ibn ʿAbbās, to whom it goes back, did not hear from Waraqah. Al-Ṭabarī took the man in it to be someone other than Waraqah b. Nawfal.[^i6.475]
 
 ## References
 
