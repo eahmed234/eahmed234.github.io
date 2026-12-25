@@ -12,7 +12,7 @@ nisbah:
   - "al-Salamī"
 tribe: "[[Juhaynah]]"
 confederacy: "Ally of [[Banū Salimah]] of the [[al-Anṣār|Anṣār]]"
-death: "54 AH in al-Shām; 80 AH is also reported"
+death: "54 AH in al-Shām; 51 AH and 80 AH are also reported"
 children:
   - "ʿAṭiyyah"
   - "ʿAmr"
@@ -26,7 +26,7 @@ tags:
   - sahabi
   - ansar
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:13–15, no. 4568); [[Subul al-Hudā war-Rashād]] (6:36–37, 104–106, 111–112); Ṣaḥīḥ Muslim, no. 1168"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:13–15, no. 4568); [[Subul al-Hudā war-Rashād]] (6:36–37, 104–106, 111–112); Ṣaḥīḥ Muslim, no. 1168; [[al-Bidāyah wa-l-Nihāyah]] (11:248)"
 ---
 
 # ʿAbdullāh b. Unays al-Juhanī (عبد الله بن أنيس الجهني)
@@ -57,11 +57,9 @@ Word reached the Prophet ﷺ that Sufyān b. Khālid b. Nubayḥ al-Hudhalī was
 
 He was also among the thirty men of [[Sariyyat ʿAbdillāh b. Rawāḥah ilā Usayr b. Rizām|the expedition of ʿAbdullāh b. Rawāḥah]] to [[Khaybar]] against Usayr b. Rizām, and carried Usayr on his camel when Usayr set out with them to go to the Prophet ﷺ. On the way Usayr reached for ʿAbdullāh's sword. ʿAbdullāh struck him down, and Usayr wounded him in the head with a stick. The Prophet ﷺ blew on the wound, which did not fester after that, wiped his face and prayed for him. He also cut him a piece of his staff as a sign by which he would know him on the Day of Resurrection; it was buried with ʿAbdullāh, against his skin.[^s6.111][^s6.112]
 
-### Khaybar and Tabūk
+### Khaybar
 
 ʿAbdullāh went out with the Prophet ﷺ [[Ghazwat Khaybar|to Khaybar]] with his wife, who was pregnant and gave birth on the way. The Prophet ﷺ told him to steep dates for her to drink, and she saw nothing she disliked. After the conquest the Prophet ﷺ made gifts to the women without assigning them shares, and gave to ʿAbdullāh's wife and the newborn child.[^s5.144]
-
-At [[Ghazwat Tabūk|Tabūk]], when the Prophet ﷺ asked after [[Kaʿb b. Mālik]], a man of Banū Salimah said that his two cloaks and his looking at his own sides had kept him back.[^bukh4418] The identity of the speaker is taken up below.
 
 ## Laylat al-Qadr
 
@@ -73,7 +71,7 @@ He narrated from the Prophet ﷺ. Those who narrated from him include his childr
 
 ## Death
 
-He died in al-Shām in the year 54,[^i4.14] in the caliphate of Muʿāwiyah.[^s5.144t] Al-Mizzī reported from Ibn Yūnus that he died in the year 80. It was objected that the passage of Ibn Yūnus concerns another man, whose entry al-Mizzī seems to have run into this one.[^i4.14] The year 80 is also judged an error.[^s5.144t]
+The well-known account is that he died in al-Shām in the year 54,[^i4.14] in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^s5.144t] He is also said to have died in the year 51, or in the year 80.[^b11.248] Al-Mizzī reported from Ibn Yūnus the date of 80. It was objected that the passage of Ibn Yūnus concerns another man, whose entry al-Mizzī seems to have run into this one.[^i4.14] The year 80 is also judged an error.[^s5.144t]
 
 He outlived [[Abū Qatādah al-Anṣārī|Abū Qatādah]]: about half a month after her father's death, Umm al-Banīn bint Abī Qatādah came to him as he lay ill and said, "Uncle, give my father greetings of peace from me."[^i4.14]
 
@@ -83,11 +81,11 @@ Several reports name an ʿAbdullāh b. Unays, and it is disputed which of them c
 
 **The expedition against Sufyān.** Muḥibb al-Dīn al-Ṭabarī was unsure which ʿAbdullāh b. Unays killed Sufyān. Al-Ṣāliḥī rejects the doubt: it was al-Juhanī, who is better known than the five Companions who share his name and his father's.[^s6.37]
 
-**The remark about Kaʿb.** Al-Wāqidī named the speaker as ʿAbdullāh b. Unays. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concludes that the man of Banū Salimah in the *Ṣaḥīḥ* is al-Juhanī.[^i4.13] Al-Wāqidī is also reported as saying that he was ʿAbdullāh b. Unays al-Salamī, not al-Juhanī.[^s5.474]
+**The remark about Kaʿb.** At [[Ghazwat Tabūk|Tabūk]], when the Prophet ﷺ asked after [[Kaʿb b. Mālik]], a man of Banū Salimah said that his two cloaks and his looking at his own sides had kept him back.[^bukh4418] Al-Wāqidī named the speaker as ʿAbdullāh b. Unays. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concludes that the man of Banū Salimah in the *Ṣaḥīḥ* is al-Juhanī.[^i4.13] Al-Wāqidī is also reported as saying that he was ʿAbdullāh b. Unays al-Salamī, not al-Juhanī.[^s5.474]
 
-**Laylat al-Qadr.** One narrator of the report calls him ʿAbdullāh b. Unays al-Sulamī. Ibn Ḥajar considers this an error for al-Juhanī, through whom the ḥadīth is known.[^i4.13]
+**Laylat al-Qadr.** One narrator of the report calls him ʿAbdullāh b. Unays al-Sulamī. Ibn Ḥajar thinks this an error for al-Juhanī, through whom the ḥadīth is known.[^i4.13]
 
-**The stoning.** A man who had confessed four times to adultery ran from his stoning, and ʿAbdullāh b. Unays met him, threw a camel's shank-bone at him and killed him.[^s9.203] Ibn Mandah's book identifies the man from whose stoning Māʿiz died as ʿAbdullāh b. Unays al-Aslamī. [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] allowed that this was al-Juhanī, which Ibn Ḥajar does not find far-fetched.[^i4.13]
+**The stoning.** A man who had confessed four times to adultery ran from his stoning, and ʿAbdullāh b. Unays met him, threw a camel's shank-bone at him and killed him.[^s9.203] Ibn Mandah's book identifies the man from whose stoning Māʿiz died as ʿAbdullāh b. Unays al-Aslamī. Abū Mūsā allowed that this was al-Juhanī, which Ibn Ḥajar does not find far-fetched.[^i4.13]
 
 **The Anṣārī and the Zuhrī.** A report from ʿAbdullāh b. Unays al-Anṣārī says that the Prophet ﷺ called for a water-skin on the day of Uḥud, told him to fold back its mouth and then drink. ʿAlī b. al-Madīnī, Khalīfah and others distinguished this man from al-Juhanī, while al-Baghawī, Ibn al-Sakan and others held them to be one. Ibn Ḥajar prefers the latter view.[^i4.15] A similar report comes from an ʿAbdullāh b. Unays al-Zuhrī. Abū Bakr b. ʿAlī set him apart from al-Juhanī; others held the two to be one, explaining that the Zuhrah in question are a branch of Juhaynah.[^i4.15]
 
@@ -99,6 +97,7 @@ Several reports name an ʿAbdullāh b. Unays, and it is disputed which of them c
 - *Ṣaḥīḥ Muslim*
 - *Subul al-Hudā war-Rashād*
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
 
 [^bukh4039]: *Ṣaḥīḥ al-Bukhārī*, no. 4039.
 [^bukh4418]: *Ṣaḥīḥ al-Bukhārī*, no. 4418.
@@ -118,3 +117,4 @@ Several reports name an ʿAbdullāh b. Unays, and it is disputed which of them c
 [^i4.13]: *al-Iṣābah*, nos. 4565, 4566, 4568 (4:13).
 [^i4.14]: *al-Iṣābah*, no. 4568 (4:14).
 [^i4.15]: *al-Iṣābah*, no. 4568 (4:15).
+[^b11.248]: *al-Bidāyah wa-l-Nihāyah*, 11:248; the year 51 from Ibn al-Jawzī.
