@@ -33,9 +33,11 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (11:237–250)"
 
 ## The testimony
 
-[[Saʿīd b. Zayd]] ﵁ reported that the Messenger of Allāh ﷺ said: "Ten of Quraysh are in Paradise", and named Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, al-Zubayr, Saʿd, Saʿīd, ʿAbd al-Raḥmān b. ʿAwf and Abū ʿUbaydah.[^s11.240] A report naming the same ten is also related from [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁.[^s11.239] Al-Tirmidhī graded a narration of Saʿīd's *ḥasan ṣaḥīḥ*; in its wording the Prophet ﷺ is himself counted among the ten.[^s11.239][^s11.240]
+[[Saʿīd b. Zayd]] ﵁ reported that the Messenger of Allāh ﷺ said: "Ten of Quraysh are in Paradise", and named Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, al-Zubayr, Saʿd, Saʿīd, ʿAbd al-Raḥmān b. ʿAwf and Abū ʿUbaydah.[^s11.240] The same report is also related from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵁.[^s11.240] A report naming the same ten is also related from [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁.[^s11.239] Al-Tirmidhī graded a narration of Saʿīd's *ḥasan ṣaḥīḥ*; in its wording the Prophet ﷺ is himself counted among the ten.[^s11.239][^s11.240]
 
-Saʿīd also related the testimony in the great mosque of al-Kūfah. He named eight and then "the follower of the believers"; when a man adjured him to say who that was, he said that it was himself, and mentioned the Messenger of Allāh ﷺ.[^s11.240]
+Saʿīd also related the testimony in the great mosque of al-Kūfah. He named eight and then "the follower of the believers"; when a man adjured him to say who that was, he answered that it was himself, "and the Messenger of Allāh ﷺ".[^s11.240]
+
+In another report from Saʿīd, Abū Bakr told the Prophet ﷺ that he wished he could see a man of the people of Paradise. The Prophet ﷺ answered that he was one, and when Abū Bakr said that he already knew this, named himself, Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, al-Zubayr, ʿAbd al-Raḥmān and Saʿd as of its people, adding that he could name the tenth if he wished.[^s11.240]
 
 ## Lineages
 
@@ -43,13 +45,13 @@ Each of the ten shares an ancestor with the Prophet ﷺ.
 
 | Companion | Lineage meets the Prophet's ﷺ at | Mother |
 | --- | --- | --- |
-| Abū Bakr | Murrah[^s11.238] | Umm al-Khayr Salmā bt. Ṣakhr[^i4.145] |
-| ʿUmar | [[Kaʿb b. Luʾayy]][^s11.238] | Ḥantamah bt. Hāshim b. al-Mughīrah[^i4.484] |
+| Abū Bakr | [[Murrah b. Kaʿb]][^s11.238] | Umm al-Khayr Salmā bt. Ṣakhr[^i4.145] |
+| ʿUmar | [[Kaʿb b. Luʾayy]][^s11.238] | Ḥantamah bt. Hāshim b. al-Mughīrah; also reported as bt. Hishām, Abū Jahl's sister[^i4.484] |
 | ʿUthmān | ʿAbd Shams b. ʿAbd Manāf[^s11.238] | Arwā bt. Kurayz[^i4.377] |
-| ʿAlī | ʿAbd al-Muṭṭalib b. Hāshim[^s11.238] | Fāṭimah bt. Asad b. Hāshim[^s11.238] |
-| Ṭalḥah | [[Murrah b. Kaʿb]][^s11.238] | al-Ṣaʿbah bt. al-Ḥaḍramī[^i3.430] |
-| al-Zubayr | Quṣayy[^s11.239] | [[Ṣafiyyah bint ʿAbd al-Muṭṭalib\|Ṣafiyyah bt. ʿAbd al-Muṭṭalib]], the Prophet's ﷺ paternal aunt[^s11.239] |
-| Saʿd | ʿAbd Manāf[^s11.239] | Ḥamnah bt. Sufyān b. Umayyah[^i3.62] |
+| ʿAlī | [[ʿAbd al-Muṭṭalib]] b. Hāshim[^s11.238] | Fāṭimah bt. Asad b. Hāshim[^s11.238] |
+| Ṭalḥah | Murrah b. Kaʿb[^s11.238] | al-Ṣaʿbah bt. al-Ḥaḍramī[^i3.430] |
+| al-Zubayr | [[Quṣayy b. Kilāb]][^s11.239] | [[Ṣafiyyah bint ʿAbd al-Muṭṭalib\|Ṣafiyyah bt. ʿAbd al-Muṭṭalib]], the Prophet's ﷺ paternal aunt[^s11.239] |
+| Saʿd | [[ʿAbd Manāf b. Quṣayy]][^s11.239] | Ḥamnah bt. Sufyān b. Umayyah[^i3.62] |
 | Saʿīd | Kaʿb b. Luʾayy[^s11.239] | Fāṭimah bt. Baʿjah al-Khuzāʿiyyah[^s11.239] |
 | ʿAbd al-Raḥmān | [[Kilāb b. Murrah]][^s11.239] | named as Ṣafiyyah, al-Ṣafāʾ or al-Shifāʾ[^i4.290] |
 | Abū ʿUbaydah | [[Fihr b. Mālik]][^s11.239] | Umaymah bt. Ghanm[^i3.475] |
@@ -103,4 +105,4 @@ The reports do not all name the same ten. In al-Tirmidhī's wording from Saʿīd
 [^i4.145]: *al-Iṣābah*, 4:145.
 [^i4.290]: *al-Iṣābah*, 4:290.
 [^i4.377]: *al-Iṣābah*, 4:377.
-[^i4.484]: *al-Iṣābah*, 4:484, from Ibn al-Zubayr.
+[^i4.484]: *al-Iṣābah*, 4:484; "bt. Hāshim" from Ibn al-Zubayr, "bt. Hishām" from Abū Nuʿaym by way of Ibn Isḥāq.

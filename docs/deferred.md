@@ -4099,3 +4099,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S11.240.06, S11.241.08, S11.248.07 — garbled wordings («عرضت عليك لتسمينه»; reports run together; «فاستهلها … بقوة الخلافة»); reading taken: only the clear words
 - 2026-12-25 · rewrite · S11.239.06, I4.290.04 — *Subul* names ʿAbd al-Raḥmān b. ʿAwf's mother «الشناء», *al-Iṣābah* Ṣafiyyah, al-Ṣafāʾ or al-Shifāʾ; reading taken: the *Iṣābah* forms only
 - 2026-12-25 · rewrite · S11.239.04, I3.62.03 — *Subul* prints Saʿd's mother «حمزة», *al-Iṣābah* «حمنة»; reading taken: Ḥamnah
+- 2026-12-25 · verify · S11.238.07 — the page has Abū Bakr's line meet the Prophet's ﷺ both at Kaʿb b. Luʾayy and at Murrah; reading taken: Murrah
+- 2026-12-25 · verify · S11.238.12, I3.430.08 — *Subul* calls Ṭalḥah's mother al-Ṣaʿbah «بنت أخت العلاء», *al-Iṣābah* the sister of al-ʿAlāʾ b. al-Ḥaḍramī; reading taken: al-Ṣaʿbah bt. al-Ḥaḍramī
