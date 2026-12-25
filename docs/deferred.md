@@ -3720,3 +3720,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S7.255.01, S7.253.03, S7.266.07 — which verse of the *Musabbiḥāt* Yaḥyā named, and the outcome of ʿUmar's weighing against ʿUthmān; reading taken: only Ibn Kathīr's verse is given, and no outcome of that weighing
 - 2026-12-25 · verify · S7.258.01 — «شر الكبر» is unvocalised (old age or pride); reading taken: old age
 - 2026-12-25 · verify · S7.258.07 — «ما عملت فيه من سيئة» can be read as the speaker or as Allāh's creation acting; reading taken: what he did in the night that had come
+- 2026-12-25 · fix · *Subul* 7:257, 7:258 — «فجاءة الخير» in a prayer for refuge looks odd (sudden good), though printed on both pages; reading taken: "sudden good and sudden evil", as printed
+- 2026-12-25 · fix · *Subul* 7:253, 7:255 (S7.253.03, S7.255.01) — Yaḥyā b. Abī Kathīr is given as pointing to the end of al-Ḥashr on 7:253 (wording unclear) and as agreeing with Ibn Kathīr on 7:255; reading taken: only Ibn Kathīr's verse, attributed to him alone

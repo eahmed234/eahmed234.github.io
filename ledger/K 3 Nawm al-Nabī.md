@@ -300,3 +300,17 @@ Some of the Muslims said: "O Messenger of Allāh, and the children of the polyth
 ### K7047.17 · matn · plain
 > وأما القوم الذين كانوا شطر منهم حسنا وشطر منهم قبيحا، فإنهم قوم خلطوا عملا صالحا وآخر سيئا، تجاوز الله عنهم.
 "The people half of whom was beautiful and half ugly are people who mixed a good deed with another that was bad; Allāh pardoned them."
+
+## Seeing the Prophet ﷺ in a dream
+
+### K6993.01 · matn · plain
+> «من رآني في المنام فسيراني في اليقظة، ولا يتمثل الشيطان بي»
+Abū Hurayrah: the Prophet ﷺ said: "Whoever sees me in a dream will see me while awake, and Satan does not take my likeness."
+
+### K6994.01 · matn · plain
+> «من رآني في المنام فقد رآني، فإن الشيطان لا يتخيل بي
+Anas: the Prophet ﷺ said: "Whoever sees me in a dream has seen me, for Satan does not take my form."
+
+### K6996.01 · matn · plain
+> «من رآني فقد رأى الحق»
+Abū Qatādah: the Prophet ﷺ said: "Whoever has seen me has seen the truth."

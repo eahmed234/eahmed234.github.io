@@ -22,7 +22,7 @@ When the Prophet ﷺ went to bed he put his hand under his cheek and called on A
 
 [[Abū Barzah al-Aslamī|Abū Barzah]] ﵁ said that he disliked sleeping before the night prayer and talking after it,[^bukh568] and ʿĀʾishah that he did not sleep before it nor sit up talking afterwards.[^s7.251] It is also reported that one night he told his wives a story, and one of them said it was like a tale of Khurāfah. He answered that Khurāfah had been a man of Banū ʿUdhrah whom the jinn captured in the Jāhiliyyah; on returning after a long time among them he told people of the wonders he had seen.[^s7.249] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ said, in a report with trustworthy narrators, that the Prophet ﷺ would talk into the night at [[Abū Bakr al-Ṣiddīq|Abū Bakr]]'s ﵁ about a matter of the Muslims' affairs, and that ʿUmar was with him.[^s7.249]
 
-He would not sit in a dark house until a lamp was lit for him.[^s7.249] One report of this has in its chain Jābir al-Juʿfī, a narrator judged abandoned.[^s7.249t] In summer he went out of the house on the eve of Friday, and in winter he went in on the eve of Friday.[^s7.250]
+He would not sit in a dark house until a lamp was lit for him.[^s7.249] One report of this has in its chain Jābir al-Juʿfī, a narrator judged abandoned.[^s7.249t] When summer came he moved out of the house on a Friday eve, and when winter came he moved back indoors on a Friday eve.[^s7.250]
 
 If he wished to sleep while in a state of major impurity, he washed his private part and performed the ablution as for prayer.[^bukh288] One narration adds that he performed *tayammum*, which may have been for times when water was hard to find, though other explanations have been given.[^s7.249] ʿĀʾishah also reported that when he wished to sleep he performed the ablution as for prayer. It is reported that he once rose in the night, relieved himself, washed his face and hands, and then slept.[^s7.250]
 
@@ -72,7 +72,9 @@ He divided dreams into three: the good dream, which is glad tidings from Allāh;
 
 The dream of the believer, or the good dream of a righteous man, is one of forty-six parts of prophethood.[^bukh6983][^bukh6987] Other reports give forty-five parts, adding that as time draws near a Muslim's dream will hardly be false and that the truest dreams are those of the most truthful in speech,[^musl2263] or seventy parts.[^musl2265]
 
-"Nothing remains of prophethood except the glad tidings," he said, and when asked what these were: "The good dream."[^bukh6990] He also said this during his final illness, drawing back the curtain with his head bound while the people stood in rows behind Abū Bakr: what remained was the good dream that a Muslim sees or that is seen for him.[^musl479] It is also narrated that whoever sees him in a dream will not enter the Fire.[^s7.266]
+"Nothing remains of prophethood except the glad tidings," he said, and when asked what these were: "The good dream."[^bukh6990] He also said this during his final illness, drawing back the curtain with his head bound while the people stood in rows behind Abū Bakr: what remained was the good dream that a Muslim sees or that is seen for him.[^musl479] 
+
+Of being seen in a dream he said: "Whoever sees me in a dream has seen me, for Satan does not take my form."[^bukh6994] In another report such a person "will see me while awake",[^bukh6993] and in another, "Whoever has seen me has seen the truth."[^bukh6996] It is also narrated that whoever sees him in a dream will not enter the Fire.[^s7.266]
 
 ## Dreams told to him
 
@@ -102,7 +104,7 @@ In a report with the narrators of the Ṣaḥīḥ, [[Jibrīl]] ﵇ led him up a
 
 In another dream he entered Paradise and heard [[Bilāl b. Rabāḥ|Bilāl]] ﵁ moving ahead of him. Its highest people were the poor of the [[al-Muhājirūn|Muhājirūn]] and the children of the Muslims, and the fewest were the rich, held at the gate for their reckoning, and women, distracted by gold and silk. He was weighed against his whole community and outweighed it, as did Abū Bakr and ʿUmar after him. [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ was slow to arrive, held back by the reckoning of his great wealth.[^s7.264] He also told of being given keys and scales, in which he, Abū Bakr, ʿUmar and ʿUthmān each in turn outweighed the community.[^s7.264]
 
-He dreamed of drawing water while black and dust-white sheep came to him. Abū Bakr drew a bucket or two with some weakness, and Allāh forgives him; then ʿUmar took over, the bucket grew great, and he gave all their fill. The Prophet ﷺ interpreted the black sheep as the Arabs and the dust-white ones as non-Arabs.[^s7.264] One narrator in this report's chain, ʿAlī b. Zayd, was judged trustworthy but of poor memory.[^s7.264t] In a report with trustworthy narrators, he saw himself in a strong coat of mail and saw cattle being slaughtered, and interpreted the mail as [[al-Madīnah al-Munawwarah|Madīnah]].[^s7.264] He also saw a ram mounted behind him and the hilt of his sword broken, and took it to mean that he would kill the leader of the squadron.[^s7.265] In another report with trustworthy narrators, he saw the sons of al-Ḥakam leaping on his pulpit; in the morning he seemed angry, and he was not seen to laugh again before he died.[^s7.265]
+He dreamed of drawing water while black and dust-white sheep came to him. Abū Bakr drew a bucket or two with some weakness, and Allāh forgives him; then ʿUmar took over, the bucket grew great, and he gave all their fill. The Prophet ﷺ interpreted the black sheep as the Arabs and the dust-white ones as non-Arabs.[^s7.264] One narrator in this report's chain, ʿAlī b. Zayd, was judged trustworthy but of poor memory.[^s7.264t] In a report with trustworthy narrators, he saw himself in a strong coat of mail and saw cattle being slaughtered, and interpreted the mail as [[al-Madīnah al-Munawwarah|Madīnah]].[^s7.264] He also saw a ram mounted behind him and the hilt of his sword broken, and interpreted this as meaning that he would kill the leader of the squadron; a further interpretation followed, which the narrator ʿAffān did not know.[^s7.265] In another report with trustworthy narrators, he saw the sons of al-Ḥakam leaping on his pulpit; in the morning he seemed angry, and he was not seen to laugh again before he died.[^s7.265]
 
 ## References
 
@@ -127,6 +129,9 @@ He dreamed of drawing water while black and dust-white sheep came to him. Abū B
 [^bukh6983]: *Ṣaḥīḥ al-Bukhārī*, no. 6983.
 [^bukh6987]: *Ṣaḥīḥ al-Bukhārī*, no. 6987.
 [^bukh6990]: *Ṣaḥīḥ al-Bukhārī*, no. 6990.
+[^bukh6993]: *Ṣaḥīḥ al-Bukhārī*, no. 6993.
+[^bukh6994]: *Ṣaḥīḥ al-Bukhārī*, no. 6994.
+[^bukh6996]: *Ṣaḥīḥ al-Bukhārī*, no. 6996.
 [^bukh7030]: *Ṣaḥīḥ al-Bukhārī*, no. 7030.
 [^bukh7031]: *Ṣaḥīḥ al-Bukhārī*, no. 7031; the closing statement is al-Zuhrī's.
 [^bukh7044]: *Ṣaḥīḥ al-Bukhārī*, no. 7044.
