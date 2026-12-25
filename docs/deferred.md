@@ -245,6 +245,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S2.273.04, S2.273.05 — Ibn Kathīr's «ميكائيل» against al-Shaʿbī's Isrāfīl, which the author corrects; reading taken: Isrāfīl for al-Shaʿbī's report, Ibn Kathīr's wording only as his.
 - 2026-12-08 · verify · S2.250.05 — «والأول الصحيح الذي عليه الجمهور» after Ibn Ẓafar's good/evil claim: "the first" may mean the nāmūs-as-keeper-of-the-secret view or Ibn Ẓafar's own claim; reading taken: the note repeats the page's words ("the first is the sound view") and gives the claim as Ibn Ẓafar's.
 
+- 2026-12-25 · fix · S 2:229 (S2.229.05) — «قال السهيلي في بعض السمندات» is unclear in print, but may mean he reports it from some reports rather than identifying the stone himself; reading taken: "al-Suhaylī mentioned that it is said, in some reports, that the stone was the Black Stone".
+
 ## al-Hijrah ilā al-Ḥabashah
 - 2026-12-08 · ledger · S2.391.06 — the Najāshī says «والذي جاء به موسى» (Mūsā) where the context is ʿĪsā; reading taken: as printed, "what Mūsā brought", no correction.
 - 2026-12-08 · rewrite · S2.364.14, S2.365.11 — al-Walīd b. al-Mughīrah is the one polytheist who did not prostrate (2:364) but is named among those who prostrated in the news reaching al-Ḥabashah (2:365); reading taken: both given as printed, in the disputes section, no reconciliation.
