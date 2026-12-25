@@ -23,11 +23,11 @@ Najrān is a town of al-Yaman that was a dwelling of Christians.[^s2.422][^s5.29
 
 ## Location
 
-Najrān lies between [[Makkah]] and al-Yaman, about seven stages from [[Makkah al-Mukarramah|Makkah]].[^s2.422] It was named after Najrān b. Zayd b. Sabaʾ,[^s6.232] and al-Madān was an idol there.[^s6.232] One report describes its valley as a day's journey long for a fast rider, with seventy-three villages and a hundred thousand fighting men.[^s6.416]
+Najrān lies between [[Makkah]] and al-Yaman, about seven stages from [[Makkah al-Mukarramah|Makkah]].[^s2.422] It was named after Najrān b. Zayd b. Sabaʾ and was conquered in the year 10 AH, and al-Madān was an idol there.[^s6.232] One report describes its valley as a day's journey long for a fast rider, with seventy-three villages and a hundred thousand fighting men.[^s6.416]
 
 ## Before the hijrah
 
-In an account of the ancestors of the Arabs, [[Muḍar b. Nizār|Muḍar]] and his brothers were told by their father to take any dispute over his estate to al-Afʿā al-Jurhumī, who was at Najrān, and they travelled there to him.[^s1.290] It is reported that the bishop of Najrān, sitting with [[ʿAbd al-Muṭṭalib]] in the Ḥijr, spoke of a prophet still to come from the children of Ismāʿīl whose birthplace was that town, and that on seeing the child Muḥammad ﷺ he said, "This is he."[^s2.130] [[ʿUrwah b. Masʿūd al-Thaqafī|ʿUrwah b. Masʿūd]] ﵁ related that when he went to Najrān to trade, before the Prophet ﷺ had appeared, its bishop, a friend of his, told him that the time had come for a prophet to arise from the people of the sanctuary.[^s2.191]
+A report about the sons of Nizār tells that their father told [[Muḍar b. Nizār|Muḍar]] and his brothers to take any dispute over his estate to al-Afʿā al-Jurhumī, who was at Najrān, and that they travelled there to him.[^s1.290] It is also reported that the bishop of Najrān, sitting with [[ʿAbd al-Muṭṭalib]] in the Ḥijr, spoke of a prophet still to come from the children of Ismāʿīl, saying "this town is his birthplace", and that on seeing Muḥammad ﷺ he said, "This is he."[^s2.130] [[ʿUrwah b. Masʿūd al-Thaqafī|ʿUrwah b. Masʿūd]] ﵁ is reported to have said that when he went to Najrān to trade, before the Prophet ﷺ had appeared, its bishop, a friend of his, told him that the time had come for a prophet to arise from the people of his sanctuary.[^s2.191]
 
 The chiefs of Najrān are said to have handed down books among themselves. When the chief of the Prophet's ﷺ time stumbled and his son cursed the Prophet, the father forbade him, saying that the man was a prophet named in the books; after his father's death the son found the mention of him there and accepted Islam.[^s2.194] While the Prophet ﷺ was still in Makkah, about twenty Christians came to him, heard the Qurʾān and believed in him; it is said that they were of Najrān.[^s2.421]
 
@@ -69,9 +69,9 @@ The Prophet ﷺ wore a Najrānī cloak with a thick border, by which a Bedouin o
 [^bukh4380]: *Ṣaḥīḥ al-Bukhārī*, no. 4380.
 [^bukh6088]: *Ṣaḥīḥ al-Bukhārī*, no. 6088.
 [^musl2135]: *Ṣaḥīḥ Muslim*, no. 2135.
-[^s1.290]: *Subul al-Hudā*, 1:290.
+[^s1.290]: *Subul al-Hudā*, 1:289–290.
 [^s2.130]: *Subul al-Hudā*, 2:130, from Abū Nuʿaym, from al-Wāqidī and his teachers.
-[^s2.191]: *Subul al-Hudā*, 2:191.
+[^s2.191]: *Subul al-Hudā*, 2:191, from Ibn Ẓafar, *Khabar al-Bishar*.
 [^s2.194]: *Subul al-Hudā*, 2:194, from Ibn Hishām.
 [^s2.421]: *Subul al-Hudā*, 2:421, from Ibn Isḥāq.
 [^s2.422]: *Subul al-Hudā*, 2:422.

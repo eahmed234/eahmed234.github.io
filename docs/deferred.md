@@ -4617,3 +4617,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Najrān
 - 2026-12-25 · rewrite · B 9:428 — al-Aswad al-ʿAnsī is reported to have taken Najrān before the Prophet's ﷺ death, but *al-Bidāyah* is cited only for events after it; reading taken: not in the note
 - 2026-12-25 · rewrite · I4.495.10 — a campaign of "Najrān" in Ibn ʿAbd al-Barr's list of Ibn Umm Maktūm's deputyships may be Buḥrān (cf. S 4:178, which prints Najrān for it); reading taken: not in the note
+- 2026-12-25 · verify · S 2:194 — the story of the chief of Najrān and his son is undated, so the son's acceptance of Islam may not precede the hijrah; reading taken: left under "Before the hijrah" with no date stated in the text
