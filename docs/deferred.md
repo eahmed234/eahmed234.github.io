@@ -4439,3 +4439,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I6.296.04 — «ولهما أمثال هذا» does not name the two; reading taken: "the two of them", no names in the text
 - 2026-12-25 · ledger · I6.297.04 — «ثم دعا رجلا عاقلا ثم لم يدع» reads as though words are missing; reading taken: rendered as printed
 - 2026-12-25 · ledger · I6.297.08 — speaker of «قال: وكانت البغلة والحمار» not named; reading taken: "he said", no speaker named
+- 2026-12-25 · rewrite · I8.311.02, S11.349.04, S11.408.53 — the eunuch Maʾbūr is Māriyah's brother in one report and (as «مايور») said to be her cousin in another; reading taken: one man, both relationships given as reports
+- 2026-12-25 · rewrite · S11.349.03 — «وأختها سيرين وقيسرى» leaves unclear who Qaysarā is; reading taken: not mentioned
