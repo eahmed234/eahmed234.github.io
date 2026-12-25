@@ -3567,3 +3567,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.133.03 — the headings jump from "eighth" to "tenth" (editors: so in all manuscripts); reading taken: as printed
 - 2026-12-24 · ledger · S8.141.08 — the question to Anas about qunūt before or after bowing has no answer in the print; reading taken: the question only, no answer supplied
 - 2026-12-24 · ledger · S8.143.05 — the editors' footnote on «أحمر بن جزي» describes Aḥmar mawlā Umm Salamah, perhaps another man; reading taken: "Aḥmar b. Juzayy", the identification not used
+- 2026-12-24 · ledger · S8.152.08 — the print has «الله إنا نسألك» where «اللهم» is expected; reading taken: "O Allāh"
+- 2026-12-24 · ledger · S8.154.08 — the closing quotation mark of ʿAlī's saying falls after the grading of Abū Shaybah; reading taken: the grading is not ʿAlī's words
+- 2026-12-24 · ledger · S8.156.10 — a *tanbīh* headed «التاسع» stands where the seventh is expected; reading taken: "headed ninth"
+- 2026-12-24 · ledger · S8.157.06 — the gloss on «حذو منكبيه» ends «قربهما هنيهة», apparently defective; reading taken: "near them" only
+- 2026-12-24 · ledger · S8.159.04 — «عنه أيضا» follows Abū Mālik al-Ashʿarī, though another Companion may be meant (also S8.159.05); reading taken: "from him", no name
+- 2026-12-24 · ledger · S8.161.04 — the report of ʿAmr b. Umayyah al-Ḍamrī has no text; reading taken: no content claimed
+- 2026-12-24 · ledger · S8.162.01 — the gloss on «أهضبوا» runs into «اقتادوا», and the report itself glosses it «تكلموا»; reading taken: the report's gloss
