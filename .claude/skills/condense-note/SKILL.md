@@ -53,10 +53,12 @@ argument; a *qīla* keeps its "it is said" in half a clause.
    by you on the page now. Joining two sentences may not add "so", "then" or a motive. Where you reword a claim closely,
    or a name's spelling or vowels look odd, open the page (the glossary at the end of a *Subul* chapter gives vowels:
    that is how Ḥunayn's Muḥallim, Nahīk and Bajād were put right). Nothing from general knowledge.
-4. Write it once, in one Write: frontmatter unchanged (except a value that contradicts the page); title and epithet line;
+4. Write it once, in one Write: frontmatter unchanged, except a value that contradicts the page and
+   `primary_source`, which names the chapter and the main Ṣaḥīḥayn reports you now lead with; title and epithet line;
    a lead of five to eight sentences that tells the whole event; plain `##` sections; short paragraphs of one subject;
    sentences of 15–20 words. Vary them: no run of clipped sentences. Facts are stated, attribution is in the footnote
-   definition ("; from Ibn Isḥāq", "; related by Aḥmad with a sound chain"). Honorific after the first mention of each
+   definition ("; from Ibn Isḥāq", "; related by Aḥmad with a sound chain"). A sentence that opens with a linked
+   "al-…" name shows a capital: `[[al-Zubayr b. al-ʿAwwām|Al-Zubayr b. al-ʿAwwām]]`. Honorific after the first mention of each
    Companion; none for those not then or ever Muslim. `docs/coverage.md`, "event", is what must be there.
 5. Drop footnote definitions no longer used; keep the rest in page order. Every link target of the old note that the new
    text still mentions stays linked.

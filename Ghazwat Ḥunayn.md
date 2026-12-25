@@ -25,7 +25,7 @@ casualties_enemy: "Seventy men of Banū Mālik of Thaqīf were killed under thei
 spoils: "Six thousand captives, twenty-four thousand camels, more than forty thousand sheep and four thousand *ūqiyyah* of silver"
 outcome: "The polytheists were routed; their women, children and wealth were taken as booty"
 quranic_reference: "[[Sūrat al-Tawbah]] (9:25–26)"
-primary_source: "*Subul al-Hudā*, 5:310–381"
+primary_source: "*Subul al-Hudā*, 5:310–381; *Ṣaḥīḥ al-Bukhārī*, nos. 4315, 4317, 4321, 4323; *Ṣaḥīḥ Muslim*, nos. 1754, 1775–1777, 1809"
 ---
 
 # Ghazwat Ḥunayn (غزوة حنين)
