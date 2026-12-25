@@ -4353,3 +4353,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · K 2844 — «إني أرحمها قتل أخوها معي» (of Umm Sulaym) does not say which brother, and S 6:62 lists two killed at Biʾr Maʿūnah; reading taken: the saying is not used in Ḥarām's note
 - 2026-12-25 · verify · K2801.01 — the print has people of Banū Sulaym sent to Banū ʿĀmir, against M677.03 (men of the Anṣār); reading taken: the Anṣār, as in Muslim, the other left out
 - 2026-12-25 · verify · K4091.05 — the print reads «وهو رجل أعرج» of Ḥarām, apparently a misplaced wāw; reading taken: the lame man is one of Ḥarām's companions
+
+## Shujāʿ b. Wahb
+- 2026-12-25 · ledger · I3.256.01 — the nasab has «كبير» where the editors' note at *Subul* 6:77 (S6.77.33) prints «كثير»; reading taken: Kabīr, as printed in *al-Iṣābah*
+- 2026-12-25 · ledger · I3.256.07 — the sense of «وكذا قال الواقدي: عن شمر، عن الزهري» is unclear; reading taken: al-Wāqidī said the like of the report that he was sent to Jabalah, the chain left as printed
