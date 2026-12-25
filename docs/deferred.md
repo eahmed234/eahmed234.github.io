@@ -4096,3 +4096,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S11.371.03 — 11:371 has Nuʿmān as qayl of Dhū Yazan and Zurʿah as Dhū Ruʿayn, the reverse of 6:323; reading taken: each as printed
 - 2026-12-25 · ledger · S11.371.07 — chapter headed Mālik b. ʿAbdillāh though its text is on Mālik b. Murārah; reading taken: heading kept as printed, with a note
 - 2026-12-25 · ledger · S11.372.05 — «قد أفاد أسرك» is unclear; reading taken: clause not rendered
+- 2026-12-25 · rewrite · S6.324.04 — the letter's «أنك أسلمت من أول حمير» does not name its addressee, though it follows the message to Zurʿah; reading taken: "its recipient", not named
+- 2026-12-25 · rewrite · K 3190, K 4386 — the old note cited these, which speak of people of Yemen, not of Ḥimyar, and no page read joins them to this delegation or to Nāfiʿ b. Zayd (S6.415.03); reading taken: left out
