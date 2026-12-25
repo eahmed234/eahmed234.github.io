@@ -3996,3 +3996,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S6.88.11, S6.89.25 — the heading gives Jumādā al-Ākhirah of year six, while *Zād al-Maʿād* puts the expedition after al-Ḥudaybiyah; reading taken: both reported, no year tag
 - 2026-12-25 · fix · S 6:88 — «غطفان» is listed among the clans that had gathered when Rifāʿah brought the letter; the page does not say it is the Ghaṭafān of the vault's note; reading taken: the name stands unlinked
 - 2026-12-25 · fix · S 6:88, 6:90 — the narrative prints «عوص», the chapter's gloss spells «عوض» with ḍād; reading taken: ʿAwṣ, as in the narrative
+## Abū Salamah b. ʿAbd al-Asad
+- 2026-12-25 · verify · I4.132.01 — he is called the first to emigrate with his wife to al-Ḥabashah and then to Madīnah, while Ibn Isḥāq (I8.404–405, S 3:224) has him reach Madīnah without her; reading taken: only the priority in al-Ḥabashah (S 11:187) and in reaching Madīnah (S 3:224) is stated

@@ -15,7 +15,8 @@ children:
   - Salamah
   - ʿUmar
   - Zaynab
-  - Ruqayyah or Durrah
+  - Ruqayyah (in one account)
+  - Durrah (in another account)
 relation: Son of the Prophet's ﷺ paternal aunt and his brother by nursing
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
@@ -54,7 +55,7 @@ He emigrated to [[Abyssinia|al-Ḥabashah]] with Umm Salamah; they took part in 
 
 He emigrated to Madīnah a year before the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]].[^s3.224] When he set out with his wife and their son, her clan, Banū al-Mughīrah, took her from him, and his own clan, Banū ʿAbd al-Asad, took the boy. He went on to Madīnah without them.[^i8.404][^i8.405] Umm Salamah was held in Makkah for about a year before she was allowed to join him.[^s3.224]
 
-He is reported as the first of the Companions to arrive in Madīnah.[^s3.224] Al-Barāʾ b. ʿĀzib ﵁, however, said that the first to come to them were [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵄.[^bukh3924] In [[al-Muʾākhāh|the brotherhood]] the Prophet ﷺ paired him with Saʿd b. Khaythamah ﵁.[^s3.366]
+He is reported as the first of the Companions to arrive in Madīnah.[^s3.224] [[al-Barāʾ b. ʿĀzib|Al-Barāʾ b. ʿĀzib]] ﵁, however, said that the first to come to them were [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵄.[^bukh3924] In [[al-Muʾākhāh|the brotherhood]] the Prophet ﷺ paired him with Saʿd b. Khaythamah ﵁.[^s3.366]
 
 ## Campaigns
 
@@ -62,11 +63,11 @@ The Prophet ﷺ left Abū Salamah as his deputy over Madīnah during the expedit
 
 ### Expedition to Qaṭan
 
-News reached the Prophet ﷺ that Ṭulayḥah and Salamah, sons of Khuwaylid, were calling their people to war against him. He put Abū Salamah in command of an [[Sariyyat Abī Salamah ilā Qaṭan|expedition]], tied a banner for him, and ordered him to raid [[Banū Asad]] before their forces could gather against the Muslims.[^s6.34] The expedition set out at the start of Muḥarram, thirty-five months after the [[al-Hijrah ilā al-Madīnah|hijrah]], with a hundred and fifty men; [[Ibn Saʿd]] places it in Ṣafar of year 4.[^s6.34][^i4.133] The enemy scattered before them, and Abū Salamah brought captured camels and sheep back to Madīnah without any fighting.[^s6.34] He was away twenty-nine nights.[^s11.187]
+News reached the Prophet ﷺ that Ṭulayḥah and Salamah, sons of Khuwaylid, were calling their people to war against him. He put Abū Salamah in command of an [[Sariyyat Abī Salamah ilā Qaṭan|expedition]], tied a banner for him, and ordered him to raid [[Banū Asad]] before their forces could gather against the Muslims.[^s6.34] The expedition set out at the start of Muḥarram, thirty-five months after the [[al-Hijrah ilā al-Madīnah|hijrah]], with a hundred and fifty men; [[Ibn Saʿd]] places it in Ṣafar of year 4.[^s6.34][^i4.133] The enemy scattered before them, and Abū Salamah brought captured camels and sheep back to Madīnah, and met no fighting.[^s6.34][^s4.14] Masʿūd b. ʿUrwah is also reported to have been killed in the expedition.[^s6.34] Abū Salamah was away twenty-nine nights.[^s11.187]
 
 ## The ḥadīth on calamity and his death
 
-Umm Salamah heard the Prophet ﷺ say that when a Muslim struck by a calamity says "We belong to Allāh and to Him we return; O Allāh, reward me in my calamity and give me in its place something better than it", Allāh gives him something better.[^musl918] In another report it was Abū Salamah who brought her these words from the Prophet ﷺ.[^i4.132]
+Umm Salamah heard the Prophet ﷺ say that when a Muslim struck by a calamity says "We belong to Allāh and to Him we return; O Allāh, reward me in my calamity and give me in its place something better than it", Allāh gives him something better.[^musl918] In another report it was Abū Salamah who told her that he had heard the Prophet ﷺ say that no one struck by a calamity says "We belong to Allāh and to Him we return" and then "O Allāh, I look to You for the reward of this calamity of mine; O Allāh, give me a successor in it" without Allāh granting it to him.[^i4.132]
 
 After his return from Qaṭan the wound broke open again, and he died of it.[^s11.187] The Prophet ﷺ visited him in his sickness.[^i4.131] He came to him when his gaze had become fixed, closed his eyes and said: "When the spirit is taken, the sight follows it." He then prayed: "O Allāh, forgive Abū Salamah, raise his rank among the rightly guided, be his successor among those he leaves behind, forgive us and him, O Lord of the worlds, make his grave spacious for him and give him light in it."[^musl920]
 
@@ -97,6 +98,7 @@ According to a report of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, Abū Sala
 [^s2.368]: *Subul al-Hudā*, 2:368.
 [^s3.224]: *Subul al-Hudā*, 3:224, partly from Ibn Isḥāq.
 [^s3.366]: *Subul al-Hudā*, 3:366.
+[^s4.14]: *Subul al-Hudā*, 4:14.
 [^s4.17]: *Subul al-Hudā*, 4:17.
 [^s6.34]: *Subul al-Hudā*, 6:34.
 [^s11.187]: *Subul al-Hudā*, 11:187.
