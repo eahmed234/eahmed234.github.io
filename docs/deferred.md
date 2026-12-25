@@ -4199,3 +4199,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I3.357.04 — the print has «كفن صفوان حلة», n. 3 records «كسا» in one manuscript; reading taken: Saʿd gave him a garment, with the variant stated in the footnote
 - 2026-12-25 · rewrite · I3.358.01 — the print has «ومال إلى تضعيف الحديث أبو سعيد»; reading taken: al-Bukhārī inclined to regard the report of Abū Saʿīd as weak
 - 2026-12-25 · rewrite · I3.358.08 — «وكان ذلك سنة ثمان وخمسين» follows al-Qudāmī's story and verses; reading taken: it dates the episode of the Roman, not stated as the year of death
+## Umm Kulthūm bint ʿUqbah
+- 2026-12-25 · ledger · I2.496.91 — Ibn al-Kalbī's report has Zayd divorce her, while Ibn Isḥāq (I8.463.51) has al-Zubayr marry her after Zayd was killed; reading taken: both given, as a dispute
