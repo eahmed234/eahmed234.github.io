@@ -24,9 +24,9 @@ The [[ʿĀm al-Wufūd|delegation]] (*wafd*) of Banū ʿĀmir b. Ṣaʿṣaʿah c
 
 ## The delegation and the plot
 
-The three chiefs are described as the devils of their people. ʿĀmir's people had urged him to accept Islam, since others had done so. He answered that he had sworn not to stop until the Arabs followed at his heel, and asked whether he was now to follow at the heel of a young man of [[Quraysh]].[^s6.361]
+The three chiefs were also the devils of their people. ʿĀmir's people had urged him to accept Islam, since others had done so. He answered that he had sworn not to stop until the Arabs followed at his heel, and asked whether he was now to follow at the heel of a young man of [[Quraysh]].[^s6.361]
 
-He told Arbad that when they came to the man he would divert his face from Arbad, who was then to fall on him with the sword. In another report he argued that if Arbad killed Muḥammad ﷺ, the people would do no more than hold to the blood money, being averse to war, and that they would pay it. Arbad agreed.[^s6.361]
+He told Arbad that when they came to the man ʿĀmir would divert the man's face from Arbad, who was then to fall on him with the sword. In another report he argued that if Arbad killed Muḥammad ﷺ, the people would do no more than hold to the blood money, being averse to war, and that they would pay it. Arbad agreed.[^s6.361]
 
 ## The audience
 
@@ -34,23 +34,23 @@ He told Arbad that when they came to the man he would divert his face from Arbad
 
 ʿĀmir then asked what he would be granted if he accepted Islam, and the Prophet ﷺ said that he would have what the Muslims had and bear what they bore. ʿĀmir asked for the command after him. The Prophet ﷺ answered: "That is not for you, nor for your people; but you may have the reins of the horses." ʿĀmir said that he already held the reins of the horses of Najd, and asked to be given the people of the tents, leaving the people of the towns to the Prophet ﷺ, who refused.[^s6.361]
 
-As the two rose to leave, ʿĀmir swore that he would fill the land against him with horses and men. The Prophet ﷺ said: "Allāh, the Mighty and Majestic, will prevent you."[^s6.361] In another report ʿĀmir threatened to fill it with short-haired horses and beardless men and to tie a horse to every palm tree, and the Prophet ﷺ said: "O Allāh, suffice me against ʿĀmir," adding, in one narration, "and guide his people." He continued for thirty mornings to pray: "O Allāh, suffice me against ʿĀmir b. al-Ṭufayl by whatever You will, and send upon him a disease that will kill him."[^s6.362]
+As the two rose to leave, ʿĀmir swore that he would fill the land against him with horses and men. The Prophet ﷺ said: "Allāh, the Mighty and Majestic, will prevent you."[^s6.361] In another report ʿĀmir threatened to fill it with short-haired horses and beardless men and to tie a horse to every palm tree, and the Prophet ﷺ said: "O Allāh, suffice me against ʿĀmir," with the addition in the same report, "and guide his people." The Prophet ﷺ continued for thirty mornings to pray: "O Allāh, suffice me against ʿĀmir b. al-Ṭufayl by whatever You will, and send upon him a disease that will kill him."[^s6.362]
 
 ## After the audience
 
-Once they had left, ʿĀmir reproached Arbad for failing to do what he had ordered, saying that there had been no man on earth he feared more, but that he would never fear him again. Arbad told him not to be hasty: every time he set about it, ʿĀmir had come between him and the man, so that he saw no one but ʿĀmir. "Was I to strike you with the sword?"[^s6.362]
+Once they had left, ʿĀmir reproached Arbad for failing to do what he had ordered, saying that there had been no man on the face of the earth whom he feared for himself more than Arbad, but that after that day he would never fear him. Arbad told him not to be hasty: every time he set about it, ʿĀmir had come between him and the man, so that he saw no one but ʿĀmir. "Was I to strike you with the sword?"[^s6.362]
 
 In the report of Ibn ʿAbbās, the two halted at the Ḥarrah of Wāqim, where [[Saʿd b. Muʿādh]] and [[Usayd b. Ḥuḍayr|Usayd b. al-Ḥuḍayr]] ﵄ came out to them and said: "Be gone, you two enemies of Allāh, may Allāh curse you!" ʿĀmir asked Arbad who this was, was told that it was Usayd, and the two went off.[^s6.362]
 
 ### The death of ʿĀmir
 
-ʿĀmir was struck by the plague in the house of a woman, and said: "A swelling like the swelling of a young camel, in the house of a woman of the family of So-and-so! Bring me my horse." He died on the horse's back.[^bukh4091] In another report the plague seized him in the neck when he was at al-Raqm, in the house of a woman of Banū Salūl. He felt the sore in his throat and lamented such a swelling in her house; then he mounted his horse, took his spear and rode about.[^s6.362]
+ʿĀmir was struck by the plague in the house of a woman, and said: "A swelling like the swelling of a young camel, in the house of a woman of the family of So-and-so! Bring me my horse." He died on the horse's back.[^bukh4091] In another report the plague seized him in the neck when he was at al-Raqm, in the house of a woman of Banū Salūl. He felt the sore in his throat and lamented such a swelling in her house, loath to die there; then he mounted his horse, took his spear and rode about.[^s6.362]
 
 Banū Salūl b. Ṣaʿṣaʿah were near kin to Banū ʿĀmir b. Ṣaʿṣaʿah, which is given as the reason he singled out her house. His distress at dying there is explained by the ill repute of Banū Salūl as ignoble, though that was not so in their origins.[^s6.364]
 
 ### The death of Arbad
 
-His companions buried ʿĀmir and went on to the land of Banū ʿĀmir. Their people asked Arbad what news he brought, and he said that Muḥammad ﷺ had called them to the worship of a thing which he wished were before him, so that he might shoot it with arrows until he killed it. A day or two later he went out with a camel following him, and Allāh sent a thunderbolt that burnt them both. According to Ibn ʿAbbās, the thunderbolt killed him when he was at al-Raqm.[^s6.362] He died an unbeliever.[^s6.364]
+ʿĀmir's companions buried him and went on to the land of Banū ʿĀmir. Their people asked Arbad what news he brought, and he said that Muḥammad ﷺ had called them to the worship of a thing which he wished were before him, so that he might shoot it with arrows until he killed it. A day or two later he went out with a camel following him, and Allāh sent a thunderbolt that burnt them both. According to Ibn ʿAbbās, the thunderbolt killed him when he was at al-Raqm.[^s6.362] He died an unbeliever.[^s6.364]
 
 Jabbār accepted Islam along with those of Banū ʿĀmir who did. He is named as the killer of [[ʿĀmir b. Fuhayrah]] ﵁ at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]],[^s6.361] though ʿĀmir b. al-Ṭufayl is also said to have killed him.[^s6.60]
 
@@ -60,11 +60,11 @@ Ibn ʿAbbās and [[Ibn Isḥāq]] said that Allāh revealed concerning ʿĀmir a
 
 ## ʿĀmir's offer in al-Bukhārī
 
-[[Anas b. Mālik]] ﵁ related that the Prophet ﷺ sent Anas's maternal uncle, a brother of [[Umm Sulaym bint Milḥān|Umm Sulaym]], with [[Maʾsāt Biʾr Maʿūnah|seventy riders]]. The chief of the polytheists, ʿĀmir b. al-Ṭufayl, had offered a choice of three things: "You shall have the people of the plain and I the people of the towns; or I shall be your successor; or I shall attack you with the people of [[Ghaṭafān]] with a thousand and a thousand." The same report then tells of ʿĀmir's death, and of how [[Ḥarām b. Milḥān|Ḥarām]] ﵁, Umm Sulaym's brother, was stabbed while delivering the Prophet's ﷺ message and his companions were killed, all but a lame man.[^bukh4091]
+[[Anas b. Mālik]] ﵁ related that the Prophet ﷺ sent Anas's maternal uncle, a brother of [[Umm Sulaym bint Milḥān|Umm Sulaym]], with [[Maʾsāt Biʾr Maʿūnah|seventy riders]]. The chief of the polytheists, ʿĀmir b. al-Ṭufayl, had offered a choice of three things: "You shall have the people of the plain and I the people of the towns; or I shall be your successor; or I shall attack you with the people of [[Ghaṭafān]] with a thousand and a thousand." [[Ḥarām b. Milḥān|Ḥarām]] ﵁, Umm Sulaym's brother, asked for safety to deliver the Prophet's ﷺ message and was stabbed from behind as he spoke to them, and his companions were killed, all but a lame man.[^bukh4091]
 
-## Another visit of Banū ʿĀmir
+## Banū ʿĀmir at al-Abṭaḥ
 
-Abū Juḥayfah ﵁ related: "We came to the Messenger of Allāh ﷺ at al-Abṭaḥ," where he was in a red tent. He asked who they were, and when they said "Banū ʿĀmir" he said: "Welcome, you are of me." Other versions have "Welcome to you" and "and I am of you." The narrators of this report are those of the *Ṣaḥīḥ* except al-Ḥajjāj b. Arṭāh, who is a *mudallis* (one who obscures defects in his chain).[^s6.364]
+Abū Juḥayfah ﵁ related: "We came to the Messenger of Allāh ﷺ at al-Abṭaḥ," where he was in a red tent. He asked who they were, and when they said "Banū ʿĀmir" he said: "Welcome, you are of me." Other versions have "Welcome to you" and "and I am of you." The narrators of this report are those of the *Ṣaḥīḥ* except al-Ḥajjāj b. Arṭāh, who is a *mudallis*.[^s6.364]
 
 ## Disputed points
 
