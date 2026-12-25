@@ -47,7 +47,7 @@ His wife was Umm Salamah Hind bint Abī Umayyah, his paternal cousin.[^i8.404][^
 
 ## Islam
 
-Abū Salamah accepted Islam after ten people.[^i4.131] According to one report, he accepted it in the same hour as [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿUthmān b. Maẓʿūn]], [[ʿUbaydah b. al-Ḥārith]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵃, before the Prophet ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] denied this.[^i3.475]
+Abū Salamah accepted Islam after ten people.[^i4.131] According to one report, he accepted it in the same hour as [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿUthmān b. Maẓʿūn]], [[ʿUbaydah b. al-Ḥārith]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵃, before the Prophet ﷺ entered [[Dār al-Arqam]].[^i3.475]
 
 ## Emigration
 
