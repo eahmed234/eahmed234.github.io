@@ -3549,3 +3549,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Qubāʾ
 - 2026-12-24 · rewrite · S3.268.14 — who reports that the Prophet ﷺ built the mosque and set its qiblah («روى» with no clear subject); reading taken: "is reported to have", no transmitter named in the text
 - 2026-12-24 · verify · S3.267.26 — «روى الحافظ والسيد- يعني لعامة المسلمين أو للنبي» is printed with no object for «روى»; reading taken: the words explain in what sense ʿAmmār was "the first to build a mosque", no speaker named
+
+## Muʿjizāt al-Nabī
+- 2026-12-24 · ledger · S9.447.06, S9.448.04 — Anas's counts "about three hundred" (al-Zawrāʾ) and "seventy or eighty" (an outing) belong to two reports under one opening; reading taken: kept as two stories, as printed
+- 2026-12-24 · ledger · S9.449.06 — «أبو الأسود» and then «الأسود» from ʿUrwah; reading taken: each as printed
+- 2026-12-24 · ledger · S9.454.01 — the narrators are garbled («وأبو محمد بن جرير الطبري (عن أبي قتادة والبيهقي عن أنس»); reading taken: as printed, a note should name no more than Abū Qatādah's report
+- 2026-12-24 · ledger · S9.456.01 — Muslim's report of the spring of Tabūk is ascribed to Jābir; reading taken: as printed, to be settled from Muslim itself
+- 2026-12-24 · ledger · S9.459.02 — «أبو نعيم البزار»; reading taken: "Abū Nuʿaym (and) al-Bazzār"
+- 2026-12-24 · ledger · S9.459.08 — a sentence of the Ḥudaybiyah report is printed inside the gharīb; reading taken: part of the report
