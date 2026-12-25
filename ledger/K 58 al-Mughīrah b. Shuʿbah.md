@@ -2,7 +2,7 @@
 
 - pages read: K 58, 206, 1060, 2731–2732, 3159, 7122; M 274, 2135, 2152.
 - taḥqīq: the editor's notes to M 274 and M 2152 (word glosses), not ledgered.
-- feeds: al-Mughīrah b. Shuʿbah, Sūrat Maryam
+- feeds: al-Mughīrah b. Shuʿbah, Sūrat Maryam, Najrān
 - skipped: the isnāds; the parts of K 2731 and K 58 not about him; K 1060 (a report he narrates, about the eclipse, not about him).
 - unsettled: none.
 

@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī and Muslim by number, as cited by the editors of *Subul* 7:3–128; only the reports that tell of the Prophet's ﷺ character are ledgered
 - taḥqīq: Muslim, editor's notes to nos. 2320, 2328
-- feeds: Khuluq al-Nabī, Jubayr b. Muṭʿim, al-Aqraʿ b. Ḥābis
+- feeds: Khuluq al-Nabī, Jubayr b. Muṭʿim, al-Aqraʿ b. Ḥābis, Najrān
 - skipped: isnāds; the parts of long reports that concern another matter
 - unsettled: none
 

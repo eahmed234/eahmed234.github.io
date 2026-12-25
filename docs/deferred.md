@@ -4613,3 +4613,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Liḥyān
 - 2026-12-25 · verify · S 6:39, 6:36, 6:40 — al-Rajīʿ is dated Ṣafar of year three, yet one account puts it after the killing of Sufyān b. Khālid, whose slayer set out in Muḥarram at the head of thirty-five months (year four by month count); reading taken: year three as printed at 6:39, the other date not given
 - 2026-12-25 · verify · M 679 — whether ʿUṣayyah is inside the curse in «العن بني لحيان ورعلا وذكوان. وعصية عصوا الله ورسوله»; reading taken: the curse names the first three, then "ʿUṣayyah have disobeyed Allāh and His Messenger"
+
+## Najrān
+- 2026-12-25 · rewrite · B 9:428 — al-Aswad al-ʿAnsī is reported to have taken Najrān before the Prophet's ﷺ death, but *al-Bidāyah* is cited only for events after it; reading taken: not in the note
+- 2026-12-25 · rewrite · I4.495.10 — a campaign of "Najrān" in Ibn ʿAbd al-Barr's list of Ibn Umm Maktūm's deputyships may be Buḥrān (cf. S 4:178, which prints Najrān for it); reading taken: not in the note
