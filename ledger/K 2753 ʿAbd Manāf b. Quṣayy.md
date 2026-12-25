@@ -2,7 +2,7 @@
 
 - pages read: K 2753, 3140.
 - taḥqīq: none used.
-- feeds: ʿAbd Manāf b. Quṣayy, Banū al-Muṭṭalib
+- feeds: ʿAbd Manāf b. Quṣayy, Banū al-Muṭṭalib, Jubayr b. Muṭʿim
 - skipped: the isnāds; the chapter headings printed after the reports.
 - unsettled: none.
 

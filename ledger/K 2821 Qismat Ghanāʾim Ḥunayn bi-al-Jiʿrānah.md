@@ -2,7 +2,7 @@
 
 - pages read: K 2821, 3147, 3778, 4318–4319, 4331, 4332, 4333, 4334; M 1060 (with the editor's notes).
 - taḥqīq: M 1060 (one editor's note).
-- feeds: Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah, Ṣafwān b. Umayyah
+- feeds: Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah, Ṣafwān b. Umayyah, Jubayr b. Muṭʿim
 - skipped: isnāds. Reports that name no occasion are not entered (see `review/Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah.sahihayn.md`).
 - unsettled: K3778.01 and K4332.01 (the division is dated «يوم فتح مكة», while K3147 and K4331 tie the Anṣār's words to the property of Hawāzin).
 
