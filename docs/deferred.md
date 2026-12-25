@@ -24,6 +24,7 @@
 - 2026-12-25 · verify · S7.371.09 — «تغرب بها», probably «تفر»; reading taken: "flee with it"
 - 2026-12-25 · fix · S7.363.01 — «قبضة قوس» under the ornament of the swords, with «سيف» in Ibn Saʿd's wording; reading taken: the note keeps "bow" under Bows, as printed
 - 2026-12-25 · fix · S7.373.05 — «رأيتهم», probably «رايتهم» (their flag is with a man of Bakr b. Wāʾil); reading taken: as printed, "a people whom he saw with a man of Banū Bakr b. Wāʾil"
+- 2026-12-25 · fix · S 7:372 (S7.372.12–13) — *Subul* prints «صفوان بن معلى» and «فأشار إلى عمران»; al-Bukhārī no. 1536 has «صفوان بن يعلى» and «فأشار عمر رضي الله عنه إلى يعلى»; reading taken: the narrator is not named, "the man who reports this put his head inside"
 
 ## Nuzūl Āyat al-Tayammum
 - 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag

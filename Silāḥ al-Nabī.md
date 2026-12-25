@@ -23,7 +23,7 @@ The arms of [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ included bows, swords, 
 
 He had six bows: al-Rawḥāʾ; Shawḥaṭ, which was called al-Bayḍāʾ; al-Ṣafrāʾ, made of *nabʿ* wood; al-Sadās; al-Zawrāʾ; and al-Katūm, so called because it made little sound when shot. Al-Ṣafrāʾ and al-Katūm were broken on the day of [[Ghazwat Uḥud|Uḥud]], and [[Qatādah b. al-Nuʿmān]] ﵁ took them. The first three of these came to him from the arms of [[Banū Qaynuqāʿ]]. Some authorities count al-Sadās among his bows and others leave it out; [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that he had a bow called al-Sadās.[^s7.362] The grip of his bow is reported by [[Anas b. Mālik|Anas]] ﵁ to have been of silver.[^s7.363]
 
-[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ related that the Prophet ﷺ, with an Arabian bow in his hand, saw a man holding a Persian one. He told them to keep to bows like his own and to spears, saying, "By them Allāh supports the religion through you and establishes you in the lands." The Prophet ﷺ would deliver the sermon standing on his bow, and in war he addressed the people leaning on it. On one campaign, when the men were in severe need, they seized some sheep before any division had been made. He came walking with his bow, overturned their boiling pots with it and said, "Plunder is no more lawful than carrion."[^s7.362]
+[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ related that the Prophet ﷺ, with an Arabian bow in his hand, saw a man holding a Persian one. He told them to keep to bows like his own and to spears, saying, "By them Allāh supports the religion through you and establishes you in the lands." The Prophet ﷺ would deliver the sermon standing on his bow, and in war he addressed the people leaning on it. On one campaign, when the men were in severe need, they seized some sheep before any division had been made. He came walking towards them leaning on his bow, overturned their boiling pots with it and said, "Plunder is no more lawful than carrion."[^s7.362]
 
 ## Swords
 
@@ -83,7 +83,7 @@ In a report with trustworthy narrators, [[Muʿāwiyah b. Abī Sufyān|Muʿāwiya
 
 ʿAwn b. Mālik saw him in a leather tent on the campaign of Tabūk, and Abū Juḥayfah saw him in a red, square tent.[^s7.372] At al-Abṭaḥ he received Abū Juḥayfah and two men of Banū ʿĀmir in a red tent and welcomed them with the words "you are of me".[^s7.373] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ came to him in a red leather tent where he sat among about forty men. He told them that conquests would be opened to them and that they would be given victory, and that whoever lived to see it should fear Allāh, enjoin good, forbid evil and keep his ties of kinship. Whoever helps his people in what is not right, he said, is like a camel that falls into a pit and is pulled by its tail.[^s7.373]
 
-At al-Jiʿrānah, a watering place between [[al-Ṭāʾif]] and Makkah, revelation came to him while he was in a tent, and the father of Ṣafwān b. Muʿallā put his head inside.[^s7.372][^s7.373] He also once ordered a tent made of hair.[^s7.372]
+At al-Jiʿrānah, a watering place between [[al-Ṭāʾif]] and Makkah, revelation came to him while he was in a tent, and the man who reports this put his head inside.[^s7.372][^s7.373] He also once ordered a tent made of hair.[^s7.372]
 
 ## Saddles
 
