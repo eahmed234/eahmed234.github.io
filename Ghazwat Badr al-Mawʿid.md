@@ -32,7 +32,7 @@ Ghazwat Badr al-Mawʿid is the expedition the Prophet ﷺ made to [[Badr]] to ke
 
 ## The appointment
 
-When Abū Sufyān wanted to depart on the day of Uḥud, he called out: "The appointment between us and you is Badr al-Ṣafrāʾ, at the head of the year; we shall meet there and fight." The Messenger of Allāh ﷺ told [[ʿUmar b. al-Khaṭṭāb]] ﵁ to say: "Yes, if Allāh wills." The people parted on that, and Quraysh returned and told those before them of the appointment.[^s4.337] Badr al-Ṣafrāʾ was a gathering place for the Arabs and a market that stood from the new moon of Dhū al-Qaʿdah until eight nights of it had passed, after which the people dispersed to their lands.[^s4.337]
+When Abū Sufyān wanted to depart on the day of Uḥud, he called out: "The appointment between us and you is Badr al-Ṣafrāʾ, at the head of the year; we shall meet there and fight." The Messenger of Allāh ﷺ told [[ʿUmar b. al-Khaṭṭāb]] ﵁ to say: "Yes, if Allāh wills." The people parted on that, and Quraysh returned and told their people of the appointment.[^s4.337] Badr al-Ṣafrāʾ was a gathering place for the Arabs and a market that stood from the new moon of Dhū al-Qaʿdah until eight nights of it had passed, after which the people dispersed to their lands.[^s4.337]
 
 ## Quraysh and Nuʿaym b. Masʿūd
 
