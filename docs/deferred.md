@@ -3952,3 +3952,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Umarāʾ al-Nabī
 - 2026-12-25 · ledger · S11.338.09 — the account of Bādhān breaks off at «فبعث باذان.» and 11:339 opens the next chapter; reading taken: the note does not tell the story
 - 2026-12-25 · ledger · S11.342.21 — «وشهد … عمله بالمدينة» (whether he named Khālid at Muʾtah or on seeing his deed from Madīnah); reading taken: named at the campaign of Muʾtah
+- 2026-12-25 · verify · S6.193.03 — whose conclusion «ولعل المصير إلى ما في البخاري» is, inside a long quotation; reading taken: "it has also been judged … perhaps the preferable", no speaker named
