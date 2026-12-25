@@ -30,7 +30,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:63
 
 *Chief of Fazārah who fought the Muslims before accepting Islam, and one of those whose hearts were won over*
 
-ʿUyaynah b. Ḥiṣn al-Fazārī was a chief of Fazārah, a tribe of [[Ghaṭafān]].[^s5.107] He led his people against [[al-Madīnah al-Munawwarah|Madīnah]] at [[Ghazwat al-Khandaq|al-Khandaq]], accepted Islam before the [[Fatḥ Makkah|Conquest of Makkah]], and was among *al-muʾallafah*, those whose hearts were being won over.[^s4.364][^i4.639] He apostatised in the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and later returned to Islam.[^i4.639]
+ʿUyaynah b. Ḥiṣn al-Fazārī was one of the leaders of [[Ghaṭafān]],[^s4.376] and of Fazārah, one of its tribes.[^s5.107] He led his people against [[al-Madīnah al-Munawwarah|Madīnah]] at [[Ghazwat al-Khandaq|al-Khandaq]], accepted Islam before the [[Fatḥ Makkah|Conquest of Makkah]], and was among *al-muʾallafah*, those whose hearts were being won over.[^s4.364][^i4.639] He apostatised in the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and later returned to Islam.[^i4.639]
 
 ## Name and family
 
@@ -46,7 +46,7 @@ At al-Khandaq he led a thousand men of Fazārah.[^s4.364] When the Prophet ﷺ l
 
 ʿUyaynah raided the Prophet's ﷺ milch camels at al-Ghābah with forty horsemen of Ghaṭafān, which brought about the expedition of [[Ghazwat Dhī Qarad|Dhū Qarad]].[^s5.95] The raiders killed the herdsman and captured his wife.[^i2.337] [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ related that the horsemen surrounded them by night and killed his son.[^s5.95] ʿUyaynah's son Ḥabīb was killed in the pursuit.[^s5.99]
 
-At [[Ghazwat Khaybar|Khaybar]], according to al-Zuhrī, men of Fazārah came to help its people. The Prophet ﷺ asked them to leave, promising them a share, and they refused. After the conquest they claimed what he had promised, and he offered them Dhū al-Raqībah, a mountain of [[Khaybar]]; they threatened to fight, but fled when he named Janaf as the meeting place.[^s5.137] In another account his men had hurried home to their families, and ʿUyaynah then led them back. Halting for the night short of Khaybar, he told them that he had dreamed of being given Dhū al-Raqībah and had seized Muḥammad ﷺ by the neck. He found Khaybar already conquered and asked for a share of the spoils taken from his allies, since he had withdrawn from the fighting. The Prophet ﷺ replied that he lied, that it was a shout he heard that had sent him hurrying home, and that Dhū al-Raqībah was his: the mountain he had dreamed of taking. Al-Ḥārith b. ʿAwf then told him that Muḥammad would surely prevail from East to West.[^s5.138]
+At [[Ghazwat Khaybar|Khaybar]], men of Fazārah came to help its people. The Prophet ﷺ asked them to leave, promising them a share, and they refused. After the conquest they claimed what he had promised, and he offered them Dhū al-Raqībah, a mountain of [[Khaybar]]; they threatened to fight, but fled when he named Janaf as the meeting place.[^s5.137] In another account he and his men had hurried home to their families, and ʿUyaynah then led them back. Halting for the night short of Khaybar, he told them that he had dreamed of being given Dhū al-Raqībah, and swore that he had Muḥammad ﷺ by the neck. He found Khaybar already conquered and asked for a share of the spoils taken from his allies, since he had withdrawn from the fighting. The Prophet ﷺ replied that he lied, that it was a shout he heard that had sent him hurrying home, and that Dhū al-Raqībah was his: the mountain he had dreamed of taking. Al-Ḥārith b. ʿAwf then told him that Muḥammad would surely prevail from East to West.[^s5.138]
 
 In Shawwāl of year 7 word reached the Prophet ﷺ that ʿUyaynah had arranged to join a body of Ghaṭafān at al-Jināb in a march against him. [[Bashīr b. Saʿd]] ﵁ was sent with three hundred men; he took many camels, and ʿUyaynah's force was routed.[^s6.134]
 
@@ -68,17 +68,17 @@ The Prophet ﷺ also divided a piece of gold sent by [[ʿAlī b. Abī Ṭālib|�
 
 ## The expedition to Banū Tamīm
 
-In Muḥarram of year 9, after [[Banū Tamīm]] had resisted the collection of *ṣadaqah* from [[Banū Khuzāʿah|Khuzāʿah]], ʿUyaynah was the first to volunteer against them. The Prophet ﷺ sent him with fifty horsemen of the Bedouin, without a single Muhājir or Anṣārī. Travelling by night and hiding by day, he fell upon them as their herds grazed, and brought the captives to Madīnah: eleven men and twenty-one women, or, according to [[al-Wāqidī]] and [[Ibn Saʿd]], eleven women and thirty children besides.[^s6.212] Those taken included people of Banū al-ʿAnbar.[^i4.639] This brought the [[Wafd Banī Tamīm|delegation of Banū Tamīm]] to Madīnah. ʿUyaynah and al-Aqraʿ came with it,[^s6.287] and in one report al-Aqraʿ spoke to the Prophet ﷺ about the captives and ʿUyaynah disputed with him.[^i1.253]
+In Muḥarram of year 9, after [[Banū Tamīm]] had resisted the collection of *ṣadaqah* from [[Banū Khuzāʿah|Khuzāʿah]], ʿUyaynah was the first to volunteer against them. The Prophet ﷺ sent him with fifty Arab horsemen, without a single Muhājir or Anṣārī. Travelling by night and hiding by day, he fell upon them as their herds grazed, and brought the captives to Madīnah: eleven men and twenty-one women, or, according to [[al-Wāqidī]] and [[Ibn Saʿd]], eleven women and thirty children.[^s6.212] Those taken included people of Banū al-ʿAnbar.[^i4.639] This brought the [[Wafd Banī Tamīm|delegation of Banū Tamīm]] to Madīnah. ʿUyaynah and al-Aqraʿ came with it,[^s6.287] and in one report al-Aqraʿ spoke to the Prophet ﷺ about the captives and ʿUyaynah disputed with him.[^i1.253]
 
 ## With the Prophet ﷺ
 
 ʿUyaynah once came in to the Prophet ﷺ, before the veil had been enjoined, while [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was with him, and asked who she was. On being told, he offered to give up Umm al-Banīn to him. ʿĀʾishah was angered and asked who he was, and the Prophet ﷺ said, "This is the obeyed fool," meaning among his people.[^i4.639] In another version he offered one better than her, meaning his wife; the Prophet ﷺ told him to go out and ask leave to enter, and he answered that he had sworn never to ask leave of a man of Muḍar.[^i4.639]
 
-ʿĀʾishah ﵂ related that a man asked to come in and the Prophet ﷺ said, "What a bad son of his clan!", yet spoke gently to him when he entered. He explained that the worst people in rank before Allāh are those whom others leave alone for fear of their coarseness.[^s7.25] Ibn Baṭṭāl, al-Qāḍī, al-Qurṭubī and al-Nawawī held that the man was ʿUyaynah. In al-Qāḍī's view, ʿUyaynah had either not yet accepted Islam or was not sincere in it, so the remark was not backbiting.[^s7.25][^s7.26]
+ʿĀʾishah ﵂ related that a man asked to come in and the Prophet ﷺ said, "What a bad son of his clan!", yet spoke gently to him when he entered. He explained that the worst people in rank before Allāh on the Day of Resurrection are those whom others leave alone for fear of their coarseness.[^s7.25] Ibn Baṭṭāl, al-Qāḍī ʿIyāḍ, al-Qurṭubī and al-Nawawī held that the man was ʿUyaynah. In al-Qāḍī's view, ʿUyaynah had either not yet accepted Islam or was not sincere in it, so the remark was not backbiting.[^s7.25][^s7.26] It is also reported that the man was «مخرق بن نوفل».[^s7.25]
 
 ## After the Prophet ﷺ
 
-In the time of Abū Bakr ﵁ he apostatised, inclined to Ṭalḥah and gave him allegiance, and then returned to Islam.[^i4.639] He later took part in some of the conquests in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^s7.26]
+In the time of Abū Bakr ﵁ he apostatised, inclined to Ṭalḥah and gave him allegiance, and then returned to Islam.[^i4.639] He fought during his apostasy, and after returning took part in some of the conquests in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^s7.26]
 
 He and al-Aqraʿ asked Abū Bakr to grant them a tract of salt land with no pasture. Abū Bakr wrote them a document, but ʿUmar, when they took it to him to witness, spat on it and erased it. He told them that the Prophet ﷺ had sought to win their hearts when Islam was small in number, that Allāh had now made it mighty, and that they could do their utmost against him.[^i4.640] ʿUmar then asked Abū Bakr why he had singled these two out with land that belonged to all the Muslims, and Abū Bakr answered that those around him had advised it.[^i4.641]
 
@@ -90,13 +90,13 @@ He once boasted to [[ʿAbdullāh b. Masʿūd]] ﵁ that he was the son of proud 
 
 ## Narration
 
-No narration from him is sound.[^i4.639] Ibn al-Sakan reported from him a ḥadīth that Mūsā ﵊ hired himself out in return for his chastity and his food;[^i4.639] its chain has been judged weak.[^i4.639n]
+No narration from him is sound.[^i4.639] Ibn al-Sakan reported from him a ḥadīth that Mūsā ﵊ hired himself out in return for his chastity and his food;[^i4.639] the chain of Ibn Mājah's narration of it has been judged weak.[^i4.639n]
 
 ## Disputed points
 
 On the raid on the milch camels, a report of Salamah in Muslim names ʿUyaynah's son ʿAbd al-Raḥmān as the raider, while his report in al-Ṭabarānī names ʿUyaynah, as does Ibn ʿUqbah, who calls him ʿUyaynah b. Badr.[^s5.107] As for Ḥabīb, Ibn Isḥāq says that [[Abū Qatādah al-Anṣārī|Abū Qatādah]] killed him, and al-Wāqidī and Ibn Saʿd that it was [[al-Miqdād b. ʿAmr]].[^s5.99]
 
-Al-Shāfiʿī states in *al-Umm* that ʿUmar had ʿUyaynah killed for apostasy. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] found this in no other author and remarked that, if it were sound, ʿUyaynah should not be counted among the Companions; he thought it possible that ʿUmar ordered him killed, that ʿUyaynah hastened back to Islam and was spared, and that he lived into the caliphate of ʿUthmān.[^i4.641] The year of his death is not recorded.
+Al-Shāfiʿī states in *al-Umm* that ʿUmar had ʿUyaynah killed for apostasy. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] found this in no other author and remarked that, if it were sound, ʿUyaynah should not be counted among the Companions; he thought it possible that ʿUmar ordered him killed, that ʿUyaynah hastened back to Islam and was spared, and that he lived into the caliphate of ʿUthmān.[^i4.641]
 
 ## References
 
@@ -107,7 +107,7 @@ Al-Shāfiʿī states in *al-Umm* that ʿUmar had ʿUyaynah killed for apostasy. 
 - *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr
 
 [^i4.638]: *al-Iṣābah*, no. 6166 (4:638).
-[^i4.639]: *al-Iṣābah*, no. 6166 (4:639), with reports from Ibn al-Sakan, Ibrāhīm al-Nakhaʿī (Saʿīd b. Manṣūr, *mursal* with trustworthy narrators), al-Ṭabarānī and others; the name Ṭalḥah is printed «طلحة».
+[^i4.639]: *al-Iṣābah*, no. 6166 (4:639), with reports from Ibn al-Sakan, Ibrāhīm al-Nakhaʿī (Saʿīd b. Manṣūr, *mursal* with trustworthy narrators), al-Ṭabarānī and others.
 [^i4.639n]: *al-Iṣābah*, 4:639, editors' note (taḥqīq), citing al-Būṣīrī.
 [^i4.640]: *al-Iṣābah*, no. 6166 (4:640), from Abū Ḥātim al-Sijistānī, al-Zubayr, al-Bukhārī's *al-Tārīkh al-Ṣaghīr*, al-Maḥāmilī and Ibn ʿAbd al-Barr.
 [^i4.641]: *al-Iṣābah*, no. 6166 (4:641).
@@ -121,7 +121,7 @@ Al-Shāfiʿī states in *al-Umm* that ʿUmar had ʿUyaynah killed for apostasy. 
 [^s5.95]: *Subul al-Hudā*, 5:95.
 [^s5.99]: *Subul al-Hudā*, 5:99.
 [^s5.107]: *Subul al-Hudā*, 5:107.
-[^s5.137]: *Subul al-Hudā*, 5:137, from al-Bayhaqī.
+[^s5.137]: *Subul al-Hudā*, 5:137, from al-Bayhaqī, from al-Zuhrī.
 [^s5.138]: *Subul al-Hudā*, 5:138, from al-Bayhaqī, from al-Wāqidī.
 [^s5.339]: *Subul al-Hudā*, 5:339, from Ibn Isḥāq and al-Wāqidī.
 [^s5.340]: *Subul al-Hudā*, 5:340.
@@ -132,7 +132,7 @@ Al-Shāfiʿī states in *al-Umm* that ʿUmar had ʿUyaynah killed for apostasy. 
 [^s6.212]: *Subul al-Hudā*, 6:212.
 [^s6.287]: *Subul al-Hudā*, 6:287.
 [^s7.25]: *Subul al-Hudā*, 7:25.
-[^s7.26]: *Subul al-Hudā*, 7:26, with al-Ḥāfiẓ Ibn Ḥajar on the conquests.
+[^s7.26]: *Subul al-Hudā*, 7:26, with al-Ḥāfiẓ Ibn Ḥajar on the apostasy and conquests.
 [^s10.67]: *Subul al-Hudā*, 10:67, from al-Bayhaqī and Abū Nuʿaym.
 [^s11.391]: *Subul al-Hudā*, 11:391, from Aḥmad.
 [^musl1060]: *Ṣaḥīḥ Muslim*, no. 1060.

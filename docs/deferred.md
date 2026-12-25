@@ -2397,6 +2397,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · B 12:223 — says she and al-Zubayr emigrated together, while I 4:79 (from al-Bukhārī) has al-Zubayr in al-Shām when the Prophet ﷺ emigrated; reading taken: the note says nothing of whether he travelled with her
 - 2026-12-24 · verify · S8.460.01 — whose side she sat at on the Farewell Pilgrimage is unclear across 8:459–460; reading taken: she was sitting "with" the Prophet ﷺ, Abū Bakr and ʿĀʾishah
 - 2026-12-24 · verify · B12.212.03 — her washing her son and burying him in Madīnah is reported with *qīla* on a page that first has al-Ḥajjāj bury him in the cemetery of the Jews; reading taken: "It is said"
+
+## ʿUyaynah b. Ḥiṣn
+- 2026-12-24 · verify · I4.639.01 — the lineage prints «عدي فزارة», apparently missing «بن»; reading taken: as printed
+- 2026-12-24 · verify · I4.639.07 — the man ʿUyaynah gave allegiance to in the apostasy is printed «طلحة», perhaps Ṭulayḥah; reading taken: Ṭalḥah, as printed, unlinked
+- 2026-12-24 · verify · S7.25.01 — a «روي» report names the man of "bad son of his clan" as «مخرق بن نوفل» (perhaps Makhramah b. Nawfal); reading taken: given in Arabic as printed, as a reported identification, unlinked
+- 2026-12-24 · verify · S6.212 — whether «إحدى عشرة امرأة وثلاثين صبيا» leaves the eleven men standing; reading taken: the second figure given without "besides"
 - 2026-12-24 · fix · I 8:14 (I8.014.06) — Abū Nuʿaym's «وعاشت إلى أوائل سنة أربع وعشرين» would, if a misprint for seventy-four, put her death in a later year than B 12:224's 73; the print (24) cannot be reported as a rival; reading taken: the note keeps 73
 
 ## Rabīʿah b. al-Ḥārith
