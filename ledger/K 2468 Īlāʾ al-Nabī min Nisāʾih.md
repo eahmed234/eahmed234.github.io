@@ -2,7 +2,7 @@
 
 - pages read: K 2468, 4785, 4786, 4912, 4913, 4914, 4915, 5191, 5201, 5202, 5203, 5267, 5289; M 1083, 1084, 1085, 1474, 1475, 1478, 1479 (each report with its editors' notes).
 - taḥqīq: the editor's notes of M 1083, 1474 and 1479.
-- feeds: Īlāʾ al-Nabī min Nisāʾih
+- feeds: Īlāʾ al-Nabī min Nisāʾih, Kisrā
 - skipped: isnāds; wording repeated between parallel reports (only differences are entered); vocalisation and word glosses; the editor's notes on M 1475 and 1478.
 - unsettled: M1479.14 (Umm Salamah or ʿĀʾishah beside Ḥafṣah); M1479.08 (which verse is called the verse of choosing); K4912.01 and M1474.04 (with whom the honey was drunk).
 
