@@ -3987,3 +3987,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S6.34.20 — Masʿūd b. ʿUrwah is reported killed, though the narrative says the parties returned safe and met no one; reading taken: the death is given as the report of Abū ʿUmar and Abū ʿUbaydah
 - 2026-12-25 · verify · S11.187.15 — Abū ʿUmar's year 3 for Abū Salamah's death cannot stand with an expedition in al-Muḥarram of year 4; reading taken: year 4 as *Subul* states, Abū ʿUmar's year reported beside it, `4-ah` kept
 - 2026-12-25 · fix · S 6:34 — «فتفرون بأنفسكم» as printed reads "you would flee with your lives", against the sense "you would risk yourselves" taken earlier; reading taken: the clause is left out, the note says only that they would be leaving their land
+## Umarāʾ al-Nabī
+- 2026-12-25 · ledger · S11.338.09 — the account of Bādhān breaks off at «فبعث باذان.» and 11:339 opens the next chapter; reading taken: the note does not tell the story
+- 2026-12-25 · ledger · S11.342.21 — «وشهد … عمله بالمدينة» (whether he named Khālid at Muʾtah or on seeing his deed from Madīnah); reading taken: named at the campaign of Muʾtah
+- 2026-12-25 · verify · S6.193.03 — whose conclusion «ولعل المصير إلى ما في البخاري» is, inside a long quotation; reading taken: "it has also been judged … perhaps the preferable", no speaker named
