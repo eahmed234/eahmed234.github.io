@@ -29,7 +29,7 @@ commanders_enemy:
 deputy_in_medina: "Abū Ruhm Kulthūm b. Ḥuṣayn al-Ghifārī, which al-Ṣāliḥī calls the sound view; it is also said [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] (Ibn Saʿd and al-Balādhurī)"
 strength_muslim: "10,000 (Ibn Isḥāq; ʿUrwah in al-Bukhārī; Ibn ʿAbbās); 12,000 in other reports of ʿUrwah, al-Zuhrī and Ibn ʿUqbah, reconciled as ten thousand from Madīnah joined by two thousand on the way"
 casualties_muslim: "Two horsemen: [[Kurz b. Jābir al-Fihrī]] and [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. Khālid (Ḥubaysh b. al-Ashʿar)]]; of Khālid's horse in al-Bukhārī, of al-Zubayr's men in *Subul*"
-casualties_enemy: "At al-Khandamah: twenty-four men of Quraysh and four of Hudhayl in one account; about twelve or thirteen according to Ibn Isḥāq"
+casualties_enemy: "At al-Khandamah: twenty-four men of Quraysh and four of Hudhayl in one account; about twelve or thirteen according to Ibn Isḥāq; seventy killed by Khālid in another report"
 quranic_references:
   - "[[Sūrat al-Mumtaḥanah]] (60:1–3)"
   - "[[Sūrat al-Fatḥ]] (recited on the day of the conquest)"
@@ -83,7 +83,7 @@ Abū Sufyān asked the Prophet ﷺ to strengthen the covenant and lengthen its t
 
 The Prophet ﷺ consulted Abū Bakr, who said that Quraysh were his own people, and ʿUmar, who called them the head of unbelief. The decision was ʿUmar's, he told the people, and they were to make ready.[^s5.208] He prepared in secret, and prayed: "O Allāh, take hold of their hearing and their sight, so that they see us only suddenly and hear of us only unexpectedly." Men were posted on the mountain passes to turn back anyone they did not know.[^s5.209] [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ was sent to Baṭn Iḍam, so that people would think the army was going that way ([[Sariyyat Baṭn Iḍam]]). Word went to the Bedouin and the Muslims round about that whoever believed in Allāh and the Last Day should be in Madīnah in Ramaḍān.[^s5.211]
 
-[[Ḥāṭib b. Abī Baltaʿah]] ﵁ wrote to Quraysh to warn them, and gave the letter to a woman for a fee. She is called Kanūd in one account and Sārah in another.[^s5.209] News of it came to the Prophet ﷺ from heaven.[^s5.210] He sent ʿAlī, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ and [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵁. At Rawḍat Khākh, he told them, they would find a woman with a letter. "I have no letter," she said. "You will bring out the letter, or we will strip off your clothes," they told her, and she took it out of her braids. It was from Ḥāṭib to some of the polytheists of Makkah, telling them something of the Prophet's ﷺ affair.[^bukh4274][^musl2494]
+[[Ḥāṭib b. Abī Baltaʿah]] ﵁ wrote to Quraysh to warn them, and gave the letter to a woman for a fee. She is called Kanūd in one account and Sārah in another.[^s5.209] News of it came to the Prophet ﷺ from heaven.[^s5.210] He sent ʿAlī, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ and [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵁; another report from ʿAlī names [[Abū Marthad al-Ghanawī]] in place of al-Miqdād.[^musl2494] At Rawḍat Khākh, the Prophet ﷺ told them, they would find a woman with a letter. "I have no letter," she said. "You will bring out the letter, or we will strip off your clothes," they told her, and she took it out of her braids. It was from Ḥāṭib to some of the polytheists of Makkah, telling them something of the Prophet's ﷺ affair.[^bukh4274][^musl2494]
 
 "What is this, Ḥāṭib?" the Prophet ﷺ asked. "Do not be hasty with me, Messenger of Allāh," he said. He was attached to Quraysh without being one of them. The other [[al-Muhājirūn|Muhājirūn]] had kinsmen in Makkah to protect their families, and he had wished to do Quraysh a favour so that they would protect his. He had not done it as an apostate, nor because he was content with unbelief after Islam. "He has told you the truth," said the Prophet ﷺ. "Let me strike off the head of this hypocrite," said ʿUmar. "He was present at [[Ghazwat Badr al-Kubrā|Badr]]," he answered, "and what would tell you? Perhaps Allāh looked upon those who were present at Badr and said:"[^bukh4274]
 
@@ -163,15 +163,15 @@ Khālid had the right wing and al-Zubayr the left, while [[Abū ʿUbaydah b. al-
 
 Quraysh had gathered a rabble of followers. They would send these forward, they said, and join them if they gained anything. The Prophet ﷺ had [[Abū Hurayrah]] ﵁ call the Anṣār to him, and none but the Anṣār. "Do you see the rabble of Quraysh?" he said. "When you meet them, cut them down," and he appointed al-Ṣafā as their meeting-place.[^musl1780]
 
-Ṣafwān, ʿIkrimah and [[Suhayl b. ʿAmr]] collected a band at al-Khandamah, a mountain in Makkah, who swore that Muḥammad would never enter by force.[^s5.227][^s5.228][^s5.287] They barred Khālid's way, drew their weapons and shot arrows at him, and he fought them. Twenty-four men of Quraysh and four of [[Banū Hudhayl|Hudhayl]] were killed, or in Ibn Isḥāq's count about twelve or thirteen in all. The rest fled. One of them, Jimāsh b. Qays, had promised his wife a captive to serve her, and now ran home and told her to shut the door. Had she seen al-Khandamah, he told her in verse, when Ṣafwān fled and ʿIkrimah fled, she would not have spoken one word of blame.[^s5.228][^s5.229] Two of Khālid's horsemen were killed, [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. al-Ashʿar]] and [[Kurz b. Jābir al-Fihrī]] ﵄.[^bukh4280]
+Ṣafwān, ʿIkrimah and [[Suhayl b. ʿAmr]] collected a band at al-Khandamah, a mountain in Makkah, who swore that Muḥammad would never enter by force.[^s5.227][^s5.228][^s5.287] They barred Khālid's way, drew their weapons and shot arrows at him, and he fought them. Twenty-four men of Quraysh and four of [[Banū Hudhayl|Hudhayl]] were killed, or in Ibn Isḥāq's count about twelve or thirteen in all;[^s5.228] in another report Khālid killed seventy.[^s5.229] The survivors of the band fled. One of them, Jimāsh b. Qays, had promised his wife a captive to serve her, and now ran home and told her to shut the door. Had she seen al-Khandamah, he told her in verse, when Ṣafwān fled and ʿIkrimah fled, she would not have spoken one word of blame.[^s5.228][^s5.229] Two of Khālid's horsemen were killed, [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. al-Ashʿar]] and [[Kurz b. Jābir al-Fihrī]] ﵄.[^bukh4280]
 
-"The mass of Quraysh is destroyed," Abū Sufyān told the Prophet ﷺ. "There are no Quraysh after today." The Prophet ﷺ repeated the promise of safety,[^musl1780] and people crowded into the houses and threw their weapons into the streets.[^s5.228] He had seen the flash of swords from Adhākhir. "Did I not forbid fighting?" he asked. Khālid had been attacked, he was told, and would not have fought otherwise. "Allāh's decree is best," he said.[^s5.229] He told Khālid to stop the pursuit, and all the Muslims to lay down their arms, except Khuzāʿah against Banū Bakr until the afternoon prayer. This was the hour that was made lawful for him, and for no one before him.[^s5.233][^s5.234]
+"The mass of Quraysh is destroyed," Abū Sufyān told the Prophet ﷺ. "There are no Quraysh after today." The Prophet ﷺ repeated the promise of safety.[^musl1780] Abū Sufyān and Ḥakīm b. Ḥizām were shouting to Quraysh that whoever entered his own house or laid down his weapon was safe, and people crowded into the houses, shut themselves in and threw their weapons into the streets.[^s5.228] The Prophet ﷺ had seen the flash of swords from Adhākhir. "Did I not forbid fighting?" he asked. Khālid had been attacked, he was told, and would not have fought otherwise. "Allāh's decree is best," he said.[^s5.229] He told Khālid to stop the pursuit, and all the Muslims to lay down their arms, except Khuzāʿah against Banū Bakr until the afternoon prayer. This was the hour that was made lawful for him, and for no one before him.[^s5.233][^s5.234]
 
 ## The camp at al-Ḥajūn
 
 [[Usāmah b. Zayd]] ﵁ had asked the Prophet ﷺ where he would stay. "Has ʿAqīl left us any house?" he answered.[^bukh4282] ʿAqīl and Ṭālib, unbelievers then, had inherited from [[Abū Ṭālib]], while ʿAlī and [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁, as Muslims, had not.[^bukh1588] Their camp, he said, would be at the Khayf,[^bukh4284] where Quraysh and Kinānah had sworn neither to marry nor to trade with [[Banū Hāshim]] and [[Banū al-Muṭṭalib]] until they gave him up.[^bukh1590] A leather tent was pitched for him at al-Ḥajūn, and he came to the Mosque from there for every prayer.[^s5.230][^s5.231]
 
-That forenoon he bathed and prayed eight *rakʿahs*. [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]] ﵂ had never seen him pray a lighter prayer, though he bowed and prostrated in full.[^bukh4292] She had given refuge to in-laws of hers whom ʿAlī meant to kill.[^s5.231] "We grant refuge to whom you have granted refuge, Umm Hāniʾ," he told her.[^musl336]
+That forenoon he bathed and prayed eight *rakʿahs*. [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]] ﵂ had never seen him pray a lighter prayer, though he bowed and prostrated in full.[^bukh4292] She had given refuge to a son of Hubayrah, whom ʿAlī said he would kill,[^musl336] or, in another report, to two of her in-laws of [[Banū Makhzūm]], whom ʿAlī also meant to kill.[^s5.231] "We grant refuge to whom you have granted refuge, Umm Hāniʾ," the Prophet ﷺ told her.[^musl336]
 
 Abū Bakr led in his blind father, [[Abū Quḥāfah]]. "Why did you not leave the old man at home, so that I could come to him?" the Prophet ﷺ asked; and he wiped his chest and called him to Islam, and he accepted it.[^s5.232][^s5.233] Abū Quḥāfah's ﵁ hair and beard were as white as the *thaghāmah* plant. "Change this with something," said the Prophet ﷺ, "and avoid black."[^musl2102]
 
@@ -210,7 +210,7 @@ They went out as if they had been raised from their graves, and entered Islam. H
 
 ## The key
 
-Before the [[al-Hijrah ilā al-Madīnah|Hijrah]] the Prophet ﷺ had once wished to enter the Kaʿbah with the people, and ʿUthmān b. Ṭalḥah had abused him. He had borne it and said: "ʿUthmān, perhaps one day you will see this key in my hand, to put where I wish." Now ʿAlī asked him to join the custody of the House to the water-giving for their own family. The Prophet ﷺ called for ʿUthmān and told him:[^s5.244]
+Before the [[al-Hijrah ilā al-Madīnah|Hijrah]] the Prophet ﷺ had once wished to enter the Kaʿbah with the people, and ʿUthmān b. Ṭalḥah had abused him. He had borne it and said: "ʿUthmān, perhaps one day you will see this key in my hand, to put where I wish." Now ʿAlī asked him to join the custody of the House to the water-giving for their own family; in another report it was al-ʿAbbās who asked this.[^s5.245] The Prophet ﷺ called for ʿUthmān and told him:[^s5.244]
 
 > «هاك مفتاحك يا عثمان، اليوم يوم بر ووفاء»
 > *"Here is your key, ʿUthmān. Today is a day of goodness and keeping faith."*
@@ -228,7 +228,7 @@ They came to him weeping, and swore that they had said it only because they coul
 
 ## Bilāl's call from the Kaʿbah
 
-At noon the Prophet ﷺ had Bilāl give the call to prayer from the top of the Kaʿbah, to vex the polytheists, while Abū Sufyān, [[ʿAttāb b. Asīd]] and [[al-Ḥārith b. Hishām]] sat in the courtyard. "Allāh has honoured Asīd," said ʿAttāb of his father, "by not letting him hear this." "By Allāh, if I knew that he was right I would follow him," said al-Ḥārith. "I say nothing," said Abū Sufyān. "If I spoke, these pebbles would tell of me." [[Jibrīl]] ﵊ told the Prophet ﷺ, who came out to them and said: "I know what you said." Al-Ḥārith and ʿAttāb bore witness that he was the Messenger of Allāh, for no one had been with them who could have told him.[^s5.248][^s5.249]
+At noon the Prophet ﷺ had Bilāl give the call to prayer from the top of the Kaʿbah, to vex the polytheists, while Abū Sufyān, [[ʿAttāb b. Asīd]] and [[al-Ḥārith b. Hishām]] sat in the courtyard; one wording has Khālid b. Asīd in place of ʿAttāb.[^s5.248] "Allāh has honoured Asīd," said ʿAttāb of his father, "by not letting him hear this." "By Allāh, if I knew that he was right I would follow him," said al-Ḥārith. "I say nothing," said Abū Sufyān. "If I spoke, these pebbles would tell of me." [[Jibrīl]] ﵊ told the Prophet ﷺ, who came out to them and said: "I know what you said." Al-Ḥārith and ʿAttāb bore witness that he was the Messenger of Allāh, for no one had been with them who could have told him.[^s5.248][^s5.249]
 
 ## The pledge
 
@@ -250,7 +250,7 @@ Suhayl b. ʿAmr shut himself in his house and sent his son [[ʿAbdullāh b. Suha
 
 ## The second day and the sanctity of Makkah
 
-On the day after the conquest Khuzāʿah killed a polytheist of Hudhayl, Junaydib b. al-Adlaʿ, for a man he had killed in the Jāhiliyyah; it was [[Khirāsh b. Umayyah]] ﵁ who struck him down. "Khuzāʿah, take your hands from killing," said the Prophet ﷺ. "You have killed a man whose blood-money I shall pay."[^s5.255][^s5.256] He stood before the people, praised Allāh, and said:
+In the year of the conquest Khuzāʿah killed a man of Banū Layth in return for one of their own whom Layth had killed.[^musl1355] In another report, on the day after the conquest they killed a polytheist of Hudhayl, Junaydib b. al-Adlaʿ, for a man he had killed in the Jāhiliyyah; it was [[Khirāsh b. Umayyah]] ﵁ who struck him down. "Khuzāʿah, take your hands from killing," said the Prophet ﷺ. "You have killed a man whose blood-money I shall pay."[^s5.255][^s5.256] He stood before the people, praised Allāh, and said:
 
 > *"Makkah was made sacred by Allāh, and not by people. It is not lawful for anyone who believes in Allāh and the Last Day to shed blood in it or to cut down a tree in it. If anyone takes licence from the fighting of the Messenger of Allāh in it, say: 'Allāh gave leave to His Messenger, and He did not give leave to you.' He gave me leave only for an hour of a day, and today its sanctity has returned as it was yesterday. Let the one who is present tell the one who is absent."*[^bukh104]
 
@@ -276,7 +276,7 @@ The Prophet ﷺ stayed in Makkah nineteen days, praying two *rakʿahs*.[^bukh429
 
 ## Date, numbers and disputed points
 
-**The date.** All agree that it was in Ramaḍān.[^s5.265] [[Abū Saʿīd al-Khudrī]] ﵁ said, in a report with a sound chain, that they left Madīnah on the second,[^s5.265][^s5.266] and al-Zuhrī that they reached Makkah on the morning of the thirteenth.[^musl1113] [[al-Wāqidī|Al-Wāqidī]] and Ibn Isḥāq put the departure on the tenth, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thought weaker, though it too has a sound chain from Ibn ʿAbbās.[^s5.266] Other reports put the entry on the twelfth, or from the sixteenth to the twentieth.[^s5.266] The "eight and a half years" after the arrival in Madīnah of one report[^bukh4276] is in Ibn Ḥajar's view a slip for seven and a half.[^s5.266]
+**The date.** All agree that it was in Ramaḍān.[^s5.265] [[Abū Saʿīd al-Khudrī]] ﵁ said, in a report with a sound chain, that they left Madīnah on the second,[^s5.265][^s5.266] and al-Zuhrī that they reached Makkah on the morning of the thirteenth.[^musl1113] [[al-Wāqidī|Al-Wāqidī]] and Ibn Isḥāq put the departure on the tenth, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] thought weaker, though it too has a sound chain from Ibn ʿAbbās.[^s5.266] Other reports put the entry on the twelfth, or from the sixteenth to the twentieth.[^s5.266] The "eight and a half years" after the arrival in Madīnah of one report[^bukh4276] is in Ibn Ḥajar's view a slip for seven and a half, though it can also be explained as a reckoning of years from al-Muḥarram, in which the first months of a new year are loosely counted as a year.[^s5.266]
 
 **The numbers.** Beside the ten thousand some reports give twelve. The two are reconciled: ten thousand left Madīnah, and two thousand joined them.[^s5.266]
 
@@ -319,7 +319,7 @@ The Prophet ﷺ stayed in Makkah nineteen days, praying two *rakʿahs*.[^bukh429
 [^s5.220]: *Subul al-Hudā*, 5:220; from Muḥammad b. ʿUmar.
 [^s5.221]: *Subul al-Hudā*, 5:221.
 [^s5.222]: *Subul al-Hudā*, 5:222.
-[^s5.223]: *Subul al-Hudā*, 5:223; Abū Sufyān's return to Makkah from ʿUrwah, related by al-Ṭabarānī.
+[^s5.223]: *Subul al-Hudā*, 5:223.
 [^s5.224]: *Subul al-Hudā*, 5:224.
 [^s5.225]: *Subul al-Hudā*, 5:225.
 [^s5.226]: *Subul al-Hudā*, 5:226; the bowed head from Anas, related by al-Ḥākim with a good, strong chain; the beard from Abū Hurayrah, related by Muḥammad b. ʿUmar.
