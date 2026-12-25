@@ -84,7 +84,7 @@ Records were kept too. Al-Zubayr and Jahm b. Saʿd wrote down the property of th
 
 ʿAbdullāh b. Saʿd b. Abī Sarḥ wrote down the revelation, then apostatised and joined the polytheists at [[Makkah al-Mukarramah|Makkah]]. At the [[Fatḥ Makkah|conquest]] his blood was declared forfeit, but [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ sought safety for him. When ʿUthmān brought him to the Prophet ﷺ, the Prophet was silent a long while before saying yes. He afterwards told those around him that he had kept silent only so that they might kill the man, and when one of them asked why he had not signalled to them, he said that treachery of the eyes was not for a prophet. ʿAbdullāh accepted Islam that day, and nothing objectionable was seen from him afterwards.[^s11.387]
 
-Ibn Khaṭal used to change the words dictated to him, writing "Merciful, Forgiving" where "Forgiving, Merciful" had been revealed. He claimed to have written only what he wished, disbelieved and went to Makkah. The Prophet ﷺ said that whoever killed him would be in Paradise, and he was killed on the day of the conquest while clinging to the coverings of the Kaʿbah.[^s11.389]
+Ibn Khaṭal used to change the words dictated to him, writing "Merciful, Forgiving" where "Forgiving, Merciful" had been revealed. He claimed to have written only what he wished, disbelieved and went to Makkah. The Prophet ﷺ said that whoever killed him would be in Paradise, and he was killed on the day of the conquest while clinging to the coverings of the Kaʿbah; it is also said that he was killed between the Maqām and [[Zamzam]].[^s11.389]
 
 ## After the Prophet ﷺ
 
