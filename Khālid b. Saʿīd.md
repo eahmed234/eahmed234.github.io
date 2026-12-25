@@ -66,7 +66,7 @@ He kept close to the Messenger of Allāh ﷺ.[^s11.382] Once he was waiting at t
 
 His daughter Umm Khālid related that she came to the Prophet ﷺ with her father, wearing a yellow shirt, and he said "*Sanah, sanah*", which means "good" in the language of al-Ḥabashah. She began to play with the seal of prophethood, and when her father rebuked her the Prophet ﷺ said: "Let her be."[^bukh3071]
 
-Abū Rāfiʿ had been a slave of Khālid's father. Khālid's brothers freed their shares in him, and Khālid gave his own share to the Prophet ﷺ, who freed him.[^i7.114] In another report Khālid at first kept his share, being angry with Abū Rāfiʿ, who had wished to marry an *umm walad* of Abū Uḥayḥah and had disobeyed Khālid when forbidden. He refused the Prophet's ﷺ request to free, give away or sell it, but later regretted this and gave it to him. Ibn ʿAbd al-Barr judged the story not established by transmission and much confused.[^i7.114]
+Abū Rāfiʿ had been a slave of Khālid's father. Khālid's brothers freed their shares in him, and Khālid gave his own share to the Prophet ﷺ, who freed him. Ibn ʿAbd al-Barr judged this story not established by transmission and much confused.[^i7.114] In another report Khālid at first kept his share, being angry with Abū Rāfiʿ, who had wished to marry an *umm walad* of Abū Uḥayḥah and had disobeyed Khālid when forbidden. He refused the Prophet's ﷺ request to free, give away or sell it, but later regretted this and gave it to him.[^i7.114]
 
 ## Scribe of the Prophet ﷺ
 
@@ -112,7 +112,7 @@ According to one account, Khālid married [[Umm Ḥakīm bint al-Ḥārith]] ﵂
 
 **Leaving Yemen.** In one account he remained with Farwah in his land until the Prophet ﷺ died.[^s6.393] According to Sayf b. ʿUmar, he returned to Madīnah when al-Aswad al-ʿAnsī took Ṣanʿāʾ and gained control of all Yemen.[^b9.429] [^b9.430]
 
-**His death.** Ibn Isḥāq, Khalīfah and al-Zubayr b. Bakkār say that he was martyred on the day of Marj al-Ṣuffar, and this is also reported from [[Mūsā b. ʿUqbah]]. Another report from Mūsā b. ʿUqbah, and Abū al-Aswad from ʿUrwah, place it on the day of Ajnādayn. The historians differ over which of the two battles came first.[^i2.204] It is also said that the one martyred at Marj al-Ṣuffar was a son of Khālid, and that Khālid himself fled to al-Ḥijāz.[^b9.544]
+**His death.** Ibn Isḥāq, Khalīfah and al-Zubayr b. Bakkār say that he was martyred on the day of Marj al-Ṣuffar, and this is also reported from [[Mūsā b. ʿUqbah]]. Another report from Mūsā b. ʿUqbah, and Abū al-Aswad from ʿUrwah, place it on the day of Ajnādayn. The historians differ over which of the two battles came first.[^i2.204] It is also said that the one martyred at Marj al-Ṣuffar was a son of Khālid, and that Khālid himself fled to al-Ḥijāz.[^b9.544] The year of his death depends on the battle. Marj al-Ṣuffar falls among the events of the year 13,[^b9.541] [^b9.544] but is also dated to the year 14, while Ajnādayn is dated to Jumādā al-Ūlā of the year 12.[^b8.322]
 
 ## References
 
@@ -150,7 +150,7 @@ According to one account, Khālid married [[Umm Ḥakīm bint al-Ḥārith]] ﵂
 [^i8.28]: *al-Iṣābah*, no. 10840 (8:28).
 [^i8.141]: *al-Iṣābah*, no. 11191 (8:141).
 [^i8.379]: *al-Iṣābah*, no. 11984 (8:379), from Abū ʿUmar.
-[^b8.322]: *al-Bidāyah wa-l-Nihāyah*, 8:322, from Abū Bakr b. Abī Shaybah.
+[^b8.322]: *al-Bidāyah wa-l-Nihāyah*, 8:322.
 [^b8.329]: *al-Bidāyah wa-l-Nihāyah*, 8:329.
 [^b8.330]: *al-Bidāyah wa-l-Nihāyah*, 8:330.
 [^b8.345]: *al-Bidāyah wa-l-Nihāyah*, 8:345, from Ibn Isḥāq.
