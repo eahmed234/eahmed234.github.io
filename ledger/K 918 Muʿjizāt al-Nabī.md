@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 2, 3, 918, 2095, 2097, 2718, 2781, 2967, 3572, 3576, 3577, 3584, 3585, 3636, 3686, 4053, 4150, 4151, 4152, 6899, 933, 3009, 4981; Muslim nos. 681, 715, 1632, 1856, 2040, 2279, 2280, 2977, 3012 (Ṣaḥīḥayn pass).
 - taḥqīq: Muslim no. 1856, editor's note on the well of al-Ḥudaybiyah.
-- feeds: Muʿjizāt al-Nabī
+- feeds: Muʿjizāt al-Nabī, Umm Sulaym bint Milḥān
 - skipped: isnāds; the parts of the camel reports on Jābir's marriage, the price's other versions and the law of sale; in Muslim no. 681 the missed prayer; not about this subject: al-Bukhārī nos. 2, 3, 6899 and Muslim nos. 1632, 2977.
 - unsettled: none.
 

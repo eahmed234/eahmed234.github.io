@@ -381,7 +381,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Masʿūd b. Sinān al-Sulamī]] ﵁ — ally of Banū Salimah[^i6.79] who carried a banner on ʿAlī's ﵁ Yemen expedition[^s6.238]
 - [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — Companion whom the Prophet ﷺ sent to estimate the date harvest of Madīnah[^i5.278]
 - [[Qays b. Saʿd b. ʿUbādah]] ﵁ — Companion who was to the Prophet ﷺ as a chief of police to a commander[^bukh7155]
-- [[Umm Sulaym bint Milḥān]] ﵂ — entry in preparation
+- [[Umm Sulaym bint Milḥān]] ﵂ — mother of Anas and wife of Abū Ṭalḥah
 
 ### Later Muslims of Quraysh
 - [[Khālid b. al-Walīd]] ﵁ — Companion whom the Prophet ﷺ called the Sword of Allāh at Muʾtah[^s11.342]

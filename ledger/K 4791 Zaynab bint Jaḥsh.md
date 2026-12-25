@@ -2,7 +2,7 @@
 
 - pages read: K 1420, 4141, 4791, 7420; M 1428, 2442, 2452
 - taḥqīq: the editor's notes printed with M 1428 and M 2452, only where marked
-- feeds: Zaynab bint Jaḥsh, Sawdah bint Zamʿah
+- feeds: Zaynab bint Jaḥsh, Sawdah bint Zamʿah, Umm Sulaym bint Milḥān
 - skipped: bare isnāds; the parts of K 4141 and M 2442 that do not concern Zaynab; the chapter headings printed after K 1420
 - unsettled: K1420.02 (al-Bukhārī 1420 names Sawdah as the longest in hand and apparently as the first to join him; M2452 names Zaynab)
 

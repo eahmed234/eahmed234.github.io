@@ -2,7 +2,7 @@
 
 - pages read: K 3, 138, 288, 568, 1141, 1146, 1147, 6281, 6315, 5017, 5969, 6312, 6314, 6324, 6983, 6987–6990, 7030–7031, 7044, 7047; M 479, 2100, 2261–2265, 2275, 2479, 2711, 2713, 2715
 - taḥqīq: none entered.
-- feeds: Nawm al-Nabī
+- feeds: Nawm al-Nabī, Umm Sulaym bint Milḥān
 - skipped: isnāds; in K 3 everything after the opening on dreams; in K 138 the night prayer beside Ibn ʿAbbās except his sleeping; narrators' remarks that only repeat a report.
 - unsettled: none.
 

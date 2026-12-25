@@ -2,7 +2,7 @@
 
 - pages read: Muslim nos. 2480 (4:1928–1929), 2481 (4:1929) and 2482 (4:1929–1930), each in full.
 - taḥqīq: the editor's gloss on «ليتعادون» (no. 2481).
-- feeds: Anas b. Mālik
+- feeds: Anas b. Mālik, Umm Sulaym bint Milḥān
 - skipped: chains of narrators.
 - unsettled: none.
 
