@@ -4292,3 +4292,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S11.420.07 — which donkey was grey and died at the Farewell Pilgrimage; reading taken: left open
 - 2026-12-25 · rewrite · S7.408.06 / S11.421.10 — al-Qaṣwāʾ's herd and price (Banū al-Ḥarīsh, four hundred; Banū Qushayr, eight hundred for two); reading taken: both, as a difference
 - 2026-12-25 · rewrite · M1365.03 — who «ندرت» refers to beside the Prophet ﷺ; reading taken: Ṣafiyyah, the woman the report is about
+
+## Wafd Hamdān
+
+- 2026-12-25 · ledger · S6.427.20, S6.428.01–06 — words of Mālik b. Namaṭ's speech and of the letter are not glossed on the page (and «التاب» looks like «الناب»); reading taken: unglossed terms transliterated or left untranslated
+- 2026-12-25 · ledger · S6.429.04 — the text prints «حقاف الرمل», the gharīb «حفاف»; reading taken: each as printed
+- 2026-12-25 · verify · S11.370.04, S11.370.02 — «وفى الرجل وأخبر بقومه» is unclear, and Abū Zayd is printed «قيس بن عمر» in the text, «قيس بن عمرو» in the chapter title; reading taken: the first phrase left out, the note names him only Abū Zayd
