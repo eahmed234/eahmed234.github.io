@@ -30,9 +30,9 @@ The Messenger of Allāh ﷺ wrote to the people of al-Baḥrayn that twenty of t
 
 ## The letters of the Prophet ﷺ
 
-The Prophet ﷺ sent al-ʿAlāʾ to al-Mundhir b. Sāwā al-ʿAbdī, king of al-Baḥrayn, to call him to Islam, before returning from [[al-Jiʿrānah]]; it is also said that this was before [[Fatḥ Makkah|the Conquest]]. Al-Mundhir wrote back that he had accepted Islam and had read the letter to the people of Hajar, some of whom had embraced it while others disliked it, and he asked for instructions about the Magians and Jews in his land. The Prophet ﷺ answered that he would not be removed from his office as long as he acted rightly, and that whoever remained a Jew or a Magian owed the *jizyah*. To the Magians of Hajar he wrote offering Islam: if they refused, the *jizyah* would be taken from them, their women would not be married and the animals they slaughtered would not be eaten.[^s11.364]
+The Prophet ﷺ sent al-ʿAlāʾ to al-Mundhir b. Sāwā al-ʿAbdī, king of al-Baḥrayn, to call him to Islam, before returning from [[al-Jiʿrānah]]; it is also said that this was before [[Fatḥ Makkah|the Conquest]]. Al-Mundhir wrote back that he had accepted Islam and had read the letter to the people of Hajar, some of whom had embraced it while others disliked it, and he asked for instructions about the Magians and Jews in his land. The Prophet ﷺ answered that he would not be removed from his office as long as he acted rightly, and that whoever remained a Jew or a Magian owed the *jizyah*. To the Magians of Hajar he wrote offering Islam: if they refused, the *jizyah* would be taken from them, their women would not be married and the animals they slaughtered would not be eaten.[^s11.364] Al-Wāqidī dates the sending of al-ʿAlāʾ to Rajab of the year 9, and has al-Mundhir accept Islam then.[^i3.471]
 
-He sent [[Abū Hurayrah]] ﵁ with al-ʿAlāʾ, with a charge that he be treated well. He also wrote out for al-ʿAlāʾ what was due on camels, cattle, sheep, fruits and wealth, and al-ʿAlāʾ read this to the people and collected their *ṣadaqah*.[^s11.364] Qudāmah b. Maẓʿūn ﵁ is also named, with Abū Hurayrah, among the messengers of the Prophet ﷺ to al-Mundhir.[^s11.370]
+He sent [[Abū Hurayrah]] ﵁ with al-ʿAlāʾ, with a charge that he be treated well. He also wrote out for al-ʿAlāʾ what was due on camels, cattle, sheep, fruits and wealth, and al-ʿAlāʾ read this to the people and collected their *ṣadaqah*.[^s11.364] Qudāmah b. Maẓʿūn ﵁ is also named, with Abū Hurayrah, among the messengers of the Prophet ﷺ to al-Mundhir.[^s11.370] The Prophet ﷺ wrote to al-Mundhir that he had sent Qudāmah and Abū Hurayrah to him, and that he should hand them the *jizyah* gathered from his land. To al-ʿAlāʾ he wrote to hasten that *jizyah* and to send with it the *ṣadaqah* and tithes that he had collected.[^s11.376]
 
 The Prophet's ﷺ letter to [[Kisrā]] went by way of al-Baḥrayn. He gave it to [[ʿAbdullāh b. Ḥudhāfah al-Sahmī|ʿAbdullāh b. Ḥudhāfah]] ﵁ with orders to hand it to the chief of al-Baḥrayn, who passed it on to Kisrā; when Kisrā had read it, he tore it up.[^bukh4424]
 
@@ -56,9 +56,11 @@ A man named in the report as Abū Asad brought captives from al-Baḥrayn to the
 
 ## After the Prophet ﷺ
 
-When the wealth of al-Baḥrayn reached [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ from al-ʿAlāʾ, he called on all who had been promised anything by the Prophet ﷺ, or were owed a debt by him, to come forward, and he paid Jābir.[^bukh2296][^musl2314] He sent [[Anas b. Mālik]] ﵁ to al-Baḥrayn with a document setting out the dues of *ṣadaqah*.[^bukh1454] When people of al-Baḥrayn apostatised, he sent al-ʿAlāʾ against them,[^b9.476] and [[Thumāmah b. Uthāl]] ﵁ fought the apostates alongside him.[^i1.526]
+When the wealth of al-Baḥrayn reached [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ from al-ʿAlāʾ, he called on all who had been promised anything by the Prophet ﷺ, or were owed a debt by him, to come forward, and he paid Jābir.[^bukh2296][^musl2314] He sent [[Anas b. Mālik]] ﵁ to al-Baḥrayn with a document setting out the dues of *ṣadaqah*.[^bukh1454] 
 
-Abū Bakr and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ kept al-ʿAlāʾ over al-Baḥrayn.[^i4.445] According to one report, ʿUmar removed him, gave the land to Qudāmah b. Maẓʿūn and then restored al-ʿAlāʾ to it.[^b10.054] ʿUmar also removed al-ʿAlāʾ and put Abū Hurayrah in his place.[^b10.149] He later removed both Abū Hurayrah and Qudāmah.[^s11.368][^s11.369]
+Al-Mundhir died shortly after the Prophet ﷺ, and on his death the people of al-Baḥrayn apostatised.[^b9.475] No town there stood firm but a village called Juwāthā, where the apostates besieged the people. Al-Jārūd b. al-Muʿallā addressed ʿAbd al-Qays, and they held to their Islam. Abū Bakr sent al-ʿAlāʾ to al-Baḥrayn,[^b9.476] and [[Thumāmah b. Uthāl]] ﵁ fought the apostates alongside him.[^i1.526]
+
+Abū Bakr and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ kept al-ʿAlāʾ over al-Baḥrayn.[^i4.445] According to one report, ʿUmar removed him, gave the land to Qudāmah b. Maẓʿūn and then restored al-ʿAlāʾ to it.[^b10.054] ʿUmar removed al-ʿAlāʾ from al-Baḥrayn and put Abū Hurayrah in his place.[^b10.149] ʿUmar appointed both Abū Hurayrah and Qudāmah over al-Baḥrayn and afterwards removed them.[^s11.368][^s11.369]
 
 ## References
 
@@ -91,9 +93,12 @@ Abū Bakr and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ kept al-ʿAlāʾ ove
 [^s11.368]: *Subul al-Hudā*, 11:368.
 [^s11.369]: *Subul al-Hudā*, 11:369.
 [^s11.370]: *Subul al-Hudā*, 11:370, from Ibn Saʿd.
+[^s11.376]: *Subul al-Hudā*, 11:376.
+[^i3.471]: *al-Iṣābah*, no. 4408 (3:471).
 [^i1.526]: *al-Iṣābah*, 1:526, from Ibn Isḥāq.
 [^i4.445]: *al-Iṣābah*, 4:445.
 [^i5.273]: *al-Iṣābah*, 5:273, from al-Baghawī.
+[^b9.475]: *al-Bidāyah wa-l-Nihāyah*, 9:475.
 [^b9.476]: *al-Bidāyah wa-l-Nihāyah*, 9:476.
 [^b10.054]: *al-Bidāyah wa-l-Nihāyah*, 10:54, from Ibn Jarīr, from Sayf.
 [^b10.149]: *al-Bidāyah wa-l-Nihāyah*, 10:149.
