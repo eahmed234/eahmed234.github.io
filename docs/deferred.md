@@ -4323,4 +4323,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Khuzaymah b. Thābit
 - 2026-12-25 · ledger · I2.240.04 — the print has «عبد الرزاق بن معمر», which looks like a fault; reading taken: kept as printed, from al-Zuhrī that Khuzaymah was martyred at Ṣiffīn
-- 2026-12-25 · verify · S7.397.20 — «سواء بن الحارث أو المحارب بن خصفة» can be an alternative to the man's name or to his tribe; reading taken: of Banū Murrah or, it is also said, of al-Muḥārib b. Khaṣafah
+- 2026-12-25 · fix · S 7:397 (S7.397.20) — «سواء بن الحارث أو المحارب بن خصفة» looks garbled: it can be an alternative to the man's name or to his tribe; reading taken: the note gives Banū Murrah and Sawāʾ b. al-Ḥārith and leaves out al-Muḥārib b. Khaṣafah
