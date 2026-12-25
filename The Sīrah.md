@@ -291,7 +291,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Jandal b. Suhayl]] ﵁ — Companion who escaped to the Muslims in fetters during the al-Ḥudaybiyah treaty[^i7.58]
 - [[ʿAbdullāh b. Suhayl]] ﵁ — son of Suhayl b. ʿAmr who went over to the Muslims at Badr[^i4.107]
 - [[ʿAbdullāh b. al-Zubayr]] ﵁ — first child born to the Muhājirūn after the hijrah[^i4.79], later caliph[^i4.78]
-- [[Khālid b. Saʿīd]] ﵁ — entry in preparation
+- [[Khālid b. Saʿīd]] ﵁ — one of the first Muslims, emigrant to al-Ḥabashah and scribe of the Prophet ﷺ
 - [[Abū Ḥudhayfah b. ʿUtbah]] ﵁ — entry in preparation
 
 ### The Anṣār and their allies

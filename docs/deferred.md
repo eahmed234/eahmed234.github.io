@@ -3472,3 +3472,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I2.202.01 — the heading of no. 2172 prints «خالد بن سعد», the entry's text «خالد بن سعيد»; reading taken: Khālid b. Saʿīd
 - 2026-12-24 · ledger · I2.203.14 — his wife is «أمية بنت خالد بن أسعد» here, «أمية بنت خلف» at S 2:409; reading taken: each ledger keeps its print
 - 2026-12-24 · ledger · S6.342.02 — the speech of the man of Zabīd is introduced «فقال خالد», though Khālid answers it; reading taken: the speaker is not Khālid, and the note names no speaker
+- 2026-12-24 · rewrite · I8.379.11 / B9.545.01 — the Umm Ḥakīm account has Khālid marry ʿIkrimah's widow before Marj al-Ṣuffar, while al-Bidāyah has ʿIkrimah standing firm after Khālid's flight there; reading taken: the marriage is told as "according to one account"
+- 2026-12-24 · rewrite · S11.339.01 / B9.429.01 — appointment over Ṣanʿāʾ after Shahr was killed, against his return to Madīnah when al-Aswad took Ṣanʿāʾ; reading taken: both reported, the first as "also reported"
