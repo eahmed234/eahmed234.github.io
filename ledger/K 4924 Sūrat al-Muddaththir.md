@@ -3,6 +3,7 @@
 - pages read: K 4924 in full (al-Sulṭāniyyah 6:162).
 - taḥqīq: none recorded.
 - feeds: Sūrat al-Muddaththir
+- see also: `ledger/K 4925 Sūrat al-Muddaththir.md` for the other reports.
 - skipped: the isnād; the line «﴿وثيابك فطهر﴾» printed after the report, which is not part of it.
 - unsettled: none.
 
