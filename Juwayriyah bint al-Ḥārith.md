@@ -29,7 +29,7 @@ primary_source: "*al-Iṣābah*, no. 11008 (8:72–74); *Subul al-Hudā*, 4:345�
 
 *Mother of the Believers, through whose marriage a hundred households of Banū al-Muṣṭaliq were freed*
 
-Juwayriyah bint al-Ḥārith ﵂ al-Khuzāʿiyyah al-Muṣṭaliqiyyah was a wife of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ and a Mother of the Believers.[^s11.210] [^i8.73] She was taken captive when he campaigned against Banū al-Muṣṭaliq, and after he married her the Muslims freed those of her people whom they held. [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that she knew of no woman who was a greater blessing to her people.[^i8.73]
+Juwayriyah bint al-Ḥārith al-Khuzāʿiyyah al-Muṣṭaliqiyyah ﵂ was a wife of the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ and a Mother of the Believers.[^s11.210] [^i8.73] She was taken captive when he campaigned against Banū al-Muṣṭaliq, and after he married her the Muslims freed those of her people whom they held. [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that she knew of no woman who was a greater blessing to her people.[^i8.73]
 
 ## Lineage and family
 

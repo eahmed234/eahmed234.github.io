@@ -30,7 +30,7 @@ The sarīyah of [[Saʿd b. Abī Waqqāṣ]] ﵁ was a detachment of twenty men o
 
 ## The expedition
 
-A white banner was tied for Saʿd, and [[al-Miqdād b. ʿAmr]] ﵁ al-Bahrānī carried it. The Messenger of Allāh ﷺ charged Saʿd not to pass al-Kharrār, intercepting a caravan of [[Quraysh]] passing them. They went out on foot, hiding by day and travelling by night, until, on the fifth morning, they reached al-Kharrār, near Khumm. They found that the caravan had passed the day before, and they returned to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.15]
+A white banner was tied for Saʿd, and [[al-Miqdād b. ʿAmr]] al-Bahrānī ﵁ carried it. The Messenger of Allāh ﷺ charged Saʿd not to pass al-Kharrār, intercepting a caravan of [[Quraysh]] passing them. They went out on foot, hiding by day and travelling by night, until, on the fifth morning, they reached al-Kharrār, near Khumm. They found that the caravan had passed the day before, and they returned to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.15]
 
 Al-Kharrār is a valley that drains into [[al-Juḥfah]], a large village five stages (*marāḥil*) from [[Makkah al-Mukarramah|Makkah]]. Khumm is the name of a *ghadīr* or a valley near al-Juḥfah.[^s6.15]
 

@@ -32,7 +32,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:41
 Bishr b. al-Barāʾ ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who witnessed al-ʿAqabah and Badr. Reports differ on whether the Prophet ﷺ named him or [[ʿAmr b. al-Jamūḥ]] ﵁ chief of his people. Bishr died from a mouthful of poisoned sheep that he ate with the Prophet ﷺ after [[Ghazwat Khaybar|Khaybar]].[^i1.415][^i1.426][^i1.427][^i4.507]
 
 ## Lineage and family
-His father was [[al-Barāʾ b. Maʿrūr]] ﵁ b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanm b. Kaʿb b. Salimah, of al-Khazraj,[^i1.415] one of the *naqībs*, who died before the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^i1.426] His mother was Khulaysah bint Qays b. Thābit al-Ashjaʿiyyah, of Banū Duhmān, who gave the pledge and transmitted ḥadīth.[^i8.107] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that his mother was Khulaydah.[^i8.364] His sister was Umm Bishr bint al-Barāʾ.[^i8.364]
+His father was [[al-Barāʾ b. Maʿrūr]] b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanm b. Kaʿb b. Salimah ﵁, of al-Khazraj,[^i1.415] one of the *naqībs*, who died before the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^i1.426] His mother was Khulaysah bint Qays b. Thābit al-Ashjaʿiyyah, of Banū Duhmān, who gave the pledge and transmitted ḥadīth.[^i8.107] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that his mother was Khulaydah.[^i8.364] His sister was Umm Bishr bint al-Barāʾ.[^i8.364]
 
 ## Al-ʿAqabah and the campaigns
 Bishr was among those who gave the pledge at the [[Bayʿat al-ʿAqabah al-Thāniyah|last pledge of al-ʿAqabah]],[^s3.213][^s3.215] which he witnessed with his father. He fought at [[Ghazwat Badr al-Kubrā|Badr]] and in what came after it.[^i1.426][^s4.93]
