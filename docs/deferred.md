@@ -3377,3 +3377,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S2.117.12 — «أن ينظر … لبسوا في نظمه», apparently «ينظم … ليسوا»; reading taken: "look at the names", "not in his verses"
 - 2026-12-24 · ledger · S2.118.03 — the verse has «ابن أبي طلحة عبد الله», the prose «عبيد الله بن أبي طلحة الخولاني» (S2.117.02); reading taken: the prose form in a note
 - 2026-12-24 · ledger · S2.118.01 — the verse has «علي بن علي بن نجاد», the prose «علي بن نجاد» (S2.116.13); reading taken: the prose form in a note
+- 2026-12-24 · ledger · K5908.01 — the chain reads «عن أنس بن مالك أو عن رجل، عن أبي هريرة»; reading taken: the doubt kept as printed
+- 2026-12-24 · ledger · K5911.01 — «عن أنس أو جابر بن عبد الله»; reading taken: both names kept with "or"
+- 2026-12-24 · ledger · M2339.04 — Simāk explains «أشكل العين» as a long eye-slit, the editor quotes al-Qāḍī that this is a mistake and *shuklah* is redness in the white; reading taken: both recorded, the correction cited as taḥqīq
