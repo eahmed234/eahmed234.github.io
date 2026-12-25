@@ -4158,3 +4158,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · S11.240.06 (11:240) — «ولو شئت أن أسمي العاشر… قال: أنا» is printed inside the Prophet's ﷺ words, but he is already counted and the answer is «أنا»; reading taken: the report "goes on", no speaker named
 - 2026-12-25 · fix · S11.238.09 (11:238) — «في عبد شمس بن عبد مناف بن عبد مناف» is garbled and ʿAbd Shams is not in the Prophet's ﷺ line (11:237); reading taken: ʿUthmān's line meets at ʿAbd Manāf
 - 2026-12-25 · fix · S11.239.03 (11:239) — Saʿd's line is said to meet the Prophet's ﷺ at ʿAbd Manāf, but the only ʿAbd Manāf printed in it is b. Zuhrah, outside the Prophet's ﷺ line; reading taken: "ʿAbd Manāf" as printed, not identified or linked
+
+## Misṭaḥ b. Uthāthah
+- 2026-12-25 · rewrite · I6.74.13 (6:74) — after saying his mother accepted Islam, the page prints «وأسلم أبوها قديما» (her father, Abū Ruhm, accepted Islam early), possibly a slip; reading taken: only the mother's Islam is stated
