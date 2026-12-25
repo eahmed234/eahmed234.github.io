@@ -4569,3 +4569,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. Unays al-Juhanī
 - 2026-12-25 · ledger · I4.014.12 — the objection to al-Mizzī's date prints «أنه مات في هذه السنة أو غيره», unclear as it stands; reading taken: the statement in Ibn Yūnus concerns another man listed two entries later
 - 2026-12-25 · ledger · I4.014.15 — *al-Iṣābah* 4:14 names the man Ibn Unays was sent to kill «خالد بن نبيح العنزي», *Subul* 6:36 «سفيان بن خالد [بن نبيح]»; reading taken: each as printed
+- 2026-12-25 · rewrite · S12.274.06 — «عبد الله بن أنيس» (no nisbah) is said to have wasted away and died of grief at the Prophet's ﷺ death, against his death in year 54; reading taken: not identified with al-Juhanī, left out
+- 2026-12-25 · rewrite · S5.337.01 — «عبد الله بن أنيس» (no nisbah) bears witness for Abū Qatādah at Ḥunayn; reading taken: not identified, left out
+- 2026-12-25 · rewrite · S7.367.09 — al-Ṭabarānī's report of «عبد الله بن أنيس» and the Prophet's ﷺ staff, no nisbah and unclear who hands it to whom; reading taken: left out

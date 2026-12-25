@@ -2,7 +2,7 @@
 
 - pages read: K 2, 2699, 2948, 3082, 3706, 4417, 4418, 4419, 4422, 4423, 4558, 6718; M 27, 706, 1392, 1649, 2404.
 - taḥqīq: Muslim's editor's notes ledgered only where they gloss the spring of Tabūk and what he foretold of it.
-- feeds: Tabūk
+- feeds: Tabūk, ʿAbdullāh b. Unays al-Juhanī
 - skipped: isnāds; reports and parts of reports about the expedition, the road or those who stayed behind that tell nothing of Tabūk itself. Entry ids are the same as in `K 2948 Ghazwat Tabūk.md` where the snippet is the same.
 - unsettled: none.
 
