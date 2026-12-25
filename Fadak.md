@@ -58,7 +58,7 @@ In a report of Ibn Saʿd whose narrators are trustworthy apart from [[al-Wāqid�
 
 ʿUmar later handed the charity in al-Madīnah to ʿAlī and al-ʿAbbās but retained Khaybar and Fadak. He said that they were the charity of the Messenger of Allāh ﷺ, that they had been for the dues and needs that fell to him, and that their affair rested with whoever held authority. They were still so in the narrator's day.[^bukh3093]
 
-When ʿUmar expelled the Jews of Khaybar, he sent Abū al-Haytham Mālik b. al-Tayyihān, Farwah b. ʿAmr and [[Zayd b. Thābit]] ﵁ to value the palms and land of Fadak. He paid its people half the value of the palms with their soil, fifty thousand dirhams or more, out of money that had come from Iraq, and expelled them to al-Shām.[^s5.138][^s5.139]
+When ʿUmar expelled the Jews of Khaybar, he sent Abū al-Haytham Mālik b. al-Tayyihān, Farwah b. ʿAmr b. Jabbār b. Ṣakhr and [[Zayd b. Thābit]] ﵁ to value the palms and land of Fadak. He paid its people half the value of the palms with their soil, fifty thousand dirhams or more, out of money that had come from Iraq, and expelled them to al-Shām.[^s5.138][^s5.139]
 
 ## References
 
