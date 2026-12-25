@@ -353,6 +353,10 @@ He said, "I made *iʿtikāf* in the first ten seeking this night, then in the mi
 > إنها كانت أبينت لي ليلة القدر وإني خرجت لأخبركم بها. فجاء رجلان يحتقان معهما الشيطان. فنسيتها.
 He said, "Laylat al-Qadr had been made clear to me, and I came out to tell you of it; but two men came disputing, Satan with them, and I was made to forget it."
 
+### M1167.04 · matn · plain
+> فمن أحب منكم أن يعتكف فليعتكف" فاعتكف الناس معه.
+He said, "Whoever of you wishes to make *iʿtikāf*, let him do so," and the people made *iʿtikāf* with him.
+
 ### K2044.01 · matn · plain
 > عن أبي هريرة رضي الله عنه قال: «كان النبي صلى الله عليه وآله وسلم يعتكف في كل رمضان عشرة أيام، فلما كان العام الذي قبض فيه اعتكف عشرين يوما.»
 Abū Hurayrah: the Prophet ﷺ used to make *iʿtikāf* ten days every Ramaḍān; in the year in which he was taken he made *iʿtikāf* twenty days.
