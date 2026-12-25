@@ -3610,3 +3610,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.86.06 — a word seems to have dropped after «بسند» before al-Nawawī's remark on the chain; reading taken: only that he declared it sound in *al-Khulāṣah*
 - 2026-12-24 · ledger · S8.86.07 — «وأقام أو أقام» (Yaʿlā b. Murrah); reading taken: the narrator's doubt kept as printed
 - 2026-12-24 · ledger · S8.90.08 — the two Shaykhs' reports of Usāmah and Ibn ʿUmar (S8.91.01) break off in the print before the point of the heading; reading taken: not to be completed from the print
+- 2026-12-24 · rewrite · S3.357.09 — the year the adhān was instituted: «والراجح» first year, «وقيل» second; reading taken: both reported, no year tag
