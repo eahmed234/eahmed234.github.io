@@ -4323,3 +4323,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Fāṭimah bint al-Khaṭṭāb
 - 2026-12-25 · ledger · I8.271.05 — the print has «لسعد بن زيد» for the father of her son ʿAbd al-Raḥmān, where the entry names her husband Saʿīd b. Zayd; reading taken: the print kept in the entry, with a note
 - 2026-12-25 · rewrite · I8.271.05 — the same print «سعد»; reading taken: the note says she is said to have borne a son ʿAbd al-Raḥmān and names no father in that sentence
+## Abū al-Haytham b. al-Tayyihān
+
+- 2026-12-25 · ledger · I7.365.03 — whether «واسمه مالك» names al-Tayyihān or Abū al-Haytham; reading taken: "the name is Mālik", bearer not stated
+- 2026-12-25 · ledger · I7.365.07 — whether the sentences after Ibn Isḥāq's lineage report are still his or Ibn al-Sakan's; reading taken: only the Balī lineage and alliance are given as Ibn Isḥāq's
+- 2026-12-25 · ledger · I7.365.08 — what «وكذا قال موسى بن عقبة» covers; reading taken: the referent is left open
+- 2026-12-25 · ledger · I7.366.11 — whether «وقال» is al-Dūlābī's or Ṣāliḥ b. al-Wajīh's; reading taken: no speaker named for those words
+- 2026-12-25 · rewrite · I7.365.05, I4.339.01 — Ibn Isḥāq is quoted as naming the brother at Badr ʿAtīk (7:365) and ʿUbayd (4:339); reading taken: both reported
+- 2026-12-25 · rewrite · S12.213.02 — the Prophet's ﷺ words stand in the editors' bracket and n. 2 gives a shorter manuscript text; reading taken: only the point both share
+- 2026-12-25 · verify · I7.366.21 — «وقال الطبراني وفيه موسى …» may be al-Ṭabarānī's own remark or al-Haythamī's after naming al-Ṭabarānī; reading taken: the narrator's weakness is stated of al-Ṭabarānī's chain with no grader named
