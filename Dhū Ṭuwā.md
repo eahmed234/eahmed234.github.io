@@ -53,7 +53,7 @@ While the Prophet ﷺ was halted at Dhū Ṭuwā, [[Abū Quḥāfah]] ﵁, who h
 
 ## The Farewell Pilgrimage
 
-On the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ halted at Dhū Ṭuwā and spent there the night of Sunday, when four nights of Dhū al-Ḥijjah had passed. He prayed the morning prayer there,[^musl1240] bathed, and set out for Makkah, entering from its upper part by the pass that overlooks al-Ḥajūn.[^s8.461]
+On the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] the Prophet ﷺ halted at Dhū Ṭuwā and spent there the night of Sunday, when four nights of Dhū al-Ḥijjah had passed.[^s8.461] He prayed the morning prayer there,[^musl1240] bathed, and set out for Makkah, entering from its upper part by the pass that overlooks al-Ḥajūn.[^s8.461]
 
 ## The practice of halting there
 
