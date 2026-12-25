@@ -4404,3 +4404,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Sibāʿ b. ʿUrfuṭah al-Ghifārī
 - 2026-12-25 · rewrite · S5.136.14 — Abū Hurayrah's company is printed «ثمانون بيتا من أوس», which may be a misprint; reading taken: "eighty households", no tribe named
+
+## Sahl b. Saʿd al-Sāʿidī
+- 2026-12-25 · ledger · I3.167.07 — the print does not show whether «وهو آخر من مات بالمدينة من الصحابة، مات سنة إحدى وتسعين» is still al-Zuhrī's; reading taken: only the age at the Prophet's ﷺ death is attributed to him
+- 2026-12-25 · ledger · I3.167.10 — «وقيل ستا وتسعين» may be an age or a year; reading taken: an age (ninety-six), after «عاش»
+- 2026-12-25 · ledger · I3.65.05 — «وسمى أبو نعيم أباه سعدا، والمعروف أن اسمه مالك»: it is not plain whose father is meant; reading taken: rendered as printed, without naming the referent
+- 2026-12-25 · rewrite · I7.59.07 — the print has «سهل بن سعد» for the speaker at Ṣiffīn on the day of Abū Jandal, where the old Abū Jandal reading names Sahl b. Ḥunayf; reading taken: the report is left out of this note

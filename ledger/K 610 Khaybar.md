@@ -2,7 +2,7 @@
 
 - pages read: *Ṣaḥīḥ al-Bukhārī* nos. 610, 2730, 2889, 2893, 2991, 3153, 3169, 4195, 4196, 4205, 4209, 4210, 4216, 4223, 4226, 4230, 4234, 4238, 4249, 5777, 6331, 6363, 6707; *Ṣaḥīḥ Muslim* nos. 115, 680, 1365, 1771, 1772, 1802, 2502.
 - taḥqīq: not ledgered.
-- feeds: Khaybar
+- feeds: Khaybar, Sahl b. Saʿd al-Sāʿidī
 - skipped: chains; the verse of poetry; the parts of each report not about Khaybar; the reports listed in review/Khaybar.sahihayn.md as not about this subject.
 - unsettled: none.
 
