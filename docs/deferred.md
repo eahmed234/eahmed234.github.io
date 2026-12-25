@@ -4056,3 +4056,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Sariyyat Dhī al-Khalaṣah
 - 2026-12-25 · ledger · S6.245.02 — the gloss on «كأنها جمل أجرب» reads «أبي معبد», which gives no sense; reading taken: the two words left unrendered and not to be used
+- 2026-12-25 · rewrite · S6.312.03–05 — al-Wāqidī dates Jarīr's coming to Ramaḍān 10 and the expedition after it; al-Ḥāfiẓ objects to that account on the date of Jarīr's Islam; reading taken: no year tag or date in the frontmatter, the date given as al-Wāqidī's with the objection
+- 2026-12-25 · rewrite · K7116, M2906 — whether the idol of Daws at Tabālah is the house of Khathʿam and Bajīlah is not said; reading taken: told in its own section as the same name, with no identification or distinction
