@@ -3606,3 +3606,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S3.352.01 — the adhān of ʿAbdullāh b. Zayd's dream is printed with the opening takbīr twice, while S3.357.04 speaks of four at the beginning; reading taken: the wording as printed
 - 2026-12-24 · ledger · S3.357.06 — the supplication «اللهم رب هذه الدعوة التامة» is joined to a warning against adding a letter, apparently with text lost; reading taken: not to be used as a ḥadīth
 - 2026-12-24 · ledger · S3.361.10 — «وهذا أصح كما حكاه الداودي» may be «أصح مما حكاه»; reading taken: Ibn Isḥāq's eight days reported through al-Dāwūdī, with no verdict
+- 2026-12-24 · ledger · S8.86.02 — the print has «قال الحافظ وسعيد بن منصور» with a singular «سننه»; reading taken: the report is Ibn Abī Mulaykah's, with the print's wording noted
+- 2026-12-24 · ledger · S8.86.06 — a word seems to have dropped after «بسند» before al-Nawawī's remark on the chain; reading taken: only that he declared it sound in *al-Khulāṣah*
+- 2026-12-24 · ledger · S8.86.07 — «وأقام أو أقام» (Yaʿlā b. Murrah); reading taken: the narrator's doubt kept as printed
+- 2026-12-24 · ledger · S8.90.08 — the two Shaykhs' reports of Usāmah and Ibn ʿUmar (S8.91.01) break off in the print before the point of the heading; reading taken: not to be completed from the print
