@@ -39,7 +39,7 @@ Her father was Asad, a son of [[Hāshim b. ʿAbd Manāf]].[^s1.270] She bore [[A
 
 She was a righteous woman, and the Prophet ﷺ used to visit her and take his midday rest in her house.[^i8.269] ʿAlī asked his mother to share the work with [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂: "Spare the daughter of Muḥammad ﷺ the fetching of water and going on errands, and she will spare you the work inside, the grinding and kneading."[^s11.47]
 
-Ukaydir of Dūmah gave the Prophet ﷺ a silk garment, which he passed to ʿAlī, telling him to cut it into head-coverings among the Fāṭimahs.[^musl2071] In another report ʿAlī cut four: for Fāṭimah the daughter of the Prophet ﷺ, for Fāṭimah bint Asad and for Fāṭimah bint Ḥamzah, the fourth woman not being named.[^i8.271] The majority hold that the Fāṭimahs were these three.[^musl2071b] Another account names a fourth, Fāṭimah bint ʿUtbah.[^s11.88]
+Ukaydir of Dūmah gave the Prophet ﷺ a silk garment, which he passed to ʿAlī, telling him to cut it into head-coverings among the Fāṭimahs.[^musl2071] In another report ʿAlī cut four: for Fāṭimah the daughter of the Prophet ﷺ, for Fāṭimah bint Asad and for Fāṭimah bint Ḥamzah, the fourth woman not being named.[^i8.270] The majority hold that the Fāṭimahs were these three.[^musl2071b] Another account names a fourth, Fāṭimah bint ʿUtbah.[^s11.88]
 
 ## Death and burial
 
@@ -49,9 +49,9 @@ When she died, the Messenger of Allāh ﷺ came in, sat by her head and said: "M
 
 [[Usāmah b. Zayd]] ﵁, [[Abū Ayyūb al-Anṣārī]] ﵁, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ and a black youth dug her grave. When they reached the burial niche, the Prophet ﷺ dug it with his own hand and removed the earth. He lay down in it and prayed for her forgiveness. He said four *takbīr*s over her, and he, [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ laid her in the niche.[^s11.287]
 
-When the earth had been levelled over her, some said that they had seen him do what he had done for no one else. He said: "I dressed her in my shirt so that she be clothed in the garments of Paradise, and lay in her grave to lighten for her the squeeze of the grave; after Abū Ṭālib, she was the best of Allāh's creation in her treatment of me."[^s11.287] In a shorter report he shrouded her in his shirt and said: "After Abū Ṭālib we met no one kinder to me than her."[^i8.269]
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] alone relates that, when the earth had been levelled over her, some said that they had seen him do what he had done for no one else. He said: "I dressed her in my shirt so that she be clothed in the garments of Paradise, and lay in her grave to lighten for her the squeeze of the grave; after Abū Ṭālib, she was the best of Allāh's creation in her treatment of me."[^s11.287] In a shorter report he shrouded her in his shirt and said: "After Abū Ṭālib we met no one kinder to me than her."[^i8.269]
 
-The long account of the burial comes from [[Anas b. Mālik]] and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]]. The narrators from Anas are those of the Ṣaḥīḥ except Rawḥ b. Ṣalāḥ, whom Ibn Ḥibbān declared reliable and in whom there is some weakness. Those from Ibn ʿAbbās are reliable except Saʿdān b. al-Walīd, whose narrators remain to be checked.[^s11.287]
+The long account of the burial comes from [[Anas b. Mālik]] and Ibn ʿAbbās. The narrators from Anas are those of the Ṣaḥīḥ except Rawḥ b. Ṣalāḥ, whom Ibn Ḥibbān declared reliable and in whom there is some weakness. Those from Ibn ʿAbbās are reliable except Saʿdān b. al-Walīd, whose narrators remain to be checked.[^s11.287]
 
 ## References
 
@@ -69,4 +69,4 @@ The long account of the burial comes from [[Anas b. Mālik]] and [[ʿAbdullāh b
 [^s11.287]: *Subul al-Hudā*, 11:287, from Abū ʿUmar and al-Ṭabarānī.
 [^i8.268]: *al-Iṣābah*, no. 11588 (8:268).
 [^i8.269]: *al-Iṣābah*, no. 11588 (8:269), from Ibn Saʿd, Ibn Abī ʿĀṣim, al-Zubayr b. Bakkār and others.
-[^i8.271]: *al-Iṣābah*, no. 11593 (8:271), from Ibn Abī ʿĀṣim.
+[^i8.270]: *al-Iṣābah*, no. 11593 (8:270–271), from Ibn Abī ʿĀṣim.
