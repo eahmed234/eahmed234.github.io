@@ -3376,3 +3376,18 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.40.11 — «غذاء» is apparently «غداء»; reading taken: the morning meal
 - 2026-12-24 · ledger · S7.41.05 — «الغداء» is apparently «الفداء»; reading taken: "your ransom"
 - 2026-12-24 · ledger · S7.47.07 — al-Barāʾ's wording «استقبلنا القوم بوجه» as printed by Subul; reading taken: as printed, the note to quote Muslim's own text
+- 2026-12-24 · ledger · S7.49.01 — the report from the two Shaykhs and Aḥmad names no Companion; reading taken: none named
+- 2026-12-24 · ledger · S7.49.04 — «محمد بن المنذر» (perhaps al-Munkadir); reading taken: as printed
+- 2026-12-24 · ledger · S7.50.03 — «الربيع بن عفراء … قال»; reading taken: name and masculine as printed
+- 2026-12-24 · ledger · S7.51.08 — «أبي عباس» (apparently Ibn ʿAbbās); reading taken: as printed
+- 2026-12-24 · ledger · S7.53.12 — «إن كان إلا إعطاء سابغا» is unclear; reading taken: clause left out of the rendering
+- 2026-12-24 · ledger · S7.54.05 — «فخصها فلانا» does not occur in the reports before it; reading taken: the man who asked for the garment
+- 2026-12-24 · ledger · S7.59.01 — «حمران بن أعين», the editors' note says Ibn Abān; reading taken: matn as printed
+- 2026-12-24 · ledger · S7.60.05 — the sentence «ولا يقال: إن إخباره …» is garbled; reading taken: the «أي» clause followed
+- 2026-12-24 · ledger · S7.61.03 — «عنه» after the Abū Dharr report; reading taken: Companion unnamed
+- 2026-12-24 · ledger · S7.62.01 — «أيضا قال» names no one; reading taken: Companion unnamed
+- 2026-12-24 · ledger · S7.63.11 — Abū Sahl's saying is garbled; reading taken: only the clause on the people of allusion
+- 2026-12-24 · ledger · S7.67.05 — «لا يقبل ما لا عنده»; reading taken: follows Ibn Sallām's explanation (did not keep wealth)
+- 2026-12-24 · ledger · S7.68.03 — «لتقصن … تبعة الغير»; reading taken: retaliate or take blood-money
+- 2026-12-24 · ledger · S7.68.10 — the wording about the palm-stick is garbled; reading taken: only that a palm-stick was in his hand
+- 2026-12-24 · ledger · S7.69.08 — «فدعا برسول الله أن يقتص»; reading taken: Abū Dharr asked that retaliation be taken
