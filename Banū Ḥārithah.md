@@ -51,7 +51,7 @@ On the march to Uḥud the way reached Mirbaʿ b. Qayẓī, a blind [[al-Munāfi
 
 The Prophet ﷺ marked out the trench from the fort of al-Shaykhayn, at the edge of Banū Ḥārithah, as far as al-Madhād.[^s4.365] Those of his wives who were not taking their turn with him at the trench stayed in the fort of Banū Ḥārithah; it is also said that they were in a fort of Banū Zurayq, or some of them in Fāriʿ.[^s4.367] [[ʿĀʾishah bt. Abī Bakr|ʿĀʾishah]] ﵂ was in their fort with the mother of Saʿd b. Muʿādh.[^i3.71]
 
-During the siege some of Banū Ḥārithah sent Aws b. Qayẓī to the Prophet ﷺ to say that their houses were exposed, with no one between them and [[Ghaṭafān]], and to ask leave to return to them. He gave it. Saʿd b. Muʿādh asked him not to, saying that they did this in every hardship, and the Prophet ﷺ sent them back.[^s4.375]
+During the siege some of Banū Ḥārithah sent Aws b. Qayẓī to the Prophet ﷺ to say that their houses were exposed, with no one between them and [[Ghaṭafān]], and to ask leave to return to them. He gave it. Saʿd b. Muʿādh asked him not to, saying that they did this in every hardship, and the Prophet ﷺ held them back from going.[^s4.375]
 
 ## Khaybar and Tabūk
 

@@ -86,7 +86,7 @@ The rest of his wives were in the fort of Banū Ḥārithah, which was strong; i
 
 ### S4.375.102 · matn · plain
 > فردهم رسول الله صلى الله عليه وآله وسلم.
-The Messenger of Allāh ﷺ sent them back.
+The Messenger of Allāh ﷺ turned them back (so that they did not go).
 
 ### S5.138.101 · matn · plain
 > بعث محيصة بن مسعود الحارثي إلى فدك يدعوهم إلى الإسلام
