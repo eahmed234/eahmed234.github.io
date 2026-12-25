@@ -4523,3 +4523,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · M1479.04 — the report calls Q 66:5 «آية التخيير», a name other reports give to Q 33:28; reading taken: as printed
 - 2026-12-25 · ledger · M1474.09 — M 1474's two reports differ on at whose house the honey was drunk and who agreed together; reading taken: both reports kept, each as told
 - 2026-12-25 · rewrite · K 2468, M 1479 — no page read calls the sūrah Madinan; reading taken: the note says neither Makkan nor Madinan, has no `period`, and the old `madani` tag is dropped
+
+## Banū al-Muṣṭaliq
+- 2026-12-25 · rewrite · S4.344.02, S11.210.03 — the two pages give the nasab of al-Ḥārith b. Abī Ḍirār differently (b. Ḥabīb b. Mālik b. Jadhīmah; b. al-Ḥārith b. al-Muṣṭaliq); reading taken: the note gives no nasab beyond «al-Ḥārith b. Abī Ḍirār»

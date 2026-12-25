@@ -2,7 +2,7 @@
 
 - pages read: K 4846, 4847, 7302; M 119, 1799; S 5:242, 10:111, 11:436–438; I 6:481–482.
 - taḥqīq: none ledgered; the sūrah and verse numbers in Muslim's brackets are the editor's.
-- feeds: Sūrat al-Ḥujurāt
+- feeds: Sūrat al-Ḥujurāt, Banū al-Muṣṭaliq
 - skipped: the other matter on these pages; al-Walīd b. ʿUqbah's later life; the report at 10:111 (the same as Abū Dāwūd's at I 6:482).
 - unsettled: none.
 
