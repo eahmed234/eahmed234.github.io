@@ -4401,3 +4401,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I3.256.07 — the sense of «وكذا قال الواقدي: عن شمر، عن الزهري» is unclear; reading taken: al-Wāqidī said the like of the report that he was sent to Jabalah, the chain left as printed
 - 2026-12-25 · rewrite · I3.256.07 — al-Wāqidī is also listed for al-Ḥārith (S11.358.12); reading taken: the note names only Ibn Mandah for «نحوه» and leaves al-Wāqidī on the al-Ḥārith side
 - 2026-12-25 · verify · S11.359.12 — «باد ملكه» can be read as a prayer or as a statement ("his kingship has perished"); reading taken: "May his kingship perish", as in the ledger and Kutub al-Nabī
+
+## Kaʿb b. Zuhayr
+- 2026-12-25 · ledger · I5.443.18 — «بالصفة» is either "by the description" or "at al-Ṣuffah"; reading taken: "I recognised the Messenger of Allāh ﷺ by the description"
+- 2026-12-25 · ledger · I5.444.09 — the print has «ابن خطل» and then «خطل»; reading taken: Ibn Khaṭal in both places
+- 2026-12-25 · ledger · I5.445.09 — the matn does not name the boy in Ibn Durayd's version (manuscript A has «وكان كعب»); reading taken: the boy is left unnamed
