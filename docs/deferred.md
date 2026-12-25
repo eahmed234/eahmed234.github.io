@@ -4174,6 +4174,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S11.84.42 — Abū Ṭālib's death is printed «السنة العاشرة من الهجرة», which does not fit; reading taken: "the tenth year", no era named
 - 2026-12-25 · rewrite · S11.86.44 — «وقتل الزبير يوم اليمامة», among Ṣafiyyah's sons, looks like a slip of name; reading taken: the death is left out
 - 2026-12-25 · rewrite · S11.85.46 — the sentence on Zuhayr and Umaymah mixes dual, masculine and feminine; reading taken: the Islam of both disputed, the grant of forty wasqs given to Umaymah
+## Ḥarām b. Milḥān
+- 2026-12-25 · rewrite · I8.409.12 — «قتل أخوها وأبوها معي» does not name the brother, and Umm Sulaym had two (S6.62.01); reading taken: the saying is left out of Ḥarām's note
 - 2026-12-25 · rewrite · S11.87.42 — «والعوام» stands among Hālah bint Wuhayb's children though not listed among the sons; reading taken: left out of the table
 - 2026-12-25 · rewrite · S11.85.41 — ʿĀtikah is called full sister of «عبد المطلب وعبد الله»; reading taken: full sister of ʿAbdullāh only
 - 2026-12-25 · rewrite · S11.86.41 — Barrah's earlier husband is printed «الأسلم»; reading taken: "another husband", unnamed
