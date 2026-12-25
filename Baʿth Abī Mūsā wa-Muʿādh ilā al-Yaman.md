@@ -16,7 +16,7 @@ tags:
   - madinan_era
   - yemen
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (6:229–231; 11:370–371); Ṣaḥīḥ al-Bukhārī, nos. 4341–4348; Ṣaḥīḥ Muslim, no. 1733"
+primary_source: "[[Subul al-Hudā war-Rashād]] (6:229–231; 11:370–372); Ṣaḥīḥ al-Bukhārī, nos. 4341–4348; Ṣaḥīḥ Muslim, no. 1733"
 ---
 
 # Baʿth Abī Mūsā wa-Muʿādh ilā al-Yaman (بعث أبي موسى ومعاذ إلى اليمن)
@@ -33,23 +33,23 @@ The two districts (*mikhlāf*, a province in the speech of al-Yaman) were divide
 
 ## The Prophet's counsel
 
-The Prophet ﷺ told the two: "Make things easy and do not make them hard; give good tidings and do not drive people away; and be compliant with one another."[^bukh4344] Other reports add "and do not differ", and have him tell them to teach.[^musl1733]
+The Prophet ﷺ told the two: "Make things easy and do not make them hard; give good tidings and do not drive people away; and be compliant with one another."[^bukh4344] Another report adds "and do not differ", and in another he tells them to teach.[^musl1733]
 
 Abū Mūsā asked about two drinks of that land, *al-mizr*, made from barley, and *al-bitʿ*, made from honey. The Prophet ﷺ answered: "Every intoxicant is forbidden."[^bukh4344] In another report: "Everything that intoxicates so as to keep one from the prayer is forbidden."[^musl1733]
 
-To Muʿādh he said that he was going to a people who were People of the Book. He was to call them first to testify that there is no god but Allāh and that Muḥammad is the Messenger of Allāh; if they obeyed, to tell them that Allāh had made five prayers a day and night obligatory on them; and if they obeyed in that, that a *ṣadaqah* was due, taken from their rich and given back to their poor. He was to beware of taking the choicest of their property, and to fear the supplication of the wronged, for there is no veil between it and Allāh.[^bukh4347][^bukh1496]
+To Muʿādh he said that he was going to a people who were People of the Book. He was to call them first to testify that there is no god but Allāh and that Muḥammad is the Messenger of Allāh; if they obeyed, to tell them that Allāh had made five prayers a day and night obligatory on them; and if they obeyed in that, that a *ṣadaqah* was due, taken from their rich and given back to their poor. If they obeyed in that too, he was to beware of taking the choicest of their property, and to fear the supplication of the wronged, for there is no veil between it and Allāh.[^bukh4347][^bukh1496]
 
-When the Prophet ﷺ sent Muʿādh, he went out with him giving him counsel, Muʿādh riding and the Prophet ﷺ walking in the shade of his mount. When he had finished he said: "O Muʿādh, it may be that you will not meet me after this year of mine, and perhaps you will pass by my mosque and my grave." Muʿādh wept at parting from him.[^s6.5][^s6.6] In another report the Prophet ﷺ mounted him on his she-camel and told him to go until he came to al-Janad, and to [[al-Adhān|call to prayer]], pray and build a mosque wherever she knelt. At al-Janad she circled and would not kneel; at Janad Rukāmah she knelt, and Muʿādh dismounted, called to prayer and prayed.[^s10.58]
+When the Prophet ﷺ sent Muʿādh, he went out with him giving him counsel, Muʿādh riding and the Prophet ﷺ walking in the shade of his mount. When he had finished he said: "O Muʿādh, it may be that you will not meet me after this year of mine, and perhaps you will pass by my mosque and my grave." Muʿādh wept at parting from him.[^s6.5][^s6.6] According to another report the Prophet ﷺ walked with him for a mile, Muʿādh riding at his command.[^s6.6] It is also reported that the Prophet ﷺ mounted him on his she-camel and told him to go until he came to al-Janad, and to [[al-Adhān|call to prayer]], pray and build a mosque wherever she knelt. At al-Janad she circled and would not kneel; at Janad Rukāmah she knelt, and Muʿādh dismounted, called to prayer and prayed.[^s10.58]
 
 ## In al-Yaman
 
 Each of the two had a tent of his own.[^s6.229] Whenever one of them travelled in his territory and came near the other, he visited him and greeted him.[^bukh4341] On one such visit Muʿādh rode up on his she-mule and found Abū Mūsā sitting with the people gathered round him, and beside him a man whose hands were tied to his neck.[^bukh4341] He was a Jew who had accepted Islam and then returned to Judaism. Abū Mūsā put down a cushion and asked Muʿādh to dismount, but Muʿādh said three times that he would not sit until the man was killed, "the judgement of Allāh and His Messenger". Abū Mūsā gave the order and the man was killed.[^musl1733][^bukh4341]
 
-Muʿādh then asked Abū Mūsā how he recited the Qurʾān. He said that he recited it standing, sitting and on his mount, a portion at a time.[^bukh4344] Muʿādh said that he slept the first part of the night, then rose, having had his share of sleep, and recited what Allāh had written for him, hoping for reward for his sleep as he hoped for it for his standing in prayer.[^bukh4341]
+Muʿādh then asked Abū Mūsā how he recited the Qurʾān. He said that he recited it standing, sitting and on his mount, a portion at a time.[^bukh4341][^bukh4344] Muʿādh said that he slept the first part of the night, then rose, having had his share of sleep, and recited what Allāh had written for him, hoping for reward for his sleep as he hoped for it for his standing in prayer.[^bukh4341]
 
 When Muʿādh came to al-Yaman he led the people in the dawn prayer and recited [[Sūrat al-Nisāʾ]]. At the words "And Allāh took Ibrāhīm as a friend", a man behind him said: "The eye of Ibrāhīm's mother has been gladdened."[^bukh4348]
 
-The Prophet ﷺ wrote to the people of al-Yaman about the laws of Islam and the dues of the *ṣadaqah*, and charged them to treat his messengers well; these were Muʿādh and Mālik b. Murārah. He also wrote to a number of people of al-Yaman whom he named, ordering them to gather the *ṣadaqah* and the *jizyah* and hand them to the two.[^s11.371]
+The Prophet ﷺ wrote to the people of al-Yaman about the laws of Islam and the dues of the *ṣadaqah*, and charged them to treat his messengers well; these were Muʿādh and Mālik b. Murārah. He also wrote to a number of people of al-Yaman whom he named, ordering them to gather the *ṣadaqah* and the *jizyah* and hand them to the two.[^s11.371] The order to gather the *ṣadaqah* and the *jizyah* and convey them to his messengers is also reported with the words: "Their commander is Muʿādh b. Jabal."[^s11.372]
 
 ## What followed
 
@@ -73,7 +73,7 @@ The mission took place before the Farewell Pilgrimage.[^s6.229] According to one
 [^bukh4348]: *Ṣaḥīḥ al-Bukhārī*, no. 4348.
 [^musl1733]: *Ṣaḥīḥ Muslim*, no. 1733.
 [^s6.5]: *Subul al-Hudā*, 6:5.
-[^s6.6]: *Subul al-Hudā*, 6:6, from Aḥmad and Abū Yaʿlā, with trustworthy transmitters.
+[^s6.6]: *Subul al-Hudā*, 6:6; the farewell words from Aḥmad and Abū Yaʿlā, with trustworthy transmitters; the mile from Ibn ʿAsākir.
 [^s6.229]: *Subul al-Hudā*, 6:229.
 [^s6.230]: *Subul al-Hudā*, 6:230.
 [^s6.423]: *Subul al-Hudā*, 6:423, from Muḥammad b. ʿUmar al-Aslamī.
@@ -82,3 +82,4 @@ The mission took place before the Farewell Pilgrimage.[^s6.229] According to one
 [^s11.340]: *Subul al-Hudā*, 11:340.
 [^s11.370]: *Subul al-Hudā*, 11:370, from *Zād al-Maʿād*.
 [^s11.371]: *Subul al-Hudā*, 11:371, from Ibn Saʿd.
+[^s11.372]: *Subul al-Hudā*, 11:372, from Ibn ʿAbd al-Barr.

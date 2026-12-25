@@ -55,3 +55,31 @@ Muʿādh said: "I will not sit until he is killed: the judgement of Allāh and H
 ### M1733.23 · matn · plain
 > بشرا ويسرا. وعلما ولا تنفرا
 (To the two:) "Give good tidings and make things easy; teach, and do not drive away."
+
+### M1733.24 · matn · plain
+> أقبلت إلى النبي صلى الله عليه وآله وسلم ومعي رجلان من الأشعريين. أحدهما عن يميني والآخر عن يساري. فكلاهما سأل العمل. والنبي صلى الله عليه وآله وسلم يستاك
+(Abū Mūsā:) I came to the Prophet ﷺ with two men of the Ashʿarīs, one on my right and one on my left; both asked for office, while the Prophet ﷺ was cleaning his teeth with a siwāk.
+
+### M1733.25 · matn · plain
+> ما أطلعاني على ما في أنفسهما. وما شعرت أنهما يطلبان العمل
+(Abū Mūsā, swearing:) "They did not tell me what was in their minds, and I did not know that they were seeking office."
+
+### M1733.26 · matn · plain
+> لا نستعمل على عملنا من أراده. ولكن اذهب أنت، يا أبا موسى!
+The Prophet ﷺ said: "We will not (or: shall never) appoint to our work one who wants it; but you go, Abū Mūsā."
+
+### M1733.27 · matn · plain
+> وتطاوعا ولا تختلفا
+"Be compliant with one another and do not differ."
+
+### M1733.28 · matn · plain
+> كل ما أسكر عن الصلاة فهو حرام
+"Everything that intoxicates so as to keep from the prayer is forbidden."
+
+### M1733.29 · matn · plain
+> قال: انزل. وألقى له وسادة. وإذا رجل عنده موثق. قال: ما هذا؟ قال: هذا كان يهوديا فأسلم. ثم راجع دينه، دين السوء. فتهود
+Abū Mūsā said "Dismount" and put down a cushion for him; a man was bound beside him. Muʿādh asked who this was. He said: "He was a Jew and accepted Islam, then returned to his religion, the religion of evil, and became a Jew."
+
+### K4341.25 · matn · plain
+> فأحتسب نومتي كما أحتسب قومتي
+(Muʿādh:) "I hope for reward for my sleep as I hope for reward for my standing."
