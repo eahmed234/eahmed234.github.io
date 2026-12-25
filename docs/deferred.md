@@ -3601,3 +3601,41 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · alias "The Prophet's Ring" — names one part of the note's subject rather than the note; reading taken: kept as a search alias
 - 2026-12-24 · verify · S7.301.04 — al-Nawawī is printed as saying «جميع العلماء» permitted safflower dye, beside «وقال جماعة» that it is mildly disliked (perhaps «جمهور»); reading taken: "all", as printed, with the group beside it
 - 2026-12-24 · fix · S7.326.11 — «لا يثبت هذا، ولكن يمينه أكثر»: «هذا» may be the report that he moved the ring from right to left, or the matter asked about; reading taken: Abū Zurʿah's words quoted as they stand, "this is not established", without saying what "this" is
+
+## Muʿjizāt al-Nabī
+- 2026-12-24 · ledger · S9.447.06, S9.448.04 — Anas's counts "about three hundred" (al-Zawrāʾ) and "seventy or eighty" (an outing) belong to two reports under one opening; reading taken: kept as two stories, as printed
+- 2026-12-24 · ledger · S9.449.06 — «أبو الأسود» and then «الأسود» from ʿUrwah; reading taken: each as printed
+- 2026-12-24 · ledger · S9.454.01 — the narrators are garbled («وأبو محمد بن جرير الطبري (عن أبي قتادة والبيهقي عن أنس»); reading taken: as printed, a note should name no more than Abū Qatādah's report
+- 2026-12-24 · ledger · S9.456.01 — Muslim's report of the spring of Tabūk is ascribed to Jābir; reading taken: as printed, to be settled from Muslim itself
+- 2026-12-24 · ledger · S9.459.02 — «أبو نعيم البزار»; reading taken: "Abū Nuʿaym (and) al-Bazzār"
+- 2026-12-24 · ledger · S9.459.08 — a sentence of the Ḥudaybiyah report is printed inside the gharīb; reading taken: part of the report
+- 2026-12-24 · ledger · S9.466.04 — «نضلة بن عمر والغفاري»; reading taken: Naḍlah b. ʿAmr al-Ghifārī (a misplaced space)
+- 2026-12-24 · ledger · S9.472.06 — «دلين بن سعيد»; reading taken: "Dulayn", as printed
+- 2026-12-24 · ledger · S9.473.07, S9.473.08 — the sentence about ʿUmar is garbled («فقال ابن عمر بن الخطاب»); reading taken: as far as the context carries, a note should not quote the exchange
+- 2026-12-24 · ledger · S9.476.01 — «علبة زيد»; reading taken: ʿUlbah b. Zayd
+- 2026-12-24 · ledger · S9.476.11 — «أن النبي ﷺ أجزره شاة»: who gave the ewe; reading taken: as printed, the Prophet ﷺ; a note should not say who gave it
+- 2026-12-24 · ledger · S9.481.05 — «يا حمزة» addressed to Anas; reading taken: the person asked is Anas
+- 2026-12-24 · ledger · S9.484.01 — «أبي الحسين» (al-Ghifārī and al-ʿAbdī); reading taken: as printed
+- 2026-12-24 · ledger · S9.486.03 — «قيل لأنس» in Abū Hurayrah's report; reading taken: as printed
+- 2026-12-24 · ledger · S9.490.02 — «لو مسكت» (parallels «لو سكت»); reading taken: "had you held back"
+- 2026-12-24 · ledger · S9.492.02 — «أبي سلمة بن نفيل السكوني»; reading taken: Abū Salamah b. Nufayl, as printed
+- 2026-12-24 · ledger · S9.492.04 — «الحراث بن عجد»; reading taken: as printed
+- 2026-12-24 · ledger · S9.494.11 — who said «لا تلوموه»; reading taken: no speaker named
+- 2026-12-24 · ledger · S9.499.04 — «من أطيب الناس»; reading taken: "best", as printed; a note should not quote the clause
+- 2026-12-24 · ledger · S9.500.05 — «كم تحب» answered «نعم»; reading taken: "whether he would like"
+- 2026-12-24 · ledger · S9.503.05 — «محمد بن يحيى الذهبي»; reading taken: as printed; a note should not name this narrator
+- 2026-12-24 · ledger · S9.508.07 — «كثير بن عبد الله بن عمر وابن عوف»; reading taken: Kathīr b. ʿAbdillāh from his father from his grandfather, no further nasab
+- 2026-12-24 · ledger · S9.510.02 — «أن لنا بعيرا فطم في حائط»; reading taken: the word left untranslated; a note should not say what the camel did
+- 2026-12-24 · ledger · S9.510.07 — «عبد الله بن حميد»; reading taken: as printed; a note should not name this narrator
+- 2026-12-24 · ledger · S9.513.02 — «الإمام أحمد أبو عبد الله محمد بن حامد الفقيه»; reading taken: as printed; a note should not name this narrator from 9:513
+- 2026-12-24 · ledger · S9.515.10 — «إذ حلب ناقتي فرجها»; reading taken: only that the she-camel then went ahead of the riding camels
+- 2026-12-24 · ledger · S9.516.04 — «يزجون» glossed «يسرقون»; reading taken: as printed; a note should not use the gloss
+- 2026-12-24 · ledger · S9.520.11 — «الخشفان» glossed «بعيران»; reading taken: "fawns" in the report, the gloss unused
+- 2026-12-24 · ledger · S9.521.07 — «طريق آخر ليس في السلمي»; reading taken: another route, without saying more
+- 2026-12-24 · ledger · S9.524.01 — «عصيمة» in the heading, «عصمة» in the report; reading taken: ʿIṣmah b. Mālik, as in the report
+- 2026-12-24 · ledger · S9.525.01 — «فاستلب أسود سالخ»; reading taken: a note should not say from the Ibn ʿAbbās report how the snake came out
+- 2026-12-24 · verify · S9.492.08 — «فقال له رجل … قال»: whether Samurah or the Prophet ﷺ answered; reading taken: the answer is given with no speaker named
+- 2026-12-24 · verify · S9.449.08 — «هذه القصة غير حديث جابر وكان ذلك قبل قصة البئر»: which story is meant and what «ذلك» refers to; reading taken: the remark is left out of the note
+- 2026-12-24 · verify · S9.521.03 — «وقال المزني», followed by «وبالغ رفيقه ابن تيمية»: possibly a misprint for al-Mizzī; reading taken: "al-Muzanī", as printed
+- 2026-12-24 · verify · S9.521.05 — «الحيضري» (9:521) beside «القطب الحضرمي» (9:520): possibly one man under two spellings; reading taken: "al-Ḥayḍarī" for the lizard verdict, as printed
+- 2026-12-24 · fix · S9.521.03 — «وقال المزني» beside «رفيقه ابن تيمية» points to a misprint for al-Mizzī, which the page does not settle; reading taken: the note names no speaker for "unsound in both chain and text" (supersedes the verify line on S9.521.03)
