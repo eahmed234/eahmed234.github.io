@@ -3574,3 +3574,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.159.04 — «عنه أيضا» follows Abū Mālik al-Ashʿarī, though another Companion may be meant (also S8.159.05); reading taken: "from him", no name
 - 2026-12-24 · ledger · S8.161.04 — the report of ʿAmr b. Umayyah al-Ḍamrī has no text; reading taken: no content claimed
 - 2026-12-24 · ledger · S8.162.01 — the gloss on «أهضبوا» runs into «اقتادوا», and the report itself glosses it «تكلموا»; reading taken: the report's gloss
+- 2026-12-24 · ledger · M452.01 — Muslim no. 452 has «الأخريين من العصر» on half the standing where the sense calls for the last two of ẓuhr; reading taken: kept as printed (a note should not give a figure for the last two of ẓuhr from this wording; M452.03 gives one)
