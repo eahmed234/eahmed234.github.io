@@ -3470,3 +3470,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Jibrīl
 - 2026-12-24 · verify · S5.329.08–10 — whether «يقال» in Muḥammad b. ʿUmar's account of Ḥārithah at Ḥunayn runs on to his passing Jibrīl; reading taken: the note keeps "It is said" on both sentences about it
+- 2026-12-24 · fix · S 3:100 — «أقرب الخلق إلى جبريل وميكائيل وإسرافيل» as printed seems to have lost «الله» after «إلى»; reading taken: the note says the three are the nearest of creation without saying to whom, and are a thousand years' journey from Allāh
