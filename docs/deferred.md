@@ -4340,3 +4340,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I4.26.05 — al-Dāraquṭnī's «عبد الله بن أبي»; reading taken: the note gives the verdict as on a ḥadīth transmitted from the subject of the entry
 - 2026-12-25 · verify · S3.239.23 — «فبعث ابنة عبد الله»; reading taken: the note says Abū Bakr sent ʿAbdullāh, who carried the money to the cave
 - 2026-12-25 · fix · I 4:26 (I4.26.06) — «قد أوردته» follows al-Dāraquṭnī's remark and may mean the ḥadīth he mentions or al-Baghawī's; reading taken: the sentence on *al-Khiṣāl al-mukaffirah* stands after al-Dāraquṭnī's verdict, in the page's order, with "it"
+
+## Sahl b. Saʿd al-Sāʿidī
+- 2026-12-25 · ledger · I3.167.07 — the print does not show whether «وهو آخر من مات بالمدينة من الصحابة، مات سنة إحدى وتسعين» is still al-Zuhrī's; reading taken: only the age at the Prophet's ﷺ death is attributed to him
+- 2026-12-25 · ledger · I3.167.10 — «وقيل ستا وتسعين» may be an age or a year; reading taken: an age (ninety-six), after «عاش»
