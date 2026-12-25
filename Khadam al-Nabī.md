@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (11:395–417); Ṣaḥīḥ al-
 
 *The guards, attendants, freedmen and servants of the Prophet ﷺ*
 
-The Prophet ﷺ was served by men and women of several kinds: guards, those who had charge of his expenses, seal, tooth-stick, sandals and baggage, those who led his mounts, herdsmen,[^s11.395] slaves and freedmen, and servants who were not his freedmen.[^s11.414] The freedmen were not all with him at one time.[^s11.405] Among the best known are [[Anas b. Mālik]], who served him for ten years,[^bukh6038] [[Bilāl b. Rabāḥ|Bilāl]], who had charge of his expenses, [[ʿAbdullāh b. Masʿūd]], who had charge of his tooth-stick and sandals, and [[Abū Rāfiʿ]], who had charge of his baggage.[^s11.400]
+The Prophet ﷺ was served by men and women of several kinds: guards, those who had charge of his expenses, seal, tooth-stick, sandals and baggage, those who led his mounts, herdsmen,[^s11.395][^s11.404] slaves and freedmen, and servants who were not his freedmen.[^s11.405] The freedmen were not all with him at one time.[^s11.405] Among them were [[Anas b. Mālik]], who served him for ten years,[^bukh6038] [[Bilāl b. Rabāḥ|Bilāl]], who had charge of his expenses, [[ʿAbdullāh b. Masʿūd]], who had charge of his tooth-stick and sandals, and [[Abū Rāfiʿ]], who had charge of his baggage.[^s11.400]
 
 ## His treatment of those who served him
 
@@ -58,31 +58,31 @@ When the words "And Allāh will protect you from the people" were revealed, he c
 
 [[Bilāl b. Rabāḥ|Bilāl]] ﵁ had charge of his expenses and Muʿayqīb b. Abī Fāṭimah of his seal.[^s11.400] Muʿayqīb is also named as having had charge of his expenses.[^s11.416] Those who asked leave for visitors to enter were his freedmen Rabāḥ al-Aswad and Asad, Anas b. Mālik and [[Abū Mūsā al-Ashʿarī]],[^s11.400] and also Anasah.[^s11.405]
 
-[[ʿAbdullāh b. Masʿūd]] ﵁ had charge of his tooth-stick and sandals.[^s11.400] [[Abū al-Dardāʾ]] described him to the people of al-Kūfah as the man of the sandals, the pillow and the water vessel.[^bukh3742] His water for purification was in the care of [[Ayman b. ʿUbayd]], while Thaʿlabah handed him what he needed.[^s11.400] Rabīʿah b. Kaʿb al-Aslamī also had charge of his ablution water,[^s11.416] Umaymah used to pour it for him,[^s11.412] and [[Ḥunayn]], after his ablution, carried the water left over out to the Companions.[^s11.406]
+[[ʿAbdullāh b. Masʿūd]] ﵁ had charge of his tooth-stick and sandals.[^s11.400] [[Abū al-Dardāʾ]] described him to a man of al-Kūfah as the man of the sandals, the pillow and the water vessel.[^bukh3742] His water for purification was in the care of [[Ayman b. ʿUbayd]], while Thaʿlabah handed him what he needed.[^s11.400] Rabīʿah b. Kaʿb al-Aslamī also had charge of his ablution water,[^s11.416] Umaymah used to pour it for him,[^s11.412] and Ḥunayn, a slave of his, after his ablution carried the water left over out to the Companions.[^s11.406]
 
 ## On journeys
 
 [[Abū Rāfiʿ]] had charge of his baggage,[^s11.400] as did Karkarah on some campaigns, and Kurayb.[^s11.408] [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] said that he used to lead the Prophet's ﷺ mount while [[ʿAmmār b. Yāsir|ʿAmmār]] drove it, or the reverse. Al-Aslaʿ b. Sharīk saddled his she-camel for him, and so did Maʿmar b. ʿAbdullāh in the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s11.404] ʿUqbah b. ʿĀmir had charge of his mule and led it on journeys.[^s11.416] [[ʿAbdullāh b. Rawāḥah]] entered [[Makkah al-Mukarramah|Makkah]] leading his she-camel on the day of the [[ʿUmrat al-Qaḍāʾ|ʿUmrah of al-Qaḍāʾ]].[^s11.416]
 
-Anjashah, a black slave with a fine voice, sang to drive the camels. In the Farewell Pilgrimage, as he sang to those of the Prophet's ﷺ wives and they quickened, the Prophet ﷺ told him to go gently with the "glass vessels".[^s11.396][^bukh6149] [[al-Barāʾ b. Mālik]] sang for the camels of the men.[^s11.396]
+Anjashah, a black slave with a fine voice, sang to drive the camels. In the Farewell Pilgrimage, as he sang to those of the Prophet's ﷺ wives and the camels quickened, the Prophet ﷺ told him to go gently with the "glass vessels".[^s11.396][^bukh6149] [[al-Barāʾ b. Mālik]] sang for the camels of the men.[^s11.396]
 
 ## His herdsmen
 
-A group of ʿUkl who had accepted Islam were sent out to drink the milk and urine of the camels with his herdsman; once recovered, they killed the herdsman and drove off the livestock, and were pursued and put to death.[^bukh6899] It is said that the man killed by the people of ʿUraynah was Yasār.[^s11.409] Abū Salmā, also called Abū Sallām, was a herdsman of his,[^s11.410] as was an Abū Rāfiʿ, the father of al-Bahāʾ.[^s11.410]
+A group of ʿUkl who had accepted Islam were sent out to drink the milk and urine of the camels with his herdsman; once recovered, they killed the herdsman and drove off the livestock, and were pursued and put to death.[^bukh6899] It is said that the man whom the people of ʿUraynah killed and mutilated was Yasār.[^s11.409] Abū Salmā, also called Abū Sallām, was a herdsman of his, as was an Abū Rāfiʿ, the father of al-Bahāʾ.[^s11.410]
 
 ## His freedmen and slaves
 
-Most of those he freed were men rather than women.[^s11.411] The best known include:
+Most of those he freed were men rather than women.[^s11.411] They include:
 
 - [[Zayd b. Ḥārithah]] ﵁, called his beloved, who was martyred at [[Ghazwat Muʾtah|Muʾtah]] in the year 8;[^s11.407]
 - [[Usāmah b. Zayd]] ﵁, his freedman and the son of his freedman and freedwoman, his beloved and the son of his beloved;[^s11.405]
 - [[Abū Rāfiʿ]] ﵁, the Copt, whom [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] gave to him and he freed;[^s11.405]
 - Thawbān b. Bujdud, who died at Ḥimṣ in the year 54;[^s11.406]
-- Safīnah, whose name is disputed. On a journey the tired men loaded him with their things, and the Prophet ﷺ told him to carry them, for he was only a ship (*safīnah*). He is said to have been bought and freed by the Prophet ﷺ, and by others to have been freed by [[Umm Salamah]];[^s11.407]
+- Safīnah, whose name is disputed. On a journey the tired men loaded him with their things, and the Prophet ﷺ told him to carry them, for he was only a ship (*safīnah*). Some say that the Prophet ﷺ bought and freed him, others that [[Umm Salamah]] freed him;[^s11.407]
 - [[Salmān al-Fārisī]] ﵁;[^s11.408]
 - [[Shuqrān]] ﵁, an Abyssinian whose name was Ṣāliḥ b. ʿAdī, who was present at Badr, was freed after it and was among those who washed the Prophet ﷺ;[^s11.408]
 - [[Abū Bakrah al-Thaqafī]] ﵁, who came down to him from the wall of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] on a pulley (*bakrah*) and was named for it;[^s11.409]
-- Maʾbūr the Copt, given by [[al-Muqawqis]],[^s11.408] and Midʿam, given by Rifāʿah b. Zayd, of whom it is disputed whether he was freed or died a slave;[^s11.409]
+- Maʾbūr the Copt, given by [[al-Muqawqis]],[^s11.408] and Midʿam, given by Rifāʿah b. Zayd, of whom it is disputed whether he was freed or died a slave, and whose name is also said to have been Karkarah;[^s11.409]
 - Abū Kabshah al-Anmārī, Abū Muwayhibah, born among Muzaynah, whose name is not known, and Abū Hind the cupper, whom he bought on his return from [[al-Ḥudaybiyah]] and freed.[^s11.410]
 
 Many others are listed, several by name alone.[^s11.405] One entry, of a certain Ḥātim, was invented by a liar.[^s11.406]
@@ -99,7 +99,7 @@ These include Anas; Hind and Asmāʾ, sons of Ḥārithah al-Aslamī, of whom [[
 
 A report has Abū Qatādah guarding the Prophet ﷺ on the night of Badr; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges this a mistake, since he was not present at Badr.[^s11.397]
 
-There were two women called Barakah Umm Ayman: the Prophet's ﷺ freedwoman, and an Abyssinian who served [[Umm Ḥabībah]] in [[Abyssinia|al-Ḥabashah]]. Abū ʿUmar did not distinguish them; Ibn al-Sakan said they shared name and *kunyah*, which Ibn Ḥajar thought possible but remote.[^s11.417] Abū ʿUmar also held that Umm Ayman made both emigrations, while Ibn Ḥajar held that she did not emigrate to al-Ḥabashah.[^s11.412]
+Barakah Umm Ayman the Abyssinian, who served [[Umm Ḥabībah]] in [[Abyssinia|al-Ḥabashah]], is held to be a different woman from Barakah Umm Ayman the Prophet's ﷺ freedwoman, contrary to Abū ʿUmar. Ibn al-Sakan said the two shared name and *kunyah*, which Ibn Ḥajar thought possible but remote.[^s11.417] Abū ʿUmar also held that the freedwoman made both emigrations, while Ibn Ḥajar held that she did not emigrate to al-Ḥabashah.[^s11.412]
 
 ## References
 
