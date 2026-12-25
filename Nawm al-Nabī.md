@@ -78,7 +78,7 @@ The dream of the believer, or the good dream of a righteous man, is one of forty
 
 "Nothing remains of prophethood except the glad tidings," he said, and when asked what these were: "The good dream."[^bukh6990] He also said this during his final illness, drawing back the curtain with his head bound while the people stood in rows behind Abū Bakr: what remained was the good dream that a Muslim sees or that is seen for him.[^musl479] 
 
-Of being seen in a dream he said: "Whoever sees me in a dream has seen me, for Satan does not take my form."[^bukh6994] In another report such a person "will see me while awake",[^bukh6993] and in another, "Whoever has seen me has seen the truth."[^bukh6996] It is also narrated that whoever sees him in a dream will not enter the Fire.[^s7.266]
+Of being seen in a dream he said: "Whoever sees me in a dream has seen me, for Satan does not take my form."[^bukh6994] In another report such a person "will see me while awake",[^bukh6993] which Ibn Sīrīn said applies when the dreamer sees him in his own form,[^bukh6993] and in another, "Whoever has seen me has seen the truth."[^bukh6996] It is also narrated that whoever sees him in a dream will not enter the Fire.[^s7.266]
 
 ## Dreams told to him
 

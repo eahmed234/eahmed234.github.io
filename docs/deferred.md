@@ -3843,6 +3843,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.258.06 — «بهذه القراءة أو في هذه العيشة» looks misprinted; reading taken: left in Arabic
 - 2026-12-24 · ledger · S7.260.04 — «يقول على ما لم أقل»; reading taken: «عليّ», "of me"
 - 2026-12-24 · ledger · S7.261.03 — «إن الروح لا تلقى الروح», probably «لتلقى»; reading taken: the sentence left untranslated
+- 2026-12-25 · fix · S 7:253, 7:255 — 7:253 has Yaḥyā add «فزادها الآية التي في آخر الحشر» (print unclear), while 7:255 says Yaḥyā said the same as Ibn Kathīr; reading taken: only Ibn Kathīr's view, attributed to him
+- 2026-12-25 · fix · K 6993 — ledger has no entry for Ibn Sīrīn's gloss «إذا رآه في صورته»; reading taken: the note states it, cited to al-Bukhārī no. 6993
 - 2026-12-24 · ledger · S7.264.07 — «بينا أن أنزع»; reading taken: «بينا أنا», "while I was drawing"
 - 2026-12-24 · ledger · S7.266.01, S7.266.07 — «قدنا لك» unexplained and «فرجع عثمان» probably «فرجح»; reading taken: left in Arabic
 - 2026-12-25 · rewrite · S7.255.01, S7.253.03, S7.266.07 — which verse of the *Musabbiḥāt* Yaḥyā named, and the outcome of ʿUmar's weighing against ʿUthmān; reading taken: only Ibn Kathīr's verse is given, and no outcome of that weighing
