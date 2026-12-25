@@ -1,5 +1,10 @@
 # Deferred points
 
+## Ḥārithah b. al-Nuʿmān
+- 2026-12-25 · rewrite · B 11:246 — the year-50 obituary says he attended Uḥud, al-Khandaq and all the battles, and saw Jibrīl after Khaybar and on the day of Banū Qurayẓah; al-Bidāyah is cited only for what follows the Prophet's ﷺ death; reading taken: left out, only the death year (11:244) used
+- 2026-12-25 · rewrite · B 10:166, 10:168 — a Ḥārithah b. al-Nuʿmān is left in charge of Marw al-Shāhijān under al-Aḥnaf; the pages do not say he is the Anṣārī; reading taken: not identified, left out
+- 2026-12-25 · rewrite · I1.707.11, S5.329.09 — Jibrīl counts him among "the eighty" in one report and "the steadfast hundred" in another; reading taken: both reports given
+
 ## Qurrāʾ al-Ṣaḥābah
 - 2026-12-25 · rewrite · S11.330.04, S11.333.03 — al-Shaʿbī's list prints Saʿd b. ʿUbādah, but 11:333 says al-Shaʿbī counted both Abū Zayd and the Saʿd said to be him (Saʿd b. ʿUbayd); reading taken: the list as printed, and that argument left out
 - 2026-12-25 · rewrite · S11.330.05 — the print has «جارية بن مجمع», and 11:332 has Mujammiʿ b. Jāriyah; reading taken: each name as printed, not identified
