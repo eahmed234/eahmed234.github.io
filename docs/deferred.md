@@ -4090,3 +4090,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S8.251.04–05 — whether the gradings of the chains are al-ʿIrāqī's or al-Ṣāliḥī's is not clear; reading taken: the gradings stated, no speaker named for them
 - 2026-12-25 · verify · S8.252.01 — the clause «على أن الخطاب خطاب مواجهة، لا خطاب تخصيص» after the view of Makḥūl and others may be a reply to it, and is unclear as printed; reading taken: only the view and its appeal to the verse are stated
 - 2026-12-25 · fix · S 8:250–251 — ledger has no entry for ʿAlī's report through al-Ḥārith (one rakʿah with each group), on which the weakness is passed; whether the «ركعتين ركعتين» statement shares that chain is not said; reading taken: the weakness is stated of the one-rakʿah report only
+## Wafd Ḥimyar
+- 2026-12-25 · ledger · S6.323.06 — Ibn Saʿd's report gives Ramaḍān of year nine, then «وقال ابن إسحاق: مقدم رسول الله ﷺ من تبوك»; reading taken: both entered, Ibn Isḥāq's as the time of the return from Tabūk, no month or year added
+- 2026-12-25 · ledger · S6.323.07 — whether Bilāl's charge belongs to Ibn Saʿd's or Ibn Isḥāq's report, and whom "him" means, is not shown; reading taken: no speaker named, the envoy as evident referent
+- 2026-12-25 · ledger · S11.371.03 — 11:371 has Nuʿmān as qayl of Dhū Yazan and Zurʿah as Dhū Ruʿayn, the reverse of 6:323; reading taken: each as printed
+- 2026-12-25 · ledger · S11.371.07 — chapter headed Mālik b. ʿAbdillāh though its text is on Mālik b. Murārah; reading taken: heading kept as printed, with a note
+- 2026-12-25 · ledger · S11.372.05 — «قد أفاد أسرك» is unclear; reading taken: clause not rendered
