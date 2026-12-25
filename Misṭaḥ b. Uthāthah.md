@@ -34,7 +34,7 @@ Misṭaḥ b. Uthāthah ﵁ was a Companion of [[Banū al-Muṭṭalib]] who was
 
 He was Misṭaḥ b. Uthāthah b. ʿAbbād b. al-Muṭṭalib b. ʿAbd Manāf b. Quṣayy al-Muṭṭalibī.[^i6.74] His name was ʿAwf, and Misṭaḥ was a nickname.[^i6.74][^s4.114]
 
-His mother, Umm Misṭaḥ, was the daughter of Abū Ruhm b. al-Muṭṭalib b. ʿAbd Manāf. Her own mother, a daughter of Ṣakhr b. ʿĀmir, was Abū Bakr's maternal aunt.[^bukh4141] Umm Misṭaḥ accepted Islam.[^i6.74]
+His mother, Umm Misṭaḥ, was the daughter of Abū Ruhm b. al-Muṭṭalib b. ʿAbd Manāf. Her own mother, a daughter of Ṣakhr b. ʿĀmir, was Abū Bakr's maternal aunt.[^bukh4141] Umm Misṭaḥ's name is said to be Salmā, or Rayṭah.[^i8.473] She accepted Islam.[^i6.74] Her Islam was good, and when Misṭaḥ spoke with the people of the slander she was among the hardest of people on him.[^i8.473b]
 
 ## In Madīnah
 
@@ -68,6 +68,8 @@ Misṭaḥ died in 34 AH, in the caliphate of [[ʿUthmān b. ʿAffān|ʿUthmān]
 [^bukh4757]: *Ṣaḥīḥ al-Bukhārī*, no. 4757.
 [^musl2770]: *Ṣaḥīḥ Muslim*, no. 2770.
 [^i6.74]: *al-Iṣābah*, no. 7953 (6:74); the report of the flogging there is from Abū Dāwūd.
+[^i8.473]: *al-Iṣābah*, no. 12253 (8:473).
+[^i8.473b]: *al-Iṣābah*, no. 12253 (8:473), from Ibn Saʿd.
 [^s3.367]: *Subul al-Hudā*, 3:367.
 [^s4.114]: *Subul al-Hudā*, 4:114.
 [^s6.13]: *Subul al-Hudā*, 6:13.
