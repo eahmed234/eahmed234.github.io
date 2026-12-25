@@ -4124,3 +4124,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S6.324.04 — the letter's «أنك أسلمت من أول حمير» does not name its addressee, though it follows the message to Zurʿah; reading taken: "its recipient", not named
 - 2026-12-25 · fix · S6.323.13 — the letter's «تبيع جذع أو جذعة» against the gloss on 6:325, which has the *tabīʿ* in its first year but a *jadhaʿ* of cattle in its second (or, it is said, third); reading taken: both words kept as printed, *tabīʿ* glossed as first-year, no age given for *jadhaʿ*
 - 2026-12-25 · rewrite · K 3190, K 4386 — the old note cited these, which speak of people of Yemen, not of Ḥimyar, and no page read joins them to this delegation or to Nāfiʿ b. Zayd (S6.415.03); reading taken: left out
+## Aʿmām al-Nabī wa-ʿAmmātuh
+- 2026-12-25 · rewrite · S11.84.42 — Abū Ṭālib's death is printed «السنة العاشرة من الهجرة», which does not fit; reading taken: "the tenth year", no era named
+- 2026-12-25 · rewrite · S11.86.44 — «وقتل الزبير يوم اليمامة», among Ṣafiyyah's sons, looks like a slip of name; reading taken: the death is left out
+- 2026-12-25 · rewrite · S11.85.46 — the sentence on Zuhayr and Umaymah mixes dual, masculine and feminine; reading taken: the Islam of both disputed, the grant of forty wasqs given to Umaymah
+- 2026-12-25 · rewrite · S11.87.42 — «والعوام» stands among Hālah bint Wuhayb's children though not listed among the sons; reading taken: left out of the table
+- 2026-12-25 · rewrite · S11.85.41 — ʿĀtikah is called full sister of «عبد المطلب وعبد الله»; reading taken: full sister of ʿAbdullāh only
+- 2026-12-25 · rewrite · S11.86.41 — Barrah's earlier husband is printed «الأسلم»; reading taken: "another husband", unnamed
+- 2026-12-25 · fix · S 11:82 — ledger has no entry for «ولم يذكر أبا النبي» (the count of nine leaves out the Prophet's ﷺ father); reading taken: said of the count of nine only, as the page does
