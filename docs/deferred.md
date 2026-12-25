@@ -4009,3 +4009,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Muʾallafah Qulūbuhum
 - 2026-12-25 · ledger · K3778.01, K4332.01 — the division is dated «يوم فتح مكة», while K3147 and K4331 tie the Anṣār's words to the property of Hawāzin; reading taken: each report as printed
+- 2026-12-25 · rewrite · S5.400.04 — Qays b. ʿAdī and ʿAdī b. Qays, one man or two; the author's remark «وهو الظن» is unclear; reading taken: both listed, the question stated as Ibn Ḥajar's

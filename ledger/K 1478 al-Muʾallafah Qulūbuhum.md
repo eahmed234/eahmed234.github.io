@@ -104,3 +104,7 @@ That report adds: and he gave ʿAlqamah b. ʿUlāthah a hundred.
 ### M1060.06 · taḥqīq · gloss
 > والعبيد اسم فرسه
 (Editor's note) al-ʿUbayd is the name of his horse.
+
+### M1059.01 · taḥqīq · gloss
+> فمنهم من كان يعطيه دفعا لأذاه ومنهم من كان يعطيه طمعا في إسلامه وإسلام نظرائه وأتباعه. ومنهم من كان يعطيه ليثبت على إسلامه، لقرب عهده بالجاهلية.
+(Editor's note on «أتألفهم») Some he gave to so as to ward off their harm, some in the hope of their Islam and that of their peers and followers, and some so that they would stay firm in their Islam, being recently out of the Jāhiliyyah.
