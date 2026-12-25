@@ -87,7 +87,7 @@ When Umm Salamah sent him food in a dish while he was in ʿĀʾishah's house, ʿ
 
 According to one account from ʿĀʾishah, he used to stay with Zaynab and drink honey, and ʿĀʾishah and Ḥafṣah agreed to tell him that they found on him the smell of *maghāfīr*. He said he had drunk honey with Zaynab and would not do so again, and [[Sūrat al-Taḥrīm|al-Taḥrīm]] 66:1 was revealed.[^musl1474] Another account from her places the honey with Ḥafṣah, to whom a woman of her people had given it, and has ʿĀʾishah, Sawdah and Ṣafiyyah act together.[^musl1474]
 
-A long report from ʿUmar also places the honey with Ḥafṣah, and gives another occasion for the verse. The Prophet ﷺ lay with his slave-woman [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂ in Ḥafṣah's house; when Ḥafṣah objected, he declared Māriyah forbidden to him and asked Ḥafṣah to tell no one. She told ʿĀʾishah, and 66:1 was revealed.[^s9.60][^s9.61]
+A long report from ʿUmar also places the honey with Ḥafṣah, and gives another occasion for the verse. The Prophet ﷺ was with his slave-woman [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂ in Ḥafṣah's house; when Ḥafṣah objected, he declared Māriyah forbidden to him and asked Ḥafṣah to tell no one. She told ʿĀʾishah, and 66:1 was revealed.[^s9.60][^s9.61]
 
 Al-Qāḍī judged the account that places the honey with Zaynab the sounder, holding that the names had been transposed in the other. He also held that the verse was revealed over the honey and not over Māriyah, whose story is not in the two *Ṣaḥīḥ*s and has come through no sound chain.[^musl1474b]
 
