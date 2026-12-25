@@ -48,7 +48,7 @@ The Prophet ﷺ also promised [[Jābir b. ʿAbdillāh|Jābir]] ﵁ that when the
 
 The Prophet ﷺ called the Anṣār in order to grant them al-Baḥrayn, but they would not accept unless the like of it was granted to their brothers among the Emigrants, those of [[Quraysh]]. He told them that after him they would see others preferred over them, and bade them be patient until they met him.[^bukh3163][^bukh3794] According to one report, the offer followed his address to the Anṣār about the spoils of [[Ghazwat Ḥunayn|Ḥunayn]]: he wished to assign al-Baḥrayn to them alone, when it was the best land that had been conquered for him, and they answered that they had no need of worldly goods after him.[^s5.403]
 
-[[Furāt b. Ḥayyān]] ﵁ is also reported to have been granted land in al-Baḥrayn.[^i5.273]
+[[Furāt b. Ḥayyān]] ﵁ is also reported to have been granted land in al-Baḥrayn; another report has the Prophet ﷺ grant him land in al-Yamāmah.[^i5.273]
 
 ## Captives from al-Baḥrayn
 
@@ -56,9 +56,11 @@ A man named in the report as Abū Asad brought captives from al-Baḥrayn to the
 
 ## After the Prophet ﷺ
 
+According to one report, Abān b. Saʿīd ﵁ was over al-Baḥrayn when the Prophet ﷺ died, and he then came to Abū Bakr.[^i1.169]
+
 When the wealth of al-Baḥrayn reached [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ from al-ʿAlāʾ, he called on all who had been promised anything by the Prophet ﷺ, or were owed a debt by him, to come forward, and he paid Jābir.[^bukh2296][^musl2314] He sent [[Anas b. Mālik]] ﵁ to al-Baḥrayn with a document setting out the dues of *ṣadaqah*.[^bukh1454] 
 
-Al-Mundhir died shortly after the Prophet ﷺ, and on his death the people of al-Baḥrayn apostatised.[^b9.475] No town there stood firm but a village called Juwāthā, where the apostates besieged the people. Al-Jārūd b. al-Muʿallā addressed ʿAbd al-Qays, and they held to their Islam. Abū Bakr sent al-ʿAlāʾ to al-Baḥrayn,[^b9.476] and [[Thumāmah b. Uthāl]] ﵁ fought the apostates alongside him.[^i1.526]
+Al-Mundhir died shortly after the Prophet ﷺ, and on his death the people of al-Baḥrayn apostatised.[^b9.475] No town there stood firm but a village called Juwāthā, where the apostates besieged the people. Al-Jārūd b. al-Muʿallā addressed ʿAbd al-Qays, and they held to their Islam. Abū Bakr sent al-ʿAlāʾ to al-Baḥrayn,[^b9.476] and [[Thumāmah b. Uthāl]] ﵁ fought the apostates alongside him.[^i1.526] Learning that the apostates were drunk, al-ʿAlāʾ attacked them with his army, killed great numbers of them and took all their goods. Few escaped, and those who fled, or most of them, went by sea to Dārīn.[^b9.478]
 
 Abū Bakr and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ kept al-ʿAlāʾ over al-Baḥrayn.[^i4.445] According to one report, ʿUmar removed him, gave the land to Qudāmah b. Maẓʿūn and then restored al-ʿAlāʾ to it.[^b10.054] ʿUmar removed al-ʿAlāʾ from al-Baḥrayn and put Abū Hurayrah in his place.[^b10.149] ʿUmar appointed both Abū Hurayrah and Qudāmah over al-Baḥrayn and afterwards removed them.[^s11.368][^s11.369]
 
@@ -95,10 +97,12 @@ Abū Bakr and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ kept al-ʿAlāʾ ove
 [^s11.370]: *Subul al-Hudā*, 11:370, from Ibn Saʿd.
 [^s11.376]: *Subul al-Hudā*, 11:376.
 [^i3.471]: *al-Iṣābah*, no. 4408 (3:471).
+[^i1.169]: *al-Iṣābah*, no. 2 (1:169), from al-Wāqidī.
 [^i1.526]: *al-Iṣābah*, 1:526, from Ibn Isḥāq.
 [^i4.445]: *al-Iṣābah*, 4:445.
-[^i5.273]: *al-Iṣābah*, 5:273, from al-Baghawī.
+[^i5.273]: *al-Iṣābah*, 5:273, from al-Baghawī and Ibn al-Sakan.
 [^b9.475]: *al-Bidāyah wa-l-Nihāyah*, 9:475.
 [^b9.476]: *al-Bidāyah wa-l-Nihāyah*, 9:476.
+[^b9.478]: *al-Bidāyah wa-l-Nihāyah*, 9:478.
 [^b10.054]: *al-Bidāyah wa-l-Nihāyah*, 10:54, from Ibn Jarīr, from Sayf.
 [^b10.149]: *al-Bidāyah wa-l-Nihāyah*, 10:149.
