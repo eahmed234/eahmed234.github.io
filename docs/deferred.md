@@ -3854,3 +3854,46 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I6.475.07 — *al-Iṣābah* 6:475 prints «قبل أن يدعو بحيرا رسول اللَّه», where «بحيرا» does not fit the sentence; reading taken: a stray word, read as "before the Messenger of Allāh ﷺ called the people to Islam"
 - 2026-12-25 · ledger · I6.476.09 — the editors' footnote (from *al-Nihāyah*) has Waraqah die shortly before the mission, against the reports in the matn; reading taken: recorded as taḥqīq with its own objection, not to be stated as his date of death
 - 2026-12-25 · rewrite · S2.233–236 — the accounts differ on who took the Prophet ﷺ to Waraqah and how often they met (Khadījah with him; Abū Bakr sent with him; Khadījah alone, then a meeting at the Kaʿbah); reading taken: the two Ṣaḥīḥs lead, the others given as other accounts without reconciling them
+## Bayt al-Nabī
+- 2026-12-25 · ledger · S7.354.01 — the report introduced by the chain remark on Mubārak b. Faḍālah is missing from the print; reading taken: nothing taken from it
+- 2026-12-25 · ledger · S7.354.09 — «وصلّى عليه، وهو فوقه» (the bed); reading taken: the funeral prayer was said over him while he was on it
+- 2026-12-25 · ledger · S7.355.02 — «فيسقّط به … فسقطه» is unclear (perhaps «يُسعط»); reading taken: the sweat was "given to him", manner not stated
+- 2026-12-25 · ledger · S7.356.08 — «عن ابن عباس … قالت» (Muslim's report of the leather bedding); reading taken: no narrator named from this page
+- 2026-12-25 · ledger · S7.357.09 — «صفوان ابن عساكر» looks misprinted; reading taken: the name not to be used
+- 2026-12-25 · ledger · S7.358.08 — «كساء من هذه المائدة» is unclear; reading taken: a cloak got at Khaybar, the word left out
+- 2026-12-25 · ledger · S7.360.04 — «ما أنا الرقم» and «تأمرني؟» seem to lack words; reading taken: "what have I to do with embroidery?" and "(what) do you command me?"
+- 2026-12-25 · ledger · S7.361.05 — what the four rings seen with Anas belonged to is not said; reading taken: no vessel named
+- 2026-12-25 · ledger · S7.361.12 — it is unclear whether the list of vessels continues Khabbāb's report; reading taken: no speaker named
+- 2026-12-25 · ledger · S9.43.08 — the sermon report of Ibn Masʿūd is missing from the print; reading taken: nothing taken from it
+- 2026-12-25 · ledger · S9.46.02 — the editors say they added the ḥadīth of this section, and it is unclear whether ʿĀʾishah's on nursing is included; reading taken: the first is marked as the editors', the second left as printed
+- 2026-12-25 · ledger · S9.47.03 — «الأيم أحق من وليها» seems to lack «بنفسها»; reading taken: as printed
+- 2026-12-25 · ledger · S9.48.03 — «ما أكثركم في صداق النساء»; reading taken: "how much you make of the dowers of women"
+- 2026-12-25 · ledger · S9.51.07 — «مسند» and «فأنت صاحبه» are unclear; reading taken: no collector named, the exchange left as printed
+- 2026-12-25 · ledger · S9.52.01 — «دارا» (perhaps «درا»); reading taken: milk, following the gloss on 9:57
+- 2026-12-25 · ledger · S9.52.05 — «قلن أحيانا، وإياكم»; reading taken: "He has given us life, and you"; the wording is not to be quoted
+- 2026-12-25 · ledger · S9.53.03 — «قالت: لا» after «قالوا»; reading taken: as printed
+- 2026-12-25 · ledger · S9.54.04 — the middle of Ṣuhayb's report is garbled; reading taken: only the clear parts
+- 2026-12-25 · ledger · S9.55.01 — «قدما» (evidently «قرام»); reading taken: a thin curtain
+- 2026-12-25 · ledger · S9.56.12 — «حبسا» (evidently «حيسا»); reading taken: ḥays
+- 2026-12-25 · ledger · S9.60.03 — «حتى دهن رأسك»; reading taken: "even oil for your head"
+- 2026-12-25 · ledger · S9.62.07 — «استبرأ صفية بحفصة» (perhaps «بحيضة»); reading taken: istibrāʾ, the means not stated
+- 2026-12-25 · ledger · S9.62.12 — «ما أمره الله تعالى منه»; reading taken: the clause about what Allāh freed him from is not to be used
+- 2026-12-25 · ledger · S9.64.10 — «زيادة مفسرة للمعنى» (the sense suggests «مفسدة»); reading taken: "an addition", neither word used
+- 2026-12-25 · ledger · S9.66.05 — chain printed «… أبي عمر بن أبي سلمة عن عمر»; reading taken: no narrator named
+- 2026-12-25 · ledger · S9.66.06 — «تزوج البكر أقام عندها ثلاثا», against the next report; reading taken: as printed, not to be used
+- 2026-12-25 · ledger · S9.66.08 — «وإن شئت ثلاثة ثم ردت»; reading taken: the unclear clause left as "…"; wording to come from Muslim
+- 2026-12-25 · ledger · S9.67.09 — «وما يدخل على النبي»; reading taken: "the Prophet does not come in to me"
+- 2026-12-25 · ledger · S9.68.05 — «ولا يكون القسم لسبع منهن»; reading taken: the division was for eight, not seven
+- 2026-12-25 · ledger · S9.69.03 — «ورمت الصحفة بقهر» (the gharīb suggests «بفهر»); reading taken: the dish fell and split, no stone asserted
+- 2026-12-25 · ledger · S9.381.08 — «وكانت الخاصة غير العامة» (perhaps «تخبر»); reading taken: the close ones informed the generality
+- 2026-12-25 · ledger · S9.384.09 — the first explanation of «مكافئ» is disordered; reading taken: praise accepted in return for a kindness
+- 2026-12-25 · ledger · S9.384.12 — «بخير من رجل»; reading taken: "Well, (as) a man who …"
+- 2026-12-25 · ledger · S9.385.08 — «إني لا أسمع لله شأنا»; reading taken: the child's words are not to be rendered in a note
+- 2026-12-25 · ledger · M1474.05 — Muslim's two reports differ on which wife gave the honey (Zaynab; Ḥafṣah) and which wives agreed together; reading taken: both reported as they stand
+- 2026-12-25 · rewrite · S9.61.08 — the print is defective at «اعتزلهن»; reading taken: ʿUmar's asking whether he had divorced his wives, and the answer, are not narrated; only the month apart is stated
+- 2026-12-25 · rewrite · S9.69.02, S9.70.12 — the broken dish: the food is Umm Salamah's in one report and Ṣafiyyah's in another; reading taken: both named, not reconciled
+- 2026-12-25 · rewrite · S7.355.05–06 — textual remarks on the chair's legs (*khiltu* or *khulb*); reading taken: only "took to be of iron"
+- 2026-12-25 · verify · S3.348.04 — «حتى بنى لعائشة … في شوال سنة اثنتين» may mean building her house or consummating the marriage; reading taken: "until ʿĀʾishah's" (house)
+- 2026-12-25 · verify · S9.59.07 — «ثم راجعها رحمة بعمر» may be Jibrīl's words or the narrator's; reading taken: Jibrīl brought Allāh's command, and he took Ḥafṣah back out of mercy for ʿUmar
+- 2026-12-25 · verify · S9.384.10 — «ممن يعرف حقيقة إسلامه، ويكون من المنافقين» seems to lack a negation; reading taken: Ibn al-Aʿrābī rejected the first explanation and connected the saying with the hypocrites
+- 2026-12-25 · fix · S9.384.10 — the same defective sentence, raised by the blind audit; reading taken: Ibn al-Aʿrābī rejected the first explanation and took the saying to concern whether the praiser's Islam was genuine, mentioning the hypocrites
