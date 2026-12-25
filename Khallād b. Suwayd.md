@@ -39,9 +39,9 @@ According to Abū Aḥmad al-ʿAskarī, he was present at al-ʿAqabah.[^i2.286] 
 
 ## Death
 
-The campaign against [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] came after [[Ghazwat al-Khandaq|al-Khandaq]].[^s5.3] The majority place al-Khandaq in the year 5; it is also narrated from al-Zuhrī and Mālik that it was in the year 4.[^s4.396] During it Nubātah, a woman of [[Banū al-Naḍīr]] married to al-Ḥakam, a man of Qurayẓah, was in the fort of al-Zabīr b. Bāṭā. Her husband, who did not wish her to be taken captive and so wished her to be put to death, urged her to drop a millstone on the Muslims: they had not yet killed any of them, he said, and if Muḥammad overcame them he would not kill a woman.[^s5.13][^s5.14] The Muslims would sometimes sit in the shade below the fort. When they saw the millstone coming they scattered, but it caught Khallād and crushed his head.[^s5.14]
+The campaign against [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]] came after [[Ghazwat al-Khandaq|al-Khandaq]].[^s5.3] The majority place al-Khandaq in the year 5; it is also narrated from al-Zuhrī and Mālik that it was in the year 4.[^s4.396] During it Bunānah, a woman of [[Banū al-Naḍīr]] married to al-Ḥakam, a man of Qurayẓah, was in the fort of al-Zabīr b. Bāṭā. Her husband, who did not wish her to be taken captive and so wished her to be put to death, urged her to drop a millstone on the Muslims: they had not yet killed any of them, he said, and if Muḥammad overcame them he would not kill a woman.[^s5.13][^s5.14] The Muslims would sometimes sit in the shade below the fort. When they saw the millstone coming they scattered, but it caught Khallād and crushed his head.[^s5.14]
 
-The Prophet ﷺ said: "He has the reward of two martyrs."[^i2.286] Nubātah was later put to death for killing him.[^s5.14] The Prophet ﷺ also allotted Khallād a share of the spoils.[^s5.15] He and Mundhir b. Muḥammad are named as the Muslims martyred on the day of Banū Qurayẓah.[^s5.16]
+The Prophet ﷺ said: "He has the reward of two martyrs."[^i2.286] Bunānah was later put to death for killing him.[^s5.14] The Prophet ﷺ also allotted Khallād a share of the spoils.[^s5.15] He and Mundhir b. Muḥammad are named as the Muslims martyred on the day of Banū Qurayẓah.[^s5.16]
 
 ## Disputed points
 

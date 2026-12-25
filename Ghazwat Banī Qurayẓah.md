@@ -15,7 +15,7 @@ tags:
   - unverified
 date_hijri: "5 AH; set out with seven nights left of Dhū al-Qaʿdah (al-Wāqidī); returned on a Thursday, the 9th — or the 5th — of Dhū al-Ḥijjah"
 duration: "Reports differ: ten-odd nights (Ibn ʿUqbah), fifteen nights (Ibn Saʿd), or twenty-five nights"
-location: "The forts of [[Banū Qurayẓah]], at Biʾr Anā below the lava field of Banū Qurayẓah, outside [[al-Madīnah al-Munawwarah]]"
+location: "The forts of [[Banū Qurayẓah]], at Biʾr Unā below the lava field of Banū Qurayẓah, outside [[al-Madīnah al-Munawwarah]]"
 commanders_muslim:
   - "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
   - "[[ʿAlī b. Abī Ṭālib]] ﵁ (banner)"
@@ -35,177 +35,248 @@ quranic_references:
   - "[[Sūrat al-Aḥzāb]] (33:26–27)"
   - "[[Sūrat al-Anfāl]] (8:27)"
   - "[[Sūrat al-Tawbah]] (9:102)"
-primary_source: "*Subul al-Hudā*, 4:396, 5:3–20; *Ṣaḥīḥ al-Bukhārī*, nos. 4118, 4122; *Ṣaḥīḥ Muslim*, nos. 1768–1769"
+primary_source: "*Subul al-Hudā*, 5:3–20; *Ṣaḥīḥ al-Bukhārī*, nos. 946, 3043, 3803, 4028, 4117–4124; *Ṣaḥīḥ Muslim*, nos. 1766, 1768–1770"
 ---
 
 # Ghazwat Banī Qurayẓah (غزوة بني قريظة)
+
 *The siege of the Jewish tribe that broke its treaty during the Battle of the Trench*
 
-The **campaign against Banū Qurayẓah** followed directly on the [[Ghazwat al-Khandaq|Battle of the Trench]] in the year 5.[^s4.396] During the siege of [[al-Madīnah al-Munawwarah|Madīnah]] the Jewish tribe of [[Banū Qurayẓah]] had broken its treaty with the Prophet ﷺ and sided with the Confederates.[^s5.3] On the day he returned from the trench, Jibrīl ﵊ came to him and told him to march against them.[^bukh4122] The Muslims besieged their forts until they surrendered to the Prophet's judgement, and he left the decision to [[Saʿd b. Muʿādh]] ﵁, chief of their former allies [[al-Aws]]. Saʿd judged that their fighting men should be killed, their women and children taken captive and their property divided, and the Prophet ﷺ said he had judged by the judgement of Allāh.[^s5.10][^musl1768][^bukh4122] The campaign is also remembered for the repentance of [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ and for the Companions' two readings of the Prophet's order about the ʿAṣr prayer.[^s5.4][^s5.8] The Qurʾān refers to it in [[Sūrat al-Aḥzāb]] 33:26–27.[^s5.3]
+**Ghazwat Banī Qurayẓah** was the campaign of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ against the Jewish tribe of [[Banū Qurayẓah]], straight after the [[Ghazwat al-Khandaq|Battle of the Trench]], in the year 5.[^s4.396] While the Confederates were besieging [[al-Madīnah al-Munawwarah|Madīnah]], the tribe had broken its treaty with him and helped them.[^s5.3] When he came home [[Jibrīl]] ﵊ told him to go out against them.[^bukh4117] He besieged them in their forts until they surrendered, and he passed the judgement on them to [[Saʿd b. Muʿādh]] ﵁,[^bukh4122] chief of [[al-Aws]], who were their allies.[^i3.70][^s5.10] Saʿd judged that their fighting men be killed, their women and children taken captive and their property divided,[^bukh4122] and the Prophet ﷺ told him that he had judged by the judgement of Allāh.[^bukh4121] The numbers given for the dead run from four hundred to nine hundred.[^s5.20] Some of the tribe had joined the Prophet ﷺ, and he gave them safety and they became Muslims.[^bukh4028] The Qurʾān speaks of the campaign in [[Sūrat al-Aḥzāb]] (33:26–27).[^s5.3]
+
+## The treaty and its breaking
+
+Qurayẓah and [[Banū al-Naḍīr|al-Naḍīr]] were brothers, of the children of Hārūn ﵊, and the descendants of Qurayẓah settled in a strong fortress near Madīnah.[^s5.18] When the two tribes made war on the Prophet ﷺ, he expelled al-Naḍīr, but let Qurayẓah stay and showed them favour, until they made war on him again.[^bukh4028][^musl1766]
+
+That was at the [[Ghazwat al-Khandaq|siege of the trench]]. [[Ḥuyayy b. Akhṭab]] of al-Naḍīr persuaded Kaʿb b. Asad, who had made the treaty for Qurayẓah, to break it. He pledged to share Kaʿb's fate in his fort if the Confederates went home without success.[^s4.373] When they scattered, Qurayẓah were in great fear. "Muḥammad will march on us," they said.[^s5.3]
 
 ## Jibrīl's command
 
-The Muslims came back from the trench exhausted by the siege and laid down their arms.[^s5.3] The Prophet ﷺ was washing his head in [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]]'s house, having prayed Ẓuhr, when a man greeted them from outside. ʿĀʾishah ﵂, looking through the door, took him for Diḥyah al-Kalbī. He was turbaned, riding a grey mule with a brocade saddle-cloth, with dust on his face and his armour on.[^s5.3] He asked whether they had laid down their arms already, when the angels had not put theirs down since the enemy arrived. Allāh, he said, commanded the Prophet ﷺ to fight Banū Qurayẓah, and he himself was going ahead with the angels to shake their forts.[^s5.4] In a report of Ḥumayd b. Hilāl the Prophet ﷺ said his Companions were worn out, and asked whether he might give them a few days; Jibrīl told him to set out at once.[^s5.4] When ʿĀʾishah asked who the man had been, the Prophet ﷺ told her it was Jibrīl.[^s5.4] [[Anas b. Mālik]] ﵁ remembered the dust rising in the lane of Banū Ghanm from Jibrīl's procession as the Prophet ﷺ rode to Banū Qurayẓah.[^bukh4118]
+The Muslims came back from the trench worn out by the siege.[^s5.3] The Prophet ﷺ had laid down his arms and washed when Jibrīl came to him, shaking the dust from his head. "You have laid down your arms," he said. "By Allāh, I have not laid them down. Go out to them." "Where?" asked the Prophet ﷺ, and he pointed to Banū Qurayẓah.[^bukh4122]
 
-ʿĀʾishah's report in [[al-Bukhārī]] is shorter: Jibrīl came to the Prophet ﷺ shaking the dust from his head, said that he himself had not laid down his arms, and pointed to Banū Qurayẓah.[^bukh4122]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, looking through a gap in the door, saw a turbaned man on a grey mule and took him for Diḥyah al-Kalbī ﵁, until the Prophet ﷺ told her that it was Jibrīl.[^s5.3][^s5.4] He was going ahead with the angels, Jibrīl said, to shake the forts of Qurayẓah. In one report the Prophet ﷺ asked whether he might give his exhausted companions a few days. "Set out against them," was the answer.[^s5.4] "It is as if I can see the dust rising in the lane of Banū Ghanm," said [[Anas b. Mālik]] ﵁, "from the procession of Jibrīl, when the Messenger of Allāh ﷺ went to Banū Qurayẓah."[^bukh4118]
 
-A crier called out, *"O horsemen of Allāh, mount!"*, and [[Bilāl b. Rabāḥ|Bilāl]] ﵁ announced that whoever heard and obeyed should not pray ʿAṣr except at Banū Qurayẓah.[^s5.4]
+A crier called out, "Horsemen of Allāh, mount!"[^s5.4]
 
 ## The ʿAṣr prayer on the road
 
-The time of the prayer came while some of the Companions were still on the way. Some said they would not pray until they reached Banū Qurayẓah, since they were under the Prophet's firm command, and prayed ʿAṣr there after sunset. Others prayed, saying he had not meant them to miss the prayer. When this was told to the Prophet ﷺ, he blamed neither group.[^s5.4]
+The Prophet ﷺ gave an order, and [[Bilāl b. Rabāḥ|Bilāl]] ﵁ announced it to the people:[^s5.4]
 
-In the report of [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] in al-Bukhārī the prayer named is ʿAṣr; in the same report in Muslim, through the same chain, it is Ẓuhr. [[Kaʿb b. Mālik]] ﵁, ʿĀʾishah and the writers on the campaigns give ʿAṣr.[^s5.18][^s5.19] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] suggests ways of reconciling the two:
+> «لا يصلين أحد العصر إلا في بني قريظة»
+> *"No one is to pray ʿAṣr except at Banū Qurayẓah."*[^bukh946]
 
-- some had already prayed Ẓuhr and some had not;
-- the Companions set out in groups, the first told Ẓuhr and the later ones ʿAṣr;
-- it is also said that the stronger men, or those who lived nearer, were told Ẓuhr.
-
-He judges the first two not a bad reconciliation, though the single chain of Ibn ʿUmar's report makes them unlikely for it; as regards the other Companions' reports they hold good.[^s5.19] Ibn al-Tīn claimed that those who prayed did so on their mounts, so as not to slow down; Ibn Ḥajar answers that this needs proof, and that he has not seen it stated explicitly in any route of the story.[^s5.19][^s5.20]
-
-The episode shows that one who does his utmost to reach a judgement is not blamed for it. One group took the order literally even if the time passed; the other read it as a figure of speech urging them to hurry. In *Zād al-Maʿād*, both groups were rewarded for their intention, but those who prayed in time gained both merits, of hurrying and of guarding the prayer's time.[^s5.20]
+The time of the prayer came on some of them while they were still on the road. "We will not pray until we reach it," some said,[^bukh946] even if the time should pass,[^musl1770] and they prayed ʿAṣr at Banū Qurayẓah after sunset.[^s5.4] "No, we will pray," said others. "He did not mean that of us." This was told to the Prophet ﷺ, and he did not blame any of them.[^bukh946]
 
 ## The march
 
-[[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] was left in charge of Madīnah.[^s5.5] According to [[al-Wāqidī]] the Prophet ﷺ set out with seven nights of Dhū al-Qaʿdah remaining, in mail, helmet and shield, spear in hand, riding his horse al-Laḥīf. There were thirty-six horses, and [[Ibn Saʿd]] gives the army as three thousand.[^s5.5] Other reports, of al-Ṭabarānī from [[Abū Rāfiʿ]] ﵁ and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], have him riding a bare-backed donkey called Yaʿfūr when he reached Banū Qurayẓah.[^s5.5]
+[[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ was left in charge of Madīnah.[^s5.5] The Prophet ﷺ gave [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ his banner (*liwāʾ*), which had not been untied since the trench.[^s5.4] He set out with seven nights left of Dhū al-Qaʿdah, in mail and helmet, riding his horse al-Laḥīf, with three thousand men and thirty-six horses.[^s5.5]
 
-On the way he passed a group of [[Banū al-Najjār]] at al-Ṣawrayn, among them Ḥārithah b. al-Nuʿmān, drawn up in arms. He asked whether anyone had passed them, and they said Diḥyah al-Kalbī had ridden by on a mule and told them to take up their weapons, for the Prophet ﷺ would soon be on them. *"That was Jibrīl,"* he said, *"sent to Banū Qurayẓah to shake their forts and cast terror into their hearts."*[^s5.5]
+At al-Ṣawrayn he passed some men of [[Banū al-Najjār]] drawn up with their weapons, among them Ḥārithah b. al-Nuʿmān ﵁. Diḥyah had ridden by, they said, and told them to arm. "That was Jibrīl," he said, "sent to Banū Qurayẓah to shake their forts and cast terror into their hearts."[^s5.5]
 
-ʿAlī, who carried the banner, went ahead with a party of [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]], among them [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁, and planted it at the foot of the fort. From their towers the men of Qurayẓah cursed the Prophet ﷺ and his wives; the Muslims kept silent, saying only that the sword lay between them.[^s5.4][^s5.5] When the Prophet ﷺ arrived and camped at the well of Anā below the lava field of Banū Qurayẓah, ʿAlī came back to him. He urged him not to go near those people, for Allāh would suffice him against them. When the Prophet ﷺ guessed that he had heard abuse, he said: *"If they saw me, they would say nothing of the kind."*[^s5.6]
+ʿAlī had gone ahead with some of the [[al-Muhājirūn|Muhājirūn]] and [[al-Anṣār|Anṣār]], and planted the banner at the foot of the fort. From their forts Qurayẓah reviled the Prophet ﷺ and his wives. "We kept silent," said [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁, "and said, 'The sword is between us and you.'"[^s5.5] The Prophet ﷺ halted at the well of Unā, below the lava field of Banū Qurayẓah. ʿAlī went back to keep him from hearing the abuse, and said that he need not go near these people. "I think you heard them abuse me," said the Prophet ﷺ. "If they saw me, they would say none of that."[^s5.6]
 
-[[Usayd b. Ḥuḍayr]] ﵁ went ahead and told them the Muslims would not leave until they starved, like a fox in its hole. They pleaded that they were his clients (*mawālī*), not [[al-Khazraj]]'s, and he answered that there was no pact between them. The Prophet ﷺ came close, his Companions shielding him, and called out to their leading men: *"Answer, O brothers of apes and swine and servants of false gods — has Allāh disgraced you and brought His punishment down on you? Do you curse me?"* They swore they had not, and said: *"O Abū al-Qāsim, you were never ignorant"* — or, in another wording, *"never coarse."*[^s5.6] That evening [[Saʿd b. ʿUbādah]] ﵁ sent loads of dates, which were the army's food, and the Prophet ﷺ said: *"What a good food dates are."*[^s5.6]
+[[Usayd b. Ḥuḍayr]] ﵁ went in front of him. "We will not leave your fort until you die of hunger," he told them. They pleaded that they were clients (*mawālī*) of his people, and he answered that there was no pact between them. The Prophet ﷺ came close, his companions shielding him, and called out to their nobles: "Answer, brothers of apes and swine and servants of false gods! Has Allāh disgraced you and sent down His vengeance on you? Do you revile me?" They swore that they had not. "Abū al-Qāsim," they said, "you were never ignorant." That evening [[Saʿd b. ʿUbādah]] ﵁ sent loads of dates to feed the army.[^s5.6]
 
 ## The siege
 
-At dawn the Prophet ﷺ put his archers in front and drew up his men around the forts, and the two sides shot arrows and stones at each other until evening; the Muslims took turns keeping watch through the night.[^s5.6] When Qurayẓah were sure they would be destroyed, they stopped shooting and sent down Nabbāsh b. Qays to talk. He asked for the terms given to [[Banū al-Naḍīr]]: that they keep their lives and leave with their women and children and what their camels could carry, except weapons. When the Prophet ﷺ refused, he asked only for their lives and their families, leaving everything else; the Prophet ﷺ refused again, and would accept nothing but their surrender to his judgement.[^s5.6]
+Before dawn the Prophet ﷺ put his archers in front and drew up his men around the forts. The two sides shot arrows and stones until evening, and the Muslims took turns through the night. When Qurayẓah were sure that they would be destroyed, they stopped shooting, asked to talk, and sent down Nabbāsh b. Qays.[^s5.6]
 
-### Kaʿb b. Asad's three proposals
+He asked for the terms that al-Naḍīr had been given: their lives, and to leave with their women and children and whatever the camels could carry, except weapons. The Prophet ﷺ refused. Then Nabbāsh asked for their lives and their families alone. The Prophet ﷺ refused this too, and would accept only surrender to his judgement.[^s5.6]
 
-When Nabbāsh returned, Kaʿb b. Asad put three choices to his people.[^s5.6] The first was to follow the Prophet ﷺ and believe in him. It was clear, Kaʿb said, that he was the prophet they found described in their scripture, and that nothing had kept them from him except envy that the prophet had come from the Arabs and not from the Children of Israel. Kaʿb added that he himself had disliked breaking the treaty, and that the misfortune had come from Ḥuyayy b. Akhṭab. Ḥuyayy had come into their fort when [[Quraysh]] and [[Ghaṭafān]] withdrew, keeping his promise to Kaʿb.[^s5.6][^s5.7] He reminded them of Ibn Jawwās, who had come to live among them because a prophet would appear in that town, and who had told them to follow him and give him his greeting. They answered that they would never leave the law of the Torah.[^s5.7]
+## Kaʿb b. Asad's three proposals
 
-The second was to kill their own women and children and go out against the Muslims with drawn swords, with nothing left behind to fear for. They answered: *"Shall we kill these poor ones? What good is life after them?"* The third was to attack that night, the eve of the Sabbath, when the Muslims might feel safe. They refused to break the Sabbath and bring on themselves what had befallen those who did so before them.[^s5.7]
+When Nabbāsh brought this back, Kaʿb put three choices to his people. The first was to follow the Prophet ﷺ, for it was clear to them that he was a prophet sent by Allāh, the one they found in their Book.[^s5.6][^s5.7] Only envy of the Arabs had kept them from him, because he was not of the Children of Israel. Kaʿb himself had disliked breaking the treaty, but the misfortune came from Ḥuyayy, who had kept his pledge and was sitting there with them. He reminded them of Ibn Jawwās, who had come among them because a prophet would appear in that town, and had told them to follow him and give him his greeting. "We will never leave the judgement of the Torah," they answered.[^s5.7]
 
-### Those who left before the surrender
+The second was to kill their own women and children and go out with drawn swords, leaving nothing behind them to fear for. "Shall we kill these poor creatures?" they said. "What good is life after them?" The third was to attack that very night, the eve of the Sabbath, when the Muslims might feel safe. They would not violate their Sabbath, they said, and suffer what had befallen those who did so before them.[^s5.7]
 
-Thaʿlabah and Usayd, sons of Saʿyah, and their cousin Asad b. ʿUbayd were a family who were not of Qurayẓah or al-Naḍīr; they were of [[Banū Hudhayl|Hudhayl]]. They told Qurayẓah that they knew he was the Messenger of Allāh, described to them by their own scholars. When their people refused, the three came down that night, the night before the surrender, and became Muslim, and their lives, families and property were secured.[^s5.7]
+## Those who left the forts
 
-ʿAmr b. Suʿdā had refused to take part in breaking the treaty. He now offered his people one last course: if they would not join the Prophet ﷺ, they should keep their religion and pay the *jizyah*. They answered that they would sooner be killed than pay tribute to the Arabs, and he declared himself quit of them. He walked out that night past the Muslim guard. [[Muḥammad b. Maslamah]] ﵁, who commanded it, let him go, praying not to be denied the chance to pardon the slips of noble men. ʿAmr spent the night in the Prophet's mosque and was never seen again, and the Prophet ﷺ said: *"That is a man Allāh saved by his loyalty."*[^s5.7][^s5.8]
+Three men now told Qurayẓah that they knew he was the Messenger of Allāh, for their own scholars had described him. They were Thaʿlabah and Asīd, the sons of Saʿyah, and Asad b. ʿUbayd ﵃, men of Hadl, who were cousins of the tribe but not of it.[^s5.7][^s5.23] "Fear Allāh and follow him," they said.[^i1.206] Their people refused. The three came down that night, the last before the surrender, and became Muslims, and their lives, families and property were safe.[^s5.7]
+
+ʿAmr b. Suʿdā had refused any part in breaking the treaty. He now told his people to offer the *jizyah*, though he did not know whether it would be accepted, and they answered that they would rather be killed. He declared himself quit of them and walked out that night past the guard. "O Allāh," said [[Muḥammad b. Maslamah]] ﵁, who commanded it, "do not deny me the pardoning of the slips of the noble," and he let him go.[^s5.7] ʿAmr spent the night in [[al-Masjid al-Nabawī|the Prophet's mosque]], and in the morning went no one knows where. "That is a man," said the Prophet ﷺ, "whom Allāh saved by his loyalty."[^s5.8]
 
 ## Abū Lubābah
 
-As the siege tightened, Qurayẓah asked on the eve of the Sabbath for Abū Lubābah b. ʿAbd al-Mundhir to be sent so they could consult him. When he came, the men rose to meet him and the women and children crowded round him weeping, and he was moved. Kaʿb asked whether they should surrender to the Prophet's judgement; Abū Lubābah said yes, and drew his hand across his throat — it would be slaughter.[^s5.8]
+As the siege grew hard on them, Qurayẓah asked on the eve of the Sabbath for [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁, so as to consult him. The women and children ran to him weeping, and he was moved. "Do you think that we should surrender to his judgement?" asked Kaʿb. He said yes, and drew his hand to his throat, meaning that it would be slaughter. "By Allāh," he said later, "my feet had not moved from their place before I knew that I had betrayed Allāh and His Messenger."[^s5.8]
 
-*"By Allāh,"* he said later, *"my feet had not moved from where they stood before I knew I had betrayed Allāh and His Messenger."* He went down weeping, left by another way so as not to face the Prophet ﷺ, went to the mosque in Madīnah and tied himself to the pillar that came to be called the Pillar of Repentance. He swore not to move until he died or Allāh forgave him, and never to set foot in the land of Banū Qurayẓah again. When the Prophet ﷺ heard, he said: *"Had he come to me I would have asked forgiveness for him; since he has gone, leave him until Allāh decides what He will."*[^s5.8] About him was revealed: *"O you who believe, do not betray Allāh and the Messenger, nor knowingly betray your trusts"* (al-Anfāl 8:27).[^s5.8]
+He left weeping, and without going to the Prophet ﷺ he tied himself to the pillar of the mosque that is called the Pillar of Repentance. He would not leave it, he said, until he died or Allāh forgave him. "Had he come to me, I would have asked forgiveness for him," said the Prophet ﷺ. "As he has gone, leave him until Allāh brings about what He wills for him."[^s5.8] And Allāh sent down:
 
-He stayed tied, in great heat, without food or drink, until he could barely hear. He remembered a dream he had seen during the siege, of being stuck in stinking mud and then washing clean in a running river, which [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ had interpreted as a trouble that would be lifted.[^s5.8] How long he stayed is reported differently:[^s5.8][^s5.9]
+> «يا أيها الذين آمنوا لا تخونوا الله والرسول وتخونوا أماناتكم وأنتم تعلمون»
+> *"O you who believe, do not betray Allāh and the Messenger, nor knowingly betray your trusts"* ([[Sūrat al-Anfāl|al-Anfāl]] 8:27).[^s5.8]
 
-- **Six nights:** [[Ibn Hishām]], adding that his wife untied him at each prayer;
-- **Close to twenty nights:** Ibn ʿUqbah, introduced with "they claim", which [[Ibn Kathīr]] judges the most likely;
-- **Twenty-five nights:** [[Ibn Isḥāq]];
-- **Ten-odd nights:** Mālik, in a heavy chain, untied by his daughter at prayer times.
+He stayed there for nights in great heat, without food or drink, until he could no longer hear.[^s5.8] His repentance was revealed before dawn, while the Prophet ﷺ was in the house of [[Umm Salamah]] ﵂: "Others have confessed their sins; they have mixed a righteous deed with another that was bad. It may be that Allāh will turn to them" ([[Sūrat al-Tawbah|al-Tawbah]] 9:102). She heard him laughing and asked him why, and with his leave called out the good news from her door. Abū Lubābah would have no one untie him but the Prophet ﷺ, who did so on his way out to the dawn prayer. He offered to leave the home of his people, where he had sinned, and to give away all his wealth. "A third is enough for you," he was told. A report that [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ came to untie him is weak.[^s5.9]
 
-His repentance was revealed in the last part of the night, before dawn, while the Prophet ﷺ was in [[Umm Salamah]]'s house: *"And others have confessed their sins; they mixed a righteous deed with another that was bad. Perhaps Allāh will turn to them"* (al-Tawbah 9:102). Umm Salamah ﵂ heard him laughing, and with his permission called the good news to Abū Lubābah from her door. This was before the verse of the veil.[^s5.9] When people came to untie him, he refused to be released by anyone but the Prophet ﷺ, who untied him on his way out to the dawn prayer. A report that [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ came to untie him is weak, one narrator being weak and the chain incomplete.[^s5.9] Abū Lubābah offered to leave his people's quarter, where he had sinned, and to give away all his wealth; the Prophet ﷺ told him a third would be enough.[^s5.9]
+## The surrender
 
-## The surrender and Saʿd's judgement
+Worn down by the siege, Qurayẓah surrendered to the judgement of the Prophet ﷺ. The men were bound and put to one side under Muḥammad b. Maslamah, and the women and children to another under [[ʿAbdullāh b. Salām]] ﵁.[^s5.9] The forts held 1,500 swords, 300 coats of mail, 2,000 spears and 1,500 shields, with furnishings, camels and livestock. The wine found there was poured away.[^s5.10]
 
-When the siege had worn them down, Qurayẓah surrendered to the Prophet's judgement. The men were bound and put to one side under Muḥammad b. Maslamah, and the women and children brought out of the forts and placed under [[ʿAbdullāh b. Salām]] ﵁.[^s5.9] In the forts were found fifteen hundred swords, three hundred coats of mail, two thousand spears and fifteen hundred shields, with much furniture, vessels, camels and livestock. The wine found there was poured away.[^s5.10]
+The men of al-Aws hurried to the Prophet ﷺ. These were their allies, they said, and were sorry for breaking the treaty. He had given [[ʿAbdullāh b. Ubayy b. Salūl|Ibn Ubayy]] his allies, [[Banū Qaynuqāʿ]], three hundred men without armour and four hundred in mail; let him give these to al-Aws. He kept silent until all of them had spoken. "Would you not be content," he said, "that the judgement on them be given to a man of your own?" They said yes. "Then it is for Saʿd b. Muʿādh." In another account he told them to choose any of his companions, and they chose Saʿd.[^s5.10]
 
-The men of al-Aws hurried to the Prophet ﷺ. Qurayẓah were their allies, they said, and they reminded him how he had given [[Banū Qaynuqāʿ]], the allies of al-Khazraj, to [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] — three hundred men without armour and four hundred in mail. They asked him to give them theirs. He was silent until they had all spoken, then said: *"Will you not be content that the judgement on them be given to a man from among you?"* When they agreed, he said: *"Then it is for Saʿd b. Muʿādh."*[^s5.10] Ibn ʿUqbah's version has him tell them to choose whichever of his Companions they wished, and they chose Saʿd.[^s5.10]
+At the trench Ḥibbān b. al-ʿAriqah of [[Quraysh]] had shot Saʿd in the vein of the arm (*al-akḥal*), and the Prophet ﷺ had pitched a tent for him in the mosque, so as to visit him from close by.[^bukh4122] In another report he was in the tent of Kuʿaybah bint Suʿayd al-Aslamiyyah ﵂, who treated the wounded.[^s5.10]
 
-Saʿd was in Madīnah, in the tent the Prophet ﷺ had pitched for him in the mosque so that he could visit him easily, after he was wounded in the arm at the trench.[^s5.10][^bukh4122] In Ibn ʿUqbah's report it was the tent of Kuʿaybah bint Saʿīd al-Aslamiyyah, who nursed the wounded and cared for those who had no one.[^s5.10] His people set him on a donkey and walked beside him, urging him to treat his clients well, as Ibn Ubayy had treated his. He said nothing until at last he answered: *"The time has come for Saʿd not to fear, for Allāh's sake, the blame of anyone who blames."* One of them, al-Ḍaḥḥāk b. Khalīfah, cried out in grief, went back to al-Aws and mourned the men of Qurayẓah before Saʿd had even arrived.[^s5.10]
+## Saʿd's judgement
 
-When Saʿd came near, the Prophet ﷺ said to the Anṣār: *"Stand up for your leader"* — or *"for the best of you."*[^musl1768] The Muhājirūn understood this as addressed to the Anṣār; the Anṣār said it was meant for all the Muslims.[^s5.10] The men of [[Banū ʿAbd al-Ashhal]] used to say they had stood for him in two rows, each greeting him, until he reached the Prophet ﷺ.[^s5.11]
+His people set him on a donkey and walked around him, urging him to be good to his allies, as Ibn Ubayy had been to his. He said nothing until they had pressed him hard. "The time has come," he said, "for Saʿd not to be held back, for the sake of Allāh, by anyone's blame." "Alas for my people!" cried al-Ḍaḥḥāk b. Khalīfah, and he announced the death of the men of Qurayẓah to al-Aws before Saʿd had even arrived.[^s5.10] When Saʿd drew near, the Prophet ﷺ said to the Anṣār:
 
-Saʿd asked those of al-Aws present whether they accepted his judgement. They said they did, hoping he would be generous as others had been to their allies, and he answered only that he would spare no effort for them. He made them swear by Allāh's covenant that the judgement would be what he decided. Then, turning towards the place where the Prophet ﷺ sat but keeping his face averted out of respect, he asked whether the one there accepted it too, and the Prophet ﷺ said yes.[^s5.11]
+> «قوموا إلى سيدكم، أو خيركم»
+> *"Stand up for your chief,"* or *"for the best of you."*[^bukh4121]
 
-In the report of ʿĀʾishah in al-Bukhārī, Saʿd said:
+The Muhājirūn said that he meant the Anṣār, and the Anṣār that he meant all the Muslims.[^s5.10] Men of [[Banū ʿAbd al-Ashhal]] stood for him in two rows, each of them greeting him.[^s5.11]
+
+Saʿd sat down beside the Prophet ﷺ, who said to him, "These people have surrendered to your judgement."[^bukh3043] The men of al-Aws accepted his judgement, hoping that he would be generous, and he made them swear by Allāh's covenant that it would be what he decided. "And the one who is here?" he asked, turning towards the side where the Prophet ﷺ was, with his face averted out of reverence for him. "Yes," said the Prophet ﷺ.[^s5.11] Then Saʿd gave his judgement:
 
 > «فإني أحكم فيهم: أن تقتل المقاتلة، وأن تسبى النساء والذرية، وأن تقسم أموالهم»
-> *"I judge that their fighting men be killed, their women and children taken captive, and their property divided."*[^bukh4122]
+> *"I judge that their fighting men be killed, that the women and children be taken captive, and that their property be divided."*[^bukh4122]
 
-In another report, he judged that every male old enough to shave should be killed, and added that their houses should go to the Muhājirūn and not the Anṣār. When the Anṣār protested that they had been the Muhājirūn's partners, he said he wanted the Muhājirūn to be independent of them.[^s5.11]
+The Prophet ﷺ said:
 
-The Prophet ﷺ said: *"You have judged by the judgement of Allāh"* — or, in another wording, *"by the judgement of the King."*[^musl1768][^musl1769] In another report he said: *"You have judged concerning them by the judgement of Allāh, which He gave from above seven heavens."*[^s5.11] [[al-Suhaylī]] explains the phrase as meaning that the judgement came down from above.[^s5.20] Ibn Isḥāq, in a transmission other than al-Bakkāʾī's, adds the Prophet's words: *"With that the angel came to me in the last part of the night."*[^s5.11]
+> «لقد حكمت فيهم بحكم الملك»
+> *"You have judged them by the judgement of the King."*[^bukh3043]
 
-The night before the surrender Saʿd had prayed that if war with Quraysh remained, Allāh should keep him alive for it; that if it was over, his wound should be his martyrdom; and that he should not die until his eyes had been gladdened concerning Banū Qurayẓah.[^s5.11] In ʿĀʾishah's report the wound later burst open in the tent; the people of a neighbouring tent of [[Banū Ghifār]] saw blood flowing towards them, and Saʿd died of it.[^bukh4122]
+In other wordings it is "by the judgement of Allāh",[^bukh4121][^musl1768] and "by the judgement of Allāh, which He gave from above seven heavens".[^s5.11]
+
+In another report Saʿd said that every male on whom the razor had passed should be killed, and that the houses should go to the Muhājirūn and not the Anṣār. "I wanted them to have no need of you," he told the Anṣār.[^s5.11]
 
 ## The execution
 
-The Prophet ﷺ left on a Thursday, the 9th of Dhū al-Ḥijjah according to al-Wāqidī, Ibn Saʿd and al-Dimyāṭī, or the 5th, and the prisoners were brought into Madīnah. The men were held in the house of [[Usāmah b. Zayd]] ﵁ and the women and children in the house of Ramlah bint al-Ḥārith, or all of them there by another account. He ordered loads of dates scattered for them.[^s5.11][^s5.12] The next morning trenches were dug in the market of Madīnah, between the house of Abū al-Jahm al-ʿAdawī and Aḥjār al-Zayt. The Prophet ﷺ sat with his senior Companions, and the men of Qurayẓah were brought out in groups and beheaded at the trenches; ʿAlī and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ carried it out.[^s5.12]
+The Prophet ﷺ went back on a Thursday early in Dhū al-Ḥijjah, and the prisoners were brought into Madīnah.[^s5.11][^s5.12] The men were held in the house of [[Usāmah b. Zayd]] ﵁ and the women and children in that of Ramlah bint al-Ḥārith ﵂. He ordered loads of dates to be scattered for them.[^s5.12]
 
-As they were led out, they asked Kaʿb b. Asad what he thought was being done with them. He answered: *"Do you never understand? Don't you see that the summoner does not stop, and whoever of you goes does not come back? By Allāh, it is the sword."* They said this was no time for reproach, and Ḥuyayy told them to stop blaming one another and be patient under the sword.[^s5.12]
+In the morning he had trenches dug in the market of Madīnah, between the house of Abū al-Jahm al-ʿAdawī and Aḥjār al-Zayt. He sat there with his leading companions, and the men of Qurayẓah were brought out in groups and beheaded at the trenches. ʿAlī and [[al-Zubayr b. al-ʿAwwām]] ﵁ had charge of it.[^s5.12]
 
-Saʿd b. ʿUbādah and [[al-Ḥubāb b. al-Mundhir]] ﵄ told the Prophet ﷺ that al-Aws disliked the killing because of their old alliance. Saʿd b. Muʿādh answered that no man of al-Aws with any good in him disliked it. Usayd b. Ḥuḍayr proposed that the prisoners be divided among the houses of al-Aws, beginning with his own. This was done, and those houses put them to death.[^s5.12]
+As they were being taken, they asked Kaʿb b. Asad what he thought was being done with them. "Will you never understand?" he said. "Do you not see that the one who calls does not stop, and that whoever of you goes does not come back? By Allāh, it is the sword." "This is no time for reproach," they said. "Leave off blaming one another," said Ḥuyayy, "and be patient under the sword."[^s5.12]
 
-Ḥuyayy b. Akhṭab was brought with his hands tied to his neck, in a fine robe that he had torn all over so no one would take it from him. When the Prophet ﷺ asked whether Allāh had not given him power over him, Ḥuyayy said he did not blame himself for his enmity, but whoever Allāh forsakes is forsaken. Then he told the people: *"There is no harm in Allāh's command — a decree, a writ, and a slaughter written for the Children of Israel,"* and sat down and was beheaded.[^s5.12] Nabbāsh b. Qays struggled with the man bringing him, who struck him on the nose. The Prophet ﷺ asked why: *"Was the sword not enough?"* He ordered the prisoners treated well, given shade and water until the heat of the day had passed, *"so as not to join for them the heat of the sun and the heat of the sword."*[^s5.12][^s5.13]
+Saʿd b. ʿUbādah and [[al-Ḥubāb b. al-Mundhir]] ﵁ told the Prophet ﷺ that al-Aws disliked the killing because of their alliance. "No man of al-Aws with any good in him dislikes it," said Saʿd b. Muʿādh. At Usayd b. Ḥuḍayr's request prisoners were divided among the houses of al-Aws, beginning with his own, and al-Aws put them to death.[^s5.12]
 
-When Kaʿb b. Asad was brought, the Prophet ﷺ asked whether Ibn Jawwās's advice had not served them. Kaʿb said it had, and that he would have followed him but for fear the Jews would say he was afraid of the sword; he would die in the religion of the Jews.[^s5.13] Every male who had reached puberty was put to death. ʿAṭiyyah al-Quraẓī later related that he was a boy, found not to have reached puberty, and let go.[^s5.13] Rifāʿah b. Shamwīl, a grown man, was spared at the request of Salmā bint Qays, a maternal aunt of the Prophet ﷺ, and became Muslim.[^s5.13] It went on until the twilight had gone, and the trenches were filled in, all of it in Saʿd's sight.[^s5.13]
+Ḥuyayy was brought with his hands tied to his neck, in a robe that he had torn all over so that no one would take it from him. "Has Allāh not given me power over you, enemy of Allāh?" said the Prophet ﷺ. "Yes, by Allāh," he said. "I do not blame myself for being your enemy, but he whom Allāh forsakes is forsaken." To the people he said, "There is no harm in the command of Allāh: a decree, a writ and a slaughter written for the Children of Israel." He sat down and was beheaded.[^s5.12]
 
-Only one woman was killed: Nubātah, a woman of Banū al-Naḍīr married to a man of Qurayẓah. During the siege, at her husband's urging, she had dropped a millstone from the fort of al-Zubayr b. Bāṭā onto Muslims sitting in its shade, and it crushed the head of [[Khallād b. Suwayd]] ﵁. ʿĀʾishah ﵂, with whom she was sitting and laughing on the day of the executions, said she never forgot how calm and cheerful Nubātah was when her name was called, though she knew she would be killed.[^s5.13][^s5.14]
+Nabbāsh b. Qays struggled with the man who was bringing him, who struck him and made his nose bleed. "Why did you do this to him?" said the Prophet ﷺ. "Was the sword not enough?"[^s5.12] It was a hot summer day. "Treat them well in their bonds," he said. "Let them rest, and give them water until they are cool. Do not join for them the heat of the sun and the heat of the weapon." This was done, and the rest were put to death when the heat had passed.[^s5.13]
 
-### Thābit b. Qays and al-Zubayr b. Bāṭā
+When Kaʿb was brought, the Prophet ﷺ asked him whether Ibn Jawwās had not told them to follow him. "Yes, by the Torah, Abū al-Qāsim," said Kaʿb. "If the Jews would not taunt me with fear of the sword, I would follow you. But I hold to the religion of the Jews." He was beheaded.[^s5.13]
 
-al-Zubayr b. Bāṭā had spared [[Thābit b. Qays|Thābit b. Qays b. Shammās]] ﵁ at the Battle of Buʿāth, cutting his forelock and letting him go. Thābit asked the Prophet ﷺ for his life as a return for the favour and was granted it, and then his family and property as well.[^s5.14] But al-Zubayr, an old man, asked what had become of Kaʿb b. Asad, *"whose face was like a Chinese mirror in which the girls of the tribe could see themselves,"* and of the leading families of Qurayẓah. Told they had been killed, he said there was no good in life after them. He asked Thābit only to see that his wife and children were freed and their property returned — which the Prophet ﷺ granted, except the weapons — and then to send him to join the others.[^s5.14][^s5.15] According to Ibn Isḥāq, Thābit had him beheaded; al-Wāqidī says Thābit refused to kill him himself, and al-Zubayr b. al-ʿAwwām killed him.[^s5.15]
+The young were inspected. Whoever had reached puberty, or had grown the hair of puberty, was put to death, and whoever had not was left.[^i5.426] "I was one of those on whom Saʿd gave judgement," said ʿAṭiyyah al-Quraẓī ﵁. "They were in doubt about me, and left me."[^i4.422] It was found that the hair had not grown on him.[^s5.13] A grown man, Rifāʿah b. Simwāl ﵁, took refuge with Salmā bint Qays ﵂, a maternal aunt of the Prophet ﷺ, and she asked for him. "He says that he will pray, and eat the meat of camels," she said. He was given to her, and afterwards became a Muslim.[^s5.13]
+
+One woman was put to death: Bunānah, of Banū al-Naḍīr, whose husband was a man of Qurayẓah.[^s5.13][^s5.27] In the siege he had told her to let a millstone down on the Muslims, saying that Muḥammad would not kill women; but he did not want her taken captive, and wished her to be killed. She dropped it on men who were sitting in the shade of the fort, and it crushed the head of [[Khallād b. Suwayd]] ﵁. On the day of the execution she was with ʿĀʾishah, laughing without restraint, when her name was called. "My husband has killed me," she said. She was put to death for Khallād. "I shall not forget how cheerful she was, and how much she laughed," ʿĀʾishah used to say, "when she knew that she would be killed."[^s5.13][^s5.14]
+
+It went on until the twilight had gone, and then the earth was put back in the trench. All of it was before the eyes of Saʿd b. Muʿādh.[^s5.13] The number of the dead is given as four hundred, six hundred, seven hundred, or between eight and nine hundred.[^s5.20]
+
+## Al-Zabīr b. Bāṭā
+
+At the battle of Buʿāth al-Zabīr b. Bāṭā had spared [[Thābit b. Qays]] ﵁, cutting off his forelock. Thābit asked the Prophet ﷺ for him, so as to repay the favour, and was given his life, and then his family and property too. Al-Zabīr, an old man, asked after Kaʿb b. Asad, "whose face was like a Chinese mirror, in which the girls of the tribe could see themselves", and after the gatherings of Banū Kaʿb and Banū ʿAmr of Qurayẓah. All had been killed. "There is no good in life after these," he said.[^s5.14]
+
+He asked only that his wife and children be freed and have their property back, and the Prophet ﷺ returned them everything but the weapons. Then he asked Thābit, by the favour he owed him, to join him to his people. [[Ibn Isḥāq]] says that Thābit brought him forward and he was beheaded; by [[al-Wāqidī]]'s account Thābit would not kill him, and al-Zubayr b. al-ʿAwwām did.[^s5.15]
 
 ## Rayḥānah
 
-Rayḥānah bint Zayd b. ʿAmr b. Khunāfah, a woman of Banū al-Naḍīr married among Qurayẓah, was chosen by the Prophet ﷺ for himself. At first she refused Islam and would keep only Judaism, which grieved him. He sent Ibn Saʿyah to her, who urged her not to follow her people after what Ḥuyayy had brought on them. Later, hearing footsteps, the Prophet ﷺ said: *"Those are the sandals of Ibn Saʿyah, bringing me news that Rayḥānah has become Muslim,"* and so it was.[^s5.15] Her further history is deferred to her own biography.[^s5.15]
+Rayḥānah bint Zayd ﵂, a woman of Banū al-Naḍīr married among Qurayẓah, was one of the captives, and the Prophet ﷺ chose her for himself. She refused Islam and held to Judaism, and he was grieved and left her apart. He spoke of it to Ibn Saʿyah, who went and urged her not to follow her people. Later the Prophet ﷺ heard footsteps. "Those are the sandals of Ibn Saʿyah," he said, "bringing me the good news that Rayḥānah has become a Muslim," and so it was.[^s5.15]
+
+In one account he freed her and married her.[^s11.220] In another he offered her this, and she said, "Leave me in your possession, for it is lighter for me and for you," and he did so.[^i8.146] Many hold firmly to this. She died after he came back from the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]].[^s11.220]
 
 ## Spoils and captives
 
-The goods were sold, the captives sold, and the palm groves divided into shares. Each horse received two shares and its rider one, and each foot-soldier one; the Prophet ﷺ led three horses but took a share for only one. The Muslims were three thousand, and the shares came to 3,072.[^s5.15] Shares were also given for Khallād b. Suwayd, killed beneath the fort, and for [[Abū Sinān b. Miḥṣan]] ﵁, who had fought with the Muslims and died during the siege.[^s5.15]
+The goods and the captives were sold, and the palm groves divided into shares. A horse had two shares, its rider one and a man on foot one. For three thousand men and thirty-six horses that made 3,072. Shares were set aside for Khallād b. Suwayd and for [[Abū Sinān b. Miḥṣan]] ﵁, who had died during the siege. The captives were a thousand women and children. Before the sale the Prophet ﷺ took out the fifth by lot, and from it he freed some, gave some away and kept some as servants. Maḥmiyah b. Jazʾ al-Zubaydī ﵁ had charge of it.[^s5.15][^s5.16]
 
-The captives numbered a thousand women and children. The Prophet ﷺ took out the fifth before the sale, by lot. From it he freed, gave away and kept servants as he wished, and he put it in the charge of Maḥmiyah b. Jazʾ al-Zubaydī.[^s5.15][^s5.16] Women who had been present at the fighting were given gifts but no share: [[Ṣafiyyah bint ʿAbd al-Muṭṭalib]] ﵂, [[Nusaybah bint Kaʿb|Umm ʿUmārah]] ﵂, Umm Salīṭ, Umm al-ʿAlāʾ al-Anṣāriyyah, al-Sumayrāʾ bint Qays and Saʿd b. Muʿādh's mother.[^s5.16]
+The women who had been present at the fighting were given gifts, but no share. They were [[Ṣafiyyah bint ʿAbd al-Muṭṭalib]], [[Nusaybah bint Kaʿb|Umm ʿUmārah]], Umm Salīṭ, Umm al-ʿAlāʾ al-Anṣāriyyah, al-Sumayrāʾ bint Qays and the mother of Saʿd b. Muʿādh ﵅.[^s5.16]
 
-Some captives were sent to be sold for weapons and horses: to Syria with Saʿd b. ʿUbādah, according to al-Wāqidī, or to Najd with [[Saʿd b. Zayd al-Ashhalī]], according to Ibn Isḥāq. [[ʿUthmān b. ʿAffān]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵄ bought a group between them.[^s5.16] The Prophet ﷺ forbade separating a mother from her child, in division or in sale, until the child reached maturity.[^s5.16]
+Some of the captives were sent away to be sold for horses and weapons, to al-Shām with Saʿd b. ʿUbādah, by al-Wāqidī's account, or to Najd with [[Saʿd b. Zayd al-Ashhalī]] ﵁, by Ibn Isḥāq's. [[ʿUthmān b. ʿAffān]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵄ bought a group between them, and ʿUthmān set those he bought a sum to pay for their freedom.[^s5.16]
 
-Those killed on the Muslim side were Khallād b. Suwayd and Mundhir b. Muḥammad.[^s5.16]
+People used to set aside date palms for the Prophet ﷺ, and after the conquest of Qurayẓah and al-Naḍīr he gave them back.[^bukh4030]
 
-## Poetry
+## The Muslim dead and Saʿd b. Muʿādh
 
-The Prophet ﷺ told [[Ḥassān b. Thābit]] ﵁ on the day of Qurayẓah to satirise them, *"and Jibrīl is with you."*[^s5.16][^s5.17] Ḥassān's poems on the campaign include an elegy for Saʿd b. Muʿādh praising his judgement on Qurayẓah as agreeing with the judgement of Allāh.[^s5.17][^s5.18]
+Khallād b. Suwayd and Mundhir b. Muḥammad ﵁ were killed on the Muslim side.[^s5.16] Of Khallād the Prophet ﷺ said that he had the reward of two martyrs.[^i2.286]
 
-## Notes from the *tanbīhāt*
+On the night before the surrender Saʿd had prayed that he might not die until his eye was gladdened concerning Banū Qurayẓah.[^s5.11] Now his wound had dried and was close to healing,[^musl1769] and he prayed again. "O Allāh, You know that there is no one I would rather fight for Your sake than a people who called Your Messenger ﷺ a liar and drove him out," he said. "If anything is left of the war with Quraysh, keep me alive for it, so that I may fight them for Your sake. If You have ended the war, open this wound and make my death in it." It burst open from the top of his chest. In the mosque was a tent of [[Banū Ghifār]], and the first its people knew of it was the blood flowing towards them. It was from Saʿd's wound, and he died of it.[^bukh4122] The Prophet ﷺ said:
 
-According to al-Samʿānī, Qurayẓah was the name of a man whose descendants settled in a strong fortress near Madīnah; Qurayẓah and al-Naḍīr were brothers, descendants of Hārūn ﵊.[^s5.18]
+> «اهتز عرش الرحمن لموت سعد بن معاذ»
+> *"The Throne of the All-Merciful shook at the death of Saʿd b. Muʿādh."*[^bukh3803]
 
-The length of the siege is disputed. Ibn ʿUqbah gives ten-odd nights and Ibn Saʿd fifteen. Ibn Saʿd also reports twenty-five nights from ʿAlqamah b. Waqqāṣ; Ibn Isḥāq gives the same through Maʿbad b. Kaʿb, and Aḥmad and al-Ṭabarānī from ʿĀʾishah.[^s5.20]
+When the hypocrites remarked on how light his bier was, the Prophet ﷺ said that the angels had carried him.[^i3.70]
 
-The number of men killed is also disputed:[^s5.20]
+## The Qurʾān and the poets
 
-- **600:** Ibn Isḥāq, followed by Abū ʿUmar;
-- **700:** a *mursal* report of Qatādah;
-- **800–900:** those who give the higher figure, according to al-Suhaylī; Ibn Isḥāq also mentions that nine hundred was said;
-- **400 fighting men:** a report of Jābir, with a sound chain in al-Tirmidhī, al-Nasāʾī and Ibn Ḥibbān.
+Of Qurayẓah Allāh said that He "brought down from their forts those of the People of the Book who had supported them":
 
-To reconcile these, it is suggested that the rest were followers rather than fighters.[^s5.20]
+> «وقذف في قلوبهم الرعب فريقا تقتلون وتأسرون فريقا»
+> *"and cast terror into their hearts; some you killed, and some you took captive. And He made you heirs to their land, their homes and their property, and to a land you had not trodden. Allāh has power over all things"* (al-Aḥzāb 33:26–27).[^s5.3]
+
+On the day of Qurayẓah the Prophet ﷺ said to [[Ḥassān b. Thābit]] ﵁:
+
+> «اهج المشركين، فإن جبريل معك»
+> *"Satirise the polytheists, for Jibrīl is with you."*[^bukh4124]
+
+Ḥassān's elegy for Saʿd says that Saʿd's judgement on Qurayẓah agreed with the judgement of Allāh.[^s5.18] Another poet reproached Saʿd with what Ibn Ubayy had done for Banū Qaynuqāʿ: "O Saʿd, Saʿd of Banū Muʿādh, what have Qurayẓah and al-Naḍīr done?"[^musl1769][^musl1769n]
+
+## Rulings
+
+**A judgement reached with effort.** The two groups on the road show that one who does his utmost to reach a judgement is not blamed for it. One took the order as it stood, the other as a way of urging them to hurry. In *Zād al-Maʿād* both are rewarded, but those who prayed in time gained the merit of hurrying and of keeping the prayer in its time.[^s5.20]
+
+**Treaty and surrender.** Those who break a treaty may be fought, and the people of a fort may be brought down on the judgement of a just man who is fit to judge.[^musl1768h]
+
+**Mothers and children.** The Prophet ﷺ forbade that a mother be parted from her child, in division or in sale, until the child was grown. A small child who had no mother with it was sold only to Muslims.[^s5.16]
+
+## Date, numbers and disputed points
+
+**The date.** The majority put the Battle of the Trench in the year 5, and al-Zuhrī and Mālik in the year 4. Al-Nawawī, who also held to the year 4 for the trench, put Qurayẓah in the year 5.[^s4.396] The return was on the 9th of Dhū al-Ḥijjah by the account of al-Wāqidī and [[Ibn Saʿd]], or, as is also said, on the 5th.[^s5.11][^s5.12]
+
+**The length of the siege.** [[Mūsā b. ʿUqbah|Ibn ʿUqbah]] gives ten-odd nights and Ibn Saʿd fifteen. Reports from ʿĀʾishah, ʿAlqamah b. Waqqāṣ and Maʿbad b. Kaʿb give twenty-five.[^s5.20]
+
+**ʿAṣr or Ẓuhr.** In [[al-Bukhārī]] the prayer is ʿAṣr, as it is from [[Kaʿb b. Mālik]] ﵁ and ʿĀʾishah.[^bukh946][^s5.19] In Muslim, by the same chain, it is Ẓuhr.[^musl1770] Some may already have prayed Ẓuhr, or groups leaving in turn may have been given different orders. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] finds this not a bad answer, though unlikely for a report with a single chain.[^s5.19]
+
+**On whose judgement.** In ʿĀʾishah's report Qurayẓah surrendered to the judgement of the Prophet ﷺ, and he passed it to Saʿd.[^bukh4122] In that of [[Abū Saʿīd al-Khudrī]] ﵁ they surrendered to the judgement of Saʿd.[^bukh4121][^musl1768]
+
+**The number killed.** Ibn Isḥāq has six hundred, and Abū ʿUmar follows it. A *mursal* report of Qatādah has seven hundred. The highest figure, says [[al-Suhaylī]], is between eight and nine hundred. In a report of [[Jābir b. ʿAbdillāh|Jābir]] ﵁ with a sound chain, in al-Tirmidhī, al-Nasāʾī and Ibn Ḥibbān, there were four hundred fighting men. The figures may be reconciled if the rest were followers.[^s5.20]
+
+**Abū Lubābah.** [[Ibn Hishām]] has him tied to the pillar for six nights, Mālik ten-odd, Ibn ʿUqbah close to twenty, which [[Ibn Kathīr]] finds the likeliest, and Ibn Isḥāq twenty-five.[^s5.8][^s5.9] Al-Bayhaqī cites reports from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and Saʿīd b. al-Musayyab which indicate that he did it for staying behind from [[Ghazwat Tabūk|Tabūk]], and not over Qurayẓah.[^s5.479]
 
 ## References
 
-1. al-Ṣāliḥī, Muḥammad b. Yūsuf. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*. Edited by ʿĀdil Aḥmad ʿAbd al-Mawjūd and ʿAlī Muḥammad Muʿawwaḍ. 12 vols. Beirut: Dār al-Kutub al-ʿIlmiyyah, 1414/1993. Vol. 4, p. 396; vol. 5, pp. 3–20 (the chapter on Banū Qurayẓah).
-2. al-Bukhārī, Muḥammad b. Ismāʿīl. *Ṣaḥīḥ al-Bukhārī*. al-Sulṭāniyyah edition. Nos. 4118, 4122.
-3. Muslim b. al-Ḥajjāj. *Ṣaḥīḥ Muslim*. Edited by Muḥammad Fuʾād ʿAbd al-Bāqī. Nos. 1768, 1769.
+- *Ṣaḥīḥ al-Bukhārī*.
+- *Ṣaḥīḥ Muslim*.
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī (Beirut 1414/1993).
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar (Beirut 1415/1995).
 
-[^s4.396]: *Subul al-Hudā*, 4:396, on the date of al-Khandaq.
+[^bukh946]: *Ṣaḥīḥ al-Bukhārī*, no. 946; from Ibn ʿUmar. Also no. 4119.
+[^bukh3043]: *Ṣaḥīḥ al-Bukhārī*, no. 3043; from Abū Saʿīd al-Khudrī.
+[^bukh3803]: *Ṣaḥīḥ al-Bukhārī*, no. 3803; from Jābir. Also *Ṣaḥīḥ Muslim*, no. 2466.
+[^bukh4028]: *Ṣaḥīḥ al-Bukhārī*, no. 4028; from Ibn ʿUmar.
+[^bukh4030]: *Ṣaḥīḥ al-Bukhārī*, no. 4030; from Anas.
+[^bukh4117]: *Ṣaḥīḥ al-Bukhārī*, no. 4117; from ʿĀʾishah.
+[^bukh4118]: *Ṣaḥīḥ al-Bukhārī*, no. 4118; from Anas.
+[^bukh4121]: *Ṣaḥīḥ al-Bukhārī*, no. 4121; from Abū Saʿīd al-Khudrī.
+[^bukh4122]: *Ṣaḥīḥ al-Bukhārī*, no. 4122; from ʿĀʾishah. Also *Ṣaḥīḥ Muslim*, no. 1769.
+[^bukh4124]: *Ṣaḥīḥ al-Bukhārī*, no. 4124; from al-Barāʾ b. ʿĀzib.
+[^musl1766]: *Ṣaḥīḥ Muslim*, no. 1766; from Ibn ʿUmar.
+[^musl1768]: *Ṣaḥīḥ Muslim*, no. 1768; from Abū Saʿīd al-Khudrī.
+[^musl1768h]: *Ṣaḥīḥ Muslim*, no. 1768, in the heading of its chapter.
+[^musl1769]: *Ṣaḥīḥ Muslim*, no. 1769; from ʿĀʾishah.
+[^musl1769n]: *Ṣaḥīḥ Muslim*, no. 1769, editor's note (taḥqīq).
+[^musl1770]: *Ṣaḥīḥ Muslim*, no. 1770; from Ibn ʿUmar.
+[^i1.206]: *al-Iṣābah*, no. 100 (1:206); from Ibn Isḥāq.
+[^i2.286]: *al-Iṣābah*, no. 2283 (2:286).
+[^i3.70]: *al-Iṣābah*, no. 3212 (3:70).
+[^i4.422]: *al-Iṣābah*, no. 5595 (4:422); related by the authors of the *Sunan*.
+[^i5.426]: *al-Iṣābah*, no. 7391 (5:426); from Kathīr b. al-Sāʾib al-Quraẓī, with a good chain.
+[^i8.146]: *al-Iṣābah*, no. 11203 (8:146); from Ibn Isḥāq.
+[^s4.373]: *Subul al-Hudā*, 4:373.
+[^s4.396]: *Subul al-Hudā*, 4:396.
 [^s5.3]: *Subul al-Hudā*, 5:3.
-[^s5.4]: *Subul al-Hudā*, 5:4.
-[^s5.5]: *Subul al-Hudā*, 5:5.
-[^s5.6]: *Subul al-Hudā*, 5:6.
-[^s5.7]: *Subul al-Hudā*, 5:7. Ibn Jawwās is so printed; the informant cited by Thaʿlabah, Usayd and Asad is named there as Jubayr b. al-Hayyabān.
+[^s5.4]: *Subul al-Hudā*, 5:4; the request for a few days from Ḥumayd b. Hilāl.
+[^s5.5]: *Subul al-Hudā*, 5:5; the day, the armour and the horses from al-Wāqidī, the three thousand from Ibn Saʿd. In reports from Abū Rāfiʿ and Ibn ʿAbbās he rode a bare-backed donkey called Yaʿfūr.
+[^s5.6]: *Subul al-Hudā*, 5:6. For the name of the well, 5:22.
+[^s5.7]: *Subul al-Hudā*, 5:7.
 [^s5.8]: *Subul al-Hudā*, 5:8.
-[^s5.9]: *Subul al-Hudā*, 5:9. The weak narrator is ʿAlī b. Zayd b. Judʿān, and ʿAlī b. al-Ḥusayn's report is *mursal*.
-[^s5.10]: *Subul al-Hudā*, 5:10.
+[^s5.9]: *Subul al-Hudā*, 5:9. In the report about Fāṭimah one narrator, ʿAlī b. Zayd b. Judʿān, is weak, and ʿAlī b. al-Ḥusayn relates it *mursal*.
+[^s5.10]: *Subul al-Hudā*, 5:10; the choice of a Companion, and Kuʿaybah's tent, from Ibn ʿUqbah.
 [^s5.11]: *Subul al-Hudā*, 5:11.
 [^s5.12]: *Subul al-Hudā*, 5:12.
-[^s5.13]: *Subul al-Hudā*, 5:13. ʿAṭiyyah's report is from Ibn Isḥāq, Aḥmad, Abū Dāwūd, al-Tirmidhī and al-Nasāʾī.
-[^s5.14]: *Subul al-Hudā*, 5:14.
+[^s5.13]: *Subul al-Hudā*, 5:13. Rifāʿah's father is printed there Shamwāl, but Simwāl (or Samwāl) at 5:28 and in *al-Iṣābah*, no. 2675 (2:408).
+[^s5.14]: *Subul al-Hudā*, 5:14; Bunānah's story also, in short, related by Abū Dāwūd.
 [^s5.15]: *Subul al-Hudā*, 5:15.
 [^s5.16]: *Subul al-Hudā*, 5:16.
-[^s5.17]: *Subul al-Hudā*, 5:17. The order to Ḥassān is from al-Bukhārī and al-Nasāʾī, from al-Barāʾ b. ʿĀzib.
 [^s5.18]: *Subul al-Hudā*, 5:18.
 [^s5.19]: *Subul al-Hudā*, 5:19.
 [^s5.20]: *Subul al-Hudā*, 5:20.
-[^bukh4118]: *Ṣaḥīḥ al-Bukhārī*, no. 4118.
-[^bukh4122]: *Ṣaḥīḥ al-Bukhārī*, no. 4122.
-[^musl1768]: *Ṣaḥīḥ Muslim*, no. 1768, from Abū Saʿīd al-Khudrī.
-[^musl1769]: *Ṣaḥīḥ Muslim*, no. 1769.
+[^s5.23]: *Subul al-Hudā*, 5:23, where Hadl is spelled out; 5:7 prints «هذيل».
+[^s5.27]: *Subul al-Hudā*, 5:27, which gives Bunānah, or Thubātah in other careful copies, and al-Zabīr with that vowel; 5:13 prints «نباتة».
+[^s5.479]: *Subul al-Hudā*, 5:479.
+[^s11.220]: *Subul al-Hudā*, 11:220.
