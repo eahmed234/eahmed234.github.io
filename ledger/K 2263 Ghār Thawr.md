@@ -2,7 +2,7 @@
 
 - pages read: K 2263, 2264, 3615, 3652, 3653, 3905, 3922, 4093, 4663, 5807; M 2381.
 - taḥqīq: M 2381, editor's note (entered).
-- feeds: Ghār Thawr
+- feeds: Ghār Thawr, Banū Bakr b. ʿAbd Manāt
 - skipped: isnāds; in 3905, 4093 and 5807 what does not tell of the cave; 2264 (repeats 2263); 3615 and 3652 (the journey after leaving, not the cave).
 - unsettled: none
 
