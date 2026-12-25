@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (3:100; 9:60–61, 188; 10:407; 
 
 *The sixty-sixth sūrah of the Qurʾān, whose opening asks the Prophet ﷺ why he forbade himself what Allāh had made lawful to him*
 
-Sūrat al-Taḥrīm opens: "O Prophet, why do you forbid what Allāh has made lawful to you?"[^musl1474] Its first verses concern the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ and two of his wives, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] and [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵄.[^bukh2468][^bukh5267] One account of the occasion is that he had resolved to give up honey; another connects it with [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂.[^musl1474b]
+Sūrat al-Taḥrīm opens: "O Prophet, why do you forbid what Allāh has made lawful to you?"[^bukh5267] Its first verses concern the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ and two of his wives, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] and [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵄.[^bukh2468][^bukh5267] One account of the occasion is that he had resolved to give up honey; another connects it with [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂.[^musl1474b]
 
 ## The honey
 
