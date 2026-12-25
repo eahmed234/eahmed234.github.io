@@ -541,7 +541,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ — brave Companion whom the Prophet ﷺ sent as his envoy to al-Najāshī[^i4.496]
 - [[Sibāʿ b. ʿUrfuṭah al-Ghifārī]] ﵁ — entry in preparation
 - [[ʿAbdullāh b. Ḥudhāfah al-Sahmī]] ﵁ — entry in preparation
-- [[Shujāʿ b. Wahb]] ﵁ — entry in preparation
+- [[Shujāʿ b. Wahb]] ﵁ — veteran of Badr whom the Prophet ﷺ sent as his envoy to al-Ḥārith b. Abī Shamir[^s11.358]
 - [[al-Aqraʿ b. Ḥābis]] ﵁ — of Banū Tamīm, among those whose hearts were to be won over[^i1.252]
 - [[Hiraql]] — ruler of the Romans to whom the Prophet ﷺ wrote, calling him to Islam[^bukh2940]
 - [[al-Muqawqis]] — entry in preparation
@@ -1335,3 +1335,4 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^bukh3020]: *Ṣaḥīḥ al-Bukhārī*, no. 3020.
 [^s6.323]: *Subul al-Hudā*, 6:323.
 [^s11.237]: *Subul al-Hudā*, 11:237.
+[^s11.358]: *Subul al-Hudā*, 11:358.
