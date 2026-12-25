@@ -2,7 +2,7 @@
 
 - pages read: K 3662 (5:5), 3768–3775 (5:29–30), 3894–3896 (5:55–56), 4141–4146 (5:116–121), 6130 (8:31); M 2438–2447 (4:1889–1896), 2770 (4:2129–2139); K 2, 493, 5122 read and not ledgered here.
 - taḥqīq: Muslim editor's notes on nos. 2438 and 2770, where they bear on her.
-- feeds: ʿĀʾishah bint Abī Bakr, Ḥādithat al-Ifk, Ṣafwān b. al-Muʿaṭṭal
+- feeds: ʿĀʾishah bint Abī Bakr, Ḥādithat al-Ifk, Ṣafwān b. al-Muʿaṭṭal, Ḥamnah bint Jaḥsh
 - skipped: isnāds beyond the reporter; the chapter headings printed after nos. 3775, 3896, 4146 and 6130; of no. 2770, the wording that only repeats al-Bukhārī no. 4141; the lexical notes of the editor.
 - unsettled: K4142.11, «مسلما» is unvowelled.
 
@@ -235,6 +235,10 @@ Her mother said: "Get up to him." She said: "By Allah, I will not get up to him,
 ### K4141.79 · matn · plain
 > وأنزل الله تعالى: ﴿إن الذين جاؤوا بالإفك﴾ العشر الآيات
 Allah sent down the ten verses beginning "Those who brought the slander".
+
+### K4141.100 · matn · plain
+> ثم أنزل الله هذا في براءتي
+(ʿĀʾishah:) then Allah sent this down on my innocence.
 
 ### K4141.80 · matn · plain
 > والله لا أنفق على مسطح شيئا أبدا، بعد الذي قال لعائشة ما قال. فأنزل الله: ﴿ولا يأتل أولو الفضل منكم﴾ … فرجع إلى مسطح النفقة التي كان ينفق عليه

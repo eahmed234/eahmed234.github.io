@@ -4493,3 +4493,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I6.297.08 — speaker of «قال: وكانت البغلة والحمار» not named; reading taken: "he said", no speaker named
 - 2026-12-25 · rewrite · I8.311.02, S11.349.04, S11.408.53 — the eunuch Maʾbūr is Māriyah's brother in one report and (as «مايور») said to be her cousin in another; reading taken: one man, both relationships given as reports
 - 2026-12-25 · rewrite · S11.349.03 — «وأختها سيرين وقيسرى» leaves unclear who Qaysarā is; reading taken: not mentioned
+## Ḥamnah bint Jaḥsh
+- 2026-12-25 · rewrite · S3.225.02 — «وهاجر جميع بني جحش بنسائهم» does not name Ḥamnah; reading taken: her emigration is not stated and the old `muhajir` tag is dropped
+- 2026-12-25 · ledger · I8.89.05 — whether «وهي والدة محمد بن طلحة» is still Ibn Saʿd's is not marked; reading taken: only the Khaybar allotment is attributed to him
