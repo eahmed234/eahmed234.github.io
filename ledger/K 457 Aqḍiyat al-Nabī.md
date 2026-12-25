@@ -305,6 +305,10 @@ The Messenger of Allāh ﷺ said: "He is yours, ʿAbd b. Zamʿah. The child belo
 > ثم قال: لسودة بنت زمعة: احتجبي منه. لما رأى من شبهه بعتبة فما رآها حتى لقي الله
 Then he told Sawdah bint Zamʿah to veil herself from him, because of the likeness to ʿUtbah he saw in him; and he did not see her until he met Allāh.
 
+### K2745.04 · matn · plain
+> فقام عبد بن زمعة فقال: أخي وابن أمة أبي ولد على فراشه
+ʿAbd b. Zamʿah stood and said: "My brother, the son of my father's slave woman, born on his bed."
+
 ### M1457.01 · matn · plain
 > فنظر رسول الله صلى الله عليه وآله وسلم إلى شبهه، فرأى شبها بينا بعتبة
 (In Muslim) The Messenger of Allāh ﷺ looked at the boy's likeness and saw a clear likeness to ʿUtbah.
@@ -332,6 +336,10 @@ Abū Hurayrah: a desert Arab told the Messenger of Allāh ﷺ that his wife had 
 ### K7314.02 · matn · plain
 > قال: فأنى ترى ذلك جاءها؟ قال: يا رسول الله، عرق نزعها. قال: ولعل هذا عرق نزعه. ولم يرخص له في الانتفاء منه
 (After asking about the colours of his camels) he asked how the man thought the grey one came; "a strain drew it," said the man; "and perhaps a strain drew this one." He did not allow him to disown the child.
+
+### K7314.03 · matn · plain
+> هل لك من إبل؟ قال: نعم. قال: فما ألوانها؟ قال: حمر. قال: هل فيها من أورق؟ قال: إن فيها لورقا
+He asked: "Have you camels?" "Yes." "What are their colours?" "Red." "Is there an ash-coloured one among them?" "There are ash-coloured ones among them."
 
 ### M1500.01 · matn · plain
 > جاء رجل من بني فزارة إلى النبي صلى الله عليه وآله وسلم فقال: إن امرأتي ولدت غلاما أسود
