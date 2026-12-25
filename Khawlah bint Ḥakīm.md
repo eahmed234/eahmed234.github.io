@@ -30,15 +30,17 @@ She was Khawlah bint Ḥakīm b. Umayyah b. Ḥārithah b. al-Awqaṣ b. Murrah 
 
 ## The proposals to ʿĀʾishah and Sawdah
 
-When Khadījah died, Khawlah came to the Prophet ﷺ in [[Makkah al-Mukarramah|Makkah]].[^i8.232] She said, "Messenger of Allāh, it is as though I see that a want has entered you at the loss of Khadījah." He said, "Yes; she was the mother of the children and the mistress of the house."[^i8.102] She asked whether he would not marry, and offered him, as he wished, a virgin or a woman married before. The virgin was ʿĀʾishah, "the daughter of the dearest of creation to you", and the other was Sawdah bint Zamʿah, who had believed in him and followed him. He told her to go and mention them both for him.[^s11.165][^s11.166]
+When Khadījah died, Khawlah, then in [[Makkah al-Mukarramah|Makkah]], asked the Prophet ﷺ whether he would not marry.[^i8.232][^s11.165] He asked whom, and she offered him, as he wished, a virgin or a woman married before. The virgin was ʿĀʾishah, "the daughter of the dearest of creation to you", and the other was Sawdah bint Zamʿah, who had believed in him and followed him. He told her to go and mention him to them both.[^s11.165][^s11.166]
 
-She went to [[Umm Rūmān]] and said, "What good and blessing Allāh has brought upon you!" Umm Rūmān welcomed the proposal and asked her to wait for [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. He asked whether ʿĀʾishah was suitable for the Prophet ﷺ, being his brother's daughter, and Khawlah took back the answer that they were brothers in Islam and that his daughter was fit for him. Umm Rūmān told her that [[al-Muṭʿim b. ʿAdī]] had asked for ʿĀʾishah for his son. After Abū Bakr had spoken with al-Muṭʿim and found himself free of that promise, he told Khawlah to invite the Prophet ﷺ, who came and contracted the marriage.[^s11.166]
+In another report she said, "Messenger of Allāh, it is as though I see that a want has entered you at the loss of Khadījah." He said, "Yes; she was the mother of the children and the mistress of the house."[^i8.102] In a report whose chain is *mursal* and whose narrators are trustworthy, she asked, "Shall I not seek a marriage for you?" He agreed and said, "You women are gentler at that."[^i8.196]
 
-To Sawdah she said that the Messenger of Allāh ﷺ had sent her to ask for her in marriage. Sawdah welcomed this and asked her to take it to her father, a very old man.[^s11.198] Khawlah greeted him with the greeting of the Jāhiliyyah and told him that Muḥammad b. ʿAbdullāh made mention of his daughter. He called him a noble match, and when the Prophet ﷺ came, gave her to him in marriage.[^s11.198][^s11.199] The narrators of the report of Khawlah's proposal are trustworthy.[^s11.199]
+She went to [[Umm Rūmān]] and said, "What good and blessing Allāh has brought upon you!" and told her that the Messenger of Allāh ﷺ was speaking of ʿĀʾishah. Umm Rūmān welcomed this and asked her to wait for [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁. He asked whether ʿĀʾishah was suitable for the Prophet ﷺ, being his brother's daughter. Khawlah took this back to the Prophet ﷺ, who told her to answer that the two of them were brothers in Islam and that the daughter was fit for him. Umm Rūmān told her that [[al-Muṭʿim b. ʿAdī]] had asked for ʿĀʾishah for his son. After Abū Bakr had spoken with al-Muṭʿim and found himself free of that promise, he told Khawlah to invite the Prophet ﷺ, who came and contracted the marriage.[^s11.166]
+
+To Sawdah she said that the Messenger of Allāh ﷺ had sent her to ask for her in marriage. Sawdah welcomed this and asked her to take it to her father, a very old man.[^s11.198] Khawlah greeted him with the greeting of the Jāhiliyyah and told him that Muḥammad b. ʿAbdullāh made mention of his daughter. He called him a noble match, and when the Prophet ﷺ came, gave her to him in marriage.[^s11.198][^s11.199] Al-Ṭabarānī narrates the account of this proposal through trustworthy narrators, and Aḥmad narrates it from ʿĀʾishah with a good chain.[^s11.199]
 
 ## Offering herself to the Prophet ﷺ
 
-Khawlah was one of the women who offered themselves to the Prophet ﷺ. ʿĀʾishah said, "Is a woman not ashamed to offer herself to a man?" When the verse of [[Sūrat al-Aḥzāb]] "You may put off whom you will of them" came down, she said, "Messenger of Allāh, I see only that your Lord hastens to your wish."[^bukh5113] Hishām b. al-Kalbī also counts Khawlah among those who offered themselves, and ʿUthmān b. Maẓʿūn had died leaving her a widow.[^i8.117]
+Khawlah was one of the women who offered themselves to the Prophet ﷺ. ʿĀʾishah said, "Is a woman not ashamed to offer herself to a man?" When the verse "You may put off whom you will of them" came down, ʿĀʾishah said, "Messenger of Allāh, I see only that your Lord hastens to your wish."[^bukh5113] ʿUthmān b. Maẓʿūn had died leaving Khawlah a widow.[^i8.117]
 
 ## With ʿUthmān b. Maẓʿūn
 
@@ -60,7 +62,7 @@ Khawlah narrated from the Prophet ﷺ. [[Saʿd b. Abī Waqqāṣ]] ﵁, Saʿīd 
 
 A report has ʿUmar call the woman whose words Allāh heard from above seven heavens "Khawlah bint Ḥakīm, wife of [[ʿUbādah b. al-Ṣāmit]]". Abū ʿUmar judges this an error, in the names of the woman's father and husband.[^i8.116]
 
-Al-Ṭabarānī distinguishes the subject of this article from Khawlah bint Ḥakīm al-Anṣāriyyah, under whose name he gives the report of a woman asking the Prophet ﷺ about one who sees in her sleep what a man sees.[^i8.117]
+Al-Ṭabarānī distinguishes her from Khawlah bint Ḥakīm al-Anṣāriyyah, under whose name he gives the report of a woman asking the Prophet ﷺ about one who sees in her sleep what a man sees.[^i8.117]
 
 ## References
 
@@ -74,7 +76,8 @@ Al-Ṭabarānī distinguishes the subject of this article from Khawlah bint Ḥa
 [^musl2708b]: *Ṣaḥīḥ Muslim*, no. 2708, editor's note (taḥqīq).
 [^i8.102]: *al-Iṣābah*, 8:101–102, from Ibn Saʿd, with a chain that is strong though *mursal*.
 [^i8.116]: *al-Iṣābah*, no. 11119 (8:116).
-[^i8.117]: *al-Iṣābah*, 8:117; the reports from Abū ʿUmar, from Ibn Mandah by way of al-Zuhrī, and from Aḥmad by way of Ibn Isḥāq.
+[^i8.117]: *al-Iṣābah*, 8:117; reports from Abū ʿUmar, from Ibn Mandah by way of al-Zuhrī, from Aḥmad by way of Ibn Isḥāq, and from Hishām b. al-Kalbī and al-Ṭabarānī.
+[^i8.196]: *al-Iṣābah*, 8:196, from Ibn Saʿd.
 [^i8.232]: *al-Iṣābah*, 8:232, from Ibn Abī ʿĀṣim.
 [^s5.387]: *Subul al-Hudā*, 5:387, from Ibn Isḥāq.
 [^s7.20]: *Subul al-Hudā*, 7:20, from Aḥmad and Abū al-Shaykh, from ʿĀʾishah.

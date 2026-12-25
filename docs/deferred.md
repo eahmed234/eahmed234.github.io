@@ -4436,3 +4436,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I8.117.09 — whether «وكان عثمان بن مظعون مات عنها» is still Ibn al-Kalbī's; reading taken: kept with his sentence, noted as unclear
 - 2026-12-25 · ledger · M2708.02 — the second narration prints «حليم» for «حكيم»; reading taken: the same woman, print kept in the snippet
 - 2026-12-25 · rewrite · B 8:221 — a reported view (*qīla*) that Umm Sharīk, whom the Prophet ﷺ married without consummating, was Khawlah bint Ḥakīm; prophetic-era matter in *al-Bidāyah*, not ledgered; reading taken: left out, only the reported *kunyah* (I8.116.04) is given
+- 2026-12-25 · verify · I8.117.09 — the speaker of the clause on her widowhood is unclear; reading taken: the widowhood is stated without naming Ibn al-Kalbī, and his repeat of the offering report is left out of the body
+- 2026-12-25 · verify · I8.102.01, I8.196.05, S11.165.08 — the pages do not say how Ibn Saʿd's two exchanges fit with ʿĀʾishah's account; reading taken: given as separate reports, no order stated
