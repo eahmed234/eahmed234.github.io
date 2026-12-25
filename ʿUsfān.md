@@ -4,7 +4,7 @@ arabic: عسفان
 aliases:
   - "Usfan"
 type: place
-location: "From [[Makkah al-Mukarramah|Makkah]]: four burud (the majority view), or thirty-six miles (ʿIyāḍ)"
+location: "From [[Makkah al-Mukarramah|Makkah]]: four burud (the majority view), thirty-six miles (ʿIyāḍ), or three stages"
 primary_events:
   - "[[Ghazwat Banī Liḥyān]]"
   - "[[Ṣulḥ al-Ḥudaybiyah]]"
@@ -14,7 +14,7 @@ tags:
   - place
   - route
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (1:271, 338; 5:30, 37, 58, 82, 185, 204–205; 6:40, 50–51, 66; 8:250, 461); al-Iṣābah (1:425); Ṣaḥīḥ al-Bukhārī, nos. 1569, 1944, 1948, 2235, 3085, 4086, 4275, 4279; Ṣaḥīḥ Muslim, nos. 817, 1113, 1223"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:271, 338; 5:30, 37, 58, 82, 185, 204–206; 6:50–51, 66; 8:250, 461); al-Iṣābah (1:425); Ṣaḥīḥ al-Bukhārī, nos. 1569, 1944, 1948, 2235, 3085, 4086, 4275, 4279; Ṣaḥīḥ Muslim, nos. 817, 1113, 1223"
 ---
 
 # ʿUsfān (عسفان)
@@ -69,7 +69,7 @@ Passing through the valley of ʿUsfān on the [[Ḥajjat al-Wadāʿ|Farewell Pil
 
 [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ was met at ʿUsfān by Nāfiʿ b. ʿAbd al-Ḥārith, whom he employed over Makkah, and asked him whom he had left in charge of the people of the valley. Nāfiʿ named Ibn Abzā, one of their freedmen (*mawālī*), and described him as a reciter of the Book of Allāh who was learned in the shares of inheritance. ʿUmar replied that the Prophet ﷺ had said: "Allāh raises some people by this Book and lowers others by it."[^musl817]
 
-[[ʿAlī b. Abī Ṭālib|ʿAlī]] and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵄ also differed at ʿUsfān over *mutʿah* in the pilgrimage, which ʿUthmān used to forbid. ʿAlī asked why he forbade something the Prophet ﷺ had done, and on seeing this he entered *iḥrām* for both the *ʿumrah* and the *ḥajj* together.[^bukh1569][^musl1223]
+[[ʿAlī b. Abī Ṭālib|ʿAlī]] and [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵄ also differed at ʿUsfān over *mutʿah* in the pilgrimage, which ʿUthmān used to forbid; one wording has "*mutʿah* or the *ʿumrah*". ʿAlī asked why he forbade something the Prophet ﷺ had done, and on seeing this he entered *iḥrām* for both the *ʿumrah* and the *ḥajj* together.[^bukh1569][^musl1223]
 
 ## References
 
