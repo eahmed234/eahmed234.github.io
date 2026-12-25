@@ -3478,3 +3478,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Jibrīl
 - 2026-12-24 · verify · S5.329.08–10 — whether «يقال» in Muḥammad b. ʿUmar's account of Ḥārithah at Ḥunayn runs on to his passing Jibrīl; reading taken: the note keeps "It is said" on both sentences about it
 - 2026-12-24 · fix · S 3:100 — «أقرب الخلق إلى جبريل وميكائيل وإسرافيل» as printed seems to have lost «الله» after «إلى»; reading taken: the note says the three are the nearest of creation without saying to whom, and are a thousand years' journey from Allāh
+
+## Khālid b. Saʿīd
+- 2026-12-24 · ledger · I2.202.01 — the heading of no. 2172 prints «خالد بن سعد», the entry's text «خالد بن سعيد»; reading taken: Khālid b. Saʿīd
+- 2026-12-24 · ledger · I2.203.14 — his wife is «أمية بنت خالد بن أسعد» here, «أمية بنت خلف» at S 2:409; reading taken: each ledger keeps its print
+- 2026-12-24 · ledger · S6.342.02 — the speech of the man of Zabīd is introduced «فقال خالد», though Khālid answers it; reading taken: the speaker is not Khālid, and the note names no speaker
+- 2026-12-24 · rewrite · I8.379.11 / B9.545.01 — the Umm Ḥakīm account has Khālid marry ʿIkrimah's widow before Marj al-Ṣuffar, while al-Bidāyah has ʿIkrimah standing firm after Khālid's flight there; reading taken: the marriage is told as "according to one account"
+- 2026-12-24 · rewrite · S11.339.01 / B9.429.01 — appointment over Ṣanʿāʾ after Shahr was killed, against his return to Madīnah when al-Aswad took Ṣanʿāʾ; reading taken: both reported, the first as "also reported"
+- 2026-12-24 · verify · I7.114.08 — Ibn ʿAbd al-Barr's «هذه القصة لا تثبت» may cover the whole Abū Rāfiʿ story or only the lashing by ʿAmr b. Saʿīd; reading taken: the note says he judged "this story" not established, after the first account
+- 2026-12-24 · fix · B 8:322, 9:653 — the dates of Marj al-Ṣuffar (14) and Ajnādayn (12) are given on 8:322 for Abān's death, and 9:653 narrates a fighting at Ajnādayn in a later year's events; reading taken: the note gives 13 or 14 for Marj al-Ṣuffar and says Ajnādayn "is dated" to 12
