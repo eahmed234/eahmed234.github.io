@@ -3758,3 +3758,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S8.239.09 — «عنه» after a report of Yaʿlā; reading taken: "from him", no name
 - 2026-12-25 · ledger · S8.241.04, S8.241.05 — the end of the second tanbīh is garbled (no report follows al-Ṭabarānī's chain; «وقال الحافظ في التقريب: عن شقران»); reading taken: as printed, nothing joined or supplied
 - 2026-12-25 · verify · S8.241.03 — «لكن قد يقال» does not show whether al-Nawawī or al-Ṣāliḥī is speaking; reading taken: "It may be answered …", no speaker named
+- 2026-12-25 · fix · S 7:421 — «فيرجئ الضيف» is evidently misprinted and no ruling covers it; reading taken: the note drops "urge on" and says he fell back on the march, took the weak up behind him and prayed for them
+- 2026-12-25 · fix · S 8:241 — after Muslim b. Khālid al-Zanjī the print breaks into «وقال الحافظ في التقريب: عن شقران»; reading taken: the Shuqrān report is the one cited through him, al-Ṭabarānī not named in the note
+- 2026-12-25 · fix · K 4566, S 7:377 — the Subul print has ʿUbādah b. al-Ṣāmit, al-Bukhārī Saʿd b. ʿUbādah, for the same ride; reading taken: Saʿd (al-Bukhārī)
+- 2026-12-25 · fix · K 4566, M 705 — ledger has no entry for the visit to Saʿd b. ʿUbādah (K 4566) or Ibn ʿAbbās's reason for the joining at Madīnah (M 705, «أن لا يحرج أحدا من أمته»)
