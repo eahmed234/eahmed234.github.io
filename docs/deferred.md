@@ -3586,3 +3586,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.237.10 — no speaker at «وللشرب قائما آفات» after the quotation of al-Hady; reading taken: no speaker named
 - 2026-12-24 · ledger · S7.239.03 — «المشربة لك» in Ibn ʿAbbās's report; reading taken: "the drink is yours"
 - 2026-12-24 · ledger · S7.243.01 — the end of the sentence on karʿ is garbled; reading taken: the clear part only
+- 2026-12-24 · ledger · S7.245.04 — the reporter is «أبو الهيثم بن نصر» and the host «أبو الهيثم»; reading taken: not identified with each other
+- 2026-12-24 · ledger · S7.245.10 — the chain is printed «عن أبي الدرداء وابن ماجة، عن جابر»; reading taken: the narrator is Jābir, the print noted
+- 2026-12-24 · ledger · S7.245.13, S7.246.09 — «فيجر رجاله» is corrupt; reading taken: trustworthy narrators except the one named
+- 2026-12-24 · ledger · S7.246.04 — «أو داود» and «غذائه»; reading taken: Abū Dāwūd, the morning meal
+- 2026-12-24 · ledger · S7.246.07 — «والغد بعد الغد» probably lacks a «و»; reading taken: as printed
+- 2026-12-24 · ledger · S7.246.12 — «غيبات الرجال» looks corrupt; reading taken: as printed
+- 2026-12-24 · ledger · S7.247.05 — the report of Anas on barley sawīq breaks off (blank in the originals); reading taken: nothing beyond «كنت أسقي»
+- 2026-12-24 · ledger · S7.247.10 — no collector is named after «روى»; reading taken: "It is reported"
