@@ -1,6 +1,6 @@
 # Nuzūl al-Ḥijāb — Ṣaḥīḥayn
 
-- pages read: K 4790–4795, 5168; M 1428, 2170, with the editor's notes printed with them
+- pages read: K 4790–4795, 5168, 6238–6240; M 1428, 2170, with the editor's notes printed with them
 - taḥqīq: the editor's notes printed with M 1428 and M 2170, only where marked
 - feeds: Nuzūl al-Ḥijāb
 - skipped: bare isnāds; variant wordings that add nothing; the chapter headings printed after K 4795, M 1428 and M 2170; vocalisation notes in the editor's notes
@@ -233,3 +233,19 @@ Sawdah bint Zamʿah, wife of the Prophet ﷺ, went out one night at the time of 
 ### M2170.05 · taḥqīq · gloss
 > قال الأزهري: أراها مواضع خارج المدينة
 Editor's note on *al-Manāṣiʿ*: al-Azharī said, "I take them to be places outside Madīnah."
+
+### K6238.01 · matn · plain
+> وكنت أعلم الناس بشأن الحجاب حين أنزل، وقد كان أبي بن كعب يسألني عنه
+Anas said: I was the most knowledgeable of people about the matter of the *ḥijāb* when it was sent down, and Ubayy b. Kaʿb used to ask me about it.
+
+### K6238.02 · matn · plain
+> وكان أول ما نزل في مبتنى رسول الله صلى الله عليه وآله وسلم بزينب بنة جحش
+It was first sent down at the Messenger of Allāh's ﷺ consummation of his marriage with Zaynab bint Jaḥsh.
+
+### K6238.03 · matn · plain
+> فقام رسول الله صلى الله عليه وآله وسلم فخرج وخرجت معه كي يخرجوا، فمشى رسول الله صلى الله عليه وآله وسلم ومشيت معه، حتى جاء عتبة حجرة عائشة
+The Messenger of Allāh ﷺ rose and went out, and I went out with him, so that they would leave; he walked, and I with him, until he came to the threshold of ʿĀʾishah's apartment.
+
+### K6240.01 · matn · plain
+> فرآها عمر بن الخطاب وهو في المجلس، فقال: عرفتك يا سودة، حرصا على أن ينزل الحجاب، قالت: فأنزل الله عز وجل آية الحجاب
+ʿĀʾishah said: ʿUmar b. al-Khaṭṭāb, sitting in the gathering, saw her and said, "I have recognised you, Sawdah," out of eagerness that the *ḥijāb* be sent down; then Allāh sent down the verse of *ḥijāb*.
