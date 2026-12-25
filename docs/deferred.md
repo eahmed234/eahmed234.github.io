@@ -3554,3 +3554,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.430.06 — «والأسود بن حبر يغوث» among the polytheists who asked for the sign looks corrupt; reading taken: the man is left out of the list ("among them … and others like them")
 - 2026-12-24 · ledger · S9.430.08 — «وفي لفظ: حتى راوحوا من بينهما قدر ما بين العصر إلى الليل» is unclear; reading taken: left out of the note
 - 2026-12-24 · ledger · S9.432.04 — «لفظ السويد» / «السويداء» is unclear; reading taken: left out of the note
+- 2026-12-24 · verify · S9.431.04 — al-Bayhaqī's «لكن اختلف عن كلّ منهم في هذه اللّفظة، ولم يختلف على شعبة» does not agree with itself (Shuʿbah is one of the three); reading taken: the word is not reported uniformly from Qatādah's pupils, with no difference in what came from Shuʿbah

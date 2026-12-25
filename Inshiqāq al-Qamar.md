@@ -22,7 +22,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (9:430–433); Ṣaḥīḥ al-B
 
 *The splitting of the moon, shown to the people of Makkah when they asked for a sign*
 
-The splitting of the moon took place in the time of the Prophet ﷺ.[^bukh3638] The people of [[Makkah al-Mukarramah|Makkah]] asked him to show them a sign, and he showed them the moon in two halves, so that they saw [[Ḥirāʾ]] between them.[^bukh3868] It happened while they were still in Makkah, before the emigration to [[al-Madīnah al-Munawwarah|Madīnah]].[^s9.431] The Prophet ﷺ told those with him to bear witness,[^bukh3636] while the unbelievers said that he had bewitched their eyes.[^s9.430]
+The splitting of the moon took place in the time of the Prophet ﷺ.[^bukh3638] The people of [[Makkah al-Mukarramah|Makkah]] asked him to show them a sign, and he showed them the moon in two halves, so that they saw [[Ḥirāʾ]] between them.[^bukh3868] It happened while they were still in Makkah, before the emigration to [[al-Madīnah al-Munawwarah|Madīnah]].[^s9.431] The Prophet ﷺ told those with him to bear witness,[^bukh3869] while the unbelievers said that he had bewitched their eyes.[^s9.430]
 
 ## In the Qurʾān
 
@@ -30,7 +30,7 @@ The Qurʾān says: "The Hour has drawn near and the moon has split" (54:1), and 
 
 ## The request
 
-The polytheists gathered in the time of the Messenger of Allāh ﷺ, among them [[al-Walīd b. al-Mughīrah]], [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], al-ʿĀṣ b. Wāʾil, al-Aswad b. al-Muṭṭalib, [[al-Naḍr b. al-Ḥārith]] and others like them, and asked him for a sign.[^s9.430] They said: "If you are truthful, split the moon for us into two parts, a half over [[Jabal Abū Qubays|Abū Qubays]] and a half over Quʿayqiʿān."[^s9.430] Abū Qubays is a well-known mountain in Makkah.[^s3.262]
+The polytheists gathered in the time of the Messenger of Allāh ﷺ, among them [[al-Walīd b. al-Mughīrah]], [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], al-ʿĀṣ b. Wāʾil, al-Aswad b. ʿAbd al-Muṭṭalib, [[al-Naḍr b. al-Ḥārith]] and others like them, and asked him for a sign.[^s9.430] They said: "If you are truthful, split the moon for us into two parts, a half over [[Jabal Abū Qubays|Abū Qubays]] and a half over Quʿayqiʿān."[^s9.430] Abū Qubays is a well-known mountain in Makkah.[^s3.262]
 
 ## The sign
 
@@ -40,23 +40,23 @@ The unbelievers looked, turned their eyes away and wiped them, looked again, wip
 
 ## Transmission
 
-The event is reported from Ibn Masʿūd,[^bukh3636] [[Anas b. Mālik]] ﵁,[^bukh3637] [[ʿAbdullāh b. ʿAbbās]] ﵄[^bukh3638] and [[ʿAbdullāh b. ʿUmar]] ﵄.[^musl2801] It is also reported from [[Jubayr b. Muṭʿim]] ﵁ and [[Ḥudhayfah b. al-Yamān]] ﵁.[^s9.430] The moon split for no one other than the Prophet ﷺ.[^s9.430] Al-Ḥalīmī mentioned that it split in his own age: he saw the crescent on the third night in two halves, each as broad as the moon on the fourth or fifth night, which then joined again.[^s9.433]
+The event is reported from Ibn Masʿūd,[^bukh3636] [[Anas b. Mālik]] ﵁,[^bukh3637] [[ʿAbdullāh b. ʿAbbās]] ﵄[^bukh3638] and [[ʿAbdullāh b. ʿUmar]] ﵄.[^musl2801] It is also reported from [[Jubayr b. Muṭʿim]] ﵁ and [[Ḥudhayfah b. al-Yamān]] ﵁.[^s9.430] The moon split for no one other than the Prophet ﷺ.[^s9.430] Al-Ḥalīmī mentioned that it split in his own age: he saw the crescent on the third night in two halves, each as broad as the moon on the fourth or fifth night, which then joined and took the shape of a citron until it set.[^s9.433]
 
 ## Disputes and explanations
 
 ### How many times
 
-Some reports from Anas ﵁ say that the Prophet ﷺ showed them the splitting "twice".[^musl2802] [[Ibn Kathīr]] considered this open to question and held that what appears to be meant is "in two parts".[^s9.431] Ibn al-Qayyim explained that the word for "times" can refer to things as well as to acts, so that "split twice" means into two halves; the claim that it happened twice is an error known as such to the scholars of ḥadīth and *sīrah*, since it happened only once.[^s9.431] None of the routes of Ibn Masʿūd's report has "twice"; they speak of two parts, as do the reports of Ibn ʿUmar and Jubayr. According to al-Bayhaqī, the word is reported differently from each of three pupils of Qatādah, except that there was no difference from Shuʿbah, the best of them in memory.[^s9.431]
+Some reports from Anas ﵁ say that the Prophet ﷺ showed them the splitting "twice".[^musl2802] Al-Ḥāfiẓ [[Ibn Kathīr]] considered this open to question and held that what appears to be meant is "in two parts".[^s9.431] Ibn al-Qayyim explained that the word for "times" can refer to things as well as to acts, so that "split twice" means into two halves; the claim that it happened twice is an error known as such to the scholars of ḥadīth and *sīrah*, since it happened only once.[^s9.431] None of the routes of Ibn Masʿūd's report has "twice"; they speak of two parts, as do the reports of Ibn ʿUmar and Jubayr. Al-Bayhaqī noted that the word is not reported uniformly from the pupils of Qatādah, and that there was no difference in what came from Shuʿbah, the best of them in memory.[^s9.431]
 
-A verse by al-Ḥāfiẓ Abū al-Faḍl says that the moon split twice "by consensus". A pupil of his replied that he knew of no scholar of ḥadīth who had asserted that it split more than once in the Prophet's ﷺ time; on reading the verse again he found that "by consensus" could refer to the splitting itself and not to its number.[^s9.431]
+A verse by al-Ḥāfiẓ Abū al-Faḍl says that the moon split twice "by consensus". His pupil, al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], wrote that he knew of no scholar of ḥadīth who had asserted that it split more than once in the Prophet's ﷺ time; on reading the verse again he found that "by consensus" could refer to the splitting itself and not to its number.[^s9.431]
 
 ### Makkah or Minā
 
-Ibn Masʿūd is also reported to have said that it split at Makkah.[^bukh3869] His report that they were at Minā does not contradict the statement of Anas that it was at Makkah, since Anas does not say that the Prophet ﷺ was in the town that night, and Minā is in any case part of Makkah.[^s9.431] Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] explained "at Makkah" as meaning that it happened before they emigrated to Madīnah, and that they were at Minā that night.[^s9.431] One who is at Minā is in Makkah, but not the reverse; and the report of Minā says "we" were there, whereas the report of Makkah does not.[^s9.432]
+Ibn Masʿūd is also reported to have said that it split at Makkah.[^bukh3869] Ibn Ḥajar explained this as meaning that it happened while they were still in Makkah, before they emigrated to Madīnah, and that they were at Minā that night. In his view the report that they were at Minā does not contradict the statement of Anas that it was at Makkah, since Anas does not state that the Prophet ﷺ was in Makkah that night, and even if he had, Minā is part of Makkah.[^s9.431] Elsewhere he reconciled the reports of Ibn Masʿūd either by supposing that it happened more than once, if that were established, or by taking it that he was at Minā, for one who is at Minā is in Makkah, but not the reverse; and the report of Minā says "we" were there, whereas the report of Makkah does not.[^s9.432]
 
 ### The mountain and the time of night
 
-Ibn Ḥajar suggested that Ibn Masʿūd may have been at Minā on a high mountain from which he could see the side of Abū Qubays. Another possibility is that the moon stayed split until he returned to Makkah, though this is unlikely. Most of the reports imply that the splitting came near the setting of the moon; Ibn Ḥajar allowed that it may instead have been as it rose, since some reports say that it was the night of the full moon. Or the name "Abū Qubays" may be an alteration by the narrators, the point being that one half was seen over one mountain and the other over another. The words "I saw the mountain between them" do not conflict with this, for if one half went to one side of a mountain and the other to the other side, it lay between them.[^s9.432]
+Ibn Masʿūd is also reported to have said that the moon split into two halves, one over Mount Abū Qubays and one over Quʿayqiʿān.[^s9.431] Ibn Ḥajar suggested that Ibn Masʿūd may have been at Minā on a high mountain from which he could see the side of Abū Qubays. Another possibility is that the moon stayed split until he returned to Makkah, though this is unlikely. Most of the reports imply that the splitting came near the setting of the moon; Ibn Ḥajar allowed that it may instead have been as it rose, since some reports say that it was the night of the full moon. Or the name "Abū Qubays" may be an alteration by the narrators, the point being that one half was seen over one mountain and the other over another. The words "I saw the mountain between them" do not conflict with this, for if one half went to one side of a mountain and the other to the other side, it lay between them.[^s9.432]
 
 ### The meaning of the verse
 
@@ -85,7 +85,7 @@ To the objection that such an event would have been widely reported by people ac
 [^musl2801]: *Ṣaḥīḥ Muslim*, no. 2801.
 [^musl2802]: *Ṣaḥīḥ Muslim*, no. 2802.
 [^s3.262]: *Subul al-Hudā*, 3:262.
-[^s9.430]: *Subul al-Hudā*, 9:430, from Aḥmad, al-Bukhārī, Muslim, al-Tirmidhī, Abū Nuʿaym and others.
+[^s9.430]: *Subul al-Hudā*, 9:430; the account of the polytheists' request draws on Ibn ʿAbbās, in Abū Nuʿaym, and others.
 [^s9.431]: *Subul al-Hudā*, 9:431.
 [^s9.432]: *Subul al-Hudā*, 9:432.
 [^s9.433]: *Subul al-Hudā*, 9:433.
