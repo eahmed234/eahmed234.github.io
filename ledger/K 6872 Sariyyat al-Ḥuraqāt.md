@@ -40,6 +40,10 @@ Usāmah b. Zayd: the Messenger of Allāh ﷺ sent us in an expedition (*sariyyah
 > ألم يقل الله: ﴿وقاتلوهم حتى لا تكون فتنة ويكون الدين كله لله؟ فقال سعد: قد قاتلنا حتى لا تكون فتنة. وأنت وأصحابك تريدون أن تقاتلوا حتى تكون فتنة
 (On Saʿd's saying that he would not kill a Muslim until Usāmah did:) a man said: "Has Allāh not said 'Fight them until there is no *fitnah* and the religion is all for Allāh'?" Saʿd said: "We fought until there was no *fitnah*; you and your companions want to fight until there is *fitnah*."
 
+### M96.10 · matn · plain
+> قال فقال سعد: وأنا والله لا أقتل مسلما حتى يقتله ذو البطين يعني أسامة
+Saʿd said: "And I, by Allāh, will not kill a Muslim until Dhū al-Buṭayn — meaning Usāmah — kills him."
+
 ### M97.01 · matn · plain
 > إن رسول الله صلى الله عليه وآله وسلم بعث بعثا من المسلمين إلى قوم من المشركين. وإنهم التقوا فكان رجل من المشركين إذا شاء أن يقصد إلى رجل من المسلمين قصد له فقتله
 Jundab b. ʿAbdillāh al-Bajalī (speaking in the time of the *fitnah* of Ibn al-Zubayr): the Messenger of Allāh ﷺ sent a detachment of Muslims to a people of the polytheists. They met, and there was a man of the polytheists who, whenever he wished to make for a man of the Muslims, made for him and killed him.
