@@ -2,7 +2,7 @@
 
 - pages read: K 3512–3516, 3523; M 2514–2522.
 - taḥqīq: the editors' note at M 2520 on the nasab of Ghifār, and at M 2517 on ʿUṣayyah.
-- feeds: Banū Ghifār
+- feeds: Banū Ghifār, al-Aqraʿ b. Ḥābis
 - skipped: isnāds; repeated wordings of the same matn.
 - unsettled: none.
 

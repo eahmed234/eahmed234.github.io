@@ -3843,3 +3843,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · S 8:241 — after Muslim b. Khālid al-Zanjī the print breaks into «وقال الحافظ في التقريب: عن شقران»; reading taken: the Shuqrān report is the one cited through him, al-Ṭabarānī not named in the note
 - 2026-12-25 · fix · K 4566, S 7:377 — the Subul print has ʿUbādah b. al-Ṣāmit, al-Bukhārī Saʿd b. ʿUbādah, for the same ride; reading taken: Saʿd (al-Bukhārī)
 - 2026-12-25 · fix · K 4566, M 705 — ledger has no entry for the visit to Saʿd b. ʿUbādah (K 4566) or Ibn ʿAbbās's reason for the joining at Madīnah (M 705, «أن لا يحرج أحدا من أمته»)
+
+## al-Aqraʿ b. Ḥābis
+- 2026-12-25 · rewrite · S5.339.90, S5.340.91 — «أن القتيل ما جلي قط» in al-Aqraʿ's oath is unclear (possibly a misprint); reading taken: he would bring fifty men of Banū Layth to testify and have the blood go unavenged, the content of the testimony not stated

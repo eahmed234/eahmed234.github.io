@@ -453,7 +453,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿUrwah b. Masʿūd al-Thaqafī]] ﵁ — great man of Thaqīf[^i4.406] who was killed by his own people for calling them to Islam[^s6.296]
 - [[ʿUyaynah b. Ḥiṣn]] — chief of Fazārah who fought the Muslims at al-Khandaq[^s4.364] and later accepted Islam[^i4.639]
 - [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ — entry in preparation
-- [[al-Aqraʿ b. Ḥābis]] ﵁ — entry in preparation
+- [[al-Aqraʿ b. Ḥābis]] ﵁ — of Banū Tamīm, among those whose hearts were to be won over
 - [[Hiraql]] — entry in preparation
 
 ### A Successor
