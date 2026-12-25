@@ -174,7 +174,7 @@ Abū Hurayrah: a man came to the Prophet ﷺ demanding what was owed him and spo
 
 ### K2306.02 · matn · plain
 > قالوا: يا رسول الله، إلا أمثل من سنه، فقال: أعطوه، فإن من خيركم أحسنكم قضاء.
-Abū Hurayrah: they said they found only a camel of a better age than his, and he said: "Give it to him, for among the best of you is the one who repays best."
+Abū Hurayrah: they said they found only an animal of a better age than his, and he said: "Give it to him, for among the best of you is the one who repays best."
 
 ### M1601.01 · matn · plain
 > استقرض رسول الله صلى الله عليه وآله وسلم سنا. فأعطى سنا فوقه.
