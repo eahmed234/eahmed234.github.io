@@ -8,7 +8,7 @@ aliases:
 type: person
 role: "King of Persia"
 father: "Hurmuz"
-death_hijri: "Jumādā al-Ūlā 7 AH"
+death_hijri: "Jumādā al-Ūlā 7 AH, in one report"
 tags:
   - person
   - ruler
