@@ -3659,3 +3659,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.299.09 — «ساكعا» may be a misprint, though the author glosses it; reading taken: as printed
 - 2026-12-24 · verify · S8.274.06 — the report is «عن شعبة … رضي الله تعالى عنه», a Companion's formula on a name that may be a misprint; reading taken: no narrator named
 - 2026-12-24 · verify · S8.279.02, S8.284.04 — «ليل التمام» / «ليلة التمام» is not glossed on the page (longest night, full-moon night or the whole night); reading taken: "the night of *al-tamām*"
+- 2026-12-25 · verify · M763.05, S8.288.12 — the Muslim page as printed has «ركعتين» five times before the *witr*, *Subul* 8:288 quoting Muslim has it six times; reading taken: five, as on the Muslim page
