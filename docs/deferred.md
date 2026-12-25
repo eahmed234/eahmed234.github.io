@@ -3670,3 +3670,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.418.06 — the words «بلال رده» are unclear; reading taken: left out of the English
 - 2026-12-24 · ledger · S8.423.06 — the print has «عن عمر» where the takhrīj gives Ibn ʿUmar; reading taken: ʿUmar is not named
 - 2026-12-24 · ledger · S8.428.04 — the words before the ʿAbd al-Razzāq chain («وقال:») have no clear speaker; reading taken: no speaker named
+- 2026-12-24 · ledger · S8.433.03 — who says «وما كان … يصوم شعبان» after Kathīr b. Murrah's report, and its sense, are unclear; reading taken: rendered literally, and a note should draw nothing from it
+- 2026-12-24 · ledger · S8.434.03 — «وروى ابن عمر» names no compiler; reading taken: as Ibn ʿUmar's narration only
+- 2026-12-24 · ledger · S8.436.13 — the print has «المرحم» for what is evidently «المحرم»; reading taken: al-Muḥarram
+- 2026-12-24 · ledger · S8.437.04 — the last clause of Ibn al-Qayyim's answer is awkward; reading taken: literal
+- 2026-12-24 · ledger · S8.437.07 — who says «قال» at the head of the sixth *tanbīh* is not named; reading taken: no speaker named
+- 2026-12-24 · ledger · S8.437.13 — which view «الأول» means is not spelled out; reading taken: that "all" is hyperbole for "most"
+- 2026-12-24 · ledger · S8.441.03 — the names «أبو بكر أحمد بن عمر وأبو عاصم» may be faulty, and «فصب عليه» names no one who poured; reading taken: names as printed, no one named
+- 2026-12-24 · ledger · S8.441.04 — a word seems missing before «ونام»; reading taken: none supplied
