@@ -406,7 +406,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Sawād b. Ghaziyyah]] ﵁ — Companion who asked retaliation at Badr, then embraced the Prophet ﷺ[^i3.180][^i3.181]
 - [[ʿUbādah b. al-Ṣāmit]] ﵁ — leader on the night of al-ʿAqabah and witness of Badr[^bukh18]
 - [[Muḥammad b. Maslamah]] ﵁ — Anṣārī[^i6.28] who with his companions killed Kaʿb b. al-Ashraf[^bukh4037]
-- [[Maḥmūd b. Maslamah]] ﵁ — entry in preparation
+- [[Maḥmūd b. Maslamah]] ﵁ — Anṣārī martyred at Khaybar[^i6.36]
 - [[al-Mundhir b. Qudāmah]] ﵁ — Anṣārī of Badr placed over the captives of Banū Qaynuqāʿ[^i6.172]
 - [[Abū Dujānah]] ﵁ — Anṣārī who took the Prophet's ﷺ sword at Uḥud[^s4.192][^s4.193]
 - [[al-Ḥārith b. al-Ṣimmah]] ﵁ — Anṣārī[^s6.61] who stood firm at Uḥud[^s4.197] and was martyred at Biʾr Maʿūnah[^i1.673]
@@ -1053,6 +1053,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i3.181]: *al-Iṣābah*, no. 3595 (3:181).
 [^bukh18]: *Ṣaḥīḥ al-Bukhārī*, no. 18.
 [^i6.28]: *al-Iṣābah*, no. 7822 (6:28).
+[^i6.36]: *al-Iṣābah*, no. 7839 (6:36).
 [^bukh4037]: *Ṣaḥīḥ al-Bukhārī*, no. 4037.
 [^i6.172]: *al-Iṣābah*, no. 8243 (6:172).
 [^s4.192]: *Subul al-Hudā*, 4:192.
