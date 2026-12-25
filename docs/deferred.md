@@ -3549,3 +3549,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Qubāʾ
 - 2026-12-24 · rewrite · S3.268.14 — who reports that the Prophet ﷺ built the mosque and set its qiblah («روى» with no clear subject); reading taken: "is reported to have", no transmitter named in the text
 - 2026-12-24 · verify · S3.267.26 — «روى الحافظ والسيد- يعني لعامة المسلمين أو للنبي» is printed with no object for «روى»; reading taken: the words explain in what sense ʿAmmār was "the first to build a mosque", no speaker named
+
+## Libās al-Nabī
+- 2026-12-24 · ledger · S7.271.01 — «كساها عليا قلنسوة», the last word has no clear construction; reading taken: he gave al-Saḥāb to ʿAlī to wear, the word "cap" left unexplained
+- 2026-12-24 · ledger · S7.272.04 — «عمر بن حريث» printed beside «عمرو بن حريث»; reading taken: ʿAmr b. Ḥurayth
+- 2026-12-24 · ledger · S7.276.07 — where the words of Zād al-Maʿād end before «قلت»; reading taken: everything up to «قلت» is his, the reconciliation after it al-Ṣāliḥī's
+- 2026-12-24 · ledger · S7.277.07 — «المراد بالذؤابة ههنا القامة» has no clear sense; reading taken: left untranslated, not to be used in a note
+- 2026-12-24 · ledger · S7.280.01 — the page opens mid-sentence («بأنه لم يرخ العذبة») after «على تقدير صحته»; reading taken: not to be used to say who did not let the tail hang
+- 2026-12-24 · ledger · S7.280.10 — the numbering of the tanbīhāt passes from seventh to ninth; reading taken: nothing inferred
+- 2026-12-24 · ledger · S7.288.04 — «أمامة بن زيد», apparently a misprint; reading taken: kept as printed, a note should name no reporter
+- 2026-12-24 · ledger · S7.290.07 — the list of Companions who covered the head («وعمر بن الخطاب», «وعثمان») is printed as loose items; reading taken: each is supported only by the report that follows the name
