@@ -2,7 +2,7 @@
 
 - pages read: K 1022, 3787, 3788, 3949, 4404, 4471, 4534, 4906; M 539, 748, 957, 1195, 1254, 2408, 2506, 2722.
 - taḥqīq: the editors' notes to M 2408 and M 1254 are word glosses; no claim taken.
-- feeds: Zayd b. Arqam, al-Barāʾ b. ʿĀzib
+- feeds: Zayd b. Arqam, al-Barāʾ b. ʿĀzib, Ghazwat al-ʿUshayrah
 - skipped: isnāds; reports he only narrates that tell nothing of his life (M 539 / K 4534, M 748, M 1195, M 2722, K 3787–3788); M 2506, whose words are within K 4906.
 - unsettled: none.
 
