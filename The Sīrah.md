@@ -695,7 +695,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ḥunayn]] — valley between Makkah and al-Ṭāʾif where the Prophet ﷺ fought Hawāzin[^s5.341]
 - [[al-Ṭāʾif]] — town of Thaqīf[^s2.438] that the Prophet ﷺ besieged without taking it[^bukh4325]
 - [[Khaybar]] — district of forts, farms and palms three days from Madīnah[^s5.151]
-- [[Wādī al-Qurā]] — entry in preparation
+- [[Wādī al-Qurā]] — valley of many villages[^s6.90] that the Prophet ﷺ took after Khaybar[^s5.148]
 - [[Dūmat al-Jandal]] — fortress town with villages on the edge of al-Shām[^s6.94]
 - [[Tabūk]] — place at the edge of al-Shām, the farthest the Prophet ﷺ reached[^s5.479]
 - [[Abyssinia]] — al-Ḥabashah, land to which Muslims made the first hijrah in Islam[^s2.363]
@@ -834,6 +834,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s5.95]: *Subul al-Hudā*, 5:95.
 [^s5.152]: *Subul al-Hudā*, 5:152.
 [^s5.151]: *Subul al-Hudā*, 5:151.
+[^s5.148]: *Subul al-Hudā*, 5:148.
+[^s6.90]: *Subul al-Hudā*, 6:90.
 [^s5.180]: *Subul al-Hudā*, 5:180.
 [^bukh4127]: *Ṣaḥīḥ al-Bukhārī*, no. 4127.
 [^s6.133]: *Subul al-Hudā*, 6:133.
