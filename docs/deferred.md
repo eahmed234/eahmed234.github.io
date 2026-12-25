@@ -3846,3 +3846,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Aqraʿ b. Ḥābis
 - 2026-12-25 · rewrite · S5.339.90, S5.340.91 — «أن القتيل ما جلي قط» in al-Aqraʿ's oath is unclear (possibly a misprint); reading taken: he would bring fifty men of Banū Layth to testify and have the blood go unavenged, the content of the testimony not stated
+
+## ʿUqbah b. Abī Muʿayṭ
+- 2026-12-25 · rewrite · K520.06, S4.64.81 — Ibn Masʿūd says he saw those the Prophet ﷺ named (ʿUqbah among them) lying dead at Badr and dragged to its well, while ʿUqbah was killed as a captive at ʿIrq al-Ẓubyah; reading taken: both stated as reported, not reconciled
