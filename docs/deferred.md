@@ -4050,3 +4050,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S5.398.03 — «سهل بن عمرو … وأخوه سهيل بن عمرو، أعطاه مائة»: the singular pronoun leaves open whether each got a hundred; reading taken: one row for both, "a hundred, recorded for one of the two"
 - 2026-12-25 · fix · S 5:400 — «وهو الظن» after Ibn Ḥajar's «أم اثنان؟»: which answer the author favours is not clear; reading taken: the question left open, note unchanged
 - 2026-12-25 · fix · K 6:67 — the Qurʾānic words «والمؤلفة قلوبهم» and Mujāhid's gloss «يتألفهم بالعطية» appear in al-Bukhārī's chapter heading before no. 4667, not in the ḥadīth's text, so the snippet check cannot verify them; reading taken: the note does not mention the verse
+
+## Sariyyat al-Ḥuraqāt
+- 2026-12-25 · rewrite · S6.192.20 — the sense of «تقول بعدي يا أسامة» is not explained; reading taken: only the covenant is given
+- 2026-12-25 · rewrite · S6.192.22 — «ابن أبي حاتم رضي الله تعالى عنهما»: a Companion's name seems to have dropped; reading taken: the order to pay blood-money "is reported", no narrator named there
+- 2026-12-25 · rewrite · S6.193.03 (S 4.057) — whose judgement «ولعل المصير إلى ما في البخاري» is; reading taken: "it is also said", no speaker named
