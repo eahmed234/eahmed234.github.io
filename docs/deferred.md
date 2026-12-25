@@ -4493,3 +4493,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I6.297.08 — speaker of «قال: وكانت البغلة والحمار» not named; reading taken: "he said", no speaker named
 - 2026-12-25 · rewrite · I8.311.02, S11.349.04, S11.408.53 — the eunuch Maʾbūr is Māriyah's brother in one report and (as «مايور») said to be her cousin in another; reading taken: one man, both relationships given as reports
 - 2026-12-25 · rewrite · S11.349.03 — «وأختها سيرين وقيسرى» leaves unclear who Qaysarā is; reading taken: not mentioned
+
+## Sūrat al-Ḍuḥā
+- 2026-12-25 · rewrite · S 2:271–276, K 4950, M 1797 — no page read calls the sūrah Makkan or Madinan; reading taken: neither is stated, and the `makki` tag is removed
