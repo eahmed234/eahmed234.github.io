@@ -36,7 +36,7 @@ Abū Yāsir b. Akhṭab passed the Prophet ﷺ while he was reciting the opening
 
 ## The questions about Jibrīl
 
-A band of Jews asked the Prophet ﷺ about things that only a prophet would know. When he named Jibrīl ﵊ as his ally, they said that they would have followed him had his ally been any other angel. Then came down «Say: whoever is an enemy to Jibrīl — he has brought it down upon your heart by the leave of Allāh» (2:97), and also «So they drew upon themselves anger upon anger» (2:90).[^s3.402] When [[ʿAbdullāh b. Salām]] ﵁ put his questions to the Prophet ﷺ and was told that Jibrīl had just informed him of the answers, he called Jibrīl the enemy of the Jews among the angels, and 2:97 was then recited.[^s3.379][^s3.380]
+A band of Jews asked the Prophet ﷺ about things that only a prophet would know. When he named [[Jibrīl]] ﵊ as his ally, they said that they would have followed him had his ally been any other angel. Then came down «Say: whoever is an enemy to Jibrīl — he has brought it down upon your heart by the leave of Allāh» (2:97), and also «So they drew upon themselves anger upon anger» (2:90).[^s3.402] When [[ʿAbdullāh b. Salām]] ﵁ put his questions to the Prophet ﷺ and was told that Jibrīl had just informed him of the answers, he called Jibrīl the enemy of the Jews among the angels, and 2:97 was then recited.[^s3.379][^s3.380]
 
 ## The challenge to wish for death
 

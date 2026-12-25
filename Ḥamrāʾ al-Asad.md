@@ -35,7 +35,7 @@ The occasion of the verse "Those who responded to Allāh and the Messenger" ([[S
 
 ## After al-Khandaq
 
-When the confederates had withdrawn from [[Ghazwat al-Khandaq|al-Khandaq]], Jibrīl ﵊ told the Prophet ﷺ that the angels had only just returned from pursuing them as far as Ḥamrāʾ al-Asad, and that Allāh had routed them. He then brought the command to fight [[Banū Qurayẓah]].[^s5.4]
+When the confederates had withdrawn from [[Ghazwat al-Khandaq|al-Khandaq]], [[Jibrīl]] ﵊ told the Prophet ﷺ that the angels had only just returned from pursuing them as far as Ḥamrāʾ al-Asad, and that Allāh had routed them. He then brought the command to fight [[Banū Qurayẓah]].[^s5.4]
 
 ## References
 

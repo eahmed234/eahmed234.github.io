@@ -23,7 +23,7 @@ Al-Muṭʿim b. ʿAdī b. Nawfal b. ʿAbd Manāf was a man of [[Quraysh]] who he
 ## Lineage and family
 He belonged to Quraysh, of the line of Nawfal b. ʿAbd Manāf. Nawfal was a brother of Hāshim, al-Muṭṭalib and ʿAbd Shams.[^i1.570][^i1.571]
 
-His son Jubayr b. Muṭʿim came to the Prophet ﷺ about the ransom of the captives of Badr and heard him recite Sūrat al-Ṭūr, which Jubayr described as the first time faith entered his heart.[^i1.570] Jubayr accepted Islam between [[al-Ḥudaybiyah]] and the [[Fatḥ Makkah|Conquest of Makkah]]. It is also said that he did so at the Conquest. Al-Baghawī placed it before the conquest of the city.[^i1.571]
+His son [[Jubayr b. Muṭʿim]] came to the Prophet ﷺ about the ransom of the captives of Badr and heard him recite Sūrat al-Ṭūr, which Jubayr described as the first time faith entered his heart.[^i1.570] Jubayr accepted Islam between [[al-Ḥudaybiyah]] and the [[Fatḥ Makkah|Conquest of Makkah]]. It is also said that he did so at the Conquest. Al-Baghawī placed it before the conquest of the city.[^i1.571]
 
 ## Quraysh and Abū Ṭālib
 When [[Abū Ṭālib]] would not abandon the Prophet ﷺ, Quraysh brought him ʿUmārah b. al-Walīd to take as a son, asking him to hand over his nephew in exchange so that they might kill him. Abū Ṭālib refused. Al-Muṭʿim told him that his people had dealt fairly with him and that he did not seem willing to accept anything from them. Abū Ṭālib answered that they had not been fair, and that al-Muṭʿim had resolved to forsake him and to back them against him. He then spoke verses hinting at al-Muṭʿim and including those of Banū ʿAbd Manāf who had forsaken him or were hostile to him.[^s2.327]

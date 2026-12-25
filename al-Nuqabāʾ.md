@@ -30,7 +30,7 @@ The *nuqabāʾ* were twelve men of the [[al-Anṣār|Anṣār]], nine of [[al-Kh
 
 The Anṣār from Yathrib met the Messenger of Allāh ﷺ by night in a ravine at al-ʿAqabah, during the days of the pilgrimage.[^s3.201][^s3.202][^s3.203] [[Jābir b. ʿAbdillāh]] ﵄ put their number at seventy men,[^s3.201] and [[Kaʿb b. Mālik]] ﵁ at seventy-three men and two women.[^s3.203] The Prophet ﷺ said: "I pledge you on the condition that you protect me from what you protect your women and your sons from", and [[al-Barāʾ b. Maʿrūr]] ﵁ took his hand and pledged to protect him.[^s3.203][^s3.204] The Prophet ﷺ also said: "Bring out to me from among you twelve *nuqabāʾ*, to be over their people in their affairs", and they brought them out.[^s3.204] He told them: "You are guarantors over your people for what is in them, as the disciples were guarantors for ʿĪsā b. Maryam, and I am guarantor over my own people." They agreed.[^s3.204]
 
-An old man of the Anṣār related that Jibrīl ﵊ pointed out to the Prophet ﷺ on that night whom to make a *naqīb*. Mālik, who transmitted this, said that he had wondered why two men came from one tribe and one from another until he heard it. In another report the Prophet ﷺ said: "Let no one take it to heart; I have only taken those to whom Jibrīl pointed."[^s3.204] The number of twelve followed the words of Allāh about the people of Mūsā ﵊, "and We raised up from among them twelve *naqībs*" ([[Sūrat al-Māʾidah|Qurʾān]] 5:12).[^s3.205]
+An old man of the Anṣār related that [[Jibrīl]] ﵊ pointed out to the Prophet ﷺ on that night whom to make a *naqīb*. Mālik, who transmitted this, said that he had wondered why two men came from one tribe and one from another until he heard it. In another report the Prophet ﷺ said: "Let no one take it to heart; I have only taken those to whom Jibrīl pointed."[^s3.204] The number of twelve followed the words of Allāh about the people of Mūsā ﵊, "and We raised up from among them twelve *naqībs*" ([[Sūrat al-Māʾidah|Qurʾān]] 5:12).[^s3.205]
 
 ## The twelve
 
@@ -56,7 +56,7 @@ The three of al-Aws were:[^s3.204]
 
 ## After the pledge
 
-The people left [[Minā]], and a party that had gone out in pursuit overtook two of the *nuqabāʾ*, Saʿd b. ʿUbādah at Adhākhir, and al-Mundhir b. ʿAmr. Al-Mundhir outran them. Saʿd was bound and taken into [[Makkah al-Mukarramah|Makkah]], beaten and dragged by his hair, until Jubayr b. Muṭʿim and al-Ḥārith b. Ḥarb, whose traders he used to protect in his own country, freed him.[^s3.207]
+The people left [[Minā]], and a party that had gone out in pursuit overtook two of the *nuqabāʾ*, Saʿd b. ʿUbādah at Adhākhir, and al-Mundhir b. ʿAmr. Al-Mundhir outran them. Saʿd was bound and taken into [[Makkah al-Mukarramah|Makkah]], beaten and dragged by his hair, until [[Jubayr b. Muṭʿim]] and al-Ḥārith b. Ḥarb, whose traders he used to protect in his own country, freed him.[^s3.207]
 
 It is reported that the Prophet ﷺ set Asʿad over the other *nuqabāʾ*.[^s3.204] When Asʿad died while the [[al-Masjid al-Nabawī|mosque]] was being built, Banū al-Najjār asked the Prophet ﷺ to appoint another of them as their *naqīb*. He answered, "You are my maternal uncles, and I am your *naqīb*", not wishing to single out some of them over others.[^s3.204][^s12.53]
 

@@ -58,7 +58,7 @@ In Shaʿbān of the year 6 the Prophet ﷺ sent ʿAbd al-Raḥmān b. ʿAwf on a
 
 ## Notable members
 
-Diḥyah b. Khalīfah al-Kalbī ﵁ was a well-known Companion whose first campaign was [[Ghazwat al-Khandaq|al-Khandaq]], or, it is said, [[Ghazwat Uḥud|Uḥud]].[^i2.321] Jibrīl ﵊ used to come to the Prophet ﷺ in Diḥyah's form. Diḥyah carried the Prophet's ﷺ message to Caesar.[^i2.322]
+Diḥyah b. Khalīfah al-Kalbī ﵁ was a well-known Companion whose first campaign was [[Ghazwat al-Khandaq|al-Khandaq]], or, it is said, [[Ghazwat Uḥud|Uḥud]].[^i2.321] [[Jibrīl]] ﵊ used to come to the Prophet ﷺ in Diḥyah's form. Diḥyah carried the Prophet's ﷺ message to Caesar.[^i2.322]
 
 The lineage of [[Usāmah b. Zayd]] b. Ḥārithah ﵄ likewise runs back to Kalb b. Wabarah.[^i1.202]
 

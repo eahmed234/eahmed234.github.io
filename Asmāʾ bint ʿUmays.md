@@ -58,7 +58,7 @@ After [[ʿUmrat al-Qaḍāʾ]], ʿAlī, [[Zayd b. Ḥārithah|Zayd]] and Jaʿfar
 
 When Jaʿfar and his companions were killed at [[Ghazwat Muʾtah|Muʾtah]], the Prophet ﷺ came to her, asked for Jaʿfar's sons, smelt them and wept, and told her that they had been struck that day.[^s6.153] In a report whose narrators are trustworthy, apart from one graded both weak and trustworthy, he placed ʿAbdullāh and Muḥammad on his thigh, told her that Jaʿfar had two wings with which he flew in Paradise with the angels, and prayed: "O Allāh, take Jaʿfar's place among his children."[^s11.108] In another report he kissed the children, smelt them and wept, their mother wept too, and he asked her: "Do you fear poverty for them, when I am their guardian in this world and the next?" He then had the children's heads shaved.[^b10.407] He also said: "The family of Jaʿfar are occupied with the matter of their dead, so make food for them."[^s11.110]
 
-Another report has the Prophet ﷺ, sitting with Asmāʾ near him, return a greeting and tell her that Jaʿfar had passed by with Jibrīl and Mīkāʾīl; the standing of one of its narrators needs checking.[^s11.109]
+Another report has the Prophet ﷺ, sitting with Asmāʾ near him, return a greeting and tell her that Jaʿfar had passed by with [[Jibrīl]] and Mīkāʾīl; the standing of one of its narrators needs checking.[^s11.109]
 
 Once the Prophet ﷺ asked her why the bodies of his brother's sons (Jaʿfar's children)[^musl2198b] were so thin, and whether they were in want. She answered that they were not, but that the evil eye was quick to strike them, and he told her to perform *ruqyah* (healing by recitation) for them.[^musl2198]
 

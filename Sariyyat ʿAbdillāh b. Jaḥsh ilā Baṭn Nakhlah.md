@@ -32,7 +32,7 @@ The Sariyyat ʿAbdillāh b. Jaḥsh was an expedition of the Muhājirūn sent by
 
 The Messenger of Allāh ﷺ called ʿAbdullāh b. Jaḥsh after the ʿishāʾ prayer and told him to present himself at dawn with his weapons, for he would send him on a mission. ʿAbdullāh came at dawn with his bow, sword, quiver and shield, and after the Prophet ﷺ had led the dawn prayer and turned away he found ʿAbdullāh already standing at his door; ʿAbdullāh found some men of Quraysh there.[^s6.16] The Prophet ﷺ called [[Ubayy b. Kaʿb]], who wrote a letter, and gave ʿAbdullāh a sheet of Khawlānī leather, saying: "I have appointed you over these men. Go on, and when you have travelled two nights, look at this letter of mine, then go on to what is in it." Asked which direction, he said: "Take the Najdī route, making for Rakbah."[^s6.16]
 
-With him he sent eight men of the [[al-Muhājirūn]], none of them an Anṣārī: Abū Ḥudhayfah b. ʿUtbah, [[Saʿd b. Abī Waqqāṣ]], [[ʿUkkāshah b. Miḥṣan]], [[ʿUtbah b. Ghazwān]], ʿĀmir b. Rabīʿah, [[Wāqid b. ʿAbdillāh]], Khālid b. al-Bukayr and Suhayl b. Bayḍāʾ.[^s6.16]
+With him he sent eight men of the [[al-Muhājirūn]], none of them an Anṣārī: [[Abū Ḥudhayfah b. ʿUtbah]], [[Saʿd b. Abī Waqqāṣ]], [[ʿUkkāshah b. Miḥṣan]], [[ʿUtbah b. Ghazwān]], ʿĀmir b. Rabīʿah, [[Wāqid b. ʿAbdillāh]], Khālid b. al-Bukayr and Suhayl b. Bayḍāʾ.[^s6.16]
 
 ## The march and the letter
 

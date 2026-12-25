@@ -51,7 +51,7 @@ Having missed the surprise he had wanted, the Prophet ﷺ said that if they went
 
 The Prophet ﷺ then set off for Madīnah. Jābir reported hearing him say on the way back: "We are returning, repenting, if Allāh Most High wills, praising our Lord." A version continues: "worshipping our Lord. I seek refuge in Allāh from the hardship of travel, the grief of the return, and an evil sight in family and property."[^s5.30] [[al-Wāqidī]] adds the words: "O Allāh, bring us to a good attainment that reaches to the good of Your forgiveness and Your good pleasure." This is reported to have been the first time he said this supplication. He had been away from Madīnah for fourteen nights.[^s5.30]
 
-According to Ibn Isḥāq, he had been back only some nights when ʿUyaynah b. Ḥiṣn raided his milch camels.[^s5.106] That raid was the cause of the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^s5.95]
+According to Ibn Isḥāq, he had been back only some nights when [[ʿUyaynah b. Ḥiṣn]] raided his milch camels.[^s5.106] That raid was the cause of the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^s5.95]
 
 ## Verse of Kaʿb b. Mālik
 

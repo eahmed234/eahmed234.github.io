@@ -54,7 +54,7 @@ He went out with the Prophet ﷺ against [[Ghazwat Banī al-Muṣṭaliq|Banū a
 
 ## With the Prophet
 
-He accompanied the Prophet ﷺ to Qubāʾ on a Monday, when the Prophet ﷺ stopped among Banū Sālim at the door of [[ʿUtbān b. Mālik|ʿUtbān]] ﵁.[^musl343] He asked the Prophet ﷺ which of the two mosques was the one founded on piety; the Prophet ﷺ took a handful of pebbles, struck the ground with it and said that it was this mosque of theirs, in [[al-Madīnah al-Munawwarah|Madīnah]].[^musl1398][^s12.351] The Prophet ﷺ also came to visit him in an illness, and they set before him the foreleg of a sheep.[^i3.66]
+He accompanied the Prophet ﷺ to [[Qubāʾ]] on a Monday, when the Prophet ﷺ stopped among Banū Sālim at the door of [[ʿUtbān b. Mālik|ʿUtbān]] ﵁.[^musl343] He asked the Prophet ﷺ which of the two mosques was the one founded on piety; the Prophet ﷺ took a handful of pebbles, struck the ground with it and said that it was this mosque of theirs, in [[al-Madīnah al-Munawwarah|Madīnah]].[^musl1398][^s12.351] The Prophet ﷺ also came to visit him in an illness, and they set before him the foreleg of a sheep.[^i3.66]
 
 He once dreamed that he was reciting Sūrat Ṣād and that at the place of prostration everything prostrated, the inkwell, the tablet and the pen. When he told the Prophet ﷺ in the morning, he ordered prostration at that verse.[^s10.233] He was among those who dug the grave of [[Saʿd b. Muʿādh]] ﵁, and said that the scent of musk rose to them as they dug.[^s12.66]
 

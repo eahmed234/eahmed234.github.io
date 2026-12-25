@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 30–53)"
 
 ## During the battle
 
-On the day of Badr, after straightening the ranks of his Companions, the Messenger of Allāh ﷺ returned to the shelter. He then woke and said: "Rejoice, Abū Bakr, Allāh's help has come to you; this is Jibrīl holding the rein of his horse and leading it, with the dust on its front teeth."[^s4.35] In the shelter, with Abū Bakr alone, he implored his Lord for the victory promised him, saying: "O Allāh, if this band perishes today, You will not be worshipped on earth." Abū Bakr said: "Messenger of Allāh, enough of your imploring your Lord; Allāh will fulfil what He promised you."[^s4.36]
+On the day of Badr, after straightening the ranks of his Companions, the Messenger of Allāh ﷺ returned to the shelter. He then woke and said: "Rejoice, Abū Bakr, Allāh's help has come to you; this is [[Jibrīl]] holding the rein of his horse and leading it, with the dust on its front teeth."[^s4.35] In the shelter, with Abū Bakr alone, he implored his Lord for the victory promised him, saying: "O Allāh, if this band perishes today, You will not be worshipped on earth." Abū Bakr said: "Messenger of Allāh, enough of your imploring your Lord; Allāh will fulfil what He promised you."[^s4.36]
 
 On the day of Badr the Prophet ﷺ, in a tent (*qubbah*), said: "O Allāh, I implore You for Your covenant and Your promise; O Allāh, if You will, You will not be worshipped after this day." Abū Bakr took his hand and said: "Enough, O Messenger of Allāh, for you have pressed your Lord." He came out in armour, saying: "The host will be routed and will turn their backs. Rather, the Hour is their appointed time, and the Hour is more grievous and more bitter" (Qurʾān 54:45–46).[^bukh2915]
 

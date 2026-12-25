@@ -49,7 +49,7 @@ Returning from [[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]], Ibn Rawāḥah l
 
 At [[Bayʿat al-ʿAqabah al-Thāniyah|the pledge of al-ʿAqabah]] he was *naqīb* of Banū al-Ḥārith b. al-Khazraj.[^s3.204] In the [[al-Muʾākhāh|brotherhood]] the Prophet ﷺ paired him with [[al-Miqdād b. ʿAmr]] ﵁.[^i4.73][^s3.366]
 
-As the mosque of Qubāʾ was being built he would recite "Prosperous is he who tends the mosques", and the Prophet ﷺ repeated the rhyme words after him.[^s3.268] While [[Bināʾ al-Masjid al-Nabawī|the Prophet's mosque]] was being built, the Prophet ﷺ carried bricks and recited "O Allāh, the reward is the reward of the Hereafter, so have mercy on the Anṣār and the Muhājirah", a verse also said to be Ibn Rawāḥah's.[^s3.336]
+As the mosque of [[Qubāʾ]] was being built he would recite "Prosperous is he who tends the mosques", and the Prophet ﷺ repeated the rhyme words after him.[^s3.268] While [[Bināʾ al-Masjid al-Nabawī|the Prophet's mosque]] was being built, the Prophet ﷺ carried bricks and recited "O Allāh, the reward is the reward of the Hereafter, so have mercy on the Anṣār and the Muhājirah", a verse also said to be Ibn Rawāḥah's.[^s3.336]
 
 Before Badr the Prophet ﷺ passed a gathering where [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]], not yet a Muslim, told him not to trouble them there with what he recited. Ibn Rawāḥah answered: "Yes, Messenger of Allāh, bring it to us in our gatherings, for we love that."[^bukh4566][^musl1798]
 

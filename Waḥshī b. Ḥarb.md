@@ -32,7 +32,7 @@ Waḥshī b. Ḥarb al-Ḥabashī (the Abyssinian) was the man who killed [[Ḥa
 
 ## Name and status
 
-He was a mawlā of Banū Nawfal. It is said that his master was Ṭuʿaymah b. ʿAdī, and it is also said that it was Ṭuʿaymah's brother Muṭʿim. His kunyah was Abū Salamah, and it is said Abū Ḥarb.[^i6.470] Before Uḥud he was the slave of Jubayr b. Muṭʿim, and he threw the javelin in the manner of the Abyssinians. Both he and Jubayr later became Muslim. He was also known by the kunyah Abū Dasmah.[^s4.183]
+He was a mawlā of Banū Nawfal. It is said that his master was Ṭuʿaymah b. ʿAdī, and it is also said that it was Ṭuʿaymah's brother Muṭʿim. His kunyah was Abū Salamah, and it is said Abū Ḥarb.[^i6.470] Before Uḥud he was the slave of [[Jubayr b. Muṭʿim]], and he threw the javelin in the manner of the Abyssinians. Both he and Jubayr later became Muslim. He was also known by the kunyah Abū Dasmah.[^s4.183]
 
 ## The day of Uḥud
 

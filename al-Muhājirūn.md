@@ -38,7 +38,7 @@ The Prophet ﷺ taught that deeds are only by their intentions: a man whose emig
 
 Some of them emigrated twice to [[Abyssinia|al-Ḥabashah]]. When [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ remarked, of the first emigration there and the later one, that the Prophet ﷺ was not with them, he answered that they were emigrants to Allāh and to him, and had both emigrations.[^s2.389] Those who came from there by ship joined him when he had conquered [[Ghazwat Khaybar|Khaybar]].[^musl2502] They were likewise told that they had two emigrations, while ʿUmar and his companions had one.[^musl2503]
 
-The first to reach the people of al-Madīnah were [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]], followed by [[ʿAmmār b. Yāsir]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵃.[^bukh3924] The first emigrants to arrive at al-ʿUṣbah, a place at Qubāʾ, before the Prophet ﷺ came, were led in prayer by [[Sālim Mawlā Abī Ḥudhayfah|Sālim]], the freedman of Abū Ḥudhayfah, who had the most Qurʾān among them.[^bukh692] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ were among those he led in the mosque of Qubāʾ.[^bukh7175] See [[al-Hijrah ilā al-Madīnah]].
+The first to reach the people of al-Madīnah were [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]], followed by [[ʿAmmār b. Yāsir]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵃.[^bukh3924] The first emigrants to arrive at al-ʿUṣbah, a place at [[Qubāʾ]], before the Prophet ﷺ came, were led in prayer by [[Sālim Mawlā Abī Ḥudhayfah|Sālim]], the freedman of Abū Ḥudhayfah, who had the most Qurʾān among them.[^bukh692] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ were among those he led in the mosque of Qubāʾ.[^bukh7175] See [[al-Hijrah ilā al-Madīnah]].
 
 ## Settling in al-Madīnah
 

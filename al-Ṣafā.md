@@ -33,7 +33,7 @@ The gate of [[al-Masjid al-Ḥarām]] nearest to al-Ṣafā was that of [[Banū 
 ## Hājar and Ibrāhīm
 Ibrāhīm ﵊ left Hājar and her infant son Ismāʿīl by the House with a bag of dates and a skin of water, in a Makkah that had neither people nor water. When the water ran out and the child thirsted,[^s1.149] she found that al-Ṣafā was the nearest mountain to her and stood on it, the valley then being deep. She came down, crossed the valley to al-Marwah and stood there looking for anyone, and did this seven times. The Prophet ﷺ said: "For that reason people run between the two." That was the first going between al-Ṣafā and al-Marwah. The angel then dug at the site of [[Zamzam]] until the water appeared.[^s1.150]
 
-When Ibrāhīm had proclaimed the pilgrimage, Jibrīl ﵊ took him and showed him al-Ṣafā and al-Marwah.[^s1.158]
+When Ibrāhīm had proclaimed the pilgrimage, [[Jibrīl]] ﵊ took him and showed him al-Ṣafā and al-Marwah.[^s1.158]
 
 ## Before Islam
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ related that before they accepted Islam the [[al-Anṣār|Anṣār]] used to enter *iḥrām* (the pilgrim state) for the idol Manāt, and those who did so held it wrong to go between al-Ṣafā and al-Marwah. When they asked the Messenger of Allāh ﷺ about it after their Islam, the verse was sent down: "Al-Ṣafā and al-Marwah are among the rites of Allāh" (al-Baqarah 2:158). Abū Bakr b. ʿAbd al-Raḥmān said he had heard that the verse came down about two groups: those who had held it wrong to go round the two hills before Islam, and those who had done so then but held it wrong in Islam, because Allāh had commanded the circling of the House and had not mentioned al-Ṣafā.[^bukh1643]

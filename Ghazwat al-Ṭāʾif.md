@@ -50,7 +50,7 @@ No one came out to fight.[^s5.384] ʿAmr b. Umayyah al-Thaqafī, who accepted Is
 
 The Prophet ﷺ then ordered Thaqīf's vines and date palms cut down and burned.[^s5.385] Thaqīf called out to him either to take their property if he overcame them or to leave it for Allāh and for kinship, and he replied, "I leave it for Allāh and for kinship."[^s5.385]
 
-ʿUyaynah b. Ḥiṣn asked leave to go to the defenders and speak to them, hoping that Allāh might guide them. Inside the fortress he urged them to hold out. On his return he said that he had called them to Islam; the Prophet ﷺ told him what he had really said, and he admitted it and repented.[^s5.386]
+[[ʿUyaynah b. Ḥiṣn]] asked leave to go to the defenders and speak to them, hoping that Allāh might guide them. Inside the fortress he urged them to hold out. On his return he said that he had called them to Islam; the Prophet ﷺ told him what he had really said, and he admitted it and repented.[^s5.386]
 
 During the siege Umm Salamah had with her an effeminate man (*mukhannath*), whom the Prophet ﷺ heard telling ʿAbdullāh b. Umayyah to seek out the daughter of Ghaylān if Allāh opened al-Ṭāʾif to them. He said that such men were not to come in to the women.[^bukh4324]
 
@@ -88,7 +88,7 @@ From al-Jiʿrānah the Prophet ﷺ made an *ʿumrah* by night. He left ʿAttāb 
 
 **The length of the siege.** In one report [[Ibn Isḥāq]] gives thirty nights or near it; in another, twenty-some nights, with "twenty days" and "ten-some nights" also reported, the last of which Ibn Ḥazm holds to be correct without doubt.[^s5.388] A report of Anas in Muslim and in Aḥmad gives forty nights, which [[Ibn Kathīr]] found strange.[^s5.388] Makḥūl reported that the catapult was trained on the town for forty days.[^s5.385a]
 
-**The catapult.** It is also said that it was brought, with two testudos, by Yazīd b. Zamʿah, or by al-Ṭufayl b. ʿAmr, or by Khālid b. Saʿīd, who came with them from Jurash.[^s5.385a]
+**The catapult.** It is also said that it was brought, with two testudos, by Yazīd b. Zamʿah, or by al-Ṭufayl b. ʿAmr, or by [[Khālid b. Saʿīd]], who came with them from Jurash.[^s5.385a]
 
 **The slaves.** Those who came down are numbered at ten-odd[^s5.384] and at twenty-three.[^bukh4326]
 

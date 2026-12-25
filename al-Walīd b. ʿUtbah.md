@@ -29,7 +29,7 @@ Al-Walīd b. ʿUtbah b. Rabīʿah b. ʿAbd Shams[^i8.277] was a man of [[Quraysh
 
 ## Family
 
-His father was ʿUtbah b. Rabīʿah and his father's brother was Shaybah b. Rabīʿah.[^s4.35] Abū Ḥudhayfah b. ʿUtbah, who was present at Badr, was his brother,[^bukh5088] and Fāṭimah bint ʿUtbah was his sister.[^i8.278]
+His father was ʿUtbah b. Rabīʿah and his father's brother was Shaybah b. Rabīʿah.[^s4.35] [[Abū Ḥudhayfah b. ʿUtbah]], who was present at Badr, was his brother,[^bukh5088] and Fāṭimah bint ʿUtbah was his sister.[^i8.278]
 
 Abū Ḥudhayfah adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] and married him to al-Walīd's daughter Hind.[^bukh5088] Another account names the daughter whom Abū Ḥudhayfah married to Sālim as Fāṭimah bint al-Walīd, one of the excellent emigrant women.[^i8.278]
 

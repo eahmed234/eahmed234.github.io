@@ -48,7 +48,7 @@ When the polytheists attacked [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ for calli
 
 [[ʿAbdullāh b. Masʿūd]] ﵁ related that after camel offal had been thrown on the Prophet's ﷺ back as he prayed at the Kaʿbah, the Prophet ﷺ invoked Allāh against a number of Quraysh by name, ʿUtbah among them. Ibn Masʿūd swore that he later saw them lying slain.[^bukh240][^bukh3960][^musl1794]
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and Mujāhid said that ʿUtbah was one of the leading men of Quraysh whom the Prophet ﷺ was addressing when [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ came to him, the occasion of the opening of Sūrat ʿAbasa. Others name a single man instead: al-Walīd b. al-Mughīrah according to [[Ibn Isḥāq]], [[Umayyah b. Khalaf]] according to Anas and Abū Mālik.[^s2.423]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and Mujāhid said that ʿUtbah was one of the leading men of Quraysh whom the Prophet ﷺ was addressing when [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ came to him, the occasion of the opening of Sūrat ʿAbasa. Others name a single man instead: [[al-Walīd b. al-Mughīrah]] according to [[Ibn Isḥāq]], [[Umayyah b. Khalaf]] according to Anas and Abū Mālik.[^s2.423]
 
 ʿUtbah and his brother Shaybah were also among the nobles who went to [[Abū Ṭālib]] in his last illness to ask him to settle matters between them and his nephew,[^s2.428] and among those who gathered in Dār al-Nadwah to decide what to do about the Prophet ﷺ.[^s3.231]
 
@@ -62,7 +62,7 @@ After [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ had accepted Islam and 
 
 ### The garden at al-Ṭāʾif
 
-When the Prophet ﷺ was driven out of [[al-Ṭāʾif]] with his feet bleeding, he took shade in a garden where ʿUtbah and Shaybah were; he disliked their being there, knowing their enmity to Allāh and His Messenger.[^s2.438][^s2.439] Seeing his state, the two were moved by kinship and sent him grapes with their servant ʿAddās, a Christian from Nineveh. ʿAddās kissed the Prophet's ﷺ head, hands and feet, and his masters warned him not to let the man turn him from his religion. Later, when the two were about to set out for Badr and ordered him to go with them, he asked whether it was the man he had seen in their garden that they meant to fight, and swore that the mountains would not stand before him. They answered that the man had bewitched him with his tongue.[^s2.439] ʿAddās was also the servant whom [[Khadījah bint Khuwaylid|Khadījah]] ﵂ went to ask about Jibrīl.[^s2.235][^s2.236]
+When the Prophet ﷺ was driven out of [[al-Ṭāʾif]] with his feet bleeding, he took shade in a garden where ʿUtbah and Shaybah were; he disliked their being there, knowing their enmity to Allāh and His Messenger.[^s2.438][^s2.439] Seeing his state, the two were moved by kinship and sent him grapes with their servant ʿAddās, a Christian from Nineveh. ʿAddās kissed the Prophet's ﷺ head, hands and feet, and his masters warned him not to let the man turn him from his religion. Later, when the two were about to set out for Badr and ordered him to go with them, he asked whether it was the man he had seen in their garden that they meant to fight, and swore that the mountains would not stand before him. They answered that the man had bewitched him with his tongue.[^s2.439] ʿAddās was also the servant whom [[Khadījah bint Khuwaylid|Khadījah]] ﵂ went to ask about [[Jibrīl]].[^s2.235][^s2.236]
 
 ## Badr
 

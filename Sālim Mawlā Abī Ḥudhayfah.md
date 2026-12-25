@@ -24,7 +24,7 @@ primary_source: "al-Iṣābah 3:11–13 (no. 3059); Ṣaḥīḥ al-Bukhārī, n
 # Sālim Mawlā Abī Ḥudhayfah (سالم مولى أبي حذيفة)
 *The mawlā of Abū Ḥudhayfah, among the first forerunners to Islam*
 
-Sālim ﵁, the *mawlā* (freedman and client) of Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah b. ʿAbd Shams, was one of the first forerunners to Islam.[^i3.11] He is one of the four from whom the Prophet ﷺ told people to take the Qurʾān.[^bukh3758][^musl2464] He led the first [[al-Muhājirūn|Muhājirūn]] in prayer at Qubāʾ,[^bukh692] was present at [[Ghazwat Badr al-Kubrā|Badr]],[^musl1453] and was killed at al-Yamāmah.[^s11.333]
+Sālim ﵁, the *mawlā* (freedman and client) of Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah b. ʿAbd Shams, was one of the first forerunners to Islam.[^i3.11] He is one of the four from whom the Prophet ﷺ told people to take the Qurʾān.[^bukh3758][^musl2464] He led the first [[al-Muhājirūn|Muhājirūn]] in prayer at [[Qubāʾ]],[^bukh692] was present at [[Ghazwat Badr al-Kubrā|Badr]],[^musl1453] and was killed at al-Yamāmah.[^s11.333]
 
 ## Lineage and clientage
 He is named as Sālim b. Maʿqil.[^i3.11] He was the *mawlā* of a woman of the [[al-Anṣār|Anṣār]].[^bukh5088] She freed him as a *sāʾibah*, without keeping any claim of patronage over him, and he took Abū Ḥudhayfah as his patron.[^i3.11] Her name is given as Laylā, as Thubaytah bint Yaʿār, as Fāṭimah bint Yaʿār and as Salmā; Laylā or Thubaytah is also described as the wife of Abū Ḥudhayfah.[^i3.11] Ibn Mandah named him Sālim b. ʿUbayd b. Rabīʿah; Abū Nuʿaym refuted this, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that it arose from an omission and a miscopying.[^i3.11]

@@ -44,7 +44,7 @@ His other works include *al-Taʿrīf wa-l-Iʿlām* (also titled *al-Iʿlām*), o
 
 ## Views on the Sīrah
 
-Al-Suhaylī held it sound that [[Khadījah bint Khuwaylid]] ﵂ was given in marriage to the Prophet ﷺ by her paternal uncle, on the strength of what al-Ṭabarī narrated from Jubayr b. Muṭʿim, [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵃; this is also what most scholars of the *Sīrah* mentioned.[^s2.165] He stated that the Prophet ﷺ did not fight in the [[Ḥarb al-Fijār|War of al-Fijār]], whereas [[Ibn Saʿd]] reports that he did.[^s2.153]
+Al-Suhaylī held it sound that [[Khadījah bint Khuwaylid]] ﵂ was given in marriage to the Prophet ﷺ by her paternal uncle, on the strength of what al-Ṭabarī narrated from [[Jubayr b. Muṭʿim]], [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵃; this is also what most scholars of the *Sīrah* mentioned.[^s2.165] He stated that the Prophet ﷺ did not fight in the [[Ḥarb al-Fijār|War of al-Fijār]], whereas [[Ibn Saʿd]] reports that he did.[^s2.153]
 
 As evidence that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ was the first to accept Islam, he pointed to the verses in which [[Ḥassān b. Thābit|Ḥassān]] ﵁ praised him as the first to affirm the messengers, which the Prophet ﷺ heard without objecting.[^s2.303] He said that the sounder view among scholars of the *Sīrah* such as [[Mūsā b. ʿUqbah|Ibn ʿUqbah]] and [[al-Wāqidī]] is that [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ was not among the emigrants to [[Abyssinia|al-Ḥabashah]].[^s2.404] He argued that the [[al-Isrāʾ wal-Miʿrāj|Night Journey]] was a journey in person and a vision of the eye, since the Qurʾān calls it a trial for people (17:60) and a dream would have been none, whereas many who had believed apostatised over it.[^s3.69]
 

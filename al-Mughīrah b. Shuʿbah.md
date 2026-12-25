@@ -35,7 +35,7 @@ Al-Mughīrah b. Shuʿbah al-Thaqafī ﵁ was a Companion of the Prophet ﷺ, cou
 
 ## Name and description
 
-He was al-Mughīrah b. Shuʿbah b. Abī ʿĀmir b. Masʿūd b. Muʿattib b. Mālik b. Kaʿb b. ʿAmr b. Saʿd b. ʿAwf b. Qays al-Thaqafī. His *kunyah* is given as Abū ʿĪsā or Abū Muḥammad, and also as Abū ʿAbdillāh.[^i6.156] ʿUrwah b. Masʿūd al-Thaqafī was his father's paternal uncle.[^b11.220]
+He was al-Mughīrah b. Shuʿbah b. Abī ʿĀmir b. Masʿūd b. Muʿattib b. Mālik b. Kaʿb b. ʿAmr b. Saʿd b. ʿAwf b. Qays al-Thaqafī. His *kunyah* is given as Abū ʿĪsā or Abū Muḥammad, and also as Abū ʿAbdillāh.[^i6.156] [[ʿUrwah b. Masʿūd al-Thaqafī]] was his father's paternal uncle.[^b11.220]
 
 He was a tall, large man with reddish hair, a large head, thick forearms and broad shoulders.[^i6.156][^i6.158] He was called *Mughīrat al-Raʾy*, al-Mughīrah of sound judgement.[^i6.156] It was said of him that he never fell into a matter without finding a way out of it.[^i6.157] Qabīṣah b. Jābir, who had kept his company, said that if a city had eight gates, none of which could be passed except by guile, al-Mughīrah would get out through all of them.[^i6.156][^i6.157] Al-Zuhrī named him among the five shrewd men of the Arabs at the time of the *fitnah*, with [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]], [[ʿAmr b. al-ʿĀṣ]], [[Qays b. Saʿd b. ʿUbādah|Qays b. Saʿd]] and ʿAbdullāh b. Budayl.[^b11.358]
 

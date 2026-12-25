@@ -49,7 +49,7 @@ Her kunyah was Umm ʿAbdillāh.[^i8.232] She told the Prophet ﷺ that all her f
 
 ## Marriage
 
-The Prophet ﷺ told her that she had been shown to him twice in a dream, in a piece of silk, with the words "This is your wife"; he uncovered her, saw that it was ʿĀʾishah, and said, "If this is from Allāh, He will bring it to pass."[^bukh3895] In another report he saw her for three nights, the angel bringing her to him.[^musl2438] According to a report graded *ḥasan*, Jibrīl brought her to him in a piece of green silk and said, "This is your wife in this world and the next."[^s11.165]
+The Prophet ﷺ told her that she had been shown to him twice in a dream, in a piece of silk, with the words "This is your wife"; he uncovered her, saw that it was ʿĀʾishah, and said, "If this is from Allāh, He will bring it to pass."[^bukh3895] In another report he saw her for three nights, the angel bringing her to him.[^musl2438] According to a report graded *ḥasan*, [[Jibrīl]] brought her to him in a piece of green silk and said, "This is your wife in this world and the next."[^s11.165]
 
 After [[Khadījah bint Khuwaylid|Khadījah]] ﵂ died, Khawlah bint Ḥakīm, the wife of [[ʿUthmān b. Maẓʿūn]], asked the Prophet ﷺ in [[Makkah al-Mukarramah|Makkah]] whether he would not marry. She offered him a virgin, "the daughter of the dearest of Allāh's creation to you", or a woman previously married, [[Sawdah bint Zamʿah]] ﵂, and he sent her to mention him to both.[^i8.232] Umm Rūmān welcomed the proposal and told her to wait for Abū Bakr. He asked whether ʿĀʾishah was suitable for the Prophet ﷺ, being his brother's daughter, and the Prophet ﷺ sent back word: "You are my brother and I am your brother in Islam, and your daughter is fit for me."[^s11.166]
 

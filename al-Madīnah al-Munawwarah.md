@@ -62,7 +62,7 @@ Angels stand at its entrances, and neither plague nor the Dajjāl enters it.[^bu
 
 The Prophet ﷺ compared it to the smith's bellows, which drives out the dross while what is good shines. He said this when a Bedouin who had caught fever there asked to be released from his pledge and, refused three times, left.[^musl1383] The Hour will not come until the city expels its evil ones.[^musl1381] He foretold that Yemen, al-Shām and Iraq would be conquered and that people would move away with their families, though Madīnah would be better for them, had they known.[^bukh1875] He promised to intercede or bear witness on the Day of Resurrection for whoever endured its hardship,[^musl1377] and, in another report, to intercede for whoever dies there.[^s3.306] Whoever plots against its people will melt as salt melts in water.[^bukh1877][^musl1387]
 
-The Prophet ﷺ said that between his house and his minbar is a garden of the gardens of Paradise.[^bukh1888] Coming to the mosque of Qubāʾ and praying in it equals an *ʿumrah*.[^s3.321] On the night before the Prophet's ﷺ final illness began he was commanded to seek forgiveness for those buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s12.233]
+The Prophet ﷺ said that between his house and his minbar is a garden of the gardens of Paradise.[^bukh1888] Coming to the mosque of [[Qubāʾ]] and praying in it equals an *ʿumrah*.[^s3.321] On the night before the Prophet's ﷺ final illness began he was commanded to seek forgiveness for those buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s12.233]
 
 ## The sanctuary
 

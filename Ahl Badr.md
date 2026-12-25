@@ -28,7 +28,7 @@ notable_members:
 
 *Those who were present with the Prophet ﷺ at Badr*
 
-Ahl Badr, the people of Badr, were the Companions who were present with the Prophet ﷺ at [[Ghazwat Badr al-Kubrā|the battle of Badr]], of the [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]].[^bukh3956] The battle was fought on the seventeenth of Ramaḍān[^s4.79] in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i4.156] When Jibrīl asked the Prophet ﷺ how they counted the people of Badr among them, he answered, "Among the best of the Muslims," and Jibrīl said that it was so too with the angels who had been present.[^bukh3992]
+Ahl Badr, the people of Badr, were the Companions who were present with the Prophet ﷺ at [[Ghazwat Badr al-Kubrā|the battle of Badr]], of the [[al-Muhājirūn|Muhājirūn]] and the [[al-Anṣār|Anṣār]].[^bukh3956] The battle was fought on the seventeenth of Ramaḍān[^s4.79] in the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]].[^i4.156] When [[Jibrīl]] asked the Prophet ﷺ how they counted the people of Badr among them, he answered, "Among the best of the Muslims," and Jibrīl said that it was so too with the angels who had been present.[^bukh3992]
 
 ## Number and composition
 

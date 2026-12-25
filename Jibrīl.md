@@ -31,7 +31,7 @@ In one report he, Mīkāʾīl and Isrāfīl are the nearest of creation, and are
 
 The Qurʾān, according to Ibn ʿAbbās, was handed to Jibrīl, who placed it in Bayt al-ʿIzzah in the lowest heaven on the Night of Qadr all at once; Allāh then sent it down to His Messenger in instalments over twenty years. Other views are held on how it came down.[^s2.252] In one report Jibrīl is the first of the dwellers of heaven to raise his head when Allāh speaks the revelation; he hears it and carries it to where he is commanded.[^s2.255] It is reported that Jibrīl used to come down with the Sunnah as he came down with the Qurʾān.[^s2.256]
 
-[[al-Ḥārith b. Hishām]] ﵁ asked how the revelation came to the Prophet ﷺ. He said that sometimes it came like the ringing of a bell, which was the hardest on him, and sometimes the angel took the form of a man and spoke to him.[^bukh2] According to a report that reached Abū Salamah al-Mājishūn, the Prophet ﷺ said that Jibrīl brought the revelation and cast it to him as one man casts to another.[^s2.263]
+[[al-Ḥārith b. Hishām|Al-Ḥārith b. Hishām]] ﵁ asked how the revelation came to the Prophet ﷺ. He said that sometimes it came like the ringing of a bell, which was the hardest on him, and sometimes the angel took the form of a man and spoke to him.[^bukh2] According to a report that reached Abū Salamah al-Mājishūn, the Prophet ﷺ said that Jibrīl brought the revelation and cast it to him as one man casts to another.[^s2.263]
 
 ## His appearance
 

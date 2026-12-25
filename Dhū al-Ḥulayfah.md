@@ -39,7 +39,7 @@ A mosque stood there, and the Prophet ﷺ used to alight under an acacia (*samur
 
 The Prophet ﷺ fixed Dhū al-Ḥulayfah for the people of Madīnah, [[al-Juḥfah]] for the people of al-Shām, Qarn al-Manāzil for the people of Najd and Yalamlam for the people of Yemen. Each serves its own people and others who come by it intending ḥajj or ʿumrah.[^bukh1524]
 
-At Wādī al-ʿAqīq the Prophet ﷺ said that one had come to him from his Lord, in one wording Jibrīl ﵊, and told him: "Pray in this blessed valley," and "An ʿumrah in a ḥajj."[^s8.451] He was also shown a vision at his halting-place in Dhū al-Ḥulayfah, in which he was told: "You are in a blessed *baṭḥāʾ*" (gravel bed).[^bukh7345]
+At Wādī al-ʿAqīq the Prophet ﷺ said that one had come to him from his Lord, in one wording [[Jibrīl]] ﵊, and told him: "Pray in this blessed valley," and "An ʿumrah in a ḥajj."[^s8.451] He was also shown a vision at his halting-place in Dhū al-Ḥulayfah, in which he was told: "You are in a blessed *baṭḥāʾ*" (gravel bed).[^bukh7345]
 
 He took no pledge there. [[Jābir b. ʿAbdillāh|Jābir]] ﵁, asked about this, said that the Prophet ﷺ had prayed at Dhū al-Ḥulayfah but had taken no pledge by any tree except the one at [[al-Ḥudaybiyah]].[^musl1856]
 

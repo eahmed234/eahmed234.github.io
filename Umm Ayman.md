@@ -58,7 +58,7 @@ Umm Ayman used to show kindness to the Prophet ﷺ and visit him, and he said: "
 
 ## Islam and emigration
 
-She accepted Islam early.[^s11.412] [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ said that he saw the Messenger of Allāh ﷺ when there were with him only five slaves, two women and [[Abū Bakr al-Ṣiddīq|Abū Bakr]]. The two women have been identified as [[Khadījah bint Khuwaylid|Khadījah]] and either Umm Ayman or [[Sumayyah bint Khayyāṭ|Sumayyah]] ﵂; the view that the second was Umm al-Faḍl has been judged not evident.[^s2.306]
+She accepted Islam early.[^s11.412] [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ said that he saw the Messenger of Allāh ﷺ when there were with him only five slaves, two women and [[Abū Bakr al-Ṣiddīq|Abū Bakr]]. The two women have been identified as [[Khadījah bint Khuwaylid|Khadījah]] and either Umm Ayman or [[Sumayyah bint Khayyāṭ|Sumayyah]] ﵂; the view that the second was [[Umm al-Faḍl]] has been judged not evident.[^s2.306]
 
 She emigrated to Madīnah. In one report she set out from Makkah on foot with no provisions and was fasting when evening overtook her at al-Munṣaraf, short of [[al-Rawḥāʾ]]. Overcome by thirst, she found a vessel of water let down to her from the sky on a white rope, and drank her fill. She used to say that she never felt thirst afterwards, even when she fasted on hot days and walked in the sun to bring it on.[^i8.359][^s10.245] According to another account, Zayd brought her to Madīnah with her son Usāmah.[^s3.276]
 
@@ -80,7 +80,7 @@ During the Prophet's ﷺ final illness she asked him to let Usāmah stay in [[Sa
 
 After the Prophet's ﷺ death, Abū Bakr ﵁ said to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁: "Come with us to Umm Ayman, to visit her as the Messenger of Allāh ﷺ used to visit her." When they reached her she wept, and they asked her why, since what is with Allāh is better for His Messenger ﷺ. She answered: "I do not weep because I do not know that what is with Allāh is better for His Messenger ﷺ; I weep because the revelation from heaven has ceased." She moved them to tears, and they wept with her.[^musl2454]
 
-In a report whose narrators are trustworthy apart from [[al-Wāqidī]], when Abū Bakr asked Fāṭimah whether she knew that her father had given her Fadak, she answered that Umm Ayman had come and told her so.[^s12.370]
+In a report whose narrators are trustworthy apart from [[al-Wāqidī]], when Abū Bakr asked Fāṭimah whether she knew that her father had given her [[Fadak]], she answered that Umm Ayman had come and told her so.[^s12.370]
 
 When ʿUmar was killed she wept and said: "Today Islam has been weakened."[^i8.361]
 

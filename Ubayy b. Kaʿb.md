@@ -44,7 +44,7 @@ He was of medium height and white-bearded, and did not dye his grey hair.[^i1.18
 ## With the Prophet ﷺ
 When the Prophet ﷺ established [[al-Muʾākhāh|brotherhood]] among his Companions, he paired Ubayy with [[Saʿīd b. Zayd]] ﵁; in another account Ubayy's brother was [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁.[^s3.365]
 
-Before [[Ghazwat Uḥud|Uḥud]], a letter from [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ warning of the army of [[Quraysh]] reached the Prophet ﷺ at Qubāʾ. Ubayy read it to him, and the Prophet ﷺ asked him to keep it secret.[^s4.182] After the battle, a man of the [[al-Anṣār|Anṣār]] searched among the slain for [[Saʿd b. al-Rabīʿ]] ﵁. According to Abū ʿUmar this was Ubayy; according to [[al-Wāqidī]] it was [[Muḥammad b. Maslamah]] ﵁.[^s4.221]
+Before [[Ghazwat Uḥud|Uḥud]], a letter from [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ warning of the army of [[Quraysh]] reached the Prophet ﷺ at [[Qubāʾ]]. Ubayy read it to him, and the Prophet ﷺ asked him to keep it secret.[^s4.182] After the battle, a man of the [[al-Anṣār|Anṣār]] searched among the slain for [[Saʿd b. al-Rabīʿ]] ﵁. According to Abū ʿUmar this was Ubayy; according to [[al-Wāqidī]] it was [[Muḥammad b. Maslamah]] ﵁.[^s4.221]
 
 At [[Ghazwat al-Khandaq|al-Khandaq]] he read to the Prophet ﷺ a letter from [[Abū Sufyān b. Ḥarb|Abū Sufyān]].[^s4.390][^s4.391] On the day of al-Aḥzāb he was shot in the medial vein of the arm, and the Messenger of Allāh ﷺ cauterised him. In another report the Prophet ﷺ sent a physician to Ubayy, who cut a vein and then cauterised it.[^musl2207]
 

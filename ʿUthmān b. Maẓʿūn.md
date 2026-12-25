@@ -48,7 +48,7 @@ He accepted Islam after thirteen men.[^i4.381] In one account [[Abū Bakr al-Ṣ
 
 ## Al-Ḥabashah and Makkah
 
-He took part in the first [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]],[^i4.381][^s2.363] which was in Rajab of the fifth year of the mission.[^s2.363] [[Ibn Hishām]] reports that ʿUthmān was in charge of the party; al-Zuhrī denied this and said that they had no commander.[^s2.364] When news reached the emigrants that [[Quraysh]] had accepted Islam, they returned, and ʿUthmān entered under the protection of al-Walīd b. al-Mughīrah.[^i4.381]
+He took part in the first [[al-Hijrah ilā al-Ḥabashah|emigration to al-Ḥabashah]],[^i4.381][^s2.363] which was in Rajab of the fifth year of the mission.[^s2.363] [[Ibn Hishām]] reports that ʿUthmān was in charge of the party; al-Zuhrī denied this and said that they had no commander.[^s2.364] When news reached the emigrants that [[Quraysh]] had accepted Islam, they returned, and ʿUthmān entered under the protection of [[al-Walīd b. al-Mughīrah]].[^i4.381]
 
 The returning Muslims met severe harm from their clans. ʿUthmān saw what the companions of the Messenger of Allāh ﷺ were suffering while he came and went in safety, and judged it a great deficiency in himself to be secure under the protection of a polytheist. He told al-Walīd that his pledge had been fulfilled and that he was returning his protection; he was content with the protection of Allāh and did not wish to seek any other. At al-Walīd's request they went to the mosque, so that the protection would be returned as publicly as it had been given.[^s2.367]
 

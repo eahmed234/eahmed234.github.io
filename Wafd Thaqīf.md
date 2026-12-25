@@ -53,7 +53,7 @@ They also asked him to leave al-Lāt standing for three years,[^s6.296] and came
 
 In another account, ʿAbd Yālīl b. ʿAmr and ʿAmr b. Umayyah of the Banū ʿIlāj asked what was to be done with al-Rabbah after they had accepted Islam. Told to demolish it, they said that if it knew of such an attempt it would kill their families. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ told ʿAbd Yālīl that it was only a stone, which did not know who worshipped it and who did not, and ʿAbd Yālīl replied: "We did not come to you, ʿUmar."[^s6.226]
 
-The Prophet ﷺ wrote them a document, which Khālid b. Saʿīd wrote out at his command.[^s6.296][^s6.298] It declared the thorn trees and game of Wajj, a valley in al-Ṭāʾif,[^s6.302] inviolable: they were not to be cut or killed, and an offender was to be flogged and stripped of his clothes, while one who went beyond that was to be seized and brought to the Prophet ﷺ.[^s6.298]
+The Prophet ﷺ wrote them a document, which [[Khālid b. Saʿīd]] wrote out at his command.[^s6.296][^s6.298] It declared the thorn trees and game of Wajj, a valley in al-Ṭāʾif,[^s6.302] inviolable: they were not to be cut or killed, and an offender was to be flogged and stripped of his clothes, while one who went beyond that was to be seized and brought to the Prophet ﷺ.[^s6.298]
 
 ## ʿUthmān b. Abī al-ʿĀṣ
 

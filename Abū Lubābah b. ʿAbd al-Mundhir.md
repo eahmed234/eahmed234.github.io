@@ -45,7 +45,7 @@ Abū Lubābah b. ʿAbd al-Mundhir ﵁ was a Companion of the [[al-Anṣār|Anṣ
 
 His name is disputed. [[Mūsā b. ʿUqbah]], and ʿUrwah in the narration of Abū al-Aswad, gave it as Bashīr.[^i7.289] It is also said to be a form with an undotted letter that begins with a *yāʾ*.[^s4.124] [[Ibn Isḥāq]], Ibn Numayr and others gave it as Rifāʿah.[^i7.289][^i7.290] The author of *al-Kashshāf* and others gave it as Marwān,[^i7.290] a name that an editorial note rejects as an error.[^s5.8n]
 
-His lineage is given as Abū Lubābah b. ʿAbd al-Mundhir b. Zanbar b. Zayd b. Umayyah b. Zayd b. Mālik b. ʿAwf b. ʿAmr b. ʿAwf b. al-Aws. It is said that Rifāʿah and Maʿshar were two brothers of his.[^i7.290] He used to live at Qubāʾ and then moved to Madīnah.[^musl2233]
+His lineage is given as Abū Lubābah b. ʿAbd al-Mundhir b. Zanbar b. Zayd b. Umayyah b. Zayd b. Mālik b. ʿAwf b. ʿAmr b. ʿAwf b. al-Aws. It is said that Rifāʿah and Maʿshar were two brothers of his.[^i7.290] He used to live at [[Qubāʾ]] and then moved to Madīnah.[^musl2233]
 
 ## Badr and the early campaigns
 

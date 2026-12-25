@@ -53,7 +53,7 @@ It is agreed that the words of the Qurʾān "except one who is compelled while h
 
 Whether ʿAmmār emigrated to [[Abyssinia|al-Ḥabashah]] is disputed. He emigrated to Madīnah.[^i4.473] Al-Barāʾ ﵁ named him among the early arrivals: after [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] came ʿAmmār and Bilāl,[^bukh3924] and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ with twenty Companions, before the Prophet ﷺ himself.[^bukh3925] In a report of the pairing of Companions as brothers, ʿAmmār was paired with [[Ḥudhayfah b. al-Yamān]]; it is also said that he was paired with Thābit b. Qays b. al-Shammās, since Ḥudhayfah became a Muslim only at the time of [[Ghazwat Uḥud|Uḥud]].[^s3.365]
 
-When the Prophet ﷺ stopped at Qubāʾ, ʿAmmār said that he must have a place to shade himself and pray in. He gathered stones and built the mosque of Qubāʾ, and was the first to build a mosque, in the sense of one for the Muslims at large, or for the Prophet ﷺ in Madīnah, though other mosques had been built.[^s3.267] It is said that he was also the first to set up a place of prayer in his house.[^b10.650]
+When the Prophet ﷺ stopped at [[Qubāʾ]], ʿAmmār said that he must have a place to shade himself and pray in. He gathered stones and built the mosque of Qubāʾ, and was the first to build a mosque, in the sense of one for the Muslims at large, or for the Prophet ﷺ in Madīnah, though other mosques had been built.[^s3.267] It is said that he was also the first to set up a place of prayer in his house.[^b10.650]
 
 ## Building the Prophet's ﷺ mosque
 

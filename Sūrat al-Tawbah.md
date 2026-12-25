@@ -110,7 +110,7 @@ When [[Zayd b. Thābit]] ﵁ collected the Qurʾān under Abū Bakr, he found th
 
 ## Differences of report and opinion
 
-**The mosque founded on piety (9:108).** Asked which of the two mosques it was, the Prophet ﷺ struck the ground with a handful of pebbles and said, "It is this mosque of yours", meaning the mosque of Madīnah.[^musl1398] In another report it is the mosque of Qubāʾ. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] states that this is the view of the majority, and that in truth each of the two was founded on piety.[^s5.471]
+**The mosque founded on piety (9:108).** Asked which of the two mosques it was, the Prophet ﷺ struck the ground with a handful of pebbles and said, "It is this mosque of yours", meaning the mosque of Madīnah.[^musl1398] In another report it is the mosque of [[Qubāʾ]]. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] states that this is the view of the majority, and that in truth each of the two was founded on piety.[^s5.471]
 
 **Abū Lubābah and 9:102.** Besides the report of the ten men given above, another says that 9:102 came down about Abū Lubābah's repentance in the affair of [[Banū Qurayẓah]].[^s5.9] Al-Bayhaqī held that what is reported from Ibn ʿAbbās and Saʿīd b. al-Musayyab shows that Abū Lubābah tied himself for staying behind from Tabūk, against Ibn Isḥāq's claim that it was in the affair of Banū Qurayẓah.[^s5.479]
 

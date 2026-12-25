@@ -38,7 +38,7 @@ She was married first to Sallām b. Mishkam and after him to Kinānah b. Abī al
 
 ## Her father and uncle
 
-Ṣafiyyah related that none of the children of her father and of her uncle Abū Yāsir was dearer to them than she. When the Messenger of Allāh ﷺ arrived at Qubāʾ, they went to him before daylight and did not return until sunset, worn down. She greeted them gladly, as she used to, but neither of them looked at her. She heard Abū Yāsir ask her father whether this was the one, and whether he knew him by his description; Ḥuyayy answered yes to both. Asked what was in his heart towards him, he said: enmity, as long as he lived.[^s3.377]
+Ṣafiyyah related that none of the children of her father and of her uncle Abū Yāsir was dearer to them than she. When the Messenger of Allāh ﷺ arrived at [[Qubāʾ]], they went to him before daylight and did not return until sunset, worn down. She greeted them gladly, as she used to, but neither of them looked at her. She heard Abū Yāsir ask her father whether this was the one, and whether he knew him by his description; Ḥuyayy answered yes to both. Asked what was in his heart towards him, he said: enmity, as long as he lived.[^s3.377]
 
 ## The dream
 

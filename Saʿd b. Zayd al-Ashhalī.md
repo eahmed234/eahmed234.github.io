@@ -43,7 +43,7 @@ The Prophet ﷺ sent him with captives of [[Banū Qurayẓah]] to Najd, and with
 
 ## Dhū Qarad
 
-When ʿUyaynah b. Ḥiṣn raided the grazing herds of [[al-Madīnah al-Munawwarah|Madīnah]],[^i3.52] the Prophet ﷺ put Saʿd in command of the horsemen who had gathered to him and told him: "Go out after the raiders, until I join you with the people."[^s5.97] The standard of the Prophet ﷺ, al-ʿUqāb, was carried by Saʿd b. Zayd.[^s5.101]
+When [[ʿUyaynah b. Ḥiṣn]] raided the grazing herds of [[al-Madīnah al-Munawwarah|Madīnah]],[^i3.52] the Prophet ﷺ put Saʿd in command of the horsemen who had gathered to him and told him: "Go out after the raiders, until I join you with the people."[^s5.97] The standard of the Prophet ﷺ, al-ʿUqāb, was carried by Saʿd b. Zayd.[^s5.101]
 
 [[Ḥassān b. Thābit]] ﵁ composed verse that spoke of "the horsemen of al-Miqdād".[^i3.52] Saʿd was angry and swore never to speak to him, saying that Ḥassān had taken his horsemen and given them to [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵁. Ḥassān apologised: he had not meant that, but al-Miqdād's name suited the rhyme. He then composed further verses to satisfy Saʿd.[^s5.104]
 

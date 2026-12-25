@@ -98,7 +98,7 @@ She died in Madīnah in 44 AH. Other dates are also given.[^i8.142][^s11.196]
 
 ## Disputes
 
-**Who concluded the marriage.** Khālid b. Saʿīd, her father's cousin, is named by al-Bayhaqī and in the account above.[^s11.196] Ibn ʿAbd al-Barr reported that it was ʿUthmān.[^i8.141] Al-Ṣāliḥī rejects this as incorrect, on the ground that ʿUthmān had returned from al-Ḥabashah before [[Ghazwat Badr al-Kubrā|Badr]]. It is also said that the Negus himself concluded the contract, having accepted Islam.[^s11.196]
+**Who concluded the marriage.** [[Khālid b. Saʿīd]], her father's cousin, is named by al-Bayhaqī and in the account above.[^s11.196] Ibn ʿAbd al-Barr reported that it was ʿUthmān.[^i8.141] Al-Ṣāliḥī rejects this as incorrect, on the ground that ʿUthmān had returned from al-Ḥabashah before [[Ghazwat Badr al-Kubrā|Badr]]. It is also said that the Negus himself concluded the contract, having accepted Islam.[^s11.196]
 
 **Envoy and escort.** [[Ibn Saʿd]] transmits from al-Zuhrī that the Negus sent her with Shuraḥbīl, and by another way that the messenger to the Negus about the marriage was ʿAmr b. Umayyah.[^i8.141] It is possible that ʿAmr was sent to ask for her and Shuraḥbīl to convey her.[^s11.196] According to one report from al-Zuhrī, the Negus gave her dower from his own wealth, the Prophet ﷺ having sent him nothing.[^s11.194]
 

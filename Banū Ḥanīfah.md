@@ -37,7 +37,7 @@ He went on to [[Makkah al-Mukarramah|Makkah]] for the ʿumrah and swore to [[Qur
 
 ## The letter to Hawdhah
 
-The Prophet ﷺ sent Salīṭ b. ʿAmr al-ʿĀmirī to Hawdhah b. ʿAlī al-Ḥanafī with a letter that called him to Islam and promised to leave him what was under his hands. Hawdhah received Salīṭ with honour and gave him a gift. He wrote back praising what the Prophet ﷺ called to and asking for some share in the affair, so that he would follow him.[^s11.357][^s11.358] The Prophet ﷺ refused, saying that he would not do it even if Hawdhah asked him for a mere scrap of land. When the Prophet ﷺ returned in the year of [[Fatḥ Makkah|the Conquest]], Jibrīl informed him that Hawdhah had died.[^s11.358]
+The Prophet ﷺ sent Salīṭ b. ʿAmr al-ʿĀmirī to Hawdhah b. ʿAlī al-Ḥanafī with a letter that called him to Islam and promised to leave him what was under his hands. Hawdhah received Salīṭ with honour and gave him a gift. He wrote back praising what the Prophet ﷺ called to and asking for some share in the affair, so that he would follow him.[^s11.357][^s11.358] The Prophet ﷺ refused, saying that he would not do it even if Hawdhah asked him for a mere scrap of land. When the Prophet ﷺ returned in the year of [[Fatḥ Makkah|the Conquest]], [[Jibrīl]] informed him that Hawdhah had died.[^s11.358]
 
 ## The delegation
 

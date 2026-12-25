@@ -39,8 +39,8 @@ Her mother was Hind bint ʿAwf b. Zuhayr b. al-Ḥārith Ḥamāṭah b. Jurash.
 
 Her sisters included:[^s11.207]
 
-- Umm al-Faḍl Lubābah al-Kubrā, wife of al-ʿAbbās;
-- Lubābah al-Ṣughrā, wife of al-Walīd b. al-Mughīrah and mother of Khālid b. al-Walīd;
+- [[Umm al-Faḍl]] Lubābah al-Kubrā, wife of al-ʿAbbās;
+- Lubābah al-Ṣughrā, wife of [[al-Walīd b. al-Mughīrah]] and mother of Khālid b. al-Walīd;
 - ʿIṣmah, wife of [[Ubayy b. Khalaf]];
 - ʿAzzah, who is named as the wife of Ziyād b. ʿAbdillāh b. Mālik al-Hilālī.
 

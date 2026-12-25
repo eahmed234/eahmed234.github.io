@@ -28,7 +28,7 @@ primary_source: "*al-Iṣābah*, no. 1709 (2:55–57)"
 # Ḥassān b. Thābit (حسان بن ثابت)
 *The poet of the Messenger of Allāh ﷺ*
 
-Ḥassān b. Thābit ﵁ was an Anṣārī of [[al-Khazraj|Khazraj]] and the poet of the Messenger of Allāh ﷺ, who defended him in verse against the polytheists.[^i2.55][^bukh3531] The Prophet ﷺ told him that Jibrīl was with him as he satirised them.[^bukh3213][^musl2486]
+Ḥassān b. Thābit ﵁ was an Anṣārī of [[al-Khazraj|Khazraj]] and the poet of the Messenger of Allāh ﷺ, who defended him in verse against the polytheists.[^i2.55][^bukh3531] The Prophet ﷺ told him that [[Jibrīl]] was with him as he satirised them.[^bukh3213][^musl2486]
 
 ## Lineage and family
 
@@ -58,7 +58,7 @@ Abū ʿUbaydah said that Ḥassān surpassed other poets in three things: he was
 
 When the Prophet ﷺ burned the palms of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]], Ḥassān said that it was a light matter for the chiefs of Banū Luʾayy that a fire was spreading at al-Buwayrah, and Abū Sufyān b. al-Ḥārith answered him.[^bukh4032] He recalled in verse the killing of [[Kaʿb b. al-Ashraf]] and of Sallām b. Abī al-Ḥuqayq.[^s6.105] He answered a poem of [[ʿAbdullāh b. al-Zibaʿrā]] on [[Ghazwat al-Khandaq|al-Khandaq]],[^s4.393] and later aimed verses at him when Ibn al-Zibaʿrā had fled to Najrān.[^s5.250]
 
-When ʿUyaynah b. Ḥiṣn raided the grazing herds of [[al-Madīnah al-Munawwarah|Madīnah]], Ḥassān's verses on it spoke of "[[al-Miqdād b. ʿAmr|al-Miqdād]]'s horsemen".[^i3.52] [[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]], who had been the chief that day, was angry that the horsemen had been ascribed to al-Miqdād. When Ḥassān recited his poetry on [[Ghazwat Dhī Qarad|Dhū Qarad]], Saʿd swore never to speak to him. Ḥassān apologised, saying that the rhyme had suited al-Miqdād's name, and recited verses to satisfy him, but Saʿd did not accept this.[^i3.52][^s5.104][^s5.105]
+When [[ʿUyaynah b. Ḥiṣn]] raided the grazing herds of [[al-Madīnah al-Munawwarah|Madīnah]], Ḥassān's verses on it spoke of "[[al-Miqdād b. ʿAmr|al-Miqdād]]'s horsemen".[^i3.52] [[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]], who had been the chief that day, was angry that the horsemen had been ascribed to al-Miqdād. When Ḥassān recited his poetry on [[Ghazwat Dhī Qarad|Dhū Qarad]], Saʿd swore never to speak to him. Ḥassān apologised, saying that the rhyme had suited al-Miqdād's name, and recited verses to satisfy him, but Saʿd did not accept this.[^i3.52][^s5.104][^s5.105]
 
 He lamented those killed at [[Ghazwat Muʾtah|Muʾtah]] when news of the death of Ibn Rawāḥah reached him.[^i1.594] Before the Prophet ﷺ gathered the Anṣār over the spoils of [[Ghazwat Ḥunayn|Ḥunayn]], Ḥassān had asked in verse why [[Banū Sulaym|Sulaym]] were called ahead of the people who had given shelter and help.[^s5.403][^s5.404] When the [[Wafd Banī Tamīm|delegation of Banū Tamīm]] came, he was absent and the Prophet ﷺ sent for him. After their poet al-Zibriqān had finished, the Prophet ﷺ told Ḥassān to stand and answer, and al-Aqraʿ b. Ḥābis then conceded that the Prophet's ﷺ poet was better than theirs.[^s6.289][^s6.290] When Khuzāʿī of Muzaynah went out to his people, did not find them as he had expected and stayed there, the Prophet ﷺ told Ḥassān to mention him in verse without satirising him.[^s6.411] He also praised [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ as the Prophet's *ḥawārī* (disciple), whose word equalled his deed.[^i2.458]
 

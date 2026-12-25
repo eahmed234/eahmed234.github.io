@@ -57,7 +57,7 @@ Men of the clan were also in the army of Quraysh. At [[al-Juḥfah]], on the way
 
 ## The share of the fifth
 
-Jubayr b. Muṭʿim and [[ʿUthmān b. ʿAffān]] ﵁ went to the Prophet ﷺ and said that he had given to Banū al-Muṭṭalib from the fifth of [[Ghazwat Khaybar|Khaybar]] and left them out, although their kinship to him was the same. He answered that Banū Hāshim and Banū al-Muṭṭalib were but one thing, and he gave nothing to Banū ʿAbd Shams or Banū Nawfal.[^bukh3140][^bukh4229] From the fifth of [[Khaybar]] he gave to men of Banū al-Muṭṭalib among others.[^s5.143] The kinsmen to whom the Qurʾān assigns a share of the *fayʾ* (property gained without fighting) are likewise explained as his kin of Banū Hāshim and Banū al-Muṭṭalib.[^s4.328]
+[[Jubayr b. Muṭʿim]] and [[ʿUthmān b. ʿAffān]] ﵁ went to the Prophet ﷺ and said that he had given to Banū al-Muṭṭalib from the fifth of [[Ghazwat Khaybar|Khaybar]] and left them out, although their kinship to him was the same. He answered that Banū Hāshim and Banū al-Muṭṭalib were but one thing, and he gave nothing to Banū ʿAbd Shams or Banū Nawfal.[^bukh3140][^bukh4229] From the fifth of [[Khaybar]] he gave to men of Banū al-Muṭṭalib among others.[^s5.143] The kinsmen to whom the Qurʾān assigns a share of the *fayʾ* (property gained without fighting) are likewise explained as his kin of Banū Hāshim and Banū al-Muṭṭalib.[^s4.328]
 
 ## Other members
 

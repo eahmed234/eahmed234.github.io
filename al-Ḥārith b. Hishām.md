@@ -51,7 +51,7 @@ He was among the men of Quraysh who came to the [[al-Khazraj|Khazraj]] after the
 
 ### Badr
 
-At Badr, [[Iblīs]] came in the form of [[Surāqah b. Mālik b. Juʿshum]]. When he saw Jibrīl ﵊ he pulled his hand from the hand of a polytheist and turned to flee. Al-Ḥārith, taking him for Surāqah, held on to him; Satan struck him in the chest and he fell.[^s4.042]
+At Badr, [[Iblīs]] came in the form of [[Surāqah b. Mālik b. Juʿshum]]. When he saw [[Jibrīl]] ﵊ he pulled his hand from the hand of a polytheist and turned to flee. Al-Ḥārith, taking him for Surāqah, held on to him; Satan struck him in the chest and he fell.[^s4.042]
 
 Al-Ḥārith was among those who fled from the battle, and [[Ḥassān b. Thābit]] ﵁ taunted him for it.[^i1.697] Ḥassān's verses tell a woman that if she has lied to him, may she escape as al-Ḥārith escaped, who left those dear to him without fighting in their defence and got away on a swift mare.[^i1.697][^s4.127] Al-Ḥārith answered that Allāh knew he had not stopped fighting until his horse was struck and covered in foaming blood; that he knew he would be killed if he fought alone, without his death grieving his enemy; and that he had fled, leaving those dear to him among them, in the hope of a day of ruinous retribution.[^i1.698] Another version of his reply opens "The people know best".[^s4.127] By "those dear to me" he meant his kin and brothers who had been killed or taken captive.[^s4.170] It is said that these verses are the best ever spoken in excuse of flight.[^i1.698] Al-Aṣmaʿī held that view, while Khalaf al-Aḥmar preferred the verses of Hubayrah b. Abī Wahb al-Makhzūmī.[^s4.127]
 

@@ -32,7 +32,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:49
 
 ## Lineage and Islam
 
-He was ʿAbbād b. Bishr b. Waqsh b. Zughbah b. Zaʿūrāʾ b. ʿAbd al-Ashhal.[^i3.496] He accepted Islam at the hands of [[Muṣʿab b. ʿUmayr]] ﵁ before the [[al-Hijrah ilā al-Madīnah|hijrah]], before Muʿādh and [[Usayd b. Ḥuḍayr]] ﵁ did.[^b9.499] The Prophet ﷺ made him the brother of Abū Ḥudhayfah b. ʿUtbah ﵁.[^s3.365][^b9.502]
+He was ʿAbbād b. Bishr b. Waqsh b. Zughbah b. Zaʿūrāʾ b. ʿAbd al-Ashhal.[^i3.496] He accepted Islam at the hands of [[Muṣʿab b. ʿUmayr]] ﵁ before the [[al-Hijrah ilā al-Madīnah|hijrah]], before Muʿādh and [[Usayd b. Ḥuḍayr]] ﵁ did.[^b9.499] The Prophet ﷺ made him the brother of [[Abū Ḥudhayfah b. ʿUtbah]] ﵁.[^s3.365][^b9.502]
 
 ## Merits
 
@@ -74,7 +74,7 @@ A ḥadīth is transmitted from him through [[Ibn Isḥāq]]; Ibn al-Madīnī sa
 
 ## The change of the qiblah and a namesake
 
-According to one account, ʿAbbād b. Bishr, having prayed with the Prophet ﷺ when the [[Taḥwīl al-Qiblah|qiblah was changed]], passed by some of the Anṣār at Banū Ḥārithah as they were bowing in the afternoon prayer, and testified to them that he had prayed facing the Kaʿbah, whereupon they turned round.[^s3.370] Ibn Ṭāhir al-Maqdisī held that it was also ʿAbbād b. Bishr who brought the news to the people at Qubāʾ during the dawn prayer.[^s3.371]
+According to one account, ʿAbbād b. Bishr, having prayed with the Prophet ﷺ when the [[Taḥwīl al-Qiblah|qiblah was changed]], passed by some of the Anṣār at Banū Ḥārithah as they were bowing in the afternoon prayer, and testified to them that he had prayed facing the Kaʿbah, whereupon they turned round.[^s3.370] Ibn Ṭāhir al-Maqdisī held that it was also ʿAbbād b. Bishr who brought the news to the people at [[Qubāʾ]] during the dawn prayer.[^s3.371]
 
 Another report names a man of Banū Ḥārithah, ʿAbbād b. Bishr b. Qayẓī, as the one who came with word that the Prophet ﷺ had turned to face the Sacred House. This was a different Companion, who used to lead Banū Ḥārithah in prayer.[^i3.496] Ibn Mandah's placing of him in Banū ʿAbd al-Ashhal is an error, apparently from confusing the two men, and Abū Nuʿaym also erred by making them one.[^i3.496]
 

@@ -38,7 +38,7 @@ When the Prophet ﷺ passed Banū Sālim on his arrival in [[al-Madīnah al-Muna
 
 The Prophet ﷺ made brotherhood between him and [[ʿUmar b. al-Khaṭṭāb]] ﵁.[^i4.359][^s3.363]
 
-[[Abū Saʿīd al-Khudrī]] ﵁ related that he went out with the Prophet ﷺ to Qubāʾ on a Monday, and that among Banū Sālim the Prophet ﷺ stopped at ʿUtbān's door and called him. ʿUtbān came out trailing his lower garment, and the Prophet ﷺ said: "We have hurried the man." ʿUtbān asked what was due from a man who was hurried away from his wife before emitting, and the Prophet ﷺ answered: «إنما الماء من الماء» ("Water is only from water").[^musl343] [[Abū Hurayrah]] ﵁ narrated from the Prophet ﷺ that the bath is obligatory after intercourse, in one version "even if he does not emit".[^musl348] A chapter heading in the edition of *Ṣaḥīḥ Muslim* treats "water is only from water" as abrogated.[^musl347b]
+[[Abū Saʿīd al-Khudrī]] ﵁ related that he went out with the Prophet ﷺ to [[Qubāʾ]] on a Monday, and that among Banū Sālim the Prophet ﷺ stopped at ʿUtbān's door and called him. ʿUtbān came out trailing his lower garment, and the Prophet ﷺ said: "We have hurried the man." ʿUtbān asked what was due from a man who was hurried away from his wife before emitting, and the Prophet ﷺ answered: «إنما الماء من الماء» ("Water is only from water").[^musl343] [[Abū Hurayrah]] ﵁ narrated from the Prophet ﷺ that the bath is obligatory after intercourse, in one version "even if he does not emit".[^musl348] A chapter heading in the edition of *Ṣaḥīḥ Muslim* treats "water is only from water" as abrogated.[^musl347b]
 
 ## The prayer in his house
 

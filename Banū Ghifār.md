@@ -45,7 +45,7 @@ The Prophet ﷺ named Ghifār with [[Quraysh]], the [[al-Anṣār|Anṣār]], Ju
 
 ## In the Prophet's ﷺ time
 
-When Quraysh gathered their army before [[Ghazwat Uḥud|Uḥud]], al-ʿAbbās sent word of it to the Prophet ﷺ by a man of Banū Ghifār, who reached him at Qubāʾ.[^s4.182]
+When Quraysh gathered their army before [[Ghazwat Uḥud|Uḥud]], al-ʿAbbās sent word of it to the Prophet ﷺ by a man of Banū Ghifār, who reached him at [[Qubāʾ]].[^s4.182]
 
 For the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], Abū Dharr was left in charge of Madīnah according to [[Ibn Hishām]]; others name [[Zayd b. Ḥārithah]], and it is also said that it was Numaylah b. ʿAbdillāh.[^s4.344] At the water of al-Muraysīʿ, [[Jahjāh b. Saʿīd al-Ghifārī|Jahjāh al-Ghifārī]], a hired man of ʿUmar, quarrelled with Sinān b. Wabar al-Juhanī over their tangled buckets and struck him. Sinān called on the Anṣār and Jahjāh on the [[al-Muhājirūn|Muhājirūn]], and weapons were drawn until the Prophet ﷺ came out and stopped them.[^s4.348] The quarrel drew angry words from [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]],[^s4.348] about whom [[Sūrat al-Munāfiqūn]] was revealed.[^s4.354]
 

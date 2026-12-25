@@ -30,7 +30,7 @@ She accepted Islam while she was the wife of Kurayz b. Rabīʿah b. Ḥabīb b. 
 ## Persecution and freedom
 She was among those early in entering Islam, and the polytheists deemed her weak and tormented her.[^i8.434] Al-Aswad b. ʿAbd Yaghūth used to torment her.[^i8.434][^s2.361] Abū Bakr bought her[^s2.361] and freed her.[^i8.434]
 
-She is counted among seven people, all tormented for Allāh, whom Abū Bakr freed. The others were [[Bilāl b. Rabāḥ|Bilāl]], [[ʿĀmir b. Fuhayrah]], [[Zunnīrah al-Rūmiyyah|Zanbarah]], [[Lubaybah|the slave-girl of the two sons of al-Muʾammal]], [[al-Nahdiyyah]] and al-Nahdiyyah's daughter.[^i8.434] Umm Hāniʾ bint Abī Ṭālib also said that Abū Bakr freed Bilāl and six others with him, among them Umm ʿUbays.[^i8.434]
+She is counted among seven people, all tormented for Allāh, whom Abū Bakr freed. The others were [[Bilāl b. Rabāḥ|Bilāl]], [[ʿĀmir b. Fuhayrah]], [[Zunnīrah al-Rūmiyyah|Zanbarah]], [[Lubaybah|the slave-girl of the two sons of al-Muʾammal]], [[al-Nahdiyyah]] and al-Nahdiyyah's daughter.[^i8.434] [[Umm Hāniʾ bint Abī Ṭālib]] also said that Abū Bakr freed Bilāl and six others with him, among them Umm ʿUbays.[^i8.434]
 
 ## Differences in the reports
 Her *kunyah* appears both as Umm ʿUnays, with a nūn, and as Umm ʿUbays, with a bāʾ.[^i8.434][^s2.361]

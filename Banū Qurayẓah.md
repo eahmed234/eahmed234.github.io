@@ -31,7 +31,7 @@ Banū Qurayẓah were one of the three Jewish tribes of [[al-Madīnah al-Munawwa
 
 Qurayẓah and al-Naḍīr were two brothers among the descendants of Hārūn ﵊. Qurayẓah is the name of a man whose children settled in a strong fortress near Madīnah and were called after him.[^s5.18]
 
-According to one account, [[al-Aws]] and [[al-Khazraj]] made an alliance with the Jews of Yathrib and lived by it for a long time, until Qurayẓah and al-Naḍīr, fearing that they would be overcome, turned hostile and broke it.[^s3.284] In the Prophet's ﷺ time Qurayẓah were allies of al-Aws.[^s5.10] It is reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that the Jews of Qurayẓah, al-Naḍīr, Fadak and [[Khaybar]] used to find the description of the Messenger of Allāh ﷺ before he was sent, and that Madīnah would be the place of his emigration.[^s1.339]
+According to one account, [[al-Aws]] and [[al-Khazraj]] made an alliance with the Jews of Yathrib and lived by it for a long time, until Qurayẓah and al-Naḍīr, fearing that they would be overcome, turned hostile and broke it.[^s3.284] In the Prophet's ﷺ time Qurayẓah were allies of al-Aws.[^s5.10] It is reported from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that the Jews of Qurayẓah, al-Naḍīr, [[Fadak]] and [[Khaybar]] used to find the description of the Messenger of Allāh ﷺ before he was sent, and that Madīnah would be the place of his emigration.[^s1.339]
 
 The tribe included the Banū Kaʿb b. Qurayẓah and the Banū ʿAmr b. Qurayẓah.[^s5.14] Their chief men included Kaʿb b. Asad, who held the tribe's covenant, al-Zubayr b. Bāṭā and Shamwīl b. Zayd.[^s3.384]
 

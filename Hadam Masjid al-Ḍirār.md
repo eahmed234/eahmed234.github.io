@@ -26,7 +26,7 @@ primary_source: "*Subul al-Hudā*, 5:470–472"
 # Hadam Masjid al-Ḍirār (هدم مسجد الضرار)
 *The demolition of the mosque that the hypocrites built to do harm*
 
-Masjid al-Ḍirār ("the mosque of harm") was a mosque built by hypocrites in imitation of the mosque of Qubāʾ.[^s5.471] When the Prophet ﷺ was returning from [[Ghazwat Tabūk|Tabūk]] in the year 9, Allāh sent down verses about it, and he sent men who burned it and levelled it with the ground.[^s5.471][^s5.472][^s5.479][^s12.72]
+Masjid al-Ḍirār ("the mosque of harm") was a mosque built by hypocrites in imitation of the mosque of [[Qubāʾ]].[^s5.471] When the Prophet ﷺ was returning from [[Ghazwat Tabūk|Tabūk]] in the year 9, Allāh sent down verses about it, and he sent men who burned it and levelled it with the ground.[^s5.471][^s5.472][^s5.479][^s12.72]
 
 ## Background
 

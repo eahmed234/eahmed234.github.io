@@ -28,7 +28,7 @@ Al-Marwah is a hill in [[Makkah al-Mukarramah|Makkah]] which, with [[al-Ṣafā]
 ## Hājar and Ibrāhīm
 When the water left with her ran out and her infant son Ismāʿīl thirsted,[^s1.149] Hājar stood on al-Ṣafā looking for anyone, then crossed the valley to al-Marwah and stood on it, and did this seven times. The Prophet ﷺ said: "For that reason people run between the two."[^s1.150]
 
-As she came over al-Marwah she heard a voice and called for help if its owner had any to give, and it was the angel.[^s1.150] In one report this was on the seventh circuit, when she had despaired; she stayed on al-Marwah a while, heard the voice again and followed it until it ended at her son's head. Jibrīl ﵊ then appeared to her and led her to the site of [[Zamzam]].[^s1.150] In a report with a good (*ḥasan*) chain, Jibrīl asked to whom Ibrāhīm had entrusted her and her child; she answered, "To Allāh," and he said, "He has entrusted you to One who suffices."[^s1.150]
+As she came over al-Marwah she heard a voice and called for help if its owner had any to give, and it was the angel.[^s1.150] In one report this was on the seventh circuit, when she had despaired; she stayed on al-Marwah a while, heard the voice again and followed it until it ended at her son's head. [[Jibrīl]] ﵊ then appeared to her and led her to the site of [[Zamzam]].[^s1.150] In a report with a good (*ḥasan*) chain, Jibrīl asked to whom Ibrāhīm had entrusted her and her child; she answered, "To Allāh," and he said, "He has entrusted you to One who suffices."[^s1.150]
 
 When [[Ibrāhīm]] ﵊ had proclaimed the pilgrimage, Jibrīl took him and showed him al-Ṣafā and al-Marwah.[^s1.158]
 

@@ -23,7 +23,7 @@ primary_source: "*Subul al-Hudā*, 6:97–98"
 # Sariyyat ʿAlī b. Abī Ṭālib ilā Fadak (سرية علي بن أبي طالب إلى بني سعد بن بكر بفدك)
 *The expedition of ʿAlī b. Abī Ṭālib to Banū Saʿd b. Bakr at Fadak*
 
-The expedition (*sariyyah*) of [[ʿAlī b. Abī Ṭālib]] ﵁ to [[Banū Saʿd|Banū Saʿd b. Bakr]] at Fadak took place in Shaʿbān of the year 6 AH. The Prophet ﷺ sent him with a hundred men after word reached him that they had gathered and meant to reinforce the Jews of [[Khaybar]]. ʿAlī's force drove off their camels and sheep, and no one was to be seen at their camp.[^s6.97]
+The expedition (*sariyyah*) of [[ʿAlī b. Abī Ṭālib]] ﵁ to [[Banū Saʿd|Banū Saʿd b. Bakr]] at [[Fadak]] took place in Shaʿbān of the year 6 AH. The Prophet ﷺ sent him with a hundred men after word reached him that they had gathered and meant to reinforce the Jews of [[Khaybar]]. ʿAlī's force drove off their camels and sheep, and no one was to be seen at their camp.[^s6.97]
 
 ## The march and the spy
 ʿAlī marched by night and lay hidden by day until he came to al-Ghamj, a water between Khaybar and Fadak. The Muslims found a man there and asked him what he was, and he answered that he was searching. He denied any knowledge of the gathering of Banū Saʿd, but when they pressed him hard he admitted that he was their spy. They had sent him to Khaybar to offer its Jews their support on condition that they be allotted a share of the Jews' dates, as others had been. Asked where his people were, he said that he had left them when two hundred of their men had gathered, under the leadership of Wabr b. ʿUlaym.[^s6.97]

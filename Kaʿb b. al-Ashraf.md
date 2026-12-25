@@ -42,7 +42,7 @@ The Prophet ﷺ told [[Ḥassān b. Thābit]] ﵁ with whom Kaʿb was staying, a
 
 ## The call for his death
 
-In Madīnah he composed verses about the women of the Muslims, speaking ill of them, until he had hurt them.[^s6.26][^s6.30] According to a report from ʿIkrimah, he also prepared a feast and arranged with a group of Jews to fall upon the Prophet ﷺ when he came to it. The Prophet ﷺ came with some of his Companions, Jibrīl ﵊ told him what they were hiding, and he went back.[^s6.26]
+In Madīnah he composed verses about the women of the Muslims, speaking ill of them, until he had hurt them.[^s6.26][^s6.30] According to a report from ʿIkrimah, he also prepared a feast and arranged with a group of Jews to fall upon the Prophet ﷺ when he came to it. The Prophet ﷺ came with some of his Companions, [[Jibrīl]] ﵊ told him what they were hiding, and he went back.[^s6.26]
 
 The Prophet ﷺ prayed: "O Allāh, spare me Ibn al-Ashraf by whatever You will, for his open evil."[^s6.26] He asked: "Who is for Kaʿb b. al-Ashraf? For he has harmed Allāh and His Messenger."[^bukh4037][^musl1801] In another report he said that Kaʿb had harmed the Muslims with his poetry and strengthened the polytheists against them.[^s6.26] Muḥammad b. Maslamah asked whether the Prophet ﷺ wished him to kill Kaʿb, was told yes, and asked leave to say something, which was granted.[^bukh4037][^musl1801]
 

@@ -66,7 +66,7 @@ His son Abū al-Ḥakam killed [[ʿAbdullāh b. Jaḥsh]] ﵁ at [[Ghazwat Uḥu
 
 **Qurʾān 2:204–206.** According to al-Suddī, al-Akhnas came to the Prophet ﷺ, made a show of Islam and called Allāh to witness that he was truthful. He then fled, burned crops belonging to some Muslims and killed donkeys, and the verses beginning "And among the people is he whose speech pleases you in the life of this world" came down.[^i1.192] [[Ibn Isḥāq]] instead connected these verses with what the hypocrites said about the men killed in the expedition of al-Rajīʿ.[^s6.46]
 
-**Qurʾān 68:10–13.** Ibn Isḥāq held that the verses beginning "Do not obey every habitual swearer" came down about al-Akhnas, and the same is reported from al-Suddī, al-Shaʿbī and al-Kalbī.[^s2.467] It is also said that they concern al-Aswad b. ʿAbd Yaghūth, or al-Walīd b. al-Mughīrah, the latter being asserted by more than one.[^s2.468]
+**Qurʾān 68:10–13.** Ibn Isḥāq held that the verses beginning "Do not obey every habitual swearer" came down about al-Akhnas, and the same is reported from al-Suddī, al-Shaʿbī and al-Kalbī.[^s2.467] It is also said that they concern al-Aswad b. ʿAbd Yaghūth, or [[al-Walīd b. al-Mughīrah]], the latter being asserted by more than one.[^s2.468]
 
 ## References
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.

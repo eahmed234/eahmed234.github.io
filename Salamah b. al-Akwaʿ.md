@@ -52,7 +52,7 @@ During the truce four polytheists of [[Makkah al-Mukarramah|Makkah]] came near h
 
 ## Dhū Qarad
 
-In the [[Ghazwat Dhī Qarad|raid on the milch camels]], Salamah had gone out with the Prophet's ﷺ servant Rabāḥ, taking Ṭalḥah's horse to water and pasture.[^s5.95] At daybreak ʿAbd al-Raḥmān al-Fazārī raided the Prophet's ﷺ camels, drove them all off and killed their herdsman.[^musl1807] In another account Salamah learned that ʿUyaynah b. Ḥiṣn had raided them with forty horsemen of [[Ghaṭafān]].[^s5.95] He sent Rabāḥ on the horse to tell the Prophet ﷺ, raised the alarm from a hill, facing [[al-Madīnah al-Munawwarah|Madīnah]], and set off after the raiders with his sword and arrows.[^s5.96] As he shot he cried:
+In the [[Ghazwat Dhī Qarad|raid on the milch camels]], Salamah had gone out with the Prophet's ﷺ servant Rabāḥ, taking Ṭalḥah's horse to water and pasture.[^s5.95] At daybreak ʿAbd al-Raḥmān al-Fazārī raided the Prophet's ﷺ camels, drove them all off and killed their herdsman.[^musl1807] In another account Salamah learned that [[ʿUyaynah b. Ḥiṣn]] had raided them with forty horsemen of [[Ghaṭafān]].[^s5.95] He sent Rabāḥ on the horse to tell the Prophet ﷺ, raised the alarm from a hill, facing [[al-Madīnah al-Munawwarah|Madīnah]], and set off after the raiders with his sword and arrows.[^s5.96] As he shot he cried:
 
 > «أنا ابن الأكوع ... واليوم يوم الرضع»
 > "I am Ibn al-Akwaʿ, and today is the day of the base ones."[^s5.96]

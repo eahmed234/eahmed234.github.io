@@ -62,7 +62,7 @@ When Allāh commanded the Prophet ﷺ to give his wives the choice (33:28–29),
 
 Zayd came to the Prophet ﷺ with a complaint, and he told him, "Fear Allāh and keep your wife."[^bukh7420] The words "and you concealed in yourself what Allāh was to disclose" (33:37) came down concerning Zaynab and Zayd ﵄.[^bukh4787] ʿĀʾishah ﵂ said that had the Prophet ﷺ concealed anything that was sent down to him, he would have concealed this verse.[^musl177][^bukh7420]
 
-As to what was concealed, ʿAlī b. Ḥusayn explained that Allāh had informed His Prophet ﷺ that Zaynab would be one of his wives, and that he concealed this when Zayd complained of her. Al-Qāḍī ʿIyāḍ judged this explanation of the exegetes the soundest.[^s12.10] Al-Zuhrī is reported to have said the like: Jibrīl ﵊ had told the Prophet ﷺ that Allāh was marrying him to her.[^s12.11]
+As to what was concealed, ʿAlī b. Ḥusayn explained that Allāh had informed His Prophet ﷺ that Zaynab would be one of his wives, and that he concealed this when Zayd complained of her. Al-Qāḍī ʿIyāḍ judged this explanation of the exegetes the soundest.[^s12.10] Al-Zuhrī is reported to have said the like: [[Jibrīl]] ﵊ had told the Prophet ﷺ that Allāh was marrying him to her.[^s12.11]
 
 Allāh brought about Zayd's divorce of her and the Prophet's ﷺ marriage to her to remove the prohibition that adoption carried and to abolish its practice, in keeping with His words "Muḥammad is not the father of any of your men" (33:40) and "so that there be no blame on the believers concerning the wives of their adopted sons" (33:37).[^s12.11]
 

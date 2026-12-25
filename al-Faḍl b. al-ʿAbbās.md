@@ -65,7 +65,7 @@ When the Prophet ﷺ died, al-Faḍl was present at the washing.[^i5.287] He hel
 
 ## Narration
 
-Among those who narrated from al-Faḍl were his brothers Ibn ʿAbbās and Qutham, his cousin Rabīʿah b. al-Ḥārith, [[Abū Hurayrah]], his nephew ʿAbbās b. ʿUbaydillāh, ʿUmayr the freedman of Umm al-Faḍl, Sulaymān b. Yasār and al-Shaʿbī.[^i5.287] Abū Hurayrah used to say that one who reached dawn in a state of *janābah* (major ritual impurity) could not fast that day. When told that ʿĀʾishah and [[Umm Salamah]] ﵄ reported that the Prophet ﷺ would do so and then fast, he said that he had heard his former view from al-Faḍl, not from the Prophet ﷺ, and withdrew it.[^musl1109]
+Among those who narrated from al-Faḍl were his brothers Ibn ʿAbbās and Qutham, his cousin Rabīʿah b. al-Ḥārith, [[Abū Hurayrah]], his nephew ʿAbbās b. ʿUbaydillāh, ʿUmayr the freedman of [[Umm al-Faḍl]], Sulaymān b. Yasār and al-Shaʿbī.[^i5.287] Abū Hurayrah used to say that one who reached dawn in a state of *janābah* (major ritual impurity) could not fast that day. When told that ʿĀʾishah and [[Umm Salamah]] ﵄ reported that the Prophet ﷺ would do so and then fast, he said that he had heard his former view from al-Faḍl, not from the Prophet ﷺ, and withdrew it.[^musl1109]
 
 ## Death
 

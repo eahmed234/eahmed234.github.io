@@ -149,7 +149,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Khuluq al-Nabī]] — his character, which ʿĀʾishah ﵂ said was the Qurʾān[^musl746]
 
 ### The angels
-- [[Jibrīl]] ﵊ — the angel who brought the revelation
+- [[Jibrīl]] ﵊ — the angel who came to the Prophet ﷺ with the revelation in the cave of Ḥirāʾ[^s2.225]
 
 ### His forefathers, to ʿAdnān
 - [[Hāshim b. ʿAbd Manāf]] — great-grandfather of the Prophet ﷺ, first to break bread into broth for his people[^s1.239][^s1.268]
@@ -191,8 +191,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Sufyān b. al-Ḥārith]] ﵁ — cousin of the Prophet ﷺ, once his satirist, who stood firm at Ḥunayn[^s11.135]
 - [[al-Shifāʾ bint ʿAwf]] ﵂ — midwife at the Prophet's ﷺ birth and mother of ʿAbd al-Raḥmān b. ʿAwf ﵁[^s1.341]
 - [[Ḥalīmah al-Saʿdiyyah]] ﵂ — woman of Banū Saʿd b. Bakr who nursed the Prophet ﷺ[^i8.87][^s1.386]
-- [[Umm al-Faḍl]] ﵂ — entry in preparation
-- [[Umm Hāniʾ bint Abī Ṭālib]] ﵂ — entry in preparation
+- [[Umm al-Faḍl]] ﵂ — wife of al-ʿAbbās ﵁[^i8.449] and sister of Maymūnah ﵂, Mother of the Believers[^i8.450]
+- [[Umm Hāniʾ bint Abī Ṭālib]] ﵂ — sister of ʿAlī ﵁[^i8.257], whose protection of a man the Prophet ﷺ upheld in the year of the Conquest[^bukh3171]
 
 ### The Mothers of the Believers
 - [[Khadījah bint Khuwaylid]] ﵂ — first wife of the Prophet ﷺ and the first to believe in him[^i8.99][^s11.145]
@@ -291,8 +291,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Jandal b. Suhayl]] ﵁ — Companion who escaped to the Muslims in fetters during the al-Ḥudaybiyah treaty[^i7.58]
 - [[ʿAbdullāh b. Suhayl]] ﵁ — son of Suhayl b. ʿAmr who went over to the Muslims at Badr[^i4.107]
 - [[ʿAbdullāh b. al-Zubayr]] ﵁ — first child born to the Muhājirūn after the hijrah[^i4.79], later caliph[^i4.78]
-- [[Khālid b. Saʿīd]] ﵁ — one of the first Muslims, emigrant to al-Ḥabashah and scribe of the Prophet ﷺ
-- [[Abū Ḥudhayfah b. ʿUtbah]] ﵁ — entry in preparation
+- [[Khālid b. Saʿīd]] ﵁ — one of the first Muslims and an emigrant to al-Ḥabashah[^i2.202], who wrote for the Prophet ﷺ[^s11.382]
+- [[Abū Ḥudhayfah b. ʿUtbah]] ﵁ — early Muslim who made both emigrations and was killed at al-Yamāmah[^i7.74]
 
 ### The Anṣār and their allies
 - [[Saʿd b. Muʿādh]] ﵁ — chief of al-Aws, at whose death the Throne shook[^bukh3803]
@@ -386,8 +386,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ṣafwān b. Umayyah]] ﵁ — man of Quraysh[^i3.349] who lent the Prophet ﷺ arms for Ḥunayn while still a polytheist[^s5.312]
 - [[Ḥakīm b. Ḥizām]] ﵁ — chief of Quraysh, nephew of Khadījah ﵂[^i2.97], born inside the Kaʿbah[^musl1532]
 - [[ʿAbdullāh b. al-Zibaʿrā]] ﵁ — poet of Quraysh, harsh against the Muslims, who accepted Islam at the Conquest[^i4.76]
-- [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ]] ﵁ — entry in preparation
-- [[Jubayr b. Muṭʿim]] ﵁ — genealogist of Quraysh who heard al-Ṭūr when he came about the captives of Badr
+- [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ]] ﵁ — Companion who wrote down ḥadīth[^bukh113] and was told by the Prophet ﷺ to lighten his worship[^i4.166]
+- [[Jubayr b. Muṭʿim]] ﵁ — scholar of the genealogy of Quraysh[^i1.571] who heard the Prophet ﷺ recite al-Ṭūr when he came about the captives of Badr[^bukh3050]
 
 ### Of the Jews of Madīnah
 - [[ʿAbdullāh b. Salām]] ﵁ — scholar of the People of the Book who became Muslim in Madīnah[^s3.379]
@@ -434,8 +434,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū ʿĀmir al-Ashʿarī]] ﵁ — uncle of Abū Mūsā ﵁[^i7.210] who commanded the army sent to Awṭās[^bukh4323]
 - [[Farwah b. ʿAmr al-Judhāmī]] ﵁ — governor for the Romans who was killed after they learned of his Islam[^i5.295]
 - [[Furāt b. Ḥayyān]] ﵁ — guide hired by Quraysh for the caravan intercepted at al-Qaradah[^s6.32], later a Muslim[^i5.273]
-- [[ʿUrwah b. Masʿūd al-Thaqafī]] ﵁ — entry in preparation
-- [[ʿUyaynah b. Ḥiṣn]] — entry in preparation
+- [[ʿUrwah b. Masʿūd al-Thaqafī]] ﵁ — great man of Thaqīf[^i4.406] who was killed by his own people for calling them to Islam[^s6.296]
+- [[ʿUyaynah b. Ḥiṣn]] — chief of Fazārah who fought the Muslims at al-Khandaq[^s4.364] and later accepted Islam[^i4.639]
 
 ### A Successor
 - [[Abū Salamah b. ʿAbd al-Raḥmān]] — senior Successor[^i8.235] who was appointed judge of Madīnah in 49 AH[^b11.180]
@@ -449,9 +449,9 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Walīd b. ʿUtbah]] — man of Quraysh[^bukh3966] killed by ʿAlī ﵁ in single combat at Badr[^s4.35]
 - [[ʿAbdullāh b. Ubayy b. Salūl]] — a chief of al-Khazraj who became the head of the hypocrites in Madīnah[^s3.418]
 - [[Iblīs]] — "the enemy of Allāh"[^musl542], who appeared to Quraysh as an old man of Najd[^s3.231]
-- [[al-Walīd b. al-Mughīrah]] — entry in preparation
-- [[al-Naḍr b. al-Ḥārith]] — entry in preparation
-- [[Musaylimah al-Kadhdhāb]] — the claimant to prophethood of al-Yamāmah, killed in the fighting after the Prophet's ﷺ death
+- [[al-Walīd b. al-Mughīrah]] — man of Banū Makhzūm[^s10.257] who told Quraysh to call the Prophet ﷺ a sorcerer[^s2.355]
+- [[al-Naḍr b. al-Ḥārith]] — man of Banū ʿAbd al-Dār[^i8.285] who set tales of the Persian kings against the Qurʾān[^s2.345] and was put to death after Badr[^s4.63]
+- [[Musaylimah al-Kadhdhāb]] — claimant to prophethood of al-Yamāmah[^s6.326], killed in the fighting there after the Prophet's ﷺ death[^bukh4072]
 
 ### Others of his time in Makkah
 - [[ʿAbdullāh b. Judʿān]] — generous man[^i4.34] of Quraysh in whose house Ḥilf al-Fuḍūl was concluded[^s2.154]
@@ -552,7 +552,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Jabal al-Rumāh]] — hill that was the post of the archers at the battle of Uḥud[^s4.190][^s4.195]
 - [[Ḥamrāʾ al-Asad]] — place eight miles from al-Madīnah[^s4.313] where the Prophet ﷺ camped after Uḥud[^s4.310]
 - [[Dhū al-Ḥulayfah]] — place the Prophet ﷺ fixed for the people of Madīnah to enter *iḥrām*[^bukh1524]
-- [[Qubāʾ]] — entry in preparation
+- [[Qubāʾ]] — place in the upper part of al-Madīnah where the Prophet ﷺ stayed when he arrived on the Hijrah[^bukh3932]
 
 ### Elsewhere
 - [[al-Rawḥāʾ]] — village[^s4.136] on the road the Prophet ﷺ took to Badr[^s4.25]
@@ -1165,3 +1165,22 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i8.310]: *al-Iṣābah*, no. 11741 (8:310).
 [^s11.21]: *Subul al-Hudā*, 11:21.
 [^s11.22]: *Subul al-Hudā*, 11:22.
+[^bukh113]: *Ṣaḥīḥ al-Bukhārī*, no. 113.
+[^i4.166]: *al-Iṣābah*, no. 4865 (4:166).
+[^i1.571]: *al-Iṣābah*, no. 1094 (1:571).
+[^bukh3050]: *Ṣaḥīḥ al-Bukhārī*, no. 3050.
+[^i7.74]: *al-Iṣābah*, no. 9760 (7:74).
+[^i8.449]: *al-Iṣābah*, no. 12204 (8:449).
+[^i8.450]: *al-Iṣābah*, no. 12204 (8:450).
+[^i8.257]: *al-Iṣābah*, no. 11572 (8:256–257).
+[^bukh3171]: *Ṣaḥīḥ al-Bukhārī*, no. 3171.
+[^i4.406]: *al-Iṣābah*, no. 5542 (4:406).
+[^i4.639]: *al-Iṣābah*, no. 6166 (4:639).
+[^s10.257]: *Subul al-Hudā*, 10:257.
+[^s2.355]: *Subul al-Hudā*, 2:355.
+[^i8.285]: *al-Iṣābah*, no. 11646 (8:285).
+[^s2.345]: *Subul al-Hudā*, 2:345.
+[^bukh4072]: *Ṣaḥīḥ al-Bukhārī*, no. 4072.
+[^bukh3932]: *Ṣaḥīḥ al-Bukhārī*, no. 3932.
+[^i2.202]: *al-Iṣābah*, no. 2172 (2:202).
+[^s11.382]: *Subul al-Hudā*, 11:382.

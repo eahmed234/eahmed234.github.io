@@ -66,7 +66,7 @@ Hāshim, ʿAbd Shams, al-Muṭṭalib and Nawfal obtained pacts of safe passage 
 
 When the verse "And warn your nearest kinsfolk" was sent down, the Prophet ﷺ addressed Quraysh, and among those he called were Banū ʿAbd Manāf: "O Banū ʿAbd Manāf, I cannot avail you anything against Allāh."[^bukh2753]
 
-Jubayr b. Muṭʿim and [[ʿUthmān b. ʿAffān]] ﵁ went to the Prophet ﷺ and said that he had given a share to [[Banū al-Muṭṭalib]] and left them out, though they and Banū al-Muṭṭalib stood in the same position to him. The Prophet ﷺ answered that Banū al-Muṭṭalib and Banū Hāshim were but one thing. He gave no share to Banū ʿAbd Shams or Banū Nawfal.[^bukh3140]
+[[Jubayr b. Muṭʿim]] and [[ʿUthmān b. ʿAffān]] ﵁ went to the Prophet ﷺ and said that he had given a share to [[Banū al-Muṭṭalib]] and left them out, though they and Banū al-Muṭṭalib stood in the same position to him. The Prophet ﷺ answered that Banū al-Muṭṭalib and Banū Hāshim were but one thing. He gave no share to Banū ʿAbd Shams or Banū Nawfal.[^bukh3140]
 
 ## References
 

@@ -40,7 +40,7 @@ He was al-Ḥasan b. ʿAlī b. Abī Ṭālib b. ʿAbd al-Muṭṭalib b. Hāshim
 
 ʿAlī named him Ḥarb ("war"), but the Prophet ﷺ said, "No, he is Ḥasan."[^s11.55] He named him on the seventh day and gave him the kunyah Abū Muḥammad.[^s11.56] The Prophet ﷺ offered the *ʿaqīqah* (the birth sacrifice) for al-Ḥasan and [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵄, a ram each, or two rams each in another report, and circumcised them at seven days. In one report he told Fāṭimah, who wished to offer it herself, not to do so but to shave the child's head and give the weight of the hair in silver as charity; this is explained as his having taken the sacrifice upon himself on her behalf.[^s11.55]
 
-Umm al-Faḍl, the wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, nursed him together with her son Qutham.[^s11.64] It is narrated that before the birth she told the Prophet ﷺ of seeing one of his limbs in her house, and he said that Fāṭimah would bear a boy whom she would nurse.[^s11.64]
+[[Umm al-Faḍl]], the wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, nursed him together with her son Qutham.[^s11.64] It is narrated that before the birth she told the Prophet ﷺ of seeing one of his limbs in her house, and he said that Fāṭimah would bear a boy whom she would nurse.[^s11.64]
 
 ## The Prophet's ﷺ love for him
 

@@ -52,7 +52,7 @@ His companions dug a grave for him, but in the morning the earth had cast him ou
 
 ## The judgment at Ḥunayn
 
-The blood of ʿĀmir came before the Prophet ﷺ during the campaign of [[Ghazwat Ḥunayn|Ḥunayn]].[^s6.191] After the noon prayer one day, ʿUyaynah b. Ḥiṣn, then chief of Qays, demanded vengeance for it, while al-Aqraʿ b. Ḥābis defended Muḥallim because of his standing in Khindif. The Prophet ﷺ pressed the people until they accepted the blood money, fifty at once and fifty on the return to Madīnah.[^s5.339]
+The blood of ʿĀmir came before the Prophet ﷺ during the campaign of [[Ghazwat Ḥunayn|Ḥunayn]].[^s6.191] After the noon prayer one day, [[ʿUyaynah b. Ḥiṣn]], then chief of Qays, demanded vengeance for it, while al-Aqraʿ b. Ḥābis defended Muḥallim because of his standing in Khindif. The Prophet ﷺ pressed the people until they accepted the blood money, fifty at once and fifty on the return to Madīnah.[^s5.339]
 
 In the account of that day, Muḥallim then sat before him weeping, declared his repentance and asked him to seek forgiveness for him. The Prophet ﷺ said in a loud voice that carried to the people, "O Allāh, do not forgive Muḥallim," repeated it up to a third time, and told him to rise from before him. Ḍamrah al-Sulamī, who was present, related that they used to say among themselves that the Prophet ﷺ had moved his lips in asking forgiveness for him, but wished to teach people the weight of blood before Allāh.[^s5.340]
 

@@ -66,7 +66,7 @@ In another report al-Ṭufayl stayed in his people's land, calling them to Islam
 
 In Shawwāl of 8 AH, when the Prophet ﷺ intended to march to [[al-Ṭāʾif]], he sent al-Ṭufayl to destroy Dhū al-Kaffayn, a wooden idol that had belonged to ʿAmr b. Ḥumamah al-Dawsī. He ordered him to seek reinforcement from his people and to meet him at al-Ṭāʾif. Al-Ṭufayl went quickly, destroyed the idol and set it alight, saying: «يا ذا الكفين لست من عبادكا» ("O Dhū al-Kaffayn, I am not one of your worshippers"), adding "our birth is older than yours" and that he had stuffed fire into its heart.[^s6.210]
 
-Four hundred of his people came down with him in haste and reached the Prophet ﷺ at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] four days after his arrival.[^s6.210] It is said that al-Ṭufayl brought a catapult and testudos (covered siege devices used to approach and breach walls), though others name Yazīd b. Zamʿah or Khālid b. Saʿīd.[^s5.385][^s6.210] When the people of al-Azd were asked who would carry their banner, al-Ṭufayl named al-Nuʿmān b. al-Rāziyah al-Lahbī, who used to carry it in the Jāhiliyyah, and the answer was approved.[^s6.210]
+Four hundred of his people came down with him in haste and reached the Prophet ﷺ at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] four days after his arrival.[^s6.210] It is said that al-Ṭufayl brought a catapult and testudos (covered siege devices used to approach and breach walls), though others name Yazīd b. Zamʿah or [[Khālid b. Saʿīd]].[^s5.385][^s6.210] When the people of al-Azd were asked who would carry their banner, al-Ṭufayl named al-Nuʿmān b. al-Rāziyah al-Lahbī, who used to carry it in the Jāhiliyyah, and the answer was approved.[^s6.210]
 
 ## Later life and death
 

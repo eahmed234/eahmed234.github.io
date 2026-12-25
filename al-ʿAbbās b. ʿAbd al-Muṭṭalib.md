@@ -72,7 +72,7 @@ Al-ʿAbbās used to visit [[al-Madīnah al-Munawwarah|Madīnah]] as a trader.[^s
 
 ## Islam
 
-The date of his Islam is disputed. According to the historians he accepted it early and concealed it.[^s11.98] His servant [[Abū Rāfiʿ]] ﵁ related that Islam had entered the household, that al-ʿAbbās and his wife Umm al-Faḍl ﵂ had accepted it,[^s4.66] and that al-ʿAbbās concealed it because he stood in awe of his people, among whom much of his wealth was spread.[^s4.67] It is said that he accepted Islam before Badr and wrote to the Prophet ﷺ with news of the polytheists; that the Muslims in Makkah drew strength from him; and that when he wished to join the Prophet ﷺ, the Prophet ﷺ wrote to him that his staying in Makkah was better for him.[^s11.98] It is also said that he accepted Islam on the day of Badr. Another view places it before the conquest of [[Ghazwat Khaybar|Khaybar]], and holds that he declared it on the day of the conquest of Makkah.[^s11.98]
+The date of his Islam is disputed. According to the historians he accepted it early and concealed it.[^s11.98] His servant [[Abū Rāfiʿ]] ﵁ related that Islam had entered the household, that al-ʿAbbās and his wife [[Umm al-Faḍl]] ﵂ had accepted it,[^s4.66] and that al-ʿAbbās concealed it because he stood in awe of his people, among whom much of his wealth was spread.[^s4.67] It is said that he accepted Islam before Badr and wrote to the Prophet ﷺ with news of the polytheists; that the Muslims in Makkah drew strength from him; and that when he wished to join the Prophet ﷺ, the Prophet ﷺ wrote to him that his staying in Makkah was better for him.[^s11.98] It is also said that he accepted Islam on the day of Badr. Another view places it before the conquest of [[Ghazwat Khaybar|Khaybar]], and holds that he declared it on the day of the conquest of Makkah.[^s11.98]
 
 ## Badr
 
@@ -88,7 +88,7 @@ Captives including al-ʿAbbās said that they had been Muslims and had come out 
 
 ## Between Badr and the Conquest
 
-Before [[Ghazwat Uḥud|Uḥud]] he wrote from Makkah to warn the Prophet ﷺ that Quraysh were gathering an army. The letter, carried by a man of [[Banū Ghifār]], reached him at Qubāʾ.[^s4.182]
+Before [[Ghazwat Uḥud|Uḥud]] he wrote from Makkah to warn the Prophet ﷺ that Quraysh were gathering an army. The letter, carried by a man of [[Banū Ghifār]], reached him at [[Qubāʾ]].[^s4.182]
 
 After the conquest of [[Ghazwat Khaybar|Khaybar]], al-Ḥajjāj b. ʿIlāṭ ﵁ was given leave to say what he wished in order to recover his property in Makkah, and spread word there that the Muslims had been overrun.[^s11.96][^s11.97] Al-ʿAbbās was so stricken that he could not stand. He sent a servant to al-Ḥajjāj, who replied privately that the news was what would gladden him, and al-ʿAbbās leapt up in joy. Al-Ḥajjāj told him that the Prophet ﷺ had conquered [[Khaybar]] and asked him to conceal it for three days. After these, al-ʿAbbās went to the gatherings of Quraysh and announced the victory, and the Muslims rejoiced.[^s11.97] He freed the servant who had brought him the good tidings.[^s5.140]
 

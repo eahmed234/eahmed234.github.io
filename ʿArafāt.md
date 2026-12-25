@@ -35,11 +35,11 @@ The market of Dhū al-Majāz, held before Islam, was a *farsakh* from ʿArafāt,
 
 ## Ibrāhīm and the name
 
-According to Abū Jahm, Jibrīl took Ibrāhīm and Ismāʿīl to ʿArafah and showed them its markers. Ibrāhīm, who had known the place before, said "I have recognised it" (*ʿaraftu*), and so it was named ʿArafāt.[^s1.158] The two stood supplicating there until the sun had set, then left on foot for Jamʿ.[^s1.159]
+According to Abū Jahm, [[Jibrīl]] took Ibrāhīm and Ismāʿīl to ʿArafah and showed them its markers. Ibrāhīm, who had known the place before, said "I have recognised it" (*ʿaraftu*), and so it was named ʿArafāt.[^s1.158] The two stood supplicating there until the sun had set, then left on foot for Jamʿ.[^s1.159]
 
 ## Quraysh and the standing
 
-The other Arabs passed beyond al-Muzdalifah and stood at ʿArafāt, but [[Quraysh]] stood at al-Muzdalifah because it is part of the Ḥaram, saying: "We are the people of Allāh's Ḥaram, so we do not leave it."[^musl1218b] Jubayr b. Muṭʿim, looking for a lost camel on the Day of ʿArafah, saw the Prophet ﷺ standing at ʿArafah with the people and wondered what one of the Ḥums, among whom Quraysh were counted, was doing there.[^bukh1664][^musl1220]
+The other Arabs passed beyond al-Muzdalifah and stood at ʿArafāt, but [[Quraysh]] stood at al-Muzdalifah because it is part of the Ḥaram, saying: "We are the people of Allāh's Ḥaram, so we do not leave it."[^musl1218b] [[Jubayr b. Muṭʿim]], looking for a lost camel on the Day of ʿArafah, saw the Prophet ﷺ standing at ʿArafah with the people and wondered what one of the Ḥums, among whom Quraysh were counted, was doing there.[^bukh1664][^musl1220]
 
 The polytheists used to move on from ʿArafāt while the sun was still on the mountain tops. In his sermon at ʿArafāt in the Farewell Pilgrimage the Prophet ﷺ contrasted this with his own practice: "and we move on after it has set".[^s8.470]
 

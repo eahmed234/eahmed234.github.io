@@ -29,7 +29,7 @@ Iblīs sets his throne on the water and sends out his detachments, and those nea
 
 ## At the Prophet's birth
 
-Iblīs is reported to have cried out four times: when he was cursed, when he was cast down, when the Prophet ﷺ was born, and when the Opening of the Book (al-Fātiḥah) was sent down. He used to pass through the seven heavens; at the birth of ʿĪsā ﵊ he was barred from three of them, and at the [[Mawlid al-Nabī|birth of the Prophet]] ﷺ from all seven.[^s1.350] At that birth he said that a child had been born who would ruin their affair, and his troops suggested that he go and drive the child mad. When he drew near, Jibrīl ﵊ struck him with his foot and he fell at ʿAdan.[^s1.350]
+Iblīs is reported to have cried out four times: when he was cursed, when he was cast down, when the Prophet ﷺ was born, and when the Opening of the Book (al-Fātiḥah) was sent down. He used to pass through the seven heavens; at the birth of ʿĪsā ﵊ he was barred from three of them, and at the [[Mawlid al-Nabī|birth of the Prophet]] ﷺ from all seven.[^s1.350] At that birth he said that a child had been born who would ruin their affair, and his troops suggested that he go and drive the child mad. When he drew near, [[Jibrīl]] ﵊ struck him with his foot and he fell at ʿAdan.[^s1.350]
 
 ## In Makkah
 

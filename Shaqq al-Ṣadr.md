@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (1:386–399; 2:58–66)"
 
 *The opening of the Prophet's chest and the removal of Shayṭān's portion*
 
-*Shaqq al-Ṣadr*, the splitting of the chest, befell [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ as a small child in the care of his wet-nurse [[Ḥalīmah al-Saʿdiyyah]] among [[Banū Saʿd]].[^s1.388][^s2.59] Jibrīl ﵊ came to him while he was playing with other boys, opened over his heart, drew from it a clot that he called Shayṭān's portion, washed the heart and returned it to its place.[^musl161] Ḥalīmah then took him back to his mother.[^s1.390] One explanation of the opening in childhood is that it was so that he would grow up fully protected from Shayṭān.[^s2.66] His chest was opened again later in his life, including on the night of the [[al-Isrāʾ wal-Miʿrāj|Isrāʾ]].[^s2.59][^s2.62]
+*Shaqq al-Ṣadr*, the splitting of the chest, befell [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ as a small child in the care of his wet-nurse [[Ḥalīmah al-Saʿdiyyah]] among [[Banū Saʿd]].[^s1.388][^s2.59] [[Jibrīl]] ﵊ came to him while he was playing with other boys, opened over his heart, drew from it a clot that he called Shayṭān's portion, washed the heart and returned it to its place.[^musl161] Ḥalīmah then took him back to his mother.[^s1.390] One explanation of the opening in childhood is that it was so that he would grow up fully protected from Shayṭān.[^s2.66] His chest was opened again later in his life, including on the night of the [[al-Isrāʾ wal-Miʿrāj|Isrāʾ]].[^s2.59][^s2.62]
 
 ## Background
 

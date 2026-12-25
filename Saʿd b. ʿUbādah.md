@@ -60,7 +60,7 @@ His sons [[Qays b. Saʿd b. ʿUbādah|Qays]], Saʿīd and Isḥāq and his grand
 
 ## Al-ʿAqabah and the hijrah
 
-Saʿd was present at al-ʿAqabah and was one of the *nuqabāʾ*.[^i3.55] When the news of the pledge was confirmed and pursuers set out from [[Minā]], they overtook him at Adhākhir; [[al-Mundhir b. ʿAmr]], also a *naqīb*, escaped them. They tied Saʿd's hands to his neck with the strap of his saddle and brought him into [[Makkah al-Mukarramah|Makkah]], beating him and dragging him by his hair. He had been accustomed to protect the trade of Jubayr b. Muṭʿim and al-Ḥārith b. Ḥarb in his own country, and on a man's advice he called out their names; the two came and freed him.[^s3.207]
+Saʿd was present at al-ʿAqabah and was one of the *nuqabāʾ*.[^i3.55] When the news of the pledge was confirmed and pursuers set out from [[Minā]], they overtook him at Adhākhir; [[al-Mundhir b. ʿAmr]], also a *naqīb*, escaped them. They tied Saʿd's hands to his neck with the strap of his saddle and brought him into [[Makkah al-Mukarramah|Makkah]], beating him and dragging him by his hair. He had been accustomed to protect the trade of [[Jubayr b. Muṭʿim]] and al-Ḥārith b. Ḥarb in his own country, and on a man's advice he called out their names; the two came and freed him.[^s3.207]
 
 By his own account, he went to Ḥaḍramawt on business after the pledge, and learned that the Prophet ﷺ had emigrated only from a voice he heard one night on the way back.[^s3.251] When the Prophet ﷺ entered Madīnah and passed Banū Sāʿidah, Saʿd, al-Mundhir b. ʿAmr and [[Abū Dujānah]] invited him to stay with them. He answered: "Abū Thābit, let her go her way, for she is under command," meaning his she-camel.[^s3.272]
 

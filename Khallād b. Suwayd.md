@@ -47,7 +47,7 @@ The Prophet ﷺ said: "He has the reward of two martyrs."[^i2.286] Nubātah was 
 
 Al-ʿAskarī took Khallād b. Suwayd and Khallād b. al-Sāʾib b. Thaʿlabah to be one man, about whose father's name there was a difference.[^i2.286]
 
-A ḥadīth in which Jibrīl ﵊ tells the Prophet ﷺ, «كن عجاجا ثجاجا», is transmitted through Ibrāhīm b. Khallād b. Suwayd from his father; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that it has a defect and that Ibrāhīm's hearing from his father is not sound.[^i2.286][^i1.322] Ibn Mandah says that Ibrāhīm came to the Prophet ﷺ as a child. Al-Dimyāṭī holds that Ibrāhīm was a son of Khallād b. al-Sāʾib and so Khallād's great-grandson, while Ibn Ḥajar allows that he may have been a brother of al-Sāʾib.[^i1.322]
+A ḥadīth in which [[Jibrīl]] ﵊ tells the Prophet ﷺ, «كن عجاجا ثجاجا», is transmitted through Ibrāhīm b. Khallād b. Suwayd from his father; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that it has a defect and that Ibrāhīm's hearing from his father is not sound.[^i2.286][^i1.322] Ibn Mandah says that Ibrāhīm came to the Prophet ﷺ as a child. Al-Dimyāṭī holds that Ibrāhīm was a son of Khallād b. al-Sāʾib and so Khallād's great-grandson, while Ibn Ḥajar allows that he may have been a brother of al-Sāʾib.[^i1.322]
 
 Ibn Ḥajar judges the preserved version of the ḥadīth to be the one that al-Thawrī and [[Mūsā b. ʿUqbah]] transmit with a chain going back to Zayd b. Khālid al-Juhanī.[^i1.322]
 

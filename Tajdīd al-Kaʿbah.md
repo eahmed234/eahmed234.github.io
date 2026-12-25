@@ -35,7 +35,7 @@ A great serpent used to come out of the well into which offerings to the Kaʿbah
 
 ## Lawful wealth and the shares of the clans
 
-When they had resolved to build, Abū Wahb b. ʿAmr b. ʿĀʾidh, of [[Banū Makhzūm]], stood up; [[Ibn Isḥāq]] and [[Ibn Hishām]] differ over the line above ʿĀʾidh. He was a man of standing and the maternal uncle of the Prophet's ﷺ father.[^s2.169][^s2.170] He took up a stone of the Kaʿbah, and it leapt from his hand back to its place. He then told Quraysh to put into the building only what was good of their earnings: no hire of a prostitute, no proceeds of usury and nothing wrongfully taken from anyone. Some ascribe these words to al-Walīd b. al-Mughīrah.[^s2.170]
+When they had resolved to build, Abū Wahb b. ʿAmr b. ʿĀʾidh, of [[Banū Makhzūm]], stood up; [[Ibn Isḥāq]] and [[Ibn Hishām]] differ over the line above ʿĀʾidh. He was a man of standing and the maternal uncle of the Prophet's ﷺ father.[^s2.169][^s2.170] He took up a stone of the Kaʿbah, and it leapt from his hand back to its place. He then told Quraysh to put into the building only what was good of their earnings: no hire of a prostitute, no proceeds of usury and nothing wrongfully taken from anyone. Some ascribe these words to [[al-Walīd b. al-Mughīrah]].[^s2.170]
 
 Quraysh then divided the work. The side of the door went to Banū ʿAbd Manāf and [[Banū Zuhrah|Zuhrah]]; the wall between the Black Corner and the Yamanī Corner to Makhzūm and the clans of Quraysh who joined them; the back to [[Banū Jumaḥ]] and [[Banū Sahm]]; and the side of the Ḥijr, which is al-Ḥaṭīm, to [[Banū ʿAbd al-Dār]], Banū Asad b. ʿAbd al-ʿUzzā and [[Banū ʿAdī]].[^s2.170]
 

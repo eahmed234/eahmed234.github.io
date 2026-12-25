@@ -32,7 +32,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 # Ghazwat Dhī Qarad (غزوة ذي قرد)
 *The expedition of Dhū Qarad, also called al-Ghābah*
 
-**Ghazwat Dhī Qarad**, also called the expedition of al-Ghābah, was the pursuit of horsemen of [[Ghaṭafān]] who had raided the milch camels of the [[Muḥammad b. ʻAbdullah|Messenger of Allāh]] ﷺ under ʿUyaynah b. Ḥiṣn al-Fazārī.[^s5.95] [[Salamah b. al-Akwaʿ]] ﵁ chased the raiders on foot and recovered camels from them before the Prophet ﷺ arrived with his Companions.[^bukh4194][^musl1806][^s5.98] The Prophet ﷺ stayed at the water of Dhū Qarad a day and a night and then returned to Madīnah.[^s5.102] It is disputed whether the expedition took place before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] or after it, shortly before [[Ghazwat Khaybar|Khaybar]].[^s5.106]
+**Ghazwat Dhī Qarad**, also called the expedition of al-Ghābah, was the pursuit of horsemen of [[Ghaṭafān]] who had raided the milch camels of the [[Muḥammad b. ʻAbdullah|Messenger of Allāh]] ﷺ under [[ʿUyaynah b. Ḥiṣn]] al-Fazārī.[^s5.95] [[Salamah b. al-Akwaʿ]] ﵁ chased the raiders on foot and recovered camels from them before the Prophet ﷺ arrived with his Companions.[^bukh4194][^musl1806][^s5.98] The Prophet ﷺ stayed at the water of Dhū Qarad a day and a night and then returned to Madīnah.[^s5.102] It is disputed whether the expedition took place before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] or after it, shortly before [[Ghazwat Khaybar|Khaybar]].[^s5.106]
 
 ## The raid
 

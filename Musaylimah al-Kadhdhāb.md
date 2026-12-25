@@ -56,7 +56,7 @@ When the Prophet ﷺ died, Musaylimah claimed that the affair was now his alone,
 
 [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ had sent [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] ﵁ and [[Shuraḥbīl b. Ḥasanah]] ﵁ against Musaylimah, but they could not withstand Banū Ḥanīfah, who numbered some forty thousand fighters.[^b9.465][^b9.466] ʿIkrimah attacked before Shuraḥbīl arrived and suffered a reverse.[^b9.466] Abū Bakr sent [[Khālid b. al-Walīd]] ﵁ with the Muslims in full strength, Thābit b. Qays being over the [[al-Anṣār|Anṣār]].[^b9.465] Musaylimah camped at ʿAqrabāʾ, with al-Muḥakkam b. al-Ṭufayl and al-Rajjāl b. ʿUnfuwah over the wings of his army. Al-Rajjāl had testified that he had heard the Prophet ﷺ say that Musaylimah had been made a partner with him,[^b9.466] a testimony that was a lie.[^b9.507]
 
-The Muslims drove Banū Ḥanīfah into the walled garden called the Garden of Death, where Musaylimah was.[^b9.469] [[al-Barāʾ b. Mālik]] ﵁ had himself lifted over its wall and fought at the gate until he opened it, and the Muslims entered.[^b9.469] Nearly ten thousand of Musaylimah's men were killed in the garden and on the field (it is also said twenty-one thousand), and six hundred Muslims, or, it is said, five hundred.[^b9.470]
+The Muslims drove Banū Ḥanīfah into the walled garden called the Garden of Death, where Musaylimah was.[^b9.469] [[al-Barāʾ b. Mālik|Al-Barāʾ b. Mālik]] ﵁ had himself lifted over its wall and fought at the gate until he opened it, and the Muslims entered.[^b9.469] Nearly ten thousand of Musaylimah's men were killed in the garden and on the field (it is also said twenty-one thousand), and six hundred Muslims, or, it is said, five hundred.[^b9.470]
 
 ## Death
 

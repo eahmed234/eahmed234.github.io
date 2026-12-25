@@ -99,7 +99,7 @@ At [[Ghazwat Khaybar|Khaybar]] he announced that anyone with a weak or unruly mo
 
 In one report of [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ entered the Kaʿbah, and at his order Bilāl gave the dawn adhān from its roof; [[ʿIkrimah b. Abī Jahl]], [[Ṣafwān b. Umayyah]] and Khālid b. Asīd, who became Muslims later, spoke against it. Ibn Abī Awfā ﵁, however, said that the Prophet ﷺ did not enter the Kaʿbah during that ʿUmrah.[^s5.193]
 
-At the [[Fatḥ Makkah|Conquest of Makkah]] the Prophet ﷺ sent him to [[ʿUthmān b. Ṭalḥah]] for the key of the Kaʿbah.[^s5.237] Bilāl entered the Kaʿbah with the Prophet ﷺ, [[Usāmah b. Zayd]] and ʿUthmān, and later told [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] that the Prophet ﷺ had prayed inside between the two pillars.[^musl1329] At noon the Prophet ﷺ ordered him to call the adhān on top of the Kaʿbah, to vex the polytheists, while [[Quraysh]] were on the mountain tops.[^s5.248] Some of them scorned "this black man" and "the slave of Banū Jumaḥ". Jibrīl told the Prophet ﷺ, who informed them that he knew what they had said.[^s5.249]
+At the [[Fatḥ Makkah|Conquest of Makkah]] the Prophet ﷺ sent him to [[ʿUthmān b. Ṭalḥah]] for the key of the Kaʿbah.[^s5.237] Bilāl entered the Kaʿbah with the Prophet ﷺ, [[Usāmah b. Zayd]] and ʿUthmān, and later told [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] that the Prophet ﷺ had prayed inside between the two pillars.[^musl1329] At noon the Prophet ﷺ ordered him to call the adhān on top of the Kaʿbah, to vex the polytheists, while [[Quraysh]] were on the mountain tops.[^s5.248] Some of them scorned "this black man" and "the slave of Banū Jumaḥ". [[Jibrīl]] told the Prophet ﷺ, who informed them that he knew what they had said.[^s5.249]
 
 ### Ḥunayn, Tabūk and the Farewell Pilgrimage
 

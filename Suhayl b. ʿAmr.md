@@ -91,7 +91,7 @@ During [[ʿUmrat al-Qaḍāʾ]], Suhayl and men with him covered their faces whe
 
 ## The Conquest of Makkah and his Islam
 
-In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ said on the night he drew near Makkah that there were four of Quraysh whom he held too good for polytheism and for whom he desired Islam: ʿAttāb b. Asīd, Jubayr b. Muṭʿim, [[Ḥakīm b. Ḥizām]] and Suhayl.[^s5.219] Suhayl joined Ṣafwān and [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] in calling for resistance and gathering people,[^s5.227] and was with them at al-Khandamah.[^s5.228]
+In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ said on the night he drew near Makkah that there were four of Quraysh whom he held too good for polytheism and for whom he desired Islam: ʿAttāb b. Asīd, [[Jubayr b. Muṭʿim]], [[Ḥakīm b. Ḥizām]] and Suhayl.[^s5.219] Suhayl joined Ṣafwān and [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] in calling for resistance and gathering people,[^s5.227] and was with them at al-Khandamah.[^s5.228]
 
 When the Prophet ﷺ entered the city, Suhayl shut himself in his house and sent ʿAbdullāh to ask for his safety, fearing he would be killed. The Prophet ﷺ granted it: «هو آمن بأمان الله فليظهر» ("He is safe by the safety of Allāh, so let him show himself").[^s5.250] He told those around him not to stare hard at Suhayl, who had sense and honour, and one like him was not ignorant of Islam. Suhayl remarked that the Prophet ﷺ had been dutiful both when young and when grown, and he went about in safety.[^s5.250]
 

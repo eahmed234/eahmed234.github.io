@@ -43,7 +43,7 @@ The Prophet ﷺ marched until he fell upon their livestock and herdsmen, and too
 
 ## Return
 
-The Prophet ﷺ returned to Madīnah on the twentieth of Rabīʿ al-Ākhir. On the way he made a truce with ʿUyaynah b. Ḥiṣn al-Fazārī, whose own country was stricken by drought, allowing him to graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] Taghlamīn is a place among Banū Fazārah, and al-Marāḍ a place or valley thirty-six miles from Madīnah.[^s4.343]
+The Prophet ﷺ returned to Madīnah on the twentieth of Rabīʿ al-Ākhir. On the way he made a truce with [[ʿUyaynah b. Ḥiṣn]] al-Fazārī, whose own country was stricken by drought, allowing him to graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] Taghlamīn is a place among Banū Fazārah, and al-Marāḍ a place or valley thirty-six miles from Madīnah.[^s4.343]
 
 ## Date and place among the expeditions
 

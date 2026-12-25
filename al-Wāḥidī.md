@@ -37,7 +37,7 @@ His works include *al-Basīṭ*, *al-Wasīṭ*, *al-Wajīz*, *Asbāb al-Nuzūl*,
 
 *Asbāb al-Nuzūl* contains a report that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ accompanied [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ on his journey to al-Shām. They halted at a place with a lote tree, and the Prophet ﷺ sat in its shade while Abū Bakr went to ask about religion.[^s2.161] A monk asked him who the man in the shade of the tree was, and on hearing that it was Muḥammad b. ʿAbdullāh b. ʿAbd al-Muṭṭalib said: "By Allāh, this is a prophet." He added that no one had sat in its shade after ʿĪsā b. Maryam ﵊ but Muḥammad.[^s2.162]
 
-Al-Wāḥidī was also among those who transmitted, by routes from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the account that al-Walīd b. al-Mughīrah heard the Prophet ﷺ recite Sūrat Ghāfir in the mosque when it was revealed, and then went to the gathering of [[Banū Makhzūm]].[^s2.354]
+Al-Wāḥidī was also among those who transmitted, by routes from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, the account that [[al-Walīd b. al-Mughīrah]] heard the Prophet ﷺ recite Sūrat Ghāfir in the mosque when it was revealed, and then went to the gathering of [[Banū Makhzūm]].[^s2.354]
 
 ## Explanations in tafsīr
 

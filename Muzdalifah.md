@@ -37,7 +37,7 @@ Al-Mashʿar al-Ḥarām is said to be Quzaḥ, the mountain in Muzdalifah, and i
 
 ## Before Islam
 
-It is reported that Ibrāhīm and Ismāʿīl ﵉, shown the rites by Jibrīl ﵊, came on foot from ʿArafah to Jamʿ, prayed the sunset and night prayers there and stayed the night. When dawn broke they stood on Quzaḥ, and when it was light, before sunrise, they went on to Muḥassir and hurried across it.[^s1.159]
+It is reported that Ibrāhīm and Ismāʿīl ﵉, shown the rites by [[Jibrīl]] ﵊, came on foot from ʿArafah to Jamʿ, prayed the sunset and night prayers there and stayed the night. When dawn broke they stood on Quzaḥ, and when it was light, before sunrise, they went on to Muḥassir and hurried across it.[^s1.159]
 
 Among Arabs who had turned to idols, some practices from the time of Ibrāhīm ﵊ survived, among them standing at ʿArafah and Muzdalifah.[^s2.178] [[Quraysh]] and those born of them, known as the Ḥums, moved on from Jamʿ while the rest of the people moved on from ʿArafāt.[^bukh1665] Quraysh stood at Muzdalifah because it belongs to the Ḥaram, saying that they were the people of Allāh's Ḥaram and did not leave it.[^musl1218b] The verse "Then pour forth from where the people poured forth" was revealed about the Ḥums.[^bukh1665]
 

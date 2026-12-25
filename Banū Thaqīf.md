@@ -56,7 +56,7 @@ He stayed ten days, or, it is said, a month, and spoke to all their nobles, but 
 
 ## Allies of Quraysh at al-Ḥudaybiyah
 
-When [[Quraysh]] went out to Baldaḥ to keep the Prophet ﷺ from Makkah in the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], Thaqīf rallied with them.[^s5.36] ʿUrwah b. Masʿūd al-Thaqafī, who later became Muslim, went to the Prophet ﷺ on behalf of Quraysh.[^s5.43][^s5.44] On his return he told them that he had visited Kisrā, Qayṣar and the Negus and had never seen a king so honoured by his companions as Muḥammad was.[^s5.45] When Quraysh resolved to turn the Muslims back that year, ʿUrwah and his followers left for al-Ṭāʾif.[^s5.45]
+When [[Quraysh]] went out to Baldaḥ to keep the Prophet ﷺ from Makkah in the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], Thaqīf rallied with them.[^s5.36] [[ʿUrwah b. Masʿūd al-Thaqafī]], who later became Muslim, went to the Prophet ﷺ on behalf of Quraysh.[^s5.43][^s5.44] On his return he told them that he had visited Kisrā, Qayṣar and the Negus and had never seen a king so honoured by his companions as Muḥammad was.[^s5.45] When Quraysh resolved to turn the Muslims back that year, ʿUrwah and his followers left for al-Ṭāʾif.[^s5.45]
 
 ## Ḥunayn
 
@@ -99,7 +99,7 @@ After Thaqīf had accepted Islam and given allegiance, the delegations of the Ar
 
 ## Disputes
 
-**The journey to al-Ṭāʾif.** [[Mūsā b. ʿUqbah]], [[Ibn Isḥāq]] and others say that the Prophet ﷺ went alone and on foot; in a report of Jubayr b. Muṭʿim in [[Ibn Saʿd]], Zayd was with him, in Shawwāl of "the year ten".[^s2.438]
+**The journey to al-Ṭāʾif.** [[Mūsā b. ʿUqbah]], [[Ibn Isḥāq]] and others say that the Prophet ﷺ went alone and on foot; in a report of [[Jubayr b. Muṭʿim]] in [[Ibn Saʿd]], Zayd was with him, in Shawwāl of "the year ten".[^s2.438]
 
 **The man he addressed.** A report of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, given in the account of this journey, has the Prophet ﷺ say that the hardest thing he met from her people was on the day of al-ʿAqabah, when he offered himself to "Ibn ʿAbd Yālīl b. ʿAbd Kulāl".[^s2.440][^bukh3231] Ibn ʿAbd Yālīl was named Kinānah, or, it is said, Masʿūd. The writers on the campaigns say that the Prophet ﷺ spoke to ʿAbd Yālīl himself, and the genealogists that ʿAbd Kulāl was his brother, not his father.[^s2.442] The editors of Muslim take "your people" to mean Quraysh and place the day of al-ʿAqabah at [[Minā]].[^musl1795]
 

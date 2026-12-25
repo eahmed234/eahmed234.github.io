@@ -42,7 +42,7 @@ They were tied by marriage to the Prophet's ﷺ family: Fāṭimah bint ʿAmr b.
 
 When a man of Zubayd was denied payment for his goods by al-ʿĀṣī b. Wāʾil al-Sahmī, he appealed to al-Aḥlāf, namely [[Banū ʿAbd al-Dār]], Makhzūm, Jumaḥ and Sahm. They refused to help him and drove him off. This led to [[Ḥilf al-Fuḍūl]], a pact made by other clans of Quraysh.[^s2.154]
 
-When Quraysh rebuilt the Kaʿbah, the stretch between the Black Corner and the Yamanī Corner fell to Banū Makhzūm and the clans that joined them. [[Ibn Isḥāq]] reports that al-Walīd b. al-Mughīrah, of the clan, was the one who began pulling down the old structure.[^s2.170] Some transmitters assert that when the clans quarrelled over who should set the Black Stone in place, it was Abū Umayyah b. al-Mughīrah, then the oldest man of Quraysh, who proposed that the first to enter the mosque judge between them. That man was the Prophet ﷺ.[^s2.171]
+When Quraysh rebuilt the Kaʿbah, the stretch between the Black Corner and the Yamanī Corner fell to Banū Makhzūm and the clans that joined them. [[Ibn Isḥāq]] reports that [[al-Walīd b. al-Mughīrah]], of the clan, was the one who began pulling down the old structure.[^s2.170] Some transmitters assert that when the clans quarrelled over who should set the Black Stone in place, it was Abū Umayyah b. al-Mughīrah, then the oldest man of Quraysh, who proposed that the first to enter the mosque judge between them. That man was the Prophet ﷺ.[^s2.171]
 
 ## Opposition in Makkah
 
