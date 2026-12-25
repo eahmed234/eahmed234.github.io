@@ -18,45 +18,46 @@ tags:
   - madinan_era
   - diplomacy
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (11:344–374); Ṣaḥīḥ al-Bukhārī, nos. 7, 4344, 4424; Ṣaḥīḥ Muslim, no. 1774"
+primary_source: "[[Subul al-Hudā war-Rashād]] (6:5–6, 229; 11:344–376); Ṣaḥīḥ al-Bukhārī, nos. 7, 4344, 4424; Ṣaḥīḥ Muslim, no. 1774"
 ---
 
 # Rusul al-Nabī (رسل النبي ﷺ)
 
 *The messengers whom the Prophet ﷺ sent to kings, chiefs and peoples*
 
-The envoys of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ were the men he sent to rulers, tribes and regions, to many of them with letters calling them to Islam.[^s11.344] He wrote to Kisrā, to Qayṣar, to the Negus and to every tyrant (*jabbār*), calling them to Allāh.[^musl1774] Other envoys collected the *ṣadaqah* (alms due), governed or taught, and some were sent against those who claimed prophethood.[^s11.347][^s11.367][^s11.374] The texts of the letters and the replies to them are treated in [[Kutub al-Nabī ﷺ ilā al-Mulūk]].
+The envoys of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ were the men he sent out with his letters and on his missions. He sent messengers to the kings with letters calling them to Islam,[^s11.344] and he wrote to Kisrā, to Qayṣar, to the Negus and to every tyrant (*jabbār*), calling them to Allāh.[^musl1774] Other envoys collected the *ṣadaqah* (alms due), governed or taught, and some were sent against those who claimed prophethood.[^s11.347][^s11.367][^s11.374] The texts of the letters and the replies to them are treated in [[Kutub al-Nabī ﷺ ilā al-Mulūk]].
 
 ## The dispatch to the kings
 
 When the Prophet ﷺ returned from [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] in Dhū al-Ḥijjah of year six, he sent messengers to the kings with letters. Told that kings read no letter unless it was sealed, he took a silver ring engraved "Muḥammad Rasūl Allāh" and sealed the letters with it. Six men set out on one day in al-Muḥarram of year seven, and each came to speak the language of the people to whom he was sent.[^s11.344] He ordered his envoys to give sincere counsel to the servants of Allāh.[^s11.344]
 
-He also addressed his Companions from the pulpit, telling them that he was sending some of them to the kings of the non-Arabs and that they should not differ over him as the Children of Israel had differed over ʿĪsā ﵊.[^s11.345][^s11.346] When ʿĪsā, he said, sent his disciples to the kings, those sent near were content and those sent far were unwilling, until each came to speak the language of the people he was sent to. The [[al-Muhājirūn|Muhājirūn]] answered that they would never differ with him, and asked him to command them and send them.[^s11.346]
+He also addressed his Companions from the pulpit, telling them that he was sending some of them to the kings of the non-Arabs and that they should not differ over him as the Children of Israel had differed over ʿĪsā ﵊.[^s11.345][^s11.346] Allāh, he said, had revealed to ʿĪsā that he should send to the kings of the earth, and ʿĪsā sent his disciples; those sent near were content, while those sent far were unwilling, saying that they did not know the speech of the people well. ʿĪsā complained to Allāh that they had differed over him, Allāh told him that He would suffice him, and each came to speak the language of those to whom he was sent. The [[al-Muhājirūn|Muhājirūn]] answered that they would never differ with him, and asked him to command them and send them.[^s11.346]
 
 ## To the Romans
 
-Diḥyah b. Khalīfah al-Kalbī ﵁, who had accepted Islam early and whose form [[Jibrīl]] ﵊ used to take when he came to the Prophet ﷺ,[^s11.352] carried the letter to [[Hiraql]] (Heraclius). He gave it to the governor of Buṣrā, who passed it to Heraclius.[^bukh7] Heraclius, then at Īliyāʾ, questioned Abū Sufyān about the Prophet ﷺ before having the letter read. It called him to Islam: "Accept Islam and you will be safe; Allāh will give you your reward twice."[^bukh7] It also quoted the verse of [[Sūrat Āl ʿImrān|Āl ʿImrān]] calling the People of the Book to "a word equal between us and you".[^s11.353] Al-Zuhrī said that the letters to the kings were of one text and that all contained this verse.[^s11.366] In the longer account Heraclius kissed the letter and put it away in a casket, but when the great men of the Romans recoiled from his call to follow the Prophet ﷺ, he told them he had only been testing them.[^s11.354][^s11.355] Ḥassān b. Salamah is also named as sent to Qayṣar with Diḥyah.[^s11.350]
+Diḥyah b. Khalīfah al-Kalbī ﵁, who had accepted Islam early and whose form [[Jibrīl]] ﵊ used to take when he came to the Prophet ﷺ,[^s11.352] carried the letter meant for [[Hiraql]] (Heraclius). It was sent with him to the governor of Buṣrā, who passed it to Heraclius. Heraclius, then at Īliyāʾ, questioned [[Abū Sufyān b. Ḥarb|Abū Sufyān]] about the Prophet ﷺ and then had the letter read. It called him to Islam, "Accept Islam and you will be safe; Allāh will give you your reward twice", and quoted the verse calling the People of the Book to "a word equal between us and you".[^bukh7] The letters to the kings were of one text, and all contained this verse of [[Sūrat Āl ʿImrān|Āl ʿImrān]].[^s11.366] Heraclius kissed the letter, folded it in brocade and silk and put it in a casket.[^s11.354] Later, at Ḥimṣ, he asked the great men of the Romans whether they would pledge allegiance to this prophet; when they bolted for the doors, he told them that he had only been testing their firmness in their religion.[^bukh7] Ḥassān b. Salamah is also named as sent to Qayṣar with Diḥyah.[^s11.350]
 
 [[al-Ḥārith b. ʿUmayr al-Azdī|Al-Ḥārith b. ʿUmayr al-Azdī]] ﵁ was sent to the king of the Romans, or, it is said, to the lord of Buṣrā. Shuraḥbīl b. ʿAmr al-Ghassānī killed him, and the Prophet ﷺ sent an expedition to [[Ghazwat Muʾtah|Muʾtah]] on his account.[^s11.350]
 
-In another report the Prophet ﷺ asked three times who would take his letter to the tyrant of the Romans, and promised the Garden to whoever did. ʿUbaydullāh b. ʿAbd al-Khāliq of the [[al-Anṣār|Anṣār]] took it. The Romans disliked what he brought; one of them believed and was killed for it, and the Prophet ﷺ said on the envoy's return that the slain man would be raised as a nation by himself.[^s11.363]
+The Prophet ﷺ also asked three times who would take his letter to the tyrant of the Romans, and promised the Garden to whoever did. ʿUbaydullāh b. ʿAbd al-Khāliq of the [[al-Anṣār|Anṣār]] took it. The Romans disliked what he brought; one of them believed and was killed for it, and the Prophet ﷺ said on the envoy's return that the slain man would be raised as a nation by himself.[^s11.363]
 
 ## To Persia
 
-ʿAbdullāh b. Ḥudhāfah al-Sahmī ﵁, an early Muslim who had emigrated to [[Abyssinia]],[^s11.361] took the letter to Kisrā. The Prophet ﷺ ordered him to give it to the chief of al-Baḥrayn, who passed it to Kisrā. Kisrā read it and tore it up, and the Prophet ﷺ prayed that they be torn utterly to pieces.[^bukh4424] Kisrā then had his governor in Yemen, Bādhān, send two men to the Prophet ﷺ. The Prophet told them that his Lord had killed their lord that night, and when they brought this back Bādhān accepted Islam.[^s11.362]
+ʿAbdullāh b. Ḥudhāfah al-Sahmī ﵁, an early Muslim who had emigrated to [[Abyssinia]],[^s11.361] took the letter to Kisrā. The Prophet ﷺ ordered him to give it to the chief of al-Baḥrayn, who passed it to Kisrā. Kisrā read it and tore it up; Ibn al-Musayyab, it is thought, said that the Prophet ﷺ then prayed that they be torn utterly to pieces.[^bukh4424] Kisrā then had his governor in Yemen, Bādhān, send two men to the Prophet ﷺ. The Prophet told them that his Lord had killed their lord that night, and when they brought this back Bādhān accepted Islam. It is also said that the news of Kisrā's death reached Bādhān while he was ill, that he told his horsemen (*asāwirah*) to follow this man, and that they accepted Islam.[^s11.362]
 
 ## To Abyssinia
 
 [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁, whom the Prophet ﷺ used to send on his affairs, was sent to the [[al-Najāshī (Aṣḥamah)|Negus]].[^s11.365] He took two letters: one called the Negus to Islam, and the other asked him to marry [[Umm Ḥabībah]] ﵂ to the Prophet ﷺ. The Negus was also asked to send back the Companions who were with him, and he sent them in two ships with ʿAmr. He accepted Islam and kept the two letters in an ivory casket.[^s11.365] Another report has ʿAmr sent with a letter concerning [[Jaʿfar b. Abī Ṭālib]] ﵁ and his companions.[^s11.366]
+
 ## To Egypt
 
-[[Ḥāṭib b. Abī Baltaʿah]] ﵁, who had been at [[Ghazwat Badr al-Kubrā|Badr]], was sent to al-Muqawqis, king of Alexandria.[^s11.348] Al-Muqawqis asked why the Prophet, if he was one, had not prayed against the people who drove him out. Ḥāṭib asked in turn why ʿĪsā had not prayed against those who sought to kill him, and al-Muqawqis called him a wise man come from a wise man.[^s11.348] He did not accept Islam, but lodged Ḥāṭib and sent gifts with his answer, among them [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂ and her sister Sīrīn.[^s11.348][^s11.349]
+[[Ḥāṭib b. Abī Baltaʿah]] ﵁, who had been at [[Ghazwat Badr al-Kubrā|Badr]], was sent to al-Muqawqis, king of Alexandria.[^s11.348] Al-Muqawqis asked why the Prophet, if he was one, had not prayed against the people who drove him out. Ḥāṭib asked in turn why ʿĪsā had not prayed against those who sought to kill him, and al-Muqawqis called him a wise man come from a wise man.[^s11.348] He did not accept Islam, but lodged Ḥāṭib, gave him a hundred dīnārs and five garments and kept him as his guest for five days.[^s11.348] With his answer he sent gifts, among them [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂ and her sister Sīrīn; they reached the Prophet ﷺ in year seven, or, it is said, in year eight.[^s11.349]
 
 ## To al-Shām and its borders
 
 Shujāʿ b. Wahb ﵁ was sent to al-Ḥārith b. Abī Shamir al-Ghassānī, king of al-Balqāʾ.[^s11.358] He found him in the Ghūṭah of Damascus. Al-Ḥārith's Roman chamberlain, Murī, believed in the Prophet ﷺ, but al-Ḥārith threw the letter down and threatened to march against him until Qayṣar told him not to. The Prophet ﷺ said, "May his kingship perish," and of Murī, "He has spoken the truth."[^s11.359] Ṣudayy b. ʿAjlān is also named as sent to Jabalah b. al-Ayham.[^s11.359]
 
-[[Khālid b. al-Walīd]] ﵁ was sent to Ukaydir, lord of Dūmah, captured him and brought him back, and the Prophet ﷺ made peace with him on the *jizyah* (tax).[^s11.351] Wāthilah b. al-Asqaʿ ﵁ was sent with Khālid on this mission.[^s11.373] Ḥurayth b. Zayd al-Khayl ﵁ and Ḥarmalah b. Ḥurayth ﵁ were sent to Yuḥannah b. Ruʾbah al-Aylī.[^s11.350]
+[[Khālid b. al-Walīd]] ﵁ was sent to Ukaydir, lord of Dūmah, captured him and brought him to the Prophet ﷺ, who made peace with him on the *jizyah* (tax).[^s11.351] Wāthilah b. al-Asqaʿ ﵁ was sent with Khālid on this mission.[^s11.373] Ḥurayth b. Zayd al-Khayl ﵁ and Ḥarmalah b. Ḥurayth ﵁ were sent to Yuḥannah b. Ruʾbah al-Aylī.[^s11.350]
 
 ## To al-Baḥrayn, ʿUmān and al-Yamāmah
 
@@ -132,9 +133,7 @@ Al-Muhājir b. Abī Umayyah ﵁, full brother of [[Umm Salamah]] ﵂, was sent t
 [^s11.350]: *Subul al-Hudā*, 11:350.
 [^s11.351]: *Subul al-Hudā*, 11:351.
 [^s11.352]: *Subul al-Hudā*, 11:352.
-[^s11.353]: *Subul al-Hudā*, 11:353.
 [^s11.354]: *Subul al-Hudā*, 11:354.
-[^s11.355]: *Subul al-Hudā*, 11:355.
 [^s11.357]: *Subul al-Hudā*, 11:357.
 [^s11.358]: *Subul al-Hudā*, 11:358.
 [^s11.359]: *Subul al-Hudā*, 11:359.
@@ -144,7 +143,7 @@ Al-Muhājir b. Abī Umayyah ﵁, full brother of [[Umm Salamah]] ﵂, was sent t
 [^s11.363]: *Subul al-Hudā*, 11:363.
 [^s11.364]: *Subul al-Hudā*, 11:364.
 [^s11.365]: *Subul al-Hudā*, 11:365.
-[^s11.366]: *Subul al-Hudā*, 11:366.
+[^s11.366]: *Subul al-Hudā*, 11:366, partly from al-Zuhrī.
 [^s11.367]: *Subul al-Hudā*, 11:367.
 [^s11.368]: *Subul al-Hudā*, 11:368.
 [^s11.369]: *Subul al-Hudā*, 11:369.
