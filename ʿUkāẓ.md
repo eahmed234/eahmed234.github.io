@@ -6,7 +6,7 @@ aliases:
   - "Sūq ʿUkāẓ"
   - "Market of ʿUkāẓ"
 type: place
-primary_source: "[[Subul al-Hudā war-Rashād]] (1:387; 2:134, 152, 186–187, 449–457; 3:201; 4:310–311; 5:44; 6:409, 430); al-Iṣābah (2:495; 4:546; 8:116); Ṣaḥīḥ al-Bukhārī, nos. 773, 2731, 4519; Ṣaḥīḥ Muslim, nos. 449, 832"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:387; 2:134, 152, 186–187, 449–457; 3:201; 4:310–311; 5:44; 6:409, 430); al-Iṣābah (2:495; 4:546; 8:115–116); Ṣaḥīḥ al-Bukhārī, nos. 773, 2731, 4519; Ṣaḥīḥ Muslim, nos. 449, 832"
 location: "Near [[Makkah al-Mukarramah|Makkah]], beyond Qarn al-Manāzil; also described as near [[ʿArafāt]]"
 primary_events:
   - "[[Ḥarb al-Fijār]]"
@@ -41,7 +41,7 @@ The [[Ḥarb al-Fijār|War of al-Fijār]] broke out between [[Quraysh]], with th
 
 It is related that Quss b. Sāʿidah addressed the people at ʿUkāẓ before the mission, gave them the good news of the Prophet's ﷺ coming and urged them to follow him.[^s2.186] In a report of the delegation of Iyād, the Prophet ﷺ said that it was as though he saw Quss in the market of ʿUkāẓ on a reddish-grey camel, addressing the people.[^s2.186] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged all the chains of this report weak. Al-Bayhaqī held that the several routes, though some are weak, show that it has a basis, and [[Ibn Kathīr]] that the routes, for all their weakness, as it were support one another in establishing the basis of the story. Al-Shaykh al-Suyūṭī held that when the route of Khalaf b. Aʿyan is added to the best of its routes, it is without hesitation ḥasan. [[al-Ṣāliḥī|Al-Ṣāliḥī]] concluded that it is weak but not forged, against Ibn al-Jawzī and those who followed him.[^s2.187]
 
-In a report through a narrator judged weak, [[Khawlah bint Thaʿlabah]] ﵂ reminded [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, during his rule as Commander of the Believers, that she had known him when he was called ʿUmayr in the market of ʿUkāẓ, frightening the boys with his stick.[^i8.116]
+In a report through a narrator judged weak, [[Khawlah bint Thaʿlabah]] ﵂ reminded [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, during his rule as Commander of the Believers, that she had known him when he was called ʿUmayr in the market of ʿUkāẓ, frightening the boys with his stick.[^i8.115][^i8.116]
 
 ## The jinn
 
@@ -93,4 +93,5 @@ At [[Ghazwat al-Ḥudaybiyah|al-Ḥudaybiyah]], [[ʿUrwah b. Masʿūd al-Thaqaf�
 [^s6.430]: *Subul al-Hudā*, 6:430.
 [^i2.495]: *al-Iṣābah*, no. 2897 (2:495).
 [^i4.546]: *al-Iṣābah*, no. 5918 (4:546), from al-Ṭabarānī and Abū Nuʿaym.
+[^i8.115]: *al-Iṣābah*, no. 11118 (8:115).
 [^i8.116]: *al-Iṣābah*, no. 11118 (8:116), from Khulayd b. Daʿlaj, who is weak; the report calls the woman Khawlah bint Ḥakīm, an error.
