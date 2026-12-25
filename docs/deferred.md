@@ -3976,3 +3976,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Sariyyat ʿAbdillāh b. Unays
 - 2026-12-25 · rewrite · S6.36.13 / S6.40.71 / S6.39.71 — setting out dated to Muḥarram at thirty-five months (by the count, year 4), but the killing is reported as preceding al-Rajīʿ (Ṣafar, year 3); reading taken: both stated, no year tag
+
+## Sariyyat ʿAbdillāh b. Rawāḥah ilā Usayr b. Rizām
+- 2026-12-25 · ledger · S6.111.40 / S6.112.31 — «مؤخرة الرجل» is printed (possibly «الرحل», the saddle); reading taken: the clause is left out, only the thigh and leg are stated
+- 2026-12-25 · rewrite · S6.112.01 — the page does not say in words that Usayr died; reading taken: the note says he fell, and that his companions but one were killed
