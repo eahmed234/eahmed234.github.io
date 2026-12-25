@@ -25,7 +25,7 @@ primary_source: "*Subul al-Hudā*, 5:115–156; *Ṣaḥīḥ al-Bukhārī*, nos
 
 # Ghazwat Khaybar (غزوة خيبر)
 
-*The campaign in which the Prophet ﷺ took the forts of Khaybar, which Allāh had promised him after al-Ḥudaybiyah*[^s5.115]
+*The campaign in which the Prophet ﷺ took the forts of Khaybar, which Allāh had promised him at al-Ḥudaybiyah*[^s5.115]
 
 **Ghazwat Khaybar** was the campaign of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ against the Jews of [[Khaybar]], a district of forts, farms and many palms three days from [[al-Madīnah al-Munawwarah|Madīnah]].[^s5.151] He set out some twenty nights after returning from [[al-Ḥudaybiyah]],[^s5.115] by the view of most in the year 7,[^s5.153] and came on Khaybar at dawn, as its people were going out to work.[^bukh371] The forts were taken one after another, against hard fighting and in hunger and fever.[^s5.121][^s5.123] When the banner had gone out twice without victory,[^s5.124] he gave it to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who killed their king Marḥab, and the conquest was at his hands.[^musl1807] The last two forts surrendered on terms.[^s5.131] The Jews were left to work the land for half its fruit, until [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ expelled them.[^bukh2338] On this campaign the Prophet ﷺ married [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂,[^bukh371] was given a poisoned sheep,[^bukh5777] and met [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ and the emigrants on their return from [[Abyssinia]].[^bukh4230]
 
@@ -49,7 +49,7 @@ They travelled by night. A man asked ʿĀmir b. al-Akwaʿ ﵁, who was a poet, t
 
 "Who is this driver?" the Prophet ﷺ asked, and when they told him he said, "May Allāh have mercy on him."[^bukh4196] In another report he said, "May your Lord forgive you," and he never asked forgiveness for any man in particular but that man was martyred. ʿUmar called out from his camel, "Prophet of Allāh, if only you had let us enjoy ʿĀmir!"[^musl1807]
 
-The Prophet ﷺ had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ announce that anyone with a weak or unruly mount should go back. One man came on with an unruly one, which threw him in the night, and the Prophet ﷺ would not pray over him.[^s5.117] At al-Ṣahbāʾ, the nearest part of Khaybar, there was only *sawīq* to eat, moistened for them. He then rinsed his mouth and prayed Maghrib without a new ablution.[^bukh4195]
+The Prophet ﷺ had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ announce that anyone with a weak or unruly mount should go back. One man came on with an unruly one, which threw him in the night, and the Prophet ﷺ would not pray over him.[^s5.117] At al-Ṣahbāʾ, one of the nearest parts of Khaybar, there was only *sawīq* to eat, moistened for them. He then rinsed his mouth and prayed Maghrib without a new ablution.[^bukh4195]
 
 His guides were Ḥusayl b. Khārijah and ʿAbdullāh b. Nuʿaym al-Ashjaʿī. He had them bring him in from the side of al-Shām, so that he would stand between the people of Khaybar and their allies of [[Ghaṭafān]]. He liked a good name and disliked an ugly one, so he refused the roads called Ḥazn, Shāsh and Ḥāṭib and took the one called Marḥab. When he looked down on Khaybar he said what he used to say before any town he meant to enter, calling on Allāh as Lord of the heavens, the earths, the devils and the winds. "We ask You," he said, "for the good of this town and the good of its people, and we seek refuge in You from its evil and the evil of what is in it. Go forward, in the name of Allāh."[^s5.117][^s5.118]
 
@@ -115,7 +115,7 @@ He struck Marḥab on the head and killed him, and the conquest was at his hands
 
 ## The man who killed himself
 
-The Prophet ﷺ said of a man in the army who claimed Islam, "This man is of the people of the Fire." The man fought so hard that some people almost fell into doubt. Then the pain of his wounds grew too much for him, and he stabbed himself with arrows from his quiver. "Rise, so-and-so," the Prophet ﷺ said when he was told, "and announce that none shall enter Paradise but a believer. Allāh supports the religion even by a wicked man."[^bukh4203] Of a man who leaned on his own sword he said that one may do the deeds of the people of Paradise, as it seems to people, while he is of the people of the Fire.[^bukh4202]
+The Prophet ﷺ said of a man in the army who claimed Islam, "This man is of the people of the Fire." The man fought so hard that some people almost fell into doubt. Then the pain of his wounds grew too much for him, and he stabbed himself with arrows from his quiver. "Rise, so-and-so," the Prophet ﷺ said when he was told, "and announce that none shall enter Paradise but a believer. Allāh supports the religion even by a wicked man."[^bukh4203]
 
 ## The black shepherd
 
@@ -125,7 +125,7 @@ An Abyssinian slave who herded sheep for a man of Khaybar was brought to the Pro
 
 These were the last forts of Khaybar to fall. After fourteen days of siege, when the Prophet ﷺ was about to set up a mangonel, their people asked for peace, and Kinānah b. Abī al-Ḥuqayq came down to speak for them. The fighters were to be spared and their children left to them. They were to leave Khaybar with only the garments on their backs, and to give up their land, gold and silver, horses, armour and cloth. If they hid anything, the protection of Allāh and His Messenger was withdrawn. The two forts held a hundred coats of mail, four hundred swords, a thousand lances and five hundred Arab bows.[^s5.131]
 
-They were asked about the jewellery that [[Ḥuyayy b. Akhṭab]] had carried off when he was expelled from Madīnah. Kinānah, who was Ṣafiyyah's husband, and al-Rabīʿ, his brother or cousin, said that it had all gone on their expenses, and agreed that their lives were forfeit if they were hiding any of it. A man of the [[al-Anṣār|Anṣār]] was sent to a certain palm and came back with vessels and wealth valued at ten thousand dinars. The two were put to death, and their families taken captive for the breach.[^s5.131][^s5.132] In [[Ibn Isḥāq]]'s account part of the treasure was dug up in a ruin, and Kinānah would not give up the rest. The Prophet ﷺ told al-Zubayr to torture him until he got it from him, and then handed him to Muḥammad b. Maslamah, who beheaded him for his brother Maḥmūd.[^s5.132]
+Ḥuyayy's uncle, asked what had become of the hoard of jewellery that [[Ḥuyayy b. Akhṭab]] had carried off when he was expelled from Madīnah, said that expenses and wars had taken it. Kinānah, who was Ṣafiyyah's husband, and al-Rabīʿ, his brother or cousin, were asked about their own vessels, which they used to lend to the people of Makkah. They said that everything had gone on their expenses, and agreed that their lives were forfeit if they were hiding any of it. A man of the [[al-Anṣār|Anṣār]] was sent to a certain palm and came back with vessels and wealth valued at ten thousand dinars. The two were put to death, and their families taken captive for the breach.[^s5.131][^s5.132] In [[Ibn Isḥāq]]'s account part of the treasure was dug up in a ruin, and Kinānah would not give up the rest. The Prophet ﷺ told al-Zubayr to torture him until he got it from him, and then handed him to Muḥammad b. Maslamah, who beheaded him for his brother Maḥmūd.[^s5.132]
 
 ## What was forbidden at Khaybar
 
@@ -153,7 +153,7 @@ The woman told him that she had meant to kill him. "Allāh would not give you po
 
 [[Abū Hurayrah]] ﵁ came to Madīnah with eighty households of his people, and Sibāʿ gave them provisions and mounts for Khaybar. The Prophet ﷺ spoke to the Muslims, and they let them share in their portions.[^s5.136][^s5.137] Abān b. Saʿīd ﵁ also arrived after the conquest, from an expedition towards Najd, and his party were given nothing.[^bukh4238]
 
-Banū Fazārah had come to help the people of Khaybar, and refused the share of it that the Prophet ﷺ offered them to leave.[^s5.137] Afterwards [[ʿUyaynah b. Ḥiṣn]], who had dreamed of being given Dhū al-Raqībah, a mountain of Khaybar, claimed a part, and was told that he could have the mountain. The people of [[Fadak]], broken by the news of Nāʿim, made peace with him, by the better-established account for half of their land.[^s5.138]
+Banū Fazārah had come to help the people of Khaybar, and refused the share of it that the Prophet ﷺ offered them to leave. After the conquest those of them who were there asked for what he had promised. Told that they had Dhū al-Raqībah, a mountain of Khaybar, they threatened to fight him, but when he named a place where they would meet, they fled.[^s5.137] [[ʿUyaynah b. Ḥiṣn]] had taken his men back to their people, and came to find Khaybar already conquered. He asked for part of the spoil, since he had withdrawn from fighting the Prophet ﷺ. "You lie," the Prophet ﷺ answered, "it was the shouting you heard that sent you hurrying to your people." He told him that he could have Dhū al-Raqībah, the mountain that ʿUyaynah had dreamed of taking. The people of [[Fadak]], broken by the news of Nāʿim, made peace with him, by the better-established account for half of their land.[^s5.138]
 
 ## The spoils and the shares
 
@@ -161,7 +161,7 @@ Banū Fazārah had come to help the people of Khaybar, and refused the share of 
 
 Al-Naṭāh and al-Shiqq went to the Muslims. Al-Katībah was the fifth: the share of Allāh and His Prophet ﷺ, of his kin, the orphans and the poor, and the upkeep of his wives.[^s5.141][^s5.142] Khaybar was divided among the people of al-Ḥudaybiyah, present or absent, and only [[Jābir b. ʿAbdillāh]] ﵁ had been absent. There were eighteen shares, five in al-Naṭāh and thirteen in al-Shiqq, each for a hundred men under a head, such as ʿAlī and al-Zubayr. That made 1,800 portions for 1,400 men and 200 horses.[^s5.142][^s5.143] A horse had two portions and a man one, so a man with a horse had three.[^bukh4228] In another report he divided only half of Khaybar, and set aside the rest for delegations and the needs of the people.[^s5.142]
 
-From the fifth he gave to [[Banū al-Muṭṭalib]]. [[ʿUthmān b. ʿAffān]] and [[Jubayr b. Muṭʿim]] ﵄ asked why he had left them out, who stood in the same relation to him. "[[Banū Hāshim]] and Banū al-Muṭṭalib are one thing," he said, and he gave nothing to Banū ʿAbd Shams and Banū Nawfal.[^bukh4229] The women who had come out received a gift from the spoils, but no share.[^s5.144] ʿAbdullāh b. Mughaffal ﵁ leapt to seize a bag of fat thrown from the fort, turned, saw the Prophet ﷺ and was ashamed;[^bukh4214] the Prophet ﷺ smiled and had it left to him.[^s5.143] "Now we shall eat our fill of dates," said ʿĀʾishah when Khaybar was taken.[^bukh4242]
+From the fifth he gave to [[Banū al-Muṭṭalib]]. [[ʿUthmān b. ʿAffān]] and [[Jubayr b. Muṭʿim]] ﵄ asked why he had left them out, who stood in the same relation to him. "[[Banū Hāshim]] and Banū al-Muṭṭalib are one thing," he said, and he gave nothing to Banū ʿAbd Shams and Banū Nawfal.[^bukh4229] The women who had come out received a gift from the spoils, but no share.[^s5.144] ʿAbdullāh b. Mughaffal ﵁ leapt to seize a bag of fat that someone threw during the siege, turned, saw the Prophet ﷺ and was ashamed;[^bukh4214] the Prophet ﷺ smiled and had it left to him.[^s5.143] "Now we shall eat our fill of dates," said ʿĀʾishah when Khaybar was taken.[^bukh4242]
 
 ## The Jews left on the land
 
@@ -184,7 +184,7 @@ A Bedouin who had believed and followed him was given a share of the spoils by t
 
 In Makkah men wagered on the outcome. Ḥuwayṭib b. ʿAbd al-ʿUzzā, who had come away from al-Ḥudaybiyah certain that the Prophet ﷺ would prevail, staked a hundred camels with his party against ʿAbbās b. Mirdās al-Sulamī, [[Ṣafwān b. Umayyah]] and Nawfal b. Muʿāwiyah al-Daylamī, and won.[^s5.139]
 
-Al-Ḥajjāj b. ʿIlāṭ al-Sulamī ﵁, a rich man, had become a Muslim and joined the Prophet ﷺ at Khaybar. He asked leave to collect his property in Makkah from his wife, a sister of [[Muṣʿab b. ʿUmayr]] ﵁, and from the merchants, and to say whatever he had to.[^s5.139][^s5.140] He told [[Quraysh]] that Muḥammad had been routed and captured, and they gathered in his money with all speed, while the Muslims of Makkah were broken by the news.[^s5.140] In private he told [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ the truth and asked him to hide it for three days. Then al-ʿAbbās put on a fine robe and perfume, walked proudly to the gathering of Quraysh and told them that Khaybar was conquered. The grief that had been on the Muslims passed to the polytheists.[^s5.141]
+Al-Ḥajjāj b. ʿIlāṭ al-Sulamī ﵁, a rich man, had become a Muslim and joined the Prophet ﷺ at Khaybar. He asked leave to collect his property in Makkah from his wife, a sister of [[Muṣʿab b. ʿUmayr]] ﵁, and from the merchants, and to say whatever he had to.[^s5.139][^s5.140] He told [[Quraysh]] that Muḥammad had been routed and captured, and they gathered in his money with all speed, while the Muslims of Makkah were broken by the news.[^s5.140] In private he told [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ the truth and asked him to hide it for three days, or, it is said, for a day and a night. Then al-ʿAbbās put on a fine robe and perfume, walked proudly to the gathering of Quraysh and told them that Khaybar was conquered. The grief that had been on the Muslims passed to the polytheists.[^s5.141]
 
 ## Wādī al-Qurā and the return
 
@@ -220,7 +220,7 @@ At [[al-Jurf]] he forbade the men to come to their families by night.[^s5.150] W
 
 **Two deaths.** In another of Salamah's reports ʿĀmir was reaching for a Jew's leg when his short sword struck his own knee.[^bukh4196] The text of *Ṣaḥīḥ Muslim* places the man who killed himself at [[Ghazwat Ḥunayn|Ḥunayn]]; ʿIyāḍ says that Khaybar is right.[^musl111n]
 
-**Zaynab bint al-Ḥārith.** Al-Zuhrī relates that she became a Muslim and that the Prophet ﷺ let her go. In another account he handed her to Bishr's kinsmen, who killed her, and Muḥammad b. ʿUmar calls this better established. Al-Bayhaqī and [[al-Suhaylī]] join the two: he spared her at first, and when Bishr died of the poison he had her put to death for him.[^s5.155]
+**Zaynab bint al-Ḥārith.** Al-Zuhrī relates that she became a Muslim and that the Prophet ﷺ let her go. In another account he handed her to Bishr's kinsmen, who killed her, and Muḥammad b. ʿUmar calls this better established. Al-Bayhaqī and [[al-Suhaylī]] suggest that the two may be joined: he may have spared her at first, and had her put to death for Bishr when Bishr died of the poison.[^s5.155]
 
 ## References
 
@@ -238,7 +238,6 @@ At [[al-Jurf]] he forbade the men to come to their families by night.[^s5.150] W
 [^bukh4196]: *Ṣaḥīḥ al-Bukhārī*, no. 4196; from Salamah b. al-Akwaʿ. Also *Ṣaḥīḥ Muslim*, no. 1802.
 [^bukh4197]: *Ṣaḥīḥ al-Bukhārī*, no. 4197; from Anas.
 [^bukh4198]: *Ṣaḥīḥ al-Bukhārī*, no. 4198; from Anas.
-[^bukh4202]: *Ṣaḥīḥ al-Bukhārī*, no. 4202; from Sahl b. Saʿd.
 [^bukh4203]: *Ṣaḥīḥ al-Bukhārī*, no. 4203; from Abū Hurayrah.
 [^bukh4205]: *Ṣaḥīḥ al-Bukhārī*, no. 4205; from Abū Mūsā.
 [^bukh4206]: *Ṣaḥīḥ al-Bukhārī*, no. 4206; from Salamah b. al-Akwaʿ.
