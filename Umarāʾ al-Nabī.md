@@ -36,10 +36,9 @@ The umarāʾ of the Prophet ﷺ were the men he put in command: over lands such 
 
 [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ asked the Prophet ﷺ, "Will you not appoint me?" He struck him on the shoulder and said: "Abū Dharr, you are weak; it is a trust, and on the Day of Resurrection it is disgrace and regret, except for one who takes it by its right and discharges what he owes in it."[^musl1825] In another report he told him not to take command even over two, nor to take charge of an orphan's property.[^musl1826] When two men of the Ashʿarīs who came with [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ sought office, he said: "We do not appoint to our work one who wants it."[^bukh2261] In another report he swore that he would give this work to no one who asked for it or was eager for it.[^musl1733]
 
-He said: "Whoever obeys my commander has obeyed me, and whoever disobeys my commander has disobeyed me."[^bukh7137] Obedience had a limit. A man of the [[al-Anṣār|Anṣār]] whom he had put over an expedition grew angry, had his men light a fire and ordered them into it; they held one another back until it died down. When the Prophet ﷺ heard of it he said: "Had they entered it they would not have come out of it until the Day of Resurrection; obedience is in what is right."[^bukh4340]
+He said: "Whoever obeys my commander has obeyed me, and whoever disobeys my commander has disobeyed me."[^bukh7137] The verse "Obey Allāh, and obey the Messenger and those in authority among you" (4:59) came down about ʿAbdullāh b. Ḥudhāfah b. Qays b. ʿAdī, when the Prophet ﷺ sent him on an expedition.[^bukh4584] Obedience had a limit. A man of the [[al-Anṣār|Anṣār]] whom he had put over an expedition grew angry, had his men light a fire and ordered them into it; they held one another back until it died down. When the Prophet ﷺ heard of it he said: "Had they entered it they would not have come out of it until the Day of Resurrection; obedience is in what is right."[^bukh4340]
 
 When he appointed a commander over an army or an expedition, he charged him in particular with fear of Allāh and with good treatment of the Muslims with him. He told them not to take from the spoil by stealth, not to act treacherously, not to mutilate and not to kill a child. The polytheists they met were to be called to Islam; if they refused, asked for the *jizyah*; and if they refused that, fought.[^musl1731]
-
 
 He held his officers to account. He appointed Ibn al-Lutbiyyah (also given as Ibn al-Utbiyyah) over the *ṣadaqāt* (alms dues) of [[Banū Sulaym]]. On his return the man set aside part of what he had brought as a gift made to him. The Prophet ﷺ asked why he had not stayed in his father's and mother's house to see whether the gift would come to him, and warned in an address that whoever took anything of this wealth without right would come carrying it on the Day of Resurrection.[^bukh7197][^musl1832]
 
@@ -134,6 +133,7 @@ Al-Muhājir had not yet set out for his province when the Prophet ﷺ died, and 
 [^bukh4350]: *Ṣaḥīḥ al-Bukhārī*, no. 4350.
 [^bukh4425]: *Ṣaḥīḥ al-Bukhārī*, no. 4425.
 [^bukh4468]: *Ṣaḥīḥ al-Bukhārī*, no. 4468.
+[^bukh4584]: *Ṣaḥīḥ al-Bukhārī*, no. 4584.
 [^bukh7137]: *Ṣaḥīḥ al-Bukhārī*, no. 7137.
 [^bukh7197]: *Ṣaḥīḥ al-Bukhārī*, no. 7197.
 [^musl1731]: *Ṣaḥīḥ Muslim*, no. 1731.
