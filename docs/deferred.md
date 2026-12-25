@@ -4503,3 +4503,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S2.427.02 — who says «أنا حبك» is not stated; reading taken: "a wager followed", no proposer named
 - 2026-12-25 · verify · S 2:426 — the pages place the opening's coming down while the news had reached the Prophet ﷺ at Makkah, but do not call the whole sūrah Makkan; reading taken: the body and `period` speak only of the opening, the `makki` tag is kept
 - 2026-12-25 · verify · S8.123.07 — two chains are run together in print; reading taken: "in Aḥmad, in one version from a man of the Companions"
+
+## Sūrat al-Taḥrīm
+- 2026-12-25 · ledger · M1479.06 — one chain names «حفصة وأم سلمة» as the two women, the other routes ʿĀʾishah and Ḥafṣah; reading taken: both kept in the ledger, the chain named
+- 2026-12-25 · ledger · M1479.04 — the report calls Q 66:5 «آية التخيير», a name other reports give to Q 33:28; reading taken: as printed
+- 2026-12-25 · ledger · M1474.09 — M 1474's two reports differ on at whose house the honey was drunk and who agreed together; reading taken: both reports kept, each as told
