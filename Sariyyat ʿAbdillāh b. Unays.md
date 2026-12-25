@@ -48,7 +48,7 @@ According to one account, after the killing of Sufyān, Banū Liḥyān went to 
 
 ## Questions of date and identity
 
-The date reported for ʿAbdullāh's departure, Muḥarram at thirty-five months after the hijrah,[^s6.36w] does not agree with the placing of his mission before al-Rajīʿ,[^s6.40] which is dated to Ṣafar of the year three.[^s6.39]
+ʿAbdullāh's departure is reported in Muḥarram, thirty-five months after the hijrah.[^s6.36w] One account places the killing of Sufyān before the plot of al-Rajīʿ,[^s6.40] and the expedition of al-Rajīʿ is dated to Ṣafar of the year three.[^s6.39]
 
 Muḥibb al-Dīn al-Ṭabarī was unsure which ʿAbdullāh b. Unays had killed Sufyān. Al-Ṣāliḥī dismisses the doubt: it was al-Juhanī, who is better known than the five Companions who share his name and his father's name.[^s6.37]
 
@@ -56,7 +56,7 @@ Muḥibb al-Dīn al-Ṭabarī was unsure which ʿAbdullāh b. Unays had killed S
 
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
 
-[^s6.36]: *Subul al-Hudā*, 6:36; a combined account from ʿAbdullāh b. Unays, al-Wāqidī's teachers, Mūsā b. ʿUqbah and ʿUrwah. Abū Dāwūd's narration has a *ḥasan* chain.
+[^s6.36]: *Subul al-Hudā*, 6:36; a combined account from ʿAbdullāh b. Unays, al-Wāqidī's teachers, Mūsā b. ʿUqbah and ʿUrwah. Abū Dāwūd's narration has a *ḥasan* chain. The wording of the report of Sufyān's gathering is al-Wāqidī's.
 [^s6.36w]: *Subul al-Hudā*, 6:36, from al-Wāqidī's teachers.
 [^s6.37]: *Subul al-Hudā*, 6:37.
 [^s6.37u]: *Subul al-Hudā*, 6:37, from Mūsā b. ʿUqbah.
