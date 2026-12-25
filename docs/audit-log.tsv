@@ -736,3 +736,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-25 01:34	Sariyyat al-ʿUraniyyīn	1	108	0	3	2	1	0	fixed
 2026-12-25 01:34	Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr	1	45	0	1	0	1	0	fixed
 2026-12-25 01:36	Wafd Bahrāʾ	1	38	0	0	-	-	-	clean
+2026-12-25 01:35	Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah	1	90	1	2	3	0	0	fixed, re-audit
+2026-12-25 01:36	Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah	2	95	0	2	2	0	0	passed, fixed

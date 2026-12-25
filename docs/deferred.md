@@ -176,7 +176,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · backlog · S6.16.10 / S6.17.22 — «واقد بن عبد الله الليثي» (6:16) against «واقد بن عبد الله [التميمي]» (6:17; al-Tamīmī also at *al-Iṣābah* 6:465); reading taken: the roster without a nisbah; the shooter "al-Tamīmī" (6:17 and *al-Iṣābah*).
 - 2026-12-01 · backlog · S6.18.06 — «زر [بن جيش]» (6:18) against «زر [بن حبيش]» (6:17; also «زر بن حبيش» unbracketed at 4:16); reading taken: Zirr b. Ḥubaysh.
 - 2026-12-01 · backlog · S6.18.12 — «فقال: «من يرد عليهم من المسلمين ممن كان بمكة، إنما أصابوا ما أصابوا في شعبان»؟»: speaker not named, and the clause dates it to Shaʿbān; reading taken: the sentence not used.
-- 2026-12-01 · backlog · S6.17.17 — «قوم عمار» (vowelled «عمار» at 6:20, unglossed): meaning unclear; reading taken: left untranslated, "a people of ʿUmmār".
+- 2026-12-01 · backlog · S6.17.17 — «قوم عمار» (vowelled «عمار» at 6:20, unglossed): meaning unclear; reading taken: left untranslated, "a people of ʿUmmār". Settled by the blind-audit fix of 2026-12-25: the plural noun, "people making the ʿumrah".
 - 2026-12-01 · backlog · I2.95.03 — «وقال: أنا الذي أسرت الحكم … ببئر معونة» (*al-Iṣābah* 2:95): where Miqdād's words end and the author resumes; reading taken: only the martyrdom at Biʾr Maʿūnah used, resting also on *Subul* 6:19.
 
 ## Ghazwat Banī Qaynuqāʿ
