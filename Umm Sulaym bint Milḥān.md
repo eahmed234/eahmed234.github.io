@@ -48,7 +48,7 @@ Her full name is given as Umm Sulaym bint Milḥān b. Khālid b. Zayd b. Ḥar�
 
 In the Jāhiliyyah she married [[Mālik b. al-Naḍr]] and bore him Anas. She accepted Islam among the first of the Anṣār to do so. Mālik was angered, went to al-Shām and died there.[^i8.409] She used to say that she would not marry until Anas was grown, sat in gatherings and could say: "May Allāh reward my mother well; she took good care of me."[^i8.409]
 
-Abū Ṭalḥah proposed to her before he had accepted Islam. She told him that a man like him was not turned away, but that he was an unbeliever and she a Muslim, and so she was not lawful for him.[^i2.502] She asked whether he did not know that the god he worshipped had grown out of the earth, and whether he was not ashamed to worship a tree, and said that if he accepted Islam she wanted no other dower. He took time to consider, then returned and pronounced the testimony of faith, and she said: "Anas, give Abū Ṭalḥah in marriage."[^i8.409] In another report he told her that Anas had now sat in gatherings and spoken, and he married her.[^i8.409]
+Abū Ṭalḥah proposed to her before he had accepted Islam. She told him that a man like him was not turned away, but that he was an unbeliever and she a Muslim, and so he was not lawful for her.[^i2.502] She asked whether he did not know that the god he worshipped had grown out of the earth, and whether he was not ashamed to worship a tree, and said that if he accepted Islam she wanted no other dower. He took time to consider, then returned and pronounced the testimony of faith, and she said: "Anas, give Abū Ṭalḥah in marriage."[^i8.409] In another report he told her that Anas had now sat in gatherings and spoken, and he married her.[^i8.409]
 
 ## Her household and the Prophet ﷺ
 
