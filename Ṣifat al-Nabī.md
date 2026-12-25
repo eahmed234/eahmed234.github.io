@@ -17,19 +17,19 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:5–57, 2:73–92, 2:115–11
 
 *The bodily description of the Prophet ﷺ as his Companions reported it*
 
-The [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ is described as a man of medium height, neither tall nor short, broad between the shoulders, of a radiant fair colour, with wavy hair that was neither tightly curled nor lank.[^bukh3547][^bukh3551] His face was likened to the moon,[^bukh3552] and it lit up when he was glad.[^bukh3556] Few white hairs had appeared on his head and beard,[^bukh3547] and between his shoulders was the Seal of Prophethood.[^bukh3541][^musl2346] His palms were softer than silk and his scent sweeter than any perfume.[^bukh3561] Al-Barāʾ b. ʿĀzib said that he had never seen anything more beautiful.[^bukh3551]
+The [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ is described as a man of medium height, neither tall nor short, broad between the shoulders, of a radiant colour, with wavy hair that was neither tightly curled nor lank.[^bukh3547][^bukh3551] His face was likened to the moon,[^bukh3552] and it lit up when he was glad.[^bukh3556] Few white hairs had appeared on his head and beard,[^bukh3547] and between his shoulders was the Seal of Prophethood.[^bukh3541][^musl2346] Anas b. Mālik said that he had touched no silk softer than his palm and smelled no scent sweeter than his.[^bukh3561] Al-Barāʾ b. ʿĀzib said that he had never seen anything more beautiful.[^bukh3551]
 
 ## Height and build
 
 [[Anas b. Mālik]] ﵁ described him as of medium stature among people, neither excessively tall nor short.[^bukh3547][^bukh3548] [[al-Barāʾ b. ʿĀzib|Al-Barāʾ]] ﵁ said that he had the finest face of all people and was the finest of them in form or character, neither very tall nor short,[^bukh3549] and that he was of medium height and broad between the shoulders.[^bukh3551] Abū al-Ṭufayl ﵁ called him comely and of moderate build.[^musl2340]
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that he was counted of medium height when he walked alone, yet no tall man walked with him without his overtopping him; two tall men might be on either side of him and he would stand above them, and when they left him he was again counted of medium height.[^s2.83] [[Abū Hurayrah]] ﵁ described him as of medium height, nearer to tallness.[^s2.82] Hind b. Abī Hālah, the Prophet's ﷺ stepson through [[Khadījah bint Khuwaylid|Khadījah]] ﵂,[^s2.11n] said that he was well-proportioned, full-bodied and firm, taller than a man of medium height and shorter than a lanky one.[^s2.82] [[Umm Maʿbad]] ﵂ said that he was neither conspicuously tall nor so short that the eye passed over him.[^s2.82] His joints and the ends of his bones were large.[^s2.81]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that he was counted of medium height when he walked alone, yet no tall man walked with him without his overtopping him; two tall men might be on either side of him and he would stand above them, and when they left him he was again counted of medium height.[^s2.83] [[Abū Hurayrah]] ﵁ described him as of medium height, nearer to tallness.[^s2.82] Hind b. Abī Hālah, the Prophet's ﷺ stepson through [[Khadījah bint Khuwaylid|Khadījah]] ﵂,[^s2.11n] said that he was well-proportioned, full-bodied and firm, taller than a man of medium height and shorter than a lanky one.[^s2.82] [[Umm Maʿbad]] ﵂ said that he was neither conspicuously tall nor so short that the eye passed over him.[^s2.82] His joints and the ends of his bones were large.[^s2.81] His neck was long, and was likened to a ewer of silver.[^s2.43]
 
-His chest was broad and level with his belly.[^s2.55] A fine line of hair ran from the top of his chest to his navel, with no other hair on his breasts or belly, while his forearms, shoulders and upper chest were hairy.[^s2.55][^s2.57] One report speaks of three folds on his belly, the waist-wrapper covering one of them or, in another view, two.[^s2.55] His skin was soft: [[Muʿādh b. Jabal]] ﵁, riding behind him on a journey, said that he had never touched anything softer.[^s2.82]
+His chest was broad and level with his belly.[^s2.55] A fine line of hair ran from the top of his chest to his navel, with no other hair on his breasts or belly, while his forearms, shoulders and upper chest were hairy.[^s2.55][^s2.57] One report speaks of three folds on his belly, the waist-wrapper covering one of them or, in another view, two.[^s2.55] His skin was soft: [[Muʿādh b. Jabal]] ﵁, riding behind him on a journey, said that he had never touched anything softer than his skin.[^s2.82]
 
 ## Colour
 
-Anas said that he was of a radiant colour, neither stark white nor deep brown.[^bukh3547] Abū al-Ṭufayl described him as fair with a comely face,[^musl2340] and Abū Juḥayfah as fair.[^bukh3544] In other reports he was white tinged with red.[^s2.10] ʿĀʾishah told him, when he put on a black cloak, that its blackness set off his whiteness and his whiteness its blackness.[^s2.11] Muḥarrish al-Kaʿbī ﵁, who saw his back as he made *ʿumrah* from al-Jiʿrānah by night, likened it to an ingot of silver.[^s2.45]
+Anas said that he was of a radiant colour, neither stark white nor deep brown.[^bukh3547] Abū al-Ṭufayl described him as fair with a comely face,[^musl2340] and Abū Juḥayfah as fair.[^bukh3544] In other reports he was white tinged with red.[^s2.10] ʿĀʾishah told him, when he put on a black cloak, that its blackness mingled with his whiteness and his whiteness with its blackness.[^s2.11] Muḥarrish al-Kaʿbī ﵁, who saw his back as he made *ʿumrah* from al-Jiʿrānah by night, likened it to an ingot of silver.[^s2.45]
 
 ## Face
 
@@ -37,7 +37,7 @@ Al-Barāʾ was asked whether the Prophet's ﷺ face was like a sword, and answer
 
 [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that his face was neither swollen nor short and fleshy, though there was a roundness in it;[^s2.39] Abū ʿUbayd explained that it was not completely round but had a smooth length.[^s2.39] A woman who had made the *ḥajj* with him likened him to the full moon,[^s2.6] and al-Rubayyiʿ bint Muʿawwidh ﵂ said that whoever saw him would say that the sun was rising.[^s2.6]
 
-His brow was broad.[^s2.21] His eyebrows were arched and full, with a vein between them that swelled when he was angry.[^s2.21] His nose had a raised bridge, so that one who did not look closely would think it high, and his cheeks were smooth.[^s2.29]
+His brow was broad.[^s2.21] His eyebrows were arched and full, with a vein between them that swelled when he was angry.[^s2.21] His nose rose in its middle and had a light upon it; one who did not look closely would take it for a nose high and even along the bridge (*ashamm*), which it was not. His cheeks were smooth.[^s2.29]
 
 ## Eyes
 
@@ -45,7 +45,9 @@ Jābir b. Samurah described him as *ashkal* of eye.[^musl2339] ʿAlī described 
 
 ## Mouth, teeth and voice
 
-His mouth was wide, which the Arabs regarded as praiseworthy.[^musl2339][^s2.33] His teeth were bright and spaced, and when they showed they were like hailstones;[^s2.30] when he spoke, something like light was seen coming from between his front teeth, in a report with a good chain.[^s2.32] Anas said that he had smelled no breath sweeter than his.[^s2.30]
+His mouth was wide, which the Arabs regarded as praiseworthy;[^musl2339][^s2.33] the word used for it, *ḍalīʿ*, has also been explained of the thinness and beauty of his lips.[^s2.33] His teeth were bright and spaced, and when they showed they were like hailstones;[^s2.30] Abū Hurayrah said that when he laughed there was almost a gleam on the walls.[^s2.30] When he spoke, something like light was seen coming from between his front teeth, in a report with a good chain.[^s2.32] Anas said that he had smelled no breath sweeter than his.[^s2.30]
+
+Wāʾil b. Ḥujr said that a bucket of water was brought to him; he drank from it and then poured into the well, or spat a mouthful into it, and something like the scent of musk spread from it.[^s2.30] On the day of [[Ghazwat Khaybar|Khaybar]],[^s2.32] when ʿAlī complained of his eyes, the Prophet ﷺ spat in them and prayed for him, and he recovered as though he had had no pain.[^bukh3701]
 
 Al-Barāʾ heard him recite *Sūrat al-Tīn* in the night prayer and said that he had never heard anyone with a finer voice.[^bukh769] Umm Maʿbad spoke of a huskiness in it.[^s2.92] His voice carried: al-Barāʾ said that when he addressed them even the young women in their curtained quarters heard,[^s2.91] and ʿĀʾishah related that when he said "Sit down" from the pulpit, [[ʿAbdullāh b. Rawāḥah]] ﵁ heard him among Banū Ghanm and sat down where he was.[^s2.91] At [[Minā]] his words were heard by people in their lodgings.[^s2.91]
 
@@ -55,7 +57,7 @@ His hair was wavy, neither curly nor lank.[^musl2338] Its length is given variou
 
 At first he let his forelock hang, as the People of the Book did, while the polytheists parted their hair; he liked to agree with the People of the Book where he had been given no command. Later he parted it.[^bukh3558][^musl2336] ʿĀʾishah used to make the parting for him.[^s2.16]
 
-At the pilgrimage, after stoning Jamrat al-ʿAqabah and sacrificing, he had the right side of his head shaved and gave the hair to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁, then had the left shaved and said: "Share it out among the people."[^s2.16] [[Khālid b. al-Walīd]] ﵁ kept hairs from his forelock in a cap, and said that he attended no fight with it without being granted victory.[^s2.16]
+After stoning Jamrat al-ʿAqabah and sacrificing, he had the right side of his head shaved and gave the hair to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁, then had the left shaved and said: "Share it out among the people."[^s2.16] [[Khālid b. al-Walīd]] ﵁ kept hairs from his forelock in a cap, and said that he attended no fight with it without being granted victory.[^s2.16]
 
 ## Beard, white hairs and dyeing
 
@@ -150,6 +152,7 @@ The following are rejected:
 [^bukh3558]: *Ṣaḥīḥ al-Bukhārī*, no. 3558.
 [^bukh3561]: *Ṣaḥīḥ al-Bukhārī*, no. 3561.
 [^bukh3564]: *Ṣaḥīḥ al-Bukhārī*, no. 3564.
+[^bukh3701]: *Ṣaḥīḥ al-Bukhārī*, no. 3701.
 [^bukh3748]: *Ṣaḥīḥ al-Bukhārī*, no. 3748.
 [^bukh3752]: *Ṣaḥīḥ al-Bukhārī*, no. 3752.
 [^bukh5896]: *Ṣaḥīḥ al-Bukhārī*, no. 5896.
@@ -198,6 +201,7 @@ The following are rejected:
 [^s2.38]: *Subul al-Hudā*, 2:38.
 [^s2.39]: *Subul al-Hudā*, 2:39.
 [^s2.40]: *Subul al-Hudā*, 2:40.
+[^s2.43]: *Subul al-Hudā*, 2:43.
 [^s2.45]: *Subul al-Hudā*, 2:45.
 [^s2.46]: *Subul al-Hudā*, 2:46.
 [^s2.49]: *Subul al-Hudā*, 2:49.
