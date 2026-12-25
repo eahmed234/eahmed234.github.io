@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 51, 2681, 2804, 2940, 2941, 2978, 3174, 4553, 5980, 6260, 7196, 7541. Nos. 7 and Muslim 1773 are in `ledger/K 7 Kutub al-Nabī ﷺ ilā al-Mulūk.md`.
 - taḥqīq: none.
-- feeds: Hiraql
+- feeds: Hiraql, Diḥyah b. Khalīfah al-Kalbī
 - skipped: isnāds; the chapter headings and other matter printed after nos. 2804, 2978, 3174 and 4553. In nos. 2941 and 4553, wording that only repeats an earlier entry of this file or of the K 7 ledger is not entered again.
 - unsettled: none.
 
