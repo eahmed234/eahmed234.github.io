@@ -3769,3 +3769,18 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S7.360.04 — «ما أنا الرقم» and «تأمرني؟» seem to lack words; reading taken: "what have I to do with embroidery?" and "(what) do you command me?"
 - 2026-12-25 · ledger · S7.361.05 — what the four rings seen with Anas belonged to is not said; reading taken: no vessel named
 - 2026-12-25 · ledger · S7.361.12 — it is unclear whether the list of vessels continues Khabbāb's report; reading taken: no speaker named
+- 2026-12-25 · ledger · S9.43.08 — the sermon report of Ibn Masʿūd is missing from the print; reading taken: nothing taken from it
+- 2026-12-25 · ledger · S9.46.02 — the editors say they added the ḥadīth of this section, and it is unclear whether ʿĀʾishah's on nursing is included; reading taken: the first is marked as the editors', the second left as printed
+- 2026-12-25 · ledger · S9.47.03 — «الأيم أحق من وليها» seems to lack «بنفسها»; reading taken: as printed
+- 2026-12-25 · ledger · S9.48.03 — «ما أكثركم في صداق النساء»; reading taken: "how much you make of the dowers of women"
+- 2026-12-25 · ledger · S9.51.07 — «مسند» and «فأنت صاحبه» are unclear; reading taken: no collector named, the exchange left as printed
+- 2026-12-25 · ledger · S9.52.01 — «دارا» (perhaps «درا»); reading taken: milk, following the gloss on 9:57
+- 2026-12-25 · ledger · S9.52.05 — «قلن أحيانا، وإياكم»; reading taken: "He has given us life, and you"; the wording is not to be quoted
+- 2026-12-25 · ledger · S9.53.03 — «قالت: لا» after «قالوا»; reading taken: as printed
+- 2026-12-25 · ledger · S9.54.04 — the middle of Ṣuhayb's report is garbled; reading taken: only the clear parts
+- 2026-12-25 · ledger · S9.55.01 — «قدما» (evidently «قرام»); reading taken: a thin curtain
+- 2026-12-25 · ledger · S9.56.12 — «حبسا» (evidently «حيسا»); reading taken: ḥays
+- 2026-12-25 · ledger · S9.60.03 — «حتى دهن رأسك»; reading taken: "even oil for your head"
+- 2026-12-25 · ledger · S9.62.07 — «استبرأ صفية بحفصة» (perhaps «بحيضة»); reading taken: istibrāʾ, the means not stated
+- 2026-12-25 · ledger · S9.62.12 — «ما أمره الله تعالى منه»; reading taken: the clause about what Allāh freed him from is not to be used
+- 2026-12-25 · ledger · S9.64.10 — «زيادة مفسرة للمعنى» (the sense suggests «مفسدة»); reading taken: "an addition", neither word used
