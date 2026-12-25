@@ -4319,3 +4319,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I7.365.07 — whether the sentences after Ibn Isḥāq's lineage report are still his or Ibn al-Sakan's; reading taken: only the Balī lineage and alliance are given as Ibn Isḥāq's
 - 2026-12-25 · ledger · I7.365.08 — what «وكذا قال موسى بن عقبة» covers; reading taken: the referent is left open
 - 2026-12-25 · ledger · I7.366.11 — whether «وقال» is al-Dūlābī's or Ṣāliḥ b. al-Wajīh's; reading taken: no speaker named for those words
+- 2026-12-25 · rewrite · I7.365.05, I4.339.01 — Ibn Isḥāq is quoted as naming the brother at Badr ʿAtīk (7:365) and ʿUbayd (4:339); reading taken: both reported
+- 2026-12-25 · rewrite · S12.213.02 — the Prophet's ﷺ words stand in the editors' bracket and n. 2 gives a shorter manuscript text; reading taken: only the point both share
