@@ -5,7 +5,6 @@ aliases:
   - Sariyyat Nakhlah
   - Expedition of Nakhla
   - سرية نخلة
-  - First Khumus in Islam
 type: event
 tags:
   - event
@@ -38,11 +37,11 @@ With him he sent eight men of the [[al-Muhājirūn]], none of them an Anṣārī
 
 When ʿAbdullāh had gone a two days' journey he opened the letter. In it was: "Go in the name of Allāh and His blessings. Do not compel any of your companions to travel with you, and go on for my command with whoever follows you until you come to Baṭn Nakhlah, and watch for the caravan of Quraysh and find out for us their news." He said: "Hearing and obedience," and read it to his companions, telling them that the Prophet ﷺ had forbidden him to compel any of them: whoever wanted martyrdom and desired it should go, and whoever disliked that should return. They all said they were hearing and obeying Allāh, His Messenger ﷺ and him, and told him to go on with Allāh's blessing. None stayed behind, and he took the route by the Ḥijāz.[^s6.17]
 
-At a place called Buḥrān, at a mine above al-Furʿ, Saʿd b. Abī Waqqāṣ and ʿUtbah b. Ghazwān lost a camel on which the two took turns. They stayed behind two days searching for it, did not witness the engagement, and reached [[al-Madīnah al-Munawwarah|Madīnah]] some days after the others.[^s6.17][^s6.20] ʿAbdullāh went on with the rest of his companions and alighted at Nakhlah.[^s6.17]
+At a place called Buḥrān, at a mine above al-Furʿ, Saʿd b. Abī Waqqāṣ and ʿUtbah b. Ghazwān lost a camel on which the two took turns. They stayed behind two days searching for it, did not witness the engagement, and reached [[al-Madīnah al-Munawwarah|Madīnah]] some days after the others.[^s6.17] ʿAbdullāh went on with the rest of his companions and alighted at Nakhlah.[^s6.17]
 
 ## The encounter at Nakhlah
 
-A caravan of Quraysh passed by, carrying raisins, leather and trade goods that they had brought from [[al-Ṭāʾif]]. In it were ʿAmr b. al-Ḥaḍramī, ʿUthmān b. ʿAbdillāh b. al-Mughīrah al-Makhzūmī, his brother Nawfal b. ʿAbdillāh, and al-Ḥakam b. Kaysān, client of Hishām b. al-Mughīrah. The people of the caravan, seeing the Muslims alighted near them, feared them and disapproved of their affair. ʿUkkāshah b. Miḥṣan shaved his head and appeared so that they would be reassured; seeing him they said there was nothing to fear from them, that they were a people of ʿUmmār. They felt safe, hobbled their mounts, let them loose and made food.[^s6.17]
+A caravan of Quraysh passed by, carrying raisins, leather and trade goods that they had brought from [[al-Ṭāʾif]]. In it were ʿAmr b. al-Ḥaḍramī, ʿUthmān b. ʿAbdillāh b. al-Mughīrah al-Makhzūmī, his brother Nawfal b. ʿAbdillāh, and al-Ḥakam b. Kaysān, client of Hishām b. al-Mughīrah. The people of the caravan, seeing the Muslims alighted near them, feared them and disapproved of their affair. ʿUkkāshah b. Miḥṣan shaved his head and appeared so that they would be reassured; seeing him they said there was nothing to fear from them, that they were people making the ʿumrah. They felt safe, hobbled their mounts, let them loose and made food.[^s6.17]
 
 The Muslims consulted one another about them on the last day of Rajab, and were in doubt whether that day belonged to the sacred month. They said that if they left the people that night the people would enter the Ḥaram and be protected from them by it, and that if they killed them they would kill them in the sacred month. They hesitated and shrank from advancing on them; then they encouraged themselves and agreed to kill whomever they could and take what they had.[^s6.17] Wāqid b. ʿAbdillāh al-Tamīmī shot ʿAmr b. al-Ḥaḍramī with an arrow and killed him, and the Muslims charged. They captured ʿUthmān b. ʿAbdillāh and al-Ḥakam b. Kaysān, the latter taken by [[al-Miqdād b. ʿAmr]] ﵁, and, according to those who say he was with them, Nawfal b. ʿAbdillāh got away.[^s6.17][^s6.18][^i6.465]
 
@@ -79,7 +78,6 @@ Some say they brought the booty in full, rather than setting aside a fifth.[^s6.
 [^s6.17]: *Subul al-Hudā*, 6:17; the banner report from al-Ṭabarānī, with a good chain, from Zirr b. Ḥubaysh.
 [^s6.18]: *Subul al-Hudā*, 6:18; the fifth from al-Ṭabarānī, with a good chain, from Zirr; the explanation of the verse (“That is…”) is the author's own.
 [^s6.19]: *Subul al-Hudā*, 6:19; the name Commander of the Believers from Ibn Saʿd and al-Quṭb; the verdict on the first commander from Abū Nuʿaym.
-[^s6.20]: *Subul al-Hudā*, 6:20 (glosses on al-Ḥijāz, al-Furʿ and *saqaṭa fī aydīhim*).
 [^i2.95]: *al-Iṣābah*, no. 1793 (2:95).
 [^i4.31]: *al-Iṣābah*, no. 4601 (4:31), from Saʿd b. Abī Waqqāṣ, reported by al-Baghawī.
 [^i4.32]: *al-Iṣābah*, no. 4601 (4:32), from Zirr b. Ḥubaysh, reported by al-Sarrāj; and from Ibn Isḥāq via ʿUrwah that the Prophet ﷺ sent ʿAbdullāh b. Jaḥsh to Nakhlah.
