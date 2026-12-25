@@ -2,7 +2,7 @@
 
 - pages read: K 3861 (5:47); M 2473 (4:1919-1923) with its two further chains; M 2474 (4:1923-1925); the editors' notes printed with M 2473 and 2474.
 - taḥqīq: the editors' notes in Muslim, where they explain a word or a phrase of the reports (M2473, M2474 entries of tier taḥqīq).
-- feeds: Abū Dharr al-Ghifārī, Banū Ghifār, Zamzam
+- feeds: al-Ḥajar al-Aswad, Abū Dharr al-Ghifārī, Banū Ghifār, Zamzam
 - skipped: isnāds; editors' notes on vocalisation and on words that bear on no claim.
 - unsettled: none. (M 2473 gives two counts for the years of prayer before the meeting or the mission, and two for the length of the stay in Makkah, by different chains; both are kept.)
 
