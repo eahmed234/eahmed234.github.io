@@ -236,6 +236,10 @@ Her mother said: "Get up to him." She said: "By Allah, I will not get up to him,
 > وأنزل الله تعالى: ﴿إن الذين جاؤوا بالإفك﴾ العشر الآيات
 Allah sent down the ten verses beginning "Those who brought the slander".
 
+### K4141.100 · matn · plain
+> ثم أنزل الله هذا في براءتي
+(ʿĀʾishah:) then Allah sent this down on my innocence.
+
 ### K4141.80 · matn · plain
 > والله لا أنفق على مسطح شيئا أبدا، بعد الذي قال لعائشة ما قال. فأنزل الله: ﴿ولا يأتل أولو الفضل منكم﴾ … فرجع إلى مسطح النفقة التي كان ينفق عليه
 Abū Bakr, who used to maintain Misṭaḥ, swore never to spend on him again after what he had said about ʿĀʾishah; Allah then sent down "Let not those of virtue among you swear ...", and Abū Bakr restored the maintenance.
