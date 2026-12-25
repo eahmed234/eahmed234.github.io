@@ -11,6 +11,7 @@ territory:
   - Najrān
   - Taymāʾ
   - ʿUmān
+  - al-Baḥrayn
 notable_members:
   - "[[Abū Bakr al-Ṣiddīq]]"
   - "[[ʿAlī b. Abī Ṭālib]]"
@@ -64,11 +65,13 @@ To Muʿādh he said that he was going to a People of the Book. He was to call th
 
 The Prophet ﷺ also sent Khālid b. al-Walīd ﵁ to al-Yaman and afterwards sent ʿAlī ﵁ in his place.[^bukh4349] He sent ʿAlī to Khālid to receive the fifth, and told [[Buraydah b. al-Ḥuṣayb|Buraydah]] ﵁, who admitted that he hated ʿAlī, not to hate him, for ʿAlī's share in the fifth was more than that.[^bukh4350] ʿAlī's appointment was over the fifths in al-Yaman and judging there.[^s11.338] (See [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman]].)
 
-## Makkah, Najrān, Taymāʾ and ʿUmān
+## Makkah, Najrān, Taymāʾ, ʿUmān, al-Baḥrayn and Thaqīf
 
-Before leaving for Madīnah in the year of the [[Fatḥ Makkah|Conquest]], the Prophet ﷺ left ʿAttāb b. Asīd in charge of Makkah.[^s5.406] ʿAttāb was over Makkah and the holding of the Ḥajj for the Muslims in the year 8, when he was under twenty.[^s11.340] His age is also given as some years over twenty.[^s5.406]
+Before leaving for Madīnah in the year of the [[Fatḥ Makkah|Conquest]], the Prophet ﷺ left [[ʿAttāb b. Asīd]] in charge of Makkah.[^s5.406] ʿAttāb was over Makkah and the holding of the Ḥajj for the Muslims in the year 8, when he was under twenty.[^s11.340] His age is also given as some years over twenty.[^s5.406]
 
 [[Abū Sufyān b. Ḥarb]] ﵁ was appointed over Najrān, [[Yazīd b. Abī Sufyān]] ﵁ over Taymāʾ, and ʿAmr b. al-ʿĀṣ ﵁ over ʿUmān.[^s11.340]
+
+The Prophet ﷺ made peace with the people of al-Baḥrayn and put [[al-ʿAlāʾ b. al-Ḥaḍramī]] ﵁ over them.[^bukh3158] Over [[Banū Thaqīf|Thaqīf]] he put [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁, because he knew of his eagerness for Islam.[^s6.298]
 
 ## Collectors of the alms dues
 
@@ -123,6 +126,7 @@ Al-Muhājir had not yet set out for his province when the Prophet ﷺ died, and 
 [^bukh1496]: *Ṣaḥīḥ al-Bukhārī*, no. 1496.
 [^bukh1622]: *Ṣaḥīḥ al-Bukhārī*, no. 1622.
 [^bukh2261]: *Ṣaḥīḥ al-Bukhārī*, no. 2261.
+[^bukh3158]: *Ṣaḥīḥ al-Bukhārī*, no. 3158.
 [^bukh4261]: *Ṣaḥīḥ al-Bukhārī*, no. 4261.
 [^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280.
 [^bukh4339]: *Ṣaḥīḥ al-Bukhārī*, no. 4339.
@@ -157,6 +161,7 @@ Al-Muhājir had not yet set out for his province when the Prophet ﷺ died, and 
 [^s6.248]: *Subul al-Hudā*, 6:248.
 [^s6.250]: *Subul al-Hudā*, 6:250.
 [^s6.251]: *Subul al-Hudā*, 6:251.
+[^s6.298]: *Subul al-Hudā*, 6:298.
 [^s6.386]: *Subul al-Hudā*, 6:386, from al-Shāfiʿī.
 [^s6.393]: *Subul al-Hudā*, 6:393.
 [^s11.336]: *Subul al-Hudā*, 11:336.
