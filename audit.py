@@ -93,6 +93,37 @@ _NUMBER_FIXES = {
     ("K", 3934, "قال: فحدثت"): (4034,),       # misprint
     ("K", 6592, "حدثنا علي"): (6591,),        # misprint
     ("M", 4575, ""): (2575,),                 # misprint
+    ("M", 399, "وحدثني زهير"): (299,),                # misprint, 1:245
+    ("M", 722, "حدثنا أبو"): (822,),                  # misprint, 1:563
+    ("M", 722, "وحدثنا أبو"): (822,),                 # misprint, 1:564
+    ("M", 722, "وحدثناه إسحاق"): (822,),              # misprint, 1:564
+    ("M", 722, "حدثنا شيبان"): (822,),                # misprint, 1:564
+    ("M", 722, "حدثنا عبد"): (822,),                  # misprint, 1:565
+    ("M", 722, "حدثنا محمد"): (822,),                 # misprint, 1:565
+    ("M", 1034, "حدثنا يحيى"): (1024,),               # misprint, 2:710
+    ("M", 1028, "وحدثناه ابن"): (1024,),              # misprint, 2:710
+    ("M", 1028, "حدثنا أبو"): (1024,),                # misprint, 2:710
+    ("M", 1566, "حدثنا عبد"): (1066,),                # misprint, 2:748
+    ("M", 1078, "وحدثناه أبو"): (1068,),              # misprint, 2:750
+    ("M", 1067, "حدثني زهير"): (1076,),               # misprint, 2:756
+    ("M", 1437, "حدثنا يحيى"): (1427,),               # misprint, 2:1042
+    ("M", 1437, "وحدثنا محمد بن عبيد"): (1427,),      # misprint, 2:1042
+    ("M", 1437, "وحدثنا إسحاق"): (1427,),             # misprint, 2:1042
+    ("M", 1437, "وحدثناه محمد"): (1427,),             # misprint, 2:1043
+    ("M", 1689, "وحدثنا أبو"): (1683,),               # misprint, 3:1311
+    ("M", 2138, "حدثنا يحيي"): (2183,),               # misprint, 4:1717
+    ("M", 2138, "وحدثنا أبو"): (2183,),               # misprint, 4:1717
+    ("M", 2203, "حدثني أبو"): (2202,),                # misprint, 4:1728
+    ("M", 2383, "حدثني زهير"): (2483,),               # misprint, 4:1930
+    ("M", 2195, "حدثنا قتيبة"): (2495,),              # misprint, 4:1942
+    ("M", 2602, "حدثنا أحمد"): (2620,),               # misprint, 4:2023
+    ("M", 3409, "وحدثناه شيبان"): (2309,),            # misprint, 4:1804
+    ("M", 2880, "حدثنا عبيد"): (2780,),               # misprint, 4:2144
+    ("M", 2880, "وحدثناه يحيى"): (2780,),             # misprint, 4:2145
+    ("M", 960, "حدثنا أبو"): (961,),                  # misprint, 2:661
+    ("M", 960, "وحدثنيه القاسم"): (961,),             # misprint, 2:661
+    ("M", 161, "حدثني عبد الله بن هاشم"): (162,),     # misprint, 1:147
+    ("M", 161, "حدثنا شيبان"): (162,),                # misprint, 1:147
 }
 
 
@@ -175,7 +206,7 @@ def _mtime(p):
         return 0
 
 
-INDEX_FORMAT = 4   # bump to force a rebuild of .index_cache.json when the index layout changes
+INDEX_FORMAT = 5   # bump to force a rebuild of .index_cache.json when the index layout changes
 
 
 def _file_order(fname):
@@ -220,7 +251,8 @@ def build_epub_index(epub_path, name, book=None):
                     hm = rx.match(t)
                     if hm and _TASHKIL.sub("", t[hm.end():]).lstrip(" -–").startswith(("باب", "كتاب")):
                         hm = None                     # «(٤) باب …» numbers a chapter, not a report
-                    groups = [_fix_numbers(book, [int(x) for x in hm.groups() if x], "")] if hm else []
+                    after = _TASHKIL.sub("", t[hm.end():hm.end() + 160]).lstrip(" \t-–ـ\n") if hm else ""
+                    groups = [_fix_numbers(book, [int(x) for x in hm.groups() if x], after)] if hm else []
                 for nums in filter(None, groups):
                     current = [str(n) for n in nums]
                     for n in current:

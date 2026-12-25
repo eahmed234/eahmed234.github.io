@@ -1,10 +1,10 @@
-# ʿAbdullāh b. Salām — Ṣaḥīḥayn (al-Bukhārī nos. 3812–3814; Muslim no. 2484 and the Saʿd report printed as no. 2383)
+# ʿAbdullāh b. Salām — Ṣaḥīḥayn (al-Bukhārī nos. 3812–3814; Muslim nos. 2483 and 2484)
 
-- pages read: K nos. 3812, 3813, 3814 (5:37–38); M nos. 2383 and 2484 in full (M 2484 at 4:1930–1932).
+- pages read: K nos. 3812, 3813, 3814 (5:37–38); M nos. 2483 and 2484 in full (M 2484 at 4:1930–1932).
 - taḥqīq: the editors' notes under Muslim no. 2484 gloss words of the report; one is entered (on *minṣaf*), the others are not. The note printed under no. 2383 is on a word of an Abū Bakr report and is not entered.
 - feeds: ʿAbdullāh b. Salām
 - skipped: isnāds. Muslim no. 2383's reports on Abū Bakr (another subject). The words on ribā heading al-Bukhārī's next chapter.
-- unsettled: M2383.01 (the report of Saʿd on ʿAbdullāh b. Salām is printed under the number 2383, which otherwise holds reports on Abū Bakr); K3812.02 (whether the words on the verse are Mālik's or in the ḥadīth); K3813.11 with M2484.11 (who says that the man is ʿAbdullāh b. Salām); K3813.07 («فقيل له», kept as printed).
+- unsettled: K3812.02 (whether the words on the verse are Mālik's or in the ḥadīth); K3813.11 with M2484.11 (who says that the man is ʿAbdullāh b. Salām); K3813.07 («فقيل له», kept as printed).
 
 ## Ṣaḥīḥayn
 
@@ -75,7 +75,7 @@ Abū Burdah (from him his son Saʿīd) said: "I came to Madīnah and met ʿAbdul
 > ثم قال: إنك بأرض الربا بها فاش، إذا كان لك على رجل حق، فأهدى إليك حمل تبن، أو حمل شعير، أو حمل قت، فلا تأخذه فإنه ربا
 Then he said: "You are in a land where usury is widespread. If a man owes you something and makes you a gift of a load of straw, or a load of barley, or a load of fodder, do not take it, for it is usury."
 
-### M2383.01 · matn · plain
+### M2483.01 · matn · plain
 > ما سمعت رسول الله صلى الله عليه وآله وسلم يقول، لحي يمشي، إنه في الجنة، إلا لعبد الله بن سلام
 ʿĀmir b. Saʿd said he heard his father say: "I did not hear the Messenger of Allāh ﷺ say of any living person walking that he is in Paradise, except of ʿAbdullāh b. Salām."
 - note: printed as «١٤٧ - (٢٣٨٣)», the number that otherwise holds reports on Abū Bakr; the next report is «١٤٧ - (٢٤٨٤)».

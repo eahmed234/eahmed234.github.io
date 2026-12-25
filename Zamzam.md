@@ -53,7 +53,7 @@ When he was commanded to dig the well and had only one son, he vowed that if ten
 
 ## In the Prophet's ﷺ time
 
-Jibrīl came to the Prophet ﷺ as a boy at play, [[Shaqq al-Ṣadr|opened his breast]] and washed his heart with water of Zamzam in a basin of gold.[^musl161] Before the [[al-Isrāʾ wal-Miʿrāj|ascent]], the roof of his house in Makkah was opened, and Jibrīl opened his chest and washed it with Zamzam water.[^bukh349] In another report he was by the House; he was split open from the throat to the lower belly, and the belly was washed with Zamzam water.[^bukh3207]
+Jibrīl came to the Prophet ﷺ as a boy at play, [[Shaqq al-Ṣadr|opened his breast]] and washed his heart with water of Zamzam in a basin of gold.[^musl162] Before the [[al-Isrāʾ wal-Miʿrāj|ascent]], the roof of his house in Makkah was opened, and Jibrīl opened his chest and washed it with Zamzam water.[^bukh349] In another report he was by the House; he was split open from the throat to the lower belly, and the belly was washed with Zamzam water.[^bukh3207]
 
 [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁, on coming to Makkah in search of the Prophet ﷺ, was beaten and then washed off the blood at Zamzam. He stayed thirty, counting nights and days together, with no food but its water, and grew fat on it.[^musl2473] Another report gives fifteen.[^musl2473][^i7.107] When he told this to the Prophet ﷺ, the Prophet ﷺ said that the water was blessed, a food that nourishes.[^musl2473]
 
@@ -98,7 +98,7 @@ The names given to Zamzam include Hazmat Jibrīl (the pressing of Jibrīl), Suqy
 
 [^bukh349]: *Ṣaḥīḥ al-Bukhārī*, no. 349.
 [^bukh3207]: *Ṣaḥīḥ al-Bukhārī*, no. 3207.
-[^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
+[^musl162]: *Ṣaḥīḥ Muslim*, no. 162.
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
 [^musl2473]: *Ṣaḥīḥ Muslim*, no. 2473.
 [^bukh1634]: *Ṣaḥīḥ al-Bukhārī*, no. 1634.

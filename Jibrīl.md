@@ -43,7 +43,7 @@ The Prophet ﷺ saw him with six hundred wings,[^bukh4856] in his own form.[^mus
 
 ### Before the revelation
 
-While the Prophet ﷺ was a child playing with the boys, Jibrīl laid him down, opened over his heart, took out the heart and drew from it a clot, saying that it was Shayṭān's portion of him.[^musl161] (See [[Shaqq al-Ṣadr]].)
+While the Prophet ﷺ was a child playing with the boys, Jibrīl laid him down, opened over his heart, took out the heart and drew from it a clot, saying that it was Shayṭān's portion of him.[^musl162] (See [[Shaqq al-Ṣadr]].)
 
 ### The beginning of the revelation
 

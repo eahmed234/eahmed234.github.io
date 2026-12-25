@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (1:386–399; 2:58–66)"
 
 *The opening of the Prophet's chest and the removal of Shayṭān's portion*
 
-*Shaqq al-Ṣadr*, the splitting of the chest, befell [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ as a small child in the care of his wet-nurse [[Ḥalīmah al-Saʿdiyyah]] ﵂ among [[Banū Saʿd]].[^s1.388][^s2.59] [[Jibrīl]] ﵊ came to him while he was playing with other boys, opened over his heart, drew from it a clot that he called Shayṭān's portion, washed the heart and returned it to its place.[^musl161] Ḥalīmah then took him back to his mother.[^s1.390] One explanation of the opening in childhood is that it was so that he would grow up fully protected from Shayṭān.[^s2.66] His chest was opened again later in his life, including on the night of the [[al-Isrāʾ wal-Miʿrāj|Isrāʾ]].[^s2.59][^s2.62]
+*Shaqq al-Ṣadr*, the splitting of the chest, befell [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ as a small child in the care of his wet-nurse [[Ḥalīmah al-Saʿdiyyah]] ﵂ among [[Banū Saʿd]].[^s1.388][^s2.59] [[Jibrīl]] ﵊ came to him while he was playing with other boys, opened over his heart, drew from it a clot that he called Shayṭān's portion, washed the heart and returned it to its place.[^musl162] Ḥalīmah then took him back to his mother.[^s1.390] One explanation of the opening in childhood is that it was so that he would grow up fully protected from Shayṭān.[^s2.66] His chest was opened again later in his life, including on the night of the [[al-Isrāʾ wal-Miʿrāj|Isrāʾ]].[^s2.59][^s2.62]
 
 ## Background
 
@@ -35,7 +35,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (1:386–399; 2:58–66)"
 
 ## The opening of the chest
 
-In the report of [[Anas b. Mālik]] ﵁, Jibrīl took the boy and laid him down, opened over his heart, took the heart out, drew a clot from it and said, "This is Shayṭān's portion of you." He washed the heart in a basin of gold with water of [[Zamzam]], closed it up and returned it to its place. The other boys ran to his wet-nurse saying that Muḥammad had been killed, and he was met with his colour changed. Anas said that he used to see the mark of the stitching on his chest.[^musl161]
+In the report of [[Anas b. Mālik]] ﵁, Jibrīl took the boy and laid him down, opened over his heart, took the heart out, drew a clot from it and said, "This is Shayṭān's portion of you." He washed the heart in a basin of gold with water of [[Zamzam]], closed it up and returned it to its place. The other boys ran to his wet-nurse saying that Muḥammad had been killed, and he was met with his colour changed. Anas said that he used to see the mark of the stitching on his chest.[^musl162]
 
 In another account, his foster-brother came running at midday and told his parents that a man had snatched Muḥammad from among them, carried him to the top of a mountain and split him from the chest downwards; in another version two men in white garments split open his belly. Ḥalīmah and her husband ran to him and found him sitting on the summit, gazing at the sky, his colour changed. He told them that three had come to him with a silver ewer and a basin of green emerald full of snow, and had laid him down gently. One of them split him open without his feeling any pain, washed his insides with the snow and returned them.[^s1.388][^s1.389] He was then sealed with a [[Ṣifat al-Nabī#The Seal of Prophethood|seal of prophethood]] made of light, whose coolness he said he still felt in his veins and joints, and the third passed his hand along the opening, which closed by Allāh's leave.[^s1.389]
 
@@ -85,7 +85,7 @@ Al-Sharḥ 94:1 asks, «ألم نشرح لك صدرك» ("Did We not open for yo
 
 [^bukh349]: *Ṣaḥīḥ al-Bukhārī*, no. 349.
 [^bukh3207]: *Ṣaḥīḥ al-Bukhārī*, no. 3207, from Mālik b. Ṣaʿṣaʿah.
-[^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
+[^musl162]: *Ṣaḥīḥ Muslim*, no. 162.
 [^s1.386]: *Subul al-Hudā*, 1:386, from Ibn Isḥāq and others.
 [^s1.387]: *Subul al-Hudā*, 1:387.
 [^s1.388]: *Subul al-Hudā*, 1:388.

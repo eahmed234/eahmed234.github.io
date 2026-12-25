@@ -73,7 +73,7 @@ He was a man of sound judgement and was reckoned among the shrewd men of the Ara
 
 ## Narration
 
-Qays narrated from the Prophet ﷺ and from his father. Those who narrated from him include Anas, Thaʿlabah b. Abī Mālik, Abū Maysarah, ʿAbd al-Raḥmān b. Abī Laylā and ʿUrwah.[^i5.361] When a funeral passed him and [[Sahl b. Ḥunayf]] ﵁ at al-Qādisiyyah, they stood. Told that the dead man was one of the people of the *dhimmah*, they replied that the Prophet ﷺ had stood for the funeral of a Jew and said: "Is it not a soul?"[^bukh1312][^musl960]
+Qays narrated from the Prophet ﷺ and from his father. Those who narrated from him include Anas, Thaʿlabah b. Abī Mālik, Abū Maysarah, ʿAbd al-Raḥmān b. Abī Laylā and ʿUrwah.[^i5.361] When a funeral passed him and [[Sahl b. Ḥunayf]] ﵁ at al-Qādisiyyah, they stood. Told that the dead man was one of the people of the *dhimmah*, they replied that the Prophet ﷺ had stood for the funeral of a Jew and said: "Is it not a soul?"[^bukh1312][^musl961]
 
 ## After the Prophet ﷺ
 
@@ -100,7 +100,7 @@ Khalīfah b. Khayyāṭ, [[al-Wāqidī]] and others held that Qays died in Madī
 [^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280.
 [^bukh4361]: *Ṣaḥīḥ al-Bukhārī*, no. 4361.
 [^bukh7155]: *Ṣaḥīḥ al-Bukhārī*, no. 7155.
-[^musl960]: *Ṣaḥīḥ Muslim*, no. 960.
+[^musl961]: *Ṣaḥīḥ Muslim*, no. 961.
 [^s5.222]: *Subul al-Hudā*, 5:222, from al-Wāqidī and others.
 [^s5.223]: *Subul al-Hudā*, 5:222–223.
 [^s6.177]: *Subul al-Hudā*, 6:177, from al-Wāqidī and *al-Ghaylāniyyāt*.

@@ -101,7 +101,7 @@ The deputy over Madīnah in 37 AH was Tammām b. ʿAbbās; it is also said that 
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
 - *al-Bidāyah wa-l-Nihāyah*
 
-[^bukh1312]: *Ṣaḥīḥ al-Bukhārī*, no. 1312; also *Ṣaḥīḥ Muslim*, no. 960.
+[^bukh1312]: *Ṣaḥīḥ al-Bukhārī*, no. 1312; also *Ṣaḥīḥ Muslim*, no. 961.
 [^bukh3182]: *Ṣaḥīḥ al-Bukhārī*, no. 3182.
 [^bukh4004]: *Ṣaḥīḥ al-Bukhārī*, no. 4004.
 [^bukh6934]: *Ṣaḥīḥ al-Bukhārī*, no. 6934.

@@ -37,7 +37,7 @@ His father, [[ʿAbdullāh b. ʿAbd al-Muṭṭalib]], died while Āminah was sti
 
 He was born in Makkah; this is the sound view and that of the majority.[^s1.338] The birth was on a Monday, in Rabīʿ al-Awwal according to the majority.[^s1.333][^s1.334] On the sound view, held by most scholars, it was [[ʿĀm al-Fīl|the Year of the Elephant]].[^s1.214] The signs reported of the birth are told in [[Mawlid al-Nabī]].
 
-His mother nursed him for seven days. Thuwaybah, a freedwoman of [[Abū Lahab]], then nursed him for some days until [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] ﵂ arrived; Thuwaybah had nursed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ before him.[^s1.375] While he was a small child in Ḥalīmah's care among [[Banū Saʿd]], [[Jibrīl]] ﵊ opened his chest, removed a clot that he called Shayṭān's portion, and washed the heart ([[Shaqq al-Ṣadr]]). Ḥalīmah then took him back to his mother.[^s1.388][^musl161][^s1.390]
+His mother nursed him for seven days. Thuwaybah, a freedwoman of [[Abū Lahab]], then nursed him for some days until [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] ﵂ arrived; Thuwaybah had nursed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ before him.[^s1.375] While he was a small child in Ḥalīmah's care among [[Banū Saʿd]], [[Jibrīl]] ﵊ opened his chest, removed a clot that he called Shayṭān's portion, and washed the heart ([[Shaqq al-Ṣadr]]). Ḥalīmah then took him back to his mother.[^s1.388][^musl162][^s1.390]
 
 Āminah had taken him to visit his maternal relatives of Banū ʿAdī b. al-Najjār, and she died while returning with him to Makkah. She died at al-Abwāʾ, between Makkah and Madīnah; a report that she died in Makkah is rejected as an error. Ibn Isḥāq and Ibn Saʿd put his age then at six, and other ages, from four to twelve, are also reported.[^s2.120] His grandfather ʿAbd al-Muṭṭalib took him into his care and felt for him a tenderness he had not felt for his own children.[^s2.129] When ʿAbd al-Muṭṭalib died, the boy wept behind his bier; he was then eight, though other ages are also reported. ʿAbd al-Muṭṭalib had entrusted him to [[Abū Ṭālib]], full brother of ʿAbdullāh, who loved him as he did not love his own children.[^s2.135]
 
@@ -177,6 +177,7 @@ His character was the Qurʾān (see [[Khuluq al-Nabī]]).[^musl746] He never str
 [^bukh4971]: *Ṣaḥīḥ al-Bukhārī*, no. 4971.
 [^bukh5900]: *Ṣaḥīḥ al-Bukhārī*, no. 5900, from Anas.
 [^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
+[^musl162]: *Ṣaḥīḥ Muslim*, no. 162.
 [^musl746]: *Ṣaḥīḥ Muslim*, no. 746.
 [^musl1211b]: *Ṣaḥīḥ Muslim*, no. 1211, editor's note (taḥqīq).
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.

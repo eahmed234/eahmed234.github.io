@@ -1,6 +1,6 @@
 # Muḥammad b. Maslamah — al-Bukhārī and Muslim (coverage pass)
 
-- pages read: K 4037, 6905, 6908, 7318; M 1801, 1689.
+- pages read: K 4037, 6905, 6908, 7318; M 1801, 1683.
 - taḥqīq: none entered.
 - feeds: Muḥammad b. Maslamah
 - skipped: the isnāds; the parts of 4037 and 1801 on the bargaining that add nothing about him; K 3031, 3032, 2510 (shorter forms of 4037).
@@ -44,6 +44,6 @@ From al-Mughīrah b. Shuʿbah: ʿUmar consulted them about a woman's miscarriage
 > فخرجت فوجدت محمد بن مسلمة، فجئت به، فشهد معي: أنه سمع النبي صلى الله عليه وآله وسلم يقول: فيه غرة عبد أو أمة
 (al-Mughīrah:) "I went out, found Muḥammad b. Maslamah and brought him, and he testified with me that he had heard the Prophet ﷺ say: In it is a *ghurrah*, a male or female slave."
 
-### M1689.01 · matn · plain
+### M1683.01 · matn · plain
 > فقال عمر: ائتني بمن يشهد معك. قال: فشهد له محمد بن مسلمة
 ʿUmar said: "Bring me one who will testify with you." And Muḥammad b. Maslamah testified for him.

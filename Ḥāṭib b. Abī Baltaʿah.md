@@ -43,11 +43,11 @@ In the [[al-Muʾākhāh|brotherhood]], Ḥāṭib was paired with ʿUwaym b. Sā
 
 At Uḥud, when Ḥāṭib saw what had been done to the Messenger of Allāh ﷺ, he asked who had done it and was told that it was ʿUtbah b. Abī Waqqāṣ. He went the way the Prophet ﷺ pointed, caught ʿUtbah, cut off his head with his sword and took his head and his horse. The Prophet ﷺ handed these over to him and prayed for him, saying twice, "May Allāh be pleased with you."[^s4.198]
 
-During the campaign against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], the Prophet ﷺ ordered him to dig a well.[^s4.353] He was present at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^musl2195] At that time he was one of the Muslims who had entered Makkah with the Prophet's ﷺ permission, under the protection of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ or, it is said, secretly. They were found out and seized, and Quraysh later sent them back with ʿUthmān.[^s5.48]
+During the campaign against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]], the Prophet ﷺ ordered him to dig a well.[^s4.353] He was present at [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^musl2495] At that time he was one of the Muslims who had entered Makkah with the Prophet's ﷺ permission, under the protection of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ or, it is said, secretly. They were found out and seized, and Quraysh later sent them back with ʿUthmān.[^s5.48]
 
 It was Ḥāṭib whom the Messenger of Allāh ﷺ sent to [[Umm Salamah]] ﵂ to ask for her hand for him.[^musl918] [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ was awarded the spoils of a man he had struck down at [[Ghazwat Ḥunayn|Ḥunayn]], and Ḥāṭib bought the arms from him for seven *ūqiyyah*s.[^s5.337]
 
-A slave of Ḥāṭib once came to the Prophet ﷺ complaining of him and said, "Messenger of Allāh, Ḥāṭib will surely enter the Fire." The Prophet ﷺ answered, "You have lied; he will not enter it, for he was present at Badr and [[al-Ḥudaybiyah]]."[^musl2195]
+A slave of Ḥāṭib once came to the Prophet ﷺ complaining of him and said, "Messenger of Allāh, Ḥāṭib will surely enter the Fire." The Prophet ﷺ answered, "You have lied; he will not enter it, for he was present at Badr and [[al-Ḥudaybiyah]]."[^musl2495]
 
 ## Envoy to al-Muqawqis
 
@@ -99,7 +99,7 @@ Allāh then sent down, concerning him: "O you who believe, do not take My enemy 
 [^bukh4890]: *Ṣaḥīḥ al-Bukhārī*, no. 4890.
 [^bukh6939]: *Ṣaḥīḥ al-Bukhārī*, no. 6939.
 [^musl918]: *Ṣaḥīḥ Muslim*, no. 918.
-[^musl2195]: *Ṣaḥīḥ Muslim*, no. 2195.
+[^musl2495]: *Ṣaḥīḥ Muslim*, no. 2495.
 [^musl2494]: *Ṣaḥīḥ Muslim*, no. 2494.
 [^musl2494b]: *Ṣaḥīḥ Muslim*, no. 2494, editor's note (taḥqīq).
 [^i2.4]: *al-Iṣābah*, no. 1543 (2:4).

@@ -67,7 +67,7 @@ Khālid came near enough to see the Muslims and drew up his horsemen between the
 
 "Khālid b. al-Walīd is at al-Ghamīm," the Prophet ﷺ said, "with an advance party of Quraysh's horsemen, so keep to the right." Khālid did not notice them until he saw the dust of the army, and then he galloped off to warn Quraysh.[^bukh2731] They went over the pass of Dhāt al-Ḥanẓal. Two guides, [[Buraydah b. al-Ḥuṣayb]] and Ḥamzah b. ʿAmr al-Aslamī ﵄, lost the track among the rocks and trees, until ʿAmr b. ʿAbd Nuhm al-Aslamī ﵁ brought them to the top.[^s5.38][^s5.39]
 
-"Whoever climbs the pass, the pass of al-Murār," said the Prophet ﷺ, "will have taken from him what was taken from the Children of Israel." The first to climb it were the horsemen of [[al-Khazraj]]. "Every one of you is forgiven," he said, "except the owner of the red camel." They told the man to come and have the Messenger of Allāh ﷺ pray for his forgiveness. He would rather find his stray camel, he said.[^musl2880] He went to look for it, and fell to his death in the hills.[^s5.40]
+"Whoever climbs the pass, the pass of al-Murār," said the Prophet ﷺ, "will have taken from him what was taken from the Children of Israel." The first to climb it were the horsemen of [[al-Khazraj]]. "Every one of you is forgiven," he said, "except the owner of the red camel." They told the man to come and have the Messenger of Allāh ﷺ pray for his forgiveness. He would rather find his stray camel, he said.[^musl2780] He went to look for it, and fell to his death in the hills.[^s5.40]
 
 ## The camel that knelt
 
@@ -286,7 +286,7 @@ Much of Sūrat al-Fatḥ is about these days. It rebukes the Bedouin who stayed 
 [^musl1857]: *Ṣaḥīḥ Muslim*, no. 1857.
 [^musl1858]: *Ṣaḥīḥ Muslim*, no. 1858.
 [^musl2496]: *Ṣaḥīḥ Muslim*, no. 2496.
-[^musl2880]: *Ṣaḥīḥ Muslim*, no. 2880.
+[^musl2780]: *Ṣaḥīḥ Muslim*, no. 2780.
 [^s5.33]: *Subul al-Hudā*, 5:33; the glossary explains *al-muʿarrifūn* as those who stand at ʿArafah (5:80).
 [^s5.34]: *Subul al-Hudā*, 5:34.
 [^s5.35]: *Subul al-Hudā*, 5:35; Abū Qatādah's report from Mālik and the Six.

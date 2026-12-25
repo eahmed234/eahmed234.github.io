@@ -47,7 +47,7 @@ He recited al-Fātiḥah in every *rakʿah*.[^s8.117] At its end he said "Āmīn
 
 At dawn he recited between sixty and a hundred verses, in the two *rakʿah*s or in one of them.[^s8.122] Quṭbah b. Mālik ﵁ heard *Qāf* from him there,[^musl457] and on Fridays he recited Sūrat al-Sajdah and Sūrat al-Insān.[^musl880] Once at [[Makkah al-Mukarramah|Makkah]] he began Sūrat al-Muʾminīn, and on reaching the mention of Mūsā and Hārūn or of ʿĪsā he was seized by a cough and bowed.[^s8.122]
 
-At *maghrib* [[Jubayr b. Muṭʿim]] heard him recite al-Ṭūr,[^bukh765] [[Zayd b. Thābit]] heard the longer of the two long sūrahs,[^bukh764] and [[Umm al-Faḍl]] ﵂ heard al-Mursalāt, after which he did not lead them in prayer again before he died.[^bukh4429] In *ʿishāʾ*, on a journey, [[al-Barāʾ b. ʿĀzib]] heard him recite al-Tīn, and said he had never heard a finer voice.[^musl464] Abū Hurayrah said that he had prayed behind no one whose prayer was more like the Prophet's ﷺ than a certain man's. That man lengthened the first two *rakʿah*s of *ẓuhr*, lightened the last two and lightened *ʿaṣr*, and recited short sūrahs of the *mufaṣṣal* at *maghrib*, middle ones at *ʿishāʾ* and long ones at dawn.[^s8.132] The Prophet ﷺ also used to join two sūrahs in one *rakʿah*.[^musl722]
+At *maghrib* [[Jubayr b. Muṭʿim]] heard him recite al-Ṭūr,[^bukh765] [[Zayd b. Thābit]] heard the longer of the two long sūrahs,[^bukh764] and [[Umm al-Faḍl]] ﵂ heard al-Mursalāt, after which he did not lead them in prayer again before he died.[^bukh4429] In *ʿishāʾ*, on a journey, [[al-Barāʾ b. ʿĀzib]] heard him recite al-Tīn, and said he had never heard a finer voice.[^musl464] Abū Hurayrah said that he had prayed behind no one whose prayer was more like the Prophet's ﷺ than a certain man's. That man lengthened the first two *rakʿah*s of *ẓuhr*, lightened the last two and lightened *ʿaṣr*, and recited short sūrahs of the *mufaṣṣal* at *maghrib*, middle ones at *ʿishāʾ* and long ones at dawn.[^s8.132] The Prophet ﷺ also used to join two sūrahs in one *rakʿah*.[^musl822]
 
 ### Consideration for those behind him
 
@@ -169,7 +169,7 @@ Umm al-Faḍl's report that the last prayer he led was *maghrib* and ʿĀʾishah
 [^musl678]: *Ṣaḥīḥ Muslim*, no. 678.
 [^musl680]: *Ṣaḥīḥ Muslim*, no. 680.
 [^musl709]: *Ṣaḥīḥ Muslim*, no. 709.
-[^musl722]: *Ṣaḥīḥ Muslim*, no. 722.
+[^musl822]: *Ṣaḥīḥ Muslim*, no. 822.
 [^musl771]: *Ṣaḥīḥ Muslim*, no. 771.
 [^musl772]: *Ṣaḥīḥ Muslim*, no. 772.
 [^musl880]: *Ṣaḥīḥ Muslim*, no. 880.

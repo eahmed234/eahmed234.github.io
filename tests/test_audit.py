@@ -35,6 +35,15 @@ class Hadith(unittest.TestCase):
         self.assertNotIn("٣٠٠ -", printed("K", 299))
         self.assertIn("٣٠٠ -", printed("K", 300))
 
+    def test_misprinted_muslim_numbers(self):
+        """A report printed under a wrong number is found under its own, and the number keeps its own report."""
+        for right, words in ((162, "شق"), (822, "المفصل"), (961, "سهل بن حنيف"), (1683, "غرة"),
+                             (2495, "حاطب"), (2620, "العز إزاره"), (2780, "ثنية المرار")):
+            self.assertIn(words, printed("M", right), right)
+        for wrong, words in ((722, "المفصل"), (960, "سهل بن حنيف"), (1689, "غرة"), (2195, "حاطب"),
+                             (2880, "ثنية المرار")):
+            self.assertNotIn(words, printed("M", wrong), wrong)
+
     def test_editors_notes_are_tahqiq(self):
         text = printed("M", 1779)
         matn, mark, notes = text.partition("── taḥqīq")

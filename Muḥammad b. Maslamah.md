@@ -84,7 +84,7 @@ In the [[ʿUmrat al-Qaḍāʾ]] he was in charge of the hundred horses, and went
 
 ## Scribe and narrator
 
-He wrote for the Prophet ﷺ, including the document for Mahrī b. al-Abyaḍ concerning those of Mahrah who had believed.[^s11.389] He narrated ḥadīths from the Prophet ﷺ; those who narrated from him include his son Maḥmūd, al-Miswar b. Makhramah, Sahl b. Abī Ḥathmah, Abū Burdah b. Abī Mūsā and ʿUrwah.[^i6.28] When ʿUmar ﵁ consulted the Companions about a woman made to miscarry, [[al-Mughīrah b. Shuʿbah]] ﵁ said that the Prophet ﷺ had ruled for it a *ghurrah*, a male or female slave. ʿUmar asked for a witness, and Muḥammad b. Maslamah testified that he had been present when the Prophet ﷺ gave that ruling.[^bukh6905][^bukh7318][^musl1689]
+He wrote for the Prophet ﷺ, including the document for Mahrī b. al-Abyaḍ concerning those of Mahrah who had believed.[^s11.389] He narrated ḥadīths from the Prophet ﷺ; those who narrated from him include his son Maḥmūd, al-Miswar b. Makhramah, Sahl b. Abī Ḥathmah, Abū Burdah b. Abī Mūsā and ʿUrwah.[^i6.28] When ʿUmar ﵁ consulted the Companions about a woman made to miscarry, [[al-Mughīrah b. Shuʿbah]] ﵁ said that the Prophet ﷺ had ruled for it a *ghurrah*, a male or female slave. ʿUmar asked for a witness, and Muḥammad b. Maslamah testified that he had been present when the Prophet ﷺ gave that ruling.[^bukh6905][^bukh7318][^musl1683]
 
 ## After the Prophet ﷺ
 
@@ -120,7 +120,7 @@ He died in Madīnah in Ṣafar of the year 46, aged seventy-seven, according to 
 [^bukh4037]: *Ṣaḥīḥ al-Bukhārī*, no. 4037.
 [^bukh6905]: *Ṣaḥīḥ al-Bukhārī*, no. 6905.
 [^bukh7318]: *Ṣaḥīḥ al-Bukhārī*, no. 7318.
-[^musl1689]: *Ṣaḥīḥ Muslim*, no. 1689.
+[^musl1683]: *Ṣaḥīḥ Muslim*, no. 1683.
 [^musl1801]: *Ṣaḥīḥ Muslim*, no. 1801.
 [^s3.365]: *Subul al-Hudā*, 3:365.
 [^s4.180]: *Subul al-Hudā*, 4:180.

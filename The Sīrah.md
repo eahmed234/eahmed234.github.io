@@ -25,7 +25,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 ### 1. Makkah, to the Hijrah
 - [[ʿĀm al-Fīl]] (the year of the Prophet's ﷺ birth, on the view of most scholars[^s1.214]) — the Year of the Elephant, when Abrahah marched on Makkah to demolish the Kaʿbah and his army was destroyed[^s1.214][^s1.220]
 - [[Mawlid al-Nabī]] (in the Year of the Elephant[^s1.334]) — the birth of the Prophet ﷺ in Makkah[^s1.338], on a Monday[^s1.333] and, according to the majority, in Rabīʿ al-Awwal[^s1.334]
-- [[Shaqq al-Ṣadr]] (in his childhood[^s2.59]) — the opening of his chest by Jibrīl ﵊, who washed his heart and returned it to its place[^musl161]
+- [[Shaqq al-Ṣadr]] (in his childhood[^s2.59]) — the opening of his chest by Jibrīl ﵊, who washed his heart and returned it to its place[^musl162]
 - [[Riḥlat al-Shām al-Ūlā]] (aged twelve[^s2.140]) — his first journey to Syria, with his uncle Abū Ṭālib, on which the monk Baḥīrā recognised in him the signs of a prophet[^s2.140][^s2.141]
 - [[Ḥarb al-Fijār]] (before the mission[^s2.152]) — the war of Quraysh and Kinānah with Qays ʿAylān, on some of whose days he was present with his uncles[^s2.152]
 - [[Ḥilf al-Fuḍūl]] (twenty years before the mission[^s2.154]) — the pact of clans of Quraysh to side with the wronged against the wrongdoer, which he witnessed[^s2.154]
@@ -624,7 +624,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s1.338]: *Subul al-Hudā*, 1:338.
 [^s1.333]: *Subul al-Hudā*, 1:333.
 [^s2.59]: *Subul al-Hudā*, 2:59.
-[^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
+[^musl162]: *Ṣaḥīḥ Muslim*, no. 162.
 [^s2.140]: *Subul al-Hudā*, 2:140.
 [^s2.141]: *Subul al-Hudā*, 2:141.
 [^s2.152]: *Subul al-Hudā*, 2:152.

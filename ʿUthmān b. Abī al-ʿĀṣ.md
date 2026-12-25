@@ -50,7 +50,7 @@ The Prophet ﷺ told him to lead his people in prayer. ʿUthmān said that he fo
 
 He complained that Satan came between him and his prayer and recitation, confusing him. The Prophet ﷺ said: "That is a devil called Khanzab. When you sense him, seek refuge in Allāh from him and spit to your left three times." ʿUthmān did so, and Allāh took it away from him.[^musl2203] In another report he said that the Qurʾān kept slipping from him; the Prophet ﷺ put his hand on his chest and said, "Satan, leave the chest of ʿUthmān," and after that he forgot nothing that he wished to memorise.[^s6.299]
 
-He also complained of a pain that he had felt in his body since he accepted Islam. The Prophet ﷺ told him to put his hand on the place, say "In the name of Allāh" three times, and then say seven times: "I seek refuge in Allāh and His power from the evil of what I find and fear."[^musl2203]
+He also complained of a pain that he had felt in his body since he accepted Islam. The Prophet ﷺ told him to put his hand on the place, say "In the name of Allāh" three times, and then say seven times: "I seek refuge in Allāh and His power from the evil of what I find and fear."[^musl2202]
 
 ## After the Prophet's ﷺ death
 
@@ -83,6 +83,7 @@ He died in al-Baṣrah in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāw
 - *al-Bidāyah wa-l-Nihāyah*
 
 [^musl468]: *Ṣaḥīḥ Muslim*, no. 468.
+[^musl2202]: *Ṣaḥīḥ Muslim*, no. 2202.
 [^musl2203]: *Ṣaḥīḥ Muslim*, no. 2203.
 [^s1.341]: *Subul al-Hudā*, 1:341.
 [^s5.442]: *Subul al-Hudā*, 5:442.

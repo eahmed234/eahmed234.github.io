@@ -1,7 +1,7 @@
-# Qays b. Saʿd b. ʿUbādah — Ṣaḥīḥayn (K 1312, 2974, 7155; M 960)
+# Qays b. Saʿd b. ʿUbādah — Ṣaḥīḥayn (K 1312, 2974, 7155; M 961)
 
-- pages read: K 1312, K 2974, K 7155, M 960 (with the editor's notes).
-- taḥqīq: M 960, the editor's note on «من أهل الأرض».
+- pages read: K 1312, K 2974, K 7155, M 961 (with the editor's notes).
+- taḥqīq: M 961, the editor's note on «من أهل الأرض».
 - feeds: Qays b. Saʿd b. ʿUbādah
 - skipped: the isnāds; in M 960 the reports from Jābir, which do not name Qays.
 - unsettled: none.
@@ -24,6 +24,6 @@
 > فقالا: إن النبي صلى الله عليه وآله وسلم مرت به جنازة فقام، فقيل له: إنها جنازة يهودي، فقال: أليست نفسا
 The two said: a funeral passed the Prophet ﷺ and he stood; he was told it was the funeral of a Jew, and he said: "Is it not a soul?"
 
-### M960.01 · matn · plain
+### M961.01 · matn · plain
 > أن قيس بن سعد وسهل بن حنيف كانا بالقادسية. فمرت بهما جنازة. فقاما
 Qays b. Saʿd and Sahl b. Ḥunayf were at al-Qādisiyyah; a funeral passed them and they stood up.

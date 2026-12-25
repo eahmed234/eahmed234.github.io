@@ -52,7 +52,7 @@ The Muslims martyred at Badr are named as [[ʿUbaydah b. al-Ḥārith]], ʿUmayr
 
 ## Their merit
 
-When [[Ḥāṭib b. Abī Baltaʿah]] ﵁ wrote a letter to the polytheists, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to strike off his head. The Prophet ﷺ answered that Ḥāṭib had been present at Badr: "It may be that Allāh looked upon the people of Badr and said: 'Do what you will, for Paradise is assured to you'" — or "for I have forgiven you." ʿUmar's eyes filled with tears.[^bukh3983] When a slave of Ḥāṭib complained of him and said that he would surely enter the Fire, the Prophet ﷺ told him that he was wrong, for Ḥāṭib had been present at Badr and [[al-Ḥudaybiyah]].[^musl2195] In a report whose chain meets Muslim's condition, he said that no man who was present at Badr and al-Ḥudaybiyah would enter the Fire.[^s4.88]
+When [[Ḥāṭib b. Abī Baltaʿah]] ﵁ wrote a letter to the polytheists, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked leave to strike off his head. The Prophet ﷺ answered that Ḥāṭib had been present at Badr: "It may be that Allāh looked upon the people of Badr and said: 'Do what you will, for Paradise is assured to you'" — or "for I have forgiven you." ʿUmar's eyes filled with tears.[^bukh3983] When a slave of Ḥāṭib complained of him and said that he would surely enter the Fire, the Prophet ﷺ told him that he was wrong, for Ḥāṭib had been present at Badr and [[al-Ḥudaybiyah]].[^musl2495] In a report whose chain meets Muslim's condition, he said that no man who was present at Badr and al-Ḥudaybiyah would enter the Fire.[^s4.88]
 
 When [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ complained of [[Khālid b. al-Walīd]] ﵁, the Prophet ﷺ told Khālid not to hurt a man of the people of Badr, for were he to spend gold the like of Uḥud he would not reach that man's deed.[^s11.342]
 
@@ -81,7 +81,7 @@ The stipend of each of the Badrīs was five thousand, and ʿUmar said that he wo
 [^bukh4024]: *Ṣaḥīḥ al-Bukhārī*, no. 4024.
 [^bukh4026]: *Ṣaḥīḥ al-Bukhārī*, no. 4026.
 [^musl1763]: *Ṣaḥīḥ Muslim*, no. 1763.
-[^musl2195]: *Ṣaḥīḥ Muslim*, no. 2195.
+[^musl2495]: *Ṣaḥīḥ Muslim*, no. 2495.
 [^s4.25]: *Subul al-Hudā*, 4:25.
 [^s4.30]: *Subul al-Hudā*, 4:30.
 [^s4.73]: *Subul al-Hudā*, 4:73.

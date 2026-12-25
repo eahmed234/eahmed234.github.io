@@ -406,15 +406,15 @@ Al-Barāʾ: he heard the Prophet ﷺ recite al-Tīn in ʿishāʾ and never heard
 > عشرون سورة من أول المفصل، على تأليف ابن مسعود، آخرهن الحواميم
 (ʿAlqamah:) twenty sūrahs from the beginning of *al-Mufaṣṣal*, in Ibn Masʿūd's arrangement, the last of them the *Ḥā Mīm* sūrahs (al-Dukhān and ʿAmma yatasāʾalūn).
 
-### M722.01 · matn · plain
+### M822.01 · matn · plain
 > إني لأعلم النظائر التي كان رسول الله صلى الله عليه وآله وسلم يقرن بينهن. سورتين في كل ركعة
 Ibn Masʿūd, to a man who said he recited *al-Mufaṣṣal* in one *rakʿah*: he knew the matching sūrahs that the Messenger of Allāh ﷺ used to join, two sūrahs in each *rakʿah*.
 
-### M722.02 · matn · plain
+### M822.02 · matn · plain
 > عشرين سورة في عشر ركعات
 Another wording: twenty sūrahs in ten *rakʿah*s.
 
-### M722.03 · matn · plain
+### M822.03 · matn · plain
 > ثمانية عشر من المفصل. وسورتين من آل حم
 Another wording: eighteen from *al-Mufaṣṣal* and two sūrahs of the *Ḥā Mīm* group.
 

@@ -111,7 +111,7 @@ The rabbis who became Muslim: [[al-Suhaylī]] held the strange view that only tw
 
 [^bukh3329]: *Ṣaḥīḥ al-Bukhārī*, no. 3329.
 [^bukh3635]: *Ṣaḥīḥ al-Bukhārī*, no. 3635.
-[^bukh3812]: *Ṣaḥīḥ al-Bukhārī*, no. 3812; the report of Saʿd is also in *Ṣaḥīḥ Muslim*, no. 2383.
+[^bukh3812]: *Ṣaḥīḥ al-Bukhārī*, no. 3812; the report of Saʿd is also in *Ṣaḥīḥ Muslim*, no. 2483.
 [^bukh3813]: *Ṣaḥīḥ al-Bukhārī*, no. 3813.
 [^bukh3814]: *Ṣaḥīḥ al-Bukhārī*, no. 3814.
 [^bukh3911]: *Ṣaḥīḥ al-Bukhārī*, no. 3911.

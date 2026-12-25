@@ -503,8 +503,11 @@ ruling goes into `ledger/GLOSSARY.md` (or `QUESTIONS.md`), and the notes are bro
   of Muslim were unreadable, and `--page K|M` showed a neighbouring report. A re-check of every
   Ṣaḥīḥayn citation then found wording attached to the wrong number (e.g. no. 1327 for words that are in
   3877, 4092 for 4091). If a report "isn't in the EPUB", suspect the tool before the book.
-- **Known misprints in the Muslim EPUB.** Sub-reports 260–261 (the opening of the Prophet's ﷺ chest in
-  childhood) are printed «(١٦١)» but belong to no. 162; the highest number, «(٤٥٧٥)», is also a misprint.
+- **Known misprints in the Muslim EPUB.** Some thirty ḥadīths carry a wrong bracketed number: Ḥāṭib's
+  report is printed «(٢١٩٥)» but is no. 2495, and sub-reports 260–261 (the opening of the Prophet's ﷺ chest
+  in childhood) are printed «(١٦١)» but belong to no. 162. `audit.py` corrects each one by its number and
+  opening words (`_NUMBER_FIXES`), so `--page M 2495` finds it. Nos. 937, 1065, 1173, 1367 and 1824 are still
+  not found under their own numbers. When a number and its neighbours do not run in order, suspect a misprint.
   The editors' introduction to *Subul al-Hudā* (vol. 1, before p. 3) carries no page markers in the EPUB,
   so it cannot be checked by `--page`.
 - **A corrected claim can survive elsewhere.** "Christian Arab confederation of Banū Kalb" was removed

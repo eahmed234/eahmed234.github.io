@@ -38,7 +38,7 @@ The tribe descends from Saʿd b. Bakr b. Hawāzin.[^s1.378] Hawāzin was the son
 
 [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah bint Abī Dhuʾayb]] ﵂, whose descent goes back to Saʿd b. Bakr, came to [[Makkah al-Mukarramah|Makkah]] with other women of her people looking for children to nurse.[^s1.378][^s1.386] The others passed over the Prophet ﷺ because he was an orphan and they hoped for bounty from a child's father; Ḥalīmah, finding no other child, took him.[^s1.386] She was of high standing among Banū Saʿd, and it may be that she and the women of her people sought nurslings because of the drought that had struck them.[^s1.394] Another woman of the tribe, who had nursed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, also nursed the Prophet ﷺ while he was with Ḥalīmah.[^s1.377]
 
-Ḥalīmah described their land as the most barren she knew, yet her flock came back from grazing full of milk while the flocks of her people returned hungry.[^s1.387] The Prophet ﷺ had as a foster-brother her son ʿAbdullāh b. al-Ḥārith, and as a foster-sister al-Shaymāʾ, who helped her mother look after him.[^s1.380] It was while he was among Banū Saʿd that [[Shaqq al-Ṣadr|his chest was opened]]; in the account of Anas, the boys ran to his wet-nurse saying that he had been killed.[^s2.59][^musl161] Ḥalīmah then returned him to his mother.[^s1.390] His age at that return is given as four, five or six years.[^s1.391]
+Ḥalīmah described their land as the most barren she knew, yet her flock came back from grazing full of milk while the flocks of her people returned hungry.[^s1.387] The Prophet ﷺ had as a foster-brother her son ʿAbdullāh b. al-Ḥārith, and as a foster-sister al-Shaymāʾ, who helped her mother look after him.[^s1.380] It was while he was among Banū Saʿd that [[Shaqq al-Ṣadr|his chest was opened]]; in the account of Anas, the boys ran to his wet-nurse saying that he had been killed.[^s2.59][^musl162] Ḥalīmah then returned him to his mother.[^s1.390] His age at that return is given as four, five or six years.[^s1.391]
 
 It is reported that the Prophet ﷺ said: "My Lord taught me manners and taught me well, and I was brought up among Banū Saʿd."[^s2.93] The chain of this report is very weak, though its meaning is sound.[^s2.93n]
 
@@ -65,7 +65,7 @@ The year of his coming is disputed: [[al-Wāqidī]] and others place it in the y
 - [[Subul al-Hudā war-Rashād|*Subul al-Hudā war-Rashād*]]
 
 [^bukh63]: *Ṣaḥīḥ al-Bukhārī*, no. 63.
-[^musl161]: *Ṣaḥīḥ Muslim*, no. 161.
+[^musl162]: *Ṣaḥīḥ Muslim*, no. 162.
 [^s1.377]: *Subul al-Hudā*, 1:377, from Ibn Saʿd.
 [^s1.378]: *Subul al-Hudā*, 1:378.
 [^s1.380]: *Subul al-Hudā*, 1:380.
