@@ -377,7 +377,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Saʿd b. al-Rabīʿ]] ﵁ — Anṣārī leader who offered to share his wealth with ʿAbd al-Raḥmān b. ʿAwf[^bukh2048]
 - [[Asʿad b. Zurārah]] ﵁ — leader of Banū al-Najjār at al-ʿAqabah, early among the Anṣār[^s3.204]
 - [[Muʿādh b. ʿAfrāʾ]] ﵁ — entry in preparation
-- [[Saʿd b. Khaythamah]] ﵁ — entry in preparation
+- [[Saʿd b. Khaythamah]] ﵁ — one of the two naqībs of Banū ʿAmr b. ʿAwf at al-ʿAqabah[^s3.204]
 - [[Abū al-Haytham b. al-Tayyihān]] ﵁ — entry in preparation
 - [[Jābir b. ʿAbdillāh]] ﵄ — Companion of the Anṣār who narrated much from the Prophet ﷺ[^i1.546]
 - [[Zayd b. Thābit]] ﵁ — scribe of the revelation who later collected the Qurʾān under Abū Bakr[^bukh4679]
