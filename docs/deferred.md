@@ -4530,3 +4530,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Sūrat al-Jumuʿah
 - 2026-12-25 · rewrite · M 863, M 2546, S 8:227–228 — no page read calls the sūrah as a whole Makkan or Madinan (M 863 places only the caravan of 62:11 at al-Madīnah); reading taken: neither is stated, and the `madani` tag is removed
+
+## al-Jiʿrānah
+- 2026-12-25 · verify · S5.339.07–08 — «وقال البلاذري:» is followed only by Budayl's name, with no statement of what he says of him; reading taken: al-Balādhurī is not cited
+- 2026-12-25 · verify · S5.407.03 — printed «عروة بن عقبة», apparently a slip; reading taken: the report that ʿAttāb and Muʿādh were left in Makkah before Hawāzin is given with no speaker named
+- 2026-12-25 · fix · S 2:262 — ledger has no entry for the Iraqi reading (kasrah on the ʿayn, doubled rāʾ) or for al-Shāfiʿī's and al-Khaṭṭābī's judgement on it (S2.262.01 elides them); reading taken: both stated in the note from the page
