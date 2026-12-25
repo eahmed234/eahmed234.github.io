@@ -671,3 +671,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-25 00:53	al-Hijrah ilā al-Madīnah	1	240	0	5	5	0	0	fixed
 2026-12-25 00:54	Ghazwat Badr al-Kubrā	1	340	0	3	3	0	0	fixed
 2026-12-25 00:54	Ṣulḥ al-Ḥudaybiyah	1	270	0	2	2	0	0	fixed
+2026-12-25 00:55	Ghazwat Ḥunayn	1	318	1	8	9	0	0	fixed, re-audit
+2026-12-25 00:58	Ghazwat Ḥunayn	2	270	0	5	4	1	0	passed, fixed
