@@ -8,7 +8,7 @@ description: Rewrite a nabiwiki (Sīrah vault) note as footnoted encyclopedic pr
 Argument: the note's name, e.g. `Ghazwat al-Suwayq` (the file is `<name>.md` in the vault root).
 
 `CLAUDE.md` holds the rules (five sources, precedence, scope, citation format, style, honorifics). Model
-notes for the finished style: `Ghazwat al-Khandaq.md`, `Ghazwat Uḥud.md` (events), `Abū Dujānah.md` (people).
+notes for the finished style: `Ghazwat Ḥunayn.md`, `Ghazwat Uḥud.md` (events), `Abū Dujānah.md` (people).
 
 Rules that override everything here: **every sentence must rest on a ledger entry**; never touch the
 `unverified`/`verified` tags; prophetic era first — do not expand post-prophetic notes unless the user asked.

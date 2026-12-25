@@ -270,11 +270,11 @@ The heading `Chronological Master Index` is read by `site_nav.py` and linked fro
 | `source` | 2 | `Subul al-Hudā war-Rashād.md`, `al-Iṣābah fī Tamyīz al-Ṣaḥābah.md` |
 | `index` | 1 | `The Sīrah.md` |
 
-`Ghazwat Badr al-Kubrā.md` and `ʿAbd al-Raḥmān b. ʿAwf.md` are **featured master entries**, built far
-longer than the rest. Badr was rewritten from its pages in Nov 2026 and is footnoted throughout;
-`ʿAbd al-Raḥmān b. ʿAwf` is the reference for *depth and structure only* — not for sourcing (it still
-carries uncited and other-work material; run `python3 audit.py --note "ʿAbd al-Raḥmān b. ʿAwf"`).
-Match a note's depth to its counterparts, not to these, unless the user asks for a master entry.
+**Length.** An event note is 2,500 to 6,000 words: the story in front, with the names, exact words, numbers and terms a
+student of the Sīrah looks for, and only the real disputes, briefly, at the end. The great events had grown to
+6,000–11,000 words and were shortened in December 2026 with the `condense-note` skill, at the owner's word (*"I do want
+some detail that scholars can appreciate, but obviously not ikhtilāf slop"*); the model is `Ghazwat Ḥunayn.md`. The long
+versions are in git: `git show 41fae893^:"Ghazwat Ḥunayn.md"` for Ḥunayn, `git show 651be5dc:"<note>.md"` for the others.
 
 **Unresolved links are intentional.** Links are written eagerly so the graph connects when a note is
 created; ~83 targets currently have no note. **Do not "fix" unresolved links by removing them.** When
