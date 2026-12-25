@@ -38,7 +38,7 @@ Ibn Ubayy had been the chief of Madīnah, and his people had been stringing bead
 
 Besides Ibn Ubayy, the hypocrites included:
 
-- al-Julās b. Suwayd b. al-Ṣāmit. When the Qurʾān spoke of the hypocrites, he said that if this man was truthful, "we are worse than donkeys". ʿUmayr b. Saʿd, a boy in his care, reported it, and al-Julās swore that he had not said it. When al-Tawbah 74 came down he admitted it and repented,[^s3.416][^s3.417] and his repentance was good.[^s3.417]
+- al-Julās b. Suwayd b. al-Ṣāmit. When the Qurʾān spoke of the hypocrites, he said that if this man was truthful, "we are worse than donkeys". ʿUmayr b. Saʿd, a boy in his care, reported it, and al-Julās swore that he had not said it. When al-Tawbah 74 came down he admitted it and repented,[^s3.416][^s3.417] and his repentance was good.[^s3.417] Another report holds that the verse came down over words of Ibn Ubayy on the campaign of al-Muraysīʿ.[^s3.417]
 - Nabtal b. al-Ḥārith, who sat with the Prophet ﷺ and carried his talk to the hypocrites. He told them that Muḥammad was "only an ear" who believed whatever he was told, and al-Tawbah 61 came down.[^s3.417][^s3.418]
 - Mirbaʿ b. Qayẓī, a blind man who tried to forbid the Prophet ﷺ to cross his garden on the way to [[Ghazwat Uḥud|Uḥud]]. When people rushed to kill him, the Prophet ﷺ told them to leave him, for he was blind of heart as well as of sight.[^s3.418]
 - Abū ʿĀmir ʿAbd ʿAmr b. Ṣayfī, called al-Fāsiq, of the Aws, the father of Ḥanẓalah, whom the angels washed. He had been known as "the monk" in the Jāhiliyyah.[^s3.419] He went to [[Makkah al-Mukarramah|Makkah]] with fifty men of the hypocrites and urged Quraysh to war.[^s4.183] After the Conquest he went to [[al-Ṭāʾif]], and when its people accepted Islam he went to al-Shām, where he died an outcast.[^s3.420]
@@ -49,21 +49,21 @@ Besides Ibn Ubayy, the hypocrites included:
 
 When the qiblah was changed, the hypocrites said that Muḥammad had inclined toward his land.[^s3.371] On the way to Uḥud, Ibn Ubayy withdrew with a third of the army, taking back those of the people of hypocrisy and doubt who followed him.[^s4.188] The Companions were divided over whether to fight those who had turned back, and al-Nisāʾ 4:88 came down: "What is the matter with you, two parties over the hypocrites?"[^bukh4050] Afterwards Ibn Ubayy and the hypocrites gloated at what had befallen the Muslims.[^s4.230]
 
-When the party sent to [[Sariyyat al-Rajīʿ|al-Rajīʿ]] was struck down, some hypocrites said that the dead had neither stayed with their families nor delivered their master's message, and al-Baqarah 2:204 was revealed about their words.[^s6.46] They grieved intensely when [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] left Madīnah,[^s4.324] and before [[Ghazwat Badr al-Mawʿid|the appointed meeting at Badr]] they and the Jews rejoiced, saying that Muḥammad would not escape the host gathered against him.[^s4.337]
+When the party sent to [[Sariyyat al-Rajīʿ|al-Rajīʿ]] was struck down, some hypocrites said that the dead had neither stayed with their families nor delivered their master's message, and al-Baqarah 2:204 was revealed about their words.[^s6.46] When [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]] were ordered out, Ibn Ubayy sent them word not to leave, promising two thousand men who would die with them,[^s4.320] but he sat in his house, and neither he nor any of his allies came to them.[^s4.322] The hypocrites grieved intensely when [[Banū al-Naḍīr]] left Madīnah.[^s4.324] Before [[Ghazwat Badr al-Mawʿid|the appointed meeting at Badr]] they and the Jews rejoiced, saying that Muḥammad would not escape the host gathered against him.[^s4.337]
 
 At [[Ghazwat al-Khandaq|the Trench]] some held back, made a feeble show of work and slipped away to their families without leave.[^s4.370] Others asked the Prophet's ﷺ permission to go, saying that their houses were exposed when they were not.[^s4.387] When the bier of [[Saʿd b. Muʿādh]] ﵁ was carried out they said how light it was, and the Prophet ﷺ said that the angels were carrying him.[^i3.70]
 
 ### The campaign of Banū al-Muṣṭaliq
 
-Many hypocrites went out on [[Ghazwat Banī al-Muṣṭaliq|this campaign]], more than on any before it, wanting not jihād but worldly gain.[^s4.344] After a quarrel between a Muhājir and an Anṣārī, Ibn Ubayy said, "If we return to Madīnah the mightier will surely expel from it the meaner."[^bukh4907][^s3.418] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked to behead "this hypocrite", but the Prophet ﷺ refused, so that people would not say that Muḥammad killed his companions.[^bukh4907] [[Zayd b. Arqam]] ﵁ reported what Ibn Ubayy had said; Ibn Ubayy swore that he had not said it and was believed, until [[Sūrat al-Munāfiqūn]] came down and confirmed Zayd.[^bukh4900]
+Many hypocrites went out on [[Ghazwat Banī al-Muṣṭaliq|this campaign]], more than on any before it, wanting not jihād but worldly gain, and because the journey was short.[^s4.344] After a quarrel between a Muhājir and an Anṣārī, Ibn Ubayy said, "If we return to Madīnah the mightier will surely expel from it the meaner."[^bukh4907][^s3.418] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked to behead "this hypocrite", but the Prophet ﷺ refused, so that people would not say that Muḥammad killed his companions.[^bukh4907] [[Zayd b. Arqam]] ﵁ reported what Ibn Ubayy had said; Ibn Ubayy swore that he had not said it and was believed, until [[Sūrat al-Munāfiqūn]] came down and confirmed Zayd.[^bukh4900] In the slander against [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ ([[Ḥādithat al-Ifk|al-Ifk]]), it was Ibn Ubayy who took the greater part of it.[^bukh4141]
 
 ### Tabūk
 
 As the Prophet ﷺ prepared for [[Ghazwat Tabūk|Tabūk]], al-Jadd b. Qays asked leave to stay, saying that he feared being tried by the women of Banū al-Aṣfar, and al-Tawbah 9:49 came down.[^s5.437] He and other hypocrites told people not to march in the heat, and al-Tawbah 9:81 was revealed.[^s5.437] Some gathered in the house of a Jew, Suwaylim, to turn people away from the campaign, and [[Ṭalḥah b. ʿUbaydillāh|Ṭalḥah]] ﵁ was sent to burn the house over them.[^s5.437] According to Muḥammad b. ʿUmar, some eighty hypocrites asked leave to stay behind without any ailment and were given it.[^s5.438] Ibn Ubayy camped apart and then turned back to Madīnah with others who stayed behind.[^s5.442]
 
-Some went with the army in hope of booty. When they mocked the campaign and the Prophet ﷺ sent [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ to question them, Wadīʿah b. Thābit pleaded that they had only been talking idly and playing, and al-Tawbah 65–66 came down.[^s5.445] When the Prophet's ﷺ she-camel strayed, Zayd b. al-Luṣayt, a Jew of [[Banū Qaynuqāʿ]] who had become Muslim and then a hypocrite, mocked that Muḥammad claimed to bring news of heaven yet did not know where his camel was. The Prophet ﷺ told those with him what a hypocrite had said, and where the camel would be found.[^s5.448] Some claimed that Zayd repented afterwards; others said that he remained under suspicion until he died.[^s5.449]
+Some went with the army in hope of booty, among them Wadīʿah b. Thābit and al-Julās. When they mocked the campaign and the Prophet ﷺ sent [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ to question them, Wadīʿah pleaded that they had only been talking idly and playing, and al-Tawbah 65–66 came down.[^s5.445] When the Prophet's ﷺ she-camel strayed, Zayd b. al-Luṣayt, a Jew of [[Banū Qaynuqāʿ]] who had become Muslim and then a hypocrite, mocked that Muḥammad claimed to bring news of heaven yet did not know where his camel was. The Prophet ﷺ told those with him what a hypocrite had said, and where the camel would be found.[^s5.448] Some claimed that Zayd repented afterwards; others said that he remained under suspicion until he died.[^s5.449]
 
-On the return, a group plotted to throw the Prophet ﷺ from a mountain pass. He took the pass with ʿAmmār leading his mount and [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ driving it, and told the others that the valley floor was wider for them. The plotters veiled themselves and followed, and fled when Ḥudhayfah confronted them.[^s10.262] [[Usayd b. Ḥuḍayr]] ﵁ proposed that each clan kill its man, but the Prophet ﷺ disliked that people should say that Muḥammad had turned on his companions.[^s5.467] They were twelve men.[^s5.468] In Muslim's report the Prophet ﷺ said that among his companions were twelve hypocrites who would not enter Paradise until the camel passed through the eye of the needle.[^musl2779]
+On the return, a group plotted to throw the Prophet ﷺ from a mountain pass. He took the pass with ʿAmmār leading his mount and [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ driving it, and told the others that the valley floor was wider for them. The plotters veiled themselves and followed, and fled when Ḥudhayfah confronted them.[^s10.262] [[Usayd b. Ḥuḍayr]] ﵁ proposed that each clan kill its man, but the Prophet ﷺ disliked that people should say that Muḥammad had turned on his companions.[^s5.467] They were twelve men; it is also reported from Ḥudhayfah that they were fourteen or fifteen.[^s5.468] In Muslim's collection Ḥudhayfah testifies that twelve of the men of the pass were at war with Allāh and His Messenger, and that three were excused, having neither heard the Prophet's ﷺ crier nor known what the others intended. In another report there, the Prophet ﷺ said that among his companions were twelve hypocrites, eight of whom would not enter Paradise until the camel passed through the eye of the needle.[^musl2779]
 
 ### Masjid al-Ḍirār
 
@@ -71,11 +71,11 @@ A group of hypocrites built a mosque, which Abū ʿĀmir had urged them to build
 
 ## Their treatment
 
-The Prophet ﷺ accepted what those who stayed behind from [[Tabūk]] showed outwardly, took their pledge, asked forgiveness for them and left their inner secrets to Allāh.[^bukh4418] [[Kaʿb b. Mālik]] ﵁ recalled that the revelation spoke of those who had lied to him in the harshest terms.[^bukh4418]
+[[Kaʿb b. Mālik]] ﵁ recalled that after the Prophet ﷺ had set out for [[Tabūk]], the only men he saw who had stayed behind were those accused of hypocrisy and the weak whom Allāh had excused. When the Prophet ﷺ returned, those who had stayed behind, some eighty men, made their excuses and swore to him. He accepted what they showed outwardly, took their pledge, asked forgiveness for them and left their inner secrets to Allāh. Kaʿb recalled that the revelation spoke of those who had lied to him in the harshest terms.[^bukh4418]
 
 ## The end of their leaders
 
-As the Prophet ﷺ was nearing Madīnah from a journey, a violent wind rose, and he said that it had been sent for the death of a hypocrite; on arriving he found that a great one of the hypocrites had died.[^musl2782] When Ibn Ubayy died, the Prophet ﷺ gave his son [[ʿAbdullāh b. ʿAbdillāh b. Ubayy|ʿAbdullāh]] ﵁ his shirt for the shroud.[^bukh1269] He afterwards gave up praying over the hypocrites.[^musl2774]
+As the Prophet ﷺ was nearing Madīnah from a journey, a violent wind rose, and he said that it had been sent for the death of a hypocrite; on arriving he found that a great one of the hypocrites had died.[^musl2782] When Ibn Ubayy died, the Prophet ﷺ gave his son [[ʿAbdullāh b. ʿAbdillāh b. Ubayy|ʿAbdullāh]] ﵁ his shirt for the shroud and prayed over him. Then al-Tawbah 84, which forbade prayer over any of them who died, came down, and he gave up praying over them.[^bukh1269][^musl2774]
 
 ## The marks of a hypocrite
 
@@ -97,6 +97,8 @@ The Prophet ﷺ gave the signs of a hypocrite as three: when he speaks he lies, 
 [^s4.183]: *Subul al-Hudā*, 4:183.
 [^s4.188]: *Subul al-Hudā*, 4:188.
 [^s4.230]: *Subul al-Hudā*, 4:230.
+[^s4.320]: *Subul al-Hudā*, 4:320.
+[^s4.322]: *Subul al-Hudā*, 4:322.
 [^s4.324]: *Subul al-Hudā*, 4:324.
 [^s4.337]: *Subul al-Hudā*, 4:337.
 [^s4.344]: *Subul al-Hudā*, 4:344.
@@ -119,6 +121,7 @@ The Prophet ﷺ gave the signs of a hypocrite as three: when he speaks he lies, 
 [^bukh34]: *Ṣaḥīḥ al-Bukhārī*, no. 34.
 [^bukh1269]: *Ṣaḥīḥ al-Bukhārī*, no. 1269.
 [^bukh4050]: *Ṣaḥīḥ al-Bukhārī*, no. 4050.
+[^bukh4141]: *Ṣaḥīḥ al-Bukhārī*, no. 4141.
 [^bukh4418]: *Ṣaḥīḥ al-Bukhārī*, no. 4418.
 [^bukh4566]: *Ṣaḥīḥ al-Bukhārī*, no. 4566.
 [^bukh4900]: *Ṣaḥīḥ al-Bukhārī*, no. 4900.

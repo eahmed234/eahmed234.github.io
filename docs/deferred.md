@@ -3515,3 +3515,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Munāfiqūn
 - 2026-12-24 · rewrite · S10.262, S5.467, S5.472 — the lists of the men of the pass and of the builders of Masjid al-Ḍirār differ and include names otherwise borne by Companions; reading taken: the number twelve, no list of plotters, and only two builders named
+- 2026-12-24 · verify · S3.417, S5.445, S5.467, S10.262 — al-Julās's words are placed differently (3:416–417 and 5:445, where the name is also printed al-Julās b. ʿAmr), and he is named among the men of the pass although 3:417 reports that he repented; reading taken: the note keeps the repentance, names him among those who went to Tabūk, and does not name him among the plotters
