@@ -40,7 +40,7 @@ Its old name was Yathrib. The Prophet ﷺ said: «أمرت بقرية تأكل �
 
 It is said that the first to build houses and forts there, and to sow and plant, were the ʿAmālīq.[^s3.281] According to a report of [[Abū Hurayrah]] ﵁, introduced by "it has reached me", a group of the sons of Hārūn, bearers of the Torah, settled in Yathrib after the victory of Nebuchadnezzar over the Israelites, hoping to meet Muḥammad ﷺ, whom they found described in their book.[^s3.282]
 
-In one narration, [[al-Aws]] and [[al-Khazraj]] came to Yathrib from Yemen. They lived for a long time in alliance with the Jews, until [[Banū Qurayẓah]] and [[Banū al-Naḍīr]] feared being overpowered and broke it.[^s3.284] A king from al-Shām, Abū Jubaylah, later had the nobles of the Israelites killed, and al-Aws and al-Khazraj became the mightiest of the city's people.[^s3.284][^s3.285]
+In one narration, [[al-Aws]] and [[al-Khazraj]] came to Yathrib from Yemen.[^s3.283][^s3.284] They lived for a long time in alliance with the Jews, until [[Banū Qurayẓah]] and [[Banū al-Naḍīr]] feared being overpowered and broke it.[^s3.284] A king from al-Shām, Abū Jubaylah, later had the nobles of the Israelites killed, and al-Aws and al-Khazraj became the mightiest of the city's people.[^s3.284][^s3.285]
 
 Before the emigration, Islam spread until no house of Yathrib was without a group of Muslims openly professing it. At [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]] the Prophet ﷺ asked its people to pledge, among other things, to support and protect him when he came to them.[^s3.201]
 
@@ -108,6 +108,7 @@ Scholars agreed that Makkah and Madīnah stand above all other lands and differe
 [^s3.253]: *Subul al-Hudā*, 3:253.
 [^s3.281]: *Subul al-Hudā*, 3:281.
 [^s3.282]: *Subul al-Hudā*, 3:282, from Abū Nuʿaym and Ibn ʿAsākir.
+[^s3.283]: *Subul al-Hudā*, 3:283, from al-Zubayr b. Bakkār's narration.
 [^s3.284]: *Subul al-Hudā*, 3:284, from al-Zubayr b. Bakkār, through ʿUthmān b. ʿAbd al-Raḥmān al-Taymī and others of the people of Madīnah.
 [^s3.285]: *Subul al-Hudā*, 3:285, from the same narration.
 [^s3.286]: *Subul al-Hudā*, 3:286.
