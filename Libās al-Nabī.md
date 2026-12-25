@@ -101,7 +101,7 @@ A report with a weak narrator has him say that he was commanded to take the ring
 
 Nine Companions are named as reporting that he wore the ring on his right hand, while Anas, Ibn ʿUmar and Abū Saʿīd are also cited for the left.[^s7.325][^s7.326] Al-Baghawī concluded that he moved it from the right to the left, relying on a report that Ibn Ḥajar considered weak. Al-Bayhaqī suggested that the gold ring was worn on the right and the silver one on the left. Asked about the differing reports, Abū Zurʿah said: "This is not established, but the right hand is more."[^s7.326] The sounder view among the Shāfiʿīs is the right hand, and al-Nawawī and others transmitted agreement that either is permitted.[^s7.326][^s7.327]
 
-A report from Anas says that the ring he threw away after one day, followed by the people, was of silver. One narrator, Ibn Lahīʿah, said "gold" without support, and Abū al-Ḥasan b. al-Ḍaḥḥāk held the version of the majority to be correct.[^s7.329] Scholars have also differed on wearing rings at all: many permitted it and some disliked it.[^s7.323]
+A report from Anas says that the ring he threw away after one day, followed by the people, was of silver. One narrator, Ibn Lahīʿah, said "gold" without support, and Abū al-Ḥasan b. al-Ḍaḥḥāk held the version of the majority to be correct.[^s7.329] Ibn Ḥajar gave answers concerning this report.[^s7.329] Scholars have also differed on wearing rings at all: many permitted it and some disliked it.[^s7.323]
 
 ## References
 
