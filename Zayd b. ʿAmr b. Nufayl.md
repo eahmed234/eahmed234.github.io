@@ -49,13 +49,13 @@ In another account his search took him to al-Mawṣil and through the whole of a
 
 ## Meeting the Prophet ﷺ
 
-Before revelation came to him, the Prophet ﷺ met Zayd at the lower part of Baldaḥ. The Prophet ﷺ presented to him a food bag with meat in it, and Zayd refused to eat of it, saying: "I do not eat of what you slaughter at your stone altars, and I eat only what the name of Allāh has been mentioned over."[^bukh5499][^bukh3826]
+Before revelation came to him, the Prophet ﷺ met Zayd at the lower part of Baldaḥ. The Prophet ﷺ presented to him a food bag with meat in it, and Zayd refused to eat of it, saying: "I do not eat of what you slaughter at your stone altars, and I eat only what the name of Allāh has been mentioned over."[^bukh5499] In another report it was to the Prophet ﷺ that the food bag was presented.[^bukh3826]
 
-[[Zayd b. Ḥārithah]] ﵁ related that he went out with the Messenger of Allāh ﷺ on a hot day in Makkah, riding behind him, and that they met Zayd b. ʿAmr, who told of his search for religion and his meetings with the Jew and the Christian.[^i2.508] It is narrated that the Prophet ﷺ was going to one of the stone altars, and Zayd met him in the upper part of Makkah.[^s7.379]
+[[Zayd b. Ḥārithah]] ﵁ related that he went out with the Messenger of Allāh ﷺ on a hot day in Makkah, riding behind him, and that they met Zayd b. ʿAmr, who told of his search for religion and his meetings with the Jew and the Christian. At the end of that account Zayd is told that a prophet has been sent in his land, and he says that he went back and perceived nothing.[^i2.508] It is narrated that the Prophet ﷺ was going to one of the stone altars, and Zayd met him in the upper part of Makkah.[^s7.379]
 
 ## The night of the Prophet's ﷺ birth
 
-According to a report from ʿUrwah b. al-Zubayr, Zayd was among a group of Quraysh who used to gather at an idol, and on the night of the Prophet's ﷺ birth they found it fallen on its face. They set it back, and twice more it overturned.[^s1.350] Asmāʾ reported that Zayd and Waraqah used to mention that they visited [[al-Najāshī (Aṣḥamah)|al-Najāshī]] after Abrahah's [[ʿĀm al-Fīl|return from Makkah]]. There Zayd told the king that on such a night he had gone out to [[Jabal Abū Qubays|Abū Qubays]] and seen a man with two green wings descend, look over Makkah and announce that Satan was humbled, the idols were void and al-Amīn was born.[^s1.351]
+According to a report from ʿUrwah b. al-Zubayr, Zayd was among a group of Quraysh who used to gather at an idol, and on the night of the Prophet's ﷺ birth they found it fallen on its face. They set it back, and twice more it overturned.[^s1.350] Asmāʾ reported that Zayd and Waraqah used to mention that they visited al-Najāshī after Abrahah's [[ʿĀm al-Fīl|return from Makkah]]. There Zayd told the king that on such a night he had gone out to [[Jabal Abū Qubays|Abū Qubays]] and seen a man with two green wings descend, look over Makkah and announce that Satan was humbled, the idols were void and al-Amīn was born.[^s1.351]
 
 ## Death
 
@@ -71,11 +71,9 @@ The Prophet ﷺ also said: "I saw him in Paradise trailing the skirts of his rob
 
 **Whether he counts as a Companion.** Al-Baghawī, Ibn Mandah and others listed him among the Companions. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] objects that he died five years before the mission, but allows that he may be counted if a Companion is one who saw the Prophet ﷺ believing in him, and if it is enough to have believed that he would be sent.[^i2.507]
 
-**His death.** Against his death before the mission, Muṣʿab al-Zubayrī transmitted from Hishām b. ʿUrwah that it had reached them that Zayd heard of the Prophet's ﷺ appearance and set out to him, and that the people of a place in al-Shām killed him.[^i2.509] At the end of the account of his search that Zayd b. Ḥārithah transmitted, too, he is told that a prophet has already been sent in his land.[^i2.508] A report with a good chain from Zayd b. Ḥārithah has him die before revelation came to the Prophet ﷺ.[^s2.184]
+**His death.** Against his death before the mission, Muṣʿab al-Zubayrī transmitted from Hishām b. ʿUrwah that it had reached them that Zayd heard of the Prophet's ﷺ appearance and set out to him, and that the people of a place in al-Shām killed him.[^i2.509] A report with a good chain from Zayd b. Ḥārithah has him die before revelation came to the Prophet ﷺ.[^s2.184]
 
 **Asking forgiveness for him.** The report that Saʿīd and ʿUmar asked the Prophet ﷺ whether to seek forgiveness for Zayd, and that he said yes, has a weak chain in al-Baghawī's version.[^i2.508]
-
-**His lineage.** His nasab is also given as ʿAbd al-ʿUzzā b. ʿAbdillāh b. Qurṭ b. Rabāḥ b. Razāḥ.[^s2.181]
 
 ## References
 
@@ -90,7 +88,7 @@ The Prophet ﷺ also said: "I saw him in Paradise trailing the skirts of his rob
 [^s1.350]: *Subul al-Hudā*, 1:350, from al-Kharāʾiṭī and Ibn ʿAsākir.
 [^s1.351]: *Subul al-Hudā*, 1:351, from al-Kharāʾiṭī.
 [^s2.126]: *Subul al-Hudā*, 2:126.
-[^s2.181]: *Subul al-Hudā*, 2:181, from Ibn Isḥāq, al-Wāqidī and others.
+[^s2.181]: *Subul al-Hudā*, 2:181, from Ibn Isḥāq and al-Wāqidī.
 [^s2.182]: *Subul al-Hudā*, 2:182.
 [^s2.183]: *Subul al-Hudā*, 2:183.
 [^s2.184]: *Subul al-Hudā*, 2:184.

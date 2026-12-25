@@ -4239,3 +4239,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I2.508.03, S2.182.03 — «راحته» against «راحلته»; reading taken: the note says only that he would then prostrate
 - 2026-12-25 · verify · I2.509.02 — the garbled place name «مبقعة»; reading taken: the note says "a place in al-Shām" without naming it
 - 2026-12-25 · verify · I2.507.01 — Zayd as cousin of ʿUmar; reading taken: not stated in the note
+- 2026-12-25 · fix · S 2:181, S2.181.01 — the heading's nasab with «رباح» and without «رياح» before ʿAbdillāh looks like a fault of the print (gharīb 2:185 spells «رياح»); reading taken: not given as a rival lineage, the note has the nasab of 11:317 only
