@@ -3945,3 +3945,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · M 1246 — ledger has no entry for Muʿāwiyah telling Ibn ʿAbbās that he shortened the Prophet's ﷺ hair at al-Marwah; reading taken: the note states it, cited to Muslim no. 1246
 ## Busr b. Sufyān al-Khuzāʿī, ʿAbdullāh b. al-Zibaʿrā
 - 2026-12-25 · links · I 1:425 — the page has the blood of al-Walīd b. al-Walīd b. al-Mughīrah claimed from Khuzāʿah, which may be a slip for his father al-Walīd b. al-Mughīrah; reading taken: the notes name him as the page does
+## Kuttāb al-Nabī
+- 2026-12-25 · rewrite · S 11:383–384 — the chapter headed Saʿīd b. al-ʿĀṣ speaks of Saʿīd b. Saʿīd (killed at al-Ṭāʾif) and of a Saʿīd who died in 59; reading taken: both reported, neither identified further
+- 2026-12-25 · rewrite · S 11:380 — chapter ten is headed «الحصين بن عمير», the text has «الحصين بن نمير»; reading taken: "al-Ḥuṣayn b. Numayr"
+- 2026-12-25 · rewrite · S 11:375 — the four caliphs are not named on the page; reading taken: "the four caliphs" without names (ʿAlī appears from K 2698)
