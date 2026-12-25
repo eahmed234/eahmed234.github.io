@@ -59,7 +59,7 @@ In the year 25 ʿAmr sent him to campaign in the Maghrib, and allowed him, at hi
 
 At the conquest of Cyprus he came from the other side to join [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ there.[^b10.229] In Nubia he conquered al-Asāwid in the year 31 and made with its people a truce that lasted after him.[^i4.96] The conquest of al-Andalus is also counted among his deeds,[^b10.649] though after Ifrīqiyah had been conquered ʿUthmān sent ʿAbdullāh b. Nāfiʿ b. al-Ḥuṣayn and ʿAbdullāh b. Nāfiʿ b. ʿAbd Qays there by sea.[^b10.226]
 
-At sea he fought the Romans at Dhāt al-Ṣawārī.[^b10.649] Roused by what he had done in Ifrīqiyah and al-Andalus, they gathered to Constantine son of [[Hiraql|Heraclius]] and came against him in five hundred ships, a force the like of which had not been seen since Islam began.[^b10.237] Allāh sent down victory on the Muslims. Constantine fled, badly wounded, with what little was left of his army, and ʿAbdullāh stayed some days at Dhāt al-Ṣawārī before returning victorious.[^b10.238] During this expedition Muḥammad b. Abī Ḥudhayfah and Muḥammad b. Abī Bakr spoke against ʿUthmān, saying that his blood was lawful because he had appointed ʿAbdullāh, who had apostatised and disbelieved in the Qurʾān, and whose blood the Messenger of Allāh ﷺ had made lawful.[^b10.238]
+At sea he fought the Romans at Dhāt al-Ṣawārī.[^b10.649] Roused by what he had done in Ifrīqiyah and al-Andalus, they gathered to Constantine son of [[Hiraql|Heraclius]] and came against him in five hundred ships, a force the like of which had not been seen since Islam began.[^b10.237] Allāh sent down victory on the Muslims. Constantine fled, badly wounded, with what little was left of his army, and ʿAbdullāh stayed some days at Dhāt al-Ṣawārī before returning victorious.[^b10.238] During this expedition Muḥammad b. Abī Ḥudhayfah and Muḥammad b. Abī Bakr spoke against ʿUthmān, saying that his blood was lawful because, among other things, he had appointed ʿAbdullāh, who had apostatised and disbelieved in the Qurʾān, and whose blood the Messenger of Allāh ﷺ had made lawful.[^b10.238]
 
 ## The fitnah
 
@@ -73,7 +73,7 @@ He has one ḥadīth from the Prophet ﷺ,[^i4.95b] and he is listed among the C
 
 ## Disputed points
 
-**Kinship with ʿUthmān.** Al-Zubayr b. Bakkār makes him ʿUthmān's brother by suckling.[^i4.94] Al-Wāqidī and Abū Maʿshar call him ʿUthmān's brother through his mother.[^b10.225b]
+**Kinship with ʿUthmān.** Al-Zubayr b. Bakkār makes him ʿUthmān's brother by suckling.[^i4.94] He is also called ʿUthmān's brother through his mother.[^b10.225][^b10.649]
 
 **The man who asked for a signal.** Sibṭ Ibn al-Jawzī identifies him as [[ʿAbbād b. Bishr]] ﵁; it is also said that he was ʿUmar.[^i4.95]
 
