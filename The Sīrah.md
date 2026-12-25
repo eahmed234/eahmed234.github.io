@@ -584,7 +584,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Sūrat al-Kahf]] — entry in preparation
 - [[Sūrat al-Rūm]] — entry in preparation
 - [[Sūrat al-Nūr]] — "The Light", with verses on the Slander against ʿĀʾishah ﵂[^bukh4750]
-- [[Sūrat al-Ḥajj]] — entry in preparation
+- [[Sūrat al-Ḥajj]] — sūrah with the verse on the two adversaries who duelled at Badr[^bukh3969]
 - [[Sūrat al-ʿAlaq]] — entry in preparation
 - [[Sūrat al-Muddaththir]] — entry in preparation
 - [[Sūrat al-Ḍuḥā]] — entry in preparation
@@ -1218,6 +1218,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s2.391]: *Subul al-Hudā*, 2:391.
 [^s3.4]: *Subul al-Hudā*, 3:4.
 [^bukh4750]: *Ṣaḥīḥ al-Bukhārī*, no. 4750.
+[^bukh3969]: *Ṣaḥīḥ al-Bukhārī*, no. 3969.
 [^s4.386]: *Subul al-Hudā*, 4:386.
 [^s3.232]: *Subul al-Hudā*, 3:232.
 [^bukh4882]: *Ṣaḥīḥ al-Bukhārī*, no. 4882.
