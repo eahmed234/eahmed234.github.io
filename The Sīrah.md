@@ -290,7 +290,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Khabbāb b. al-Aratt]] ﵁ — smith[^bukh2091] in Makkah, severely tortured for making his Islam known[^i2.221]
 - [[ʿĀmir b. Fuhayrah]] ﵁ — freedman of Abū Bakr ﵁ who went with the Prophet ﷺ on the hijrah[^bukh3905]
 - [[ʿUthmān b. Maẓʿūn]] ﵁ — early Muslim[^i4.381], the first of the Muhājirūn to die in al-Madīnah[^i4.382]
-- [[Abū Salamah b. ʿAbd al-Asad]] ﵁ — entry in preparation
+- [[Abū Salamah b. ʿAbd al-Asad]] ﵁ — early emigrant, the Prophet's ﷺ cousin and brother by nursing, husband of Umm Salamah ﵂
 - [[ʿAbdullāh b. Jaḥsh]] ﵁ — commander of the expedition to Baṭn Nakhlah, killed at Uḥud[^s6.16][^i4.32]
 - [[Abū Fukayhah]] ﵁ — early Muslim tortured for his faith until Abū Bakr ﵁ freed him[^i7.268]
 - [[Zunnīrah al-Rūmiyyah]] ﵂ — early Muslim woman who lost her sight under torment and had it restored[^i8.151]
