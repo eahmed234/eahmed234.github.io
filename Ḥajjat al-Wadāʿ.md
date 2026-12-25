@@ -100,7 +100,7 @@ Everyone cut his hair and left *iḥrām* except the Prophet ﷺ and those who h
 
 The Prophet ﷺ camped above Makkah at al-Abṭaḥ, near al-Ḥajūn, in a red leather tent. He was there four days, Sunday to Wednesday, shortening his prayers, and did not go near the Kaʿbah again until he came back from ʿArafah.[^bukh1545][^s8.467] Abū Juḥayfah ﵁ saw the people hurry to take the water left from his ablution.[^musl503] He laid the Prophet's hand on his own face, and found it cooler than snow and sweeter than musk.[^s8.467][^s8.468] On the last of those days the Prophet ﷺ addressed the people after Ẓuhr.[^s8.468]
 
-On the Day of Tarwiyah, a Thursday, those who had left *iḥrām* entered it again for the ḥajj from where they were camped, and all set out for Minā.[^musl1214][^s8.468] He told ʿĀʾishah, who was weeping again, to undo her hair, comb it, bathe, and enter *iḥrām* for the ḥajj.[^musl1211][^musl1213] At Minā he prayed Ẓuhr, ʿAṣr, Maghrib, ʿIshāʾ and Fajr, and waited a little until the sun rose.[^musl1218] On the way to ʿArafah some called the *talbiyah* and some the *takbīr*, and none was blamed.[^musl1284]
+On the Day of Tarwiyah, a Thursday, those who had left *iḥrām* entered it again for the ḥajj from where they were camped, and all set out for Minā.[^musl1214][^s8.468] He told ʿĀʾishah, who was weeping again, to undo her hair, comb it, bathe, and enter *iḥrām* for the ḥajj.[^musl1211][^musl1213] At Minā he prayed Ẓuhr, ʿAṣr, Maghrib, ʿIshāʾ and Fajr, and waited a little until the sun rose.[^musl1218] On the way to ʿArafah some called the *talbiyah* and some the *takbīr*, and none was blamed.[^musl1284] In another report the prayer for an accepted ḥajj with no show in it was said on the Day of ʿArafah, when his mount rose with him as he set out from Minā.[^s8.468]
 
 ## ʿArafah
 
@@ -160,7 +160,7 @@ He came by the middle road to the great *jamrah*, Jamrat al-ʿAqabah, and in the
 
 At the place of sacrifice he slaughtered sixty-three camels with his own hand, as many as the years of his life, each standing with its left foreleg tied. ʿAlī, whom he gave a share in the offering, slaughtered the rest of the hundred. A piece of each was put into one pot, and the two of them ate of the meat and drank of the broth.[^musl1218][^s8.476] ʿAlī was told to give away the meat, the hides and the coverings, and to pay the butcher nothing out of them: "We will pay him ourselves."[^bukh1717][^musl1317] The Prophet ﷺ sacrificed cattle for his wives.[^musl1211][^musl1319] "I have sacrificed here," he said, "and all of Minā is a place of sacrifice."[^musl1218]
 
-Maʿmar b. ʿAbdillāh ﵁ then shaved his head. The hair of the right side was shared out among the people by ones and twos. When the left was shaved he asked, "Is Abū Ṭalḥah here?" and gave it to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁.[^musl1305][^s8.477] [[Khālid b. al-Walīd]] ﵁ asked for the forelock and kept it in the front of his cap.[^s8.478] Most of the Companions shaved and some only shortened their hair. He prayed three times for those who had shaved and once for those who had shortened it.[^musl1303][^s8.478]
+Maʿmar b. ʿAbdillāh ﵁ then shaved his head. The hair of the right side was shared out among the people by ones and twos. When the left was shaved he asked, "Is Abū Ṭalḥah here?" and gave it to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁.[^musl1305][^s8.477] In another version Abū Ṭalḥah was given the hair of the right side, and then that of the left with the words "Divide it among the people."[^musl1305][^s8.478] [[Khālid b. al-Walīd]] ﵁ asked for the forelock and kept it in the front of his cap.[^s8.478] Most of the Companions shaved and some only shortened their hair. He prayed three times for those who had shaved and once for those who had shortened it.[^musl1303][^s8.478]
 
 One man had shaved before sacrificing, another had sacrificed before stoning. To every question that day about a rite done too early or too late he answered: «افعل ولا حرج», "Do it, and there is no harm."[^bukh1736][^musl1306]
 
@@ -182,7 +182,7 @@ He repeated it several times, raised his head and said: "O Allāh, have I convey
 
 ### The ṭawāf al-ifāḍah
 
-The same day he rode down to Makkah and went round the House on his camel, touching the Stone with a crooked staff, so that the people crowding him could see him and put their questions.[^musl1218][^musl1273][^s8.480] To the sons of [[ʿAbd al-Muṭṭalib]], who were drawing water at [[Zamzam]], he said: "Draw. If I did not fear that the people would overwhelm you at it, I would draw with you." They passed him a bucket and he drank, standing.[^musl1218][^bukh1637] With that he was wholly free of *iḥrām*.[^bukh1691]
+The same day he rode down to Makkah for the *ṭawāf al-ifāḍah*.[^musl1218] In this pilgrimage he went round the House on his camel, touching the Stone with a crooked staff, so that the people crowding him could see him and put their questions; Ibn al-Qayyim argued that this was neither the arrival nor the farewell *ṭawāf*.[^musl1273][^s8.480] To the sons of [[ʿAbd al-Muṭṭalib]], who were drawing water at [[Zamzam]], he said: "Draw. If I did not fear that the people would overwhelm you at it, I would draw with you." They passed him a bucket and he drank, standing.[^musl1218][^bukh1637] ʿIkrimah swore that he was on a camel that day.[^bukh1637] With the *ṭawāf al-ifāḍah* he was wholly free of *iḥrām*.[^bukh1691]
 
 ## The days of Minā
 
@@ -236,7 +236,7 @@ Umm Sinān ﵂, a woman of the Anṣār, had stayed behind because one of their 
 
 **Where he prayed Ẓuhr on the Day of Sacrifice.** Jābir and ʿĀʾishah said Makkah, and Ibn ʿUmar said Minā.[^musl1218][^musl1308][^s8.480] Ibn Ḥazm preferred the first and Ibn al-Qayyim the second, which the chapter's closing list of errors also calls correct.[^s8.480][^s8.489]
 
-**How many camels he slaughtered himself.** Jābir said sixty-three and Anas seven.[^musl1218][^bukh1714] It is explained that Anas saw only seven, or that ʿAlī held the spear with him for the others.[^s8.477]
+**How many camels he slaughtered himself.** Jābir said sixty-three and Anas seven.[^musl1218][^bukh1714] It is explained that he slaughtered no more than seven with his own hand and ordered the rest, up to sixty-three, to be slaughtered; or that Anas saw only seven; or that ʿAlī held the spear with him for the others.[^s8.477]
 
 ## References
 
@@ -341,7 +341,7 @@ Umm Sinān ﵂, a woman of the Anṣār, had stayed behind because one of their 
 [^s8.464]: *Subul al-Hudā*, 8:464.
 [^s8.465]: *Subul al-Hudā*, 8:465.
 [^s8.467]: *Subul al-Hudā*, 8:467.
-[^s8.468]: *Subul al-Hudā*, 8:468; the address at Makkah and the setting out from Ibn Saʿd, the stirrups from al-ʿAddāʾ b. Khālid (Abū Dāwūd).
+[^s8.468]: *Subul al-Hudā*, 8:468; the address at Makkah and the setting out from Ibn Saʿd, the stirrups from al-ʿAddāʾ b. Khālid (Abū Dāwūd); the prayer on the way from Minā from Ibn ʿAbbās (al-Ṭabarānī, with a good chain).
 [^s8.469]: *Subul al-Hudā*, 8:469.
 [^s8.470]: *Subul al-Hudā*, 8:470.
 [^s8.471]: *Subul al-Hudā*, 8:471; the crier from Ibn Isḥāq, the supplication from al-Bayhaqī.
