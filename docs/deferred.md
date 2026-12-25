@@ -4181,6 +4181,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · S 11:398 — ʿĀʾishah's report of the wakeful night is given under «سعد بن أبي وقاص: بوادي القرى», while al-Bukhārī no. 2885 sets it at the coming to Madīnah; reading taken: al-Bukhārī's setting, with Wādī al-Qurā given as another placing of the guard that night
 
 ## Dawābb al-Nabī
+- 2026-12-25 · verify · S7.398.10 — al-Baḥr was bought from «شعراء» (poets), perhaps a misprint for «تجار»; reading taken: "men who came from Yemen"
 - 2026-12-25 · ledger · S7.383.06 — printed «إن عوتبت»; reading taken: "I was reproached" (as «إني»)
 - 2026-12-25 · ledger · S7.383.07 — printed «نام فرسه»; reading taken: only that he wiped its face with his sleeve
 - 2026-12-25 · ledger · S7.385.07 — «فرسا جروش من جرش» is irregular; reading taken: a horse of Jurash
