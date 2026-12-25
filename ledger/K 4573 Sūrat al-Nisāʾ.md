@@ -2,7 +2,7 @@
 
 - pages read: K 4574, 4578, 4579, 4580, 4582, 4583, 4584, 4585, 4586, 4590, 4595, 4596, 4599, 4605; M 1617, 1618, 1690, 2357, 3018, 3019, 3023.
 - taḥqīq: M 1690, editor's note linking the ḥadīth to al-Nisāʾ 15.
-- feeds: Sūrat al-Nisāʾ
+- feeds: Sūrat al-Nisāʾ, ʿAbdullāh b. Ḥudhāfah al-Sahmī
 - skipped: isnāds; word glosses and verse headings printed after the reports.
 - unsettled: M 2357, the editor's bracket prints the verse number as 75 for al-Nisāʾ 65.
 

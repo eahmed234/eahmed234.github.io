@@ -4420,3 +4420,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-ʿAbbās b. Mirdās
 - 2026-12-25 · verify · I3.513.48 — «أبو عبيدة» beside al-Khansāʾ is not identified on the page; reading taken: "Abū ʿUbaydah" as printed, not linked to Abū ʿUbaydah b. al-Jarrāḥ
 - 2026-12-25 · verify · S2.215.04, S6.346.06 — the Ḍamār account has him come to the Prophet ﷺ and accept Islam some time after al-Aḥzāb, *Subul* 6:346 has Sulaym, him among them, accept it on meeting the Prophet at Qudayd; reading taken: both given, neither preferred
+
+## ʿAbdullāh b. Ḥudhāfah al-Sahmī
+
+- 2026-12-25 · ledger · I4.51.01 — «من السابقين الأولين» follows the mother's clan with no connective; reading taken: said of ʿAbdullāh
+- 2026-12-25 · ledger · I4.51.05 — the report of the order to enter a fire is printed as from Ibn ʿAbbās, while Muslim 1840 and al-Bukhārī 7145 give it from ʿAlī without the commander's name; reading taken: as printed, to be settled from the Ṣaḥīḥayn texts
+- 2026-12-25 · ledger · I4.51.08, I4.52.01 — the report on sacrificial meat and «أمر ابن حذافة», with no object, followed by an empty «قلت:»; reading taken: as printed, no order supplied, and Ibn ʿAsākir's verdict (I4.51.10) kept beside it
+- 2026-12-25 · ledger · I4.52.04 — «بعث عبد الله بن حذافة» gives no errand; reading taken: none supplied
+- 2026-12-25 · ledger · I4.52.11 — the bracketed words on the captive thrown into the pot are missing from one manuscript; reading taken: cited as matn

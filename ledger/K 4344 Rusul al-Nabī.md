@@ -2,7 +2,7 @@
 
 - pages read: K 4344 (with 4345, one report), K 4359 and K 4424 in full.
 - taḥqīq: none used.
-- feeds: Rusul al-Nabī
+- feeds: Rusul al-Nabī, ʿAbdullāh b. Ḥudhāfah al-Sahmī
 - skipped: the isnāds and the supporting chains after K 4344. K 4424 is also entered in `K 7 Kutub al-Nabī ﷺ ilā al-Mulūk.md` (K4424.01–02).
 - unsettled: none.
 
