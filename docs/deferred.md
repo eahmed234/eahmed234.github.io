@@ -3382,3 +3382,85 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · M2339.04 — Simāk explains «أشكل العين» as a long eye-slit, the editor quotes al-Qāḍī that this is a mistake and *shuklah* is redness in the white; reading taken: both recorded, the correction cited as taḥqīq
 - 2026-12-24 · rewrite · S2.115.05–06 — *Subul* prints al-Ḥasan and al-Ḥusayn in the two reports of Anas in a way that does not match K3752; reading taken: the note follows al-Bukhārī (nos. 3752, 3748) and does not give al-Ḥāfiẓ's reconciliation by date
 - 2026-12-24 · fix · M 2341 (narration 103) — ledger has no entry for «واختضب عمر بالحناء بحتا»; reading taken: the note gives both narrations, henna and *katam*, and ʿUmar with henna alone
+
+## Khuluq al-Nabī
+- 2026-12-24 · ledger · S7.5.03 — «لو أومئ» is probably «لو أوصي»; reading taken: printed word kept, not to be used
+- 2026-12-24 · ledger · S7.6.07 — «عبد الله بن حميد» (probably ʿAbd b. Ḥumayd) and «في الآية مثال» read oddly; reading taken: as printed
+- 2026-12-24 · ledger · S7.7.08 — «لماما» is probably «لعانا»; reading taken: word left untranslated
+- 2026-12-24 · ledger · S7.9.01 — «عبد الرحمن بن حميد» is probably ʿAbd b. Ḥumayd; reading taken: as printed
+- 2026-12-24 · ledger · S7.13.02 — «ذكر في سيرته» names no author; reading taken: no author named
+- 2026-12-24 · ledger · S7.14.04 — the second «العلمية» is probably «العملية»; reading taken: printed word noted, not to be relied on
+- 2026-12-24 · ledger · S7.15.08 — «أمر بلدهم» is probably «أمر بلدّهم»; reading taken: he ordered that they be dosed likewise
+- 2026-12-24 · ledger · S7.17.06 — «فقلت: الله» after the quotation; reading taken: printed form kept, the reply understood as the Prophet's ﷺ
+- 2026-12-24 · ledger · S7.19.01 — «فانفضحت حياء» is unclear; reading taken: ʿUmar was put to shame
+- 2026-12-24 · ledger · S7.19.07 — the name is «سعية» at 7:19 and «سعنة» at 7:22; reading taken: each as printed, al-Dhahabī's verdict for Saʿnah
+- 2026-12-24 · ledger · S7.22.01 — «قول أبي سفيان وقد قال له: يا عم» is unclear; reading taken: neither man identified further
+- 2026-12-24 · ledger · S7.25.01 — «مخرق بن نوفل» (perhaps Makhramah); reading taken: as printed, not to be named in the note
+- 2026-12-24 · ledger · S7.27.02 — «من رحمه الله» is probably «من رحمة الله»; reading taken: the gnostic's saying that the prophets were created from mercy
+- 2026-12-24 · ledger · S7.27.04 — «فناداه أن ارجع»: who called whom is unclear; reading taken: "he called to him to come back"
+- 2026-12-24 · ledger · S7.27.05 — Subul has «أرحم بالعباد», Muslim no. 2316 «بالعيال»; reading taken: as printed, the note to follow Muslim's wording
+- 2026-12-24 · ledger · S7.27.09 — «نشوؤك» is apparently «نسوؤك»; reading taken: "will not grieve you"
+- 2026-12-24 · ledger · S7.28.05 — «زيد بن هالة عن أبيه»; reading taken: names as printed
+- 2026-12-24 · ledger · S7.32.02 — «فإذا هو علاه قبلي ستر» is garbled; reading taken: a man screened him with a cloth and he put it down
+- 2026-12-24 · ledger · S7.32.05 — «ما رفع … شيئا قط» looks defective; reading taken: literal, not to be used
+- 2026-12-24 · ledger · S7.32.09 — «البزار» is apparently a misprint; reading taken: no narrator named
+- 2026-12-24 · ledger · S7.36.01 — «حسنة بن خالد»; reading taken: as printed
+- 2026-12-24 · ledger · S7.37.03 — the last clauses of the ʿUmarī report are unclear; reading taken: literal, with a note
+- 2026-12-24 · ledger · S7.39.04 — «وثيابه عليها» is a fragment; reading taken: not to be used
+- 2026-12-24 · ledger · S7.40.11 — «غذاء» is apparently «غداء»; reading taken: the morning meal
+- 2026-12-24 · ledger · S7.41.05 — «الغداء» is apparently «الفداء»; reading taken: "your ransom"
+- 2026-12-24 · ledger · S7.47.07 — al-Barāʾ's wording «استقبلنا القوم بوجه» as printed by Subul; reading taken: as printed, the note to quote Muslim's own text
+- 2026-12-24 · ledger · S7.49.01 — the report from the two Shaykhs and Aḥmad names no Companion; reading taken: none named
+- 2026-12-24 · ledger · S7.49.04 — «محمد بن المنذر» (perhaps al-Munkadir); reading taken: as printed
+- 2026-12-24 · ledger · S7.50.03 — «الربيع بن عفراء … قال»; reading taken: name and masculine as printed
+- 2026-12-24 · ledger · S7.51.08 — «أبي عباس» (apparently Ibn ʿAbbās); reading taken: as printed
+- 2026-12-24 · verify · S7.46.10, S7.47.04 — at Ḥunayn al-Barāʾ has Abū Sufyān holding the mule's bridle, al-ʿAbbās has himself at the bridle and Abū Sufyān at the stirrup, and neither page reconciles them; reading taken: each account given under its narrator
+- 2026-12-24 · ledger · S7.53.12 — «إن كان إلا إعطاء سابغا» is unclear; reading taken: clause left out of the rendering
+- 2026-12-24 · ledger · S7.54.05 — «فخصها فلانا» does not occur in the reports before it; reading taken: the man who asked for the garment
+- 2026-12-24 · ledger · S7.59.01 — «حمران بن أعين», the editors' note says Ibn Abān; reading taken: matn as printed
+- 2026-12-24 · ledger · S7.60.05 — the sentence «ولا يقال: إن إخباره …» is garbled; reading taken: the «أي» clause followed
+- 2026-12-24 · ledger · S7.61.03 — «عنه» after the Abū Dharr report; reading taken: Companion unnamed
+- 2026-12-24 · ledger · S7.62.01 — «أيضا قال» names no one; reading taken: Companion unnamed
+- 2026-12-24 · ledger · S7.63.11 — Abū Sahl's saying is garbled; reading taken: only the clause on the people of allusion
+- 2026-12-24 · ledger · S7.67.05 — «لا يقبل ما لا عنده»; reading taken: follows Ibn Sallām's explanation (did not keep wealth)
+- 2026-12-24 · ledger · S7.68.03 — «لتقصن … تبعة الغير»; reading taken: retaliate or take blood-money
+- 2026-12-24 · ledger · S7.68.10 — the wording about the palm-stick is garbled; reading taken: only that a palm-stick was in his hand
+- 2026-12-24 · ledger · S7.69.08 — «فدعا برسول الله أن يقتص»; reading taken: Abū Dharr asked that retaliation be taken
+- 2026-12-24 · ledger · S7.72.03 — «يعني ليلته», the night is not named; reading taken: "his night", no occasion given
+- 2026-12-24 · ledger · S7.72.11 — «ما يبيض عرق» is unclear; reading taken: not rendered
+- 2026-12-24 · ledger · S7.73.03 — «وسنده أبو الوليد جيد» is garbled; reading taken: the chain is good
+- 2026-12-24 · ledger · S7.73.10 — the Ibrāhīm report breaks off after the verse; reading taken: no weeping stated
+- 2026-12-24 · ledger · S7.76.04 — «إنك إن نلت مني» may be a misprint; reading taken: "if you get free of me", after the parallel clause
+- 2026-12-24 · ledger · S7.76.05 — «عليهما» is truncated; reading taken: not rendered
+- 2026-12-24 · ledger · S7.78.01 — who «هو عبد» is; reading taken: the Prophet ﷺ of himself, flagged as not stated
+- 2026-12-24 · ledger · S7.81.03 — of whom «هؤلاء أهل بيتي» is said; reading taken: the Prophet's ﷺ own family
+- 2026-12-24 · ledger · S7.83.06 — the gloss on «حلوة» belongs to another phrase; reading taken: not to be used
+- 2026-12-24 · ledger · S7.88.03 — «لعبد الله بن عمر: ما كان قال لربه» is garbled; reading taken: as printed
+- 2026-12-24 · ledger · S7.88.05 — who distributed in «فقسمها قبل أن يموت»; reading taken: passive, no one named
+- 2026-12-24 · ledger · S7.88.11 — «صرة المدينة»; reading taken: the *ḥarrah*, noted as a misprint
+- 2026-12-24 · ledger · S7.89.04 — «ولا زمنا» is unclear; reading taken: "we had not moved"
+- 2026-12-24 · ledger · S7.89.06 — «الحافظ بن عبد الله البجلي» may be garbled; reading taken: name as printed
+- 2026-12-24 · ledger · S7.90.01 — «أبي عامر عبد الله»; reading taken: name as printed
+- 2026-12-24 · ledger · S7.92.11 — «لا تغني وكلته عني» is garbled; reading taken: left unrendered
+- 2026-12-24 · ledger · S7.93.01 — no Companion named after al-Tirmidhī; reading taken: none named
+- 2026-12-24 · ledger · S7.93.08 — «فيجر رجاله» is garbled; reading taken: only the narrators and Ṭalḥah
+- 2026-12-24 · ledger · S7.94.09 — ʿĀʾishah's opening words to Masrūq are garbled; reading taken: left unrendered
+- 2026-12-24 · ledger · S7.97.03 — ʿUmar's two sentences do not join; reading taken: as printed
+- 2026-12-24 · ledger · S7.99.04 — who speaks to whom in the *qidd* report; reading taken: as printed
+- 2026-12-24 · ledger · S7.102.09 — «قال أسامة: أنا أشد على حجر» is garbled; reading taken: left unrendered
+- 2026-12-24 · ledger · S7.104.04 — «حجر يدخل فيه» looks like a slip; reading taken: "a chamber"
+- 2026-12-24 · ledger · S7.105.05 — «عبد الله بن عتيق» with Abū Hurayrah; reading taken: name as printed
+- 2026-12-24 · ledger · S7.107.01 — «ابتهر … أي عسى», a likely misprint; reading taken: not to be used
+- 2026-12-24 · ledger · S7.110.01 — no collector named after «وروى»; reading taken: passive, none named
+- 2026-12-24 · ledger · S7.111.03 — the text prints «حبشي», the *gharīb* (7:118) «جبشي»; reading taken: Ḥubshī, as in the text
+- 2026-12-24 · ledger · S7.112.04 — «فقالت: أمها» is awkward (her mother as speaker?); reading taken: as printed
+- 2026-12-24 · ledger · S7.113.02 — whose shoulder and words in Ziyād b. Sabrah's report («قومك»); reading taken: as printed, Ziyād addressed
+- 2026-12-24 · ledger · S7.114.02 — «فأتني أزيهر أزيهر» garbled; reading taken: left unrendered, no name given to the man
+- 2026-12-24 · ledger · S7.114.05 — «غالب», perhaps «غال»; reading taken: left unrendered
+- 2026-12-24 · ledger · S7.117.05 — «أبي ابن ليلى» and unglossed «زبيبته»; reading taken: both as printed
+- 2026-12-24 · ledger · S7.117.06 — «إنما أن بشر», evidently «أنا»; reading taken: "I am only a human being"
+- 2026-12-24 · ledger · S7.119.02 — how «أم حس» is to be read; reading taken: only the gloss on *ḥiss*
+- 2026-12-24 · ledger · S7.123.09 — Anas's report breaks off at «فقيل»; reading taken: not to be used beyond that
+- 2026-12-24 · ledger · S7.124.03 — a gap in the chain after «عن»; reading taken: Ibn Masʿūd and an unnamed other
+- 2026-12-24 · rewrite · S7.19.07, S7.22.14 — the Jewish scholar is printed «سعية» and «سعنة»; reading taken: the note writes Zayd b. Saʿnah, the form the page at 7:22 reports al-Dhahabī calling sounder
+- 2026-12-24 · fix · S 7:72, I 6:205 — S 7:72 prints «عن مطرف بن الشخير قال: رأيت», but al-Iṣābah calls Muṭarrif b. ʿAbdullāh b. al-Shikhkhīr a Successor, so the print may have dropped «عن أبيه»; reading taken: the report is through Muṭarrif, no eyewitness named
