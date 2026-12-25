@@ -8,6 +8,9 @@
 - 2026-12-24 · verify · I6.339.74, I6.343.72 — a hundred camels is reported for al-Naḍr (al-Jiʿrānah) and for al-Nuḍayr (Ḥunayn); reading taken: both reported, not reconciled
 - 2026-12-24 · verify · S 2:377 — whether the Prophet's ﷺ curse and the withered fingers apply to al-Naḍr or to the writer named first; reading taken: left out
 
+## Azwāj al-Nabī
+- 2026-12-25 · rewrite · S11.146 — the order of Ibn ʿAqīl and Ibn Isḥāq prints «ثم ريحانة، أم حبيبة», with an interjection from Ibn Hishām and no mark where their words end; reading taken: the list as printed, Rayḥānah included
+
 ## Kaʿb b. al-Ashraf
 - 2026-12-24 · rewrite · S6.25.22 — Kaʿb is given the kunyah Abū Nāʾilah (Ibn ʿUqbah), which the chapter otherwise gives Silkān b. Salāmah; reading taken: stated as Ibn ʿUqbah's, without comment
 
