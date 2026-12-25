@@ -3492,3 +3492,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I4.639.01 — the nasab prints «عدي فزارة», with no «بن» before Fazārah; reading taken: kept as printed, with the gap marked
 - 2026-12-24 · ledger · S10.67.02 — the narration prints «عيينة بن حصين», the heading «حصن»; reading taken: ʿUyaynah b. Ḥiṣn
 - 2026-12-24 · ledger · S10.67.05 — «لو حدث به حدث لتمسن العرب عز ومنعة» reads awkwardly and names no one for «به»; reading taken: "if something were to befall him, might and strength would surely come to the Arabs", the person left unnamed
+- 2026-12-24 · rewrite · I4.639.07 — ʿUyaynah is said to have inclined to «طلحة» and given allegiance, with nothing further to identify the man; reading taken: "Ṭalḥah" as printed, unlinked, the print noted in the footnote
