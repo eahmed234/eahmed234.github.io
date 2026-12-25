@@ -3565,3 +3565,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.481.05 — «يا حمزة» addressed to Anas; reading taken: the person asked is Anas
 - 2026-12-24 · ledger · S9.484.01 — «أبي الحسين» (al-Ghifārī and al-ʿAbdī); reading taken: as printed
 - 2026-12-24 · ledger · S9.486.03 — «قيل لأنس» in Abū Hurayrah's report; reading taken: as printed
+- 2026-12-24 · ledger · S9.490.02 — «لو مسكت» (parallels «لو سكت»); reading taken: "had you held back"
+- 2026-12-24 · ledger · S9.492.02 — «أبي سلمة بن نفيل السكوني»; reading taken: Abū Salamah b. Nufayl, as printed
+- 2026-12-24 · ledger · S9.492.04 — «الحراث بن عجد»; reading taken: as printed
+- 2026-12-24 · ledger · S9.494.11 — who said «لا تلوموه»; reading taken: no speaker named
+- 2026-12-24 · ledger · S9.499.04 — «من أطيب الناس»; reading taken: "best", as printed; a note should not quote the clause
+- 2026-12-24 · ledger · S9.500.05 — «كم تحب» answered «نعم»; reading taken: "whether he would like"
+- 2026-12-24 · ledger · S9.503.05 — «محمد بن يحيى الذهبي»; reading taken: as printed; a note should not name this narrator
+- 2026-12-24 · ledger · S9.508.07 — «كثير بن عبد الله بن عمر وابن عوف»; reading taken: Kathīr b. ʿAbdillāh from his father from his grandfather, no further nasab
