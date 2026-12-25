@@ -2,7 +2,7 @@
 
 - pages read: K 2434 (3:125–126), K 2731 (3:193–197).
 - taḥqīq: none used.
-- feeds: ʿĀm al-Fīl
+- feeds: ʿĀm al-Fīl, Dawābb al-Nabī
 - skipped: the isnāds; the rest of both reports, which do not concern the elephant.
 - unsettled: none.
 

@@ -4264,3 +4264,31 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAqīl b. Abī Ṭālib
 - 2026-12-25 · verify · I4.439.15 — «ولعقيل حديث كامل» before «أخرج له النسائي وابن ماجة حديثا»: the sense of «كامل» is unclear; reading taken: "He narrated ḥadīth", «كامل» not rendered
 - 2026-12-25 · verify · I8.275.62 — «فوعداها، فلما حضر وجداهما مصطلحين» (possibly a slip); reading taken: only that Ibn ʿAbbās and Muʿāwiyah, sent with her, found the couple reconciled
+
+## Dawābb al-Nabī
+- 2026-12-25 · verify · S7.398.10 — al-Baḥr was bought from «شعراء» (poets), perhaps a misprint for «تجار»; reading taken: "men who came from Yemen"
+- 2026-12-25 · ledger · S7.383.06 — printed «إن عوتبت»; reading taken: "I was reproached" (as «إني»)
+- 2026-12-25 · ledger · S7.383.07 — printed «نام فرسه»; reading taken: only that he wiped its face with his sleeve
+- 2026-12-25 · ledger · S7.385.07 — «فرسا جروش من جرش» is irregular; reading taken: a horse of Jurash
+- 2026-12-25 · ledger · S7.390.06 — no Companion named for the report on the plunder-seeking horse; reading taken: left unnamed
+- 2026-12-25 · ledger · S7.390.07 — the remark on the meaning of "horses" is run onto a garbled opening; reading taken: no speaker named
+- 2026-12-25 · ledger · S7.392.05 — «يغز عليها» and an unnamed «قال»; reading taken: speaker unnamed, a note should not use the clause on the horse without care
+- 2026-12-25 · ledger · S7.394.06 — the saying of «ابن الخطاب» is garbled; reading taken: not for use
+- 2026-12-25 · ledger · S7.397.11 — «غير منجد», probably «غير متجه»; reading taken: the claim that he rode Lizāz at Badr does not hold
+- 2026-12-25 · ledger · S7.400.07 — the report on Mandūb is missing after its chain; reading taken: only the name and who narrated
+- 2026-12-25 · ledger · S7.403.09 — «القدسي» and «رأيت أسنانها» look misprinted; reading taken: name kept as printed, the clause on the teeth left out
+- 2026-12-25 · ledger · S7.404.01 — «فروة بن نعامة»; reading taken: as printed
+- 2026-12-25 · ledger · S7.404.02 — «ابن أبي حميد الساعدي», elsewhere Abū Ḥumayd; reading taken: as printed
+- 2026-12-25 · ledger · S7.406.07 — referent of «وهو عفير المتقدم» unclear; reading taken: no referent supplied
+- 2026-12-25 · ledger · S7.407.01 — «روى ابن مسعود عن معاوية», probably Ibn Saʿd; reading taken: no collector named in the English
+- 2026-12-25 · ledger · S7.407.02 — sentence on the forty-five camels is disordered; reading taken: as printed, not for use without care
+- 2026-12-25 · ledger · S7.407.06 — «العيرنون» evidently «العرنيون»; reading taken: the ʿUraniyyūn
+- 2026-12-25 · ledger · S7.409.07 — «ما أجاء به»; reading taken: "what he had come with"
+- 2026-12-25 · ledger · S7.409.08 — «سهريا … سهرة بن حيدان» look misprinted; reading taken: as printed
+- 2026-12-25 · ledger · S7.412.05 — ten milch animals stated, nine listed; reading taken: both as printed
+- 2026-12-25 · ledger · S7.414.09 — which ḥadīths «أسانيد هذه الأحاديث ضعيفة» covers; reading taken: said without widening, placed after the two white-rooster reports
+- 2026-12-25 · ledger · S11.419.11 — «عمرو بن عمرو الجذامي» where 11:421 has Farwah b. ʿAmr; reading taken: as printed
+- 2026-12-25 · ledger · S11.420.03 — «صاحب بلغة», evidently «بغلة»; reading taken: the mule
+- 2026-12-25 · ledger · S11.420.07 — which donkey was grey and died at the Farewell Pilgrimage; reading taken: left open
+- 2026-12-25 · rewrite · S7.408.06 / S11.421.10 — al-Qaṣwāʾ's herd and price (Banū al-Ḥarīsh, four hundred; Banū Qushayr, eight hundred for two); reading taken: both, as a difference
+- 2026-12-25 · rewrite · M1365.03 — who «ندرت» refers to beside the Prophet ﷺ; reading taken: Ṣafiyyah, the woman the report is about
