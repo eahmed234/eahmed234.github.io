@@ -51,37 +51,37 @@ Ghaṭafān and Fazārah seized the milch camels of the Prophet ﷺ. [[Salamah b
 
 ## Expeditions at Wādī al-Qurā
 
-[[Zayd b. Ḥārithah]] ﵁ set out on a trading journey to al-Shām, and short of Wādī al-Qurā many men of Fazārah, of Banū Badr, beat him and his companions, leaving them for dead, and took their goods. Zayd vowed to raid them, and when he had recovered the Prophet ﷺ sent him against them,[^s6.99] in Ramaḍān of the year 6.[^s6.99] He surrounded their settlement in the morning. The two sons of Masʿadah b. Ḥakamah b. Mālik b. Badr were killed and ʿAbdullāh b. Masʿadah was taken captive, as were a daughter of Mālik b. Ḥudhayfah b. Badr and her mother Umm Qirfah, a very old woman of a house of standing among her people. Zayd ordered Umm Qirfah to be killed for reviling the Prophet ﷺ, and she was killed harshly.[^s6.99] The Prophet ﷺ gave ʿAbdullāh b. Masʿadah to his daughter [[Fāṭimah]] ﵂, who freed him and brought him up.[^i4.196][^i4.197]
+[[Zayd b. Ḥārithah]] ﵁ set out on a trading journey to al-Shām, and short of Wādī al-Qurā many men of Fazārah, of Banū Badr, beat him and his companions, leaving them for dead, and took their goods. Zayd vowed to raid them, and when he had recovered the Prophet ﷺ sent him against them, in Ramaḍān of the year 6. The raiders came upon them in the morning and surrounded their settlement. The two sons of Masʿadah b. Ḥakamah b. Mālik b. Badr were killed and ʿAbdullāh b. Masʿadah was taken captive, as were a daughter of Mālik b. Ḥudhayfah b. Badr and her mother Umm Qirfah, a very old woman of a house of standing among her people. Zayd ordered Umm Qirfah to be killed for reviling the Prophet ﷺ, and she was killed harshly.[^s6.99] The Prophet ﷺ gave ʿAbdullāh b. Masʿadah to his daughter [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, who freed him and brought him up.[^i4.196][^i4.197]
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ also led a raid on Fazārah, appointed by the Prophet ﷺ. He attacked them at their water, and Salamah brought in a group of captives, among them a woman of Fazārah and her daughter, one of the most beautiful of the Arabs, whom Abū Bakr awarded to him. In Madīnah the Prophet ﷺ asked Salamah for her and sent her to [[Makkah al-Mukarramah|Makkah]], ransoming with her Muslims held captive there.[^musl1755]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ also led a raid on Fazārah at Wādī al-Qurā,[^s6.92] appointed by the Prophet ﷺ. He attacked them at their water, and Salamah brought in a group of captives, among them a woman of Fazārah and her daughter, one of the most beautiful of the Arabs, whom Abū Bakr awarded to him. In Madīnah the Prophet ﷺ asked Salamah for the daughter, and when Salamah had given her to him he sent her to [[Makkah al-Mukarramah|Makkah]], ransoming with her Muslims held captive there.[^musl1755]
 
 ## Khaybar
 
-Banū Fazārah were among those who came to help the people of [[Ghazwat Khaybar|Khaybar]]. The Prophet ﷺ sent asking them not to help and to leave, promising them a portion of Khaybar, but they refused. After the conquest those of them who had been there asked for what he had promised. He offered them Dhū al-Ruqaybah, a mountain of Khaybar; they threatened to fight him, and when he named Janaf as the meeting place they fled.[^s5.137]
+Banū Fazārah were among those who came to help the people of [[Ghazwat Khaybar|Khaybar]]. The Prophet ﷺ sent asking them not to help and to leave, promising them a portion of Khaybar, but they refused. After the conquest those of them who had been there asked for what he had promised. He offered them Dhū al-Ruqaybah, a mountain of Khaybar; they threatened to fight him, and when he named Janafā as the meeting place they fled.[^s5.137]
 
-In another account ʿUyaynah and his men had hastened back to their families, and ʿUyaynah then led them back again. Halting short of Khaybar, he dreamt that he was given Dhū al-Ruqaybah. Arriving to find Khaybar conquered, he asked for a part of the spoil on the ground that he had withdrawn from fighting the Prophet ﷺ. The Prophet ﷺ answered that it was a cry he had heard that had sent him back to his family, and granted him the mountain he had seen in his dream, and ʿUyaynah went away.[^s5.138]
+In another account ʿUyaynah and his men had hastened back to their families, and ʿUyaynah then led them back again. Halting short of Khaybar, he dreamt that he was given Dhū al-Ruqaybah. Arriving to find Khaybar conquered, he asked for a part of what had been taken from his allies, on the ground that he had withdrawn from fighting the Prophet ﷺ. The Prophet ﷺ called this a lie, saying that it was a cry ʿUyaynah had heard that had sent him back to his family, and granted him the mountain he had seen in his dream, and ʿUyaynah went away.[^s5.138]
 
 ## Ḥunayn
 
-When the captives of [[Banū Hawāzin|Hawāzin]] were to be returned after [[Ghazwat Ḥunayn|Ḥunayn]], ʿUyaynah refused for himself and Banū Fazārah.[^s5.392][^s5.393]
+When the captives of [[Banū Hawāzin|Hawāzin]] were to be returned after [[Ghazwat Ḥunayn|Ḥunayn]], ʿUyaynah refused for himself and Banū Fazārah.[^s5.392][^s5.393] The Prophet ﷺ promised whoever held to his right six camels for each captive from the first spoil Allāh granted, and the people returned the women and children; only ʿUyaynah held back, refusing to return an old woman he had taken.[^s5.393]
 
 ## The delegation
 
-When the Prophet ﷺ returned from [[Tabūk]] in the year 9, a delegation of Banū Fazārah of ten and some men came to him on lean mounts, professing Islam. Among them were Khārijah b. Ḥiṣn and al-Ḥurr b. Qays, the youngest of them. They lodged in the house of Ramlah. Asked about their land, one of them said that it was stricken by drought, their herds had perished and their families were hungry, and asked him to pray for rain.[^s6.394] The Prophet ﷺ mounted the *minbar* and prayed. [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ said that the dates were in the drying floor, and when he kept repeating it the Prophet ﷺ prayed for rain until Abū Lubābah should stand unclothed, stopping its drain with his waist-wrapper. A cloud rose from behind [[Jabal Salʿ|Salʿ]] and it rained, and Abū Lubābah did so.[^s6.394] Then that man or another complained that the herds were perishing and the roads cut,[^s6.394] and after the Prophet ﷺ prayed again the cloud drew back from Madīnah.[^s6.395]
+When the Prophet ﷺ returned from [[Tabūk]] in the year 9, a delegation of Banū Fazārah of ten and some men came to him on lean mounts, professing Islam. Among them were Khārijah b. Ḥiṣn and al-Ḥurr b. Qays, the youngest of them. They lodged in the house of Ramlah. Asked about their land, one of them said that it was stricken by drought, their herds had perished and their families were hungry, and asked him to pray for rain. The Prophet ﷺ mounted the *minbar* and prayed. [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] ﵁ said that the dates were in the drying floor, and when he kept repeating it the Prophet ﷺ prayed for rain until Abū Lubābah should stand unclothed, stopping its drain with his waist-wrapper. A cloud rose from behind [[Jabal Salʿ|Salʿ]] and it rained, and Abū Lubābah did so. Then that man or another complained that the herds were perishing and the roads cut,[^s6.394] and after the Prophet ﷺ prayed again the cloud drew back from Madīnah.[^s6.395]
 
 ## Other reports
 
-A man of Banū Fazārah came to the Prophet ﷺ saying that his wife had borne a black boy.[^musl1500] Another came with a woman he had married for a pair of sandals; she said she was content, and the Prophet ﷺ left the matter between them.[^s9.49] The first horse the Prophet ﷺ owned, which he named al-Sakb, was bought in Madīnah from a man of Banū Fazārah for ten *ūqiyahs*.[^s7.396] When Ziyād b. Sabrah took it amiss that the Prophet ﷺ joked with people of Ashjaʿ and [[Juhaynah]], he said that they were better than Banū Fazārah and Banū Badr.[^s7.113]
+A man of Banū Fazārah came to the Prophet ﷺ saying that his wife had borne a black boy. The Prophet ﷺ asked him about his red camels, among which there were grey ones, and when the man said that perhaps a strain of descent had drawn these out, answered that the same might be so of the boy.[^musl1500] Another came with a woman he had married for a pair of sandals; she said she was content, and the Prophet ﷺ left the matter between them.[^s9.49] The first horse the Prophet ﷺ owned, which he named al-Sakb, was bought in Madīnah from a man of Banū Fazārah for ten *ūqiyahs*.[^s7.396] When Ziyād b. Sabrah took it amiss that the Prophet ﷺ joked with people of Ashjaʿ and [[Juhaynah]], the Prophet ﷺ said that they were better than Banū Fazārah and Banū Badr.[^s7.113]
 
 ## After the Prophet ﷺ
 
-The rest of Umm Qirfah's sons were killed with [[Ṭulayḥah b. Khuwaylid|Ṭulayḥah]] in the apostasy.[^s6.99] ʿUyaynah too apostatised in the time of Abū Bakr, and later returned to Islam.[^i4.639]
+Umm Qirfah's remaining sons were killed with [[Ṭulayḥah b. Khuwaylid|Ṭulayḥah]] in the apostasy.[^s6.99] ʿUyaynah apostatised in the time of Abū Bakr, and later returned to Islam.[^i4.639]
 
 ## Disputed points
 
-The expedition on which Abū Bakr commanded is also said to have been led by Zayd b. Ḥārithah.[^s6.92] [[Ibn Isḥāq]], [[al-Wāqidī]], [[Ibn Saʿd]] and Ibn ʿĀʾidh name Zayd as commander of the expedition in which Umm Qirfah was taken.[^s6.100] There are also two accounts of the captured daughter. In one the Prophet ﷺ sent her to Makkah to ransom Muslims;[^musl1755] in the other he gave her to his maternal uncle Ḥazn b. Abī Wahb, to whom she bore ʿAbd al-Raḥmān. Al-Ṣāliḥī remarks that he had seen no one clear up the difference.[^s6.100]
+The expedition against Fazārah under Abū Bakr is also said to have been led by Zayd b. Ḥārithah.[^s6.92] [[Ibn Isḥāq]], [[al-Wāqidī]], [[Ibn Saʿd]] and Ibn ʿĀʾidh name Zayd as commander of the expedition in which Umm Qirfah was taken.[^s6.100] There are also two accounts of the captured daughter. In one the Prophet ﷺ sent her to Makkah to ransom Muslims;[^musl1755] in the other he gave her to his maternal uncle Ḥazn b. Abī Wahb, to whom she bore ʿAbd al-Raḥmān b. Ḥazn. Al-Ṣāliḥī remarks that he had seen no one clear up the difference.[^s6.100]
 
-A report with a worthless chain that the men of ʿUkl and ʿUraynah who were punished for killing a herdsman belonged to Banū Fazārah is a mistake.[^s6.117]
+A report with a worthless chain that the men of [[Sariyyat al-ʿUraniyyīn|ʿUkl and ʿUraynah]] belonged to Banū Fazārah is a mistake, for Banū Fazārah are of Muḍar and do not join ʿUkl and ʿUraynah in descent at all.[^s6.117]
 
 ## References
 
@@ -114,7 +114,7 @@ A report with a worthless chain that the men of ʿUkl and ʿUraynah who were pun
 [^s6.395]: *Subul al-Hudā*, 6:395.
 [^s7.113]: *Subul al-Hudā*, 7:113; from al-Bazzār and others.
 [^s7.396]: *Subul al-Hudā*, 7:396; from Ibn Saʿd.
-[^s9.49]: *Subul al-Hudā*, 9:49; from Aḥmad, al-Tirmidhī and al-Bayhaqī.
+[^s9.49]: *Subul al-Hudā*, 9:49; from Aḥmad, al-Tirmidhī and al-Bayhaqī. The report after its opening words is supplied by the editors from the ḥadīth works (9:49 n. 2, taḥqīq).
 [^i4.196]: *al-Iṣābah*, 4:196.
 [^i4.197]: *al-Iṣābah*, 4:197.
 [^i4.638]: *al-Iṣābah*, no. 6166 (4:638).

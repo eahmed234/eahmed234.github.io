@@ -4571,3 +4571,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S6.394.43 — the matn prints «رملة بنت الحديث», the gharīb on 6:395 «رملة بنت الحارث»; reading taken: "the house of Ramlah"
 - 2026-12-25 · rewrite · S6.99.11, S5.99.16, I4.197.03 — Masʿadah b. Ḥakamah, Masʿadah al-Fazārī (killed at Dhū Qarad) and the Masʿadah said to have been killed on Zayd's raid are not identified with one another on these pages; reading taken: no identification, and Ibn Isḥāq's report of the father's death is left out
 - 2026-12-25 · verify · I4.639.01 — the print has «عدي فزارة» in ʿUyaynah's nasab, with no «بن»; reading taken: "b. ʿAdī [b.] Fazārah", the supplied word bracketed
+- 2026-12-25 · verify · S6.99.14 — the print has the Prophet ﷺ killing Qirfah, with no occasion; reading taken: Qirfah is not mentioned, only "Umm Qirfah's remaining sons"
+- 2026-12-25 · verify · I4.197.02 — the manner of Umm Qirfah's death (tied between two camels), with no clear speaker; reading taken: left out, only "killed harshly" (S6.99.16) is stated
