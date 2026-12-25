@@ -10,7 +10,7 @@ tags:
   - sabab_al_nuzul
   - revelation
   - unverified
-primary_source: "Ṣaḥīḥ al-Bukhārī, nos. 1125, 4950, 4951, 4983; Ṣaḥīḥ Muslim, no. 1797; Subul al-Hudā (2:271–276)"
+primary_source: "Ṣaḥīḥ al-Bukhārī, nos. 1125, 4950, 4951, 4983; Ṣaḥīḥ Muslim, no. 1797; Subul al-Hudā (2:264, 2:271–276)"
 ---
 
 # Sūrat al-Ḍuḥā (سورة الضحى)
@@ -25,7 +25,7 @@ Jundub b. Sufyān al-Bajalī related that the Messenger of Allāh ﷺ was ill an
 
 According to another report from Jundub, [[Jibrīl]] ﵇ was held back from the Prophet ﷺ, and a woman of [[Quraysh]] said: "His *shayṭān* has been slow in coming to him."[^bukh1125] In another a woman said: "O Messenger of Allāh, I see only that your companion has been slow in coming to you."[^bukh4951] In yet another it was the polytheists who said, when Jibrīl was slow to come: "Muḥammad has been abandoned."[^musl1797] In each of these the answer was the revelation of the sūrah's words that his Lord had not abandoned him.[^bukh1125][^bukh4951][^musl1797]
 
-This interruption was not the pause in revelation at the beginning of the [[Mabʿath al-Nabī|Prophet's mission]]. [[Ibn Ḥajar al-ʿAsqalānī|Al-Ḥāfiẓ Ibn Ḥajar]] held that the earlier pause lasted days, while this one was only two or three nights, and that some narrators confused the two;[^s2.275] [[Ibn Kathīr]] said much the same.[^s2.275]
+[[Ibn Ḥajar al-ʿAsqalānī|Al-Ḥāfiẓ Ibn Ḥajar]] held that this interruption was not the pause in revelation at the beginning of the [[Mabʿath al-Nabī|Prophet's mission]]: the earlier pause lasted days, while this one was only two or three nights, and some narrators confused the two. [[Ibn Kathīr]] said much the same.[^s2.275]
 
 ## The verses
 
@@ -33,13 +33,13 @@ The oath is by the forenoon, meaning its first part or the whole of it, and by t
 
 The verses that follow ask whether his Lord did not find him an orphan, his father having died before his birth, and shelter him by joining him to his uncle [[Abū Ṭālib]]; find him astray from the Sharīʿah that he now follows, and guide him to it; and find him poor, and enrich him with what He made him content with, booty and other things. He is therefore told not to oppress the orphan by taking his property or otherwise, not to rebuke the beggar for his poverty, and to relate the favour of his Lord upon him, prophethood and other things.[^s2.272]
 
-According to al-Shaykh al-Suyūṭī, nothing in the Qurʾān was, as far as he knew, spoken to the Prophet ﷺ face to face without a veil, though part of Sūrat al-Ḍuḥā might be counted as such, along with the end of [[Sūrat al-Baqarah]] and *Alam nashraḥ*.[^s2.264] In a report of ʿAdī b. Thābit, the Prophet ﷺ said that he asked his Lord, who had taken Ibrāhīm ﵇ as a close friend and spoken to Mūsā ﵇ directly, and was answered: "O Muḥammad, did I not find you an orphan and shelter you, astray and guide you, in need and enrich you", and was reminded that his chest had been expanded, his burden removed and his mention raised.[^s2.264]
+According to al-Shaykh al-Suyūṭī, nothing in the Qurʾān was, as far as he knew, spoken to the Prophet ﷺ face to face without a veil, though part of Sūrat al-Ḍuḥā might be counted as such, along with the end of [[Sūrat al-Baqarah]] and *Alam nashraḥ*.[^s2.264] In a report of ʿAdī b. Thābit, the Prophet ﷺ said that he asked his Lord a question that he wished he had not asked, mentioning that He had taken Ibrāhīm ﵇ as a close friend and spoken to Mūsā ﵇ directly. He was answered: "O Muḥammad, did I not find you an orphan and shelter you, astray and guide you, in need and enrich you", and was reminded that his chest had been expanded, his burden removed and his mention raised.[^s2.264]
 
 ## Other accounts of the occasion
 
-[[Ibn Isḥāq]] and those who followed him held that [[Jibrīl]] ﵇ brought the sūrah at the end of the first pause in revelation.[^s2.271] This cause was also related from Ibn ʿAbbās by way of al-ʿAwfī, who is weak, and was mentioned by Sulaymān al-Taymī.[^s2.275] Ibn Ḥajar judges that none of these reports is established, and that they are contradicted by the account of Jundub in the two Ṣaḥīḥs.[^s2.275]
+[[Ibn Isḥāq]] and those who followed him held that [[Jibrīl]] ﵇ brought the sūrah at the end of the pause in revelation at the beginning of the mission.[^s2.271][^s2.275] This cause was also related from Ibn ʿAbbās by way of al-ʿAwfī, who is weak, and was mentioned by Sulaymān al-Taymī.[^s2.275] Ibn Ḥajar judged that none of these reports is established in any way, and that they are contradicted by what [[al-Bukhārī]] and [[Muslim]] relate from Jundub.[^s2.275]
 
-Ibn Isḥāq also gives another cause. The polytheists asked the Messenger of Allāh ﷺ about Dhū al-Qarnayn and other matters, and he promised them an answer without saying "if Allāh wills". Jibrīl was then slow to come to him for twelve nights, he was distressed and the polytheists talked, until Jibrīl came down with Sūrat al-Ḍuḥā and the answer to their questions.[^s2.275] Ibn Ḥajar considers it unlikely that the sūrah came down on this occasion, but allows that the two events may have been close in time, so that some narrators joined one to the other; neither was at the beginning of the mission, but some time after it.[^s2.275]
+Ibn Isḥāq also gives another cause. The polytheists asked the Messenger of Allāh ﷺ about Dhū al-Qarnayn and other matters, and he promised them an answer without saying "if Allāh wills". Jibrīl was then slow to come to him for twelve nights, he was distressed and the polytheists talked, until Jibrīl came down with Sūrat al-Ḍuḥā and the answer to their questions.[^s2.275] Ibn Ḥajar considered it unlikely that the sūrah came down on this occasion, but allowed that the two events may have been close in time, so that some narrators joined one to the other; neither was at the beginning of the mission, but some time after it.[^s2.275]
 
 According to a report with a chain that includes an unknown narrator, Jibrīl was delayed because a puppy was under the Prophet's ﷺ bed without his knowing of it.[^s2.276] Al-Ṣāliḥī judges that the story of the delay on account of the dog is well known, but that making it the cause of this sūrah is anomalous (*shādhdh*) and rejected by what is in the Ṣaḥīḥ.[^s2.276]
 
