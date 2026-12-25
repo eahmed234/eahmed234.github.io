@@ -167,6 +167,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · backlog · S6.15.08 — «حتى صبحوا صبح خمس الخزاز من الجحفة»: "the morning of the fifth" or "after five nights"; the unit is not stated; reading taken: "at the morning of five", no unit.
 - 2026-12-01 · backlog · S6.15.06 — «يعترض عيرا لقريش تمر بهم»: subject of «يعترض» (Saʿd or the party) not stated; reading taken: "intercepting a caravan of Quraysh passing them", no subject.
 - 2026-12-01 · backlog · S6.15.11 — «هذه السرايا جميعها»: the sarāyā are not listed on this page; whether this one is among them; reading taken: "these sarāyā", without saying this sarīyah is one.
+- 2026-12-25 · fix · S 6:15 (S6.15.13) — «ونحو ثلثي مرحلة من المدينة»: the distance of al-Juḥfah from Madīnah is hard to square with the same page's party travelling by night and arriving on the fifth morning; the print may be a slip; reading taken: five stages from Makkah, the distance from Madīnah left out.
 
 ## Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah
 
