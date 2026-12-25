@@ -2,7 +2,7 @@
 
 - pages read: K 4:10 (no. 2764); K 5:10–13 (nos. 3679–3694, the chapter of the merits of ʿUmar); K 5:48–49 (nos. 3863–3867, the chapter of his Islam); M 4:1858–1866 (nos. 2389–2400, the chapter of the merits of ʿUmar).
 - taḥqīq: the editors' notes printed with the Muslim reports, where they bear on ʿUmar; word glosses on other matters are left out.
-- feeds: ʿUmar b. al-Khaṭṭāb, Saʿīd b. Zayd
+- feeds: ʿUmar b. al-Khaṭṭāb, Saʿīd b. Zayd, Islām ʿUmar b. al-Khaṭṭāb
 - skipped: the isnāds; the word glosses appended to K 3682; the heading of the chapter of ʿUthmān printed after K 3694.
 - unsettled: none.
 
