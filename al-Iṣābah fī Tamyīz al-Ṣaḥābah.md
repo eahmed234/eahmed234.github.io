@@ -42,11 +42,11 @@ The book is arranged by letter, and each letter is divided into four sections.[^
 
 The first is for those whose companionship is reported, by themselves or by others, whether the chain is sound, good or weak, or who are mentioned in a way that shows it. Ibn Ḥajar marks the difference in each entry, so a place in this section does not by itself mean that the report is sound. The second is for children born to Companions in the Prophet's ﷺ lifetime who had not reached the age of discernment when he died. They are added because it is most likely that he saw them.[^i1.155]
 
-The third is for those who lived in both the Jāhiliyyah and Islam and of whom no report says that they met the Prophet ﷺ or saw him, whether or not they accepted Islam in his lifetime. By agreement of the scholars of ḥadīth they are not Companions.[^i1.156] The fourth is for those whom earlier books listed by mistake, with the mistake explained, and only where it is clear or most probable. Ibn Ḥajar knew of no one who had done this before him.[^i1.156][^i1.157]
+The third is for those who lived in both the Jāhiliyyah and Islam and of whom no report says that they met the Prophet ﷺ or saw him, whether or not they accepted Islam in his lifetime. By agreement of the scholars of ḥadīth they are not Companions.[^i1.156] The fourth is for those whom earlier books listed by mistake, with the mistake explained, and only where it is clear or most probable.[^i1.156][^i1.157] Ibn Ḥajar knew of no one who had done this before him.[^i1.157]
 
 ## Its unfinished state
 
-Ibn Ḥajar wrote the book in draft three times and kept adding to it.[^i1.123][^i1.124] It was not completed in its final form: the chapter he planned on unnamed persons is missing from the printed editions, though the text refers forward to it.[^i1.124] Some places were left blank.[^i1.125]
+Ibn Ḥajar wrote the book in draft three times and kept adding to it.[^i1.123][^i1.124] It was not completed in its final form. He set aside a chapter for unnamed persons and had noted down many of them, but a copyist did not come upon this material, and the chapter is not found in the printed book, though the text refers forward to it.[^i1.124] Some places were left blank.[^i1.125]
 
 ## References
 
