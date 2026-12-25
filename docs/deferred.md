@@ -4410,3 +4410,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I3.167.10 — «وقيل ستا وتسعين» may be an age or a year; reading taken: an age (ninety-six), after «عاش»
 - 2026-12-25 · ledger · I3.65.05 — «وسمى أبو نعيم أباه سعدا، والمعروف أن اسمه مالك»: it is not plain whose father is meant; reading taken: rendered as printed, without naming the referent
 - 2026-12-25 · rewrite · I7.59.07 — the print has «سهل بن سعد» for the speaker at Ṣiffīn on the day of Abū Jandal, where the old Abū Jandal reading names Sahl b. Ḥunayf; reading taken: the report is left out of this note
+## ʿImrān b. Ḥuṣayn
+- 2026-12-25 · ledger · I4.585.13 — «وكان تسلم عليه» does not name who greeted him; reading taken: "he used to be greeted", no greeter named
+- 2026-12-25 · ledger · I4.585.15 — «ما قدم البصرة والسرو خير لهم من عمران» looks defective at «والسرو»; reading taken: no one better for them than ʿImrān had come to Basra
+- 2026-12-25 · ledger · I4.585.10 — «وأخرج الحديث ابن أبي أسامة», where manuscript أ has «الحارث» (taḥqīq); reading taken: Ibn Abī Usāmah, no forename added
+- 2026-12-25 · ledger · I2.76.07 — «مات مشركا» does not make clear who died a polytheist (al-Ṭabarānī holds that Ḥuṣayn accepted Islam); reading taken: rendered "he died a polytheist", no one named
+- 2026-12-25 · ledger · I2.77.02 — «وقد كان أبوك حصين خيرا» does not construe at «حصين»; reading taken: "your father was good"

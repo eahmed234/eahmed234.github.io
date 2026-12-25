@@ -2,7 +2,7 @@
 
 - pages read: K 1245, 1320, 1327, 1333, 1334, 3876–3881; M 951, 952, 953.
 - taḥqīq: the editor's note on M 951.
-- feeds: al-Najāshī (Aṣḥamah), Abyssinia
+- feeds: al-Najāshī (Aṣḥamah), Abyssinia, ʿImrān b. Ḥuṣayn
 - skipped: isnāds; K 3876 (ledgered with Jaʿfar and the Ashʿarīs); repeated wordings.
 - unsettled: none.
 
