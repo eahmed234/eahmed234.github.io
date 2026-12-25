@@ -3581,3 +3581,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.187.04 — «قال عقبة», speaker unclear; reading taken: "ʿUqbah said", as printed, not identified
 - 2026-12-24 · ledger · S9.189.02 — «وروى عنه», referent unclear; reading taken: "from him", narrator not to be named
 - 2026-12-24 · ledger · S9.190.03 — the page says *īlāʾ* does not occur from him ﷺ; reading taken: as printed; check the Ṣaḥīḥayn's reports of his *īlāʾ* before the note repeats it
+- 2026-12-24 · ledger · S9.196.11 — the heading of section 3 seems to run two headings together; reading taken: rendered as printed
+- 2026-12-24 · ledger · S9.197.04 — «ماغرا», evidently Māʿiz; reading taken: Māʿiz, the print noted
+- 2026-12-24 · ledger · S9.199.07 — «محمد بن عبد الرحمن بن توبان», perhaps «ثوبان»; reading taken: Tawbān as printed
+- 2026-12-24 · ledger · S9.202.05 — «فقال علي: وأقيموا الحدود» after the report's own words; reading taken: ʿAlī said it
+- 2026-12-24 · ledger · S9.202.07 — al-Nuʿmān's case does not say who was made lawful, and names no collector; reading taken: "her", unidentified
+- 2026-12-24 · ledger · S9.206.11 — «قالوا» who judge the ḥadīth of killing the thief unsound are not named; reading taken: "they have said"
+- 2026-12-24 · ledger · S9.209.02 — the words on the fourth drinking follow «قال» without naming the Prophet ﷺ; reading taken: not ascribed to him from this entry
+- 2026-12-24 · ledger · S9.210.01 — «لم يفت في الخمر حدا», perhaps «لم يقت»; reading taken: gave no ruling of a fixed *ḥadd*
