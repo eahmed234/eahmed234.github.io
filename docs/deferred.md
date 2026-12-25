@@ -4442,3 +4442,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I5.443.18 — «بالصفة» is either "by the description" or "at al-Ṣuffah"; reading taken: "I recognised the Messenger of Allāh ﷺ by the description"
 - 2026-12-25 · ledger · I5.444.09 — the print has «ابن خطل» and then «خطل»; reading taken: Ibn Khaṭal in both places
 - 2026-12-25 · ledger · I5.445.09 — the matn does not name the boy in Ibn Durayd's version (manuscript A has «وكان كعب»); reading taken: the boy is left unnamed
+## Jarīr b. ʿAbdillāh al-Bajalī
+- 2026-12-25 · ledger · I1.582.01 — the nasab prints «حزيمة» with no vowels; reading taken: the print kept, "Ḥazīmah"
+- 2026-12-25 · ledger · S6.312.02 — Jarīr's pledge "on the hijrah" (al-Ṭabarānī) beside "on Islam" (K58.03); reading taken: each as its report words it
+- 2026-12-25 · ledger · B10.424.01 — Qarqīsiyāʾ here against Hamadhān from ʿUthmān's time (B10.491.01, B11.245.01); reading taken: Hamadhān under ʿUthmān; the list's Qarqīsiyāʾ not given as ʿUthmān's appointment
+- 2026-12-25 · ledger · B11.245.02 — al-Wāqidī's death in 51 at al-Sarāh, with 54 and 56 as other views, against 51 or 54 (I1.583.04); reading taken: all reported with their qualifiers
+- 2026-12-25 · fix · S 6:313 — ledger has no entry for the second half of the gloss (a ḥullah is two garments of one kind; S6.313.01 stops before it); reading taken: the note says two matching pieces of Yemeni cloth
+- 2026-12-25 · fix · B 10:171 — ledger has no entry for Ibn Kathīr's «وفي هذا كله غرابة», which closes a run of reports; reading taken: the note gives it after the Hamadhān reports
+
+## General
+- 2026-12-25 · verify · B11.244.01 (ledger of Ḥārithah b. al-Nuʿmān) — its English and title give the year as 50, but 11:244 falls after the heading of year 51 (11:227); reading taken: the Jarīr note does not report a death in 50; the Ḥārithah note and ledger are not changed

@@ -535,7 +535,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿUrwah b. Masʿūd al-Thaqafī]] ﵁ — great man of Thaqīf[^i4.406] who was killed by his own people for calling them to Islam[^s6.296]
 - [[ʿUyaynah b. Ḥiṣn]] — chief of Fazārah who fought the Muslims at al-Khandaq[^s4.364] and later accepted Islam[^i4.639]
 - [[al-Ashʿath b. Qays]] ﵁ — king of Kindah who came in his people's delegation, apostatised and returned to Islam[^i1.239]
-- [[Jarīr b. ʿAbdillāh al-Bajalī]] ﵁ — entry in preparation
+- [[Jarīr b. ʿAbdillāh al-Bajalī]] ﵁ — the Companion of Bajīlah who broke the house of Dhū al-Khalaṣah[^bukh3020]
 - [[al-ʿAbbās b. Mirdās]] ﵁ — entry in preparation
 - [[Ṣafwān b. al-Muʿaṭṭal]] ﵁ — the Companion whom the slanderers accused with ʿĀʾishah ﵂ and whom Allāh declared innocent
 - [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ — brave Companion whom the Prophet ﷺ sent as his envoy to al-Najāshī[^i4.496]
