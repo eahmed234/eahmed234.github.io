@@ -4435,3 +4435,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I8.117.07 — ʿĀʾishah's answer on fasting and night prayer does not make clear who fasts and prays; reading taken: rendered as printed; a note says only that she was as one with no husband and that he was reproved
 - 2026-12-25 · ledger · I8.117.09 — whether «وكان عثمان بن مظعون مات عنها» is still Ibn al-Kalbī's; reading taken: kept with his sentence, noted as unclear
 - 2026-12-25 · ledger · M2708.02 — the second narration prints «حليم» for «حكيم»; reading taken: the same woman, print kept in the snippet
+- 2026-12-25 · rewrite · B 8:221 — a reported view (*qīla*) that Umm Sharīk, whom the Prophet ﷺ married without consummating, was Khawlah bint Ḥakīm; prophetic-era matter in *al-Bidāyah*, not ledgered; reading taken: left out, only the reported *kunyah* (I8.116.04) is given
