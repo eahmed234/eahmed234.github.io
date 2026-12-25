@@ -115,7 +115,7 @@ He struck Marḥab on the head and killed him, and the conquest was at his hands
 
 ## The man who killed himself
 
-The Prophet ﷺ said of a man in the army who claimed Islam, "This man is of the people of the Fire." The man fought so hard that some people almost fell into doubt. Then the pain of his wounds grew too much for him, and he stabbed himself with arrows from his quiver. "Rise, so-and-so," the Prophet ﷺ said when he was told, "and announce that none shall enter Paradise but a believer. Allāh supports the religion even by a wicked man."[^bukh4203] Of a man who leaned on his own sword he said that one may do the deeds of the people of Paradise, as it seems to people, while he is of the people of the Fire.[^bukh4202]
+The Prophet ﷺ said of a man in the army who claimed Islam, "This man is of the people of the Fire." The man fought so hard that some people almost fell into doubt. Then the pain of his wounds grew too much for him, and he stabbed himself with arrows from his quiver. "Rise, so-and-so," the Prophet ﷺ said when he was told, "and announce that none shall enter Paradise but a believer. Allāh supports the religion even by a wicked man."[^bukh4203]
 
 ## The black shepherd
 
@@ -238,7 +238,6 @@ At [[al-Jurf]] he forbade the men to come to their families by night.[^s5.150] W
 [^bukh4196]: *Ṣaḥīḥ al-Bukhārī*, no. 4196; from Salamah b. al-Akwaʿ. Also *Ṣaḥīḥ Muslim*, no. 1802.
 [^bukh4197]: *Ṣaḥīḥ al-Bukhārī*, no. 4197; from Anas.
 [^bukh4198]: *Ṣaḥīḥ al-Bukhārī*, no. 4198; from Anas.
-[^bukh4202]: *Ṣaḥīḥ al-Bukhārī*, no. 4202; from Sahl b. Saʿd.
 [^bukh4203]: *Ṣaḥīḥ al-Bukhārī*, no. 4203; from Abū Hurayrah.
 [^bukh4205]: *Ṣaḥīḥ al-Bukhārī*, no. 4205; from Abū Mūsā.
 [^bukh4206]: *Ṣaḥīḥ al-Bukhārī*, no. 4206; from Salamah b. al-Akwaʿ.
