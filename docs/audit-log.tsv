@@ -747,3 +747,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-25 01:43	Nawm al-Nabī	2	150	2	0	-	-	-	held
 2026-12-25 01:42	Muʿjizāt al-Nabī	1	170	1	2	3	0	0	fixed, re-audit
 2026-12-25 01:44	Muʿjizāt al-Nabī	2	190	0	0	-	-	-	passed
+2026-12-25 01:41	Bayʿat al-ʿAqabah al-Thāniyah	1	150	2	5	6	0	1	fixed, re-audit
+2026-12-25 01:43	Bayʿat al-ʿAqabah al-Thāniyah	2	165	0	2	1	0	1	passed, fixed
