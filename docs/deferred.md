@@ -1,5 +1,9 @@
 # Deferred points
 
+## Qurrāʾ al-Ṣaḥābah
+- 2026-12-25 · rewrite · S11.330.04, S11.333.03 — al-Shaʿbī's list prints Saʿd b. ʿUbādah, but 11:333 says al-Shaʿbī counted both Abū Zayd and the Saʿd said to be him (Saʿd b. ʿUbayd); reading taken: the list as printed, and that argument left out
+- 2026-12-25 · rewrite · S11.330.05 — the print has «جارية بن مجمع», and 11:332 has Mujammiʿ b. Jāriyah; reading taken: each name as printed, not identified
+
 ## Nuzūl Āyat al-Tayammum
 - 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag
 - 2026-12-25 · rewrite · alias "The Lost Necklace" — no cited page gives it as a name of the verse or episode; reading taken: alias removed
