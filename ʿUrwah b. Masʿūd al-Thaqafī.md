@@ -85,7 +85,7 @@ It is said that ʿUrwah is the man meant in the words "upon a great man of the t
 
 ʿUrwah was one of the chiefs among the Companions.[^s3.168] Ibn ʿAbd al-Barr recorded that he attended al-Ḥudaybiyah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] agrees, with the reservation that saying a Companion attended an expedition normally implies that he did so as a Muslim.[^i4.407]
 
-Two reports are transmitted from him. One, from his grandson Dāwūd b. ʿĀṣim, says that when the Prophet ﷺ took the pledge of the women, water was set beside him and their hands touched it;[^i4.407] its chain is broken and also weak.[^i4.408] In the other, the Prophet ﷺ said to prompt the dying with *lā ilāha illā Allāh*, for it demolishes sins; its chain too is weak, and in al-ʿUqaylī's citation of it the name "al-Thaqafī" was not found.[^i4.408]
+Among the reports transmitted from him, one, from his grandson Dāwūd b. ʿĀṣim, says that when the Prophet ﷺ took the pledge of the women, water was set beside him and their hands touched it;[^i4.407] its chain is broken and also weak.[^i4.408] In another, the Prophet ﷺ said to prompt the dying with *lā ilāha illā Allāh*, for it demolishes sins; its chain too is weak, and in al-ʿUqaylī's citation of it the name "al-Thaqafī" was not found.[^i4.408]
 
 ## References
 
