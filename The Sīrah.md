@@ -565,7 +565,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Lahab]] — paternal uncle and fierce enemy of the Prophet ﷺ[^s2.452], named in Sūrat al-Masad[^bukh4971]
 - [[al-Walīd b. ʿUtbah]] — man of Quraysh[^bukh3966] killed by ʿAlī ﵁ in single combat at Badr[^s4.35]
 - [[ʿAbdullāh b. Ubayy b. Salūl]] — a chief of al-Khazraj who became the head of the hypocrites in Madīnah[^s3.418]
-- [[Abū ʿĀmir al-Rāhib]] — entry in preparation
+- [[Abū ʿĀmir al-Rāhib]] — monk of al-Aws whom the Prophet ﷺ named al-Fāsiq[^s4.191], and who urged Quraysh to war on him[^s4.183]
 - [[Iblīs]] — "the enemy of Allāh"[^musl542], who appeared to Quraysh as an old man of Najd[^s3.231]
 - [[al-Walīd b. al-Mughīrah]] — man of Banū Makhzūm[^s10.257] who told Quraysh to call the Prophet ﷺ a sorcerer[^s2.355]
 - [[al-Naḍr b. al-Ḥārith]] — man of Banū ʿAbd al-Dār[^i8.285] who set tales of the Persian kings against the Qurʾān[^s2.345] and was put to death after Badr[^s4.63]
@@ -1262,6 +1262,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s3.202b]: *Subul al-Hudā*, 3:202; the lineage is in n. 2 (taḥqīq), from *al-Iṣābah*.
 [^bukh4558]: *Ṣaḥīḥ al-Bukhārī*, no. 4558.
 [^s4.188]: *Subul al-Hudā*, 4:188.
+[^s4.183]: *Subul al-Hudā*, 4:183.
+[^s4.191]: *Subul al-Hudā*, 4:191.
 [^s3.199]: *Subul al-Hudā*, 3:199.
 [^s3.384]: *Subul al-Hudā*, 3:384.
 [^s4.373]: *Subul al-Hudā*, 4:373.

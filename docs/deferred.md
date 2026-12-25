@@ -4648,3 +4648,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I4.495.10 — a campaign of "Najrān" in Ibn ʿAbd al-Barr's list of Ibn Umm Maktūm's deputyships may be Buḥrān (cf. S 4:178, which prints Najrān for it); reading taken: not in the note
 - 2026-12-25 · verify · S 2:194 — the story of the chief of Najrān and his son is undated, so the son's acceptance of Islam may not precede the hijrah; reading taken: left under "Before the hijrah" with no date stated in the text
 - 2026-12-25 · verify · S6.420.12–15 — «وكتب المغيرة بن شعبة» closes the second wording (the guarantee to the bishop), while the first (tribute) document lists al-Mughīrah only among its witnesses; reading taken: al-Mughīrah wrote the document given "in one wording"
+## Abū ʿĀmir al-Rāhib
+- 2026-12-25 · ledger · S5.472.02 — the syntax of «وقال بعضهم: أن رجالا من بني عمرو بن عوف وكان أبو عامر … منهم» is broken; reading taken: "Some said" (qīla), Abū ʿĀmir was of Banū ʿAmr b. ʿAwf
+- 2026-12-25 · ledger · I8.204.02 — the print has «حنظلة بن عامر», the footnote «بن أبي عامر» from one manuscript; reading taken: "Ḥanẓalah b. (Abī) ʿĀmir al-Rāhib"
