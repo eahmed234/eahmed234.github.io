@@ -1,5 +1,9 @@
 # Deferred points
 
+## Nuzūl Āyat al-Tayammum
+- 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag
+- 2026-12-25 · rewrite · alias "The Lost Necklace" — no cited page gives it as a name of the verse or episode; reading taken: alias removed
+
 ## al-Naḍr b. al-Ḥārith
 - 2026-12-24 · ledger · I6.338.71 — entry 8732 (a Muslim of the Conquest) may be al-Nuḍayr printed as al-Naḍr, or another brother; reading taken: a namesake, with both sides of Ibn al-Athīr's objection
 - 2026-12-24 · ledger · S10.258.06 — «أسود» is unvocalised; reading taken: lions
