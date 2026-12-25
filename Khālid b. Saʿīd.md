@@ -50,13 +50,13 @@ Shortly before the Prophet's ﷺ mission, Khālid dreamt that a great darkness c
 
 In another account of the dream that led to his Islam, he stood on a brink of fire into which his father wanted to throw him, while the Prophet ﷺ held him by the waist-wrap. In the morning he went to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who told him to follow Muḥammad, the Messenger of Allāh, and he came and accepted Islam.[^i2.202]
 
-When the news reached his father, he punished him, withheld food from him and forbade his brothers to speak to him, and Khālid stayed out of sight until he went out to al-Ḥabashah.[^i2.202] Once his father fell ill and swore that if Allāh raised him from his sickness, "the god of Ibn Abī Kabshah" would not be worshipped in the valley of Makkah. Khālid said: "O Allāh, do not raise him."[^i2.202]
+When the news reached his father, he punished him, withheld food from him and forbade his brothers to speak to him, and Khālid stayed out of sight until he went out to al-Ḥabashah.[^i2.202] His father also beat him with a stick until he broke it on his head, and put him out of his house.[^b8.330] Once his father fell ill and swore that if Allāh raised him from his sickness, "the god of Ibn Abī Kabshah" would not be worshipped in the valley of Makkah. Khālid said: "O Allāh, do not raise him."[^i2.202]
 
 ## In al-Ḥabashah
 
-Khālid was among those who [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]], taking his wife with him.[^i2.202] [^i2.203] His daughter Amah, called Umm Khālid, and his son Saʿīd were his children by her;[^s2.409] Umm Khālid was born in al-Ḥabashah.[^i2.202] According to one report, the Prophet ﷺ sent him to the king of al-Ḥabashah with a group of Quraysh.[^i2.202]
+Khālid was among those who [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]], taking his wife with him.[^i2.202] [^i2.203] His daughter Amah and his son Saʿīd were his children by her.[^s2.409] Amah, known by her *kunyah* Umm Khālid, was born in al-Ḥabashah[^i2.202] and later married [[al-Zubayr b. al-ʿAwwām]] ﵁.[^i8.28] According to one report, the Prophet ﷺ sent Khālid to the king of al-Ḥabashah with a group of Quraysh.[^i2.202]
 
-There he acted for [[Umm Ḥabībah]] ﵂ in her marriage to the Prophet ﷺ: when the Negus (*al-Najāshī*) asked her to appoint someone to give her in marriage, she chose Khālid, her father's cousin.[^s11.196] He spoke before those present, and the dinars were handed to him.[^s11.195]
+There he acted for [[Umm Ḥabībah]] ﵂ in her marriage to the Prophet ﷺ. When the Negus (*al-Najāshī*) sent word to her to appoint someone to give her in marriage, she appointed Khālid,[^s11.194] her father's cousin.[^s11.196] He spoke before those present, and the dinars were handed to him.[^s11.195]
 
 ## Return to the Prophet ﷺ
 
@@ -66,11 +66,11 @@ He kept close to the Messenger of Allāh ﷺ.[^s11.382] Once he was waiting at t
 
 His daughter Umm Khālid related that she came to the Prophet ﷺ with her father, wearing a yellow shirt, and he said "*Sanah, sanah*", which means "good" in the language of al-Ḥabashah. She began to play with the seal of prophethood, and when her father rebuked her the Prophet ﷺ said: "Let her be."[^bukh3071]
 
-Abū Rāfiʿ had been a slave of Khālid's father. Khālid's brothers freed their shares in him, but Khālid was angry with [[Abū Rāfiʿ]] because he had wished to marry an *umm walad* of Abū Uḥayḥah and had disobeyed Khālid when forbidden. Khālid gave his own share to the Prophet ﷺ, who freed him.[^i7.114]
+Abū Rāfiʿ had been a slave of Khālid's father. Khālid's brothers freed their shares in him, and Khālid gave his own share to the Prophet ﷺ, who freed him.[^i7.114] In another report Khālid at first kept his share, being angry with Abū Rāfiʿ, who had wished to marry an *umm walad* of Abū Uḥayḥah and had disobeyed Khālid when forbidden. He refused the Prophet's ﷺ request to free, give away or sell it, but later regretted this and gave it to him. Ibn ʿAbd al-Barr judged the story not established by transmission and much confused.[^i7.114]
 
 ## Scribe of the Prophet ﷺ
 
-Khālid was among those who wrote for the Messenger of Allāh ﷺ,[^b8.345] and among those who wrote down the revelation.[^b8.322] It is said that he was the first to write *bismillāh al-raḥmān al-raḥīm*.[^s11.381] He wrote documents of grant for Rāshid b. ʿAbd al-Sulamī, for Ḥarām b. ʿAbd ʿAwf of [[Banū Sulaym]] and for Saʿīd b. Sufyān, and the document declaring Wajj inviolable,[^s11.382] as well as a document that was handed to Numayr b. Kharashah.[^s11.373]
+Khālid was among those who wrote for the Messenger of Allāh ﷺ,[^b8.345] and among those who wrote down the revelation.[^b8.322] It is said that he was the first to write *bismillāh al-raḥmān al-raḥīm*.[^s11.381] He wrote documents of grant for Rāshid b. ʿAbd al-Sulamī, for Ḥarām b. ʿAbd ʿAwf of [[Banū Sulaym]] and for Saʿīd b. Sufyān, and the document declaring Wajj inviolable,[^s11.382] as well as a document for [[Banū Thaqīf|Thaqīf]] that was handed to Numayr b. Kharashah.[^s11.373]
 
 When the [[Wafd Thaqīf|delegation of Thaqīf]] came, he went between them and the Messenger of Allāh ﷺ and wrote their document with his own hand. Until they accepted Islam, they would not eat the food sent to them from the Prophet ﷺ before Khālid had eaten of it.[^s6.296]
 
@@ -92,21 +92,23 @@ He is also reported to have been made governor of Ṣanʿāʾ and its districts 
 
 Khālid came from Yemen to [[al-Madīnah al-Munawwarah|Madīnah]] wearing a robe of silk brocade, and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ ordered those present to tear it off him. Angered, Khālid asked ʿAlī whether the sons of ʿAbd Manāf had been overcome in the matter of command. ʿAlī answered: "Do you see it as a contest, or as a caliphate?" Khālid said that no one with a better right than them should be overcome in it, and ʿUmar sharply told him to be silent. ʿUmar reported the words to Abū Bakr, who was not moved by them.[^b9.542]
 
-It is said that the first banner Abū Bakr tied was for Khālid, and that ʿUmar turned him from the appointment by reminding him of what Khālid had said.[^b9.542] Abū Bakr removed him from Syria and put him over Taymāʾ, to stay there with the Muslims who were with him until further orders.[^b9.542] [^b9.543] It is also reported that Abū Bakr put him in command on the borderlands of Syria during the Riddah.[^i2.203] Jarīr b. ʿAbdullāh al-Bajalī was sent with him to Syria and asked his leave to go back and gather his people of Bajīlah.[^b9.524]
+In the year 13 of the [[al-Hijrah ilā al-Madīnah|hijrah]] Abū Bakr was resolved to gather armies and send them to Syria.[^b9.541] It is said that the first banner he tied was for Khālid, and that ʿUmar turned him from the appointment by reminding him of what Khālid had said.[^b9.542] Abū Bakr removed him from Syria and put him over Taymāʾ, to stay there with the Muslims who were with him until further orders.[^b9.542] [^b9.543] It is also reported that Abū Bakr put him in command on the borderlands of Syria during the Riddah.[^i2.203] Jarīr b. ʿAbdullāh al-Bajalī was sent with him to Syria and asked his leave to go back and gather his people of Bajīlah.[^b9.524]
 
 At Taymāʾ a large force of Romans and Christian Arabs gathered against him. When he advanced they scattered, many of them accepted Islam, and he sent word of the victory to Abū Bakr,[^b9.544] who ordered him to press on and reinforced him with al-Walīd b. ʿUqbah, [[ʿIkrimah b. Abī Jahl]] ﵁ and others.[^b9.544] Near Ābil he defeated a Roman commander named Bāhān and pursued him towards Damascus.[^b9.544] [^b9.545] Racing ahead in search of distinction, he reached Marj al-Ṣuffar, where Bāhān's outposts closed round him and cut off his road. Khālid fled as far as Dhū al-Marwah.[^b9.545] Abū Bakr later allowed him to enter Madīnah, saying: "ʿUmar knew Khālid better."[^b9.545]
 
 ## Death
 
-In the year 13 of the [[al-Hijrah ilā al-Madīnah|hijrah]] Abū Bakr was resolved to gather armies and send them to Syria.[^b9.541] According to one account, Khālid married [[Umm Ḥakīm bint al-Ḥārith]] ﵂, the widow of ʿIkrimah. At Marj al-Ṣuffar he wished to consummate the marriage; she asked him to wait until Allāh had routed the enemy's forces, but he said that his soul told him he would be killed. The marriage was consummated at a bridge afterwards called the Bridge of Umm Ḥakīm, and in the morning he gave a wedding feast. The Romans came upon them before the meal was over, and Khālid was martyred in the fighting.[^i8.379]
+According to one account, Khālid married [[Umm Ḥakīm bint al-Ḥārith]] ﵂, the widow of ʿIkrimah. At Marj al-Ṣuffar he wished to consummate the marriage; she asked him to wait until Allāh had routed the enemy's forces, but he said that his soul told him he would be killed. The marriage was consummated at a bridge afterwards called the Bridge of Umm Ḥakīm, and in the morning he gave a wedding feast. The Romans came upon them before the meal was over, and Khālid was martyred in the fighting.[^i8.379]
 
 ## Disputed points
 
-**His place among the first Muslims.** It is said that he was the fourth or fifth to accept Islam.[^i2.202] His daughter Umm Khālid counted him fifth, after Abū Bakr, ʿAlī, [[Zayd b. Ḥārithah]] and [[Saʿd b. Abī Waqqāṣ]].[^i2.203] It is also said that he accepted Islam after Abū Bakr and was the third in Islam,[^s11.381] while Ḍamrah b. Rabīʿah held that he accepted it together with Abū Bakr.[^i2.203] Other reports put him before ʿAlī,[^s2.304] among them one in which Khālid says so himself and adds that he was afraid of his father,[^i2.203] and it has been said that he was before Abū Bakr.[^s2.311] A report from Umm Khālid that he was the first of all to accept Islam rests, in al-Dāraquṭnī's judgement, on [[al-Wāqidī]] alone.[^i2.203]
+**His place among the first Muslims.** It is said that he was the fourth or fifth to accept Islam.[^i2.202] His daughter Umm Khālid counted him fifth, after Abū Bakr, ʿAlī, [[Zayd b. Ḥārithah]] and [[Saʿd b. Abī Waqqāṣ]].[^i2.203] It is also said that he accepted Islam after Abū Bakr and was the third in Islam,[^s11.381] while Ḍamrah b. Rabīʿah held that he accepted it together with Abū Bakr.[^i2.203] Other reports put him before ʿAlī,[^s2.304] among them one in which Khālid says so himself and adds that he was afraid of his father,[^i2.203] and it has been said that he was before Abū Bakr.[^s2.311] A report from Umm Khālid that he was the first of all to accept Islam was, in al-Dāraquṭnī's judgement, transmitted by Ismāʿīl b. Ibrāhīm b. ʿUqbah alone, and from him only by [[al-Wāqidī]].[^i2.203]
 
 **The emigration.** [[Ibn Isḥāq]] and others place him in the first emigration to al-Ḥabashah.[^i2.203] He is also said to have gone in the second emigration and stayed there some ten years or more.[^s11.382]
 
 **His wife's name.** Ibn Isḥāq calls her Umayyah bint Khālid b. Asʿad b. ʿĀmir, of [[Banū Khuzāʿah|Khuzāʿah]].[^i2.203] She is also called Umayyah bint Khalaf,[^s2.409] and her name is given as Umaymah, Amīnah or Humaynah.[^s2.311]
+
+**Who concluded Umm Ḥabībah's marriage.** Khālid is named as the one who concluded the contract.[^b8.330] [^s11.196] It is also reported that it was [[ʿUthmān b. ʿAffān]] ﵁.[^i8.141] Al-Ṣāliḥī rejects this as incorrect, on the ground that ʿUthmān had returned from al-Ḥabashah before [[Ghazwat Badr al-Kubrā|Badr]]. It is also said that the Negus himself concluded it, having accepted Islam.[^s11.196]
 
 **Leaving Yemen.** In one account he remained with Farwah in his land until the Prophet ﷺ died.[^s6.393] According to Sayf b. ʿUmar, he returned to Madīnah when al-Aswad al-ʿAnsī took Ṣanʿāʾ and gained control of all Yemen.[^b9.429] [^b9.430]
 
@@ -134,8 +136,9 @@ In the year 13 of the [[al-Hijrah ilā al-Madīnah|hijrah]] Abū Bakr was resolv
 [^s6.386]: *Subul al-Hudā*, 6:386.
 [^s6.393]: *Subul al-Hudā*, 6:393.
 [^s11.146]: *Subul al-Hudā*, 11:146, from ʿAbdullāh b. Muḥammad b. ʿAqīl and Ibn Isḥāq.
+[^s11.194]: *Subul al-Hudā*, 11:194, from Ibn al-Jawzī.
 [^s11.195]: *Subul al-Hudā*, 11:195.
-[^s11.196]: *Subul al-Hudā*, 11:196, from al-Bayhaqī.
+[^s11.196]: *Subul al-Hudā*, 11:196.
 [^s11.339]: *Subul al-Hudā*, 11:339, from *Zād al-Maʿād*.
 [^s11.373]: *Subul al-Hudā*, 11:373.
 [^s11.381]: *Subul al-Hudā*, 11:381.
@@ -143,7 +146,9 @@ In the year 13 of the [[al-Hijrah ilā al-Madīnah|hijrah]] Abū Bakr was resolv
 [^i2.202]: *al-Iṣābah*, no. 2172 (2:202).
 [^i2.203]: *al-Iṣābah*, no. 2172 (2:203).
 [^i2.204]: *al-Iṣābah*, no. 2172 (2:204).
-[^i7.114]: *al-Iṣābah*, 7:114, from Muṣʿab al-Zubayrī.
+[^i7.114]: *al-Iṣābah*, 7:114.
+[^i8.28]: *al-Iṣābah*, no. 10840 (8:28).
+[^i8.141]: *al-Iṣābah*, no. 11191 (8:141).
 [^i8.379]: *al-Iṣābah*, no. 11984 (8:379), from Abū ʿUmar.
 [^b8.322]: *al-Bidāyah wa-l-Nihāyah*, 8:322, from Abū Bakr b. Abī Shaybah.
 [^b8.329]: *al-Bidāyah wa-l-Nihāyah*, 8:329.
