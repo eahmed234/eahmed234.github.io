@@ -8,6 +8,14 @@
 
 ## Ṣaḥīḥayn
 
+### K3886.01 · matn · plain
+> لما كذبني قريش، قمت في الحجر، فجلا الله لي بيت المقدس، فطفقت أخبرهم عن آياته وأنا أنظر إليه
+Jābir b. ʿAbdillāh: the Prophet ﷺ said: "When Quraysh called me a liar, I stood in al-Ḥijr, and Allāh disclosed Bayt al-Maqdis to me, and I began to tell them of its signs while looking at it."
+
+### K4710.01 · matn · plain
+> لما كذبني قريش، حين أسري بي إلى بيت المقدس
+In another route of the same report: "When Quraysh called me a liar, when I was taken by night to Bayt al-Maqdis".
+
 ### K918.01 · matn · plain
 > سمع جابر بن عبد الله قال: «كان جذع يقوم إليه النبي صلى الله عليه وآله وسلم، فلما وضع له المنبر، سمعنا للجذع مثل أصوات العشار
 Jābir b. ʿAbdillāh said: there was a trunk by which the Prophet ﷺ used to stand; when the pulpit was set up for him, we heard from the trunk something like the sounds of pregnant she-camels (*ʿishār*).

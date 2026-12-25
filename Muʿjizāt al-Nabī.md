@@ -17,7 +17,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (9:447–525); Ṣaḥīḥ al-B
 
 *The signs reported of the Prophet ﷺ in water, food, trees, stones and animals*
 
-The miracles of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ reported by his Companions include water welling from between his fingers, a little food or water sufficing large numbers of people, a palm trunk that cried out when he left it, trees that moved at his word, mountains that shook beneath him and animals that submitted to him.[^bukh3572][^musl2040][^bukh2095][^musl3012][^bukh3686][^s9.510] Among them too is the [[Inshiqāq al-Qamar|splitting of the moon]] in two in his time, at which he said: "Bear witness."[^bukh3636] The reports differ widely in strength: some are in [[al-Bukhārī]] and [[Muslim]], and others have been judged weak or even forged.[^s9.492][^s9.521]
+The miracles of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ reported by his Companions include water welling from between his fingers, a little food or water sufficing large numbers of people, a palm trunk that cried out when he left it, trees that moved at his word, mountains that shook beneath him and animals that submitted to him.[^bukh3572][^musl2040][^bukh2095][^musl3012][^bukh3686][^s9.510] Among them too is the [[Inshiqāq al-Qamar|splitting of the moon]] in two in his time, at which he said: "Bear witness."[^bukh3636] When [[Quraysh]] called him a liar over the night journey to [[Bayt al-Maqdis]], Allāh showed it to him, and he told them of its signs as he looked at it.[^bukh3886][^bukh4710] The reports differ widely in strength: some are in [[al-Bukhārī]] and [[Muslim]], and others have been judged weak or even forged.[^s9.492][^s9.521]
 
 ## The revelation
 
@@ -27,7 +27,7 @@ The Prophet ﷺ said that every prophet had been given signs such that people be
 
 [[Anas b. Mālik]] ﵁ related that the time of the afternoon prayer came while the Prophet ﷺ was at al-Zawrāʾ, a place in [[al-Madīnah al-Munawwarah|Madīnah]] near the mosque, and the people could find no water for ablution. He put his hand in a vessel, water sprang from between his fingers, and all of them made ablution. Asked their number, Anas said they were about three hundred.[^bukh3572][^musl2279][^s9.452] Another report of his names no place, and there he estimated them at between sixty and eighty.[^musl2279] Of a separate story, an outing with some of his Companions, Anas said that they were seventy or eighty.[^s9.448]
 
-[[Jābir b. ʿAbdillāh]] ﵄ told of the day of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when the people were thirsty and the only water was in a small leather vessel before the Prophet ﷺ. He put his hand in it, and water gushed between his fingers like springs, so that they drank and made ablution. "Had we been a hundred thousand it would have sufficed us," Jābir said; "we were fifteen hundred."[^bukh3576][^bukh4152] Jābir also saw water well from between his fingers on a journey on which not a drop could be found but a trace in an old water-skin: it filled a large bowl, and the people drank their fill.[^musl3012] [[ʿAbdullāh b. Masʿūd]] ﵁ related a similar occasion, on which the Prophet ﷺ called the people to "the blessed water".[^s9.447]
+[[Jābir b. ʿAbdillāh]] ﵄ told of the day of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], when the people were thirsty and the only water was in a small leather vessel before the Prophet ﷺ. He put his hand in it, and water gushed between his fingers like springs, so that they drank and made ablution. "Had we been a hundred thousand it would have sufficed us," Jābir said; "we were fifteen hundred."[^bukh3576][^bukh4152] Jābir also saw water well from between his fingers on a journey on which not a drop could be found but a trace in an old water-skin: it filled a large bowl, and the people drank their fill.[^musl3013] [[ʿAbdullāh b. Masʿūd]] ﵁ related a similar occasion, on which the Prophet ﷺ called the people to "the blessed water".[^s9.447]
 
 Abū al-ʿAbbās al-Qurṭubī held that the event was repeated in several places before large gatherings, and that its many routes together give the certainty of mass transmission (*tawātur*) in meaning.[^s9.447] Al-Muzanī considered it a greater miracle than the water that came from the rock when Mūsā ﷺ struck it, since water is known to come out of stone but not from between flesh and blood.[^s9.447]
 
@@ -71,7 +71,7 @@ On a journey the Prophet ﷺ could find nothing to screen himself while relievin
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ related, in a report al-Tirmidhī graded sound, that a Bedouin asked how he might know that he was the Messenger of Allāh. The Prophet ﷺ called a date-cluster down from a palm, and it came to him and returned at his word, whereupon the man believed.[^s9.499] In another report, from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ and also graded sound, a tree came at his call, testified three times to the truth of what he said and went back to its place.[^s9.499] Ibn Masʿūd said that a tree had informed the Prophet ﷺ of the jinn on the night they listened to the Qurʾān.[^s9.501]
 
-[[Salmān al-Fārisī]] ﵁ had contracted with his owners to buy his freedom by planting palms. The Prophet ﷺ planted all the palms but one, which ʿUmar planted, and they bore within the year except that one; the Prophet ﷺ then planted it with his own hand, and it bore that year.[^s9.502] He also gave Salmān a piece of gold the size of a hen's egg for his debt, turning it over on his tongue. Salmān swore that had he weighed out forty *ūqiyah* (ounces) from it to his creditors, as much as he paid them would still have remained with him.[^s9.504]
+[[Salmān al-Fārisī]] ﵁ had contracted with his owners to buy his freedom by planting palms. The Prophet ﷺ planted all the palms but one, which ʿUmar planted, and they bore within the year except that one; the Prophet ﷺ then planted it with his own hand, and it bore that year.[^s9.502] He also gave Salmān a piece of gold the size of a hen's egg for his debt, turning it over on his tongue.[^s9.504] Salmān swore that he weighed out forty *ūqiyah* (ounces) from it to his creditors and paid them, and that as much as he gave them still remained with him.[^s1.109]
 
 ## Mountains, stones and other lifeless things
 
@@ -140,7 +140,9 @@ He took [[al-Ḥasan b. ʿAlī|al-Ḥasan]] ﵁ up on the pulpit one day and sai
 [^bukh3629]: *Ṣaḥīḥ al-Bukhārī*, no. 3629.
 [^bukh3636]: *Ṣaḥīḥ al-Bukhārī*, no. 3636.
 [^bukh3686]: *Ṣaḥīḥ al-Bukhārī*, no. 3686.
+[^bukh3886]: *Ṣaḥīḥ al-Bukhārī*, no. 3886.
 [^bukh4053]: *Ṣaḥīḥ al-Bukhārī*, no. 4053.
+[^bukh4710]: *Ṣaḥīḥ al-Bukhārī*, no. 4710.
 [^bukh4150]: *Ṣaḥīḥ al-Bukhārī*, no. 4150.
 [^bukh4151]: *Ṣaḥīḥ al-Bukhārī*, no. 4151.
 [^bukh4152]: *Ṣaḥīḥ al-Bukhārī*, no. 4152.
@@ -152,6 +154,8 @@ He took [[al-Ḥasan b. ʿAlī|al-Ḥasan]] ﵁ up on the pulpit one day and sai
 [^musl2280]: *Ṣaḥīḥ Muslim*, no. 2280.
 [^musl2417]: *Ṣaḥīḥ Muslim*, no. 2417.
 [^musl3012]: *Ṣaḥīḥ Muslim*, no. 3012.
+[^musl3013]: *Ṣaḥīḥ Muslim*, no. 3013.
+[^s1.109]: *Subul al-Hudā*, 1:109, from Aḥmad, Ibn Saʿd and others.
 [^s4.368]: *Subul al-Hudā*, 4:368.
 [^s9.447]: *Subul al-Hudā*, 9:447.
 [^s9.448]: *Subul al-Hudā*, 9:448.
