@@ -3562,3 +3562,42 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S6.123.15–.18 — not clear where Ibn Isḥāq's words end; reading taken: only .15 is attributed to him, the rest stand as the chapter's narrative
 - 2026-12-24 · ledger · S6.124.14 — the subject of «فلما حاذى الخشبة» is unnamed and «وخرجا» is dual; reading taken: "he", no name added in the entry
 - 2026-12-24 · ledger · S6.124.18 — «وأحمد بن عمرو», likely «وأحمد عن عمرو»; reading taken: kept as printed
+
+## Libās al-Nabī
+- 2026-12-24 · ledger · S7.271.01 — «كساها عليا قلنسوة», the last word has no clear construction; reading taken: he gave al-Saḥāb to ʿAlī to wear, the word "cap" left unexplained
+- 2026-12-24 · ledger · S7.272.04 — «عمر بن حريث» printed beside «عمرو بن حريث»; reading taken: ʿAmr b. Ḥurayth
+- 2026-12-24 · ledger · S7.276.07 — where the words of Zād al-Maʿād end before «قلت»; reading taken: everything up to «قلت» is his, the reconciliation after it al-Ṣāliḥī's
+- 2026-12-24 · ledger · S7.277.07 — «المراد بالذؤابة ههنا القامة» has no clear sense; reading taken: left untranslated, not to be used in a note
+- 2026-12-24 · ledger · S7.280.01 — the page opens mid-sentence («بأنه لم يرخ العذبة») after «على تقدير صحته»; reading taken: not to be used to say who did not let the tail hang
+- 2026-12-24 · ledger · S7.280.10 — the numbering of the tanbīhāt passes from seventh to ninth; reading taken: nothing inferred
+- 2026-12-24 · ledger · S7.288.04 — «أمامة بن زيد», apparently a misprint; reading taken: kept as printed, a note should name no reporter
+- 2026-12-24 · ledger · S7.290.07 — the list of Companions who covered the head («وعمر بن الخطاب», «وعثمان») is printed as loose items; reading taken: each is supported only by the report that follows the name
+- 2026-12-24 · ledger · S7.295.01 — «معاوية بن مرة» printed, the same father appearing as «قرة بن إياس»; reading taken: kept as printed, a note should name Qurrah only from S7.295.06
+- 2026-12-24 · ledger · S7.295.05 — ʿĀʾishah's report of the two thick garments breaks off before any answer; reading taken: only her remark
+- 2026-12-24 · ledger · S7.296.02 — where Ibn Ḥajar's words on Qurrah's report end; reading taken: the whole sentence is his
+- 2026-12-24 · ledger · S7.297.08 — Asmāʾ's client is named «عبد الله»; reading taken: as printed
+- 2026-12-24 · ledger · S7.298.06 — the bedouin was given the jubbah at once, while other reports have a replacement still being woven at the death; reading taken: each as printed
+- 2026-12-24 · ledger · S7.301.05 — where al-Nawawī's words end before al-Bayhaqī; reading taken: the group's view and the mention of the Ṣaḥīḥayn are his
+- 2026-12-24 · ledger · S7.301.08 — ʿAlī's «نهاني» breaks off; reading taken: no object supplied
+- 2026-12-24 · ledger · S7.305.11 — Mālik's report has «قالت» with no narrator; reading taken: no narrator named
+- 2026-12-24 · ledger · S7.306.02 — «لما نزل رسول الله … إلى حذيفة» is corrupt; reading taken: the report of the final illness, to be checked against al-Bukhārī before use
+- 2026-12-24 · ledger · S7.306.05 — Ibn al-Ghasīl's report: six sons announced and five named, a garbled sentence on al-Haytham; reading taken: the five named
+- 2026-12-24 · ledger · S7.307.01 — «بمعدموق» and «مبرور الأزدي»; reading taken: kept as printed
+- 2026-12-24 · ledger · S7.312.11 — «عامر بن عمرو الذي»; reading taken: ʿĀmir b. ʿAmr
+- 2026-12-24 · ledger · S7.314.04 — «جبرة» for ḥibarah; reading taken: ḥibarah
+- 2026-12-24 · ledger · S7.315.08 — «العسير», explained on the page as saffron; reading taken: saffron
+- 2026-12-24 · ledger · S7.317.02 — the isnād remark on Diḥyah's report is garbled; reading taken: only the verdict that the remaining narrators are trustworthy
+- 2026-12-24 · ledger · S7.318.02 — the grader is printed «الحافظ ابن الحسن بن الهيثمي»; reading taken: al-Haythamī
+- 2026-12-24 · ledger · S7.320.08 — «عند قدومه», perhaps «قدمه»; reading taken: left in Arabic, not to be used in a note
+- 2026-12-24 · ledger · S7.320.10 — «النضر» as the transmitter; reading taken: kept as printed
+- 2026-12-24 · ledger · S7.322.03 — the gloss «ما يتوكأ عليه كالعصا» belongs to the noun mikhṣarah, not the sandal's mukhaṣṣarah; reading taken: not to be used to describe the sandal
+- 2026-12-24 · ledger · S7.325.03 — a report of the ring on the left little finger is attached to ʿAlī's report of the right; reading taken: its narrator unnamed
+- 2026-12-24 · ledger · S7.329.03 — the speaker of «وقال» and the sentence after it on the narrators from al-Zuhrī are unclear; reading taken: as printed, a note names no speaker
+- 2026-12-24 · ledger · S7.329.08 — the note's `primary_source` ends at 7:329, but further chapters on his ring (silver, engraving, the ring of iron, its loss) follow from 7:330; reading taken: not ledgered, the chapter marked DONE at 7:329
+
+## Libās al-Nabī
+- 2026-12-24 · rewrite · S7.324.07 — two years of ʿUthmān's rule before the ring was lost, against six in reports on 7:331 and 7:334 (not ledgered); reading taken: "In this account, after two years"
+- 2026-12-24 · rewrite · S7.306.02 — the report of the khamīṣah drawn over his face in the final illness is garbled in print; reading taken: left out
+- 2026-12-24 · rewrite · alias "The Prophet's Ring" — names one part of the note's subject rather than the note; reading taken: kept as a search alias
+- 2026-12-24 · verify · S7.301.04 — al-Nawawī is printed as saying «جميع العلماء» permitted safflower dye, beside «وقال جماعة» that it is mildly disliked (perhaps «جمهور»); reading taken: "all", as printed, with the group beside it
+- 2026-12-24 · fix · S7.326.11 — «لا يثبت هذا، ولكن يمينه أكثر»: «هذا» may be the report that he moved the ring from right to left, or the matter asked about; reading taken: Abū Zurʿah's words quoted as they stand, "this is not established", without saying what "this" is
