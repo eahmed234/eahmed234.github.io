@@ -68,6 +68,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-01 · backlog · S6.66.01 vs M677.03 (editor's note) — location of Biʾr Maʿūnah: *Subul* «موضع في بلاد هذيل بين مكة وعسفان», Muslim's editor «في أرض بني سليم، فيما بين مكة والمدينة»; two books differ; reading taken: both given, as a dispute.
 - 2026-12-01 · backlog · M677.07 vs M677.04–06 — qunūt «قبل الركوع» against «بعد الركوع», both from Anas in Muslim; reading taken: both reported.
 - 2026-12-01 · backlog · S6.58.19–20, S6.59.07–08 — the subject of «فاتبعوا أثره حتى وجدوا القوم» and who «الآخر» is in the dialogue are not stated; reading taken: no speaker named, the track-following clause omitted.
+- 2026-12-25 · fix · S 6:66 — ledger has no entry for «وليس ذلك مناقضا لقبوله هدية النجاشي والمقوقس وأكيد لأنهم أهل كتاب»; reading taken: the note says refusing the gift does not conflict with accepting those of the Negus, al-Muqawqis and Ukaydir (printed «أكيد»), since they were People of the Book.
 
 ## al-Mundhir b. ʿAmr
 
