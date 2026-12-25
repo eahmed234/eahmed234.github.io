@@ -4571,3 +4571,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I8.114.03 — Ibn al-Kalbī's lineage is printed «ثعلبة بن مالك الدخشم»; reading taken: given as printed
 - 2026-12-25 · rewrite · I8.115.10 — «فليطعم ستين مسكينا وسقا بعذق من تمر» is unclear; reading taken: "feed sixty poor people", no measure named
 - 2026-12-25 · rewrite · I8.116.20 — whether «وخليد ضعيف سيئ الحفظ» is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "a weak narrator", no speaker named
+
+## Kisrā
+- 2026-12-25 · verify · S11.362.01 — Subul 11:362 quotes al-Bukhārī with words naming al-Mundhir b. Sāwā as Kisrā's deputy that al-Bukhārī 4424 does not have; reading taken: the identification is cited to Subul alone
