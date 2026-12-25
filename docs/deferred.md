@@ -4137,3 +4137,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · K4917.01 — *Subul* 2:467 quotes al-Bukhārī and others with words about *zanīm* that no. 4917 does not print; reading taken: only the words printed at no. 4917, naming no one
 - 2026-12-25 · rewrite · S10.254.03, S2.461.01 — whether al-Ḥārith b. ʿAyṭalah al-Sahmī (10:254, dies of yellow water) is al-Ḥārith b. Qays, Ibn al-ʿAnṭalah (2:461, dies after salted fish); reading taken: each given under the name as printed, not identified
 - 2026-12-25 · rewrite · S2.462.17 — al-Ḥakam "remained outside it until ʿUmar died" is as printed, though the end of the banishment may be misprinted; reading taken: as printed
+## al-Bakkāʾūn
+- 2026-12-25 · ledger · K4415.01, K6718.01 — no report of Abū Mūsā calls him or the Ashʿarīs the weepers or cites Q 9:92, though *Subul* 5:440 prints it within the account of the weepers; reading taken: the reports are told as the Ashʿarīs' own request, and they are not called weepers or counted among them
+- 2026-12-25 · rewrite · S5.439.02 — «إني لأجد الرهط الذين ذكر الله تعالى» (Ibn Mughaffal) does not clearly say whether he counts himself among the group; reading taken: the report is left out of the note
+- 2026-12-25 · verify · S5.439.04 — «والذي اتفق عليه القرظي وابن عقبة: عمرو بن عنمة … وعبد الله بن عمرو المزني»: the singular «والذي» leaves it unclear whether the two agree on ʿAbdullāh b. ʿAmr also; reading taken: only ʿAmr b. ʿAnamah is attributed to them
+- 2026-12-25 · verify · S5.439.03 — «ابن عمر» beside al-Quraẓī may be Muḥammad b. ʿUmar (al-Wāqidī); reading taken: "Ibn ʿUmar" as printed, not linked
+- 2026-12-25 · fix · S 5:439 (S5.439.03) — «القرظي وابن عمر»: «ابن عمر» is probably Muḥammad b. ʿUmar (cf. «رواية يونس وابن عمر» on the same page), but the page does not say so; reading taken (replaces the line above): al-Quraẓī is "among those who name" Salamah b. Ṣakhr, and the second name is left out
+- 2026-12-25 · fix · S 5:439 (S5.439.14) — the print has «عبلة بن زيد» in the story of the charity, against «علبة» at 5:438 and 5:485; no ruling covers it; reading taken: the note keeps ʿUlbah b. Zayd
