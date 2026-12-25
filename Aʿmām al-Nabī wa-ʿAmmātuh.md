@@ -103,7 +103,7 @@ Barrah was married to Abū Ruhm b. ʿAbd al-ʿUzzā al-ʿĀmirī and after him t
 
 ### Arwā
 
-Arwā bore Ṭulayb to ʿUmayr b. Quṣayy and was later married to Kaladah b. ʿAbd Manāf b. ʿAbd al-Dār.[^s11.86] Ṭulayb ﵁ accepted Islam in the house of al-Arqam and then urged her to follow. She pronounced the testimony of faith and afterwards supported the Prophet ﷺ with her words and urged others to aid him. Ṭulayb emigrated to al-Ḥabashah and to Madīnah, was present at Badr and died a martyr without descendants at Ajnādayn, or, as it is said, at al-Yarmūk.[^s11.87]
+Arwā bore Ṭulayb to ʿUmayr b. Quṣayy b. Wahb b. ʿAbd Quṣayy and was later married to Kaladah b. ʿAbd Manāf b. ʿAbd al-Dār.[^s11.86] Ṭulayb ﵁ accepted Islam in the house of al-Arqam and then urged her to follow. She pronounced the testimony of faith and afterwards supported the Prophet ﷺ with her words and urged others to aid him. Ṭulayb emigrated to al-Ḥabashah and to Madīnah, was present at Badr and died a martyr without descendants at Ajnādayn, or, as it is said, at al-Yarmūk.[^s11.87]
 
 ## Which of the aunts accepted Islam
 
