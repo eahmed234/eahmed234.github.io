@@ -892,7 +892,7 @@ Al-Barāʾ b. ʿĀzib: the Messenger of Allāh ﷺ used to make *qunūt* in the 
 
 ### M679.01 · matn · plain
 > اللهم! العن بني لحيان ورعلا وذكوان. وعصية عصوا الله ورسوله غفار غفر الله لها. وأسلم سالمها الله
-Khufāf b. Īmāʾ al-Ghifārī: the Messenger of Allāh ﷺ said in a prayer: "O Allāh, curse Banū Liḥyān, Riʿl, Dhakwān and ʿUṣayyah, who disobeyed Allāh and His Messenger. Ghifār, may Allāh forgive them; Aslam, may Allāh keep them safe."
+Khufāf b. Īmāʾ al-Ghifārī: the Messenger of Allāh ﷺ said in a prayer: "O Allāh, curse Banū Liḥyān, Riʿl and Dhakwān. ʿUṣayyah disobeyed Allāh and His Messenger. Ghifār, may Allāh forgive them; Aslam, may Allāh keep them safe."
 
 ### M679.02 · matn · plain
 > ركع رسول الله صلى الله عليه وآله وسلم ثم رفع رأسه فقال

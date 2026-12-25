@@ -4571,3 +4571,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I8.114.03 — Ibn al-Kalbī's lineage is printed «ثعلبة بن مالك الدخشم»; reading taken: given as printed
 - 2026-12-25 · rewrite · I8.115.10 — «فليطعم ستين مسكينا وسقا بعذق من تمر» is unclear; reading taken: "feed sixty poor people", no measure named
 - 2026-12-25 · rewrite · I8.116.20 — whether «وخليد ضعيف سيئ الحفظ» is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "a weak narrator", no speaker named
+
+## Banū Liḥyān
+- 2026-12-25 · verify · S 6:39, 6:36, 6:40 — al-Rajīʿ is dated Ṣafar of year three, yet one account puts it after the killing of Sufyān b. Khālid, whose slayer set out in Muḥarram at the head of thirty-five months (year four by month count); reading taken: year three as printed at 6:39, the other date not given
+- 2026-12-25 · verify · M 679 — whether ʿUṣayyah is inside the curse in «العن بني لحيان ورعلا وذكوان. وعصية عصوا الله ورسوله»; reading taken: the curse names the first three, then "ʿUṣayyah have disobeyed Allāh and His Messenger"

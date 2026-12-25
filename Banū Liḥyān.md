@@ -22,7 +22,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (5:30–31; 6:36–42, 50–51, 
 
 *The clan of Hudhayl that attacked the party of al-Rajīʿ*
 
-Banū Liḥyān were a clan of [[Banū Hudhayl|Hudhayl]].[^bukh4086] They pursued and fought a party sent by the Prophet ﷺ and led by [[ʿĀṣim b. Thābit]] ﵁,[^bukh4086] an event known as [[Sariyyat al-Rajīʿ|the expedition of al-Rajīʿ]].[^s6.65] The Prophet ﷺ supplicated against them,[^musl679] and later marched out against them, but they fled to the mountain tops.[^s5.30]
+Banū Liḥyān were a clan of [[Banū Hudhayl|Hudhayl]].[^bukh4086] They pursued and fought a party sent by the Prophet ﷺ and led by [[ʿĀṣim b. Thābit]] ﵁,[^bukh4086] an event known as [[Sariyyat al-Rajīʿ|the expedition of al-Rajīʿ]].[^s6.65] The Prophet ﷺ supplicated against them,[^musl679] and marched out against them, but they fled to the mountain tops.[^s5.30]
 
 ## Lineage and territory
 
@@ -44,17 +44,17 @@ Hudhayl wanted to take ʿĀṣim's head and sell it to Sulāfah bint Saʿd, who 
 
 ## The supplication against them
 
-Khufāf b. Īmāʾ al-Ghifārī reported that the Prophet ﷺ said in a prayer: "O Allāh, curse Banū Liḥyān, Riʿl, Dhakwān and ʿUṣayyah, who have disobeyed Allāh and His Messenger."[^musl679]
+Khufāf b. Īmāʾ al-Ghifārī reported that the Prophet ﷺ said in a prayer: "O Allāh, curse Banū Liḥyān, Riʿl and Dhakwān. ʿUṣayyah have disobeyed Allāh and His Messenger."[^musl679]
 
 [[Anas b. Mālik]] ﵁ reported that Riʿl, Dhakwān, ʿUṣayyah and Banū Liḥyān asked the Prophet ﷺ for help against an enemy, and he sent them seventy of the [[al-Anṣār|Anṣār]] known as the reciters, who were treacherously killed at [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]]. The Prophet ﷺ then made *qunūt* (supplication in the prayer) for a month against these clans in the dawn prayer.[^bukh4090] In another report he supplicated against them for forty mornings.[^bukh2801]
 
 ## The Prophet's expedition against them
 
-The Prophet ﷺ grieved intensely for ʿĀṣim, Khubayb and their companions. In [[Ghazwat Banī Liḥyān|the expedition against Banū Liḥyān]] he gave out that he was heading for al-Shām, so as to take them by surprise, and set out with two hundred men and twenty horses. He hurried to Baṭn Ghurān, where his companions had been struck down, and prayed for them. Banū Liḥyān heard of his approach and fled to the mountain tops. He stayed a day or two and sent detachments in every direction, but none of the clan was caught.[^s5.30] [[Kaʿb b. Mālik]] ﵁ composed verses on the expedition, likening them to hyraxes that had slipped away into the mountain clefts.[^s5.30]
+The Prophet ﷺ grieved intensely for ʿĀṣim, Khubayb and their companions. In [[Ghazwat Banī Liḥyān|the expedition against Banū Liḥyān]] he gave out that he was heading for al-Shām, so as to take them by surprise, and set out with two hundred men and twenty horses. He hurried to Baṭn Ghurān, where his companions had been struck down, and prayed for them. Banū Liḥyān heard of his approach and fled to the mountain tops. He stayed a day or two and sent detachments in every direction, but none of the clan was caught.[^s5.30] [[Kaʿb b. Mālik]] ﵁ composed verses on the expedition, likening them to hyraxes that had made their way into winding clefts with no way out.[^s5.30]
 
-## Later mentions
+## Other reports
 
-The Prophet ﷺ sent a force to Banū Liḥyān, saying: "Let one of every two men go out, and the reward is between them."[^musl1896] He also ruled that a *ghurrah*, a male or female slave, was due for the unborn child of a woman of Banū Liḥyān who had been miscarried dead.[^musl1681]
+The Prophet ﷺ sent a force to Banū Liḥyān, saying: "Let one of every two men go out, and the reward is between them."[^musl1896] He also ruled that a *ghurrah*, a male or female slave, was due for the child of a woman of Banū Liḥyān that had been miscarried dead.[^musl1681]
 
 ## Points of dispute
 
