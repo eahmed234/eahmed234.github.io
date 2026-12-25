@@ -76,7 +76,7 @@ When the Prophet ﷺ returned, more than eighty of those who had stayed behind m
 
 The Muslims were forbidden to speak to the three. Kaʿb, the youngest and hardiest of them, still attended the prayer and walked in the markets, but no one spoke to him, and even his cousin [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ did not return his greeting. A letter from the king of Ghassān invited him to join them, and he burned it in an oven. After forty nights he was ordered to keep away from his wife, and he sent her to her family.[^bukh4418]
 
-After the dawn prayer on the morning of the fiftieth night, as he sat on the roof of a house, he heard a crier on Mount Salʿ shouting, "O Kaʿb b. Mālik, rejoice!" He fell prostrate, then gave the bearer of the news his two garments, the only ones he owned that day, and borrowed two others. Ṭalḥah hurried to congratulate him, and Kaʿb never forgot it. The Prophet ﷺ, his face shining with joy, told him to rejoice in the best day that had passed over him since his mother bore him, and said that the good news was from Allāh.[^bukh4418] During the night [[Umm Salamah]] ﵂ had asked whether they should give Kaʿb the news, and the Prophet ﷺ replied that people would then crowd them and keep them from sleep.[^s5.476]
+After the dawn prayer on the morning of the fiftieth night, as he sat on the roof of a house, he heard a crier on Mount Salʿ shouting, "O Kaʿb b. Mālik, rejoice!" He fell prostrate, then gave the bearer of the news his two garments, the only ones he owned that day, and borrowed two others. Ṭalḥah hurried to congratulate him, and Kaʿb never forgot it. The Prophet ﷺ, his face shining with joy, told him to rejoice in the best day that had passed over him since his mother bore him, and said that the good news was from Allāh.[^bukh4418] During the night [[Umm Salamah]] ﵂ had asked whether they should give Kaʿb the news, and the Prophet ﷺ replied that people would then crowd them and keep them from sleep.[^bukh4677]
 
 Kaʿb offered to give up his wealth as charity; the Prophet ﷺ told him to keep some of it, and he kept his share at [[Ghazwat Khaybar|Khaybar]]. He also undertook to speak only the truth as long as he lived. Allāh revealed the verses of [[Sūrat al-Tawbah]] (9:117–119) from «لقد تاب الله على النبي والمهاجرين» to «وكونوا مع الصادقين», which speak of the three who were left behind. Kaʿb explained that this did not mean their staying behind from the expedition, but the deferring of their case, apart from those who had sworn and been accepted.[^bukh4418]
 
@@ -106,6 +106,7 @@ Al-Tirmidhī held that the episode of the *rajaz* verses at [[ʿUmrat al-Qaḍā
 [^bukh457]: *Ṣaḥīḥ al-Bukhārī*, no. 457.
 [^bukh2304]: *Ṣaḥīḥ al-Bukhārī*, no. 2304.
 [^bukh4418]: *Ṣaḥīḥ al-Bukhārī*, no. 4418.
+[^bukh4677]: *Ṣaḥīḥ al-Bukhārī*, no. 4677.
 [^musl1142]: *Ṣaḥīḥ Muslim*, no. 1142.
 [^musl1558]: *Ṣaḥīḥ Muslim*, no. 1558.
 [^musl2490]: *Ṣaḥīḥ Muslim*, no. 2490.

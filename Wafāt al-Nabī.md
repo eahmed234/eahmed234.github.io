@@ -14,251 +14,311 @@ tags:
 date_hijri: Monday of Rabīʿ al-Awwal (the twelfth, according to most; the second, according to others)
 location: "House of [[ʿĀʾishah bint Abī Bakr]], [[al-Madīnah al-Munawwarah]]"
 duration: Thirteen days of illness, according to most
-primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 12)"
+primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 198, 466, 679, 687, 1241–1242, 3667–3668, 4428–4469; *Ṣaḥīḥ Muslim*, nos. 418–419, 532, 1637, 2382, 2444, 2450; *Subul al-Hudā*, 12:229–340"
 ---
 
 # Wafāt al-Nabī ﷺ (وفاة النبي ﷺ)
+
 *The death of the Messenger of Allāh ﷺ, his washing, his burial and the grief of the Muslims*
 
-The Prophet ﷺ died on a Monday in Rabīʿ al-Awwal, at the age of sixty-three, in the house of [[ʿĀʾishah bint Abī Bakr]] ﵂, leaning on her chest.[^s12.261][^s12.309][^s12.305][^musl2348][^bukh3902] Most put his illness at thirteen days.[^s12.244] [[Abū Bakr al-Ṣiddīq]] ﵁ led the prayers while he was ill.[^s12.244] His body was prepared on the Tuesday, the Muslims prayed over him in successive groups with no imām, and he was buried in the night of Wednesday in a *laḥd* dug beneath the place where he had died.[^s12.321][^s12.329][^s12.334]
+The **death of the Prophet** [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ came on a Monday in Rabīʿ al-Awwal of the year 11, when he was sixty-three years old.[^s12.305][^s6.248][^bukh3902] He had been ill for thirteen days, according to most,[^s12.244] and was nursed in the room of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ until he died.[^bukh4450] When he could no longer go out to the mosque he ordered that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ lead the people in prayer.[^bukh687] On the last morning he raised the curtain of the room, looked at the Companions in their rows, and smiled.[^bukh4448] He died that day on ʿĀʾishah's chest, and his last words were "O Allāh, the Highest Companion."[^bukh4449][^bukh4463] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ swore that he had not died, until Abū Bakr recited to the people the verse "Muḥammad is only a messenger" (3:144).[^bukh3667][^bukh4454] He was washed in his shirt, prayed over by the people in groups without an imām, and buried in the place where he had died.[^s12.321][^s12.329][^s12.334]
 
-## Announcements of his death
+## Signs that his time was near
 
-When [[Sūrat al-Naṣr]] was revealed to him at [[Minā]], in the middle of the days of *al-tashrīq* of the Farewell Pilgrimage ([[Ḥajjat al-Wadāʿ]]), he knew that it was the farewell and gave the people a sermon in which he commanded and forbade.[^s12.229] In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], when the sūrah was revealed he said that his own death had been announced to him and that his term had drawn near.[^s12.229] From the time the sūrah came down he did not stand, sit, go or come without saying words of glorification and seeking forgiveness, and in the last of his life he said them often in his bowing and prostration.[^s12.230] At the stoning of the pebbles he told the people to take their rites from him, for perhaps he would not make pilgrimage after that year.[^s12.232]
+[[Sūrat al-Naṣr]] came down at [[Minā]] in the middle of the days of *tashrīq*, during [[Ḥajjat al-Wadāʿ|the Farewell Pilgrimage]], and he knew from it that this was the farewell.[^s12.229] ʿUmar later asked the elders of Badr what the sūrah meant. [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ said that it was the term of the Messenger of Allāh ﷺ, of which the help of Allāh and the conquest were the sign. "I know nothing of it but what you know," said ʿUmar.[^bukh4294]
 
-In the year he died [[Jibrīl]] ﵊ reviewed the Qurʾān with him twice, where he had done so once each year before; and he spent twenty days in iʿtikāf, where he used to spend ten.[^s12.232] He told [[Fāṭimah al-Zahrāʾ]] ﵂ that he saw his term only as having drawn near.[^s12.232] It is related that he prayed over the slain of [[Ghazwat Uḥud|Uḥud]] after eight years, like one bidding farewell to the living and the dead, and then went up on the pulpit and said, "I am a forerunner before you and a witness over you; your appointed meeting is the Pond."[^s12.234]
+At the stoning on the Day of Sacrifice he told the people to take their rites from him. "I do not know," he said; "perhaps I shall not make the pilgrimage after this pilgrimage of mine."[^musl1297] At a water called Khumm, between [[Makkah al-Mukarramah|Makkah]] and Madīnah, he told them that the messenger of his Lord would soon come and he would answer him. He was leaving two weighty things among them: the Book of Allāh, to which they should hold fast, and his household.[^musl2408]
 
-One night Abū Muwayhibah, a freedman of the Prophet ﷺ, was woken in the middle of the night: the Prophet ﷺ had been commanded to seek forgiveness for the people of al-Baqīʿ ([[Jannat al-Baqīʿ|Baqīʿ al-Gharqad]]). He rode while Abū Muwayhibah walked, and he stood among the graves and greeted them, saying that the trials had come like pieces of the dark night, one following another, the last worse than the first.[^s12.233] He then told Abū Muwayhibah that he had been given the keys of the treasuries of this world and immortality in it, then Paradise, and the choice between that and the meeting of his Lord and Paradise. Abū Muwayhibah urged him to take the keys; he refused and said that he had chosen the meeting of his Lord and Paradise. At morning he began the illness in which Allāh took him.[^s12.233]
+[[Jibrīl]] ﵊ used to go through the Qurʾān with him once every year, and in the year he died he did so twice.[^musl2450] That year he spent twenty days in *iʿtikāf*, where he had always spent ten.[^bukh4998]
 
-In a report from Ṭāwūs he was given the choice between remaining until he saw what would be opened to his community and hastening his death, and he chose to hasten.[^s12.234] In another report, from ʿĀʾishah ﵂, she sent her servant Barīrah after him one night, and when she mentioned it to him in the morning he said that he had been sent to the people of al-Baqīʿ to pray for them.[^s12.233]
+Eight years after [[Ghazwat Uḥud|Uḥud]] he prayed over those who had been killed there, like one taking leave of the living and the dead. Afterwards he went up the pulpit. "I am going ahead of you," he said, "and I am a witness over you. Your meeting-place is the Pond. I do not fear that you will worship others beside Allāh; I fear that you will compete with one another for this world."[^bukh4042]
 
-## The illness
+One night he went out with his freedman Abū Muwayhibah to [[Jannat al-Baqīʿ|al-Baqīʿ]], commanded to ask forgiveness for the people buried there. He told him that he had been given the choice between the treasuries of this world, with life in it for ever and then Paradise, and the meeting with his Lord and Paradise. He had chosen the meeting with his Lord. The illness of which he died began the next morning.[^s12.233]
 
-After the Farewell Pilgrimage he stayed in [[al-Madīnah al-Munawwarah|al-Madīnah]] through Dhū al-Ḥijjah, al-Muḥarram and Ṣafar, and he had imposed on the people the expedition of Usāmah b. Zayd.[^s12.235] His complaint began in the last nights of Ṣafar or at the beginning of Rabīʿ al-Awwal, on the morning after his going out to al-Baqīʿ.[^s12.235] One day he came back from al-Baqīʿ and entered upon ʿĀʾishah ﵂, who had a headache and said, "O my head!"; he answered, "Nay, I — by Allāh — [say] O my head!"[^s12.235] The pain then grew heavy.[^s12.236][^s12.237]
+## The illness begins
 
-The Prophet ﷺ was carried in a cloth, its corners held by his freedmen, going round his wives in turn, and the illness overcame him in the house of [[Maymūnah bint al-Ḥārith]] ﵂.[^s12.236][^s12.237] He asked his wives' leave to be nursed in ʿĀʾishah's house; they gave it, and he went out, supported on both sides with his feet dragging on the ground, to ʿĀʾishah's house.[^s12.237] In his illness he used to ask, "Where will I be tomorrow?", meaning ʿĀʾishah's day, and he died in her house on her day.[^s12.237] Abū Bakr asked to nurse him; the Prophet ﷺ replied that if he did not find his wives and daughters to treat him their affliction would be greater.[^s12.236]
+The illness came in the last nights of Ṣafar or at the beginning of Rabīʿ al-Awwal, when he had just called up an army in [[al-Madīnah al-Munawwarah|Madīnah]] to go out under [[Usāmah b. Zayd]] ﵁.[^s12.235]
 
-The fever was fierce. He told [[ʿAbdullāh b. Masʿūd]] ﵁ that he was fevered as two men of them were fevered, and that no Muslim is afflicted by illness or other harm but Allāh sheds some of his sins from him as a tree sheds its leaves.[^s12.238] Those who touched him found the heat of the fever above his cloak, and a hanging waterskin dripped on him; he said that the most severely tried of people are the prophets, then those next to them.[^s12.239][^s12.240] ʿĀʾishah ﵂ had seen no one on whom pain was more severe.[^s12.238] When it grew heavy he ordered that seven waterskins, whose ties had not been loosed, be poured over him that he might give the people a charge. They seated him in a basin belonging to [[Ḥafṣah bint ʿUmar]] ﵂ and poured until he signalled that it was enough; then he went out to the people.[^s12.240][^s12.241]
+ʿĀʾishah had a headache. "O my head!" she said. He told her that if she were to die while he was alive, he would ask forgiveness for her and pray for her. "By Allāh, I think you want me to die," she said, "and if it happened you would spend the end of that very day with one of your wives." "No," he said, "rather it is I: O my head!" He had thought of sending for Abū Bakr and his son and giving his charge, he told her, in case people should wish for it; but Allāh would refuse, and the believers would not allow it.[^bukh5666]
 
-When the people were slow to dispatch the expedition of Usāmah and had spoken against putting a young man over them, it is related that he went out with his head bound, sat on the pulpit and told them to send it out.[^s12.241] In the same report the expedition went as far as [[al-Jurf]]; when the Prophet ﷺ became heavy, Usāmah stayed and the people waited for what Allāh would decree.[^s12.241]
+Women who came to visit him found a water-skin hung up beside him, dripping on him because of the heat of the fever. "The most severely tried of people are the prophets," he told them, "then those who come next to them."[^s12.239] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ touched him and said that he had a violent fever. "Yes," he said, "I have the fever of two men of you." No Muslim is harmed by a thorn or anything greater, he said, but Allāh sheds his sins for it as a tree sheds its leaves.[^bukh5648]
 
-## The last addresses from the pulpit
+He told her that he still felt the pain of the food he had eaten at [[Ghazwat Khaybar|Khaybar]], and that he now felt his great vein being cut by that poison.[^bukh4428] Ibn Masʿūd used to say that Allāh had taken him as a prophet and had made him a martyr.[^s12.303]
 
-He went out with his head bound with a band and wrapped in a sheet, and sat on the pulpit. He praised Allāh and sought forgiveness for the martyrs of Uḥud.[^s12.241][^s12.252] He said that the [[al-Anṣār|Anṣār]] were his place of trust and that their honourable ones should be honoured and their wrongdoers overlooked, except in a *ḥadd* (prescribed penalty).[^s12.241][^s12.252] In a report from Ibn ʿAbbās he added that the people increase and the Anṣār decrease until they are among the people like salt in food. It was the last sitting he sat.[^s12.252]
+When he was ill he used to recite the sūrahs of refuge, blow, and wipe himself with his hand. In this illness ʿĀʾishah recited them for him and wiped him with his own hand, hoping for its blessing.[^bukh4439][^musl2192] Once his family put medicine in the side of his mouth, though he signed to them not to. When he came round he said that everyone in the house was to be given the same, except his uncle [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, who had not been there.[^bukh4458]
 
-He then said that Allāh had given a servant the choice between this world and what is with Him, and that the servant chose what is with Allāh. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ understood that he meant himself and wept, saying that they would ransom him with themselves and their sons; the others wondered at his weeping, and Abū Bakr was the most knowing of them about the Prophet ﷺ.[^s12.234][^s12.241] The Prophet ﷺ said that none had been more generous to him with his companionship and his wealth than Abū Bakr, that had he taken a *khalīl* other than his Lord he would have taken Abū Bakr, but that there was the brotherhood of Islam, and that every door opening on [[Bināʾ al-Masjid al-Nabawī|the mosque]] should be closed except the door of Abū Bakr.[^s12.234][^s12.241]
+## In ʿĀʾishah's room
 
-In a report from al-Faḍl b. al-ʿAbbās ﵄ he went out to the mosque supported between two men, had the people called, and said that a departure from among them had drawn near to him. Whoever he had flogged on the back, "this is my back; let him retaliate"; whoever's wealth he had taken, "this is my wealth; let him take from it"; whoever he had reviled in honour, "this is my honour." He said that the best of them in his sight was the one who took what was his, or released him, so that he might meet Allāh content in soul.[^s12.242][^s12.243]
+The illness began in the house of his wife [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂.[^musl418] For a time he still went round to his wives, carried in a cloth that four of his freedmen held by its corners.[^s12.237] He kept asking, "Where am I tomorrow? Where am I tomorrow?" He meant ʿĀʾishah's day, and his wives gave him leave to be where he wished.[^bukh4450] He went out to her room between two men, with his feet dragging along the ground. One of them was al-ʿAbbās; ʿĀʾishah did not name the other, and Ibn ʿAbbās said that it was [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^bukh198]
 
-A man said that he was owed three dirhams; the Prophet ﷺ said that he did not call a speaker a liar or make him swear, and when the man recalled the day a poor man had passed, when the Prophet ﷺ had instructed him and he had given the poor man three dirhams, he said, "O Faḍl, give it to him." Another man confessed three dirhams taken from the booty, and the Prophet ﷺ had them taken from him.[^s12.242][^s12.243] The author judges the ḥadīth of Ibn ʿAbbās on the story of ʿUkāshah and his demand for retaliation to be false (*bāṭil*).[^s12.243]
+Abū Bakr asked to be allowed to nurse him himself. The Prophet ﷺ answered that if his wives and daughters did not tend him, his loss would be still heavier for them, and that Abū Bakr's reward already rested with Allāh.[^s12.236]
 
-## Abū Bakr leads the prayer
+## The last sermons
 
-When the time of the last ʿIshāʾ came and Bilāl called the prayer, the Prophet ﷺ asked whether the people had prayed; told that they were waiting for him, he asked for water in a basin, washed, and tried to rise but fainted. Recovering, he asked again, and then said, "Command Abū Bakr to lead the people in prayer."[^s12.244] ʿĀʾishah ﵂ answered that Abū Bakr was a tender-hearted man who would not be heard for weeping when he stood in the Prophet's place. She repeated her request, and had Ḥafṣah ask for [[ʿUmar b. al-Khaṭṭāb]] ﵁ instead; he said, "You are the companions of Yūsuf; command Abū Bakr to lead the people in prayer."[^s12.244][^s12.245] ʿĀʾishah said that she had gone back to him only because she wished Allāh to turn away from Abū Bakr the ill omen the people would find in whoever stood in the Prophet's place.[^s12.245]
+When the pain had grown severe he said, "Pour over me from seven water-skins whose ties have not been undone, so that I may give the people my charge." They seated him in a tub of [[Ḥafṣah bint ʿUmar|Ḥafṣah]]'s ﵂ and poured until he signed to them that it was done. He went out, led the people in prayer and spoke to them.[^bukh198][^bukh4442]
 
-On one occasion Bilāl called him and he told them to command someone to lead; ʿUmar, a loud-voiced man, was among the people, Abū Bakr being absent, and ʿAbdullāh b. Zamʿah told him to lead; he stood and said the takbīr. The Prophet ﷺ heard it and said angrily that none should lead the people but Ibn Abī Quḥāfah, that Allāh and the Muslims refused it, and he sent for Abū Bakr. ʿUmar reproached ʿAbdullāh b. Zamʿah for having told him to lead, and he answered that the Prophet ﷺ had not commanded it.[^s12.244]
+In that illness he sat on the pulpit with his head bound in a cloth.[^bukh467] He said:
 
-In what *al-ʿUyūn* relates, Abū Bakr led seventeen prayers.[^s12.244] In one report the Prophet ﷺ found some lightness and went out for the Ẓuhr prayer supported between two men, one of them [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]], his feet drawing lines on the ground. Abū Bakr went to step back; he signalled that he should not, and had the two seat him beside Abū Bakr, on his left. He took up the recitation where Abū Bakr had reached; Abū Bakr prayed standing and the Prophet ﷺ sitting, and the people followed Abū Bakr's prayer.[^s12.245] In a report from ʿUbayd b. ʿUmayr, on the day he prayed sitting on Abū Bakr's right, he turned to the people when the prayer was finished and said that the Fire had been kindled and trials had come like pieces of the dark night, and that he had made lawful only what the Qurʾān made lawful and unlawful only what it made unlawful.[^s12.245] In another report the Prophet ﷺ came out and led the Maghrib, reciting *al-Mursalāt*, and did not lead them in prayer after it.[^s12.260]
+> «إن الله خير عبدا بين الدنيا وبين ما عنده، فاختار ذلك العبد ما عند الله»
+> *"Allāh gave a servant the choice between this world and what is with Him, and that servant chose what is with Allāh."*[^bukh3654]
 
-## The document he wished to write
+Abū Bakr wept. "We would ransom you with our fathers and our mothers," he said. The others wondered at his weeping. The servant given the choice was the Messenger of Allāh ﷺ himself, and Abū Bakr knew it better than any of them.[^musl2382][^bukh3654] "Do not weep, Abū Bakr," he said. "The most generous of people to me with his company and his wealth is Abū Bakr. If I were to take a *khalīl* from my community I would take Abū Bakr; but there is the brotherhood of Islām and its affection. Let no door into the mosque be left open except the door of Abū Bakr."[^bukh466] Five days before his death Jundub ﵁ heard him say that Allāh had taken him as a *khalīl* as He had taken Ibrāhīm.[^musl532]
 
-On a Thursday, as the pain grew severe, he said, "Bring me [something] so that I may write for you a document after which you will never go astray." ʿUmar said that the pain had overcome the Prophet ﷺ and that the Book of Allāh was enough for them. The people of the house disagreed and quarrelled, some wanting it brought, others saying what ʿUmar said, and when the idle talk and disagreement in his presence increased, the Prophet ﷺ said, "Get up. Leave me, for what I am in is better than what you call me to."[^s12.247] Ibn ʿAbbās ﵄ said, "Thursday, and what a Thursday!", and wept until his tears wetted the pebbles; he said that the calamity, all the calamity, was what came between the Messenger ﷺ and his writing this document for them, because of their disagreement and their noise.[^s12.247] At his death he charged them with three things: to expel the polytheists from the Arabian Peninsula and to give gifts to the delegations as he had given them; the narrator was silent about the third, or said that he had forgotten it.[^s12.247]
+Abū Bakr and al-ʿAbbās passed some of [[al-Anṣār|the Anṣār]] ﵃, who were in tears, remembering how the Prophet ﷺ used to sit with them. When he was told, he came out with the border of a cloak bound round his head and went up the pulpit, and he never went up it again. "I commend the Anṣār to you," he said. "They have done what was asked of them, and what is owed to them remains. Accept what is good from those of them who do good, and overlook the faults of those who do wrong."[^bukh3799]
 
-In a report from ʿĀʾishah ﵂, when he became heavy he told [[ʿAbd al-Raḥmān b. Abī Bakr]] to bring a shoulder-blade or tablet so that he might write for Abū Bakr a document over which there would be no disagreement; then he said that Allāh and the believers refuse that there be disagreement about Abū Bakr.[^s12.247] He appointed no one in particular as successor and made no bequest to anyone in particular. ʿAlī ﵁ went out from him in his illness, and al-ʿAbbās ﵁ told him that he thought the Prophet ﷺ would die of it and proposed that they ask him in whom the command would lie; ʿAlī refused, since if the Prophet ﷺ withheld it from them the people would never give it to them.[^bukh4447][^s12.309] When people said that the Prophet ﷺ had made a bequest to ʿAlī, ʿĀʾishah ﵂ asked with what, saying she had been supporting him against her chest when he called for a basin, slumped — or, she said, lapsed — and died.[^s12.309]
+Some had found fault with the choice of Usāmah to lead the army. "You found fault before with the command of his father," he said. "By Allāh, he was fit to command, and he was one of the dearest of people to me; and this son of his is one of the dearest of them to me after him."[^bukh4469] The army camped at [[al-Jurf]] and waited to see what Allāh would decree for His Messenger.[^s12.241] Its story is told in [[Sariyyat Usāmah b. Zayd]].
 
-## His last days
+In another sermon, [[al-Faḍl b. al-ʿAbbās]] ﵁ reported, he offered his own back to any man he had struck, and his property to anyone from whom he had taken any. A man said that he was owed three dirhams, and was paid.[^s12.242]
 
-He had dinars with ʿĀʾishah ﵂: seven in one report, six when he counted them in another. He told her in his illness to send them to ʿAlī, then fainted several times before they were sent, and ʿAlī gave them in charity. In another report he asked what she had done with the gold, counted it in his palm and said, "What would Muḥammad think of his Lord if he met Allāh and this were with him?" He then spent all of it, and he died that day.[^s12.250] It is reported that he freed forty persons in his illness.[^s12.250] ʿĀʾishah said that he left no dinar, dirham, sheep or camel and bequeathed nothing; asked whether he made a bequest, Ibn Abī Awfā said no, and that he bequeathed the Book of Allāh.[^s12.256]
+## "Order Abū Bakr to lead the prayer"
 
-The wives of the Prophet ﷺ gathered in his illness, none left out. [[Fāṭimah al-Zahrāʾ]] ﵂ came walking like him; he welcomed her, seated her beside him and whispered to her, and she wept; he whispered again and she laughed. After his death she told ʿĀʾishah that he had first told her that Jibrīl had reviewed the Qurʾān with him twice that year and that he saw his term as having drawn near. The reports agree that what he first whispered, at which she wept, was his telling her that he would die in that illness; they differ over what he whispered at which she laughed: in the report of ʿUrwah, that she would be the first of his household to join him; in that of Masrūq, that she was the mistress of the women of the people of Paradise. In another wording of ʿĀʾishah's report he asked whether she was not pleased to be the mistress of the women of the believers, or of this Ummah.[^s12.251]
+One night the people sat in the mosque waiting for him to come out for the *ʿishāʾ* prayer. "Have the people prayed?" he asked. "No," they told him, "they are waiting for you." He had water put in the tub, washed, tried to rise, and fainted. When he came to himself he asked again. Three times he washed and tried to rise, and three times he fainted. He sent word to Abū Bakr to lead them.[^bukh687]
 
-In his illness he repeated his bequest of the prayer and of those whom the right hands possess until his tongue could not pour it out.[^s12.256] He began to throw a cloth of his over his face and uncovered it when distressed, and said, "May Allāh curse the Jews and the Christians; they took the graves of their prophets as places of worship"; ʿĀʾishah said that he was warning against the like of what they had done.[^s12.257][^bukh1390] But for that, she said, his grave would have been made open; he feared — or it was feared — that it would be taken as a place of worship.[^bukh1390]
+ʿĀʾishah said that Abū Bakr was a man quick to grief. When he stood in the Prophet's ﷺ place the people would not hear him for his weeping; let ʿUmar lead them. "Order Abū Bakr to lead the people in prayer," he said. She had Ḥafṣah say the same to him. "You are the women of Yūsuf," he said. "Order Abū Bakr to lead the people in prayer." Ḥafṣah said to her, "I was never to get any good from you."[^bukh664][^bukh679] Her reason, she said later, was that the people would never love a man who stood in his place, and would see an ill omen in him.[^bukh4445]
 
-In a report from Ibn Masʿūd ﵁ the Prophet ﷺ announced his death a month before it, gathered the Companions in ʿĀʾishah's house and said that the first to pray over him would be Jibrīl, then Mīkāʾīl, then Isrāfīl, then the Angel of Death with the angels; that men of his household, the nearest and then the next nearest, would wash him; that once they had washed and shrouded him, the Companions should place him on his bed at the edge of his grave and go out for a while, and then enter upon him in groups and pray, with no one leading them.[^s12.253][^s12.254] Al-Bazzār noted that ʿAbd al-Raḥmān, in his chain, did not hear from Murrah; there are two between them in the chains of Ibn Manīʿ and al-Ṭabarānī, or three in those of Ibn Jarīr and al-Ṭabarānī; the report has come by routes that strengthen one another and raise it to near the grade of *ḥasan*.[^s12.254][^s12.332]
+Abū Bakr, who was tender-hearted, asked ʿUmar to lead instead. "You have more right to it," ʿUmar said, and Abū Bakr led the prayer through those days.[^bukh687] Once, when Abū Bakr was away, ʿUmar was asked to stand in for him. The Prophet ﷺ heard his voice and called out, "Where is Abū Bakr? Allāh refuses that, and so do the Muslims."[^s12.244]
 
-He also said in his illness that he still felt the pain of the food he ate at [[Khaybar]] and that this was the time of the cutting of his *abhar*, a vein in the back; and Ibn Masʿūd said that Allāh had taken him as a prophet and made him a martyr.[^s12.303][^s12.304] (See [[Ghazwat Khaybar]].)
+One day he felt lighter and went out for the *ẓuhr* prayer between al-ʿAbbās and ʿAlī. Abū Bakr saw him and began to step back. The Prophet ﷺ signed to him to stay, and had himself seated at his side. He prayed sitting, Abū Bakr stood and followed his prayer, and the people followed the prayer of Abū Bakr.[^bukh687][^musl418]
 
-## The day of his death
+## The Thursday
 
-For three days he did not come out to the prayer while Abū Bakr led. On the Monday, as the people stood in rows for Fajr, he drew back the curtain of ʿĀʾishah's room and looked at them, his face like a leaf of a *muṣḥaf*; he smiled, and the Muslims were about to be distracted in their prayer for joy. Abū Bakr stepped back to join the row, thinking that he wanted to go out. He signalled to them to complete the prayer, told them that nothing remained of the glad tidings of prophethood but the good vision, and that he had been forbidden to recite while bowing or prostrating, then went in and let the curtain fall. [[Anas b. Mālik|Anas]] ﵁ said that he died that same day.[^s12.246][^s12.305] Abū Bakr said that he saw him risen with a favour and grace from Allāh, and, since it was the day of the daughter of Khārijah, asked leave to go to her; he agreed, and Abū Bakr went to his family at al-Sunḥ.[^s12.245][^s12.298]
+"Thursday, and what a Thursday!" Ibn ʿAbbās would say, and he wept until his tears wet the pebbles. On that day the pain grew severe. There were men in the house, ʿUmar among them, and the Prophet ﷺ said, "Come, I will write for you a document after which you will not go astray." ʿUmar said, "Pain has overcome him, and you have the Qurʾān. The Book of Allāh is enough for us."[^musl1637] Those in the house disagreed. Some asked, "What is the matter with him? Can he be wandering? Ask him." "Leave me," he told them. "What I am in is better than what you call me to." When the noise and the dispute had grown he said, "Get up and leave."[^bukh4431][^bukh4432]
 
-ʿAbd al-Raḥmān ﵁ came in with a siwāk, and the Prophet ﷺ looked at it as ʿĀʾishah supported him against her chest. She asked whether she should take it for him; he signalled yes, she chewed it and softened it, and he used it as well as he ever had. She said that it was among the favours of Allāh on her that Allāh brought her saliva and his together at his death.[^s12.261] In a report from her the one who came with the siwāk was Usāmah, she frayed it with her mouth and gave it to the Prophet ﷺ, who took it to his mouth, but his hand drooped and it fell.[^s12.261]
+He gave them three charges. They were to put the polytheists out of the Arabian Peninsula, and to give gifts to delegations as he used to give them. The third was left unsaid, or the narrator forgot it.[^bukh4431] Ibn ʿAbbās held that the whole of the calamity was what had come between the Messenger of Allāh ﷺ and the writing of that document, through their disagreement and their noise.[^bukh4432]
 
-A leather vessel or cup of water was beside him; he put his hands in it, wiped his face and said, "There is no god but Allāh; death has agonies," and, "O Allāh, help me against the agonies of death."[^s12.240][^s12.259]
+The scholars who explained the ḥadīth agreed that ʿUmar's words show his understanding.[^musl1637n] Al-Bayhaqī and [[al-Dhahabī]] said that he meant only to spare the Prophet ﷺ in his pain, and that had the document been revelation the Prophet ﷺ would not have left it for their disagreement. Sufyān b. ʿUyaynah related from scholars before him that it was to name Abū Bakr as his successor.[^s12.248] In his illness he said to ʿĀʾishah, "Call Abū Bakr to me, and your brother, so that I may write a document. I fear that someone will say, 'I have more right.' But Allāh and the believers refuse any but Abū Bakr."[^musl2387]
 
-ʿĀʾishah used to hear that no prophet dies until he is given the choice between this world and the Hereafter.[^s12.258] The Prophet ﷺ had said while healthy that no prophet is taken until he sees his seat in Paradise, and is then given the choice.[^bukh4463][^musl2444] In another report a prophet's soul is taken, then he sees his seat in Paradise, then his soul is returned to him and he is given the choice.[^s12.262]
+## The last days
 
-While ʿĀʾishah ﵂ was propping him against her chest he fainted for a while, then recovered and fixed his gaze on the ceiling of the house, and she said that he would choose only the Highest Companion (*al-Rafīq al-Aʿlā*), with Jibrīl, Mīkāʾīl and Isrāfīl and with those on whom Allāh bestowed favour.[^s12.262][^s12.263] She heard him say, as hoarseness overcame him, the verse naming the prophets, the truthful, the martyrs and the righteous.[^s12.258] When she wiped him and prayed for his healing he said, "Rather, I ask Allāh for the Highest Companion, with Jibrīl, Mīkāʾīl and Isrāfīl."[^s12.240][^s12.258] Then he raised his right hand and kept saying "In the Highest Companion" until he was taken and his hand inclined into the water.[^s12.259]
+All his wives were with him when his daughter [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂ came in, walking exactly as he walked. "Welcome, my daughter," he said, and seated her beside him. He whispered something to her and she wept bitterly; he whispered to her again and she laughed. Fāṭimah would not give away his secret while he lived. After his death she told ʿĀʾishah. Jibrīl had gone through the Qurʾān with him twice that year, he had said, and he could only think that his term had drawn near. "Fear Allāh and be patient, for I am a good forerunner for you." At that she had wept. Then he had said, "Fāṭimah, are you not content to be the mistress of the women of the believers, or of this community?"[^musl2450] In another report she laughed because he told her that she would be the first of his family to follow him.[^bukh4433]
 
-In a report whose chain is variously given as *muʿḍal*, *mursal* and *mawṣūl*, Jibrīl came to him for three days, on the first two asking how he found himself, and on the third with the Angel of Death, who asked leave to enter, as he had not asked leave of any human before him; he said that if the Prophet ﷺ commanded him to take his soul he would, and if to leave it he would leave it. The Prophet ﷺ told him to carry out what he was commanded.[^s12.263][^s12.264] ʿĀʾishah said that his head inclined toward hers and a cold drop from his mouth fell on her throat; she thought he had fainted and covered him with a cloth.[^s12.264] When his soul left she never found a sweeter scent.[^s12.265] She laid his head on a pillow and rose with the women, weeping and beating her face.[^s12.266] She said that he was taken in a patched cloak and a coarse waist-wrapper.[^s12.266] [[Fāṭimah al-Zahrāʾ]] ﵂ said, "O my father, he answered a Lord who called him; O my father, his abode is the Garden of Firdaws."[^s12.266]
+One morning ʿAlī came out from him, and the people asked how he was. "Better this morning, praise be to Allāh," said ʿAlī. Al-ʿAbbās took him by the hand. He knew the faces of the sons of [[ʿAbd al-Muṭṭalib]] at death, he said; they should go and ask the Prophet ﷺ who was to have the command after him. "If we ask him for it and he refuses us," said ʿAlī, "the people will never give it to us after him. By Allāh, I will not ask him."[^bukh4447]
 
-## The grief of the Muslims
+There were seven dinars in the house. Between his fainting fits he kept telling ʿĀʾishah to send them to ʿAlī, who gave them away in charity. In another report he held the gold in his hand and said, "What would Muḥammad think of his Lord, if he met Allāh with these in his possession?"[^s12.250]
 
-Al-Madīnah was struck with confusion. Some were deranged, some unable to move, some struck dumb and some distraught.[^s12.274] ʿUmar ﵁ cried out that the Prophet ﷺ had not died but had gone to his Lord as Mūsā ﵊ did when he was absent from his people forty nights, and that he would return and cut off the hands of men and their feet. ʿAlī ﵁ could not stir, and [[ʿUthmān b. ʿAffān]] ﵁ was struck dumb; ʿAbdullāh b. Unays wasted away until he died of grief.[^s12.274][^s12.298] The people wept so that the houses nearly fell from the screaming.[^s12.275] [[Umm Ayman]] ﵂ wept, and when asked why, since what is with Allāh is better for His Messenger, she said that she knew that but wept because revelation had been cut off from the sky.[^s12.275] Anas ﵁ said that on the day the Prophet ﷺ entered al-Madīnah everything in it was lit up, and on the day he died everything grew dark; and that they had not finished burying him before they did not recognise their hearts.[^s12.275]
+He would throw a cloak over his face, and uncover it when he could not breathe. In that state he said, "The curse of Allāh be on the Jews and the Christians, who took the graves of their prophets as places of prayer," warning against what they had done.[^bukh4444] Were it not for that, his grave would have been left in the open.[^bukh1390] Three days before he died [[Jābir b. ʿAbdillāh|Jābir]] ﵁ heard him say, "Let none of you die except thinking well of Allāh."[^musl2877] His constant charge as death came near was "The prayer, and those whom your right hands possess," until his tongue could hardly utter it.[^s12.256]
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] came from al-Sunḥ on a horse and went straight in to the Prophet ﷺ, who lay covered by a striped Yemeni cloak in ʿĀʾishah's house. He uncovered his face and kissed it and wept, saying, "May my father and mother be your ransom; you were good alive and dead." He said that Allāh would not join two deaths for him, covered him again and went out.[^s12.298][^s12.299][^s12.302]
+## Monday morning
 
-ʿUmar was still speaking; Abū Bakr turned to the people and they left ʿUmar for him. He said, "O people, whoever worshipped Muḥammad — Muḥammad has died; and whoever worshipped Allāh — Allāh is living and does not die," and recited the verse "Muḥammad is but a messenger…" ([[Sūrat Āl ʿImrān]] 3:144). The people became certain of his death.[^s12.299][^s12.300]
+For three days he had not come out.[^bukh681] At the dawn prayer on Monday, while Abū Bakr was leading the people, he raised the curtain of ʿĀʾishah's room and stood looking at them in their rows. [[Anas b. Mālik]] ﵁ said that his face was like a leaf of a *muṣḥaf*. He smiled. Abū Bakr stepped back towards the row, thinking that he was coming out, and the Muslims almost broke off their prayer for joy. He signed to them to finish it, went back in and let the curtain fall.[^bukh4448][^musl419] "We never saw a sight dearer to us," said Anas, "than the face of the Prophet ﷺ when it appeared to us."[^bukh681] Ibn ʿAbbās reported that when he drew back the curtain he said three times, "O Allāh, have I conveyed the message?"[^musl479]
 
-ʿUmar said that when he heard Abū Bakr recite it he was struck down as he stood, until he fell to the ground, and that he knew then that the Prophet ﷺ had died.[^s12.300][^s12.301] ʿUmar later told Ibn ʿAbbās that what had led him to speak as he did was that he used to recite "a middle community, that you may be witnesses over the people and the Messenger a witness over you" and thought that the Prophet ﷺ would remain until he had witnessed over it by its last deeds.[^s12.301]
+He seemed better that morning. With his leave Abū Bakr went to his wife, the daughter of Khārijah, at al-Sunḥ,[^s12.298] a mile from the mosque.[^s12.302]
 
-The Anṣār meanwhile rallied to [[Saʿd b. ʿUbādah]] ﵁ in the *saqīfah* of [[Banū Sāʿidah]], while [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[al-Zubayr b. al-ʿAwwām]] ﵁ and [[Ṭalḥah b. ʿUbaydillāh]] ﵁ withdrew to the house of Fāṭimah and the rest of the [[al-Muhājirūn|Muhājirūn]] rallied to Abū Bakr. The Prophet ﷺ lay in his house, his family having closed the door on him.[^s12.311] Abū Bakr and ʿUmar went to the Anṣār, and the allegiance was given to Abū Bakr (see [[Saqīfat Banī Sāʿidah]]). The people gave him allegiance until evening and were occupied from the burial of the Prophet ﷺ; the next day the general allegiance followed.[^s12.313][^s12.314][^s12.315]
+## The Highest Companion
+
+As he grew worse, distress began to cover him. "Oh, the distress of my father!" said Fāṭimah. He said to her, "There will be no distress for your father after today."[^bukh4462]
+
+He was leaning on ʿĀʾishah's chest when her brother [[ʿAbd al-Raḥmān b. Abī Bakr|ʿAbd al-Raḥmān]] ﵁ came in with a fresh tooth-stick in his hand. The Prophet ﷺ looked at it. "Shall I take it for you?" she asked, and he nodded. It was hard for him, and with his leave she chewed it soft, and he cleaned his teeth with it better than she had ever seen him do.[^bukh4438][^bukh4449][^bukh4450] Allāh had favoured her, she used to say: he died in her room, on her day, between her chest and her throat, and Allāh had joined her saliva with his at his death.[^bukh4449]
+
+He kept putting his hands into a vessel of water and wiping his face with them, saying, "There is no god but Allāh. Death has its agonies."[^bukh4449] ʿĀʾishah took his hand, to do for him what he used to do for the sick, but he drew it away. "O Allāh, forgive me," he said, "and set me with the Highest Companion."[^musl2191]
+
+While he was in health he used to say that no prophet is taken until he has been shown his place in Paradise and given the choice.[^bukh4463] Now, with his head on her thigh, he fainted. When he came round he fixed his eyes on the ceiling and said:
+
+> «اللهم الرفيق الأعلى»
+> *"O Allāh, the Highest Companion."*[^bukh4463]
+
+"Then he will not choose us," she said, and she understood what he used to tell them. Those were the last words he spoke.[^bukh4463][^musl2444] In that illness, with his voice grown hoarse, she had also heard him say, "with those whom Allāh has blessed" (4:69).[^bukh4435][^musl2444] His hand was raised; he was taken, and it fell.[^bukh4449]
+
+ʿĀʾishah said that when his soul left him she had never met a sweeter scent.[^s12.265] "It was from my folly and my youth," she said, "that he died in my lap, and I then laid his head on a pillow and rose with the women to weep and beat my face."[^s12.266] Fāṭimah said:
+
+> «يا أبتاه، أجاب ربا دعاه، يا أبتاه، من جنة الفردوس مأواه، يا أبتاه، إلى جبريل ننعاه»
+> *"O my father, who answered a Lord who called him! O my father, whose home is the Garden of Firdaws! O my father, to Jibrīl we give the news of his death!"*[^bukh4462]
+
+## The news of his death
+
+Abū Bakr was at al-Sunḥ. ʿUmar stood up and said, "By Allāh, the Messenger of Allāh ﷺ has not died. Allāh will surely raise him, and he will cut off the hands and feet of men."[^bukh3667] In one report he said that he had gone to his Lord as Mūsā went, who came back to his people after forty nights.[^s12.274]
+
+Abū Bakr rode in on his horse and went through the mosque to ʿĀʾishah's room without speaking to anyone. The Prophet ﷺ was covered with a striped Yemeni cloak. Abū Bakr uncovered his face, bent over him, kissed him and wept. "My father be your ransom, Prophet of Allāh," he said. "Allāh will not join two deaths for you. The death that was written for you, you have died."[^bukh1241] In another report he said, "You are good in life and in death."[^bukh3667]
+
+He came out while ʿUmar was speaking to the people, and told him to sit down, but ʿUmar would not. Abū Bakr began to speak, and the people turned to him and left ʿUmar.[^bukh1241] He praised Allāh and said:
+
+> «ألا من كان يعبد محمدا ﷺ فإن محمدا قد مات، ومن كان يعبد الله فإن الله حي لا يموت»
+> *"Whoever worshipped Muḥammad ﷺ, Muḥammad has died. Whoever worships Allāh, Allāh is living and does not die."*[^bukh3668]
+
+He recited, "You will die, and they will die" (39:30), and from [[Sūrat Āl ʿImrān]], "Muḥammad is only a messenger; messengers have passed away before him. If he dies or is killed, will you turn back on your heels?" (3:144). The people sobbed.[^bukh3668] It was as if they had never known that Allāh had sent down that verse until Abū Bakr recited it, and everyone was heard reciting it after him. ʿUmar said, "When I heard Abū Bakr recite it my legs would not carry me, and I fell to the ground. I knew then that the Prophet ﷺ had died."[^bukh4454]
+
+The Anṣār gathered in the hall of [[Banū Sāʿidah]], where Abū Bakr was given the pledge, and the next day all the people pledged themselves to him.[^bukh3668][^bukh7219] This is told in [[Saqīfat Banī Sāʿidah]].
+
+## The grief of Madīnah
+
+"The day he [[al-Hijrah ilā al-Madīnah|came into Madīnah]] everything in it was lit up," said Anas, "and the day he died everything in it was dark. We had not finished burying him before we no longer knew our own hearts."[^s12.275] [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ said that some of the Companions grieved until they were almost beside themselves, and that he was one of them.[^s12.275] It is told that he could not speak, that ʿAlī could not move, and that ʿAbdullāh b. Unays ﵁ wasted away until he died of grief.[^s12.274]
+
+After his death Abū Bakr said to ʿUmar, "Come, let us visit [[Umm Ayman]] as the Messenger of Allāh ﷺ used to visit her." She wept when they came. They told her that what is with Allāh was better for His Messenger. "I am not weeping because I do not know that," she said. "I am weeping because revelation has been cut off from heaven." They wept with her.[^musl2454]
+
+He had once said that the people would console one another after him with their loss of him, and they had not understood. When he died they met one another with that consolation.[^s12.340] [[Ḥassān b. Thābit]] ﵁ said in one of his elegies:
+
+> «إن الرزية لا رزية مثلها ... ميت بطيبة مثله لم يفقد»
+> *"The loss like which there is no loss is one who died in Ṭaybah, whose like was never lost."*[^s12.287n1]
 
 ## Washing and shrouding
 
-When the pledge had been given to Abū Bakr, the people turned on the Tuesday to the preparation of the Prophet ﷺ.[^s12.321] They differed whether to strip him as they stripped their dead or to wash him in his clothes; Allāh cast sleep on them until each man's chin was on his chest, and a speaker from the side of the house whom they did not know told them to wash the Messenger of Allāh ﷺ with his clothes on. They washed him in his shirt, pouring water and lote-leaf over it and rubbing him through the shirt, not with their hands.[^s12.321] ʿĀʾishah ﵂ used to say that had she known at the start what she knew at the end, none would have washed him but his wives.[^s12.321] Abū Bakr told the Anṣār and [[Quraysh]], who had each called out a claim to him, that none should enter but one who had been called.[^s12.321]
+On Tuesday, when the pledge to Abū Bakr was done, they turned to preparing him for burial. They did not know whether to undress him as they did their dead. Sleep fell on them, and a voice from the side of the room, whose speaker they did not know, told them to wash him with his clothes on. They washed him in his shirt, pouring water and lote over it. ʿĀʾishah used to say that if she had known at first what she knew later, only his wives would have washed him.[^s12.321]
 
-Those in the house were his family: his uncle al-ʿAbbās ﵁, ʿAlī, [[al-Faḍl b. al-ʿAbbās]], [[Qutham b. al-ʿAbbās]] ﵁, [[Usāmah b. Zayd]] ﵁ and his freedman Ṣāliḥ. ʿAlī washed him and propped him against his chest; al-ʿAbbās, al-Faḍl and Qutham turned him, and Usāmah and Ṣāliḥ poured the water.[^s12.324] [[Aws b. Khawlī]] al-Anṣārī ﵁, a Badrī, adjured ʿAlī by Allāh and by their share in the Messenger ﷺ, and ʿAlī let him in; he was present and took no part in the washing.[^s12.324] ʿAlī looked for what appears from a dead man and saw nothing, and kept saying, "May my father and mother be your ransom; how pure you were in life and in death."[^s12.322][^s12.324] A sweet scent rose, the like of which they had never found.[^s12.322] He was washed three times with lote-leaf, from a well called al-Ghars at [[Qubāʾ]] from which he used to drink.[^s12.323] When they had finished they dried him, and what is done for the dead was done.[^s12.324]
+Only his family were in the room, until [[Aws b. Khawlī]] ﵁, one of the Anṣār who had fought at [[Ghazwat Badr al-Kubrā|Badr]], called to ʿAlī, "I ask you by Allāh for our share in the Messenger of Allāh ﷺ," and ʿAlī let him in. ʿAlī leaned him against his own chest and washed him. Al-ʿAbbās and his sons al-Faḍl and [[Qutham b. al-ʿAbbās|Qutham]] helped to turn him, and Usāmah and his freedman Ṣāliḥ poured the water. "My father and mother be your ransom," said ʿAlī. "How good you are, in life and in death!"[^s12.324] He was washed three times, with water from the well of al-Ghars at [[Qubāʾ]], from which he used to drink.[^s12.323]
 
-He was shrouded in three white Yemeni sheets of Saḥūl, of cotton, with no shirt and no turban among them.[^bukh1264][^musl941][^s12.326] He had been wrapped in a Yemeni *ḥullah* belonging to a son of Abū Bakr, which was taken off him; the son took it and gave it in charity, or, in another report, sold it and gave its price in charity.[^musl941][^s12.326]
+He was shrouded in three white cotton sheets of Saḥūl in Yemen, with no shirt or turban among them.[^bukh1264] A Yemeni suit of ʿAbdullāh b. Abī Bakr's had been put on him first and was taken off. ʿAbdullāh meant to keep it for his own shroud, but said, "If Allāh had been pleased with it for His Prophet, He would have shrouded him in it," and gave its price in charity.[^musl941]
 
 ## The prayer over him
 
-When the preparation was finished on the Tuesday, he was placed on his bier in his house. The people entered in successive groups and prayed over him, without an imām, row by row: first the men, then the women, then the boys, until no one in al-Madīnah, free or slave, had not prayed over him.[^s12.329] ʿAlī said that no one should stand over him, for he was their imām alive and dead; the people prayed over him and made the takbīr, while ʿAlī stood facing him saying "Peace upon you, O Prophet, and the mercy of Allāh and His blessings" and that they bore witness that he had conveyed what was sent down to him, counselled his community and striven in the way of Allāh until Allāh gave His religion might.[^s12.329] In another report Abū Bakr and ʿUmar, standing in the first row, bore witness in the same words.[^s12.330] Asked whether prayer is made over the prophets, Abū Bakr said that a people come, say the takbīr and supplicate, and others come, until the people have finished.[^s12.330]
+He was laid on his bier in his room. The men went in and prayed over him group after group, then the women, then the boys, and no one led them. "No one is to stand as imām over him," said ʿAlī. "He is your imām, in life and in death."[^s12.329] In the end no one was left in Madīnah, free or slave, who had not prayed over him.[^s12.330]
 
-## The burial
+Abū Bakr and ʿUmar went in with as many of [[al-Muhājirūn|the Muhājirūn]] and the Anṣār as the room would hold. "O Allāh," they said, "we bear witness that he conveyed what was sent down to him, and was sincere to his community, and strove in the way of Allāh," and the people said "Āmīn".[^s12.330]
 
-The Muslims differed about where to bury him: one said at al-Baqīʿ with his Companions, another in his mosque. Abū Bakr said that he had heard the Messenger of Allāh ﷺ say that Allāh does not take a prophet except in the place where he loves to be buried, and that they should bury him in the place of his bed. The bed on which he died was lifted and they dug beneath it.[^s12.333][^s12.334] Al-ʿAbbās sent for two men, one to [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁, who dug a *ḍarīḥ* (trench grave) for the people of [[Makkah al-Mukarramah|Makkah]], and one to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁, who dug a *laḥd* (side niche) for the people of al-Madīnah. They said, "O Allāh, choose for Your Messenger." Abū Ṭalḥah was found and brought, Abū ʿUbaydah was not found, and a laḥd was dug.[^s12.334] According to another report, in al-Madīnah there were a laḥd-digger and a ḍarīḥ-digger, and they sent for both and left it to whichever came first; the laḥd-digger came first.[^s12.336]
+## The grave
 
-He was buried in the middle of the night, the night of Wednesday.[^s12.334] ʿAlī, al-Faḍl, Qutham and [[Shuqrān]] ﵁ went down into his grave, and Aws b. Khawlī, who had adjured ʿAlī, was told to go down also.[^s12.334] A red velvet cloak (*qaṭīfah*) was placed in the grave beneath him; Shuqrān said that no one would ever wear it after the Prophet ﷺ.[^musl967][^s12.334][^s12.335] Unbaked bricks were set up over him in the laḥd, nine in one report, and [[Bilāl b. Rabāḥ|Bilāl]] ﵁ sprinkled water on the grave with a waterskin from the side of the head to the feet.[^s12.335] ʿĀʾishah said that they did not know of the burial until they heard the sound of the spades.[^s12.336] Fāṭimah ﵂ said to Anas ﵁ when he was buried, "O Anas, did your souls consent to throw dust upon the Messenger of Allāh ﷺ?"[^s12.337] Sufyān al-Tammār saw the grave humped.[^bukh1390] [[Saʿd b. Abī Waqqāṣ]] ﵁, in the illness in which he died, asked that a laḥd be dug for him and unbaked bricks set up over him as was done for the Prophet ﷺ.[^musl966]
+Some wanted to bury him with his Companions at al-Baqīʿ, and some in his mosque. Abū Bakr had heard the Messenger of Allāh ﷺ say, "No prophet has been taken but he is buried where he was taken." They lifted the bed on which he had died and dug beneath it.[^s12.333][^s12.334]
 
-When the wall fell in the time of al-Walīd b. ʿAbd al-Malik, and they began to rebuild it, a foot appeared, and they were alarmed and thought it was the foot of the Prophet ﷺ; ʿUrwah told them that it was only the foot of ʿUmar.[^bukh1390]
+[[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ dug graves as a straight trench, as for the people of Makkah, and [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ with a niche in the side (*laḥd*), as for the people of Madīnah. Al-ʿAbbās sent for both, and they said, "O Allāh, choose for Your Messenger." It was Abū Ṭalḥah who was found.[^s12.334]
 
-## Condolence
+He was buried in the middle of the night, the night before Wednesday. ʿAlī, al-Faḍl, Qutham and his freedman [[Shuqrān]] ﵁ went down into the grave. ʿAlī let Aws b. Khawlī come down too. A red wrap that the Prophet ﷺ used to wear was put in the grave.[^s12.334][^musl967] Shuqrān laid it there and said, "By Allāh, no one shall ever wear it after you."[^s12.334] Unbaked bricks were set upright over him,[^musl966] and [[Bilāl b. Rabāḥ|Bilāl]] ﵁ sprinkled the grave with water from a skin, beginning at his head.[^s12.335]
 
-A voice was heard, whose person they did not see, greeting the people of the house and reciting that every soul will taste death, and saying that in Allāh there is consolation for every calamity, a successor for everyone who perishes and a recovery for all that is lost.[^s12.340] ʿAlī said that it was al-Khiḍr. The report from Anas that tells of a man with a grey-streaked beard is mentioned in the books of fabrications,[^s12.340] and al-Bayhaqī called it utterly *munkar*.[^s12.340n2] The Prophet ﷺ had said that after him the people would console one another with the condolence for him, and that whoever is struck by a calamity should remember his calamity in him; when he died the people met and consoled one another with the loss of the Messenger of Allāh ﷺ.[^s12.340][^s12.273]
+"We were gathered together weeping, without sleep," said [[Umm Salamah]] ﵂, "when before dawn we heard the sound of the pickaxes." They cried out, and the people in the mosque cried out, and Madīnah shook with a single cry. Bilāl called the dawn prayer. When he came to the name of the Prophet ﷺ he wept and sobbed, and it added to their grief. "What a calamity it was!" she said. "No calamity has struck us since but it was light to us, when we remembered our loss of him."[^b8.149]
 
-## Disputes
+When he had been buried Fāṭimah said to Anas, "Were you content to throw earth on the Messenger of Allāh ﷺ?"[^bukh4462] He lies in ʿĀʾishah's room, and Abū Bakr and later ʿUmar were buried there after him.[^b8.153]
 
-**The onset and length of the illness.** [[Ibn Isḥāq]] places its start in the nights remaining of Ṣafar or at the beginning of Rabīʿ al-Awwal. [[Ibn Saʿd]] and al-Bayhaqī report that it began on a Wednesday and lasted thirteen days, and Abū ʿUmar took that view; Sulaymān al-Taymī said Saturday, and al-Khaṭṭābī followed him; al-Layth b. Saʿd said Monday in Ṣafar of the year eleven. Yaʿqūb b. Sufyān related it, and Abū ʿUmar said when two nights remained of Ṣafar; Muḥammad b. Qays related when eleven nights remained, and ʿUmar b. ʿAlī said when one night remained. ʿAlī is reported to have said that he fell ill on a Wednesday when one night was left of Ṣafar.[^s12.235][^s12.333]
+## What he left
 
-On the length, most say thirteen days; it is said fourteen, or twelve; nine is reported from ʿAlī; and ten, which Sulaymān al-Taymī affirmed, with the Prophet ﷺ cut off from the prayer for three days.[^s12.244] Ibn al-Jawzī says the headache began in ʿĀʾishah's house and his condition became severe in Maymūnah's; it is also said in the house of [[Zaynab bint Jaḥsh]] ﵂ or of Rayḥānah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds Maymūnah's house to be the relied-upon view, because it is what the two Shaykhs related from ʿĀʾishah.[^s12.235]
+He left no dinar, dirham or slave, and nothing but his white mule, his weapons, and land that he had made a charity for the traveller.[^bukh2739][^bukh4461] His coat of mail was in pawn with a Jew for thirty *ṣāʿ* of barley.[^bukh2916] When Fāṭimah asked Abū Bakr for her inheritance, he told her that the Messenger of Allāh ﷺ had said, "We are not inherited from. What we leave is charity." She lived for six months after him.[^bukh3093]
 
-**Who supported him.** On his going out to ʿĀʾishah's house the reports name al-ʿAbbās and another man; al-Faḍl b. al-ʿAbbās and another man; two men one of whom was ʿAlī; Usāmah and al-Faḍl; "Barīrah and Nūbah"; or, by another route in Ibn Saʿd, "… and al-Faḍl and Thawbān". These reports have been reconciled, supposing them established, by saying that his going out was repeated, so that those he leaned on were several.[^s12.237] In one report his entering her house was on a Monday and his death on the Monday that followed it.[^s12.238]
+ʿAbdullāh b. Abī Awfā ﵄ said that he made no will, except that he bequeathed the Book of Allāh.[^bukh2740] When people said in front of ʿĀʾishah that he had made a bequest to ʿAlī, she asked who said so. She had been holding him against her chest when he sank down and died.[^bukh4459]
 
-**His last prayer.** Al-Bayhaqī held that the prayer he prayed behind Abū Bakr in a single garment, was the Ṣubḥ of the Monday of his death. [[Ibn Kathīr]] calls this a weak view following Ibn ʿUqbah and ʿUrwah: that Monday prayer he did not pray with the people, and the last prayer he prayed with them was the Ẓuhr, as ʿĀʾishah's report states, and that was on the Thursday.[^s12.260][^s12.261]
+## Date, age and disputed points
 
-**His last words.** The reports of his last words and final bequest give "The prayer, and what your right hands possess" (Anas; ʿAlī, as his last speech), with the prayer repeated in [[Umm Salamah]]'s ﵂ report and in ʿAlī's answer to Kaʿb al-Aḥbār when he asked; "the majesty of my Lord, the Exalted" (Anas, in al-Ḥākim); "Expel the Jews of the people of the Ḥijāz and the people of Najrān from the Arabian Peninsula" (reported from Abū ʿUbaydah); and "the Highest Companion", given as the last word he spoke, which contains the meaning of *tawḥīd*, which must be the last speech of the believer.[^s12.256][^s12.258][^s12.259][^s12.260] It is said that *al-rafīq* is one of the names of Allāh; al-Azharī calls this an error and takes it to mean a group who dwell in the highest ʿIlliyyīn.[^s12.259]
+**The date.** There is no disagreement that he died on a Monday in Rabīʿ al-Awwal. Most say the twelfth; [[Mūsā b. ʿUqbah]] and al-Layth say the first, and Abū Mikhnaf and al-Kalbī the second, which [[al-Suhaylī]] preferred.[^s12.305] He objected that the day of [[ʿArafāt|ʿArafah]] that year was a Friday, from which no count puts a Monday on the twelfth. [[Ibn Kathīr]] answered that the new moon of Dhū al-Ḥijjah was seen a night later in Madīnah than in Makkah, and the months after it were full.[^s12.306] Most say that he died when the forenoon had grown hot, and Ibn Shihāb that it was when the sun had passed its height.[^s12.305] The sound view is that he was buried on the night before Wednesday, though Tuesday is also reported.[^s12.333] Most give the illness thirteen days; fourteen, twelve, ten and nine are also given.[^s12.244]
 
-**The hour of his death and its date.** Al-Suhaylī, Ibn Kathīr and Ibn Ḥajar say that there is no disagreement that he died on a Monday in Rabīʿ al-Awwal.[^s12.305] Ibn Shihāb says when the sun had passed its zenith, as does Ibn ʿUqbah; the author of *al-Manhal* says that most hold that it was when the forenoon had grown intense.[^s12.305]
+**His age.** ʿĀʾishah, Ibn ʿAbbās and Anas all give sixty-three, and Abū Bakr and ʿUmar died at the same age.[^bukh3902][^musl2348][^musl2349] Sixty-five and sixty are also related,[^s12.307] but the scholars agree that sixty-three is the soundest.[^s12.308]
 
-Most say the twelfth. Ibn ʿUqbah, al-Layth and al-Khwārizmī say from the crescent of Rabīʿ al-Awwal; Abū Mikhnaf and al-Kalbī say the second, which Sulaymān b. Ṭarkhān, Ibn Saʿd (from Muḥammad b. Qays) and others hold and [[al-Suhaylī]] preferred; Ibn Shihāb is also reported as saying that twelve nights had passed of Rabīʿ al-Awwal.[^s12.305]
+**His last prayer with the people.** [[Umm al-Faḍl]] ﵂ said that he never led them again after a *maghrib* in which he recited *al-Mursalāt*.[^bukh4429] Al-Bayhaqī held that the last was the dawn prayer of that Monday, behind Abū Bakr. Ibn Kathīr calls this weak, and says that it was the *ẓuhr* of the Thursday.[^s12.260][^s12.261]
 
-Al-Suhaylī objected to the twelfth because the standing at [[ʿArafāt|ʿArafah]] was agreed to fall on a Friday, the ninth of Dhū al-Ḥijjah, so that the twelfth of Rabīʿ al-Awwal cannot fall on a Monday by any reckoning. Ibn Kathīr says the only answer is a difference of moon-sighting, the people of Makkah having seen the crescent of Dhū al-Ḥijjah on the night of Thursday and the people of al-Madīnah on the night of Friday, so that, with the months after it counted complete, the first of Rabīʿ al-Awwal was a Thursday for them and the twelfth a Monday. Of the rival views, the saying of Abū Mikhnaf and al-Kalbī, though against the majority, is not unlikely if the three months before it were all of twenty-nine days, and that of Ibn ʿUqbah and al-Khwārizmī is closer in analogy than theirs.[^s12.306]
+**"The Highest Companion."** Some took *al-Rafīq* as a name of Allāh. Al-Azharī calls that an error, and explains it as the company who dwell in the highest ʿIlliyyīn, as in 4:69.[^s12.259] ʿAlī is reported to have said that his last words were the charge about the prayer.[^s12.256]
 
-**His age.** Anas, ʿĀʾishah and Ibn ʿAbbās report sixty-three; Anas adds that Abū Bakr and ʿUmar also died at sixty-three.[^musl2348][^musl2349][^bukh3902][^bukh3903] In another report Ibn ʿAbbās says sixty-five, and in a report in Muslim he reckons forty at his being sent, fifteen in Makkah and ten from the [[al-Hijrah ilā al-Madīnah|hijrah]]; and Anas, in a report in Ibn Saʿd, said sixty, with ten years in Makkah and ten in al-Madīnah.[^musl2353][^s12.307] Ibn ʿAsākir, al-Nawawī, Abū ʿUmar, Ibn Saʿd and [[al-Dhahabī]] hold sixty-three the soundest; the report of sixty is explained as leaving out the fractions, and that of sixty-five is interpreted in accordance with sixty-three or as a doubt; ʿUrwah rejected Ibn ʿAbbās's "sixty-five" as an error. Al-Qāḍī relates from Ibn ʿAbbās and Saʿīd b. al-Musayyab an irregular (*shādhdh*) report of forty-three at his being sent, the correct figure being forty. They agree on ten years in al-Madīnah and forty before prophethood and differ only over the length of his stay in Makkah after it; the sound view is thirteen years.[^s12.307][^s12.308]
+**"Two deaths."** To [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] the clearest explanation is that Abū Bakr was answering those who said that he would come back, since he would then have to die again.[^s12.302]
 
-**The document.** Al-Bayhaqī and al-Dhahabī say that ʿUmar intended only to lighten the burden on the Prophet ﷺ, knowing that Allāh had completed the religion; had the document been revelation the Prophet ﷺ would not have left it for their disagreement. Sufyān b. ʿUyaynah is cited that he meant to write the succession of Abū Bakr and then left it, relying on what he knew of Allāh's decree. Al-Māzarī says that the Companions' disagreement was permissible, as the command carried indications that it was not firm; al-Nawawī says ʿUmar's words came from the strength of his understanding, and that the Prophet ﷺ's not rebuking him is an indication of approval.[^s12.248][^s12.249]
+**The shroud and the prayer.** Two garments, or seven, are also reported,[^s12.326] but al-Tirmidhī calls the three white sheets the soundest report.[^s12.327] That the people prayed over him singly, with no imām, is agreed.[^s12.330] The sound view is that it was a real funeral prayer and not only supplication.[^s12.332]
 
-**"Allāh will not join two deaths."** It is said that it is literal, rebutting those who claimed he would live to cut off hands; it is said that he will not die another death in the grave as others do; it is said that Allāh will not join the death of his self and the death of his sharīʿah; and it is said that "death" stands for distress. Ibn Ḥajar calls the first the clearest and soundest.[^s12.302]
+**Who went down into the grave.** Al-ʿAbbās, Usāmah and Ṣāliḥ are named in other lists,[^s12.336] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ in a report with a strong chain.[^s12.339] [[al-Mughīrah b. Shuʿbah|Al-Mughīrah b. Shuʿbah]] ﵁ claimed to be the last to touch him, having dropped in his ring on purpose, but al-Ḥākim holds that the last was Qutham.[^s12.339]
 
-**The washing.** Ibn Saʿd reports from Ibn ʿAbbās and Abū Bakr b. Muḥammad b. ʿAmr b. Ḥazm, with a weak chain, that al-ʿAbbās was not present; in a number of reports he was. The reports differ on who washed: ʿAlī, al-Faḍl, Usāmah and Shuqrān; ʿAlī, al-Faḍl and Usāmah; al-ʿAbbās, ʿAlī and al-Faḍl.[^s12.323][^s12.324] That he was washed in his shirt was held by al-Bājī to be perhaps particular to him, since the sunnah with Mālik, Abū Ḥanīfah and the majority is to strip the dead; the author replies that the principle is that there is no particularity without evidence, and none has been found.[^s12.324][^s12.325]
-
-**The shroud.** Besides three white garments, the reports say two garments and a *ḥibarah* burd (Jābir, with a ḥasan chain), seven garments (from ʿAlī, with a ḥasan chain; another report in Ibn Abī Shaybah has ʿAbdullāh b. Muḥammad b. ʿAqīl in its chain), two white garments (from al-Faḍl, with a fabricator in its chain[^s12.326n5]), two *rayṭahs* and a Najrānī burd, three garments one of them a shirt (from Anas), and the shirt in which he died with a Najrānī ḥullah (from Ibn ʿAbbās, weak). Al-Tirmidhī says that three white garments is the soundest. Al-Shāfiʿī and the majority read "no shirt and no turban among them" to mean that he was shrouded in no more than the three; others read it as meaning that the shirt and turban were extra to the three.[^s12.326][^s12.327][^s12.328]
-
-**The prayer.** Ibn Kathīr and Abū ʿUmar report that their praying singly with no imām is agreed upon. Al-Shāfiʿī says it was because of the greatness of the Prophet ﷺ and their vying over who would take charge of it; others, so that each prayed over him directly; al-Suhaylī, that it was by instruction and particular to him. Some Maghribīs took Abū ʿUmar up on it, as Ibn al-Qaṣṣār reported disagreement whether it was a real prayer or supplication, and it is said that Abū Bakr led it, but that report comes through Ḥarām b. ʿUthmān, who is very weak. Ibn Diḥyah called it weak with certainty.[^s12.330][^s12.331][^s12.332][^s12.335]
-
-Some scholars raised objections in several points: that no report of a prayer with an imām is found, sound, ḥasan or weak, and that the ḥadīth of Ibn Masʿūd, which has come by routes that strengthen one another to near ḥasan, is explicit for Abū ʿUmar's view; Ibn Diḥyah says the sound view is that they prayed singly with no imām, and al-Shāfiʿī was firm in it. The sound view, held by the majority and stated by al-Qāḍī ʿIyāḍ and al-Nawawī, is that it was a real prayer; a small band held that they only supplicated. The length of the prayer is given as from the passing of the zenith on Monday until the like on Tuesday; it is said three days.[^s12.330][^s12.331][^s12.332][^s12.335]
-
-**Who went down into the grave.** Musaddad's report from ʿAlī names ʿAlī, al-ʿAbbās, al-Faḍl and Ṣāliḥ as those who interred him apart from the people; al-Ḥākim and al-Bayhaqī from Ibn ʿAbbās, ʿAlī, al-Faḍl, Qutham, Shuqrān and Aws b. Khawlī; al-Shaʿbī names ʿAlī, al-Faḍl and Usāmah, and reports, from Marḥab or Ibn Abī Marḥab, that [[ʿAbd al-Raḥmān b. ʿAwf]] was brought into the grave with them; a report from Ibn Abī Marḥab, with a strong chain, says that four went down, one of them ʿAbd al-Raḥmān b. ʿAwf.[^s12.336][^s12.337][^s12.339] The day of burial: Ibn Kathīr holds Monday's death and Wednesday's burial to be the sound view of the majority, and calls the reports of Tuesday, or of three days unburied, gharīb; one report from ʿAlī says Tuesday, and ʿĀʾishah's report speaks of hearing the spades on the night of Tuesday.[^s12.333][^s12.336]
-
-**The last to be in contact with him.** Al-Mughīrah b. Shuʿbah claimed to be the last, having thrown in his ring or an axe and gone down to take it. ʿAlī said it was Qutham b. al-ʿAbbās; al-Ḥākim says that is the soundest view. Ibn Kathīr says that al-Mughīrah's claim is not sound since he was not present at the burial; the author objects that this is open to question.[^s12.338][^s12.339]
-
-**Doubt about his death.** It is related that some of the people doubted whether he had died, and that [[Asmāʾ bint ʿUmays]] ﵂ put her hand between his shoulders and said that the seal had been lifted from between his shoulders; Ibn Kathīr says that [[al-Wāqidī]] is weak, his shaykhs unnamed and the report *munqaṭiʿ* in any case, contrary to what is sound and very strange.[^s12.266]
+**Other reports.** In a long report the angel of death asks his leave to enter. Some of its chains are broken, and one is connected through trustworthy men.[^s12.263][^s12.264] A voice is said to have consoled his family, and ʿAlī to have said that it was al-Khiḍr; Anas's version, in which a man comes in and weeps, is listed among the fabrications.[^s12.340] The story that ʿUkāshah asked to strike him in retaliation is false, and comes through a liar.[^s12.243]
 
 ## References
 
-1. *Ṣaḥīḥ al-Bukhārī* (al-Sulṭāniyyah).
-2. *Ṣaḥīḥ Muslim* (ʿAbd al-Bāqī).
-3. *Subul al-Hudā war-Rashād*, al-Ṣāliḥī (Beirut 1414/1993).
+- *Ṣaḥīḥ al-Bukhārī*
+- *Ṣaḥīḥ Muslim*
+- *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
+- *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr
 
+[^bukh198]: *Ṣaḥīḥ al-Bukhārī*, no. 198.
+[^bukh466]: *Ṣaḥīḥ al-Bukhārī*, no. 466.
+[^bukh467]: *Ṣaḥīḥ al-Bukhārī*, no. 467.
+[^bukh664]: *Ṣaḥīḥ al-Bukhārī*, no. 664.
+[^bukh679]: *Ṣaḥīḥ al-Bukhārī*, no. 679.
+[^bukh681]: *Ṣaḥīḥ al-Bukhārī*, no. 681.
+[^bukh687]: *Ṣaḥīḥ al-Bukhārī*, no. 687.
+[^bukh1241]: *Ṣaḥīḥ al-Bukhārī*, no. 1241.
 [^bukh1264]: *Ṣaḥīḥ al-Bukhārī*, no. 1264.
 [^bukh1390]: *Ṣaḥīḥ al-Bukhārī*, no. 1390.
+[^bukh2739]: *Ṣaḥīḥ al-Bukhārī*, no. 2739.
+[^bukh2740]: *Ṣaḥīḥ al-Bukhārī*, no. 2740.
+[^bukh2916]: *Ṣaḥīḥ al-Bukhārī*, no. 2916.
+[^bukh3093]: *Ṣaḥīḥ al-Bukhārī*, no. 3093.
+[^bukh3654]: *Ṣaḥīḥ al-Bukhārī*, no. 3654.
+[^bukh3667]: *Ṣaḥīḥ al-Bukhārī*, no. 3667.
+[^bukh3668]: *Ṣaḥīḥ al-Bukhārī*, no. 3668.
+[^bukh3799]: *Ṣaḥīḥ al-Bukhārī*, no. 3799.
 [^bukh3902]: *Ṣaḥīḥ al-Bukhārī*, no. 3902.
-[^bukh3903]: *Ṣaḥīḥ al-Bukhārī*, no. 3903.
+[^bukh4042]: *Ṣaḥīḥ al-Bukhārī*, no. 4042.
+[^bukh4294]: *Ṣaḥīḥ al-Bukhārī*, no. 4294.
+[^bukh4428]: *Ṣaḥīḥ al-Bukhārī*, no. 4428.
+[^bukh4429]: *Ṣaḥīḥ al-Bukhārī*, no. 4429.
+[^bukh4431]: *Ṣaḥīḥ al-Bukhārī*, no. 4431.
+[^bukh4432]: *Ṣaḥīḥ al-Bukhārī*, no. 4432.
+[^bukh4433]: *Ṣaḥīḥ al-Bukhārī*, no. 4433.
+[^bukh4435]: *Ṣaḥīḥ al-Bukhārī*, no. 4435.
+[^bukh4438]: *Ṣaḥīḥ al-Bukhārī*, no. 4438.
+[^bukh4439]: *Ṣaḥīḥ al-Bukhārī*, no. 4439.
+[^bukh4442]: *Ṣaḥīḥ al-Bukhārī*, no. 4442.
+[^bukh4444]: *Ṣaḥīḥ al-Bukhārī*, no. 4444.
+[^bukh4445]: *Ṣaḥīḥ al-Bukhārī*, no. 4445.
 [^bukh4447]: *Ṣaḥīḥ al-Bukhārī*, no. 4447.
+[^bukh4448]: *Ṣaḥīḥ al-Bukhārī*, no. 4448.
+[^bukh4449]: *Ṣaḥīḥ al-Bukhārī*, no. 4449.
+[^bukh4450]: *Ṣaḥīḥ al-Bukhārī*, no. 4450.
+[^bukh4454]: *Ṣaḥīḥ al-Bukhārī*, no. 4454.
+[^bukh4458]: *Ṣaḥīḥ al-Bukhārī*, no. 4458.
+[^bukh4459]: *Ṣaḥīḥ al-Bukhārī*, no. 4459.
+[^bukh4461]: *Ṣaḥīḥ al-Bukhārī*, no. 4461.
+[^bukh4462]: *Ṣaḥīḥ al-Bukhārī*, no. 4462.
 [^bukh4463]: *Ṣaḥīḥ al-Bukhārī*, no. 4463.
+[^bukh4469]: *Ṣaḥīḥ al-Bukhārī*, no. 4469.
+[^bukh4998]: *Ṣaḥīḥ al-Bukhārī*, no. 4998.
+[^bukh5648]: *Ṣaḥīḥ al-Bukhārī*, no. 5648.
+[^bukh5666]: *Ṣaḥīḥ al-Bukhārī*, no. 5666.
+[^bukh7219]: *Ṣaḥīḥ al-Bukhārī*, no. 7219.
+[^musl418]: *Ṣaḥīḥ Muslim*, no. 418.
+[^musl419]: *Ṣaḥīḥ Muslim*, no. 419.
+[^musl479]: *Ṣaḥīḥ Muslim*, no. 479.
+[^musl532]: *Ṣaḥīḥ Muslim*, no. 532.
 [^musl941]: *Ṣaḥīḥ Muslim*, no. 941.
 [^musl966]: *Ṣaḥīḥ Muslim*, no. 966.
 [^musl967]: *Ṣaḥīḥ Muslim*, no. 967.
+[^musl1297]: *Ṣaḥīḥ Muslim*, no. 1297.
+[^musl1637]: *Ṣaḥīḥ Muslim*, no. 1637.
+[^musl1637n]: *Ṣaḥīḥ Muslim*, no. 1637, editor's note (taḥqīq).
+[^musl2191]: *Ṣaḥīḥ Muslim*, no. 2191.
+[^musl2192]: *Ṣaḥīḥ Muslim*, no. 2192.
 [^musl2348]: *Ṣaḥīḥ Muslim*, no. 2348.
 [^musl2349]: *Ṣaḥīḥ Muslim*, no. 2349.
-[^musl2353]: *Ṣaḥīḥ Muslim*, no. 2353.
+[^musl2382]: *Ṣaḥīḥ Muslim*, no. 2382.
+[^musl2387]: *Ṣaḥīḥ Muslim*, no. 2387.
+[^musl2408]: *Ṣaḥīḥ Muslim*, no. 2408.
 [^musl2444]: *Ṣaḥīḥ Muslim*, no. 2444.
-[^s12.229]: *Subul al-Hudā*, 12:229.
-[^s12.230]: *Subul al-Hudā*, 12:230.
-[^s12.232]: *Subul al-Hudā*, 12:232.
-[^s12.233]: *Subul al-Hudā*, 12:233.
-[^s12.234]: *Subul al-Hudā*, 12:234.
-[^s12.235]: *Subul al-Hudā*, 12:235.
-[^s12.236]: *Subul al-Hudā*, 12:236.
-[^s12.237]: *Subul al-Hudā*, 12:237.
-[^s12.238]: *Subul al-Hudā*, 12:238.
-[^s12.239]: *Subul al-Hudā*, 12:239.
-[^s12.240]: *Subul al-Hudā*, 12:240.
-[^s12.241]: *Subul al-Hudā*, 12:241.
-[^s12.242]: *Subul al-Hudā*, 12:242.
+[^musl2450]: *Ṣaḥīḥ Muslim*, no. 2450.
+[^musl2454]: *Ṣaḥīḥ Muslim*, no. 2454.
+[^musl2877]: *Ṣaḥīḥ Muslim*, no. 2877.
+[^s6.248]: *Subul al-Hudā*, 6:248.
+[^s12.229]: *Subul al-Hudā*, 12:229; from Ibn ʿUmar.
+[^s12.233]: *Subul al-Hudā*, 12:233–234; from Ibn Isḥāq, Aḥmad and others.
+[^s12.235]: *Subul al-Hudā*, 12:235; the army and the onset from Ibn Isḥāq.
+[^s12.236]: *Subul al-Hudā*, 12:236; from Ibn ʿUmar.
+[^s12.237]: *Subul al-Hudā*, 12:237; from Ibn Isḥāq, related by al-Balādhurī.
+[^s12.239]: *Subul al-Hudā*, 12:239; related by Aḥmad with a sound chain from Fāṭimah bint al-Yamān.
+[^s12.241]: *Subul al-Hudā*, 12:241; from ʿUrwah.
+[^s12.242]: *Subul al-Hudā*, 12:242; related by Ibn Saʿd, Abū Yaʿlā, al-Ṭabarānī and others.
 [^s12.243]: *Subul al-Hudā*, 12:243.
-[^s12.244]: *Subul al-Hudā*, 12:244.
-[^s12.245]: *Subul al-Hudā*, 12:245.
-[^s12.246]: *Subul al-Hudā*, 12:246.
-[^s12.247]: *Subul al-Hudā*, 12:247.
+[^s12.244]: *Subul al-Hudā*, 12:244; ʿUmar's leading the prayer from ʿAbdullāh b. Zamʿah, related by Aḥmad and Abū Dāwūd.
 [^s12.248]: *Subul al-Hudā*, 12:248.
-[^s12.249]: *Subul al-Hudā*, 12:249.
-[^s12.250]: *Subul al-Hudā*, 12:250.
-[^s12.251]: *Subul al-Hudā*, 12:251.
-[^s12.252]: *Subul al-Hudā*, 12:252.
-[^s12.253]: *Subul al-Hudā*, 12:253.
-[^s12.254]: *Subul al-Hudā*, 12:254.
-[^s12.256]: *Subul al-Hudā*, 12:256.
-[^s12.257]: *Subul al-Hudā*, 12:257.
-[^s12.258]: *Subul al-Hudā*, 12:258.
+[^s12.250]: *Subul al-Hudā*, 12:250; the first report from Sahl b. Saʿd, its men those of the *Ṣaḥīḥ*.
+[^s12.256]: *Subul al-Hudā*, 12:256; from Anas, with like reports from Umm Salamah and ʿAlī.
 [^s12.259]: *Subul al-Hudā*, 12:259.
 [^s12.260]: *Subul al-Hudā*, 12:260.
 [^s12.261]: *Subul al-Hudā*, 12:261.
-[^s12.262]: *Subul al-Hudā*, 12:262.
 [^s12.263]: *Subul al-Hudā*, 12:263.
 [^s12.264]: *Subul al-Hudā*, 12:264.
-[^s12.265]: *Subul al-Hudā*, 12:265.
-[^s12.266]: *Subul al-Hudā*, 12:266.
-[^s12.273]: *Subul al-Hudā*, 12:273.
-[^s12.274]: *Subul al-Hudā*, 12:274.
-[^s12.275]: *Subul al-Hudā*, 12:275.
+[^s12.265]: *Subul al-Hudā*, 12:265; related by Aḥmad, al-Bazzār and al-Bayhaqī with a sound chain.
+[^s12.266]: *Subul al-Hudā*, 12:266; related by Aḥmad and al-Bayhaqī.
+[^s12.274]: *Subul al-Hudā*, 12:274; from Ibn al-Munayyir.
+[^s12.275]: *Subul al-Hudā*, 12:275; Anas's words related by Aḥmad and by al-Tirmidhī, who graded them *ḥasan*.
+[^s12.287n1]: *Subul al-Hudā*, 12:287 n. 1 (taḥqīq); the line is also in the text at 12:283.
 [^s12.298]: *Subul al-Hudā*, 12:298.
-[^s12.299]: *Subul al-Hudā*, 12:299.
-[^s12.300]: *Subul al-Hudā*, 12:300.
-[^s12.301]: *Subul al-Hudā*, 12:301.
 [^s12.302]: *Subul al-Hudā*, 12:302.
-[^s12.303]: *Subul al-Hudā*, 12:303.
-[^s12.304]: *Subul al-Hudā*, 12:304.
+[^s12.303]: *Subul al-Hudā*, 12:303; related by Ibn Saʿd with a sound chain.
 [^s12.305]: *Subul al-Hudā*, 12:305.
 [^s12.306]: *Subul al-Hudā*, 12:306.
 [^s12.307]: *Subul al-Hudā*, 12:307.
 [^s12.308]: *Subul al-Hudā*, 12:308.
-[^s12.309]: *Subul al-Hudā*, 12:309.
-[^s12.311]: *Subul al-Hudā*, 12:311.
-[^s12.313]: *Subul al-Hudā*, 12:313.
-[^s12.314]: *Subul al-Hudā*, 12:314.
-[^s12.315]: *Subul al-Hudā*, 12:315.
-[^s12.321]: *Subul al-Hudā*, 12:321.
-[^s12.322]: *Subul al-Hudā*, 12:322.
-[^s12.323]: *Subul al-Hudā*, 12:323.
-[^s12.324]: *Subul al-Hudā*, 12:324.
-[^s12.325]: *Subul al-Hudā*, 12:325.
+[^s12.321]: *Subul al-Hudā*, 12:321; from ʿĀʾishah, related by Abū Dāwūd, Ibn Ḥibbān and al-Ḥākim.
+[^s12.323]: *Subul al-Hudā*, 12:323; from Abū Jaʿfar Muḥammad b. ʿAlī.
+[^s12.324]: *Subul al-Hudā*, 12:324; from Ibn ʿAbbās, related by Aḥmad.
 [^s12.326]: *Subul al-Hudā*, 12:326.
 [^s12.327]: *Subul al-Hudā*, 12:327.
-[^s12.328]: *Subul al-Hudā*, 12:328.
-[^s12.329]: *Subul al-Hudā*, 12:329.
-[^s12.330]: *Subul al-Hudā*, 12:330.
-[^s12.331]: *Subul al-Hudā*, 12:331.
+[^s12.329]: *Subul al-Hudā*, 12:329; the order of the groups from Ibn Isḥāq, ʿAlī's words from Ibn Saʿd.
+[^s12.330]: *Subul al-Hudā*, 12:330; the words of Abū Bakr and ʿUmar from al-Wāqidī.
 [^s12.332]: *Subul al-Hudā*, 12:332.
 [^s12.333]: *Subul al-Hudā*, 12:333.
-[^s12.334]: *Subul al-Hudā*, 12:334.
-[^s12.335]: *Subul al-Hudā*, 12:335.
+[^s12.334]: *Subul al-Hudā*, 12:334; from Ibn ʿAbbās, related by Abū Yaʿlā and Ibn Mājah.
+[^s12.335]: *Subul al-Hudā*, 12:335; from Jābir.
 [^s12.336]: *Subul al-Hudā*, 12:336.
-[^s12.337]: *Subul al-Hudā*, 12:337.
-[^s12.338]: *Subul al-Hudā*, 12:338.
 [^s12.339]: *Subul al-Hudā*, 12:339.
-[^s12.340]: *Subul al-Hudā*, 12:340.
-[^s12.326n5]: *Subul al-Hudā*, 12:326 n. 5 (taḥqīq).
-[^s12.340n2]: *Subul al-Hudā*, 12:340 n. 2 (taḥqīq).
+[^s12.340]: *Subul al-Hudā*, 12:340; the consolation from Sahl b. Saʿd, with a *ḥasan* chain.
+[^b8.149]: *al-Bidāyah wa-l-Nihāyah*, 8:149; Umm Salamah's report from al-Wāqidī.
+[^b8.153]: *al-Bidāyah wa-l-Nihāyah*, 8:153.
