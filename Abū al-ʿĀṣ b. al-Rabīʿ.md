@@ -108,6 +108,6 @@ He died in the caliphate of Abū Bakr, in Dhū al-Ḥijjah of the year 12,[^i7.2
 [^i7.206]: *al-Iṣābah*, no. 10182 (7:206).
 [^i7.207]: *al-Iṣābah*, no. 10182 (7:207).
 [^i7.208]: *al-Iṣābah*, no. 10182 (7:208).
-[^i7.208b]: *al-Iṣābah*, no. 10182 (7:208), from a report of Ṣāliḥ b. Kaysān, who thought he had it from al-Zuhrī.
+[^i7.208b]: *al-Iṣābah*, no. 10182 (7:208), from a report of Ṣāliḥ b. Kaysān, thought to be from al-Zuhrī.
 [^i7.208c]: *al-Iṣābah*, no. 10182 (7:208), from Abū Aḥmad al-Ḥākim.
 [^i7.209]: *al-Iṣābah*, no. 10182 (7:209).
