@@ -4315,3 +4315,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Fāṭimah bint al-Khaṭṭāb
 - 2026-12-25 · ledger · I8.271.05 — the print has «لسعد بن زيد» for the father of her son ʿAbd al-Raḥmān, where the entry names her husband Saʿīd b. Zayd; reading taken: the print kept in the entry, with a note
+- 2026-12-25 · rewrite · I8.271.05 — the same print «سعد»; reading taken: the note says she is said to have borne a son ʿAbd al-Raḥmān and names no father in that sentence
