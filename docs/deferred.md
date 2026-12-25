@@ -4565,3 +4565,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S6.316.91 — the gharīb on 6:316 glosses Banū al-Rabʿah as «حي من الأزد», against the report's lineage b. Qays b. Juhaynah; reading taken: the lineage, with the gloss noted beside it
 - 2026-12-25 · fix · K 4280, S 5:227 — ledger has no entry for al-Bukhārī's report (from ʿUrwah) that Khālid was ordered to enter Makkah from its upper part, at Kadāʾ, against al-Līṭ, the lower part, in Subul; reading taken: both reported, al-Bukhārī first
 - 2026-12-25 · fix · S 5:267 — ledger has no entry for the verdict that al-Bukhārī 4280's upper entrance for Khālid contradicts the sound reports; reading taken: both reports given, then the verdict in al-Ṣāliḥī's name
+
+## ʿAbdullāh b. Unays al-Juhanī
+- 2026-12-25 · ledger · I4.014.12 — the objection to al-Mizzī's date prints «أنه مات في هذه السنة أو غيره», unclear as it stands; reading taken: the statement in Ibn Yūnus concerns another man listed two entries later
+- 2026-12-25 · ledger · I4.014.15 — *al-Iṣābah* 4:14 names the man Ibn Unays was sent to kill «خالد بن نبيح العنزي», *Subul* 6:36 «سفيان بن خالد [بن نبيح]»; reading taken: each as printed
