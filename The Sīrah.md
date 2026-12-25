@@ -569,7 +569,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abyssinia]] — al-Ḥabashah, land to which Muslims made the first hijrah in Islam[^s2.363]
 - [[Bayt al-Maqdis]] — Jerusalem, where the Prophet ﷺ led the prophets in prayer on the Night Journey[^s3.84]
 - [[al-Lāt]] — idol of Thaqīf[^s6.296] at al-Ṭāʾif, demolished on the Prophet's ﷺ orders[^s6.226]
-- [[Fadak]] — entry in preparation
+- [[Fadak]] — the village whose people made peace with the Prophet ﷺ for half of their land[^s5.138]
 
 ## Books and their authors
 
@@ -686,6 +686,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s6.93]: *Subul al-Hudā*, 6:93.
 [^s6.94]: *Subul al-Hudā*, 6:94.
 [^s6.97]: *Subul al-Hudā*, 6:97.
+[^s5.138]: *Subul al-Hudā*, 5:138.
 [^s6.99]: *Subul al-Hudā*, 6:99.
 [^s6.117]: *Subul al-Hudā*, 6:117.
 [^s6.115]: *Subul al-Hudā*, 6:115.

@@ -2617,6 +2617,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I2.503.01 — «وهذا قد يخالف قول من قال: إنه شهد العقبة» has no clear referent; reading taken: "this may conflict", the referent not named
 - 2026-12-24 · ledger · I2.502.08 — the print has «ما مثلك برد», evidently «يرد»; reading taken: "a man like you is not turned away"
 - 2026-12-24 · ledger · I2.502.05 — the verse has «في سلاحي صيد» at 2:502 and «في جرابي صيد» at 7:194; reading taken: each entry as printed
+
+## Fadak
+- 2026-12-24 · rewrite · S5.169.06 — the gharīb gives Ibn Saʿd's distance of Fadak from Madīnah as «ستة أميال», where 6:97 has «ست ليال»; reading taken: six nights, the "six miles" left out
+- 2026-12-24 · rewrite · S5.138.20 — «وهذا أثبت القولين» does not name the two views; reading taken: the half-lands peace is judged the sounder of the two accounts of the terms
 - 2026-12-24 · ledger · M2144.09 — the print has «فقال: ثم تصنعت له», with no speech after «فقال:»; reading taken: the entry gives the narrative (he ate and drank, then she beautified herself) and nothing for «فقال»
 - 2026-12-24 · rewrite · M 2528 — Muslim has «وبين طلحة», which *Subul* 3:365 takes as Abū Ṭalḥah; reading taken: the note says he was paired with Abū ʿUbaydah, the footnote records that Muslim's wording is "Ṭalḥah", and the dispute with Ibn Isḥāq's pairing is given
 - 2026-12-24 · rewrite · K 1342 — «يقارف» is glossed only by a narrator's opinion, and the daughter is not named; reading taken: the word left in Arabic with Fulayḥ's gloss in the footnote, the daughter unnamed
