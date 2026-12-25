@@ -3802,3 +3802,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S8.412.04, S8.415.07 — unclear print; reading taken: the note leaves both reports out
 - 2026-12-25 · rewrite · S8.437.13 — which view «الأول» means; reading taken: the note says Ibn Ḥajar judged the last proposal forced and the first explanation correct
 - 2026-12-25 · fix · S 8:422 n. 2 — ledger has no entry for al-Būṣīrī's judgement that the chain of Faḍālah's report is broken (S8.422.01 of the Ibn Isḥāq ledger stops at the *ʿanʿanah*); reading taken: the note says the chain is judged broken, citing the note on the page
+
+## ʿUqbah b. Abī Muʿayṭ
+- 2026-12-25 · rewrite · K520.06, S4.64.81 — Ibn Masʿūd says he saw those the Prophet ﷺ named (ʿUqbah among them) lying dead at Badr and dragged to its well, while ʿUqbah was killed as a captive at ʿIrq al-Ẓubyah; reading taken: both stated as reported, not reconciled

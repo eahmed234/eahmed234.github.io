@@ -2,7 +2,7 @@
 
 - pages read: K 2711.
 - taḥqīq: none.
-- feeds: Ṣulḥ al-Ḥudaybiyah
+- feeds: Ṣulḥ al-Ḥudaybiyah, ʿUqbah b. Abī Muʿayṭ
 - skipped: isnād; the terms and Abū Jandal (ledgered from *Subul*).
 - unsettled: none.
 
