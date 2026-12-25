@@ -3565,6 +3565,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Aqḍiyat al-Nabī
 
+- 2026-12-24 · fix · S 9:219 n. 3 (taḥqīq) — ledger has no entry for the editors' remark that the chain of the camel report has an abandoned narrator; reading taken: the note states it, cited as taḥqīq
 - 2026-12-24 · ledger · S9.166.02 — «وروى البخاري عنه» follows Buraydah's report (the footnote cites Abū Bakrah); reading taken: "from him", narrator not to be named
 - 2026-12-24 · ledger · S9.168.05 — «أجعل بيني وبينك عمرا» reads ʿAmr, ʿUmar may be meant; reading taken: ʿAmr as printed
 - 2026-12-24 · ledger · S9.168.09 — «إسماعيل بن عباس», perhaps «ابن عياش»; reading taken: ʿAbbās as printed

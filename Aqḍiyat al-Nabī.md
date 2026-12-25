@@ -37,7 +37,7 @@ When two men, one from Ḥaḍramawt, disputed over land and he gave the oath to
 
 He rejected the testimony of a treacherous man or woman, of one who bore a grudge against his brother, and of a household's dependant in that household's favour,[^s9.217] and of a desert Arab against a townsman. He admitted that of a midwife, and of one man with two women in marriage.[^s9.218] He bought a horse from Sawwār b. al-Ḥārith, who then denied the sale; Khuzaymah b. Thābit testified for the Prophet ﷺ although he had not been present, saying that he knew he spoke only the truth. The Prophet ﷺ then declared that Khuzaymah's testimony for or against anyone was enough.[^s9.219]
 
-Where two men each brought proof that a camel was his, he judged it to be between them.[^s9.219] In a report with a weak chain, two men brought equal numbers of upright witnesses, and he drew lots between them.[^s9.219]
+Where two men each brought proof that a camel was his, he judged it to be between them,[^s9.219] though the chain of this report has an abandoned narrator.[^s9.219n3] In a report with a weak chain, two men brought equal numbers of upright witnesses, and he drew lots between them.[^s9.219]
 
 ### ʿAlī in Yemen
 
@@ -109,7 +109,7 @@ The hand was cut off for a quarter of a dinar and upwards.[^bukh6789][^musl1684]
 
 A woman of Juhaynah, pregnant from fornication, asked him to carry out the punishment. He told her guardian to treat her well and bring her after she had given birth. She was then stoned and he prayed over her. When [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ questioned this, he said that her repentance, divided among seventy people of Madīnah, would suffice them.[^s9.197] A man of Aslam confessed four times; the Prophet ﷺ asked whether he was mad and whether he was married (*muḥṣan*), and had him stoned. He spoke well of him but did not pray over him.[^s9.203] Of a man who ran when the stones hurt him and was killed, he said: "Why did you not leave him? Perhaps he would have repented."[^s9.203] To Hazzāl, a man of Aslam, he said that it would have been better had he covered the offender with his cloak.[^s9.197]
 
-Two men came to him, one saying that his son, a hired hand, had committed adultery with the other's wife and that he had ransomed him with a hundred sheep and a slave girl. The Prophet ﷺ judged "by the Book of Allāh": the sheep and the girl were returned, the son was flogged a hundred lashes and banished for a year, and Unays al-Aslamī was sent to the woman, who confessed and was stoned.[^bukh6633] He did not punish a woman who had been forced, but punished the man.[^s9.202]
+Two men came to him, one saying that his son, a hired hand, had committed adultery with the other's wife and that he had ransomed him with a hundred sheep and a slave girl. The Prophet ﷺ judged "by the Book of Allāh": the sheep and the girl were returned, the son was flogged a hundred lashes and banished for a year, and Unays al-Aslamī was sent to the woman, who confessed and was stoned.[^bukh6633] He did not punish a woman who had been forced, but punished the man.[^s9.202] An unmarried man of Banū Layth confessed four times that he had fornicated with a woman, and the Prophet ﷺ flogged him a hundred lashes. He then asked him for proof against the woman, who said that the man had lied, and the man was flogged eighty lashes, the *ḥadd* for slander (*qadhf*).[^s9.204]
 
 ### Wine, brigands and apostasy
 
@@ -121,7 +121,7 @@ People of ʿUraynah who came to Madīnah fell ill, and he told them they might g
 
 No case of retaliation (*qiṣāṣ*) was brought to him, according to Anas, without his urging pardon.[^s9.211] Whoever suffered bloodshed or a wound had the choice of retaliation, blood-money or pardon,[^s9.212] and retaliation for a wound was not to be taken until the wound had run its course.[^s9.211] A Muslim was not to be killed for an unbeliever.[^s9.212]
 
-A Jew crushed a girl's head between two stones for her silver ornaments. She indicated him with a nod, he confessed, and his head was crushed with stones.[^bukh6884][^musl1672] When one of two co-wives struck the other with a tent pole and she miscarried, he awarded a *ghurrah*, a male or female slave, for the unborn child and laid it on the woman's kin-group (*ʿāqilah*).[^s9.215] ʿAbdullāh b. Sahl was found killed at [[Ghazwat Khaybar|Khaybar]], and his kinsmen accused the Jews there. They would not swear to their claim, nor accept the oaths of the Jews, and the Prophet ﷺ paid the blood-money himself, a hundred she-camels.[^s9.215][^s9.216]
+A Jew crushed a girl's head between two stones for her silver ornaments. She indicated him with a nod, he confessed, and his head was crushed with stones.[^bukh6884][^musl1672] When one of two co-wives struck the other with a tent pole and she miscarried, he awarded a *ghurrah*, a male or female slave, for the unborn child and laid it on the woman's kin-group (*ʿāqilah*).[^s9.214][^s9.215] ʿAbdullāh b. Sahl was found killed at [[Ghazwat Khaybar|Khaybar]], and his kinsmen accused the Jews there. They would not swear to their claim, nor accept the oaths of the Jews, and the Prophet ﷺ paid the blood-money himself, a hundred she-camels.[^s9.215][^s9.216]
 
 He set the blood-money for injuries: a hundred camels for a nose cut off, fifty for a hand, a foot or an eye, ten for each finger and five for a tooth.[^s9.214] The fingers, he said, were equal, and so were the teeth.[^s9.213]
 
@@ -212,6 +212,7 @@ He set the blood-money for injuries: a hundred camels for a nose cut off, fifty 
 [^s9.200]: *Subul al-Hudā*, 9:200.
 [^s9.202]: *Subul al-Hudā*, 9:202.
 [^s9.203]: *Subul al-Hudā*, 9:203.
+[^s9.204]: *Subul al-Hudā*, 9:204.
 [^s9.205]: *Subul al-Hudā*, 9:205.
 [^s9.206]: *Subul al-Hudā*, 9:206.
 [^s9.208]: *Subul al-Hudā*, 9:208.
@@ -226,5 +227,6 @@ He set the blood-money for injuries: a hundred camels for a nose cut off, fifty 
 [^s9.217]: *Subul al-Hudā*, 9:217.
 [^s9.218]: *Subul al-Hudā*, 9:218.
 [^s9.219]: *Subul al-Hudā*, 9:219.
+[^s9.219n3]: *Subul al-Hudā*, 9:219 n. 3 (taḥqīq).
 [^s9.221]: *Subul al-Hudā*, 9:221.
 [^s9.222]: *Subul al-Hudā*, 9:222.
