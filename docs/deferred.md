@@ -4006,3 +4006,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Sariyyat Dhāt Aṭlāḥ
 - 2026-12-25 · rewrite · S6.143.05 — «يمكن النهار» is evidently «يكمن», and «فرآه صيدهم فأخذهم بعلة أصحاب» is garbled; reading taken: Kaʿb marched by night, was seen (by whom not said), and they came on horses
+
+## al-Muʾallafah Qulūbuhum
+- 2026-12-25 · ledger · K3778.01, K4332.01 — the division is dated «يوم فتح مكة», while K3147 and K4331 tie the Anṣār's words to the property of Hawāzin; reading taken: each report as printed
