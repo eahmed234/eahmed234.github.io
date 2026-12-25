@@ -50,7 +50,7 @@ Al-Ḥārith b. Hishām related that when the Prophet ﷺ entered Makkah, he and
 
 ## The loan
 
-When the Prophet ﷺ conquered Makkah, he borrowed a sum of ten thousand and some from ʿAbdullāh. On returning on the day of [[Ghazwat Ḥunayn|Ḥunayn]] he summoned him and said: "Take what you lent; may Allāh bless you in your wealth and your children. The recompense of a loan is only praise and repayment."[^i4.70]
+When the Prophet ﷺ conquered Makkah, he borrowed a sum of ten-odd thousand from ʿAbdullāh. On returning on the day of [[Ghazwat Ḥunayn|Ḥunayn]] he summoned him and said: "Take what you lent; may Allāh bless you in your wealth and your children. The recompense of a loan is only praise and repayment."[^i4.70]
 
 ## Under ʿUmar and death
 
