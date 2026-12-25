@@ -806,3 +806,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-25 05:33	al-Mustahziʾūn	1	165	0	4	4	0	0	fixed
 2026-12-25 05:35	al-Bakkāʾūn	1	56	1	1	0	0	2	fixed, re-audit
 2026-12-25 05:36	al-Bakkāʾūn	2	60	0	1	0	1	0	passed, fixed
+2026-12-25 05:35	al-ʿAsharah al-Mubashsharah	1	92	4	0	2	0	2	fixed, re-audit
+2026-12-25 05:37	al-ʿAsharah al-Mubashsharah	2	88	0	1	1	0	0	passed, fixed

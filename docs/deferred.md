@@ -4144,3 +4144,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S5.439.03 — «ابن عمر» beside al-Quraẓī may be Muḥammad b. ʿUmar (al-Wāqidī); reading taken: "Ibn ʿUmar" as printed, not linked
 - 2026-12-25 · fix · S 5:439 (S5.439.03) — «القرظي وابن عمر»: «ابن عمر» is probably Muḥammad b. ʿUmar (cf. «رواية يونس وابن عمر» on the same page), but the page does not say so; reading taken (replaces the line above): al-Quraẓī is "among those who name" Salamah b. Ṣakhr, and the second name is left out
 - 2026-12-25 · fix · S 5:439 (S5.439.14) — the print has «عبلة بن زيد» in the story of the charity, against «علبة» at 5:438 and 5:485; no ruling covers it; reading taken: the note keeps ʿUlbah b. Zayd
+
+## al-ʿAsharah al-Mubashsharah
+- 2026-12-25 · ledger · S11.237.04, S11.238.07 — the Prophet's ﷺ lineage prints «غالب بن مضر بن مالك», Abū Bakr's «تميم بن كعب» without Murrah; reading taken: as printed, not to be used for lineage where another page is sound
+- 2026-12-25 · ledger · S11.238.01 — Mūsā b. Ṭalḥah asks «أبي طلحة»; reading taken: Abū Ṭalḥah, as printed
+- 2026-12-25 · ledger · S11.239.03, S11.239.06 — the lineages of Saʿd and ʿAbd al-Raḥmān b. ʿAwf are partly garbled; reading taken: only the clear words
+- 2026-12-25 · ledger · S11.239.08, S11.240.01, S11.240.07, S11.240.08 — lists of the ten differ (with the Prophet ﷺ and without Abū ʿUbaydah; with Ibn Masʿūd and without Abū ʿUbaydah; nine names without al-Zubayr; an opening lost); reading taken: each list as printed
+- 2026-12-25 · ledger · S11.240.06, S11.241.08, S11.248.07 — garbled wordings («عرضت عليك لتسمينه»; reports run together; «فاستهلها … بقوة الخلافة»); reading taken: only the clear words
+- 2026-12-25 · rewrite · S11.239.06, I4.290.04 — *Subul* names ʿAbd al-Raḥmān b. ʿAwf's mother «الشناء», *al-Iṣābah* Ṣafiyyah, al-Ṣafāʾ or al-Shifāʾ; reading taken: the *Iṣābah* forms only
+- 2026-12-25 · rewrite · S11.239.04, I3.62.03 — *Subul* prints Saʿd's mother «حمزة», *al-Iṣābah* «حمنة»; reading taken: Ḥamnah
+- 2026-12-25 · verify · S11.238.07 — the page has Abū Bakr's line meet the Prophet's ﷺ both at Kaʿb b. Luʾayy and at Murrah; reading taken: Murrah
+- 2026-12-25 · verify · S11.238.12, I3.430.08 — *Subul* calls Ṭalḥah's mother al-Ṣaʿbah «بنت أخت العلاء», *al-Iṣābah* the sister of al-ʿAlāʾ b. al-Ḥaḍramī; reading taken: al-Ṣaʿbah bt. al-Ḥaḍramī
+- 2026-12-25 · fix · S11.240.06 (11:240) — «ولو شئت أن أسمي العاشر… قال: أنا» is printed inside the Prophet's ﷺ words, but he is already counted and the answer is «أنا»; reading taken: the report "goes on", no speaker named
+- 2026-12-25 · fix · S11.238.09 (11:238) — «في عبد شمس بن عبد مناف بن عبد مناف» is garbled and ʿAbd Shams is not in the Prophet's ﷺ line (11:237); reading taken: ʿUthmān's line meets at ʿAbd Manāf
+- 2026-12-25 · fix · S11.239.03 (11:239) — Saʿd's line is said to meet the Prophet's ﷺ at ʿAbd Manāf, but the only ʿAbd Manāf printed in it is b. Zuhrah, outside the Prophet's ﷺ line; reading taken: "ʿAbd Manāf" as printed, not identified or linked
