@@ -3576,3 +3576,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.217.01 — Muslim's onion report ends «وتجمعا»; reading taken: word left out, cite Muslim itself
 - 2026-12-24 · ledger · S7.217.03 — Abū Ayyūb's report has the Prophet ﷺ say «أستحي من الملائكة» with no question before it; reading taken: as printed, to be checked in the Ṣaḥīḥayn pass
 - 2026-12-24 · ledger · S7.201.07 — the ḥadīths of Muʿādh and Jābir on harīsah break off with no collector or verdict; reading taken: no verdict on them
+- 2026-12-24 · ledger · S7.222.05 — the well's name has several recorded readings (Anā among them); reading taken: "Anā"
+- 2026-12-24 · ledger · S7.223.11, S7.224.01 — «فقال: فمات وهو ابن ثمانين» reads as if words are missing; reading taken: the one who died at eighty is ʿUbādah b. Saʿd
+- 2026-12-24 · ledger · S7.225.06 — «وبئر جاسوم» is run into Abū Usayd's report; reading taken: a separate heading
+- 2026-12-24 · ledger · S7.228.06 — the report of ʿUmar and the child's grandmother («ابني ويستسقي لي») is broken; reading taken: only that water was drawn from the well of Abū ʿInabah
+- 2026-12-24 · ledger · S7.230.05 — al-ʿIrāqī's list prints «أبو بئر العهن»; reading taken: "or al-ʿIhn"
+- 2026-12-24 · ledger · S7.230.06 — the third tanbīh is headed «بئر إهاب», breaks off and turns to Rūmah; reading taken: only Ibn Ḥajar's remark on Rūmah
+- 2026-12-24 · ledger · S7.237.06 — the tanbīh on drinking standing opens in mid-sentence («وقوله فيء»); reading taken: al-Nawawī, the command to vomit is a recommendation
+- 2026-12-24 · ledger · S7.237.10 — no speaker at «وللشرب قائما آفات» after the quotation of al-Hady; reading taken: no speaker named
+- 2026-12-24 · ledger · S7.239.03 — «المشربة لك» in Ibn ʿAbbās's report; reading taken: "the drink is yours"
+- 2026-12-24 · ledger · S7.243.01 — the end of the sentence on karʿ is garbled; reading taken: the clear part only
