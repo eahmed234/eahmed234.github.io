@@ -65,7 +65,7 @@ The Prophet ﷺ sent a force against al-Ḥuraqah of Juhaynah, which routed them
 
 The Prophet ﷺ also sent Juhaynah and Muzaynah against [[Abū Sufyān b. al-Ḥārith]], then his open enemy. When they had gone a short way, [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ raised the old enmity between the two, and the Prophet ﷺ called them back and gave ʿAmr b. Murrah command of both. They marched out, and Abū Sufyān was routed with heavy loss.[^s6.247]
 
-At the Conquest Juhaynah were in the right wing under [[Khālid b. al-Walīd]] ﵁, which was ordered to enter Makkah from al-Līṭ, its lower part.[^s5.227] Their four banners were carried by Abū Rawʿah Maʿbad b. Khālid, Suwayd b. Ṣakhr, Rāfiʿ b. Makīth and ʿAbdullāh b. Badr. As they filed past Abū Sufyān b. Ḥarb they called out "Allāhu akbar" three times, and he asked what he had to do with Juhaynah.[^s5.220][^bukh4280] In one account a thousand of Juhaynah were with the Prophet ﷺ at [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.313]
+At the Conquest Juhaynah were in the right wing under [[Khālid b. al-Walīd]] ﵁.[^s5.227] The Prophet ﷺ ordered Khālid to enter Makkah from its upper part, at Kadāʾ;[^bukh4280] in another report the right wing was ordered to enter from al-Līṭ, the lower part of Makkah.[^s5.227] The report of the upper entrance has been judged contrary to the sound reports, in which Khālid entered from the lower part.[^s5.267] The four banners of Juhaynah were carried by Abū Rawʿah Maʿbad b. Khālid, Suwayd b. Ṣakhr, Rāfiʿ b. Makīth and ʿAbdullāh b. Badr. As they filed past Abū Sufyān b. Ḥarb they called out "Allāhu akbar" three times, and he asked what he had to do with Juhaynah.[^s5.220][^bukh4280] In one account a thousand of Juhaynah were with the Prophet ﷺ at [[Ghazwat Ḥunayn|Ḥunayn]].[^s5.313]
 
 ## Notable members
 
@@ -75,7 +75,7 @@ Rāfiʿ b. Makīth ﵁ attended the [[Bayʿat al-Riḍwān|pledge of al-Riḍwā
 
 ʿAbdullāh b. Unays al-Juhanī ﵁ was a Juhanī in alliance with the Anṣār. He was among those who went out [[Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ|to kill Abū Rāfiʿ]].[^s6.102][^s6.105]
 
-A woman of Juhaynah asked the Prophet ﷺ whether she might perform the Ḥajj that her mother had vowed and not performed, and he told her to do so.[^bukh1852] Another, pregnant from fornication, came asking for the prescribed punishment. After she had given birth she was stoned, and the Prophet ﷺ prayed over her and said that her repentance would suffice seventy of the people of Madīnah were it divided among them.[^musl1696]
+A woman of Juhaynah told the Prophet ﷺ that her mother had vowed to perform the Ḥajj but had died without performing it, and asked whether she might perform it on her behalf; he told her to do so.[^bukh1852] Another, pregnant from fornication, came asking for the prescribed punishment. After she had given birth she was stoned, and the Prophet ﷺ prayed over her and said that her repentance would suffice seventy of the people of Madīnah were it divided among them.[^musl1696]
 
 ## The Prophet's ﷺ praise
 
@@ -120,6 +120,7 @@ When [[Usāmah b. Zayd|Usāmah]] led [[Sariyyat Usāmah b. Zayd|his army]] out a
 [^bukh4269]: *Ṣaḥīḥ al-Bukhārī*, no. 4269.
 [^s6.193]: *Subul al-Hudā*, 6:193.
 [^s5.227]: *Subul al-Hudā*, 5:227.
+[^s5.267]: *Subul al-Hudā*, 5:267; the judgement is al-Ṣāliḥī's.
 [^bukh4280]: *Ṣaḥīḥ al-Bukhārī*, no. 4280.
 [^s5.313]: *Subul al-Hudā*, 5:313.
 [^i4.563]: *al-Iṣābah*, no. 5975 (4:563), from Ibn Saʿd and others.
