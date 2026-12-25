@@ -4053,3 +4053,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Islām Ḥamzah b. ʿAbd al-Muṭṭalib
 - 2026-12-25 · fix · S 2:333, S2.333.08 — «ما أظلته المساء» as printed (the evening), apparently «السماء» (the sky); reading taken: neither word rendered, the note says Ḥamzah would not for any possession remain on his former religion
+
+## Sariyyat Dhī al-Khalaṣah
+- 2026-12-25 · ledger · S6.245.02 — the gloss on «كأنها جمل أجرب» reads «أبي معبد», which gives no sense; reading taken: the two words left unrendered and not to be used
