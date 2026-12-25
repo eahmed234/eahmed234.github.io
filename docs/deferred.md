@@ -4613,3 +4613,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Liḥyān
 - 2026-12-25 · verify · S 6:39, 6:36, 6:40 — al-Rajīʿ is dated Ṣafar of year three, yet one account puts it after the killing of Sufyān b. Khālid, whose slayer set out in Muḥarram at the head of thirty-five months (year four by month count); reading taken: year three as printed at 6:39, the other date not given
 - 2026-12-25 · verify · M 679 — whether ʿUṣayyah is inside the curse in «العن بني لحيان ورعلا وذكوان. وعصية عصوا الله ورسوله»; reading taken: the curse names the first three, then "ʿUṣayyah have disobeyed Allāh and His Messenger"
+
+## Banū Fazārah
+- 2026-12-25 · rewrite · I4.639.07 — the print has ʿUyaynah inclining to «طلحة» in the apostasy; reading taken: the apostasy and return are stated, the man he followed is not named
+- 2026-12-25 · rewrite · S6.394.43 — the matn prints «رملة بنت الحديث», the gharīb on 6:395 «رملة بنت الحارث»; reading taken: "the house of Ramlah"
+- 2026-12-25 · rewrite · S6.99.11, S5.99.16, I4.197.03 — Masʿadah b. Ḥakamah, Masʿadah al-Fazārī (killed at Dhū Qarad) and the Masʿadah said to have been killed on Zayd's raid are not identified with one another on these pages; reading taken: no identification, and Ibn Isḥāq's report of the father's death is left out
+- 2026-12-25 · verify · I4.639.01 — the print has «عدي فزارة» in ʿUyaynah's nasab, with no «بن»; reading taken: "b. ʿAdī [b.] Fazārah", the supplied word bracketed
+- 2026-12-25 · verify · S6.99.14 — the print has the Prophet ﷺ killing Qirfah, with no occasion; reading taken: Qirfah is not mentioned, only "Umm Qirfah's remaining sons"
+- 2026-12-25 · verify · I4.197.02 — the manner of Umm Qirfah's death (tied between two camels), with no clear speaker; reading taken: left out, only "killed harshly" (S6.99.16) is stated

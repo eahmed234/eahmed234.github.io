@@ -2,7 +2,7 @@
 
 - pages read: the reports of al-Bukhārī and Muslim whose numbers the editors' notes on *Subul al-Hudā* 9:165–222 give, each printed whole; the numbers not ledgered are listed with the reason in `review/Aqḍiyat al-Nabī.sahihayn.md`.
 - taḥqīq: none ledgered (Muslim's editor's notes are not entries).
-- feeds: Aqḍiyat al-Nabī
+- feeds: Aqḍiyat al-Nabī, Banū Fazārah
 - skipped: isnāds; variant chains and wordings that add nothing to the case or ruling.
 - unsettled: none.
 
@@ -344,6 +344,14 @@ He asked: "Have you camels?" "Yes." "What are their colours?" "Red." "Is there a
 ### M1500.01 · matn · plain
 > جاء رجل من بني فزارة إلى النبي صلى الله عليه وآله وسلم فقال: إن امرأتي ولدت غلاما أسود
 (In Muslim) The man was of Banū Fazārah.
+
+### M1500.02 · matn · plain
+> إن فيها لورقا
+(In Muslim, asked about the colours of his camels, the man said they were red, and) "there are grey ones among them".
+
+### M1500.03 · matn · plain
+> قال: عسى أن يكون نزعه عرق. قال
+(In Muslim, asked whence the grey came) he said, "Perhaps a strain drew it out"; the Prophet ﷺ answered that perhaps a strain had drawn out this (boy) too.
 
 ### K2640.01 · matn · plain
 > أنه تزوج ابنة لأبي إهاب بن عزيز، فأتته امرأة فقالت: قد أرضعت عقبة والتي تزوج

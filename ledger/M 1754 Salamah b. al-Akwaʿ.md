@@ -2,7 +2,7 @@
 
 - pages read: nos. 1754, 1777, 1802, 1807, 1815, 1862 in full.
 - taḥqīq: the editors' note on no. 1807 about «عمي» (below, M1807.20); other editors' notes are word glosses, not taken.
-- feeds: Ṭalḥah b. ʿUbaydillāh, Salamah b. al-Akwaʿ, Dawābb al-Nabī
+- feeds: Ṭalḥah b. ʿUbaydillāh, Salamah b. al-Akwaʿ, Dawābb al-Nabī, Banū Fazārah
 - skipped: the poetry, the description of Khaybar's food ban and other matter not about Salamah; the parts of no. 1807 that tell Dhū Qarad's fighting, already ledgered at *Subul* 5:95–99.
 - unsettled: M1802.01 and M1807.19 — ʿĀmir is "my brother" in one report and "my uncle" in another.
 
@@ -92,6 +92,10 @@ Salamah: my uncle ʿĀmir brought a man of the ʿAbalāt called Mikraz, leading 
 ### M1807.22 · matn · plain
 > فلما أصبحنا إذا عبد الرحمن الفزاري قد أغار على ظهر رسول الله صلى الله عليه وآله وسلم. فاستاقه أجمع. وقتل راعيه
 In the morning ʿAbd al-Raḥmān al-Fazārī had raided the camels of the Messenger of Allāh ﷺ, driven them all off and killed their herdsman.
+
+### M1807.23 · matn · plain
+> ولحق أبو قتادة، فارس رسول الله صلى الله عليه وآله وسلم بعبد الرحمن. فطعنه فقتله
+Abū Qatādah, the horseman of the Messenger of Allāh ﷺ, caught up with ʿAbd al-Raḥmān, stabbed him and killed him.
 
 ### M1807.20 · taḥqīq · hedge
 > وقد سبق في حديث أبي الطاهر عن ابن وهب أنه قال: أخي. فلعله كان أخاه من الرضاعة، وكان عمه من النسب
