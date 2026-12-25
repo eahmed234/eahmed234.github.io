@@ -454,7 +454,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Qays b. Saʿd b. ʿUbādah]] ﵁ — Companion who was to the Prophet ﷺ as a chief of police to a commander[^bukh7155]
 - [[Umm Sulaym bint Milḥān]] ﵂ — mother of Anas ﵁ and wife of Abū Ṭalḥah ﵁, whose acceptance of Islam was her dower[^i8.409]
 - [[Khawlah bint Ḥakīm]] ﵂ — entry in preparation
-- [[Khawlah bint Thaʿlabah]] — entry in preparation
+- [[Khawlah bint Thaʿlabah]] ﵂ — the woman who disputed with the Prophet ﷺ concerning her husband
 - [[Umm Ḥarām bint Milḥān]] ﵂ — entry in preparation
 - [[Ḥarām b. Milḥān]] ﵁ — maternal uncle of Anas, killed at Biʾr Maʿūnah
 
