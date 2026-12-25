@@ -4053,3 +4053,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Ṣalāt al-Khawf
 - 2026-12-25 · rewrite · S8.251.04–05 — whether the gradings of the chains are al-ʿIrāqī's or al-Ṣāliḥī's is not clear; reading taken: the gradings stated, no speaker named for them
+- 2026-12-25 · verify · S8.252.01 — the clause «على أن الخطاب خطاب مواجهة، لا خطاب تخصيص» after the view of Makḥūl and others may be a reply to it, and is unclear as printed; reading taken: only the view and its appeal to the verse are stated
