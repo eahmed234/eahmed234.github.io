@@ -3996,3 +3996,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S6.88.11, S6.89.25 — the heading gives Jumādā al-Ākhirah of year six, while *Zād al-Maʿād* puts the expedition after al-Ḥudaybiyah; reading taken: both reported, no year tag
 - 2026-12-25 · fix · S 6:88 — «غطفان» is listed among the clans that had gathered when Rifāʿah brought the letter; the page does not say it is the Ghaṭafān of the vault's note; reading taken: the name stands unlinked
 - 2026-12-25 · fix · S 6:88, 6:90 — the narrative prints «عوص», the chapter's gloss spells «عوض» with ḍād; reading taken: ʿAwṣ, as in the narrative
+## Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ
+- 2026-12-25 · ledger · S6.103.09 — «فأجويت» against «أهويت» (6:108; K 4039 «فأهويت»); reading taken: "made for the voice", which both allow
+- 2026-12-25 · ledger · S6.104.08 — «قالت:» printed before «فصاحت امرأته» with no words of hers; reading taken: no speaker named
+- 2026-12-25 · ledger · S6.105.03 — «فأفلت الوجوه», evidently for «أفلحت الوجوه»; reading taken: "May the faces prosper", Arabic not to be quoted
+- 2026-12-25 · ledger · S6.110.01 — the *gharīb* glosses «البيض الرقاق», the verses print «الخفاف»; reading taken: swords
+- 2026-12-25 · verify · S6.106.07 — «ابن عتبة» printed for the one who named Asʿad b. Ḥarām, against «ابن عقبة» at the end of the same *tanbīh*; reading taken: Ibn ʿUqbah
+- 2026-12-25 · verify · S6.104.12 — «وهو يقول: قطني قطني» does not name who was saying it; reading taken: no speaker named
