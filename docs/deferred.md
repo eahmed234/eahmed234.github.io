@@ -3471,3 +3471,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. ʿAmr b. al-ʿĀṣ
 - 2026-12-24 · ledger · I4.166.02 — «عمرو بن العاص» is listed among his transmitters, where manuscript أ has «أوس» (I4.166.03); reading taken: as printed in the ledger, to be left out of the note
 - 2026-12-24 · rewrite · B11.156.02, B11.176.02 — al-Wāqidī gives two years as governor of Egypt from 43, but the removal is placed in 47; reading taken: both stated, not reconciled
+
+## Abū Ḥudhayfah b. ʿUtbah
+- 2026-12-24 · rewrite · I7.74.05 — the print has «يكنى سالما» where al-Bukhārī 5088 has «تبنى سالما»; reading taken: the adoption from al-Bukhārī, no kunyah or by-name from this clause
+- 2026-12-24 · rewrite · S4.49.53 — how far «فيما ذكر ابن إسحاق» governs the sequel about Abū Ḥudhayfah; reading taken: footnote credits Ibn Isḥāq with the Prophet's ﷺ words only
