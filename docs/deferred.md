@@ -4115,3 +4115,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · M675.05, M675.07 — «قدموا» reads "they have come", the editor glosses it "they had died"; reading taken: matn translated as it stands, the gloss reported as taḥqīq
 - 2026-12-25 · rewrite · S2.359.10 — whose verdict «وهو الثبت» is, is not said; reading taken: "this is called the established view", no speaker
 - 2026-12-25 · rewrite · S2.361.04 — «حسان» is not further named, and the slave-girl's clan is printed two ways; reading taken: "Ḥassān", unlinked, and each report with its own clan name
+## Wafd Ḥimyar
+- 2026-12-25 · ledger · S6.323.06 — Ibn Saʿd's report gives Ramaḍān of year nine, then «وقال ابن إسحاق: مقدم رسول الله ﷺ من تبوك»; reading taken: both entered, Ibn Isḥāq's as the time of the return from Tabūk, no month or year added
+- 2026-12-25 · ledger · S6.323.07 — whether Bilāl's charge belongs to Ibn Saʿd's or Ibn Isḥāq's report, and whom "him" means, is not shown; reading taken: no speaker named, the envoy as evident referent
+- 2026-12-25 · ledger · S11.371.03 — 11:371 has Nuʿmān as qayl of Dhū Yazan and Zurʿah as Dhū Ruʿayn, the reverse of 6:323; reading taken: each as printed
+- 2026-12-25 · ledger · S11.371.07 — chapter headed Mālik b. ʿAbdillāh though its text is on Mālik b. Murārah; reading taken: heading kept as printed, with a note
+- 2026-12-25 · ledger · S11.372.05 — «قد أفاد أسرك» is unclear; reading taken: clause not rendered
+- 2026-12-25 · rewrite · S6.324.04 — the letter's «أنك أسلمت من أول حمير» does not name its addressee, though it follows the message to Zurʿah; reading taken: "its recipient", not named
+- 2026-12-25 · fix · S6.323.13 — the letter's «تبيع جذع أو جذعة» against the gloss on 6:325, which has the *tabīʿ* in its first year but a *jadhaʿ* of cattle in its second (or, it is said, third); reading taken: both words kept as printed, *tabīʿ* glossed as first-year, no age given for *jadhaʿ*
+- 2026-12-25 · rewrite · K 3190, K 4386 — the old note cited these, which speak of people of Yemen, not of Ḥimyar, and no page read joins them to this delegation or to Nāfiʿ b. Zayd (S6.415.03); reading taken: left out
