@@ -4320,3 +4320,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Umm Rūmān
 - 2026-12-25 · rewrite · I8.392.04, I8.392.06 — Abū ʿUmar is printed with year 6 and then, «فيما زعموا», year 4 or 5; reading taken: year 6 as his date, 4 or 5 as a claim he reports
 - 2026-12-25 · verify · S11.165.02 — «قول أمي يا عربسة»: the word looks like a fault of the print; reading taken: "her mother's cry", the word neither quoted nor translated
+## Fāṭimah bint al-Khaṭṭāb
+- 2026-12-25 · ledger · I8.271.05 — the print has «لسعد بن زيد» for the father of her son ʿAbd al-Raḥmān, where the entry names her husband Saʿīd b. Zayd; reading taken: the print kept in the entry, with a note
+- 2026-12-25 · rewrite · I8.271.05 — the same print «سعد»; reading taken: the note says she is said to have borne a son ʿAbd al-Raḥmān and names no father in that sentence
