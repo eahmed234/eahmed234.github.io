@@ -3474,3 +3474,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Jubayr b. Muṭʿim
 - 2026-12-24 · ledger · B10.127.01 — the report of Jubayr's appointment to al-Kūfah opens «قال» with no name, after a report of Ibn Jarīr from al-Wāqidī (10:126); reading taken: no speaker named
+
+## Umm al-Faḍl
+- 2026-12-24 · ledger · I8.450.06 — Asmāʾ and Salmā, daughters of ʿUmays, are called her sisters «من أبيهما», while I8.450.10 calls Asmāʾ her full sister; reading taken: the note calls them sisters without saying on which side
+- 2026-12-24 · ledger · S11.83.31 — Tammām is a son of al-ʿAbbās by a Greek woman, while I8.450.04 calls him Umm al-Faḍl's son; reading taken: both reported as a dispute, he is left out of the frontmatter's children
