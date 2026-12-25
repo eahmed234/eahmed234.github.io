@@ -3526,3 +3526,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · I4.639.07 — ʿUyaynah is said to have inclined to «طلحة» and given allegiance, with nothing further to identify the man; reading taken: "Ṭalḥah" as printed, unlinked, the print noted in the footnote
 ## Qubāʾ
 - 2026-12-24 · rewrite · S3.268.14 — who reports that the Prophet ﷺ built the mosque and set its qiblah («روى» with no clear subject); reading taken: "is reported to have", no transmitter named in the text
+- 2026-12-24 · verify · S3.267.26 — «روى الحافظ والسيد- يعني لعامة المسلمين أو للنبي» is printed with no object for «روى»; reading taken: the words explain in what sense ʿAmmār was "the first to build a mosque", no speaker named
