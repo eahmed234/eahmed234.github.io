@@ -4387,3 +4387,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I6.36.05 — «كناية» and «كنانة» printed for one man; reading taken: both kept as printed
 - 2026-12-25 · ledger · I6.36.09 — whether the sentence on the shared grave is still Ibn Saʿd's; reading taken: no speaker named
 - 2026-12-25 · verify · I6.36.03, I6.36.04 — the print's «محمد» as the one struck makes «أخيه» ambiguous; reading taken: the note names no one as struck ("the brother of the man it struck")
+
+## Umm Ḥarām bint Milḥān
+- 2026-12-25 · rewrite · I8.375.03, I2.42.22, I8.408.22 — her entry sends the lineage to Ḥarām's, his to Umm Sulaym's, and none prints it under her own name; reading taken: the note gives it as the lineage of her sister and brother
+- 2026-12-25 · ledger · I8.375.08 — whether «وثبت ذلك في صحيح البخاري» is still Abū ʿUmar's speech or Ibn Ḥajar's; reading taken: no speaker named for it
+- 2026-12-25 · ledger · I8.376.09 — «وهي أختها» does not fit «كانت تلقب كنود», an "or" may be missing; reading taken: as printed, kept a hedge
+- 2026-12-25 · ledger · K2894.04 — the report has ʿUbādah marry her after the dream (so also K2877.05, M1912.11), while K2788.01 has her already his wife at it; reading taken: each entry keeps its report's wording; a note states the marriage and no order of the two
+- 2026-12-25 · verify · B11.309.22, B10.228.21 — Ibn Kathīr says the scholars mention no year but 27, while he himself reports Ibn Jarīr, after al-Wāqidī, putting the conquest of Cyprus, in which she died, under 28; reading taken: both years kept, the verdict given as his
+- 2026-12-25 · fix · I 8:376 / I8.376.09 — after «فلعل», «وهي أختها» may be a second possibility or a plain statement; reading taken: nickname and sisterhood both given as tentative («or»), with the writers of reports who state it firmly
