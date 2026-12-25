@@ -3589,3 +3589,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.206.11 — «قالوا» who judge the ḥadīth of killing the thief unsound are not named; reading taken: "they have said"
 - 2026-12-24 · ledger · S9.209.02 — the words on the fourth drinking follow «قال» without naming the Prophet ﷺ; reading taken: not ascribed to him from this entry
 - 2026-12-24 · ledger · S9.210.01 — «لم يفت في الخمر حدا», perhaps «لم يقت»; reading taken: gave no ruling of a fixed *ḥadd*
+- 2026-12-24 · ledger · S9.211.07 — «عن أبي بكر», perhaps Abū Bakrah; reading taken: Abū Bakr as printed
+- 2026-12-24 · ledger · S9.211.09 — «ابن شريح خويلد بن عمرو», with no collector named; reading taken: as printed, no collector
+- 2026-12-24 · ledger · S9.212.01 — «الخبل الجراج», evidently «الجراح»; reading taken: a wound
+- 2026-12-24 · ledger · S9.213.08 — «ابن فحاض», apparently «ابن مخاض»; reading taken: male *ibn makhāḍ*, the print noted
+- 2026-12-24 · ledger · S9.215.04 — «روى البخاري عنه», antecedent unclear; reading taken: narrator not to be named
+- 2026-12-24 · ledger · S9.215.05 — «وقال علي: ألا نقتلها», possibly a slip for «وقيل»; reading taken: no speaker to be named
+- 2026-12-24 · ledger · S9.216.03 — «روى الإمام مالك عنه» and in .07 «قال: سمعت», speakers unclear; reading taken: neither named beyond the page
+- 2026-12-24 · ledger · S9.219.06 — «وإلا قسمته», evidently «قسمه» (his oath); reading taken: "or else his oath", the print noted
+- 2026-12-24 · ledger · S9.221.13 — «لم يرد أهلها البنيان», the negative is unclear; reading taken: the clause on the owners' wish left out of any note
