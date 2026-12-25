@@ -4040,3 +4040,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S5.477.08 — who says «فما ظننت أنه يرفع رأسه» (of Hilāl) is not clear; reading taken: "it was not thought", no speaker named
 - 2026-12-25 · fix · S 5:475 — «الأول» and «الثاني» follow the names of Murārah and Hilāl, which may or may not identify them; reading taken: two of the three, without naming which
 - 2026-12-25 · fix · S 5:476 — «وهلاك» read as a misprint for Hilāl (replaces the rewrite line on S5.476.08); reading taken: the messenger took the order to Murārah and Hilāl, the print given in the footnote
+
+## Nuzūl al-Ḥijāb
+- 2026-12-25 · verify · S11.202.17 — «فيحتمل إن يكون هذا بعد ذاك» does not say which meal is «هذا», the *ḥays* or the bread and meat; reading taken: one of the two may have come after the other, no order stated
