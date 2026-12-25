@@ -3825,3 +3825,21 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S3.383.03 — «فعصاه أخوه وكان مطاعا فيهم» names neither the brother nor who was obeyed; reading taken: the brother is Ḥuyayy, "they followed the brother"
 - 2026-12-25 · rewrite · S11.212.03 — «سبط لؤي بن يعقوب», apparently for Levi; reading taken: only the descent from Hārūn is given
 - 2026-12-25 · verify · S4.321.14 — «فضربه إخوته، وقالوا لحيي»: whose brothers struck the man and pledged to follow Ḥuyayy; reading taken: Sāmūk's brothers (the nearest antecedent)
+## Safar al-Nabī
+- 2026-12-25 · ledger · S7.376.01 — the sentence on Ibn Mandah's work («وبلغ بهم أني زدت إليهم») is garbled; reading taken: only that he gathered the names, about fifty, in a small work
+- 2026-12-25 · ledger · S7.376.09, S7.376.10, S7.379.02, S7.380.06, S7.380.07 — «روى» with no collector named; reading taken: passive, "it is narrated" (qīla)
+- 2026-12-25 · ledger · S7.377.07 — Suhayl b. Bayḍāʾ «توفي على عهد رسول الله … في المسجد»; reading taken: died in his time, the mosque left out
+- 2026-12-25 · ledger · S7.382.03 — no 39th name; the list has «بريرة», the verse «بريدة»; reading taken: Barīrah, as in the list
+- 2026-12-25 · ledger · S7.421.04 — «فيرجئ الضيف», evidently «الضعيف»; reading taken: the weak
+- 2026-12-25 · ledger · S7.423.03 — «اللهم منايانا بها حتى تخرجنا منها» is elliptical; reading taken: a plea not to die in Makkah, as the following sentence says
+- 2026-12-25 · ledger · S8.236.09 — «يريد التي رواها» has no clear referent; reading taken: left out of the English
+- 2026-12-25 · ledger · S8.237.04 — the print names both Yaʿlā b. Murrah and Yaʿlā b. Umayyah; reading taken: both as printed
+- 2026-12-25 · ledger · S8.238.01 — «واستغربه» is singular after Aḥmad and Abū Dāwūd; reading taken: no scholar named for the verdict (the English keeps the print's order)
+- 2026-12-25 · ledger · S8.239.09 — «عنه» after a report of Yaʿlā; reading taken: "from him", no name
+- 2026-12-25 · ledger · S8.241.04, S8.241.05 — the end of the second tanbīh is garbled (no report follows al-Ṭabarānī's chain; «وقال الحافظ في التقريب: عن شقران»); reading taken: as printed, nothing joined or supplied
+- 2026-12-25 · verify · S8.241.03 — «لكن قد يقال» does not show whether al-Nawawī or al-Ṣāliḥī is speaking; reading taken: "It may be answered …", no speaker named
+- 2026-12-25 · fix · S8.241.03 — replaces the reading above after the blind audit: nothing marks a new speaker before «قلت», so the note keeps «لكن قد يقال» inside al-Nawawī's words ("but added that it might be said …")
+- 2026-12-25 · fix · S 7:421 — «فيرجئ الضيف» is evidently misprinted and no ruling covers it; reading taken: the note drops "urge on" and says he fell back on the march, took the weak up behind him and prayed for them
+- 2026-12-25 · fix · S 8:241 — after Muslim b. Khālid al-Zanjī the print breaks into «وقال الحافظ في التقريب: عن شقران»; reading taken: the Shuqrān report is the one cited through him, al-Ṭabarānī not named in the note
+- 2026-12-25 · fix · K 4566, S 7:377 — the Subul print has ʿUbādah b. al-Ṣāmit, al-Bukhārī Saʿd b. ʿUbādah, for the same ride; reading taken: Saʿd (al-Bukhārī)
+- 2026-12-25 · fix · K 4566, M 705 — ledger has no entry for the visit to Saʿd b. ʿUbādah (K 4566) or Ibn ʿAbbās's reason for the joining at Madīnah (M 705, «أن لا يحرج أحدا من أمته»)
