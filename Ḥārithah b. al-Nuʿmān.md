@@ -18,6 +18,8 @@ children:
   - Umm Hishām
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - Uḥud
+  - al-Khandaq
   - "[[Ghazwat Ḥunayn|Ḥunayn]]"
 death: "In the caliphate of Muʿāwiyah; listed under 51 AH"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:707–708, no. 1537)"
@@ -40,6 +42,8 @@ His daughter Umm Hishām said: "Our oven and the oven of the Messenger of Allāh
 According to a report in the *Siyar* of Sulaymān al-Taymī, [[Quraysh]] confronted the Anṣār after the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge at al-ʿAqabah]], and [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] accused them of wanting to overpower Quraysh over their companion. Ḥārithah answered: "Yes, though your nose be in the dust! By Allāh, if we knew that it was by the command of the Messenger of Allāh ﷺ to expel you as well, we would expel you."[^s3.206]
 
 After the [[al-Hijrah ilā al-Madīnah|Hijrah]], [[Zayd b. Ḥārithah]] and [[Abū Rāfiʿ]] brought from [[Makkah al-Mukarramah|Makkah]] the Prophet's ﷺ daughters [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] ﵄ and his wife [[Sawdah bint Zamʿah|Sawdah]] ﵂, with [[Umm Ayman]] and [[Usāmah b. Zayd]], while [[ʿAbdullāh b. Abī Bakr]] brought [[Abū Bakr al-Ṣiddīq|Abū Bakr's]] household, among them [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]], [[Asmāʾ bint Abī Bakr|Asmāʾ]] and [[Umm Rūmān]] ﵅. On reaching [[al-Madīnah al-Munawwarah|Madīnah]] they were lodged in Ḥārithah's house.[^s3.276]
+
+He was present at Badr, Uḥud, al-Khandaq and all the other campaigns.[^b11.246]
 
 On the way to [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], the Messenger of Allāh ﷺ passed a group of [[Banū al-Najjār]] at al-Ṣawrayn, Ḥārithah among them, drawn up under arms. They told him that Diḥyah al-Kalbī had passed on a mule and ordered them to take up their weapons. He said: "That was [[Jibrīl]], sent to [[Banū Qurayẓah]] to shake their fortresses and cast terror into their hearts."[^s5.5]
 
@@ -90,3 +94,4 @@ He died during the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.
 [^s8.123]: *Subul al-Hudā*, 8:123, from al-Nasāʾī.
 [^b11.227]: *al-Bidāyah*, 11:227, where the year opens.
 [^b11.244]: *al-Bidāyah*, 11:244.
+[^b11.246]: *al-Bidāyah*, 11:246.
