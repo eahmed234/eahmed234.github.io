@@ -4559,3 +4559,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S6.411.12, S6.411.16, S6.411.18 — three accounts of the delegation (400 of Muzaynah and Juhaynah; 400 of Muzaynah in Rajab of year 5; Khuzāʿī with ten); reading taken: each told as its own account
 - 2026-12-25 · fix · S 7:295 — «معاوية بن مرة» printed, where the page and *al-Iṣābah* 6:146 elsewhere have Qurrah; no ruling; reading taken: "Muʿāwiyah b. Murrah", as printed
 - 2026-12-25 · fix · S 11:410 — ledger has no entry for Abū Muwayhibah's place in the list of the Prophet's ﷺ *mawālī* (S11.410.54 gives only his birth among Muzaynah); reading taken: "listed among the freedmen of the Prophet ﷺ"
+
+## Juhaynah
+- 2026-12-25 · rewrite · S6.316.01, S5.220.82 — Abū Rawʿah is the cousin who came with ʿAbd al-ʿUzzā, and Abū Rawʿah Maʿbad b. Khālid carried a banner at the Conquest; neither page says they are one man; reading taken: both named as printed, not identified
+- 2026-12-25 · verify · S6.316.91 — the gharīb on 6:316 glosses Banū al-Rabʿah as «حي من الأزد», against the report's lineage b. Qays b. Juhaynah; reading taken: the lineage, with the gloss noted beside it
+- 2026-12-25 · fix · K 4280, S 5:227 — ledger has no entry for al-Bukhārī's report (from ʿUrwah) that Khālid was ordered to enter Makkah from its upper part, at Kadāʾ, against al-Līṭ, the lower part, in Subul; reading taken: both reported, al-Bukhārī first
+- 2026-12-25 · fix · S 5:267 — ledger has no entry for the verdict that al-Bukhārī 4280's upper entrance for Khālid contradicts the sound reports; reading taken: both reports given, then the verdict in al-Ṣāliḥī's name

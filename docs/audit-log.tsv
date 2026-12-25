@@ -889,3 +889,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-25 07:13	Wādī al-Qurā	1	72	0	2	2	0	0	fixed
 2026-12-25 07:14	Banū al-Muṣṭaliq	1	68	0	2	1	0	1	fixed
 2026-12-25 07:21	Muzaynah	1	78	0	4	3	0	1	fixed
+2026-12-25 07:22	Juhaynah	1	90	1	1	2	0	0	fixed, re-audit
+2026-12-25 07:24	Juhaynah	2	105	0	0	-	-	-	passed
