@@ -4082,3 +4082,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S3.410.07 — the print has «عبد الله بن عمير», while the isnād of Muslim no. 2189 has Ibn Numayr; reading taken: kept as printed, a note need not name the transmitter
 - 2026-12-25 · ledger · S3.411.08 — «فقال الذين عند رأسي» for the one at his head; reading taken: read as «الذي», as in al-Bukhārī no. 5765
 - 2026-12-25 · ledger · S3.413.12 — the print does not show where al-Suhaylī's words end, so «وقد وجدناه موصولا بإسناد صحيح فهو المعتمد» may be theirs or another's; reading taken: the verdict is given with no speaker named
+## Īlāʾ al-Nabī min Nisāʾih
+- 2026-12-25 · ledger · M1479.14 — one route names Ḥafṣah and Umm Salamah as the two women, the others ʿĀʾishah and Ḥafṣah; reading taken: entered as a difference between routes
+- 2026-12-25 · ledger · M1479.08 — the report calls al-Taḥrīm 5 «آية التخيير», while others give that name to al-Aḥzāb 28; reading taken: as printed
+- 2026-12-25 · ledger · K4912.01, M1474.01 — the honey was drunk with Zaynab in one report and with Ḥafṣah in another (al-Qāḍī prefers Zaynab, M1474.05); reading taken: both reports as printed
