@@ -3843,3 +3843,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · S 8:241 — after Muslim b. Khālid al-Zanjī the print breaks into «وقال الحافظ في التقريب: عن شقران»; reading taken: the Shuqrān report is the one cited through him, al-Ṭabarānī not named in the note
 - 2026-12-25 · fix · K 4566, S 7:377 — the Subul print has ʿUbādah b. al-Ṣāmit, al-Bukhārī Saʿd b. ʿUbādah, for the same ride; reading taken: Saʿd (al-Bukhārī)
 - 2026-12-25 · fix · K 4566, M 705 — ledger has no entry for the visit to Saʿd b. ʿUbādah (K 4566) or Ibn ʿAbbās's reason for the joining at Madīnah (M 705, «أن لا يحرج أحدا من أمته»)
+
+## Umm Sulaym bint Milḥān
+- 2026-12-25 · ledger · S10.208.11 — the page does not show whether the closing remark on the boy is still the narrator's; reading taken: stated as the page's, no speaker named
