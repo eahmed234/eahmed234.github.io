@@ -4174,3 +4174,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.358.12 — the speaker of «قال» before «في زاد المعاد، وفي العيون» is unclear; reading taken: no speaker named
 - 2026-12-25 · ledger · S6.359.05 — the sense of «ولو أرادك بالأهدى» is unclear; reading taken: left open, only the first clause to be used
 - 2026-12-25 · verify · I2.513.01 — Zayd's delegation is dated to year 9, but the note also reports years 7 and 10 for ʿAdī's coming; reading taken: year 9 stated for Zayd in the text, no year tag
+## Ḥamnah bint Jaḥsh
+- 2026-12-25 · rewrite · S3.225.02 — «وهاجر جميع بني جحش بنسائهم» does not name Ḥamnah; reading taken: her emigration is not stated and the old `muhajir` tag is dropped
+- 2026-12-25 · ledger · I8.89.05 — whether «وهي والدة محمد بن طلحة» is still Ibn Saʿd's is not marked; reading taken: only the Khaybar allotment is attributed to him
