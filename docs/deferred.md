@@ -4382,3 +4382,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S9.91.01–S9.92.01 — the report names only «عبد الله»; reading taken: not used in the note, which gives the *al-Iṣābah* account only
 - 2026-12-25 · rewrite · I4.85.05 — whose hair he was given; reading taken: the Prophet's ﷺ
 - 2026-12-25 · verify · S 11:387 — the chapter on the scribe «عبد الله بن زيد» (the document for Ḥadas of Lakhm) gives no lineage; reading taken: not used in the note, which gives only the Jurash document of B 8:346
+
+## ʿAbdullāh b. Ḥudhāfah al-Sahmī
+
+- 2026-12-25 · ledger · I4.51.01 — «من السابقين الأولين» follows the mother's clan with no connective; reading taken: said of ʿAbdullāh
+- 2026-12-25 · ledger · I4.51.05 — the report of the order to enter a fire is printed as from Ibn ʿAbbās, while Muslim 1840 and al-Bukhārī 7145 give it from ʿAlī without the commander's name; reading taken: as printed, to be settled from the Ṣaḥīḥayn texts
+- 2026-12-25 · ledger · I4.51.08, I4.52.01 — the report on sacrificial meat and «أمر ابن حذافة», with no object, followed by an empty «قلت:»; reading taken: as printed, no order supplied, and Ibn ʿAsākir's verdict (I4.51.10) kept beside it
+- 2026-12-25 · ledger · I4.52.04 — «بعث عبد الله بن حذافة» gives no errand; reading taken: none supplied
+- 2026-12-25 · ledger · I4.52.11 — the bracketed words on the captive thrown into the pot are missing from one manuscript; reading taken: cited as matn
