@@ -3918,3 +3918,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Hiraql
 - 2026-12-25 · rewrite · S11.352.04 — Khalīfah's «سنة خمس» for Diḥyah's mission in the truce, though S 11:344 dates al-Ḥudaybiyah to year 6; reading taken: year 5, as printed
 - 2026-12-25 · rewrite · I6.424.07, B8.537.01 — whether the Hishām sent to Hiraql is al-Umawī or al-Sahmī; reading taken: "Hishām b. al-ʿĀṣ al-Umawī", not linked to the Sahmī's note
+
+## Abū Sinān b. Miḥṣan
+- 2026-12-25 · fix · S4.121.01 — the line naming Wahb b. Miḥṣan as ʿUkkāshah's brother adds that he is other than the Abū Sinān b. Miḥṣan coming in the kunyahs, but the kunyah list (4:123) has only Abū Sinān b. Wahb and Abū Sinān b. Ṣayfī, so the print looks wrong; reading taken: "His name is given as Wahb b. Miḥṣan", the clause not reported
