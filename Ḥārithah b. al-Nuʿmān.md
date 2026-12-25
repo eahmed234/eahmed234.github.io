@@ -63,7 +63,7 @@ According to another report, Ḥārithah came upon the Prophet ﷺ while he was 
 
 ## Later life and death
 
-Ḥārithah told [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁: "If you wish, we will fight in your defence."[^i1.708] He later lost his sight. He fixed a thread from his place of prayer to the door of his room, and when a poor person came he would take something from his basket, and take hold of the end of the thread until he handed it to him. When his family offered to do this for him, he said that he had heard the Messenger of Allāh ﷺ say: "Handing to the poor person with one's own hand guards against evil ways of dying."[^i1.708]
+Ḥārithah told [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁: "If you wish, we will fight in your defence."[^i1.708] He lost his sight, and fixed a thread from his place of prayer to the door of his room, and when a poor person came he would take something from his basket, and take hold of the end of the thread until he handed it to him. When his family offered to do this for him, he said that he had heard the Messenger of Allāh ﷺ say: "Handing to the poor person with one's own hand guards against evil ways of dying."[^i1.708]
 
 He died during the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^i1.708] Ibn al-Jawzī lists him among those who died in 50 AH.[^b11.244]
 
