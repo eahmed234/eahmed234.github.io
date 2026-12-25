@@ -3562,3 +3562,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.106.02 — «قال سعيد» in ʿĀʾishah's report does not say which Saʿīd; reading taken: "Saʿīd", unidentified
 - 2026-12-24 · ledger · S8.115.06 — the opening supplication marks additions of «جابر», who is not among the narrators listed (ʿAlī, Muḥammad b. Maslamah, Abū Rāfiʿ); reading taken: as printed
 - 2026-12-24 · ledger · S8.118.04 — «كان يجهر في المكتوبات» from ʿAlī and ʿAmmār names no subject; reading taken: "he used to", unnamed
+- 2026-12-24 · ledger · S8.123.07 — the al-Rūm report runs two chains together («عبد الملك بن عمير», then «عبد الله بن عمير»); reading taken: only Shabīb Abū Rawḥ and "a man of the Companions" named
+- 2026-12-24 · ledger · S8.130.08 — Ibn Abī Shaybah's "last prayer" report names no narrator; reading taken: unnamed
+- 2026-12-24 · ledger · S8.133.03 — the headings jump from "eighth" to "tenth" (editors: so in all manuscripts); reading taken: as printed
+- 2026-12-24 · ledger · S8.141.08 — the question to Anas about qunūt before or after bowing has no answer in the print; reading taken: the question only, no answer supplied
+- 2026-12-24 · ledger · S8.143.05 — the editors' footnote on «أحمر بن جزي» describes Aḥmar mawlā Umm Salamah, perhaps another man; reading taken: "Aḥmar b. Juzayy", the identification not used
