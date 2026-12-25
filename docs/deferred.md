@@ -4101,3 +4101,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Bakkāʾūn
 - 2026-12-25 · ledger · K4415.01, K6718.01 — no report of Abū Mūsā calls him or the Ashʿarīs the weepers or cites Q 9:92, though *Subul* 5:440 prints it within the account of the weepers; reading taken: the reports are told as the Ashʿarīs' own request, and they are not called weepers or counted among them
 - 2026-12-25 · rewrite · S5.439.02 — «إني لأجد الرهط الذين ذكر الله تعالى» (Ibn Mughaffal) does not clearly say whether he counts himself among the group; reading taken: the report is left out of the note
+- 2026-12-25 · verify · S5.439.04 — «والذي اتفق عليه القرظي وابن عقبة: عمرو بن عنمة … وعبد الله بن عمرو المزني»: the singular «والذي» leaves it unclear whether the two agree on ʿAbdullāh b. ʿAmr also; reading taken: only ʿAmr b. ʿAnamah is attributed to them
+- 2026-12-25 · verify · S5.439.03 — «ابن عمر» beside al-Quraẓī may be Muḥammad b. ʿUmar (al-Wāqidī); reading taken: "Ibn ʿUmar" as printed, not linked
