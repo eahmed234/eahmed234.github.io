@@ -568,7 +568,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Muṭʿim b. ʿAdī]] — man of Quraysh who gave the Prophet ﷺ protection to re-enter Makkah[^s2.440]
 - [[al-Akhnas b. Sharīq]] — confederate of Banū Zuhrah who led them back before the battle of Badr[^i1.192]
 - [[Waraqah b. Nawfal]] — Khadījah's cousin, a Christian who recognised what came to the Prophet ﷺ as the *nāmūs* sent to Mūsā[^bukh3]
-- [[Zayd b. ʿAmr b. Nufayl]] — entry in preparation
+- [[Zayd b. ʿAmr b. Nufayl]] — sought the religion of Ibrāhīm ﵊ before the mission
 
 ## Sūrahs of the Qurʾān
 

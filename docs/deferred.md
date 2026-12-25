@@ -4298,3 +4298,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.427.20, S6.428.01–06 — words of Mālik b. Namaṭ's speech and of the letter are not glossed on the page (and «التاب» looks like «الناب»); reading taken: unglossed terms transliterated or left untranslated
 - 2026-12-25 · ledger · S6.429.04 — the text prints «حقاف الرمل», the gharīb «حفاف»; reading taken: each as printed
 - 2026-12-25 · verify · S11.370.04, S11.370.02 — «وفى الرجل وأخبر بقومه» is unclear, and Abū Zayd is printed «قيس بن عمر» in the text, «قيس بن عمرو» in the chapter title; reading taken: the first phrase left out, the note names him only Abū Zayd
+## Zayd b. ʿAmr b. Nufayl
+- 2026-12-25 · ledger · S2.181.01 — the nasab is printed «عبد العزى [ابن عبد الله] بن قرط بن رباح بن رزاح», against «عبد العزى بن رياح بن عبد الله بن قرط بن رزاح» at 11:317 and «رياح» in the gharīb at 2:185; reading taken: each as printed
+- 2026-12-25 · ledger · I2.507.01 — unclear whose entry is said to come in the fourth section and whom «وابن عم عمر» describes; reading taken: as printed, without deciding
+- 2026-12-25 · ledger · I2.508.03 — «على راحته», where Subul 2:182 has «راحلته»; reading taken: as printed in each
+- 2026-12-25 · ledger · I2.508.07 — «ما لي أرى قومك سبقوك» is unclear and may be a misprint; reading taken: left unquoted
+- 2026-12-25 · ledger · I2.508.09 — the question to the Prophet ﷺ is printed «أنه سأل»; reading taken: Saʿīd b. Zayd and ʿUmar asked
+- 2026-12-25 · ledger · I2.509.02 — «مبقعة» for the place of death, where Subul 2:183, 2:185 has «ميفعة»; reading taken: each as printed
+- 2026-12-25 · ledger · I2.509.07 — «سعيد بن مزيد», evidently Saʿīd b. Zayd; reading taken: the son, Saʿīd
+- 2026-12-25 · ledger · S2.182.05 — Subul prints «ثم قال لزيد» in al-Bukhārī's report; reading taken: al-Bukhārī no. 3826, the words are Zayd's
+- 2026-12-25 · ledger · K3826.01 — no. 3826 has the food bag brought to the Prophet ﷺ, no. 5499 has him present it to Zayd; reading taken: both wordings kept, each with its number
+- 2026-12-25 · verify · I2.508.03, S2.182.03 — «راحته» against «راحلته»; reading taken: the note says only that he would then prostrate
+- 2026-12-25 · verify · I2.509.02 — the garbled place name «مبقعة»; reading taken: the note says "a place in al-Shām" without naming it
+- 2026-12-25 · verify · I2.507.01 — Zayd as cousin of ʿUmar; reading taken: not stated in the note
+- 2026-12-25 · fix · S 2:181, S2.181.01 — the heading's nasab with «رباح» and without «رياح» before ʿAbdillāh looks like a fault of the print (gharīb 2:185 spells «رياح»); reading taken: not given as a rival lineage, the note has the nasab of 11:317 only
