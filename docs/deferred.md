@@ -907,6 +907,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Badr al-Kubrā
 - 2026-12-22 · fix · S 4:27, 4:32, 4:34–35, 4:43, 4:54–55, 4:64, 4:74, 4:76–77, 4:85, 4:87 — ledger has no entry for the statements corrected after the blind audit (the note has no ledger for these pages): the other youth who struck Abū Jahl, the five youths who gave way, the first of the Anṣār killed, al-Aswad at the cistern, ʿUtbah's words, Qatādah on the five thousand, those thrown in the well, ʿĀʾishah's report, the third man put to death, the figure of 319, the old man's name; reading taken: as the pages have them, in the note
 - 2026-12-22 · fix · S 4:28, 4:37, 4:55; M 1763 — ledger has no entry for the statements corrected after the second blind audit: what Majdī saw the two riders do, the question put to the dead at the well, and Abū Bakr holding the Prophet ﷺ «من ورائه» (M 1763; *Subul* 4:37 prints «من ردائه»); reading taken: "from behind", cited to Muslim, and the other two as *Subul* has them
+- 2026-12-25 · fix · S 4:29, 4:44, 4:69, 4:71 — ledger has no entry for the rival reports added after the blind audit: Ibn Saʿd on Banū ʿAdī turning back, the separate war-cries of the Muhājirūn, al-Khazraj and al-Aws, the ransom of four hundred or of forty *ūqiyyah*s of gold; reading taken: as the pages have them, in the note
 
 ## Ghazwat Uḥud
 - 2026-12-22 · fix · S 4:190 — the second wing-commander is printed «المنذر بن عمر الغنوي», possibly a misprint, and no ruling covers it; reading taken: as printed, "al-Mundhir b. ʿUmar al-Ghanawī"
