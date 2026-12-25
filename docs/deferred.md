@@ -4090,3 +4090,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S8.251.04–05 — whether the gradings of the chains are al-ʿIrāqī's or al-Ṣāliḥī's is not clear; reading taken: the gradings stated, no speaker named for them
 - 2026-12-25 · verify · S8.252.01 — the clause «على أن الخطاب خطاب مواجهة، لا خطاب تخصيص» after the view of Makḥūl and others may be a reply to it, and is unclear as printed; reading taken: only the view and its appeal to the verse are stated
 - 2026-12-25 · fix · S 8:250–251 — ledger has no entry for ʿAlī's report through al-Ḥārith (one rakʿah with each group), on which the weakness is passed; whether the «ركعتين ركعتين» statement shares that chain is not said; reading taken: the weakness is stated of the one-rakʿah report only
+
+## al-ʿAsharah al-Mubashsharah
+- 2026-12-25 · ledger · S11.237.04, S11.238.07 — the Prophet's ﷺ lineage prints «غالب بن مضر بن مالك», Abū Bakr's «تميم بن كعب» without Murrah; reading taken: as printed, not to be used for lineage where another page is sound
+- 2026-12-25 · ledger · S11.238.01 — Mūsā b. Ṭalḥah asks «أبي طلحة»; reading taken: Abū Ṭalḥah, as printed
+- 2026-12-25 · ledger · S11.239.03, S11.239.06 — the lineages of Saʿd and ʿAbd al-Raḥmān b. ʿAwf are partly garbled; reading taken: only the clear words
+- 2026-12-25 · ledger · S11.239.08, S11.240.01, S11.240.07, S11.240.08 — lists of the ten differ (with the Prophet ﷺ and without Abū ʿUbaydah; with Ibn Masʿūd and without Abū ʿUbaydah; nine names without al-Zubayr; an opening lost); reading taken: each list as printed
+- 2026-12-25 · ledger · S11.240.06, S11.241.08, S11.248.07 — garbled wordings («عرضت عليك لتسمينه»; reports run together; «فاستهلها … بقوة الخلافة»); reading taken: only the clear words
