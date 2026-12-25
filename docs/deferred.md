@@ -4609,3 +4609,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S2.229.05 — «قال السهيلي في بعض السمندات» (print unclear); reading taken: "Al-Suhaylī said", the source he names left out
 - 2026-12-25 · fix · S 2:229 — «قال السهيلي في بعض السمندات»: the identification may be a report al-Suhaylī cites and not his own view; reading taken: "Al-Suhaylī mentioned that it is said", replacing the reading above
 - 2026-12-25 · fix · S 8:462 (S8.462.12) — «فقالا» names only Ibn Kathīr; the second authority is not named before it; reading taken: the three ṭawāfs and the suggestion about riding are given to Ibn Kathīr alone
+
+## Banū Liḥyān
+- 2026-12-25 · verify · S 6:39, 6:36, 6:40 — al-Rajīʿ is dated Ṣafar of year three, yet one account puts it after the killing of Sufyān b. Khālid, whose slayer set out in Muḥarram at the head of thirty-five months (year four by month count); reading taken: year three as printed at 6:39, the other date not given
+- 2026-12-25 · verify · M 679 — whether ʿUṣayyah is inside the curse in «العن بني لحيان ورعلا وذكوان. وعصية عصوا الله ورسوله»; reading taken: the curse names the first three, then "ʿUṣayyah have disobeyed Allāh and His Messenger"

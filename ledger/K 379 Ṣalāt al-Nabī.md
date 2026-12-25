@@ -2,7 +2,7 @@
 
 - pages read: the reports of al-Bukhārī and Muslim under the numbers given by the editors' notes of *Subul al-Hudā* 8:100–173 (`review/Ṣalāt al-Nabī.sahihayn.md` gives one line per number).
 - taḥqīq: a few of the editors' notes printed with Muslim's reports, where they bear on the reading.
-- feeds: Ṣalāt al-Nabī, Umm Sulaym bint Milḥān, Sahl b. Saʿd al-Sāʿidī, ʿImrān b. Ḥuṣayn, Sūrat al-Jumuʿah
+- feeds: Ṣalāt al-Nabī, Umm Sulaym bint Milḥān, Sahl b. Saʿd al-Sāʿidī, ʿImrān b. Ḥuṣayn, Sūrat al-Jumuʿah, Banū Liḥyān
 - skipped: chains; the parts of a report that are not about the Prophet's ﷺ prayer.
 - unsettled: M452.01 (the print has «الأخريين من العصر» where the sense calls for the ẓuhr).
 
@@ -892,7 +892,7 @@ Al-Barāʾ b. ʿĀzib: the Messenger of Allāh ﷺ used to make *qunūt* in the 
 
 ### M679.01 · matn · plain
 > اللهم! العن بني لحيان ورعلا وذكوان. وعصية عصوا الله ورسوله غفار غفر الله لها. وأسلم سالمها الله
-Khufāf b. Īmāʾ al-Ghifārī: the Messenger of Allāh ﷺ said in a prayer: "O Allāh, curse Banū Liḥyān, Riʿl, Dhakwān and ʿUṣayyah, who disobeyed Allāh and His Messenger. Ghifār, may Allāh forgive them; Aslam, may Allāh keep them safe."
+Khufāf b. Īmāʾ al-Ghifārī: the Messenger of Allāh ﷺ said in a prayer: "O Allāh, curse Banū Liḥyān, Riʿl and Dhakwān. ʿUṣayyah disobeyed Allāh and His Messenger. Ghifār, may Allāh forgive them; Aslam, may Allāh keep them safe."
 
 ### M679.02 · matn · plain
 > ركع رسول الله صلى الله عليه وآله وسلم ثم رفع رأسه فقال

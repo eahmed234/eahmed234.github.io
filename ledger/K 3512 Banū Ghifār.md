@@ -54,7 +54,7 @@ The Prophet ﷺ said, of "Aslam, may Allāh keep them safe, and Ghifār, may All
 
 ### M2517.01 · matn · plain
 > عن خفاف بن إيماء الغفاري. قال:
-Khufāf b. Īmāʾ al-Ghifārī reported that the Messenger of Allāh ﷺ said in a prayer: "O Allāh, curse Banū Liḥyān, Riʿl, Dhakwān and ʿUṣayyah, who have disobeyed Allāh and His Messenger. Ghifār, may Allāh forgive them; and Aslam, may Allāh keep them safe."
+Khufāf b. Īmāʾ al-Ghifārī reported that the Messenger of Allāh ﷺ said in a prayer: "O Allāh, curse Banū Liḥyān, Riʿl and Dhakwān. ʿUṣayyah have disobeyed Allāh and His Messenger. Ghifār, may Allāh forgive them; and Aslam, may Allāh keep them safe."
 
 ### M2519.01 · matn · plain
 > الأنصار ومزينة وجهينة وغفار وأشجع، ومن كان من بني عبد الله، موالي دون الناس. والله ورسوله مولاهم
