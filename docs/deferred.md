@@ -288,6 +288,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · verify · S3.203.20 (3:203 n. 2) — «هي نسيبة بنت كعب» after Ibn Isḥāq's report on Asmāʾ reads as identifying Asmāʾ with Nusaybah, against the main text's two women; reading taken: editors' note reported as printed, no reconciliation stated
 - 2026-12-08 · fix · S 3:203–204 (S3.203.16–18) — whether «قال: فتكلم رسول الله … فتلا القرآن … أبايعكم» and «قال: فأخذ البراء» continue Abū Masʿūd's account or resume Kaʿb's is not marked on the page; reading taken: no narrator named for either
 - 2026-12-08 · fix · S 3:203 n. 2 (S3.203.20) — «هي نسيبة بنت كعب» may be a slip for «هي ونسيبة بنت كعب» (she and Nusaybah); reading taken: the phrase left out of the note
+- 2026-12-25 · fix · S 3:201 (S3.201), 3:209 — the matn prints «ابسط يدك يا أسعد» ("stretch out your hand") but the chapter's gloss list has «أمط» ("take away") at that point in its order; reading taken: as printed in the matn, "Stretch out your hand"
 
 ## Ghazwat Khaybar
 - 2026-12-08 · ledger · S5.152.01 (S5.151.09) — «وقال ابن عقبة ومحمد بن عمر وأبو سعد النيسابوري في الشرف: أنها بجبلة بن جوال» has no completed predicate in the print; reading taken: the three name Jabalah b. Jawwāl in connection with Khaybar, nothing more
