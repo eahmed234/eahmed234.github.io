@@ -3959,3 +3959,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S 11:380 — chapter ten is headed «الحصين بن عمير», the text has «الحصين بن نمير»; reading taken: "al-Ḥuṣayn b. Numayr"
 - 2026-12-25 · rewrite · S 11:375 — the four caliphs are not named on the page; reading taken: "the four caliphs" without names (ʿAlī appears from K 2698)
 - 2026-12-25 · fix · S 11:389 — ledger has no entry for the second view of where Ibn Khaṭal was killed («وقيل: بين المقام وزمزم»); reading taken: the note gives the coverings of the Kaʿbah, then "it is also said" between the Maqām and Zamzam
+
+## Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ
+- 2026-12-25 · ledger · S6.103.09 — «فأجويت» against «أهويت» (6:108; K 4039 «فأهويت»); reading taken: "made for the voice", which both allow
+- 2026-12-25 · ledger · S6.104.08 — «قالت:» printed before «فصاحت امرأته» with no words of hers; reading taken: no speaker named
+- 2026-12-25 · ledger · S6.105.03 — «فأفلت الوجوه», evidently for «أفلحت الوجوه»; reading taken: "May the faces prosper", Arabic not to be quoted
+- 2026-12-25 · ledger · S6.110.01 — the *gharīb* glosses «البيض الرقاق», the verses print «الخفاف»; reading taken: swords
