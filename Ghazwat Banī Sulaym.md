@@ -37,7 +37,7 @@ He sent a party of his Companions along the upper part of the valley, and the Me
 The Prophet ﷺ stayed three nights, having secured the camels, and then went down toward Madīnah.[^s4.172]
 
 ## The division at Ṣirār
-They divided the spoils at Ṣirār, three miles from Madīnah. The camels were five hundred. He took out the fifth and divided the four-fifths among the Muslims, who were two hundred men; each received two *bakrān*. Yasār fell into the Prophet's ﷺ share, and he freed him because he saw him praying.[^s4.172] Ṣirār is an ancient well; it is also said to be a place three miles from Madīnah on the road to Iraq.[^s4.173]
+They divided the spoils at Ṣirār, three miles from Madīnah. The camels were five hundred. He took out the fifth and divided the four-fifths among the Muslims, who were two hundred men; each received two young camels. Yasār fell into the Prophet's ﷺ share, and he freed him because he saw him praying.[^s4.172] Ṣirār is an ancient well; it is also said to be a place three miles from Madīnah on the road to Iraq.[^s4.173]
 
 ## After the return
 The Messenger of Allāh ﷺ was absent fifteen nights. He remained in Madīnah in Shawwāl and Dhū al-Qaʿdah, and in that stay he ransomed most of the prisoners of [[Quraysh]].[^s4.172]
