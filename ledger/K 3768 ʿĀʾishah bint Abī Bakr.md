@@ -2,7 +2,7 @@
 
 - pages read: K 3662 (5:5), 3768–3775 (5:29–30), 3894–3896 (5:55–56), 4141–4146 (5:116–121), 6130 (8:31); M 2438–2447 (4:1889–1896), 2770 (4:2129–2139); K 2, 493, 5122 read and not ledgered here.
 - taḥqīq: Muslim editor's notes on nos. 2438 and 2770, where they bear on her.
-- feeds: ʿĀʾishah bint Abī Bakr, Ḥādithat al-Ifk
+- feeds: ʿĀʾishah bint Abī Bakr, Ḥādithat al-Ifk, Ṣafwān b. al-Muʿaṭṭal
 - skipped: isnāds beyond the reporter; the chapter headings printed after nos. 3775, 3896, 4146 and 6130; of no. 2770, the wording that only repeats al-Bukhārī no. 4141; the lexical notes of the editor.
 - unsettled: K4142.11, «مسلما» is unvowelled.
 
@@ -420,6 +420,10 @@ In Muslim, Anas b. Mālik heard the Messenger of Allah ﷺ say: "The excellence 
 ### M2447.11 · matn · via
 > أن النبي صلى الله عليه وآله وسلم قال لها … إن جبريل يقرأ عليك السلام … قالت: فقلت: وعليه السلام ورحمة الله
 In Muslim: the Prophet ﷺ said to her: "Jibrīl sends you greetings of peace." She said: "And upon him be peace and the mercy of Allah."
+
+### M2770.13 · matn · plain
+> ولا دخل بيتي قط إلا وأنا حاضر. ولا غبت في سفر إلا غاب معي
+(Same address as M2770.05, of the man accused:) He never entered my house unless I was present, and I was never absent on a journey without his being absent with me.
 
 ### M2770.01 · matn · plain
 > فبرأها الله مما قالوا

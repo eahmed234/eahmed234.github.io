@@ -4195,3 +4195,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I8.205.02 — «وحذيفة» stands beside «وحذافة هي الشيماء» in Ibn Isḥāq's list of the brothers and sisters; reading taken: both as printed (Ḥudhayfah, Ḥudhāfah)
 - 2026-12-25 · verify · S1.383.12, S5.406.03 — the reporter is printed «عمرو بن السائب» (1:383) and «عمر بن السائب» (5:406); reading taken: ʿAmr b. al-Sāʾib, cited to 1:383
 - 2026-12-25 · fix · I 8:205, I8.205.02 — «وحذيفة» and «حذافة» may be one sibling (cf. S 1:380) or a misprint; reading taken: note unchanged, both spellings as printed
+## Ṣafwān b. al-Muʿaṭṭal
+- 2026-12-25 · rewrite · I3.357.04 — the print has «كفن صفوان حلة», n. 3 records «كسا» in one manuscript; reading taken: Saʿd gave him a garment, with the variant stated in the footnote
+- 2026-12-25 · rewrite · I3.358.01 — the print has «ومال إلى تضعيف الحديث أبو سعيد»; reading taken: al-Bukhārī inclined to regard the report of Abū Saʿīd as weak
+- 2026-12-25 · rewrite · I3.358.08 — «وكان ذلك سنة ثمان وخمسين» follows al-Qudāmī's story and verses; reading taken: it dates the episode of the Roman, not stated as the year of death
