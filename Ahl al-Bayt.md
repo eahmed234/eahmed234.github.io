@@ -34,7 +34,7 @@ The expression occurs in the verse of [[Sūrat al-Aḥzāb]]: "Allāh only wishe
 
 ## At Fāṭimah's door
 
-When ʿAlī consummated his marriage with Fāṭimah, the Prophet ﷺ came to her door for forty mornings, greeting the people of the house, calling them to prayer and reciting the verse.[^s11.13] [[Anas b. Mālik]] ﵁ related that he used to pass her door on his way to the dawn prayer, say "To prayer, people of the house," and recite the verse, in a report which al-Tirmidhī graded *ḥasan*.[^s11.14] Other reports give the length of this practice as eight months, in [[al-Madīnah]], or as seven months at the time of every prayer.[^s11.13][^s11.14]
+When ʿAlī consummated his marriage with Fāṭimah, the Prophet ﷺ came to her door for forty mornings, greeting the people of the house, calling them to prayer and reciting the verse.[^s11.13] [[Anas b. Mālik]] ﵁ related that the Prophet ﷺ used to pass her door on his way to the dawn prayer, say "To prayer, people of the house," and recite the verse, in a report which al-Tirmidhī graded *ḥasan*.[^s11.14] Other reports give the length of this practice as eight months, in [[al-Madīnah]], or as seven months at the time of every prayer.[^s11.13][^s11.14]
 
 ## His charge concerning them
 
