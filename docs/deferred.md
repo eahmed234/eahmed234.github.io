@@ -4030,3 +4030,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I8.152.12 — «وكانت وفاته بعدها بقليل» does not name whose death, and Abū al-ʿĀṣ is dated to year 12, Zaynab's to year 8; reading taken: left out
 - 2026-12-25 · rewrite · S4.71.21 — whether Zaynab's money ransomed ʿAmr b. al-Rabīʿ too, or ʿAmr brought it; reading taken: ʿAmr came to ransom Abū al-ʿĀṣ (al-Iṣābah 7:208)
 - 2026-12-25 · verify · S11.29 — the print has «أتوا العاص بن الربيع» where the context asks for Abū al-ʿĀṣ; reading taken: Abū al-ʿĀṣ
+## Abū Salamah b. ʿAbd al-Asad
+- 2026-12-25 · verify · I4.132.01 — he is called the first to emigrate with his wife to al-Ḥabashah and then to Madīnah, while Ibn Isḥāq (I8.404–405, S 3:224) has him reach Madīnah without her; reading taken: only the priority in al-Ḥabashah (S 11:187) and in reaching Madīnah (S 3:224) is stated
+- 2026-12-25 · fix · I 3:475 (I3.475.04) — «وأنكر الواقدي ذلك» is followed by «وزعم أن أباه مات قبل الإسلام», which does not bear on the joint conversion, so what al-Wāqidī denied is unclear (text may have dropped); reading taken: "According to one report…", with no denial by al-Wāqidī attached
