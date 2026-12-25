@@ -69,7 +69,7 @@ It is also reported that ʿUmar, Ṭalḥah and [[ʿAbd al-Raḥmān b. Abī Bak
 
 ## His ḥadīth
 
-Al-Baghawī brought out a ḥadīth that he transmitted with a chain back to the Prophet ﷺ, and knew of no other; its chain has weakness and *irsāl* (a missing link). [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] observed that it includes an unknown narrator, noted that al-Ḥākim nevertheless brought it out, and gathered all its routes in his *Kitāb al-Khiṣāl al-mukaffirah*. Al-Dāraquṭnī judged the chain of a ḥadīth transmitted from him open to question, since ʿUthmān b. al-Haytham al-Muʾadhdhin alone related it, from weak men.[^i4.26]
+Al-Baghawī brought out a ḥadīth that he transmitted with a chain back to the Prophet ﷺ, and knew of no other; its chain has weakness and *irsāl* (a missing link). [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] observed that it includes an unknown narrator, and noted that al-Ḥākim nevertheless brought it out. Al-Dāraquṭnī judged the chain of a ḥadīth transmitted from him open to question, since ʿUthmān b. al-Haytham al-Muʾadhdhin alone related it, from weak men. Ibn Ḥajar cited it in his *Kitāb al-Khiṣāl al-mukaffirah* and gathered all its routes.[^i4.26]
 
 ## References
 
