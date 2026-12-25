@@ -30,7 +30,7 @@ The paternal uncles (*aʿmām*) and aunts (*ʿammāt*) of the Prophet ﷺ were t
 
 ## Number and mothers
 
-The number of ʿAbd al-Muṭṭalib's children is disputed: thirteen, twelve, ten and nine are given. Those who count thirteen name al-Ḥārith, Abū Ṭālib, al-Zubayr, ʿAbd al-Kaʿbah, Ḥamzah, al-ʿAbbās, al-Muqawwam, Ḥajl, Ḍirār, Qutham, Abū Lahab, al-Ghaydāq and ʿAbdullāh. A count of ten leaves out ʿAbd al-Kaʿbah, identifying him with al-Muqawwam, and makes al-Ghaydāq and Ḥajl one man; a count of nine leaves out Qutham. ʿAbd al-Ghanī made them eleven.[^s11.82]
+The number of ʿAbd al-Muṭṭalib's sons is disputed: thirteen, twelve, ten and nine are given. Those who count thirteen name al-Ḥārith, Abū Ṭālib, al-Zubayr, ʿAbd al-Kaʿbah, Ḥamzah, al-ʿAbbās, al-Muqawwam, Ḥajl, Ḍirār, Qutham, Abū Lahab, al-Ghaydāq and ʿAbdullāh. A count of ten leaves out ʿAbd al-Kaʿbah, identifying him with al-Muqawwam, and makes al-Ghaydāq and Ḥajl one man; a count of nine leaves out Qutham as well, and does not include the Prophet's ﷺ father. ʿAbd al-Ghanī made them eleven.[^s11.82]
 
 The sons and daughters were born of several mothers, Qutham being listed under two of them:[^s11.87]
 
@@ -81,7 +81,7 @@ Abū Lahab's name was ʿAbd al-ʿUzzā.[^s11.84] When the Prophet ﷺ climbed [[
 
 ### Ṣafiyyah
 
-Ṣafiyyah ﵂ was a full sister of Ḥamzah. Before Islam she was married to al-Ḥārith b. Ḥarb b. Umayyah and then to al-ʿAwwām b. Khuwaylid, to whom she bore [[al-Zubayr b. al-ʿAwwām|al-Zubayr]], al-Sāʾib and ʿAbd al-Kaʿbah. She accepted Islam, emigrated with her son al-Zubayr and narrated from the Prophet ﷺ. At [[Ghazwat al-Khandaq|al-Khandaq]] she killed a Jew, and the Prophet ﷺ allotted her a share. She died in the caliphate of ʿUmar, in the year 20, aged seventy-three, and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.86] After Uḥud she came to see Ḥamzah, though the Prophet ﷺ had not wished her to; she looked at him, prayed for him and asked forgiveness for him.[^s4.224]
+Ṣafiyyah ﵂ was a full sister of Ḥamzah. Before Islam she was married to al-Ḥārith b. Ḥarb b. Umayyah and then to al-ʿAwwām b. Khuwaylid, to whom she bore [[al-Zubayr b. al-ʿAwwām|al-Zubayr]], al-Sāʾib and ʿAbd al-Kaʿbah. She accepted Islam, emigrated with her son al-Zubayr and narrated from the Prophet ﷺ. At [[Ghazwat al-Khandaq|al-Khandaq]] she killed a Jew, and the Prophet ﷺ allotted her a share. She died in the caliphate of ʿUmar, in the year 20, aged seventy-three, and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.86] After Uḥud she came to see Ḥamzah. The Prophet ﷺ had not wished her to, but then let her, and she looked at Ḥamzah, prayed for him and asked forgiveness for him.[^s4.224]
 
 ### ʿĀtikah
 
@@ -91,7 +91,7 @@ Her son ʿAbdullāh ﵁ had been a fierce enemy of the Prophet ﷺ before he acc
 
 ### Umaymah
 
-Umaymah was married to Jaḥsh b. Riʾāb, and her children were ʿAbdullāh, ʿUbaydullāh, Abū Aḥmad, [[Zaynab bint Jaḥsh|Zaynab]] ﵂, the Prophet's ﷺ wife, [[Umm Ḥabībah]] and [[Ḥamnah bint Jaḥsh|Ḥamnah]]. All of them accepted Islam, and the three sons emigrated to [[Abyssinia|al-Ḥabashah]]. There ʿUbaydullāh became a Christian, and his wife Umm Ḥabībah bint Abī Sufyān was separated from him.[^s11.85]
+Umaymah was married to Jaḥsh b. Riʾāb, and her children were ʿAbdullāh, ʿUbaydullāh, Abū Aḥmad, [[Zaynab bint Jaḥsh|Zaynab]] ﵂, the Prophet's ﷺ wife, Umm Ḥabībah and [[Ḥamnah bint Jaḥsh|Ḥamnah]]. All of them accepted Islam, and the three sons emigrated to [[Abyssinia|al-Ḥabashah]]. There ʿUbaydullāh became a Christian, and his wife [[Umm Ḥabībah|Umm Ḥabībah bint Abī Sufyān]] was separated from him.[^s11.85]
 
 ### Al-Bayḍāʾ
 

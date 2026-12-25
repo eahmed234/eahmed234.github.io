@@ -4101,3 +4101,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S11.87.42 — «والعوام» stands among Hālah bint Wuhayb's children though not listed among the sons; reading taken: left out of the table
 - 2026-12-25 · rewrite · S11.85.41 — ʿĀtikah is called full sister of «عبد المطلب وعبد الله»; reading taken: full sister of ʿAbdullāh only
 - 2026-12-25 · rewrite · S11.86.41 — Barrah's earlier husband is printed «الأسلم»; reading taken: "another husband", unnamed
+- 2026-12-25 · fix · S 11:82 — ledger has no entry for «ولم يذكر أبا النبي» (the count of nine leaves out the Prophet's ﷺ father); reading taken: said of the count of nine only, as the page does
