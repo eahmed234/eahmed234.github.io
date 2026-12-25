@@ -3681,3 +3681,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · M1156.01 — «إن صام معلوما سوى رمضان» has no word for "month"; reading taken: "no set one", the question naming a month
 - 2026-12-25 · rewrite · S8.412.04, S8.415.07 — unclear print; reading taken: the note leaves both reports out
 - 2026-12-25 · rewrite · S8.437.13 — which view «الأول» means; reading taken: the note says Ibn Ḥajar judged the last proposal forced and the first explanation correct
+- 2026-12-25 · fix · S 8:422 n. 2 — ledger has no entry for al-Būṣīrī's judgement that the chain of Faḍālah's report is broken (S8.422.01 of the Ibn Isḥāq ledger stops at the *ʿanʿanah*); reading taken: the note says the chain is judged broken, citing the note on the page

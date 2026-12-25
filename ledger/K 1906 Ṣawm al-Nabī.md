@@ -343,7 +343,7 @@ It rained that night; the mosque was roofed with branches and it dripped; and Ab
 
 ### M1167.01 · matn · plain
 > إن رسول الله صلى الله عليه وآله وسلم اعتكف العشر الأول من رمضان. ثم اعتكف العشر الأوسط. في قبة تركية على سدتها حصير.
-Abū Saʿīd: the Messenger of Allāh ﷺ made *iʿtikāf* in the first ten of Ramaḍān, then in the middle ten, in a small felt tent with a mat at its entrance.
+Abū Saʿīd: the Messenger of Allāh ﷺ made *iʿtikāf* in the first ten of Ramaḍān, then in the middle ten, in a Turkish tent with a mat at its entrance.
 
 ### M1167.02 · matn · plain
 > إني اعتكفت العشر الأول. ألتمس هذه الليلة. ثم اعتكفت العشر الأوسط. ثم أتيت. فقيل لي: إنها في العشر الأواخر.
