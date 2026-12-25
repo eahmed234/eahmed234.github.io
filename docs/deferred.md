@@ -4635,3 +4635,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S5.91.03, M1211.65–66, S1.201.03 — the distance from Makkah is given as three miles, three or four miles, and a farsakh; reading taken: all are reported
 - 2026-12-25 · verify · S6.52.03 — 6:52 also gives two farsakhs, and places al-Tanʿīm «بين مر وسرف», whereas 5:199 (S5.199.09) places Sarif between al-Tanʿīm and Baṭn Marw; reading taken: the two farsakhs are reported with the other distances, «between Marr and Sarif» is left out and 5:199 is kept
 - 2026-12-25 · fix · I 8:322–323 — «وبنى بها بعد أن أحل من عمرته بالتنعيم وهو حلال في الحل»: «بالتنعيم» may go with the consummation (the likelier reading, given what follows) or with leaving iḥrām; reading taken: the note keeps the order of the Arabic, sets «at al-Tanʿīm» off by commas and adds that he was ḥalāl in the ḥill
+## ʿUsfān
+- 2026-12-25 · rewrite · K3085 — Anas's report has the return «من عسفان» with Ṣafiyyah, who was taken at Khaybar; reading taken: the note gives the report as printed, adding only that she was taken at Khaybar
