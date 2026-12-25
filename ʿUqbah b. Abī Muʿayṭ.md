@@ -20,14 +20,14 @@ children:
   - Umm Kulthūm
 death: "Put to death as a captive after [[Ghazwat Badr al-Kubrā|Badr]]"
 death_place: "ʿIrq al-Ẓubyah"
-primary_source: "[[Subul al-Hudā war-Rashād]] (2:345–346, 436–437, 463, 468–469; 4:29, 46, 62, 64; 7:15); Ṣaḥīḥ al-Bukhārī, nos. 240, 520, 2711, 3185, 3678, 3856, 4815; Ṣaḥīḥ Muslim, no. 1794; al-Iṣābah (1:533; 2:210; 4:481; 6:481; 8:463)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (2:345–346, 436, 463, 468–469; 4:29, 46, 62, 64; 7:15); Ṣaḥīḥ al-Bukhārī, nos. 520, 2711, 3185, 3856, 4815; Ṣaḥīḥ Muslim, no. 1794; al-Iṣābah (1:533; 2:210; 4:481; 6:481; 8:463)"
 ---
 
 # ʿUqbah b. Abī Muʿayṭ (عقبة بن أبي معيط)
 
 *The man of Quraysh who throttled the Prophet ﷺ at prayer and was put to death as a captive after Badr*
 
-ʿUqbah b. Abī Muʿayṭ was an Umayyad of [[Quraysh]][^i4.481] who harmed the Messenger of Allāh ﷺ much and was harsh towards the Muslims. He was captured at [[Ghazwat Badr al-Kubrā|Badr]], and the Prophet ﷺ ordered him killed.[^i6.481]
+ʿUqbah b. Abī Muʿayṭ was an Umayyad of [[Quraysh]][^i4.481] who harmed the Messenger of Allāh ﷺ much and was harsh towards the Muslims. He was captured at [[Ghazwat Badr al-Kubrā|Badr]], and the Prophet ﷺ ordered him killed.[^i6.481] In Makkah he had thrown the fetal sac of a slaughtered camel on the Prophet's ﷺ back as he prostrated,[^bukh3185] and had throttled him as he prayed.[^bukh3856]
 
 ## Lineage and family
 
@@ -53,7 +53,7 @@ As the Prophet ﷺ was praying at the House, with Abū Jahl and his companions s
 
 ## Friendship, acceptance of Islam and turning back
 
-ʿUqbah and [[Ubayy b. Khalaf]] were close friends. A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ with a sound chain relates that Abū Muʿayṭ (in one version ʿUqbah b. Abī Muʿayṭ) used to sit with the Messenger of Allāh ﷺ in Makkah without harming him, and was a forbearing man.[^s2.468] The account goes on that on returning from a journey he prepared food and invited the Prophet ﷺ, who would not eat until his host testified that there is no god but Allāh and that he was the Messenger of Allāh; the host did so. His close friend, back from al-Shām, would not return his greeting. He explained that he had not changed his religion, and had testified only because he was ashamed to let a guest leave his house without eating. The friend would not be content until he spat in the Prophet's ﷺ face. He did so, and the Prophet ﷺ did no more than wipe the spittle away. He then told him: "If I find you outside the mountains of Makkah, I will strike off your head as a bound captive."[^s2.468]
+ʿUqbah and [[Ubayy b. Khalaf]] were close friends.[^s2.468] A report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ with a sound chain relates that Abū Muʿayṭ (in one version ʿUqbah b. Abī Muʿayṭ) used to sit with the Messenger of Allāh ﷺ in Makkah without harming him, and was a forbearing man.[^s2.468] In one version he never returned from a journey without preparing food and inviting all the people of Makkah. He made such a meal and invited the Prophet ﷺ, who would not eat until his host testified that there is no god but Allāh and that he was the Messenger of Allāh; the host did so. His close friend, back from al-Shām, would not return his greeting. He explained that he had not changed his religion, and had testified only because he was ashamed to let a guest leave his house without eating. The friend would not be content until he spat in the Prophet's ﷺ face. He did so, and the Prophet ﷺ did no more than wipe the spittle away. He then told him: "If I find you outside the mountains of Makkah, I will strike off your head as a bound captive."[^s2.468]
 
 The Qurʾān's verses on the day when the wrongdoer will bite his hands and wish that he had not taken so-and-so as a close friend (25:27–29) were sent down about Abū Muʿayṭ.[^s2.469]
 
@@ -61,7 +61,7 @@ The Qurʾān's verses on the day when the wrongdoer will bite his hands and wish
 
 When men of Quraysh were reluctant to march to Badr, [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] reproached them with cowardice, and ʿUqbah helped him.[^s4.29] ʿUqbah also came to [[Umayyah b. Khalaf]], who had resolved to stay behind, set a censer of incense before him and told him to perfume himself, for he was one of the women; Umayyah cursed him.[^s4.46]
 
-In the account of his friendship, ʿUqbah at first refused to go out himself because of the Prophet's ﷺ warning. His companions told him that he would have a red camel that could not be overtaken, on which he could fly off if there were a rout, and he went with them.[^s2.468] When the polytheists were routed, his camel sank with him in a trench and he was taken captive.[^s2.469] His captor was ʿAbdullāh b. Salimah.[^s4.64]
+ʿUqbah himself at first refused to go out because of the Prophet's ﷺ warning. His companions told him that he would have a red camel that could not be overtaken, on which he could fly off if there were a rout, and he went with them.[^s2.468] When the polytheists were routed, his camel sank with him in a trench and he was taken captive.[^s2.469] His captor was ʿAbdullāh b. Salimah.[^s4.64]
 
 ## Death
 
@@ -71,7 +71,7 @@ His killing has been explained as no exception to ʿĀʾishah's ﵂ saying that 
 
 ## Differences in the reports
 
-Ibn Isḥāq said that [[ʿĀṣim b. Thābit]] ﵁ killed him, and [[Ibn Hishām]] that [[ʿAlī b. Abī Ṭālib]] ﵁ did.[^s4.64] The account of his friendship also has ʿAlī strike off his head.[^s2.469] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that what is known is that it was ʿĀṣim; a report from Ibn ʿAbbās through al-Kalbī names Thābit b. Abī al-Aqlaḥ.[^i1.533] The account of his friendship says that no other captive was killed that day,[^s2.469] while another report from Ibn ʿAbbās says that three were put to death as captives: [[al-Naḍr b. al-Ḥārith]], Ṭuʿaymah b. ʿAdī and ʿUqbah.[^s4.64]
+Ibn Isḥāq said that [[ʿĀṣim b. Thābit]] ﵁ killed him, and [[Ibn Hishām]] that [[ʿAlī b. Abī Ṭālib]] ﵁ did.[^s4.64] A report of his capture likewise has ʿAlī strike off his head.[^s2.469] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that what is known is that it was ʿĀṣim; a report from Ibn ʿAbbās through al-Kalbī names Thābit b. Abī al-Aqlaḥ.[^i1.533] By one report no other captive was killed that day,[^s2.469] while a report from Ibn ʿAbbās says that three were put to death as captives: [[al-Naḍr b. al-Ḥārith]], Ṭuʿaymah b. ʿAdī and ʿUqbah.[^s4.64]
 
 In one version the friend who turned him back was [[Umayyah b. Khalaf]].[^s2.468] Most reports have it that ʿUqbah was the one who accepted Islam and Ubayy the one who turned him back, while some have the reverse.[^s2.469]
 
