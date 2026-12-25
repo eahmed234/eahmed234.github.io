@@ -33,7 +33,7 @@ In another report the Prophet ﷺ was delivering the Friday sermon, standing, wh
 
 Kaʿb b. ʿUjrah ﵁ cited the verse on entering the mosque while ʿAbd al-Raḥmān b. Umm al-Ḥakam was delivering the sermon sitting. He said: "Look at this wretch, delivering the sermon sitting, when Allāh has said: 'and left you standing'."[^musl864]
 
-The verse also figures in a question about [[Sūrat al-Naṣr]]: how it can open with *idhā* ("when"), which points to the future, if it came down at the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]]. One of al-Ṭībī's two answers was that *idhā* may come in the sense of *idh* (the "when" of a past event), as in this verse; al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that each of the two answers is open to a plain objection.[^s6.257]
+The verse also figures in a question about [[Sūrat al-Naṣr]]: how it can open with *idhā* ("when"), which points to the future, if it came down at the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], as *al-Kashshāf* states. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered that this report is weak, and that even supposing it sound, the people had not yet finished coming in companies, so the rest of the condition still lay in the future. One of al-Ṭībī's two answers to the question was that *idhā* may come in the sense of *idh* (the "when" of a past event), as in this verse; Ibn Ḥajar held that each of al-Ṭībī's answers is open to a plain objection.[^s6.257]
 
 ## Recitation
 
