@@ -4523,3 +4523,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · M1479.04 — the report calls Q 66:5 «آية التخيير», a name other reports give to Q 33:28; reading taken: as printed
 - 2026-12-25 · ledger · M1474.09 — M 1474's two reports differ on at whose house the honey was drunk and who agreed together; reading taken: both reports kept, each as told
 - 2026-12-25 · rewrite · K 2468, M 1479 — no page read calls the sūrah Madinan; reading taken: the note says neither Makkan nor Madinan, has no `period`, and the old `madani` tag is dropped
+
+## Sūrat al-Kawthar
+- 2026-12-25 · ledger · S10.477.07 — al-Suhaylī's example of particularisation and its conclusion are garbled in the print («إن يزيدا هو الفاسق … فدل أن الحصر من يزعم غير ذلك»); reading taken: the example is not rendered, only that «هو» gives particularisation
+- 2026-12-25 · rewrite · M 400, S 10:476–477, 11:19 — no page read calls the sūrah Makkan or Madinan (Anas was present, "in the mosque" in one narration; the other occasions concern al-ʿĀṣ and al-Qāsim in Makkah); reading taken: neither is stated and no `period` is given
