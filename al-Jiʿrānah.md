@@ -24,13 +24,13 @@ Al-Jiʿrānah is a watering place between [[al-Ṭāʾif]] and [[Makkah al-Mukar
 
 ## Location
 
-The name is pronounced with a *kasrah* on the *jīm* and a silent *ʿayn*; most read the *rāʾ* single, and others double it.[^s5.360] It is given as seven miles from Makkah in the direction of al-Ṭāʾif,[^s2.262][^s5.360] and also as ten miles from Makkah.[^s5.389] The editor of *Ṣaḥīḥ Muslim* places it nearer to Makkah than to al-Ṭāʾif.[^musl1180b] A report of [[Abū Mūsā al-Ashʿarī]] ﵁ describes it as between Makkah and [[al-Madīnah al-Munawwarah|al-Madīnah]].[^bukh4328] On the al-Jiʿrānah road, the limit of the sacred precinct of Makkah lies nine miles out, in the ravine of the family of ʿAbdullāh b. Khālid.[^s1.201]
+The name is pronounced with a *kasrah* on the *jīm* and a silent *ʿayn*; most read the *rāʾ* single, and others double it.[^s5.360] A reading with a *kasrah* on the *ʿayn* and a doubled *rāʾ* is also reported from the people of Iraq; al-Shāfiʿī and al-Khaṭṭābī held that the transmitters of ḥadīth err in doubling the *rāʾ*.[^s2.262] The place is given as seven miles from Makkah in the direction of al-Ṭāʾif,[^s2.262][^s5.360] and also as ten miles from Makkah.[^s5.389] The editor of *Ṣaḥīḥ Muslim* places it nearer to Makkah than to al-Ṭāʾif.[^musl1180b] A report of [[Abū Mūsā al-Ashʿarī]] ﵁ describes it as between Makkah and [[al-Madīnah al-Munawwarah|al-Madīnah]].[^bukh4328] On the al-Jiʿrānah road, the limit of the sacred precinct of Makkah lies nine miles out, in the ravine of the family of ʿAbdullāh b. Khālid.[^s1.201]
 
 ## The captives and spoils of Ḥunayn
 
 When the booty of [[Ḥunayn]] had been gathered, the Prophet ﷺ ordered that it be sent down to al-Jiʿrānah,[^s5.338] and that the captives and property be held there until he came.[^s5.339] Accounts differ on who had charge of them. [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] ﵁ related that the Prophet ﷺ gave him this order, and that he carried it out.[^i1.409] In other reports [[Masʿūd b. ʿAmr al-Ghifārī]] was put over the spoils, or [[Abū Sufyān b. Ḥarb]] over the captives.[^s5.339] The captives of [[Banū Hawāzin|Hawāzin]] numbered six thousand, with twenty-four thousand camels, sheep beyond counting (more than forty thousand by one figure) and four thousand *ūqiyyahs* of silver.[^s5.390]
 
-He did not divide them at once but marched on [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], leaving the captives at al-Jiʿrānah.[^s5.382] His foster-sister al-Shaymāʾ bint al-Ḥārith, brought to him as a captive, accepted Islam and chose to return to her people. He sent her back to al-Jiʿrānah, and there he later gave her cattle and sheep.[^s5.333]
+He did not divide them at once but marched on [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], leaving the captives at al-Jiʿrānah.[^s5.382] His foster-sister al-Shaymāʾ bint al-Ḥārith, brought to him as a captive, accepted Islam and chose to return to her people. He sent her back to al-Jiʿrānah, and there he later gave her livestock and sheep.[^s5.333]
 
 ## His stay after al-Ṭāʾif
 
@@ -52,7 +52,7 @@ A bedouin came to him at al-Jiʿrānah, where Abū Mūsā and Bilāl were with h
 
 A boy who was present saw the Prophet ﷺ dividing meat at al-Jiʿrānah when a bedouin woman came. He spread his cloak for her, and the boy was told that she was the mother who had suckled him.[^i8.88][^s1.382] [[Ibn Kathīr]] judged it apparent that [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] ﵂ did not live to the Prophetic mission, a view that [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] did not accept.[^s1.382]
 
-[[Surāqah b. Mālik b. Juʿshum|Surāqah b. Mālik]] ﵁ met him at al-Jiʿrānah, bringing the document that had earlier been written for him.[^s3.248] Al-Nuḍayr b. al-Ḥārith was met there by the Prophet ﷺ, who told him that this was better for him than what he had intended on the day of Ḥunayn.[^s5.322] [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]], to whom the Prophet ﷺ had offered the return of his family and property, with a hundred camels, if he came as a Muslim, overtook him at al-Jiʿrānah or at Makkah and accepted Islam.[^s5.405] [[Suhayl b. ʿAmr]], who had gone out to Ḥunayn still a polytheist, accepted Islam at al-Jiʿrānah;[^s5.250] his Islam is also placed on the day of [[Fatḥ Makkah|the Conquest]].[^b9.670] The Prophet ﷺ sent [[al-ʿAlāʾ b. al-Ḥaḍramī]] to al-Mundhir b. Sāwā, ruler of al-Baḥrayn, before leaving al-Jiʿrānah, though it is also said that this was before the Conquest of Makkah.[^s11.364]
+[[Surāqah b. Mālik b. Juʿshum|Surāqah b. Mālik]] ﵁ met him at al-Jiʿrānah, bringing the document that had earlier been written for him.[^s3.248] Al-Nuḍayr b. al-Ḥārith was met there by the Prophet ﷺ, who told him that this was better for him than what he had intended on the day of Ḥunayn.[^s5.322] [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]], to whom the Prophet ﷺ had offered the return of his family and property, with a hundred camels, if he came as a Muslim, overtook him at al-Jiʿrānah or at Makkah and accepted Islam.[^s5.405] [[Suhayl b. ʿAmr]], who had gone out to Ḥunayn still a polytheist, accepted Islam at al-Jiʿrānah;[^s5.250] his Islam is also placed on the day of [[Fatḥ Makkah|the Conquest]].[^b9.669] The Prophet ﷺ sent [[al-ʿAlāʾ b. al-Ḥaḍramī]] to al-Mundhir b. Sāwā, ruler of al-Baḥrayn, before leaving al-Jiʿrānah, though it is also said that this was before the Conquest of Makkah.[^s11.364]
 
 ## A ruling on *iḥrām*
 
@@ -117,4 +117,4 @@ The *ʿumrah* is dated to Dhū al-Qaʿdah in the report of Anas.[^bukh4148] A re
 [^s11.364]: *Subul al-Hudā*, 11:364.
 [^i1.409]: *al-Iṣābah*, 1:409, from al-Bukhārī's *Tārīkh* and al-Baghawī.
 [^i8.88]: *al-Iṣābah*, 8:88, from Abū al-Ṭufayl, in Abū Dāwūd, Abū Yaʿlā and others.
-[^b9.670]: *al-Bidāyah wa-l-Nihāyah*, 9:670.
+[^b9.669]: *al-Bidāyah wa-l-Nihāyah*, 9:669–670.
