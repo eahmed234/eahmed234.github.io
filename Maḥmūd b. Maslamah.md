@@ -32,7 +32,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (6:35
 
 ## Campaigns
 
-He was present at [[Ghazwat Uḥud|Uḥud]], [[Ghazwat al-Khandaq|al-Khandaq]], [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and [[Khaybar]].[^i6.36] At [[al-Ḥudaybiyah]] he was among the witnesses to the treaty.[^s5.56]
+He was present at [[Ghazwat Uḥud|Uḥud]], [[Ghazwat al-Khandaq|al-Khandaq]], [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] and [[Khaybar]].[^i6.36] When peace was made with the polytheists, he was one of the Muslims who witnessed the treaty.[^s5.56]
 
 When the alarm was raised for the [[Ghazwat Dhī Qarad|raid of Dhū Qarad]], a horse of his, well kept and headstrong, pranced in a walled garden at the neighing of the other horses. Women of [[Banū ʿAbd al-Ashhal]] offered it to [[Muḥraz b. Naḍlah]], who rode out on it, overtook the raiders and was killed.[^s5.98]
 
@@ -46,7 +46,7 @@ He and ʿĀmir b. al-Akwaʿ were buried in one grave.[^i6.36]
 
 ## His killer
 
-Ibn Saʿd names Marḥab as the man who threw the millstone. In Ibn al-Kalbī's report of a stone thrown from the fort by Marḥab, the Prophet ﷺ turned to Maḥmūd's brother and said: "Tomorrow your brother's killer will be killed," and it was so. Others assert that the killer was Kinānah b. al-Rabīʿ b. Abī al-Ḥuqayq.[^i6.36] Kinānah was handed to Muḥammad b. Maslamah, who struck off his head for his brother Maḥmūd.[^s5.132]
+Marḥab is also the thrower in Ibn al-Kalbī's report: he threw a stone from the fort, and the Prophet ﷺ turned to the brother of the man it struck and said: "Tomorrow your brother's killer will be killed," and it was so. Others assert that the killer was Kinānah b. al-Rabīʿ b. Abī al-Ḥuqayq.[^i6.36] Al-Ṣāliḥī suggests that Marḥab and Kinānah may have shared in the killing.[^s5.147] Kinānah was handed to Muḥammad b. Maslamah, who struck off his head for his brother Maḥmūd.[^s5.132]
 
 Ibn Saʿd says that Muḥammad killed Marḥab on the day Maḥmūd died, and that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ stood over Marḥab after Muḥammad had disabled him.[^i6.36] In a report of Jābir, Muḥammad asked to face Marḥab to avenge his brother, "killed yesterday", and killed him.[^s5.128] In *Ṣaḥīḥ Muslim* it is ʿAlī who killed Marḥab.[^musl1807] Al-Ṣāliḥī puts this before Jābir's report: its chain is sounder, and Jābir was not at Khaybar.[^s5.128]
 

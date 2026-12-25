@@ -4336,3 +4336,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I6.36.03 — Ibn al-Kalbī's report prints «رمي محمد بن مسلمة», though the sequel has the Prophet ﷺ turn to «أخيه» (likely for Maḥmūd); reading taken: the print kept, "Muḥammad", with a note
 - 2026-12-25 · ledger · I6.36.05 — «كناية» and «كنانة» printed for one man; reading taken: both kept as printed
 - 2026-12-25 · ledger · I6.36.09 — whether the sentence on the shared grave is still Ibn Saʿd's; reading taken: no speaker named
+- 2026-12-25 · verify · I6.36.03, I6.36.04 — the print's «محمد» as the one struck makes «أخيه» ambiguous; reading taken: the note names no one as struck ("the brother of the man it struck")
