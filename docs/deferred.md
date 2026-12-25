@@ -4517,3 +4517,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Muddaththir
 - 2026-12-25 · rewrite · S 2:239, 2:271 — no page read states in so many words that the sūrah is Makkan; reading taken: period and `makki` tag kept, from its revelation after the pause following Ḥirāʾ
 - 2026-12-25 · rewrite · S2.239.07 — «ويمكن أن يكون المجيء…» follows «قال الحافظ» without marking where the quotation ends; reading taken: given as Ibn Ḥajar's suggestion
+
+## Sūrat al-Taḥrīm
+- 2026-12-25 · ledger · M1479.06 — one chain names «حفصة وأم سلمة» as the two women, the other routes ʿĀʾishah and Ḥafṣah; reading taken: both kept in the ledger, the chain named
+- 2026-12-25 · ledger · M1479.04 — the report calls Q 66:5 «آية التخيير», a name other reports give to Q 33:28; reading taken: as printed
+- 2026-12-25 · ledger · M1474.09 — M 1474's two reports differ on at whose house the honey was drunk and who agreed together; reading taken: both reports kept, each as told
+- 2026-12-25 · rewrite · K 2468, M 1479 — no page read calls the sūrah Madinan; reading taken: the note says neither Makkan nor Madinan, has no `period`, and the old `madani` tag is dropped
