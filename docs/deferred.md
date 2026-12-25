@@ -4119,3 +4119,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.358.15 — the print has «علقمة بن غيلان», against «علقمة بن علاثة» in the Ṣaḥīḥayn; reading taken: kept as printed in the ledger, the fourth man to be named from K4351 / K3344 / M1064
 - 2026-12-25 · ledger · S6.358.12 — the speaker of «قال» before «في زاد المعاد، وفي العيون» is unclear; reading taken: no speaker named
 - 2026-12-25 · ledger · S6.359.05 — the sense of «ولو أرادك بالأهدى» is unclear; reading taken: left open, only the first clause to be used
+- 2026-12-25 · verify · I2.513.01 — Zayd's delegation is dated to year 9, but the note also reports years 7 and 10 for ʿAdī's coming; reading taken: year 9 stated for Zayd in the text, no year tag
