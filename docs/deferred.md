@@ -13,6 +13,11 @@
 - 2026-12-25 · verify · M1474.05 — the editors' note on Muslim prints only «القاضي», with no name; reading taken: "al-Qāḍī", not expanded to ʿIyāḍ (the glossary's expansion rests on *Subul*'s key)
 - 2026-12-25 · fix · S11.145 — ledger has no entry for the other order reported from Ibn ʿAqīl (the printed list is garbled); reading taken: the note says only that it has Umm Ḥabībah fourth and Maymūnah before Juwayriyah
 
+## Siḥr Labīd b. al-Aʿṣam
+- 2026-12-25 · rewrite · S3.411.08 — the print has «فقال الذين عند رأسي», and what that speaker says is not on the page; reading taken: the one at his head opens the exchange, as Ibn Ḥajar's preferred wording
+- 2026-12-25 · rewrite · S3.413.12 — the print does not mark where al-Suhaylī's words end; reading taken: the verdict on the connected report of a year is given in the passive, with no speaker
+- 2026-12-25 · rewrite · S 3:415 — «الجمع المتقدم ذكره» does not say which reconciliation is meant; reading taken: only that on that reading the contents, not the spathe, are meant
+
 ## Kaʿb b. al-Ashraf
 - 2026-12-24 · rewrite · S6.25.22 — Kaʿb is given the kunyah Abū Nāʾilah (Ibn ʿUqbah), which the chapter otherwise gives Silkān b. Salāmah; reading taken: stated as Ibn ʿUqbah's, without comment
 
