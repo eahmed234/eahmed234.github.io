@@ -63,39 +63,39 @@ Anas said that he did not move on from a halting place before praying, in one re
 
 Anas said that he prayed Ẓuhr with him at Madīnah as four *rakʿah*s and then, when he set out for [[Makkah al-Mukarramah|Makkah]], two at [[Dhū al-Ḥulayfah]].[^bukh1089][^s8.230] From Madīnah to Makkah and back he prayed two at a time.[^bukh1081] Ibn ʿAbbās said that he did so travelling between the two towns in safety, fearing none but Allāh.[^s8.230] Ḥārithah b. Wahb ﵁ said that he led them in two *rakʿah*s at [[Minā]] when they were more numerous and safer than ever.[^bukh1656] Ibn ʿUmar said that Abū Bakr, ʿUmar and, in the early part of his caliphate, [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵃ did the same there, after which ʿUthmān prayed in full.[^musl694]
 
-Asked how he could shorten when the Qurʾān mentions fear, Ibn ʿUmar answered that the Messenger of Allāh ﷺ had taught them and commanded two *rakʿah*s on a journey.[^s8.230] ʿImrān b. Ḥuṣayn ﵁ said that he never made a journey without praying two at a time, except Maghrib, until he returned.[^s8.233] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, however, is reported to have said that on journeys he both fasted and broke his fast, and both prayed in full and shortened;[^s8.232] the chain of one narration of this has a disputed transmitter.[^s8.232t]
+Asked how he could shorten when the Qurʾān mentions fear, Ibn ʿUmar answered that the Messenger of Allāh ﷺ had taught them and commanded two *rakʿah*s on a journey.[^s8.230] ʿImrān b. Ḥuṣayn ﵁ said that he never made a journey without praying two at a time, except Maghrib, until he returned.[^s8.233] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, however, is reported to have said that on journeys he both fasted and broke his fast, and both prayed in full and shortened;[^s8.232] there is disagreement over relying on a transmitter in one chain of this.[^s8.232t]
 
 As to distance, Anas said that when he went out three miles or three *farsakh*s (the narrator Shuʿbah was unsure which) he prayed two.[^musl691] A report with a weak chain has him shortening after one *farsakh* from Madīnah.[^s8.233]
 
 ### Length of stay
 
-Anas said they stayed ten in Makkah, shortening,[^bukh1081] while Ibn ʿAbbās said the Prophet ﷺ stayed nineteen on a journey, shortening, so that they shortened for nineteen and prayed in full beyond it.[^bukh1080] Other reports give the stay at Makkah as seventeen,[^s8.231] eighteen nights at the [[Fatḥ Makkah|Conquest]], when he told the people of Makkah to complete their prayer as he and his party were travellers,[^s8.233] and fifteen in the year of the Conquest.[^s8.231] The figures of nineteen and seventeen are reconciled by counting or omitting the days of arrival and departure; fifteen, in the view of al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], is an original seventeen with those days left out again.[^s8.231] Jābir said he stayed twenty days at [[Tabūk]], shortening.[^s8.233]
+Anas said they stayed ten in Makkah, shortening,[^bukh1081] while Ibn ʿAbbās said the Prophet ﷺ stayed nineteen on a journey, shortening, so that when they travelled they shortened for nineteen and prayed in full beyond it.[^bukh1080][^bukh4299] Other reports give the stay at Makkah as seventeen,[^s8.231] eighteen nights at the [[Fatḥ Makkah|Conquest]], when he told the people of Makkah to complete their prayer as he and his party were travellers,[^s8.233] and fifteen in the year of the Conquest.[^s8.231] The figures of nineteen and seventeen are reconciled by counting or omitting the days of arrival and departure; fifteen, in the view of al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], is an original seventeen with those days left out again.[^s8.231] Jābir said he stayed twenty days at [[Tabūk]], shortening.[^s8.233]
 
 ## Joining two prayers
 
-When he set off before the sun had passed its height, he delayed Ẓuhr to the time of ʿAṣr, dismounted and joined them; if it had already passed, he prayed Ẓuhr and then rode.[^bukh1111] When travel pressed him he likewise delayed Maghrib and joined it with ʿIshāʾ once the twilight had gone.[^musl704] Ibn ʿAbbās said that he joined them on the expedition of Tabūk so as not to put his community to hardship.[^musl705] Muʿādh told how on that expedition he once delayed the prayer, came out and prayed Ẓuhr and ʿAṣr together, went in, and came out again to pray Maghrib and ʿIshāʾ together.[^musl706] A report that he joined Ẓuhr and ʿAṣr during six months at Khaybar comes through a narrator whom [[al-Dhahabī]] declared rejected.[^s8.235]
+When he set off before the sun had passed its height, he delayed Ẓuhr to the time of ʿAṣr, dismounted and joined them; if it had already passed, he prayed Ẓuhr and then rode.[^bukh1111][^bukh1112] When travel pressed him he likewise delayed Maghrib and joined it with ʿIshāʾ once the twilight had gone.[^musl704] Ibn ʿAbbās said that he joined them on the expedition of Tabūk so as not to put his community to hardship.[^musl705] Muʿādh told how on that expedition he once delayed the prayer, came out and prayed Ẓuhr and ʿAṣr together, went in, and came out again to pray Maghrib and ʿIshāʾ together.[^musl706] A report that he joined Ẓuhr and ʿAṣr during six months at Khaybar comes through a narrator whose ḥadīth [[al-Dhahabī]] declared rejected.[^s8.235]
 
-On the pilgrimage he joined Maghrib and ʿIshāʾ at al-Muzdalifah, with no voluntary prayer between or after them.[^s8.235] Ibn ʿAbbās also reported that he joined prayers in Madīnah without fear or journey, in another wording without fear or rain.[^s8.236] Scholars differed over the reason; al-Nawawī preferred that it was illness or a similar excuse, and rejected the views that it was because of cloud or that he merely prayed one at the end of its time and the next at the start of its own.[^s8.236][^s8.237]
+On the pilgrimage he joined Maghrib and ʿIshāʾ at al-Muzdalifah, with no voluntary prayer between or after them.[^s8.235] Ibn ʿAbbās also reported that he joined prayers in Madīnah without fear or journey, in another wording without fear or rain.[^s8.236] Scholars differed over the reason; al-Nawawī preferred that it was illness or a similar excuse, and rejected as weak or false the views that it was because of rain or of cloud, or that he merely prayed one at the end of its time and the next at the start of its own.[^s8.236][^s8.237]
 
 ## Voluntary prayers and the mount
 
 Ibn ʿUmar said that he prayed voluntary prayers and *witr* on his mount in whatever direction he was heading, but not the obligatory prayers.[^musl700] His night prayer was by gestures,[^bukh1000] and he made the prostration lower than the bowing.[^s8.240] In one report from Anas he first faced the *qiblah* with his camel and said *Allāhu akbar*.[^s7.427] Jābir said that he dismounted and faced the *qiblah* for the obligatory prayer.[^s8.239]
 
-An exception is reported for necessity. In a narrow place, with rain above and mud below, he prayed the obligatory prayer mounted, the people likewise on their mounts.[^s8.237] The report is from Yaʿlā b. Murrah, or in al-Ṭabarānī's version Yaʿlā b. Umayyah; in one telling he commanded Bilāl to give the call, in another he gave it himself from his mount.[^s8.237][^s8.239]
+An exception is reported for necessity. In a narrow place, with rain above and wet ground below, he prayed the obligatory prayer mounted, the people likewise on their mounts.[^s8.237] The report is from Yaʿlā b. Murrah, or in al-Ṭabarānī's version, whose narrators are trustworthy, Yaʿlā b. Umayyah; in one telling he commanded Bilāl to give the call, in another he gave it himself from his mount.[^s8.237][^s8.239]
 
-Ibn ʿUmar is also reported to have seen him pray on a donkey while heading to Khaybar.[^musl700] Al-Dāraquṭnī and others held this wording to be a mistake of the narrator ʿAmr b. Yaḥyā al-Māzinī, the known report being of a camel, and praying on a donkey being the act of Anas; al-Nawawī objected that ʿAmr was trustworthy and that it may have happened on a donkey once and on a camel at other times.[^s8.240][^s8.241]
+Ibn ʿUmar is also reported to have seen him pray on a donkey while heading to Khaybar.[^musl700] Al-Dāraquṭnī and others held this wording to be a mistake of the narrator ʿAmr b. Yaḥyā al-Māzinī, the known report being of a camel, and praying on a donkey being the act of Anas; al-Nawawī objected that ʿAmr was trustworthy and that it may have happened on a donkey once and on a camel at other times. It may be answered that the wording differs from what the majority narrate, and that an anomalous report is rejected.[^s8.240][^s8.241]
 
 ### The regular voluntary prayers
 
-The reports differ on whether he prayed the set voluntary prayers on journeys. Ibn ʿUmar said that he accompanied him and that he did not exceed two *rakʿah*s until his death,[^s8.238] yet al-Tirmidhī graded good a report from Ibn ʿUmar that on a journey he prayed two after Ẓuhr.[^s8.238] Al-Barāʾ b. ʿĀzib said that on his journeys with him he did not see him omit the two before Ẓuhr,[^s8.238] and ʿĀʾishah, in a report with a good chain, that he prayed two after every prayer.[^s8.238] Ibn al-Qayyim held that nothing is preserved of such prayers on a journey except the *sunnah* of Fajr; against this, in Ibn Ḥajar's view, stand the reports of Ibn ʿUmar and al-Barāʾ.[^s8.240]
+The reports differ on whether he prayed the set voluntary prayers on journeys. Ibn ʿUmar said that he accompanied him on journeys and that he did not exceed two *rakʿah*s until his death,[^s8.238] yet al-Tirmidhī graded good a report from Ibn ʿUmar that on a journey he prayed two after Ẓuhr.[^s8.238] Al-Barāʾ b. ʿĀzib said that on his journeys with him he did not see him omit the two before Ẓuhr, though this report has been counted *gharīb*; ʿĀʾishah, in a report with a good chain, said that he prayed two after every prayer; and Ibn ʿAbbās said that he prayed before and after the prayer on a journey.[^s8.238] Ibn al-Qayyim held that nothing is preserved of such prayers on a journey except the *sunnah* of Fajr; against this, in Ibn Ḥajar's view, stand the reports of Ibn ʿUmar and al-Barāʾ.[^s8.240]
 
 ## The return
 
-Returning from a campaign, *ḥajj* or *ʿumrah*, he said *Allāhu akbar* three times on every high ground, then declared that there is no god but Allāh alone, and said: "Returning, repenting, worshipping, prostrating, praising our Lord. Allāh kept His promise, gave victory to His servant and defeated the confederates alone."[^s7.424] Nearing Madīnah he repeated that they were returning and praising their Lord.[^s7.424] Coming in to his family he asked for a repentance that would leave no sin upon them.[^s7.424]
+Returning from a campaign, *ḥajj* or *ʿumrah*, he said *Allāhu akbar* three times on every high ground, then declared that there is no god but Allāh alone, and said: "Returning, repenting, worshipping, prostrating, praising our Lord. Allāh kept His promise, gave victory to His servant and defeated the confederates alone."[^s7.424] Another report has him saying, as he drew near Madīnah, that they were returning, repenting, worshipping and praising their Lord.[^s7.424] Coming in to his family he asked for a repentance that would leave no sin upon them.[^s7.424]
 
 He did not come to his family by night but in the morning or evening.[^s7.424] Coming back from his pilgrimage, he made his camel kneel at the door of his mosque, prayed two *rakʿah*s there and then went home.[^s7.424] Another report says that on returning from a journey he spent the night at al-Muʿarras, a halting place at Dhū al-Ḥulayfah, until the morning meal.[^s7.424][^s7.425]
 
-He welcomed others home. ʿĀʾishah said that when [[Zayd b. Ḥārithah]] ﵁ knocked at her door on his arrival, the Prophet ﷺ rose to him uncovered, trailing his garment, embraced him and kissed him.[^s7.427] He also embraced [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ and kissed him between the eyes, and prayed for a youth back from the *ḥajj* that it be accepted, his sin forgiven and his expense replaced.[^s7.427]
+He welcomed others home. ʿĀʾishah said that when [[Zayd b. Ḥārithah]] ﵁ knocked at her door on his arrival, the Prophet ﷺ rose to him uncovered, trailing his garment, embraced him and kissed him.[^s7.427] A *mursal* report of al-Shaʿbī says that he also embraced [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ and kissed him between the eyes. The Prophet ﷺ also prayed for a youth back from the *ḥajj* that it be accepted, his sin forgiven and his expense replaced.[^s7.427]
 
 ## References
 
@@ -108,6 +108,8 @@ He welcomed others home. ʿĀʾishah said that when [[Zayd b. Ḥārithah]] ﵁ 
 [^bukh1081]: *Ṣaḥīḥ al-Bukhārī*, no. 1081.
 [^bukh1089]: *Ṣaḥīḥ al-Bukhārī*, no. 1089.
 [^bukh1111]: *Ṣaḥīḥ al-Bukhārī*, no. 1111.
+[^bukh1112]: *Ṣaḥīḥ al-Bukhārī*, no. 1112.
+[^bukh4299]: *Ṣaḥīḥ al-Bukhārī*, no. 4299.
 [^bukh1656]: *Ṣaḥīḥ al-Bukhārī*, no. 1656.
 [^bukh1804]: *Ṣaḥīḥ al-Bukhārī*, no. 1804.
 [^bukh2593]: *Ṣaḥīḥ al-Bukhārī*, no. 2593.
@@ -138,7 +140,7 @@ He welcomed others home. ʿĀʾishah said that when [[Zayd b. Ḥārithah]] ﵁ 
 [^s8.230]: *Subul al-Hudā*, 8:230.
 [^s8.231]: *Subul al-Hudā*, 8:231.
 [^s8.232]: *Subul al-Hudā*, 8:232.
-[^s8.232t]: *Subul al-Hudā*, 8:232, editors' note (taḥqīq).
+[^s8.232t]: *Subul al-Hudā*, 8:232 n. 2 (taḥqīq).
 [^s8.233]: *Subul al-Hudā*, 8:233.
 [^s8.235]: *Subul al-Hudā*, 8:235.
 [^s8.236]: *Subul al-Hudā*, 8:236.

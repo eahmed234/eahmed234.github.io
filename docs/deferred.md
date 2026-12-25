@@ -3757,3 +3757,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S8.238.01 — «واستغربه» is singular after Aḥmad and Abū Dāwūd; reading taken: no scholar named for the verdict (the English keeps the print's order)
 - 2026-12-25 · ledger · S8.239.09 — «عنه» after a report of Yaʿlā; reading taken: "from him", no name
 - 2026-12-25 · ledger · S8.241.04, S8.241.05 — the end of the second tanbīh is garbled (no report follows al-Ṭabarānī's chain; «وقال الحافظ في التقريب: عن شقران»); reading taken: as printed, nothing joined or supplied
+- 2026-12-25 · verify · S8.241.03 — «لكن قد يقال» does not show whether al-Nawawī or al-Ṣāliḥī is speaking; reading taken: "It may be answered …", no speaker named
