@@ -2,7 +2,7 @@
 
 - pages read: K 3802–3804 (5:35–36); M 2466–2469 (4:1915–1917), with the editors' notes printed with them.
 - taḥqīq: Muslim editor's notes on M 2466 and M 2468.
-- feeds: Saʿd b. Muʿādh
+- feeds: Saʿd b. Muʿādh, Sariyyat Khālid b. al-Walīd ilā Ukaydir
 - skipped: isnāds, except where a report's wording or narrator depends on them; the further lexical discussion of *mindīl* in the note to M 2468.
 - unsettled: none.
 

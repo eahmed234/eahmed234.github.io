@@ -118,7 +118,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah]] (Dhū al-Qaʿdah[^s5.406] 8 AH[^s5.382]) — the division of the spoils of Ḥunayn[^s5.396]
 - [[Sariyyat al-Fuls]] (Rabīʿ al-Ākhir 9 AH[^s6.218]) — ʿAlī's ﵁ expedition to demolish al-Fuls, the idol of Ṭayyiʾ[^s6.218]
 - [[Ghazwat Tabūk]] (Rajab 9 AH[^s5.442]) — the Prophet's ﷺ last expedition, called the expedition of hardship[^s5.442][^bukh4417]
-- [[Sariyyat Khālid b. al-Walīd ilā Ukaydir]] — entry in preparation
+- [[Sariyyat Khālid b. al-Walīd ilā Ukaydir]] (Rajab 9 AH[^s6.220]) — Khālid's ﵁ expedition against the lord of Dūmat al-Jandal[^s6.220]
 - [[Hadam Masjid al-Ḍirār]] (on the return from Tabūk[^s5.471]) — the burning and levelling of a mosque built by hypocrites[^s5.471][^s5.472]
 
 ### 4. The delegations and the Prophet's ﷺ last years (9–11 AH)
@@ -777,6 +777,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s6.218]: *Subul al-Hudā*, 6:218.
 [^s5.442]: *Subul al-Hudā*, 5:442.
 [^bukh4417]: *Ṣaḥīḥ al-Bukhārī*, no. 4417.
+[^s6.220]: *Subul al-Hudā*, 6:220.
 [^s5.471]: *Subul al-Hudā*, 5:471.
 [^s5.472]: *Subul al-Hudā*, 5:472.
 [^s6.254]: *Subul al-Hudā*, 6:254.
