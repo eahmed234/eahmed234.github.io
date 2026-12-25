@@ -146,7 +146,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
   - [[Wafd Hamdān]] — entry in preparation
   - [[Wafd Ḥimyar]] — entry in preparation
 - [[Ḥajjat Abī Bakr al-Ṣiddīq]] (9 AH[^s12.74]) — the pilgrimage led by Abū Bakr ﵁, at which Sūrat Barāʾah was announced[^bukh369]
-- [[Sariyyat Dhī al-Khalaṣah]] — entry in preparation
+- [[Sariyyat Dhī al-Khalaṣah]] — [[Jarīr b. ʿAbdillāh al-Bajalī|Jarīr b. ʿAbdillāh]] ﵁ breaks and burns the house called the Yemeni Kaʿbah[^bukh3020]
 - [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman]] (the second in Ramaḍān[^s6.238]) — ʿAlī's ﵁ two missions to Yemen, on which Hamdān and then Madhḥij accepted Islam[^s6.235][^s6.238]
 - [[Baʿth Abī Mūsā wa-Muʿādh ilā al-Yaman]] — Abū Mūsā and Muʿādh sent to al-Yaman before the Farewell Pilgrimage
 - [[Ḥajjat al-Wadāʿ]] (10 AH[^musl1218]) — the Farewell Pilgrimage, the only ḥajj the Prophet ﷺ performed after the Hijrah[^musl1218]
@@ -1327,3 +1327,4 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i8.409]: *al-Iṣābah*, no. 12077 (8:409), from Ibn Saʿd and Aḥmad among others.
 [^i1.252]: *al-Iṣābah*, no. 231 (1:252), his coming and campaigns from Ibn Isḥāq.
 [^bukh2940]: *Ṣaḥīḥ al-Bukhārī*, no. 2940.
+[^bukh3020]: *Ṣaḥīḥ al-Bukhārī*, no. 3020.
