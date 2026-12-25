@@ -69,7 +69,7 @@ He was the most learned of Quraysh in lineage and in their forefathers. A cloth 
 
 ## Family
 
-ʿAqīl married Fāṭimah bint ʿUtbah b. Rabīʿah. When he came in she would ask him, "Where is [[ʿUtbah b. Rabīʿah]]?" until one day, wearied, he answered: "On your left when you enter the Fire." She swore that no house would hold them both and went to [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, who sent Ibn ʿAbbās and [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵄ with her; when they came, they found the couple reconciled.[^i8.275] Among his children were Muslim, and Yazīd, after whom he was called Abū Yazīd;[^s11.115] Muḥammad;[^s2.116] and a daughter, Zaynab.[^s11.77] His son Muslim was later sent by his cousin [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵁ to take the pledge of the people of al-ʿIrāq.[^i2.69]
+ʿAqīl married Fāṭimah bint ʿUtbah b. Rabīʿah. When he came in she would ask him, "Where is [[ʿUtbah b. Rabīʿah]]?" until one day, wearied, he answered: "On your left when you enter the Fire." She said that no house would hold them both and went to [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, who sent Ibn ʿAbbās and [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵄ with her; when they came, they found the couple reconciled.[^i8.275] Among his children were Muslim, and Yazīd, after whom he was called Abū Yazīd;[^s11.115] Muḥammad;[^s2.116] and a daughter, Zaynab.[^s11.77] His son Muslim was later sent by his cousin [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵁ to take the pledge of the people of al-ʿIrāq.[^i2.69]
 
 ## Later life and death
 
