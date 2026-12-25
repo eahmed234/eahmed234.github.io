@@ -3825,3 +3825,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S3.383.03 — «فعصاه أخوه وكان مطاعا فيهم» names neither the brother nor who was obeyed; reading taken: the brother is Ḥuyayy, "they followed the brother"
 - 2026-12-25 · rewrite · S11.212.03 — «سبط لؤي بن يعقوب», apparently for Levi; reading taken: only the descent from Hārūn is given
 - 2026-12-25 · verify · S4.321.14 — «فضربه إخوته، وقالوا لحيي»: whose brothers struck the man and pledged to follow Ḥuyayy; reading taken: Sāmūk's brothers (the nearest antecedent)
+
+## Waraqah b. Nawfal
+- 2026-12-25 · ledger · I6.475.07 — *al-Iṣābah* 6:475 prints «قبل أن يدعو بحيرا رسول اللَّه», where «بحيرا» does not fit the sentence; reading taken: a stray word, read as "before the Messenger of Allāh ﷺ called the people to Islam"
+- 2026-12-25 · ledger · I6.476.09 — the editors' footnote (from *al-Nihāyah*) has Waraqah die shortly before the mission, against the reports in the matn; reading taken: recorded as taḥqīq with its own objection, not to be stated as his date of death
