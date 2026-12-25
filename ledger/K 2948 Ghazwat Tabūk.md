@@ -1,10 +1,24 @@
 # Ghazwat Tabūk — Ṣaḥīḥayn reports (K 2948, 3706, 4417, 4418, 4419, 4422, 4423; M 706, 1392, 1649, 2404)
 
-- pages read: K 2948, 3706, 4417, 4418, 4419, 4422, 4423; M 706, 1392, 1649 (the second report, no. 8 in the book), 2404.
+- pages read: K 2948, 3706, 4417, 4418, 4419, 4422, 4423, 4677; M 706, 1392, 1649 (the second report, no. 8 in the book), 2404.
 - taḥqīq: Muslim's editor's notes ledgered only where they bear on the subject (the gloss of the spring and of Wādī al-Qurā).
-- feeds: Saʿd b. Abī Waqqāṣ, Ghazwat Tabūk, Ṭalḥah b. ʿUbaydillāh, ʿAbdullāh b. ʿUmar, Kaʿb b. Mālik, Abū Mūsā al-Ashʿarī, Hilāl b. Umayyah, al-Masjid al-Nabawī, Jabal Salʿ
+- feeds: Saʿd b. Abī Waqqāṣ, Ghazwat Tabūk, Ṭalḥah b. ʿUbaydillāh, ʿAbdullāh b. ʿUmar, Kaʿb b. Mālik, Abū Mūsā al-Ashʿarī, Hilāl b. Umayyah, al-Masjid al-Nabawī, Jabal Salʿ, al-Thalāthah alladhīna Khullifū
 - skipped: isnāds; K 2, K 3082 and K 6718 (not about this subject); M 1649 reports that do not name the Army of Hardship; the part of M 1392 about the Anṣār's houses; the part of M 2404 not about Tabūk (Muʿāwiyah's question, Khaybar, the verse of mubāhalah); Muslim's editor's long note on «أنت مني بمنزلة هارون» (Shīʿī and Muʿtazilī positions).
 - unsettled: none.
+
+## Ṣaḥīḥ al-Bukhārī 4677
+
+### K4677.01 · matn · plain
+> ونهى النبي صلى الله عليه وآله وسلم عن كلامي وكلام صاحبي، ولم ينه عن كلام أحد من المتخلفين غيرنا
+Kaʿb said: the Prophet ﷺ forbade speaking to me and my two companions, and did not forbid speaking to any other of those who had stayed behind.
+
+### K4677.02 · matn · plain
+> فأنزل الله توبتنا على نبيه صلى الله عليه وآله وسلم حين بقي الثلث الآخر من الليل، ورسول الله صلى الله عليه وآله وسلم عند أم سلمة
+Allāh sent down their repentance on His Prophet ﷺ when the last third of the night remained, while the Messenger of Allāh ﷺ was with Umm Salamah.
+
+### K4677.03 · matn · plain
+> قالت: أفلا أرسل إليه فأبشره، قال: إذا يحطمكم الناس فيمنعونكم النوم سائر الليلة
+Umm Salamah said: "Shall I not send to him and give him the good news?" He said: "Then the people would crowd you and keep you from sleep for the rest of the night."
 
 ## Ṣaḥīḥ al-Bukhārī 2948
 
