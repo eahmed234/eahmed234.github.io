@@ -52,11 +52,11 @@ A verse by al-Ḥāfiẓ Abū al-Faḍl says that the moon split twice "by conse
 
 ### Makkah or Minā
 
-Ibn Masʿūd is also reported to have said that it split at Makkah.[^bukh3869] Ibn Ḥajar explained this as meaning that it happened while they were still in Makkah, before they emigrated to Madīnah, and that they were at Minā that night. In his view the report that they were at Minā does not contradict the statement of Anas that it was at Makkah, since Anas does not state that the Prophet ﷺ was in Makkah that night, and even if he had, Minā is part of Makkah.[^s9.431] Elsewhere he reconciled the reports of Ibn Masʿūd either by supposing that it happened more than once, if that were established, or by taking it that he was at Minā, for one who is at Minā is in Makkah, but not the reverse; and the report of Minā says "we" were there, whereas the report of Makkah does not.[^s9.432]
+Ibn Masʿūd is also reported to have said that it split at Makkah.[^bukh3869] Ibn Ḥajar explained this as meaning that it happened while they were still in Makkah, before they emigrated to Madīnah, and that they were at Minā that night. In his view the report that they were at Minā does not contradict the statement of Anas that it was at Makkah, since Anas does not state that the Prophet ﷺ was in Makkah that night, and even if he had, Minā is part of Makkah.[^s9.431]
 
 ### The mountain and the time of night
 
-Ibn Masʿūd is also reported to have said that the moon split into two halves, one over Mount Abū Qubays and one over Quʿayqiʿān.[^s9.431] Ibn Ḥajar suggested that Ibn Masʿūd may have been at Minā on a high mountain from which he could see the side of Abū Qubays. Another possibility is that the moon stayed split until he returned to Makkah, though this is unlikely. Most of the reports imply that the splitting came near the setting of the moon; Ibn Ḥajar allowed that it may instead have been as it rose, since some reports say that it was the night of the full moon. Or the name "Abū Qubays" may be an alteration by the narrators, the point being that one half was seen over one mountain and the other over another. The words "I saw the mountain between them" do not conflict with this, for if one half went to one side of a mountain and the other to the other side, it lay between them.[^s9.432]
+Ibn Masʿūd is also reported to have said that the moon split into two halves, one over Mount Abū Qubays and one over Quʿayqiʿān.[^s9.431] Most of the reports imply that the splitting came near the setting of the moon; Ibn Ḥajar allowed that it may instead have been as it rose, since some reports say that it was the night of the full moon.[^s9.432]
 
 ### The meaning of the verse
 
