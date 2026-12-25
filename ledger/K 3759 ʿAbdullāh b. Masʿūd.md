@@ -2,7 +2,7 @@
 
 - pages read: K 5:28 (nos. 3759–3763, the chapter of the merits of ʿAbdullāh b. Masʿūd); M 4:1910–1914 (nos. 2459–2464, the chapter of the merits of ʿAbdullāh b. Masʿūd and his mother).
 - taḥqīq: the editor's notes printed with M 2459, 2462 and 2464; those on wording and vocalisation only are left out.
-- feeds: ʿAbdullāh b. Masʿūd, Abū Mūsā al-Ashʿarī
+- feeds: ʿAbdullāh b. Masʿūd, Abū Mūsā al-Ashʿarī, Ahl al-Bayt
 - skipped: the isnāds.
 - unsettled: K3761.02 (the report names Ibn Umm ʿAbd only for the recitation, and does not say by name who is meant by the owner of the sandals, the cushion and the vessel).
 
