@@ -3951,3 +3951,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S2.454.11 — «أتستحبون الله تعالى وتقدسونه» is likely «أتسبحون»; reading taken: the note says only "sanctify Him"
 ## Islām ʿUmar b. al-Khaṭṭāb
 - 2026-12-25 · rewrite · S2.371.07 — the print calls ʿUmar's brother-in-law Saʿīd b. Zayd b. «عمر», elsewhere b. ʿAmr; reading taken: "Saʿīd b. Zayd", no grandfather given
+## Ahl al-Bayt
+- 2026-12-25 · ledger · S11.4.09 — «وروى الطبراني مرسلا برجال ثقات عن عبد الله بن أبي رافع» stands with no matn after it, so which report it grades is unclear; reading taken: attached to no report
+- 2026-12-25 · ledger · S11.5.09 — «أوحي من مذحج» is likely «أو حي»; reading taken: "or a clan of Madhḥij"
+- 2026-12-25 · ledger · S11.6.08 — whether «وهذا غاية من التعطف» is still Abū Khaythamah's; reading taken: given to no one
+- 2026-12-25 · ledger · S11.9.07 — «درة بنت أبي سهب», elsewhere (11:4) Abī Lahab; reading taken: the print is kept in the ledger
+- 2026-12-25 · ledger · S11.11.02 — «أبي جعفر بن محمد بن علي» may be Abū Jaʿfar Muḥammad b. ʿAlī; reading taken: as printed
