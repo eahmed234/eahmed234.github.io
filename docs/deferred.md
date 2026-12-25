@@ -4425,3 +4425,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.11.11, I4.12.01 — the meeting with the Prophet ﷺ is at the edge of Makkah (Muṣʿab) or between al-Suqyā and al-ʿArj (al-Zubayr); reading taken: both, each as printed
 - 2026-12-25 · ledger · I4.11.13, I4.12.04 — the page does not mark where the reports of Ibn Isḥāq and al-Zubayr end; reading taken: the sentences that follow are kept inside each report
 - 2026-12-25 · ledger · I4.12.07 — «وهو غلط» may be Ibn al-Athīr's or Ibn Ḥajar's; reading taken: no speaker to be named for it
+- 2026-12-25 · rewrite · I4.11.06, I4.12.12 — al-Khaṭīb follows the second-brother reading at 4:11 but «ورجحه الخطيب» at 4:12 seems to favour the denial; reading taken: his preference is not stated
+- 2026-12-25 · rewrite · S5.48.02 — an «ʿAbdullāh b. Abī Umayyah», no nasab, among Muslims who had entered Makkah at al-Ḥudaybiyah, before the subject's Islam; reading taken: not identified with him, left out
+- 2026-12-25 · rewrite · S2.340 — the print has «عبد الله بن أبي أميمة»; reading taken: the subject (lineage and mother match)
+- 2026-12-25 · rewrite · I8.163.04 — which ʿAbdullāh was the father of ʿAbdullāh b. ʿAbdillāh (Umm Salamah's nephew) if she had two brothers so named; reading taken: called her nephew, not the subject's son
