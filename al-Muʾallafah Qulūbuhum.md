@@ -68,7 +68,7 @@ The following are listed among them, with the gift where it is recorded.[^s5.396
 | Ṣayfī b. ʿĀʾidh al-Makhzūmī | |
 | Saʿīd b. Yarbūʿ | fifty |
 | Sufyān b. ʿAbd al-Asad | |
-| Sahl b. ʿAmr and [[Suhayl b. ʿAmr]] | a hundred |
+| Sahl b. ʿAmr and his brother [[Suhayl b. ʿAmr]] | a hundred, recorded for one of the two |
 | Shaybah b. ʿUthmān | |
 | [[Abū Sufyān b. Ḥarb]] | a hundred camels and forty *ūqiyyah* of silver |
 | [[Ṣafwān b. Umayyah]] | a hundred; in another report a hundred head, then a hundred, then a hundred[^musl2313] |
