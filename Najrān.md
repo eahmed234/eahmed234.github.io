@@ -37,11 +37,11 @@ When Makkah was conquered, Hubayrah b. Abī Wahb and [[ʿAbdullāh b. al-Zibaʿr
 
 ## The delegation of the Christians
 
-The Prophet ﷺ wrote to the bishop and people of Najrān, calling them to Islam, failing which they were to pay the *jizyah*, and failing that to face war.[^s6.415] A [[Wafd Najrān|delegation of Najrān]] came to him, sixty riders according to [[Ibn Isḥāq]], led by al-ʿĀqib, al-Sayyid and their bishop Abū Ḥārithah b. ʿAlqamah.[^s6.416] They disputed with him about ʿĪsā ﵇, and verses of [[Sūrat Āl ʿImrān]] were revealed, among them the call to *mubāhalah*, a mutual invoking of Allāh's curse on the liar.[^s6.418] Al-ʿĀqib and al-Sayyid had come wishing to engage in it, but one warned the other that if he was a prophet neither they nor their descendants would prosper. They agreed to give what he asked and requested a trustworthy man, and he sent [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ with them, calling him "the trustworthy one of this community".[^bukh4380]
+The Prophet ﷺ wrote to the bishop and people of Najrān, calling them to Islam, failing which they were to pay the *jizyah*, and failing that to face war.[^s6.415] A [[Wafd Najrān|delegation of Najrān]] of sixty riders came to him, led by al-ʿĀqib, al-Sayyid and their bishop Abū Ḥārithah b. ʿAlqamah.[^s6.416] They disputed with him about ʿĪsā ﵇, and verses of [[Sūrat Āl ʿImrān]] were revealed, among them the call to *mubāhalah*, a mutual invoking of Allāh's curse on the liar.[^s6.418] Al-ʿĀqib and al-Sayyid had come wishing to engage in it, but one warned the other that if he was a prophet and they did so, neither they nor their descendants would prosper. They agreed to give what he asked and requested a trustworthy man, and he sent [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ with them, calling him "the trustworthy one of this community".[^bukh4380]
 
-The written terms required of the people of Najrān two thousand robes a year, half in Ṣafar and half in Rajab, each with an *ūqiyah* of silver, together with provision for the Prophet's ﷺ messengers and the loan of armour, horses and camels in time of war. In return they had the protection of Allāh and the guarantee of His Messenger for their persons, religion, land, property and churches. No bishop or monk was to be removed from his position and no army was to tread their land, and whoever consumed usury forfeited the guarantee.[^s6.420] [[al-Mughīrah b. Shuʿbah|Al-Mughīrah b. Shuʿbah]] ﵁ wrote the document for the bishop.[^s6.420] Al-Sayyid and al-ʿĀqib are reported to have returned to the Prophet ﷺ a short while later and accepted Islam.[^i3.196]
+The written terms required of the people of Najrān two thousand robes a year, half in Ṣafar and half in Rajab, each with an *ūqiyah* of silver, together with provision for the Prophet's ﷺ messengers and the loan of armour, horses and camels in time of war. They had the protection of Allāh and the guarantee of His Messenger for their persons, religion, land, property and churches, so long as they were sincere and fulfilled what was due from them. No bishop or monk was to be removed from his position and no army was to tread their land, and whoever consumed usury thereafter forfeited the guarantee. In one wording, the Prophet ﷺ wrote for the bishop Abū al-Ḥārith and the bishops of Najrān after him a document that left bishops, monks and priests in their positions, and [[al-Mughīrah b. Shuʿbah|al-Mughīrah b. Shuʿbah]] ﵁ wrote it.[^s6.420] Al-Sayyid and al-ʿĀqib are reported to have returned to the Prophet ﷺ a short while later and accepted Islam.[^i3.196]
 
-[[al-Mughīrah b. Shuʿbah|Al-Mughīrah]] also visited Najrān, where he was asked how the Qurʾān could say "O sister of Hārūn" when Mūsā ﵇ lived so long before ʿĪsā ﵇. The Prophet ﷺ told him that people used to take the names of the prophets and righteous who had gone before them.[^musl2135] The people of Najrān also once saw a black mole on the thigh of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ and said that their book foretold that such a man would drive them from their land.[^s11.263]
+[[al-Mughīrah b. Shuʿbah|Al-Mughīrah]] also visited Najrān, where he was asked about the words "O sister of Hārūn", since Mūsā ﵇ lived so long before ʿĪsā ﵇. The Prophet ﷺ told him that people used to name themselves after their prophets and the righteous who had gone before them.[^musl2135] In the Prophet's ﷺ time [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ was riding a horse when his garment slipped, and the people of Najrān saw a black mole on his thigh. They said that this was the man of whom they found in their book that he would drive them from their land.[^s11.263]
 
 ## Banū al-Ḥārith b. Kaʿb
 
@@ -49,7 +49,7 @@ In Rabīʿ al-Ākhir or Jumādā al-Ūlā of 10 AH the Prophet ﷺ sent Khālid 
 
 ## Governor
 
-After they had accepted Islam, in the year 10, the Prophet ﷺ appointed ʿAmr b. Ḥazm over Najrān, that is over Banū al-Ḥārith b. Kaʿb, to instruct them in the religion, teach them the Qurʾān and collect their *ṣadaqah*, and wrote him a document of obligations, *sunan*, alms and blood-money.[^s11.367] The Prophet ﷺ is also said to have appointed [[Abū Sufyān b. Ḥarb]] ﵁ over Najrān.[^s11.340] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is not established, and it is reported that Abū Sufyān was in Makkah when the Prophet ﷺ died.[^i3.333]
+After they had accepted Islam, in the year 10, the Prophet ﷺ appointed ʿAmr b. Ḥazm over Najrān, that is over Banū al-Ḥārith b. Kaʿb, to instruct them in the religion, teach them the Qurʾān and collect their *ṣadaqah*, and wrote him a document of obligations, *sunan*, alms and blood-money.[^s11.367] The Prophet ﷺ is also said to have appointed [[Abū Sufyān b. Ḥarb]] ﵁ over Najrān.[^s11.340] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is not established, and [[al-Wāqidī]] reports that his companions denied it, saying that Abū Sufyān was in Makkah when the Prophet ﷺ died.[^i3.333]
 
 ## Expulsion from Arabia
 
@@ -57,7 +57,7 @@ According to a report from Abū ʿUbaydah, the last words of the Prophet ﷺ inc
 
 ## Cloth of Najrān
 
-The Prophet ﷺ wore a Najrānī cloak with a thick border, by which a Bedouin once pulled him violently.[^bukh6088] It is reported by sound routes from Saʿīd b. al-Musayyab that he was shrouded in two *rayṭah* wraps and a Najrānī *burd* (cloak).[^s12.327] A report that he was shrouded in the shirt in which he died and a Najrānī *ḥullah* (robe) is weak.[^s12.328]
+The Prophet ﷺ wore a Najrānī cloak with a thick border, by which a Bedouin once pulled him violently.[^bukh6088] It is reported by sound routes from Saʿīd b. al-Musayyab that he was shrouded in two *rayṭah* wraps and a Najrānī *burd* (cloak), and the same is reported from [[Abū Hurayrah]] ﵁ through narrators of the *Ṣaḥīḥ*. Al-Tirmidhī judged the report that he was shrouded in three white garments the soundest of what has been narrated about his shroud.[^s12.327] A report that he was shrouded in the shirt in which he died and a Najrānī *ḥullah* (robe) is weak.[^s12.328]
 
 ## References
 
@@ -81,7 +81,7 @@ The Prophet ﷺ wore a Najrānī cloak with a thick border, by which a Bedouin o
 [^s6.232]: *Subul al-Hudā*, 6:232.
 [^s6.320]: *Subul al-Hudā*, 6:320, from Ibn Isḥāq.
 [^s6.415]: *Subul al-Hudā*, 6:415, from al-Bayhaqī.
-[^s6.416]: *Subul al-Hudā*, 6:416.
+[^s6.416]: *Subul al-Hudā*, 6:416; the delegation of sixty riders is from Ibn Isḥāq.
 [^s6.418]: *Subul al-Hudā*, 6:417–419.
 [^s6.420]: *Subul al-Hudā*, 6:420.
 [^s11.116]: *Subul al-Hudā*, 11:116.
@@ -90,8 +90,8 @@ The Prophet ﷺ wore a Najrānī cloak with a thick border, by which a Bedouin o
 [^s11.340]: *Subul al-Hudā*, 11:340.
 [^s11.367]: *Subul al-Hudā*, 11:367, from Ibn ʿAbd al-Barr.
 [^s12.259]: *Subul al-Hudā*, 12:259, from Aḥmad.
-[^s12.327]: *Subul al-Hudā*, 12:327, from Ibn Saʿd.
+[^s12.327]: *Subul al-Hudā*, 12:327; the report of Saʿīd b. al-Musayyab is from Ibn Saʿd, that of Abū Hurayrah from al-Bazzār.
 [^s12.328]: *Subul al-Hudā*, 12:328.
-[^i3.196]: *al-Iṣābah*, no. 3646 (3:196).
+[^i3.196]: *al-Iṣābah*, no. 3646 (3:196), from Ibn Saʿd and al-Madāʾinī.
 [^i3.333]: *al-Iṣābah*, 3:333, in the entry on Abū Sufyān; the report of his being in Makkah is from al-Wāqidī.
 [^i4.76]: *al-Iṣābah*, 4:76, from Ibn Isḥāq.
