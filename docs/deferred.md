@@ -4584,3 +4584,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Kaʿb b. Asad
 - 2026-12-25 · ledger · S4.374.05 — «وكان رجلا فيه حدة» does not say which man had the sharp temper (it most naturally refers to the Saʿd who was exchanging insults, not to Kaʿb); reading taken: left as "he"
 - 2026-12-25 · rewrite · S4.327.02 — Kaʿb will not follow the word of «هذا الإسرائيلي», and who is meant is not clear; reading taken: the note says only that Kaʿb held to what he had said
+
+## Shaybah b. ʿUthmān
+- 2026-12-25 · ledger · I3.298.01 — «وهو الأوقص» follows ʿUthmān's name in the lineage; reading taken: al-Awqaṣ is ʿUthmān, not Shaybah
+- 2026-12-25 · ledger · I3.299.07 — the print has «مصعب النميري», where the entry elsewhere cites Muṣʿab al-Zubayrī; reading taken: as printed
+- 2026-12-25 · ledger · I3.299.09 — «أتره بالسيف» is uncertain (variant «أسوره»); reading taken: "strike him with the sword"
+- 2026-12-25 · ledger · I3.299.14 — the print has «بابني أبي طلحة»; reading taken: the address "sons of Abū Ṭalḥah"
+- 2026-12-25 · verify · S 5:320 / B11.602.01 — *Subul* (Shaybah's own account) has Ḥamzah kill his father at Uḥud; *al-Bidāyah* counts his father among those ʿAlī killed; reading taken: both, as "another report"
+- 2026-12-25 · verify · B11.603.02 — Ibn al-Jawzī's "this year" names no number; it stands in Ibn Kathīr's section for the year 61; reading taken: "in 61", beside 59
+- 2026-12-25 · fix · S 5:237 — ledger has no entry for «فجاء به فأجاله في حجره» (S5.237.07 stops before it); reading taken: "then he brought it"
