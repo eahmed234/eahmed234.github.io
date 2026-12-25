@@ -4517,3 +4517,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Muddaththir
 - 2026-12-25 · rewrite · S 2:239, 2:271 — no page read states in so many words that the sūrah is Makkan; reading taken: period and `makki` tag kept, from its revelation after the pause following Ḥirāʾ
 - 2026-12-25 · rewrite · S2.239.07 — «ويمكن أن يكون المجيء…» follows «قال الحافظ» without marking where the quotation ends; reading taken: given as Ibn Ḥajar's suggestion
+
+## Banū ʿAmr b. ʿAwf
+- 2026-12-25 · rewrite · S5.472.05 — the «وقال بعضهم» statement that men of Banū ʿAmr b. ʿAwf, with Abū ʿĀmir among them, does not say plainly what they did; reading taken: "it is also said that men of the clan were concerned in it", Abū ʿĀmir one of them

@@ -626,7 +626,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Banū Salimah]] — clan of the Anṣār[^s3.202b], one of two that nearly lost heart at Uḥud[^bukh4558][^s4.188]
 - [[Banū ʿAbd al-Ashhal]] — clan of al-Aws, all but one of whom accepted Islam in one day[^s3.199]
 - [[Banū Ḥārithah]] — entry in preparation
-- [[Banū ʿAmr b. ʿAwf]] — entry in preparation
+- [[Banū ʿAmr b. ʿAwf]] — the clan of al-Aws at Qubāʾ among whom the Prophet ﷺ alighted on the Hijrah
 - [[Banū Sāʿidah]] — clan in whose *saqīfah* the Anṣār gathered after the Prophet's ﷺ death[^bukh3668]
 
 ### The Jewish tribes of Madīnah
