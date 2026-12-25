@@ -163,6 +163,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2026-12-01 · backlog · S6.13.03 — «فخرج فلقي أبا سفيان بن حرب، في أناس من أصحابه على ماء…»: whether «أناس من أصحابه» go with ʿUbaydah or Abū Sufyān; reading taken: the companions left out.
 - 2026-12-01 · backlog · S6.13.06 — «قال محمد بن عمر: … وهو الثبت عندنا»: where Muḥammad b. ʿUmar's words end is not marked; reading taken: only "the sound view with him" attributed to him.
+- 2026-12-25 · fix · S 6:13 (S6.13.04) — «نكبوا عن الطريق ليرعوا ركابهم»: who had turned off the road, ʿUbaydah's party or Abū Sufyān's, is not named; reading taken: "They had turned off the road", neither named.
 
 ## Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār
 
