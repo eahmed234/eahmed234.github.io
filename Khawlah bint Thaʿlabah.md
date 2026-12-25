@@ -19,7 +19,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:11
 
 *The woman who disputed with the Prophet ﷺ concerning her husband*
 
-Khawlah bint Thaʿlabah ﵂, also called Khuwaylah, was the wife of Aws b. al-Ṣāmit, the brother of [[ʿUbādah b. al-Ṣāmit]] ﵁. When her husband pronounced *ẓihār* against her she brought her complaint to the Prophet ﷺ, and the opening of [[Sūrat al-Mujādilah]] came down about the two of them.[^i8.114]
+Khawlah bint Thaʿlabah ﵂, also called Khuwaylah, was the wife of Aws b. al-Ṣāmit, the brother of [[ʿUbādah b. al-Ṣāmit]] ﵁. When her husband pronounced *ẓihār* against her she brought her complaint to the Prophet ﷺ, and the opening of [[Sūrat al-Mujādilah]] came down about the two of them.[^i8.114][^i8.115]
 
 ## Name
 
