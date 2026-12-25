@@ -10,7 +10,7 @@ tags:
   - topic
   - shamail
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (9:447–526); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
+primary_source: "[[Subul al-Hudā war-Rashād]] (9:447–525); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
 ---
 
 # Muʿjizāt al-Nabī (معجزات النبي ﷺ)
