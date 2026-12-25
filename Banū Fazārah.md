@@ -25,29 +25,29 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:364; 5:137–138; 6:92, 99–
 
 *A tribe of Ghaṭafān*
 
-Fazārah was a tribe of [[Ghaṭafān]].[^s5.107] Under [[ʿUyaynah b. Ḥiṣn]] they marched out with the confederates in the war of the Trench.[^s4.364] In the year 9 their [[ʿĀm al-Wufūd|delegation]] came to the Prophet ﷺ professing Islam.[^s6.394]
+Fazārah was a tribe of [[Ghaṭafān]].[^s5.107] Under [[ʿUyaynah b. Ḥiṣn]] they marched out with the confederates in the war of the Trench.[^s4.364] ʿUyaynah also raided the Prophet's ﷺ milch camels with horsemen of Ghaṭafān.[^s5.95] In the year 9 their [[ʿĀm al-Wufūd|delegation]] came to the Prophet ﷺ professing Islam.[^s6.394]
 
 ## Lineage and lands
 
 The lineage of their chief is given as ʿUyaynah b. Ḥiṣn b. Ḥudhayfah b. Badr b. ʿAmr b. Juwayyah[^i4.638] b. Lawdhān b. Thaʿlabah b. ʿAdī [b.] Fazārah.[^i4.639] Banū Badr were among Banū Fazārah.[^s6.99]
 
-Janaf, a water between [[Khaybar]] and [[Fadak]], was one of their waters,[^s5.169] and Taghlamīn was a place among them.[^s4.343] When ʿUyaynah's country was stricken by drought, the Prophet ﷺ, returning from [[Ghazwat Dūmat al-Jandal|Dūmat al-Jandal]], made a truce with him that he might graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] The Prophet ﷺ also wrote for some of Banū Fazārah a document on a palm stalk concerning a grant in [[Wādī al-Qurā]].[^i6.472]
+Janafā, a water between [[Khaybar]] and [[Fadak]], was one of their waters,[^s5.169] and Taghlamīn was a place among them.[^s4.343] When ʿUyaynah's country was stricken by drought, the Prophet ﷺ, returning from [[Ghazwat Dūmat al-Jandal|Dūmat al-Jandal]], made a truce with him that he might graze at Taghlamīn and the adjoining land as far as al-Marāḍ.[^s4.342] The Prophet ﷺ also wrote for some of Banū Fazārah a document on a palm stalk concerning a grant in [[Wādī al-Qurā]].[^i6.472]
 
 ## Chiefs
 
-ʿUyaynah's kunyah was Abū Mālik.[^i4.639] He took up the leadership after his father Ḥiṣn.[^i4.640] The Prophet ﷺ called him "the obeyed fool", meaning obeyed among his people; the report is *mursal* with trustworthy narrators.[^i4.639] He accepted Islam before [[Fatḥ Makkah|the Conquest of Makkah]] and was present at it, at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i4.639] He was one of those whose hearts were being won over,[^i4.639] and after Ḥunayn the Prophet ﷺ gave him a hundred camels.[^s5.400] Others of the tribe named in the delegation of the year 9 were Khārijah b. Ḥiṣn and ʿUyaynah's nephew al-Ḥurr b. Qays b. Ḥiṣn.[^s6.394][^s6.395]
+ʿUyaynah's kunyah was Abū Mālik.[^i4.639] He took up the leadership after his father Ḥiṣn.[^i4.640] The Prophet ﷺ called him "the obeyed fool", meaning obeyed among his people; the report is *mursal* with trustworthy narrators.[^i4.639] He accepted Islam before [[Fatḥ Makkah|the Conquest of Makkah]] and was present at it, at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i4.639] He was one of those whose hearts were being won over,[^i4.639] and the Prophet ﷺ gave him a hundred camels from the spoils of [[Ḥunayn]].[^musl1060] Others of the tribe named in the delegation of the year 9 were Khārijah b. Ḥiṣn and ʿUyaynah's nephew al-Ḥurr b. Qays b. Ḥiṣn.[^s6.394][^s6.395]
 
 ## Before the Hijrah
 
-Banū Fazārah were among the tribes to whom the Prophet ﷺ offered himself, calling them to Islam and seeking their protection.[^s2.453]
+At the seasons of pilgrimage and market the Prophet ﷺ offered himself to the Arab tribes, calling them to Allāh and asking them to believe him and protect him.[^s2.451] Banū Fazārah were among them.[^s2.453]
 
 ## The Trench
 
-When Jewish leaders called Ghaṭafān to war on the Prophet ﷺ, they promised them the dates of Khaybar for a year if they helped. Banū Fazārah came out in full, a thousand men led by ʿUyaynah.[^s4.364] During [[Ghazwat al-Khandaq|the siege]] the Prophet ﷺ offered ʿUyaynah and al-Ḥārith b. ʿAwf, the leaders of Ghaṭafān, a third of the dates of [[al-Madīnah al-Munawwarah|Madīnah]] if they would withdraw with their men.[^s4.376] [[Saʿd b. Muʿādh]] ﵁ said that they would give them nothing but the sword, the Prophet ﷺ agreed, and Saʿd wiped out the writing of the agreement.[^s4.377]
+When a party of Jews called Ghaṭafān to war on the Prophet ﷺ, they promised them the dates of Khaybar for a year if they helped. Banū Fazārah came out in full, a thousand men led by ʿUyaynah.[^s4.364] During [[Ghazwat al-Khandaq|the siege]] the Prophet ﷺ offered ʿUyaynah and al-Ḥārith b. ʿAwf, the leaders of Ghaṭafān, a third of the dates of [[al-Madīnah al-Munawwarah|Madīnah]] if they would withdraw with their men. They asked for half, then accepted the third, and a sheet was brought for writing the peace.[^s4.376] [[Saʿd b. Muʿādh]] ﵁ said that they would give them nothing but the sword, the Prophet ﷺ agreed, and Saʿd wiped out the writing of the agreement.[^s4.377]
 
 ## The raid on the milch camels
 
-Ghaṭafān and Fazārah seized the milch camels of the Prophet ﷺ. [[Salamah b. al-Akwaʿ]] ﵁ raised the alarm, pursued them and recovered the camels.[^bukh3041] In Muslim's report the raider was ʿAbd al-Raḥmān al-Fazārī, who drove off the camels and killed their herdsman.[^musl1807] The raid, led among the horsemen of Ghaṭafān by ʿUyaynah, was the cause of the expedition of [[Ghazwat Dhī Qarad|Dhū Qarad]].[^s5.95] In one report [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ killed Masʿadah al-Fazārī in single combat during the pursuit.[^s5.100]
+Ghaṭafān and Fazārah seized the milch camels of the Prophet ﷺ. [[Salamah b. al-Akwaʿ]] ﵁ raised the alarm, pursued them and recovered the camels.[^bukh3041] In Muslim's report ʿAbd al-Raḥmān al-Fazārī drove off the Prophet's ﷺ camels and killed their herdsman, and [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ caught up with him and killed him.[^musl1807] The raid of ʿUyaynah among the horsemen of Ghaṭafān was the cause of the expedition of [[Ghazwat Dhī Qarad|Dhū Qarad]].[^s5.95] ʿAbd al-Raḥmān was ʿUyaynah's son; reports differ over which of them raided the camels, but each was a chief among the raiders and was present.[^s5.107] Salamah's report that all the camels were recovered is relied upon for its sound chain, while [[Ibn Isḥāq]], [[Ibn Saʿd]] and others say that only ten of the milch camels were.[^s5.107] In one report Abū Qatādah killed Masʿadah al-Fazārī in single combat during the pursuit.[^s5.99][^s5.100]
 
 ## Expeditions at Wādī al-Qurā
 
@@ -90,6 +90,7 @@ A report with a worthless chain that the men of ʿUkl and ʿUraynah who were pun
 - *Subul al-Hudā war-Rashād*
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
 
+[^s2.451]: *Subul al-Hudā*, 2:451, from Ibn Isḥāq.
 [^s2.453]: *Subul al-Hudā*, 2:453, from al-Wāqidī.
 [^s4.342]: *Subul al-Hudā*, 4:342.
 [^s4.343]: *Subul al-Hudā*, 4:343.
@@ -97,14 +98,14 @@ A report with a worthless chain that the men of ʿUkl and ʿUraynah who were pun
 [^s4.376]: *Subul al-Hudā*, 4:376.
 [^s4.377]: *Subul al-Hudā*, 4:377.
 [^s5.95]: *Subul al-Hudā*, 5:95.
-[^s5.100]: *Subul al-Hudā*, 5:100; from al-Bayhaqī.
+[^s5.99]: *Subul al-Hudā*, 5:99; from al-Bayhaqī.
+[^s5.100]: *Subul al-Hudā*, 5:100.
 [^s5.107]: *Subul al-Hudā*, 5:107.
 [^s5.137]: *Subul al-Hudā*, 5:137; al-Bayhaqī from Mūsā b. ʿUqbah from al-Zuhrī.
 [^s5.138]: *Subul al-Hudā*, 5:138; al-Bayhaqī from al-Wāqidī.
 [^s5.169]: *Subul al-Hudā*, 5:169.
 [^s5.392]: *Subul al-Hudā*, 5:392.
 [^s5.393]: *Subul al-Hudā*, 5:393.
-[^s5.400]: *Subul al-Hudā*, 5:400.
 [^s6.92]: *Subul al-Hudā*, 6:92.
 [^s6.99]: *Subul al-Hudā*, 6:99.
 [^s6.100]: *Subul al-Hudā*, 6:100.
@@ -121,6 +122,7 @@ A report with a worthless chain that the men of ʿUkl and ʿUraynah who were pun
 [^i4.640]: *al-Iṣābah*, no. 6166 (4:640).
 [^i6.472]: *al-Iṣābah*, 6:472; from Ibn al-Kalbī.
 [^bukh3041]: *Ṣaḥīḥ al-Bukhārī*, no. 3041.
+[^musl1060]: *Ṣaḥīḥ Muslim*, no. 1060.
 [^musl1500]: *Ṣaḥīḥ Muslim*, no. 1500.
 [^musl1755]: *Ṣaḥīḥ Muslim*, no. 1755.
 [^musl1807]: *Ṣaḥīḥ Muslim*, no. 1807.

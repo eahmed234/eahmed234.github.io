@@ -93,6 +93,10 @@ Salamah: my uncle ʿĀmir brought a man of the ʿAbalāt called Mikraz, leading 
 > فلما أصبحنا إذا عبد الرحمن الفزاري قد أغار على ظهر رسول الله صلى الله عليه وآله وسلم. فاستاقه أجمع. وقتل راعيه
 In the morning ʿAbd al-Raḥmān al-Fazārī had raided the camels of the Messenger of Allāh ﷺ, driven them all off and killed their herdsman.
 
+### M1807.23 · matn · plain
+> ولحق أبو قتادة، فارس رسول الله صلى الله عليه وآله وسلم بعبد الرحمن. فطعنه فقتله
+Abū Qatādah, the horseman of the Messenger of Allāh ﷺ, caught up with ʿAbd al-Raḥmān, stabbed him and killed him.
+
 ### M1807.20 · taḥqīq · hedge
 > وقد سبق في حديث أبي الطاهر عن ابن وهب أنه قال: أخي. فلعله كان أخاه من الرضاعة، وكان عمه من النسب
 Editor's note: in the report of Abū al-Ṭāhir from Ibn Wahb Salamah said "my brother"; perhaps ʿĀmir was his brother by suckling and his uncle by descent.
